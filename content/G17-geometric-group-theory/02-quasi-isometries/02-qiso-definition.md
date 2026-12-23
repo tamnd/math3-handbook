@@ -80,9 +80,7 @@ Let $Q$ be the graph that is left when the matching edges shrink. Its vertices a
 
 A path in $Q$ without backtracking comes from one in $T_3$: put in a matching edge between two steps if they meet its two different ends. Suppose that a closed path in $Q$ of length at least $1$ had no backtracking. Its path in $T_3$ would start and end in one matching edge. In a tree a path without backtracking is the only one between its ends, so it would be a point or this matching edge. But it contains other edges. So $Q$ is a tree, and $Q = T_4$.
 
-Let the path between two vertices $u, v$ of $T_3$ have the length $n$ and contain $m$ matching edges. No two of them are neighbours in the path, so $m \leq \frac{n+1}{2}$. The image has no backtracking and has the length $n - m$. Hence
-$$ \frac{n}{2} - \frac12 \leq d(\bar{u}, \bar{v}) \leq n $$ {#eq:qiso-trees}
-for the images $\bar{u}, \bar{v}$, and each vertex of $T_4$ is an image.
+Let the path between two vertices $u, v$ of $T_3$ have the length $n$ and contain $m$ matching edges. No two of them are neighbours in the path, so $m \leq \frac{n+1}{2}$. The image has no backtracking and has the length $n - m$. So the images $\bar{u}, \bar{v}$ satisfy $\frac{n}{2} - \frac12 \leq d(\bar{u}, \bar{v}) \leq n$, and each vertex of $T_4$ is an image.
 :::
 
 ::: example ex:qiso-free-product (A second proof by groups)

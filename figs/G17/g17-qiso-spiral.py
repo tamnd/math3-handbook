@@ -31,10 +31,10 @@ ALT = ("Two panels. On the left, a curve starts near the left end of a horizonta
        "the part near the left end, enlarged, shows the same curve turned by half a turn.")
 
 
-@figure("g17-qiso-spiral", size=(FULL, 1.55), panels=2, ratios=(1.0, 1.15), share=False, alt=ALT)
+@figure("g17-qiso-spiral", size=(FULL, 1.55), panels=2, share=False, alt=ALT)
 def spiral(a, b):
     us = np.linspace(0, 2 * math.pi, 500)
-    a.view(-0.12, 1.1, -0.4, 0.1)
+    a.view(-0.12, 1.22, -0.4, 0.15)
     curve = np.array([gamma(math.exp(u)) / T for u in us])
     a.path([(1 / T, 0), (1, 0)], color="ink", width=0.8)
     a.curve(curve)
@@ -43,10 +43,7 @@ def spiral(a, b):
     a.point((1, 0), r'\gamma(T)', pos="above", r=1.7)
     a.label((0.02, -0.12), "0.2079\\,T", pos="right", size="footnotesize")
     z = math.exp(math.pi) / T
-    b.view(-1.1, 0.3, -0.1, 0.4)
-    small = np.array([gamma(math.exp(u)) * z for u in us if math.exp(u) * z < 1.0001])
-    b.path([(z, 0), (0.3, 0)], color="ink", width=0.8)
-    b.curve(small)
-    more = np.array([gamma(math.exp(u)) * z for u in np.linspace(math.pi, math.pi + 0.35, 40)])
-    b.curve(more)
+    b.view(-1.1, 0.24, -0.13, 0.42)
+    b.path([(z, 0), (0.24, 0)], color="ink", width=0.8)
+    b.curve(np.array([gamma(math.exp(u)) * z for u in np.linspace(0, math.pi + 0.35, 400)]))
     b.point((z, 0), r"\gamma(1)", pos="below", r=1.7)

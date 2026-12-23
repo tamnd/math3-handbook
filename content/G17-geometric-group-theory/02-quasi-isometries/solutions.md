@@ -130,7 +130,7 @@ Let $T = T_k$ and $Q = \operatorname{Cone}_\omega(T)$. Let $\xi = [x_n]$ and $\e
 ::: solution exr:qiso-volume
 Let $G = \pi_1(M)$ act on $X$ by deck transformations, with a finite generating set $S$. By @cor:qiso-universal-cover the action is geometric. It keeps volumes, since it keeps the metric.
 
-*First estimate.* Let $\mu$ be the largest $d(x_0, sx_0)$ with $s \in S$. By property 2 there are only finitely many points $gx_0$ near $x_0$, so $r = \frac12 \min \{ d(x_0, gx_0) : g \neq 1 \}$ is positive. The open balls of radius $r$ around the points $gx_0$ are disjoint, and all have the same volume $v > 0$. For $|g| \leq s$ they lie in the ball of radius $\mu s + r$ around $x_0$. So $b(s) \, v \leq V(\mu s + r)$.
+*First estimate.* Let $\mu$ be the largest $d(x_0, sx_0)$ with $s \in S$. By property 2 there are only finitely many points $gx_0$ near $x_0$, so $r = \frac12 \min \{ d(x_0, gx_0) : g \neq 1 \}$ is positive. (Take $r = 1$ if $G$ is trivial.) The open balls of radius $r$ around the points $gx_0$ are disjoint, and all have the same volume $v > 0$. For $|g| \leq s$ they lie in the ball of radius $\mu s + r$ around $x_0$. So $b(s) \, v \leq V(\mu s + r)$.
 
 *Second estimate.* Let $D$ be such that each point of $X$ has a distance of at most $D$ from the orbit of $x_0$, and let $(L, C)$ be constants for the orbit map. If $d(x, x_0) \leq s$, take $g$ with $d(x, gx_0) \leq D$. Then $d(x_0, gx_0) \leq s + D$, so $|g| \leq L(s + D + C)$. So the ball of radius $s$ is covered by $b(L(s + D + C))$ balls with the volume $V(D)$, and $V(s) \leq V(D) \, b(L(s + D + C))$.
 
@@ -146,7 +146,7 @@ There are $3193$ elements with a length of at most $4$, so the list contains als
 
 The least quotient $\frac{d(0, \gamma 0)}{|\gamma|}$ in the list is $1.2242$. So the lower side of @eq:qiso-embedding holds with $L = 1$ and $C = 0$, and the upper side decides. The largest distance for the length $5$ is $5 \cdot 2r = 15.2857$, so $L = 2r - \frac{C}{5}$ with $2r = 3.0571$.
 
-For the whole group a larger $C$ does not help. If we cross opposite sides again and again, the centres lie on one line, and an element of length at most $n$ moves $0$ by $2rn$. Its length is $n$, since $d(0, \gamma 0) \leq 2r|\gamma|$. So $2rn \leq Ln + C$ for all $n$, and $L \geq 2r$. With $C = 0$ and $L = 2r$ the upper side holds for all elements.
+For the whole group a larger $C$ does not help. If we cross opposite sides again and again, the centres lie on one line, and an element of length at most $n$ moves $0$ by $2rn$. Its length is $n$, since $d(0, \gamma 0) \leq 2r|\gamma|$. So $2rn \leq Ln + C$ for all $n$, and $L \geq 2r$. With $C = 0$ and $L = 2r$ the upper side holds for all elements. The program tested the lower side only for the elements of the list.
 :::
 
 ::: solution exr:qiso-lean-composite

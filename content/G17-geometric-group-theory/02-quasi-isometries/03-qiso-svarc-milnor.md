@@ -31,20 +31,16 @@ The proof for $G = \mathbb{Z}^2$ on the plane, with $x_0 = (0, 0)$ and $g = (6, 
 :::
 
 ::: proof
-The set $K$ of property 3 is compact, so it lies in a ball $B(x_0, D)$. Then each point of $X$ has a distance of at most $D$ from the orbit $G x_0$. Let
-$$ S = \{ s \in G : s \neq 1, \; d(x_0, s x_0) \leq 2D + 1 \} . $$ {#eq:qiso-set}
-For $s \in S$ the ball $B = B(x_0, 2D + 1)$ meets $sB$ in $s x_0$. So $S$ is finite by property 2.
+The set $K$ of property 3 is compact, so it lies in a ball $B(x_0, D)$. Then each point of $X$ has a distance of at most $D$ from the orbit $G x_0$. Let $S$ be the set of all $s \neq 1$ in $G$ with $d(x_0, s x_0) \leq 2D + 1$. For $s \in S$ the ball $B = B(x_0, 2D + 1)$ meets $sB$ in $s x_0$. So $S$ is finite by property 2.
 
-Let $g \in G$ and $d = d(x_0, g x_0)$. If $d = 0$, then $g \in S \cup \{ 1 \}$. Let $d > 0$, and let $n$ be the integer with $d \leq n < d + 1$. On a geodesic from $x_0$ to $g x_0$ there are points $x_0 = p_0, p_1, \dots, p_n = g x_0$ with $d(p_{i-1}, p_i) \leq 1$. Choose $g_i \in G$ with $d(p_i, g_i x_0) \leq D$, where $g_0 = 1$ and $g_n = g$. Let $s_i = g_{i-1}^{-1} g_i$. Since $g_{i-1}$ acts as an isometry,
-$$ d(x_0, s_i x_0) = d(g_{i-1} x_0, g_i x_0) \leq D + 1 + D . $$
-So $s_i \in S \cup \{ 1 \}$ and $g = s_1 s_2 \cdots s_n$. Hence $S$ generates $G$, and $|g|_S \leq d(x_0, g x_0) + 1$ in both cases.
+Let $g \in G$ and $d = d(x_0, g x_0)$. If $d = 0$, then $g \in S \cup \{ 1 \}$. Let $d > 0$, and let $n$ be the integer with $d \leq n < d + 1$. On a geodesic from $x_0$ to $g x_0$ there are points $x_0 = p_0, p_1, \dots, p_n = g x_0$ with $d(p_{i-1}, p_i) \leq 1$. Choose $g_i \in G$ with $d(p_i, g_i x_0) \leq D$, where $g_0 = 1$ and $g_n = g$. Let $s_i = g_{i-1}^{-1} g_i$. Since $g_{i-1}$ acts as an isometry, $d(x_0, s_i x_0) = d(g_{i-1} x_0, g_i x_0) \leq D + 1 + D$. So $s_i \in S \cup \{ 1 \}$ and $g = s_1 s_2 \cdots s_n$. Hence $S$ generates $G$, and $|g|_S \leq d(x_0, g x_0) + 1$ in both cases.
 
 In the other direction, let $g = s_1 \cdots s_m$ with $m = |g|_S$ and $s_i \in S \cup S^{-1}$. The points $x_0, s_1 x_0, s_1 s_2 x_0, \dots$ have steps of length at most $2D + 1$, so $d(x_0, g x_0) \leq (2D + 1) |g|_S$. So
 $$ |g^{-1}h|_S - 1 \leq d(g x_0, h x_0) \leq (2D + 1) \, |g^{-1}h|_S \qquad \text{for all } g, h \in G , $$ {#eq:qiso-orbit}
 because $d(g x_0, h x_0) = d(x_0, g^{-1}h x_0)$. So the orbit map is a quasi-isometry with the constants $L = 2D + 1$ and $C = \max(1, D)$ for the metric of $S$. For another finite generating set use part 1 of @prop:qiso-first.
 :::
 
-Look where each hypothesis enters. The geodesic gives the steps, so the finite generation is a result, not an assumption. Property 2 makes $S$ finite, and property 3 puts the orbit near each point. That $X$ is proper was not used, because our property 2 speaks of balls. In a proper space property 3 holds exactly if some closed ball meets each orbit.
+Look where each hypothesis enters. The geodesic gives the steps, so the finite generation is a result, not an assumption. Property 2 makes $S$ finite, and property 3 puts the orbit near each point. That $X$ is proper was not used, because our property 2 speaks of balls.
 
 ::: example ex:qiso-hypotheses (What can go wrong)
 The group $\mathbb{Z}$ acts on the plane by $n \cdot (x, y) = (x + n, y)$. Properties 1 and 2 hold, but no compact set meets each orbit, and the orbit of $(0, 0)$ is not near $(0, y)$ for large $y$. The group $\mathbb{R}$ acts on the line by translations. Properties 1 and 3 hold, and 2 does not. This group is not countable, so it is not finitely generated.

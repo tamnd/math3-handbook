@@ -12,12 +12,12 @@ How much of a group can we find from its large shape? For some groups the answer
 | $BS(1, n)$, $n \geq 2$ | $G$ has a finite normal subgroup $N$ such that $G/N$ is commensurable to $BS(1, n)$ | [@farbmosher1999] |
 | $SL(2, \mathbb{Z}[i])$ | $G$ has a finite normal subgroup $N$ such that $G/N$ is commensurable to $PSL(2, \mathbb{Z}[i])$ | [@schwartz1995] |
 
-The last row is a case of a theorem of Schwartz. It holds for each lattice with a quotient that is not compact in the isometry group of a symmetric space of rank one other than $\mathbb{H}^2$. For $\mathbb{H}^2$ it is false: $SL(2, \mathbb{Z})$ belongs to the second row, with all free groups of rank at least $2$.
+The last row is a case of a theorem of Schwartz. It holds for each lattice $\Gamma$ in the isometry group of a symmetric space $Y$ of rank one, if $\Gamma \backslash Y$ is not compact and $Y$ is not $\mathbb{H}^2$. For $\mathbb{H}^2$ it is false: $SL(2, \mathbb{Z})$ belongs to the second row, with all free groups of rank at least $2$.
 
 The groups $BS(1, m)$ and $BS(1, n)$ with $m, n \geq 2$ are quasi-isometric only if they are commensurable, and this holds exactly if $m$ and $n$ are powers of one integer [@farbmosher1998]. @fig:qiso-table shows some groups of this book.
 
 ::: figure fig:qiso-table {fig=g17-qiso-table width=1.0}
-Finitely generated groups in this book. A full line joins commensurable groups. The dashed line joins the two groups of @prop:qiso-wreath, which are quasi-isometric and not commensurable. Groups in different boxes are not quasi-isometric.
+Finitely generated groups in this book, where $K$ is the Klein bottle. A full line joins commensurable groups. The dashed line joins the two groups of @prop:qiso-wreath, which are quasi-isometric and not commensurable. Groups in different boxes are not quasi-isometric.
 :::
 
 ::: check chk:qiso-rigidity
