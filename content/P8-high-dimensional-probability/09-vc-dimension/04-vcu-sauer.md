@@ -10,7 +10,7 @@ Let $\mathcal{A}$ be a class of subsets of a finite set $F$. Then $\mathcal{A}$ 
 
 The proof is an induction on the size of $F$ (@exr:vcu-pajor). Split $\mathcal{A}$ into the members without a point $x$ and those with $x$. If both parts shatter the same set $B$ without $x$, then $\mathcal{A}$ shatters $B$ and $B \cup \{x\}$, so nothing is lost in the sum of the two counts.
 
-::: theorem thm:vcu-sauer (Sauer-Shelah lemma) {lean="none: Mathlib has the first bound for finite families as Finset.card_shatterer_le_sum_vcDim; the tie is planned"}
+::: theorem thm:vcu-sauer (Sauer-Shelah lemma) {lean="none: in Mathlib the first bound for finite families follows from Finset.card_le_card_shatterer and Finset.card_shatterer_le_sum_vcDim; the tie is planned"}
 Let $\mathcal{A}$ have the finite VC dimension $d$. Then for every $N \ge 1$
 $$ \Pi(N) \le \sum_{k=0}^d \binom Nk , \qquad \text{and} \qquad \Pi(N) \le \Big( \frac{eN}{d} \Big)^d \quad \text{if } N \ge d \ge 1 . $$ {#eq:vcu-sauer}
 :::

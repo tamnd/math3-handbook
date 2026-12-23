@@ -4148,7 +4148,7 @@
     en: [empirical processes]
     vi: []
   home: P8/09-vc-dimension/01-vcu-opening
-  prerequisites: [empirical-measure, stochastic-process]
+  prerequisites: [empirical-measure]
 - id: symmetrization-inequality
   term:
     en: symmetrization inequality

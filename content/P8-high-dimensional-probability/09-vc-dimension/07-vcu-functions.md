@@ -53,7 +53,7 @@ where $(X, Y)$ is a new pair, and $\mathbb{P}$ is its law for fixed $w$. (The su
 :::
 
 ::: figure fig:vcu-margin {fig=p8-vcu-margin width=0.9 panels=2}
-(a) Points with $Y_i = 1$ (full dots) and $Y_i = -1$ (open dots) in the unit disc, the line $\langle w, x \rangle = 0$ (thick) and the lines $\langle w, x \rangle = \pm \gamma$ (dashed) for $\gamma = 0.2$. (b) The function $\varphi$ (thick) between the indicators of $u \le 0$ and $u < \gamma$ (thin).
+(a) Points with $Y_i = 1$ (full dots) and $Y_i = -1$ (open dots) in the unit disc, the line $\langle w, x \rangle = 0$ (thick) and the lines $\langle w, x \rangle = \pm \gamma$ (dashed) for $\gamma = 0.2$. (b) The function $\varphi$ (thick) between the indicators of $u \le 0$ and $u < \gamma$ (thin). Part (b) is not to scale.
 :::
 
 ::: check chk:vcu-functions

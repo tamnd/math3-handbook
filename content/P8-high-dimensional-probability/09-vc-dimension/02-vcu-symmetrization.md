@@ -24,7 +24,7 @@ $$ \frac12 \, \mathbb{E} \sup_{f \in \mathcal{F}} \Big\lvert \frac1N \sum_{i=1}^
 When two samples have the same law, nobody can tell which point of a pair came from the first one. The proof exchanges them (@fig:vcu-symmetrization).
 
 ::: figure fig:vcu-symmetrization {fig=p8-vcu-symmetrization width=0.9 panels=2}
-Eight pairs $(X_i, X_i')$. (a) The first sample (full dots) is in the upper row, and the second one (open dots) in the lower row. (b) The same points after an exchange in the pairs with the sign $\varepsilon_i = -1$. The two pictures have the same law.
+Eight pairs $(X_i, X_i')$. (a) The first sample (full dots) is in the upper row, and the second one (open dots) in the lower row. (b) The same points after an exchange in the pairs with the sign $\varepsilon_i = -1$. The signs are below the pairs, and a coloured line joins the points of an exchanged pair. The two pictures have the same law.
 :::
 
 ::: proof
@@ -40,9 +40,9 @@ because $-\varepsilon_i$ is a random sign too. The same steps with absolute valu
 The lower bound needs the centred functions. For the class of the one function $f = 1$ the error $P_N f - Pf$ is $0$, but $\mathbb{E} \lvert \frac1N \sum_i \varepsilon_i \rvert > 0$.
 
 ::: example ex:vcu-walk (Half-lines)
-Let $P$ be a law on $\mathbb{R}$ with a density, and let $\mathcal{F}$ hold the indicators of the half-lines $(-\infty, t]$. With probability $1$ the points are different. In increasing order their signs are the steps of a fair random walk $S_0 = 0, S_1, \ldots, S_N$, and a half-line that holds $k$ points gives the sum $S_k$. So
-$$ R_N(\mathcal{F}) = \frac1N \, \mathbb{E} \max_{0 \le k \le N} S_k . $$
-For $N = 100$ this is $0.0750$, and @eq:vcu-symmetrization gives $\mathbb{E} \sup_t ( F_N(t) - F(t) ) \le 0.150$. By Doob's $L^2$ inequality (@thm:mart-doob-lp) $\mathbb{E} \max_k S_k \le 2 \sqrt N$ for every $N$, also with $\lvert S_k \rvert$ in place of $S_k$. So the mean of $D_N$ is at most $4/\sqrt N$, in line with @fig:vcu-opening.
+Let $P$ be a law on $\mathbb{R}$ with a density, and let $\mathcal{F}$ hold the indicators of the half-lines $(-\infty, t]$. With probability $1$ the points are different. In increasing order their signs are the steps of a fair random walk $W_0 = 0, W_1, \ldots, W_N$, and a half-line that holds $k$ points gives the sum $W_k$. So
+$$ R_N(\mathcal{F}) = \frac1N \, \mathbb{E} \max_{0 \le k \le N} W_k . $$
+For $N = 100$ this is $0.0750$, and @eq:vcu-symmetrization gives $\mathbb{E} \sup_t ( F_N(t) - F(t) ) \le 0.150$. By Doob's $L^2$ inequality (@thm:mart-doob-lp) $\mathbb{E} \max_k W_k \le 2 \sqrt N$ for every $N$, also with $\lvert W_k \rvert$ in place of $W_k$. So the mean of $D_N$ is at most $4/\sqrt N$, in line with @fig:vcu-opening.
 :::
 
 The mean of the largest error describes nearly every sample, since one point changes the error by at most $\frac1N$.

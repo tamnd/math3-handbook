@@ -31,7 +31,7 @@ because $\log u \le \sqrt u$ for $u \ge 1$. So $u \le (4e)^2 \varepsilon^{-4} \l
 
 The bound also holds for the empirical measure $P_N$ of a sample. No rule for suprema is needed, since the proof uses only finitely many sets at a time.
 
-The exponent $7d$ is not the best one. David Haussler found the sharp order for the uniform law on $n$ points: with the distances of @eq:vcu-distance the packing number is at most
+The exponent $7d$ is not the best one. David Haussler found the sharp order for the uniform law on $n$ points, which we state without a proof: with the distances of @eq:vcu-distance the packing number is at most
 $$ e(d + 1) \Big( \frac{2e}{\varepsilon^2} \Big)^d $$ {#eq:vcu-haussler}
 [@haussler1995]. By @ex:vcu-half-line-cover the power $\varepsilon^{-2d}$ is correct for $d = 1$. @exr:vcu-haussler proves the bound $2(4e/\varepsilon^2)^d$ for every law, with a sample of only about $4d/\varepsilon^2$ points: the logarithm of $k$ in the choice of $m$ is not needed.
 

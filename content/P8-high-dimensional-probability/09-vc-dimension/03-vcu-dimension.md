@@ -25,7 +25,7 @@ The name is from Vladimir Vapnik and Alexey Chervonenkis. The empty set is alway
 :::
 
 ::: figure fig:vcu-rectangles {fig=p8-vcu-rectangles width=0.85 panels=2}
-(a) Four points that the rectangles shatter. The drawn rectangles cut out one single point, two pairs and one triple. (b) The smallest rectangle around the four outer points holds the fifth point, so no rectangle cuts out the outer four.
+(a) Four points that the rectangles shatter. The drawn rectangles cut out one single point, two pairs and one triple. (b) The smallest rectangle around the four outer points holds the fifth point (open dot), so no rectangle cuts out the outer four.
 :::
 
 ::: figure fig:vcu-convex {fig=p8-vcu-convex width=0.4}
