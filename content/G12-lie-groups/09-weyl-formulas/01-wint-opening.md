@@ -22,7 +22,7 @@ Let this representation contain $m_V$ copies of the irreducible representation $
 $$ M_k(n) = \sum_{V} m_V^2 . $$ {#eq:wint-squares}
 So $M_k(n)$ is a whole number for each $k$ and each $n$.
 
-For $k = 2$ and $n \ge 2$ we have $\mathbb{C}^n \otimes \mathbb{C}^n = S^2\mathbb{C}^n \oplus \Lambda^2\mathbb{C}^n$. The value $M_2(n) = 2 = 1^2 + 1^2$ says that these two parts are irreducible and different. For $k = 3$ and $n \ge 3$ the sum is $6 = 1^2 + 2^2 + 1^2$. So there are three different parts, and one of them occurs twice. To explain the number $23$ for $k = 4$ and $n = 3$ we have to know all the parts.
+For $k = 2$ and $n \ge 2$ we have $\mathbb{C}^n \otimes \mathbb{C}^n = S^2\mathbb{C}^n \oplus \Lambda^2\mathbb{C}^n$. The value $M_2(n) = 2 = 1^2 + 1^2$ says that these two parts are irreducible and different. For $k = 3$ and $n \ge 3$ the symmetric and the alternating tensors are two parts. On the rest the permutations of the factors act by copies of their irreducible representation of dimension $2$, so the rest is the sum of two equal halves. The value $6 = 1^2 + 1^2 + 2^2$ says that both parts and the half are irreducible and different. To explain the number $23$ for $k = 4$ and $n = 3$ we have to know all the parts.
 
 ## The eigenvalues are not independent
 

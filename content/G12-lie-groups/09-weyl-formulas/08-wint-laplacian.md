@@ -59,7 +59,7 @@ Let $G = SU(2)$ and $\lambda = m\frac\alpha2$, so $e^\lambda(d(t)) = e^{imt}$. T
 The first condition says that $f$ is a section of a line bundle over $G/T$, as in Section 7.8. The manifold $G/T$ is called the flag manifold, because for $U(n)$ its points are the chains $L_1 \subset \dots \subset L_n = \mathbb{C}^n$ of subspaces with $\dim L_k = k$. We state without proof how the usual form of the theorem reads (Knapp [@knapp2023], Bröcker and tom Dieck [@broeckertomdieck1985]). The manifold $G/T$ and the line bundle have complex structures, and the second condition says that the section is holomorphic. So $V(\lambda)$ is the space of the holomorphic sections.
 
 ::: check chk:wint-laplacian
-1. Find $c_\lambda$ for $SO(3)$ and the scalar product of @ex:wint-casimir, and find the multiplicity of each eigenvalue on $L^2(SO(3))$.
+1. Find $c_\lambda$ for $SO(3)$ and the scalar product $-\frac12\operatorname{tr}(XY)$ of $3 \times 3$ matrices, for which $(\alpha, \alpha) = 1$. Also find the multiplicity of each eigenvalue on $L^2(SO(3))$.
 2. What is $\Gamma(0)$?
 3. What changes in @prop:wint-laplacian if the scalar product on $\mathfrak{g}$ is multiplied by $s > 0$?
 :::

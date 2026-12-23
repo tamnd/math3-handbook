@@ -30,7 +30,7 @@ The roots are weights of the representation $\operatorname{Ad}$, so $\Phi \subse
 As $G$ is semisimple, $\mathfrak{z} = 0$, and the base $\alpha_1, \dots, \alpha_\ell$ is a basis of $i\mathfrak{t}^*$ (@prop:mtor-roots-a9). So $\mathbb{Z}\Phi$ is a lattice of the rank $\ell = \dim T$. The reflections in the mirrors of the $\alpha_i$ give each root from the base (@thm:wgrp-generated), and $s_i\beta = \beta - \beta(\alpha_i^\vee)\alpha_i$. The coroots $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ are a basis of $i\mathfrak{t}$. Hence the $\lambda$ with integer values on them form a lattice of the rank $\ell$, and $P$ is contained in it. So $P$ is a lattice, and a subgroup of $P$ of the same rank has a finite index in $P$.
 :::
 
-If $G$ has a center of positive dimension, then the first two inclusions still hold, but nothing else does. For $U(n)$ the roots span a space of dimension $n - 1$ only. The multiples $c(\theta_1 + \dots + \theta_n)$ with real $c$ are all in $P$, so $P$ is not a lattice. The lattice $X^*(T)$ consists of the $\lambda = \lambda_1\theta_1 + \dots + \lambda_n\theta_n$ with integers $\lambda_j$, and $\lambda$ is dominant exactly if $\lambda_1 \ge \dots \ge \lambda_n$. Negative entries are allowed. We also write $\lambda = (\lambda_1, \dots, \lambda_n)$.
+If $G$ has a center of positive dimension, then the two inclusions still hold, but $\mathbb{Z}\Phi$ has a smaller rank and $P$ is not a lattice. For $U(n)$ the roots span a space of dimension $n - 1$ only. The multiples $c(\theta_1 + \dots + \theta_n)$ with real $c$ are all in $P$. The lattice $X^*(T)$ consists of the $\lambda = \lambda_1\theta_1 + \dots + \lambda_n\theta_n$ with integers $\lambda_j$, and $\lambda$ is dominant exactly if $\lambda_1 \ge \dots \ge \lambda_n$. Negative entries are allowed. We also write $\lambda = (\lambda_1, \dots, \lambda_n)$.
 
 ::: example ex:wint-lattices (Rank one and rank two)
 *$SU(2)$ and $SO(3)$.* Both groups have one pair of roots $\pm\alpha$, and $P = \mathbb{Z}\frac\alpha2$. For $SU(2)$ the coroot $\operatorname{diag}(1, -1)$ is a basis of $X_*(T)$, so $X^*(T) = P$. For $SO(3)$ the coroot is twice a basis element, so $X^*(T) = \mathbb{Z}\alpha$. Here $\rho = \frac\alpha2$, and for $SO(3)$ this is *not* in $X^*(T)$.
@@ -67,7 +67,7 @@ For $\mu, \lambda \in i\mathfrak{t}^*$ we write $\mu \le \lambda$ if $\lambda - 
 
 *Part 2.* Let $\mu$ be in the orbit of $\lambda$, and let $\mu'$ be a maximal element of the orbit with $\mu \le \mu'$. For each $i$ the number $\mu'(\alpha_i^\vee)$ is an integer, and $s_i\mu' = \mu' - \mu'(\alpha_i^\vee)\alpha_i$. If the integer were negative, then $s_i\mu' > \mu'$, against the choice of $\mu'$. So $\mu'$ is dominant. By part 1 $\mu' = \lambda$.
 
-*Part 3.* We have $\rho(\alpha_i^\vee) = 1$ by the proof of @lem:wint-denominator, and $\lambda(\alpha_i^\vee)$ is an integer. So $\lambda(\alpha_i^\vee) \ge 0$ means the same as $(\lambda + \rho)(\alpha_i^\vee) > 0$. Such a point corresponds to a point of the chamber $C$, and only $w = e$ fixes it.
+*Part 3.* We have $\rho(\alpha_i^\vee) = 1$ by the proof of @lem:wint-denominator, and $\lambda(\alpha_i^\vee)$ is an integer. Each positive coroot is a sum of simple coroots, so it is enough to look at the $\alpha_i^\vee$. So $\lambda(\alpha_i^\vee) \ge 0$ means the same as $(\lambda + \rho)(\alpha_i^\vee) > 0$. Such a point corresponds to a point of the chamber $C$, and only $w = e$ fixes it.
 :::
 
 ::: check chk:wint-weights

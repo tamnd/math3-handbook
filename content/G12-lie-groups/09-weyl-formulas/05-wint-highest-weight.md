@@ -17,9 +17,9 @@ We write $V(\lambda)$ for the representation with the highest weight $\lambda$, 
 
 *Each dominant weight occurs.* Suppose that a dominant $\lambda \in X^*(T)$ is not the highest weight of any $V \in \widehat G$. We look for a class function that contradicts @cor:pewe-class-functions.
 
-For a class function $F \in L^2(G)$ let
+For a continuous class function $F$ on $G$ let
 $$ \Lambda(F) = \frac{1}{|W|}\int_T F|_T\,A_\rho\,\overline{A_{\lambda + \rho}} \, dt . $$ {#eq:wint-functional}
-By @eq:wint-class and @eq:wint-a-rho the mean of $|F|_T A_\rho|^2$ over $T$ is $|W|\,\lVert F \rVert^2$. So by the Cauchy-Schwarz inequality $|\Lambda(F)| \le \lVert F \rVert$, and $\Lambda$ is continuous on the class functions in $L^2(G)$. Let $V \in \widehat G$ have the highest weight $\mu$. Then $\chi_VA_\rho = A_{\mu + \rho}$ and $\mu \ne \lambda$, so $\Lambda(\chi_V) = 0$ by @lem:wint-alternating. By @cor:pewe-class-functions each class function $F \in L^2(G)$ is the sum of a series of multiples of the $\chi_V$. So $\Lambda(F) = 0$ for all $F$.
+By @eq:wint-class and @eq:wint-a-rho the mean of $|F|_T A_\rho|^2$ over $T$ is $|W|\,\lVert F \rVert^2$. So by the Cauchy-Schwarz inequality $|\Lambda(F)| \le \lVert F \rVert$. Let $V \in \widehat G$ have the highest weight $\mu$. Then $\chi_VA_\rho = A_{\mu + \rho}$ and $\mu \ne \lambda$, so $\Lambda(\chi_V) = 0$ by @lem:wint-alternating. By @cor:pewe-class-functions there are finite combinations $s_n$ of the $\chi_V$ with $\lVert F - s_n \rVert \to 0$. They are continuous, and $\Lambda(s_n) = 0$. So $|\Lambda(F)| = |\Lambda(F - s_n)| \le \lVert F - s_n \rVert \to 0$, and $\Lambda(F) = 0$ for every continuous $F$.
 
 Now consider the sum over the orbit
 $$ S_\lambda = \sum_{u \in W} e^{u\lambda} . $$ {#eq:wint-orbit-sum}

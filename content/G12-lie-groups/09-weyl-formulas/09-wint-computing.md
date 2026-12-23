@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-A program can store a character as a table from weights to integers, with no rounding errors. We store a weight $\mu$ by the numbers $\mu(\alpha_1^\vee), \dots, \mu(\alpha_\ell^\vee)$. Then $\rho = (1, \dots, 1)$, and $s_i\mu = \mu - \mu(\alpha_i^\vee)\alpha_i$.
+A program can store a character as a table from weights to integers, with no rounding errors. Let $G$ be semisimple. We store a weight $\mu$ by the numbers $\mu(\alpha_1^\vee), \dots, \mu(\alpha_\ell^\vee)$. Then $\rho = (1, \dots, 1)$, and $s_i\mu = \mu - \mu(\alpha_i^\vee)\alpha_i$.
 
 ## Characters
 
