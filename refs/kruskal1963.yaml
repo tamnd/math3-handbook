@@ -1,0 +1,11 @@
+key: kruskal1963
+type: chapter
+authors: [Joseph B. Kruskal]
+title: "The number of simplices in a complex"
+booktitle: Mathematical Optimization Techniques
+publisher: University of California Press
+year: 1963
+pages: 251-278
+doi: 10.1525/9780520319875-014
+open: false
+note: One of the sources of the Kruskal-Katona theorem.

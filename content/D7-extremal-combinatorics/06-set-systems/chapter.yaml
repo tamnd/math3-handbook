@@ -1,0 +1,5 @@
+title: "Set systems: Sperner, Erdős-Ko-Rado and Kruskal-Katona"
+budget: 40
+concepts: [sperner-family, lym-inequality, sperner-theorem, symmetric-chain-decomposition, intersecting-family, erdos-ko-rado-theorem, compression-set-family, shadow-set-family, colexicographic-order, cascade-representation, kruskal-katona-theorem, shattered-set, sauer-shelah-lemma]
+figures: [d7-sset-opening, d7-sset-lym, d7-sset-chains, d7-sset-littlewood-offord, d7-sset-circle, d7-sset-hilton-milner, d7-sset-colex, d7-sset-kruskal-katona, d7-sset-cube]
+sources: [bollobas1986, jukna2011, aigner2018, engel1997, sperner1928, lubell1966, yamamoto1954, meshalkin1963, bollobas1965, debruijntengbergen1951, greenekleitman1976, erdos1945, kleitman1970, ekr1961, katona1972, hiltonmilner1967, franklfuredi1986, wilson1984, ahlswedekhachatrian1997, kruskal1963, katona1968, frankl1984, daykin1974, mors1985, furedigriggs1986, sauer1972, shelah1972, vapnik1971, harper1964, harper1966, hart1976, mathlib2026]
