@@ -1,7 +1,7 @@
 ---
 title: Định lý đơn tử của Beck
 source: content/F6-category-theory/08-monads/05-mnd-beck.md
-source_hash: "392cb152"
+source_hash: "1ce1362f"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Theo bước 3, $k = h \circ \varepsilon_Y$ với một $h \colon Y \to Y'$ nào
 
 ## Các phạm trù đại số có tính đơn tử
 
-::: proposition prop:mnd-grp-monadic (Nhóm, vành và môđun có tính đơn tử)
+::: proposition prop:mnd-grp-monadic (Nhóm, vành và môđun có tính đơn tử) {lean="none: Mathlib có định lý Beck nhưng không có các giả thiết của nó cho nhóm, vành và môđun, và mỗi trường hợp cần việc tạo các bộ đối cân bằng chẻ, một việc dài"}
 Các hàm tử quên từ $\mathsf{Grp}$, $\mathsf{CRing}$ và $\mathsf{Mod}_R$ đến $\mathsf{Set}$ có tính đơn tử.
 :::
 

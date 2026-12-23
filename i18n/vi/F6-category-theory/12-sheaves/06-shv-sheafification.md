@@ -1,7 +1,7 @@
 ---
 title: Bó hóa
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "09bea811"
+source_hash: "b7f81d77"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Trên một không gian hữu hạn, $F_x = F(U_x)$. Một lát cắt liên tụ
 $$ F^{\#}(U) = \{ (g_x)_{x \in U} : g_x \in F(U_x), \ g_x|_{U_y} = g_y \text{ với mọi } x \in U, \ y \in U_x \} , \qquad \eta_U(s) = (s|_{U_x})_{x \in U} . $$ {#eq:shv-finite-sheafify}
 Đây là bó của @prop:shv-finite với các giá trị $F(U_x)$. Hàm `Sheafify` liệt kê các họ này lần lượt từng điểm một, và cũng trả về ánh xạ $\eta$.
 
-::: algorithm alg:shv-sheafify (Bó hóa trên một không gian hữu hạn)
+::: algorithm alg:shv-sheafify (Bó hóa trên một không gian hữu hạn) {lean="none: đặc tả của nó là mô tả các bó trên một không gian hữu hạn bằng các họ trên các tập mở nhỏ nhất, mà chưa có dạng Lean"}
 1. với mỗi tập mở $U$
 2. | duyệt các điểm $x$ của $X$ theo thứ tự, đặt $g_x = -1$ ngoài $U$, và thử từng $g_x \in F(U_x)$ trong $U$
 3. | giữ $g_x$ khi $g_x|_{U_y} = g_y$ hoặc $g_y|_{U_x} = g_x$ đúng với mỗi điểm $y \in U$ đứng trước mà điều kiện áp dụng được
@@ -86,7 +86,7 @@ Tiền bó hằng trên không gian span và bó hóa của nó. Bên trái: ti�
 
 Hai thể hiện đầu là các trường hợp của một sự kiện đúng trên mọi không gian.
 
-::: proposition prop:shv-constant (Bó của tiền bó hằng)
+::: proposition prop:shv-constant (Bó của tiền bó hằng) {lean="none: việc đồng nhất bó hóa của tiền bó hằng với bó các ánh xạ hằng địa phương cần tính chất phổ dụng của bó hóa cho cặp này, một việc dài"}
 Với mỗi tập $A$, bó hóa của tiền bó hằng $P_A$ là bó hằng $\underline{A}$. Nếu $U$ có $n$ thành phần liên thông và mỗi thành phần đều mở, thì $\underline{A}(U) \cong A^n$.
 :::
 
@@ -136,7 +136,7 @@ Cho $\varphi$ là một đơn cấu, sao cho hạt nhân của nó bằng $0$. C
 
 Đối hạt nhân cần đến bó hóa: tiền bó thương không nhất thiết là một bó, ngay cả khi mọi ánh xạ trên thớ đều là toàn ánh.
 
-::: proposition prop:shv-exponential (Hàm mũ chỉ là toàn ánh một cách địa phương)
+::: proposition prop:shv-exponential (Hàm mũ chỉ là toàn ánh một cách địa phương) {lean="none: các lôgarit địa phương cho tính khớp trên các thớ, nhưng chứng minh rằng ánh xạ đồng nhất của mặt phẳng phức bỏ gốc không có lôgarit liên tục cần một lập luận về số vòng quấn, một việc dài"}
 Trên $X = \mathbb{C} \setminus \{0\}$, dãy các bó nhóm abel $0 \to \underline{2 \pi i \mathbb{Z}} \to C(-, \mathbb{C}) \to C(-, \mathbb{C}^\times) \to 0$, với phép nhúng và $f \mapsto \exp \circ f$, là khớp. Ánh xạ $C(X, \mathbb{C}) \to C(X, \mathbb{C}^\times)$ không phải là toàn ánh.
 :::
 

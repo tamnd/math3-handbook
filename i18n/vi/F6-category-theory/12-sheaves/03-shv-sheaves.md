@@ -1,7 +1,7 @@
 ---
 title: Bó
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "286beff3"
+source_hash: "6a4047c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Tiền bó $O$ các tập con mở đẳng cấu với $C(-, S)$, nên nó là m
 
 Nếu $P_A(\varnothing)$ là $A$ với $|A| \ne 1$ thì riêng phủ rỗng đã đủ làm cho $P_A$ không là bó. Việc $P_A$ với một điểm tại $\varnothing$ có là bó hay không phụ thuộc vào các tập mở liên thông.
 
-::: proposition prop:shv-constant-connected (Khi nào tiền bó hằng là một bó)
+::: proposition prop:shv-constant-connected (Khi nào tiền bó hằng là một bó) {lean="none: việc dán các họ hằng tương thích trên một tập mở liên thông bằng lập luận vừa đóng vừa mở và chiều ngược lại với hai tập mở rời nhau, với tiền bó hằng như một hàm tử trên các tập mở, cần hơn 150 dòng"}
 Cho $|A| \ge 2$. Tiền bó hằng $P_A$ trên $X$ là một bó đúng khi mỗi tập mở khác rỗng của $X$ là [[top-connected-space|liên thông]].
 :::
 
@@ -87,7 +87,7 @@ Giả sử mỗi tập mở khác rỗng đều liên thông, và cho $(a_i)$ l�
 
 Trên một không gian rời rạc, điều kiện bó quy mọi thứ về các điểm.
 
-::: proposition prop:shv-discrete (Bó trên một không gian rời rạc)
+::: proposition prop:shv-discrete (Bó trên một không gian rời rạc) {lean="none: phép tương đương giữa các bó trên một không gian rời rạc và các họ tập hợp, cùng công thức tích từ việc dán duy nhất, thì dài"}
 Cho $X$ là một không gian rời rạc. Thu hẹp về các tập một điểm cho một tương đương từ $\mathsf{Sh}(X)$ đến phạm trù $\mathsf{Set}^X$ các họ tập hợp $(A_x)_{x \in X}$, và một bó có $F(U) \cong \prod_{x \in U} F(\{x\})$.
 :::
 
@@ -97,7 +97,7 @@ Phủ $U$ bằng các điểm của nó. Các điểm phân biệt có giao rỗ
 
 Trên không gian Sierpiński, điểm $0$ chỉ nằm trong tập mở $S$, nên mỗi phủ của $S$ đều chứa $S$. Mỗi phủ của $\{1\}$ đều chứa $\{1\}$. Một phủ chứa toàn bộ tập không áp đặt điều kiện nào, nên chỉ có phủ rỗng của $\varnothing$ là đáng kể.
 
-::: proposition prop:shv-sierpinski (Bó trên không gian Sierpiński)
+::: proposition prop:shv-sierpinski (Bó trên không gian Sierpiński) {lean="none: điều kiện bó trên không gian Sierpiński và phép tương đương với phạm trù các mũi tên giữa các tập hợp thì dài"}
 Một tiền bó $F$ trên không gian Sierpiński $S$ là một bó đúng khi $F(\varnothing)$ là một điểm. Vậy một bó trên $S$ là một ánh xạ giữa các tập $F(S) \to F(\{1\})$, và $\mathsf{Sh}(S)$ tương đương với phạm trù các ánh xạ giữa các tập, với các hình vuông giao hoán làm cấu xạ.
 :::
 
@@ -105,7 +105,7 @@ Chương trình xác nhận điều này. Nó liệt kê $36$ tiền bó trên $
 
 Trên một không gian hữu hạn, mỗi điểm $x$ có tập mở nhỏ nhất $U_x$, và mỗi tập mở $U$ được phủ bởi các tập $U_x$ với $x \in U$. Điều kiện bó cho phủ này đã xác định $F(U)$.
 
-::: proposition prop:shv-finite (Bó trên một không gian hữu hạn)
+::: proposition prop:shv-finite (Bó trên một không gian hữu hạn) {lean="none: bó trên một không gian hữu hạn là các hàm tử trên các tập mở nhỏ nhất chứa các điểm, và cả hai chiều cùng phép mở rộng thì dài"}
 Cho $X$ là một không gian hữu hạn và $F$ là một bó trên $X$. Với mỗi tập mở $U$, ánh xạ $s \mapsto (s|_{U_x})_{x \in U}$ là một song ánh từ $F(U)$ lên tập các họ $(s_x)_{x \in U}$ với $s_x \in F(U_x)$ và $s_x|_{U_y} = s_y$ với mọi $y \in U_x$. Mỗi hàm tử trên các tập $U_x$ cùng với các phép bao hàm giữa chúng mở rộng theo cách này thành một bó.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Đại số trên một đơn tử
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "5a257be7"
+source_hash: "d6cab84f"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Với đơn tử tập lũy thừa, luật kết hợp của một đại số $
 $$ a\Bigl(\bigcup \mathcal{A}\Bigr) = a(\{a(A) : A \in \mathcal{A}\}) $$
 với mỗi tập $\mathcal{A}$ gồm các tập con của $X$. Luật đơn vị có dạng $a(\{x\}) = x$.
 
-::: proposition prop:mnd-power-set-algebras (Đại số tập lũy thừa là dàn đầy đủ)
+::: proposition prop:mnd-power-set-algebras (Đại số tập lũy thừa là dàn đầy đủ) {lean="none: thứ tự sinh từ ánh xạ đại số, các cận trên nhỏ nhất, chiều ngược lại và các cấu xạ đều cần một lập luận riêng với luật kết hợp trên các họ tập hợp, tổng cộng hơn 150 dòng"}
 Cho $(X, a)$ là một đại số trên đơn tử tập lũy thừa. Đặt $x \le y$ khi $a(\{x, y\}) = y$. Khi đó $\le$ là một thứ tự bộ phận trên $X$, và $a(A)$ là cận trên nhỏ nhất của $A$, nên $X$ là một dàn đầy đủ. Ngược lại, mỗi dàn đầy đủ với $a(A) = \sup A$ là một đại số. Các cấu xạ đại số là các ánh xạ bảo toàn mọi cận trên nhỏ nhất.
 :::
 
