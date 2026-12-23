@@ -54,7 +54,7 @@ Theo @thm:shom-hurewicz, $H_1$ là abel hóa của $\Gamma$. Trong $\Gamma$ ta c
 Các trục của các phép xoắn vít $a$, $b$, $c$ trong ô đơn vị $0 \le x, y, z \le 1$ của dàn. Trục của $a$ là đường thẳng $y = \frac14$, $z = 0$. Với $b$, trục là $x = 0$, $z = \frac14$, và với $c$, trục là $x = \frac14$, $y = 0$. Mỗi phép xoay một góc $180°$ và dời đi $\frac12$ dọc theo trục, như mũi tên cho thấy. Không có hai trục nào gặp nhau.
 :::
 
-Không vectơ nào của $\mathbb{R}^3$ trừ $0$ được cả ba phần quay cố định. Vậy không có trường vectơ song song nào khác không trên đa tạp này, và mỗi đường cong đóng của nó có một bội là biên.
+Không vectơ nào của $\mathbb{R}^3$ trừ $0$ được cả ba phần quay cố định. Vậy ngoài trường $0$, không có trường vectơ song song nào trên đa tạp này, và mỗi đường cong đóng của nó có một bội là biên.
 
 ## Không gian các xuyến phẳng
 
