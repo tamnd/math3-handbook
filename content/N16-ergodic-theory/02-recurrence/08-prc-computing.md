@@ -30,7 +30,7 @@ for t := 1; t <= n; t++ {
 return law
 ```
 
-For $w = 000$ the program gives the numbers in @eq:prc-law. For each of the eight words of three letters the sum of $t P(r = t)$ up to $t = 600$ is $8$ to $12$ digits, as Kac's theorem says.
+For $w = 000$ the program gives the numbers in @eq:prc-law. For each of the eight words of three letters the sum of $t P(r = t)$ up to $t = 600$ agrees with $8$ in $12$ digits, as Kac's theorem says.
 
 For the golden rotation we take the fraction $\frac{514229}{832040}$ of Fibonacci numbers and count points of $\mathbb{Z}/832040$. For $A = \{0, \dots, 83203\}$ the return times $5$, $8$ and $13$ occur $8179$, $36836$ and $38189$ times. The sum of all return times is $832040$, as in @eq:prc-kac.
 

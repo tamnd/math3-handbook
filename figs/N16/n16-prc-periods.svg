@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.63pt" height="192.02pt" viewBox="0 0 359.63 192.02">
 <!-- figure n16-prc-periods from figs/N16/n16-prc-periods.py, function periods; fig:prc-periods -->
-<metadata id="m3-figure">{"name": "n16-prc-periods", "source": "figs/N16/n16-prc-periods.py", "function": "periods", "labels": ["fig:prc-periods"], "sha256": "de34b35d99a2a95380ec870c7c6153226e0f6d01ee6c10f37cd79649a779a1f3", "alt": "Dots for the period of the cat map against N up to 300. The dots lie on several rays through 0 and in a cloud near the bottom, all below the line 3N. The points for N = 124, 128 and 150 are marked at the heights 15, 96 and 300."}</metadata>
+<metadata id="m3-figure">{"name": "n16-prc-periods", "source": "figs/N16/n16-prc-periods.py", "function": "periods", "labels": ["fig:prc-periods"], "sha256": "4d70e82ea37454153a71b26b6cc67af940b4e02417a7f2217a63f2d54e8da994", "alt": "Dots for the period of the cat map against N up to 300. The dots lie on several rays through 0 and in a cloud near the bottom, all below the line 3N. The points for N = 124, 128 and 150 are marked at the heights 15, 96 and 300."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -449,29 +449,29 @@
 <use xlink:href="#glyph-1-10" x="67.885" y="27.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="70.953" y="27.241"/>
-<use xlink:href="#glyph-1-2" x="73.776" y="27.241"/>
-<use xlink:href="#glyph-1-3" x="77.464" y="27.241"/>
-<use xlink:href="#glyph-1-12" x="81.151" y="27.241"/>
-<use xlink:href="#glyph-1-10" x="84.838" y="27.241"/>
+<use xlink:href="#glyph-1-9" x="72.936" y="27.241"/>
+<use xlink:href="#glyph-1-2" x="75.759" y="27.241"/>
+<use xlink:href="#glyph-1-3" x="79.446" y="27.241"/>
+<use xlink:href="#glyph-1-12" x="83.133" y="27.241"/>
+<use xlink:href="#glyph-1-10" x="86.821" y="27.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="87.907" y="27.241"/>
-<use xlink:href="#glyph-1-6" x="91.594" y="27.241"/>
-<use xlink:href="#glyph-1-11" x="95.281" y="27.241"/>
-<use xlink:href="#glyph-1-10" x="98.104" y="27.241"/>
+<use xlink:href="#glyph-1-8" x="89.889" y="27.241"/>
+<use xlink:href="#glyph-1-6" x="93.577" y="27.241"/>
+<use xlink:href="#glyph-1-11" x="97.264" y="27.241"/>
+<use xlink:href="#glyph-1-10" x="100.087" y="27.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="101.165" y="27.241"/>
-<use xlink:href="#glyph-1-2" x="103.988" y="27.241"/>
-<use xlink:href="#glyph-1-0" x="107.675" y="27.241"/>
-<use xlink:href="#glyph-1-1" x="111.363" y="27.241"/>
-<use xlink:href="#glyph-1-10" x="115.05" y="27.241"/>
+<use xlink:href="#glyph-1-9" x="105.13" y="27.241"/>
+<use xlink:href="#glyph-1-2" x="107.953" y="27.241"/>
+<use xlink:href="#glyph-1-0" x="111.64" y="27.241"/>
+<use xlink:href="#glyph-1-1" x="115.328" y="27.241"/>
+<use xlink:href="#glyph-1-10" x="119.015" y="27.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="118.119" y="27.241"/>
-<use xlink:href="#glyph-1-1" x="121.806" y="27.241"/>
-<use xlink:href="#glyph-1-1" x="125.493" y="27.241"/>
-<use xlink:href="#glyph-1-11" x="129.181" y="27.241"/>
+<use xlink:href="#glyph-1-4" x="122.084" y="27.241"/>
+<use xlink:href="#glyph-1-1" x="125.771" y="27.241"/>
+<use xlink:href="#glyph-1-1" x="129.458" y="27.241"/>
+<use xlink:href="#glyph-1-11" x="133.145" y="27.241"/>
 </g>
 </svg>
