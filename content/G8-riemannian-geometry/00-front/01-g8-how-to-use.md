@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools. The theorem of Hodge on harmonic forms is one of them, and the theorem that the isometries of a manifold form a Lie group is another. The text marks each of them and says where to find its proof. Seven chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are G11 Characteristic Classes, C8 Classical Mechanics, G17 Geometric Group Theory, G41 Comparison Geometry, G31 Hyperbolic 3-Manifolds, G12 Lie Groups and G15 Complex Geometry. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools. The theorem of Hodge on harmonic forms is one of them, and the theorem that the isometries of a manifold form a Lie group is another. The text marks each of them and says where to find its proof. Six chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are G11 Characteristic Classes, C8 Classical Mechanics, G17 Geometric Group Theory, G41 Comparison Geometry, G31 Hyperbolic 3-Manifolds and G12 Lie Groups. No later section of this book uses a Link section.
 
 ## How to read
 
@@ -107,7 +107,7 @@ Part II, Chapters 4 to 6, is about curvature and completeness. Chapter 4 defines
 
 Part III, Chapters 7 to 9, goes from curvature to topology. Chapter 7 proves the milestone by the second variation of length. Chapter 8 proves the theorem of Cartan and Hadamard for curvature that is never positive, and finds what it says about the fundamental group. Chapter 9 compares triangles with those of a model space, and it proves a sphere theorem.
 
-Part IV, Chapters 10 to 12, has three subjects that you can read in any order. Chapter 10 lists the spaces of constant curvature. Chapter 11 studies spaces with a symmetry at each point. It uses Chapter 8 as well. Chapter 12 counts harmonic forms and Killing fields by Bochner's method.
+Part IV, Chapters 10 to 12, has three subjects. Chapter 10 lists the spaces of constant curvature. Chapter 11 studies spaces with a symmetry at each point. It uses Chapter 8 as well. Chapter 12 counts harmonic forms and Killing fields by Bochner's method, and it uses the flat manifolds of Chapter 10. You can read Chapters 11 and 12 in either order.
 
 ## Reading paths
 
@@ -115,8 +115,8 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone: Sections 1.1 to 1.3, 1.5, 1.6, 2.1 to 2.5, 2.7 and 3.1 to 3.5. Then read Sections 4.1 to 4.4, 4.6, 5.1 to 5.4, 6.1 to 6.3, 6.6, 7.1, 7.2 and 7.6.
 - The path to G11 Characteristic Classes: Chapters 1 and 2, and Sections 3.1 to 3.5, 4.1 to 4.4 and 4.6 to 4.9.
-- The path to G20 Geometric Flows and G41 Comparison Geometry: Chapters 1 to 9 and 12.
-- The path to N21 Optimal Transport: Chapters 1 to 7. For N34 Minimal Surfaces and Min-Max Theory and for G44 Minimal Surfaces and Scalar Curvature, read Chapter 12 too.
+- The path to G20 Geometric Flows and G41 Comparison Geometry: Chapters 1 to 10 and 12.
+- The path to N21 Optimal Transport: Chapters 1 to 7. For N34 Minimal Surfaces and Min-Max Theory and for G44 Minimal Surfaces and Scalar Curvature, read Sections 12.1 to 12.3 and 12.6 to 12.8 too.
 - The path to G30 Lattices and Rigidity and G31 Hyperbolic 3-Manifolds: Chapters 1 to 8, 10 and 11.
 - The path to C15 General Relativity: Chapters 1 to 5, and Sections 6.1 to 6.3 and 7.1 to 7.3.
 - A course of one semester: Sections 1.1 to 1.8, 2.1 to 2.5, 2.7, 2.8 and 3.1 to 3.7 for the tools. Then come Sections 4.1 to 4.6, 4.8, 5.1 to 5.7, 6.1 to 6.4, 6.6 and 6.7. Last come Sections 7.1 to 7.3, 7.6 to 7.8 and 8.1 to 8.3.

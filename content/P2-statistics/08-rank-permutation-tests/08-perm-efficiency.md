@@ -8,13 +8,13 @@ A rank test keeps its level for every continuous law. What does it lose in power
 
 Take a one-sample problem with the density $f(x - \theta)$, where $f$ is symmetric about 0 with variance $\sigma^2$, and test $H_0 : \theta = 0$ against $\theta > 0$. Two tests of the level $\alpha$ can be compared by the sample sizes they need for the same [[power-function|power]] at the same alternative. For a fixed alternative both powers tend to 1, so the comparison uses alternatives that approach $H_0$ as $n$ grows.
 
-::: definition def:perm-are (Asymptotic relative efficiency)
+::: definition def:perm-are (Asymptotic relative efficiency) {lean="none: a limit of the least sample sizes over all levels, powers and sequences of alternatives; the module has no families of tests with their power functions"}
 Fix $\alpha$ and a power $\beta \in (\alpha, 1)$. For alternatives $\theta_\nu \to 0$, let $n_1(\nu)$ and $n_2(\nu)$ be the smallest sample sizes for which tests 1 and 2 of the level $\alpha$ reach the power $\beta$ at $\theta_\nu$. The **asymptotic relative efficiency** of test 2 with respect to test 1 is the limit of $\frac{n_1(\nu)}{n_2(\nu)}$, when it exists and does not depend on $\alpha$, $\beta$ and the sequence $\theta_\nu$.
 :::
 
 An efficiency of 0.9 means that test 2 needs about $\frac{1}{0.9} = 1.11$ times as many observations as test 1. Pitman's method computes it from the means and the variances of the statistics [@vandervaart1998, Chapter 14]. Suppose a test rejects for large $T_n$, and near $\theta = 0$, $\sqrt n \, (T_n - \mu(\theta))/\tau(\theta)$ tends to the standard normal law, uniformly enough in $\theta$, with $\mu$ differentiable and $\tau$ continuous. The efficacy of the test is $e = \frac{\mu'(0)^2}{\tau(0)^2}$, and the efficiency of test 2 with respect to test 1 is $\frac{e_2}{e_1}$. We use this result without proof.
 
-::: proposition prop:perm-are-sign (The efficiency of the sign test)
+::: proposition prop:perm-are-sign (The efficiency of the sign test) {lean="none: rests on def:perm-are"}
 Let $f$ be continuous at 0 with $f(0) > 0$. The efficiency of the sign test with respect to the [[t-test]] (@prop:hyt-t-test) is $4 \sigma^2 f(0)^2$. For the normal law it is $\frac{2}{\pi} = 0.637$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Giải mã bằng bỏ phiếu theo đa số"
 source: content/D5-coding-theory/09-reed-muller/05-rmc-majority.md
-source_hash: "97656768"
+source_hash: "b2fc871a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Theo @lem:rmc-sum, tổng của $c$ trên toàn không gian là hệ số của 
 $$ Q_S(b) = \{ x \in \mathbb{F}_2^m : x_i = b_i \text{ với mọi } i \notin S \} . $$ {#eq:rmc-subcube}
 Các tọa độ trong $S$ là tự do, nên $Q_S(b)$ có $2^{|S|}$ điểm. Có $2^{m - |S|}$ cách chọn $b$. Các tập $Q_S(b)$ với các $b$ này rời nhau và phủ mọi điểm.
 
-::: proposition prop:rmc-votes (Các phiếu bầu)
+::: proposition prop:rmc-votes (Các phiếu bầu) {lean="none: needs the sums of monomials over the subcubes; the proof is long"}
 Cho $c$ là từ của đa thức rút gọn $\sum_T a_T x_T$. Cho $S$ là một tập sao cho $a_T = 0$ với mọi $T$ chứa $S$ và lớn hơn $S$. Khi đó với mỗi điểm $b$ trong $2^{m - |S|}$ điểm,
 $$ \sum_{x \in Q_S(b)} c(x) = a_S . $$ {#eq:rmc-votes}
 :::
@@ -63,7 +63,7 @@ for s := r; s >= 0; s-- {
 }
 ```
 
-::: theorem thm:rmc-majority (Thuật toán Reed sửa lỗi tới một nửa khoảng cách)
+::: theorem thm:rmc-majority (Thuật toán Reed sửa lỗi tới một nửa khoảng cách) {lean="none: rests on prop:rmc-votes"}
 Cho $0 \le r < m$, và cho $c \in \operatorname{RM}(r, m)$. Nếu $y$ khác $c$ tại nhiều nhất $2^{m-r-1} - 1$ vị trí thì @alg:rmc-majority trả về các hệ số của $c$.
 :::
 

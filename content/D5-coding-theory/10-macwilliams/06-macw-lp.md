@@ -21,7 +21,7 @@ $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = 
 
 So the unknown numbers $A_d, \dots, A_n$ satisfy linear inequalities. A linear program maximizes a linear function, here their sum, under linear inequalities.
 
-::: theorem thm:macw-lp (Delsarte's linear programming bound)
+::: theorem thm:macw-lp (Delsarte's linear programming bound) {lean="none: rests on prop:macw-orthogonality"}
 Let $q \ge 2$ and $1 \le d \le n$.
 
 1. $A_q(n, d)$ is at most the largest value of $1 + x_d + \dots + x_n$ over all real numbers $x_i \ge 0$ with
@@ -86,7 +86,7 @@ For $(24, 8)$ the bound is the size of $\mathcal{G}_{24}$, so no code of length 
 
 A choice of $\beta$ for every $n$ gives a curve. R. J. McEliece and his coauthors found two for $q = 2$. The first is @prop:cbd-mrrw, and the second is at least as good.
 
-::: proposition prop:macw-mrrw (The second bound of McEliece, Rodemich, Rumsey and Welch, stated)
+::: proposition prop:macw-mrrw (The second bound of McEliece, Rodemich, Rumsey and Welch, stated) {lean="none: the second linear programming bound of McEliece, Rodemich, Rumsey and Welch is not in Mathlib; the book gives no proof"}
 Let $g(s) = h\bigl( \frac{1}{2} (1 - \sqrt{1 - s}) \bigr)$ for $0 \le s \le 1$, with the binary entropy function $h$. For $0 < \delta < 1/2$,
 $$ \alpha_2(\delta) \le \min_{0 \le u \le 1 - 2\delta} \bigl( 1 + g(u^2) - g(u^2 + 2\delta u + 2\delta) \bigr) . $$ {#eq:macw-mrrw}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Schwarz
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "e2754a35"
+source_hash: "9bb693a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Các đường tròn $|z| = 0.3, 0.6, 0.9$ (nét đứt) và ảnh của chúng 
 
 ## Các tự đẳng cấu của đĩa
 
-::: theorem thm:conf-disc-automorphisms (Tự đẳng cấu của đĩa)
+::: theorem thm:conf-disc-automorphisms (Tự đẳng cấu của đĩa) {lean="none: needs the lemma of Schwarz for a map and for its inverse and the case of equality; the proof is long"}
 Các tự đẳng cấu của $\mathbb{D}$ là các ánh xạ
 $$ f(z) = e^{i\theta} \frac{z - a}{1 - \bar a z} , \qquad a \in \mathbb{D}, \quad \theta \in \mathbb{R} . $$ {#eq:conf-disc-automorphisms}
 Nói riêng, mọi tự đẳng cấu của $\mathbb{D}$ đều là một ánh xạ Möbius, và một tự đẳng cấu giữ cố định $0$ là một phép quay.

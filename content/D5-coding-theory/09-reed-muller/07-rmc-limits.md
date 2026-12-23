@@ -12,7 +12,7 @@ The minimum distance is about the worst pattern. On a channel with random errors
 
 Take the binary erasure channel of @def:chan-bsc, which erases each letter with probability $p$. The code is linear, so the receiver solves linear equations for the erased letters (@exr:chan-bec-linear). The only failure is that the equations have more than one solution. By @exr:chan-shannon-bec there are codes of every rate below $1 - p$ whose failure probability tends to 0. Reed-Muller codes do it too.
 
-::: proposition prop:rmc-capacity (Reed-Muller codes on the erasure channel)
+::: proposition prop:rmc-capacity (Reed-Muller codes on the erasure channel) {lean="none: the theorem of Kudekar and others uses sharp thresholds of monotone sets, which Mathlib does not have"}
 Let $0 \le p < 1$. For each $m \ge 1$ choose an order $r_m$ with $0 \le r_m \le m$, such that the rates of the codes $\operatorname{RM}(r_m, m)$ tend to a number $R < 1 - p$. Send a word of $\operatorname{RM}(r_m, m)$ through the binary erasure channel with erasure probability $p$. Then the probability that the letters that arrived do not determine the word tends to 0 for $m \to \infty$.
 :::
 

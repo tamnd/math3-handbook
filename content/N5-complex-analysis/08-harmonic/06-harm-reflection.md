@@ -6,7 +6,7 @@ Harmonic functions have the mean value property. This section proves the convers
 
 ## Mean values make a function harmonic
 
-::: theorem thm:harm-mean-value-converse (Converse of the mean value theorem)
+::: theorem thm:harm-mean-value-converse (Converse of the mean value theorem) {lean="none: rests on thm:harm-dirichlet-disc"}
 Let $u$ be continuous on an open set $U$ with the mean value property. Then $u$ is harmonic on $U$.
 :::
 
@@ -26,7 +26,7 @@ Let $U$ be a region that is symmetric about the real axis: $z \in U$ exactly whe
 A region $U$ that is symmetric about the real axis. The upper part $U^+$ and the lower part $U^-$ are mirror images, and they meet along the segment $I$ of the real axis, drawn thick. A point $z \in U^+$ and its mirror point $\bar z \in U^-$ are marked. The reflected function at $\bar z$ is $-v(z)$ for a harmonic $v$, and $\overline{f(z)}$ for a holomorphic $f$.
 :::
 
-::: theorem thm:harm-schwarz-reflection (Schwarz reflection principle)
+::: theorem thm:harm-schwarz-reflection (Schwarz reflection principle) {lean="none: rests on thm:harm-mean-value-converse"}
 Let $U$, $U^+$, $U^-$ and $I$ be as above.
 
 1. Let $v$ be continuous on $U^+ \cup I$, harmonic on $U^+$, and $0$ on $I$. Then $V$ with $V = v$ on $U^+ \cup I$ and $V(z) = -v(\bar z)$ on $U^-$ is harmonic on $U$.
