@@ -56,7 +56,7 @@ A map into $[0, 1]$ that separates two maps of compact Hausdorff spaces. The map
 
 Not every complete category has a coseparating set.
 
-::: proposition prop:aft-grp-no-coseparator (Groups have no coseparating set)
+::: proposition prop:aft-grp-no-coseparator (Groups have no coseparating set) {lean="none: the proof needs simple groups of every large cardinality, and Mathlib proves that alternating groups are simple only on finite sets"}
 The category $\mathsf{Grp}$ has no coseparating set.
 :::
 
