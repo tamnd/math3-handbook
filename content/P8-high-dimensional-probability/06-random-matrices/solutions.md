@@ -17,7 +17,7 @@ title: Solutions
 
 ::: answer chk:rmn-upper
 1. The union bound needs the tail of $\langle Ax, y \rangle$ for vectors $x$ and $y$ that do not depend on $A$. For a net that depends on $A$ the points are random, and @eq:sgv-hoeffding-weights says nothing about them.
-2. The nets have at most $17^n$ and $17^m$ points, and the factor of the lemma is $\frac43$. This gives $\frac83 \sqrt{\log 17} = 4.49\ldots$, so $4.5$ is enough.
+2. The nets have at most $17^n$ and $17^m$ points, and the factor of the lemma is $\frac43$. This gives $\frac83 \sqrt{\log 17} = 4.488\ldots$, so $4.5$ is enough.
 3. For $2 e^{-t^2} < 1$, that is, $t > \sqrt{\log 2} = 0.83$.
 :::
 
@@ -169,7 +169,7 @@ $$ \mathbb{P}(A \text{ is singular}) \le 2^{-L} + \frac{n}{20} \, 2^{L - 0.37n} 
 | mean number of errors | $0$ | $0$ | $0.65$ | $14.5$ | $147.05$ |
 | $n(p - q)/2$ | $40$ | $32$ | $24$ | $16$ | $8$ |
 
-2. Without information the number is near $\frac n2 = 200$, a little below, because we take the better of two names. The errors grow fast when $n(p-q)/2$ comes near the norm $16$ of the noise. For $p - q = 0.08$ the two numbers are equal, and at $0.04$ the second eigenvector tells almost nothing about the groups.
+2. Without information the number is near $\frac n2 = 200$, a little below, because we take the better of two names. The errors grow fast when $n(p-q)/2$ comes near the norm $16$ of the noise. For $p - q = 0.08$ the two numbers are equal, and at $0.04$ more than a third of the people are in the wrong group.
 :::
 
 ::: solution exr:rmn-lean-net

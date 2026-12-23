@@ -100,7 +100,7 @@ func TestUnionCost(t *testing.T) {
 	}
 	near(t, "ratio of the bounds", 148.4/47.4, 3.1, 0.05)
 	near(t, "exponent of 9^100", 100*math.Log10(9), 95.4, 0.05)
-	near(t, "constant for the radius 1/8", 8.0/3*math.Sqrt(math.Log(17)), 4.49, 5e-3)
+	near(t, "constant for the radius 1/8", 8.0/3*math.Sqrt(math.Log(17)), 4.4885, 5e-4)
 	near(t, "constant of the theorem", 4*math.Sqrt(2/math.Pi), 3.19, 5e-3)
 	near(t, "arc sine", 2/math.Pi*math.Asin(1/(2*math.Sqrt2)), 0.23, 5e-3)
 }
