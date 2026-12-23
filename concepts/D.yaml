@@ -5832,7 +5832,7 @@
 - id: triangle-removal-lemma
   term:
     en: triangle removal lemma
-    vi: bổ đề loại bỏ tam giác
+    vi: bổ đề xóa bỏ tam giác
   home: D7/05-counting-removal/02-rmvl-triangle-removal
   prerequisites: [szemeredi-regularity-lemma, edit-distance-graphs]
 - id: ruzsa-szemeredi-theorem
@@ -5844,7 +5844,7 @@
 - id: corners-theorem
   term:
     en: corners theorem
-    vi: định lý về góc
+    vi: định lý về các góc
   home: D7/05-counting-removal/04-rmvl-corners
   prerequisites: [triangle-removal-lemma]
 - id: embedding-lemma
@@ -5862,21 +5862,21 @@
 - id: graph-removal-lemma
   term:
     en: graph removal lemma
-    vi: bổ đề loại bỏ đồ thị
+    vi: bổ đề xóa bỏ đồ thị
   home: D7/05-counting-removal/05-rmvl-graph-removal
   prerequisites: [counting-lemma, triangle-removal-lemma]
 - id: color-critical-graph
   term:
     en: color-critical graph
-    vi: đồ thị tới hạn theo màu
+    vi: đồ thị có cạnh tới hạn
   forms:
     en: [color-critical graphs]
-    vi: [các đồ thị tới hạn theo màu]
+    vi: [các đồ thị có cạnh tới hạn]
   home: D7/05-counting-removal/07-rmvl-critical
   prerequisites: [chromatic-number, turan-stability-theorem]
 - id: property-testing
   term:
     en: property testing
-    vi: kiểm định tính chất
+    vi: kiểm tra tính chất
   home: D7/05-counting-removal/08-rmvl-testing
   prerequisites: [randomized-algorithm, edit-distance-graphs, triangle-removal-lemma]

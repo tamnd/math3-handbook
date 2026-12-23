@@ -138,7 +138,7 @@ The function `CornerFree` in `examples/D7/removal` looks for the smallest set of
 | $c(n)$ | 1 | 3 | 7 | 11 | 17 | 22 |
 | $c^*(n)$ | 1 | 3 | 6 | 10 | 14 | 20 |
 
-The quotients $c(n)/n^2$ are 1, 0.75, 0.778, 0.688, 0.68 and 0.611. They do not decrease at each step: the value rises from $n = 2$ to $n = 3$. An optimal set for $n = 4$ need not be the set of the figure, but it has 11 points and misses exactly one point in each of the five corners of @ex:rmvl-grid-four. The one point outside these corners, $(4, 4)$, is always in an optimal set.
+The quotients $c(n)/n^2$ are 1, 0.75, 0.778, 0.688, 0.68 and 0.611. They do not decrease at each step: the value rises from $n = 2$ to $n = 3$. An optimal set for $n = 4$ need not be the set of the figure, but it has 11 points and misses exactly one point in each of the five corners of @ex:rmvl-grid-four. The one point outside these corners, $(4, 4)$, is in every optimal set.
 :::
 
 ::: solution exr:rmvl-lean-five

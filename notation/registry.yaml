@@ -3519,6 +3519,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: P8/08-gaussian-comparison
+        meaning: 'the canonical metric of a Gaussian process X, the L^2 norm of X_s - X_t'
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -3994,6 +3996,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: P8/08-gaussian-comparison
+        meaning: the Gaussian width of a set T, as w(T)
       - meaning: the weight of a formula in the calculus G4ip, a count of its symbols with each conjunction counted twice
         scope: F7/04-cut-elimination
       - scope: C5/09-spectral-clustering
