@@ -10828,6 +10828,8 @@ symbols:
     local:
       - scope: G12/05-haar-measure
         meaning: 'the integral f^H of a function f on a group G over the cosets gH of a closed subgroup H'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
   # A8 Representations of Finite Groups, Chapter 9
   - latex: 'S^\lambda'
     meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
@@ -14134,12 +14136,6 @@ symbols:
   - latex: 'M_k(.)'
     meaning: 'the mean of |tr g|^{2k} over the unitary group U(n), as M_k(n)'
     volume: G12
-  - latex: 'f^\lambda'
-    meaning: 'the number of paths from the empty diagram to \lambda in Young''s lattice'
-    volume: A8
-    local:
-      - scope: G12/09-weyl-formulas
-        meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
