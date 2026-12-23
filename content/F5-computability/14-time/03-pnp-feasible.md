@@ -44,6 +44,9 @@ A c.e. set asks for some $y$ in a decidable relation (@thm:cenum-equivalent-form
 A *verifier* for $A \subseteq \{ 0, 1 \}^*$ is a machine $V$ with a polynomial $p$. It decides a set of words $x \# y$ in polynomial time, and $x \in A$ exactly when $V$ answers $1$ on $x \# y$ for some $y \in \{ 0, 1 \}^*$ with $|y| \le p(|x|)$. NP is the class of the sets with a verifier, and coNP the class of their complements. $A \le_p B$ if a function $f$ computable in polynomial time has $f(x) \in B$ exactly when $x \in A$. A set $B \in \mathrm{NP}$ is *NP-complete* if $A \le_p B$ for every $A \in \mathrm{NP}$, and coNP-complete sets are defined in the same way.
 :::
 
+::: lean def:pnp-np
+:::
+
 ::: proposition prop:pnp-np-sigma-one (NP is bounded $\Sigma_1$) {lean="none: the proof is long and is left to a later pass"}
 For $A \subseteq \{ 0, 1 \}^*$ these are equivalent.
 

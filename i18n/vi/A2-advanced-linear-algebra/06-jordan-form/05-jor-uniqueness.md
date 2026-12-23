@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất và sự đồng dạng
 source: content/A2-advanced-linear-algebra/06-jordan-form/05-jor-uniqueness.md
-source_hash: "c18ba1ae"
+source_hash: "9132e07a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ và số khối có cỡ đúng bằng $k$ là $r_{k-1}(\lambda) - 2 r_k(\lambda
 
 ::: proof
 Ma trận $(J - \lambda I)^k$ là chéo khối, với các khối $J_{k_j}(\mu_j - \lambda)^k$. Hạng của nó là tổng các hạng của chúng. Nếu $\mu_j \neq \lambda$, khối khả nghịch, và hạng của nó là $k_j$ với mọi $k$. Nếu $\mu_j = \lambda$, khối là $N_{k_j}^k$, đưa $e_i$ tới $e_{i-k}$ với $i > k$ và tới $0$ với $i \leq k$. Vậy hạng của nó là $\max(k_j - k, 0)$. Trong hiệu $r_{k-1}(\lambda) - r_k(\lambda)$, các khối khả nghịch triệt tiêu nhau. Một khối với $\mu_j = \lambda$ đóng góp $\max(k_j - k + 1, 0) - \max(k_j - k, 0)$, bằng $1$ nếu $k_j \geq k$ và bằng $0$ nếu không. Điều này chứng minh công thức thứ nhất. Công thức thứ hai là công thức thứ nhất với $k$ trừ đi công thức thứ nhất với $k + 1$.
+:::
+
+::: lean thm:jor-uniqueness
 :::
 
 Với một $N$ lũy linh, định lý nói lại điều mà @prop:jor-dot-rows nói: hàng $k$ của biểu đồ điểm có $r_{k-1} - r_k$ điểm. Dãy hạng $r_0(\lambda), r_1(\lambda), \dots$ giảm dần, và dừng tại $n - a_\lambda$, trong đó $a_\lambda$ là bội đại số của $\lambda$. Các hiệu của nó cũng giảm dần, vì số khối có cỡ ít nhất $k$ giảm dần theo $k$.

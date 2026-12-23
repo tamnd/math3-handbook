@@ -1,7 +1,7 @@
 ---
 title: Dịch bệnh như các quá trình phân nhánh
 source: content/P4-stochastic-processes/08-branching-processes/07-brp-epidemics.md
-source_hash: "7f005a3e"
+source_hash: "38c15667"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một người bị nhiễm bệnh đến một thị trấn. Hoặc bệnh sớ
 
 ::: definition def:brp-reed-frost (Mô hình Reed-Frost)
 Cho $n \ge 1$ và $0 \le p \le 1$. Trong **mô hình Reed-Frost**, thế hệ 0 gồm một người đang nhiễm, và $n$ người khác là dễ nhiễm. Mỗi người đang nhiễm lây nhiễm cho mỗi người dễ nhiễm với xác suất $p$, độc lập với mọi cặp khác. Những người mới bị nhiễm là những người đang nhiễm của thế hệ tiếp theo, còn những người của thế hệ cũ thì miễn dịch. Dịch bệnh kết thúc khi một thế hệ không có người đang nhiễm nào. Quy mô cuối cùng $T$ của nó là tổng số người bị nhiễm, kể cả người đầu tiên.
+:::
+
+::: lean def:brp-reed-frost
 :::
 
 Nếu có $i$ người đang nhiễm thì một người dễ nhiễm thoát được với xác suất $(1 - p)^i$. Chương trình dùng điều này.
@@ -36,8 +39,14 @@ func ReedFrost(n int, p float64, rng *rand.Rand) int {
 ```
 :::
 
+::: lean alg:brp-reed-frost
+:::
+
 ::: definition def:brp-reproduction (Số sinh sản cơ bản)
 Ta gọi số người trung bình mà một người đang nhiễm lây nhiễm, khi mọi người khác đều dễ nhiễm, là **số sinh sản cơ bản** $R_0$. Trong mô hình Reed-Frost, $R_0 = np$.
+:::
+
+::: lean def:brp-reproduction
 :::
 
 @fig:brp-epidemic cho thấy quy mô cuối cùng của 10 000 dịch bệnh mô phỏng với $n = 1000$. Với $R_0 = 0.8$, khoảng 97 phần trăm có nhiều nhất 25 ca, và dịch lớn nhất có 167 ca. Với $R_0 = 2$, một dịch bệnh hoặc ở dưới 25 ca, hoặc lây nhiễm cho khoảng 800 người. Không có gì nằm ở giữa.

@@ -60,6 +60,9 @@ func Irregular(p int64) []int64 {
 ```
 :::
 
+::: lean alg:cyfd-irregular
+:::
+
 The time is proportional to $p^2$. This is good enough for all $p$ up to some thousands.
 
 ::: example ex:cyfd-irregular (Irregular primes below 200)

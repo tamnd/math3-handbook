@@ -1,7 +1,7 @@
 ---
 title: "Phức Koszul của một dãy"
 source: content/A10-homological-algebra/05-ext-tor/06-exto-koszul.md
-source_hash: "1c580cbf"
+source_hash: "b6ca144c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Mỗi $x_i$ tác động như $0$ trên mọi môđun đồng điều. Thật v�
 
 Một dãy $x_1, \dots, x_n$ là *chính quy* trên $M$ khi với mỗi $i$ phép nhân với $x_i$ là đơn ánh trên $M/(x_1, \dots, x_{i-1})M$. Ví dụ, các biến của $R = k[x_1, \dots, x_n]$ là chính quy trên $R$, vì $R/(x_1, \dots, x_{i-1})$ là một vành đa thức theo các biến còn lại.
 
-::: lemma lem:exto-koszul-step (Thêm một phần tử)
+::: lemma lem:exto-koszul-step (Thêm một phần tử) {lean="none: phát biểu dùng phức Koszul như một giải thức, mà Mathlib không có"}
 Cho $C$ là một phức các $R$-môđun và $y \in R$. Với mọi $i$ có một dãy khớp
 $$ 0 \to H_i(C)/yH_i(C) \to H_i(K(y) \otimes_R C) \to \{h \in H_{i-1}(C) : yh = 0\} \to 0 . $$ {#eq:exto-koszul-step}
 :::
@@ -39,7 +39,7 @@ $$ 0 \to H_i(C)/yH_i(C) \to H_i(K(y) \otimes_R C) \to \{h \in H_{i-1}(C) : yh = 
 Bậc $0$ của $K(y)$ là một phức con. Vậy $C$ là một phức con của $K(y) \otimes_R C$, và thương là $C[1]$. Cho $c \in C$ là một chu trình, và cho $e$ là phần tử sinh của $K(y)$ ở bậc $-1$. Phần tử $e \otimes c$ nâng $c$, và $d(e \otimes c) = yc$. Vậy ánh xạ nối $H_{i-1}(C) \to H_{i-1}(C)$ là phép nhân với $y$ (@prop:lexh-delta-formula). Dãy khớp dài cho điều cần chứng minh.
 :::
 
-::: theorem thm:exto-koszul-regular (Phức Koszul của một dãy chính quy)
+::: theorem thm:exto-koszul-regular (Phức Koszul của một dãy chính quy) {lean="none: chứng minh cần tính khớp của phức Koszul của một dãy chính quy, mà Mathlib không có"}
 Cho $x_1, \dots, x_n$ là chính quy trên $M$. Khi đó $H_i(x_1, \dots, x_n; M) = 0$ với $i > 0$. Với $M = R$ phức $K(x_1, \dots, x_n)$ là một giải thức tự do của $R/(x_1, \dots, x_n)$.
 :::
 
@@ -49,7 +49,7 @@ Ta dùng quy nạp theo $n$. Với $n = 0$ phức là $M$ ở bậc $0$. Cho $C 
 
 Phức Koszul không thấy thứ tự của dãy, nhưng điều kiện chính quy thì thấy. Vậy mệnh đề đảo của định lý là sai nói chung (@exr:exto-order).
 
-::: corollary cor:exto-koszul-tor (Tor và Ext của trường trên vành đa thức)
+::: corollary cor:exto-koszul-tor (Tor và Ext của trường trên vành đa thức) {lean="none: phát biểu dùng phức Koszul như một giải thức, mà Mathlib không có"}
 Cho $k$ là một trường và $S = k[x_1, \dots, x_n]$, và cho các biến tác động lên $k$ như $0$.
 
 1. $\operatorname{Tor}_i^S(k, M) \cong H_i(x_1, \dots, x_n; M)$ với mọi $S$-môđun $M$, và nhóm này là $0$ với $i > n$.

@@ -1,7 +1,7 @@
 ---
 title: Liên thông Galois
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "ae4fe416"
+source_hash: "6005b05c"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Phần 4 của @prop:adj-galois-closure là một thuật toán. Với các tậ
 3. | nếu có $y \in T_x$ với $\ell \not\le y$, dừng: $T_x$ không có phần tử nhỏ nhất và không có liên hợp dưới
 4. | đặt $F(x) = \ell$
 5. kiểm tra @eq:adj-galois với mọi $x$ và $y$; nếu nó không đúng thì $G$ không đơn điệu và không có liên hợp dưới
+:::
+
+::: lean alg:adj-galois
 :::
 
 Bước 2 duyệt qua $Q$ một lần và giữ một ứng viên. Nếu $T_x$ có phần tử nhỏ nhất thì ứng viên trở thành phần tử này khi vòng lặp gặp nó, và sau đó không đổi. Bước 3 kiểm tra rằng ứng viên nằm dưới mọi phần tử của $T_x$. Mỗi bước tốn $O(|Q|)$ phép so sánh cho mỗi $x$, và bước 5 tốn $O(|P| \, |Q|)$, nên cả thuật toán tốn thời gian $O(|P| \, |Q|)$. Đây là vòng lặp.

@@ -29,6 +29,9 @@ Let $X$ have a continuous law that is symmetric about 0, and $t \ge 0$. Symmetry
 Let $D_k$ be the index of the value whose size has rank $k$, and $B_k = 1$ when $X_{D_k} > 0$. The indices $D_k$ depend only on the sizes, so given the sizes, $B_1, \dots, B_n$ are independent fair coins. Their law does not depend on the sizes, so they are independent fair coins without the condition too. Now $W^+ = \sum_k k B_k$. The generating function of $k B_k$ is $\frac{1 + z^k}{2}$, and the generating function of a sum of independent terms is the product (@thm:pgf-sum-independent). Replacing each $B_k$ with $1 - B_k$ keeps the law and maps $W^+$ to $\frac{n(n+1)}{2} - W^+$, which gives the symmetry.
 :::
 
+::: lean thm:perm-signed-rank-null
+:::
+
 The law is free of the symmetric law of the data. Expanding the product gives it: the coefficient of $z^w$ counts the subsets of $\{1, \dots, n\}$ with sum $w$. For $n = 3$, $(1 + z)(1 + z^2)(1 + z^3) = 1 + z + z^2 + 2z^3 + z^4 + z^5 + z^6$, so $P(W^+ = 3) = \frac{2}{8}$.
 
 ::: proposition prop:perm-signed-rank-moments (Mean and variance)
@@ -37,6 +40,9 @@ Under $H_0$, $E W^+ = \frac{n(n+1)}{4}$ and $\operatorname{Var} W^+ = \frac{n(n+
 
 ::: proof
 By @thm:perm-signed-rank-null, $E W^+ = \sum_k \frac k2 = \frac{n(n+1)}{4}$, and by independence $\operatorname{Var} W^+ = \sum_k \frac{k^2}{4} = \frac{n(n+1)(2n+1)}{24}$.
+:::
+
+::: lean prop:perm-signed-rank-moments
 :::
 
 For larger $n$, $W^+$ is close to normal with these moments. The product form gives an exact algorithm, which multiplies in one factor $1 + z^k$ at a time.
@@ -86,6 +92,9 @@ With no ties among the sizes, $W^+$ is the number of positive Walsh averages.
 
 ::: proof
 A Walsh average $\frac{X_i + X_j}{2}$ is positive when the value with the larger size is positive. A positive $X_j$ whose size has the rank $r$ is the larger in size in exactly $r$ pairs $\{i, j\}$, counting the pair with $i = j$. Summing over the positive values gives $W^+$.
+:::
+
+::: lean lem:perm-walsh
 :::
 
 So the test of $H_0 : \theta = \theta_0$ uses the number of Walsh averages above $\theta_0$. Under the hypothesis this number has its centre at half the averages. The value of $\theta_0$ that puts half the Walsh averages on each side is their median.

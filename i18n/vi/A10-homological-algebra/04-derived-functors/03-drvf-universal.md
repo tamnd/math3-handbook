@@ -1,7 +1,7 @@
 ---
 title: "Các delta-hàm tử phổ dụng"
 source: content/A10-homological-algebra/04-derived-functors/03-drvf-universal.md
-source_hash: "3cdd32b9"
+source_hash: "968150ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Nhóm $T^1(A)$ của @sec:drvf-opening đến từ một công thức, và $R^1$ của hàm tử lấy phần tử bất biến đến từ một giải thức nội xạ. Cả hai nhận các phần tử bị mất. Để so sánh chúng, ta dùng điều mà chúng có chung: một dãy khớp dài.
 
-::: definition def:drvf-delta-functor (Delta-hàm tử)
+::: definition def:drvf-delta-functor (Delta-hàm tử) {lean="none: Mathlib không có các delta-hàm tử và tính phổ dụng của chúng"}
 Một **$\delta$-hàm tử** $T$ từ $\mathcal{A}$ đến $\mathcal{B}$ gồm các hàm tử cộng tính $T^i\colon \mathcal{A} \to \mathcal{B}$ với $i \geq 0$ và một cấu xạ $\delta\colon T^i(C) \to T^{i+1}(A)$ với mỗi $i$ và mỗi dãy khớp ngắn $0 \to A \to B \to C \to 0$, sao cho:
 
 1. dãy $0 \to T^0(A) \to T^0(B) \to T^0(C) \xrightarrow{\delta} T^1(A) \to T^1(B) \to \cdots$ là khớp;
@@ -21,13 +21,13 @@ Một cấu xạ $T \to S$ của các $\delta$-hàm tử là một họ các ph�
 
 Vậy $T^0$ khớp trái. Nếu hai $\delta$-hàm tử phổ dụng có các hàm tử $T^0$ đẳng cấu, thì chúng đẳng cấu, qua đúng một đẳng cấu mở rộng đẳng cấu đã cho. Theo @thm:drvf-long-exact, các hàm tử $R^iF$ lập thành một $\delta$-hàm tử. Ta muốn thấy rằng nó là phổ dụng, và ta muốn một phép kiểm tra cho các $\delta$-hàm tử khác.
 
-::: definition def:drvf-effaceable (Hàm tử xóa được)
+::: definition def:drvf-effaceable (Hàm tử xóa được) {lean="none: định nghĩa dùng các delta-hàm tử và tính phổ dụng của chúng, mà Mathlib không có"}
 Một hàm tử cộng tính $T\colon \mathcal{A} \to \mathcal{B}$ là một **hàm tử xóa được** khi với mọi vật $A$ có một đơn cấu $u\colon A \to B$ với $T(u) = 0$.
 :::
 
 Từ này nói rằng mỗi phần tử của $T(A)$ bị xóa đi trong một vật lớn hơn. Nếu $T(I) = 0$ với mọi vật nội xạ $I$ và $\mathcal{A}$ có đủ vật nội xạ, thì $T$ là xóa được. Vậy mỗi $R^iF$ với $i > 0$ là xóa được.
 
-::: theorem thm:drvf-universal (Các delta-hàm tử xóa được là phổ dụng)
+::: theorem thm:drvf-universal (Các delta-hàm tử xóa được là phổ dụng) {lean="none: phát biểu dùng các delta-hàm tử và tính phổ dụng của chúng, mà Mathlib không có"}
 Cho $T$ là một $\delta$-hàm tử từ $\mathcal{A}$ đến $\mathcal{B}$. Nếu $T^i$ là xóa được với mọi $i > 0$, thì $T$ là phổ dụng.
 :::
 
@@ -49,7 +49,7 @@ Vì $\delta_w$ là toàn cấu, $g_{u'} T^{i+1}(a) = S^{i+1}(a) g_w$. Cùng phé
 Một bước của chứng minh. Hàng trên là khớp và kết thúc bằng $0$, vì $T^{i+1}(u) = 0$. Vậy một lớp trong $T^{i+1}(A)$ đến từ $T^i(C)$, nơi $f^i$ đã biết, và mũi tên có màu được xác định.
 :::
 
-::: corollary cor:drvf-universal (Các hàm tử dẫn xuất qua các tính chất của chúng)
+::: corollary cor:drvf-universal (Các hàm tử dẫn xuất qua các tính chất của chúng) {lean="none: phát biểu dùng các delta-hàm tử và tính phổ dụng của chúng, mà Mathlib không có"}
 Cho $\mathcal{A}$ có đủ vật nội xạ và cho $F\colon \mathcal{A} \to \mathcal{B}$ khớp trái. Các hàm tử $R^iF$ cùng các cấu xạ $\delta$ lập thành một $\delta$-hàm tử phổ dụng. Một $\delta$-hàm tử $T$ với $T^0 \cong F$ và với $T^i$ xóa được với mọi $i > 0$ đẳng cấu với nó, qua đúng một đẳng cấu mở rộng $T^0 \cong F$.
 :::
 

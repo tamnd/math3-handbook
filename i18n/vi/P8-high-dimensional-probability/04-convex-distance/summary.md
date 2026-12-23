@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/P8-high-dimensional-probability/04-convex-distance/summary.md
-source_hash: "035a0a40"
+source_hash: "64cb65bd"
 translator: agent
 reviewed_by: ""
 ---

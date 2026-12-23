@@ -12,6 +12,9 @@ $$ \hat x(\omega) = \sum_{n \in \mathbb{Z}} x[n]\, e^{-in\omega}, \qquad \omega 
 For $x \in \ell^2$ we use the same formula, where the sum is the limit in $L^2$ over a period of the sums over $\lvert n \rvert \le N$. Then $\hat x$ is determined only outside a null set. The **frequency response** of a filter with the impulse response $h \in \ell^1$ or $h \in \ell^2$ is the function $\hat h$.
 :::
 
+::: lean def:ltis-frequency-response
+:::
+
 For $x \in \ell^1$ the series converges uniformly by the M-test (@thm:weierstrass-m-test), so $\hat x$ is continuous, and $\lvert \hat x(\omega) \rvert \le \lVert x \rVert_1$. The function has the period $2\pi$, so the interval $[-\pi, \pi]$ contains everything, and the fastest tone has $\omega = \pi$.
 
 The transform is the Fourier series of N8 with the sign of the exponent reversed: $x[n]$ is the [[fourier-coefficient]] of $\hat x$ with the index $-n$. So
@@ -32,6 +35,9 @@ For $\omega \in \mathbb{R}$ let $e_\omega[n] = e^{i\omega n}$, and let $h \in \e
 (b) If $x \ne 0$ is bounded and $Sx = \lambda x$ with $\lambda \in \mathbb{C}$, then $\lambda = e^{-i\omega}$ and $x = c\, e_\omega$ for some $\omega \in \mathbb{R}$ and $c \ne 0$.
 
 (c) If $h$ is real, then $\hat h(-\omega) = \overline{\hat h(\omega)}$. Write $\hat h(\omega) = \lvert \hat h(\omega) \rvert\, e^{i\theta}$. The input $\cos \omega n$ gives the output $\lvert \hat h(\omega) \rvert \cos(\omega n + \theta)$.
+:::
+
+::: lean prop:ltis-eigenvectors
 :::
 
 Part (a) is one line: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors asks for the other two parts. So all stable filters share the tones as eigenvectors, and the eigenvalues form the frequency response. The finite case is @prop:fagr-circulant. On $\ell^2$ the shift has no eigenvectors, because $e_\omega$ has infinite energy.

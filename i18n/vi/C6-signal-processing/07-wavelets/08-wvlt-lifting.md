@@ -1,7 +1,7 @@
 ---
 title: "Tính đối xứng và sơ đồ nâng"
 source: content/C6-signal-processing/07-wavelets/08-wvlt-lifting.md
-source_hash: "b1fe840c"
+source_hash: "face5edb"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ d = o - P(e) , \qquad s = e + U(d) . $$ {#eq:wvlt-lifting}
 Cho $P$ và $U$ là các ánh xạ bất kỳ từ tập mọi dãy vào chính nó. Khi đó $x \mapsto (s, d)$ trong @eq:wvlt-lifting là đơn ánh và toàn ánh, với nghịch đảo
 $$ e = s - U(d) , \qquad o = d + P(e) . $$ {#eq:wvlt-lifting-back}
 Nếu $P$ và $U$ đưa các dãy số nguyên đến các dãy số nguyên, thì ánh xạ này cũng là đơn ánh và toàn ánh giữa các dãy số nguyên.
+:::
+
+::: lean prop:wvlt-lifting
 :::
 
 Chứng minh như sau: mỗi bước được hoàn tác bằng chính bước đó với dấu ngược lại, vì nó chỉ thay đổi một nửa dữ liệu bằng một hàm của nửa kia (@exr:wvlt-lifting). Đây là **sơ đồ nâng** của Sweldens. Các ánh xạ $P$ và $U$ không nhất thiết tuyến tính, nên chúng có thể chứa phép làm tròn.

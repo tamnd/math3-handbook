@@ -1,7 +1,7 @@
 ---
 title: "Đổi tốc độ lấy mẫu"
 source: content/C6-signal-processing/02-sampling/09-smpl-rate.md
-source_hash: "26ae1b4c"
+source_hash: "6453c78d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Lấy tín hiệu có các giá trị $3, 5, 4, 8, 13, 11, 7, 5$ tại $n = 0, \
 
 ::: definition def:smpl-resampling (Giảm mẫu và tăng mẫu)
 Cho $M \ge 1$ là một số nguyên và $x$ là một tín hiệu. **Giảm mẫu** theo $M$ cho tín hiệu $(\downarrow_M x)[n] = x[Mn]$. **Tăng mẫu** theo $M$ cho tín hiệu $\uparrow_M x$ với $(\uparrow_M x)[Mn] = x[n]$, và với giá trị $0$ tại mọi thời điểm không chia hết cho $M$.
+:::
+
+::: lean def:smpl-resampling
 :::
 
 Cả hai ánh xạ đều tuyến tính, nhưng chúng không bất biến theo thời gian khi $M \ge 2$ (@def:ltis-lti). Nếu bạn dời $x$ đi một bước, $\downarrow_2 x$ nhận nửa kia của các giá trị. Tích chập $h * x$ trong mệnh đề tiếp theo là tích chập của @def:ltis-convolution.

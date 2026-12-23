@@ -1,7 +1,7 @@
 ---
 title: Tính toán với tiền bó
 source: content/F6-category-theory/04-yoneda/07-yon-compute.md
-source_hash: "ff89facc"
+source_hash: "63e15884"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Hàm `Check` kiểm tra các luật của @def:yon-presheaf trên các bảng. H
 2. | kiểm tra rằng $F(f)$ có đúng một phần tử của bảng cho mỗi phần tử của $F(y)$, với giá trị trong $F(x)$
 3. với mỗi vật $x$, kiểm tra rằng $F(1_x)$ là ánh xạ đồng nhất
 4. với mỗi cặp hợp thành được $f$, $g$, kiểm tra $F(g \circ f)(i) = F(f)(F(g)(i))$ với mỗi $i$
+:::
+
+::: lean alg:yon-presheaves
 :::
 
 ```go file=examples/F6/yoneda/yoneda.go region=presheaf
@@ -65,6 +68,9 @@ Hàm `Yoneda` dựng phép biến đổi $\alpha^e$ của @thm:yon-lemma từ m�
 3. | | biến $h$ thành $F(h)(e)$
 :::
 
+::: lean alg:yon-nat
+:::
+
 ```go file=examples/F6/yoneda/yoneda.go region=yoneda
 for y := 0; y < C.Objects; y++ {
     alpha[y] = []int{}
@@ -85,6 +91,9 @@ Hàm `Elements` dựng phạm trù của @def:yon-elements. Mỗi cấu xạ $f 
 2. với mỗi vật $(x, i)$ và mỗi cấu xạ $f \colon y \to x$ của $\mathcal{C}$
 3. | thêm một cấu xạ $(y, F(f)(i)) \to (x, i)$ nằm trên $f$
 4. hợp thành của các cấu xạ nằm trên $g$ và $f$ là cấu xạ nằm trên $g \circ f$ có đích là đích của $g$
+:::
+
+::: lean alg:yon-elements
 :::
 
 ```go file=examples/F6/yoneda/yoneda.go region=elements

@@ -26,6 +26,9 @@ $$ P(Y = j \mid x) = \int_0^1 \binom mj p^j (1-p)^{m-j} \frac{p^{a-1}(1-p)^{b-1}
 since the integral of $p^{a+j-1}(1-p)^{b+m-j-1}$ is $\mathrm{B}(a + j, b + m - j)$. Given $p$, $Y$ has the mean $mp$ and the variance $mp(1-p)$. By the tower rule, $E(Y \mid x) = m E(p \mid x) = \frac{ma}{a+b}$. By the law of total variance, $\operatorname{Var}(Y \mid x) = m E(p(1-p) \mid x) + m^2 \operatorname{Var}(p \mid x)$. With $E(p(1-p)) = \frac{ab}{(a+b)(a+b+1)}$ and $\operatorname{Var} p = \frac{ab}{(a+b)^2(a+b+1)}$, this is the stated variance.
 :::
 
+::: lean prop:conj-beta-binomial-predictive
+:::
+
 The variance has the factor $\frac{a+b+m}{a+b+1} > 1$ compared with a binomial law with $p = \frac{a}{a+b}$. The extra spread comes from the uncertainty about $p$. As $a + b \to \infty$ with a fixed mean, the factor tends to 1, and the predictive law tends to the binomial law.
 
 ::: example ex:conj-next-seeds (The next ten seeds)

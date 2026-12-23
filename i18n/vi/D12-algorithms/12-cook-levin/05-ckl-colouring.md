@@ -1,7 +1,7 @@
 ---
 title: "Tô màu với ba màu"
 source: content/D12-algorithms/12-cook-levin/05-ckl-colouring.md
-source_hash: "4a0f2cf5"
+source_hash: "bba2bff6"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Lấy một phép tô màu với ba màu của $T$, $F$ và $B$.
 ::: proof
 1. Các đỉnh $p$ và $q$ được nối với $a$ và $b$, nên không đỉnh nào trong hai đỉnh đó có màu của $F$. Chúng khác màu nhau, nên chúng có màu của $T$ và $B$, và $r$ có màu thứ ba, màu của $F$.
 2. Nếu $a$ có màu của $T$, cho $p$ màu của $F$, $q$ màu của $B$ và $r$ màu của $T$. Cạnh $bq$ không vi phạm, vì $b$ không có màu $B$. Nếu $b$ có màu của $T$, đổi vai trò của $p$ và $q$.
+:::
+
+::: lean lem:ckl-or-gadget
 :::
 
 ## Phép quy dẫn

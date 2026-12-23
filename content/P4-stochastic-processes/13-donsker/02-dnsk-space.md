@@ -43,6 +43,9 @@ $$ \lvert \mathbb{E} f(X_n) - \mathbb{E} f(Y_n) \rvert \le L \varepsilon + 2c \,
 So the upper limit of the left side is at most $L \varepsilon$ for each $\varepsilon$, and it is $0$. Hence $\mathbb{E} f(Y_n) \to \mathbb{E} f(X)$ for each bounded Lipschitz $f$. This is part 2 of @thm:wconv-portmanteau.
 :::
 
+::: lean lem:dnsk-close
+:::
+
 ::: check chk:dnsk-space
 1. Is the set $\{x \in C[0, 1] : x(t) \le 1 \text{ for all } t\}$ closed? Which inequality does weak convergence give for its probabilities?
 2. Is the functional $x \mapsto \int_0^1 x(t)^2 \, dt$ continuous on $C[0, 1]$?

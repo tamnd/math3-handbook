@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn của một iđêan"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/03-idfn-norm.md
-source_hash: "2940edfb"
+source_hash: "341a5dd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chuẩn $\operatorname{N}(\alpha)$ đo độ lớn của một số và có tín
 
 ::: definition def:idfn-norm (Chuẩn của iđêan)
 Ta gọi **chuẩn của iđêan** $\mathfrak{a} \neq 0$ của $\mathcal{O}_K$ là số $\operatorname{N}\mathfrak{a}$ các phần tử của $\mathcal{O}_K/\mathfrak{a}$.
+:::
+
+::: lean def:idfn-norm
 :::
 
 Nó hữu hạn theo @cor:nfld-ideal-rank. Chẳng hạn $\operatorname{N}\mathfrak{p} = p^f$ trong @prop:idfn-primes, và $\operatorname{N}\mathfrak{a} = 1$ chỉ khi $\mathfrak{a} = \mathcal{O}_K$. @fig:idfn-norm vẽ một iđêan có chuẩn $6$.
@@ -32,6 +35,9 @@ Hơn nữa có một cơ sở nguyên $\eta_1, \dots, \eta_n$ và các số nguy
 Trong các tọa độ của cơ sở $\omega_j$, iđêan $\mathfrak{a}$ là nhóm con của $\mathbb{Z}^n$ mà các hàng của ma trận sinh ra. Nó có chỉ số hữu hạn, nên định thức khác $0$. Theo A3, @prop:fab-index-det, chỉ số là giá trị tuyệt đối của định thức. Phần thứ hai là A4, @prop:snf-stacked và @cor:snf-quotient-of-stacked, với $r = n$, vì $\mathfrak{a}$ có hạng $n$ (@cor:nfld-ideal-rank).
 :::
 
+::: lean prop:idfn-norm-determinant
+:::
+
 ::: proposition prop:idfn-norm-principal (Chuẩn của một iđêan chính)
 Với mọi phần tử khác không $\alpha \in \mathcal{O}_K$, $\operatorname{N}(\alpha\mathcal{O}_K) = \lvert \operatorname{N}(\alpha) \rvert$.
 :::
@@ -40,12 +46,18 @@ Với mọi phần tử khác không $\alpha \in \mathcal{O}_K$, $\operatorname{
 Các số $\alpha\omega_1, \dots, \alpha\omega_n$ là một cơ sở của $\alpha\mathcal{O}_K$. Các tọa độ của chúng tạo thành ma trận của ánh xạ $x \mapsto \alpha x$ trong cơ sở $\omega_1, \dots, \omega_n$, hoặc chuyển vị của nó. Định thức của ma trận này là $\operatorname{N}(\alpha)$ theo A5, @def:fext-norm-trace. Bây giờ dùng @prop:idfn-norm-determinant.
 :::
 
+::: lean prop:idfn-norm-principal
+:::
+
 Vậy chuẩn của các iđêan mở rộng giá trị tuyệt đối của chuẩn của các số, như A5 đã báo trước. Nói riêng $\operatorname{N}(m\mathcal{O}_K) = m^n$ với một số nguyên dương $m$. Một phần tử sinh của $\mathfrak{a}$ là một phần tử của $\mathfrak{a}$ có chuẩn $\pm\operatorname{N}\mathfrak{a}$, và điều ngược lại cũng đúng. Nếu $\alpha \in \mathfrak{a}$ có chuẩn như vậy, thì $\alpha\mathcal{O}_K \subseteq \mathfrak{a}$ có cùng chỉ số trong $\mathcal{O}_K$, nên chúng bằng nhau. Ta dùng phép thử này nhiều lần. Trong $\mathbb{Z}[\sqrt{-26}]$ iđêan $\mathfrak{q}$ có chuẩn $3$ theo A7, @prop:dede-quadratic-primes. Và $a^2 + 26b^2 = 3$ không có nghiệm, nên $\mathfrak{q}$ không phải là iđêan chính.
 
 ## Chuẩn có tính nhân
 
 ::: theorem thm:idfn-norm-multiplicative (Chuẩn có tính nhân)
 Với mọi iđêan khác không $\mathfrak{a}$ và $\mathfrak{b}$ của $\mathcal{O}_K$, $\operatorname{N}(\mathfrak{a}\mathfrak{b}) = \operatorname{N}\mathfrak{a} \cdot \operatorname{N}\mathfrak{b}$.
+:::
+
+::: lean thm:idfn-norm-multiplicative
 :::
 
 A7, @lem:dede-norm, có một chứng minh xét từng nhân tử nguyên tố một. Chứng minh sau đây so sánh hai thương bằng một ánh xạ.
@@ -68,6 +80,9 @@ Chuẩn của $(\alpha, \beta)$ chia hết $\operatorname{N}(\alpha)$ và $\oper
 
 ::: proposition prop:idfn-finite (Chỉ có hữu hạn iđêan có chuẩn bị chặn)
 Với mọi $X > 0$ chỉ có hữu hạn iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ có $\operatorname{N}\mathfrak{a} \leq X$.
+:::
+
+::: lean prop:idfn-finite
 :::
 
 Chứng minh là @exr:idfn-finite. Lý do là $\mathfrak{a}$ chứa số $\operatorname{N}\mathfrak{a}$ (@exr:idfn-norm-inside). Với các số, phát biểu tương tự là sai: $\mathbb{Z}[\sqrt 2]$ có vô hạn phần tử khả nghịch, tất cả đều có chuẩn $\pm 1$.

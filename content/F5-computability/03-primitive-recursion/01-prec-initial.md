@@ -17,6 +17,9 @@ Let $l, k \ge 1$, let $g \colon \mathbb{N}^l \to \mathbb{N}$, and let $f_1, \dot
 $$ h(x) = g(f_1(x), \dots, f_l(x)). $$
 :::
 
+::: lean def:prec-initial
+:::
+
 For $l = 1$ this is the composition $g \circ f_1$ of F1. Each initial function is computed by a register program of a few lines, and @prop:rgm-macro composes programs. So every function built from the initial functions by composition is computable.
 
 ## What composition does

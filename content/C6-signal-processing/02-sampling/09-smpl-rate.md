@@ -12,6 +12,9 @@ Take the signal with the values $3, 5, 4, 8, 13, 11, 7, 5$ at $n = 0, \dots, 7$.
 Let $M \ge 1$ be an integer and $x$ a signal. **Downsampling** by $M$ gives the signal $(\downarrow_M x)[n] = x[Mn]$. **Upsampling** by $M$ gives the signal $\uparrow_M x$ with $(\uparrow_M x)[Mn] = x[n]$, and with the value $0$ at all times that $M$ does not divide.
 :::
 
+::: lean def:smpl-resampling
+:::
+
 Both maps are linear, but they are not time-invariant for $M \ge 2$ (@def:ltis-lti). If you move $x$ by one step, $\downarrow_2 x$ gets the other half of the values. The convolution $h * x$ in the next statement is that of @def:ltis-convolution.
 
 ::: proposition prop:smpl-resampling (Rules for a change of rate) {lean="none: the rules need the discrete time Fourier transform of l^1 signals as a function on the circle with its sums over the M branches, which the Lean files do not develop"}

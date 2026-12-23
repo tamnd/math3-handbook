@@ -1,7 +1,7 @@
 ---
 title: Kiểm định bootstrap
 source: content/P2-statistics/09-bootstrap/08-boot-tests.md
-source_hash: "89803bd7"
+source_hash: "2388f9e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ P_{H_0}(\hat p \le \alpha) = \frac{\lfloor \alpha(B + 1) \rfloor}{B + 1} \le 
 
 ::: proof
 Cho $R$ là hạng của $T$ tính từ trên xuống trong $B + 1$ giá trị: $R = 1 + \#\{b : T_b^* > T\}$. Với các giá trị phân biệt, $\#\{b : T_b^* \ge T\} = R - 1$, nên $\hat p = \frac{R}{B+1}$. Theo tính hoán đổi được, mỗi giá trị trong $B + 1$ giá trị có khả năng như nhau để giữ bất kỳ hạng nào, nên $R$ có phân phối đều trên $\{1, \dots, B + 1\}$. Do đó $P(\hat p \le \alpha) = P(R \le \alpha(B + 1)) = \frac{\lfloor \alpha(B+1) \rfloor}{B + 1}$.
+:::
+
+::: lean prop:boot-test-level
 :::
 
 Với $B = 999$ và $\alpha = 0.05$, mức đúng bằng $\frac{50}{1000} = 0.05$. Khi nào điều kiện này đúng? Nó đúng khi $T_1^*, \dots, T_B^*$ được rút từ phân phối chính xác của $T$ dưới $H_0$, độc lập với nhau và với dữ liệu. Phân phối đó được biết khi $H_0$ xác định phân phối của $T$. Kiểm định tính mũ ở @ex:boot-exponential-test là một trường hợp như vậy: $\frac{S}{\bar X}$ có cùng phân phối dưới mọi phân phối mũ, nên rút từ phân phối mũ đã khớp cho các bản lặp chính xác. Với kiểm định hai mẫu, $H_0$ để ngỏ hình dạng của hai phân phối, phân phối lấy mẫu lại chỉ là một ước lượng của một phân phối dưới $H_0$, và mức chỉ là xấp xỉ. Sai số của nó biến mất khi $m$ và $n$ tăng, vì các lý do ở Mục 5.

@@ -116,6 +116,9 @@ and costs $8n - 7$ flops.
 The recurrences for $m_i$ and $u_i$ are step $i - 1$ of elimination: only one multiplier is nonzero, and only the diagonal entry of the next row changes. The recurrence for $y_i$ is forward substitution with the unit bidiagonal $L$, and the last line is back substitution with the bidiagonal $U$. The forward sweep costs one division, two multiplications and two subtractions for each $i \ge 2$, so $5(n - 1)$ flops. The back sweep costs $1 + 3(n - 1)$. The total is $8(n - 1) + 1 = 8n - 7$.
 :::
 
+::: lean prop:dls-thomas
+:::
+
 The solve of a tridiagonal system by these recurrences is called the **Thomas algorithm**. The Go function `Thomas` overwrites a copy of $d$ by $y$ and then by $x$:
 
 ```go file=examples/C1/linsys/linsys.go region=thomas

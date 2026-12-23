@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng afin hữu hạn
 source: content/G2-classical-geometry/01-hilbert-axioms/07-hax-finite-models.md
-source_hash: "17e531ee"
+source_hash: "c057391d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mô hình bốn điểm của @sec:hax-incidence thỏa mãn các tiên đề li
 
 ::: definition def:hax-affine-plane (Mặt phẳng afin hữu hạn)
 Một mặt phẳng afin là một hình học liên thuộc trong đó, với mỗi đường thẳng $\ell$ và mỗi điểm $P$ không nằm trên $\ell$, có đúng một đường thẳng đi qua $P$ song song với $\ell$. Một **mặt phẳng afin hữu hạn** là một mặt phẳng afin có hữu hạn điểm.
+:::
+
+::: lean def:hax-affine-plane
 :::
 
 ## Mặt phẳng trên một trường

@@ -9,6 +9,9 @@ A Turing machine *decides* $A \subseteq \{ 0, 1 \}^*$ if it halts on every word 
 $$ \mathrm{P} = \bigcup_{k \ge 1} \mathrm{TIME}(n^k) . $$
 :::
 
+::: lean def:pnp-time-class
+:::
+
 ## Several tapes
 
 ::: theorem thm:pnp-multitape (Several tapes cost a square) {lean="none: the proof builds a simulation of several tapes on one and counts its steps, and it is long"}

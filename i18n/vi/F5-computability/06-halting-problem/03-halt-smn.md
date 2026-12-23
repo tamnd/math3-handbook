@@ -1,7 +1,7 @@
 ---
 title: Định lý s-m-n
 source: content/F5-computability/06-halting-problem/03-halt-smn.md
-source_hash: "6f0d06fd"
+source_hash: "71bb5cd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Chương trình phổ dụng nhận một chương trình làm đầu vào. **Đ
 ::: theorem thm:halt-smn (Định lý s-m-n)
 Với mọi $m, n \ge 1$, có một hàm đệ quy nguyên thủy $s^m_n \colon \mathbb{N}^{m + 1} \to \mathbb{N}$ sao cho với mọi $e$, mọi $a \in \mathbb{N}^m$ và mọi $y \in \mathbb{N}^n$,
 $$ \varphi^{(n)}_{s^m_n(e, a)}(y) \simeq \varphi^{(m + n)}_e(a, y). $$ {#eq:halt-smn}
+:::
+
+::: lean thm:halt-smn
 :::
 
 Chương trình $P_{s^m_n(e, a)}$ là $P_e$ với $m$ đầu vào đầu tiên được cố định bằng $a$. Nó được dựng gồm ba phần.

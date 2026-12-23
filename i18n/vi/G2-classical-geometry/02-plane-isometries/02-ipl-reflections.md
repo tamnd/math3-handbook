@@ -1,7 +1,7 @@
 ---
 title: Các phép phản xạ sinh ra mọi phép đẳng cự
 source: content/G2-classical-geometry/02-plane-isometries/02-ipl-reflections.md
-source_hash: "712ef024"
+source_hash: "db8cff9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $\ell$ là một đường thẳng, $P$ là một điểm của $\ell$ và $
 **Phép phản xạ của mặt phẳng** qua đường thẳng $\ell$ là ánh xạ
 $$\sigma_\ell(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
 Ta gọi $\ell$ là [gương]{.idx} của nó.
+:::
+
+::: lean def:ipl-reflection
 :::
 
 Điểm $\sigma_\ell(x)$ nằm ở phía bên kia của $\ell$, cùng khoảng cách, trên đường vuông góc hạ từ $x$ xuống $\ell$. Với trục $x$, với $P = O$ và $\mathbf{n} = (0, 1)$, phép phản xạ là $(x, y) \mapsto (x, -y)$.
@@ -32,6 +35,9 @@ $$\lVert u - 2 (u \cdot \mathbf{n}) \mathbf{n} \rVert^2 = \lVert u \rVert^2 - 4 
 (2) Điểm $y = \sigma_\ell(x)$ có $(y - P) \cdot \mathbf{n} = -(x - P) \cdot \mathbf{n}$, nên $\sigma_\ell(y) = y + 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n} = x$.
 
 (3) Lấy trung điểm $M$ của $PQ$ làm điểm của $m$, và $\mathbf{n} = (Q - P) / \lVert Q - P \rVert$. Khi đó $(P - M) \cdot \mathbf{n} = -\lVert Q - P \rVert / 2$, nên $\sigma_m(P) = P + (Q - P) = Q$. Theo (2), $\sigma_m(Q) = P$.
+:::
+
+::: lean prop:ipl-reflection-facts
 :::
 
 Các phép phản xạ là những viên gạch xây nên mọi phép đẳng cự. Ta viết một tích các ánh xạ từ phải sang trái: $\sigma_m \sigma_\ell$ áp dụng $\sigma_\ell$ trước.

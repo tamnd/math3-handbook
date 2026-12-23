@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Kepler"
 source: content/C8-classical-mechanics/01-newton-two-body/06-nwtn-kepler.md
-source_hash: "c9469311"
+source_hash: "2f38f1d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với bài toán Kepler, đây là $\ddot u + u = mk/M^2$.
 Theo @eq:nwtn-m-polar, $\theta' = Mu^2/m$. Vậy $r' = -\dot u \, \theta'/u^2 = -(M/m)\dot u$ và $r'' = -(M/m)\ddot u \, \theta' = -(M^2/m^2) u^2 \ddot u$. Phương trình xuyên tâm $m r'' = -U'(r) + M^2/(mr^3)$ của @prop:nwtn-effective-potential trở thành
 $$ -\frac{M^2}{m} u^2 \ddot u = -U'(1/u) + \frac{M^2}{m} u^3 . $$
 Chia cho $-M^2u^2/m$, và dùng $\frac{d}{du} U(1/u) = -U'(1/u)/u^2$. Với $U = -k/r$, $U(1/u) = -ku$.
+:::
+
+::: lean prop:nwtn-binet
 :::
 
 ## Các quỹ đạo là các đường conic
@@ -46,6 +49,9 @@ Chuyển động phủ toàn bộ đường cong. Vì $r \ge p/(1 + e)$, năng l
 Với $e < 1$, điểm gần nhất và điểm xa nhất có $r = p/(1 + e)$ và $r = p/(1 - e)$. Tổng của chúng là $2a = 2p/(1 - e^2)$, và $1 - e^2 = -2pE/k$ cho $a = -k/(2E)$.
 :::
 
+::: lean thm:nwtn-kepler-orbit
+:::
+
 Trên một đường elip, $\theta' = M/(mr^2) \ge M/(m r_{\max}^2) > 0$, nên điểm chạy quanh đường elip hết vòng này đến vòng khác. Bán trục nhỏ của nó là $b = a\sqrt{1 - e^2} = \sqrt{ap}$. Năng lượng xác định $a$, và sau đó mômen động lượng xác định $e$. @fig:nwtn-conics cho thấy bốn loại quỹ đạo từ cùng một điểm xuất phát.
 
 ::: figure fig:nwtn-conics {fig=c8-nwtn-conics width=0.75}
@@ -60,6 +66,9 @@ Một quỹ đạo elip với bán trục lớn $a$ có chu kỳ $T = 2\pi \sqrt
 
 ::: proof
 Công thức thứ nhất là @exr:nwtn-third-law: diện tích $\pi ab$ được quét với tốc độ $M/(2m)$ của @cor:nwtn-areal. Sau đó đặt $k = G m_0 m$, hoặc $m = \mu$ và $k = G m_1 m_2$. @sec:nwtn-kepler-equation cho một chứng minh thứ hai.
+:::
+
+::: lean prop:nwtn-third-law
 :::
 
 ::: example ex:nwtn-running-elements (Các yếu tố của quỹ đạo xuyên suốt)

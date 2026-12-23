@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.68pt" height="162.14pt" viewBox="0 0 353.68 162.14">
-<!-- figure n16-fmr-density from figs/N16/n16-fmr-density.py, function density; no label -->
-<metadata id="m3-figure">{"name": "n16-fmr-density", "source": "figs/N16/n16-fmr-density.py", "function": "density", "labels": [], "sha256": "d5ff0e7f35fbb0b2eac90b5ba483fa95d43cdb131c5a2fdbb6d0ebf437a3137c"}</metadata>
+<!-- figure n16-fmr-density from figs/N16/n16-fmr-density.py, function density; fig:fmr-density -->
+<metadata id="m3-figure">{"name": "n16-fmr-density", "source": "figs/N16/n16-fmr-density.py", "function": "density", "labels": ["fig:fmr-density"], "sha256": "d5ff0e7f35fbb0b2eac90b5ba483fa95d43cdb131c5a2fdbb6d0ebf437a3137c", "alt": "Top, a line from 1 to 400 with seven short blocks that grow slowly and move far apart. Bottom, a curve that starts at 1, jumps up a little at each block, and falls to 0.09, and a dashed line at the height 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

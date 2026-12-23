@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả
 source: content/F5-computability/06-halting-problem/05-halt-consequences.md
-source_hash: "89007239"
+source_hash: "eac53361"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Không có hàm toàn phần tính được $b$ nào sao cho với mọi $e \in 
 
 ::: proof
 Giả sử $b$ là một hàm như vậy. Để quyết định xem $e \in K$ hay không, ta tính $b(e)$, chạy $P_e$ trên $e$ trong $b(e)$ bước, và trả lời $1$ nếu lần chạy đã dừng tới lúc đó và $0$ nếu chưa. Lần chạy $b(e)$ bước là tính được: bắt đầu từ $\operatorname{init}_1(e, e)$ và áp dụng $\operatorname{step}$ nhiều nhất $b(e)$ lần, mỗi lần kiểm tra $\operatorname{Halt}$ (@thm:murec-step-primitive). Nếu $e \in K$, lần chạy dừng trong vòng $b(e)$ bước và câu trả lời là $1$. Nếu $e \notin K$, lần chạy không bao giờ dừng và câu trả lời là $0$. Vậy $\chi_K$ tính được, điều này mâu thuẫn với @thm:halt-halting.
+:::
+
+::: lean prop:halt-time-bound
 :::
 
 Bản thân thời gian chạy của $P_e$ trên $e$ là bộ phận tính được, với miền xác định $K$; điều mà mệnh đề loại trừ là một cận toàn phần tính được.
@@ -62,6 +65,9 @@ Hàm bộ phận $\psi(e) \simeq \varphi_e(e) + 1$ là bộ phận tính đượ
 
 ::: proof
 $\psi(e) \simeq \Phi(e, e) + 1$ là bộ phận tính được theo @thm:halt-universal, và nó xác định đúng khi $\varphi_e(e) \downarrow$. Cho $g$ là toàn phần tính được, và gọi $d$ là một chỉ số của $g$. Khi đó $\varphi_d(d) = g(d)$ xác định, nên $d \in K$. Nếu $g$ mở rộng $\psi$ thì $g(d) = \psi(d) = \varphi_d(d) + 1 = g(d) + 1$, điều này sai.
+:::
+
+::: lean thm:halt-no-extension
 :::
 
 Tập $\{ e : \varphi_e \text{ total} \}$ cũng không quyết định được (@exr:halt-total-set), và Chương 8 chứng minh rằng nó thậm chí không liệt kê được.

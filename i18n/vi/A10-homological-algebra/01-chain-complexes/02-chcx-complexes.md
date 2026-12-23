@@ -1,7 +1,7 @@
 ---
 title: "Phức trong một phạm trù abel"
 source: content/A10-homological-algebra/01-chain-complexes/02-chcx-complexes.md
-source_hash: "7571fdb3"
+source_hash: "32920b73"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Nếu $f$ là đơn cấu trong $\mathsf{Ch}(\mathcal{A})$ thì hạt nhân củ
 
 Một số con số không cần đến chính đối đồng điều. Giả sử $\lambda$ gán cho mỗi vật của $\mathcal{A}$ một phần tử của một nhóm abel, sao cho $\lambda(M) = \lambda(M') + \lambda(M'')$ với mọi dãy khớp ngắn $0 \to M' \to M \to M'' \to 0$. Các ví dụ là số chiều trên các không gian vectơ hữu hạn chiều, và hạng trên các nhóm abel hữu hạn sinh.
 
-::: proposition prop:chcx-euler (Đặc trưng Euler)
+::: proposition prop:chcx-euler (Đặc trưng Euler) {lean="none: phát biểu dùng đặc trưng Euler của một phức, mà Mathlib không có"}
 Cho $C$ là một phức bị chặn. Khi đó $\sum_i (-1)^i \lambda(C^i) = \sum_i (-1)^i \lambda(H^i(C))$.
 :::
 

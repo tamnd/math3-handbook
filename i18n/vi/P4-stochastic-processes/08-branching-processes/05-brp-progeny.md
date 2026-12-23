@@ -1,7 +1,7 @@
 ---
 title: Tổng số con cháu
 source: content/P4-stochastic-processes/08-branching-processes/05-brp-progeny.md
-source_hash: "baf7e9b9"
+source_hash: "fe0ee930"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một dòng tuyệt chủng có tổng cộng hữu hạn thành viên. Số nà
 ::: definition def:brp-progeny (Tổng số con cháu)
 Ta gọi số sau là **tổng số con cháu** của một quá trình phân nhánh:
 $$ N = Z_0 + Z_1 + Z_2 + \cdots \in \{1, 2, \ldots\} \cup \{\infty\} . $$
+:::
+
+::: lean def:brp-progeny
 :::
 
 Vì các $Z_n$ là số nguyên nên $N < \infty$ đúng khi và chỉ khi dòng tuyệt chủng, do đó $\mathbb{P}(N < \infty) = q$. Với $m < 1$, trung bình là $\mathbb{E}[N] = \sum_n m^n = \frac{1}{1 - m}$.
@@ -33,6 +36,9 @@ Cho $x_1, \ldots, x_n$ là các số nguyên với $x_i \ge -1$ và $x_1 + \cdot
 
 ::: proof
 Đặt $h_i = x_1 + \cdots + x_i$ với $0 \le i \le n$, và $h_{n + i} = h_i - 1$, sao cho các $h_i$ tiếp tục bước ngẫu nhiên thêm một vòng thứ hai. Phép dịch theo $r$ có các tổng riêng $h_{r + i} - h_r$ với $1 \le i \le n$. Nó có tính chất trên đúng khi $h_{r+i} \ge h_r$ với $1 \le i < n$. Với $r < r + i < n$, điều này nói rằng $h_r$ không vượt quá mọi giá trị về sau của vòng thứ nhất. Với $r + i = n + l$ và $0 \le l < r$, nó nói rằng $h_l - 1 \ge h_r$, nên $h_r$ nhỏ hơn mọi giá trị trước đó. Cả hai cùng đúng khi và chỉ khi $r$ là vị trí đầu tiên mà $h_0, \ldots, h_{n-1}$ đạt giá trị nhỏ nhất.
+:::
+
+::: lean lem:brp-cycle
 :::
 
 ::: pitfall pit:brp-cycle-steps (Các bước đi xuống nhiều hơn một)

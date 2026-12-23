@@ -1,7 +1,7 @@
 ---
 title: "Phép lũy thừa là Diophantus"
 source: content/F5-computability/13-hilberts-tenth-problem/04-mrdp-exponential.md
-source_hash: "c19e45d3"
+source_hash: "bffc18c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một đa thức có bậc cố định, nên nó tăng nhiều nhất như mộ
 
 ::: definition def:mrdp-exponential-diophantine (Quan hệ Diophantus mũ)
 Một **quan hệ Diophantus mũ** là một quan hệ $R \subseteq \mathbb{N}^n$ có dạng $R(a) \iff \exists x_1 \cdots \exists x_k \, E(a, x) = F(a, x)$, trong đó $E$ và $F$ được dựng từ các biến và các hằng trong $\mathbb{N}$ bằng $+$, $\cdot$ và $u^v$.
+:::
+
+::: lean def:mrdp-exponential-diophantine
 :::
 
 Mỗi quan hệ Diophantus đều là Diophantus mũ. Định lý tiếp theo cho chiều ngược lại: thay mỗi hạng thức con $u^v$, bắt đầu từ trong cùng, bằng một ẩn mới $w$ với $w = u^v$, rồi dùng @prop:mrdp-closure.
@@ -30,6 +33,9 @@ Ngược lại, cho $y = y_k(a)$ và $x = x_k(a)$. Lấy $N = 2ky$, $u = x_N$ v�
 Bước 2. Cho $n, k \ge 1$, đặt $z = y_{k + 1}(n + 1)$, $a = z + n^2 + 1$ và $M = 2an - n^2 - 1$. Khi đó $n^k < (2n + 1)^k \le z < M$, theo cận $(2a - 1)^k \le y_{k + 1}(a)$ với cơ sở $n + 1$. Phần 3 của @prop:mrdp-congruences với $m = n \le a$ cho $x_k(a) - y_k(a)(a - n) \equiv n^k \pmod M$. Vậy $m = n^k$ đúng khi có $z, a, M, x, y, f, g, h$ với $z = y_{k + 1}(n + 1)$, $a = z + n^2 + 1$, $M = 2an - n^2 - 1$, $x = x_k(a)$, $y = y_k(a)$ và
 $$ x + y n + M f = m + y a + M g , \qquad m + h + 1 = M . $$
 Phương trình thứ hai nói rằng $m < M$, và phương trình thứ nhất nói rằng $m \equiv x - y(a - n) \pmod M$, điều này xác định duy nhất $m$. Các quan hệ $z = y_{k + 1}(n + 1)$ và $y = y_k(a)$ là Diophantus theo Bước 1, và $x = x_k(a)$ thêm vào phương trình $x^2 - d y^2 = 1$. Các trường hợp $n = 0$ hoặc $k = 0$ là $m = 1$ nếu $k = 0$, và $m = 0$ nếu $n = 0 < k$. Gộp mọi trường hợp lại nhờ @prop:mrdp-closure.
+:::
+
+::: lean thm:mrdp-exponential
 :::
 
 Các nhân chứng rất lớn. Với $a = 2$ và $k = 2$, `PellWitness` cho $y = 4$, $N = 16$, $u = 708158977$, $b = 10622384657$, và $s$ có $21$ chữ số. Với $2^3$, `PowWitness` cho $z = 204$, $a = 209$, $M = 831$, $x = 36516689$, $y = 174723$, $f = 0$, $g = 420$ và $h = 822$.

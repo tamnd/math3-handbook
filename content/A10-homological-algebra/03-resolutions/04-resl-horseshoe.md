@@ -6,7 +6,7 @@ title: The horseshoe lemma
 
 Take the exact sequence $0 \to \mathbb{Z}/2 \xrightarrow{2} \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$, and resolve both ends by $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$. Can we build a resolution of the middle from the two? The sum of the two complexes is wrong: it resolves $\mathbb{Z}/2 \oplus \mathbb{Z}/2$. The matrix needs one more entry, which goes from the right side to the left side.
 
-::: theorem thm:resl-horseshoe (Horseshoe lemma)
+::: theorem thm:resl-horseshoe (Horseshoe lemma) {lean="none: the proof is long and is left to a later pass"}
 Let $0 \to A' \xrightarrow{i} A \xrightarrow{p} A'' \to 0$ be exact in an abelian category.
 
 1. Let $\varepsilon'\colon P' \to A'$ and $\varepsilon''\colon P'' \to A''$ be projective resolutions. Then $A$ has a projective resolution $\varepsilon\colon P \to A$ with $P_n = P'_n \oplus P''_n$ and

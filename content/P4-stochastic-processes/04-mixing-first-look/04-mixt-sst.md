@@ -13,11 +13,17 @@ Let $(X_t)$ be a chain with respect to $(\mathcal{F}_t)$ from the start $x$. A [
 $$ \mathbb{P}_x(\tau = t, \, X_t = y) = \mathbb{P}_x(\tau = t) \, \pi(y) \qquad \text{for all } t \ge 0 \text{ and } y \in S . $$ {#eq:mixt-sst}
 :::
 
+::: lean def:mixt-sst
+:::
+
 The condition says two things: the state $X_\tau$ has the law $\pi$, and it is independent of $\tau$. Both are needed. The bound comes in a stronger form than for couplings, with a new distance.
 
 ::: definition def:mixt-separation (Separation distance)
 The **separation distance** of the chain at the time $t$ is
 $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
+:::
+
+::: lean def:mixt-separation
 :::
 
 So $s(t) \le \varepsilon$ means that $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ for all $x$ and $y$. No state has much less than its share. Separation is a stricter measure than total variation: if one state cannot be reached in $t$ steps, then $s(t) = 1$, although $d(t)$ may be small.
@@ -37,6 +43,9 @@ Divide by $\pi(y)$. Then $1 - P^t(x, y)/\pi(y) \le \mathbb{P}_x(\tau > t)$.
 *The first inequality.* By @eq:mixt-tv,
 $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big)^+ \le s(t) , $$
 since $s(t) \ge 0$: the numbers $P^t(x, y)$ and $\pi(y)$ have the same sum over $y$, so some ratio is at most 1.
+:::
+
+::: lean thm:mixt-sst-bound
 :::
 
 ::: example ex:mixt-cube-sst (The hypercube again)

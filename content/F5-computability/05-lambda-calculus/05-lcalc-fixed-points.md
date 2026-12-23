@@ -13,6 +13,9 @@ $$ \mathsf{Y} = \lambda f.\, (\lambda x.\, f (x x))(\lambda x.\, f (x x)). $$ {#
 Let $W = \lambda x.\, F (x x)$. Then $\mathsf{Y} F \to_\beta W W \to_\beta F (W W)$, and $F (\mathsf{Y} F) \to_\beta F (W W)$. So $\mathsf{Y} F$ and $F (\mathsf{Y} F)$ have the common reduct $F (W W)$, and $F (\mathsf{Y} F) =_\beta \mathsf{Y} F$.
 :::
 
+::: lean thm:lcalc-fixed-point
+:::
+
 A closed term $Z$ with $Z F =_\beta F (Z F)$ for every $F$ is a **fixed point combinator**. $\mathsf{Y}$ is Curry's.
 
 ::: proposition prop:lcalc-y-combinator (Two fixed point combinators)
@@ -23,6 +26,9 @@ A closed term $Z$ with $Z F =_\beta F (Z F)$ for every $F$ is a **fixed point co
 ::: proof
 1. Let $V = \lambda x.\, f (x x)$, so that $\mathsf{Y} = \lambda f.\, V V$, and let $W = V[g/f]$. By induction on the length of a reduction, every reduct of $\mathsf{Y} g$ is $(\lambda f.\, f^k (V V))\, g$ or $g^k (W W)$ for some $k \ge 0$. None of these is $g (\mathsf{Y} g)$.
 2. $\Theta F = A A F \to_\beta (\lambda f.\, f (A A f)) F \to_\beta F (A A F) = F (\Theta F)$.
+:::
+
+::: lean prop:lcalc-y-combinator
 :::
 
 @fig:lcalc-y draws both.

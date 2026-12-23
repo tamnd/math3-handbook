@@ -32,6 +32,9 @@ The angle field $\mathbf{A}$ is a closed field on $\mathbb{R}^2 \setminus \{\mat
 We showed above that $\mathbf{A}$ is closed. If $\mathbf{A}$ were conservative, its line integral along each closed curve would be 0 by @thm:gradient-theorem. By @eq:li-angle-circle its line integral along the unit circle is $2\pi$.
 :::
 
+::: lean prop:angle-form-not-exact
+:::
+
 So @thm:poincare-lemma fails on $\mathbb{R}^2 \setminus \{\mathbf{0}\}$. On a set without the hole the field has a potential, the angle of polar coordinates, which explains the name of the field.
 
 ::: proposition prop:li-angle-potential (The angle is a potential) {lean="none: the proof needs the derivative of the angle on the plane without the negative x-axis, and it is long"}

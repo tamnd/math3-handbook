@@ -16,7 +16,7 @@ Let $P$ be $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ in the degrees $-1$ and $0$, 
 
 The complex $P$ is the module $\mathbb{Z}/2$ in another form, with free terms. Chapter 3 builds such a $P$ for every module.
 
-::: proposition prop:chcx-not-contractible (An acyclic complex that is not contractible)
+::: proposition prop:chcx-not-contractible (An acyclic complex that is not contractible) {lean="none: the proof is long and is left to a later pass"}
 The complex $C$ of @eq:chcx-periodic, with $C^i = \mathbb{Z}/4$ and $d^i = 2$ for every $i \in \mathbb{Z}$, is acyclic and not contractible.
 :::
 
@@ -32,7 +32,7 @@ The complex $\mathbb{Z}/4$ with all maps $2$, and its image under $- \otimes \ma
 
 ## Which functors keep quasi-isomorphisms
 
-::: proposition prop:chcx-exact-functors (Exact functors)
+::: proposition prop:chcx-exact-functors (Exact functors) {lean="none: the proof is long and is left to a later pass"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ be an exact functor between abelian categories. Then $H^i(F(C)) \cong F(H^i(C))$, naturally in the complex $C$, and $F$ keeps quasi-isomorphisms and acyclic complexes.
 :::
 

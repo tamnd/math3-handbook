@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/02-sampling/exercises.md
-source_hash: "1f38b657"
+source_hash: "c0a42ba0"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,6 +110,9 @@ Viết một chương trình cho @alg:smpl-sigma-delta. Lấy hàm $f$ của @fi
 
 ::: exercise exr:smpl-lean {level=2 lean=true}
 Trong Mathlib, `Real.sinc x` là $\frac{\sin x}{x}$ với giá trị $1$ tại $0$. Phát biểu và chứng minh trong Lean rằng $|\operatorname{sinc} x| \le 1$ với mọi $x$, rằng giá trị tại $0$ là $1$, và rằng `Real.sinc (π * n)` bằng $0$ với mỗi số nguyên $n \ne 0$.
+:::
+
+::: lean exr:smpl-lean
 :::
 
 ## Cùng trao đổi

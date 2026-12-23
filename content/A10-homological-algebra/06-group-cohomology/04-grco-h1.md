@@ -8,7 +8,7 @@ Let $A$ be a $G$-module. The semidirect product $E = A \rtimes G$ is the set $A 
 $$ (a, g)(b, h) = (a + gb, \, gh) . $$ {#eq:grco-semidirect}
 It contains $A$ as the normal subgroup of the $(a, 1)$, and the elements $(0, g)$ form a complement of $A$. How many other complements are there?
 
-::: theorem thm:grco-complements (Complements and the first cohomology group)
+::: theorem thm:grco-complements (Complements and the first cohomology group) {lean="none: the proof is long and is left to a later pass"}
 Let $E = A \rtimes G$. The map
 $$ f \mapsto H_f = \{ (f(g), g) : g \in G \} $$
 is a bijection from the crossed homomorphisms $G \to A$ to the complements of $A$ in $E$. Two complements $H_f$ and $H_{f'}$ are conjugate in $E$ exactly when $f$ and $f'$ have the same class. So $H^1(G, A)$ is in bijection with the set of conjugacy classes of complements.

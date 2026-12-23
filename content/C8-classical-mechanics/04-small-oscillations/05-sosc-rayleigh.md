@@ -24,6 +24,9 @@ For $x = \sum_i y_is_i$ we have $R(x) = \sum_i\lambda_iy_i^2 \big/ \sum_iy_i^2$ 
 Let $\dim S = k$. Then $\dim S + \dim S_k' = n + 1$, so $S$ and $S_k'$ have a common vector $x \ne 0$. For it $R(x) \ge \lambda_k$. So the maximum of $R$ on $S$ is at least $\lambda_k$, with equality for $S = S_k$. For the second formula, let $\dim S = n - k + 1$. Then $S$ and $S_k$ have a common vector $x \ne 0$, and $R(x) \le \lambda_k$. So the minimum on $S$ is at most $\lambda_k$, with equality for $S = S_k'$.
 :::
 
+::: lean prop:sosc-minmax
+:::
+
 For $T_0 = I$ the last sentence is @thm:rayleigh, and @eq:sosc-minmax is the real form of the theorem of Courant and Fischer (@thm:man-courant-fischer).
 
 One trial shape $x$ gives a bound: $\lambda_1 \le R(x)$. The bound is good even for a rough guess: at $x = s_1$ the gradient is $0$, so an error of size $\varepsilon$ in the shape changes $R$ only by a multiple of $\varepsilon^2$.
@@ -41,6 +44,9 @@ Let $\lambda_k$ be the roots for $(T_0, U_0)$.
 2. If $T_0' - T_0$ and $U_0$ are positive semidefinite, then the roots $\lambda_k'$ for $(T_0', U_0)$ satisfy $\lambda_k' \le \lambda_k$ for all $k$.
 :::
 
+::: lean prop:sosc-stiffer
+:::
+
 So more stiffness never lowers a frequency, and more mass never raises one. The proof is @exr:sosc-stiffer. In part 2 the condition on $U_0$ is needed: if $U_0$ is negative definite, the $\lambda_k$ are negative, and more mass can bring them closer to $0$, that is up.
 
 ## One constraint
@@ -51,6 +57,9 @@ Now hold one point of the system, or join two points by a rod. A holonomic const
 Let $n \ge 2$, and let $\lambda_1' \le \dots \le \lambda_{n-1}'$ be the roots for the restrictions of $T_2$ and $U_2$ to a hyperplane $H$. Then
 $$ \lambda_1 \le \lambda_1' \le \lambda_2 \le \lambda_2' \le \dots \le \lambda_{n-1}' \le \lambda_n . $$ {#eq:sosc-interlace}
 Each shape $s_k$ that lies in $H$ is also the shape of a mode of the constrained system, with the same $\lambda_k$.
+:::
+
+::: lean prop:sosc-interlace
 :::
 
 You prove this in @exr:sosc-interlace with @prop:sosc-minmax. The new frequencies lie between the old ones, but not always strictly. If $\lambda_k = \lambda_{k+1}$ is a repeated root, then $\lambda_k' = \lambda_k$ for every constraint. And if a mode satisfies the constraint already, then the constraint does nothing to it.

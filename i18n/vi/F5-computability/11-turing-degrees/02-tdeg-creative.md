@@ -1,7 +1,7 @@
 ---
 title: "Tập sáng tạo và tập sản sinh"
 source: content/F5-computability/11-turing-degrees/02-tdeg-creative.md
-source_hash: "cf0c9859"
+source_hash: "52df77af"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\overline{K}$ không là c.e., và chứng minh cho thấy nhiều hơn thế. 
 Một tập $Y \subseteq \mathbb{N}$ là **sản sinh** nếu có một hàm tính được toàn phần $p$ sao cho với mọi $e$:
 $$ W_e \subseteq Y \implies p(e) \in Y \setminus W_e . $$
 Một hàm $p$ như vậy là một *hàm sản sinh* của $Y$. Một tập c.e. $C$ là **sáng tạo** nếu $\overline{C}$ là sản sinh.
+:::
+
+::: lean def:tdeg-creative
 :::
 
 Một tập sản sinh $Y$ không là c.e.: nếu $Y = W_e$, thì $p(e) \in Y \setminus W_e = \emptyset$. Vậy một tập sáng tạo không quyết định được (@thm:cenum-complement). @fig:tdeg-productive vẽ định nghĩa này.
@@ -28,6 +31,9 @@ Một tập sản sinh $Y$ nằm trong $\mathbb{N}$. Với mỗi tập c.e. $W_e
 ::: proof
 1. $K$ là c.e. theo @prop:cenum-k-ce. Cho $W_e \subseteq \overline{K}$. Nếu $e \in W_e$, thì $\varphi_e(e)$ xác định, nên $e \in K$, mâu thuẫn với $W_e \subseteq \overline{K}$. Vậy $e \notin W_e$, và $e \notin K$ theo cùng tương đương $e \in W_e \iff e \in K$.
 2. Cho $f$ quy dẫn $Y$ về $Z$, và cho $p$ là hàm sản sinh của $Y$. Theo định lý s-m-n (@thm:halt-smn) có một hàm tính được toàn phần $g$ sao cho $P_{g(e)}$ trên $x$ chạy $P_e$ trên $f(x)$. Khi đó $W_{g(e)} = f^{-1}(W_e)$. Cho $W_e \subseteq Z$. Khi đó $W_{g(e)} \subseteq f^{-1}(Z) = Y$, nên $z = p(g(e))$ nằm trong $Y \setminus W_{g(e)}$. Do đó $f(z) \in Z$, và $f(z) \notin W_e$, vì $z \notin f^{-1}(W_e)$. Vậy $f \circ p \circ g$ là hàm sản sinh của $Z$. Với khẳng định thứ hai, $\overline{C} \le_m \overline{D}$ theo @prop:rice-transitive.
+:::
+
+::: lean prop:tdeg-k-creative
 :::
 
 Vậy mọi tập c.e. $D$ với $K \le_m D$ đều là sáng tạo, chẳng hạn $K_0$. Kết quả tiếp theo tìm các tập sáng tạo trong logic.

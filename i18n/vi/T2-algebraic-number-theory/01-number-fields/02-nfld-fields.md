@@ -1,7 +1,7 @@
 ---
 title: "Trường số"
 source: content/T2-algebraic-number-theory/01-number-fields/02-nfld-fields.md
-source_hash: "290e0c2f"
+source_hash: "f77bce9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các số $a + b\sqrt{-26}$ với $a$ và $b$ hữu tỉ tạo thành một trư
 
 ::: definition def:nfld-number-field (Trường số)
 Một **trường số** là một trường $K$ chứa $\mathbb{Q}$ và có số chiều hữu hạn như một không gian vectơ trên $\mathbb{Q}$. Số chiều $n = [K : \mathbb{Q}]$ là bậc của $K$.
+:::
+
+::: lean def:nfld-number-field
 :::
 
 Một trường số bậc $2$ là một *trường bậc hai*, và một trường số bậc $3$ là một *trường bậc ba*. Theo A5, @thm:fext-finite-algebraic, mọi phần tử $\alpha$ của $K$ là đại số trên $\mathbb{Q}$, và bậc của đa thức tối tiểu $m_\alpha$ của nó chia hết $n$. Trong một trường bậc ba, bậc này là $1$ hoặc $3$, nên mỗi phần tử nằm ngoài $\mathbb{Q}$ sinh ra trường.
@@ -50,6 +53,9 @@ Theo @eq:nfld-presentation, một chương trình lưu một phần tử của $
 3. | chừng nào $r_1$ không là hằng: cho $q$ và $r$ là thương và số dư của $r_0$ khi chia cho $r_1$, và thay $(r_0, t_0), (r_1, t_1)$ bằng $(r_1, t_1), (r, t_0 - qt_1)$
 4. | trả về $t_1/r_1$
 5. đa thức tối tiểu: viết $1, u, u^2, \dots$ thành các vectơ trong $\mathbb{Q}^n$, tìm $k$ nhỏ nhất sao cho $u^k = \sum_{i < k} c_iu^i$, và trả về $x^k - \sum_{i < k} c_ix^i$
+:::
+
+::: lean alg:nfld-arithmetic
 :::
 
 Tại mỗi thời điểm $r_0 - t_0u$ và $r_1 - t_1u$ là các bội của $f$. Điều này đúng lúc bắt đầu, và bước 3 giữ nó. Các số dư có bậc giảm dần, và ước chung lớn nhất của chúng là $\gcd(f, u) = 1$, vì $f$ bất khả quy và $u$ có bậc nhỏ hơn. Vậy vòng lặp kết thúc với một hằng $r_1 \neq 0$, và khi đó $t_1u = r_1$ trong $K$. Bước 5 dừng tại một $k \leq n$ nào đó, và nó trả về đa thức monic có bậc nhỏ nhất nhận $u(\theta)$ làm nghiệm, chính là đa thức tối tiểu (A5, @prop:fext-minpoly-unique).

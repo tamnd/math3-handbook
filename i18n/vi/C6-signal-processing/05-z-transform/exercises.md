@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/05-z-transform/exercises.md
-source_hash: "713b870d"
+source_hash: "a556007d"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Làm tròn các hệ số đệ quy của bộ lọc bậc 8 ở Mục 5.8 đế
 
 ::: exercise exr:ztrf-lean {level=2 lean=true}
 Chứng minh trong Lean rằng $5 + 4\cos x = |2 + e^{ix}|^2$ với $x$ thực. Dùng `Complex.sq_norm` và `Complex.normSq_apply`.
+:::
+
+::: lean exr:ztrf-lean
 :::
 
 ## Cùng trao đổi

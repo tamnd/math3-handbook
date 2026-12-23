@@ -14,6 +14,9 @@ A **window function** of length $N$ is a real signal $w$ with $w[n] \ge 0$ for $
 5. the **Kaiser window** with the parameter $\beta \ge 0$, $w[n] = I_0\big( \beta \sqrt{1 - (\tfrac{2n}{N} - 1)^2} \big) / I_0(\beta)$, where $I_0(t) = \sum_{j \ge 0} \frac{(t/2)^{2j}}{(j!)^2}$.
 :::
 
+::: lean def:fftp-window
+:::
+
 All but the first window fade out the samples at the ends. Each satisfies $w[n] = w[N - n]$ for $1 \le n \le N - 1$. This is the periodic form of the windows, with $N$ and not $N - 1$ in the fractions.
 
 ::: proposition prop:fftp-leakage (Leakage) {lean="none: the leakage formulas are computations with the discrete time Fourier transform of a window and the Dirichlet kernel, which have no short proof from Mathlib"}

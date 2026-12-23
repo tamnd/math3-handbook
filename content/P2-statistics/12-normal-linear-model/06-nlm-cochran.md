@@ -29,6 +29,9 @@ By part 1 each $A_i$ is a symmetric matrix with $A_i^2 = A_i$, so $Q_i \sim \chi
 For the converse, the rank of a projection matrix equals its [[trace]] (@thm:sdist-projection-chi-squared). So $\sum_i r_i = \sum_i \operatorname{tr}A_i = \operatorname{tr}I_n = n$.
 :::
 
+::: lean thm:nlm-cochran
+:::
+
 The proof uses only linear algebra until the last step. Rank additivity forces the pieces into mutually orthogonal subspaces, and then the normal law makes orthogonal pieces independent. @fig:nlm-cochran draws the split.
 
 ::: figure fig:nlm-cochran {fig=p2-nlm-cochran width=1}

@@ -1,7 +1,7 @@
 ---
 title: "Từ điển, spark và độ kết hợp"
 source: content/C6-signal-processing/09-sparse-representations/04-sprs-dictionary.md
-source_hash: "87a16c61"
+source_hash: "beaea817"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một bản ghi có thể chứa cùng lúc vài tiếng tách và vài âm thu�
 ::: definition def:sprs-dictionary (Từ điển)
 Một từ điển của $\mathbb{K}^m$ là một ma trận $A = (a_1 \ \dots \ a_N)$ có các cột có chuẩn $1$ và sinh ra $\mathbb{K}^m$. Nó là một **từ điển dư thừa** nếu $N > m$. Một biểu diễn của $y \in \mathbb{K}^m$ là một vectơ $x \in \mathbb{K}^N$ với $Ax = y$. Các biểu diễn thưa nhất là các nghiệm của bài toán
 $$ \text{cực tiểu hóa } \lVert x \rVert_0 \quad \text{với ràng buộc} \quad Ax = y . $$ {#eq:sprs-l0}
+:::
+
+::: lean def:sprs-dictionary
 :::
 
 Các cột của một từ điển còn được gọi là các *nguyên tử* của nó. Với $N > m$, không gian null của $A$ có số chiều $N - m > 0$, nên mỗi $y$ có vô số biểu diễn. Chẳng hạn, với các cột $(1, 0)$, $(0, 1)$ và $\frac{1}{\sqrt2}(1, 1)$, vectơ $(2, 2)$ có các biểu diễn $(2, 2, 0)$ và $(0, 0, 2\sqrt2)$, cùng nhiều biểu diễn khác. Biểu diễn thứ hai là thưa nhất.
@@ -25,11 +28,17 @@ Hai biểu diễn $x$ và $z$ của cùng một $y$ khác nhau một vectơ củ
 Cho $A$ là một ma trận $m \times N$ với $N > m$. Khi đó **spark của ma trận** $A$ là số nhỏ nhất các cột phụ thuộc tuyến tính của $A$. Nói cách khác, nó là $\lVert v \rVert_0$ nhỏ nhất của một vectơ $v \ne 0$ với $Av = 0$. Ta viết $\operatorname{spark}(A)$ cho số này.
 :::
 
+::: lean def:sprs-spark
+:::
+
 $m + 1$ cột bất kỳ đều phụ thuộc tuyến tính, nên $\operatorname{spark}(A) \le m + 1$. Nếu không có cột nào bằng $0$ thì $\operatorname{spark}(A) \ge 2$, và giá trị là $2$ đúng khi có hai cột cùng phương. Để tìm nó từ định nghĩa, ta phải kiểm tra mọi tập cột, và có quá nhiều tập như vậy. Số tiếp theo đây chỉ cần các tích vô hướng của từng cặp cột.
 
 ::: definition def:sprs-coherence (Độ kết hợp tương hỗ)
 **Độ kết hợp tương hỗ** của một từ điển $A$ là
 $$ \mu(A) = \max_{i \ne j} |\langle a_i, a_j \rangle| . $$ {#eq:sprs-coherence}
+:::
+
+::: lean def:sprs-coherence
 :::
 
 Ta viết $\mu$ khi từ điển đã cố định. Theo bất đẳng thức Cauchy-Schwarz (@thm:cip-cauchy-schwarz), $0 \le \mu \le 1$. Với $N > m$ ta có $\mu > 0$, vì $\mathbb{K}^m$ chứa nhiều nhất $m$ vectơ trực chuẩn. Các tích vô hướng của mọi cặp là các phần tử của $A^* A$, nên tính $\mu$ tốn khoảng $mN^2$ phép toán. Trong ví dụ với ba cột, $\operatorname{spark}(A) = 3$ và $\mu = \frac{1}{\sqrt2}$.
@@ -43,6 +52,9 @@ $$ |v_i| \le \frac{\mu}{1 + \mu} \, \lVert v \rVert_1 . $$ {#eq:sprs-null-vector
 Vì $\langle a_i, a_i \rangle = 1$,
 $$ 0 = \langle a_i, Av \rangle = v_i + \sum_{j \ne i} \langle a_i, a_j \rangle v_j . $$
 Vậy $|v_i| \le \mu \sum_{j \ne i} |v_j| = \mu (\lVert v \rVert_1 - |v_i|)$. Giải bất đẳng thức này theo $|v_i|$.
+:::
+
+::: lean lem:sprs-null-vector
 :::
 
 ::: theorem thm:sprs-uniqueness (Tính duy nhất của biểu diễn thưa)
@@ -63,6 +75,9 @@ Do đó $\lVert z \rVert_0 > \frac12 \operatorname{spark}(A) > \lVert x \rVert_0
 Phần 2. Cho $Av = 0$ với $v \ne 0$ và $\lVert v \rVert_0 = \operatorname{spark}(A) \le 2k$. Tách giá của $v$ thành hai tập rời nhau, mỗi tập có nhiều nhất $k$ phần tử, và cho $v = x - z$ với $x$ và $z$ có giá trong hai tập này. Khi đó $x \ne z$ và $Ax = Az$.
 
 Phần 3. Cho $v \ne 0$ với $Av = 0$ và $s = \lVert v \rVert_0 = \operatorname{spark}(A)$. Cộng @eq:sprs-null-vector theo $s$ chỉ số của giá: $\lVert v \rVert_1 \le \frac{s \mu}{1 + \mu} \lVert v \rVert_1$. Vậy $s \ge \frac{1 + \mu}{\mu}$. Khẳng định cuối suy ra từ các phần 1 và 3.
+:::
+
+::: lean thm:sprs-uniqueness
 :::
 
 Với $N = m$ các cột của một từ điển là một cơ sở. Khi đó mọi biểu diễn là duy nhất, nên khẳng định cuối cũng đúng với $\mu > 0$.

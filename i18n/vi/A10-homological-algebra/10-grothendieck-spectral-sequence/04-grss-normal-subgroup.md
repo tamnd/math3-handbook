@@ -1,7 +1,7 @@
 ---
 title: "Một nhóm con chuẩn tắc"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/04-grss-normal-subgroup.md
-source_hash: "ba6676a3"
+source_hash: "0fcc8c28"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $N$ là một nhóm con chuẩn tắc của $G$, và $Q = G/N$. Theo @eq:grss-opening, hàm tử $A \mapsto A^G$ là hợp thành của $A \mapsto A^N$, từ các $G$-môđun đến các $Q$-môđun, và $B \mapsto B^Q$.
 
-::: theorem thm:grss-lhs (Lyndon, Hochschild, Serre)
+::: theorem thm:grss-lhs (Lyndon, Hochschild, Serre) {lean="none: Mathlib không có dãy phổ Lyndon Hochschild Serre"}
 Cho $A$ là một $G$-môđun. Các nhóm $H^q(N, A)$ và $H_q(N, A)$ là các $Q$-môđun một cách tự nhiên, và có các dãy phổ tự nhiên ở góc phần tư thứ nhất
 $$ E_2^{p,q} = H^p(Q, H^q(N, A)) \Rightarrow H^{p+q}(G, A) , \qquad E^2_{p,q} = H_p(Q, H_q(N, A)) \Rightarrow H_{p+q}(G, A) . $$ {#eq:grss-lhs}
 :::
@@ -29,7 +29,7 @@ Với đồng điều, $A \mapsto A_N$ là liên hợp trái của cùng hàm t�
 Trang thứ hai của một nhóm con chuẩn tắc $N$ với nhóm thương $Q$. Cạnh dưới có đối đồng điều của $Q$ với giá trị trong $A^N$, và cạnh trái có các phần tử bất biến của $Q$ trên đối đồng điều của $N$.
 :::
 
-::: proposition prop:grss-action-rows (Tác động trên các hàng)
+::: proposition prop:grss-action-rows (Tác động trên các hàng) {lean="none: phát biểu dùng dãy phổ Lyndon Hochschild Serre, mà Mathlib không có"}
 Cho $x \in Q$ là lớp của $g \in G$. Trên các đối xích $f\colon N^q \to A$, tác động của $x$ lên $H^q(N, A)$ là
 $$ (g \cdot f)(n_1, \dots, n_q) = g\, f(g^{-1}n_1g, \dots, g^{-1}n_qg) . $$ {#eq:grss-action}
 :::

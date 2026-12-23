@@ -14,6 +14,9 @@ with no constant term, since $q(P) = 0$.
 The line through $P$ with the direction $v$ is a tangent line of $q$ at $P$ if $t = 0$ is a double root of @eq:cnq-restrict, that is, if $\beta = 0$.
 :::
 
+::: lean def:cnq-tangent
+:::
+
 ::: proposition prop:cnq-tangent (The tangent line) {lean="none: this library has not stated it yet"}
 Let $P$ be a point of the conic $q$. If $A P + b \ne 0$, the conic has exactly one tangent line at $P$: the line
 $$ \hat P^{\mathsf T} \hat A \hat x = 0 , \qquad \text{or} \qquad (A P + b) \cdot (x - P) = 0 . $$
@@ -78,6 +81,9 @@ Four points, one fewer than five, leave one ratio free. So the conics through fo
 
 ::: definition def:cnq-pencil (Pencil of conics)
 Let $q_1$ and $q_2$ be conics that are not multiples of each other. The **pencil of conics** spanned by $q_1$ and $q_2$ is the family of the polynomials $s q_1 + t q_2$, with $(s, t) \ne (0, 0)$ and up to a factor.
+:::
+
+::: lean def:cnq-pencil
 :::
 
 Each member of the pencil passes through each common point of $q_1$ and $q_2$.

@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn nhiều chiều
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "99bb2db1"
+source_hash: "1ab0d1be"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Vậy $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \
 
 Khi $\Sigma$ suy biến, $\mathbf{X}$ nằm trên một không gian con afin thực sự của $\mathbb{R}^p$, và nó không có mật độ. Khi $\Sigma$ xác định dương, nó có mật độ.
 
-::: proposition prop:sdist-mvn-density (Mật độ của một vectơ chuẩn) {lean="none: Mathlib has no density of the multivariate Gaussian law; the change of variables by a square root of the covariance matrix is long"}
+::: proposition prop:sdist-mvn-density (Mật độ của một vectơ chuẩn) {lean="none: Mathlib không có mật độ của phân phối chuẩn nhiều chiều; phép đổi biến bằng một căn bậc hai của ma trận hiệp phương sai dài"}
 Cho $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ với $\Sigma$ xác định dương. Khi đó $\mathbf{X}$ có mật độ
 $$ f(\mathbf{x}) = \frac{1}{(2\pi)^{p/2} \sqrt{\det \Sigma}} \exp\Big(-\frac12 (\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu})\Big) , \qquad \mathbf{x} \in \mathbb{R}^p . $$ {#eq:sdist-mvn-density}
 :::
@@ -91,6 +91,9 @@ Cho $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$, và tách $\mathb
 Nếu các khối độc lập thì hiệp phương sai của một thành phần của khối này với một thành phần của khối kia bằng 0 (@thm:expectation-product-independent). Ngược lại, cho $\Sigma_{12} = 0$; khi đó $\Sigma_{21} = \Sigma_{12}^{\mathsf T} = 0$. Tách $\mathbf{t}$ thành $\mathbf{t}_1$ và $\mathbf{t}_2$. Dạng toàn phương trong @eq:sdist-mvn-mgf không có số hạng chéo: $\mathbf{t}^{\mathsf T}\Sigma\mathbf{t} = \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1 + \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2$. Vậy
 $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu}_1 + \frac12 \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1\Big) \exp\Big(\mathbf{t}_2^{\mathsf T}\boldsymbol{\mu}_2 + \frac12 \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2\Big) . $$
 Theo @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ và $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Cho $\mathbf{Y}_1$ và $\mathbf{Y}_2$ là hai vectơ độc lập có hai phân phối này. Hàm sinh mômen của cặp $(\mathbf{Y}_1, \mathbf{Y}_2)$ là tích các hàm sinh mômen của chúng, chính là vế phải ở trên. Theo tính duy nhất, hai khối của $\mathbf{X}$ độc lập.
+:::
+
+::: lean thm:sdist-mvn-independence
 :::
 
 Định lý cần phân phối đồng thời là chuẩn: hai biến chuẩn có hiệp phương sai 0 chưa chắc độc lập.

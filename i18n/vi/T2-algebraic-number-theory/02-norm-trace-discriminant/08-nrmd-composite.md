@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp thành"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/08-nrmd-composite.md
-source_hash: "79b5e912"
+source_hash: "a1579e90"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ là một số nguyên đại số, và nó nằm trong $L$. Vậy $d_Ky_i = \su
 *Biệt thức.* Cho $\rho_1, \dots, \rho_l$ là các phép nhúng của $L$. Với $x, x' \in K$ và $w, w' \in L$, tổng trên mọi cặp cho
 $$ \operatorname{Tr}_{KL/\mathbb{Q}}(xw \cdot x'w') = \sum_{h,g} \sigma_h(xx')\,\rho_g(ww') = \operatorname{Tr}_{K/\mathbb{Q}}(xx')\operatorname{Tr}_{L/\mathbb{Q}}(ww') . $$
 Vậy ma trận vết của các tích là [[kronecker-product|tích Kronecker]] $A \otimes B$ của hai ma trận vết $A$ và $B$, có cỡ $k$ và $l$. Ta có $A \otimes B = (A \otimes I_l)(I_k \otimes B)$. Nhân tử thứ hai là ma trận đường chéo khối với $k$ khối $B$. Nhân tử thứ nhất là ma trận đường chéo khối với $l$ khối $A$ sau cùng một phép đổi thứ tự của các hàng và của các cột. Vậy định thức là $\det(A)^l\det(B)^k = d_K^{\,l}d_L^{\,k}$. Đây là @eq:nrmd-composite.
+:::
+
+::: lean thm:nrmd-composite
 :::
 
 Phần cuối của chứng minh không dùng $\gcd(d_K, d_L) = 1$. Vậy khi $[KL : \mathbb{Q}] = kl$, các tích luôn có biệt thức $d_K^{\,l}d_L^{\,k}$, và $d_{KL}$ là thương của nó cho một số chính phương. Phần giữa cũng cho nhiều hơn: số $r$ luôn chia hết $\gcd(d_K, d_L)$.

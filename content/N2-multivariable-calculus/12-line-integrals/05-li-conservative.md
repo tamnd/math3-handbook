@@ -27,6 +27,9 @@ The point $\boldsymbol{\gamma}(s^*)$ lies in the open set $U$, so a ball $B = B(
 If $s^* < 1$, this gives points of $S$ larger than $s^*$, which is not possible. So $s^* = 1$, and the argument with $s = 1$ shows $1 \in S$. So $\mathbf{q} = \boldsymbol{\gamma}(1)$ is joined to $\mathbf{p}$ by a polygonal path in $U$.
 :::
 
+::: lean lem:li-polygonal
+:::
+
 A field $\mathbf{F}$ on $U$ has path-independent line integrals if $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ for each two piecewise smooth curves $\boldsymbol{\gamma}_1$ and $\boldsymbol{\gamma}_2$ in $U$ with the same start and the same end.
 
 ::: theorem thm:conservative-iff-path-independent (Conservative fields and path independence)
@@ -85,6 +88,9 @@ A conservative field of class $C^1$ is closed.
 
 ::: proof
 This is the computation before @def:closed-field.
+:::
+
+::: lean prop:li-conservative-closed
 :::
 
 The name "closed" comes from the language of differential forms, which N3 introduces, and has nothing to do with closed sets. In $\mathbb{R}^3$, with $\mathbf{F} = (P, Q, R)$, there are three conditions: $\partial P / \partial y = \partial Q / \partial x$, $\partial P / \partial z = \partial R / \partial x$ and $\partial Q / \partial z = \partial R / \partial y$.

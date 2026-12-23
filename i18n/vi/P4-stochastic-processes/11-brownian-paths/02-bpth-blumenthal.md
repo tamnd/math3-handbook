@@ -1,7 +1,7 @@
 ---
 title: Tính Markov và luật Blumenthal
 source: content/P4-stochastic-processes/11-brownian-paths/02-bpth-blumenthal.md
-source_hash: "c789b02e"
+source_hash: "e8e88d26"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Theo @thm:brown-invariance, chuyển động sau một thời điểm $s$ là m�
 ::: definition def:bpth-right-filtration (Giới hạn phải của bộ lọc)
 Với một chuyển động Brown $B$, đặt $\mathcal{F}_t = \sigma(B_u : u \le t)$ và
 $$ \mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s , \qquad t \ge 0 . $$
+:::
+
+::: lean def:bpth-right-filtration
 :::
 
 σ-đại số $\mathcal{F}_{0+}$ chính là σ-đại số mầm của P3. Một biến cố thuộc $\mathcal{F}_{t+}$ nếu với mọi $\varepsilon > 0$, quỹ đạo tính đến $t + \varepsilon$ quyết định được nó.
@@ -32,6 +35,9 @@ vì $W^n$ và $W$ có cùng phân phối. Hầu chắc chắn quỹ đạo liên
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
 Cho $F \subseteq \mathbb{R}^m$ là một tập đóng khác rỗng, và đặt $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. Các hàm này liên tục bị chặn, và chúng giảm về $\mathbf{1}_F$. Vậy @eq:bpth-markov-test đúng khi thay $f$ bởi $\mathbf{1}_F$, cũng theo định lý hội tụ bị trội. Các biến cố $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$, với mọi họ hữu hạn thời điểm và mọi tập đóng $F$, tạo thành một π-hệ, và chúng sinh ra $\sigma(W_t : t \ge 0)$. Theo @thm:indep-pi-system, $\mathcal{F}_{s+}$ và $\sigma(W_t : t \ge 0)$ độc lập.
+:::
+
+::: lean prop:bpth-markov
 :::
 
 Chứng minh dùng tính liên tục phải của các quỹ đạo ở một bước: các số gia sau $s_n$ tiến tới các số gia sau $s$. Tại $s = 0$, tương lai là toàn bộ quỹ đạo, và quá khứ tính đến $0+$ là một phần của nó. Vậy $\mathcal{F}_{0+}$ độc lập với chính nó. Đây là **luật 0-1 Blumenthal** [@blumenthal1957], mà P3 phát biểu không chứng minh (@prop:brown-blumenthal).

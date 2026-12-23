@@ -1,7 +1,7 @@
 ---
 title: Bản sửa đổi
 source: content/P4-stochastic-processes/10-brownian-construction/02-bmc-modifications.md
-source_hash: "ca38440b"
+source_hash: "13c81c8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Hai quá trình trên cùng một không gian xác suất có thể trùng nhau 
 Cho $X = (X_t)_{t \in T}$ và $Y = (Y_t)_{t \in T}$ là các quá trình trên cùng một không gian xác suất, nhận giá trị trong cùng một không gian. Nếu $\mathbb{P}(X_t = Y_t) = 1$ với mỗi $t \in T$, thì $Y$ là một **bản sửa đổi của một quá trình** $X$, còn gọi là một phiên bản của nó.
 :::
 
+::: lean def:bmc-modification
+:::
+
 ::: definition def:bmc-indistinguishable (Các quá trình không phân biệt được)
 Hai quá trình $X$ và $Y$ là **không phân biệt được** nếu có một biến cố $\Omega_0$ với $\mathbb{P}(\Omega_0) = 1$ sao cho $X_t(\omega) = Y_t(\omega)$ với mọi $\omega \in \Omega_0$ và mọi $t \in T$.
+:::
+
+::: lean def:bmc-indistinguishable
 :::
 
 Trong định nghĩa thứ nhất, tập có độ đo không $\{X_t \ne Y_t\}$ có thể phụ thuộc vào $t$. Trong định nghĩa thứ hai, một tập có độ đo không dùng chung cho mọi thời điểm. Ta đòi hỏi một biến cố $\Omega_0$, vì tập $\{X_t = Y_t \text{ với mọi } t\}$ không nhất thiết là một biến cố khi $T$ không đếm được.
@@ -37,6 +43,9 @@ Cho $X$ và $Y$ là các quá trình thực trên $[0, \infty)$, và cho $Y$ là
 ::: proof
 Cho $\Omega_0$ là một biến cố có xác suất $1$ mà trên đó ba điều sau đúng. Quỹ đạo của $X$ liên tục phải, quỹ đạo của $Y$ liên tục phải, và $X_q = Y_q$ với mọi số hữu tỉ $q \ge 0$. Điều kiện cuối là một giao đếm được của các biến cố có xác suất $1$, nên một biến cố như vậy tồn tại. Cho $\omega \in \Omega_0$ và $t \ge 0$. Chọn các số hữu tỉ $q_n > t$ với $q_n \to t$. Khi đó
 $$ X_t(\omega) = \lim_n X_{q_n}(\omega) = \lim_n Y_{q_n}(\omega) = Y_t(\omega) . $$
+:::
+
+::: lean prop:bmc-indistinguishable
 :::
 
 Chứng minh này cũng đúng trên $[0, 1]^d$ cho các quá trình có quỹ đạo liên tục, vì các điểm hữu tỉ trù mật. Vậy, nếu đồng nhất các quá trình không phân biệt được với nhau, thì một quá trình có nhiều nhất một bản sửa đổi liên tục. Việc còn lại là tìm ra một bản như vậy.

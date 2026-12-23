@@ -1,7 +1,7 @@
 ---
 title: "Mật độ"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/08-dzet-density.md
-source_hash: "327d40b7"
+source_hash: "13aa894b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Theo @thm:dzet-dirichlet với $m = 1$, tổng $\sum_p p^{-s}$ theo mọi số n
 ::: definition def:dzet-density (Mật độ Dirichlet)
 Một tập $A$ các số nguyên tố có **mật độ Dirichlet** $\delta$ nếu
 $$ \lim_{s \to 1,\ s > 1}\ \frac{\sum_{p \in A}p^{-s}}{\log\frac{1}{s-1}} = \delta . $$
+:::
+
+::: lean def:dzet-density
 :::
 
 Tập mọi số nguyên tố có mật độ $1$, và một tập hữu hạn có mật độ $0$. Nếu $A$ và $B$ rời nhau và có mật độ thì mật độ của $A \cup B$ là tổng của chúng. Theo @thm:dzet-dirichlet, các số nguyên tố $p \equiv a \pmod m$ với $\gcd(a, m) = 1$ có mật độ Dirichlet $1/\varphi(m)$.

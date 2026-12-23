@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc tốt nhất chống nhiễu"
 source: content/C6-signal-processing/04-filters/07-fltr-wiener.md
-source_hash: "b05053af"
+source_hash: "87d2fd36"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ c_x[k] = \mathbb{E}\big[ (x[n+k] - m)\, \overline{(x[n] - m)} \big] $$ {#eq:f
 không phụ thuộc vào $n$ với mọi $k \in \mathbb{Z}$. Tín hiệu $c_x$ là [tự hiệp phương sai]{.idx} của nó.
 :::
 
+::: lean def:fltr-wide-sense
+:::
+
 Từ đây trở đi, mọi trung bình bằng $0$. Khi đó $c_x[k] = \mathbb{E}\big[ x[n+k]\, \overline{x[n]} \big]$, và $c_x[0]$ là công suất trung bình. Theo bất đẳng thức Cauchy-Schwarz, $\lvert c_x[k] \rvert \le c_x[0]$, và $c_x[-k] = \overline{c_x[k]}$.
 
 Nhiễu trắng với phương sai $\sigma^2$ có $c_w = \sigma^2 \delta$. Ví dụ thứ hai của ta là tín hiệu của bản ghi có nhiễu trong phần đầu sách. Cho $w$ là nhiễu trắng với phương sai $1$, và cho
@@ -25,6 +28,9 @@ Khi đó $c_x[k] = 0.19 \sum_{j \ge 0} 0.9^{j}\, 0.9^{j+k} = 0.9^k$ với $k \ge
 ::: definition def:fltr-power-spectrum (Mật độ phổ công suất)
 Cho $x$ dừng theo nghĩa rộng với $c_x \in \ell^1$. **Mật độ phổ công suất** của nó là hàm liên tục
 $$ S_x(\omega) = \hat c_x(\omega) = \sum_{k \in \mathbb{Z}} c_x[k]\, e^{-ik\omega} . $$ {#eq:fltr-density}
+:::
+
+::: lean def:fltr-power-spectrum
 :::
 
 Tên gọi này có ba lý do. Thứ nhất, $S_x \ge 0$: với trung bình $0$, ta có

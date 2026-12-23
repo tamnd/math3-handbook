@@ -157,6 +157,9 @@ Every partial recursive function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{
 By @thm:murec-recursive-computable, $f = \varphi^{(k)}_e$ for some $e$. By @thm:murec-normal-form, $f(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$. Take $g(x, s) = \overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ and $u = U$; both are primitive recursive, and the terms for them have no $\operatorname{Mu}$. If $f$ is total, the run halts on every $x$ and the search stops.
 :::
 
+::: lean prop:murec-one-mu
+:::
+
 A term may use many searches, nested inside each other and inside recursions. @prop:murec-one-mu says that they can all be traded for one search at the outside, at the price of compiling the term into a program and searching for the run.
 
 The universal function is a further consequence. The function $(e, x) \mapsto \varphi^{(k)}_e(x)$ is $U(\mu s \, [\, T_k(e, x, s) \,])$ with $e$ now a variable, and that is a partial recursive function of $k + 1$ arguments. So it is computed by a program. Chapter 6 writes this program out, as the universal program.

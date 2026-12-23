@@ -10,12 +10,18 @@ A ring such as $\mathbb{Z}[\sqrt[3]{10}]$ is a good approximation of $\mathcal{O
 Let $K$ be a number field of degree $n$. An **order in a number field** $K$ is a subring $R$ of $K$ that is finitely generated as an abelian group and contains a basis of $K$ over $\mathbb{Q}$.
 :::
 
+::: lean def:nrmd-order
+:::
+
 Every element $b$ of an order $R$ is an integer of $K$, because $\mathbb{Z}[b] \subseteq R$ and $R$ is a finitely generated group (A7, @thm:intx-integral-criteria). So $R \subseteq \mathcal{O}_K$. The ring $\mathcal{O}_K$ is itself an order, and it contains all others. For this reason it is also called the **maximal order** of $K$. If $a$ is an integer of $K$ with $K = \mathbb{Q}(a)$, then $\mathbb{Z}[a]$ is an order, with the basis $1, a, \dots, a^{n-1}$.
 
 An order $R$ is a subgroup of $\mathcal{O}_K \cong \mathbb{Z}^n$ that contains $n$ linearly independent elements. So it is free of rank $n$, and the index $[\mathcal{O}_K : R]$ of the groups is finite (A4, @cor:snf-quotient-of-stacked).
 
 ::: definition def:nrmd-index (Index of an integer)
 Let $a$ be an integer of $K$ with $K = \mathbb{Q}(a)$. The *index of $a$* is the index $[\mathcal{O}_K : \mathbb{Z}[a]]$ of the group $\mathbb{Z}[a]$ in $\mathcal{O}_K$. In words, this number is the **index of an integer of K**.
+:::
+
+::: lean def:nrmd-index
 :::
 
 The index is $1$ exactly when $1, a, \dots, a^{n-1}$ is an integral basis.
@@ -50,12 +56,18 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \operatorname{disc}(e_1v_1, \dots, e_n
 since $v_1, \dots, v_n$ is an integral basis. For the last statement take $w_i = a^{i-1}$.
 :::
 
+::: lean thm:nrmd-index
+:::
+
 ::: corollary cor:nrmd-squarefree (Squarefree discriminant)
 Let $w_1, \dots, w_n$ be a basis of $K$ that consists of integers of $K$. If $\operatorname{disc}(w_1, \dots, w_n)$ is squarefree, then $w_1, \dots, w_n$ is an integral basis. More generally, the square of the index of its lattice divides $\operatorname{disc}(w_1, \dots, w_n)$.
 :::
 
 ::: proof
 The second statement is @eq:nrmd-index. If the discriminant is squarefree, its only square divisor is $1$, so the index is $1$.
+:::
+
+::: lean cor:nrmd-squarefree
 :::
 
 ::: example ex:nrmd-squarefree (Two rings that are complete)

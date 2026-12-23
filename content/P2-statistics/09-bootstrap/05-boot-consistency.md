@@ -25,6 +25,9 @@ For $c > 0$, $\sup_u |\Phi(cu) - \Phi(u)| \le \dfrac{|c - 1|}{\min(1, c) \sqrt{2
 Fix $u \ne 0$. By the mean value theorem, $\Phi(cu) - \Phi(u) = (c - 1) u \, \varphi(\xi)$ for some $\xi$ between $u$ and $cu$. With $k = \min(1, c)$ we have $|\xi| \ge k|u|$, so $\varphi(\xi) \le \varphi(ku)$. The function $y \mapsto |y| \varphi(y)$ has its largest value $\varphi(1) = \frac{1}{\sqrt{2\pi e}}$ at $y = \pm 1$. So $|u| \varphi(ku) = \frac1k |ku| \varphi(ku) \le \frac{1}{k\sqrt{2\pi e}}$.
 :::
 
+::: lean lem:boot-normal-scale
+:::
+
 ::: proof (Proof of the theorem)
 Fix the data. Under $P^*$ the $X_j^*$ are i.i.d. from $F_n$, with the mean $\bar X_n$, the variance $\hat\sigma_n^2$ and the third absolute central moment $\hat\rho_n = \frac1n \sum_i |X_i - \bar X_n|^3$. When $\hat\sigma_n > 0$, the Berry-Esseen bound (@prop:berry-esseen) for this law gives
 $$ \sup_y \Big| P^*\Big( \frac{\sqrt n (\bar X_n^* - \bar X_n)}{\hat\sigma_n} \le y \Big) - \Phi(y) \Big| \le \frac{C \hat\rho_n}{\hat\sigma_n^3 \sqrt n} . $$

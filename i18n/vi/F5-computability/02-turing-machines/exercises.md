@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/02-turing-machines/exercises.md
-source_hash: "9ed5e25b"
+source_hash: "2bf7e7b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,4 +103,7 @@ Dùng gói Go `examples/F5/tm`, với `go test ./F5/tm` từ `examples`, hoặc 
 
 ::: exercise exr:turm-lean {level=2 lean=true}
 Mathlib định nghĩa các băng là `Turing.Tape Γ`, các hướng là `Turing.Dir`, và các phép dịch là `Turing.Tape.move`. Chứng minh trong Lean rằng dịch sang trái rồi sang phải cho lại cùng băng đó, bằng bổ đề `Turing.Tape.move_left_right`, và rằng dịch sang phải rồi sang trái cũng vậy. So sánh `Turing.Tape` với các băng của @def:turm-configuration: đầu đọc ở đâu, và ký hiệu trống ở đâu?
+:::
+
+::: lean exr:turm-lean
 :::

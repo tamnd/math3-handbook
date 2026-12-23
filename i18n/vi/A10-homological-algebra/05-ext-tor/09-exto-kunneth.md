@@ -1,7 +1,7 @@
 ---
 title: "Hệ số phổ dụng và Künneth"
 source: content/A10-homological-algebra/05-ext-tor/09-exto-kunneth.md
-source_hash: "82b21327"
+source_hash: "a2c7d44a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $R$ là một miền iđêan chính, và cho $C$ và $D$ là các phức các $R$-môđun. $H(C)$ và $H(D)$ có xác định $H(C \otimes_R D)$ không? Nếu $R$ là một trường, thì $H^n(C \otimes D) \cong \bigoplus_{p+q=n} H^p(C) \otimes H^q(D)$. Nói chung Tor cho một số hạng thứ hai, và không có gì thêm, vì $\operatorname{Tor}_i$ là $0$ với $i \geq 2$.
 
-::: theorem thm:exto-kunneth (Định lý Künneth cho phức)
+::: theorem thm:exto-kunneth (Định lý Künneth cho phức) {lean="none: phát biểu dùng tích tenxơ của các phức, mà Mathlib không có"}
 Cho $C$ là một phức các môđun phẳng trên một miền iđêan chính $R$, và $D$ là một phức các $R$-môđun. Với mỗi $n$ có một dãy khớp tự nhiên
 $$ 0 \to \bigoplus_{p+q=n} H^p(C) \otimes_R H^q(D) \to H^n(C \otimes_R D) \to \bigoplus_{p+q=n+1} \operatorname{Tor}_1^R(H^p(C), H^q(D)) \to 0 . $$ {#eq:exto-kunneth}
 Nó chẻ ra khi mọi môđun $C^p$ và $D^q$ là xạ ảnh. Đây là **định lý Künneth cho phức**.
@@ -42,7 +42,7 @@ Tích tensor của $H(C)$ với chính nó không thấy $H_3$.
 
 ## Hệ số phổ dụng
 
-::: theorem thm:exto-universal-coefficients (Hệ số phổ dụng)
+::: theorem thm:exto-universal-coefficients (Hệ số phổ dụng) {lean="none: phát biểu dùng tích tenxơ của các phức, mà Mathlib không có"}
 Cho $R$ là một miền iđêan chính, $M$ là một $R$-môđun và $C$ là một phức các $R$-môđun xạ ảnh. Với mỗi $n$ có các dãy khớp, tự nhiên theo $C$ và $M$,
 $$ 0 \to H_n(C) \otimes_R M \to H_n(C \otimes_R M) \to \operatorname{Tor}_1^R(H_{n-1}(C), M) \to 0 , $$ {#eq:exto-uct-homology}
 $$ 0 \to \operatorname{Ext}_R^1(H_{n-1}(C), M) \to H^n(\operatorname{Hom}^\bullet(C, M)) \to \operatorname{Hom}_R(H_n(C), M) \to 0 . $$ {#eq:exto-uct-cohomology}

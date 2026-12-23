@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức của một cơ sở"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/03-nrmd-basis.md
-source_hash: "7b6cd9f6"
+source_hash: "e7fe5fdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:nrmd-discriminant (Biệt thức của một cơ sở)
 Cho $K$ là một trường số bậc $n$, và cho $w_1, \dots, w_n$ là một cơ sở của $K$ trên $\mathbb{Q}$. Khi đó **biệt thức của một cơ sở** là định thức gồm vết của các tích của nó,
 $$ \operatorname{disc}(w_1, \dots, w_n) = \det\bigl(\operatorname{Tr}(w_i w_j)\bigr)_{1 \le i, j \le n} . $$ {#eq:nrmd-disc}
+:::
+
+::: lean def:nrmd-discriminant
 :::
 
 Nó là một số hữu tỉ. Nó khác không, vì dạng vết của một mở rộng tách được là không suy biến (A7, @lem:intx-trace-form). Nếu mọi $w_i$ là số nguyên của $K$, thì nó nằm trong $\mathbb{Z}$, theo @prop:nrmd-embeddings. Thứ tự của các $w_i$ không có ảnh hưởng, vì một hoán vị thay đổi các hàng và các cột theo cùng một cách.
@@ -30,6 +33,9 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \det\bigl(\sigma_i(w_j)\bigr)^2 . $$ {
 
 ::: proof
 Cho $S$ là ma trận có phần tử $\sigma_i(w_j)$ ở hàng $i$ và cột $j$. Phần tử của $S^{\mathsf T}S$ ở hàng $j$ và cột $l$ là $\sum_i \sigma_i(w_j)\sigma_i(w_l) = \sum_i \sigma_i(w_j w_l)$. Đây là $\operatorname{Tr}(w_j w_l)$ theo @eq:nrmd-absolute. Vậy biệt thức là $\det(S^{\mathsf T}S) = \det(S)^2$.
+:::
+
+::: lean prop:nrmd-square
 :::
 
 Số $\det(S)$ có thể vô tỉ hoặc không thực. Với $1, \sqrt 2$ nó là $-2\sqrt 2$, và với $1, i$ nó là $-2i$. Các bình phương là $8$ và $-4$.
@@ -56,10 +62,16 @@ Vậy mọi cơ sở của $K$ có biệt thức cùng dấu. Nếu hai cơ sở
 Công thức là A7, @eq:intx-disc-change. Nó cũng suy ra từ @prop:nrmd-square, vì ma trận của các $\sigma_i(v_j)$ là $S P^{\mathsf T}$. Số $\det(P)$ là hữu tỉ và khác không, nên bình phương của nó dương. Nếu hai cơ sở sinh ra cùng một nhóm con, thì $P$ và $P^{-1}$ có các phần tử trong $\mathbb{Z}$. Vậy $\det(P)$ là $1$ hoặc $-1$, và bình phương của nó là $1$.
 :::
 
+::: lean prop:nrmd-change
+:::
+
 Chẳng hạn, $1, 5\sqrt 3$ là $1, \sqrt 3$ với phần tử thứ hai nhân với $5$. Vậy biệt thức của nó là $25 \cdot 12 = 300$.
 
 ::: definition def:nrmd-field-discriminant (Biệt thức của trường số)
 Với một trường số $K$, ta gọi biệt thức của một cơ sở nguyên của $K$ là **biệt thức của trường số** đó. Ta viết nó là $d_K$.
+:::
+
+::: lean def:nrmd-field-discriminant
 :::
 
 Một cơ sở nguyên tồn tại theo @thm:nfld-integral-basis, và hai cơ sở nguyên bất kỳ sinh ra cùng một nhóm $\mathcal{O}_K$. Vậy $d_K$ được định nghĩa tốt, và nó là một số nguyên khác không có dấu. Với $K = \mathbb{Q}$ cơ sở là $1$ và $d_{\mathbb{Q}} = 1$. Với một số $d \neq 0, 1$ không có ước chính phương, A7, @prop:intx-discriminant cho

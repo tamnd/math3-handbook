@@ -16,6 +16,9 @@ There is no total computable function $b$ such that for every $e \in K$ the run 
 Suppose that $b$ is such a function. To decide whether $e \in K$, compute $b(e)$, run $P_e$ on $e$ for $b(e)$ steps, and answer $1$ if the run has halted by then and $0$ if not. The run of $b(e)$ steps is computable: start from $\operatorname{init}_1(e, e)$ and apply $\operatorname{step}$ at most $b(e)$ times, testing $\operatorname{Halt}$ each time (@thm:murec-step-primitive). If $e \in K$, the run halts within $b(e)$ steps and the answer is $1$. If $e \notin K$, the run never halts and the answer is $0$. So $\chi_K$ is computable, which contradicts @thm:halt-halting.
 :::
 
+::: lean prop:halt-time-bound
+:::
+
 The running time of $P_e$ on $e$ is itself partial computable, with domain $K$; what the proposition rules out is a total computable bound.
 
 ## The busy beaver
@@ -58,6 +61,9 @@ The partial function $\psi(e) \simeq \varphi_e(e) + 1$ is partial computable, it
 
 ::: proof
 $\psi(e) \simeq \Phi(e, e) + 1$ is partial computable by @thm:halt-universal, and it is defined exactly when $\varphi_e(e) \downarrow$. Let $g$ be total computable, and let $d$ be an index of $g$. Then $\varphi_d(d) = g(d)$ is defined, so $d \in K$. If $g$ extended $\psi$, then $g(d) = \psi(d) = \varphi_d(d) + 1 = g(d) + 1$, which is false.
+:::
+
+::: lean thm:halt-no-extension
 :::
 
 The set $\{ e : \varphi_e \text{ total} \}$ is not decidable either (@exr:halt-total-set), and Chapter 8 shows that it is not even listable.

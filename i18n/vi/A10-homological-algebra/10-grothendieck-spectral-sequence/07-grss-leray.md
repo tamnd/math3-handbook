@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ liên tục và phủ mở"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/07-grss-leray.md
-source_hash: "6f726c64"
+source_hash: "6dd3df96"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $f\colon X \to Y$ là một ánh xạ liên tục. Ảnh trực tiếp $f_\ast\mathcal{F}$ của một bó $\mathcal{F}$ trên $X$ có $f_\ast\mathcal{F}(V) = \mathcal{F}(f^{-1}(V))$. Với $V = Y$, điều này nói rằng $\Gamma(Y, f_\ast\mathcal{F}) = \Gamma(X, \mathcal{F})$. Vậy một lần nữa, một hàm tử là một hợp thành.
 
-::: theorem thm:grss-leray (Dãy phổ Leray)
+::: theorem thm:grss-leray (Dãy phổ Leray) {lean="none: phát biểu dùng ảnh trực tiếp dẫn xuất của các bó, mà Mathlib không có"}
 Cho $\mathcal{F}$ là một bó các nhóm abel trên $X$. Có một dãy phổ tự nhiên ở góc phần tư thứ nhất
 $$ E_2^{p,q} = H^p(Y, R^qf_\ast\mathcal{F}) \Rightarrow H^{p+q}(X, \mathcal{F}) , $$ {#eq:grss-leray}
 và $R^qf_\ast\mathcal{F}$ là bó hóa của tiền bó $V \mapsto H^q(f^{-1}(V), \mathcal{F})$.
@@ -41,7 +41,7 @@ Bây giờ cho $\mathcal{U} = (U_i)_{i \in S}$ là một phủ mở của $X$ v�
 $$ \check{C}^p(\mathcal{U}, \mathcal{G}) = \prod_{i_0 < \dots < i_p} \mathcal{G}(U_{i_0 \dots i_p}) , \qquad (dc)_{i_0 \dots i_{p+1}} = \sum_{k=0}^{p+1} (-1)^k \, c_{i_0 \dots \widehat{i_k} \dots i_{p+1}} \big|_{U_{i_0 \dots i_{p+1}}} . $$ {#eq:grss-cech}
 Dấu mũ có nghĩa là chỉ số đó bị bỏ đi. Đối đồng điều của phức này là $\check{H}^p(\mathcal{U}, \mathcal{G})$. Với một bó $\mathcal{F}$, tiên đề dán nói rằng $\check{H}^0(\mathcal{U}, \mathcal{F}) = \mathcal{F}(X)$. Cho $\mathcal{H}^q(\mathcal{F})$ là tiền bó $V \mapsto H^q(V, \mathcal{F})$.
 
-::: theorem thm:grss-cech (Từ Čech đến các hàm tử dẫn xuất)
+::: theorem thm:grss-cech (Từ Čech đến các hàm tử dẫn xuất) {lean="none: Mathlib không có sự so sánh đối đồng điều Čech với đối đồng điều bó"}
 Cho $\mathcal{F}$ là một bó các nhóm abel trên $X$ và $\mathcal{U}$ là một phủ mở.
 
 1. Nếu $\mathcal{F}$ là bó nhão, thì $\check{H}^p(\mathcal{U}, \mathcal{F}) = 0$ với $p > 0$.
@@ -61,7 +61,7 @@ Theo @thm:drvf-flasque, phức $\mathcal{C}(X)$ có đối đồng điều $H^p(
 
 Đây là **dãy phổ từ Čech đến hàm tử dẫn xuất**. Trường hợp tốt nhất của nó là một phủ bởi các tập không có đối đồng điều.
 
-::: corollary cor:grss-leray-cover (Các phủ không có đối đồng điều)
+::: corollary cor:grss-leray-cover (Các phủ không có đối đồng điều) {lean="none: phát biểu dùng sự so sánh đối đồng điều Čech với đối đồng điều bó, mà Mathlib không có"}
 Cho $H^q(U_{i_0 \dots i_p}, \mathcal{F}) = 0$ với mọi $q > 0$ và mọi $i_0 < \dots < i_p$. Khi đó $\check{H}^p(\mathcal{U}, \mathcal{F}) \cong H^p(X, \mathcal{F})$ với mọi $p$.
 :::
 
@@ -119,7 +119,7 @@ Các nhóm Čech của một phủ có thể quá nhỏ. Với một bó $\mathc
 $$ 0 \to \check{H}^1(\mathcal{U}, \mathcal{F}) \to H^1(X, \mathcal{F}) \to \check{H}^0(\mathcal{U}, \mathcal{H}^1(\mathcal{F})) \subseteq \prod_i H^1(U_i, \mathcal{F}) . $$ {#eq:grss-cech-h1}
 Vậy $\check{H}^1(\mathcal{U}, \mathcal{F})$ gồm các lớp trở thành $0$ trên mỗi $U_i$.
 
-::: proposition prop:grss-cech-h1 (Các lớp Čech ở bậc một)
+::: proposition prop:grss-cech-h1 (Các lớp Čech ở bậc một) {lean="none: phát biểu dùng sự so sánh đối đồng điều Čech với đối đồng điều bó, mà Mathlib không có"}
 $H^1(X, \mathcal{F})$ là hợp của các nhóm con $\check{H}^1(\mathcal{U}, \mathcal{F})$ trên mọi phủ mở $\mathcal{U}$. Nó là giới hạn thuận của các nhóm này theo phép làm mịn phủ.
 :::
 

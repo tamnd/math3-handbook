@@ -12,7 +12,7 @@ Choose a *section*: an element $u(g) \in E$ with $\pi(u(g)) = g$ for each $g \in
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}
 with $f(g, h) \in A$. The function $f\colon G \times G \to A$ is the **factor set** of the section. It measures how far $u$ is from a homomorphism.
 
-::: theorem thm:grco-extensions (Extensions and the second cohomology group)
+::: theorem thm:grco-extensions (Extensions and the second cohomology group) {lean="none: Mathlib has the second cohomology group and group extensions separately, but not their bijection for a general module"}
 Let $A$ be a $G$-module. Each factor set is a cocycle, and its class in $H^2(G, A)$ depends only on the extension. This gives a bijection from the equivalence classes of extensions of $A$ by $G$ with the given action to $H^2(G, A)$. The class is $0$ exactly when the extension splits.
 :::
 
@@ -46,7 +46,7 @@ A class counts extensions with their maps, and not groups. The three classes of 
 
 For $G = C_n$ one element of $A$ is enough, as in the opening section.
 
-::: proposition prop:grco-cyclic-extensions (Extensions with a cyclic quotient)
+::: proposition prop:grco-cyclic-extensions (Extensions with a cyclic quotient) {lean="none: the proof is long and is left to a later pass"}
 Let $G = C_n = \langle s \rangle$, and let $A$ be a $G$-module. For $a \in A^G$ let
 $$ c_a(s^i, s^j) = \begin{cases} a & \text{if } i + j \geq n , \\ 0 & \text{if } i + j < n , \end{cases} \qquad 0 \leq i, j < n . $$ {#eq:grco-carry}
 Then $c_a$ is a cocycle, and $a \mapsto c_a$ induces an isomorphism $A^G/NA \cong H^2(G, A)$. The extension of $c_a$ is the one in which some $u$ over $s$ has $u^n = a$.
@@ -96,7 +96,7 @@ The order profile decides the isomorphism class of a group of order at most $15$
 
 ## When all extensions split
 
-::: lemma lem:grco-average (Mean value over the group)
+::: lemma lem:grco-average (Mean value over the group) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ be finite, $n \geq 1$, and let $f$ be a cocycle of degree $n$. Put $b(g_1, \dots, g_{n-1}) = \sum_{k \in G} f(g_1, \dots, g_{n-1}, k)$. Then $db = (-1)^n \lvert G \rvert f$.
 :::
 
@@ -104,7 +104,7 @@ Let $G$ be finite, $n \geq 1$, and let $f$ be a cocycle of degree $n$. Put $b(g_
 Take the sum of $(df)(g_1, \dots, g_n, k) = 0$ over $k \in G$. The first $n$ terms of @eq:grco-cochain give the first $n$ terms of $(db)(g_1, \dots, g_n)$. The next term is $(-1)^n \sum_k f(g_1, \dots, g_{n-1}, g_nk) = (-1)^n b(g_1, \dots, g_{n-1})$, which is the last term of $db$. The final term gives $(-1)^{n+1} \lvert G \rvert f(g_1, \dots, g_n)$. So $db + (-1)^{n+1} \lvert G \rvert f = 0$.
 :::
 
-::: corollary cor:grco-annihilate (The order kills)
+::: corollary cor:grco-annihilate (The order kills) {lean="none: the proof needs the restriction and corestriction maps in all degrees, which Mathlib does not have"}
 Let $G$ be finite and $n \geq 1$. Then $\lvert G \rvert \cdot H^n(G, A) = 0$. If multiplication by $\lvert G \rvert$ is bijective on $A$, then $H^n(G, A) = 0$.
 :::
 

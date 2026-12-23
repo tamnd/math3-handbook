@@ -73,6 +73,9 @@ Both classes of functions in part 3 are dense in $L^2(\mathbb{R})$. The equation
 A sequence $h \in \ell^2(\mathbb{Z})$ is a **conjugate mirror filter** if $m_0 = \frac{1}{\sqrt2} \hat h$ satisfies @eq:wvlt-cmf.
 :::
 
+::: lean def:wvlt-conjugate-mirror
+:::
+
 In terms of the taps, @eq:wvlt-cmf says that $h$ is orthogonal to its moves by even numbers:
 $$ \sum_n \overline{h[n]} \, h[n + 2k] = \begin{cases} 1 & k = 0 , \\ 0 & k \ne 0 . \end{cases} $$ {#eq:wvlt-cmf-taps}
 Indeed the left side is the Fourier coefficient of index $2k$ of $|\hat h|^2$, up to the sign of the index. The sum $|\hat h(\omega)|^2 + |\hat h(\omega + \pi)|^2$ keeps exactly the coefficients of even index and doubles them.

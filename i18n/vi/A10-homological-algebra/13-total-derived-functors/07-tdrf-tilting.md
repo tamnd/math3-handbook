@@ -1,7 +1,7 @@
 ---
 title: "Môđun nghiêng và tương đương dẫn xuất"
 source: content/A10-homological-algebra/13-total-derived-functors/07-tdrf-tilting.md
-source_hash: "544395c0"
+source_hash: "4870c568"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Hai vành có các phạm trù môđun tương đương đúng khi một vành có một vật sinh xạ ảnh hữu hạn sinh với vành kia là vành tự đồng cấu của nó (@thm:mrt-morita). Với các phạm trù dẫn xuất, ta có thể thay vật sinh này bằng một thứ yếu hơn. Viết $\operatorname{add} T$ cho các hạng tử trực tiếp của các tổng trực tiếp hữu hạn các bản sao của $T$.
 
-::: definition def:tdrf-tilting (Môđun nghiêng)
+::: definition def:tdrf-tilting (Môđun nghiêng) {lean="none: Mathlib không có các môđun nghiêng và các phức nghiêng"}
 Một $R$-môđun trái $T$ là một **môđun nghiêng** nếu
 
 1. $T$ có một giải thức hữu hạn gồm các môđun xạ ảnh hữu hạn sinh;
@@ -21,7 +21,7 @@ Một $R$-môđun trái $T$ là một **môđun nghiêng** nếu
 Cho $S = \operatorname{End}_R(T)^{\mathrm{op}}$. Khi đó $T$ là một $(R, S)$-song môđun với $x \cdot s = s(x)$. Theo @thm:tdrf-adjunction, hàm tử
 $$ \Psi = T \otimes^{\mathbf{L}}_S -\colon \mathsf{D}(S) \to \mathsf{D}(R) \quad \text{là liên hợp trái của} \quad \Phi = \mathbf{R}\operatorname{Hom}_R(T, -) . $$ {#eq:tdrf-tilting-pair}
 
-::: theorem thm:tdrf-tilting (Các môđun nghiêng cho các tương đương)
+::: theorem thm:tdrf-tilting (Các môđun nghiêng cho các tương đương) {lean="none: phát biểu dùng các môđun nghiêng và các phức nghiêng, mà Mathlib không có"}
 Cho $T$ là một môđun nghiêng trên $R$, và cho $S = \operatorname{End}_R(T)^{\mathrm{op}}$. Khi đó $\Phi\colon \mathsf{D}(R) \to \mathsf{D}(S)$ và $\Psi$ là hai tương đương nghịch đảo của nhau giữa các phạm trù tam giác. $\Phi$ gửi $T$ đến $S$.
 :::
 
@@ -111,13 +111,13 @@ Bước thứ hai kết thúc, vì hạt nhân sống trên các đỉnh ở sau
 
 Một vành có thể có cùng phạm trù dẫn xuất với $R$ mà không có môđun nghiêng nào. Khi đó các phức thay cho môđun $T$.
 
-::: definition def:tdrf-equivalence (Tương đương dẫn xuất và phức nghiêng)
+::: definition def:tdrf-equivalence (Tương đương dẫn xuất và phức nghiêng) {lean="none: Mathlib không có các môđun nghiêng và các phức nghiêng"}
 Một **tương đương dẫn xuất** giữa các vành $R$ và $S$ là một tương đương của các phạm trù tam giác $\mathsf{D}(R) \to \mathsf{D}(S)$. Một **phức nghiêng** trên $R$ là một phức hoàn hảo $T$ có hai tính chất. Thứ nhất, $\operatorname{Hom}_{\mathsf{D}(R)}(T, T[n]) = 0$ với mọi $n \neq 0$. Thứ hai, $R$ thuộc phạm trù con tam giác nhỏ nhất của $\mathsf{D}(R)$ chứa $T$ và đóng dưới việc lấy hạng tử trực tiếp.
 :::
 
 Một môđun nghiêng là một phức nghiêng. Một tương đương $\mathsf{D}(S) \to \mathsf{D}(R)$ gửi $S$ đến một phức nghiêng, vì các phức hoàn hảo là các vật compact (@thm:dcat-perfect). Rickard đã chứng minh chiều ngược lại.
 
-::: theorem thm:tdrf-rickard (Rickard)
+::: theorem thm:tdrf-rickard (Rickard) {lean="none: phát biểu dùng các môđun nghiêng và các phức nghiêng, mà Mathlib không có"}
 Với các vành $R$ và $S$, các điều sau là tương đương.
 
 1. Có một tương đương dẫn xuất $\mathsf{D}(R) \to \mathsf{D}(S)$.

@@ -62,6 +62,9 @@ In a one-parameter exponential family in natural form, $-\ell_n''(\eta) = I_n(\e
 Up to a constant, $\ell_n(\eta) = \eta \sum_i T(x_i) - nA(\eta)$, so $-\ell_n''(\eta) = nA''(\eta)$, which does not depend on the data. Its mean is itself, and $I_n(\eta) = -E_\eta \ell_n''(\eta) = nA''(\eta)$ by @thm:mle-information-identity.
 :::
 
+::: lean prop:mle-fisher-scoring
+:::
+
 ## The shape of a gamma law
 
 ::: example ex:mle-gamma-shape

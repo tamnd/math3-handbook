@@ -41,7 +41,7 @@ For part 2, $0 \to A \to I^0 \to I^1$ is exact. If $F$ is left exact, then $0 \t
 
 ## The long exact sequence
 
-::: theorem thm:drvf-long-exact (Long exact sequence of derived functors)
+::: theorem thm:drvf-long-exact (Long exact sequence of derived functors) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{A}$ have enough injectives, let $F\colon \mathcal{A} \to \mathcal{B}$ be left exact, and let $0 \to A \to B \to C \to 0$ be exact in $\mathcal{A}$. There is a long exact sequence
 $$ 0 \to F(A) \to F(B) \to F(C) \xrightarrow{\ \delta\ } R^1F(A) \to R^1F(B) \to R^1F(C) \xrightarrow{\ \delta\ } R^2F(A) \to \cdots . $$ {#eq:drvf-long}
 It is natural: a morphism of short exact sequences gives a morphism of long exact sequences, and the squares with $\delta$ commute.

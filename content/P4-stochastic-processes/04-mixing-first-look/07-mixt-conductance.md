@@ -11,6 +11,9 @@ be the flow from $A$ to $B$, and for $A \ne \emptyset$ let $\Phi(A) = \frac{Q(A,
 $$ \Phi_* = \min \Big\{ \Phi(A) : A \subseteq S , \ 0 < \pi(A) \le \tfrac12 \Big\} . $$
 :::
 
+::: lean def:mixt-conductance
+:::
+
 So $Q(A, B)$ is the probability that a stationary chain is in $A$ at the time $0$ and in $B$ at the time $1$. The number $\Phi(A)$ is the probability to leave $A$ in one step from a stationary start in $A$. Irreducibility gives $\Phi_* > 0$. Also $Q(A, A^c) = Q(A^c, A)$, also without reversibility: both are $\pi(A) - Q(A, A)$, because $Q(S, A) = \pi(A) = Q(A, S)$. A set with a small $\Phi(A)$ is a bottleneck, and $\Phi_*$ is also called the bottleneck ratio of the chain.
 
 The definition uses only the flow between different states, so the lazy version of $P$ has half the conductance of $P$.
@@ -24,6 +27,9 @@ $$ t_{\mathrm{mix}}(\tfrac14) \ge \frac{1}{4 \Phi(A)} , \qquad \text{and in part
 Start the chain with the law $\mu(x) = \pi(x) \mathbf{1}_A(x)/\pi(A)$. As $\mu \le \pi/\pi(A)$, also $\mu P^r \le \pi P^r/\pi(A) = \pi/\pi(A)$ for each $r$. If the chain is outside $A$ at the time $t$, then it left $A$ at some step $r + 1 \le t$. So
 $$ \mu P^t(A^c) \le \sum_{r = 0}^{t - 1} \sum_{x \in A} \mu P^r(x) P(x, A^c) \le t \, \frac{Q(A, A^c)}{\pi(A)} = t \, \Phi(A) . $$
 Since $\pi(A^c) \ge \frac12$, we get $d_{TV}(\mu P^t, \pi) \ge \pi(A^c) - \mu P^t(A^c) \ge \frac12 - t \Phi(A)$. The law $\mu P^t$ is a mean of the laws $P^t(x, \cdot)$, so its distance to $\pi$ is at most $d(t)$. If $d(t) \le \frac14$, then $t \Phi(A) \ge \frac14$.
+:::
+
+::: lean prop:mixt-bottleneck
 :::
 
 The proposition needs one good set, not the best one. It is the usual way to prove that a chain is slow.
@@ -67,6 +73,9 @@ func Conductance(P Matrix, pi []float64) (phi float64, set uint) {
     return phi, set
 }
 ```
+:::
+
+::: lean alg:mixt-conductance
 :::
 
 For larger chains a search is hopeless, and one relies on the next theorem or on a guess of a good set. For the lazy walk on $\{0, 1\}^3$ the program finds $\Phi_* = \frac16$, with a face of the cube as the best set.

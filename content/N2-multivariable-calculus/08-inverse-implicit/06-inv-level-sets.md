@@ -58,6 +58,9 @@ So $\mathbf{v}$ is a tangent vector. Renumbering the coordinates does not change
 The kernel of an $m \times n$ matrix of rank $m$ has the dimension $n - m$, by the rank-nullity theorem (@thm:rank-nullity-maps).
 :::
 
+::: lean prop:tangent-space-kernel
+:::
+
 The kernel consists of the vectors that are orthogonal to all the rows of $D\mathbf{F}(\mathbf{a})$, that is, to the gradients $\nabla F_1(\mathbf{a}), \dots, \nabla F_m(\mathbf{a})$. For one equation, $T_{\mathbf{a}}S$ is the plane orthogonal to $\nabla F(\mathbf{a})$, as in Chapter 5 (@prop:chain-gradient-level-set). The set $\mathbf{a} + T_{\mathbf{a}}S$ is the tangent plane, or the tangent line when $n - m = 1$. When $S$ is the graph of a function of two variables, this is the tangent plane of Chapter 4 (@def:tangent-plane).
 
 ## Examples

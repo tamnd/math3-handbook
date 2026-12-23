@@ -1,7 +1,7 @@
 ---
 title: "Bước nhảy"
 source: content/F5-computability/10-arithmetical-hierarchy/04-ahier-jump.md
-source_hash: "bc904a83"
+source_hash: "20fb3bf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:ahier-jump (Bước nhảy Turing)
 **Bước nhảy Turing** của một tập $A$ là $A' = \{ e : \varphi^A_e(e) \downarrow \}$. Các lặp của nó là $A^{(0)} = A$ và $A^{(n + 1)} = (A^{(n)})'$. Đặc biệt $\emptyset^{(n)}$ là bước nhảy thứ $n$ của tập rỗng, và $\emptyset'' = \emptyset^{(2)}$.
+:::
+
+::: lean def:ahier-jump
 :::
 
 Với lời sấm $\emptyset$, mọi câu trả lời đều là không, nên một chương trình có lời sấm hoạt động như một chương trình thông thường.

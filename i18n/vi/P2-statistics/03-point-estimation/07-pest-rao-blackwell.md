@@ -1,7 +1,7 @@
 ---
 title: Rao-Blackwell và Lehmann-Scheffé
 source: content/P2-statistics/03-point-estimation/07-pest-rao-blackwell.md
-source_hash: "f766652f"
+source_hash: "facbcd51"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Cho $T$ là một thống kê đủ đầy đủ, và cho $\psi(T)$ là một ư
 
 ::: proof
 Cho $\delta$ là một ước lượng không chệch bất kỳ của $g(\theta)$ với phương sai hữu hạn, và cho $\delta^* = E(\delta \mid T)$, một hàm của $T$. Theo @thm:pest-rao-blackwell, $\delta^*$ không chệch và $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. Cả $\delta^*$ và $\psi(T)$ đều là những hàm không chệch của $T$, nên $E_\theta\big( \delta^* - \psi(T) \big) = 0$ với mọi $\theta$. Tính đầy đủ cho $\delta^* = \psi(T)$ với xác suất 1. Do đó $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ với mọi $\theta$. Nếu dấu bằng xảy ra với mọi $\theta$ thì phần 3 của @thm:pest-rao-blackwell cho $\delta = \delta^* = \psi(T)$ với xác suất 1.
+:::
+
+::: lean thm:pest-lehmann-scheffe
 :::
 
 Định lý [@lehmann1950] cho một công thức: tìm một thống kê đủ đầy đủ $T$, rồi giải $E_\theta \psi(T) = g(\theta)$, hoặc lấy điều kiện của một ước lượng không chệch bất kỳ theo $T$.

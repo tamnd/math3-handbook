@@ -8,6 +8,9 @@ The motions of the sphere are the orthogonal matrices. The motions of $\mathbf{H
 The **Lorentz group** $\mathrm{O}(2,1)$ is the set of the real $3 \times 3$ matrices $A$ with $A^{\mathsf{T}} J A = J$. Its subset $\mathrm{O}^+(2,1)$ consists of the matrices $A$ in $\mathrm{O}(2,1)$ with $A(\mathbf{H}^2) = \mathbf{H}^2$.
 :::
 
+::: lean def:hyb-lorentz-group
+:::
+
 The condition says that $\langle A x, A y \rangle = \langle x, y \rangle$ for all $x$ and $y$. It gives $\det A = \pm 1$ and $A^{-1} = J A^{\mathsf{T}} J$, so $\mathrm{O}(2,1)$ is a subgroup of $\mathrm{GL}(3, \mathbb{R})$ (@def:grp-general-linear). A matrix lies in it exactly when its columns $c_i$ satisfy $\langle c_i, c_j \rangle = \langle e_i, e_j \rangle$.
 
 ::: lemma lem:hyb-keep-sheet (Keeping the sheet) {lean="none: this library has not stated it yet"}
@@ -36,11 +39,17 @@ Let $x$ lie in $\mathbf{H}^2$ and $r = d(e_3, x)$, so that $x_3 = \cosh r$ and $
 A **hyperbolic isometry** is a map $f : \mathbf{H}^2 \to \mathbf{H}^2$ with $d(f(x), f(y)) = d(x, y)$ for all $x$ and $y$.
 :::
 
+::: lean def:hyb-isometry
+:::
+
 Since $\cosh$ is injective on $[0, \infty)$, a map $f$ is an isometry exactly when it keeps the form of each pair of points. Each matrix of $\mathrm{O}^+(2,1)$ gives one.
 
 ::: definition def:hyb-reflection (Hyperbolic reflection)
 Let $n$ be a unit normal. The **hyperbolic reflection** in $L_n$ is the map
 $$r_n(x) = x - 2 \langle x, n \rangle n.$$
+:::
+
+::: lean def:hyb-reflection
 :::
 
 This is @def:sph-reflection with the Lorentz form in place of the dot product. Its matrix is $I - 2 n n^{\mathsf{T}} J$, as for a Householder reflection (@def:householder-reflection). Expand to check that it keeps the form:

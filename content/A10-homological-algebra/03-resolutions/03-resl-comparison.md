@@ -47,7 +47,7 @@ Let $P$ and $P'$ be projective resolutions of $M$. There is a homotopy equivalen
 
 ## What every resolution shares
 
-::: proposition prop:resl-invariant (Independence of the choice)
+::: proposition prop:resl-invariant (Independence of the choice) {lean="none: the proof is long and is left to a later pass"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ be an additive functor between abelian categories, and let $P$ and $P'$ be projective resolutions of $M$. Then $H^i(F(P)) \cong H^i(F(P'))$ for every $i$. If $H^{-n}(F(P)) \neq 0$, then every projective resolution of $M$ has a nonzero term of degree $-n$. The same holds for injective resolutions and the degree $n$.
 :::
 

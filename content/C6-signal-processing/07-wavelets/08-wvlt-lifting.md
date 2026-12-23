@@ -43,6 +43,9 @@ $$ e = s - U(d) , \qquad o = d + P(e) . $$ {#eq:wvlt-lifting-back}
 If $P$ and $U$ send sequences of integers to sequences of integers, then the map is also one to one and onto between sequences of integers.
 :::
 
+::: lean prop:wvlt-lifting
+:::
+
 The proof is that each step is undone by the same step with the other sign, because it changes only one half of the data by a function of the other half (@exr:wvlt-lifting). This is the **lifting scheme** of Sweldens. The maps $P$ and $U$ need not be linear, so they may contain rounding.
 
 If $P$ is the mean of the two even neighbors and $U$ a quarter of the sum of the two neighboring details, we get

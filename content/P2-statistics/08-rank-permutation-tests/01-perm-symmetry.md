@@ -40,6 +40,9 @@ As $\sigma$ runs over all permutations, $r \circ \sigma^{-1}$ runs over all perm
 For an i.i.d. sample from a continuous law $F$, the sample is exchangeable, and for $i \ne j$ independence gives $P(Z_i = Z_j) = \int P(Z_j = x) \, dF(x) = 0$, since $F$ has no atoms.
 :::
 
+::: lean thm:perm-ranks-uniform
+:::
+
 So each rank $R_i$ is uniform on $\{1, \dots, N\}$, with mean $\frac{N+1}{2}$ and variance $\frac{N^2 - 1}{12}$. The law of a rank statistic under the hypothesis is the same for every continuous law: it is a count over permutations. Tests built on ranks are called distribution-free for this reason.
 
 ## The permutation distribution

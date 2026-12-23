@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Foster
 source: content/P4-stochastic-processes/03-harmonic-drift/06-drift-foster.md
-source_hash: "4c0a116f"
+source_hash: "92a9e325"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Bước 3: sự quay lại một trạng thái. Bây giờ cho $P$ tối giản,
 Thời điểm quay lại $a$ là $\tau_a^+ = \sigma_\kappa = \sum_{j \ge 0} (\sigma_{j+1} - \sigma_j) \mathbf{1}_{\{\kappa > j\}}$. Biến cố $\{\kappa > j\}$ đã được biết tại thời điểm $\sigma_j$. Theo tính Markov mạnh tại $\sigma_j$ và Bước 2,
 $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{\kappa > j\}} \, \mathbb{E}_{Y_j}[\sigma_1] \big] \le B \sum_{j=0}^{\infty} \mathbb{P}_a(\kappa > j) = B \, \mathbb{E}_a[\kappa] < \infty . $$ {#eq:drift-foster-return}
 Vậy $a$ hồi quy dương, và theo @thm:cmc-positive-recurrence mọi trạng thái đều hồi quy dương.
+:::
+
+::: lean thm:drift-foster
 :::
 
 Định lý này là **tiêu chuẩn Foster-Lyapunov**, và @eq:drift-foster là điều kiện độ trôi của nó. Chỉ Bước 3 cần tính tối giản. Một bước ngẫu nhiên trên $\{0, \ldots, 20\}$ dừng lại ở cả hai đầu thỏa mãn @eq:drift-foster với $F = \{0, 20\}$ và $V(x) = \mathbb{E}_x[\tau_F]$, và nó có hai lớp hồi quy. @exr:drift-reducible xét trường hợp này.

@@ -12,6 +12,9 @@ $$r_v(x) = x - 2 \frac{B(x, v)}{B(v, v)} v.$$
 A **reflection of a form** is a map of this kind.
 :::
 
+::: lean def:erl-form-reflection
+:::
+
 The map $r_v$ sends $v$ to $-v$ and fixes each vector of $v^{\perp} = \{x : B(x, v) = 0\}$. Since $B(v, v) \ne 0$, each $x$ is $\lambda v + x'$ with $\lambda = B(x, v) / B(v, v)$ and $x'$ in $v^{\perp}$. So $r_v r_v$ is the identity, and $\det r_v = -1$. Expand $B(r_v x, r_v y)$: the two middle terms give $-4 B(x, v) B(y, v) / B(v, v)$, and the last term gives $+4 B(x, v) B(y, v) / B(v, v)$. So $r_v$ lies in $\mathrm{O}(B)$. For the dot product $r_v$ is the Householder reflection (@def:householder-reflection), and on $S^2$ it is the reflection in the great circle with the pole $v / |v|$ (@def:sph-reflection). For the Lorentz form and a spacelike $v$ it is the hyperbolic reflection of @def:hyb-reflection.
 
 ::: algorithm alg:erl-form-reflection (The matrix of a reflection of a form)
@@ -28,6 +31,9 @@ Let $x$ and $y$ be vectors with $B(x, x) = B(y, y)$ and $B(x - y, x - y) \ne 0$.
 
 ::: proof
 Let $v = x - y$. Then $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) - 2 B(x, y) = 2 B(x, v)$. So $r_v(x) = x - v = y$. Since $r_v r_v$ is the identity, $r_v(y) = x$.
+:::
+
+::: lean lem:erl-reflection-moves-vector
 :::
 
 ## The uniform proof

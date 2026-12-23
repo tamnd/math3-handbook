@@ -8,14 +8,14 @@ title: The Brauer group
 
 *What homological algebra adds.* It counts these classes. In the opening section one square $u^2$ described a group over a kernel. The same idea with $L^\times$ in place of the kernel describes an algebra over a field. Hamilton's quaternions are $\mathbb{C} \oplus \mathbb{C}j$ with $jx = \bar xj$ and $j^2 = -1$, and the square $-1$ is a class in $H^2(C_2, \mathbb{C}^\times)$.
 
-::: definition def:grco-crossed-product (Crossed product algebra)
+::: definition def:grco-crossed-product (Crossed product algebra) {lean="none: Mathlib has no crossed product algebras"}
 Let $f\colon G \times G \to L^\times$ be a normalized cocycle, written with multiplication. The **crossed product algebra** $A_f$ is the $L$-vector space $\bigoplus_{\sigma \in G} L u_\sigma$ with the product
 $$ (xu_\sigma)(yu_\tau) = x \, \sigma(y) \, f(\sigma, \tau) \, u_{\sigma\tau} , \qquad x, y \in L . $$ {#eq:grco-crossed-product}
 :::
 
 So $u_\sigma x = \sigma(x)u_\sigma$ and $u_\sigma u_\tau = f(\sigma, \tau)u_{\sigma\tau}$. As in the proof of @thm:grco-extensions, the product is associative because $f$ is a cocycle, and $u_1 = 1$ because $f$ is normalized. Each $u_\sigma$ is a unit. The dimension of $A_f$ over $k$ is $n^2$. For $f = 1$ and $n = 3$, @fig:grco-brauer shows $A_f$ as an algebra of matrices.
 
-::: proposition prop:grco-crossed-product (Crossed products are central simple)
+::: proposition prop:grco-crossed-product (Crossed products are central simple) {lean="none: the statement uses crossed product algebras, which Mathlib does not have"}
 $A_f$ is a central simple $k$-algebra of degree $n$, and $L$ splits it.
 :::
 
@@ -31,7 +31,7 @@ The crossed product for the trivial cocycle and $G = C_3 = \{1, \sigma, \sigma^2
 
 ## Classes of algebras are classes of cocycles
 
-::: lemma lem:grco-splitting (An algebra that contains the splitting field)
+::: lemma lem:grco-splitting (An algebra that contains the splitting field) {lean="none: the proof is long and is left to a later pass"}
 Let $B$ be a central simple $k$-algebra that $L$ splits. Then the class of $B$ contains an algebra $A$ of degree $n = [L : k]$ with $L \subseteq A$.
 :::
 
@@ -39,7 +39,7 @@ Let $B$ be a central simple $k$-algebra that $L$ splits. Then the class of $B$ c
 Let $m$ be the degree of $B$. The opposite algebra is also split, so $B^{\mathrm{op}} \otimes_k L \cong \operatorname{End}_L(V)$ for an $L$-vector space $V$ of dimension $m$. So $V$ is a $k$-vector space of dimension $mn$, and $B^{\mathrm{op}}$ is a subalgebra of $\operatorname{End}_k(V)$, since it is simple. Let $A$ be its centralizer. By @thm:csa-double-centralizer, $A$ is central simple, $B^{\mathrm{op}} \otimes_k A \cong \operatorname{End}_k(V)$ and $\dim_k A = (mn)^2/m^2 = n^2$. So $[A] = [B^{\mathrm{op}}]^{-1} = [B]$. The elements of $B^{\mathrm{op}}$ act on $V$ by $L$-linear maps. So the multiplications by elements of $L$ lie in $A$.
 :::
 
-::: theorem thm:grco-brauer (The Brauer group as a cohomology group)
+::: theorem thm:grco-brauer (The Brauer group as a cohomology group) {lean="none: Mathlib has no the Brauer group as a cohomology group"}
 Let $L/k$ be a finite Galois extension with group $G$. The map $f \mapsto [A_f]$ induces an isomorphism $H^2(G, L^\times) \cong \operatorname{Br}(L/k)$.
 :::
 
@@ -57,7 +57,7 @@ $$ (xw_\sigma)(a \otimes b) = xu_\sigma a \otimes v_\sigma b . $$
 This is well defined: $u_\sigma xa \otimes v_\sigma b$ and $u_\sigma a \otimes v_\sigma xb$ are both $\sigma(x)(u_\sigma a \otimes v_\sigma b)$. It is an action, since $w_\sigma w_\tau$ acts as $u_\sigma u_\tau \otimes v_\sigma v_\tau = f(\sigma, \tau)g(\sigma, \tau)(u_{\sigma\tau} \otimes v_{\sigma\tau})$. The two actions commute. So $(A_f \otimes_k A_g)^{\mathrm{op}}$ maps to the centralizer $C$ of $A_{fg}$ in $\operatorname{End}_k(V)$. This map is injective, since the algebra is simple. Now $\dim_LV = n^2$, so $\dim_kV = n^3$, and $\dim_kC = n^6/n^2 = n^4$. So the map is an isomorphism. By @thm:csa-double-centralizer, $[A_{fg}][C] = 1$, and so $[A_{fg}] = [A_f][A_g]$.
 :::
 
-::: corollary cor:grco-cyclic-algebra (Cyclic algebras)
+::: corollary cor:grco-cyclic-algebra (Cyclic algebras) {lean="none: the statement uses the Brauer group as a cohomology group, which Mathlib does not have"}
 Let $L/k$ be a cyclic Galois extension of degree $n$ with the generator $\sigma$ of its group, and let $b \in k^\times$. The cyclic algebra
 $$ (L/k, \sigma, b) = \bigoplus_{i=0}^{n-1} Lu^i , \qquad ux = \sigma(x)u , \quad u^n = b , $$
 is central simple. The map $b \mapsto [(L/k, \sigma, b)]$ induces an isomorphism $k^\times/N(L^\times) \cong \operatorname{Br}(L/k)$, where $N$ is the norm. So the cyclic algebra of $b$ is a matrix algebra exactly when $b$ is a norm from $L$.

@@ -8,6 +8,9 @@ A polynomial has a fixed degree, so it grows at most like a fixed power of its i
 An **exponential Diophantine relation** is a relation $R \subseteq \mathbb{N}^n$ of the form $R(a) \iff \exists x_1 \cdots \exists x_k \, E(a, x) = F(a, x)$, where $E$ and $F$ are built from the variables and constants in $\mathbb{N}$ by $+$, $\cdot$ and $u^v$.
 :::
 
+::: lean def:mrdp-exponential-diophantine
+:::
+
 Each Diophantine relation is exponential Diophantine. The next theorem gives the converse: replace each subterm $u^v$, innermost first, by a new unknown $w$ with $w = u^v$, and use @prop:mrdp-closure.
 
 ::: theorem thm:mrdp-exponential (Exponentiation is Diophantine)
@@ -26,6 +29,9 @@ Conversely, let $y = y_k(a)$ and $x = x_k(a)$. Take $N = 2ky$, $u = x_N$ and $v 
 Step 2. Let $n, k \ge 1$, let $z = y_{k + 1}(n + 1)$, $a = z + n^2 + 1$ and $M = 2an - n^2 - 1$. Then $n^k < (2n + 1)^k \le z < M$, by the bound $(2a - 1)^k \le y_{k + 1}(a)$ for the base $n + 1$. Part 3 of @prop:mrdp-congruences with $m = n \le a$ gives $x_k(a) - y_k(a)(a - n) \equiv n^k \pmod M$. So $m = n^k$ holds exactly when there are $z, a, M, x, y, f, g, h$ with $z = y_{k + 1}(n + 1)$, $a = z + n^2 + 1$, $M = 2an - n^2 - 1$, $x = x_k(a)$, $y = y_k(a)$ and
 $$ x + y n + M f = m + y a + M g , \qquad m + h + 1 = M . $$
 The second equation says $m < M$, and the first says $m \equiv x - y(a - n) \pmod M$, which pins $m$ down. The relations $z = y_{k + 1}(n + 1)$ and $y = y_k(a)$ are Diophantine by Step 1, and $x = x_k(a)$ adds $x^2 - d y^2 = 1$. The cases $n = 0$ or $k = 0$ are $m = 1$ if $k = 0$, and $m = 0$ if $n = 0 < k$. Combine all cases by @prop:mrdp-closure.
+:::
+
+::: lean thm:mrdp-exponential
 :::
 
 The witnesses are huge. For $a = 2$ and $k = 2$, `PellWitness` gives $y = 4$, $N = 16$, $u = 708158977$, $b = 10622384657$, and $s$ has $21$ digits. For $2^3$, `PowWitness` gives $z = 204$, $a = 209$, $M = 831$, $x = 36516689$, $y = 174723$, $f = 0$, $g = 420$ and $h = 822$.

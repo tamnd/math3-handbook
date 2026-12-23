@@ -8,6 +8,9 @@ A painter who draws a line of fence posts projects them from the eye onto the ca
 Let $\ell$ and $m$ be distinct lines of a projective plane, and $O$ a point on neither. The **perspectivity** from $\ell$ to $m$ with centre $O$ maps each point $X$ of $\ell$ to the point $OX \cap m$.
 :::
 
+::: lean def:pmap-perspectivity
+:::
+
 The perspectivity is a bijection, and its inverse is the perspectivity from $m$ to $\ell$ with the same centre. It fixes the point $\ell \cap m$.
 
 ::: proposition prop:pmap-perspectivity-projective (Perspectivities are projective) {lean="none: the proof is long and is left to a later pass"}
@@ -26,6 +29,9 @@ Four lines through $O$ meet the line $\ell$ at $A$, $B$, $C$, $D$ and the line $
 
 ::: definition def:pmap-projectivity (Projectivity)
 A **projectivity** from a line $\ell$ to a line $m$ is a product of finitely many perspectivities $\ell = \ell_0 \to \ell_1 \to \dots \to \ell_k = m$.
+:::
+
+::: lean def:pmap-projectivity
 :::
 
 By @prop:pmap-perspectivity-projective each projectivity is a projective map of lines. The converse comes after the next theorem, which is @thm:pmap-frame for a line.

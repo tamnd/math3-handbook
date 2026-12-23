@@ -16,6 +16,9 @@ This is the **Euler-Lagrange equation** of $L$.
 Let $f = L_q - \frac{d}{dt}L_v$ along $q$, a continuous function. For $h$ with $h(a) = h(b) = 0$, @eq:varp-first-variation-parts gives $\delta S(q)[h] = \int_a^b f \cdot h \, dt$. If $f = 0$, then $q$ is stationary. If $q$ is stationary, then the integral vanishes for all smooth $h$ that vanish near $a$ and $b$, and $f = 0$ by @lem:varp-fundamental.
 :::
 
+::: lean thm:varp-euler-lagrange
+:::
+
 The equation is local: a piece of a stationary curve is stationary. It is Lagrange's equation of Chapter 2, now for an arbitrary integrand. For $L = \frac12 v^2 - \frac12 q^2$ it is $q'' = -q$, the equation of the oscillator.
 
 ::: example ex:varp-lines (Straight lines)
@@ -28,6 +31,9 @@ The length in $\mathbb{R}^n$ has $L = \lvert v \rvert$ on the set $v \ne 0$. The
 Let $L(q, v)$ be $C^2$ and not depend on $t$, and let $q$ be a $C^2$ admissible curve. If $q$ solves @eq:varp-euler-lagrange, then
 $$ q' \cdot L_v(q, q') - L(q, q') = \text{const} . $$ {#eq:varp-beltrami}
 Conversely, let $n = 1$, let @eq:varp-beltrami hold, and let each subinterval of $[a, b]$ contain a point with $q' \ne 0$. Then $q$ solves @eq:varp-euler-lagrange.
+:::
+
+::: lean prop:varp-beltrami
 :::
 
 The proof is @exr:varp-beltrami. It rests on the identity

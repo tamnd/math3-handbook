@@ -26,6 +26,9 @@ $$ (1 - e\cos u) \, u' = \sqrt{\frac{k}{ma^3}} = n . $$
 Integrate from $t_0$ to $t$ with $u(t_0) = 0$. This gives @eq:nwtn-kepler-equation. When $u$ grows by $2\pi$, the point runs once round the ellipse, and $t$ grows by $2\pi/n$.
 :::
 
+::: lean prop:nwtn-kepler-equation
+:::
+
 The formula $T = 2\pi/n = 2\pi\sqrt{ma^3/k}$ is a second proof of Kepler's third law, @prop:nwtn-third-law. The number $n$ is the mean motion. The angle $\ell = n(t - t_0)$, the mean anomaly, grows uniformly in time. **Kepler's equation** $u - e\sin u = \ell$ turns the time into the eccentric anomaly, and $u$ gives the point $(a(\cos u - e), b\sin u)$.
 
 ## One solution for each time
@@ -36,6 +39,9 @@ Let $0 \le e < 1$. For each $\ell \in \mathbb{R}$ the equation $u - e\sin u = \e
 
 ::: proof
 Let $g(u) = u - e\sin u$. Then $g'(u) = 1 - e\cos u \ge 1 - e > 0$, so $g$ is strictly increasing and has at most one point with $g(u) = \ell$. Also $g(u) \ge u - e$ and $g(u) \le u + e$, so $g(u) \to \pm\infty$ as $u \to \pm\infty$, and by the intermediate value theorem $g$ takes the value $\ell$. If $0 \le \ell \le \pi$, then $g(0) = 0 \le \ell$ and $g(\pi) = \pi \ge \ell$, so the solution lies in $[0, \pi]$. Finally $g(-u) = -g(u)$ and $g(u + 2\pi) = g(u) + 2\pi$, and uniqueness gives the last two claims.
+:::
+
+::: lean prop:nwtn-kepler-unique
 :::
 
 ## Newton's method

@@ -89,6 +89,9 @@ $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu
 By @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ and $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Let $\mathbf{Y}_1$ and $\mathbf{Y}_2$ be independent vectors with these two laws. The mgf of the pair $(\mathbf{Y}_1, \mathbf{Y}_2)$ is the product of their mgfs, which is the right side above. By uniqueness, the two blocks of $\mathbf{X}$ are independent.
 :::
 
+::: lean thm:sdist-mvn-independence
+:::
+
 The theorem needs the joint law to be normal: two normal variables with the covariance 0 need not be independent.
 
 ::: check chk:sdist-mvn

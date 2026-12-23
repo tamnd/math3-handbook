@@ -1,7 +1,7 @@
 ---
 title: Hiệu quả
 source: content/P2-statistics/08-rank-permutation-tests/08-perm-efficiency.md
-source_hash: "30174042"
+source_hash: "7bed9f4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Một kiểm định hạng giữ được mức của nó với mọi phân ph�
 
 Xét một bài toán một mẫu với mật độ $f(x - \theta)$, trong đó $f$ đối xứng quanh 0 với phương sai $\sigma^2$, và kiểm định $H_0 : \theta = 0$ với $\theta > 0$. Có thể so sánh hai kiểm định ở mức $\alpha$ qua các cỡ mẫu chúng cần để đạt cùng [[power-function|lực]] tại cùng một giả thuyết đối. Với một giả thuyết đối cố định, cả hai lực đều tiến về 1, nên phép so sánh dùng các giả thuyết đối tiến gần $H_0$ khi $n$ tăng.
 
-::: definition def:perm-are (Hiệu quả tương đối tiệm cận) {lean="none: a limit of the least sample sizes over all levels, powers and sequences of alternatives; the module has no families of tests with their power functions"}
+::: definition def:perm-are (Hiệu quả tương đối tiệm cận) {lean="none: định nghĩa dùng một giới hạn của các cỡ mẫu nhỏ nhất trên mọi mức, mọi power và mọi dãy giả thuyết đối; môđun không có họ kiểm định cùng với hàm power của chúng"}
 Cố định $\alpha$ và một lực $\beta \in (\alpha, 1)$. Với các giả thuyết đối $\theta_\nu \to 0$, cho $n_1(\nu)$ và $n_2(\nu)$ là các cỡ mẫu nhỏ nhất để kiểm định 1 và kiểm định 2 ở mức $\alpha$ đạt lực $\beta$ tại $\theta_\nu$. **Hiệu quả tương đối tiệm cận** của kiểm định 2 so với kiểm định 1 là giới hạn của $\frac{n_1(\nu)}{n_2(\nu)}$, khi giới hạn này tồn tại và không phụ thuộc vào $\alpha$, $\beta$ và dãy $\theta_\nu$.
 :::
 
 Một hiệu quả 0.9 có nghĩa là kiểm định 2 cần khoảng $\frac{1}{0.9} = 1.11$ lần số quan sát của kiểm định 1. Phương pháp của Pitman tính nó từ trung bình và phương sai của các thống kê [@vandervaart1998, Chapter 14]. Giả sử một kiểm định bác bỏ khi $T_n$ lớn, và gần $\theta = 0$, $\sqrt n \, (T_n - \mu(\theta))/\tau(\theta)$ tiến về phân phối chuẩn tắc, đủ đều theo $\theta$, với $\mu$ khả vi và $\tau$ liên tục. Độ hiệu nghiệm của kiểm định là $e = \frac{\mu'(0)^2}{\tau(0)^2}$, và hiệu quả của kiểm định 2 so với kiểm định 1 là $\frac{e_2}{e_1}$. Ta dùng kết quả này mà không chứng minh.
 
-::: proposition prop:perm-are-sign (Hiệu quả của kiểm định dấu) {lean="none: rests on def:perm-are"}
+::: proposition prop:perm-are-sign (Hiệu quả của kiểm định dấu) {lean="none: dựa trên def:perm-are"}
 Cho $f$ liên tục tại 0 với $f(0) > 0$. Hiệu quả của kiểm định dấu so với [[t-test|kiểm định t]] (@prop:hyt-t-test) là $4 \sigma^2 f(0)^2$. Với phân phối chuẩn, nó bằng $\frac{2}{\pi} = 0.637$.
 :::
 
@@ -46,6 +46,9 @@ Tịnh tiến $f$ không làm thay đổi $\int f^2$ hay $\sigma^2$, và $f_c(x)
 Cho $a = \frac{3}{20\sqrt5}$, $g(x) = a(5 - x^2)$ với mọi $x$, và $h = \max(g, 0)$, mật độ trong phát biểu. Với mọi $x$, $(f - h)^2 \ge 0$ cho $f^2 \ge 2fh - h^2$, và $f \ge 0$ cùng với $h \ge g$ cho $fh \ge fg$. Do đó
 $$ \int f^2 \ge 2 \int f g - \int h^2 = 2a(5 - 1) - \int h^2 = \frac{6}{5\sqrt5} - \int h^2 . $$
 Tích phân trực tiếp cho $\int h^2 = a^2 \int_{-\sqrt5}^{\sqrt5} (5 - x^2)^2 \, dx = a^2 \cdot \frac{80\sqrt5}{3} = \frac{3}{5\sqrt5}$. Vậy $\int f^2 \ge \frac{3}{5\sqrt5}$, và $12 (\int f^2)^2 \ge 12 \cdot \frac{9}{125} = \frac{108}{125}$. Với $f = h$, mọi bước đều là đẳng thức, và $h$ có phương sai 1.
+:::
+
+::: lean thm:perm-hodges-lehmann-bound
 :::
 
 Hodges và Lehmann chứng minh cận này năm 1956 [@hodges1956]. Trong trường hợp xấu nhất, kiểm định Wilcoxon cần $\frac{125}{108} = 1.16$ lần số quan sát của kiểm định $t$, và với đuôi nặng nó có thể cần ít hơn nhiều. Kiểm định dấu không có cận dưới như vậy: với phân phối đều, $4 \sigma^2 f(0)^2 = \frac13$.

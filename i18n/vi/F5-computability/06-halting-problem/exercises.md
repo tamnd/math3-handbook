@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/06-halting-problem/exercises.md
-source_hash: "1b90d01e"
+source_hash: "2aeb1a60"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,4 +61,7 @@ Hãy dùng gói Go `examples/F5/univ`, với `go test ./F5/univ` từ `examples`
 
 ::: exercise exr:halt-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh `¬ComputablePred fun c => (Nat.Partrec.Code.eval c 0).Dom` từ `ComputablePred.halting_problem`. Sau đó hãy đọc các phát biểu của `ComputablePred.halting_problem_re` và `Nat.Partrec.Code.eval_part`, và nói chúng ứng với những kết quả nào của chương này.
+:::
+
+::: lean exr:halt-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: Họ xạ ảnh
 source: content/P4-stochastic-processes/01-kolmogorov-extension/03-kext-projective.md
-source_hash: "a61fec20"
+source_hash: "19727540"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $X$ là một quá trình với các phân phối hữu hạn chiều $\mu_J
 ::: definition def:kext-projective-family (Họ xạ ảnh)
 Cho $(E, \mathcal{E})$ là một không gian đo được và $T$ là một tập khác rỗng. Với mỗi tập hữu hạn khác rỗng $J \subseteq T$, cho $\mu_J$ là một xác suất trên $(E^J, \mathcal{E}^{\otimes J})$. Họ $(\mu_J)$ là một **họ độ đo xạ ảnh** khi
 $$ \mu_J \circ \pi_{JI}^{-1} = \mu_I \qquad \text{với mọi tập hữu hạn khác rỗng } I \subseteq J \subseteq T . $$ {#eq:kext-projective}
+:::
+
+::: lean def:kext-projective-family
 :::
 
 Các phân phối hữu hạn chiều của mỗi quá trình tạo thành một họ xạ ảnh. Định lý mở rộng của @sec:kext-extension là chiều ngược lại.
@@ -40,6 +43,9 @@ Cho $m \colon T \to \mathbb{R}$, và cho $K$ là một hàm nửa xác định d
 
 ::: proof
 Phân phối $\mu_J$ tồn tại theo phần 1 của @prop:lind-gaussian-linear. Với $I \subseteq J$, ánh xạ $\pi_{JI}$ là tuyến tính, $y \mapsto Ay$, trong đó $A$ là ma trận cỡ $I \times J$ với $A_{tt} = 1$ khi $t \in I$ và các phần tử khác bằng $0$. Cho $Y \sim \mathcal{N}(m_J, K_J)$. Theo phần 2 của @prop:lind-gaussian-linear, $AY \sim \mathcal{N}(A m_J, A K_J A^{\mathsf T})$. Vectơ $A m_J$ là $m_I$, còn ma trận $A K_J A^{\mathsf T}$ giữ lại các hàng và các cột của $K_J$ có chỉ số trong $I$, nên nó là $K_I$. Do đó $\mu_J \circ \pi_{JI}^{-1} = \mu_I$.
+:::
+
+::: lean prop:kext-gaussian-consistent
 :::
 
 Hiệp phương sai $\min(s, t)$ của @eq:kext-min-cov là nửa xác định dương trên $[0, \infty)$. Thật vậy, $\min(s, t) = \int_0^\infty \mathbf{1}_{[0, s]}(u) \mathbf{1}_{[0, t]}(u) \, du$, nên
@@ -108,6 +114,9 @@ func GaussianSample(rng *rand.Rand, L [][]float64) []float64 {
 }
 
 ```
+:::
+
+::: lean alg:kext-gaussian-sample
 :::
 
 Với $\min(s, t)$ tại các thời điểm $1, 2, 3$, nhân tử $L$ có các hàng $(1)$, $(1, 1)$ và $(1, 1, 1)$. Vậy $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$ là bước ngẫu nhiên Gauss của phần mở đầu.
@@ -187,6 +196,9 @@ func Inconsistency(f Family, times []int) float64 {
 }
 
 ```
+:::
+
+::: lean alg:kext-consistency
 :::
 
 Lấy xích trên $\{0, 1, 2\}$ với các hàng $(0.9, 0.1, 0)$, $(0.2, 0.5, 0.3)$ và $(0, 0.4, 0.6)$, xuất phát tại $0$. Trên các danh sách thời điểm $(0, 2, 5)$, $(7, 1, 3, 4)$ và $(2, 0)$, phép thử trả về nhiều nhất $10^{-12}$. Phân phối tại các thời điểm $(1, 2)$ gán cho $(0, 0)$ khối lượng $0.81$, cho $(0, 1)$ khối lượng $0.09$ và cho $(1, 1)$ khối lượng $0.05$. Một họ không tương thích là phân phối của $\lvert J \rvert$ đồng xu độc lập với $\mathbb{P}(1) = 1 / (\lvert J \rvert + 1)$. Trên các thời điểm $(4, 0, 9)$, phép thử trả về $0.1181$.

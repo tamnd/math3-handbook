@@ -12,6 +12,9 @@ An **incidence geometry** is a set whose elements are called points, with a fami
 - I3: there are three points that are not collinear.
 :::
 
+::: lean def:hax-incidence-geometry
+:::
+
 When $A \ne B$, we call the line through $A$ and $B$ the line $AB$. By I1 two distinct lines have at most one common point (@exr:hax-two-lines). Two lines are parallel, $\ell \parallel m$, when they have no common point.
 
 ## Models
@@ -20,6 +23,9 @@ The axioms are statements about undefined terms. When we give the terms a meanin
 
 ::: definition def:hax-model (Model)
 A **model of an axiom system** is a choice of a meaning for each undefined term such that each axiom becomes a true statement.
+:::
+
+::: lean def:hax-model
 :::
 
 The plane $\mathbb{R}^2$ with its usual lines is a model of I1 to I3, and @sec:hax-cartesian proves that it is a model of all of Hilbert's axioms. The small models of @fig:hax-models and @fig:hax-fano are more useful for our first questions.
@@ -52,6 +58,9 @@ In the Fano plane any two lines meet.
 The list shows that each point lies on exactly three lines. Let $\ell$ be a line and $P$ a point not on $\ell$. For each of the three points $Q$ of $\ell$, I1 gives the line $PQ$ through $P$ and $Q$. These three lines are distinct: if one line held $P$ and two points of $\ell$, it would be $\ell$ by I1, and $P$ is not on $\ell$. So the three lines through $P$ all meet $\ell$, and no line through $P$ is parallel to $\ell$. Two distinct lines $\ell$ and $m$ always give such a pair, with $P$ a point of $m$ not on $\ell$, so $m$ meets $\ell$.
 :::
 
+::: lean prop:hax-fano-no-parallels
+:::
+
 ## Consistency and independence
 
 A model answers two questions about an axiom system. The first is consistency. If the axioms had a contradiction among their consequences, then the contradiction would be true in each model, which is impossible. So an axiom system with a model is consistent, as long as the mathematics in which we build the model is consistent. The three-point model is a finite set, so the incidence axioms are consistent if the arithmetic of finite sets is.
@@ -64,6 +73,9 @@ Each of these three statements is independent of I1, I2 and I3. (a) There are no
 
 ::: proof
 Each statement holds in some of the models above and fails in the others. Statement (a) holds in the three-point model and the Fano plane, (b) in the four-point model, and (c) in the five-point model.
+:::
+
+::: lean prop:hax-parallels-independent
 :::
 
 So the incidence axioms leave the question of parallels open. Euclid's plane, the sphere of Chapter 7 with its antipodal points identified, and the disc of Chapter 11 all satisfy I1 to I3, with one, none and many parallels.

@@ -6,13 +6,13 @@ title: Perfect complexes
 
 The objects of $\mathsf{D}(R)$ can be large. Which of them are finite? There are two answers, one with modules and one with morphisms only.
 
-::: definition def:dcat-perfect (Perfect complex)
+::: definition def:dcat-perfect (Perfect complex) {lean="none: Mathlib has no perfect complexes"}
 A **perfect complex** is an object of $\mathsf{D}(R)$ that is isomorphic to a bounded complex of finitely generated projective $R$-modules.
 :::
 
 The answer with morphisms is the compact object of @def:tria-compact. It does not mention modules, so every equivalence $\mathsf{D}(R) \to \mathsf{D}(S)$ preserves it. We shall see that both answers agree (@thm:dcat-perfect). Two lemmas prepare the harder half.
 
-::: lemma lem:dcat-cells (Cells)
+::: lemma lem:dcat-cells (Cells) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 Every $X$ in $\mathsf{D}(R)$ is isomorphic to a complex $P$ of free modules with subcomplexes $0 = F_0 \subseteq F_1 \subseteq F_2 \subseteq \cdots$ whose union is $P$, such that each $F_n/F_{n-1}$ is a complex of free modules with zero differential.
 :::
 
@@ -22,7 +22,7 @@ We build $F_n$ with morphisms $f_n\colon F_n \to X$ of complexes, where $f_{n+1}
 
 The basis elements $e_c$ are the *cells* of $P$. Since $de$ is a combination of finitely many cells from lower layers, induction on the layer shows that each cell lies in a subcomplex that is spanned by finitely many cells. We call such a subcomplex finite. It is a bounded complex of finitely generated free modules.
 
-::: lemma lem:dcat-summand (Direct summands)
+::: lemma lem:dcat-summand (Direct summands) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 A direct summand of a perfect complex in $\mathsf{D}(R)$ is perfect.
 :::
 
@@ -34,7 +34,7 @@ $$ P^a \to \cdots \to P^{m-2} \to P^{m-1} \oplus R^{s+t} \to P^m , $$
 and its last map is onto. So this map splits, and its kernel $K$ is finitely generated and projective. The cone is quasi-isomorphic to $P^a \to \cdots \to P^{m-2} \to K$, which ends in degree $m - 1$. By induction $X_1$ is perfect. Now $X$ is the third object of a morphism $X_1[-1] \to R^s[-m]$ between perfect complexes. By @prop:dcat-hom this is a morphism of complexes of projective modules, and its cone is perfect.
 :::
 
-::: theorem thm:dcat-perfect (Perfect means compact)
+::: theorem thm:dcat-perfect (Perfect means compact) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 A complex $X$ is perfect exactly when it is a compact object of $\mathsf{D}(R)$.
 :::
 
@@ -60,7 +60,7 @@ Over $\mathbb{Z}$ the module $\mathbb{Z}/2$ is perfect, since it is isomorphic t
 
 Over a left Noetherian ring such an example needs infinite global dimension.
 
-::: proposition prop:dcat-perfect-finite (Rings of finite global dimension)
+::: proposition prop:dcat-perfect-finite (Rings of finite global dimension) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 Let $R$ be left Noetherian with finite global dimension. A complex $X$ is perfect exactly when $\bigoplus_i H^i(X)$ is finitely generated.
 :::
 
