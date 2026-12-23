@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:corr-random-graphs
 1. Tương quan âm. Tính liên thông là tính chất tăng, còn tính phẳng là tính chất giảm, vì một đồ thị con của một đồ thị phẳng là phẳng. Áp dụng @prop:corr-decreasing.
-2. Hai tập có kích thước ít nhất $3$ trong $[4]$ có ít nhất $3 + 3 - 4 = 2$ điểm chung. Họ này có $5$ tập, còn một họ giao nhau cực đại có $2^3 = 8$ tập, nên họ này không cực đại. Chẳng hạn $\{1, 2\}$ giao với mọi tập của họ.
+2. Hai tập có kích thước ít nhất $3$ trong $[4]$ có ít nhất $3 + 3 - 4 = 2$ điểm chung. Họ này có $5$ tập, còn một họ giao nhau tối đại có $2^3 = 8$ tập, nên họ này không tối đại. Chẳng hạn $\{1, 2\}$ giao với mọi tập của họ.
 3. Có. Ta có $\mu(S) \, \mu(T) = 1/16$, nhưng $\mu(S \cup T) \, \mu(S \cap T) = \mu([3]) \, \mu(\{1\}) = 0$.
 :::
 
