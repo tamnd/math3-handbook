@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.95pt" height="134.82pt" viewBox="0 0 343.95 134.82">
-<!-- figure d7-ldim-two-distance from figs/D7/d7-ldim-two-distance.py, function two; no label -->
-<metadata id="m3-figure">{"name": "d7-ldim-two-distance", "source": "figs/D7/d7-ldim-two-distance.py", "function": "two", "labels": [], "sha256": "5bce260b3e1be238faec226b5fbed37c9db2d95a1e493098a2acdbcc48da4004", "alt": "Left: a regular pentagon with its five sides marked and its five diagonals in gray. Middle: an octahedron with its twelve edges marked and three gray segments between opposite corners, with the pairs 12, 34, 13, 24, 14 and 23 at the corners. Right: a triangle with the corners 12, 13 and 23."}</metadata>
+<!-- figure d7-ldim-two-distance from figs/D7/d7-ldim-two-distance.py, function two; fig:ldim-two-distance -->
+<metadata id="m3-figure">{"name": "d7-ldim-two-distance", "source": "figs/D7/d7-ldim-two-distance.py", "function": "two", "labels": ["fig:ldim-two-distance"], "sha256": "5bce260b3e1be238faec226b5fbed37c9db2d95a1e493098a2acdbcc48da4004", "alt": "Left: a regular pentagon with its five sides marked and its five diagonals in gray. Middle: an octahedron with its twelve edges marked and three gray segments between opposite corners, with the pairs 12, 34, 13, 24, 14 and 23 at the corners. Right: a triangle with the corners 12, 13 and 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

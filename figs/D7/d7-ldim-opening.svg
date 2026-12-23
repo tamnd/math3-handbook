@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.54pt" height="160.06pt" viewBox="0 0 297.54 160.06">
-<!-- figure d7-ldim-opening from figs/D7/d7-ldim-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d7-ldim-opening", "source": "figs/D7/d7-ldim-opening.py", "function": "opening", "labels": [], "sha256": "50d4ea062561a8cd199b6b54bb7c46aafd4c2d4eccfbdfea98eb219c827b9622", "alt": "Two tables with a column for each of the people 1 to 6. The left table has six rows, and in each row all cells but one are filled. The right table has eight rows, and in each row the cells 1 and 2 are equal, 3 and 4 are equal, and 5 and 6 are equal."}</metadata>
+<!-- figure d7-ldim-opening from figs/D7/d7-ldim-opening.py, function opening; fig:ldim-opening -->
+<metadata id="m3-figure">{"name": "d7-ldim-opening", "source": "figs/D7/d7-ldim-opening.py", "function": "opening", "labels": ["fig:ldim-opening"], "sha256": "50d4ea062561a8cd199b6b54bb7c46aafd4c2d4eccfbdfea98eb219c827b9622", "alt": "Two tables with a column for each of the people 1 to 6. The left table has six rows, and in each row all cells but one are filled. The right table has eight rows, and in each row the cells 1 and 2 are equal, 3 and 4 are equal, and 5 and 6 are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

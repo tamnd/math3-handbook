@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.97pt" height="166.8pt" viewBox="0 0 358.97 166.8">
-<!-- figure d7-ldim-graham-pollak from figs/D7/d7-ldim-graham-pollak.py, function graham; no label -->
-<metadata id="m3-figure">{"name": "d7-ldim-graham-pollak", "source": "figs/D7/d7-ldim-graham-pollak.py", "function": "graham", "labels": [], "sha256": "c6355cb12b5eeb983167fae8ea2ed28fa16062a8cfc72bdf066ad8506f39b9c4", "alt": "Eight pictures of five points on a circle in two rows. In each picture the edges of one complete bipartite graph are marked. In the first row these are stars with 4, 3, 2 and 1 edges. In the second row they have 6, 1, 2 and 1 edges."}</metadata>
+<!-- figure d7-ldim-graham-pollak from figs/D7/d7-ldim-graham-pollak.py, function graham; fig:ldim-graham-pollak -->
+<metadata id="m3-figure">{"name": "d7-ldim-graham-pollak", "source": "figs/D7/d7-ldim-graham-pollak.py", "function": "graham", "labels": ["fig:ldim-graham-pollak"], "sha256": "c6355cb12b5eeb983167fae8ea2ed28fa16062a8cfc72bdf066ad8506f39b9c4", "alt": "Eight pictures of five points on a circle in two rows. In each picture the edges of one complete bipartite graph are marked. In the first row these are stars with 4, 3, 2 and 1 edges. In the second row they have 6, 1, 2 and 1 edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

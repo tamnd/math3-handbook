@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.57pt" height="136.13pt" viewBox="0 0 366.57 136.13">
-<!-- figure d7-ldim-intersections from figs/D7/d7-ldim-intersections.py, function intersections; no label -->
-<metadata id="m3-figure">{"name": "d7-ldim-intersections", "source": "figs/D7/d7-ldim-intersections.py", "function": "intersections", "labels": [], "sha256": "ec5e2cb50c023c393a3b54dc0ae2ff353a56eb92daf16ac45d4613893b464417", "alt": "Three tables with ten rows and ten columns. Left: filled and empty cells, three filled cells in each row and in each column. Middle: numbers, 3 on the diagonal and 0 or 1 at the other places. Right: 2 on the diagonal and 0 at all other places."}</metadata>
+<!-- figure d7-ldim-intersections from figs/D7/d7-ldim-intersections.py, function intersections; fig:ldim-intersections -->
+<metadata id="m3-figure">{"name": "d7-ldim-intersections", "source": "figs/D7/d7-ldim-intersections.py", "function": "intersections", "labels": ["fig:ldim-intersections"], "sha256": "ec5e2cb50c023c393a3b54dc0ae2ff353a56eb92daf16ac45d4613893b464417", "alt": "Three tables with ten rows and ten columns. Left: filled and empty cells, three filled cells in each row and in each column. Middle: numbers, 3 on the diagonal and 0 or 1 at the other places. Right: 2 on the diagonal and 0 at all other places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

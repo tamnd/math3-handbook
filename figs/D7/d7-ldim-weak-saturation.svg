@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.32pt" height="170.82pt" viewBox="0 0 369.32 170.82">
-<!-- figure d7-ldim-weak-saturation from figs/D7/d7-ldim-weak-saturation.py, function weak; no label -->
-<metadata id="m3-figure">{"name": "d7-ldim-weak-saturation", "source": "figs/D7/d7-ldim-weak-saturation.py", "function": "weak", "labels": [], "sha256": "a94fa5f4783b6e7bda20f5dbf01e00629748818344e79aef99332a0fabec9f39", "alt": "Two pictures of the vertices 1 to 6 on a circle. Left: the 9 edges between vertices whose numbers differ by at most 2. Right: these edges in gray, and the 6 other edges marked with the numbers 1 to 6: 14, 25, 36, 15, 26 and 16."}</metadata>
+<!-- figure d7-ldim-weak-saturation from figs/D7/d7-ldim-weak-saturation.py, function weak; fig:ldim-weak-saturation -->
+<metadata id="m3-figure">{"name": "d7-ldim-weak-saturation", "source": "figs/D7/d7-ldim-weak-saturation.py", "function": "weak", "labels": ["fig:ldim-weak-saturation"], "sha256": "b58badad35dfe5d2fed44c1c4ab4737c5b2b34a274f2152ef19c4529c39e0147", "alt": "Two pictures of the vertices 1 to 6 on a circle. Left: the 9 edges between vertices whose numbers differ by at most 2. Right: these edges in gray, and the 6 other edges marked with the numbers 1 to 6: 14, 25, 36, 15, 26 and 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,8 +119,8 @@
 <path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 286.02 -58.59 C 286.02 -55.37 283.4 -52.76 280.18 -52.76 C 276.95 -52.76 274.34 -55.37 274.34 -58.59 C 274.34 -61.82 276.95 -64.43 280.18 -64.43 C 283.4 -64.43 286.02 -61.82 286.02 -58.59 Z M 286.02 -58.59 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
 <path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 305.27 -58.59 C 305.27 -55.37 302.65 -52.76 299.43 -52.76 C 296.2 -52.76 293.59 -55.37 293.59 -58.59 C 293.59 -61.82 296.2 -64.43 299.43 -64.43 C 302.65 -64.43 305.27 -61.82 305.27 -58.59 Z M 305.27 -58.59 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
 <path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 314.88 -75.26 C 314.88 -72.04 312.26 -69.42 309.04 -69.42 C 305.81 -69.42 303.2 -72.04 303.2 -75.26 C 303.2 -78.49 305.81 -81.1 309.04 -81.1 C 312.26 -81.1 314.88 -78.49 314.88 -75.26 Z M 314.88 -75.26 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
-<path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 261.33 -75.26 C 261.33 -72.04 258.71 -69.42 255.49 -69.42 C 252.26 -69.42 249.65 -72.04 249.65 -75.26 C 249.65 -78.49 252.26 -81.1 255.49 -81.1 C 258.71 -81.1 261.33 -78.49 261.33 -75.26 Z M 261.33 -75.26 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
-<path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 278.48 -45.52 C 278.48 -42.3 275.86 -39.68 272.64 -39.68 C 269.41 -39.68 266.8 -42.3 266.8 -45.52 C 266.8 -48.75 269.41 -51.37 272.64 -51.37 C 275.86 -51.37 278.48 -48.75 278.48 -45.52 Z M 278.48 -45.52 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
+<path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 261.33 -110.92 C 261.33 -107.7 258.71 -105.08 255.49 -105.08 C 252.26 -105.08 249.65 -107.7 249.65 -110.92 C 249.65 -114.15 252.26 -116.76 255.49 -116.76 C 258.71 -116.76 261.33 -114.15 261.33 -110.92 Z M 261.33 -110.92 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
+<path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 309.38 -27.69 C 309.38 -24.47 306.76 -21.85 303.54 -21.85 C 300.31 -21.85 297.7 -24.47 297.7 -27.69 C 297.7 -30.92 300.31 -33.53 303.54 -33.53 C 306.76 -33.53 309.38 -30.92 309.38 -27.69 Z M 309.38 -27.69 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
 <path fill="#ffffff" stroke-width="0.199" stroke="#ffffff" stroke-miterlimit="10" d="M 244.15 -45.52 C 244.15 -42.3 241.54 -39.68 238.31 -39.68 C 235.09 -39.68 232.47 -42.3 232.47 -45.52 C 232.47 -48.75 235.09 -51.37 238.31 -51.37 C 241.54 -51.37 244.15 -48.75 244.15 -45.52 Z M 244.15 -45.52 " transform="matrix(0.998, 0, 0, -0.998, -6.129, 0.299)"/>
 <path fill="#1f2328" d="M 250.98 16.06 C 250.98 14.91 250.04 13.97 248.89 13.97 C 247.74 13.97 246.8 14.91 246.8 16.06 C 246.8 17.21 247.74 18.15 248.89 18.15 C 250.04 18.15 250.98 17.21 250.98 16.06 Z M 250.98 16.06 "/>
 <path fill="#1f2328" d="M 319.48 16.06 C 319.48 14.91 318.55 13.97 317.39 13.97 C 316.24 13.97 315.3 14.91 315.3 16.06 C 315.3 17.21 316.24 18.15 317.39 18.15 C 318.55 18.15 319.48 17.21 319.48 16.06 Z M 319.48 16.06 "/>
@@ -138,10 +138,10 @@
 <use xlink:href="#glyph-0-2" x="300.49" y="77.808"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-0-3" x="247.042" y="77.84"/>
+<use xlink:href="#glyph-0-3" x="247.042" y="113.435"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-0-4" x="264.16" y="48.127"/>
+<use xlink:href="#glyph-0-4" x="295.001" y="30.329"/>
 </g>
 <g fill="#96612c">
 <use xlink:href="#glyph-0-5" x="229.895" y="48.127"/>
