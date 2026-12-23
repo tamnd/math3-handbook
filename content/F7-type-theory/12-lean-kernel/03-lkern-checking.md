@@ -12,7 +12,7 @@ Inside the test of definitional equality, the kernel only needs a type, so it tr
 
 ## Weak head normal form
 
-::: definition def:lkern-whnf (Weak head normal form in Lean)
+::: definition def:lkern-whnf (Weak head normal form in Lean) {lean="none: the steps for recursors, projections and literals on Lean.Expr need the full kernel environment, which is long to write"}
 The kernel puts an expression $e$ in weak head normal form by repeating the first step that applies, until none does:
 
 1. β: $(\lambda x{:}A.\,b)\,a\,\vec{c} \to b[x := a]\,\vec{c}$;
@@ -109,7 +109,7 @@ Lazy unfolding by height on two checks, with `two := twice s z`. On the left, `t
 
 ## Literals and arithmetic
 
-::: proposition prop:lkern-nat-literals (Literals and arithmetic in the kernel)
+::: proposition prop:lkern-nat-literals (Literals and arithmetic in the kernel) {lean="none: the statement is about the checks of the kernel on literals, which a statement in Lean cannot express"}
 Read the literal `natVal n` as $\mathrm{Nat.succ}^n\,\mathrm{Nat.zero}$, and `strVal s` as `String.ofList` of the list of `Char.ofNat c` for the code points $c$ of $s$. Then:
 
 1. a literal has the type `Nat` or `String`, and the kernel turns it into this term when a recursor or a projection needs a constructor;

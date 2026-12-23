@@ -10,7 +10,7 @@ Second, transitivity. Lean makes two proofs of one proposition equal by definiti
 $$ a = f\,F\,x\,h, \qquad b = f\,F\,x\,(\mathrm{Acc.intro}\,x\,h'), \qquad c = F\,x\,h'\,(\lambda y\,q.\,f\,F\,y\,(h'\,y\,q)), $$
 where $h' = \lambda y\,q.\,\mathrm{Acc.inv}\,h\,q$ gives the proofs of accessibility of the points below $x$.
 
-::: proposition prop:cic-transitivity (Definitional equality in Lean is not transitive, after Carneiro)
+::: proposition prop:cic-transitivity (Definitional equality in Lean is not transitive, after Carneiro) {lean="none: the statement is about the checks that Lean accepts, which a statement in Lean cannot express"}
 In the theory of Lean, $a \equiv b$ by proof irrelevance and $b \equiv c$ by a δ-step and an ι-step, but Lean does not accept $a \equiv c$. Definitional equality with proof irrelevance, a rule outside @def:cic-judgement, is undecidable as Lean defines it [@carneiro2019].
 :::
 
@@ -31,7 +31,7 @@ Three terms where the definitional equality of Lean is not transitive. The term 
 
 Third, normalization. In @thm:cic-sn the sort $*$ has no proof irrelevance by definition. Lean has it, and it has an equality in `Prop` whose recursor computes on any proof $h : a = b$ as soon as $a \equiv b$.
 
-::: proposition prop:cic-abel-coquand (Failure of normalization, after Abel and Coquand)
+::: proposition prop:cic-abel-coquand (Failure of normalization, after Abel and Coquand) {lean="none: the term with no normal form needs a calculus with an impredicative Prop and a proof-irrelevant equality, which is not defined in Lean"}
 In a type theory with an impredicative sort `Prop` of propositions and a proof-irrelevant equality, as in Lean, there is a typed term with no normal form [@abel2020].
 :::
 

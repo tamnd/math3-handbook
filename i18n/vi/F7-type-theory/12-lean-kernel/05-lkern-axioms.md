@@ -1,7 +1,7 @@
 ---
 title: Ba tiên đề
 source: content/F7-type-theory/12-lean-kernel/05-lkern-axioms.md
-source_hash: "06bb3fa5"
+source_hash: "588176be"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ theorem em (p : Prop) : p ∨ ¬p :=
   | Or.inr h   => Or.inl h
 ```
 
-::: proposition prop:lkern-em-classical (Classical.em)
+::: proposition prop:lkern-em-classical (Classical.em) {lean="none: phát biểu nói về một hạng thức chứng minh và kết quả của lệnh print axioms, điều mà một phát biểu trong Lean không diễn đạt được"}
 Hạng thức `Classical.em` của Lean 4.36.0 là chứng minh của @thm:lkern-diaconescu, và `#print axioms Classical.em` in ra `[propext, Classical.choice, Quot.sound]`.
 :::
 

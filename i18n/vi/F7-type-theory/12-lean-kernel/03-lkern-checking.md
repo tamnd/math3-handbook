@@ -1,7 +1,7 @@
 ---
 title: Suy luận, rút gọn và đẳng thức định nghĩa
 source: content/F7-type-theory/12-lean-kernel/03-lkern-checking.md
-source_hash: "d8d61344"
+source_hash: "2f7a33bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bên trong phép kiểm tra đẳng thức định nghĩa, nhân kiểm tra ch�
 
 ## Dạng chuẩn tắc đầu yếu
 
-::: definition def:lkern-whnf (Dạng chuẩn tắc đầu yếu trong Lean)
+::: definition def:lkern-whnf (Dạng chuẩn tắc đầu yếu trong Lean) {lean="none: các bước cho hàm đệ quy, phép chiếu và hằng số trên Lean.Expr cần toàn bộ môi trường của nhân, một việc dài khi viết"}
 Nhân kiểm tra đưa một biểu thức $e$ về dạng chuẩn tắc đầu yếu bằng cách lặp lại bước đầu tiên áp dụng được, cho tới khi không còn bước nào áp dụng được:
 
 1. β: $(\lambda x{:}A.\,b)\,a\,\vec{c} \to b[x := a]\,\vec{c}$;
@@ -113,7 +113,7 @@ Mở ra lười theo độ cao trên hai phép kiểm tra, với `two := twice s
 
 ## Literal và số học
 
-::: proposition prop:lkern-nat-literals (Literal và số học trong nhân kiểm tra)
+::: proposition prop:lkern-nat-literals (Literal và số học trong nhân kiểm tra) {lean="none: phát biểu nói về các phép kiểm tra của nhân trên hằng số, điều mà một phát biểu trong Lean không diễn đạt được"}
 Đọc literal `natVal n` là $\mathrm{Nat.succ}^n\,\mathrm{Nat.zero}$, và `strVal s` là `String.ofList` của danh sách các `Char.ofNat c` với các điểm mã $c$ của $s$. Khi đó:
 
 1. một literal có kiểu `Nat` hoặc `String`, và nhân kiểm tra biến nó thành hạng thức này khi một hàm đệ quy nguyên thủy hoặc một phép chiếu cần một hàm tạo;

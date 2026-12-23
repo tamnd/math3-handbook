@@ -80,7 +80,7 @@ The hypothesis $H_l$ is the type of the recursive call $h_l$, and the step needs
 An ι-step on a list. The recursor at `List.cons 1 [2]` becomes the case `f` applied to the head, the tail and the recursor on the tail. The `cons` at the root, in orange, is consumed, and the tail, in blue, appears twice: once as an argument of `f` and once under the recursor.
 :::
 
-::: proposition prop:indt-iota (One ι-step for each constructor)
+::: proposition prop:indt-iota (One ι-step for each constructor) {lean="none: the iota steps on the syntax of terms are not defined in Lean, where the recursor is a function"}
 Let the recursive arguments of the constructors of $T$ have the form $T\,\vec{p}$, with $r = 0$. Let $v$ be a closed term built from constructors, and let $|v|$ be the number of occurrences of constructors of $T$ in $v$. Let $\vec{f}$ be variables. Then each sequence of ι-steps from $T.\mathrm{rec}\,\vec{f}\,v$ is finite, and each maximal one has $|v|$ steps and ends in a term with no recursor.
 :::
 

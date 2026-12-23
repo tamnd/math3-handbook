@@ -31,7 +31,7 @@ The context $\Gamma$ is a list of distinct variables with formulas, as in @def:s
 
 The map from derivations to terms reads the derivation from the conclusion upwards. Each assumption with the label $n$ becomes the variable $x_n$; an assumption that no rule discharges keeps its variable in the context.
 
-::: algorithm alg:cuho-extract (Proof terms of derivations)
+::: algorithm alg:cuho-extract (Proof terms of derivations) {lean="none: the input is a derivation in the format of another volume, which is not defined in Lean"}
 Input: an intuitionistic derivation $D$ in the format of @alg:pnd-check. Output: a proof term $M$ and a context $\Delta$ of the open assumptions with $\Delta \vdash M : A$, where $A$ is the conclusion of $D$.
 
 1. If $D$ is an assumption of $B$ with the label $n$, then $M = x_n$. If no rule below discharges the label $n$, add $x_n : B$ to $\Delta$, unless it is there. If $n = 0$, or if $x_n$ is in $\Delta$ with another formula, use a new variable $u_k$ for $B$ in place of $x_n$, one for each formula.

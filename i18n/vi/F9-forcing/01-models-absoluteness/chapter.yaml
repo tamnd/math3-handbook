@@ -1,0 +1,9 @@
+title: "Các mô hình của ZFC và tính tuyệt đối"
+budget: 36
+concepts: [relativization, inner-model, hereditary-cardinality, absolute-formula, set-theory-delta-zero-formula, countable-transitive-model]
+figures: [f9-absm-opening, f9-absm-relativization, f9-absm-axiom-table, f9-absm-bounded, f9-absm-hierarchy, f9-absm-ctm, f9-absm-two-views, f9-absm-collapse, f9-absm-codes]
+sources: [kunen2011, jech2003, skolem1923a, vonneumann1929d, zermelo1930, godel1938, rieger1957, levy1960, montague1961, levy1965, cohen1963, mathlib2026]
+source: content/F9-forcing/01-models-absoluteness/chapter.yaml
+source_hash: "2f3b9b9b"
+translator: agent
+reviewed_by: ""

@@ -15,7 +15,7 @@ In an environment, a declaration $d$ *uses* a constant $c$ if $c$ occurs in the 
 ::: lean def:lkern-axiom-dependency
 :::
 
-::: proposition prop:lkern-print-axioms (What #print axioms prints)
+::: proposition prop:lkern-print-axioms (What #print axioms prints) {lean="none: the statement is about the output of a command, which a statement in Lean cannot express"}
 For a declaration $d$ of the environment, `#print axioms d` prints the names of $D(d)$, sorted by the order `Name.lt`, in the form `'d' depends on axioms: [a, b, c]`, or `'d' does not depend on any axioms` if $D(d)$ is empty.
 :::
 
@@ -56,7 +56,7 @@ The last lines of the export of the definition `twice` beside the tree of its va
 
 We wrote the Lean file `Tiny.lean` with the prelude off: the axioms `N`, `z`, `s`, `P` and `p0`, the definitions `twice` and `two` of @fig:lkern-lazy, and two theorems. The `leanexport` of Lean 4.36.0, which is `lean4export` 3.1.0, writes its export in 60 lines.
 
-::: algorithm alg:lkern-export (Reading an export)
+::: algorithm alg:lkern-export (Reading an export) {lean="none: the algorithm parses export files in JSON, and no such parser is written in Lean"}
 Input: an export file. Output: the environment it describes, or the first bad line.
 
 1. Start three tables, with the number 0 for the empty name and for the level zero.
@@ -97,7 +97,7 @@ func Read(r io.Reader) (*Env, error) {
 
 The steps 3 and 4 are the function `line`. A line that refers to a number not yet defined stops the reader, so the file cannot hold a cycle. On `Tiny.lean` the reader finds the nine declarations in the order of dependencies, with `P` and `p0` before `s`.
 
-::: algorithm alg:lkern-axioms (The axioms of each declaration)
+::: algorithm alg:lkern-axioms (The axioms of each declaration) {lean="none: the algorithm uses the method of Tarjan on the graph of uses, which is long to write in Lean"}
 Input: an environment. Output: $D(d)$ for each declaration $d$, in the form of `#print axioms`.
 
 1. Build the graph of uses of @def:lkern-axiom-dependency, with the function `Deps` below.
@@ -154,7 +154,7 @@ The directory `bin` of the toolchain of Lean 4.36.0 holds all four, and also `le
 
 We ran `con-leche`, `con-ron` and `nanoda` on the export of `Classical.em`, `Nat.add_comm`, `funext`, `propext` and `Quot.sound` with all their dependencies, 3,981 lines. `con-leche` and `con-ron` each accepted 126 declarations: 69 definitions, 37 theorems, 3 axioms and 17 inductive types. `nanoda` checked 166 with no type error, since it also counts the 19 constructors, 17 recursors and 4 constants of quotients. `lean4lean` refused the files of Lean 4.36.0 with an incompatible header. On `Tiny.lean`, `con-leche` and `con-ron` refused the axiom `N` as an axiom that is not standard.
 
-::: algorithm alg:lkern-check (Checking an export in the kernel of Chapter 9)
+::: algorithm alg:lkern-check (Checking an export in the kernel of Chapter 9) {lean="none: the algorithm needs the reader of export files, alg:lkern-export, which is not written in Lean"}
 Input: an environment read by @alg:lkern-export. Output: a trace of the check of each declaration, or the first declaration that is not accepted or not in the fragment.
 
 1. For each declaration $d$, in order, stop if $d$ has universe parameters or is not an axiom, a definition, a theorem or an opaque constant.

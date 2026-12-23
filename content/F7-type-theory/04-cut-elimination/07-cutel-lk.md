@@ -37,7 +37,7 @@ R→   ⇒ ¬¬p → p
 
 Every rule of LK has a property that LJ lacks: a truth assignment refutes the conclusion if and only if it refutes some premise. For $\mathrm{L}{\to}$, the conclusion fails under $v$ if all of $\Gamma$ and $A \to B$ are true and all of $\Delta$ false. Then $A$ is false or $B$ is true, and so the left premise or the right premise fails. The other rules are checked in the same way. So the order of the rules does not matter, and a search never has to go back.
 
-::: algorithm alg:cutel-lk (Search in LK)
+::: algorithm alg:cutel-lk (Search in LK) {lean="none: the classical calculus LK is not yet defined in Lean"}
 Input: a sequent $\Gamma \Rightarrow \Delta$. Output: a derivation in LK, or a truth assignment that refutes the sequent.
 
 1. If an atom of $\Delta$ is in $\Gamma$, or $\bot$ is in $\Gamma$, return the axiom or $\mathrm{L}{\bot}$.
@@ -72,7 +72,7 @@ for _, m := range delta {
 }
 ```
 
-::: theorem thm:cutel-lk (Cut-free completeness of LK)
+::: theorem thm:cutel-lk (Cut-free completeness of LK) {lean="none: the classical calculus LK and its invertible rules are not yet defined in Lean"}
 A sequent $\Gamma \Rightarrow \Delta$ is derivable in LK if and only if it holds under every truth assignment. @alg:cutel-lk stops on every sequent, and it returns a derivation if the sequent holds under every assignment and a refuting assignment if not.
 :::
 
