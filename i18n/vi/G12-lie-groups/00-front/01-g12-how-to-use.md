@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G12-lie-groups/00-front/01-g12-how-to-use.md
-source_hash: "87fd35e5"
+source_hash: "ec7f8e8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Câu trả lời là một hình mà bạn có thể vẽ bằng bút chì. Mỗ
 Cũng hình đó liệt kê mọi cách mà nhóm tác động bằng các ma trận lên một không gian vectơ phức. Với $SU(2)$, có một tác động bất khả quy trong mỗi số chiều $d = 1, 2, 3, \dots$. Một phần tử có các trị riêng $e^{it}$ và $e^{-it}$ tác động ở đó với vết $\sin(dt)/\sin t$. Hermann Weyl đã tìm ra công thức thay thế các phân số này cho mỗi nhóm compact liên thông. Phép phân loại và công thức Weyl là cột mốc của cuốn sách này. @fig:g12-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:g12-chapter-graph {fig=g12-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 10 được tô nền, và chúng chứa chứng minh của cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng các chương mà từ đó có một đường mũi tên đến nó. Hình chỉ vẽ các mũi tên mà không đường mũi tên nào khác cho được. Chương 11 chỉ dùng Mục 10.4 của Chương 10, và mục đó không dùng gì của các Chương 6 đến 9. Vậy bạn có thể đi từ Chương 5 đến Phần IV.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 10 được tô nền, và chúng chứa chứng minh của cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng các chương mà từ đó có một đường mũi tên đến nó. Hình chỉ vẽ các mũi tên mà không đường mũi tên nào khác cho được. Trong các Chương 6 đến 10, Phần IV chỉ dùng các Mục 8.1 đến 8.5 và 10.4, và các mục này không dùng gì của các Chương 6, 7 và 9. Vậy bạn có thể đi từ Chương 5 qua sáu mục này đến Phần IV.
 :::
 
 ## Vì sao nên đọc
@@ -73,7 +73,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác. Định lý Gleason và Yamabe về các nhóm không có nhóm con nhỏ là một định lý như vậy. Định lý Borel-Weil là một định lý khác, và ở đây bạn thấy chứng minh cho $SU(2)$. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Ba chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục này cho thấy chỗ chương đó gặp một cuốn sách ngoài bao đóng. Các cuốn đó là A8 Biểu diễn của nhóm hữu hạn, G8 Hình học Riemann và G30 Dàn và tính cứng. Không mục nào về sau của cuốn sách này dùng một mục “Liên kết”.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác. Định lý Gleason và Yamabe về các nhóm không có nhóm con nhỏ là một định lý như vậy. Định lý Borel-Weil, ở dạng thường gặp với các lát cắt chỉnh hình, là một định lý khác. Mục 9.8 chứng minh một dạng của nó chỉ nói về các hàm trên nhóm. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Các mục cuối của các Chương 6 và 11 cho thấy chỗ chương đó gặp một cuốn sách ngoài bao đóng. Các cuốn đó là A8 Biểu diễn của nhóm hữu hạn và G8 Hình học Riemann. Mục 12.10 cũng nhìn trước như vậy đến G30 Dàn và tính cứng. Không mục nào khác của cuốn sách này dùng một trong ba mục đó.
 
 ## Cách đọc
 
@@ -124,9 +124,9 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Cột mốc. Cho các Phần I và II, hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.6, 3.1 đến 3.8, 4.1 đến 4.6 và 4.8. Tiếp tục với các Mục 5.1 đến 5.3, 5.5, 5.6, 6.1 đến 6.3, 7.1 đến 7.4 và 7.6. Cho Phần III, hãy đọc các Mục 8.1 đến 8.8, 9.1 đến 9.6 và 10.1 đến 10.7.
 - Giải tích điều hòa trên các nhóm compact, không có nghiệm. Hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.7, 3.1 đến 3.8, 4.1 đến 4.4 và 4.8. Sau đó đọc các Mục 5.1 đến 5.4, 5.6, 6.1 đến 6.4, 7.1 đến 7.6 và 7.9.
-- Lộ trình đến N26 Giải tích điều hòa trừu tượng. Hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.6, 3.1 đến 3.8, 4.1 đến 4.4, 4.8 và 5.1 đến 5.6. Sau đó đọc các Mục 6.1 đến 6.4, 6.6, 7.1 đến 7.4, 7.6 đến 7.8, 10.4 và 11.1 đến 11.6.
-- Lộ trình đến X8 Động lực học thuần nhất và G30 Dàn và tính cứng. Hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.5, 3.1, 3.2, 3.4, 3.5, 3.8, 4.1 và 4.3. Sau đó đọc các Mục 5.1 đến 5.3, 5.5, 5.6, 10.4, 11.1 đến 11.7 và 12.1 đến 12.8.
-- Lộ trình đến T11 Dạng tự đẳng cấu: các Chương 1 đến 7, Mục 10.4, và các Chương 11 và 12.
+- Lộ trình đến N26 Giải tích điều hòa trừu tượng. Hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.6, 3.1 đến 3.8, 4.1 đến 4.4, 4.8 và 5.1 đến 5.6. Sau đó đọc các Mục 6.1 đến 6.4, 6.6, 6.7, 7.1 đến 7.4, 7.6 đến 7.8, 8.1 đến 8.5, 10.4 và 11.1 đến 11.6.
+- Lộ trình đến X8 Động lực học thuần nhất và G30 Dàn và tính cứng. Hãy đọc các Mục 1.1 đến 1.7, 2.1 đến 2.6, 3.1 đến 3.8 và 4.1 đến 4.4. Sau đó đọc các Mục 5.1 đến 5.6, 8.1 đến 8.5, 10.4, 11.1 đến 11.7 và 12.1 đến 12.8.
+- Lộ trình đến T11 Dạng tự đẳng cấu: các Chương 1 đến 7, các Mục 8.1 đến 8.5 và 10.4, và các Chương 11 và 12.
 - Lộ trình đến C16 Lý thuyết trường lượng tử: các Chương 1 đến 10, và các Mục 11.1 đến 11.4 và 11.8.
 - Lộ trình đến N42 Lý thuyết ergodic trơn và tính cứng. Hãy đọc các Mục 1.1 đến 1.6, 2.1 đến 2.5, 3.1, 3.2 và 3.4 đến 3.6. Sau đó đọc các Mục 5.1 đến 5.3 và 5.5.
 - Một khóa học một học kỳ. Hãy bắt đầu với các Mục 1.1 đến 1.8, 2.1 đến 2.6, 3.1 đến 3.8, 4.1 đến 4.4 và 4.8. Tiếp theo là các Mục 5.1 đến 5.6, 6.1 đến 6.4, 7.1 đến 7.4, 7.6, 8.1 đến 8.8 và 9.1 đến 9.6.
