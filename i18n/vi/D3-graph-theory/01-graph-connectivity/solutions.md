@@ -76,7 +76,7 @@ Một đường đi của $L(G')$ từ $x'x$ đến $yy'$ là một dãy $x'x, e
 :::
 
 ::: solution exr:kcon-diameter-two
-Đặt $\delta = \delta(G)$, giả sử một lát cắt cạnh nhỏ nhất $[X, \overline{X}]$ có $k < \delta$ cạnh, và đặt $a = \lvert X \rvert$. Một đỉnh của $X$ có nhiều nhất $a - 1$ láng giềng trong $X$, nên có ít nhất $\delta - a + 1$ láng giềng trong $\overline{X}$. Nếu $a \le \delta$, lát cắt có ít nhất $a(\delta - a + 1) \ge \delta$ cạnh, vì $a(\delta - a + 1) - \delta = (a - 1)(\delta - a) \ge 0$. Vậy $\lvert X \rvert > \delta > k$, và theo cùng cách $\lvert \overline{X} \rvert > k$. $k$ cạnh của lát cắt chạm nhiều nhất $k$ đỉnh ở mỗi phía. Vậy có $x \in X$ và $y \in \overline{X}$ không có láng giềng nào ở phía bên kia lát cắt, và chúng không có láng giềng chung, mâu thuẫn.
+Đặt $\delta = \delta(G)$, giả sử một lát cắt cạnh nhỏ nhất $[X, \overline{X}]$ có $k < \delta$ cạnh, và đặt $a = \lvert X \rvert$. Một đỉnh của $X$ có nhiều nhất $a - 1$ láng giềng trong $X$, nên có ít nhất $\delta - a + 1$ láng giềng trong $\overline{X}$. Nếu $a \le \delta$, lát cắt có ít nhất $a(\delta - a + 1) \ge \delta$ cạnh, vì $a(\delta - a + 1) - \delta = (a - 1)(\delta - a) \ge 0$. Vậy $\lvert X \rvert > \delta > k$, và theo cùng cách $\lvert \overline{X} \rvert > k$. $k$ cạnh của lát cắt chạm nhiều nhất $k$ đỉnh ở mỗi phía. Vậy có $x \in X$ và $y \in \overline{X}$ không có láng giềng nào ở phía bên kia lát cắt, và chúng không có đỉnh kề chung, mâu thuẫn.
 :::
 
 ::: solution exr:kcon-dirac-sharp
