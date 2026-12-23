@@ -78,7 +78,7 @@ Let $K = \mathbb{F}_q((t))$.
 :::
 
 ::: exercise exr:lpos-global-lang {level=3}
-1. Show that $F = \mathbb{F}_q(t)$ is a $C_2$ field. Hint: take polynomials of degree at most $N$ as in the proof of @thm:lpos-lang. The form has now an exact zero for large $N$.
+1. Show that $F = \mathbb{F}_q(t)$ is a $C_2$ field. Hint: take polynomials of degree at most $N$ as in the proof of @thm:lpos-lang. The form now has an exact nontrivial zero for large $N$.
 2. Derive @thm:lpos-lang from part 1, with approximations of the coefficients and @prop:lhen-compactness.
 3. Give a form of degree $2$ in four variables over $\mathbb{F}_3(t)$ with only the trivial zero.
 :::
@@ -113,4 +113,4 @@ Prove in Lean that a form of degree $d \geq 1$ in more than $d$ variables over a
 2. *Counting as a proof.* The proof of Lang's theorem counts unknowns and equations. Where did you see such a proof before in this course? What can it show, and what can it never show?
 3. *One wrong prime.* The conjecture of Artin fails for $d = 4$ and $p = 2$, and it holds for almost all $p$. Is the conjecture then wrong or almost right? How would you state it today?
 4. *Teach it.* Explain in five minutes to a person who knows only remainders modulo $4$ and modulo $16$ why Terjanian's form has no nontrivial zero.
-5. *A small project.* Write a program that decides if a quadratic form in four variables over $\mathbb{F}_3[t]$ with small coefficients has a zero of small degree. Take random forms, and draw how the share of forms with a zero depends on the degree that you allow.
+5. *A small project.* Write a program that decides if a quadratic form in four variables over $\mathbb{F}_3[t]$ with small coefficients has a nontrivial zero of small degree. Take random forms, and draw how the share of forms with a zero depends on the degree that you allow.
