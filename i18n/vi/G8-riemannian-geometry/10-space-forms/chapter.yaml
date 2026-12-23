@@ -1,0 +1,9 @@
+title: "Các không gian có độ cong hằng"
+budget: 32
+concepts: [space-form, killing-hopf-theorem, spherical-space-form, poincare-sphere, flat-riemannian-manifold, bieberbach-theorem-first, hantzsche-wendt-manifold, seifert-weber-space]
+figures: [g8-scc-opening, g8-scc-models, g8-scc-clifford, g8-scc-lens, g8-scc-bieberbach, g8-scc-klein, g8-scc-hantzsche-wendt, g8-scc-moduli, g8-scc-octagon]
+sources: [killing1891, bieberbach1911, bieberbach1912, hopf1926b, seifertthrelfall1931, weberseifert1933, hantzschewendt1935, buser1985, docarmo1992, conwayrossetti2003, poincare1904, ratcliffe2019, wolf2011, petersen2016, lee2018, mathlib2026]
+source: content/G8-riemannian-geometry/10-space-forms/chapter.yaml
+source_hash: "90dac3b1"
+translator: agent
+reviewed_by: ""

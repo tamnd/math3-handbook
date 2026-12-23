@@ -35,7 +35,7 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh định lý của Bonnet và Myers và định lý của Synge;
 - mô tả một đa tạp có độ cong không dương bằng phủ phổ dụng và nhóm cơ bản của nó;
 - so sánh các tam giác với tam giác của một không gian mô hình, bằng các định lý của Rauch và Toponogov;
-- liệt kê các không gian có độ cong không đổi dưới dạng các thương của ba mô hình;
+- liệt kê các không gian có độ cong hằng dưới dạng các thương của ba mô hình;
 - tính độ cong và các không gian con phẳng tối đại của một không gian đối xứng;
 - biến một cận của độ cong thành một cận cho các dạng điều hòa, các trường Killing và các trị riêng.
 
@@ -111,7 +111,7 @@ Phần II, các Chương 4 đến 6, là về độ cong và tính đầy đủ.
 
 Phần III, các Chương 7 đến 9, đi từ độ cong đến tôpô. Chương 7 chứng minh cột mốc bằng biến phân bậc hai của độ dài. Chương 8 chứng minh định lý Cartan-Hadamard cho độ cong không bao giờ dương, và tìm xem nó nói gì về nhóm cơ bản. Chương 9 so sánh các tam giác với tam giác của một không gian mô hình, và chứng minh một định lý mặt cầu.
 
-Phần IV, các Chương 10 đến 12, có ba chủ đề mà bạn có thể đọc theo thứ tự bất kỳ. Chương 10 liệt kê các không gian có độ cong không đổi. Chương 11 nghiên cứu các không gian có một phép đối xứng tại mỗi điểm. Nó cũng dùng Chương 8. Chương 12 đếm các dạng điều hòa và các trường Killing bằng phương pháp Bochner.
+Phần IV, các Chương 10 đến 12, có ba chủ đề mà bạn có thể đọc theo thứ tự bất kỳ. Chương 10 liệt kê các không gian có độ cong hằng. Chương 11 nghiên cứu các không gian có một phép đối xứng tại mỗi điểm. Nó cũng dùng Chương 8. Chương 12 đếm các dạng điều hòa và các trường Killing bằng phương pháp Bochner.
 
 ## Các lộ trình đọc
 
