@@ -66,6 +66,6 @@ satisfy the seven relations in this order. So $G$ is an infinite group without t
 
 ::: check chk:catz-link
 1. The four faces of a regular tetrahedron form a complex of triangles. Compute the length of the link of a vertex. Why can no choice of other triangles with the same gluing satisfy the link condition?
-2. The relation $tat^{-1}a^{-2} = 1$ of $BS(1, 2)$ gives a regular pentagon with glued sides. Find a loop of two edges in its link.
+2. The relation $tat^{-1}a^{-2} = 1$ of $BS(1, 2)$ gives a regular pentagon with glued sides. Find a loop of three edges in its link, and compare its length with $2\pi$.
 3. A complex of regular hexagons has no loops with one or two edges in its links. Does it satisfy the link condition?
 :::

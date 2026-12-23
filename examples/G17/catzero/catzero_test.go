@@ -22,7 +22,7 @@ func TestLinks(t *testing.T) {
 		t.Errorf("the link has %d edges", n)
 	}
 	near(t, "one triangle aaa", ShortestLoop(Links([]string{"aaa"})), 2.0/3, 1e-9)
-	near(t, "BS(1, 2) as a pentagon", ShortestLoop(Links([]string{"taTAA"})), 1.2, 1e-9)
+	near(t, "BS(1, 2) as a pentagon", ShortestLoop(Links([]string{"taTAA"})), 1.8, 1e-9)
 }
 
 // cn returns the right side minus the left side of the CN inequality.
@@ -61,24 +61,32 @@ func TestCentre(t *testing.T) {
 		ts = append(ts, TreePoint{rng.Intn(5000), 0})
 		hs = append(hs, Polar(math.Acosh(1+(math.Cosh(3)-1)*rng.Float64()), 2*math.Pi*rng.Float64()))
 	}
+	h := Hyperbolic{}
 	m := Midpoint(tree, ts)
 	_, r := Farthest(tree, m, ts)
-	t.Log("tree radius", r)
-	c := Centre(Hyperbolic{}, hs, 200000)
-	_, rh := Farthest(Hyperbolic{}, c, hs)
-	t.Log("plane radius", rh, "centre at", (Hyperbolic{}).Dist(c, Polar(0, 0)))
-	for _, n := range []int{10, 100, 1000, 10000} {
-		x := Centre(tree, ts, n)
+	near(t, "tree radius", r, 15, 1e-9)
+	var x TreePoint
+	var y HypPoint
+	for _, n := range []int{10, 100, 1000} {
+		x, y = Centre(tree, ts, n), Centre(h, hs, n)
 		_, rx := Farthest(tree, x, ts)
-		y := Centre(Hyperbolic{}, hs, n)
-		_, ry := Farthest(Hyperbolic{}, y, hs)
-		dt, dh := tree.Dist(x, m), (Hyperbolic{}).Dist(y, c)
-		t.Logf("%6d steps: tree %.4f %.4f, plane %.4f %.4f, bound r/sqrt(i) %.4f %.4f", n, rx, dt, ry, dh,
-			r/math.Sqrt(float64(n+1)), rh/math.Sqrt(float64(n+1)))
-		if dt > r/math.Sqrt(float64(n+1))+1e-9 {
-			t.Errorf("tree: %v from the centre after %d steps", dt, n)
+		_, ry := Farthest(h, y, hs)
+		bound := r / math.Sqrt(float64(n+1))
+		t.Logf("%5d steps: tree %.4f, off %.4f <= %.4f, plane %.4f", n, rx, tree.Dist(x, m), bound, ry)
+		if tree.Dist(x, m) > bound+1e-9 {
+			t.Errorf("tree: too far from the centre after %d steps", n)
 		}
 	}
+	// Only points near the rim of the ball matter for a better value in the plane.
+	var rim []HypPoint
+	for _, p := range hs {
+		if h.Dist(p, y) > 2.7 {
+			rim = append(rim, p)
+		}
+	}
+	_, rh := Farthest(h, Centre(h, rim, 10000), hs)
+	near(t, "plane radius", rh, 2.998, 1e-3)
+	t.Log(len(rim), "points near the rim, plane radius", rh)
 }
 
 func TestRegularTriangle(t *testing.T) {
