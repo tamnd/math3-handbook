@@ -57,5 +57,5 @@ The number of deletions is not largest near the maximal number of edges. The gra
 ::: check chk:tstb-bipartite-distance
 1. A triangle-free graph has 20 vertices and 60 edges. What does @thm:tstb-efps give? What does the conjecture say?
 2. Compute $e(R_v)$ for each vertex of the pentagon with one more vertex that is joined to one vertex of the pentagon.
-3. For which $m$ is the bound $\frac{n^2}{4} - m$ smaller than $m - \frac{4m^2}{n^2}$?
+3. Show that $m - \frac{4m^2}{n^2}$ is never larger than $\frac{n^2}{4} - m$. For which $m$ are the two numbers equal?
 :::

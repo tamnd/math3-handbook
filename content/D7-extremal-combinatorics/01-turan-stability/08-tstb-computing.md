@@ -71,16 +71,12 @@ Here `s` is one side, `inner` is the number of edges inside the two sides, and `
 
 The function `TriangleFree` lists the triangle-free graphs with $n$ vertices, one from each isomorphism class. It adds one vertex after the other, and the neighborhood of a new vertex must be an independent set. The table shows what we get from these lists.
 
-| $n$ | triangle-free graphs | bipartite | largest $D$ | $\lfloor n^2/25 \rfloor$ | $\lfloor n^2/16 \rfloor$ |
-| --- | --- | --- | --- | --- | --- |
-| 5 | 14 | 13 | 1 | 1 | 1 |
-| 6 | 38 | 35 | 1 | 1 | 2 |
-| 7 | 107 | 88 | 1 | 1 | 3 |
-| 8 | 410 | 303 | 2 | 2 | 4 |
-| 9 | 1897 | 1119 | 2 | 3 | 5 |
-| 10 | 12172 | 5479 | 4 | 4 | 6 |
+| $n$ | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- |
+| triangle-free graphs | 14 | 38 | 107 | 410 | 1897 | 12172 |
+| bipartite graphs | 13 | 35 | 88 | 303 | 1119 | 5479 |
 
-The column $D$ is the largest number of deletions that a graph in the list needs. It never exceeds $n^2/25$, as the conjecture of Erdős says. For $n = 9$ the conjecture allows 3, but 2 deletions are always enough. The dots in @fig:tstb-landscape come from the last row, with one maximum for each number of edges.
+For $n = 5$ the only triangle-free graph that is not bipartite is the pentagon. For $n = 10$ more than half of the graphs are not bipartite, but most of them are close to a bipartite graph. `Table(10)` gives the dots in @fig:tstb-landscape, one maximum for each number of edges. The largest value is 4, and it occurs only for $m = 20$. The conjecture of Erdős says that the value is at most $\frac{100}{25} = 4$, so for $n = 10$ the search proves the conjecture. @exr:tstb-compute-distance does the same for the smaller $n$.
 
 ::: check chk:tstb-computing
 1. Run @alg:tstb-partition by hand on the pentagon with one more vertex that is joined to one vertex of the pentagon. How many edges lie inside the parts?
