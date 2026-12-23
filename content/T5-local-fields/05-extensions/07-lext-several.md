@@ -38,7 +38,7 @@ Let $y \in L$.
 :::
 
 ::: proof
-1. A basis of $L$ over $K$ is also a basis of $L \otimes_K K_v$ over $K_v$. Multiplication by $y$ has the same matrix for both. By @eq:lext-tensor this matrix is, in another basis, a block matrix with one block for each $w$. The block is the matrix of multiplication by $y$ on $L_w$.
+1. A basis of $L$ over $K$ is also a basis of $L \otimes_K K_v$ over $K_v$. Multiplication by $y$ has the same matrix for both. By @eq:lext-tensor this matrix is, in another basis, a block diagonal matrix with one block for each $w$. The block is the matrix of multiplication by $y$ on $L_w$.
 2. This follows from part 1 and $\lvert y \rvert_w^{[L_w : K_v]} = \lvert N_{L_w/K_v}(y) \rvert_v$.
 3. A completion has the same value group and residue field (@prop:lcmp-invariants). So $e_w$ and $f_w$ belong to $L_w/K_v$, and $[L_w : K_v] = e_wf_w$ by @thm:lext-ef.
 :::
@@ -81,7 +81,7 @@ Input: a monic polynomial $g \in \mathbb{Z}[x]$ without multiple roots, and a pr
 
 1. Factor $\bar g(x)$ modulo $p$. A simple factor of degree $d$ gives a place with $e = 1$ and $f = d$. If a multiple factor has a degree larger than $1$, stop without a decision.
 2. For a multiple factor $x - \bar c$ find the places that belong to the roots $\alpha$ with $v(\alpha - c) > 0$, by step 3 with $n = 0$.
-3. To treat the roots with $v(\alpha - c) > n$, compute the sides of the polygon of $g(x + c)$ with slopes $-m$ and $m > n$. For each side factor the residual polynomial. A simple factor of degree $d$ gives a place with $e$ from $m = \frac he$ and $f = d$. If a multiple factor is $y - \bar u$ and $e = 1$, do step 3 again with $c + up^m$ and $m$ in the place of $c$ and $n$. Each other multiple factor stops the algorithm without a decision.
+3. To treat the roots with $v(\alpha - c) > n$, look first at $g(c)$. If $g(c) = 0$, then $c$ gives a place with $e = f = 1$, and we divide $g(x)$ by $x - c$. Then compute the sides of the polygon of $g(x + c)$ with slopes $-m$ and $m > n$. For each side factor the residual polynomial. A simple factor of degree $d$ gives a place with $e$ from $m = \frac he$ and $f = d$. If a multiple factor is $y - \bar u$ and $e = 1$, do step 3 again with $c + up^m$ and $m$ in the place of $c$ and $n$. Each other multiple factor stops the algorithm without a decision.
 
 ```go file=examples/T5/newton/newton.go region=places
 // Places returns the places over p of Q[x]/(g) for a monic g without multiple

@@ -59,7 +59,7 @@ Let $L = \mathbb{Q}_2(\sqrt2, \sqrt3)$. We look for $e$ and for a uniformizer. T
 $$ u = \frac{1 + \sqrt3}{\sqrt2} , \qquad u^2 = 2 + \sqrt3 . $$
 The residue field of $\mathbb{Q}_2(\sqrt3)$ is $\mathbb{F}_2$, because $e = 2$ there. So $u^2 \equiv 1$ and hence $u \equiv 1$. We look at $u - 1$. We have $(u - 1)(u + 1) = 1 + \sqrt3$, with the valuation $\frac12$, and the two factors differ by $2$, with the valuation $1$. If the valuations of the factors were different, the smaller one would be $1$, and the sum would be larger than $\frac12$. So both are $\frac14$.
 
-Hence $4 \mid e$, and $[L : \mathbb{Q}_2] \leq 4$. So the degree is $4$, with $e = 4$, $f = 1$ and the uniformizer $\Pi = u - 1$. By @thm:lext-ef the elements $1, \Pi, \Pi^2, \Pi^3$ are a basis, and $\mathcal{O}_L = \mathbb{Z}_2[u]$. The ring $\mathbb{Z}_2[\sqrt2, \sqrt3]$ is smaller: each of its elements has the form $a + b\sqrt2 + c\sqrt3 + d\sqrt6$, and $u = \frac12(\sqrt2 + \sqrt6)$ is not of this form.
+Hence $4 \mid e$, and $[L : \mathbb{Q}_2] \leq 4$. So the degree is $4$, with $e = 4$, $f = 1$ and the uniformizer $\Pi = u - 1$. By @thm:lext-ef the elements $1, \Pi, \Pi^2, \Pi^3$ are a basis, and $\mathcal{O}_L = \mathbb{Z}_2[u]$. The ring $\mathbb{Z}_2[\sqrt2, \sqrt3]$ is smaller: each of its elements has the form $a + b\sqrt2 + c\sqrt3 + d\sqrt6$ with $a, b, c, d \in \mathbb{Z}_2$, and $u = \frac12(\sqrt2 + \sqrt6)$ is not of this form.
 
 The method works in general. If two elements $x$ and $y$ are on the same level, then $x/y$ is a unit. We subtract a representative of its class and get an element of $\mathfrak{m}_L$. Its level can be new.
 :::
