@@ -1,7 +1,7 @@
 ---
 title: "Sai số lớn nhất nhỏ nhất"
 source: content/C6-signal-processing/04-filters/06-fltr-equiripple.md
-source_hash: "fe43fdcf"
+source_hash: "0ae6b20e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Cho $r \ge 1$, và cho $X \subset \mathbb{R}$ là một tập compact có ít nh
 $$ e(x) = W(x) \big( f(x) - p(x) \big), \qquad \lVert e \rVert = \max_{x \in X} \lvert e(x) \rvert , \qquad E = \min_p \lVert e \rVert . $$ {#eq:fltr-error}
 Giá trị nhỏ nhất tồn tại theo @thm:bap-existence, áp dụng cho các hàm liên tục trên $X$ với chuẩn $\max_X W \lvert g \rvert$. Ta nói rằng $e$ *luân phiên* tại các điểm $x_0 < x_1 < \dots < x_r$ của $X$ nếu $e(x_0), \dots, e(x_r)$ có độ lớn $\lVert e \rVert$ và có dấu luân phiên. Nếu $e = 0$ trên $X$, mọi tập gồm $r + 1$ điểm đều được tính.
 
-::: proposition prop:fltr-lower-bound (Cận dưới)
+::: proposition prop:fltr-lower-bound (Cận dưới) {lean="none: Mathlib has no de la Vallee Poussin bound for the error of a best polynomial approximation with alternating signs on a compact set"}
 Cho $p$ có bậc không quá $r - 1$, và cho $e(x_0), \dots, e(x_r)$ khác không với dấu luân phiên tại các điểm $x_0 < \dots < x_r$ của $X$. Khi đó $\min_i \lvert e(x_i) \rvert \le E$.
 :::
 
 Mệnh đề này mở rộng @prop:bap-de-la-vallee-poussin, và bạn chứng minh nó trong @exr:fltr-lower-bound. Các điểm có thể nằm trong những khoảng khác nhau của $X$, vì một đa thức cũng xác định trong các khe.
 
-::: theorem thm:fltr-alternation (Định lý luân phiên trên một tập compact)
+::: theorem thm:fltr-alternation (Định lý luân phiên trên một tập compact) {lean="none: Mathlib has no Chebyshev alternation theorem for best uniform approximation by polynomials on a compact set with a weight"}
 Cho $r$, $X$, $f$ và $W$ như trên. Một đa thức $p$ bậc không quá $r - 1$ có sai số nhỏ nhất $\lVert e \rVert = E$ khi và chỉ khi $e$ luân phiên tại $r + 1$ điểm của $X$. Có đúng một đa thức như vậy.
 :::
 

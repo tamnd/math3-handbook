@@ -1,7 +1,7 @@
 ---
 title: "Đếm các iđêan"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "cdf251ee"
+source_hash: "c6ab0db6"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Số các iđêan của $\mathbb{Z}[\sqrt[3]2]$ có chuẩn nhiều nhất là $
 
 Phép đếm không cần một danh sách các iđêan. Một phép sàng đưa vào lần lượt từng iđêan nguyên tố tìm được số $a_m$ các iđêan có chuẩn $m$ cho mọi $m \leq X$ cùng một lúc.
 
-::: algorithm alg:dzet-ideal-count (Số các iđêan có mỗi chuẩn)
+::: algorithm alg:dzet-ideal-count (Số các iđêan có mỗi chuẩn) {lean="none: đặc tả của thuật toán là phép đếm các iđêan có chuẩn bị chặn cùng với số hạng sai số, và phát biểu Lean bỏ qua số hạng sai số"}
 Đầu vào: một đa thức monic bất khả quy $f \in \mathbb{Z}[x]$ có một nghiệm $a$ sao cho $\mathbb{Z}[a]$ là vành các số nguyên của $K = \mathbb{Q}(a)$, và một số nguyên $X \geq 1$. Đầu ra: các số $a_1, \dots, a_X$ các iđêan có chuẩn $1, \dots, X$.
 
 ```go file=examples/T2/zeta/zeta.go region=ideals

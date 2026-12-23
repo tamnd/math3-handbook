@@ -2920,6 +2920,61 @@
     vi: [các tổng Kloosterman]
   home: T3/09-exponential-sums/08-anex-complete
   prerequisites: [exponential-sum, modular-inverse]
+# T3 Chapter 10 The large sieve
+- id: large-sieve-inequality
+  term:
+    en: large sieve inequality
+    vi: bất đẳng thức sàng lớn
+  forms:
+    en: [large sieve inequalities, large sieve]
+    vi: [các bất đẳng thức sàng lớn, sàng lớn]
+  home: T3/10-large-sieve/01-anls-opening
+  prerequisites: [exponential-sum]
+- id: well-spaced-points
+  term:
+    en: well-spaced points
+    vi: các điểm tách nhau
+  forms:
+    en: [well-spaced]
+    vi: [tách nhau]
+  home: T3/10-large-sieve/02-anls-points
+  prerequisites: [large-sieve-inequality]
+- id: hilbert-inequality-generalized
+  term:
+    en: generalized Hilbert inequality
+    vi: bất đẳng thức Hilbert tổng quát
+  forms:
+    en: [Hilbert's inequality]
+    vi: [bất đẳng thức Hilbert]
+  home: T3/10-large-sieve/03-anls-sharp
+  prerequisites: [well-spaced-points]
+- id: brun-titchmarsh-inequality
+  term:
+    en: Brun-Titchmarsh inequality
+    vi: bất đẳng thức Brun-Titchmarsh
+  forms:
+    en: [inequality of Brun and Titchmarsh]
+    vi: [bất đẳng thức của Brun và Titchmarsh]
+  home: T3/10-large-sieve/04-anls-sieve
+  prerequisites: [large-sieve-inequality]
+- id: multiplicative-large-sieve
+  term:
+    en: large sieve for characters
+    vi: sàng lớn cho đặc trưng
+  forms:
+    en: [large sieve inequality for characters]
+    vi: [bất đẳng thức sàng lớn cho đặc trưng]
+  home: T3/10-large-sieve/05-anls-characters
+  prerequisites: [large-sieve-inequality, primitive-dirichlet-character]
+- id: dirichlet-polynomial
+  term:
+    en: Dirichlet polynomial
+    vi: đa thức Dirichlet
+  forms:
+    en: [Dirichlet polynomials]
+    vi: [các đa thức Dirichlet]
+  home: T3/10-large-sieve/06-anls-dirichlet-polynomials
+  prerequisites: [dirichlet-series]
 
 # T5 Local Fields, Chapter 1
 - id: valued-field
@@ -3230,10 +3285,10 @@
 - id: truncated-witt-vector
   term:
     en: truncated Witt vector
-    vi: vectơ Witt chặt cụt
+    vi: vectơ Witt cắt cụt
   forms:
     en: [truncated Witt vectors]
-    vi: [các vectơ Witt chặt cụt]
+    vi: [các vectơ Witt cắt cụt]
   home: T5/09-witt-vectors/03-lwit-ring
   prerequisites: [witt-vector]
   mathlib: TruncatedWittVector
@@ -3253,6 +3308,36 @@
     vi: [các p-vành ngặt]
   home: T5/09-witt-vectors/05-lwit-perfect
   prerequisites: [frobenius-map, inverse-limit]
+- id: reciprocity-polynomials
+  term:
+    en: reciprocity law for polynomials
+    vi: luật thuận nghịch cho đa thức
+  home: T5/10-positive-characteristic/04-lpos-reciprocity
+  prerequisites: [quadratic-reciprocity, finite-field, resultant]
+- id: carlitz-module
+  term:
+    en: Carlitz module
+    vi: môđun Carlitz
+  forms:
+    en: [Carlitz modules]
+  home: T5/10-positive-characteristic/06-lpos-carlitz
+  prerequisites: [finite-field, polynomial-ring, algebraic-closure]
+- id: cr-field
+  term:
+    en: C_r field
+    vi: trường C_r
+  forms:
+    en: [$C_r$ field, $C_r$ fields, $C_1$ field, $C_2$ field]
+    vi: [trường $C_r$, trường $C_1$, trường $C_2$]
+  home: T5/10-positive-characteristic/07-lpos-c2
+  prerequisites: [homogeneous-polynomial]
+- id: chevalley-warning-theorem
+  term:
+    en: Chevalley-Warning theorem
+    vi: định lý Chevalley-Warning
+  home: T5/10-positive-characteristic/07-lpos-c2
+  prerequisites: [finite-field, multivariate-polynomial-ring]
+  mathlib: char_dvd_card_solutions_of_sum_lt
 - id: isotropic-form
   term:
     en: isotropic form

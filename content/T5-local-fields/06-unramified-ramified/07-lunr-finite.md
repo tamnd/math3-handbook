@@ -48,7 +48,7 @@ So $d(L) \geq n - 1$, with equality if and only if $L/K$ is tame.
 :::
 
 ::: proof
-Let $\Pi'$ be another uniformizer with the polynomial $h(x)$. The powers of $\Pi$ and the powers of $\Pi'$ are two bases of $\mathcal{O}_L$ over $\mathcal{O}_K$. The matrix $C$ of the change of basis and its inverse have entries in $\mathcal{O}_K$, so $\det C$ is a unit. The discriminant of a polynomial is the determinant of the traces $\operatorname{Tr}(\Pi^{i + j})$ of its basis of powers, as in @def:nrmd-discriminant. So $\operatorname{disc} h = (\det C)^2\operatorname{disc} g$, and the valuations are equal.
+Let $\Pi'$ be another uniformizer with the polynomial $h(x)$. The powers of $\Pi$ and the powers of $\Pi'$ are two bases of $\mathcal{O}_L$ over $\mathcal{O}_K$. The matrix $C$ of the change of basis and its inverse have entries in $\mathcal{O}_K$, so $\det C$ is a unit. The discriminant of a polynomial is the determinant of the matrix of the traces $\operatorname{Tr}(\Pi^{i + j})$ of its basis of powers, as in @def:nrmd-discriminant. So $\operatorname{disc} h = (\det C)^2\operatorname{disc} g$, and the valuations are equal.
 
 In $g'(\Pi) = \sum_{i = 1}^{n} ia_i\Pi^{i - 1}$ the term $i$ has the valuation $v_L = n\,v_K(ia_i) + i - 1$. These numbers are different modulo $n$, so the smallest one is the valuation of the sum. The term $i = n$ gives $n\,v_K(n) + n - 1$. The terms with $i < n$ give at least $n$. So $d(L) \geq n - 1$, with equality exactly if $n$ is a unit of $K$.
 :::
@@ -77,7 +77,7 @@ In the example the share is $\frac12 \cdot 2^{-(d(L) - 1)}$. In general the shar
 $$ \frac{1}{\lvert \operatorname{Aut}(L/K) \rvert} \cdot q^{-(d(L) - n + 1)} . $$ {#eq:lunr-share}
 We do not prove this. The idea is as follows. Map each uniformizer of $L$ to its minimal polynomial. This is a map from the set of uniformizers, which is a disc without a smaller disc, to $\mathcal{E}_n$. Each point of the image comes from $\lvert \operatorname{Aut}(L/K) \rvert$ uniformizers. A Jacobian determinant tells how the map changes volumes, and it is $q^{-(d(L) - n + 1)}$ after the normalization. For tame extensions no volume is lost.
 
-The class of $L$ consists of $n/\lvert \operatorname{Aut}(L/K) \rvert$ subfields of $\bar K$. The sum of all shares is $1$. So the sum over subfields is $n$.
+The class of $L$ consists of $n/\lvert \operatorname{Aut}(L/K) \rvert$ subfields of $\bar K$. The sum of all shares is $1$. So the sum of $q^{-(d(L) - n + 1)}$ over all these subfields $L$ of $\bar K$ is $n$.
 
 ::: theorem thm:lunr-mass (Serre's mass formula, stated without proof)
 Let $K$ be a local field with $q$ elements in the residue field, and $n \geq 1$. Then

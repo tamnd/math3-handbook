@@ -24,7 +24,7 @@ Indeed let $\lvert x \rvert > \lvert y \rvert$. Then $\lvert x \rvert = \lvert (
 Three triangles with corners in $\mathbb{Q}$ and their side lengths in the $5$-adic distance. In each of them the two longest sides are equal.
 :::
 
-::: proposition prop:padl-nonarchimedean (A test on the integers)
+::: proposition prop:padl-nonarchimedean (A test on the integers) {lean="none: Mathlib has no lemma that an absolute value bounded by 1 on the integers satisfies the ultrametric inequality, and the proof is a binomial estimate"}
 An absolute value on $F$ is nonarchimedean exactly when $\lvert n \rvert \leq 1$ for all integers $n$. Here $n$ stands for the element $n \cdot 1$ of $F$.
 :::
 

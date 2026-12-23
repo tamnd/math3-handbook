@@ -1,7 +1,7 @@
 ---
 title: "Phân tích một đa thức thay cho iđêan"
 source: content/T2-algebraic-number-theory/04-ramification/03-ramk-kummer-dedekind.md
-source_hash: "87eaf1ee"
+source_hash: "50a8d014"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq
 
 Dẫn tử là một iđêan của $\mathcal{O}_K$ và nó nằm trong $R$, vì $1 \in \mathcal{O}_K$. Mọi iđêan của $\mathcal{O}_K$ nằm trong $R$ đều nằm trong $\mathfrak{f}$. Vậy $\mathfrak{f}$ là iđêan lớn nhất như thế. Nó chứa chỉ số $[\mathcal{O}_K : R]$, nên nó khác $0$. Với $R = \mathbb{Z} + m\mathcal{O}_K$ trong một trường bậc hai, dẫn tử là $m\mathcal{O}_K$. Dẫn tử gom lại các nguyên tố mà tại đó $R$ và $\mathcal{O}_K$ khác nhau, như bổ đề tiếp theo nói.
 
-::: lemma lem:ramk-conductor (Bên ngoài dẫn tử)
+::: lemma lem:ramk-conductor (Bên ngoài dẫn tử) {lean="none: sự tương đương cho các nguyên tố nằm ngoài dẫn tử cần một lập luận địa phương hóa mà Mathlib không có"}
 Cho $R$ là một thứ tự trong $K$ với chỉ số $m = [\mathcal{O}_K : R]$, và cho $p$ là một số nguyên tố. Các điều sau tương đương:
 
 1. $p$ không chia hết $m$;
@@ -67,7 +67,7 @@ Với các trường $K \subseteq L = K(a)$, cùng chứng minh đó vẫn đún
 
 ## Các trường bậc hai
 
-::: proposition prop:ramk-quadratic (Các nguyên tố trong một trường bậc hai)
+::: proposition prop:ramk-quadratic (Các nguyên tố trong một trường bậc hai) {lean="none: Mathlib không có phép tính biệt thức của một trường bậc hai và không có luật phân rã trong một trường như vậy"}
 Cho $d \neq 0, 1$ không có ước chính phương, $K = \mathbb{Q}(\sqrt d)$ và $p$ là một số nguyên tố. Khi đó $p$ phân nhánh trong $K$ khi và chỉ khi $p$ chia hết $d_K$. Nếu $p$ không chia hết $d_K$ thì:
 
 1. một $p$ lẻ phân rã hoàn toàn khi $d$ là một bình phương modulo $p$, và nó trơ khi $d$ không là một bình phương modulo $p$;
@@ -110,7 +110,7 @@ Cấp của $p$ modulo $5$ là $4$ với $p = 2, 3, 7$, là $1$ với $p = 11$, 
 
 Chương trình cần một phép thử trước khi nó có thể tin vào các nhân tử, và mục tiếp theo chứng minh phép thử đó (@thm:ramk-criterion). Nó dùng đa thức $u(x)$ của @eq:ramk-remainder.
 
-::: algorithm alg:ramk-factor (Các nguyên tố trên một số nguyên tố)
+::: algorithm alg:ramk-factor (Các nguyên tố trên một số nguyên tố) {lean="none: Mathlib không có phép phân tích đa thức chạy được trên các số nguyên modulo p"}
 Đầu vào: đa thức tối tiểu $f(x)$ của một số nguyên $a$ với $K = \mathbb{Q}(a)$, và một số nguyên tố $p$. Đầu ra: các cặp $h_i(x), e_i$ của @thm:ramk-kummer-dedekind, hoặc câu trả lời rằng $p$ chia hết chỉ số của $a$.
 
 ```go file=examples/T2/splitting/splitting.go region=factor

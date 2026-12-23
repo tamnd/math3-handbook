@@ -10,7 +10,7 @@ The puzzle is this. Given a set $M$ with $m = 3q$ elements and a list of subsets
 
 Let $B$ be the $m \times N$ matrix with $b_{ij} = 1$ if the element $i$ is in $T_j$, and $b_{ij} = 0$ otherwise. Let $\mathbf{1}$ be the vector of $m$ ones.
 
-::: proposition prop:sprs-exact-cover (Exact covers are sparse solutions)
+::: proposition prop:sprs-exact-cover (Exact covers are sparse solutions) {lean="none: the reduction from exact cover by triples to sparse solutions is a combinatorial construction of a matrix, and Mathlib has no exact cover problem to state it with"}
 Every solution of $Bx = \mathbf{1}$ has $\lVert x \rVert_0 \ge q$. There is a solution with $\lVert x \rVert_0 = q$ if and only if $M$ has an exact cover by triples of the list.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Sau Kummer"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/10-cyfd-after.md
-source_hash: "6a9b7d5c"
+source_hash: "a7d3b20e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Công trình của Kummer để lại những câu hỏi mà các nhà toán h�
 
 Cho $\mathfrak{p}$ là một nguyên tố của $\mathbb{Q}(\zeta_n)$ không chứa $n$. Với các đặc trưng cấp $n$ của trường thặng dư, ta định nghĩa các tổng Jacobi theo cùng cách. Các nhân tử nguyên tố của chúng chỉ là các liên hợp của $\mathfrak{p}$. Vậy mỗi tổng Jacobi cho một tích các liên hợp $\sigma_a(\mathfrak{p})$ là iđêan chính. Với $n = 3$, đây là @prop:cyfd-jacobi-prime. Stickelberger tìm ra quy tắc tổng quát [@stickelberger1890]. Ta phát biểu nó cho một số mũ nguyên tố.
 
-::: theorem thm:cyfd-stickelberger (Stickelberger 1890)
+::: theorem thm:cyfd-stickelberger (Stickelberger 1890) {lean="none: định lý Stickelberger cần sự phân tích các tổng Gauss trong trường các căn bậc p và bậc q của đơn vị, mà Mathlib không có"}
 Cho $p$ là một số nguyên tố lẻ, và cho $\mathfrak{a}$ là một iđêan khác không của $\mathbb{Z}[\zeta_p]$. Với mọi số nguyên $b$ có $p \nmid b$, $b \geq 2$, iđêan
 $$ \prod_{a=1}^{p-1}\sigma_a^{-1}(\mathfrak{a})^{\left\lfloor \frac{ab}{p} \right\rfloor} $$ {#eq:cyfd-stickelberger}
 là iđêan chính.
@@ -28,7 +28,7 @@ Với $b = 2$, số mũ $\lfloor 2a/p \rfloor$ là $0$ với $a < p/2$ và $1$ v
 
 Tiêu chuẩn Kummer nói rằng $p$ không chính quy nếu một $B_k$ nào đó có tử số chia hết cho $p$. Chỉ số $k$ chứa nhiều thông tin hơn. Nhóm Galois $(\mathbb{Z}/p\mathbb{Z})^\times$ tác động lên các lớp iđêan có cấp $1$ hoặc $p$. Nhóm các lớp này là một không gian vectơ trên $\mathbb{F}_p$, và nó tách thành các phần $C_i$, mà trên đó $\sigma_a$ là phép nhân với $a^i$. Ở đây $i$ được lấy modulo $p - 1$.
 
-::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976)
+::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976) {lean="none: định lý Herbrand và Ribet cần các biểu diễn Galois gắn với các dạng modular, mà Mathlib không có"}
 Cho $k$ chẵn với $2 \leq k \leq p - 3$. Khi đó $C_{p-k} \neq 0$ khi và chỉ khi $p$ chia hết tử số của $B_k$.
 :::
 
@@ -38,7 +38,7 @@ Herbrand chứng minh rằng $C_{p-k} \neq 0$ kéo theo tính chia hết [@herbr
 
 Các số $8 = 2^3$ và $9 = 3^2$ là các lũy thừa hơn kém nhau $1$. Catalan phỏng đoán rằng không có cặp nào khác [@catalan1844].
 
-::: theorem thm:cyfd-mihailescu (Mihailescu 2004)
+::: theorem thm:cyfd-mihailescu (Mihailescu 2004) {lean="none: Mathlib không có định lý Mihailescu, định lý chứng minh giả thuyết Catalan"}
 Nghiệm duy nhất của $x^m - y^n = 1$ trong các số nguyên $x, y > 0$ và $m, n > 1$ là $3^2 - 2^3 = 1$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Trường bậc hai thực"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/06-qfld-real.md
-source_hash: "28bc72e2"
+source_hash: "0f79d3a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Với $d > 0$, một dạng $[a, b, c]$ có biệt thức $d$ là *rút gọn* n
 $$ ac < 0 \quad\text{và}\quad b > \lvert a + c \rvert . $$ {#eq:qfld-reduced-real}
 Có hữu hạn dạng như vậy, vì $b^2 + 4\lvert ac \rvert = d$. Ta chuyển điều kiện này sang các nghiệm $\theta = (b + \sqrt d)/(2a)$ và $\theta' = (b - \sqrt d)/(2a)$ của @eq:qfld-root.
 
-::: lemma lem:qfld-reduced-real (Các dạng rút gọn qua các nghiệm của chúng)
+::: lemma lem:qfld-reduced-real (Các dạng rút gọn qua các nghiệm của chúng) {lean="none: Mathlib không mô tả các dạng rút gọn không xác định qua các nghiệm của chúng, và chứng minh là một chuỗi bất đẳng thức dài"}
 Một dạng $[a, b, c]$ có biệt thức $d > 0$ là rút gọn khi và chỉ khi $\theta\theta' < 0$ và $\lvert \theta \rvert > 1 > \lvert \theta' \rvert$, và cũng khi và chỉ khi $0 < \sqrt d - b < 2\lvert a \rvert < \sqrt d + b$.
 :::
 
@@ -48,7 +48,7 @@ Cố định một iđêan phân khác không $\mathfrak{a}$. Ta gọi một cơ
 $$ 0 < u < v, \qquad \lvert u' \rvert > \lvert v' \rvert, \qquad u'v' < 0 . $$ {#eq:qfld-reduced-basis}
 Cho $\sigma = \pm 1$ là dấu của $u'$. Khi đó $(u, \sigma v)$ là định hướng, vì $\sigma(u'v - uv') > 0$. Dạng của nó có $\theta = \sigma v/u$, nên theo bổ đề nó là rút gọn. Nó có $a = \operatorname{N}(u)/\operatorname{N}\mathfrak{a}$ và $c = \operatorname{N}(v)/\operatorname{N}\mathfrak{a}$. Ngược lại, cho $(\alpha, \beta)$ là một cơ sở định hướng có dạng rút gọn, và cho $\alpha > 0$ sau khi đổi cả hai dấu nếu cần. Khi đó $\theta = \beta/\alpha$ có dấu của $a$, tức là dấu của $\alpha'$, nên $(\alpha, \lvert \beta \rvert)$ là một cơ sở rút gọn. Vậy các dạng rút gọn trong lớp của $\mathfrak{a}$ là các dạng của các cơ sở rút gọn của $\mathfrak{a}$.
 
-::: theorem thm:qfld-cycles (Các chu trình dạng rút gọn)
+::: theorem thm:qfld-cycles (Các chu trình dạng rút gọn) {lean="none: Mathlib không có lý thuyết về các chu trình của các dạng rút gọn không xác định"}
 Cho $d > 0$ là một biệt thức cơ bản. Mọi lớp các dạng có biệt thức $d$ chứa một dạng rút gọn. Với một dạng rút gọn $[a, b, c]$, có đúng một dạng rút gọn $[c, b', c']$ có biệt thức $d$ với $b' \equiv -b \pmod{2c}$, gọi là *dạng kề phải* của nó. Bước đi tới dạng kề phải hoán vị các dạng rút gọn của mỗi lớp thành một chu trình, và số các dạng trong chu trình là chẵn. Vậy số $h^+(d)$ là hữu hạn, và nó là số các chu trình.
 :::
 
@@ -72,7 +72,7 @@ Các dạng rút gọn của một lớp cùng với bước đi tới dạng k�
 $$ \eta = \prod_{j=1}^{n} \frac{b_j + \sqrt d}{2\lvert a_j \rvert} $$ {#eq:qfld-unit-product}
 cho $n$ dạng $[a_j, b_j, c_j]$ của một chu trình bất kỳ. Ngoài ra, $e_{j+2}/e_{j+1} = k_j + e_j/e_{j+1}$ với các số $k_j$ của @eq:qfld-successor. Vậy dãy tuần hoàn $(k_j)$ là liên phân số của các nghiệm, đọc ngược. Đây là chứng minh thứ hai rằng một chu kỳ của một liên phân số cho một phần tử khả nghịch, như trong @thm:pell-from-cf.
 
-::: algorithm alg:qfld-cycles (Các chu trình dạng rút gọn)
+::: algorithm alg:qfld-cycles (Các chu trình dạng rút gọn) {lean="none: thuật toán tính các chu trình của các dạng rút gọn không xác định, mà Mathlib không có"}
 Đầu vào: một biệt thức cơ bản $d > 0$; đối với hàm thứ nhất còn có một dạng rút gọn. Đầu ra: dạng kề phải của dạng đó; danh sách mọi chu trình, có độ dài là $h^+(d)$.
 
 ```go file=examples/T2/quadratic/quadratic.go region=cycles
@@ -111,7 +111,7 @@ func Cycles(d int64) [][]Form {
 
 ## Số lớp và số lớp hẹp
 
-::: proposition prop:qfld-narrow (Số lớp và số lớp hẹp)
+::: proposition prop:qfld-narrow (Số lớp và số lớp hẹp) {lean="none: chứng minh rằng số lớp hẹp bằng số lớp hoặc gấp đôi số lớp, theo dấu của chuẩn của phần tử khả nghịch cơ bản, cần dãy khớp của nhóm lớp hẹp, mà Mathlib không có"}
 Cho $d > 0$ là một biệt thức cơ bản. Nếu $\operatorname{N}(\varepsilon) = -1$ thì $h^+(d) = h(d)$. Nếu $\operatorname{N}(\varepsilon) = 1$ thì $h^+(d) = 2h(d)$.
 :::
 

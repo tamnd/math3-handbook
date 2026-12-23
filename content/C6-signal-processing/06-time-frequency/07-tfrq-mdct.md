@@ -10,7 +10,7 @@ The first condition is a symmetry. The second is the overlap-add condition with 
 $$ \varphi_{m, k}[mN + n] = w[n] \, c_k[n] , \qquad c_k[n] = \sqrt{\frac2N} \, \cos \Big( \frac\pi N \Big( n + \frac12 + \frac N2 \Big) \Big( k + \frac12 \Big) \Big) , $$ {#eq:tfrq-mdct}
 for $0 \le n < 2N$, and $0$ at all other places. Here $m \in \mathbb{Z}$ is the number of the block and $0 \le k < N$. A block of $2N$ samples has only $N$ frequencies.
 
-::: theorem thm:tfrq-mdct (Windowed cosines)
+::: theorem thm:tfrq-mdct (Windowed cosines) {lean="none: the orthonormal basis of windowed cosines needs the Princen-Bradley condition and the time domain aliasing cancellation, which has no short proof from Mathlib"}
 If $w$ satisfies @eq:tfrq-pb, the vectors $\varphi_{m, k}$, $m \in \mathbb{Z}$, $0 \le k < N$, are an orthonormal basis of $\ell^2(\mathbb{Z})$.
 :::
 

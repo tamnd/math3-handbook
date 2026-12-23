@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Kummer và các số nguyên tố không chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/08-cyfd-criterion.md
-source_hash: "53de44d5"
+source_hash: "298fa9fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \sum_{j=0}^{k} \binom{k+1}{j}B_j = 0 \quad \text{với } k \geq 1 . $$ {#eq:c
 Vậy $B_1 = -\frac12$, và $B_k = 0$ với mọi $k \geq 3$ lẻ. Các giá trị tiếp theo là
 $$ B_2 = \tfrac16, \quad B_4 = -\tfrac1{30}, \quad B_6 = \tfrac1{42}, \quad B_8 = -\tfrac1{30}, \quad B_{10} = \tfrac5{66}, \quad B_{12} = -\tfrac{691}{2730} . $$
 
-::: theorem thm:cyfd-criterion (Tiêu chuẩn Kummer)
+::: theorem thm:cyfd-criterion (Tiêu chuẩn Kummer) {lean="none: tiêu chuẩn Kummer qua các số Bernoulli cần công thức số lớp giải tích cho các trường chia đường tròn, mà Mathlib không có"}
 Cho $p$ là một số nguyên tố lẻ. Khi đó $p$ chính quy khi và chỉ khi $p$ không chia hết tử số của số nào trong các số $B_2, B_4, \dots, B_{p-3}$.
 :::
 
@@ -78,7 +78,7 @@ Các số nguyên tố lẻ dưới $200$. Tám ô tô đậm là các số nguy
 
 Trong $166$ số nguyên tố từ $5$ tới $1000$, có $64$ số không chính quy, khoảng $39$ phần trăm. Một mô hình với các thặng dư ngẫu nhiên khớp với điều này. Số nguyên tố $p$ có $\frac{p-3}{2}$ cơ hội để chia hết một tử số, mỗi cơ hội có xác suất $\frac1p$. Vậy xác suất không lần nào thành công là khoảng $e^{-1/2} = 0.607$ với $p$ lớn. Đây là một phỏng đoán chứ không phải một chứng minh. Người ta thậm chí chưa biết có vô hạn số nguyên tố chính quy hay không. Với các số nguyên tố không chính quy thì có một định lý.
 
-::: theorem thm:cyfd-infinite (Jensen 1915)
+::: theorem thm:cyfd-infinite (Jensen 1915) {lean="none: chứng minh dùng tiêu chuẩn Kummer qua các số Bernoulli, mà Mathlib không có"}
 Có vô hạn số nguyên tố không chính quy.
 :::
 
@@ -88,7 +88,7 @@ Jensen công bố chứng minh đầu tiên [@jensen1915]. Trong @exr:cyfd-infin
 
 Kummer chứng minh nhiều hơn trường hợp thứ nhất.
 
-::: theorem thm:cyfd-regular-flt (Kummer 1850)
+::: theorem thm:cyfd-regular-flt (Kummer 1850) {lean="none: Mathlib không có định lý Kummer về phương trình Fermat cho các số nguyên tố chính quy"}
 Nếu $p$ là một số nguyên tố chính quy thì không có các số nguyên $x, y, z$ với $x^p + y^p = z^p$ và $xyz \neq 0$.
 :::
 
@@ -96,7 +96,7 @@ Ta không chứng minh định lý này ở đây [@kummer1850; @edwards1977]. N
 $$ x_1^p + \varepsilon y_1^p = \varepsilon_1\lambda^{mp}z_1^p $$
 với các đơn vị $\varepsilon$ và $\varepsilon_1$ và một số mũ nhỏ hơn của $\lambda$. Để xuống thang, ta cần $\varepsilon$ là một lũy thừa bậc $p$. Phương trình cho thấy $\varepsilon$ đồng dư với một số nguyên modulo $p$. Với $p = 3$, ở chỗ này ta đã dùng $\varepsilon = \pm1$ (@lem:cyfd-unit-three). Với trường hợp tổng quát, Kummer chứng minh khẳng định sau. Nó cũng được gọi là bổ đề Kummer, và nó sâu hơn @lem:cyfd-kummer-units nhiều.
 
-::: theorem thm:cyfd-second-lemma (Các đơn vị là lũy thừa bậc $p$)
+::: theorem thm:cyfd-second-lemma (Các đơn vị là lũy thừa bậc $p$) {lean="none: bổ đề thứ hai của Kummer về đơn vị cần các phương pháp p-adic cho số lớp mà Mathlib không có"}
 Cho $p$ là một số nguyên tố chính quy, và cho $u$ là một đơn vị của $\mathbb{Z}[\zeta]$ đồng dư với một số nguyên modulo $p$. Khi đó $u$ là lũy thừa bậc $p$ của một đơn vị.
 :::
 

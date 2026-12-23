@@ -12,7 +12,7 @@ This is one of the systems of @thm:ltis-multiplier. Its impulse response has the
 $$ h[n] = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} e^{in\omega}\, d\omega = \frac{\sin \omega_c n}{\pi n} \quad (n \ne 0), \qquad h[0] = \frac{\omega_c}{\pi} . $$ {#eq:fltr-ideal-taps}
 For $\omega_c = \frac{\pi}{2}$ the taps are $\frac12$ at $0$, then $\frac1\pi, 0, -\frac{1}{3\pi}, 0, \frac{1}{5\pi}, \dots$ on both sides.
 
-::: proposition prop:fltr-ideal (What the ideal filter can and cannot do)
+::: proposition prop:fltr-ideal (What the ideal filter can and cannot do) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but the Lean files do not identify l^2 signals with L^2 of the circle, which the ideal filter as an orthogonal projection needs"}
 The ideal low-pass filter with the cutoff $\omega_c$ is the orthogonal projection of $\ell^2$ on the signals $x$ with $\hat x(\omega) = 0$ for almost all $\omega$ with $\omega_c < \lvert \omega \rvert \le \pi$. It is neither causal nor stable.
 :::
 
@@ -28,7 +28,7 @@ The ideal filter needs the whole record, also the future. A delay does not help,
 
 Can another causal filter be exactly $0$ on a band? At single frequencies this is easy: the average of three neighbors removes $\frac{2\pi}{3}$. On an interval it is impossible.
 
-::: theorem thm:fltr-causal-gap (No gap for a causal stable filter)
+::: theorem thm:fltr-causal-gap (No gap for a causal stable filter) {lean="none: Mathlib has no theorem that a causal l^1 filter whose response vanishes on an interval is 0, which needs the boundary uniqueness of functions in the Hardy space"}
 Let $h \in \ell^1$ with $h[n] = 0$ for $n < 0$. If $\hat h(\omega) = 0$ for all $\omega$ in an interval of positive length, then $h = 0$.
 :::
 

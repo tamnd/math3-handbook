@@ -22,7 +22,7 @@ Let $d < 0$. Then $\operatorname{N}(\xi - \kappa) = \lvert \xi - \kappa \rvert^2
 The integers of $\mathbb{Q}(\sqrt{-11})$ on the left and of $\mathbb{Q}(\sqrt{-15})$ on the right, with the unit discs around them. On the left the discs cover the plane. On the right small gaps remain, and the marked point of the field lies in one of them.
 :::
 
-::: theorem thm:qfld-norm-euclidean (Norm-Euclidean imaginary fields)
+::: theorem thm:qfld-norm-euclidean (Norm-Euclidean imaginary fields) {lean="none: the five norm-Euclidean imaginary quadratic fields need a covering argument for each of them and a counterexample for every other field, which Mathlib does not have"}
 An imaginary quadratic field is norm-Euclidean exactly when its discriminant is $-3$, $-4$, $-7$, $-8$ or $-11$.
 :::
 

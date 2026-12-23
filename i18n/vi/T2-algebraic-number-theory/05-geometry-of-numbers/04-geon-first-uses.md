@@ -1,7 +1,7 @@
 ---
 title: "Những ứng dụng đầu tiên"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/04-geon-first-uses.md
-source_hash: "1c68bb65"
+source_hash: "8412156f"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Trong hai chiều, tỉ số của các thể tích là $\frac{\pi}{2} = 1.57\ld
 
 ## Các dạng tuyến tính
 
-::: proposition prop:geon-linear-forms (Định lý Minkowski về các dạng tuyến tính)
+::: proposition prop:geon-linear-forms (Định lý Minkowski về các dạng tuyến tính) {lean="none: định lý Minkowski về các dạng tuyến tính cần thể tích của một hộp qua một ánh xạ tuyến tính và một lập luận compact, mà Mathlib không đóng gói sẵn"}
 Cho $L_i(x) = \sum_j a_{ij}x_j$ với $i = 1, \dots, n$ là các dạng tuyến tính có hệ số thực và $D = \det(a_{ij}) \neq 0$. Cho $c_1, \dots, c_n$ là các số dương với $c_1c_2 \cdots c_n \geq \lvert D \rvert$. Khi đó có $x \in \mathbb{Z}^n$, $x \neq 0$, với
 $$ \lvert L_1(x) \rvert \leq c_1, \qquad \lvert L_i(x) \rvert < c_i \quad (i = 2, \dots, n) . $$
 :::
@@ -45,7 +45,7 @@ $$ \lvert L_1(x) \rvert \leq c_1, \qquad \lvert L_i(x) \rvert < c_i \quad (i = 2
 
 Định lý Dirichlet về xấp xỉ (T1, @prop:cfr-dirichlet) suy ra ngay. T1 chứng minh nó bằng nguyên lý chuồng bồ câu hoặc liên phân số, cho một số. Phương pháp của mục này xử lý nhiều số cùng một lúc.
 
-::: corollary cor:geon-dirichlet (Định lý Dirichlet cho nhiều số)
+::: corollary cor:geon-dirichlet (Định lý Dirichlet cho nhiều số) {lean="none: chứng minh dùng định lý Minkowski về các dạng tuyến tính, mà Mathlib không có"}
 Cho $x_1, \dots, x_m$ là các số thực và $N \geq 1$ là một số nguyên. Có các số nguyên $q, p_1, \dots, p_m$ với $1 \leq q \leq N^m$ và $\lvert qx_i - p_i \rvert < \frac1N$ với mọi $i$.
 :::
 

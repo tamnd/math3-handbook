@@ -16,7 +16,7 @@ A **window function** of length $N$ is a real signal $w$ with $w[n] \ge 0$ for $
 
 All but the first window fade out the samples at the ends. Each satisfies $w[n] = w[N - n]$ for $1 \le n \le N - 1$. This is the periodic form of the windows, with $N$ and not $N - 1$ in the fractions.
 
-::: proposition prop:fftp-leakage (Leakage)
+::: proposition prop:fftp-leakage (Leakage) {lean="none: the leakage formulas are computations with the discrete time Fourier transform of a window and the Dirichlet kernel, which have no short proof from Mathlib"}
 Let $w$ be a window function of length $N$.
 
 (a) The transform of $w[n]\, A \cos(\omega_0 n + \varphi)$ is $\frac A2 e^{i\varphi}\, \hat w(\omega - \omega_0) + \frac A2 e^{-i\varphi}\, \hat w(\omega + \omega_0)$.
@@ -41,7 +41,7 @@ For odd $N = 2m + 1$ the quotient in @eq:fftp-kernel is the [[dirichlet-kernel|D
 
 By part (a) the spread is the transform $\hat w$ of the window, moved to the frequency of the tone. So a window with a better transform leaks less. The middle hump of $\lvert \hat w \rvert$ is its [main lobe]{.idx}, and the smaller humps are the [side lobes]{.idx}. For the cosine windows we need no new sums.
 
-::: proposition prop:fftp-cosine-windows (Cosine windows)
+::: proposition prop:fftp-cosine-windows (Cosine windows) {lean="none: the transform of a cosine window as a sum of moved Dirichlet kernels and the decay of its side lobes need computations that Mathlib does not give as a short proof"}
 Let $w[n] = a_0 - a_1 \cos \frac{2\pi n}{N} + a_2 \cos \frac{4\pi n}{N} - \dots + (-1)^J a_J \cos \frac{2\pi J n}{N}$ for $0 \le n < N$, with $2J < N$.
 
 (a) The transform is a sum of moved copies of @eq:fftp-kernel:
