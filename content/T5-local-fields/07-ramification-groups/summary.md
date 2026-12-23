@@ -27,9 +27,9 @@ title: Summary
 
 | Extension | orders of $G_0, G_1, \dots$ | lower breaks | upper breaks |
 | --- | --- | --- | --- |
-| $\mathbb{Q}_2(\sqrt3)/\mathbb{Q}_2$ | $2, 2, 1$ | $1$ | $1$ |
-| $\mathbb{Q}_2(\sqrt2)/\mathbb{Q}_2$ | $2, 2, 2, 1$ | $2$ | $2$ |
-| $\mathbb{Q}_2(\zeta_8)/\mathbb{Q}_2$ | $4, 4, 2, 2, 1$ | $1, 3$ | $1, 2$ |
-| $\mathbb{Q}_3(\zeta_9)/\mathbb{Q}_3$ | $6, 3, 3, 1$ | $0, 2$ | $0, 1$ |
-| $\mathbb{Q}_3(\sqrt[3]2, \zeta_3)/\mathbb{Q}_3$ | $6, 3, 1$ | $0, 1$ | $0, \frac12$ |
-| $\mathbb{Q}_3(\sqrt[3]3, \zeta_3)/\mathbb{Q}_3$ | $6, 3, 3, 3, 1$ | $0, 3$ | $0, \frac32$ |
+| the field $\mathbb{Q}_2(\sqrt3)$ over $\mathbb{Q}_2$ | $2, 2, 1$ | $1$ | $1$ |
+| the field $\mathbb{Q}_2(\sqrt2)$ over $\mathbb{Q}_2$ | $2, 2, 2, 1$ | $2$ | $2$ |
+| the field $\mathbb{Q}_2(\zeta_8)$ over $\mathbb{Q}_2$ | $4, 4, 2, 2, 1$ | $1, 3$ | $1, 2$ |
+| the field $\mathbb{Q}_3(\zeta_9)$ over $\mathbb{Q}_3$ | $6, 3, 3, 1$ | $0, 2$ | $0, 1$ |
+| the field $\mathbb{Q}_3(\sqrt[3]2, \zeta_3)$ over $\mathbb{Q}_3$ | $6, 3, 1$ | $0, 1$ | $0, \frac12$ |
+| the field $\mathbb{Q}_3(\sqrt[3]3, \zeta_3)$ over $\mathbb{Q}_3$ | $6, 3, 3, 3, 1$ | $0, 3$ | $0, \frac32$ |
