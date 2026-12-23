@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần và tâm"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "4d2f803d"
+source_hash: "38644581"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cột thứ nhất $(a, c)$ của các ma trận của hai nhóm. (a) $O(2)$: ha
 :::
 
 ::: definition def:gliea-identity-component (Thành phần đơn vị)
-**Thành phần đơn vị** $G_0$ của một nhóm Lie $G$ là [[connected-component|thành phần liên thông]] của $G$ chứa $e$.
+**Thành phần đơn vị** $G_0$ của một nhóm Lie $G$ là thành phần liên thông của $G$ chứa $e$.
 :::
 
 ::: proposition prop:gliea-components (Các thành phần và các nhóm con chuẩn tắc)
