@@ -21,7 +21,7 @@ $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . 
 
 The second form comes from $x = gy^{-1}$, and this substitution keeps $\mu_G$. If $f, h \ge 0$ are the densities of two independent random elements $g_2$ and $g_1$ of $G$, then $f * h$ is the density of $g_2g_1$.
 
-::: proposition prop:pewe-convolution (Rules for the convolution)
+::: proposition prop:pewe-convolution (Rules for the convolution) {lean="none: this library has the convolution, but not these rules"}
 Let $f, h, k \in L^2(G)$.
 
 1. The integral exists for each $g$, the function $f * h$ is continuous, and $\lVert f * h \rVert_\infty \le \lVert f \rVert\,\lVert h \rVert$.
@@ -56,7 +56,7 @@ If $k \ge 0$ has the integral $1$, then $(k * h)(g)$ is a mean of values of $h$.
 Convolution on the circle. Left: a function $k \ge 0$ of integral $1$ that vanishes outside an arc of $30^\circ$ on each side of $e$. Right: a step $h$ (dashed) and the continuous function $k * h$. The two differ only near the jumps of the step.
 :::
 
-::: lemma lem:pewe-narrow (Narrow functions)
+::: lemma lem:pewe-narrow (Narrow functions) {lean="none: the proof is long and is left to a later pass"}
 For $h \in C(G)$ and $\varepsilon > 0$ there is a continuous $k \ge 0$ with $\int_G k \, dg = 1$ and $k(g^{-1}) = k(g)$ such that $\lVert k * h - h \rVert_\infty \le \varepsilon$.
 :::
 
@@ -68,7 +68,7 @@ The map $x \mapsto L_xh$ is continuous for the maximum norm. So there is $r > 0$
 
 For $k \in C(G)$ let $T_k \colon L^2(G) \to L^2(G)$ be the operator $T_kh = k * h$. A [[compact-operator|compact operator]] maps each bounded sequence to a sequence with a convergent subsequence.
 
-::: lemma lem:pewe-compact (Convolution operators are compact)
+::: lemma lem:pewe-compact (Convolution operators are compact) {lean="none: Mathlib has compact operators, but not the compactness of convolution operators on a compact group"}
 Let $k \in C(G)$. Then the values of $T_k$ are continuous functions, $T_kR_a = R_aT_k$ for all $a \in G$, and $T_k$ is a compact operator. If $k(g^{-1}) = \overline{k(g)}$, then $T_k$ is self-adjoint.
 :::
 

@@ -3023,6 +3023,41 @@
   home: T3/11-bombieri-vinogradov/08-anbv-level
   prerequisites: [level-of-distribution]
 
+# T3 Chapter 12 The Riemann hypothesis: what is known
+- id: zero-density-estimate
+  term:
+    en: zero density estimate
+    vi: ước lượng mật độ không điểm
+  forms:
+    en: [zero density estimates, density estimate, density estimates]
+    vi: [các ước lượng mật độ không điểm, ước lượng mật độ]
+  home: T3/12-riemann-hypothesis/04-anrh-density
+  prerequisites: [riemann-hypothesis, dirichlet-polynomial]
+- id: density-hypothesis
+  term:
+    en: density hypothesis
+    vi: giả thuyết mật độ
+  home: T3/12-riemann-hypothesis/04-anrh-density
+  prerequisites: [zero-density-estimate]
+- id: lindelof-hypothesis
+  term:
+    en: Lindelöf hypothesis
+    vi: giả thuyết Lindelöf
+  forms:
+    en: [hypothesis of Lindelöf]
+    vi: [giả thuyết của Lindelöf]
+  home: T3/12-riemann-hypothesis/06-anrh-lindelof
+  prerequisites: [riemann-hypothesis, convexity-bound]
+- id: gram-point
+  term:
+    en: Gram point
+    vi: điểm Gram
+  forms:
+    en: [Gram points]
+    vi: [các điểm Gram]
+  home: T3/12-riemann-hypothesis/07-anrh-turing
+  prerequisites: [critical-line-zeta]
+
 # T5 Local Fields, Chapter 1
 - id: valued-field
   term:

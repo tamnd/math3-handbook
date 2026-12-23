@@ -8,7 +8,7 @@ The sections so far started with a polynomial and found its group. The **inverse
 
 The cyclotomic fields have abelian groups, and their subfields give every abelian group.
 
-::: theorem thm:cgal-abelian-inverse (Every finite abelian group occurs over Q)
+::: theorem thm:cgal-abelian-inverse (Every finite abelian group occurs over Q) {lean="none: the proof needs primes in arithmetic progressions, which is left to a later pass"}
 Let $A$ be a finite abelian group. Then there is a Galois extension $E/\mathbb{Q}$, inside a cyclotomic field, with $\operatorname{Gal}(E/\mathbb{Q}) \cong A$.
 :::
 
@@ -31,7 +31,7 @@ The Kronecker-Weber theorem (@thm:cycl-kronecker-weber) adds the converse: every
 
 For nonabelian groups there is no such uniform supply of fields. The main tool is a theorem of Hilbert. A polynomial $f \in \mathbb{Q}(t)[x]$ has a Galois group over the field $\mathbb{Q}(t)$ of rational functions. Hilbert showed that most values of $t$ keep it.
 
-::: proposition prop:cgal-hilbert-irreducibility (Hilbert's irreducibility theorem)
+::: proposition prop:cgal-hilbert-irreducibility (Hilbert's irreducibility theorem) {lean="none: Hilbert's irreducibility theorem is not in Mathlib, and its proof is beyond this volume"}
 Let $f \in \mathbb{Q}[t_1, \dots, t_k][x]$ be irreducible and separable over the field $\mathbb{Q}(t_1, \dots, t_k)$, with group $G$. Then there are infinitely many $c \in \mathbb{Q}^k$ for which $f(c, x)$ is irreducible over $\mathbb{Q}$ with group $G$.
 :::
 

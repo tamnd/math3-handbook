@@ -48,7 +48,7 @@ Let $A$ be a finite set.
 :::
 
 ::: proof
-Part 1 is part 3 of @prop:cstr-def-basic. For part 2 let $A$ be nonempty. By part 1 of @prop:absm-finite-models there is, for each $a \in A$, a formula $\delta_a(v)$ without parameters that is true in $A$ for $a$ only. It says that the elements of $v$ are the sets with $\delta_b$ for some $b \in a$. For $X \subseteq A$ the disjunction of the formulas $\delta_a(x_0)$ with $a \in X$ defines $X$. For $X = \emptyset$ take $x_0 \ne x_0$.
+Part 1 is part 3 of @prop:cstr-def-basic. For part 2 let $A$ be nonempty. By $\in$-recursion we find for each $a \in A$ a formula $\delta_a(v)$ without parameters that is true in $A$ for $a$ only. It says that the elements of $v$ are the sets with $\delta_b$ for some $b \in a$. As $A$ is transitive, such a $v$ has the same elements as $a$, so $v = a$. Section 1.9 uses the same formulas. For $X \subseteq A$ the disjunction of the formulas $\delta_a(x_0)$ with $a \in X$ defines $X$. For $X = \emptyset$ take $x_0 \ne x_0$.
 :::
 
 The set $\{0, \{1\}\}$ from the start of the section shows that part 2 needs a transitive set. In a transitive set two different elements have different elements in $A$, and the formulas $\delta_a$ use this. In $\{0, \{1\}\}$ the element $1$ of $\{1\}$ is missing.
@@ -80,7 +80,7 @@ A model of set theory that is not well-founded can have wrong natural numbers (S
 :::
 
 ::: pitfall
-"Definable" in $\operatorname{Def}(A)$ means definable over the set $A$. The set $D$ of Section 2.1 is described by a formula of set theory about $V_\omega$, and it is not in $\operatorname{Def}(V_\omega)$. Parameters do not help. Each $a \in V_\omega$ is the only set with the formula $\delta_a$ of @prop:cstr-def-finite, so we can write $\delta_a$ in the place of the parameter $a$. When you read "definable", ask over which structure, and with which parameters.
+"Definable" in $\operatorname{Def}(A)$ means definable over the set $A$. The set $D$ of Section 2.1 is described by a formula of set theory about $V_\omega$, and it is not in $\operatorname{Def}(V_\omega)$. Parameters do not help. The recursion for $\delta_a$ in the proof of @prop:cstr-def-finite works in $V_\omega$ too. Each $a \in V_\omega$ is the only set with $\delta_a$, so we can write $\delta_a$ in the place of the parameter $a$. When you read "definable", ask over which structure, and with which parameters.
 :::
 
 ::: check chk:cstr-definable

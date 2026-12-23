@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng của SU(2)"
 source: content/G12-lie-groups/06-representations-su2/04-sutw-characters.md
-source_hash: "276e9408"
+source_hash: "fe94655e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Trên không gian $V_6$ có số chiều $7$, phép xoay góc $\theta = 90^\circ
 
 ## Tích phân của một hàm lớp
 
-::: theorem thm:sutw-integration (Tích phân các hàm lớp)
+::: theorem thm:sutw-integration (Tích phân các hàm lớp) {lean="none: chứng minh cần độ đo Haar của SU(2) trong tọa độ, mà thư viện này chưa phát biểu"}
 Mỗi phần tử của $SU(2)$ liên hợp với $d(t)$ với đúng một $t \in [0, \pi]$. Cho $F$ là một hàm lớp liên tục trên $SU(2)$, và cho $f(t) = F(d(t))$. Khi đó
 $$ \int_{SU(2)} F(g) \, dg = \frac2\pi \int_0^\pi f(t)\sin^2 t \, dt . $$ {#eq:sutw-integration}
 :::
@@ -36,7 +36,7 @@ Với một hàm lớp trên $SO(3)$, các tham số $t = \theta/2$ và $t = \pi
 
 ## Trực chuẩn và đầy đủ
 
-::: theorem thm:sutw-complete (Các đặc trưng của $SU(2)$)
+::: theorem thm:sutw-complete (Các đặc trưng của $SU(2)$) {lean="none: phát biểu dùng các đặc trưng của các biểu diễn V_m, mà thư viện này chưa định nghĩa"}
 1. $\displaystyle\int_{SU(2)} \chi_m\chi_n \, dg = 1$ nếu $m = n$, và nó bằng $0$ nếu $m \ne n$.
 2. Cho $F$ là một hàm lớp liên tục trên $SU(2)$ với $\displaystyle\int_{SU(2)} F\chi_m \, dg = 0$ với mọi $m \ge 0$. Khi đó $F = 0$.
 :::
@@ -49,7 +49,7 @@ Với $F = \chi_n$, đây là $\frac2\pi\int_0^\pi \sin((n + 1)t)\sin((m + 1)t) 
 Với phần 2, đặt $f(t) = F(d(t))$ với mọi $t$ thực. Nó liên tục với chu kỳ $2\pi$. Các ma trận $d(t)$ và $d(-t)$ liên hợp với nhau bởi $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, nên $f$ chẵn. Khi đó $h(t) = f(t)\sin t$ lẻ, và tích phân của tích của nó với $\cos kt$ trên một chu kỳ bằng $0$ với mọi $k \ge 0$. Tích phân tương ứng với $\sin kt$ bằng hai lần tích phân trên $[0, \pi]$. Theo @eq:sutw-sine-coefficient, nó bằng $0$ với mọi $k \ge 1$. Vậy $\int_{-\pi}^\pi h\,q \, dt = 0$ với mỗi đa thức lượng giác $q$. Theo @cor:sw-trigonometric, có các $q$ như vậy hội tụ đều đến $\bar h$. Do đó $\int_{-\pi}^\pi |h|^2 dt = 0$ và $h = 0$. Vậy $f(t) = 0$ nếu $\sin t \ne 0$, và theo tính liên tục thì tại mọi nơi. Mỗi phần tử liên hợp với một $d(t)$, nên $F = 0$.
 :::
 
-::: corollary cor:sutw-multiplicity (Đặc trưng xác định biểu diễn)
+::: corollary cor:sutw-multiplicity (Đặc trưng xác định biểu diễn) {lean="none: phát biểu dùng các đặc trưng của các biểu diễn V_m, mà thư viện này chưa định nghĩa"}
 Cho $V \cong \bigoplus_m a_mV_m$ là một biểu diễn của $SU(2)$ có số chiều hữu hạn. Khi đó
 $$ a_m = \int_{SU(2)} \chi_V\chi_m \, dg , \qquad \int_{SU(2)} |\chi_V|^2 dg = \sum_m a_m^2 . $$ {#eq:sutw-multiplicity}
 Vậy hai biểu diễn có cùng đặc trưng thì đẳng cấu, và $V$ bất khả quy đúng khi tích phân thứ hai bằng $1$.

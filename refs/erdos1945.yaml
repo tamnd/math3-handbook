@@ -1,0 +1,12 @@
+key: erdos1945
+type: article
+authors: [P. Erdős]
+title: "On a lemma of Littlewood and Offord"
+journal: Bulletin of the American Mathematical Society
+volume: 51
+number: 12
+year: 1945
+pages: 898-902
+doi: 10.1090/S0002-9904-1945-08454-7
+open: false
+note: Uses Sperner's theorem for the sums of numbers of size at least 1.

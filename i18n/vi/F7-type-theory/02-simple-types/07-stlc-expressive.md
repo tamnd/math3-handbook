@@ -1,7 +1,7 @@
 ---
 title: Các hạng thức có kiểu tính được gì
 source: content/F7-type-theory/02-simple-types/07-stlc-expressive.md
-source_hash: "fd40773a"
+source_hash: "b8ae35be"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,13 +85,13 @@ Các đa thức mở rộng là các hàm $\mathbb{N}^k \to \mathbb{N}$, với m
 
 Không có quy tắc 3, đây là các đa thức với hệ số tự nhiên. Với nó, một hàm có thể lấy một đa thức khác nhau trên mỗi miền trong hữu hạn miền được cắt ra bởi các phép thử bằng không, như $\operatorname{ifzero}(n_1, n_2, n_1 \cdot n_2)$, hàm bằng $n_2$ nếu $n_1 = 0$ và $n_1 n_2$ trong trường hợp còn lại.
 
-::: theorem thm:stlc-schwichtenberg (Schwichtenberg)
+::: theorem thm:stlc-schwichtenberg (Schwichtenberg) {lean="none: chứng minh cần dạng chuẩn của mọi hạng thức đóng từ số tự nhiên đến số tự nhiên và các đa thức mở rộng, một việc dài"}
 Một hàm $\mathbb{N}^k \to \mathbb{N}$ là định nghĩa được tại $N$ trong phép tính λ có kiểu đơn giản đúng khi nó là một đa thức mở rộng.
 :::
 
 Ta phát biểu định lý mà không chứng minh [@schwichtenberg1975]. Một chiều là @exr:stlc-extended: ba hạng thức ở trên, cùng với các hằng và các phép chiếu, cho mọi đa thức mở rộng. Chiều kia lấy một hạng thức chuẩn tắc đóng kiểu $N \to \cdots \to N \to N$ và đọc ra hàm từ dạng của nó, bằng một phân tích các hạng thức chuẩn tắc thuộc loại trong @lem:stlc-closed-normal. Một hệ quả chỉ cần phát biểu.
 
-::: proposition prop:stlc-no-predecessor (Không có hàm số liền trước)
+::: proposition prop:stlc-no-predecessor (Không có hàm số liền trước) {lean="none: chứng minh cần định lý Schwichtenberg, mà Lean chưa có"}
 Hàm số liền trước, với $\operatorname{pred}(0) = 0$ và $\operatorname{pred}(n + 1) = n$, không định nghĩa được tại $N$. Hàm $n \mapsto 2^n$ cũng vậy.
 :::
 

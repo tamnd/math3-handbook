@@ -1,7 +1,7 @@
 ---
 title: Đa thức đối xứng
 source: content/A5-galois-theory/02-splitting-fields/07-splf-symmetric.md
-source_hash: "7a95f434"
+source_hash: "f6220216"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ for !p.IsZero() {
 
 Định lý có hệ quả mà Lagrange đã dùng.
 
-::: corollary cor:splf-symmetric-roots (Hàm đối xứng của các nghiệm)
+::: corollary cor:splf-symmetric-roots (Hàm đối xứng của các nghiệm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f \in K[x]$ monic bậc $n$, và giả sử nó tách được hoàn toàn trên $L$ dưới dạng $\prod(x - \alpha_i)$. Nếu $p \in K[x_1, \dots, x_n]$ đối xứng, thì $p(\alpha_1, \dots, \alpha_n) \in K$.
 :::
 
@@ -175,7 +175,7 @@ Kết thức có thể tính được mà không cần các nghiệm. Ma trận 
 $$ S(f, g) = \begin{pmatrix} a_2 & a_1 & a_0 & 0 \\ 0 & a_2 & a_1 & a_0 \\ b_2 & b_1 & b_0 & 0 \\ 0 & b_2 & b_1 & b_0 \end{pmatrix} . $$
 Khi đó $\operatorname{Res}(f, g) = \det S(f, g)$ (@exr:splf-sylvester). Vậy kết thức là một đa thức theo các hệ số của $f$ và $g$ với hệ số nguyên, và nó có nghĩa khi các hệ số nằm trong một vành như $K[y]$.
 
-::: proposition prop:splf-resultant-sum (Một đa thức cho tổng của hai nghiệm)
+::: proposition prop:splf-resultant-sum (Một đa thức cho tổng của hai nghiệm) {lean="none: công thức tích cho kết thức của f(x) và g(y - x) dài và được để lại cho một lượt sau"}
 Cho $f, g \in K[x]$ monic có bậc $m$ và $n$, với các nghiệm $\alpha_1, \dots, \alpha_m$ và $\beta_1, \dots, \beta_n$. Khi đó
 $$ h(y) = \operatorname{Res}_x\bigl(f(x), g(y - x)\bigr) = \prod_{i=1}^m\prod_{j=1}^n(y - \alpha_i - \beta_j) . $$
 Nó là một đa thức monic trong $K[y]$ có bậc $mn$, và mỗi tổng $\alpha_i + \beta_j$ là một nghiệm của nó.

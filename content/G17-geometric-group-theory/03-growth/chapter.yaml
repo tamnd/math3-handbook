@@ -1,0 +1,5 @@
+title: "Growth and Gromov's polynomial growth theorem"
+budget: 40
+concepts: [growth-function-group, polynomial-growth-group, exponential-growth-group, virtually-nilpotent-group, polycyclic-group, milnor-wolf-theorem, harmonic-function-group, gromov-polynomial-growth-theorem, intermediate-growth, grigorchuk-group]
+figures: [g17-grow-opening, g17-grow-letters, g17-grow-solvable, g17-grow-harmonic, g17-grow-covering, g17-grow-commutator, g17-grow-steps, g17-grow-tree, g17-grow-grigorchuk]
+sources: [svarc1955, milnor1968, milnor1968b, wolf1968, bass1972, guivarch1973, gromov1981b, vandendrieswilkie1984, wilkievandendries1984, grigorchuk1985, kronecker1857, kleiner2010, shalomtao2010, breuillardgreentao2012, grigorchuk2014, erschlerzheng2020, tao2014, drutukapovich2018, delaharpe2000, mann2011, mathlib2026]

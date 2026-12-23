@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl"
 source: content/G12-lie-groups/08-maximal-tori/03-mtor-weyl-group.md
-source_hash: "b779e8be"
+source_hash: "a21a76e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $T$ là một xuyến tối đại của một nhóm Lie compact $G$. **Nhó
 Cho $w = nT \in W$. Vì $T$ là abel, $ntn^{-1}$ chỉ phụ thuộc vào $w$ và không phụ thuộc vào cách chọn $n$. Vậy $W$ tác động trên $T$ bởi $wt = ntn^{-1}$, trên $\mathfrak{t}$ và $i\mathfrak{t}$ bởi $wH = \operatorname{Ad}(n)H$, và trên các trọng bởi $(w\lambda)(H) = \lambda(w^{-1}H)$. Các tác động này khớp với nhau:
 $$ w\exp H = \exp(wH) , \qquad wX_*(T) = X_*(T) , \qquad wX^*(T) = X^*(T) , \qquad e^{w\lambda}(wt) = e^\lambda(t) . $$ {#eq:mtor-weyl-action}
 
-::: proposition prop:mtor-weyl-finite (Nhóm Weyl hữu hạn)
+::: proposition prop:mtor-weyl-finite (Nhóm Weyl hữu hạn) {lean="none: chứng minh cần định lý nhóm con đóng, mà thư viện này chưa phát biểu"}
 Cho $T$ là một xuyến tối đại của một nhóm Lie compact $G$. Khi đó đại số Lie của $N(T)$ là $\mathfrak{t}$, và $W$ là một nhóm hữu hạn.
 :::
 

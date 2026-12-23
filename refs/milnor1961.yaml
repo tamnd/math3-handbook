@@ -1,0 +1,11 @@
+key: milnor1961
+type: article
+authors: [John Milnor]
+title: A procedure for killing homotopy groups of differentiable manifolds
+journal: Proceedings of Symposia in Pure Mathematics
+volume: 3
+year: 1961
+pages: 39-55
+doi: 10.1090/pspum/003/0130696
+open: false
+note: Introduces surgery as a method to make a manifold simpler without a change of its cobordism class.

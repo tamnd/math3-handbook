@@ -1,0 +1,12 @@
+key: shalomtao2010
+type: article
+authors: [Yehuda Shalom, Terence Tao]
+title: "A finitary version of Gromov's polynomial growth theorem"
+journal: Geometric and Functional Analysis
+volume: 20
+number: 6
+year: 2010
+pages: 1502-1547
+doi: 10.1007/s00039-010-0096-1
+open: false
+note: Growth at one large radius is enough for Gromov's theorem, with an explicit bound for this radius.

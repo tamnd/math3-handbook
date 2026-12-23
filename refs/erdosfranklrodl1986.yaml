@@ -1,0 +1,12 @@
+key: erdosfranklrodl1986
+type: article
+authors: [P. Erdős, P. Frankl, V. Rödl]
+title: "The asymptotic number of graphs not containing a fixed subgraph and a problem for hypergraphs having no exponent"
+journal: Graphs and Combinatorics
+volume: 2
+number: 1
+year: 1986
+pages: 113-121
+doi: 10.1007/BF01788085
+open: false
+note: "Cited for the theorem that a graph without H becomes free of complete graphs on chi(H) vertices after few deletions."

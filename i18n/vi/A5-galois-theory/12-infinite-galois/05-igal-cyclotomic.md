@@ -1,7 +1,7 @@
 ---
 title: Các tháp chia đường tròn
 source: content/A5-galois-theory/12-infinite-galois/05-igal-cyclotomic.md
-source_hash: "6a1ac65a"
+source_hash: "1065c7fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cố định một số nguyên tố $p$, và đặt $\zeta_{p^k} = e^{2\pi i/p^
 
 Theo cùng cách đó, gọi $\mathbb{Q}^{\mathrm{ab}}$ là trường sinh bởi mọi căn của đơn vị trên $\mathbb{Q}$, tức là hợp của mọi $\mathbb{Q}(\zeta_n)$. Cả hai trường đều Galois trên $\mathbb{Q}$: mỗi phần tử nằm trong một $\mathbb{Q}(\zeta_n)$ nào đó, mà trường này là Galois. Cả hai trường đều đếm được, nên @thm:igal-fundamental áp dụng được.
 
-::: theorem thm:igal-cyclotomic (Nhóm Galois của các tháp chia đường tròn)
+::: theorem thm:igal-cyclotomic (Nhóm Galois của các tháp chia đường tròn) {lean="none: Mathlib không có mở rộng abel cực đại của Q và không có nhóm Galois của các tháp chia đường tròn vô hạn"}
 1. Với $\sigma \in \operatorname{Gal}(\mathbb{Q}^{\mathrm{ab}}/\mathbb{Q})$, gọi $a_n \in (\mathbb{Z}/n)^\times$ là lớp có $\sigma(\zeta_n) = \zeta_n^{a_n}$. Khi đó $\sigma \mapsto (a_n)_n$ là một đẳng cấu
 $$ \operatorname{Gal}(\mathbb{Q}^{\mathrm{ab}}/\mathbb{Q}) \to \widehat{\mathbb{Z}}^\times = \varprojlim (\mathbb{Z}/n)^\times . $$
 2. Theo cùng cách đó, $\sigma \mapsto (a_{p^k})_k$ là một đẳng cấu $\operatorname{Gal}(\mathbb{Q}(\zeta_{p^\infty})/\mathbb{Q}) \to \mathbb{Z}_p^\times$.

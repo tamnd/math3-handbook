@@ -37,7 +37,7 @@ So `False` (no constructor), `True`, `And` (two proofs), `Eq` (no argument) and 
 Which inductive propositions eliminate into `Type`. Each row gives a proposition, its number of constructors, the arguments of its constructor that are data and not indices, and the verdict. The first five rows, in blue, eliminate into every sort. The last four, in orange, eliminate into `Prop` only.
 :::
 
-::: theorem thm:univ-subsingleton (Subsingleton elimination is safe)
+::: theorem thm:univ-subsingleton (Subsingleton elimination is safe) {lean="none: the terms and the definitional equality of inductive propositions are not defined in Lean"}
 Let an inductive proposition $T$ allow subsingleton elimination, with one constructor $c$. If $c\,\vec{a}$ and $c\,\vec{b}$ have the same type $T\,\vec{p}\,\vec{\imath}$, then $a_k \equiv b_k$ for each $k$. So the ι-reducts of $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ and of $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ are definitionally equal.
 :::
 

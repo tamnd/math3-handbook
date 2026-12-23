@@ -1,7 +1,7 @@
 ---
 title: "Dàn"
 source: content/G12-lie-groups/12-lattices/02-mahl-lattices.md
-source_hash: "5917c733"
+source_hash: "c555108c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một nhóm con rời rạc $\Gamma$ của một nhóm Lie $G$ là một **dàn 
 
 Nói bằng lời, một [[lattice-in-lie-group|dàn trong một nhóm Lie]] là một nhóm con rời rạc có thương với thể tích hữu hạn.
 
-::: proposition prop:mahl-unimodular (Một nhóm có dàn là đơn modula)
+::: proposition prop:mahl-unimodular (Một nhóm có dàn là đơn modula) {lean="none: Mathlib có hàm modula, nhưng không có kết quả này cho các nhóm có dàn"}
 Nếu $G$ có một dàn thì $\Delta_G = 1$.
 :::
 
@@ -26,7 +26,7 @@ Vậy cho $G$ là một nhóm đơn modula với một độ đo Haar $\mu_G$. V
 $$ \int_G f \, d\mu_G = \int_{G/\Gamma} \Big( \sum_{\gamma \in \Gamma} f(g\gamma) \Big) d\lambda(g\Gamma) . $$ {#eq:mahl-unfold}
 Số $\operatorname{covol}(\Gamma) = \lambda(G/\Gamma) \in (0, \infty]$ là **đối thể tích của nhóm con rời rạc** $\Gamma$. Nó phụ thuộc vào cách chọn $\mu_G$. Nhóm con $\Gamma$ là một dàn khi và chỉ khi đối thể tích của nó hữu hạn.
 
-::: lemma lem:mahl-count (Thể tích của một tập các đại diện)
+::: lemma lem:mahl-count (Thể tích của một tập các đại diện) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\Gamma$ là một nhóm con rời rạc của một nhóm Lie đơn modula $G$, và cho $F \subseteq G$ là một tập Borel.
 
 1. $\mu_G(F) = \int_{G/\Gamma} n_F \, d\lambda$, trong đó $n_F(g\Gamma)$ là số phần tử của $g\Gamma \cap F$.

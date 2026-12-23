@@ -1,7 +1,7 @@
 ---
 title: "Các dạng thực và biểu diễn unita"
 source: content/G12-lie-groups/11-noncompact-groups/08-ncss-real-forms.md
-source_hash: "74e7ac7b"
+source_hash: "0665abd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $\mathbb{F}$ là $\mathbb{R}$, $\mathbb{C}$ hoặc $\mathbb{H}$, với $d = 
 - $\mathfrak{sp}(2n, \mathbb{R})$: các $X$ có $X^TS + SX = 0$ với $S = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ viết theo các khối cỡ $n$.
 - $\mathfrak{so}^*(2n)$: các ma trận $X$ cỡ $n \times n$ trên $\mathbb{H}$ có $X^*S + SX = 0$ với $S = j \cdot 1$.
 
-::: proposition prop:ncss-real-forms (Nghiệm hạn chế của các nhóm cổ điển)
+::: proposition prop:ncss-real-forms (Nghiệm hạn chế của các nhóm cổ điển) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi đại số trong bảng là nửa đơn, và $\theta X = -X^*$ là một phép đối hợp Cartan. Bảng cho biết $K$ của nhóm ma trận liên thông, hạng thực, và các nghiệm hạn chế. Ở đây $i < j$, mọi dấu đều xuất hiện, và bội đứng sau dấu hai chấm. Một nghiệm có bội $0$ thì không có mặt.
 
 | $\mathfrak{g}$ | $K$ | hạng | nghiệm hạn chế |
@@ -70,7 +70,7 @@ Các lớp liên hợp của $SL(2, \mathbb{R})$. Một ma trận $g$ được v
 
 Theo Chương 5, mọi biểu diễn của một nhóm compact là unita đối với một tích vô hướng nào đó. Với một nhóm đơn không compact thì điều hoàn toàn trái ngược xảy ra.
 
-::: proposition prop:ncss-no-unitary (Không có biểu diễn unita hữu hạn chiều)
+::: proposition prop:ncss-no-unitary (Không có biểu diễn unita hữu hạn chiều) {lean="none: chứng minh cần vi phân của một đồng cấu liên tục giữa các nhóm Lie, mà Mathlib không có"}
 Cho $G$ liên thông, và cho $\mathfrak{g}$ đơn và không compact. Khi đó mọi đồng cấu liên tục $\pi \colon G \to U(n)$ là tầm thường.
 :::
 

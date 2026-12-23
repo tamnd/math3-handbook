@@ -4,7 +4,7 @@ title: Cubics
 
 An irreducible cubic has a group that acts transitively on its three roots (@prop:ftgt-transitive). The order of a transitive group of degree 3 is divisible by 3, since the orbit of a root has 3 elements. The subgroups of $S_3$ with order divisible by 3 are $A_3$ and $S_3$. So @thm:cgal-discriminant-square decides between them.
 
-::: theorem thm:cgal-cubic (The group of a cubic)
+::: theorem thm:cgal-cubic (The group of a cubic) {lean="none: the proof is long and is left to a later pass"}
 Let $K$ have characteristic 0, and let $f \in K[x]$ be an irreducible cubic with roots $\alpha_1, \alpha_2, \alpha_3$ and discriminant $\Delta$. Then $L = K(\alpha_1, \sqrt\Delta)$ is the splitting field of $f$, and
 $$ \operatorname{Gal}(f) = \begin{cases} A_3, & \text{if } \Delta \text{ is a square in } K, \text{ and then } [L : K] = 3, \\ S_3, & \text{otherwise, and then } [L : K] = 6 . \end{cases} $$
 :::

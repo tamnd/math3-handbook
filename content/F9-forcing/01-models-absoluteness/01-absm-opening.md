@@ -1,0 +1,35 @@
+---
+title: What 16 sets know
+---
+
+Imagine that the 16 elements of $V_4$ are the whole world. Somebody who lives there knows the relation $\in$ between them and nothing else. Which axioms of set theory does this person believe?
+
+## A world with 16 sets
+
+Recall the stages: $V_0 = \emptyset$ and $V_{n+1} = \mathcal{P}(V_n)$ (@def:cum-stage). They have 0, 1, 2, 4 and 16 elements for $n = 0, 1, 2, 3, 4$. The elements of $V_3$ are
+$$ 0 = \emptyset, \quad 1 = \{0\}, \quad \{1\}, \quad 2 = \{0, 1\} , $$
+and the elements of $V_4$ are the 16 subsets of $V_3$, the dots of @fig:absm-opening.
+
+*Extensionality is true in $V_4$.* Let two of the 16 sets have the same elements in $V_4$. Each element of an element of $V_4$ is in $V_4$ too. So the two sets have the same elements, and they are equal.
+
+*Foundation is true in $V_4$.* Each nonempty set among the 16 has an element that is disjoint from it.
+
+*Pairing is false in $V_4$.* The axiom asks for a set $c$ with $a \in c$ and $b \in c$, for any two sets $a$ and $b$. Let us count. There are $16 \cdot 15 / 2 = 120$ pairs $\{a, b\}$ with $a \ne b$, and 16 sets $\{a, a\} = \{a\}$. This makes 136 sets. Which of them are elements of $V_4$? The set $\{a, b\}$ is an element of $V_4$ exactly when $a$ and $b$ are in $V_3$. Since $V_3$ has 4 elements, there are $6 + 4 = 10$ such sets. The other 126 pairs are outside. A person in $V_4$ sees the sets $V_3$ and $\{V_2\}$ and finds no set that contains both.
+
+So pairing is true in $\mathbf{V}$ and false in $V_4$. The sentence is the same, but "there is a set $c$" now means "there is a set $c$ among the 16".
+
+::: check chk:absm-opening
+1. How many of the pairs $\{a, b\}$ with $a, b \in V_3$ are elements of $V_3$? Count the pairs with $a = b$ too.
+2. Is the sentence "there is a set with exactly three elements" true in $V_3$? Is it true in $V_4$?
+3. Find two different elements of $\{0, 1, 2, \{0, 2\}\}$ that have the same elements in the set $\{0, 1, \{0, 2\}\}$.
+:::
+
+## The large question
+
+The 16 sets are too few for mathematics. Now take a set $M$ that is countable and transitive, and in which many axioms of ZFC are true. Section 1.7 proves that for each finite list of the axioms such a set exists. A person who lives in $M$ does algebra and analysis there, and proves the theorem of Cantor: the real line is not countable.
+
+But $M$ is countable. So from outside we can write its real numbers in one list $r_0, r_1, r_2, \dots$ The person in $M$ claims that no such list exists. Both of us are right. The person means that no list is an element of $M$. And our list is not in $M$.
+
+What else does $M$ not know? At least one real number is missing in $M$, since we can apply Cantor's diagonal to our list. The set that $M$ calls "the set of all subsets of $\omega$" is not the true one, and the ordinal that $M$ calls $\omega_1$ is countable. But $M$ is not wrong about everything. It has the correct number $\omega$, the correct sum of two ordinals, and the correct answer to the question if a given relation is a well-order.
+
+This chapter finds the line between the two kinds of notions. In Chapters 4 to 6 we add a new real number to such a set $M$ and get a larger model $M[G]$.

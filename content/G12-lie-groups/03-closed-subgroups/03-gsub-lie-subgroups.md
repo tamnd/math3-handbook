@@ -4,7 +4,7 @@ title: Lie subgroups
 
 The dense line $L_{\sqrt 2}$ is not closed, but it is far from a wild subset. It is the image of the Lie group $\mathbb{R}$ under an injective homomorphism. Such subgroups come up often, because each subalgebra belongs to one (Chapter 4). They need a name of their own.
 
-::: definition def:gsub-lie-subgroup (Lie subgroup)
+::: definition def:gsub-lie-subgroup (Lie subgroup) {lean="none: the definition uses immersed submanifolds, which Mathlib does not have"}
 A **Lie subgroup** of a Lie group $G$ is a subgroup $H$ with a topology and a smooth structure that make $H$ a Lie group and the inclusion $H \to G$ an [[immersion|immersion]].
 :::
 
@@ -12,7 +12,7 @@ The topology of $H$ need not be the subspace topology. It can have more open set
 
 If $F \colon K \to G$ is any injective homomorphism of Lie groups, then $F$ is an immersion (@prop:gliea-constant-rank). So $F(K)$ is a Lie subgroup, with the smooth structure of $K$.
 
-::: proposition prop:gsub-embedded-closed (Embedded means closed)
+::: proposition prop:gsub-embedded-closed (Embedded means closed) {lean="none: the statement uses Lie subgroups, which this library has not defined yet"}
 Let $H$ be a Lie subgroup of $G$, where the topology of $H$ has a countable base. Then $H$ is an embedded submanifold of $G$ if and only if $H$ is a closed subset of $G$.
 :::
 

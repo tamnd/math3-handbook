@@ -1,7 +1,7 @@
 ---
 title: "Các hàm trên mặt cầu"
 source: content/G12-lie-groups/06-representations-su2/06-sutw-harmonics.md
-source_hash: "854df384"
+source_hash: "9a51919f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các đa thức điều hòa trên mặt cầu, mỗi hàng cho một bậc $l =
 
 ## Phép phân tích
 
-::: theorem thm:sutw-harmonics (Các đa thức điều hòa)
+::: theorem thm:sutw-harmonics (Các đa thức điều hòa) {lean="none: thư viện này có các đa thức điều hòa, nhưng không có phân tích này"}
 1. $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{H}_{l-2} \oplus |v|^4\mathcal{H}_{l-4} \oplus \cdots$, ở đó số hạng cuối là $|v|^l\mathcal{H}_0$ hoặc $|v|^{l-1}\mathcal{H}_1$.
 2. $\dim\mathcal{H}_l = 2l + 1$, và $\mathcal{H}_l$ bất khả quy dưới $SO(3)$ và đẳng cấu với $V_{2l}$.
 3. Phép thu hẹp các đa thức của $\mathcal{H}_l$ lên $S^2$ là đơn ánh. Với $k \ne l$, các thu hẹp của $\mathcal{H}_k$ và $\mathcal{H}_l$ trực giao trong $L^2(S^2)$. Tổng của chúng trên mọi $l$ trù mật, nên mỗi $f \in L^2(S^2)$ có một khai triển duy nhất $f = \sum_l f_l$ với $f_l \in \mathcal{H}_l$, hội tụ trong $L^2$.
@@ -56,7 +56,7 @@ Cho $X_1, X_2, X_3 \in \mathfrak{su}(2)$ là các phần tử mà các hàm mũ 
 $$ X_1 = \tfrac{i}{2}(E + F) , \qquad X_2 = \tfrac12(F - E) , \qquad X_3 = \tfrac{i}{2}H . $$ {#eq:sutw-generators}
 Trong một biểu diễn, ta lập $C = X_1^2 + X_2^2 + X_3^2$. Đây là [[casimir-element|phần tử Casimir]] của @def:ssla-casimir đối với dạng bất biến $\beta(X, Y) = -2\operatorname{tr}(XY)$, vì $X_1, X_2, X_3$ trực chuẩn đối với $\beta$. Vậy $C$ giao hoán với đại số (@prop:ssla-casimir-commutes), và nó tác động lên $V_m$ bởi một số.
 
-::: proposition prop:sutw-casimir (Phần tử Casimir và mặt cầu)
+::: proposition prop:sutw-casimir (Phần tử Casimir và mặt cầu) {lean="none: phát biểu dùng phần tử Casimir và toán tử Laplace của mặt cầu, mà Mathlib không có"}
 1. $C$ tác động lên $V_m$ bởi $-\frac14m(m + 2)$, nên lên $V_{2l}$ bởi $-l(l + 1)$.
 2. Với mỗi hàm trơn $f$ trên $S^2$, $Cf = L_Sf$, ở đó $L_S$ là [[laplace-beltrami|toán tử Laplace-Beltrami]] của $S^2$ với mêtric của $\mathbb{R}^3$. Nói riêng, $L_Sf = -l(l + 1)f$ với $f \in \mathcal{H}_l$.
 :::

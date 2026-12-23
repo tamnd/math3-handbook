@@ -42,7 +42,7 @@ Each part is by induction on $A$.
 
 For a term $M$ with $\operatorname{FTV}(M) \subseteq \operatorname{dom}(\rho)$ let $\rho_1 M$ and $\rho_2 M$ be $M$ with $\rho_1 X$ and $\rho_2 X$ put for each free $X$ in its types.
 
-::: theorem thm:sysf-abstraction (Abstraction theorem)
+::: theorem thm:sysf-abstraction (Abstraction theorem) {lean="none: the proof by induction on the typing, with closed substitutions of types and terms, is long"}
 Let $x_1 : C_1, \dots, x_k : C_k \vdash M : A$, let $\rho$ be an environment whose domain contains the free type variables of $M$, $A$ and the $C_i$, and let $(a_i, b_i) \in [\![C_i]\!]\rho$ for each $i$. Write $\vec{x} := \vec{a}$ for the substitution of each $a_i$ for $x_i$, and let $M_1 = (\rho_1 M)[\vec{x} := \vec{a}]$ and $M_2 = (\rho_2 M)[\vec{x} := \vec{b}]$. Then $(M_1, M_2) \in [\![A]\!]\rho$. In particular $(M, M) \in [\![A]\!]$ for every closed term $M$ of a closed type $A$.
 :::
 
@@ -64,7 +64,7 @@ The theorem says that every term of System F is related to itself: this is **par
 
 The abstraction theorem gives facts about a closed term from its type, with no look at the term. Wadler called them **free theorems** [@wadler1989b].
 
-::: theorem thm:sysf-identity (Identity)
+::: theorem thm:sysf-identity (Identity) {lean="none: the proof needs the abstraction theorem, which is not yet in Lean"}
 If $\vdash M : \forall X.X \to X$, then $M\,[B]\,b =_\beta b$ for every closed type $B$ and every closed term $b$ of the type $B$.
 :::
 
@@ -76,7 +76,7 @@ With the normalization of Chapter 6 there is a second proof from normal forms, a
 
 A term $r$ of the type $\forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ rearranges lists without looking at their entries: it may drop, copy or reorder them, but it does this in the same way at every type. So it commutes with $\mathrm{map}$. For closed $b_1, \dots, b_n$ of the type $B$, the standard list $[b_1, \dots, b_n]_B$ is $\mathrm{cons}\,[B]\,b_1\,(\cdots (\mathrm{cons}\,[B]\,b_n\,(\mathrm{nil}\,[B])) \cdots)$.
 
-::: proposition prop:sysf-map (Free theorem of lists)
+::: proposition prop:sysf-map (Free theorem of lists) {lean="none: the proof needs the abstraction theorem, which is not yet in Lean"}
 Let $\vdash r : \forall X.\mathrm{List}\,X \to \mathrm{List}\,X$, let $f$ be a closed term of the type $B \to C$, and let $l = [b_1, \dots, b_n]_B$ and $l' = [f\,b_1, \dots, f\,b_n]_C$. Then
 $$ \mathrm{map}\,[B]\,[C]\,f\,(r\,[B]\,l) =_\beta r\,[C]\,l'\,[\mathrm{List}\,C]\,(\mathrm{cons}\,[C])\,(\mathrm{nil}\,[C]). $$
 :::

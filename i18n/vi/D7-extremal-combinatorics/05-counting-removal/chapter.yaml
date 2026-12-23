@@ -1,0 +1,9 @@
+title: "Bổ đề đếm và bổ đề xóa bỏ"
+budget: 38
+concepts: [counting-lemma, embedding-lemma, triangle-removal-lemma, graph-removal-lemma, ruzsa-szemeredi-theorem, corners-theorem, color-critical-graph, property-testing]
+figures: [d7-rmvl-opening, d7-rmvl-tripartite, d7-rmvl-counting, d7-rmvl-cleaning, d7-rmvl-corners, d7-rmvl-embedding, d7-rmvl-stability, d7-rmvl-critical, d7-rmvl-tester]
+sources: [zhao2023, conlonfox2013, ruzsaszemeredi1978, roth1953, behrend1946, simonovits1974, simonovits1968, solymosi2003, erdosfranklrodl1986, alonfischer2000, alonshapira2008, fox2011, gowers2007, naglerodlschacht2006, szemeredi1975, kelleymeka2023, furedi1992, diestel2017, mathlib2026]
+source: content/D7-extremal-combinatorics/05-counting-removal/chapter.yaml
+source_hash: "fcbcae7f"
+translator: agent
+reviewed_by: ""

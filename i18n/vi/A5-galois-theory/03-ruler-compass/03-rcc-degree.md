@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn bậc
 source: content/A5-galois-theory/03-ruler-compass/03-rcc-degree.md
-source_hash: "7f83de06"
+source_hash: "94e19e9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Định lý Wantzel
 
-::: theorem thm:rcc-wantzel (Định lý Wantzel)
+::: theorem thm:rcc-wantzel (Định lý Wantzel) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Mọi số dựng được $z$ đều đại số trên $\mathbb{Q}$, và bậc $[\mathbb{Q}(z) : \mathbb{Q}]$ của nó là một lũy thừa của 2.
 :::
 
@@ -22,7 +22,7 @@ Theo @thm:rcc-tower, có một tháp mở rộng bậc hai $\mathbb{Q} = K_0 \su
 
 ## Gấp đôi khối lập phương
 
-::: theorem thm:rcc-cube (Đa thức bậc ba và khối lập phương)
+::: theorem thm:rcc-cube (Đa thức bậc ba và khối lập phương) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 (a) Cho $f \in \mathbb{Q}[x]$ có bậc 3 và không có nghiệm trong $\mathbb{Q}$. Khi đó không nghiệm nào của $f$ trong $\mathbb{C}$ là dựng được.
 
 (b) Số $\sqrt[3]{2}$ không dựng được, nên không thể gấp đôi khối lập phương bằng thước và compa.

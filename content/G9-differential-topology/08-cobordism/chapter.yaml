@@ -1,0 +1,5 @@
+title: Cobordism
+budget: 46
+concepts: [cobordism, cobordism-group, cobordism-ring, framed-submanifold, framed-cobordism, thom-space, pontryagin-thom-construction, signature-of-manifold]
+figures: [g9-cobd-opening, g9-cobd-surgery, g9-cobd-framed, g9-cobd-hopf, g9-cobd-twist, g9-cobd-collapse, g9-cobd-half, g9-cobd-ranks]
+sources: [milnor1965, milnorstasheff1974, hirsch1976, kosinski1993, poincare1895, pontryagin1959, hopf1931, arf1941, rohlin1951, thom1954, dold1956, wall1960b, atiyah1988, mathlib2026]

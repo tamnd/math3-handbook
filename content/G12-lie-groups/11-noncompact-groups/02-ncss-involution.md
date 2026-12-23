@@ -12,7 +12,7 @@ is positive definite. Its eigenspaces are $\mathfrak{k} = \{X : \theta X = X\}$ 
 
 The form $\kappa_\theta$ is symmetric because automorphisms keep $\kappa$ (@prop:kill-iso). The identity is a Cartan involution exactly if $\kappa$ is negative definite. Then $\mathfrak{p} = 0$. By @thm:lhaa-compact-algebra this is the case of a compact Lie algebra.
 
-::: lemma lem:ncss-brackets (The two parts)
+::: lemma lem:ncss-brackets (The two parts) {lean="none: the proof is long and is left to a later pass"}
 Let $\theta$ be a Cartan involution of $\mathfrak{g}$.
 
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p}$, with $[\mathfrak{k}, \mathfrak{k}] \subseteq \mathfrak{k}$, $[\mathfrak{k}, \mathfrak{p}] \subseteq \mathfrak{p}$ and $[\mathfrak{p}, \mathfrak{p}] \subseteq \mathfrak{k}$.
@@ -33,7 +33,7 @@ Let $\theta$ be a Cartan involution of $\mathfrak{g}$.
 
 For matrices there is a formula for $\theta$.
 
-::: proposition prop:ncss-star (Algebras of matrices)
+::: proposition prop:ncss-star (Algebras of matrices) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathfrak{g} \ne 0$ be a real Lie algebra of complex $n \times n$ matrices with center $0$ that contains $X^*$ with each $X$. Then $\mathfrak{g}$ is semisimple, and $\theta X = -X^*$ is a Cartan involution.
 :::
 
@@ -56,7 +56,7 @@ The algebra $\mathfrak{sl}(2, \mathbb{R})$ in the coordinates of @eq:ncss-kappa-
 
 The complexification of $\mathfrak{g}$ has a [[compact-real-form]] (@thm:ccls-compact-form). We turn this form until it fits $\mathfrak{g}$.
 
-::: theorem thm:ncss-exists (Cartan involutions exist)
+::: theorem thm:ncss-exists (Cartan involutions exist) {lean="none: the proof needs the compact real form of a complex Lie algebra, which this library has not stated yet"}
 Each real semisimple Lie algebra $\mathfrak{g} \ne 0$ has a Cartan involution.
 :::
 
@@ -78,7 +78,7 @@ Each real semisimple Lie algebra $\mathfrak{g} \ne 0$ has a Cartan involution.
 
 The same trick, now inside $\mathfrak{g}$, compares two Cartan involutions.
 
-::: theorem thm:ncss-conjugate (Cartan involutions are conjugate)
+::: theorem thm:ncss-conjugate (Cartan involutions are conjugate) {lean="none: the proof is long and is left to a later pass"}
 Let $\theta$ and $\theta'$ be Cartan involutions of $\mathfrak{g}$. There is an $X \in \mathfrak{g}$ with $\theta' = \varphi\theta\varphi^{-1}$ for $\varphi = e^{\operatorname{ad} X}$.
 :::
 
@@ -92,7 +92,7 @@ Let $\theta$ and $\theta'$ be Cartan involutions of $\mathfrak{g}$. There is an 
 
 So the numbers $\dim\mathfrak{k}$ and $\dim\mathfrak{p}$ depend only on $\mathfrak{g}$, and by @lem:ncss-brackets they are the signature of $\kappa$.
 
-::: corollary cor:ncss-compact-forms (Compact real forms are conjugate)
+::: corollary cor:ncss-compact-forms (Compact real forms are conjugate) {lean="none: the proof needs the conjugacy of Cartan involutions, which this library has not stated yet"}
 Let $\mathfrak{u}_1$ and $\mathfrak{u}_2$ be compact real forms of a complex semisimple Lie algebra $\mathfrak{l} \ne 0$. There is an $x \in \mathfrak{l}$ with $e^{\operatorname{ad} x}\mathfrak{u}_1 = \mathfrak{u}_2$.
 :::
 

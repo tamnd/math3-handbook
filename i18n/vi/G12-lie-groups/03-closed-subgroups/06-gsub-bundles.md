@@ -1,21 +1,21 @@
 ---
 title: "Phân thớ và dãy khớp"
 source: content/G12-lie-groups/03-closed-subgroups/06-gsub-bundles.md
-source_hash: "e1e25dff"
+source_hash: "bf8c8927"
 translator: agent
 reviewed_by: ""
 ---
 
 Ánh xạ $\Psi$ của @eq:gsub-tube không chỉ nói rằng $G/H$ là một đa tạp. Trên một tập nhỏ các lớp kề, nhóm $G$ là tích của tập này với $H$.
 
-::: definition def:gsub-principal-bundle (Phân thớ chính)
+::: definition def:gsub-principal-bundle (Phân thớ chính) {lean="none: Mathlib có phân thớ, nhưng không có phân thớ chính"}
 Cho $H$ là một nhóm Lie. Một **phân thớ chính** với nhóm $H$ là một ánh xạ trơn $p \colon P \to M$ cùng một tác động phải trơn của $H$ lên $P$, sao cho $M$ được phủ bởi các tập mở $N$ với các vi phôi
 $$ \Psi \colon N \times H \to p^{-1}(N) , \qquad p(\Psi(m, h)) = m , \quad \Psi(m, h)h' = \Psi(m, hh') . $$ {#eq:gsub-local-trivial}
 :::
 
 Vậy mỗi thớ $p^{-1}(m)$ là một quỹ đạo của $H$, và chỉ $e \in H$ có một điểm bất động trên $P$. Một ánh xạ $\Psi$ như trong định nghĩa là một [[local-trivialization|tầm thường hóa địa phương]].
 
-::: theorem thm:gsub-bundle (Nhóm là một phân thớ trên thương)
+::: theorem thm:gsub-bundle (Nhóm là một phân thớ trên thương) {lean="none: phát biểu dùng phân thớ chính, mà Mathlib không có"}
 Cho $H$ là một nhóm con đóng của một nhóm Lie $G$. Khi đó $\pi \colon G \to G/H$ là một phân thớ chính với nhóm $H$, tác động lên $G$ bởi $(g, h) \mapsto gh$.
 :::
 
@@ -35,7 +35,7 @@ Phân thớ $SO(3) \to S^2$ trên một đường vĩ tuyến. (a) Tại mỗi �
 
 Cho $I = [0, 1]$, và cho $\Pi_n = (I^n \times \{0\}) \cup (\partial I^n \times I)$, đáy và các mặt bên của khối lập phương $I^{n+1}$. Với $n = 0$, đó là điểm $0$ của $I$.
 
-::: lemma lem:gsub-homotopy-lifting (Phép nâng các đồng luân)
+::: lemma lem:gsub-homotopy-lifting (Phép nâng các đồng luân) {lean="none: Mathlib chỉ có phép nâng các đồng luân cho các ánh xạ phủ"}
 Cho $p \colon P \to M$ là một phân thớ chính. Cho $F \colon I^n \times I \to M$ liên tục, và cho $f \colon \Pi_n \to P$ liên tục với $p \circ f = F$ trên $\Pi_n$. Khi đó có một ánh xạ liên tục $\tilde F \colon I^n \times I \to P$ với $p \circ \tilde F = F$ và $\tilde F = f$ trên $\Pi_n$.
 :::
 
@@ -54,7 +54,7 @@ Cố định các điểm gốc $e \in G$ và $e \in H$, và $o = eH \in G/H$. C
 Cho $\gamma$ là một vòng trong $G/H$ tại $o$. Theo @lem:gsub-homotopy-lifting với $n = 0$, có một đường đi $g$ trong $G$ với $g(0) = e$ và $\pi \circ g = \gamma$. Khi đó $g(1) \in H$, và ta định nghĩa
 $$ \partial \colon \pi_1(G/H, o) \to \pi_0(H) , \qquad \partial[\gamma] = \text{thành phần của } g(1)^{-1} . $$ {#eq:gsub-boundary}
 
-::: theorem thm:gsub-exact-sequence (Dãy khớp của một thương)
+::: theorem thm:gsub-exact-sequence (Dãy khớp của một thương) {lean="none: Mathlib có các nhóm đồng luân, nhưng không có dãy khớp dài của một phân thớ"}
 Cho $H$ là một nhóm con đóng của một nhóm Lie $G$. Ta không đòi hỏi $G$ hoặc $H$ liên thông. Dãy
 $$ \pi_1(H) \xrightarrow{i_*} \pi_1(G) \xrightarrow{\pi_*} \pi_1(G/H) \xrightarrow{\partial} \pi_0(H) \xrightarrow{i_*} \pi_0(G) \xrightarrow{\pi_*} \pi_0(G/H) $$ {#eq:gsub-sequence}
 là khớp, và ánh xạ cuối cùng là toàn ánh. Bốn ánh xạ đầu là các đồng cấu nhóm. Nếu mỗi ánh xạ liên tục $S^2 \to G/H$ đồng luân với một ánh xạ hằng thì $i_* \colon \pi_1(H) \to \pi_1(G)$ là đơn ánh.

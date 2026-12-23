@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G17-geometric-group-theory/02-quasi-isometries/notes.md
-source_hash: "dd2c8833"
+source_hash: "f3e4812e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Năm 1955 Švarc chứng tỏ rằng sự tăng trưởng của thể tích các hình cầu trong phủ phổ dụng của một đa tạp compact chỉ phụ thuộc vào nhóm cơ bản [@svarc1955]. Milnor tìm lại kết quả này và công bố nó năm 1968, cùng với các cận cho sự tăng trưởng của $\pi_1(M)$ suy từ độ cong của $M$ [@milnor1968]. @thm:qiso-svarc-milnor bắt nguồn từ hai bài báo này. Tên Švarc cũng được viết là Schwarz.
 
-Poincaré dựng các nhóm phép dời hình của mặt phẳng hyperbolic từ các đa giác vào năm 1882 [@poincare1882]. Dehn dùng cách lát bằng các hình $4g$ cạnh để giải bài toán từ trong các nhóm mặt [@dehn1912]. Gromov biến các tựa đẳng cự thành một đề tài riêng. Khi chứng minh rằng các nhóm có tăng trưởng đa thức là lũy linh ảo, ông lấy giới hạn của các không gian được đổi tỉ lệ [@gromov1981b]. Van den Dries và Wilkie dựng các giới hạn như vậy bằng siêu lọc [@vandendrieswilkie1984]. Năm 1987 xuất hiện lý thuyết của Gromov về các nhóm hyperbolic [@gromov1987].
+Poincaré dựng các nhóm phép dời hình của mặt phẳng hyperbolic từ các đa giác vào năm 1882 [@poincare1882]. Năm 1911 Dehn dùng cách lát bằng các hình $4g$ cạnh để giải bài toán từ trong các nhóm mặt [@dehn1911]. Gromov biến các tựa đẳng cự thành một đề tài riêng. Khi chứng minh rằng các nhóm có tăng trưởng đa thức là lũy linh ảo, ông lấy giới hạn của các không gian được đổi tỉ lệ [@gromov1981b]. Van den Dries và Wilkie dựng các giới hạn như vậy bằng siêu lọc [@vandendrieswilkie1984]. Năm 1987 xuất hiện lý thuyết của Gromov về các nhóm hyperbolic [@gromov1987].
 
 ## Đi tiếp từ đây
 

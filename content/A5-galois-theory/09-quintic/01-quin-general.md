@@ -18,7 +18,7 @@ The general cubic. Left: the field $F = K(t_1, t_2, t_3)$ over $E = K(e_1, e_2, 
 
 Each $\pi \in S_n$ permutes the indeterminates, and so gives a ring automorphism of $K[t_1, \dots, t_n]$ over $K$. It extends to the field of fractions by $\pi(p/q) = \pi(p)/\pi(q)$. So $S_n$ acts on $F$ by automorphisms over $K$, and each of them fixes every $e_i$. The automorphism of $\pi \neq 1$ moves some $t_i$, so the action is faithful.
 
-::: theorem thm:quin-general-group (The group of the general polynomial)
+::: theorem thm:quin-general-group (The group of the general polynomial) {lean="none: Mathlib does not compute the Galois group of the general polynomial over the field of symmetric functions, and the computation is left to a later pass"}
 Let $K$ be a field, $F = K(t_1, \dots, t_n)$ and $E = K(e_1, \dots, e_n)$. Then:
 
 1. $F$ is a splitting field of $f = \prod_i (x - t_i)$ over $E$;

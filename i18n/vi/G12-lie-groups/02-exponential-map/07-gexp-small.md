@@ -1,14 +1,14 @@
 ---
 title: "Không có nhóm con nhỏ"
 source: content/G12-lie-groups/02-exponential-map/07-gexp-small.md
-source_hash: "24127f24"
+source_hash: "78bfd9d0"
 translator: agent
 reviewed_by: ""
 ---
 
 Đường tròn có nhiều nhóm con hữu hạn, nhưng chỉ $\{1\}$ ở lại gần $1$. Nếu $z = e^{i\theta}$ với $0 < |\theta| < 120^\circ$ thì ta nhân đôi góc cho đến khi nó ít nhất là $120^\circ$. Lúc đó nó nhỏ hơn $240^\circ$, nên lũy thừa của $z$ nằm ngoài cung $|\theta| < 120^\circ$. Lập luận này dùng được trong mỗi nhóm Lie. Một nhóm tôpô là một **nhóm không có nhóm con nhỏ** nếu một lân cận nào đó của $e$ không chứa nhóm con nào ngoài $\{e\}$.
 
-::: proposition prop:gexp-no-small-subgroups (Các nhóm Lie không có nhóm con nhỏ)
+::: proposition prop:gexp-no-small-subgroups (Các nhóm Lie không có nhóm con nhỏ) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Mỗi nhóm Lie là một nhóm không có nhóm con nhỏ.
 :::
 
@@ -31,7 +31,7 @@ Vậy không nhóm nào trong hai nhóm là một nhóm Lie. Các thương theo 
 
 Năm 1900, Hilbert hỏi rằng lý thuyết của Lie về các nhóm phép biến đổi có thể được dựng đến đâu mà không cần giả thiết các hàm khả vi [@hilbert1902b]. Với một nhóm tác động lên chính nó, câu hỏi là: những nhóm tôpô nào là nhóm Lie?
 
-::: theorem thm:gexp-gleason-yamabe (Gleason và Yamabe)
+::: theorem thm:gexp-gleason-yamabe (Gleason và Yamabe) {lean="none: chứng minh cần lý thuyết cấu trúc của các nhóm compact địa phương, mà Mathlib không có"}
 Cho $G$ là một nhóm tôpô Hausdorff compact địa phương.
 
 1. Với mỗi lân cận $U$ của $e$ có một nhóm con mở $G'$ của $G$ và một nhóm con chuẩn tắc compact $K \subseteq U$ của $G'$ sao cho $G'/K$ là một nhóm Lie.

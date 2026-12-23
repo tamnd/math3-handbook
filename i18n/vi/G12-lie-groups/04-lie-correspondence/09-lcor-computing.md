@@ -1,7 +1,7 @@
 ---
 title: "Tính một phép nâng"
 source: content/G12-lie-groups/04-lie-correspondence/09-lcor-computing.md
-source_hash: "60cf0fe6"
+source_hash: "238f061a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong hai quaternion nằm trên $A$, nó là quaternion có phần thực dươ
 3. Trả về $q_0, \dots, q_m$.
 :::
 
-::: proposition prop:lcor-lift-correct (Thuật toán cho phép nâng)
+::: proposition prop:lcor-lift-correct (Thuật toán cho phép nâng) {lean="none: phát biểu dùng ánh xạ phủ từ SU(2) lên SO(3), mà thư viện này chưa định nghĩa"}
 Cho $A \colon [0, 1] \to SO(3)$ là một đường liên tục với $A(0) = I$, và cho $\tilde A$ là phép nâng của nó lên $SU(2)$ từ $1$. Cho $0 = t_0 < \dots < t_m = 1$ sao cho $\operatorname{tr}(A(t_{k-1})^TA(t)) > -1$ với $t_{k-1} \le t \le t_k$ và với mỗi $k$. Khi đó @alg:lcor-lift với $A_k = A(t_k)$ cho $q_k = \tilde A(t_k)$. Với mỗi đường đều có một phép chia như vậy.
 :::
 

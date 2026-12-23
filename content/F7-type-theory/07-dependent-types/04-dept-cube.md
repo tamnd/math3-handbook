@@ -51,7 +51,7 @@ For part 4, the Church-Rosser theorem (@thm:ulc-church-rosser) holds with the sa
 ::: lean lem:dept-pts-basic
 :::
 
-::: theorem thm:dept-subject-reduction (Subject reduction)
+::: theorem thm:dept-subject-reduction (Subject reduction) {lean="none: the proof needs the injectivity of Pi types, which needs the confluence of beta reduction, and the proof is long"}
 In every pure type system, if $\Gamma \vdash t : C$ and $t \to_\beta t'$, then $\Gamma \vdash t' : C$.
 :::
 
@@ -121,7 +121,7 @@ rule  (*,*) (□,*) (*,□) (□,□)
 
 In $\lambda{\to}$ the polymorphic identity fails at step 3 with `no rule (□, *)`.
 
-::: proposition prop:dept-system-f (System F is λ2)
+::: proposition prop:dept-system-f (System F is λ2) {lean="none: the translation needs one sequence of indices for the type variables and the term variables of System F, and the proof is long"}
 Translate the types and terms of System F (@def:sysf-typing) by $\forall X.A \mapsto \Pi X{:}*.A$, $A \to B \mapsto \Pi y{:}A.B$ with $y$ new, $\Lambda X.M \mapsto \lambda X{:}*.M$ and $M\,[A] \mapsto M\,A$, and write $M'$ for the translation of $M$. If $\Gamma \vdash M : A$ in System F, then $\Theta \vdash M' : A'$ in $\lambda 2$ for each context $\Theta$ that lists $\Gamma'$ and a declaration $X : *$ for each type variable free in $\Gamma$, $M$ or $A$, each before its first use.
 :::
 

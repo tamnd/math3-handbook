@@ -66,7 +66,7 @@ By step 3, $k = h \circ \varepsilon_Y$ for some $h \colon Y \to Y'$. Then $G(h) 
 
 ## Algebraic categories are monadic
 
-::: proposition prop:mnd-grp-monadic (Groups, rings and modules are monadic)
+::: proposition prop:mnd-grp-monadic (Groups, rings and modules are monadic) {lean="none: Mathlib has the theorem of Beck but not its hypotheses for groups, rings and modules, and each case needs the creation of split coequalizers, which is long"}
 The forgetful functors from $\mathsf{Grp}$, $\mathsf{CRing}$ and $\mathsf{Mod}_R$ to $\mathsf{Set}$ are monadic.
 :::
 

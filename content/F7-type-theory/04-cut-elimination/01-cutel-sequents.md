@@ -65,7 +65,7 @@ The function `Id` of the package builds this derivation.
 
 The package `examples/F7/seq` uses the formulas of `examples/F7/cuho`. A `Sequent` has a slice `Gamma` that it treats as a multiset and a formula `C`. A `Deriv` has its end sequent, the name of its last rule, the principal formula (the cut formula for the cut of @sec:cutel-structural) and the derivations of its premises.
 
-::: algorithm alg:cutel-lj (Check a derivation in LJ)
+::: algorithm alg:cutel-lj (Check a derivation in LJ) {lean="none: Lean checks derivations by their types, so a checker for raw derivation trees is not written"}
 Input: a derivation $d$. Output: nothing if every step of $d$ is an instance of a rule of LJ, and otherwise a step that is not, with the reason. The premises of a rule are checked before the rule, so the step that is reported has correct steps above it.
 
 1. Check the derivations of the premises of $d$; if one of them fails, return its failure.

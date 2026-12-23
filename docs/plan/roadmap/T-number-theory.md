@@ -13,7 +13,7 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 | T5 | Local Fields | graduate | | T2, G1 | 400 |
 | T6 | Class Field Theory | graduate | | T5, A10 | 450 |
 | T7 | Modular Forms | graduate | | T3, G6 | 450 |
-| T8 | Diophantine Approximation | graduate | | T2 | 350 |
+| T8 | Diophantine Approximation | graduate | | T2, N6 | 350 |
 | T9 | Sieve Methods | research | | T3 | 400 |
 | T10 | Abelian Varieties | graduate | | T4, G14 | 400 |
 | T11 | Automorphic Forms | graduate | | T6, T7, G12, N12, A21 | 500 |
@@ -214,7 +214,7 @@ code: T8
 title: Diophantine Approximation
 slug: diophantine-approximation
 level: graduate
-prereqs: [T2]
+prereqs: [T2, N6]
 pages: 350
 msc: [11J]
 status: planned

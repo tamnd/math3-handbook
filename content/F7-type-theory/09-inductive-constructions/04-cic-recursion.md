@@ -10,7 +10,7 @@ fix add (n m : nat) {struct m} : nat := match m with O => n | S k => S (add n k)
 
 with the call `add n k` on `k`, a part of `m`.
 
-::: definition def:cic-guard (Guard condition)
+::: definition def:cic-guard (Guard condition) {lean="none: the terms in Lean have no fixpoints and no match"}
 Take a fixpoint $\mathrm{fix}\,f\,(x_1 : A_1) \cdots (x_k : A_k) : B := t$ with the recursive argument $x_i$, where $A_i$ is an inductive type $T\,\vec{p}$. Take a branch of a `match` on $x_i$ or on a term structurally smaller than $x_i$. A variable bound to a recursive argument in it is structurally smaller than $x_i$, and so is such a variable applied to arguments. The fixpoint satisfies the **guard condition** when each occurrence of $f$ in $t$ is applied to at least $i$ arguments, and its $i$-th argument is structurally smaller than $x_i$. The fixpoint steps to its body, with $f$ replaced by the fixpoint, only when its $i$-th argument is a constructor applied to arguments.
 :::
 
@@ -20,7 +20,7 @@ A fixpoint that unfolds at any time would unfold without end, even when guarded.
 Two fixpoints on `nat`. Above, `add` calls itself on `k`, which the `match` on `m` binds in the branch `S k`, so the call passes the guard. Below, `f` calls itself on `S k`, which is not a part of `m`, and the kernel refuses it. Without the guard, `f 1` would unfold for ever.
 :::
 
-::: proposition prop:cic-recursor-guard (Recursors and guarded fixpoints)
+::: proposition prop:cic-recursor-guard (Recursors and guarded fixpoints) {lean="none: the terms in Lean have no fixpoints and no match"}
 1. For each admissible inductive type $T$ with no indices, $T.\mathrm{rec}$ is definable by a guarded fixpoint and a `match`, and its ι-rules hold by conversion.
 2. Conversely, each fixpoint that satisfies the guard condition of Giménez can be written with recursors [@gimenez1995].
 :::

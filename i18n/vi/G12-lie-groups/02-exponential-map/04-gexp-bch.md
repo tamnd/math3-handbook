@@ -1,7 +1,7 @@
 ---
 title: "Công thức Baker, Campbell và Hausdorff"
 source: content/G12-lie-groups/02-exponential-map/04-gexp-bch.md
-source_hash: "d0b2b1fa"
+source_hash: "dfe36b1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ hội tụ với $|w - 1| < 1$. Với $|z| < \ln 2$, ta có $|e^z - 1| \le e^{|z
 $$ \ell(e^z) \cdot \frac{e^z - 1}{z} = 1 . $$ {#eq:gexp-inverse-series}
 Đó là một đồng nhất thức giữa các chuỗi lũy thừa hội tụ theo $z$, nên nó cũng đúng với một ánh xạ tuyến tính thay cho $z$ nếu chuẩn của ánh xạ nhỏ hơn $\ln 2$. Theo cùng cách, $\log(e^A) = A$ nếu $|A| < \ln 2$, và $e^{\log W} = W$ nếu $|W - 1| < 1$.
 
-::: theorem thm:gexp-bch-integral (Tích dưới dạng một tích phân)
+::: theorem thm:gexp-bch-integral (Tích dưới dạng một tích phân) {lean="none: phát biểu dùng tích địa phương X * Y của công thức Baker, Campbell và Hausdorff, mà thư viện này chưa định nghĩa"}
 Cho $X, Y \in \mathfrak{g}$ với $C(|X| + |Y|) < \ln 2$, và cho $W(s) = e^{s \operatorname{ad} X} e^{s \operatorname{ad} Y}$. Khi đó $|W(s) - 1| < 1$ với $0 \le s \le 1$, và phần tử
 $$ X * Y = \int_0^1 \ell\big( W(s) \big) \big( X + e^{s \operatorname{ad} X} Y \big) \, ds $$ {#eq:gexp-bch-integral}
 của $\mathfrak{g}$ thỏa mãn $\exp(X * Y) = \exp X \exp Y$.
@@ -57,7 +57,7 @@ Các chuẩn $(|X|, |Y|)$ mà bài viết chứng minh sự hội tụ: dưới 
 
 Với một từ gồm các chữ cái $X$ và $Y$, cho móc của từ được lồng nhau về bên phải. Vậy $[XYX] = [X, [Y, X]]$, một từ có một chữ cái là móc của chính nó, và $[X^p Y^q]$ ứng với từ có $p$ chữ cái $X$ rồi $q$ chữ cái $Y$.
 
-::: theorem thm:gexp-dynkin (Chuỗi Dynkin)
+::: theorem thm:gexp-dynkin (Chuỗi Dynkin) {lean="none: phát biểu dùng tích địa phương X * Y của công thức Baker, Campbell và Hausdorff, mà thư viện này chưa định nghĩa"}
 Cho $r = C(|X| + |Y|) < \ln 2$. Khi đó
 $$ X * Y = \sum_{k \ge 1} \frac{(-1)^{k - 1}}{k} \sum \frac{[X^{p_1} Y^{q_1} X^{p_2} Y^{q_2} \cdots X^{p_k} Y^{q_k}]}{(p_1 + q_1 + \dots + p_k + q_k) \; p_1! \, q_1! \cdots p_k! \, q_k!} , $$ {#eq:gexp-dynkin}
 ở đó tổng bên trong lấy theo các số nguyên $p_i, q_i \ge 0$ với $p_i + q_i \ge 1$. Chuỗi hội tụ tuyệt đối. Cho $Z_n$ là tổng các số hạng của nó có $n$ chữ cái. Khi đó
@@ -90,7 +90,7 @@ Sai số của các tổng riêng của $X * Y$ theo bậc, trên thang lôgarit
 
 Cận $\ln 2$ là không cần thiết nếu các móc dài bằng không. Chương 11 dùng trường hợp này.
 
-::: proposition prop:gexp-nilpotent (Các đại số Lie lũy linh)
+::: proposition prop:gexp-nilpotent (Các đại số Lie lũy linh) {lean="none: phát biểu dùng tích địa phương X * Y của công thức Baker, Campbell và Hausdorff, mà thư viện này chưa định nghĩa"}
 Cho $\mathfrak{g}$ là một [[nilpotent-lie-algebra|đại số Lie lũy linh]], và cho mọi móc $[X_1, [X_2, \dots, [X_c, X_{c + 1}] \dots ]]$ của $c + 1$ phần tử bằng $0$.
 
 1. $Z_n = 0$ với $n > c$, nên $X * Y = Z_1 + \dots + Z_c$ là một ánh xạ đa thức, và $\exp(X * Y) = \exp X \exp Y$ với mọi $X, Y \in \mathfrak{g}$.
@@ -110,7 +110,7 @@ Với đại số Heisenberg (@eq:gliea-heisenberg), $c = 2$, và $X * Y = X + Y
 Hai nhóm Lie $G$ và $H$ là **các nhóm đẳng cấu địa phương** nếu có một vi phôi $f \colon U \to V$ giữa các lân cận của $e$ trong $G$ và trong $H$, sao cho $f(gh) = f(g) f(h)$ với mọi $g, h \in U$ có $gh \in U$.
 :::
 
-::: corollary cor:gexp-local-group (Đẳng cấu địa phương)
+::: corollary cor:gexp-local-group (Đẳng cấu địa phương) {lean="none: chứng minh cần công thức Baker, Campbell và Hausdorff, mà Mathlib không có"}
 Hai nhóm Lie đẳng cấu địa phương đúng khi các đại số Lie của chúng đẳng cấu.
 :::
 

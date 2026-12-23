@@ -8,7 +8,7 @@ Does each Lie algebra come from a Lie group? For a subalgebra of $\mathfrak{gl}(
 
 Let $N$ and $H$ be Lie groups, with the algebras $\mathfrak{n}$ and $\mathfrak{h}$. If $H$ acts on $N$ smoothly by automorphisms $\alpha_h$, then $H$ acts on $\mathfrak{n}$ by $d(\alpha_h)_e$, and $\mathfrak{h}$ acts on $\mathfrak{n}$ by derivations $\delta(A)$. These are the data of @prop:gliea-semidirect-algebra. Now we start with $\delta$.
 
-::: lemma lem:lcor-semidirect (Integration of an action by derivations)
+::: lemma lem:lcor-semidirect (Integration of an action by derivations) {lean="none: the proof needs the integration of homomorphisms of Lie algebras, which this library has not stated yet"}
 Let $N$ and $H$ be simply connected Lie groups, and let $\delta \colon \mathfrak{h} \to \operatorname{Der}(\mathfrak{n})$ be a homomorphism of Lie algebras. There is a semidirect product $N \rtimes H$ whose Lie algebra is $\mathfrak{n} \oplus \mathfrak{h}$ with the bracket @eq:gliea-semidirect-bracket. It is simply connected.
 :::
 
@@ -26,7 +26,7 @@ Each factor is a smooth function of $(h, n)$ on $H \times n_0W$.
 
 ## The theorem
 
-::: theorem thm:lcor-lie-third (Lie's third theorem)
+::: theorem thm:lcor-lie-third (Lie's third theorem) {lean="none: the proof needs the theorem of Ado, which Mathlib does not have"}
 Let $\mathfrak{g}$ be a real Lie algebra of finite dimension. There is a simply connected Lie group with a Lie algebra isomorphic to $\mathfrak{g}$, and it is unique up to isomorphism.
 :::
 
@@ -50,7 +50,7 @@ Ado's theorem makes each *algebra* an algebra of matrices. It does not make the 
 
 ## All connected groups with one algebra
 
-::: corollary cor:lcor-equivalence (The groups with a given algebra)
+::: corollary cor:lcor-equivalence (The groups with a given algebra) {lean="none: the statement uses the universal covering group, which Mathlib does not have"}
 Let $G$ be a simply connected Lie group with the Lie algebra $\mathfrak{g}$.
 
 1. If $\Gamma$ is a discrete subgroup of the center of $G$, then $G/\Gamma$ is a connected Lie group with a Lie algebra isomorphic to $\mathfrak{g}$, and $\pi_1(G/\Gamma) \cong \Gamma$. Each connected Lie group with a Lie algebra isomorphic to $\mathfrak{g}$ is isomorphic to one of these.

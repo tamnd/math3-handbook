@@ -1,14 +1,14 @@
 ---
 title: "Phân tích cực của một nhóm ma trận"
 source: content/G12-lie-groups/03-closed-subgroups/08-gsub-polar.md
-source_hash: "29d8220b"
+source_hash: "c6540009"
 translator: agent
 reviewed_by: ""
 ---
 
 A2 viết mỗi ma trận khả nghịch theo đúng một cách thành $A = UP$ với $U$ unita và $P$ xác định dương (@thm:spec-polar). Với nhiều nhóm ma trận, cả hai nhân tử ở lại trong nhóm. Khi đó tôpô của nhóm là tôpô của một nhóm compact.
 
-::: theorem thm:gsub-polar (Phân tích cực của một nhóm ma trận)
+::: theorem thm:gsub-polar (Phân tích cực của một nhóm ma trận) {lean="none: Mathlib không có phân tích cực của các ma trận"}
 Cho $S$ là một tập các đa thức với hệ số thực theo các phần thực và phần ảo của các phần tử của một ma trận $n \times n$. Giả sử rằng $G = \{ A \in GL(n, \mathbb{C}) : p(A) = 0 \text{ với mọi } p \in S \}$ là một nhóm, và $A^* \in G$ với mỗi $A \in G$. Cho
 $$ K = G \cap U(n) , \qquad \mathfrak{p} = \{ X \in \mathfrak{g} : X^* = X \} . $$ {#eq:gsub-kp}
 
@@ -50,7 +50,7 @@ Nhóm các ma trận $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$ với $x \in
 | $SL(n, \mathbb{R})$ | $SO(n)$ | $n(n + 1)/2 - 1$ |
 | $O(p, q)$ | $O(p) \times O(q)$ | $pq$ |
 
-::: corollary cor:gsub-components (Các thành phần và các nhóm cơ bản)
+::: corollary cor:gsub-components (Các thành phần và các nhóm cơ bản) {lean="none: chứng minh cần phân tích cực của một nhóm ma trận, mà Mathlib không có"}
 1. Cho $p, q \ge 1$. Khi đó $O(p, q)$ có $4$ thành phần và $SO(p, q)$ có $2$ thành phần.
 2. $SL(2, \mathbb{R})$ vi phôi với $S^1 \times \mathbb{R}^2$, và $\pi_1(SL(2, \mathbb{R})) \cong \mathbb{Z}$.
 :::

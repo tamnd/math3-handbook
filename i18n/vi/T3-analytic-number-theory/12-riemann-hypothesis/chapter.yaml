@@ -1,0 +1,9 @@
+title: "Giả thuyết Riemann: những điều đã biết"
+budget: 29
+concepts: [lindelof-hypothesis, zero-density-estimate, density-hypothesis, gram-point]
+figures: [t3-anrh-opening, t3-anrh-mertens, t3-anrh-hardy, t3-anrh-density, t3-anrh-littlewood, t3-anrh-short, t3-anrh-growth, t3-anrh-gram, t3-anrh-spacing]
+sources: [titchmarsh1986, edwards1974, iwanieckowalski2004, montgomery1971]
+source: content/T3-analytic-number-theory/12-riemann-hypothesis/chapter.yaml
+source_hash: "e89f830b"
+translator: agent
+reviewed_by: ""

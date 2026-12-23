@@ -1,7 +1,7 @@
 ---
 title: "Định lý nhóm con đóng"
 source: content/G12-lie-groups/03-closed-subgroups/02-gsub-closed.md
-source_hash: "906d8429"
+source_hash: "270b13ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ \mathfrak{h} = \{ X \in \mathfrak{g} : \exp(tX) \in H \text{ với mọi } t 
 
 ## Giới hạn của các hướng
 
-::: lemma lem:gsub-limit (Giới hạn của các hướng)
+::: lemma lem:gsub-limit (Giới hạn của các hướng) {lean="none: Mathlib không có ánh xạ mũ của một nhóm Lie"}
 Cho $H$ là một nhóm con đóng của $G$. Cho $X_k \in \mathfrak{g}$ với $X_k \ne 0$, $X_k \to 0$ và $\exp X_k \in H$ với mọi $k$. Nếu $X_k/|X_k| \to X$ thì $X \in \mathfrak{h}$.
 :::
 
@@ -31,7 +31,7 @@ Bổ đề giới hạn. (a) Các lôgarit $X_k$ của các phần tử của $H
 
 ## Định lý
 
-::: theorem thm:gsub-closed-subgroup (Các nhóm con đóng là nhóm Lie)
+::: theorem thm:gsub-closed-subgroup (Các nhóm con đóng là nhóm Lie) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $H$ là một nhóm con đóng của một nhóm Lie $G$. Khi đó $H$ là một [[embedded-submanifold|đa tạp con nhúng]] của $G$ và là một nhóm Lie với cấu trúc trơn này. Đại số Lie của nó là đại số con $\mathfrak{h}$ của @eq:gsub-algebra.
 :::
 
@@ -60,7 +60,7 @@ Một lân cận $W$ của $e$, với $G = T^2$ và $H = L_{2/3}$. (a) $W$ trên
 
 Một nhóm con được xác định bởi các phương trình giữa các hàm liên tục thì đóng. Vậy nó là một nhóm Lie, và chỉ còn phải tìm đại số Lie của nó.
 
-::: corollary cor:gsub-centralizer (Tâm hóa tử, chuẩn hóa tử và nhóm con ổn định)
+::: corollary cor:gsub-centralizer (Tâm hóa tử, chuẩn hóa tử và nhóm con ổn định) {lean="none: chứng minh cần định lý nhóm con đóng, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie.
 
 1. Với một tập con $S$ của $G$, [[centralizer|tâm hóa tử]] $Z_G(S) = \{ g : gs = sg \text{ với mọi } s \in S \}$ là một nhóm con đóng. Đại số Lie của nó là $\{ X : \operatorname{Ad}(s)X = X \text{ với mọi } s \in S \}$.

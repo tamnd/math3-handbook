@@ -9,7 +9,7 @@ $$ \hat f(V) = \int_G f(g)\,g^{-1}|_V \, dg \colon V \to V . $$ {#eq:pewe-fourie
 Since $\operatorname{tr}\big( x^{-1}g|_V \big) = \chi_V(x^{-1}g)$, it gives the convolution with the character:
 $$ (f * \chi_V)(g) = \int_G f(x)\,\chi_V(x^{-1}g) \, dx = \operatorname{tr}\big( \hat f(V)\,g|_V \big) . $$ {#eq:pewe-part}
 
-::: theorem thm:pewe-plancherel (Fourier series and the norm)
+::: theorem thm:pewe-plancherel (Fourier series and the norm) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Let $G$ be a compact group.
 
 1. The functions $\sqrt{d_V}\,\langle e_i, ge_j \rangle$, for all $V \in \widehat G$ and an orthonormal basis $(e_i)$ of each $V$, are a complete orthonormal system of $L^2(G)$. The set $\widehat G$ is finite or countable.
@@ -33,7 +33,7 @@ The first formula of @eq:pewe-plancherel is the [Plancherel formula]{.idx} of a 
 
 ## Class functions
 
-::: corollary cor:pewe-class-functions (Characters are a basis of the class functions)
+::: corollary cor:pewe-class-functions (Characters are a basis of the class functions) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Let $f \in L^2(G)$ be a class function: for each $x \in G$ we have $f(xgx^{-1}) = f(g)$ for almost all $g$. Then in $L^2(G)$
 $$ f = \sum_{V \in \widehat G} \langle \chi_V, f \rangle\,\chi_V , \qquad \lVert f \rVert^2 = \sum_{V \in \widehat G} |\langle \chi_V, f \rangle|^2 . $$ {#eq:pewe-class-series}
 So the characters $\chi_V$ with $V \in \widehat G$ are a complete orthonormal system of the space of the class functions in $L^2(G)$.
@@ -53,7 +53,7 @@ The coefficient $c_0$ is the mean angle, $2.2074$ radians or $126.48^\circ$. The
 
 The convergence in $L^2(G)$ says nothing about single points. For smooth functions on a Lie group we get more.
 
-::: proposition prop:pewe-smooth-series (Uniform convergence)
+::: proposition prop:pewe-smooth-series (Uniform convergence) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Let $G$ be a compact Lie group and $f \in C^\infty(G)$. Then the series @eq:pewe-series converges uniformly to $f$: for each $\varepsilon > 0$ there is a finite set $F_0 \subseteq \widehat G$ such that $\lVert f - S_Ff \rVert_\infty \le \varepsilon$ for $S_Ff = \sum_{V \in F} d_V \, f * \chi_V$ and each finite $F \supseteq F_0$. The same holds for all derivatives $X_1 \cdots X_mf$ with left-invariant fields $X_1, \dots, X_m$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Các đường lập thành một grupoit
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "e6f81173"
+source_hash: "e2cc8f23"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Phép vận chuyển trong một họ. Bên dưới, kiểu cơ sở $A$ với m
 
 Các phép toán và các luật là các hạng thức, nên nhân kiểm tra của Chương 9 xét được chúng. Gói `examples/F7/idty` chứa chúng trong ký hiệu của nhân kiểm tra.
 
-::: algorithm alg:idty-paths (Các phép toán grupoit như các hạng thức đã kiểm tra)
+::: algorithm alg:idty-paths (Các phép toán grupoit như các hạng thức đã kiểm tra) {lean="none: nhân của Chương 9 không có khai báo quy nạp, nên các hạng thức không kiểm tra được bằng nhân này"}
 Đầu vào: môi trường của @alg:idty-j. Đầu ra: các định nghĩa `sym`, `trans`, `ap` và `transport`, cùng một chứng minh đã kiểm tra cho mỗi luật của @thm:idty-groupoid và cho đường thứ nhất của @prop:idty-ap.
 
 1. Định nghĩa mỗi phép toán bằng một lần dùng `Id.rec.{1}`, với động cơ và trường hợp cơ sở trong chứng minh của nó ở trên, và kiểm tra thân với kiểu của nó.

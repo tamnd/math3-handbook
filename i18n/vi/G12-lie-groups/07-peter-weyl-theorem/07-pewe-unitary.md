@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn unita"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "08acf239"
+source_hash: "d89bbacd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một [biểu diễn unita]{.idx} của $G$ trên một không gian Hilbert $H$ 
 
 $H$ là tổng trực giao của các không gian con đóng $H_1, H_2, \dots$ nếu chúng đôi một trực giao và các tổng hữu hạn của các phần tử của chúng trù mật trong $H$. Khi đó mỗi $v \in H$ là một tổng hội tụ $\sum_j v_j$, ở đó $v_j$ là hình chiếu trực giao của $v$ trên $H_j$.
 
-::: lemma lem:pewe-subspace (Các không gian con hữu hạn chiều)
+::: lemma lem:pewe-subspace (Các không gian con hữu hạn chiều) {lean="none: chứng minh cần định lý phổ cho các toán tử compact tự liên hợp, mà Mathlib không có"}
 Cho $H \ne \{0\}$ là một biểu diễn unita của một nhóm compact $G$. Khi đó $H$ có một không gian con bất biến khác $\{0\}$ và có số chiều hữu hạn.
 :::
 
@@ -30,7 +30,7 @@ Cố định $v$ với $\lVert v \rVert = 1$. Có một lân cận của $e$ mà
 Viết $\varphi(g) = \langle p, gq \rangle$ với $p, q$ trong một biểu diễn $U$. Khi đó $L_a\varphi$ là $g \mapsto \langle ap, gq \rangle$. Vậy các vectơ $\pi(\psi)v$, ở đó $\psi(g) = \langle p', gq \rangle$ với $p' \in U$, tạo thành một không gian con bất biến của $H$. Số chiều của nó nhiều nhất là $\dim U$, và nó chứa $\pi(\varphi)v \ne 0$.
 :::
 
-::: theorem thm:pewe-unitary (Các biểu diễn unita của các nhóm compact)
+::: theorem thm:pewe-unitary (Các biểu diễn unita của các nhóm compact) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $H$ là một biểu diễn unita của một nhóm compact $G$ trên một không gian Hilbert khả li.
 
 1. $H$ là tổng trực giao của hữu hạn hoặc đếm được không gian con bất biến bất khả quy có số chiều hữu hạn.
