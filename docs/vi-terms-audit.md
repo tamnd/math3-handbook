@@ -3874,7 +3874,7 @@ These words were decided before Chapter 1. They hold for the whole volume.
 
 ### 5.29 Ergodic theory (N16)
 
-These words were decided before Chapter 1. They hold for the whole volume. The words of N6, N10, P3 and P4 stay: độ đo ảnh, độ đo có mật độ, hầu khắp nơi, tập không của độ đo, trung bình Birkhoff, ergodic duy nhất, tập cực tiểu, điểm hồi quy, định lý hồi quy Poincaré, ánh xạ dịch chuyển, tập trụ, phân phối dừng, xích Markov. When a chapter makes a word a registry concept, the registry term rules.
+These words were decided before Chapter 1. They hold for the whole volume. The words of N6, N10, P3 and P4 stay: độ đo ảnh, độ đo có mật độ, hầu khắp nơi, tập không của độ đo, trung bình Birkhoff, ergodic duy nhất, tập cực tiểu, điểm hồi quy, định lý hồi quy Poincaré, phép dịch (N10 writes it for the shift; the registry has ánh xạ dịch chuyển for shift map), tập trụ, phân phối dừng, xích Markov. When a chapter makes a word a registry concept, the registry term rules.
 
 | English | Vietnamese |
 |---|---|
