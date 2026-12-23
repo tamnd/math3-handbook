@@ -68,7 +68,7 @@ There are only countably many algebraic elements, and $\mathbb{Z}_p$ is not coun
 @fig:lhen-henselian compares three rings for $p = 7$. The ring $\mathbb{Z}_{(7)}$ contains the root of $3x - 1$, and only $A$ and $\mathbb{Z}_7$ contain the roots of $x^2 - 2$. The number $\sum_n 7^{n!}$ lies in $\mathbb{Z}_7$. It is not algebraic, by the argument of Liouville (@exr:lhen-liouville). So $A$ does not contain it.
 
 ::: figure fig:lhen-henselian {fig=t5-lhen-henselian width=0.95}
-Three rings with the same residue field $\mathbb{F}_7$: the localization of $\mathbb{Z}$ at $7$, the ring $A$ of the algebraic elements of $\mathbb{Z}_7$, and $\mathbb{Z}_7$. Each inner line names a polynomial and its root in the smallest ring that contains it. The marks say if the ring is henselian and if it is complete.
+Three rings with the same residue field $\mathbb{F}_7$: the localization of $\mathbb{Z}$ at $7$, the ring $A$ of the algebraic elements of $\mathbb{Z}_7$, and $\mathbb{Z}_7$. Each line names a polynomial with a root that lies in this ring and in no smaller one of the three. The two columns say if the ring is henselian and if it is complete.
 :::
 
 Every henselian ring between $\mathbb{Z}_{(p)}$ and $\mathbb{Z}_p$ contains $A$. This is a theorem, and we do not need it. The ring $A$ is called the henselization of $\mathbb{Z}_{(p)}$. Algebraic geometry uses henselizations because their elements are algebraic, so they come from finite extensions, while completions lose this.

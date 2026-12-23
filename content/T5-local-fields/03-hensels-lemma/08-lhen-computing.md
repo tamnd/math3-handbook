@@ -110,7 +110,7 @@ The factors of $x^6 - x^5 + 2x^4 + x^2 - x + 2$. Top: the irreducible factors mo
 The number of products to test can grow like $2^r$. The polynomial $x^4 + 1$ is irreducible over $\mathbb{Z}$, but it has at least two factors modulo every prime (@exr:lhen-quartic-every-prime). There are polynomials of degree $2^s$ with this behavior for all $s$, and for them the search is slow. The method of Lenstra, Lenstra and Lovász finds the right products with short vectors of a lattice in polynomial time [@lenstralenstralovasz1982].
 
 ::: pitfall pit:lhen-precision (Enough digits for a proof)
-A product that divides $f$ over $\mathbb{Z}$ is a factor, with any precision. But the claim that $f$ is irreducible rests on the bound. With $5^1$ instead of $5^6$ the candidate for $x^2 - 6$ would be $x^2 - 1$, and we would miss a true factor.
+A product that divides $f$ over $\mathbb{Z}$ is a factor, with any precision. But the claim that $f$ is irreducible rests on the bound. With $5^1$ instead of $5^6$ the candidate for a factor $x^2 - 6$ would be $x^2 - 1$, and we would miss a true factor.
 :::
 
 ::: check chk:lhen-computing
