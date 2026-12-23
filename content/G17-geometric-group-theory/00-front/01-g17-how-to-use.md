@@ -43,7 +43,7 @@ You do not need manifolds beyond surfaces, Lie groups or probability. You need t
 - From A3 Groups: Chapters 2 to 4, 7, 10 and 11. Free groups and presentations in Chapter 11 are used in every chapter, and nilpotent groups in Chapter 10 are used for the milestone.
 - From G5 Algebraic Topology: Chapters 1 to 5 for the fundamental group, covering spaces, free products and the list of the compact surfaces. Chapters 6 and 11 give homology and the intersection form, which only Chapter 10 of this book uses much.
 - From G3 Curves and Surfaces: Section 12.3 on the hyperbolic plane, and Sections 9.4 and 10.3 on the area of triangles and polygons.
-- From N7 Functional Analysis: Chapter 2 on Hilbert spaces and Chapter 8 on the spectrum. You also need Sections 4.6 and 7.2 to 7.6 on separation and weak limits, and Section 11.6 on functions of an operator. Chapters 3, 7 and 8 of this book use them, and the other chapters need little of N7.
+- From N7 Functional Analysis: Chapter 2 on Hilbert spaces and Chapter 8 on the spectrum. You also need Sections 4.6 and 7.2 to 7.6 on separation and weak limits, and Sections 11.5 and 11.6 on algebras of operators and functions of an operator. Chapters 3, 7 and 8 of this book use them, and the other chapters need little of N7.
 - From N6 Measure: Section 1.6 on paradoxical sets, and Section 12.4 on measures from functionals.
 - From F3 Set Theory: ultrafilters in Section 9.2, for one section of Chapter 2.
 
