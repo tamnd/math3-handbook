@@ -1,0 +1,9 @@
+title: "Các hệ bảo toàn độ đo và ví dụ"
+budget: 27
+concepts: [measure-preserving-map, measure-preserving-system, standard-probability-space, toral-endomorphism, bernoulli-shift, markov-shift, transfer-operator, skew-product, factor-of-system, natural-extension, koopman-operator, ergodic-system, ulam-method]
+figures: [n16-mps-opening, n16-mps-preimage, n16-mps-cat, n16-mps-markov, n16-mps-densities, n16-mps-skew, n16-mps-baker, n16-mps-ergodic, n16-mps-ulam]
+sources: [einsiedler2011, walters1982, petersen1983, viana2016, koopman1931, vonneumann1932b, rokhlin1949, halmos1949, renyi1957, parry1960, ulam1960, li1976, boole1857, halmosvonneumann1942, adlerweiss1973, kechris1995, mathlib2026]
+source: content/N16-ergodic-theory/01-measure-preserving/chapter.yaml
+source_hash: "b7bdac4a"
+translator: agent
+reviewed_by: ""
