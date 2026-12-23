@@ -13166,3 +13166,83 @@
   home: N16/10-ergodic-decomposition/08-edc-module
   prerequisites: [conditional-expectation, factor-of-system]
   mathlib: none
+- id: upper-density
+  term:
+    en: upper density
+    vi: mật độ trên
+  forms:
+    en: [upper densities]
+    vi: [các mật độ trên]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [limit-superior]
+  mathlib: none
+- id: upper-banach-density
+  term:
+    en: upper Banach density
+    vi: mật độ Banach trên
+  forms:
+    en: [upper Banach densities]
+    vi: [các mật độ Banach trên]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [upper-density]
+  mathlib: none
+- id: multiple-recurrence
+  term:
+    en: multiple recurrence
+    vi: sự hồi quy bội
+  forms:
+    en: [multiple return, multiple returns]
+    vi: [sự quay lại bội]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: furstenberg-correspondence
+  term:
+    en: Furstenberg correspondence principle
+    vi: nguyên lý tương ứng Furstenberg
+  forms:
+    en: [Furstenberg's correspondence principle]
+    vi: [nguyên lý tương ứng của Furstenberg]
+  home: N16/11-multiple-recurrence/02-fmr-correspondence
+  prerequisites: [upper-banach-density, two-sided-shift, measure-preserving-system]
+  mathlib: none
+- id: weakly-mixing-extension
+  term:
+    en: weakly mixing extension
+    vi: mở rộng trộn yếu
+  forms:
+    en: [weakly mixing extensions]
+    vi: [các mở rộng trộn yếu]
+  home: N16/11-multiple-recurrence/06-fmr-weak-mixing-extensions
+  prerequisites: [relatively-independent-joining, ergodic-system]
+  mathlib: none
+- id: compact-extension
+  term:
+    en: compact extension
+    vi: mở rộng compact
+  forms:
+    en: [compact extensions]
+    vi: [các mở rộng compact]
+  home: N16/11-multiple-recurrence/07-fmr-compact-extensions
+  prerequisites: [conditionally-almost-periodic]
+  mathlib: none
+- id: conditionally-almost-periodic
+  term:
+    en: conditionally almost periodic function
+    vi: hàm hầu tuần hoàn có điều kiện
+  forms:
+    en: [conditionally almost periodic functions, conditionally almost periodic]
+    vi: [các hàm hầu tuần hoàn có điều kiện]
+  home: N16/11-multiple-recurrence/07-fmr-compact-extensions
+  prerequisites: [conditional-measures]
+  mathlib: none
+- id: szemeredi-theorem
+  term:
+    en: Szemerédi's theorem
+    vi: định lý Szemerédi
+  forms:
+    en: [theorem of Szemerédi]
+    vi: [định lý của Szemerédi]
+  home: N16/11-multiple-recurrence/08-fmr-dichotomy
+  prerequisites: [upper-banach-density, multiple-recurrence, furstenberg-correspondence]
+  mathlib: none
