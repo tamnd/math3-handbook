@@ -11,7 +11,7 @@ with $i_G(1) = \infty$. For a real number $u \geq -1$ the **ramification group**
 $$ G_u = \{\sigma \in G : i_G(\sigma) \geq u + 1\} . $$ {#eq:lrmg-group}
 :::
 
-If $i \geq -1$ is a whole number, then $G_i$ consists of the $\sigma$ with $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ for all $y \in \mathcal{O}_L$. These are the automorphisms that act trivially on $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$. The numbers $i_G(\sigma)$ are whole, so $G_u = G_i$ for $i - 1 < u \leq i$. The real numbers $u$ give no new groups, but they are useful from @sec:lrmg-herbrand on.
+If $i \geq -1$ is a whole number, then $G_i$ consists of the $\sigma$ with $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ for all $y \in \mathcal{O}_L$. These are the automorphisms that act as the identity on $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$. The numbers $i_G(\sigma)$ are whole, so $G_u = G_i$ for $i - 1 < u \leq i$. The real numbers $u$ give no new groups, but they are useful from @sec:lrmg-herbrand on.
 
 ::: proposition prop:lrmg-lower (First properties)
 1. If $\mathcal{O}_L = \mathcal{O}_K[x]$, then $i_G(\sigma) = v_L(\sigma(x) - x)$ for each $\sigma \in G$.
@@ -29,7 +29,7 @@ If $i \geq -1$ is a whole number, then $G_i$ consists of the $\sigma$ with $\sig
 
 *Part 3.* By part 2 each $G_i$ is closed under products and under conjugation. It is finite, so it is a normal subgroup. Only finitely many $\sigma \neq 1$ exist, and each has a finite $i_G(\sigma)$.
 
-*Part 4.* $\sigma \in G_0$ means that $\sigma(y) \equiv y \pmod \Pi$ for all $y$. So $G_0$ is the kernel of the action on $\ell$. Now let $L_0$ be the field of @cor:lunr-inertia-field. It is the largest unramified extension of $K$ in $L$, so each $\sigma \in G$ maps it to itself. Hence $L_0/K$ is Galois. Its residue field is $\ell$. By @cor:lunr-galois $\ell/k$ is Galois, and $\operatorname{Gal}(L_0/K) \to \operatorname{Gal}(\ell/k)$ is an isomorphism. So $\sigma$ acts trivially on $\ell$ exactly if it is trivial on $L_0$. The order of $\operatorname{Gal}(L/L_0)$ is $[L : L_0] = e$.
+*Part 4.* $\sigma \in G_0$ means that $\sigma(y) \equiv y \pmod \Pi$ for all $y$. So $G_0$ is the kernel of the action on $\ell$. Now let $L_0$ be the field of @cor:lunr-inertia-field. It is the largest unramified extension of $K$ in $L$, so each $\sigma \in G$ maps it to itself. Hence $L_0/K$ is Galois. Its residue field is $\ell$. By @cor:lunr-galois $\ell/k$ is Galois, and $\operatorname{Gal}(L_0/K) \to \operatorname{Gal}(\ell/k)$ is an isomorphism. So $\sigma$ is the identity on $\ell$ exactly if it is the identity on $L_0$. The order of $\operatorname{Gal}(L/L_0)$ is $[L : L_0] = e$.
 
 *Part 5.* The number $i_H(\sigma)$ is defined with the same field $L$ and the same ring $\mathcal{O}_L$. So $i_H(\sigma) = i_G(\sigma)$ for $\sigma \in H$. The residue extension of $L/M$ is separable, because $\ell$ is separable over $k$.
 

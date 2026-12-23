@@ -21,7 +21,7 @@ Let $L = \mathbb{Q}_2(\sqrt2)$ with the basis $1, \sqrt2$. The matrix has the en
 :::
 
 ::: figure fig:ldif-dual {fig=t5-ldif-dual width=0.95}
-The dual of $\mathcal{O}_L$ for $L = \mathbb{Q}_2(\sqrt2)$. The upper row has the levels of $v_L$, with a number of the form $2^i$ or $2^i\sqrt2$ at each level. The dual begins at the level $-3$. The arrows go to the valuation of the largest trace on each level of the lower row. No trace from a level $\geq -3$ has a negative valuation.
+The dual of $\mathcal{O}_L$ for $L = \mathbb{Q}_2(\sqrt2)$. The upper row has the levels of $v_L$, with an element $2^i$ or $2^i\sqrt2$ at each level. The dual begins at the level $-3$. The arrows go to the valuation of the largest trace on each level of the lower row. No trace from a level $\geq -3$ has a negative valuation.
 :::
 
 The figure shows more than the exponent $d$: it gives the trace of each ideal. The next proposition has this fact and two others.

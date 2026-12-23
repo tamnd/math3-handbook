@@ -29,7 +29,7 @@ The constant term $m(m^{p - 1} - 1)$ is divisible by $p$ and not by $p^2$. All o
 *The sign.* The field has one real embedding and $\frac{p - 1}2$ pairs of complex ones. By @prop:nrmd-sign the sign is $(-1)^{\frac{p - 1}2}$.
 :::
 
-For $p = 3$ the theorem is @prop:nrmd-pure-cubic. There the case $s = 1$ is the case $m \equiv \pm1 \pmod 9$, and this is the condition $m^2 \equiv 1 \pmod 9$.
+For $p = 3$ the theorem is @prop:nrmd-pure-cubic. There the case $s = 1$ is the case $m \equiv \pm1 \pmod 9$, and this is the condition $m^2 \equiv 1 \pmod 9$. @fig:ldif-pure shows the exponents for small $m$.
 
 ::: figure fig:ldif-pure {fig=t5-ldif-pure width=0.95}
 The exponent of $3$ in the discriminant of $\mathbb{Q}(\sqrt[3]m)$ for the cube-free $m$ from $2$ to $60$. It is $5$ if $3$ divides $m$, it is $1$ for $m \equiv \pm1 \pmod 9$, and it is $3$ for all other $m$. The hollow points are those with the exponent $1$. The pattern has the period $9$, except for the gaps at the multiples of $8$ and of $27$.

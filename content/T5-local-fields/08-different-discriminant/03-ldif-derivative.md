@@ -29,7 +29,7 @@ Let $L = \mathbb{Q}_3(\zeta)$ with $\zeta$ of order $9$. By @thm:lunr-cyclotomic
 $$ g'(\zeta) = 6\zeta^5 + 3\zeta^2 = 3\zeta^2(2\zeta^3 + 1) . $$
 Here $(2\zeta^3 + 1)^2 = 4\zeta^6 + 4\zeta^3 + 1 = -3$. Since $v_L(3) = 6$, we get $d(L/\mathbb{Q}_3) = 6 + 3 = 9$, and $\mathfrak{d}_{L/\mathbb{Q}_3} = 3^9\mathbb{Z}_3$.
 
-The distances give the same number. For $a = 2, 5, 8$ the difference $\zeta - \zeta^a$ has the valuation $1$, and for $a = 4, 7$ it has the valuation $3$ (@ex:lrmg-zeta-nine). The sum is $1 + 1 + 1 + 3 + 3 = 9$.
+The distances give the same number. For $a = 2, 5, 8$ the difference $\zeta - \zeta^a$ has the valuation $1$, and for $a = 4, 7$ it has the valuation $3$ (@ex:lrmg-zeta-nine, @fig:ldif-derivative). The sum is $1 + 1 + 1 + 3 + 3 = 9$.
 :::
 
 ::: figure fig:ldif-derivative {fig=t5-ldif-derivative width=0.95}

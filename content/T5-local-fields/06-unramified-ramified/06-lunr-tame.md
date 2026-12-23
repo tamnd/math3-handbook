@@ -49,7 +49,7 @@ $$ \varphi\tau\varphi^{-1} = \tau^q . $$ {#eq:lunr-tame-relation}
 :::
 
 ::: proof
-*Part 1.* An element $\sigma \in I$ fixes $L_0$, and $L_0$ has the residue field $\ell$. So $\sigma$ acts trivially on $\ell$, and $\frac{\sigma(u)}u$ has the class $1$ for each unit $u$ of $L$. If we replace $\Pi$ by $u\Pi$, the class does not change. For $\sigma, \sigma' \in I$ we have
+*Part 1.* An element $\sigma \in I$ fixes $L_0$, and $L_0$ has the residue field $\ell$. So $\sigma$ acts as the identity on $\ell$, and $\frac{\sigma(u)}u$ has the class $1$ for each unit $u$ of $L$. If we replace $\Pi$ by $u\Pi$, the class does not change. For $\sigma, \sigma' \in I$ we have
 $$ \frac{\sigma\sigma'(\Pi)}\Pi = \frac{\sigma(\sigma'(\Pi))}{\sigma'(\Pi)} \cdot \frac{\sigma'(\Pi)}\Pi , $$
 and $\sigma'(\Pi)$ is a uniformizer too. So $\theta$ is a homomorphism.
 
