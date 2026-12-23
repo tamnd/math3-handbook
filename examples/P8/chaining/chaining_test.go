@@ -285,3 +285,40 @@ func TestThousandFunctions(t *testing.T) {
 	}
 	near(t, "union bound", math.Sqrt(math.Log(2000)/20_000), 0.0195, 0.00005)
 }
+
+// The numbers of the solutions.
+func TestSolutions(t *testing.T) {
+	log2 := math.Log(2)
+	if n := int(math.Floor(4.90*4.90/(2*log2))) + 1; n != 18 || 1<<18+1 != 262_145 {
+		t.Errorf("grid of the first answer: m = %d", n)
+	}
+	near(t, "exception 0.001", math.Sqrt(math.Log(2000)), 2.757, 0.0005)
+	near(t, "root of log 2", math.Sqrt(log2), 0.833, 0.0005)
+	near(t, "distance", math.Hypot(1, GapLength(2)), 1.261, 0.0005)
+	near(t, "two points of 10.8", GapIntegral(2), 1.050, 0.0005)
+	near(t, "entropy sum", 2*math.Sqrt(log2)+math.Sqrt(math.Log(3)), 2.713, 0.0005)
+	near(t, "mean for two points", 1/math.Sqrt(2*math.Pi), 0.399, 0.0005)
+	near(t, "short bound", 2*math.Sqrt2*math.Sqrt(log2), 2.355, 0.0005)
+	near(t, "long bound", 4*math.Sqrt2*math.Sqrt(log2), 4.71, 0.005)
+	near(t, "ratio", 2*math.Sqrt2*math.Sqrt(log2)*math.Sqrt(2*math.Pi), 5.9, 0.05)
+	for n := 2; n < 100; n++ {
+		if math.Sqrt((math.Log(3*float64(n))+1)/float64(n)) > 1.2 {
+			t.Errorf("n = %d: volume part is above 1.2", n)
+		}
+	}
+	if 2/math.Sqrt(log2) > 2.41 || 1.2*2.41 > 3 || math.Sqrt(math.Pi/2) > 1.26 {
+		t.Error("a constant of the solutions is too small")
+	}
+	r := math.Cbrt(3 / (8 * math.Pi))
+	near(t, "radius", r, 0.492, 0.0005)
+	if r/2 < 0.24 || math.Sqrt(log2/8)/2 < 0.147 {
+		t.Error("a constant of the solutions is too large")
+	}
+	for _, row := range []struct {
+		n              int
+		mean, integral float64
+	}{{100, 1.287, 1.852}, {10_000, 1.419, 2.169}, {100_000, 1.444, 2.274}} {
+		near(t, "mean", GapMean(row.n), row.mean, 0.0006)
+		near(t, "integral", GapIntegral(row.n), row.integral, 0.0006)
+	}
+}

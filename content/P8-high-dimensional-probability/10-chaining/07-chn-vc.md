@@ -26,7 +26,7 @@ The processes $(Y_A)$ and $(-Y_A)$ have the same law, $\mathbb{E} Y_B = 0$ and $
 The hypothesis $d \ge 1$ is needed. A class with one set $A$ has the dimension $0$, but its mean error is not $0$ for $0 < P(A) < 1$. By @exr:vcu-lower no better order than $\sqrt{d/N}$ is possible for $d \ge 2$ and $N \ge d$.
 
 ::: example ex:chn-vc-half-lines (Half-lines and half-planes)
-For the half-lines $(-\infty, t]$ we have $d = 1$, and the theorem gives the order $1/\sqrt N$. This is the rate of the theorem of Dvoretzky, Kiefer and Wolfowitz, whose sharp form gives the bound $\sqrt{\pi/(2N)} = 1.25/\sqrt N$ (@eq:vcu-dkw-mean). For half-planes $d = 3$ and the bound is $83.1/\sqrt N$. The bound of @ex:vcu-ten-thousand with a logarithm is $12.4/\sqrt N$ for $N = 10{,}000$, so it is better there. The gain of chaining is in the order: the factor of $1/\sqrt N$ no longer grows with $N$.
+For the half-lines $(-\infty, t]$ we have $d = 1$, and the theorem gives the order $1/\sqrt N$. This is the rate of the theorem of Dvoretzky, Kiefer and Wolfowitz, whose sharp form gives the bound $\sqrt{\pi/(2N)} = 1.25/\sqrt N$ (@eq:vcu-dkw-mean). For half-planes $d = 3$ and the bound is $83.1/\sqrt N$. The bound of @ex:vcu-ten-thousand with a logarithm is $12.4/\sqrt N$ for $N = 10{,}000$, so it is better there. With chaining the factor of $1/\sqrt N$ no longer grows with $N$.
 :::
 
 ::: check chk:chn-vc

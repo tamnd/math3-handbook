@@ -2,16 +2,16 @@
 title: The tail of the supremum
 ---
 
-The mean of a supremum says little about one path. But each link of the chain has a sub-Gaussian tail, and we can use the union bound for the tails in place of the means.
+Each link of the chain has a sub-Gaussian tail. So we can use the union bound for the tails in place of the means.
 
 ::: theorem thm:chn-tails (Tail of the supremum) {lean="none: it rests on chaining, which Mathlib does not have"}
 Let $(X_t)_{t \in T}$ be a separable process with sub-Gaussian increments for $d$ with the constant $K$, and let $I = \int_0^\infty \sqrt{\log N(T, d, \varepsilon)} \, d\varepsilon$ be finite. Then for each $u \ge 0$, with an exception of probability at most $2 e^{-u^2}$,
 $$ \sup_{s, t \in T} \lvert X_s - X_t \rvert \le 19 K \big( I + u \, \Delta(T) \big) . $$ {#eq:chn-tails}
 :::
 
-The process need not be centred, because only its increments occur. The number $u$ stands only beside the diameter: a large deviation of the supremum comes from the few long links, and the many short links add nothing of this size.
+The process need not be centred, because only its increments occur. The number $u$ stands only beside the diameter: a large deviation comes from the few long links.
 
-The idea of the proof is a choice. At the level $k$ we allow links that are larger than normal by a factor $x_k$. Then the probability of an exception at this level is about $N_k e^{-x_k^2}$. The factor $x_k$ must be large enough that the sum of these probabilities is at most $2 e^{-u^2}$, and small enough that $\sum_k \varepsilon_k x_k$ is still of the order of the integral.
+The idea: at the level $k$ we allow links that are larger than normal by a factor $x_k$. The factor $x_k$ must be large enough that the sum of these probabilities is at most $2 e^{-u^2}$, and small enough that $\sum_k \varepsilon_k x_k$ is still of the order of the integral.
 
 ::: proof
 Let $\Delta = \Delta(T)$. It is finite, because $I$ is. If $\Delta = 0$, then all variables of a countable separating set are equal almost surely, and the supremum is $0$. So let $\Delta > 0$, and take the nets $T_k$, the numbers $\varepsilon_k$ and $N_k$ and the parents $\pi_k$ from the proof of @thm:chn-dudley.
@@ -36,10 +36,10 @@ and for any fixed $t_0$ the mean of $\sup_t \lvert X_t \rvert$ is at most $\math
 ::: example ex:chn-matrix-tail (The norm of a random matrix)
 For the process $X_{x,y} = \langle Ax, y \rangle$ of @ex:chn-processes the integral is at most $C \sqrt{m + n}$ and the diameter is $4$. Since $X_{-x,y} = -X_{x,y}$, the largest difference is $2 \lVert A \rVert$. So with an exception of at most $2 e^{-u^2}$
 $$ \lVert A \rVert \le C K ( \sqrt m + \sqrt n + u ) . $$
-This is @thm:rmn-upper again, now without a special argument for matrices. For $u = \sqrt n$ the exception has a probability of at most $2 e^{-n}$, and the bound is still of the order $\sqrt m + \sqrt n$.
+This is @thm:rmn-upper again, now without a special argument for matrices.
 :::
 
-For a Gaussian process @thm:lsi-herbst gives a sharper tail around the mean. If $T$ is finite, then $X_t = \langle g, a_t \rangle$ in law with vectors $a_t$, and $g \mapsto \max_t \langle g, a_t \rangle$ is Lipschitz with the constant $\sigma = \max_t \lvert a_t \rvert$. So $\mathbb{P}(\max_t X_t \ge \mathbb{E} \max_t X_t + \sqrt2 \, \sigma u) \le e^{-u^2}$. Chaining gives a worse constant, but it needs no Gaussian law.
+For a Gaussian process on a finite $T$ @thm:lsi-herbst gives a sharper tail around the mean: $\mathbb{P}(\max_t X_t \ge \mathbb{E} \max_t X_t + \sqrt2 \, \sigma u) \le e^{-u^2}$ with $\sigma = \max_t \lVert X_t \rVert_{L^2}$. Chaining gives a worse constant, but it needs no Gaussian law.
 
 ::: check chk:chn-tails
 1. For which $u$ is the exception in @eq:chn-tails at most $0.001$?

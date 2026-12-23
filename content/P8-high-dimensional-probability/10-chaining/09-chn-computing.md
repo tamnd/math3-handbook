@@ -2,7 +2,7 @@
 title: Computing the entropy sum
 ---
 
-For a finite set of $V$ points the exact covering numbers are hard to find, because there are many possible sets of centres. A greedy choice gives good nets for all radii in one run: always add the point that is farthest from the points before it.
+For a finite set the exact covering numbers are hard to find. A greedy choice gives good nets for all radii in one run: always add the point that is farthest from the points before it.
 
 ::: algorithm alg:chn-dudley (Entropy sum by greedy nets)
 1. given points $t_1, \ldots, t_V$ with a distance $d$
@@ -52,20 +52,9 @@ func Nets(points [][]float64) (order []int, radii []float64) {
         }
     }
 }
-
-// EntropySum returns the integral of sqrt(log G(e)) over e > 0, where G(e) is
-// the least number of points in the greedy order that form an e-net.
-func EntropySum(radii []float64) float64 {
-    s := 0.0
-    for j := 1; j < len(radii); j++ {
-        s += (radii[j-1] - radii[j]) * math.Sqrt(math.Log(float64(j+1)))
-    }
-    return s
-}
-
 ```
 
-@alg:gcp-width estimates the width of the same set from samples. The table has one run with $200$ standard Gaussian points in $\mathbb{R}^n$ and $10{,}000$ samples of $g$ for each $n$.
+@alg:gcp-width estimates the width of the same set from samples. The table is for $200$ standard Gaussian points in $\mathbb{R}^n$ and $10{,}000$ samples of $g$.
 
 | $n$ | Entropy sum $Q$ | Bound $4 \sqrt 2 \, Q$ | Estimate of $w(T)$ |
 |---|---|---|---|
@@ -73,7 +62,7 @@ func EntropySum(radii []float64) float64 {
 | $5$ | $8.53$ | $48.2$ | $5.64$ |
 | $20$ | $18.15$ | $102.7$ | $12.46$ |
 
-In all three cases $w(T)$ is between $Q/2$ and $Q$, although the theorem allows a factor of $5.7$. For such sets the sum without its constant is a good first estimate.
+In all three cases $w(T)$ is between $Q/2$ and $Q$, although the theorem allows a factor of $5.7$.
 
 ::: check chk:chn-computing
 1. Run @alg:chn-dudley by hand for the points $0, 1, 3$ on the line, with $c_1 = 0$.

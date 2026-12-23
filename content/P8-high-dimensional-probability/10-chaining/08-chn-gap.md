@@ -20,7 +20,7 @@ The integral of this probability over $u > 0$ is at most $2 + \frac{\pi^2}{6} \i
 *The integral.* Put $a_k = 1/\sqrt{1 + \log k}$. For $j \ne k$ we have $d(j, k) = \sqrt{a_j^2 + a_k^2} > a_k$. So for $\varepsilon \le a_k$ the point $k$ is in no ball of radius $\varepsilon$ around another point, and it must be a centre itself. Hence $N(\mathbb{N}, d, \varepsilon)$ is at least the number of $k$ with $a_k \ge \varepsilon$, that is, with $k \le e^{\varepsilon^{-2} - 1}$. For $\varepsilon \le \frac12$ this gives $\log N(\mathbb{N}, d, \varepsilon) \ge \varepsilon^{-2} - 1 - \log 2 \ge \frac12 \varepsilon^{-2}$, and the integral of $\frac{1}{\sqrt 2 \, \varepsilon}$ over $(0, \frac12)$ is infinite.
 :::
 
-The union bound for all points at once is good here, because it can give a small variance a large deviation. A chain cannot do this. At the scale $\varepsilon$ it treats all points with $a_k \approx \varepsilon$ in the same way, and it pays for each scale again.
+The union bound for all points at once is good here, because it can give a small variance a large deviation. At the scale $\varepsilon$ a chain treats all points with $a_k \approx \varepsilon$ in the same way, and it pays for each scale again.
 
 ::: figure fig:chn-gap {fig=p8-chn-gap width=1.0 panels=2}
 (a) The points $t_1$, $t_2$ and $t_3$ on the axes of $\mathbb{R}^3$. (b) For the first $n$ points: the entropy integral (upper dots) and the mean of the supremum (lower dots). The axis of $n$ is logarithmic.
@@ -35,7 +35,7 @@ For the first $n$ points both numbers are finite, and they can be computed (@exr
 | $10^3$ | $1.376$ | $2.037$ |
 | $10^6$ | $1.460$ | $2.360$ |
 
-The means stay bounded, and the integral grows without end, but only like $\log \log n$: the bound $\frac{1}{\sqrt2 \, \varepsilon}$ holds for $\varepsilon \ge a_n$. At $n = 10^6$ the integral is still less than twice the mean, so a table cannot show that it has no limit.
+The means stay bounded, and the integral grows without end, but only like $\log \log n$: the bound $\frac{1}{\sqrt2 \, \varepsilon}$ holds for $\varepsilon \ge a_n$.
 :::
 
 ## Sets in $\mathbb{R}^n$
@@ -48,7 +48,7 @@ But the entropy integral of $\mathcal{E}$ is at least $c \log n$ (@exr:chn-ellip
 The ellipse with the half-axes $1$ and $1/\sqrt2$, with nets for the radii $\frac12$ (a) and $\frac14$ (b). The circles have the radius of the net.
 :::
 
-The loss is never much larger. All scales together cost at most a factor $\log n$ more than the best scale.
+The loss is never much larger.
 
 ::: proposition prop:chn-two-sided (Dudley and Sudakov together) {lean="none: it rests on thm:chn-dudley and thm:gcp-sudakov"}
 Let $n \ge 2$, let $T \subset \mathbb{R}^n$ be nonempty and bounded, and put $S = \sup_{\varepsilon > 0} \varepsilon \sqrt{\log N(T, \varepsilon)}$. There are universal constants $c, C > 0$ with
@@ -57,7 +57,7 @@ $$ c \, S \le w(T) \le C \, S \log n . $$ {#eq:chn-two-sided}
 
 The left inequality is @thm:gcp-sudakov. For the right one, the scales between $\Delta(T)/n$ and $\Delta(T)$ give $S \int d\varepsilon/\varepsilon = S \log n$. Below $\Delta(T)/n$ the volume bound of @prop:rmn-volume is enough. The proof is @exr:chn-two-sided.
 
-To close the gap, the nets must be finer where the set is large and coarser where it is thin. Chapter 12 does this with sequences of partitions, and it finds a number that is equal to $w(T)$ up to a constant.
+To close the gap, the nets must be finer where the set is large and coarser where it is thin. Chapter 12 does this and finds $w(T)$ up to a constant factor.
 
 ::: check chk:chn-gap
 1. Find the entropy integral for the set of the two points $t_1$ and $t_2$.

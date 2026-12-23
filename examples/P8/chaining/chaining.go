@@ -56,6 +56,8 @@ func Nets(points [][]float64) (order []int, radii []float64) {
 	}
 }
 
+// endregion
+
 // EntropySum returns the integral of sqrt(log G(e)) over e > 0, where G(e) is
 // the least number of points in the greedy order that form an e-net.
 func EntropySum(radii []float64) float64 {
@@ -65,8 +67,6 @@ func EntropySum(radii []float64) float64 {
 	}
 	return s
 }
-
-// endregion
 
 // SupMean estimates the mean of the maximum of <g, t> over the points t from
 // the given number of draws of g. It returns the estimate and its standard

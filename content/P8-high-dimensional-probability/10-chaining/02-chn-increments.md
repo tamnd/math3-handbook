@@ -10,7 +10,7 @@ $$ \lVert X_s - X_t \rVert_{\psi_2} \le K \, d(s, t) \qquad (s, t \in T) . $$ {#
 The process is *centred* if each $X_t$ is integrable with $\mathbb{E} X_t = 0$.
 :::
 
-A change of the distance by a factor changes $K$, so we could always take $K = 1$. But often $d$ is given, for example as the distance of $\mathbb{R}^n$. If $d(s, t) = 0$, then $X_s = X_t$ almost surely.
+If $d(s, t) = 0$, then $X_s = X_t$ almost surely.
 
 Let the process be centred, and consider $M$ pairs $(s_i, t_i)$ with distances of at most $r$. We call them *links* of length at most $r$. By @thm:sgv-equivalence $\mathbb{E} e^{\lambda(X_{s_i} - X_{t_i})} \le e^{K^2 r^2 \lambda^2}$ for all $\lambda$, and @prop:sgv-maximum with $\sigma = \sqrt2 \, K r$ gives
 $$ \mathbb{E} \max_{i \le M} ( X_{s_i} - X_{t_i} ) \le 2 K r \sqrt{\log M} . $$ {#eq:chn-links}
@@ -36,13 +36,11 @@ $$ \lVert X_{x,y} - X_{x',y'} \rVert_{\psi_2} \le \frac{4K}{\sqrt3} \Big( \sum_{
 because $y_i x_j - y_i' x_j' = y_i (x_j - x_j') + (y_i - y_i') x_j'$ and the vectors have the length $1$.
 :::
 
-In the last two examples the index is a function or a pair of vectors. This makes no difference to the method: it needs only a set with a distance.
-
 ## The supremum of uncountably many variables
 
 For an infinite $T$ we use the rule of Section 8.1: for a centred process
 $$ \mathbb{E} \sup_{t \in T} X_t = \sup \big\{ \mathbb{E} \max_{t \in F} X_t : F \subseteq T \text{ finite and nonempty} \big\} \in [0, \infty] . $$ {#eq:chn-sup-finite}
-This number depends only on the laws of finitely many of the variables. Is it the mean of the supremum of the paths? Not always.
+Is it the mean of the supremum of the paths? Not always.
 
 ::: example ex:chn-bad-version (A process that jumps at one random time)
 Let $U$ be uniform on $[0, 1]$. For $t \in [0, 1]$ let $X_t = 0$, and let $Y_t = 1$ if $U = t$ and $Y_t = 0$ otherwise. For each fixed $t$ we have $Y_t = X_t$ almost surely. So both processes satisfy @eq:chn-increments with every $K$, and the number @eq:chn-sup-finite is $0$ for both. But $\sup_t Y_t = 1$ for every $\omega$.
@@ -56,7 +54,7 @@ and the right side is a random variable. The process $(Y_t)$ of the example is n
 Let $T$ have a countable dense subset $D$, and let $(X_t)_{t \in T}$ be continuous in probability: $X_{s_k} \to X_t$ in probability if $s_k \to t$. Then there is a version $(\tilde X_t)$ with values in $[-\infty, \infty]$ that is separable with the separating set $D$. If the process is centred with sub-Gaussian increments, then $\mathbb{E} \sup_{t \in T} \tilde X_t$ is the number in @eq:chn-sup-finite.
 :::
 
-A process with sub-Gaussian increments is continuous in probability, because $\mathbb{P}(\lvert X_s - X_t \rvert \ge u) \le 2 e^{-u^2/(K d(s,t))^2}$. The idea of the proof: with probability $1$ the number $X_t$ is a limit of values $X_{s_k}$ with $s_k \in D$. On the event of probability $0$ where it is not, we replace $X_t$ by such a limit, which may be infinite. The details are @exr:chn-separable. The section on continuity gives a condition for finite and continuous paths.
+A process with sub-Gaussian increments is continuous in probability, because $\mathbb{P}(\lvert X_s - X_t \rvert \ge u) \le 2 e^{-u^2/(K d(s,t))^2}$. The idea of the proof: almost surely $X_t$ is a limit of values $X_{s_k}$ with $s_k \in D$. Where it is not, we replace $X_t$ by such a limit, which may be infinite (@exr:chn-separable).
 
 From now on $\sup_{t \in T} X_t$ means the supremum of a separable version, or the supremum over $D$, which is the same. For $\langle g, t \rangle$ and for sums of signs with $T \subset \mathbb{R}^n$ it is the usual supremum, since these paths are continuous.
 

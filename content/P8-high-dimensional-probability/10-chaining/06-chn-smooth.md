@@ -2,7 +2,7 @@
 title: Classes of smooth functions
 ---
 
-We take a sample $\xi_1, \ldots, \xi_N$ with the law $P$ on $[0, 1]$ and use it to estimate the integral $Pf$ by $P_N f$. For one function with values in $[0, 1]$ the mean error is at most $\frac{1}{2\sqrt N}$. Can one sample serve all smooth functions at the same time? By @ex:chn-processes the scaled errors $\sqrt N (P_N f - Pf)$ satisfy @eq:chn-exponential for the distance $\lVert f - h \rVert_\infty$. So we have to count functions.
+We estimate the integral $Pf$ by the mean $P_N f$ over a sample $\xi_1, \ldots, \xi_N$ with the law $P$ on $[0, 1]$. For one function with values in $[0, 1]$ the mean error is at most $\frac{1}{2\sqrt N}$. Can one sample serve all smooth functions at the same time? By @ex:chn-processes the scaled errors $\sqrt N (P_N f - Pf)$ satisfy @eq:chn-exponential for the distance $\lVert f - h \rVert_\infty$.
 
 A function is $L$-Lipschitz if $\lvert f(x) - f(y) \rvert \le L \lvert x - y \rvert$ for all $x$ and $y$.
 
@@ -11,7 +11,7 @@ Let $\mathcal{F}$ be the class of the $1$-Lipschitz functions $f : [0, 1] \to [0
 $$ \log N(\mathcal{F}, \lVert \cdot \rVert_\infty, \varepsilon) \le \frac6\varepsilon \quad (\varepsilon > 0) , \qquad \log N(\mathcal{F}, \lVert \cdot \rVert_\infty, \varepsilon) \ge \frac{\log 2}{8 \varepsilon} \quad \big( 0 < \varepsilon \le \tfrac14 \big) . $$ {#eq:chn-lipschitz-entropy}
 :::
 
-The idea: on a grid with step $h$ a Lipschitz function moves by at most $h$ from one grid point to the next. If we round its values to multiples of $h$, then only three steps are possible (@fig:chn-lipschitz). So the number of rounded paths is exponential in $1/h$ and not larger.
+The idea: on a grid with step $h$ a Lipschitz function moves by at most $h$ from one grid point to the next. If we round its values to multiples of $h$, then only three steps are possible (@fig:chn-lipschitz).
 
 ::: figure fig:chn-lipschitz {fig=p8-chn-lipschitz width=0.9 panels=2}
 (a) A $1$-Lipschitz function (thin) and its rounded path (thick) on the grid with step $\frac18$. (b) The three possible steps from each grid value. There are $40{,}503$ such paths on this grid.
@@ -37,7 +37,7 @@ The process $X_f = \sqrt N (P_N f - Pf)$ is centred and satisfies @eq:chn-expone
 $$ \mathbb{E} \sup_{f \in \mathcal{F}} X_f \le 4 \sqrt 2 \int_0^{1/2} \sqrt{\frac6\varepsilon} \, d\varepsilon = 4 \sqrt 2 \cdot \sqrt 6 \cdot \sqrt 2 = 8 \sqrt 6 < 20 . $$
 :::
 
-The number of functions does not occur in the bound. In dimension $1$ we can compare it with an exact formula. For $f(x) = f(0) + \int_0^1 f'(t) \mathbf{1}\{t < x\} \, dt$ and the distribution functions $F$ of $P$ and $F_N$ of $P_N$ we get $P_N f - Pf = -\int_0^1 f'(t) ( F_N(t) - F(t) ) \, dt$. With the best choice $f' = \pm 1$
+In dimension $1$ we can compare the bound with an exact formula. For $f(x) = f(0) + \int_0^1 f'(t) \mathbf{1}\{t < x\} \, dt$ and the distribution functions $F$ of $P$ and $F_N$ of $P_N$ we get $P_N f - Pf = -\int_0^1 f'(t) ( F_N(t) - F(t) ) \, dt$. With the best choice $f' = \pm 1$
 $$ \sup_f \lvert P_N f - Pf \rvert = \int_0^1 \lvert F_N(t) - F(t) \rvert \, dt \qquad (L = 1) . $$ {#eq:chn-kantorovich}
 Its mean is at most $\frac{1}{2\sqrt N}$, because $F_N(t)$ is the mean of $N$ indicators. So the order of the theorem is right, and its constant is forty times too large. @fig:chn-rates shows the error for the uniform law.
 
@@ -51,7 +51,7 @@ We draw $N = 10{,}000$ uniform points once and use them for $1{,}000$ random zig
 
 ## Higher dimensions
 
-On the cube $[0, 1]^n$ with the Euclidean distance there are more Lipschitz functions. We fix the value at one point. Then the same rounding on a grid with about $\varepsilon^{-n}$ cells gives
+On the cube $[0, 1]^n$ the same rounding with about $\varepsilon^{-n}$ cells gives
 $$ \log N(\mathcal{F}_n, \lVert \cdot \rVert_\infty, \varepsilon) \le C_n \varepsilon^{-n} \qquad (0 < \varepsilon \le \sqrt n) $$ {#eq:chn-cube-entropy}
 for the class $\mathcal{F}_n$ of the $1$-Lipschitz functions $f$ with $f(0) = 0$. For $n \ge 2$ the integral of $\varepsilon^{-n/2}$ at $0$ is infinite. But the chain need not go to the end. If it stops at a net of radius $a$, then the last step costs at most $2a$ in the error $P_N f - Pf$, because $\lvert P_N f - P_N h \rvert \le \lVert f - h \rVert_\infty$. So
 $$ \mathbb{E} \sup_{f \in \mathcal{F}_n} ( P_N f - Pf ) \le 2a + \frac{4 \sqrt 2}{\sqrt N} \int_{a/4}^{\sqrt n} \sqrt{C_n \varepsilon^{-n}} \, d\varepsilon . $$ {#eq:chn-truncated}
@@ -63,7 +63,7 @@ Let $P$ be a law on $[0, 1]^n$, and let $E_N$ be the mean of the largest $\lvert
 2. If $n \ge 3$, then $E_N \le C_n N^{-1/n}$ for $N \ge 1$. For the uniform law also $E_N \ge c_n N^{-1/n}$.
 :::
 
-Part 1 is @eq:chn-truncated with $a = 1/\sqrt N$, and part 2 with $a = N^{-1/n}$. @exr:chn-cube has the details for $n = 3$. For the lower bound take the function $f(x) = \min_i \lvert x - \xi_i \rvert$. Its mean over the sample is $0$, but most points of the cube are at a distance of about $N^{-1/n}$ from the sample. In dimension $2$ the exact order for the uniform law is $\sqrt{(\log N)/N}$, by the theorem of Miklós Ajtai, János Komlós and Gábor Tusnády on matchings [@ajtai1984]. So there the entropy integral loses a factor $\sqrt{\log N}$.
+Part 1 is @eq:chn-truncated with $a = 1/\sqrt N$, and part 2 with $a = N^{-1/n}$. @exr:chn-cube has the details for $n = 3$. For the lower bound take the function $f(x) = \min_i \lvert x - \xi_i \rvert$. Its mean over the sample is $0$, but most points of the cube are at a distance of about $N^{-1/n}$ from the sample. In dimension $2$ the exact order for the uniform law is $\sqrt{(\log N)/N}$, by the theorem of Miklós Ajtai, János Komlós and Gábor Tusnády on matchings [@ajtai1984].
 
 ::: check chk:chn-smooth
 1. Let $P$ be the law with $P(\{0\}) = P(\{1\}) = \frac12$. Compute @eq:chn-kantorovich in terms of the number of points at $0$.

@@ -2,7 +2,7 @@
 title: Continuous paths
 ---
 
-A process with sub-Gaussian increments has close values at close points, for each pair of points with a high probability. Are the paths continuous? The finite entropy integral is enough. Its tail near $0$ even bounds the [[modulus-of-continuity|modulus of continuity]].
+A finite entropy integral also gives continuous paths. Its part near $0$ bounds the [[modulus-of-continuity|modulus of continuity]].
 
 ::: theorem thm:chn-continuity (Continuous version and its modulus) {lean="none: Mathlib has no entropy condition for a continuous version"}
 Let $(X_t)_{t \in T}$ be a centred process with sub-Gaussian increments for $d$ with the constant $K$, and let $\int_0^\infty \sqrt{\log N(T, d, \varepsilon)} \, d\varepsilon$ be finite.
@@ -48,7 +48,7 @@ By @eq:chn-modulus with the factor $26$ the mean of the supremum over $\lvert s 
 *Lower bound.* Let $m = \lfloor 1/\delta \rfloor \ge 1$. The increments over the intervals $[(i-1)\delta, i \delta]$, $i \le m$, are $\sqrt\delta \, g_i$ with independent standard Gaussian variables $g_i$. By @prop:sgv-gaussian-maximum there is a constant $c_1 > 0$ with $\mathbb{E} \max_{i \le m} \lvert g_i \rvert \ge c_1 \sqrt{\log(em)}$ for all $m \ge 1$. Since $m \ge 1/(2\delta)$ and $\log(e/\delta) \ge 1$, we have $\log(em) \ge \log(e/\delta) - \log 2 \ge (1 - \log 2) \log(e/\delta)$.
 :::
 
-For small $\delta$ the number $\log(e/\delta)$ is nearly $\log(1/\delta)$. @fig:chn-modulus shows the order for one path.
+@fig:chn-modulus shows the order for one path.
 
 ::: figure fig:chn-modulus {fig=p8-chn-modulus width=0.95 panels=2}
 (a) A path of Brownian motion on $[0, 1]$. (b) The largest $\lvert B_s - B_t \rvert$ with $\lvert s - t \rvert \le \delta$ for this path (dots), against $\delta$. The solid curve is $\sqrt{2 \delta \log(1/\delta)}$ and the dashed curve is $\sqrt\delta$. Both axes are logarithmic.
@@ -59,16 +59,14 @@ For small $\delta$ the number $\log(e/\delta)$ is nearly $\log(1/\delta)$. @fig:
 ::: example ex:chn-cosines (Coefficients $1/k$)
 Let $g_1, g_2, \ldots$ be independent standard Gaussian variables, and for $t \in [0, 2\pi]$ let
 $$ X_t = \sum_{k=1}^\infty \frac{g_k}{k} \cos kt . $$
-For each $t$ the series converges in $L^2$, and $(X_t)$ is a centred Gaussian process. But $\sum \frac1k \lvert g_k \rvert = \infty$ almost surely, so it is not evident that the paths are continuous. For $h = \lvert s - t \rvert$ we have $\lvert \cos ks - \cos kt \rvert \le 2 \lvert \sin(kh/2) \rvert$, and therefore
+For each $t$ the series converges in $L^2$, and $(X_t)$ is a centred Gaussian process. But $\sum \frac1k \lvert g_k \rvert = \infty$ almost surely, so we need an argument for continuous paths. For $h = \lvert s - t \rvert$ we have $\lvert \cos ks - \cos kt \rvert \le 2 \lvert \sin(kh/2) \rvert$, and therefore
 $$ d(s, t)^2 \le \sum_{k=1}^\infty \frac{4 \sin^2(kh/2)}{k^2} = \sum_{k=1}^\infty \frac{2 (1 - \cos kh)}{k^2} = \pi h - \frac{h^2}{2} \le \pi h . $$
 The last sum is the Fourier series of a parabola. So $N([0, 2\pi], d, \varepsilon) \le \pi^2/\varepsilon^2 + 1$, the entropy integral is finite, and the process has a version with continuous paths. By @eq:chn-modulus its increments over a distance $h$ are at most of the order $\sqrt{h \log(1/h)}$, as for Brownian motion. @exr:chn-cosines treats other coefficients.
 :::
 
 ## Moments in place of tails {#sec:chn-p4-link link=P4}
 
-P4 proves continuity from moments: if $\mathbb{E} \lvert X_s - X_t \rvert^p \le C \lvert s - t \rvert^{1+b}$ with $b > 0$, then there is a continuous version (@thm:bmc-kolmogorov-chentsov, with $\alpha = p$ and $\beta = b$). For $1 + b \le p$ this is also chaining on $[0, 1]$. Put $d(s, t) = \lvert s - t \rvert^{(1+b)/p}$. The maximum of $M$ variables with $p$-th moments of at most $r^p$ has a mean of at most $M^{1/p} r$. So $\sqrt{\log N}$ is replaced by $N^{1/p}$. The covering numbers have the order $\varepsilon^{-p/(1+b)}$, and the integral of $\varepsilon^{-1/(1+b)}$ over $(0, 1)$ is finite because $b > 0$. @exr:chn-moments has the details.
-
-For Brownian motion the moments give Hölder orders below $\frac12$, and the sub-Gaussian tails give the order $\sqrt{\delta \log(1/\delta)}$. P4 also has the exact constant: by @thm:bpth-levy-modulus the ratio of the modulus and $\sqrt{2\delta \log(1/\delta)}$ tends to $1$ almost surely.
+P4 proves continuity from moments: if $\mathbb{E} \lvert X_s - X_t \rvert^p \le C \lvert s - t \rvert^{1+b}$ with $b > 0$, then there is a continuous version (@thm:bmc-kolmogorov-chentsov, with $\alpha = p$ and $\beta = b$). For $1 + b \le p$ this is also chaining on $[0, 1]$. Put $d(s, t) = \lvert s - t \rvert^{(1+b)/p}$. The maximum of $M$ variables with $p$-th moments of at most $r^p$ has a mean of at most $M^{1/p} r$. So $\sqrt{\log N}$ is replaced by $N^{1/p}$. The covering numbers have the order $\varepsilon^{-p/(1+b)}$, and the integral of $\varepsilon^{-1/(1+b)}$ over $(0, 1)$ is finite because $b > 0$. @exr:chn-moments has the details. For Brownian motion the moments give only Hölder orders below $\frac12$. P4 also has the exact constant for @eq:chn-brownian-modulus: by @thm:bpth-levy-modulus the ratio of the modulus and $\sqrt{2\delta \log(1/\delta)}$ tends to $1$ almost surely.
 
 ::: check chk:chn-continuity
 1. The process $(Y_t)$ of @ex:chn-bad-version has the constant $K$ as small as we like. Which version does @thm:chn-continuity give?
