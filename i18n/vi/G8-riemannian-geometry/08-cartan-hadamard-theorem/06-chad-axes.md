@@ -1,7 +1,7 @@
 ---
 title: "Trục"
 source: content/G8-riemannian-geometry/08-cartan-hadamard-theorem/06-chad-axes.md
-source_hash: "22cf83d9"
+source_hash: "688386f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Vậy ảnh là một dải phẳng được nhúng và hoàn toàn trắc đị
 ::: proof
 *Phép dời.* Với $b \in \mathbb{R}$, hàm $D_b(s) = d(c_0(s), c_1(s + b))$ là lồi, và $|D_b - D_0| \le |b|$. Vậy nó bị chặn trên $\mathbb{R}$, và vì thế là hằng. Số $D_b$ phụ thuộc liên tục vào $b$, và $D_b \ge |b| - D_0$. Vậy nó đạt một giá trị nhỏ nhất $a$. Ta dời tham số của $c_1$ sao cho điều này xảy ra tại $b = 0$. Khi đó $d(c_0(s), c_1(s')) = D_{s' - s} \ge a = d(c_0(s), c_1(s))$ với mọi $s, s'$. Vậy $c_1(s)$ là điểm của $c_1(\mathbb{R})$ gần $c_0(s)$ nhất, và $c_0(s)$ là điểm của $c_0(\mathbb{R})$ gần $c_1(s)$ nhất. Nếu $a = 0$, thì hai đường trắc địa trùng nhau. Cho $a > 0$.
 
-*Dải.* Cho $F(s, \cdot) \colon [0, a] \to H$ là đường trắc địa có tốc độ đơn vị từ $c_0(s)$ đến $c_1(s)$, với $T = \partial_t F$ và $J = \partial_s F$. Theo @cor:rgeo-perpendicular, $\langle J, T \rangle = 0$ tại $t = 0$ và $t = a$. Khoảng cách là hằng, nên $E'' = 0$ trong @eq:chad-second. Cả hai số hạng dưới dấu tích phân đều không nhỏ hơn $0$, nên $D_t J = 0$ và $\langle R(J, T)T, J \rangle = 0$. Từ $D_t J = 0$ và $D_t T = 0$, ta suy ra rằng $|J|$ và $\langle J, T \rangle$ không phụ thuộc vào $t$. Vậy $J, T$ là trực chuẩn tại mỗi điểm.
+*Dải.* Cho $F(s, \cdot) \colon [0, a] \to H$ là đường trắc địa có tốc độ đơn vị từ $c_0(s)$ đến $c_1(s)$, với $T = \partial_t F$ và $J = \partial_s F$. Theo @cor:rgeo-perpendicular, $\langle J, T \rangle = 0$ tại $t = 0$ và $t = a$. Khoảng cách là hằng, nên $E'' = 0$ trong @eq:chad-second, áp dụng cho $F(s, at)$. Cả hai số hạng dưới dấu tích phân đều không nhỏ hơn $0$, nên $D_t J = 0$ và $\langle R(J, T)T, J \rangle = 0$. Từ $D_t J = 0$ và $D_t T = 0$, ta suy ra rằng $|J|$ và $\langle J, T \rangle$ không phụ thuộc vào $t$. Vậy $J, T$ là trực chuẩn tại mỗi điểm.
 
 *Các đường thẳng biến thành các đường trắc địa.* Ta có $D_t T = 0$ và $D_s T = D_t J = 0$. Còn phải chứng minh rằng $D_s J = 0$. Tại một điểm cố định, dạng $w \mapsto \langle R(w, J)J, w \rangle$ là đối xứng và không lớn hơn $0$, vì $K \le 0$, và nó bằng $0$ tại $w = T$. Một vectơ mà tại đó một dạng như vậy bằng $0$ thì nằm trong hạt nhân của dạng, nên $R(T, J)J = 0$. Theo @eq:jac-commute,
 $$ D_t D_s J = D_s D_t J + R(T, J)J = 0 . $$
