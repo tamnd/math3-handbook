@@ -26,7 +26,7 @@ Each of the three terms is at most $\frac1\lambda$. This gives $c_1 = 3$.
 
 Let $\delta > 0$. The points of $[a, b]$ with $|x - c| \ge \delta$ form at most two intervals, and there $|\varphi^{(k)}| \ge \delta$. We apply the case $k$ on each of them to the phase $\frac\varphi\delta$ with the parameter $\lambda\delta$. For $k = 1$ the function $\varphi'$ is monotone, as the case requires. The rest of $[a, b]$ has a length of at most $2\delta$, and there we use $|e^{i\lambda\varphi}| = 1$. Together, the integral over $[a, b]$ is at most $2 c_k \, (\lambda\delta)^{-1/k} + 2\delta$. The two terms have the same order for $\delta = \lambda^{-1/(k+1)}$. Then $\lambda\delta = \lambda^{k/(k+1)}$, and both powers are $\lambda^{-1/(k+1)}$. So the case $k + 1$ holds with $c_{k+1} = 2 c_k + 2$.
 
-*The constant.* For $k = 1$ the formula gives $5 - 2 = 3$. If $c_k = 5 \cdot 2^{k-1} - 2$, then $2 c_k + 2 = 5 \cdot 2^k - 2$. This is the formula for $k + 1$.
+*The constant.* We have $5 - 2 = 3$ and $2 (5 \cdot 2^{k-1} - 2) + 2 = 5 \cdot 2^k - 2$.
 :::
 
 If $|\varphi^{(k)}| \ge \mu > 0$, we apply the lemma to $\frac\varphi\mu$ and $\lambda\mu$, and the bound is

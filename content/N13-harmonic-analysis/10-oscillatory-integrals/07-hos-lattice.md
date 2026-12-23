@@ -49,7 +49,7 @@ The errors are much smaller than $R$, because of the curvature: only short parts
 There is a constant $C$ with $|N(R) - \pi R^2| \le C R^{2/3}$ for all $R \ge 1$.
 :::
 
-We apply Poisson summation to the indicator function $\chi_R$ of the disc. The frequency $k = 0$ gives $\pi R^2$. The transform of $\chi_1$ has the size $|\xi|^{-3/2}$ because of the curvature, and $\sum_k |k|^{-3/2}$ diverges. So we first make $\chi_R$ smooth on a scale $\delta$. This cuts off the frequencies above $\frac1\delta$ and costs an error of the order $R\delta$. The best $\delta$ makes both errors equal.
+We apply Poisson summation to the indicator function $\chi_R$ of the disc. The frequency $k = 0$ gives $\pi R^2$. The transform of $\chi_1$ has the size $|\xi|^{-3/2}$, and $\sum_k |k|^{-3/2}$ diverges. So we first make $\chi_R$ smooth on a scale $\delta$. This cuts off the frequencies above $\frac1\delta$ and costs an error of the order $R\delta$. The best $\delta$ makes both errors equal.
 
 ::: proof
 *The transform of the disc.* We show that
@@ -70,7 +70,7 @@ $$ |N(R) - \pi R^2| \le \pi \big( (R + \delta)^2 - R^2 \big) + C (R/\delta)^{1/2
 The two terms are equal for $\delta = R^{-1/3}$, and then both are $R^{2/3}$. For $1 \le R \le 2$ the theorem holds because $N(R) \le 13$.
 :::
 
-@fig:hos-lattice-error shows the errors for the integers $R \le 1000$. The largest quotient of $|N(R) - \pi R^2|$ and $R^{2/3}$ is $2.60$, at $R = 72$. Of these $1000$ errors $981$ are negative. The reason is that $R$ is an integer. Then all terms of the Poisson sum with an integer $|k|$ have nearly the same factor $\cos(2\pi R|k| - \frac{3\pi}{4}) = -\frac{1}{\sqrt2}$.
+@fig:hos-lattice-error shows the errors for the integers $R \le 1000$. The largest quotient of $|N(R) - \pi R^2|$ and $R^{2/3}$ is $2.60$, at $R = 72$. Of these $1000$ errors $981$ are negative. This has a heuristic reason. For large $R$ the term of $k$ in the Poisson sum has nearly the factor $\cos(2\pi R|k| - \frac{3\pi}{4})$, which we do not prove here. For integers $R$ and $|k|$ this factor is $-\frac{1}{\sqrt2}$.
 
 ::: figure fig:hos-lattice-error {fig=n13-hos-lattice-error width=0.9}
 The error $N(R) - \pi R^2$ for the integers $R$ from $1$ to $1000$, with the curves $\pm R^{2/3}$ (dashed).

@@ -29,7 +29,7 @@ If $\operatorname{supp} a$ contains several critical points, all with $\varphi''
 ::: proof (Proof of @thm:hos-one-variable)
 If $s = -1$, we replace $\varphi$ by $-\varphi$ and $a$ by $\bar a$ and take complex conjugates. So let $\varphi''(x_0) > 0$.
 
-*The change of variables.* Taylor's formula with the integral as remainder gives $\varphi(x) = \varphi(x_0) + (x - x_0)^2 \, q(x)$ with $q(x) = \int_0^1 (1 - t) \, \varphi''(x_0 + t(x - x_0)) \, dt$. Here $q$ is smooth and $q(x_0) = \frac12 \varphi''(x_0) > 0$. So near $x_0$ the function $y(x) = (x - x_0) \sqrt{q(x)}$ is smooth with $y'(x_0) = \sqrt{q(x_0)} > 0$. By the inverse function theorem there is an open interval $V \ni x_0$ on which $y$ has a smooth inverse $x(y)$. On $V$ we have $\varphi = \varphi(x_0) + y^2$.
+*The change of variables.* Taylor's formula with the integral as remainder gives $\varphi(x) = \varphi(x_0) + (x - x_0)^2 \, q(x)$ with $q(x) = \int_0^1 (1 - t) \, \varphi''(x_0 + t(x - x_0)) \, dt$. Here $q$ is smooth and $q(x_0) = \frac12 \varphi''(x_0) > 0$. So near $x_0$ the function $y(x) = (x - x_0) \sqrt{q(x)}$ is smooth with $y'(x_0) = \sqrt{q(x_0)} > 0$. By @thm:inverse-function and @rem:inv-ck there is an open interval $V \ni x_0$ on which $y$ has a smooth inverse $x(y)$. On $V$ we have $\varphi = \varphi(x_0) + y^2$.
 
 *The two parts.* Let $\eta \in C_c^\infty(V)$ be $1$ near $x_0$. The support of $(1 - \eta) a$ has no critical point, so this part of the amplitude gives at most $C\lambda^{-2}$. For the part $\eta a$ we put $x = x(y)$ and get
 $$ \int e^{i\lambda\varphi} \, \eta a \, dx = e^{i\lambda\varphi(x_0)} \int e^{i\lambda y^2} \, b(y) \, dy , \qquad b(y) = (\eta a)(x(y)) \, x'(y) . $$

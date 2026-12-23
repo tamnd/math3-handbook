@@ -50,11 +50,11 @@ title: Solutions
 ::: answer chk:hos-operators
 1. For $(x - y)^2$ it is $-2$, and the theorem applies for all $a$. For $(x + y)^3$ it is $6(x + y)$, and the theorem applies if $x + y \ne 0$ on $\operatorname{supp} a$.
 2. After the division the gradient is at least $c$ and the derivatives have common bounds, also for $y'$ close to $y$. So one constant holds for all pairs $y, y'$.
-3. If $|x - x_0| \le \varepsilon$, then $\varphi(x, y) - \varphi(x_0, y)$ changes on the ball $|y - y_0| \le \frac\varepsilon\lambda$ by at most $C\varepsilon \cdot \frac\varepsilon\lambda$. So for small $\varepsilon$ and large $\lambda$ nothing cancels, and $|T_\lambda f(x)| \ge c \, (\frac\varepsilon\lambda)^n$. As $\lVert f \rVert_2 = \omega_n^{1/2} (\frac\varepsilon\lambda)^{n/2}$, the norm of $T_\lambda$ is at least $c_\varepsilon \lambda^{-n/2}$.
+3. If $|x - x_0| \le \varepsilon$, then $\varphi(x, y) - \varphi(x_0, y)$ changes on the ball $|y - y_0| \le \frac\varepsilon\lambda$ by at most $C\varepsilon \cdot \frac\varepsilon\lambda$. So for small $\varepsilon$ and large $\lambda$ nothing cancels, and $|T_\lambda f(x)| \ge c \, (\frac\varepsilon\lambda)^n$. As $\lVert f \rVert_2 = C (\frac\varepsilon\lambda)^{n/2}$, the norm of $T_\lambda$ is at least $c_\varepsilon \lambda^{-n/2}$.
 :::
 
 ::: answer chk:hos-spherical
-1. For $p = 2$ we get $e = \frac32 - 2 = -\frac12$, and for $p = \frac32$ we get $e = 0$. So $p = \frac32$ is the end point.
+1. For $p = 2$ we get $\kappa = \frac32 - 2 = -\frac12$, and for $p = \frac32$ we get $\kappa = 0$. So $p = \frac32$ is the end point.
 2. In the sum of the $L^2$ bounds $2^{-j(n-2)/2}$. For $n = 2$ they do not become small.
 3. The $L^2$ bounds give the theorem for $p \ge 2$ only. For $p < 2$ we need a bound for some exponent below $p$, and for this we have only the maximal function $M$.
 :::
@@ -112,7 +112,7 @@ We have $\hat\mu(\xi) = \int e^{-2\pi i t\xi_1} \, \psi(t) \, dt = \hat\psi(\xi_
 $$ \varphi(x, z) = \varphi(x_c, z) + (x - x_c) \cdot B(x, z) (x - x_c) , \quad B(x, z) = \int_0^1 (1 - t) \, D_x^2 \varphi(x_c + t(x - x_c), z) \, dt . $$
 The matrix $B$ is symmetric and smooth in $(x, z)$. At $x = x_c(z)$ it is $\frac12 D_x^2 \varphi(x_c(z), z)$. In particular $B_0 = B(x_0, z_0) = \frac12 H$.
 
-*The root.* We make the balls smaller, so that $\lVert B_0^{-1} B - 1 \rVert \le \frac12$. The series $\sum_k \binom{1/2}{k} A^k$ and all its derivatives in the entries of $A$ converge uniformly for $\lVert A \rVert \le \frac12$. So $R(x, z)$ in @eq:hos-root is smooth. The Cauchy product of the series of $(1 + s)^{1/2}$ with itself is $1 + s$, and the powers of one matrix commute. So $R^2 = B_0^{-1} B$. As $(B_0^{-1} B)^{\mathsf T} = B B_0^{-1}$, we have $B_0 (B_0^{-1} B - 1)^k = \big( (B_0^{-1} B - 1)^{\mathsf T} \big)^k B_0$ for each $k$. The sum over $k$ gives $B_0 R = R^{\mathsf T} B_0$. Hence $R^{\mathsf T} B_0 R = B_0 R^2 = B$.
+*The root.* We make the balls smaller, so that $\lVert B_0^{-1} B - 1 \rVert \le \frac12$. The series $\sum_k \binom{1/2}{k} A^k$ and all its derivatives in the entries of $A$ converge uniformly for $\lVert A \rVert \le \frac12$. So $R(x, z)$ in @eq:hos-root is smooth. The Cauchy product of the series of $(1 + s)^{1/2}$ with itself is $1 + s$, and the powers of one matrix commute. So $R^2 = B_0^{-1} B$. By the second question of @chk:hos-several-variables, $R^{\mathsf T} B_0 R = B_0 R^2 = B$.
 
 *The model.* By @thm:spectral-real there are an orthogonal matrix $O$ and a diagonal matrix $\Lambda$ with $B_0 = O^{\mathsf T} \Lambda O$, and we put the positive eigenvalues first. Let $J$ be the diagonal matrix of their signs and $P = |\Lambda|^{1/2} O$. Then $B_0 = P^{\mathsf T} J P$, and $w \cdot J w = Q(w)$ is the form @eq:hos-model with the signs of $H$. We define
 $$ y(x, z) = P \, R(x, z) \, (x - x_c(z)) . $$
@@ -120,7 +120,7 @@ Then $Q(y(x, z)) = (x - x_c) \cdot R^{\mathsf T} P^{\mathsf T} J P R (x - x_c) =
 
 *The inverse.* At $x = x_c(z)$ the derivative of the factor $PR$ is multiplied by $x - x_c = 0$. So
 $$ D_x y(x_c(z), z) = P \, R(x_c(z), z) , \qquad D_x y(x_0, z_0) = P . $$
-The map $\Psi(x, z) = (y(x, z), z)$ has at $(x_0, z_0)$ a block matrix with the invertible diagonal blocks $P$ and $1$ as its derivative. By @thm:inverse-function it is one-to-one on a neighborhood of $(x_0, z_0)$, its image is open there, and its inverse is smooth. We choose a ball $V \subseteq V_1$ and then a ball $Z \subseteq Z_1$ such that $V \times Z$ is in this neighborhood and $x_c(Z) \subseteq V$. This is possible because $x_c$ is continuous with $x_c(z_0) = x_0$. Now properties 1 and 2 hold.
+The map $\Psi(x, z) = (y(x, z), z)$ has at $(x_0, z_0)$ a block matrix with the invertible diagonal blocks $P$ and $1$ as its derivative. By @thm:inverse-function it is one-to-one on a neighborhood of $(x_0, z_0)$ and its image is open there. Its inverse is smooth (@rem:inv-ck). We choose a ball $V \subseteq V_1$ and then a ball $Z \subseteq Z_1$ such that $V \times Z$ is in this neighborhood and $x_c(Z) \subseteq V$. This is possible because $x_c$ is continuous with $x_c(z_0) = x_0$. Now properties 1 and 2 hold.
 
 *The determinant.* At $x = x_c(z)$ we have $(D_x y)^{\mathsf T} J \, D_x y = R^{\mathsf T} B_0 R = B = \frac12 D_x^2 \varphi$. As $|{\det J}| = 1$, this gives $|{\det D_x y}|^2 = 2^{-n} \, |{\det D_x^2 \varphi}|$, which is property 4.
 :::
@@ -132,7 +132,7 @@ We have $\hat\mu(\xi) = \int e^{i\varphi(t)} \, \psi(t) \, dt$ with $\varphi(t) 
 
 *The case $|\xi_2| < \frac16 |\xi_1|$.* Then $|\xi| \le 2 |\xi_1|$ and $|\varphi'| \ge 2\pi (|\xi_1| - 3 |\xi_2|) \ge \pi |\xi_1|$ on $[-1, 1]$. On $[-1, 0]$ and on $[0, 1]$ the function $\varphi'$ is monotone. So the case $k = 1$ gives $|\hat\mu(\xi)| \le \frac{C}{|\xi_1|} \le C |\xi|^{-1/3}$.
 
-*The exponent.* Suppose that $|\hat\mu(0, s)| \le C |s|^{-\beta}$ for all $s \ne 0$ with $\frac13 < \beta < 1$. Let $\kappa(s) = e^{-\pi s^2}$, so $\hat\kappa = \kappa$. By Fubini's theorem
+*The exponent.* Suppose that $|\hat\mu(0, s)| \le C |s|^{-\beta}$ for all $s \ne 0$ with $\frac13 < \beta < 1$. A larger $\beta$ gives also each smaller one, because $\hat\mu$ is bounded. Let $\kappa(s) = e^{-\pi s^2}$, so $\hat\kappa = \kappa$. By Fubini's theorem
 $$ \int \hat\mu(0, s) \, \delta\kappa(\delta s) \, ds = \int \psi(t) \, \kappa(t^3/\delta) \, dt = \delta^{1/3} \int \psi(\delta^{1/3} u) \, \kappa(u^3) \, du . $$
 The left side is at most $C\delta^\beta \int |s|^{-\beta} \kappa(s) \, ds$. After division by $\delta^{1/3}$ it tends to $0$ for $\delta \to 0$. But the right side divided by $\delta^{1/3}$ tends to $\psi(0) \int \kappa(u^3) \, du \ne 0$.
 :::
@@ -180,7 +180,7 @@ Part 1 for polynomials of degree at most $2$ gives $|m(\xi)| \le C_2$ for all $\
 ::: solution exr:hos-best-constant
 Let $\varphi'' = \pm 2\gamma$ with $\gamma \ge \frac12$. We complete the square and put $t = \sqrt{\lambda\gamma} \, (x - x_0)$. Up to a factor of modulus $1$ and a complex conjugation the integral is $(\lambda\gamma)^{-1/2} (F(v) - F(u))$, where $u < v$ are arbitrary. The worst case is $\gamma = \frac12$, and $C = \sqrt2 \sup |F(v) - F(u)|$.
 
-This is the largest distance of two points of the spiral in @fig:hos-opening. We compute $F$ from its power series and @alg:hos-filon on a grid. The largest distance is $2.379$, for $v = -u = 1.516$. So $C = 3.364$, less than half of $c_2 = 8$. The test of the package `examples/N13/oscillatory` contains this search.
+This is the largest distance of two points of the spiral in @fig:hos-opening. We compute $F$ on a grid, from its power series and for large $u$ from its expansion at infinity. This search is not a proof. The largest distance on the grid is $2.379$, for $v = -u = 1.516$. This gives $C = 3.364$, less than half of $c_2 = 8$. The test of the package `examples/N13/oscillatory` contains this search.
 :::
 
 ::: solution exr:hos-lean

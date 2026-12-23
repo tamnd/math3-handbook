@@ -70,7 +70,7 @@ $$ I(\lambda) = e^{i\lambda\varphi(x_0)} \, \lambda^{-n/2} \Big( \sum_{j=0}^{N-1
 The number $c_j$ depends linearly on the derivatives of $a$ at $x_0$ up to order $2j$, with factors that come from the derivatives of $\varphi$ [@hormander1983, Theorem 7.7.5]. We do not use this series.
 :::
 
-If the Hessian is not invertible, the order can be larger. For $\varphi(x) = x_1^2 + x_2^4$ the integral is a product, and it has the order $\lambda^{-1/2 - 1/4}$ in place of $\lambda^{-1}$.
+If the Hessian is not invertible, the order can be larger. For $\varphi(x) = x_1^2 + x_2^4$ and $a(x) = a_1(x_1) \, a_2(x_2)$ with $a(0) \ne 0$ the integral is a product, and it has the order $\lambda^{-1/2 - 1/4}$ in place of $\lambda^{-1}$.
 
 ::: check chk:hos-several-variables
 1. Compute the main term for $\varphi(x) = |x|^2$ on $\mathbb{R}^n$ and for $\varphi(x) = -|x|^2$.

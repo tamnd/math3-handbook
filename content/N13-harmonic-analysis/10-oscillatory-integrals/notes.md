@@ -10,7 +10,7 @@ Airy, Stokes and Kelvin computed waves from the points where a phase stands stil
 
 ## Where it goes
 
-Chapter 11 restricts the Fourier transform to a surface and uses @thm:hos-surface-decay. The volume N19 uses oscillatory integrals for wave equations, N23 for Fourier integral operators, and T19 treats exponential sums.
+Chapter 11 restricts the Fourier transform to a surface and uses @thm:hos-surface-decay. The volume N19 uses oscillatory integrals for Fourier integral operators, N23 has the full asymptotic series, and T19 treats exponential sums.
 
 ## Other books
 

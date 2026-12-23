@@ -61,8 +61,8 @@ because $m_j(\rho\xi) \ne 0$ only for $2^{j-1} \le \rho|\xi| \le 2^{j+1}$. The s
 ::: proof (Proof of @thm:hos-spherical)
 *The bound for $f \in C_c(\mathbb{R}^n)$ with $f \ge 0$ and $p \le 2$.* By @eq:hlp-telescope the sum $\sigma^0 + \dots + \sigma^J$ is $\sigma * \Phi_{2^{-J}}$. So
 $$ \sum_{j=0}^J f * (\sigma^j)_r(x) = \sigma(S) \int A_r f(x - z) \, \Phi_{2^{-J} r}(z) \, dz \to \sigma(S) \, A_r f(x) \qquad (J \to \infty) , $$
-because $A_r f$ is bounded and continuous. Hence $\sigma(S) \, M_S f \le \sum_{j \ge 0} M_j f$. By @lem:hos-pieces and @thm:ldiff-maximal-inequality the operator $M_j$ has the weak type $(1, 1)$ with the constant $C2^j$. On $L^2$ it has the norm $C2^{-j(n-2)/2}$. For $1 < p < 2$ we use @thm:hip-marcinkiewicz with $\frac1p = 1 - \frac\theta2$, so $1 - \theta = \frac2p - 1$. The constant is at most $C2^{j e}$ with
-$$ e = (1 - \theta) - \theta \, \frac{n-2}{2} = \frac2p - 1 - (n - 2) \Big( 1 - \frac1p \Big) = \frac np - (n - 1) . $$ {#eq:hos-exponent}
+because $A_r f$ is bounded and continuous. Hence $\sigma(S) \, M_S f \le \sum_{j \ge 0} M_j f$. By @lem:hos-pieces and @thm:ldiff-maximal-inequality the operator $M_j$ has the weak type $(1, 1)$ with the constant $C2^j$. On $L^2$ it has the norm $C2^{-j(n-2)/2}$. For $1 < p < 2$ we use @thm:hip-marcinkiewicz with $\frac1p = 1 - \frac\theta2$, so $1 - \theta = \frac2p - 1$. The constant is at most $C2^{j\kappa}$ with
+$$ \kappa = (1 - \theta) - \theta \, \frac{n-2}{2} = \frac2p - 1 - (n - 2) \Big( 1 - \frac1p \Big) = \frac np - (n - 1) . $$ {#eq:hos-exponent}
 This is negative exactly for $p > \frac{n}{n-1}$. For $p = 2$ the exponent is $-\frac{n-2}{2} < 0$. So the sum over $j$ converges for $\frac{n}{n-1} < p \le 2$, and $\lVert M_S f \rVert_p \le C \lVert f \rVert_p$.
 
 *The same for $p > 2$.* The mean $A_r$ has total weight $1$. So Hölder's inequality gives $(A_r f)^{p/2} \le A_r(f^{p/2})$, and $(M_S f)^{p/2} \le M_S(f^{p/2})$. The bound on $L^2$ for $f^{p/2} \in C_c(\mathbb{R}^n)$ is the claim.
@@ -77,17 +77,17 @@ This is negative exactly for $p > \frac{n}{n-1}$. For $p = 2$ the exponent is $-
 If $f = 0$ almost everywhere, the theorem gives $M_S f = 0$ almost everywhere. So for almost every $x$ the means $A_r f(x)$ for all $r > 0$ depend only on the class of $f$ in $L^p$.
 
 ::: corollary cor:hos-spherical-limit (Spherical means for small radii) {lean="none: new; Mathlib has no spherical means"}
-Let $n \ge 3$, $p > \frac{n}{n-1}$ and $f \in L^p(\mathbb{R}^n)$. Then $A_r f(x) \to f(x)$ for $r \to 0$ at almost every $x$.
+Let $n \ge 3$, $\frac{n}{n-1} < p < \infty$ and $f \in L^p(\mathbb{R}^n)$. Then $A_r f(x) \to f(x)$ for $r \to 0$ at almost every $x$.
 :::
 
 ::: proof
-As in the proof of @thm:ldiff-lebesgue-differentiation we compare $f$ with the continuous functions $f_k$ of the last proof. As $A_r f_k \to f_k$ at each point, $\limsup_{r \to 0} |A_r f - f| \le M_S g_k + g_k$. This tends to $0$ almost everywhere for $k \to \infty$.
+As in the proof of @thm:ldiff-lebesgue-differentiation we compare $f$ with the continuous functions $f_k$ of the last proof. As $A_r f_k \to f_k$ at each point, $\limsup_{r \to 0} |A_r f - f| \le M_S g_k + g_k$. This tends to $0$ almost everywhere for $k \to \infty$, because $\sum_k \lVert g_k \rVert_p < \infty$ too.
 :::
 
 In the plane the $L^2$ bound of $M_j$ does not become small, and the sum diverges. But $M_S$ is bounded on $L^p(\mathbb{R}^2)$ for all $p > 2$, by a theorem of Bourgain [@bourgain1986] that we do not prove. By @ex:hos-spherical it fails for $p = 2$.
 
 ::: check chk:hos-spherical
-1. Let $n = 3$. Compute the exponent $e$ in @eq:hos-exponent for $p = 2$ and for $p = \frac32$.
+1. Let $n = 3$. Compute the exponent $\kappa$ in @eq:hos-exponent for $p = 2$ and for $p = \frac32$.
 2. Where does the proof use $n \ge 3$?
 3. Why does the proof not use only the $L^2$ bounds of the pieces?
 :::

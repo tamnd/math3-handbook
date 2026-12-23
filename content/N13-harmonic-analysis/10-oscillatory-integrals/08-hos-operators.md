@@ -15,7 +15,7 @@ Let $M(x, y)$ be invertible for all $(x, y) \in \operatorname{supp} a$. Then the
 $$ \lVert T_\lambda f \rVert_2 \le C \lambda^{-n/2} \, \lVert f \rVert_2 \qquad (f \in L^2(\mathbb{R}^n), \ \lambda > 0) . $$ {#eq:hos-hormander}
 :::
 
-The modulus of the kernel gives no decay, so the Schur test for $T_\lambda$ does not help. We apply it to $T_\lambda^* T_\lambda$. The kernel of this operator is an integral over $x$ with the phase $\varphi(x, y) - \varphi(x, y')$, which has no critical point if $y \ne y'$. This is the $TT^*$ method.
+The modulus of the kernel gives no decay, so the Schur test for $T_\lambda$ does not help. We apply it to $T_\lambda^* T_\lambda$. The kernel of this operator is an integral over $x$ with the phase $\varphi(x, y) - \varphi(x, y')$, which has no critical point if $y \ne y'$. This is a form of the $TT^*$ method.
 
 ::: proof
 *A small support.* Let $(x_0, y_0) \in \operatorname{supp} a$, let $M_0 = M(x_0, y_0)$, and let $c = \frac{1}{2 \lVert M_0^{-1} \rVert}$. There are open balls $X \ni x_0$ and $Y \ni y_0$ with $X \times Y \subseteq W$ and $\lVert M(x, y) - M_0 \rVert \le c$ on $X \times Y$. For $x \in X$ and $y, y' \in Y$ we integrate along the segment from $y'$ to $y$:

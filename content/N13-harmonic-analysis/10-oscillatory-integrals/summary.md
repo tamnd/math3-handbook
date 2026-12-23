@@ -8,7 +8,7 @@ title: Summary
 - The transform of a smooth measure on a surface with nonzero curvature falls like $|\xi|^{-(n-1)/2}$ (@thm:hos-surface-decay).
 - A disc of radius $R$ contains $\pi R^2 + O(R^{2/3})$ integer points (@thm:hos-lattice).
 - An operator with an invertible mixed Hessian has a norm of at most $C\lambda^{-n/2}$ on $L^2$ (@thm:hos-hormander).
-- The spherical maximal function is bounded on $L^p(\mathbb{R}^n)$ for $n \ge 3$ and $p > \frac{n}{n-1}$, and not for smaller $p$ (@thm:hos-spherical, @ex:hos-spherical).
+- The spherical maximal function is bounded on $L^p(\mathbb{R}^n)$ for $n \ge 3$ and $p > \frac{n}{n-1}$, and not for $p \le \frac{n}{n-1}$ (@thm:hos-spherical, @ex:hos-spherical).
 
 ## Symbols
 

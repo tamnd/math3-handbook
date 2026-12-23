@@ -32,7 +32,7 @@ For the last statement we look at $D^N a$. By the rules for products and quotien
 
 ## The amplitude must be smooth
 
-By @eq:hos-linear the amplitude $1_{[-1, 1]}$ gives only the decay $\frac1\lambda$, because the integration by parts has boundary terms at the jumps. For an amplitude in $L^1$ and a linear phase the integral still tends to $0$ (@thm:ftr-riemann-lebesgue), but with no rate.
+By @eq:hos-linear the amplitude $1_{[-1, 1]}$ gives only $\frac1\lambda$, because of the boundary terms. For $a \in L^1$ and a linear phase the integral tends to $0$ (@thm:ftr-riemann-lebesgue), with no rate.
 
 ## Only the critical points count
 
