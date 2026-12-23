@@ -14,7 +14,7 @@ $$ \int_{\partial K} |\nu(x) \cdot e| \, d\mathcal{H}^{n-1}(x) = 2 \, \mathcal{H
 :::
 
 ::: proof
-*The points of $\partial K$ over a point of the shadow.* Let $q$ be a point of the relative interior of $\pi_e(K)$. This is the image of the interior of $K$, so the line $q + \mathbb{R} e$ contains an inner point $x$ of $K$. The line meets $K$ in a segment with the end points $a \ne b$, which are in $\partial K$. A point between $a$ and $x$ or between $x$ and $b$ is an inner point of $K$, since a small ball around $x$ and an end point span a convex set in $K$. So exactly two points of $\partial K$ lie over $q$.
+*The points of $\partial K$ over a point of the shadow.* Let $q$ be a point of the relative interior of $\pi_e(K)$. The image of the interior of $K$ is a convex open subset of $e^\perp$, and it is dense in $\pi_e(K)$. So it is the relative interior, and the line $q + \mathbb{R} e$ contains an inner point $x$ of $K$. The line meets $K$ in a segment with the end points $a \ne b$, which are in $\partial K$. A point between $a$ and $x$ or between $x$ and $b$ is an inner point of $K$, since a small ball around $x$ and an end point span a convex set in $K$. So exactly two points of $\partial K$ lie over $q$.
 
 The other points of the shadow form its relative boundary, which has measure $0$. For let $C$ be a compact convex set of dimension $n - 1$ with the inner point $0$. Then $\partial C$ lies in $C$ outside the interior of $\lambda C$ for every $\lambda < 1$, and the measure of this difference is $(1 - \lambda^{n-1}) \, \mathcal{H}^{n-1}(C)$. So
 $$ \int_{e^\perp} \mathcal{H}^0 \big( \partial K \cap \pi_e^{-1}(q) \big) \, d\mathcal{H}^{n-1}(q) = 2 \, \mathcal{H}^{n-1}(\pi_e(K)) . $$ {#eq:arco-two-points}
@@ -66,7 +66,7 @@ For every $e$ we have $\pi_e(K) \subset \pi_e(K')$. Integrate over $e$ and use @
 
 The inner body must be convex. A star with many thin spikes in the unit disc can have a boundary as long as you like. The proof fails at @eq:arco-two-points: a line can meet the boundary in more than two points.
 
-The outer set need not be convex. Let $K'$ be any compact set that contains the convex body $K$. The map $\pi$ that sends each point to the nearest point of $K$ has the constant $1$ (@thm:lsp-projection). For $x \in \partial K$ there is a ray from $x$ whose points all have the nearest point $x$. It leaves $K'$ at a point of $\partial K'$. So $\pi$ maps $\partial K'$ onto $\partial K$, and @prop:haus-lipschitz gives the inequality.
+The outer set need not be convex. Let $K'$ be any compact set that contains the convex body $K$. The map $\pi$ that sends each point to the nearest point of $K$ has the constant $1$ (@thm:lsp-projection). For $x \in \partial K$ take a hyperplane through $x$ that has $K$ on one side, and the ray from $x$ orthogonal to it on the other side. All points of this ray have the nearest point $x$. It leaves $K'$ at a point of $\partial K'$. So $\pi$ maps $\partial K'$ onto $\partial K$, and @prop:haus-lipschitz gives the inequality.
 
 ::: check chk:arco-cauchy
 1. What does Cauchy's formula say in the plane for a disc of radius $r$, and for the lengths of the shadows of a convex polygon?

@@ -30,7 +30,7 @@ first for $h \ge 0$ and then for $h = h^+ - h^-$. A general $h$ is a finite sum 
 By part 2 the surface measure of N11 on the boundary of a Lipschitz domain is $\mathcal{H}^{n-1}$ too: in each chart it is the integral of $\sqrt{1 + |\nabla \psi|^2}$ (@eq:esb-surface), and a rotation of the axes changes no Hausdorff measure. By part 3 the measure $\sigma$ in polar coordinates (@thm:cvar-polar) is $\mathcal{H}^{n-1}$ on the sphere.
 
 ::: figure fig:arco-graph {fig=n20-arco-graph width=0.75}
-The graph of $u(x, y) = \frac14 (2 + x^2 - y^2)$ over the unit square, with the tangent parallelograms at the centers of $16$ cells. The parallelogram over a cell $Q$ with the center $c$ has the area $\sqrt{1 + |Du(c)|^2} \, |Q|$. The sum of these areas is $1.0803$ (rounded), and the area of the graph is $1.0803$ too.
+The graph of $u(x, y) = \frac14 (2 + x^2 - y^2)$ over the unit square, with the tangent parallelograms at the centers of $16$ cells. The parallelogram over a cell $Q$ with the center $c$ has the area $\sqrt{1 + |Du(c)|^2} \, |Q|$. The sum of these areas is $1.0779$, and the area of the graph is $1.0790$ (both rounded).
 :::
 
 @fig:arco-graph shows the contrast to the lantern. The flat pieces are tangent to the graph. So they have the right slope, and the sum of their areas converges to the integral @eq:arco-graph.
