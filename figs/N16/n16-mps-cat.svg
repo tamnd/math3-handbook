@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.22pt" height="160.25pt" viewBox="0 0 326.22 160.25">
 <!-- figure n16-mps-cat from figs/N16/n16-mps-cat.py, function cat; fig:mps-cat -->
-<metadata id="m3-figure">{"name": "n16-mps-cat", "source": "figs/N16/n16-mps-cat.py", "function": "cat", "labels": ["fig:mps-cat"], "sha256": "630fbbafc279ec945ae20abbf2d223b247c2c49fc03cf3c0de429f2920ede6f1", "alt": "Left, a long parallelogram from (0, 0) to (3, 2) over the integer grid, cut into four triangles with four shades and the numbers 1 to 4. Right, the four pieces moved into the unit square, which they fill."}</metadata>
+<metadata id="m3-figure">{"name": "n16-mps-cat", "source": "figs/N16/n16-mps-cat.py", "function": "cat", "labels": ["fig:mps-cat"], "sha256": "5abb2d36c64f5dde74f93cb37825543c3539897b50783904db5fecc19b4e6933", "alt": "Left, a long parallelogram from (0, 0) to (3, 2) over the integer grid, cut into four triangles with four shades and the numbers 1 to 4. Right, the four pieces moved into the unit square, which they fill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,12 +149,12 @@
 <use xlink:href="#glyph-1-1" x="252.16" y="43.559"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="281.744" y="33.839"/>
-<use xlink:href="#glyph-3-1" x="287.228" y="33.839"/>
-<use xlink:href="#glyph-3-2" x="290.726" y="33.839"/>
+<use xlink:href="#glyph-3-0" x="280.876" y="33.839"/>
+<use xlink:href="#glyph-3-1" x="286.36" y="33.839"/>
+<use xlink:href="#glyph-3-2" x="289.859" y="33.839"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="294.624" y="33.839"/>
+<use xlink:href="#glyph-1-1" x="295.106" y="33.839"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="281.984" y="152.397"/>
