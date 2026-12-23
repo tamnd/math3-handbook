@@ -1,0 +1,12 @@
+key: robinswoodsheppard2011
+type: article
+authors: [Vanessa Robins, Peter John Wood, Adrian P. Sheppard]
+title: Theory and algorithms for constructing discrete Morse complexes from grayscale digital images
+journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+volume: 33
+number: 8
+year: 2011
+pages: 1646-1658
+doi: 10.1109/TPAMI.2011.95
+open: false
+note: Builds a discrete gradient from the values at the vertices of a cubical grid by treating the lower star of each vertex.

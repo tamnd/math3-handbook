@@ -23,7 +23,7 @@ form a smooth map on $D_{2c}\nu_S \times [0, 1]$. Here $A_f$ is the normal deriv
 :::
 
 ::: proof
-For $t > 0$ the map $f_t$ is smooth in all variables, and it is an embedding as a composite of embeddings. The map $f_0$ is an isomorphism of bundles. The smoothness at $t = 0$ is a local question. Let $z_0 \in S$. Choose a neighbourhood $V$ of $z_0$ in $S$ with coordinates and a trivialization of $\nu_S$ over $V$. There $f(x, y) = (p(x, y), q(x, y))$ for $x$ near $x_0$ and small $y \in \mathbb{R}^k$, with $p(x, \mathbf{0}) = x$ and $q(x, \mathbf{0}) = \mathbf{0}$. By the fundamental theorem of calculus
+For $t > 0$ the map $f_t$ is smooth in all variables, and it is an embedding as a composite of embeddings. The map $f_0$ is an isomorphism of bundles. The smoothness at $t = 0$ is a local question. Let $z_0 \in S$. Choose a neighbourhood $V$ of $z_0$ in $S$ with coordinates and a trivialization of $\nu_S$ over $V$, and let $x_0$ be the coordinates of $z_0$. There $f(x, y) = (p(x, y), q(x, y))$ for $x$ near $x_0$ and small $y \in \mathbb{R}^k$, with $p(x, \mathbf{0}) = x$ and $q(x, \mathbf{0}) = \mathbf{0}$. By the fundamental theorem of calculus
 $$ q(x, y) = \int_0^1 \frac{d}{ds} q(x, sy) \, ds = B(x, y) \, y , \qquad B(x, y) = \int_0^1 \frac{\partial q}{\partial y}(x, sy) \, ds . $$ {#eq:tubn-hadamard}
 The matrix $B$ is smooth in $(x, y)$. The map $m_{1/t}$ multiplies the fibre coordinate by $1/t$ in each trivialization, so for $t > 0$
 $$ f_t(x, y) = \Bigl( p(x, ty) , \ \tfrac1t \, q(x, ty) \Bigr) = \bigl( p(x, ty) , \ B(x, ty) \, y \bigr) . $$ {#eq:tubn-smooth-at-zero}
