@@ -14,7 +14,7 @@ The theorem on forms over finite fields answers a question of Artin. Chevalley p
 
 Chapter 11 treats quadratic forms over local fields, and there five variables are enough for each $\mathbb{Q}_p$. In T4 the zeta function of a curve over a finite field comes back, with the Riemann hypothesis for elliptic curves. T6 treats abelian extensions of all local and global fields together. The fields of roots of unity and the fields of Carlitz are its two explicit examples. The theorem of Fontaine and Wintenberger is the starting point of T14, where tilting compares whole spaces.
 
-Mathlib has the Chevalley-Warning theorem for one polynomial (`char_dvd_card_solutions`) and for a family (`char_dvd_card_solutions_of_sum_lt`). It has the class `FunctionField` for the finite extensions of $\mathbb{F}_q(t)$ [@mathlib2026]. Lang's theorem for Laurent series is an open task for the Lean text of this handbook.
+Mathlib has the Chevalley-Warning theorem for one polynomial (`char_dvd_card_solutions`) and for a family (`char_dvd_card_solutions_of_sum_lt`). It has the definition `FunctionField` for the finite extensions of $\mathbb{F}_q(t)$ [@mathlib2026]. Lang's theorem for Laurent series is an open task for the Lean text of this handbook.
 
 ## Other books
 

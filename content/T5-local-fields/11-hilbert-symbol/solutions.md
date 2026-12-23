@@ -85,7 +85,7 @@ By @prop:lqfm-finite there are two classes, with $d = 1$ and $d = 2$. They are $
 
 As $-1 = 2^2$, the first form is equivalent to $H = xy$. The equation $xy = 0$ has $9$ solutions, and $xy = c$ has $4$ solutions for each $c \neq 0$. Check: $9 + 4 \cdot 4 = 25$.
 
-For the second form $-2 = 3$ is not a square, so the only zero is $(0, 0)$. The form is $x^2 - 3y^2$, the norm from the field with $25$ elements. The norm is a homomorphism from the $24$ nonzero elements onto $\mathbb{F}_5^\times$ by @prop:lqfm-finite. So each $c \neq 0$ has $6$ solutions. Check: $1 + 4 \cdot 6 = 25$.
+For the second form $-2 = 3$ is not a square, so the form is $0$ only at $(0, 0)$. The form is $x^2 - 3y^2$, the norm from the field with $25$ elements. The norm is a homomorphism from the $24$ nonzero elements onto $\mathbb{F}_5^\times$ by @prop:lqfm-finite. So each $c \neq 0$ has $6$ solutions. Check: $1 + 4 \cdot 6 = 25$.
 :::
 
 ::: solution exr:lqfm-two-squares

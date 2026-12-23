@@ -22,7 +22,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
 | G16 | Symplectic Geometry | graduate | | G4, G5 | 450 |
-| G17 | Geometric Group Theory | graduate | | G5 | 400 |
+| G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
 | G18 | Low-Dimensional Topology | graduate | | G9, G17 | 450 |
 | G19 | Étale Cohomology | graduate | | G14 | 450 |
 | G20 | Geometric Flows | research | | G8, N11 | 450 |
@@ -491,10 +491,10 @@ code: G17
 title: Geometric Group Theory
 slug: geometric-group-theory
 level: graduate
-prereqs: [G5]
+prereqs: [G3, G5, N7]
 pages: 400
 msc: [20F, 57M]
-status: planned
+status: writing
 ```
 
 **Why read it.** A finitely generated group is also a metric space, and its geometry at large scale tells you algebraic facts about it. This volume teaches you to see groups this way, and you will prove that a group of polynomial growth has a nilpotent subgroup of finite index.
@@ -1206,7 +1206,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem.
 - G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30. G5 and N7 are new prerequisites ([67_g12.md](../67_g12.md)). The fundamental group and the universal cover have their home in G5, and the classification of compact groups rests on them. The Peter-Weyl theorem rests on the spectral theorem for compact operators of N7, which also brings the measures of N6.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.
-- G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes.
+- G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes. G3 and N7 are new prerequisites ([71_g17.md](../71_g17.md)). The hyperbolic plane, its trigonometry and its isometries have their home in G3, and the hyperbolic groups and the surface groups rest on them. The mean ergodic theorem, weak convergence and the spectrum of a bounded operator have their home in N7, and property (T) and Kesten's criterion rest on them.
 - G18 Low-Dimensional Topology: Khovanov homology (old chapter 11) moves to G32; a new chapter on fibred 3-manifolds and the Thurston norm prepares G31.
 - G20: renamed from Geometric Analysis to Geometric Flows. Minimal surfaces, the Yamabe problem and the positive mass theorem move to the new G44; Bochner's method moves to G8. New chapters on curve shortening, Huisken's theorems, self-shrinkers, pinching, κ-solutions and flows through singularities.
 - G21 Gauge Theory: new chapters on Pin(2)-equivariant Floer homology and on families and exotic diffeomorphisms.

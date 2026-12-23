@@ -22,4 +22,4 @@ Cận trên của ta cần một phân phối bất biến dưới phép liên h
 
 Mathlib có các toán tử compact với tên `IsCompactOperator`, và tính trực giao của các đặc trưng của một nhóm hữu hạn với tên `FDRep.char_orthonormal` [@mathlib2026].
 
-Chương 8 nghiên cứu các xuyến cực đại của một nhóm compact liên thông, và Chương 9 tìm các đặc trưng của mọi biểu diễn bất khả quy của nó.
+Chương 8 nghiên cứu các xuyến tối đại của một nhóm compact liên thông, và Chương 9 tìm các đặc trưng của mọi biểu diễn bất khả quy của nó.

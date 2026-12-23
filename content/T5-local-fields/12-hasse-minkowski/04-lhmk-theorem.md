@@ -63,7 +63,7 @@ The step from rank $n - 1$ to rank $n$. The binary part $h$ is replaced by one o
 :::
 
 ::: example ex:lhmk-rank-five (One value for all places)
-Let $Q = x_1^2 + x_2^2 + x_3^2 - 7x_4^2 - 15x_5^2$. We write it as $h \perp (-g)$ with $h = \langle -7, -15 \rangle$ and $g = \langle -1, -1, -1 \rangle$. Here $S = \{\infty, 2\}$. We need a value $c = -(7s^2 + 15t^2)$ such that $-c$ is a sum of three squares in $\mathbb{R}$ and in $\mathbb{Q}_2$. The value $7$ is bad at $2$, and so is $15$. But $7 + 15 = 22$ is good: $22 \equiv 2 \cdot 3$ is not $-1$ times a square in $\mathbb{Q}_2$. In fact $22 = 9 + 9 + 4$, and $(3, 3, 2, 1, 1)$ is a zero.
+Let $Q = x_1^2 + x_2^2 + x_3^2 - 7x_4^2 - 15x_5^2$. We write it as $h \perp (-g)$ with $h = \langle -7, -15 \rangle$ and $g = \langle -1, -1, -1 \rangle$. Here $S = \{\infty, 2\}$. We need a value $c = -(7s^2 + 15t^2)$ such that $-c$ is a sum of three squares in $\mathbb{R}$ and in $\mathbb{Q}_2$. The value $7$ is bad at $2$, and so is $15$. But $7 + 15 = 22$ is good: $22 = 2 \cdot 11$ has odd valuation, so it is not $-1$ times a square in $\mathbb{Q}_2$. In fact $22 = 9 + 9 + 4$, and $(3, 3, 2, 1, 1)$ is a zero.
 
 By @ex:lhmk-one-bad-place the form without $x_5$ has no zero at $2$. One more variable was enough.
 :::

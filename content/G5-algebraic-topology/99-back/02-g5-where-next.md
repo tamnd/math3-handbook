@@ -26,7 +26,7 @@ G16 studies the manifolds that carry a symplectic form, a closed nondegenerate 2
 
 ## G17 Geometric Group Theory
 
-Chapter 3 presented a group by generators and relations, and Section 4.6 found the covering spaces of a bouquet of circles as graphs. G17 starts there. It treats a finitely generated group as a metric space through its Cayley graph. The proof of Section 4.6 that each subgroup of a free group is free is the first result of this kind. G17 needs only this book.
+Chapter 3 presented a group by generators and relations, and Section 4.6 found the covering spaces of a bouquet of circles as graphs. G17 starts there. It treats a finitely generated group as a metric space through its Cayley graph. The proof of Section 4.6 that each subgroup of a free group is free is the first result of this kind. G17 needs this book, G3 and N7.
 
 ## G27 Dimension and Continua
 

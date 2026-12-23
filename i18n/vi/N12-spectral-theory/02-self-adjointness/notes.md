@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N12-spectral-theory/02-self-adjointness/notes.md
-source_hash: "d02cc069"
+source_hash: "08c5376b"
 translator: agent
 reviewed_by: ""
 ---
