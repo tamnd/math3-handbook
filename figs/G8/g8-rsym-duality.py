@@ -44,21 +44,36 @@ DEGS = range(0, 360, 45)
 ALT = ("On the left a sphere with eight arcs that start at its top, with dots at equal steps, and circles around the top. "
        "On the right a bowl with eight curves that start at its lowest point, with dots at equal steps, and circles that "
        "become larger much faster.")
+EYE = 50  # elevation of the eye; on the sheet the slope is at most tanh(1.5) = 0.905, the tangent of 42.1 degrees
+assert math.degrees(math.atan(math.tanh(RMAX))) < EYE
 
 
-@figure("g8-rsym-duality", size=(FULL, 2.55), panels=2, ratios=(1.0, 2.05), share=True, view=(-68, 50), alt=ALT)
+@figure("g8-rsym-duality", size=(FULL, 2.55), panels=2, ratios=(1.0, 2.05), share=True, view=(-68, EYE), alt=ALT)
 def picture(a, b):
     for ax, sign, end in ((a, -1, math.pi), (b, 1, RMAX)):
         s = Scene(ax)
         s.surface(grid(lambda r, u, g=sign: curve(g, r, u), 0, end, 0, 360, 18, 40), color="muted", edge="muted",
                   width=0.05, k=(0.62, 0.95))
-        for d in DEGS:
-            s.curve([curve(sign, t, d + 11) for t in np.linspace(0, RMAX, 31)], bias=0.07, color="series1", width=1.0)
-            for r in (0.5, 1.0, 1.5):
-                s.dot(curve(sign, r, d + 11), r=0.035, color="ink", bias=0.12)
+
+        def path(points, bias, **style):
+            """The part of a curve on the side of the eye. The bowl shows its whole inner side."""
+            part = []
+            for p in [*points, None]:
+                if p is not None and (sign > 0 or s.depth(p) > s.depth((0, 0, 0))):
+                    part.append(p)
+                    continue
+                if len(part) > 1:
+                    s.curve(part, bias=bias, **style)
+                part = []
+
         for r in (0.5, 1.0, 1.5):
-            s.curve([curve(sign, r, u) for u in range(0, 361, 5)], bias=0.06, color="series2", width=0.9)
-        s.dot(curve(sign, 0, 0), r=0.045, bias=0.2)
+            path([curve(sign, r, u) for u in np.linspace(0, 360, 181)], 7, color="series2", width=0.9)
+        for d in DEGS:
+            path([curve(sign, t, d + 11) for t in np.linspace(0, RMAX, 61)], 14, color="series1", width=1.0)
+            for r in (0.5, 1.0, 1.5):
+                if sign > 0 or s.depth(curve(sign, r, d + 11)) > s.depth((0, 0, 0)):
+                    s.dot(curve(sign, r, d + 11), r=0.035, color="ink", bias=21)
+        s.dot(curve(sign, 0, 0), r=0.045, bias=21)
         s.draw()
     a.label((0, 0, 1), "o", pos="above left", gap=4, halo=True)
     b.label((0, 0, 1), "o", pos="below left", gap=4, halo=True)
