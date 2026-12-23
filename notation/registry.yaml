@@ -3343,7 +3343,7 @@ symbols:
       - scope: P8/07-matrix-concentration
         meaning: 'the square root of the norm of the sum of the mean squares of random matrices'
       - scope: F9
-        meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta'
+        meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta > \omega'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -15165,6 +15165,9 @@ symbols:
   - latex: '\mathbf{V}'
     meaning: the class of all sets
     volume: F9
+    local:
+      - scope: F9/02-constructible-universe
+        meaning: 'in \mathbf{V} = \mathbf{L}, the axiom of constructibility: each set is constructible'
   - latex: '\mathbf{Ord}'
     meaning: the class of all ordinals
     volume: F9
@@ -15195,6 +15198,9 @@ symbols:
     meaning: a stage of the constructible hierarchy, with L_{\alpha+1} = \operatorname{Def}(L_\alpha) and unions at limits
     concept: constructible-universe
     volume: F9
+    local:
+      - scope: A9/06-root-space-decomposition
+        meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
   - latex: '\mathbf{L}'
     meaning: the constructible universe, the class of all constructible sets
     concept: constructible-universe
