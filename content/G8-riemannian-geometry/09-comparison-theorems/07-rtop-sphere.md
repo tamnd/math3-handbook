@@ -63,7 +63,7 @@ Fix $t$, let $u \in \Gamma_{\varphi(t)}$, and let $\sigma$ be the shortest geode
 $$ h(t - \tau) \le h(t) - s + \eta(\varphi(t - \tau)) = h(t) + \tau \langle X, u \rangle + O(\tau^2) \le h(t) - \mu\tau + O(\tau^2) . $$
 So for each $\mu_1 < \mu$ the function $h(t) - \mu_1 t$ is larger at $t$ than at all $t - \tau$ with small $\tau > 0$. A continuous function on $[t_1, t_2]$ with this property at each $t > t_1$ has no value below the value at $t_1$. For, let the minimum over $[t_1, t_2]$ be at $m$. If $m > t_1$, there are smaller values shortly before $m$. This proves @eq:rtop-growth for $\mu_1$, and then for $\mu$.
 
-*Step 4. The homeomorphism.* For a unit vector $\omega \in T_pM$ let $\varphi_\omega$ be the flow line with $\varphi_\omega(t) = \exp_p(t\omega)$ for $0 < t \le \varepsilon$. After $\varepsilon$ the distance from $p$ does not go below $\varepsilon$ again, since the field is radial there. By @eq:rtop-growth the line leaves $M_\varepsilon$ before the time $\varepsilon + \frac{D}{\mu}$. So it enters the ball of radius $\varepsilon$ around $q$, and there it runs along a radius to $q$. It reaches $q$ at a finite time $T(\omega)$. Conversely, let $x \ne p, q$. By the same argument for $-X$ the flow line through $x$ comes from $p$. So each $x \ne p, q$ is $\varphi_\omega(t)$ for exactly one $\omega$ and one $t \in (0, T(\omega))$.
+*Step 4. The homeomorphism.* For a unit vector $\omega \in T_pM$ let $\varphi_\omega$ be the flow line with $\varphi_\omega(t) = \exp_p(t\omega)$ for $0 < t \le \varepsilon$. After $\varepsilon$ the distance from $p$ does not go below $\varepsilon$ again, since the field is radial there. By @eq:rtop-growth the line leaves $M_\varepsilon$ before the time $\varepsilon + \frac{D}{\mu}$. So it enters the ball of radius $\varepsilon$ around $q$, and there it runs along a radius to $q$. It reaches $q$ at a finite time $T(\omega)$. Conversely, let $x \ne p, q$. Also by @eq:rtop-growth, the flow line through $x$ leaves $M_\varepsilon$ backwards in time. It can do this only into the ball around $p$, so it comes from $p$. So each $x \ne p, q$ is $\varphi_\omega(t)$ for exactly one $\omega$ and one $t \in (0, T(\omega))$.
 
 The time at which $\varphi_\omega$ enters the ball around $q$ depends continuously on $\omega$, because the flow is continuous and $X$ is orthogonal to the boundary of the ball. So $T$ is continuous. Let $S$ be the unit sphere of $T_pM$. Define
 $$ \Psi \colon S \times [0, 1] \to M , \qquad \Psi(\omega, s) = \varphi_\omega(s \, T(\omega)) , \quad \Psi(\omega, 0) = p , \ \Psi(\omega, 1) = q . $$ {#eq:rtop-homeo}
@@ -71,7 +71,7 @@ It is continuous: near $s = 0$ we have $d(p, \Psi(\omega, s)) = s \, T(\omega)$,
 :::
 
 ::: figure fig:rtop-sphere {fig=g8-rtop-sphere width=1.0}
-The ellipsoid with the half axes $0.7$, $0.75$, $0.9$, where $K \ge 1.0754$. (a) The poles $p$ and $q$ have the distance $2.5231$. The thick lines are flow lines of the field $X = -\operatorname{grad} z$, which satisfies @eq:rtop-field. (b) Along three of these lines the angle between $X$ and the shortest geodesic to $p$ stays above $\frac{\pi}{2}$.
+The ellipsoid with the half axes $0.7$, $0.75$, $0.9$, where $K \ge 1.0754$. (a) The poles $p$ and $q$ have the distance $2.5231$. The thick lines are flow lines of the field $X = -\operatorname{grad} z$, which satisfies @eq:rtop-field. (b) Along three of these lines, with the arc length $s$, the angle between $X$ and the shortest geodesic to $p$ stays above $\frac{\pi}{2}$.
 :::
 
 ::: example ex:rtop-half-pi (The limit $\frac{\pi}{2}$)

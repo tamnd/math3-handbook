@@ -14,7 +14,7 @@ $$ |J| \ge |\tilde{J}| > 0 , \qquad \frac{|J|}{|\tilde{J}|} \text{ is increasing
 In particular $\gamma$ has no conjugate point of $\gamma(0)$ for $0 < t < b$.
 :::
 
-This is the **Rauch comparison theorem**: in the manifold with the smaller curvature geodesics spread faster. The tangential part of a Jacobi field with $J(0) = 0$ is $t \langle J'(0), \gamma' \rangle \gamma'$ in every manifold (@eq:jac-tangential). So the first inequality holds also for fields that are not normal, if their tangential parts at $t = 0$ agree.
+This is the **Rauch comparison theorem**: in the manifold with the smaller curvature geodesics spread faster. The tangential part of a Jacobi field with $J(0) = 0$ is $t \langle J'(0), \gamma' \rangle \gamma'$ in every manifold (@eq:jac-tangential). So the first inequality holds also for fields that are not normal, if $\langle J'(0), \gamma' \rangle$ is the same for both.
 
 ::: proof
 *Plan: put the largest curvature along $\gamma$ between the two manifolds, and use both parts of the proof of @thm:rtop-hessian.*
@@ -58,7 +58,7 @@ A point $x$ on a shortest curve between the ends of the hinge has $d(p, x) \le \
 :::
 
 ::: figure fig:rtop-rauch {fig=g8-rtop-rauch width=1.0}
-The arc $|v| = 1.2$ with the angle $1.2$ in the tangent plane, and its images under the exponential maps of two surfaces. (a) The paraboloid $z = \frac12 (x^2 + y^2)$ at its lowest point, where $0 < K \le 1$. The arc has the length $1.2439$. (b) The unit sphere. The arc has the length $1.1184$, and in the tangent plane it has $1.44$.
+The images of the arc $|v| = 1.2$ with the angle $1.2$ in the tangent plane under the exponential maps of two surfaces. (a) The paraboloid $z = \frac12 (x^2 + y^2)$ at its lowest point, where $0 < K \le 1$. The arc has the length $1.2439$. (b) The unit sphere. The arc has the length $1.1184$, and in the tangent plane it has $1.44$.
 :::
 
 For $K \ge k$ the same argument gives $|d\Phi(X)| \ge |X|$. But then we get an upper bound for $d$ only if the shortest curve in the model comes from a curve in the ball. Toponogov's theorem has no such restriction.

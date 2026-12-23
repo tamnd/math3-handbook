@@ -64,7 +64,7 @@ Let $m$ unit vectors of $\mathbb{R}^n$ have pairwise angles of at least $60°$.
 2. Show that $m \le 6$ for $n = 2$, and that $6$ is possible.
 :::
 
-::: exercise exr:rtop-perimeter {level=4 source=berger1962}
+::: exercise exr:rtop-perimeter {level=3}
 Let $M$ be complete and connected, $n \ge 2$, $K \ge 1$. Three points are joined by three shortest geodesics with the lengths $a$, $b$, $d$. Do not use part 2 of @thm:rtop-toponogov.
 
 1. Show that $a + b + d \le 2\pi$. Compare $\cos d(p, c(t))$ with $-\cos(t - \pi + a)$, where $c$ is the side opposite $p$.
@@ -74,7 +74,7 @@ Let $M$ be complete and connected, $n \ge 2$, $K \ge 1$. Three points are joined
 ::: exercise exr:rtop-diameter-limit {level=4 source=groveshiohama1977}
 1. Show that $\mathbb{R}P^n$ and $\mathbb{C}P^n$, $n \ge 2$, with the metrics with $K = 1$ and $1 \le K \le 4$, have the diameter $\frac{\pi}{2}$ and are not homeomorphic to spheres.
 2. Let $\Gamma \ne \{1\}$ be a finite group of isometries of $S^n$, $n \ge 2$, in which only $1$ has fixed points. Show that $\operatorname{diam}(S^n/\Gamma) \le \frac{\pi}{2}$.
-3. Let $K \ge 1$ and $\operatorname{diam} M = d(p, q) = \frac{\pi}{2}$. Show that a point $x \ne p, q$ that is critical for $p$ satisfies $d(p, x) = \frac{\pi}{2}$ or $d(q, x) = \frac{\pi}{2}$.
+3. Let $M$ be complete and connected, $n \ge 2$, $K \ge 1$ and $\operatorname{diam} M = d(p, q) = \frac{\pi}{2}$. Show that a point $x \ne p, q$ that is critical for $p$ satisfies $d(p, x) = \frac{\pi}{2}$ or $d(q, x) = \frac{\pi}{2}$.
 4. Which points of $\mathbb{R}P^n$ and $\mathbb{C}P^n$ are critical for $p$?
 :::
 

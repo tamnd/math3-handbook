@@ -29,7 +29,7 @@ The proof is @exr:rtop-equivalent. Let part 1 hold. Take two sides of a triangle
 
 *The length of the other side.* For $k = 1$ and $b = 2\pi$ the model side $c$ closes up, and the end distance in $S^2$ is $a$. On the sphere of radius $\frac23$ the point $c(2\pi)$ is $-q$. Its distance from $p$ is $\frac{2\pi}{3} - a$, which is larger than $a$ for $a < \frac{\pi}{3}$.
 
-*The perimeter.* For $K \ge k > 0$ the perimeter of a triangle with shortest sides is always at most $2D_k$. Berger proved this, and @exr:rtop-perimeter derives it from part 1. If it is $2D_k$ and the sides are shorter than $D_k$, the triangle in the model is a great circle and all its angles are $\pi$.
+*The perimeter.* For $K \ge k > 0$ the perimeter of a triangle with shortest sides is always at most $2D_k$. @exr:rtop-perimeter shows this with the methods of the next section. If it is $2D_k$ and the sides are shorter than $D_k$, the triangle in the model is a great circle and all its angles are $\pi$.
 
 *The dimension.* For $n = 1$ there are no planes, and $K \ge k$ says nothing. A circle of length $10$ has shortest geodesics of length $5 > \pi$.
 

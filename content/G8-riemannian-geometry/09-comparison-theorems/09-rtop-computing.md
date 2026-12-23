@@ -45,7 +45,7 @@ func (s Surface) Hinge(p, u [3]float64, a, b, g, h float64) (x, y [3]float64, d 
 Shooting finds a geodesic from $x$ to $y$, but is it a shortest one? On the ellipsoid with the half axes $1$, $1.2$, $1.5$ the largest curvature is $1.5625$, so the injectivity radius is at least $\frac{\pi}{1.25} = 2.5133$ by @thm:rtop-klingenberg. If $a + b < 2.5133$, then $d(x, y) < 2.5133$. And a geodesic from $x$ that is shorter than $2.5133$ is the only shortest one to its end.
 
 ::: example ex:rtop-ellipsoid (A hinge on an ellipsoid)
-Take the point $p = (0.7821, 0.5127, 0.6804)$ with $K(p) = 0.44812$, and the hinge with the sides $1$, $1$ and the angle $60°$ whose first side starts towards the pole $(0, 0, 1.5)$. With $h = 0.01$ the program finds the triangle of @fig:rtop-toponogov. The table compares it with the models for the least and the largest curvature. In each line the true value lies between the two models. For the least curvature this is Toponogov's theorem. For the largest it is @cor:rtop-ball.
+Take the point $p = (0.7821, 0.5127, 0.6804)$ with $K(p) = 0.44812$, and the hinge with the sides $1$, $1$ and the angle $60°$ whose first side starts in the direction of $\operatorname{grad} z$. The second side is to its left, seen from outside. With $h = 0.01$ the program finds the triangle of @fig:rtop-toponogov. The table compares it with the models for the least and the largest curvature. In each line the true value lies between the two models. For the least curvature this is Toponogov's theorem. For the largest it is @cor:rtop-ball, and the angles follow by @lem:rtop-equivalent.
 
 | | $k = 0.30864$ | ellipsoid | $k = 1.5625$ |
 | --- | --- | --- | --- |

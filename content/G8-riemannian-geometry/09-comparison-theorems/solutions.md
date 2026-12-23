@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:rtop-opening
 1. By @eq:rtop-cosines for $k = 1$ we have $\cos c = \cos a \cos b + \sin a \sin b \cos\alpha$. For $a = b = \frac{\pi}{2}$ this is $\cos\alpha$, so $c = \alpha$. For $a = \pi$ it is $-\cos t$, so $c = \pi - t$ for each $\alpha$: the first side ends at the opposite point.
-2. $\angle_0(3, 4, 5) = 90°$, since $3^2 + 4^2 = 5^2$. The triangle with the sides $0.3$, $0.4$, $0.5$ has the same angle for $k = 0$. For $k = 1$ the hinge with the sides $0.3$, $0.4$ and the angle $90°$ has $\cos c = \cos 0.3 \cos 0.4$, and $c$ is less than $0.5$ by @thm:rtop-toponogov on $S^2$, with $k = 0$. (By the program it is $0.49510$.) Since $\operatorname{side}_1$ increases with the angle, $\angle_1(0.3, 0.4, 0.5)$ is larger than $90°$.
+2. $\angle_0(3, 4, 5) = 90°$, since $3^2 + 4^2 = 5^2$. The triangle with the sides $0.3$, $0.4$, $0.5$ has the same angle for $k = 0$. For $k = 1$ the hinge with the sides $0.3$, $0.4$ and the angle $90°$ has $\cos c = \cos 0.3 \cos 0.4$, so $c = 0.49510 < 0.5$. Since $\operatorname{side}_1$ increases with the angle, $\angle_1(0.3, 0.4, 0.5)$ is larger than $90°$.
 3. $\hat{y}(t) = \frac12(a^2 + t^2 - 2at\cos\alpha)$. So $\hat{y}'' = 1$, $\hat{y}(0) = \frac{a^2}{2} = \mathrm{md}_0(a)$ and $\hat{y}'(0) = -a\cos\alpha$.
 :::
 
@@ -156,7 +156,7 @@ $$ 0 = \cos d(p, q) \ge \cos a \cos b + \sin a \sin b \cos\alpha \ge \cos a \cos
 :::
 
 ::: solution exr:rtop-thousand
-`TestThousandHinges` in `examples/G8/comparison` does this. The points are random points of a normal distribution, projected to the ellipsoid. The sides are between $0.25$ and $1.25$, so $a + b < 2.5133$, and the angle is between $0.05\pi$ and $\pi$. The step is $h = 0.1$, with an error below $10^{-5}$ in the distance. All $1000$ end distances lie between $\operatorname{side}_k$ for $k = 1.5625$ and for $k = 0.30864$. Let the position be $0$ at the first of these and $1$ at the second. The positions go from $0.0531$ to $0.9974$. So the bounds cannot be improved much if only the bounds of $K$ are known.
+`TestThousandHinges` in `examples/G8/comparison` does this. The points are random points of a normal distribution, projected to the ellipsoid. The sides are between $0.25$ and $1.25$, so $a + b < 2.5133$, and the angle is between $0.05\pi$ and $\pi$. The step is $h = 0.1$, with an error below $10^{-5}$ in the distance. All $1000$ end distances lie between $\operatorname{side}_k$ for $k = 1.5625$ and for $k = 0.30864$. Let the position be $0$ at the first of these and $1$ at the second. The positions go from $0.0531$ to $0.9974$. So on this surface both bounds are nearly reached.
 :::
 
 ::: solution exr:rtop-lean

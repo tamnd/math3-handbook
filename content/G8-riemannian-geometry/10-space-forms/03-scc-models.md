@@ -46,7 +46,7 @@ Since $k\,s_a^2 = 1 - A^2$, we get $k^2 s_a^2 s_b^2 \sin^2\gamma = (1 - A^2)(1 -
 $$ \sin\alpha\sin\beta\,C - \cos\alpha\cos\beta = \frac{(1 - C^2)(C - AB)}{k^2 s_a s_b s_c^2} = \frac{C - AB}{k\,s_a s_b} = \cos\gamma . $$
 :::
 
-In a program the first law with $a - b$ keeps its digits for small triangles too, as in @eq:chad-half. In the plane the second law says only that the angles have the sum $\pi$. For $k \ne 0$ the three angles determine the sides, so there are no similar triangles.
+In a program the first law with $a - b$ keeps its digits for small triangles too, as in @eq:chad-half. In the plane the second law says only that the angles have the sum $\pi$. The first law is also @eq:rtop-half. The proof above makes this chapter independent of Chapter 9. For $k \ne 0$ the three angles determine the sides, so there are no similar triangles.
 
 By @thm:lgb-angle-sum the angles of a triangle have the sum $\pi + k \cdot \text{area}$ (@fig:scc-models).
 

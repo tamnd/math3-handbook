@@ -33,7 +33,7 @@ So the solution with the larger $K$ is smaller, and it is the first to reach $0$
 
 ## The Hessian of the distance
 
-Let $M$ be complete and connected, $n \ge 2$, $p \in M$ and $r(x) = d(p, x)$. By @thm:svar-cut-domain $r = |\exp_p^{-1}|$ is smooth on $M \setminus (\operatorname{Cut}(p) \cup \{p\})$. By the lemma of Gauss its gradient is the velocity $\partial_r$ of the geodesics of unit speed from $p$. Since $\nabla_{\partial_r} \partial_r = 0$, we have $\operatorname{Hess} r(\partial_r, \cdot) = 0$. For $w \perp \partial_r$ at $\gamma(t)$ @prop:jac-radial gives $\nabla_w \partial_r = U(t) w$, so
+Let $M$ be complete and connected, $n \ge 2$, $p \in M$ and $r(x) = d(p, x)$. By @thm:svar-cut-domain $r = |\exp_p^{-1}|$ is smooth on $M \setminus (\operatorname{Cut}(p) \cup \{p\})$. By the lemma of Gauss its gradient is the velocity $\partial_r$ of the geodesics of unit speed from $p$. Since $\nabla_{\partial_r} \partial_r = 0$, we have $\operatorname{Hess} r(\partial_r, \cdot) = 0$. For $w \perp \partial_r$ at $\gamma(t)$ the text after @prop:jac-radial shows $\nabla_w \partial_r = U(t) w$, so
 $$ \operatorname{Hess} r(w, w) = \langle U(t) w, w \rangle . $$ {#eq:rtop-hess-u}
 In $M_k^2$ we have $U = \frac{\mathrm{cs}_k}{\mathrm{sn}_k}$. The next theorem is the **Hessian comparison theorem**. An inequality between symmetric bilinear forms means that it holds for each pair $(w, w)$.
 
@@ -53,11 +53,11 @@ Both sides are $0$ if one argument is $\partial_r$. So let $\gamma = \gamma_\xi$
 
 *1.* Let $E$ be the parallel field along $\gamma$ with $E(t_0) = w$, and $u = \langle UE, E \rangle$. By @eq:jac-radial and the inequality of Cauchy and Schwarz
 $$ u' = -|UE|^2 - K(E, \gamma') \le -u^2 - K(E, \gamma') . $$ {#eq:rtop-riccati}
-By @prop:jac-radial $u = \frac{1}{t} + O(t)$. So $f(t) = t \exp \int_0^t (u(s) - \frac{1}{s}) \, ds$ is defined and positive on $(0, c(\xi))$. It satisfies $f' = uf$, hence $f \to 0$ and $f' \to 1$ as $t \to 0$, and $f'' = (u' + u^2) f \le -K(E, \gamma') f$. Compare $f$ with $g = \mathrm{sn}_k$ and $\kappa = k$ by @lem:rtop-sturm. We get $\mathrm{sn}_k \ge f > 0$ on $(0, c(\xi))$, so $c(\xi) \le D_k$. Further $u = \frac{f'}{f} \le \frac{\mathrm{cs}_k}{\mathrm{sn}_k}$. At $t_0$ this is the claim.
+By @prop:jac-radial $u = \frac{1}{t} + O(t)$. So $f(t) = t \exp \int_0^t (u(s) - \frac{1}{s}) \, ds$ is defined and positive on $(0, c(\xi))$. It satisfies $f' = uf$, hence $f \to 0$ and $f' \to 1$ as $t \to 0$, and $f'' = (u' + u^2) f \le -K(E, \gamma') f$. Compare $f$ with $\mathrm{sn}_k$ by @lem:rtop-sturm, with $\kappa = k$. We get $\mathrm{sn}_k \ge f > 0$ on $(0, c(\xi))$, so $c(\xi) \le D_k$. Further $u = \frac{f'}{f} \le \frac{\mathrm{cs}_k}{\mathrm{sn}_k}$. At $t_0$ this is the claim.
 
 *2.* Let $J$ be the normal Jacobi field with $J(0) = 0$ and $J(t_0) = w$. It has no zero in $(0, c(\xi))$. There $|J|' = \frac{\langle J, J' \rangle}{|J|}$ and
 $$ |J|'' = \frac{|J'|^2 |J|^2 - \langle J, J' \rangle^2}{|J|^3} - \frac{\langle R(J, \gamma')\gamma', J \rangle}{|J|} \ge -K(J, \gamma') \, |J| \ge -k|J| . $$ {#eq:rtop-length}
-Compare $f = \mathrm{sn}_k$ with $g = \frac{|J|}{|J'(0)|}$ on the part of $(0, c(\xi))$ below $D_k$. Since $J' = UJ$, the lemma gives
+Compare $\mathrm{sn}_k$ with $\frac{|J|}{|J'(0)|}$ by @lem:rtop-sturm, with $\kappa = K(J, \gamma')$, on the part of $(0, c(\xi))$ below $D_k$. Since $J' = UJ$, the lemma gives
 $$ \frac{\mathrm{cs}_k}{\mathrm{sn}_k} \le \frac{|J|'}{|J|} = \frac{\langle UJ, J \rangle}{|J|^2} . $$
 At $t_0$ this is the claim. In both parts the last sentence of @lem:rtop-sturm gives the strict inequality.
 :::
