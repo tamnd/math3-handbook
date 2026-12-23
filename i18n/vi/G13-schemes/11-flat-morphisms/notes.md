@@ -24,4 +24,4 @@ Trong Mathlib [@mathlib2026], các cấu xạ phẳng là `AlgebraicGeometry.Fla
 
 ## Sách khác
 
-Hartshorne trình bày các cấu xạ phẳng ở Chương III, Mục 9, cùng với giới hạn phẳng và định lý về đa thức Hilbert [@hartshorne1977]. Eisenbud và Harris có nhiều hình vẽ và ví dụ về giới hạn phẳng trong Chương II của họ [@eisenbudharris2000]. Về phần đại số, hãy đọc Chương 6 và Chương 14 của Eisenbud [@eisenbud1995]. Görtz và Wedhorn trình bày các cấu xạ phẳng và phép hạ xuống trong Chương 14 [@gortzwedhorn2010]. Vakil có một chương về tính phẳng với nhiều bài tập hay [@vakil2025].
+Hartshorne trình bày các cấu xạ phẳng ở Chương III, Mục 9, cùng với giới hạn phẳng và định lý về đa thức Hilbert [@hartshorne1977]. Eisenbud và Harris có nhiều hình vẽ và ví dụ về giới hạn phẳng trong Chương II của họ [@eisenbudharris2000]. Về phần đại số, hãy đọc Chương 6 và Chương 14 của Eisenbud [@eisenbud1995]. Görtz và Wedhorn trình bày các cấu xạ phẳng và phép hạ xuống trong Chương 14 [@gortzwedhorn2010]. Vakil có một chương về tính phẳng với các bài tập hay [@vakil2025].

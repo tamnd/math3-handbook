@@ -50,7 +50,7 @@ Khi đó $J$ xác định lược đồ con đóng $Z$ của $\mathbb{P}^n_A$ tr
 Trên $D_+(x_i)$, cho $R = A[x_0/x_i, \dots, x_n/x_i]$. Cho $g = F/x_i^m \in R$ với một dạng $F$ bậc $m$. Khi đó $g/1 \in J^\ast$ có nghĩa là $\pi^Nx_i^lF \in I$ với $N$ và $l$ nào đó. Đây là điều kiện $x_i^lF \in J$ với một $l$ nào đó, tức là $g$ nằm trong iđêan mà $J$ xác định trên $D_+(x_i)$. Vậy iđêan này là $J^{\mathrm{c}}$. Khẳng định cuối cùng suy ra khi chia cho $\pi$.
 :::
 
-## Đường bậc ba xoắn vào trong mặt phẳng
+## Đường bậc ba xoắn bị ép vào mặt phẳng
 
 ::: example ex:flm-cubic (Một đường bậc ba xoắn trở thành một đường bậc ba phẳng với một điểm thêm)
 Ta tính giới hạn phẳng của các đường cong $C_a$ trong $\mathbb{P}^3$ trên một trường $k$ bất kỳ. Với $C = \mathbb{A}^1_k$ và tọa độ $a$, bao đóng của $C_a$ là ảnh của
@@ -66,7 +66,7 @@ Thế phép tham số hóa với $u = 1$. Ta được các đa thức theo $s$ c
 Vậy $T$ không xoắn, và $J = (J : a^\infty)$. Ở nơi $a$ khả nghịch, các hệ số cao nhất là các phần tử khả nghịch. Ở đó $T_m$ được ánh xạ lên toàn bộ các dạng bậc $3m$ theo $u$ và $s$, và $J$ xác định một đường bậc ba xoắn (@ex:lbd-twisted-cubic). Theo @cor:flm-limit-ideal, giới hạn phẳng được xác định bởi các dạng với $a = 0$:
 $$ J_0 = (z^2,\ xz,\ yz,\ y^2w - x^2(x + w)) . $$ {#eq:flm-cubic-limit}
 
-*Hình dạng của giới hạn.* Trong bản đồ $w = 1$, đây là iđêan $(z^2, xz, yz, y^2 - x^2(x + 1))$. Hàm $z$ khác $0$ trên giới hạn, và $x$, $y$ và $z$ triệt tiêu nó. Nếu ta chia cho $z$ thì còn lại đường bậc ba có điểm nút trong mặt phẳng $z = 0$. Vậy giới hạn là đường bậc ba này cùng với một điểm nhúng tại điểm nút $(0, 0, 0)$. Với $w = 0$, các dạng cho $x = 0$ và $z = 0$. Đây là điểm $(0 : 0 : 1 : 0)$. Ở gần điểm đó $y$ là một phần tử khả nghịch, nên $yz = 0$ cho $z = 0$, và không có điểm nhúng nào ở vô cực.
+*Hình dạng của giới hạn.* Trong bản đồ $w = 1$, đây là iđêan $(z^2, xz, yz, y^2 - x^2(x + 1))$. Hàm $z$ khác $0$ trên giới hạn, và nó bị triệt tiêu khi nhân với $x$, với $y$ hay với $z$. Nếu ta lấy thương theo $z$ thì còn lại đường bậc ba có điểm nút trong mặt phẳng $z = 0$. Vậy giới hạn là đường bậc ba này cùng với một điểm nhúng tại điểm nút $(0, 0, 0)$. Với $w = 0$, các dạng cho $x = 0$ và $z = 0$. Đây là điểm $(0 : 0 : 1 : 0)$. Ở gần điểm đó $y$ là một phần tử khả nghịch, nên $yz = 0$ cho $z = 0$, và không có điểm nhúng nào ở vô cực.
 :::
 
 ::: figure fig:flm-cubic {fig=g13-flm-cubic width=0.98}

@@ -10,7 +10,7 @@ Trong Chương 10, một cấu xạ là trơn nếu về mặt địa phương n
 
 ## Chia cho một hàm
 
-Giả sử rằng một họ là phẳng và một hàm không phải là ước của không trên một thớ. Khi đó tập không điểm của hàm này lại là một họ phẳng ở gần thớ ấy.
+Giả sử rằng một họ là phẳng và một hàm không phải là ước của không trên một thớ. Khi đó tập các không điểm của hàm này lại là một họ phẳng ở gần thớ ấy.
 
 ::: lemma lem:flm-slicing (Cắt lát một họ phẳng)
 Cho $(A, \mathfrak{m}) \to (B, \mathfrak{n})$ là một đồng cấu địa phương của các vành địa phương Noether, và cho $M$ là một $B$-môđun hữu hạn sinh phẳng trên $A$. Cho $b \in B$ sao cho phép nhân với $b$ là đơn ánh trên $M/\mathfrak{m}M$. Khi đó phép nhân này là đơn ánh trên $M$, và $M/bM$ phẳng trên $A$.

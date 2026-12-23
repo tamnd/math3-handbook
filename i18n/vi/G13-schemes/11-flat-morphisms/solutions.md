@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Ta có $x^3y^2 = (xy)^2x = t^2x$ và $xy = t$. Vậy phần tử đó là $t \cdot 1 + t^2 \cdot x + 1 \cdot y^4$.
 2. Khi và chỉ khi $c \neq 0$. Khi đó $xy - c$ là bất khả quy. Với $c = 0$ ta có $x \cdot y = 0$. Tính phẳng không thấy sự khác nhau: vành có cùng một cơ sở trên $k$ trong cả hai trường hợp.
 3. Vành là $k[t, 1/t]$, một địa phương hóa của $k[t]$, nên nó phẳng. Chỉ có thớ trên $t = 0$ là rỗng.
-4. Lớp của $tx - 1$. Nó bị triệt tiêu bởi $t$, và nó khác $0$, vì $t^2x - t$ không chia hết $tx - 1$.
+4. Lớp của $tx - 1$. Nó bị triệt tiêu bởi $t$, và nó khác $0$, vì $tx - 1$ không phải là một bội của $t^2x - t$.
 :::
 
 ::: answer chk:flm-flat
