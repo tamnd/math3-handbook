@@ -1,0 +1,12 @@
+key: borell1975
+type: article
+authors: [Christer Borell]
+title: The Brunn-Minkowski inequality in Gauss space
+journal: Inventiones Mathematicae
+volume: 30
+number: 2
+year: 1975
+pages: 207-216
+doi: 10.1007/BF01425510
+open: false
+note: Proves that half-spaces have the smallest neighborhoods among the sets with a given Gaussian measure.

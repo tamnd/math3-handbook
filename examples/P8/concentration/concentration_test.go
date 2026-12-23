@@ -87,19 +87,40 @@ func TestCapSmall(t *testing.T) {
 		s += math.Exp(lg1-lg2-math.Log(math.Pi)/2+498.5*math.Log1p(-x*x)) * 0.7 / steps
 	}
 	near(t, "small cap", c/s, 1, 1e-6)
+	near(t, "small cap", c*1e22, 1.448, 1e-3)
+	near(t, "n = 10000", 2*Cap(10000, 0.1)*1e23, 1.19, 0.005)
 }
 
-func TestNumbers(t *testing.T) {
-	for _, n := range []int{10, 100, 1000, 10000, 1000000} {
-		m, s := MaxMoments(n)
-		t.Logf("max of %d: mean %.4f sd %.4f", n, m, s)
+// The table of ex:cms-maximum.
+func TestMaximum(t *testing.T) {
+	for _, c := range []struct {
+		n        int
+		mean, sd float64
+	}{{10, 1.54, 0.587}, {100, 2.51, 0.429}, {1000, 3.24, 0.351}, {10000, 3.85, 0.304}, {1000000, 4.86, 0.248}} {
+		m, s := MaxMoments(c.n)
+		near(t, "mean of the maximum", m, c.mean, 5.1e-3)
+		near(t, "its standard deviation", s, c.sd, 5.1e-4)
 	}
-	for _, c := range [][2]int{{1000, 100}, {1000, 10}, {1000, 500}} {
-		m, s := ProjectionLength(c[0], c[1])
-		t.Logf("projection %v: mean %.5f sd %.5f root %.5f", c, m, s, math.Sqrt(float64(c[1])/float64(c[0])))
+}
+
+// The numbers of ex:cms-subspace and of fig:cms-projection.
+func TestProjectionLength(t *testing.T) {
+	m, s := ProjectionLength(1000, 100)
+	near(t, "distance to a subspace", m, 0.3155, 5e-5)
+	near(t, "its standard deviation", s, 0.021, 5e-4)
+	for _, c := range []struct {
+		m    int
+		want float64
+	}{{10, 0.220}, {50, 0.097}, {250, 0.039}} {
+		_, s := ProjectionLength(1000, c.m)
+		near(t, "relative error", s*math.Sqrt(1000/float64(c.m)), c.want, 5e-4)
 	}
-	for _, n := range []int{100, 1000, 10000} {
-		m, s := Spread(gen(1), n, 20000000/n/10)
+}
+
+// The spread of the four functions of Section 3.9.
+func TestSpread(t *testing.T) {
+	for _, n := range []int{10, 100, 1000, 10000} {
+		m, s := Spread(gen(1), n, 2000)
 		t.Logf("n = %d: mean %.3f sd %.3f", n, m, s)
 	}
 }
@@ -124,6 +145,6 @@ func TestLeast(t *testing.T) {
 		xs[i] = Gauss(rng, 1000)
 	}
 	for _, m := range []int{60, 80, 100, 120, 140, 160, 180, 200, 250} {
-		t.Logf("m = %d: share %.2f", m, Keeps(rng, xs, m, 0.2, 50))
+		t.Logf("m = %d: share %.2f", m, Keeps(rng, xs, m, 0.2, 20))
 	}
 }

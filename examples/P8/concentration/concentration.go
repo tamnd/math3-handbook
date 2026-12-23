@@ -29,7 +29,7 @@ func Band(n int, eps float64) float64 {
 }
 
 // Cap returns the measure of the cap x_1 >= eps of the unit sphere of R^n, for
-// n >= 2 and 0 < eps <= 1.
+// n >= 2 and 0 < eps <= 1. It returns 0 if the first term is below 1e-300.
 func Cap(n int, eps float64) float64 {
 	_, d := start(n, eps)
 	m := n%2 + 4
@@ -37,7 +37,7 @@ func Cap(n int, eps float64) float64 {
 		d *= (1 - eps*eps) * float64(m-2) / float64(m-1)
 	}
 	s := 0.0
-	for d > 1e-17*eps*eps*s { // the rest of the series is at most d/eps^2
+	for d > 1e-300 && d > 1e-17*eps*eps*s { // the rest is at most d/eps^2
 		s += d
 		d *= (1 - eps*eps) * float64(m-2) / float64(m-1)
 		m += 2

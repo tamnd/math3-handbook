@@ -3767,3 +3767,49 @@
     vi: [định lý nhúng Skorokhod]
   home: P4/13-donsker/06-dnsk-skorokhod
   prerequisites: [brownian-motion, stopping-time]
+
+- id: spherical-cap
+  term:
+    en: spherical cap
+    vi: chỏm cầu
+  forms:
+    en: [spherical caps, cap of the sphere]
+    vi: []
+  home: P8/03-concentration/01-cms-opening
+  prerequisites: [surface-measure]
+- id: concentration-function
+  term:
+    en: concentration function
+    vi: hàm tập trung
+  forms:
+    en: [concentration functions]
+    vi: []
+  home: P8/03-concentration/02-cms-function
+  prerequisites: [metric-space, probability-measure, borel-set]
+- id: concentration-of-measure
+  term:
+    en: concentration of measure
+    vi: sự tập trung độ đo
+  forms:
+    en: [measure concentration]
+    vi: [tập trung độ đo]
+  home: P8/03-concentration/02-cms-function
+  prerequisites: [concentration-function, lipschitz-map, median]
+- id: gaussian-concentration
+  term:
+    en: Gaussian concentration inequality
+    vi: bất đẳng thức tập trung Gauss
+  forms:
+    en: [Gaussian concentration]
+    vi: [tập trung Gauss]
+  home: P8/03-concentration/03-cms-gauss
+  prerequisites: [gaussian-random-vector, lipschitz-map]
+- id: gaussian-isoperimetric-inequality
+  term:
+    en: Gaussian isoperimetric inequality
+    vi: bất đẳng thức đẳng chu Gauss
+  forms:
+    en: [Gaussian isoperimetry]
+    vi: []
+  home: P8/03-concentration/05-cms-isoperimetry
+  prerequisites: [gaussian-random-vector, borel-set]
