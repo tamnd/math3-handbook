@@ -21,7 +21,7 @@ $$ (x, y) \cdot (x, -y) = (x^2 + y^2,\ 0) = (1, 0) . $$
 Vậy mỗi $C(A)$ là một nhóm abel, và mỗi ánh xạ $C(A) \to C(B)$ là một đồng cấu nhóm.
 
 ::: example ex:fop-circle-13 (Đường tròn trên hai vành hữu hạn)
-1. Trong $\mathbb{F}_{13}$ ta có $5^2 = -1$. Vậy $x^2 + y^2 = (x + 5y)(x - 5y)$, và $u = x + 5y$ là một phần tử khả nghịch với mỗi điểm của đường tròn, có nghịch đảo là $x - 5y$. Ta lấy lại được $x = (u + u^{-1})/2$ và $y = (u - u^{-1})/10$. Ánh xạ $(x, y) \mapsto x + 5y$ tôn trọng các tích, vì $5$ đóng vai của $t$. Do đó nó là một đẳng cấu nhóm
+1. Trong $\mathbb{F}_{13}$ ta có $5^2 = -1$. Vậy $x^2 + y^2 = (x + 5y)(x - 5y)$, và $u = x + 5y$ là một phần tử khả nghịch với mỗi điểm của đường tròn, có nghịch đảo là $x - 5y$. Ta lấy lại được $x = (u + u^{-1})/2$ và $y = (u - u^{-1})/10$. Ánh xạ $(x, y) \mapsto x + 5y$ tôn trọng các tích, vì $5$ đóng vai trò của $t$. Do đó nó là một đẳng cấu nhóm
 $$ C(\mathbb{F}_{13}) \to \mathbb{F}_{13}^\times , $$
 và $C(\mathbb{F}_{13})$ là nhóm cyclic có $12$ phần tử. Số $2$ sinh ra $\mathbb{F}_{13}^\times$. Nó ứng với điểm $(11, 6)$, và các lũy thừa của điểm này chạy qua cả mười hai điểm.
 2. Trong $\mathbb{Z}/8$ các bình phương là $0, 1, 4$. Các tổng duy nhất của hai bình phương mà bằng $1$ là $1 + 0$ và $0 + 1$. Một số lẻ có bình phương là $1$, còn $0$ và $4$ có bình phương là $0$. Vậy $C(\mathbb{Z}/8)$ gồm $4 \cdot 2 + 2 \cdot 4 = 16$ điểm. Phép rút gọn đến $C(\mathbb{Z}/2) = \{ (1, 0), (0, 1) \}$ gửi tám điểm đến mỗi điểm trong hai điểm đó.
@@ -37,7 +37,7 @@ Chính cặp $(x, y)$ gồm hai biến cũng là một nghiệm: nó là một p
 $$ B \otimes_{\mathbb{Z}} B = \mathbb{Z}[x, y, u, v]/(x^2 + y^2 - 1,\ u^2 + v^2 - 1) , $$
 và mỗi cặp nghiệm trong mỗi vành là một ảnh của riêng cặp này. Một đẳng thức giữa các đa thức chỉ cần được kiểm tra một lần, trong vành này.
 
-Lược đồ $X$ là một không gian có vô hạn điểm, với các đường cong và các điểm đóng trên mỗi số nguyên tố. Hàm tử $C$ là một quy tắc từ các vành đến các tập hợp. Mục đích thứ nhất của chương này là thấy rằng cả hai chứa cùng một thông tin. Mục đích thứ hai là xuất phát từ một quy tắc. Chẳng hạn, gọi $P(A)$ là tập các môđun con của $A^4$ mà là mặt phẳng theo một nghĩa thích hợp. Có hay không một lược đồ mà các điểm với giá trị trong $A$ là $P(A)$? Không có phương trình nào được cho, nên ta cần một phương pháp.
+Lược đồ $X$ là một không gian có vô hạn điểm, với các đường cong và các điểm đóng trên mỗi số nguyên tố. Hàm tử $C$ là một quy tắc từ các vành đến các tập hợp. Mục đích thứ nhất của chương này là thấy rằng cả hai chứa cùng một thông tin. Mục đích thứ hai là xuất phát từ một quy tắc. Chẳng hạn, gọi $P(A)$ là tập các môđun con của $A^4$ là “mặt phẳng” theo một nghĩa thích hợp. Có hay không một lược đồ mà các điểm với giá trị trong $A$ là $P(A)$? Không có phương trình nào được cho, nên ta cần một phương pháp.
 
 ::: check chk:fop-opening
 1. Liệt kê $C(\mathbb{F}_3)$ và chứng tỏ rằng nó là một nhóm cyclic. Phần tử nào sinh ra nó?

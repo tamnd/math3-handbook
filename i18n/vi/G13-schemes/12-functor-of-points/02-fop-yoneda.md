@@ -47,7 +47,7 @@ Cho $k$ là một vành, và cho $X$ và $Y$ là các $k$-lược đồ. Ta gử
 ::: proof
 Với một tập mở afin $U = \operatorname{Spec} B$ của $X$, gọi $i_U \in X(B)$ là phép bao hàm $U \to X$.
 
-*Dựng $f$.* Cho $\alpha$ là một phép biến đổi tự nhiên, và đặt $f_U = \alpha_B(i_U) : U \to Y$. Cho $V = \operatorname{Spec} B' \subseteq U$ là một tập mở afin nhỏ hơn. Đồng cấu $B \to B'$ gửi $i_U$ đến $i_V$. Vậy $f_V = f_U|_V$, vì $\alpha$ là tự nhiên. Bây giờ cho $U$ và $U'$ là hai tập mở afin bất kỳ. Các tập mở afin $V \subseteq U \cap U'$ phủ $U \cap U'$ (@prop:schm-basis), và trên mỗi tập đó $f_U$ và $f_{U'}$ bằng $f_V$. Vậy $f_U = f_{U'}$ trên $U \cap U'$. Theo @prop:lrs-glue-morphisms có đúng một cấu xạ $f : X \to Y$ với $f|_U = f_U$ với mọi $U$. Nó là một $k$-cấu xạ, vì các $f_U$ là như vậy.
+*Dựng $f$.* Cho $\alpha$ là một phép biến đổi tự nhiên, và đặt $f_U = \alpha_B(i_U) : U \to Y$. Cho $V = \operatorname{Spec} B' \subseteq U$ là một tập mở afin nhỏ hơn. Đồng cấu $B \to B'$ gửi $i_U$ đến $i_V$. Vậy $f_V = f_U|_V$, vì $\alpha$ là tự nhiên. Bây giờ cho $U$ và $U'$ là hai tập mở afin bất kỳ. Các tập mở afin $V \subseteq U \cap U'$ phủ $U \cap U'$ (@prop:schm-basis), và trên mỗi tập đó $f_U$ và $f_{U'}$ bằng $f_V$. Vậy $f_U = f_{U'}$ trên $U \cap U'$. Theo @prop:lrs-glue-morphisms có đúng một cấu xạ $f : X \to Y$ sao cho $f|_U = f_U$ với mọi $U$. Nó là một $k$-cấu xạ, vì các $f_U$ là như vậy.
 
 *Cấu xạ $f$ cho lại $\alpha$.* Cho $s \in X(A)$. Nghịch ảnh của các tập mở afin của $X$ phủ $\operatorname{Spec} A$. Vậy có các phần tử $a_1, \dots, a_m \in A$ sinh ra iđêan đơn vị sao cho $s$ gửi $D(a_j)$ vào một tập mở afin $U_j = \operatorname{Spec} B_j$. Gọi $t_j : D(a_j) \to U_j$ là thu hẹp, nên $s|_{D(a_j)} = i_{U_j} \circ t_j$. Ta dùng tính tự nhiên của $\alpha$ cho $A \to A_{a_j}$, rồi cho đồng cấu $B_j \to A_{a_j}$ của $t_j$:
 $$ \alpha(s)|_{D(a_j)} = \alpha(i_{U_j} \circ t_j) = f_{U_j} \circ t_j = (f \circ s)|_{D(a_j)} . $$ {#eq:fop-local-test}
@@ -60,11 +60,11 @@ Các $k$-đại số tạo thành một lớp thực sự, nhưng một phép bi
 
 ::: example ex:fop-formulas (Công thức là cấu xạ)
 1. Quy tắc $(a_0, \dots, a_n) \mapsto [a]$ của @lem:schm-vector-map gửi một vectơ unimodular đến một điểm của $\mathbb{P}^n(A)$, và nó tương thích với các đồng cấu vành. Vậy nó là một cấu xạ $\mathbb{A}^{n + 1} \setminus \{ 0 \} \to \mathbb{P}^n$. Ta không cần đến các bản đồ.
-2. Một quy tắc cho một phần tử của $A$ với mỗi ma trận khả nghịch trên $A$, tương thích với mọi đồng cấu $A \to B$, là một cấu xạ $\operatorname{GL}_n \to \mathbb{A}^1$. Vậy nó là một phần tử của $\mathbb{Z}[x_{ij}, 1/\det]$. Đó là một đa thức theo các phần tử của ma trận và theo $1/\det$, với hệ số nguyên, dùng được cho mọi vành.
+2. Một quy tắc gán cho mỗi ma trận khả nghịch trên $A$ một phần tử của $A$, tương thích với mọi đồng cấu $A \to B$, là một cấu xạ $\operatorname{GL}_n \to \mathbb{A}^1$. Vậy nó là một phần tử của $\mathbb{Z}[x_{ij}, 1/\det]$. Đó là một đa thức theo các phần tử của ma trận và theo $1/\det$, với hệ số nguyên, dùng được cho mọi vành.
 :::
 
 ::: pitfall pit:fop-fields (Các trường là chưa đủ)
-Các lược đồ $\operatorname{Spec} k$ và $\operatorname{Spec} k[\varepsilon]$ trên một trường $k$ có cùng các điểm trong mỗi $k$-đại số $K$ là một trường: chỉ một điểm, vì $\varepsilon$ phải đi đến $0$. Nhưng hai lược đồ này khác nhau. Vành $A = k[\varepsilon]$ thấy được điều đó. Ở đó lược đồ thứ hai có các điểm $\varepsilon \mapsto c\varepsilon$ với $c \in k$. Ta cần các vành thử có phần tử lũy linh.
+Các lược đồ $\operatorname{Spec} k$ và $\operatorname{Spec} k[\varepsilon]$ trên một trường $k$ có cùng các điểm trong mỗi $k$-đại số $K$ mà bản thân là một trường: chỉ một điểm, vì $\varepsilon$ phải đi đến $0$. Nhưng hai lược đồ này khác nhau. Vành $A = k[\varepsilon]$ thấy được điều đó. Ở đó lược đồ thứ hai có các điểm $\varepsilon \mapsto c\varepsilon$ với $c \in k$. Ta cần các vành thử có phần tử lũy linh.
 :::
 
 ::: check chk:fop-yoneda

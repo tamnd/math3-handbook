@@ -23,7 +23,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fop-zariski
-1. Cho $T$ là hợp rời của hai tập mở khác rỗng $T_1$ và $T_2$. Ánh xạ hằng $0$ trên $T_1$ và ánh xạ hằng $1$ trên $T_2$ trùng nhau trên phần giao rỗng. Nhưng không có ánh xạ hằng nào trên $T$ thu hẹp thành cả hai.
+1. Cho $T$ là hợp rời của hai tập mở khác rỗng $T_1$ và $T_2$. Ánh xạ hằng $0$ trên $T_1$ và ánh xạ hằng $1$ trên $T_2$ trùng nhau trên phần giao rỗng. Nhưng không có ánh xạ hằng nào trên $T$ có thu hẹp là cả hai ánh xạ này.
 2. Đó là tập mở $D(\xi)$ gồm các điểm mà tại đó giá trị của $\xi$ khác $0$. Kéo lùi của $\xi$ theo $g$ khả nghịch khi và chỉ khi $g$ có ảnh nằm trong $D(\xi)$.
 3. Trong một trường, mỗi phần tử là $0$ hoặc khả nghịch. Nhưng $F''$ không phải là một hàm tử con mở. Với $T = \mathbb{A}^1$ và tọa độ $\xi = x$, kéo lùi $g^\ast x$ là $0$ khi và chỉ khi $g$ phân tích qua lược đồ con đóng $V(x)$, và đây không phải là một lược đồ con mở.
 :::
@@ -36,16 +36,16 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fop-tangent
-1. Điều kiện trên $(v_1, v_2)$ tại điểm $(a, b)$ là $2bv_2 = 3a^2v_1$. Tại $(0, 0)$ điều kiện này là rỗng, và không gian tiếp xúc là mặt phẳng. Tại $(1, 1)$ nó là $2v_2 = 3v_1$. Trong một trường, các số $2$ và $3$ không cùng bằng $0$, nên không gian tiếp xúc là một đường thẳng.
+1. Điều kiện đối với $(v_1, v_2)$ tại điểm $(a, b)$ là $2bv_2 = 3a^2v_1$. Tại $(0, 0)$ điều kiện này luôn đúng, và không gian tiếp xúc là mặt phẳng. Tại $(1, 1)$ nó là $2v_2 = 3v_1$. Trong một trường, các số $2$ và $3$ không cùng bằng $0$, nên không gian tiếp xúc là một đường thẳng.
 2. Đó là đường thẳng sinh bởi $e_1 + 2\varepsilon e_2 - \varepsilon e_3$.
-3. Các phần tử $c\varepsilon$ với $c \in k$ đều có bình phương $0$, nên $T_0F$ có số chiều $1$. Tập $F(k)$ có một phần tử là $0$.
+3. Các phần tử $c\varepsilon$ với $c \in k$ đều có bình phương $0$, nên $T_0F$ có số chiều $1$. Tập $F(k)$ chỉ có một phần tử là $0$.
 :::
 
 ::: answer chk:fop-groups
 1. Đặt $d = x_{11}x_{22} - x_{12}x_{21}$. Đồng cấu là $x_{11} \mapsto x_{22}/d$, $x_{22} \mapsto x_{11}/d$, $x_{12} \mapsto -x_{12}/d$, $x_{21} \mapsto -x_{21}/d$.
 2. Không. Ta có $(1 + s)(1 + t) = 1 + s + t + st$, và $st \ne 0$ trong $A$. Vậy ảnh của $s + t$ không phải là tích của các ảnh.
 3. Thớ là $\operatorname{Spec}\mathbb{F}_p[x]/(x^6 - 1)$. Đạo hàm $6x^5$ không có nghiệm chung với $x^6 - 1$ khi $p \ge 5$, nên thớ là thu gọn. Với $p = 2$ và $p = 3$, đa thức là $(x^3 - 1)^2$ và $(x^2 - 1)^3$, và thớ không thu gọn.
-4. Ta có $(1 + c\varepsilon)^n = 1 + nc\varepsilon$. Vậy $T_1\mu_n$ là $0$ nếu $n \ne 0$ trong $k$, và nó là $k$ nếu đặc số của $k$ chia hết $n$.
+4. Ta có $(1 + c\varepsilon)^n = 1 + nc\varepsilon$. Vậy $T_1\mu_n$ là $0$ nếu $n \ne 0$ trong $k$, và nó là $k$ nếu đặc số của $k$ là một ước của $n$.
 :::
 
 ::: answer chk:fop-moduli
@@ -68,7 +68,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fop-integer-circle
-Cho $x^2 + y^2 = 1$ với các số nguyên. Khi đó $x^2 \le 1$ và $y^2 \le 1$, và đúng một trong hai bình phương là $1$. Các điểm là $(\pm 1, 0)$ và $(0, \pm 1)$. Điểm $(0, 1)$ có bình phương $(-1, 0)$ và lập phương $(0, -1)$. Vậy nhóm là cyclic cấp $4$.
+Xét một nghiệm nguyên của $x^2 + y^2 = 1$. Khi đó $x^2 \le 1$ và $y^2 \le 1$, và đúng một trong hai bình phương là $1$. Các điểm là $(\pm 1, 0)$ và $(0, \pm 1)$. Điểm $(0, 1)$ có bình phương $(-1, 0)$ và lập phương $(0, -1)$. Vậy nhóm là cyclic cấp $4$.
 :::
 
 ::: solution exr:fop-gl2-six
@@ -100,7 +100,7 @@ Theo định lý phần dư Trung Hoa, $\mathbb{Z}[x]/(x^2 - x) \cong \mathbb{Z}
 :::
 
 ::: solution exr:fop-circle-gm
-Với một $R$-đại số $A$ và $(x, y) \in C(A)$, đặt $u = x + iy$. Vì $(x + iy)(x - iy) = x^2 + y^2 = 1$, nó khả nghịch. Do $i^2 = -1$ ta có $(x + iy)(x' + iy') = (xx' - yy') + i(xy' + yx')$. Vậy $(x, y) \mapsto u$ là một đồng cấu $C(A) \to A^\times$. Nó tự nhiên theo $A$.
+Với một $R$-đại số $A$ và $(x, y) \in C(A)$, đặt $u = x + iy$. Vì $(x + iy)(x - iy) = x^2 + y^2 = 1$, phần tử này khả nghịch. Do $i^2 = -1$ ta có $(x + iy)(x' + iy') = (xx' - yy') + i(xy' + yx')$. Vậy $(x, y) \mapsto u$ là một đồng cấu $C(A) \to A^\times$. Nó tự nhiên theo $A$.
 
 Ánh xạ ngược là
 $$ u \mapsto \Bigl(\frac{u + u^{-1}}{2},\ \frac{u - u^{-1}}{2i}\Bigr) . $$
@@ -114,7 +114,7 @@ Một cấu xạ $\mathbb{G}_m \to \mathbb{G}_m$ là một phần tử khả ngh
 :::
 
 ::: solution exr:fop-count-subspaces
-Ta đếm các danh sách $(v_1, \dots, v_r)$ gồm các vectơ độc lập trong $\mathbb{F}_q^n$. Vectơ $v_{i + 1}$ có thể là mỗi vectơ nằm ngoài không gian sinh bởi $v_1, \dots, v_i$, và không gian này có $q^i$ phần tử. Vậy có $\prod_{i = 0}^{r - 1}(q^n - q^i)$ danh sách. Theo cùng lập luận với $n = r$, mỗi không gian con có số chiều $r$ có $\prod_{i = 0}^{r - 1}(q^r - q^i)$ cơ sở. Thương là số các không gian con.
+Ta đếm các danh sách $(v_1, \dots, v_r)$ gồm các vectơ độc lập trong $\mathbb{F}_q^n$. Vectơ $v_{i + 1}$ có thể là bất kỳ vectơ nào nằm ngoài không gian sinh bởi $v_1, \dots, v_i$, và không gian này có $q^i$ phần tử. Vậy có $\prod_{i = 0}^{r - 1}(q^n - q^i)$ danh sách. Theo cùng lập luận với $n = r$, mỗi không gian con có số chiều $r$ có $\prod_{i = 0}^{r - 1}(q^r - q^i)$ cơ sở. Thương là số các không gian con.
 
 Với $r = 2$, $n = 4$, ta được $15 \cdot 14/(3 \cdot 2) = 35$ khi $q = 2$, và $80 \cdot 78/(8 \cdot 6) = 130$ khi $q = 3$.
 :::
@@ -126,21 +126,21 @@ Với $r = 2$, $n = 4$, ta được $15 \cdot 14/(3 \cdot 2) = 35$ khi $q = 2$, 
 ::: solution exr:fop-sequences
 1. Cho $a_1, \dots, a_r$ sinh ra iđêan đơn vị của $A$, và cho $\xi_i \in F(A_{a_i})$ trùng nhau trên các vành $A_{a_ia_j}$. Với mỗi $m$, các số hạng thứ $m$ dán lại thành đúng một phần tử của $A$, vì $A \mapsto A$ là hàm tử của $\mathbb{A}^1$. Chỉ có hữu hạn phần tử trong số này khác $0$, vì có hữu hạn $\xi_i$, và mỗi phần tử này có hữu hạn số hạng khác $0$. Vậy $F$ là một bó Zariski.
 
-   Các phần tử của $T_0F$ là các dãy $(c_1\varepsilon, c_2\varepsilon, \dots)$ với $c_m \in k$ và hữu hạn $c_m \ne 0$. Phép cộng và phép nhân với các vô hướng tác động lên từng số hạng. Vậy $T_0F$ là một không gian vectơ trên $\mathbb{F}_2$ với một cơ sở vô hạn đếm được. Nó là một tập vô hạn đếm được.
+   Các phần tử của $T_0F$ là các dãy $(c_1\varepsilon, c_2\varepsilon, \dots)$ với $c_m \in k$ và chỉ có hữu hạn $c_m \ne 0$. Phép cộng và phép nhân với các vô hướng tác động lên từng số hạng. Vậy $T_0F$ là một không gian vectơ trên $\mathbb{F}_2$ có một cơ sở vô hạn đếm được. Nó là một tập vô hạn đếm được.
 2. Giả sử $X$ biểu diễn $F$, và gọi $x \in X(k)$ là điểm của dãy $0$. Các phép toán của một không gian tiếp xúc được xác định bởi hàm tử. Vậy $T_0F \cong \operatorname{Hom}_k(E, k)$ với $E = \mathfrak{m}/\mathfrak{m}^2$, theo @prop:fop-tangent. Nếu $E$ có số chiều hữu hạn thì đối ngẫu này là một tập hữu hạn. Nếu $E$ có một cơ sở vô hạn $I$ thì đối ngẫu là tập mọi hàm $I \to \mathbb{F}_2$, tức là tập mọi tập con của $I$. Tập này không đếm được. Trong cả hai trường hợp nó không phải là một tập vô hạn đếm được, mâu thuẫn.
 :::
 
 ::: solution exr:fop-separated
-1. Gọi $x$ là điểm ảnh. Hợp thành $k \to \kappa(x) \to k$ là đồng nhất, nên $\kappa(x) = k$. Ta kiểm tra cấu xạ này trên các tập mở afin $U = \operatorname{Spec} B$ của $X$. Nếu $x \in U$ thì cấu xạ được cho bởi một đồng cấu của các $k$-đại số $B \to k$. Nó là toàn ánh, nên $\operatorname{Spec} k \to U$ là một phép nhúng đóng. Nếu $x \notin U$ thì nghịch ảnh của $U$ là rỗng, và lược đồ rỗng là một lược đồ con đóng của $U$. Tính chất là một phép nhúng đóng có tính địa phương trên $X$, nên ta có điều cần chứng minh.
-2. Cho $d : G \times_k G \to G$ là cấu xạ $(g, h) \mapsto gh^{-1}$ trên các điểm. Một cặp $(g, h) \in G(T) \times G(T)$ thỏa mãn $g = h$ khi và chỉ khi $d(g, h)$ là phần tử đơn vị của $G(T)$. Xét hình vuông gồm đường chéo $G \to G \times_k G$, cấu xạ $d$, cấu xạ cấu trúc $G \to \operatorname{Spec} k$ và $e : \operatorname{Spec} k \to G$. Vậy hình vuông này là một tích thớ. Theo phần 1, cấu xạ $e$ là một phép nhúng đóng. Một phép đổi cơ sở của một phép nhúng đóng là một phép nhúng đóng (@prop:fpr-immersions). Vậy đường chéo là một phép nhúng đóng, và $G$ tách.
+1. Gọi $x$ là điểm ảnh. Hợp thành $k \to \kappa(x) \to k$ là đồng nhất, nên $\kappa(x) = k$. Ta kiểm tra cấu xạ này trên các tập mở afin $U = \operatorname{Spec} B$ của $X$. Nếu $x \in U$ thì cấu xạ được cho bởi một đồng cấu của các $k$-đại số $B \to k$. Nó là toàn ánh, nên $\operatorname{Spec} k \to U$ là một phép nhúng đóng. Nếu $x \notin U$ thì nghịch ảnh của $U$ là rỗng, và lược đồ rỗng là một lược đồ con đóng của $U$. Tính chất “là một phép nhúng đóng” có tính địa phương trên $X$, nên ta có điều cần chứng minh.
+2. Cho $d : G \times_k G \to G$ là cấu xạ $(g, h) \mapsto gh^{-1}$ trên các điểm. Một cặp $(g, h) \in G(T) \times G(T)$ thỏa mãn $g = h$ khi và chỉ khi $d(g, h)$ là phần tử đơn vị của $G(T)$. Xét hình vuông gồm đường chéo $G \to G \times_k G$, cấu xạ $d$, cấu xạ cấu trúc $G \to \operatorname{Spec} k$ và $e : \operatorname{Spec} k \to G$. Theo điều vừa nêu, hình vuông này là một tích thớ. Theo phần 1, cấu xạ $e$ là một phép nhúng đóng. Một phép đổi cơ sở của một phép nhúng đóng là một phép nhúng đóng (@prop:fpr-immersions). Vậy đường chéo là một phép nhúng đóng, và $G$ tách.
 :::
 
 ::: solution exr:fop-orthogonal
 Một điểm trên $1$ là $1 + \varepsilon N$ với một ma trận $N$ trên $k$. Ta có
 $$ (1 + \varepsilon N)^{\mathsf{T}}(1 + \varepsilon N) = 1 + \varepsilon(N + N^{\mathsf{T}}) . $$
-Vậy không gian tiếp xúc là không gian của các ma trận với $N^{\mathsf{T}} = -N$.
+Vậy không gian tiếp xúc là không gian các ma trận thỏa mãn $N^{\mathsf{T}} = -N$.
 
-Nếu $\operatorname{char} k \ne 2$ thì đường chéo của $N$ là $0$, và các phần tử ở trên đường chéo là tự do. Số chiều là $n(n - 1)/2$. Nếu $\operatorname{char} k = 2$ thì điều kiện là $N^{\mathsf{T}} = N$. Đường chéo cũng tự do, và số chiều là $n(n + 1)/2$.
+Nếu $\operatorname{char} k \ne 2$ thì đường chéo của $N$ là $0$, và các phần tử nằm phía trên đường chéo là tự do. Số chiều là $n(n - 1)/2$. Nếu $\operatorname{char} k = 2$ thì điều kiện là $N^{\mathsf{T}} = N$. Đường chéo cũng tự do, và số chiều là $n(n + 1)/2$.
 
 Lược đồ $\operatorname{O}_1$ được cho bởi $x^2 = 1$, nên nó là $\mu_2$. Với $\operatorname{char} k \ne 2$, nó gồm hai điểm $\operatorname{Spec} k$, và nó trơn. Với $\operatorname{char} k = 2$, nó là $\operatorname{Spec} k[x]/((x - 1)^2)$. Lược đồ này không thu gọn, nên nó không trơn.
 :::
@@ -155,11 +155,11 @@ Với phần 2, hãy viết đồng cấu thành một đa thức $f$ bậc nh�
 $$ f(x + y) = f(x)f(y) \quad\text{trong } \mathbb{F}_p[x, y]/(x^p, y^p) . $$
    Phần tử đơn vị đi đến phần tử đơn vị, nên $f_0 = 1$. Ta so sánh các hệ số của $y$. Chúng là các đa thức theo $x$ có bậc nhỏ hơn $p$, và ta được $f'(x) = f_1f(x)$. Hệ số của $x^{p - 1}$ trong $f'$ là $0$, nên $f_1f_{p - 1} = 0$. Hệ số của $x^{m - 1}$ cho $mf_m = f_1f_{m - 1}$ với $1 \le m \le p - 1$, và do đó $m!f_m = f_1^m$. Với $m = p - 1$, ta được $f_1^p = 0$. Vậy $f_1 = 0$, mọi $f_m$ với $m \ge 1$ là $0$, và $f = 1$.
 
-   Một đẳng cấu $\alpha_p \to \mu_p$ rồi đến phép bao hàm $\mu_p \to \mathbb{G}_m$ sẽ là một đồng cấu đơn ánh trên các điểm. Đồng cấu tầm thường không đơn ánh trên $\alpha_p(\mathbb{F}_p[\varepsilon])$, một nhóm có $p$ phần tử. Vậy không có đẳng cấu nào như thế.
+   Hợp thành của một đẳng cấu $\alpha_p \to \mu_p$ với phép bao hàm $\mu_p \to \mathbb{G}_m$ sẽ là một đồng cấu đơn ánh trên các điểm. Đồng cấu tầm thường không đơn ánh trên $\alpha_p(\mathbb{F}_p[\varepsilon])$, một nhóm có $p$ phần tử. Vậy không có đẳng cấu nào như thế.
 :::
 
 ::: solution exr:fop-distinct-points
-Cấu xạ $Z \to T$ phẳng và trình bày hữu hạn, vì một cách địa phương trên $T$ nó được cho bởi đại số tự do $A[x]/(f)$. Một cấu xạ là étale khi nó trơn có số chiều tương đối $0$ (@def:smo-etale). Vì $T$ là Noether địa phương, @thm:flm-smooth cho phép ta kiểm tra điều này trên các thớ. Thớ trên $t \in T$ là $\operatorname{Spec}\kappa[x]/(f_t)$ với $\kappa = \kappa(t)$ và $f_t$ là ảnh của $f$.
+Cấu xạ $Z \to T$ phẳng và trình bày hữu hạn, vì một cách địa phương trên $T$ nó được cho bởi đại số tự do $A[x]/(f)$. Một cấu xạ là étale khi nó trơn với số chiều tương đối $0$ (@def:smo-etale). Vì $T$ là Noether địa phương, @thm:flm-smooth cho phép ta kiểm tra điều này trên các thớ. Thớ trên $t \in T$ là $\operatorname{Spec}\kappa[x]/(f_t)$ với $\kappa = \kappa(t)$ và $f_t$ là ảnh của $f$.
 
 Theo tiêu chuẩn Jacobi cho một phương trình một biến, thớ này étale trên $\kappa$ khi và chỉ khi $f_t$ và đạo hàm $f_t'$ của nó sinh ra iđêan đơn vị của $\kappa[x]$. Điều này có nghĩa là $f_t$ không có nghiệm bội trong một bao đóng đại số của $\kappa$. Theo tính chất của biệt thức, điều này đúng khi và chỉ khi $\Delta(t) = \Delta(c_1(t), \dots, c_n(t)) \ne 0$ trong $\kappa$.
 
@@ -190,10 +190,10 @@ $$ J_\varphi = \{ a + \varepsilon b : a \in I,\ b + I = \varphi(a) \} . $$
 :::
 
 ::: solution exr:fop-count-mod-m
-1. Mỗi hạng tử trực tiếp $W$ hạng $r$ của $(\mathbb{Z}/m)^n$ là tự do, vì $\mathbb{Z}/m$ là một tích hữu hạn các vành địa phương. Các hàng của một ma trận cỡ $r \times n$ là một cơ sở của một hạng tử trực tiếp khi và chỉ khi các định thức con cỡ $r$ của nó sinh ra iđêan đơn vị. Điều này có nghĩa là các hàng độc lập modulo mỗi số nguyên tố $p$ chia hết $m$. Mỗi $W$ có $|\operatorname{GL}_r(\mathbb{Z}/m)|$ cơ sở. Vậy ta đếm các ma trận mà các định thức con cùng với $m$ có ước chung lớn nhất $1$, rồi chia. Hàm `Summands` trong `examples/G13/functors/` làm việc này. Với $\operatorname{Gr}(2, 4)$ và $m = 2, 3, 4$, nó tìm thấy $35, 130, 560$.
+1. Mỗi hạng tử trực tiếp $W$ hạng $r$ của $(\mathbb{Z}/m)^n$ là tự do, vì $\mathbb{Z}/m$ là một tích hữu hạn các vành địa phương. Các hàng của một ma trận cỡ $r \times n$ là một cơ sở của một hạng tử trực tiếp khi và chỉ khi các định thức con cỡ $r$ của nó sinh ra iđêan đơn vị. Điều này có nghĩa là các hàng độc lập modulo mỗi ước nguyên tố $p$ của $m$. Mỗi $W$ có $|\operatorname{GL}_r(\mathbb{Z}/m)|$ cơ sở. Vậy ta đếm các ma trận mà các định thức con cùng với $m$ có ước chung lớn nhất bằng $1$, rồi chia cho số cơ sở. Hàm `Summands` trong `examples/G13/functors/` làm việc này. Với $\operatorname{Gr}(2, 4)$ và $m = 2, 3, 4$, nó tìm thấy $35, 130, 560$.
 2. Với $m = \prod p^e$, số này là
 $$ \prod_{p \mid m} p^{(e - 1)r(n - r)} \prod_{i = 0}^{r - 1}\frac{p^n - p^i}{p^r - p^i} . $$
-   Các điểm trên một tích các vành là các danh sách điểm, và theo các bản đồ, một điểm trên $\mathbb{F}_p$ có $p^{(e - 1)r(n - r)}$ phép nâng lên $\mathbb{Z}/p^e$. Với $r = 1$, $n = 2$, số này là $\prod_{p \mid m}(p^e + p^{e - 1}) = m\prod_{p \mid m}(1 + 1/p)$. Với $m$ nguyên tố, nó là $m + 1$. Nếu $m = p^e$ với $e \ge 2$ thì nó là $m + p^{e - 1} > m + 1$. Nếu hai số nguyên tố khác nhau $p$ và $q$ chia hết $m$ thì nó lớn hơn $m + m/p > m + 1$. Vậy hai số bằng nhau khi và chỉ khi $m$ là số nguyên tố. Chương trình xác nhận công thức với $m \le 12$.
+   Các điểm trên một tích các vành là các danh sách điểm, và theo các bản đồ, một điểm trên $\mathbb{F}_p$ có $p^{(e - 1)r(n - r)}$ phép nâng lên $\mathbb{Z}/p^e$. Với $r = 1$, $n = 2$, số này là $\prod_{p \mid m}(p^e + p^{e - 1}) = m\prod_{p \mid m}(1 + 1/p)$. Với $m$ nguyên tố, nó là $m + 1$. Nếu $m = p^e$ với $e \ge 2$ thì nó là $m + p^{e - 1} > m + 1$. Nếu $m$ có hai ước nguyên tố khác nhau $p$ và $q$ thì nó lớn hơn $m + m/p > m + 1$. Vậy hai số bằng nhau khi và chỉ khi $m$ là số nguyên tố. Chương trình xác nhận công thức với $m \le 12$.
 :::
 
 ::: solution exr:fop-lean

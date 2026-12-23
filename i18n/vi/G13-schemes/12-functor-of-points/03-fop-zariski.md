@@ -11,7 +11,7 @@ reviewed_by: ""
 Cho $F$ là một hàm tử phản biến từ các $S$-lược đồ đến các tập hợp. Với một cấu xạ $g : T' \to T$ và $\xi \in F(T)$, ta viết $g^\ast\xi \in F(T')$ cho ảnh của $\xi$, và viết $\xi|_{T'}$ nếu $g$ là phép bao hàm của một lược đồ con mở. Những $F$ nào có dạng $h_X$? Có một điều kiện dễ thấy. Các cấu xạ dán được với nhau, nên các phần tử của $F(T)$ cũng phải dán được với nhau (@fig:fop-sheaf).
 
 ::: definition def:fop-sheaf (Bó Zariski)
-Hàm tử $F$ là một **bó Zariski** nếu điều sau đúng với mỗi $S$-lược đồ $T$ và mỗi phủ mở $T = \bigcup_i T_i$. Với mọi họ $\xi_i \in F(T_i)$ có $\xi_i|_{T_i \cap T_j} = \xi_j|_{T_i \cap T_j}$ với mọi $i, j$, có đúng một $\xi \in F(T)$ với $\xi|_{T_i} = \xi_i$ với mọi $i$.
+Hàm tử $F$ là một **bó Zariski** nếu điều sau đúng với mỗi $S$-lược đồ $T$ và mỗi phủ mở $T = \bigcup_i T_i$. Với mọi họ $\xi_i \in F(T_i)$ thỏa mãn $\xi_i|_{T_i \cap T_j} = \xi_j|_{T_i \cap T_j}$ với mọi $i, j$, tồn tại đúng một $\xi \in F(T)$ sao cho $\xi|_{T_i} = \xi_i$ với mọi $i$.
 
 Một hàm tử hiệp biến $G$ trên các $k$-đại số là một *bó Zariski* nếu điều sau đúng với mọi $a_1, \dots, a_r$ sinh ra iđêan đơn vị của một $k$-đại số $A$. Ánh xạ $G(A) \to \prod_i G(A_{a_i})$ là đơn ánh. Ảnh của nó là tập các họ có $\xi_i = \xi_j$ trong $G(A_{a_ia_j})$ với mọi $i, j$.
 :::
@@ -35,12 +35,12 @@ Các phần tử của $F$ trên ba tập mở của $T$, trùng nhau trên các
 Theo lập luận của phần 2, một đẳng cấu giữa các bó Zariski trên các lược đồ afin mở rộng được lên mọi $S$-lược đồ. Vậy một bó như vậy được xác định bởi các giá trị của nó trên các lược đồ afin, cùng với các ánh xạ giữa chúng. Ta có thể định nghĩa một hàm tử trên mọi lược đồ mà vẫn tính toán với các vành.
 
 ::: example ex:fop-not-sheaf (Các vectơ sai khác phần tử khả nghịch không dán được)
-Với một lược đồ $T$, xét các cặp $(a, b)$ trong $\Gamma(T, \mathcal{O}_T)^2$ sao cho tại mỗi điểm của $T$ một trong hai phần tử $a, b$ khả nghịch. Gọi $P(T)$ là tập các cặp này, sai khác phép nhân với các phần tử khả nghịch của $\Gamma(T, \mathcal{O}_T)$. Nó trông giống đường thẳng xạ ảnh. Cho $B = \mathbb{Z}[\sqrt{-5}]$, $w = 1 + \sqrt{-5}$ và $\bar{w} = 1 - \sqrt{-5}$. Theo @exr:schm-class-group, lớp của $(2, w)$ trên $D(2)$ và lớp của $(\bar{w}, 3)$ trên $D(3)$ trùng nhau trên $D(6)$, và không có phần tử nào của $P(\operatorname{Spec} B)$ thu hẹp thành cả hai lớp. Vậy $P$ không phải là một bó Zariski, và nó không phải là hàm tử của một lược đồ.
+Với một lược đồ $T$, xét các cặp $(a, b)$ trong $\Gamma(T, \mathcal{O}_T)^2$ sao cho tại mỗi điểm của $T$ ít nhất một trong hai phần tử $a, b$ khả nghịch. Gọi $P(T)$ là tập các cặp này, sai khác phép nhân với các phần tử khả nghịch của $\Gamma(T, \mathcal{O}_T)$. Nó trông giống đường thẳng xạ ảnh. Cho $B = \mathbb{Z}[\sqrt{-5}]$, $w = 1 + \sqrt{-5}$ và $\bar{w} = 1 - \sqrt{-5}$. Theo @exr:schm-class-group, lớp của $(2, w)$ trên $D(2)$ và lớp của $(\bar{w}, 3)$ trên $D(3)$ trùng nhau trên $D(6)$, và không có phần tử nào của $P(\operatorname{Spec} B)$ thu hẹp thành cả hai lớp. Vậy $P$ không phải là một bó Zariski, và nó không phải là hàm tử của một lược đồ.
 :::
 
 ## Các mảnh mở
 
-Điều kiện thứ hai nói rằng $F$ được phủ bởi các hàm tử của các lược đồ. Muốn vậy ta cần các hàm tử con mở, mà chưa biết một không gian nào.
+Điều kiện thứ hai nói rằng $F$ được phủ bởi các hàm tử của các lược đồ. Muốn vậy ta cần các hàm tử con mở, mà không cần biết trước một không gian nào.
 
 ::: definition def:fop-open-subfunctor (Hàm tử con mở)
 Một *hàm tử con* $F' \subseteq F$ cho một tập con $F'(T) \subseteq F(T)$ với mỗi $T$, sao cho $g^\ast$ gửi $F'(T)$ vào $F'(T')$ với mỗi $g : T' \to T$. Nó là một **hàm tử con mở** nếu với mỗi $T$ và mỗi $\xi \in F(T)$ có một tập mở $T_\xi \subseteq T$ với tính chất sau: với mỗi $S$-cấu xạ $g : T' \to T$
@@ -55,14 +55,14 @@ Cho các $F_i$ là các hàm tử con mở của $F$. Chúng phủ $F$ khi và c
 :::
 
 ::: proof
-Giả sử điều kiện trên các trường đúng. Cho $\xi \in F(T)$ và $t \in T$. Kéo lùi của $\xi$ theo $\operatorname{Spec}\kappa(t) \to T$ (@prop:schm-points) nằm trong $F_i(\kappa(t))$ với một $i$ nào đó. Theo @eq:fop-open-subfunctor, điểm $t$ nằm trong tập mở của $F_i$. Ngược lại, nếu các $F_i$ phủ $F$, hãy lấy $T = \operatorname{Spec} K$. Nó có một điểm, nên một trong các tập mở là $T$.
+Giả sử điều kiện về các trường đúng. Cho $\xi \in F(T)$ và $t \in T$. Kéo lùi của $\xi$ theo $\operatorname{Spec}\kappa(t) \to T$ (@prop:schm-points) nằm trong $F_i(\kappa(t))$ với một $i$ nào đó. Theo @eq:fop-open-subfunctor, điểm $t$ nằm trong tập mở của $F_i$. Ngược lại, nếu các $F_i$ phủ $F$, hãy lấy $T = \operatorname{Spec} K$. Nó có một điểm, nên một trong các tập mở là $T$.
 :::
 
 Điều này không mâu thuẫn với @pit:fop-fields. Các $F_i$ là mở, và chỉ khi đó các trường mới quyết định được.
 
 ## Định lý
 
-Như trong F6, ta gọi $F$ là [[representable-functor|biểu diễn được]] nếu nó đẳng cấu với $h_X$ với một $S$-lược đồ $X$. Một cách tương đương, có một phần tử phổ dụng $\xi \in F(X)$: với mỗi $T$ và $\eta \in F(T)$ có đúng một $g : T \to X$ với $g^\ast\xi = \eta$ (@prop:yon-universal). Trong @fig:fop-open-cover bạn thấy chứng minh của định lý tiếp theo.
+Như trong F6, ta gọi $F$ là [[representable-functor|biểu diễn được]] nếu có một $S$-lược đồ $X$ sao cho nó đẳng cấu với $h_X$. Một cách tương đương, có một phần tử phổ dụng $\xi \in F(X)$: với mỗi $T$ và $\eta \in F(T)$ có đúng một $g : T \to X$ với $g^\ast\xi = \eta$ (@prop:yon-universal). Trong @fig:fop-open-cover bạn thấy chứng minh của định lý tiếp theo.
 
 ::: theorem thm:fop-representable (Các hàm tử có một phủ gồm các lược đồ)
 Cho $F$ là một bó Zariski trên các $S$-lược đồ, và cho $F_i$ ($i \in I$) là các hàm tử con mở phủ $F$. Nếu mỗi $F_i$ được biểu diễn bởi một $S$-lược đồ $X_i$ thì $F$ được biểu diễn bởi một $S$-lược đồ $X$. Các $X_i$ là các lược đồ con mở của $X$ và phủ $X$, còn $X_i \cap X_j$ biểu diễn hàm tử con $F_i \cap F_j$.
@@ -88,7 +88,7 @@ Nếu $\Psi(\eta) = g$ thì các tập mở của $\eta$ là các $T_i$ theo bư
 Các phần tử $g_i^\ast\xi_i$ trùng nhau trên các phần giao. Ở đó $g_j = \varphi_{ij} \circ g_i$, nên $g_j^\ast\xi_j = g_i^\ast\varphi_{ij}^\ast\xi_j = g_i^\ast\xi_i$ theo @eq:fop-transition. Vì $F$ là một bó Zariski, có đúng một $\eta$ như trong @eq:fop-glue-element. Vậy $\Psi : F \to h_X$ là một đẳng cấu.
 :::
 
-Tính chất bó chỉ xuất hiện trong những dòng cuối. Không có nó, ta vẫn được một lược đồ $X$ và một ánh xạ $\Psi$. Với hàm tử $P$ của @ex:fop-not-sheaf, các điều kiện “$a$ khả nghịch” và “$b$ khả nghịch” cho hai hàm tử con mở phủ $P$. Mỗi hàm tử con được biểu diễn bởi $\mathbb{A}^1$, với tọa độ $b/a$ hoặc $a/b$. Lược đồ dán được là $\mathbb{P}^1$, nhưng $\Psi : P(\operatorname{Spec} B) \to \mathbb{P}^1(B)$ không phải là toàn ánh.
+Tính chất bó chỉ xuất hiện trong những dòng cuối. Không có nó, ta vẫn được một lược đồ $X$ và một ánh xạ $\Psi$. Với hàm tử $P$ của @ex:fop-not-sheaf, các điều kiện “$a$ khả nghịch” và “$b$ khả nghịch” cho hai hàm tử con mở phủ $P$. Mỗi hàm tử con được biểu diễn bởi $\mathbb{A}^1$, với tọa độ $b/a$ hoặc $a/b$. Lược đồ thu được khi dán là $\mathbb{P}^1$, nhưng $\Psi : P(\operatorname{Spec} B) \to \mathbb{P}^1(B)$ không phải là toàn ánh.
 
 ::: corollary cor:fop-local-base (Biểu diễn được trên các mảnh của đáy)
 Cho $F$ là một bó Zariski trên các $S$-lược đồ và $S = \bigcup_i S_i$ là một phủ mở. Nếu thu hẹp của $F$ lên các $S_i$-lược đồ là biểu diễn được với mỗi $i$ thì $F$ là biểu diễn được.

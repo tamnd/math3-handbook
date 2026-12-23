@@ -21,7 +21,7 @@ Sau đó ta đảo ngược câu hỏi. Một quy tắc có trước, và ta đi
 Sau chương này, bạn có thể:
 
 - mô tả một lược đồ và một cấu xạ bằng các điểm với giá trị trong các vành;
-- quyết định xem một quy tắc trên các vành hay các lược đồ có phải là một bó Zariski hay không, và chứng minh rằng nó đến từ một lược đồ;
+- xét xem một quy tắc trên các vành hay các lược đồ có phải là một bó Zariski hay không, và chứng minh rằng nó đến từ một lược đồ;
 - dựng các không gian xạ ảnh, các lược đồ Grassmann và các phân thớ xạ ảnh từ quy tắc mà chúng biểu diễn;
 - tính các không gian tiếp xúc bằng các số đối ngẫu, cho các phương trình, cho các nhóm ma trận và cho các lược đồ Grassmann;
 - làm việc với các lược đồ nhóm như $\operatorname{GL}_n$, các căn của đơn vị và hạt nhân của ánh xạ Frobenius;

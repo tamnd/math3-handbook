@@ -43,7 +43,7 @@ Cho $q$ là số phần tử của một trường hữu hạn. Chứng tỏ r�
 :::
 
 ::: exercise exr:fop-sequences {level=3}
-Cho $k = \mathbb{F}_2$, và gọi $F(A)$ là tập mọi dãy $(a_1, a_2, \dots)$ trong một $k$-đại số $A$ có hữu hạn số hạng khác không.
+Cho $k = \mathbb{F}_2$, và gọi $F(A)$ là tập mọi dãy $(a_1, a_2, \dots)$ gồm các phần tử của một $k$-đại số $A$ và chỉ có hữu hạn số hạng khác không.
 
 1. Chứng tỏ rằng $F$ là một bó Zariski trên các $k$-đại số, và tìm $T_0F$.
 2. Chứng tỏ rằng không có $k$-lược đồ nào biểu diễn $F$. So sánh số chiều của $T_0F$ với số chiều của đối ngẫu của $\mathfrak{m}/\mathfrak{m}^2$.
@@ -73,7 +73,7 @@ Cho $\Delta \in \mathbb{Z}[c_1, \dots, c_n]$ là biệt thức của đa thức 
 Cho $k$ là một trường đặc số $p$, và cho $G$ là $\mathbb{G}_a$ hoặc $\mathbb{G}_m$ trên $k$, với đồng cấu $\varphi : G \to G$, $a \mapsto a^p$.
 
 1. Tìm hạt nhân $K$ của $\varphi$, và chứng tỏ rằng $\varphi$ là một song ánh trên các điểm của không gian $G$.
-2. Chứng tỏ rằng $K$ không tầm thường. Chứng tỏ rằng $\varphi$ là toàn ánh khi xem như ánh xạ $G(A) \to G(A)$ nếu $A$ là một trường đóng đại số, nhưng không phải với mọi $k$-đại số $A$.
+2. Chứng tỏ rằng $K$ không tầm thường. Chứng tỏ rằng $\varphi$ là toàn ánh khi xem như ánh xạ $G(A) \to G(A)$ nếu $A$ là một trường đóng đại số, nhưng điều này không đúng với mọi $k$-đại số $A$.
 :::
 
 ::: exercise exr:fop-hilbert-tangent {level=4 source=grothendieck1961b}
@@ -90,7 +90,7 @@ Cho $k$ là một trường, $B$ là một $k$-đại số và $I \subseteq B$ l
 :::
 
 ::: exercise exr:fop-lean {level=2 lean=true}
-Chứng minh trong Lean rằng các đa thức Laurent biểu diễn hàm tử các phần tử khả nghịch. Nghĩa là, mỗi phần tử khả nghịch $u$ của một vành $A$ là ảnh của $T$ dưới đúng một đồng cấu $\mathbb{Z}[T, T^{-1}] \to A$.
+Chứng minh trong Lean rằng các đa thức Laurent biểu diễn hàm tử các phần tử khả nghịch. Nghĩa là, mỗi phần tử khả nghịch $u$ của một vành $A$ là ảnh của $T$ qua đúng một đồng cấu $\mathbb{Z}[T, T^{-1}] \to A$.
 
 ```lean
 import Mathlib

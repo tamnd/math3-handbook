@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Bài báo năm 1954 của Yoneda nói về các nhóm Ext của các môđun [@yoneda1954]. Mac Lane đặt tên ông cho bổ đề. Phần thứ nhất của bộ Éléments định nghĩa các điểm của một lược đồ với giá trị trong một lược đồ khác [@grothendieck1960, Section 3.4]. Phần thứ ba có một mục về các hàm tử biểu diễn được [@grothendieck1961, Chapter 0, Section 8]. Tháng 5 năm 1961, Grothendieck có một bài giảng về các lược đồ Hilbert tại Séminaire Bourbaki [@grothendieck1961b]. Bài giảng dựng các lược đồ từ hàm tử của chúng: lược đồ các thương của một bó mạch lạc, và lược đồ Hilbert là một trường hợp riêng. Hệ quả 5.3 của nó tìm các không gian tiếp xúc của chúng.
+Bài báo năm 1954 của Yoneda nói về các nhóm Ext của các môđun [@yoneda1954]. Mac Lane đặt tên bổ đề theo tên ông. Phần thứ nhất của bộ Éléments định nghĩa các điểm của một lược đồ với giá trị trong một lược đồ khác [@grothendieck1960, Section 3.4]. Phần thứ ba có một mục về các hàm tử biểu diễn được [@grothendieck1961, Chapter 0, Section 8]. Tháng 5 năm 1961, Grothendieck có một bài giảng về các lược đồ Hilbert tại Séminaire Bourbaki [@grothendieck1961b]. Bài giảng dựng các lược đồ từ hàm tử của chúng: lược đồ các thương của một bó mạch lạc, và lược đồ Hilbert là một trường hợp riêng. Hệ quả 5.3 trong bài đó tìm các không gian tiếp xúc của các lược đồ này.
 
 Trong một bài giảng năm 1962, Cartier định nghĩa một nhóm đại số là một hàm tử biểu diễn được từ các đại số giao hoán đến các nhóm [@cartier1962]. Đây là cách nhìn của @sec:fop-groups.
 

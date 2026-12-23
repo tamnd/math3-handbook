@@ -12,10 +12,10 @@ Cho $k$ là một trường và $F$ là một hàm tử hiệp biến từ các 
 
 ::: definition def:fop-tangent (Không gian tiếp xúc của một hàm tử)
 Cho $x \in F(k)$. **Không gian tiếp xúc của một hàm tử** $F$ tại $x$ là tập
-$$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{ dưới } \varepsilon \mapsto 0 \} . $$ {#eq:fop-tangent}
+$$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{ khi } \varepsilon \mapsto 0 \} . $$ {#eq:fop-tangent}
 :::
 
-Cấu trúc không gian vectơ đến từ đâu? Với $c \in k$, đồng cấu $\varepsilon \mapsto c\varepsilon$ cho một ánh xạ $T_xF \to T_xF$, đó là phép nhân với $c$. Với tổng, ta cần vành $D = k[\varepsilon_1, \varepsilon_2]$ với $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$. Giả sử hai vectơ $v, w \in T_xF$ luôn đến từ đúng một phần tử của $F(D)$, với $v$ ứng với $\varepsilon_2 \mapsto 0$ và $w$ ứng với $\varepsilon_1 \mapsto 0$. Khi đó $v + w$ là ảnh của phần tử này dưới $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$. Với các lược đồ, điều kiện này đúng.
+Cấu trúc không gian vectơ đến từ đâu? Với $c \in k$, đồng cấu $\varepsilon \mapsto c\varepsilon$ cho một ánh xạ $T_xF \to T_xF$, đó là phép nhân với $c$. Để định nghĩa tổng, ta cần vành $D = k[\varepsilon_1, \varepsilon_2]$ với $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$. Giả sử mọi cặp vectơ $v, w \in T_xF$ đều đến từ đúng một phần tử của $F(D)$, với $v$ ứng với $\varepsilon_2 \mapsto 0$ và $w$ ứng với $\varepsilon_1 \mapsto 0$. Khi đó $v + w$ là ảnh của phần tử này qua $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$. Với các lược đồ, điều kiện này đúng.
 
 ::: proposition prop:fop-tangent (Không gian tiếp xúc của một lược đồ)
 Cho $X$ là một $k$-lược đồ, $x \in X(k)$ và $\mathfrak{m}$ là iđêan tối đại của $\mathcal{O}_{X,x}$. Khi đó $T_xX$ là một không gian vectơ với các phép toán ở trên, và nó đẳng cấu tự nhiên với $\operatorname{Hom}_k(\mathfrak{m}/\mathfrak{m}^2, k)$.
@@ -29,7 +29,7 @@ $$ \lambda(bc) = \chi(b)\lambda(c) + \chi(c)\lambda(b) . $$ {#eq:fop-derivation}
 Ánh xạ $\varepsilon \mapsto c\varepsilon$ thay $\lambda$ bằng $c\lambda$. Một đồng cấu $B \to D$ trên $\chi$ có dạng $\chi + \lambda_1\varepsilon_1 + \lambda_2\varepsilon_2$, và điều kiện là @eq:fop-derivation cho $\lambda_1$ và cho $\lambda_2$. Vậy nó cũng chính là một cặp vectơ tiếp xúc, và $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$ cho $\lambda_1 + \lambda_2$.
 :::
 
-Đây là [[zariski-tangent-space|không gian tiếp xúc]] của G7 (@thm:tspc-cotangent). Với các phương trình, nó là một phép tính. Nếu $X \subseteq \mathbb{A}^n$ được cho bởi $f_1, \dots, f_m$ thì $a + \varepsilon v$ là một điểm của $X$ khi và chỉ khi $\sum_j (\partial f_i/\partial x_j)(a)\,v_j = 0$ với mọi $i$, như trong @eq:smo-tangent.
+Đây là [[zariski-tangent-space|không gian tiếp xúc]] của G7 (@thm:tspc-cotangent). Khi có các phương trình, ta tìm nó bằng một phép tính. Nếu $X \subseteq \mathbb{A}^n$ được cho bởi $f_1, \dots, f_m$ thì $a + \varepsilon v$ là một điểm của $X$ khi và chỉ khi $\sum_j (\partial f_i/\partial x_j)(a)\,v_j = 0$ với mọi $i$, như trong @eq:smo-tangent.
 
 ::: example ex:fop-tangent-groups (Các nhóm ma trận và đường tròn)
 1. Với mỗi ma trận vuông $M$, ma trận $1 + \varepsilon M$ khả nghịch, với nghịch đảo $1 - \varepsilon M$. Vậy không gian tiếp xúc của $\operatorname{GL}_n$ tại $1$ là không gian của mọi ma trận cỡ $n \times n$. Trong nhóm ta có $(1 + \varepsilon M)(1 + \varepsilon N) = 1 + \varepsilon(M + N)$.
@@ -58,9 +58,9 @@ $$ T_W\operatorname{Gr}(r, n) \cong \operatorname{Hom}_k(W, V/W) . $$ {#eq:fop-t
 ::: proof
 Viết $V[\varepsilon] = V \oplus \varepsilon V$. Cho $\widetilde{W}$ là một hạng tử trực tiếp hạng $r$ của $V[\varepsilon]$ với ảnh $W$ trong $V$. Nếu $\varepsilon y \in \widetilde{W}$, hãy viết $y = y_1 + y_2$ với $y_1 \in \widetilde{W}$ và $y_2$ nằm trong một phần bù. Khi đó $\varepsilon y_2 = 0$, nên $\varepsilon y = \varepsilon y_1 \in \varepsilon\widetilde{W} = \varepsilon W$. Do đó $\widetilde{W} \cap \varepsilon V = \varepsilon W$. Với $w \in W$, chọn $w + \varepsilon v \in \widetilde{W}$. Hai lựa chọn khác nhau một phần tử của $\varepsilon W$, nên $\varphi(w) = v + W$ xác định đúng đắn, và nó tuyến tính. Theo cách dựng, $\widetilde{W} = \widetilde{W}_\varphi$.
 
-Ngược lại, cho $\varphi$ là tuyến tính. Tập $\widetilde{W}_\varphi$ đóng với phép cộng, và $\varepsilon(w + \varepsilon v) = \varepsilon w$ nằm trong nó, vì $w + W = 0 = \varphi(0)$. Chọn một cơ sở $w_1, \dots, w_n$ của $V$ bắt đầu bằng một cơ sở của $W$, và chọn $v_i$ với $v_i + W = \varphi(w_i)$ với $i \le r$. Khi đó $w_1 + \varepsilon v_1, \dots, w_r + \varepsilon v_r, w_{r + 1}, \dots, w_n$ là một cơ sở của $V[\varepsilon]$, vì modulo $\varepsilon$ định thức của nó khác $0$. Các vectơ thứ nhất đến thứ $r$ là một cơ sở của $\widetilde{W}_\varphi$. Vậy $\widetilde{W}_\varphi$ là một hạng tử trực tiếp hạng $r$.
+Ngược lại, cho $\varphi$ là tuyến tính. Tập $\widetilde{W}_\varphi$ đóng với phép cộng, và $\varepsilon(w + \varepsilon v) = \varepsilon w$ nằm trong nó, vì $w + W = 0 = \varphi(0)$. Chọn một cơ sở $w_1, \dots, w_n$ của $V$ bắt đầu bằng một cơ sở của $W$, và chọn $v_i$ sao cho $v_i + W = \varphi(w_i)$ với $i \le r$. Khi đó $w_1 + \varepsilon v_1, \dots, w_r + \varepsilon v_r, w_{r + 1}, \dots, w_n$ là một cơ sở của $V[\varepsilon]$, vì modulo $\varepsilon$ định thức của nó khác $0$. Trong cơ sở này, $r$ vectơ đầu tiên là một cơ sở của $\widetilde{W}_\varphi$. Vậy $\widetilde{W}_\varphi$ là một hạng tử trực tiếp hạng $r$.
 
-Ánh xạ $\varepsilon \mapsto c\varepsilon$ gửi $\widetilde{W}_\varphi$ đến $\widetilde{W}_{c\varphi}$. Với $\varphi$ và $\psi$, lấy $u_i$ với $u_i + W = \psi(w_i)$. Không gian sinh bởi các vectơ $w_i + \varepsilon_1v_i + \varepsilon_2u_i$ trên $D$ cho $\widetilde{W}_\varphi$ và $\widetilde{W}_\psi$, và với $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$ nó cho $\widetilde{W}_{\varphi + \psi}$. Vậy song ánh này là tuyến tính.
+Ánh xạ $\varepsilon \mapsto c\varepsilon$ gửi $\widetilde{W}_\varphi$ đến $\widetilde{W}_{c\varphi}$. Với $\varphi$ và $\psi$, lấy $u_i$ với $u_i + W = \psi(w_i)$. Môđun sinh bởi các vectơ $w_i + \varepsilon_1v_i + \varepsilon_2u_i$ trên $D$ cho $\widetilde{W}_\varphi$ và $\widetilde{W}_\psi$, và với $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$ nó cho $\widetilde{W}_{\varphi + \psi}$. Vậy song ánh này là tuyến tính.
 :::
 
 Số chiều là $r(n - r)$, tức là số chiều tương đối của @thm:fop-grassmannian. Trong bản đồ $U_I$, điểm $W$ là đồ thị của một ma trận $X$, và một vectơ tiếp xúc là $X + \varepsilon X'$ với một ma trận $X'$ bất kỳ. Với $r = 1$, ta được không gian tiếp xúc của không gian xạ ảnh tại một đường thẳng $\ell$, đó là $\operatorname{Hom}_k(\ell, V/\ell)$.

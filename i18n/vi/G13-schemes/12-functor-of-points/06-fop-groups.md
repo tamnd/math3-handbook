@@ -14,7 +14,7 @@ reviewed_by: ""
 Một **lược đồ nhóm** trên $S$ là một $S$-lược đồ $G$ cùng với một cấu trúc nhóm trên $G(T)$ với mỗi $S$-lược đồ $T$, sao cho các ánh xạ $G(T) \to G(T')$ là các đồng cấu. Một *đồng cấu của các lược đồ nhóm* $G \to H$ là một $S$-cấu xạ sao cho mọi ánh xạ $G(T) \to H(T)$ là đồng cấu nhóm.
 :::
 
-Theo bổ đề Yoneda, điều này cũng chính là ba cấu xạ. Các phép nhân $G(T) \times G(T) \to G(T)$ tạo thành một ánh xạ tự nhiên từ hàm tử của $G \times_S G$ đến $h_G$ (@eq:fpr-functor-base). Vậy chúng đến từ một cấu xạ $m : G \times_S G \to G$. Các phần tử đơn vị đến từ một cấu xạ $e : S \to G$, và các nghịch đảo đến từ một cấu xạ $G \to G$. Các luật của nhóm trở thành các đẳng thức giữa các cấu xạ, chẳng hạn $m \circ (m \times \operatorname{id}) = m \circ (\operatorname{id} \times m)$. Nếu $S = \operatorname{Spec} k$ thì theo @thm:fop-rings chỉ cần cho các nhóm $G(A)$ với các $k$-đại số $A$. Với $G = \operatorname{Spec} B$ afin, cấu xạ $m$ là một đồng cấu $B \to B \otimes_k B$.
+Theo bổ đề Yoneda, cho một cấu trúc như vậy cũng là cho ba cấu xạ. Các phép nhân $G(T) \times G(T) \to G(T)$ tạo thành một ánh xạ tự nhiên từ hàm tử của $G \times_S G$ đến $h_G$ (@eq:fpr-functor-base). Vậy chúng đến từ một cấu xạ $m : G \times_S G \to G$. Các phần tử đơn vị đến từ một cấu xạ $e : S \to G$, và các nghịch đảo đến từ một cấu xạ $G \to G$. Các luật của nhóm trở thành các đẳng thức giữa các cấu xạ, chẳng hạn $m \circ (m \times \operatorname{id}) = m \circ (\operatorname{id} \times m)$. Nếu $S = \operatorname{Spec} k$ thì theo @thm:fop-rings chỉ cần cho các nhóm $G(A)$ với các $k$-đại số $A$. Với $G = \operatorname{Spec} B$ afin, cấu xạ $m$ là một đồng cấu $B \to B \otimes_k B$.
 
 ::: example ex:fop-groups (Bốn lược đồ nhóm)
 | Lược đồ nhóm | Các điểm trong $A$ | Vành | Đồng cấu của $m$ |
@@ -28,7 +28,7 @@ Theo bổ đề Yoneda, điều này cũng chính là ba cấu xạ. Các phép 
 :::
 
 ::: pitfall pit:fop-point-set (Tập các điểm không phải là một nhóm)
-Các điểm của không gian $\mathbb{G}_a = \mathbb{A}^1_k$ không có phép cộng có ích nào. Một điểm của $\mathbb{G}_a \times_k \mathbb{G}_a$ nhiều hơn một cặp điểm: trên cặp gồm hai điểm tổng quát có điểm tổng quát của mặt phẳng và các điểm tổng quát của vô hạn đường cong. Cấu xạ $m$ gửi điểm tổng quát của mặt phẳng đến điểm tổng quát của $\mathbb{A}^1_k$, nhưng nó gửi điểm tổng quát của đường cong $x + y = 0$ đến điểm $0$. Vậy một cặp điểm không có tổng.
+Các điểm của không gian $\mathbb{G}_a = \mathbb{A}^1_k$ không có phép cộng có ích nào. Một điểm của $\mathbb{G}_a \times_k \mathbb{G}_a$ chứa nhiều thông tin hơn một cặp điểm. Trên cặp gồm hai điểm tổng quát có điểm tổng quát của mặt phẳng và các điểm tổng quát của vô hạn đường cong. Cấu xạ $m$ gửi điểm tổng quát của mặt phẳng đến điểm tổng quát của $\mathbb{A}^1_k$, nhưng nó gửi điểm tổng quát của đường cong $x + y = 0$ đến điểm $0$. Vậy một cặp điểm không có tổng.
 :::
 
 ## Hạt nhân và các căn của đơn vị

@@ -18,7 +18,7 @@ Một không gian con của $\mathbb{F}_p^n$ là không gian hàng của đúng 
 3. Duyệt qua mọi giá trị của các phần tử tự do.
 :::
 
-*Vì sao thuật toán đúng.* Các ma trận của các bước 1 đến 3 là mọi ma trận hạng $r$ ở dạng bậc thang rút gọn. Mỗi không gian con có số chiều $r$ có đúng một ma trận như vậy. Chương trình trong `examples/G13/functors/` đếm qua các phần tử tự do giống như qua các chữ số của một số.
+*Vì sao thuật toán đúng.* Các ma trận của các bước 1 đến 3 là tất cả các ma trận hạng $r$ ở dạng bậc thang rút gọn. Mỗi không gian con có số chiều $r$ có đúng một ma trận như vậy. Chương trình trong `examples/G13/functors/` đếm qua các phần tử tự do giống như qua các chữ số của một số.
 
 ```go file=examples/G13/functors/functors.go region=subspaces
 // Subspaces yields one reduced echelon matrix for each subspace of dimension r of F_p^n.
@@ -59,7 +59,7 @@ func next(digits []*int, p int) bool {
 Chương trình tìm thấy $35$ mặt phẳng trong $\mathbb{F}_2^4$, $130$ mặt phẳng trong $\mathbb{F}_3^4$ và $806$ mặt phẳng trong $\mathbb{F}_5^4$. Sáu tập cột trụ chia $\operatorname{Gr}(2, 4)$ thành các mảnh có $p^4, p^3, p^2, p^2, p, 1$ điểm, nên số điểm là
 $$ (p^2 + 1)(p^2 + p + 1) . $$ {#eq:fop-count-gr24}
 
-Điều gì xảy ra trên $\mathbb{Z}/p^e$? Các lược đồ này trơn có số chiều tương đối $d = r(n - r)$, và trong một bản đồ mỗi điểm modulo $p$ có $p^{(e - 1)d}$ phép nâng. Vậy $\operatorname{Gr}(2, 4)$ có $35 \cdot 2^4 = 560$ điểm với giá trị trong $\mathbb{Z}/4$.
+Điều gì xảy ra trên $\mathbb{Z}/p^e$? Các lược đồ này trơn với số chiều tương đối $d = r(n - r)$, và trong một bản đồ mỗi điểm modulo $p$ có $p^{(e - 1)d}$ phép nâng. Vậy $\operatorname{Gr}(2, 4)$ có $35 \cdot 2^4 = 560$ điểm với giá trị trong $\mathbb{Z}/4$.
 
 ## Các ma trận khả nghịch
 
@@ -70,7 +70,7 @@ $$ (p^2 + 1)(p^2 + p + 1) . $$ {#eq:fop-count-gr24}
 2. Tính định thức, và đếm ma trận đó nếu $\gcd(\det, m) = 1$.
 :::
 
-*Vì sao thuật toán đúng.* Một ma trận khả nghịch khi và chỉ khi định thức của nó khả nghịch. Ta có thể so sánh kết quả đếm với một công thức. Một ma trận khả nghịch modulo $m$ nếu nó khả nghịch modulo mỗi số nguyên tố $p$ chia hết $m$. Trên $\mathbb{F}_p$ ta chọn lần lượt từng cột, và tìm được $\prod_{i = 0}^{n - 1}(p^n - p^i)$ ma trận. Khi đó định lý phần dư Trung Hoa cho
+*Vì sao thuật toán đúng.* Một ma trận khả nghịch khi và chỉ khi định thức của nó khả nghịch. Ta có thể so sánh kết quả đếm với một công thức. Một ma trận khả nghịch modulo $m$ nếu nó khả nghịch modulo mỗi ước nguyên tố $p$ của $m$. Trên $\mathbb{F}_p$ ta chọn lần lượt từng cột, và tìm được $\prod_{i = 0}^{n - 1}(p^n - p^i)$ ma trận. Khi đó định lý phần dư Trung Hoa cho
 $$ |\operatorname{GL}_n(\mathbb{Z}/m)| = m^{n^2}\prod_{p \mid m}\ \prod_{i = 1}^n\bigl(1 - p^{-i}\bigr) . $$ {#eq:fop-count-gl}
 Với $n = 2$ và $m = 2, 3, 4$, thuật toán và công thức cho $6, 48, 96$. Các phép kiểm thử so sánh chúng với mọi $m \le 12$, và cả trong trường hợp $n = 3$ và $m \le 4$.
 
