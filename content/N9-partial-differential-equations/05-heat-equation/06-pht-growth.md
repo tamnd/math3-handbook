@@ -14,7 +14,7 @@ This is the kernel with $t - S$ in place of $t$, up to a constant factor, so the
 The bound $A e^{ax^2}$ with $A = 1$ and $a = \frac14$ (dashed), and the comparison function $\mu \Phi_S(x, 0)$ with $n = 1$, $S = \frac12$ and $\mu = 0.1$, $0.01$, $0.001$ (solid). The vertical scale is logarithmic. Each solid curve crosses the dashed one, and from then on it is larger, at every time $t \ge 0$. When $\mu$ falls, the crossing moves outward.
 :::
 
-::: theorem thm:pht-growth (Maximum principle with a bound on the growth)
+::: theorem thm:pht-growth (Maximum principle with a bound on the growth) {lean="none: needs the weak maximum principle for the heat equation and the Gaussian comparison functions, which Mathlib does not have"}
 Let $T > 0$, let $u$ be continuous on $\mathbb{R}^n \times [0, T]$, and let $u_t$, $u_{x_i}$ and $u_{x_i x_j}$ be continuous on $\mathbb{R}^n \times (0, T]$. Suppose that $u_t \le \Delta u$ there and that, with constants $A, a > 0$,
 $$ u(x, t) \le A e^{a|x|^2} \qquad \text{for all } x \in \mathbb{R}^n , \; 0 \le t \le T . $$ {#eq:pht-growth-solution}
 Then
@@ -47,7 +47,7 @@ We must say for which data and in which class of solutions. Let $0 < T < T_a = \
 
 *Solutions.* Let $\mathcal{E}_T$ be the set of all functions $u$ that are continuous on $\mathbb{R}^n \times [0, T]$, have continuous derivatives $u_t$, $u_{x_i}$, $u_{x_i x_j}$ on $\mathbb{R}^n \times (0, T]$, and satisfy a bound $|u(x, t)| \le B e^{b|x|^2}$ on $\mathbb{R}^n \times [0, T]$. The constants $B$ and $b$ may depend on $u$.
 
-::: corollary cor:pht-well-posed (The Cauchy problem for the heat equation)
+::: corollary cor:pht-well-posed (The Cauchy problem for the heat equation) {lean="none: needs the solution formula and the maximum principle for the heat equation, which Mathlib does not have"}
 For $g$ and $T$ as above, the problem
 $$ u_t = \Delta u \ \text{ on } \mathbb{R}^n \times (0, T] , \qquad u(x, 0) = g(x) $$
 has exactly one solution in the class $\mathcal{E}_T$, and @eq:pht-solution gives it for $t > 0$. The solution depends continuously on the data: let $u_1, u_2$ be the solutions for $g_1$ and $g_2$.

@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm trơn"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/06-pfs-regularity.md
-source_hash: "069df268"
+source_hash: "d9c4f3d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Bổ đề Weyl (@thm:plp-weyl) nói rằng một hàm khả tích địa phương là nghiệm của $\Delta u = 0$ theo nghĩa yếu thì trơn. Phương trình sóng $u_{tt} = u_{xx}$ có nghiệm yếu $F(x - t)$ với mỗi hàm khả tích địa phương $F$, cùng với mọi bước nhảy của nó. Nghiệm cơ bản cho thấy sự khác nhau.
 
-::: definition def:pfs-hypoelliptic (Toán tử hypoelliptic)
+::: definition def:pfs-hypoelliptic (Toán tử hypoelliptic) {lean="none: Mathlib has distributions but no operator P(D) on distributions with constant coefficients and no notion of a smooth distribution"}
 Toán tử $P(\partial)$ trên $\mathbb{R}^n$ là một **toán tử hypoelliptic** nếu điều sau đây đúng. Cho $U \subseteq \mathbb{R}^n$ mở và $u \in \mathcal{D}'(U)$. Nếu $P(\partial)u$ là một hàm trơn trên $U$ thì $u$ là một hàm trơn trên $U$.
 :::
 
-::: theorem thm:pfs-hypoelliptic (Một nghiệm cơ bản trơn làm cho mọi nghiệm trơn)
+::: theorem thm:pfs-hypoelliptic (Một nghiệm cơ bản trơn làm cho mọi nghiệm trơn) {lean="none: Mathlib has no hypoelliptic operators and no convolution of distributions"}
 Giả sử $P(\partial)$ có một nghiệm cơ bản $E$ là hàm trơn trên $\mathbb{R}^n \setminus \{ 0 \}$. Khi đó $P(\partial)$ là hypoelliptic.
 
 Ngược lại, nếu $P(\partial)$ là hypoelliptic thì mỗi nghiệm cơ bản của nó trơn trên $\mathbb{R}^n \setminus \{ 0 \}$.
