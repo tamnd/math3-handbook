@@ -42,6 +42,6 @@ Two compact connected groups can have isomorphic Lie algebras, isomorphic center
 
 ::: check chk:ccls-opening
 1. Which of the four groups is the quotient of $SU(2) \times SU(2)$ by the subgroup that $(1, -1)$ generates?
-2. Which element of $X_*(T)$ for $SO(4)$ gives the loop that is not a sum of coroots?
+2. Find an element of $X_*(T)$ for $SO(4)$ that is not a sum of coroots.
 3. The point $(\tfrac{1}{2}, 0)$ is in the lattice of $SO(3) \times SU(2)$. Which element of $SU(2) \times SU(2)$ is $\exp(2\pi iH)$ for this $H$?
 :::

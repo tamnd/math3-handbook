@@ -2,7 +2,7 @@
 title: The structure of compact connected groups
 ---
 
-The group $U(2)$ is not a product of a torus and $SU(2)$, but almost. Each unitary matrix is $zk$ with a scalar $z$ and $k \in SU(2)$, and only the pairs $(z, k)$ and $(-z, -k)$ give the same matrix. So $U(2) = (U(1) \times SU(2))/\{\pm(1, I)\}$. This section proves that each compact connected group has such a form. The central step is Weyl's theorem: if the Lie algebra has the center $0$, then the universal covering group is compact.
+The group $U(2)$ is not a product of a torus and $SU(2)$, but almost. Each unitary matrix is $zk$ with a scalar $z$ and $k \in SU(2)$, and only the pairs $(z, k)$ and $(-z, -k)$ give the same matrix. So $U(2) = (U(1) \times SU(2))/\{\pm(1, I)\}$. This section proves that each compact connected group has such a form. The central step is Weyl's theorem: if the Lie algebra of a compact connected group has the center $0$, then the universal covering group is compact.
 
 ## Two lemmas
 

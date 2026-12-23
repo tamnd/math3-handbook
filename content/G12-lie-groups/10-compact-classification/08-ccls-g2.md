@@ -86,7 +86,7 @@ This proves without Serre's theorem that a simple complex Lie algebra of the typ
 
 ::: check chk:ccls-g2
 1. Compute $(e_2e_5)e_3$ and $e_2(e_5e_3)$.
-2. Why is $\operatorname{Aut}(\mathbb{H}) \cong SO(3)$ connected? Which triples replace the basic triples?
+2. Why is $\operatorname{Aut}(\mathbb{H}) \cong SO(3)$ connected? What replaces the basic triples?
 3. Which subgroup of $G_2$ fixes both $e_1$ and $e_2$?
 4. How many elements of $S^6$ does the maximal torus $T$ of $G_u$ fix?
 :::
