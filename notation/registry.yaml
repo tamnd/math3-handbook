@@ -2229,6 +2229,8 @@ symbols:
         meaning: 'the enveloping algebra U(g) of a Lie algebra g'
       - scope: G12
         meaning: 'the unitary group of n \times n complex matrices, as U(n)'
+      - scope: P8/04-convex-distance
+        meaning: 'the set of the patterns h(x, y) with y \in A, as U(x, A)'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2471,6 +2473,10 @@ symbols:
         meaning: the inverse Ackermann function, the least k with A_k(1) >= n
       - scope: T4/04-mordell
         meaning: the map from E(Q) to Q^x/Q^x2 that sends a point to the class of its x-coordinate
+      - scope: P8/04-convex-distance
+        meaning: 'the weights that certify the value f(x), as \alpha(x)'
+      - scope: P8/03-concentration
+        meaning: 'the concentration function of a metric space with a probability measure'
   # D1 Discrete Mathematics, Chapter 15
   - latex: 'H_{.}'
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
@@ -2854,6 +2860,8 @@ symbols:
         meaning: the energy space of the open set U, as V(U)
       - scope: N13/06-multipliers
         meaning: the variation of m over the line
+      - scope: P8/04-convex-distance
+        meaning: 'the convex hull of U(x, A), as V(x, A)'
       - scope: G12/09-weyl-formulas
         meaning: 'the irreducible representation of a compact connected Lie group with the highest weight \lambda, as V(\lambda)'
   - latex: 'E(.)'
@@ -4365,6 +4373,8 @@ symbols:
         meaning: the torsion submodule of a module M over a domain, as T(M)
       - scope: G8/02-levi-civita-connection
         meaning: the torsion of a connection on the tangent bundle, T(X, Y) = nabla_X Y - nabla_Y X - [X, Y]
+      - scope: P8/04-convex-distance
+        meaning: 'the length of the shortest tour through the points of x, as T(x)'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -5423,6 +5433,8 @@ symbols:
         meaning: 'the class number of a discriminant D, as h(D)'
       - scope: T3/10-large-sieve
         meaning: 'the product of \nu(p)/(p - \nu(p)) over the primes p that divide q, as h(q)'
+      - scope: P8/04-convex-distance
+        meaning: 'the pattern of difference of x and y, with the coordinates 1 where x_i \ne y_i and 0 elsewhere, as h(x, y)'
       - scope: N16/08-entropy
         meaning: 'the topological entropy of a continuous map, as h(T)'
   - latex: '.^{+}'
@@ -6461,6 +6473,8 @@ symbols:
     local:
       - scope: D4/07-exposure-martingales
         meaning: the convex distance from a point x to a set A of a finite product space, as d_T(x, A)
+      - scope: P8/04-convex-distance
+        meaning: 'the convex distance from x to A, as d_T(x, A)'
   # G2 Classical Geometry, Chapter 5: Affine geometry
   - latex: '\mathrm{AGL}_n(.)'
     meaning: the affine group of F^n, the maps x \mapsto Mx + t with M invertible
@@ -9069,6 +9083,9 @@ symbols:
     meaning: the Hardy-Littlewood maximal function of f
     concept: hardy-littlewood-maximal-function
     volume: N6
+    local:
+      - scope: P8/03-concentration
+        meaning: 'a median of f'
   # C4 Optimization, Chapter 4
   - latex: 'q(., .)'
     meaning: the dual function of a problem, the infimum over x of the Lagrange function L(x, lambda, nu), as q(lambda, nu)
@@ -9814,6 +9831,8 @@ symbols:
         meaning: the infinite product, the transform of the scaling function
       - scope: N11/04-l2-regularity
         meaning: the map that flattens the boundary near one of its points
+      - scope: P8/03-concentration
+        meaning: 'the distribution function of N(0, 1)'
       - scope: G12/08-maximal-tori
         meaning: 'the set of the roots of a compact Lie group with respect to a maximal torus'
       - scope: G12/11-noncompact-groups
@@ -10197,6 +10216,9 @@ symbols:
   - latex: 'A_t'
     meaning: the age at the time t
     volume: P3
+    local:
+      - scope: P8/03-concentration
+        meaning: 'the open t-neighborhood of a set A in a metric space'
   - latex: 'J_n'
     meaning: the jump times
     volume: P3

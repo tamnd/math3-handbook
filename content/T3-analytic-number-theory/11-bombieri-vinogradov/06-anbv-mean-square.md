@@ -16,7 +16,7 @@ For $x = 10^6$ we square the errors $\pi(x; q, a) - \frac{\operatorname{li}(x)}{
 | 316 | 0.155 | 0.136 |
 | 1000 | 0.224 | 0.208 |
 
-The primes are spread more evenly than random balls. The quotient grows with $Q$, and it stays below 1. A bound of this size holds for all $Q$ up to $x$.
+The primes are spread more evenly than random balls. In the table both quotients grow from $Q = 32$ on, and they stay below 1. The next theorem gives a bound of the size $Q x \log x$ when $Q$ is not much smaller than $x$.
 
 ::: theorem thm:anbv-bdh (Barban, Davenport and Halberstam)
 Let $A > 0$. For all $x \ge 3$ and $1 \le Q \le x$

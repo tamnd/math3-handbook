@@ -1,0 +1,10 @@
+key: steele1997
+type: book
+authors: [J. Michael Steele]
+title: Probability Theory and Combinatorial Optimization
+publisher: Society for Industrial and Applied Mathematics
+year: 1997
+doi: 10.1137/1.9781611970029
+isbn: 978-0-89871-380-0
+open: false
+note: Treats limit theorems and concentration for the shortest tour, the smallest spanning tree, matchings and increasing subsequences of random points. Chapter 6 is on Talagrand's inequality.

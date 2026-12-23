@@ -47,7 +47,7 @@ Now we add over $q \le Q$. A primitive character $\chi$ modulo $r$ induces exact
 $$ \sum_{q \le Q} E^*(x, q) \le \max_{y \le x} |\psi(y) - y| \sum_{q \le Q} \frac{1}{\varphi(q)} + \sum_{1 < r \le Q} \Big( \sum_{\substack{q \le Q \\ r \mid q}} \frac{1}{\varphi(q)} \Big) {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y \le x} |\psi(y, \chi)| + 2 Q \log^2 x . $$ {#eq:anbv-collected}
 The first term is the principal part, where $r = 1$.
 
-How large is the sum over the multiples of $r$? For $r = 1$ and $Q = 10, 100, 1000$ it is 4.583, 8.908 and 13.367. It grows by 4.4 or 4.5 when $Q$ grows by the factor 10, so it looks like $c \log Q$ with $c$ about 1.94.
+How large is the sum over the multiples of $r$? For $r = 1$ and $Q = 10, 100, 1000$ it is 4.583, 8.908 and 13.367. It grows by 4.3 and then by 4.5 when $Q$ grows by the factor 10 each time, so it looks like $c \log Q$ with $c$ about 1.94.
 
 ::: lemma lem:anbv-phi-sum (Sums with the function of Euler)
 Let
