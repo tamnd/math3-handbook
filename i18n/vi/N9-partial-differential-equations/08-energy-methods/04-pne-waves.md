@@ -1,7 +1,7 @@
 ---
 title: "Sóng trên một tập bị chặn"
 source: content/N9-partial-differential-equations/08-energy-methods/04-pne-waves.md
-source_hash: "beb67566"
+source_hash: "e8365d42"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Phần thứ nhất là *động năng* và phần thứ hai là *thế năng*.
 Ta đặt $c = 1$, vì $v(x, s) = u(x, \frac sc)$ có tốc độ $1$ (@eq:pwv-scale). Cho $T > 0$. Bài toán là
 $$ u_{tt} - \Delta u = f \ \text{ trong } U \times (0, T] , \qquad u = b \ \text{ trên } \partial U \times [0, T] , \qquad u = g , \ u_t = h \ \text{ tại } t = 0 . $$ {#eq:pne-wave-problem}
 
-::: theorem thm:pne-wave-uniqueness (Sóng trên một tập bị chặn)
+::: theorem thm:pne-wave-uniqueness (Sóng trên một tập bị chặn) {lean="none: needs the divergence theorem on a bounded domain for the energy identity, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, và cho $u$ thuộc lớp $C^2$ trên $\bar U \times [0, T]$.
 
 1. Cho $u_{tt} = \Delta u$. Nếu $u_t = 0$ trên $\partial U \times [0, T]$, hoặc $\partial_\nu u = 0$ ở đó, thì $E$ là hằng số.

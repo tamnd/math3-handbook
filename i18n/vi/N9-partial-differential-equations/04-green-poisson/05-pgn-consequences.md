@@ -1,7 +1,7 @@
 ---
 title: "Công thức cho ta những gì"
 source: content/N9-partial-differential-equations/04-green-poisson/05-pgn-consequences.md
-source_hash: "1124d6f0"
+source_hash: "2e8dd6e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @thm:plp-harnack so sánh các giá trị của một hàm điều hòa dương. Công thức Poisson cho các hằng số tốt nhất trên một hình cầu.
 
-::: proposition prop:pgn-harnack (Bất đẳng thức Harnack trong một hình cầu)
+::: proposition prop:pgn-harnack (Bất đẳng thức Harnack trong một hình cầu) {lean="none: needs the Poisson formula for a ball in R^n, which Mathlib does not have"}
 Cho $u \ge 0$ điều hòa trên $B(a, R)$ trong $\mathbb{R}^n$, và cho $|x - a| = \rho < R$. Khi đó
 $$ \frac{R^{n-2} (R - \rho)}{(R + \rho)^{n-1}} \, u(a) \le u(x) \le \frac{R^{n-2} (R + \rho)}{(R - \rho)^{n-1}} \, u(a) . $$ {#eq:pgn-harnack}
 Với mỗi $\rho$, có các hàm điều hòa dương đạt dấu bằng ở vế trái và ở vế phải.
@@ -28,7 +28,7 @@ Với $n = 2$, các hằng số là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \
 
 ## Phép phản xạ
 
-::: proposition prop:pgn-reflection (Nguyên lý phản xạ trong $\mathbb{R}^n$)
+::: proposition prop:pgn-reflection (Nguyên lý phản xạ trong $\mathbb{R}^n$) {lean="none: needs the converse of the mean value property in R^n, which Mathlib does not have"}
 Cho $W$ là một tập mở trong $\mathbb{R}^n$ đối xứng qua $x \mapsto x^*$, phép phản xạ qua mặt phẳng $x_n = 0$. Gọi $W^+$ là phần của nó với $x_n > 0$ và $I$ là phần của nó với $x_n = 0$. Cho $v$ liên tục trên $W^+ \cup I$, điều hòa trên $W^+$ và bằng $0$ trên $I$. Khi đó hàm
 $$ V(x) = v(x) \ \text{ trên } W^+ \cup I , \qquad V(x) = -v(x^*) \ \text{ với } x \in W , \ x_n < 0 , $$ {#eq:pgn-reflection}
 điều hòa trên $W$.

@@ -1,7 +1,7 @@
 ---
 title: "Dạng bình phương khả tích"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/03-hodg-l2.md
-source_hash: "c06cf0cc"
+source_hash: "4af0477d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $X$ là một mặt Riemann, compact hoặc không. Ký hiệu $A^1_c(X)$ l�
 
 ## Bổ sung đầy đủ
 
-::: definition def:hodg-square-integrable (1-dạng bình phương khả tích)
+::: definition def:hodg-square-integrable (1-dạng bình phương khả tích) {lean="none: Mathlib không có không gian các 1-dạng bình phương khả tích trên một mặt"}
 Không gian $L^2(X)$ là bổ sung đầy đủ của $A^1_c(X)$ theo mêtric $\| \omega - \eta \|$ (@def:cmpl-completion). Các phần tử của nó là các **1-dạng bình phương khả tích** trên $X$.
 :::
 
@@ -34,7 +34,7 @@ $$ \| \omega \|^2 = \sup_\chi \int_X \chi \; \omega \wedge \star \bar\omega \in 
 
 với cận trên lấy theo mọi hàm trơn $\chi \colon X \to [0, 1]$ có giá compact. Với $\omega \in A^1_c(X)$, đây chính là chuẩn cũ.
 
-::: lemma lem:hodg-embed (Dạng trơn có chuẩn hữu hạn)
+::: lemma lem:hodg-embed (Dạng trơn có chuẩn hữu hạn) {lean="none: phát biểu dùng không gian các 1-dạng bình phương khả tích trên một mặt, mà Mathlib không có"}
 Cho $\omega$ là một $1$-dạng trơn trên $X$ với $\| \omega \| < \infty$. Có đúng một $\xi \in L^2(X)$ thỏa
 
 $$ \langle \xi, \varphi \rangle = \int_X \omega \wedge \star \bar\varphi \qquad \text{với mọi } \varphi \in A^1_c(X) . $$ {#eq:hodg-represents}
@@ -88,13 +88,13 @@ Tính đầy đủ được dùng một lần, cho giới hạn của $(k_n)$, �
 
 Ký hiệu $C^\infty_c(X)$ là tập các hàm trơn $f \colon X \to \mathbb{C}$ có giá compact.
 
-::: definition def:hodg-exact-closure (Các không gian E và E⋆)
+::: definition def:hodg-exact-closure (Các không gian E và E⋆) {lean="none: định nghĩa dùng không gian các 1-dạng bình phương khả tích trên một mặt, mà Mathlib không có"}
 Không gian $E \subseteq L^2(X)$ là bao đóng của $\{ df : f \in C^\infty_c(X) \}$, và $E^\star$ là bao đóng của $\{ \star df : f \in C^\infty_c(X) \}$.
 :::
 
 Cả hai đều là không gian con đóng, và $\star E = E^\star$, $\star E^\star = E$. Các công thức tiếp theo cho biết một dạng trơn trực giao với chúng nghĩa là gì.
 
-::: proposition prop:hodg-orthogonal (Tính trực giao)
+::: proposition prop:hodg-orthogonal (Tính trực giao) {lean="none: phát biểu dùng bao đóng của các không gian dạng khớp trong các 1-dạng bình phương khả tích trên một mặt, mà Mathlib không có"}
 1. Hai không gian $E$ và $E^\star$ trực giao với nhau.
 2. Cho $\omega$ là một $1$-dạng trơn trên một tập mở $U \subseteq X$, và cho $f \in C^\infty_c(U)$. Khi đó
 $$ \int_U \omega \wedge \star \overline{df} = - \int_U \bar f \, d \star \omega , \qquad \int_U \omega \wedge \star \overline{\star df} = - \int_U \bar f \, d\omega . $$ {#eq:hodg-by-parts}

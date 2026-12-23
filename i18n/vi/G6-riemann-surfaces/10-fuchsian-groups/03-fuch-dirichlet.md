@@ -1,7 +1,7 @@
 ---
 title: "Miền Dirichlet"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "5f176cef"
+source_hash: "6afad90c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ D_p = \{ z \in H : d(z, p) \leq d(z, gp) \text{ với mọi } g \in \Gamma \}
 
 Những điểm $p$ như vậy tồn tại. Theo @thm:fuch-discrete, mỗi tập compact chỉ chứa hữu hạn điểm eliptic. Với $p \neq q$, các điểm thỏa mãn $d(z, p) = d(z, q)$ tạo thành *đường trung trực* của $p$ và $q$.
 
-::: lemma lem:fuch-bisector (Đường trung trực)
+::: lemma lem:fuch-bisector (Đường trung trực) {lean="none: một đường trung trực là một đường trắc địa, và Mathlib không có đường trắc địa trong nửa mặt phẳng trên"}
 Đường trung trực của hai điểm $p \neq q$ của $H$ là một đường trắc địa. Tập các điểm $z$ với $d(z, p) \leq d(z, q)$ là một trong hai phía của nó, và tập này lồi.
 :::
 
@@ -27,7 +27,7 @@ Những điểm $p$ như vậy tồn tại. Theo @thm:fuch-discrete, mỗi tập
 Một tự đẳng cấu đưa đường trắc địa qua $p$ và $q$ về đường tròn đơn vị và trung điểm của chúng về $i$. Khi đó $q = - \bar{p}$, và ta có thể giả sử $\operatorname{Re} p > 0$. Theo @eq:unfm-cosh, $d(z, p) \leq d(z, q)$ có nghĩa là $|z - p| \leq |z + \bar{p}|$, tức là $\operatorname{Re} z \geq 0$. Biên là đường trắc địa $\operatorname{Re} z = 0$. Trên một nửa đường tròn hoặc một đường thẳng đứng, $\operatorname{Re} z$ đơn điệu. Vậy một đoạn có cả hai đầu mút trong $\operatorname{Re} z \geq 0$ thì nằm trọn trong đó.
 :::
 
-::: theorem thm:fuch-dirichlet (Miền Dirichlet)
+::: theorem thm:fuch-dirichlet (Miền Dirichlet) {lean="none: các cạnh của một miền Dirichlet là các đường trung trực, tức là các đường trắc địa, và Mathlib không có đường trắc địa trong nửa mặt phẳng trên"}
 Cho $\Gamma$ là một nhóm Fuchs và $D = D_p$ là một miền Dirichlet.
 1. Tập $D$ đóng và lồi. Trong mỗi đĩa đóng quanh $p$, nó được bao bởi hữu hạn đường trung trực của $p$ và các điểm $gp$.
 2. Tập $D$ là một miền cơ bản của $\Gamma$, và mỗi tập compact chỉ gặp hữu hạn trong số các tập $gD$.
@@ -52,13 +52,13 @@ Cho $g \neq 1$. Tập $D \cap gD$ nằm trên đường trung trực của $p$ v
 
 Nếu $s = D \cap gD$ là một cạnh thì $g^{-1} s = g^{-1} D \cap D$ cũng là một cạnh. Ánh xạ $g_s = g^{-1}$ đưa $s$ tới một cạnh $s'$, và $g_{s'} = g = g_s^{-1}$. Có thể xảy ra $s' = s$. Khi đó $s$ nằm trên đường trung trực của $p, gp$ và trên đường trung trực của $p, g^{-1} p$. Vậy $gp = g^{-1} p$, và $g^2 = 1$. Với $z \in s$, trung điểm của $z$ và $gz$ nằm trong $s$ và được $g$ cố định. Vậy $g$ là eliptic cấp $2$ và cố định trung điểm của $s$. Trong trường hợp này, ta thêm trung điểm đó làm một đỉnh có góc $\pi$, và $g_s$ đổi chỗ hai nửa cạnh. Sau bước này, không cạnh nào được ghép với chính nó.
 
-::: definition def:fuch-side-pairing (Phép ghép cạnh)
+::: definition def:fuch-side-pairing (Phép ghép cạnh) {lean="none: định nghĩa dùng các cạnh của một miền Dirichlet, tức là các đường trắc địa, và Mathlib không có đường trắc địa trong nửa mặt phẳng trên"}
 Cho $P$ là một đa giác trắc địa. Một **phép ghép cạnh** của $P$ gán cho mỗi cạnh $s$ một cạnh $s' \neq s$ và một tự đẳng cấu $g_s$ của $H$ với $g_s(s) = s'$, sao cho $s'' = s$ và $g_{s'} = g_s^{-1}$. Ngoài ra, $P$ và $g_s P$ phải nằm ở hai phía khác nhau của $s'$.
 :::
 
 Vậy nếu một miền Dirichlet là một đa giác trắc địa thì nó có một phép ghép cạnh bằng các phần tử của $\Gamma$. Các phần tử này là đủ.
 
-::: proposition prop:fuch-pairings-generate (Các phép ghép sinh ra nhóm)
+::: proposition prop:fuch-pairings-generate (Các phép ghép sinh ra nhóm) {lean="none: phát biểu dùng các phép ghép cạnh của một miền Dirichlet, vốn cần các đường trắc địa mà Mathlib không có"}
 Cho $D$ là một miền Dirichlet của $\Gamma$. Các phần tử $g_s$, với $s$ chạy qua các cạnh của $D$, sinh ra $\Gamma$.
 :::
 

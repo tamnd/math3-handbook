@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Riemann"
 source: content/G6-riemann-surfaces/06-riemann-roch/02-rroc-inequality.md
-source_hash: "b24e9a8e"
+source_hash: "d992b23d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $D = \sum_{i} n_i \, p_i$ là một ước hữu hiệu trên $X$, với cá
 
 Mỗi $\sigma \in W(D)$ có một lớp trong $H^1(X; \mathbb{C})$. Như trong @eq:hodg-smooth-representative, cho $G_i$ là một nguyên hàm của $\sigma$ gần $p_i$ và $\chi_i$ là một hàm cắt bằng $1$ gần $p_i$. Khi đó $\tilde\sigma = \sigma - \sum_i d(\chi_i G_i)$ trơn và đóng trên $X$, và lớp $[\tilde\sigma]$ chỉ phụ thuộc vào $\sigma$. Các chu kỳ của nó là tích phân của $\sigma$ dọc theo các chu trình tránh các $p_i$.
 
-::: lemma lem:rroc-second-kind (Đếm các vi phân)
+::: lemma lem:rroc-second-kind (Đếm các vi phân) {lean="none: chứng minh cần các vi phân có kỳ dị cho trước và phép đếm các vi phân điều hòa, mà Mathlib không có"}
 Cho $D \geq 0$.
 
 1. Ta có $\dim W(D) = \deg D + g$.
@@ -26,7 +26,7 @@ Cho $D \geq 0$.
 2. Hạt nhân của $d$ gồm các hằng số. Nếu $\sigma = df$ với $f \in L(D)$, ta có thể lấy $G_i = f$ gần $p_i$. Khi đó $\tilde\sigma = d(f - \sum_i \chi_i G_i)$, và hàm trong ngoặc trơn trên $X$, vì nó bằng $0$ gần mỗi $p_i$. Vậy $[\tilde\sigma] = 0$. Ngược lại, nếu $[\tilde\sigma] = 0$ thì $\sigma = df$ với $f \in L(D)$, theo bước cuối trong chứng minh của @thm:hodg-functions-exist.
 :::
 
-::: theorem thm:rroc-riemann-inequality (Bất đẳng thức Riemann)
+::: theorem thm:rroc-riemann-inequality (Bất đẳng thức Riemann) {lean="none: chứng minh cần các hàm phân hình mà phân tích Hodge cho, và giống, và Mathlib không có cả hai"}
 Cho $D$ là một ước hữu hiệu trên một mặt Riemann compact $X$ giống $g$. Khi đó **bất đẳng thức Riemann**
 $$ l(D) \geq \deg D + 1 - g $$ {#eq:rroc-riemann-inequality}
 được thỏa mãn. Chính xác hơn, nếu $r(D)$ là hạng của ánh xạ $W(D) \to H^1(X; \mathbb{C})$ thì

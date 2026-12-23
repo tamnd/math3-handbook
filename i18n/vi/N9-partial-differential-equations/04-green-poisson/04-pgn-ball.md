@@ -1,7 +1,7 @@
 ---
 title: "Hình cầu"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "7d80312b"
+source_hash: "ea666010"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Nhân Poisson của hình cầu đơn vị trong $\mathbb{R}^3$, nhân với di�
 
 ## Sự tồn tại với dữ kiện liên tục
 
-::: theorem thm:pgn-poisson-ball (Công thức Poisson cho hình cầu)
+::: theorem thm:pgn-poisson-ball (Công thức Poisson cho hình cầu) {lean="none: Mathlib has no Poisson formula for a ball in R^n and no surface integrals on a sphere with the normal derivative"}
 Cho $g$ liên tục trên mặt cầu $\partial B(0, r)$ trong $\mathbb{R}^n$, $n \ge 2$. Đặt
 $$ u(x) = \int_{\partial B(0, r)} K(x, y) \, g(y) \, dS(y) \ \ (|x| < r) , \qquad u(x) = g(x) \ \ (|x| = r) . $$ {#eq:pgn-poisson-ball}
 Khi đó $u$ điều hòa trên $B(0, r)$ và liên tục trên $\bar B(0, r)$.
@@ -67,7 +67,7 @@ Trong tích phân cuối, $|x - y| \ge \frac{\delta}{2}$. Vậy tích phân này
 
 Chứng minh không dùng hàm điều hòa dưới nào. Điều này quan trọng, vì nâng điều hòa của @prop:plp-lift cần một nghiệm của bài toán Dirichlet trong một hình cầu. Vậy phép nâng tồn tại với mỗi hình cầu $\bar B \subset U$.
 
-::: theorem thm:pgn-dirichlet-ball (Bài toán Dirichlet trong một hình cầu)
+::: theorem thm:pgn-dirichlet-ball (Bài toán Dirichlet trong một hình cầu) {lean="none: Mathlib has no Poisson integral for a ball in R^n and no boundary limits of it"}
 Cho $B = B(a, r)$ là một hình cầu trong $\mathbb{R}^n$, $n \ge 2$, và cho $g$ liên tục trên $\partial B$.
 
 1. Có đúng một hàm $u$ liên tục trên $\bar B$, điều hòa trên $B$, và bằng $g$ trên $\partial B$. Hàm đó là

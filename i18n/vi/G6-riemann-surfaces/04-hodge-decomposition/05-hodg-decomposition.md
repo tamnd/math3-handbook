@@ -1,7 +1,7 @@
 ---
 title: "Phân tích Hodge"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/05-hodg-decomposition.md
-source_hash: "9f6b3833"
+source_hash: "58f28591"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Theo @prop:hodg-smooth-parts, ba phần trong @eq:hodg-three-spaces của một 
 
 ## Dạng khớp
 
-::: lemma lem:hodg-exact (Các phần tử trơn của E là khớp)
+::: lemma lem:hodg-exact (Các phần tử trơn của E là khớp) {lean="none: chứng minh cần các dạng bình phương khả tích và các chu kỳ của dạng đóng trên một mặt, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann, compact hoặc không, và cho $e \in E$ là một dạng trơn trên $X$. Khi đó $e = dF$ với một hàm trơn $F$ trên $X$.
 :::
 
@@ -32,7 +32,7 @@ Cho $W$ là một đĩa nhỏ có bao đóng nằm trong $S_i \cap S_j$. Ở đ�
 
 ## Định lý
 
-::: theorem thm:hodg-decomposition (Phân tích Hodge)
+::: theorem thm:hodg-decomposition (Phân tích Hodge) {lean="none: chứng minh cần bổ đề Weyl và các dạng bình phương khả tích trên một mặt, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann, và cho $\mathcal{H}(X)$ là không gian các vi phân điều hòa có chuẩn hữu hạn trên $X$.
 
 1. Ta có $L^2(X) = E \oplus E^\star \oplus \mathcal{H}(X)$, với ba không gian con đóng trực giao với nhau.
@@ -50,7 +50,7 @@ Các dạng $h$, $df$ và $\star dg$ là duy nhất, và $\| \omega \|^2 = \| h 
 
 Trên một mặt compact, mọi dạng trơn đều có chuẩn hữu hạn, và $C^\infty_c(X)$ là không gian của mọi hàm trơn. Khi đó phép tách @eq:hodg-decomposition của mọi $1$-dạng trơn là **phân tích Hodge trên mặt compact**.
 
-::: proposition prop:hodg-closed-split (Dạng đóng)
+::: proposition prop:hodg-closed-split (Dạng đóng) {lean="none: chứng minh dùng phân tích Hodge trên một mặt, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact và $\omega$ là một $1$-dạng đóng trên $X$. Có đúng một vi phân điều hòa $h$ sao cho $\omega - h$ là khớp. Trong mọi dạng $\omega + df$ với $f$ trơn, $h$ có chuẩn nhỏ nhất.
 :::
 
@@ -66,7 +66,7 @@ Tính compact là cần thiết cho tính duy nhất. Trên đĩa đơn vị $\m
 
 ## Số chiều
 
-::: theorem thm:hodg-dimension (Vi phân điều hòa và giống)
+::: theorem thm:hodg-dimension (Vi phân điều hòa và giống) {lean="none: chứng minh cần phân tích Hodge và giống của một mặt, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g$.
 
 1. Mỗi lớp trong $H^1(X; \mathbb{C})$ chứa đúng một vi phân điều hòa, và $\dim_{\mathbb{C}} \mathcal{H}(X) = 2g$.
@@ -84,7 +84,7 @@ G4 phát biểu định lý de Rham mà không chứng minh. Chúng tôi dùng n
 
 Vậy tôpô của $X$ quyết định số vi phân chỉnh hình. Giống $0$ cho $\Omega(\mathbb{P}^1) = 0$, và một xuyến có $\Omega = \mathbb{C} \, dz$. Mặt $X_{a, b}$ của @ex:hodg-l-shape có một vi phân chỉnh hình không phải là bội của $dz$. Trên một mặt siêu eliptic, $g$ vi phân $x^k \, dx/y$, $0 \le k \le g - 1$, tạo thành một cơ sở, vì chúng độc lập (@prop:sdf-hyperelliptic-differentials). Với $y^2 = x^5 - 1$, đó là $dx/y$ và $x \, dx/y$.
 
-::: corollary cor:hodg-dbar (Khi nào một dạng là ∂̄f)
+::: corollary cor:hodg-dbar (Khi nào một dạng là ∂̄f) {lean="none: chứng minh cần phân tích Hodge và các toán tử Dolbeault trên một mặt, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact và $\eta$ là một dạng trơn kiểu $(0, 1)$ trên $X$. Khi đó $\eta = \bar\partial f$ với một hàm trơn $f$ trên $X$ khi và chỉ khi $\int_X \eta \wedge \omega = 0$ với mọi $\omega \in \Omega(X)$.
 :::
 

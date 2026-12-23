@@ -1,7 +1,7 @@
 ---
 title: "Moduli"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/07-fuch-moduli.md
-source_hash: "415bbebf"
+source_hash: "9d2fab76"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một mặt compact có giống $g \geq 1$ không được xác định bởi $g
 
 ## Các xuyến
 
-::: proposition prop:fuch-moduli-tori (Không gian các xuyến)
+::: proposition prop:fuch-moduli-tori (Không gian các xuyến) {lean="none: chứng minh nâng một ánh xạ song chỉnh hình giữa các xuyến thành một ánh xạ afin của mặt phẳng, và Mathlib không có phép nâng như vậy"}
 Ánh xạ $\tau \mapsto \mathbb{C}/\Lambda_\tau$ cho một song ánh từ $H/\operatorname{PSL}(2, \mathbb{Z})$ lên tập các xuyến sai khác ánh xạ song chỉnh hình. Vậy $j$ cho một song ánh từ tập này lên $\mathbb{C}$.
 :::
 
@@ -24,7 +24,7 @@ Vậy các xuyến phụ thuộc vào một tham số phức. Xuyến vuông và
 
 Cho $\mathcal{M}_g$ là tập các mặt Riemann compact có giống $g$ sai khác ánh xạ song chỉnh hình, gọi là **không gian moduli các mặt Riemann** có giống $g$. Riemann đã tìm ra rằng một mặt có giống $g \geq 2$ phụ thuộc vào $3g - 3$ tham số phức. Số này cũng có được từ định lý Riemann-Roch. Một *vi phân bậc hai chỉnh hình* về mặt địa phương có dạng $f(z) \, dz^2$ với $f$ chỉnh hình. Sau khi chia cho $\omega^2$, với một vi phân chỉnh hình $\omega \neq 0$ có $K = (\omega)$, chúng là các hàm trong $L(2K)$.
 
-::: proposition prop:fuch-moduli-count (Vi phân bậc hai)
+::: proposition prop:fuch-moduli-count (Vi phân bậc hai) {lean="none: chứng minh dùng định lý Riemann-Roch, mà Mathlib không có"}
 Trên một mặt Riemann compact có giống $g \geq 2$, các vi phân bậc hai chỉnh hình tạo thành một không gian vectơ có số chiều $l(2K) = 3g - 3$.
 :::
 

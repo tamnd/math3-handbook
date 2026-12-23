@@ -1,7 +1,7 @@
 ---
 title: "Công thức Hopf-Lax"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/07-phj-hopf-lax.md
-source_hash: "c7822885"
+source_hash: "69ca9186"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một đường đi với vận tốc không đổi từ điểm $y$ tại thờ
 Trong mục này $H$ lồi và siêu tuyến tính, $L$ là Lagrangian @eq:phj-lagrangian của nó, và $g$ là Lipschitz với hằng số $K$. **Công thức Hopf-Lax** là
 $$ u(x, t) = \min_{y \in \mathbb{R}^n} \Big\{ tL\Big( \frac{x - y}{t} \Big) + g(y) \Big\} \quad (t > 0) , \qquad u(x, 0) = g(x) . $$ {#eq:phj-hopf-lax}
 
-::: theorem thm:phj-hopf-lax (Công thức Hopf-Lax)
+::: theorem thm:phj-hopf-lax (Công thức Hopf-Lax) {lean="none: Mathlib has no Hopf-Lax formula and no Legendre transform"}
 Cho $H \colon \mathbb{R}^n \to \mathbb{R}$ lồi và siêu tuyến tính, cho $g$ là Lipschitz với hằng số $K$, và cho $u$ được định nghĩa bởi @eq:phj-hopf-lax.
 
 1. Có một số $R$ chỉ phụ thuộc vào $H$ và $K$ sao cho cực tiểu tồn tại và mọi điểm cực tiểu $y$ thỏa mãn $|x - y| \le Rt$.

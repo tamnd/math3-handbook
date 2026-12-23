@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý cực đại"
 source: content/N9-partial-differential-equations/05-heat-equation/05-pht-maximum.md
-source_hash: "0507112a"
+source_hash: "43bd5302"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Mặt trên $U \times \{T\}$ thuộc $U_T$: tại thời điểm cuối cùng, p
 Hình trụ không-thời gian $U_T$ trên khoảng $U = (0, 1)$, với $T = 1$. Biên parabolic $\Gamma_T$ là đường đậm: mặt đáy và hai cạnh bên. Mặt trên mở, vẽ nét đứt, thuộc $U_T$. Tại một điểm giá trị lớn nhất $P$ bên trong hình trụ ta có $u_t = 0$, và tại một điểm giá trị lớn nhất $Q$ trên mặt trên ta có $u_t \ge 0$.
 :::
 
-::: theorem thm:pht-maximum (Nguyên lý cực đại yếu)
+::: theorem thm:pht-maximum (Nguyên lý cực đại yếu) {lean="none: Mathlib has no weak maximum principle for the heat equation on a cylinder"}
 Cho $U$ bị chặn và mở, và cho $u$ liên tục trên $\overline{U_T}$. Giả sử $u_t$, $u_{x_i}$ và $u_{x_i x_j}$ tồn tại và liên tục trên $U_T$, trong đó $u_t$ trên mặt trên $t = T$ là đạo hàm bên trái. Nếu $u_t \le \Delta u$ trên $U_T$ thì
 $$ \max_{\overline{U_T}} u = \max_{\Gamma_T} u . $$ {#eq:pht-maximum}
 Nếu $u_t \ge \Delta u$ thì điều tương tự đúng với cực tiểu thay cho cực đại.
@@ -39,7 +39,7 @@ Cho $\varepsilon > 0$ và $v(x, t) = u(x, t) - \varepsilon t$. Khi đó $v_t - \
 Vậy $v$ đạt giá trị lớn nhất trên $\Gamma_T$. Trên $\overline{U_T}$ ta được $u \le v + \varepsilon T \le \max_{\Gamma_T} v + \varepsilon T \le \max_{\Gamma_T} u + \varepsilon T$. Cho $\varepsilon \to 0$. Điều này cho chiều $\le$ trong @eq:pht-maximum, còn chiều $\ge$ là hiển nhiên. Với cực tiểu, hãy dùng $-u$.
 :::
 
-::: corollary cor:pht-uniqueness-bounded (Tính duy nhất và tính ổn định trên một tập bị chặn)
+::: corollary cor:pht-uniqueness-bounded (Tính duy nhất và tính ổn định trên một tập bị chặn) {lean="none: needs the weak maximum principle for the heat equation, which Mathlib does not have"}
 Cho $u_1, u_2$ có độ chính quy như trong @thm:pht-maximum. Giả sử $\partial_t u_i = \Delta u_i + f_i$ trên $U_T$, và $u_i = g_i$ trên $\Gamma_T$, với $|f_1 - f_2| \le F$.
 
 1. $\displaystyle \max_{\overline{U_T}} |u_1 - u_2| \le \max_{\Gamma_T} |g_1 - g_2| + T F$.

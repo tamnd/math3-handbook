@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G4-manifolds/99-back/04-g4-where-next.md
-source_hash: "c9a9b876"
+source_hash: "8a780e8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hàm dán của $TS^2$ trong Mục 6.7 quay hai vòng, và $\chi(S^2) = 2$. G11 
 
 ## G12 Nhóm Lie
 
-Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến cực đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4 và A9 Đại số Lie.
+Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến cực đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
 
 ## G16 Hình học symplectic
 
@@ -46,4 +46,4 @@ G6 Mặt Riemann nghiên cứu các mặt có một cấu trúc phức. N27 Hệ
 
 ## Bắt đầu từ đâu
 
-Nếu bạn thích các nhóm de Rham, hãy đọc G5, rồi G9 hoặc G11. Nếu bạn muốn tìm hiểu độ cong, hãy đọc G8 rồi G11. Nếu bạn thích Chương 12, hãy đọc A9 rồi G12. Nếu bạn thích các dòng và các dạng chính tắc, hãy đọc C8 rồi G16.
+Nếu bạn thích các nhóm de Rham, hãy đọc G5, rồi G9 hoặc G11. Nếu bạn muốn tìm hiểu độ cong, hãy đọc G8 rồi G11. Nếu bạn thích Chương 12, hãy đọc G5, A9 và N7, rồi đến G12. Nếu bạn thích các dòng và các dạng chính tắc, hãy đọc C8 rồi G16.

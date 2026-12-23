@@ -1,7 +1,7 @@
 ---
 title: "Hàm theta Riemann"
 source: content/G6-riemann-surfaces/07-abel-jacobi/07-ajac-theta.md
-source_hash: "294fcff8"
+source_hash: "be017050"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Chứng minh cũng cho một cận của sai số của một tổng hữu hạn
 $$ 2 g \, T \Big( 1 + 2 \sum_{m=1}^N t(m) + 2T \Big)^{g-1} , \qquad T = \frac{t(N+1)}{1 - r} , \quad r = \frac{t(N+2)}{t(N+1)} , $$ {#eq:ajac-theta-tail}
 nếu $r < 1$. Thật vậy, các thương $t(m+1)/t(m)$ giảm dần, nên $\sum_{m > N} t(m) \leq T$. Có $g$ cách chọn một chỉ số $i$ với $|n_i| > N$, và thừa số $2$ đếm hai dấu của $n_i$.
 
-::: algorithm alg:ajac-theta (Chuỗi theta cắt cụt)
+::: algorithm alg:ajac-theta (Chuỗi theta cắt cụt) {lean="none: cận sai số cho tổng cắt cụt cần một cận đuôi Gauss theo giá trị riêng nhỏ nhất của phần ảo của ma trận chu kỳ, mà Mathlib không có"}
 Đầu vào: $Z$ và $z$ như trong @eq:ajac-theta, một số $\lambda > 0$ không lớn hơn trị riêng nhỏ nhất của $\operatorname{Im} Z$, và $N \geq 0$.
 
 Đầu ra: tổng trên $|n_i| \leq N$, và một cận cho khoảng cách từ tổng đó tới $\theta(z, Z)$, hoặc $\infty$ nếu $N$ quá nhỏ để có cận.
@@ -57,7 +57,7 @@ Thừa số trong @eq:ajac-quasi-periodicity không bao giờ bằng $0$. Vậy 
 
 ## Giống 1
 
-::: proposition prop:ajac-theta-zero (Không điểm khi giống bằng 1)
+::: proposition prop:ajac-theta-zero (Không điểm khi giống bằng 1) {lean="none: chứng minh cần nguyên lý acgumen trên một hình bình hành chu kỳ, mà Mathlib không có"}
 Cho $\operatorname{Im} \tau > 0$. Các không điểm của $\theta(z, \tau)$ là các điểm của $\frac{1}{2}(1 + \tau) + \mathbb{Z} + \tau\mathbb{Z}$, và chúng là không điểm đơn.
 :::
 

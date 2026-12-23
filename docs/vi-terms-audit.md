@@ -3896,22 +3896,22 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | Riesz-Thorin, Marcinkiewicz, Stein interpolation theorem | định lý nội suy Riesz-Thorin, Marcinkiewicz, Stein |
 | sublinear operator; analytic family of operators | toán tử dưới tuyến tính; họ giải tích các toán tử |
 | decreasing rearrangement; Lorentz space | bản sắp xếp lại giảm; không gian Lorentz |
-| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị cắt cụt; biến đổi Hilbert cực đại |
+| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị bị cắt; biến đổi Hilbert cực đại |
 | periodic conjugate function; discrete Hilbert transform | hàm liên hợp tuần hoàn; biến đổi Hilbert rời rạc |
 | Carleson operator; X theorem, X inequality | toán tử Carleson; định lý X, bất đẳng thức X |
 | Calderón-Zygmund decomposition, kernel, operator | phân tích, nhân, toán tử Calderón-Zygmund; an integral kernel is nhân, as in N8 and N9 |
 | Hörmander's condition; cancellation condition; size condition | điều kiện Hörmander; điều kiện triệt tiêu; điều kiện về độ lớn |
-| method of rotations; Riesz transform; T1 theorem | phương pháp quay; biến đổi Riesz; định lý T1 |
+| method of rotations; Riesz transform; T1 theorem | phương pháp quay; phép biến đổi Riesz; định lý T1 |
 | Rademacher functions; Littlewood-Paley decomposition | các hàm Rademacher; phân tích Littlewood-Paley |
 | square function | hàm bình phương; the school function $x^2$ stays hàm số bậc hai |
 | vector-valued maximal inequality; band-limited function | bất đẳng thức cực đại cho hàm giá trị vectơ; hàm có băng tần giới hạn |
-| lacunary sequence, series; gap | dãy, chuỗi có khoảng hở (lacunary); khoảng hở |
+| lacunary sequence, series; gap | dãy thưa, chuỗi thưa; khoảng hở |
 | sparse family; sparse sequence | họ thưa; dãy thưa, as in N6 and P4 |
 | Lᵖ multiplier; ball multiplier; transference of multipliers | nhân tử Lᵖ; nhân tử hình cầu; phép chuyển các nhân tử |
 | Bessel potential space; Riesz potential | không gian thế vị Bessel; thế vị Riesz |
-| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình tiêu biến (VMO) |
+| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình triệt tiêu (VMO) |
 | sharp maximal function; good lambda inequality | hàm cực đại sharp (dấu $\sharp$); bất đẳng thức lambda tốt |
-| Carleson measure; paraproduct | độ đo Carleson; paraproduct (explained at the first use as một phần của tích $fg$) |
+| Carleson measure; paraproduct | độ đo Carleson; tích para (một phần của tích $fg$) |
 | commutator with a function | giao hoán tử với một hàm; hoán tử stays for groups |
 | H¹ atom; atomic decomposition; real Hardy space | nguyên tử H¹; phân tích nguyên tử; không gian Hardy thực |
 | grand maximal function; duality of H¹ and BMO; div-curl theorem | hàm cực đại lớn; đối ngẫu giữa H¹ và BMO; định lý div-curl |

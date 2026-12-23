@@ -1,7 +1,7 @@
 ---
 title: "Điều mà nguyên lý Dirichlet che giấu"
 source: content/N9-partial-differential-equations/08-energy-methods/03-pne-counterexample.md
-source_hash: "9b09b21e"
+source_hash: "4c117e00"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Riemann đã dùng nguyên lý này để chứng minh rằng tồn tại một 
 
 ## Dữ kiện liên tục với tích phân vô hạn
 
-::: proposition prop:pne-hadamard (Ví dụ Hadamard)
+::: proposition prop:pne-hadamard (Ví dụ Hadamard) {lean="none: needs a series of harmonic functions on the disc with a nonintegrable Dirichlet integral, a computation with Fourier series of the boundary not done here"}
 Cho $B$ là đĩa đơn vị, và cho $g(\theta) = \sum_{n=1}^\infty n^{-2} \sin(n! \, \theta)$ trên biên của nó.
 
 1. Hàm $g$ liên tục. Hàm $u(r, \theta) = \sum_{n=1}^\infty n^{-2} \, r^{n!} \sin(n! \, \theta)$ liên tục trên $\bar B$, điều hòa trong $B$, và bằng $g$ trên $\partial B$.
@@ -46,7 +46,7 @@ Weierstrass đã chỉ ra lỗ hổng thứ hai. Đặt $J(v) = \int_{-1}^1 x^2 
 
 Ngày nay người ta lấp lỗ hổng bằng một không gian đầy đủ. Cho $U$ bị chặn, mở và khác rỗng, với biên tùy ý. Không gian năng lượng $V(U)$ của @def:psv-energy gồm các giới hạn của các hàm thử, và với $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$ nó là một không gian Hilbert, nhờ bất đẳng thức Poincaré (@prop:psv-poincare). Trong không gian đó, $D(v) = D(v, v)$.
 
-::: theorem thm:pne-weak (Năng lượng nhỏ nhất)
+::: theorem thm:pne-weak (Năng lượng nhỏ nhất) {lean="none: Mathlib has no Sobolev space H^1_0 with the Riesz representation of the Dirichlet form"}
 Cho $U$ bị chặn, mở và khác rỗng, và cho $f \in L^2(U)$. Với $v \in V(U)$, đặt $J(v) = \frac12 D(v) - \int_U f v \, dx$.
 
 1. Có đúng một $u \in V(U)$ sao cho $D(u, v) = \int_U f v \, dx$ với mọi $v \in V(U)$.

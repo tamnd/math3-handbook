@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm nào"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/08-phj-uniqueness.md
-source_hash: "3f1ab277"
+source_hash: "5f51bb3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Nếu $f$ thuộc lớp $C^2$, điều này có nghĩa là mọi trị riêng c�
 
 Ta cần thêm điều kiện cho $H$. Một hàm $H \in C^2(\mathbb{R}^n)$ là [lồi đều]{.idx} với hằng số $\theta > 0$ nếu $w \cdot D^2H(p)w \ge \theta|w|^2$ với mọi $p, w \in \mathbb{R}^n$. Khi đó $H(p) \ge H(0) + DH(0) \cdot p + \frac\theta2 |p|^2$ theo công thức Taylor, nên $H$ lồi và siêu tuyến tính.
 
-::: proposition prop:phj-semiconcave (Nghiệm Hopf-Lax là nửa lõm)
+::: proposition prop:phj-semiconcave (Nghiệm Hopf-Lax là nửa lõm) {lean="none: needs the Hopf-Lax formula with a uniformly convex Hamiltonian, which Mathlib does not have"}
 Cho $H \in C^2(\mathbb{R}^n)$ lồi đều với hằng số $\theta$, cho $g$ là Lipschitz, và cho $u$ là hàm @eq:phj-hopf-lax. Khi đó với $t > 0$, hàm $u(\cdot, t)$ nửa lõm với hằng số $\frac{1}{\theta t}$.
 :::
 
@@ -46,7 +46,7 @@ $$ u(x + z, t) - 2u(x, t) + u(x - z, t) \le t \big( L(q_1) - 2L(\bar q) + L(q_2)
 
 Hằng số này là tốt nhất: với $H = \frac12 p^2$ và $g = |x|$, ta đã tìm được $u = \frac{x^2}{2t}$ gần $x = 0$, với $u_{xx} = \frac1t$. Hằng số không phụ thuộc vào $g$.
 
-::: theorem thm:phj-unique (Tính duy nhất)
+::: theorem thm:phj-unique (Tính duy nhất) {lean="none: needs the Hopf-Lax formula and the semiconcavity estimate, which Mathlib does not have"}
 Cho $H \in C^2(\mathbb{R}^n)$ lồi đều, và cho $g \colon \mathbb{R}^n \to \mathbb{R}$ là Lipschitz. Khi đó có đúng một hàm Lipschitz $u$ trên $\mathbb{R}^n \times [0, \infty)$ có ba tính chất sau:
 
 1. $u(x, 0) = g(x)$ với mọi $x$;

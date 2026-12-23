@@ -1,7 +1,7 @@
 ---
 title: Hàm trên một mặt Riemann
 source: content/G6-riemann-surfaces/01-riemann-surfaces/04-rsurf-functions.md
-source_hash: "4d60719c"
+source_hash: "1841abce"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Một hàm phân hình trên một mặt compact $X$ chỉ có hữu hạn cực
 
 ## Mặt cầu và các hình xuyến
 
-::: proposition prop:rsurf-sphere-functions (Hàm phân hình trên mặt cầu)
+::: proposition prop:rsurf-sphere-functions (Hàm phân hình trên mặt cầu) {lean="none: Mathlib không xem mặt cầu Riemann là một đa tạp phức"}
 Các hàm phân hình trên $\mathbb{P}^1$ là các hàm hữu tỉ. Nếu $f = p/q$ với các đa thức $p \ne 0$ và $q$ không có không điểm chung, thì
 $$ \operatorname{ord}_\infty f = \deg q - \deg p , \qquad \sum_{x \in \mathbb{P}^1} \operatorname{ord}_x f = 0 . $$ {#eq:rsurf-sphere-orders}
 :::

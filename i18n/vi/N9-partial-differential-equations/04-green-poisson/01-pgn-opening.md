@@ -1,7 +1,7 @@
 ---
 title: "Một điện tích điểm"
 source: content/N9-partial-differential-equations/04-green-poisson/01-pgn-opening.md
-source_hash: "3667ceea"
+source_hash: "02ed9a2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ u(x) = \int_{\mathbb{R}^n} \Phi(x - y) f(y) \, dy = \int_{\mathbb{R}^n} \Phi(
 
 Các tích phân này hội tụ, vì $\Phi$ khả tích địa phương còn $f$ bị chặn và triệt tiêu ở xa. Phương trình $-\Delta u = f$ là **phương trình Poisson**.
 
-::: theorem thm:pgn-newtonian (Thế vị Newton giải phương trình Poisson)
+::: theorem thm:pgn-newtonian (Thế vị Newton giải phương trình Poisson) {lean="none: Mathlib has no Newtonian potential and no derivative of a convolution with a singular kernel"}
 Cho $f$ thuộc lớp $C^1$ trên $\mathbb{R}^n$, với $f = 0$ ở ngoài một hình cầu $B(0, R)$. Khi đó thế vị Newton $u$ của nó thuộc lớp $C^2$ trên $\mathbb{R}^n$, và $-\Delta u = f$. Với mọi $i$ và $j$,
 $$ \partial_i u(x) = \int \partial_i \Phi(z) \, f(x - z) \, dz , \qquad \partial_j \partial_i u(x) = \int \partial_i \Phi(z) \, \partial_j f(x - z) \, dz . $$ {#eq:pgn-derivatives}
 :::
