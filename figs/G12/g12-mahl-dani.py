@@ -36,7 +36,7 @@ assert abs(T1 - 3.34) < 5e-3 and abs(T2 - 7.57) < 5e-3
 for t, want in enumerate((1, 0.8594, 0.9473, 0.3485, 0.1282)):
     assert abs(ell(2 / 7, t) - want) < 5e-5
 ALT = ("Three curves over the time from 0 to 10. For the golden number the curve swings between 0.87 and 1.06. For pi it has "
-       "two sharp minima, a low one near 7.6. For 2/7 it falls to 0 after the time 2.")
+       "two minima below 0.4, the lower one near 7.6. For 2/7 it falls to 0 after the time 2.")
 
 
 @figure("g12-mahl-dani", size=(FULL, 3.3), alt=ALT)
@@ -52,8 +52,8 @@ def picture(c):
         c.curve([(X * t, b + Y * y) for t, y in zip(TS, row)], width=1.5, layer=3)
         c.label((10 * X, b + 0.55 * Y), rf"\alpha = {name}", pos="right", gap=6, box=(1.1, 0.5))
     c.path([(0, Y * LOW), (10 * X, Y * LOW)], color="ink", width=0.8, dash="dashed", layer=2)
-    c.label((X * T1, -D + Y * 0.352), r"\tfrac{22}{7}", pos="below", gap=3, size="footnotesize", box=(0.4, 0.45))
-    c.label((X * T2, -D + Y * 0.0825), r"\tfrac{355}{113}", pos="right", gap=9, size="footnotesize", box=(0.6, 0.45))
+    c.label((X * T1, -D + Y * 0.352), "22/7", pos="above", gap=5, size="footnotesize")
+    c.label((X * T2, -D + Y * 0.0825), "355/113", pos="above", gap=5, size="footnotesize")
     for k in (0, 2, 4, 6, 8, 10):
         c.path([(X * k, -2 * D), (X * k, -2 * D - 0.07)], color="ink", width=0.7)
         c.label((X * k, -2 * D), str(k), pos="below", gap=5, size="footnotesize")

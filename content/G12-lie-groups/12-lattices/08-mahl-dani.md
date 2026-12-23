@@ -51,7 +51,7 @@ For $\alpha = \frac27$ the vector with $q = 7$ and $x = 0$ has the length $7e^{-
 :::
 
 ::: figure fig:mahl-dani {fig=g12-mahl-dani width=0.95}
-The length of a shortest vector of $g_t\Lambda_\alpha$ for three numbers $\alpha$. For the golden number it stays above $0.874$ (dashed). For $\pi$ the fractions $22/7$ and $355/113$ give two sharp minima. For $2/7$ the length tends to $0$.
+The length of a shortest vector of $g_t\Lambda_\alpha$ for three numbers $\alpha$. For the golden number it stays above $0.874$ (dashed). For $\pi$ the fractions $22/7$ and $355/113$ give the two low minima. For $2/7$ the length tends to $0$.
 :::
 
 It is not known whether $\pi$ is badly approximable. For quadratic irrational numbers such as $\sqrt2$ the answer is yes, and the reason is a compact orbit (@exr:mahl-quadratic).

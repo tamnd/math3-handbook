@@ -67,8 +67,7 @@ def picture(c):
                 continue
             pts = [(z.real, z.imag) for z in pts]
         main = g == (1, 0, 0, 1)
-        odd = (g[0] * g[3] + g[1] + g[2]) % 2
-        c.polygon(pts, fill=tint("accent", 0.55 if main else (0.9 if odd else 0.97)), color="ink" if main else "muted",
+        c.polygon(pts, fill=tint("accent", 0.55 if main else 0.93), color="ink" if main else "muted",
                   width=0.0 if main else 0.5, layer=2 if main else 1)
     for s in (-1, 1):
         c.path([(s / 2, RHO.imag), (s / 2, TOP)], color="ink", width=1.4, layer=3)
