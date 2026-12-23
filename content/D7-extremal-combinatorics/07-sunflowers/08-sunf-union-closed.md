@@ -109,18 +109,18 @@ But $\mathcal{F}$ is union-closed, so all values of $U$ are members of $\mathcal
 The number $\psi$ is irrational, and a frequency is a rational number. So the point of the theorem has a frequency strictly larger than $\psi$.
 
 ::: example ex:sunf-hundred (One hundred sets)
-In a union-closed family with 100 members the theorem gives a point in at least $38.196\ldots$ of them, so in at least 39. The conjecture says 50. The family $\emptyset, \{1\}, \{1, 2\}$ shows how the entropy moves. The union of two independent random members is $\emptyset$ with probability $\frac 19$, $\{1\}$ with probability $\frac 39$, and $\{1, 2\}$ with probability $\frac 59$. Its entropy is $1.352$, less than $H(A) = 1.585$. So some frequency must be at least $\psi$, and in fact 1 has the frequency $\frac 23$.
+In a union-closed family with 100 members the theorem gives a point in at least $38.196\ldots$ of them, so in at least 39. The conjecture says 50.
 :::
 
 ::: pitfall pit:sunf-infinite (The family must be finite)
-For infinite families the conjecture has no meaning as a statement about shares, and a simple version with "infinitely many" and "all but finitely many" is false. For $k \ge 1$ let $A_k = \{k, k+1, k+2, \dots\}$. The union of two of these sets is the larger one, so the family is union-closed. But each point $i$ lies in only $i$ of the sets, namely in $A_1, \dots, A_i$.
+For infinite families there are no shares, and one could ask for a point in infinitely many members. This can fail. For $k \ge 1$ let $A_k = \{k, k+1, k+2, \dots\}$. The union of two of these sets is the larger one, so the family is union-closed. But each point $i$ lies in only $i$ of the sets, namely in $A_1, \dots, A_i$.
 :::
 
 ## What is known beyond this
 
 The constant $\psi$ is the limit of this proof, because it also works for families that are only nearly closed under unions, and for them $\psi$ is the truth. Z. Chase and S. Lovett made this precise [@chaselovett2022]. There are families of subsets of $[n]$ in which almost all pairs $A, B$ have $A \cup B$ in the family, and all frequencies are close to $\psi$ (@exr:sunf-nearly-closed). So a better constant needs an argument that does not work for these families.
 
-There are such arguments. The members $A$ and $B$ need not be independent. With a suitable dependence L. Yu got a constant slightly larger than $\psi$, about $0.38234$ [@yu2023]. The step from there to $\frac 12$ is open.
+The members $A$ and $B$ need not be independent. With a suitable dependence L. Yu got a constant slightly larger than $\psi$, about $0.38234$ [@yu2023]. The step from there to $\frac 12$ is open.
 
 ::: check chk:sunf-union-closed
 1. The family $\mathcal{F}$ has the members $\{1, 2\}$, $\{3, 4\}$ and $\{1, 2, 3, 4\}$. Is it union-closed? Find all frequencies.

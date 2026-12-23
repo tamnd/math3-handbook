@@ -110,7 +110,7 @@ The function `closes(fam, a, r)` tells whether `a` forms a sunflower with $r - 1
 | triples in $[n]$ | 1 | 4 | 6 | exercise | |
 | all subsets of $[n]$ | 5 | 8 | | | |
 
-For $n = 4$ and $n = 5$ a cycle through all points is best, for $n = 6$ and $n = 7$ two triangles. The time grows fast, since the number of families is exponential in the number of sets. For triples in $[7]$ this simple program is too slow.
+For $n = 4$ and $n = 5$ a cycle through all points is best, for $n = 6$ and $n = 7$ two triangles. The time grows fast, since the number of families is exponential in the number of sets.
 
 ## Union-closed families
 

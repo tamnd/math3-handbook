@@ -45,7 +45,7 @@ Let $r \ge 2$, $w \ge 1$, and let $\mathcal{F}$ be a $w$-uniform family without 
 Suppose that $r$ members of the union form a sunflower. Two of them lie in the same copy, and they have a common point. So the kernel contains a point of this copy, and all $r$ members lie in this copy. But the copy has no sunflower with $r$ petals.
 :::
 
-The two triangles are an example, with $r = 3$ and one triangle as $\mathcal{F}$. For larger odd $r$ there is a better family of pairs, as the next example shows.
+The two triangles are an example, with $r = 3$ and one triangle as $\mathcal{F}$. For larger odd $r$ complete graphs are better.
 
 ::: example ex:sunf-complete-graphs (Pairs for odd $r$)
 Let $r \ge 3$ be odd, and take two disjoint copies of the complete graph $K_r$. Each vertex has degree $r - 1$, so no $r$ edges share a point. Each copy has at most $\frac{r-1}{2}$ pairwise disjoint edges, so there are no $r$ disjoint edges. The family has $2 \binom r2 = r(r-1)$ members. So $f_r(2) \ge r(r-1)$ for odd $r$. By @prop:sunf-product the growth for each point is at least $\sqrt{r(r-1)}$, which is more than the $r - 1$ of the blocks. For $r = 5$ the two copies have 20 edges, and the blocks give 16.
@@ -58,7 +58,7 @@ For triples and three petals, @eq:sunf-product with $w_1 = 2$ and $w_2 = 1$ give
 This number is the truth: $f_3(3) = 20$. H. Abbott and B. Gardner proved this [@abbottgardner1969], and we state it without proof. The growth is $20^{1/3} = 2.714\ldots$, better than $\sqrt 6$. Abbott, Hanson and Sauer found families with still larger growth [@abbott1972]: for three petals $f_3(w)^{1/w}$ comes at least as close as we want to $\sqrt{10} = 3.162\ldots$ when $w$ is large.
 
 ::: remark rem:sunf-growth (The conjecture as one number)
-Fix $r \ge 2$ and let $g(w) = f_r(w)^{1/w}$ for $w \ge 1$. By @eq:sunf-product, $g(q w_0) \ge g(w_0)$ for each $q \ge 1$. For $w = q w_0 + s$ with $0 \le s < w_0$ we have $f_r(w) \ge f_r(w_0)^q$, and $q / w \to 1/w_0$ as $w \to \infty$. So for large $w$ no value $g(w)$ is much smaller than $g(w_0)$, and $g(w)$ tends to its supremum, which may be infinite. The sunflower conjecture says that this limit is finite for each $r$. Each family without a sunflower gives a lower bound for the limit.
+Fix $r \ge 2$ and $w_0 \ge 1$. For $w = q w_0 + s$ with $0 \le s < w_0$, @eq:sunf-product gives $f_r(w)^{1/w} \ge f_r(w_0)^{q/w}$, and $\frac qw \to \frac{1}{w_0}$ for $w \to \infty$. So $f_r(w)^{1/w}$ tends to its supremum, which may be infinite. The sunflower conjecture says that this limit is finite for each $r$, and each family without a sunflower gives a lower bound for it.
 :::
 
 ::: check chk:sunf-lower

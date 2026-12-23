@@ -39,11 +39,7 @@ For triples and three petals the blocks give $2^3 = 8$ members, and the upper bo
 
 ## What the chapter does
 
-@sec:sunf-lower builds large families without sunflowers from small ones. @sec:sunf-spread improves @eq:sunf-erdos-rado for large $w$, and @sec:sunf-history says from which $w$ on the new bound is better.
-
-Then we use sunflowers as a tool. @sec:sunf-delta-systems replaces the members of a family by kernels, and so finds the largest families in which every two members share $t$ points. @sec:sunf-cube asks for the largest family of subsets of $[n]$ without a sunflower, where the members may have different sizes.
-
-@sec:sunf-entropy and @sec:sunf-union-closed are about a different question. They can be read without the rest of the chapter. @sec:sunf-computing has the programs.
+The next three sections are about $f_r(w)$: large families without sunflowers, a better upper bound for large $w$, and the comparison of the bounds. @sec:sunf-delta-systems and @sec:sunf-cube use sunflowers as a tool, for families in which every two members share $t$ points and for families of subsets of $[n]$ of all sizes. @sec:sunf-entropy and @sec:sunf-union-closed are about a different question and can be read on their own. @sec:sunf-computing has the programs.
 
 ::: check chk:sunf-opening
 1. Find a sunflower with three petals in the family $12$, $23$, $34$, $45$, $15$, $13$. (We write $12$ for the set $\{1, 2\}$.)

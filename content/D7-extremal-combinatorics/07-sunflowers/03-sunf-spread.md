@@ -2,7 +2,7 @@
 title: From spread families to a better bound
 ---
 
-The proof of the bound of Erdős and Rado chooses one point that lies in many members, and removes it. This costs a factor $w$ in the first step, a factor $w - 1$ in the second, and so $w!$ in total. We do better if we remove a whole set of points at once, until no small set lies in too many members. Then a random choice finds the petals.
+The proof of the bound of Erdős and Rado removes one point that lies in many members, and repeats this. The steps cost the factors $w$, $w - 1$, ..., so $w!$ in total. We do better if we remove a whole set of points at once. Then a random choice finds the petals.
 
 ## Links
 

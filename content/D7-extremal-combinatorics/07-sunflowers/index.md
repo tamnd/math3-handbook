@@ -10,7 +10,7 @@ Draw edges between points, as many as you like, but obey one rule. No three edge
 
 A seventh edge is not possible, on any number of points. The next section proves this in a few lines. The forbidden pictures, three edges at one point and three disjoint edges, are the two kinds of sunflowers with three petals that edges can form. In a sunflower every two sets have the same intersection.
 
-For edges the exact answer is easy. For sets with $w$ points the question is old and hard. Erdős and Rado proved in 1960 that a large family of $w$-sets always holds a sunflower, and asked how large it must be. Their bound grows like $w!$. They asked for a bound of the form $C^w$. This chapter proves a bound that is close to this form, shows what can be done with sunflowers, and says what is known about the question.
+For sets with $w$ points the question is old and hard. Erdős and Rado proved in 1960 that a large family of $w$-sets always holds a sunflower. Their bound grows like $w!$, and they asked for a bound of the form $C^w$. This chapter proves a bound that is close to this form, and shows what can be done with sunflowers.
 
 The last part of the chapter is about another old question on families of sets. A finite family contains the union of every two of its sets. Must some point lie in half of the sets? The question is open since 1979. We prove a weaker bound, more than 38 percent, with the entropy of random sets. The first bound of this kind is from 2022.
 
@@ -22,9 +22,7 @@ After this chapter you can:
 - pass from a large family to a link that is spread, and find a sunflower in it with a random partition;
 - compare two bounds with exact numbers, and say for which $w$ each of them is better;
 - replace a family by the kernels of its sunflowers, and bound families in which every two sets share $t$ points;
-- explain how a bound for $w$-sets gives a bound for all subsets of $[n]$;
-- use four rules for the entropy of random variables;
-- prove that in a finite family closed under unions some point lies in at least the share $\frac{3 - \sqrt 5}{2}$ of the sets;
+- use four rules for entropy, and prove that in a finite family closed under unions some point lies in at least the share $\frac{3 - \sqrt 5}{2}$ of the sets;
 - find a sunflower in a large family with a fast program.
 
 ## Prerequisites

@@ -4,7 +4,7 @@ title: Four rules of entropy
 
 ## Entropy
 
-How much do we not know about a random set before we see it? Shannon gave a number for this in 1948. It turns questions about the size of a family into questions about single points, one after the other. In this section and the next one all random variables have finitely many values, and all logarithms of probabilities have the base 2.
+Entropy measures how much we do not know about a random set before we see it. It turns a question about the size of a family into questions about single points. In this section and the next one all random variables have finitely many values, and all logarithms of probabilities have the base 2.
 
 ::: definition def:sunf-entropy (Entropy and conditional entropy)
 Let $X$ and $Y$ be random variables on the same probability space. The *Shannon entropy* of $X$ is

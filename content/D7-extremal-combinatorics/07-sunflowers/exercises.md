@@ -120,7 +120,6 @@ Let `X : Finset α`. State and prove in Lean with Mathlib:
 
 ## Talk about it
 
-- Show a friend three edges at one vertex and three disjoint edges, and ask for the largest graph without both pictures. Which argument convinces a person who has never seen a proof?
 - Why does the entropy argument for unions stop at 0.38196, while all examples point to one half? What would a proof of one half have to see that this proof does not see?
-- *Teach it.* Give each student one card with a pair or a triple of numbers. Let the class find three cards that form a sunflower, and count how many cards they need until they always succeed. Compare with the bound $w! \cdot 2^w$.
+- *Teach it.* Give each student one card with a pair or a triple of numbers. Let the class find three cards that form a sunflower, and count how many cards they need until they always succeed.
 - Project: Search for union-closed families in which the largest frequency is close to $\frac 12$, but which are not power sets. Start with random generators, and change one generator at a time. Which of your families are products of smaller ones?

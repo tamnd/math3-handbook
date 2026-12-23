@@ -45,10 +45,10 @@ members.
 Let $C = 32 r (\lfloor \log_2 n \rfloor + 1)$. For $1 \le w \le n$ every family of more than $C^w$ distinct $w$-sets has a sunflower with $r$ petals, by @thm:sunf-log-bound. The proof of @prop:sunf-cube needs this only for $w = \lfloor \frac{n}{6C} \rfloor \le n$. Here $\frac{1}{6C} \le \frac{1}{384} < 0.08$, so $c = \frac{1}{6C}$.
 :::
 
-So the share of the chosen sets among all $2^n$ subsets tends to 0 faster than each power of $n$. But it is not exponentially small.
+So the share of the chosen sets among all $2^n$ subsets tends to 0 faster than each power of $\frac 1n$, but the bound is not exponentially small. For small $n$ it says nothing: it is smaller than $2^n$ only for $n > 384 \, r \, (\lfloor \log_2 n \rfloor + 1)$, and for $r = 3$ this is false for all $n \le 16128$.
 
-::: pitfall pit:sunf-cube-threshold (The bound says nothing for small n)
-For $r = 3$ and $n = 1000$ the corollary gives the exponent $1000 - \frac{1000}{5760}$, and with the factor 4 the bound is larger than $2^{1000}$. It says something only if $n > 384 \, r \, (\lfloor \log_2 n \rfloor + 1)$. For $r = 3$ this is false for all $n \le 16128$. An asymptotic statement and a useful number are different things.
+::: pitfall pit:sunf-cube-uniform (A bound for uniform families is not enough by itself)
+One could try to add the bounds $f_r(a) \le C^a$ over all sizes $a \le n$. The sum is about $C^n$, and for $C \ge 2$ this is not better than $2^n$. The proof uses the bound only for the small size $w$ of the links, where $C^w$ is small compared with $\binom{n-a+w}{w}$.
 :::
 
 ## Three petals and more
