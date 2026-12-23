@@ -1,7 +1,7 @@
 ---
 title: "Điểm kép"
 source: content/G7-algebraic-varieties/06-plane-curves/05-pcrv-double.md
-source_hash: "23034faa"
+source_hash: "d726cd10"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Cho $f$ và $g$ là các đa thức khác không với $f(p) = 0$ và $g(q) = 0$
 
 Cho $\operatorname{char} k \ne 2$, và cho $f$ có bội $2$ tại gốc tọa độ. Trong $y^2 + by + c$ phép thế $y = u - b/2$ làm mất số hạng tuyến tính, và $-b/2$ là không điểm của đạo hàm. Ta làm điều tương tự với các hệ số trong $k[[x]]$.
 
-::: lemma lem:pcrv-square (Bổ sung thành bình phương)
+::: lemma lem:pcrv-square (Bổ sung thành bình phương) {lean="none: the solution a of f_y(x, a(x)) = 0 needs the implicit function theorem for formal power series, which Mathlib does not have"}
 Cho $\operatorname{char} k \ne 2$, và cho $f \in k[x, y]$ có bội $2$ tại gốc tọa độ, với một số hạng $cy^2$, $c \ne 0$. Có đúng một $a \in k[[x]]$ với $a(0) = 0$ và $f_y(x, a(x)) = 0$, trong đó $f_y = \partial f/\partial y$. Với $a$ này,
 $$ f(x, a(x) + u) = g(x) + e(x, u)\,u^2 , \qquad g(x) = f(x, a(x)) , $$ {#eq:pcrv-square}
 trong đó $g \in k[[x]]$ là $0$ hoặc có cấp ít nhất $2$, và $e$ là một phần tử khả nghịch của $k[[x, u]]$.
@@ -35,7 +35,7 @@ Vành $A = k[[x]]$ là một vành địa phương đầy đủ với iđêan t�
 Khai triển đa thức $f(x, a + u) \in A[u]$ theo các lũy thừa của $u$. Số hạng hằng là $g = f(x, a)$ và hệ số của $u$ là $f_y(x, a) = 0$. Vậy @eq:pcrv-square đúng với $e \in A[u]$. Mọi số hạng của $f$ có bậc ít nhất $2$, và $a \in (x)$, vậy $g \in (x^2)$. Modulo $x$ ta có $a = 0$, vậy $f(0, u) = g(0) + e(0, u)u^2$, và hệ số của $u^2$ cho $e(0, 0) = c$. Vậy $e$ khả nghịch.
 :::
 
-::: theorem thm:pcrv-double-points (Điểm kép)
+::: theorem thm:pcrv-double-points (Điểm kép) {lean="none: Mathlib has no formal implicit function theorem and no Weierstrass preparation in two variables, which the normal forms of double points need"}
 Cho $\operatorname{char} k \ne 2$, cho $f \in k[x, y]$ khác không, và cho $p$ là một điểm với $m_p(f) = 2$.
 
 1. Nếu không nhân tử bội nào của $f$ triệt tiêu tại $p$ thì có đúng một $n \ge 1$ sao cho $p$ tương đương hình thức với gốc tọa độ trên $y^2 = x^{n + 1}$.

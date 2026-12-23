@@ -1,7 +1,7 @@
 ---
 title: "Các tích"
 source: content/G7-algebraic-varieties/01-affine-varieties/06-avar-products.md
-source_hash: "428604ab"
+source_hash: "ef52de21"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $x_1, \dots, x_n$ là các tọa độ của $\mathbb{A}^n$ và $y_1, \dots,
 
 Những hàm nào sống trên $X \times Y$? Từ $f \in k[X]$ và $g \in k[Y]$ ta được hàm $(p, q) \mapsto f(p)g(q)$. Các tổng của những hàm như vậy cho mọi hàm đa thức, vì một đơn thức theo các $x_i$ và $y_j$ là một đơn thức theo các $x_i$ nhân với một đơn thức theo các $y_j$. Các tổng này tạo thành tích tensor.
 
-::: proposition prop:avar-product-ring (Vành tọa độ của một tích)
+::: proposition prop:avar-product-ring (Vành tọa độ của một tích) {lean="none: Mathlib has no coordinate ring of a product of affine varieties as sets of points, so the isomorphism with the tensor product has no statement there"}
 Cho $X$ và $Y$ là các đa tạp afin. Có một đẳng cấu $k$-đại số
 $$ \tau : k[X] \otimes_k k[Y] \to k[X \times Y] , \qquad \tau(f \otimes g)(p, q) = f(p)\,g(q) . $$ {#eq:avar-product-ring}
 :::
@@ -31,7 +31,7 @@ Vì thế $k[X] \otimes_k k[Y]$ là một vành các hàm, và nó không có ph
 
 ## Các tích bất khả quy
 
-::: theorem thm:avar-product (Tích của các đa tạp bất khả quy)
+::: theorem thm:avar-product (Tích của các đa tạp bất khả quy) {lean="none: Mathlib has no irreducibility of a product of affine varieties in the Zariski topology of k^(n + m), which is not the product topology"}
 Cho $X$ và $Y$ là các đa tạp afin bất khả quy. Khi đó $X \times Y$ là bất khả quy.
 :::
 
@@ -45,7 +45,7 @@ Với $p$ cố định ánh xạ $Y \to X \times Y$, $q \mapsto (p, q)$, là li�
 3. *Một loại là đủ.* Theo bước 1, $Y = Y_1 \cup Y_2$. Vì $Y$ là bất khả quy, $Y = Y_i$ với một $i$ nào đó. Khi đó $X \times Y \subseteq Z_i$.
 :::
 
-::: corollary cor:avar-tensor-domain (Tích tensor của các miền nguyên)
+::: corollary cor:avar-tensor-domain (Tích tensor của các miền nguyên) {lean="none: Mathlib does not have that the tensor product of two finitely generated domains over an algebraically closed field is a domain"}
 Cho $A$ và $B$ là các $k$-đại số hữu hạn sinh và là các miền nguyên, với $k$ đóng đại số. Khi đó $A \otimes_k B$ là một miền nguyên.
 :::
 
@@ -69,7 +69,7 @@ Trái: đường chéo $x = y$ và một điểm $p$ ngoài nó. Phải: một t
 
 Đường chéo có ích cho mọi đa tạp $X \subseteq \mathbb{A}^n$. Tập $\Delta_X = \{(p, p)\} \subseteq X \times X$ là đóng, với các phương trình $x_i = y_i$. Một không gian tôpô là Hausdorff khi và chỉ khi đường chéo của nó đóng trong tôpô tích (G1, @exr:spq-hausdorff-product). Ở đây $X$ hiếm khi là Hausdorff, nhưng đường chéo của nó đóng trong tôpô mịn hơn.
 
-::: proposition prop:avar-agree (Các ánh xạ trùng nhau trên một tập trù mật)
+::: proposition prop:avar-agree (Các ánh xạ trùng nhau trên một tập trù mật) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points with the Zariski topology, so the closed set where two maps agree has no statement there"}
 Cho $\varphi, \psi : X \to Y$ là các ánh xạ đa thức. Tập các điểm $p \in X$ với $\varphi(p) = \psi(p)$ là đóng trong $X$. Vậy nếu $\varphi$ và $\psi$ trùng nhau trên một tập con trù mật của $X$ thì $\varphi = \psi$.
 :::
 

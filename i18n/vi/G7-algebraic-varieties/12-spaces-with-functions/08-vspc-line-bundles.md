@@ -1,7 +1,7 @@
 ---
 title: "Phân thớ đường"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/08-vspc-line-bundles.md
-source_hash: "3a7b5b65"
+source_hash: "2ed67157"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một dạng bậc $d$ không phải là một hàm trên $\mathbb{P}^n$, vì $F
 
 ## Hàm chuyển
 
-::: definition def:vspc-line-bundle (Phân thớ đường)
+::: definition def:vspc-line-bundle (Phân thớ đường) {lean="none: Mathlib has no varieties as spaces with functions with morphisms between them, so algebraic line bundles have no statement there"}
 Cho $X$ là một đa tạp. Một **phân thớ đường đại số** trên $X$ là một đa tạp $\mathcal{L}$ với một cấu xạ $\pi : \mathcal{L} \to X$ sao cho mỗi thớ $\mathcal{L}_p = \pi^{-1}(p)$ là một không gian vectơ trên $k$ có số chiều $1$. Ngoài ra phải có một phủ hữu hạn của $X$ bởi các tập mở khác rỗng $U_i$ và các đẳng cấu $\Phi_i : \pi^{-1}(U_i) \to U_i \times \mathbb{A}^1$ biến mỗi $\mathcal{L}_p$ một cách tuyến tính lên $\{ p \} \times k$.
 
 Một *lát cắt* của $\mathcal{L}$ là một cấu xạ $s : X \to \mathcal{L}$ với $\pi \circ s = \mathrm{id}_X$. Một đẳng cấu giữa các phân thớ đường trên $X$ là một đẳng cấu giữa các đa tạp biến $\mathcal{L}_p$ một cách tuyến tính lên $\mathcal{L}'_p$ với mỗi $p$.
@@ -24,7 +24,7 @@ Một lát cắt $s$ được cho trên $U_i$ bởi một hàm chính quy $s_i$,
 $$ s_i = g_{ij} \, s_j \quad \text{trên } U_i \cap U_j . $$ {#eq:vspc-section}
 Chúng lập thành một không gian vectơ trên $k$. Phân thớ *tầm thường* $X \times \mathbb{A}^1$ có mọi $g_{ij} = 1$, và các lát cắt của nó là các hàm chính quy trên $X$.
 
-::: proposition prop:vspc-transition (Phân thớ từ các hàm chuyển)
+::: proposition prop:vspc-transition (Phân thớ từ các hàm chuyển) {lean="none: Mathlib has no algebraic line bundles on varieties, so bundles from transition functions have no statement there"}
 Cho $U_1, \dots, U_r$ là một phủ của đa tạp $X$ bởi các tập mở khác rỗng.
 
 1. Các hàm chính quy $g_{ij}$ không có không điểm trên $U_i \cap U_j$ với @eq:vspc-cocycle là các hàm chuyển của một phân thớ đường.
@@ -89,7 +89,7 @@ Cho $C$ là một đường cong xạ ảnh trơn và $D$ là một ước trên
 $$ g_{ij} = \frac{f_i}{f_j} . $$ {#eq:vspc-divisor-bundle}
 Các lát cắt của nó là không gian $L(D)$ của Chương 8. Thật vậy, $s_i = g_{ij}s_j$ nghĩa là $f = s_i/f_i$ là cùng một phần tử của $k(C)$ với mọi $i$, và $s_i = ff_i$ chính quy trên $U_i$ đúng khi $\operatorname{div} f + D \ge 0$ trên $U_i$.
 
-::: theorem thm:vspc-picard (Các phân thớ đường là các lớp ước)
+::: theorem thm:vspc-picard (Các phân thớ đường là các lớp ước) {lean="none: Mathlib has no algebraic line bundles on smooth projective curves and no map from divisors to them, so this isomorphism has no statement there"}
 Cho $C$ là một đường cong xạ ảnh trơn. Ánh xạ $D \mapsto \mathcal{O}(D)$ cảm sinh một đẳng cấu nhóm $\operatorname{Cl}(C) \to \operatorname{Pic}(C)$.
 :::
 

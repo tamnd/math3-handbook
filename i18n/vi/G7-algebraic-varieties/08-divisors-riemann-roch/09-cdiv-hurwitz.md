@@ -1,7 +1,7 @@
 ---
 title: "Phủ"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/09-cdiv-hurwitz.md
-source_hash: "c615357f"
+source_hash: "18177296"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $\varphi : C \to C'$ là một cấu xạ khác hằng giữa các đường
 
 Trong mục này $\operatorname{char} k = 0$. Cho $\omega = f \, ds$ là một vi phân hữu tỉ trên $C'$. Ta đặt $\varphi^*\omega = \varphi^*f \cdot d(\varphi^*s)$. Định nghĩa này không phụ thuộc vào $f$ và $s$. Để thấy điều đó, ta xem $k(C')$ như một trường con của $k(C)$. Nếu $s \in k(C')$ khác hằng và $g \in k(C')$ thì $g$ là đại số trên $k(s)$. Đa thức tối tiểu của $g$ cho $dg = h \, ds$ với $h \in k(C')$, và phép tính này là như nhau trên $C'$ và trên $C$.
 
-::: lemma lem:cdiv-pullback-order (Cấp của một kéo lùi)
+::: lemma lem:cdiv-pullback-order (Cấp của một kéo lùi) {lean="none: Mathlib has no pullbacks of rational differentials along morphisms of curves, so this formula for the order has no statement there"}
 Cho $\operatorname{char} k = 0$, và cho $\varphi : C \to C'$ là một cấu xạ khác hằng giữa các đường cong. Cho $p \in C$, $q = \varphi(p)$, và cho $\omega \ne 0$ là một vi phân hữu tỉ trên $C'$. Khi đó
 $$ \operatorname{ord}_p(\varphi^*\omega) = e_p \cdot \operatorname{ord}_q\omega + e_p - 1 . $$ {#eq:cdiv-pullback-order}
 :::
@@ -21,7 +21,7 @@ $$ \operatorname{ord}_p(\varphi^*\omega) = e_p \cdot \operatorname{ord}_q\omega 
 Cho $s$ là một phần tử đơn trị hóa tại $q$ và $\omega = f \, ds$. Cho $t$ là một phần tử đơn trị hóa tại $p$ và $e = e_p$. Khi đó $\varphi^*s = ct^e + \dots$ với $c \ne 0$, và $d(\varphi^*s) = (ect^{e - 1} + \dots)dt$ theo @lem:cdiv-uniformizer-differential. Vì $e \ne 0$ trong $k$, vi phân này có cấp $e - 1$. Ngoài ra $\operatorname{ord}_p\varphi^*f = e \operatorname{ord}_qf$ theo @eq:cdiv-order-pullback.
 :::
 
-::: theorem thm:cdiv-hurwitz (Công thức Hurwitz)
+::: theorem thm:cdiv-hurwitz (Công thức Hurwitz) {lean="none: Mathlib has no ramification of morphisms of smooth projective curves and no degree of canonical divisors, so the Hurwitz formula has no statement there"}
 Cho $\operatorname{char} k = 0$, và cho $\varphi : C \to C'$ là một cấu xạ khác hằng bậc $n$ giữa các đường cong xạ ảnh trơn. Khi đó $\varphi$ chỉ phân nhánh tại hữu hạn điểm, và
 $$ 2g(C) - 2 = n \, (2g(C') - 2) + \sum_{p \in C}(e_p - 1) . $$ {#eq:cdiv-hurwitz}
 :::

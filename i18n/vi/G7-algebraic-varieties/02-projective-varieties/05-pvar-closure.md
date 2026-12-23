@@ -1,7 +1,7 @@
 ---
 title: "Bao đóng xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/05-pvar-closure.md
-source_hash: "2288d2b6"
+source_hash: "20a3996b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Phép **khử thuần nhất hóa** cho từ một dạng $F \in S$ đa thức $
 
 Trong thực hành mỗi đơn thức của $f$ nhận lũy thừa của $x_0$ nâng bậc của nó lên $d$. Với $f = x_2 - x_1^2$ ta được $f^{\mathrm{h}} = x_0x_2 - x_1^2$. Trong mặt phẳng với các chữ $x, y, z$ biến thêm vào là $z$, và thuần nhất hóa của $y^2 - x^3 + x$ là $y^2z - x^3 + xz^2$.
 
-::: lemma lem:pvar-homogenization (Các quy tắc thuần nhất hóa)
+::: lemma lem:pvar-homogenization (Các quy tắc thuần nhất hóa) {lean="none: the rules for homogenization and dehomogenization need the degrees of the terms of products of multivariate polynomials, which Mathlib does not give as a short proof"}
 Cho $f$ và $g$ là các đa thức khác không trong $k[x_1, \dots, x_n]$, và cho $F \ne 0$ là một dạng trong $S$.
 
 1. Khử thuần nhất hóa của $f^{\mathrm{h}}$ là $f$, và $x_0$ không là ước của $f^{\mathrm{h}}$.
@@ -39,7 +39,7 @@ Cho $f$ và $g$ là các đa thức khác không trong $k[x_1, \dots, x_n]$, và
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin. Với $\mathbb{A}^n = U_0 \subseteq \mathbb{P}^n$, ta gọi là **bao đóng xạ ảnh** $\overline{X}$ của $X$ bao đóng của $X$ trong $\mathbb{P}^n$. Các điểm của $\overline{X}$ với $x_0 = 0$ là *các điểm ở vô cực* của $X$.
 :::
 
-::: theorem thm:pvar-closure (Các phương trình của bao đóng)
+::: theorem thm:pvar-closure (Các phương trình của bao đóng) {lean="none: Mathlib has no projective closure of an affine variety and no homogenization of an ideal, so the equations of the closure have no statement there"}
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, và cho $J \subseteq S$ là iđêan sinh bởi mọi $f^{\mathrm{h}}$ với $f \in I(X)$, $f \ne 0$. Khi đó $I(\overline{X}) = J$ và $\overline{X} = V(J)$. Hơn nữa $\overline{X} \cap \mathbb{A}^n = X$.
 :::
 
@@ -53,7 +53,7 @@ Cuối cùng cho $a \in \mathbb{A}^n$ nằm trong $V(J)$. Khi đó $f(a) = f^{\m
 
 Với một phương trình thì không có gì trục trặc, và các điểm ở vô cực đến từ các số hạng có bậc cao nhất.
 
-::: corollary cor:pvar-hypersurface-closure (Bao đóng của một siêu mặt)
+::: corollary cor:pvar-hypersurface-closure (Bao đóng của một siêu mặt) {lean="none: Mathlib has no projective closure of an affine variety, so the closure of a hypersurface and its points at infinity have no statement there"}
 Cho $f \in k[x_1, \dots, x_n]$ có bậc $d \ge 1$, và cho $f_d$ là phần thuần nhất bậc $d$ của nó. Bao đóng xạ ảnh của $V(f)$ là $V(f^{\mathrm{h}})$. Các điểm ở vô cực của nó là các điểm $[0 : a_1 : \dots : a_n]$ với $f_d(a_1, \dots, a_n) = 0$.
 :::
 

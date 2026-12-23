@@ -1,14 +1,14 @@
 ---
 title: "Đường bậc ba trơn"
 source: content/G6-riemann-surfaces/08-algebraic-curves/07-acrv-cubics.md
-source_hash: "3fb71cd1"
+source_hash: "e069a85c"
 translator: agent
 reviewed_by: ""
 ---
 
 Ở giống $1$, một mặt compact vừa là một xuyến, vừa là một đường bậc ba phẳng, vừa là một nhóm abel.
 
-::: proposition prop:acrv-cubic (Giống 1 và các đường bậc ba trơn)
+::: proposition prop:acrv-cubic (Giống 1 và các đường bậc ba trơn) {lean="none: chứng minh dùng định lý rằng một mặt giống 1 là một xuyến và mô hình bậc ba suy từ định lý Riemann-Roch, mà Mathlib không có"}
 Một mặt Riemann compact có giống $1$ khi và chỉ khi nó song chỉnh hình với một đường cong phẳng xạ ảnh trơn bậc $3$. Khi đó nó song chỉnh hình với một xuyến $\mathbb{C}/\Lambda$.
 :::
 
@@ -22,7 +22,7 @@ Vậy một đường bậc ba phẳng trơn $C$ không có tham số hóa nào 
 
 Cho $C$ là một đường bậc ba phẳng trơn. Theo @prop:acrv-plane-genus, ước của một đường thẳng trên $C$ có bậc $3$. Ta nói một đường thẳng cắt $C$ tại $P, Q, R$ nếu ước của nó là $P + Q + R$. Hai trong các điểm đó trùng nhau nếu đường thẳng là một tiếp tuyến. Một *điểm uốn* là một điểm $O$ sao cho $3O$ là ước của một đường thẳng.
 
-::: proposition prop:acrv-group-law (Ba điểm trên một đường thẳng)
+::: proposition prop:acrv-group-law (Ba điểm trên một đường thẳng) {lean="none: chứng minh dùng định lý Abel và định lý rằng một mặt giống 1 là một xuyến, mà Mathlib không có"}
 Cho $C$ là một đường bậc ba phẳng trơn, cho $O \in C$, và cho $A \colon C \to \mathbb{C}/\Lambda$ là ánh xạ song chỉnh hình của @thm:ajac-genus-one với điểm gốc $O$. Có một $s \in \mathbb{C}/\Lambda$ sao cho với mọi $P, Q, R \in C$
 $$ P + Q + R \text{ là ước của một đường thẳng} \iff A(P) + A(Q) + A(R) = s . $$ {#eq:acrv-group-law}
 Ta có $s = 0$ khi và chỉ khi $O$ là một điểm uốn. Đường bậc ba $C$ có đúng $9$ điểm uốn.
