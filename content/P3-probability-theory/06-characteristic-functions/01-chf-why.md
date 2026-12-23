@@ -18,6 +18,8 @@ Draw $200$ values $x_1, \ldots, x_{200}$ of the exponential law with the mean $1
 For a small $t$ the points stay close to $1$, and the mean is close to the circle. For a large $t$ the angles $t x_j$ spread around the circle, the points cancel, and the mean moves toward $0$. The last column is the exact mean $\mathbb{E}[e^{itX}]$, which @prop:chf-table computes. With $200$ values the error is about $1/\sqrt{200} = 0.07$.
 :::
 
+@fig:chf-circle draws the points and their mean for three values of $t$.
+
 ::: figure fig:chf-circle {fig=p3-chf-circle width=1.0 panels=3}
 The points $e^{itx_j}$ for $200$ exponential values $x_j$ on the unit circle, with their mean (large dot) and the exact value $1/(1 - it)$ (ring). (a) $t = 0.5$. (b) $t = 1$. (c) $t = 3$. The values come from the generator of numpy with seed $2$.
 :::

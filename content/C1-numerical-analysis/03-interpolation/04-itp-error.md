@@ -6,7 +6,7 @@ Interpolate $e^{x}$ at the five points $0, \frac{1}{4}, \frac{1}{2}, \frac{3}{4}
 
 ## The error formula
 
-::: theorem thm:itp-error (Error of polynomial interpolation)
+::: theorem thm:itp-error (Error of polynomial interpolation) {lean="none: the proof needs Rolle's theorem n + 1 times for the function of the error, and it is long"}
 Let $f \in C^{n + 1}[a, b]$, let $x_0, \dots, x_n$ be distinct points of $[a, b]$ and let $p_n \in \mathcal{P}_n$ interpolate $f$ at them. For each $x \in [a, b]$ there is a $\xi$ in the least interval that holds $x$ and the nodes, with
 $$ f(x) - p_n(x) = \frac{f^{(n + 1)}(\xi)}{(n + 1)!} \, \ell(x) . $$ {#eq:itp-error}
 :::
@@ -21,7 +21,7 @@ The first factor depends on $f$ only; the second depends on the nodes only. A no
 
 ## Equispaced nodes
 
-::: proposition prop:itp-ell-equispaced (The node polynomial of equispaced nodes)
+::: proposition prop:itp-ell-equispaced (The node polynomial of equispaced nodes) {lean="none: the proof is long: a count of the factors of the node polynomial on each subinterval"}
 For the nodes $x_j = a + jh$, $j = 0, \dots, n$, with $h = (b - a)/n$, and $x \in [a, b]$,
 $$ \lvert \ell(x) \rvert \le \frac{n! \, h^{n + 1}}{4} . $$
 :::

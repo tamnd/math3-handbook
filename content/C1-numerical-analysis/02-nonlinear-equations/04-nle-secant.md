@@ -41,7 +41,7 @@ Then $x_6$ has the error $1.1 \cdot 10^{-12}$ and $x_7 = p$. The quotients tend 
 
 ## The order of the secant method
 
-::: theorem thm:nle-secant-order (The secant method has order φ)
+::: theorem thm:nle-secant-order (The secant method has order φ) {lean="none: the proof needs the error formula of linear interpolation at each step and an induction with the Fibonacci numbers, and it is long"}
 Let $f$ be twice continuously differentiable on $I = [p - r, p + r]$ with $f(p) = 0$, $\lvert f' \rvert \ge m > 0$ and $\lvert f'' \rvert \le M$ on $I$, and put $K = M/(2m)$.
 
 1. If $x_{n - 1} \ne x_n$ lie in $I$, then $e_{n + 1} = \dfrac{f''(\xi_n)}{2 f'(\eta_n)} e_n e_{n - 1}$ for some $\xi_n, \eta_n \in I$.

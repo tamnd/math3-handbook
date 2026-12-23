@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi Möbius
 source: content/N5-complex-analysis/09-conformal/02-conf-mobius.md
-source_hash: "18f047e4"
+source_hash: "8ccb1608"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Một *đường tròn trong* $\hat{\mathbb{C}}$ là một đường tròn trong
 $$ A z \bar z + \bar\beta z + \beta \bar z + D = 0 , \qquad A, D \in \mathbb{R}, \quad \beta \in \mathbb{C}, \quad |\beta|^2 > AD . $$ {#eq:conf-circle}
 Với $A \ne 0$ đây là đường tròn tâm $-\beta/A$ và bán kính $\sqrt{|\beta|^2 - AD}/|A|$, và với $A = 0$ nó là một đường thẳng. Đây là @eq:hol-circle-equation dưới dạng phức.
 
-::: theorem thm:conf-circles (Đường tròn đi tới đường tròn)
+::: theorem thm:conf-circles (Đường tròn đi tới đường tròn) {lean="none: needs the circles of the extended plane and a split of a map into simple maps; the proof is long"}
 Một phép biến đổi Möbius ánh xạ mỗi đường tròn trong $\hat{\mathbb{C}}$ lên một đường tròn trong $\hat{\mathbb{C}}$.
 :::
 

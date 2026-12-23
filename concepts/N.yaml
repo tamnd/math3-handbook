@@ -4109,6 +4109,7 @@
     vi: định lý phân tích Weierstrass
   forms:
     en: [Weierstrass product theorem]
+    vi: [định lý tích Weierstrass]
   home: N5/11-entire/03-ent-weierstrass
   prerequisites: [weierstrass-elementary-factor, entire-function, order-of-zero]
 - id: mittag-leffler-theorem
@@ -4155,7 +4156,7 @@
     vi: tích Blaschke
   forms:
     en: [Blaschke products, finite Blaschke product]
-    vi: [các tích Blaschke]
+    vi: [các tích Blaschke, tích Blaschke hữu hạn]
   home: N5/11-entire/08-ent-blaschke
   prerequisites: [disc-automorphism, infinite-product]
 # N5 Complex Analysis, Chapter 12
@@ -4174,7 +4175,7 @@
     vi: thác triển giải tích
   forms:
     en: [direct analytic continuation, continuation, continued analytically]
-    vi: [thác triển]
+    vi: [thác triển, thác triển giải tích trực tiếp]
   home: N5/12-gamma-zeta/01-gz-continuation
   prerequisites: [function-element, identity-theorem]
 - id: continuation-along-path
@@ -6000,7 +6001,7 @@
 - id: golden-mean-shift
   term:
     en: golden mean shift
-    vi: phép dịch tỉ lệ vàng
+    vi: phép dịch tỉ số vàng
   forms:
     en: [golden mean shifts]
   home: N10/08-symbolic-dynamics/03-symb-sft
@@ -10656,10 +10657,10 @@
 - id: stopping-cubes
   term:
     en: stopping cubes
-    vi: các khối lập phương dừng
+    vi: các hình lập phương dừng
   forms:
     en: [stopping cube, stopping intervals]
-    vi: [khối lập phương dừng, các khoảng dừng]
+    vi: [hình lập phương dừng, các khoảng dừng]
   home: N11/07-lp-estimates/02-ecz-cubes
   prerequisites: [lebesgue-point]
   mathlib: none
@@ -11806,10 +11807,10 @@
 - id: commutator-with-function
   term:
     en: commutator with the function
-    vi: giao hoán tử với hàm
+    vi: hoán tử với hàm
   forms:
     en: [commutator with a function, commutators with a function]
-    vi: [các giao hoán tử với hàm]
+    vi: [các hoán tử với hàm]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [calderon-zygmund-operator, bmo-space]
   mathlib: none

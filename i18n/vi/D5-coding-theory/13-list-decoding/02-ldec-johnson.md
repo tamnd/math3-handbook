@@ -1,7 +1,7 @@
 ---
 title: "Cận Johnson"
 source: content/D5-coding-theory/13-list-decoding/02-ldec-johnson.md
-source_hash: "f8e918fe"
+source_hash: "5488befd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với $\delta > \theta$, căn bậc hai không xác định. Khi đó cận Plot
 Quả cầu quanh $y$ có bán kính lớn hơn một nửa khoảng cách tối thiểu. Nó chứa nhiều từ mã, và các từ mã này cách xa nhau. Các vòng tròn nhỏ có bán kính $d/2$.
 :::
 
-::: theorem thm:ldec-johnson (Cận Johnson)
+::: theorem thm:ldec-johnson (Cận Johnson) {lean="none: needs the embedding of the words in a real space and a bound for the sum of the inner products; the proof is long"}
 Cho $C \subseteq A^n$, và giả sử hai từ khác nhau bất kỳ của $C$ cách nhau ít nhất $d$, với $1 \le d \le \theta n$. Cho $e \ge 0$ là một số nguyên với $e/n < J_q(d/n)$. Khi đó với mọi $y \in A^n$
 $$ |C \cap B(y, e)| \le \frac{d}{d - 2e + e^2/(\theta n)} \le qdn . $$ {#eq:ldec-johnson}
 :::
@@ -61,7 +61,7 @@ Vậy một danh sách gồm nhiều nhất $qdn$ từ mã luôn bao quát đư�
 Bán kính tương đối $J_2(\delta)$ của cận Johnson cho mã nhị phân. Nó nằm giữa $\delta/2$ và $\delta$.
 :::
 
-::: proposition prop:ldec-rs-johnson (Bán kính cho mã Reed-Solomon)
+::: proposition prop:ldec-rs-johnson (Bán kính cho mã Reed-Solomon) {lean="none: rests on thm:ldec-johnson"}
 1. Nếu $0 \le \delta \le \theta$ thì $1 - \sqrt{1 - \delta} \le J_q(\delta)$.
 2. Cho $k \ge 2$. Với mọi $e < n - \sqrt{n(k - 1)}$, mỗi quả cầu bán kính $e$ chứa nhiều nhất $qdn$ từ mã của $\operatorname{RS}_q[n, k]$, trong đó $d = n - k + 1$.
 :::
@@ -78,7 +78,7 @@ Biểu thức $1 - \sqrt{1 - \delta}$ không phụ thuộc vào $q$. Với một
 
 Nếu một mã lớn thì có một quả cầu chứa nhiều từ mã, và theo @thm:ldec-johnson thì điều này không thể xảy ra. Vậy ta có thể chứng minh @prop:cbd-elias của Chương 4.
 
-::: proposition prop:ldec-elias-bassalygo (Cận Elias-Bassalygo, có chứng minh)
+::: proposition prop:ldec-elias-bassalygo (Cận Elias-Bassalygo, có chứng minh) {lean="none: rests on thm:ldec-johnson"}
 Cho $q \ge 2$ và $0 < \delta < \theta$. Khi đó $\alpha_q(\delta) \le 1 - h_q(J_q(\delta))$, với $\alpha_q(\delta)$ lấy từ @eq:cbd-alpha.
 :::
 

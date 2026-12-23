@@ -28,7 +28,7 @@ The graph of @ex:expc-lines gives a binary code of length 169 and dimension 36, 
 
 In the random graph of @thm:expc-random a check can have a large degree. We split such checks.
 
-::: proposition prop:expc-good (Expander codes are asymptotically good)
+::: proposition prop:expc-good (Expander codes are asymptotically good) {lean="none: rests on thm:expc-random"}
 Let $0 < R < 1$. There are $\gamma > 0$ and $d$ with the following property. For all large $n$ there is a $(5, \gamma, 3/4)$ bipartite expander $G$ with $n$ positions and checks of degree at most $d$, and $C(G)$ has rate at least $R$. These codes form an asymptotically good family.
 :::
 

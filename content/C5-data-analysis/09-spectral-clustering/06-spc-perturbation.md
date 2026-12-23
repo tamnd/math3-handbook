@@ -10,7 +10,7 @@ Fix a partition of $V$ into groups $A_1, \dots, A_k$. Split the weights as $W = 
 $$ d_{\mathrm{out}} = \max_i \sum_{j \text{ in another group}} w_{ij} $$
 be the largest weight that a vertex sends to other groups.
 
-::: theorem thm:spc-perturbation (Eigenvectors near the ideal case)
+::: theorem thm:spc-perturbation (Eigenvectors near the ideal case) {lean="none: Mathlib has the Laplacian matrix of a simple graph, but not the canonical angles between two subspaces or the Davis-Kahan theorem"}
 In this setting let each group be connected in $W_0$, and let $Z$ have the columns $\mathbf{1}_{A_j} / \sqrt{\lvert A_j \rvert}$. Let $\hat U$ be an $n \times k$ matrix whose orthonormal columns are eigenvectors of $L$ for $\lambda_1(L), \dots, \lambda_k(L)$. Then $\lVert E \rVert \le 2 d_{\mathrm{out}}$ and $\lambda_k(L) \le \lVert E \rVert$. If
 $$ \delta = \lambda_{k + 1}(L_0) - \lambda_k(L) > 0, $$
 then the canonical angles between the column spaces of $Z$ and $\hat U$ satisfy

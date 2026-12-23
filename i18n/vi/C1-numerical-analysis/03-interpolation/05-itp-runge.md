@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng Runge và các điểm Chebyshev
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "5a9fe2c4"
+source_hash: "c1785bd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Chúng là hình chiếu xuống trục của $n + 1$ điểm cách đều trên
 Các điểm Chebyshev với $n = 10$. Mười một điểm chia nửa trên đường tròn thành các cung $\pi/10$; các hình chiếu của chúng (màu nhấn) dồn về phía $\pm 1$.
 :::
 
-::: proposition prop:itp-weights-chebyshev (Đa thức nút và trọng số của các điểm Chebyshev)
+::: proposition prop:itp-weights-chebyshev (Đa thức nút và trọng số của các điểm Chebyshev) {lean="none: phát biểu dùng các trọng số trọng tâm của các điểm Chebyshev, mà thư viện này chưa phát biểu"}
 Với các điểm Chebyshev bậc $n \ge 1$ và $x = \cos \theta$,
 $$ \ell(x) = -2^{1 - n} \sin \theta \, \sin n \theta , $$
 nên $\lvert \ell(x) \rvert \le 2^{1 - n}$ trên $[-1, 1]$. Các trọng số trọng tâm tỉ lệ với $(-1)^{j} \delta_j$, với $\delta_0 = \delta_n = \frac{1}{2}$ và $\delta_j = 1$ trong các trường hợp khác.
@@ -94,7 +94,7 @@ return x
 
 Các trọng số cũng cho một chứng minh rằng $\Lambda_n$ chỉ tăng như $\log n$.
 
-::: proposition prop:itp-chebyshev-log (Một cận lôgarit)
+::: proposition prop:itp-chebyshev-log (Một cận lôgarit) {lean="none: chứng minh cần chặn một tổng các côtang bởi một lôgarit, và nó dài"}
 Với các điểm Chebyshev bậc $n \ge 1$, $\Lambda_n \le 2 \log n + 2 + 2\pi$.
 :::
 

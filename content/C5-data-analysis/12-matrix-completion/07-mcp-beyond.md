@@ -12,7 +12,7 @@ where $\lVert S \rVert_1 = \sum_{ij} |S_{ij}|$. The two norms are the convex sta
 
 The problem asks more than completion: completion knows which entries are missing, and here the wrong entries are unknown. A matrix that is both of low rank and sparse, such as $e_1 e_1^{\mathsf T}$, can be split in two ways, so incoherence is needed again. The next result is due to Candès, Li, Ma and Wright. We state it without proof.
 
-::: proposition prop:mcp-rpca (Exact recovery by principal component pursuit)
+::: proposition prop:mcp-rpca (Exact recovery by principal component pursuit) {lean="none: the proof of Candes, Li, Ma and Wright builds a dual certificate by golfing with concentration inequalities for random matrices, which Mathlib does not have"}
 Let $L_0 \in \mathbb{R}^{n \times n}$ have rank $r$ and the compact SVD $U \Sigma V^{\mathsf T}$, with column and row spaces of coherence at most $\mu$ and $\lVert U V^{\mathsf T} \rVert_\infty \le \sqrt{\mu r} / n$. Let the support of $S_0$ be chosen uniformly among the sets of $s$ positions, with signs fixed in advance or random. There are constants $c, \rho_r, \rho_s > 0$ such that, if $r \le \rho_r n \mu^{-1} (\log n)^{-2}$ and $s \le \rho_s n^2$, then with probability at least $1 - c n^{-10}$ the unique solution of @eq:mcp-pcp with $\lambda = 1 / \sqrt n$ is $(L_0, S_0)$ [@candes2011].
 :::
 

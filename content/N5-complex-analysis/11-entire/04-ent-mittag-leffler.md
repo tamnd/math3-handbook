@@ -8,7 +8,7 @@ The Weierstrass theorem prescribes zeros. The same question for poles asks for a
 
 A [[principal-part]] at a point $b$ is a finite sum $\sum_{k=1}^{m} c_k (z - b)^{-k}$, a polynomial without constant term in $\frac{1}{z - b}$.
 
-::: theorem thm:ent-mittag-leffler (Mittag-Leffler theorem)
+::: theorem thm:ent-mittag-leffler (Mittag-Leffler theorem) {lean="none: the theorem of Mittag-Leffler for meromorphic functions is not in Mathlib; the proof is long"}
 Let $b_1, b_2, \dots$ be distinct points with $|b_n| \to \infty$, and let $h_n(z)$ be a principal part at $b_n$ for each $n$. Then there are polynomials $q_n$ such that
 $$ f(z) = \sum_{n=1}^{\infty} \big( h_n(z) - q_n(z) \big) $$ {#eq:ent-mittag-leffler}
 converges locally uniformly on $\mathbb{C}$ minus the points $b_n$. The function $f$ is meromorphic on $\mathbb{C}$, its poles are the points $b_n$, and its principal part at $b_n$ is $h_n$. Every meromorphic function on $\mathbb{C}$ with these poles and principal parts is $f + \varphi$ with $\varphi$ entire.
@@ -54,7 +54,7 @@ By [[liouville-theorem]], $g$ is constant, and the limit as $y \to \infty$ shows
 
 A meromorphic function on $\mathbb{C}$ can have infinitely many poles, like $\pi \cot \pi z$. It is still a quotient of two entire functions.
 
-::: theorem thm:ent-quotient (Meromorphic functions are quotients)
+::: theorem thm:ent-quotient (Meromorphic functions are quotients) {lean="none: rests on thm:ent-weierstrass"}
 Let $f$ be meromorphic on $\mathbb{C}$. Then $f = g/h$ with $g$ and $h$ entire, and $h$ can be chosen with its zeros exactly at the poles of $f$, of the same orders.
 :::
 

@@ -32,7 +32,7 @@ The main fact from Volume A2 is @thm:nla-cg-optimal: $x_k$ is the point of the [
 $$ x^{*} - q(A) b = x^{*} - q(A) A x^{*} = p(A) x^{*} , \qquad p(t) = 1 - t q(t) . $$
 The polynomials $p$ that arise in this way are exactly the polynomials of degree at most $k$ with $p(0) = 1$. Call this set $\mathcal{P}_k$.
 
-::: proposition prop:itm-cg-polynomial (Conjugate gradients and polynomials)
+::: proposition prop:itm-cg-polynomial (Conjugate gradients and polynomials) {lean="none: the proof needs the optimality of conjugate gradients in the Krylov space, and it is long"}
 Let $A$ be symmetric positive definite with eigenvalues $\lambda_1, \dots, \lambda_n$, and $e_k = x^{*} - x_k$ the error of conjugate gradients, with $e_0 = x^{*}$. Then
 $$ \lVert e_k \rVert_A = \min_{p \in \mathcal{P}_k} \lVert p(A) e_0 \rVert_A \le \Bigl( \min_{p \in \mathcal{P}_k} \max_{i} \lvert p(\lambda_i) \rvert \Bigr) \lVert e_0 \rVert_A . $$ {#eq:itm-cg-minmax}
 :::
@@ -44,7 +44,7 @@ $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_i \lambda_i c_i^{2} p(\lambda_i)^{2} \le 
 
 So conjugate gradients are as good as the best polynomial with $p(0) = 1$ that is small on the eigenvalues. The first consequence is the finite end.
 
-::: corollary cor:itm-cg-distinct (Few distinct eigenvalues)
+::: corollary cor:itm-cg-distinct (Few distinct eigenvalues) {lean="none: the proof needs the polynomial bound of conjugate gradients, which this library has not stated yet"}
 If $A$ has only $d$ distinct eigenvalues $\mu_1, \dots, \mu_d$, then conjugate gradients give $x_d = x^{*}$ in exact arithmetic.
 :::
 
@@ -60,7 +60,7 @@ Non-example: conjugate gradients are not a method for symmetric matrices that ar
 
 If we know only the smallest and largest eigenvalues, the best choice in @eq:itm-cg-minmax is a shifted Chebyshev polynomial, the polynomial of Chapter 4 that is smallest on an interval.
 
-::: theorem thm:itm-cg-chebyshev (Conjugate gradient error bound)
+::: theorem thm:itm-cg-chebyshev (Conjugate gradient error bound) {lean="none: the proof needs the polynomial bound of conjugate gradients and the size of the Chebyshev polynomials outside the interval, and it is long"}
 Let $A$ be symmetric positive definite with the condition number $\kappa = \lambda_n/\lambda_1 > 1$. Then
 $$ \lVert e_k \rVert_A \le 2 \left( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \right)^{k} \lVert e_0 \rVert_A . $$ {#eq:itm-cg-bound}
 :::

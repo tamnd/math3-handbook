@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Chebyshev
 source: content/C1-numerical-analysis/04-best-approximation/05-bap-series.md
-source_hash: "c7b43531"
+source_hash: "8a126d02"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ return c
 
 Tốc độ thứ nhất liên quan đến các hàm chỉ có hữu hạn đạo hàm. Với một hàm $g$ khả vi liên tục trên $[-1, 1]$ trừ tại hữu hạn điểm, nơi nó có thể có bước nhảy, ta đặt $V(g)$ bằng $\int_{-1}^{1} \lvert g' \rvert \, dx$ cộng với tổng độ lớn của các bước nhảy. Đây là biến phân toàn phần của $g$.
 
-::: proposition prop:bap-bv-decay (Tốc độ giảm khi độ trơn có hạn)
+::: proposition prop:bap-bv-decay (Tốc độ giảm khi độ trơn có hạn) {lean="none: Mathlib không có chuỗi Chebyshev, và chứng minh cần tích phân từng phần theo một hàm có biến phân bị chặn"}
 Cho $\nu \ge 0$, cho $f, f', \dots, f^{(\nu - 1)}$ liên tục trên $[-1, 1]$, và cho $f^{(\nu)}$ thuộc loại nói trên với biến phân toàn phần $V$. Khi đó với $k > \nu$
 $$ \lvert a_k \rvert \le \frac{2V}{\pi \, k (k - 1) \cdots (k - \nu)} . $$
 :::
@@ -91,7 +91,7 @@ Với $\rho > 1$, **elip Bernstein** $E_\rho$ là ảnh của đường tròn $\
 Các elip Bernstein $E_\rho$ với $\rho = 1.22$, $1.5$ và $2$ quanh khoảng $[-1, 1]$ (nét đậm). Các cực $\pm i/5$ của hàm Runge (các chấm) nằm trên elip với $\rho = 1.2198$ (màu nhấn).
 :::
 
-::: theorem thm:bap-analytic-decay (Tốc độ giảm với hàm giải tích)
+::: theorem thm:bap-analytic-decay (Tốc độ giảm với hàm giải tích) {lean="none: chứng minh cần chuỗi Chebyshev và một tích phân đường trên elip Bernstein, mà Mathlib không có"}
 Cho $f$ giải tích trong miền mở giới hạn bởi $E_\rho$, với $\lvert f \rvert \le M$ ở đó. Khi đó
 1. $\lvert a_k \rvert \le 2M \rho^{-k}$ với $k \ge 1$;
 2. $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$ với chuỗi cắt cụt $f_n$;

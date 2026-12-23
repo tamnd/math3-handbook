@@ -1,7 +1,7 @@
 ---
 title: Không gian con cyclic và ma trận đồng hành
 source: content/A2-advanced-linear-algebra/07-rational-form/02-rcf-cyclic.md
-source_hash: "5f808558"
+source_hash: "d8487d50"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Nó có các số một ngay dưới đường chéo, các hệ số đổi dấ
 Ma trận đồng hành của $p = x^4 + a_3 x^3 + a_2 x^2 + a_1 x + a_0$. Các số một dưới đường chéo chuyển $e_1 \to e_2 \to e_3 \to e_4$. Cột cuối gửi $e_4$ tới $-a_0 e_1 - a_1 e_2 - a_2 e_3 - a_3 e_4$.
 :::
 
-::: theorem thm:rcf-cyclic-companion (Không gian con cyclic và ma trận đồng hành)
+::: theorem thm:rcf-cyclic-companion (Không gian con cyclic và ma trận đồng hành) {lean="none: Mathlib không có ma trận đồng hành của một đa thức"}
 Cho $v \neq 0$, và cho $d = \deg m_{T,v}$.
 
 1. Các vectơ $v, Tv, \dots, T^{d-1} v$ là một cơ sở của $Z(v)$, nên $\dim Z(v) = d$.

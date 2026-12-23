@@ -39,7 +39,7 @@ No matrix is solved, and raising the degree adds one term without changing the o
 
 Gram-Schmidt costs $O(n^2)$ inner products and can lose orthogonality in floating point. A much shorter route exists.
 
-::: theorem thm:bap-three-term (Three-term recurrence)
+::: theorem thm:bap-three-term (Three-term recurrence) {lean="none: Mathlib has no orthogonal polynomials for a general weight"}
 The monic orthogonal polynomials for a weight $w$ satisfy $p_0 = 1$, $p_1 = x - \alpha_0$ and the **three-term recurrence**
 $$ p_{k + 1}(x) = (x - \alpha_k) \, p_k(x) - \beta_k \, p_{k - 1}(x) \qquad (k \ge 1) , $$ {#eq:bap-three-term}
 with
@@ -82,7 +82,7 @@ For $e^{x}$ on $[-1, 1]$, @eq:bap-ls-orth with $\langle e^{x}, 1 \rangle = e - e
 
 The zeros of $P_k$ in @fig:bap-legendre are real, simple and inside the interval. This holds for every weight, and Chapter 6 uses these zeros as the nodes of Gauss quadrature.
 
-::: proposition prop:bap-zeros-real (Zeros of orthogonal polynomials)
+::: proposition prop:bap-zeros-real (Zeros of orthogonal polynomials) {lean="none: Mathlib has no orthogonal polynomials for a general weight"}
 For $k \ge 1$ the orthogonal polynomial $p_k$ for a weight $w$ on $(a, b)$ has $k$ distinct real zeros, all in $(a, b)$.
 :::
 

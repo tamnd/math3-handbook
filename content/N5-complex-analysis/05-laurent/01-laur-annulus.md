@@ -43,7 +43,7 @@ The converse is the main theorem of the section. Each holomorphic function on an
 The annulus $A(a; r, R)$ with $r = 1$ and $R = 3$, the circles $C(a, \rho_1)$ and $C(a, \rho_2)$ with $\rho_1 = 1.5$ and $\rho_2 = 2.5$, and a point $z$ with $|z - a| = 2$ between them. On the outer circle $|z - a| / |\zeta - a| = 0.8$, and on the inner circle $|\zeta - a| / |z - a| = 0.75$. Both ratios are less than $1$, so both geometric series converge.
 :::
 
-::: theorem thm:laur-laurent (Laurent's theorem)
+::: theorem thm:laur-laurent (Laurent's theorem) {lean="none: Mathlib has no Laurent expansion on an annulus"}
 Let $f$ be holomorphic on the annulus $A = A(a; r, R)$. Then
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (z \in A), \qquad c_n = \frac{1}{2\pi i} \oint_{C(a, \rho)} \frac{f(\zeta)}{(\zeta - a)^{n + 1}} \, d\zeta , $$ {#eq:laur-coefficients}
 where $\rho$ is any radius with $r < \rho < R$. The coefficients do not depend on $\rho$. The series converges absolutely on $A$, and uniformly on each closed annulus $\rho_1 \le |z - a| \le \rho_2$ with $r < \rho_1 \le \rho_2 < R$.
@@ -69,7 +69,7 @@ The formula @eq:laur-coefficients for $n \ge 0$ looks like the formula @eq:cif-c
 
 ## Uniqueness and the size of the coefficients
 
-::: proposition prop:laur-uniqueness (Uniqueness of the Laurent series)
+::: proposition prop:laur-uniqueness (Uniqueness of the Laurent series) {lean="none: needs the uniform convergence of a Laurent series on circles and an integration term by term; the proof is long"}
 Let $\sum_{n \in \mathbb{Z}} b_n (z - a)^n$ converge to $f(z)$ at each point of the annulus $A(a; r, R)$. Then $b_n = c_n$ for all $n$, with $c_n$ as in @eq:laur-coefficients.
 :::
 

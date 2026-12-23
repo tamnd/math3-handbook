@@ -1,7 +1,7 @@
 ---
 title: Định lý giới hạn trung tâm
 source: content/P3-probability-theory/06-characteristic-functions/07-chf-clt.md
-source_hash: "62c8a6d4"
+source_hash: "5ec37215"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho các bước $X_k$ độc lập và có phân phối đều trên $[-\sqrt{3
 | $100$ | $0.60623$ | $0.13425$ | $0.00109$ |
 | giới hạn | $0.60653$ | $0.13534$ | |
 
-Hàng giới hạn là $e^{-1/2}$ và $e^{-2}$, các giá trị của hàm đặc trưng chuẩn tắc. Khoảng cách giảm như $1/n$: nhân với $n$, nó bằng $0.110$ khi $n = 20$ và $0.109$ khi $n = 100$. Lý do nằm ở chuỗi Taylor của $\varphi$. Phân phối này đối xứng với $\mathbb{E} X^4 = 9/5$, nên $\varphi(s) = 1 - s^2/2 + 3s^4/40 + O(s^6)$ và $\log \varphi(s) = -s^2/2 - s^4/20 + O(s^6)$. Khi đó $n \log \varphi(t/\sqrt{n}) = -t^2/2 - t^4/(20n) + O(1/n^2)$, và khoảng cách gần bằng $e^{-t^2/2} t^4 / (20n)$. Giá trị này lớn nhất tại $t = 2$, nơi nó bằng $16 e^{-2} / (20n) = 0.108/n$.
+Hàng giới hạn là $e^{-1/2}$ và $e^{-2}$, các giá trị của hàm đặc trưng chuẩn tắc. Khoảng cách giảm như $1/n$: nhân với $n$, nó bằng $0.110$ khi $n = 20$ và $0.109$ khi $n = 100$. Lý do nằm ở chuỗi Taylor của $\varphi$. Phân phối này đối xứng với $\mathbb{E} X^4 = 9/5$, nên $\varphi(s) = 1 - s^2/2 + 3s^4/40 + O(s^6)$ và $\log \varphi(s) = -s^2/2 - s^4/20 + O(s^6)$. Khi đó $n \log \varphi(t/\sqrt{n}) = -t^2/2 - t^4/(20n) + O(1/n^2)$, và khoảng cách gần bằng $e^{-t^2/2} t^4 / (20n)$. Giá trị này lớn nhất tại $t = 2$, nơi nó bằng $16 e^{-2} / (20n) = 0.108/n$. @fig:chf-clt vẽ các hàm $\varphi(t/\sqrt{n})^n$ với bốn giá trị của $n$, cùng với giới hạn của chúng.
 
 ::: figure fig:chf-clt {fig=p3-chf-clt width=0.8}
 Các hàm đặc trưng $\varphi(t/\sqrt{n})^n$ của các tổng chuẩn hóa của $n$ bước có phân phối đều, với $n = 1$, $2$, $5$ và $20$, so với hàm đặc trưng chuẩn tắc $e^{-t^2/2}$ (nét đứt). Ngay khi $n = 5$, các đường cong đã gần nhau.

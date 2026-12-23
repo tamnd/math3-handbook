@@ -34,7 +34,7 @@ The line is invariant exactly when $Tv$ is in $\operatorname{span}(v)$, that is,
 
 A vector $v$ that is not an eigenvector leaves its line. Each invariant subspace that contains $v$ then contains $Tv$, then $T^2 v$, and so on. The next proposition finds the smallest such subspace.
 
-::: proposition prop:inv-smallest-invariant (The invariant subspace of a vector)
+::: proposition prop:inv-smallest-invariant (The invariant subspace of a vector) {lean="none: this library has not stated it yet: the proof needs the first index d of a linear dependence among the vectors T to the j of v"}
 Let $V$ be finite-dimensional, let $v \neq 0$, and let $d$ be the first index for which $T^d v$ is in $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$. Then $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$ is invariant under $T$, it has dimension $d$, and it is contained in each invariant subspace of $T$ that contains $v$.
 :::
 

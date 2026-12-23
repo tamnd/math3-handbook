@@ -1,7 +1,7 @@
 ---
 title: Phép lặp điểm bất động
 source: content/C1-numerical-analysis/02-nonlinear-equations/02-nle-fixed-point.md
-source_hash: "f3ad3a70"
+source_hash: "dc3410ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ thì $\lambda$ là **hằng số sai số tiệm cận** của bậc $q$; với 
 
 Một bậc $q > 1$ theo nghĩa này cho hội tụ siêu tuyến tính. Hằng số $\lambda$ quyết định số chữ số thu được khi $n$ lớn, còn cận $C$ của @def:order-of-convergence đúng với mọi $n \ge N$. Một phản ví dụ: $e_n = 1/n!$ hội tụ siêu tuyến tính, nhưng $\lvert e_{n + 1} \rvert / \lvert e_n \rvert^q \to \infty$ với mọi $q > 1$, nên không có bậc nào trên 1 có hằng số hữu hạn.
 
-::: theorem thm:nle-fixed-point-order (Bậc của một phép lặp điểm bất động)
+::: theorem thm:nle-fixed-point-order (Bậc của một phép lặp điểm bất động) {lean="none: chứng minh cần định lý Taylor với phần dư ở mỗi bước và một giới hạn của các tỉ số sai số, và nó dài"}
 Cho $q \ge 2$, cho $g$ khả vi liên tục $q$ lần gần một điểm bất động $p$, và cho
 $$ g'(p) = \dots = g^{(q - 1)}(p) = 0 \ne g^{(q)}(p) . $$
 Khi đó với $x_0$ gần $p$, phép lặp hội tụ đến $p$, và nếu $e_n \ne 0$ với mọi $n$ thì
@@ -89,7 +89,7 @@ if d == 0 {
 xn := x - (y-x)*(y-x)/d
 ```
 
-::: theorem thm:nle-steffensen (Phương pháp Steffensen có bậc 2)
+::: theorem thm:nle-steffensen (Phương pháp Steffensen có bậc 2) {lean="none: chứng minh cần định lý Taylor với phần dư cho g tại hai điểm và một giới hạn khi x dần tới p, và nó dài"}
 Cho $g$ khả vi liên tục hai lần gần một điểm bất động $p$ với $\lambda = g'(p) \ne 1$. Khi đó với $x$ gần $p$, $x \ne p$, mẫu số của @eq:nle-steffensen khác 0, và
 $$ \frac{S(x) - p}{(x - p)^2} \to \frac{\lambda \, g''(p)}{2 (\lambda - 1)} \qquad (x \to p) . $$
 :::

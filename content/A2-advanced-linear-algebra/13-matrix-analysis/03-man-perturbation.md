@@ -20,7 +20,7 @@ Write $A + E = A (I + A^{-1} E)$. Since $\lVert -A^{-1} E \rVert \le \lVert A^{-
 
 So every matrix $A + E$ with $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ is invertible: $1 / \kappa(A)$ is a lower bound for the relative distance from $A$ to the singular matrices. For the 2-norm it is the distance, as A1 found with the theorem of Eckart and Young.
 
-::: theorem thm:man-perturbation (Perturbation of a linear system)
+::: theorem thm:man-perturbation (Perturbation of a linear system) {lean="none: the proof needs the Neumann series bound for the inverse of A plus E in an operator norm, and it is long"}
 Let $A$ be invertible, $Ax = b$ with $b \ne 0$, and $(A + E) y = b + e$, in an operator norm with $\kappa(A) \lVert E \rVert / \lVert A \rVert < 1$. Then
 $$ \frac{\lVert y - x \rVert}{\lVert x \rVert} \le \frac{\kappa(A)}{1 - \kappa(A) \lVert E \rVert / \lVert A \rVert} \left( \frac{\lVert E \rVert}{\lVert A \rVert} + \frac{\lVert e \rVert}{\lVert b \rVert} \right) . $$ {#eq:man-perturbation}
 :::
@@ -43,7 +43,7 @@ Let $y$ be a computed solution. The error $y - x$ is unknown, but the residual $
 $$ \frac{\lVert y - x \rVert}{\lVert x \rVert} \le \kappa(A) \frac{\lVert r \rVert}{\lVert b \rVert} . $$ {#eq:man-residual-bound}
 A small residual does not mean a small error when $\kappa(A)$ is large. The residual measures something else, the backward error.
 
-::: proposition prop:man-backward-error (Backward error of a solution)
+::: proposition prop:man-backward-error (Backward error of a solution) {lean="none: this library has not stated it yet: the proof is a computation with the rank one matrix r times y star"}
 Let $y \ne 0$ and $r = b - Ay$. The matrix $E = r y^* / \lVert y \rVert_2^2$ has $(A + E) y = b$ and $\lVert E \rVert_2 = \lVert r \rVert_2 / \lVert y \rVert_2$, and every $E'$ with $(A + E') y = b$ has $\lVert E' \rVert_2 \ge \lVert r \rVert_2 / \lVert y \rVert_2$.
 :::
 

@@ -17,6 +17,8 @@ Let $X_n$ be the standardized binomial count with $p = 0.3$, and $Z$ standard no
 The number $3.8415 \approx 1.96^2$ is the point where the chi-squared law has the upper tail $0.05$. A test that rejects when $X_n^2 > 3.8415$ has a level close to $0.05$ for large $n$, and $0.0756$ for $n = 10$.
 :::
 
+@fig:wconv-mapping compares the distribution function of $X_n^2$ with that of the chi-squared law, for $n = 10$ and $n = 100$.
+
 ::: figure fig:wconv-mapping {fig=p3-wconv-mapping width=1.0 panels=2}
 The distribution function of $X_n^2$ for the standardized binomial count with $p = 0.3$ (steps), against the distribution function of the chi-squared law with one degree of freedom (dashed). (a) $n = 10$. (b) $n = 100$. The captions give the largest vertical gap.
 :::

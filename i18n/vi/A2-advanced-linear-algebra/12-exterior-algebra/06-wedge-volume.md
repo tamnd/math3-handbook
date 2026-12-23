@@ -1,14 +1,14 @@
 ---
 title: Thể tích và toán tử sao Hodge
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/06-wedge-volume.md
-source_hash: "111f46b7"
+source_hash: "dc8249b8"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này, $V$ là một không gian tích trong thực có số chiều hữu hạn $n$, như trong A1. Tích trong của các vectơ cho một tích trong của các $k$-vectơ, và khi đó độ dài của $v_1 \wedge \dots \wedge v_k$ là thể tích $k$ chiều của hình hộp dựng trên các $v_i$.
 
-::: proposition prop:wedge-inner (Tích trong của các $k$-vectơ)
+::: proposition prop:wedge-inner (Tích trong của các $k$-vectơ) {lean="none: Mathlib có dạng song tuyến tính trên các lũy thừa ngoài từ một dạng song tuyến tính, nhưng không có cơ sở trực chuẩn e_S cho một tích trong"}
 Có đúng một tích trong trên $\Lambda^k V$ với
 $$ \langle u_1 \wedge \dots \wedge u_k , \, v_1 \wedge \dots \wedge v_k \rangle = \det \big[ \langle u_i, v_j \rangle \big]_{i, j = 1}^{k} $$ {#eq:wedge-inner}
 với mọi $u_1, \dots, u_k, v_1, \dots, v_k \in V$. Nếu $e_1, \dots, e_n$ là một cơ sở trực chuẩn của $V$ thì các $e_S$ lập thành một cơ sở trực chuẩn của $\Lambda^k V$.
@@ -20,7 +20,7 @@ Vế phải của @eq:wedge-inner là đa tuyến tính và thay phiên theo cá
 
 Vậy chuẩn $|\alpha|$ của một $k$-vectơ là độ dài của danh sách các hệ số của nó trong một cơ sở trực chuẩn $e_S$.
 
-::: theorem thm:wedge-gram-volume (Thể tích từ một tích ngoài)
+::: theorem thm:wedge-gram-volume (Thể tích từ một tích ngoài) {lean="none: chứng minh cần tích trong của các k-vectơ và công thức Cauchy-Binet, mà Mathlib không có"}
 Cho $v_1, \dots, v_k \in V$, cho $G = [\langle v_i, v_j \rangle]$ là ma trận Gram của chúng, và cho $A$ là ma trận $n \times k$ gồm các tọa độ của chúng trong một cơ sở trực chuẩn. Khi đó
 $$ |v_1 \wedge \dots \wedge v_k|^2 = \det G = \sum_{S} \det(A_S)^2 , $$ {#eq:wedge-gram-volume}
 trong đó $S$ chạy trên các tập con $k$ phần tử của $\{1, \dots, n\}$. Nếu các $v_i$ độc lập thì $|v_1 \wedge \dots \wedge v_k|$ là thể tích $k$ chiều của hình hộp nhiều chiều có các cạnh $v_1, \dots, v_k$. Nếu chúng phụ thuộc thì cả ba vế đều bằng 0.
@@ -52,7 +52,7 @@ Theo @thm:wedge-basis, $\Lambda^k V$ và $\Lambda^{n - k} V$ có cùng số chi�
 $$ e_S \wedge e_{S'} = \varepsilon(S) \, \mathrm{vol} . $$
 Theo phần 4 của @prop:wedge-product-rules, $\varepsilon(S) = (-1)^m$, trong đó $m$ là số cặp $s \in S$, $t \in S'$ với $s > t$.
 
-::: proposition prop:wedge-hodge-exists (Toán tử sao Hodge tồn tại)
+::: proposition prop:wedge-hodge-exists (Toán tử sao Hodge tồn tại) {lean="none: Mathlib có một toán tử sao Hodge trên các lũy thừa ngoài, nhưng không có đẳng thức alpha nhân ngoài sao beta bằng tích trong của alpha và beta nhân vol"}
 Cho $V$ là một không gian tích trong thực có định hướng với số chiều $n$, và $0 \le k \le n$. Có đúng một ánh xạ tuyến tính $\star : \Lambda^k V \to \Lambda^{n - k} V$ với
 $$ \alpha \wedge \star \beta = \langle \alpha, \beta \rangle \, \mathrm{vol} \quad \text{với mọi } \alpha, \beta \in \Lambda^k V . $$ {#eq:wedge-hodge}
 Trong một cơ sở trực chuẩn dương, nó là $\star e_S = \varepsilon(S)\, e_{S'}$.
@@ -62,7 +62,7 @@ Trong một cơ sở trực chuẩn dương, nó là $\star e_S = \varepsilon(S)
 Định nghĩa $\star$ trên cơ sở bởi $\star e_T = \varepsilon(T)\, e_{T'}$. Cả hai vế của @eq:wedge-hodge đều song tuyến tính, nên chỉ cần lấy $\alpha = e_S$ và $\beta = e_T$. Nếu $S \ne T$ thì $S$ giao với $T'$, nên $e_S \wedge e_{T'} = 0 = \langle e_S, e_T \rangle$. Nếu $S = T$ thì cả hai vế bằng $\mathrm{vol}$. Về tính duy nhất, hiệu $\gamma$ của hai giá trị thỏa mãn $e_S \wedge \gamma = 0$ với mọi $S$, và điều này buộc mọi hệ số của $\gamma$ bằng 0 (@exr:wedge-hodge-unique).
 :::
 
-::: definition def:wedge-hodge-star (Toán tử sao Hodge)
+::: definition def:wedge-hodge-star (Toán tử sao Hodge) {lean="none: định nghĩa là ánh xạ của mệnh đề về sự tồn tại của toán tử sao Hodge, vốn cần một đẳng thức mà Mathlib không có"}
 Ánh xạ $\star$ của @prop:wedge-hodge-exists là **toán tử sao Hodge** của $V$.
 :::
 

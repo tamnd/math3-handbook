@@ -1,14 +1,14 @@
 ---
 title: Tam giác hóa
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/05-inv-triangularization.md
-source_hash: "fe9c25ad"
+source_hash: "960ec2ad"
 translator: agent
 reviewed_by: ""
 ---
 
 Không phải toán tử nào cũng có một cơ sở gồm các vectơ riêng. Nhưng trên trường số phức, mọi toán tử đều có một ma trận tam giác trên, và các trị riêng xuất hiện trên đường chéo của nó. Một ma trận tam giác trên đến từ một xích các không gian con bất biến, mỗi số chiều một không gian.
 
-::: definition def:inv-flag (Cờ)
+::: definition def:inv-flag (Cờ) {lean="none: Mathlib chỉ có cờ như các xích cực đại của một thứ tự, không có điều kiện V_j có số chiều j"}
 Cho $\dim V = n$. Một **cờ** trong $V$ là một xích các không gian con $\{0\} = V_0 \subset V_1 \subset \dots \subset V_n = V$ với $\dim V_j = j$ cho mỗi $j$.
 :::
 
@@ -18,7 +18,7 @@ Một cơ sở $v_1, \dots, v_n$ cho cờ $V_j = \operatorname{span}(v_1, \dots,
 Một cờ trong $\mathbb{R}^3$: điểm $0$, đường thẳng $V_1$ qua $v_1$, mặt phẳng $V_2$ qua $v_1$ và $v_2$, và không gian $V_3 = \mathbb{R}^3$. Khi mỗi $V_j$ bất biến dưới $T$, ma trận của $T$ trong cơ sở $v_1, v_2, v_3$ là tam giác trên.
 :::
 
-::: proposition prop:inv-triangular-flag (Ma trận tam giác và cờ)
+::: proposition prop:inv-triangular-flag (Ma trận tam giác và cờ) {lean="none: phát biểu dùng cờ với điều kiện V_j có số chiều j, mà Mathlib không có"}
 Cho $\mathcal{B} = (v_1, \dots, v_n)$ là một cơ sở của $V$. Ma trận $[T]_{\mathcal{B}}$ là tam giác trên đúng khi mỗi không gian con $V_j = \operatorname{span}(v_1, \dots, v_j)$ bất biến dưới $T$.
 :::
 
@@ -26,13 +26,13 @@ Cho $\mathcal{B} = (v_1, \dots, v_n)$ là một cơ sở của $V$. Ma trận $[
 Cột $j$ của $[T]_{\mathcal{B}}$ có các số không bên dưới đường chéo đúng khi $Tv_j$ thuộc $V_j$. Nếu mỗi $V_j$ bất biến thì $Tv_j$ thuộc $V_j$. Nếu mỗi $Tv_i$ thuộc $V_i$ thì với $i \leq j$ nó thuộc $V_i \subseteq V_j$, nên $V_j$ bất biến.
 :::
 
-::: definition def:inv-triangularizable (Tam giác hóa được)
+::: definition def:inv-triangularizable (Tam giác hóa được) {lean="none: Mathlib không có toán tử tam giác hóa được theo nghĩa có một cơ sở cho ma trận tam giác trên"}
 Một toán tử $T$ trên một không gian hữu hạn chiều là **tam giác hóa được** khi có một cơ sở cho nó một ma trận tam giác trên. Một ma trận vuông là tam giác hóa được khi nó đồng dạng với một ma trận tam giác trên.
 :::
 
 Một đa thức tách thành các nhân tử bậc nhất trên $F$ khi nó là tích của các nhân tử $x - \lambda$ với mọi $\lambda$ thuộc $F$. Một trường là đóng đại số khi mỗi đa thức bậc ít nhất $1$ trên nó có một nghiệm trong nó. Trên một trường như vậy, mỗi đa thức đều tách thành các nhân tử bậc nhất: tách ra một nhân tử $x - \lambda$ ứng với một nghiệm $\lambda$, rồi lặp lại. Trường $\mathbb{C}$ đóng đại số theo định lý cơ bản của đại số. Trường $\mathbb{R}$ thì không, vì $x^2 + 1$ không có nghiệm thực.
 
-::: theorem thm:inv-triangularization (Tam giác hóa)
+::: theorem thm:inv-triangularization (Tam giác hóa) {lean="none: Mathlib có các không gian riêng suy rộng sinh ra V khi đa thức đặc trưng tách, nhưng không có một cơ sở cho ma trận tam giác trên"}
 Cho $T$ là một toán tử trên một không gian vectơ $V$ trên $F$ với $1 \leq \dim V < \infty$. Khi đó $T$ tam giác hóa được đúng khi đa thức đặc trưng của nó tách thành các nhân tử bậc nhất trên $F$. Đường chéo của một ma trận tam giác của $T$ chứa các trị riêng của $T$, mỗi trị riêng xuất hiện số lần bằng bội đại số của nó. Trên $\mathbb{C}$, hay trên mọi trường đóng đại số, mọi toán tử đều tam giác hóa được.
 :::
 
@@ -99,7 +99,7 @@ Các phép thử chạy thuật toán trên các ma trận thực và phức ng�
 
 Trên $\mathbb{R}$, định lý nói rằng một ma trận thực tam giác hóa được trên $\mathbb{R}$ đúng khi mọi trị riêng của nó đều thực. Một phép quay của mặt phẳng thì không. Nhưng mỗi toán tử thực vẫn có một không gian con bất biến nhỏ.
 
-::: proposition prop:inv-real-invariant (Toán tử thực)
+::: proposition prop:inv-real-invariant (Toán tử thực) {lean="none: chứng minh cần một trị riêng phức của phức hóa của T cùng phần thực và phần ảo của nó, và nó dài"}
 Mỗi toán tử $T$ trên một không gian vectơ thực $V$ với $1 \leq \dim V < \infty$ có một không gian con bất biến số chiều $1$ hoặc $2$.
 :::
 

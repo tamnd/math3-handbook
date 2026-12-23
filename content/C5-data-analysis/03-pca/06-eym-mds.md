@@ -50,7 +50,7 @@ $$ Y_k = Q_k \Lambda_k^{1/2} \in \mathbb{R}^{n \times k} . $$ {#eq:eym-mds}
 
 The method is also called classical scaling or classical MDS. Its optimality is a case of @thm:eym-mirsky-approximation for the matrix $B$.
 
-::: theorem thm:eym-mds-optimal (Classical scaling is optimal)
+::: theorem thm:eym-mds-optimal (Classical scaling is optimal) {lean="none: Mathlib has no Eckart-Young theorem for the best approximation of low rank in the Frobenius norm, on which classical scaling rests"}
 In the setting of @def:eym-classical-mds, among all symmetric positive semidefinite $n \times n$ matrices $G$ of rank at most $k$, the matrix $G = Y_k Y_k^{\mathsf T}$ makes $\lVert B - G \rVert_F$ least, and
 $$ \min_G \lVert B - G \rVert_F^2 = \sum_{j > k} \lambda_j^2 . $$ {#eq:eym-mds-optimal}
 If $D$ holds the squared distances of the rows of a data matrix $X$, then $B = X_c X_c^{\mathsf T}$, and $Y_k$ gives the principal scores $U_k \Sigma_k = X_c V_k$. If $\sigma_1 > \dots > \sigma_k > \sigma_{k+1}$, the two agree up to the signs of the columns.

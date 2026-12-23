@@ -1,7 +1,7 @@
 ---
 title: Jacobi và Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "3eb65040"
+source_hash: "412f6d79"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Ví dụ: trên hệ $3 \times 3$ ở trên, phép lặp Gauss-Seidel cho $x_1 =
 
 Phản ví dụ: phép lặp Gauss-Seidel không phải là một phương pháp đối xứng. Với $A$ đối xứng, $M = D - L$ của nó không đối xứng, và một vòng quét theo thứ tự ngược lại cho một kết quả khác. Một vòng quét xuôi tiếp theo bởi một vòng quét ngược là phương pháp [Gauss-Seidel đối xứng]{.idx}.
 
-::: proposition prop:itm-gauss-seidel-spd (Phép lặp Gauss-Seidel hội tụ với các ma trận xác định dương)
+::: proposition prop:itm-gauss-seidel-spd (Phép lặp Gauss-Seidel hội tụ với các ma trận xác định dương) {lean="none: chứng minh cần chuẩn năng lượng của một ma trận xác định dương và bán kính phổ của một ma trận, và nó dài"}
 Nếu $A$ là ma trận thực đối xứng xác định dương thì $\rho(G_{GS}) < 1$, và phép lặp Gauss-Seidel hội tụ với mọi điểm xuất phát.
 :::
 
@@ -109,7 +109,7 @@ Tử số nhỏ hơn mẫu số khi và chỉ khi $a^{2} < (\delta - a)^{2}$, t�
 
 Với bài toán mẫu, ta có thể tìm chính xác cả hai bán kính phổ, từ một tính chất của thứ tự từng hàng. Gán cho điểm $(i, j)$ [mức]{.idx} $s = i + j$. Một điểm lân cận đứng trước $(i, j)$ trong thứ tự, $(i - 1, j)$ hoặc $(i, j - 1)$, có mức $s - 1$, và một điểm lân cận đứng sau nó có mức $s + 1$. Vậy $L$ nối mỗi mức với mức ngay dưới, và $U$ nối nó với mức ngay trên.
 
-::: proposition prop:itm-model-rates (Jacobi và Gauss-Seidel trên bài toán mẫu)
+::: proposition prop:itm-model-rates (Jacobi và Gauss-Seidel trên bài toán mẫu) {lean="none: chứng minh cần mọi trị riêng của bài toán mẫu, và thư viện này chỉ có một số trị riêng"}
 Với bài toán mẫu với $h = 1/(m + 1)$, theo thứ tự từng hàng,
 $$ \rho(G_J) = \cos \pi h , \qquad \rho(G_{GS}) = \cos^{2} \pi h . $$
 Chính xác hơn, mọi trị riêng khác không của $G_{GS}$ là bình phương của một trị riêng của $G_J$.

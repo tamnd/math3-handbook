@@ -1,7 +1,7 @@
 ---
 title: "Khi lasso tìm ra sự thật"
 source: content/C5-data-analysis/04-ridge-lasso/07-rgl-recovery.md
-source_hash: "f41bdb3f"
+source_hash: "b6d399d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ \max_{j \notin S} \big\lVert (X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j \
 
 Vectơ $(X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j$ chứa các hệ số bình phương tối thiểu của cột $j$ theo các cột của $S$. Điều kiện này đòi hỏi mỗi vectơ như vậy có chuẩn 1 nhỏ hơn 1.
 
-::: theorem thm:rgl-support (Khôi phục giá)
+::: theorem thm:rgl-support (Khôi phục giá) {lean="none: Mathlib has sub-Gaussian tails, but not the lasso, its optimality conditions or the primal-dual witness argument of the proof"}
 Cho $y = X\beta^* + \varepsilon$ với $\varepsilon \sim N(0, \sigma^2 I)$ và $\lVert x_j \rVert^2 \le n$ với mỗi $j$. Cho trị riêng nhỏ nhất của $X_S^{\mathsf T} X_S / n$ ít nhất bằng $c > 0$, và cho $X$ thỏa mãn điều kiện không biểu diễn được trên $S$ với hằng số $\gamma$. Cho $\lambda \ge (8\sigma/\gamma) \sqrt{\ln p / n}$. Có các hằng số $c_1, c_2 > 0$ sao cho, với xác suất ít nhất $1 - c_1 e^{-c_2 n \lambda^2}$, lasso có điểm cực tiểu duy nhất, giá của điểm cực tiểu đó nằm trong $S$, và
 $$ \max_{j \in S} \lvert \hat\beta_{\lambda, j} - \beta^*_j \rvert \le \lambda \Big( \frac{4\sigma}{\sqrt{c}} + \big\lVert (X_S^{\mathsf T} X_S / n)^{-1} \big\rVert_\infty \Big) . $$
 Nếu mọi $\lvert \beta^*_j \rvert$ với $j \in S$ đều lớn hơn cận này, thì giá của $\hat\beta_\lambda$ là $S$, với các dấu của $\beta^*$.

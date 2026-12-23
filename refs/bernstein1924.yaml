@@ -1,0 +1,11 @@
+key: bernstein1924
+type: article
+authors: [Sergei Bernstein]
+title: Über eine Modifikation der Ungleichung von Tschebyscheff und über die Abweichung der Laplaceschen Formel
+journal: Charikov Annales scientifiques
+volume: 1
+year: 1924
+pages: 38-49
+url: https://zbmath.org/?q=an:50.0342.01
+open: false
+note: In Russian with a summary in French; the title is the German one of the review in zbMATH Open. Bounds the tail of a sum of independent variables with mean 0 by an exponential, with a condition on the growth of the moments.

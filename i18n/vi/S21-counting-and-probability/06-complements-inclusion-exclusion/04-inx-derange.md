@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bây giờ ta quay lại trò Ông già Noel bí mật. Đánh số năm người bạn từ 1 đến 5, và đánh số tên của họ trên các tấm thẻ theo cùng cách đó. Một lần rút là một hoán vị của 5 tấm thẻ: người 1 nhận một tấm thẻ, người 2 nhận một tấm thẻ khác, và cứ thế. Lần rút thất bại khi có một người $i$ nào đó nhận tấm thẻ $i$.
 
-::: definition def:inx-derangement (Hoán vị không điểm cố định)
+::: definition def:inx-derangement (Hoán vị không điểm bất động)
 Một **hoán vị không điểm bất động** của các đối tượng $1, 2, \dots, n$ là một cách sắp xếp chúng vào các vị trí $1, 2, \dots, n$ sao cho không đối tượng nào ở đúng vị trí của nó. Ta viết $D_n$ cho số hoán vị không điểm bất động của $n$ đối tượng.
 :::
 

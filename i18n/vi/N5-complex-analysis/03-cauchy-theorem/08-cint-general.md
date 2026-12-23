@@ -1,7 +1,7 @@
 ---
 title: Dạng tổng quát
 source: content/N5-complex-analysis/03-cauchy-theorem/08-cint-general.md
-source_hash: "6ba39346"
+source_hash: "743dca75"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một chu trình là một tổng hình thức $\Gamma = \gamma_1 + \dots + \gam
 $$ \oint_\Gamma f(z) \, dz = \sum_{k = 1}^{m} \oint_{\gamma_k} f(z) \, dz , \qquad n(\Gamma, a) = \sum_{k = 1}^{m} n(\gamma_k, a) \quad (a \notin \Gamma^*) . $$ {#eq:cint-cycle}
 Một chu trình nằm trong $U$ nếu vết của nó nằm trong $U$. Theo @thm:cint-index-integer, chỉ số $n(\Gamma, a)$ là một số nguyên, là hằng trên mỗi thành phần của $\mathbb{C} \setminus \Gamma^*$, và bằng $0$ trên thành phần không bị chặn.
 
-::: theorem thm:cint-general (Định lý Cauchy, dạng tổng quát)
+::: theorem thm:cint-general (Định lý Cauchy, dạng tổng quát) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the theorem of Cauchy"}
 Cho $U$ mở và $f$ chỉnh hình trên $U$. Cho $\Gamma$ là một chu trình trong $U$ với $n(\Gamma, a) = 0$ với mọi điểm $a \notin U$. Khi đó
 $$ \oint_\Gamma f(z) \, dz = 0 . $$ {#eq:cint-general}
 :::

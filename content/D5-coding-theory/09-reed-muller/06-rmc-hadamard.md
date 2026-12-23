@@ -86,7 +86,7 @@ for h := 1; h < len(F); h *= 2 {
 }
 ```
 
-::: theorem thm:rmc-fht (The fast transform)
+::: theorem thm:rmc-fht (The fast transform) {lean="none: needs an invariant of the rounds of the fast transform and a count of its operations; the proof is long"}
 For a list $F$ of $2^m$ numbers, @alg:rmc-fht returns $\widehat{F}$. It uses $m 2^m$ additions and subtractions.
 :::
 
