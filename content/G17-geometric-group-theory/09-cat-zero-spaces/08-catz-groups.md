@@ -6,7 +6,7 @@ title: CAT(0) groups
 A group $G$ is a **CAT(0) group** if it acts geometrically on some CAT(0) space.
 :::
 
-By @thm:qiso-svarc-milnor such a group is finitely generated. A CAT(0) group has only finitely many conjugacy classes of finite subgroups (@cor:catz-finite-subgroups). Its elements of infinite order have a positive translation length, and for a subgroup $\mathbb{Z}^n$ the space contains a flat $E^n$ (@cor:catz-flat-planes). If $G$ acts geometrically on $X$ and $H$ on $Y$, then $G \times H$ acts geometrically on $X \times Y$. So $G \times H$ is a CAT(0) group too, and so is each subgroup of finite index in $G$.
+By @thm:qiso-svarc-milnor such a group is finitely generated. It has only finitely many conjugacy classes of finite subgroups (@cor:catz-finite-subgroups), and for a subgroup $\mathbb{Z}^n$ the space contains a flat $E^n$ (@cor:catz-flat-planes). If $G$ acts geometrically on $X$ and $H$ on $Y$, then $G \times H$ acts geometrically on $X \times Y$. So $G \times H$ is a CAT(0) group too, and so is each subgroup of finite index in $G$.
 
 The property is not a quasi-isometry invariant. The fundamental group of the unit tangent bundle of a closed surface of genus $g \geq 2$ is quasi-isometric to $\pi_1(M_g) \times \mathbb{Z}$, which is a CAT(0) group. But it is not one itself [@bridsonhaefliger1999, Section III.$\Gamma$.4]. It is an open question whether each hyperbolic group is a CAT(0) group.
 
@@ -42,7 +42,7 @@ Let $F$ be free on $a, b, c$. Let $\varphi$ be the automorphism with $\varphi(a)
 $$ b^{-1}tb = at , \qquad c^{-1}tc = a^2t . $$
 Suppose that $\Gamma$ is a subgroup of a CAT(0) group. Then @thm:catz-flat-torus applies to $\langle a, t \rangle \cong \mathbb{Z}^2$. Let $u = \tau(t)$ and $v = \tau(a) \neq 0$ be the translation vectors in $\mathbb{R}^2$. The elements $t, at, a^2t$ are conjugate, so the three vectors $u$, $u + v$, $u + 2v$ have the same length. But a line and a circle have at most two common points. So $\Gamma$ is not a subgroup of a CAT(0) group.
 
-The conjugations by elements of $F$ and the powers of $\varphi$ generate a copy of $\Gamma$ in $\operatorname{Aut}(F_3)$: no power $\varphi^k$ with $k \neq 0$ is a conjugation, since it fixes $a$ and maps $b$ to $ba^k$. So $\operatorname{Aut}(F_n)$ is not a CAT(0) group for $n \geq 3$. This is a theorem of Gersten [@gersten1994].
+The conjugations by elements of $F$ and the powers of $\varphi$ generate a copy of $\Gamma$ in $\operatorname{Aut}(F_3)$: no power $\varphi^k$ with $k \neq 0$ is a conjugation, since it fixes $a$ and maps $b$ to $ba^k$. For $n \geq 3$ the group $\operatorname{Aut}(F_n)$ contains $\operatorname{Aut}(F_3)$, so it is not a CAT(0) group. This is a theorem of Gersten [@gersten1994].
 :::
 
 ## A table

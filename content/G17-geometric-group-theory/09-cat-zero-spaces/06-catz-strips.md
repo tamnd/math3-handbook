@@ -2,7 +2,7 @@
 title: Flat strips
 ---
 
-If two geodesic lines stay near each other, then a flat strip lies between them. In this section a line is a geodesic line. Two lines $c, c'$ are parallel if $d(c(t), c'(t))$ is bounded for $t \in \mathbb{R}$.
+If two geodesic lines stay near each other, then a flat strip lies between them (@fig:catz-strip). In this section a line is a geodesic line. Two lines $c, c'$ are parallel if $d(c(t), c'(t))$ is bounded for $t \in \mathbb{R}$.
 
 ::: theorem thm:catz-flat-strip (The flat strip theorem)
 Let $c$ and $c'$ be parallel lines in a CAT(0) space $X$. After a shift of the parameter of $c'$ there is a number $D \geq 0$ with

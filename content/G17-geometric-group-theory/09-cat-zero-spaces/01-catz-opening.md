@@ -17,7 +17,7 @@ Take $t = \frac12$ in @eq:catz-stewart.
 3. *Sphere.* The north pole $p$ and two points $x, y$ on the equator with the longitudes $0$ and $\frac\pi2$ have the distance $\frac\pi2$ from each other on the unit sphere. Each point of the equator has the distance $\frac\pi2 = 1.571$ from $p$. In the plane the median is $\frac{\sqrt3}{2} \cdot \frac\pi2 = 1.360$.
 :::
 
-So triangles in a tree are thinner than in the plane, and on a sphere they are thicker. By a theorem of G8 the triangles in a complete simply connected manifold with curvature at most $0$ are not thicker than in the plane. A tree has no curvature tensor, but it has triangles. So we take the comparison as the definition.
+So triangles in a tree are thinner than in the plane, and on a sphere they are thicker. By a theorem of G8 the triangles in a complete simply connected manifold with curvature at most $0$ are not thicker than in the plane. A tree has no curvature tensor, so we take the comparison as the definition.
 
 ::: check chk:catz-opening
 1. A tripod has the legs $1, 1, 4$. Compute the median from the end of the long leg, and the median of the comparison triangle.
