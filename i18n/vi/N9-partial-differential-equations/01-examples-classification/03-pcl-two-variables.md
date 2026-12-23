@@ -1,7 +1,7 @@
 ---
 title: Phương trình cấp hai hai biến
 source: content/N9-partial-differential-equations/01-examples-classification/03-pcl-two-variables.md
-source_hash: "9e81c9a5"
+source_hash: "ccce82bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Các nghiệm của phương trình vi phân thường này được gọi là c
 Phương trình cho $y'$ có $-2b$. Với $u_{xx} + 2 u_{xy} - 3 u_{yy} = 0$, các hệ số góc là nghiệm của $y'^2 - 2y' - 3 = 0$, nên chúng là $3$ và $-1$, chứ không phải $-3$ và $1$. Để kiểm tra, hàm $\varphi = y - 3x$ có $\nabla \varphi = (-3, 1)$ và $Q(-3, 1) = 9 - 6 - 3 = 0$.
 :::
 
-::: lemma lem:pcl-first-integral (Một hàm không đổi trên các đường cong nghiệm)
+::: lemma lem:pcl-first-integral (Một hàm không đổi trên các đường cong nghiệm) {lean="none: Mathlib has no solution curves of a first-order linear equation in two variables and no first integrals"}
 Cho $\lambda$ là một hàm thực thuộc lớp $C^\infty$ gần $(x_0, y_0)$. Khi đó có một hàm $\varphi$ thuộc lớp $C^\infty$ gần $(x_0, y_0)$ với $\varphi_x + \lambda \varphi_y = 0$ và $\varphi_y \ne 0$.
 :::
 
@@ -82,7 +82,7 @@ Gọi $Y(x; s)$ là nghiệm của $y' = \lambda(x, y)$ với $y(x_0) = s$. Theo
 
 Một hàm thực là giải tích thực gần một điểm nếu nó là tổng của một chuỗi lũy thừa theo $x - x_0$ và $y - y_0$ hội tụ gần điểm đó. Trong định lý tiếp theo, “số hạng cấp thấp” nghĩa là một hàm của $\xi$, $\eta$, $v$, $v_\xi$ và $v_\eta$.
 
-::: theorem thm:pcl-canonical (Các dạng chính tắc)
+::: theorem thm:pcl-canonical (Các dạng chính tắc) {lean="none: needs local characteristic coordinates from the inverse function theorem and the change of variables in a second-order operator, which Mathlib does not have"}
 Cho $a$, $b$, $c$ thuộc lớp $C^\infty$ gần một điểm $P$ với $(a, b, c) \ne (0, 0, 0)$ tại $P$. Giả sử @eq:pcl-second-order có cùng một loại tại mọi điểm gần $P$. Khi đó có một phép đổi biến thuộc lớp $C^\infty$ gần $P$ sao cho, sau khi chia cho một hàm không có không điểm, phương trình trở thành:
 
 1. $v_{\xi\eta} + \text{số hạng cấp thấp} = 0$ trong trường hợp hyperbolic;

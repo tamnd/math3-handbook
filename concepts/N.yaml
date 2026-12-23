@@ -10234,6 +10234,84 @@
     vi: bất đẳng thức Trudinger
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
+
+# N12 Spectral Theory, Chapter 2: Adjoints, self-adjointness and deficiency indices.
+- id: adjoint-unbounded
+  term:
+    en: adjoint of a densely defined operator
+    vi: toán tử liên hợp của toán tử có miền xác định trù mật
+  forms:
+    en: [adjoint of an unbounded operator, adjoints of densely defined operators]
+  home: N12/02-self-adjointness/02-sadj-adjoint
+  prerequisites: [adjoint-operator, closed-operator, hilbert-space]
+  mathlib: LinearPMap.adjoint
+- id: symmetric-operator
+  term:
+    en: symmetric operator
+    vi: toán tử đối xứng
+  forms:
+    en: [symmetric operators]
+    vi: [các toán tử đối xứng]
+  home: N12/02-self-adjointness/03-sadj-symmetric
+  prerequisites: [adjoint-unbounded]
+  mathlib: LinearPMap.IsFormalAdjoint
+- id: essentially-self-adjoint-operator
+  term:
+    en: essentially self-adjoint operator
+    vi: toán tử tự liên hợp cốt yếu
+  forms:
+    en: [essentially self-adjoint, essentially self-adjoint operators]
+    vi: [tự liên hợp cốt yếu]
+  home: N12/02-self-adjointness/03-sadj-symmetric
+  prerequisites: [symmetric-operator, self-adjoint-operator, closed-operator]
+  mathlib: none
+- id: deficiency-indices
+  term:
+    en: deficiency indices
+    vi: chỉ số khuyết
+  forms:
+    en: [deficiency index, deficiency subspace, deficiency subspaces]
+    vi: [không gian con khuyết]
+  home: N12/02-self-adjointness/05-sadj-deficiency
+  prerequisites: [symmetric-operator, adjoint-unbounded]
+  mathlib: none
+- id: cayley-transform-symmetric
+  term:
+    en: Cayley transform of a symmetric operator
+    vi: phép biến đổi Cayley của toán tử đối xứng
+  home: N12/02-self-adjointness/05-sadj-deficiency
+  prerequisites: [symmetric-operator, cayley-transform, isometry]
+  mathlib: none
+- id: self-adjoint-extension
+  term:
+    en: self-adjoint extension
+    vi: mở rộng tự liên hợp
+  forms:
+    en: [self-adjoint extensions]
+    vi: [các mở rộng tự liên hợp]
+  home: N12/02-self-adjointness/06-sadj-extensions
+  prerequisites: [symmetric-operator, self-adjoint-operator]
+  mathlib: none
+- id: von-neumann-extension-theorem
+  term:
+    en: von Neumann's extension theorem
+    vi: định lý mở rộng von Neumann
+  home: N12/02-self-adjointness/06-sadj-extensions
+  prerequisites: [self-adjoint-extension, deficiency-indices, unitary-operator]
+  mathlib: none
+- id: limit-point-case
+  term:
+    en: limit point case
+    vi: trường hợp điểm giới hạn
+  home: N12/02-self-adjointness/08-sadj-weyl
+  prerequisites: [sturm-liouville-problem, essentially-self-adjoint-operator]
+  mathlib: none
+- id: limit-circle-case
+  term:
+    en: limit circle case
+    vi: trường hợp đường tròn giới hạn
+  home: N12/02-self-adjointness/08-sadj-weyl
+  prerequisites: [sturm-liouville-problem, deficiency-indices]
   mathlib: none
 - id: unbounded-operator
   term:
@@ -10661,7 +10739,7 @@
 - id: courant-nodal-theorem
   term:
     en: Courant's nodal domain theorem
-    vi: định lý miền nút Courant
+    vi: định lý Courant về miền nút
   home: N11/08-eigenvalue-problems/05-eei-nodal
   prerequisites: [nodal-domain, dirichlet-eigenvalue]
   mathlib: none
@@ -10712,6 +10790,259 @@
     vi: [các nghiệm ổn định]
   home: N11/08-eigenvalue-problems/08-eei-stable
   prerequisites: [allen-cahn-equation]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 9
+- id: de-giorgi-iteration
+  term:
+    en: De Giorgi iteration
+    vi: phép lặp De Giorgi
+  forms:
+    en: ["De Giorgi's iteration"]
+    vi: [phép lặp của De Giorgi]
+  home: N11/09-de-giorgi-nash-moser/02-edg-bounded
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality, elliptic-subsolution]
+  mathlib: none
+- id: de-giorgi-nash-moser-theorem
+  term:
+    en: De Giorgi-Nash-Moser theorem
+    vi: định lý De Giorgi-Nash-Moser
+  forms:
+    en: [theorem of De Giorgi, Nash and Moser]
+    vi: ["định lý De Giorgi, Nash và Moser"]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration, uniformly-elliptic-operator, holder-continuous]
+  mathlib: none
+- id: oscillation-decay
+  term:
+    en: decay of oscillation
+    vi: sự giảm dao độ
+  forms:
+    en: [oscillation decay]
+    vi: [dao động giảm]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration]
+  mathlib: none
+- id: moser-iteration
+  term:
+    en: Moser iteration
+    vi: phép lặp Moser
+  forms:
+    en: ["Moser's iteration"]
+    vi: [phép lặp của Moser]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality]
+  mathlib: none
+- id: weak-harnack-inequality
+  term:
+    en: weak Harnack inequality
+    vi: bất đẳng thức Harnack yếu
+  forms:
+    en: [weak Harnack inequalities]
+    vi: [các bất đẳng thức Harnack yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [moser-iteration, elliptic-subsolution]
+  mathlib: none
+- id: harnack-inequality-weak
+  term:
+    en: "Harnack's inequality for weak solutions"
+    vi: bất đẳng thức Harnack cho nghiệm yếu
+  forms:
+    en: [Harnack inequality for weak solutions]
+    vi: [bất đẳng thức Harnack của nghiệm yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [weak-harnack-inequality, harnack-inequality]
+  mathlib: none
+- id: periodic-homogenization
+  term:
+    en: periodic homogenization
+    vi: thuần nhất hóa tuần hoàn
+  forms:
+    en: [homogenization of periodic coefficients]
+    vi: [thuần nhất hóa hệ số tuần hoàn]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [weak-solution-elliptic, weak-convergence-normed]
+  mathlib: none
+- id: homogenized-coefficient
+  term:
+    en: homogenized coefficient
+    vi: hệ số thuần nhất hóa
+  forms:
+    en: [homogenized coefficients, homogenized matrix]
+    vi: [các hệ số thuần nhất hóa, ma trận thuần nhất hóa]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [periodic-homogenization]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 10
+- id: upper-contact-set
+  term:
+    en: upper contact set
+    vi: tập tiếp xúc trên
+  forms:
+    en: [upper contact sets]
+    vi: [các tập tiếp xúc trên]
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [concave-function]
+  mathlib: none
+- id: alexandrov-maximum-principle
+  term:
+    en: Alexandrov maximum principle
+    vi: nguyên lý cực đại Alexandrov
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [upper-contact-set, maximum-principle-elliptic, nondivergence-form-operator]
+  mathlib: none
+- id: measure-estimate-elliptic
+  term:
+    en: measure estimate
+    vi: ước lượng độ đo
+  forms:
+    en: [measure estimates]
+    vi: [các ước lượng độ đo]
+  home: N11/10-krylov-safonov/04-eks-measure
+  prerequisites: [alexandrov-maximum-principle, elliptic-supersolution]
+  mathlib: none
+- id: krylov-safonov-theorem
+  term:
+    en: Krylov-Safonov theorem
+    vi: định lý Krylov-Safonov
+  home: N11/10-krylov-safonov/06-eks-harnack
+  prerequisites: [measure-estimate-elliptic, stopping-cubes, strong-solution-elliptic, oscillation]
+  mathlib: none
+- id: fully-nonlinear-elliptic-equation
+  term:
+    en: fully nonlinear elliptic equation
+    vi: phương trình eliptic phi tuyến hoàn toàn
+  forms:
+    en: [fully nonlinear elliptic equations]
+    vi: [các phương trình eliptic phi tuyến hoàn toàn]
+  home: N11/10-krylov-safonov/07-eks-nonlinear
+  prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
+  mathlib: none
+- id: monotone-difference-scheme
+  term:
+    en: monotone scheme
+    vi: lược đồ đơn điệu
+  forms:
+    en: [monotone schemes]
+    vi: [các lược đồ đơn điệu]
+  home: N11/10-krylov-safonov/08-eks-computing
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 11
+- id: quasilinear-elliptic-equation
+  term:
+    en: quasilinear elliptic equation
+    vi: phương trình eliptic tựa tuyến tính
+  forms:
+    en: [quasilinear elliptic equations]
+    vi: [các phương trình eliptic tựa tuyến tính]
+  home: N11/11-quasilinear-equations/02-eql-comparison
+  prerequisites: [quasilinear-pde, elliptic-pde]
+  mathlib: none
+- id: leray-schauder-theorem
+  term:
+    en: Leray-Schauder theorem
+    vi: định lý Leray-Schauder
+  forms:
+    en: ["theorem of Leray and Schauder"]
+    vi: [định lý của Leray và Schauder]
+  home: N11/11-quasilinear-equations/03-eql-leray-schauder
+  prerequisites: [schauder-fixed-point-theorem, a-priori-estimate]
+  mathlib: none
+- id: bounded-slope-condition
+  term:
+    en: bounded slope condition
+    vi: điều kiện độ dốc bị chặn
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [gradient]
+  mathlib: none
+- id: boundary-gradient-estimate
+  term:
+    en: boundary gradient estimate
+    vi: ước lượng gradient tại biên
+  forms:
+    en: [boundary gradient estimates]
+    vi: [các ước lượng gradient tại biên]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [bounded-slope-condition, quasilinear-elliptic-equation]
+  mathlib: none
+- id: uniformly-convex-domain
+  term:
+    en: uniformly convex domain
+    vi: miền lồi đều
+  forms:
+    en: [uniformly convex domains]
+    vi: [các miền lồi đều]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [convex-set]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 12
+- id: elliptic-system
+  term:
+    en: elliptic system
+    vi: hệ eliptic
+  forms:
+    en: [elliptic systems]
+    vi: [các hệ eliptic]
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: linear-elasticity-system
+  term:
+    en: linear elasticity
+    vi: đàn hồi tuyến tính
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-condition
+  term:
+    en: Legendre condition
+    vi: điều kiện Legendre
+  forms:
+    en: [condition of Legendre]
+    vi: [các điều kiện Legendre]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-hadamard-condition
+  term:
+    en: Legendre-Hadamard condition
+    vi: điều kiện Legendre-Hadamard
+  forms:
+    en: [condition of Legendre and Hadamard]
+    vi: [các điều kiện Legendre-Hadamard]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-condition]
+  mathlib: none
+- id: garding-inequality
+  term:
+    en: Gårding's inequality
+    vi: bất đẳng thức Gårding
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-hadamard-condition, coercive-bilinear-form]
+  mathlib: none
+- id: korn-inequality
+  term:
+    en: Korn's inequality
+    vi: bất đẳng thức Korn
+  home: N11/12-elliptic-systems/03-esy-elasticity
+  prerequisites: [linear-elasticity-system]
+  mathlib: none
+- id: partial-regularity
+  term:
+    en: partial regularity
+    vi: tính chính quy từng phần
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [elliptic-system, reverse-holder-inequality, hausdorff-measure]
+  mathlib: none
+- id: singular-set-elliptic
+  term:
+    en: singular set
+    vi: tập kỳ dị
+  forms:
+    en: [singular sets]
+    vi: [các tập kỳ dị]
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [partial-regularity]
   mathlib: none
 - id: dyadic-cube
   term:
@@ -11202,10 +11533,10 @@
 - id: bmo-space
   term:
     en: bounded mean oscillation
-    vi: dao động trung bình bị chặn
+    vi: dao độ trung bình bị chặn
   forms:
     en: [BMO, functions of bounded mean oscillation]
-    vi: [BMO, hàm có dao động trung bình bị chặn]
+    vi: [BMO, hàm có dao độ trung bình bị chặn]
   home: N13/07-bmo/02-hbm-space
   prerequisites: [locally-integrable-function]
   mathlib: none
@@ -11272,12 +11603,153 @@
 - id: vmo-space
   term:
     en: vanishing mean oscillation
-    vi: dao động trung bình triệt tiêu
+    vi: dao độ trung bình triệt tiêu
   forms:
     en: [VMO, functions of vanishing mean oscillation]
-    vi: [VMO, hàm có dao động trung bình triệt tiêu]
+    vi: [VMO, hàm có dao độ trung bình triệt tiêu]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [bmo-space]
+  mathlib: none
+- id: spectral-measure
+  term:
+    en: spectral measure
+    vi: độ đo phổ
+  forms:
+    en: [spectral measures]
+    vi: [các độ đo phổ]
+  home: N12/03-bounded-spectral-theorem/02-spbd-borel
+  prerequisites: [self-adjoint-operator, continuous-functional-calculus, riesz-markov-kakutani-theorem, radon-measure]
+  mathlib: none
+- id: borel-functional-calculus
+  term:
+    en: Borel functional calculus
+    vi: phép tính hàm Borel
+  forms:
+    en: [Borel calculus]
+    vi: [phép tính Borel]
+  home: N12/03-bounded-spectral-theorem/02-spbd-borel
+  prerequisites: [spectral-measure, borel-measurable-function, continuous-functional-calculus]
+  mathlib: none
+- id: projection-valued-measure
+  term:
+    en: projection-valued measure
+    vi: độ đo giá trị phép chiếu
+  forms:
+    en: [projection-valued measures, resolution of the identity]
+    vi: [các độ đo giá trị phép chiếu, phân tích đơn vị]
+  home: N12/03-bounded-spectral-theorem/03-spbd-pvm
+  prerequisites: [orthogonal-projection, borel-set]
+  mathlib: none
+# bounded-spectral-theorem generalizes compact-spectral-theorem (N7); the schema has no generalizes field, so compact-spectral-theorem is a prerequisite.
+- id: bounded-spectral-theorem
+  term:
+    en: spectral theorem for bounded self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp bị chặn
+  forms:
+    en: [spectral theorem for bounded operators]
+    vi: [định lý phổ cho toán tử bị chặn]
+  home: N12/03-bounded-spectral-theorem/04-spbd-theorem
+  prerequisites: [projection-valued-measure, borel-functional-calculus, compact-spectral-theorem, spectrum-of-operator]
+  mathlib: none
+- id: cyclic-vector-operator
+  term:
+    en: cyclic vector
+    vi: vectơ cyclic
+  forms:
+    en: [cyclic vectors]
+    vi: [các vectơ cyclic]
+  home: N12/03-bounded-spectral-theorem/05-spbd-multiplication
+  prerequisites: [cyclic-subspace, self-adjoint-operator, dense-subset]
+  mathlib: none
+- id: pure-point-spectrum
+  term:
+    en: pure point spectrum
+    vi: phổ điểm thuần túy
+  forms:
+    en: [pure point spectra]
+    vi: [các phổ điểm thuần túy]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, point-spectrum]
+  mathlib: none
+- id: absolutely-continuous-spectrum
+  term:
+    en: absolutely continuous spectrum
+    vi: phổ liên tục tuyệt đối
+  forms:
+    en: [absolutely continuous spectra]
+    vi: [các phổ liên tục tuyệt đối]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, absolutely-continuous-measure]
+  mathlib: none
+- id: singular-continuous-spectrum
+  term:
+    en: singular continuous spectrum
+    vi: phổ kỳ dị liên tục
+  forms:
+    en: [singular continuous spectra]
+    vi: [các phổ kỳ dị liên tục]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, singular-continuous-measure]
+  mathlib: none
+- id: h1-atom
+  term:
+    en: $H^1$ atom
+    vi: nguyên tử $H^1$
+  forms:
+    en: [$H^1$ atoms]
+    vi: [các nguyên tử $H^1$]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [lp-space]
+  mathlib: none
+- id: real-hardy-space
+  term:
+    en: real Hardy space
+    vi: không gian Hardy thực
+  forms:
+    en: [real Hardy spaces]
+    vi: [các không gian Hardy thực]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [h1-atom]
+  mathlib: none
+- id: atomic-decomposition
+  term:
+    en: atomic decomposition
+    vi: phân tích nguyên tử
+  forms:
+    en: [atomic decompositions]
+    vi: [các phân tích nguyên tử]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [h1-atom]
+  mathlib: none
+- id: grand-maximal-function
+  term:
+    en: grand maximal function
+    vi: hàm cực đại lớn
+  forms:
+    en: [grand maximal functions]
+    vi: [các hàm cực đại lớn]
+  home: N13/08-hardy-spaces/04-hhs-maximal
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: h1-bmo-duality
+  term:
+    en: duality of $H^1$ and BMO
+    vi: tính đối ngẫu của $H^1$ và BMO
+  forms:
+    en: [duality between $H^1$ and BMO]
+    vi: [tính đối ngẫu giữa $H^1$ và BMO]
+  home: N13/08-hardy-spaces/06-hhs-duality
+  prerequisites: [real-hardy-space, bmo-space]
+  mathlib: none
+- id: div-curl-hardy
+  term:
+    en: div-curl theorem in $H^1$
+    vi: định lý div-curl trong $H^1$
+  forms:
+    en: [div-curl theorem]
+    vi: [định lý div-curl]
+  home: N13/08-hardy-spaces/07-hhs-div-curl
+  prerequisites: [real-hardy-space]
   mathlib: none
 - id: weight-function
   term:

@@ -12,7 +12,7 @@ We want a function $\varphi$ that is $0$ for $t \le 0$ and not $0$ later. The sm
 $$ \varphi(t) = e^{-1/t^2} \ \text{ for } t > 0 , \qquad \varphi(t) = 0 \ \text{ for } t \le 0 $$ {#eq:pht-flat}
 does this. All its derivatives at $0$ are $0$ (@ex:tay-flat). Its derivatives for $t > 0$ are large, and the question is whether the series converges.
 
-::: lemma lem:pht-flat-derivatives (The derivatives of the flat function)
+::: lemma lem:pht-flat-derivatives (The derivatives of the flat function) {lean="none: Mathlib has no Cauchy estimates for the derivatives of exp(-1/t^2) of all orders in this form"}
 For all $k \ge 0$ and $t > 0$,
 $$ |\varphi^{(k)}(t)| \le k! \Big( \frac8t \Big)^k e^{-1/(2t^2)} \le k! \, 8^k \Big( \frac ke \Big)^{k/2} , $$ {#eq:pht-flat-bound}
 where the last factor is $1$ for $k = 0$.
@@ -26,7 +26,7 @@ So the real part of $\frac{1}{(1+w)^2}$ is at least $\frac12$, and the real part
 For the second one put $s = \frac1t$. The function $s^k e^{-s^2/2}$ on $s > 0$ has its maximum where $ks^{k-1} = s^{k+1}$, so at $s = \sqrt k$. The value there is $k^{k/2} e^{-k/2}$.
 :::
 
-::: theorem thm:pht-tychonoff (Tychonoff's example)
+::: theorem thm:pht-tychonoff (Tychonoff's example) {lean="none: needs the bounds for the derivatives of the flat function and a series of them, which Mathlib does not have"}
 Let $\varphi$ be the function @eq:pht-flat. The series @eq:pht-tychonoff converges for all $(x, t) \in \mathbb{R}^2$, and its sum $u$ has the following properties.
 
 1. $u$ has continuous partial derivatives of all orders on $\mathbb{R}^2$, and $u_t = u_{xx}$.

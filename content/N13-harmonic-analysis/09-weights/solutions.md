@@ -212,7 +212,7 @@ The double sum $\sum_{i,j} \frac{(w_i - w_j)^2}{w_i w_j}$ is $2 \big( \sum_i w_i
 ```lean
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic
 
 theorem one_le_mean_mul_mean_inv {ι : Type*} {s : Finset ι} (hs : s.Nonempty)
