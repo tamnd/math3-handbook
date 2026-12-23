@@ -114,4 +114,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to T14 p-adic Hodge Theory: Chapters 1 to 9, and Sections 10.7 and 10.8. T14 also needs T6 and T12.
 - The path to A21 Representations of p-adic Groups: Chapters 1 to 6.
 - Function fields: Chapters 1 to 8 and Chapter 10.
-- A course of one semester: Sections 1.1 to 1.8, 2.1 to 2.8, 3.1 to 3.6, 4.1 to 4.8, 5.1 to 5.7 and 6.1 to 6.5. Then come Sections 11.1 to 11.7 and 12.1 to 12.4. It also reads Chapter 11 for $\mathbb{Q}_p$ only, and it ends with the milestone.
+- A course of one semester in two halves. The first half is Sections 1.1 to 1.8, 2.1 to 2.8, 3.1 to 3.6, 4.1 to 4.8 and 5.1 to 5.7. Then come Sections 6.1 to 6.5, 11.1 to 11.7 and 12.1 to 12.4. It also reads Chapter 11 for $\mathbb{Q}_p$ only, and it ends with the milestone.

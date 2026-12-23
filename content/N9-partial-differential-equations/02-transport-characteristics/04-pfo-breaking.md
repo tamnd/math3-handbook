@@ -16,7 +16,7 @@ When do neighboring lines meet? The point at the time $t$ on the line from $\xi$
 $$ \Phi_t(\xi) = \xi + t F(\xi) , \qquad F = a \circ g . $$ {#eq:pfo-phi}
 As long as $\Phi_t'(\xi) = 1 + tF'(\xi) > 0$, the map $\Phi_t$ keeps the order of the points. The first time at which this fails for some $\xi$ is $-1/F'(\xi)$ with the most negative $F'(\xi)$.
 
-::: theorem thm:pfo-breaking (The time of breaking)
+::: theorem thm:pfo-breaking (The time of breaking) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation and no time of breaking"}
 Let $a, g \in C^1(\mathbb{R})$, let $F = a \circ g$, and let $m = \inf_{\xi \in \mathbb{R}} F'(\xi)$, where $m = -\infty$ is allowed. Let $T = \infty$ if $m \ge 0$, $T = -\frac1m$ if $-\infty < m < 0$, and $T = 0$ if $m = -\infty$.
 
 1. If $T > 0$, then @eq:pfo-conservation has exactly one solution $u$ of class $C^1$ on $\mathbb{R} \times [0, T)$. It satisfies $u(\Phi_t(\xi), t) = g(\xi)$ for all $\xi \in \mathbb{R}$ and $0 \le t < T$.

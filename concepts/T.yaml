@@ -2572,3 +2572,91 @@
   home: T5/03-hensels-lemma/07-lhen-henselian
   prerequisites: [local-ring, hensel-factorization]
   mathlib: HenselianLocalRing
+# T3 Analytic Number Theory, Chapter 4
+- id: principal-character
+  term:
+    en: principal character
+    vi: đặc trưng chính
+  forms:
+    en: [principal characters]
+    vi: [các đặc trưng chính]
+  home: T3/04-characters-l-functions/02-anch-characters
+  prerequisites: [dirichlet-character]
+- id: induced-dirichlet-character
+  term:
+    en: induced character modulo q
+    vi: đặc trưng cảm sinh modulo q
+  forms:
+    en: [induced characters modulo q]
+    vi: [các đặc trưng cảm sinh modulo q]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [dirichlet-character]
+  mathlib: DirichletCharacter.FactorsThrough
+- id: primitive-dirichlet-character
+  term:
+    en: primitive character
+    vi: đặc trưng nguyên thủy
+  forms:
+    en: [primitive characters]
+    vi: [các đặc trưng nguyên thủy]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [induced-dirichlet-character]
+  mathlib: DirichletCharacter.IsPrimitive
+- id: conductor-dirichlet-character
+  term:
+    en: conductor of a character
+    vi: dẫn tử của đặc trưng
+  forms:
+    en: [conductors of characters]
+    vi: [các dẫn tử của đặc trưng]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [primitive-dirichlet-character]
+  mathlib: DirichletCharacter.conductor
+- id: real-dirichlet-character
+  term:
+    en: real character
+    vi: đặc trưng thực
+  forms:
+    en: [real characters]
+    vi: [các đặc trưng thực]
+  home: T3/04-characters-l-functions/04-anch-real
+  prerequisites: [dirichlet-character]
+- id: gauss-sum-character
+  term:
+    en: Gauss sum of a character
+    vi: tổng Gauss của đặc trưng
+  forms:
+    en: [Gauss sums of characters]
+    vi: [các tổng Gauss của đặc trưng]
+  home: T3/04-characters-l-functions/05-anch-gauss-sums
+  prerequisites: [dirichlet-character, gauss-sum]
+  mathlib: gaussSum
+- id: polya-vinogradov-inequality
+  term:
+    en: Pólya-Vinogradov inequality
+    vi: bất đẳng thức Pólya-Vinogradov
+  forms:
+    en: [inequality of Pólya and Vinogradov]
+    vi: [bất đẳng thức của Pólya và Vinogradov]
+  home: T3/04-characters-l-functions/05-anch-gauss-sums
+  prerequisites: [primitive-dirichlet-character, gauss-sum-character]
+- id: hurwitz-zeta-function
+  term:
+    en: Hurwitz zeta function
+    vi: hàm zeta Hurwitz
+  forms:
+    en: [Hurwitz zeta functions]
+    vi: [các hàm zeta Hurwitz]
+  home: T3/04-characters-l-functions/06-anch-l-functions
+  prerequisites: [riemann-zeta-function]
+  mathlib: HurwitzZeta.hurwitzZeta
+- id: root-number-character
+  term:
+    en: root number of a character
+    vi: số gốc của đặc trưng
+  forms:
+    en: [root numbers of characters]
+    vi: [các số gốc của đặc trưng]
+  home: T3/04-characters-l-functions/07-anch-functional
+  prerequisites: [gauss-sum-character, primitive-dirichlet-character]
+  mathlib: DirichletCharacter.rootNumber

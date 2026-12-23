@@ -1,0 +1,43 @@
+---
+title: Two classes modulo 4
+---
+
+| $x$ | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ |
+|---|---|---|---|---|---|
+| primes $4k + 1$ up to $x$ | 11 | 80 | 609 | 4 783 | 39 175 |
+| primes $4k + 3$ up to $x$ | 13 | 87 | 619 | 4 808 | 39 322 |
+
+To compare the classes, define
+$$ \chi(n) = \begin{cases} 1 & \text{if } n = 4k + 1 , \\ -1 & \text{if } n = 4k + 3 , \\ 0 & \text{if } n \text{ is even.} \end{cases} $$
+Then $\sum_{p \le x} \chi(p)$ is the first number of the table minus the second one.
+
+## Why this function is good
+
+The function has the period $4$, and it is completely multiplicative: $\chi(mn) = \chi(m) \chi(n)$ for all $m$ and $n$. For example, a product of two numbers $4k + 3$ has the form $4k + 1$. So @thm:ands-euler-product applies, and for $s > 1$
+$$ L(s) = 1 - \frac{1}{3^s} + \frac{1}{5^s} - \frac{1}{7^s} + \cdots = \prod_{p = 4k + 1} \frac{1}{1 - p^{-s}} \prod_{p = 4k + 3} \frac{1}{1 + p^{-s}} . $$ {#eq:anch-l-four}
+For $|z| \le \frac12$ we have $|\log(1 - z) + z| \le |z|^2$, so
+$$ \log L(s) = \sum_{p = 4k + 1} \frac{1}{p^s} - \sum_{p = 4k + 3} \frac{1}{p^s} + r(s) , \qquad |r(s)| \le \sum_p \frac{1}{p^2} < 1 . $$ {#eq:anch-log-l-four}
+
+::: example ex:anch-two-classes (Both classes are infinite)
+Let $s$ decrease to $1$. The series in @eq:anch-l-four has alternating signs and decreasing terms, so $\frac23 = 1 - \frac13 < L(s) < 1$ for all $s > 1$. Hence $\log L(s)$ is bounded, and the difference of the two sums in @eq:anch-log-l-four is bounded too. But the sum of the two sums is $\sum_{p > 2} p^{-s}$. It tends to infinity, because $\sum_p \frac1p$ diverges. So both sums tend to infinity, and each class contains infinitely many primes.
+:::
+
+This is Dirichlet's proof for $q = 4$. Its one fact about $L$ is that near $s = 1$ it is not near $0$.
+
+## The same for another modulus
+
+Let $q = 5$. We look for functions $\chi$ with $\chi(mn) = \chi(m) \chi(n)$ and the period $5$ that are $0$ at $5$ and not $0$ at $1, 2, 3, 4$. Choose $\chi(2) = z$. Then $\chi(4) = z^2$. Since $8 = 5 + 3$, $\chi(3) = z^3$, and $16 = 15 + 1$ gives $\chi(1) = z^4$. But $\chi(1) = \chi(1)^2$, so $\chi(1) = 1$ and $z^4 = 1$. There are four choices, $z = 1, i, -1, -i$:
+
+| $n$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+|---|---|---|---|---|---|
+| $z = 1$ | $1$ | $1$ | $1$ | $1$ | $0$ |
+| $z = i$ | $1$ | $i$ | $-i$ | $-1$ | $0$ |
+| $z = -1$ | $1$ | $-1$ | $-1$ | $1$ | $0$ |
+| $z = -i$ | $1$ | $-i$ | $i$ | $-1$ | $0$ |
+
+Take the mean of the four rows with the weights $1, -i, -1, i$, the conjugates of the numbers $z$. At $n = 2$ the result is $\frac14(1 + 1 + 1 + 1) = 1$. At $n = 1$ it is $\frac14(1 - i - 1 + i) = 0$, and it is $0$ at $3$, $4$ and $5$ too. So the class of $2$ is a mean of multiplicative functions with complex values. How many such functions are there modulo $q$, and is each class a mean of them?
+
+::: check chk:anch-opening
+1. Find all functions of this kind modulo $3$.
+2. Which weights pick out the class of $4$ modulo $5$?
+:::

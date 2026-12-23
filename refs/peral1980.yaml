@@ -1,0 +1,12 @@
+key: peral1980
+type: article
+authors: [Juan C. Peral]
+title: L^p estimates for the wave equation
+journal: Journal of Functional Analysis
+volume: 36
+number: 1
+year: 1980
+pages: 114-145
+doi: 10.1016/0022-1236(80)90110-x
+open: false
+note: Finds the exponents p for which the solution of the wave equation at a fixed time is bounded in L^p by the initial data.

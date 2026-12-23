@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ Godunov"
 source: content/N9-partial-differential-equations/10-conservation-laws/09-pcs-godunov.md
-source_hash: "d1e7c22f"
+source_hash: "5c78fc4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ func (c Convex) Step(u []float64, mu float64) []float64 {
 }
 ```
 
-::: proposition prop:pcs-godunov (Các tính chất của lược đồ Godunov)
+::: proposition prop:pcs-godunov (Các tính chất của lược đồ Godunov) {lean="none: needs the monotonicity of the Godunov flux with the CFL condition and a total variation bound, a long computation not done here"}
 Cho $f$ lồi ngặt, cho $|U_j^0| \le B$ với mọi $j$, cho $M$ là số @eq:pcs-speed-bound, và cho $\frac\tau h M \le 1$.
 
 1. Lược đồ là đơn điệu: nếu $V_j^0$ là một bộ dữ kiện thứ hai với $|V_j^0| \le B$ và $U_j^0 \le V_j^0$ với mọi $j$, thì $U_j^k \le V_j^k$ với mọi $j$ và $k$. Đặc biệt, mọi giá trị đều nằm giữa $\inf_j U_j^0$ và $\sup_j U_j^0$.

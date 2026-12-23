@@ -1,7 +1,7 @@
 ---
 title: "Mặt cầu và hình cầu"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/04-psv-sphere.md
-source_hash: "7c1be546"
+source_hash: "b0854b61"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **hàm điều hòa cầu** bậc $l$ là thu hẹp lên $S$ của một �
 
 Vì $p(x) = r^l p(x/r)$ nên đa thức và thu hẹp của nó xác định lẫn nhau. Với $l = 2$, có năm hàm độc lập (@ex:plp-degree-two).
 
-::: proposition prop:psv-dimension (Số chiều, trị riêng, tính trực giao)
+::: proposition prop:psv-dimension (Số chiều, trị riêng, tính trực giao) {lean="none: Mathlib has no spaces of spherical harmonics with their dimension and the eigenvalue of the Laplacian on the sphere"}
 Cho $l \ge 0$ là một số nguyên, và đặt $\mathcal{P}_{-1} = \mathcal{P}_{-2} = 0$.
 
 1. Mỗi $p \in \mathcal{P}_l$ có đúng một cách viết $p = q + r^2 s$ với $q \in \mathcal{H}_l$ và $s \in \mathcal{P}_{l-2}$. Số chiều của $\mathcal{H}_l$ là $2l + 1$.
@@ -26,7 +26,7 @@ Cho $l \ge 0$ là một số nguyên, và đặt $\mathcal{P}_{-1} = \mathcal{P}
 
 @exr:psv-dimension yêu cầu chứng minh mệnh đề này.
 
-::: theorem thm:psv-spherical-harmonics (Tính đầy đủ trên mặt cầu)
+::: theorem thm:psv-spherical-harmonics (Tính đầy đủ trên mặt cầu) {lean="none: Mathlib has no completeness of spherical harmonics in L2 of the sphere"}
 1. Với mỗi hàm liên tục $g$ trên $S$ và mỗi $\varepsilon > 0$, có một tổng hữu hạn $Y$ các hàm điều hòa cầu với $|g - Y| < \varepsilon$ trên $S$.
 2. Với mỗi bậc $l = 0, 1, 2, \dots$, chọn một cơ sở trực chuẩn của các hàm điều hòa cầu bậc đó. Tất cả các hàm này gộp lại lập thành một hệ trực chuẩn đầy đủ của $L^2(S)$.
 :::
@@ -45,7 +45,7 @@ Những hàm điều hòa cầu nào chỉ phụ thuộc vào độ cao? Cho $c 
 $$ \Delta u = u_{rr} + \frac2r u_r + \frac{1}{r^2} \big( (1 - c^2) u_c \big)_c . $$ {#eq:psv-axial}
 Tích $u = r^l P(c)$ điều hòa khi và chỉ khi $\big( (1 - c^2) P' \big)' + l(l+1) P = 0$. Đây là phương trình Legendre @eq:frob-legendre với $\lambda = l(l+1)$. Nghiệm đa thức của nó có giá trị $1$ tại $c = 1$ là đa thức Legendre $P_l$ (@def:frob-legendre-poly).
 
-::: lemma lem:psv-legendre (Khai triển của thế vị)
+::: lemma lem:psv-legendre (Khai triển của thế vị) {lean="none: Mathlib has no Legendre polynomials as coefficients of the generating function of the potential"}
 Cho $y \in S$, $0 < r = |x| < 1$ và $c = \frac{x \cdot y}{r}$. Khi đó $|P_l(c)| \le 1$ với mọi $l$, và
 $$ \frac{1}{|x - y|} = \sum_{l=0}^\infty r^l P_l(c) , \qquad \frac{1 - r^2}{|x - y|^3} = \sum_{l=0}^\infty (2l + 1) \, r^l P_l(c) . $$ {#eq:psv-generating}
 Với $y$ cố định, hàm $r^l P_l(c)$ của $x$ là một đa thức trong $\mathcal{H}_l$.
@@ -67,7 +67,7 @@ Các hàm điều hòa cầu $P_l^{(m)}(x_3) \, \mathrm{Re} \, (x_1 + i x_2)^m$ 
 
 ## Chuỗi Laplace
 
-::: proposition prop:psv-laplace-series (Chuỗi Laplace)
+::: proposition prop:psv-laplace-series (Chuỗi Laplace) {lean="none: needs the completeness of spherical harmonics on the sphere, which Mathlib does not have"}
 Cho $g$ bị chặn và đo được trên $S$, và cho $u$ là tích phân Poisson @eq:pgn-poisson-general của nó trên hình cầu đơn vị. Khi đó
 $$ u(r\omega) = \sum_{l=0}^\infty r^l Y_l(\omega) , \qquad Y_l(\omega) = \frac{2l+1}{4\pi} \int_S P_l(\omega \cdot y) \, g(y) \, dS(y) \qquad (\omega \in S, \ r < 1) , $$ {#eq:psv-laplace-series}
 và sự hội tụ là đều khi $r \le \rho$, với mỗi $\rho < 1$. Ở đây $Y_l$ là hình chiếu trực giao của $g$ lên các hàm điều hòa cầu bậc $l$. Nếu $g(y) = G(y_3)$ chỉ phụ thuộc vào độ cao thì $Y_l(\omega) = a_l P_l(\omega_3)$ với $a_l = \frac{2l+1}{2} \int_{-1}^1 G P_l \, dt$.
