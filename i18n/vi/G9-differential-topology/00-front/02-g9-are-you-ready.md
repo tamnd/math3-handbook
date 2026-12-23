@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/G9-differential-topology/00-front/02-g9-are-you-ready.md
-source_hash: "0193a06b"
+source_hash: "1d4be14e"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ G4 Đa tạp và G5 Tôpô đại số. Bài có 15 câu hỏi. Hãy làm với một cây bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng một giờ. Đáp án ở cuối sách, trong @sec:g9-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần nó. Các câu 1 đến 4 cần từ Chương 1 trở đi, và các câu 5 và 9 từ Chương 2 trở đi. Các câu 8 và 13 cần cho Chương 4, và các câu 6 và 7 cho Chương 5. Các câu 11 và 12 cần cho Chương 6, câu 15 cho các Chương 7 và 9, câu 10 cho Chương 8, và câu 14 cho các Chương 8 và 10.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần nó. Các câu 1 đến 4 cần từ Chương 1 trở đi, và các câu 5, 7 và 9 từ Chương 2 trở đi. Các câu 6, 8, 12 và 13 cần từ Chương 4 trở đi, câu 14 từ Chương 5 trở đi, và câu 11 từ Chương 6 trở đi. Câu 15 cần cho các Chương 7 và 9, và câu 10 cho các Chương 8 và 11.
 
 Trong mọi câu hỏi, các đa tạp và các ánh xạ giữa chúng là trơn. Một đa tạp đóng là compact và không có biên.
 

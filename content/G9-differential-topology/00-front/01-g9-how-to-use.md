@@ -14,7 +14,7 @@ The eleven chapters of this book, with short titles, in bands for the four parts
 
 ## Why read it
 
-G4 Smooth Manifolds gave you the objects of this subject, and G5 Algebraic Topology gave you groups that tell spaces apart. This book asks how much the groups know. If two manifolds have the same homology and the same fundamental group, are they diffeomorphic? In dimension 2 the answer is yes for closed surfaces. In high dimensions a careful version of the question has a good answer, and the proof is long but it needs only tools that you can see at work on surfaces.
+G4 Manifolds gave you the objects of this subject, and G5 Algebraic Topology gave you groups that tell spaces apart. This book asks how much the groups know. If two manifolds have the same homology and the same fundamental group, are they diffeomorphic? In dimension 2 the answer is yes for closed surfaces. In high dimensions a careful version of the question has a good answer, and the proof is long but it needs only tools that you can see at work on surfaces.
 
 The first tool is general position. Two curves in space almost never meet, and two curves in the plane almost never touch without a crossing. Sard's theorem turns the words "almost never" into a proof. The second tool is the count of intersections, modulo 2 or with signs. The third is a function with simple critical points, which Marston Morse studied from 1925 on.
 
@@ -36,14 +36,14 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for graduate students who have finished G4 Smooth Manifolds and G5 Algebraic Topology. It is also for adults who learn on their own, with friends or in a study group. Four later books start from it directly: G18 Low-Dimensional Topology, G28 Surgery Theory, G29 Singularities and G36 Floer Theory.
+The book is for graduate students who have finished G4 Manifolds and G5 Algebraic Topology. It is also for adults who learn on their own, with friends or in a study group. Four later books start from it directly: G18 Low-Dimensional Topology, G28 Surgery Theory, G29 Singularities and G36 Floer Theory.
 
 You do not need characteristic classes, homotopy groups beyond the first, or the curvature of a Riemannian manifold. You need these parts of the two books.
 
 - From G4: Chapters 1 to 6 for manifolds, maps, embeddings, partitions of unity, flows and vector bundles. Read also Sections 7.1 to 7.4 for metrics and gradients, and Section 12.7 for the groups SU(2) and SO(3). Chapters 8 to 10 are for differential forms, orientation, Stokes's theorem, de Rham cohomology and the degree.
 - From G5: Chapters 1 to 11 for the fundamental group, covering spaces, CW complexes, homology, cohomology, the cup product and Poincaré duality. Read also Sections 12.1 to 12.4 on the Lefschetz number, for Chapter 4.
 
-You can leave out the Link sections of both books, Chapter 11 of G4 on foliations, and Sections 8.7 and 8.8 of G4. The closure of this book also holds A1 to A4, F1, F3, G1, N1 to N3, and the school volumes except S22. Take the test @sec:g9-are-you-ready first. It takes about an hour. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
+You can leave out the Link sections of both books, Chapter 11 of G4 on foliations, and Sections 8.7 and 8.8 of G4. From the Link section 4.8 of G4 read only the statement on triangulations. The closure of this book also holds A1 to A4, F1, F3, G1, N1 to N3, and the school volumes except S22. Take the test @sec:g9-are-you-ready first. It takes about an hour. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 
@@ -53,7 +53,7 @@ Each chapter has the same parts.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. A new idea is first seen in dimension 1 or 2, where a picture is a proof. Then come the definitions, the theorems and a case in a dimension that has no picture. A box with the name "Pitfall" names an error that is easy to make.
-5. Algorithms. The last section of each chapter gives algorithms with programs in the language Go. Examples are linking numbers from a drawing, the homology of a handle decomposition and the critical points of a function on a torus. The programs are in the folder `examples/G9` of the source of the book, with tests that check their numbers.
+5. Algorithms. A section near the end of each chapter gives algorithms with programs in the language Go. Examples are linking numbers from a drawing, the homology of a handle decomposition and the critical points of a function on a torus. The programs are in the folder `examples/G9` of the source of the book, with tests that check their numbers.
 6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has little differential topology so far. Each chapter ties its theorems to Mathlib where they are there, and says which ones are not. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
@@ -62,18 +62,20 @@ Each chapter has the same parts.
 
 Some theorems are stated without proof, because their proofs need a whole book of other tools. The signature theorem in Chapter 10 is one of them, and the classification of Kervaire and Milnor is another. The text marks each of them and says where to find its proof. Theorem titles say in which dimensions the theorem holds.
 
+Four chapters end with a section whose title starts with "Link". It shows where the chapter meets a later book. No other section uses it, and @fig:g9-chapter-graph leaves it out.
+
 ## How to read
 
 Proofs are the main content of this book. Read each proof with a pencil, and draw the case of a curve in a surface beside it. Many proofs here move something. For each of them, write down three things: what moves, which family of motions is used, and what stays fixed. A proof by general position is wrong most often at the third point.
 
-Do not trust a picture of dimension 2 too far. In a surface, two curves that cross twice with opposite signs can often be pulled apart. The same step in dimension 4 can fail, and in dimension 5 and more it works again when the submanifolds have codimension at least 3. The reason is a disc: a disc in general position does not meet itself when the dimension is at least 5. Ask at each step which dimension it needs.
+Do not trust a picture of dimension 2 too far. In a surface, two curves that cross twice with opposite signs can often be pulled apart. The same step in dimension 4 can fail. In a simply connected manifold of dimension 6 or more it works again when both submanifolds have codimension at least 3. The reason is a disc: a disc in general position does not meet itself when the dimension is at least 5. Ask at each step which dimension it needs.
 
 Three words sound alike in daily speech, and this book never mixes them. Two maps are homotopic when one can be deformed to the other through continuous maps. Two embeddings are isotopic when a smooth family of embeddings joins them. Two manifolds are diffeomorphic when a smooth map with a smooth inverse joins them. A circle in space with a knot in it is homotopic to a round circle, but it is not isotopic to it, although both are diffeomorphic to $S^1$.
 
 A few examples come back in many chapters. Test each new definition and each theorem on them.
 
 - The torus that stands on a table, with the height as a function. It has four critical points.
-- The projective plane, where a line meets each small push of itself in an odd number of points.
+- The projective plane, where a line meets each small push of itself in an odd number of points, if the two are transverse.
 - The complex projective plane $\mathbb{C}P^2$, where two lines meet once and always with the sign $+1$.
 - The Hopf link, two circles in $S^3$ with linking number $1$ or $-1$, and the Hopf map $S^3 \to S^2$, whose fibres are such circles.
 - The lens spaces, two solid tori that are glued along their boundaries.
@@ -88,7 +90,7 @@ $M$, $N$ and $P$ are smooth manifolds without boundary, of dimensions $m$, $n$ a
 
 The sign $f \pitchfork Z$ says that $f$ is transverse to $Z$, as in G4. $I_2(f, Z)$ is the intersection number modulo 2, and $I(f, Z)$ is the one with signs. For two submanifolds the text also writes $S \cdot T$. $\deg_2$ and $\deg$ are the two degrees, $\operatorname{ind}_p(v)$ is the index of the zero $p$ of the vector field $v$, and $\operatorname{lk}(K, L)$ is a linking number. $\nu(Z)$ is the normal bundle of $Z$ in the manifold around it.
 
-From Chapter 6 on, $f$ is most often a Morse function. $\lambda$ is the index of a critical point and is used for nothing else, and $c_\lambda$ is the number of critical points of index $\lambda$. $\xi$ is a gradient-like field, and $M_a$ is the set of the points with $f \leq a$. $D^k$ is the closed unit disc of $\mathbb{R}^k$, with the boundary $S^{k-1}$. A handle of index $\lambda$ is the product $D^\lambda \times D^{n-\lambda}$. A cobordism is written $(W; V, V')$, and there $n$ is the dimension of $W$.
+From Chapter 6 on, $f$ is most often a Morse function. $\lambda$ is always an index, of a critical point or of a handle, and $c_\lambda$ is the number of critical points of index $\lambda$. $\xi$ is a gradient-like field, and $M_a$ is the set of the points with $f \leq a$. $D^k$ is the closed unit disc of $\mathbb{R}^k$, with the boundary $S^{k-1}$. A handle of index $\lambda$ is the product $D^\lambda \times D^{n-\lambda}$. A cobordism is written $(W; V, V')$, and there $n$ is the dimension of $W$.
 
 $M \mathbin{\#} N$ is the connected sum, and $-M$ is $M$ with the other orientation. $\mathfrak{N}_n$ and $\Omega_n$ are the cobordism groups without and with orientation. $\sigma(M)$ is the signature of a closed oriented manifold whose dimension is a multiple of 4. $\Theta_n$ is the group of homotopy spheres of dimension $n$. In Chapter 11, $J^r(M, N)$ is the space of jets of order $r$, and $\mathcal{R}$ is a differential relation.
 
@@ -98,7 +100,7 @@ Two rules fix all signs. The boundary of an oriented manifold has the outward ve
 
 Part I, Chapters 1 and 2, is about general position. Chapter 1 proves Sard's theorem for maps with only finitely many derivatives, shows that the number of derivatives in it cannot be lowered, and embeds every manifold in a Euclidean space. Chapter 2 moves maps until they are transverse, also at a boundary and also while a part stays fixed.
 
-Part II, Chapters 3 and 4, counts intersections. Chapter 3 counts modulo 2. It shows that a closed hypersurface cuts space in two parts, and that two bounded sets in the plane can be halved by one line. Chapter 4 counts with signs. It proves that the degree classifies the maps to a sphere of the same dimension, and that the indices of a vector field add up to the Euler characteristic.
+Part II, Chapters 3 and 4, counts intersections. Chapter 3 counts modulo 2. It shows that a closed connected hypersurface cuts space into two parts, and that two bounded sets in the plane can be halved by one line. Chapter 4 counts with signs. It proves that the degree classifies the maps to a sphere of the same dimension, and that the indices of a vector field add up to the Euler characteristic.
 
 Part III, Chapters 5 to 8, takes manifolds apart. Chapter 5 studies the neighbourhood of a submanifold, and it makes gluing and the connected sum precise. Chapter 6 reads the homotopy type of a manifold from a function. Chapter 7 makes the cells of Chapter 6 thick, and finds a second classification of the closed surfaces. Chapter 8 calls two manifolds equal when together they bound a third, and turns this relation into groups.
 

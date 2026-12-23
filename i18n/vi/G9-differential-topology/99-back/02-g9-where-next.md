@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G9-differential-topology/99-back/02-g9-where-next.md
-source_hash: "cc591685"
+source_hash: "b526bdb4"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể đưa các ánh xạ về vị trí tổng quát, đếm các giao điểm có dấu, đọc một đa tạp từ một hàm và cắt nó thành các quai. Bạn đã chứng minh rằng hai quai triệt tiêu nhau khi một con số bằng $1$ hoặc $-1$ và đa tạp có đủ chỗ. Từ đó có một chứng minh rằng một đa tạp là một mặt cầu, và cả những đa tạp là mặt cầu đối với tôpô mà không phải đối với giải tích. Nhiều con đường bắt đầu từ đây, và phần lớn các cuốn sách dưới đây cũng cần những cuốn khác.
+Giờ bạn có thể đưa các ánh xạ về vị trí tổng quát, đếm các giao điểm có dấu, đọc một đa tạp từ một hàm và cắt nó thành các quai. Bạn đã chứng minh rằng hai quai triệt tiêu nhau khi một con số bằng $1$ hoặc $-1$ và đa tạp đơn liên và có đủ chỗ. Từ đó có một chứng minh rằng một đa tạp là một mặt cầu, và cả những đa tạp là mặt cầu đối với tôpô mà không phải đối với giải tích. Nhiều con đường bắt đầu từ đây, và phần lớn các cuốn sách dưới đây cũng cần những cuốn khác.
 
 ## G10 Lý thuyết đồng luân
 
@@ -18,11 +18,11 @@ Các Chương 8 và 10 đã công nhận một số mệnh đề không chứng 
 
 ## G18 Tôpô chiều thấp
 
-Mẹo của Whitney cần số chiều 5, nên các phương pháp của Chương 9 nói được ít trong các số chiều 3 và 4. G18 là về hai số chiều này. Nó bắt đầu từ các phân tích Heegaard và các móc nối có khung của Mục 7.8, và từ các số móc nối của Mục 4.8. Cột mốc của nó là định lý cứng của Mostow cho các đa tạp hyperbol đóng 3 chiều. Trong số chiều 4, câu hỏi chính của Chương 10 vẫn còn mở: không ai biết $S^4$ có một cấu trúc trơn thứ hai hay không. G18 cần thêm G17 Lý thuyết nhóm hình học.
+Mẹo của Whitney cần số chiều 5, nên các phương pháp của Chương 9 nói được ít trong các số chiều 3 và 4. G18 là về hai số chiều này. Nó bắt đầu từ các phân tích Heegaard và các móc nối có khung của Mục 7.8, và từ các số móc nối của Mục 4.8. Cột mốc của nó là định lý cứng của Mostow cho các đa tạp hyperbolic đóng 3 chiều. Trong số chiều 4, câu hỏi chính của Chương 10 vẫn còn mở: năm 2026 chưa ai biết $S^4$ có một cấu trúc trơn thứ hai hay không. G18 cần thêm G17 Lý thuyết nhóm hình học.
 
 ## G28 Lý thuyết phẫu thuật
 
-Định lý h-đối bờ so sánh hai đa tạp khi đã có một đối bờ thuộc loại thích hợp. G28 hỏi khi nào có một đối bờ như vậy. Nó dùng các phép phẫu thuật của Mục 8.3 để cải thiện một ánh xạ giữa các đa tạp cho đến khi ánh xạ đó là một tương đương đồng luân, và nó tìm ra một vật cản trong một nhóm chỉ phụ thuộc vào nhóm cơ bản. Nó cũng chứng minh những gì Mục 10.7 phát biểu về các nhóm $\Theta_n$. Cột mốc của nó là dãy khớp phẫu thuật. G28 cần G10 và G11.
+Định lý h-đối bờ so sánh hai đa tạp khi đã có một đối bờ thuộc loại thích hợp. G28 hỏi khi nào có một đối bờ như vậy. Nó dùng các phép phẫu thuật của Mục 8.3 để cải thiện một ánh xạ giữa các đa tạp cho đến khi ánh xạ đó là một tương đương đồng luân, và nó tìm ra một vật cản trong một nhóm chỉ phụ thuộc vào số chiều, nhóm cơ bản và định hướng. Nó cũng chứng minh những gì Mục 10.7 phát biểu về các nhóm $\Theta_n$. Cột mốc của nó là dãy khớp phẫu thuật. G28 cần G10 và G11.
 
 ## G29 Kỳ dị
 
@@ -30,7 +30,7 @@ Một hàm Morse có các điểm tới hạn đơn giản nhất. Các jet củ
 
 ## G36 Lý thuyết Floer
 
-Chương 6 đã biến các điểm tới hạn của một hàm thành các bất đẳng thức, và Chương 7 đã biến các đường dòng giữa chúng thành một phức xích. Floer làm điều tương tự cho một hàm trên một không gian các vòng, có số chiều vô hạn và mọi chỉ số đều vô hạn. Kết quả đếm các quỹ đạo tuần hoàn của một hệ cơ học. Cột mốc của G36 là định lý của Floer về các điểm bất động của các vi phôi Hamilton. Nó cần G16 Hình học symplectic và N11 Phương trình eliptic.
+Chương 6 đã biến các điểm tới hạn của một hàm thành các bất đẳng thức, và Chương 7 đã dựng một phức xích từ cách các quai gặp nhau. Ánh xạ biên của nó cũng có thể tìm được bằng cách đếm các đường dòng giữa các điểm tới hạn. Floer làm điều tương tự cho một hàm trên một không gian các vòng, có số chiều vô hạn và mọi chỉ số đều vô hạn. Kết quả đếm các quỹ đạo tuần hoàn của một hệ cơ học. Cột mốc của G36 là định lý của Floer về các điểm bất động của các vi phôi Hamilton. Nó cần G16 Hình học symplectic và N11 Phương trình eliptic.
 
 ## G20 Dòng hình học
 

@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now move maps into general position, count intersections with signs, read a manifold from a function and cut it into handles. You have proved that two handles cancel when one number is $1$ or $-1$ and the manifold has enough room. From this came a proof that a manifold is a sphere, and also manifolds that are spheres for topology and not for calculus. Several roads start here, and most of the books below need other books as well.
+You can now move maps into general position, count intersections with signs, read a manifold from a function and cut it into handles. You have proved that two handles cancel when one number is $1$ or $-1$ and the manifold is simply connected and has enough room. From this came a proof that a manifold is a sphere, and also manifolds that are spheres for topology and not for calculus. Several roads start here, and most of the books below need other books as well.
 
 ## G10 Homotopy Theory
 
@@ -14,11 +14,11 @@ Chapters 8 and 10 took some statements on trust: the Pontryagin classes, the sig
 
 ## G18 Low-Dimensional Topology
 
-The trick of Whitney needs dimension 5, so the methods of Chapter 9 say little in dimensions 3 and 4. G18 is about these two dimensions. It starts from the Heegaard splittings and the framed links of Section 7.8, and from the linking numbers of Section 4.8. Its milestone is the rigidity theorem of Mostow for closed hyperbolic 3-manifolds. In dimension 4 the main question of Chapter 10 is open: nobody knows whether $S^4$ has a second smooth structure. G18 needs G17 Geometric Group Theory as well.
+The trick of Whitney needs dimension 5, so the methods of Chapter 9 say little in dimensions 3 and 4. G18 is about these two dimensions. It starts from the Heegaard splittings and the framed links of Section 7.8, and from the linking numbers of Section 4.8. Its milestone is the rigidity theorem of Mostow for closed hyperbolic 3-manifolds. In dimension 4 the main question of Chapter 10 is open: in 2026 nobody knows whether $S^4$ has a second smooth structure. G18 needs G17 Geometric Group Theory as well.
 
 ## G28 Surgery Theory
 
-The h-cobordism theorem compares two manifolds when a cobordism of the right kind is there. G28 asks when one exists. It uses the surgeries of Section 8.3 to improve a map between manifolds until it is a homotopy equivalence, and it finds an obstruction in a group that depends only on the fundamental group. It also proves what Section 10.7 states on the groups $\Theta_n$. Its milestone is the surgery exact sequence. G28 needs G10 and G11.
+The h-cobordism theorem compares two manifolds when a cobordism of the right kind is there. G28 asks when one exists. It uses the surgeries of Section 8.3 to improve a map between manifolds until it is a homotopy equivalence, and it finds an obstruction in a group that depends only on the dimension, the fundamental group and the orientation. It also proves what Section 10.7 states on the groups $\Theta_n$. Its milestone is the surgery exact sequence. G28 needs G10 and G11.
 
 ## G29 Singularities
 
@@ -26,7 +26,7 @@ A Morse function has the simplest critical points. The jets of Section 2.7 can s
 
 ## G36 Floer Theory
 
-Chapter 6 turned the critical points of a function into inequalities, and Chapter 7 turned the flow lines between them into a chain complex. Floer did the same for a function on a space of loops, which has infinite dimension and where each index is infinite. The result counts the periodic orbits of a mechanical system. The milestone of G36 is Floer's theorem on the fixed points of Hamiltonian diffeomorphisms. It needs G16 Symplectic Geometry and N11 Elliptic Equations.
+Chapter 6 turned the critical points of a function into inequalities, and Chapter 7 built a chain complex from the way the handles meet. Its boundary map can also be found by counting the flow lines between critical points. Floer did the same for a function on a space of loops, which has infinite dimension and where each index is infinite. The result counts the periodic orbits of a mechanical system. The milestone of G36 is Floer's theorem on the fixed points of Hamiltonian diffeomorphisms. It needs G16 Symplectic Geometry and N11 Elliptic Equations.
 
 ## G20 Geometric Flows
 

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G9-differential-topology/00-front/01-g9-how-to-use.md
-source_hash: "9a1baee9"
+source_hash: "4b4d3a68"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bạn không cần các lớp đặc trưng, các nhóm đồng luân ngoài nh�
 - Từ G4: các Chương 1 đến 6 cho đa tạp, ánh xạ, phép nhúng, phân hoạch đơn vị, dòng và phân thớ vectơ. Hãy đọc cả các Mục 7.1 đến 7.4 cho mêtric và gradient, và Mục 12.7 cho các nhóm SU(2) và SO(3). Các Chương 8 đến 10 là cho dạng vi phân, định hướng, định lý Stokes, đối đồng điều de Rham và bậc.
 - Từ G5: các Chương 1 đến 11 cho nhóm cơ bản, không gian phủ, phức CW, đồng điều, đối đồng điều, tích cup và đối ngẫu Poincaré. Hãy đọc cả các Mục 12.1 đến 12.4 về số Lefschetz, cho Chương 4.
 
-Bạn có thể bỏ qua các mục Liên kết của cả hai cuốn, Chương 11 của G4 về các phân lá, và các Mục 8.7 và 8.8 của G4. Bao đóng của cuốn sách này cũng chứa A1 đến A4, F1, F3, G1, N1 đến N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g9-are-you-ready trước. Bài mất khoảng một giờ. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn có thể bỏ qua các mục Liên kết của cả hai cuốn, Chương 11 của G4 về các phân lá, và các Mục 8.7 và 8.8 của G4. Từ mục Liên kết 4.8 của G4, chỉ cần đọc mệnh đề về phép tam giác hóa. Bao đóng của cuốn sách này cũng chứa A1 đến A4, F1, F3, G1, N1 đến N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g9-are-you-ready trước. Bài mất khoảng một giờ. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -57,7 +57,7 @@ Mỗi chương có cùng các phần.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng mới được thấy lần đầu trong số chiều 1 hoặc 2, nơi một hình vẽ là một chứng minh. Sau đó là các định nghĩa, các định lý và một trường hợp trong một số chiều không vẽ được hình. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
-5. Thuật toán. Mục cuối của mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là các số móc nối từ một hình vẽ, đồng điều của một phân tích quai và các điểm tới hạn của một hàm trên một mặt xuyến. Các chương trình nằm trong thư mục `examples/G9` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng.
+5. Thuật toán. Một mục gần cuối mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là các số móc nối từ một hình vẽ, đồng điều của một phân tích quai và các điểm tới hạn của một hàm trên một mặt xuyến. Các chương trình nằm trong thư mục `examples/G9` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng.
 6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó cho đến nay có ít tôpô vi phân. Mỗi chương nối các định lý của nó với Mathlib khi chúng có ở đó, và nói định lý nào không có. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
@@ -66,18 +66,20 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách về các công cụ khác. Định lý ký số trong Chương 10 là một định lý như vậy, và sự phân loại của Kervaire và Milnor là một định lý khác. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Tên của các định lý nói định lý đúng trong những số chiều nào.
 
+Bốn chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục này cho thấy chỗ chương đó gặp một cuốn sách về sau. Không mục nào khác dùng nó, và @fig:g9-chapter-graph không vẽ nó.
+
 ## Cách đọc
 
 Chứng minh là nội dung chính của cuốn sách này. Hãy đọc mỗi chứng minh với một cây bút chì, và vẽ bên cạnh nó trường hợp của một đường cong trong một mặt. Nhiều chứng minh ở đây dịch chuyển một thứ gì đó. Với mỗi chứng minh như vậy, hãy viết ra ba điều: cái gì di chuyển, họ chuyển động nào được dùng, và cái gì đứng yên. Một chứng minh bằng vị trí tổng quát thường sai nhất ở điều thứ ba.
 
-Đừng quá tin một hình vẽ 2 chiều. Trong một mặt, hai đường cong cắt nhau hai lần với hai dấu trái ngược thường có thể được kéo rời ra. Cùng bước đó trong số chiều 4 có thể thất bại, và từ số chiều 5 trở lên nó lại làm được khi các đa tạp con có đối chiều ít nhất 3. Lý do là một cái đĩa: một đĩa ở vị trí tổng quát không tự cắt khi số chiều ít nhất là 5. Ở mỗi bước, hãy hỏi nó cần số chiều nào.
+Đừng quá tin một hình vẽ 2 chiều. Trong một mặt, hai đường cong cắt nhau hai lần với hai dấu trái ngược thường có thể được kéo rời ra. Cùng bước đó trong số chiều 4 có thể thất bại. Trong một đa tạp đơn liên có số chiều từ 6 trở lên, nó lại làm được khi cả hai đa tạp con có đối chiều ít nhất 3. Lý do là một cái đĩa: một đĩa ở vị trí tổng quát không tự cắt khi số chiều ít nhất là 5. Ở mỗi bước, hãy hỏi nó cần số chiều nào.
 
 Ba từ nghe giống nhau trong lời nói hằng ngày, và cuốn sách này không bao giờ lẫn chúng. Hai ánh xạ đồng luân khi có thể biến dạng ánh xạ này thành ánh xạ kia qua các ánh xạ liên tục. Hai phép nhúng đẳng luân khi có một họ trơn các phép nhúng nối chúng. Hai đa tạp vi phôi khi có một ánh xạ trơn với nghịch đảo trơn nối chúng. Một đường tròn thắt nút trong không gian đồng luân với một đường tròn bình thường, nhưng không đẳng luân với nó, mặc dù cả hai đều vi phôi với $S^1$.
 
 Một vài ví dụ trở lại trong nhiều chương. Hãy thử mỗi định nghĩa mới và mỗi định lý trên chúng.
 
 - Mặt xuyến đứng trên bàn, với độ cao là hàm số. Nó có bốn điểm tới hạn.
-- Mặt phẳng xạ ảnh, nơi một đường thẳng gặp mỗi bản dịch nhỏ của chính nó tại một số lẻ điểm.
+- Mặt phẳng xạ ảnh, nơi một đường thẳng gặp mỗi bản dịch nhỏ của chính nó tại một số lẻ điểm, nếu hai đường hoành với nhau.
 - Mặt phẳng xạ ảnh phức $\mathbb{C}P^2$, nơi hai đường thẳng gặp nhau một lần và luôn với dấu $+1$.
 - Móc nối Hopf, hai đường tròn trong $S^3$ với số móc nối $1$ hoặc $-1$, và ánh xạ Hopf $S^3 \to S^2$, có các thớ là những đường tròn như vậy.
 - Các không gian thấu kính, là hai khối xuyến đặc được dán theo biên của chúng.
@@ -92,7 +94,7 @@ $M$, $N$ và $P$ là các đa tạp trơn không có biên, có số chiều $m$
 
 Dấu $f \pitchfork Z$ nói rằng $f$ hoành với $Z$, như trong G4. $I_2(f, Z)$ là số giao modulo 2, và $I(f, Z)$ là số giao có dấu. Với hai đa tạp con, văn bản cũng viết $S \cdot T$. $\deg_2$ và $\deg$ là hai loại bậc, $\operatorname{ind}_p(v)$ là chỉ số của không điểm $p$ của trường vectơ $v$, và $\operatorname{lk}(K, L)$ là một số móc nối. $\nu(Z)$ là phân thớ pháp của $Z$ trong đa tạp bao quanh nó.
 
-Từ Chương 6 trở đi, $f$ thường là một hàm Morse. $\lambda$ là chỉ số của một điểm tới hạn và không dùng cho gì khác, và $c_\lambda$ là số các điểm tới hạn có chỉ số $\lambda$. $\xi$ là một trường kiểu gradient, và $M_a$ là tập các điểm có $f \leq a$. $D^k$ là đĩa đơn vị đóng của $\mathbb{R}^k$, có biên $S^{k-1}$. Một quai có chỉ số $\lambda$ là tích $D^\lambda \times D^{n-\lambda}$. Một đối bờ được viết là $(W; V, V')$, và ở đó $n$ là số chiều của $W$.
+Từ Chương 6 trở đi, $f$ thường là một hàm Morse. $\lambda$ luôn là một chỉ số, của một điểm tới hạn hay của một quai, và $c_\lambda$ là số các điểm tới hạn có chỉ số $\lambda$. $\xi$ là một trường kiểu gradient, và $M_a$ là tập các điểm có $f \leq a$. $D^k$ là đĩa đơn vị đóng của $\mathbb{R}^k$, có biên $S^{k-1}$. Một quai có chỉ số $\lambda$ là tích $D^\lambda \times D^{n-\lambda}$. Một đối bờ được viết là $(W; V, V')$, và ở đó $n$ là số chiều của $W$.
 
 $M \mathbin{\#} N$ là tổng liên thông, và $-M$ là $M$ với định hướng ngược lại. $\mathfrak{N}_n$ và $\Omega_n$ là các nhóm đối bờ không có và có định hướng. $\sigma(M)$ là ký số của một đa tạp đóng định hướng có số chiều là một bội của 4. $\Theta_n$ là nhóm các mặt cầu đồng luân $n$ chiều. Trong Chương 11, $J^r(M, N)$ là không gian các jet cấp $r$, và $\mathcal{R}$ là một quan hệ vi phân.
 
@@ -102,7 +104,7 @@ Hai quy tắc ấn định mọi dấu. Biên của một đa tạp định hư�
 
 Phần I, các Chương 1 và 2, là về vị trí tổng quát. Chương 1 chứng minh định lý Sard cho các ánh xạ chỉ có hữu hạn đạo hàm, cho thấy số đạo hàm trong đó không thể giảm, và nhúng mọi đa tạp vào một không gian Euclid. Chương 2 dịch các ánh xạ cho đến khi chúng hoành, cả tại một biên và cả khi một phần đứng yên.
 
-Phần II, các Chương 3 và 4, đếm các giao điểm. Chương 3 đếm modulo 2. Nó cho thấy một siêu mặt đóng cắt không gian thành hai phần, và một đường thẳng có thể chia đôi cùng lúc hai tập bị chặn trong mặt phẳng. Chương 4 đếm có dấu. Nó chứng minh rằng bậc phân loại các ánh xạ đến một mặt cầu cùng số chiều, và các chỉ số của một trường vectơ có tổng bằng đặc trưng Euler.
+Phần II, các Chương 3 và 4, đếm các giao điểm. Chương 3 đếm modulo 2. Nó cho thấy một siêu mặt đóng liên thông cắt không gian thành hai phần, và một đường thẳng có thể chia đôi cùng lúc hai tập bị chặn trong mặt phẳng. Chương 4 đếm có dấu. Nó chứng minh rằng bậc phân loại các ánh xạ đến một mặt cầu cùng số chiều, và các chỉ số của một trường vectơ có tổng bằng đặc trưng Euler.
 
 Phần III, các Chương 5 đến 8, tháo rời các đa tạp. Chương 5 nghiên cứu lân cận của một đa tạp con, và làm cho phép dán và tổng liên thông trở nên chính xác. Chương 6 đọc kiểu đồng luân của một đa tạp từ một hàm. Chương 7 làm dày các ô của Chương 6, và tìm ra một phân loại thứ hai của các mặt đóng. Chương 8 gọi hai đa tạp là bằng nhau khi chúng cùng nhau làm biên của một đa tạp thứ ba, và biến quan hệ này thành các nhóm.
 

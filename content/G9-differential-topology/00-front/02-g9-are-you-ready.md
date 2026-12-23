@@ -2,9 +2,9 @@
 title: Are you ready?
 ---
 
-This test checks the skills that this book uses from G4 Smooth Manifolds and G5 Algebraic Topology. It has 15 questions. Do them with a pencil and no computer. Most people need about an hour. The answers are at the back of the book, in @sec:g9-answers, and each answer names the section that teaches the skill.
+This test checks the skills that this book uses from G4 Manifolds and G5 Algebraic Topology. It has 15 questions. Do them with a pencil and no computer. Most people need about an hour. The answers are at the back of the book, in @sec:g9-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 4 are needed from Chapter 1 on, and Questions 5 and 9 from Chapter 2 on. Questions 8 and 13 are needed for Chapter 4, and Questions 6 and 7 for Chapter 5. Questions 11 and 12 are needed for Chapter 6, Question 15 for Chapters 7 and 9, Question 10 for Chapter 8, and Question 14 for Chapters 8 and 10.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 4 are needed from Chapter 1 on, and Questions 5, 7 and 9 from Chapter 2 on. Questions 6, 8, 12 and 13 are needed from Chapter 4 on, Question 14 from Chapter 5 on, and Question 11 from Chapter 6 on. Question 15 is needed for Chapters 7 and 9, and Question 10 for Chapters 8 and 11.
 
 In all questions, manifolds and the maps between them are smooth. A closed manifold is compact and has no boundary.
 
