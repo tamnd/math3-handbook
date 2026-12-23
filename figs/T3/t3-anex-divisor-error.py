@@ -33,13 +33,15 @@ ALT = ("A graph for x from 0 to 100000 with a dense jagged band round the axis. 
 
 @figure("t3-anex-divisor-error", size=(FULL, 2.5), aspect="auto", alt=ALT)
 def error(c):
-    c.axes(0, N, -90, 90, xlabel="x", ylabel=r"\Delta(x)", xticks=[25000, 50000, 75000, 100000], yticks=[-80, -40, 40, 80],
-           over=3000, zero="0", bare=("x25000", "x50000", "x75000", "x100000"))
-    for x in (25000, 50000, 75000, 100000):
-        c.label((x, -90), str(x), pos="below", size="footnotesize")
-    c.curve(PTS, color="series1", width=0.4)
+    # the unit of the x axis is 1000, so that both axes go past their range by the same `over`
+    ticks = [25, 50, 75, 100]
+    c.axes(0, N / 1000, -90, 90, xlabel="x", ylabel=r"\Delta(x)", xticks=ticks, yticks=[-80, -40, 40, 80], over=5, zero="0",
+           bare=[f"x{k}" for k in ticks])
+    for k in ticks:
+        c.label((k, -90), str(1000 * k), pos="below", size="footnotesize")
+    c.curve([(x / 1000, y) for x, y in PTS], color="series1", width=0.4)
     for s in (-1, 1):
-        c.curve([(x, s * x ** (1 / 3)) for x in X], color="series2", width=1.0, dash="dashed")
-        c.curve([(x, s * x ** 0.25) for x in X], color="series3", width=1.0)
-    c.label((29000, 80), "x^{1/3}", pos="center", size="footnotesize", color="series2")
-    c.label((N, 18), "x^{1/4}", pos="center", size="footnotesize", color="series3")
+        c.curve([(x / 1000, s * x ** (1 / 3)) for x in X], color="series2", width=1.0, dash="dashed")
+        c.curve([(x / 1000, s * x ** 0.25) for x in X], color="series3", width=1.0)
+    c.label((101, 46), "x^{1/3}", pos="right", size="footnotesize", color="series2")
+    c.label((101, 20), "x^{1/4}", pos="right", size="footnotesize", color="series3")
