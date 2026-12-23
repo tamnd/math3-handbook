@@ -6,7 +6,7 @@ If a group has no invariant measure, then something must prevent it. Tarski prov
 
 ## A marriage lemma
 
-Let $X$ and $Y$ be sets, and let each $x \in X$ have a set $N(x) \subseteq Y$ of neighbours. For $K \subseteq X$ let $N(K)$ be the union of the sets $N(x)$ with $x \in K$. If each $x$ wants two neighbours for itself, then $|N(K)| \geq 2|K|$ is necessary for each finite $K$. The lemma says that it is also sufficient.
+Let $X$ and $Y$ be sets, and let each $x \in X$ have a set $N(x) \subseteq Y$ of neighbours. For $K \subseteq X$ let $N(K)$ be the union of the sets $N(x)$ with $x \in K$. If each $x$ wants two neighbours for itself, then $|N(K)| \geq 2|K|$ is necessary for each finite $K$. The lemma says that it is also sufficient, as in @fig:amen-marriage.
 
 ::: lemma lem:amen-marriage (Two partners for each)
 Let all sets $N(x)$ be finite, and let $|N(K)| \geq 2|K|$ for each finite $K \subseteq X$. Then there are injective maps $\alpha, \beta \colon X \to Y$ with disjoint images and with $\alpha(x), \beta(x) \in N(x)$ for all $x$.
