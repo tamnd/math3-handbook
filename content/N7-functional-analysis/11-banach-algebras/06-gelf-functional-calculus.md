@@ -16,6 +16,9 @@ Let $B$ be a closed subalgebra of $B(H)$ that contains $I$ and contains $T^*$ wi
 Let first $b$ be self-adjoint. $B$ is a C*-algebra, so the spectrum of $b$ in $B$ is real, by @prop:gelf-self-adjoint-real. So the points $z_n = i / n$ have inverses $(z_n - b)^{-1}$ in $B$. As $n \to \infty$, these tend to $(-b)^{-1}$ in $B(H)$, by part 3 of @prop:gelf-units-open. $B$ is closed, so $(-b)^{-1} \in B$, and $b^{-1} \in B$. For a general $b$, the operator $b^* b$ is self-adjoint and has an inverse in $B(H)$, so $(b^* b)^{-1} \in B$. Then $b^{-1} = (b^* b)^{-1} b^* \in B$.
 :::
 
+::: lean lem:gelf-permanence
+:::
+
 ## The theorem
 
 ::: theorem thm:gelf-functional-calculus (Continuous functional calculus)
@@ -32,6 +35,9 @@ Put $f(T) = \Gamma^{-1}(f \circ \Phi)$. The map $f \mapsto f \circ \Phi$ is a bi
 Two maps with these properties agree on each polynomial $p$ in $z$ and $\overline{z}$. These polynomials form a self-adjoint subalgebra of $C(\sigma(T))$ that contains the constants and separates points, since it contains $u$. By @lem:gelf-complex-sw they are dense. Both maps keep norms, so they agree on $C(\sigma(T))$.
 :::
 
+::: lean thm:gelf-functional-calculus
+:::
+
 The map $f \mapsto f(T)$ is the **continuous functional calculus** of $T$. For a polynomial $p$ in $z$ only, $p(T)$ is the operator of @prop:sptr-polynomial-mapping. For a compact self-adjoint $T$, Chapter 10 defined $f(T)$ by @eq:cst-function. That map is linear and multiplicative, since $f(T) g(T)$ and $(f g)(T)$ agree on each $e_n$ and on $\ker T$. It sends $1$ to $I$ and $u$ to $T$, and satisfies $\lVert f(T) \rVert \le \max |f|$. So it agrees with ours on the polynomials, and then on $C(\sigma(T))$ by @lem:gelf-complex-sw.
 
 ::: proposition prop:gelf-spectral-mapping (Spectral mapping)
@@ -45,6 +51,9 @@ Let $T \in B(H)$ be normal, and let $f \in C(\sigma(T))$.
 For part 1, $f(T)$ commutes with $f(T)^* = \overline{f}(T)$, since $f \overline{f} = \overline{f} f$. By @lem:gelf-permanence the spectrum of $f(T)$ is its spectrum in $C^*(T)$. The map of @thm:gelf-functional-calculus is an isomorphism of algebras from $C(\sigma(T))$ onto $C^*(T)$, so $z - f(T)$ is invertible in $C^*(T)$ exactly when $z - f$ is invertible in $C(\sigma(T))$. This holds exactly when $z - f$ has no zero, that is, when $z \notin f(\sigma(T))$.
 
 For part 2, the right side is the functional calculus of the normal operator $f(T)$, whose spectrum is $f(\sigma(T))$ by part 1. The left side, as a map of $g$, is linear and multiplicative, sends $\overline{g}$ to the adjoint, $1$ to $I$ and $u$ to $f(T)$, and has the norm $\max_{\sigma(T)} |g \circ f| = \max_{f(\sigma(T))} |g|$. By the uniqueness in @thm:gelf-functional-calculus, the two maps agree.
+:::
+
+::: lean prop:gelf-spectral-mapping
 :::
 
 ## Square roots
@@ -65,6 +74,9 @@ $$ \lVert |T| x \rVert^2 = \langle |T| x, |T| x \rangle = \langle x, |T|^2 x \ra
 So $U(|T| x) = T x$ is well defined on the range of $|T|$ and keeps the norm there. It extends by continuity to the closure $L$ of the range. Put $U = 0$ on $L^\perp$. Then $U |T| = T$.
 
 For part 3, $T^* T$ has an inverse, so $0 \notin \sigma(T^* T)$ and $0 \notin \sigma(|T|) = f(\sigma(T^* T))$. So $|T|$ has an inverse, $L = H$, and $U = T |T|^{-1}$ keeps the norm on $H$. Thus $U^* U = I$. Since $U$ has an inverse, $U^* = U^{-1}$, and $U$ is unitary.
+:::
+
+::: lean prop:gelf-square-root
 :::
 
 This is the polar decomposition $T = U |T|$ of @thm:spec-polar, now for operators. If $T$ has no inverse, then $U$ need not be unitary: for the right shift $S$ on $\ell^2$ (indexed from 1 as in Chapter 3), $S^* S = I$ by @prop:bop-shift-isometry, so $|S| = I$ and $U = S$.

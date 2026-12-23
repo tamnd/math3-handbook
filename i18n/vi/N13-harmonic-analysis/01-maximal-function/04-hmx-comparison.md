@@ -1,14 +1,14 @@
 ---
 title: "Từ hình lập phương đến hình cầu"
 source: content/N13-harmonic-analysis/01-maximal-function/04-hmx-comparison.md
-source_hash: "a55bac6b"
+source_hash: "6550a446"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta đã có cận yếu tốt nhất cho $M_d$. Để chuyển nó sang các trung bình có tâm, ta so sánh các tập, vì ta không so sánh được các hàm tại từng điểm. Với một hình lập phương $Q$, cho $2Q$ là hình lập phương có cùng tâm và cạnh gấp đôi. Cho $M_c f(x)$ là cận trên đúng của các trung bình của $|f|$ trên các hình lập phương có tâm $x$ và các cạnh song song với các trục. Tập $\{M_c f > \alpha\}$ là mở, như với các hình cầu.
 
-::: proposition prop:hmx-compare (Các hình lập phương có tâm và các hình lập phương nhị phân)
+::: proposition prop:hmx-compare (Các hình lập phương có tâm và các hình lập phương nhị phân) {lean="none: Mathlib không có hàm cực đại có tâm trên các hình lập phương"}
 Cho $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ và $\alpha > 0$. Cho $Q_1, Q_2, \dots$ là các hình lập phương nhị phân tối đại mà trên đó trung bình của $|f|$ lớn hơn $\alpha$. Khi đó
 $$ \{M_c f > 4^n \alpha\} \subseteq \bigcup_j 2Q_j , \qquad |\{M_c f > 4^n \alpha\}| \le 2^n |\{M_d f > \alpha\}| . $$ {#eq:hmx-compare}
 :::
@@ -35,7 +35,7 @@ Một hình lập phương nhỏ có thể nằm vắt qua một mặt thuộc v
 
 Với $\tau \in \{0, \frac13\}^n$, cho $\mathcal{D}^\tau_k$ là tập các hình lập phương $2^{-k} \big( j + (-1)^k \tau + [0, 1)^n \big)$ với $j \in \mathbb{Z}^n$, và cho $\mathcal{D}^\tau$ là hợp trên mọi $k \in \mathbb{Z}$. Khi đó $\mathcal{D}^0 = \mathcal{D}$.
 
-::: lemma lem:hmx-shifted-grids (Các lưới dịch chuyển)
+::: lemma lem:hmx-shifted-grids (Các lưới dịch chuyển) {lean="none: thư viện này có các hình lập phương nhị phân, nhưng không có các lưới dịch chuyển"}
 1. Với mỗi $\tau$ các hình lập phương của $\mathcal{D}^\tau$ có các tính chất 1 đến 4 của @prop:hmx-dyadic-cubes.
 2. Với mỗi hình lập phương $Q$ có $\tau \in \{0, \frac13\}^n$ và $Q' \in \mathcal{D}^\tau$ với $Q \subseteq Q'$ và $\ell(Q') \le 6 \, \ell(Q)$.
 :::
@@ -56,7 +56,7 @@ Theo phần 1, @thm:hmx-dyadic đúng với mỗi lưới $\mathcal{D}^\tau$, v�
 
 Trên đường thẳng ta cũng có thể chỉ nhìn sang phải. Cho $M_+ f(x)$ là cận trên đúng của các trung bình của $|f|$ trên các khoảng $(x, x + h)$ với $h > 0$, và cho $M_- f$ được định nghĩa tương tự với các khoảng $(x - h, x)$. F. Riesz phát hiện rằng cận yếu cho $M_+$ là một đẳng thức. Cho $F(x) = \int_0^x |f| \, dy - \alpha x$. Trung bình trên $(x, x + h)$ lớn hơn $\alpha$ khi và chỉ khi $F(x + h) > F(x)$. Hãy hình dung đồ thị của $F$ như một dãy núi, với mặt trời ở tận bên phải. Một điểm $x$ nằm trong bóng nếu có một điểm ở bên phải nó cao hơn. Vậy $\{M_+ f > \alpha\}$ là tập nằm trong bóng.
 
-::: lemma lem:hmx-rising-sun (Bổ đề mặt trời mọc)
+::: lemma lem:hmx-rising-sun (Bổ đề mặt trời mọc) {lean="none: Mathlib không có hàm cực đại một phía"}
 Cho $f \in L^1(\mathbb{R})$ và $\alpha > 0$. Tập $E = \{M_+ f > \alpha\}$ là mở, và nó là một hợp đếm được các khoảng mở bị chặn rời nhau $(a_j, b_j)$ với
 $$ \int_{a_j}^{b_j} |f| \, dy = \alpha (b_j - a_j) . $$ {#eq:hmx-rising-interval}
 Nói riêng

@@ -1,7 +1,7 @@
 ---
 title: "Vi phân chỉnh hình và vi phân phân hình"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/03-sdf-holomorphic.md
-source_hash: "403c3507"
+source_hash: "c71f0731"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ Mục này định nghĩa trong trường hợp tổng quát các vi phân của
 Một **vi phân chỉnh hình** trên một mặt Riemann $X$ là một dạng $\omega$ kiểu $(1, 0)$ mà trong mỗi bản đồ $z$ có dạng $f(z) \, dz$ với $f$ chỉnh hình. Không gian vectơ phức các vi phân chỉnh hình trên $X$ được ký hiệu là $\Omega(X)$.
 :::
 
+::: lean def:sdf-holomorphic-differential
+:::
+
 Theo @eq:sdf-chart-change, nếu $\omega = f \, dz = g \, dw$ thì $f = g \, w'$ với $w'$ chỉnh hình. Vậy chỉ cần kiểm tra các bản đồ của một tập bản đồ. Nếu $\omega$ chỉnh hình và $h$ là một hàm chỉnh hình thì $h \omega$ là một vi phân chỉnh hình, và theo @prop:sdf-holomorphic-dbar thì $dh$ cũng vậy.
 
 ::: definition def:sdf-meromorphic-differential (Vi phân phân hình)
 Một **vi phân phân hình** trên $X$ là một vi phân chỉnh hình $\omega$ trên $X \setminus P$, trong đó $P \subset X$ là một tập không có điểm giới hạn trong $X$, với tính chất sau. Trong một bản đồ $z$ tại mỗi $p \in P$, hệ số $f$ của $\omega = f \, dz$ có một cực điểm tại $p$. Các điểm của $P$ là các cực điểm của $\omega$.
 :::
 
+::: lean def:sdf-meromorphic-differential
+:::
+
 ::: definition def:sdf-order (Cấp của một vi phân)
 Cho $\omega$ là một vi phân phân hình khác $0$, và cho $\omega = f \, dz$ trong một bản đồ $z$ tại $p$. Cấp $\operatorname{ord}_p \omega$ là cấp tại $p$ của hàm phân hình $f$ (@eq:rsurf-order). Điểm $p$ là một không điểm cấp $k$ nếu $\operatorname{ord}_p \omega = k > 0$, và là một cực điểm cấp $k$ nếu $\operatorname{ord}_p \omega = -k < 0$.
+:::
+
+::: lean def:sdf-order
 :::
 
 Trong một bản đồ khác ta có $g = f / w'$, và $w'$ chỉnh hình, khác $0$ tại $p$. Vậy cấp không phụ thuộc vào bản đồ. Cấp là hữu hạn: nếu $f$ bằng $0$ gần $p$ thì tập các điểm mà gần đó $\omega$ bằng $0$ là mở và khác rỗng. Theo @prop:rsurf-identity áp dụng trong các bản đồ, tập này cũng đóng, và $\omega$ sẽ bằng $0$ trên mặt liên thông $X$. Tương tự, các không điểm của $\omega$ không có điểm giới hạn. Vậy trên một mặt $X$ compact chỉ có hữu hạn không điểm và cực điểm.

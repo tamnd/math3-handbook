@@ -9,6 +9,9 @@ Let $G$ be an abelian group. A function $\varphi \colon G \to \mathbb{C}$ is a *
 $$ \sum_{j, k = 1}^{m} \varphi(x_j - x_k) \, z_j \, \overline{z_k} \ge 0 \qquad \text{for all } m \ge 1 , \; x_1, \dots, x_m \in G , \; z_1, \dots, z_m \in \mathbb{C} . $$ {#eq:pont-positive-definite}
 :::
 
+::: lean def:pont-positive-definite
+:::
+
 For $m = 1$ this gives $\varphi(0) \ge 0$. The matrices for the points $x, 0$ are Hermitian with determinant at least $0$, so
 $$ \varphi(-x) = \overline{\varphi(x)} , \qquad |\varphi(x)| \le \varphi(0) . $$ {#eq:pont-positive-bound}
 Every character is positive definite, since the sum is $\big| \sum_j z_j \chi(x_j) \big|^2$. Sums and positive multiples of positive definite functions are positive definite, and so are pointwise limits. For $f \in C_c(G)$ the function $f * f^*$ is positive definite, because

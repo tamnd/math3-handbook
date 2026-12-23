@@ -1,7 +1,7 @@
 ---
 title: Toán tử Laplace và hàm điều hòa
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "55ac5562"
+source_hash: "10cad31b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{
 
 ::: definition def:harmonic (Hàm điều hòa)
 Một hàm $u$ thuộc lớp $C^2$ trên một tập mở $U \subseteq \mathbb{R}^n$ là **điều hòa** trên $U$ khi $\Delta u = 0$ trên $U$.
+:::
+
+::: lean def:harmonic
 :::
 
 Phương trình $\Delta u = 0$ là phương trình Laplace. Nó mô tả nhiệt độ trong một vật đã đạt trạng thái cân bằng, thế của điện trường trong một miền không có điện tích, và thế hấp dẫn bên ngoài các khối lượng sinh ra nó.
@@ -70,6 +73,9 @@ Cho $U \subseteq \mathbb{R}^n$ mở và $u$ thuộc lớp $C^2$ trên $U$ với 
 
 ::: proof
 Giả sử $u$ có một cực đại địa phương tại $\mathbf{a} \in U$. Với mỗi $i$, hàm một biến $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ có cực đại địa phương tại $t = 0$, nên $g'(0) = 0$ (@thm:fermat-extremum). Nếu $g''(0) > 0$, thì $g$ có cực tiểu địa phương ngặt tại $0$ theo @thm:second-derivative-test, nên $g(t) > g(0)$ với mọi $t \ne 0$ nhỏ, mâu thuẫn với cực đại. Vậy $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ với mỗi $i$, và lấy tổng ta được $\Delta u(\mathbf{a}) \le 0$, trái với giả thiết.
+:::
+
+::: lean prop:hder-no-interior-max
 :::
 
 Một hàm điều hòa có $\Delta u = 0$, chứ không phải $\Delta u > 0$, nên mệnh đề không áp dụng trực tiếp cho nó. Nhưng $u + \varepsilon \lVert \mathbf{x} \rVert^2$ có toán tử Laplace bằng $2n\varepsilon > 0$, và với mẹo này @exr:hder-maximum-principle chứng minh rằng một hàm điều hòa trên một tập mở bị chặn đạt giá trị lớn nhất trên biên. @fig:hder-harmonic vẽ một ví dụ.

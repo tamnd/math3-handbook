@@ -1,20 +1,20 @@
 ---
 title: "Các bó khả nghịch"
 source: content/G13-schemes/09-line-bundles-and-divisors/02-lbd-picard.md
-source_hash: "f4103a0b"
+source_hash: "a2f5193b"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các bó có nghịch đảo
 
-::: definition def:lbd-invertible (Bó khả nghịch)
+::: definition def:lbd-invertible (Bó khả nghịch) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một **bó khả nghịch** trên một lược đồ $X$ là một $\mathcal{O}_X$-môđun tự do địa phương hạng $1$ (@def:qcoh-locally-free). Ta cũng gọi nó là một [[algebraic-line-bundle|phân thớ đường]].
 :::
 
 Tên gọi này có lý do. Với một $\mathcal{O}_X$-môđun $\mathcal{L}$, ta viết $\mathcal{L}^\vee = \mathcal{H}om(\mathcal{L}, \mathcal{O}_X)$ cho [[sheaf-hom|đối ngẫu]] của nó.
 
-::: proposition prop:lbd-inverse (Khả nghịch nghĩa là tự do địa phương hạng một)
+::: proposition prop:lbd-inverse (Khả nghịch nghĩa là tự do địa phương hạng một) {lean="none: phát biểu dùng các bó khả nghịch, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ.
 
 1. Nếu $\mathcal{L}$ là tự do địa phương hạng $1$ thì $\mathcal{L}^\vee$ cũng vậy, và $\mathcal{L}^\vee \otimes \mathcal{L} \to \mathcal{O}_X$, $\lambda \otimes s \mapsto \lambda(s)$, là một đẳng cấu.
@@ -30,7 +30,7 @@ với đẳng cấu $\varphi \otimes 1$. Ánh xạ đầu là một đẳng cấ
 
 Tích tensor của hai bó khả nghịch là khả nghịch. Phép toán này kết hợp và giao hoán, sai khác một đẳng cấu, và $\mathcal{O}_X$ là phần tử trung hòa. Vậy ta được một nhóm.
 
-::: definition def:lbd-picard (Nhóm Picard)
+::: definition def:lbd-picard (Nhóm Picard) {lean="none: Mathlib không có nhóm Picard của một lược đồ"}
 **Nhóm Picard của một lược đồ** $X$ là nhóm $\operatorname{Pic}(X)$ gồm các lớp đẳng cấu của các bó khả nghịch trên $X$, với tích tensor. Nghịch đảo của lớp của $\mathcal{L}$ là lớp của $\mathcal{L}^\vee$.
 :::
 
@@ -41,7 +41,7 @@ Ta viết $\mathcal{L}^{-n} = (\mathcal{L}^\vee)^n$ với $n \geq 1$, và $\math
 Cho $\mathcal{L}$ là một bó khả nghịch trên $X$ và $X = \bigcup_i U_i$ là một phủ mở với các cơ sở $e_i$ của $\mathcal{L}|_{U_i}$. Trên $U_i \cap U_j$ có đúng một phần tử khả nghịch $g_{ij}$ với $e_j = g_{ij}e_i$. Đó là các *hàm chuyển*. Một lát cắt $s = s_ie_i$ thỏa mãn $s_i = g_{ij}s_j$, và
 $$ g_{ij}g_{jl} = g_{il} \quad \text{trên } U_i \cap U_j \cap U_l . $$ {#eq:lbd-cocycle}
 
-::: proposition prop:lbd-transition (Các phân thớ đường từ các phần tử khả nghịch)
+::: proposition prop:lbd-transition (Các phân thớ đường từ các phần tử khả nghịch) {lean="none: phát biểu dùng các bó khả nghịch, mà thư viện này chưa phát biểu"}
 Cho $X = \bigcup_i U_i$ là một phủ mở.
 
 1. Mỗi họ các phần tử khả nghịch $g_{ij} \in \mathcal{O}_X(U_i \cap U_j)^\times$ với @eq:lbd-cocycle là họ các hàm chuyển của một bó khả nghịch tự do trên mỗi $U_i$.

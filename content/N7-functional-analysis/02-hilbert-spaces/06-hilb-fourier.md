@@ -24,6 +24,9 @@ The functions $e_n(x) = e^{i n x}$, $n \in \mathbb{Z}$, form a complete orthonor
 The orthonormality is a direct integral. For the completeness, approximate $f$ in $L^2$ by a continuous function with compact support, cut it down so that it vanishes at $\pm \pi$, and approximate the result uniformly by a trigonometric polynomial (@cor:sw-trigonometric). @exr:hilb-trig-complete gives the details.
 :::
 
+::: lean thm:hilb-trig-complete
+:::
+
 By @thm:hilb-parseval, each $f \in L^2[-\pi, \pi]$ is the sum of its Fourier series in the norm of $L^2$, and $\lVert f \rVert^2 = \sum_{n \in \mathbb{Z}} |\langle e_n, f \rangle|^2$.
 
 ::: proposition prop:hilb-basel (The sum of the inverse squares)
@@ -32,6 +35,9 @@ $$ \sum_{n = 1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 
 ::: proof
 Apply Parseval's identity to $f(x) = x$. The coefficients are $c_0 = 0$ and $|c_n|^2 = \frac{1}{n^2}$ for $n \ne 0$, and $\lVert f \rVert^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} x^2 \, dx = \frac{\pi^2}{3}$. So $\frac{\pi^2}{3} = \sum_{n \ne 0} \frac{1}{n^2} = 2 \sum_{n \ge 1} \frac{1}{n^2}$.
+:::
+
+::: lean prop:hilb-basel
 :::
 
 The same steps with $x^2$, whose coefficients are $c_0 = \frac{\pi^2}{3}$ and $c_n = \frac{2 (-1)^n}{n^2}$, give $\sum 1/n^4 = \pi^4/90$ in @exr:hilb-basel-four.
@@ -54,6 +60,9 @@ Two Haar functions of the same level have disjoint supports. For two levels $j <
 
 ::: proposition prop:hilb-haar-complete (The Haar system is complete)
 The Haar system is a complete orthonormal system of $L^2[0, 1]$. For each $n$, let $V_n$ be the space of the step functions that are constant on each interval $[m 2^{-n}, (m + 1) 2^{-n})$. It is the span of $1$ and the $\psi_{j,k}$ with $j < n$, and the projection $P_{V_n} f$ takes the mean value of $f$ on each of these intervals.
+:::
+
+::: lean prop:hilb-haar-complete
 :::
 
 @exr:hilb-haar-complete gives the proof. The functions $1$ and $\psi_{j,k}$ with $j < n$ are $2^n$ orthonormal vectors of $V_n$, and the union of the $V_n$ is dense.

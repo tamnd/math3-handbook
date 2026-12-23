@@ -1,7 +1,7 @@
 ---
 title: "Các họ phẳng"
 source: content/A7-commutative-algebra/12-flatness/08-flt-families.md
-source_hash: "a6808239"
+source_hash: "22e81874"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $A$ là một miền iđêan chính và $M$ là một $A$-môđun.
 ::: proof
 1. Câu thứ nhất là A6, @thm:injf-flat-torsion-free. Nếu $am = 0$ với $a \neq 0$, $m \ne 0$, viết $a$ thành một phần tử khả nghịch nhân với một tích $\pi_1\pi_2 \cdots$ các phần tử bất khả quy. Cho $i$ là chỉ số nhỏ nhất có $\pi_i\pi_{i - 1} \cdots \pi_1 m = 0$. Khi đó $\pi_i$ linh hóa phần tử khác không $\pi_{i - 1} \cdots \pi_1 m$.
 2. Một môđun hữu hạn sinh không có xoắn là tự do (A4, @cor:snf-torsion-free), và các môđun tự do là phẳng.
+:::
+
+::: lean prop:flt-pid
 :::
 
 Môđun đơn giản nhất không phẳng trên $k[t]$ là $k[t]/(t)$. Nó là một điểm trên $t = 0$, và không có gì trên phần còn lại của đường thẳng (@fig:flt-torsion). Xoắn là phần của họ nằm trên những điểm đơn lẻ của đáy và không lan ra.
@@ -133,10 +136,16 @@ Phần bậc $n$, ký hiệu $S_n$, là một $A$-môđun hữu hạn sinh, đư
 2. Môđun $S_n$ là tổng trực tiếp của một môđun tự do $A^r$ và hữu hạn môđun $A/(d_i)$ với $d_i$ khác $0$ và không khả nghịch. Nếu có một $d_1$, thì thớ trên một iđêan nguyên tố $\mathfrak{p}$ chứa $d_1$ có số chiều lớn hơn thớ trên $(0)$, là thớ có số chiều $r$. Vậy không có phần tử nào như thế, và $S_n$ tự do.
 :::
 
+::: lean prop:flt-hilbert
+:::
+
 Mệnh đề hình học đòi hỏi ít hơn. Họ xạ ảnh $X$ của $S$ là phẳng trên $A$ khi, với mỗi $i$, các phần tử bậc $0$ trong địa phương hóa $S_{x_i}$ tạo thành một $A$-môđun phẳng. Định lý sau đây là [@hartshorne1977, Theorem III.9.9]. Ta phát biểu nó mà không chứng minh, để dùng trong G13.
 
 ::: theorem thm:flt-hilbert-polynomial (Đa thức Hilbert trong các họ phẳng)
 Cho $A$ là một miền nguyên Noether và $S = A[x_0, \dots, x_m]/J$ với $J$ thuần nhất. Họ xạ ảnh của $S$ là phẳng trên $A$ khi và chỉ khi các đa thức Hilbert $P_{\mathfrak{p}}$ của các thớ là như nhau với mọi iđêan nguyên tố $\mathfrak{p}$ của $A$.
+:::
+
+::: lean thm:flt-hilbert-polynomial
 :::
 
 Ta kiểm tra định lý trên hai họ trên $A = k[t]$. Họ thứ nhất là $S = k[t][x, y, z]/(xy - tz^2)$, dạng xạ ảnh của $xy = t$. Mọi vành thớ đều là một vành đa thức ba biến chia cho một dạng bậc $2$ khác không, với bất cứ giá trị nào của $t$. Theo @eq:hsam-hypersurface-series, chuỗi Hilbert của nó là $(1 + T)/(1 - T)^2$, nên $P_{\mathfrak{p}}(n) = 2n + 1$ với mọi $\mathfrak{p}$. Theo @prop:flt-hilbert, $S$ phẳng, nên họ này cũng phẳng. Với $t \ne 0$ thớ là một đường cônic trơn, với $t = 0$ thớ là một cặp đường thẳng, và cả hai có cùng một đa thức.

@@ -1,7 +1,7 @@
 ---
 title: "Các hàm có một mẫu số"
 source: content/G13-schemes/03-schemes-and-gluing/07-schm-qcqs.md
-source_hash: "ee0083f9"
+source_hash: "9de15d66"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một lược đồ $X$ là *tựa compact* nếu mọi phủ mở của $X$ đ�
 
 Một lược đồ là tựa compact khi và chỉ khi nó là một hợp hữu hạn của các tập mở afin (@exr:schm-quasi-compact). Một lược đồ afin là tựa tách: một tập mở tựa compact của $\operatorname{Spec} A$ là một hợp hữu hạn của các tập mở cơ bản $D(f)$, và $D(f) \cap D(g) = D(fg)$. Với các lược đồ khác, một phủ hữu hạn là đủ để kiểm tra.
 
-::: lemma lem:schm-qs-test (Kiểm tra trên một phủ)
+::: lemma lem:schm-qs-test (Kiểm tra trên một phủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = U_1 \cup \dots \cup U_r$ là một phủ hữu hạn bằng các tập mở afin sao cho $U_i \cap U_j$ là tựa compact với mọi $i, j$. Khi đó $X$ là tựa compact và tựa tách.
 :::
 

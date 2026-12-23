@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cực, tọa độ trụ và tọa độ cầu
 source: content/N2-multivariable-calculus/05-chain-rule/06-chain-coordinates.md
-source_hash: "7dea4713"
+source_hash: "32ef2620"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Màn hình radar cho vị trí của một máy bay bằng khoảng cách $r$ v�
 Ánh xạ tọa độ cực là $\mathbf{P} \colon (0, \infty) \times \mathbb{R} \to \mathbb{R}^2$,
 $$ \mathbf{P}(r, \theta) = (r \cos\theta, \ r \sin\theta) . $$
 Các số $r$ và $\theta$ với $(x, y) = \mathbf{P}(r, \theta)$ là **tọa độ cực** của điểm $(x, y)$.
+:::
+
+::: lean def:polar-map
 :::
 
 Mỗi điểm khác gốc tọa độ có tọa độ cực $r = \sqrt{x^2 + y^2}$ và một góc $\theta$, duy nhất sai khác một bội của $2\pi$. Trên dải $(0, \infty) \times (-\pi, \pi)$, ánh xạ $\mathbf{P}$ là một song ánh lên mặt phẳng bỏ đi nửa đường thẳng $\{(x, 0) : x \le 0\}$. Ma trận Jacobi và định thức của nó là
@@ -48,6 +51,9 @@ Một điểm trên Trái Đất được cho bởi vĩ độ và kinh độ c�
 Ánh xạ tọa độ cầu là $\mathbf{S} \colon (0, \infty) \times (0, \pi) \times \mathbb{R} \to \mathbb{R}^3$,
 $$ \mathbf{S}(\rho, \varphi, \theta) = (\rho \sin\varphi \cos\theta, \ \rho \sin\varphi \sin\theta, \ \rho \cos\varphi) . $$
 Các số $(\rho, \varphi, \theta)$ là **tọa độ cầu** của điểm $\mathbf{S}(\rho, \varphi, \theta)$: $\rho$ là khoảng cách từ điểm đó tới gốc tọa độ và $\varphi$ là góc của nó tính từ nửa trục $z$ dương. Góc $\theta$ là góc cực của hình chiếu của nó trên mặt phẳng $(x, y)$.
+:::
+
+::: lean def:spherical-map
 :::
 
 @fig:chain-spherical-coordinates cho thấy ba tọa độ. Sách vật lý thường đổi chỗ tên $\varphi$ và $\theta$, nên hãy kiểm tra quy ước của mỗi cuốn sách. Ma trận Jacobi của $\mathbf{S}$ là

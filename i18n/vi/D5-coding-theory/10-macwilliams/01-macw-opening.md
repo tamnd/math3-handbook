@@ -1,7 +1,7 @@
 ---
 title: "Những lỗi không bị phát hiện"
 source: content/D5-coding-theory/10-macwilliams/01-macw-opening.md
-source_hash: "4993954f"
+source_hash: "effa8088"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,17 @@ Một mã chỉ phát hiện lỗi mắc đúng một loại sai lầm: kênh bi
 Cho $C$ là một mã tuyến tính độ dài $n$ trên $\mathbb{F}_q$, và gọi $A_i$ là số từ mã có trọng số Hamming bằng $i$. Danh sách $(A_0, A_1, \dots, A_n)$ là **phân bố trọng số** của $C$.
 :::
 
+::: lean def:macw-weight-distribution
+:::
+
 Như vậy $A_0 = 1$ và $\sum_i A_i = |C|$. Nếu $C \ne \{0\}$ có khoảng cách tối thiểu $d$ thì $A_i = 0$ với $0 < i < d$, và $A_d > 0$.
 
 ::: definition def:macw-weight-enumerator (Đa thức trọng số)
 **Đa thức trọng số** của $C$ là đa thức
 $$ W_C(x, y) = \sum_{c \in C} x^{n - \operatorname{wt}(c)} y^{\operatorname{wt}(c)} = \sum_{i=0}^{n} A_i \, x^{n-i} y^i . $$ {#eq:macw-enumerator}
+:::
+
+::: lean def:macw-weight-enumerator
 :::
 
 Mỗi chữ cái bằng không góp một thừa số $x$, và mỗi chữ cái khác không góp một thừa số $y$. Mã $\{0\}$ có đa thức trọng số $x^n$. Toàn không gian $\mathbb{F}_q^n$ có đa thức trọng số $(x + (q - 1)y)^n$, vì mỗi chữ cái là 0 hoặc là một trong $q - 1$ chữ cái khác. Mã lặp nhị phân có $x^n + y^n$, còn mã Hamming $[7, 4]$ có $x^7 + 7x^4y^3 + 7x^3y^4 + y^7$.
@@ -28,6 +34,9 @@ $$ P_{\mathrm{ud}}(C, p) = \sum_{i=1}^{n} A_i \, p^i (1 - p)^{n-i} = W_C(1 - p, 
 
 ::: proof
 Giả sử $c \in C$ được gửi và $c + z$ đến nơi (@def:chan-bsc). Vì $C$ tuyến tính nên $c + z \in C$ khi và chỉ khi $z \in C$. Vậy lỗi không bị phát hiện khi và chỉ khi $z$ là một từ mã khác không. Một từ cố định $z$ có trọng số $i$ xuất hiện với xác suất $p^i (1 - p)^{n-i}$, và có $A_i$ từ mã có trọng số $i$.
+:::
+
+::: lean prop:macw-undetected
 :::
 
 ::: example ex:macw-hamming-undetected (Mã Hamming độ dài 7)

@@ -23,6 +23,9 @@ $$ \tilde{\mathbf{r}}_s \times \tilde{\mathbf{r}}_t = u_s u_t \, \mathbf{r}_u \t
 The first and the last terms are $\mathbf{0}$, and $\mathbf{r}_v \times \mathbf{r}_u = -\mathbf{r}_u \times \mathbf{r}_v$. What remains is $(u_s v_t - v_s u_t) \, \mathbf{r}_u \times \mathbf{r}_v$, and $u_s v_t - v_s u_t$ is the determinant of the Jacobian matrix of $\boldsymbol{\phi}$.
 :::
 
+::: lean lem:surf-normal-reparametrization
+:::
+
 A diffeomorphism has $\det D\boldsymbol{\phi} \ne 0$ at each point, since $D\boldsymbol{\phi}$ has the inverse $D(\boldsymbol{\phi}^{-1})$ by the chain rule. So the lemma shows that $\tilde{\mathbf{r}}$ is again a regular surface patch, and that the normals of the two patches lie on the same line. They have the same direction where $\det D\boldsymbol{\phi} > 0$ and the opposite direction where $\det D\boldsymbol{\phi} < 0$.
 
 ## Area and surface integrals
@@ -58,6 +61,9 @@ with the sign $+$ if $\det D\boldsymbol{\phi} > 0$ and the sign $-$ if $\det D\b
 The function $\det D\boldsymbol{\phi}$ is continuous and never 0 on the path connected set $\tilde{D}$, so it has one sign by the intermediate value theorem (@prop:path-connected-ivt). Let $\varepsilon = \pm 1$ be this sign, so that $\det D\boldsymbol{\phi} = \varepsilon \, |\det D\boldsymbol{\phi}|$. Let $g(u, v) = \mathbf{F}(\mathbf{r}(u, v)) \cdot (\mathbf{r}_u \times \mathbf{r}_v)$. By the lemma the integrand on the left is
 $$ \det D\boldsymbol{\phi}(s, t) \; g\big( \boldsymbol{\phi}(s, t) \big) = \varepsilon \, g\big( \boldsymbol{\phi}(s, t) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| , $$
 and the change of variables theorem turns its integral into $\varepsilon \iint_D g \, dA$.
+:::
+
+::: lean thm:flux-reparametrization
 :::
 
 So the flux depends only on the surface and its orientation. Two patches that induce the same orientation, with $\det D\boldsymbol{\phi} > 0$, give the same flux. Two patches with opposite orientations give fluxes of opposite signs.

@@ -92,6 +92,9 @@ In the Hasse diagram of $G_2$ in Chapter 7 there is one root at the top. This is
 Let $\Phi$ be irreducible with a base $\Delta$. The **highest root** of $\Phi$ for $\Delta$ is the positive root $\theta$ of the largest height.
 :::
 
+::: lean def:dynk-highest-root
+:::
+
 ::: proposition prop:dynk-highest (The highest root is unique) {lean="none: the uniqueness of the highest root needs a long argument on irreducible root systems; Mathlib does not have it"}
 Let $\Phi$ be irreducible with a base $\alpha_1, \dots, \alpha_n$. There is exactly one positive root $\theta$ such that no $\theta + \alpha_i$ is a root. All coefficients of $\theta$ are positive. For every root $\beta$ the difference $\theta - \beta$ is a combination of the simple roots with integer coefficients $\geq 0$.
 :::

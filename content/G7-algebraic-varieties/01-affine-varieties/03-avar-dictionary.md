@@ -47,6 +47,9 @@ Let $P = k[x_1, \dots, x_n]$, and let $\pi : P \to k[X]$ be the quotient map. Fo
 4. In part 2 the ring $P/I(Y)$ is $k[Y]$, and the inverse of the isomorphism is the restriction of functions.
 :::
 
+::: lean thm:avar-dictionary
+:::
+
 The theorem has a short form:
 
 | Geometry of $X$ | Algebra of $k[X]$ |

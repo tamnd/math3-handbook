@@ -10,6 +10,9 @@ $$ \lVert a b \rVert \le \lVert a \rVert \, \lVert b \rVert \qquad (a, b \in A) 
 A unit of $A$ is an element $1$ with $1 a = a 1 = a$ for each $a$ and $\lVert 1 \rVert = 1$. The algebra is commutative if $a b = b a$ for all $a, b$. An element $a$ is invertible if $a b = b a = 1$ for some $b \in A$, its inverse $a^{-1}$.
 :::
 
+::: lean def:gelf-banach-algebra
+:::
+
 A unit is unique: if $1$ and $1'$ are units, then $1 = 1 \cdot 1' = 1'$. The inequality makes the product continuous: $\lVert a b - a' b' \rVert \le \lVert a - a' \rVert \lVert b \rVert + \lVert a' \rVert \lVert b - b' \rVert$. In this chapter each Banach algebra has a unit, unless we say otherwise. A closed subalgebra of $A$ that contains $1$ is again a Banach algebra.
 
 ## Four examples
@@ -47,6 +50,9 @@ $$ b^{-1} - a^{-1} = \big( (1 - c)^{-1} - 1 \big) a^{-1} = \sum_{n=1}^{\infty} c
 with norm at most $\sum_{n \ge 1} q^n \lVert a^{-1} \rVert = \lVert a^{-1} \rVert q / (1 - q)$.
 :::
 
+::: lean prop:gelf-units-open
+:::
+
 The ball of part 2 can reach the set of the elements that are not invertible. @fig:gelf-units shows this in the algebra of the complex $2 \times 2$ matrices with the operator norm, for $a = \operatorname{diag}(2, 1)$, so $\lVert a^{-1} \rVert = 1$. It draws the plane of the real symmetric matrices $\begin{pmatrix} 2 + s & t \\ t & 1 + s \end{pmatrix}$. The difference from $a$ has the eigenvalues $s \pm t$, so the ball is the square $|s| + |t| < 1$. The matrices that are not invertible satisfy $(2 + s)(1 + s) = t^2$, and this curve touches the square at $s = -1$, $t = 0$.
 
 ::: figure fig:gelf-units {fig=n7-gelf-units width=0.6}
@@ -69,6 +75,9 @@ For $|z| > \lVert a \rVert$, write $z - a = z (1 - a / z)$. It is invertible by 
 The resolvent identity @prop:sptr-resolvent-identity holds with the same proof. For $f \in A^*$, part 1 of @lem:sptr-cauchy-riemann holds for $g(z) = f(R(z))$, with $f(R(z)^2)$ in place of $f(R(z)^2 x)$. Suppose that $\sigma(a)$ is empty. Then the proof of @thm:sptr-nonempty gives $f(a^{-1}) = 0$ for each $f \in A^*$. Here $a^{-1} \ne 0$, since $a a^{-1} = 1 \ne 0$. A norming functional (@exr:hahn-complex-real) gives an $f$ with $f(a^{-1}) = \lVert a^{-1} \rVert \ne 0$, a contradiction.
 :::
 
+::: lean prop:gelf-spectrum
+:::
+
 ::: proposition prop:gelf-radius (Gelfand's formula)
 For each $a \in A$,
 $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^n \rVert^{1/n} . $$
@@ -76,6 +85,9 @@ $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^
 
 ::: proof
 The proof of @prop:sptr-polynomial-mapping gives $z^n \in \sigma(a^n)$ for $z \in \sigma(a)$, so $r(a)^n \le r(a^n) \le \lVert a^n \rVert$. For the other bound, follow the proof of @thm:sptr-gelfand with $h(z) = z^{n+1} f(R(z))$ and $f \in A^*$. The mean of $h$ on a large circle is $f(a^n)$, so $|f(a^n)| \le C_\rho \rho^{n+1} \lVert f \rVert$. A norming functional with $f(a^n) = \lVert a^n \rVert$ and $\lVert f \rVert = 1$ gives $\lVert a^n \rVert \le C_\rho \rho^{n+1}$ for each $\rho > r(a)$.
+:::
+
+::: lean prop:gelf-radius
 :::
 
 The spectrum depends on the algebra. In $C(\mathbb{T})$ the function $z$ has an inverse $\overline{z}$, and its spectrum is $\mathbb{T}$. In the disc algebra its spectrum is $\overline{\mathbb{D}}$. Part 3 of @exr:sptr-gelfand-ring showed this for the closure of the polynomials in $C(\mathbb{T})$, which is the disc algebra restricted to the circle, by the maximum modulus principle. Section 11.4 finds the same effect for $e_1$ in $\ell^1(\mathbb{Z})$ and in $\ell^1(\mathbb{N})$.
@@ -90,6 +102,9 @@ Let $A$ be a Banach algebra with unit in which each nonzero element is invertibl
 
 ::: proof
 Let $a \in A$. By @prop:gelf-spectrum there is a $z \in \sigma(a)$. Then $z - a$ is not invertible, so $z - a = 0$ and $a = z 1$.
+:::
+
+::: lean thm:gelf-mazur
 :::
 
 The theorem needs complex scalars. Over the real numbers, $\mathbb{C}$ is a Banach division algebra of dimension $2$. Section 11.3 applies the theorem to the quotients of a commutative Banach algebra.

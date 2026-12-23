@@ -1,7 +1,7 @@
 ---
 title: Các chuẩn khác
 source: content/N2-multivariable-calculus/01-rn/03-rn-other-norms.md
-source_hash: "5b93c6fb"
+source_hash: "0fc24145"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,17 @@ Một **chuẩn** trên $\mathbb{R}^n$ là một hàm $\nu \colon \mathbb{R}^n \
 3. $\nu(\mathbf{x} + \mathbf{y}) \le \nu(\mathbf{x}) + \nu(\mathbf{y})$.
 :::
 
+::: lean def:rn-norm
+:::
+
 Chuẩn Euclid là một chuẩn, theo @prop:length-rules và bất đẳng thức tam giác. Một chuẩn cho một khoảng cách $\nu(\mathbf{x} - \mathbf{y})$ với ba tính chất của @prop:rn-distance-rules, bằng cùng một chứng minh. Ta giữ ký hiệu $\lVert \mathbf{x} \rVert$ cho chuẩn Euclid, và viết các chuẩn khác với một chỉ số dưới hoặc với một chữ cái như $\nu$.
 
 ::: definition def:max-norm (Chuẩn max và chuẩn 1)
 **Chuẩn max** và **chuẩn 1** của một vectơ $\mathbf{x}$ trong $\mathbb{R}^n$ là
 $$ \lVert \mathbf{x} \rVert_\infty = \max\big( |x_1|, |x_2|, \dots, |x_n| \big) , \qquad \lVert \mathbf{x} \rVert_1 = |x_1| + |x_2| + \dots + |x_n| . $$
+:::
+
+::: lean def:max-norm
 :::
 
 Với $\mathbf{x} = (3, -4)$ ta được $\lVert \mathbf{x} \rVert_\infty = 4$, $\lVert \mathbf{x} \rVert = 5$ và $\lVert \mathbf{x} \rVert_1 = 7$. Chuẩn 1 là khoảng cách của chiếc taxi, và chuẩn max là khoảng cách của quân vua. Các tên gọi đến từ một họ chuẩn $\lVert \mathbf{x} \rVert_p = (|x_1|^p + \dots + |x_n|^p)^{1/p}$ với $p \ge 1$, họ này chứa chuẩn Euclid ứng với $p = 2$ và dần tới chuẩn max khi $p \to \infty$.
@@ -31,6 +37,9 @@ Các hàm $\lVert \cdot \rVert_\infty$ và $\lVert \cdot \rVert_1$ là các chu�
 
 ::: proof
 Cả hai đều là tổng hoặc giá trị lớn nhất của các số $|x_i| \ge 0$, và cả hai bằng 0 chỉ khi mọi $x_i$ bằng 0. Vì $|c x_i| = |c| \, |x_i|$, cả hai thỏa mãn quy tắc 2. Với quy tắc 3, bất đẳng thức tam giác của N1 cho $|x_i + y_i| \le |x_i| + |y_i|$ với mọi $i$. Cộng theo $i$ ta được $\lVert \mathbf{x} + \mathbf{y} \rVert_1 \le \lVert \mathbf{x} \rVert_1 + \lVert \mathbf{y} \rVert_1$. Với chuẩn max, $|x_i| + |y_i| \le \lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$ với mọi $i$, nên số $|x_i + y_i|$ lớn nhất không vượt quá $\lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$.
+:::
+
+::: lean prop:rn-max-one-norms
 :::
 
 [Hình cầu đơn vị]{.idx} của một chuẩn $\nu$ là tập $\{\mathbf{x} : \nu(\mathbf{x}) \le 1\}$. @fig:rn-unit-balls cho thấy ba hình cầu đơn vị trong mặt phẳng: một hình vuông dựng trên một đỉnh với chuẩn 1, một hình tròn với chuẩn Euclid và một hình vuông với chuẩn max. Trong $\mathbb{R}^3$ chúng là một hình bát diện, một khối cầu và một hình lập phương. Mỗi hình cầu đơn vị đối xứng qua gốc tọa độ, và khi chứa hai điểm thì nó chứa đoạn thẳng nối chúng; @exr:rn-minkowski chứng tỏ rằng các tính chất này đặc trưng cho hình cầu đơn vị của các chuẩn.
@@ -48,11 +57,17 @@ $$ \lVert \mathbf{x} \rVert_\infty \le \lVert \mathbf{x} \rVert \le \lVert \math
 Gọi $|x_j|$ là số lớn nhất trong các số $|x_i|$. Khi đó $\lVert \mathbf{x} \rVert_\infty^2 = x_j^2 \le x_1^2 + \dots + x_n^2 = \lVert \mathbf{x} \rVert^2$, đó là bất đẳng thức thứ nhất. Khai triển bình phương của một tổng cho $\lVert \mathbf{x} \rVert_1^2 = \sum_i x_i^2 + \sum_{i \ne k} |x_i| |x_k| \ge \lVert \mathbf{x} \rVert^2$, đó là bất đẳng thức thứ hai. Bất đẳng thức thứ ba là @eq:rn-cauchy-schwarz với $|x_i|$ thay cho $x_i$ và với $y_i = 1$ với mọi $i$. Bất đẳng thức thứ tư đúng vì mỗi $x_i^2 \le x_j^2$, nên $\lVert \mathbf{x} \rVert^2 \le n x_j^2$.
 :::
 
+::: lean prop:rn-norm-inequalities
+:::
+
 Không hằng số nào trong @eq:rn-norm-inequalities có thể làm nhỏ hơn. Với $\mathbf{x} = \mathbf{e}_1$ hai bất đẳng thức đầu là đẳng thức, và với $\mathbf{x} = (1, 1, \dots, 1)$ hai bất đẳng thức cuối là đẳng thức: $\lVert \mathbf{x} \rVert_1 = n$, $\lVert \mathbf{x} \rVert = \sqrt n$ và $\lVert \mathbf{x} \rVert_\infty = 1$. Các hằng số tăng theo $n$, nên trong số chiều cao các chuẩn có thể khác nhau một thừa số lớn. Tuy vậy, với mỗi $n$ cố định, mỗi chuẩn không vượt quá một bội cố định của mỗi chuẩn khác.
 
 ::: definition def:equivalent-norms (Các chuẩn tương đương)
 Hai chuẩn $\nu$ và $\mu$ trên $\mathbb{R}^n$ là **các chuẩn tương đương** nếu có các số $c > 0$ và $C > 0$ sao cho
 $$ c \, \mu(\mathbf{x}) \le \nu(\mathbf{x}) \le C \, \mu(\mathbf{x}) \quad \text{với mọi } \mathbf{x} \text{ trong } \mathbb{R}^n . $$
+:::
+
+::: lean def:equivalent-norms
 :::
 
 Theo ngôn ngữ hình cầu, bất đẳng thức $\nu(\mathbf{x}) \le C \mu(\mathbf{x})$ nói rằng hình cầu $\mu(\mathbf{x}) \le r/C$ nằm trong hình cầu $\nu(\mathbf{x}) \le r$. Vậy các chuẩn tương đương có các hình cầu lồng nhau, như trong @fig:rn-norm-equivalence: mỗi hình cầu của một chuẩn chứa một hình cầu của chuẩn kia có cùng tâm, và nằm trong một hình cầu khác như thế. Theo @prop:rn-norm-inequalities, chuẩn max, chuẩn Euclid và chuẩn 1 tương đương với nhau.

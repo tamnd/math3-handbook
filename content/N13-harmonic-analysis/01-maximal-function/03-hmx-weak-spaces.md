@@ -39,7 +39,7 @@ For $p \ge 1$ there is a triangle inequality with the factor $2$, by @eq:hmx-dis
 
 ## A weak bound gives strong bounds below
 
-::: proposition prop:hmx-kolmogorov (Kolmogorov's inequality)
+::: proposition prop:hmx-kolmogorov (Kolmogorov's inequality) {lean="none: this library has the weak Lp spaces, but not this inequality"}
 Let $0 < q < p < \infty$, let $f \in L^{p,\infty}(\mu)$, and let $E$ be a measurable set with $\mu(E) < \infty$. Then
 $$ \int_E |f|^q \, d\mu \le \frac{p}{p - q} \, \mu(E)^{1 - q/p} \, \lVert f \rVert_{p,\infty}^q . $$ {#eq:hmx-kolmogorov}
 :::

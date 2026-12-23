@@ -18,7 +18,7 @@ In $\operatorname{Spec} A$ the prime $\mathfrak{q}$ is a specialization of $\mat
 
 Every closed set is stable under specialization. The converse is false. The set of all closed points of $\mathbb{A}^1_k$ is stable under specialization, and it is not closed. It is the image of the disjoint union of the schemes $\operatorname{Spec}\kappa(x)$ over all closed points $x$. This union is not quasi-compact, and the next theorem shows that this is the reason.
 
-::: theorem thm:vlc-closed-image (Images and specialization)
+::: theorem thm:vlc-closed-image (Images and specialization) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to Y$ be a quasi-compact morphism.
 
 1. Each point of $\overline{f(X)}$ is a specialization of a point of $f(X)$.
@@ -33,7 +33,7 @@ Let $I$ be the kernel of $A \to B$. If $a \in A$ vanishes on $f(X)$, then its im
 
 With the reduced structure on a closed subset the theorem describes closed maps.
 
-::: corollary cor:vlc-closed-map (Closed maps lift specializations)
+::: corollary cor:vlc-closed-map (Closed maps lift specializations) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to Y$ be a quasi-compact morphism. The following are equivalent.
 
 1. $f(Z)$ is closed for every closed subset $Z$ of $X$.
@@ -52,7 +52,7 @@ Let $R$ be a [[valuation-ring|valuation ring]] with the fraction field $K$. It i
 Left: a closed set $Z$ with its generic point $\eta$ and a point $x$ on it. Right: the local ring $A$ of $x$ on $Z$ lies in the field $\kappa(\eta)$, and this field lies in $K$. The valuation ring $R$ lies between $A$ and $K$. Its maximal ideal meets $A$ in the maximal ideal of $A$.
 :::
 
-::: proposition prop:vlc-valuation (Specializations and valuation rings)
+::: proposition prop:vlc-valuation (Specializations and valuation rings) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme, $\eta \in X$, and let $x$ be a specialization of $\eta$. Let $\sigma : \kappa(\eta) \to K$ be a homomorphism to a field $K$. Then there are a valuation ring $R$ of $K$ and a morphism $h : \operatorname{Spec} R \to X$ such that
 
 1. the composite $\operatorname{Spec} K \to \operatorname{Spec} R \to X$ is the morphism of the pair $(\eta, \sigma)$;

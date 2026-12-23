@@ -1,7 +1,7 @@
 ---
 title: "Ma trận kiểm tra chẵn lẻ"
 source: content/D5-coding-theory/02-linear-codes/03-lcod-parity.md
-source_hash: "53a429b2"
+source_hash: "1a468242"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bên nhận hỏi: từ này có phải là một từ mã không? Mã Hamming c
 ::: definition def:lcod-parity-check (Ma trận kiểm tra chẵn lẻ)
 Một **ma trận kiểm tra chẵn lẻ** của một mã $[n, k]_q$ $C$ với $k < n$ là một ma trận $H$ cỡ $(n - k) \times n$ trên $\mathbb{F}_q$ có hạng $n - k$ và thỏa mãn
 $$ C = \{ x \in \mathbb{F}_q^n : H x^{\mathsf T} = 0 \} . $$ {#eq:lcod-check}
+:::
+
+::: lean def:lcod-parity-check
 :::
 
 Mỗi hàng của $H$ là một phương trình tuyến tính, một phép kiểm tra chẵn lẻ, mà mọi từ mã thỏa mãn. Cho $H$ là một ma trận cỡ $r \times n$ có hạng $r$ trên $\mathbb{F}_q$. [[null-space|Không gian null]] của nó là một không gian con, theo chứng minh của @thm:null-space-subspace, đúng trên mọi trường. Ánh xạ $x \mapsto H x^{\mathsf T}$ có ảnh $\mathbb{F}_q^r$, nên theo @thm:rank-nullity-maps không gian null có số chiều $k = n - r$. Vậy mọi $H$ như vậy là một ma trận kiểm tra chẵn lẻ của một mã $[n, n - r]_q$. Ta còn phải chỉ ra rằng mọi mã đều có một ma trận như vậy.
@@ -27,6 +30,9 @@ là một ma trận kiểm tra chẵn lẻ của $C$. Mọi mã $[n, k]_q$ với
 $n - k$ cột cuối của $H$ tạo thành một ma trận đơn vị, nên $H$ có hạng $n - k$. Theo phép đếm ở trên, không gian null $N$ của nó có số chiều $k$. Tiếp theo, $H G^{\mathsf T} = -A^{\mathsf T} I_k + I_{n-k} A^{\mathsf T} = 0$, nên mỗi hàng của $G$ thuộc $N$, và $C \subseteq N$. Cả hai không gian có số chiều $k$, nên $C = N$.
 
 Với một mã tổng quát có $k \ge 1$, hoán vị các vị trí để đạt dạng $[\, I_k \mid A \,]$ (@thm:lcod-systematic), lấy $H$ như trên, và áp dụng hoán vị ngược cho các cột của $H$. Với $k = 0$, lấy $H = I_n$.
+:::
+
+::: lean prop:lcod-parity-from-generator
 :::
 
 ::: example ex:lcod-check-examples (Ba ma trận kiểm tra)
@@ -58,6 +64,9 @@ Cho $C \ne \{0\}$ là một mã tuyến tính với ma trận kiểm tra chẵn 
 Cho $c$ là một từ mã trọng số $w$. Theo @eq:lcod-column-combination, $\sum_{c_j \ne 0} c_j h_j = 0$, với mọi hệ số khác không. Vậy $w$ cột ở các vị trí có $c_j \ne 0$ phụ thuộc tuyến tính, và $\delta \le w$.
 
 Ngược lại, giả sử các cột ở các vị trí của một tập $J$ với $\lvert J \rvert = \delta$ là phụ thuộc. Khi đó có các $x_j$ với $j \in J$, không đồng thời bằng không, với $\sum_{j \in J} x_j h_j = 0$. Đặt $x_j = 0$ với $j \notin J$. Từ $x$ là một từ mã khác không có trọng số không quá $\delta$, nên $w \le \delta$.
+:::
+
+::: lean thm:lcod-columns
 :::
 
 Ta có $d \ge 2$ khi và chỉ khi không cột nào của $H$ bằng không. Ta có $d \ge 3$ khi và chỉ khi, thêm vào đó, không cột nào là bội của một cột khác. Với $q = 2$, điều này nói rằng các cột khác không và khác nhau.

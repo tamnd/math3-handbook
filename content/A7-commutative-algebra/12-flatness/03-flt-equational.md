@@ -9,6 +9,9 @@ Let $M$ be an $A$-module, $a_1, \dots, a_n \in A$ and $x_1, \dots, x_n \in M$ wi
 $$ x_i = \sum_{j = 1}^{q} b_{ij} y_j \ \text{ for all } i, \qquad \sum_{i = 1}^{n} a_i b_{ij} = 0 \ \text{ for all } j . $$ {#eq:flt-trivial}
 :::
 
+::: lean def:flt-trivial-relation
+:::
+
 The second set of equations takes place in $A$ and has nothing to do with $M$. It forces $\sum_i a_i x_i = \sum_j \bigl(\sum_i a_i b_{ij}\bigr) y_j = 0$. In matrix form, with rows $a = (a_i)$ and columns $x = (x_i)$, $y = (y_j)$, the relation $ax = 0$ is trivial when $x = By$ with $aB = 0$ (@fig:flt-equational). In $M = A$ every relation is trivial, with $q = 1$, $y_1 = 1$ and $b_{i1} = x_i$. In $M = \mathbb{Z}/2$ over $\mathbb{Z}$ the relation $2 \cdot \bar 1 = 0$ is not. It would need $b_{1j} \in \mathbb{Z}$ with $2 b_{1j} = 0$ and $\bar 1 = \sum_j b_{1j} y_j$, so all $b_{1j} = 0$ and $\bar 1 = 0$.
 
 ::: figure fig:flt-equational {fig=a7-flt-equational width=0.9}
@@ -35,6 +38,9 @@ $$ z = \sum_i a_i \otimes \sum_j b_{ij} y_j = \sum_j \Bigl(\sum_i a_i b_{ij}\Big
 since the $b_{ij}$ lie in $A$ and move across the tensor sign.
 :::
 
+::: lean thm:flt-equational
+:::
+
 This is the **equational criterion for flatness**. It turns flatness into a property of finite systems of linear equations: every solution in $M$ is a combination of solutions in $A$. Part 3 can also be derived from part 2 by hand, without tensor products (@exr:flt-equational).
 
 ## Building flat modules
@@ -49,6 +55,9 @@ Direct sums of flat modules and their direct summands are flat (A6, @prop:injf-p
 ::: proof
 1. Let $\sum_i a_i x_i = 0$ in the direct limit $M$, with finitely many $x_i$. They come from elements $x_i'$ of one $M_j$. The element $\sum_i a_i x_i'$ goes to $0$ in $M$, so after passing to a larger index it is $0$ in $M_j$. This relation is trivial, since $M_j$ is flat. The images in $M$ of the elements $y$ of @eq:flt-trivial, with the same $b_{ij}$, show that $\sum_i a_i x_i = 0$ is trivial.
 2. Let $\sum_i a_i (x_i/s) = 0$ in $S^{-1}M$, with a common denominator. Then $\sum_i a_i (u x_i) = 0$ in $M$ for some $u \in S$. This relation is trivial, so $u x_i = \sum_j b_{ij} y_j$ with $\sum_i a_i b_{ij} = 0$. Hence $x_i/s = \sum_j b_{ij}\, y_j/(us)$, and the relation in $S^{-1}M$ is trivial.
+:::
+
+::: lean prop:flt-limits
 :::
 
 For example, $\mathbb{Q}$ is the union of the free groups $\frac{1}{n!}\mathbb{Z}$, so it is flat over $\mathbb{Z}$, although it is not projective (A6, @prop:injf-q-not-projective). Lazard proved a converse to part 1: every flat module is a direct limit of finitely generated free modules [@lazard1969]. We do not use it.

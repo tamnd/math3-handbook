@@ -26,6 +26,9 @@ So along the even weights the multiplicities rise up to the weight $0$ and then 
 The [weight diagram]{.idx} of a module $V$ of finite dimension over $\mathfrak{sl}_2$ is the row of integers with $n_\lambda$ dots stacked over each integer $\lambda$.
 :::
 
+::: lean def:sltw-weight-diagram
+:::
+
 @fig:sltw-weight-diagram shows an example. Suppose that $V$ is a direct sum of irreducible modules, and let $a_m$ be the number of summands isomorphic to $V(m)$. Then @eq:sltw-count-strings with one $j$ for each summand gives $n_m = a_m + a_{m+2} + a_{m+4} + \dots$ for $m \ge 0$, so
 $$ a_m = n_m - n_{m+2} \qquad (m \ge 0) . $$ {#eq:sltw-multiplicity}
 In particular the numbers $a_m$ depend only on $V$, not on the way in which it was written as a sum.

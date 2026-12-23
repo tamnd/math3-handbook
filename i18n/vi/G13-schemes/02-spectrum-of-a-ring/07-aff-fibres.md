@@ -1,7 +1,7 @@
 ---
 title: "Các thớ của một ánh xạ giữa các phổ"
 source: content/G13-schemes/02-spectrum-of-a-ring/07-aff-fibres.md
-source_hash: "ed9b95d5"
+source_hash: "d22b0439"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Các vành khác nhau, nhưng cả bốn đều có số chiều $2$ trên trư�
 Phổ của $\mathbb{Z}[i]$ trên phổ của $\mathbb{Z}$, với các số nguyên tố đến $29$. Chương trình tìm các nhân tử của $x^2 + 1$ modulo $p$. Hai chấm: $p$ là tích của hai số nguyên tố Gauss không liên kết với nhau, và một trong hai số đó được ghi ra. Một chấm rỗng: $p$ là một số nguyên tố Gauss, với trường thặng dư có $p^2$ phần tử. Chấm có vòng tròn trên $2$ là một điểm kép.
 :::
 
-::: proposition prop:aff-fibre-degree (Các điểm được đếm theo bậc của chúng)
+::: proposition prop:aff-fibre-degree (Các điểm được đếm theo bậc của chúng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $B$ là một $A$-đại số và là một $A$-môđun tự do hạng $n$, và cho $y \in \operatorname{Spec} A$. Thớ trên $y$ có hữu hạn điểm $x_1, \dots, x_r$. Vành của nó là tích của các vành địa phương $F_1, \dots, F_r$ của nó tại các điểm này, và
 $$ \sum_{i = 1}^r e_i \, [\kappa(x_i) : \kappa(y)] = n , $$ {#eq:aff-degree}
 trong đó $e_i \ge 1$ là độ dài của vành $F_i$ như một môđun trên chính nó.

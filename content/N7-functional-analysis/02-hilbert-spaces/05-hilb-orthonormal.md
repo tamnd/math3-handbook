@@ -20,6 +20,9 @@ So at most countably many of the numbers $\langle e_i, x \rangle$ are nonzero.
 For each finite set $F \subseteq I$, the list $(e_i)_{i \in F}$ is orthonormal, and @prop:cip-bessel gives $\sum_{i \in F} |\langle e_i, x \rangle|^2 \le \lVert x \rVert^2$. The proof of @prop:cip-bessel works for real scalars too. Take the supremum over $F$.
 :::
 
+::: lean prop:hilb-bessel
+:::
+
 Next we sum the series $\sum c_k e_k$ in a Hilbert space.
 
 ::: lemma lem:hilb-series (Orthogonal series)
@@ -32,12 +35,18 @@ Let $S_n = \sum_{k \le n} c_k e_k$. By Pythagoras, $\lVert S_n - S_m \rVert^2 = 
 Let $s$ and $s'$ be the sums of the series in two orders. For each $j$, $\langle e_j, s \rangle = c_j = \langle e_j, s' \rangle$, by the continuity of the inner product. So $s - s' \perp e_j$ for each $j$. Both $s$ and $s'$ are limits of finite combinations of the $e_k$, so by continuity $\langle s - s', s \rangle = \langle s - s', s' \rangle = 0$. Thus $\lVert s - s' \rVert^2 = \langle s - s', s \rangle - \langle s - s', s' \rangle = 0$.
 :::
 
+::: lean lem:hilb-series
+:::
+
 So for a family $(e_i)_{i \in I}$ and $\sum_{i \in I} |c_i|^2 < \infty$, the sum $\sum_{i \in I} c_i e_i$ over the countably many nonzero $c_i$ has a meaning.
 
 ## Complete orthonormal systems
 
 ::: definition def:hilb-complete-system (Complete orthonormal system)
 An orthonormal family $(e_i)_{i \in I}$ in a Hilbert space $H$ is a **complete orthonormal system** if the only vector orthogonal to each $e_i$ is $0$.
+:::
+
+::: lean def:hilb-complete-system
 :::
 
 By @prop:hilb-perp-perp, the family is complete if and only if the finite combinations of the $e_i$ are dense in $H$. Other names are orthonormal basis and Hilbert basis, although most vectors are infinite sums of the $e_i$. In $\ell^2$, the unit vectors form a complete orthonormal system: if $\langle e_k, x \rangle = x_k = 0$ for all $k$, then $x = 0$. The family $e_2, e_3, \ldots$ is not complete, since $e_1$ is orthogonal to it.
@@ -57,6 +66,9 @@ Suppose 1, and let $x \in H$. By @prop:hilb-bessel and @lem:hilb-series, the sum
 Suppose 2. Let $S_n$ and $T_n$ be partial sums of the series of $x$ and $y$, over the same growing finite sets of indices that contain the nonzero coefficients of both. Then $\langle S_n, T_n \rangle$ is a finite sum of the products $\overline{\langle e_i, x \rangle} \langle e_i, y \rangle$, and it tends to $\langle x, y \rangle$. This is 4. Statement 3 is 4 with $y = x$. Last, suppose 3, and let $x$ be orthogonal to each $e_i$. Then $\lVert x \rVert^2 = 0$, so the family is complete.
 :::
 
+::: lean thm:hilb-parseval
+:::
+
 The equality in part 3, and its form in part 4, is **Parseval's identity**. Part 2 is the expansion of $x$, with the Fourier coefficients $\langle e_i, x \rangle$ of A1.
 
 For a complete family, the theorem and @lem:hilb-series together say that the map $x \mapsto (\langle e_i, x \rangle)_{i \in I}$ is a linear bijection from $H$ onto $\ell^2(I)$, the space of the families $(c_i)_{i \in I}$ with $\sum |c_i|^2 < \infty$. It keeps inner products, by part 4. Such a map is unitary, as in A2.
@@ -69,6 +81,9 @@ Each orthonormal family in a Hilbert space $H$ is part of a complete orthonormal
 
 ::: proof
 Let $\mathcal{E}$ be an orthonormal set in $H$. Order the orthonormal sets that contain $\mathcal{E}$ by inclusion. The union of a chain of such sets is orthonormal, since any two of its vectors lie in one set of the chain. By Zorn's lemma (@thm:fld-zorn) there is a maximal orthonormal set $\mathcal{B} \supseteq \mathcal{E}$. If $x \ne 0$ were orthogonal to all of $\mathcal{B}$, then $\mathcal{B} \cup \{ x / \lVert x \rVert \}$ would be a larger orthonormal set. So $\mathcal{B}$ is complete. For $H \ne \{0\}$, start with $\mathcal{E} = \{ x / \lVert x \rVert \}$ for some $x \ne 0$.
+:::
+
+::: lean prop:hilb-zorn
 :::
 
 The proof gives no formula. In practice a complete system comes from the Gram-Schmidt process. Let $x_1, x_2, \ldots$ be linearly independent vectors whose finite combinations are dense in $H$. The Gram-Schmidt process (@alg:cip-gram-schmidt) gives an orthonormal sequence $(e_n)$ with $\operatorname{span}\{e_1, \dots, e_n\} = \operatorname{span}\{x_1, \dots, x_n\}$ for each $n$. So the finite combinations of the $e_n$ are dense, and $(e_n)$ is complete.
@@ -116,6 +131,9 @@ The functions $q_n = v_n / \lVert v_n \rVert$, $n \ge 0$, form a complete orthon
 The $v_n$ are orthogonal, so the $q_n$ are orthonormal. The span of $q_0, \dots, q_n$ is the span of $1, x, \dots, x^n$, so the finite combinations of the $q_n$ are the polynomials. Let $f \in L^2[-1, 1]$ and $\varepsilon > 0$. By @thm:lsp-dense there is a continuous $g$ on $[-1, 1]$ with $\lVert f - g \rVert_2 < \varepsilon$. Take $g$ with compact support in $\mathbb{R}$ and cut it down to $[-1, 1]$. By Weierstrass's theorem (@thm:sw-weierstrass) there is a polynomial $p$ with $|g - p| < \varepsilon$ on $[-1, 1]$, so $\lVert g - p \rVert_2 \le \sqrt2 \, \varepsilon$. So the polynomials are dense, and the system is complete.
 :::
 
+::: lean prop:hilb-legendre
+:::
+
 By the norms of the $P_n$, $q_n = \sqrt{(2n + 1)/2} \, P_n$.
 
 ::: example ex:hilb-legendre-abs (The Legendre series of $|x|$)
@@ -140,6 +158,9 @@ A Hilbert space with a countable dense subset (@def:mtop-separable) is a **separ
 
 ::: theorem thm:hilb-separable (Separable Hilbert spaces)
 Let $H$ be a Hilbert space. Then $H$ is separable if and only if it has a countable complete orthonormal system. In this case there is a unitary map from $H$ onto $\mathbb{K}^n$ for some $n$, or onto $\ell^2$.
+:::
+
+::: lean thm:hilb-separable
 :::
 
 @exr:hilb-separable gives the proof. One direction applies the Gram-Schmidt process to a dense sequence. The other uses the finite combinations of the $e_k$ with rational coefficients.

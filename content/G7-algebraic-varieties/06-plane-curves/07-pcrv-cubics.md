@@ -21,6 +21,9 @@ $$ F = y^2z - x^3 - axz^2 - bz^3 \qquad \text{with } a, b \in k . $$ {#eq:pcrv-n
 3. An irreducible cubic that is not smooth has exactly one singular point, a node or a cusp. If it is a node, then $F$ becomes $y^2z - x^3 - x^2z$ after a change of coordinates and multiplication by a constant. If it is a cusp, then $F$ becomes $y^2z - x^3$ in this way.
 :::
 
+::: lean thm:pcrv-cubics
+:::
+
 @fig:pcrv-cubics shows the possible real shapes.
 
 ::: figure fig:pcrv-cubics {fig=g7-pcrv-cubics width=0.95}

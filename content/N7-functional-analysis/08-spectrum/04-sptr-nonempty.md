@@ -18,6 +18,9 @@ $$ R(z) - R(w) = R(z) \big( (w - T) - (z - T) \big) R(w) = (w - z) \, R(z) R(w) 
 Exchange $z$ and $w$. This gives $R(w) - R(z) = (z - w) R(w) R(z)$. The sum of the two identities is $0 = (w - z) \big( R(z) R(w) - R(w) R(z) \big)$, so the two products agree for $z \ne w$. For $z = w$ there is nothing to prove.
 :::
 
+::: lean prop:sptr-resolvent-identity
+:::
+
 Divide @eq:sptr-resolvent-identity by $z - w$, and let $z \to w$. Since the resolvent is continuous (@thm:sptr-closed-bounded),
 $$ \frac{R(z) - R(w)}{z - w} = - R(z) R(w) \to - R(w)^2 . $$
 So the resolvent has a complex derivative, with values in $B(X)$.
@@ -45,6 +48,9 @@ On the circle $C_r$ run counterclockwise, $z = r e^{i\theta}$, $ds = - r \sin\th
 $$ 2 \pi \, m(r_2) - 2 \pi \, m(r_1) = \int_{C_{r_2}} P \, ds + Q \, dt - \int_{C_{r_1}} P \, ds + Q \, dt = \iint_\Gamma 0 \, dA = 0 . $$
 :::
 
+::: lean lem:sptr-cauchy-riemann
+:::
+
 The mean $m(r)$ is the average of $h$ over the circle with respect to the angle $\theta$. It is not the contour integral $\int h \, dz$ of N5, but part 2 plays the same part for means as Cauchy's theorem on an annulus plays for contour integrals. @fig:sptr-circles shows the circles for a matrix.
 
 ::: example ex:sptr-means-diagonal (Means for a diagonal matrix)
@@ -69,6 +75,9 @@ Let $r \to 0$. The function $g$ is continuous, so it is uniformly continuous on 
 Let $r \to \infty$. For $r \ge 2 \lVert T \rVert$ and $|z| = r$, @eq:sptr-neumann gives $\lVert R(z) \rVert \le 1/(r - \lVert T \rVert) \le 2/r$. So $|m| \le 2 \lVert f \rVert \lVert x \rVert / r$ for all large $r$, and $m = 0$.
 
 So $f(T^{-1} x) = 0$ for all $x \in X$ and $f \in X^*$. Take $x \ne 0$, which exists since $X \ne \{0\}$. Then $T^{-1} x \ne 0$. A norming functional of Section 4.3, in its complex form (@exr:hahn-complex-real), gives an $f \in X^*$ with $f(T^{-1} x) = \lVert T^{-1} x \rVert \ne 0$. This is a contradiction.
+:::
+
+::: lean thm:sptr-nonempty
 :::
 
 The proof needs complex scalars twice. The Cauchy-Riemann equations compare the derivatives in the directions $1$ and $i$, and the circles $r e^{i\theta}$ lie in the complex plane. The rotation of Section 8.1 shows that the theorem fails for real scalars. Section 8.7 gives a shorter proof with Liouville's theorem of N5.

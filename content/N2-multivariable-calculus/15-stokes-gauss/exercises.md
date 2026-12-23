@@ -115,6 +115,9 @@ A long straight wire along the $z$-axis carries an electric current. Up to a con
 Mathlib proves the divergence theorem on a box in $\mathbb{R}^{n+1}$ as `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` [@mathlib2026]. In this statement the space is `Fin (n + 1) → ℝ`, the box is `Set.Icc a b`, and the field is one function `f` with values in `Fin (n + 1) → E`, together with its derivative `f'`. The boundary term is a sum over the coordinates `i` of the differences of the integrals over the two faces orthogonal to `i`, written with `Fin.insertNth` and `Fin.succAbove`. The variant with a prime takes a family of functions, one for each coordinate. The hypotheses allow a countable set of points where the field has no derivative. Use the theorem with $n = 2$ and the empty set of bad points to state and prove @thm:gauss-box in Lean, for a field that is of class $C^1$ on all of $\mathbb{R}^3$.
 :::
 
+::: lean exr:sg-gauss-lean
+:::
+
 ::: exercise exr:sg-gauss-charge {level=4 source=gauss1813}
 In 1813 Gauss computed the attraction of a solid ellipsoid with integrals over its boundary surface, and he proved special cases of the divergence theorem for this purpose [@gauss1813]. This exercise proves Gauss's law for a continuous charge, and with it the theorem of Newton that a ball attracts outside points as if its mass sat at its centre.
 

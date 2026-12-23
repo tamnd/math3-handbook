@@ -1,7 +1,7 @@
 ---
 title: "Phép dựng (u | u + v)"
 source: content/D5-coding-theory/09-reed-muller/03-rmc-plotkin.md
-source_hash: "fbf82570"
+source_hash: "554cc88c"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Mã $\operatorname{RM}(r, m)$ có thể được cắt thành hai nửa: các đ
 ::: definition def:rmc-uuv (Phép dựng (u | u + v))
 Cho $C_1$ và $C_2$ là các mã tuyến tính độ dài $n$ trên $\mathbb{F}_q$. **Phép dựng (u | u + v)** tạo từ chúng mã độ dài $2n$
 $$ \{ (u, u + v) : u \in C_1, \ v \in C_2 \} . $$ {#eq:rmc-uuv}
+:::
+
+::: lean def:rmc-uuv
 :::
 
 ::: theorem thm:rmc-uuv (Tham số của phép dựng (u | u + v))
@@ -25,11 +28,14 @@ Lấy một từ khác không $(u, u + v)$. Nếu $v = 0$ thì $u \ne 0$ và tr�
 Cả hai cận đều đạt được: bởi $(u, u)$ với $\operatorname{wt}(u) = d_1$, và bởi $(0, v)$ với $\operatorname{wt}(v) = d_2$.
 :::
 
+::: lean thm:rmc-uuv
+:::
+
 Nếu một trong hai mã là $\{0\}$ thì khoảng cách của nó không có nghĩa. Với $C_2 = \{0\}$ và $C_1 \ne \{0\}$, mã mới có khoảng cách $2 d_1$, còn với $C_1 = \{0\}$ và $C_2 \ne \{0\}$, nó có khoảng cách $d_2$.
 
 ## Công thức đệ quy
 
-::: proposition prop:rmc-recursion (Mã Reed-Muller từ các mã ngắn hơn) {lean="none: needs the split of a Boolean polynomial by its last variable and a new numbering of the points of the cube; the proof is long"}
+::: proposition prop:rmc-recursion (Mã Reed-Muller từ các mã ngắn hơn) {lean="none: chứng minh cần tách một đa thức Boole theo biến cuối và đánh số lại các điểm của hình lập phương; chứng minh dài"}
 Cho $1 \le r \le m - 1$. Khi đó $\operatorname{RM}(r, m)$ là mã @eq:rmc-uuv với $C_1 = \operatorname{RM}(r, m - 1)$ và $C_2 = \operatorname{RM}(r - 1, m - 1)$.
 :::
 
@@ -45,7 +51,7 @@ với $g$ và $h$ là đa thức theo các biến $x_1, \dots, x_{m-1}$. Khi đ�
 Các mã $\operatorname{RM}(r, m)$ với $m \le 5$. Mỗi mã bên trong tam giác là mã $(u \mid u + v)$ của hai mã ở phía trên nó, $u$ lấy từ bên phải và $v$ lấy từ bên trái. Cạnh trái gồm các mã lặp, còn cạnh phải gồm các toàn không gian.
 :::
 
-::: theorem thm:rmc-distance (Khoảng cách tối thiểu) {lean="none: rests on prop:rmc-recursion"}
+::: theorem thm:rmc-distance (Khoảng cách tối thiểu) {lean="none: dựa trên prop:rmc-recursion"}
 Với $0 \le r \le m$, khoảng cách tối thiểu của $\operatorname{RM}(r, m)$ là $2^{m-r}$.
 :::
 
@@ -67,9 +73,12 @@ Cho $f$ và $g$ là các đa thức rút gọn với $\deg f \le r$ và $\deg g 
 Mã đối ngẫu có số chiều $2^m - \sum_{i \le r} \binom{m}{i} = \sum_{i \ge r+1} \binom{m}{i}$ theo @thm:lcod-dual-dimension. Thay $i$ bằng $m - i$, ta được $\sum_{i \le m - r - 1} \binom{m}{i}$, là số chiều của $\operatorname{RM}(m - r - 1, m)$. Vậy hai mã bằng nhau.
 :::
 
+::: lean thm:rmc-dual
+:::
+
 Với $m = 2r + 1$ ta có $m - r - 1 = r$, nên mã $\operatorname{RM}(r, 2r + 1)$ là tự đối ngẫu (@def:lcod-self-dual). Ví dụ là $\operatorname{RM}(1, 3)$ và $\operatorname{RM}(2, 5)$.
 
-::: proposition prop:rmc-extended-hamming (Các mã Hamming mở rộng) {lean="none: rests on prop:hgol-modify"}
+::: proposition prop:rmc-extended-hamming (Các mã Hamming mở rộng) {lean="none: dựa trên prop:hgol-modify"}
 Cho $m \ge 2$. Khi đó $\operatorname{RM}(m - 2, m)$ là mã mở rộng của mã Hamming nhị phân $\operatorname{Ham}(m, 2)$. Bit chẵn lẻ là chữ cái tại điểm 0.
 :::
 

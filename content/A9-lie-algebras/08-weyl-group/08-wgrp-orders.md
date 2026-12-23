@@ -66,6 +66,9 @@ Now @alg:wgrp-order gives the orders. For $E_8$ the sizes of the eight orbits ar
 Let $\Phi$ be an irreducible root system with the base $\alpha_1, \dots, \alpha_\ell$. The **Coxeter number of a root system** $\Phi$ is the order $h_W$ of the element $c = s_1s_2\cdots s_\ell$ of $W$.
 :::
 
+::: lean def:wgrp-coxeter-number
+:::
+
 In $A_2$ the element $c = s_1s_2$ is a rotation by $120^\circ$, so $h_W = 3$ (@fig:wgrp-coxeter-element-a2).
 
 ::: figure fig:wgrp-coxeter-element-a2 {fig=a9-wgrp-coxeter-element-a2 width=0.55}

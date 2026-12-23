@@ -15,6 +15,9 @@ $$ x F_x + y F_y + z F_z = d \, F . $$ {#eq:rsurf-euler}
 Let $F(x, y, z)$ be a homogeneous polynomial of degree $d \ge 1$, and let $C$ be its zero set in $\mathbb{P}^2$. The set $C$ is a **smooth projective plane curve** if $F_x$, $F_y$ and $F_z$ have no common zero in $\mathbb{C}^3 \setminus \{ 0 \}$.
 :::
 
+::: lean def:rsurf-projective-curve
+:::
+
 By @eq:rsurf-euler, a common zero of the three partial derivatives is a zero of $F$. So the condition says that $C$ has no singular point.
 
 ::: theorem thm:rsurf-projective-curve (Components of smooth projective curves are compact Riemann surfaces) {lean="none: Mathlib has no complex manifold structure on projective space or on a smooth curve in it"}
@@ -46,6 +49,9 @@ $$ F_x = 3 x^2 y + z^3 , \qquad F_y = x^3 + 3 y^2 z , \qquad F_z = y^3 + 3 z^2 x
 Let $(x, y, z)$ be a common zero. If $x = 0$, then $F_x = z^3$ gives $z = 0$, and then $F_z = y^3$ gives $y = 0$. The equations are invariant under the cyclic shift $x \mapsto y \mapsto z \mapsto x$, so $y = 0$ or $z = 0$ leads to $0$ in the same way. If $xyz \neq 0$, then $z^3 = -3 x^2 y$, $x^3 = -3 y^2 z$ and $y^3 = -3 z^2 x$. Multiplying gives $(xyz)^3 = -27 (xyz)^3$, so $28 (xyz)^3 = 0$, a contradiction.
 :::
 
+::: lean prop:rsurf-fermat-klein-smooth
+:::
+
 Over the field $\mathbb{F}_p$ with $p$ elements the same proof works when $28 \neq 0$, that is, for $p \neq 2, 7$. For $p = 7$ it fails, and the Klein quartic has the singular point $(1 : 2 : 4)$ over $\mathbb{F}_7$: there $F = 98$, $F_x = 70$, $F_y = 49$ and $F_z = 56$, all divisible by $7$. Since $\mathbb{P}^2(\mathbb{F}_p)$ has $p^2 + p + 1$ points, a computer finds such points by search.
 
 ::: algorithm alg:rsurf-singular (Points and singular points over a finite field)
@@ -54,6 +60,9 @@ Over the field $\mathbb{F}_p$ with $p$ elements the same proof works when $28 \n
 3. For each point compute $F$, $F_x$, $F_y$ and $F_z$ modulo $p$.
 4. Keep the points with $F = 0$, and among them those where the three partial derivatives vanish.
 5. return the number of points of $C$ over $\mathbb{F}_p$ and the list of singular points.
+:::
+
+::: lean alg:rsurf-singular
 :::
 
 The Go package `continuation` carries out @alg:rsurf-singular. For the Klein quartic it finds $3$, $4$, $6$ and $8$ points over $\mathbb{F}_2$, $\mathbb{F}_3$, $\mathbb{F}_5$ and $\mathbb{F}_7$. It finds no singular point over $\mathbb{F}_2$, $\mathbb{F}_3$ and $\mathbb{F}_5$, and the one singular point $(1 : 2 : 4)$ over $\mathbb{F}_7$. @fig:rsurf-fermat and @fig:rsurf-klein show the real points of the curves in the chart $z = 1$.

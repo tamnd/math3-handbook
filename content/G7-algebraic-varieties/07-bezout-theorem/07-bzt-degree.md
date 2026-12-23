@@ -12,6 +12,9 @@ Let $S = k[x_0, \dots, x_n]$, and let $X \subseteq \mathbb{P}^n$ be a nonempty p
 The polynomial $P_X$ is the **Hilbert polynomial of a projective variety** $X \subseteq \mathbb{P}^n$.
 :::
 
+::: lean def:bzt-hilbert-polynomial
+:::
+
 ::: proposition prop:bzt-hilbert-dimension (Dimension and leading coefficient) {lean="none: the Lean files define the Hilbert polynomial, but Mathlib has no relation between its degree and the dimension of a projective variety"}
 Let $X \subseteq \mathbb{P}^n$ be a nonempty projective variety of dimension $r$. Then $P_X$ has degree $r$, and its leading coefficient is $\delta/r!$ with an integer $\delta \ge 1$.
 :::
@@ -28,6 +31,9 @@ and the leading term is $\delta m^r/r!$. For $r = 0$ the last term is $0$ for la
 
 ::: definition def:bzt-degree (Degree)
 Let $X \subseteq \mathbb{P}^n$ be a nonempty projective variety of dimension $r$. The **degree of a projective variety** $X$ is $\deg X = r!$ times the leading coefficient of $P_X$.
+:::
+
+::: lean def:bzt-degree
 :::
 
 ::: example ex:bzt-degrees (Some degrees)
@@ -67,6 +73,9 @@ For $I = I(X)$ all $\mu_Z$ are $1$, because the localization of a radical ideal 
 
 ::: definition def:bzt-component-multiplicity (Multiplicity of a component)
 Let $X \subseteq \mathbb{P}^n$ be an irreducible projective variety with $\dim X \ge 1$, and $F$ a form of degree at least $1$ that is not $0$ on $X$. For a component $Z$ of $X \cap V(F)$ let $i_Z(X, F)$ be the length of the localization of $S/(I(X) + (F))$ at $I(Z)$.
+:::
+
+::: lean def:bzt-component-multiplicity
 :::
 
 By the lemma it is a finite number $\ge 1$. To compute it, choose a point $p \in Z$ and a linear form $L$ with $L(p) \ne 0$. A form $H$ of degree $h$ is $(H/L^h)L^h$, and $H/L^h$ is a function near $p$. So

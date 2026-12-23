@@ -1,7 +1,7 @@
 ---
 title: "Các tập đóng"
 source: content/G7-algebraic-varieties/01-affine-varieties/02-avar-topology.md
-source_hash: "7029fd34"
+source_hash: "045af898"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Trên $\mathbb{R}^2$ và $\mathbb{C}^2$ có khoảng cách. Trên bao đóng đ�
 Với $n \geq 0$, **không gian afin $n$ chiều** trên $k$ là tập $\mathbb{A}^n = k^n$ các điểm $a = (a_1, \dots, a_n)$ với $a_i \in k$. Các đa thức $f \in k[x_1, \dots, x_n]$ là các hàm của nó, với giá trị $f(a)$ tại điểm $a$. Ta gọi $\mathbb{A}^1$ là đường thẳng afin và $\mathbb{A}^2$ là mặt phẳng afin.
 :::
 
+::: lean def:avar-affine-space
+:::
+
 Hãy nhớ lại từ A4, @def:noeth-variety, tập không điểm $V(S)$ của một tập $S$ các đa thức và iđêan $I(X)$ của một tập $X$ các điểm. Một đa tạp afin là một tập $V(S)$, và nó có thể rỗng hoặc có nhiều mảnh. Trong chương này “đa tạp” nghĩa là “đa tạp afin”.
 
 ::: definition def:avar-topology (Tôpô Zariski của một đa tạp)
 Tôpô Zariski của $\mathbb{A}^n$ là tôpô trong đó các tập đóng là các đa tạp afin trong $\mathbb{A}^n$. Một đa tạp $X \subseteq \mathbb{A}^n$ mang tôpô của một không gian con, và đó là **tôpô Zariski của đa tạp**. Một tập con đóng của $X$ được gọi là một đa tạp con đóng của $X$, hay một đa tạp con.
+:::
+
+::: lean def:avar-topology
 :::
 
 Đây là một tôpô. Các tập $\emptyset = V(1)$ và $\mathbb{A}^n = V(0)$ là đóng. Hợp của hai tập đóng là đóng, vì $V(J) \cup V(J') = V(JJ')$ (A4, @prop:noeth-variety-operations). Giao của một họ bất kỳ là đóng: một điểm nằm trong mọi $V(J_i)$ khi và chỉ khi nó là không điểm của mọi đa thức trong tất cả các $J_i$. Vì chính $X$ là đóng, các tập con đóng của nó là các đa tạp nằm trong $X$.
@@ -55,6 +61,9 @@ Vì thế các tập đóng là nhỏ, còn các tập mở là lớn. Trên đ�
 
 ::: definition def:avar-irreducible (Đa tạp bất khả quy)
 Một đa tạp afin $X$ là một **đa tạp bất khả quy** nếu nó là một không gian tôpô bất khả quy: $X \neq \emptyset$, và $X$ không là hợp của hai tập con đóng đều khác $X$.
+:::
+
+::: lean def:avar-irreducible
 :::
 
 Đây là A7, @def:prsp-irreducible, cho tôpô Zariski. Một đường thẳng là bất khả quy, còn hai trục $V(xy) = V(x) \cup V(y)$ thì không.

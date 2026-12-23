@@ -1,7 +1,7 @@
 ---
 title: "Công thức Hopf-Lax"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/07-phj-hopf-lax.md
-source_hash: "69ca9186"
+source_hash: "69787a46"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ $$ \int D_vf \, \varphi \, dx = -\sum_i v_i \int f \varphi_{x_i} \, dx = \int v 
 Vậy $w = D_vf - v \cdot \nabla f$ bị chặn và $\int w\varphi = 0$ với mọi $\varphi$ như vậy. Với $\varphi$ là một hàm làm trơn quanh $x$, điều này nói rằng $w * \varphi_\varepsilon = 0$. Vì $w$ khả tích địa phương nên $w * \varphi_\varepsilon \to w$ hầu khắp nơi (@prop:ldiff-approximate-identity), do đó $w = 0$ hầu khắp nơi.
 
 Bước 3: mọi hướng cùng một lúc. Cho $v_1, v_2, \dots$ là một dãy trù mật trên mặt cầu đơn vị. Với hầu hết mọi $x$, gradient tồn tại và $D_{v_k}f(x) = v_k \cdot \nabla f(x)$ với mọi $k$. Ta chứng minh rằng $f$ khả vi tại một điểm $x$ như vậy. Đặt $Q(v, h) = \frac1h (f(x + hv) - f(x)) - v \cdot \nabla f(x)$. Khi đó $|Q(v, h) - Q(v', h)| \le (K + |\nabla f(x)|)|v - v'|$. Cho $\varepsilon > 0$. Vì mặt cầu compact, có hữu hạn vectơ $v_k$ sao cho mỗi vectơ đơn vị $v$ có một trong số chúng ở khoảng cách không quá $\varepsilon$. Với hữu hạn chỉ số $k$ này, ta có $|Q(v_k, h)| < \varepsilon$ nếu $0 < |h| < \delta$. Do đó $|Q(v, h)| \le (1 + K + |\nabla f(x)|)\varepsilon$ với mọi vectơ đơn vị $v$ và $0 < |h| < \delta$. Đây chính là tính khả vi tại $x$.
+:::
+
+::: lean prop:phj-rademacher
 :::
 
 Ta mở rộng hàm $u$ của @thm:phj-hopf-lax cho $t < 0$ bởi $u(x, -t) = u(x, t)$. Theo phần 3, hàm này là Lipschitz trên $\mathbb{R}^{n+1}$. Vậy $u$ khả vi tại hầu hết mọi điểm của $\mathbb{R}^n \times (0, \infty)$, và phương trình đúng tại các điểm đó.

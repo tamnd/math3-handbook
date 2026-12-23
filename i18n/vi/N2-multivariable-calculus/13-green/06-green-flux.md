@@ -1,7 +1,7 @@
 ---
 title: Lưu số và thông lượng
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "2e504e27"
+source_hash: "c7473a1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,11 +32,17 @@ Cho $\boldsymbol{\gamma}$ là một đường cong đóng chính quy với vect�
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot \mathbf{n} \, ds = \int_{\boldsymbol{\gamma}} P \, dy - Q \, dx . $$
 :::
 
+::: lean def:flux-plane
+:::
+
 Hai dạng này trùng nhau: $\mathbf{T} \, ds = (dx, dy)$, nên $\mathbf{n} \, ds = (dy, -dx)$, và $\mathbf{F} \cdot \mathbf{n} \, ds = P \, dy - Q \, dx$. Nếu $\mathbf{F}$ là vận tốc của chất lỏng, $\mathbf{F} \cdot \mathbf{n} \, ds$ là diện tích chất lỏng đi qua một phần tử độ dài $ds$ của đường cong trong một đơn vị thời gian, được tính là dương khi nó chảy ra.
 
 ::: definition def:divergence-plane (Độ phân kỳ trong mặt phẳng)
 Cho $\mathbf{F} = (P, Q)$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở $U \subseteq \mathbb{R}^2$. **Độ phân kỳ** của $\mathbf{F}$ là hàm
 $$ \operatorname{div} \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} \quad \text{trên } U . $$
+:::
+
+::: lean def:divergence-plane
 :::
 
 ::: proposition prop:green-flux-form (Định lý Green dạng thông lượng)

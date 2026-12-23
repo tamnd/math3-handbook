@@ -40,7 +40,7 @@ Left: a continuous function $f$ on a line with three zeros, its value at two poi
 
 The finite set with two points has the ring $k \times k$ with the [[idempotent-element|idempotent]] $e = (1, 0)$, which has $e^2 = e$. It is $1$ on one open piece and $0$ on the other one. On a locally ringed space every idempotent has this form.
 
-::: proposition prop:lrs-idempotents (Idempotents are open and closed sets)
+::: proposition prop:lrs-idempotents (Idempotents are open and closed sets) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a locally ringed space. The map $e \mapsto X_e$ is a bijection from the idempotents of $\Gamma(X, \mathcal{O}_X)$ to the subsets of $X$ that are both open and closed. The inverse map sends $U$ to the function that is $1$ on $U$ and $0$ on $X \setminus U$.
 
 So $X$ is connected and not empty exactly when $\Gamma(X, \mathcal{O}_X)$ has exactly two idempotents, $0$ and $1$, with $0 \ne 1$.

@@ -1,7 +1,7 @@
 ---
 title: Dạng toàn phương
 source: content/N2-multivariable-calculus/07-extrema/02-ext-quadratic.md
-source_hash: "9c804db9"
+source_hash: "b0ec6623"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Số $m$ lớn nhất như vậy là trị riêng nhỏ nhất của $A$.
 Mặt cầu đơn vị $S = \{\mathbf{u} : \lVert \mathbf{u} \rVert = 1\}$ đóng và bị chặn, nên nó compact theo @thm:heine-borel. Hàm $Q(\mathbf{u}) = \mathbf{u}^{\mathsf T} A \mathbf{u}$ là một đa thức theo các tọa độ, nên nó liên tục. Theo @thm:extreme-value-rn, nó đạt một giá trị nhỏ nhất $m = Q(\mathbf{u}_0)$ trên $S$. Vì $\mathbf{u}_0 \ne \mathbf{0}$, ta có $m > 0$. Với $\mathbf{h} \ne \mathbf{0}$, viết $\mathbf{h} = \lVert \mathbf{h} \rVert \mathbf{u}$ với $\mathbf{u} \in S$. Khi đó $Q(\mathbf{h}) = \lVert \mathbf{h} \rVert^2 Q(\mathbf{u}) \ge m \lVert \mathbf{h} \rVert^2$, và với $\mathbf{h} = \mathbf{0}$ cả hai vế đều bằng 0.
 
 Với khẳng định cuối, dùng @eq:ext-form-eigen. Vì $\lVert \mathbf{h} \rVert^2 = c_1^2 + \dots + c_n^2$, dạng toàn phương không nhỏ hơn $\lambda_{\min} \lVert \mathbf{h} \rVert^2$, với dấu bằng tại một vectơ riêng ứng với $\lambda_{\min}$. Vậy không có $m$ nào lớn hơn thỏa mãn.
+:::
+
+::: lean lem:ext-definite-bound
 :::
 
 ## Ma trận cỡ hai nhân hai

@@ -1,7 +1,7 @@
 ---
 title: "Vận tốc biến thiên"
 source: content/N9-partial-differential-equations/02-transport-characteristics/02-pfo-flow.md
-source_hash: "6297d03d"
+source_hash: "58dedc82"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ nên một lần nữa $u$ là hằng dọc theo quỹ đạo của mỗi hạt.
 
 ::: definition def:pfo-characteristic (Đường cong đặc trưng)
 Một **đường cong đặc trưng** của @eq:pfo-transport là một đường cong $t \mapsto (x(t), t)$ trong $\mathbb{R}^n \times \mathbb{R}$ với $x'(t) = b(x(t))$. Cách giải một phương trình cấp một bằng một phương trình vi phân thường dọc theo các đường cong như vậy là **phương pháp đường đặc trưng**.
+:::
+
+::: lean def:pfo-characteristic
 :::
 
 Cho $\varphi_t$ là [[ode-flow|dòng]] của $b$, tức là $\varphi_t(\xi)$ là vị trí vào thời điểm $t$ của hạt xuất phát tại $\xi$.

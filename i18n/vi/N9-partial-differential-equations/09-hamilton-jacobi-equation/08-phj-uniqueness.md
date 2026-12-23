@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm nào"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/08-phj-uniqueness.md
-source_hash: "5f51bb3a"
+source_hash: "51cbdea6"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Hãy so sánh các điểm gãy. Nghiệm $-|x| - \frac t2$ có một điểm g�
 ::: definition def:phj-semiconcave (Hàm nửa lõm)
 Một hàm liên tục $f \colon \mathbb{R}^n \to \mathbb{R}$ là **nửa lõm** với hằng số $C \ge 0$ nếu
 $$ f(x + z) - 2f(x) + f(x - z) \le C|z|^2 \qquad \text{với mọi } x, z \in \mathbb{R}^n . $$ {#eq:phj-semiconcave}
+:::
+
+::: lean def:phj-semiconcave
 :::
 
 Nếu $f$ thuộc lớp $C^2$, điều này có nghĩa là mọi trị riêng của $D^2f$ đều không vượt quá $C$. Một điểm gãy hướng lên được cho phép, và $-|x|$ có hằng số $0$. Hàm $|x|$ không nửa lõm, vì tại $x = 0$ vế trái bằng $2|z|$.

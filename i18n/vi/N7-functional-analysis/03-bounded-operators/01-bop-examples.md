@@ -1,7 +1,7 @@
 ---
 title: Bốn toán tử
 source: content/N7-functional-analysis/03-bounded-operators/01-bop-examples.md
-source_hash: "a516ccd6"
+source_hash: "54a228c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ (T_k f)(x) = \int_I k(x, y) \, f(y) \, dy $$
 hội tụ tuyệt đối với hầu hết $x \in J$, và $T_k$ là một toán tử bị chặn từ $L^2(I)$ vào $L^2(J)$. Khi đó $T_k$ là **toán tử tích phân** với nhân $k$.
 :::
 
+::: lean def:bop-integral-operator
+:::
+
 Từ “kernel” có hai nghĩa trong chương này. Nhân của một toán tử tích phân là hàm $k$, còn hạt nhân của một ánh xạ tuyến tính $T$ là không gian con $\ker T = \{ x : T x = 0 \}$. Mục 3.2 chỉ ra rằng mỗi $k \in L^2([0, 1]^2)$ cho một toán tử tích phân trên $L^2[0, 1]$ (@prop:bop-kernel-bound).
 
 ::: definition def:bop-volterra (Toán tử Volterra)
 **Toán tử Volterra** là toán tử $V$ trên $L^2[0, 1]$ với
 $$ (V f)(x) = \int_0^x f(y) \, dy . $$
 Nó là toán tử tích phân với nhân $k(x, y) = 1$ khi $y < x$ và $k(x, y) = 0$ khi $y \ge x$.
+:::
+
+::: lean def:bop-volterra
 :::
 
 Theo bất đẳng thức Cauchy-Schwarz, $|V f(x)| \le \sqrt{x} \, \lVert f \rVert$, nên $V f$ là một hàm liên tục với $V f(0) = 0$. Mỗi lần tác động $V$ nâng bậc của một lũy thừa lên một:
@@ -52,6 +58,9 @@ $$ S (x_1, x_2, x_3, \ldots) = (0, x_1, x_2, \ldots) , \qquad S^* (x_1, x_2, x_3
 Mỗi toán tử đó là một **toán tử dịch**.
 :::
 
+::: lean def:bop-shift
+:::
+
 Phép dịch phải bảo toàn chuẩn, $\lVert S x \rVert_p = \lVert x \rVert_p$, còn phép dịch trái chỉ có thể làm chuẩn nhỏ đi. Hai ánh xạ này không phải là nghịch đảo của nhau. $S^* S = I$, nhưng $S S^* x = (0, x_2, x_3, \ldots)$ thay số hạng đầu bằng $0$. Trong $\ell^2$ các tổng $\langle S x, y \rangle = \sum_k x_k y_{k+1} = \langle x, S^* y \rangle$ cho thấy $S^*$ là toán tử liên hợp của $S$, như với một ma trận trong A2 (@def:cip-adjoint). Điều này giải thích tên gọi.
 
 ::: example ex:bop-shift-geometric (Một dãy và các phép dịch của nó)
@@ -64,6 +73,9 @@ Dãy $x_k = 2^{1-k}$ biểu diễn bằng các cột tại $k = 1, \dots, 8$, c�
 
 ::: definition def:bop-multiplication (Toán tử nhân)
 Cho $g \in L^\infty[0, 1]$. **Toán tử nhân** $M_g$ trên $L^2[0, 1]$ là $(M_g f)(x) = g(x) f(x)$. Ta viết $M$ cho $M_g$ với $g(x) = x$.
+:::
+
+::: lean def:bop-multiplication
 :::
 
 Vì $|g f| \le \lVert g \rVert_\infty |f|$ hầu khắp nơi (@def:lsp-ess-sup), $\lVert M_g f \rVert \le \lVert g \rVert_\infty \lVert f \rVert$, và $M_g$ bị chặn. Một toán tử nhân là bản tương tự của một ma trận đường chéo, với các giá trị $g(x)$ thay cho các phần tử đường chéo.

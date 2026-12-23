@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.16pt" height="169.53pt" viewBox="0 0 373.16 169.53">
-<!-- figure n12-qfrm-extensions from figs/N12/n12-qfrm-extensions.py, function extensions; no label -->
-<metadata id="m3-figure">{"name": "n12-qfrm-extensions", "source": "figs/N12/n12-qfrm-extensions.py", "function": "extensions", "labels": [], "sha256": "83badcc3868e15ebdada46965f430e70eb94c3ecf27b15205412422a6917e3b9", "alt": "Two panels on the interval from 0 to 1. (a) Four curves: the Dirichlet sine arch, 0 at both ends and about 1.41 in the middle; the Robin curve for h = 10, close to it but positive at the ends; the flatter Robin curve for h = 1; the horizontal Neumann line at height 1. (b) The Krein extension: the horizontal line at height 1 and the rising straight line from about -1.73 to 1.73."}</metadata>
+<!-- figure n12-qfrm-extensions from figs/N12/n12-qfrm-extensions.py, function extensions; fig:qfrm-extensions -->
+<metadata id="m3-figure">{"name": "n12-qfrm-extensions", "source": "figs/N12/n12-qfrm-extensions.py", "function": "extensions", "labels": ["fig:qfrm-extensions"], "sha256": "83badcc3868e15ebdada46965f430e70eb94c3ecf27b15205412422a6917e3b9", "alt": "Two panels on the interval from 0 to 1. (a) Four curves: the Dirichlet sine arch, 0 at both ends and about 1.41 in the middle; the Robin curve for h = 10, close to it but positive at the ends; the flatter Robin curve for h = 1; the horizontal Neumann line at height 1. (b) The Krein extension: the horizontal line at height 1 and the rising straight line from about -1.73 to 1.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Engel"
 source: content/A9-lie-algebras/03-nilpotent-solvable/04-nsol-engel.md
-source_hash: "5f6dfb6e"
+source_hash: "d213cf7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một toán tử lũy linh $x$ đơn lẻ trên $V \ne 0$ triệt tiêu một ve
 
 ::: theorem thm:nsol-engel-common (Một vectơ chung bị các toán tử lũy linh triệt tiêu)
 Cho $V \ne 0$ là một không gian vectơ hữu hạn chiều trên một trường $k$, và cho $L$ là một đại số con của $\mathfrak{gl}(V)$ mà mọi phần tử là toán tử lũy linh. Khi đó có một vectơ $v \ne 0$ trong $V$ với $xv = 0$ cho mọi $x \in L$.
+:::
+
+::: lean thm:nsol-engel-common
 :::
 
 Chứng minh đi bằng quy nạp theo $\dim L$. Bước chính của nó tìm một iđêan có đối chiều $1$ trong $L$, dưới dạng một đại số con tối đại (@fig:nsol-engel-induction).
@@ -60,6 +63,9 @@ Cho $L$ là một đại số Lie hữu hạn chiều trên một trường $k$.
 
 ::: proof
 Nếu $L^n = 0$, thì $(\operatorname{ad} x)^n y \in L^n = 0$ với mọi $x$ và $y$, như trong @sec:nsol-nilpotent. Với chiều ngược lại ta dùng quy nạp theo $\dim L$. Nếu $L = 0$ thì không có gì phải chứng minh. Cho $L \ne 0$ và giả sử mọi $\operatorname{ad} x$ lũy linh. Các ánh xạ $\operatorname{ad} x$ tạo thành một đại số con $\operatorname{ad} L$ của $\mathfrak{gl}(L)$, là ảnh của đồng cấu $\operatorname{ad}$ của Chương 1, và các phần tử của nó lũy linh. Theo @thm:nsol-engel-common với $V = L$, có $z \ne 0$ trong $L$ với $[x, z] = 0$ cho mọi $x$. Vậy $Z(L) \ne 0$, và $L/Z(L)$ có số chiều nhỏ hơn. Với $x \in L$, ánh xạ $\operatorname{ad}(x + Z(L))$ trên $L/Z(L)$ được cảm sinh bởi $\operatorname{ad} x$, nên nó lũy linh. Bằng quy nạp $L/Z(L)$ lũy linh, và theo @prop:nsol-center, phần 2, $L$ cũng vậy.
+:::
+
+::: lean thm:nsol-engel
 :::
 
 ::: pitfall

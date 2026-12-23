@@ -21,6 +21,9 @@ Let $C = (c_{ij})$ be the Cartan matrix of a base with $n$ elements. The **Serre
 We write $L(C)$ for the Lie algebra over $\mathbb{C}$ with the generators $e_i, f_i, h_i$ and these relations (@def:pbw-relations).
 :::
 
+::: lean def:dynk-serre-relations
+:::
+
 Here $c_{ji} = \langle\alpha_j, \alpha_i\rangle \leq 0$ for $i \neq j$, so the exponent $1 - c_{ji}$ is $1$, $2$, $3$ or $4$. For $c_{ji} = 0$ the relation (S4) says $[e_i, e_j] = 0$. In general it says that the string of $\alpha_j$ along $\alpha_i$ ends at $\alpha_j - c_{ji}\alpha_i$.
 
 ::: proposition prop:dynk-serre-hold (The relations hold in $L$) {lean="none: needs the standard generators of a semisimple Lie algebra; Mathlib has the relations only in its own construction"}

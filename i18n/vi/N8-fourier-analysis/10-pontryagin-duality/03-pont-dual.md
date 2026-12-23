@@ -1,7 +1,7 @@
 ---
 title: "Nhóm đối ngẫu"
 source: content/N8-fourier-analysis/10-pontryagin-duality/03-pont-dual.md
-source_hash: "686a63fc"
+source_hash: "b46868c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Một đặc trưng của một nhóm LCA $G$ là một đồng cấu liên tục $\chi \colon G \to \mathbb{T}$. Khi xem là một hàm có giá trị phức, nó liên tục và thỏa mãn @eq:pont-wave.
 :::
 
+::: lean def:pont-character
+:::
+
 Trên một nhóm hữu hạn mọi đồng cấu đều liên tục, và đây là các đặc trưng của A5 và của @def:fagr-character. Nhóm $\mathbb{R}$ còn có những đồng cấu vào $\mathbb{T}$ không liên tục (@exr:pont-dual-examples).
 
 Tích $(\chi \psi)(x) = \chi(x) \psi(x)$ của hai đặc trưng là một đặc trưng. Hàm hằng $1$ là phần tử trung hòa, và nghịch đảo của $\chi$ là $\overline{\chi}$. Vậy các đặc trưng lập thành một nhóm abel, và ta cho nó một tôpô. Với một tập compact $K \subseteq G$ và $\varepsilon > 0$ cho
@@ -19,6 +22,9 @@ $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ với mọi 
 
 ::: definition def:pont-dual (Nhóm đối ngẫu)
 Ta gọi **đối ngẫu Pontryagin** $\hat G$ của một nhóm LCA $G$ là nhóm các đặc trưng của nó với [[compact-open-topology|tôpô compact-mở]] (@def:fsp-compact-open).
+:::
+
+::: lean def:pont-dual
 :::
 
 Theo @thm:fsp-compact-open-metric đây là tôpô của sự hội tụ đều trên các tập compact. Các tập $\chi \, W(K, \varepsilon)$ lập thành một cơ sở lân cận của $\chi$, vì $|\chi \psi - \chi| = |\psi - 1|$. Các phép toán của nhóm liên tục, vì $|\chi \psi - \chi' \psi'| \le |\chi - \chi'| + |\psi - \psi'|$ và $|\overline{\chi} - \overline{\chi'}| = |\chi - \chi'|$. Vậy $\hat G$ là một nhóm tôpô, và nó là Hausdorff theo @prop:fsp-hausdorff.

@@ -11,6 +11,9 @@ The **projective tangent space** of $X$ at $p = [a]$ is the linear subspace
 $$ \mathbb{T}_pX = \Big\{ [v] \in \mathbb{P}^n : \sum_{j = 0}^n \frac{\partial F}{\partial x_j}(a) \, v_j = 0 \text{ for all forms } F \in I(X) \Big\} . $$
 :::
 
+::: lean def:tspc-projective
+:::
+
 Another vector $a$ for $p$ multiplies each equation by a constant. As before, forms that generate $I(X)$ are enough. The point $p$ lies in $\mathbb{T}_pX$ by the identity of Euler: a form $F$ of degree $d$ satisfies
 $$ \sum_{j = 0}^n x_j \frac{\partial F}{\partial x_j} = d \cdot F . $$ {#eq:tspc-euler}
 For a monomial the left side counts its variables, and there are $d$ of them.

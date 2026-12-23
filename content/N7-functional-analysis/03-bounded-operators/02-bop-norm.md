@@ -31,6 +31,9 @@ Let $X$ and $Y$ be normed spaces.
 Part 1 is part 3 of @thm:nsp-bounded-continuous. For part 2, choose $x_0 \in X$ with $\varphi(x_0) = 1$. For $y \in Y$ let $T_y x = \varphi(x) \, y$. Then $T_y \in B(X, Y)$ and $\lVert T_y \rVert = \lVert \varphi \rVert \, \lVert y \rVert$. Let $(y_n)$ be a Cauchy sequence in $Y$. Then $\lVert T_{y_n} - T_{y_m} \rVert = \lVert \varphi \rVert \, \lVert y_n - y_m \rVert$, so $(T_{y_n})$ is a Cauchy sequence in $B(X, Y)$. It converges to some $T$. Then $y_n = T_{y_n} x_0 \to T x_0$, since $\lVert T_{y_n} x_0 - T x_0 \rVert \le \lVert T_{y_n} - T \rVert \, \lVert x_0 \rVert$.
 :::
 
+::: lean thm:bop-complete
+:::
+
 In all the spaces of this book we can write down a functional $\varphi \ne 0$, such as $x \mapsto x_1$ on $\ell^p$ or $f \mapsto \int_0^1 f$ on $L^2[0, 1]$. Chapter 4 proves that each normed space $X \ne \{0\}$ has one, by the Hahn-Banach theorem. So $B(X, Y)$ is complete exactly when $Y$ is complete.
 
 ## Shifts and multiplications
@@ -43,6 +46,9 @@ For $g \in L^\infty[0, 1]$, $\lVert M_g \rVert = \lVert g \rVert_\infty$.
 
 ::: proof
 Section 3.1 gave $\lVert M_g \rVert \le \lVert g \rVert_\infty$. Let $0 < c < \lVert g \rVert_\infty$. By @def:lsp-ess-sup the set $A = \{ x : |g(x)| > c \}$ has measure $m(A) > 0$. Let $f = \mathbb{1}_A$. Then $\lVert M_g f \rVert^2 = \int_A g^2 \ge c^2 m(A) = c^2 \lVert f \rVert^2$. So $\lVert M_g \rVert \ge c$ for each such $c$.
+:::
+
+::: lean prop:bop-mult-norm
 :::
 
 For $M$ the norm is $1$, but no $f \ne 0$ has $\lVert M f \rVert = \lVert f \rVert$. Indeed $x^2 f(x)^2 < f(x)^2$ wherever $0 < x < 1$ and $f(x) \ne 0$, so $\lVert M f \rVert < \lVert f \rVert$. The functions $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ have $\lVert f_n \rVert = 1$ and $\lVert M f_n \rVert \ge 1 - 1/n$. They put their mass near $x = 1$, where $x$ is largest.
@@ -60,6 +66,9 @@ $$ \lVert T_k \rVert \le \lVert k \rVert_{L^2} = \Big( \int_0^1 \!\! \int_0^1 k(
 
 ::: proof
 Let $f \in L^2[0, 1]$. By the Cauchy-Schwarz inequality on the square, $\iint |k(x, y) f(y)| \, dy \, dx \le \lVert k \rVert_{L^2} \lVert f \rVert$. So $k(x, y) f(y)$ is integrable on the square, and by Fubini's theorem $T_k f(x)$ is defined for almost every $x$ and is measurable in $x$. By Tonelli's theorem, $\int_0^1 k(x, y)^2 \, dy$ is finite for almost every $x$. For such $x$ the Cauchy-Schwarz inequality gives $|T_k f(x)|^2 \le \int_0^1 k(x, y)^2 \, dy \, \lVert f \rVert^2$. Integrate over $x$.
+:::
+
+::: lean prop:bop-kernel-bound
 :::
 
 For $V$ the bound is $1/\sqrt2$ again. For $K$ it is better: $\lVert k \rVert_{L^2}^2 = \frac1{90}$, so $\lVert K \rVert \le 1/\sqrt{90} \approx 0.1054$. This is close to the true value $1/\pi^2 \approx 0.1013$.
@@ -80,6 +89,9 @@ $$ \Big( \int_B k(x, y) |f(y)| \, d\nu(y) \Big)^2 \le \alpha \, p(x) \int_B k(x,
 Integrate over $x$. By Tonelli's theorem we may integrate over $x$ first on the right:
 $$ \int_A \Big( \int_B k |f| \, d\nu \Big)^2 d\mu \le \alpha \int_B \frac{f(y)^2}{q(y)} \Big( \int_A k(x, y) \, p(x) \, d\mu(x) \Big) d\nu(y) \le \alpha \beta \lVert f \rVert^2 . $$
 So the integral that defines $T f(x)$ converges absolutely for almost every $x$, and $\lVert T f \rVert^2 \le \alpha \beta \lVert f \rVert^2$.
+:::
+
+::: lean prop:bop-schur
 :::
 
 The weights should be close to the functions where $T$ stretches most. For $V$, the computation above suggests $p(x) = \sin(\pi x/2)$ and $q(y) = \cos(\pi y/2)$. Both are positive on $(0, 1)$.
@@ -107,6 +119,9 @@ $$ \sum_{j \ge 1} h_{ij} \, q_j = \sum_{j \ge 1} u\big(j - \tfrac12\big) , \qqua
 The functions $y^{-1/2}$ and $1/(y + c)$ are positive, decreasing and convex on $(0, \infty)$. So their product $u$ is convex, since $(v w)'' = v'' w + 2 v' w' + v w'' \ge 0$. For a convex $u$ the tangent at the midpoint of $[j - 1, j]$ lies below the graph. Integrating the tangent over the interval gives $u(j - \frac12) \le \int_{j-1}^j u$. Sum over $j$ and put $y = c t^2$:
 $$ \sum_{j \ge 1} u\big(j - \tfrac12\big) \le \int_0^\infty \frac{y^{-1/2}}{y + c} \, dy = \frac{2}{\sqrt{c}} \int_0^\infty \frac{dt}{1 + t^2} = \frac{\pi}{\sqrt{c}} = \pi \, p_i . $$
 So $\alpha = \beta = \pi$, and $\lVert H \rVert \le \pi$. The bound for the double sum follows from $|\langle H a, b \rangle| \le \lVert H a \rVert_2 \lVert b \rVert_2$.
+:::
+
+::: lean thm:bop-hilbert-inequality
 :::
 
 The constant $\pi$ is the best one (@exr:bop-schur-1911). The norms of the $n$ by $n$ sections of $H$ rise toward $\pi$ slowly, and at $n = 1000$ the norm is still below $2.45$ (@exr:bop-compute).

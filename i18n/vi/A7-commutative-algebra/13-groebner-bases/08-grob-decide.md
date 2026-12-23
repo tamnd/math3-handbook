@@ -1,7 +1,7 @@
 ---
 title: "Cơ sở Gröbner quyết định được gì"
 source: content/A7-commutative-algebra/13-groebner-bases/08-grob-decide.md
-source_hash: "71984f99"
+source_hash: "e43fe383"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $I = (f_1, \dots, f_s)$ là một iđêan của $P$, cho $f \in P$, và cho 
 
 ::: proof
 Theo thủ thuật Rabinowitsch (@lem:nlst-rabinowitsch), $f \in \operatorname{rad}(I)$ đúng khi $1$ nằm trong iđêan $(f_1, \dots, f_s, 1 - tf)$ của $P[t]$. Một iđêan là cả vành đúng khi cơ sở Gröbner rút gọn của nó là $\{1\}$.
+:::
+
+::: lean prop:grob-radical-membership
 :::
 
 Mệnh đề này đúng trên mọi trường. Nó quyết định $f$ có triệt tiêu trên mọi không điểm chung của $f_1, \dots, f_s$ trên $\overline{k}$ hay không.
@@ -38,6 +41,9 @@ Cho $I = (f_1, \dots, f_s)$ và $J = (h_1, \dots, h_m)$ là các iđêan của $
 Cho $f \in I \cap J$. Khi đó $tf$ và $(1 - t)f$ nằm trong $U$, và tổng $f$ của chúng cũng vậy.
 
 Ngược lại, cho $f \in U \cap P$. Khi đó $f = \sum_i a_i t f_i + \sum_j b_j (1 - t) h_j$ với $a_i, b_j \in P[t]$. Vì $f$ không chứa $t$, ta có thể thế giá trị bất kỳ cho $t$. Với $t = 1$ ta được $f = \sum_i a_i(1) f_i \in I$, và với $t = 0$ ta được $f = \sum_j b_j(0) h_j \in J$.
+:::
+
+::: lean prop:grob-intersection
 :::
 
 Vậy một cơ sở Gröbner của $U$ theo lex với $t$ là biến lớn nhất cho một cơ sở Gröbner của $I \cap J$, theo @thm:grob-elimination. Với $I = (x)$ và $J = (x^2, y)$ trong $k[x, y]$, cơ sở rút gọn của $U = (tx, (1 - t)x^2, (1 - t)y)$ theo lex với $t > x > y$ là

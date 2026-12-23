@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm của đa thức"
 source: content/D5-coding-theory/09-reed-muller/04-rmc-zeros.md
-source_hash: "db62d6d5"
+source_hash: "0fee8f2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Khoảng cách $2^{m-r}$ là một sự kiện về đa thức: một đa thức
 
 ## Các điểm có tọa độ 0 và 1
 
-::: proposition prop:rmc-zeros (Các giá trị khác không trên khối lập phương) {lean="none: an induction on the number of the variables of a polynomial that is multilinear; the proof is long"}
+::: proposition prop:rmc-zeros (Các giá trị khác không trên khối lập phương) {lean="none: chứng minh dùng quy nạp theo số biến của một đa thức đa tuyến tính; chứng minh dài"}
 Cho $0 \le r \le m$, và cho $F$ là một trường. Cho $f \ne 0$ là một đa thức trên $F$ theo $m$ biến, có bậc nhiều nhất là 1 theo mỗi biến và bậc toàn phần nhiều nhất là $r$. Khi đó $f$ khác không tại ít nhất $2^{m-r}$ điểm của $\{0, 1\}^m$.
 :::
 
@@ -38,6 +38,9 @@ với các đa thức $h_j$ theo $x_1, \dots, x_{m-1}$. Khi đó $\deg h_t \le d
 Cố định một điểm $x' \in \mathbb{F}_q^{m-1}$ và đếm các nghiệm $(x', x_m)$. Nếu $h_t(x') = 0$ thì có nhiều nhất $q$ nghiệm như vậy. Theo giả thiết quy nạp, điều này xảy ra với nhiều nhất $(d - t) q^{m-2}$ điểm $x'$. Nếu $h_t(x') \ne 0$ thì $f(x', x_m)$ là một đa thức bậc $t$ theo $x_m$, nên nó có nhiều nhất $t$ nghiệm. Có nhiều nhất $q^{m-1}$ điểm như vậy. Tổng cộng có nhiều nhất $(d - t) q^{m-2} \cdot q + t q^{m-1} = d q^{m-1}$ nghiệm.
 :::
 
+::: lean prop:rmc-zeros-q
+:::
+
 Với $d \le q$, cận này là chặt. Lấy $d$ phần tử khác nhau $\alpha_1, \dots, \alpha_d$ của $\mathbb{F}_q$ và đa thức $(x_1 - \alpha_1) \cdots (x_1 - \alpha_d)$. Với $d \ge q$, cận này không cho thông tin gì, vì chỉ có $q^m$ điểm. Hơn nữa khi đó một đa thức khác không có thể triệt tiêu ở mọi nơi, như đa thức $x_1^q - x_1$.
 
 ::: example ex:rmc-two-bounds (Đặt hai cận cạnh nhau)
@@ -48,7 +51,7 @@ Cho $f = x_1 x_2 + x_3 x_4$, với $m = 4$ và bậc toàn phần 2. Theo @prop:
 
 Định nghĩa của $\operatorname{RM}(r, m)$ vẫn có nghĩa trên $\mathbb{F}_q$. Ta có $x^q = x$ với mọi $x \in \mathbb{F}_q$, nên có thể hạ mỗi số mũ xuống nhiều nhất là $q - 1$. Các đa thức rút gọn khác nhau cho các hàm khác nhau (@exr:rmc-dim-q). Mã Reed-Muller tổng quát bậc $r$ gồm các từ $(f(x))_{x \in \mathbb{F}_q^m}$ với mọi đa thức $f$ có bậc toàn phần nhiều nhất là $r$. Độ dài của nó là $q^m$. Với $q = 2$, nó là $\operatorname{RM}(r, m)$. Với $m = 1$ và $r \le q - 1$, nó là mã Reed-Solomon $\operatorname{RS}_q[q, r + 1]$ của Chương 7.
 
-::: proposition prop:rmc-grm (Khoảng cách của các mã tổng quát) {lean="none: the theorem of Kasami, Lin and Peterson on the generalized codes is not in Mathlib; the proof is long"}
+::: proposition prop:rmc-grm (Khoảng cách của các mã tổng quát) {lean="none: Mathlib không có định lý của Kasami, Lin và Peterson về các mã tổng quát; chứng minh dài"}
 Cho $m \ge 1$ và $0 \le r < m(q - 1)$. Viết $r = a(q - 1) + b$ với các số nguyên $a \ge 0$ và $0 \le b < q - 1$. Khi đó mã Reed-Muller tổng quát bậc $r$ trên $\mathbb{F}_q$ theo $m$ biến có khoảng cách tối thiểu
 $$ d = (q - b) \, q^{m - a - 1} . $$ {#eq:rmc-grm}
 :::

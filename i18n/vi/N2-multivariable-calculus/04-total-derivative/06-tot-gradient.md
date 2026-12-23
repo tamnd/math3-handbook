@@ -1,7 +1,7 @@
 ---
 title: Gradient và mặt phẳng tiếp xúc
 source: content/N2-multivariable-calculus/04-total-derivative/06-tot-gradient.md
-source_hash: "9357da25"
+source_hash: "6b09fb89"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f \colon U \to \mathbb{R}$ có mọi đạo hàm riêng tại $\mathbf{a} \
 $$ \nabla f(\mathbf{a}) = \big( \partial_1 f(\mathbf{a}), \dots, \partial_n f(\mathbf{a}) \big) \in \mathbb{R}^n . $$ {#eq:tot-gradient}
 :::
 
+::: lean def:gradient
+:::
+
 Ký hiệu $\nabla$ được đọc là "nabla" hoặc "del". Khi $f$ khả vi tại $\mathbf{a}$, @thm:jacobian-represents-derivative cho $Df(\mathbf{a})\mathbf{h} = \nabla f(\mathbf{a}) \cdot \mathbf{h}$, và @eq:tot-remainder trở thành
 $$ f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \nabla f(\mathbf{a}) \cdot \mathbf{h} + \lVert \mathbf{h} \rVert \, \varepsilon(\mathbf{h}) , \qquad \varepsilon(\mathbf{h}) \to 0 . $$
 
@@ -25,6 +28,9 @@ $$ D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = \sum_{
 
 ::: proof
 Theo @prop:tot-directional-linear và @thm:jacobian-represents-derivative, $D_{\mathbf{u}} f(\mathbf{a}) = Df(\mathbf{a})\mathbf{u} = J_f(\mathbf{a})\mathbf{u}$. Tích của hàng $J_f(\mathbf{a})$ với cột $\mathbf{u}$ là tổng ở vế phải.
+:::
+
+::: lean prop:directional-from-gradient
 :::
 
 Với $f(x, y) = xy^2$ của @ex:tot-directional-example, gradient là $(y^2, 2xy)$, bằng $(4, 4)$ tại $(1, 2)$. Hàm này là một đa thức, nên nó khả vi theo @thm:c1-implies-differentiable. Khi đó @eq:tot-directional-gradient cho $D_{\mathbf{u}} f(1, 2) = 4 \cdot \tfrac{3}{5} + 4 \cdot \tfrac{4}{5} = \tfrac{28}{5}$, chính là con số ta đã tìm từ định nghĩa. Mệnh đề cần tính khả vi của $f$. Với hàm $g$ của @ex:tot-all-directions gradient tại gốc tọa độ là $(0, 0)$, trong khi $D_{(1, 1)} g(0, 0) = 1$.
@@ -69,6 +75,9 @@ Trong N1 tiếp tuyến của đồ thị của $f$ tại $a$ là đồ thị c�
 ::: definition def:tangent-plane (Mặt phẳng tiếp xúc)
 Cho $f \colon U \to \mathbb{R}$, với $U \subseteq \mathbb{R}^2$, khả vi tại $(a, b)$. **Mặt phẳng tiếp xúc** của đồ thị $z = f(x, y)$ tại điểm $(a, b, f(a, b))$ là mặt phẳng
 $$ z = f(a, b) + f_x(a, b)(x - a) + f_y(a, b)(y - b) . $$ {#eq:tot-tangent-plane}
+:::
+
+::: lean def:tangent-plane
 :::
 
 Mặt phẳng chứa điểm $(a, b, f(a, b))$ của đồ thị và có vectơ pháp tuyến $(f_x(a, b), \, f_y(a, b), \, -1)$. Nó chứa các tiếp tuyến của hai đường cong giao tuyến trong @fig:tot-partial-slices, vì hệ số góc của nó theo các hướng $x$ và $y$ là $f_x$ và $f_y$. Tổng quát hơn, hệ số góc của nó theo mỗi hướng $\mathbf{u}$ là $D_{\mathbf{u}} f(a, b)$, theo @prop:directional-from-gradient. Theo @def:total-derivative, khoảng cách theo phương thẳng đứng từ đồ thị tới mặt phẳng nhỏ so với khoảng cách $\lVert (x - a, y - b) \rVert$. Theo @thm:total-derivative-unique, không mặt phẳng nào khác qua điểm đó có tính chất này. @fig:tot-tangent-plane cho thấy một mặt phẳng tiếp xúc.

@@ -12,6 +12,9 @@ The number $\lambda = \frac{b\tau}{h}$ is the **Courant number**. The **upwind s
 $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \qquad (j \in \mathbb{Z}, \; k \ge 0) . $$ {#eq:pfo-upwind}
 :::
 
+::: lean def:pfo-upwind
+:::
+
 The Courant number is the distance that the wind covers in one time step, measured in cells of length $h$. For $0 \le \lambda \le 1$ the new value is a mean of two old values, with weights $1 - \lambda$ and $\lambda$. There is a geometric reason. The exact solution takes the value at $jh$ from the point $jh - b\tau = (j - \lambda)h$ of the old time. For $0 \le \lambda \le 1$ this point lies between the two grid points, and the scheme reads the value there by linear interpolation.
 
 ::: theorem thm:pfo-upwind (Convergence of the upwind scheme)
@@ -37,6 +40,9 @@ $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 
 Step 3, the sum. The error $E_j^k = U_j^k - u_j^k$ satisfies the recursion of Step 1 with $r = \frac12 \lambda(1 - \lambda)h^2 M$, and $E_j^0 = 0$. By @eq:pfo-stability, $\sup_j |E_j^k| \le kr$. Since $k\lambda h = kb\tau = bt_k$, this is @eq:pfo-upwind-error. As $1 - \lambda \le 1$ and $h \le \tau + h$, the bound with $C$ follows.
 :::
 
+::: lean thm:pfo-upwind
+:::
+
 The proof has two parts that return in every convergence proof for a grid method. The scheme nearly holds for the exact solution (Step 2), and it does not enlarge errors (Step 1). The second part is the stability of the scheme, and it is where $\lambda \le 1$ was used.
 
 Stability fails for $\lambda > 1$. Take $U_j^0 = (-1)^j \varepsilon$. Then $U_{j-1}^0 = -U_j^0$, and each step multiplies by $1 - 2\lambda < -1$. An error of size $\varepsilon$ grows like $(2\lambda - 1)^k \varepsilon$. With $\lambda = 1.5$ and $50$ steps the factor is $2^{50} \approx 10^{15}$, so rounding errors destroy the result.
@@ -54,6 +60,9 @@ For the bounded data $U_j^0 = \cos \frac{j\pi}{2}$ the values satisfy $\sup_j |U
 
 ::: proof
 For $U_j = e^{ij\theta}$ we have $U_{j+1} - U_{j-1} = (e^{i\theta} - e^{-i\theta}) U_j = 2i \sin \theta \, U_j$. So one step multiplies by $1 - i\lambda \sin \theta$, whose modulus is $(1 + \lambda^2 \sin^2 \theta)^{1/2}$. The scheme is linear with real coefficients, so for the real parts with $\theta = \frac\pi2$ we get $U_j^k = \operatorname{Re} \big( (1 - i\lambda)^k i^j \big)$. For $j = 0$ and $j = 1$ this is, up to sign, the real and the imaginary part of $(1 - i\lambda)^k$. The larger of the two is at least $\frac{1}{\sqrt2} |1 - i\lambda|^k$.
+:::
+
+::: lean prop:pfo-centered
 :::
 
 So no fixed Courant number helps: every wave with $\sin \theta \ne 0$ grows, and for a fixed time the number $k = \frac{t}{\tau}$ of steps goes to infinity as $h \to 0$. A better approximation of the derivative gave a scheme that is useless. @fig:pfo-upwind shows both schemes on a step.

@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong không có lỗ hổng"
 source: content/G13-schemes/06-separated-and-proper/08-vlc-curves.md
-source_hash: "4e48564c"
+source_hash: "47c349dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một cấu xạ $u$ từ một đường cong $C$ bỏ đi điểm $c$ đến m
 
 Tiêu chuẩn chỉ cho một cấu xạ từ $\operatorname{Spec}\mathcal{O}_{C,c}$. Lược đồ này nhỏ hơn mỗi lân cận của $c$. Kiểu hữu hạn là điều kiện cho phép ta đi ra khỏi nó.
 
-::: lemma lem:vlc-spread (Trải rộng từ một vành địa phương)
+::: lemma lem:vlc-spread (Trải rộng từ một vành địa phương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $C$ và $X$ là các lược đồ trên $S$, trong đó $C$ là nguyên và $X$ có kiểu hữu hạn địa phương trên $S$. Cho $c \in C$, và cho $h : \operatorname{Spec}\mathcal{O}_{C,c} \to X$ là một $S$-cấu xạ. Khi đó có một lân cận mở $V$ của $c$ và một $S$-cấu xạ $v : V \to X$ cho $h$ sau khi lấy hợp thành với $\operatorname{Spec}\mathcal{O}_{C,c} \to V$.
 :::
 
@@ -30,7 +30,7 @@ $$ \varphi(B) \subseteq A_g \subseteq \mathcal{O}_{C,c} . $$ {#eq:vlc-spread}
 
 Ở đây một *đường cong chuẩn tắc* trên một trường $k$ là một lược đồ nguyên, chuẩn tắc và tách, có kiểu hữu hạn và có số chiều $1$ trên $k$.
 
-::: theorem thm:vlc-extend (Các cấu xạ từ đường cong chuẩn tắc thác triển được)
+::: theorem thm:vlc-extend (Các cấu xạ từ đường cong chuẩn tắc thác triển được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $C$ là một đường cong chuẩn tắc trên một trường $k$, cho $U$ là một lược đồ con mở khác rỗng của $C$, và cho $X$ là riêng trên $k$. Khi đó mỗi $k$-cấu xạ $u : U \to X$ thác triển thành đúng một $k$-cấu xạ $C \to X$.
 :::
 
@@ -56,7 +56,7 @@ Chứng minh không dùng giả thiết $C$ là tách. Với đường thẳng a
 
 Trong chứng minh của định lý, ta chỉ dùng trường $k$ để tìm các vành định giá rời rạc. Các iđêan nguyên tố của một miền Dedekind cũng cho các vành như vậy.
 
-::: proposition prop:vlc-dedekind (Các điểm hữu tỉ là các điểm nguyên)
+::: proposition prop:vlc-dedekind (Các điểm hữu tỉ là các điểm nguyên) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một [[dedekind-domain|miền Dedekind]] với trường các thương $K$, và cho $X$ là riêng trên $\operatorname{Spec} A$. Khi đó mỗi điểm của $X$ trên $\operatorname{Spec} A$ với giá trị trong $K$ thác triển thành đúng một điểm với giá trị trong $A$:
 $$ X(A) = X(K) . $$ {#eq:vlc-dedekind}
 :::
@@ -75,7 +75,7 @@ Với $A = \mathbb{Z}$, điều này nói rằng $X(\mathbb{Z}) = X(\mathbb{Q})$
 
 Một lược đồ không riêng có thể là một lược đồ riêng bị thiếu một số điểm. Đường thẳng afin là $\mathbb{P}^1_k$ bỏ đi $\infty$. Một lược đồ con mở của một lược đồ riêng trên $k$ là tách và có kiểu hữu hạn trên $k$. Nagata đã chứng minh rằng không cần gì hơn nữa.
 
-::: theorem thm:vlc-nagata (Phép compact hóa)
+::: theorem thm:vlc-nagata (Phép compact hóa) {lean="none: chứng minh cần định lý compact hóa của Nagata, mà Mathlib không có"}
 Cho $S$ là một lược đồ tựa compact và tựa tách, và cho $X \to S$ là tách và có kiểu hữu hạn. Khi đó có một lược đồ $\overline{X}$ riêng trên $S$ và một phép nhúng mở $X \to \overline{X}$ trên $S$.
 :::
 

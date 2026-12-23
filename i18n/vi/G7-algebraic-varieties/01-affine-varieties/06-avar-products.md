@@ -1,7 +1,7 @@
 ---
 title: "Các tích"
 source: content/G7-algebraic-varieties/01-affine-varieties/06-avar-products.md
-source_hash: "ef52de21"
+source_hash: "931fae87"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mặt phẳng là tích của hai đường thẳng. Với các đa tạp $X \su
 
 ::: definition def:avar-product (Tích của các đa tạp)
 Cho $X \subseteq \mathbb{A}^n$ và $Y \subseteq \mathbb{A}^m$ là các đa tạp afin. Đa tạp $X \times Y$, **tích của các đa tạp** này, là tập các điểm $(p, q) \in \mathbb{A}^{n + m}$ với $p \in X$ và $q \in Y$, với tôpô Zariski của $\mathbb{A}^{n + m}$.
+:::
+
+::: lean def:avar-product
 :::
 
 Cho $x_1, \dots, x_n$ là các tọa độ của $\mathbb{A}^n$ và $y_1, \dots, y_m$ là các tọa độ của $\mathbb{A}^m$. Tập $X \times Y$ là đóng trong $\mathbb{A}^{n + m}$: nó là tập không điểm của các đa thức thuộc $I(X)$ theo các $x_i$ và các đa thức thuộc $I(Y)$ theo các $y_j$. Các phép chiếu xuống $X$ và xuống $Y$ là các ánh xạ đa thức. Một ánh xạ đa thức từ một đa tạp $Z$ đến $X \times Y$ cũng là một cặp ánh xạ đa thức $Z \to X$ và $Z \to Y$, vì các tọa độ của nó là các tọa độ của hai ánh xạ đó.

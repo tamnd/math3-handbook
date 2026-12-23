@@ -1,7 +1,7 @@
 ---
 title: "Biểu đồ trọng"
 source: content/A9-lie-algebras/02-sl2-representations/04-sltw-weight-diagrams.md
-source_hash: "2ad064ff"
+source_hash: "deea7f0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Vậy dọc theo các trọng chẵn các bội tăng cho đến trọng $0$ r�
 
 ::: definition def:sltw-weight-diagram (Biểu đồ trọng)
 [Biểu đồ trọng]{.idx} của một môđun $V$ hữu hạn chiều trên $\mathfrak{sl}_2$ là hàng các số nguyên với $n_\lambda$ chấm xếp chồng trên mỗi số nguyên $\lambda$.
+:::
+
+::: lean def:sltw-weight-diagram
 :::
 
 @fig:sltw-weight-diagram cho thấy một ví dụ. Giả sử $V$ là một tổng trực tiếp của các môđun bất khả quy, và gọi $a_m$ là số các hạng tử đẳng cấu với $V(m)$. Khi đó @eq:sltw-count-strings với một $j$ cho mỗi hạng tử cho $n_m = a_m + a_{m+2} + a_{m+4} + \dots$ với $m \ge 0$, nên

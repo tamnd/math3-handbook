@@ -1,7 +1,7 @@
 ---
 title: "Nhóm lớp iđêan"
 source: content/A7-commutative-algebra/10-valuations-dedekind/06-dede-class-group.md
-source_hash: "7effd6fa"
+source_hash: "bc85e6a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi số khác không cho một iđêan chính, và iđêan $P$ của $\mathbb
 Cho $A$ là một miền Dedekind có trường các thương $K$. **Nhóm lớp iđêan** $\operatorname{Cl}(A)$ là nhóm các iđêan phân khác không của $A$ chia theo nhóm con gồm các iđêan phân chính $\alpha A$ với $\alpha \in K^\times$. Ta viết $[I]$ cho lớp của $I$.
 :::
 
+::: lean def:dede-class-group
+:::
+
 Vậy $[I] = [J]$ đúng khi $J = \alpha I$ với một $\alpha \in K^\times$ nào đó. Nhân với một mẫu số chung, ta thấy mọi lớp đều chứa một iđêan của $A$.
 
 ::: proposition prop:dede-class-trivial (Nhóm lớp tầm thường)
@@ -20,6 +23,9 @@ Với một miền Dedekind $A$, các điều sau là tương đương: $\operat
 
 ::: proof
 Hai điều đầu trùng nhau, vì mọi iđêan khác không là iđêan chính đúng khi mọi iđêan phân khác không là iđêan phân chính. Một miền iđêan chính là một miền phân tích duy nhất (A4, @thm:ufd-pid-ufd). Cho $A$ là một miền phân tích duy nhất và $\mathfrak{p}$ là một iđêan nguyên tố khác không. Một phần tử khác không của $\mathfrak{p}$ là một tích các phần tử nguyên tố, nên một phần tử $\pi$ trong số đó nằm trong $\mathfrak{p}$. Iđêan $(\pi)$ là một iđêan nguyên tố khác không, nên nó tối đại, và $\mathfrak{p} = (\pi)$. Theo @thm:dede-factorization, mọi iđêan khác không là một tích các iđêan chính.
+:::
+
+::: lean prop:dede-class-trivial
 :::
 
 Mọi trường, $\mathbb{Z}$, $\mathbb{Z}[i]$, $k[x]$ và mọi DVR đều có nhóm lớp tầm thường. Đích tiếp theo là nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$.
@@ -38,6 +44,9 @@ Với một iđêan khác không $I$ của một miền Dedekind $A$, cho $N(I)$
 2. Với $\alpha = a + b\sqrt d$, phép nhân với $\alpha$ gửi các phần tử cơ sở $1$, $\sqrt d$ tới $a + b\sqrt d$ và $bd + a\sqrt d$. Định thức là $a^2 - db^2 = N(\alpha)$. Chỉ số của ảnh của một ma trận nguyên là giá trị tuyệt đối của định thức của nó, khi số này khác $0$, theo dạng chuẩn Smith (A4, @thm:snf-smith).
 :::
 
+::: lean lem:dede-norm
+:::
+
 Nếu $N(I) = n$, thì $n \cdot 1 = 0$ trong $A/I$, nên $n \in I$ và $I$ chia hết $(n)$. Vậy để tìm các iđêan có chuẩn nhỏ, ta phân tích các số nguyên tố.
 
 ::: proposition prop:dede-quadratic-primes (Các số nguyên tố trong $\mathbb{Z}[\sqrt d]$)
@@ -52,6 +61,9 @@ Theo @prop:intx-quadratic, $A$ đóng nguyên, nên nó là một miền Dedekin
 
 1. Gửi $\sqrt d$ tới $r$ xác định một đồng cấu vành $A \to \mathbb{F}_p$ có hạt nhân $\mathfrak{p}$, nên $\mathfrak{p}$ là một iđêan nguyên tố có chuẩn $p$. Điều tương tự đúng cho $\mathfrak{p}'$ với $-r$. Tích $\mathfrak{p}\mathfrak{p}'$ được sinh bởi $p^2$, $p(\sqrt d + r)$, $p(\sqrt d - r)$ và $d - r^2$, tất cả đều nằm trong $(p)$. Cả $\mathfrak{p}\mathfrak{p}'$ và $(p)$ đều có chuẩn $p^2$, nên chúng bằng nhau. Nếu $\mathfrak{p} = \mathfrak{p}'$, thì $2r \in \mathfrak{p} \cap \mathbb{Z} = p\mathbb{Z}$. Nếu $p \mid 2r$, thì $\sqrt d + r = (\sqrt d - r) + 2r \in \mathfrak{p}$, và hai iđêan trùng nhau.
 2. Đa thức $x^2 - d$ bất khả quy trên $\mathbb{F}_p$, nên $A/(p)$ là một trường có $p^2$ phần tử.
+:::
+
+::: lean prop:dede-quadratic-primes
 :::
 
 ::: algorithm alg:dede-factor (Các nhân tử nguyên tố của $(p)$ trong $\mathbb{Z}[\sqrt d]$)
@@ -88,6 +100,9 @@ $$ |\alpha|^2 \le |\beta|^2 \le \tfrac14|\alpha|^2 + h^2 , $$
 nên $h \ge \frac{\sqrt 3}{2}|\alpha|$, và $\Delta = |\alpha|h \ge \frac{\sqrt 3}{2}|\alpha|^2$.
 :::
 
+::: lean lem:dede-short-vector
+:::
+
 Vậy mọi iđêan khác không $I$ của $\mathbb{Z}[\sqrt{-5}]$ chứa một $\alpha$ khác không với
 $$ N(\alpha) \le \frac{2}{\sqrt 3}\sqrt 5\,N(I) < 3N(I) , $$ {#eq:dede-short-bound}
 vì $2\sqrt 5/\sqrt 3 = \sqrt{20/3} < 3$. @fig:dede-lattice-bound cho thấy trường hợp $I = Q$.
@@ -104,6 +119,9 @@ Nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$ có cấp $2$. Nó được sinh bởi
 Cho $A = \mathbb{Z}[\sqrt{-5}]$, và lấy một lớp. Cho $I$ là một iđêan của $A$ trong lớp nghịch đảo. Chọn $\alpha \in I$ như trong @eq:dede-short-bound, và đặt $J = \alpha I^{-1}$. Đây là một iđêan của $A$, vì $\alpha A \subseteq I$, và nó nằm trong lớp đã cho. Từ $IJ = \alpha A$ và @lem:dede-norm, ta được $N(J) = N(\alpha)/N(I) < 3$. Nếu $N(J) = 1$, thì $J = A$. Nếu $N(J) = 2$, thì $J$ chia hết $(2) = P^2$, nên $J = P$. Vậy mọi lớp là $[A]$ hoặc $[P]$.
 
 Hai lớp này khác nhau. Một phần tử sinh của $P$ sẽ có chuẩn $2$, mà phương trình $a^2 + 5b^2 = 2$ không có nghiệm nguyên.
+:::
+
+::: lean prop:dede-class-z-sqrt-5
 :::
 
 Chứng minh này là một phương pháp: @fig:dede-class-group xếp loại các iđêan có chuẩn nhỏ bằng nó. Nếu $I$ và $J$ không phải là iđêan chính, thì $IJ$ là iđêan chính. Trong @eq:dede-four-products, mọi iđêan chính có một số chẵn nhân tử thuộc lớp của $P$. Một số bất khả quy của $\mathbb{Z}[\sqrt{-5}]$ cho hoặc một iđêan nguyên tố chính, hoặc một tích của hai iđêan nguyên tố không phải là iđêan chính.

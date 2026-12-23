@@ -1,7 +1,7 @@
 ---
 title: "Các tính chất của cấu xạ"
 source: content/G13-schemes/05-properties-of-morphisms/02-mph-permanence.md
-source_hash: "6e2e931b"
+source_hash: "f5e2c6ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nếu một tính chất được bảo toàn khi lấy hợp thành và khi đ�
 
 Nhiều tính chất của $f : X \to Y$ là các điều kiện về các tập $f^{-1}(V)$ với mọi tập mở afin $V$ của $Y$. Ta muốn kiểm tra chúng trên một phủ afin. Với các vành, đây là @lem:schm-communication. Lập luận đó cũng dùng được cho một điều kiện về các tập mở.
 
-::: lemma lem:mph-communication (Liên lạc trên đích)
+::: lemma lem:mph-communication (Liên lạc trên đích) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Y$ là một lược đồ và $\mathbf{Q}$ là một điều kiện về các tập mở afin của $Y$, với hai tính chất.
 
 1. *Xuống.* Nếu $V$ thỏa mãn $\mathbf{Q}$ thì $V_a$ thỏa mãn $\mathbf{Q}$ với mọi $a \in \mathcal{O}_Y(V)$.
@@ -64,7 +64,7 @@ Mỗi cấu xạ $\operatorname{Spec} B \to \operatorname{Spec} A$ là afin, vì
 
 Phép bao hàm của mặt phẳng bỏ đi gốc tọa độ vào mặt phẳng không phải là afin. Nghịch ảnh của cả mặt phẳng là mặt phẳng bỏ đi gốc tọa độ, và nó không phải là afin (@prop:aff-punctured).
 
-::: theorem thm:mph-affine-local (Một phủ afin là đủ)
+::: theorem thm:mph-affine-local (Một phủ afin là đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to Y$ là một cấu xạ và $Y = \bigcup_i V_i$ là một phủ gồm các tập mở afin.
 
 1. Nếu mọi $f^{-1}(V_i)$ đều tựa compact thì $f$ tựa compact. Nếu mọi $f^{-1}(V_i)$ đều tựa tách thì $f$ tựa tách.

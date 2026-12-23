@@ -1,7 +1,7 @@
 ---
 title: "Một điện tích điểm"
 source: content/N9-partial-differential-equations/04-green-poisson/01-pgn-opening.md
-source_hash: "02ed9a2b"
+source_hash: "a96c6cbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Lấy tích phân, ta được $\varphi$ sai khác một hằng số. Với $n \
 ::: definition def:pgn-phi (Nghiệm cơ bản của toán tử Laplace)
 Với $x \in \mathbb{R}^n$, $x \ne 0$, đặt
 $$ \Phi(x) = -\frac{1}{2\pi} \log |x| \ \ (n = 2) , \qquad \Phi(x) = \frac{1}{n(n - 2)\omega_n} \, |x|^{2 - n} \ \ (n \ge 3) . $$ {#eq:pgn-phi}
+:::
+
+::: lean def:pgn-phi
 :::
 
 Trong $\mathbb{R}^3$ ta có $\omega_3 = \frac{4\pi}{3}$ và $\Phi(x) = \frac{1}{4\pi|x|}$. Trong mặt phẳng, $\Phi$ âm khi $|x| > 1$. Hàm này điều hòa khi $x \ne 0$, theo @prop:plp-radial. Các đạo hàm cấp một của nó là
@@ -40,6 +43,9 @@ Một điện tích phân bố với mật độ $f$ là tổng của các đi�
 ::: definition def:pgn-newtonian (Thế vị Newton)
 Cho $f$ liên tục trên $\mathbb{R}^n$, với $f = 0$ ở ngoài một hình cầu. **Thế vị Newton** của $f$ là
 $$ u(x) = \int_{\mathbb{R}^n} \Phi(x - y) f(y) \, dy = \int_{\mathbb{R}^n} \Phi(z) f(x - z) \, dz . $$ {#eq:pgn-newtonian}
+:::
+
+::: lean def:pgn-newtonian
 :::
 
 Các tích phân này hội tụ, vì $\Phi$ khả tích địa phương còn $f$ bị chặn và triệt tiêu ở xa. Phương trình $-\Delta u = f$ là **phương trình Poisson**.

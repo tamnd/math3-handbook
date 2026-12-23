@@ -40,6 +40,9 @@ $$ i_p(y, g) = i_p(y, x^mq) = m\,i_p(y, x) + i_p(y, q) = m . $$
 The number $i_p(f_1, g) = n - m$ is smaller than $n$, and by induction the rules determine it.
 :::
 
+::: lean thm:bzt-rules
+:::
+
 The proof is an algorithm, and @sec:bzt-computing turns it into a program. In @ex:bzt-cusp-node rule 7 gives $i_0(f, x^2)$ and rule 6 gives $2\,i_0(y^2 - x^3, x) = 2\,i_0(y^2, x) = 4$. For the staircase on the right of @fig:bzt-stairs we get
 $$ i_0(y^2 - x^3, x^2y) = 4 + i_0(x^3, y) = 4 + 3 = 7 . $$
 

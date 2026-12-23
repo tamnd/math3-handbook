@@ -1,7 +1,7 @@
 ---
 title: Định lý Banach-Alaoglu
 source: content/N7-functional-analysis/07-weak-topologies/05-wtop-alaoglu.md
-source_hash: "0d41821a"
+source_hash: "059fe611"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ với mọi $x, y \in X$ và $t \in \mathbb{R}$. Các phép chiếu $p \mapsto p
 Bước 3: ảnh là compact. Một tập con đóng của một không gian compact là compact (@thm:tcpt-closed-subset), nên $\iota(\overline{B}_{X^*})$ compact. Ảnh đồng phôi $\overline{B}_{X^*}$ của nó là compact.
 :::
 
+::: lean thm:wtop-alaoglu
+:::
+
 Với vô hướng phức, cùng chứng minh đó vẫn dùng được, với các đĩa $\{ |z| \le \lVert x \rVert \}$ của $\mathbb{C}$ thay cho các đoạn. @fig:wtop-alaoglu cho thấy bước 1 với $X = \mathbb{R}^2$ và ba vectơ.
 
 ::: figure fig:wtop-alaoglu {fig=n7-wtop-alaoglu width=0.6}
@@ -45,6 +48,9 @@ Cho $X$ là một không gian định chuẩn khả li, và cho $(x_k)$ là mộ
 2. Mỗi dãy bị chặn trong $X^*$ có một dãy con hội tụ yếu-sao.
 :::
 
+::: lean prop:wtop-sequential
+:::
+
 @exr:wtop-sequential yêu cầu bạn viết chứng minh. Phần 2 cũng có thể được chứng minh trực tiếp bằng một lập luận đường chéo. Cho $(f_n)$ bị chặn. Các số $f_n(x_1)$ bị chặn, nên một dãy con hội tụ tại $x_1$. Một dãy con của dãy con đó hội tụ tại $x_2$, và cứ thế tiếp tục. Dãy đường chéo hội tụ tại mỗi $x_k$, và một cận cho các chuẩn cho sự hội tụ tại mỗi $x \in X$.
 
 Không gian $\ell^\infty$ không khả li (@prop:bsp-ellinfty-nonseparable), nên ví dụ trên không mâu thuẫn với mệnh đề.
@@ -61,6 +67,9 @@ Cho $K$ là một không gian mêtric compact, và cho $\tau \colon K \to K$ li�
 Lấy $x_0 \in K$, và đặt $\mu_n = \frac1n \sum_{j=0}^{n-1} \delta_{\tau^j x_0}$, các độ đo thực nghiệm của quỹ đạo. Mỗi $\mu_n$ là một phiếm hàm dương với $\mu_n(1) = 1$, nên nó nằm trong $\overline{B}_{C(K)^*}$. Không gian $C(K)$ khả li theo @cor:sw-separable. Theo @prop:wtop-sequential, một dãy con $\mu_{n_k}$ dần yếu-sao tới một $\mu \in C(K)^*$ nào đó. Nếu $u \ge 0$, thì $\mu(u) = \lim_k \mu_{n_k}(u) \ge 0$, và $\mu(1) = 1$. Vậy $\mu$ là một phiếm hàm dương, và nó là một độ đo xác suất Radon theo @thm:rmk-dual. Với $u \in C(K)$, tổng thu gọn lại:
 $$ \Big| \int u \circ \tau \, d\mu_n - \int u \, d\mu_n \Big| = \frac1n \big| u(\tau^n x_0) - u(x_0) \big| \le \frac{2 \lVert u \rVert_\infty}{n} . $$
 Dọc theo dãy con, vế trái dần tới $\big| \int u \circ \tau \, d\mu - \int u \, d\mu \big|$, và vế phải dần tới $0$.
+:::
+
+::: lean prop:wtop-invariant-measure
 :::
 
 Với phép quay $\tau x = x + \theta$ theo môđulô $1$ trên $[0, 1)$, với hai đầu được dán lại thành một đường tròn, ta tính được các độ đo thực nghiệm. Thuật toán tiếp theo ghép cặp chúng với các hàm $\cos(2 \pi k x)$.

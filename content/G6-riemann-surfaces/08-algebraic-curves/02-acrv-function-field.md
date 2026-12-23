@@ -8,6 +8,9 @@ title: The function field
 Let $X$ be a compact Riemann surface. The **function field of a Riemann surface** $X$ is the set $\mathcal{M}(X)$ of the meromorphic functions on $X$ with the sum and the product of functions.
 :::
 
+::: lean def:acrv-function-field
+:::
+
 It is a field. If $f \neq 0$, then the zeros of $f$ are isolated by @prop:rsurf-identity, so $1/f$ is a meromorphic function. The constants form a subfield $\mathbb{C}$ of $\mathcal{M}(X)$. By @prop:rsurf-sphere-functions, $\mathcal{M}(\mathbb{P}^1) = \mathbb{C}(z)$, the field of fractions of $\mathbb{C}[z]$ (@def:idom-field-of-fractions).
 
 Let $f \in \mathcal{M}(X)$ not be constant. It takes every value in $\mathbb{C}$ (@prop:rsurf-onto), so $q(f) \neq 0$ for each nonzero polynomial $q$. Hence $r \mapsto r(f)$ is an injective homomorphism from $\mathbb{C}(t)$ to $\mathcal{M}(X)$. Its image is the field $\mathbb{C}(f)$ of the rational expressions in $f$. We compare $\mathcal{M}(X)$ with $\mathbb{C}(f)$.

@@ -12,6 +12,9 @@ For $x, y \in \mathbb{F}_q^n$ let $x \cdot y = x_1 y_1 + \dots + x_n y_n \in \ma
 The **dual code** of a linear code $C \subseteq \mathbb{F}_q^n$ is the set $C^{\perp}$ of all $x \in \mathbb{F}_q^n$ with $x \cdot c = 0$ for every $c \in C$.
 :::
 
+::: lean def:lcod-dual
+:::
+
 It is a subspace, because $x \cdot c$ is linear in $x$. By linearity in $c$, it is enough to test the rows $g_1, \dots, g_k$ of a generator matrix. So $C^{\perp}$ is the null space of $G$: a generator matrix of $C$ is a list of parity checks for $C^{\perp}$.
 
 ::: theorem thm:lcod-dual-dimension (Dimension of the dual code)
@@ -24,12 +27,18 @@ Send $x \in \mathbb{F}_q^n$ to the functional $\varphi_x$ with $\varphi_x(y) = x
 Let $G$ be a generator matrix of $C$. It has rank $k = n - (n - k)$ and the null space $C^{\perp}$, so it is a parity check matrix of $C^{\perp}$. Let $H$ be a parity check matrix of $C$. Each of its rows is orthogonal to all codewords, so it lies in $C^{\perp}$. The $n - k$ rows are independent, and $\dim C^{\perp} = n - k$. So they form a basis.
 :::
 
+::: lean thm:lcod-dual-dimension
+:::
+
 ::: proposition prop:lcod-double-dual (The dual of the dual)
 Let $C$ be a linear code. Then $(C^{\perp})^{\perp} = C$.
 :::
 
 ::: proof
 Each $c \in C$ is orthogonal to all words of $C^{\perp}$, by the definition of $C^{\perp}$. So $C \subseteq (C^{\perp})^{\perp}$. By @thm:lcod-dual-dimension, used twice, the space on the right has the dimension $n - (n - k) = k = \dim C$. So the two spaces are equal.
+:::
+
+::: lean prop:lcod-double-dual
 :::
 
 ::: example ex:lcod-dual-pairs (Pairs of dual codes)
@@ -49,6 +58,9 @@ In $\mathbb{R}^n$ a subspace $W$ and its [[orthogonal-complement|orthogonal comp
 
 ::: definition def:lcod-self-dual (Self-orthogonal and self-dual codes)
 A linear code $C$ is a **self-orthogonal code** when $C \subseteq C^{\perp}$, that is, when $c \cdot c' = 0$ for all $c, c' \in C$. It is a **self-dual code** when $C = C^{\perp}$.
+:::
+
+::: lean def:lcod-self-dual
 :::
 
 By @thm:lcod-dual-dimension a self-orthogonal $[n, k]_q$ code has $k \le n - k$, so $k \le n/2$. It is self-dual exactly when $k = n/2$. The code is self-orthogonal exactly when $G G^{\mathsf T} = 0$, because the entries are the products of the pairs of rows.
@@ -80,6 +92,9 @@ Let $C$ be a binary self-orthogonal code.
 For part 1, a binary word has $c \cdot c = \operatorname{wt}(c)$ modulo 2, since $c_i^2 = c_i$. The code is self-orthogonal, so $c \cdot c = 0$ and the weight is even.
 
 For part 2, every codeword is a sum of rows of $G$. We use induction on the number of rows in the sum. The empty sum has weight 0. Let $x$ be a sum of rows with $\operatorname{wt}(x)$ divisible by 4, and let $g$ be a further row. Then $x \cdot g = 0$, so $\operatorname{wt}(x \wedge g)$ is even, and $2 \operatorname{wt}(x \wedge g)$ is divisible by 4. By @eq:lcod-weight-sum, so is $\operatorname{wt}(x + g)$.
+:::
+
+::: lean prop:lcod-even-weights
 :::
 
 A binary code whose weights are all divisible by 4 is called doubly even. Such a code is always self-orthogonal, by @eq:lcod-weight-sum. The converse is false, as $\{00, 11\}$ shows.

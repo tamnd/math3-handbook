@@ -14,6 +14,9 @@ where $u(\rho e^{it})$ is the value at the point with $z = \rho e^{it}$.
 Let $W \subseteq X$ be open. A **subharmonic function on a Riemann surface** is a continuous function $u \colon W \to \mathbb{R}$ with $u \leq u_B$ on $B$ for each closed coordinate disc $B \subset W$.
 :::
 
+::: lean def:unfm-subharmonic
+:::
+
 A harmonic function $u$ satisfies $u_B = u$, so it is subharmonic, and a function $u$ is harmonic exactly when $u$ and $-u$ are subharmonic. The definition does not mention a particular chart. The next result shows that one chart at each point is enough to test it.
 
 ::: proposition prop:unfm-maximum (Local test and maximum principle) {lean="none: the proof compares the function with Poisson integrals on each disc by a maximum principle, a long argument that is not in Mathlib"}
@@ -43,6 +46,9 @@ Let $u$ and $v$ be subharmonic on $W$, let $h$ be harmonic on $W$, and let $c \g
 
 ::: proof
 We use the local test. Let $p \in W$ with $\max(u, v)(p) = u(p)$, say. Then $u(p)$ is at most the mean of $u$ on a small circle, and this is at most the mean of $\max(u, v)$. The other cases follow from the linearity of the mean.
+:::
+
+::: lean prop:unfm-max-subharmonic
 :::
 
 So $\max(x, -x) = |x|$ is subharmonic on $\mathbb{C}$, and so is $\max(0, \log(R/|z|))$ on $\mathbb{C} \setminus \{ 0 \}$. The minimum of two subharmonic functions need not be subharmonic: $\min(x, -x) = - |x|$ has the value $0$ at $0$ and a negative mean on each circle round $0$.

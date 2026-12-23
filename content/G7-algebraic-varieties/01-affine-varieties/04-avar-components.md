@@ -29,6 +29,9 @@ The ideal of $X$ is $(z) \cap (x, y)$ by @eq:avar-components-ideal. Let $f = zg$
 An **affine hypersurface** in $\mathbb{A}^n$ is a variety $V(f)$ for a polynomial $f \in k[x_1, \dots, x_n]$ that is not constant. For $n = 2$ it is called an affine plane curve, and for $n = 3$ a surface in $\mathbb{A}^3$.
 :::
 
+::: lean def:avar-hypersurface
+:::
+
 The ring $k[x_1, \dots, x_n]$ is a unique factorization domain (A4, @cor:pring-z-ufd). So $f = c\,f_1^{e_1} \cdots f_r^{e_r}$ with a constant $c \neq 0$, exponents $e_i \geq 1$, and irreducible polynomials $f_i$ of which no two differ by a constant factor.
 
 ::: proposition prop:avar-hypersurface (The components of a hypersurface) {lean="none: the components of a hypersurface from the factorization of f need the Nullstellensatz for principal ideals and unique factorization in k[x_1, ..., x_n], which Mathlib does not combine"}

@@ -8,6 +8,9 @@ The intermediate value theorem of N1 (@thm:intermediate-value) says that a conti
 A **path** in a set $A \subseteq \mathbb{R}^n$ is a continuous map $\boldsymbol{\gamma} \colon [0, 1] \to A$. It joins its start $\boldsymbol{\gamma}(0)$ to its end $\boldsymbol{\gamma}(1)$. The set $A$ is **path-connected** if each two points of $A$ are joined by a path in $A$.
 :::
 
+::: lean def:path-connected
+:::
+
 The segment from $\mathbf{a}$ to $\mathbf{b}$ is the path $\boldsymbol{\gamma}(t) = (1 - t)\mathbf{a} + t\mathbf{b}$, which is continuous by @prop:top-continuity-rules. A set $A$ is a **convex set** if it contains the segment between each two of its points. Convex sets are path-connected. Each ball is convex: if $\mathbf{a}, \mathbf{b} \in B(\mathbf{c}, r)$ and $0 \le t \le 1$, then
 $$ \lVert (1 - t)\mathbf{a} + t\mathbf{b} - \mathbf{c} \rVert \le (1 - t)\lVert \mathbf{a} - \mathbf{c} \rVert + t \lVert \mathbf{b} - \mathbf{c} \rVert < r . $$
 Boxes, half spaces and $\mathbb{R}^n$ are convex too. The annulus $\{1 < \lVert \mathbf{x} \rVert < 2\}$ in $\mathbb{R}^2$ is not convex, but it is path-connected: go along a ray to the circle of radius $3/2$, then along the circle, then along a ray, as in @fig:top-path-connected (a). For $n \ge 2$ the set $\mathbb{R}^n \setminus \{\mathbf{0}\}$ is path-connected in the same way. For $n = 1$ it is $(-\infty, 0) \cup (0, \infty)$, and it is not, by the next proposition.

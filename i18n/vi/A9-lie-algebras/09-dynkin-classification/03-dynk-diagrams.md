@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Coxeter và sơ đồ Dynkin"
 source: content/A9-lie-algebras/09-dynkin-classification/03-dynk-diagrams.md
-source_hash: "ca6c072e"
+source_hash: "92dcc5e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một ma trận Cartan có hạng $8$ có $64$ phần tử, và phần lớn tro
 
 ::: definition def:dynk-coxeter-graph (Đồ thị Coxeter)
 Cho $C$ là ma trận Cartan của một cơ sở nghiệm $\Delta$ có $n$ phần tử. Theo định nghĩa, **đồ thị Coxeter** của $\Delta$ có các đỉnh $1, \dots, n$, và với $i \neq j$ các đỉnh $i$ và $j$ được nối bằng $c_{ij}c_{ji}$ cạnh.
+:::
+
+::: lean def:dynk-coxeter-graph
 :::
 
 Theo @eq:rsys-four-cos số cạnh là $4\cos^2\theta$, trong đó $\theta$ là góc giữa $\alpha_i$ và $\alpha_j$. Vậy đồ thị Coxeter ghi lại các góc.
@@ -28,6 +31,9 @@ Theo @eq:rsys-four-cos số cạnh là $4\cos^2\theta$, trong đó $\theta$ là 
 
 ::: definition def:dynk-diagram (Sơ đồ Dynkin)
 Theo định nghĩa, **sơ đồ Dynkin** của $\Delta$ là đồ thị Coxeter với một mũi tên trên mỗi cạnh kép và mỗi cạnh ba. Mũi tên chỉ từ nghiệm dài hơn đến nghiệm ngắn hơn.
+:::
+
+::: lean def:dynk-diagram
 :::
 
 Một đẳng cấu của hai sơ đồ là một song ánh giữa các đỉnh giữ nguyên số cạnh và các mũi tên. Ta nói rằng hai sơ đồ là như nhau nếu chúng đẳng cấu.
@@ -66,6 +72,9 @@ Một hệ nghiệm là bất khả quy khi và chỉ khi sơ đồ Dynkin của
 Sơ đồ không liên thông khi và chỉ khi $\Delta$ là hợp của hai tập con khác rỗng không có cạnh nào giữa chúng. Không có cạnh nghĩa là trực giao. Vậy khẳng định thứ nhất là @prop:rsys-irreducible-base.
 
 Với khẳng định thứ hai cho $\Phi$ là hợp trực giao của các phần bất khả quy $\Phi_1, \dots, \Phi_m$ của nó, và đặt $\Delta_k = \Delta \cap \Phi_k$. Một nghiệm $\beta \in \Phi_k$ là một tổ hợp của $\Delta$. Các không gian sinh của các phần trực giao với nhau, nên chỉ các phần tử của $\Delta_k$ xuất hiện. Vậy $\Delta_k$ là một cơ sở nghiệm của $\Phi_k$. Sơ đồ của nó liên thông theo khẳng định thứ nhất, và không có cạnh nào giữa $\Delta_k$ và $\Delta_l$ với $k \neq l$.
+:::
+
+::: lean prop:dynk-connected
 :::
 
 Vậy chỉ cần tìm các sơ đồ liên thông. Với một đại số Lie nửa đơn, các thành phần của sơ đồ thuộc về các iđêan đơn, theo @thm:rsys-simple-irreducible và @thm:kill-simple-ideals.

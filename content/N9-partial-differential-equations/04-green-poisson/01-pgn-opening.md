@@ -13,6 +13,9 @@ For $x \in \mathbb{R}^n$, $x \ne 0$, let
 $$ \Phi(x) = -\frac{1}{2\pi} \log |x| \ \ (n = 2) , \qquad \Phi(x) = \frac{1}{n(n - 2)\omega_n} \, |x|^{2 - n} \ \ (n \ge 3) . $$ {#eq:pgn-phi}
 :::
 
+::: lean def:pgn-phi
+:::
+
 In $\mathbb{R}^3$ we have $\omega_3 = \frac{4\pi}{3}$ and $\Phi(x) = \frac{1}{4\pi|x|}$. In the plane $\Phi$ is negative for $|x| > 1$. The function is harmonic for $x \ne 0$, by @prop:plp-radial. Its first derivatives are
 $$ \nabla \Phi(x) = -\frac{x}{n \omega_n |x|^n} , \qquad |\nabla \Phi(x)| = \frac{1}{n \omega_n |x|^{n-1}} , $$ {#eq:pgn-gradient}
 for all $n \ge 2$. The same function is the electric potential of a point charge $1$ in suitable units, and $-\nabla\Phi$ is the field of the charge (@fig:pgn-opening). We use the words of electricity from now on: a charge $q$ at the point $a$ has the potential $q \, \Phi(x - a)$.
@@ -36,6 +39,9 @@ A charge spread with the density $f$ is a sum of small charges $f(y) \, dy$ at t
 ::: definition def:pgn-newtonian (Newtonian potential)
 Let $f$ be continuous on $\mathbb{R}^n$, with $f = 0$ outside a ball. The **Newtonian potential** of $f$ is
 $$ u(x) = \int_{\mathbb{R}^n} \Phi(x - y) f(y) \, dy = \int_{\mathbb{R}^n} \Phi(z) f(x - z) \, dz . $$ {#eq:pgn-newtonian}
+:::
+
+::: lean def:pgn-newtonian
 :::
 
 The integrals converge, since $\Phi$ is locally integrable and $f$ is bounded and vanishes far away. The equation $-\Delta u = f$ is **Poisson's equation**.

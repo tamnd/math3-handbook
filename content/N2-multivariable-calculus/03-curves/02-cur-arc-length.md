@@ -21,6 +21,9 @@ $$ L(\boldsymbol{\gamma}) = \sup_P \ell(\boldsymbol{\gamma}, P) , $$
 the supremum over all partitions $P$ of $[a, b]$. The curve is **rectifiable** if $L(\boldsymbol{\gamma})$ is finite.
 :::
 
+::: lean def:arc-length
+:::
+
 The partition $\{a, b\}$ gives $L(\boldsymbol{\gamma}) \ge \lVert \boldsymbol{\gamma}(b) - \boldsymbol{\gamma}(a) \rVert$: no curve is shorter than the segment between its ends. For the segment $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ on $[0, 1]$, each side of an inscribed polygon is the part $(t_i - t_{i-1})\lVert \mathbf{q} - \mathbf{p} \rVert$ of the segment. So each $\ell(\boldsymbol{\gamma}, P)$ equals $\lVert \mathbf{q} - \mathbf{p} \rVert$, and this is the length.
 
 ::: proposition prop:cur-length-additive (Arc length adds up)
@@ -49,6 +52,9 @@ $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot \int_a^b \mathbf{f} = \int_a^b 
 where the inequality between the integrals is the monotonicity of the integral (@thm:integral-properties). We divide by $\lVert \mathbf{v} \rVert > 0$.
 :::
 
+::: lean lem:cur-integral-norm
+:::
+
 ::: theorem thm:arc-length-integral (Arc length as an integral)
 A curve $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ of class $C^1$ is rectifiable, and its length is the integral of its speed:
 $$ L(\boldsymbol{\gamma}) = \int_a^b \lVert \boldsymbol{\gamma}'(t) \rVert \, dt . $$ {#eq:cur-arc-length}
@@ -66,6 +72,9 @@ $$ \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) = \Delta t_i \, \bold
 By @lem:cur-integral-norm the last integral has norm at most $\varepsilon \Delta t_i$. So the reverse triangle inequality gives $\lVert \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \rVert \ge \lVert \boldsymbol{\gamma}'(t_i) \rVert \Delta t_i - \varepsilon \Delta t_i$. We add over $i$:
 $$ L(\boldsymbol{\gamma}) \ge \ell(\boldsymbol{\gamma}, P) \ge \sum_{i=1}^{m} \lVert \boldsymbol{\gamma}'(t_i) \rVert \, \Delta t_i - \varepsilon (b - a) . $$
 The sum is a Riemann sum of the speed (@def:riemann-sum). As the mesh of $P$ tends to 0 it tends to $I$ (@thm:riemann-sums-converge), and the inequality stays true for each such $P$. So $L(\boldsymbol{\gamma}) \ge I - \varepsilon(b - a)$ for each $\varepsilon > 0$, and $L(\boldsymbol{\gamma}) \ge I$.
+:::
+
+::: lean thm:arc-length-integral
 :::
 
 The formula @eq:cur-arc-length says that distance is the integral of speed. For a moving point this is what we expect: in a short time $dt$ the point moves about $\lVert \boldsymbol{\gamma}'(t) \rVert \, dt$. The proof also explains why polygons work. A short chord is almost the velocity times the time step, and the error goes to 0 with the mesh because the velocity is uniformly continuous.

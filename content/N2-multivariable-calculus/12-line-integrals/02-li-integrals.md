@@ -12,6 +12,9 @@ The boundary of a square is a closed curve with four corners, and at a corner it
 A curve $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ is a **piecewise smooth curve** if it is continuous and there is a partition $a = t_0 < t_1 < \dots < t_k = b$ such that $\boldsymbol{\gamma}$ is of class $C^1$ on each interval $[t_{i-1}, t_i]$, with one-sided derivatives at the ends. We also say piecewise $C^1$. The curve is a **closed curve** if $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$.
 :::
 
+::: lean def:piecewise-smooth-curve
+:::
+
 A curve of class $C^1$ is piecewise smooth with $k = 1$. A polygonal path, made of segments one after another, is piecewise smooth. The boundary of the square $[0, 1]^2$, run counterclockwise from $(0, 0)$, is the closed curve that goes along four segments, for example on $[0, 4]$ with $\boldsymbol{\gamma}(t) = (t, 0)$ for $0 \le t \le 1$, $\boldsymbol{\gamma}(t) = (1, t - 1)$ for $1 \le t \le 2$, and so on.
 
 Two operations make new curves from old ones.
@@ -28,6 +31,9 @@ Cut the wire into short pieces. A piece from $\boldsymbol{\gamma}(t_{i-1})$ to $
 ::: definition def:line-integral-scalar (Line integral with respect to arc length)
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be piecewise smooth with the partition $t_0 < \dots < t_k$, and let $f$ be a continuous function on a set that contains the trace of $\boldsymbol{\gamma}$. The **line integral** of $f$ along $\boldsymbol{\gamma}$ with respect to arc length is
 $$ \int_{\boldsymbol{\gamma}} f \, ds = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} f(\boldsymbol{\gamma}(t)) \, \lVert \boldsymbol{\gamma}'(t) \rVert \, dt . $$ {#eq:li-scalar}
+:::
+
+::: lean def:line-integral-scalar
 :::
 
 Each integrand is continuous on its closed interval, so each integral exists. A finer partition, with more points where $\boldsymbol{\gamma}$ is smooth anyway, gives the same sum, because the integral over an interval is the sum of the integrals over its parts. For $f = 1$ the line integral is the length of $\boldsymbol{\gamma}$, by @thm:arc-length-integral on each piece. The symbol $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ is the element of arc length.
@@ -57,6 +63,9 @@ a Riemann sum of the integral of $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \bold
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be piecewise smooth with the partition $t_0 < \dots < t_k$, and let $\mathbf{F}$ be a continuous vector field on an open set $U$ that contains the trace of $\boldsymbol{\gamma}$. The line integral of $\mathbf{F}$ along $\boldsymbol{\gamma}$ is
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt . $$ {#eq:li-vector}
 If $\mathbf{F}$ is a force, the line integral is the work of $\mathbf{F}$ along $\boldsymbol{\gamma}$.
+:::
+
+::: lean def:line-integral-vector
 :::
 
 We write $\int_a^b \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt$ for the sum when no confusion is possible. In the plane, with $\mathbf{F} = (P, Q)$ and $\boldsymbol{\gamma} = (x, y)$, the integrand is $P x' + Q y'$, and we write

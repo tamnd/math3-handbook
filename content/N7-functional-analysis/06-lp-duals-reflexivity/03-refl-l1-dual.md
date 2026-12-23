@@ -8,6 +8,9 @@ For $p = 1$ the conjugate exponent is $q = \infty$. The dual of $L^1$ is $L^\inf
 Let $\mu$ be a $\sigma$-finite measure. For each $\varphi \in L^1(\mu)^*$ there is exactly one $g \in L^\infty(\mu)$ with $\varphi = \varphi_g$, and $\lVert g \rVert_\infty = \lVert \varphi \rVert$. So $g \mapsto \varphi_g$ is an isometric isomorphism of $L^\infty(\mu)$ onto $L^1(\mu)^*$.
 :::
 
+::: lean thm:refl-l1-dual
+:::
+
 The proof is that of @thm:refl-lp-dual with one step changed, and @exr:refl-l1-dual carries it out on $[0, 1]$. The signed measure $\nu(A) = \varphi(\mathbf{1}_A)$ and its density $g$ are found as before. The bound on $g$ comes from a test function of a new kind. If $\mu\{ |g| > c \} > 0$, then a subset $B$ of finite positive measure gives $f = \mu(B)^{-1} \mathbf{1}_B \operatorname{sgn} g$, as in the proof of @prop:refl-holder-norm. Then $c \le \varphi(f) \le \lVert \varphi \rVert$. A $\sigma$-finite measure then needs Step 2 of the earlier proof, word for word.
 
 Step 3 does not extend. @ex:refl-infinite-atom has $L^1(\mu)^* = \{ 0 \}$ and $L^\infty(\mu) = \mathbb{R}$, so $g \mapsto \varphi_g$ is not one to one there.
@@ -30,6 +33,9 @@ The functional $\Lambda$ is bounded on $L^\infty[0, 1]$, with $\lVert \Lambda \r
 We have $\lVert \Lambda \rVert \le 1$, and $\Lambda(\mathbf{1}) = 1$. Suppose $\Lambda = \varphi_h$ with $h \in L^1$. Let $0 < c < 1$. For $n > 1/c$ the interval $[0, \frac1n]$ misses $[c, 1]$, so $a_n(\mathbf{1}_{[c, 1]}) = 0$, and $\Lambda(\mathbf{1}_{[c, 1]}) = 0$. Hence $\int_c^1 h = 0$ for each $c \in (0, 1)$. As $c \to 0$, dominated convergence gives $\int_0^1 h = 0$. But $\int_0^1 h = \varphi_h(\mathbf{1}) = \Lambda(\mathbf{1}) = 1$, a contradiction. The image of $L^1$ is closed, since $h \mapsto \varphi_h$ keeps norms and $L^1$ is complete.
 :::
 
+::: lean prop:refl-linfty-dual
+:::
+
 @exr:refl-linfty-dual-hb proves the last claim again, by the Hahn-Banach theorem and without a Banach limit, and it finds the distance from $\Lambda$ to the image of $L^1$.
 
 ## Finitely additive measures
@@ -40,6 +46,9 @@ Each functional on $L^\infty$ comes from such a set function. Let $\operatorname
 
 ::: theorem thm:refl-ba (The dual of $L^\infty$)
 Let $\mu$ be a measure. The map $\lambda \mapsto \big( f \mapsto \int f \, d\lambda \big)$ is an isometric isomorphism of $\operatorname{ba}(\mu)$ onto $L^\infty(\mu)^*$. If $\mu$ is $\sigma$-finite, the functional is $\varphi_h$ for an $h \in L^1(\mu)$ exactly when $\lambda$ is countably additive.
+:::
+
+::: lean thm:refl-ba
 :::
 
 The last part follows from @thm:radn-radon-nikodym, since a countably additive $\lambda$ is a signed measure with $\lambda \ll \mu$. For the counting measure on $\mathbb{N}$, the space $L^\infty$ is $\ell^\infty$. Its dual consists of the bounded additive functions on the subsets of $\mathbb{N}$, and $\ell^1$ gives the countably additive ones. A Banach limit gives an additive function that vanishes on each finite set.

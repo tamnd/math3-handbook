@@ -1,7 +1,7 @@
 ---
 title: "Các không gian L(D)"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/04-cdiv-spaces.md
-source_hash: "656f2a7a"
+source_hash: "f59404a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ L(D) = \{ f \in k(C) : f = 0 \ \text{hoặc} \ \operatorname{div} f + D \ge 0
 và $l(D) = \dim_k L(D)$.
 :::
 
+::: lean def:cdiv-space
+:::
+
 Vậy $f \in L(D)$ có nghĩa là $\operatorname{ord}_p f \ge -n_p(D)$ với mọi $p$. Một hệ số dương của $D$ cho phép một cực điểm có cấp không vượt quá hệ số đó. Một hệ số âm đòi hỏi một không điểm. Theo @eq:cdiv-order-rules, $L(D)$ là một không gian vectơ trên $k$.
 
 Trên $\mathbb{P}^1$ không gian $L(n[\infty])$ gồm các đa thức bậc nhiều nhất $n$, nên $l(n[\infty]) = n + 1$ với $n \ge 0$. Trên mọi đường cong ta có $L(0) = k$, vì một hàm không có cực điểm là hằng. Nếu $\deg D < 0$ thì $L(D) = 0$: một hàm khác không $f \in L(D)$ sẽ cho $0 = \deg \operatorname{div} f \ge -\deg D > 0$.
@@ -24,6 +27,9 @@ Với mọi ước $D$ và mọi điểm $p$ ta có $L(D) \subseteq L(D + p)$ v�
 
 ::: proof
 Đặt $n = n_p(D)$, và cho $t$ là một phần tử đơn trị hóa tại $p$. Với $f \in L(D + p)$ hàm $t^{n + 1}f$ chính quy tại $p$. Ánh xạ $f \mapsto (t^{n + 1}f)(p)$ từ $L(D + p)$ vào $k$ là tuyến tính. Hạt nhân của nó gồm các $f$ với $\operatorname{ord}_p f \ge -n$, nên nó là $L(D)$.
+:::
+
+::: lean lem:cdiv-one-step
 :::
 
 ::: proposition prop:cdiv-bound (Một cận trên) {lean="none: the Lean files state the step from D to D + p for L(D), but the bound by deg D + 1 needs the dimension of L(D + p)/L(D) at most 1, which needs the residue field at p equal to k"}

@@ -1,7 +1,7 @@
 ---
 title: Trường góc và số vòng quấn
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "98002096"
+source_hash: "272d7257"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Với một điểm $\mathbf{p} \in \mathbb{R}^2$, đặt $\mathbf{A}_{\mathbf{p
 ::: definition def:winding-number (Số vòng quấn)
 Cho $\boldsymbol{\gamma}$ là một đường cong đóng trơn từng khúc trong $\mathbb{R}^2$ và cho $\mathbf{p}$ là một điểm không nằm trên vết của nó. **Số vòng quấn** của $\boldsymbol{\gamma}$ quanh $\mathbf{p}$ là
 $$ w(\boldsymbol{\gamma}, \mathbf{p}) = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \mathbf{A}_{\mathbf{p}} \cdot d\mathbf{r} = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \frac{-(y - p_2) \, dx + (x - p_1) \, dy}{(x - p_1)^2 + (y - p_2)^2} . $$ {#eq:li-winding}
+:::
+
+::: lean def:winding-number
 :::
 
 Theo @eq:li-angle-circle, đường tròn quanh $\mathbf{p}$, đi một lần ngược chiều kim đồng hồ, có số vòng quấn quanh $\mathbf{p}$ bằng 1. Đi $n$ lần, nó có số vòng quấn $n$. Đi theo chiều kim đồng hồ, nó có số vòng quấn $-1$, theo @thm:line-integral-reparametrization. @fig:li-winding-number cho thấy một đường cong có ba số vòng quấn khác nhau.

@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng, mặt phẳng và siêu phẳng
 source: content/N2-multivariable-calculus/01-rn/05-rn-hyperplanes.md
-source_hash: "5a7b31c5"
+source_hash: "9ee3012f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Trong $\mathbb{R}^3$, một phương trình tuyến tính $ax + by + cz = d$ cho
 Cho $\mathbf{a}$ là một vectơ khác không của $\mathbb{R}^n$ và cho $b$ là một số. Tập
 $$ H = \{ \mathbf{x} \in \mathbb{R}^n : \mathbf{a} \cdot \mathbf{x} = b \} $$
 là một **siêu phẳng** của $\mathbb{R}^n$, với vectơ pháp tuyến $\mathbf{a}$.
+:::
+
+::: lean def:hyperplane
 :::
 
 Một siêu phẳng của $\mathbb{R}^2$ là một đường thẳng, và một siêu phẳng của $\mathbb{R}^3$ là một mặt phẳng. Nếu $\mathbf{p}$ là một điểm của $H$ thì $\mathbf{a} \cdot \mathbf{p} = b$, và phương trình của $H$ trở thành

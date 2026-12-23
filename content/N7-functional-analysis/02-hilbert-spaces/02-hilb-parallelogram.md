@@ -13,6 +13,9 @@ Let $X$ be a normed space over $\mathbb{K}$. Its norm satisfies the **parallelog
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 \qquad \text{for all } x, y \in X . $$
 :::
 
+::: lean def:hilb-parallelogram-law
+:::
+
 If the norm comes from an inner product, then $\lVert x \pm y \rVert^2 = \lVert x \rVert^2 \pm 2 \operatorname{Re} \langle x, y \rangle + \lVert y \rVert^2$. Add the two signs, and the terms with $\operatorname{Re} \langle x, y \rangle$ cancel. So the norm of each inner product space satisfies the law, with real or complex scalars. In the triangle with the corners $0$, $x$ and $y$, the law gives the length of the median from $0$:
 $$ \Big\lVert \frac{x + y}{2} \Big\rVert^2 = \frac12 \lVert x \rVert^2 + \frac12 \lVert y \rVert^2 - \frac14 \lVert x - y \rVert^2 . $$
 The proof of the projection theorem in N6 uses the law in this form.
@@ -41,6 +44,9 @@ We showed above that an inner product norm satisfies the law. For the converse w
 Let $\mathbb{K} = \mathbb{C}$. With real scalars only, $X$ is a real normed space whose norm satisfies the law, so the real case gives the form $s$. Since $\lVert i z \rVert = \lVert z \rVert$, the formula for $s$ gives $s(i x, i y) = s(x, y)$. Then $s(x, i y) = s(i (-i x), i y) = s(-i x, y) = -s(i x, y)$, and $s(i x, x) = -s(x, i x) = -s(i x, x)$, so $s(i x, x) = 0$. Put
 $$ \langle x, y \rangle = s(x, y) + i \, s(i x, y) . $$
 This is additive and real linear in $y$, since $s$ is. Also $\langle x, i y \rangle = -s(i x, y) + i \, s(x, y) = i \langle x, y \rangle$, so it is complex linear in $y$. Next, $\langle y, x \rangle = s(x, y) + i \, s(x, i y) = s(x, y) - i \, s(i x, y) = \overline{\langle x, y \rangle}$, so it is conjugate linear in $x$. Finally $\langle x, x \rangle = s(x, x) = \lVert x \rVert^2$, and this is positive for $x \ne 0$.
+:::
+
+::: lean thm:hilb-jordan-von-neumann
 :::
 
 The theorem has a picture. On a real plane an inner product norm has an ellipse as its unit sphere. So a real normed space is an inner product space exactly when the unit sphere of each plane through $0$ is an ellipse.

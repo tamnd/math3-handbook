@@ -16,6 +16,9 @@ A **space with functions** is a topological space $X$ together with a set $\math
 The elements of $\mathcal{O}_X(U)$ are the *regular functions* on $U$.
 :::
 
+::: lean def:vspc-space
+:::
+
 A *morphism of spaces with functions* $\varphi : X \to Y$ is a continuous map with $f \circ \varphi \in \mathcal{O}_X(\varphi^{-1}(V))$ for all open $V \subseteq Y$ and all $f \in \mathcal{O}_Y(V)$. As before we write $\varphi^*f = f \circ \varphi$. Identity maps and composites of morphisms are morphisms. An isomorphism is a bijective morphism whose inverse is a morphism. By condition 2, a map is a morphism if its restrictions to the sets of an open cover of $X$ are morphisms.
 
 @fig:vspc-restriction shows the first two conditions.

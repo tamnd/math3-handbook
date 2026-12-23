@@ -28,10 +28,16 @@ Let $\varphi : A \to B$ be a ring map.
 3. The localization $B \to B_{\mathfrak{q}}$ is flat, so $B_{\mathfrak{q}}$ is a flat $A$-module by part 2. By part 1, $A_{\mathfrak{p}} \otimes_A B_{\mathfrak{q}}$ is flat over $A_{\mathfrak{p}}$. It is $B_{\mathfrak{q}}$ localized at the image of $A \setminus \mathfrak{p}$, whose elements are already units of $B_{\mathfrak{q}}$, so it is $B_{\mathfrak{q}}$.
 :::
 
+::: lean prop:flt-base-change
+:::
+
 ## Faithfully flat modules
 
 ::: definition def:flt-faithfully-flat (Faithfully flat module)
 An $A$-module $M$ is a **faithfully flat module** when it is flat and $N \otimes_A M \neq 0$ for every $A$-module $N \ne 0$. A ring map $A \to B$ is faithfully flat when $B$ is a faithfully flat $A$-module.
+:::
+
+::: lean def:flt-faithfully-flat
 :::
 
 A free module $A^{(J)}$ with $J \ne \emptyset$ is faithfully flat, since $N \otimes_A A^{(J)} \cong N^{(J)}$. So $A \to A[x]$ is faithfully flat. The zero module is flat over every ring, and it is faithfully flat only over the zero ring.
@@ -54,6 +60,9 @@ For a flat $A$-module $M$ the following are equivalent.
 *3 implies 1.* If $N \otimes_A M = 0$, then $0 \to N \to 0$ becomes exact after tensoring with $M$. So it is exact, and $N = 0$.
 :::
 
+::: lean prop:flt-faithful-module
+:::
+
 For ring maps, faithful flatness is a property of the map of spectra.
 
 ::: theorem thm:flt-faithful (Faithfully flat ring maps)
@@ -72,12 +81,18 @@ Parts 1 and 2 are equivalent by @prop:flt-faithful-module.
 *3 implies 2.* Let $\mathfrak{q}$ be a prime of $B$ over $\mathfrak{m}$. Then $\mathfrak{m}B \subseteq \mathfrak{q} \neq B$.
 :::
 
+::: lean thm:flt-faithful
+:::
+
 ::: corollary cor:flt-local-faithful (Flat local homomorphisms)
 A flat local homomorphism $A \to B$ of local rings is faithfully flat, so $\operatorname{Spec} B \to \operatorname{Spec} A$ is surjective.
 :::
 
 ::: proof
 Let $\mathfrak{m}$ and $\mathfrak{n}$ be the maximal ideals. Then $\mathfrak{m}B \subseteq \mathfrak{n} \neq B$, and $\mathfrak{m}$ is the only maximal ideal of $A$. So part 2 of @thm:flt-faithful holds.
+:::
+
+::: lean cor:flt-local-faithful
 :::
 
 The corollary will give going down. Its converse is in @exr:flt-local-faithful.

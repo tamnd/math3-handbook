@@ -1,7 +1,7 @@
 ---
 title: "Trạng thái dừng"
 source: content/N9-partial-differential-equations/03-laplace-equation/01-plp-opening.md
-source_hash: "7276ae19"
+source_hash: "1bd6ac89"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 
 ::: proof
 Cho $H$ là ma trận các đạo hàm cấp hai của $u$ tại điểm $\lambda R x + b$. Theo quy tắc dây chuyền (@thm:chain-rule-rn), dùng hai lần, ma trận các đạo hàm cấp hai của $v$ tại $x$ là $\lambda^2 R^{\mathsf T} H R$. Vết của nó là $\Delta v(x)$. Vết của $R^{\mathsf T} H R$ bằng vết của $H R R^{\mathsf T} = H$, tức là bằng $(\Delta u)(\lambda R x + b)$.
+:::
+
+::: lean prop:plp-rotation
 :::
 
 Vậy ta có thể dời một điểm về gốc tọa độ và quay một hướng thành trục thứ nhất. Không phải mọi phép đổi biến tuyến tính đều được phép. Với $u = x^2 - y^2$, hàm $u(2x, y) = 4x^2 - y^2$ có toán tử Laplace bằng $6$.

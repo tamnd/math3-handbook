@@ -10,12 +10,18 @@ The affine line, the projective line and the plane without the origin should all
 A **quasi-projective variety** is an open subset $X$ of a projective variety $Z \subseteq \mathbb{P}^n$, with the Zariski topology that it has as a subset of $\mathbb{P}^n$.
 :::
 
+::: lean def:mrat-quasi-projective
+:::
+
 Projective varieties are quasi-projective. We regard $\mathbb{A}^n$ as the standard affine piece $U_0$ of $\mathbb{P}^n$. A variety $X \subseteq \mathbb{A}^n$ is then the open subset $\overline{X} \cap U_0$ of its projective closure, so it is quasi-projective. An open subset of a quasi-projective variety is quasi-projective, and so is a closed one. As in Chapter 1, varieties may be reducible. When a statement needs an irreducible variety, we say so.
 
 The quotient $G/H$ of two forms of the same degree has a value at each point $p = [a]$ with $H(a) \ne 0$, since a factor $\lambda$ in the coordinates cancels. These are the functions that we allow, near each point.
 
 ::: definition def:mrat-regular (Regular function)
 Let $X \subseteq \mathbb{P}^n$ be a quasi-projective variety. A function $f : X \to k$ is a **regular function** if the following holds for each $p \in X$. There are an open neighbourhood $U \subseteq X$ of $p$ and two forms $G$ and $H$ of the same degree such that $H$ has no zero in $U$ and $f = G/H$ on $U$. The regular functions on an open set $U \subseteq X$ form the set $\mathcal{O}_X(U)$.
+:::
+
+::: lean def:mrat-regular
 :::
 
 Sums and products of regular functions are regular, so $\mathcal{O}_X(U)$ is a $k$-algebra. If a regular function $f$ has no zero, then $1/f = H/G$ is regular. The definition is local: a function is regular on $U$ as soon as it is regular on each set of an open cover of $U$.

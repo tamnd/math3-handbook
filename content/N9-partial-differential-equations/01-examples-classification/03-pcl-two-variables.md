@@ -16,6 +16,9 @@ At a point of $U$ the equation @eq:pcl-second-order is
 It has a type on $U$ if it has this type at each point of $U$.
 :::
 
+::: lean def:pcl-types
+:::
+
 With $y = t$ the wave equation $c^2 u_{xx} - u_{tt} = 0$ has $b^2 - ac = c^2 > 0$: it is hyperbolic. The heat equation $k u_{xx} - u_t = 0$ has $b = c = 0$: it is parabolic. The Laplace equation has $b^2 - ac = -1$: it is elliptic.
 
 The names come from conic sections. With numbers $p$ and $q$ in place of $\partial_x$ and $\partial_y$ the terms of order $2$ give the [[quadratic-form]]
@@ -40,6 +43,9 @@ With @eq:pcl-new-coefficients, $B^2 - AC = (\det J)^2 (b^2 - ac)$. So a change o
 
 ::: proof
 Let $M$ be the matrix of $Q$ in @eq:pcl-form. The rows of $J$ are $\nabla \xi$ and $\nabla \eta$, so @eq:pcl-new-coefficients says that the new matrix is $J M J^{\mathsf T}$. Its determinant is $AC - B^2 = (\det J)^2 (ac - b^2)$, and $(\det J)^2 > 0$.
+:::
+
+::: lean prop:pcl-invariant
 :::
 
 @exr:pcl-invariant asks for a second proof, without matrices.

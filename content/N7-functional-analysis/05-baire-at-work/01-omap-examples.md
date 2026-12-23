@@ -18,6 +18,9 @@ Let $\mathcal{P}$ be the space of the real polynomials with the norm $\lVert p \
 3. If $\mathcal{P}$ were complete, part 2 and @thm:baire-uniform-boundedness would give $\sup_k \lVert T_k \rVert < \infty$. This is false by part 1.
 :::
 
+::: lean prop:omap-polynomials
+:::
+
 The same formula defines bounded functionals $T_k$ on $C[0, 1]$, with the same bounds on the norms, and $C[0, 1]$ is complete. So the family cannot be bounded at each point of $C[0, 1]$. By part 2 of @thm:baire-uniform-boundedness, the functions $f$ with $\sup_k |T_k f| = \infty$ form a residual set, and in particular a dense set. The function $\sqrt{x}$ is one of them, since $T_k \sqrt{x} = k \cdot k^{-1/2} = \sqrt{k}$. Each continuous function is a uniform limit of functions with unbounded secant slopes at $0$.
 
 The theorem of Baire also shows directly that $\mathcal{P}$ is not complete. Let $\mathcal{P}_n$ be the polynomials of degree at most $n$. Each $\mathcal{P}_n$ has finite dimension, so it is complete, and so it is closed in $\mathcal{P}$. No $\mathcal{P}_n$ contains a ball of $\mathcal{P}$. Indeed, if $\mathcal{P}_n$ contains the ball with center $p$ and radius $r$, then it contains $p + \frac{r}{2} x^{n+1}$, since $\lVert x^{n+1} \rVert_\infty = 1$. Then it contains $x^{n+1}$, which is false. So $\mathcal{P} = \bigcup_n \mathcal{P}_n$ is a countable union of closed sets with empty interior. By part 3 of @cor:baire-category, a complete space is never such a union.

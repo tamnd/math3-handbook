@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/12-line-integrals/exercises.md
-source_hash: "ade248b3"
+source_hash: "51958bb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ theorem gradient_theorem (f : ℝ × ℝ → ℝ) (γ : ℝ → ℝ × ℝ) (hf 
     ∫ t in a..b, fderiv ℝ f (γ t) (deriv γ t) = f (γ b) - f (γ a)
 ```
 Hàm dưới dấu tích phân `fderiv ℝ f (γ t) (deriv γ t)` chính là $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
+:::
+
+::: lean exr:li-gradient-lean
 :::
 
 ::: exercise exr:li-fta {level=4 source=gauss1799}

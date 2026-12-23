@@ -28,6 +28,9 @@ Write 0 for 1 and 1 for $-1$. Then the rows of $H$ and of $-H$ become $2N$ binar
 Let $m \ge 1$. The **Hadamard code** of dimension $m$ is the binary code of the words $(a \cdot x)_{x \in \mathbb{F}_2^m}$ for all $a \in \mathbb{F}_2^m$.
 :::
 
+::: lean def:rmc-hadamard-code
+:::
+
 Its words are the rows of $H_m$, written with 0 and 1. It is a $[2^m, m, 2^{m-1}]$ code, and all nonzero words have weight $2^{m-1}$. The letter at $x = 0$ is always 0. Without this letter it is the simplex code of Chapter 3 for $m \ge 2$, which has equality in @thm:cbd-plotkin. Some books give the name Hadamard code to $\operatorname{RM}(1, m)$, which contains the complements too.
 
 ::: proposition prop:rmc-first-order-weights (Weights of order 1)
@@ -36,6 +39,9 @@ Let $m \ge 1$. The code $\operatorname{RM}(1, m)$ consists of the words of $a \c
 
 ::: proof
 A reduced polynomial of degree at most 1 is $a_1 x_1 + \dots + a_m x_m + b$. For $a = 0$ the word is constant, with weight 0 or $2^m$. Let $a_i = 1$. The points form pairs $x, x + e_i$, and the two values in each pair are different. So the weight is $2^{m-1}$.
+:::
+
+::: lean prop:rmc-first-order-weights
 :::
 
 For $m = 5$ the numbers are 1, 62 and 1. The words are the rows of $H_m$ and $-H_m$, so their number is the largest possible for this length and distance.
@@ -49,6 +55,9 @@ Let $F \colon \mathbb{F}_2^m \to \mathbb{R}$. The [Walsh-Hadamard transform]{.id
 $$ \widehat{F}(a) = \sum_{x \in \mathbb{F}_2^m} F(x) (-1)^{a \cdot x} . $$ {#eq:rmc-wht}
 :::
 
+::: lean def:rmc-wht
+:::
+
 If we write $F$ as a column of $2^m$ numbers, then $\widehat{F} = H_m F$. The matrix $H_m$ is symmetric, so $H_m^2 = 2^m I$. So the transform of $\widehat{F}$ is $2^m F$, and the sum of squares grows by the factor $2^m$:
 $$ \sum_{a} \widehat{F}(a)^2 = F^{\mathsf T} H_m^{\mathsf T} H_m F = 2^m \sum_x F(x)^2 . $$ {#eq:rmc-parseval}
 
@@ -60,6 +69,9 @@ So the nearest words of $\operatorname{RM}(1, m)$ are those for which $|\widehat
 
 ::: proof
 The number $(-1)^b \widehat{F}(a)$ is the sum of $(-1)^{y(x) + a \cdot x + b}$ over all $x$. A position where the two words agree adds 1, and a position where they differ adds $-1$. If they differ in $D$ positions, the sum is $2^m - 2D$. Solve for $D$. The distance is smallest when $(-1)^b \widehat{F}(a)$ is largest. By @eq:rmc-parseval not all $\widehat{F}(a)$ are 0, so this largest value is $\max |\widehat{F}(a)| > 0$.
+:::
+
+::: lean prop:rmc-nearest-affine
 :::
 
 If the largest value of $|\widehat{F}(a)|$ occurs for several $a$, there are several nearest words, and the decoder must choose one.
@@ -127,6 +139,9 @@ Let $m \ge 1$, $a \in \mathbb{F}_2^m$ and $0 \le \delta \le 1$. Let $y$ differ f
 
 ::: proof
 The point $x$ is uniform, so $y(x)$ is wrong with probability at most $\delta$. The point $x + e_i$ is also uniform, so $y(x + e_i)$ is wrong with probability at most $\delta$. The two events are not independent, but the probability that one of them occurs is at most the sum $2 \delta$. If neither occurs, @eq:rmc-two-letters gives $a_i$.
+:::
+
+::: lean prop:rmc-local
 :::
 
 For $\delta < 1/4$ this is better than a coin toss, and we can repeat it and take the majority. The number of letters read does not depend on $m$. The price is the rate $m/2^m$.

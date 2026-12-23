@@ -10,9 +10,15 @@ A plate has the shape $U$. At its edge and at the start its temperature is at mo
 Let $U \subset \mathbb{R}^n$ be open and bounded, and let $T > 0$. The **space-time cylinder** over $U$ is the set $U_T = U \times (0, T]$. Its closure is $\overline U \times [0, T]$.
 :::
 
+::: lean def:pht-cylinder
+:::
+
 ::: definition def:pht-parabolic-boundary (Parabolic boundary)
 The **parabolic boundary** of $U_T$ is
 $$ \Gamma_T = \overline{U_T} \setminus U_T = \big( \overline U \times \{0\} \big) \cup \big( \partial U \times [0, T] \big) . $$ {#eq:pht-parabolic-boundary}
+:::
+
+::: lean def:pht-parabolic-boundary
 :::
 
 The top $U \times \{T\}$ belongs to $U_T$: at the last moment the equation still holds (@fig:pht-boundary).

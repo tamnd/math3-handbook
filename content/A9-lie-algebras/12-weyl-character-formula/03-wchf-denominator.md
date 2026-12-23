@@ -11,6 +11,9 @@ The **Weyl vector** of $\Phi$ and $\Delta$ is half the sum of the positive roots
 $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
 :::
 
+::: lean def:wchf-weyl-vector
+:::
+
 We met it in @eq:hwm-rho. A half of a sum of roots need not be a weight, so the next statement is not automatic.
 
 ::: proposition prop:wchf-rho (The Weyl vector in the fundamental weights) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
@@ -56,6 +59,9 @@ Suppose that $(\nu, \alpha) = 0$ for some root $\alpha$. Then $s_\alpha\nu = \nu
 ::: definition def:wchf-denominator (Weyl denominator)
 The **Weyl denominator** of $\Phi$ and $\Delta$ is
 $$ D = e^\rho\prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) \in \mathbb{Z}[\Lambda] . $$ {#eq:wchf-denominator}
+:::
+
+::: lean def:wchf-denominator
 :::
 
 We can write it in a more symmetric form. The vectors $\tfrac12\alpha$ need not be in $\Lambda$: for $\mathfrak{sl}_3$, $\langle\tfrac12\alpha_1, \alpha_2\rangle = -\tfrac12$. But they are in the lattice $\tfrac12\Lambda$. The ring $\mathbb{Z}[\tfrac12\Lambda]$, defined in the same way, contains $\mathbb{Z}[\Lambda]$, and $W$ acts on it. There

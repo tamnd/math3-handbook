@@ -1,7 +1,7 @@
 ---
 title: "Độ trơn và sự giảm dần"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "42b9e03e"
+source_hash: "dcd9130e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $f$ liên tục trên $\mathbb{T}$ và $C^1$ từng khúc. Khi đó $\wideha
 Trên mỗi khúc, lấy tích phân từng phần (@thm:integration-by-parts):
 $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) e^{-i n \theta} \Big]_{t_{j-1}}^{t_j} + i n \int_{t_{j-1}}^{t_j} f(\theta) e^{-i n \theta} \, d\theta . $$
 Cộng theo $j$. Vì $f$ liên tục, các số hạng biên triệt tiêu dần, chỉ còn $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$. Số này bằng $0$, vì $e^{-i n \pi} = e^{i n \pi}$ và $f(\pi) = f(-\pi)$. Chia cho $2\pi$.
+:::
+
+::: lean prop:fser-derivative
 :::
 
 ::: pitfall

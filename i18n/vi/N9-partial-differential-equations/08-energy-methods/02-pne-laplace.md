@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Laplace và nguyên lý Dirichlet"
 source: content/N9-partial-differential-equations/08-energy-methods/02-pne-laplace.md
-source_hash: "35d962d9"
+source_hash: "1c93dc8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:pne-dirichlet-integral (Tích phân Dirichlet)
 Với một hàm $v$ lớp $C^1$ trên một tập mở $U$, **tích phân Dirichlet** của nó là
 $$ D(v) = \int_U |\nabla v|^2 \, dx \in [0, \infty] . $$ {#eq:pne-dirichlet-integral}
+:::
+
+::: lean def:pne-dirichlet-integral
 :::
 
 Cho $u$ là nhiệt độ trong một vật $U$ ở trạng thái cân bằng, với một nguồn nhiệt $f$. Ta có thể cố định nhiệt độ của bề mặt (Dirichlet), hoặc lượng nhiệt chảy vào qua bề mặt (Neumann). Cũng có thể bề mặt mất nhiệt vào không khí, và chỗ nào nóng hơn thì mất nhiều hơn. Với một hệ số $a \ge 0$ cho sự mất nhiệt này, ta được điều kiện Robin.

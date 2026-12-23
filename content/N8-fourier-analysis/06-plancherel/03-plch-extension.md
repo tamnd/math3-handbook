@@ -10,6 +10,9 @@ The map $f \mapsto \hat f$ from $\mathcal{S}(\mathbb{R}^n)$ into $L^2(\mathbb{R}
 The **Fourier-Plancherel transform** is the continuous map $\mathcal{F} \colon L^2(\mathbb{R}^n) \to L^2(\mathbb{R}^n)$ with $\mathcal{F} f = \hat f$ for $f \in \mathcal{S}(\mathbb{R}^n)$. If $f_k \in \mathcal{S}(\mathbb{R}^n)$ and $\lVert f_k - f \rVert_2 \to 0$, then $\mathcal{F} f$ is the limit in $L^2$ of $\hat f_k$.
 :::
 
+::: lean def:plch-transform-l2
+:::
+
 ::: figure fig:plch-extension {fig=n8-plch-extension width=0.85}
 The extension. Schwartz functions $f_k \to f$ have transforms $\hat f_k$ at the same mutual distances, so these converge, and their limit is $\mathcal{F} f$.
 :::
@@ -27,6 +30,9 @@ In the same way $g \mapsto \check g$ extends to a continuous linear map $\mathca
 Part 2. Let $f \in L^1 \cap L^2$. By dominated convergence (@thm:mct-dominated), $g_k = f \, \mathbf{1}_{\{|x| \le R_k\}}$ satisfies $\lVert f - g_k \rVert_1 < \frac1k$ and $\lVert f - g_k \rVert_2 < \frac1k$ for a suitable $R_k$. Let $\varphi$ be a mollifier (@def:lsp-mollifier). By @prop:lsp-mollify for $p = 1$ and $p = 2$, some $r_k > 0$ gives $f_k = g_k * \varphi_{r_k}$ within $\frac1k$ of $g_k$ in both norms. The function $f_k$ has compact support, and it has derivatives of all orders by @thm:mct-parameter-derivative, as in the proof of @prop:ftr-schwartz-dense. So $f_k \in \mathcal{S}(\mathbb{R}^n)$, and $f_k \to f$ in $L^1$ and in $L^2$.
 
 Now $|\hat f_k(\xi) - \hat f(\xi)| \le \lVert f_k - f \rVert_1$ for every $\xi$, so $\hat f_k \to \hat f$ at every point. Also $\hat f_k \to \mathcal{F} f$ in $L^2$. By @prop:lsp-modes and @prop:lsp-riesz-subsequence, a subsequence of $(\hat f_k)$ converges to $\mathcal{F} f$ almost everywhere. Hence $\mathcal{F} f = \hat f$ almost everywhere.
+:::
+
+::: lean thm:plch-plancherel
 :::
 
 This is **Plancherel's theorem**. By part 1, $\mathcal{F}$ is a [[unitary-operator|unitary operator]] in the sense of A2, now on a space of infinite dimension. Part 1 keeps the promise of N7 that N8 would prove this. By part 2 we may write $\hat f$ for $\mathcal{F} f$ without confusion, and we often do.

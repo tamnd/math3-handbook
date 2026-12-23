@@ -14,7 +14,7 @@ We take the mean first in $y_1$, then in $y_2$, and so on, and use the maximal t
 $$ M^{(i)} g(x) = \sup_{a < x_i < b} \frac{1}{b - a} \int_a^b g(x_1, \dots, x_{i-1}, t, x_{i+1}, \dots, x_n) \, dt . $$ {#eq:hmx-coordinate}
 This is the uncentred maximal function on each line parallel to the $i$-th axis.
 
-::: theorem thm:hmx-strong (Strong maximal theorem)
+::: theorem thm:hmx-strong (Strong maximal theorem) {lean="none: Mathlib has no strong maximal function"}
 Let $1 < p < \infty$ and $f \in L^p(\mathbb{R}^n)$. Then
 $$ \lVert M_s f \rVert_p \le C_p^n \, \lVert f \rVert_p , \qquad C_p = 2 (2p')^{1/p} . $$ {#eq:hmx-strong-bound}
 :::
@@ -29,7 +29,7 @@ $$ M_s f \le M^{(n)} \cdots M^{(1)} |f| , $$ {#eq:hmx-iterate}
 and $n$ bounds with the constant $C_p$ give the theorem. The function $M_s f$ is Borel, because $\{M_s f > \alpha\}$ is a union of open rectangles.
 :::
 
-::: corollary cor:hmx-strong-differentiation (Differentiation by rectangles)
+::: corollary cor:hmx-strong-differentiation (Differentiation by rectangles) {lean="none: the proof needs the strong maximal theorem, which this library has not stated yet"}
 Let $1 < p \le \infty$ and let $f$ be a measurable function on $\mathbb{R}^n$ with $f \in L^p(K)$ for each compact $K$. For almost every $x$, the means of $f$ over open rectangles $R \ni x$ with sides parallel to the axes converge to $f(x)$ when the diameter of $R$ goes to $0$.
 :::
 
@@ -53,7 +53,7 @@ Jessen, Marcinkiewicz and Zygmund proved that the means over rectangles converge
 
 What if the rectangles may also turn? For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^2)$ let $M_a f(x)$ be the supremum of the means of $|f|$ over all open rectangles in the plane that hold $x$, with sides in any direction.
 
-::: proposition prop:hmx-all-directions (Rectangles in all directions)
+::: proposition prop:hmx-all-directions (Rectangles in all directions) {lean="none: Mathlib has no maximal function over rectangles in all directions"}
 For $1 \le p \le 2$ there is no constant $C$ with $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ for all $f \in L^p(\mathbb{R}^2)$. In fact $\lVert M_a f \rVert_p = \infty$ if $f$ is the indicator function of the unit disc.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phân tích Jordan trừu tượng"
 source: content/A9-lie-algebras/05-semisimple-weyl/02-ssla-jordan.md
-source_hash: "a455c6aa"
+source_hash: "859501b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$ và $x \in L$. 
 
 ::: definition def:ssla-semisimple-element (Phần tử nửa đơn)
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$. Một phần tử $x \in L$ là một **phần tử nửa đơn của đại số Lie** khi $\operatorname{ad} x$ chéo hóa được.
+:::
+
+::: lean def:ssla-semisimple-element
 :::
 
 Vậy $x$ nửa đơn khi và chỉ khi $x_n = 0$. Nó [[ad-nilpotent-element|ad-lũy linh]] (@def:nsol-ad-nilpotent) khi và chỉ khi $x_s = 0$. Chỉ $x = 0$ là cả hai: một toán tử vừa chéo hóa được vừa lũy linh thì bằng $0$, và $\operatorname{ad}$ là đơn ánh.

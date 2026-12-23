@@ -59,6 +59,9 @@ $$ \pi \big( 1 - e^{-a^2} \big) \le I(a)^2 \le \pi \big( 1 - e^{-2a^2} \big) . $
 Both bounds tend to $\pi$ as $a \to \infty$. So $I(a)^2 \to \pi$, and since $I(a) > 0$, $I(a) \to \sqrt\pi$. The integral of $e^{-x^2}$ over $[0, \infty)$ exists as an improper integral because the integrand is positive and the integrals over $[0, a]$ are bounded by $\sqrt\pi / 2$. So the improper integral is the limit of $I(a)$, which is $\sqrt\pi$.
 :::
 
+::: lean prop:gaussian-integral-polar
+:::
+
 @fig:cov-gaussian-polar shows the bell surface $z = e^{-x^2 - y^2}$. It is a surface of revolution, so it is natural to cut the solid under it into thin rings around the $z$-axis. The ring at the radius $r$ has the area about $2\pi r \, \Delta r$ and the height $e^{-r^2}$, and the factor $r$ is exactly what makes $r e^{-r^2}$ easy to integrate.
 
 ::: figure fig:cov-gaussian-polar {fig=n2-gaussian-polar width=0.6}

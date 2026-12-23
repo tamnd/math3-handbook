@@ -8,6 +8,9 @@ A Gröbner basis replaces questions about $I$ by questions about the monomial id
 Fix a monomial order, and let $I$ be an ideal of $P$. A **standard monomial** of $I$ is a monomial of $P$ that does not lie in $\operatorname{in}(I)$.
 :::
 
+::: lean def:grob-standard-monomial
+:::
+
 With a Gröbner basis $G$, these are the monomials that no $\mathrm{LM}(g)$ with $g \in G$ divides. By @prop:grob-unique-remainder every remainder modulo $I$ is a linear combination of standard monomials.
 
 An ideal is homogeneous when homogeneous polynomials generate it, or equivalently when it contains the homogeneous parts of its elements (@def:hsam-homogeneous). Then $P/I$ is graded, and its Hilbert function $H_{P/I}(d)$ is the dimension over $k$ of the part of degree $d$. In this section $d$ is the degree, since $n$ counts the variables. Chapter 9 writes $n$ for the degree.
@@ -23,6 +26,9 @@ Fix any monomial order, and let $I$ be an ideal of $P$.
 *Part 1.* Let $f \in P$ have the remainder $r$ modulo $I$. Then $f$ and $r$ have the same class, and $r$ is a combination of standard monomials. So their classes span $P/I$. Let $h \ne 0$ be a combination of standard monomials with coefficients in $k$. If $h \in I$, then $\mathrm{LM}(h) \in \operatorname{in}(I)$, but $\mathrm{LM}(h)$ is standard. So $h \notin I$, and the classes are linearly independent.
 
 *Part 2.* Let $f$ be homogeneous of degree $d$ with remainder $r$, and let $r_d$ be the part of $r$ of degree $d$. The part of degree $d$ of $f - r \in I$ is $f - r_d$, and it lies in $I$ since $I$ is homogeneous. The terms of $r_d$ are terms of $r$. By @prop:grob-unique-remainder $r = r_d$. So the standard monomials of degree $d$ span the part of degree $d$ of $P/I$, and by part 1 they are independent. Their number is $H_{P/I}(d)$. The monomials outside the monomial ideal $\operatorname{in}(I)$ give a basis of $P/\operatorname{in}(I)$ (A4, @prop:noeth-standard-basis). So their number in degree $d$ is also $H_{P/\operatorname{in}(I)}(d)$.
+:::
+
+::: lean prop:grob-macaulay
 :::
 
 The order need not be graded: lex is allowed in part 2. For the staircase of @fig:grob-staircase, part 1 gives $\dim_k P/I = 8$. In Chapter 9 a comparison of terms in one degree gave part 2 (@sec:hsam-hilbert). We had to know all leading monomials in $I$. Now a Gröbner basis finds them.

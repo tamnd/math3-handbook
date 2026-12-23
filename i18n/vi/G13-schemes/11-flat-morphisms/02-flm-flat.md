@@ -1,7 +1,7 @@
 ---
 title: "Các cấu xạ phẳng"
 source: content/G13-schemes/11-flat-morphisms/02-flm-flat.md
-source_hash: "7df55f3f"
+source_hash: "70588ce1"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cấu xạ $\operatorname{Spec}\mathbb{Z}[1/2] \to \operatorname{Spec}\mathbb{Z}
 
 Trên một đường cong, ta có thể nhìn thấy tính phẳng. Cho $C$ là một lược đồ Noether nguyên, chính quy với số chiều $1$ (@def:smo-regular), với điểm tổng quát $\eta$. Các ví dụ là $\mathbb{A}^1_k$, $\mathbb{P}^1_k$, $\operatorname{Spec}\mathbb{Z}$ và phổ của một vành định giá rời rạc. Mỗi tập mở afin khác rỗng của $C$ là $\operatorname{Spec} A$ với một miền Dedekind $A$. Thật vậy, các vành địa phương của $A$ là các trường hoặc các vành định giá rời rạc (@prop:rlr-dimension-one), nên $A$ đóng nguyên (@prop:intx-normal-local).
 
-::: proposition prop:flm-curve (Phẳng trên một đường cong chính quy)
+::: proposition prop:flm-curve (Phẳng trên một đường cong chính quy) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to C$ là một cấu xạ đến một lược đồ $C$ như trên.
 
 1. Cho $X$ nguyên. Khi đó $f$ phẳng khi và chỉ khi $f(X)$ trù mật trong $C$.

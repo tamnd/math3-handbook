@@ -1,7 +1,7 @@
 ---
 title: "Đường bậc ba"
 source: content/G7-algebraic-varieties/06-plane-curves/07-pcrv-cubics.md
-source_hash: "eef32612"
+source_hash: "ec7593e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $\operatorname{char} k \ne 2, 3$. Cho $F$ là một đường bậc ba bất
 $$ F = y^2z - x^3 - axz^2 - bz^3 \qquad \text{với } a, b \in k . $$ {#eq:pcrv-normal-cubic}
 2. Với mọi $a, b \in k$ dạng @eq:pcrv-normal-cubic là bất khả quy. Nó trơn khi và chỉ khi $4a^3 + 27b^2 \ne 0$.
 3. Một đường bậc ba bất khả quy không trơn có đúng một điểm kỳ dị, là một điểm nút hoặc một điểm lùi. Nếu đó là một điểm nút thì $F$ trở thành $y^2z - x^3 - x^2z$ sau một phép đổi tọa độ và một phép nhân với hằng số. Nếu đó là một điểm lùi thì $F$ trở thành $y^2z - x^3$ theo cách này.
+:::
+
+::: lean thm:pcrv-cubics
 :::
 
 @fig:pcrv-cubics cho thấy các hình dạng thực có thể có.

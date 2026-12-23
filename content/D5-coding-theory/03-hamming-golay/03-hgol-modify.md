@@ -11,14 +11,23 @@ The **extended code** of a linear code $C \subseteq \mathbb{F}_q^n$ is the code 
 $$ \widehat{C} = \{ (c_1, \dots, c_n, c_{n+1}) : c \in C, \ c_1 + \dots + c_n + c_{n+1} = 0 \} . $$
 :::
 
+::: lean def:hgol-extended
+:::
+
 The new letter is $c_{n+1} = -(c_1 + \dots + c_n)$. For $q = 2$ it is the parity bit of $c$.
 
 ::: definition def:hgol-punctured (Punctured code)
 Let $n \ge 2$ and $1 \le i \le n$. The **punctured code** of $C$ at position $i$ consists of the codewords of $C$ with the letter at position $i$ deleted.
 :::
 
+::: lean def:hgol-punctured
+:::
+
 ::: definition def:hgol-shortened (Shortened code)
 Let $n \ge 2$ and $1 \le i \le n$. The **shortened code** of $C$ at position $i$ consists of the codewords $c \in C$ with $c_i = 0$, with the letter at position $i$ deleted.
+:::
+
+::: lean def:hgol-shortened
 :::
 
 All three codes are linear. Puncturing at position $n + 1$ undoes the extension. @fig:hgol-modify shows the operations on a generator matrix.
@@ -61,6 +70,9 @@ Let $C$ be a binary $[n, k, d]$ code with $k \ge 1$. All weights of $\widehat{C}
 
 ::: proof
 The letters of a word of $\widehat{C}$ add to 0 in $\mathbb{F}_2$, so the number of 1s is even. So $\widehat{d}$ is even. By @prop:hgol-modify it is $d$ or $d + 1$, and it is the even one of the two.
+:::
+
+::: lean prop:hgol-extend-odd
 :::
 
 An $[n, k, d]$ code and an $[n + 1, k, d + 1]$ code with $d$ odd correct the same number $(d - 1)/2$ of errors. The longer one also detects $(d + 1)/2$ errors in every case. In the extended Hamming code, one error makes the parity of the word odd, and two errors make it even with a nonzero syndrome. So a decoder can correct every single error and report every double error, which the perfect code cannot do (@pit:hgol-two-errors).

@@ -16,7 +16,7 @@ Let $T$ be a scheme and $\Gamma = \Gamma(T, \mathcal{O}_T)$. By @thm:aff-adjunct
 
 The test scheme $T$ is any scheme here. So the affine scheme $\operatorname{Spec}(A \otimes_R B)$ has the universal property in the category of all schemes. The next lemma cuts fibre products into pieces.
 
-::: lemma lem:fpr-open (Open pieces of a fibre product)
+::: lemma lem:fpr-open (Open pieces of a fibre product) {lean="none: the proof is long and is left to a later pass"}
 Let $P = X \times_S Y$ with the projections $p$ and $q$ exist. Let $U \subseteq X$ and $V \subseteq Y$ be open subschemes. Then the open subscheme $p^{-1}(U) \cap q^{-1}(V)$ of $P$, with the restrictions of $p$ and $q$, is a fibre product of $U$ and $V$ over $S$. In particular $p^{-1}(U) = U \times_S Y$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Ảnh là đại số"
 source: content/G6-riemann-surfaces/08-algebraic-curves/04-acrv-algebraic.md
-source_hash: "d4af03bd"
+source_hash: "36d14f96"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $n \geq 1$. Một **đường cong đại số xạ ảnh trơn** trong $\ma
 
 1. tập $C$ bằng tập các không điểm chung của một tập các đa thức thuần nhất, tập này có thể rỗng;
 2. với mỗi $q \in C$, có $n - 1$ đa thức thuần nhất triệt tiêu trên $C$ và có các gradient độc lập tuyến tính tại $q$.
+:::
+
+::: lean def:acrv-projective-curve
 :::
 
 Với $n = 1$, điều kiện thứ hai là rỗng, và $C = \mathbb{P}^1$ là trường hợp duy nhất. Một đường cong phẳng xạ ảnh trơn của @def:rsurf-projective-curve là một ví dụ với $n = 2$, vì nó liên thông theo @prop:brc-plane-curve-genus.

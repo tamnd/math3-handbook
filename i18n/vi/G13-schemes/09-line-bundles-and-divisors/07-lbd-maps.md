@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ đến không gian xạ ảnh"
 source: content/G13-schemes/09-line-bundles-and-divisors/07-lbd-maps.md
-source_hash: "153f9355"
+source_hash: "2e788b5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $A$ là một vành và $X$ là một lược đồ trên $A$. Một vectơ 
 
 Cho $\mathcal{L}$ là một bó khả nghịch trên $X$ với các lát cắt $s_0, \dots, s_n$ sinh ra nó. Như trong Chương 8, $X_{s_i}$ là tập mở gồm các điểm mà tại đó $s_i$ sinh ra thớ. Vậy các tập $X_{s_i}$ phủ $X$. Hai họ $(\mathcal{L}, s_0, \dots, s_n)$ và $(\mathcal{L}', s_0', \dots, s_n')$ là *đẳng cấu* nếu có một đẳng cấu $\mathcal{L} \to \mathcal{L}'$ với $s_i \mapsto s_i'$ với mọi $i$. Trên $X_{s_i}$, ta viết $s_j/s_i$ cho hàm $a$ thỏa mãn $s_j = as_i$.
 
-::: theorem thm:lbd-maps (Các cấu xạ đến không gian xạ ảnh)
+::: theorem thm:lbd-maps (Các cấu xạ đến không gian xạ ảnh) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $X$ là một lược đồ trên một vành $A$ và $n \geq 0$. Quy tắc
 $$ \varphi \mapsto (\varphi^\ast\mathcal{O}(1), \varphi^\ast x_0, \dots, \varphi^\ast x_n) $$ {#eq:lbd-maps}
 là một song ánh từ các $A$-cấu xạ $\varphi : X \to \mathbb{P}^n_A$ đến các lớp đẳng cấu của các họ $(\mathcal{L}, s_0, \dots, s_n)$ gồm một bó khả nghịch trên $X$ và $n + 1$ lát cắt sinh ra nó. Với $s_i = \varphi^\ast x_i$, ta có $\varphi^{-1}(U_i) = X_{s_i}$, và ở đó $\varphi$ được cho bởi $x_j/x_i \mapsto s_j/s_i$.
@@ -46,7 +46,7 @@ Ba lát cắt $s_0, s_1, s_2$ của $\mathcal{O}(2)$ trên đường thẳng và
 
 ## Các tự đẳng cấu
 
-::: corollary cor:lbd-automorphisms (Các tự đẳng cấu của không gian xạ ảnh)
+::: corollary cor:lbd-automorphisms (Các tự đẳng cấu của không gian xạ ảnh) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $k$ là một trường và $n \geq 1$. Mỗi tự đẳng cấu của $\mathbb{P}^n_k$ trên $k$ là $(x_0 : \dots : x_n) \mapsto (\sum_j g_{0j}x_j : \dots : \sum_j g_{nj}x_j)$ với một ma trận khả nghịch $g$ trên $k$, và $g$ là duy nhất sai khác một nhân tử trong $k^\times$. Vậy nhóm các tự đẳng cấu là $\operatorname{GL}_{n + 1}(k)/k^\times = \mathrm{PGL}_{n + 1}(k)$.
 :::
 
@@ -58,7 +58,7 @@ Ngược lại, với một $g$ khả nghịch, các dạng $\sum_j g_{ij}x_j$ s
 
 ## Các hệ tuyến tính
 
-::: definition def:lbd-linear-system (Hệ tuyến tính)
+::: definition def:lbd-linear-system (Hệ tuyến tính) {lean="none: định nghĩa dùng các bó khả nghịch, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ trên một trường $k$. Một **hệ tuyến tính trên một lược đồ** $X$ là một cặp $(\mathcal{L}, V)$ gồm một bó khả nghịch và một $k$-không gian con $V \subseteq \Gamma(X, \mathcal{L})$ có số chiều hữu hạn. Một điểm $x$ là một *điểm cơ sở* nếu không có $s \in V$ nào sinh ra $\mathcal{L}_x$.
 :::
 
