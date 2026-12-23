@@ -1,0 +1,11 @@
+key: openai2026g
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A nine-dimensional counterexample to Borsuk's covering assertion
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/paper.pdf
+open: true
+note: Claims an infinite compact set in dimension 9 that is not a union of ten sets of smaller diameter. Not refereed.

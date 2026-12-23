@@ -1,0 +1,9 @@
+key: jenrich2018
+type: report
+authors: [Thomas Jenrich]
+title: On the counterexamples to Borsuk's conjecture by Kahn and Kalai
+series: Preprint arXiv 1809.09612
+year: 2018
+url: https://arxiv.org/abs/1809.09612
+open: true
+note: Goes through the count of Kahn and Kalai for p = 13. The fourth version confirms the counterexample in dimension 1325 after doubts about a factor 2.

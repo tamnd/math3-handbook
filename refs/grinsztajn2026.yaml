@@ -1,0 +1,9 @@
+key: grinsztajn2026
+type: report
+authors: [M. Grinsztajn]
+title: A 63-dimensional counterexample to Borsuk's conjecture
+series: Manuscript
+year: 2026
+url: https://github.com/maaxgrin/borsuk-63-counterexample
+open: true
+note: Claims a set of 321 points in dimension 63 that needs at least 65 parts. Not refereed.
