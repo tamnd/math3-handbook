@@ -11161,6 +11161,8 @@ symbols:
         meaning: the function field of an irreducible variety X over k
       - scope: T5
         meaning: the field of the formal Laurent series over a field k, as k((t))
+      - scope: T8
+        meaning: 'the approximation constant of a real number \xi, the lower limit of q \lVert q\xi \rVert for q to infinity, as k(\xi)'
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -14935,9 +14937,6 @@ symbols:
     meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
     volume: D7
   # T8 Diophantine Approximation, the letters of the whole volume
-  - latex: 'k(.)'
-    meaning: 'the approximation constant of a real number \xi, the lower limit of q \lVert q\xi \rVert for q to infinity, as k(\xi)'
-    volume: T8
   - latex: '\Lambda^*'
     meaning: 'the dual lattice of a lattice \Lambda, the points y with an integer scalar product with every point of \Lambda'
     volume: T8
