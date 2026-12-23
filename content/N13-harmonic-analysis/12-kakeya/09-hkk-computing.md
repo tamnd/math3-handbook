@@ -45,7 +45,7 @@ Input: a triangle and ratios $\alpha_1, \dots, \alpha_k$ in $[\frac12, 1)$. Leng
 3. Return the thin triangles with their translations.
 :::
 
-@fig:hkk-area compares the areas with the bounds. For equal ratios $\alpha_k$ the area is a little below the bound of the proof, because some ears overlap. The ratios $\alpha_i = \frac{k + 2 - i}{k + 3 - i}$ of @exr:hkk-best-ratio lower the height of the heart by the same length $\frac{1}{k+2}$ in each step. For them the computed area is $\frac{2}{k+2} |T|$ up to rounding errors, so here the ears do not overlap. A search over all ratios finds no smaller area (@exr:hkk-search).
+@fig:hkk-area compares the areas with the bounds. For equal ratios $\alpha_k$ the area is a little below the bound of the proof, because some ears overlap. The ratios $\alpha_i = \frac{k + 2 - i}{k + 3 - i}$ of @exr:hkk-best-ratio lower the height of the heart by the same length $\frac{1}{k+2}$ in each step. For them the computed area is $\frac{2}{k+2} |T|$ up to rounding errors, so here the ears do not overlap. The number $\frac{2}{k+2}$ is the least value of the bound, but not of the area. Other ratios give a slightly smaller area, because some ears overlap. For $k = 3$ and the ratios $\frac23$, $\frac78$, $\frac23$ it is $\frac{1553}{3888} |T| = 0.3994 \, |T|$, which is less than $\frac25 |T|$ (@exr:hkk-search).
 
 ::: figure fig:hkk-area {fig=n13-hkk-area width=0.85}
 The area of the tree in multiples of $|T|$ for $2 \le k \le 10$. The circles are the bound @eq:hkk-perron with $\alpha = \alpha_k$, and the dark points are the computed area for this ratio. The light points are the computed area with the ratios of @exr:hkk-best-ratio. They are on the curve $\frac{2}{k+2}$ (dashed).

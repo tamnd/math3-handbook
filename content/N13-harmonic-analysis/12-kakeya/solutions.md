@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:hkk-perron
 1. The factors are $\frac34$, $\frac23$ and $\frac{11}{16}$.
-2. The lemma is for the two halves of one triangle, which have the same height and equal bases. If the heights differ, the sides are not parallel in the right way, and the union has no heart similar to the whole triangle.
+2. The lemma is for the two halves of one triangle, which have the same height and equal bases. Hearts of different heights are not the two halves of one triangle, so the lemma does not apply to them. Its proof uses that the two intervals on each horizontal line have the same length.
 3. From right to left: $V_1$ is the first from the right, because $t_1 > t_2 > \dots$.
 4. All $R_j$ contain the common vertex, so they are not disjoint.
 :::
@@ -72,7 +72,9 @@ Let the triangle be $ABC$. The distance of a vertex from the opposite side is $1
 ::: solution exr:hkk-three-steps
 The bound is $(\frac34)^6 + 2 \cdot \frac14 = 0.678$. The ears of the three steps have the areas $\frac18$, $\frac18 \cdot \frac{9}{16}$ and $\frac18 \cdot \frac{81}{256}$ times $|T|$, by @eq:hkk-step. So the sum with the heart is $0.178 + 0.235 = 0.413$.
 
-Let $w$ be an eighth of the base. In step $i$ the heart has the base $(\frac32)^{i-1} w$, and the right group moves by $2 \cdot \frac14$ of it. The last triangle is in the right group in each step. So it moves by $\frac12 (1 + \frac32 + \frac94) w = \frac{19}{8} w$, which is $\frac{19}{64} = 0.297$ of the base.
+Let $w$ be an eighth of the base. The hearts before the three steps have the bases $w$, $\frac32 w$ and $\frac94 w$. In each step the right group closes the gap between the hearts, and then moves on by $2 \cdot \frac14$ of the base of a heart. The gaps are $0$, $2w - \frac32 w$ and $4w - \frac94 w$. So the moves are $\frac12 w$, $\frac54 w$ and $\frac{23}{8} w$.
+
+The last triangle is in the right group in each step, so its way is the sum $\frac{37}{8} w$. This is $\frac{37}{64} = 0.578$ of the base. There is a short check: its base ends where the base of the last heart ends, at $(\frac34)^3 = \frac{27}{64}$ of the base of $T$, and $1 - \frac{27}{64} = \frac{37}{64}$.
 
 The sum counts the ears of different steps and groups as if they were disjoint. Some of them overlap, and so the area is smaller.
 :::
@@ -181,7 +183,7 @@ Let $r_1, \dots, r_N$ be the functions of Rademacher in @thm:hlp-khinchin. For e
 $$ c \, \delta^{(n-1)s} \int \Big( \sum_j 1_{P_j} \Big)^{s/2} dx \le \int \Big( \sum_j |Eg_j|^2 \Big)^{s/2} dx \le C . $$
 The dilation by $12\delta^2$ maps $P_j$ to a tube $T_j$ of length $1$ and width $\delta$ in the direction $e_j$. Its center $12\delta^2 y_j$ is arbitrary. The integral over $x$ is $(12\delta^2)^{-n}$ times the new one. This is @eq:hkk-square-tubes.
 
-*The set.* Let $B$ be bounded with a unit segment in every direction. For $T_j$ take the tube around the segment in the direction $e_j$. It lies in the closed $\delta$-neighborhood $B_\delta$. The sum of the measures $|T_j|$ is at least $c$. Hölder's inequality with the exponent $\frac s2 > 1$ gives
+*The set.* Let $B$ be bounded with a unit segment in every direction. For $T_j$ take the tube around the segment in the direction $e_j$. It lies in the closed $\frac\delta2$-neighborhood $B_\delta$. The sum of the measures $|T_j|$ is at least $c$. Hölder's inequality with the exponent $\frac s2 > 1$ gives
 $$ c \le \int_{B_\delta} \sum_j 1_{T_j} \, dx \le |B_\delta|^{1 - 2/s} \, \big( C \, \delta^{2n - (n-1)s} \big)^{2/s} . $$
 So $|B_\delta| \ge c \, \delta^\kappa$ with $\kappa = \frac{2((n-1)s - 2n)}{s - 2}$. If $N_\delta(B)$ grid cubes of side $\delta$ meet $B$, then balls of radius $(\sqrt n + 1)\delta$ around their centers cover $B_\delta$. So $N_\delta(B) \ge c \, \delta^{-n} |B_\delta| \ge c \, \delta^{\kappa - n}$, and the lower box-counting dimension is at least $n - \kappa$. For $s \to \frac{2n}{n-1}$ we have $\kappa \to 0$. The upper box-counting dimension is at most $n$. So both are $n$.
 :::
@@ -221,7 +223,9 @@ So $|K| \ge \binom{q+n-1}{n} = \frac{q(q+1) \cdots (q + n - 1)}{n!} \ge \frac{q^
 :::
 
 ::: solution exr:hkk-search
-The function `Search` of `examples/N13/kakeya` halves its step from $0.02$ down to $0.001$. The area falls from $0.280 \, |T|$ to $0.250 \, |T|$, which is $\frac{2}{k+2}$ for $k = 6$. The ratios are then about $0.862$, $0.870$, $0.823$, $0.810$, $0.705$ and $0.710$. The ratios of @exr:hkk-best-ratio are $\frac78$, $\frac67$, $\frac56$, $\frac45$, $\frac34$ and $\frac23$. They are not far from each other, and near this point the area changes little. The search finds no smaller area. This is not a proof that $\frac{2}{k+2}$ is the least value for all slides of this kind.
+The function `Search` of `examples/N13/kakeya` has the first step $0.02$ and halves it as long as it is at least the tolerance $0.001$, so the last step is $0.00125$. The area falls from $0.280 \, |T|$ to $0.250 \, |T|$, which is $\frac{2}{k+2}$ for $k = 6$. The ratios are then about $0.862$, $0.870$, $0.823$, $0.810$, $0.705$ and $0.710$. The ratios of @exr:hkk-best-ratio are $\frac78$, $\frac67$, $\frac56$, $\frac45$, $\frac34$ and $\frac23$. They are not far from each other, and near this point the area changes little.
+
+The search stops there, but $\frac{2}{k+2}$ is not the least area. It is the least value of the bound, which counts the ears as if they were disjoint. For $k = 3$ and the ratios $\frac23$, $\frac78$, $\frac23$ the area is $\frac{1553}{3888} |T| = 0.3994 \, |T|$, less than $\frac25 |T|$. For $k = 4$ and $\frac45$, $\frac23$, $\frac{9}{10}$, $\frac23$ it is $\frac{3731}{11250} |T| = 0.3316 \, |T|$, less than $\frac13 |T|$. For $k = 6$ and $0.856$, $0.760$, $0.945$, $0.660$, $0.894$, $0.681$ it is about $0.248 \, |T|$. For these ratios the bound is larger than $\frac{2}{k+2}$, but the common parts of the ears have more area than this difference.
 :::
 
 ::: solution exr:hkk-lean

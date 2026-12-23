@@ -16,7 +16,7 @@ $$ \big( \alpha^2 + 2(1 - \alpha)^2 \big) \, |T| . $$ {#eq:hkk-step}
 :::
 
 ::: proof
-The area and the ratios do not change under a linear map that keeps horizontal lines, so we may take the height $1$. Let $T$ have the vertices $(0, 0)$, $(2b, 0)$ and $(a, 1)$. We compute the length of the union on the line of height $y$. Each half gives an interval of length $\ell = b(1 - y)$. At first the right interval begins where the left one ends. After the slide it begins $\ell - s$ to the right of the start of the left one, with $s = 2(1 - \alpha) b$.
+A linear map that keeps horizontal lines horizontal multiplies all areas by one factor, and it keeps the ratios of lengths on these lines. So we may take the height $1$. Let $T$ have the vertices $(0, 0)$, $(2b, 0)$ and $(a, 1)$. We compute the length of the union on the line of height $y$. Each half gives an interval of length $\ell = b(1 - y)$. At first the right interval begins where the left one ends. After the slide it begins $\ell - s$ to the right of the start of the left one, with $s = 2(1 - \alpha) b$.
 
 - For $0 \le y \le 2\alpha - 1$ we have $\ell \ge s$. The union is one interval of length $2\ell - s$.
 - For $2\alpha - 1 \le y \le \alpha$ we have $\frac s2 \le \ell \le s$. The two intervals still meet, but the right one begins first. The union is one interval of length $s$.
@@ -73,13 +73,15 @@ The numbers fall slowly. A tree with $k = 1000$ would need $2^{1000}$ triangles.
 Below the vertices the thin triangles overlap strongly. What do their extensions beyond the vertices do? The slides give a clear order.
 
 ::: lemma lem:hkk-reach (Disjoint reflections) {lean="none: new; Mathlib has no such construction"}
-Let $T_1, \dots, T_{2^k}$ be the triangles that the proof of @thm:hkk-perron constructs, numbered from left to right as in $T$. Let $R_j$ be the reflection of $T_j$ at the vertex $V_j$ of $T_j$ opposite to the base. Then $R_1, \dots, R_{2^k}$ are pairwise disjoint.
+Let $T_1, \dots, T_{2^k}$ be the triangles that the proof of @thm:hkk-perron constructs, numbered from left to right as in $T$. The steps may have different ratios, if all of them are in $[\frac12, 1)$. Let $R_j$ be the reflection of $T_j$ at the vertex $V_j$ of $T_j$ opposite to the base. Then $R_1, \dots, R_{2^k}$ are pairwise disjoint.
 :::
 
 ::: proof
-Let the base be horizontal, let the height be $1$, and let $V = (a, 1)$ be the vertex of $T$. Let $V_j = V + (t_j, 0)$. We show that $t_{i} > t_{j}$ for $i < j$. In the step in which $T_i$ and $T_j$ come into one group, $T_j$ is in the right group. This group moves to the left by a positive distance, and the group of $T_i$ stays. In all other steps both move by the same vector.
+Let the base be horizontal, let the height be $1$, and let $V = (a, 1)$ be the vertex of $T$. Let $V_j = V + (t_j, 0)$. We show that $t_{i} > t_{j}$ for $i < j$.
 
-Let $x_0 < x_1 < \dots$ be the points of division of the base, so that $T_j$ has the base $[x_{j-1}, x_j] + t_j$. At the height $1 + y$ with $0 \le y \le 1$, the set $R_j$ is the interval
+*The order of the translations.* We show by induction on the steps that in each group the translations decrease strictly from left to right. At first each group has one triangle. Let the groups before a step stand on parts of the base of length $L$, and let their hearts have bases of length $\beta$. The heart of a group begins at the left end of its part, and it ends where the base of the last triangle ends. So in each group the first triangle has not moved, and the last one has moved to the left by $L - \beta$. By the induction hypothesis all translations inside a group are in $[-(L - \beta), 0]$. If the step has the ratio $\alpha$, it moves the right group to the left by $(L - \beta) + 2(1 - \alpha)\beta$, which is more than $L - \beta$. So all translations of the right group are now less than $-(L - \beta)$, and those of the left group are not. Hence the translations decrease strictly in the new group. At the end there is one group.
+
+*The intervals.* Let $x_0 < x_1 < \dots$ be the points of division of the base, so that $T_j$ has the base $[x_{j-1}, x_j] + t_j$. At the height $1 + y$ with $0 \le y \le 1$, the set $R_j$ is the interval
 $$ \big[ \, a + t_j + y (a - x_j) , \ a + t_j + y (a - x_{j-1}) \, \big] . $$
 Let $i < j$. Then $x_i \le x_{j-1}$ and $t_j < t_i$. So the right end of the interval of $R_j$ is less than $a + t_i + y(a - x_i)$, the left end of the interval of $R_i$.
 :::

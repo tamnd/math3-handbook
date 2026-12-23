@@ -76,7 +76,7 @@ $$ |K| \ge \binom{q + n - 1}{n} \ge \frac{q^n}{n!} . $$
 :::
 
 ::: exercise exr:hkk-search {level=2 compute=true}
-Let $k = 6$. Start with six equal ratios $\alpha_6$ and change one ratio at a time, as long as the exact area of the tree falls. Compare the result with $\frac{2}{k+2}$ and the ratios with those of @exr:hkk-best-ratio.
+Let $k = 6$. Start with six equal ratios $\alpha_6$ and change one ratio at a time, as long as the exact area of the tree falls. Compare the result with $\frac{2}{k+2}$ and the ratios with those of @exr:hkk-best-ratio. Then compute the area for $k = 3$ and the ratios $\frac23$, $\frac78$, $\frac23$. Is $\frac{2}{k+2}$ the least area?
 :::
 
 ::: exercise exr:hkk-lean {level=2 lean=true}

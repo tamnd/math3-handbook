@@ -36,7 +36,7 @@ With @eq:hkk-multiplicity this gives $|E|^2 \ge c \lambda^{n+1} \delta^{2(n-1)} 
 :::
 
 ::: example ex:hkk-bush (The size of a bush)
-Let $n = 3$, and let one tube go through $0$ in each direction of a maximal $\delta$-separated set. There are about $\delta^{-2}$ tubes, each of volume about $\delta^2$. They fill a fixed part of the ball of radius $\frac12$, and at the distance $r$ about $r^{-2}$ tubes overlap. So a full bush is as large as possible. If each point is in at most $\delta^{-1}$ tubes, the union has a volume of at least $c \, \delta$. But then a point with more tubes has a bush of volume more than $c \, \delta$. This compromise gives the loss $\delta^{(n-1)/2} = \delta$, and the dimension $2$.
+Let $n = 3$, and let one tube go through $0$ in each direction of a maximal $\delta$-separated set. There are about $\delta^{-2}$ tubes, each of volume about $\delta^2$. They fill a fixed part of the ball of radius $\frac12$, and at the distance $r$ about $r^{-2}$ tubes overlap. So a full bush is as large as possible. If each point is in at most $\delta^{-1}$ tubes, the union has a volume of at least $c \, \delta$. If some point is in more than $\delta^{-1}$ tubes, its bush by itself has a volume of more than $c \, \delta$. This compromise gives the loss $\delta^{(n-1)/2} = \delta$, and the dimension $2$.
 :::
 
 ## What is known
@@ -49,15 +49,15 @@ We state the present results without proof.
 
 ::: remark rem:hkk-known (Lower bounds for the dimension) {lean="none: results without proof here"}
 1. For $n = 3$ the bound of Wolff is $\frac52$. Wang and Zahl proved in a preprint of 2025 that each such set in $\mathbb{R}^3$ has Hausdorff dimension $3$ [@wangzahl2025]. Guth, Wang and Zahl have a shorter proof [@guthwangzahl2026]. So the conjecture is proved for $n = 3$.
-2. For $n = 4$ the best bound is $3.059$, by Katz and Zahl [@katzzahl2021].
-3. For each $n \ge 4$ the conjecture is open. For $n = 3$ the bound $\lVert K_\delta f \rVert_n \le C_\varepsilon \delta^{-\varepsilon} \lVert f \rVert_n$ for the maximal function is still open too. For $n = 2$ it follows from @thm:hkk-cordoba.
+2. For $n = 4$ Katz and Zahl proved the bound $3.059$ [@katzzahl2021]. A preprint of 2026 by Choudhuri gives $3.073$ [@choudhuri2026].
+3. In December 2026 the conjecture is open for each $n \ge 4$. The bound $\lVert K_\delta f \rVert_n \le C_\varepsilon \delta^{-\varepsilon} \lVert f \rVert_n$ for the maximal function is stronger. For $n = 2$ it follows from @thm:hkk-cordoba. For $n = 3$ it is an open problem in the survey [@zahl2025] of December 2025, and we know of no proof since then.
 :::
 
 Over a finite field Dvir solved the same problem in all dimensions with one page of algebra (@exr:hkk-finite-fields).
 
 ## Restriction and tubes
 
-Why does the restriction problem of Chapter 11 need tubes? The extension operator turns a small cap of the sphere into a wave that has a constant size on a tube (@eq:hrs-knapp). With one cap for each direction we can place the tubes as we like. So a bound for the extension operator is a bound for the overlap of arbitrary tubes.
+Why does the restriction problem of Chapter 11 need tubes? In this section $E$ is the extension operator of Chapter 11, not the set of @thm:hkk-bush. It turns a small cap of the sphere into a wave that has a constant size on a tube (@eq:hrs-knapp). With one cap for each direction we can place the tubes as we like. So a bound for the extension operator is a bound for the overlap of arbitrary tubes.
 
 ::: proposition prop:hkk-restriction-kakeya (Restriction gives Kakeya) {lean="none: new; Mathlib has no restriction estimates"}
 Let $n \ge 2$, and suppose that the restriction conjecture of @rem:hrs-conjectures is true in $\mathbb{R}^n$. Then each bounded set in $\mathbb{R}^n$ with a unit segment in every direction has the box-counting dimension $n$.
@@ -66,6 +66,8 @@ Let $n \ge 2$, and suppose that the restriction conjecture of @rem:hrs-conjectur
 The idea is as follows, and @exr:hkk-box has the details. The conjecture says in particular that $E$ maps $L^\infty(\sigma)$ to $L^s(\mathbb{R}^n)$ for each $s > \frac{2n}{n-1}$ (@eq:hrs-restriction-conjecture). We take $g = \sum_j \pm g_j$ with one modulated cap of radius $\delta$ for each direction $e_j$. Then $|g| \le 1$ for all signs. By Khinchin's inequality the mean over the signs gives a bound for $\int (\sum_j |E g_j|^2)^{s/2} \, dx$. The functions $|E g_j|$ are at least $c \, \delta^{n-1}$ on tubes of length $\delta^{-2}$ and width $\delta^{-1}$. After a dilation by $\delta^2$ these tubes have the length $1$ and the width $\delta$, and we get
 $$ \int \Big( \sum_j 1_{T_j} \Big)^{s/2} dx \le C \, \delta^{2n - (n-1)s} . $$ {#eq:hkk-square-tubes}
 For $s$ near $\frac{2n}{n-1}$ the exponent is near $0$. So the tubes cannot overlap much.
+
+Tao proved in 1999 that the Bochner-Riesz conjecture implies the restriction conjecture [@tao1999]. So it has the same consequence for sets with a unit segment in every direction.
 
 Bourgain used bounds for such tubes in the other direction, to improve the exponent of Stein and Tomas in $\mathbb{R}^3$ [@bourgain1991]. So the restriction problem and the Kakeya problem have been studied together since then.
 

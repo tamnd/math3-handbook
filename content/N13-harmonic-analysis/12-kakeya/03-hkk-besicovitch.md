@@ -59,7 +59,7 @@ For each $\varepsilon > 0$ there is a compact set of area less than $\varepsilon
 :::
 
 ::: proof
-Let $T$ be the triangle of the last proof. It has the height $1$ and a right angle at the vertex. By @thm:hkk-perron there is a tree $T_1, \dots, T_N$ of $T$ with $N = 2^k$ and an area less than $\frac\varepsilon4$. The sector of radius $1$ of $T_j$ at the vertex $V_j$ lies in $T_j$, because the height of $T_j$ is $1$. So the needle can turn in $T_j$ from the left side to the right side, with one end at $V_j$.
+Let $T$ be the triangle of the proof of @thm:hkk-besicovitch. It has the height $1$ and a right angle at the vertex. By @thm:hkk-perron there is a tree $T_1, \dots, T_N$ of $T$ with $N = 2^k$ and an area less than $\frac\varepsilon4$. The sector of radius $1$ of $T_j$ at the vertex $V_j$ lies in $T_j$, because the height of $T_j$ is $1$. So the needle can turn in $T_j$ from the left side to the right side, with one end at $V_j$.
 
 The right side of $T_j$ and the left side of $T_{j+1}$ are translates of one segment of $T$. So by @lem:hkk-pal a needle can move from the right side of $T_j$ to the left side of $T_{j+1}$ in a set of area less than $\frac{\varepsilon}{4N}$. With $N - 1$ such joins the needle turns by $\frac\pi2$, in a set $K_1$ of area less than $\frac\varepsilon2$.
 

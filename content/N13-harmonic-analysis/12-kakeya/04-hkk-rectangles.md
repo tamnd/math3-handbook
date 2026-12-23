@@ -7,7 +7,7 @@ title: Means over thin rectangles
 The maximal function $M_a f(x)$ of Section 1.7 is the supremum of the means of $|f|$ over all open rectangles in the plane that contain $x$, with sides in any direction. By @prop:hmx-all-directions it is unbounded on $L^p$ for $p \le 2$. The reason there was the size of $M_a f$ far away. The tree gives a local reason that works for all $p < \infty$.
 
 ::: theorem thm:hkk-rectangles (Rectangles in all directions) {lean="none: new; Mathlib has no maximal function over rectangles"}
-For $1 \le p < \infty$ there is no constant $C$ with $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ for all $f \in L^p(\mathbb{R}^2)$. This is false even if we allow only indicator functions of compact subsets of one fixed disc.
+For $1 \le p < \infty$ there is no constant $C$ with $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ for all $f \in L^p(\mathbb{R}^2)$. There is no such constant even if we allow only indicator functions of compact subsets of one fixed disc.
 :::
 
 Let $f$ be the indicator function of a tree. A thin rectangle around $T_j$ and its reflection $R_j$ has a large part in $T_j$. So $M_a f$ is large on $R_j$, and the sets $R_j$ are disjoint.

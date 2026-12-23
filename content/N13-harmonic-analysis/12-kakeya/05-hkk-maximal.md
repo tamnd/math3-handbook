@@ -21,7 +21,7 @@ For fixed $a$ the mean is a continuous function of $e$. So $\{K_\delta f > \beta
 Let $n = 2$ and let $f$ be the indicator function of the disc of radius $\frac\delta2$ around $0$. For each $e$ the tube $T_\delta^e(0)$ contains the disc, so $K_\delta f(e) = \frac\pi4 \delta$. As $\lVert f \rVert_p = (\frac\pi4 \delta^2)^{1/p}$, the quotient $\lVert K_\delta f \rVert_{L^p(S^1)} / \lVert f \rVert_p$ has the order $\delta^{1 - 2/p}$. For $p < 2$ this is a power of $\frac1\delta$. For $p = 2$ it is a constant.
 :::
 
-So $p = 2$ is the first exponent in the plane for which we can hope for more than a power. There the bound is a power of a logarithm.
+So $p = 2$ is the first exponent in the plane for which we can hope for a better bound than a power. There the bound is a power of a logarithm.
 
 ::: theorem thm:hkk-cordoba (Córdoba) {lean="none: new; Mathlib has no maximal function over tubes"}
 There is a constant $C$ with

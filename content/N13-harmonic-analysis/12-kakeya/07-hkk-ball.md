@@ -42,7 +42,7 @@ Take $g_j(x) = e^{-2\pi i r v_j \cdot x} f_j(x)$. Then $|g_j| = |f_j|$, and $e^{
 
 ## A half-plane acts on a triangle
 
-The operator $P_v$ acts only in the direction $v$. On each line parallel to $v$ it is the projection $P = \frac12(I + iH)$ of @ex:hht-half-line. So outside the support of $f$ it is half of the Hilbert transform of $f$ along the line.
+The operator $P_v$ acts only in the direction $v$. On each line parallel to $v$ it is the projection $P = \frac12(I + iH)$ of @ex:hht-half-line. So outside the support of $f$ it is half of the Hilbert transform of $f$ along the line, up to the factor $i$.
 
 ::: example ex:hkk-half-plane (The next triangle)
 Let $T_j$ be a thin triangle of a tree with the vertex $V_j$, and let $R_j$ be its reflection at $V_j$. Let $u$ be the vector from the midpoint of the base to $V_j$, $v_j = \frac{u}{|u|}$, and let $h$ be a vector along half of the base. Then

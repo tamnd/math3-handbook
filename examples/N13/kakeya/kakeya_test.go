@@ -123,6 +123,20 @@ func TestDirections(t *testing.T) {
 	near(t, "reflections", all, first.Area(), 1e-12)
 }
 
+// Ratios with a smaller area than 2/(k+2), the least bound (exr:hkk-search).
+func TestSmallerThanLeastBound(t *testing.T) {
+	near(t, "k = 3", relative([]float64{2.0 / 3, 7.0 / 8, 2.0 / 3}), 1553.0/3888, 1e-12)
+	near(t, "k = 4", relative([]float64{4.0 / 5, 2.0 / 3, 9.0 / 10, 2.0 / 3}), 3731.0/11250, 1e-12)
+	near(t, "k = 6", relative([]float64{0.856, 0.760, 0.945, 0.660, 0.894, 0.681}), 0.248, 0.0005)
+	for _, r := range [][]float64{{2.0 / 3, 7.0 / 8, 2.0 / 3}, {4.0 / 5, 2.0 / 3, 9.0 / 10, 2.0 / 3}, {0.856, 0.760, 0.945, 0.660, 0.894, 0.681}} {
+		least := 2 / float64(len(r)+2)
+		if a := relative(r); !(a < least && least < Bound(r)) {
+			t.Errorf("k = %d: area %f, least bound %f, bound %f", len(r), a, least, Bound(r))
+		}
+		t.Logf("k = %d: area %.6f, bound %.6f", len(r), relative(r), Bound(r))
+	}
+}
+
 // The search of exr:hkk-search.
 func TestSearch(t *testing.T) {
 	r, a := Search(first, Constant(6), 1e-3)
