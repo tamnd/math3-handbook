@@ -6,7 +6,7 @@ title: Notes and history
 
 In 1931 Koopman turned a flow into a group of unitary operators [@koopman1931]. A year later he and von Neumann described weak mixing by the absence of eigenvalues [@koopmanvonneumann1932]. Halmos and von Neumann proved @thm:kpm-halmos-von-neumann in 1942 [@halmosvonneumann1942]. Herglotz found @thm:kpm-herglotz in 1911, for power series with a positive real part [@herglotz1911]. For @thm:kpm-wiener see Wiener's book [@wiener1933].
 
-In 1927 Wiener studied the spectrum of a sequence through its correlations [@wiener1927]. In the second part of the same paper Mahler treated the sequence of the parity of the digits and found the rules @eq:kpm-morse-rules [@mahler1927]. In 1938 Wiener and Wintner built singular measures whose coefficients tend to $0$ [@wienerwintner1938]. Kakutani studied the shifts of sequences of the Thue-Morse kind in 1967 [@kakutani1967].
+In 1927 Wiener studied the spectrum of a sequence through its correlations [@wiener1927]. In the second part of the same paper Mahler treated the sequence of the parity of the number of ones in base $2$, and he found the rules @eq:kpm-morse-rules [@mahler1927]. In 1938 Wiener and Wintner built singular measures whose coefficients tend to $0$ [@wienerwintner1938]. Kakutani studied the shifts of sequences of the Thue-Morse kind in 1967 [@kakutani1967].
 
 ## Where it goes
 
