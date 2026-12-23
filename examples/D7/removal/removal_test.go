@@ -8,7 +8,7 @@ import (
 	"testing"
 )
 
-var roth = []int{0, 1, 2, 2, 3, 4, 4, 4, 4, 5, 5, 6, 6, 7, 8, 8, 8, 8, 8, 8, 9}
+var roth = []int{0, 1, 2, 2, 3, 4, 4, 4, 4, 5, 5, 6, 6, 7, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 10}
 
 func hasProgression(a []int) bool {
 	for _, x := range a {
@@ -30,8 +30,8 @@ func TestProgressionFree(t *testing.T) {
 		}
 	}
 	t.Log(Members(best[9]), Members(best[14]), Members(best[20]), len(Members(best[30])))
-	// a second way for n <= 12: all subsets
-	for n := 1; n <= 12; n++ {
+	// a second way for n <= 20: all subsets
+	for n := 1; n <= 20; n++ {
 		size := 0
 		for s := uint64(0); s < 1<<n; s++ {
 			if k := bits.OnesCount64(s); k > size && !hasProgression(Members(s)) {
