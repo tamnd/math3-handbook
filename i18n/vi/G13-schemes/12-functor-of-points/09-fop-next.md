@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ trong Lean, và con đường tiếp theo"
 source: content/G13-schemes/12-functor-of-points/09-fop-next.md
-source_hash: "6b03b6a2"
+source_hash: "973531b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,6 @@ Bốn con đường đi từ tập này. Mỗi ô cho biết con đường bắt
 
 ::: check chk:fop-next
 1. Khẳng định nào của chương này nói rằng tôpô Zariski là “subcanonical”, tức là mỗi hàm tử $h_X$ là một bó?
-2. Trong Mathlib, một điểm của lược đồ Grassmann là một thương. Thương nào của $A^n$ ứng với một hạng tử trực tiếp $W$, và hạng của nó là bao nhiêu?
+2. Trong Mathlib, một điểm của lược đồ Grassmann là một thương. Thương nào của $A^n$ ứng với một hạng tử trực tiếp $W$ có hạng $r$, và hạng của thương đó là bao nhiêu?
 3. Cho $T$ là một tập profinite có vô hạn điểm. Vì sao một ánh xạ $T \to \mathbb{R}$ nhiều hơn một họ số thực?
 :::

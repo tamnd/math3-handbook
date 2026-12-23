@@ -19,7 +19,7 @@ Find the tangent space of $xy = 0$ at the origin with dual numbers. Do the same 
 :::
 
 ::: exercise exr:fop-idempotents {level=2}
-Show that the functor $A \mapsto \{ e \in A : e^2 = e \}$ is represented by an affine scheme. What does $F(T)$ mean for a scheme $T$?
+Show that the functor $F(A) = \{ e \in A : e^2 = e \}$ is represented by an affine scheme. What does $F(T)$ mean for a scheme $T$?
 :::
 
 ::: exercise exr:fop-squares {level=2}

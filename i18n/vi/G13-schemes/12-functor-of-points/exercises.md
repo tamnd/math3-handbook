@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/12-functor-of-points/exercises.md
-source_hash: "84d314ba"
+source_hash: "0decdd46"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Tìm không gian tiếp xúc của $xy = 0$ tại gốc tọa độ bằng các 
 :::
 
 ::: exercise exr:fop-idempotents {level=2}
-Chứng tỏ rằng hàm tử $A \mapsto \{ e \in A : e^2 = e \}$ được biểu diễn bởi một lược đồ afin. Tập $F(T)$ có nghĩa gì với một lược đồ $T$?
+Chứng tỏ rằng hàm tử $F(A) = \{ e \in A : e^2 = e \}$ được biểu diễn bởi một lược đồ afin. Tập $F(T)$ có nghĩa gì với một lược đồ $T$?
 :::
 
 ::: exercise exr:fop-squares {level=2}

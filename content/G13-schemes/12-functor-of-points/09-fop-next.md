@@ -26,6 +26,6 @@ Four roads from this volume. Each box says which part of G13 the road starts fro
 
 ::: check chk:fop-next
 1. Which statement of this chapter says that the Zariski topology is "subcanonical", that is, that each functor $h_X$ is a sheaf?
-2. In Mathlib a point of the Grassmannian is a quotient. Which quotient of $A^n$ belongs to a direct summand $W$, and what is its rank?
+2. In Mathlib a point of the Grassmannian is a quotient. Which quotient of $A^n$ belongs to a direct summand $W$ of rank $r$, and what is its rank?
 3. Let $T$ be a profinite set with infinitely many points. Why is a map $T \to \mathbb{R}$ more than a family of real numbers?
 :::
