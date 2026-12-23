@@ -38,7 +38,7 @@ def line_tree(c):
             c.segment(((a + b) / 2, y), ((a + b) / 2, y - STEP), color="ink", width=0.6, dash="dashed")
             assert I[i][0] < (a + b) / 2 < I[i][1]
         c.segment((a, y), (b, y), color="accent", width=2.8)
-        c.label(((a + b) / 2, y), "I_%d" % j, pos="above right" if j in (0, 1, 2) else "above", size="scriptsize", gap=3)
+        c.label((a, y), "I_%d" % j, pos="left", size="scriptsize", gap=3)
     # Right: two branches that separate above x.
     top = 2.75
     c.segment((5.8, top), (10.0, top), width=0.8)
