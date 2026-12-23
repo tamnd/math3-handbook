@@ -26,7 +26,7 @@ For the Dirichlet Laplacian of the unit square, show that $N(\lambda)$ is the nu
 :::
 
 ::: exercise exr:mmax-monotone {level=2}
-Prove @cor:mmax-monotone. For part 1, use @eq:mmax-mu for $A'$ on a subspace of a form core of $q'$ and @prop:mmax-core. For part 2, show that extension by $0$ maps $Q_U$ into $Q_V$ and keeps the form.
+Prove @cor:mmax-monotone. For part 1, use @prop:mmax-core for $A'$, and @eq:mmax-mu for $A$ on the subspaces of a form core of $q'$. For part 2, show that extension by $0$ maps $Q_U$ into $Q_V$ and keeps the form.
 :::
 
 ::: exercise exr:mmax-ritz {level=2}
@@ -97,7 +97,7 @@ For "$\ge$", intersect a $k$-dimensional subspace with the complement of the $y_
 ::: exercise exr:mmax-temple1928 {level=4 source=temple1928}
 Temple [@temple1928] noticed that his bound cannot be improved with the same data. Keep the notation of @thm:mmax-temple.
 
-1. Let $\nu$ be an eigenvalue. Show that equality holds in @eq:mmax-temple when $u$ lies in the span of an eigenvector for $\mu_1$ and one for $\nu$.
+1. Let $\nu$ be an eigenvalue. Show that equality holds in the left inequality of @eq:mmax-temple when $u$ lies in the span of an eigenvector for $\mu_1$ and one for $\nu$.
 2. Let numbers $e < \nu$ and $s > e^2$ be given. Show that a probability measure on $\{ \mu_1 \} \cup [\nu, \infty)$ with the first moment $e$ and the second moment $s$ exists if and only if $e - (s - e^2)/(\nu - e) \le \mu_1 < e$.
 3. Deduce that no lower bound for $\mu_1$ that depends only on $e$, $\lVert A u \rVert^2$ and $\nu$ is better than Temple's.
 :::
@@ -115,4 +115,4 @@ Let `E` be a finite-dimensional real inner product space, nontrivial, and `T : E
 - Explain why every trial function gives an upper bound, while a lower bound needs to know about the whole spectrum.
 - The Gaussian misses the hydrogen ground state by $15$ percent and the quartic one by $2$ percent. What in the shape of the true eigenfunction decides this?
 - Why does a weak well bind in one and two dimensions but not in three? Relate the answer to Hardy's inequality.
-- Project: use @thm:mmax-bracketing with $4^j$ squares to compute upper and lower bounds for $N(\lambda, -\Delta_U)$ of the L-shape, and see how fast $N(\lambda)/\lambda$ approaches $\frac{3}{4\pi}$.
+- Project: use @thm:mmax-bracketing with $3 \cdot 4^j$ squares to compute upper and lower bounds for $N(\lambda, -\Delta_U)$ of the L-shape, and see how fast $N(\lambda)/\lambda$ approaches $\frac{3}{4\pi}$.

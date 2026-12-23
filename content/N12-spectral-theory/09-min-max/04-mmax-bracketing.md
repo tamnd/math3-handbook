@@ -25,7 +25,7 @@ Let $P_j$ be the spectral projection $E((-\infty, \lambda))$ of $-\Delta^N_{R_j}
 *Part 3.* The first inequality is part 1 with $U = R$. The Neumann Laplacian of $R$ has the form $\int_R |\nabla u|^2$ on $H^1(R) \supset Q_R$, so $-\Delta^N_R \le -\Delta_R$ in the sense of forms, which gives the second. The third is the argument of part 2 with $H^1(R)$ in place of $Q_W$.
 :::
 
-In the sense of forms, the theorem says $\bigoplus_j (-\Delta^N_{R_j}) \le -\Delta^N_R \le -\Delta_R \le \bigoplus_j (-\Delta_{R_j})$: this is **Dirichlet-Neumann bracketing** (@fig:mmax-bracketing). Parts 1 and 2 cover any open set $U$, with the cubes of a grid of side $h$ that lie in $U$ and those that meet $U$, and they lead to Weyl's law (@exr:mmax-weyl-box).
+In the sense of forms, the theorem says $\bigoplus_j (-\Delta^N_{R_j}) \le -\Delta^N_R \le -\Delta_R \le \bigoplus_j (-\Delta_{R_j})$: this is **Dirichlet-Neumann bracketing** (@fig:mmax-bracketing). Parts 1 and 2 cover any bounded open set $U$, with the cubes of a grid of side $h$ that lie in $U$ and those that meet $U$, and they lead to Weyl's law (@exr:mmax-weyl-box).
 
 ::: figure fig:mmax-bracketing {fig=n12-mmax-bracketing width=0.95}
 The unit square cut into four squares of side $\frac12$. (a) The Dirichlet condition on the cuts and the boundary (thick lines) shrinks the form domain and raises the eigenvalues. (b) No condition on the cuts or the boundary (dashed lines) lowers them. The Dirichlet Laplacian of the square lies in between.
