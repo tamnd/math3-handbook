@@ -80,7 +80,7 @@ A model of set theory that is not well-founded can have wrong natural numbers (S
 :::
 
 ::: pitfall
-"Definable" in $\operatorname{Def}(A)$ means definable over the set $A$. The set $D$ of Section 2.1 is described by a formula of set theory about $V_\omega$, and it is not in $\operatorname{Def}(V_\omega)$. When you read "definable", ask over which structure, and with which parameters.
+"Definable" in $\operatorname{Def}(A)$ means definable over the set $A$. The set $D$ of Section 2.1 is described by a formula of set theory about $V_\omega$, and it is not in $\operatorname{Def}(V_\omega)$. Parameters do not help. Each $a \in V_\omega$ is the only set with the formula $\delta_a$ of @prop:cstr-def-finite, so we can write $\delta_a$ in the place of the parameter $a$. When you read "definable", ask over which structure, and with which parameters.
 :::
 
 ::: check chk:cstr-definable

@@ -10,19 +10,19 @@ Chapter 3 needs it. There we take a small submodel of a large stage and collapse
 
 By @prop:cstr-l-absolute, finitely many axioms $\Lambda_L$ of ZF without the power set axiom are enough to make the function $\alpha \mapsto L_\alpha$ correct in a transitive class. We fix once and for all the sentence
 $$ \sigma = \text{(the conjunction of a finite list } \Lambda_\sigma) \wedge (\mathbf{V} = \mathbf{L}) . $$ {#eq:cstr-sigma}
-The list $\Lambda_\sigma$ consists of $\Lambda_L$, the axiom of infinity, and finitely many axioms that prove that there is no largest ordinal. For this they must give the ordinal $\alpha \cup \{\alpha\}$ for each $\alpha$. All these are axioms of ZF, and none is the power set axiom.
+The list $\Lambda_\sigma$ consists of $\Lambda_L$, the axiom of infinity, the axiom of separation that gives the set $\omega$, and finitely many axioms that prove that there is no largest ordinal. For this they must give the ordinal $\alpha \cup \{\alpha\}$ for each $\alpha$. We also put into $\Lambda_\sigma$ the finitely many axioms that the recursion for the order of $\mathbf{L}$ in Section 3.2 needs. All these are axioms of ZF, and none is the power set axiom. The proofs of this section stay the same if more such axioms are in the list.
 
 The whole rest of this volume uses the same $\sigma$. We do not need to write it out. We need only the three things that it says: the stages are computed correctly, there is no largest ordinal, and each set is in a stage.
 
 ::: theorem thm:cstr-recognition (Recognition of the stages)
 1. The sentence $\sigma$ is true in $\mathbf{L}$. It is the conjunction of finitely many axioms of ZF without the power set axiom and of $\mathbf{V} = \mathbf{L}$.
-2. If $M$ is a transitive set and $\sigma$ is true in $M$, then $M = L_\delta$ for the limit ordinal $\delta = M \cap \mathbf{Ord}$.
+2. If $M$ is a transitive set and $\sigma$ is true in $M$, then $M = L_\delta$ for the ordinal $\delta = M \cap \mathbf{Ord}$, and $\delta$ is a limit ordinal with $\delta > \omega$.
 :::
 
 ::: proof
 *Part 1.* The axioms in $\Lambda_\sigma$ are true in $\mathbf{L}$ by @thm:cstr-zf, and $\mathbf{V} = \mathbf{L}$ is true in $\mathbf{L}$ by @thm:cstr-minimal.
 
-*Part 2.* As $M$ is transitive, the ordinals in $M$ form an initial segment of the ordinals, so $\delta = M \cap \mathbf{Ord}$ is an ordinal. By the axiom of infinity in $M$, some ordinal is in $M$, so $\delta > 0$. If $\alpha \in M$, then $M$ contains the set that $M$ calls $\alpha \cup \{\alpha\}$. This notion is absolute, so $\alpha + 1 \in M$. So $\delta$ is a limit ordinal.
+*Part 2.* As $M$ is transitive, the ordinals in $M$ form an initial segment of the ordinals, so $\delta = M \cap \mathbf{Ord}$ is an ordinal. The axiom of infinity and our axiom of separation are true in $M$, so $\omega \in M$ as in part 7 of @prop:absm-axiom-tests. So $\delta > \omega$. If $\alpha \in M$, then $M$ contains the set that $M$ calls $\alpha \cup \{\alpha\}$. This notion is absolute, so $\alpha + 1 \in M$. So $\delta$ is a limit ordinal.
 
 *$L_\delta \subseteq M$.* Let $\alpha < \delta$. Then $\alpha \in M$, and $L_\alpha \in M$ by @prop:cstr-l-absolute. As $M$ is transitive, $L_\alpha \subseteq M$. The union over all $\alpha < \delta$ is $L_\delta$.
 

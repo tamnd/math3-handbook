@@ -35,7 +35,7 @@ At the end of step 4, two $k$-tuples are in the same cell if and only if the sam
 
 *Transitive sets.* The formulas $\delta_a$ of @prop:cstr-def-finite need only two variables. Indeed $\delta_a(v)$ speaks of $\delta_b(u)$, and inside $\delta_b(u)$ we can use the letter $v$ again.
 
-*The number $k = |A|$.* Let $(a, \dots, a)$ and $(b, \dots, b)$ be in the same cell. We change the entries of the first tuple one after the other until it lists all of $A$. Since $R_i$ is the same on a cell, we can follow each change in the second tuple and stay in the same cell. At the end the two lists satisfy the same atomic formulas. So the map from one list to the other is an automorphism of $(A, \in)$, and it sends $a$ to $b$. An automorphism keeps each definable subset (@thm:dfn-automorphism). So no formula at all can tell $a$ and $b$ apart.
+*The number $k = |A|$.* Let $(a, \dots, a)$ and $(b, \dots, b)$ be in the same cell. We keep the first entry $a$ and change the other entries of the first tuple one after the other until it lists all of $A$. Since $R_i$ is the same on a cell, we can follow each change in the second tuple, which keeps its first entry $b$, and stay in the same cell. At the end the two lists satisfy the same atomic formulas. So the map from one list to the other is an automorphism of $(A, \in)$, and it sends $a$ to $b$. An automorphism keeps each definable subset (@thm:dfn-automorphism). So no formula at all can tell $a$ and $b$ apart.
 :::
 
 The main loop of the program is steps 1 to 4. The structure has the elements $0, \dots, n - 1$, and `ts` is the list of the $k$-tuples. The function `number` gives equal labels the same number.
@@ -106,7 +106,7 @@ A finite transitive set has a formula for each subset. How short can it be? We c
 
 Without a quantifier, a formula $\varphi(x)$ can only say $x = x$ or $x \in x$ and combinations of them. So it defines $\emptyset$ or $A$. With one quantifier we get the sets $\{x : \exists y\ \theta(x, y)\}$ and their complements, where $\theta$ has no quantifier. Such a $\theta$ is a union of the three cells of step 1. For $A = 3$ the formula $\exists y\, (y = x)$ gives $A$, the formula $\exists y\, (x \in y)$ gives $\{0, 1\}$, and $\exists y\, (y \in x)$ gives $\{1, 2\}$. The unions and complements are $\emptyset$, $A$, $\{0, 1\}$, $\{1, 2\}$, $\{0\}$ and $\{2\}$. So $\{1\}$ and $\{0, 2\}$ need two quantifiers. Two are enough: "$x$ has an element, and $x$ is an element" defines $\{1\}$.
 
-With two quantifiers we can join two such formulas by "and" or "or", or put one quantifier inside the other, as in $\exists y\, \exists z\, \theta$ and $\exists y\, \forall z\, \theta$. For the second kind the program runs through all $\theta$, that is, through all sets of cells of triples. Here are the results for some transitive sets.
+With two quantifiers we can join two such formulas by a connective, or put one quantifier inside the other, as in $\exists y\, \exists z\, \theta$ and $\exists y\, \forall z\, \theta$. For the second kind the program runs through all $\theta$, that is, through all sets of cells of triples. Here are the results for some transitive sets.
 
 | transitive set $A$ | no quantifier | one | two |
 |---|---|---|---|

@@ -42,6 +42,8 @@ Here $\emptyset$ is ordinal definable, so the second case adds nothing.
 ZF proves that $\mathbf{HOD}$ is an inner model, and that the axiom of choice is true in $\mathbf{HOD}$.
 :::
 
+This is a schema, with one theorem for each axiom of ZFC.
+
 @fig:cstr-hod shows where this model lies.
 
 ::: figure fig:cstr-hod {fig=f9-cstr-hod width=0.95}
@@ -69,14 +71,14 @@ This gives a second proof that the axiom of choice is consistent relative to ZF:
 ::: example ex:cstr-hod-reals (The set of the reals)
 The set $\mathbb{R} = \mathcal{P}(\omega)$ is ordinal definable without any parameter. Is it in $\mathbf{HOD}$? By the test this holds if and only if each real is ordinal definable. The reals in $\mathbf{HOD}$ have a well-order, and it is definable: compare $\nu(x)$ and $\nu(y)$. So $\mathbb{R} \in \mathbf{HOD}$ implies that $\mathbb{R}$ has a definable well-order.
 
-If we drop the ordinals and ask for sets that have a name without parameters, then we cannot write this as one formula. If we could, then the least ordinal without a name would have a name.
+If we drop the ordinals and ask for sets that have a name without parameters, then we cannot write this as one formula. Suppose that one formula did this in each model of ZF. There are only countably many names. So in a model with uncountably many ordinals some ordinal has no name. The least one would then have a name.
 :::
 
 ## What is known on the inclusions
 
 $\mathbf{HOD}$ is an inner model, so $\mathbf{L} \subseteq \mathbf{HOD}$ by @thm:cstr-minimal. If $\mathbf{V} = \mathbf{L}$, then all three classes are equal. The other cases need forcing, and here we only state them.
 
-- $\mathbf{L} = \mathbf{HOD} \ne \mathbf{V}$ is possible. There are extensions $\mathbf{L}[G]$ by a homogeneous forcing in which $\mathbf{HOD}$ is still $\mathbf{L}$ [@fuchshamkinsreitz2015]. In such an extension, two new sets look alike, so no formula with ordinals can pick one of them.
+- $\mathbf{L} = \mathbf{HOD} \ne \mathbf{V}$ is possible. There are extensions $\mathbf{L}[G]$ by a homogeneous forcing in which $\mathbf{HOD}$ is still $\mathbf{L}$ [@fuchshamkinsreitz2015]. In such an extension no formula with ordinals can pick a new set of ordinals.
 - $\mathbf{L} \ne \mathbf{HOD} = \mathbf{V}$ is possible. We can write each set into the values of the function $\kappa \mapsto 2^\kappa$, so that it gets a name from ordinals. A proof is in [@fuchshamkinsreitz2015], and the idea goes back to [@mcaloon1971].
 
 So "$\mathbf{V} = \mathbf{HOD}$" is not decided by ZFC. ZF with this sentence proves the axiom of choice, and the function $E$ even gives a definable well-order of $\mathbf{V}$. The sentence $\mathbf{V} = \mathbf{L}$ is true in $\mathbf{L}$. Is $\mathbf{V} = \mathbf{HOD}$ true in $\mathbf{HOD}$? @exr:cstr-hod-hod asks where the proof for $\mathbf{L}$ breaks.

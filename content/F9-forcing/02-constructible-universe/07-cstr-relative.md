@@ -2,7 +2,7 @@
 title: Adding a set
 ---
 
-Let $x$ be a set of natural numbers that is not in $\mathbf{L}$. We want an inner model that contains $x$, and we want it as small as possible. So we do the construction of $\mathbf{L}$ again and let $x$ take part in it. There are two ways to do this. In the first one, $x$ is a question that each formula may ask: "is the number $n$ in $x$?" In the second one, $x$ is an object that is there from the start. For a set of numbers both ways give the same class. For other sets they do not.
+Let $x$ be a set of natural numbers that is not in $\mathbf{L}$. We want an inner model that contains $x$, and we want it as small as possible. So we do the construction of $\mathbf{L}$ again and let $x$ take part in it. There are two ways to do this. In the first one, $x$ is a question that each formula may ask: "is the number $n$ in $x$?" In the second one, $x$ is an object that is there from the start. For a set of numbers both ways give the same class. For other sets they can differ.
 
 For sets $A$ and $X$ let $\operatorname{Def}_A(X)$ be the set of the subsets of $X$ that are definable with parameters over the structure $(X, \in, A \cap X)$. The formulas have one more relation sign, and it is true for $b \in X$ if $b \in A$. For $A = \emptyset$ we get $\operatorname{Def}(X)$ again.
 
@@ -21,7 +21,7 @@ Let $A$ be a set. ZF proves the following, as a schema.
 :::
 
 ::: proof
-*Both classes are inner models.* The stages are transitive and they grow, as in @prop:cstr-levels. For $L_\alpha[A]$ we also get $L_\alpha[A] \cap \mathbf{Ord} = \alpha$ and $|L_\alpha[A]| = |\alpha|$ for infinite $\alpha$ by the same proof. In $L_\alpha(A)$ the ordinals form an ordinal $o_\alpha$, since the stage is transitive. It is definable over $L_\alpha(A)$, so $o_\alpha \in L_{\alpha + 1}(A)$, and $o_{\alpha + 1} > o_\alpha$. So $\mathbf{L}(A)$ contains all ordinals. The proofs of @lem:cstr-reflection for $\theta = \mathbf{Ord}$ and of @thm:cstr-zf use four facts only. A stage is a transitive set, the stages grow, limits are unions, and a new stage contains the definable subsets of the stage before. So these proofs give the axioms of ZF in both classes. For $\mathbf{L}[A]$ the lemma is used for formulas with the new relation sign too.
+*Both classes are inner models.* The stages are transitive and they grow, as in @prop:cstr-levels. For $L_\alpha[A]$ we also get $L_\alpha[A] \cap \mathbf{Ord} = \alpha$ and $|L_\alpha[A]| = |\alpha|$ for infinite $\alpha$ by the same proof. In $L_\alpha(A)$ the ordinals form an ordinal $o_\alpha$, since the stage is transitive. It is definable over $L_\alpha(A)$, so $o_\alpha \in L_{\alpha + 1}(A)$, and $o_{\alpha + 1} > o_\alpha$. So $\mathbf{L}(A)$ contains all ordinals. The proofs of @lem:cstr-reflection for $\theta = \mathbf{Ord}$ and of @thm:cstr-zf use four facts only. A stage is a transitive set, the stages grow, limits are unions, and a new stage contains the definable subsets of the stage before. So these proofs give the axioms of ZF in both classes.
 
 *The set $B = A \cap \mathbf{L}[A]$ is in $\mathbf{L}[A]$.* $B$ is a subset of the set $A$. By replacement there is $\alpha$ with $B \subseteq L_\alpha[A]$. Then $B = \{x \in L_\alpha[A] : x \in A\}$, and this set is in $\operatorname{Def}_A(L_\alpha[A])$.
 
@@ -35,7 +35,7 @@ Let $A$ be a set. ZF proves the following, as a schema.
 The class $\mathbf{L}[A]$ need not contain $A$. It contains only the part $A \cap \mathbf{L}[A]$, which is all that its formulas can ask about. For a set $x \subseteq \omega$ this makes no difference: $\omega \subseteq \mathbf{L}[x]$, so $x \cap \mathbf{L}[x] = x$.
 
 ::: example ex:cstr-real (Adding one real)
-Let $x \subseteq \omega$ with $x \notin \mathbf{L}$. The first stages of $\mathbf{L}[x]$ are $L_n[x] = V_n$ for $n \le \omega$. The set $x$ is in $L_{\omega + 1}[x]$, by the formula "$b \in x$". So $\mathbf{L}[x]$ is larger than $\mathbf{L}$ from the stage $\omega + 1$ on. It is a model of ZFC, and by the theorem it is the smallest inner model that contains $x$.
+Let $x \subseteq \omega$ with $x \notin \mathbf{L}$. The first stages of $\mathbf{L}[x]$ are $L_n[x] = V_n$ for $n \le \omega$. The set $x$ is in $L_{\omega + 1}[x]$, by the formula "$b \in x$". So the stage $\omega + 1$ of $\mathbf{L}[x]$ has a set that is not in $\mathbf{L}$. It is a model of ZFC, and by the theorem it is the smallest inner model that contains $x$.
 
 If we add an infinite set $x$ of even numbers and the set $y = \{n : 2n \in x\}$, then $\mathbf{L}[x] = \mathbf{L}[y]$. Each of the two sets is in the model of the other one, since it can be computed from it.
 :::

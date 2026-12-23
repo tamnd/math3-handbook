@@ -8,7 +8,7 @@ title: Summary
 - The subsets of $\omega$ in $L_{\omega + 1}$ are the arithmetical ones. The set of the true sentences of arithmetic appears in $L_{\omega + 2}$ (@prop:cstr-arithmetical).
 - Each axiom of ZF is true in $\mathbf{L}$ (@thm:cstr-zf). Separation uses a stage that reflects a formula (@lem:cstr-reflection).
 - $\mathbf{L}$ satisfies $\mathbf{V} = \mathbf{L}$, and it is contained in each inner model (@thm:cstr-minimal). So $\mathbf{V} = \mathbf{L}$ and the axiom of choice are consistent relative to ZF (@cor:cstr-v-equals-l).
-- A transitive set in which the sentence $\sigma$ is true is a stage $L_\delta$ with a limit ordinal $\delta$ (@thm:cstr-recognition). The sentence is true in $L_\kappa$ for each regular uncountable $\kappa$ (@prop:cstr-l-kappa).
+- A transitive set in which the sentence $\sigma$ is true is a stage $L_\delta$ with a limit ordinal $\delta > \omega$ (@thm:cstr-recognition). The sentence is true in $L_\kappa$ for each regular uncountable $\kappa$ (@prop:cstr-l-kappa).
 - $\mathbf{L}[A]$ uses $A$ as a question and satisfies ZFC. $\mathbf{L}(A)$ has $A$ as an element and satisfies ZF (@thm:cstr-l-of-a).
 - $\mathbf{HOD}$ consists of the sets that can be named by ordinals, with all sets below them (@def:cstr-od). ZF proves that it is an inner model with the axiom of choice (@thm:cstr-hod).
 - The definable subsets of a finite set come from cells of tuples that are cut again and again (@alg:cstr-def). For a transitive set, pairs are enough.
