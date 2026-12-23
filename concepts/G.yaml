@@ -11664,6 +11664,67 @@
     vi: [tầm với của các đa tạp con, tầm với]
   home: G9/05-tubular-neighbourhoods/09-tubn-computing
   prerequisites: [normal-bundle, tubular-neighbourhood]
+# G17 Geometric Group Theory, Chapter 5: Ends of groups.
+- id: ends-of-graph
+  term:
+    en: ends of a graph
+    vi: đầu của một đồ thị
+  forms:
+    en: [end of a graph, space of ends]
+    vi: [các đầu của một đồ thị, không gian các đầu]
+  home: G17/05-ends-of-groups/02-gend-graph
+  prerequisites: [topological-graph, connected-component]
+  mathlib: SimpleGraph.end
+- id: ends-of-group
+  term:
+    en: ends of a group
+    vi: đầu của một nhóm
+  forms:
+    en: [end of a group]
+    vi: [các đầu của một nhóm]
+  home: G17/05-ends-of-groups/02-gend-graph
+  prerequisites: [ends-of-graph, cayley-graph, quasi-isometry]
+  mathlib: none
+- id: narrow-cut
+  term:
+    en: narrow cut
+    vi: lát cắt hẹp
+  forms:
+    en: [narrow cuts]
+    vi: [các lát cắt hẹp]
+  home: G17/05-ends-of-groups/05-gend-cuts
+  prerequisites: [ends-of-graph]
+  mathlib: none
+- id: nested-cuts
+  term:
+    en: nested cuts
+    vi: lát cắt lồng nhau
+  forms:
+    en: [nested cut]
+    vi: [các lát cắt lồng nhau]
+  home: G17/05-ends-of-groups/06-gend-nested
+  prerequisites: [narrow-cut]
+  mathlib: none
+- id: structure-tree
+  term:
+    en: structure tree
+    vi: cây cấu trúc
+  forms:
+    en: [structure trees]
+    vi: [các cây cấu trúc]
+  home: G17/05-ends-of-groups/07-gend-tree
+  prerequisites: [nested-cuts, tree]
+  mathlib: none
+- id: accessible-group
+  term:
+    en: accessible group
+    vi: nhóm tiếp cận được
+  forms:
+    en: [accessible groups]
+    vi: [các nhóm tiếp cận được]
+  home: G17/05-ends-of-groups/08-gend-computing
+  prerequisites: [ends-of-group]
+  mathlib: none
 # G9 Differential Topology, Chapter 6: Morse theory.
 - id: nondegenerate-critical-point
   term:
@@ -11856,3 +11917,243 @@
   home: G17/04-hyperbolic-groups/08-hypg-common
   prerequisites: [simplicial-complex, metric-space]
   mathlib: none
+
+# G17 Geometric Group Theory, Chapter 9: CAT(0) spaces and the groups that act on them.
+- id: cat-zero-space
+  term:
+    en: CAT(0) space
+    vi: không gian CAT(0)
+  forms:
+    en: [CAT(0) spaces]
+    vi: [các không gian CAT(0)]
+  home: G17/09-cat-zero-spaces/02-catz-definition
+  prerequisites: [geodesic-metric-space]
+  mathlib: none
+- id: cn-inequality
+  term:
+    en: CN inequality
+    vi: bất đẳng thức CN
+  forms:
+    en: [CN inequalities]
+    vi: [các bất đẳng thức CN]
+  home: G17/09-cat-zero-spaces/02-catz-definition
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: circumcentre-cat-zero
+  term:
+    en: circumcentre of a bounded set
+    vi: tâm ngoại tiếp của một tập bị chặn
+  home: G17/09-cat-zero-spaces/03-catz-centres
+  prerequisites: [cat-zero-space, complete-metric-space]
+  mathlib: none
+- id: link-condition
+  term:
+    en: link condition
+    vi: điều kiện về đồ thị liên kết
+  home: G17/09-cat-zero-spaces/04-catz-link
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: translation-length
+  term:
+    en: translation length
+    vi: độ dài tịnh tiến
+  forms:
+    en: [translation lengths]
+    vi: [các độ dài tịnh tiến]
+  home: G17/09-cat-zero-spaces/05-catz-isometries
+  prerequisites: [isometry, metric-space]
+  mathlib: none
+- id: semisimple-isometry
+  term:
+    en: semisimple isometry
+    vi: phép đẳng cự nửa đơn
+  forms:
+    en: [semisimple isometries]
+    vi: [các phép đẳng cự nửa đơn]
+  home: G17/09-cat-zero-spaces/05-catz-isometries
+  prerequisites: [translation-length]
+  mathlib: none
+- id: flat-strip-theorem
+  term:
+    en: flat strip theorem
+    vi: định lý dải phẳng
+  home: G17/09-cat-zero-spaces/06-catz-strips
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: flat-torus-theorem
+  term:
+    en: flat torus theorem
+    vi: định lý xuyến phẳng
+  home: G17/09-cat-zero-spaces/07-catz-torus
+  prerequisites: [semisimple-isometry, free-abelian-group]
+  mathlib: none
+- id: cat-zero-group
+  term:
+    en: CAT(0) group
+    vi: nhóm CAT(0)
+  forms:
+    en: [CAT(0) groups]
+    vi: [các nhóm CAT(0)]
+  home: G17/09-cat-zero-spaces/08-catz-groups
+  prerequisites: [cat-zero-space, geometric-action]
+  mathlib: none
+# G9 Differential Topology, Chapter 7: Handle decompositions.
+- id: handle-of-index
+  term:
+    en: handle of index $\lambda$
+    vi: quai chỉ số $\lambda$
+  forms:
+    en: [handles of index $\lambda$]
+    vi: [các quai chỉ số $\lambda$]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [manifold-with-boundary, index-of-critical-point]
+- id: attaching-sphere
+  term:
+    en: attaching sphere
+    vi: mặt cầu dán
+  forms:
+    en: [attaching spheres]
+    vi: [các mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: belt-sphere
+  term:
+    en: belt sphere
+    vi: mặt cầu đai
+  forms:
+    en: [belt spheres]
+    vi: [các mặt cầu đai]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: framing-of-attaching-sphere
+  term:
+    en: framing of an attaching sphere
+    vi: khung pháp của mặt cầu dán
+  forms:
+    en: [framings of an attaching sphere]
+    vi: [các khung pháp của mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [attaching-sphere, normal-bundle, tubular-neighbourhood]
+- id: handle-decomposition
+  term:
+    en: handle decomposition
+    vi: phân tích quai
+  forms:
+    en: [handle decompositions]
+    vi: [các phân tích quai]
+  home: G9/07-handle-decompositions/03-hndl-morse
+  prerequisites: [handle-of-index, gradient-like-vector-field, morse-lemma]
+- id: handle-chain-complex
+  term:
+    en: handle chain complex
+    vi: phức xích quai
+  forms:
+    en: [handle chain complexes]
+    vi: [các phức xích quai]
+  home: G9/07-handle-decompositions/05-hndl-complex
+  prerequisites: [handle-decomposition, relative-homology, oriented-intersection-number, belt-sphere]
+- id: handle-slide
+  term:
+    en: handle slide
+    vi: phép trượt quai
+  forms:
+    en: [handle slides]
+    vi: [các phép trượt quai]
+  home: G9/07-handle-decompositions/06-hndl-slides
+  prerequisites: [handle-chain-complex, isotopy-of-embeddings]
+- id: heegaard-splitting
+  term:
+    en: Heegaard splitting
+    vi: phép tách Heegaard
+  forms:
+    en: [Heegaard splittings]
+    vi: [các phép tách Heegaard]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [handle-decomposition, surface-classification-theorem]
+- id: surgery-on-sphere
+  term:
+    en: surgery on a sphere
+    vi: phẫu thuật trên một mặt cầu
+  forms:
+    en: [surgeries on spheres]
+    vi: [các phẫu thuật trên mặt cầu]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [framing-of-attaching-sphere, handle-of-index]
+- id: trace-of-surgery
+  term:
+    en: trace of a surgery
+    vi: vết của phẫu thuật
+  forms:
+    en: [traces of surgeries]
+    vi: [vết của các phẫu thuật]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [surgery-on-sphere]
+- id: cobordism
+  term:
+    en: cobordism
+    vi: cobordism
+  forms:
+    en: [cobordisms]
+    vi: [các cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [manifold-with-boundary, boundary-orientation]
+- id: cobordism-group
+  term:
+    en: cobordism group
+    vi: nhóm cobordism
+  forms:
+    en: [cobordism groups]
+    vi: [các nhóm cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism, abelian-group]
+- id: cobordism-ring
+  term:
+    en: cobordism ring
+    vi: vành cobordism
+  forms:
+    en: [cobordism rings]
+    vi: [các vành cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism-group, graded-ring]
+- id: framed-submanifold
+  term:
+    en: framed submanifold
+    vi: đa tạp con có khung
+  forms:
+    en: [framed submanifolds]
+    vi: [các đa tạp con có khung]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [embedded-submanifold, normal-bundle]
+- id: framed-cobordism
+  term:
+    en: framed cobordism
+    vi: cobordism có khung
+  forms:
+    en: [framed cobordisms]
+    vi: [các cobordism có khung]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [framed-submanifold, cobordism]
+- id: thom-space
+  term:
+    en: Thom space
+    vi: không gian Thom
+  forms:
+    en: [Thom spaces]
+    vi: [các không gian Thom]
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [vector-bundle, one-point-compactification]
+- id: pontryagin-thom-construction
+  term:
+    en: Pontryagin-Thom construction
+    vi: phép dựng Pontryagin-Thom
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [thom-space, tubular-neighbourhood, tautological-bundle]
+- id: signature-of-manifold
+  term:
+    en: signature of a manifold
+    vi: ký số của đa tạp
+  forms:
+    en: [signatures of manifolds]
+    vi: [ký số của các đa tạp]
+  home: G9/08-cobordism/06-cobd-numbers
+  prerequisites: [signature, intersection-form]

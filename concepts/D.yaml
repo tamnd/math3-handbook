@@ -5880,3 +5880,88 @@
     vi: kiểm tra tính chất
   home: D7/05-counting-removal/08-rmvl-testing
   prerequisites: [randomized-algorithm, edit-distance-graphs, triangle-removal-lemma]
+# D7 Chapter 6 Set systems
+- id: sperner-family
+  term:
+    en: Sperner family
+    vi: họ Sperner
+  forms:
+    en: [Sperner families]
+    vi: [các họ Sperner]
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [power-set]
+- id: lym-inequality
+  term:
+    en: LYM inequality
+    vi: bất đẳng thức LYM
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [sperner-family, binomial-coefficient]
+- id: sperner-theorem
+  term:
+    en: Sperner's theorem
+    vi: định lý Sperner
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [sperner-family, lym-inequality]
+- id: symmetric-chain-decomposition
+  term:
+    en: symmetric chain decomposition
+    vi: phân tích thành xích đối xứng
+  forms:
+    en: [symmetric chain decompositions]
+    vi: [các phân tích thành xích đối xứng]
+  home: D7/06-set-systems/03-sset-symmetric-chains
+  prerequisites: [power-set, binomial-coefficient]
+- id: intersecting-family
+  term:
+    en: intersecting family
+    vi: họ giao nhau
+  forms:
+    en: [intersecting families]
+    vi: [các họ giao nhau]
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [power-set]
+- id: erdos-ko-rado-theorem
+  term:
+    en: Erdős-Ko-Rado theorem
+    vi: định lý Erdős-Ko-Rado
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [intersecting-family]
+- id: compression-set-family
+  term:
+    en: compression
+    vi: phép nén
+  forms:
+    en: [compressions]
+    vi: [các phép nén]
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [power-set]
+- id: shadow-set-family
+  term:
+    en: shadow
+    vi: bóng
+  forms:
+    en: [shadows]
+    vi: [các bóng]
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [power-set]
+- id: colexicographic-order
+  term:
+    en: colexicographic order
+    vi: thứ tự đối từ điển
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [total-order]
+- id: cascade-representation
+  term:
+    en: cascade representation
+    vi: biểu diễn thác
+  forms:
+    en: [cascade representations]
+    vi: [các biểu diễn thác]
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [binomial-coefficient, colexicographic-order]
+- id: kruskal-katona-theorem
+  term:
+    en: Kruskal-Katona theorem
+    vi: định lý Kruskal-Katona
+  home: D7/06-set-systems/07-sset-kruskal-katona
+  prerequisites: [shadow-set-family, colexicographic-order, compression-set-family]

@@ -13577,3 +13577,226 @@
   home: N20/02-lipschitz-functions/06-lipf-lusin
   prerequisites: [rademacher-theorem, whitney-extension-theorem]
   mathlib: none
+# N12 Spectral Theory, Chapter 10: Schrödinger operators: the harmonic oscillator and the hydrogen atom.
+- id: schrodinger-operator
+  term:
+    en: Schrödinger operator
+    vi: toán tử Schrödinger
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/index
+  prerequisites: [laplacian, self-adjoint-operator, kato-schrodinger-theorem]
+  mathlib: none
+- id: quantum-harmonic-oscillator
+  term:
+    en: quantum harmonic oscillator
+    vi: dao động tử điều hòa lượng tử
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [schrodinger-operator, hermite-function, schwartz-space]
+  mathlib: none
+- id: annihilation-operator
+  term:
+    en: annihilation operator
+    vi: toán tử hủy hạt
+  forms:
+    en: [ladder operator]
+    vi: [toán tử bậc thang]
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [schwartz-space, commutator]
+  mathlib: none
+- id: creation-operator
+  term:
+    en: creation operator
+    vi: toán tử sinh hạt
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [annihilation-operator, commutator]
+  mathlib: none
+- id: mehler-formula
+  term:
+    en: Mehler's formula
+    vi: công thức Mehler
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/03-schr-mehler
+  prerequisites: [quantum-harmonic-oscillator, heat-kernel, hermite-function]
+  mathlib: none
+- id: canonical-commutation-relations
+  term:
+    en: canonical commutation relations
+    vi: các hệ thức giao hoán chính tắc
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/04-schr-ccr
+  prerequisites: [strongly-continuous-unitary-group, commutator, unitary-operator]
+  mathlib: none
+- id: bound-state
+  term:
+    en: bound state
+    vi: trạng thái liên kết
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [schrodinger-operator, eigenvector, essential-spectrum]
+  mathlib: none
+- id: ground-state-energy
+  term:
+    en: ground state
+    vi: trạng thái cơ bản
+  forms:
+    en: [ground state energy]
+    vi: [năng lượng trạng thái cơ bản]
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [bound-state, bounded-below]
+  mathlib: none
+- id: hydrogen-atom-spectrum
+  term:
+    en: spectrum of the hydrogen atom
+    vi: phổ của nguyên tử hiđrô
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [schrodinger-operator, spherical-harmonic, discrete-spectrum, essential-spectrum]
+  mathlib: none
+- id: quantum-virial-theorem
+  term:
+    en: quantum virial theorem
+    vi: định lý virial lượng tử
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/07-schr-virial
+  prerequisites: [schrodinger-operator, strongly-continuous-unitary-group, eigenvector]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 3
+- id: lipschitz-jacobian
+  term:
+    en: Jacobian of a Lipschitz map
+    vi: Jacobi của một ánh xạ Lipschitz
+  forms:
+    en: [Jacobians of Lipschitz maps]
+    vi: []
+  home: N20/03-area-coarea/02-arco-jacobian
+  prerequisites: [lipschitz-map, jacobian-determinant, rademacher-theorem]
+  mathlib: none
+- id: area-formula
+  term:
+    en: area formula
+    vi: công thức diện tích
+  forms:
+    en: [area formulas]
+    vi: []
+  home: N20/03-area-coarea/03-arco-area
+  prerequisites: [lipschitz-jacobian, hausdorff-measure]
+  mathlib: MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul
+- id: eilenberg-inequality
+  term:
+    en: Eilenberg's inequality
+    vi: bất đẳng thức Eilenberg
+  forms:
+    en: [inequality of Eilenberg]
+    vi: []
+  home: N20/03-area-coarea/05-arco-eilenberg
+  prerequisites: [lipschitz-map, isodiametric-inequality]
+  mathlib: none
+- id: coarea-formula
+  term:
+    en: coarea formula
+    vi: công thức đối diện tích
+  forms:
+    en: [coarea formulas]
+    vi: []
+  home: N20/03-area-coarea/06-arco-coarea
+  prerequisites: [area-formula, eilenberg-inequality]
+  mathlib: none
+- id: cauchy-surface-area-formula
+  term:
+    en: Cauchy's surface area formula
+    vi: công thức diện tích mặt của Cauchy
+  forms:
+    en: [surface area formula of Cauchy]
+    vi: []
+  home: N20/03-area-coarea/08-arco-cauchy
+  prerequisites: [area-formula]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 4
+- id: rectifiable-set
+  term:
+    en: rectifiable set
+    vi: tập khả trường
+  forms:
+    en: [rectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/02-rcfb-definition
+  prerequisites: [hausdorff-measure, lipschitz-map]
+  mathlib: none
+- id: approximate-tangent-plane
+  term:
+    en: approximate tangent plane
+    vi: mặt phẳng tiếp xúc xấp xỉ
+  forms:
+    en: [approximate tangent planes]
+    vi: []
+  home: N20/04-rectifiable-sets/03-rcfb-tangent
+  prerequisites: [rectifiable-set, weak-star-convergence-measures]
+  mathlib: none
+- id: purely-unrectifiable-set
+  term:
+    en: purely unrectifiable set
+    vi: tập thuần túy không khả trường
+  forms:
+    en: [purely unrectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [rectifiable-set]
+  mathlib: none
+- id: four-corner-cantor-set
+  term:
+    en: four-corner Cantor set
+    vi: tập Cantor bốn góc
+  forms:
+    en: [four-corner set]
+    vi: []
+  home: N20/04-rectifiable-sets/01-rcfb-opening
+  prerequisites: [cantor-set, hausdorff-measure]
+  mathlib: none
+- id: besicovitch-federer-theorem
+  term:
+    en: Besicovitch-Federer projection theorem
+    vi: định lý phép chiếu Besicovitch-Federer
+  forms:
+    en: [projection theorem of Besicovitch and Federer]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [purely-unrectifiable-set, orthogonal-projection]
+  mathlib: none
+- id: beta-number
+  term:
+    en: beta number
+    vi: số beta
+  forms:
+    en: [beta numbers]
+    vi: []
+  home: N20/04-rectifiable-sets/08-rcfb-beta
+  prerequisites: [dyadic-cube, rectifiable-set]
+  mathlib: none
+- id: golab-theorem
+  term:
+    en: Gołąb's theorem
+    vi: định lý Gołąb
+  forms:
+    en: [theorem of Gołąb]
+    vi: []
+  home: N20/04-rectifiable-sets/07-rcfb-continua
+  prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
+  mathlib: none
