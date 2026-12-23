@@ -43,12 +43,12 @@ def harmonic(a, b):
     for q in range(-2, 3):
         a.path([(-3.45, q), (3.45, q)], color="light", width=0.5)
     for s, t in NEXT:
-        a.path([AT, (AT[0] + s, AT[1] + t)], color="accent", width=1.4)
+        a.path([AT, (AT[0] + s, AT[1] + t)], color="series1", width=1.4)
     for p in range(-3, 4):
         for q in range(-2, 3):
             near = abs(p - AT[0]) + abs(q - AT[1]) <= 1
-            a.circle((p, q), 0.3, color="accent" if near else None, width=1.0,
-                     fill=tint("accent", 0.8) if (p, q) == AT else "white")
+            a.circle((p, q), 0.3, color="series1" if near else None, width=1.0,
+                     fill=tint("series1", 0.8) if (p, q) == AT else "white")
             a.label((p, q), str(p * q), pos="center", size="footnotesize", gap=0)
     b.view(-N - 0.6, N + 0.6, -N - 0.6, N + 0.6)
     b.path([(-N, 0), (N, 0)], color="light", width=0.6)
