@@ -48,6 +48,16 @@ For $f \in \operatorname{Aut}(R)$ let $\phi_f$ be an automorphism of $G$ with th
 
 ## Existence
 
+The first step takes a semisimple complex Lie algebra to a compact group.
+
+::: corollary cor:ccls-compact-group (A compact group for each algebra)
+Let $L$ be a semisimple complex Lie algebra, with $H$, $\mathfrak{u}$ and $\mathfrak{t}$ as in @thm:ccls-compact-form. There is a compact simply connected Lie group $G$ with the Lie algebra $\mathfrak{u}$, so $\mathfrak{g}_{\mathbb{C}} \cong L$. The roots of $G$ with respect to the torus with the Lie algebra $\mathfrak{t}$ are the roots of $L$ with respect to $H$.
+:::
+
+::: proof
+By @thm:lhaa-compact-algebra there is a compact Lie group with the Lie algebra $\mathfrak{u}$, which has the center $0$. Its identity component has a compact universal covering group $G$ (@thm:ccls-weyl-finite). The roots agree by @prop:mtor-roots-a9.
+:::
+
 ::: theorem thm:ccls-existence (Each root datum belongs to a group)
 For each root datum $(X, \Phi, X^\vee, \Phi^\vee)$ there is a compact connected Lie group whose root datum is isomorphic to it. (If $\Phi$ has a part of the type $E_6$, $E_7$, $E_8$ or $F_4$, the proof uses the theorem of Serre that A9 states without proof.)
 :::

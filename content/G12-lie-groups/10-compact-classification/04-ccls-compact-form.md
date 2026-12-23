@@ -2,7 +2,7 @@
 title: Isomorphisms and the compact real form
 ---
 
-The complex Lie algebra $\mathfrak{sl}(2, \mathbb{C})$ is the complexification of $\mathfrak{su}(2)$, and also of $\mathfrak{sl}(2, \mathbb{R})$. The first real algebra belongs to a compact group, the second one does not. Does each semisimple complex Lie algebra come from a compact group? It does. We construct the compact form from the roots, with a map that sends root vectors to negative root vectors. To define this map we need a theorem that turns an isomorphism of root systems into an isomorphism of algebras.
+The complex Lie algebra $\mathfrak{sl}(2, \mathbb{C})$ is the complexification of $\mathfrak{su}(2)$, and also of $\mathfrak{sl}(2, \mathbb{R})$. The first real algebra belongs to a compact group, the second one does not. Does each semisimple complex Lie algebra come from a compact group? It does, by @cor:ccls-compact-group in Section 10.6. Here we construct the compact form from the roots, with a map that takes a root vector of each root to minus a root vector of the opposite root. To define this map we need a theorem that turns an isomorphism of root systems into an isomorphism of algebras.
 
 In this section $L$ is a semisimple complex Lie algebra with a maximal toral subalgebra $H$, the root system $\Phi$ and a base $\{\alpha_1, \dots, \alpha_\ell\}$. We choose $e_i \in L_{\alpha_i}$ and $f_i \in L_{-\alpha_i}$ with $[e_i, f_i] = h_i$, where $h_i$ is the [[coroot|coroot]] of $\alpha_i$ (@thm:rtsp-sl2-of-root).
 
@@ -72,14 +72,6 @@ The case $\mathfrak{sl}(3, \mathbb{C})$ is in @fig:ccls-compact-form.
 
 ::: figure fig:ccls-compact-form {fig=g12-ccls-compact-form width=0.9}
 The map $\sigma$ on the roots of $\mathfrak{sl}(3, \mathbb{C})$. It exchanges the root spaces of $\beta$ and $-\beta$. For each pair the compact form contains a real plane, spanned by $x_\beta + \sigma x_\beta$ and $i(x_\beta - \sigma x_\beta)$. The three planes and the plane $\mathfrak{t}$ give $\dim\mathfrak{su}(3) = 8$.
-:::
-
-::: corollary cor:ccls-compact-group (A compact group for each algebra)
-Each semisimple complex Lie algebra $L$ is isomorphic to $\mathfrak{g}_{\mathbb{C}}$ for a compact simply connected Lie group $G$. The roots of $G$ with respect to the torus with the Lie algebra $\mathfrak{t}$ are the roots of $L$ with respect to $H$.
-:::
-
-::: proof
-By @thm:lhaa-compact-algebra there is a compact Lie group with the Lie algebra $\mathfrak{u}$, which has the center $0$. Its identity component has a compact universal covering group $G$ (@thm:ccls-weyl-finite). The roots agree by @prop:mtor-roots-a9.
 :::
 
 ::: example ex:ccls-sl3 (The form on $\mathfrak{sl}(3, \mathbb{C})$)
