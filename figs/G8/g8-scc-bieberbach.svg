@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.82pt" height="164.62pt" viewBox="0 0 375.82 164.62">
 <!-- figure g8-scc-bieberbach from figs/G8/g8-scc-bieberbach.py, function picture; fig:scc-bieberbach -->
-<metadata id="m3-figure">{"name": "g8-scc-bieberbach", "source": "figs/G8/g8-scc-bieberbach.py", "function": "picture", "labels": ["fig:scc-bieberbach"], "sha256": "ad742b22837fa110fdc6793010f3453281558be321a3101e99e3fc836f439228", "alt": "On the left dots that fall along a steep line far below the line of the bound. On the right four arrows of almost the same length from one point, each turned by about 97 degrees from the one before."}</metadata>
+<metadata id="m3-figure">{"name": "g8-scc-bieberbach", "source": "figs/G8/g8-scc-bieberbach.py", "function": "picture", "labels": ["fig:scc-bieberbach"], "sha256": "71ffdaecbcd8808ac505dfcce6504d2648ac74de5eaa84c8600e2095a7851692", "alt": "On the left dots that fall along a steep line far below the line of the bound. On the right four arrows of almost the same length from one point, each turned by about 97 degrees from the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -217,27 +217,27 @@
 <use xlink:href="#glyph-1-10" x="306.836" y="9.288"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="221.935" y="90.23"/>
+<use xlink:href="#glyph-1-4" x="221.935" y="106.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="225.632" y="87.248"/>
+<use xlink:href="#glyph-2-1" x="225.632" y="103.11"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="228.903" y="90.23"/>
-<use xlink:href="#glyph-1-12" x="231.733" y="90.23"/>
+<use xlink:href="#glyph-1-11" x="228.903" y="106.092"/>
+<use xlink:href="#glyph-1-12" x="231.733" y="106.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="239.089" y="90.23"/>
+<use xlink:href="#glyph-1-9" x="239.089" y="106.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="246.007" y="90.23"/>
-<use xlink:href="#glyph-1-13" x="249.704" y="90.23"/>
+<use xlink:href="#glyph-1-1" x="246.007" y="106.092"/>
+<use xlink:href="#glyph-1-13" x="249.704" y="106.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="252.539" y="87.248"/>
+<use xlink:href="#glyph-2-1" x="252.539" y="103.11"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="255.809" y="90.23"/>
+<use xlink:href="#glyph-1-10" x="255.809" y="106.092"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="329.039" y="141.107"/>
