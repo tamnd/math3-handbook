@@ -1,0 +1,5 @@
+title: "The area and coarea formulas"
+budget: 36
+concepts: [lipschitz-jacobian, area-formula, coarea-formula, eilenberg-inequality, cauchy-surface-area-formula]
+figures: [n20-arco-lantern, n20-arco-jacobian, n20-arco-pieces, n20-arco-multiplicity, n20-arco-graph, n20-arco-eilenberg, n20-arco-coarea, n20-arco-tubes, n20-arco-shadow]
+sources: [schwarz1890, lebesgue1902, federer1959, flemingrishel1960, eilenberg1938, federer1969, evansgariepy2015, krantzparks2008, weyl1939, crofton1868, mathlib2026]
