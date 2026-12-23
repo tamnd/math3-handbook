@@ -11585,6 +11585,7 @@
     vi: [nhóm của Grigorchuk]
   home: G17/03-growth/09-grow-intermediate
   prerequisites: [finitely-generated-group]
+  mathlib: none
 - id: isotopy-of-embeddings
   term:
     en: isotopy of embeddings

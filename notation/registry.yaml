@@ -14665,6 +14665,7 @@ symbols:
   - latex: '\mathfrak{G}'
     meaning: Grigorchuk's group of automorphisms of the binary tree
     concept: grigorchuk-group
+    volume: G17
   # G9 Differential Topology, Chapter 5
   - latex: '\overline{D}_c\nu_S'
     meaning: the set of the vectors of length at most c in the normal bundle of a submanifold S
