@@ -1,7 +1,7 @@
 ---
 title: "Dải phẳng"
 source: content/G17-geometric-group-theory/09-cat-zero-spaces/06-catz-strips.md
-source_hash: "73b3820f"
+source_hash: "b090222c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy $h(u) = D^2 + u^2$, và đây là @eq:catz-strip. Nếu $D = 0$, thì $c =
 *Dải.* Với $\lambda \in [0, 1]$, cho $c_\lambda(t)$ là điểm ở tỉ lệ $\lambda$ của $[c(t), c'(t)]$. Đặt $\Phi(t, \lambda D) = c_\lambda(t)$. Trước hết ta chứng tỏ rằng $\Phi$ không làm tăng khoảng cách nào. Cho $p = (s, \lambda D)$ và $q = (t, \mu D)$. Theo @eq:catz-strip, tam giác $c(s), c(t), c'(t)$ có tam giác so sánh $(s, 0), (t, 0), (t, D)$. Vậy $d(c(s), \Phi(q)) \leq |(s, 0) - q|$, và tương tự $d(c'(s), \Phi(q)) \leq |(s, D) - q|$. Điểm $\Phi(p)$ nằm ở tỉ lệ $\lambda$ của $[c(s), c'(s)]$. Với @eq:catz-fraction và @eq:catz-stewart, ta được $d(\Phi(p), \Phi(q)) \leq |p - q|$.
 
 Bây giờ cho $\lambda < \mu$. Trong mặt phẳng, đường thẳng thông thường qua $p$ và $q$ cắt hai đường biên tại các điểm $P = (s_0, 0)$ và $Q = (t_0, D)$, theo thứ tự $P, p, q, Q$. Do đó ta có
-$$ |P - Q| = d(\Phi(P), \Phi(Q)) \leq d(\Phi(P), \Phi(p)) + d(\Phi(p), \Phi(q)) + d(\Phi(q), \Phi(Q)) \leq |P - p| + |p - q| + |q - Q| = |P - Q| . $$
+$$ \begin{aligned} |P - Q| = d(\Phi(P), \Phi(Q)) &\leq d(\Phi(P), \Phi(p)) + d(\Phi(p), \Phi(q)) + d(\Phi(q), \Phi(Q)) \\ &\leq |P - p| + |p - q| + |q - Q| = |P - Q| . \end{aligned} $$
 Mọi bất đẳng thức đều là đẳng thức, nên $d(\Phi(p), \Phi(q)) = |p - q|$. Với $\lambda = \mu$, điều này suy ra từ tính liên tục.
 
 *Tập lồi nhỏ nhất.* Phép đẳng cự $\Phi$ biến các đoạn thẳng thành các đường trắc địa, và các đường này là duy nhất trong $X$. Vậy ảnh của dải là lồi. Một tập lồi chứa $c$ và $c'$ thì chứa mọi đoạn trắc địa $[c(t), c'(t)]$, và do đó chứa toàn bộ ảnh này.
