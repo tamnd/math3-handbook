@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="98.97pt" height="118.17pt" viewBox="0 0 98.97 118.17">
 <!-- figure s16-smr-bisector from figs/S16/s16-smr-similar.py, function bisector; fig:smr-bisector -->
-<metadata id="m3-figure">{"name": "s16-smr-bisector", "source": "figs/S16/s16-smr-similar.py", "function": "bisector", "labels": ["fig:smr-bisector"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-bisector", "source": "figs/S16/s16-smr-similar.py", "function": "bisector", "labels": ["fig:smr-bisector"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "Tam giác ABC, A ở trên, B dưới bên trái, C dưới bên phải. AD đi đến D trên BC, có hai cung bằng nhau tại A ở hai bên. BA được kéo dài bằng một đoạn nét đứt qua A đến E; AE và AC mỗi đoạn có hai gạch. Một đoạn nét đứt CE."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

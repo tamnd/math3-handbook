@@ -31,7 +31,7 @@ Vậy $e_1 = (1, 2)$ và $e_2 = (0, 1)$ là một cơ sở của $\mathbb{Z}^2$,
 :::
 
 ::: figure fig:snf-stacked {fig=a4-snf-stacked width=0.85}
-Các cơ sở xếp chồng cho lưới con $N$ sinh bởi $(4, 2)$ và $(2, 4)$. Các chấm lớn là các điểm của $N$. Trái: cơ sở chính tắc của $\mathbb{Z}^2$ và cơ sở đã cho của $N$, với hình bình hành của nó. Phải: cơ sở $e_1 = (1, 2)$, $e_2 = (0, 1)$ của $\mathbb{Z}^2$ và cơ sở $2e_1$, $6e_2$ của $N$. Mỗi vectơ của cơ sở thứ hai là một bội của một vectơ của cơ sở thứ nhất.
+Các cơ sở xếp chồng cho dàn con $N$ sinh bởi $(4, 2)$ và $(2, 4)$. Các chấm lớn là các điểm của $N$. Trái: cơ sở chính tắc của $\mathbb{Z}^2$ và cơ sở đã cho của $N$, với hình bình hành của nó. Phải: cơ sở $e_1 = (1, 2)$, $e_2 = (0, 1)$ của $\mathbb{Z}^2$ và cơ sở $2e_1$, $6e_2$ của $N$. Mỗi vectơ của cơ sở thứ hai là một bội của một vectơ của cơ sở thứ nhất.
 :::
 
 Các cơ sở không duy nhất. Trong ví dụ, $e_1$ và $e_2 + e_1 = (1, 3)$ cũng dùng được, với $2e_1$ và $6(e_2 + e_1)$ làm cơ sở của $N$, vì $6e_1 = 3 \cdot 2e_1$ nằm trong $N$. Các phần tử $d_j$ là duy nhất sai khác các phần tử khả nghịch, như @sec:snf-uniqueness chỉ ra, vì chúng được xác định bởi môđun $R^n / N$.

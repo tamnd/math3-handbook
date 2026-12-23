@@ -22,7 +22,7 @@ Cho $S$ là phép dịch vòng cấp $n$, với $S e_j = e_{j + 1}$ cho $j < n$ 
 $\mathcal{K}_k(S, e_1)$ được sinh bởi $e_1, \dots, e_k$, nên $S \mathcal{K}_k$ được sinh bởi $e_2, \dots, e_{k + 1}$. Với $k < n$, không gian này trực giao với $b = e_1$. Vậy $S x$ tốt nhất là 0, $x_k = 0$ và $r_k = e_1$. Tại $k = n$, $S \mathcal{K}_n = \mathbb{R}^n$ và $r_n = 0$. Một chu kỳ của GMRES($m$) kết thúc với $x_m = 0$, nên chu kỳ tiếp theo bắt đầu từ cùng một điểm.
 :::
 
-Mọi trị riêng của $S$ là căn bậc $n$ của đơn vị. Với $\deg p < n$, trung bình của $p$ trên các căn bậc $n$ của đơn vị là $p(0) = 1$, nên mọi $p \in \mathcal{P}_k^0$ với $k < n$ có $\max \lvert p(\lambda_i) \rvert \ge 1$. Ở đây chặn bằng trị riêng là sát, và $S$ thậm chí là chuẩn tắc.
+Mọi trị riêng của $S$ là căn bậc $n$ của đơn vị. Với $\deg p < n$, trung bình của $p$ trên các căn bậc $n$ của đơn vị là $p(0) = 1$, nên mọi $p \in \mathcal{P}_k^0$ với $k < n$ có $\max \lvert p(\lambda_i) \rvert \ge 1$. Ở đây cận bằng trị riêng là sát, và $S$ thậm chí là chuẩn tắc.
 
 @fig:gmr-restart cho thấy một trường hợp điển hình. Ma trận là $h^2$ nhân với ma trận sai phân trung tâm của $-\Delta u + w (u_x + u_y)$ trên lưới $30 \times 30$, $n = 900$. Để giảm phần dư đi một thừa số $10^{-6}$, GMRES đầy đủ cần 77 phép nhân, GMRES(20) cần 127, GMRES(10) cần 189 và GMRES(5) cần 244. Các số đếm này bỏ qua một phép nhân mỗi chu kỳ dùng để lập phần dư mới. GMRES đầy đủ lưu 78 vectơ và GMRES(5) lưu 6. $m$ tốt nhất cân bằng bộ nhớ và việc trực giao hóa với các phép nhân, và nó phụ thuộc vào bài toán; một $m$ nhỏ hơn đôi khi còn nhanh hơn.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.8pt" height="129.91pt" viewBox="0 0 183.8 129.91">
 <!-- figure s3-csq-cm from figs/S3/s3-csq-cm.py, function cm; fig:csq-cm -->
-<metadata id="m3-figure">{"name": "s3-csq-cm", "source": "figs/S3/s3-csq-cm.py", "function": "cm", "labels": ["fig:csq-cm"], "sha256": "ecdb82aa1afa07d877a5231a04509cf16a527758f141e6e4844d21864d5e3a94"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-cm", "source": "figs/S3/s3-csq-cm.py", "function": "cm", "labels": ["fig:csq-cm"], "sha256": "e381d61870f4d2fd10bf27dcec967c452fa95f7166f0aa761c60c95626a7758f", "alt": "Một hình chữ nhật được các đường kẻ chia thành 3 hàng, mỗi hàng 4 ô vuông bằng nhau. Dưới cạnh dài ghi 4 cm, bên trái cạnh ngắn ghi 3 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

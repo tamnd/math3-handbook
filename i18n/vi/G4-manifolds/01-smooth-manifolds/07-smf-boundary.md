@@ -26,7 +26,7 @@ Một ánh xạ $F$ từ một tập $A \subseteq \mathbb{R}^n$ vào $\mathbb{R}
 Về mặt tôpô, một **đa tạp có biên** có số chiều $n$ là một không gian Hausdorff, đếm được thứ hai $M$ trông giống $\mathbb{H}^n$ về mặt địa phương. Nghĩa là, mỗi điểm của $M$ có một lân cận mở $U$ với một phép đồng phôi $\varphi$ từ $U$ lên một tập mở của $\mathbb{H}^n$. Một cặp $(U, \varphi)$ như vậy là một bản đồ của $M$. Một tập bản đồ trơn của $M$ là một họ các bản đồ phủ $M$, với các ánh xạ chuyển trơn theo nghĩa trên. Một đa tạp trơn có biên là một không gian như vậy cùng với một tập bản đồ trơn cực đại.
 :::
 
-Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ cực đại.
+Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ tối đại.
 
 ::: definition def:smf-boundary (Biên và phần trong)
 Cho $M$ là một đa tạp có biên. Một điểm $p \in M$ là một điểm trong nếu có một bản đồ tại $p$ đưa nó vào phần trong $x^n > 0$ của $\mathbb{H}^n$, và là một điểm biên nếu có một bản đồ đưa nó vào $\partial \mathbb{H}^n$. **Biên của đa tạp** $M$ là tập $\partial M$ các điểm biên của nó. **Phần trong của đa tạp** $M$ là tập $\operatorname{Int} M$ các điểm trong của nó.

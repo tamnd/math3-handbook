@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/06-higher-derivatives/solutions.md
-source_hash: "fab8f9c9"
+source_hash: "c85fb8ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Tích $(1 + h)(1 - k + k^2) = 1 + h - k - hk + k^2 + hk^2$ khớp với kết qu
 
 ::: solution exr:hder-second-counterexample
 1. Với $(x, y) \ne (0, 0)$ quy tắc đạo hàm thương cho
-$$ f_x = \frac{3x^2 y (x^2 + y^2) - x^3 y \cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 y (x^2 + 3y^2)}{(x^2 + y^2)^2} , \qquad f_y = \frac{x^3 (x^2 + y^2) - x^3 y \cdot 2y}{(x^2 + y^2)^2} = \frac{x^3 (x^2 - y^2)}{(x^2 + y^2)^2} . $$
+$$ \begin{gathered} f_x = \frac{3x^2 y (x^2 + y^2) - x^3 y \cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 y (x^2 + 3y^2)}{(x^2 + y^2)^2} , \\[6pt] f_y = \frac{x^3 (x^2 + y^2) - x^3 y \cdot 2y}{(x^2 + y^2)^2} = \frac{x^3 (x^2 - y^2)}{(x^2 + y^2)^2} . \end{gathered} $$
 Tại gốc tọa độ $f(x, 0) = 0$ và $f(0, y) = 0$, nên $f_x(0, 0) = f_y(0, 0) = 0$.
 2. Đặt $r^2 = x^2 + y^2$. Vì $x^2 \le r^2$ và $x^2 + 3y^2 \le 3r^2$, ta được $|f_x| \le |y| \cdot r^2 \cdot 3r^2 / r^4 = 3|y|$. Vì $|x^2 - y^2| \le r^2$ và $x^2 \le r^2$, ta được $|f_y| \le |x| \cdot x^2 \cdot r^2 / r^4 \le |x|$. Ngoài gốc tọa độ $f_x$ và $f_y$ là thương của các hàm liên tục. Tại gốc tọa độ các cận cho $f_x \to 0$ và $f_y \to 0$, là các giá trị tại đó. Vậy $f$ thuộc lớp $C^1$.
 3. Công thức của $f_x$ có thừa số $x^2$, nên $f_x(0, y) = 0$ với mọi $y$, và $f_{xy}(0, 0) = 0$. Với $x \ne 0$, $f_y(x, 0) = x^5 / x^4 = x$, và $f_y(0, 0) = 0$, nên $f_y(x, 0) = x$ với mọi $x$ và $f_{yx}(0, 0) = 1$. Theo @thm:schwarz, các đạo hàm riêng hỗn hợp không thể cùng liên tục tại gốc tọa độ.

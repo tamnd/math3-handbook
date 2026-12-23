@@ -10,7 +10,12 @@ from s3kit import check, hop, line_with_ticks, mark
 STEP = 6
 
 
-@figure("s3-rem-line", size=(FULL, 1.4))
+ALT = ("A number line from 0 to 30 with a small tick at each number; 0, 6, 12, 18, 24 and 30 are written under it, "
+       "and 29 above it. Four hops above the line, each labelled 6, go from 0 to 24. A short hop below the line, "
+       "labelled 5, goes from 24 to 29.")
+
+
+@figure("s3-rem-line", size=(FULL, 1.4), alt=ALT)
 def line(c):
     kid(c, "normalsize")
     X = line_with_ticks(c, 0, 30, 0.42, STEP, small=1)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.3pt" height="146.36pt" viewBox="0 0 276.3 146.36">
 <!-- figure s2-graph-picture from figs/S2/s2-graph-picture.py, function picture; fig:pic-picture -->
-<metadata id="m3-figure">{"name": "s2-graph-picture", "source": "figs/S2/s2-graph-picture.py", "function": "picture", "labels": ["fig:pic-picture"], "sha256": "6b0b80ff45477f45d609c04238832da0309ddef00e213721a1b68b5426f2adea"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-picture", "source": "figs/S2/s2-graph-picture.py", "function": "picture", "labels": ["fig:pic-picture"], "sha256": "a16bfc3286bfebce2193b22b39d02304e0fd6a155fd8934d35d908d7f296999b", "alt": "Một biểu đồ tranh có tiêu đề Quả chúng mình thích nhất, mỗi loại quả một hàng, các hình thẳng cột với nhau: táo 7 hình, chuối 5, cam 3 và nho 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

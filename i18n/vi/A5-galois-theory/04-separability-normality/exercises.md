@@ -39,7 +39,7 @@ Tìm bao đóng chuẩn tắc $M$ của $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ bê
 :::
 
 ::: exercise exr:sepn-squarefree-compute {level=2 compute=true}
-Dùng `SquareFree` và `SquareFreeFp` của gói `examples/A5/separable` để tìm phân tích không chứa bình phương của $x^6 - 3x^5 + 6x^3 - 3x^2 - 3x + 2$ trên $\mathbb{Q}$ và của $x^9 + x^6 + 2x^3 + 2$ trên $\mathbb{F}_3$. Kiểm tra mỗi đáp số bằng cách nhân ra.
+Dùng `SquareFree` và `SquareFreeFp` của gói `examples/A5/separable` để tìm phân tích không có nhân tử bình phương của $x^6 - 3x^5 + 6x^3 - 3x^2 - 3x + 2$ trên $\mathbb{Q}$ và của $x^9 + x^6 + 2x^3 + 2$ trên $\mathbb{F}_3$. Kiểm tra mỗi đáp số bằng cách nhân ra.
 :::
 
 ::: exercise exr:sepn-lean-separable {level=2 lean=true}

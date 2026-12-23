@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/08-partitions-stirling/solutions.md
-source_hash: "5308c47e"
+source_hash: "1b895774"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ptn-small-bell
-1. Đây là phần 1 của @chk:ptn-bell: hàng đó là $877, 1080, 1335, 1657, 2066, 2589, 3263, 4140$, với $B_7 = 877$ và $B_8 = 4140$.
+1. Đây là phần 1 của @chk:ptn-bell: hàng đó là $877$, $1080$, $1335$, $1657$, $2066$, $2589$, $3263$, $4140$, với $B_7 = 877$ và $B_8 = 4140$.
 2. $B_6 = \sum_{i=0}^{5} \binom{5}{i} B_i = 1 \cdot 1 + 5 \cdot 1 + 10 \cdot 2 + 10 \cdot 5 + 5 \cdot 15 + 1 \cdot 52 = 203$.
 3. Một sơ đồ vần là một phân hoạch của năm dòng thơ, nên có $B_5 = 52$ sơ đồ. Với đúng hai vần, có $S(5, 2) = 15$ sơ đồ.
 :::
@@ -74,8 +74,8 @@ Hệ số của $x^{\underline{k}}$ là $S(n - 1, k - 1) + k \, S(n - 1, k)$, v�
 
 ::: solution exr:ptn-one-cycle
 1. Theo @eq:ptn-first-rule, $c(n, 1) = (n - 1) \, c(n - 1, 1) + c(n - 1, 0)$, và $c(n - 1, 0) = 0$ với $n \ge 2$. Với $c(1, 1) = 1$, quy nạp cho $c(n, 1) = (n - 1)!$. Để đếm trực tiếp, hãy viết chu trình duy nhất theo dạng chuẩn $(1 \; a_2 \; \cdots \; a_n)$. Các phần tử $a_2, \dots, a_n$ là một thứ tự tùy ý của $2, \dots, n$, nên có $(n - 1)!$ chu trình.
-2. Một hoán vị có $n - 1$ chu trình thì có một chu trình độ dài 2 và $n - 2$ điểm cố định. Nó được xác định bởi hai phần tử của chu trình độ dài 2 đó, nên có $\binom{n}{2}$ hoán vị. Tương tự, một phân hoạch thành $n - 1$ khối có một khối hai phần tử và $n - 2$ khối một phần tử, nên $S(n, n - 1) = \binom{n}{2}$.
-3. Một hoán vị có $n - 2$ chu trình có tổng các độ dài chu trình bằng $n$, nên nó có một chu trình độ dài 3 hoặc hai chu trình độ dài 2, và các điểm cố định ở những chỗ còn lại. Một chu trình độ dài 3: chọn 3 phần tử của nó và một trong $2! = 2$ thứ tự vòng, điều này cho $2\binom{n}{3}$. Hai chu trình độ dài 2: chọn 4 phần tử và một trong 3 cách ghép cặp chúng, điều này cho $3\binom{n}{4}$.
+2. Một hoán vị có $n - 1$ chu trình thì có một chu trình độ dài 2 và $n - 2$ điểm bất động. Nó được xác định bởi hai phần tử của chu trình độ dài 2 đó, nên có $\binom{n}{2}$ hoán vị. Tương tự, một phân hoạch thành $n - 1$ khối có một khối hai phần tử và $n - 2$ khối một phần tử, nên $S(n, n - 1) = \binom{n}{2}$.
+3. Một hoán vị có $n - 2$ chu trình có tổng các độ dài chu trình bằng $n$, nên nó có một chu trình độ dài 3 hoặc hai chu trình độ dài 2, và các điểm bất động ở những chỗ còn lại. Một chu trình độ dài 3: chọn 3 phần tử của nó và một trong $2! = 2$ thứ tự vòng, điều này cho $2\binom{n}{3}$. Hai chu trình độ dài 2: chọn 4 phần tử và một trong 3 cách ghép cặp chúng, điều này cho $3\binom{n}{4}$.
 :::
 
 ::: solution exr:ptn-second-column
@@ -106,8 +106,8 @@ Vì $c(2, 2) = 1 = 1! \, H_1$, quy nạp cho $c(n, 2) = (n - 1)! \, H_{n-1}$.
 :::
 
 ::: solution exr:ptn-lean
-1. `σ.cycleType` liệt kê các độ dài chu trình ít nhất bằng 2. Số điểm cố định là `Fintype.card α - σ.cycleType.sum`. Thêm chừng ấy phần 1 vào `σ.cycleType` rồi sắp xếp, ta được kiểu chu trình theo nghĩa của chương này. Với $\sigma$ của @fig:ptn-cycles, `σ.cycleType` là đa tập $\{3, 2, 2\}$, với tổng 7. Vậy $\sigma$ có $8 - 7 = 1$ điểm cố định, và kiểu chu trình của nó là $3 + 2 + 2 + 1$.
-2. Ánh xạ đồng nhất chỉ có các điểm cố định, nên nó không có chu trình nào độ dài ít nhất 2:
+1. `σ.cycleType` liệt kê các độ dài chu trình ít nhất bằng 2. Số điểm bất động là `Fintype.card α - σ.cycleType.sum`. Thêm chừng ấy phần 1 vào `σ.cycleType` rồi sắp xếp, ta được kiểu chu trình theo nghĩa của chương này. Với $\sigma$ của @fig:ptn-cycles, `σ.cycleType` là đa tập $\{3, 2, 2\}$, với tổng 7. Vậy $\sigma$ có $8 - 7 = 1$ điểm bất động, và kiểu chu trình của nó là $3 + 2 + 2 + 1$.
+2. Ánh xạ đồng nhất chỉ có các điểm bất động, nên nó không có chu trình nào độ dài ít nhất 2:
 ```lean
 example : (1 : Equiv.Perm (Fin 5)).cycleType = 0 :=
   Equiv.Perm.cycleType_one

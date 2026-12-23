@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-money-change.py in Vietnamese.
 'price 36': 'giá 36'
 'paid 50': 'đã trả 50'
+alt:
+  s2-money-change: Một tia số từ 30 đến quá 50 một chút, có một vạch ở mỗi đơn vị và các số 30, 40, 50. Chấm ở 36 ghi giá 36, chấm ở 50 ghi đã trả 50; một bước nhảy 4 từ 36 đến 40, rồi một bước nhảy 10 từ 40 đến 50.

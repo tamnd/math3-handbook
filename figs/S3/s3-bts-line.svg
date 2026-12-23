@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.69pt" height="39.74pt" viewBox="0 0 375.69 39.74">
 <!-- figure s3-bts-line from figs/S3/s3-bts-line.py, function line; fig:bts-line -->
-<metadata id="m3-figure">{"name": "s3-bts-line", "source": "figs/S3/s3-bts-line.py", "function": "line", "labels": ["fig:bts-line"], "sha256": "6e3abdd04a65125bb190b11225ecfd3d13dfa9ba5c814774b80dcfd3ddd66cb5"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-line", "source": "figs/S3/s3-bts-line.py", "function": "line", "labels": ["fig:bts-line"], "sha256": "956f48d602c486befdaadec80a7c8a36ffdf30720dcaa4e893d2fbf338699ea1", "alt": "A number line from 0 to 120 with a tick at each ten and the numbers 0, 20, 40 and so on up to 120. Above 80 is written 4 times 20, and above 120, 4 times 30. The part from 80 to 120 is shaded, and a coloured mark at 92 is labelled 92."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

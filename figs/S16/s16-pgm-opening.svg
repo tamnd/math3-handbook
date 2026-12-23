@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.2pt" height="115.34pt" viewBox="0 0 292.2 115.34">
 <!-- figure s16-pgm-opening from figs/S16/s16-pgm-quads.py, function opening; fig:pgm-opening -->
-<metadata id="m3-figure">{"name": "s16-pgm-opening", "source": "figs/S16/s16-pgm-quads.py", "function": "opening", "labels": ["fig:pgm-opening"], "sha256": "7cf2b17c45ea954b1a9cadc7b64f1fac71d63bae5dcd9053ad606236194cb042"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-opening", "source": "figs/S16/s16-pgm-quads.py", "function": "opening", "labels": ["fig:pgm-opening"], "sha256": "92835f75abec1f7bbd382e65e64bdf43668adcb47e3074bc9c32052da780038d", "alt": "Two quadrilaterals ABCD, A at the bottom left, B at the bottom right. In each, the midpoints P, Q, R, S of AB, BC, CD, DA form a shaded quadrilateral. (a) convex. (b) with a dent at D: C is at the top, and D lies inside the triangle ABC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

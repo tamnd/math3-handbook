@@ -35,7 +35,7 @@ Chứng minh @prop:pgn-symmetry.
 :::
 
 ::: exercise exr:pgn-harnack-three {level=2}
-Cho $u \ge 0$ điều hòa trên $B(0, 1) \subset \mathbb{R}^3$. Từ công thức Poisson, hãy chứng minh rằng $\frac29 u(0) \le u(x) \le 6 u(0)$ với $|x| = \frac12$. Hãy cho một hàm $u$ đạt được cả hai chặn, và tính giá trị của nó tại cả hai điểm.
+Cho $u \ge 0$ điều hòa trên $B(0, 1) \subset \mathbb{R}^3$. Từ công thức Poisson, hãy chứng minh rằng $\frac29 u(0) \le u(x) \le 6 u(0)$ với $|x| = \frac12$. Hãy cho một hàm $u$ đạt được cả hai cận, và tính giá trị của nó tại cả hai điểm.
 :::
 
 ::: exercise exr:pgn-half-ball {level=2}

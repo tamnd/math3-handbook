@@ -28,7 +28,7 @@ Sau chương này bạn có thể:
 - so sánh các giá trị của một hàm điều hòa dương bằng bất đẳng thức Harnack;
 - nhận ra một hàm điều hòa từ một đẳng thức tích phân;
 - làm việc với các hàm điều hòa dưới và các nâng điều hòa của chúng;
-- giải phương trình Laplace trên một lưới, với một chặn cho sai số.
+- giải phương trình Laplace trên một lưới, với một cận cho sai số.
 
 ## Kiến thức cần có
 

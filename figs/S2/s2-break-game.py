@@ -12,7 +12,11 @@ U = 0.15
 ROLL = 5
 
 
-@figure("s2-break-game", size=(WIDE, 1.55), panels=2, ratios=(1.1, 1))
+ALT = ("(a) 4 rods and 3 small cubes, and a die showing 5 dots; the label says 43, and the die shows 5. (b) 3 rods "
+       "and 13 small cubes, 10 of them white, with 5 small cubes crossed out; the label says break a ten, take 5.")
+
+
+@figure("s2-break-game", size=(WIDE, 1.55), panels=2, ratios=(1.1, 1), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

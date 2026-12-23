@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:lcvx-frechet
 1. Với $x = (1, 1, \ldots)$, $d(0, x) = \sum_{k \ge 1} 2^{-k} = 1$. Với $x = (0, 5, 0, \ldots)$ chỉ $k = 2$ đóng góp, và $d(0, x) = 2^{-2} \min(1, 5) = \frac14$.
-2. Không. Nửa chuẩn $p_1$ liên tục, nên một dãy con hội tụ sẽ có các tọa độ thứ nhất hội tụ, nhưng các tọa độ này là $j \to \infty$. Tuy vậy $d(0, x_j) = \frac12$ với mọi $j$, nên dãy bị chặn theo mêtric. Mỗi $d$ loại này không vượt quá $1$, nên một chặn theo $d$ nói lên rất ít.
+2. Không. Nửa chuẩn $p_1$ liên tục, nên một dãy con hội tụ sẽ có các tọa độ thứ nhất hội tụ, nhưng các tọa độ này là $j \to \infty$. Tuy vậy $d(0, x_j) = \frac12$ với mọi $j$, nên dãy bị chặn theo mêtric. Mỗi $d$ loại này không vượt quá $1$, nên một cận theo $d$ nói lên rất ít.
 3. Có. $p_k(g_j) = \sup_{|x| \le k} |x|/j = k/j \to 0$ với mỗi $k$, nên $g_j \to 0$, mặc dù sự hội tụ không đều trên $\mathbb{R}$.
 :::
 
@@ -152,7 +152,7 @@ Vậy $0 = x^k u = \sum_{j = k}^m (-1)^k \frac{j!}{(j - k)!} c_j \delta^{(j - k)
 ::: solution exr:lcvx-schwartz1950
 Đặt $I = (a, b)$ và $K = [a, b]$, với độ dài $|I| = b - a$. Cho $C$ và $m$ là các hằng số của @eq:lcvx-distribution-bound với $K$. Với $\varphi$ có giá nằm trong $I$, $\varphi^{(j)}(x) = \int_a^x \varphi^{(j+1)}$, nên $\sup |\varphi^{(j)}| \le \lVert \varphi^{(j+1)} \rVert_1 \le |I| \sup |\varphi^{(j+1)}|$. Theo quy nạp $\sup |\varphi^{(j)}| \le |I|^{m - j} \lVert \varphi^{(m+1)} \rVert_1$ với $j \le m$, nên
 $$ |\langle u, \varphi \rangle| \le C' \lVert \varphi^{(m+1)} \rVert_1 , \qquad C' = C \max(1, |I|)^m . $$
-Nếu $\varphi^{(m+1)} = 0$ thì $\varphi$ là một đa thức có giá compact, nên $\varphi = 0$. Vậy $\ell(\varphi^{(m+1)}) = \langle u, \varphi \rangle$ là một phiếm hàm tuyến tính được định nghĩa tốt trên một không gian con của $L^1(I)$, với $|\ell| \le C' \lVert \cdot \rVert_1$. Theo @thm:hahn-complex nó mở rộng được lên $L^1(I)$ với cùng chặn đó. Trên không gian thực $L^1(I)$, phần thực và phần ảo của mở rộng này là các phiếm hàm tuyến tính thực bị chặn. Theo @thm:refl-l1-dual chúng được cho bởi các hàm thực $g_1, g_2 \in L^\infty(I)$, và $g = g_1 + i g_2$ cho mở rộng đó trên cả các hàm phức, vì nó tuyến tính phức. Vậy
+Nếu $\varphi^{(m+1)} = 0$ thì $\varphi$ là một đa thức có giá compact, nên $\varphi = 0$. Vậy $\ell(\varphi^{(m+1)}) = \langle u, \varphi \rangle$ là một phiếm hàm tuyến tính được định nghĩa tốt trên một không gian con của $L^1(I)$, với $|\ell| \le C' \lVert \cdot \rVert_1$. Theo @thm:hahn-complex nó mở rộng được lên $L^1(I)$ với cùng cận đó. Trên không gian thực $L^1(I)$, phần thực và phần ảo của mở rộng này là các phiếm hàm tuyến tính thực bị chặn. Theo @thm:refl-l1-dual chúng được cho bởi các hàm thực $g_1, g_2 \in L^\infty(I)$, và $g = g_1 + i g_2$ cho mở rộng đó trên cả các hàm phức, vì nó tuyến tính phức. Vậy
 $$ \langle u, \varphi \rangle = \int_I g \, \varphi^{(m+1)} \, dx . $$
 Cho $g = 0$ ngoài $I$ và $G_1(x) = \int_a^x g$, một hàm liên tục. Tích phân từng phần cho $\int g \, \varphi^{(m+1)} = - \int G_1 \varphi^{(m+2)}$. Với $N = m + 2$ và $G = (-1)^{m+1} G_1$, đại lượng này là $(-1)^N \int G \varphi^{(N)} \, dx$. Vậy $u = G^{(N)}$ trên $I$.
 :::
@@ -165,7 +165,7 @@ Cho $g = 0$ ngoài $I$ và $G_1(x) = \int_a^x g$, một hàm liên tục. Tích 
 :::
 
 ::: solution exr:lcvx-rates
-1. Các giá trị, tính bằng quy tắc Simpson với độ chính xác kép, là:
+1. Các giá trị, tính bằng công thức Simpson với độ chính xác kép, là:
 
 | $n$ | $a_n$ | $a_n - 1/e$ | $n^2 (a_n - 1/e)$ |
 | --- | --- | --- | --- |
@@ -175,7 +175,7 @@ Cho $g = 0$ ngoài $I$ và $G_1(x) = \int_a^x g$, một hàm liên tục. Tích 
 
 Vì $\psi$ chẵn, $\psi(x) = \psi(0) + \frac12 \psi''(0) x^2 + O(x^4)$, và $a_n = \psi(0) + \psi''(0)/(6 n^2) + O(n^{-4})$. Với $\psi''(0) = -2/e$, hằng số là $-1/(3 e) = -0.122626$. Hệ số góc của $\log |a_n - 1/e|$ theo $\log n$ giữa $n = 10$ và $n = 1000$ là $-2.0007$.
 
-2. $\psi$ chẵn và $\sin(n x)$ lẻ, nên $\int \psi(x) \sin(n x) \, dx = 0$ với mọi $n$. Tích $x \psi(x) \sin(n x)$ chẵn, nên nó cho một phép thử khác không. Các giá trị, tính bằng quy tắc hình thang, là:
+2. $\psi$ chẵn và $\sin(n x)$ lẻ, nên $\int \psi(x) \sin(n x) \, dx = 0$ với mọi $n$. Tích $x \psi(x) \sin(n x)$ chẵn, nên nó cho một phép thử khác không. Các giá trị, tính bằng công thức hình thang, là:
 
 | $n$ | $b_n$ | $k_n$ |
 | --- | --- | --- |
@@ -186,7 +186,7 @@ Vì $\psi$ chẵn, $\psi(x) = \psi(0) + \frac12 \psi''(0) x^2 + O(x^4)$, và $a_
 | $320$ | $-3.0335 \times 10^{-10}$ | $11.00$ |
 | $640$ | $-1.4851 \times 10^{-13}$ | |
 
-Ở đây $k_n$ so sánh $b_n$ với $b_{2n}$. Vì $x \psi$ là một hàm thử, $j$ lần tích phân từng phần cho $|b_n| \le n^{-j} \lVert (x \psi)^{(j)} \rVert_1$ với mọi $j$. Giả sử $k_n \le k$ với mọi $n = 20 \cdot 2^i$. Khi đó $|b_{2n}| \ge 2^{-k} |b_n|$, nên $|b_n| \ge |b_{20}| \, (n/20)^{-k} = c \, n^{-k}$ dọc theo các $n$ này, với $c > 0$. Với $n$ lớn, điều này mâu thuẫn với chặn có $j = k + 1$. Vậy các $k_n$ không bị chặn, và $b_n$ giảm nhanh hơn mỗi lũy thừa của $n$. Đây là tốc độ của @prop:lcvx-limits phần 1 với một hàm thử trơn.
+Ở đây $k_n$ so sánh $b_n$ với $b_{2n}$. Vì $x \psi$ là một hàm thử, $j$ lần tích phân từng phần cho $|b_n| \le n^{-j} \lVert (x \psi)^{(j)} \rVert_1$ với mọi $j$. Giả sử $k_n \le k$ với mọi $n = 20 \cdot 2^i$. Khi đó $|b_{2n}| \ge 2^{-k} |b_n|$, nên $|b_n| \ge |b_{20}| \, (n/20)^{-k} = c \, n^{-k}$ dọc theo các $n$ này, với $c > 0$. Với $n$ lớn, điều này mâu thuẫn với cận có $j = k + 1$. Vậy các $k_n$ không bị chặn, và $b_n$ giảm nhanh hơn mỗi lũy thừa của $n$. Đây là tốc độ của @prop:lcvx-limits phần 1 với một hàm thử trơn.
 :::
 
 ::: solution exr:lcvx-lean

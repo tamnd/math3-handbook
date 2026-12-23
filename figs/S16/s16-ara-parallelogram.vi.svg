@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.2pt" height="96.63pt" viewBox="0 0 340.2 96.63">
 <!-- figure s16-ara-parallelogram from figs/S16/s16-ara-basics.py, function parallelogram; fig:ara-parallelogram -->
-<metadata id="m3-figure">{"name": "s16-ara-parallelogram", "source": "figs/S16/s16-ara-basics.py", "function": "parallelogram", "labels": ["fig:ara-parallelogram"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-parallelogram", "source": "figs/S16/s16-ara-basics.py", "function": "parallelogram", "labels": ["fig:ara-parallelogram"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "Hai hình bình hành ABCD trên đáy AB. Các đường cao nét đứt có dấu góc vuông: DD', ghi h, và CC' tới phần kéo dài của AB. (a) D' giữa A và B; AD'D và BC'C tô màu. (b) D' trên đáy của tam giác tô màu BC'C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -48,7 +48,12 @@ assert [inversions(s) for s in PERMS] == [0, 1, 1, 2, 2, 3]
 assert sum(inversions(s) % 2 == 0 for s in PERMS) == 3
 
 
-@figure("a1-permutation-sign", size=(FULL, 1.25), panels=6)
+ALT = ("Six panels of three strings from 1, 2, 3 at the top to 1, 2, 3 at the bottom, labelled 123, +1; 132, minus "
+       "1; 213, minus 1; 231, +1; 312, +1; 321, minus 1. They have 0, 1, 1, 2, 2 and 3 crossings; in 321 the middle "
+       "string bows.")
+
+
+@figure("a1-permutation-sign", size=(FULL, 1.25), panels=6, alt=ALT)
 def strings(*cs):
     for c, s in zip(cs, PERMS, strict=True):
         c.view(0.4, 3.6, -0.45, 1.45)

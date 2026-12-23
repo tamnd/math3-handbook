@@ -26,7 +26,7 @@ Mỗi thừa số là một toán tử vận chuyển. Phương trình $v_t - cv
 $$ u(x, t) = F(x + ct) + G(x - ct) $$ {#eq:pwv-two-waves}
 là nghiệm của @eq:pwv-string. Sóng thứ nhất chạy sang trái với tốc độ $c$, sóng thứ hai chạy sang phải, và không sóng nào thay đổi hình dạng.
 
-::: example ex:pwv-standing (Một sóng đứng)
+::: example ex:pwv-standing (Một sóng dừng)
 Hai sóng bằng nhau chạy ngược chiều nhau có thể trông như không có gì di chuyển dọc theo dây. Theo công thức cộng
 $$ \sin k(x + ct) + \sin k(x - ct) = 2 \sin kx \cos kct . $$
 Các điểm có $\sin kx = 0$ đứng yên. Mọi điểm khác dao động với chu kỳ $\frac{2\pi}{kc}$. Với $k = \frac{\pi}{L}$, các điểm $0$ và $L$ đứng yên, và đây là một chuyển động của một dây dài $L$ với hai đầu cố định. Chu kỳ của nó là $\frac{2L}{c}$.
@@ -41,7 +41,7 @@ $$ v_{ss} = \Delta v , \qquad v(x, 0) = g(x) , \qquad v_s(x, 0) = \tfrac1c h(x) 
 Ngược lại, mỗi nghiệm $v$ của @eq:pwv-scale cho nghiệm $u(x, t) = v(x, ct)$ của phương trình với tốc độ $c$. Vậy một công thức cho tốc độ $1$ cho ta công thức cho tốc độ $c$: thay $t$ bằng $ct$ và $h$ bằng $\frac hc$. Khi số chiều bằng $1$, ta giữ $c$. Trong các chứng minh cho $\mathbb{R}^2$ và $\mathbb{R}^3$ ta lấy $c = 1$.
 
 ::: check chk:pwv-opening
-1. Lực căng của một dây tăng lên bốn lần. Tốc độ $c$ thay đổi ra sao, và chu kỳ của sóng đứng trong @ex:pwv-standing thay đổi ra sao?
+1. Lực căng của một dây tăng lên bốn lần. Tốc độ $c$ thay đổi ra sao, và chu kỳ của sóng dừng trong @ex:pwv-standing thay đổi ra sao?
 2. Hàm nào trong các hàm $(x - ct)^3$, $x^2 + c^2t^2$, $\sin x \sin t$ là nghiệm của @eq:pwv-string với mọi $c > 0$?
 3. Trong $\mathbb{R}^3$, hàm $v = s$ là nghiệm của $v_{ss} = \Delta v$ với $v = 0$ và $v_s = 1$ tại $s = 0$. Hàm này cho nghiệm nào của phương trình với tốc độ $c$, và $h$ bằng bao nhiêu?
 :::

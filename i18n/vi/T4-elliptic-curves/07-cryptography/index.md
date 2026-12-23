@@ -20,13 +20,13 @@ Cũng luật nhóm ấy còn có công dụng thứ hai. Khi tính modulo một 
 
 Sau chương này, bạn có thể:
 
-- phát biểu bài toán logarit rời rạc trên một đường cong, và chạy tay phép trao đổi Diffie-Hellman trên một đường cong trên một trường nhỏ;
+- phát biểu bài toán lôgarit rời rạc trên một đường cong, và chạy tay phép trao đổi Diffie-Hellman trên một đường cong trên một trường nhỏ;
 - tính $nP$ bằng khoảng $2 \log_2 n$ phép toán nhóm, bằng phương pháp nhân đôi và cộng hoặc bằng thang Montgomery, và trong tọa độ Jacobi mà không cần phép nghịch đảo;
-- giải các bài toán logarit rời rạc nhỏ bằng các bước nhỏ và bước lớn, bằng phương pháp rho và bằng Pohlig-Hellman, và giải thích các cỡ khóa;
+- giải các bài toán lôgarit rời rạc nhỏ bằng các bước nhỏ và bước lớn, bằng phương pháp rho và bằng Pohlig-Hellman, và giải thích các cỡ khóa;
 - phân tích thừa số một số bằng phương pháp của Lenstra, và giải thích vì sao ước xuất hiện;
 - kiểm tra một chứng chỉ tính nguyên tố gồm các đường cong eliptic;
 - ký và xác minh bằng ECDSA, và khôi phục khóa bí mật từ hai chữ ký dùng cùng một số dùng một lần.
 
 ## Kiến thức cần có
 
-Từ Chương 2, bạn cần luật nhóm (@def:glaw-group, @thm:glaw-group-law) với các công thức của nó (@prop:glaw-formulas) và nhóm $E(\mathbb{F}_5)$ của @prop:glaw-f5-cyclic. Từ Chương 6, bạn cần chặn Hasse (@thm:ecff-hasse), cấu trúc của $E(\mathbb{F}_p)$ (@thm:ecff-structure) và cách tìm cấp của điểm bằng các bước nhỏ và bước lớn (@alg:ecff-order). Từ T1, bạn cần [[modular-exponentiation|phép bình phương lặp]] (@alg:zn-power-mod, @prop:zn-power-cost), [[diffie-hellman|trao đổi khóa Diffie-Hellman]], [[baby-step-giant-step|phương pháp bước nhỏ bước lớn]] (@alg:ord-bsgs), các phương pháp $p - 1$ và rho của Pollard (@prop:prt-pollard-p-1, @prop:prt-rho-birthday) và phép thử Pocklington (@thm:prt-pocklington). Từ F1, bạn cần [[rsa|RSA]] (@prop:pc-rsa-correct).
+Từ Chương 2, bạn cần luật nhóm (@def:glaw-group, @thm:glaw-group-law) với các công thức của nó (@prop:glaw-formulas) và nhóm $E(\mathbb{F}_5)$ của @prop:glaw-f5-cyclic. Từ Chương 6, bạn cần cận Hasse (@thm:ecff-hasse), cấu trúc của $E(\mathbb{F}_p)$ (@thm:ecff-structure) và cách tìm cấp của điểm bằng các bước nhỏ và bước lớn (@alg:ecff-order). Từ T1, bạn cần [[modular-exponentiation|phép bình phương lặp]] (@alg:zn-power-mod, @prop:zn-power-cost), [[diffie-hellman|trao đổi khóa Diffie-Hellman]], [[baby-step-giant-step|phương pháp bước nhỏ bước lớn]] (@alg:ord-bsgs), các phương pháp $p - 1$ và rho của Pollard (@prop:prt-pollard-p-1, @prop:prt-rho-birthday) và phép thử Pocklington (@thm:prt-pocklington). Từ F1, bạn cần [[rsa|RSA]] (@prop:pc-rsa-correct).

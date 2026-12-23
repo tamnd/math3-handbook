@@ -89,7 +89,7 @@ Cho $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$. Hàm tam giác $\Lambda$ v
 @fig:psum-truncation cho thấy sai số giảm chậm khi các mẫu giảm chậm. Nếu $W$ lớn hơn tốc độ Nyquist, khoảng trống trong phổ cho phép dùng một nhân giảm nhanh hơn $\operatorname{sinc}$ (@exr:psum-oversampling).
 
 ::: figure fig:psum-truncation {fig=n8-psum-truncation width=0.85}
-Sai số lớn nhất $|f(x) - f_N(x)|$ trên một lưới có bước $0.05$ (các chấm) và cận @eq:psum-truncation (các đường) theo $N$, trên các thang logarit, với $W = 1$. Cặp trên: $f(x) = \operatorname{sinc}(x - \frac12)$, có các mẫu giảm như $\frac1n$. Cặp dưới: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, có các mẫu giảm như $\frac{1}{n^2}$. Các cận giảm như $N^{-1/2}$ và $N^{-3/2}$.
+Sai số lớn nhất $|f(x) - f_N(x)|$ trên một lưới có bước $0.05$ (các chấm) và cận @eq:psum-truncation (các đường) theo $N$, trên các thang lôgarit, với $W = 1$. Cặp trên: $f(x) = \operatorname{sinc}(x - \frac12)$, có các mẫu giảm như $\frac1n$. Cặp dưới: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, có các mẫu giảm như $\frac{1}{n^2}$. Các cận giảm như $N^{-1/2}$ và $N^{-3/2}$.
 :::
 
 ## Lấy mẫu quá chậm

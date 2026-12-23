@@ -17,11 +17,11 @@ và mọi $\mathfrak{P}_i$ khác nhau với bậc thặng dư $f$.
 :::
 
 ::: proof
-Trường $L = \mathbb{Q}(\zeta_n)$ là mở rộng Galois của $\mathbb{Q}$, nên mọi nguyên tố trên $p$ có cùng $e$ và cùng $f$. Ta gọi chúng là $e_L$ và $f_L$, và $g_L$ là số các nguyên tố đó, nên $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$. Trường này chứa $\mathbb{Q}(\zeta_{p^a})$, trong đó $p$ có chỉ số rẽ nhánh $\varphi(p^a)$ theo @lem:cyfd-lambda (với $p^a \leq 2$ thì chỉ số này là $1$). Nó cũng chứa $\mathbb{Q}(\zeta_m)$, trong đó $p$ có bậc thặng dư $f$ và $g$ nguyên tố theo @thm:ramk-cyclotomic. Các số $e$ và $f$ có tính nhân trong các tháp (@eq:ramk-tower-ef), và trên mỗi nguyên tố của trường nhỏ có một nguyên tố của trường lớn. Do đó $e_L \geq \varphi(p^a)$, $f_L \geq f$ và $g_L \geq g$. Tích của ba cận dưới là $\varphi(p^a)fg = \varphi(n)$. Vậy cả ba là đẳng thức.
+Trường $L = \mathbb{Q}(\zeta_n)$ là mở rộng Galois của $\mathbb{Q}$, nên mọi nguyên tố trên $p$ có cùng $e$ và cùng $f$. Ta gọi chúng là $e_L$ và $f_L$, và $g_L$ là số các nguyên tố đó, nên $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$. Trường này chứa $\mathbb{Q}(\zeta_{p^a})$, trong đó $p$ có chỉ số phân nhánh $\varphi(p^a)$ theo @lem:cyfd-lambda (với $p^a \leq 2$ thì chỉ số này là $1$). Nó cũng chứa $\mathbb{Q}(\zeta_m)$, trong đó $p$ có bậc thặng dư $f$ và $g$ nguyên tố theo @thm:ramk-cyclotomic. Các số $e$ và $f$ có tính nhân trong các tháp (@eq:ramk-tower-ef), và trên mỗi nguyên tố của trường nhỏ có một nguyên tố của trường lớn. Do đó $e_L \geq \varphi(p^a)$, $f_L \geq f$ và $g_L \geq g$. Tích của ba cận dưới là $\varphi(p^a)fg = \varphi(n)$. Vậy cả ba là đẳng thức.
 :::
 
 ::: example ex:cyfd-splitting (Các số nguyên tố chia hết $n$)
-- Trong $\mathbb{Q}(\zeta_{12})$, số nguyên tố $2$ có $n = 2^2 \cdot 3$. Vậy $e = \varphi(4) = 2$, và $f = 2$ là cấp của $2$ modulo $3$, và $g = 1$. Số nguyên tố $3$ có $e = \varphi(3) = 2$, $f = 2$ và $g = 1$. Số nguyên tố $5$ không rẽ nhánh với $f = 2$ và $g = 2$, vì $5^2 = 25 \equiv 1 \pmod{12}$.
+- Trong $\mathbb{Q}(\zeta_{12})$, số nguyên tố $2$ có $n = 2^2 \cdot 3$. Vậy $e = \varphi(4) = 2$, và $f = 2$ là cấp của $2$ modulo $3$, và $g = 1$. Số nguyên tố $3$ có $e = \varphi(3) = 2$, $f = 2$ và $g = 1$. Số nguyên tố $5$ không phân nhánh với $f = 2$ và $g = 2$, vì $5^2 = 25 \equiv 1 \pmod{12}$.
 - Trong $\mathbb{Q}(\zeta_{15})$, với $p = 3$ ta có các giá trị $e = 2$, $f = 4$, $g = 1$, và với $p = 5$ các giá trị $e = 4$, $f = 2$, $g = 1$.
 - Trong $\mathbb{Q}(\zeta_{28})$, số nguyên tố $2$ có $e = 2$. Cấp của $2$ modulo $7$ là $3$, nên $f = 3$ và $g = 2$.
 :::
@@ -29,7 +29,7 @@ Trường $L = \mathbb{Q}(\zeta_n)$ là mở rộng Galois của $\mathbb{Q}$, n
 @fig:cyfd-splitting cho thấy các số nguyên tố dưới $50$ với ba trường. Với $n = 23$, ta thấy có ít giá trị có thể của $f$, vì cấp là một ước của $22$.
 
 ::: figure fig:cyfd-splitting {fig=t2-cyfd-splitting width=0.95}
-Các số nguyên tố $p$ dưới $50$ trong $\mathbb{Q}(\zeta_n)$ với $n = 5$, $7$ và $23$. Số trong ô là bậc thặng dư $f$. Một ô tô đậm là một số nguyên tố phân rã hoàn toàn, và chữ $R$ là số nguyên tố rẽ nhánh.
+Các số nguyên tố $p$ dưới $50$ trong $\mathbb{Q}(\zeta_n)$ với $n = 5$, $7$ và $23$. Số trong ô là bậc thặng dư $f$. Một ô tô đậm là một số nguyên tố phân rã hoàn toàn, và chữ $R$ là số nguyên tố phân nhánh.
 :::
 
 ::: corollary cor:cyfd-norms (Chuẩn của các nguyên tố)
@@ -61,12 +61,12 @@ Các trường con của $\mathbb{Q}(\zeta_7)$ và của $\mathbb{Q}(\zeta_{15})
 :::
 
 ::: example ex:cyfd-subfield (Số nguyên tố $2$ trong các trường con)
-Trong $\mathbb{Q}(\zeta_{15})$, số nguyên tố $2$ có $f = 4$ và $g = 2$. Lớp của $2$ nằm trong $H = \{1, 2, 4, 8\}$, nên $2$ phân rã hoàn toàn trong $\mathbb{Q}(\sqrt{-15})$. Nó không nằm trong $\{1, 4, 11, 14\}$, nhóm con của $\mathbb{Q}(\sqrt5)$, và không nằm trong $\{1, 4, 7, 13\}$, nhóm con của $\mathbb{Q}(\sqrt{-3})$. Trong hai trường này $2$ là quán tính. Điều này khớp với @prop:ramk-quadratic, vì $-15 \equiv 1$ và $5 \equiv -3 \equiv 5 \pmod 8$.
+Trong $\mathbb{Q}(\zeta_{15})$, số nguyên tố $2$ có $f = 4$ và $g = 2$. Lớp của $2$ nằm trong $H = \{1, 2, 4, 8\}$, nên $2$ phân rã hoàn toàn trong $\mathbb{Q}(\sqrt{-15})$. Nó không nằm trong $\{1, 4, 11, 14\}$, nhóm con của $\mathbb{Q}(\sqrt5)$, và không nằm trong $\{1, 4, 7, 13\}$, nhóm con của $\mathbb{Q}(\sqrt{-3})$. Trong hai trường này $2$ là trơ. Điều này khớp với @prop:ramk-quadratic, vì $-15 \equiv 1$ và $5 \equiv -3 \equiv 5 \pmod 8$.
 :::
 
 ## Trường con bậc hai và các chu kỳ Gauss
 
-Cho $p$ lẻ. Nhóm $(\mathbb{Z}/p\mathbb{Z})^\times$ là cyclic, nên $\mathbb{Q}(\zeta_p)$ có đúng một trường con cho mỗi bậc $d \mid p - 1$. Trường con bậc hai là $\mathbb{Q}(\sqrt{p^*})$ với $p^* = (-1)^{(p-1)/2}p$, theo công thức $\tau^2 = p^*$ cho tổng Gauss (A5, @prop:cycl-quadratic-subfield). Ta cũng có thể thấy điều này mà không cần tổng Gauss. Chỉ $p$ có thể rẽ nhánh trong trường con, nên biệt thức của nó là $p$ hoặc $-p$, và chỉ một trong hai số bằng $1$ modulo $4$. @exr:cyfd-quadratic-subfield yêu cầu các chi tiết.
+Cho $p$ lẻ. Nhóm $(\mathbb{Z}/p\mathbb{Z})^\times$ là cyclic, nên $\mathbb{Q}(\zeta_p)$ có đúng một trường con cho mỗi bậc $d \mid p - 1$. Trường con bậc hai là $\mathbb{Q}(\sqrt{p^*})$ với $p^* = (-1)^{(p-1)/2}p$, theo công thức $\tau^2 = p^*$ cho tổng Gauss (A5, @prop:cycl-quadratic-subfield). Ta cũng có thể thấy điều này mà không cần tổng Gauss. Chỉ $p$ có thể phân nhánh trong trường con, nên biệt thức của nó là $p$ hoặc $-p$, và chỉ một trong hai số bằng $1$ modulo $4$. @exr:cyfd-quadratic-subfield yêu cầu các chi tiết.
 
 Với $d \mid p - 1$, cho $H$ là nhóm con cấp $f = (p-1)/d$. Chu kỳ Gauss $\eta = \sum_{h \in H}\zeta_p^h$ sinh ra trường con bậc $d$, và các liên hợp của nó là các tổng trên các lớp kề của $H$ (A5, @prop:cycl-periods-fixed). Kummer dùng chúng để định nghĩa các nhân tử nguyên tố lý tưởng của ông, vì lý do sau.
 

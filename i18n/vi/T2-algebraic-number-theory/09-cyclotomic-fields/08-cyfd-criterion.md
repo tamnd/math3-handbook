@@ -100,7 +100,7 @@ với các đơn vị $\varepsilon$ và $\varepsilon_1$ và một số mũ nhỏ
 Cho $p$ là một số nguyên tố chính quy, và cho $u$ là một đơn vị của $\mathbb{Z}[\zeta]$ đồng dư với một số nguyên modulo $p$. Khi đó $u$ là lũy thừa bậc $p$ của một đơn vị.
 :::
 
-Khẳng định này được phát biểu mà không chứng minh [@washington1997]. Một chứng minh nghiên cứu mở rộng của $\mathbb{Q}(\zeta)$ bằng một căn bậc $p$ của $u$. Nếu $u$ không phải một lũy thừa bậc $p$ thì đây là một mở rộng không rẽ nhánh có bậc $p$, và lý thuyết trường các lớp tìm ra một lớp cấp $p$. Với một số nguyên tố không chính quy, trường hợp thứ hai cần những phương pháp khác.
+Khẳng định này được phát biểu mà không chứng minh [@washington1997]. Một chứng minh nghiên cứu mở rộng của $\mathbb{Q}(\zeta)$ bằng một căn bậc $p$ của $u$. Nếu $u$ không phải một lũy thừa bậc $p$ thì đây là một mở rộng không phân nhánh có bậc $p$, và lý thuyết trường các lớp tìm ra một lớp cấp $p$. Với một số nguyên tố không chính quy, trường hợp thứ hai cần những phương pháp khác.
 
 ::: check chk:cyfd-criterion
 1. Dùng @eq:cyfd-bernoulli modulo $7$ để tính các lớp của $B_2$ và $B_4$ trong $\mathbb{F}_7$. $7$ có chính quy không?

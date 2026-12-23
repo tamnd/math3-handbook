@@ -2,3 +2,5 @@
 '(a)~steps of 2': '(a)~cách 2'
 '(b)~steps of 5': '(b)~cách 5'
 '(c)~steps of 10': '(c)~cách 10'
+alt:
+  s3-tab-chart: 'Ba bảng 100 số đặt cạnh nhau, mỗi bảng 10 hàng, mỗi hàng 10 ô, đánh số từ 1 đến 100. (a) cách 2: các cột 2, 4, 6, 8 và 10 được tô màu, cứ cách một cột. (b) cách 5: cột 5 và cột 10 được tô màu. (c) cách 10: chỉ cột cuối, từ 10 đến 100, được tô màu.'

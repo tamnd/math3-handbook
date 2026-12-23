@@ -1,7 +1,7 @@
 ---
 title: Các luật của đại số tập hợp
 source: content/F1-proofs/04-sets/04-set-algebra.md
-source_hash: "eec03e68"
+source_hash: "25a96f60"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $A$, $B$ và $C$ là các tập hợp. Khi đó:
 
 ::: proof
 Ta chứng minh luật thứ nhất của phần 2. Các luật còn lại suy ra theo cùng cách từ các luật tương ứng của logic. Với mỗi $x$,
-$$ x \in (A \cup B) \cup C \iff (x \in A \text{ hoặc } x \in B) \text{ hoặc } x \in C \iff x \in A \text{ hoặc } (x \in B \text{ hoặc } x \in C) \iff x \in A \cup (B \cup C) . $$
+$$ \begin{aligned} x \in (A \cup B) \cup C &\iff (x \in A \text{ hoặc } x \in B) \text{ hoặc } x \in C \\ &\iff x \in A \text{ hoặc } (x \in B \text{ hoặc } x \in C) \\ &\iff x \in A \cup (B \cup C) . \end{aligned} $$
 Bước đầu tiên và bước cuối cùng là định nghĩa của hợp, được dùng hai lần. Bước ở giữa là luật $(P \lor Q) \lor R \iff P \lor (Q \lor R)$ của Chương 1. Vậy hai tập hợp có cùng các phần tử, và chúng bằng nhau.
 :::
 

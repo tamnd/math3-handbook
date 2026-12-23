@@ -90,7 +90,7 @@ Với $c > 0$, công thức đuôi (@prop:tail-formula), áp dụng cho phần n
 $$ \mathbb{E}_{\mathbb{Q}}[W_n \mid X_1, X_2, \ldots] = m^{-n} + \sum_{j=1}^{n} (X_j - 1) \, m^{-j} \le B = 1 + \sum_{j=1}^{\infty} X_j \, m^{-j} . $$
 Lấy $0 < c < \log m$. Hầu chắc chắn $X_j \le e^{cj}$ với mọi $j$ đủ lớn, nên $B < \infty$. Với $b > 0$, bổ đề Fatou cho $\mathbb{E}_{\mathbb{Q}}[\liminf_n W_n ; B \le b] \le b$. Vậy $\liminf_n W_n < \infty$ hầu chắc chắn trên $\{B \le b\}$ với mỗi $b$, và do đó hầu chắc chắn. Bổ đề cho $\mathbb{E}[W] = 1$.
 
-*Dương trên biến cố sống sót.* Đặt $r = \mathbb{P}(W = 0)$. Theo @eq:brp-property với $j = 1$, khi biết $Z_1 = k$, giới hạn $W$ bằng $\frac1m$ nhân với tổng của $k$ bản sao độc lập của $W$. Nó bằng $0$ đúng khi mọi bản sao bằng $0$, nên $r = \sum_k p_k r^k = f(r)$. Vì $m > 1$ nên có một $p_k$ với $k \ge 2$ là dương, $f$ lồi chặt, và $f(s) = s$ có nhiều nhất hai nghiệm $q$ và $1$ trong $[0, 1]$. Trong phần 1, $\mathbb{E}[W] = 1$ loại trừ $r = 1$. Vậy $r = q$. Sự tuyệt chủng kéo theo $W = 0$ và có cùng xác suất $q$, nên hai biến cố bằng nhau sai khác một tập có độ đo không.
+*Dương trên biến cố sống sót.* Đặt $r = \mathbb{P}(W = 0)$. Theo @eq:brp-property với $j = 1$, khi biết $Z_1 = k$, giới hạn $W$ bằng $\frac1m$ nhân với tổng của $k$ bản sao độc lập của $W$. Nó bằng $0$ đúng khi mọi bản sao bằng $0$, nên $r = \sum_k p_k r^k = f(r)$. Vì $m > 1$ nên có một $p_k$ với $k \ge 2$ là dương, $f$ lồi ngặt, và $f(s) = s$ có nhiều nhất hai nghiệm $q$ và $1$ trong $[0, 1]$. Trong phần 1, $\mathbb{E}[W] = 1$ loại trừ $r = 1$. Vậy $r = q$. Sự tuyệt chủng kéo theo $W = 0$ và có cùng xác suất $q$, nên hai biến cố bằng nhau sai khác một tập có độ đo không.
 :::
 
 ::: example ex:brp-log-heavy (Trung bình hữu hạn là chưa đủ)

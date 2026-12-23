@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.97pt" height="111.34pt" viewBox="0 0 153.97 111.34">
 <!-- figure s3-mt-sevens from figs/S3/s3-mt-sevens.py, function sevens; fig:mt-sevens -->
-<metadata id="m3-figure">{"name": "s3-mt-sevens", "source": "figs/S3/s3-mt-sevens.py", "function": "sevens", "labels": ["fig:mt-sevens"], "sha256": "335f84df78b5d132eb19ecf873f16a902ed5f5dc7329f7c6a9d9da9289810219"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-sevens", "source": "figs/S3/s3-mt-sevens.py", "function": "sevens", "labels": ["fig:mt-sevens"], "sha256": "f3583cf4a69563cf54c340f5d98c72f3caf93759a2ab02621fa179b9e7f29642", "alt": "A calendar of 5 rows of 7 squares, numbered 1 to 35 row by row: 1 to 7 in the top row, 8 to 14 in the next, and so on. The squares of the last column, 7, 14, 21, 28 and 35, are coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,11 @@ from mhb.figlib.school import kid, machine
 N = 5
 
 
-@figure("s11-let-machine", size=(3.2, 1.25))
+ALT = ("Two machines in a row, joined by arrows. The first box says times 3, the second says + 2. Above the arrows: "
+       "n goes in, 3n passes between, 3n + 2 comes out. Below them: 5, 15 and 17.")
+
+
+@figure("s11-let-machine", size=(3.2, 1.25), alt=ALT)
 def let_machine(c):
     kid(c, "normalsize")
     mid, end = 3 * N, 3 * N + 2

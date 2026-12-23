@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.65pt" height="150.07pt" viewBox="0 0 318.65 150.07">
 <!-- figure s3-bts-practice from figs/S3/s3-bts-practice.py, function practice; fig:bts-practice -->
-<metadata id="m3-figure">{"name": "s3-bts-practice", "source": "figs/S3/s3-bts-practice.py", "function": "practice", "labels": ["fig:bts-practice"], "sha256": "fbfb4df8136929fd37a1dd2014034fb372efa5644cc6894d1d0fba930b4c86a9"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-practice", "source": "figs/S3/s3-bts-practice.py", "function": "practice", "labels": ["fig:bts-practice"], "sha256": "06c94a31eeb411b7fbb9f8630583b5d49880db72aee8bb16801ac816d9919683", "alt": "Four panels in two rows. (a) 2 frames, each with 3 rods and 4 small cubes. (b) 3 frames, each with 2 rods and 1 small cube. (c) A rectangle with 5 at its left side, split into a wide part with 10 over it and a narrow part with 4 over it; both parts are empty. (d) 4 frames, each with 3 rods."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

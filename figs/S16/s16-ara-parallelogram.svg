@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.2pt" height="96.57pt" viewBox="0 0 340.2 96.57">
 <!-- figure s16-ara-parallelogram from figs/S16/s16-ara-basics.py, function parallelogram; fig:ara-parallelogram -->
-<metadata id="m3-figure">{"name": "s16-ara-parallelogram", "source": "figs/S16/s16-ara-basics.py", "function": "parallelogram", "labels": ["fig:ara-parallelogram"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-parallelogram", "source": "figs/S16/s16-ara-basics.py", "function": "parallelogram", "labels": ["fig:ara-parallelogram"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "Two parallelograms ABCD on base AB. Dashed heights with right-angle marks: DD', marked h, and CC' to AB extended. (a) D' between A and B; AD'D and BC'C shaded. (b) D' on the base of shaded BC'C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

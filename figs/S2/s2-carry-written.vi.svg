@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.22pt" height="133.41pt" viewBox="0 0 313.22 133.41">
 <!-- figure s2-carry-written from figs/S2/s2-carry-written.py, function written; fig:carry-written -->
-<metadata id="m3-figure">{"name": "s2-carry-written", "source": "figs/S2/s2-carry-written.py", "function": "written", "labels": ["fig:carry-written"], "sha256": "cf9876055adc74cc54d8228889b9c7522775683a7fec23a5d8a8eb348f49c9d9"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-written", "source": "figs/S2/s2-carry-written.py", "function": "written", "labels": ["fig:carry-written"], "sha256": "9006fe65efda8410c0af197339c6dca5d0759de9aba7bbc21e168d545ca23657", "alt": "(a) Một bảng giá trị theo hàng có các cột trăm, chục và đơn vị: cột trăm để trống, cột chục có 7 thanh, thanh cuối màu trắng, cột đơn vị có 3 khối nhỏ; bên dưới ghi 7 và 3. (b) 47 cộng 26 theo cột, có số 1 nhớ nhỏ ở trên hàng chục, dưới gạch ngang là 73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

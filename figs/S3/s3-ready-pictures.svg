@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.81pt" height="87.7pt" viewBox="0 0 368.81 87.7">
 <!-- figure s3-ready-pictures from figs/S3/s3-ready-pictures.py, function ready; fig:s3-ready -->
-<metadata id="m3-figure">{"name": "s3-ready-pictures", "source": "figs/S3/s3-ready-pictures.py", "function": "ready", "labels": ["fig:s3-ready"], "sha256": "29e56831807c8f572f90168b314f9eef2994553874b6930a1892e36207e2cfc6"}</metadata>
+<metadata id="m3-figure">{"name": "s3-ready-pictures", "source": "figs/S3/s3-ready-pictures.py", "function": "ready", "labels": ["fig:s3-ready"], "sha256": "beb73b6e3ad9776b8362d33e7fb594244e4a39431a81b9bfd7e8090becca06d9", "alt": "(a) blocks: 3 big flats, 4 rods and 6 small cubes. (b) a clock: the short hand is between the 4 and the 5, and the long coloured hand points to the 7. (c) coins: 10, 10 and 5 in the top row, 2 and 1 in the bottom row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,12 @@ def cell(c, i, j, fill, width=0.4):
     c.polygon([(x, y), (x + U, y), (x + U, y - U), (x, y - U)], color="ink", width=width, fill=fill)
 
 
-@figure("s3-trn-square", size=(WIDE, 3.4))
+ALT = ("A grid with a times sign in the top left corner, the numbers 1 to 10 along the top and down the left side, "
+       "and in each cell the product of its row and column. The rows and columns of 2, 5 and 10 are dark. A thick "
+       "outline runs down the diagonal: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.")
+
+
+@figure("s3-trn-square", size=(WIDE, 3.4), alt=ALT)
 def square(c):
     kid(c, "small")
     dark = other = 0

@@ -76,7 +76,7 @@ Trên một trường hữu hạn $\mathbb{F}_q$ có $q$ phần tử ta có th�
 $$ \sum_{s = 0}^{r} \ \prod_{i = 0}^{s - 1} \frac{(q^m - q^i)(q^n - q^i)}{q^s - q^i} . $$ {#eq:vdim-rank-count}
 Với các ma trận $2 \times 3$ có hạng nhiều nhất là $1$ ta được
 $$ 1 + \frac{(q^2 - 1)(q^3 - 1)}{q - 1} = q^4 + q^3 - q . $$
-Số này là $22$ với $q = 2$ và $105$ với $q = 3$. Số hạng cao nhất $q^4$ phù hợp với $\dim M_1 = 4$ từ @prop:vdim-determinantal.
+Số này là $22$ với $q = 2$ và $105$ với $q = 3$. Hạng tử cao nhất $q^4$ phù hợp với $\dim M_1 = 4$ từ @prop:vdim-determinantal.
 :::
 
 ::: algorithm alg:vdim-rank-count (Số các ma trận có hạng nhiều nhất là r)

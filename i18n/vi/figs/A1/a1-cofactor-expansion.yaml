@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/A1/a1-cofactor-expansion.py in Vietnamese.
+alt:
+  a1-cofactor-expansion: 'Ba bản của ma trận. Mỗi bản tô màu hàng 1 và một cột, lần lượt cột 1, 2 và 3, phần tử ở chỗ giao nhau tô đậm hơn. Bên dưới: (a) +2 nhân âm 2, (b) trừ 1 nhân âm 5, (c) +3 nhân âm 20.'

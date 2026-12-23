@@ -11,7 +11,10 @@ from s2money import money_row
 PURSE = (50, 20, 10, 5, 2, 2)
 
 
-@figure("s2-mile-money", size=(FULL, 1.1))
+ALT = ("A row of money from the biggest to the smallest: a 50 note, a 20 note, and the coins 10, 5, 2 and 2.")
+
+
+@figure("s2-mile-money", size=(FULL, 1.1), alt=ALT)
 def money(c):
     kid(c)
     check("purse", sum(PURSE), 89)

@@ -16,16 +16,16 @@ Một số phức $\alpha$ là một **số nguyên đại số** nếu $f(\alph
 
 Mỗi số nguyên $m$ là một số nguyên đại số, là nghiệm của $x - m$. Mỗi căn của đơn vị $\varepsilon$ với $\varepsilon^n = 1$ là một số nguyên đại số, là nghiệm của $x^n - 1$. Tỉ lệ vàng $\varphi = \frac{1 + \sqrt 5}{2}$ là một số nguyên đại số, là nghiệm của $x^2 - x - 1$. Mỗi số nguyên đại số là một [[algebraic-number|số đại số]], nhưng không phải mỗi số đại số đều là số nguyên đại số.
 
-Với $\alpha \in \mathbb{C}$, gọi $\mathbb{Z}[\alpha]$ là tập các số $f(\alpha)$ với $f \in \mathbb{Z}[x]$. Nó là vành con nhỏ nhất của $\mathbb{C}$ chứa $\alpha$. Vì $\omega^2 = -1 - \omega$, mỗi lũy thừa của $\omega$ có dạng $a + b\omega$ với $a, b \in \mathbb{Z}$. Vậy $\mathbb{Z}[\omega]$ là tập các số này, một lưới trong mặt phẳng (@fig:bpq-lattice). Tích của hai điểm lưới lại là một điểm lưới. Chẳng hạn,
+Với $\alpha \in \mathbb{C}$, gọi $\mathbb{Z}[\alpha]$ là tập các số $f(\alpha)$ với $f \in \mathbb{Z}[x]$. Nó là vành con nhỏ nhất của $\mathbb{C}$ chứa $\alpha$. Vì $\omega^2 = -1 - \omega$, mỗi lũy thừa của $\omega$ có dạng $a + b\omega$ với $a, b \in \mathbb{Z}$. Vậy $\mathbb{Z}[\omega]$ là tập các số này, một dàn trong mặt phẳng (@fig:bpq-lattice). Tích của hai điểm dàn lại là một điểm dàn. Chẳng hạn,
 $$ (2 + \omega)(1 - \omega) = 2 - \omega - \omega^2 = 3 . $$
 
 ::: figure fig:bpq-lattice {fig=a8-bpq-lattice width=0.8}
-Vành $\mathbb{Z}[\omega]$, với $\omega = e^{2\pi i/3}$, được xem như lưới các điểm $a + b\omega$ với $a, b \in \mathbb{Z}$. Hai điểm $2 + \omega$ và $1 - \omega$ có tích bằng $3$. Như một $\mathbb{Z}$-môđun, vành này có cơ sở $1, \omega$.
+Vành $\mathbb{Z}[\omega]$, với $\omega = e^{2\pi i/3}$, được xem như dàn các điểm $a + b\omega$ với $a, b \in \mathbb{Z}$. Hai điểm $2 + \omega$ và $1 - \omega$ có tích bằng $3$. Như một $\mathbb{Z}$-môđun, vành này có cơ sở $1, \omega$.
 :::
 
 ## Một phép thử bằng môđun
 
-Lưới $\mathbb{Z}[\omega]$ được sinh như một $\mathbb{Z}$-môđun bởi hai số $1$ và $\omega$. Tính hữu hạn sinh như vậy là phép thử cho số nguyên đại số. Với $\frac12$ phép thử thất bại, vì các lũy thừa $2^{-k}$ có mẫu số ngày càng lớn.
+Dàn $\mathbb{Z}[\omega]$ được sinh như một $\mathbb{Z}$-môđun bởi hai số $1$ và $\omega$. Tính hữu hạn sinh như vậy là phép thử cho số nguyên đại số. Với $\frac12$ phép thử thất bại, vì các lũy thừa $2^{-k}$ có mẫu số ngày càng lớn.
 
 ::: proposition prop:bpq-module-criterion (Phép thử bằng môđun)
 Với $\alpha \in \mathbb{C}$, các khẳng định sau là tương đương.
@@ -40,7 +40,7 @@ Với $\alpha \in \mathbb{C}$, các khẳng định sau là tương đương.
 
 (2) kéo theo (3). Lấy $M = \mathbb{Z}[\alpha]$.
 
-(3) kéo theo (2). Cho $m_1, \dots, m_r$ sinh ra $M$, và cho $\pi: \mathbb{Z}^r \to M$ đưa $(c_i)$ tới $\sum_i c_im_i$. Vì $1 \in M$ và $\alpha M \subseteq M$, mọi lũy thừa của $\alpha$ nằm trong $M$, nên $\mathbb{Z}[\alpha] \subseteq M$. Tạo ảnh ngược $N = \pi^{-1}(\mathbb{Z}[\alpha])$ là một môđun con của $\mathbb{Z}^r$. Nó tự do với hạng hữu hạn theo A4, @thm:snf-submodule-free, vì $\mathbb{Z}$ là một miền iđêan chính. Ảnh của một cơ sở của $N$ sinh ra $\pi(N) = \mathbb{Z}[\alpha]$.
+(3) kéo theo (2). Cho $m_1, \dots, m_r$ sinh ra $M$, và cho $\pi: \mathbb{Z}^r \to M$ đưa $(c_i)$ tới $\sum_i c_im_i$. Vì $1 \in M$ và $\alpha M \subseteq M$, mọi lũy thừa của $\alpha$ nằm trong $M$, nên $\mathbb{Z}[\alpha] \subseteq M$. Nghịch ảnh ngược $N = \pi^{-1}(\mathbb{Z}[\alpha])$ là một môđun con của $\mathbb{Z}^r$. Nó tự do với hạng hữu hạn theo A4, @thm:snf-submodule-free, vì $\mathbb{Z}$ là một miền iđêan chính. Ảnh của một cơ sở của $N$ sinh ra $\pi(N) = \mathbb{Z}[\alpha]$.
 
 (2) kéo theo (1). Cho $f_1(\alpha), \dots, f_s(\alpha)$ sinh ra $\mathbb{Z}[\alpha]$, với $f_i \in \mathbb{Z}[x]$, và cho $K$ lớn hơn bậc của mỗi $f_i$. Khi đó $\alpha^K = \sum_i c_if_i(\alpha)$ với các số nguyên $c_i$. Vậy $\alpha$ là một nghiệm của $x^K - \sum_i c_if_i$, một đa thức monic với hệ số nguyên.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.49pt" height="133.98pt" viewBox="0 0 346.49 133.98">
 <!-- figure s8-pzr-square from figs/S8/s8-pzr-squares.py, function solved; fig:pzr-square -->
-<metadata id="m3-figure">{"name": "s8-pzr-square", "source": "figs/S8/s8-pzr-squares.py", "function": "solved", "labels": ["fig:pzr-square"], "sha256": "19f66d91df9b80d1a04c4e96e9fcef3f311612e71acf78134f9281678ca3a2e4"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-square", "source": "figs/S8/s8-pzr-squares.py", "function": "solved", "labels": ["fig:pzr-square"], "sha256": "c2cdce4b15b76dd0c3cb6bc133ac4d943e3a96730139689cc44f49d8b20b2605", "alt": "(a) Một hình vuông 3 nhân 3 với các hàng 4 9 2, 3 5 7 và 8 1 6, và các mũi tên ghi 15 chỉ ra từ mỗi hàng, mỗi cột và mỗi đường chéo, tổng cộng 8 mũi tên. (b) Cùng hình vuông đó, số 5 màu xám ở giữa, và các cặp cùng màu 4 và 6, 9 và 1, 2 và 8, 3 và 7. Bảng chú thích cho thấy mỗi cặp có tổng bằng 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

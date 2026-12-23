@@ -222,6 +222,8 @@ symbols:
         meaning: the l-th elimination ideal of I, its elements without x_1, ..., x_l
       - scope: N11/02-sobolev-embeddings
         meaning: the Riesz potential of order 1 of f
+      - scope: T5/09-witt-vectors
+        meaning: the polynomial over Z for the n-th component of the negative of a Witt vector, as I_n
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -280,6 +282,8 @@ symbols:
         meaning: 'the Hilbert polynomial of a closed subscheme Z of a projective space, as P_Z'
       - scope: N16/04-mixing
         meaning: 'the part of a stochastic matrix P with the rows and columns in a set S of states, as P_S'
+      - scope: T5/09-witt-vectors
+        meaning: the polynomial over Z for the n-th component of a product of Witt vectors, as P_n
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -872,6 +876,8 @@ symbols:
         meaning: 'the part of a cubic form with degree 1 in x, y and degree 2 in z, w, for two skew lines'
       - scope: T3/06-zero-free-regions
         meaning: 'the radius of the disc in the local formula'
+      - scope: T5/09-witt-vectors
+        meaning: the ring of the sequences of p-th roots in the valuation ring of C_p
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1868,6 +1874,8 @@ symbols:
         meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
       - scope: T5/04-complete-dvrs
         meaning: the Teichmüller representative of an element a of the residue field of a complete field
+      - scope: T5/09-witt-vectors
+        meaning: the Witt vector with the components a, 0, 0, ... for an element a of a ring
   - latex: 'A/{\sim}'
     meaning: the quotient set of a set by an equivalence relation
     concept: quotient-set
@@ -2710,6 +2718,8 @@ symbols:
         meaning: 'a canonical divisor K_X of a smooth scheme over a field'
       - scope: T5/02-completions
         meaning: the completion of a field K at a place v, as K_v
+      - scope: T5/06-unramified-ramified
+        meaning: the unramified extension of degree n of a local field K, as K_n
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3313,6 +3323,10 @@ symbols:
         meaning: the degree of the Hilbert-Samuel polynomial of a module M
       - scope: G7/10-grassmannians
         meaning: 'the dimension of the Schubert cell C_I, the number of the pairs (i, j) with i in I, j not in I and i < j, as d(I)'
+      - scope: T5/06-unramified-ramified
+        meaning: the valuation of the discriminant of an Eisenstein polynomial of a uniformizer of L, for a totally ramified extension L, as d(L)
+      - scope: T5/08-different-discriminant
+        meaning: the exponent of the different of a finite separable extension L/K, as d(L/K)
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4046,6 +4060,8 @@ symbols:
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
       - scope: N11/02-sobolev-embeddings
         meaning: the best constant in the Sobolev inequality for p = 2
+      - scope: T5/09-witt-vectors
+        meaning: the polynomial over Z for the n-th component of a sum of Witt vectors
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -4565,6 +4581,8 @@ symbols:
         meaning: the theta function of an even or an odd character, as \theta(t, \chi)
       - scope: T3/06-zero-free-regions
         meaning: 'the width of a strip with a bound for zeta'
+      - scope: T5/09-witt-vectors
+        meaning: Fontaine's map from W(R) to the valuation ring of C_p
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -4894,6 +4912,8 @@ symbols:
         meaning: the van der Waerden number for r colors and k terms
       - scope: T3/07-explicit-formula
         meaning: the Mellin transform of a weight w
+      - scope: T5/09-witt-vectors
+        meaning: the ring of Witt vectors over a ring A, as W(A)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -5480,6 +5500,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: A8/07-burnside-paqb
         meaning: the irreducible character of a Frobenius group made from a character psi of the complement, as \theta_\psi
+      - scope: T5/07-ramification-groups
+        meaning: the homomorphism of G_i/G_{i+1} given by sigma -> sigma(Pi)/Pi, as \theta_i
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -5605,6 +5627,8 @@ symbols:
         meaning: the parameter of the exponential martingale
       - scope: G8/05-jacobi-fields
         meaning: the volume density det A in geodesic polar coordinates
+      - scope: T5/09-witt-vectors
+        meaning: Fontaine's map from W(R) to the valuation ring of C_p
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5642,6 +5666,8 @@ symbols:
         meaning: the Wigner distribution of f, as W_f(x, \xi)
       - scope: C6/07-wavelets
         meaning: the details between V_j and V_{j+1}, as W_j
+      - scope: T5/09-witt-vectors
+        meaning: the ring of truncated Witt vectors of length n over a ring A, as W_n(A)
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -7891,6 +7917,8 @@ symbols:
         meaning: the reflection s_alpha of a Euclidean space in the hyperplane orthogonal to a root alpha
       - scope: A9/08-weyl-group
         meaning: the simple reflection s_i of the simple root alpha_i, or the reflection s_alpha of a root alpha
+      - scope: T5/08-different-discriminant
+        meaning: the exponent of the prime p in the discriminant of a number field E, as s_p
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -8896,6 +8924,8 @@ symbols:
         meaning: 'an additive functor'
       - scope: N11/10-krylov-safonov
         meaning: a function of a symmetric matrix, the left side of a fully nonlinear equation
+      - scope: T5/09-witt-vectors
+        meaning: the Frobenius of Witt vectors, which shifts the ghost components by one place to the left
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -9249,6 +9279,8 @@ symbols:
         meaning: 'the upper random level of a Skorokhod embedding'
       - scope: N12/02-self-adjointness
         meaning: the Cayley transform (A - i)(A + i)^(-1) of a symmetric operator A
+      - scope: T5/09-witt-vectors
+        meaning: the Verschiebung of Witt vectors, the shift of the components by one place to the right
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -9497,6 +9529,8 @@ symbols:
         meaning: the size of the right side f - div F on the ball of radius R, free of scale
       - scope: G13/05-properties-of-morphisms
         meaning: the number of closed points of degree d over a finite field, as N_d
+      - scope: T5/07-ramification-groups
+        meaning: the norm on the level m of the units, from U_L^(psi(m))/U_L^(psi(m)+1) to U_K^(m)/U_K^(m+1), as N_m
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -12979,6 +13013,9 @@ symbols:
     meaning: the operator L without its last term cu, as L_0
     concept: nondivergence-form-operator
     volume: N11
+    local:
+      - scope: T5/06-unramified-ramified
+        meaning: the largest unramified extension of K in L
   - latex: '\Sigma_\lambda'
     meaning: the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda
     concept: moving-planes-method
@@ -13549,6 +13586,9 @@ symbols:
     meaning: 'the length of the levels of tower n of Chacon''s map'
     concept: chacon-map
     volume: N16
+    local:
+      - scope: T5/09-witt-vectors
+        meaning: the n-th Witt polynomial, and the n-th ghost component of a Witt vector
   # T3 Chapter 8 Siegel's theorem and the Siegel-Walfisz theorem
   - latex: 'b(.)'
     meaning: the coefficients of a product of four L-functions, as b(n)
@@ -13590,6 +13630,42 @@ symbols:
   - latex: 'j(.)'
     meaning: 'the density of a left Haar measure in coordinates of the first kind, as j(X)'
     volume: G12
+  # T5 Local Fields, Chapter 6
+  - latex: 'K^{ur}'
+    meaning: the maximal unramified extension of K
+    concept: maximal-unramified-extension
+    volume: T5
+  # T5 Local Fields, Chapter 7
+  - latex: 'i_G(.)'
+    meaning: the smallest valuation of sigma(y) - y for y in the valuation ring of L, as i_G(sigma)
+    volume: T5
+  - latex: 'G_u'
+    meaning: the ramification group with the number u in the lower numbering
+    concept: ramification-group
+    volume: T5
+  - latex: 'G^v'
+    meaning: the ramification group with the number v in the upper numbering
+    concept: upper-numbering
+    volume: T5
+  - latex: '\varphi_{L/K}'
+    meaning: the Herbrand function of a finite Galois extension L/K
+    concept: herbrand-function
+    volume: T5
+  - latex: '\psi_{L/K}'
+    meaning: the inverse of the Herbrand function of L/K
+    concept: herbrand-function
+    volume: T5
+  # T5 Local Fields, Chapter 8
+  - latex: '\mathfrak{d}_{L/K}'
+    meaning: the discriminant of a finite separable extension L/K, an ideal of O_K
+    concept: discriminant-extension
+    volume: T5
+  - latex: '\wp'
+    meaning: the map y -> F(y) - y on Witt vectors over a ring of characteristic p; for the length 1 it is y -> y^p - y
+    volume: T5
+  - latex: 'K^\flat'
+    meaning: the tilt of a perfectoid field K
+    volume: T5
   # G13 Schemes, Chapter 12
   - latex: '\operatorname{Gr}(r, n)'
     meaning: the Grassmannian scheme over the integers, whose points over T are the submodules of \mathcal{O}_T^n that are locally direct summands of rank r

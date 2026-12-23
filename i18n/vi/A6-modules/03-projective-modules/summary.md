@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Ánh xạ đi ra từ một môđun tự do nâng được qua mọi toàn ánh (@lem:proj-free-lift), và mọi môđun đều là thương của một môđun tự do, với một biểu diễn $R^{(I)} \to R^{(J)} \to M \to 0$ (@eq:proj-presentation).
+- Ánh xạ đi ra từ một môđun tự do nâng được qua mọi toàn ánh (@lem:proj-free-lift), và mọi môđun đều là thương của một môđun tự do, với một trình bày $R^{(I)} \to R^{(J)} \to M \to 0$ (@eq:proj-presentation).
 - Một môđun là xạ ảnh khi các ánh xạ đi ra từ nó nâng được qua các toàn ánh (@def:proj-projective). Điều này xảy ra khi và chỉ khi mọi toàn ánh tới nó đều chẻ ra, khi và chỉ khi nó là một hạng tử trực tiếp của một môđun tự do, và khi và chỉ khi nó là ảnh của một tự đồng cấu lũy đẳng của một môđun tự do (@thm:proj-equivalent). Tổng trực tiếp và hạng tử trực tiếp của các môđun xạ ảnh là xạ ảnh (@prop:proj-direct-sum), còn môđun con và thương thì không nhất thiết (@pit:proj-sub-quotient).
 - Một phần tử lũy đẳng $e$ của $R$ cho $R = Re \oplus R(1 - e)$ (@eq:proj-ring-split). Vì vậy $\mathbb{Z}/2$ và $\mathbb{Z}/3$ là xạ ảnh và không tự do trên $\mathbb{Z}/6$ (@prop:proj-crt-summands), và không gian cột $k^n$ là xạ ảnh và không tự do trên $M_n(k)$ (@prop:proj-columns). Trên một miền iđêan chính, mọi môđun xạ ảnh hữu hạn sinh đều tự do (@thm:proj-pid-free).
 - Iđêan $I = (2, 1 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ là xạ ảnh và không tự do, và $I \oplus I \cong R^2$ qua một ma trận lũy đẳng tường minh cỡ $2 \times 2$ (@thm:proj-ideal-not-free, @eq:proj-ideal-idempotent). Định lý Steinitz mô tả mọi môđun như vậy trên vành các số nguyên của một trường số (@thm:proj-steinitz).

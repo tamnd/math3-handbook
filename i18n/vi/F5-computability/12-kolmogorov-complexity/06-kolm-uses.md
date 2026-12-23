@@ -37,10 +37,10 @@ Với một xâu $x$ độ dài $n$, đặt $w_x = x \, 0^{2n} \, x^R$, trong đ
 
 Vậy $x$ là xâu duy nhất độ dài $n$ có $S_b(x) = S$, với $S = S_b(x)$. Một máy $M_1$ biết $M$ có thể đọc $\hat{n}$, $\hat{b}$ và các mã $k$ bit của các trạng thái của $S$. Nó chạy $M$ trên $w_y$ với mọi $y$ độ dài $n$ và in ra $y$ có $S_b(y) = S$. Với $c_1$ là hằng số của @thm:kolm-invariance cho $M_1$,
 $$ C(x) \le 2 \log_2(n + 1) + 2 \log_2(3n + 1) + 2 + k |S_b(x)| + c_1 . $$
-Giờ lấy $x$ không nén được, và $b$ trong $n, \dots, 3n$ với $S_b(x)$ ngắn nhất. Lần chạy trên $w_x$ đi qua mỗi biên trong $2n + 1$ biên này ít nhất $|S_b(x)|$ lần. Với $C(x) \ge n$ và $c = c_1 + 2$, ta được chặn cần tìm.
+Giờ lấy $x$ không nén được, và $b$ trong $n, \dots, 3n$ với $S_b(x)$ ngắn nhất. Lần chạy trên $w_x$ đi qua mỗi biên trong $2n + 1$ biên này ít nhất $|S_b(x)|$ lần. Với $C(x) \ge n$ và $c = c_1 + 2$, ta được cận cần tìm.
 :::
 
-Chặn này có cỡ $n^2$, giống thời gian chạy của Pal, nên Pal là tối ưu trên một băng, sai khác một hằng số nhân. @fig:kolm-crossing cho thấy các dãy lần qua của Pal trên $w_{011}$.
+Cận này có cỡ $n^2$, giống thời gian chạy của Pal, nên Pal là tối ưu trên một băng, sai khác một hằng số nhân. @fig:kolm-crossing cho thấy các dãy lần qua của Pal trên $w_{011}$.
 
 ::: figure fig:kolm-crossing {fig=f5-kolm-crossing width=1.0}
 Bên trái: lần chạy của Pal trên $w_{011} = 011000000110$, mỗi hàng ứng với một trong $92$ bước của nó, cùng đường đi của đầu đọc. Bên phải: độ dài của dãy lần qua tại mỗi biên $0, \dots, 12$, lấy từ `Crossings`. Biên giữa $6$ bị đi qua $15$ lần, và dãy ngắn nhất trong vùng từ $3$ tới $9$ có $7$ trạng thái.
@@ -50,10 +50,10 @@ Bên trái: lần chạy của Pal trên $w_{011} = 011000000110$, mỗi hàng �
 
 Nếu một bộ giải nén biến các byte $z$ thành $x$ thì $C(x) \le 8 |z| + c$, trong đó $c$ phụ thuộc vào bộ giải nén và vào $U$. Với các xâu độ dài $8192$, `compress/flate` cho $14$ byte với mẫu lặp, và $1034$ byte với mỗi loại còn lại, các chữ số của $\pi$ và các lần tung đồng xu. Với hầu hết các xâu, con số này gần với $C$, theo @thm:kolm-incompressible. Với $\pi$ thì nó còn rất xa: máy $p \mapsto \mathrm{PiBits}(\mathrm{num}(p))$ cho $C \le \log_2(n + 1) + c$ với $n$ bit đầu tiên. Một bộ nén chỉ tìm được những mẫu đã được cài sẵn vào nó.
 
-Chương 13 biến bài toán dừng thành một câu hỏi về các phương trình đa thức. Chương 14 đo các phép tính bằng thời gian của chúng, và chặn cho các xâu đối xứng chỉ ra ở đó rằng một băng có thể làm chi phí tăng lên bình phương. Lý thuyết về các dãy ngẫu nhiên bắt đầu từ $K$ và $\Omega$ là chủ đề của F21.
+Chương 13 biến bài toán dừng thành một câu hỏi về các phương trình đa thức. Chương 14 đo các phép tính bằng thời gian của chúng, và cận cho các xâu đối xứng chỉ ra ở đó rằng một băng có thể làm chi phí tăng lên bình phương. Lý thuyết về các dãy ngẫu nhiên bắt đầu từ $K$ và $\Omega$ là chủ đề của F21.
 
 ::: check chk:kolm-uses
 1. Trong chứng minh của @prop:kolm-primes, vì sao chỉ cần các số mũ $e_i$ ngắn là đủ?
 2. Trong chứng minh của @thm:kolm-palindromes, vì sao $b$ phải nằm giữa $n$ và $3n$?
-3. Một bộ nén có bao giờ chứng minh được một chặn dưới cho $C(x)$ không?
+3. Một bộ nén có bao giờ chứng minh được một cận dưới cho $C(x)$ không?
 :::

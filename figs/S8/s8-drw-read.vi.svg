@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.73pt" height="189.4pt" viewBox="0 0 311.73 189.4">
 <!-- figure s8-drw-read from figs/S8/s8-drw-reading.py, function read; fig:drw-read -->
-<metadata id="m3-figure">{"name": "s8-drw-read", "source": "figs/S8/s8-drw-reading.py", "function": "read", "labels": ["fig:drw-read"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-read", "source": "figs/S8/s8-drw-reading.py", "function": "read", "labels": ["fig:drw-read"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "Một đồ thị đường thẳng, trục ngang là km từ 0 đến 8, trục đứng là giá cước từ 0 đến 20. Các chấm trên đường thẳng đi từ (0, 3) đến (8, 19), mỗi km cao thêm 2. Một đường dẫn liền đi từ 6 km lên đến đường thẳng rồi sang 15. Một đường dẫn đứt đi từ 11 sang đến đường thẳng rồi xuống 4 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

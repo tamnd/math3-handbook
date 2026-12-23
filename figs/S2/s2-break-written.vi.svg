@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.22pt" height="133.41pt" viewBox="0 0 313.22 133.41">
 <!-- figure s2-break-written from figs/S2/s2-break-written.py, function written; fig:break-written -->
-<metadata id="m3-figure">{"name": "s2-break-written", "source": "figs/S2/s2-break-written.py", "function": "written", "labels": ["fig:break-written"], "sha256": "c1f371553c8f24d725adef037b8de440e524486db6f2da9a9429c58377451b32"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-written", "source": "figs/S2/s2-break-written.py", "function": "written", "labels": ["fig:break-written"], "sha256": "73fabf9688a2e87e934884999de71b41ead8c37fd50c4da701adbfd7fa6d054c", "alt": "(a) Một bảng giá trị theo hàng có các cột trăm, chục và đơn vị: cột trăm để trống, cột chục có 4 thanh, cột đơn vị có 12 khối nhỏ, trong đó 10 khối màu trắng; bên dưới ghi 4 và 12. (b) 52 trừ 17 theo cột, số 5 bị gạch thành 4, số 2 bị gạch thành 12, dưới gạch ngang là 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

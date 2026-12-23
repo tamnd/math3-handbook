@@ -10,7 +10,11 @@ from s2kit import check, line_with_ticks
 SCALE = 0.042
 
 
-@figure("s2-est-near", size=(FULL * 0.9, 1.4))
+ALT = ("A number line from 800 to beyond 900, with a tick at each ten and the numbers 800, 850 and 900. A dark dot "
+       "at 825 has its number below the line; coloured dots at 830 and at 900 have their numbers above.")
+
+
+@figure("s2-est-near", size=(FULL * 0.9, 1.4), alt=ALT)
 def near(c):
     kid(c)
     X = line_with_ticks(c, 800, 910, SCALE, 10, every=5, arrows="", labels=False)

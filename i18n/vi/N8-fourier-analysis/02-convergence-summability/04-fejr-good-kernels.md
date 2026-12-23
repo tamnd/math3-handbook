@@ -25,7 +25,7 @@ N5, Mục 8.3 đã gặp một họ như vậy, các nhân Poisson $P_r$ (@prop:
 Với một hàm $f$ trên đường tròn và một số thực $t$, viết $\tau_t f(\theta) = f(\theta - t)$, và $\lVert g \rVert_p = \big( \frac{1}{2\pi} \int_{-\pi}^{\pi} |g|^p \big)^{1/p}$.
 
 ::: theorem thm:fejr-good-kernel (Tích chập với nhân tốt) {lean="none: Mathlib has no good kernels on the circle and no convolution on the circle"}
-Cho $(K_n)$ là các nhân tốt, với chặn $A$ của tính chất 2.
+Cho $(K_n)$ là các nhân tốt, với cận $A$ của tính chất 2.
 
 1. Nếu $f$ bị chặn và khả tích, và liên tục tại $\theta$, thì $K_n * f(\theta) \to f(\theta)$.
 2. Nếu $f$ liên tục trên đường tròn thì $K_n * f \to f$ đều.
@@ -39,7 +39,7 @@ $$ K_n * f(\theta) - f(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} K_n(t) \big( f
 
 Phần 1. Cho $\varepsilon > 0$, và chọn $\delta \in (0, \pi)$ sao cho $|f(\theta - t) - f(\theta)| < \varepsilon$ với $|t| < \delta$. Tách @eq:fejr-good-difference tại $|t| = \delta$. Phần bên trong không vượt quá $\varepsilon A$ theo tính chất 2, và phần bên ngoài không vượt quá $\frac{2 \lVert f \rVert_\infty}{2\pi} \int_{\delta \le |t| \le \pi} |K_n|$, đại lượng dần tới $0$ theo tính chất 3. Vậy $\limsup_n |K_n * f(\theta) - f(\theta)| \le \varepsilon A$ với mọi $\varepsilon > 0$.
 
-Phần 2. Một hàm $f$ liên tục trên đường tròn thì liên tục đều, nên một $\delta$ dùng được cho mọi $\theta$ trong phần 1, và chặn không phụ thuộc vào $\theta$.
+Phần 2. Một hàm $f$ liên tục trên đường tròn thì liên tục đều, nên một $\delta$ dùng được cho mọi $\theta$ trong phần 1, và cận không phụ thuộc vào $\theta$.
 
 Phần 3. Đặt $\omega(t) = \lVert \tau_t f - f \rVert_p^p$. Với $F$ là tích của hàm tuần hoàn $f$ với hàm chỉ tiêu của $[-2\pi, 2\pi]$, ta có $\omega(t) \le \frac{1}{2\pi} \int_{\mathbb{R}} |F(x - t) - F(x)|^p \, dx$ với $|t| \le \pi$, nên $\omega(t) \to 0$ khi $t \to 0$ theo @prop:lsp-translation. Ngoài ra $\omega(t) \le 2^p \lVert f \rVert_p^p$.
 

@@ -51,7 +51,7 @@ $$ \lambda_k = \frac14 + \Big( \frac{k\pi}{\ln 2} \Big)^2 , \qquad y_k(t) = \sqr
 Bốn trị riêng đầu tiên là $20.79$, $82.42$, $185.13$ và $328.93$. Các không điểm của $y_k$ bên trong $(0, 1)$ là các điểm với $\ln(1 + t) = \frac{j}{k} \ln 2$, tức là $t = 2^{j/k} - 1$ với $j = 1, \dots, k - 1$.
 :::
 
-@fig:strm-opening cho thấy bốn mode. Mật độ giảm từ $1$ ở đầu trái xuống $\frac14$ ở đầu phải, và các không điểm của các mode nằm bên trái các không điểm $\frac{j}{k}$ của $\sin k\pi t$. Các trị riêng nằm giữa các trị riêng của các sợi dây đều với mật độ $1$ và $\frac14$: $k^2 \pi^2 < \lambda_k < 4 k^2 \pi^2$. @sec:strm-rayleigh giải thích vì sao các chặn kiểu này đúng với mọi mật độ nằm giữa $\frac14$ và $1$.
+@fig:strm-opening cho thấy bốn mode. Mật độ giảm từ $1$ ở đầu trái xuống $\frac14$ ở đầu phải, và các không điểm của các mode nằm bên trái các không điểm $\frac{j}{k}$ của $\sin k\pi t$. Các trị riêng nằm giữa các trị riêng của các sợi dây đều với mật độ $1$ và $\frac14$: $k^2 \pi^2 < \lambda_k < 4 k^2 \pi^2$. @sec:strm-rayleigh giải thích vì sao các cận kiểu này đúng với mọi mật độ nằm giữa $\frac14$ và $1$.
 
 Ví dụ này có ba đặc điểm mà chương chứng minh trong trường hợp tổng quát. Các trị riêng là số thực và tạo thành một dãy tăng dần tới vô cùng. Hàm riêng thứ $k$ có $k - 1$ không điểm bên trong khoảng. Và $\lambda_k$ tăng như $k^2$: ở đây $\lambda_k / k^2 \to \pi^2 / (\ln 2)^2$, trong đó $\ln 2 = \int_0^1 \sqrt{w / p} \, dt$.
 

@@ -2,3 +2,5 @@
 '(a)~199 and one more': '(a)~199 thêm một'
 '(b)~ten ones make a ten': '(b)~10 đơn vị thành 1 chục'
 '(c)~ten tens make a hundred': '(c)~10 chục thành 1 trăm'
+alt:
+  s2-count-199-to-200: 'Ba nhóm khối đặt cạnh nhau. (a) 199 thêm một: 1 tấm, 9 thanh và 10 khối nhỏ, khối cuối màu trắng. (b) 10 đơn vị thành 1 chục: 1 tấm và 10 thanh, thanh cuối màu trắng. (c) 10 chục thành 1 trăm: 2 tấm, tấm thứ hai màu trắng.'

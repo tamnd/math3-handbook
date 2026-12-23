@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.73pt" height="96.25pt" viewBox="0 0 377.73 96.25">
 <!-- figure a1-perspective from figs/A1/a1-perspective.py, function perspective_fig; fig:perspective -->
-<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "d67620a23b857647ec7d023d690ae1f166a6a83d3e60ca97a722658ebfb3fc9e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-perspective", "source": "figs/A1/a1-perspective.py", "function": "perspective_fig", "labels": ["fig:perspective"], "sha256": "55b572bfb9bec7124c03ecb71ae272ef1bf03608543b12da1cac75bf7bc1e76d", "alt": "(a) Mắt ở đầu trái trục âm z, màn hình là đường d, và hai thanh cao bằng nhau tại 2 và 4; các tia từ mắt tới đỉnh hai thanh cắt màn hình tại các chấm 0.6 và 0.3. (b) Các đường của sàn nhà hội tụ về một chấm ghi điểm tụ trên đường chân trời nét đứt, các đường ngang dồn sát lại về phía đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

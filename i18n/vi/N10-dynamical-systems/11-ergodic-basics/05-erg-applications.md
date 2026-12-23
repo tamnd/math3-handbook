@@ -73,7 +73,7 @@ Còn lại là kẹp một hàm $\varphi \in C(\mathbb{S})$ cho trước giữa 
 
 Cho $M_j^+$ và $M_j^-$ là giá trị lớn nhất và giá trị nhỏ nhất của $\varphi$ trên $I_j$. Khi đó $M_j^+ - M_j^- < \varepsilon$, trừ ít hơn $1/\delta$ giá trị của $j$, ở đó hiệu này không quá $2\|\varphi\|$. Lấy $\psi^+$ tuyến tính từng khúc, bằng $M_j^+$ trên $[s_j + \eta, s_{j+1} - \eta]$ và bằng $\max(M_{j-1}^+, M_j^+)$ tại $s_j$, với $\eta > 0$ đủ nhỏ để $\int_0^1 \psi^+ \, dt \le \frac1m \sum_j M_j^+ + \frac\varepsilon2$. Khi đó $\psi^+ \ge M_j^+$ trên $[s_j, s_{j+1}]$, nên $\psi^+ \circ h \ge \varphi$ trên mỗi $I_j$, tức là ở mọi nơi. Dựng $\psi^-$ tương tự từ các $M_j^-$, sao cho $\psi^- \circ h \le \varphi$. Theo tính dương của $J$,
 $$ \int_0^1 \psi^- \, dt \le J(\varphi) \le \int_0^1 \psi^+ \, dt , \qquad \int_0^1 (\psi^+ - \psi^-) \, dt \le \varepsilon + \frac{2\|\varphi\|}{m \delta} + \varepsilon . $$
-Với $m$ lớn, vế phải nhỏ hơn $3\varepsilon$. Các chặn không phụ thuộc vào $J$, nên $J(\varphi)$ được xác định duy nhất.
+Với $m$ lớn, vế phải nhỏ hơn $3\varepsilon$. Các cận không phụ thuộc vào $J$, nên $J(\varphi)$ được xác định duy nhất.
 :::
 
 Với chính phép quay, mọi quỹ đạo ghé thăm một cung $[a, b)$ với tần suất $b - a$, theo @sec:erg-weyl, và độ lệch chặn sai số. Với $\alpha$ vàng, $x = 0$ và $N = 10^5$, $N D_N^* = 2.6133$, nên cung nhận được phần $10^5 (b - a)$ của nó với sai số không quá $5.23$ điểm.

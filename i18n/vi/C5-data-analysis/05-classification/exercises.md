@@ -27,7 +27,7 @@ Cho việc gọi một điểm của lớp $k$ là lớp $l$ tốn $C_{kl} \ge 0
 :::
 
 ::: exercise exr:clf-concave {level=2}
-Hãy chứng minh chiều ngược lại trong @prop:clf-concave: nếu $X$ không có hạng cột đầy đủ thì $\ell$ không lõm chặt. Khi đó các điểm cực đại trông như thế nào, nếu có?
+Hãy chứng minh chiều ngược lại trong @prop:clf-concave: nếu $X$ không có hạng cột đầy đủ thì $\ell$ không lõm ngặt. Khi đó các điểm cực đại trông như thế nào, nếu có?
 :::
 
 ::: exercise exr:clf-softmax-hessian {level=2}

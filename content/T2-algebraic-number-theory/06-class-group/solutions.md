@@ -171,11 +171,11 @@ So the norm is $-69/-3 = 23$.
 The program is `Group` in @alg:fcls-class-group, called with a search size that doubles until the group is finite and has the order that `Classes` gives. There are $243$ fields, $122$ imaginary ones (with $d = -1$) and $121$ real ones. All groups are cyclic except in the following $37$ cases.
 
 | Group | $d$ |
-| --- | --- |
-| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195, -190, -177, -133, -130, -102, -93, -85, -78, -70, -57, -42, -33, -30, -21, 130, 170, 195$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154, -145, -141, -138, -114, -77, -69, -66, -65$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186, -182, -174, -170, -129, -110$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185, -161$ |
+| --- | --------- |
+| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195$, $-190$, $-177$, $-133$, $-130$, $-102$, $-93$, $-85$, $-78$, $-70$, $-57$, $-42$, $-33$, $-30$, $-21$, $130$, $170$, $195$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154$, $-145$, $-141$, $-138$, $-114$, $-77$, $-69$, $-66$, $-65$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186$, $-182$, $-174$, $-170$, $-129$, $-110$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185$, $-161$ |
 | $\mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/2$ | $-165, -105$ |
 
 The orders are checked with the reduced forms of Chapter 8, in the function `ClassNumber` of the package `quadratic`. The two programs share no code, and they agree for all $243$ fields. The test `TestTable` of the package `classgroup` repeats this.

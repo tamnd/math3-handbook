@@ -30,7 +30,12 @@ def right_mark(c, at, d1, d2, size=0.2):
     c.path([a, b, at + size * d2 / np.linalg.norm(d2)], width=0.5)     # on top: the mark touches the arrow
 
 
-@figure("a1-point-plane-distance", size=(3.5, 2.5), view=(35, 14))
+ALT = ("Axes x, y, z and a shaded triangle with corners p = P, Q and R on the axes. Above it is q = (1, 1, 1). An "
+       "arrow q minus p runs from P to q, and a bold segment marked 5/7 drops from q to a dot on the plane, with a "
+       "right-angle mark.")
+
+
+@figure("a1-point-plane-distance", size=(3.5, 2.5), view=(35, 14), alt=ALT)
 def distance(c):
     c.axes3((3.9, 2.6, 2.0))
     c.polygon3([P, Q, R], k=0.85, opacity=0.85, edge="accent")

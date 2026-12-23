@@ -39,7 +39,7 @@ Cho $P$ nằm trên ôvan và $Q \in E^0(\mathbb{R})$. Đường thẳng qua ch�
 
 Còn có kết quả mạnh hơn: $E^0(\mathbb{R})$ đẳng cấu với nhóm đường tròn $\mathbb{R}/\mathbb{Z}$, và do đó
 $$ E(\mathbb{R}) \cong \mathbb{R}/\mathbb{Z} \quad (\Delta < 0) , \qquad E(\mathbb{R}) \cong \mathbb{R}/\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z} \quad (\Delta > 0) . $$
-Chứng minh đi qua các điểm phức, mà lưới của chúng được phép liên hợp phức biến thành chính nó; @exr:glaw-real-circles hoàn thiện chứng minh này.
+Chứng minh đi qua các điểm phức, mà dàn của chúng được phép liên hợp phức biến thành chính nó; @exr:glaw-real-circles hoàn thiện chứng minh này.
 
 ::: figure fig:glaw-real {fig=t4-glaw-real width=0.95}
 Trên: các điểm thực của $y^2 = x^3 - 2$, với $\Delta < 0$, tạo thành một mảnh, và nhóm là một đường tròn. Dưới: các điểm thực của $y^2 = x^3 - x$, với $\Delta > 0$, tạo thành nhánh $E^0(\mathbb{R})$ qua $O$ và một ôvan, và nhóm là hai đường tròn. Bên phải, mỗi nhóm được vẽ thành các đường tròn, với $O$ được đánh dấu và các điểm 2-xoắn được chỉ ra.
@@ -49,7 +49,7 @@ Một nhóm con hữu hạn của $E(\mathbb{Q})$ nằm trong $E(\mathbb{R})$, n
 
 ## Các điểm phức
 
-Trên $\mathbb{C}$, với $Y = 2y$ đường cong trở thành $Y^2 = 4x^3 - g_2x - g_3$ với $g_2^3 - 27g_3^2 = \Delta \neq 0$. Theo @thm:ell-uniformization có một lưới $\Lambda$ với các bất biến này, và $\Phi(z) = (\wp(z), \wp'(z))$ là một đẳng cấu nhóm lên đường cong (@prop:ell-torus-curve, @eq:ell-group-law). Vậy
+Trên $\mathbb{C}$, với $Y = 2y$ đường cong trở thành $Y^2 = 4x^3 - g_2x - g_3$ với $g_2^3 - 27g_3^2 = \Delta \neq 0$. Theo @thm:ell-uniformization có một dàn $\Lambda$ với các bất biến này, và $\Phi(z) = (\wp(z), \wp'(z))$ là một đẳng cấu nhóm lên đường cong (@prop:ell-torus-curve, @eq:ell-group-law). Vậy
 $$ E(\mathbb{C}) \cong \mathbb{C}/\Lambda \cong \mathbb{R}/\mathbb{Z} \times \mathbb{R}/\mathbb{Z} . $$
 Do đó các điểm có cấp chia hết $n$ của nó tạo thành một nhóm $\mathbb{Z}/n\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z}$, như Chương 8 chỉ ra chi tiết.
 
