@@ -8838,7 +8838,7 @@
     en: [dual symmetric space, dual symmetric spaces]
     vi: [không gian đối xứng đối ngẫu, các không gian đối xứng đối ngẫu]
   home: G8/11-symmetric-spaces/06-rsym-duality
-  prerequisites: [symmetric-pair, killing-form]
+  prerequisites: [symmetric-pair]
   mathlib: none
 - id: affine-invariant-metric
   term:

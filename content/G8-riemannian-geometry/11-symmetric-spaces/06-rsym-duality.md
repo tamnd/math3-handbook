@@ -4,7 +4,7 @@ title: Types and duality
 
 The spaces $S^2$ and $\mathbb{H}^2$ have the same algebra with one sign changed. This is a general pattern.
 
-For a Lie algebra $\mathfrak{g}$ let $B(X, Y) = \operatorname{tr}(\operatorname{ad} X \operatorname{ad} Y)$ be its [[killing-form|Killing form]]. It is symmetric. Each automorphism $\alpha$ of $\mathfrak{g}$ keeps it, since $\operatorname{ad}(\alpha X) = \alpha \operatorname{ad} X \, \alpha^{-1}$. Moreover
+For a Lie algebra $\mathfrak{g}$ let $B(X, Y) = \operatorname{tr}(\operatorname{ad} X \operatorname{ad} Y)$ be its Killing form. It is symmetric. Each automorphism $\alpha$ of $\mathfrak{g}$ keeps it, since $\operatorname{ad}(\alpha X) = \alpha \operatorname{ad} X \, \alpha^{-1}$. Moreover
 $$ B([X, Y], Z) = B(X, [Y, Z]) . $$ {#eq:rsym-invariant}
 
 Call the pair $(G, K)$ *effective* if $U \in \mathfrak{k}$ and $[U, \mathfrak{p}] = 0$ give $U = 0$. The pair of @prop:rsym-converse is effective: if $[U, \mathfrak{p}] = 0$, then $\exp(tU)$ fixes $o$ with the derivative $\mathrm{Ad}(\exp tU) = 1$ on $\mathfrak{p}$, so it is the identity of $M$, and $U = 0$.
