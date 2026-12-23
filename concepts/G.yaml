@@ -7390,6 +7390,7 @@
     vi: [các đa tạp đối ngẫu, đường cong đối ngẫu, các đường cong đối ngẫu]
   home: G7/05-tangent-spaces-of-varieties/07-tspc-dual
   prerequisites: [projective-tangent-space]
+  mathlib: none
 
 - id: smooth-projective-curve
   term:
@@ -8779,6 +8780,166 @@
   home: G8/08-cartan-hadamard-theorem/08-chad-infinity
   prerequisites: [hadamard-manifold, geodesic-ray]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 9: The comparison theorems of Rauch and Toponogov.
+- id: sturm-comparison-geodesic
+  term:
+    en: Sturm comparison along a geodesic
+    vi: so sánh Sturm dọc theo một đường trắc địa
+  home: G8/09-comparison-theorems/02-rtop-hessian
+  prerequisites: [jacobi-field]
+  mathlib: none
+- id: hessian-comparison-theorem
+  term:
+    en: Hessian comparison theorem
+    vi: định lý so sánh dạng Hesse
+  home: G8/09-comparison-theorems/02-rtop-hessian
+  prerequisites: [riemannian-hessian, sturm-comparison-geodesic, radial-curvature-equation]
+  mathlib: none
+- id: rauch-comparison-theorem
+  term:
+    en: Rauch comparison theorem
+    vi: định lý so sánh Rauch
+  forms:
+    en: ["Rauch's theorem"]
+    vi: [định lý Rauch]
+  home: G8/09-comparison-theorems/03-rtop-rauch
+  prerequisites: [sturm-comparison-geodesic, conjugate-point-geodesic]
+  mathlib: none
+- id: geodesic-hinge
+  term:
+    en: geodesic hinge
+    vi: bản lề trắc địa
+  forms:
+    en: [geodesic hinges]
+    vi: [các bản lề trắc địa]
+  home: G8/09-comparison-theorems/01-rtop-opening
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: toponogov-theorem
+  term:
+    en: "Toponogov's theorem"
+    vi: định lý Toponogov
+  forms:
+    en: [theorem of Toponogov]
+    vi: [định lý của Toponogov]
+  home: G8/09-comparison-theorems/04-rtop-statement
+  prerequisites: [geodesic-hinge, hessian-comparison-theorem]
+  mathlib: none
+- id: pinched-curvature
+  term:
+    en: pinched curvature
+    vi: độ cong bị kẹp
+  home: G8/09-comparison-theorems/07-rtop-sphere
+  prerequisites: [sectional-curvature]
+  mathlib: none
+- id: critical-point-distance-function
+  term:
+    en: critical point of a distance function
+    vi: điểm tới hạn của một hàm khoảng cách
+  forms:
+    en: [critical points of distance functions]
+    vi: [các điểm tới hạn của các hàm khoảng cách]
+  home: G8/09-comparison-theorems/07-rtop-sphere
+  prerequisites: [riemannian-distance, cut-locus]
+  mathlib: none
+- id: sphere-theorem
+  term:
+    en: sphere theorem
+    vi: định lý mặt cầu
+  forms:
+    en: [sphere theorems]
+    vi: [các định lý mặt cầu]
+  home: G8/09-comparison-theorems/07-rtop-sphere
+  prerequisites: [toponogov-theorem, critical-point-distance-function]
+  mathlib: none
+- id: short-generators
+  term:
+    en: short generators
+    vi: các phần tử sinh ngắn
+  home: G8/09-comparison-theorems/08-rtop-nonnegative
+  prerequisites: [toponogov-theorem]
+  mathlib: none
+# G8 Riemannian Geometry, Chapter 10: Spaces of constant curvature.
+- id: space-form
+  term:
+    en: space form
+    vi: dạng không gian
+  forms:
+    en: [space forms]
+    vi: [các dạng không gian]
+  home: G8/10-space-forms/02-scc-killing-hopf
+  prerequisites: [sectional-curvature]
+  mathlib: none
+- id: killing-hopf-theorem
+  term:
+    en: Killing-Hopf theorem
+    vi: định lý Killing-Hopf
+  forms:
+    en: [theorem of Killing and Hopf]
+    vi: [định lý của Killing và Hopf]
+  home: G8/10-space-forms/02-scc-killing-hopf
+  prerequisites: [space-form, universal-cover]
+  mathlib: none
+- id: spherical-space-form
+  term:
+    en: spherical space form
+    vi: dạng không gian cầu
+  forms:
+    en: [spherical space forms]
+    vi: [các dạng không gian cầu]
+  home: G8/10-space-forms/04-scc-spherical
+  prerequisites: [space-form, killing-hopf-theorem]
+  mathlib: none
+- id: poincare-sphere
+  term:
+    en: Poincaré sphere
+    vi: mặt cầu Poincaré
+  forms:
+    en: [sphere of Poincaré]
+    vi: [mặt cầu của Poincaré]
+  home: G8/10-space-forms/05-scc-lens
+  prerequisites: [spherical-space-form, icosahedral-group]
+  mathlib: none
+- id: flat-riemannian-manifold
+  term:
+    en: flat Riemannian manifold
+    vi: đa tạp Riemann phẳng
+  forms:
+    en: [flat Riemannian manifolds, flat manifold, flat manifolds]
+    vi: [các đa tạp Riemann phẳng, đa tạp phẳng]
+  home: G8/10-space-forms/06-scc-bieberbach
+  prerequisites: [sectional-curvature]
+  mathlib: none
+- id: bieberbach-theorem-first
+  term:
+    en: "Bieberbach's first theorem"
+    vi: định lý Bieberbach thứ nhất
+  forms:
+    en: [first theorem of Bieberbach]
+    vi: [định lý thứ nhất của Bieberbach]
+  home: G8/10-space-forms/06-scc-bieberbach
+  prerequisites: [flat-riemannian-manifold]
+  mathlib: none
+- id: hantzsche-wendt-manifold
+  term:
+    en: Hantzsche-Wendt manifold
+    vi: đa tạp Hantzsche-Wendt
+  forms:
+    en: [manifold of Hantzsche and Wendt]
+    vi: [đa tạp của Hantzsche và Wendt]
+  home: G8/10-space-forms/07-scc-flat
+  prerequisites: [flat-riemannian-manifold]
+  mathlib: none
+- id: seifert-weber-space
+  term:
+    en: Seifert-Weber space
+    vi: không gian Seifert-Weber
+  forms:
+    en: [space of Seifert and Weber]
+    vi: [không gian của Seifert và Weber]
+  home: G8/10-space-forms/08-scc-hyperbolic
+  prerequisites: [space-form]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
@@ -8955,6 +9116,7 @@
     vi: [các không gian xạ ảnh n chiều trên các vành]
   home: G13/03-schemes-and-gluing/04-schm-gluing
   prerequisites: [gluing-of-schemes, projective-space-over-field, standard-affine-piece]
+  mathlib: AlgebraicGeometry.ProjectiveSpace
 - id: affine-communication-lemma
   term:
     en: affine communication lemma
@@ -9145,6 +9307,144 @@
   home: G13/04-fibre-products/08-fpr-geometric
   prerequisites: [base-change-of-scheme, irreducible-space]
   mathlib: AlgebraicGeometry.GeometricallyIrreducible
+- id: derivative-of-exp
+  term:
+    en: derivative of the exponential map
+    vi: đạo hàm của ánh xạ mũ
+  forms:
+    en: [derivatives of the exponential map, derivative of exp]
+    vi: [đạo hàm của exp]
+  home: G12/02-exponential-map/03-gexp-derivative
+  prerequisites: [lie-exponential-map, adjoint-representation]
+  mathlib: none
+- id: bch-formula
+  term:
+    en: Baker-Campbell-Hausdorff formula
+    vi: công thức Baker-Campbell-Hausdorff
+  forms:
+    en: [Campbell-Hausdorff formula, Baker-Campbell-Hausdorff series]
+    vi: [chuỗi Baker-Campbell-Hausdorff]
+  home: G12/02-exponential-map/04-gexp-bch
+  prerequisites: [derivative-of-exp, lie-algebra]
+  mathlib: none
+- id: locally-isomorphic-groups
+  term:
+    en: locally isomorphic groups
+    vi: các nhóm đẳng cấu địa phương
+  forms:
+    en: [locally isomorphic group, locally isomorphic Lie groups]
+    vi: [nhóm đẳng cấu địa phương]
+  home: G12/02-exponential-map/04-gexp-bch
+  prerequisites: [lie-group, lie-group-homomorphism]
+  mathlib: none
+- id: exponential-coordinates
+  term:
+    en: coordinates of the first kind
+    vi: tọa độ loại một
+  forms:
+    en: [exponential coordinates, canonical coordinates of the first kind]
+    vi: [tọa độ mũ]
+  home: G12/02-exponential-map/05-gexp-coordinates
+  prerequisites: [lie-exponential-map]
+  mathlib: none
+- id: coordinates-second-kind
+  term:
+    en: coordinates of the second kind
+    vi: tọa độ loại hai
+  forms:
+    en: [canonical coordinates of the second kind]
+    vi: [tọa độ chính tắc loại hai]
+  home: G12/02-exponential-map/05-gexp-coordinates
+  prerequisites: [lie-exponential-map, exponential-coordinates]
+  mathlib: none
+- id: no-small-subgroups
+  term:
+    en: group with no small subgroups
+    vi: nhóm không có nhóm con nhỏ
+  forms:
+    en: [groups with no small subgroups, no small subgroups]
+    vi: [các nhóm không có nhóm con nhỏ]
+  home: G12/02-exponential-map/07-gexp-small
+  prerequisites: [topological-group]
+- id: quaternionic-unitary-group
+  term:
+    en: compact symplectic group
+    vi: nhóm symplectic compact
+  forms:
+    en: [compact symplectic groups]
+    vi: [các nhóm symplectic compact]
+  home: G12/01-lie-groups-and-algebras/02-gliea-classical
+  prerequisites: [matrix-lie-group, unit-quaternion-group]
+  mathlib: none
+- id: identity-component
+  term:
+    en: identity component
+    vi: thành phần đơn vị
+  forms:
+    en: [identity components]
+    vi: [các thành phần đơn vị]
+  home: G12/01-lie-groups-and-algebras/03-gliea-components
+  prerequisites: [lie-group, connected-component, normal-subgroup]
+  mathlib: Subgroup.connectedComponentOfOne
+- id: semidirect-product-lie-group
+  term:
+    en: semidirect product of Lie groups
+    vi: tích nửa trực tiếp của các nhóm Lie
+  forms:
+    en: [semidirect products of Lie groups]
+    vi: [các tích nửa trực tiếp của các nhóm Lie]
+  home: G12/01-lie-groups-and-algebras/05-gliea-semidirect
+  prerequisites: [lie-group, semidirect-product]
+  mathlib: none
+- id: heisenberg-lie-group
+  term:
+    en: Heisenberg group
+    vi: nhóm Heisenberg
+  forms:
+    en: [Heisenberg groups]
+    vi: [các nhóm Heisenberg]
+  home: G12/01-lie-groups-and-algebras/05-gliea-semidirect
+  prerequisites: [semidirect-product-lie-group, heisenberg-lie-algebra]
+  mathlib: none
+- id: poincare-lie-group
+  term:
+    en: Poincaré group
+    vi: nhóm Poincaré
+  forms:
+    en: [Poincaré groups]
+    vi: [các nhóm Poincaré]
+  home: G12/01-lie-groups-and-algebras/05-gliea-semidirect
+  prerequisites: [semidirect-product-lie-group]
+  mathlib: none
+- id: adjoint-representation-of-group
+  term:
+    en: adjoint representation of a Lie group
+    vi: biểu diễn phụ hợp của nhóm Lie
+  forms:
+    en: [adjoint representations of Lie groups]
+    vi: [các biểu diễn phụ hợp của nhóm Lie]
+  home: G12/01-lie-groups-and-algebras/06-gliea-adjoint
+  prerequisites: [lie-algebra-of-group, lie-group-homomorphism]
+  mathlib: none
+- id: complex-lie-group
+  term:
+    en: complex Lie group
+    vi: nhóm Lie phức
+  forms:
+    en: [complex Lie groups]
+    vi: [các nhóm Lie phức]
+  home: G12/01-lie-groups-and-algebras/07-gliea-complex
+  prerequisites: [lie-group, lie-algebra-of-group]
+  mathlib: none
+- id: real-form
+  term:
+    en: real form
+    vi: dạng thực
+  forms:
+    en: [real forms]
+    vi: [các dạng thực]
+  home: G12/01-lie-groups-and-algebras/07-gliea-complex
+  prerequisites: [lie-algebra, complexification]
 - id: quasi-compact-morphism
   term:
     en: quasi-compact morphism
@@ -9346,6 +9646,7 @@
     vi: định lý compact hóa Nagata
   home: G13/06-separated-and-proper/08-vlc-curves
   prerequisites: [proper-morphism, open-immersion-schemes]
+  mathlib: none
 - id: sheaf-of-modules
   term:
     en: sheaf of modules
@@ -9563,4 +9864,309 @@
     vi: bổ đề Chow
   home: G13/07-proj/08-prj-chow
   prerequisites: [projective-morphism, quasi-projective-morphism, proper-morphism]
+  mathlib: none
+- id: lie-subgroup
+  term:
+    en: Lie subgroup
+    vi: nhóm con Lie
+  forms:
+    en: [Lie subgroups]
+    vi: [các nhóm con Lie]
+  home: G12/03-closed-subgroups/03-gsub-lie-subgroups
+  prerequisites: [lie-group, immersion]
+  mathlib: none
+- id: quotient-manifold-lie
+  term:
+    en: coset space of a Lie group
+    vi: không gian lớp kề của nhóm Lie
+  forms:
+    en: [coset spaces of Lie groups]
+    vi: [các không gian lớp kề của nhóm Lie]
+  home: G12/03-closed-subgroups/04-gsub-quotients
+  prerequisites: [lie-group, coset, submersion]
+  mathlib: none
+- id: stiefel-manifold
+  term:
+    en: Stiefel manifold
+    vi: đa tạp Stiefel
+  forms:
+    en: [Stiefel manifolds]
+    vi: [các đa tạp Stiefel]
+  home: G12/03-closed-subgroups/05-gsub-orbits
+  prerequisites: [quotient-manifold-lie]
+  mathlib: none
+- id: flag-manifold
+  term:
+    en: flag manifold
+    vi: đa tạp cờ
+  forms:
+    en: [flag manifolds]
+    vi: [các đa tạp cờ]
+  home: G12/03-closed-subgroups/05-gsub-orbits
+  prerequisites: [quotient-manifold-lie, flag]
+  mathlib: none
+- id: principal-bundle
+  term:
+    en: principal bundle
+    vi: phân thớ chính
+  forms:
+    en: [principal bundles]
+    vi: [các phân thớ chính]
+  home: G12/03-closed-subgroups/06-gsub-bundles
+  prerequisites: [lie-group, local-trivialization]
+  mathlib: none
+- id: polar-decomposition-group
+  term:
+    en: polar decomposition of a matrix group
+    vi: phân tích cực của nhóm ma trận
+  forms:
+    en: [polar decompositions of matrix groups]
+    vi: [các phân tích cực của nhóm ma trận]
+  home: G12/03-closed-subgroups/08-gsub-polar
+  prerequisites: [lie-group, polar-decomposition]
+  mathlib: none
+- id: invertible-sheaf
+  term:
+    en: invertible sheaf
+    vi: bó khả nghịch
+  forms:
+    en: [invertible sheaf, invertible sheaves]
+    vi: [bó khả nghịch, các bó khả nghịch]
+  home: G13/09-line-bundles-and-divisors/02-lbd-picard
+  prerequisites: [locally-free-sheaf, algebraic-line-bundle]
+  mathlib: none
+- id: picard-group-of-scheme
+  term:
+    en: Picard group of a scheme
+    vi: nhóm Picard của một lược đồ
+  forms:
+    en: [Picard group of a scheme, Picard groups of schemes]
+    vi: [nhóm Picard của một lược đồ, các nhóm Picard của các lược đồ]
+  home: G13/09-line-bundles-and-divisors/02-lbd-picard
+  prerequisites: [invertible-sheaf, sheaf-hom, picard-group-variety]
+  mathlib: none
+- id: prime-divisor-scheme
+  term:
+    en: prime divisor on a scheme
+    vi: ước nguyên tố trên một lược đồ
+  forms:
+    en: [prime divisor on a scheme, prime divisors on a scheme]
+    vi: [ước nguyên tố trên một lược đồ, các ước nguyên tố trên một lược đồ]
+  home: G13/09-line-bundles-and-divisors/04-lbd-weil
+  prerequisites: [normal-scheme, codimension-in-scheme, discrete-valuation-ring]
+  mathlib: none
+- id: weil-divisor
+  term:
+    en: Weil divisor
+    vi: ước Weil
+  forms:
+    en: [Weil divisor, Weil divisors]
+    vi: [ước Weil, các ước Weil]
+  home: G13/09-line-bundles-and-divisors/04-lbd-weil
+  prerequisites: [prime-divisor-scheme]
+  mathlib: AlgebraicGeometry.AlgebraicCycle.IsWeilDivisor
+- id: weil-divisor-class-group
+  term:
+    en: Weil divisor class group
+    vi: nhóm lớp ước Weil
+  forms:
+    en: [Weil divisor class group, Weil divisor class groups]
+    vi: [nhóm lớp ước Weil, các nhóm lớp ước Weil]
+  home: G13/09-line-bundles-and-divisors/04-lbd-weil
+  prerequisites: [weil-divisor, principal-divisor, function-field-of-scheme]
+  mathlib: none
+- id: cartier-divisor
+  term:
+    en: Cartier divisor
+    vi: ước Cartier
+  forms:
+    en: [Cartier divisor, Cartier divisors]
+    vi: [ước Cartier, các ước Cartier]
+  home: G13/09-line-bundles-and-divisors/05-lbd-cartier
+  prerequisites: [integral-scheme, function-field-of-scheme, constant-sheaf]
+  mathlib: none
+- id: sheaf-of-divisor
+  term:
+    en: sheaf of a Cartier divisor
+    vi: bó của một ước Cartier
+  forms:
+    en: [sheaf of a Cartier divisor, sheaves of Cartier divisors]
+    vi: [bó của một ước Cartier, các bó của các ước Cartier]
+  home: G13/09-line-bundles-and-divisors/05-lbd-cartier
+  prerequisites: [cartier-divisor, invertible-sheaf]
+  mathlib: none
+- id: effective-cartier-divisor
+  term:
+    en: effective Cartier divisor
+    vi: ước Cartier hữu hiệu
+  forms:
+    en: [effective Cartier divisor, effective Cartier divisors]
+    vi: [ước Cartier hữu hiệu, các ước Cartier hữu hiệu]
+  home: G13/09-line-bundles-and-divisors/05-lbd-cartier
+  prerequisites: [cartier-divisor, sheaf-of-ideals, invertible-sheaf]
+  mathlib: none
+- id: locally-factorial-scheme
+  term:
+    en: locally factorial scheme
+    vi: lược đồ phân tích duy nhất địa phương
+  forms:
+    en: [locally factorial scheme, locally factorial schemes]
+    vi: [lược đồ phân tích duy nhất địa phương, các lược đồ phân tích duy nhất địa phương]
+  home: G13/09-line-bundles-and-divisors/06-lbd-factorial
+  prerequisites: [unique-factorization-domain, weil-divisor, cartier-divisor]
+  mathlib: none
+- id: linear-system-scheme
+  term:
+    en: linear system on a scheme
+    vi: hệ tuyến tính trên một lược đồ
+  forms:
+    en: [linear system on a scheme, linear systems on a scheme]
+    vi: [hệ tuyến tính trên một lược đồ, các hệ tuyến tính trên một lược đồ]
+  home: G13/09-line-bundles-and-divisors/07-lbd-maps
+  prerequisites: [invertible-sheaf, linear-system-divisors, base-point-linear-system]
+  mathlib: none
+- id: very-ample-sheaf
+  term:
+    en: very ample invertible sheaf
+    vi: bó khả nghịch rất dồi dào
+  forms:
+    en: [very ample invertible sheaf, very ample invertible sheaves]
+    vi: [bó khả nghịch rất dồi dào, các bó khả nghịch rất dồi dào]
+  home: G13/09-line-bundles-and-divisors/08-lbd-ample
+  prerequisites: [invertible-sheaf, immersion-of-schemes, twisting-sheaf]
+  mathlib: none
+- id: ample-sheaf
+  term:
+    en: ample invertible sheaf
+    vi: bó khả nghịch dồi dào
+  forms:
+    en: [ample invertible sheaf, ample invertible sheaves]
+    vi: [bó khả nghịch dồi dào, các bó khả nghịch dồi dào]
+  home: G13/09-line-bundles-and-divisors/08-lbd-ample
+  prerequisites: [invertible-sheaf, coherent-sheaf, globally-generated-sheaf]
+  mathlib: none
+- id: universal-property-blow-up
+  term:
+    en: universal property of the blow-up
+    vi: tính chất phổ dụng của phép nổ
+  home: G13/09-line-bundles-and-divisors/09-lbd-blow-up
+  prerequisites: [blow-up-of-subscheme, effective-cartier-divisor]
+- id: kaehler-differentials
+  term:
+    en: module of Kähler differentials
+    vi: môđun các vi phân Kähler
+  forms:
+    en: [Kähler differentials, Kähler differential, modules of Kähler differentials]
+    vi: [vi phân Kähler, các vi phân Kähler]
+  home: G13/10-smooth-morphisms/02-smo-kaehler
+  prerequisites: [polynomial-ring, quotient-module]
+  mathlib: KaehlerDifferential
+- id: conormal-sheaf
+  term:
+    en: conormal sheaf
+    vi: bó đối pháp
+  forms:
+    en: [conormal sheaves]
+    vi: [các bó đối pháp]
+  home: G13/10-smooth-morphisms/05-smo-sheaf
+  prerequisites: [kaehler-differentials, sheaf-of-ideals, closed-immersion-schemes]
+  mathlib: none
+- id: sheaf-of-differentials
+  term:
+    en: sheaf of differentials
+    vi: bó các vi phân
+  forms:
+    en: [sheaves of differentials]
+  home: G13/10-smooth-morphisms/05-smo-sheaf
+  prerequisites: [kaehler-differentials, conormal-sheaf, diagonal-morphism, quasi-coherent-sheaf]
+  mathlib: none
+- id: euler-sequence
+  term:
+    en: Euler sequence
+    vi: dãy Euler
+  forms:
+    en: [Euler sequences]
+    vi: [các dãy Euler]
+  home: G13/10-smooth-morphisms/05-smo-sheaf
+  prerequisites: [sheaf-of-differentials, twisting-sheaf]
+  mathlib: none
+- id: smooth-morphism-schemes
+  term:
+    en: smooth morphism of schemes
+    vi: cấu xạ trơn các lược đồ
+  forms:
+    en: [smooth morphism, smooth morphisms, smooth morphisms of schemes]
+    vi: [cấu xạ trơn, các cấu xạ trơn]
+  home: G13/10-smooth-morphisms/06-smo-smooth
+  prerequisites: [sheaf-of-differentials, jacobian-criterion]
+  mathlib: AlgebraicGeometry.Smooth
+- id: relative-dimension
+  term:
+    en: relative dimension
+    vi: số chiều tương đối
+  forms:
+    en: [relative dimensions]
+    vi: [các số chiều tương đối]
+  home: G13/10-smooth-morphisms/06-smo-smooth
+  prerequisites: [smooth-morphism-schemes]
+  mathlib: AlgebraicGeometry.SmoothOfRelativeDimension
+- id: regular-scheme
+  term:
+    en: regular scheme
+    vi: lược đồ chính quy
+  forms:
+    en: [regular schemes]
+    vi: [các lược đồ chính quy]
+  home: G13/10-smooth-morphisms/07-smo-regular
+  prerequisites: [regular-local-ring, regular-ring]
+  mathlib: none
+- id: etale-morphism
+  term:
+    en: étale morphism
+    vi: cấu xạ étale
+  forms:
+    en: [étale morphisms]
+    vi: [các cấu xạ étale]
+  home: G13/10-smooth-morphisms/08-smo-etale
+  prerequisites: [smooth-morphism-schemes, relative-dimension]
+  mathlib: AlgebraicGeometry.Etale
+- id: unramified-morphism
+  term:
+    en: unramified morphism of schemes
+    vi: cấu xạ không phân nhánh các lược đồ
+  forms:
+    en: [unramified morphism, unramified morphisms]
+    vi: [cấu xạ không phân nhánh, các cấu xạ không phân nhánh]
+  home: G13/10-smooth-morphisms/08-smo-etale
+  prerequisites: [sheaf-of-differentials]
+  mathlib: AlgebraicGeometry.FormallyUnramified
+- id: infinitesimal-lifting-criterion
+  term:
+    en: infinitesimal lifting criterion
+    vi: tiêu chuẩn nâng vô cùng bé
+  forms:
+    en: [infinitesimal lifting criteria]
+    vi: [các tiêu chuẩn nâng vô cùng bé]
+  home: G13/10-smooth-morphisms/09-smo-lifting
+  prerequisites: [smooth-morphism-schemes, etale-morphism, unramified-morphism, infinitesimal-thickening]
+  mathlib: none
+- id: canonical-sheaf
+  term:
+    en: canonical sheaf
+    vi: bó chính tắc
+  forms:
+    en: [canonical sheaves]
+    vi: [các bó chính tắc]
+  home: G13/10-smooth-morphisms/10-smo-canonical
+  prerequisites: [sheaf-of-differentials, smooth-morphism-schemes, exterior-power]
+  mathlib: none
+- id: adjunction-formula-schemes
+  term:
+    en: adjunction formula for schemes
+    vi: công thức liên hợp cho các lược đồ
+  forms:
+    en: [adjunction formula]
+    vi: [công thức liên hợp]
+  home: G13/10-smooth-morphisms/10-smo-canonical
+  prerequisites: [canonical-sheaf, conormal-sheaf]
   mathlib: none

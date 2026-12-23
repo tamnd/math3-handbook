@@ -1,0 +1,5 @@
+title: Line bundles and divisors
+budget: 38
+concepts: [invertible-sheaf, picard-group-of-scheme, prime-divisor-scheme, weil-divisor, weil-divisor-class-group, cartier-divisor, sheaf-of-divisor, effective-cartier-divisor, locally-factorial-scheme, linear-system-scheme, very-ample-sheaf, ample-sheaf, universal-property-blow-up]
+figures: [g13-lbd-opening, g13-lbd-transition, g13-lbd-divisor, g13-lbd-complement, g13-lbd-cone, g13-lbd-classes, g13-lbd-sections, g13-lbd-ample, g13-lbd-blow-up]
+sources: [dedekindweber1882, weil1946, serre1955, auslanderbuchsbaum1959, grothendieck1961a, claborn1966, kleiman1979, hartshorne1977, gortzwedhorn2010, eisenbud1995, vakil2025, stacksproject2026, mathlib2026]
