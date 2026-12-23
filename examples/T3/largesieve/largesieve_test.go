@@ -196,7 +196,7 @@ func TestLeastNonresidue(t *testing.T) {
 		series += float64(p) * power
 	}
 	near(t, "series", series, 3.6746, 5e-5)
-	for _, c := range []struct{ y, want int }{{10, 7575}, {31, 581272}} {
+	for _, c := range []struct{ y, want int }{{10, 7575}, {31, 581272}, {100, 8800084}} {
 		if n := Smooth(10000000000, arith.Primes(c.y)); n != c.want {
 			t.Errorf("%d smooth numbers for y = %d, want %d", n, c.y, c.want)
 		}
@@ -210,6 +210,7 @@ func TestMeanSquare(t *testing.T) {
 	}
 	second := func(T float64) float64 { return T * (math.Log(T/(2*math.Pi)) + 2*0.5772156649 - 1) }
 	near(t, "second term, 100", second(100), 292.2, 0.1)
+	near(t, "second term, 500", second(500), 2265.6, 0.1)
 	near(t, "second term, 1000", second(1000), 5224.3, 0.1)
 }
 
@@ -218,9 +219,9 @@ func TestCharacters(t *testing.T) {
 	a := signs(100, 1)
 	near(t, "characters", CharacterSums(a, 10)/Energy(a), 20.148, 1e-3)
 	all, largest := Bilinear(a[:30], a[30:80], 10)
-	if all > largest || largest > math.Sqrt(130*150*30*50) {
-		t.Errorf("bilinear sums %f and %f", all, largest)
-	}
+	near(t, "all products", all, 392.93, 0.01)
+	near(t, "with the maximum", largest, 610.16, 0.01)
+	near(t, "the right side", math.Sqrt(130*150*30*50), 5408.33, 0.01)
 	if characters.Phi(10) != 4 {
 		t.Error("phi")
 	}
