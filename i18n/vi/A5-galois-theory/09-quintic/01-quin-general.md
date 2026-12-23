@@ -1,7 +1,7 @@
 ---
 title: Đa thức tổng quát
 source: content/A5-galois-theory/09-quintic/01-quin-general.md
-source_hash: "65db68f5"
+source_hash: "fda89988"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ có các hệ số trong $E$ và các nghiệm $t_1, \dots, t_n$ trong $F$. @fig
 
 Mỗi $\pi \in S_n$ hoán vị các biến, nên cho một tự đẳng cấu vành của $K[t_1, \dots, t_n]$ trên $K$. Nó mở rộng lên trường các thương bằng $\pi(p/q) = \pi(p)/\pi(q)$. Vậy $S_n$ tác động lên $F$ bằng các tự đẳng cấu trên $K$, và mỗi tự đẳng cấu đó cố định mọi $e_i$. Tự đẳng cấu của $\pi \neq 1$ di chuyển một $t_i$ nào đó, nên tác động này trung thành.
 
-::: theorem thm:quin-general-group (Nhóm của đa thức tổng quát)
+::: theorem thm:quin-general-group (Nhóm của đa thức tổng quát) {lean="none: Mathlib không tính nhóm Galois của đa thức tổng quát trên trường các hàm đối xứng, và phép tính này được để lại cho một lượt sau"}
 Cho $K$ là một trường, $F = K(t_1, \dots, t_n)$ và $E = K(e_1, \dots, e_n)$. Khi đó:
 
 1. $F$ là một trường phân rã của $f = \prod_i (x - t_i)$ trên $E$;

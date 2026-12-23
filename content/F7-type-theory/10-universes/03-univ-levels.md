@@ -111,7 +111,7 @@ A graph of level constraints and the verdicts of @alg:univ-levels. Each arrow fr
 
 A declaration with level variables is a family of declarations, one for each choice of the levels. This is **universe polymorphism**. Lean lists the variables of a declaration after its name: `List.{u}`, `ULift.{r, s}`. A use of the constant chooses the levels, and Lean finds them by unification where the user writes none.
 
-::: proposition prop:univ-polymorphism (Instances of a polymorphic declaration)
+::: proposition prop:univ-polymorphism (Instances of a polymorphic declaration) {lean="none: no kernel with level parameters is defined in Lean"}
 Let the kernel accept a declaration `c : A := t` with the level variables $u_1, \dots, u_n$. For any level expressions $l_1, \dots, l_n$, the instance with $u_i := l_i$ in $A$ and in $t$ is accepted as well.
 :::
 

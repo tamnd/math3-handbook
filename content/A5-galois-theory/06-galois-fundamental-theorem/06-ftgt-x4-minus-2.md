@@ -22,7 +22,7 @@ For instance, $\sigma\tau(\delta) = \sigma(\delta) = i\delta$ and $\sigma\tau(i\
 
 ## The ten fields
 
-::: proposition prop:ftgt-d4 (The fields of Q(∜2, i))
+::: proposition prop:ftgt-d4 (The fields of Q(∜2, i)) {lean="none: the statement lists the intermediate fields of a concrete extension of Q, a computation Mathlib does not carry out"}
 The group $D_4 = \langle\sigma, \tau\rangle$ has ten subgroups, and $L = \mathbb{Q}(\delta, i)$ has ten intermediate fields. They match as follows.
 
 | order | subgroup $H$ | field $L^H$ | degree over $\mathbb{Q}$ | normal |

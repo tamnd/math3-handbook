@@ -22,7 +22,7 @@ Mục 12.2 đã lấy biến phân bậc hai của diện tích. Trên một đa
 
 ## N46 Giải tích hình học tiệm cận
 
-Mục 7.4 đã chứng minh bất đẳng thức Brunn-Minkowski. Trong số chiều lớn, nó có những hệ quả bất ngờ: phần lớn thể tích của một vật lồi nằm gần một vỏ cầu mỏng. Cột mốc của N46 là định lý giới hạn trung tâm của Klartag. Hãy lấy ngẫu nhiên một điểm trong một vật lồi có số chiều lớn. Với phần lớn các hướng, tọa độ của điểm đó theo hướng ấy gần với một biến Gauss, nếu vật được đặt và co giãn thích hợp. Sách còn cần P8 Xác suất nhiều chiều.
+Mục 7.4 đã chứng minh bất đẳng thức Brunn-Minkowski. Trong số chiều lớn, nó có những hệ quả bất ngờ: phần lớn thể tích của một vật thể lồi nằm gần một vỏ cầu mỏng. Cột mốc của N46 là định lý giới hạn trung tâm của Klartag. Hãy lấy ngẫu nhiên một điểm trong một vật thể lồi có số chiều lớn. Với phần lớn các hướng, tọa độ của điểm đó theo hướng ấy gần với một biến Gauss, nếu vật được đặt và co giãn thích hợp. Sách còn cần P8 Xác suất nhiều chiều.
 
 ## N52 Độ đo điều hòa và tính khả trường
 

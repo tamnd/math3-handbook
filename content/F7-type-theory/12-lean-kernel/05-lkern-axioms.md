@@ -91,7 +91,7 @@ theorem em (p : Prop) : p ∨ ¬p :=
   | Or.inr h   => Or.inl h
 ```
 
-::: proposition prop:lkern-em-classical (Classical.em)
+::: proposition prop:lkern-em-classical (Classical.em) {lean="none: the statement is about a proof term and the output of print axioms, which a statement in Lean cannot express"}
 The term `Classical.em` of Lean 4.36.0 is the proof of @thm:lkern-diaconescu, and `#print axioms Classical.em` prints `[propext, Classical.choice, Quot.sound]`.
 :::
 

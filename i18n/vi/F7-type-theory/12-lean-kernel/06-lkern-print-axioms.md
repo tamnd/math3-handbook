@@ -1,7 +1,7 @@
 ---
 title: Một khai báo dùng những gì
 source: content/F7-type-theory/12-lean-kernel/06-lkern-print-axioms.md
-source_hash: "84f69f34"
+source_hash: "30a2dac3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong một môi trường, một khai báo $d$ *dùng* một hằng $c$ nếu $
 ::: lean def:lkern-axiom-dependency
 :::
 
-::: proposition prop:lkern-print-axioms (Những gì #print axioms in ra)
+::: proposition prop:lkern-print-axioms (Những gì #print axioms in ra) {lean="none: phát biểu nói về kết quả của một lệnh, điều mà một phát biểu trong Lean không diễn đạt được"}
 Với một khai báo $d$ của môi trường, `#print axioms d` in ra tên các phần tử của $D(d)$, sắp theo thứ tự `Name.lt`, dưới dạng `'d' depends on axioms: [a, b, c]`, hoặc in `'d' does not depend on any axioms` nếu $D(d)$ rỗng.
 :::
 
@@ -60,7 +60,7 @@ Các dòng cuối của bản xuất của định nghĩa `twice` bên cạnh c�
 
 Ta đã viết tệp Lean `Tiny.lean` với prelude được tắt: các tiên đề `N`, `z`, `s`, `P` và `p0`, các định nghĩa `twice` và `two` của @fig:lkern-lazy, và hai định lý. `leanexport` của Lean 4.36.0, tức là `lean4export` 3.1.0, ghi bản xuất của tệp này trong 60 dòng.
 
-::: algorithm alg:lkern-export (Đọc một bản xuất)
+::: algorithm alg:lkern-export (Đọc một bản xuất) {lean="none: thuật toán phân tích các tệp xuất dạng JSON, và Lean chưa có bộ phân tích như vậy"}
 Đầu vào: một tệp xuất. Đầu ra: môi trường mà tệp mô tả, hoặc dòng hỏng đầu tiên.
 
 1. Khởi tạo ba bảng, với số 0 cho tên rỗng và cho cấp không.
@@ -101,7 +101,7 @@ func Read(r io.Reader) (*Env, error) {
 
 Các bước 3 và 4 là hàm `line`. Một dòng tham chiếu tới một số chưa được định nghĩa sẽ dừng bộ đọc, nên tệp không thể chứa một chu trình. Trên `Tiny.lean`, bộ đọc tìm thấy chín khai báo theo thứ tự phụ thuộc, với `P` và `p0` đứng trước `s`.
 
-::: algorithm alg:lkern-axioms (Các tiên đề của mỗi khai báo)
+::: algorithm alg:lkern-axioms (Các tiên đề của mỗi khai báo) {lean="none: thuật toán dùng phương pháp của Tarjan trên đồ thị sử dụng, một việc dài khi viết bằng Lean"}
 Đầu vào: một môi trường. Đầu ra: $D(d)$ với mỗi khai báo $d$, dưới dạng của `#print axioms`.
 
 1. Dựng đồ thị các lần dùng của @def:lkern-axiom-dependency, bằng hàm `Deps` dưới đây.
@@ -158,7 +158,7 @@ Thư mục `bin` của bộ công cụ Lean 4.36.0 chứa cả bốn trình này
 
 Ta đã chạy `con-leche`, `con-ron` và `nanoda` trên bản xuất của `Classical.em`, `Nat.add_comm`, `funext`, `propext` và `Quot.sound` cùng mọi phụ thuộc của chúng, gồm 3 981 dòng. `con-leche` và `con-ron` mỗi trình chấp nhận 126 khai báo: 69 định nghĩa, 37 định lý, 3 tiên đề và 17 kiểu quy nạp. `nanoda` kiểm tra 166 khai báo mà không có lỗi kiểu nào, vì nó còn đếm cả 19 hàm tạo, 17 hàm đệ quy nguyên thủy và 4 hằng của kiểu thương. `lean4lean` từ chối các tệp của Lean 4.36.0 vì phần đầu tệp không tương thích. Trên `Tiny.lean`, `con-leche` và `con-ron` từ chối tiên đề `N` vì đó là một tiên đề không chuẩn.
 
-::: algorithm alg:lkern-check (Kiểm tra một bản xuất trong nhân kiểm tra của Chương 9)
+::: algorithm alg:lkern-check (Kiểm tra một bản xuất trong nhân kiểm tra của Chương 9) {lean="none: thuật toán cần bộ đọc tệp xuất, alg:lkern-export, mà Lean chưa có"}
 Đầu vào: một môi trường do @alg:lkern-export đọc. Đầu ra: một vết của phép kiểm tra mỗi khai báo, hoặc khai báo đầu tiên không được chấp nhận hoặc không nằm trong mảnh được xét.
 
 1. Với mỗi khai báo $d$, theo thứ tự, dừng lại nếu $d$ có tham số vũ trụ hoặc không phải là một tiên đề, một định nghĩa, một định lý hay một hằng mờ.

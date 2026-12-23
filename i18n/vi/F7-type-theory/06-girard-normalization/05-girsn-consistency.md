@@ -1,7 +1,7 @@
 ---
 title: "Tính phi mâu thuẫn"
 source: content/F7-type-theory/06-girard-normalization/05-girsn-consistency.md
-source_hash: "982d52df"
+source_hash: "cc820e3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Số học bậc hai $\mathsf{PA}_2$ có các biến cho số và cho tập số
 
 Giới hạn này không bỏ đi được. Bài báo năm 1971 và luận án của Girard cho một diễn giải của $\mathsf{PA}_2$ trong Hệ F, theo kiểu diễn giải Dialectica của Gödel cho số học bậc nhất trong Hệ T. Mỗi định lý của $\mathsf{PA}_2$ trở thành một phát biểu về các hạng thức của Hệ F, và một chứng minh của $0 = 1$ sẽ cho một hạng thức có dạng chuẩn tắc không thể có [@girard1971; @girard1972]. Lập luận này có thể thực hiện trong $\mathsf{PA}_2$.
 
-::: theorem thm:girsn-unprovable (Sức mạnh của định lý Girard)
+::: theorem thm:girsn-unprovable (Sức mạnh của định lý Girard) {lean="none: phát biểu cần số học bậc hai và tính phi mâu thuẫn của nó, mà Lean không định nghĩa"}
 $\mathsf{PA}_2$ chứng minh được rằng nếu mọi hạng thức của Hệ F đều chuẩn hóa mạnh thì $\mathsf{PA}_2$ phi mâu thuẫn. Vậy, nếu $\mathsf{PA}_2$ phi mâu thuẫn, nó không chứng minh được @thm:girsn-girard.
 :::
 

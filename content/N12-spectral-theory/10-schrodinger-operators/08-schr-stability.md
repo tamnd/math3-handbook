@@ -4,7 +4,7 @@ title: Stability of one atom
 
 A classical electron in the field $-Z/|x|$ can fall into the nucleus, with no lower bound on its energy. The quantum energy has one. By @prop:schr-ground-state and the scaling at the end of @sec:schr-hydrogen,
 $$ -\Delta - \frac{Z}{|x|} \ge -\frac{Z^2}{4} \qquad \text{for } Z > 0 , $$ {#eq:schr-stability}
-with equality in the ground state $e^{-Z|x|/2}$. Squeezed into a ball of radius $R$, $f$ has kinetic energy of size $1/R^2$, which beats the potential energy $Z/R$: this is the stability of one atom.
+with equality in the ground state $e^{-Z|x|/2}$. Squeezed into a ball of radius $R$, $f$ has kinetic energy of size $1/R^2$, which beats the potential energy $Z/R$ for small $R$: this is the stability of one atom.
 
 Kato's method gives a bound for every $V = V_1 + V_2$ with $V_1 \in L^2(\mathbb{R}^3)$ and $V_2 \in L^\infty(\mathbb{R}^3)$ real, but not a sharp one. Let $N = \lVert V_1 \rVert_2$ and $0 < \alpha < 1$. With $a = \alpha/N$ in @eq:krel-kato-bound, $V$ is $(-\Delta)$-bounded with the relative bound $\alpha$ and the constant $b = N^4/(64\pi^2 \alpha^3) + \lVert V_2 \rVert_\infty$. Part 3 of @thm:krel-kato-rellich, with $-\Delta \ge 0$, gives
 $$ -\Delta + V \ge -\frac{1}{1 - \alpha} \Big( \frac{N^4}{64 \pi^2 \alpha^3} + \lVert V_2 \rVert_\infty \Big) . $$ {#eq:schr-explicit-bound}

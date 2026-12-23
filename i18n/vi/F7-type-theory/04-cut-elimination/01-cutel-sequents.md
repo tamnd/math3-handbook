@@ -1,7 +1,7 @@
 ---
 title: Dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "00cf3587"
+source_hash: "8906e8e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Hàm `Id` của gói xây dựng phép suy dẫn này.
 
 Gói `examples/F7/seq` dùng các công thức của `examples/F7/cuho`. Một `Sequent` có một slice `Gamma` mà nó xem như một đa tập và một công thức `C`. Một `Deriv` có dãy suy diễn cuối của nó, tên quy tắc cuối cùng, công thức chính (công thức cắt đối với phép cắt của @sec:cutel-structural) và các phép suy dẫn của các tiền đề.
 
-::: algorithm alg:cutel-lj (Kiểm tra một phép suy dẫn trong LJ)
+::: algorithm alg:cutel-lj (Kiểm tra một phép suy dẫn trong LJ) {lean="none: Lean kiểm tra các suy diễn qua kiểu của chúng, nên không có bộ kiểm tra cho cây suy diễn thô"}
 Đầu vào: một phép suy dẫn $d$. Đầu ra: không có gì nếu mọi bước của $d$ là một trường hợp của một quy tắc của LJ, và nếu không thì một bước không phải như vậy, cùng với lý do. Các tiền đề của một quy tắc được kiểm tra trước quy tắc, nên bước được báo cáo có các bước đúng phía trên nó.
 
 1. Kiểm tra các phép suy dẫn của các tiền đề của $d$; nếu một trong số chúng thất bại, trả về thất bại đó.

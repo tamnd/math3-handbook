@@ -8,7 +8,7 @@ A closed term $F : \mathrm{Nat} \to \mathrm{Nat}$ of System F defines a function
 
 A function $f : \mathbb{N}^k \to \mathbb{N}$ is *definable* in System F if a closed term $F : \mathrm{Nat} \to \dots \to \mathrm{Nat}$ with $k$ arguments has $F\,\overline{n_1} \cdots \overline{n_k} =_\beta \overline{f(n_1, \dots, n_k)}$ for all arguments. A computable function is provably total in $\mathsf{PA}_2$ if some program for it can be proved in $\mathsf{PA}_2$ to halt on every input.
 
-::: theorem thm:girsn-representable (Girard)
+::: theorem thm:girsn-representable (Girard) {lean="none: the statement needs provable totality in second-order arithmetic, which is not defined in Lean"}
 A function $f : \mathbb{N}^k \to \mathbb{N}$ is definable in System F if and only if it is computable and provably total in $\mathsf{PA}_2$.
 :::
 
@@ -19,7 +19,7 @@ The theorem is stated without proof [@girard1972; @girard1989]. One direction fo
 The simply typed calculus with the numerals at one type defines only the extended polynomials (@thm:stlc-schwichtenberg). System F iterates at any type, and an iteration at the type $\mathrm{Nat} \to \mathrm{Nat}$ goes beyond primitive recursion. Let
 $$ \mathrm{ack} = \lambda m{:}\mathrm{Nat}.\,m\,[\mathrm{Nat} \to \mathrm{Nat}]\,G\,\mathrm{succ}, \qquad G = \lambda f{:}\mathrm{Nat} \to \mathrm{Nat}.\lambda n{:}\mathrm{Nat}.\,n\,[\mathrm{Nat}]\,f\,(f\,\overline{1}). $$
 
-::: proposition prop:girsn-ackermann (Ackermann-Péter in System F)
+::: proposition prop:girsn-ackermann (Ackermann-Péter in System F) {lean="none: only the typing and the equations are in reach; the bound on the number of reduction steps needs a cost model of reduction in System F"}
 1. The term $\mathrm{ack}$ has the type $\mathrm{Nat} \to \mathrm{Nat} \to \mathrm{Nat}$, and $\mathrm{ack}\,\overline{m}\,\overline{n} =_\beta \overline{A(m, n)}$ for the Ackermann-Péter function $A$ of @def:prec-ackermann.
 2. The number of steps of any reduction of the erasure of $\mathrm{ack}\,\overline{m}\,\overline{m}$ to its normal form is not bounded by any primitive recursive function of $m$. The same holds for the term itself, whose reductions have at least as many steps as their erasures.
 :::

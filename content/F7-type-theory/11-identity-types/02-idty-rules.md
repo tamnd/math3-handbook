@@ -45,7 +45,7 @@ Lean's `Eq.rec` is the based form, with the motive into any sort $\mathrm{Sort}\
 
 The kernel of Chapter 9 already accepts the declaration of `Id` above. Its recursor `Id.rec.{1}` is based path induction with the motive into `Type`, and all the operations on paths of this chapter are definitions on top of it.
 
-::: algorithm alg:idty-j (The identity type and J in the kernel)
+::: algorithm alg:idty-j (The identity type and J in the kernel) {lean="none: the kernel of Chapter 9 has no inductive declarations, so Id and its recursor cannot be checked by it"}
 Input: the environment of @alg:cic-kernel with `Nat` and `Bool`. Output: the environment with `Id`, its recursor, and the definition `J`, each one checked.
 
 1. Add the declaration of `Id`. The kernel checks the five conditions of @def:cic-inductive and makes the type former, the constructor `Id.refl` and the recursor `Id.rec.{u}`.

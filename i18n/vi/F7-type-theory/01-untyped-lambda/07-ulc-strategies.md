@@ -1,7 +1,7 @@
 ---
 title: Các chiến lược
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "a5c34dec"
+source_hash: "c0891a5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Hai chiến lược trong hai đồ thị rút gọn. Trái, đồ thị của $
 
 Thứ tự áp dụng thất bại trên $(\lambda x.y)\,\Omega$ vì nó rút gọn một đối số mà sau đó hàm xóa đi. Thứ tự chuẩn tắc không bao giờ làm điều này: nó chỉ co một redex khi không redex nào ở bên trái nó có thể xóa hay sao chép nó. Đây là ý tưởng của định lý tiếp theo.
 
-::: theorem thm:ulc-normalization (Chuẩn hóa)
+::: theorem thm:ulc-normalization (Chuẩn hóa) {lean="none: chứng minh cần định lý chuẩn hóa thứ tự, một định lý dài mà Lean chưa có"}
 Nếu $M$ có một dạng chuẩn tắc $N$, thì phép rút gọn của $M$ theo thứ tự chuẩn tắc là hữu hạn và kết thúc tại $N$.
 :::
 

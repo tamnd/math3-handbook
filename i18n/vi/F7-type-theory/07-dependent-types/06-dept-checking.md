@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra kiểu với kiểu phụ thuộc"
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "dfd2d603"
+source_hash: "1d82d2d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một phán đoán cần đến quy tắc chuyển đổi. Kiểu mong đợi đ
 
 Một hệ kiểu thuần là có tính hàm nếu $s : s'$ và $s : s''$ cho $s' = s''$, và các quy tắc $(s_1, s_2, s_3)$ và $(s_1, s_2, s_3')$ cho $s_3 = s_3'$. Kết luận của quy tắc chuyển đổi có cùng hạng thức với tiền đề của nó, nên bộ kiểm tra phải biết dùng nó ở đâu, và phải quyết định được $A \equiv B$. Định lý dưới đây giải quyết vấn đề thứ hai, còn kiểm tra kiểu hai chiều giải quyết vấn đề thứ nhất.
 
-::: theorem thm:dept-decidable (Quyết định phép chuyển đổi)
+::: theorem thm:dept-decidable (Quyết định phép chuyển đổi) {lean="none: chứng minh cần tính hợp lưu của phép rút gọn beta trên mọi hạng thức và tính chuẩn hóa của các hạng thức có kiểu, những việc dài"}
 1. Các bước của @def:dept-conversion là hợp lưu, và $A \equiv B$ đúng khi và chỉ khi $A$ và $B$ rút gọn về một hạng thức chung.
 2. Nếu $A$ và $B$ chuẩn hóa mạnh, thì $A \equiv B$ đúng khi và chỉ khi các dạng chuẩn tắc của chúng bằng nhau sai khác tên các biến bị buộc. Do đó phép chuyển đổi quyết định được trên các hạng thức chuẩn hóa mạnh.
 3. Trong một hệ kiểu thuần có tính hàm mà các hạng thức có kiểu của nó chuẩn hóa mạnh, chẳng hạn mỗi đỉnh của khối lập phương λ, phán đoán $\Gamma \vdash t : A$ quyết định được.
@@ -76,7 +76,7 @@ Với phần 2, một hạng thức chuẩn tắc là một λ, một cặp, m�
 
 Một hạng thức không chuẩn tắc cần chú thích kiểu: trong $(\lambda x.\,x)\,\mathrm{zero}$ λ ở đầu chỉ có thể được kiểm tra, nhưng $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ suy ra $\mathrm{Nat}$.
 
-::: algorithm alg:dept-check (Kiểm tra hai chiều cho Π và Σ)
+::: algorithm alg:dept-check (Kiểm tra hai chiều cho Π và Σ) {lean="none: các hạng thức trong Lean không có kiểu Sigma, không có cặp và không có chữ ký"}
 Đầu vào: một chữ ký, một ngữ cảnh, và $c$ cùng một kiểu $A$, hoặc $e$. Đầu ra: thành công hoặc kiểu của $e$, kèm một nhật ký các chế độ, hoặc quy tắc đầu tiên thất bại.
 
 1. Để kiểm tra $c \Leftarrow A$: nếu $c$ là một λ và $A$ là một kiểu Π, hoặc $c$ là một cặp và $A$ là một kiểu Σ, dùng quy tắc của @eq:dept-check. Ngược lại, suy ra $c \Rightarrow A'$ và thử $A' \equiv A$.
@@ -136,7 +136,7 @@ dept: Vec zero and Vec (succ zero) are not convertible
 
 **Chuẩn hóa bằng tính giá trị** gán cho một hạng thức một nghĩa trong ngôn ngữ chủ rồi đọc ngược nó thành một hạng thức chuẩn tắc. Một λ trở thành một bao đóng Go, nên ngôn ngữ chủ thực hiện mỗi bước β. Một giá trị là một bao đóng, một cặp, một loại, một kiểu Π hoặc kiểu Σ, hoặc một giá trị trung tính có một biến ở đầu.
 
-::: algorithm alg:dept-nbe (Chuẩn hóa bằng tính giá trị)
+::: algorithm alg:dept-nbe (Chuẩn hóa bằng tính giá trị) {lean="none: phép định giá thành các bao đóng cần một miền giá trị, mà Lean chưa định nghĩa"}
 Đầu vào: một hạng thức $t$ và một giá trị cho mỗi biến tự do. Đầu ra: dạng chuẩn tắc của $t$.
 
 1. Tính giá trị. Một biến nhận giá trị của nó, và một hằng được định nghĩa nhận giá trị của định nghĩa của nó. Một λ trở thành một bao đóng tính giá trị của thân với đối số của nó được thêm vào. Với $f\,a$, gọi bao đóng của $f$ trên giá trị của $a$, hoặc dựng một phép áp dụng trung tính nếu $f$ không cho bao đóng. Các phép chiếu tương tự, và một chú thích kiểu $(c : A)$ có giá trị như $c$.
@@ -190,7 +190,7 @@ fst ((λz. z), w) a  ⇝  a
 Chuẩn hóa bằng tính giá trị của $(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$. Phép tính giá trị cho một bao đóng. Phép đọc ngược gọi nó trên một biến mới $x$, được giá trị trung tính $\mathrm{succ}\,(\mathrm{succ}\,x)$, và đọc ngược giá trị đó dưới $\lambda x$.
 :::
 
-::: proposition prop:dept-nbe (Chuẩn hóa bằng tính giá trị là đúng)
+::: proposition prop:dept-nbe (Chuẩn hóa bằng tính giá trị là đúng) {lean="none: chứng minh cần một mô hình của chuẩn hóa bằng định giá, một việc dài"}
 Cho $t$ là một hạng thức chuẩn hóa mạnh. Khi đó @alg:dept-nbe trên $t$, với mỗi biến tự do được gửi tới chính nó như một giá trị trung tính, dừng và trả về dạng chuẩn tắc của $t$ sai khác tên các biến bị buộc.
 :::
 
