@@ -1,7 +1,7 @@
 ---
 title: "Ví dụ"
 source: content/N12-spectral-theory/02-self-adjointness/04-sadj-examples.md
-source_hash: "38daa306"
+source_hash: "0cf45d6d"
 translator: agent
 reviewed_by: ""
 ---

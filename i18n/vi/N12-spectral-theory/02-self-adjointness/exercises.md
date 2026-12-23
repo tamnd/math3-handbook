@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N12-spectral-theory/02-self-adjointness/exercises.md
-source_hash: "3dde9fcd"
+source_hash: "f1bb60d5"
 translator: agent
 reviewed_by: ""
 ---

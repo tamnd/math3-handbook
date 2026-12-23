@@ -41,7 +41,6 @@ Every $u \in L^2(0, \infty)$ is a superposition of these functions, $u(x) = \sqr
 ## The oscillator
 
 ::: proposition prop:spub-oscillator (The oscillator)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Let $H = -\frac{d^2}{dx^2} + 4\pi^2 x^2$ on $\mathcal{S}(\mathbb{R})$, and let $e_n$ be the normalized Hermite functions of @thm:plch-hermite-basis. Then $H$ is essentially self-adjoint, and its closure $\bar H$ has the eigenvectors $e_n$ with the eigenvalues $\lambda_n = 2\pi(2n + 1)$. Its spectrum $\sigma(\bar H) = \{ 2\pi(2n + 1) : n \ge 0 \}$ is pure point, and $f(\bar H) u = \sum_{n \ge 0} f(\lambda_n) \langle e_n, u \rangle e_n$ on $D(f(\bar H)) = \{ u : \sum |f(\lambda_n)|^2 |\langle e_n, u \rangle|^2 < \infty \}$.
 :::
 

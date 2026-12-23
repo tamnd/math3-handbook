@@ -11,7 +11,6 @@ Let $A$ be self-adjoint and let $D \subset D(A)$ be a dense subspace with $e^{it
 ::: proof
 Let $U(t) = e^{itA}$ and $B = A|_D$, a densely defined symmetric operator. Let $y \perp \operatorname{ran}(B + i)$, $x \in D$ and $g(t) = \langle y, U(t) x \rangle$. By part 3 of @prop:ston-exp, $g'(t) = \langle y, i A U(t) x \rangle$, and $\langle y, (A + i) U(t) x \rangle = 0$ since $U(t) x \in D$, so $g' = g$. Then $g(t) = e^t g(0)$ is bounded, so $\langle y, x \rangle = g(0) = 0$, and $y = 0$ as $D$ is dense. For $\operatorname{ran}(B - i)$, $g' = -g$ and $t \to -\infty$ give the same.
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 So $\operatorname{ran}(B \pm i)$ is dense, and by @cor:sadj-essential-criterion $B$ is essentially self-adjoint. Its closure $\overline B$ is self-adjoint and $\overline B \subset A$, so $A = A^* \subset \overline B^* = \overline B$. Hence $\overline B = A$.
 :::
 
