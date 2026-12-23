@@ -10,7 +10,7 @@ A path $\gamma \colon [a, b] \to X$ is piecewise smooth here, unless we call it 
 $$ \int_{\partial D} \omega = \int_D d\omega , $$ {#eq:sdf-stokes}
 applied to the real and imaginary parts. The boundary $\partial D$ has the boundary orientation, with $D$ on its left. If $d\omega = 0$ on $D$, the integral over $\partial D$ is $0$.
 
-::: theorem thm:sdf-closed (Holomorphic differentials are closed)
+::: theorem thm:sdf-closed (Holomorphic differentials are closed) {lean="none: Mathlib has no differential forms on a manifold and no exterior derivative of such forms"}
 Let $\omega$ be a $1$-form of type $(1, 0)$ on a Riemann surface. Then $d\omega = 0$ if and only if $\omega$ is a holomorphic differential. In that case each point has a neighbourhood on which $\omega = dF$ with a holomorphic function $F$.
 :::
 
@@ -26,7 +26,7 @@ Local primitives give a closed form $\omega$ an integral along a path $\gamma$ t
 $$ \int_\gamma \omega = \sum_{j=1}^{n} \big( F_j(\gamma(t_j)) - F_j(\gamma(t_{j-1})) \big) . $$ {#eq:sdf-continuous-path}
 The sum does not depend on the discs. If $\gamma([t_{j-1}, t_j])$ lies in two discs, the two primitives differ by a constant on this connected set. A refinement of the subdivision does not change it. For a piecewise smooth path it is the integral above.
 
-::: lemma lem:sdf-homotopy (Homotopy invariance)
+::: lemma lem:sdf-homotopy (Homotopy invariance) {lean="none: Mathlib has no differential forms on a manifold and no line integrals along paths in a manifold"}
 Let $\omega$ be a closed $1$-form on $X$. If two continuous paths $\gamma_0$ and $\gamma_1$ with the same endpoints are homotopic with fixed endpoints, then $\int_{\gamma_0} \omega = \int_{\gamma_1} \omega$.
 :::
 
@@ -34,7 +34,7 @@ Let $\omega$ be a closed $1$-form on $X$. If two continuous paths $\gamma_0$ and
 Let $H \colon [0, 1]^2 \to X$ be a homotopy. By the Lebesgue number lemma (@thm:cpt-lebesgue-number) cut the square into $N^2$ equal squares, each mapped by $H$ into a chart disc. On each small square take one primitive. Then the integral of $\omega$ along the image of its boundary is a sum of differences of values at the four corners that cancel, so it is $0$. Add these equations over all the small squares. An inner edge occurs twice, in opposite directions, and cancels. What remains is the integral along the image of the boundary of $[0, 1]^2$. The two sides where $H$ is constant contribute $0$, and the other two contribute $\int_{\gamma_0} \omega - \int_{\gamma_1} \omega$.
 :::
 
-::: theorem thm:sdf-period-map (The period map of a closed form)
+::: theorem thm:sdf-period-map (The period map of a closed form) {lean="none: the statement integrates closed forms over the first homology of the surface, and Mathlib has no differential forms or line integrals on a manifold"}
 Let $X$ be a Riemann surface and $\omega$ a closed $1$-form on $X$. There is exactly one homomorphism
 $$ \operatorname{per}_\omega \colon H_1(X, \mathbb{Z}) \to \mathbb{C} \quad \text{with} \quad \operatorname{per}_\omega([\gamma]) = \int_\gamma \omega $$ {#eq:sdf-period-map}
 for each closed path $\gamma$. It is $0$ if and only if $\omega = dF$ for a smooth function $F$ on $X$. If $\omega$ is a holomorphic differential, such an $F$ is holomorphic.
@@ -46,7 +46,7 @@ Fix $x_0 \in X$. By @lem:sdf-homotopy, $[\gamma] \mapsto \int_\gamma \omega$ is 
 If $\omega = dF$, all integrals round closed paths are $0$. Conversely, let all of them be $0$. Then $F(x) = \int_{x_0}^x \omega$ does not depend on the path. Near each point $F$ differs from a local primitive by a constant, so $F$ is smooth and $dF = \omega$. If $\omega$ has type $(1, 0)$, then $\bar{\partial} F = 0$, and $F$ is holomorphic by @prop:sdf-holomorphic-dbar.
 :::
 
-::: definition def:sdf-period (Period)
+::: definition def:sdf-period (Period) {lean="none: the definition uses the period map of closed forms, which needs line integrals on a manifold that Mathlib does not have"}
 Let $\omega$ be a closed $1$-form on $X$ and $c \in H_1(X, \mathbb{Z})$. The number $\operatorname{per}_\omega(c)$ is the **period of a closed 1-form** $\omega$ along $c$, written $\int_c \omega$.
 :::
 
@@ -71,7 +71,7 @@ For $y^2 = x^3 - x$ the roots are $1, 0, -1$, and the integral is $\pi/M(\sqrt{2
 (a) The real points of $y^2 = x^3 - x$. The branch over $x \geq 1$ closes up at $\infty$, and the integral of $dx/y$ along it is the real period. (b) The means $a_n$ and $b_n$ from $a_0 = \sqrt{2}$ and $b_0 = 1$. (c) The gap $a_n - b_n$ on a logarithmic scale. The number of correct digits about doubles at each step.
 :::
 
-::: algorithm alg:sdf-agm (Periods of a cubic with three real roots)
+::: algorithm alg:sdf-agm (Periods of a cubic with three real roots) {lean="none: Mathlib has no arithmetic-geometric mean and no link between it and elliptic integrals"}
 Input: real numbers $e_1 > e_2 > e_3$ and a tolerance $\varepsilon > 0$.
 
 1. Set $a = \sqrt{e_1 - e_3}$ and $b = \sqrt{e_1 - e_2}$.
@@ -106,7 +106,7 @@ On $y^2 = h(x)$, a loop in the $x$-plane that goes round two roots of $h$ and av
 Four loops $c_1, \dots, c_4$ in the $x$-plane, each round two consecutive roots of $x^5 - 1$. The rotation $x \mapsto e^{2 \pi i/5} x$ takes each loop to the next, and it multiplies the period of $dx/y$ by $e^{2 \pi i/5}$, up to the sign that the choice of the lift gives.
 :::
 
-::: algorithm alg:sdf-loop-integral (Integral along a closed polygon)
+::: algorithm alg:sdf-loop-integral (Integral along a closed polygon) {lean="none: the proof that the method is correct needs error bounds for the quadrature and for following the branch of the square root, which Mathlib does not have"}
 Input: a polynomial $h$ and a function $f(x, y)$; vertices $c_0, \dots, c_{m - 1}$ of a closed polygon that avoids the roots of $h$ and the poles of $f$; a value $y_0$ with $y_0^2 = h(c_0)$; a number $N$ of parts.
 
 1. Set $S = 0$ and $y = y_0$. Take the sides $[c_i, c_{i + 1}]$ in order, with $c_m = c_0$, and cut each into $N$ equal parts.

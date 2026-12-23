@@ -1,7 +1,7 @@
 ---
 title: "Không gian L(D)"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "b9814928"
+source_hash: "209d49b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Số chiều của nó như một không gian vectơ phức được ký hiệu 
 
 Cho $D = \sum_p n_p \, p$. Một hàm $f \neq 0$ nằm trong $L(D)$ nếu $\operatorname{ord}_p f \geq - n_p$ với mỗi $p$. Tại nơi $n_p > 0$, ta cho phép một cực điểm cấp không quá $n_p$. Tại nơi $n_p < 0$, ta đòi một không điểm cấp ít nhất $- n_p$. Tại mọi điểm khác, $f$ phải chỉnh hình. Vì $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ khi $f$, $g$ và $f + g$ khác $0$, nên $L(D)$ là một không gian vectơ. Nếu $D \leq E$ thì $L(D) \subseteq L(E)$. Với $D = 0$, nó gồm các hàm chỉnh hình, nên $L(0) = \mathbb{C}$ và $l(0) = 1$.
 
-::: theorem thm:divl-dimension-bound (Các chặn đầu tiên cho l(D))
+::: theorem thm:divl-dimension-bound (Các chặn đầu tiên cho l(D)) {lean="none: chứng minh cần sự kiện một ước chính có bậc 0, điều này dựa trên bậc của một ánh xạ chỉnh hình mà Mathlib không có"}
 Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 
 1. Nếu $D \sim E$ thì $l(D) = l(E)$.
@@ -38,7 +38,7 @@ Vậy $l(D)$ chỉ phụ thuộc vào lớp của $D$. Chặn trong phần 4 đ�
 
 ## Mặt cầu
 
-::: proposition prop:divl-sphere-spaces (Các không gian trên mặt cầu)
+::: proposition prop:divl-sphere-spaces (Các không gian trên mặt cầu) {lean="none: các không gian L(D) trên mặt cầu Riemann cần mặt cầu như một đa tạp phức, mà Mathlib không có"}
 Với $n \geq 0$, không gian $L(n \infty)$ trên $\mathbb{P}^1$ gồm các đa thức bậc không quá $n$. Với mỗi ước $D$ trên $\mathbb{P}^1$ có bậc $d \geq 0$, ta có $l(D) = d + 1$.
 :::
 
@@ -48,7 +48,7 @@ Một hàm trong $L(n \infty)$ là hàm hữu tỉ không có cực điểm tron
 
 ## Xuyến
 
-::: proposition prop:divl-torus-spaces (Các không gian trên một xuyến)
+::: proposition prop:divl-torus-spaces (Các không gian trên một xuyến) {lean="none: chứng minh cần phép đếm các không điểm và các cực điểm của một hàm eliptic, mà Mathlib không có"}
 Cho $X = \mathbb{C}/\Lambda$.
 
 1. Ta có $L(0) = L([0]) = \mathbb{C}$. Với $n \geq 2$, các hàm $1, \wp, \wp', \dots, \wp^{(n - 2)}$ lập thành một cơ sở của $L(n [0])$. Vậy $l(n [0]) = n$ với $n \geq 1$.
@@ -67,7 +67,7 @@ Trên xuyến, $l(D) = \deg D$ khi bậc dương, ít hơn một so với trên 
 Cho $h$ là một đa thức bậc $2g + 1$ có các nghiệm phân biệt, với $g \geq 1$, và cho $X$ là mặt compact $y^2 = h(x)$ giống $g$. Mặt này có một điểm $\infty$ duy nhất nằm trên $x = \infty$. Trong các bản đồ @eq:sdf-hyperelliptic-charts, hàm $v$ là một bản đồ tại đó, $u = 1/x$ có cấp $2$ và $y = v/u^{g + 1}$ có cấp $1 - 2(g + 1)$. Vậy
 $$ \operatorname{ord}_\infty x = -2 , \qquad \operatorname{ord}_\infty y = -(2g + 1) . $$ {#eq:divl-hyperelliptic-orders}
 
-::: proposition prop:divl-hyperelliptic-basis (Các hàm chỉ có cực điểm tại vô cùng)
+::: proposition prop:divl-hyperelliptic-basis (Các hàm chỉ có cực điểm tại vô cùng) {lean="none: chứng minh cần cấp của x và y tại các điểm của y² = h(x), đọc trong các bản đồ mà Mathlib không có"}
 Cho $X$ là mặt $y^2 = h(x)$ với $\deg h = 2g + 1$. Các hàm phân hình trên $X$ không có cực điểm ngoài $\infty$ là các hàm $a(x) + b(x) \, y$ với $a$ và $b$ là đa thức. Với $n \geq 0$, các hàm
 $$ x^i y^j , \qquad i \geq 0 , \quad j \in \{ 0, 1 \} , \quad 2i + (2g + 1) j \leq n , $$ {#eq:divl-hyperelliptic-basis}
 lập thành một cơ sở của $L(n \infty)$.
