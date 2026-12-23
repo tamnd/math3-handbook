@@ -1,7 +1,7 @@
 ---
 title: "Không gian thấu kính và mặt cầu Poincaré"
 source: content/G8-riemannian-geometry/10-space-forms/05-scc-lens.md
-source_hash: "13e12051"
+source_hash: "30a9292e"
 translator: agent
 reviewed_by: ""
 ---

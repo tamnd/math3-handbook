@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp phẳng có số chiều thấp"
 source: content/G8-riemannian-geometry/10-space-forms/07-scc-flat.md
-source_hash: "8de45ca9"
+source_hash: "e4e9d246"
 translator: agent
 reviewed_by: ""
 ---
