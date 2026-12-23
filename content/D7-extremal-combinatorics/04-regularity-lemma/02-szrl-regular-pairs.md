@@ -23,9 +23,6 @@ $$ \lvert d(X, Y) - d(A, B) \rvert \le \varepsilon $$
 for all sets $X \subseteq A$ and $Y \subseteq B$ with $\lvert X \rvert \ge \varepsilon \lvert A \rvert$ and $\lvert Y \rvert \ge \varepsilon \lvert B \rvert$. If the pair is not $\varepsilon$-regular, then sets $X$ and $Y$ of these sizes with $\lvert d(X, Y) - d(A, B) \rvert > \varepsilon$ are called a *witness*.
 :::
 
-::: lean def:szrl-regular-pair
-:::
-
 The number $\varepsilon$ has two tasks: it is the allowed error, and it says which sets are large enough to count. So an $\varepsilon$-regular pair is $\varepsilon'$-regular for each $\varepsilon' \ge \varepsilon$. For $\varepsilon \ge 1$ every pair is $\varepsilon$-regular, since densities lie in $[0, 1]$. @fig:szrl-regular-pair compares two pairs with a density of about $\frac{1}{2}$.
 
 ::: figure fig:szrl-regular-pair {fig=d7-szrl-regular-pair width=0.95}

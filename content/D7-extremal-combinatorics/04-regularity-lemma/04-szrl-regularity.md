@@ -10,9 +10,6 @@ Let $0 < \varepsilon \le 1$, and let $m_0 \ge 1$ be an integer. There is an inte
 In particular, for $m_0 = 1$: every graph has an $\varepsilon$-regular partition with at most $M(\varepsilon, 1)$ parts.
 :::
 
-::: lean thm:szrl-regularity
-:::
-
 ::: proof
 Plan: we apply @lem:szrl-energy-boost as long as the partition is not regular. The bound for the energy gives a bound for the number of steps, and this gives a bound for the number of parts.
 
@@ -41,9 +38,6 @@ If an equitable partition of $n$ elements has $k$ parts, then each part has $\lf
 
 ::: theorem thm:szrl-equitable (Regularity lemma with equal parts)
 Let $0 < \varepsilon \le 1$, and let $m_0 \ge 1$ be an integer. There is an integer $M = M(\varepsilon, m_0)$ with the following property. Every graph with $n \ge m_0$ vertices has an equitable partition $\{V_1, \dots, V_k\}$ of its vertex set with $m_0 \le k \le M$, and at most $\varepsilon k^2$ of the $k^2$ ordered pairs $(V_i, V_j)$, with $i = j$ allowed, are not $\varepsilon$-regular.
-:::
-
-::: lean thm:szrl-equitable
 :::
 
 ::: lemma lem:szrl-equalize (Making the parts equal)
