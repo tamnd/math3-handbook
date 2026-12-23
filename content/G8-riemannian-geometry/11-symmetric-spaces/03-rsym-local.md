@@ -18,11 +18,11 @@ For a Riemannian manifold $M$ the following statements are equivalent.
 If they hold, then $\exp_p(v) \mapsto \exp_p(-v)$ is an isometry of each normal ball around $p$.
 :::
 
-The last step from $\nabla R = 0$ to an isometry is a case of the method of @thm:jac-cartan. We need it for two manifolds. Say that a linear isometry $I \colon T_xM \to T_{\bar{x}}\bar{M}$ *keeps the curvature* if $I(R(u, v)w) = \bar{R}(Iu, Iv)Iw$ for all $u, v, w$.
+The step from $\nabla R = 0$ to an isometry uses the method of @thm:jac-cartan, for two manifolds. Say that a linear isometry $I \colon T_xM \to T_{\bar{x}}\bar{M}$ *keeps the curvature* if $I(R(u, v)w) = \bar{R}(Iu, Iv)Iw$ for all $u, v, w$.
 
 ::: lemma lem:rsym-local-map (Extension to a normal ball)
 Let $M$ and $\bar{M}$ have $\nabla R = 0$ and $\nabla \bar{R} = 0$, and let $I \colon T_qM \to T_{\bar{q}}\bar{M}$ be a linear isometry that keeps the curvature. Let $B = \exp_q(B_\rho(0))$ be a normal ball, and let $\exp_{\bar{q}}$ be defined on $B_\rho(0)$. Then
-$$ \varphi = \exp_{\bar{q}} \circ I \circ (\exp_q|_{B_\rho(0)})^{-1} \colon B \to \bar{M} $$ {#eq:rsym-local-map}
+$$ \varphi = \exp_{\bar{q}} \circ I \circ (\exp_q|_{B_\rho(0)})^{-1} \colon B \to \bar{M} $$
 is a local isometry, and $d\varphi_x$ keeps the curvature for each $x \in B$.
 :::
 
@@ -33,9 +33,7 @@ Let $J$ be a Jacobi field along $\gamma$ with $J(0) = 0$. Put $\bar{J}(t) = I_t 
 :::
 
 ::: proof (Proof of @thm:rsym-parallel-curvature)
-*1 gives 2.* Let $s$ be the isometry near $p$ with $ds_p = -1$. It keeps $\nabla R$, so at $p$
-$$ -(\nabla_u R)(v, w)z = (\nabla_{-u} R)(-v, -w)(-z) = (\nabla_u R)(v, w)z . $$
-So $\nabla R = 0$ at $p$.
+*1 gives 2.* Let $s$ be the isometry near $p$ with $ds_p = -1$. It keeps $\nabla R$, so $-(\nabla_u R)(v, w)z = (\nabla_{-u} R)(-v, -w)(-z) = (\nabla_u R)(v, w)z$ at $p$. So $\nabla R = 0$ at $p$.
 
 *2 and 3 are equivalent.* For parallel $X, Y, Z$ along $\gamma$ the derivative of $R(X, Y)Z$ is $(\nabla_{\gamma'} R)(X, Y)Z$. All tuples of vectors at a point occur in this way.
 
@@ -48,7 +46,7 @@ If $K$ is a constant $k$, then $R(X, Y)Z = k(\langle Y, Z \rangle X - \langle X,
 
 ## From local to global
 
-Section 5.7 extends a map along one geodesic. On a complete simply connected manifold we can extend it along all curves, and the end does not depend on the curve.
+On a complete simply connected manifold the map of the lemma goes on along all curves, and the end does not depend on the curve.
 
 ::: theorem thm:rsym-global (Global isometries)
 Let $M$ and $\bar{M}$ be complete connected locally symmetric spaces, and let $M$ be simply connected. Let $L \colon T_pM \to T_{\bar{p}}\bar{M}$ be a linear isometry that keeps the curvature. Then there is exactly one local isometry $\Phi \colon M \to \bar{M}$ with $\Phi(p) = \bar{p}$ and $d\Phi_p = L$. It is a covering. If $\bar{M}$ is simply connected too, $\Phi$ is an isometry.
@@ -61,8 +59,7 @@ In particular each complete simply connected locally symmetric space is a symmet
 ::: proof
 Let $E$ be the set of all triples $(x, \bar{x}, I)$ with $x \in M$, $\bar{x} \in \bar{M}$ and a linear isometry $I \colon T_xM \to T_{\bar{x}}\bar{M}$ that keeps the curvature. Let $\pi(x, \bar{x}, I) = x$.
 
-*$E$ is a covering of $M$.* By @lem:rgeo-uniformly-normal each point of $M$ has a neighbourhood $W$ and an $\varepsilon > 0$ such that for each $q \in W$ the set $\exp_q(B_\varepsilon(0))$ is a normal ball that contains $W$. We may take $W$ connected. Let $e = (q, \bar{q}, I) \in E$ with $q \in W$. By @lem:rsym-local-map there is a local isometry $\varphi_e \colon W \to \bar{M}$ with $\varphi_e(q) = \bar{q}$ and $d(\varphi_e)_q = I$. It gives the section
-$$ \sigma_e \colon W \to E, \qquad \sigma_e(y) = (y, \varphi_e(y), d(\varphi_e)_y) . $$
+*$E$ is a covering of $M$.* By @lem:rgeo-uniformly-normal each point of $M$ has a neighbourhood $W$ and an $\varepsilon > 0$ such that for each $q \in W$ the set $\exp_q(B_\varepsilon(0))$ is a normal ball that contains $W$. We may take $W$ connected. Let $e = (q, \bar{q}, I) \in E$ with $q \in W$. By @lem:rsym-local-map there is a local isometry $\varphi_e \colon W \to \bar{M}$ with $\varphi_e(q) = \bar{q}$ and $d(\varphi_e)_q = I$. It gives the section $\sigma_e(y) = (y, \varphi_e(y), d(\varphi_e)_y)$ on $W$.
 If $\sigma_e$ and $\sigma_{e'}$ agree at one point of $W$, then $\varphi_e = \varphi_{e'}$ by @thm:rgeo-isometry-rigidity. So the sets $\sigma_e(W)$ are equal or disjoint, and together they are $\pi^{-1}(W)$. Give $E$ the topology in which all these $\sigma_e$ are homeomorphisms onto open sets. By the same rigidity the topologies for different $W$ agree. Then $\pi$ is a covering.
 
 *The section.* Since $M$ is simply connected, @cor:covr-simply-connected-lift lifts $\mathrm{id} \colon M \to M$ to a continuous $\sigma \colon M \to E$ with $\sigma(p) = (p, \bar{p}, L)$. Near each point $\sigma$ is one of the sections $\sigma_e$. So the second entry of $\sigma$ is a local isometry $\Phi$ with $d\Phi_p = L$. It is unique by @thm:rgeo-isometry-rigidity, and it is a covering by @thm:hori-covering. A covering of a simply connected space by a connected space is a homeomorphism.
@@ -70,7 +67,7 @@ If $\sigma_e$ and $\sigma_{e'}$ agree at one point of $W$, then $\varphi_e = \va
 For the last statement take $\bar{M} = M$, $\bar{p} = p$ and $L = -1$.
 :::
 
-The theorem has three uses here. The universal cover of a complete locally symmetric space is a symmetric space. A complete simply connected space with constant curvature is $\mathbb{R}^n$, $S^n$ or $\mathbb{H}^n$ up to scale. And in a simply connected symmetric space the isometries that fix $p$ are the linear isometries of $T_pM$ that keep $R_p$.
+So the universal cover of a complete locally symmetric space is a symmetric space. In a simply connected symmetric space the isometries that fix $p$ are the linear isometries of $T_pM$ that keep $R_p$.
 
 ::: example ex:rsym-lens (A space that is only locally symmetric)
 Let $p \ge 3$, $\omega = e^{2\pi i/p}$, and let $L(p, 1)$ be the quotient of $S^3 \subset \mathbb{C}^2$ by $x \mapsto \omega x$. It has $K = 1$, so it is locally symmetric. The group $\mathrm{U}(2)$ commutes with $\omega$ and is transitive on $S^3$, so $L(p, 1)$ is homogeneous.

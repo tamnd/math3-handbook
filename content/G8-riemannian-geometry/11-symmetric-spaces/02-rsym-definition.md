@@ -16,8 +16,6 @@ whenever $\exp_p$ is defined at $v$.
 A symmetric space $M$ is complete, and for all $x, y \in M$ there is an isometry $\varphi$ with $\varphi(x) = y$.
 :::
 
-*Plan:* turn a geodesic round near its end, and it goes on. Then turn a shortest geodesic round at its middle.
-
 ::: proof
 Let $\gamma \colon [0, b) \to M$ be a geodesic with $b < \infty$. Choose $t_0$ with $\frac{b}{2} < t_0 < b$, and let $s$ be the symmetry at $\gamma(t_0)$. The curve $c(t) = s(\gamma(2t_0 - t))$ is a geodesic on $(2t_0 - b, 2t_0]$. It has $c(t_0) = \gamma(t_0)$ and $c'(t_0) = ds(-\gamma'(t_0)) = \gamma'(t_0)$. So $c$ continues $\gamma$ up to the time $2t_0 > b$. Hence each geodesic runs for all times, and $M$ is complete by @thm:hori-hopf-rinow.
 
@@ -31,9 +29,7 @@ So a symmetric space is a [[homogeneous-riemannian-manifold|homogeneous]] manifo
 In $\mathbb{R}^n$ two reflections in points give a translation: $2q - (2p - x) = x + 2(q - p)$. We do the same along a geodesic.
 
 ::: definition def:rsym-transvection (Transvection)
-Let $M$ be a symmetric space and $\gamma \colon \mathbb{R} \to M$ a geodesic that is not constant. For $t \in \mathbb{R}$ the isometry
-$$ \tau_t = s_{\gamma(t/2)} \circ s_{\gamma(0)} $$ {#eq:rsym-transvection}
-is a **transvection of a symmetric space**, along $\gamma$.
+Let $M$ be a symmetric space and $\gamma \colon \mathbb{R} \to M$ a geodesic that is not constant. For $t \in \mathbb{R}$ the isometry $\tau_t = s_{\gamma(t/2)} \circ s_{\gamma(0)}$ is a **transvection of a symmetric space**, along $\gamma$.
 :::
 
 ::: figure fig:rsym-transvection {fig=g8-rsym-transvection width=1.0}
@@ -57,20 +53,17 @@ Let $\tau_t$ be the transvections along $\gamma$.
 *The field.* The flow $\tau$ consists of isometries, so $X$ is a Killing field, and $X_{\gamma(s)} = \gamma'(s)$ by part 1. Let $v \in T_{\gamma(s)}M$, and let $c$ be a curve with $c'(0) = v$. By @eq:lcc-symmetry $\nabla_v X = D_u \partial_t \tau_t(c(u)) = D_t \partial_u \tau_t(c(u)) = D_t \, d\tau_t(v)$ at $t = u = 0$. This is $0$, since $t \mapsto d\tau_t(v)$ is parallel.
 :::
 
-So parallel transport along a geodesic is the derivative of a motion of the whole space. @exr:rsym-transport uses this for closed broken geodesics.
+So parallel transport along a geodesic is the derivative of a motion of the whole space.
 
 ## Two families of examples
 
 ::: example ex:rsym-group (Compact groups)
-Let $G$ be a connected Lie group with a bi-invariant metric. Each compact connected Lie group has one (@prop:rmet-biinvariant). The inversion $s_e(x) = x^{-1}$ has the derivative $-1$ at $e$. For $h \in G$ we have $x^{-1} = h^{-1} (x h^{-1})^{-1}$. So the derivative of $s_e$ at $h$ is the derivative of a right translation, then $-1$ on $T_eG$, then the derivative of a left translation. Hence $s_e$ is an isometry. The symmetry at $g$ is
-$$ s_g(x) = g \, x^{-1} g . $$ {#eq:rsym-group-symmetry}
+Let $G$ be a connected Lie group with a bi-invariant metric. Each compact connected Lie group has one (@prop:rmet-biinvariant). The inversion $s_e(x) = x^{-1}$ has the derivative $-1$ at $e$. For $h \in G$ we have $x^{-1} = h^{-1} (x h^{-1})^{-1}$. So the derivative of $s_e$ at $h$ is the derivative of a right translation, then $-1$ on $T_eG$, then the derivative of a left translation. Hence $s_e$ is an isometry. The symmetry at $g$ is $s_g(x) = g \, x^{-1} g$.
 The curve $\gamma(t) = \exp(tX)$ is a geodesic, since $\nabla_X X = \frac{1}{2}[X, X] = 0$ (@prop:lcc-biinvariant). The transvections along it are $\tau_t(x) = \exp(\frac{t}{2}X) \, x \exp(\frac{t}{2}X)$.
 :::
 
 ::: example ex:rsym-cpn (Complex projective space)
-The group $\mathrm{U}(n + 1)$ acts on $\mathbb{CP}^n$ by isometries, and it moves each point to each other point. Let $p = [1 : 0 : \dots : 0]$. The diagonal matrix $\operatorname{diag}(1, -1, \dots, -1)$ gives the map
-$$ [1 : z_1 : \dots : z_n] \mapsto [1 : -z_1 : \dots : -z_n] . $$
-In the chart $z$ it is $z \mapsto -z$. So it is the symmetry at $p$, and $\mathbb{CP}^n$ is a symmetric space. Its fixed points are $p$ and all points $[0 : z_1 : \dots : z_n]$, which form a $\mathbb{CP}^{n-1}$.
+The group $\mathrm{U}(n + 1)$ acts on $\mathbb{C}P^n$ by isometries, and it moves each point to each other point. Let $p = [1 : 0 : \dots : 0]$. The diagonal matrix $\operatorname{diag}(1, -1, \dots, -1)$ gives the map $[1 : z] \mapsto [1 : -z]$ with $z \in \mathbb{C}^n$. So it is the symmetry at $p$, and $\mathbb{C}P^n$ is a symmetric space. Its fixed points are $p$ and all points $[0 : z]$, which form a $\mathbb{C}P^{n-1}$.
 :::
 
 A symmetry can have other fixed points than $p$, but $p$ is always isolated among them, by @eq:rsym-exp.

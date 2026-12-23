@@ -12,16 +12,12 @@ Let $X, Y, Z \in \mathfrak{p}$.
 $$ R(X, Y)Z = -[[X, Y], Z] . $$ {#eq:rsym-curvature}
 :::
 
-The formula is the same for all metrics that $G$ keeps. The sectional curvature still depends on the metric, through the inner product: for orthonormal $X, Y$ it is $-\langle [[X, Y], Y], X \rangle$.
+The formula is the same for all metrics that $G$ keeps. Only $K(X, Y) = -\langle [[X, Y], Y], X \rangle$ for orthonormal $X, Y$ depends on the metric.
 
 ::: proof
-*Part 1.* We have $s_o(\exp(tX)x) = \exp(-tX)s_o(x)$, so $s_o$ takes the field $X^*$ to $-X^*$. It keeps $\nabla$ and is $-1$ at $o$. So for $v \in T_oM$ the vector $\nabla_v X^*$ goes to $\nabla_{-v}(-X^*) = \nabla_v X^*$ and also to $-\nabla_v X^*$. Hence
-$$ \nabla X^* = 0 \quad \text{at } o, \text{ for } X \in \mathfrak{p} . $$ {#eq:rsym-parallel}
-Let $c$ be the geodesic with $c'(0) = X$, and let $X'$ be the velocity field of the transvections along $c$. Both $X^*$ and $X'$ are Killing fields with the value $X$ and the derivative $0$ at $o$ (@prop:rsym-transvection). Along each geodesic from $o$ they are Jacobi fields with the same data at $o$ (@prop:jac-killing). So $X^* = X'$, and the flows agree: $\exp(tX) = \tau_t$ on $M$. In particular $\exp(tX)o = \tau_t(o) = c(t)$.
+*Part 1.* We have $s_o(\exp(tX)x) = \exp(-tX)s_o(x)$, so $s_o$ takes the field $X^*$ to $-X^*$. It keeps $\nabla$ and is $-1$ at $o$. So for $v \in T_oM$ the vector $\nabla_v X^*$ goes to $\nabla_{-v}(-X^*) = \nabla_v X^*$ and also to $-\nabla_v X^*$. Hence $\nabla X^* = 0$ at $o$ for $X \in \mathfrak{p}$. Let $c$ be the geodesic with $c'(0) = X$, and let $X'$ be the velocity field of the transvections along $c$. Both $X^*$ and $X'$ are Killing fields with the value $X$ and the derivative $0$ at $o$ (@prop:rsym-transvection). Along each geodesic from $o$ they are Jacobi fields with the same data at $o$ (@prop:jac-killing). So $X^* = X'$, and the flows agree: $\exp(tX) = \tau_t$ on $M$. In particular $\exp(tX)o = \tau_t(o) = c(t)$.
 
-*Part 2.* Let $W$ be a vector field near $o$ and $X \in \mathfrak{p}$. Since $\nabla$ has no torsion, @eq:rsym-parallel gives $\nabla_{X^*}W = [X^*, W]$ at $o$. The flow of $Y^*$ keeps $\nabla$, so for all fields $V, W$
-$$ [Y^*, \nabla_V W] = \nabla_{[Y^*, V]}W + \nabla_V [Y^*, W] $$
-by @prop:vff-lie-derivative. We use both at $o$, where $[X^*, Y^*] = \nabla_{X^*}Y^* - \nabla_{Y^*}X^* = 0$:
+*Part 2.* Let $W$ be a vector field near $o$ and $X \in \mathfrak{p}$. Since $\nabla$ has no torsion and $\nabla X^* = 0$ at $o$, we have $\nabla_{X^*}W = [X^*, W]$ there. The flow of $Y^*$ keeps $\nabla$, so $[Y^*, \nabla_V W] = \nabla_{[Y^*, V]}W + \nabla_V [Y^*, W]$ for all fields $V, W$ by @prop:vff-lie-derivative. We use both at $o$, where $[X^*, Y^*] = \nabla_{X^*}Y^* - \nabla_{Y^*}X^* = 0$:
 $$ \nabla_{X^*} \nabla_{Y^*} Z^* = [X^*, \nabla_{Y^*} Z^*] = \nabla_{[X^*, Y^*]}Z^* + \nabla_{Y^*}[X^*, Z^*] = [Y^*, [X^*, Z^*]] . $$
 The two sign changes of the brackets cancel, so this is $[Y, [X, Z]]^*$. Exchange $X$ and $Y$ and subtract. The term $\nabla_{[X^*, Y^*]}Z^*$ is $0$ at $o$, so
 $$ R(X, Y)Z = [Y, [X, Z]] - [X, [Y, Z]] = -[[X, Y], Z] $$
@@ -29,20 +25,19 @@ by the identity of Jacobi. It lies in $\mathfrak{p}$ by @eq:rsym-brackets.
 :::
 
 ::: example ex:rsym-signs (The sign on $S^2$ and $\mathbb{H}^2$)
-Let $E_1, E_2, E_3$ be the basis of $\mathfrak{so}(3)$ with $[E_1, E_2] = E_3$ and its cyclic forms. For the stabilizer of a point, with the Lie algebra $\mathbb{R}E_3$, we have $\mathfrak{p} = \mathbb{R}E_1 + \mathbb{R}E_2$. For the unit sphere $E_1, E_2$ are orthonormal, and
-$$ R(E_1, E_2)E_2 = -[E_3, E_2] = E_1 , \qquad K = 1 . $$
+Let $E_1, E_2, E_3$ be the basis of $\mathfrak{so}(3)$ with $[E_1, E_2] = E_3$ and its cyclic forms. For the stabilizer of a point, with the Lie algebra $\mathbb{R}E_3$, we have $\mathfrak{p} = \mathbb{R}E_1 + \mathbb{R}E_2$. For the unit sphere $E_1, E_2$ are orthonormal, and $R(E_1, E_2)E_2 = -[E_3, E_2] = E_1$, so $K = 1$.
 For $\mathbb{H}^2$ let $\mathrm{SL}(2, \mathbb{R})$ act on the upper half plane, with $K = \mathrm{SO}(2)$ and $o = i$. Here $\sigma(g) = (g^{\mathsf{T}})^{-1}$, so $\mathfrak{p}$ consists of the symmetric matrices of trace $0$. Let $X = \frac{1}{2}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ and $Y = \frac{1}{2}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. The curve $\exp(tX)i = e^t i$ has speed $1$, and $X, Y$ are orthonormal. We get $[X, Y] = \frac{1}{2}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ and $[[X, Y], Y] = X$. So $R(X, Y)Y = -X$ and $K = -1$.
 :::
 
 ::: example ex:rsym-group-curvature (Groups again)
 In @ex:rsym-group-pair the element $(X, -X)$ of $\mathfrak{p}$ is the tangent vector $x = 2X$ of $U$ at $1$. For three such elements $-[[(X, -X), (Y, -Y)], (Z, -Z)]$ is $(W, -W)$ with $W = -[[X, Y], Z]$. In terms of $x, y, z$ this is
 $$ R(x, y)z = -\tfrac{1}{4}[[x, y], z] , \qquad \langle R(x, y)y, x \rangle = \tfrac{1}{4}|[x, y]|^2 , $$
-the formula of @exr:lcc-lie-group. The factor $\frac{1}{4}$ comes from $x = 2X$.
+the formula of @exr:lcc-lie-group.
 :::
 
 ## Totally geodesic subspaces
 
-Which subspaces of $\mathfrak{p}$ are tangent to a totally geodesic submanifold? The curvature gives the answer.
+Which subspaces of $\mathfrak{p}$ are tangent to a totally geodesic submanifold?
 
 ::: definition def:rsym-triple (Lie triple system)
 A subspace $\mathfrak{s} \subseteq \mathfrak{p}$ is a **Lie triple system** if $[[X, Y], Z] \in \mathfrak{s}$ for all $X, Y, Z \in \mathfrak{s}$.
@@ -65,10 +60,10 @@ A subspace $\mathfrak{s} \subseteq \mathfrak{p}$ is a **Lie triple system** if $
 *Geodesics.* A geodesic of $M$ that is tangent to $S$ at $x$ is $a\exp(tY)o = \exp(t \, \mathrm{Ad}(a)Y)x$ with $Y \in \mathfrak{s}$. It is the integral curve through $x$ of $(\mathrm{Ad}(a)Y)^*$. This field is tangent to $S$, so the geodesic stays in $S$ for small $|t|$. Hence $S$ is totally geodesic.
 :::
 
-The proof also shows how $S$ goes on. The geodesics from $o$ in the directions of $\mathfrak{s}$ run for all times, and the pieces $aS$ fit together. The result need not be a closed subset of $M$. In the flat torus $\mathbb{R}^2/\mathbb{Z}^2$ each line in $\mathfrak{p} = \mathbb{R}^2$ is a Lie triple system, and a line with irrational slope is dense.
+The union of all geodesics from $o$ in the directions of $\mathfrak{s}$ need not be a closed subset of $M$. In the flat torus $\mathbb{R}^2/\mathbb{Z}^2$ each line in $\mathfrak{p} = \mathbb{R}^2$ is a Lie triple system, and a line with irrational slope is dense.
 
 ::: check chk:rsym-curvature
 1. The metric on $\mathfrak{p}$ is multiplied by $c > 0$. What happens to $R(X, Y)Z$, and to $K$?
 2. Is $\mathfrak{p}$ a Lie algebra? When is a Lie triple system a Lie subalgebra?
-3. Find a plane in $\mathfrak{p}$ for $\mathbb{CP}^2$ that is not a Lie triple system. Use @eq:rcur-cpn.
+3. Find a plane in $\mathfrak{p}$ for $\mathbb{C}P^2$ that is not a Lie triple system. Use @eq:rcur-cpn.
 :::

@@ -2,7 +2,7 @@
 title: Symmetric pairs
 ---
 
-If $M$ is symmetric and $o \in M$, the symmetry $s_o$ acts on the isometries by $\varphi \mapsto s_o \varphi s_o$. This is an involution of the group. We now start from a group with an involution and build the space.
+If $M$ is symmetric and $o \in M$, the symmetry $s_o$ acts on the isometries by $\varphi \mapsto s_o \varphi s_o$. This is an involution of the group. We now go the other way, from a group with an involution to the space.
 
 ::: definition def:rsym-pair (Symmetric pair)
 Let $G$ be a connected Lie group, $\sigma \colon G \to G$ a smooth homomorphism with $\sigma \circ \sigma = \mathrm{id}$ and $\sigma \ne \mathrm{id}$, and $G^\sigma = \{g \in G : \sigma(g) = g\}$, with the component $(G^\sigma)_0$ of $e$. Let $K \subseteq G$ be a compact subgroup that is an embedded submanifold, with
@@ -22,7 +22,7 @@ Let $\mathrm{Ad}(g) = d(x \mapsto gxg^{-1})_e$. For $k \in K$ we have $\sigma(kg
 
 ## The quotient as a manifold
 
-G4 finds the smooth structure of a homogeneous space when a group acts on a given manifold. Here the manifold has to be made.
+In G4 a group acts on a given manifold. Here the manifold has to be made.
 
 ::: lemma lem:rsym-quotient (Quotients by compact subgroups)
 Let $K$ be a compact subgroup of a Lie group $G$ and an embedded submanifold, and let $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p}$ for a subspace $\mathfrak{p}$. Let $\pi \colon G \to G/K$ be the projection and $o = \pi(e)$. There is exactly one structure of a smooth manifold on $G/K$ for which $\pi$ is a submersion. With it $G$ acts smoothly on $G/K$, and $Y \mapsto \pi(\exp Y)$ is a diffeomorphism from a neighbourhood of $0$ in $\mathfrak{p}$ onto a neighbourhood of $o$.
@@ -35,7 +35,7 @@ Let $K$ be a compact subgroup of a Lie group $G$ and an embedded submanifold, an
 
 *Charts.* For $g \in G$ let $\psi_g \colon V \to G/K$, $\psi_g(Y) = g\exp(Y)K$. It is injective, continuous and open. If $g\exp(Y)K = h\exp(Y')K$, then $Y'$ is the first entry of $F^{-1}(h^{-1}g\exp(Y))$, a smooth function of $Y$. So the inverses of the $\psi_g$ form an atlas. On $gF(V \times K)$ the map $\pi$ is $gF(Y, k) \mapsto Y$ in the chart, a submersion.
 
-*Action and uniqueness.* The map $(a, g) \mapsto \pi(ag)$ is smooth and factors through the submersion $\mathrm{id} \times \pi$. So the action is smooth by @cor:sie-characteristic. The same corollary, for the identity of $G/K$ and two structures, shows the uniqueness.
+*Action and uniqueness.* The map $(a, g) \mapsto \pi(ag)$ is smooth and factors through the submersion $\mathrm{id} \times \pi$. So the action is smooth by @cor:sie-characteristic. For two structures the same corollary shows that the identity of $G/K$ is a diffeomorphism.
 :::
 
 ## The symmetric space of a pair
@@ -48,7 +48,7 @@ Let $(G, K)$ be a symmetric pair, $M = G/K$, and identify $\mathfrak{p}$ with $T
 :::
 
 ::: proof
-*Part 1.* For $k \in K$ and $Y \in \mathfrak{p}$ we have $k\exp(tY)K = \exp(t \, \mathrm{Ad}(k)Y)K$. So the derivative of $x \mapsto kx$ at $o$ is $\mathrm{Ad}(k)$ on $\mathfrak{p}$. If $G$ acts by isometries, $\mathrm{Ad}(K)$ keeps the inner product at $o$. Conversely let $\mathrm{Ad}(K)$ keep an inner product of $\mathfrak{p} = T_oM$. Carry it to $gK$ by $g$. The elements $gk$ carry it to the same inner product, so it is well defined, and $G$ keeps it. Near $o$ we may take $g = \exp Y$ at $\pi(\exp Y)$. This depends smoothly on the point by @lem:rsym-quotient, so the metric is smooth.
+*Part 1.* For $k \in K$ and $Y \in \mathfrak{p}$ we have $k\exp(tY)K = \exp(t \, \mathrm{Ad}(k)Y)K$. So the derivative of $x \mapsto kx$ at $o$ is $\mathrm{Ad}(k)$ on $\mathfrak{p}$. If $G$ acts by isometries, $\mathrm{Ad}(K)$ keeps the inner product at $o$. Conversely let $\mathrm{Ad}(K)$ keep an inner product of $\mathfrak{p} = T_oM$. Carry it to $gK$ by $g$. The elements $gk$ give the same inner product, so it is well defined, and $G$ keeps it. Near $o$ we may take $g = \exp Y$ at $\pi(\exp Y)$. This depends smoothly on the point by @lem:rsym-quotient, so the metric is smooth.
 
 An inner product that $\mathrm{Ad}(K)$ keeps exists. Take any inner product $\langle \, , \rangle'$ of $\mathfrak{p}$ and the mean of $\langle \mathrm{Ad}(k)X, \mathrm{Ad}(k)Y \rangle'$ over $k \in K$, with the invariant volume of the compact group $K$, as in the proof of @prop:rmet-biinvariant.
 
@@ -56,7 +56,7 @@ An inner product that $\mathrm{Ad}(K)$ keeps exists. Take any inner product $\la
 :::
 
 ::: example ex:rsym-sphere-pair (Spheres and projective spaces)
-Let $G = \mathrm{SO}(n + 1)$ with $n \ge 2$, $D = \operatorname{diag}(1, -1, \dots, -1)$ and $\sigma(g) = DgD$. The matrices with $\sigma(g) = g$ have two blocks, a number $\pm 1$ and an element of $\mathrm{O}(n)$ with the same determinant. For $K = (G^\sigma)_0 \cong \mathrm{SO}(n)$ we get $G/K = S^n$, and for $K = G^\sigma$ we get $\mathbb{RP}^n$. So one $\sigma$ can give two spaces. Here $\mathfrak{p}$ consists of the skew matrices with entries only in the first row and the first column.
+Let $G = \mathrm{SO}(n + 1)$ with $n \ge 2$, $D = \operatorname{diag}(1, -1, \dots, -1)$ and $\sigma(g) = DgD$. The matrices with $\sigma(g) = g$ have two blocks, a number $\pm 1$ and an element of $\mathrm{O}(n)$ with the same determinant. For $K = (G^\sigma)_0 \cong \mathrm{SO}(n)$ we get $G/K = S^n$, and for $K = G^\sigma$ we get $\mathbb{R}P^n$. So one $\sigma$ can give two spaces. Here $\mathfrak{p}$ consists of the skew matrices with entries only in the first row and the first column.
 :::
 
 ::: example ex:rsym-group-pair (A group as a quotient)

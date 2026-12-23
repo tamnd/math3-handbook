@@ -2,13 +2,13 @@
 title: Rank and maximal flats
 ---
 
-On $S^2$ two geodesics from a point meet again, and on $\mathbb{H}^2$ they go apart fast. In $\mathcal{P}_n$ the diagonal matrices behave like $\mathbb{R}^n$: $\operatorname{diag}(e^{x_1}, \dots, e^{x_n})$ and $\operatorname{diag}(e^{y_1}, \dots, e^{y_n})$ have the distance $|x - y|$. How large can such a flat part be?
+In $\mathcal{P}_n$ the diagonal matrices behave like $\mathbb{R}^n$: $\operatorname{diag}(e^{x_1}, \dots, e^{x_n})$ and $\operatorname{diag}(e^{y_1}, \dots, e^{y_n})$ have the distance $|x - y|$. How large can such a flat part be?
 
 ::: definition def:rsym-rank (Flats and rank)
 Let $M$ be a symmetric space. A *flat* of dimension $k$ is an isometric immersion $f \colon \mathbb{R}^k \to M$ that takes lines to geodesics. We also call its image a flat. It is a **maximal flat** if there is no flat $f' \colon \mathbb{R}^m \to M$ with $m > k$ and $f = f'|_{\mathbb{R}^k}$. The **rank of a symmetric space** is the largest dimension of a flat.
 :::
 
-Each geodesic is a flat, so the rank is at least $1$ if $\dim M \ge 1$. We write $M = G/K$ with an effective symmetric pair, which is always possible by @prop:rsym-converse. A subspace $\mathfrak{a} \subseteq \mathfrak{p}$ is *abelian* if $[X, Y] = 0$ for all $X, Y \in \mathfrak{a}$.
+Each geodesic is a flat, so the rank is at least $1$ if $\dim M \ge 1$. We write $M = G/K$ with an effective symmetric pair, which is always possible by @prop:rsym-converse. A subspace $\mathfrak{a} \subseteq \mathfrak{p}$ is *abelian* if $[X, Y] = 0$ on it.
 
 ::: lemma lem:rsym-flats (Flats are abelian subspaces)
 For each abelian $\mathfrak{a} \subseteq \mathfrak{p}$ the map $\mathfrak{a} \to M$, $X \mapsto \exp(X)o$, is a flat. Each flat $f$ with $f(0) = o$ has this form, with $\mathfrak{a} = df_0(\mathbb{R}^k)$.
@@ -50,14 +50,12 @@ Let $M = G/K$ with an effective symmetric pair, and let $K_0$ be the component o
 *Plan:* we follow Hunt [@hunt1956b] and turn $\mathfrak{a}$ until a regular element comes as close as possible to a regular element of $\mathfrak{a}'$.
 
 ::: proof
-*Part 1.* Let $H \in \mathfrak{a}$ and $H' \in \mathfrak{a}'$ be regular as in @lem:rsym-regular. The function $\varphi(k) = B(\mathrm{Ad}(k)H, H')$ on the compact group $K_0$ has a maximum at some $k$. Let $X = \mathrm{Ad}(k)H$. For $U \in \mathfrak{k}$ the derivative of $t \mapsto \varphi(\exp(tU)k)$ at $0$ vanishes:
-$$ 0 = B([U, X], H') = B(U, [X, H']) . $$ {#eq:rsym-hunt}
-Here $[X, H'] \in \mathfrak{k}$, and $B$ is negative definite on $\mathfrak{k}$. So $[X, H'] = 0$, and $X \in \mathfrak{a}'$ because $H'$ is regular. Now $\mathfrak{a}'$ is abelian, so all its elements commute with $X = \mathrm{Ad}(k)H$. The elements of $\mathfrak{p}$ that commute with $\mathrm{Ad}(k)H$ lie in $\mathrm{Ad}(k)\mathfrak{a}$. So $\mathfrak{a}' \subseteq \mathrm{Ad}(k)\mathfrak{a}$, and both are maximal. Hence they are equal.
+*Part 1.* Let $H \in \mathfrak{a}$ and $H' \in \mathfrak{a}'$ be regular as in @lem:rsym-regular. The function $\varphi(k) = B(\mathrm{Ad}(k)H, H')$ on the compact group $K_0$ has a maximum at some $k$. Let $X = \mathrm{Ad}(k)H$. For $U \in \mathfrak{k}$ the derivative of $t \mapsto \varphi(\exp(tU)k)$ at $0$ vanishes: $0 = B([U, X], H') = B(U, [X, H'])$. Here $[X, H'] \in \mathfrak{k}$, and $B$ is negative definite on $\mathfrak{k}$. So $[X, H'] = 0$, and $X \in \mathfrak{a}'$ because $H'$ is regular. Now $\mathfrak{a}'$ is abelian, so all its elements commute with $X = \mathrm{Ad}(k)H$. The elements of $\mathfrak{p}$ that commute with $\mathrm{Ad}(k)H$ lie in $\mathrm{Ad}(k)\mathfrak{a}$. So $\mathfrak{a}' \subseteq \mathrm{Ad}(k)\mathfrak{a}$, and both are maximal. Hence they are equal.
 
 *Part 2.* A geodesic is $g\exp(tX)o$ for some $g \in G$ and $X \in \mathfrak{p}$. A maximal abelian subspace that contains $X$ gives the flat. By part 1 all maximal abelian subspaces have one dimension. Move the two points to $o$ by elements of $G$, and then the flats by an element of $K_0$.
 :::
 
-So each $X \in \mathfrak{p}$ lies in some $\mathrm{Ad}(k)\mathfrak{a}$, for a fixed $\mathfrak{a}$. For matrices this is a known theorem.
+So for a fixed $\mathfrak{a}$ each $X \in \mathfrak{p}$ lies in some $\mathrm{Ad}(k)\mathfrak{a}$.
 
 ::: example ex:rsym-spectral (Two theorems on matrices)
 For $\mathcal{P}_n^1$ let $\mathfrak{a}$ be the diagonal matrices of trace $0$. A matrix that commutes with a diagonal matrix with $n$ different entries is diagonal. So $\mathfrak{a}$ is maximal abelian, and the rank is $n - 1$. The theorem says that each symmetric matrix is $kDk^{\mathsf{T}}$ with $k \in \mathrm{SO}(n)$ and a diagonal $D$: the spectral theorem.
@@ -66,14 +64,14 @@ For the Grassmannian of oriented $p$-planes with $p \le q$ the space $\mathfrak{
 :::
 
 ::: figure fig:rsym-flats {fig=g8-rsym-flats width=0.85}
-Two maximal flats of $\mathcal{P}_3^1$ through $1$, in the space of the matrices $V = \log A$. The three axes are $\operatorname{diag}(1, -1, 0)/\sqrt{2}$, $\operatorname{diag}(1, 1, -2)/\sqrt{6}$ and the unit matrix $S$ with the entries $\frac{1}{\sqrt{2}}$ at the places $(1, 2)$ and $(2, 1)$. One plane is $\mathfrak{a}$, the diagonal matrices. The other is $\mathrm{Ad}(k)\mathfrak{a}$ for the rotation $k$ by $30°$ in the first two coordinates. They meet in a line at the angle $60°$. On the thick lines two eigenvalues are equal, and they cut each plane into six sectors.
+Two maximal flats of $\mathcal{P}_3^1$ through $1$, in the space of the matrices $V = \log A$. The axes are $\operatorname{diag}(1, -1, 0)/\sqrt{2}$, $\operatorname{diag}(1, 1, -2)/\sqrt{6}$ and $S$ with the entries $\frac{1}{\sqrt{2}}$ at $(1, 2)$ and $(2, 1)$. One plane is $\mathfrak{a}$, the diagonal matrices. The other is $\mathrm{Ad}(k)\mathfrak{a}$ for the rotation $k$ by $30°$ in the first two coordinates. They meet in a line at the angle $60°$. On the thick lines two eigenvalues are equal, and they cut each plane into six sectors.
 :::
 
-The element $H$ of the lemma is one off the thick lines. Two flats can meet in such a line, or in the point $1$ only.
+The element $H$ of the lemma lies off the thick lines.
 
 ## Compact groups
 
-Let $U$ be a compact connected group of matrices with a bi-invariant metric, and $M = (U \times U)/U$ as in @ex:rsym-group-pair. The abelian subspaces of $\mathfrak{p} = \{(X, -X)\}$ belong to the abelian subspaces $\mathfrak{t}$ of the Lie algebra $\mathfrak{u}$. If $\mathfrak{t}$ is maximal, let $T$ be the closure of $\exp \mathfrak{t}$. It is a compact connected abelian group, and a Lie group by @thm:lgp-closed-subgroup. Its Lie algebra is abelian and contains $\mathfrak{t}$, so it is $\mathfrak{t}$. A connected abelian Lie group is the image of its exponential map, so $T = \exp\mathfrak{t}$ is a torus. No larger torus of $U$ contains it. So the rank of the symmetric space $U$ is the dimension of a maximal torus, and the maximal flats through $1$ are the maximal tori. By @thm:rsym-maximal-flats all of them are conjugate. The pair here need not be effective. For this case @exr:rsym-tori repeats the proof with the metric in place of $B$. For $\mathrm{SU}(n)$ the diagonal matrices give the rank $n - 1$.
+Let $U$ be a compact connected group of matrices with a bi-invariant metric, and $M = (U \times U)/U$ as in @ex:rsym-group-pair. The abelian subspaces of $\mathfrak{p} = \{(X, -X)\}$ belong to the abelian subspaces $\mathfrak{t}$ of the Lie algebra $\mathfrak{u}$. If $\mathfrak{t}$ is maximal, let $T$ be the closure of $\exp \mathfrak{t}$. It is a compact connected abelian group, and a Lie group by @thm:lgp-closed-subgroup. Its Lie algebra is abelian and contains $\mathfrak{t}$, so it is $\mathfrak{t}$, and $T = \exp\mathfrak{t}$ is a torus. No larger torus of $U$ contains it. So the rank of the symmetric space $U$ is the dimension of a maximal torus, and the maximal flats through $1$ are the maximal tori. All of them are conjugate. If the pair is effective, this is @thm:rsym-maximal-flats. In general @exr:rsym-tori repeats the proof with the metric in place of $B$. For $\mathrm{SU}(n)$ the diagonal matrices give the rank $n - 1$.
 
 ::: figure fig:rsym-table {fig=g8-rsym-table width=0.95}
 Rank and dimension of the symmetric spaces of the table in Section 11.7 up to dimension $24$. Points with the same rank are moved apart a little in the vertical direction. The dual space has the same rank and dimension.
