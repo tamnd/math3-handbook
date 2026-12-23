@@ -9,7 +9,7 @@ from itertools import combinations
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from rmvlkit import R, graph_of, system, triangles  # noqa: E402
+from rmvlkit import graph_of, system, triangles  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -20,7 +20,7 @@ assert len(V) == 27 and len(S) == 36 and len(E) == 108
 assert all(len(set(a) | set(b) | set(c)) > 6 for a, b, c in combinations(S, 3))
 assert sorted(triangles(V, E)) == sorted(tuple(sorted(t)) for t in S)
 
-COLOR = {1: "accent", 2: "ink", 4: "series1", 5: "series2"}
+COLOR = {1: "series1", 2: "ink", 4: "series2", 5: "series3"}
 ALT = ("Three columns with nine dots each, numbered 0 to 8 from the bottom. Broken lines go from the first column over "
        "the second to the third. Four thick ones start at 0 and reach 1, 2, 4, 5 in the second column and 2, 4, 8, 1 "
        "in the third. The other 32 are thin.")

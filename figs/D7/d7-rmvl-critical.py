@@ -30,7 +30,7 @@ def critical(c):
     for p, q in E[:-1]:
         c.segment(at(p), at(q), color="muted", width=style.CONSTR)
     for p, q in zip(CYCLE, CYCLE[1:]):
-        c.segment(at(p), at(q), color="series1", width=1.8)
+        c.segment(at(p), at(q), color="accent", width=1.8)
     x0, x1, y = at(U)[0], at(W)[0], at(U)[1]
     c.path([(x0 + (x1 - x0) * k / 40, y + 1.6 * (k / 40) * (1 - k / 40)) for k in range(41)], color="accent", width=1.8)
     for p in UP + DOWN:

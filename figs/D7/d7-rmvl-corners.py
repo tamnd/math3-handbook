@@ -33,7 +33,7 @@ ALT = ("Left: a grid of 36 dots with thin vertical, horizontal and falling diago
 
 @figure("d7-rmvl-corners", size=(FULL, 2.8), panels=2, alt=ALT)
 def corners(a, b):
-    a.region(CORNER, color="accent", k=0.8)
+    a.region(CORNER, color="ink", k=0.85)
     lo, hi = 0.6, N + 0.4
     for k in range(1, N + 1):
         a.segment((k, lo), (k, hi), color="light", width=style.CTRL)
@@ -41,21 +41,21 @@ def corners(a, b):
     for s in range(2, 2 * N + 1):
         x0, x1 = max(lo, s - hi), min(hi, s - lo)
         a.segment((x0, s - x0), (x1, s - x1), color="light", width=style.CTRL)
-    a.segment((A, lo), (A, hi), color="accent", width=1.6)
+    a.segment((A, lo), (A, hi), color="ink", width=1.6)
     a.segment((lo, B), (hi, B), color="series1", width=1.6)
     a.segment((lo, SUM - lo), (hi, SUM - hi), color="series2", width=1.6)
     for i in range(1, N + 1):
         for j in range(1, N + 1):
             a.point((i, j), r=2.8 if (i, j) in CORNER else 1.2, color="ink" if (i, j) in CORNER else "muted")
-    a.label((A, lo), "x=2", pos="below", color="accent")
+    a.label((A, lo), "x=2", pos="below", color="ink")
     a.label((hi, B), "y=2", pos="right", color="series1")
     a.label((lo, SUM - lo), "x+y=7", pos="above", color="series2")
 
     for x, y, d in FIVE:
         t = [(x, y), (x + d, y), (x, y + d)]
         if d == 1:
-            b.region(t, color="accent", k=0.75)
-            b.path(t, color="accent", width=style.VECTOR, closed=True)
+            b.region(t, color="series2", k=0.75)
+            b.path(t, color="series2", width=style.VECTOR, closed=True)
         else:
             b.path(t, color="series1", width=style.CURVE, dash="dashed", closed=True)
     for p in sorted(GRID):

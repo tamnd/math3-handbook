@@ -44,6 +44,6 @@ def cleaning(a, b):
         a.label((x, y), f"V_{i}", pos="center", size="footnotesize")
         b.label((1.42 * x, 1.42 * y), f"V_{i}", pos="center", size="footnotesize")
     t = [(P[1][0] - 0.04, P[1][1] - 0.06), (P[2][0] - 0.08, P[2][1] - 0.02), (P[3][0] - 0.02, P[3][1] + 0.08)]
-    b.path(t, color="series1", width=1.6, closed=True)
+    b.path(t, color="ink", width=1.6, closed=True)
     for p in t:
         b.point(p, r=R)

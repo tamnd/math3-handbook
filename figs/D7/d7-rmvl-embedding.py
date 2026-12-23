@@ -46,7 +46,7 @@ def embedding(*panels):
         for i, halves in shaded.items():
             c.path(cut(C[i], RAD, *halves), color="accent", width=style.VECTOR, closed=True, fill="accent!30!white")
         for i in range(1, k):
-            c.segment(X[i], X[i + 1], color="series1", width=1.6)
+            c.segment(X[i], X[i + 1], color="ink", width=1.6)
         for i in range(1, k + 1):
             c.point(X[i], f"x_{i}", pos={1: "left", 2: "right", 3: "right"}[i], r=R, size="footnotesize")
         for i, (dx, dy) in {1: (-0.6, 0.6), 2: (0.6, 0.6), 3: (0.6, -0.6), 4: (-0.6, -0.6)}.items():

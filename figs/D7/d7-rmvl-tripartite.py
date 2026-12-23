@@ -31,9 +31,9 @@ def at(p):
 @figure("d7-rmvl-tripartite", size=(0.62 * FULL, 2.7), alt=ALT)
 def tripartite(c):
     for i, t in enumerate(S):
-        c.region([at(p) for p in t], color="accent" if i % 2 else "series1", k=0.8)
+        c.region([at(p) for p in t], color="series2" if i % 2 else "series1", k=0.8)
     for i, t in enumerate(S):
-        c.path([at(p) for p in t], color="accent" if i % 2 else "series1", width=style.CURVE, closed=True)
+        c.path([at(p) for p in t], color="series2" if i % 2 else "series1", width=style.CURVE, closed=True)
     for p in V:
         c.point(at(p), str(p[1]), pos=(150, 30, 270)[p[0]], r=R)
     for i, name in enumerate("XYZ"):

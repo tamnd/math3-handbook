@@ -44,7 +44,7 @@ def counting(c):
         c.label(p, name, pos="center")
     y, z = (2.9, 0.82), (2.9, -0.82)
     assert all(math.hypot(p[0] - q[0], p[1] - q[1]) < RAD for p, q in ((x, X), (y, Y), (z, Z)))
-    c.path([x, y, z], color="series1", width=1.6, closed=True)
+    c.path([x, y, z], color="ink", width=1.6, closed=True)
     c.point(x, "x", pos="left", r=R)
     c.point(y, r=R)
     c.point(z, r=R)
