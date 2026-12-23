@@ -1,7 +1,7 @@
 ---
 title: "Xích đối xứng"
 source: content/D7-extremal-combinatorics/06-set-systems/03-sset-symmetric-chains.md
-source_hash: "a0faaa20"
+source_hash: "df5f3933"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D7-extremal-combinatorics/06-set-systems/solutions.md
-source_hash: "cd111d88"
+source_hash: "e338f0d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ Các hình sao của $2k$ phần tử là khác nhau, nên $2k$ họ trong số 
 ::: solution exr:sset-any-size
 1. Có $2^n$ tập con, và chúng tạo thành $2^{n-1}$ đôi phần bù. Hai phần bù của nhau thì rời nhau, nên $\mathcal{F}$ chứa không quá một tập của mỗi đôi.
 2. Giả sử cả $A$ và $B = [n] \setminus A$ đều không thuộc $\mathcal{F}$. Trước hết cho cả hai khác rỗng. Vì không thể thêm $A$, có một thành viên $C$ với $C \cap A = \emptyset$, nên $C \subseteq B$. Tương tự, có một thành viên $D \subseteq A$. Khi đó $C \cap D = \emptyset$, một mâu thuẫn. Bây giờ cho $A = \emptyset$ và $B = [n]$. Tập $[n]$ có giao khác rỗng với mọi tập khác rỗng, nên có thể thêm nó, một mâu thuẫn. Vậy $\mathcal{F}$ chứa một tập của mỗi đôi.
-3. Tam giác $12, 13, 23$ có 3 thành viên. Một cặp $\{x, y\}$ không thuộc tam giác có không quá một phần tử trong $\{1, 2, 3\}$, và nó rời với cặp của tam giác không chứa phần tử này. Vậy không thể thêm cặp nào. Nhưng hình sao có 4 thành viên. Chứng minh của phần 2 không dùng được vì phần bù của một tập 2 phần tử trong $[5]$ không phải là một tập 2 phần tử.
+3. Tam giác $12, 13, 23$ có 3 thành viên. Một cặp $\{x, y\}$ không thuộc tam giác có không quá một phần tử trong $\{1, 2, 3\}$. Vậy nó rời với một trong ba cặp của tam giác, và không thể thêm nó vào. Nhưng hình sao có 4 thành viên. Chứng minh của phần 2 không dùng được vì phần bù của một tập 2 phần tử trong $[5]$ không phải là một tập 2 phần tử.
 :::
 
 ::: solution exr:sset-two-families
@@ -131,7 +131,7 @@ Các hình sao của $2k$ phần tử là khác nhau, nên $2k$ họ trong số 
 ::: solution exr:sset-cube-equality
 Lấy một hướng $x \in [n]$. Gọi $a \ge b$ là số thành viên của $\mathcal{A}$ ở hai phía, một phía không chứa $x$ và phía kia chứa $x$, hoặc ngược lại. Chứng minh của @thm:sset-edge-isoperimetry dùng được cho mỗi hướng, nên từ đẳng thức ta có $g(b) = 0$. Hàm $g$ lõm ngặt giữa 0 và $a$, nên nó dương giữa hai điểm này. Vậy $b = 0$ hoặc $b = a$.
 
-Nếu $b = a$, đẳng thức còn cho biết có $b$ cạnh theo hướng $x$. Vậy mỗi thành viên ở một phía có đỉnh kề ở phía kia cũng thuộc $\mathcal{A}$.
+Nếu $b = a$, đẳng thức còn cho biết có $b$ cạnh theo hướng $x$. Vậy với mỗi đỉnh thuộc $\mathcal{A}$, đỉnh kề theo hướng $x$ cũng thuộc $\mathcal{A}$.
 
 Gọi $Z$ là tập các hướng với $b = a$. Với $x \notin Z$, mọi thành viên đều chứa $x$, hoặc không thành viên nào chứa $x$. Với $x \in Z$, ta có thể thêm hoặc bỏ $x$ trong mỗi thành viên mà vẫn ở trong $\mathcal{A}$. Gọi $B$ là tập các phần tử $x \notin Z$ thuộc mọi thành viên, và đặt $C = B \cup Z$. Mỗi thành viên $A$ thỏa mãn $B \subseteq A \subseteq C$. Từ một thành viên, ta đi đến được mọi tập nằm giữa $B$ và $C$ bằng những thay đổi ở các phần tử của $Z$.
 :::
