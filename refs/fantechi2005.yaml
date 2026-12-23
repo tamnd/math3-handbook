@@ -1,0 +1,9 @@
+key: fantechi2005
+type: book
+authors: [Barbara Fantechi, Lothar Göttsche, Luc Illusie, Steven L. Kleiman, Nitin Nitsure, Angelo Vistoli]
+title: "Fundamental Algebraic Geometry: Grothendieck's FGA Explained"
+publisher: American Mathematical Society
+year: 2005
+doi: 10.1090/surv/123
+open: false
+note: Six parts that explain talks of Grothendieck in the Séminaire Bourbaki with full proofs. Nitsure constructs the Hilbert and Quot schemes, and Kleiman the Picard scheme.

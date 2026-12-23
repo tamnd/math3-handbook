@@ -10,7 +10,7 @@ In this section $A$ is a real $m \times N$ matrix whose entries are independent 
 
 Fix $x \in \mathbb{R}^N$ with $\lVert x \rVert = 1$. Each entry of $Ax$ is a sum $\sum_j a_{ij} x_j$ of independent normal variables, so it is normal with the mean $0$ and the variance $\frac1m \sum_j x_j^2 = \frac1m$. Therefore $\lVert Ax \rVert^2$ is the mean of $m$ independent squares of standard normal variables, and its expectation is $1$.
 
-::: lemma lem:cpsr-concentration (Concentration)
+::: lemma lem:cpsr-concentration (Concentration) {lean="none: the concentration of the norm of a Gaussian vector needs the moment generating function of the chi-squared law and a Chernoff bound, which Mathlib does not combine"}
 Let $\lVert x \rVert = 1$ and $0 < t < 1$. Then
 $$ \mathbb{P}\big( \big| \lVert Ax \rVert^2 - 1 \big| \ge t \big) \le 2 \exp\Big( -m \Big( \frac{t^2}{4} - \frac{t^3}{6} \Big) \Big) . $$ {#eq:cpsr-concentration}
 :::
@@ -27,7 +27,7 @@ At $t = 0.4$ the share is $0.026$ and the bound is $0.306$. The bound is not sha
 
 For a set $S$ of $s$ columns we must control all unit vectors with the support in $S$ at once, and there are infinitely many. But $\lVert Ax \rVert$ changes little when $x$ changes little. So a finite net is enough.
 
-::: lemma lem:cpsr-net (Nets on the sphere)
+::: lemma lem:cpsr-net (Nets on the sphere) {lean="none: the net on the sphere needs a volume comparison of balls in R^s for a maximal separated set, which Mathlib does not give in this form"}
 Let $0 < \rho \le 1$. There is a set $Q$ of at most $\big( 1 + \frac2\rho \big)^s$ points of the unit sphere of $\mathbb{R}^s$, such that each point of the sphere has a distance less than $\rho$ from a point of $Q$.
 :::
 
@@ -37,7 +37,7 @@ The set $Q$ is a net in the sense of @def:cpt-epsilon-net. For the proof one tak
 A net with $\rho = \frac12$ on the unit circle. Its $12$ points have distances of at least $\rho$, so the circles of radius $\frac\rho2$ around them do not overlap. All of them lie in the dashed circle of radius $1 + \frac\rho2$. The lemma allows $25$ points.
 :::
 
-::: lemma lem:cpsr-subspace (From the net to the subspace)
+::: lemma lem:cpsr-subspace (From the net to the subspace) {lean="none: the bound on the operator norm from the values on a net needs the spectral theorem for a symmetric matrix and a nearest net point, which has no short proof from Mathlib"}
 Let $B$ be a symmetric $s \times s$ matrix, and let $Q$ be a net as in @lem:cpsr-net with $\rho = \frac14$. If $|\langle q, Bq \rangle| \le \frac\delta2$ for all $q \in Q$, then $\lVert B \rVert \le \delta$.
 :::
 
@@ -49,7 +49,7 @@ so $\lVert B \rVert \le \frac\delta2 + 2 \cdot \frac14 \lVert B \rVert$. Hence $
 
 ## All sets of columns
 
-::: theorem thm:cpsr-gaussian (Normal matrices have small isometry constants)
+::: theorem thm:cpsr-gaussian (Normal matrices have small isometry constants) {lean="none: the isometry constants of Gaussian matrices need the concentration lemma, the nets and a union bound over all supports, which the Lean files do not state"}
 Let $1 \le s \le N$, $0 < \delta < 1$ and $0 < \eta < 1$. If
 $$ m \ge \frac{24}{\delta^2} \Big( s \log \frac{9eN}{s} + \log \frac2\eta \Big) , $$ {#eq:cpsr-rows}
 then $\delta_s \le \delta$ with probability at least $1 - \eta$.
@@ -93,7 +93,7 @@ There are three reasons for the large difference. The bounds for the net and for
 
 Normal variables are not essential. A machine with two states can use random signs.
 
-::: proposition prop:cpsr-signs (Random signs)
+::: proposition prop:cpsr-signs (Random signs) {lean="none: the concentration for random signs needs a bound on the moment generating function of a Rademacher chaos, which Mathlib does not have"}
 Let the entries of $A$ be independent, with the values $\frac{1}{\sqrt m}$ and $-\frac{1}{\sqrt m}$, each with the probability $\frac12$. Let $\lVert x \rVert = 1$ and $0 < t \le \frac12$. Then
 $$ \mathbb{P}\big( \big| \lVert Ax \rVert^2 - 1 \big| \ge t \big) \le 2 \exp\Big( - \frac{m t^2}{6} \Big) . $$ {#eq:cpsr-signs}
 Consequently @thm:cpsr-gaussian holds for these matrices too, with the same condition @eq:cpsr-rows.

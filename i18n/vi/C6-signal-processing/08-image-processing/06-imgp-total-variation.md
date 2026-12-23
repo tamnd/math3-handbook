@@ -1,7 +1,7 @@
 ---
 title: "Giữ lại các cạnh"
 source: content/C6-signal-processing/08-image-processing/06-imgp-total-variation.md
-source_hash: "ef562e57"
+source_hash: "a4be02dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Rudin, Osher và Fatemi đề xuất nó năm 1992, ở dạng có một ràng b
 
 Cho $D^{\mathsf T}$ là chuyển vị của ánh xạ tuyến tính $D \colon \mathbb{R}^{M \times N} \to (\mathbb{R}^2)^{M \times N}$. Ta gọi một trường $p$ gồm các vectơ $p[i,j] \in \mathbb{R}^2$ là *chấp nhận được* nếu $|p[i, j]| \le 1$ với mọi $i, j$.
 
-::: theorem thm:imgp-chambolle (Đối ngẫu của khử nhiễu bằng biến phân toàn phần)
+::: theorem thm:imgp-chambolle (Đối ngẫu của khử nhiễu bằng biến phân toàn phần) {lean="none: the dual of total variation denoising needs convex duality for a problem in finite dimension with the projection onto a product of discs, which Mathlib does not give in this form"}
 Cho $f$ là một ảnh và $\lambda > 0$.
 
 1. Bài toán @eq:imgp-rof có đúng một nghiệm $u^*$. Nghiệm đó là $u^* = f - \lambda D^{\mathsf T} p^*$, trong đó $p^*$ là một trường chấp nhận được bất kỳ có giá trị nhỏ nhất của

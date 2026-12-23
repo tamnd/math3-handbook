@@ -1,7 +1,7 @@
 ---
 title: "Rò rỉ và cửa sổ"
 source: content/C6-signal-processing/03-discrete-fourier-transform/02-fftp-windows.md
-source_hash: "38bd35a2"
+source_hash: "b5b0ee18"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một **hàm cửa sổ** độ dài $N$ là một tín hiệu thực $w$ có $w
 
 Mọi cửa sổ trừ cửa sổ đầu tiên đều làm các mẫu ở hai đầu nhỏ dần đi. Mỗi cửa sổ thỏa mãn $w[n] = w[N - n]$ với $1 \le n \le N - 1$. Đây là dạng tuần hoàn của các cửa sổ, với $N$ chứ không phải $N - 1$ trong các phân số.
 
-::: proposition prop:fftp-leakage (Sự rò rỉ)
+::: proposition prop:fftp-leakage (Sự rò rỉ) {lean="none: the leakage formulas are computations with the discrete time Fourier transform of a window and the Dirichlet kernel, which have no short proof from Mathlib"}
 Cho $w$ là một hàm cửa sổ độ dài $N$.
 
 (a) Biến đổi của $w[n]\, A \cos(\omega_0 n + \varphi)$ là $\frac A2 e^{i\varphi}\, \hat w(\omega - \omega_0) + \frac A2 e^{-i\varphi}\, \hat w(\omega + \omega_0)$.
@@ -45,7 +45,7 @@ Với $N = 2m + 1$ lẻ, thương trong @eq:fftp-kernel là [[dirichlet-kernel|n
 
 Theo phần (a), hình dạng của phần trải ra chính là biến đổi $\hat w$ của cửa sổ, dời đến tần số của âm. Vậy một cửa sổ có biến đổi tốt hơn thì rò rỉ ít hơn. Bướu ở giữa của $\lvert \hat w \rvert$ là [búp chính]{.idx} của nó, và các bướu nhỏ hơn là các [búp phụ]{.idx}. Với các cửa sổ côsin, ta không cần tính tổng nào mới.
 
-::: proposition prop:fftp-cosine-windows (Các cửa sổ côsin)
+::: proposition prop:fftp-cosine-windows (Các cửa sổ côsin) {lean="none: the transform of a cosine window as a sum of moved Dirichlet kernels and the decay of its side lobes need computations that Mathlib does not give as a short proof"}
 Cho $w[n] = a_0 - a_1 \cos \frac{2\pi n}{N} + a_2 \cos \frac{4\pi n}{N} - \dots + (-1)^J a_J \cos \frac{2\pi J n}{N}$ với $0 \le n < N$, trong đó $2J < N$.
 
 (a) Biến đổi là một tổng các bản sao đã dời của @eq:fftp-kernel:

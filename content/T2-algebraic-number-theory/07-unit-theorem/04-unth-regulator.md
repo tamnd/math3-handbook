@@ -108,7 +108,7 @@ They are fundamental, and the symmetry gives a proof. The automorphism $\sigma$ 
 The unit lattice of the cubic field of discriminant $49$ in the plane $H$. A rotation by $120^\circ$ maps it to itself. The six shortest vectors belong to $\pm a$, $\pm(1 + a)$, $\pm a(1 + a)^{-1}$ and their inverses. The shaded cell has the area $\sqrt3R_K$ with $R_K = 0.525\ldots$.
 :::
 
-::: proposition prop:unth-real-cubic (The units $a$ and $1 + a$ are fundamental)
+::: proposition prop:unth-real-cubic (The units $a$ and $1 + a$ are fundamental) {lean="none: the proof that the two units are fundamental needs the bound of Artin and explicit numerics, which Mathlib does not have"}
 Every unit of the field $K$ of @ex:unth-real-cubic is $\pm a^k(1 + a)^l$ with $k, l \in \mathbb{Z}$. So $R_K = 0.525\ldots$.
 :::
 

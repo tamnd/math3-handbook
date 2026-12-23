@@ -1,7 +1,7 @@
 ---
 title: "Dấu và thặng dư của biệt thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "27e9f993"
+source_hash: "29341ffc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vậy biệt thức cho thông tin về các nghiệm. Với một đa thức mo
 
 Với một trường bậc hai, $d_K \equiv 0$ hoặc $1 \pmod 4$ theo @eq:nrmd-quadratic. Điều này đúng ở mọi bậc.
 
-::: theorem thm:nrmd-stickelberger (Định lý Stickelberger về biệt thức)
+::: theorem thm:nrmd-stickelberger (Định lý Stickelberger về biệt thức) {lean="none: Mathlib không có định lý Stickelberger rằng một biệt thức đồng dư với 0 hoặc 1 modulo 4, mà chứng minh tách định thức thành các hoán vị chẵn và lẻ"}
 Cho $w_1, \dots, w_n$ là một cơ sở của $K$ trên $\mathbb{Q}$ gồm các số nguyên của $K$. Khi đó
 $$ \operatorname{disc}(w_1, \dots, w_n) \equiv 0 \text{ hoặc } 1 \pmod 4 . $$
 Nói riêng, $d_K \equiv 0$ hoặc $1 \pmod 4$.

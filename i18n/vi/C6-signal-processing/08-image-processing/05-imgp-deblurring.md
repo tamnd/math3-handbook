@@ -1,7 +1,7 @@
 ---
 title: "Khử độ nhòe"
 source: content/C6-signal-processing/08-image-processing/05-imgp-deblurring.md
-source_hash: "88c53945"
+source_hash: "070c0f28"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Như trong @sec:fltr-wiener, ta mô tả ảnh và nhiễu qua tính chất trun
 $$ \mathbb{E} \, f[i, j] \, f[i + k, \, j + l] = r_f[k, l] \qquad \text{với mọi } i, j , $$ {#eq:imgp-stationary}
 và $w$ cũng vậy, với $r_w$. Cũng giả sử mọi phần tử của $f$ không tương quan với mọi phần tử của $w$. Các biến đổi $S_f = \hat r_f$ và $S_w = \hat r_w$ là các *phổ công suất*. Chúng là số thực và ít nhất bằng $0$, vì $\mathbb{E} |\hat f[k, l]|^2 = MN \, S_f[k, l]$. Với nhiễu trắng, $S_w = \sigma^2$.
 
-::: proposition prop:imgp-wiener-deconvolution (Giải chập bằng bộ lọc Wiener)
+::: proposition prop:imgp-wiener-deconvolution (Giải chập bằng bộ lọc Wiener) {lean="none: the least mean error among linear maps needs the two-dimensional discrete Fourier transform of random images with the power spectra of the model, which Mathlib does not combine"}
 Trong mô hình này, cho $S_w[k, l] > 0$ với mọi $k, l$. Trong mọi ánh xạ tuyến tính $B \colon \mathbb{R}^{M \times N} \to \mathbb{R}^{M \times N}$, sai số trung bình $\mathbb{E} \lVert Bg - f \rVert^2$ nhỏ nhất với đúng một ánh xạ, là tích chập với mặt nạ $v$ có
 $$ \hat v = \frac{\overline{\hat h} \, S_f}{|\hat h|^2 S_f + S_w} . $$ {#eq:imgp-wiener}
 Sai số trung bình nhỏ nhất trên mỗi điểm ảnh là $\displaystyle \frac{1}{MN} \sum_{k, l} \frac{S_f S_w}{|\hat h|^2 S_f + S_w}$.

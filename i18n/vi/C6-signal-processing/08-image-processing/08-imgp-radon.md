@@ -1,7 +1,7 @@
 ---
 title: "Bức ảnh từ các bóng của nó"
 source: content/C6-signal-processing/08-image-processing/08-imgp-radon.md
-source_hash: "c33bfd8f"
+source_hash: "65a92134"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Nếu tâm dời đến $a$, hình chiếu dời đi $\langle a, \theta \rangle$
 
 ## Hình chiếu và biến đổi Fourier
 
-::: theorem thm:imgp-fourier-slice (Định lý lát cắt Fourier)
+::: theorem thm:imgp-fourier-slice (Định lý lát cắt Fourier) {lean="none: the Fourier slice theorem needs a rotation of the plane as a change of variables and Fubini for the Fourier transform of the projection, which has no short proof from Mathlib"}
 Cho $f \in L^1(\mathbb{R}^2)$. Với mọi góc $\varphi$ và mọi $\sigma \in \mathbb{R}$, biến đổi Fourier của hình chiếu là
 $$ \int_{-\infty}^{\infty} Rf(\varphi, s) \, e^{-2\pi i s \sigma} \, ds = \hat f(\sigma \theta) . $$ {#eq:imgp-fourier-slice}
 :::
@@ -38,7 +38,7 @@ Vậy các hình chiếu xác định $\hat f$, và cùng với nó là $f$ hầ
 $$ (B_w f)(x) = \int_0^\pi \int_{-\infty}^{\infty} |\sigma| \, w(\sigma) \, \hat f(\sigma\theta) \, e^{2\pi i \sigma \langle x, \theta \rangle} \, d\sigma \, d\varphi . $$ {#eq:imgp-back-projection}
 Theo định lý lát cắt, $B_w f$ chỉ phụ thuộc vào $Rf$. Tích phân bên trong lọc hình chiếu ở góc $\varphi$ bằng bộ lọc có đáp ứng $|\sigma| \, w(\sigma)$, và lấy kết quả tại $s = \langle x, \theta \rangle$. Tích phân bên ngoài cộng các giá trị trên mọi đường thẳng qua $x$. Toàn bộ quá trình này là **chiếu ngược có lọc**.
 
-::: theorem thm:imgp-filtered-back-projection (Chiếu ngược có lọc)
+::: theorem thm:imgp-filtered-back-projection (Chiếu ngược có lọc) {lean="none: the filtered back-projection formula needs the Fourier slice theorem and Fourier inversion in polar coordinates, which Mathlib does not give in this form"}
 Cho $f \in L^1(\mathbb{R}^2)$.
 
 1. Cho $w \colon \mathbb{R} \to \mathbb{C}$ đo được và chẵn, với $\int |\sigma| \, |w(\sigma)| \, d\sigma < \infty$. Khi đó tích phân kép @eq:imgp-back-projection hội tụ tuyệt đối với mọi $x$, và $B_w f = W * f$ với hàm liên tục bị chặn

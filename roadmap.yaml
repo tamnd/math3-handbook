@@ -2196,7 +2196,7 @@ volumes:
     budget: 400
     prerequisites: [P3, N7]
     msc: ["60E", "60B", "60G"]
-    status: planned
+    status: writing
   - code: P9
     title: Random Matrices
     slug: random-matrices

@@ -11,7 +11,7 @@ $$ \sum_{j=0}^{k} \binom{k+1}{j}B_j = 0 \quad \text{for } k \geq 1 . $$ {#eq:cyf
 So $B_1 = -\frac12$, and $B_k = 0$ for all odd $k \geq 3$. The next values are
 $$ B_2 = \tfrac16, \quad B_4 = -\tfrac1{30}, \quad B_6 = \tfrac1{42}, \quad B_8 = -\tfrac1{30}, \quad B_{10} = \tfrac5{66}, \quad B_{12} = -\tfrac{691}{2730} . $$
 
-::: theorem thm:cyfd-criterion (Kummer's criterion)
+::: theorem thm:cyfd-criterion (Kummer's criterion) {lean="none: the criterion of Kummer through Bernoulli numbers needs the analytic class number formula for cyclotomic fields, which Mathlib does not have"}
 Let $p$ be an odd prime. Then $p$ is regular exactly when $p$ does not divide the numerator of any of the numbers $B_2, B_4, \dots, B_{p-3}$.
 :::
 
@@ -74,7 +74,7 @@ The odd primes below $200$. The eight dark boxes are the irregular primes, with 
 
 Of the $166$ primes from $5$ to $1000$, $64$ are irregular, about $39$ percent. A model with random residues agrees with this. The prime $p$ has $\frac{p-3}{2}$ chances to divide a numerator, each with the probability $\frac1p$. So the probability of no success is about $e^{-1/2} = 0.607$ for large $p$. This is a guess and not a proof. It is even unknown whether there are infinitely many regular primes. For irregular primes there is a theorem.
 
-::: theorem thm:cyfd-infinite (Jensen 1915)
+::: theorem thm:cyfd-infinite (Jensen 1915) {lean="none: the proof uses the criterion of Kummer through Bernoulli numbers, which Mathlib does not have"}
 There are infinitely many irregular primes.
 :::
 
@@ -84,7 +84,7 @@ Jensen published the first proof [@jensen1915]. In @exr:cyfd-infinitely-many you
 
 Kummer proved more than the first case.
 
-::: theorem thm:cyfd-regular-flt (Kummer 1850)
+::: theorem thm:cyfd-regular-flt (Kummer 1850) {lean="none: Mathlib does not have the theorem of Kummer on the Fermat equation for regular primes"}
 If $p$ is a regular prime, then there are no integers $x, y, z$ with $x^p + y^p = z^p$ and $xyz \neq 0$.
 :::
 
@@ -92,7 +92,7 @@ We do not prove this theorem here [@kummer1850; @edwards1977]. But we can say wh
 $$ x_1^p + \varepsilon y_1^p = \varepsilon_1\lambda^{mp}z_1^p $$
 with units $\varepsilon$ and $\varepsilon_1$ and a smaller exponent of $\lambda$. For a descent one needs that $\varepsilon$ is a $p$-th power. The equation shows that $\varepsilon$ is congruent to an integer modulo $p$. For $p = 3$ we used at this place that $\varepsilon = \pm1$ (@lem:cyfd-unit-three). For the general case Kummer proved the following statement. It is also called Kummer's lemma, and it is much deeper than @lem:cyfd-kummer-units.
 
-::: theorem thm:cyfd-second-lemma (Units that are $p$-th powers)
+::: theorem thm:cyfd-second-lemma (Units that are $p$-th powers) {lean="none: the second lemma of Kummer on units needs p-adic methods for class numbers that Mathlib does not have"}
 Let $p$ be a regular prime, and let $u$ be a unit of $\mathbb{Z}[\zeta]$ that is congruent to an integer modulo $p$. Then $u$ is the $p$-th power of a unit.
 :::
 

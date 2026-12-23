@@ -1,7 +1,7 @@
 ---
 title: "Vì sao không có cơ sở tốt nào"
 source: content/C6-signal-processing/06-time-frequency/06-tfrq-balian-low.md
-source_hash: "6bcc6c3c"
+source_hash: "3c467358"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Các cửa sổ của hai cơ sở trực chuẩn (bên trái) và các biến �
 
 Một bước nhảy của cửa sổ làm cho độ phân tán của biến đổi của nó thành vô hạn. Một cửa sổ trơn hơn có làm tốt hơn được không? Câu trả lời là **định lý Balian-Low**.
 
-::: theorem thm:tfrq-balian-low (Balian và Low)
+::: theorem thm:tfrq-balian-low (Balian và Low) {lean="none: Mathlib has no Balian-Low theorem, which needs the Zak transform and its zeros"}
 Cho $g \in L^2(\mathbb{R})$ và $ab = 1$. Nếu hệ Gabor của $g$ với các bước $a$, $b$ là một cơ sở trực chuẩn của $L^2(\mathbb{R})$ thì
 $$ \Delta(g) = \infty \quad \text{hoặc} \quad \Delta(\hat g) = \infty . $$ {#eq:tfrq-balian-low}
 :::

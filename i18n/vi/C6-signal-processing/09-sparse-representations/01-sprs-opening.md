@@ -1,7 +1,7 @@
 ---
 title: "Vectơ thưa và xấp xỉ tốt nhất"
 source: content/C6-signal-processing/09-sparse-representations/01-sprs-opening.md
-source_hash: "27c8195d"
+source_hash: "7244e508"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Cho $f = \sum_j x_j g_j$ với một cơ sở trực chuẩn $g_1, \dots, g_N$. 
 
 Sai số nhỏ khi các thành phần giảm nhanh. Tổng các độ lớn đo sự giảm này.
 
-::: theorem thm:sprs-stechkin (Cận Stechkin)
+::: theorem thm:sprs-stechkin (Cận Stechkin) {lean="none: the bound needs the k largest entries of a vector and a comparison of their tail with the 1-norm, which has no short proof from Mathlib"}
 Cho $x \in \mathbb{K}^N$ và $1 \le k \le N$. Khi đó
 $$ \sigma_k(x) \le \frac{\lVert x \rVert_1}{2 \sqrt k} . $$ {#eq:sprs-stechkin}
 :::

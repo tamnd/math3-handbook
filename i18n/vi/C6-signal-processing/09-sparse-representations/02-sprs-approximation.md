@@ -1,7 +1,7 @@
 ---
 title: "Bước nhảy trong hai cơ sở"
 source: content/C6-signal-processing/09-sparse-representations/02-sprs-approximation.md
-source_hash: "25acd3f5"
+source_hash: "ff42dff4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhiều tín hiệu trơn trừ tại một vài bước nhảy. Một hàng c�
 
 Một xấp xỉ tốt nhất $f_k$ của $f \in L^2[0,1]$ trong một cơ sở trực chuẩn giữ $k$ hệ số có độ lớn lớn nhất, như trong @sec:sprs-opening. Hệ Haar là một cơ sở trực chuẩn của $L^2[0,1]$ (@prop:hilb-haar-complete). Hàm $\psi_{j,l}$ của nó có độ cao $2^{j/2}$ trên nửa bên trái của khoảng $[l 2^{-j}, (l+1) 2^{-j})$ và $-2^{j/2}$ trên nửa bên phải.
 
-::: proposition prop:sprs-piecewise (Hàm có bước nhảy)
+::: proposition prop:sprs-piecewise (Hàm có bước nhảy) {lean="none: the best k-term Haar approximation of a function with jumps needs the Haar basis of L^2 of the interval as an orthonormal basis, which Mathlib does not have"}
 Cho $f : [0,1) \to \mathbb{R}$ có hữu hạn bước nhảy, và giả sử $f$ là hàm Lipschitz trên mỗi khoảng giữa chúng.
 
 1. Có một hằng số $C$ sao cho xấp xỉ tốt nhất của $f$ bằng $k$ số hạng Haar có sai số không vượt quá $\frac Ck$ với mọi $k \ge 1$.

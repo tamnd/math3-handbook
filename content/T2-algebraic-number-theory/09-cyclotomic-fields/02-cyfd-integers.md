@@ -79,7 +79,7 @@ If $p \nmid n$, then $p$ is unramified by @thm:ramk-cyclotomic. Let $p \mid n$, 
 
 In the rest of the chapter an integral basis other than $1, \zeta, \dots, \zeta^{p-2}$ is sometimes better. For $\zeta = \zeta_p$ with $p$ odd the only relation between the $p$ powers of $\zeta$ is $1 + \zeta + \dots + \zeta^{p-1} = 0$, up to a factor.
 
-::: lemma lem:cyfd-basis (Any $p - 1$ powers)
+::: lemma lem:cyfd-basis (Any $p - 1$ powers) {lean="none: the proof that any p minus 1 of the powers of a root of unity form a basis needs a determinant computation that Mathlib does not have"}
 Any $p - 1$ of the numbers $1, \zeta, \dots, \zeta^{p-1}$ are an integral basis of $\mathbb{Q}(\zeta_p)$. If a sum $\sum_{i=0}^{p-1} a_i\zeta^i$ with integers $a_i$ is divisible by $p$ in $\mathbb{Z}[\zeta]$ and one of the $a_i$ is $0$, then $p$ divides all $a_i$.
 :::
 

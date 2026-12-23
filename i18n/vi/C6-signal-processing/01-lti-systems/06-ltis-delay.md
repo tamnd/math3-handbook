@@ -1,7 +1,7 @@
 ---
 title: "Độ lợi, pha và độ trễ"
 source: content/C6-signal-processing/01-lti-systems/06-ltis-delay.md
-source_hash: "1050c1bf"
+source_hash: "20e3a4f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \tau(\omega) = \operatorname{Re} \frac{i\, \hat h'(\omega)}{\hat h(\omega)} =
 
 Điều kiện trên $h$ cho phép ta đạo hàm chuỗi theo từng số hạng, và điều đó cho dạng thứ hai. Ở gần $\omega$ ta có $\hat h = g\, e^{i\theta}$ với $g > 0$ và $\theta$ khả vi. Khi đó $\frac{i\hat h'}{\hat h} = \frac{i g'}{g} - \theta'$. Vậy $\tau = -\theta'$, và phần ảo bằng $0$ đúng khi $g'(\omega) = 0$.
 
-::: proposition prop:ltis-group-delay (Bộ lọc làm trễ đường bao)
+::: proposition prop:ltis-group-delay (Bộ lọc làm trễ đường bao) {lean="none: the envelope bound needs a Taylor expansion of the frequency response and of a twice differentiable envelope inside the convolution sum, which has no short proof from Mathlib"}
 Cho $\sum_n n^2 \lvert h[n] \rvert < \infty$, $\hat h(\omega_0) \ne 0$ và $\lvert \hat h \rvert'(\omega_0) = 0$. Cho $a \colon \mathbb{R} \to \mathbb{C}$ có đạo hàm liên tục đến cấp hai với $\lvert a'' \rvert \le M$, và cho $\varepsilon > 0$. Đầu vào $x[n] = a(\varepsilon n)\, e^{i\omega_0 n}$ cho một đầu ra $y$ với
 $$ \Big\lvert y[n] - \hat h(\omega_0)\, e^{i\omega_0 n}\, a\big( \varepsilon (n - \tau(\omega_0)) \big) \Big\rvert \le \frac{\varepsilon^2 M}{2} \Big( \sum_k k^2 \lvert h[k] \rvert + \lvert \hat h(\omega_0) \rvert\, \tau(\omega_0)^2 \Big) $$ {#eq:ltis-envelope-error}
 với mọi $n \in \mathbb{Z}$.

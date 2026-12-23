@@ -1,7 +1,7 @@
 ---
 title: "Các ma trận gần như giữ nguyên độ dài"
 source: content/C6-signal-processing/10-compressed-sensing/03-cpsr-isometry.md
-source_hash: "be9554ef"
+source_hash: "3f5bf72d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Với $s = 2$ chúng là $\frac23$ và $\frac43$, nên $\delta_2 = \frac13$. V�
 
 Trong ví dụ, $\delta_k = (k - 1)\mu$. Nói chung số này là một cận trên.
 
-::: proposition prop:cpsr-coherence (Hằng số đẳng cự và độ kết hợp)
+::: proposition prop:cpsr-coherence (Hằng số đẳng cự và độ kết hợp) {lean="none: the bound on the isometry constant needs the Gershgorin bound for the Gram matrix of the columns on a support, which Mathlib does not give in this form"}
 Cho các cột của $A$ có chuẩn $1$, và cho $\mu$ là số lớn nhất trong các số $|\langle a_i, a_j \rangle|$ với $i \ne j$. Khi đó $\delta_k \le (k - 1) \mu$.
 :::
 
@@ -40,7 +40,7 @@ Theo cận Welch (@prop:sprs-welch), độ kết hợp có cỡ ít nhất là $
 
 Một phép đẳng cự giữ nguyên cả tích vô hướng lẫn độ dài. Một ma trận có hằng số đẳng cự nhỏ gần như giữ nguyên tích vô hướng của các vectơ thưa.
 
-::: lemma lem:cpsr-disjoint (Tích vô hướng của các vectơ thưa)
+::: lemma lem:cpsr-disjoint (Tích vô hướng của các vectơ thưa) {lean="none: the bound for products of sparse vectors needs the polarization identity with the isometry constant on the union of the supports, which has no short proof from Mathlib"}
 Cho $u, v \in \mathbb{K}^N$, và giả sử $\operatorname{supp} u \cup \operatorname{supp} v$ có nhiều nhất $t$ phần tử. Khi đó
 $$ |\langle Au, Av \rangle - \langle u, v \rangle| \le \delta_t \lVert u \rVert \lVert v \rVert . $$ {#eq:cpsr-products}
 Nói riêng, nếu $u$ và $v$ có các giá rời nhau gồm $r$ và $s$ phần tử, thì $|\langle Au, Av \rangle| \le \delta_{r+s} \lVert u \rVert \lVert v \rVert$.
