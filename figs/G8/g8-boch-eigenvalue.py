@@ -61,7 +61,7 @@ def scene(ax, c, m, s, u, text):
         return float(np.interp(phi, s, u)) * (math.cos(t - 0.45) if m else 1)
 
     sc = Scene(ax)
-    na, nb = 24, 44
+    na, nb = 22, 40
     fa = [[f((i + 0.5) * math.pi / na, (j + 0.5) * 2 * math.pi / nb) for j in range(nb)] for i in range(na)]
     sc.surface(grid(x, 0, math.pi, 0, 2 * math.pi, na, nb), width=0.05, k=(0.5, 0.92),
                colors=lambda i, j: "series1" if fa[i][j] > 0 else "series2")
