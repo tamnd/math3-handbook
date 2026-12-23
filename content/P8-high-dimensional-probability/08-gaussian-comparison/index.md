@@ -2,7 +2,7 @@
 title: "Gaussian comparison: Slepian, Sudakov-Fernique and Gordon"
 ---
 
-A set $T$ of points in $\mathbb{R}^n$ and one Gaussian vector $g$ give the random variables $\langle g, t \rangle$, $t \in T$. How large is the largest of them in the mean? For most sets this number has no formula. But we can compare two sets.
+A finite set $T$ of points in $\mathbb{R}^n$ and one Gaussian vector $g$ give the random variables $\langle g, t \rangle$, $t \in T$. How large is the largest of them in the mean? For most sets this number has no formula. But we can compare two sets.
 
 @fig:gcp-opening shows two sets of three points with the same vector $g$.
 
@@ -10,7 +10,7 @@ A set $T$ of points in $\mathbb{R}^n$ and one Gaussian vector $g$ give the rando
 Two triangles with equal sides and one Gaussian vector $g$, an arrow that starts at the centre $0$ of the triangle. The number $\langle g, t_i \rangle$ is $\lvert g \rvert$ times the position of the foot of $t_i$ on the line of $g$. The mean of the largest number is $0.48$ for the triangle in (a) and $1.20$ for the one in (b).
 :::
 
-If the points move apart, then the mean of the largest variable grows. The proof joins the two families of variables by a path of Gaussian vectors and finds the sign of a derivative. The result bounds random matrices with the best constants, and it gives a size of a set that tells which random subspaces miss it.
+If the points move apart, then the mean of the largest variable grows. The proof joins the two families of variables by a path of Gaussian vectors and finds the sign of a derivative. The result bounds random matrices with the constant $1$. It also leads to a size of a set, the Gaussian width, and a random subspace of a small dimension misses a set of small width with high probability.
 
 ## Goals
 
@@ -21,7 +21,7 @@ After this chapter you can:
 - use the inequalities of Slepian, of Sudakov and Fernique, and of Gordon;
 - bound the extreme singular values of a Gaussian matrix with the constant $1$;
 - bound a supremum from below by a covering number;
-- decide with the Gaussian width when a random subspace misses a set;
+- show with the Gaussian width that a random subspace misses a set;
 - estimate the width of a finite set with an error bar.
 
 ## Prerequisites

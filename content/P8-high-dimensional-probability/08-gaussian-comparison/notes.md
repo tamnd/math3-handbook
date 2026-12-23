@@ -18,4 +18,4 @@ Chapter 7 of Vershynin's book has the same order of subjects [@vershynin2018]. C
 
 ## Lean
 
-Mathlib has Gaussian processes as `ProbabilityTheory.IsGaussianProcess` [@mathlib2026]. It has none of the comparison inequalities. The bounds for the smooth maximum are in @exr:gcp-lean-smooth, and they are planned as a new tie.
+Mathlib has Gaussian processes as `ProbabilityTheory.IsGaussianProcess` [@mathlib2026]. It has none of the comparison inequalities. The bounds for the smooth maximum are in @exr:gcp-lean-smooth.

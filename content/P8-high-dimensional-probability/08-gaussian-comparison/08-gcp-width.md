@@ -71,7 +71,7 @@ The first term is $-w(T)$, since $-g$ has the law of $g$.
 The function $\Psi(G) = \min_{x \in T} \lvert Gx \rvert$ satisfies $\lvert \Psi(G) - \Psi(G') \rvert \le \lVert G - G' \rVert \le \lVert G - G' \rVert_F$. The set $T$ is compact, so $\ker G$ meets $T$ exactly when $\Psi(G) = 0$. This event is contained in $\{ \Psi - \mathbb{E} \Psi \le -(a_m - w(T)) \}$, and @thm:lsi-herbst gives @eq:gcp-escape.
 :::
 
-If $T$ is not closed, use the theorem for its closure, which has the same width. The condition is sharp for a sphere $T = S^{n-1} \cap L$ in a subspace $L$ of dimension $k$. Then $w(T) = a_k$, and $a_k < a_m$ says $k < m$. For $k > m$ every subspace of dimension $n - m$ meets $T$.
+If $T$ is not closed, use the theorem for its closure, which has the same width. For a sphere $T = S^{n-1} \cap L$ in a subspace $L$ of dimension $k$ the condition is almost necessary. Here $w(T) = a_k$, and $a_k < a_m$ says $k < m$. For $k > m$ every subspace of dimension $n - m$ meets $T$.
 
 ::: example ex:gcp-cap (A plane that misses a cap in $\mathbb{R}^{100}$)
 Let $T$ be the cap of all $x \in S^{99}$ with the angle at most $45^\circ$ to $e_1$. A point of $T$ is $x = x_1 e_1 + x'$ with $x_1 \in [\frac{1}{\sqrt2}, 1]$ and $\lvert x' \rvert \le \frac1{\sqrt2}$. So with $g = g_1 e_1 + g'$
