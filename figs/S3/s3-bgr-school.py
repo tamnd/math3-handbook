@@ -10,7 +10,11 @@ from s3kit import bar_graph, check
 COUNTS = [8, 5, 3, 2]
 
 
-@figure("s3-bgr-school", size=(WIDE, 1.9))
+ALT = ("A bar graph lying on its side, titled How we come to school. The ways are listed down the left: walk, bus, "
+       "car and bike. The scale along the bottom goes from 0 to 10 in ones. The bars reach 8, 5, 3 and 2.")
+
+
+@figure("s3-bgr-school", size=(WIDE, 1.9), alt=ALT)
 def school(c):
     kid(c)
     bar_graph(c, COUNTS, ["walk", "bus", "car", "bike"], 1, 10, sh=0.4, w=0.45, gap=0.3, side=True,

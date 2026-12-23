@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lyap-asymptotic
-1. $\dot V = -2 x_1^2 - 2 x_2^2 + 2 x_1 x_2^2$. Tại $(2, 3)$ nó bằng $-8 - 18 + 36 = 10 > 0$, nên $V$ không chặt trên $\mathbb{R}^2$. Với $x_1 = r\cos\theta$ và $x_2 = r\sin\theta$, $x_1 x_2^2 \le r^3 \cdot \frac{2}{3\sqrt3}$, giá trị lớn nhất của $\cos\theta \sin^2\theta$. Vậy $\dot V < 0$ khi $0 < r^2 < \frac{27}{4}$.
+1. $\dot V = -2 x_1^2 - 2 x_2^2 + 2 x_1 x_2^2$. Tại $(2, 3)$ nó bằng $-8 - 18 + 36 = 10 > 0$, nên $V$ không ngặt trên $\mathbb{R}^2$. Với $x_1 = r\cos\theta$ và $x_2 = r\sin\theta$, $x_1 x_2^2 \le r^3 \cdot \frac{2}{3\sqrt3}$, giá trị lớn nhất của $\cos\theta \sin^2\theta$. Vậy $\dot V < 0$ khi $0 < r^2 < \frac{27}{4}$.
 2. Các điểm cân bằng là $0$ và $\pm 1$. Theo đường pha, các nghiệm trong $(-1, 1)$ dần tới $0$, và các nghiệm với $|\xi| > 1$ đi xa khỏi $0$. Vậy miền hút là $(-1, 1)$.
 3. Nghiệm đi qua một điểm cân bằng thứ hai $\mathbf{q}$ là hằng, nên nó không dần tới $\mathbf{p}$.
 :::
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:lyap-gradient-hamiltonian
 1. Hệ thứ nhất là hệ gradient của $V = x_1^2 + 2 x_2^2$. Hệ thứ hai thì không, vì $\partial f_1 / \partial x_2 = 1$ và $\partial f_2 / \partial x_1 = -1$. Nó là hệ Hamilton của $H = \frac12 (x_1^2 + x_2^2)$.
-2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ cho $\partial H / \partial x_2 = x_2$ và $-\partial H / \partial x_1 = -x_1 + x_1^2$. Các điểm cân bằng là $\mathbf{0}$ và $(1, 0)$. Tại $\mathbf{0}$ ma trận Hesse là $I$, một cực tiểu chặt, nên $\mathbf{0}$ ổn định. Tại $(1, 0)$ ma trận Hesse là $\operatorname{diag}(-1, 1)$, và với $u = x_1 - 1$, tuyến tính hóa là $u' = x_2$, $x_2' = u$, có các trị riêng $\pm 1$, nên $(1, 0)$ không ổn định.
+2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ cho $\partial H / \partial x_2 = x_2$ và $-\partial H / \partial x_1 = -x_1 + x_1^2$. Các điểm cân bằng là $\mathbf{0}$ và $(1, 0)$. Tại $\mathbf{0}$ ma trận Hesse là $I$, một cực tiểu ngặt, nên $\mathbf{0}$ ổn định. Tại $(1, 0)$ ma trận Hesse là $\operatorname{diag}(-1, 1)$, và với $u = x_1 - 1$, tuyến tính hóa là $u' = x_2$, $x_2' = u$, có các trị riêng $\pm 1$, nên $(1, 0)$ không ổn định.
 3. Không. Tuyến tính hóa là đối của ma trận Hesse, một ma trận đối xứng, và các trị riêng của nó là thực.
 :::
 
@@ -53,15 +53,15 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:lyap-scalar
-1. $\dot V = -2x^4$, chặt trên $\mathbb{R}$. Mỗi tập $V \le c$ là đoạn compact $[-\sqrt c, \sqrt c]$, nên theo @prop:lyap-sublevel mọi nghiệm đều dần tới $0$.
-2. $\dot V = -2x^2 (1 - x^2)$, chặt trên $(-1, 1)$. Với $c < 1$ đoạn $[-\sqrt c, \sqrt c]$ nằm trong miền hút, nên $(-1, 1)$ cũng vậy.
-3. $\dot V = -2x \sin x$, chặt trên $(-\pi, \pi)$, vì $x \sin x > 0$ khi $0 < |x| < \pi$. Các đoạn $[-\sqrt c, \sqrt c]$ với $c < \pi^2$ cho thấy $(-\pi, \pi)$ nằm trong miền hút.
+1. $\dot V = -2x^4$, ngặt trên $\mathbb{R}$. Mỗi tập $V \le c$ là đoạn compact $[-\sqrt c, \sqrt c]$, nên theo @prop:lyap-sublevel mọi nghiệm đều dần tới $0$.
+2. $\dot V = -2x^2 (1 - x^2)$, ngặt trên $(-1, 1)$. Với $c < 1$ đoạn $[-\sqrt c, \sqrt c]$ nằm trong miền hút, nên $(-1, 1)$ cũng vậy.
+3. $\dot V = -2x \sin x$, ngặt trên $(-\pi, \pi)$, vì $x \sin x > 0$ khi $0 < |x| < \pi$. Các đoạn $[-\sqrt c, \sqrt c]$ với $c < \pi^2$ cho thấy $(-\pi, \pi)$ nằm trong miền hút.
 :::
 
 ::: solution exr:lyap-vdot
-1. $\dot V = 2 x_1 (-x_1 + x_2) + 2 x_2 (-x_1 - x_2) = -2 (x_1^2 + x_2^2)$. Hàm này chặt trên $\mathbb{R}^2$, và gốc tọa độ ổn định tiệm cận toàn cục.
+1. $\dot V = 2 x_1 (-x_1 + x_2) + 2 x_2 (-x_1 - x_2) = -2 (x_1^2 + x_2^2)$. Hàm này ngặt trên $\mathbb{R}^2$, và gốc tọa độ ổn định tiệm cận toàn cục.
 2. $\dot V = 0$. Gốc tọa độ ổn định theo @thm:lyap-stability và không ổn định tiệm cận, vì mọi nghiệm ở lại trên đường tròn của nó.
-3. $\dot V = -2 x_1^4 + 2 x_1 x_2 - 2 x_1 x_2 - 2 x_2^4 = -2 (x_1^4 + x_2^4)$. Hàm này chặt trên $\mathbb{R}^2$, và gốc tọa độ ổn định tiệm cận toàn cục.
+3. $\dot V = -2 x_1^4 + 2 x_1 x_2 - 2 x_1 x_2 - 2 x_2^4 = -2 (x_1^4 + x_2^4)$. Hàm này ngặt trên $\mathbb{R}^2$, và gốc tọa độ ổn định tiệm cận toàn cục.
 :::
 
 ::: solution exr:lyap-equation-practice
@@ -75,7 +75,7 @@ Cho nó bằng $-I$ ta được $a = \frac12$, $b = \frac16$ và $c = \frac13$.
 ::: solution exr:lyap-gradient-check
 1. $\partial f_1 / \partial x_2 = -1 = \partial f_2 / \partial x_1$. Trường này là $-\nabla V$ với $V = x_1^2 + x_1 x_2 + x_2^2$.
 2. $\partial f_1 / \partial x_2 = 1$ và $\partial f_2 / \partial x_1 = -1$.
-3. $H = x_1 x_2$, vì $\partial H / \partial x_2 = x_1$ và $-\partial H / \partial x_1 = -x_2$. Gốc tọa độ là một điểm yên ngựa của $H$, không phải một cực trị chặt, nên mệnh đề không áp dụng được.
+3. $H = x_1 x_2$, vì $\partial H / \partial x_2 = x_1$ và $-\partial H / \partial x_1 = -x_2$. Gốc tọa độ là một điểm yên ngựa của $H$, không phải một cực trị ngặt, nên mệnh đề không áp dụng được.
 :::
 
 ::: solution exr:lyap-cubic-friction
@@ -176,7 +176,7 @@ theorem lyap_antitone (x y : ℝ → ℝ)
 
 ::: solution exr:lyap-lyapunov-paper
 1. Lyapunov nghiên cứu một chuyển động cho trước của một hệ cơ học và các chuyển động bị nhiễu xuất phát gần nó. Các biến $x_1, \dots, x_n$ là độ lệch của một chuyển động bị nhiễu so với chuyển động cho trước, nên chuyển động cho trước là $\mathbf{x} = \mathbf{0}$, tức $\mathbf{p}$ của ta. Chuyển động là ổn định nếu với mọi cận cho các độ lệch đều có các cận cho độ lệch ban đầu giữ chúng trong cận đó tại mọi thời điểm về sau, đó chính là @def:lyap-stable.
-2. Các hàm $V$ của ông là xác định dấu, đó là điều kiện 1 của @def:lyap-function. Định lý ổn định đòi hỏi đạo hàm dọc theo các phương trình của chuyển động bị nhiễu có dấu ngược lại hoặc triệt tiêu, đó là điều kiện 2. Với ổn định tiệm cận, ông đòi hỏi đạo hàm xác định dấu và mang dấu ngược lại, như với một hàm Lyapunov chặt. Ông cho phép các phương trình có hệ số phụ thuộc thời gian, nên ông còn đòi hỏi các cận cho $V$ đúng với mọi thời điểm.
+2. Các hàm $V$ của ông là xác định dấu, đó là điều kiện 1 của @def:lyap-function. Định lý ổn định đòi hỏi đạo hàm dọc theo các phương trình của chuyển động bị nhiễu có dấu ngược lại hoặc triệt tiêu, đó là điều kiện 2. Với ổn định tiệm cận, ông đòi hỏi đạo hàm xác định dấu và mang dấu ngược lại, như với một hàm Lyapunov ngặt. Ông cho phép các phương trình có hệ số phụ thuộc thời gian, nên ông còn đòi hỏi các cận cho $V$ đúng với mọi thời điểm.
 3. Định lý của ông đòi hỏi một hàm $V$ có đạo hàm xác định dấu và nhận các giá trị cùng dấu với đạo hàm tại những điểm gần $\mathbf{0}$ tùy ý. Đây là trường hợp đơn giản nhất nêu sau @thm:lyap-chetaev, với $G$ là tập nơi $V$ mang dấu này.
 4. Xét một hệ tuyến tính với hệ số hằng mà các nghiệm đặc trưng có phần thực âm. Ông chứng tỏ rằng với mỗi dạng toàn phương cho trước $W$ có một dạng toàn phương $V$ có đạo hàm là $W$, và $V$ xác định dấu khi $W$ xác định dấu. Với $W = -\mathbf{x}^{\mathsf T} Q \mathbf{x}$ và $V = \mathbf{x}^{\mathsf T} P \mathbf{x}$, đây là bước từ 1 suy ra 2 trong @thm:lyap-equation.
 :::
@@ -184,6 +184,6 @@ theorem lyap_antitone (x y : ℝ → ℝ)
 ::: solution exr:lyap-lasalle-paper
 1. Theo ký hiệu của ta: $V$ thuộc lớp $C^1$, một nghiệm $\varphi_t(\boldsymbol{\xi})$ bị chặn với $t \ge 0$, và $V$ không tăng dọc theo nó, vì $\dot V \le 0$ trên một miền chứa nó. Kết luận là nghiệm dần tới tập bất biến lớn nhất trong $\{ \dot V = 0 \}$.
 2. $\Omega$ đóng và nằm trong $K$, nên nó compact. Cho $\mathbf{q} = \lim \varphi_{s_k}(\boldsymbol{\xi})$ là một điểm của $\Omega$, và cho $t \ge 0$ thuộc $J(\mathbf{q})$. Theo @prop:dep-flow-continuous và @thm:exu-flow, $\varphi_t(\mathbf{q}) = \lim \varphi_{t + s_k}(\boldsymbol{\xi}) \in \Omega$. Vậy nghiệm đi qua $\mathbf{q}$ ở lại trong $K$, nó tồn tại với mọi $t \ge 0$ theo @thm:exu-blowup, và $\Omega$ bất biến dương. Vì $\dot V \le 0$ trên $\Omega \subseteq K$, ta áp dụng được @thm:lyap-lasalle. Tập $M$ của định lý nằm trong tập con bất biến lớn nhất của $\{ \mathbf{x} \in K : \dot V(\mathbf{x}) = 0 \}$, nên nghiệm dần tới tập đó.
-3. Lấy một miền bị chặn $\{ V < \ell \}$ mà trên đó $\dot V \le 0$, bao quanh một điểm cân bằng nơi $V$ đạt cực tiểu. Các nghiệm xuất phát trong miền này ở lại trong đó, nên chúng bị chặn, và nếu tập bất biến lớn nhất trong $\{ \dot V = 0 \}$ là điểm cân bằng, chúng dần tới điểm đó. Vậy miền này nằm trong miền hút. Đây là @prop:lyap-sublevel mà không cần dấu chặt của $\dot V$.
+3. Lấy một miền bị chặn $\{ V < \ell \}$ mà trên đó $\dot V \le 0$, bao quanh một điểm cân bằng nơi $V$ đạt cực tiểu. Các nghiệm xuất phát trong miền này ở lại trong đó, nên chúng bị chặn, và nếu tập bất biến lớn nhất trong $\{ \dot V = 0 \}$ là điểm cân bằng, chúng dần tới điểm đó. Vậy miền này nằm trong miền hút. Đây là @prop:lyap-sublevel mà không cần dấu ngặt của $\dot V$.
 4. $\dot E = x_2 (-x_1 + x_1^3 - x_2) + (x_1 - x_1^3) x_2 = -x_2^2 \le 0$. Với $c < \frac14$, cho $\Omega = \{ |x_1| < 1, E \le c \}$. Tại những nơi có $|x_1| = 1$, $E \ge \frac14$, nên $\Omega$ đóng và bị chặn, và một nghiệm trong $\Omega$ không thể tới các đường thẳng $|x_1| = 1$. Trên một quỹ đạo nằm trong $\{ x_2 = 0 \}$ bên trong $\Omega$, $x_2' = -x_1 + x_1^3 = 0$, nên $x_1 = 0$. Do đó $M = \{ \mathbf{0} \}$, và mọi nghiệm xuất phát trong $\Omega$ dần tới $\mathbf{0}$. Mỗi điểm với $|x_1| < 1$ và $E < \frac14$ nằm trong một tập như vậy.
 :::

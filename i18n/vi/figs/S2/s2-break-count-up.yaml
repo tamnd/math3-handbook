@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/S2/s2-break-count-up.py in Vietnamese.
+alt:
+  s2-break-count-up: 'Một tia số trống có các vạch 38, 40, 60 và 62. Ba bước nhảy sang phải: bước nhỏ +2 từ 38 đến 40, bước lớn +20 từ 40 đến 60, và bước nhỏ +2 từ 60 đến 62.'

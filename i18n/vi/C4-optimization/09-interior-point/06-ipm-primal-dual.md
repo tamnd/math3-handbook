@@ -65,7 +65,7 @@ Trên $100$ bài toán ngẫu nhiên với $5$ hàng và $10$ cột, phương ph
 Số bước trung bình của phương pháp Mehrotra trên $10$ quy hoạch tuyến tính ngẫu nhiên với $m$ hàng và $2m$ cột, với $m = 10$, $20$, $50$, $100$, $200$ và $400$: $9.8$, $11.7$, $13.2$, $14.2$, $15.4$ và $16.5$. Đường cong xám $9.8 \sqrt{m/10}$ có dạng của cận trong @thm:ipm-short-step và đạt $62$ tại $m = 400$.
 :::
 
-Số bước tăng chậm, khoảng như logarit của kích thước, thấp hơn nhiều so với $\sqrt n$ của cận. Không có cận nào như vậy được chứng minh cho phương pháp ở dạng trên, và lý thuyết của nó cần các biện pháp bảo vệ mà các chương trình hiếm khi dùng [@wright1997]. Phương pháp trả về một điểm gần mặt tối ưu, chứ không phải một đỉnh. Khi cần một đỉnh, một vài phép xoay của phương pháp đơn hình hoàn tất công việc.
+Số bước tăng chậm, khoảng như lôgarit của kích thước, thấp hơn nhiều so với $\sqrt n$ của cận. Không có cận nào như vậy được chứng minh cho phương pháp ở dạng trên, và lý thuyết của nó cần các biện pháp bảo vệ mà các chương trình hiếm khi dùng [@wright1997]. Phương pháp trả về một điểm gần mặt tối ưu, chứ không phải một đỉnh. Khi cần một đỉnh, một vài phép xoay của phương pháp đơn hình hoàn tất công việc.
 
 Khi N. Karmarkar công bố một phương pháp loại này năm 1984 [@karmarkar1984], với một cận đa thức theo kích thước của bài toán, phương pháp đơn hình đã là phương pháp thực hành tiêu chuẩn từ năm 1947. Trong thập kỷ tiếp theo, các phương pháp gốc-đối ngẫu loại trên đã trở nên cạnh tranh được với phương pháp đơn hình trên các bài toán lớn.
 

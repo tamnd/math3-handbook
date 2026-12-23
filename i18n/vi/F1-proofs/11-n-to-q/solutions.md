@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:nq-gap
 1. $N(\frac32) = \frac{9/4 + 2}{3} = \frac{17}{12}$, và $\left(\frac{17}{12}\right)^2 = \frac{289}{144} > \frac{288}{144} = 2$.
-2. Phần 3. Chứng minh của nó dùng sự kiện không có cận trên nào có bình phương bằng 2. Với tập mới, cận trên 2 có bình phương bằng 4, đúng là số chặn trong định nghĩa, nên không trường hợp nào của chứng minh áp dụng được. Ánh xạ $\frac{b^2 + 4}{2b}$ thay cho $N$ đưa 2 về 2, và không cho cận trên nào nhỏ hơn.
+2. Phần 3. Chứng minh của nó dùng sự kiện không có cận trên nào có bình phương bằng 2. Với tập mới, cận trên 2 có bình phương bằng 4, đúng là cận trong định nghĩa, nên không trường hợp nào của chứng minh áp dụng được. Ánh xạ $\frac{b^2 + 4}{2b}$ thay cho $N$ đưa 2 về 2, và không cho cận trên nào nhỏ hơn.
 3. Số 1 là một cận trên. Cho $b < 1$. Khi đó $\frac{b + 1}{2}$ thuộc tập và lớn hơn $b$, nên $b$ không phải là một cận trên. Vậy 1 là cận trên nhỏ nhất. Với mỗi $q < 1$, số $\frac{q + 1}{2}$ là một phần tử lớn hơn, nên tập không có phần tử lớn nhất.
 :::
 

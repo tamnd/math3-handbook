@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.71pt" height="161.52pt" viewBox="0 0 152.71 161.52">
 <!-- figure s16-cir-far-side from figs/S16/s16-cir-figs.py, function far_side; fig:cir-far-side -->
-<metadata id="m3-figure">{"name": "s16-cir-far-side", "source": "figs/S16/s16-cir-figs.py", "function": "far_side", "labels": ["fig:cir-far-side"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-far-side", "source": "figs/S16/s16-cir-figs.py", "function": "far_side", "labels": ["fig:cir-far-side"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "A circle about O with the chord AB below O and C on the circle below AB. CA and CB, with an arc at C, and the radii OA and OB are drawn. The dashed diameter CD, D at the top, crosses AB at X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

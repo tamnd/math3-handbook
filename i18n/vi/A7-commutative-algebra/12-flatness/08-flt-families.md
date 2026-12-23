@@ -26,9 +26,9 @@ Môđun đơn giản nhất không phẳng trên $k[t]$ là $k[t]/(t)$. Nó là 
 Bên trái: môđun $k[t]/(t)$ là một điểm duy nhất trên $t = 0$, với các thớ rỗng ở những nơi khác. Bên phải: họ $k[x, t]/(xt)$. Thớ của nó là điểm $x = 0$ khi $t \neq 0$ và là cả đường thẳng tại $t = 0$, và đường thẳng này là xoắn: $t \cdot x = 0$.
 :::
 
-Với một môđun hữu hạn sinh trên $\mathbb{Z}$ hoặc $\mathbb{Q}[t]$, dạng chuẩn Smith cho câu trả lời (A4, @thm:snf-smith). Giả sử $M$ có một ma trận biểu diễn với $l$ hàng và dạng Smith $\operatorname{diag}(d_1, \dots, d_r)$, mọi $d_i \ne 0$. Khi đó $M \cong A/(d_1) \oplus \dots \oplus A/(d_r) \oplus A^{l - r}$. Môđun này tự do đúng khi mọi $d_i$ đều là phần tử khả nghịch.
+Với một môđun hữu hạn sinh trên $\mathbb{Z}$ hoặc $\mathbb{Q}[t]$, dạng chuẩn Smith cho câu trả lời (A4, @thm:snf-smith). Giả sử $M$ có một ma trận trình bày với $l$ hàng và dạng Smith $\operatorname{diag}(d_1, \dots, d_r)$, mọi $d_i \ne 0$. Khi đó $M \cong A/(d_1) \oplus \dots \oplus A/(d_r) \oplus A^{l - r}$. Môđun này tự do đúng khi mọi $d_i$ đều là phần tử khả nghịch.
 
-::: algorithm alg:flt-pid (Một môđun có biểu diễn hữu hạn trên $\mathbb{Z}$ hoặc $\mathbb{Q}[t]$ có phẳng không?)
+::: algorithm alg:flt-pid (Một môđun có trình bày hữu hạn trên $\mathbb{Z}$ hoặc $\mathbb{Q}[t]$ có phẳng không?)
 Đầu vào: một ma trận cỡ $l \times m$ trên $A = \mathbb{Z}$ hoặc $A = \mathbb{Q}[t]$, có các cột là các hệ thức của $M$. Đầu ra: $M$ có phẳng hay không, hạng tự do của nó, và một nhân tử bất biến khác $0$ và không khả nghịch, khi có một nhân tử như vậy.
 
 ```go file=examples/A7/flatness/flatness.go region=pid
@@ -48,7 +48,7 @@ func Flat[T any](R smith.Domain[T], a [][]T) Verdict[T] {
 ```
 :::
 
-Các phép kiểm thử trong `examples/A7/flatness` có ba môđun nhỏ. Ma trận có các hàng $(2, 0)$ và $(0, 0)$ biểu diễn $\mathbb{Z}/2 \oplus \mathbb{Z}$, môđun này không phẳng. Cột $(1, 2)$ biểu diễn một môđun tự do có hạng $1$. Ma trận $(t)$ cỡ $1 \times 1$ trên $\mathbb{Q}[t]$ biểu diễn $\mathbb{Q}[t]/(t)$, môđun này không phẳng. Trên các ma trận ngẫu nhiên trên $\mathbb{Z}$, câu trả lời khớp với các iđêan Fitting của @prop:flt-projective.
+Các phép kiểm thử trong `examples/A7/flatness` có ba môđun nhỏ. Ma trận có các hàng $(2, 0)$ và $(0, 0)$ trình bày $\mathbb{Z}/2 \oplus \mathbb{Z}$, môđun này không phẳng. Cột $(1, 2)$ trình bày một môđun tự do có hạng $1$. Ma trận $(t)$ cỡ $1 \times 1$ trên $\mathbb{Q}[t]$ trình bày $\mathbb{Q}[t]/(t)$, môđun này không phẳng. Trên các ma trận ngẫu nhiên trên $\mathbb{Z}$, câu trả lời khớp với các iđêan Fitting của @prop:flt-projective.
 
 ## Các họ đường cong
 
@@ -146,5 +146,5 @@ Họ thứ hai là $S = k[t][x, y]/(tx)$. Thớ trên $(t)$ là đường thẳn
 ::: check chk:flt-families
 1. Đồng cấu $k[t] \to k[x, y, t]/(x^2 - ty)$ có phẳng không? Thớ nào không rút gọn?
 2. Với những số nguyên $n$ nào thì $\mathbb{Z}[x]/(nx - 1)$ phẳng trên $\mathbb{Z}$? Với những số nào thì nó phẳng trung thành?
-3. Một $\mathbb{Z}$-môđun có một ma trận biểu diễn với $3$ hàng và dạng Smith $\operatorname{diag}(1, 1)$. Nó có phẳng không, và hạng của nó là bao nhiêu?
+3. Một $\mathbb{Z}$-môđun có một ma trận trình bày với $3$ hàng và dạng Smith $\operatorname{diag}(1, 1)$. Nó có phẳng không, và hạng của nó là bao nhiêu?
 :::

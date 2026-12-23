@@ -10,7 +10,11 @@ from s3kit import COIN_SIZE, check, coin
 POCKETS = ((5, 10), (10, 5))
 
 
-@figure("s3-trn-coins", size=(FULL, 1.6), panels=2)
+ALT = ("(a) Kim: 5 coins of 10 in one row. (b) Ben: 10 coins of 5 in 2 rows of 5. The coins of 10 are a little "
+       "bigger.")
+
+
+@figure("s3-trn-coins", size=(FULL, 1.6), panels=2, alt=ALT)
 def coins(a, b):
     for p, (n, v), who in zip((a, b), POCKETS, ("Kim", "Ben")):
         kid(p)

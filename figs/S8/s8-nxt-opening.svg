@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="25.72pt" viewBox="0 0 377.57 25.72">
 <!-- figure s8-nxt-opening from figs/S8/s8-nxt-beads.py, function opening; fig:nxt-opening -->
-<metadata id="m3-figure">{"name": "s8-nxt-opening", "source": "figs/S8/s8-nxt-beads.py", "function": "opening", "labels": ["fig:nxt-opening"], "sha256": "dbc15270287e3ab2bdb2930098cb033b9c43fe162e3eee0a6c6569f97d9a076b"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-opening", "source": "figs/S8/s8-nxt-beads.py", "function": "opening", "labels": ["fig:nxt-opening"], "sha256": "395339fdb04f0264e57f5eaabda8844f2eb514f4ac1704488b434fedf3b0a284", "alt": "A string of 11 beads in a row, in the order purple, purple, white, again and again, ending with two purple beads. After them is a dashed ring with a question mark, and the string goes on as a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

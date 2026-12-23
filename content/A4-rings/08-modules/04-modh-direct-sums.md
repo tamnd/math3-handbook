@@ -65,7 +65,7 @@ If $M = N \oplus K$, write $m = n + k$ and put $p(m) = n$. This is well defined 
 :::
 
 A direct sum is also fixed by its maps in and out. A homomorphism $M \oplus N \to P$ is a pair of homomorphisms $M \to P$ and $N \to P$, and a homomorphism $P \to M \oplus N$ is a pair $P \to M$ and $P \to N$. In symbols,
-$$ \operatorname{Hom}_R(M \oplus N, P) \cong \operatorname{Hom}_R(M, P) \oplus \operatorname{Hom}_R(N, P), \qquad \operatorname{Hom}_R(P, M \oplus N) \cong \operatorname{Hom}_R(P, M) \oplus \operatorname{Hom}_R(P, N) . $$
+$$ \begin{gathered} \operatorname{Hom}_R(M \oplus N, P) \cong \operatorname{Hom}_R(M, P) \oplus \operatorname{Hom}_R(N, P), \\ \operatorname{Hom}_R(P, M \oplus N) \cong \operatorname{Hom}_R(P, M) \oplus \operatorname{Hom}_R(P, N) . \end{gathered} $$
 The first map is $\varphi \mapsto (\varphi\iota_1, \varphi\iota_2)$ and the second is $\psi \mapsto (p_1\psi, p_2\psi)$.
 
 ::: check chk:modh-direct-sums

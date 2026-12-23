@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="91.73pt" viewBox="0 0 377.34 91.73">
 <!-- figure s2-carry-game from figs/S2/s2-carry-game.py, function game; fig:carry-game -->
-<metadata id="m3-figure">{"name": "s2-carry-game", "source": "figs/S2/s2-carry-game.py", "function": "game", "labels": ["fig:carry-game"], "sha256": "c90db6192664b0ebd551e310fbd5ad3cca8f99e947be42644c2ee99837bfe243"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-game", "source": "figs/S2/s2-carry-game.py", "function": "game", "labels": ["fig:carry-game"], "sha256": "2e4298dd986e1813d6ba59d5cae0326a2ce44a1c1f1a2b9a2455924a17c7e27a", "alt": "Three groups of blocks. (a) 3 rods and 8 small cubes, and two dice showing 5 and 4. (b) 3 rods and 17 small cubes, 9 of them white. (c) 4 rods, the last one white, and 7 small cubes; the label says carry: 47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -54,7 +54,7 @@ Các phần 1 tới 6 có chứng minh như trong @prop:psc-maximal-properties, 
 ::: lean prop:henk-maximal-properties
 :::
 
-Các phần 7 và 8 có dạng của các mệnh đề cho $\exists$ và $\forall$ trong định nghĩa sự thỏa mãn, với hạng thức đóng thay cho phần tử. Các nhân chứng cần cho phần 7 theo chiều từ trái sang phải. Phần 8 khi đó suy ra từ phần 7. Không có nhân chứng thì phần 7 sai: trong $\mathcal{L} = \{c, P\}$, lý thuyết $\{\exists x \, P(x), \neg P(c)\}$ phi mâu thuẫn, và nó có một mở rộng phi mâu thuẫn tối đại chứa $\exists x \, P(x)$ mà không chứa câu $P(t)$ nào (@exr:henk-no-witness).
+Các phần 7 và 8 có dạng của các mục cho $\exists$ và $\forall$ trong định nghĩa sự thỏa mãn, với hạng thức đóng thay cho phần tử. Các nhân chứng cần cho phần 7 theo chiều từ trái sang phải. Phần 8 khi đó suy ra từ phần 7. Không có nhân chứng thì phần 7 sai: trong $\mathcal{L} = \{c, P\}$, lý thuyết $\{\exists x \, P(x), \neg P(c)\}$ phi mâu thuẫn, và nó có một mở rộng phi mâu thuẫn tối đại chứa $\exists x \, P(x)$ mà không chứa câu $P(t)$ nào (@exr:henk-no-witness).
 
 ## Bổ đề Lindenbaum với nhân chứng
 

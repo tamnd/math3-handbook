@@ -37,7 +37,7 @@ A meridian has $u' = 0$, so $c = 0$. A parallel $v = v_0$ with unit speed has $\
 @fig:geo-clairaut shows a geodesic of a surface that is narrow in the middle. As it climbs into the narrow part, $r$ goes down, so $\cos\theta$ goes up and the geodesic turns toward the parallels.
 
 ::: figure fig:geo-clairaut {fig=g3-geo-clairaut width=1.0}
-Left: a geodesic of the surface of revolution with $\varphi(v) = 1 + 0.35\sin(1.5v)$ and $\psi(v) = v$, from $v = -2$ to $v = 2$, with the angle $\theta$ between the geodesic and the parallel at one point. Right: along the geodesic, as functions of the arc length $s$, the radius $r$, the cosine of $\theta$, and their product $r\cos\theta$, which stays constant. The computer solved @eq:geo-equations with the Runge-Kutta method of @alg:geo-integrate and checked that the speed stays $1$ and $r\cos\theta$ stays constant, to $10^{-9}$.
+(a) A geodesic of the surface of revolution with $\varphi(v) = 1 + 0.35\sin(1.5v)$ and $\psi(v) = v$, from $v = -2$ to $v = 2$, with the angle $\theta$ between the geodesic and the parallel at one point. (b) Along the geodesic, as functions of the arc length $s$, the radius $r$, the cosine of $\theta$, and their product $r\cos\theta$, which stays constant. The computer solved @eq:geo-equations with the Runge-Kutta method of @alg:geo-integrate and checked that the speed stays $1$ and $r\cos\theta$ stays constant, to $10^{-9}$.
 :::
 
 ## The geodesics from the constant

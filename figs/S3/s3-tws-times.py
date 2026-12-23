@@ -11,7 +11,11 @@ U = 0.3
 H = 0.6
 
 
-@figure("s3-tws-times", size=(FULL, 1.6))
+ALT = ("Two bars, with the names at the left. Ben: one part marked 5. Kim, under it: 3 parts marked 5, each as long "
+       "as Ben's bar, with a brace and a question mark under the whole bar.")
+
+
+@figure("s3-tws-times", size=(FULL, 1.6), alt=ALT)
 def times(c):
     kid(c)
     check("Kim's marbles", 3 * 5, 15)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.27pt" height="133.68pt" viewBox="0 0 318.27 133.68">
 <!-- figure s3-tab-game from figs/S3/s3-tab-game.py, function game; fig:tab-game -->
-<metadata id="m3-figure">{"name": "s3-tab-game", "source": "figs/S3/s3-tab-game.py", "function": "game", "labels": ["fig:tab-game"], "sha256": "2b98b95dd35ed23ecb4e9892ecc2d21b2e7c71260e030ad99e2b291b40d68b78"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-game", "source": "figs/S3/s3-tab-game.py", "function": "game", "labels": ["fig:tab-game"], "sha256": "0891d37aaf0c17c266d8c8578baaf320b7b07000a8fed156846ecd9201c352a5", "alt": "(a) lần gieo: một con xúc xắc 3 chấm, dưới ghi số bước, và một con xúc xắc 5 chấm, dưới ghi bảng nhân 10; bên dưới ghi 3 nhân 10 bằng 30. (b) thẻ của Lan: 3 hàng, mỗi hàng 3 số: 4, 15, 30; 18, 45, 70; 12, 25, 100; số 30 bị gạch chéo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

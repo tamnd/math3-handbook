@@ -20,7 +20,7 @@ $$ F(s) = \mathcal{L}\{f\}(s) = \int_0^\infty e^{-st} f(t) \, dt \qquad (s > \al
 ::: lean def:lsys-laplace
 :::
 
-Tích phân này là một [[improper-integral]], và nó hội tụ tuyệt đối với $s > \alpha$, vì $|e^{-st}f(t)| \le Me^{-(s - \alpha)t}$ và $\int_0^\infty Me^{-(s - \alpha)t} \, dt = M/(s - \alpha)$. Cùng chặn đó cho $|F(s)| \le M/(s - \alpha)$, nên $F(s) \to 0$ khi $s \to \infty$. Phép biến đổi là tuyến tính: $\mathcal{L}\{af + bg\} = aF + bG$.
+Tích phân này là một [[improper-integral]], và nó hội tụ tuyệt đối với $s > \alpha$, vì $|e^{-st}f(t)| \le Me^{-(s - \alpha)t}$ và $\int_0^\infty Me^{-(s - \alpha)t} \, dt = M/(s - \alpha)$. Cùng cận đó cho $|F(s)| \le M/(s - \alpha)$, nên $F(s) \to 0$ khi $s \to \infty$. Phép biến đổi là tuyến tính: $\mathcal{L}\{af + bg\} = aF + bG$.
 
 ::: example ex:lsys-laplace-table (Những phép biến đổi đầu tiên)
 1. Với $f = e^{at}$, $a$ phức, $F(s) = \int_0^\infty e^{-(s - a)t} \, dt = \dfrac{1}{s - a}$ với $s > \operatorname{Re} a$. Với $a = 0$, $\mathcal{L}\{1\} = 1/s$.

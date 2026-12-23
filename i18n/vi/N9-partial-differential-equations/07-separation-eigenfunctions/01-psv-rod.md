@@ -52,7 +52,7 @@ Tổng hữu hạn $v_N(x, t) = \sum_{k \le N} \big( 1 - \frac{k}{N+1} \big) b_k
 
 *Phần 2, chuyển sang các thời điểm sau.* Với mỗi $T > 0$, nguyên lý cực đại (@thm:pht-maximum) cho $v_N - v_M$ và $v_M - v_N$ cho ta
 $$ \max_{[0, L] \times [0, T]} |v_N - v_M| \le \max_{[0, L]} |g_N - g_M| . $$
-Vế phải dần tới $0$ khi $N, M \to \infty$. Vậy $v_N$ hội tụ đều trên $[0, L] \times [0, T]$, và giới hạn $v$ liên tục, với $v(x, 0) = \lim g_N(x) = g(x)$. Cố định $t > 0$ và $x$. Số hạng thứ $k$ của $v_N(x, t)$ dần tới số hạng thứ $k$ của @eq:psv-rod-series khi $N \to \infty$, và nó không vượt quá $2M e^{-(k\pi/L)^2 t}$ với mọi $N$. Tổng các chặn này hữu hạn, nên có thể lấy giới hạn từng số hạng, và $v(x, t) = u(x, t)$. Do đó $u = v$ liên tục.
+Vế phải dần tới $0$ khi $N, M \to \infty$. Vậy $v_N$ hội tụ đều trên $[0, L] \times [0, T]$, và giới hạn $v$ liên tục, với $v(x, 0) = \lim g_N(x) = g(x)$. Cố định $t > 0$ và $x$. Số hạng thứ $k$ của $v_N(x, t)$ dần tới số hạng thứ $k$ của @eq:psv-rod-series khi $N \to \infty$, và nó không vượt quá $2M e^{-(k\pi/L)^2 t}$ với mọi $N$. Tổng các cận này hữu hạn, nên có thể lấy giới hạn từng số hạng, và $v(x, t) = u(x, t)$. Do đó $u = v$ liên tục.
 
 *Phần 3.* Đây là @cor:pht-uniqueness-bounded với $U = (0, L)$, áp dụng cho $u_1$ và $u_2$. Cực đại ở vế trái ít nhất bằng cực đại ở vế phải, vì $t = 0$ cũng được tính.
 :::
@@ -60,7 +60,7 @@ Vế phải dần tới $0$ khi $N, M \to \infty$. Vậy $v_N$ hội tụ đều
 ::: example ex:psv-ice (Một thanh có hai đầu trong nước đá)
 Cho $L = 1$ và $g(x) = 4x(1 - x)$, sao cho nhiệt độ lớn nhất lúc đầu bằng $1$. Hai lần tích phân từng phần cho $b_k = \frac{32}{(k\pi)^3}$ với $k$ lẻ và $b_k = 0$ với $k$ chẵn. Nhiệt độ ở chính giữa là
 $$ u\big( \tfrac12, t \big) = \frac{32}{\pi^3} \Big( e^{-\pi^2 t} - \frac{1}{27} e^{-9\pi^2 t} + \frac{1}{125} e^{-25\pi^2 t} - \cdots \Big) . $$
-Tại $t = 0.1$, số hạng đầu bằng $0.38465$ và số hạng thứ hai vào khoảng $-5 \cdot 10^{-6}$. Vậy chỉ số hạng đầu là đáng kể, và điểm giữa đã nguội tới $0.01$ khi $e^{-\pi^2 t} = 0.01 \cdot \frac{\pi^3}{32}$, tức là tại $t = 0.470$. Trong @ex:pht-rod, nguyên lý cực đại cho chặn an toàn $t \ge 2.01$ mà không cần chuỗi. Với một thanh sắt dài $1$ m có hệ số khuếch tán $2.3 \cdot 10^{-5}$ m²/s, thời gian $0.470$ nghĩa là $0.470 / (2.3 \cdot 10^{-5}) = 20400$ giây, hay $5.7$ giờ.
+Tại $t = 0.1$, số hạng đầu bằng $0.38465$ và số hạng thứ hai vào khoảng $-5 \cdot 10^{-6}$. Vậy chỉ số hạng đầu là đáng kể, và điểm giữa đã nguội tới $0.01$ khi $e^{-\pi^2 t} = 0.01 \cdot \frac{\pi^3}{32}$, tức là tại $t = 0.470$. Trong @ex:pht-rod, nguyên lý cực đại cho cận an toàn $t \ge 2.01$ mà không cần chuỗi. Với một thanh sắt dài $1$ m có hệ số khuếch tán $2.3 \cdot 10^{-5}$ m²/s, thời gian $0.470$ nghĩa là $0.470 / (2.3 \cdot 10^{-5}) = 20400$ giây, hay $5.7$ giờ.
 :::
 
 ## Dây

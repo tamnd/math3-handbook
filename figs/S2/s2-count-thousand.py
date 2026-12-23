@@ -13,7 +13,11 @@ GAP = 0.04
 WIDTH = box_width(10 * U, 10 * U)
 
 
-@figure("s2-count-thousand", size=(WIDE, 2.0), panels=2)
+ALT = ("(a) Ten flats stacked one on top of the other, drawn in 3D. (b) A big cube of a thousand, as wide and deep "
+       "as one flat and as tall as the stack of ten.")
+
+
+@figure("s2-count-thousand", size=(WIDE, 2.0), panels=2, alt=ALT)
 def thousand(a, b):
     kid(a)
     kid(b)

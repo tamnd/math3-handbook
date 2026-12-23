@@ -26,7 +26,7 @@ Một khoảng chứa các thời điểm nhị phân $r < r'$. Các tổng trê
 Độ lệch chuẩn của $V_n(1)$ là $\sqrt{1 - 2/\pi} \approx 0.60$ với mọi $n$, trong khi trung bình tăng như $2^{n/2}$. Đó là lý do năm đường cong trong @fig:bpth-variation dồn lại gần nhau.
 
 ::: figure fig:bpth-variation {fig=p4-bpth-variation width=1.0 panels=2}
-Tổng các giá trị tuyệt đối của số gia trên $[0, 1]$ cho năm quỹ đạo mô phỏng với $2^{20}$ bước, từ các hạt giống numpy $1$ đến $5$. (a) $V_n(1)$ theo thang logarit đối với $n$, cùng đường thẳng $\sqrt{2/\pi} \, 2^{n/2}$ nét đứt. (b) Thương $2^{-n/2} V_n(1)$. Với $n \ge 14$, mọi giá trị nằm giữa $0.791$ và $0.805$, và giới hạn là $0.7979$.
+Tổng các giá trị tuyệt đối của số gia trên $[0, 1]$ cho năm quỹ đạo mô phỏng với $2^{20}$ bước, từ các hạt giống numpy $1$ đến $5$. (a) $V_n(1)$ theo thang lôgarit đối với $n$, cùng đường thẳng $\sqrt{2/\pi} \, 2^{n/2}$ nét đứt. (b) Thương $2^{-n/2} V_n(1)$. Với $n \ge 14$, mọi giá trị nằm giữa $0.791$ và $0.805$, và giới hạn là $0.7979$.
 :::
 
 Điều này có ý nghĩa gì đối với tích phân? Với $f$ liên tục và $\alpha$ có biến phân bị chặn, tích phân Riemann-Stieltjes $\int f \, d\alpha$ của N3 (@def:bv-rs-integral) tồn tại (@thm:bv-rs-exists). Nó là giới hạn của các tổng $\sum_k f(x_k) (\alpha(t_k) - \alpha(t_{k-1}))$ với mọi cách chọn các điểm $x_k \in [t_{k-1}, t_k]$. Quỹ đạo của $B$ có biến phân vô hạn, và ngay tích phân đơn giản nhất cũng không tồn tại.

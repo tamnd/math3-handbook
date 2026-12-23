@@ -38,7 +38,7 @@ Vậy $T$ là một hàm bao khả tích của các tổng riêng $\sum_{i \le n
 $$ \mathbb{E}[S] = \sum_{i=1}^{\infty} \mathbb{E}[X_i] \, \mathbb{P}(N \ge i) = m \, \mathbb{E}[N] . $$
 :::
 
-Điều này hoàn tất chứng minh mà P1 để lại cho @exr:ce-wald-proof, không cần chặn trên của $N$ và không cần điều kiện về dấu của các $X_i$.
+Điều này hoàn tất chứng minh mà P1 để lại cho @exr:ce-wald-proof, không cần cận trên của $N$ và không cần điều kiện về dấu của các $X_i$.
 
 ### Quy tắc tháp cho một điều kiện rời rạc
 

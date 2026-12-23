@@ -27,7 +27,7 @@ Trường hợp $\lambda \ne 1$. Khi đó $u = A^{-1} B^{\mathsf T} v / (\lambda
 Các vectơ riêng ứng với các trị riêng phân biệt thì độc lập, nên ta có $(n - m) + 2m = n + m$ vectơ riêng độc lập, và $P^{-1} K$ chéo hóa được. Khi đó $q(P^{-1} K) = 0$, vì $q$ triệt tiêu tại mọi trị riêng.
 :::
 
-MINRES cần một ma trận đối xứng. Phân tích $P = C C^{\mathsf T}$ với $C = \operatorname{diag}(L_A, L_S)$ từ các nhân tử Cholesky của $A$ và $S$, và đặt $H = C^{-1} K C^{-\mathsf T}$. Nó đối xứng và đồng dạng với $P^{-1} K$, nên $q(H) = 0$. Vì $q(0) = 1$, đa thức $q$ được phép dùng trong chặn phần dư của MINRES. Vậy phần dư bằng không sau 3 bước, theo @prop:gmr-finite. @fig:pcd-saddle cho thấy ba trị riêng. Trong @fig:pcd-saddle-minres, các phần dư của MINRES trên $H$ là 1, 0.6039, 0.4611 và sau đó dưới $10^{-14}$.
+MINRES cần một ma trận đối xứng. Phân tích $P = C C^{\mathsf T}$ với $C = \operatorname{diag}(L_A, L_S)$ từ các nhân tử Cholesky của $A$ và $S$, và đặt $H = C^{-1} K C^{-\mathsf T}$. Nó đối xứng và đồng dạng với $P^{-1} K$, nên $q(H) = 0$. Vì $q(0) = 1$, đa thức $q$ được phép dùng trong cận phần dư của MINRES. Vậy phần dư bằng không sau 3 bước, theo @prop:gmr-finite. @fig:pcd-saddle cho thấy ba trị riêng. Trong @fig:pcd-saddle-minres, các phần dư của MINRES trên $H$ là 1, 0.6039, 0.4611 và sau đó dưới $10^{-14}$.
 
 ::: algorithm alg:pcd-saddle (Bộ tiền điều kiện khối đường chéo với MINRES)
 1. phân tích $A = L_A L_A^{\mathsf T}$, lập $S = B A^{-1} B^{\mathsf T}$, phân tích $S = L_S L_S^{\mathsf T}$

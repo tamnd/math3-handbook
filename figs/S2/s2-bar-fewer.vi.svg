@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.6pt" height="94.18pt" viewBox="0 0 303.6 94.18">
 <!-- figure s2-bar-fewer from figs/S2/s2-bar-fewer.py, function fewer; fig:bar-fewer -->
-<metadata id="m3-figure">{"name": "s2-bar-fewer", "source": "figs/S2/s2-bar-fewer.py", "function": "fewer", "labels": ["fig:bar-fewer"], "sha256": "c7ea800d38c6e251c095b6f1a2066d653fe710bf2c86a9b0b156fbfc960e5377"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-fewer", "source": "figs/S2/s2-bar-fewer.py", "function": "fewer", "labels": ["fig:bar-fewer"], "sha256": "f3a6ebf8ad7b5c8600e4395cdd65f357f2d40151aa190c9cc1e61afe1d7ae3d5", "alt": "Hai đoạn thẳng bắt đầu ở cùng một chỗ bên trái. Đoạn của Ben ở trên dài hơn, bên trong có một dấu chấm hỏi. Đoạn của Kim ở dưới ghi 60, nối tiếp là một ô nét đứt, bên dưới có dấu ngoặc ghi 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

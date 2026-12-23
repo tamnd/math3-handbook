@@ -36,9 +36,9 @@ và $L$ lồi nên $tL\big( \frac{x - w}{t} \big) \le (t - s)L\big( \frac{x - y}
 $$ u(x, t) \le (t - s)L\Big( \frac{x - y}{t - s} \Big) + u(y, s) . $$ {#eq:phj-below}
 Bây giờ cho $w$ là một điểm cực tiểu của $u(x, t)$, đặt $q = \frac{x - w}{t}$, và lấy điểm $y = w + sq$ trên đường đi. Khi đó $\frac{x - y}{t - s} = \frac{y - w}{s} = q$. Vậy vế phải của @eq:phj-below không vượt quá $(t - s)L(q) + sL(q) + g(w) = u(x, t)$. Do đó cực tiểu tồn tại và dấu bằng xảy ra.
 
-Phần 3. Cho $t > 0$ và cho $y$ là một điểm cực tiểu của $u(x', t)$. Ta tịnh tiến toàn bộ đường đi một đoạn $x - x'$, tức là ta dùng $y + x - x'$ cho $u(x, t)$. Khi đó $u(x, t) \le tL\big( \frac{x' - y}{t} \big) + g(y + x - x') \le u(x', t) + K|x - x'|$. Đổi vai trò của $x$ và $x'$, ta được chặn thứ nhất.
+Phần 3. Cho $t > 0$ và cho $y$ là một điểm cực tiểu của $u(x', t)$. Ta tịnh tiến toàn bộ đường đi một đoạn $x - x'$, tức là ta dùng $y + x - x'$ cho $u(x, t)$. Khi đó $u(x, t) \le tL\big( \frac{x' - y}{t} \big) + g(y + x - x') \le u(x', t) + K|x - x'|$. Đổi vai trò của $x$ và $x'$, ta được cận thứ nhất.
 
-Cho $0 \le s < t$. Với $y = x$ trong @eq:phj-steps, $u(x, t) \le u(x, s) + (t - s)L(0)$. Cho chiều ngược lại, ta dùng $u(y, s) \ge u(x, s) - K|x - y|$ trong @eq:phj-steps. Điều này cho $u(x, t) \ge u(x, s) + (t - s) \min_q (L(q) - K|q|)$. Ở đây $K|q| = \max_{|p| \le K} p \cdot q$, nên $L(q) - K|q| \ge -\max_{|p| \le K} H(p)$ theo @eq:phj-young. Hai chặn này cùng nhau cho hằng số $C$.
+Cho $0 \le s < t$. Với $y = x$ trong @eq:phj-steps, $u(x, t) \le u(x, s) + (t - s)L(0)$. Cho chiều ngược lại, ta dùng $u(y, s) \ge u(x, s) - K|x - y|$ trong @eq:phj-steps. Điều này cho $u(x, t) \ge u(x, s) + (t - s) \min_q (L(q) - K|q|)$. Ở đây $K|q| = \max_{|p| \le K} p \cdot q$, nên $L(q) - K|q| \ge -\max_{|p| \le K} H(p)$ theo @eq:phj-young. Hai cận này cùng nhau cho hằng số $C$.
 
 Phần 4. Cho $q \in \mathbb{R}^n$ và $h > 0$. Theo @eq:phj-below cho các thời điểm $t$ và $t + h$, $u(x + hq, t + h) \le hL(q) + u(x, t)$. Ta chia cho $h$ và cho $h \to 0$. Vì $u$ khả vi tại $(x, t)$ nên
 $$ u_t + q \cdot \nabla u \le L(q) \qquad \text{với mọi } q . $$

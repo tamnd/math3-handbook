@@ -9,3 +9,8 @@
 '$2\text{ up}$': '$\text{lên } 2$'
 '$4\text{ across}$': '$\text{ngang } 4$'
 '$3\text{ up}$': '$\text{lên } 3$'
+alt:
+  s8-pog-opening: Một lưới ô vuông, ngang từ 0 đến 7 và lên từ 0 đến 6. Cổng ở số 0, hàng rào chạy dọc phía dưới. Một đường đi ngang 4 dọc theo hàng rào, rồi lên 3, tới hộp kho báu dưới cây táo. Ao ở ngang 1, lên 5, và ghế dài ở ngang 6, lên 2.
+  s8-pog-across: Một lưới ô vuông, ngang từ 0 đến 5 và lên từ 0 đến 4, số 0 ở góc ghi gốc tọa độ. Một mũi tên ghi ngang 3 chạy dọc phía dưới từ 0 đến 3, rồi một mũi tên ghi lên 2 đi từ đó tới một chấm ghi (3, 2).
+  s8-pog-swap: Một lưới ô vuông, ngang từ 0 đến 5 và lên từ 0 đến 5. Một đường đi màu tím đi ngang 1, rồi lên 4, tới điểm (1, 4). Một đường đi màu xám đi ngang 4, rồi lên 1, tới điểm (4, 1).
+  s8-pog-edges: Một lưới ô vuông, ngang từ 0 đến 5 và lên từ 0 đến 4, có ba chấm. (0, 0) ở góc, (4, 0) nằm trên tia số ở dưới tại 4, và (0, 3) nằm trên tia số bên trái tại 3.

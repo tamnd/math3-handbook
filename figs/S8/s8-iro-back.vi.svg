@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="160.99pt" viewBox="0 0 377.64 160.99">
 <!-- figure s8-iro-back from figs/S8/s8-iro-rules.py, function back; fig:iro-back -->
-<metadata id="m3-figure">{"name": "s8-iro-back", "source": "figs/S8/s8-iro-rules.py", "function": "back", "labels": ["fig:iro-back"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-back", "source": "figs/S8/s8-iro-rules.py", "function": "back", "labels": ["fig:iro-back"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "Hàng trên, chạy xuôi: 10 đi vào máy nhân 3, 30 đi ra rồi vào máy +1, và 31 đi ra. Hàng dưới, chạy ngược, các máy và mũi tên vẽ nét đứt, đi từ phải sang trái: 31 đi vào máy trừ 1, 30 đi ra rồi vào máy chia 3, và 10 đi ra."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.86pt" height="118.42pt" viewBox="0 0 165.86 118.42">
 <!-- figure s16-pgm-varignon from figs/S16/s16-pgm-midpoints.py, function varignon; fig:pgm-varignon -->
-<metadata id="m3-figure">{"name": "s16-pgm-varignon", "source": "figs/S16/s16-pgm-midpoints.py", "function": "varignon", "labels": ["fig:pgm-varignon"], "sha256": "e6ccf49178b36e8bf3941ca7b418fa76d07f27cf2ef0e0dacd8e462f38ea54ce"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-varignon", "source": "figs/S16/s16-pgm-midpoints.py", "function": "varignon", "labels": ["fig:pgm-varignon"], "sha256": "f6b2d86853263f140c62f2364ac3b09321db23e447f15bbac94d8f406079f4ac", "alt": "A convex quadrilateral ABCD, A at the bottom left, the letters going anticlockwise. The midpoints P, Q, R, S of AB, BC, CD, DA form a shaded quadrilateral PQRS. The dashed diagonal AC crosses it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

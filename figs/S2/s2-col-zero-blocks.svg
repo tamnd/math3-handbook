@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.53pt" height="196.73pt" viewBox="0 0 244.53 196.73">
 <!-- figure s2-col-zero-blocks from figs/S2/s2-col-zero-blocks.py, function zero_blocks; fig:col-zero-blocks -->
-<metadata id="m3-figure">{"name": "s2-col-zero-blocks", "source": "figs/S2/s2-col-zero-blocks.py", "function": "zero_blocks", "labels": ["fig:col-zero-blocks"], "sha256": "c18614be36f7d363192a1ce383f09de553a57815bd3383edb708c14043347a55"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-zero-blocks", "source": "figs/S2/s2-col-zero-blocks.py", "function": "zero_blocks", "labels": ["fig:col-zero-blocks"], "sha256": "d9d107e3bc01a6e4a3344d59dda863e3eae4b94a809083ee19fe3a788e223abf", "alt": "Three rows of blocks. (a) 403: 4 flats and 3 small cubes, no rods. (b) Break a hundred: 3 flats, 10 white rods and 3 small cubes. (c) Break a ten: 3 flats, 9 rods and 13 small cubes, 10 of them white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,7 +12,7 @@ reviewed_by: ""
 Phần dư $\lVert r_k \rVert / \lVert b \rVert$ của CG có tiền điều kiện trên hệ 5 điểm của lưới $63 \times 63$ với $b = (1, \dots, 1)^{\mathsf T}$. CG thường và Jacobi cho cùng một đường cong và đạt $10^{-8}$ ở bước 118. IC(0) đạt mức đó ở bước 51, MIC ở bước 36 và SSOR với $\omega$ tối ưu ở bước 34.
 :::
 
-C1 đã giới thiệu bộ tiền điều kiện và chứng minh rằng CG có tiền điều kiện là CG trên một ma trận đã biến đổi. Chương này hỏi điều gì làm cho một bộ tiền điều kiện tốt và làm sao xây dựng nó. Ta so sánh ba cách áp dụng $M$ và các chuẩn mà GMRES khi đó cực tiểu hóa. Tương đương phổ biến một chặn trên các dạng toàn phương thành một chặn trên $\kappa$. Sau đó là các họ chính: chia tỉ lệ đường chéo, phân tích không đầy đủ, phép tách, đa thức, và nghịch đảo xấp xỉ thưa. Với các hệ điểm yên ngựa, một bộ tiền điều kiện khối chỉ để lại ba trị riêng. Các chương trình nằm trong `examples/C3/precond/`.
+C1 đã giới thiệu bộ tiền điều kiện và chứng minh rằng CG có tiền điều kiện là CG trên một ma trận đã biến đổi. Chương này hỏi điều gì làm cho một bộ tiền điều kiện tốt và làm sao xây dựng nó. Ta so sánh ba cách áp dụng $M$ và các chuẩn mà GMRES khi đó cực tiểu hóa. Tương đương phổ biến một cận cho các dạng toàn phương thành một cận cho $\kappa$. Sau đó là các họ chính: chia tỉ lệ đường chéo, phân tích không đầy đủ, phép tách, đa thức, và nghịch đảo xấp xỉ thưa. Với các hệ điểm yên ngựa, một bộ tiền điều kiện khối chỉ để lại ba trị riêng. Các chương trình nằm trong `examples/C3/precond/`.
 
 ## Mục tiêu
 

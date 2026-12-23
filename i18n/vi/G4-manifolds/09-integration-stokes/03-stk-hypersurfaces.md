@@ -43,7 +43,7 @@ Cho $M \subseteq \mathbb{R}^n$ là một siêu mặt compact, $n \ge 2$.
 :::
 
 ::: proof
-1. Nếu $x$ và $x'$ nằm trong một quả cầu không gặp $M$, thì $H(q, t) = u_{(1 - t)x + tx'}(q)$ là một đồng luân trơn từ $u_x$ tới $u_{x'}$, nên $W(x) = W(x')$ theo @thm:pou-mod2-degree. Vậy $W$ hằng số địa phương, và do đó hằng số trên các thành phần liên thông. Nếu $M$ nằm trong quả cầu bán kính $R$ và $|x| > R$, thì $u_x$ không nhận giá trị $x/|x|$, vì tia từ $x$ theo hướng này nằm ngoài quả cầu. Giá trị này là chính quy và không có tạo ảnh, nên $W(x) = 0$.
+1. Nếu $x$ và $x'$ nằm trong một quả cầu không gặp $M$, thì $H(q, t) = u_{(1 - t)x + tx'}(q)$ là một đồng luân trơn từ $u_x$ tới $u_{x'}$, nên $W(x) = W(x')$ theo @thm:pou-mod2-degree. Vậy $W$ hằng số địa phương, và do đó hằng số trên các thành phần liên thông. Nếu $M$ nằm trong quả cầu bán kính $R$ và $|x| > R$, thì $u_x$ không nhận giá trị $x/|x|$, vì tia từ $x$ theo hướng này nằm ngoài quả cầu. Giá trị này là chính quy và không có nghịch ảnh, nên $W(x) = 0$.
 
 Gần một điểm $p \in M$, ta quay và tịnh tiến để $p = 0$ và $T_pM = \mathbb{R}^{n-1} \times \{0\}$. Theo @thm:sie-slice-chart và [[implicit-function|định lý hàm ẩn]] (@thm:implicit-function), có $\delta > 0$ sao cho, trong hình trụ $C = \{|x'| < \delta, |x_n| < \delta\}$, $M$ là đồ thị của một hàm trơn $h$ với $h(0) = 0$, $|h| < \delta/4$ và $|\nabla h| < 1/4$.
 

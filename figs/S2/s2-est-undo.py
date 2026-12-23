@@ -22,7 +22,11 @@ def row(c, y, nums, steps, name):
     c.label((XS[2] + BW + 0.15, y + BH / 2), name, pos="right", math=False)
 
 
-@figure("s2-est-undo", size=(FULL, 1.9))
+ALT = ("Two rows of three boxes joined by arrows. (a) 604, an arrow −278 to 326, then a coloured arrow +278 back to "
+       "604. (b) 468, an arrow +357 to 825, then a coloured arrow −357 back to 468.")
+
+
+@figure("s2-est-undo", size=(FULL, 1.9), alt=ALT)
 def undo(c):
     kid(c)
     check("(a) step", 604 - 278, 326)

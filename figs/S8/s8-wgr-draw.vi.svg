@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390.26pt" height="131.91pt" viewBox="0 0 390.26 131.91">
 <!-- figure s8-wgr-draw from figs/S8/s8-wgr-pies.py, function drawing; fig:wgr-draw -->
-<metadata id="m3-figure">{"name": "s8-wgr-draw", "source": "figs/S8/s8-wgr-pies.py", "function": "drawing", "labels": ["fig:wgr-draw"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-draw", "source": "figs/S8/s8-wgr-pies.py", "function": "drawing", "labels": ["fig:wgr-draw"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "Ba hình tròn. (a) Một hình tròn trống có một đoạn thẳng từ tâm thẳng lên mép. (b) Nửa bên phải được tô màu, có một cung ở tâm ghi 180 độ; bên dưới ghi đi bộ: 12 nhân 15 độ = 180 độ. (c) Cả biểu đồ với các hình quạt 180, 90, 60 và 30 độ, đi vòng từ nửa bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ Möbius phát biểu công thức nghịch đảo của ông năm 1832, trong m�
 
 ## Đi tiếp từ đây
 
-Chương 10 dùng $\Lambda$ để định nghĩa hàm Chebyshev $\psi(x)$, chứng minh các chặn của Chebyshev cho số các số nguyên tố, và dùng các đa thức chia đường tròn của @sec:arf-mobius để tìm vô hạn số nguyên tố $\equiv 1 \pmod n$. Chương đó cũng phát biểu định lý số nguyên tố. Chương 11 chứng minh phép thử của Lucas và Lehmer cho các số Mersenne. Trong T3, tích Dirichlet trở thành tích của các chuỗi Dirichlet $\sum f(n) n^{-s}$, chuỗi của $\mu$ là $1/\zeta(s)$, và các tổng của @sec:arf-averages trở thành điểm khởi đầu của lý thuyết số giải tích. Phép đếm của @prop:arf-irreducible-count trở lại trong A5, cùng với các trường hữu hạn.
+Chương 10 dùng $\Lambda$ để định nghĩa hàm Chebyshev $\psi(x)$, chứng minh các cận của Chebyshev cho số các số nguyên tố, và dùng các đa thức chia đường tròn của @sec:arf-mobius để tìm vô hạn số nguyên tố $\equiv 1 \pmod n$. Chương đó cũng phát biểu định lý số nguyên tố. Chương 11 chứng minh phép thử của Lucas và Lehmer cho các số Mersenne. Trong T3, tích Dirichlet trở thành tích của các chuỗi Dirichlet $\sum f(n) n^{-s}$, chuỗi của $\mu$ là $1/\zeta(s)$, và các tổng của @sec:arf-averages trở thành điểm khởi đầu của lý thuyết số giải tích. Phép đếm của @prop:arf-irreducible-count trở lại trong A5, cùng với các trường hữu hạn.
 
 ## Sách khác
 

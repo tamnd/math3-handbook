@@ -87,7 +87,7 @@ Bây giờ cho $m, n \ge 3$. Đánh số các cột hình chữ nhật bởi $i 
 ::: solution exr:ggb-genus-two-total
 1. Theo @prop:ggb-genus-chi, $\chi(S) = 2 - 2 \cdot 2 = -2$, nên $\iint_S K\,dA = -4\pi$.
 2. Theo @thm:gcv-compact-elliptic, $S$ có một điểm tại đó $K > 0$. Vì $K$ liên tục, $K > 0$ trên một hình tròn nhỏ quanh điểm đó, nên $A > 0$. Tập mà $K = 0$ không đóng góp gì vào tích phân, nên $A + B = -4\pi$ và $B = -4\pi - A$.
-3. Với $A \ge 4\pi$ ta được $B \le -4\pi - 4\pi = -8\pi$. Với giống $g$, $A + B = 4\pi(1 - g)$, nên $B = 4\pi(1 - g) - A \le -4\pi g$. Mặt xuyến tròn xoay có $B = -4\pi$ (@exr:ggb-negative-genus), nên chặn này là tốt nhất với $g = 1$.
+3. Với $A \ge 4\pi$ ta được $B \le -4\pi - 4\pi = -8\pi$. Với giống $g$, $A + B = 4\pi(1 - g)$, nên $B = 4\pi(1 - g) - A \le -4\pi g$. Mặt xuyến tròn xoay có $B = -4\pi$ (@exr:ggb-negative-genus), nên cận này là tốt nhất với $g = 1$.
 :::
 
 ::: solution exr:ggb-hemisphere-geodesic

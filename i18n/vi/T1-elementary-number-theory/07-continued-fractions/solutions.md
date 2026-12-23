@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:cfr-convergents
 1. Với $a_n = 2, 3, 1, 4$, bảng cho $p_n = 2, 7, 9, 43$ và $q_n = 1, 3, 4, 19$. Tại $n = 3$, $p_3 q_2 - p_2 q_3 = 43 \cdot 4 - 9 \cdot 19 = 172 - 171 = 1 = (-1)^2$.
 2. $x = 4$, $y = 9$ là một nghiệm. Như trong @sec:cfr-convergents, mọi nghiệm là $x = 4 + 19t$, $y = 9 + 43t$ với $t \in \mathbb{Z}$.
-3. Với $n \geq 1$, $q_n = a_n q_{n-1} + q_{n-2} \geq q_{n-1}$, vì $a_n \geq 1$ và $q_{n-2} \geq 0$. Với $n \geq 2$, $q_{n-2} \geq 1$, nên bất đẳng thức là chặt.
+3. Với $n \geq 1$, $q_n = a_n q_{n-1} + q_{n-2} \geq q_{n-1}$, vì $a_n \geq 1$ và $q_{n-2} \geq 0$. Với $n \geq 2$, $q_{n-2} \geq 1$, nên bất đẳng thức là ngặt.
 :::
 
 ::: answer chk:cfr-infinite

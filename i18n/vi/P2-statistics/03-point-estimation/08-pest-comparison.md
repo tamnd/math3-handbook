@@ -24,7 +24,7 @@ Có ba lối thoát, và mỗi lối dẫn tới một phần của thống kê.
 2. So sánh các trường hợp xấu nhất. Một ước lượng là minimax khi sai số bình phương trung bình lớn nhất của nó trên $\Theta$ nhỏ nhất có thể. Ước lượng thứ ba của phần mở đầu, $\frac{X + \sqrt n / 2}{n + \sqrt n}$, có sai số hằng $\frac{1}{4(\sqrt n + 1)^2} \approx 0.0144$ với $n = 10$, dưới sai số lớn nhất $\frac{1}{4n} = 0.025$ của $\frac Xn$. Thực ra nó là minimax, và P7 cho các công cụ để chứng minh.
 3. So sánh các giá trị trung bình. Gán cho mỗi $\theta$ một trọng số và cực tiểu hóa trung bình có trọng số của $\operatorname{MSE}(\theta)$. Điều này dẫn tới các ước lượng Bayes, mà Chương 7 gặp với các phân phối tiên nghiệm liên hợp, và P7 xét tổng quát.
 
-Cũng có một phép so sánh yếu hơn không cần lựa chọn nào. Một ước lượng $T$ là không chấp nhận được khi một ước lượng khác $T'$ có $\operatorname{MSE}_{T'}(\theta) \le \operatorname{MSE}_T(\theta)$ với mọi $\theta$, với bất đẳng thức chặt tại một $\theta$ nào đó. Không có lý do gì để dùng một ước lượng không chấp nhận được. Theo @prop:pest-s2-mse, $S_n^2$ không chấp nhận được cho một phương sai chuẩn dưới sai số bình phương trung bình, vì $\hat\sigma_n^2$ tốt hơn tại mọi $\sigma^2$.
+Cũng có một phép so sánh yếu hơn không cần lựa chọn nào. Một ước lượng $T$ là không chấp nhận được khi một ước lượng khác $T'$ có $\operatorname{MSE}_{T'}(\theta) \le \operatorname{MSE}_T(\theta)$ với mọi $\theta$, với bất đẳng thức ngặt tại một $\theta$ nào đó. Không có lý do gì để dùng một ước lượng không chấp nhận được. Theo @prop:pest-s2-mse, $S_n^2$ không chấp nhận được cho một phương sai chuẩn dưới sai số bình phương trung bình, vì $\hat\sigma_n^2$ tốt hơn tại mọi $\sigma^2$.
 
 ## Hiệu quả tương đối
 

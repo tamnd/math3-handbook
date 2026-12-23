@@ -12,7 +12,12 @@ WAYS = ((2, 4, 6), (1, 14, 6), (0, 24, 6))
 
 WIDTH = blocks_width(0, 24, 6, u=U, gap=0.22)
 
-@figure("s2-other-ways-246", size=(FULL, 3.4), panels=3, cols=1)
+
+ALT = ("Three rows of blocks. (a) 2 hundreds, 4 tens, 6 ones: 2 flats, 4 rods and 6 small cubes. (b) 1 hundred, 14 "
+       "tens, 6 ones: 1 flat, 14 rods, the last 10 of them white, and 6 small cubes. (c) 24 tens, 6 ones: 24 rods "
+       "and 6 small cubes.")
+
+@figure("s2-other-ways-246", size=(FULL, 3.4), panels=3, cols=1, alt=ALT)
 def ways(a, b, c):
     for p, (h, t, o), new in zip((a, b, c), WAYS, ((0, 0, 0), (0, 10, 0), (0, 0, 0))):
         kid(p)

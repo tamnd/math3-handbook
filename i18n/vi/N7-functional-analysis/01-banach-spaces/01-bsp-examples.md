@@ -29,7 +29,7 @@ Cả ba đều có chuẩn $\lVert \cdot \rVert_\infty$. Vectơ đơn vị $e_n$
 ::: example ex:bsp-inclusions (Các không gian dãy xếp thành hàng)
 Với $1 \le p < r \le \infty$, phần 2 của @prop:lsp-inclusions cho $\lVert x \rVert_r \le \lVert x \rVert_p$, nên $\ell^p \subseteq \ell^r$. Một dãy thuộc $\ell^p$ với $p < \infty$ dần về $0$. Vậy
 $$ c_{00} \subseteq \ell^1 \subseteq \ell^p \subseteq \ell^r \subseteq c_0 \subseteq c \subseteq \ell^\infty \qquad (1 < p < r < \infty) . $$
-Mỗi bao hàm đều chặt. Dãy $x_k = k^{-1/2}$ thuộc $\ell^3$, vì $\sum k^{-3/2}$ hội tụ, nhưng không thuộc $\ell^2$, vì $\sum k^{-1}$ phân kỳ. Tương tự, $x_k = k^{-1/p}$ thuộc $\ell^r$ nhưng không thuộc $\ell^p$. Dãy $(1, 1, \ldots)$ thuộc $c$ nhưng không thuộc $c_0$, và $((-1)^k)$ thuộc $\ell^\infty$ nhưng không thuộc $c$.
+Mỗi bao hàm đều ngặt. Dãy $x_k = k^{-1/2}$ thuộc $\ell^3$, vì $\sum k^{-3/2}$ hội tụ, nhưng không thuộc $\ell^2$, vì $\sum k^{-1}$ phân kỳ. Tương tự, $x_k = k^{-1/p}$ thuộc $\ell^r$ nhưng không thuộc $\ell^p$. Dãy $(1, 1, \ldots)$ thuộc $c$ nhưng không thuộc $c_0$, và $((-1)^k)$ thuộc $\ell^\infty$ nhưng không thuộc $c$.
 :::
 
 @fig:bsp-unit-balls cho thấy các hình cầu đơn vị $\{\lVert x \rVert_p \le 1\}$ trong mặt phẳng $\mathbb{R}^2$. Chúng lớn dần theo $p$, như bất đẳng thức $\lVert x \rVert_r \le \lVert x \rVert_p$ nói. Tất cả đều lồi, vì một chuẩn thỏa mãn bất đẳng thức tam giác. Hình dạng của chúng khác nhau: các hình cầu với $p = 1$ và $p = \infty$ có góc và cạnh phẳng, còn các hình cầu với $1 < p < \infty$ không có góc cũng không có cạnh phẳng. @sec:bsp-convexity chứng tỏ rằng các cạnh phẳng quyết định các câu hỏi về điểm gần nhất.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.67pt" height="139.59pt" viewBox="0 0 330.67 139.59">
 <!-- figure s3-tws-check from figs/S3/s3-tws-check.py, function work_back; fig:tws-check -->
-<metadata id="m3-figure">{"name": "s3-tws-check", "source": "figs/S3/s3-tws-check.py", "function": "work_back", "labels": ["fig:tws-check"], "sha256": "b063880ea5ea8a255db28fcc32e90db14b5caa297ba808ddd58088eb4eb3c249"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-check", "source": "figs/S3/s3-tws-check.py", "function": "work_back", "labels": ["fig:tws-check"], "sha256": "419cfa73f54f7cc6608bf05cbb05a8538709266d47d3610ea62a23e1c360f274", "alt": "Hai hàng máy. Hàng trên, xuôi: 6 vào máy ghi nhân 3, ra 18; 18 vào máy ghi trừ 7, ra 11 ở bên phải. Hàng dưới, ngược, gồm các máy viền nét đứt và mũi tên hướng sang trái: 11 vào máy cộng 7, ra 18; 18 vào máy chia 3, ra 6 ở bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

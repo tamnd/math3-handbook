@@ -17,9 +17,9 @@ Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$, với c
 :::
 
 ::: proof
-1. Cho $P(xI - A)Q = \operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ với $P$ và $Q$ khả nghịch trên $F[x]$. Định thức của $P$ và $Q$ là các phần tử khả nghịch của $F[x]$, tức là các hằng số khác không. Vậy $\chi_A = \det(xI - A)$ bằng một hằng số khác không nhân $d_1 \cdots d_s$. Cả hai đa thức đều đơn khởi, nên hằng số đó là $1$.
+1. Cho $P(xI - A)Q = \operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ với $P$ và $Q$ khả nghịch trên $F[x]$. Định thức của $P$ và $Q$ là các phần tử khả nghịch của $F[x]$, tức là các hằng số khác không. Vậy $\chi_A = \det(xI - A)$ bằng một hằng số khác không nhân $d_1 \cdots d_s$. Cả hai đa thức đều monic, nên hằng số đó là $1$.
 
-2. Theo @prop:canf-annihilator-minpoly, $\operatorname{Ann}(V_A) = (m_A)$. Theo @thm:canf-rational, $V_A$ là một môđun xoắn với các nhân tử bất biến $d_1, \dots, d_s$, nên $\operatorname{Ann}(V_A) = (d_s)$ theo @prop:snf-annihilator. Hai phần tử sinh đơn khởi của cùng một iđêan thì bằng nhau, nên $m_A = d_s$.
+2. Theo @prop:canf-annihilator-minpoly, $\operatorname{Ann}(V_A) = (m_A)$. Theo @thm:canf-rational, $V_A$ là một môđun xoắn với các nhân tử bất biến $d_1, \dots, d_s$, nên $\operatorname{Ann}(V_A) = (d_s)$ theo @prop:snf-annihilator. Hai phần tử sinh monic của cùng một iđêan thì bằng nhau, nên $m_A = d_s$.
 
 3. Theo phần 1 và 2, $m_A$ chia hết $\chi_A$. Vì $m_A(A) = 0$, nên cũng có $\chi_A(A) = 0$.
 :::

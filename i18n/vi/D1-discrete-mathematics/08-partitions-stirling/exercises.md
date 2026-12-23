@@ -68,7 +68,7 @@ Dùng gói `examples/D1/stirling`, hoặc tự viết chương trình của bạ
 :::
 
 ::: exercise exr:ptn-lean {level=2 lean=true}
-Trong Mathlib, một hoán vị của một kiểu hữu hạn `α` là `σ : Equiv.Perm α`, và `σ.cycleType : Multiset ℕ` là đa tập các độ dài của các chu trình của `σ` có độ dài ít nhất 2. Mathlib bỏ qua các điểm cố định. Các số $S(n, k)$ và $c(n, k)$ là `Nat.stirlingSecond n k` và `Nat.stirlingFirst n k`.
+Trong Mathlib, một hoán vị của một kiểu hữu hạn `α` là `σ : Equiv.Perm α`, và `σ.cycleType : Multiset ℕ` là đa tập các độ dài của các chu trình của `σ` có độ dài ít nhất 2. Mathlib bỏ qua các điểm bất động. Các số $S(n, k)$ và $c(n, k)$ là `Nat.stirlingSecond n k` và `Nat.stirlingFirst n k`.
 
 1. Định lý `Equiv.Perm.card_fixedPoints` nói rằng `Fintype.card (Function.fixedPoints σ) = Fintype.card α - σ.cycleType.sum`. Hãy giải thích cách lấy kiểu chu trình của chương này từ `σ.cycleType` và `Fintype.card α`. Làm điều đó cho $\sigma$ của @fig:ptn-cycles.
 2. Chứng minh `(1 : Equiv.Perm (Fin 5)).cycleType = 0` bằng `Equiv.Perm.cycleType_one`, và nói nó có nghĩa là gì.
@@ -102,7 +102,7 @@ Cho $m_1, m_2, \dots, m_n \ge 0$ với $\sum_i i \, m_i = n$.
 $$ \frac{n!}{\prod_{i} i^{m_i} \, m_i!} . $$
 Hãy viết các chu trình theo một khuôn dấu ngoặc cố định và điền vào đó một từ độ dài $n$.
 2. Liệt kê năm kiểu chu trình với $n = 4$, đếm số hoán vị của mỗi kiểu, và kiểm tra rằng tổng các số đếm bằng $4! = 24$.
-3. Một hoán vị không điểm cố định (@def:derangement) là một hoán vị có $m_1 = 0$. Cộng các số đếm của phần 1 theo các kiểu này với $n = 4$, và kiểm tra rằng tổng bằng $D_4 = 9$.
+3. Một hoán vị không điểm bất động (@def:derangement) là một hoán vị có $m_1 = 0$. Cộng các số đếm của phần 1 theo các kiểu này với $n = 4$, và kiểm tra rằng tổng bằng $D_4 = 9$.
 :::
 
 ::: exercise exr:ptn-dobinski {level=4 source=dobinski1877}

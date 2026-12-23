@@ -11,7 +11,12 @@ from s2len import stick_m
 U = 0.03
 
 
-@figure("s2-len-metre", size=(HALF, 2.6))
+ALT = ("A metre stick stands upright next to Lan, with 1 m written under it. The stick has 10 parts in two "
+       "alternating tints and is marked 0 cm, 50 cm and 100 cm on its left; Lan's head reaches a little above the "
+       "top of the stick.")
+
+
+@figure("s2-len-metre", size=(HALF, 2.6), alt=ALT)
 def metre(c):
     kid(c)
     check("metre", 10 * 10, 100)

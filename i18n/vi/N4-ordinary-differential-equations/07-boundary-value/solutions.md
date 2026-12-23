@@ -30,8 +30,8 @@ và $y(\frac12) = \frac{1}{16}$.
 
 ::: answer chk:bvp-maximum
 1. $y = t^2$ có $y'' = 2 \ge 0$ và đạt cực tiểu tại $0$. Định lý nói về các giá trị lớn nhất. Áp dụng cho $-y$ thì định lý cần $y'' \le 0$.
-2. Ở đây $q = e^t \ge 0$ và $g = 1 \ge 0$, nên $y \ge 0$ theo @prop:bvp-green-sign. Chặn @eq:bvp-max-bound với $K = 1$ và $b - a = 1$ cho $y \le \frac18$.
-3. Nó cho $\gamma + p > 0$, nên $z'' + p z' = \gamma (\gamma + p) e^{\gamma(t - c)} > 0$, đây là bất đẳng thức chặt mà mâu thuẫn tại $t_1$ cần tới.
+2. Ở đây $q = e^t \ge 0$ và $g = 1 \ge 0$, nên $y \ge 0$ theo @prop:bvp-green-sign. Cận @eq:bvp-max-bound với $K = 1$ và $b - a = 1$ cho $y \le \frac18$.
+3. Nó cho $\gamma + p > 0$, nên $z'' + p z' = \gamma (\gamma + p) e^{\gamma(t - c)} > 0$, đây là bất đẳng thức ngặt mà mâu thuẫn tại $t_1$ cần tới.
 :::
 
 ::: answer chk:bvp-eigen
@@ -113,7 +113,7 @@ Phép khử cho $m_1 = 2$, $x_1 = \frac{1}{128}$; $c_1 = -\frac12$, $m_2 = \frac
 
 ::: solution exr:bvp-compute
 1. Với $4000$ bước Runge-Kutta, $F$ đổi dấu giữa $-36$ và $-35$ và giữa $-9$ và $-8$, và phương pháp cát tuyến cho các hệ số góc $-8.0000000$ và $-35.858549$. Hệ số góc thứ nhất khớp với $y'(0) = -8$ của nghiệm chính xác.
-2. Với $M_4 = \max |y''''| = 1$, chặn là $\frac{h^2}{96}$. Các sai số lớn nhất là $8.53 \cdot 10^{-5}$, $2.13 \cdot 10^{-5}$, $5.34 \cdot 10^{-6}$ và $1.33 \cdot 10^{-6}$ với $n = 10, 20, 40, 80$, nhỏ hơn các chặn $1.04 \cdot 10^{-4}$, $2.60 \cdot 10^{-5}$, $6.51 \cdot 10^{-6}$ và $1.63 \cdot 10^{-6}$, với tỉ số $4.0$ giữa hai giá trị liền nhau.
+2. Với $M_4 = \max |y''''| = 1$, cận là $\frac{h^2}{96}$. Các sai số lớn nhất là $8.53 \cdot 10^{-5}$, $2.13 \cdot 10^{-5}$, $5.34 \cdot 10^{-6}$ và $1.33 \cdot 10^{-6}$ với $n = 10, 20, 40, 80$, nhỏ hơn các cận $1.04 \cdot 10^{-4}$, $2.60 \cdot 10^{-5}$, $6.51 \cdot 10^{-6}$ và $1.63 \cdot 10^{-6}$, với tỉ số $4.0$ giữa hai giá trị liền nhau.
 3. Phương pháp bắn với $100$ bước Runge-Kutta cho $y(\frac12) = 0.1131811$, gần với giá trị chính xác $1 - 1/\cosh\frac12 = 0.11318112$, với sai số khoảng $2 \cdot 10^{-11}$ nhờ cấp bốn của phương pháp. Sai phân hữu hạn với $n = 80$ có sai số khoảng $10^{-6}$ tại đó. Với bài toán này, phương pháp bắn chính xác hơn với cùng một khối lượng tính toán, còn sai phân hữu hạn mở rộng được cho những bài toán mà phương pháp bắn không ổn định, như trong @pit:bvp-shooting-unstable.
 :::
 

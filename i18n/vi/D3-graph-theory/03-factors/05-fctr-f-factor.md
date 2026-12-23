@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một $k$-nhân tử đòi cùng một bậc tại mọi đỉnh. Thường thì mỗi đỉnh có một bậc mục tiêu riêng. Tutte đưa câu hỏi tổng quát này về các cặp ghép hoàn hảo.
 
-## f-nhân tử và cấu kiện
+## f-nhân tử và khối ghép
 
 ::: definition def:fctr-f-factor ($f$-nhân tử)
 Cho $G$ là một đồ thị và $f$ là một hàm từ $V(G)$ vào các số nguyên không âm. Một **f-nhân tử** của $G$ là một nhân tử $H$ của $G$ với $\deg_H(v) = f(v)$ với mọi đỉnh $v$.
@@ -17,19 +17,19 @@ Cho $G$ là một đồ thị và $f$ là một hàm từ $V(G)$ vào các số 
 ::: lean def:fctr-f-factor
 :::
 
-Một $k$-nhân tử là một $f$-nhân tử với $f(v) = k$ với mọi $v$. Nếu $f(v) > \deg_G(v)$ với một $v$ nào đó, thì không có $f$-nhân tử. Ngược lại, cấu kiện của Tutte biến $G$ thành một đồ thị $G_f$ như sau.
+Một $k$-nhân tử là một $f$-nhân tử với $f(v) = k$ với mọi $v$. Nếu $f(v) > \deg_G(v)$ với một $v$ nào đó, thì không có $f$-nhân tử. Ngược lại, khối ghép của Tutte biến $G$ thành một đồ thị $G_f$ như sau.
 
 - Mỗi đỉnh $v$ bậc $d$ trở thành $d$ đỉnh *ngoài*, mỗi đỉnh ứng với một cạnh tại $v$, và $d - f(v)$ đỉnh *trong*.
 - Mỗi đỉnh trong của $v$ kề với mọi đỉnh ngoài của $v$.
 - Mỗi cạnh $uv$ của $G$ nối đỉnh ngoài của $u$ ứng với $uv$ với đỉnh ngoài của $v$ ứng với $uv$.
 
-@fig:fctr-gadget cho thấy cấu kiện của một đỉnh.
+@fig:fctr-gadget cho thấy khối ghép của một đỉnh.
 
 ::: figure fig:fctr-gadget {fig=d3-fctr-gadget width=0.6}
-Trái: một đỉnh $v$ có bốn cạnh và $f(v) = 2$. Phải: cấu kiện của nó, với bốn đỉnh ngoài $o_1, \dots, o_4$ và $4 - 2 = 2$ đỉnh trong rỗng. Các đỉnh trong lấy $o_1$ và $o_3$ trong cặp ghép. Các đỉnh $o_2$ và $o_4$ phải được ghép dọc theo cạnh của chúng, nên $v$ giữ lại hai cạnh $e_2$ và $e_4$.
+Trái: một đỉnh $v$ có bốn cạnh và $f(v) = 2$. Phải: khối ghép của nó, với bốn đỉnh ngoài $o_1, \dots, o_4$ và $4 - 2 = 2$ đỉnh trong rỗng. Các đỉnh trong lấy $o_1$ và $o_3$ trong cặp ghép. Các đỉnh $o_2$ và $o_4$ phải được ghép dọc theo cạnh của chúng, nên $v$ giữ lại hai cạnh $e_2$ và $e_4$.
 :::
 
-::: theorem thm:fctr-gadget (Cấu kiện của Tutte) {lean="none: Mathlib has no f-factors; the gadget graph and its matchings are a long proof"}
+::: theorem thm:fctr-gadget (Khối ghép của Tutte) {lean="none: Mathlib has no f-factors; the gadget graph and its matchings are a long proof"}
 Giả sử $f(v) \le \deg_G(v)$ với mọi đỉnh $v$. Khi đó $G$ có một $f$-nhân tử khi và chỉ khi $G_f$ có một cặp ghép hoàn hảo.
 :::
 
@@ -39,17 +39,17 @@ Cho $H$ là một $f$-nhân tử. Với mỗi cạnh của $H$, ghép hai đỉn
 Ngược lại, cho $N$ là một cặp ghép hoàn hảo của $G_f$. Các đỉnh kề của một đỉnh trong của $v$ là các đỉnh ngoài của $v$, nên các đỉnh trong của $v$ lấy $\deg_G(v) - f(v)$ đỉnh ngoài của $v$. $f(v)$ đỉnh ngoài còn lại của $v$ được ghép với các đỉnh đối tác qua các cạnh của chúng trong $G$. Cho $H$ là tập các cạnh của $G$ có hai đỉnh ngoài được ghép với nhau. Khi đó mỗi đỉnh $v$ nằm trên đúng $f(v)$ cạnh của $H$, nên $H$ là một $f$-nhân tử.
 :::
 
-Cấu kiện có $\sum_v (2 \deg_G(v) - f(v)) = 4m - \sum_v f(v)$ đỉnh. Vậy thuật toán bông hoa quyết định trong thời gian đa thức $G$ có một $f$-nhân tử hay không, và tìm ra một nhân tử như vậy.
+Khối ghép có $\sum_v (2 \deg_G(v) - f(v)) = 4m - \sum_v f(v)$ đỉnh. Vậy thuật toán bông hoa quyết định trong thời gian đa thức $G$ có một $f$-nhân tử hay không, và tìm ra một nhân tử như vậy.
 
-::: algorithm alg:fctr-f-factor (Một $f$-nhân tử nhờ cấu kiện)
+::: algorithm alg:fctr-f-factor (Một $f$-nhân tử nhờ khối ghép)
 1. nếu $f(v) > \deg_G(v)$ với một $v$ nào đó, trả về rằng không có $f$-nhân tử
-2. dựng cấu kiện $G_f$
+2. dựng khối ghép $G_f$
 3. tìm một cặp ghép cực đại $N$ của $G_f$ bằng @alg:gmat-blossom
 4. nếu $N$ không hoàn hảo, trả về rằng không có $f$-nhân tử
 5. trả về các cạnh $uv$ của $G$ có hai đỉnh ngoài được ghép với nhau trong $N$
 :::
 
-Hàm `FFactor` của `examples/D3/factors` dựng cấu kiện như sau. Mảng `end` chứa hai đỉnh ngoài của mỗi cạnh.
+Hàm `FFactor` của `examples/D3/factors` dựng khối ghép như sau. Mảng `end` chứa hai đỉnh ngoài của mỗi cạnh.
 
 ```go file=examples/D3/factors/factors.go region=gadget
 edges := g.Edges()
@@ -85,7 +85,7 @@ for _, in := range inner {
 }
 ```
 
-Sau đó `blossom.Max` tìm cặp ghép cho cấu kiện, và các cạnh có hai đầu ngoài được ghép tạo thành nhân tử. Phép thử so sánh `FFactor` với một phép duyệt mọi tập cạnh trên 1500 đồ thị ngẫu nhiên có nhiều nhất 8 đỉnh, với các giá trị ngẫu nhiên của $f$. Nó cũng tìm một 1-nhân tử của đồ thị Petersen.
+Sau đó `blossom.Max` tìm cặp ghép cho khối ghép, và các cạnh có hai đầu ngoài được ghép tạo thành nhân tử. Phép thử so sánh `FFactor` với một phép duyệt mọi tập cạnh trên 1500 đồ thị ngẫu nhiên có nhiều nhất 8 đỉnh, với các giá trị ngẫu nhiên của $f$. Nó cũng tìm một 1-nhân tử của đồ thị Petersen.
 
 ## Định lý f-nhân tử
 

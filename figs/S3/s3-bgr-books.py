@@ -10,7 +10,12 @@ from s3kit import bar_graph, check
 BOOKS = [12, 7, 10]
 
 
-@figure("s3-bgr-books", size=(WIDE, 2.2))
+ALT = ("A bar graph titled Books we read, with bars for Lan, Ben and Kim from left to right. The scale on the left "
+       "goes from 0 to 14 in twos, with a line across at each mark. Lan's bar reaches 12, Kim's reaches 10, and "
+       "Ben's ends half way between the lines for 6 and 8.")
+
+
+@figure("s3-bgr-books", size=(WIDE, 2.2), alt=ALT)
 def books(c):
     kid(c)
     bar_graph(c, BOOKS, ["Lan", "Ben", "Kim"], 2, 14, sh=0.38, w=0.7, gap=0.55, title="Books we read")

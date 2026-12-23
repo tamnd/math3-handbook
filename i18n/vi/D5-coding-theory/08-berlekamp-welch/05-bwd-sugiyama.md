@@ -34,7 +34,7 @@ Nếu $S = 0$ và $w \le t$ thì $w = 0$ theo @thm:bwd-pgz, và chương trình 
 Thuật toán Euclid cho một từ của $\operatorname{RS}_{32}[31, 15]$ với $t = 8$ và 6 lỗi. Các thanh đậm là bậc của các số dư $r_i$, còn các thanh nhạt là bậc của các $t_i$. Thuật toán dừng tại số dư đầu tiên nằm dưới đường thẳng ở mức 8. Tại đó, $\deg t_i = 6$ chính là số lỗi.
 :::
 
-::: algorithm alg:bwd-sugiyama (Đa thức định vị và đa thức định giá bằng thuật toán Euclid)
+::: algorithm alg:bwd-sugiyama (Đa thức định vị và đa thức tính giá trị bằng thuật toán Euclid)
 1. đầu vào: $S \ne 0$, với $\deg S < 2t$
 2. $(r, u) \leftarrow (x^{2t}, 0)$ và $(r', u') \leftarrow (S, 1)$
 3. trong khi $\deg r' \ge t$: chia $r = Q r' + \rho$, và thay $(r, u), (r', u')$ bằng $(r', u'), (\rho, u - Q u')$

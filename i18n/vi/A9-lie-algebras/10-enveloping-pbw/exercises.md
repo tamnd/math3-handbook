@@ -79,7 +79,7 @@ example (K L : Type*) [Field K] [LieRing L] [LieAlgebra K L] (x y : L) :
 ::: exercise exr:pbw-center-sl2 {level=3}
 Đây là một chứng minh thứ hai của @prop:pbw-center-sl2, trên một trường bất kỳ có đặc số $0$. Với $x \in \mathfrak{sl}_2$ cho $D_x$ là phép suy dẫn của $S = k[f, h, e]$ với $D_x(y) = [x, y]$ với $y \in \mathfrak{sl}_2$.
 
-1. Chứng tỏ rằng số hạng đầu của một phần tử thuộc tâm của $U(\mathfrak{sl}_2)$ bị $D_e$ và $D_h$ triệt tiêu.
+1. Chứng tỏ rằng hạng tử cao nhất của một phần tử thuộc tâm của $U(\mathfrak{sl}_2)$ bị $D_e$ và $D_h$ triệt tiêu.
 2. Chứng tỏ rằng một đa thức bị $D_e$ và $D_h$ triệt tiêu là một đa thức theo $w = 2fe + \tfrac12h^2$.
 3. Suy ra rằng tâm là $k[c]$.
 :::

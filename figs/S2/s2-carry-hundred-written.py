@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-carry-hundred-written", size=(1.6, 2.2))
+ALT = ("254 plus 172 written in columns, with a small carried 1 over the hundreds and the answer 426 under the "
+       "line.")
+
+
+@figure("s2-carry-hundred-written", size=(1.6, 2.2), alt=ALT)
 def written(c):
     kid(c)
     check("ones", 4 + 2, 6)

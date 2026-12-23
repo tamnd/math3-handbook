@@ -35,7 +35,7 @@ Cho $A$ là $k[x, y]$ địa phương hóa tại $(x, y)$, và $B$ là $k[x, u]$
 @fig:kpit-map tổng hợp các kết quả của chương.
 
 ::: figure fig:kpit-map {fig=a7-kpit-map width=0.95}
-Toàn bộ chương trong một hình. Định lý iđêan chính cho tiêu chuẩn phân tích duy nhất và định lý độ cao, và định lý độ cao cho tính hữu hạn của chiều các vành địa phương. Tính tránh nguyên tố và định lý độ cao cho định lý đảo. Từ định lý đảo suy ra chiều của $A[x]$, và cùng với kết quả địa phương, suy ra chặn cho các thớ.
+Toàn bộ chương trong một hình. Định lý iđêan chính cho tiêu chuẩn phân tích duy nhất và định lý độ cao, và định lý độ cao cho tính hữu hạn của chiều các vành địa phương. Tính tránh nguyên tố và định lý độ cao cho định lý đảo. Từ định lý đảo suy ra chiều của $A[x]$, và cùng với kết quả địa phương, suy ra cận cho các thớ.
 :::
 
 ::: check chk:kpit-fibres

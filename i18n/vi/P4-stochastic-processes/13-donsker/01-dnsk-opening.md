@@ -50,7 +50,7 @@ Hàng cuối thuộc về một [[brownian-motion|chuyển động Brown]] $B$ t
 
 Với các bước $\pm 1$, P3 đã chứng minh rằng các giá trị tại hữu hạn thời điểm hội tụ (@prop:brown-walk-fdd). P3 cũng phát biểu mà không chứng minh rằng toàn bộ quỹ đạo hội tụ, với mọi bước có phương sai hữu hạn (@prop:brown-donsker). Chương này chứng minh phát biểu đó và sử dụng nó. Giới hạn không phụ thuộc vào phân phối của các bước, nên ta có thể tính nó với loại bước nào dễ tính nhất.
 
-Có hai con đường đến định lý. Con đường thứ nhất làm việc với các phân phối. Nó cần một không gian các quỹ đạo (@sec:dnsk-space), một điều kiện để có tính compact ở đó (@sec:dnsk-tightness), và định lý giới hạn trung tâm (@sec:dnsk-donsker). Sau đó @sec:dnsk-uses tìm các phân phối giới hạn của cực đại, của thời gian ở trên $0$ và của không điểm cuối cùng. Con đường thứ hai tìm thấy bước ngẫu nhiên bên trong quỹ đạo Brown (@sec:dnsk-skorokhod). Nó còn chuyển được cả những phát biểu đúng hầu chắc chắn, chẳng hạn luật logarit lặp (@sec:dnsk-lil).
+Có hai con đường đến định lý. Con đường thứ nhất làm việc với các phân phối. Nó cần một không gian các quỹ đạo (@sec:dnsk-space), một điều kiện để có tính compact ở đó (@sec:dnsk-tightness), và định lý giới hạn trung tâm (@sec:dnsk-donsker). Sau đó @sec:dnsk-uses tìm các phân phối giới hạn của cực đại, của thời gian ở trên $0$ và của không điểm cuối cùng. Con đường thứ hai tìm thấy bước ngẫu nhiên bên trong quỹ đạo Brown (@sec:dnsk-skorokhod). Nó còn chuyển được cả những phát biểu đúng hầu chắc chắn, chẳng hạn luật lôgarit lặp (@sec:dnsk-lil).
 
 ::: check chk:dnsk-opening
 1. Độ dốc của $\widetilde{W}_n$ trên $[\frac{k-1}{n}, \frac kn]$ là bao nhiêu? Một độ dốc điển hình thay đổi ra sao khi $n \to \infty$?

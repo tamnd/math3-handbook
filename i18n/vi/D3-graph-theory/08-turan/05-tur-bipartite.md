@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nếu $H$ là đồ thị hai phía, đồ thị Turán $T_2(n)$ chứa $H$ khi $n$ lớn, và các cận của những mục trước không nói lên điều gì. Mục này chỉ ra rằng khi đó $\operatorname{ex}(n, H)$ nhỏ hơn nhiều so với $n^2$. Với chu trình 4 đỉnh, nó tìm ra bậc chính xác, $n^{3/2}$, bằng một đồ thị lấy từ một hình học hữu hạn.
 
-## Chặn Kővári-Sós-Turán
+## Cận Kővári-Sós-Turán
 
 Mọi đồ thị hai phía $H$ là một đồ thị con của một $K_{s,t}$ nào đó, nên chỉ cần cấm $K_{s,t}$. Chứng minh đếm các hình sao $K_{1,s}$ của đồ thị theo hai cách, như trong @fig:tur-kst.
 
@@ -16,7 +16,7 @@ Mọi đồ thị hai phía $H$ là một đồ thị con của một $K_{s,t}$ 
 Phép đếm hai cách với $s = 2$ và $t = 3$. (a) Một đỉnh bậc 4 là tâm của $\binom{4}{2} = 6$ hình sao $K_{1,2}$. (b) Một tập $\{x, y\}$ là tập lá của một hình sao ứng với mỗi láng giềng chung của $x$ và $y$. Khi không có $K_{2,3}$, có nhiều nhất hai láng giềng chung như vậy.
 :::
 
-::: theorem thm:tur-kst (Chặn Kővári-Sós-Turán) {lean="none: Mathlib defines the Zarankiewicz numbers but does not have the Kővári-Sós-Turán bound; the proof is long"}
+::: theorem thm:tur-kst (Cận Kővári-Sós-Turán) {lean="none: Mathlib defines the Zarankiewicz numbers but does not have the Kővári-Sós-Turán bound; the proof is long"}
 Cho $1 \le s \le t$. Khi đó
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s}\, n^{2 - 1/s} + \frac{(s - 1)\, n}{2} . $$
 :::

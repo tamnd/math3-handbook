@@ -16,7 +16,7 @@ Let $A$, $B$ and $C$ be sets. Then:
 
 ::: proof
 We prove the first law of part 2. The others follow in the same way from the matching laws of logic. For each $x$,
-$$ x \in (A \cup B) \cup C \iff (x \in A \text{ or } x \in B) \text{ or } x \in C \iff x \in A \text{ or } (x \in B \text{ or } x \in C) \iff x \in A \cup (B \cup C) . $$
+$$ \begin{aligned} x \in (A \cup B) \cup C &\iff (x \in A \text{ or } x \in B) \text{ or } x \in C \\ &\iff x \in A \text{ or } (x \in B \text{ or } x \in C) \\ &\iff x \in A \cup (B \cup C) . \end{aligned} $$
 The first and the last step are the definition of the union, used twice. The middle step is the law $(P \lor Q) \lor R \iff P \lor (Q \lor R)$ of Chapter 1. So the two sets have the same elements, and they are equal.
 :::
 

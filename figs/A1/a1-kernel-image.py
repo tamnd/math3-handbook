@@ -22,7 +22,11 @@ EYE = Camera(*VIEW).eye
 assert 0.5 < abs(EYE @ K) / np.linalg.norm(K) < 0.7         # K is the normal of the plane: show both at a slant
 
 
-@figure("a1-kernel-image", size=(FULL, 2.4), panels=2, view=VIEW)
+ALT = ("(a) Axes x, y, z and a line labelled ker A through the origin, with an arrow on it to (1, 1, minus 1). (b) "
+       "A shaded slanted plane labelled im A through the origin, holding the arrows A e1, A e2 and A e3.")
+
+
+@figure("a1-kernel-image", size=(FULL, 2.4), panels=2, view=VIEW, alt=ALT)
 def kernel_image(a, b):
     a.axes3(length=(1.8, 1.8, 2.3), labels=("x", "y", "z"))
     # in (b) the y-axis is behind the patch and its end is crowded by A e1 and A e2; (a) names it in the same view

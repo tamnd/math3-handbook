@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/13-groebner-bases/solutions.md
-source_hash: "30fcf3ac"
+source_hash: "7f638779"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,7 @@ Cho $\Delta_i$ là tập các đơn thức mà $\mathrm{LM}(f_i)$ chia hết và
 :::
 
 ::: solution exr:grob-criterion
-1. Một biểu diễn chuẩn của $S(g_i, g_j)$ có mọi $\mathrm{LM}(a_l g_l) \le \mathrm{LM}(S(g_i, g_j)) < L_{ij}$. Nếu $S(g_i, g_j) = 0$, thì mọi $a_l$ bằng $0$. Vậy cặp này là tốt. Trong chứng minh (3) kéo theo (1) của @thm:grob-criterion, biểu diễn chuẩn được dùng một lần, cho chặn của $v_j a_{jl} g_l$. Ở đây $e$ là chỉ số cuối cùng trong $J$, và $v_j L_{je} = x^\delta$ theo phần 2 của @lem:grob-cancellation. Nếu cặp $(j, e)$ là tốt, thì $\mathrm{LM}(v_j a_{jl} g_l) < v_j L_{je} = x^\delta$. Đó là tất cả những gì chứng minh cần.
+1. Một biểu diễn chuẩn của $S(g_i, g_j)$ có mọi $\mathrm{LM}(a_l g_l) \le \mathrm{LM}(S(g_i, g_j)) < L_{ij}$. Nếu $S(g_i, g_j) = 0$, thì mọi $a_l$ bằng $0$. Vậy cặp này là tốt. Trong chứng minh (3) kéo theo (1) của @thm:grob-criterion, biểu diễn chuẩn được dùng một lần, cho cận của $v_j a_{jl} g_l$. Ở đây $e$ là chỉ số cuối cùng trong $J$, và $v_j L_{je} = x^\delta$ theo phần 2 của @lem:grob-cancellation. Nếu cặp $(j, e)$ là tốt, thì $\mathrm{LM}(v_j a_{jl} g_l) < v_j L_{je} = x^\delta$. Đó là tất cả những gì chứng minh cần.
 2. Vì $\mathrm{LM}(g_i)$ và $\mathrm{LM}(g_l)$ chia hết $L_{ij}$, nên $L_{il}$ cũng vậy, và tương tự $L_{lj}$ chia hết $L_{ij}$. Theo @eq:grob-s-polynomial, các hạng tử có $g_l$ triệt tiêu trong
 $$ \frac{L_{ij}}{L_{il}}\, S(g_i, g_l) + \frac{L_{ij}}{L_{lj}}\, S(g_l, g_j) = S(g_i, g_j) . $$
 Thay hai biểu thức của các cặp tốt vào. Khi đó mọi tích nhỏ hơn $(L_{ij}/L_{il}) L_{il} = L_{ij}$ hoặc $(L_{ij}/L_{lj}) L_{lj} = L_{ij}$. Vậy $(i, j)$ là tốt. Một cặp và cặp đảo của nó cùng tốt, vì $S(g_j, g_i) = -S(g_i, g_j)$.
@@ -154,14 +154,14 @@ Trình tự này là quan trọng. Một cặp chỉ có thể được bỏ qua
 1. Nếu $\mathrm{LM}(g)$ chỉ chứa $x_{l + 1}, \dots, x_n$, thì mọi đơn thức nhỏ hơn cũng vậy, theo tính chất khử. Đây là chỗ duy nhất mà chứng minh của @thm:grob-elimination dùng lex. Phần còn lại đúng từng chữ một, với thứ tự đã cho thu hẹp trên các đơn thức theo $x_{l + 1}, \dots, x_n$.
 2. Hai đơn thức khác nhau được so sánh muộn nhất là bởi grevlex, nên thứ tự này là toàn phần. Nó có tính bắc cầu, vì nó so sánh các cặp gồm một bậc và một đơn thức theo kiểu từ điển. Phép nhân với một đơn thức cộng cùng một số vào cả hai bậc và không làm đổi kết quả so sánh theo grevlex, và điều đó cho tính chất 1. Bậc theo $x_1, \dots, x_l$ ít nhất là $0$, và $1$ là nhỏ nhất theo grevlex, và điều đó cho tính chất 2. Một đơn thức chứa một trong các biến $x_1, \dots, x_l$ có bậc dương theo chúng. Vậy nó lớn hơn một đơn thức không chứa chúng.
 3. Cho $h_1 = x^2 - y$, $h_2 = xy - z$ và $h_3 = y^2 - xz$. Theo phần 2 của @exr:grob-reduced, $I = (h_1, h_2)$. Theo grevlex, các đơn thức cao nhất là $x^2$, $xy$, $y^2$. Ta có
-$$ S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \qquad S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . $$
+$$ \begin{gathered} S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \\ S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . \end{gathered} $$
 Vậy $h_3 \in I$, và cả ba đều là các biểu diễn chuẩn. Trong biểu diễn cuối cùng, các tích có các đơn thức cao nhất $x^3z$ và $y^3$, và $x^3z$ có bậc $4$. Cơ sở này rút gọn. Không phần tử nào của nó nằm trong $k[y, z]$. Nhưng $I_1 = (y^3 - z^2)$ khác $0$. Vậy @thm:grob-elimination không đúng với grevlex.
 :::
 
 ::: solution exr:grob-finite
 1. Theo @prop:grob-macaulay, số chiều của $P/I$ là số các đơn thức chuẩn. Đây cũng là số chiều của $P/\operatorname{in}(I)$. Theo A4, @prop:noeth-standard-basis, nó hữu hạn đúng khi với mỗi $i$, có một lũy thừa $x_i^N$ nằm trong $\operatorname{in}(I)$. Điều này có nghĩa là có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $x_i^N$, nên $\mathrm{LM}(g)$ là một lũy thừa của $x_i$. Ngược lại, một lũy thừa của $x_i$ là đơn thức cao nhất thì nằm trong $\operatorname{in}(I)$.
 2. Cho $a^{(1)}, \dots, a^{(m)} \in \overline{k}^n$ là các không điểm khác nhau của $I$. Với $i \ne j$, chọn một tọa độ $c$ với $a^{(i)}_c \ne a^{(j)}_c$, và cho $p_i$ là tích theo các $j \ne i$ của các nhân tử $(x_c - a^{(j)}_c)/(a^{(i)}_c - a^{(j)}_c)$. Khi đó $p_i(a^{(i)}) = 1$ và $p_i(a^{(j)}) = 0$ với $j \ne i$. Giả sử $\sum_i c_i p_i$ với $c_i \in \overline{k}$ nằm trong iđêan mà $I$ sinh ra trên $\overline{k}$. Giá trị tại $a^{(i)}$ bằng $0$, nên $c_i = 0$. Vậy các lớp của các $p_i$ độc lập, và $m$ không vượt quá số chiều của vành thương trên $\overline{k}$. Theo phần 3 của @exr:grob-reduced, cơ sở Gröbner rút gọn không thay đổi, nên số chiều này là $\dim_k P/I$.
-3. Nếu $x = 0$, thì $y^2 = x^3 = 0$, và ta được $(0, 0)$. Nếu $x \ne 0$, thì $xy^2 = x$ cho $y^2 = 1$, và khi đó $x^3 = 1$. Vì $6 \ne 0$, có ba $x$ như vậy và hai $y$ như vậy. Điều này cho thêm sáu không điểm, nên có $7 < 8$ không điểm. Vậy chặn ở phần 2 không nhất thiết đạt được. Iđêan $(x_1^2)$ với $n = 1$ cũng cho thấy điều này, với một không điểm và số chiều $2$.
+3. Nếu $x = 0$, thì $y^2 = x^3 = 0$, và ta được $(0, 0)$. Nếu $x \ne 0$, thì $xy^2 = x$ cho $y^2 = 1$, và khi đó $x^3 = 1$. Vì $6 \ne 0$, có ba $x$ như vậy và hai $y$ như vậy. Điều này cho thêm sáu không điểm, nên có $7 < 8$ không điểm. Vậy cận ở phần 2 không nhất thiết đạt được. Iđêan $(x_1^2)$ với $n = 1$ cũng cho thấy điều này, với một không điểm và số chiều $2$.
 :::
 
 ::: solution exr:grob-buchberger-thesis
@@ -183,7 +183,7 @@ Như vậy đã đủ cả mười lăm cặp. Không hạng tử nào của b�
 
 ::: solution exr:grob-mayr-meyer
 1. *Lex.* Thay $x_{n - 1}$ bằng $x_n^d$ trong phần tử sinh đứng trước nó, và cứ tiếp tục như vậy. Điều này cho $x_i - x_n^{d^{n - i}} \in I$ với $1 \le i < n$, và các đa thức này sinh ra $I$. Các đơn thức cao nhất $x_1, \dots, x_{n - 1}$ của chúng đôi một không có biến chung. Theo phần 1 của @exr:grob-buchberger-thesis, chúng tạo thành một cơ sở Gröbner, và cơ sở này rút gọn. Bậc lớn nhất là $d^{n - 1}$. *Grevlex.* Vì $d \ge 2$, các đơn thức cao nhất của các phần tử sinh đã cho là $x_2^d, \dots, x_n^d$. Chúng lại đôi một không có biến chung. Vậy $\{x_{i + 1}^d - x_i : 1 \le i < n\}$ là cơ sở rút gọn, có bậc $d$.
-2. Một hướng dẫn. Theo [@swanson2003], số biến của các iđêan Mayr-Meyer tăng tuyến tính theo $n$, và bậc của các phần tử sinh tăng tuyến tính theo $d$. Một phần tử nào đó của iđêan cần các hệ số có bậc là hàm mũ kép theo $n$. Chặn của Hermann là hàm mũ kép theo số biến, nên hai chặn có cùng một dạng. Trong phần 1, mỗi biến mới nhân bậc với $d$. Hãy tìm xem một tầng các phần tử sinh của họ được xây dựng trên tầng trước đó như thế nào.
+2. Một hướng dẫn. Theo [@swanson2003], số biến của các iđêan Mayr-Meyer tăng tuyến tính theo $n$, và bậc của các phần tử sinh tăng tuyến tính theo $d$. Một phần tử nào đó của iđêan cần các hệ số có bậc là hàm mũ kép theo $n$. Cận của Hermann là hàm mũ kép theo số biến, nên hai cận có cùng một dạng. Trong phần 1, mỗi biến mới nhân bậc với $d$. Hãy tìm xem một tầng các phần tử sinh của họ được xây dựng trên tầng trước đó như thế nào.
 :::
 
 ::: solution exr:grob-compute

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.14pt" height="148.53pt" viewBox="0 0 372.14 148.53">
 <!-- figure s3-tws-practice from figs/S3/s3-tws-practice.py, function practice; fig:tws-practice -->
-<metadata id="m3-figure">{"name": "s3-tws-practice", "source": "figs/S3/s3-tws-practice.py", "function": "practice", "labels": ["fig:tws-practice"], "sha256": "1fccc7ac689da6d3578296d9193e68597d22ab070a3d80767a1fc0b6bd988ace"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-practice", "source": "figs/S3/s3-tws-practice.py", "function": "practice", "labels": ["fig:tws-practice"], "sha256": "a6a5bf91b76f78f032babedb9d1339017611ddbd458982782052ff1e383e31cd", "alt": "Four bar models. (a) 4 equal parts, each 9, with a brace and a question mark over the whole. (b) 6 equal parts, each with a question mark, and 42 over the whole. (c) Ben: a bar of 8; Kim, under it: 4 parts of 8, with a brace and a question mark under Kim's bar. (d) 3 parts of 7 and a shorter part of 5, with a question mark over the whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

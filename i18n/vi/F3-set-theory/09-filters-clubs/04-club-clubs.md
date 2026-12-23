@@ -43,7 +43,7 @@ Về tính không bị chặn, cho $\beta < \kappa$. Ta dựng $\beta_0 < \beta_
 ::: lean thm:club-club-filter
 :::
 
-Với $\kappa = \omega_1$, bộ lọc club đóng với các giao đếm được, và nó không chứa tập đếm được nào. Mục 9.7 chỉ ra rằng nó không phải là một siêu lọc. Các hàm chuẩn tắc cho nhiều tập club. Chương 4 đã định nghĩa chúng trên mọi số thứ tự (@def:tfr-normal). Ở đây một hàm $f : \kappa \to \kappa$ là *chuẩn tắc* nếu nó tăng chặt và $f(\alpha) = \sup_{\beta < \alpha} f(\beta)$ với mỗi số thứ tự giới hạn $\alpha < \kappa$. Như trong Chương 4, $f(\beta) \ge \beta$ với mỗi $\beta$ (@lem:wo-increasing).
+Với $\kappa = \omega_1$, bộ lọc club đóng với các giao đếm được, và nó không chứa tập đếm được nào. Mục 9.7 chỉ ra rằng nó không phải là một siêu lọc. Các hàm chuẩn tắc cho nhiều tập club. Chương 4 đã định nghĩa chúng trên mọi số thứ tự (@def:tfr-normal). Ở đây một hàm $f : \kappa \to \kappa$ là *chuẩn tắc* nếu nó tăng ngặt và $f(\alpha) = \sup_{\beta < \alpha} f(\beta)$ với mỗi số thứ tự giới hạn $\alpha < \kappa$. Như trong Chương 4, $f(\beta) \ge \beta$ với mỗi $\beta$ (@lem:wo-increasing).
 
 ::: proposition prop:club-fixed-points (Tập club từ hàm chuẩn tắc)
 Cho $\kappa$ là một bản số chính quy không đếm được, và cho $f : \kappa \to \kappa$ là hàm chuẩn tắc. Khi đó tập giá trị của $f$ và tập $\{\alpha < \kappa : f(\alpha) = \alpha\}$ các điểm bất động của $f$ là các tập club trong $\kappa$.

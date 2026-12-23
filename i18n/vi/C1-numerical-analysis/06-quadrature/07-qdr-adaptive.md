@@ -56,7 +56,7 @@ return simpson(f, a, m, fa, lm, fm, left, tol/2, depth-1, calls) +
 Ví dụ: với đỉnh ở trên và $\mathit{tol} = 10^{-6} I$, chương trình dùng 337 giá trị của $f$ trên 84 khoảng và trả về sai số tương đối $6.5 \cdot 10^{-8}$. @fig:qdr-adaptive cho thấy các khoảng. Khoảng rộng nhất rộng gấp 512 lần khoảng hẹp nhất.
 
 ::: figure fig:qdr-adaptive {fig=c1-qdr-adaptive width=0.9}
-Simpson thích nghi với $f(x) = 1/((x - 0.3)^{2} + 10^{-4})$ trên $[0, 1]$ với dung sai $10^{-6} I$. Đường cong là $f$ theo thang logarit, và các vạch bên dưới nó là các đầu mút của 84 khoảng được chấp nhận. Chúng dồn lại gần đỉnh tại $0.3$ và cách xa nhau gần hai đầu.
+Simpson thích nghi với $f(x) = 1/((x - 0.3)^{2} + 10^{-4})$ trên $[0, 1]$ với dung sai $10^{-6} I$. Đường cong là $f$ theo thang lôgarit, và các vạch bên dưới nó là các đầu mút của 84 khoảng được chấp nhận. Chúng dồn lại gần đỉnh tại $0.3$ và cách xa nhau gần hai đầu.
 :::
 
 Ví dụ: với $f(x) = \sqrt{x}$ trên $[0, 1]$, công thức Simpson ghép chỉ hội tụ như $n^{-3/2}$, với sai số $3.9 \cdot 10^{-8}$ khi $n = 16384$. Simpson thích nghi với $\mathit{tol} = 10^{-6}$ có sai số $2.0 \cdot 10^{-8}$ với 105 giá trị, và với $\mathit{tol} = 10^{-10}$, sai số $2.8 \cdot 10^{-14}$ với 985 giá trị. Trên $[0, h]$, ước lượng @eq:qdr-adaptive-estimate quá nhỏ một hệ số cố định (@exr:qdr-adaptive-hand), nhưng các khoảng ở đó trở nên ngắn đến mức dung sai vẫn được đáp ứng.
@@ -92,7 +92,7 @@ $$ \int_0^1 \!\! \int_0^1 f(x, y) \, dx \, dy \approx \sum_{i = 1}^{m} \sum_{j =
 dùng $m^{2}$ giá trị. Trong số chiều $d$, công thức tích dùng $m^{d}$ giá trị. Với $e^{x_1 + \dots + x_d}$ trên hình lập phương đơn vị, Gauss dạng tích với $m = 5$ có sai số tương đối nhỏ hơn $10^{-11}$ với $d \le 10$, với khoảng $10^{7}$ giá trị trong số chiều 10 (@fig:qdr-dimension).
 
 ::: figure fig:qdr-dimension {fig=c1-qdr-dimension width=0.85}
-Số nút $m^{d}$ của một công thức tích với $m = 3, 5, 10$ nút theo mỗi hướng theo số chiều $d$, trên thang logarit. Đường nét đứt tại $10^{9}$ là khoảng số giá trị mà một máy tính cho trong vài giây.
+Số nút $m^{d}$ của một công thức tích với $m = 3, 5, 10$ nút theo mỗi hướng theo số chiều $d$, trên thang lôgarit. Đường nét đứt tại $10^{9}$ là khoảng số giá trị mà một máy tính cho trong vài giây.
 :::
 
 Đây là lời nguyền của số chiều. Với tổng cộng $N$ giá trị, một công thức có sai số $O(m^{-p})$ trong một chiều có $m = N^{1/d}$, và sai số của nó là $O(N^{-p/d})$. Các phương pháp Monte Carlo lấy trung bình $f$ tại $N$ điểm ngẫu nhiên, và sai số của chúng giảm như $N^{-1/2}$ trong mọi số chiều. Chúng là chủ đề của tập C13, Phương pháp Monte Carlo.

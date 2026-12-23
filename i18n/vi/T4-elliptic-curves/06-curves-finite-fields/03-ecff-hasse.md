@@ -1,5 +1,5 @@
 ---
-title: Chặn Hasse
+title: Cận Hasse
 source: content/T4-elliptic-curves/06-curves-finite-fields/03-ecff-hasse.md
 source_hash: "1f17349c"
 translator: agent
@@ -53,9 +53,9 @@ $$ 0 \le \deg(r\psi - s\chi) = r^2 \deg \psi - rs\,B(\psi, \chi) + s^2 \deg \chi
 Dạng toàn phương $g(r, s)$ ở vế phải không âm trên $\mathbb{Z}^2$. Vì $g(r/t, s/t) = g(r, s)/t^2$, nó không âm trên $\mathbb{Q}^2$, và do tính liên tục, trên $\mathbb{R}^2$. Nếu $\deg \psi = 0$ thì $\psi = 0$ và cả hai vế của @eq:ecff-cauchy-schwarz đều bằng không. Trong trường hợp còn lại, đặt $s = 1$: đa thức $g(r, 1)$ theo $r$ không có hai nghiệm thực phân biệt, nên biệt thức $B(\psi, \chi)^2 - 4\deg \psi \deg \chi$ của nó không vượt quá 0.
 :::
 
-## Chặn
+## Cận
 
-::: theorem thm:ecff-hasse (Chặn Hasse)
+::: theorem thm:ecff-hasse (Cận Hasse)
 Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$. Khi đó
 $$ |q + 1 - \#E(\mathbb{F}_q)| \le 2\sqrt{q} . $$
 :::
@@ -66,7 +66,7 @@ $$ \deg(\varphi - 1) = \deg \varphi + \deg(-1) + B(\varphi, -1) = q + 1 - B(\var
 Do đó $a = q + 1 - \#E(\mathbb{F}_q) = B(\varphi, 1)$. Bây giờ @eq:ecff-cauchy-schwarz với $\psi = \varphi$ và $\chi = 1$ cho $a^2 \le 4q \cdot 1$.
 :::
 
-Đây là **chặn Hasse**. Với $q = p$ nguyên tố, bất đẳng thức là chặt, vì $a^2 = 4p$ sẽ khiến $4p$ là một số chính phương. Với $q = p^2$, dấu bằng có thể xảy ra. Đường cong $y^2 = x^3 - x$ có 16 điểm trên $\mathbb{F}_9$, nên $a = 10 - 16 = -6 = -2\sqrt{9}$.
+Đây là **cận Hasse**. Với $q = p$ nguyên tố, bất đẳng thức là ngặt, vì $a^2 = 4p$ sẽ khiến $4p$ là một số chính phương. Với $q = p^2$, dấu bằng có thể xảy ra. Đường cong $y^2 = x^3 - x$ có 16 điểm trên $\mathbb{F}_9$, nên $a = 10 - 16 = -6 = -2\sqrt{9}$.
 
 Chứng minh này cũng cho biết $a$ là gì. Vì $a = B(\varphi, 1)$, công thức của @lem:ecff-quadratic cho bổ đề tiếp theo.
 
@@ -84,14 +84,14 @@ Với $y^2 = x^3 + x + 1$ trên $\mathbb{F}_5$, hệ thức này là $\varphi^2 
 
 ## Phân bố của các sai số
 
-Chặn Hasse đặt $a_p/(2\sqrt{p})$ vào $[-1, 1]$, nên $a_p = 2\sqrt{p}\cos\theta_p$ với một góc $\theta_p \in [0, \pi]$. Khoảng năm 1963, Mikio Sato và John Tate đưa ra giả thuyết về cách các góc này phân bố. Với một đường cong trên $\mathbb{Q}$ không có nhân phức, các giá trị $\cos\theta_p$ phải có mật độ $\tfrac{2}{\pi}\sqrt{1 - t^2}$ trên $[-1, 1]$. Đây là định lý Sato-Tate. Chứng minh của nó được hoàn tất năm 2011 bởi Barnet-Lamb, Geraghty, Harris và Taylor, sau công trình của Clozel, Harris, Shepherd-Barron và Taylor. Đường cong $y^2 + y = x^3 - x$ không có nhân phức, và @fig:ecff-sato-tate so sánh các giá trị của nó với nửa đường tròn.
+Cận Hasse đặt $a_p/(2\sqrt{p})$ vào $[-1, 1]$, nên $a_p = 2\sqrt{p}\cos\theta_p$ với một góc $\theta_p \in [0, \pi]$. Khoảng năm 1963, Mikio Sato và John Tate đưa ra giả thuyết về cách các góc này phân bố. Với một đường cong trên $\mathbb{Q}$ không có nhân phức, các giá trị $\cos\theta_p$ phải có mật độ $\tfrac{2}{\pi}\sqrt{1 - t^2}$ trên $[-1, 1]$. Đây là định lý Sato-Tate. Chứng minh của nó được hoàn tất năm 2011 bởi Barnet-Lamb, Geraghty, Harris và Taylor, sau công trình của Clozel, Harris, Shepherd-Barron và Taylor. Đường cong $y^2 + y = x^3 - x$ không có nhân phức, và @fig:ecff-sato-tate so sánh các giá trị của nó với nửa đường tròn.
 
 ::: figure fig:ecff-sato-tate {fig=t4-ecff-sato-tate width=0.85}
 Biểu đồ tần suất của 1228 giá trị $a_p/(2\sqrt{p})$ trong @fig:ecff-counts, chia thành mười khoảng độ rộng $0.2$ và chuẩn hóa để có diện tích 1, đặt cạnh mật độ nửa đường tròn $\tfrac{2}{\pi}\sqrt{1 - t^2}$.
 :::
 
 ::: check chk:ecff-hasse
-1. Theo chặn Hasse, những số nguyên nào có thể là $\#E(\mathbb{F}_7)$?
+1. Theo cận Hasse, những số nguyên nào có thể là $\#E(\mathbb{F}_7)$?
 2. Tính $\deg(1 + \varphi)$ cho một đường cong trên $\mathbb{F}_q$ có vết $a$, và so sánh nó với $\#E(\mathbb{F}_q)$.
 3. Với $y^2 = x^3 - x$ trên $\mathbb{F}_7$, viết hệ thức @eq:ecff-char-poly.
 :::

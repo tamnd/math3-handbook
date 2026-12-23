@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-head-470-50.py in Vietnamese.
 '(a)~4 hundreds and 12 tens': '(a)~4 trăm và 12 chục'
 '(b)~5 hundreds and 2 tens': '(b)~5 trăm và 2 chục'
+alt:
+  s2-head-470-50: '(a) 4 trăm và 12 chục: 4 tấm và 12 thanh, 5 thanh cuối màu trắng. (b) 5 trăm và 2 chục: 5 tấm, tấm cuối màu trắng, và 2 thanh.'

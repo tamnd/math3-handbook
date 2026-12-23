@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-bar-compare.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s2-bar-compare: Hai đoạn thẳng bắt đầu ở cùng một chỗ bên trái. Đoạn của Lan ở trên dài hơn, ghi 132. Đoạn của Ben ở dưới ghi 87, nối tiếp là một ô nét đứt kéo dài đến hết đoạn của Lan, bên dưới có dấu ngoặc và một dấu chấm hỏi.

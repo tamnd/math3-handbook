@@ -14,7 +14,11 @@ def X(n):
     return (n - 495) * 0.55
 
 
-@figure("s2-break-count-up-close", size=(HALF + 0.4, 1.2))
+ALT = ("A number line with marks at 497, 500 and 503. Two equal hops go from left to right, each labelled +3: from "
+       "497 to 500, then from 500 to 503.")
+
+
+@figure("s2-break-count-up-close", size=(HALF + 0.4, 1.2), alt=ALT)
 def close(c):
     kid(c)
     open_line(c, X(495.5), X(504.5))

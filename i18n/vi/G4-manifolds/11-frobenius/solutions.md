@@ -90,7 +90,7 @@ Với $X$, $Y$ trong $\mathcal{D}$, @eq:dfm-invariant-formula cho $d\theta^a(X, 
 
 ::: solution exr:frb-leaf-space
 1. Đặt $\alpha = a/b$ ở dạng tối giản. Hàm $h(u, v) = bv - au$ xác định modulo $2\pi$, và nó là hằng trên các lá. Mỗi tập mức của nó là đúng một đường cong đóng, vì $a$ và $b$ không có ước chung, nên nó là đúng một lá. Ánh xạ cảm sinh $T^2/\mathcal{D} \to S^1$ là một song ánh liên tục. Nó là ánh xạ mở, vì $h$ là một phép ngập và do đó là một ánh xạ mở. Vậy nó là một đồng phôi.
-2. Cho $U \subseteq T^2/\mathcal{D}$ mở và khác rỗng. Tạo ảnh của nó mở, khác rỗng và là một hợp các lá, và phần bù $C$ của tạo ảnh đó đóng và là một hợp các lá. Nếu $C$ khác rỗng, nó sẽ chứa một lá, vốn trù mật, nên $C = T^2$ và $U$ sẽ rỗng. Vậy $C = \emptyset$, và $U$ là toàn bộ không gian.
+2. Cho $U \subseteq T^2/\mathcal{D}$ mở và khác rỗng. Nghịch ảnh của nó mở, khác rỗng và là một hợp các lá, và phần bù $C$ của nghịch ảnh đó đóng và là một hợp các lá. Nếu $C$ khác rỗng, nó sẽ chứa một lá, vốn trù mật, nên $C = T^2$ và $U$ sẽ rỗng. Vậy $C = \emptyset$, và $U$ là toàn bộ không gian.
 3. Một hàm như vậy liên tục và là hằng trên một lá trù mật, nên nó là hằng.
 :::
 

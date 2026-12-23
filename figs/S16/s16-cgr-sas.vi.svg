@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.35pt" height="96.72pt" viewBox="0 0 283.35 96.72">
 <!-- figure s16-cgr-sas from figs/S16/s16-cgr-tests.py, function sas; fig:cgr-sas -->
-<metadata id="m3-figure">{"name": "s16-cgr-sas", "source": "figs/S16/s16-cgr-tests.py", "function": "sas", "labels": ["fig:cgr-sas"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-sas", "source": "figs/S16/s16-cgr-tests.py", "function": "sas", "labels": ["fig:cgr-sas"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "Bên trái: ABC, C ở trên; AB có một vạch, AC hai vạch, một cung tại A. Bên phải: DEF nằm nghiêng, D ở dưới, E bên phải, F ở trên bên trái; DE có một vạch, DF hai vạch, một cung tại D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

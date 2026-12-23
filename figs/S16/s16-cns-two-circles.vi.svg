@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.35pt" height="84.82pt" viewBox="0 0 354.35 84.82">
 <!-- figure s16-cns-two-circles from figs/S16/s16-cns-figs.py, function two_circles; fig:cns-two-circles -->
-<metadata id="m3-figure">{"name": "s16-cns-two-circles", "source": "figs/S16/s16-cns-figs.py", "function": "two_circles", "labels": ["fig:cns-two-circles"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-two-circles", "source": "figs/S16/s16-cns-figs.py", "function": "two_circles", "labels": ["fig:cns-two-circles"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "Đường tròn lớn tâm A, nhỏ tâm B. (a) Tách rời; nét đứt AB. Nhãn: d lớn hơn r cộng s. (b) Cắt nhau tại P và Q. Nhãn: d nằm giữa giá trị tuyệt đối của r trừ s và r cộng s. (c) Lồng nhau. Nhãn: d nhỏ hơn giá trị tuyệt đối của r trừ s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,19 +174,20 @@
 <use xlink:href="#glyph-0-1" x="332.028" y="36.329"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="298.778" y="77.514"/>
+<use xlink:href="#glyph-1-0" x="296.944" y="77.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="301.301" y="77.514"/>
-<use xlink:href="#glyph-1-2" x="305.131" y="77.514"/>
+<use xlink:href="#glyph-1-4" x="299.467" y="77.514"/>
+<use xlink:href="#glyph-1-2" x="303.296" y="77.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="310.025" y="77.514"/>
+<use xlink:href="#glyph-0-2" x="308.191" y="77.514"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="317.031" y="77.514"/>
+<use xlink:href="#glyph-0-11" x="315.196" y="77.514"/>
 </g>
 <g fill="#1f2328">
+<use xlink:href="#glyph-0-9" x="323.482" y="77.514"/>
 <use xlink:href="#glyph-0-4" x="325.316" y="77.514"/>
 </g>
 <g fill="#1f2328">
@@ -194,5 +195,8 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="338.495" y="77.514"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-9" x="341.698" y="77.514"/>
 </g>
 </svg>

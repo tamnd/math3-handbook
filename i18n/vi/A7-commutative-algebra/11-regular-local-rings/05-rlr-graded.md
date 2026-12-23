@@ -24,7 +24,7 @@ Ngược lại, cho $\mathfrak{m} = (x_1, \dots, x_d)$ và $S = k[X_1, \dots, X_
 
 Với $d = 0$, cả hai vành đều là $k$. Cho $d \ge 1$, và giả sử $\varphi$ không đơn ánh. Hạt nhân của nó là một iđêan phân bậc, nên chứa một dạng khác không $g$. Dạng này có bậc $s$ ít nhất là $1$, vì $\varphi$ là ánh xạ đồng nhất trên các hằng số $k$. Hạt nhân chứa $gS$, và phép nhân với $g$ là đơn ánh trên $S$. Các dạng bậc $i$ trong $S$ tạo thành không gian có số chiều $\binom{i+d-1}{d-1}$. Vậy với $i \ge s$
 $$ \dim_k \mathfrak{m}^i/\mathfrak{m}^{i+1} \le \binom{i+d-1}{d-1} - \binom{i-s+d-1}{d-1} , $$
-và với $i < s$ số hạng thứ nhất là một chặn. Lấy tổng theo $i < n$, như trong @prop:hsam-hypersurface-lengths. Với $n \ge s$
+và với $i < s$ số hạng thứ nhất là một cận. Lấy tổng theo $i < n$, như trong @prop:hsam-hypersurface-lengths. Với $n \ge s$
 $$ \ell(A/\mathfrak{m}^n) \le \binom{n+d-1}{d} - \binom{n-s+d-1}{d} . $$ {#eq:rlr-too-small}
 Cả hai hệ số nhị thức đều là đa thức theo $n$ với số hạng bậc cao nhất $n^d/d!$, nên vế phải là một đa thức bậc không quá $d - 1$. Do đó bậc $d(A)$ của đa thức Hilbert-Samuel của $A$ (Chương 9) không quá $d - 1$, trái với $d(A) = \dim A = d$ (@thm:hsam-dimension). Vậy $\varphi$ là một đẳng cấu.
 :::

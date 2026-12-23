@@ -68,7 +68,7 @@ Trong trường hợp còn lại có $x \in X$ và $y \in \overline{X}$ không k
 ::: lean thm:kcon-whitney-inequality
 :::
 
-Cả hai bất đẳng thức đều có thể chặt. Trong đồ thị của @fig:kcon-whitney-strict, riêng đỉnh $v$ đã là một tập tách, nên $\kappa = 1$. Mọi lát cắt cạnh có ít nhất hai cạnh, nên $\kappa' = 2$, và $\delta = 3$.
+Cả hai bất đẳng thức đều có thể ngặt. Trong đồ thị của @fig:kcon-whitney-strict, riêng đỉnh $v$ đã là một tập tách, nên $\kappa = 1$. Mọi lát cắt cạnh có ít nhất hai cạnh, nên $\kappa' = 2$, và $\delta = 3$.
 
 ::: figure fig:kcon-whitney-strict {fig=d3-kcon-whitney-strict width=0.8}
 Hai bản sao của $K_4$ và một đỉnh $v$ có hai láng giềng trong mỗi bản sao. Bỏ đi $v$ thì đồ thị mất liên thông, nên $\kappa = 1$. Các cạnh nét đứt tạo thành một lát cắt cạnh nhỏ nhất, nên $\kappa' = 2$. Mọi đỉnh có bậc ít nhất 3, nên $\delta = 3$.

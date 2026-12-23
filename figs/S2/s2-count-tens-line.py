@@ -11,7 +11,11 @@ A, B, S = 360, 430, 0.17
 STOPS = list(range(365, 426, 10))
 
 
-@figure("s2-count-tens-line", size=(FULL, 1.25))
+ALT = ("A number line with dots at 365, 375, 385, 395, 405, 415 and 425, and six hops of +10 from one dot to the "
+       "next. A long tick marked 400 stands between 395 and 405, and the hop from 395 to 405 jumps over it.")
+
+
+@figure("s2-count-tens-line", size=(FULL, 1.25), alt=ALT)
 def tens(c):
     kid(c)
     check("stops", STOPS, [365, 375, 385, 395, 405, 415, 425])

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.3pt" height="144.92pt" viewBox="0 0 276.3 144.92">
 <!-- figure s2-graph-picture from figs/S2/s2-graph-picture.py, function picture; fig:pic-picture -->
-<metadata id="m3-figure">{"name": "s2-graph-picture", "source": "figs/S2/s2-graph-picture.py", "function": "picture", "labels": ["fig:pic-picture"], "sha256": "6b0b80ff45477f45d609c04238832da0309ddef00e213721a1b68b5426f2adea"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-picture", "source": "figs/S2/s2-graph-picture.py", "function": "picture", "labels": ["fig:pic-picture"], "sha256": "a16bfc3286bfebce2193b22b39d02304e0fd6a155fd8934d35d908d7f296999b", "alt": "A picture graph titled Our favourite fruit, with one row for each fruit and the pictures lined up in columns: apple 7 pictures, banana 5, orange 3 and grapes 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
