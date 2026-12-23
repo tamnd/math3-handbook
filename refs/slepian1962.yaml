@@ -1,0 +1,11 @@
+key: slepian1962
+type: article
+authors: [David Slepian]
+title: The one-sided barrier problem for Gaussian noise
+journal: Bell System Technical Journal
+volume: 41
+year: 1962
+pages: 463-501
+doi: 10.1002/j.1538-7305.1962.tb02419.x
+open: false
+note: Asks how long a Gaussian noise stays below a level. The comparison of two Gaussian vectors with equal variances is a lemma of this paper.
