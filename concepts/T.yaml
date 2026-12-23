@@ -2660,6 +2660,54 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+- id: unramified-extension
+  term:
+    en: unramified extension
+    vi: mở rộng không phân nhánh
+  forms:
+    en: [unramified extensions]
+    vi: [các mở rộng không phân nhánh]
+  home: T5/06-unramified-ramified/02-lunr-unramified
+  prerequisites: [ramification-index-fields, residue-degree-fields, separable-extension]
+- id: maximal-unramified-extension
+  term:
+    en: maximal unramified extension
+    vi: mở rộng không phân nhánh cực đại
+  home: T5/06-unramified-ramified/04-lunr-maximal
+  prerequisites: [unramified-extension, algebraic-closure]
+- id: totally-ramified-extension
+  term:
+    en: totally ramified extension
+    vi: mở rộng phân nhánh hoàn toàn
+  forms:
+    en: [totally ramified extensions]
+    vi: [các mở rộng phân nhánh hoàn toàn]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [ramification-index-fields]
+- id: eisenstein-polynomial
+  term:
+    en: Eisenstein polynomial
+    vi: đa thức Eisenstein
+  forms:
+    en: [Eisenstein polynomials]
+    vi: [các đa thức Eisenstein]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [discrete-valuation, eisenstein-criterion]
+- id: tamely-ramified-extension
+  term:
+    en: tamely ramified extension
+    vi: mở rộng phân nhánh hiền
+  forms:
+    en: [tamely ramified extensions, tame extension, tame extensions]
+    vi: [các mở rộng phân nhánh hiền]
+  home: T5/06-unramified-ramified/06-lunr-tame
+  prerequisites: [ramification-index-fields, unramified-extension]
+- id: serre-mass-formula
+  term:
+    en: Serre's mass formula
+    vi: công thức khối lượng Serre
+  home: T5/06-unramified-ramified/07-lunr-finite
+  prerequisites: [totally-ramified-extension, eisenstein-polynomial]
 
 # T3 Analytic Number Theory, Chapter 5
 - id: prime-number-theorem-progressions

@@ -2642,6 +2642,8 @@ symbols:
     concept: complete-graph
     volume: D1
     local:
+      - scope: T5/06-unramified-ramified
+        meaning: the unramified extension of degree n of a local field K, as K_n
       - scope: F5/06-halting-problem
         meaning: the halting set for pairs, the numbers pi(e, x) with phi_e(x) defined, as K_0
       - scope: F5/12-kolmogorov-complexity
@@ -2843,14 +2845,14 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
-      - scope: G8/07-second-variation
-        meaning: the cut distance in the direction of the unit vector \xi, as c(\xi)
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
         scope: F3/01-paradoxes-axioms
       - meaning: the covariance function of a process
         scope: P3/13-brownian-motion
       - scope: A10/05-ext-tor
         meaning: 'the class of an extension of modules in Ext^1'
+      - scope: G8/07-second-variation
+        meaning: the cut distance in the direction of the unit vector \xi, as c(\xi)
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3233,6 +3235,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: T5/06-unramified-ramified
+        meaning: the valuation of the discriminant of an Eisenstein polynomial of a uniformizer of L, for a totally ramified extension L, as d(L)
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -4981,8 +4985,6 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
-      - scope: G8/08-cartan-hadamard-theorem
-        meaning: the sphere at infinity of H, the set of classes of asymptotic rays, as H(\infty)
       - scope: C4/04-lagrange-duality
         meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
       - scope: T4
@@ -4999,6 +5001,8 @@ symbols:
         meaning: the matrix of the second derivatives of a form F, as H(F)
       - scope: C6/05-z-transform
         meaning: 'the transfer function of a filter, as H(z)'
+      - scope: G8/08-cartan-hadamard-theorem
+        meaning: the sphere at infinity of H, the set of classes of asymptotic rays, as H(\infty)
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5792,8 +5796,6 @@ symbols:
     concept: fisher-information
     volume: P2
     local:
-      - scope: G8
-        meaning: the index form of a geodesic on two fields V and W along it, as I(V, W)
       - scope: A4/11-noetherian-rings
         meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
       - meaning: the rate function of Cramér's theorem, the Legendre transform of \Lambda
@@ -5812,6 +5814,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
       - scope: T2/04-ramification
         meaning: the inertia group of a prime P in a Galois extension, as I(P)
+      - scope: G8
+        meaning: the index form of a geodesic on two fields V and W along it, as I(V, W)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -7678,10 +7682,10 @@ symbols:
     concept: index-of-map
     volume: A6
     local:
-      - scope: G8
-        meaning: the index of a geodesic \gamma, as i(\gamma)
       - scope: G7/08-divisors-riemann-roch
         meaning: the index of speciality i(D) of a divisor D on a curve
+      - scope: G8
+        meaning: the index of a geodesic \gamma, as i(\gamma)
   # F5 Computability, Chapter 2
   - latex: '\sqcup'
     meaning: the blank symbol of a tape
@@ -12501,32 +12505,6 @@ symbols:
     meaning: the isometry group of a Riemannian manifold M
     concept: isometry-group-riemannian
     volume: G8
-  # G8 Riemannian Geometry, Chapter 7
-  - latex: '\mathcal{V}'
-    meaning: the piecewise smooth normal fields along a geodesic that vanish at both ends
-    concept: index-form
-    volume: G8
-  - latex: '\operatorname{Cut}(p)'
-    meaning: the cut locus of the point p
-    concept: cut-locus
-    volume: G8
-  - latex: '\Omega_p'
-    meaning: the domain inside the cut locus of p in the tangent space at p
-    concept: cut-locus
-    volume: G8
-  - latex: '\operatorname{diam} M'
-    meaning: the diameter of a connected Riemannian manifold M
-    concept: set-diameter
-    volume: G8
-  # G8 Riemannian Geometry, Chapter 8
-  - latex: '\pi_C'
-    meaning: the map of a Hadamard manifold to the nearest point of a closed convex set C
-    concept: hadamard-manifold
-    volume: G8
-  - latex: '\delta_\varphi'
-    meaning: the displacement x -> d(x, phi(x)) of an isometry phi
-    concept: axial-isometry
-    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
@@ -12652,65 +12630,6 @@ symbols:
   - latex: 'X_R'
     meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
     volume: G13
-  # G13 Schemes, Chapter 8
-  - latex: '\mathcal{H}om(., .)'
-    meaning: the sheaf of homomorphisms of two sheaves of modules
-    concept: sheaf-hom
-    volume: G13
-  - latex: '\mathcal{I}_Z'
-    meaning: the sheaf of ideals of a closed subscheme Z
-    concept: sheaf-of-ideals
-    volume: G13
-  - latex: '\operatorname{Spec}_X \mathcal{A}'
-    meaning: the relative spectrum of a quasi-coherent sheaf of algebras on X
-    concept: relative-spectrum
-    volume: G13
-  - latex: '\operatorname{rk}_x \mathcal{F}'
-    meaning: the rank of a sheaf of modules at x, the dimension of its fibre over the residue field
-    concept: fibre-of-sheaf
-    volume: G13
-  - latex: 'M_{(x_i)}'
-    meaning: the part of degree 0 of the localization of a graded module at x_i
-    volume: G13
-  - latex: '\Gamma_\ast(\mathcal{F})'
-    meaning: the direct sum of the global sections of all twists of a sheaf on projective space
-    volume: G13
-  # G13 Schemes, Chapter 7
-  - latex: 'S_\bullet'
-    meaning: a graded ring with the parts S_n in the degrees n >= 0
-    volume: G13
-  - latex: 'S_{(f)}'
-    meaning: the part of degree 0 of the localization of a graded ring at a homogeneous element f
-    concept: proj-of-graded-ring
-    volume: G13
-  - latex: 'D_+(f)'
-    meaning: the set of the points of Proj whose homogeneous prime does not contain f
-    concept: proj-of-graded-ring
-    volume: G13
-  - latex: 'V_+(I)'
-    meaning: the closed subset, or the closed subscheme, of Proj of a homogeneous ideal I
-    concept: proj-of-graded-ring
-    volume: G13
-  - latex: '\operatorname{Proj} S_\bullet'
-    meaning: the scheme of the homogeneous primes of a graded ring S that do not contain the irrelevant ideal
-    concept: proj-of-graded-ring
-    volume: G13
-  - latex: '\mathbb{P}_A(a_0, \dots, a_n)'
-    meaning: the weighted projective space over a ring A, Proj of a polynomial ring with the degrees a_0, ..., a_n
-    concept: weighted-projective-space
-    volume: G13
-  - latex: 'I^{\mathrm{sat}}'
-    meaning: the saturation of a homogeneous ideal I
-    concept: saturation-of-ideal
-    volume: G13
-  - latex: '\operatorname{Bl}_Z X'
-    meaning: the blow-up of a scheme X in a closed subscheme Z
-    concept: blow-up-of-subscheme
-    volume: G13
-  - latex: 'A[I/f]'
-    meaning: the subring of A_f that A and the fractions a/f with a in I generate
-    concept: blow-up-of-subscheme
-    volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
     meaning: the Lorentz space
@@ -12764,6 +12683,9 @@ symbols:
     meaning: the operator L without its last term cu, as L_0
     concept: nondivergence-form-operator
     volume: N11
+    local:
+      - scope: T5/06-unramified-ramified
+        meaning: the largest unramified extension of K in L
   - latex: '\Sigma_\lambda'
     meaning: the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda
     concept: moving-planes-method
@@ -13135,6 +13057,96 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+  # T5 Local Fields, Chapter 6
+  - latex: 'K^{ur}'
+    meaning: the maximal unramified extension of K
+    concept: maximal-unramified-extension
+    volume: T5
+  # G8 Riemannian Geometry, Chapter 7
+  - latex: '\mathcal{V}'
+    meaning: the piecewise smooth normal fields along a geodesic that vanish at both ends
+    concept: index-form
+    volume: G8
+  - latex: '\operatorname{Cut}(p)'
+    meaning: the cut locus of the point p
+    concept: cut-locus
+    volume: G8
+  - latex: '\Omega_p'
+    meaning: the domain inside the cut locus of p in the tangent space at p
+    concept: cut-locus
+    volume: G8
+  - latex: '\operatorname{diam} M'
+    meaning: the diameter of a connected Riemannian manifold M
+    concept: set-diameter
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 8
+  - latex: '\pi_C'
+    meaning: the map of a Hadamard manifold to the nearest point of a closed convex set C
+    concept: hadamard-manifold
+    volume: G8
+  - latex: '\delta_\varphi'
+    meaning: the displacement x -> d(x, phi(x)) of an isometry phi
+    concept: axial-isometry
+    volume: G8
+  # G13 Schemes, Chapter 8
+  - latex: '\mathcal{H}om(., .)'
+    meaning: the sheaf of homomorphisms of two sheaves of modules
+    concept: sheaf-hom
+    volume: G13
+  - latex: '\mathcal{I}_Z'
+    meaning: the sheaf of ideals of a closed subscheme Z
+    concept: sheaf-of-ideals
+    volume: G13
+  - latex: '\operatorname{Spec}_X \mathcal{A}'
+    meaning: the relative spectrum of a quasi-coherent sheaf of algebras on X
+    concept: relative-spectrum
+    volume: G13
+  - latex: '\operatorname{rk}_x \mathcal{F}'
+    meaning: the rank of a sheaf of modules at x, the dimension of its fibre over the residue field
+    concept: fibre-of-sheaf
+    volume: G13
+  - latex: 'M_{(x_i)}'
+    meaning: the part of degree 0 of the localization of a graded module at x_i
+    volume: G13
+  - latex: '\Gamma_\ast(\mathcal{F})'
+    meaning: the direct sum of the global sections of all twists of a sheaf on projective space
+    volume: G13
+  # G13 Schemes, Chapter 7
+  - latex: 'S_\bullet'
+    meaning: a graded ring with the parts S_n in the degrees n >= 0
+    volume: G13
+  - latex: 'S_{(f)}'
+    meaning: the part of degree 0 of the localization of a graded ring at a homogeneous element f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'D_+(f)'
+    meaning: the set of the points of Proj whose homogeneous prime does not contain f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'V_+(I)'
+    meaning: the closed subset, or the closed subscheme, of Proj of a homogeneous ideal I
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\operatorname{Proj} S_\bullet'
+    meaning: the scheme of the homogeneous primes of a graded ring S that do not contain the irrelevant ideal
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\mathbb{P}_A(a_0, \dots, a_n)'
+    meaning: the weighted projective space over a ring A, Proj of a polynomial ring with the degrees a_0, ..., a_n
+    concept: weighted-projective-space
+    volume: G13
+  - latex: 'I^{\mathrm{sat}}'
+    meaning: the saturation of a homogeneous ideal I
+    concept: saturation-of-ideal
+    volume: G13
+  - latex: '\operatorname{Bl}_Z X'
+    meaning: the blow-up of a scheme X in a closed subscheme Z
+    concept: blow-up-of-subscheme
+    volume: G13
+  - latex: 'A[I/f]'
+    meaning: the subring of A_f that A and the fractions a/f with a in I generate
+    concept: blow-up-of-subscheme
+    volume: G13
   # N12 Spectral Theory, Chapter 4
   - latex: 'D_f'
     meaning: the domain of the integral of a Borel function f against a projection-valued measure
