@@ -43,9 +43,7 @@ A function $f$ with jumps on $B = (-1, 1)$. It is $\frac12 y^2$ or $-\frac12 y^2
 :::
 
 ::: example ex:lipf-wild (A function that is wild off a closed set)
-Let $K \subset \mathbb{R}$ be closed, let $E \subset \mathbb{R}$ be a set such that both $E$ and its complement are dense, and let
-$$ f(x) = d(x, K)^2 \text{ for } x \in E , \qquad f(x) = 0 \text{ for } x \notin E . $$
-At $x \in K$ we have $|f(y) - f(x)| \le |y - x|^2$, so $f'(x) = 0$ and $x \in S$. If $x \notin K$, then near $x$ the function takes the value $0$ and values above a fixed positive number, both on dense sets. So $f$ is not continuous at $x$, and $x \notin S$. Hence $S = K$, and $f$ is differentiable at every point of $S$. If $K$ is a fat Cantor set, then $S$ has positive measure, although there is no open interval on which $f$ is Lipschitz.
+Let $K \subset \mathbb{R}$ be closed, let $E \subset \mathbb{R}$ be a set such that both $E$ and its complement are dense, and let $f(x) = d(x, K)^2$ for $x \in E$ and $f(x) = 0$ for $x \notin E$. At $x \in K$ we have $|f(y) - f(x)| \le |y - x|^2$, so $f'(x) = 0$ and $x \in S$. If $x \notin K$, then near $x$ the function takes the value $0$ and values above a fixed positive number, both on dense sets. So $f$ is not continuous at $x$, and $x \notin S$. Hence $S = K$, and $f$ is differentiable at every point of $S$. If $K$ is a fat Cantor set, then $S$ has positive measure, although there is no open interval on which $f$ is Lipschitz.
 :::
 
 If $f$ is Lipschitz on compact subsets of $U$, then $S = U$, and we get @thm:lipf-rademacher back. For a monotone function on the line the theorem gives a derivative almost everywhere (@exr:lipf-monotone).

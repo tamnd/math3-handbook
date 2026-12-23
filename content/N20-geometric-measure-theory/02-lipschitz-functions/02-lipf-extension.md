@@ -13,9 +13,7 @@ are real functions on $X$ with the constant $L$, and both are equal to $f$ on $A
 :::
 
 ::: proof
-Fix $a_0 \in A$. For $a \in A$ and $x \in X$ we have $f(a) \ge f(a_0) - L \, d(a, a_0)$ and $d(x, a) \ge d(a, a_0) - d(x, a_0)$. So
-$$ f(a) + L \, d(x, a) \ge f(a_0) - L \, d(x, a_0) . $$
-The right side does not depend on $a$, so the infimum $F^+(x)$ is a real number.
+Fix $a_0 \in A$. For $a \in A$ and $x \in X$ we have $f(a) \ge f(a_0) - L \, d(a, a_0)$ and $d(x, a) \ge d(a, a_0) - d(x, a_0)$. So $f(a) + L \, d(x, a) \ge f(a_0) - L \, d(x, a_0)$. The right side does not depend on $a$, so the infimum $F^+(x)$ is a real number.
 
 For each $a$ the function $x \mapsto f(a) + L \, d(x, a)$ has the constant $L$, by the triangle inequality. So $F^+(x) \le f(a) + L \, d(x, a) \le f(a) + L \, d(y, a) + L \, d(x, y)$ for all $a$. The infimum over $a$ on the right gives $F^+(x) \le F^+(y) + L \, d(x, y)$. The same holds with $x$ and $y$ exchanged.
 
@@ -27,9 +25,7 @@ The statements on $F^-$ follow from those on $F^+$ for the function $-f$.
 An extension with the same constant is a **McShane extension** of $f$. Each number $s$ with $F^-(x) \le s \le F^+(x)$ is the value at $x$ of such an extension: apply the theorem to the data with the value $s$ at $x$.
 
 ::: example ex:lipf-three-points (Three points of the line)
-Let $A = \{0, 1, 3\}$ with the values $0$, $1$, $0$. The slopes between the points are $1$, $-\frac12$ and $0$, so $\operatorname{Lip}(f) = 1$. With $L = 1$ we get
-$$ F^+(x) = \min \big( |x|, \; 1 + |x - 1|, \; |x - 3| \big) . $$
-On $[0, 1]$ the two extensions are equal, because the data have the slope $1$ there. On $[1, 3]$ the largest extension goes on with the slope $1$ up to the value $\frac32$ at $x = \frac32$, and then it falls. The smallest one falls to $-\frac12$ at $x = \frac52$. At $x = 2$ every number from $0$ to $1$ is possible. @fig:lipf-mcshane shows both.
+Let $A = \{0, 1, 3\}$ with the values $0$, $1$, $0$. The slopes between the points are $1$, $-\frac12$ and $0$, so $\operatorname{Lip}(f) = 1$. With $L = 1$ we get $F^+(x) = \min \big( |x|, \; 1 + |x - 1|, \; |x - 3| \big)$. On $[0, 1]$ the two extensions are equal, because the data have the slope $1$ there. On $[1, 3]$ the largest extension goes on with the slope $1$ up to the value $\frac32$ at $x = \frac32$, and then it falls. The smallest one falls to $-\frac12$ at $x = \frac52$. At $x = 2$ every number from $0$ to $1$ is possible. @fig:lipf-mcshane shows both.
 :::
 
 ::: figure fig:lipf-mcshane {fig=n20-lipf-mcshane width=0.8}
@@ -38,9 +34,7 @@ The data of @ex:lipf-three-points (dots), the largest extension $F^+$ (upper lin
 
 ## Maps into a Euclidean space
 
-Now let $f \colon A \to \mathbb{R}^N$. You can extend each coordinate. If $f$ has the constant $L$, so has each coordinate, and the extended map $F$ satisfies
-$$ |F(x) - F(y)| \le \Big( \sum_{i=1}^{N} L^2 d(x, y)^2 \Big)^{1/2} = \sqrt N \, L \, d(x, y) . $$
-The constant has become larger, and this is a fault of the method, not of the estimate.
+Now let $f \colon A \to \mathbb{R}^N$. You can extend each coordinate. If $f$ has the constant $L$, so has each coordinate, and the extended map $F$ satisfies $|F(x) - F(y)| \le \Big( \sum_{i=1}^{N} L^2 d(x, y)^2 \Big)^{1/2} = \sqrt N \, L \, d(x, y)$. The constant has become larger, and this is a fault of the method, not of the estimate.
 
 ::: example ex:lipf-coordinates (Coordinates lose a factor)
 Let $A = \{0, e_1, e_2\} \subset \mathbb{R}^2$ with the unit vectors $e_1$ and $e_2$, and let $f(a) = a$. The coordinates $f_1$ and $f_2$ have the constant $1$. Their largest extensions are

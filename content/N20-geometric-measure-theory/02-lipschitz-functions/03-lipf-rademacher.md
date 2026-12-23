@@ -17,9 +17,7 @@ Let $U \subseteq \mathbb{R}^n$ be open, and let $f \colon U \to \mathbb{R}^N$ be
 ::: proof
 For $U = \mathbb{R}^n$, $N = 1$ and a function that is Lipschitz on all of $\mathbb{R}^n$ this is @prop:phj-rademacher. A map $f = (f_1, \dots, f_N)$ is differentiable at $x$ exactly when all $f_i$ are, and a union of $N$ null sets is a null set. So it is enough to treat a real function on $U$.
 
-Let $\overline{B}(a, 2r) \subset U$. The function $\zeta(y) = \min \big( 1, \max(0, \, 2 - \frac1r |y - a|) \big)$ is $1$ on $B(a, r)$ and $0$ outside $B(a, 2r)$, and it has the constant $\frac1r$. On the compact ball $\overline{B}(a, 2r)$ both $\zeta$ and $f$ are bounded and Lipschitz, so $\zeta f$ is Lipschitz there. We extend $\zeta f$ by $0$. If $y$ is in the ball and $z$ is not, then the segment from $y$ to $z$ contains a point $w$ with $|w - a| = 2r$. There $\zeta f$ is $0$, and $|\zeta f(y) - \zeta f(z)| = |\zeta f(y) - \zeta f(w)|$ is at most a constant times $|y - w| \le |y - z|$. So $\zeta f$ is Lipschitz on $\mathbb{R}^n$, and it is differentiable almost everywhere. On $B(a, r)$ it is equal to $f$.
-
-Countably many balls $B(a, r)$ of this kind cover $U$, for instance those with rational $r$ and with centers whose coordinates are rational. So $f$ is differentiable at almost every point of $U$.
+Let $\overline{B}(a, r) \subset U$. On this compact ball $f$ is Lipschitz. By @thm:lipf-mcshane there is a Lipschitz function on $\mathbb{R}^n$ that is equal to $f$ on the ball, and it is differentiable almost everywhere. So $f$ is differentiable at almost every point of $B(a, r)$. Countably many of these balls cover $U$: take rational $r$ and centers with rational coordinates.
 
 For the bound let $|v| = 1$. Then $|f(x + tv) - f(x)| \le L|t|$ for small $t$. Divide by $|t|$ and let $t \to 0$.
 :::
@@ -55,9 +53,7 @@ A function in $W_{\mathrm{loc}}^{1,\infty}(U)$ is in $W_{\mathrm{loc}}^{1,p}(U)$
 $$ \lim_{r \to 0} \frac{1}{|B(x, r)|} \int_{B(x, r)} |h(y) - h(x)|^p \, dy = 0 . $$ {#eq:lipf-good-point}
 For a vector $q$ with rational coordinates the function $|h - q|^p$ is integrable on compact subsets of $U$. So by @thm:ldiff-lebesgue-differentiation its means over $B(x, r)$ tend to $|h(x) - q|^p$, outside a null set $Z_q$. Let $x$ be outside the union of the countably many sets $Z_q$. Since $|h(y) - h(x)|^p \le 2^{p-1} \big( |h(y) - q|^p + |q - h(x)|^p \big)$, the upper limit of the means in @eq:lipf-good-point is at most $2^p |h(x) - q|^p$. This is as small as we like for a suitable $q$.
 
-*The derivative.* Let $x$ be a good point. Consider the function
-$$ w(y) = u(y) - u(x) - h(x) \cdot (y - x) $$
-with $w(x) = 0$ and the weak gradient $h - h(x)$. Let $\overline{B}(x, 2\rho) \subset U$, and let $\zeta$ be smooth with compact support in $B(x, 2\rho)$ and $\zeta = 1$ on $B(x, \rho)$. Then $\zeta w \in W^{1,p}(\mathbb{R}^n)$. Let $0 < |y - x| = r \le \frac\rho2$. The ball $B(x, 2r)$ lies in $B(x, \rho)$, where $\zeta w = w$. So Morrey's inequality @eq:esm-morrey gives
+*The derivative.* Let $x$ be a good point. Consider the function $w(y) = u(y) - u(x) - h(x) \cdot (y - x)$ with $w(x) = 0$ and the weak gradient $h - h(x)$. Let $\overline{B}(x, 2\rho) \subset U$, and let $\zeta$ be smooth with compact support in $B(x, 2\rho)$ and $\zeta = 1$ on $B(x, \rho)$. Then $\zeta w \in W^{1,p}(\mathbb{R}^n)$. Let $0 < |y - x| = r \le \frac\rho2$. The ball $B(x, 2r)$ lies in $B(x, \rho)$, where $\zeta w = w$. So Morrey's inequality @eq:esm-morrey gives
 $$ |w(y)| = |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} = C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , $$ {#eq:lipf-morrey-remainder}
 because $|B(x, 2r)|^{1/p}$ is a constant times $r^{n/p}$. By @eq:lipf-good-point the right side is $r$ times a quantity that tends to $0$. So $u$ is differentiable at $x$ with the derivative $h(x)$.
 :::

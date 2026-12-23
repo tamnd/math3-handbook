@@ -40,15 +40,11 @@ The rest of this section states results without proof, and no later proof uses t
 
 In dimension $n \ge 2$ the first half of the picture changes. There is a set of measure $0$ in $\mathbb{R}^n$ that contains a point of differentiability of every Lipschitz function $f \colon \mathbb{R}^n \to \mathbb{R}$. This is a result of Preiss [@preiss1990]. Every null set that is a countable intersection of open sets and contains each line through two different points with rational coordinates has this property [@preisspeight2015]. So the proposition is false for real functions of two variables.
 
-Why do more coordinates help to destroy the derivative? A map into $\mathbb{R}^N$ is differentiable only where all its coordinates are. Preiss and Speight show that for each $n > 1$ there is a null set in $\mathbb{R}^n$ that contains a point of differentiability of every Lipschitz map $f \colon \mathbb{R}^n \to \mathbb{R}^{n-1}$ [@preisspeight2015]. So $n - 1$ coordinates are too few. For $n$ and more coordinates they report results of other authors that go in the other direction: every null set of $\mathbb{R}^n$ is then in the bad set of some Lipschitz map. At the time of their paper this had been announced.
+Preiss and Speight show that for each $n > 1$ there is a null set in $\mathbb{R}^n$ that contains a point of differentiability of every Lipschitz map $f \colon \mathbb{R}^n \to \mathbb{R}^{n-1}$ [@preisspeight2015]. So $n - 1$ coordinates are too few. For $n$ and more coordinates they report results of other authors that go in the other direction: every null set of $\mathbb{R}^n$ is then in the bad set of some Lipschitz map. At the time of their paper this had been announced.
 
 The statement on measures survives in every dimension. De Philippis and Rindler prove the following [@dephilippisrindler2016, Theorem 1.14]. Let $\mu$ be a positive Radon measure on $\mathbb{R}^n$ such that every Lipschitz function $f \colon \mathbb{R}^n \to \mathbb{R}$ is differentiable at $\mu$-almost every point. Then $\mu$ is absolutely continuous with respect to Lebesgue measure.
 
-There is no contradiction with the null set of Preiss. The set contains a point of differentiability of each function $f$, but one point has no weight. For a singular measure $\mu$ some function fails on a set of positive measure $\mu$.
-
-::: example ex:lipf-line-measure (Length on a line in the plane)
-Let $\mu$ be the length on the axis $\{x_2 = 0\}$ in $\mathbb{R}^2$. It is a Radon measure without a density. The function $f(x) = |x_2|$ has the constant $1$, and it is not differentiable at any point of the axis. The derivative along the axis exists at almost every point of it, for each Lipschitz function, by the theorem on the line. In Chapter 4 this is the reason for a derivative that looks only along the tangent of a set.
-:::
+For instance, let $\mu$ be the length on the axis $\{x_2 = 0\}$ in $\mathbb{R}^2$. The function $|x_2|$ has the constant $1$, and it is not differentiable at any point of the axis. In Chapter 4 we use a derivative that looks only along the tangent of a set.
 
 ::: check chk:lipf-null-sets
 1. Why does the proof use $\frac14$ in @eq:lipf-null-chain? Would $\frac12$ be enough?

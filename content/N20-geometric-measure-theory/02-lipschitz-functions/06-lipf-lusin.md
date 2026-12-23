@@ -35,12 +35,8 @@ Let $D$ be the set of the points where $f$ is differentiable. By @thm:lipf-radem
 $$ \eta_j(x) = \sup \Big\{ \frac{|f(x + v) - f(x) - Df(x) v|}{|v|} : 0 < |v| \le \tfrac1j \Big\} . $$ {#eq:lipf-lusin-remainder}
 The quotient is continuous in $v$, so vectors $v$ with rational coordinates give the same supremum. Hence $\eta_j$ is a Borel function. By the definition of the derivative $\eta_j \to 0$ on $D$.
 
-*A compact set in each shell.* Let $A_i = \{x \in D : i - 1 \le |x| < i\}$ for $i \ge 1$. These sets are disjoint and bounded, and their union is $D$. By Egorov's theorem (@thm:mfn-egorov) there is a measurable set $A_i' \subseteq A_i$ with $|A_i \setminus A_i'| < 2^{-i-1} \varepsilon$ on which $\eta_j \to 0$ uniformly. We may take a Borel set, since we can leave out a null set. By @lem:lipf-lusin-measure there is a compact set $K_i \subseteq A_i'$ with $|A_i' \setminus K_i| < 2^{-i-1} \varepsilon$ on which $Df$ is continuous. Let
-$$ F = \bigcup_{i=1}^{\infty} K_i , \qquad |\mathbb{R}^n \setminus F| \le \sum_{i=1}^{\infty} |A_i \setminus K_i| < \sum_{i=1}^{\infty} 2^{-i} \varepsilon = \varepsilon . $$
-
-*The condition of Whitney.* A bounded set meets only finitely many of the sets $K_i$. So $F$ is closed, and it is not empty, because its complement has finite measure. The sets $K_i$ are disjoint and compact. So each point of $K_i$ has a neighborhood that meets no other $K_l$, and $Df$ is continuous on $F$. A compact set $K \subseteq F$ meets only finitely many $K_i$, so $\eta_j \to 0$ uniformly on $K$. For $a, b \in K$ with $0 < |b - a| \le \frac1j$
-$$ \frac{|f(b) - f(a) - Df(a)(b - a)|}{|b - a|} \le \eta_j(a) . $$
-So $\rho_K(t) \to 0$ for $t \to 0$ in each coordinate, with $L = Df$. By @thm:lipf-whitney there is a map $g$ of class $C^1$ with $g = f$ and $Dg = Df$ on $F$. The bad set lies in $\mathbb{R}^n \setminus F$.
+*A compact set in each shell.* Let $A_i = \{x \in D : i - 1 \le |x| < i\}$ for $i \ge 1$. These sets are disjoint and bounded, and their union is $D$. By Egorov's theorem (@thm:mfn-egorov) there is a measurable set $A_i' \subseteq A_i$ with $|A_i \setminus A_i'| < 2^{-i-1} \varepsilon$ on which $\eta_j \to 0$ uniformly. We may take a Borel set, since we can leave out a null set. By @lem:lipf-lusin-measure there is a compact set $K_i \subseteq A_i'$ with $|A_i' \setminus K_i| < 2^{-i-1} \varepsilon$ on which $Df$ is continuous. Let $F$ be the union of all $K_i$. Then $|\mathbb{R}^n \setminus F| \le \sum_i |A_i \setminus K_i| < \sum_i 2^{-i} \varepsilon = \varepsilon$.
+*The condition of Whitney.* A bounded set meets only finitely many of the sets $K_i$. So $F$ is closed, and it is not empty, because its complement has finite measure. The sets $K_i$ are disjoint and compact. So each point of $K_i$ has a neighborhood that meets no other $K_l$, and $Df$ is continuous on $F$. A compact set $K \subseteq F$ meets only finitely many $K_i$, so $\eta_j \to 0$ uniformly on $K$. For $a, b \in K$ with $0 < |b - a| \le \frac1j$ we have $\frac{|f(b) - f(a) - Df(a)(b - a)|}{|b - a|} \le \eta_j(a)$. So $\rho_K(t) \to 0$ for $t \to 0$ in each coordinate, with $L = Df$. By @thm:lipf-whitney there is a map $g$ of class $C^1$ with $g = f$ and $Dg = Df$ on $F$. The bad set lies in $\mathbb{R}^n \setminus F$.
 :::
 
 The proof works for every continuous map that is differentiable at almost every point. By @thm:lipf-stepanov it is enough that the difference quotients of a continuous map are bounded near almost every point. By @thm:lipf-stepanov it is enough that $f$ is continuous and that its difference quotients are bounded near almost every point.
@@ -56,8 +52,6 @@ A function $g$ of class $C^1$ cannot be equal to $f$ almost everywhere. Two cont
 ::: figure fig:lipf-lusin {fig=n20-lipf-lusin width=0.9}
 A Lipschitz function with five corners (thin) and a function of class $C^1$ (thick). They are equal outside the five marked intervals, where a parabola rounds the corner as in @ex:lipf-lusin.
 :::
-
-The theorem gives no bound for the second derivatives of $g$. The complement of $F$ has small measure, but it can be dense, as for the function of @ex:lipf-sum.
 
 ::: check chk:lipf-lusin
 1. Why does the proof use shells and not one compact set for all of $\mathbb{R}^n$?

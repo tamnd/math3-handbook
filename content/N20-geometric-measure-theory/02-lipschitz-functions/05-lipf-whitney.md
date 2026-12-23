@@ -63,9 +63,7 @@ On $Q^*$ we have $|\partial^\alpha \psi_Q| \le C s^{-|\alpha|}$, and $\frac1s \l
 
 ## The theorem
 
-For $a \in F$ let $L(a)$ be a vector in $\mathbb{R}^n$, the candidate for the gradient at $a$. Let
-$$ P_a(x) = f(a) + L(a) \cdot (x - a) , \qquad x \in \mathbb{R}^n . $$
-
+For $a \in F$ let $L(a)$ be a vector in $\mathbb{R}^n$, the candidate for the gradient at $a$. Let $P_a(x) = f(a) + L(a) \cdot (x - a)$ for $x \in \mathbb{R}^n$.
 ::: theorem thm:lipf-whitney (Whitney's theorem for C^1)
 Let $F \subseteq \mathbb{R}^n$ be closed and nonempty, and let $f \colon F \to \mathbb{R}$ and $L \colon F \to \mathbb{R}^n$ be continuous. For a compact set $K \subseteq F$ and $t > 0$ let
 $$ \rho_K(t) = \sup \Big\{ \frac{|f(b) - f(a) - L(a) \cdot (b - a)|}{|b - a|} : a, b \in K , \; 0 < |b - a| \le t \Big\} , $$ {#eq:lipf-whitney-condition}
@@ -75,17 +73,13 @@ with $\rho_K(t) = 0$ if there is no such pair. There is a function $g \in C^1(\m
 This is the **Whitney extension theorem** for one derivative. For maps into $\mathbb{R}^N$ apply it to each coordinate.
 
 ::: proof
-*The condition is necessary.* Let $g$ be as in the theorem, let $K \subseteq F$ be compact, and let $H$ be a closed ball that contains $K$. For $a, b \in K$
-$$ g(b) - g(a) - \nabla g(a) \cdot (b - a) = \int_0^1 \big( \nabla g(a + t(b - a)) - \nabla g(a) \big) \cdot (b - a) \, dt . $$
-Since $\nabla g$ is uniformly continuous on $H$, the integral is at most $|b - a|$ times a quantity that tends to $0$ with $|b - a|$.
+*The condition is necessary.* Let $g$ be as in the theorem, let $K \subseteq F$ be compact, and let $H$ be a closed ball that contains $K$. For $a, b \in K$ we have $g(b)For $a, b \in K$ $g(b) - g(a) - \nabla g(a) \cdot (b - a) = \int_0^1 \big( \nabla g(a + t(b - a)) - \nabla g(a) \big) \cdot (b - a) \, dt$. Since $\nabla g$ is uniformly continuous on $H$, the integral is at most $|b - a|$ times a quantity that tends to $0$ with $|b - a|$.
 
 *The construction.* If $F = \mathbb{R}^n$, the condition says that $f$ is differentiable with the continuous gradient $L$, and $g = f$. Otherwise let $U = \mathbb{R}^n \setminus F$, with the cubes $Q \in \mathcal{W}$, the points $p_Q \in F$ and the functions $\varphi_Q$ from above. Let $g = f$ on $F$ and
 $$ g(x) = \sum_{Q \in \mathcal{W}} \varphi_Q(x) \, P_{p_Q}(x) , \qquad x \in U . $$ {#eq:lipf-whitney-extension}
 Then $g$ is smooth on $U$. We must study $g$ near a point $a \in F$. Let $K = F \cap \overline{B}(a, 7)$. Let $\omega(t)$ be the larger of $\rho_K(t)$ and the supremum of $|L(b) - L(c)|$ over $b, c \in K$ with $|b - c| \le t$. The function $\omega$ is nondecreasing, and $\omega(t) \to 0$ for $t \to 0$, since $L$ is uniformly continuous on $K$.
 
-*Step 1: two nearby polynomials.* For $b, c \in K$ and $x \in \mathbb{R}^n$
-$$ P_b(x) - P_c(x) = \big( f(b) - f(c) - L(c) \cdot (b - c) \big) + \big( L(b) - L(c) \big) \cdot (x - b) , $$
-and therefore
+*Step 1: two nearby polynomials.* For $b, c \in K$ and $x \in \mathbb{R}^n$ we have $P_bFor $b, c \in K$ and $x \in \mathbb{R}^n$ $P_b(x) - P_c(x) = \big( f(b) - f(c) - L(c) \cdot (b - c) \big) + \big( L(b) - L(c) \big) \cdot (x - b)$, and therefore
 $$ |P_b(x) - P_c(x)| \le \omega(|b - c|) \, \big( |b - c| + |x - b| \big) . $$ {#eq:lipf-whitney-polynomials}
 
 *Step 2: $g$ is differentiable at $a$ with the gradient $L(a)$.* Let $x \in U$ with $|x - a| \le 1$, and let $\varphi_Q(x) \ne 0$. Then $x \in Q^*$, and $|x - p_Q| \le 6 \, d(x, F) \le 6|x - a|$. So $|p_Q - a| \le 7|x - a| \le 7$, and $p_Q \in K$. By @eq:lipf-whitney-polynomials with $b = p_Q$ and $c = a$
@@ -114,9 +108,7 @@ Let $x \ne y$ in $F$, and let $k$ be the first index at which their digits diffe
 $$ |f(x) - f(y)| \le \sum_{j \ge k} 2 \cdot 9^{-j} = \tfrac94 \cdot 9^{-k} \le \tfrac94 |x - y|^2 . $$ {#eq:lipf-cantor}
 So $\rho_F(t) \le \frac94 t$, and the condition of Whitney holds with the derivative $0$. There is a function $g \in C^1(\mathbb{R})$ with $g = f$ and $g' = 0$ on $F$.
 
-But $f$ is not constant on any part of $F$ with two points. If $x < y$, then the digit of $y$ at the index $k$ is $2$ and that of $x$ is $0$, and
-$$ f(y) - f(x) \ge 2 \cdot 9^{-k} - \sum_{j > k} 2 \cdot 9^{-j} = \tfrac74 \cdot 9^{-k} > 0 . $$
-So $g(0) = 0$ and $g(1) = \frac14$, although $g' = 0$ on $F$. At the two ends of a gap of length $3^{-k}$ the quotient $\frac{|f(x) - f(y)|}{|x - y|^2}$ is exactly $\frac74$.
+But $f$ is not constant on any part of $F$ with two points. If $x < y$, then the digit of $y$ at the index $k$ is $2$ and that of $x$ is $0$, and $f(y) - f(x) \ge 2 \cdot 9^{-k} - \sum_{j > k} 2 \cdot 9^{-j} = \tfrac74 \cdot 9^{-k} > 0$. So $g(0) = 0$ and $g(1) = \frac14$, although $g' = 0$ on $F$. At the two ends of a gap of length $3^{-k}$ the quotient $\frac{|f(x) - f(y)|}{|x - y|^2}$ is exactly $\frac74$.
 :::
 
 The remainder must be small for all pairs of points near each other. It is not enough to have $\frac{f(b) - f(a) - L(a) \cdot (b - a)}{|b - a|} \to 0$ for $b \to a$ at each fixed $a \in F$. @exr:lipf-sequence shows the difference on a sequence of points.

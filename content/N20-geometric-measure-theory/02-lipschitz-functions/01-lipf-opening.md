@@ -31,9 +31,7 @@ Let $q_1, q_2, \dots$ be the rational numbers of $[0, 1]$, each of them once, an
 $$ f(x) = \sum_{j=1}^{\infty} 2^{-j} |x - q_j| . $$ {#eq:lipf-sum}
 Each term has the constant $2^{-j}$, so $f$ has the constant $\sum_j 2^{-j} = 1$. For $x > 1$ the slope is $1$, so $\operatorname{Lip}(f) = 1$.
 
-The quotient $\frac{f(x+h) - f(x)}{h}$ is a sum of terms of size at most $2^{-j}$, so we can pass to the limit in each term (@thm:mct-dominated for the counting measure). If $x$ is not one of the $q_j$, then $f$ is differentiable at $x$, and
-$$ f'(x) = \sum_{j=1}^{\infty} 2^{-j} \operatorname{sign}(x - q_j) . $$
-At $x = q_k$ the term with the index $k$ has the slopes $2^{-k}$ on the right and $-2^{-k}$ on the left. So the two derivatives of $f$ from the sides differ by $2 \cdot 2^{-k}$, and $f$ has a corner at each rational number of $[0, 1]$. @fig:lipf-sum shows this.
+The quotient $\frac{f(x+h) - f(x)}{h}$ is a sum of terms of size at most $2^{-j}$, so we can pass to the limit in each term (@thm:mct-dominated for the counting measure). If $x$ is not one of the $q_j$, then $f$ is differentiable at $x$, and $f'(x) = \sum_{j=1}^{\infty} 2^{-j} \operatorname{sign}(x - q_j)$. At $x = q_k$ the term with the index $k$ has the slopes $2^{-k}$ on the right and $-2^{-k}$ on the left. So the two derivatives of $f$ from the sides differ by $2 \cdot 2^{-k}$, and $f$ has a corner at each rational number of $[0, 1]$. @fig:lipf-sum shows this.
 :::
 
 ::: figure fig:lipf-sum {fig=n20-lipf-sum width=0.95}

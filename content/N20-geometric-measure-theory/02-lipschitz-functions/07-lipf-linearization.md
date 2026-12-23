@@ -27,14 +27,9 @@ $$ \big( \tfrac1t + \delta \big) |Tv| \le |Df(x) v| \le (t - \delta) |Tv| \qquad
 $$ |f(y) - f(x) - Df(x)(y - x)| \le \delta \, |T(y - x)| \qquad \text{for all } y \text{ with } |y - x| < \tfrac1k . $$ {#eq:lipf-model-remainder}
 By continuity it is enough to ask both for vectors $v$ and points $y$ with rational coordinates. For fixed $v$ and $y$ each condition describes a Borel set. So $E(T, k)$ is a Borel set.
 
-*These sets cover $E$.* Let $x \in E$ and $M = Df(x)$, and let $S$ be the square root in @eq:lipf-square-root. For $T \in \mathcal{T}$
-$$ \big| |Mv| - |Tv| \big| = \big| |Sv| - |Tv| \big| \le |S - T| \, |T^{-1}| \, |Tv| . $$
-If $T$ tends to $S$, then $T^{-1}$ tends to $S^{-1}$, and the factor $|S - T| \, |T^{-1}|$ tends to $0$. So @eq:lipf-model-derivative holds for some $T \in \mathcal{T}$. Fix it. Since $|y - x| \le |T^{-1}| \, |T(y - x)|$, the definition of the derivative gives @eq:lipf-model-remainder for large $k$.
+*These sets cover $E$.* Let $x \in E$ and $M = Df(x)$, and let $S$ be the square root in @eq:lipf-square-root. For $T \in \mathcal{T}$ we have $\big| |Mv| - |Tv| \big| = \big| |Sv| - |Tv| \big| \le |S - T| \, |T^{-1}| \, |Tv|$. If $T$ tends to $S$, then $T^{-1}$ tends to $S^{-1}$, and the factor $|S - T| \, |T^{-1}|$ tends to $0$. So @eq:lipf-model-derivative holds for some $T \in \mathcal{T}$. Fix it. Since $|y - x| \le |T^{-1}| \, |T(y - x)|$, the definition of the derivative gives @eq:lipf-model-remainder for large $k$.
 
-*Pieces.* Divide $\mathbb{R}^m$ into countably many disjoint half-open cubes $W$ of a diameter less than $\frac1k$. Let $x, y \in E(T, k) \cap W$. Then @eq:lipf-model-remainder applies, and with @eq:lipf-model-derivative for $v = y - x$
-$$ |f(y) - f(x)| \le |Df(x)(y - x)| + \delta |T(y - x)| \le t \, |T(y - x)| , $$
-$$ |f(y) - f(x)| \ge |Df(x)(y - x)| - \delta |T(y - x)| \ge \tfrac1t \, |T(y - x)| . $$
-So the sets $E(T, k) \cap W$ have both properties. There are countably many of them, and they cover $E$. Number them as $E_1', E_2', \dots$ and let $E_i = E_i' \setminus (E_1' \cup \dots \cup E_{i-1}')$. Since $T_i$ is injective, @eq:lipf-linearization shows that $f$ is injective on $E_i$.
+*Pieces.* Divide $\mathbb{R}^m$ into countably many disjoint half-open cubes $W$ of a diameter less than $\frac1k$. Let $x, y \in E(T, k) \cap W$. Then @eq:lipf-model-remainder applies, and with @eq:lipf-model-derivative for $v = y - x$ we get $v = y - x$ $|f(y) - f(x)| \le |Df(x)(y - x)| + \delta |T(y - x)| \le t \, |T(y - x)|$, $|f(y) - f(x)| \ge |Df(x)(y - x)| - \delta |T(y - x)| \ge \tfrac1t \, |T(y - x)|$. So the sets $E(T, k) \cap W$ have both properties. There are countably many of them, and they cover $E$. Number them as $E_1', E_2', \dots$ and let $E_i = E_i' \setminus (E_1' \cup \dots \cup E_{i-1}')$. Since $T_i$ is injective, @eq:lipf-linearization shows that $f$ is injective on $E_i$.
 :::
 
 So the image $f(E_i)$ is a copy of the flat set $T_i(E_i) \subset \mathbb{R}^m$ with an error of at most the factor $t$ in each distance. The pieces are Borel sets of any shape. The set where $Df$ is not injective is left over. In Chapter 3 we show that its image has measure $0$ in dimension $m$.
