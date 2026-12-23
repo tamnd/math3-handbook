@@ -37,12 +37,12 @@ Its time mean tends to $\frac14 + \frac14$, and it returns to $1$ at every $t \i
 :::
 
 ::: figure fig:ston-wiener {fig=n12-ston-wiener width=0.95}
-(a) $|\langle x, e^{-itA} x \rangle|^2$ for the oscillator vector of @ex:ston-oscillator-returns and for the normalized Gaussian under $-d^2/dx^2$. (b) Their time means, which tend to $\frac12$ and $0$, and that of the mixed vector $\frac12(e_0 + e_1) \oplus 2^{-1/4} e^{-\pi x^2}$, which tends to $\frac18$.
+(a) $|\langle x, e^{-itA} x \rangle|^2$ for the oscillator vector of @ex:ston-oscillator-returns and for the normalized Gaussian under $-d^2/dx^2$. (b) Their time means, which tend to $\frac12$ and $0$, and that of the mixed vector $\frac12(e_0 + e_1) \oplus 2^{-1/4} e^{-\pi x^2}$ under $\bar H \oplus (-d^2/dx^2)$ on $L^2(\mathbb{R}) \oplus L^2(\mathbb{R})$, which tends to $\frac18$.
 :::
 
 ## The RAGE theorem
 
-For the usual Hamiltonians $\chi_R (1 + H)^{-1}$ is compact, with $\chi_R$ the indicator of the ball of radius $R$. The RAGE theorem then says that a state in $\mathcal{H}_c$ leaves every ball in the time mean, while one in $\mathcal{H}_{pp}$ stays in a compact set.
+For the usual Hamiltonians $\chi_R (1 + H)^{-1}$ is compact, with $\chi_R$ the indicator of the ball of radius $R$. The RAGE theorem, applied on $D(H)$ and extended by density, then says that a state in $\mathcal{H}_c$ leaves every ball in the time mean, while one in $\mathcal{H}_{pp}$ stays in a compact set.
 
 ::: theorem thm:ston-rage (The RAGE theorem)
 Let $A$ be self-adjoint and $K$ compact.
@@ -65,9 +65,9 @@ By @thm:ston-wiener each term has time mean tending to $0$. This is @eq:ston-rag
 For $H = -d^2/dx^2$, $\chi_R (1 + H)^{-1}$ has the kernel $\frac12 \chi_R(x) e^{-|x - y|}$, whose square has integral $\frac R2$, so it is compact (@prop:cst-hs-compact).
 
 ::: example ex:ston-sech-well (A well with one bound state)
-Let $H_V = -\frac{d^2}{dx^2} - 2 \operatorname{sech}^2 x$ on $L^2(\mathbb{R})$. The potential is bounded and real, so $H_V$ is self-adjoint on $H^2(\mathbb{R})$ by @prop:sadj-sum-product. Since $\operatorname{sech}'' = \operatorname{sech} - 2 \operatorname{sech}^3$, the function $\psi = \operatorname{sech}(x)/\sqrt2$, of norm $1$, satisfies $H_V \psi = -\psi$. We take as known, from the scattering theory of Chapter 12, that $\mathcal{H}_{pp}$ is spanned by $\psi$ and that $\mathcal{H}_c = \mathcal{H}_{ac}$.
+Let $H_V = H + V$ on $L^2(\mathbb{R})$, with $H = -\frac{d^2}{dx^2}$ and $V = -2 \operatorname{sech}^2 x$. The potential is bounded and real, so $H_V$ is self-adjoint on $H^2(\mathbb{R})$: by part 3 of @prop:sadj-sum-product, $(H + V)^* = H^* + V = H + V$. Since $\operatorname{sech}'' = \operatorname{sech} - 2 \operatorname{sech}^3$, the function $\psi = \operatorname{sech}(x)/\sqrt2$, of norm $1$, satisfies $H_V \psi = -\psi$. We take as known, from the scattering theory of Chapter 12, that $\mathcal{H}_{pp}$ is spanned by $\psi$ and that $\mathcal{H}_c = \mathcal{H}_{ac}$.
 
-The orbit $e^{it} \psi$ keeps the mass $\tanh R$ in $[-R, R]$. For $x \in \mathcal{H}_c$ the mass $\lVert \chi_R e^{-itH_V} x \rVert^2$ tends to $0$ in the time mean: $\chi_R (H_V + 3)^{-1} = \chi_R (H + 3)^{-1} (I - V (H_V + 3)^{-1})$ is compact as above, and for $x \in D(H_V) \cap \mathcal{H}_c$, a dense set, $\chi_R e^{-itH_V} x = \chi_R (H_V + 3)^{-1} e^{-itH_V} (H_V + 3) x$, so @thm:ston-rage applies. @fig:ston-rage shows both kinds of state.
+The orbit $e^{it} \psi$ keeps the mass $\tanh R$ in $[-R, R]$. For $x \in \mathcal{H}_c$ the mass $\lVert \chi_R e^{-itH_V} x \rVert^2$ tends to $0$ in the time mean: $\chi_R (H_V + 3)^{-1} = \chi_R (H + 3)^{-1} (I - V (H_V + 3)^{-1})$ is compact as above, and for $x \in D(H_V) \cap \mathcal{H}_c$, a dense set, $\chi_R e^{-itH_V} x = \chi_R (H_V + 3)^{-1} e^{-itH_V} (H_V + 3) x$, so @thm:ston-rage applies. Since $\lVert \chi_R e^{-itH_V} (x - x') \rVert \le \lVert x - x' \rVert$, uniform approximation passes the limit to every $x \in \mathcal{H}_c$. @fig:ston-rage shows both kinds of state.
 :::
 
 ::: figure fig:ston-rage {fig=n12-ston-rage width=0.95}

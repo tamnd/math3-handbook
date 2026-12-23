@@ -2,7 +2,7 @@
 title: The Trotter product formula
 ---
 
-The Hamiltonian $H = -\Delta + V$ is a sum of two operators whose groups are easy: $e^{-it(-\Delta)}$ is a Fourier multiplier and $e^{-itV}$ is multiplication by a function. The group of the sum is the limit of products over short times.
+The Hamiltonian $H = -\Delta + V$ is a sum of two operators whose groups are explicit: $e^{-it(-\Delta)}$ is a Fourier multiplier and $e^{-itV}$ is multiplication by a function. The group of the sum is the limit of products over short times.
 
 ::: theorem thm:ston-trotter (The Trotter product formula)
 Let $A$ and $B$ be self-adjoint, and suppose that $C = A + B$ is self-adjoint on $D(A) \cap D(B)$. Then for every $x \in \mathcal{H}$ and real $t$,
@@ -34,7 +34,7 @@ so the $n$ steps of this Lie splitting make a total error of at most about $\fra
 (a) The errors of the Lie and Strang splittings for the Pauli matrices $A = \sigma_x$, $B = \sigma_z$ at $t = 1$, on logarithmic axes, with $0.70/n$ and $0.27/n^2$ (dashed). (b) The ratios of the error at $n$ to that at $2n$, which tend to $2$ and $4$.
 :::
 
-The hypothesis on $A + B$ holds when $B$ is bounded (@prop:sadj-sum-product) and, by the Kato-Rellich theorem of Chapter 7, when $B$ is small relative to $A$. Kato proved a version for semigroups: for $A, B \ge 0$ with a densely defined form sum $A \dotplus B$ (Chapter 6), $(e^{-tA/n} e^{-tB/n})^n \to e^{-t(A \dotplus B)}$ strongly. With $A = -\Delta$ and $B = V$ it leads to the Feynman-Kac formula of the P shelf.
+The hypothesis on $A + B$ holds when $B$ is bounded, since then $(A + B)^* = A^* + B = A + B$ by part 3 of @prop:sadj-sum-product, and, by the Kato-Rellich theorem of Chapter 7, when $B$ is small relative to $A$. Kato proved a version for semigroups: for $A, B \ge 0$ with a densely defined form sum $A \dotplus B$ (Chapter 6), $(e^{-tA/n} e^{-tB/n})^n \to e^{-t(A \dotplus B)}$ strongly. With $A = -\Delta$ and $B = V$ it leads to the Feynman-Kac formula of the P shelf.
 
 ::: check chk:ston-trotter
 1. Let $A$ and $B$ be diagonal $2 \times 2$ matrices. Check that $(e^{itA/n} e^{itB/n})^n = e^{it(A + B)}$ for every $n$.
