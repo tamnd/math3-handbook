@@ -30,4 +30,5 @@ def count(c):
         for p, q in zip(PRIMES, pts, strict=True):
             c.point(q, r=2.6, color=col, hollow=hollow)
             up = (data[p] > (ALLOWED if data is FORCED else FORCED)[p])
-            c.label((p, q[1] + (0.3 if up else -0.3)), str(data[p]), pos="center", size="footnotesize", color=col)
+            c.label((p, q[1] + (0.3 if up else -0.3)), str(data[p]), pos="center", size="footnotesize", color=col,
+                    halo=True)

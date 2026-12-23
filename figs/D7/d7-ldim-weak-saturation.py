@@ -50,7 +50,7 @@ def weak(a, b):
     for i, j in START:
         a.segment(at[i], at[j], color="accent", width=1.3)
         b.segment(at[i], at[j], color="light", width=0.8)
-    where = {(1, 4): 0.36, (2, 5): 0.36, (3, 6): 0.36, (1, 5): 0.5, (2, 6): 0.5, (1, 6): 0.5}
+    where = {(1, 4): 0.36, (2, 5): 0.36, (3, 6): 0.36, (1, 5): 0.8, (2, 6): 0.2, (1, 6): 0.5}
     for i, j in STEPS:
         b.segment(at[i], at[j], color="accent", width=1.3)
     for k, e in enumerate(STEPS):

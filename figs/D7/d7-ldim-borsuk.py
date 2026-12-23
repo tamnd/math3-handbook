@@ -46,6 +46,11 @@ ALT = ("Left: a regular hexagon cut into three equal parts by segments from the 
        "opposite point.")
 
 
+def big(u):
+    """The hexagon is drawn 1.7 times larger than the unit of the circles."""
+    return (1.7 * u[0], 1.7 * u[1])
+
+
 def at(t, r=1.0):
     return (r * cos(t), r * sin(t))
 
@@ -53,8 +58,8 @@ def at(t, r=1.0):
 @figure("d7-ldim-borsuk", size=(FULL, 1.9), panels=3, aspect="equal", alt=ALT)
 def borsuk(a, b, c):
     for q, k in zip(PARTS, ("accent!30", "accent!12", "white"), strict=True):
-        a.polygon(q, fill=k, color="ink", width=0.9)
-    a.segment(middle(0), middle(2), color="accent", width=1.2, dash="dashed")
+        a.polygon([big(u) for u in q], fill=k, color="ink", width=0.9)
+    a.segment(big(middle(0)), big(middle(2)), color="accent", width=1.2, dash="dashed")
     a.point((0, 0), r=1.8, color="ink")
     b.circle((0, 0), 1.0, color="muted", width=0.6)
     for t, name, col in ((T, "x", "accent"), (T + pi, "-x", "accent"), (T + pi / 2, "y", "ink")):

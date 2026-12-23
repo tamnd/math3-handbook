@@ -90,7 +90,7 @@ For $p = 11$ the bound 549 is smaller than 946, so this case proves nothing. For
 :::
 
 ::: figure fig:ldim-borsuk-count {fig=d7-ldim-borsuk-count width=1}
-The number $m(p)$ of parts that the proof forces, and the number $d + 1 = \binom{4p}{2}$ of parts that Borsuk's problem allows, for the primes $p = 7, 11, 13, 17$. The vertical scale is logarithmic. The forced number passes the allowed number between $p = 11$ and $p = 13$.
+The number $m(p)$ of parts that the proof forces (solid line), and the number $d + 1 = \binom{4p}{2}$ of parts that Borsuk's problem allows (dashed line), for the primes $p = 7, 11, 13, 17$. The vertical scale is logarithmic. The forced number passes the allowed number between $p = 11$ and $p = 13$.
 :::
 
 The set $X$ lies even in a smaller space. For each $i$ the equation $\sum_{j \ne i} x_i x_j = x_i (0 - x_i) = -1$ holds. For $p = 13$ these are 52 independent equations for 1326 entries, so the affine dimension is at most 1274, and the theorem is true for all $d \ge 1274$. Better vectors give much smaller dimensions. The refereed results reach dimension 64 [@jenrich2014]. The notes tell more about this.
