@@ -66,7 +66,7 @@ def rect(x0, x1, y0, y1):
     return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
 
 
-def matrix(c, m, rows, cols, r=0.92):
+def matrix(c, m, rows, cols, r=1.0):
     """The ones of the matrix m as small squares, the first row on top. The view must be 0..len(cols), 0..len(rows)."""
     h = len(rows)
     for i, u in enumerate(rows):
@@ -83,4 +83,23 @@ def matrix(c, m, rows, cols, r=0.92):
 
 
 def frame(c, x0, x1, y0, y1, color="ink", width=None):
-    c.path(rect(x0, x1, y0, y1), color=color, width=width or style.HAIR, closed=True)
+    c.path(rect(x0, x1, y0, y1), color=color, width=width or style.VECTOR, closed=True)
+
+
+def letters(canvases, x, y):
+    """The letters (a), (b), ... of the panels, below each picture."""
+    for c, t in zip(canvases, "abcd"):
+        c.text((x, y), f"({t})", size="footnotesize")
+
+
+def pair(p, seed):
+    """A random pair (A, B) as a matrix: the cell (u, v) is 1 with the probability p(u, v), 32 rows and 32 columns."""
+    r = Rand(seed)
+    return [[int(r.float() < p(u, v)) for v in range(32)] for u in range(32)]
+
+
+def two_way(m, xs, ys):
+    """The four densities of the pair m after a cut of the rows by xs and of the columns by ys."""
+    xc = [u for u in range(len(m)) if u not in xs]
+    yc = [v for v in range(len(m[0])) if v not in ys]
+    return [[density(m, a, b) for b in (ys, yc)] for a in (xs, xc)]
