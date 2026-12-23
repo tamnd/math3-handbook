@@ -68,7 +68,7 @@ For $\mathbb{Q}_3(\zeta_9)$ we have $\lvert G^v \rvert = 6$ for $-1 < v \leq 0$ 
 The integral for $\mathbb{Q}_3(\zeta_9)$ and for $\mathbb{Q}_2(\zeta_8)$. The height of a step is $1 - \frac1{\lvert G^v \rvert}$. It is always smaller than $1$. So the area is at most the largest upper break plus $1$.
 :::
 
-The integrand has values below $1$. If $v_{\max}$ is the largest upper break, then $v_K(\mathfrak{D}_{L/K}) < v_{\max} + 1$ for a ramified extension. In the other direction the integrand is at least $\frac12$ up to $v_{\max}$, so $v_K(\mathfrak{D}_{L/K}) \geq \frac{v_{\max} + 1}2$. The upper break and the different therefore measure nearly the same thing, and both do not depend much on the degree of $L/K$.
+The integrand has values below $1$. If $v_{\max}$ is the largest upper break, then $v_K(\mathfrak{D}_{L/K}) < v_{\max} + 1$ for a ramified extension. In the other direction the integrand is at least $\frac12$ up to $v_{\max}$, so $v_K(\mathfrak{D}_{L/K}) \geq \frac{v_{\max} + 1}2$. The upper break and the different therefore measure nearly the same thing, and neither depends much on the degree of $L/K$.
 
 ::: check chk:ldif-hilbert
 1. Compute $d(L/K)$ for $L = \mathbb{Q}_2(\sqrt5, \sqrt3)$ from the orders $4, 2, 2, 1$ of $G_{-1}, G_0, G_1, G_2$. Check it with the tower.

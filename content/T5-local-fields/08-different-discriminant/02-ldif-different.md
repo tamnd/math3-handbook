@@ -52,7 +52,7 @@ For $L = \mathbb{Q}_2(\sqrt3)$ we have $d = 2$. The traces of $\mathcal{O}_L$ an
 :::
 
 ::: pitfall pit:ldif-inseparable (Inseparable extensions have no different)
-For $L/K$ separable is necessary. Let $K = \mathbb{F}_p((t))$ and $L = K(\sqrt[p]t)$. The trace of each element of $L$ is $0$, so the set in @eq:ldif-dual is all of $L$. It is not a fractional ideal.
+The hypothesis that $L/K$ is separable is necessary. Let $K = \mathbb{F}_p((t))$ and $L = K(\sqrt[p]t)$. The trace of each element of $L$ is $0$, so the set in @eq:ldif-dual is all of $L$. It is not a fractional ideal.
 
 The condition is about $L/K$ and not about $\ell/k$. An extension of fields of characteristic $0$ is always separable. It has a different also if $\ell/k$ is not separable. But then some formulas of the next sections fail.
 :::

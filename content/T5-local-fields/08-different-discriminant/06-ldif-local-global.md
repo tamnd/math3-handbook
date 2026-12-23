@@ -36,6 +36,8 @@ Here $\operatorname{Res}(h_i, h_j)$ is the [[resultant]] of the two polynomials.
 The first formula is the theorem, because the $L_j$ are the completions of $E$ over $p$ (@thm:lext-tensor). For the second write $\operatorname{disc}h$ as the product of all $(\alpha - \beta)^2$ over the pairs of roots of $h(x)$. The pairs inside one factor $h_j(x)$ give $\operatorname{disc}h_j$. The pairs with one root in $h_i(x)$ and one in $h_j(x)$ give $\operatorname{Res}(h_i, h_j)^2$.
 :::
 
+By @thm:nrmd-index $\operatorname{disc}h$ is $d_E$ times the square of a whole number. So $v_p(\operatorname{disc}h) - v_p(d_E)$ is even and not negative.
+
 So a prime can divide $\operatorname{disc}h$ too often for two reasons. The ring $\mathbb{Z}_p[x]/(h_j)$ of one factor can be too small, or roots of different factors can be near to each other.
 
 ::: example ex:ldif-cube-root-ten (All primes of $\mathbb{Q}(\sqrt[3]{10})$)
@@ -49,7 +51,7 @@ The places of $E = \mathbb{Q}(\sqrt[3]{10})$ over $2$, $3$, $5$ and $7$. Each bo
 ::: example ex:ldif-dedekind (Dedekind's cubic field)
 Chapter 3 began with $P(x) = x^3 + x^2 - 2x + 8$, with the discriminant $-2012 = -4 \cdot 503$. Is the factor $4$ a part of $d_E$ for the field $E$ of a root? Over $\mathbb{Q}_2$ the polynomial has three roots, with the valuations $0$, $1$ and $2$. So all completions over $2$ are $\mathbb{Q}_2$, and the exponent of $2$ in $d_E$ is $0$. The factor $4$ comes from the two even roots. Their difference has the valuation $1$, and its square is $4$ times a unit.
 
-The prime $503$ divides $\operatorname{disc}P$ once. The two sides of @eq:ldif-factors differ by an even number, so $503$ divides $d_E$ once. Hence $\lvert d_E \rvert = 503$. In T2 this needed the integral basis of Dedekind.
+The prime $503$ divides $\operatorname{disc}P$ once. The exponents of $503$ in $\operatorname{disc}P$ and in $d_E$ differ by an even number, so $503$ divides $d_E$ once. Hence $\lvert d_E \rvert = 503$. In T2 this needed the integral basis of Dedekind.
 :::
 
 ::: example ex:ldif-sextic (The splitting field of $x^3 - 2$)

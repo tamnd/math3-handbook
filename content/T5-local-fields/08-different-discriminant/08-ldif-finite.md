@@ -25,10 +25,10 @@ Without a bound for the degree the number of fields can be infinite. The fields 
 We make the theorem explicit for $S = \{2, 3\}$. The quadratic fields that are unramified outside $S$ are $\mathbb{Q}(\sqrt c)$ with $c = -1, \pm2, \pm3, \pm6$. Their discriminants are
 $$ -3 , \quad -4 , \quad \pm8 , \quad 12 , \quad \pm24 . $$
 
-For cubic fields the bound in @eq:ldif-finite is $2^5 \cdot 3^5$. We can do better. Over $2$ either $e = 3$ with $d = 2$, or there is a place with $e = 2$ and $f = 1$, and then $d \leq 3$. So the exponent of $2$ is at most $3$. For $3$ the bound $5$ is reached by $\mathbb{Q}_3(\sqrt[3]3)$. So $\lvert d_E \rvert \leq 2^3 \cdot 3^5 = 1944$.
+For cubic fields the bound in @eq:ldif-finite is $2^5 \cdot 3^5$. We can do better. If $2$ is ramified, then either $e = 3$ with $d = 2$, or there is a place with $e = 2$ and $f = 1$, and then $d \leq 3$. So the exponent of $2$ is at most $3$. For $3$ the bound $5$ is reached by $\mathbb{Q}_3(\sqrt[3]3)$. So $\lvert d_E \rvert \leq 2^3 \cdot 3^5 = 1944$.
 
 ::: example ex:ldif-two-three (The nine cubic fields)
-A theorem of Hunter says that a cubic field $E$ has an integer $\alpha$ of trace $0$ or $1$ that generates $E$, with a bound for the sum of the squares of the absolute values of its conjugates that depends only on $d_E$ [@cohen1993, Theorem 6.4.2]. For $\lvert d_E \rvert \leq 1944$ the sum is less than $30$. So the minimal polynomial of $\alpha$ is one of finitely many. A computer finds $d_E$ for all of them with @alg:ldif-discriminant. Up to isomorphism there are nine cubic fields that are unramified outside $\{2, 3\}$.
+A theorem of Hunter gives an integer $\alpha$ of $E$ with $\alpha \notin \mathbb{Z}$ and the trace $0$ or $1$ [@cohen1993, Theorem 6.4.2]. The sum of the squares of the absolute values of its conjugates is at most $\frac13 + \frac2{\sqrt3}\sqrt{\frac{\lvert d_E \rvert}3}$. Since the degree is $3$, $\alpha$ generates $E$. For $\lvert d_E \rvert \leq 1944$ the sum is less than $30$. So the minimal polynomial of $\alpha$ is one of finitely many. A computer finds $d_E$ for all of them with @alg:ldif-discriminant. Up to isomorphism there are nine cubic fields that are unramified outside $\{2, 3\}$.
 
 | $d_E$ | polynomial | $d_E$ | polynomial | $d_E$ | polynomial |
 | --- | --- | --- | --- | --- | --- |
@@ -40,12 +40,12 @@ The exponent of $3$ is $3$, $4$ or $5$ for all of them. So $3$ is totally ramifi
 :::
 
 ::: figure fig:ldif-finite {fig=t5-ldif-finite width=0.95}
-The $7$ quadratic and the $9$ cubic fields that are unramified outside $2$ and $3$, on a line by $\log\lvert d_E \rvert$. Fields with a positive discriminant are above the line, and the others are below it. The mark at the right end of a row is the bound of @thm:ldif-finite, $24$ for degree $2$ and $7776$ for degree $3$.
+The $7$ quadratic and the $9$ cubic fields that are unramified outside $2$ and $3$, on a line by $\log\lvert d_E \rvert$. Fields with a positive discriminant are above the line, and the others are below it. The thick mark on each row is the bound of @thm:ldif-finite, $24$ for degree $2$ and $7776$ for degree $3$.
 :::
 
 ## Computing a discriminant prime by prime
 
-For a cubic field the local method is short enough for a program. Let $h(x)$ be a monic irreducible polynomial of degree $3$ with whole coefficients and the discriminant $D$. By @eq:ldif-factors the exponents of $p$ in $D$ and in $d_E$ differ by an even number. So only the primes with $p^2 \mid D$ are interesting.
+For a cubic field the local method is short enough for a program. Let $h(x)$ be a monic irreducible polynomial of degree $3$ with whole coefficients and the discriminant $D$. By @thm:nrmd-index the exponents of $p$ in $D$ and in $d_E$ differ by an even number. So only the primes with $p^2 \mid D$ are interesting.
 
 If $h(x)$ has a root $c$ in $\mathbb{Z}_p$, then $h(x) = (x - c)q(x)$ and $D = \operatorname{disc}(q) \cdot q(c)^2$. So the quadratic factor $q(x)$ belongs to the algebra of $\sqrt D$, and the exponent depends only on the class of $D$ modulo squares.
 

@@ -67,7 +67,7 @@ Check @ex:ldif-sextic.
 :::
 
 ::: exercise exr:ldif-noether {level=3}
-Let $L/K$ be a totally ramified cyclic extension of degree $e$ with the group $G$ and with a separable residue extension.
+Let $L/K$ be a totally ramified cyclic extension of degree $e$ with the group $G$.
 
 1. Let $L/K$ be tame, and let $K$ contain a root of unity of order $e$. Find a $y \in \mathcal{O}_L$ whose conjugates $\sigma(y)$, $\sigma \in G$, are a basis of $\mathcal{O}_L$ over $\mathcal{O}_K$. Hint: use a uniformizer with $\Pi^e \in K$, and add its powers.
 2. Suppose that such a $y$ exists. Show that $L/K$ is tame.

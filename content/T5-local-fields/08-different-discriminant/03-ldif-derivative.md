@@ -37,7 +37,7 @@ The distances from $\zeta$ to its conjugates, for $\zeta$ of order $9$ over $\ma
 :::
 
 ::: example ex:ldif-seven-quadratic (The quadratic extensions of $\mathbb{Q}_2$)
-The generators and their polynomials are in the table of @sec:lunr-opening. For $x^2 - x - 1$ the derivative at the root $\omega$ is $2\omega - 1 = \sqrt5$, a unit. So $\mathbb{Q}_2(\sqrt5)$ has the exponent $0$. For $d = 3$ and $d = 7$ the derivative is $2\sqrt d$, with the valuation $2$. For $d = 2, 6, 10, 14$ it is also $2\sqrt d$, but now $\sqrt d$ is a uniformizer, and the valuation is $3$. So the seven fields have the exponents
+The generators and their polynomials are in the table of @sec:lunr-opening. For $x^2 - x - 1$ the derivative at the root $\omega$ is $2\omega - 1 = \sqrt5$, a unit. So $\mathbb{Q}_2(\sqrt5)$ has the exponent $0$. For $c = 3$ and $c = 7$ the derivative of $x^2 - c$ is $2\sqrt c$, with the valuation $2$. For $c = 2, 6, 10, 14$ it is also $2\sqrt c$, but now $\sqrt c$ is a uniformizer, and the valuation is $3$. So the seven fields have the exponents
 $$ 0, \quad 2, 2, \quad 3, 3, 3, 3 . $$
 In all cases $f \cdot d$ is the exponent of the discriminant of the polynomial.
 

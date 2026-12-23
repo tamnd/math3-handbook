@@ -22,7 +22,7 @@ By @thm:lunr-cyclotomic the numbers $c\zeta^j$ are conjugate over $\mathbb{Q}_p$
 
 *The case $p \nmid m$ and $m^{p - 1} \not\equiv 1 \pmod{p^2}$.* We consider
 $$ h(x + m) = x^p + \sum_{i = 1}^{p - 1} \binom pi m^{p - i}x^i + m^p - m . $$ {#eq:ldif-pure-shift}
-The constant term $m(m^{p - 1} - 1)$ is divisible by $p$ and not by $p^2$. The other coefficients except the first are divisible by $p$. So this is an Eisenstein polynomial. The coefficient of $x$ is $pm^{p - 1}$, with the valuation $1$. In @eq:ldif-eisenstein the term with $i = 1$ is $p$, and all others are larger. Hence $d = p$.
+The constant term $m(m^{p - 1} - 1)$ is divisible by $p$ and not by $p^2$. All other coefficients except that of $x^p$ are divisible by $p$. So this is an Eisenstein polynomial. The coefficient of $x$ is $pm^{p - 1}$, with the valuation $1$. In @eq:ldif-eisenstein the term with $i = 1$ is $p$, and all others are larger. Hence $d = p$.
 
 *Other primes.* The discriminant of $x^p - m$ is $\pm p^pm^{p - 1}$. So a prime that does not divide $pm$ is unramified.
 
@@ -32,7 +32,7 @@ The constant term $m(m^{p - 1} - 1)$ is divisible by $p$ and not by $p^2$. The o
 For $p = 3$ the theorem is @prop:nrmd-pure-cubic. There the case $s = 1$ is the case $m \equiv \pm1 \pmod 9$, and this is the condition $m^2 \equiv 1 \pmod 9$.
 
 ::: figure fig:ldif-pure {fig=t5-ldif-pure width=0.95}
-The exponent of $3$ in the discriminant of $\mathbb{Q}(\sqrt[3]m)$ for the cube-free $m$ from $2$ to $60$. It is $5$ if $3$ divides $m$, it is $1$ for $m \equiv \pm1 \pmod 9$, and it is $3$ for all other $m$. The pattern has the period $9$, except for the gaps at the multiples of $8$ and of $27$.
+The exponent of $3$ in the discriminant of $\mathbb{Q}(\sqrt[3]m)$ for the cube-free $m$ from $2$ to $60$. It is $5$ if $3$ divides $m$, it is $1$ for $m \equiv \pm1 \pmod 9$, and it is $3$ for all other $m$. The hollow points are those with the exponent $1$. The pattern has the period $9$, except for the gaps at the multiples of $8$ and of $27$.
 :::
 
 ::: example ex:ldif-fifth-root-seven (The field $\mathbb{Q}(\sqrt[5]7)$)

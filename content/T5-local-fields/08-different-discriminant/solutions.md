@@ -31,12 +31,12 @@ title: Solutions
 ::: answer chk:ldif-exponent
 1. The smallest terms are $4$ for $i = 1$, then $4 + 2 = 6$ for $i = 3$, and $8 + 3 = 11$ for $i = 4$. So $d$ is $4$, $6$ and $11$.
 2. The terms for $i = 1, 2, 4, 5$ are $6v(a_i) + i - 1$, the term for $i = 3$ is at least $12 + 2$, and the term for $i = 6$ is $6 + 5 = 11$. So the exponents are $6$, $7$, $9$, $10$ and $11$.
-3. By @thm:ldif-exponent $d$ is $2$ or $3$, since $v_L(2) = 2$. The exponent of the discriminant is $f \cdot d$. So the powers are $2^6$ and $2^9$.
+3. By @thm:ldif-exponent $d$ is $2$ or $3$, since $v_L(2) = 2$. The exponent of the discriminant is $f \cdot d$. So the powers are $2^6$ and $2^9$. Both occur, for $\sqrt3$ and $\sqrt2$ adjoined to the unramified extension of degree $3$.
 :::
 
 ::: answer chk:ldif-local-global
 1. Over $2$ there is one place with $e = 2$, $f = 2$ and $d = 2$, by @chk:ldif-hilbert with $\sqrt{-1}$ for $\sqrt3$. It gives $2^4$. Over $5$ the number $-1$ is a square, so there are two places with the completion $\mathbb{Q}_5(\sqrt5)$, each with $f = 1$ and $d = 1$. They give $5^2$. The field has two pairs of complex embeddings, so the discriminant is $2^4 \cdot 5^2 = 400$.
-2. We have $-104 = -2^3 \cdot 13$. The exponents in $d_E$ are odd too, by @eq:ldif-factors. So $13$ occurs once. The exponent of $2$ is $1$ or $3$. Then $2$ is ramified, and not with $e = 3$, because this gives the exponent $2$. So there is a place with $e = 2$. It is wild, and $d \geq 2$. So the exponent is $3$, and $d_E = -104$.
+2. We have $-104 = -2^3 \cdot 13$. The exponents in $d_E$ are odd too, by @thm:nrmd-index. So $13$ occurs once. The exponent of $2$ is $1$ or $3$. Then $2$ is ramified, and not with $e = 3$, because this gives the exponent $2$. So there is a place with $e = 2$. It is wild, and $d \geq 2$. So the exponent is $3$, and $d_E = -104$.
 3. By Hensel's lemma $h = (x - c)q(x)$ over $\mathbb{Z}_p$, where $q(x) \equiv (x - 1)^2$, and $\operatorname{Res}(x - c, q)$ is a unit. So $v_p(\operatorname{disc}q) = 1$. Hence $q(x)$ belongs to a ramified quadratic extension. There is one place with $e = 2$ and one with $e = f = 1$.
 :::
 
@@ -79,7 +79,7 @@ Let $h(x) = x^3 - 12$. Over $\mathbb{Q}_2$ the polygon has one side of slope $-\
 ::: solution exr:ldif-quadratic-eisenstein
 The term with $i = 1$ is $2v_2(a) $, and the one with $i = 2$ is $v_L(2) + 1 = 3$. So $d = \min(2v_2(a), 3)$. This is $2$ for $v_2(a) = 1$ and $3$ for $v_2(a) \geq 2$, also for $a = 0$.
 
-The four fields $\mathbb{Q}_2(\sqrt d)$ with even $d$ have the polynomials $x^2 - d$, so they belong to the second case. $\mathbb{Q}_2(\sqrt3)$ and $\mathbb{Q}_2(\sqrt7)$ have the polynomials $x^2 + 2x - 2$ and $x^2 + 2x - 6$ and belong to the first case. All Eisenstein polynomials of one field are in the same case, since $d$ depends only on the field.
+The four fields $\mathbb{Q}_2(\sqrt c)$ with even $c$ have the polynomials $x^2 - c$, so they belong to the second case. $\mathbb{Q}_2(\sqrt3)$ and $\mathbb{Q}_2(\sqrt7)$ have the polynomials $x^2 + 2x - 2$ and $x^2 + 2x - 6$ and belong to the first case. All Eisenstein polynomials of one field are in the same case, since $d$ depends only on the field.
 :::
 
 ::: solution exr:ldif-trace

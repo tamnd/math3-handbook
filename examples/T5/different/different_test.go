@@ -118,18 +118,18 @@ func TestHilbert(t *testing.T) {
 			t.Errorf("%v: exponent %d, Hilbert %d", c, d, sum)
 		}
 	}
-	// The cyclic cubic extensions of Q_3 have d = 4.
-	for _, a := range [][]int64{{3, 0, 3, 1}, {3, 9, 3, 1}, {6, 0, 6, 1}, {-3, 0, -3, 1}} {
+	// These cyclic cubic extensions of Q_3 have d = 4.
+	for _, a := range [][]int64{{-3, 0, 3, 1}, {6, 0, 3, 1}, {15, 0, 3, 1}} {
 		g, err := ramify.Orders(3, ramify.Poly(a...))
 		if err != nil {
-			continue
+			t.Fatal(err)
 		}
 		sum := 0
 		for _, x := range g {
 			sum += x - 1
 		}
-		if d := Exponent(3, a); d != sum {
-			t.Errorf("%v: exponent %d, Hilbert %d", a, d, sum)
+		if d := Exponent(3, a); d != sum || d != 4 {
+			t.Errorf("%v: exponent %d, Hilbert %d, want 4", a, d, sum)
 		}
 	}
 }

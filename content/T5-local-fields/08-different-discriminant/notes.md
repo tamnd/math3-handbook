@@ -6,7 +6,7 @@ title: Notes
 
 Dedekind introduced the different for number fields in 1882. He called it the *Grundideal*, and he showed that its norm is the discriminant [@dedekind1882]. For a tame prime he found the exponent $e - 1$. The wild primes resisted. Hensel looked for the exact power of a prime in a discriminant, and this question was one of the reasons for his expansions in powers of $p$ [@hensel1897]. The upper bound in @thm:ldif-exponent goes back to him.
 
-Hilbert's report of 1897 has the formula with the orders of the ramification groups [@hilbert1897]. It is older than the general theory of complete fields. Hilbert worked with ideals of number fields, and therefore his proof has to treat all primes over $p$ together.
+Hilbert's report of 1897 has the formula with the orders of the ramification groups [@hilbert1897]. It is older than the general theory of complete fields. Hilbert worked with ideals of number fields and not with completions.
 
 Ore found in 1926 which exponents occur [@ore1926]. Let $K$ be a finite extension of $\mathbb{Q}_p$. We write the exponent of a totally ramified extension of degree $n$ as $d = n - 1 + j$, and divide with remainder: $j = an + b$ with $0 \leq b < n$. Then $j$ occurs if and only if
 $$ \min(v_L(b), v_L(n)) \leq j \leq v_L(n) , $$
