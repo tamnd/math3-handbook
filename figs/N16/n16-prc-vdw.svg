@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.44pt" height="245.03pt" viewBox="0 0 308.44 245.03">
-<!-- figure n16-prc-vdw from figs/N16/n16-prc-vdw.py, function vdw; no label -->
-<metadata id="m3-figure">{"name": "n16-prc-vdw", "source": "figs/N16/n16-prc-vdw.py", "function": "vdw", "labels": [], "sha256": "2cac01613b77bea51105593d57704fc9cdea6917931bde370f110bda24be6dfb", "alt": "Three rows of eight discs with the letters RRBBRRBB, RBRBBRBR and RBBRRBBR, and a ninth place with a question mark. In each row two arcs above join two places R to the place 9 in equal steps, and two arcs below join two places B to the place 9 in equal steps."}</metadata>
+<!-- figure n16-prc-vdw from figs/N16/n16-prc-vdw.py, function vdw; fig:prc-vdw -->
+<metadata id="m3-figure">{"name": "n16-prc-vdw", "source": "figs/N16/n16-prc-vdw.py", "function": "vdw", "labels": ["fig:prc-vdw"], "sha256": "2cac01613b77bea51105593d57704fc9cdea6917931bde370f110bda24be6dfb", "alt": "Three rows of eight discs with the letters RRBBRRBB, RBRBBRBR and RBBRRBBR, and a ninth place with a question mark. In each row two arcs above join two places R to the place 9 in equal steps, and two arcs below join two places B to the place 9 in equal steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

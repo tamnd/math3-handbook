@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.58pt" height="124.35pt" viewBox="0 0 339.58 124.35">
-<!-- figure n16-prc-poincare from figs/N16/n16-prc-poincare.py, function poincare; no label -->
-<metadata id="m3-figure">{"name": "n16-prc-poincare", "source": "figs/N16/n16-prc-poincare.py", "function": "poincare", "labels": [], "sha256": "087590c84eeb1ed92a07408b10304a0501b2990716d2f3e54f18d9d8f430f1f4", "alt": "A rectangle X with a large rounded set A on its left. Inside A a small shaded set B. Three more shaded sets of the same area as B, marked T to the minus 1 of B, T to the minus 2 of B and T to the minus 3 of B, lie apart from each other. The first one lies partly in A."}</metadata>
+<!-- figure n16-prc-poincare from figs/N16/n16-prc-poincare.py, function poincare; fig:prc-poincare -->
+<metadata id="m3-figure">{"name": "n16-prc-poincare", "source": "figs/N16/n16-prc-poincare.py", "function": "poincare", "labels": ["fig:prc-poincare"], "sha256": "087590c84eeb1ed92a07408b10304a0501b2990716d2f3e54f18d9d8f430f1f4", "alt": "A rectangle X with a large rounded set A on its left. Inside A a small shaded set B. Three more shaded sets of the same area as B, marked T to the minus 1 of B, T to the minus 2 of B and T to the minus 3 of B, lie apart from each other. The first one lies partly in A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

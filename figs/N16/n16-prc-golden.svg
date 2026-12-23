@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.87pt" height="125.76pt" viewBox="0 0 336.87 125.76">
-<!-- figure n16-prc-golden from figs/N16/n16-prc-golden.py, function golden; no label -->
-<metadata id="m3-figure">{"name": "n16-prc-golden", "source": "figs/N16/n16-prc-golden.py", "function": "golden", "labels": [], "sha256": "e2bc6d5c0f2df101abc678e8a08146db000dca30dbf897e4e4e6be20ce4ae6ac", "alt": "Two bars for the interval from 0 to 0.1. The upper bar is cut at 0.0098 and 0.0557 into parts with the return times 5, 13 and 8. Arrows lead to the lower bar, where the same three parts lie in the opposite order, with cuts at 0.0443 and 0.0902."}</metadata>
+<!-- figure n16-prc-golden from figs/N16/n16-prc-golden.py, function golden; fig:prc-golden -->
+<metadata id="m3-figure">{"name": "n16-prc-golden", "source": "figs/N16/n16-prc-golden.py", "function": "golden", "labels": ["fig:prc-golden"], "sha256": "e2bc6d5c0f2df101abc678e8a08146db000dca30dbf897e4e4e6be20ce4ae6ac", "alt": "Two bars for the interval from 0 to 0.1. The upper bar is cut at 0.0098 and 0.0557 into parts with the return times 5, 13 and 8. Arrows lead to the lower bar, where the same three parts lie in the opposite order, with cuts at 0.0443 and 0.0902."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
