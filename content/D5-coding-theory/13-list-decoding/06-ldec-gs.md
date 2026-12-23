@@ -11,6 +11,9 @@ We now put a zero of multiplicity $r$ at every received point.
 4. output: $D$, $t$ and the radius $n - t$
 :::
 
+::: lean alg:ldec-parameters
+:::
+
 The radius is never negative. For $D' = rn - 1$ we have $\ell \ge r$ in @eq:ldec-count, and the terms $j \le r$ give at least
 $$ \sum_{j=0}^{r} \bigl( rn - (k - 1)j \bigr) = \frac{nr(r + 1)}{2} + \frac{r(r + 1)}{2}(n - k + 1) > \frac{n r (r + 1)}{2} . $$
 So $D \le rn - 1$ and $t \le n$.

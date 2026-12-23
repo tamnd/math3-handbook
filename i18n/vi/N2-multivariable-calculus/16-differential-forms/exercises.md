@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/16-differential-forms/exercises.md
-source_hash: "3f229505"
+source_hash: "a4f98ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,6 +111,9 @@ Trong Mathlib, một $k$-dạng trên một không gian định chuẩn thực $
 
 1. Phát biểu trong Lean: với mỗi 1-dạng `ω` trên $E$ thuộc lớp $C^\infty$, `extDeriv (extDeriv ω) = 0`. Chứng minh nó bằng `extDeriv_extDeriv`.
 2. Với $E = \mathbb{R}^3$, phát biểu này là đồng nhất thức nào của Chương 15?
+:::
+
+::: lean exr:df-lean
 :::
 
 ::: exercise exr:df-poincare-k {level=4 source=spivak1965}

@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi ngặt và nón tiếp xúc"
 source: content/G7-algebraic-varieties/09-blowing-up/03-blw-strict.md
-source_hash: "0e1f97f7"
+source_hash: "e22769c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $p$ là một điểm trơn của một mặt $S$, và gọi $\sigma : \wide
 
 ::: definition def:blw-transforms (Biến đổi toàn phần và biến đổi ngặt)
 Cho $C \subseteq S$ là một tập đóng có số chiều thuần $1$. **Biến đổi toàn phần** của $C$ là $\sigma^{-1}(C)$. **Biến đổi ngặt** $\widetilde{C}$ của $C$ là bao đóng của $\sigma^{-1}(C \setminus \{ p \})$ trong $\widetilde{S}$.
+:::
+
+::: lean def:blw-transforms
 :::
 
 Nếu $p \in C$ thì biến đổi toàn phần là $\widetilde{C} \cup E$. Biến đổi ngặt cũng là phép nổ đa tạp $C$ tại $p$, vì cả hai đều là bao đóng của cùng một đồ thị.
@@ -54,6 +57,9 @@ Một đa tạp trong $\mathbb{A}^n$ có nhiều phương trình, và ta dùng p
 Cho $X \subseteq \mathbb{A}^n$ đóng với $0 \in X$. **Nón tiếp xúc của đa tạp** $X$ tại $0$ là tập hợp
 $$ C_0X = \{ v \in \mathbb{A}^n : f_*(v) = 0 \text{ với mọi } f \in I(X), \ f \ne 0 \} . $$
 Với một điểm $p \in X$ khác, ta tịnh tiến $p$ về gốc tọa độ.
+:::
+
+::: lean def:blw-tangent-cone
 :::
 
 Tập $C_0X$ chứa $0$, và cùng với $v$ nó chứa mọi bội của $v$. Nó nằm trong không gian tiếp xúc $T_0X$, vì $f_* = d_0f$ nếu $d_0f \ne 0$. Với một đường cong phẳng $f$ không có nhân tử bội, mọi phần tử của $I(X)$ là các tích $gf$, và $(gf)_* = g_*f_*$. Vậy $C_0X$ là hợp các tiếp tuyến của $f$ tại gốc tọa độ.

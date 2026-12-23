@@ -10,6 +10,9 @@ At a smooth point a variety should have as many coordinates as its dimension. On
 Let $p$ be a smooth point of $X$ and $r = \dim_p X$. Functions $u_1, \dots, u_r \in \mathfrak{m}_p$ are **local parameters at a point** $p$ if their classes form a basis of $\mathfrak{m}_p/\mathfrak{m}_p^2$.
 :::
 
+::: lean def:tspc-parameters
+:::
+
 This is a [[regular-system-of-parameters|regular system of parameters]] of the ring $\mathcal{O}_{X,p}$ (A7, @def:rlr-regular-parameters). By @thm:tspc-cotangent it is the same to say that the differentials $d_pu_1, \dots, d_pu_r$ are a basis of $(T_pX)^*$. So for $X \subseteq \mathbb{A}^n$ we can always choose $r$ of the functions $x_i - p_i$. By Nakayama's lemma local parameters generate the ideal $\mathfrak{m}_p$.
 
 On the circle, let $\operatorname{char} k \ne 2$. At $p = (0, 1)$ the tangent line is $2v_2 = 0$, so $x$ is a local parameter and $y - 1$ is not. In fact $(y - 1)(y + 1) = -x^2$ and $y + 1$ is a unit in $\mathcal{O}_{X,p}$, so $y - 1 \in \mathfrak{m}_p^2$.
@@ -46,6 +49,9 @@ By A7, @exr:rlr-completion, the ring $k[[U_1, \dots, U_r]]$ is the completion of
 
 ::: definition def:tspc-transversal (Transversal intersection)
 Let $X$ and $Y$ be closed subsets of open subsets of $\mathbb{A}^n$ or of $\mathbb{P}^n$, and $p \in X \cap Y$. The varieties $X$ and $Y$ meet *transversally* at $p$ if $p$ is a smooth point of $X$ and of $Y$ and $T_pX + T_pY$ is the full tangent space $T_p\mathbb{A}^n$ or $T_p\mathbb{P}^n$. A **transversal intersection of varieties** is one that is transversal at each common point.
+:::
+
+::: lean def:tspc-transversal
 :::
 
 ::: proposition prop:tspc-transversal (Transversal intersections are smooth) {lean="none: Mathlib has no dimension of a variety at a point that would bound the tangent space of an intersection from below"}

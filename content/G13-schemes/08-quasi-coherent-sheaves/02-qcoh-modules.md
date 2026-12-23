@@ -28,7 +28,7 @@ A section $s \in \Gamma(X, \mathcal{F})$ is the same as a morphism $\mathcal{O}_
 
 ## Tensor products and sheaves of homomorphisms
 
-::: definition def:qcoh-tensor (Tensor product and sheaf of homomorphisms)
+::: definition def:qcoh-tensor (Tensor product and sheaf of homomorphisms) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $\mathcal{F}$ and $\mathcal{G}$ be $\mathcal{O}_X$-modules.
 
 1. The **tensor product of sheaves of modules** $\mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{G}$ is the sheafification of the presheaf $U \mapsto \mathcal{F}(U) \otimes_{\mathcal{O}_X(U)} \mathcal{G}(U)$.
@@ -43,7 +43,7 @@ Indeed, sheafification does not change stalks. The germs $s_x \otimes t_x \mapst
 
 ## Locally free sheaves
 
-::: definition def:qcoh-locally-free (Locally free sheaf)
+::: definition def:qcoh-locally-free (Locally free sheaf) {lean="none: the definition is left to a later pass, with the results that use it"}
 An $\mathcal{O}_X$-module is *free* if it is isomorphic to $\mathcal{O}_X^{(I)}$ for a set $I$. It is a **locally free sheaf** if $X$ has an open cover by sets $U$ such that each $\mathcal{F}|_U$ is free. It is *locally free of rank* $r$ if each $\mathcal{F}|_U$ is isomorphic to $\mathcal{O}_U^r$ for the sets $U$ of an open cover.
 :::
 

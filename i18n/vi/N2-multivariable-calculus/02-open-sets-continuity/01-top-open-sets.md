@@ -1,7 +1,7 @@
 ---
 title: Tập mở và tập đóng
 source: content/N2-multivariable-calculus/02-open-sets-continuity/01-top-open-sets.md
-source_hash: "4c356318"
+source_hash: "7919786c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ $$ B(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \math
 và **hình cầu đóng** là $\overline{B}(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \mathbf{a} \rVert \le r \}$.
 :::
 
+::: lean def:open-ball
+:::
+
 Trong $\mathbb{R}$ hình cầu mở $B(a, r)$ là khoảng $(a - r, a + r)$. Trong $\mathbb{R}^2$ nó là một hình tròn không có đường tròn bao quanh, và trong $\mathbb{R}^3$ là một khối cầu không có mặt cầu bao quanh. Định nghĩa dùng chuẩn Euclid. Một hình cầu của chuẩn max là một hình vuông hoặc một hình lập phương, và theo @thm:norms-equivalent mỗi hình cầu của một chuẩn chứa một hình cầu cùng tâm của chuẩn kia. Vậy mọi khái niệm của chương này, vốn chỉ đòi hỏi có một hình cầu nào đó nằm trong một tập, là như nhau với mọi chuẩn trên $\mathbb{R}^n$.
 
 ::: definition def:open-set (Tập mở)
 Một tập $U \subseteq \mathbb{R}^n$ là **mở** nếu với mỗi $\mathbf{a} \in U$ có một $r > 0$ sao cho $B(\mathbf{a}, r) \subseteq U$.
 :::
 
+::: lean def:open-set
+:::
+
 ::: definition def:closed-set (Tập đóng)
 Một tập $F \subseteq \mathbb{R}^n$ là **đóng** nếu phần bù $\mathbb{R}^n \setminus F$ của nó là mở.
+:::
+
+::: lean def:closed-set
 :::
 
 Bán kính $r$ có thể phụ thuộc vào điểm. Gần mép của một hình tròn mở bán kính phải nhỏ, nhưng nó không bao giờ bằng 0.
@@ -63,6 +72,9 @@ Vậy $B(\mathbf{x}, s)$ nằm trong phần bù, và phần bù là mở.
 2. Phần bù của một giao là hợp của các phần bù, và phần bù của một hợp là giao của các phần bù, theo các luật De Morgan (@prop:sets-de-morgan-families). Áp dụng phần 1 cho các phần bù.
 :::
 
+::: lean prop:top-unions-intersections
+:::
+
 Chữ "hữu hạn" là quan trọng. Các hình cầu mở $B(\mathbf{0}, 1/k)$ với $k = 1, 2, 3, \dots$ có giao là $\{\mathbf{0}\}$, không phải là tập mở. Các hình cầu đóng $\overline{B}(\mathbf{0}, 1 - 1/k)$ có hợp là $B(\mathbf{0}, 1)$, không phải là tập đóng.
 
 ## Phần trong, bao đóng và biên
@@ -73,12 +85,21 @@ Mỗi tập $A$ có một phần mở lớn nhất và một tập đóng nhỏ 
 Một điểm $\mathbf{a}$ là một [điểm trong]{.idx} của một tập $A \subseteq \mathbb{R}^n$ nếu có một hình cầu $B(\mathbf{a}, r)$ nằm trong $A$. **Phần trong** $\operatorname{int} A$ là tập các điểm trong của $A$.
 :::
 
+::: lean def:interior
+:::
+
 ::: definition def:closure (Bao đóng)
 **Bao đóng** $\overline{A}$ của một tập $A \subseteq \mathbb{R}^n$ là tập các điểm $\mathbf{a}$ sao cho mỗi hình cầu $B(\mathbf{a}, r)$ chứa một điểm của $A$.
 :::
 
+::: lean def:closure
+:::
+
 ::: definition def:boundary (Biên)
 **Biên** của một tập $A \subseteq \mathbb{R}^n$ là tập $\partial A = \overline{A} \setminus \operatorname{int} A$. Một điểm $\mathbf{a}$ nằm trong $\partial A$ khi mỗi hình cầu $B(\mathbf{a}, r)$ chứa một điểm của $A$ và một điểm của phần bù của $A$.
+:::
+
+::: lean def:boundary
 :::
 
 ::: figure fig:top-interior-boundary {fig=n2-interior-boundary width=0.6}
@@ -99,6 +120,9 @@ Cho $A \subseteq \mathbb{R}^n$. Khi đó:
 1. Cho $\mathbf{a} \in \operatorname{int} A$, với $B(\mathbf{a}, r) \subseteq A$. Mỗi điểm $\mathbf{x}$ của $B(\mathbf{a}, r)$ có một hình cầu $B(\mathbf{x}, s) \subseteq B(\mathbf{a}, r) \subseteq A$ theo @prop:top-balls-open, nên $\mathbf{x} \in \operatorname{int} A$. Do đó $B(\mathbf{a}, r) \subseteq \operatorname{int} A$, và $\operatorname{int} A$ là mở. Nếu $U \subseteq A$ là mở, mỗi điểm của $U$ có một hình cầu nằm trong $U$, do đó nằm trong $A$, nên $U \subseteq \operatorname{int} A$.
 2. Một điểm không nằm trong $\overline{A}$ khi và chỉ khi có một hình cầu quanh nó không gặp $A$, tức là nằm trong phần bù $A^c$. Vậy phần bù của $\overline{A}$ là $\operatorname{int}(A^c)$, là mở theo phần 1, và $\overline{A}$ là đóng. Nếu $F \supseteq A$ là đóng, thì $F^c$ là một tập mở nằm trong $A^c$, nên $F^c \subseteq \operatorname{int}(A^c)$ theo phần 1, và $\overline{A} \subseteq F$.
 3. Nếu $A$ là mở, phần 1 với $U = A$ cho $A \subseteq \operatorname{int} A$, và $\operatorname{int} A \subseteq A$ luôn đúng. Ngược lại $A = \operatorname{int} A$ là mở theo phần 1. Khẳng định về tập đóng suy ra theo cùng cách từ phần 2.
+:::
+
+::: lean prop:top-interior-closure
 :::
 
 ::: check chk:top-open-sets

@@ -1,7 +1,7 @@
 ---
 title: "Các họ như hàm tử"
 source: content/G13-schemes/12-functor-of-points/07-fop-moduli.md
-source_hash: "1701cf62"
+source_hash: "1bd832c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một họ gồm $n$ điểm trên một đường thẳng là gì? Hai điểm có thể chập vào nhau, nên các tập hợp là chưa đủ. Ta lấy các lược đồ con đóng luôn có bậc $n$. Với một lược đồ $T$, gọi $F_n(T)$ là tập các lược đồ con đóng $Z \subseteq \mathbb{A}^1_T$ sao cho $\pi : Z \to T$ hữu hạn và $\pi_\ast\mathcal{O}_Z$ tự do địa phương hạng $n$. Một phép đổi cơ sở bảo toàn các điều kiện này, nên $F_n$ là một hàm tử.
 
-::: proposition prop:fop-points-on-line (Các điểm trên một đường thẳng là các đa thức)
+::: proposition prop:fop-points-on-line (Các điểm trên một đường thẳng là các đa thức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mọi vành $A$, mỗi phần tử của $F_n(\operatorname{Spec} A)$ là $\operatorname{Spec} A[x]/(f)$ với đúng một đa thức monic
 $$ f = x^n - c_1x^{n - 1} + c_2x^{n - 2} - \dots + (-1)^nc_n . $$ {#eq:fop-monic}
 Vậy $\mathbb{A}^n$ với các tọa độ $c_1, \dots, c_n$ biểu diễn $F_n$.
@@ -40,7 +40,7 @@ Với $n = 2$, ta viết $f = x^2 - sx + p$ với tổng $s$ và tích $p$. Hai 
 
 Câu hỏi này cũng có nghĩa với các lược đồ con của một không gian bất kỳ.
 
-::: definition def:fop-hilbert (Hàm tử Hilbert)
+::: definition def:fop-hilbert (Hàm tử Hilbert) {lean="none: Mathlib không có hàm tử Hilbert"}
 Cho $X$ là một $S$-lược đồ. **Hàm tử Hilbert** của $X$ trên $S$ gửi một $S$-lược đồ $T$ đến tập các lược đồ con đóng $Z \subseteq X_T$ phẳng, riêng và trình bày hữu hạn trên $T$. Các ánh xạ của nó là phép kéo lùi của các lược đồ con.
 :::
 
@@ -56,7 +56,7 @@ Cho $S$ là một lược đồ Noether và $X$ là một lược đồ con đó
 
 Các phân thớ đường trên $X_T$ trông giống một ví dụ tương tự. Nhưng phép thử đầu tiên của @thm:fop-representable không đạt.
 
-::: proposition prop:fop-pic (Hàm tử của các phân thớ đường không phải là một bó)
+::: proposition prop:fop-pic (Hàm tử của các phân thớ đường không phải là một bó) {lean="none: phát biểu dùng nhóm Picard của một lược đồ, mà Mathlib không có"}
 Cho $X$ là một lược đồ khác rỗng trên một trường $k$. Hàm tử $T \mapsto \operatorname{Pic}(X_T)$ trên các $k$-lược đồ không phải là một bó Zariski. Vậy không có lược đồ nào biểu diễn nó.
 :::
 

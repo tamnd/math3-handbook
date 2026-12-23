@@ -18,6 +18,9 @@ Let $X$ be a normed space.
 2. Let $M = \mathbb{R} x_0$ and $g(t x_0) = t \lVert x_0 \rVert$. Then $|g(t x_0)| = \lVert t x_0 \rVert$, so $\lVert g \rVert = 1$. Part 1 extends $g$ to an $f \in X^*$ with $\lVert f \rVert = 1$, and $f(x_0) = g(x_0) = \lVert x_0 \rVert$.
 :::
 
+::: lean thm:hahn-norming
+:::
+
 A functional $f$ as in part 2 is a norming functional for $x_0$. Geometrically, the hyperplane $f = \lVert x_0 \rVert$ touches the closed ball of radius $\lVert x_0 \rVert$ about $0$ at $x_0$, and the ball lies in the half-space $f \le \lVert x_0 \rVert$. @fig:hahn-supporting shows a case in $\mathbb{R}^2$.
 
 ::: figure fig:hahn-supporting {fig=n7-hahn-supporting width=0.55}
@@ -44,6 +47,9 @@ and the maximum is attained.
 For part 2, apply @thm:hahn-norming to $x_0 = x - y \ne 0$. The functional $f$ has $f(x) - f(y) = \lVert x - y \rVert \ne 0$. Part 1 follows from part 2, since $X$ has two different points. For part 3, each $f$ with $\lVert f \rVert \le 1$ has $|f(x)| \le \lVert x \rVert$. For $x \ne 0$ the norming functional of @thm:hahn-norming attains this bound, and for $x = 0$ the functional $0$ attains it.
 :::
 
+::: lean cor:hahn-separates-points
+:::
+
 Part 1 completes an argument of Chapter 3. There we needed one functional $\varphi \ne 0$ on $X$ to show that $B(X, Y)$ is complete only when $Y$ is complete. Part 1 gives such a functional on each normed space $X \ne \{0\}$. So for $X \ne \{0\}$, $B(X, Y)$ is a Banach space exactly when $Y$ is a Banach space.
 
 ## The distance to a subspace
@@ -62,6 +68,9 @@ Let $d = \operatorname{dist}(x_0, M)$. For $f \in M^0$ with $\lVert f \rVert \le
 If $d = 0$, then $f = 0$ attains the value $d$. Let $d > 0$. Then $x_0 \notin M$, so each vector of $N = M + \mathbb{R} x_0$ has exactly one form $m + t x_0$. Let $g(m + t x_0) = t d$ on $N$. For $t \ne 0$ we have $-m/t \in M$, so
 $$ |g(m + t x_0)| = |t| \, d \le |t| \, \lVert x_0 + m/t \rVert = \lVert m + t x_0 \rVert . $$
 For $t = 0$ the bound $|g(m)| \le \lVert m \rVert$ holds as well. So $\lVert g \rVert \le 1$. By @thm:hahn-norming, $g$ has an extension $f \in X^*$ with $\lVert f \rVert \le 1$. Then $f = 0$ on $M$ and $f(x_0) = d$.
+:::
+
+::: lean prop:hahn-distance
 :::
 
 Two consequences are used often. A vector $x_0$ lies in the closure $\overline{M}$ exactly when each $f \in M^0$ has $f(x_0) = 0$, since both say that $\operatorname{dist}(x_0, M) = 0$. In particular $M$ is dense in $X$ exactly when $M^0 = \{0\}$.
@@ -84,6 +93,9 @@ Each $m \in M$ has one form $m = \sum_j t_j e_j$. The coordinate functionals $g_
 The map $P$ is linear, and $\lVert P x \rVert \le \big( \sum_i \lVert f_i \rVert \lVert e_i \rVert \big) \lVert x \rVert$. Its range lies in $M$, and $P e_j = e_j$ for each $j$, so $P m = m$ for $m \in M$. Hence $P^2 = P$ with the range $M$. The kernel $N = \{ x : P x = 0 \}$ is closed, $M$ is closed by @cor:nsp-finite-dim, and $x = P x + (x - P x)$ with $P x \in M$ and $x - P x \in N$. If $x \in M \cap N$, then $x = P x = 0$. So $M$ is complemented when $X$ is a Banach space.
 :::
 
+::: lean prop:hahn-finite-complemented
+:::
+
 For example, let $M$ be the line of the constants in $C[0, 1]$, with the basis $e_1 = \mathbf{1}$. The functional $f_1(u) = u(0)$ has $f_1(\mathbf{1}) = 1$, and $P u = u(0) \mathbf{1}$ is a projection with the norm $1$. Its kernel is the closed subspace of the $u$ with $u(0) = 0$.
 
 ## Separable duals
@@ -98,6 +110,9 @@ We may assume $X \ne \{0\}$. The unit sphere $S$ of $X^*$ is a subset of a separ
 Suppose $M \ne X$, and let $x_0 \in X$ with $x_0 \notin M$. Then $\operatorname{dist}(x_0, M) > 0$, since $M$ is closed. By @prop:hahn-distance there is an $f \in M^0$ with $f(x_0) > 0$, so $f \ne 0$, and $f/\lVert f \rVert$ lies in $S \cap M^0$. So we may assume $f \in S$. Choose $n$ with $\lVert f - f_n \rVert < \frac12$. Then $f(x_n) = 0$, and
 $$ \tfrac12 \le f_n(x_n) = (f_n - f)(x_n) \le \lVert f_n - f \rVert \lVert x_n \rVert < \tfrac12 . $$
 This is false, so $M = X$, and $X$ is separable.
+:::
+
+::: lean prop:hahn-dual-separable
 :::
 
 The converse is false. The space $\ell^1$ is separable, but its dual $\ell^\infty$ (@thm:bop-dual-ell1) is not separable (@prop:bsp-ellinfty-nonseparable).

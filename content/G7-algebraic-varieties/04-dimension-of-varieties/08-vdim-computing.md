@@ -13,6 +13,9 @@ Let $X \subseteq \mathbb{P}^n$ be a nonempty projective variety of dimension $r$
 2. $X$ is a *set-theoretic complete intersection* if $X = V(F_1, \dots, F_{n - r})$ for some forms $F_1, \dots, F_{n - r}$.
 :::
 
+::: lean def:vdim-complete-intersection
+:::
+
 The first property implies the second. A set-theoretic complete intersection has pure dimension $r$, by @cor:vdim-many-equations. The twisted cubic shows that the two are different (@fig:vdim-twisted).
 
 ::: figure fig:vdim-twisted {fig=g7-vdim-twisted width=0.62}

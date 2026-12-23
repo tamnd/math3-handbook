@@ -12,6 +12,9 @@ Let $M = (x, y)$ be the maximal ideal of $k[[x, y]]$. The units are the power se
 Let $f$ and $g$ be nonzero polynomials with $f(p) = 0$ and $g(q) = 0$. Move $p$ and $q$ to the origin. The points $p$ of $f$ and $q$ of $g$ are **formally equivalent singularities** if there are a formal change of coordinates $\varphi$ and a unit $u \in k[[x, y]]$ with $\varphi(f) = ug$.
 :::
 
+::: lean def:pcrv-equivalent
+:::
+
 This is an equivalence relation, since formal changes of coordinates can be composed and inverted. By @prop:pcrv-invariant formally equivalent points have the same multiplicity, and the lowest parts differ by a linear change and a constant factor. So they have equally many tangent lines.
 
 ## Completing the square
@@ -39,6 +42,9 @@ Let $\operatorname{char} k \ne 2$, let $f \in k[x, y]$ be nonzero, and let $p$ b
 
 ::: definition def:pcrv-type (The types $A_n$)
 In the first case of the theorem $p$ is a **double point of type $A_n$**, or an $A_n$ point of $f$. A point of type $A_2$ is called a *cusp*, and a point of type $A_3$ a *tacnode*.
+:::
+
+::: lean def:pcrv-type
 :::
 
 @fig:pcrv-double shows the first four types.

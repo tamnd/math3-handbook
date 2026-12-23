@@ -1,7 +1,7 @@
 ---
 title: "Không gian thương và đường cong modula"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/06-fuch-quotients.md
-source_hash: "7e98f131"
+source_hash: "0c2ed965"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ Theo [@cremona1997], đường cong $X_0(11)$ có phương trình $y^2 + y = x^3
 2. Cho $\nu_2$ và $\nu_3$ là số điểm với $(d : -c) = (c : d)$ và với $(d : d - c) = (c : d)$.
 3. Cho $\nu_\infty$ là số chu trình của $(c : d) \mapsto (c : c + d)$.
 4. Trả về các số này và $g$ từ @eq:fuch-genus.
+:::
+
+::: lean alg:fuch-genus
 :::
 
 Thuật toán cho giống $0$ với $N = 1$ tới $10$, $12$, $13$, $16$, $18$ và $25$, và giống $1$ với $N = 11$, $14$, $15$, $17$, $19$, $20$, $21$, $24$, $27$, $32$, $36$ và $49$. Với mọi $N \leq 100$ khác, giống ít nhất là $2$, chẳng hạn bằng $2$ với $N = 37$. Các số đếm có công thức tường minh [@diamond2005, Chapter 3], chẳng hạn $\mu = N \prod_{p \mid N} (1 + \frac{1}{p})$. Các phép kiểm thử so sánh chúng với chương trình với $N \leq 100$.

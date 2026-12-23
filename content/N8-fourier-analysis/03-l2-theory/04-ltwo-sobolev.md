@@ -9,6 +9,9 @@ Let $s \ge 0$. The **Sobolev space on the circle** $H^s(\mathbb{T})$ is the spac
 $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^2 < \infty . $$
 :::
 
+::: lean def:ltwo-sobolev
+:::
+
 So $H^0(\mathbb{T}) = L^2(\mathbb{T})$, and $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ for $t < s$. By @thm:ltwo-riesz-fischer, $H^s(\mathbb{T})$ is the set of the $f$ for which $((1 + n^2)^{s/2} \hat f(n))$ lies in $\ell^2(\mathbb{Z})$, and it is a Hilbert space. For an integer $s$ it is the space of the functions with $s$ derivatives in $L^2$.
 
 ::: proposition prop:ltwo-sobolev-derivatives (Sobolev spaces of integer order) {lean="none: Mathlib has no Sobolev spaces on the circle and no characterization by absolutely continuous derivatives"}

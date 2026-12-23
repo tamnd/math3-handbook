@@ -1,7 +1,7 @@
 ---
 title: "Hàm Gauss"
 source: content/N8-fourier-analysis/05-fourier-transform/04-ftr-gaussian.md
-source_hash: "622579e4"
+source_hash: "713ce88b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \hat f(\xi) = e^{-\pi \xi^2} \int_{-\infty}^{\infty} e^{-\pi (x + i\xi)^2} \,
 Hàm $e^{-\pi z^2}$ là hàm nguyên, nên tích phân của nó quanh hình chữ nhật có các đỉnh $-R$, $R$, $R + i\xi$ và $-R + i\xi$ bằng $0$ theo định lý Cauchy (@fig:ftr-gaussian). Trên một cạnh đứng $z = \pm R + it$ với $t$ nằm giữa $0$ và $\xi$, $|e^{-\pi z^2}| = e^{-\pi (R^2 - t^2)} \le e^{-\pi (R^2 - \xi^2)}$. Cạnh đó có độ dài $|\xi|$, nên tích phân trên nó dần tới $0$ khi $R \to \infty$. Do đó tích phân trên đường thẳng $\operatorname{Im} z = \xi$ bằng tích phân trên đường thẳng thực, tức là $1$.
 
 Phần 2. Hàm $e^{-\pi |x|^2}$ là tích của các $e^{-\pi x_j^2}$, và $e^{-2\pi i x \cdot \xi}$ là tích của các $e^{-2\pi i x_j \xi_j}$. Theo @thm:fub-fubini và phần 1, biến đổi là tích của các $e^{-\pi \xi_j^2}$, tức là $e^{-\pi |\xi|^2}$. Phần 3 của @prop:ftr-rules với $A = \sqrt{\delta} \, I$ cho biến đổi của $e^{-\pi \delta |x|^2} = e^{-\pi |\sqrt{\delta} x|^2}$.
+:::
+
+::: lean thm:ftr-gaussian
 :::
 
 ::: figure fig:ftr-gaussian {fig=n8-ftr-gaussian width=0.6}

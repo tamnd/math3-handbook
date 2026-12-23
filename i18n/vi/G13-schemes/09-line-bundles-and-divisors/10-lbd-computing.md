@@ -1,7 +1,7 @@
 ---
 title: "Đường cong, và tính cấp bằng máy"
 source: content/G13-schemes/09-line-bundles-and-divisors/10-lbd-computing.md
-source_hash: "79e2f657"
+source_hash: "8e6bd9bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ func Order(f Poly, a, b, c, p int) int {
 
 ## Nhóm lớp từ một ma trận
 
-::: proposition prop:lbd-class-open (Phần tử sinh và quan hệ)
+::: proposition prop:lbd-class-open (Phần tử sinh và quan hệ) {lean="none: phát biểu dùng nhóm lớp của một lược đồ, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ Noether nguyên chuẩn tắc và $U$ là một tập con mở khác rỗng với $\operatorname{Cl}(U) = 0$. Gọi $Z_1, \dots, Z_r$ là các thành phần bất khả quy có đối chiều $1$ của $X \setminus U$. Khi đó $\operatorname{Cl}(X)$ là thương của $\bigoplus_i \mathbb{Z}Z_i$ theo nhóm con gồm các ước $\operatorname{div} f$ với $f \in \mathcal{O}_X(U)^\times$.
 :::
 

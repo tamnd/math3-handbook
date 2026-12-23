@@ -1,7 +1,7 @@
 ---
 title: Tính khả nghịch địa phương
 source: content/N2-multivariable-calculus/08-inverse-implicit/01-inv-local.md
-source_hash: "552278a4"
+source_hash: "28d9c31c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với một ánh xạ tuyến tính, điều kiện mang tính toàn cục: nế
 Cho $V$ và $W$ là các tập mở của $\mathbb{R}^n$. Một ánh xạ $\mathbf{f} \colon V \to W$ là một vi phôi từ $V$ lên $W$ khi $\mathbf{f}$ là một song ánh, $\mathbf{f}$ thuộc lớp $C^1$, và ánh xạ ngược $\mathbf{f}^{-1} \colon W \to V$ thuộc lớp $C^1$.
 
 Cho $U \subseteq \mathbb{R}^n$ mở, cho $\mathbf{f} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$, và cho $\mathbf{a} \in U$. Ánh xạ $\mathbf{f}$ là một **vi phôi địa phương** tại $\mathbf{a}$ khi có các tập mở $V \subseteq U$ và $W$ với $\mathbf{a} \in V$ và $\mathbf{f}(\mathbf{a}) \in W$, sao cho thu hẹp của $\mathbf{f}$ trên $V$ là một vi phôi từ $V$ lên $W$.
+:::
+
+::: lean def:local-diffeomorphism
 :::
 
 Ánh xạ ngược của thu hẹp của $\mathbf{f}$ trên $V$ là một ánh xạ ngược địa phương của $\mathbf{f}$ gần $\mathbf{a}$. Một ánh xạ afin khả nghịch của $\mathbb{R}^n$ là một vi phôi từ $\mathbb{R}^n$ lên chính nó, vì cả ánh xạ đó và ánh xạ ngược của nó đều có ma trận Jacobi hằng. Hàm $x^3$ là một song ánh thuộc lớp $C^1$, nhưng nó không là một vi phôi từ $\mathbb{R}$ lên $\mathbb{R}$, và nó không là một vi phôi địa phương tại $0$.

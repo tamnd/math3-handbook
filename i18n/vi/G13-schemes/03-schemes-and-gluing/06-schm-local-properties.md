@@ -1,7 +1,7 @@
 ---
 title: "Các tính chất trên các mảnh afin"
 source: content/G13-schemes/03-schemes-and-gluing/06-schm-local-properties.md
-source_hash: "a30d5378"
+source_hash: "4411daf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Chứng minh này trước hết làm cho các mảnh nhỏ đi, rồi ghép h�
 Hai bước. Trái: tính chất đi xuống từ các tập $U_i$ đến các tập nhỏ, vốn là tập mở cơ bản trong một $U_i$ nào đó và trong $V$. Phải: hữu hạn tập nhỏ phủ $V$, và tính chất đi lên $V$.
 :::
 
-::: lemma lem:schm-examples (Ba tính chất)
+::: lemma lem:schm-examples (Ba tính chất) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các điều kiện của @lem:schm-communication đúng với các tính chất sau của một vành $A$:
 
 1. vành $A$ là Noether;

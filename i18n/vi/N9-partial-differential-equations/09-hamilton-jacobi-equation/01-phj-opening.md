@@ -1,7 +1,7 @@
 ---
 title: "Mặt sóng"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/01-phj-opening.md
-source_hash: "d6b6089f"
+source_hash: "f0ea5097"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ Cận Lipschitz là @prop:ms-distance-to-set-lipschitz. Nó cho $|\nabla d_K(x)|
 Cho $y$ là một điểm gần nhất, đặt $r = |x - y| = d_K(x) > 0$ và $e = \frac{x - y}{r}$. Với $0 < h < r$, điểm $x - he$ cách $y$ một khoảng $r - h$, nên $d_K(x - he) \le r - h$. Do đó $d_K(x) - d_K(x - he) \ge h$. Chia cho $h$ rồi cho $h \to 0$, ta được $\nabla d_K(x) \cdot e \ge 1$. Theo bất đẳng thức Cauchy-Schwarz, $|\nabla d_K(x)| \ge 1$, nên nó bằng $1$, và dấu bằng trong bất đẳng thức đó cho $\nabla d_K(x) = e$. Vậy gradient xác định $y = x - re$.
 :::
 
+::: lean prop:phj-distance
+:::
+
 ::: definition def:phj-eikonal (Phương trình eikonal)
 Cho $c$ là một hàm liên tục dương trên một tập mở $U \subseteq \mathbb{R}^n$. Phương trình
 $$ |\nabla u(x)| = \frac{1}{c(x)} $$ {#eq:phj-eikonal}
 là **phương trình eikonal** với tốc độ $c$.
+:::
+
+::: lean def:phj-eikonal
 :::
 
 Tên gọi này đến từ chữ Hy Lạp có nghĩa là hình ảnh, vì trong quang học phương trình chi phối các mặt sóng ánh sáng. Một mặt sóng ánh sáng đi qua $x$ với tốc độ $c(x)$ dọc theo pháp tuyến của nó, tại thời điểm $u(x)$. Theo mệnh đề trên, $d_K$ không khả vi tại bất kỳ điểm $x \notin K$ nào có hai điểm gần nhất.

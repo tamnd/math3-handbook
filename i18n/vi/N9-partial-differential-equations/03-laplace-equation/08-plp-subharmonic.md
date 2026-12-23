@@ -1,7 +1,7 @@
 ---
 title: "Hàm điều hòa dưới"
 source: content/N9-partial-differential-equations/03-laplace-equation/08-plp-subharmonic.md
-source_hash: "cf455acc"
+source_hash: "c44e7a5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nguyên lý cực đại chỉ dùng một nửa của tính chất giá trị t
 Một hàm liên tục $v \colon U \to \mathbb{R}$ là một **hàm điều hòa dưới** nếu mỗi $x \in U$ có một bán kính $r_x > 0$ với $\bar B(x, r_x) \subseteq U$ và
 $$ v(x) \le M_v(x, r) \qquad \text{với } 0 < r \le r_x . $$ {#eq:plp-subharmonic}
 Hàm $v$ là điều hòa trên nếu $-v$ là điều hòa dưới.
+:::
+
+::: lean def:plp-subharmonic
 :::
 
 Một hàm điều hòa vừa là điều hòa dưới vừa là điều hòa trên. Trong một chiều, bất đẳng thức này mô tả các hàm lồi, tức là các hàm nằm dưới các dây cung của chúng. Trong $\mathbb{R}^n$, một hàm điều hòa dưới nằm dưới các hàm điều hòa, như ta sẽ chứng tỏ ngay sau đây.

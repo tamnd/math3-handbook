@@ -1,13 +1,16 @@
 ---
 title: "Mã Reed-Solomon"
 source: content/D5-coding-theory/07-reed-solomon-bch/02-rsb-rs.md
-source_hash: "cd3a2aff"
+source_hash: "42b0ef03"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:rsb-rs (Mã Reed-Solomon)
 Cho $1 \le k \le n \le q$, và cho $\alpha_1, \dots, \alpha_n$ là các phần tử phân biệt của $\mathbb{F}_q$. **Mã Reed-Solomon** $\operatorname{RS}_q[n, k]$ với các điểm này là mã giá trị của các đa thức bậc nhỏ hơn $k$.
+:::
+
+::: lean def:rsb-rs
 :::
 
 Ký hiệu này không cho thấy các điểm. Các điểm quan trọng đối với các từ, nhưng không ảnh hưởng tới các tham số.
@@ -18,6 +21,9 @@ Cho $1 \le k \le n \le q$. Với mọi cách chọn các điểm, $\operatorname
 
 ::: proof
 Cho $f \ne 0$ có bậc nhỏ hơn $k$. Theo @thm:pring-roots, nó có nhiều nhất $k - 1$ nghiệm, nên từ mã của nó có ít nhất $n - k + 1 \ge 1$ chữ cái khác không. Vậy không có $f \ne 0$ nào cho từ không. Ánh xạ lấy giá trị là tuyến tính, nên nó là đơn ánh, và số chiều bằng $k$. Khoảng cách tối thiểu là trọng số nhỏ nhất (@thm:lcod-min-weight), nên $d \ge n - k + 1$. Cận Singleton (@thm:cbd-singleton) cho $d \le n - k + 1$.
+:::
+
+::: lean thm:rsb-rs-mds
 :::
 
 Trong @fig:rsb-mds, hai từ mã ở gần nhau nhất trong mức có thể.
@@ -48,6 +54,9 @@ Vậy $V$ khả nghịch đúng khi các $\alpha_i$ phân biệt.
 Đặt $w_j(x) = (x - \alpha_1) \cdots (x - \alpha_j)$ với $j = 0, \dots, k - 1$, trong đó $w_0 = 1$. Đa thức này bằng $x^j$ cộng với một tổ hợp của $1, \dots, x^{j-1}$. Vậy ta có thể cộng các bội của những hàng phía trên vào hàng $j$ và được hàng $w_j(\alpha_1), \dots, w_j(\alpha_k)$. Hãy làm điều này từ hàng cuối đi lên. Định thức không thay đổi. Trong ma trận mới, $w_j(\alpha_i) = 0$ với $i \le j$, nên đó là một ma trận tam giác trên. Các phần tử trên đường chéo của nó là $w_{i-1}(\alpha_i) = \prod_{l < i} (\alpha_i - \alpha_l)$, và tích của chúng chính là khẳng định. Tích này khác không đúng khi không có nhân tử nào bằng không.
 :::
 
+::: lean prop:rsb-vandermonde
+:::
+
 Vậy $k$ cột bất kỳ của $G$ đều độc lập. Theo @prop:cbd-mds-columns, điều này chứng minh @thm:rsb-rs-mds lần thứ hai. Với $\operatorname{RS}_{16}[15, 5]$, chương trình còn rút ngẫu nhiên 1000 bộ năm cột và lần nào cũng thấy hạng bằng 5.
 
 ::: figure fig:rsb-vandermonde {fig=d5-rsb-vandermonde width=0.95}
@@ -63,9 +72,12 @@ Cho $1 \le k \le n \le q$, cho $\alpha_1, \dots, \alpha_n \in \mathbb{F}_q$ phâ
 $$ \{ (v_1 f(\alpha_1), \dots, v_n f(\alpha_n)) : f \in \mathbb{F}_q[x], \ \deg f < k \} . $$
 :::
 
+::: lean def:rsb-grs
+:::
+
 Mã này tương đương với $\operatorname{RS}_q[n, k]$ theo nghĩa của @def:lcod-equivalent. Vậy nó cũng là một mã $[n, k, n - k + 1]_q$.
 
-::: theorem thm:rsb-grs-dual (Mã đối ngẫu của một mã GRS) {lean="none: needs the sum of the values of a polynomial over the nodes with the Lagrange weights and a count of dimensions; the proof is long"}
+::: theorem thm:rsb-grs-dual (Mã đối ngẫu của một mã GRS) {lean="none: chứng minh cần tổng các giá trị của một đa thức tại các nút với trọng số Lagrange, và một phép đếm số chiều; chứng minh dài"}
 Cho $1 \le k < n$, và xét mã GRS có số chiều $k$ với các điểm $\alpha_i$ và các hệ số nhân $v_i$. Mã đối ngẫu của nó là mã GRS có số chiều $n - k$ với cùng các điểm đó và các hệ số nhân
 $$ u_i = \Bigl( v_i \prod_{j \ne i} (\alpha_i - \alpha_j) \Bigr)^{-1} \qquad (1 \le i \le n) . $$ {#eq:rsb-dual-multipliers}
 :::

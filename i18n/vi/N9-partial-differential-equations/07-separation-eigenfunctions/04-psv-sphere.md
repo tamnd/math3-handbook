@@ -1,7 +1,7 @@
 ---
 title: "Mặt cầu và hình cầu"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/04-psv-sphere.md
-source_hash: "b0854b61"
+source_hash: "00532b19"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $S$ là mặt cầu đơn vị trong $\mathbb{R}^3$ và $r = |x|$. Trong m�
 
 ::: definition def:psv-spherical-harmonic (Hàm điều hòa cầu)
 Một **hàm điều hòa cầu** bậc $l$ là thu hẹp lên $S$ của một đa thức $p \in \mathcal{H}_l$.
+:::
+
+::: lean def:psv-spherical-harmonic
 :::
 
 Vì $p(x) = r^l p(x/r)$ nên đa thức và thu hẹp của nó xác định lẫn nhau. Với $l = 2$, có năm hàm độc lập (@ex:plp-degree-two).

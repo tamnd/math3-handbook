@@ -35,6 +35,9 @@ Let $b \in \mathbb{F}_2^m$. The product $\prod_{i=1}^{m} (x_i + b_i + 1)$ is 1 a
 There are $2^m$ sets $S$, so there are $2^{2^m}$ choices of the coefficients. There are also $2^{2^m}$ functions. Each function comes from at least one choice, so it comes from exactly one.
 :::
 
+::: lean prop:rmc-polynomials
+:::
+
 The right side of @eq:rmc-polynomial is a [[multivariate-polynomial-ring|polynomial in $m$ variables]] of degree at most 1 in each variable. In this chapter we call such a polynomial reduced. So a word of length $2^m$ has a degree, the degree of its reduced polynomial. For example, the word $00011110$ is $x_3 + x_1 x_2$, of degree 2.
 
 The 64 words of @fig:rmc-opening are the words of degree at most 1 for $m = 5$.

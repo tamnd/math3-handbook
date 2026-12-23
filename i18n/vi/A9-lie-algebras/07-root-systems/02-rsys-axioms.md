@@ -1,7 +1,7 @@
 ---
 title: "Các tiên đề"
 source: content/A9-lie-algebras/07-root-systems/02-rsys-axioms.md
-source_hash: "d74b87d8"
+source_hash: "41839135"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,10 +25,16 @@ Một **hệ nghiệm** trong một không gian euclid $E$ là một tập con $
 - (R4) Nếu $\alpha, \beta \in \Phi$, thì $\langle\beta, \alpha\rangle \in \mathbb{Z}$.
 :::
 
+::: lean def:rsys-root-system
+:::
+
 Theo (R3), $-\alpha = s_\alpha(\alpha)$ là một nghiệm khi $\alpha$ là nghiệm. Vậy các bội của $\alpha$ trong $\Phi$ đúng là $\alpha$ và $-\alpha$. Với (R3) chỉ cần kiểm tra $s_\alpha(\Phi) \subseteq \Phi$, vì $s_\alpha$ là đơn ánh và $\Phi$ hữu hạn.
 
 ::: definition def:rsys-rank (Hạng)
 Đại lượng **hạng của hệ nghiệm** $\Phi$ trong $E$ là số chiều của $E$.
+:::
+
+::: lean def:rsys-rank
 :::
 
 Trong hạng $1$ một hệ nghiệm là $\{\alpha, -\alpha\}$ với một $\alpha \neq 0$ nào đó, theo (R2), và mỗi tập như vậy là một hệ nghiệm. Nó có tên $A_1$.
@@ -61,6 +67,9 @@ Hệ nghiệm $B_2$. Bốn nghiệm ngắn chỉ đến các trung điểm của
 Cho $\Phi$ và $\Phi'$ là các hệ nghiệm trong $E$ và $E'$. Một đẳng cấu từ $\Phi$ đến $\Phi'$ là một đẳng cấu tuyến tính $f \colon E \to E'$ với $f(\Phi) = \Phi'$ và $\langle f(\beta), f(\alpha) \rangle = \langle\beta, \alpha\rangle$ với mọi $\alpha, \beta \in \Phi$.
 :::
 
+::: lean def:rsys-isomorphism
+:::
+
 Ánh xạ $f$ giữ nguyên các số nguyên, và nó không nhất thiết giữ nguyên độ dài. Chẳng hạn, $v \mapsto 2v$ là một đẳng cấu từ $\Phi$ đến $2\Phi$. Trong $A_1 \times A_1$ ta thậm chí có thể co giãn hai đường thẳng theo hai số khác nhau. Một đẳng cấu tương thích với các phép phản xạ: $f(s_\alpha(\beta)) = f(\beta) - \langle\beta, \alpha\rangle f(\alpha) = s_{f(\alpha)}(f(\beta))$ với các nghiệm $\beta$, và do đó $f \circ s_\alpha = s_{f(\alpha)} \circ f$ trên $E$, vì các nghiệm sinh ra $E$.
 
 ## Các nghiệm của một đại số Lie
@@ -73,12 +82,18 @@ Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$ với một đ�
 Tập $\Phi$ hữu hạn, vì $L$ hữu hạn chiều. Nó khác rỗng, vì nếu không thì $L = H$ sẽ abel, mà một đại số nửa đơn không abel. Nó không chứa $0$ theo định nghĩa của nghiệm (@def:rtsp-root), và nó sinh ra $E$ theo định nghĩa của $E$. Đây là (R1). Với (R2), @thm:rtsp-dim-one nói rằng $c\alpha \in \Phi$ với $c \in \mathbb{C}$ chỉ có thể xảy ra khi $c = \pm1$. Phần 3 của @thm:rtsp-euclidean nói rằng $\langle\beta, \alpha\rangle \in \mathbb{Z}$ và $s_\alpha(\beta) \in \Phi$ với mọi $\alpha, \beta \in \Phi$. Đây là (R4) và (R3). Theo phần 1 của cùng định lý đó, $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$.
 :::
 
+::: lean thm:rsys-from-lie
+:::
+
 Theo @eq:rtsp-cartan-integer số nguyên $\langle\beta, \alpha\rangle$ là $\beta(h_\alpha)$. Đại số con $H$ không duy nhất. Theo @thm:rtsp-conjugacy, mà ta đã phát biểu không chứng minh, một tự đẳng cấu của $L$ đưa một lựa chọn của $H$ đến một lựa chọn bất kỳ khác. Một tự đẳng cấu giữ nguyên dạng Killing, nên các hệ nghiệm của hai lựa chọn đẳng cấu với nhau. Ta không dùng sự kiện này.
 
 ## Hệ nghiệm đối ngẫu
 
 ::: definition def:rsys-dual (Hệ nghiệm đối ngẫu)
 Cho $\Phi$ là một hệ nghiệm. Đối nghiệm của $\alpha \in \Phi$ là vectơ $\alpha^\vee = 2\alpha/(\alpha, \alpha)$. Tập $\Phi^\vee = \{\alpha^\vee : \alpha \in \Phi\}$ là **hệ nghiệm đối ngẫu** của $\Phi$.
+:::
+
+::: lean def:rsys-dual
 :::
 
 Vậy $\langle v, \alpha\rangle = (v, \alpha^\vee)$. Trong trường hợp của một đại số Lie, đối nghiệm trong Chương 6 là phần tử $h_\alpha = 2t_\alpha/(\alpha, \alpha)$ của $H$. Đẳng cấu $\lambda \mapsto t_\lambda$ từ $H^*$ đến $H$ đưa $\alpha^\vee$ đến $h_\alpha$, nên hai nghĩa khớp nhau.
@@ -95,6 +110,9 @@ $$ s_\alpha(\beta^\vee) = \frac{2s_\alpha(\beta)}{(\beta, \beta)} = \frac{2s_\al
 và (R3) đúng. Từ $(\alpha^\vee, \alpha^\vee) = 4/(\alpha, \alpha)$ ta được
 $$ \langle\beta^\vee, \alpha^\vee\rangle = \frac{2(\beta^\vee, \alpha^\vee)}{(\alpha^\vee, \alpha^\vee)} = 2 \cdot \frac{4(\beta, \alpha)}{(\beta, \beta)(\alpha, \alpha)} \cdot \frac{(\alpha, \alpha)}{4} = \frac{2(\alpha, \beta)}{(\beta, \beta)} = \langle\alpha, \beta\rangle, $$
 là một số nguyên. Cuối cùng $(\alpha^\vee)^\vee = \tfrac{(\alpha, \alpha)}{4} \cdot 2\alpha^\vee = \alpha$.
+:::
+
+::: lean prop:rsys-dual
 :::
 
 Một nghiệm dài có một đối nghiệm ngắn. Với $B_2$ các đối nghiệm là $\pm2\varepsilon_i$ và $\pm\varepsilon_1 \pm \varepsilon_2$, nên bốn nghiệm trên các trục bây giờ là các nghiệm dài. Đây là các nghiệm của $\mathfrak{sp}_4$ (@ex:rtsp-sp4). Ánh xạ $\alpha \mapsto \alpha^\vee$ không tuyến tính: $\varepsilon_1 + \varepsilon_2$ là tổng của $\varepsilon_1$ và $\varepsilon_2$, và đối nghiệm của nó không phải là tổng của các đối nghiệm của chúng.

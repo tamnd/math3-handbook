@@ -1,7 +1,7 @@
 ---
 title: "Phép dán"
 source: content/G13-schemes/03-schemes-and-gluing/04-schm-gluing.md
-source_hash: "099a2757"
+source_hash: "71259f31"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ L = A[x_0^{\pm 1}, \dots, x_n^{\pm 1}] , \qquad A_i = A\Bigl[ \frac{x_0}{x_i}
 Có $n$ thương $x_j/x_i$ với $j \ne i$, và chúng độc lập đại số trên $A$. Vậy $A_i$ là một vành đa thức theo $n$ biến. Với $i \ne j$ ta có $x_l/x_j = (x_l/x_i)(x_j/x_i)^{-1}$. Do đó
 $$ A_i\Bigl[\Bigl( \frac{x_j}{x_i} \Bigr)^{-1}\Bigr] = A_j\Bigl[\Bigl( \frac{x_i}{x_j} \Bigr)^{-1}\Bigr] =: A_{ij} \qquad \text{như các vành con của } L . $$ {#eq:schm-overlap}
 
-::: definition def:schm-projective-space (Không gian xạ ảnh trên một vành)
+::: definition def:schm-projective-space (Không gian xạ ảnh trên một vành) {lean="none: Mathlib không có không gian xạ ảnh trên một vành như một lược đồ"}
 Cho $A$ là một vành và $n \ge 0$. Đặt $U_i = \operatorname{Spec} A_i$ với $i = 0, \dots, n$, đặt $U_{ij} = D(x_j/x_i) = \operatorname{Spec} A_{ij} \subseteq U_i$, và cho $\varphi_{ij} : U_{ij} \to U_{ji}$ là cấu xạ ứng với ánh xạ đồng nhất của $A_{ij}$. Lược đồ $\mathbb{P}^n_A$ được dán từ dữ liệu này gọi là **không gian xạ ảnh n chiều trên một vành** $A$. Nó có một cấu xạ $\mathbb{P}^n_A \to \operatorname{Spec} A$.
 :::
 
@@ -64,7 +64,7 @@ Mặt phẳng xạ ảnh từ ba mặt phẳng afin. Trái: các điểm của $
 
 Nếu $A = k$ là một trường thì tập $\mathbb{P}^n_k(k)$ gồm các $k$-cấu xạ $\operatorname{Spec} k \to \mathbb{P}^n_k$ là không gian xạ ảnh của G7. Nếu $A = 0$ thì mọi $U_i$ đều rỗng, và $\mathbb{P}^n_0 = \varnothing$. Với $n = 0$ có một mảnh $\operatorname{Spec} A$. Một đồng cấu $A \to B$ cho một cấu xạ $\mathbb{P}^n_B \to \mathbb{P}^n_A$, được dán từ các cấu xạ $\operatorname{Spec} B_i \to \operatorname{Spec} A_i$.
 
-::: proposition prop:schm-projective-functions (Các hàm trên không gian xạ ảnh)
+::: proposition prop:schm-projective-functions (Các hàm trên không gian xạ ảnh) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $A$ là một vành và $n \ge 0$. Khi đó $\Gamma(\mathbb{P}^n_A, \mathcal{O}) = A$. Nếu $n \ge 1$ và $A \ne 0$ thì $\mathbb{P}^n_A$ không phải là afin.
 :::
 

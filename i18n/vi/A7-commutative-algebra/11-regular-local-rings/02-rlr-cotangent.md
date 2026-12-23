@@ -2,7 +2,7 @@
 title: "Không gian đối tiếp xúc Zariski"
 label: sec:rlr-cotangent
 source: content/A7-commutative-algebra/11-regular-local-rings/02-rlr-cotangent.md
-source_hash: "118f8f5c"
+source_hash: "da60e120"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương. Thương $\mathfrak{
 **Không gian đối tiếp xúc Zariski** của một vành địa phương $(A, \mathfrak{m}, k)$ là $k$-không gian vectơ $\mathfrak{m}/\mathfrak{m}^2$.
 :::
 
+::: lean def:rlr-cotangent
+:::
+
 Một phần tử $f \in \mathfrak{m}$ là một hàm triệt tiêu tại điểm đang xét. Lớp $\bar f \in \mathfrak{m}/\mathfrak{m}^2$ của nó là hạng tử tuyến tính của nó, như @fig:rlr-cotangent cho thấy với mặt phẳng. Nếu $g \in A$ có giá trị $c \in k$ tại điểm ấy, thì $\overline{gf} = c\bar f$. Không gian đối ngẫu là không gian tiếp xúc, được nghiên cứu trong G7.
 
 ::: figure fig:rlr-cotangent {fig=a7-rlr-cotangent width=0.62}
@@ -23,6 +26,9 @@ Các đơn thức của $k[x, y]$ xếp theo số mũ. Miền ghi $\mathfrak{m}^
 
 ::: definition def:rlr-edim (Chiều nhúng)
 **Chiều nhúng** của một vành địa phương Noether $(A, \mathfrak{m}, k)$ là $\operatorname{edim} A = \dim_k \mathfrak{m}/\mathfrak{m}^2$.
+:::
+
+::: lean def:rlr-edim
 :::
 
 ::: proposition prop:rlr-dim-edim (Chiều và chiều nhúng)
@@ -37,6 +43,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether.
 2. Theo phần 1, $\mathfrak{m}$ có $\operatorname{edim} A$ phần tử sinh. Đây là cận @eq:hsam-embedding, hay định lý độ cao Krull (@cor:kpit-local-finite).
 :::
 
+::: lean prop:rlr-dim-edim
+:::
+
 A6 đã báo trước con số $\dim_k \mathfrak{m}/\mathfrak{m}^2$ ở cuối chương về bổ đề Nakayama. Ở đó nó đếm các phần tử sinh. Ở đây nó còn đo xem một điểm cần bao nhiêu tọa độ.
 
 ## Chia cho một phần tử
@@ -47,6 +56,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether và $I \subse
 
 ::: proof
 Iđêan tối đại của $A/I$ là $\mathfrak{m}/I$, và bình phương của nó là $(\mathfrak{m}^2 + I)/I$. Vậy không gian đối tiếp xúc của $A/I$ là $\mathfrak{m}/(\mathfrak{m}^2 + I)$, thương của $\mathfrak{m}/\mathfrak{m}^2$ theo $W$. Nếu $I = (x)$, thì $W$ sinh bởi $\bar x$.
+:::
+
+::: lean lem:rlr-cut
 :::
 
 ## Đọc từ các phương trình
@@ -61,6 +73,9 @@ trong đó $r$ là số chiều của không gian sinh bởi các phần tuyến
 
 ::: proof
 Đặt $\mathfrak{n} = (x_1, \dots, x_n)$. Môđun $\mathfrak{n}/(\mathfrak{n}^2 + I)$ bị $\mathfrak{n}$ linh hóa, nên các phần tử của $P \setminus \mathfrak{n}$ tác động lên nó một cách khả nghịch. Phép địa phương hóa không làm nó thay đổi, và nó là không gian đối tiếp xúc của $A$. Phép lấy phần tuyến tính là một toàn ánh từ $\mathfrak{n}$ lên không gian $n$ chiều các dạng tuyến tính, với hạt nhân $\mathfrak{n}^2$. Phần tuyến tính của $\sum_i g_i f_i$ là tổng $\sum_i g_i(0)$ nhân với phần tuyến tính của $f_i$, vì $f_i(0) = 0$. Vậy ảnh của $I$ là không gian sinh bởi các phần tuyến tính của các $f_i$, và thương có số chiều $n - r$.
+:::
+
+::: lean lem:rlr-linear
 :::
 
 ::: example ex:rlr-edim (Bốn vành địa phương tại gốc tọa độ)

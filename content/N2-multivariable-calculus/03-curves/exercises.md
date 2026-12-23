@@ -57,6 +57,9 @@ A curve in [polar form]{.idx} is $\boldsymbol{\gamma}(\theta) = (f(\theta)\cos\t
 In Mathlib, `HasDerivAt f f' t` says that the function `f` of a real variable has the derivative `f'` at `t`, and the plane can be the product type `ℝ × ℝ`. Prove in Lean that the curve $t \mapsto (\cos t, \sin t)$ in `ℝ × ℝ` has the derivative $(-\sin t, \cos t)$ at each $t$. Then prove that $(-\sin t)^2 + (\cos t)^2 = 1$, so that the Euclidean speed is 1.
 :::
 
+::: lean exr:cur-circle-lean
+:::
+
 ::: exercise exr:cur-lipschitz-rectifiable {level=3}
 Let $f(t) = t^2\sin(1/t)$ for $t > 0$ and $f(0) = 0$, and let $\boldsymbol{\gamma}(t) = (t, f(t))$ on $[0, 1]$.
 

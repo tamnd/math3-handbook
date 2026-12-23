@@ -1,7 +1,7 @@
 ---
 title: "Phân tích không gian nghiệm"
 source: content/A9-lie-algebras/06-root-space-decomposition/05-rtsp-decomposition.md
-source_hash: "a48f7588"
+source_hash: "26f967da"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Từ đây đến cuối chương, $H$ là một đại số con xuyến tối �
 Một **nghiệm của đại số Lie** $L$ đối với $H$ là một trọng khác không của môđun phụ hợp đối với $H$. Vậy $\alpha \in H^*$ là một nghiệm khi và chỉ khi $\alpha \neq 0$ và $L_\alpha \neq 0$. Tập mọi nghiệm là $\Phi$.
 :::
 
+::: lean def:rtsp-root
+:::
+
 ::: definition def:rtsp-root-space (Không gian nghiệm)
 Với $\alpha \in \Phi$ không gian trọng $L_\alpha = \{x \in L : [h, x] = \alpha(h)x \text{ với mọi } h \in H\}$ là **không gian nghiệm** của $\alpha$. Các phần tử khác không của nó là các vectơ nghiệm của $\alpha$.
+:::
+
+::: lean def:rtsp-root-space
 :::
 
 Hàm $0$ là một trọng của môđun phụ hợp, nhưng nó không phải là một nghiệm. Không gian trọng của nó có một vai trò khác: nó là $H$.
@@ -32,6 +38,9 @@ $$ L = H \oplus \bigoplus_{\alpha \in \Phi} L_\alpha . $$ {#eq:rtsp-decompositio
 
 ::: proof
 Theo @prop:rtsp-weight-decomposition, $L$ là tổng trực tiếp của hữu hạn không gian trọng của môđun phụ hợp. Các trọng khác không là các nghiệm, và $L_0 = C_L(H) = H$ theo @thm:rtsp-centralizer. Phần 1 là @prop:rtsp-toral-abelian và định nghĩa của $L_\alpha$. Phần 2 là @prop:rtsp-additive với $L_0 = H$, trong đó $L_{\alpha + \beta} = 0$ khi $\alpha + \beta$ không phải là một trọng. Phần 3 là @prop:rtsp-orthogonality.
+:::
+
+::: lean prop:rtsp-decomposition
 :::
 
 ::: example ex:rtsp-sln-roots (Các nghiệm của $\mathfrak{sl}_n$)
@@ -58,6 +67,9 @@ $$ \kappa(h, h') = \sum_{\alpha \in \Phi} \dim(L_\alpha)\,\alpha(h)\alpha(h') . 
 
 ::: proof
 Toán tử $\operatorname{ad} h \operatorname{ad} h'$ bằng $0$ trên $H$ và nhân $L_\alpha$ với $\alpha(h)\alpha(h')$. Vết của nó là tổng ở vế phải.
+:::
+
+::: lean prop:rtsp-form-sum
 :::
 
 ::: example ex:rtsp-form-sum (Một phép kiểm tra trong $\mathfrak{sl}_3$)

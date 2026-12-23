@@ -1,7 +1,7 @@
 ---
 title: "Một mã có thể lớn đến đâu"
 source: content/D5-coding-theory/04-bounds/01-cbd-opening.md
-source_hash: "ab4f2907"
+source_hash: "5248acc8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Người thiết kế cố định độ dài $n$ và số lỗi cần sửa. Đ
 
 ::: definition def:cbd-aqnd (Kích thước lớn nhất của một mã)
 Cho $q \ge 2$ và $1 \le d \le n$, và cho $Q$ là một bảng chữ cái có $q$ chữ cái. Khi đó $A_q(n, d)$ là số từ lớn nhất của một tập $C \subseteq Q^n$ trong đó hai từ khác nhau bất kỳ có khoảng cách ít nhất là $d$.
+:::
+
+::: lean def:cbd-aqnd
 :::
 
 Tập $\{aa \dots a : a \in Q\}$ có $q$ từ, đôi một cách nhau $n$, nên $A_q(n, d) \ge q$. Một mã có kích thước $A_q(n, d)$ có thể có khoảng cách tối thiểu lớn hơn $d$. Nhưng khi đó có một mã cùng kích thước với khoảng cách tối thiểu đúng bằng $d$ (@exr:cbd-exact-distance). Vậy $A_q(n, d)$ cũng là số $M$ lớn nhất sao cho có một mã $(n, M, d)_q$.
@@ -24,7 +27,7 @@ Với $n = 7$, mã có 16 từ là mã Hamming của A1. Với $n = 8$, đồ th
 
 Tìm kiếm trên các tập con của $2^n$ từ là vô vọng khi $n$ lớn. Ngay cả bảng với $q = 2$ cũng sớm có những ô trống. Vì vậy ta đi tìm các cận. Ba phép đổi độ dài đơn giản sau đây rất có ích.
 
-::: lemma lem:cbd-change-length (Đổi độ dài) {lean="none: several inequalities from shortened and punctured codes with case splits; the proof is long"}
+::: lemma lem:cbd-change-length (Đổi độ dài) {lean="none: phát biểu gồm nhiều bất đẳng thức từ mã rút ngắn và mã đục lỗ, phải chia nhiều trường hợp; chứng minh dài"}
 Cho $q \ge 2$ và $n \ge 2$.
 
 1. Nếu $2 \le d \le n$ thì $A_q(n, d) \le A_q(n - 1, d - 1)$.

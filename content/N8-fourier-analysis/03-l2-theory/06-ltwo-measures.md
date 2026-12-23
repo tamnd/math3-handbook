@@ -34,6 +34,9 @@ A sequence $(c_n)_{n \in \mathbb{Z}}$ of complex numbers is a **positive definit
 $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{for every } N \ge 0 \text{ and all } z_0, \dots, z_N \in \mathbb{C} . $$
 :::
 
+::: lean def:ltwo-positive-definite
+:::
+
 So each Toeplitz matrix $(c_{j-k})_{j,k=0}^{N}$ is positive semidefinite. With $N = 0$ we get $c_0 \ge 0$. Since the form is real, the matrices are Hermitian, so $c_{-m} = \overline{c_m}$. The $2 \times 2$ matrix of the indices $0$ and $m$ has determinant $c_0^2 - |c_m|^2 \ge 0$, so $|c_m| \le c_0$.
 
 ::: theorem thm:ltwo-herglotz (Herglotz's theorem) {lean="none: Mathlib has no positive definite sequences and no Herglotz theorem"}

@@ -4290,7 +4290,7 @@ Terms that the plan homes, by chapter:
 | 3 | intersection number modulo 2; winding number modulo 2 | số giao modulo 2; số vòng quấn modulo 2 |
 | 3 | one-sided curve; separation theorem for hypersurfaces | đường cong một phía; định lý tách cho siêu mặt |
 | 4 | preimage orientation; oriented intersection number; Hopf degree theorem | định hướng nghịch ảnh; số giao định hướng; định lý Hopf về bậc |
-| 4 | index of a zero of a vector field; Poincaré-Hopf theorem for manifolds | chỉ số của không điểm của trường vectơ; định lý Poincaré-Hopf cho đa tạp |
+| 4 | index of an isolated zero; Poincaré-Hopf theorem for manifolds | chỉ số của không điểm cô lập; định lý Poincaré-Hopf cho đa tạp |
 | 4 | Thom form; Euler number of a vector bundle; dual form of a submanifold | dạng Thom; số Euler của phân thớ vectơ; dạng đối ngẫu của đa tạp con |
 | 4 | Lefschetz fixed point formula; linking number; Gauss linking integral | công thức điểm bất động Lefschetz; số móc nối; tích phân móc nối Gauss |
 | 5 | isotopy of embeddings; ambient isotopy; isotopy extension theorem | phép đẳng luân của các phép nhúng; phép đẳng luân của không gian bao quanh; định lý mở rộng đẳng luân |

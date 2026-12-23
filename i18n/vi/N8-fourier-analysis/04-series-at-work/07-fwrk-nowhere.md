@@ -1,7 +1,7 @@
 ---
 title: "Một hàm liên tục không có đạo hàm"
 source: content/N8-fourier-analysis/04-series-at-work/07-fwrk-nowhere.md
-source_hash: "aaac8e6a"
+source_hash: "423ee51e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các trung bình Fejér làm giảm mọi hệ số trừ $\hat f(0)$. Một tru
 
 ::: definition def:fwrk-vallee-poussin (Nhân de la Vallée Poussin)
 Với $N \ge 0$, ta gọi $T_N = 2 F_{2N+1} - F_N$ là **nhân de la Vallée Poussin**, trong đó $F_N$ là nhân Fejér.
+:::
+
+::: lean def:fwrk-vallee-poussin
 :::
 
 Theo phần 2 của @prop:fejr-fejer-formula, các hệ số của $T_N$ là

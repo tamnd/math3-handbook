@@ -20,6 +20,9 @@ Let $f \in L^2(\mathbb{T})$.
 Part 1: the inequality is the first identity of @eq:ltwo-projection with $P = \sigma_N f$. Part 2 of Fejér's theorem (@thm:fejr-fejer), with $p = 2$, gives $\lVert f - \sigma_N f \rVert_2 \to 0$. Part 2 follows from part 1 and the second identity of @eq:ltwo-projection. Part 3 follows from part 2.
 :::
 
+::: lean thm:ltwo-parseval-fejer
+:::
+
 The proof needs only that the Fejér kernels are good kernels (@def:fejr-good-kernel), which @prop:fejr-fejer-formula shows. A2 Section 8.7 drew the sums of $|c_k|^2$ for the sawtooth, which stay below $\frac{\pi^2}{12}$ (@fig:cip-bessel-bars), and left to analysis the proof that they reach it. Part 2 is that proof.
 
 @fig:ltwo-fejer compares the two errors for the square wave $f$. The error of $S_N f$ is the energy of the coefficients with $|n| > N$. The coefficients of $f - \sigma_N f$ are $\frac{|n|}{N + 1} \hat f(n)$ for $|n| \le N$ and $\hat f(n)$ for $|n| > N$, so its error is larger.
@@ -39,6 +42,9 @@ $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} \overline{f(\theta)} \, g(\theta) \, d\theta
 
 ::: proof
 The bound is the Cauchy-Schwarz inequality for sequences, with Bessel's inequality. By orthonormality, $\langle S_N f, S_N g \rangle = \sum_{|n| \le N} \overline{\hat f(n)} \hat g(n)$. By part 1 of @thm:ltwo-parseval-fejer, $S_N f \to f$ and $S_N g \to g$ in $L^2(\mathbb{T})$. The inner product is continuous, by the Cauchy-Schwarz inequality, so the left side tends to $\langle f, g \rangle$.
+:::
+
+::: lean prop:ltwo-polarized
 :::
 
 @exr:ltwo-polarized derives @eq:ltwo-polarized from @eq:ltwo-parseval by polarization instead, as part 4 of @thm:hilb-parseval does.

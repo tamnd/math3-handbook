@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo Jacobi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/06-ajac-inversion.md
-source_hash: "d62b1b21"
+source_hash: "784ee47c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $d \geq 1$. Nhóm đối xứng $S_d$ tác động lên $X^d$ bằng các ho
 
 ::: definition def:ajac-symmetric-power (Lũy thừa đối xứng)
 **Lũy thừa đối xứng của một mặt** $X$ với cấp $d$ là không gian $\operatorname{Sym}^d X = X^d / S_d$ với tôpô thương. Các điểm của nó là các ước hữu hiệu bậc $d$ trên $X$.
+:::
+
+::: lean def:ajac-symmetric-power
 :::
 
 Tại một điểm có hai thành phần bằng nhau, các tọa độ của $X^d$ không cho các bản đồ. Với $X = \mathbb{C}$ và $d = 2$, cặp không thứ tự $\{z_1, z_2\}$ được xác định khi biết $z_1 + z_2$ và $z_1 z_2$. Ý tưởng này dùng được trong trường hợp tổng quát.

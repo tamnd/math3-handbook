@@ -1,13 +1,16 @@
 ---
 title: "Mã và khả năng sửa lỗi của chúng"
 source: content/D5-coding-theory/01-codes-channel/03-chan-codes.md
-source_hash: "42fea3d6"
+source_hash: "c08c6b7c"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:chan-block-code (Mã khối)
 Cho $A$ là một bảng chữ cái có $q \ge 2$ chữ cái và cho $n \ge 1$. Một **mã khối** độ dài $n$ trên $A$ là một tập con khác rỗng $C \subseteq A^n$. Các phần tử của nó là các **từ mã**. Ta gọi $C$ là mã nhị phân khi $q = 2$, và là mã $q$-phân trong trường hợp tổng quát.
+:::
+
+::: lean def:chan-block-code
 :::
 
 Bên gửi ánh xạ một-một $M$ thông điệp lên $M$ từ mã. Kênh giao một từ $y \in A^n$, và bên nhận phải đoán từ mã.
@@ -18,10 +21,16 @@ $$ d(C) = \min \{ d(c, c') : c, c' \in C, \ c \ne c' \} . $$
 Một mã độ dài $n$ có $M$ từ mã và khoảng cách tối thiểu $d$ trên $q$ chữ cái là một mã $(n, M, d)_q$, hoặc một mã $(n, M, d)$ khi $q = 2$.
 :::
 
+::: lean def:chan-min-distance
+:::
+
 Mã lặp $\{000, 111\}$ là một mã $(3, 2, 3)$, và mã mà phép tìm kiếm tìm được ở độ dài 6 là một mã $(6, 8, 3)$. Mã Hamming của A1 là một mã $(7, 16, 3)$: phép thử của gói chương trình kiểm tra cả 120 cặp từ của nó. Mã chẵn lẻ của A1 (@ex:parity-code), gồm các từ độ dài 3 có một số chẵn chữ số 1, là một mã $(3, 4, 2)$.
 
 ::: definition def:chan-rate (Tốc độ và khoảng cách tương đối)
 **Tốc độ của mã** $C$ độ dài $n$ có $M$ từ mã trên $q$ chữ cái là $R = (\log_q M)/n$. **Khoảng cách tương đối** của nó là $\delta = d(C)/n$.
+:::
+
+::: lean def:chan-rate
 :::
 
 Một mã có $M = q^k$ từ mã mang $k$ chữ cái của thông điệp trong $n$ chữ cái, nên $R = k/n$. Mã Hamming có tốc độ $4/7$ và khoảng cách tương đối $3/7$. Ta muốn cả $R$ và $\delta$ đều gần 1, và Chương 4 chỉ ra rằng điều đó không thể xảy ra.
@@ -30,6 +39,9 @@ Một mã có $M = q^k$ từ mã mang $k$ chữ cái của thông điệp trong 
 
 ::: definition def:chan-nearest (Giải mã theo từ mã gần nhất)
 Cho $C \subseteq A^n$ là một mã. Phép **giải mã theo từ mã gần nhất** đưa một từ nhận được $y \in A^n$ về một từ mã $c \in C$ có $d(y, c)$ nhỏ nhất có thể. Khi nhiều từ mã cùng gần nhất, bộ giải mã có thể báo thất bại hoặc chọn một từ theo một quy tắc cố định.
+:::
+
+::: lean def:chan-nearest
 :::
 
 Quy tắc này giả sử rằng ít lỗi có khả năng xảy ra hơn nhiều lỗi, và @sec:chan-channel chỉ ra khi nào điều đó đúng.
@@ -41,6 +53,9 @@ Quy tắc này giả sử rằng ít lỗi có khả năng xảy ra hơn nhiều
 4. | nếu $e < \mathit{best}$, đặt $b \leftarrow i$, $\mathit{best} \leftarrow e$ và đánh dấu $b$ là duy nhất
 5. | ngược lại, nếu $e = \mathit{best}$, đánh dấu $b$ là không duy nhất
 6. trả về $b$ và dấu của nó
+:::
+
+::: lean alg:chan-nearest
 :::
 
 ```go file=examples/D5/channel/channel.go region=nearest
@@ -75,6 +90,9 @@ $$ 2t + 1 \le d(c, c') \le d(c, y) + d(y, c') \le t + d(y, c') , $$
 nên $d(y, c') \ge t + 1 > d(y, c)$.
 :::
 
+::: lean thm:chan-correct-detect
+:::
+
 Vậy các quả cầu $B(c, t)$ với $c \in C$ không giao nhau, và bộ giải mã đưa mỗi quả cầu về tâm của nó, như trong @fig:chan-balls. Cả hai cận đều chặt: $d$ lỗi có thể biến một từ mã thành một từ mã khác, và $t$ lỗi với $2t \ge d$ có thể dừng ở giữa đường (@exr:chan-correct-sharp).
 
 ::: figure fig:chan-balls {fig=d5-chan-balls width=1}
@@ -99,6 +117,9 @@ Cho $C$ có khoảng cách tối thiểu $d$. Giả sử một từ mã $c$ đư
 
 ::: proof
 Cho $d_S(u, v)$ đếm số vị trí mà ở đó $u$ và $v$ khác nhau trong tập $S$ gồm $n - e$ vị trí không bị xóa. Với các từ mã $c \ne c'$, có nhiều nhất $e$ vị trí mà chúng khác nhau nằm ngoài $S$, nên $d_S(c, c') \ge d - e \ge 2t + 1$. Khoảng cách $d_S$ thỏa mãn bất đẳng thức tam giác, nên chứng minh phần 2 của @thm:chan-correct-detect áp dụng được cho $d_S$.
+:::
+
+::: lean prop:chan-erasures
 :::
 
 Mã Hamming sửa được hai ký hiệu bị xóa, hoặc một lỗi, nhưng không phải lúc nào cũng sửa được một lỗi kèm một ký hiệu bị xóa. Gửi $0000000$, xóa bit 1 và lật bit 2. Trên các vị trí không bị xóa, từ nhận được $?100000$ khác $0000000$ ở một vị trí và khác $1110000$ ở một vị trí. Hàm `NearestErasures` của gói chương trình giải mã theo cách này.

@@ -10,6 +10,9 @@ The angles of a fundamental polygon are fixed by the elliptic points, and the an
 A **cusp of a Fuchsian group** $\Gamma$ is a point of $\mathbb{R} \cup \{ \infty \}$ that is the fixed point of a parabolic element of $\Gamma$.
 :::
 
+::: lean def:fuch-cusp
+:::
+
 A *fundamental polygon* of $\Gamma$ is a geodesic polygon $P$, perhaps with vertices at infinity, that is a fundamental domain and has a side pairing by elements of $\Gamma$. For instance, a compact Dirichlet domain is one, by @thm:fuch-dirichlet. The modular domain $F$ is one, with one vertex at infinity, the cusp $\infty$.
 
 Add to $P$ its vertices at infinity and glue the sides. The result is a closed surface by @prop:cw-word-surface. Each $g_s$ reverses the direction in which we go round $P$, so in the word of $P$ each letter occurs once with each exponent. So by @thm:cw-classification the surface is $S^2$ or some $M_g$, and it has a genus $g$. Let $v \in H$ be a vertex of $P$ with the cycle $v_1, \dots, v_n$, and let $m = |\Gamma_v|$. If we go round $v$ across the sides as in Section 10.4, we meet only polygons $hP$ with $h v_k = v$ for some $k$. They fill a disc round $v$ once, so no other $hP$ contains $v$. For each $k$ there are $m$ such $h$. So the angle sum of the cycle is $\frac{2 \pi}{m}$.

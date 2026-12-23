@@ -16,10 +16,16 @@ The Lipschitz bound is @prop:ms-distance-to-set-lipschitz. It gives $|\nabla d_K
 Let $y$ be a nearest point, let $r = |x - y| = d_K(x) > 0$ and $e = \frac{x - y}{r}$. For $0 < h < r$ the point $x - he$ has the distance $r - h$ from $y$, so $d_K(x - he) \le r - h$. Hence $d_K(x) - d_K(x - he) \ge h$, and division by $h$ and $h \to 0$ give $\nabla d_K(x) \cdot e \ge 1$. By the inequality of Cauchy and Schwarz, $|\nabla d_K(x)| \ge 1$, so it is $1$, and equality in that inequality gives $\nabla d_K(x) = e$. So the gradient determines $y = x - re$.
 :::
 
+::: lean prop:phj-distance
+:::
+
 ::: definition def:phj-eikonal (Eikonal equation)
 Let $c$ be a positive continuous function on an open set $U \subseteq \mathbb{R}^n$. The equation
 $$ |\nabla u(x)| = \frac{1}{c(x)} $$ {#eq:phj-eikonal}
 is the **eikonal equation** with the speed $c$.
+:::
+
+::: lean def:phj-eikonal
 :::
 
 The name comes from the Greek word for image, because the equation governs the fronts of light in optics. A front of light passes $x$ with the speed $c(x)$ along its normal, at the time $u(x)$. By the proposition, $d_K$ is not differentiable at any $x \notin K$ with two nearest points.

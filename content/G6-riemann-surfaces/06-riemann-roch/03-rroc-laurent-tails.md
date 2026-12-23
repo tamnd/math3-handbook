@@ -16,6 +16,9 @@ Then $\mathcal{R}(D) \cap \mathcal{M}(X) = L(D)$. The larger space $\mathcal{R}(
 Let $D$ be a divisor on $X$. A **Laurent tail divisor** for $D$ is an element of the quotient space $\mathcal{T}(D) = \mathcal{R}/\mathcal{R}(D)$.
 :::
 
+::: lean def:rroc-laurent-tail
+:::
+
 Choose a chart $z_p$ centred at each $p$. Removing the terms of order at least $-D(p)$ from the germ $r_p$ does not change the class of $r$. So each element of $\mathcal{T}(D)$ is given by exactly one family of finite sums
 $$ \sum_{j < - D(p)} c_{p, j} \, z_p^{\, j} , $$ {#eq:rroc-tail}
 of which all but finitely many are $0$ (@fig:rroc-tails). For $D = 0$ these are the principal parts of the $r_p$. For $D(p) > 0$ the first terms of a pole are not recorded, and for $D(p) < 0$ also some terms of the regular part are.
@@ -32,6 +35,9 @@ A meromorphic function $f$ has the tails of its germs. We ask which tails arise 
 The **first cohomology of a divisor** $D$ on $X$ is the quotient space
 $$ H^1(D) = \mathcal{R}/(\mathcal{R}(D) + \mathcal{M}(X)) , $$ {#eq:rroc-h1}
 that is, $\mathcal{T}(D)$ modulo the tails of the meromorphic functions. Its dimension, which may at first be infinite, is written $h^1(D)$.
+:::
+
+::: lean def:rroc-h1
 :::
 
 The class of $r$ in $H^1(D)$ is $0$ exactly when there is $f \in \mathcal{M}(X)$ with $\operatorname{ord}_p(r_p - f) \geq - D(p)$ for each $p$.

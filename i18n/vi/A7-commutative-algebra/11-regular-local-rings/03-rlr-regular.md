@@ -2,7 +2,7 @@
 title: "Vành địa phương chính quy"
 label: sec:rlr-regular
 source: content/A7-commutative-algebra/11-regular-local-rings/03-rlr-regular.md
-source_hash: "89502b41"
+source_hash: "f6a2bdcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 
 ::: definition def:rlr-regular-local (Vành địa phương chính quy)
 Một vành địa phương Noether $(A, \mathfrak{m}, k)$ là một **vành địa phương chính quy** nếu $\operatorname{edim} A = \dim A$.
+:::
+
+::: lean def:rlr-regular-local
 :::
 
 Theo @prop:rlr-dim-edim, điều này nói rằng $\mathfrak{m}$ có một tập gồm $\dim A$ phần tử sinh. Cận $\dim A \le \operatorname{edim} A$ cho một phép thử tiện lợi: nếu $\mathfrak{m}$ có $r$ phần tử sinh và $\dim A \ge r$, thì $A$ chính quy với chiều $r$. Trong chiều $0$, định nghĩa đòi hỏi $\mathfrak{m} = 0$. Vậy các vành địa phương chính quy có chiều $0$ là các trường, và $k[x]/(x^2)$ không chính quy.
@@ -43,6 +46,9 @@ Ta chứng minh bằng quy nạp theo $i$ rằng $\mathfrak{n}_i$ sinh bởi $i$
 Vậy $\mathfrak{n} = \mathfrak{n}_n$ có $n$ phần tử sinh, và chúng sinh ra iđêan tối đại của $P_{\mathfrak{n}}$. Theo @cor:nlst-polynomial-dimension, độ cao của $\mathfrak{n}$ là $n$, và $\dim P_{\mathfrak{n}} = n$. Vậy $\operatorname{edim} P_{\mathfrak{n}} \le n = \dim P_{\mathfrak{n}}$, và $P_{\mathfrak{n}}$ chính quy.
 :::
 
+::: lean prop:rlr-polynomial-local
+:::
+
 Với $\mathfrak{n} = (x^2 + 1, y - x)$ trong $\mathbb{R}[x, y]$, trường thặng dư là $\mathbb{C}$. Chứng minh trên tìm ra $h_1 = x^2 + 1$ và $h_2 = y - x$. Không gian đối tiếp xúc có số chiều $2$ trên $\mathbb{C}$, và số chiều $4$ trên $\mathbb{R}$.
 
 ## Chiều một
@@ -55,6 +61,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether có chiều $
 Iđêan tối đại của một vành định giá rời rạc là iđêan chính theo @thm:dede-dvr, nên $\operatorname{edim} A \le 1 = \dim A$, và $A$ chính quy.
 
 Ngược lại, cho $\mathfrak{m} = (\pi)$. Trước hết ta chứng minh rằng $A$ là một miền nguyên. Nếu $\pi$ lũy linh, thì $\mathfrak{m}$ sẽ là iđêan nguyên tố duy nhất, và $\dim A = 0$. Vậy $\pi^n \ne 0$ với mọi $n$. Cho $a, b \in A$ khác không. Theo định lý giao Krull (@thm:acmp-krull-intersection), $\bigcap_n \mathfrak{m}^n = 0$. Vậy có một $r$ lớn nhất sao cho $a \in (\pi^r)$, và $a = u\pi^r$ với $u \notin \mathfrak{m}$, một phần tử khả nghịch. Tương tự $b = v\pi^s$ với một phần tử khả nghịch $v$. Khi đó $ab = uv\pi^{r+s} \ne 0$. Vậy $A$ là một miền nguyên có iđêan tối đại là iđêan chính, và @thm:dede-dvr áp dụng được.
+:::
+
+::: lean prop:rlr-dimension-one
 :::
 
 Vậy các vành địa phương chính quy tổng quát hóa các vành định giá rời rạc lên mọi chiều. Ở đây không cần giả thiết $A$ là một miền nguyên. Mục tiếp theo chứng minh điều đó trong mọi chiều.

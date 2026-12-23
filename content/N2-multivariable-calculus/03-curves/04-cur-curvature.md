@@ -70,6 +70,9 @@ The circle that fits a curve best at a point has the same tangent and the same c
 Let $\boldsymbol{\gamma}$ be a regular curve of class $C^2$ in the plane with curvature $\kappa(t) > 0$. Let $\mathbf{N}(t) = \mathbf{T}'/\kappa$ be the unit vector in the direction of $\mathbf{T}'$, the derivative taken with respect to arc length. The **osculating circle** of $\boldsymbol{\gamma}$ at $t$ is the circle with the radius $\rho = 1/\kappa(t)$ and the centre $\boldsymbol{\gamma}(t) + \rho \, \mathbf{N}(t)$.
 :::
 
+::: lean def:osculating-circle
+:::
+
 The number $\rho = 1/\kappa$ is the [radius of curvature]{.idx}, and the centre of the osculating circle is the [centre of curvature]{.idx}. The name comes from the Latin osculari, to kiss. The circle passes through $\boldsymbol{\gamma}(t)$, its tangent there is the tangent of the curve, and its curvature $1/\rho$ equals the curvature of the curve. @exr:cur-osculating-contact shows that no other circle agrees with the curve so closely. At a distance $h$ along the curve, the distance from the curve to the circle is at most of order $h^3$. For each other circle tangent to the curve it is of order $h^2$.
 
 ::: example ex:cur-osculating-parabola (Osculating circles of a parabola)

@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị giãn nở hai phía"
 source: content/D5-coding-theory/12-expander-codes/03-expc-expanders.md
-source_hash: "61ed1bb9"
+source_hash: "0df26c66"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,12 +13,18 @@ Cho $c \ge 1$, $0 < \gamma \le 1$ và $0 < \alpha < 1$. Một đồ thị hai ph
 $$ |N(S)| > \alpha c |S| \quad \text{với mọi tập khác rỗng } S \text{ gồm nhiều nhất } \gamma n \text{ vị trí.} $$ {#eq:expc-expansion}
 :::
 
+::: lean def:expc-expander
+:::
+
 Điều này đúng với một vị trí đơn lẻ, vì $|N(S)| = c$. Khi $\gamma n < 1$, điều kiện là rỗng. Nó không thể đúng với các tập lớn, vì $|N(S)| \le m$. Nếu $\alpha$ gần 1 thì hầu như không có hai cạnh nào đi ra từ một tập nhỏ gặp nhau.
 
 ## Láng giềng duy nhất
 
 ::: definition def:expc-unique-neighbour (Láng giềng duy nhất)
 Cho $S$ là một tập các vị trí. Một **láng giềng duy nhất** của $S$ là một phép kiểm tra được nối với đúng một vị trí của $S$.
+:::
+
+::: lean def:expc-unique-neighbour
 :::
 
 ::: theorem thm:expc-unique (Độ giãn nở cho láng giềng duy nhất)
@@ -29,6 +35,9 @@ Cho $G$ là một đồ thị giãn nở hai phía $(c, \gamma, \alpha)$ với $
 Gọi $u$ là số láng giềng duy nhất của $S$ (@fig:expc-expansion vẽ một tập với $u = 6$). Mỗi phép kiểm tra trong $|N(S)| - u$ phép kiểm tra còn lại của $N(S)$ có ít nhất hai cạnh tới $S$. Có $c|S|$ cạnh tại $S$, nên
 $$ c|S| \ge u + 2(|N(S)| - u) = 2|N(S)| - u . $$
 Vậy $u \ge 2|N(S)| - c|S| > (2\alpha - 1)c|S|$ theo @eq:expc-expansion. Với $\alpha \ge 1/2$, vế phải ít nhất là 0, nên $u > 0$.
+:::
+
+::: lean thm:expc-unique
 :::
 
 ::: figure fig:expc-expansion {fig=d5-expc-expansion width=0.72}
@@ -95,7 +104,7 @@ Các cận trên của tỉ số nhỏ nhất $|N(S)|/(c|S|)$ trong số các t�
 
 Các tập nhỏ có thể gặp vận rủi, như cặp vị trí trong $G_{1000}$ cho thấy. Với $n$ lớn và $c \ge 5$, điều này xảy ra với xác suất nhỏ, ngay cả với $\alpha = 3/4$.
 
-::: theorem thm:expc-random (Đồ thị ngẫu nhiên là đồ thị giãn nở) {lean="none: a union bound over all sets of positions in a random bipartite graph with limits; the proof is long"}
+::: theorem thm:expc-random (Đồ thị ngẫu nhiên là đồ thị giãn nở) {lean="none: chứng minh cần cận hợp trên mọi tập vị trí trong một đồ thị hai phía ngẫu nhiên, cùng với các giới hạn; chứng minh dài"}
 Cho $c \ge 2$, $\beta > 0$ và $0 < \alpha < 1 - 1/c$. Tồn tại $\gamma \in (0, 1]$ có tính chất sau. Cho $m = \lceil \beta n \rceil$, và nối mỗi vị trí trong $n$ vị trí với $c$ phép kiểm tra khác nhau trong số $m$ phép kiểm tra, một cách đều và độc lập. Khi $n \to \infty$, xác suất để đồ thị này là một đồ thị giãn nở hai phía $(c, \gamma, \alpha)$ dần tới 1.
 :::
 
@@ -116,7 +125,7 @@ $$ p_s \le \Bigl[ K \Bigl( \frac{s}{n} \Bigr)^{\delta} \Bigr]^{s} , \qquad K = e
 
 Định lý không cho một đồ thị cụ thể nào, và không có phép thử nhanh nào cho tính chất @eq:expc-expansion đi kèm với nó. Người ta biết những đồ thị tường minh. Phát biểu tiếp theo là một định lý của M. Capalbo, O. Reingold, S. Vadhan và A. Wigderson, mà ta không chứng minh.
 
-::: proposition prop:expc-capalbo (Đồ thị giãn nở tường minh, chỉ phát biểu) {lean="none: the construction of Capalbo, Reingold, Vadhan and Wigderson is not in Mathlib; the book gives no proof"}
+::: proposition prop:expc-capalbo (Đồ thị giãn nở tường minh, chỉ phát biểu) {lean="none: Mathlib không có phép dựng của Capalbo, Reingold, Vadhan và Wigderson; sách không chứng minh kết quả này"}
 Cho $0 < \varepsilon < 1$ và $0 < \beta \le 1$. Tồn tại $c$ và $\gamma > 0$ cùng một thuật toán có tính chất sau. Với vô hạn giá trị $n$, thuật toán dựng một đồ thị giãn nở hai phía $(c, \gamma, 1 - \varepsilon)$ có $n$ vị trí và nhiều nhất $\beta n$ phép kiểm tra. Thời gian chạy của nó là đa thức theo $n$.
 :::
 

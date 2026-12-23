@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Abel và nhân Poisson"
 source: content/N8-fourier-analysis/02-convergence-summability/06-fejr-abel.md
-source_hash: "2a143f7e"
+source_hash: "49f83675"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Cách thứ hai để lấy tổng một chuỗi là làm tắt dần các số 
 ::: definition def:fejr-abel-mean (Trung bình Abel)
 Cho $\sum_{n \ge 0} a_n$ là một chuỗi số phức với $\sum_n a_n r^n$ hội tụ khi $0 \le r < 1$. Tại $r$, **trung bình Abel** của nó là $A(r) = \sum_{n \ge 0} a_n r^n$, và chuỗi khả tổng Abel về $s$ nếu $A(r) \to s$ khi $r \to 1-$. Với một hàm khả tích $f$ trên đường tròn, các trung bình Abel của chuỗi Fourier của nó là
 $$ A_r f(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} \hat f(n) e^{in\theta} . $$ {#eq:fejr-abel-mean}
+:::
+
+::: lean def:fejr-abel-mean
 :::
 
 Ở đây chuỗi Fourier được đọc là $\sum_{n \ge 0} a_n$ với $a_0 = \hat f(0)$ và $a_n = \hat f(n) e^{in\theta} + \hat f(-n) e^{-in\theta}$, có các tổng riêng là các $S_N f(\theta)$. Vì $|\hat f(n)| \le \lVert f \rVert_1$, @eq:fejr-abel-mean hội tụ tuyệt đối khi $r < 1$.

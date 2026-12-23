@@ -1,7 +1,7 @@
 ---
 title: "Điểm uốn và đường cong Hesse"
 source: content/G7-algebraic-varieties/06-plane-curves/06-pcrv-hessian.md
-source_hash: "a04868f5"
+source_hash: "55533963"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ H(F) = \left( \frac{\partial^2 F}{\partial x_i\,\partial x_j} \right)_{1 \le 
 
 ::: definition def:pcrv-hessian (Đường cong Hesse)
 Cho $F$ là một đường cong bậc $d \ge 2$. Đa thức $h_F$ là $0$ hoặc là một dạng bậc $3(d - 2)$. Nếu nó khác hằng, nó xác định **đường cong Hesse** của $F$.
+:::
+
+::: lean def:pcrv-hessian
 :::
 
 Dưới một phép đổi tọa độ $A$ quy tắc dây chuyền cho $H(F \circ A) = A^{\mathsf{T}}\,(H(F) \circ A)\,A$. Vậy

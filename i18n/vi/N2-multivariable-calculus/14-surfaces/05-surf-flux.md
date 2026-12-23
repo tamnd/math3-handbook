@@ -1,7 +1,7 @@
 ---
 title: Định hướng và thông lượng
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "44ac0502"
+source_hash: "3126d59f"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Dải Möbius @eq:surf-mobius. Các mũi tên cho thấy pháp tuyến $\mathbf{
 Cho $\mathbf{r}$ là một mảnh mặt chính quy với miền tham số $D$, cho $S = \mathbf{r}(D)$, và cho $\mathbf{F}$ là một trường vectơ liên tục trên một tập mở chứa $S$. **Tích phân thông lượng** của $\mathbf{F}$ qua $S$ là
 $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_D \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, dA . $$ {#eq:surf-flux}
 Lấy một mặt định hướng gồm hữu hạn mảnh có các ảnh chỉ gặp nhau dọc theo các cạnh của chúng, và cho mỗi mảnh định hướng của mặt. Khi đó tích phân thông lượng là tổng các tích phân trên các mảnh.
+:::
+
+::: lean def:flux-integral
 :::
 
 Ký hiệu $d\mathbf{S} = (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ là [phần tử diện tích vectơ]{.idx}. Vì $\mathbf{r}_u \times \mathbf{r}_v = \mathbf{n} \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$ bên trong $D$, trong đó $\mathbf{n}$ là định hướng của mảnh, ta có $d\mathbf{S} = \mathbf{n} \, dS$ và

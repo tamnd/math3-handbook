@@ -6,7 +6,7 @@ title: Dimension
 
 The blow-up of the plane has one fibre that is too large. The theorem of this section turns "too large" into a number.
 
-::: theorem thm:flm-dimension (Dimensions in a flat family)
+::: theorem thm:flm-dimension (Dimensions in a flat family) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to S$ be a flat morphism of locally Noetherian schemes, $x \in X$ and $s = f(x)$. Then
 $$ \dim\mathcal{O}_{X,x} = \dim\mathcal{O}_{S,s} + \dim\mathcal{O}_{X_s,x} . $$ {#eq:flm-dimension}
 :::
@@ -33,7 +33,7 @@ For any morphism of locally Noetherian schemes the left side of @eq:flm-dimensio
 
 For schemes over a field we can remove the local rings from the statement. Recall that $\dim_x X$ is the largest dimension of a component through $x$ (@eq:mph-local-dimension).
 
-::: corollary cor:flm-equal-dimension (All fibres have the same dimension)
+::: corollary cor:flm-equal-dimension (All fibres have the same dimension) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ and $S$ be irreducible schemes of finite type over a field $k$, and let $f : X \to S$ be a flat $k$-morphism. Then
 $$ \dim_x X_{f(x)} = \dim X - \dim S \quad\text{for all } x \in X . $$ {#eq:flm-equal-dimension}
 So each component of each nonempty fibre has the dimension $\dim X - \dim S$.

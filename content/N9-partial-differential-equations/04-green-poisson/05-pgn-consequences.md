@@ -47,10 +47,16 @@ Let $u$ be a function on an open set $U \subseteq \mathbb{R}^n \setminus \{0\}$,
 $$ \mathcal{K}u(x) = |x|^{2 - n} \, u\Big( \frac{x}{|x|^2} \Big) , \qquad x \in U^\circ . $$ {#eq:pgn-kelvin}
 :::
 
+::: lean def:pgn-kelvin
+:::
+
 ::: proposition prop:pgn-kelvin (The Laplacian of a Kelvin transform)
 If $u$ is of class $C^2$ on $U$, then on $U^\circ$
 $$ \Delta(\mathcal{K}u)(x) = |x|^{-n-2} \, (\Delta u)\Big( \frac{x}{|x|^2} \Big) . $$ {#eq:pgn-kelvin-laplacian}
 So $\mathcal{K}u$ is harmonic if and only if $u$ is harmonic. Moreover $\mathcal{K}(\mathcal{K}u) = u$.
+:::
+
+::: lean prop:pgn-kelvin
 :::
 
 @exr:pgn-kelvin asks for the proof. For example, the Kelvin transform of the constant $1$ is $|x|^{2-n}$. The transform of $x_1$ is $\frac{x_1}{|x|^n}$, which up to a factor is a derivative of $\Phi$. Each homogeneous harmonic polynomial of degree $k$ gives in this way a harmonic function that decays like $|x|^{2-n-k}$.

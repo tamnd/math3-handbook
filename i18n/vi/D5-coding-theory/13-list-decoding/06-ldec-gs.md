@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Guruswami-Sudan"
 source: content/D5-coding-theory/13-list-decoding/06-ldec-gs.md
-source_hash: "d7e42e23"
+source_hash: "1b9c1ef2"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bây giờ ta đặt một không điểm bội $r$ tại mỗi điểm nhận �
 2. $D \leftarrow 0$; khi $N_k(D) \le n r(r + 1)/2$: $D \leftarrow D + 1$
 3. $t \leftarrow \lfloor D/r \rfloor + 1$, số nguyên nhỏ nhất với $rt > D$
 4. đầu ra: $D$, $t$ và bán kính $n - t$
+:::
+
+::: lean alg:ldec-parameters
 :::
 
 Bán kính không bao giờ âm. Với $D' = rn - 1$, ta có $\ell \ge r$ trong @eq:ldec-count, và các số hạng $j \le r$ cho ít nhất
@@ -28,7 +31,7 @@ Vậy $D \le rn - 1$ và $t \le n$.
 
 Theo @prop:ldec-hasse-conditions, có $nr(r + 1)/2$ phương trình, và số ẩn nhiều hơn số đó. Vậy có một nghiệm $Q \ne 0$ theo @thm:rank-nullity-maps.
 
-::: definition def:ldec-gs (Thuật toán Guruswami-Sudan) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
+::: definition def:ldec-gs (Thuật toán Guruswami-Sudan) {lean="none: định nghĩa dùng đạo hàm Hasse của đa thức hai biến, mà Mathlib không có"}
 Cho $2 \le k \le n$ và $r \ge 1$. **Thuật toán Guruswami-Sudan** với bội $r$ cho $\operatorname{RS}_q[n, k]$ là @alg:ldec-gs.
 :::
 
@@ -53,7 +56,7 @@ Viết $a = k - 1$. Số nguyên $t^2 - na$ ít nhất bằng 1, nên $1 \le r \
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
 :::
 
-::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan) {lean="none: rests on prop:ldec-hasse-conditions"}
+::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan) {lean="none: dựa trên prop:ldec-hasse-conditions"}
 Cho $2 \le k \le n \le q$.
 
 1. Với mọi $r \ge 1$ và $y \in \mathbb{F}_q^n$, thuật toán Guruswami-Sudan trả về đúng các đa thức $f$ bậc nhỏ hơn $k$ mà $f(\alpha_i) \ne y_i$ với nhiều nhất $n - t$ chỉ số $i$. Có nhiều nhất $\deg_y Q \le D/(k - 1)$ đa thức như vậy.

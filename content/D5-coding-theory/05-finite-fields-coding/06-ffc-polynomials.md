@@ -19,6 +19,9 @@ Here $r_{i+1} = 0$ or $\deg r_{i+1} < \deg r_i$. The algorithm ends with $r_{h+1
 6. | return the rows
 :::
 
+::: lean alg:ffc-poly
+:::
+
 ::: proposition prop:ffc-euclid-degrees (Degrees in Euclid's algorithm) {lean="none: an invariant of the steps of the extended Euclidean algorithm for the degrees of the cofactors; Mathlib has no such statement"}
 Let $b \ne 0$. Then $r_i = s_i a + t_i b$ for $0 \le i \le h + 1$. If also $a \ne 0$ and $\deg a \ge \deg b$, then
 $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{for } 1 \le i \le h + 1 . $$
@@ -70,6 +73,9 @@ A decoder finds a polynomial whose roots name the wrong positions. In a small fi
 3. for $k = 0, \dots, q - 2$:
 4. | if $w_0 + w_1 + \dots + w_d = 0$: output the root $g^k$
 5. | $w_i \leftarrow w_i g^i$ for $i = 1, \dots, d$
+:::
+
+::: lean alg:ffc-roots
 :::
 
 This is the **Chien search**. At step $k$ we have $w_i = f_i g^{ik}$, so the sum is $f(g^k)$. Each element costs $d$ products and $d$ sums, as with Horner's rule. The gain is in hardware, since cell $i$ always multiplies by the same constant $g^i$. The search does not test the element 0, which is a root exactly when $f_0 = 0$.

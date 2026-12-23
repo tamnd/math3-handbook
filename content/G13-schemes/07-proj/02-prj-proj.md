@@ -63,7 +63,7 @@ Let $f \in S_0$. Then $D_+(f)$ is an open set, but it is not $\operatorname{Spec
 
 ## Projective space again
 
-::: proposition prop:prj-projective-space (Projective space is a Proj)
+::: proposition prop:prj-projective-space (Projective space is a Proj) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $A$ be a ring and $n \ge 0$, and let $S_\bullet = A[x_0, \dots, x_n]$ with all $x_i$ in degree $1$. Then $\operatorname{Proj} S_\bullet$ is the scheme $\mathbb{P}^n_A$ of @def:schm-projective-space, and $D_+(x_i)$ is the piece $U_i$.
 :::
 
@@ -73,7 +73,7 @@ A prime that contains all $x_i$ contains $S_+$. So the sets $D_+(x_i)$ cover. Th
 
 ## Separated, and when quasi-compact
 
-::: lemma lem:prj-radical (An empty closed set)
+::: lemma lem:prj-radical (An empty closed set) {lean="none: the proof is long and is left to a later pass"}
 Let $I$ be a homogeneous ideal of $S_\bullet$ and $g$ homogeneous of positive degree. Then $V_+(I) \subseteq V_+(g)$ if and only if $g^N \in I$ for some $N \ge 1$.
 :::
 

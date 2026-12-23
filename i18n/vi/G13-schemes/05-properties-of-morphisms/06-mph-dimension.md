@@ -1,7 +1,7 @@
 ---
 title: "Số chiều"
 source: content/G13-schemes/05-properties-of-morphisms/06-mph-dimension.md
-source_hash: "a1404030"
+source_hash: "05c80903"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $X$ là một lược đồ. **Số chiều của một lược đồ** $X$ 
 Cho $Z \subseteq X$ là một tập con đóng bất khả quy. **Đối chiều của một tập con đóng** $Z$ trong $X$ là cận trên đúng $\operatorname{codim}(Z, X)$ của các số $n$ mà với chúng có một xích như vậy với $Z_0 = Z$.
 :::
 
-::: proposition prop:mph-dimension-local (Số chiều và các vành địa phương)
+::: proposition prop:mph-dimension-local (Số chiều và các vành địa phương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ.
 
 1. Ta có $\dim\operatorname{Spec} A = \dim A$, chiều Krull của vành.
@@ -38,7 +38,7 @@ Lược đồ $\operatorname{Spec}\mathbb{Z}_{(p)}$ có số chiều $1$. Điể
 
 ## Các lược đồ kiểu hữu hạn trên một trường
 
-::: proposition prop:mph-dimension (Số chiều trên một trường)
+::: proposition prop:mph-dimension (Số chiều trên một trường) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ bất khả quy kiểu hữu hạn trên một trường $k$, và cho $K$ là trường hàm của $X_{\mathrm{red}}$.
 
 1. Với mỗi tập mở khác rỗng $U$ ta có $\dim U = \dim X = \operatorname{trdeg}_k K$. Nói riêng, $\dim X$ là hữu hạn.
@@ -76,7 +76,7 @@ Cho $\beta : X \to \mathbb{A}^2_k$ là [[blow-up-at-point|phép nổ]] mặt ph�
 Phép nổ mặt phẳng tại gốc tọa độ. Trái: mặt $X$ với đường cong $\beta^{-1}(0)$. Các đường thẳng qua gốc tọa độ theo những hướng khác nhau được tách ra. Đường thẳng cao nhất và đường thẳng thấp nhất là cùng một đường thẳng của $X$. Phải: mặt phẳng, với số chiều của thớ tại mỗi điểm: $1$ tại gốc tọa độ và $0$ ở những chỗ khác.
 :::
 
-::: theorem thm:mph-fibre-dimension (Số chiều của các thớ)
+::: theorem thm:mph-fibre-dimension (Số chiều của các thớ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ và $Y$ là các lược đồ kiểu hữu hạn trên một trường $k$ và $f : X \to Y$ là một $k$-cấu xạ. Với $x \in X$, gọi $X_{f(x)}$ là thớ đi qua $x$, một lược đồ kiểu hữu hạn trên $\kappa(f(x))$.
 
 1. Cho $X$ và $Y$ là nguyên, cho $f(X)$ trù mật trong $Y$, và cho $e = \dim X - \dim Y$. Khi đó $\dim_x X_{f(x)} \ge e$ với mọi $x \in X$. Có một tập mở khác rỗng $V \subseteq Y$ sao cho $\dim_x X_{f(x)} = e$ với mọi $x \in f^{-1}(V)$.

@@ -12,6 +12,9 @@ Call two nonzero vectors of $\mathbb{F}_q^r$ proportional when one is a multiple
 Let $r \ge 2$, and let $H$ be an $r \times n$ matrix whose columns are one vector from each class of proportional nonzero vectors of $\mathbb{F}_q^r$, with $n = (q^r - 1)/(q - 1)$. The code $\{ x \in \mathbb{F}_q^n : H x^{\mathsf T} = 0 \}$ is the **Hamming code** $\operatorname{Ham}(r, q)$ of redundancy $r$ over $\mathbb{F}_q$.
 :::
 
+::: lean def:hgol-hamming
+:::
+
 The definition leaves a choice: the order of the columns and the vector in each class. Another choice permutes the positions and multiplies them by nonzero scalars, so it gives an equivalent code (@def:lcod-equivalent). For $r = 1$ the matrix would be $[\, a \,]$ with $n = 1$, and the code would be $\{0\}$. We leave this case out.
 
 ::: theorem thm:hgol-hamming-perfect (Hamming codes are perfect) {lean="none: the dimension, the distance and the ball count of a check matrix with one column for each projective point; the proof is long"}
@@ -55,6 +58,9 @@ Let $H$ be the check matrix of $\operatorname{Ham}(r, q)$ with the columns $h_1,
 
 ::: proof
 Part 1 is the definition of the code. Let $s \ne 0$. The vector $s$ lies in exactly one class, and the class has exactly one column $h_j$. So $s = a h_j$ with $a \ne 0$, and $a$ is unique since $h_j \ne 0$. The word $y - a e_j$ has the syndrome $s - a h_j = 0$, so it is a codeword at distance 1. Two codewords at distance at most 1 from $y$ would have distance at most 2 from each other, and $d = 3$.
+:::
+
+::: lean prop:hgol-hamming-decode
 :::
 
 It remains to find $j$ from $s$ without a search. We choose the columns whose last nonzero entry is 1, and we order them by the number that they are in base $q$, with the lowest digit on top. For $q = 2$ this is the matrix of A1. For $q = 3$ and $r = 2$ the columns are $10$, $01$, $11$ and $21$. The algorithm is for a prime $q$, where the letters $0, \dots, q - 1$ are digits. For other fields, number the elements first.

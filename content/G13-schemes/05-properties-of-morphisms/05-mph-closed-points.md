@@ -14,7 +14,7 @@ In a general scheme closed points can be rare. The scheme $\operatorname{Spec}\m
 
 ## Closed points are recognized by their residue field
 
-::: proposition prop:mph-closed-points (Closed points and residue fields)
+::: proposition prop:mph-closed-points (Closed points and residue fields) {lean="none: the proof is long and is left to a later pass"}
 Let $S$ be $\operatorname{Spec} k$ for a field $k$, or $\operatorname{Spec}\mathbb{Z}$. Let $X$ be a scheme that is locally of finite type over $S$.
 
 1. For $S = \operatorname{Spec} k$, a point $x \in X$ is closed exactly when $\kappa(x)$ is a finite extension of $k$. For $S = \operatorname{Spec}\mathbb{Z}$, a point $x$ is closed exactly when $\kappa(x)$ is a finite field.
@@ -43,7 +43,7 @@ For an algebraically closed field $k$ part 1 gives $\kappa(x) = k$, and we get b
 
 Let $k$ be a field and $X$ locally of finite type over $k$. The *degree* of a closed point $x$ is $[\kappa(x) : k]$. For $k = \mathbb{F}_q$ let $N_d$ be the number of closed points of $X$ of degree $d$.
 
-::: proposition prop:mph-count (Points with values and closed points)
+::: proposition prop:mph-count (Points with values and closed points) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme of finite type over $\mathbb{F}_q$. Then each $N_d$ is finite, and for the number of the $\mathbb{F}_{q^n}$-valued points we have
 $$ |X(\mathbb{F}_{q^n})| = \sum_{d \mid n} d\,N_d . $$ {#eq:mph-count}
 Here $X(\mathbb{F}_{q^n})$ denotes the set of the $\mathbb{F}_q$-morphisms $\operatorname{Spec}\mathbb{F}_{q^n} \to X$.

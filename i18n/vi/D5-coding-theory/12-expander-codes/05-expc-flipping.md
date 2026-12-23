@@ -1,7 +1,7 @@
 ---
 title: "Giải mã bằng cách lật bit"
 source: content/D5-coding-theory/12-expander-codes/05-expc-flipping.md
-source_hash: "c294406a"
+source_hash: "6ad856ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một từ nhị phân $y$ đến nơi. Một phép kiểm tra là không thỏa
 
 ::: definition def:expc-flipping (Thuật toán lật bit)
 Cho $G$ là một đồ thị Tanner và $y$ là một từ nhị phân. **Thuật toán lật bit** lặp lại một bước: chọn một vị trí có số phép kiểm tra không thỏa nhiều hơn số phép kiểm tra thỏa, và đổi chữ cái của nó trong $y$. Thuật toán dừng khi không còn vị trí nào có tính chất này.
+:::
+
+::: lean def:expc-flipping
 :::
 
 Ta gọi một vị trí có số phép kiểm tra không thỏa nhiều hơn số phép kiểm tra thỏa là sẵn sàng. Định nghĩa không nói phải chọn vị trí sẵn sàng nào. Chương trình dùng một hàng đợi.
@@ -58,7 +61,7 @@ for ; len(queue) > 0; queue = queue[1:] {
 }
 ```
 
-::: theorem thm:expc-flipping (Lật bit sửa được một tỉ lệ lỗi cố định) {lean="none: an invariant of the number of the unsatisfied checks for every order of the flips; the proof is long"}
+::: theorem thm:expc-flipping (Lật bit sửa được một tỉ lệ lỗi cố định) {lean="none: chứng minh cần một bất biến cho số phép kiểm tra không thỏa mãn, đúng với mọi thứ tự lật; chứng minh dài"}
 Cho $G$ là một đồ thị giãn nở hai phía $(c, \gamma, \alpha)$ với $\alpha \ge 3/4$. Cho $y$ khác một từ mã $x \in C(G)$ ở nhiều nhất $\gamma n/2$ vị trí. Khi đó thuật toán lật bit kết thúc tại $x$, với mọi cách chọn các vị trí sẵn sàng.
 :::
 
@@ -79,7 +82,7 @@ Như vậy đồ thị của @ex:expc-lines sửa được mọi mẫu gồm 3 l
 
 ## Thời gian tuyến tính
 
-::: proposition prop:expc-linear-time (Chi phí của việc lật bit) {lean="none: the count of the operations of the algorithm; the module has no model of its cost"}
+::: proposition prop:expc-linear-time (Chi phí của việc lật bit) {lean="none: phát biểu đếm số phép toán của thuật toán; môđun không có mô hình chi phí của nó"}
 Cho $G$ là một đồ thị Tanner với $n$ vị trí bậc $c \ge 1$ và $m$ phép kiểm tra bậc nhiều nhất là $d$. Với mọi từ $y$, @alg:expc-flip thực hiện nhiều nhất $m$ lần lật. Nó cần $O(cn + cdm)$ phép toán. Với $c$ và $d$ cố định và $m \le cn$, số này là $O(n)$.
 :::
 

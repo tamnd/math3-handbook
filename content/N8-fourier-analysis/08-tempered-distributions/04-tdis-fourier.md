@@ -10,6 +10,9 @@ Let $T \in \mathcal{S}'(\mathbb{R}^n)$. The **Fourier transform of a tempered di
 $$ \hat T(\varphi) = T(\hat \varphi) \qquad \text{for all } \varphi \in \mathcal{S}(\mathbb{R}^n) . $$ {#eq:tdis-fourier}
 :::
 
+::: lean def:tdis-fourier
+:::
+
 By @eq:tdis-hat-bound, $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_M(\varphi)$, so $\hat T$ is tempered. The new definition must not change the old transforms.
 
 ::: proposition prop:tdis-agreement (Agreement with the transforms on $L^1$ and $L^2$)
@@ -19,6 +22,9 @@ By @eq:tdis-hat-bound, $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_M(
 
 ::: proof
 Part 1 is the multiplication formula (@thm:ftr-multiplication): $T_f(\hat \varphi) = \int f \hat \varphi = \int \hat f \varphi$. For part 2, take $f_k \in \mathcal{S}(\mathbb{R}^n)$ with $f_k \to f$ in $L^2$ (@prop:ftr-schwartz-dense). Then $\int f_k \hat \varphi = \int \hat f_k \varphi$ by part 1. By Plancherel's theorem $\hat f_k \to \mathcal{F} f$ in $L^2$. By the Cauchy-Schwarz inequality both sides converge, and $\int f \hat \varphi = \int (\mathcal{F} f) \varphi$.
+:::
+
+::: lean prop:tdis-agreement
 :::
 
 By part 1 of @prop:tdis-examples the function is determined almost everywhere by the distribution. So the three transforms agree wherever two of them are defined, and we write $\hat f$ for all. Chapter 6 left the case $f \in L^p(\mathbb{R}^n)$ with $p > 2$ to this chapter. Such an $f$ is a tempered distribution, so $\hat f$ exists. It need not be a function, as $f = 1$ in $L^\infty$ shows.
@@ -41,6 +47,9 @@ Also $2\pi i \xi_j \hat \varphi$ is the transform of $\partial_j \varphi$, so $\
 Part 3. Let $\psi \in \mathcal{S}(\mathbb{R}^n)$. By @prop:plch-product the transform of $\hat \varphi \psi$ is $\hat{\hat \varphi} * \hat \psi$, and $\hat{\hat \varphi} = \tilde \varphi$ by inversion. So part 2 of @prop:tdis-convolution-smooth gives $\widehat{T * \varphi}(\psi) = T(\tilde \varphi * \hat \psi) = T(\widehat{\hat \varphi \psi}) = \hat T(\hat \varphi \psi) = (\hat \varphi \hat T)(\psi)$.
 :::
 
+::: lean prop:tdis-rules
+:::
+
 ## Deltas, waves and polynomials
 
 ::: proposition prop:tdis-delta-transform (Deltas, waves and polynomials)
@@ -53,6 +62,9 @@ Let $a \in \mathbb{R}^n$ and let $\beta$ be a multi-index.
 
 ::: proof
 For part 1, $\hat \delta_a(\varphi) = \hat \varphi(a) = \int e^{-2\pi i a \cdot x} \varphi(x) \, dx$. For part 2, inversion gives $\int e^{2\pi i a \cdot x} \hat \varphi(x) \, dx = \varphi(a)$. The rest follows from @prop:tdis-rules, applied to $\delta$ and to $1$.
+:::
+
+::: lean prop:tdis-delta-transform
 :::
 
 We check the sign in part 3 on the Gaussian $\varphi(x) = e^{-\pi x^2}$, where $\hat \varphi = \varphi$ and $\varphi''(0) = -2\pi$. The left side gives $\int x^2 e^{-\pi x^2} \, dx = \frac{1}{2\pi} = 0.159155$. The right side gives $-\frac{1}{4\pi^2} \varphi''(0) = \frac{1}{2\pi}$.

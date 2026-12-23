@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/N2-multivariable-calculus/07-extrema/01-ext-critical.md
-source_hash: "035ce7aa"
+source_hash: "6ac7c12e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Nếu $f$ khả vi tại $\mathbf{a}$, mọi đạo hàm riêng đều tồn t�
 
 ::: definition def:critical-point (Điểm tới hạn)
 Cho $U \subseteq \mathbb{R}^n$ là tập mở, và cho $f \colon U \to \mathbb{R}$ khả vi tại $\mathbf{a} \in U$. Điểm $\mathbf{a}$ là một **điểm tới hạn** của $f$ khi $\nabla f(\mathbf{a}) = \mathbf{0}$. Khi đó giá trị $f(\mathbf{a})$ là một giá trị tới hạn của $f$.
+:::
+
+::: lean def:critical-point
 :::
 
 Để tìm các điểm tới hạn, bạn giải hệ $n$ phương trình $\partial_1 f = 0, \dots, \partial_n f = 0$ với $n$ ẩn. Hệ này thường không tuyến tính, và không có phương pháp tổng quát. Hãy phân tích thành nhân tử khi có thể, và dùng một phương trình để khử một ẩn khỏi các phương trình còn lại.

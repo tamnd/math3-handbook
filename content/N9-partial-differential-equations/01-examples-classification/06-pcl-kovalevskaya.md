@@ -20,6 +20,9 @@ $$ v_{x_j}(x) = \frac{1}{2\pi i} \oint_\Gamma \frac{v(x_1, \dots, \zeta, \dots, 
 with $\zeta$ in the place $j$. The integrand is continuous in $(\zeta, x)$ and holomorphic in each $x_l$. So the integral is continuous in $x$, and it is holomorphic in each $x_l$ by @prop:cif-integral-holomorphic.
 :::
 
+::: lean lem:pcl-loss
+:::
+
 ## The theorem
 
 Let $R > 0$. Let $A_1, \dots, A_n$ and $B$ be $N \times N$ matrices whose entries are bounded holomorphic functions on $P_R$. Let

@@ -1,7 +1,7 @@
 ---
 title: Tích phân đường
 source: content/N2-multivariable-calculus/12-line-integrals/02-li-integrals.md
-source_hash: "b9295978"
+source_hash: "86c52133"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Biên của một hình vuông là một đường cong đóng có bốn góc, v
 
 ::: definition def:piecewise-smooth-curve (Đường cong trơn từng khúc)
 Một đường cong $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ là một **đường cong trơn từng khúc** nếu nó liên tục và có một phân hoạch $a = t_0 < t_1 < \dots < t_k = b$ sao cho $\boldsymbol{\gamma}$ thuộc lớp $C^1$ trên mỗi khoảng $[t_{i-1}, t_i]$, với các đạo hàm một phía tại hai đầu. Ta cũng nói $C^1$ từng khúc. Đường cong là một **đường cong đóng** nếu $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$.
+:::
+
+::: lean def:piecewise-smooth-curve
 :::
 
 Một đường cong thuộc lớp $C^1$ là trơn từng khúc với $k = 1$. Một đường gấp khúc, gồm các đoạn thẳng nối tiếp nhau, là trơn từng khúc. Biên của hình vuông $[0, 1]^2$, đi ngược chiều kim đồng hồ từ $(0, 0)$, là đường cong đóng đi dọc theo bốn đoạn thẳng, chẳng hạn trên $[0, 4]$ với $\boldsymbol{\gamma}(t) = (t, 0)$ khi $0 \le t \le 1$, $\boldsymbol{\gamma}(t) = (1, t - 1)$ khi $1 \le t \le 2$, và cứ thế.
@@ -32,6 +35,9 @@ Cắt sợi dây thành những mẩu ngắn. Một mẩu từ $\boldsymbol{\gam
 ::: definition def:line-integral-scalar (Tích phân đường theo độ dài cung)
 Cho $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ trơn từng khúc với phân hoạch $t_0 < \dots < t_k$, và cho $f$ là một hàm liên tục trên một tập chứa vết của $\boldsymbol{\gamma}$. **Tích phân đường** của $f$ dọc theo $\boldsymbol{\gamma}$ theo độ dài cung là
 $$ \int_{\boldsymbol{\gamma}} f \, ds = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} f(\boldsymbol{\gamma}(t)) \, \lVert \boldsymbol{\gamma}'(t) \rVert \, dt . $$ {#eq:li-scalar}
+:::
+
+::: lean def:line-integral-scalar
 :::
 
 Mỗi hàm dưới dấu tích phân liên tục trên khoảng đóng của nó, nên mỗi tích phân tồn tại. Một phân hoạch mịn hơn, với thêm những điểm mà tại đó $\boldsymbol{\gamma}$ vốn đã trơn, cho cùng một tổng, vì tích phân trên một khoảng bằng tổng các tích phân trên các phần của nó. Với $f = 1$, tích phân đường là độ dài của $\boldsymbol{\gamma}$, theo @thm:arc-length-integral trên mỗi khúc. Ký hiệu $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ là phần tử độ dài cung.
@@ -61,6 +67,9 @@ một tổng Riemann của tích phân của $\mathbf{F}(\boldsymbol{\gamma}(t))
 Cho $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ trơn từng khúc với phân hoạch $t_0 < \dots < t_k$, và cho $\mathbf{F}$ là một trường vectơ liên tục trên một tập mở $U$ chứa vết của $\boldsymbol{\gamma}$. Tích phân đường của $\mathbf{F}$ dọc theo $\boldsymbol{\gamma}$ là
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt . $$ {#eq:li-vector}
 Nếu $\mathbf{F}$ là một lực, tích phân đường là công của $\mathbf{F}$ dọc theo $\boldsymbol{\gamma}$.
+:::
+
+::: lean def:line-integral-vector
 :::
 
 Ta viết $\int_a^b \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt$ cho tổng này khi không có gì nhầm lẫn. Trong mặt phẳng, với $\mathbf{F} = (P, Q)$ và $\boldsymbol{\gamma} = (x, y)$, hàm dưới dấu tích phân là $P x' + Q y'$, và ta viết

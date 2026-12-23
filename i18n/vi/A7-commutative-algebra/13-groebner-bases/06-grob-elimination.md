@@ -1,7 +1,7 @@
 ---
 title: "Khử biến"
 source: content/A7-commutative-algebra/13-groebner-bases/06-grob-elimination.md
-source_hash: "015a8c8c"
+source_hash: "9c11782a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cơ sở @eq:grob-cubic-lex chứa $y^3 - z^2$, một phương trình không có
 Cho $I$ là một iđêan của $P = k[x_1, \dots, x_n]$, và cho $0 \le l < n$. **Iđêan khử** thứ $l$ của $I$ là $I_l = I \cap k[x_{l + 1}, \dots, x_n]$. Nó là một iđêan của $k[x_{l + 1}, \dots, x_n]$, và $I_0 = I$.
 :::
 
+::: lean def:grob-elimination-ideal
+:::
+
 ::: theorem thm:grob-elimination (Khử biến)
 Cho $G$ là một cơ sở Gröbner của $I$ theo lex với $x_1 > x_2 > \dots > x_n$, và cho $0 \le l < n$. Khi đó $G_l = G \cap k[x_{l + 1}, \dots, x_n]$ là một cơ sở Gröbner của $I_l$ theo lex với $x_{l + 1} > \dots > x_n$. Nếu $G$ rút gọn, thì $G_l$ rút gọn.
 :::
@@ -20,6 +23,9 @@ Cho $G$ là một cơ sở Gröbner của $I$ theo lex với $x_1 > x_2 > \dots 
 Gọi $x_{l + 1}, \dots, x_n$ là các biến cuối. Theo lex, một đơn thức chứa một trong các biến $x_1, \dots, x_l$ lớn hơn mọi đơn thức theo các biến cuối. Vậy nếu $\mathrm{LM}(g)$ chỉ có các biến cuối, thì mọi hạng tử của $g$ chỉ có các biến cuối, và $g \in k[x_{l + 1}, \dots, x_n]$.
 
 Tập $G_l$ hữu hạn và gồm các phần tử khác không của $I_l$. Cho $f \in I_l$ khác không. Vì $f \in I$, có một $\mathrm{LM}(g)$ với $g \in G$ chia hết $\mathrm{LM}(f)$. Vậy $\mathrm{LM}(g)$ chỉ có các biến cuối, và $g \in G_l$. Điều này cho thấy $G_l$ là một cơ sở Gröbner của $I_l$. Các điều kiện của @def:grob-reduced đúng với $G$, nên chúng đúng với tập con $G_l$.
+:::
+
+::: lean thm:grob-elimination
 :::
 
 Chứng minh chỉ dùng một tính chất của lex, và @exr:grob-elimination dùng tính chất ấy để nghiên cứu các thứ tự khác. Nói chung, một thứ tự phân bậc không có tính chất này.

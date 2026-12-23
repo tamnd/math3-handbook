@@ -9,6 +9,9 @@ For $f \in L^2(\mathbb{R})$, the **Hilbert transform** of $f$ is
 $$ H f = \mathcal{F}^{-1} \big( m \, \mathcal{F} f \big) , \qquad m(\xi) = -i \operatorname{sgn}(\xi) . $$
 :::
 
+::: lean def:plch-hilbert
+:::
+
 ::: theorem thm:plch-hilbert-unitary (The Hilbert transform on $L^2$) {lean="none: Mathlib has no Hilbert transform"}
 The Hilbert transform is a unitary operator of $L^2(\mathbb{R})$, with $H^2 = -I$ and $\langle H f, g \rangle = -\langle f, H g \rangle$. If $f$ is real, then $H f$ is real.
 :::

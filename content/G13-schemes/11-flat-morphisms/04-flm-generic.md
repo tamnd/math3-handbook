@@ -6,7 +6,7 @@ title: Generic freeness and open maps
 
 A family can be bad at special points. The next theorem says that the bad points lie in a proper closed subset, if the base is integral.
 
-::: theorem thm:flm-generic-freeness (Generic freeness)
+::: theorem thm:flm-generic-freeness (Generic freeness) {lean="none: Mathlib has no generic freeness"}
 Let $A$ be a Noetherian domain, $B$ an $A$-algebra of finite type and $M$ a finitely generated $B$-module. Then there is a nonzero $a \in A$ such that $M_a$ is a free $A_a$-module.
 :::
 
@@ -26,7 +26,7 @@ is injective. Let $Q$ be its cokernel. It is a finitely generated $P$-module, an
 Consider one $\mathfrak{p}_j$. If $\mathfrak{p}_j \cap A \neq 0$, then $(P/\mathfrak{p}_j)_a = 0$ for some nonzero $a \in A$. If $\mathfrak{p}_j \cap A = 0$, then the images of $t_1, \dots, t_e$ in $P/\mathfrak{p}_j$ satisfy a nonzero polynomial over $K$. So the transcendence degree of $P/\mathfrak{p}_j$ over $K$ is less than $e$, and the induction hypothesis applies. For $e = 0$ we have $P = A$, and only the first case occurs. So there is a nonzero $a$ such that all $(P/\mathfrak{p}_j)_a$ are free over $A_a$, and then $Q_a$ is free. The sequence $0 \to P_a^r \to B_a \to Q_a \to 0$ splits, and $P_a^r$ is free over $A_a$. So $B_a$ is free.
 :::
 
-::: corollary cor:flm-generic-flat (Generic flatness)
+::: corollary cor:flm-generic-flat (Generic flatness) {lean="none: the proof needs generic freeness, which Mathlib does not have"}
 Let $S$ be an integral Noetherian scheme and $X \to S$ a morphism of finite type. Then there is a nonempty open set $V \subseteq S$ such that $X_V \to V$ is flat.
 :::
 

@@ -8,6 +8,9 @@ The second way to repeat the bracket takes the bracket with all of $L$ at each s
 Let $L$ be a Lie algebra. Put $L^0 = L$ and $L^{i+1} = [L, L^i]$ for $i \ge 0$. The chain $L = L^0 \supseteq L^1 \supseteq L^2 \supseteq \dots$ is the **lower central series of an algebra** $L$.
 :::
 
+::: lean def:nsol-lower-central
+:::
+
 As for the derived series, each $L^i$ is an ideal and the chain goes down. A3 writes the lower central series of a group as $\gamma_1(G) = G$, $\gamma_{i+1}(G) = [G, \gamma_i(G)]$ (@def:solv-lower-central). So $L^i$ matches $\gamma_{i+1}(G)$; our index starts at $0$, as in [@humphreys1972, Section 3.2] and in Mathlib. @fig:nsol-lower-central-n4 shows the series of $\mathfrak{n}_4$ from @ex:nsol-n4-lower.
 
 ::: figure fig:nsol-lower-central-n4 {fig=a9-nsol-lower-central-n4 width=0.9}
@@ -16,6 +19,9 @@ The lower central series of $\mathfrak{n}_4$ as a staircase of the cells above t
 
 ::: definition def:nsol-nilpotent (Nilpotent Lie algebra)
 A Lie algebra $L$ is a **nilpotent Lie algebra** when $L^n = 0$ for some $n \ge 0$.
+:::
+
+::: lean def:nsol-nilpotent
 :::
 
 So $L$ is nilpotent when all brackets $[x_1, [x_2, [\dots, [x_n, y] \dots]]]$ vanish. A3 calls a group nilpotent when it has a central series (@def:solv-nilpotent). In the same way, $L$ is nilpotent exactly when it has a chain of ideals $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ with $[L, L_i] \subseteq L_{i+1}$. If such a chain exists, then $L^i \subseteq L_i$ by induction, and the lower central series is such a chain.
@@ -61,6 +67,9 @@ Let $L$ be a Lie algebra. Then $L^{(i)} \subseteq L^i$ for all $i$. So every nil
 For $i = 0$ both sides are $L$. If $L^{(i)} \subseteq L^i$, then $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L, L^i] = L^{i+1}$. If $L^n = 0$, then $L^{(n)} = 0$.
 :::
 
+::: lean prop:nsol-nilpotent-solvable
+:::
+
 The converse fails: $\mathfrak{b}_2$ is solvable and not nilpotent. @fig:nsol-series-table lists both series for $\mathfrak{b}_n$ and $\mathfrak{n}_n$. The derived series of $\mathfrak{n}_n$ runs through $N_1, N_2, N_4, N_8, \dots$. Indeed $[N_a, N_a] = N_{2a}$, since each unit $E_{ij}$ of level at least $2a$ is $[E_{i,i+a}, E_{i+a,j}]$, a bracket of two units in $N_a$. So this series falls much faster than the lower central series $N_1, N_2, N_3, \dots$.
 
 ::: figure fig:nsol-series-table {fig=a9-nsol-series-table width=0.95}
@@ -79,12 +88,18 @@ Let $L$ be a Lie algebra.
 2. Let $\pi \colon L \to L/Z(L)$ be the quotient map. As in part 2 of @prop:nsol-solvable-closed, $\pi(L^i) = (L/Z(L))^i$ for all $i$. If $(L/Z(L))^n = 0$, then $L^n \subseteq Z(L)$, and $L^{n+1} = [L, L^n] \subseteq [L, Z(L)] = 0$.
 :::
 
+::: lean prop:nsol-center
+:::
+
 Part 1 fails for solvable algebras. In the algebra with $[x, y] = y$, an element $ax + by$ commutes with $x$ only if $b = 0$, and with $y$ only if $a = 0$. So the center is $0$.
 
 In a nilpotent $L$, each $\operatorname{ad} x$ is a nilpotent operator on $L$, since $(\operatorname{ad} x)^n y \in L^n$.
 
 ::: definition def:nsol-ad-nilpotent (Ad-nilpotent element)
 An element $x$ of a Lie algebra $L$ is an **ad-nilpotent element** when $\operatorname{ad} x \colon L \to L$ is a nilpotent operator (A2, @def:minp-nilpotent).
+:::
+
+::: lean def:nsol-ad-nilpotent
 :::
 
 In $\mathfrak{b}_2$ the element $E_{12}$ is ad-nilpotent, since $\operatorname{ad} E_{12}$ maps $E_{11}$ and $E_{22}$ to multiples of $E_{12}$ and $E_{12}$ to $0$. The element $E_{11}$ is not, since $\operatorname{ad} E_{11}$ fixes $E_{12}$. For matrices, nilpotent implies ad-nilpotent.
@@ -101,6 +116,9 @@ $$
 $$
 
 In each term $i \ge n$ or $2n - 1 - i \ge n$, so each term is $0$. A subalgebra $K$ that contains $x$ is stable under $\operatorname{ad} x$, and $\operatorname{ad}_K x$ is the restriction.
+:::
+
+::: lean lem:nsol-ad-of-nilpotent
 :::
 
 ::: example ex:nsol-ad-e12 (The bound $2n - 1$ is reached)

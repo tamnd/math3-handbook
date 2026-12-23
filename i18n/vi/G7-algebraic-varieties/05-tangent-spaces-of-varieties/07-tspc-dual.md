@@ -1,7 +1,7 @@
 ---
 title: "Đường cong đối ngẫu và tính trơn tổng quát"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/07-tspc-dual.md
-source_hash: "a45b0a45"
+source_hash: "2609be5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Khi một điểm chạy dọc theo một đường cong trong $\mathbb{P}^2$, t
 
 ::: definition def:tspc-dual (Đa tạp đối ngẫu)
 Cho $X \subsetneq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy. Ta gọi **đa tạp đối ngẫu** $X^* \subseteq \check{\mathbb{P}}^n$ là bao đóng của tập mọi siêu phẳng chứa $\mathbb{T}_pX$ với một điểm trơn $p$ nào đó của $X$. Nếu $X$ là một đường cong trong $\mathbb{P}^2$ thì ta gọi $X^*$ là **đường cong đối ngẫu**.
+:::
+
+::: lean def:tspc-dual
 :::
 
 Các siêu phẳng xấu trong chứng minh của @thm:tspc-bertini là các điểm của $X^*$. Với một đường conic ta có thể tìm $X^*$ bằng một ma trận. Trong đặc số khác $2$, viết dạng toàn phương là $v^{\mathsf{T}}Av$ với một ma trận đối xứng $A$. Các đạo hàm của dạng này tại $v$ là các phần tử của $2Av$. Nếu chúng bằng $0$ thì cũng có $v^{\mathsf{T}}Av = 0$. Vậy dạng này là trơn khi và chỉ khi $A$ khả nghịch, và khi đó đường conic là bất khả quy (@thm:pvar-quadrics).

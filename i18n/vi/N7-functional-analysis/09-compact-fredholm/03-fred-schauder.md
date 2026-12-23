@@ -1,7 +1,7 @@
 ---
 title: Định lý Schauder
 source: content/N7-functional-analysis/09-compact-fredholm/03-fred-schauder.md
-source_hash: "1ddd8236"
+source_hash: "0149dadf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vậy $A' \nu$ là độ đo có mật độ $c \, y$, trong đó $c = \int_0^1 
 
 ::: theorem thm:fred-schauder (Định lý Schauder về toán tử liên hợp)
 Cho $X$ và $Y$ là các không gian Banach, và cho $T \in B(X, Y)$. Khi đó $T$ compact khi và chỉ khi $T'$ compact.
+:::
+
+::: lean thm:fred-schauder
 :::
 
 Đây là **định lý Schauder về toán tử liên hợp**. Chứng minh chiều thuận biến các phiếm hàm trong hình cầu đơn vị của $Y^*$ thành các hàm liên tục trên một không gian mêtric compact, và dùng định lý Arzelà-Ascoli.

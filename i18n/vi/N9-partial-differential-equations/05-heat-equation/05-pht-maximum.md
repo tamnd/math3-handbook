@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý cực đại"
 source: content/N9-partial-differential-equations/05-heat-equation/05-pht-maximum.md
-source_hash: "43bd5302"
+source_hash: "1a47f49f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,15 @@ Một tấm phẳng có hình dạng $U$. Tại mép và tại thời điểm ba
 Cho $U \subset \mathbb{R}^n$ mở và bị chặn, và cho $T > 0$. **Hình trụ không-thời gian** trên $U$ là tập $U_T = U \times (0, T]$. Bao đóng của nó là $\overline U \times [0, T]$.
 :::
 
+::: lean def:pht-cylinder
+:::
+
 ::: definition def:pht-parabolic-boundary (Biên parabolic)
 **Biên parabolic** của $U_T$ là
 $$ \Gamma_T = \overline{U_T} \setminus U_T = \big( \overline U \times \{0\} \big) \cup \big( \partial U \times [0, T] \big) . $$ {#eq:pht-parabolic-boundary}
+:::
+
+::: lean def:pht-parabolic-boundary
 :::
 
 Mặt trên $U \times \{T\}$ thuộc $U_T$: tại thời điểm cuối cùng, phương trình vẫn còn đúng (@fig:pht-boundary).

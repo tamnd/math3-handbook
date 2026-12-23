@@ -13,7 +13,7 @@ $$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{ under } \varepsilon \m
 
 Where does the structure of a vector space come from? For $c \in k$ the homomorphism $\varepsilon \mapsto c\varepsilon$ gives a map $T_xF \to T_xF$, the multiplication by $c$. For sums we need the ring $D = k[\varepsilon_1, \varepsilon_2]$ with $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$. Suppose that two vectors $v, w \in T_xF$ always come from exactly one element of $F(D)$, with $v$ for $\varepsilon_2 \mapsto 0$ and $w$ for $\varepsilon_1 \mapsto 0$. Then $v + w$ is the image of this element under $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$. For schemes this condition holds.
 
-::: proposition prop:fop-tangent (The tangent space of a scheme)
+::: proposition prop:fop-tangent (The tangent space of a scheme) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a $k$-scheme, $x \in X(k)$ and $\mathfrak{m}$ the maximal ideal of $\mathcal{O}_{X,x}$. Then $T_xX$ is a vector space with the operations above, and it is naturally isomorphic to $\operatorname{Hom}_k(\mathfrak{m}/\mathfrak{m}^2, k)$.
 :::
 
@@ -45,7 +45,7 @@ What is a tangent vector of the Grassmannian? It is a subspace $W$ that moves a 
 A plane $W$ in space and a nearby plane. The motion sends each $w \in W$ to $w + \varepsilon v$, and $w \mapsto v$ modulo $W$ is a linear map $\varphi : W \to V/W$.
 :::
 
-::: proposition prop:fop-tangent-grassmannian (Tangent vectors of the Grassmannian)
+::: proposition prop:fop-tangent-grassmannian (Tangent vectors of the Grassmannian) {lean="none: the proof is long and is left to a later pass"}
 Let $V = k^n$ and $W \in \operatorname{Gr}(r, n)(k)$. There is a natural isomorphism of vector spaces
 $$ T_W\operatorname{Gr}(r, n) \cong \operatorname{Hom}_k(W, V/W) . $$ {#eq:fop-tangent-grassmannian}
 The map $\varphi : W \to V/W$ belongs to the submodule $\widetilde{W}_\varphi = \{ w + \varepsilon v : w \in W,\ v + W = \varphi(w) \}$ of $V \otimes_k k[\varepsilon]$.

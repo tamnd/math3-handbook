@@ -1,7 +1,7 @@
 ---
 title: "Những con số không đổi"
 source: content/G13-schemes/11-flat-morphisms/07-flm-hilbert.md
-source_hash: "46a01e35"
+source_hash: "e1488afd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $K$ là một trường và $Z \subseteq \mathbb{P}^n_K$ là một lược �
 
 Với một họ $Z \subseteq \mathbb{P}^n_S$, thớ trên $s$ là một lược đồ con đóng của $\mathbb{P}^n_{\kappa(s)}$, và ta đếm các số chiều trên $K = \kappa(s)$.
 
-::: proposition prop:flm-limit-hilbert (Giới hạn có cùng đa thức Hilbert)
+::: proposition prop:flm-limit-hilbert (Giới hạn có cùng đa thức Hilbert) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một vành định giá rời rạc với trường các thương $K$, và cho $J$ và $J_o$ như trong @cor:flm-limit-ideal. Khi đó với mỗi $m \ge 0$
 $$ \dim_K\bigl(K[x_0, \dots, x_n]/JK[x_0, \dots, x_n]\bigr)_m = \dim_{\kappa(o)}\bigl(\kappa(o)[x_0, \dots, x_n]/J_o\bigr)_m . $$ {#eq:flm-limit-hilbert}
 Vậy $Z^\ast$ và giới hạn phẳng của nó có cùng đa thức Hilbert.

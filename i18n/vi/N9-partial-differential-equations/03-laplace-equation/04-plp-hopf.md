@@ -1,7 +1,7 @@
 ---
 title: "Điểm biên"
 source: content/N9-partial-differential-equations/03-laplace-equation/04-plp-hopf.md
-source_hash: "1b628a13"
+source_hash: "2806dd1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Với $u = x_1$ trên hình cầu đơn vị, $z = (1, 0, \dots, 0)$ là điểm
 Cho $U$ bị chặn và mở, với biên lớp $C^1$. **Bài toán Neumann cho phương trình Laplace** với dữ kiện $f$ trên $U$ và $h$ trên $\partial U$ là bài toán tìm $u$ với
 $$ -\Delta u = f \ \text{ trên } U , \qquad \partial_\nu u = h \ \text{ trên } \partial U . $$ {#eq:plp-neumann}
 Ở đây $u$ thuộc lớp $C^2$ trên $U$ và lớp $C^1$ đến tận biên: $u$ và các đạo hàm cấp một của nó thác triển liên tục được lên $\bar U$. Đạo hàm $\partial_\nu u$ là $\nabla u \cdot \nu$ với gradient đã thác triển.
+:::
+
+::: lean def:plp-neumann
 :::
 
 Với một nhiệt độ dừng, $h = 0$ có nghĩa là biên không cho nhiệt đi qua. Nếu $u$ là một nghiệm thì $u + C$ là một nghiệm với mỗi hằng số $C$. Và dữ kiện phải tương thích với nhau. Nếu $\partial U$ trơn và $u$ trơn đến tận biên thì định lý divergence cho $\int_{\partial U} h \, dS = -\int_U f \, dx$ (@ex:pcl-neumann xét trường hợp $f = 0$). Có những nghiệm sai khác nhau nhiều hơn một hằng số không?

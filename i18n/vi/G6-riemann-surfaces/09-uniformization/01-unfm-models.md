@@ -1,7 +1,7 @@
 ---
 title: "Ba mô hình"
 source: content/G6-riemann-surfaces/09-uniformization/01-unfm-models.md
-source_hash: "bfa2534c"
+source_hash: "c0432226"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Mặt cầu $\mathbb{P}^1$, mặt phẳng $\mathbb{C}$ và đĩa đơn vị $\ma
 1. Mặt cầu $S^2$ đơn liên theo @prop:fgrp-sphere. Các tập $\mathbb{C}$ và $\mathbb{D}$ lồi, nên chúng đơn liên. Chỉ có $\mathbb{P}^1$ là compact. Một ánh xạ chỉnh hình $\mathbb{C} \to \mathbb{D}$ là một hàm nguyên bị chặn, nên nó là hằng theo định lý Liouville (@thm:cif-liouville), và nó không song chỉnh hình.
 2. Ta có $|z - i| < |z + i|$ đúng khi $z$ gần $i$ hơn $-i$, tức là khi $\operatorname{Im} z > 0$. Ánh xạ ngược là $w \mapsto i \frac{1 + w}{1 - w}$.
 3. Ta dùng @thm:rsurf-automorphisms. Một tự đẳng cấu của $\mathbb{P}^1$ là một ánh xạ Möbius $\frac{az + b}{cz + d}$. Nếu $c = 0$ thì nó cố định $\infty$. Nếu $c \neq 0$ thì phương trình $c z^2 + (d - a) z - b = 0$ có một nghiệm trong $\mathbb{C}$, và nghiệm đó là một điểm bất động. Một tự đẳng cấu của $\mathbb{C}$ có dạng $az + b$ với $a \neq 0$. Nếu $a \neq 1$ thì nó cố định $\frac{b}{1 - a}$.
+:::
+
+::: lean prop:unfm-models
 :::
 
 Mặt phẳng và đĩa đồng phôi với nhau, chẳng hạn qua $z \mapsto z/(1 + |z|)$ từ $\mathbb{C}$ lên $\mathbb{D}$. Vậy tôpô không phân biệt được chúng, nhưng cấu trúc phức thì có. Đĩa có những hàm chỉnh hình bị chặn khác hằng, còn mặt phẳng thì không có hàm nào như vậy. Các tự đẳng cấu cho thấy cùng sự khác biệt đó. Các tự đẳng cấu của $\mathbb{P}^1$, của $\mathbb{C}$ và của $H$ lần lượt được cho bởi $3$ số phức, $2$ số phức và $3$ số thực.

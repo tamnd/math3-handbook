@@ -9,6 +9,9 @@ Let $\tau \ge 0$. An **entire function of exponential type** $\tau$ is an entire
 $$ |F(z)| \le K_\varepsilon \, e^{(\tau + \varepsilon)|z|} \qquad (z \in \mathbb{C}) . $$ {#eq:uncp-type}
 :::
 
+::: lean def:uncp-exponential-type
+:::
+
 So type $\tau$ means type at most $\tau$. The functions $e^{i\tau z}$, $\sin \tau z$ and $\cos \tau z$ have type $\tau$, polynomials have type $0$, and $e^{z^2}$ has no type.
 
 ::: theorem thm:uncp-paley-wiener (Paley-Wiener theorem) {lean="none: Mathlib has no Paley-Wiener theorem"}

@@ -1,7 +1,7 @@
 ---
 title: "Hàm phân hình tồn tại"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/07-hodg-functions.md
-source_hash: "6caa8962"
+source_hash: "58b0e1b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Vậy một mặt Riemann compact có nhiều hàm phân hình như một đư�
 
 ::: definition def:hodg-energy (Năng lượng Dirichlet)
 Cho $u$ là một hàm thực trơn trên $\bar{\mathbb{D}}$, tức là thu hẹp của một hàm trơn trên một đĩa lớn hơn. *Năng lượng* của nó là $E(u) = \int_{\mathbb{D}} (u_x^2 + u_y^2) \, dx \, dy = \int_{\mathbb{D}} du \wedge \star du$.
+:::
+
+::: lean def:hodg-energy
 :::
 
 Năng lượng không đổi dưới một phép đổi tọa độ song chỉnh hình, vì $\star$ không đổi. Không nên nhầm số $E(u)$ với không gian $E$.

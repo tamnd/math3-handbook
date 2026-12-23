@@ -19,6 +19,9 @@ A continuous function $k$ on $[a, b]^2$ is a **Mercer kernel** if $k(y, x) = \ov
 $$ \sum_{i, j = 1}^{m} \overline{c_i} \, k(x_i, x_j) \, c_j \ge 0 . $$
 :::
 
+::: lean def:cst-positive-kernel
+:::
+
 So each matrix $(k(x_i, x_j))$ is positive semidefinite, and $k(x, x) \ge 0$. By @thm:cst-hilbert-schmidt-kernel on $[a, b]$, $T_k$ is compact, and the symmetry of $k$ makes it self-adjoint.
 
 The condition makes $T_k$ positive. For continuous $f$, $\langle f, T_k f \rangle$ is the limit of the Riemann sums $h^2 \sum_{i, j} \overline{f(x_i)} k(x_i, x_j) f(x_j) \ge 0$ over the midpoints $x_i$ of $m$ pieces of length $h$. The continuous functions are dense in $L^2[a, b]$, so $\langle f, T_k f \rangle \ge 0$ for each $f$. @exr:cst-mercer-positive proves the converse.
@@ -49,6 +52,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 The kernel $\min(x, y) - x y$ of $K$ is a Mercer kernel by @eq:cst-gram-kernels. Its eigenvalues are $1/(n^2 \pi^2)$, and $k(x, x) = x (1 - x)$. By @eq:cst-trace, $\sum_n 1/(n^2 \pi^2) = \int_0^1 x (1 - x) \, dx = \frac16$.
 :::
 
+::: lean prop:cst-basel
+:::
+
 ## The kernel $\min(x, y)$
 
 The kernel $\min(x, y)$ is the covariance of Brownian motion. @fig:cst-min-kernel shows it as a function of $x$, with its first eigenfunctions.
@@ -75,6 +81,9 @@ The eigenvalues of $V^* V$ and $V V^*$ agree, but their eigenfunctions differ: c
 
 ::: definition def:cst-trace-class (Trace class operator)
 A compact operator $T \colon H_1 \to H_2$ between Hilbert spaces is a **trace class operator** if $\sum_n s_n(T) < \infty$. If $T \in B(H)$ is positive and of trace class, its trace is $\operatorname{tr} T = \sum_n \mu_n$.
+:::
+
+::: lean def:cst-trace-class
 :::
 
 Between separable spaces, a trace class operator is a Hilbert-Schmidt operator, since $\sum_n s_n^2 \le s_1 \sum_n s_n$. By @thm:cst-mercer each Mercer kernel gives a trace class operator, whose trace is the integral of the diagonal, such as $\operatorname{tr} K = \frac16$.

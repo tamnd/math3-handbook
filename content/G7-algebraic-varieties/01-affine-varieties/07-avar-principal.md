@@ -8,6 +8,9 @@ The line without the origin is not closed in $\mathbb{A}^1$. Yet the hyperbola $
 Let $X$ be an affine variety and $f \in k[X]$. The set $D(f) = \{ p \in X : f(p) \neq 0 \} = X \setminus V(f)$ is the **principal open set** of $f$.
 :::
 
+::: lean def:avar-principal
+:::
+
 A7 uses the same letters for the corresponding set of prime ideals, and the points of our $D(f)$ are its closed points. We have $D(f) \cap D(g) = D(fg)$. Every open set $X \setminus V(f_1, \dots, f_r)$ is the union of the sets $D(f_1), \dots, D(f_r)$. So the principal open sets form a basis of the topology, and finitely many of them suffice for each open set.
 
 Every element of the localization $k[X]_f$ is a fraction $g/f^n$ (A7, @def:lclz-away), and it gives the function $p \mapsto g(p)/f(p)^n$ on $D(f)$. We look for a variety with these functions. The new function $1/f$ becomes a new coordinate $s$ (@fig:avar-hyperbola). For $X \subseteq \mathbb{A}^n$ put

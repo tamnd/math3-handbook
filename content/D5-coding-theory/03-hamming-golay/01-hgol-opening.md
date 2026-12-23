@@ -8,6 +8,9 @@ A code that corrects $t$ errors has disjoint balls of radius $t$ around its code
 Let $A$ be an alphabet with $q$ letters and let $0 \le t \le n$. A block code $C \subseteq A^n$ is a **perfect code** with radius $t$ when every word of $A^n$ lies in the ball $B(c, t)$ of exactly one codeword $c$.
 :::
 
+::: lean def:hgol-perfect
+:::
+
 The $[7, 4, 3]$ code of A1 has this property with $t = 1$. Its 16 balls do not meet, since $d = 3$. Each ball has $1 + 7 = 8$ words, and $16 \cdot 8 = 128 = 2^7$, so no word is left over (@fig:hgol-tiling).
 
 ::: figure fig:hgol-tiling {fig=d5-hgol-tiling width=1}

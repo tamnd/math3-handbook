@@ -1,7 +1,7 @@
 ---
 title: "Các bó trên không gian xạ ảnh"
 source: content/G13-schemes/08-quasi-coherent-sheaves/08-qcoh-proj.md
-source_hash: "36a05024"
+source_hash: "80da7728"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong A7, một môđun phân bậc có các bậc $n \ge 0$ (@def:hsam-graded-m
 
 Với một phần tử thuần nhất $f \in S$ có bậc $e \geq 1$, môđun $M_f$ là phân bậc trên $S_f$: phân thức $m/f^r$ với $m \in M_d$ có bậc $d - re$. Ta viết $M_{(f)}$ cho phần bậc $0$ của nó. Vậy $S_{(x_i)} = A_i$, và $M_{(x_i)}$ là một môđun trên $A_i$.
 
-::: lemma lem:qcoh-graded-pieces (Phần giao nhau)
+::: lemma lem:qcoh-graded-pieces (Phần giao nhau) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $M$ là một $S$-môđun phân bậc. Môđun $M_{(x_ix_j)}$ là địa phương hóa của $A_i$-môđun $M_{(x_i)}$ tại phần tử $x_j/x_i$ của $A_i$.
 :::
 
@@ -24,7 +24,7 @@ Trong $S_{x_i}$ các phần tử $x_j$ và $x_j/x_i$ chỉ khác nhau một nhâ
 
 Trên phần giao $U_i \cap U_j$, tức là tập mở $D(x_j/x_i)$ của $U_i$, bó của $M_{(x_i)}$ là bó của $M_{(x_ix_j)}$. Bó của $M_{(x_j)}$ thu hẹp thành cùng bó ấy. Vậy các bó trên các $U_i$ dán được với nhau, khi ta lấy ánh xạ đồng nhất của $M_{(x_ix_j)}$ làm ánh xạ dán. Điều kiện đối chu trình trên $U_i \cap U_j \cap U_l$ đúng, vì mọi ánh xạ ở đó là ánh xạ đồng nhất của $M_{(x_ix_jx_l)}$. Theo @thm:lrs-glue-sheaves, ta được một bó.
 
-::: definition def:qcoh-graded (Bó của một môđun phân bậc)
+::: definition def:qcoh-graded (Bó của một môđun phân bậc) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 *Bó của một môđun phân bậc* $M$ là bó tựa mạch lạc $\widetilde{M}$ trên $\mathbb{P}^n_A$ với $\Gamma(U_i, \widetilde{M}) = M_{(x_i)}$ và phép dán ở trên. **Bó xoắn Serre** là $\mathcal{O}(1) = \widetilde{S(1)}$, và ta đặt $\mathcal{O}(d) = \widetilde{S(d)}$ với mỗi $d \in \mathbb{Z}$. Với một $\mathcal{O}_{\mathbb{P}}$-môđun $\mathcal{F}$, ta viết $\mathcal{F}(d) = \mathcal{F} \otimes \mathcal{O}(d)$.
 :::
 
@@ -36,7 +36,7 @@ và $\mathcal{O}(d)$ là tự do địa phương hạng $1$ với cơ sở $x_i^
 
 Nếu một lát cắt là $s_i x_i^d$ trên $U_i$ và $s_j x_j^d$ trên $U_j$ thì $s_i = (x_j/x_i)^d s_j$. Trên một trường, đó là các hàm chuyển của phân thớ đường $\mathcal{O}(d)$ của G7 (@def:vspc-twist, @eq:vspc-section).
 
-::: proposition prop:qcoh-twist (Các phép xoắn)
+::: proposition prop:qcoh-twist (Các phép xoắn) {lean="none: phát biểu dùng bó trên Proj của một môđun phân bậc, mà thư viện này chưa phát biểu"}
 Với một $S$-môđun phân bậc $M$ và $d \in \mathbb{Z}$, ta có $\widetilde{M} \otimes \mathcal{O}(d) \cong \widetilde{M(d)}$. Nói riêng, $\mathcal{O}(d) \otimes \mathcal{O}(e) \cong \mathcal{O}(d + e)$, và $\mathcal{F}(d)(e) \cong \mathcal{F}(d + e)$ với mỗi $\mathcal{O}_{\mathbb{P}}$-môđun $\mathcal{F}$.
 :::
 
@@ -46,7 +46,7 @@ Trên $U_i$, ánh xạ $M_{(x_i)} \otimes_{A_i} x_i^d A_i \to M(d)_{(x_i)}$, $m 
 
 ## Các lát cắt là các dạng
 
-::: theorem thm:qcoh-sections (Các lát cắt của $\mathcal{O}(d)$)
+::: theorem thm:qcoh-sections (Các lát cắt của $\mathcal{O}(d)$) {lean="none: phát biểu dùng các bó xoắn trên Proj, mà thư viện này chưa phát biểu"}
 Cho $A$ là một vành, $n \ge 1$ và $d \in \mathbb{Z}$. Ánh xạ
 $$ S_d \to \Gamma(\mathbb{P}^n_A, \mathcal{O}(d)) , $$ {#eq:qcoh-sections}
 gửi một dạng $F$ đến lát cắt với giá trị $F \in x_i^d A_i$ trên mỗi $U_i$, là một đẳng cấu của các $A$-môđun. Với $d < 0$, cả hai vế là $0$.
@@ -80,7 +80,7 @@ Một môđun các lát cắt toàn cục là không đủ để xác định m�
 $$ \Gamma_\ast(\mathcal{F}) = \bigoplus_{d \in \mathbb{Z}} \Gamma(\mathbb{P}^n_A, \mathcal{F}(d)) . $$ {#eq:qcoh-gamma-star}
 Một dạng $F \in S_e$ là một lát cắt của $\mathcal{O}(e)$, và $s \mapsto s \otimes F$ biến $\Gamma(\mathbb{P}, \mathcal{F}(d))$ vào $\Gamma(\mathbb{P}, \mathcal{F}(d + e))$. Vậy $\Gamma_\ast(\mathcal{F})$ là một $S$-môđun phân bậc. Theo @thm:qcoh-sections, $\Gamma_\ast(\mathcal{O}) = S$ với $n \ge 1$.
 
-::: theorem thm:qcoh-gamma-star (Mỗi bó tựa mạch lạc đến từ một môđun phân bậc)
+::: theorem thm:qcoh-gamma-star (Mỗi bó tựa mạch lạc đến từ một môđun phân bậc) {lean="none: phát biểu dùng bó trên Proj của một môđun phân bậc, mà thư viện này chưa phát biểu"}
 Cho $\mathcal{F}$ là một bó tựa mạch lạc trên $\mathbb{P}^n_A$, với một vành $A$ bất kỳ và $n \ge 0$. Bó của môđun phân bậc $\Gamma_\ast(\mathcal{F})$ đẳng cấu với $\mathcal{F}$.
 :::
 

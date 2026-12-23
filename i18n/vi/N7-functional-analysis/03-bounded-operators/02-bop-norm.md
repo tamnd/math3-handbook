@@ -1,7 +1,7 @@
 ---
 title: Chuẩn toán tử
 source: content/N7-functional-analysis/03-bounded-operators/02-bop-norm.md
-source_hash: "ea5d9458"
+source_hash: "ef37c423"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cho $X$ và $Y$ là các không gian định chuẩn.
 Phần 1 là phần 3 của @thm:nsp-bounded-continuous. Với phần 2, chọn $x_0 \in X$ với $\varphi(x_0) = 1$. Với $y \in Y$, đặt $T_y x = \varphi(x) \, y$. Khi đó $T_y \in B(X, Y)$ và $\lVert T_y \rVert = \lVert \varphi \rVert \, \lVert y \rVert$. Cho $(y_n)$ là một dãy Cauchy trong $Y$. Khi đó $\lVert T_{y_n} - T_{y_m} \rVert = \lVert \varphi \rVert \, \lVert y_n - y_m \rVert$, nên $(T_{y_n})$ là một dãy Cauchy trong $B(X, Y)$. Nó hội tụ đến một $T$ nào đó. Khi đó $y_n = T_{y_n} x_0 \to T x_0$, vì $\lVert T_{y_n} x_0 - T x_0 \rVert \le \lVert T_{y_n} - T \rVert \, \lVert x_0 \rVert$.
 :::
 
+::: lean thm:bop-complete
+:::
+
 Trong mọi không gian của cuốn sách này, ta có thể viết ra một phiếm hàm $\varphi \ne 0$, chẳng hạn $x \mapsto x_1$ trên $\ell^p$ hoặc $f \mapsto \int_0^1 f$ trên $L^2[0, 1]$. Chương 4 chứng minh rằng mọi không gian định chuẩn $X \ne \{0\}$ đều có một phiếm hàm như vậy, nhờ định lý Hahn-Banach. Vậy $B(X, Y)$ đầy đủ đúng khi $Y$ đầy đủ.
 
 ## Phép dịch và phép nhân
@@ -47,6 +50,9 @@ Với $g \in L^\infty[0, 1]$, $\lVert M_g \rVert = \lVert g \rVert_\infty$.
 
 ::: proof
 Mục 3.1 đã cho $\lVert M_g \rVert \le \lVert g \rVert_\infty$. Cho $0 < c < \lVert g \rVert_\infty$. Theo @def:lsp-ess-sup, tập $A = \{ x : |g(x)| > c \}$ có độ đo $m(A) > 0$. Đặt $f = \mathbb{1}_A$. Khi đó $\lVert M_g f \rVert^2 = \int_A g^2 \ge c^2 m(A) = c^2 \lVert f \rVert^2$. Vậy $\lVert M_g \rVert \ge c$ với mọi $c$ như vậy.
+:::
+
+::: lean prop:bop-mult-norm
 :::
 
 Với $M$, chuẩn bằng $1$, nhưng không có $f \ne 0$ nào có $\lVert M f \rVert = \lVert f \rVert$. Thật vậy, $x^2 f(x)^2 < f(x)^2$ tại mọi chỗ mà $0 < x < 1$ và $f(x) \ne 0$, nên $\lVert M f \rVert < \lVert f \rVert$. Các hàm $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ có $\lVert f_n \rVert = 1$ và $\lVert M f_n \rVert \ge 1 - 1/n$. Chúng dồn khối lượng về gần $x = 1$, nơi $x$ lớn nhất.
@@ -64,6 +70,9 @@ $$ \lVert T_k \rVert \le \lVert k \rVert_{L^2} = \Big( \int_0^1 \!\! \int_0^1 k(
 
 ::: proof
 Cho $f \in L^2[0, 1]$. Theo bất đẳng thức Cauchy-Schwarz trên hình vuông, $\iint |k(x, y) f(y)| \, dy \, dx \le \lVert k \rVert_{L^2} \lVert f \rVert$. Vậy $k(x, y) f(y)$ khả tích trên hình vuông, và theo định lý Fubini, $T_k f(x)$ xác định với hầu hết $x$ và đo được theo $x$. Theo định lý Tonelli, $\int_0^1 k(x, y)^2 \, dy$ hữu hạn với hầu hết $x$. Với các $x$ như vậy, bất đẳng thức Cauchy-Schwarz cho $|T_k f(x)|^2 \le \int_0^1 k(x, y)^2 \, dy \, \lVert f \rVert^2$. Lấy tích phân theo $x$.
+:::
+
+::: lean prop:bop-kernel-bound
 :::
 
 Với $V$, cận này lại là $1/\sqrt2$. Với $K$, nó tốt hơn: $\lVert k \rVert_{L^2}^2 = \frac1{90}$, nên $\lVert K \rVert \le 1/\sqrt{90} \approx 0.1054$. Giá trị này gần giá trị thật $1/\pi^2 \approx 0.1013$.
@@ -84,6 +93,9 @@ $$ \Big( \int_B k(x, y) |f(y)| \, d\nu(y) \Big)^2 \le \alpha \, p(x) \int_B k(x,
 Lấy tích phân theo $x$. Theo định lý Tonelli, ở vế phải ta có thể lấy tích phân theo $x$ trước:
 $$ \int_A \Big( \int_B k |f| \, d\nu \Big)^2 d\mu \le \alpha \int_B \frac{f(y)^2}{q(y)} \Big( \int_A k(x, y) \, p(x) \, d\mu(x) \Big) d\nu(y) \le \alpha \beta \lVert f \rVert^2 . $$
 Vậy tích phân xác định $T f(x)$ hội tụ tuyệt đối với hầu hết $x$, và $\lVert T f \rVert^2 \le \alpha \beta \lVert f \rVert^2$.
+:::
+
+::: lean prop:bop-schur
 :::
 
 Các hàm trọng nên gần với các hàm mà tại đó $T$ kéo giãn nhiều nhất. Với $V$, phép tính ở trên gợi ý $p(x) = \sin(\pi x/2)$ và $q(y) = \cos(\pi y/2)$. Cả hai đều dương trên $(0, 1)$.
@@ -111,6 +123,9 @@ $$ \sum_{j \ge 1} h_{ij} \, q_j = \sum_{j \ge 1} u\big(j - \tfrac12\big) , \qqua
 Các hàm $y^{-1/2}$ và $1/(y + c)$ dương, giảm và lồi trên $(0, \infty)$. Vậy tích $u$ của chúng lồi, vì $(v w)'' = v'' w + 2 v' w' + v w'' \ge 0$. Với một hàm lồi $u$, tiếp tuyến tại trung điểm của $[j - 1, j]$ nằm dưới đồ thị. Lấy tích phân tiếp tuyến trên khoảng đó cho $u(j - \frac12) \le \int_{j-1}^j u$. Lấy tổng theo $j$ và đặt $y = c t^2$:
 $$ \sum_{j \ge 1} u\big(j - \tfrac12\big) \le \int_0^\infty \frac{y^{-1/2}}{y + c} \, dy = \frac{2}{\sqrt{c}} \int_0^\infty \frac{dt}{1 + t^2} = \frac{\pi}{\sqrt{c}} = \pi \, p_i . $$
 Vậy $\alpha = \beta = \pi$, và $\lVert H \rVert \le \pi$. Cận cho tổng kép suy ra từ $|\langle H a, b \rangle| \le \lVert H a \rVert_2 \lVert b \rVert_2$.
+:::
+
+::: lean thm:bop-hilbert-inequality
 :::
 
 Hằng số $\pi$ là tốt nhất (@exr:bop-schur-1911). Chuẩn của các ma trận con góc cỡ $n$ nhân $n$ của $H$ tăng chậm về $\pi$, và tại $n = 1000$ chuẩn vẫn còn dưới $2.45$ (@exr:bop-compute).

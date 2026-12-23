@@ -32,6 +32,9 @@ $$ L(\mathbf{x}, \lambda) = f(\mathbf{x}) - \lambda \big( g(\mathbf{x}) - c \big
 a function of the $n + 1$ variables $(\mathbf{x}, \lambda)$.
 :::
 
+::: lean def:lagrange-multiplier
+:::
+
 The partial derivatives of $L$ with respect to $x_1, \dots, x_n$ are the coordinates of $\nabla f - \lambda \nabla g$, and the partial derivative with respect to $\lambda$ is $c - g(\mathbf{x})$. So the critical points of $L$ are exactly the solutions of the $n + 1$ equations
 $$ \nabla f(\mathbf{x}) = \lambda \, \nabla g(\mathbf{x}) , \qquad g(\mathbf{x}) = c . $$ {#eq:lag-system}
 The theorem turns a problem with a constraint into a search for critical points without one, at the price of one more unknown.
@@ -76,6 +79,9 @@ $$ \frac{d}{dc} f(\mathbf{a}(c)) = \lambda(c) . $$
 
 ::: proof
 By the chain rule, $\frac{d}{dc} f(\mathbf{a}(c)) = \nabla f(\mathbf{a}(c)) \cdot \mathbf{a}'(c) = \lambda(c) \, \nabla g(\mathbf{a}(c)) \cdot \mathbf{a}'(c)$. Differentiate $g(\mathbf{a}(c)) = c$: the chain rule gives $\nabla g(\mathbf{a}(c)) \cdot \mathbf{a}'(c) = 1$.
+:::
+
+::: lean prop:lag-multiplier-rate
 :::
 
 So $\lambda$ is the rate at which the best value changes when the constraint is relaxed. In economics, where $f$ is a profit and $g \le c$ a budget, $\lambda$ is the price that one more unit of budget is worth, and it is called the shadow price.

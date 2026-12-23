@@ -26,7 +26,7 @@ By the duality above, $\mathbb{P}^n = \operatorname{Gr}(1, n + 1)$ in this conve
 
 For a set $I \subseteq \{ 1, \dots, n \}$ with $r$ elements let $\pi_I : \mathcal{O}_T^n \to \mathcal{O}_T^I$ be the projection to the coordinates in $I$. If $w_1, \dots, w_r$ is a local basis of $\mathcal{W}$, written as the columns of an $n \times r$ matrix, then $p_I(\mathcal{W})$ denotes the determinant of the $r$ rows in $I$. These are the *Plücker coordinates*. Another basis multiplies all of them by the same unit.
 
-::: theorem thm:fop-grassmannian (The Grassmannian is a scheme)
+::: theorem thm:fop-grassmannian (The Grassmannian is a scheme) {lean="none: Mathlib has no Grassmannian as a scheme"}
 Let $0 \le r \le n$.
 
 1. The functor $\operatorname{Gr}(r, n)$ is represented by a scheme over $\mathbb{Z}$. It has an open cover by $\binom{n}{r}$ sets $U_I \cong \mathbb{A}^{r(n - r)}_{\mathbb{Z}}$, one for each $I$.
@@ -68,7 +68,7 @@ The six charts of $\operatorname{Gr}(2, 4)$. Over $\mathbb{F}_2$ each has $16$ p
 
 A family of vector spaces over $S$ is a locally free sheaf $\mathcal{E}$. We can form the projective space of each fibre, all at once.
 
-::: definition def:fop-projective-bundle (Projective bundle)
+::: definition def:fop-projective-bundle (Projective bundle) {lean="none: Mathlib has no projective bundles"}
 Let $\mathcal{E}$ be a locally free sheaf of finite rank on $S$. The **projective bundle** $\mathbb{P}(\mathcal{E})$ is the $S$-scheme that represents the functor
 $$ (t : T \to S) \mapsto \{ \text{quotients } t^\ast\mathcal{E} \to \mathcal{L} \text{ with } \mathcal{L} \text{ invertible} \} . $$ {#eq:fop-projective-bundle}
 :::

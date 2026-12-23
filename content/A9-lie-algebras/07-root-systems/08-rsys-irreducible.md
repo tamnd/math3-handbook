@@ -10,6 +10,9 @@ The picture of $A_1 \times A_1$ consists of two lines that know nothing of each 
 A root system $\Phi$ is an **irreducible root system** if it is not the union of two nonempty subsets $\Phi_1$ and $\Phi_2$ with $(\alpha, \beta) = 0$ for all $\alpha \in \Phi_1$ and $\beta \in \Phi_2$. Otherwise it is reducible.
 :::
 
+::: lean def:rsys-irreducible
+:::
+
 Two such subsets have no common element $\alpha$, since $(\alpha, \alpha) \neq 0$. Let $E_i$ be the span of $\Phi_i$. Then $E = E_1 \oplus E_2$, and the two spaces are orthogonal. We have $\Phi \cap E_1 = \Phi_1$, since a root in $\Phi_2 \cap E_1$ would be orthogonal to itself. For $\alpha, \beta \in \Phi_1$ the root $s_\alpha(\beta)$ is in $E_1$, so it is in $\Phi_1$. So $\Phi_1$ is a root system in $E_1$, and in the same way $\Phi_2$ is one in $E_2$. We call $\Phi$ the orthogonal union of $\Phi_1$ and $\Phi_2$. The same words apply to more than two parts.
 
 In the other direction, let $\Phi_1$ and $\Phi_2$ be root systems in $E_1$ and $E_2$. Then $\Phi_1 \cup \Phi_2$ is a root system in the orthogonal sum $E_1 \oplus E_2$. A reflection in a root of one part fixes the other part, and the new pairings are $0$. This explains the name $A_1 \times A_1$.
@@ -71,6 +74,9 @@ So $I$ is an ideal. It is not $0$, since $\Phi_1$ is not empty. It is not $L$, s
 *The two sets are orthogonal.* Let $\alpha \in \Phi_I$ and $\beta \in \Phi_J$. The coroot $h_\alpha$ is in $[L_\alpha, L_{-\alpha}] \subseteq I$, since $L_\alpha \subseteq I$ and $I$ is an ideal. So $[h_\alpha, L_\beta] \subseteq [I, J] = 0$. But $h_\alpha$ acts on $L_\beta$ as $\beta(h_\alpha) = \langle\beta, \alpha\rangle$. So $(\beta, \alpha) = 0$.
 
 *The two sets are not empty.* Suppose that $\Phi_I$ is empty. Then $I \subseteq H$, and every $L_\beta$ is in $J$. For $x \in I$ we get $\beta(x)L_\beta = [x, L_\beta] \subseteq [I, J] = 0$ for all $\beta \in \Phi$. The roots span $H^*$, so $x = 0$ and $I = 0$, a contradiction. In the same way $\Phi_J$ is not empty. So $\Phi$ is reducible.
+:::
+
+::: lean thm:rsys-simple-irreducible
 :::
 
 The ideal of @eq:rsys-ideal contains with $L_\alpha$ also $L_{-\alpha}$ and $h_\alpha$, so it contains the whole algebra $S_\alpha \cong \mathfrak{sl}_2$ of @thm:rtsp-sl2-of-root. In general, the simple ideals of $L$ correspond to the irreducible parts of $\Phi$ (@exr:rsys-simple-irreducible).

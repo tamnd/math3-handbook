@@ -75,6 +75,9 @@ $$ \partial_i Q(\mathbf{x}) = \sum_k a_{ik} x_k + \sum_j a_{ji} x_j = 2 (A\mathb
 since $a_{ji} = a_{ij}$, so $\nabla Q = 2A\mathbf{x}$. At a point $\mathbf{u}$ where $Q$ is extreme on the sphere, the theorem of Lagrange gives $2A\mathbf{u} = 2\lambda \mathbf{u}$. So $\mathbf{u}$ is an eigenvector, and its eigenvalue is $\lambda = \lambda \, \mathbf{u} \cdot \mathbf{u} = \mathbf{u} \cdot A\mathbf{u} = Q(\mathbf{u})$, the extreme value. If $\mu$ is a real eigenvalue with a unit eigenvector $\mathbf{w}$, then $\mu = Q(\mathbf{w})$ lies between $\lambda_{\min}$ and $\lambda_{\max}$.
 :::
 
+::: lean prop:rayleigh-quotient-extremum
+:::
+
 So a real symmetric matrix has a real eigenvalue and a real eigenvector, and we needed no complex numbers to see it. The eigenvector of the largest eigenvalue is the direction in which the form is largest. @fig:lag-rayleigh shows this for
 $$ A = \begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix} , \qquad Q(\cos t, \sin t) = \tfrac72 + \tfrac32 \cos 2t + 2 \sin 2t . $$
 The amplitude of the last expression is $\sqrt{9/4 + 4} = \tfrac52$, so $Q$ runs between $\tfrac72 - \tfrac52 = 1$ and $\tfrac72 + \tfrac52 = 6$ on the circle, and 1 and 6 are the eigenvalues of $A$. @exr:lag-second-eigenvalue finds the other eigenvalues by adding constraints.

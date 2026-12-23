@@ -10,6 +10,9 @@ A Cartan matrix of rank $8$ has $64$ entries, and most of them are $0$ or $2$. A
 Let $C$ be the Cartan matrix of a base $\Delta$ with $n$ elements. The **Coxeter graph** of $\Delta$ has the vertices $1, \dots, n$, and for $i \neq j$ the vertices $i$ and $j$ are joined by $c_{ij}c_{ji}$ edges.
 :::
 
+::: lean def:dynk-coxeter-graph
+:::
+
 By @eq:rsys-four-cos the number of edges is $4\cos^2\theta$, where $\theta$ is the angle between $\alpha_i$ and $\alpha_j$. So the Coxeter graph records the angles.
 
 | Edges between $i$ and $j$ | Angle of $\alpha_i$ and $\alpha_j$ | Ratio of the lengths | Entries $c_{ij}$ and $c_{ji}$ |
@@ -23,6 +26,9 @@ The graph does not say which of two roots is longer. If there are two or three e
 
 ::: definition def:dynk-diagram (Dynkin diagram)
 The **Dynkin diagram** of $\Delta$ is the Coxeter graph with an arrow on each double and each triple edge. The arrow points from the longer root to the shorter one.
+:::
+
+::: lean def:dynk-diagram
 :::
 
 An isomorphism of two diagrams is a bijection of the vertices that keeps the numbers of edges and the arrows. We say that two diagrams are the same if they are isomorphic.
@@ -61,6 +67,9 @@ A root system is irreducible if and only if the Dynkin diagram of a base is conn
 The diagram is not connected exactly when $\Delta$ is the union of two nonempty subsets without an edge between them. No edge means orthogonal. So the first claim is @prop:rsys-irreducible-base.
 
 For the second claim let $\Phi$ be the orthogonal union of its irreducible parts $\Phi_1, \dots, \Phi_m$, and put $\Delta_k = \Delta \cap \Phi_k$. A root $\beta \in \Phi_k$ is a combination of $\Delta$. The spans of the parts are orthogonal to each other, so only elements of $\Delta_k$ occur. So $\Delta_k$ is a base of $\Phi_k$. Its diagram is connected by the first claim, and there is no edge between $\Delta_k$ and $\Delta_l$ for $k \neq l$.
+:::
+
+::: lean prop:dynk-connected
 :::
 
 So it is enough to find the connected diagrams. For a semisimple Lie algebra the components of the diagram belong to the simple ideals, by @thm:rsys-simple-irreducible and @thm:kill-simple-ideals.

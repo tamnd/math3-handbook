@@ -1,7 +1,7 @@
 ---
 title: "Một giọt mực"
 source: content/N9-partial-differential-equations/05-heat-equation/01-pht-opening.md
-source_hash: "f64b10b2"
+source_hash: "0f3f4fa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Lấy $\lambda = t^{-1/2}$. Khi đó $u(x, t) = t^{-n/2} \, u\big( t^{-1/2} x, 1
 Một **nghiệm tự đồng dạng** của phương trình truyền nhiệt là một nghiệm có dạng
 $$ u(x, t) = t^{-\alpha} \, v\Big( \frac{x}{\sqrt t} \Big) , \qquad t > 0 , $$ {#eq:pht-similarity}
 với một số $\alpha$ và một hàm $v$ trên $\mathbb{R}^n$, gọi là biên dạng.
+:::
+
+::: lean def:pht-similarity
 :::
 
 Ở mọi thời điểm, đồ thị của nó là cùng một đường cong, sai khác một phép kéo giãn theo hai trục. Cho $\alpha = \frac n2$, và tìm một biên dạng chỉ phụ thuộc vào khoảng cách, $v(y) = w(|y|)$. Với $r = \frac{|x|}{\sqrt t}$ ta được
@@ -53,6 +56,9 @@ Phần 2. Phép đổi biến $x = \sqrt{4t} \, z$ cho $\int K_t \, dx = \pi^{-n
 Phần 3. Trên $|x| > \delta$ ta có $1 \le \frac{|x|^2}{\delta^2}$, nên theo phần 2, tích phân không vượt quá $\frac{2nt}{\delta^2}$.
 
 Phần 4. Theo @thm:ftr-gaussian và quy tắc đổi thang đo (@prop:ftr-rules), biến đổi Fourier của $K_t$ là $e^{-4\pi^2 t |\xi|^2}$. Phép biến đổi biến tích chập thành tích (@thm:ftr-convolution), nên hai vế có cùng biến đổi $e^{-4\pi^2 (s + t) |\xi|^2}$. Theo @cor:ftr-injective, chúng bằng nhau hầu khắp nơi, và cả hai đều liên tục. @exr:pht-semigroup cho một chứng minh không dùng phép biến đổi.
+:::
+
+::: lean prop:pht-kernel
 :::
 
 Theo phần 4, một giọt lan ra trong thời gian $s$ rồi trong thời gian $t$ thì đã lan ra trong thời gian $s + t$. Theo phần 3, ở các thời điểm nhỏ, gần như toàn bộ lượng mực nằm gần $0$. Vậy $K_t$ là nghiệm tự đồng dạng của giọt mực.

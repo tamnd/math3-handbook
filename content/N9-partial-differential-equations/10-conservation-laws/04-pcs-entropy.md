@@ -28,6 +28,9 @@ $$ \iint \big( |u - k| \, \psi_t + Q(u, k) \, \psi_x \big) \, dx \, dt \ge 0 ; $
 2. for each $R > 0$, $\int_{-R}^R |u(x, t) - g(x)| \, dx \to 0$ as $t \to 0$ for almost all $t$.
 :::
 
+::: lean def:pcs-entropy-solution
+:::
+
 Part 2 says in which sense the data are taken. Part 1 contains the equation. If $|u| \le B$ and $k = B$, then $|u - k| = B - u$ and $Q(u, k) = f(B) - f(u)$. The constants give the integral $0$, and @eq:pcs-entropy becomes $\iint (u\psi_t + f(u)\psi_x) \le 0$. For $k = -B$ we get $\ge 0$. So equality holds for $\psi \ge 0$. Each test function is a difference of two such functions: if $0 \le \omega \in C^1$ has compact support and $\omega \ge |\psi|$, then $\psi = (\psi + \omega) - \omega$. By @lem:pcs-start every entropy solution is an integral solution.
 
 Constants are entropy solutions, by integration by parts. Two short formulas will help. With $\max$ and $\min$ of two numbers,

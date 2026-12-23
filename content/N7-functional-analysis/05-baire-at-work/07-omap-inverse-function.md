@@ -12,6 +12,9 @@ Let $X$ and $Y$ be Banach spaces, let $U \subseteq X$ be open, let $f \colon U \
 $D f(a)$ is a bounded bijection between Banach spaces, so its inverse is bounded by @thm:omap-bounded-inverse. So $D f(a)$ is invertible, and @thm:bder-inverse-function applies.
 :::
 
+::: lean cor:omap-inverse-function
+:::
+
 In the same way, Newton's method (@thm:bder-newton) converges near a zero $p$ of $f$ at which $D f(p)$ is a bijection and $D f$ is Lipschitz.
 
 ## A nonlinear Volterra equation

@@ -138,6 +138,9 @@ all integers $m \geq 0$ except $1, 2, 4, 7$. Let $\tilde{\mathcal{O}}_8$ be the 
 *The dimension.* The space $\tilde{\mathcal{O}}/\tilde{\mathcal{O}}_8$ has dimension $8$. The image of $\mathcal{O}$ in it is spanned by the monomials of order less than $8$, which are $1, a, b, a^2$. Their orders $0, 3, 5, 6$ are different, so they are independent. So $\delta_q = 8 - 4 = 4$.
 :::
 
+::: lean prop:acrv-hyperelliptic-closure
+:::
+
 The degree is $5$, and @eq:acrv-delta-genus gives $6 - 4 = 2$, the known genus of $X$. Here $\delta$ is the number of the *gaps* $1, 2, 4, 7$ in @eq:acrv-semigroup. The equation near $q$ is $b^3 = a^5 - b^5$, and the cusp $b^3 = a^5$ has the same $\delta$ (@exr:acrv-cusp).
 
 ::: algorithm alg:acrv-genus (The genus of a plane curve)
@@ -148,6 +151,9 @@ Output: the genus of the normalization of $C$, or an error.
 1. Let $g = (d - 1)(d - 2)/2$.
 2. Subtract $\delta_q$ from $g$ for each singular point $q$.
 3. If $g < 0$, report an error: no irreducible curve has these data. Otherwise output $g$.
+:::
+
+::: lean alg:acrv-genus
 :::
 
 *Correctness.* This is @eq:acrv-delta-genus, which is proved here for curves whose singular points are nodes and quoted in general. The function `Genus` in the package `curves` is this algorithm.

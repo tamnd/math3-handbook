@@ -1,7 +1,7 @@
 ---
 title: "Công thức nghịch đảo"
 source: content/N8-fourier-analysis/05-fourier-transform/06-ftr-inversion.md
-source_hash: "7f11a3da"
+source_hash: "f52fd5f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tổng Riemann @eq:ftr-riemann-sum gợi ý rằng $f$ được khôi phục t�
 ::: definition def:ftr-inverse (Biến đổi ngược)
 Cho $g \in L^1(\mathbb{R}^n)$. Biến đổi ngược của nó là hàm
 $$ \check g(x) = \int_{\mathbb{R}^n} g(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi , \qquad x \in \mathbb{R}^n . $$
+:::
+
+::: lean def:ftr-inverse
 :::
 
 Vậy $\check g(x) = \hat g(-x)$, và mọi điều đã chứng minh cho $\hat g$ đều đúng cho $\check g$.
@@ -24,6 +27,9 @@ $$ \int_{\mathbb{R}^n} \hat f(y) \, g(y) \, dy = \int_{\mathbb{R}^n} f(x) \, \ha
 Cả hai tích phân đều hội tụ, vì $\hat f$ và $\hat g$ bị chặn. Hàm $f(x) g(y) e^{-2\pi i x \cdot y}$ khả tích trên $\mathbb{R}^n \times \mathbb{R}^n$, với tích phân của môđun bằng $\lVert f \rVert_1 \lVert g \rVert_1$. Lấy tích phân của nó theo $x$ trước cho vế trái, và theo $y$ trước cho vế phải, theo @thm:fub-fubini.
 :::
 
+::: lean thm:ftr-multiplication
+:::
+
 Đẳng thức này là **công thức nhân**. Chương 6 dùng nó để chứng minh định lý Plancherel trên $\mathcal{S}(\mathbb{R}^n)$. Chương 8 dùng nó để định nghĩa biến đổi của một phân bố ôn hòa $T$ bởi $\hat T(\varphi) = T(\hat \varphi)$.
 
 Phép nghịch đảo cần một thứ thay cho phần tử đơn vị còn thiếu của tích chập (Mục 5.3). Trên đường tròn, Chương 2 đã dùng các nhân tốt: các hàm dương có trung bình $1$ mà khối lượng dồn về $0$ (@def:fejr-good-kernel). Trên $\mathbb{R}^n$, các hàm Gauss làm việc đó. Với $\delta > 0$, đặt
@@ -35,6 +41,9 @@ trong đó biến đổi có được từ phần 2 của @thm:ftr-gaussian vớ
 ::: theorem thm:ftr-inversion (Nghịch đảo Fourier)
 1. Cho $f \in \mathcal{S}(\mathbb{R}^n)$. Khi đó $f(x) = \int_{\mathbb{R}^n} \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi$ với mọi $x$. Biến đổi Fourier là một song ánh từ $\mathcal{S}(\mathbb{R}^n)$ lên chính nó, với nghịch đảo $g \mapsto \check g$, và cả hai ánh xạ đều liên tục.
 2. Cho $f \in L^1(\mathbb{R}^n)$ với $\hat f \in L^1(\mathbb{R}^n)$. Khi đó $f(x) = \int_{\mathbb{R}^n} \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi$ với hầu hết mọi $x$, và tại mọi $x$ mà ở đó $f$ liên tục.
+:::
+
+::: lean thm:ftr-inversion
 :::
 
 Công thức $f = (\hat f)^\vee$ là **công thức nghịch đảo Fourier**. Nó nói rằng $f$ là một sự chồng chất của các sóng $e^{2\pi i x \cdot \xi}$ với các biên độ $\hat f(\xi)$.

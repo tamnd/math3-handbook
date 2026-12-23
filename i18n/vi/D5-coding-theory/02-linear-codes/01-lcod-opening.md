@@ -1,7 +1,7 @@
 ---
 title: "Một mã nằm gọn trong một ma trận"
 source: content/D5-coding-theory/02-linear-codes/01-lcod-opening.md
-source_hash: "52ca7ca8"
+source_hash: "0b87cc43"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong tập này $q$ là một lũy thừa của một số nguyên tố, và $\
 
 ::: definition def:lcod-linear-code (Mã tuyến tính)
 Một **mã tuyến tính** độ dài $n$ trên $\mathbb{F}_q$ là một không gian con $C$ của $\mathbb{F}_q^n$. Nếu $C$ có [[dimension|số chiều]] $k$, ta gọi nó là một mã $[n, k]_q$. Nếu $C \ne \{0\}$ có khoảng cách tối thiểu $d$, nó là một mã $[n, k, d]_q$. Với $q = 2$, ta bỏ chỉ số và viết $[n, k]$ và $[n, k, d]$.
+:::
+
+::: lean def:lcod-linear-code
 :::
 
 Vậy $C$ chứa từ không, tổng của hai từ mã, và mọi bội của một từ mã. Với $q = 2$, các bội chỉ là $0$ và $c$, nên một tập khác rỗng gồm các từ nhị phân là một mã tuyến tính khi và chỉ khi nó đóng đối với phép cộng.
@@ -42,6 +45,9 @@ $$ d(C) = \min \{ \operatorname{wt}(c) : c \in C, \ c \ne 0 \} . $$ {#eq:lcod-mi
 
 ::: proof
 Gọi $w$ là giá trị nhỏ nhất ở vế phải. Cho $c \ne c'$ là hai từ mã. Hiệu $c - c'$ là một từ mã khác không, vì $C$ là một không gian con. Theo @prop:chan-weight-distance, $d(c, c') = \operatorname{wt}(c - c') \ge w$. Vậy $d(C) \ge w$. Mặt khác, cho $c$ là một từ mã khác không có trọng số $w$. Từ không cũng là một từ mã, và $d(c, 0) = \operatorname{wt}(c) = w$. Vậy $d(C) \le w$.
+:::
+
+::: lean thm:lcod-min-weight
 :::
 
 ::: example ex:lcod-weights (Trọng số của mã Hamming và của tetracode)

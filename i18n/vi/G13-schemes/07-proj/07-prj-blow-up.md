@@ -1,7 +1,7 @@
 ---
 title: "Phép nổ một lược đồ con đóng"
 source: content/G13-schemes/07-proj/07-prj-blow-up.md
-source_hash: "e225a79e"
+source_hash: "31f2467a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Để nổ gốc tọa độ của mặt phẳng, G7 lấy bao đóng của đồ thị của $(x, y) \mapsto (x : y)$. Với một iđêan $I = (f_0, \dots, f_r)$ của một vành $A$, theo cách tương tự ta muốn có bao đóng của đồ thị của $q \mapsto (f_0(q) : \dots : f_r(q))$. Các hệ thức thuần nhất giữa các $f_i$ với hệ số trong $A$ là các hệ thức giữa các phần tử $f_it$ của [[rees-algebra|đại số Rees]] $A[It] = \bigoplus_{n \ge 0} I^nt^n$ (@def:acmp-rees-algebra). Vậy đại số Rees là vành tọa độ của bao đóng ấy. Nó chỉ phụ thuộc vào $I$, và $I$ có thể có vô hạn phần tử sinh.
 
-::: definition def:prj-blow-up (Phép nổ một lược đồ con đóng)
+::: definition def:prj-blow-up (Phép nổ một lược đồ con đóng) {lean="none: Mathlib không có các phép nổ"}
 Cho $X = \operatorname{Spec} A$, và cho $Z = \operatorname{Spec} A/I$ là một lược đồ con đóng. **Phép nổ một lược đồ con đóng** $Z$ của $X$ là cấu xạ
 $$ b : \operatorname{Bl}_Z X = \operatorname{Proj} A[It] \to X . $$ {#eq:prj-blow-up}
 Lược đồ con đóng $E = b^{-1}(Z) = Z \times_X \operatorname{Bl}_Z X$ là **ước ngoại lệ của một phép nổ**.
@@ -18,7 +18,7 @@ Lược đồ con đóng $E = b^{-1}(Z) = Z \times_X \operatorname{Bl}_Z X$ là 
 
 Với $f \in I$, gọi $A[I/f]$ là vành con của $A_f$ sinh bởi ảnh của $A$ và các phân thức $a/f$ với $a \in I$.
 
-::: proposition prop:prj-blow-up-pieces (Các mảnh của một phép nổ)
+::: proposition prop:prj-blow-up-pieces (Các mảnh của một phép nổ) {lean="none: phát biểu dùng các phép nổ, mà Mathlib không có"}
 1. Các tập $D_+(ft)$ phủ $\operatorname{Bl}_Z X$ nếu $f$ chạy qua một hệ phần tử sinh của $I$, và $D_+(ft) = \operatorname{Spec} A[I/f]$.
 2. Trong $A[I/f]$, phần tử $f$ không phải là một ước của không, và $I \cdot A[I/f] = f \cdot A[I/f]$. Vậy trên $D_+(ft)$, $E$ được cho bởi một phương trình duy nhất $f = 0$.
 3. Cấu xạ $b$ là một đẳng cấu trên $X \setminus Z$, và $b^{-1}(X \setminus Z)$ trù mật trong $\operatorname{Bl}_Z X$.
@@ -40,7 +40,7 @@ Tên của iđêan ít quan trọng hơn bạn tưởng. Đại số Rees của 
 
 ## Biến đổi ngặt và phép nổ của G7
 
-::: proposition prop:prj-strict (Biến đổi ngặt)
+::: proposition prop:prj-strict (Biến đổi ngặt) {lean="none: phát biểu dùng các phép nổ, mà Mathlib không có"}
 Cho $Y = \operatorname{Spec} A/J$ là một lược đồ con đóng của $X = \operatorname{Spec} A$. Khi đó $\operatorname{Bl}_{Y \cap Z} Y$ là một lược đồ con đóng của $\operatorname{Bl}_Z X$. Trên $D_+(ft)$, iđêan của nó là hạt nhân của $A[I/f] \to (A/J)_f$. Nó là lược đồ con đóng nhỏ nhất của $\operatorname{Bl}_Z X$ chứa $b^{-1}(Y \setminus Z)$.
 :::
 
@@ -50,7 +50,7 @@ Cho $Y = \operatorname{Spec} A/J$ là một lược đồ con đóng của $X = 
 
 Lược đồ con đóng này là *biến đổi ngặt* của $Y$. Với một lược đồ con đóng $Y$ của một lược đồ $X$ bất kỳ, các biến đổi ngặt trên các tập mở afin của $X$ dán lại, cũng như các phép nổ. Biến đổi ngặt không phải là $b^{-1}(Y)$, vốn chứa toàn bộ thớ trên mỗi điểm của $Y \cap Z$. Với một đường cong $C$ qua một điểm trơn $p$ của một mặt và $Z = \{p\}$, nó là biến đổi ngặt của @def:blw-transforms, theo mệnh đề tiếp theo.
 
-::: proposition prop:prj-blow-up-g7 (Sự trùng khớp với G7)
+::: proposition prop:prj-blow-up-g7 (Sự trùng khớp với G7) {lean="none: phát biểu dùng các phép nổ, mà Mathlib không có"}
 Cho $k$ là đóng đại số, cho $X \subseteq \mathbb{P}^n$ là một đa tạp tựa xạ ảnh với lược đồ $W$ của @thm:schm-varieties, và cho $p \in X$. Khi đó $\operatorname{Bl}_{\{p\}} W$, với điểm rút gọn $\{p\}$, là lược đồ của đa tạp mà @def:blw-variety gọi là phép nổ của $X$ tại $p$. Các phép chiếu đến $X$ trùng nhau.
 :::
 

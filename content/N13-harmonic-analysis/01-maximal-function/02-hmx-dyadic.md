@@ -40,7 +40,7 @@ Fix a height $\alpha$. The largest dyadic cubes with a mean of $|f|$ above $\alp
 For the integral of a power we use the layer-cake formula. Let $\mu$ be σ-finite, $g \ge 0$ measurable and $0 < p < \infty$. In $\int g^p \, d\mu = \int_0^\infty \mu\{g^p > t\} \, dt$ (@prop:fub-layer-cake) put $t = \alpha^p$. This gives
 $$ \int g^p \, d\mu = p \int_0^\infty \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha . $$ {#eq:hmx-layer-cake}
 
-::: theorem thm:hmx-dyadic (Dyadic maximal theorem)
+::: theorem thm:hmx-dyadic (Dyadic maximal theorem) {lean="none: this library has the dyadic maximal function, but not its bounds"}
 Let $\mu$ be a Radon measure on $\mathbb{R}^n$.
 
 1. For $f \in L^1_{\mathrm{loc}}(\mu)$ and $\alpha > 0$,

@@ -1,7 +1,7 @@
 ---
 title: "Không gian xạ ảnh là riêng"
 source: content/G13-schemes/07-proj/05-prj-proper.md
-source_hash: "93473793"
+source_hash: "f06be387"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Chứng minh thứ hai không dùng các vành định giá. Nó cho thấy tr�
 
 Cho $A$ là một vành, $S_\bullet = A[x_0, \dots, x_n]$ và $I$ là một iđêan thuần nhất. Với $m \ge 0$, gọi $N_m$ là số các đơn thức bậc $m$, nên $S_m$ là một $A$-môđun tự do hạng $N_m$. Chọn các phần tử sinh thuần nhất $F_\lambda$ của $I$, hữu hạn hay vô hạn phần tử. Các tích $x^\alpha F_\lambda$ có bậc $m$ với các đơn thức $x^\alpha$ sinh ra $A$-môđun $I \cap S_m$. Các hệ số của chúng là các cột của một ma trận $M_m$ có $N_m$ hàng. Gọi $J_m \subseteq A$ là iđêan sinh bởi các định thức con cấp $N_m$ của $M_m$.
 
-::: theorem thm:prj-elimination (Ảnh của một tập đóng)
+::: theorem thm:prj-elimination (Ảnh của một tập đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\pi : \mathbb{P}^n_A \to \operatorname{Spec} A$ là phép chiếu. Ảnh của $V_+(I)$ là đóng, và
 $$ \pi(V_+(I)) = V\Big( \sum_m J_m \Big) = V(I^{\mathrm{sat}} \cap A) . $$ {#eq:prj-image}
 :::

@@ -65,6 +65,9 @@ The basis $y^av_\lambda$ consists of weight vectors. To find the multiplicity of
 For $\gamma \in H^*$ let $p(\gamma)$ be the number of families $(a_\beta)_{\beta \in \Phi^+}$ of integers $a_\beta \geq 0$ with $\sum_{\beta \in \Phi^+} a_\beta\beta = \gamma$. The function $p$ is the **Kostant partition function** of $\Phi^+$.
 :::
 
+::: lean def:hwm-partition-function
+:::
+
 So $p(0) = 1$, by the family of zeros, and $p(\gamma) = 0$ if $\gamma \notin Q^+$.
 
 ::: corollary cor:hwm-verma-dims (Dimensions of the weight spaces) {lean="none: Mathlib has no Verma modules and no PBW theorem"}

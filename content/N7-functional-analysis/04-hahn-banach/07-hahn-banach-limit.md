@@ -16,6 +16,9 @@ A **Banach limit** is a linear functional $L$ on $\ell^\infty$ with these three 
 3. $L(\mathbf{1}) = 1$.
 :::
 
+::: lean def:hahn-banach-limit
+:::
+
 The ordinary limit has the three properties on $c$. Property 1 says that the first term does not matter. Property 2 gives $L(x) \le L(y)$ when $x_k \le y_k$ for all $k$.
 
 ## Existence
@@ -36,6 +39,9 @@ $$ A_n (S^* x - x) = \frac{(x_2 + \dots + x_{n+1}) - (x_1 + \dots + x_n)}{n} = \
 which tends to $0$. So $p(S^* x - x) = 0$ and $p(x - S^* x) = 0$, and both bounds give $L(S^* x - x) = 0$. If $x \ge 0$, then $A_n(-x) \le 0$, so $L(-x) \le p(-x) \le 0$ and $L(x) \ge 0$. Finally $A_n \mathbf{1} = 1$ for each $n$, so $p(\mathbf{1}) = 1 = -p(-\mathbf{1})$ and $L(\mathbf{1}) = 1$.
 
 Now let $L$ be any Banach limit, let $x \in \ell^\infty$ and let $s > \limsup_k x_k$. Then $x_k \le s$ for all $k > N$, for some $N$. The sequence $(S^*)^N x$ has the terms $x_{N+1}, x_{N+2}, \ldots$, so $s \mathbf{1} - (S^*)^N x \ge 0$. By properties 1, 2 and 3, $L(x) = L((S^*)^N x) \le s$. So $L(x) \le \limsup_k x_k$. The same bound for $-x$ gives $L(x) \ge \liminf_k x_k$. For $x \in c$ the two bounds are equal to $\lim_k x_k$. They also give $|L(x)| \le \lVert x \rVert_\infty$, and $L(\mathbf{1}) = 1$, so $\lVert L \rVert = 1$.
+:::
+
+::: lean thm:hahn-banach-limit-exists
 :::
 
 The Banach limit of the proof has the stronger bound $\liminf_n A_n x \le L(x) \le \limsup_n A_n x$, since $L \le p$. So it gives the mean value $\lim_n A_n x$ to each sequence whose averages converge. For example, the averages of $x = (1, 0, 1, 0, \ldots)$ tend to $\frac12$, as @fig:hahn-banach-limit shows, so $L(x) = \frac12$. In fact each Banach limit has the value $\frac12$ at this $x$ (@exr:hahn-banach-limit-alternating).
@@ -60,6 +66,9 @@ No Banach limit is of the form $\varphi_b(x) = \sum_k b_k x_k$ with $b \in \ell^
 
 ::: proof
 Let $L$ be a Banach limit. Each $e_k$ lies in $c$ with the limit $0$, so $L(e_k) = 0$ by @thm:hahn-banach-limit-exists. If $L = \varphi_b$, then $b_k = \varphi_b(e_k) = 0$ for each $k$, so $L = 0$. This is false, since $L(\mathbf{1}) = 1$.
+:::
+
+::: lean cor:hahn-ellinfty-dual
 :::
 
 The same proof applies to each extension of the limit from $c$ to $\ell^\infty$, as in Section 4.1. No formula for a Banach limit is known, and our proof uses Zorn's lemma, since $\ell^\infty$ is not separable.

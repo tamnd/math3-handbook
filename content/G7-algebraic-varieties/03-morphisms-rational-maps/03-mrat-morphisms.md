@@ -8,6 +8,9 @@ A polynomial map between affine varieties pulls polynomial functions back to pol
 Let $X$ and $Y$ be quasi-projective varieties. A **morphism of varieties** $\varphi : X \to Y$ is a continuous map with this property: for every open set $V \subseteq Y$ and every $f \in \mathcal{O}_Y(V)$, the function $\varphi^*f = f \circ \varphi$ on $\varphi^{-1}(V)$ is regular. A morphism with an inverse map that is a morphism is an *isomorphism*.
 :::
 
+::: lean def:mrat-morphism
+:::
+
 The identity and compositions of morphisms are morphisms. The inclusion of a subvariety is a morphism. A map to a subvariety $Y \subseteq \mathbb{P}^m$ is a morphism to $Y$ exactly when it is a morphism to $\mathbb{P}^m$. The reason is that a regular function on an open subset of $Y$ is near each point the restriction of a quotient of forms. Being a morphism is a local property: if $X$ has an open cover such that the restriction of $\varphi$ to each set of the cover is a morphism, then $\varphi$ is a morphism.
 
 ## Maps to affine varieties

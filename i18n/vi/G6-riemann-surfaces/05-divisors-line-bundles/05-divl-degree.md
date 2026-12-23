@@ -1,7 +1,7 @@
 ---
 title: "Bậc của một phân thớ đường"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/05-divl-degree.md
-source_hash: "3c595e09"
+source_hash: "0831ae81"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ \partial \log h_0 = - \frac{\bar{z} \, dz}{1 + z \bar{z}} , \qquad \Theta = -
 với $\frac{\partial}{\partial \bar{z}} \frac{\bar{z}}{1 + z \bar{z}} = \frac{1}{(1 + z \bar{z})^2}$ và @eq:sdf-area. Nhân với $i/(2 \pi)$, ta được công thức thứ nhất. Trong tọa độ cực, tích phân trên đĩa $|z| < R$ là
 $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} = \Big[ - \frac{1}{1 + r^2} \Big]_0^R = \frac{R^2}{1 + R^2} , $$ {#eq:divl-fs-disc}
 và nó dần tới $1$ khi $R \to \infty$.
+:::
+
+::: lean prop:divl-fubini-study
 :::
 
 Vậy $\deg O(1) = 1$, đúng như @eq:divl-degree-od nói. Mêtric này là tự nhiên: trên phân thớ tự nhiên $O(-1)$, vectơ $(z, 1)$ có bình phương độ dài $|z|^2 + 1$ trong $\mathbb{C}^2$, và mêtric đối ngẫu là $h_0$. Mật độ trong @eq:divl-fubini-study là diện tích của mặt cầu đơn vị qua phép chiếu nổi, chia cho tổng diện tích $4 \pi$. @fig:divl-fubini-study vẽ mật độ đó. Mêtric $h_0^n$ trên $O(n)$ có độ cong gấp $n$ lần, nên tích phân của nó bằng $n$.

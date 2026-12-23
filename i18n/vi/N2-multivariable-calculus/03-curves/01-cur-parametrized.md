@@ -1,7 +1,7 @@
 ---
 title: Đường cong tham số hóa
 source: content/N2-multivariable-calculus/03-curves/01-cur-parametrized.md
-source_hash: "55a140f7"
+source_hash: "c5467c37"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \boldsymbol{\gamma}'(t) = \lim_{h \to 0} \frac{\boldsymbol{\gamma}(t + h) - \
 và chuẩn $\lVert \boldsymbol{\gamma}'(t) \rVert$ của nó là tốc độ. Đường cong thuộc lớp $C^k$ nếu mỗi tọa độ thuộc lớp $C^k$ (@def:class-ck).
 :::
 
+::: lean def:cur-velocity
+:::
+
 Thương $(\boldsymbol{\gamma}(t + h) - \boldsymbol{\gamma}(t))/h$ là vectơ của một dây cung chia cho thời gian giữa hai đầu của nó. Vậy vận tốc hướng dọc theo đường cong, theo chiều chuyển động, và độ dài của nó là tốc độ di chuyển của điểm. Các quy tắc của N1 đúng theo từng tọa độ: $(\boldsymbol{\gamma} + \boldsymbol{\delta})' = \boldsymbol{\gamma}' + \boldsymbol{\delta}'$, $(c\boldsymbol{\gamma})' = c\boldsymbol{\gamma}'$, và quy tắc dây chuyền $(\boldsymbol{\gamma} \circ \varphi)'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$ với một hàm thực khả vi $\varphi$. Quy tắc tích đúng cho tích vô hướng và tích có hướng:
 $$ (\boldsymbol{\gamma} \cdot \boldsymbol{\delta})' = \boldsymbol{\gamma}' \cdot \boldsymbol{\delta} + \boldsymbol{\gamma} \cdot \boldsymbol{\delta}' , \qquad (\boldsymbol{\gamma} \times \boldsymbol{\delta})' = \boldsymbol{\gamma}' \times \boldsymbol{\delta} + \boldsymbol{\gamma} \times \boldsymbol{\delta}' . $$ {#eq:cur-product-rules}
 Mỗi tọa độ của hai tích là một tổng các tích của các tọa độ, và quy tắc tích của N1 (@thm:derivative-rules) áp dụng cho mỗi số hạng.
@@ -42,6 +45,9 @@ Một ứng dụng đầu tiên: nếu $\lVert \boldsymbol{\gamma}(t) \rVert$ kh
 
 ::: definition def:regular-curve (Đường cong chính quy)
 Một đường cong $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ lớp $C^1$ là **chính quy** nếu $\boldsymbol{\gamma}'(t) \ne \mathbf{0}$ với mỗi $t \in I$. Khi đó tiếp tuyến của $\boldsymbol{\gamma}$ tại $t$ là đường thẳng $\{\boldsymbol{\gamma}(t) + u\boldsymbol{\gamma}'(t) : u \in \mathbb{R}\}$, và $\mathbf{T}(t) = \boldsymbol{\gamma}'(t) / \lVert \boldsymbol{\gamma}'(t) \rVert$ là [vectơ tiếp tuyến đơn vị]{.idx}.
+:::
+
+::: lean def:regular-curve
 :::
 
 Với đồ thị của một hàm, tiếp tuyến là tiếp tuyến của N1 (@def:tangent-line), vì hướng $(1, f'(t))$ của nó có hệ số góc $f'(t)$. Đồ thị, đường thẳng, đường tròn và đường đinh ốc là các đường cong chính quy. Một đường cong có vận tốc bằng $\mathbf{0}$ tại một thời điểm nào đó có thể dừng lại ở đó và đổi hướng.

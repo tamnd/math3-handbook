@@ -12,6 +12,9 @@ $$ \operatorname{div} f = \sum_{p \in C} (\operatorname{ord}_p f) \, p . $$ {#eq
 A divisor of this form is *principal*.
 :::
 
+::: lean def:cdiv-divisor
+:::
+
 The sum in @eq:cdiv-div is finite by @lem:cdiv-finite. The divisors form a free abelian group with the points as a basis, and the degree is a homomorphism to $\mathbb{Z}$. We write $n_p(D)$ for the coefficient of $p$ in $D$. For points of $\mathbb{P}^1$ that are given by numbers we use brackets: $2[0] - [\infty]$ is a divisor on the line, not a number. By @eq:cdiv-order-rules
 $$ \operatorname{div}(fg) = \operatorname{div} f + \operatorname{div} g , \qquad \operatorname{div}(1/f) = -\operatorname{div} f . $$ {#eq:cdiv-div-product}
 If $\operatorname{div} f \ge 0$, then $f$ is regular everywhere, so $f$ is constant (@cor:mrat-constant). Hence two functions with the same divisor differ by a constant factor.
@@ -96,6 +99,9 @@ $$ \operatorname{div} \lambda = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
 
 ::: definition def:cdiv-class-group (Linear equivalence, class group)
 Two divisors $D$ and $E$ on $C$ are *linearly equivalent*, $D \sim E$, if $D - E$ is principal. The **divisor class group of a curve** $C$ is the group $\operatorname{Cl}(C)$ of all divisors modulo the principal divisors. The classes of degree $0$ form the subgroup $\operatorname{Cl}^0(C)$.
+:::
+
+::: lean def:cdiv-class-group
 :::
 
 By @cor:cdiv-degree-zero equivalent divisors have the same degree. So the degree is a surjective homomorphism $\operatorname{Cl}(C) \to \mathbb{Z}$ with kernel $\operatorname{Cl}^0(C)$. By @eq:cdiv-form-quotient all hyperplane sections of $C \subseteq \mathbb{P}^n$ are in one class, and $\operatorname{div} G \sim eH$ for a form of degree $e$.

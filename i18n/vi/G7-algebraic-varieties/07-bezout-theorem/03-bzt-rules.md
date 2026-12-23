@@ -1,7 +1,7 @@
 ---
 title: "Bảy quy tắc"
 source: content/G7-algebraic-varieties/07-bezout-theorem/03-bzt-rules.md
-source_hash: "8088b3ad"
+source_hash: "e8c5c631"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ i_p(f, g) = i_p(y, g) + i_p(f_1, g) . $$
 Cho $g(x, 0) = x^mq(x)$ với $q(0) \ne 0$. Ở đây $m \ge 1$, vì $g$ triệt tiêu tại gốc tọa độ. Hiệu $g - g(x, 0)$ là một bội của $y$. Vậy theo quy tắc 7, 6, 4, 5 và 2
 $$ i_p(y, g) = i_p(y, x^mq) = m\,i_p(y, x) + i_p(y, q) = m . $$
 Số $i_p(f_1, g) = n - m$ nhỏ hơn $n$, và theo quy nạp các quy tắc xác định nó.
+:::
+
+::: lean thm:bzt-rules
 :::
 
 Chứng minh này là một thuật toán, và @sec:bzt-computing biến nó thành một chương trình. Trong @ex:bzt-cusp-node quy tắc 7 cho $i_0(f, x^2)$ và quy tắc 6 cho $2\,i_0(y^2 - x^3, x) = 2\,i_0(y^2, x) = 4$. Với hình bậc thang ở bên phải của @fig:bzt-stairs ta được
