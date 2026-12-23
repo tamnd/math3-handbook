@@ -3861,3 +3861,21 @@
     vi: []
   home: P8/02-random-vectors/08-rvd-grothendieck
   prerequisites: [gaussian-random-vector, tensor-product, hilbert-space]
+- id: convex-distance-product-space
+  term:
+    en: convex distance on a product space
+    vi: khoảng cách lồi trên không gian tích
+  forms:
+    en: [convex distances on product spaces]
+    vi: []
+  home: P8/04-convex-distance/02-tcd-distance
+  prerequisites: [hamming-distance, convex-set]
+- id: convex-distance-inequality
+  term:
+    en: convex distance inequality
+    vi: bất đẳng thức khoảng cách lồi
+  forms:
+    en: []
+    vi: []
+  home: P8/04-convex-distance/03-tcd-inequality
+  prerequisites: [convex-distance-product-space, product-measure, holder-inequality]

@@ -1,0 +1,5 @@
+title: Talagrand's convex distance inequality
+budget: 22
+concepts: [convex-distance-product-space, convex-distance-inequality]
+figures: [p8-tcd-opening, p8-tcd-hull, p8-tcd-induction, p8-tcd-exponent, p8-tcd-convex, p8-tcd-norms, p8-tcd-increasing, p8-tcd-tour]
+sources: [talagrand1995, talagrand1996, boucheron2013, steele1997, rheetalagrand1987, beardwood1959, kesten1993, baikdeiftjohansson1999, logan1977, vershik1977, mitchell1974, mathlib2026]
