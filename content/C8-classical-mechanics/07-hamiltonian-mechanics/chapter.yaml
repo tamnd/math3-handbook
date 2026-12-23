@@ -1,4 +1,4 @@
-title: Hamiltonian mechanics on T*Q
+title: "Hamiltonian mechanics on $T^*Q$"
 budget: 32
 concepts: [phase-space, conjugate-momentum, legendre-map, hyperregular-lagrangian, hamiltonian-function, hamilton-equations, liouville-volume, poincare-recurrence-theorem]
 figures: [c8-hmec-opening, c8-hmec-legendre-map, c8-hmec-legendre, c8-hmec-cotangent, c8-hmec-sphere, c8-hmec-liouville, c8-hmec-damped, c8-hmec-recurrence, c8-hmec-magnetic]
