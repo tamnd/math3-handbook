@@ -20,7 +20,8 @@ W = 2.4
 
 ALT = ("Three squares with vertical stripes. (a) The left half is dark, and a lighter strip is next to it. (b) A dark "
        "strip in the middle has a lighter strip on each side. (c) The left and the right part are dark, and only a "
-       "narrow strip in the middle is white.")
+       "narrow strip in the middle is white. Each square has the two axes and dashed circles of the radii 1 and 2 "
+       "around the origin.")
 
 
 @figure("p8-cms-isoperimetry", size=(FULL, 1.75), panels=3, alt=ALT)

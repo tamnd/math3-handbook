@@ -38,7 +38,7 @@ $$ g_\varphi = h \cos\varphi + g \sin\varphi , \qquad \dot g_\varphi = - h \sin\
 keeps the law. For each fixed $\varphi$ the pair $(g_\varphi, \dot g_\varphi)$ is the image of the Gaussian vector $(h, g)$ in $\mathbb{R}^{2n}$ under an orthogonal matrix. So it has the same law as $(h, g)$ (@prop:lind-gaussian-linear): the point $g_\varphi$ and the velocity $\dot g_\varphi$ are independent standard Gaussian vectors. @fig:cms-rotation shows the path for two points of the plane.
 
 ::: figure fig:cms-rotation {fig=p8-cms-rotation width=0.72}
-Two points $h$ and $g$ in the plane, the path $g_\varphi$ of @eq:cms-rotation from $h$ to $g$, and the velocity $\dot g_\varphi$ at $\varphi = 30^\circ$ (scaled by $\frac12$). The dashed segment is the straight path. Its middle is $\frac1{\sqrt2}$ times the point $g_{45^\circ}$.
+Two points $h$ and $g$ in the plane, the path $g_\varphi$ of @eq:cms-rotation from $h$ to $g$, and the velocity $\dot g_\varphi$ at $\varphi = 30^\circ$ (scaled by $\frac12$). The gray segments join $h$ and $g$ to the origin. The dashed segment from $h$ to $g$ is the straight path. Its middle is $\frac1{\sqrt2}$ times the point $g_{45^\circ}$, on the gray dashed line from $0$ to this point.
 :::
 
 ::: proof (Proof of @thm:cms-gauss)
@@ -66,7 +66,7 @@ Let $f(x) = \max_i x_i$. For each $i$ we have $x_i \le y_i + \lvert x - y \rvert
 
 The same argument works for dependent variables. Let $X = Ag$ be a Gaussian vector with the mean $0$ and $\sigma^2 = \max_i \operatorname{Var}(X_i)$. The rows $a_i$ of $A$ have $\lvert a_i \rvert \le \sigma$, so $x \mapsto \max_i \langle a_i, x \rangle$ is $\sigma$-Lipschitz. If $\sigma > 0$, then
 $$ \mathbb{P}\big( \big\lvert \max_i X_i - \mathbb{E} \max_i X_i \big\rvert \ge t \big) \le 2 \exp\Big( -\frac{2t^2}{\pi^2\sigma^2} \Big) . $$ {#eq:cms-gaussian-maximum}
-Chapters 8, 10 and 12 use this for suprema of Gaussian processes.
+Chapter 12 uses the theorem in this way for suprema of Gaussian processes.
 
 ::: check chk:cms-gauss
 1. Let $A$ be an $n \times n$ matrix with the operator norm $\lVert A \rVert$. What is the least Lipschitz constant of $x \mapsto \lvert Ax \rvert$?

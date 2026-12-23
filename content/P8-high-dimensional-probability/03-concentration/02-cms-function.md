@@ -12,7 +12,7 @@ $$ \alpha(t) = \sup \big\{ 1 - \mu(A_t) : A \subseteq T \text{ is a Borel set wi
 So outside the $t$-neighborhood of a set with at least half of the measure, there is at most the measure $\alpha(t)$. The function $\alpha$ does not increase, and it is at most $\frac12$. @fig:cms-function shows one set and two neighborhoods in the plane with the Gaussian measure.
 
 ::: figure fig:cms-function {fig=p8-cms-function width=0.62}
-A set $A$ in the plane with $\gamma^2(A) = 0.50$ (dark) and its neighborhoods $A_{1/2}$ and $A_1$. Their measures are $0.83$ and $0.95$. The dots are $400$ points with the law $\gamma^2$.
+A set $A$ in the plane with $\gamma^2(A) = 0.50$ (dark) and its neighborhoods $A_{1/2}$ and $A_1$. Their measures are $0.83$ and $0.95$. We drew $400$ points with the law $\gamma^2$; those outside the picture are left out.
 :::
 
 The spaces of this chapter come in families, with one space for each dimension $n$. We speak of **concentration of measure** when $\alpha(t)$ is close to $0$ already for a $t$ that is small against the distance between two typical points. On the sphere two typical points have a distance near $\sqrt2$, and we will find $\alpha(t) \le 2e^{-cnt^2}$. In Gauss space the typical distance is near $\sqrt{2n}$, and we will find $\alpha(t) \le 2e^{-ct^2}$ with a $c$ that does not depend on $n$.
@@ -32,16 +32,16 @@ $$ \mu(f \ge Mf + t) \le \alpha(t) , \qquad \mu(f \le Mf - t) \le \alpha(t) , \q
 For a function $f$ we use the set $\{ f \le Mf \}$, and for a set $A$ the distance to $A$.
 
 ::: proof
-1. The set $A = \{ f \le Mf \}$ has at least the measure $\frac12$. If $x \in A_t$, there is a $y \in A$ with $d(x, y) < t$, so $f(x) \le f(y) + d(x, y) < Mf + t$. So $\{ f \ge Mf + t \}$ and $A_t$ are disjoint. @exr:cms-sets-functions asks for the other two bounds and for an $L$-Lipschitz function.
+1. The set $A = \{ f \le Mf \}$ has at least the measure $\frac12$. If $x \in A_t$, there is a $y \in A$ with $d(x, y) < t$, so $f(x) \le f(y) + d(x, y) < Mf + t$. So $\{ f \ge Mf + t \}$ and $A_t$ are disjoint. The function $-f$ has the median $-Mf$, which gives the lower tail. The two-sided set is the union of the two. @exr:cms-sets-functions asks for the details and for an $L$-Lipschitz function.
 
 2. Let $\mu(A) \ge \frac12$. The function $f(x) = d(x, A)$ is $1$-Lipschitz, because $d(x, a) \le d(x, y) + d(y, a)$ for each $a \in A$. It is $0$ on $A$ and nowhere negative, so $0$ is a median. The set $\{ f \ge t \}$ is the complement of $A_t$. So $1 - \mu(A_t) = \mu(f \ge 0 + t) \le \beta$. Take the supremum over $A$.
 :::
 
-So $\alpha(t)$ is the largest value of $\mu(f \ge Mf + t)$ over the $1$-Lipschitz functions.
+So $\alpha(t)$ is the supremum of $\mu(f \ge Mf + t)$ over the $1$-Lipschitz functions $f$ and their medians.
 
 ## The mean in place of the median
 
-The median fits to sets, but proofs with exponential moments give the mean. We can exchange the two and lose only a constant factor in the exponent.
+The median fits sets, but proofs with exponential moments give the mean. We can exchange the two and lose only a constant factor in the exponent.
 
 ::: lemma lem:cms-median-mean (Median and mean) {lean="none: a new tie, planned for this chapter"}
 Let $Y$ be a random variable and let $K > 0$.

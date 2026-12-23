@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.79pt" height="139.71pt" viewBox="0 0 197.79 139.71">
 <!-- figure p8-cms-rotation from figs/P8/p8-cms-rotation.py, function rotation; fig:cms-rotation -->
-<metadata id="m3-figure">{"name": "p8-cms-rotation", "source": "figs/P8/p8-cms-rotation.py", "function": "rotation", "labels": ["fig:cms-rotation"], "sha256": "ccbc1058e77bf2becfdf053815e0551a5cbbb08e1829d1dcbc4f10acd17c0f7f", "alt": "Two points h, on the right, and g, above, joined by a curved path that is a quarter of an ellipse around the origin. An arrow at a point of the path points along the path. A dashed straight segment from h to g is nearer to the origin, with its middle marked."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-rotation", "source": "figs/P8/p8-cms-rotation.py", "function": "rotation", "labels": ["fig:cms-rotation"], "sha256": "1efe0f39b4f10b3881df8194d7f9f19112032953d9467c3fd0cc65846336bb70", "alt": "Two points h, on the right, and g, above, joined by a curved path that is a quarter of an ellipse around the origin. An arrow at a point of the path points along the path. A dashed straight segment from h to g is nearer to the origin, with its middle marked. Gray segments join h and g to the origin, and a gray dashed line goes from the origin through the middle to the point of the path at 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

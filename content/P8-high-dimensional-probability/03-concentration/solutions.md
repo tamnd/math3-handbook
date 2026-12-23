@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:cms-computing
 1. Step 1 gives $b = \varepsilon$ and $d = \frac14\varepsilon(1 - \varepsilon^2)$, and one step of the loop gives $b = \varepsilon + \frac12\varepsilon(1 - \varepsilon^2) = \frac{3\varepsilon - \varepsilon^3}2$.
-2. The quotient of two terms is near $1 - \varepsilon^2$, so the number of steps has the order $\varepsilon^{-2} \log(10^{17}/\varepsilon^2)$. For $\varepsilon = 10^{-3}$ these are about $5 \cdot 10^7$ steps. For $n = 10$ the cap has almost half of the measure, so $(1 - b)/2$ loses no digits.
+2. The quotient of two terms is near $1 - \varepsilon^2$, so the number of steps has the order $\varepsilon^{-2} \log(10^{17}/\varepsilon^2)$. For $\varepsilon = 10^{-3}$ this estimate is about $5 \cdot 10^7$, and for $n = 10$ the loop makes $3.7 \cdot 10^7$ steps. For $n = 10$ the cap has almost half of the measure, so $(1 - b)/2$ loses no digits.
 3. The distance to any nonempty set is $1$-Lipschitz, by the proof of part 2 of @prop:cms-equivalence.
 :::
 
@@ -98,7 +98,7 @@ So $Y$ is integrable and $\lvert \mathbb{E} Y - m \rvert \le \sqrt\pi \, K$. The
 1. Let $\eta$ be the projection of $\xi$ to $V$. If $\eta = 0$, then $d(\xi, V) = 1$ and each point of $S_V$ has the distance $\sqrt2$ from $\xi$. Let $\eta \ne 0$, and let $\varphi \in [0, \frac\pi2)$ be the angle between $\xi$ and $\eta$. Then $d(\xi, V) = \sin\varphi$, and the point $\eta/\lvert \eta \rvert$ of $S_V$ has the distance $2\sin\frac\varphi2$ from $\xi$. Since $\cos\frac\varphi2 \ge \frac1{\sqrt2}$,
 $$ \sin\varphi = 2\sin\tfrac\varphi2 \cos\tfrac\varphi2 \ge \sqrt2 \, \sin\tfrac\varphi2 , \qquad \text{so} \quad 2\sin\tfrac\varphi2 \le \sqrt2 \sin\varphi . $$
 2. The function $f(\xi) = d(\xi, V)$ is $1$-Lipschitz, and $\mathbb{E} f(\theta) \le (\mathbb{E} f(\theta)^2)^{1/2} = \sqrt{k/n}$ by @ex:cms-subspace. By part 1 the event is contained in $\{ f \ge \sqrt{k/n} + t \} \subseteq \{ f - \mathbb{E} f(\theta) \ge t \}$. Now use the bound for one tail in @thm:cms-sphere.
-3. Take $t = 0.02$. The probability is at most $e^{-400/(9\pi^2)} = 0.011$, and $\delta = \sqrt2(\sqrt{0.001} + 0.02) = 0.0730$.
+3. Take $t = 0.02$. The probability is at most $e^{-400/(9\pi^2)} < 0.012$, and $\delta = \sqrt2(\sqrt{0.001} + 0.02) < 0.0731$.
 :::
 
 ::: solution exr:cms-psi2-lipschitz
@@ -116,7 +116,7 @@ The theorem on Lipschitz functions gives $\frac4{\pi^3}\varepsilon^2n = 0.129 \,
 :::
 
 ::: solution exr:cms-signs
-1. The rows are independent, so the variables are independent. We have $\mathbb{E} \langle r_i, x \rangle^2 = \sum_j x_j^2 = 1$, because the mixed terms have the mean $0$. By @eq:sgv-signs $\lVert \langle r_i, x \rangle \rVert_{\psi_2} \le \sqrt{8/3}$, so @lem:sgv-product gives $\lVert \langle r_i, x \rangle^2 \rVert_{\psi_1} \le \frac83$. Centring gives at most the factor $2$.
+1. The rows are independent, so the variables are independent. We have $\mathbb{E} \langle r_i, x \rangle^2 = \sum_j x_j^2 = 1$, because the mixed terms have the mean $0$. By @eq:sgv-signs $\lVert \langle r_i, x \rangle \rVert_{\psi_2} \le \sqrt{8/3}$, so @lem:sgv-product gives $\lVert \langle r_i, x \rangle^2 \rVert_{\psi_1} \le \frac83$. Centring gives at most the factor $2$ (see the text after @def:sgv-psi1).
 2. $\lvert Ax \rvert^2 - 1 = \sum_{i=1}^m \frac1m (\langle r_i, x \rangle^2 - 1)$. Use @eq:sgv-bernstein-weights with $K = \frac{16}3$, $a_i = \frac1m$ and $t = \varepsilon$. The exponent is the smaller one of $\frac{\varepsilon^2m}{4K^2} = \frac{9\varepsilon^2m}{1024}$ and $\frac{\varepsilon m}{2K} = \frac{96\varepsilon m}{1024}$. For $\varepsilon < 1$ it is the first one.
 3. If $\lvert z^2 - 1 \rvert < \varepsilon$ for $z \ge 0$, then $\lvert z - 1 \rvert \le \lvert z - 1 \rvert (z + 1) < \varepsilon$. For $x_i = x_j$ there is nothing to prove. For the other pairs apply part 2 to the unit vector $\frac{x_i - x_j}{\lvert x_i - x_j \rvert}$. By the union bound @eq:cms-distances fails with at most the probability $N^2 e^{-9\varepsilon^2m/1024}$. This is at most $\frac1N$ if $m \ge \frac{1024}3 \varepsilon^{-2} \log N$, so $C = 342$ is enough. The proof does not use $m \le n$. For $m > n$ the statement is true, but such a map does not reduce the dimension.
 :::
@@ -129,7 +129,7 @@ $$ \limsup_{n \to \infty} \frac{a_n}n \le \frac{(s + 1)^2 + \log(2\pi)}{2s^2} \t
 :::
 
 ::: solution exr:cms-two-sets
-1. Let $f(\xi) = d(\xi, A)$ and $e = \mathbb{E} f(\theta)$. By @thm:cms-sphere the set $D = \{ \lvert f - e \rvert \ge \delta \}$ has at most the measure $2e^{-cn\delta^2}$. So $A$ and $B$ are not contained in $D$. There is an $a' \in A$ with $\lvert 0 - e \rvert < \delta$, so $e < \delta$. There is a $b \in B$ with $f(b) < e + \delta < 2\delta$. By the definition of the distance some $a \in A$ has $\lvert a - b \rvert < 2\delta$.
+1. Let $f(\xi) = d(\xi, A)$ and $\kappa = \mathbb{E} f(\theta)$. By @thm:cms-sphere the set $D = \{ \lvert f - \kappa \rvert \ge \delta \}$ has at most the measure $2e^{-cn\delta^2}$. So $A$ and $B$ are not contained in $D$. There is an $a' \in A$ with $\lvert 0 - \kappa \rvert < \delta$, so $\kappa < \delta$. There is a $b \in B$ with $f(b) < \kappa + \delta < 2\delta$. By the definition of the distance some $a \in A$ has $\lvert a - b \rvert < 2\delta$.
 2. Let $B$ be the complement of $A_{2\delta}$. All its points have at least the distance $2\delta$ from $A$. So part 1 is not possible for $A$ and $B$, and $\sigma_{n-1}(B) \le 2e^{-cn\delta^2}$.
 :::
 
@@ -157,7 +157,7 @@ The last factor is at least $a - b$, so the product is at least $(a - b)^2 \ge 0
 3. With $L$ in the place of $3$ the proof gives $c = \frac1{L^2\pi^2}$. For $L = 1 + \sqrt2$ this is $\frac1{(3 + 2\sqrt2)\pi^2} = 0.0174$ in place of $0.0113$.
 4. Polar coordinates give $w(r)^n = na \int_0^r s^{n-1} e^{-s^2/2} \, ds$. The factor $e^{-s^2/2}$ is between $e^{-r^2/2}$ and $1$, which gives the two bounds. So $w(r)/r \le a^{1/n}$. Differentiate $w^n$ and use the lower bound:
 $$ w'(r) = \frac{a \, r^{n-1} e^{-r^2/2}}{w(r)^{n-1}} \le a^{1/n} \exp\Big( -\frac{r^2}2 + \frac{(n-1) r^2}{2n} \Big) \le a^{1/n} . $$
-At $x \ne 0$ the derivative of $F$ is a symmetric matrix. It has the eigenvalue $w'(\lvert x \rvert)$ for the direction $x$ and $w(\lvert x \rvert)/\lvert x \rvert$ for the directions orthogonal to $x$. So its operator norm is at most $a^{1/n}$. Take a segment that does not meet $0$. By the mean value inequality (@thm:mean-value-inequality) the images of its ends have at most the distance $a^{1/n}$ times its length. Since $F$ is continuous, a limit gives this also for the segments through $0$.
+At $x \ne 0$ the derivative of $F$ is a symmetric matrix. It has the eigenvalue $w'(\lvert x \rvert)$ for the direction $x$ and $w(\lvert x \rvert)/\lvert x \rvert$ for the directions orthogonal to $x$. So its operator norm is at most $a^{1/n}$. Take a segment that does not meet $0$. By the mean value inequality (@thm:mean-value-inequality) the images of its ends have at most the distance $a^{1/n}$ times its length. Since $F$ is continuous, a limit along the segment gives this also for a segment with one end at $0$. Split a segment through $0$ at the point $0$ and add the two estimates.
 
 It remains to bound $a$. For $x > 0$ we have $\Gamma(x + 1) \ge \int_x^\infty s^x e^{-s} \, ds \ge x^x e^{-x}$. By @prop:cvar-sphere-area $\omega_n = \pi^{n/2}/\Gamma(\frac n2 + 1) \le (2\pi e/n)^{n/2}$, so $a^{1/n} \le \sqrt{e/n}$.
 :::
@@ -185,7 +185,7 @@ Let $\delta > 0$. For large $k$ we have $\lvert f_k - f \rvert \le \delta$ every
 
 Let $t \ge 0$ and $x \in C_{\le t}$. There is a $y \in C$ with $\lvert x - y \rvert \le t$. For large $k$, which does not depend on $x$, $f_k(x) \le f_k(y) + t \le t + \delta$. So $C_{\le t} \subseteq (C_k)_{\le t + \delta}$ and $\sigma(C_{\le t}) \le \sigma(A_{\le t + \delta})$. The sets $A_{\le t + \delta}$ decrease to $A_{\le t}$ as $\delta \to 0$. So $\sigma(C_{\le t}) \le \sigma(A_{\le t})$. For $t = 0$ this gives $\sigma(C) \le \sigma(A)$. So $C \in \mathcal{C}$, and $\sigma(C \cap B) = M$.
 
-4. *The difference has the measure $0$.* Suppose that $\sigma(B \setminus C) > 0$. Since $\sigma(B) = \sigma(C)$, also $\sigma(C \setminus B) > 0$. The cones over these two sets have a positive volume. By Lebesgue's density theorem (@thm:ldiff-density) almost all their points are points of density. A cone $\{ r\xi : 0 < r \le 1, \ \xi \in E \}$ does not change near its inner points if we multiply it by a positive number. So if $r\xi$ with $r < 1$ is a point of density, then so is $\frac12\xi$. Therefore there are $x \in C \setminus B$ and $y \in B \setminus C$ such that $\frac12x$ and $\frac12y$ are points of density of the two cones.
+4. *The difference has the measure $0$.* Suppose that $\sigma(B \setminus C) > 0$. Since $\sigma(B) = \sigma(C)$, also $\sigma(C \setminus B) > 0$. The cones over these two sets have a positive volume. By Lebesgue's density theorem (@thm:ldiff-density) almost all their points are points of density. Let $K = \{ r\xi : 0 < r \le 1, \ \xi \in E \}$ be a cone, and let $0 < r < 1$. Multiplication by $\frac1{2r}$ sends the points of $K$ near $r\xi$ exactly to the points of $K$ near $\frac12\xi$, because both points have a length below $1$. So if $r\xi$ is a point of density of $K$, then so is $\frac12\xi$. Therefore there are $x \in C \setminus B$ and $y \in B \setminus C$ such that $\frac12x$ and $\frac12y$ are points of density of the two cones.
 
 We have $\langle x, e \rangle < s \le \langle y, e \rangle$. Let $u = (y - x)/\lvert y - x \rvert$. Then $\langle u, e \rangle > 0$, $\rho x = y$ because $\lvert x \rvert = \lvert y \rvert$, and $\langle y, u \rangle = (1 - \langle x, y \rangle)/\lvert y - x \rvert > 0$. The map $\rho$ is linear and keeps distances. So $\frac12y$ is a point of density of the cone over $\rho(C \setminus B)$ and of the cone over $B \setminus C$. In a small ball around $\frac12y$ each of the two cones has more than half of the volume. So their intersection has a positive volume, also inside $\{ \langle \cdot, u \rangle > 0 \}$. This means that the set
 $$ Z = \{ z : \langle z, u \rangle > 0 , \ z \in B \setminus C , \ \rho z \in C \setminus B \} $$

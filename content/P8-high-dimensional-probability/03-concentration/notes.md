@@ -14,11 +14,11 @@ William Johnson and Joram Lindenstrauss needed @cor:cms-few-dimensions for a pro
 
 ## Where it goes
 
-Chapter 4 treats convex functions on the cube with the Euclidean distance. Chapter 5 proves the Gaussian inequality with the best exponent $\frac{t^2}{2L^2}$. Chapter 11 uses @eq:cms-gaussian-maximum for random projections of sets.
+Chapter 4 treats convex functions on the cube with the Euclidean distance. Chapter 5 proves the Gaussian inequality with the best exponent $\frac{t^2}{2L^2}$.
 
 ## Other books
 
-Michel Ledoux's book also treats spaces of positive curvature and products [@ledoux2001, Chapters 1 and 2]. Roman Vershynin's book treats the sphere first and gets Gauss space from it [@vershynin2018, Chapter 5].
+Michel Ledoux's book also treats spaces of positive curvature and products [@ledoux2001, Chapters 1 and 2]. Roman Vershynin's book treats the sphere first and then Gauss space, both by isoperimetry [@vershynin2018, Chapter 5].
 
 ## Lean
 

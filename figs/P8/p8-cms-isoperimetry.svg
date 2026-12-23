@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="123.02pt" viewBox="0 0 369.2 123.02">
 <!-- figure p8-cms-isoperimetry from figs/P8/p8-cms-isoperimetry.py, function isoperimetry; fig:cms-isoperimetry -->
-<metadata id="m3-figure">{"name": "p8-cms-isoperimetry", "source": "figs/P8/p8-cms-isoperimetry.py", "function": "isoperimetry", "labels": ["fig:cms-isoperimetry"], "sha256": "7729584ef77ff81a2863810f2e5e37b3f996097af66532c1946c6ba38d73fc8c", "alt": "Three squares with vertical stripes. (a) The left half is dark, and a lighter strip is next to it. (b) A dark strip in the middle has a lighter strip on each side. (c) The left and the right part are dark, and only a narrow strip in the middle is white."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-isoperimetry", "source": "figs/P8/p8-cms-isoperimetry.py", "function": "isoperimetry", "labels": ["fig:cms-isoperimetry"], "sha256": "25bd0dcde74308173e1eaa97f55a3b1fef828d42d3d38f3718b64a588c9b44a6", "alt": "Three squares with vertical stripes. (a) The left half is dark, and a lighter strip is next to it. (b) A dark strip in the middle has a lighter strip on each side. (c) The left and the right part are dark, and only a narrow strip in the middle is white. Each square has the two axes and dashed circles of the radii 1 and 2 around the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

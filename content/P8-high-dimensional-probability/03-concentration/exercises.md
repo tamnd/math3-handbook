@@ -35,7 +35,7 @@ Prove @lem:cms-median-mean.
 :::
 
 ::: exercise exr:cms-sets-functions {level=2}
-1. Prove the second and the third bound in @eq:cms-median-tail.
+1. Write out the proof of the second and the third bound in @eq:cms-median-tail.
 2. Let $f$ be $L$-Lipschitz with $L > 0$. Bound $\mu(\lvert f - Mf \rvert \ge t)$ by the concentration function.
 3. Let $\alpha(t) < \frac12$. Show that two medians of an $L$-Lipschitz function differ by less than $Lt$.
 :::

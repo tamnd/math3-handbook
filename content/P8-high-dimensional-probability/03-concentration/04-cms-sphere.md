@@ -15,7 +15,7 @@ $$ F(x) = \lvert x \rvert \, f\Big( \frac{x}{\lvert x \rvert} \Big) \quad (x \ne
 extends $f$ to a homogeneous function on $\mathbb{R}^n$. @fig:cms-extension shows an example in the plane.
 
 ::: figure fig:cms-extension {fig=p8-cms-extension width=1.0 panels=2}
-(a) The function $f(\xi) = \xi_1 \xi_2$ on the circle, as a function of the angle in degrees. (b) Its extension $F(x) = x_1 x_2/\lvert x \rvert$ to the plane. The curves are the level sets of $F$ for the values $\pm 0.2$, $\pm 0.4$ and $\pm 0.6$ (dashed for negative values), and the circle has the radius $1$.
+(a) The function $f(\xi) = \xi_1 \xi_2$ on the circle, as a function of the angle in degrees. (b) Its extension $F(x) = x_1 x_2/\lvert x \rvert$ to the plane. The curves are the level sets of $F$ for the values $\pm 0.2$, $\pm 0.4$ and $\pm 0.6$ (dashed for negative values), cut at the distance $2$ from the origin. The gray lines are the axes, and the circle has the radius $1$.
 :::
 
 ::: proof

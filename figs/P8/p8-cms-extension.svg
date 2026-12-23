@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.47pt" height="148.25pt" viewBox="0 0 375.47 148.25">
 <!-- figure p8-cms-extension from figs/P8/p8-cms-extension.py, function extension; fig:cms-extension -->
-<metadata id="m3-figure">{"name": "p8-cms-extension", "source": "figs/P8/p8-cms-extension.py", "function": "extension", "labels": ["fig:cms-extension"], "sha256": "caac9c94f43b007dcef6d22bbd160f35f4f0485cce9898df96ccd79713ccc316", "alt": "(a) A sine curve with two periods between the angles 0 and 360 degrees, with the largest value one half. (b) The plane with the unit circle. In each quadrant there are three curves that bend toward the origin. The curves are solid in the first and third quadrant and dashed in the other two."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-extension", "source": "figs/P8/p8-cms-extension.py", "function": "extension", "labels": ["fig:cms-extension"], "sha256": "568075b7567d8d8e7a72d43c07d64b1ad331c2c77170af115ad433bd7f1adb27", "alt": "(a) A sine curve with two periods between the angles 0 and 360 degrees, with the largest value one half. (b) The plane with the two axes, the origin and the unit circle. In each quadrant there are three curves that bend toward the origin and end at the distance 2 from it. The curves are solid in the first and third quadrant and dashed in the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

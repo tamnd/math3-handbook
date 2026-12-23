@@ -28,7 +28,8 @@ assert np.allclose((point(PHI + 1e-6) - point(PHI - 1e-6)) / 2e-6, velocity(PHI)
 
 ALT = ("Two points h, on the right, and g, above, joined by a curved path that is a quarter of an ellipse around the "
        "origin. An arrow at a point of the path points along the path. A dashed straight segment from h to g is "
-       "nearer to the origin, with its middle marked.")
+       "nearer to the origin, with its middle marked. Gray segments join h and g to the origin, and a gray "
+       "dashed line goes from the origin through the middle to the point of the path at 45 degrees.")
 
 
 @figure("p8-cms-rotation", size=(0.72 * FULL, 2.0), alt=ALT)

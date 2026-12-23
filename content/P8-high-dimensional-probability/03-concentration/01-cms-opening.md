@@ -14,7 +14,7 @@ $$ \sigma_{n-1}\big( \{ \xi \in S^{n-1} : \langle \xi, u \rangle \ge \varepsilon
 The measure of a set $A \subseteq S^{n-1}$ is the share of the unit ball that the cone over $A$ takes. @fig:cms-cap shows that this cone fits into a ball with a smaller radius. In high dimension this ball has a much smaller volume.
 
 ::: figure fig:cms-cap {fig=p8-cms-cap width=0.62}
-The cap $\langle \xi, u \rangle \ge \varepsilon$ for $\varepsilon = 0.45$ and the cone over it (shaded). The cone is in the ball with the centre $\varepsilon u$ and the radius $\sqrt{1 - \varepsilon^2} = 0.893$ (dashed). This ball passes through the edge of the cap.
+The cap $\langle \xi, u \rangle \ge \varepsilon$ for $\varepsilon = 0.45$ (thick) and the cone over it (shaded). The arrow is $u$. The gray chord joins the two ends of the cap. The cone is in the ball with the centre $\varepsilon u$ and the radius $\sqrt{1 - \varepsilon^2} = 0.893$ (dashed), which passes through these ends.
 :::
 
 ::: proof
@@ -29,7 +29,7 @@ $$ \Big\lvert x - \frac{u}{2\varepsilon} \Big\rvert^2 = r^2 - \frac{r}{\varepsil
 So $\sigma_{n-1}(A) \le (2\varepsilon)^{-n}$. The function $\log(2\varepsilon) - \varepsilon^2/2$ increases on $(0, 1]$, and at $1/\sqrt2$ it is $\frac12 \log 2 - \frac14 > 0$. Therefore $(2\varepsilon)^{-n} \le e^{-n\varepsilon^2/2}$.
 :::
 
-::: example ex:cms-band (The zone in four dimensions)
+::: example ex:cms-band (The measure of the zone)
 Two opposite caps give $\sigma_{n-1}(\lvert x_1 \rvert \le \varepsilon) \ge 1 - 2e^{-n\varepsilon^2/2}$. For $\varepsilon = \frac1{10}$ the function `Band` of @sec:cms-computing computes the measure itself.
 
 | $n$ | $3$ | $30$ | $100$ | $1{,}000$ | $10{,}000$ |

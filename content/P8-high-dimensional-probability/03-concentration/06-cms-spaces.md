@@ -16,7 +16,7 @@ $$ \mathbb{P}\big( d_H(X, A) \ge s \big) \le \exp\Big( -\frac{(s - \sqrt{2n\log2
 :::
 
 ::: proof
-If $x$ and $y$ differ only in the coordinate $k$, then $\lvert f(x) - f(y) \rvert \le 1$. So @eq:cms-cube is part 2 of @prop:mart-azuma with $c_k = 1$ for $s > 0$, and it is trivial for $s = 0$. For the sets take $f(x) = d_H(x, A)$ and $e = \mathbb{E} f(X)$, as in @sec:cms-isoperimetry. The lower tail gives $\frac12 \le \mathbb{P}(f(X) - e \le -e) \le e^{-e^2/(2n)}$, so $e \le \sqrt{2n\log2}$. The upper tail gives @eq:cms-cube-sets.
+If $x$ and $y$ differ only in the coordinate $k$, then $\lvert f(x) - f(y) \rvert \le 1$. So @eq:cms-cube is part 2 of @prop:mart-azuma with $c_k = 1$ for $s > 0$, and it is trivial for $s = 0$. For the sets take $f(x) = d_H(x, A)$ and $\kappa = \mathbb{E} f(X)$, as in @sec:cms-isoperimetry. The lower tail gives $\frac12 \le \mathbb{P}(f(X) - \kappa \le -\kappa) \le e^{-\kappa^2/(2n)}$, so $\kappa \le \sqrt{2n\log2}$. The upper tail gives @eq:cms-cube-sets.
 :::
 
 The distance of two typical points is near $\frac n2$. But almost all points are within a distance of the order $\sqrt n$ from any set with half of the points. The function $f(x) = \frac12 \sum x_i$ has the standard deviation $\frac12 \sqrt n$, so the order is right. @exr:mart-mcdiarmid improves the exponent to $2s^2/n$.
@@ -41,7 +41,7 @@ A Lipschitz map cannot destroy concentration, because it sends close points to c
 3. We stretch each ray so that the length gets the right law. Let $w(r) = \mathbb{P}(\lvert g \rvert \le r)^{1/n}$ and $F(x) = w(\lvert x \rvert) \frac{x}{\lvert x \rvert}$ for $x \ne 0$, with $F(0) = 0$. Then $\mathbb{P}(w(\lvert g \rvert) \le \rho) = \rho^n$ for $0 \le \rho < 1$, and the direction of $F(g)$ is uniform and independent of the length. So $F(g)$ is uniform in the ball, as in @alg:rvd-sphere. Part 4 of @exr:cms-extension-constant proves that $F$ is $\sqrt{e/n}$-Lipschitz. Apply @thm:cms-gauss with $L^2 = \frac en$.
 :::
 
-The cube $[0, 1]^n$ has the diameter $\sqrt n$, and its Lipschitz functions have bounded fluctuations. The ball has the diameter $2$, and there the fluctuations have the order $1/\sqrt n$, as on the sphere. So the two results have the same strength relative to the diameter.
+The cube $[0, 1]^n$ has the diameter $\sqrt n$, and its Lipschitz functions have bounded fluctuations. The ball has the diameter $2$, and there the fluctuations have the order $1/\sqrt n$, as on the sphere.
 
 ::: remark rem:cms-orthogonal (The orthogonal group)
 Let $SO(n)$ be the group of the orthogonal $n \times n$ matrices with the determinant $1$, with the distance $\lvert U - V \rvert = \big( \sum_{i,j} (u_{ij} - v_{ij})^2 \big)^{1/2}$. This group is compact, so it has a unique Haar measure with total mass $1$ (@thm:rmk-haar). If $U$ has this law and $f : SO(n) \to \mathbb{R}$ is $1$-Lipschitz, then $\mathbb{P}(\lvert f(U) - \mathbb{E} f(U) \rvert \ge t) \le 2e^{-cnt^2}$ for all $t \ge 0$. The proof uses the curvature of the group and is in [@ledoux2001, Chapter 2]; see also [@vershynin2018, Section 5.2]. The statement fails for the full group $O(n)$: the determinant is $1$-Lipschitz there, and it takes the values $1$ and $-1$ with the probability $\frac12$ each.

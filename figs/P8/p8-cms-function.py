@@ -29,9 +29,9 @@ for got, want in zip(VALUES, (0.50, 0.83, 0.95)):
 CLOUD = np.random.default_rng(5).standard_normal((400, 2))
 SHOWN = [tuple(q) for q in CLOUD if np.all(np.abs(q) < 2.95)]
 
-ALT = ("Three nested regions in the plane: a dark one made of three discs that touch each other, a band around it, "
-       "and a lighter band outside. A cloud of 400 points is around the origin, and only a few points are outside "
-       "all the regions.")
+ALT = ("Three nested regions in the plane: a dark one made of three separate discs, a band around it, and a "
+       "lighter band outside. A cloud of nearly 400 points is around the origin, and only a few points are outside all "
+       "the regions.")
 
 
 @figure("p8-cms-function", size=(0.62 * FULL, 2.1), alt=ALT)

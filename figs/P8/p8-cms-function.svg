@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="147.67pt" height="147.67pt" viewBox="0 0 147.67 147.67">
 <!-- figure p8-cms-function from figs/P8/p8-cms-function.py, function function; fig:cms-function -->
-<metadata id="m3-figure">{"name": "p8-cms-function", "source": "figs/P8/p8-cms-function.py", "function": "function", "labels": ["fig:cms-function"], "sha256": "60d5634f391b813763eb8aeedc79d79c82680adec6936259d224d76c35d2c377", "alt": "Three nested regions in the plane: a dark one made of three discs that touch each other, a band around it, and a lighter band outside. A cloud of 400 points is around the origin, and only a few points are outside all the regions."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-function", "source": "figs/P8/p8-cms-function.py", "function": "function", "labels": ["fig:cms-function"], "sha256": "cb30eea6f1145aba2c801f687ecfc9b3f4a4df9e107818788f15efbecefbe3c5", "alt": "Three nested regions in the plane: a dark one made of three separate discs, a band around it, and a lighter band outside. A cloud of nearly 400 points is around the origin, and only a few points are outside all the regions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,10 +17,10 @@ Let $A \subseteq \mathbb{R}^n$ be a Borel set with $\gamma^n(A) = \Phi(a)$ for s
 This is the **Gaussian isoperimetric inequality** of Borell and of Sudakov and Tsirelson [@borell1975; @sudakovtsirelson1974]. For the half-space $\{ x_1 \le a \}$ it is an equality, because the neighborhood is $\{ x_1 < a + t \}$. The original proofs start from @thm:cms-sphere-isoperimetry in a high dimension and project the sphere to $\mathbb{R}^n$ as in @thm:rvd-maxwell. @fig:cms-isoperimetry compares three sets with the measure $\frac12$.
 
 ::: figure fig:cms-isoperimetry {fig=p8-cms-isoperimetry width=1.0 panels=3}
-Three sets in the plane with $\gamma^2(A) = \frac12$ (dark) and their neighborhoods $A_{1/2}$ (light). (a) The half-plane $x_1 \le 0$: $\gamma^2(A_{1/2}) = \Phi(\frac12) = 0.691$. (b) The strip $\lvert x_1 \rvert \le 0.674$: $0.760$. (c) The two half-planes $\lvert x_1 \rvert \ge 0.674$: $0.861$.
+Three sets in the plane with $\gamma^2(A) = \frac12$ (dark) and their neighborhoods $A_{1/2}$ (light). (a) The half-plane $x_1 \le 0$: $\gamma^2(A_{1/2}) = \Phi(\frac12) = 0.691$. (b) The strip $\lvert x_1 \rvert \le 0.674$: $0.760$. (c) The two half-planes $\lvert x_1 \rvert \ge 0.674$: $0.861$. The gray lines are the axes, and the dashed circles have the radii $1$ and $2$.
 :::
 
-The name comes from the boundary. When $t$ is small, the measure of $A_t \setminus A$ is about $t$ times a weighted length of the boundary, or a weighted area in higher dimension. So among the sets with a given measure the half-spaces have the smallest boundary. In the same way the isoperimetric inequality in the plane says that a disc has the least length of the boundary for its area.
+The name comes from the boundary. For a set with a smooth boundary and a small $t$ the measure of $A_t \setminus A$ is about $t$ times a weighted size of the boundary. So half-spaces have the smallest boundary among such sets with the same measure, as discs have in the plane for a given area.
 
 ## Sets with half of the measure
 
@@ -46,7 +46,7 @@ So the concentration function of Gauss space is known: $\alpha(t) = 1 - \Phi(t)$
 
 ## Comparison with the rotation
 
-@thm:cms-gauss says something about sets too. Let $\gamma^n(A) \ge \frac12$, let $f(x) = d(x, A)$, and let $e = \mathbb{E} f(g)$. On $A$ the function $f$ is $0$, so the lower tail gives $\frac12 \le \mathbb{P}(f(g) \le e - e) \le e^{-2e^2/\pi^2}$. Therefore $e \le \pi \sqrt{\frac12 \log 2} < 1.85$, and the upper tail gives
+@thm:cms-gauss says something about sets too. Let $\gamma^n(A) \ge \frac12$, let $f(x) = d(x, A)$, and let $\kappa = \mathbb{E} f(g)$. On $A$ the function $f$ is $0$, so the lower tail gives $\frac12 \le \mathbb{P}(f(g) - \kappa \le -\kappa) \le e^{-2\kappa^2/\pi^2}$. Therefore $\kappa \le \pi \sqrt{\frac12 \log 2} < 1.85$, and the upper tail gives
 $$ 1 - \gamma^n(A_t) = \mathbb{P}(f(g) \ge t) \le \exp\Big( -\frac{2(t - 1.85)^2}{\pi^2} \Big) \qquad (t \ge 1.85) . $$ {#eq:cms-sets-from-rotation}
 At $t = 4$ this is $0.39$, and the best possible value $1 - \Phi(4)$ is $3.2 \cdot 10^{-5}$. The rotation gives the right form, a Gaussian tail without the dimension, and most applications in this volume need only the form.
 

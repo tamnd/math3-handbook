@@ -2,7 +2,7 @@
 title: Concentration of measure on the sphere and in Gauss space
 ---
 
-On the Earth, the zone between the heights $-\frac1{10}$ and $\frac1{10}$ of the radius around the equator has $10$ percent of the area. On the unit sphere of $\mathbb{R}^{1000}$ the same zone $\lvert x_1 \rvert \le \frac1{10}$ has $99.8$ percent of the measure. No direction is special, so the same is true for the zone around each other equator. @fig:cms-opening shows random points of the sphere in four dimensions.
+On the Earth, the zone between the heights $-\frac1{10}$ and $\frac1{10}$ of the radius around the equator has $10$ percent of the area. On the unit sphere of $\mathbb{R}^{1000}$ the same zone $\lvert x_1 \rvert \le \frac1{10}$ has $99.8$ percent of the measure. No direction is special, so the same is true for the zone around each other equator. @fig:cms-opening shows random points of the sphere for four values of $n$.
 
 ::: figure fig:cms-opening {fig=p8-cms-opening width=1.0 panels=4}
 The zone $\lvert x_1 \rvert \le \frac1{10}$ of the sphere in $\mathbb{R}^n$ for $n = 3$, $30$, $100$ and $1{,}000$. The vertical axis is $x_1$, the horizontal axis is the length of the other coordinates with a random sign, and each panel shows $200$ random points. The zone has the measures $0.100$, $0.408$, $0.680$ and $0.998$.
@@ -23,7 +23,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the $\psi_2$ norm (@def:sgv-psi2, @thm:sgv-equivalence), and from Chapter 2 the length and the direction of a Gaussian vector (@ex:rvd-gaussian-length, @lem:rvd-direction). From P1 you need the median (@sec:rv-quantiles) and the bounds of Chernoff and of the union (@thm:chernoff-bound, @thm:union-bound). From P3 you need Gaussian vectors (@def:lind-gaussian-vector, @prop:lind-gaussian-linear) and bounded differences (@prop:mart-azuma). From N6 you need the surface measure (@def:cvar-surface-measure, @thm:cvar-polar), Jensen's inequality (@prop:lsp-jensen) and the theorems on limits and orders of integrals (@thm:mct-dominated, @thm:mct-parameter-derivative, @thm:fub-tonelli). From N3 you need [[lipschitz-map|Lipschitz maps]] of metric spaces.
+You need the $\psi_2$ norm (@def:sgv-psi2, @thm:sgv-equivalence) and the direction of a Gaussian vector (@lem:rvd-direction). From P1 and P3 you need the median (@sec:rv-quantiles), Chernoff's bound (@thm:chernoff-bound) and linear maps of Gaussian vectors (@prop:lind-gaussian-linear). From N6 you need the surface measure (@def:cvar-surface-measure), Jensen's inequality (@prop:lsp-jensen) and Tonelli's theorem (@thm:fub-tonelli). From N3 you need [[lipschitz-map|Lipschitz maps]] of metric spaces.
 
 A function $f$ is $L$-Lipschitz if $\lvert f(x) - f(y) \rvert \le L \, d(x, y)$ for all $x$ and $y$. On $\mathbb{R}^n$ and on its subsets, $d$ is the Euclidean distance $\lvert x - y \rvert$ unless the text names another one. As before, $g$ is a standard Gaussian vector, $\theta$ is uniform on $S^{n-1}$ with the law $\sigma_{n-1}$, and $C$ and $c$ are positive universal constants. We write $\gamma^n$ for the law of $g$ and $\Phi$ for the distribution function of $N(0, 1)$.
 

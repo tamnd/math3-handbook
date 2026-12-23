@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135.23pt" height="147.67pt" viewBox="0 0 135.23 147.67">
 <!-- figure p8-cms-cap from figs/P8/p8-cms-cap.py, function cap; fig:cms-cap -->
-<metadata id="m3-figure">{"name": "p8-cms-cap", "source": "figs/P8/p8-cms-cap.py", "function": "cap", "labels": ["fig:cms-cap"], "sha256": "b3f1d0276e9946dc728c901480fb1fcabd21aa5b684a5a99f4830d7700bfce9e", "alt": "A unit circle with a cap at the top. The cone from the centre of the circle to the cap is shaded. A dashed circle with a smaller radius and a higher centre passes through the two ends of the cap and contains the cone."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-cap", "source": "figs/P8/p8-cms-cap.py", "function": "cap", "labels": ["fig:cms-cap"], "sha256": "36d36dfcbf7bcb18240228e19469842bfa0233b93d7173715079cff65cf3f7f3", "alt": "A unit circle with a cap at the top. The cone from the centre 0 of the circle to the cap is shaded, and an arrow u goes from 0 to the top of the cap. A horizontal chord joins the two ends of the cap. A dashed circle with a smaller radius and the higher centre epsilon u passes through these ends and contains the cone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -88,7 +88,33 @@ func TestCapSmall(t *testing.T) {
 	}
 	near(t, "small cap", c/s, 1, 1e-6)
 	near(t, "small cap", c*1e22, 1.448, 1e-3)
+	near(t, "the difference", (1-Band(1000, 0.3))/2*1e16, 1.7, 1.2)
+	near(t, "cap of exr:cms-cap-bound", Cap(10000, 0.05)*1e7, 2.83, 0.005)
 	near(t, "n = 10000", 2*Cap(10000, 0.1)*1e23, 1.19, 0.005)
+}
+
+// The number of terms that Cap adds, in Section 3.9 and in the solution of
+// chk:cms-computing.
+func TestCapTerms(t *testing.T) {
+	terms := func(n int, eps float64) (count int, s float64) {
+		_, d := start(n, eps)
+		m := n%2 + 4
+		for ; m <= n; m += 2 {
+			d *= (1 - eps*eps) * float64(m-2) / float64(m-1)
+		}
+		for ; d > 1e-300 && d > 1e-17*eps*eps*s; m += 2 {
+			s += d
+			count++
+			d *= (1 - eps*eps) * float64(m-2) / float64(m-1)
+		}
+		return count, s
+	}
+	k, s := terms(1000, 0.3)
+	near(t, "terms for eps = 0.3", float64(k), 412, 0)
+	near(t, "their sum", s/Cap(1000, 0.3), 1, 1e-12)
+	k, _ = terms(10, 1e-3)
+	t.Logf("n = 10, eps = 0.001: %d terms", k)
+	near(t, "terms for eps = 0.001", float64(k)/1e7, 3.7, 0.05)
 }
 
 // The table of ex:cms-maximum.
@@ -157,12 +183,39 @@ func TestLeast(t *testing.T) {
 	for i := range xs {
 		xs[i] = Gauss(rng, 1000)
 	}
-	shares := map[int]float64{}
-	for m := 100; m <= 220; m += 20 {
-		shares[m] = Keeps(rng, xs, m, 0.2, 20)
-		t.Logf("m = %d: share %.2f", m, shares[m])
+	dims := []int{100, 120, 140, 160, 180, 200, 220}
+	shares := Keeps(rng, xs, dims, 0.2, 100)
+	t.Logf("shares %.2f", shares)
+	for k, want := range []float64{0, 0, 0, 0, 0, 0, 0} {
+		near(t, "share", shares[k], want, 1e-9)
 	}
-	if shares[120] >= 0.5 || shares[180] < 0.5 || shares[220] < 0.9 {
-		t.Errorf("shares %v", shares)
+}
+
+// One trial of Keeps for few points, against a direct computation.
+func TestKeeps(t *testing.T) {
+	const n = 30
+	rng := gen(4)
+	xs := [][]float64{Gauss(rng, n), Gauss(rng, n), Gauss(rng, n)}
+	for seed := range uint64(20) {
+		basis := Subspace(gen(seed), n, 12)
+		for _, m := range []int{5, 12} {
+			good := 1.0
+			for i := range xs {
+				for j := range i {
+					d := make([]float64, n)
+					for k := range d {
+						d[k] = xs[i][k] - xs[j][k]
+					}
+					image := make([]float64, m)
+					for k := range image {
+						image[k] = Dot(basis[k], d)
+					}
+					if math.Abs(Norm(image)*math.Sqrt(n/float64(m))/Norm(d)-1) > 0.3 {
+						good = 0
+					}
+				}
+			}
+			near(t, "one trial", Keeps(gen(seed), xs, []int{m, 12}, 0.3, 1)[0], good, 0)
+		}
 	}
 }

@@ -24,8 +24,8 @@ assert np.allclose(VALUES.std(axis=1), (0.351, 0.64, 0.603, 0.707), atol=0.015)
 STEP = 0.25
 
 ALT = ("Four narrow histograms on one axis from 0 to 35. The largest coordinate is near 3.2, the distance to the cube "
-       "near 12.3, the scaled sum near 25.2, and the length near 31.6. Each histogram is about four units wide or "
-       "narrower.")
+       "near 12.3, the scaled sum near 25.2, and the length near 31.6. Nearly all of each histogram lies in an "
+       "interval four units wide.")
 
 
 @figure("p8-cms-lipschitz", size=(FULL, 1.8), aspect="auto", alt=ALT)

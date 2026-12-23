@@ -2,7 +2,7 @@
 title: A random projection
 ---
 
-A data set has $N$ points in a space of a large dimension $n$. Can we map it to a space of a much smaller dimension $m$ and nearly keep all distances? A fixed projection can fail badly, since it sends two points that differ by a vector of its kernel to the same point. A random projection keeps each single distance with a high probability, by @thm:cms-projection.
+A data set has $N$ points in a space of a large dimension $n$. Can we map it to a space of a much smaller dimension $m$ and nearly keep all distances? A fixed projection can fail badly, since it sends two points that differ by a vector of its kernel to the same point. A random projection to $m$ dimensions, multiplied by $\sqrt{n/m}$, keeps each single distance up to a factor in $[1 - \varepsilon, 1 + \varepsilon]$ with a probability of at least $1 - 2e^{-c\varepsilon^2m}$ (@thm:cms-projection).
 
 First we say what a random subspace is. Let $1 \le m \le n$, and let $P$ be the orthogonal projection to a random subspace of dimension $m$. We say that the law of $P$ is invariant under rotations if $QPQ^{\mathsf T}$ has the same law as $P$ for each orthogonal $n \times n$ matrix $Q$. An example is the span of $m$ independent standard Gaussian vectors $g_1, \ldots, g_m$ of $\mathbb{R}^n$. With probability $1$ they are linearly independent, because the span of fewer than $n$ vectors has the Lebesgue measure $0$. The vectors $Qg_1, \ldots, Qg_m$ have the same joint law, and the projection to their span is $QPQ^{\mathsf T}$.
 

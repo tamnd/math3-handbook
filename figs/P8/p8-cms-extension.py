@@ -32,8 +32,9 @@ S = np.linspace(0, 2 * math.pi, 3601)
 assert math.isclose(ext(np.cos(S), np.sin(S)).max(), 0.5, abs_tol=1e-6)
 
 ALT = ("(a) A sine curve with two periods between the angles 0 and 360 degrees, with the largest value one half. (b) "
-       "The plane with the unit circle. In each quadrant there are three curves that bend toward the origin. The "
-       "curves are solid in the first and third quadrant and dashed in the other two.")
+       "The plane with the two axes, the origin and the unit circle. In each quadrant there are three curves that bend "
+       "toward the origin and end at the distance 2 from it. The curves are solid in the first and third quadrant "
+       "and dashed in the other two.")
 
 
 @figure("p8-cms-extension", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

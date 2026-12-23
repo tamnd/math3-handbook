@@ -21,8 +21,10 @@ assert math.isclose(np.linalg.norm(CAP[0] - CENTRE), RHO)
 for r in np.linspace(0, 1, 51):
     assert np.all(np.linalg.norm(r * CAP - CENTRE, axis=1) <= RHO + 1e-12)
 
-ALT = ("A unit circle with a cap at the top. The cone from the centre of the circle to the cap is shaded. A dashed "
-       "circle with a smaller radius and a higher centre passes through the two ends of the cap and contains the cone.")
+ALT = ("A unit circle with a cap at the top. The cone from the centre 0 of the circle to the cap is "
+       "shaded, and an arrow u goes from 0 to the top of the cap. A horizontal chord joins the two ends of the cap. A "
+       "dashed circle with a smaller radius and the higher centre epsilon u passes through these ends and contains "
+       "the cone.")
 
 
 @figure("p8-cms-cap", size=(0.62 * FULL, 2.1), alt=ALT)
