@@ -30,11 +30,11 @@ ALT = ("Two circles around the point 0, the inner disc shaded. Along three rays 
 def picture(c):
     c.circle((0, 0), 2.0, color="muted", width=0.8, dash="dashed")
     c.circle((0, 0), 1.0, color="accent", width=1.2, fill=tint("accent", 0.88))
-    c.point((0, 0), "0", pos="below", r=1.7)
+    c.point((0, 0), "0", pos="below right", r=1.7)
     for start, deg, main in ((0.17, 20, True), (0.36, 140, False), (0.21, 250, False)):
         u = (math.cos(math.radians(deg)), math.sin(math.radians(deg)))
         rs = doublings(start)
-        c.path([(r * u[0], r * u[1]) for r in (0, rs[-1])], color="muted", width=0.5, layer=0)
+        c.path([(r * u[0], r * u[1]) for r in (0, rs[-1])], color="muted", width=0.5)
         for k, r in enumerate(rs):
             c.point((r * u[0], r * u[1]), r=1.9, color="ink" if main else "muted")
             if main and k > 0:

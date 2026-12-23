@@ -10,6 +10,7 @@ sqrt(3)/2.
 import math
 
 from mhb.figlib import WIDE, figure
+from mhb.figlib.tikz import tint
 
 V, W = (1.0, 0.0), (0.35, 1.1)
 ALL = [(i * V[0] + j * W[0], j * W[1]) for i in range(-9, 10) for j in range(-9, 10)]
@@ -22,7 +23,7 @@ ALT = ("Points of a lattice on four parallel lines. A circle around the point 0 
 
 @figure("g12-gexp-discrete", size=(WIDE, 2.55), alt=ALT)
 def picture(c):
-    c.circle((0, 0), 1.0, color="muted", width=0.6, fill="black!4", layer=0)
+    c.circle((0, 0), 1.0, color="muted", width=0.6, fill=tint("ink", 0.96), layer=0)
     for j in (-1, 0, 1, 2):
         c.path([(X0, j * W[1]), (X1, j * W[1])], color="light", width=0.7, layer=0)
     for p in ALL:

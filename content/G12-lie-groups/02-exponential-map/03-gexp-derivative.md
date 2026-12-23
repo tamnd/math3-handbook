@@ -47,7 +47,7 @@ A change of $X$ acts on each of the $m$ factors of $h^m$, the factors to its rig
 $$ \frac{e^{\operatorname{ad} X} - 1}{\operatorname{ad} X} \, X' = X' + \tfrac{1}{2} [X, X'] + \tfrac{1}{6} [X, [X, X']] + \cdots . $$ {#eq:gexp-right-derivative}
 
 ::: pitfall pit:gexp-chain-rule (The chain rule for exp)
-The formula $\frac{d}{dt} e^{X(t)} = e^{X(t)} X'(t)$ holds if $[X(t), X'(t)] = 0$, for example for $X(t) = tA$. In general there is a correction, and its sign depends on the side to which the velocity is moved.
+The formula $\frac{d}{dt} e^{X(t)} = e^{X(t)} X'(t)$ holds if $[X(t), X'(t)] = 0$, for example for $X(t) = tA$. In general there is a correction (@fig:gexp-derivative), and its sign depends on the side to which the velocity is moved.
 :::
 
 ::: figure fig:gexp-derivative {fig=g12-gexp-derivative width=1.0}

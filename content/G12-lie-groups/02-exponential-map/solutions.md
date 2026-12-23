@@ -236,5 +236,5 @@ theorem exp_add_of_commuting {n : Type*} [Fintype n] [DecidableEq n]
   Matrix.exp_add_of_commute A B h
 ```
 
-The hypothesis `h` is a term of the type `Commute A B`.
+The hypothesis `h` is a term of the type `Commute A B`. The file was checked against Mathlib.
 :::

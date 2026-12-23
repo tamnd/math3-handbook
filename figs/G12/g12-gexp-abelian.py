@@ -12,6 +12,7 @@ import numpy as np
 
 from g12gexpkit import Scene
 from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import tint
 
 R, S = 1.0, 0.42
 
@@ -37,7 +38,7 @@ def picture(a, b, c, d):
     a.camera = b.camera = None
     a.circle((0, 0), 1.0, color="accent", width=1.4)
     a.point((1, 0), "1", pos="right", r=1.8)
-    b.path([(-1, -1), (1, -1), (1, 1), (-1, 1)], closed=True, color=None, fill="black!4", layer=0)
+    b.path([(-1, -1), (1, -1), (1, 1), (-1, 1)], closed=True, color=None, fill=tint("ink", 0.96), layer=0)
     for k in np.linspace(-1, 1, 6)[0:]:
         b.path([(k, -1.1), (k, 1.1)], color="accent", width=0.7)
         b.path([(-1.1, k), (1.1, k)], color="ink", width=0.5)

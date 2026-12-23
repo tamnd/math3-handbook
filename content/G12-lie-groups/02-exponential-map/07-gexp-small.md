@@ -9,7 +9,7 @@ Each Lie group is a group with no small subgroups.
 :::
 
 ::: proof
-Let $\exp$ be injective on the open ball $B_{2\rho}$ of $\mathfrak{g}$, and a homeomorphism from it onto an open set. Let $U = \exp B_\rho$, and let $g = \exp X \in U$ with $X \ne 0$. Take the largest integer $m \ge 0$ with $2^m |X| < \rho$. Then $\rho \le 2^{m + 1} |X| < 2\rho$. So $g^{2^{m + 1}} = \exp(2^{m + 1} X)$ is the image of a point of $B_{2\rho}$ outside $B_\rho$, and it does not lie in $U$. So no subgroup inside $U$ contains $g$.
+Let $\exp$ be injective on the open ball $B_{2\rho}$ of $\mathfrak{g}$, and a homeomorphism from it onto an open set. Let $U = \exp B_\rho$, and let $g = \exp X \in U$ with $X \ne 0$. Take the largest integer $m \ge 0$ with $2^m |X| < \rho$. Then $\rho \le 2^{m + 1} |X| < 2\rho$. So $g^{2^{m + 1}} = \exp(2^{m + 1} X)$ is the image of a point of $B_{2\rho}$ outside $B_\rho$ (@fig:gexp-small), and it does not lie in $U$. So no subgroup inside $U$ contains $g$.
 :::
 
 ::: figure fig:gexp-small {fig=g12-gexp-small width=0.75}
@@ -25,7 +25,7 @@ So neither group is a Lie group. The quotients by these small subgroups are Lie 
 
 ## Hilbert's fifth problem
 
-In 1900 Hilbert asked how far Lie's theory of groups of transformations can be built without the assumption that the functions are differentiable [@hilbert1902b]. For a group that acts on itself the question is: which topological groups are Lie groups? 
+In 1900 Hilbert asked how far Lie's theory of groups of transformations can be built without the assumption that the functions are differentiable [@hilbert1902b]. For a group that acts on itself the question is: which topological groups are Lie groups?
 
 ::: theorem thm:gexp-gleason-yamabe (Gleason and Yamabe)
 Let $G$ be a locally compact Hausdorff topological group.

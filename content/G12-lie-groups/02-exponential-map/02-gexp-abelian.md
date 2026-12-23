@@ -55,11 +55,11 @@ is well defined, since $\exp v_i = e$ for $i \le k$. It is a homomorphism onto $
 3. Let $F \colon T^l \to T^k \times \mathbb{R}^{n - k}$ be an injective homomorphism of Lie groups. The projection of its image to $\mathbb{R}^{n - k}$ is a compact subgroup. It is $\{0\}$, because the multiples $mv$ of a vector $v \ne 0$ are not bounded. So $F$ maps into $T^k$. By $F \circ \exp = \exp \circ \, dF_e$ (@thm:lgp-homomorphism) and since $\exp$ is injective near $0$, the map $dF_e$ is injective, so $l \le k$. The inclusion of $T^k$ gives $l = k$.
 :::
 
+Together with the point and the line, @fig:gexp-abelian is the full list up to dimension $2$. The group $\mathbb{C}^\times$ is the cylinder: its exponential map is $e^z$, with the kernel $2\pi i \mathbb{Z}$, so $\mathbb{C}^\times \cong S^1 \times \mathbb{R}$.
+
 ::: figure fig:gexp-abelian {fig=g12-gexp-abelian width=1.0}
 The connected abelian Lie groups of dimension $1$ and $2$, without the line $\mathbb{R}$: the circle $S^1$, the plane $\mathbb{R}^2$, the cylinder $S^1 \times \mathbb{R}$ and the torus $T^2$. On the last three the images of the coordinate lines of $\mathfrak{g}$ are drawn.
 :::
-
-Together with the point and the line, @fig:gexp-abelian is the full list up to dimension $2$. The group $\mathbb{C}^\times$ is the cylinder: its exponential map is $e^z$, with the kernel $2\pi i \mathbb{Z}$, so $\mathbb{C}^\times \cong S^1 \times \mathbb{R}$.
 
 In the same way each quotient $\mathbb{C}/\Lambda$ by a discrete subgroup with two independent generators is the torus $T^2$, as a real Lie group.
 

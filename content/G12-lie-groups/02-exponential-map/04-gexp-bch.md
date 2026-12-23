@@ -43,7 +43,7 @@ $$ W \beta(\operatorname{ad} Z) Z' = \frac{e^{\operatorname{ad} Z} - 1}{\operato
 Here $\ell(w) \cdot (w - 1)/\log w = 1$ is used as an identity of power series in $w - 1$. So $\exp Z(s)$ and $g(s)$ have the same left velocity $W^{-1} R$ on $(-\rho, \rho)$, and both are $e$ at $s = 0$. By @lem:gexp-left-velocity they are equal. Put $s = 1$.
 :::
 
-The integral contains $X$, $Y$ and $\operatorname{ad}$, and nothing else of the group. The condition is sufficient, not necessary. For $\mathfrak{so}(3)$ it says that the two angles together are less than $\ln 2$, which is $39.7^\circ$. For matrices with the operator norm it is $|X| + |Y| < \frac{1}{2} \ln 2$.
+The integral contains $X$, $Y$ and $\operatorname{ad}$, and nothing else of the group. The condition is sufficient, not necessary. For $\mathfrak{so}(3)$ it says that the two angles together are less than $\ln 2$, which is $39.7^\circ$. For matrices with the operator norm it is $|X| + |Y| < \frac{1}{2} \ln 2$ (@fig:gexp-domain).
 
 ::: figure fig:gexp-domain {fig=g12-gexp-domain width=0.8}
 The norms $(|X|, |Y|)$ for which the text proves convergence: below the outer line for a norm with $C = 1$, and below the inner line for a norm with $C = 2$. The dashed lines are the pairs for which the bound of @thm:gexp-dynkin for the error after degree $10$ is $0.1$ and $0.01$, for $C = 1$. The marked point is the pair of @ex:gexp-small-turns.
@@ -103,7 +103,7 @@ For the Heisenberg algebra $c = 2$, and $X * Y = X + Y + \frac{1}{2} [X, Y]$ exa
 ## The Lie algebra determines the group near e
 
 ::: definition def:gexp-locally-isomorphic (Locally isomorphic groups)
-Two Lie groups $G$ and $H$ are **locally isomorphic groups** if there is a diffeomorphism $f \colon U \to V$ from a neighborhood of $e$ in $G$ onto a neighborhood of $e$ in $H$, with $f(gh) = f(g) f(h)$ for all $g, h \in U$ with $gh \in U$.
+Two Lie groups $G$ and $H$ are **locally isomorphic groups** if there is a diffeomorphism $f \colon U \to V$ between neighborhoods of $e$ in $G$ and in $H$, with $f(gh) = f(g) f(h)$ for all $g, h \in U$ with $gh \in U$.
 :::
 
 ::: corollary cor:gexp-local-group (Local isomorphism)
