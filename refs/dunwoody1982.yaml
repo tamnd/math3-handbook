@@ -1,0 +1,12 @@
+key: dunwoody1982
+type: article
+authors: [M. J. Dunwoody]
+title: Cutting up graphs
+journal: Combinatorica
+volume: 2
+number: 1
+year: 1982
+pages: 15-23
+doi: 10.1007/BF02579278
+open: false
+note: Each connected graph with more than one edge end has a finite edge cut that is nested with all its images under automorphisms, so its automorphism group acts on a tree.
