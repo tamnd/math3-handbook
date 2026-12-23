@@ -164,7 +164,7 @@ We may assume $P(E) < \infty$. For $K = \emptyset$ and $K = \mathbb{R}^n$ there 
 
 So $K$ is the intersection of closed half-spaces $H_1, H_2, \dots$. A closed half-space is an open one up to a null set. Put $E_k = E \cap H_1 \cap \dots \cap H_k$. By @exr:fper-half-space, used $k$ times, $P(E_k) \le P(E)$. The sets $E_k$ decrease to $E \cap K$. Since $|E| < \infty$, we get $|E_k \setminus (E \cap K)| \to 0$. By @prop:fper-semicontinuous $P(E \cap K) \le P(E)$.
 
-If $K \subset E$, then $E \cap K = K$. For an open convex $K$ we may assume $0 \in K$. Then $\overline{K} \subset (1 + \varepsilon) K$ for every $\varepsilon > 0$. So $|(\overline{K} \setminus K) \cap B(0, R)| \le \big( (1 + \varepsilon)^n - 1 \big) |B(0, R)|$ for each $R$, and $\overline{K} \setminus K$ is a null set. Hence $P(E \cap K) = P(E \cap \overline{K}) \le P(E)$.
+If $K \subset E$, then $E \cap K = K$. For $K = \emptyset$ the claim is clear. For an open convex $K \ne \emptyset$ we may assume $0 \in K$. Then $\overline{K} \subset (1 + \varepsilon) K$ for every $\varepsilon > 0$. So $|(\overline{K} \setminus K) \cap B(0, R)| \le \big( (1 + \varepsilon)^n - 1 \big) |B(0, R)|$ for each $R$, and $\overline{K} \setminus K$ is a null set. Hence $P(E \cap K) = P(E \cap \overline{K}) \le P(E)$.
 :::
 
 ::: solution exr:fper-half-density

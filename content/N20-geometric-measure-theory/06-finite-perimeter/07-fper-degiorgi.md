@@ -17,7 +17,7 @@ $$ |D1_E| = \mathcal{H}^{n-1} \llcorner \partial^*E , \qquad D1_E = -\nu_E \, \m
 At every $x \in \partial^*E$ the plane $\nu_E(x)^\perp$ is the approximate tangent plane of $\partial^*E$.
 :::
 
-This is **De Giorgi's structure theorem**. Every set of finite perimeter has a boundary that is covered by countably many surfaces of class $C^1$, up to a null set (@thm:rcfb-c1). The area of this boundary is the perimeter. @fig:fper-blowup shows the first part.
+This is **De Giorgi's structure theorem**. The reduced boundary of a set of finite perimeter is covered by countably many surfaces of class $C^1$, up to a null set (@thm:rcfb-c1). Its area is the perimeter. @fig:fper-blowup shows the first part.
 
 ::: figure fig:fper-blowup {fig=n20-fper-blowup width=0.95}
 The set of @ex:fper-bubbles in the unit disc around $0$, magnified by $1$, $4$ and $16$. These are the sets $E_{0,r}$ for $r = 1, \frac14, \frac1{16}$. The last picture is the half-plane $H_\nu$ with $\nu = (0, 1)$. Each of the first three pictures has discs near $0$, but they get small compared with the picture.

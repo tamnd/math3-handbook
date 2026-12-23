@@ -72,7 +72,7 @@ But $E$ is open and dense. So its topological boundary is $\mathbb{R}^2 \setminu
 :::
 
 ::: figure fig:fper-dense {fig=n20-fper-dense width=0.85}
-Discs of the radii $2^{-j}$, $j \ge 3$, around points of a dense set in a square. The first ten are drawn, and the light dots are centers of further discs. All further discs together have an area of less than $10^{-7}$. The closure of the union of all the discs is the whole square.
+Discs of the radii $2^{-j}$, $j \ge 3$, around points of a dense set in a square. The first ten are drawn, and the light dots are centers of further discs. All further discs together have an area of less than $10^{-7}$. The closure of the union of all the discs contains the whole square.
 :::
 
 ::: check chk:fper-gauss-green

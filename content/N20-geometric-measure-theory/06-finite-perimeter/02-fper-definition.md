@@ -47,7 +47,7 @@ $$ \int_E \operatorname{div} X \, dx = \int_U X \cdot \nu_E \, d|D1_E| \qquad \t
 The definition does not see null sets. An empty set, and a set with $|U \setminus E| = 0$, have the perimeter $0$ in $U$. The complement $U \setminus E$ has the measure $-D1_E$, so it has the same perimeter in $U$ and the opposite normal.
 
 ::: proposition prop:fper-lipschitz (Sets with a Lipschitz boundary)
-Let $E$ be open. Suppose that each point of $U \cap \partial E$ is the center of a ball $B \subset U$ in which $E \cap B = \{ y \in B : y_n > \psi(y') \}$, after a rotation, with a Lipschitz function $\psi$. Then $E$ has locally finite perimeter in $U$. Moreover $P(E; U) = \mathcal{H}^{n-1}(U \cap \partial E)$, and $\nu_E$ is the outer unit normal of $E$ at $\mathcal{H}^{n-1}$-almost every point of $U \cap \partial E$.
+Let $E$ be open. Suppose that each point of $U \cap \partial E$ is the center of a ball $B \subset U$ in which $E \cap B = \{ y \in B : y_n > \psi(y') \}$, after a rotation, with a Lipschitz function $\psi$. For $n = 1$ the reflection $y \mapsto -y$ may take the place of the rotation. Then $E$ has locally finite perimeter in $U$. Moreover $P(E; U) = \mathcal{H}^{n-1}(U \cap \partial E)$, and $\nu_E$ is the outer unit normal of $E$ at $\mathcal{H}^{n-1}$-almost every point of $U \cap \partial E$.
 :::
 
 ::: proof
