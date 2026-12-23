@@ -14,7 +14,7 @@ title: Summary
 | $\{\emptyset, X\}$ | $\mu$ | $\mu \times \mu$ |
 | a partition into sets $A_i$ of positive measure | $\mu(\,\cdot \mid A_i)$ for $x \in A_i$ | $\sum_i \mu(A_i) \, \mu(\,\cdot \mid A_i)^2$ |
 | first coordinate of the torus | $\delta_x \times m$ | law of $(x, y), (x, y')$ |
-| $\mathcal{I}$ | the ergodic part of $x$ | two points in one part |
+| σ-algebra $\mathcal{I}$ of the invariant sets | the ergodic part of $x$ | two points in one part |
 | $\mathcal{B}$ | $\delta_x$ | law of $(x, x)$ |
 
 ## Symbols
