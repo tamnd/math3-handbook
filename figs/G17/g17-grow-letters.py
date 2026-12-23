@@ -63,6 +63,6 @@ def letters(a, b):
     b.path(track(SORTED), color="ink", width=1.6)
     b.path(track(WORD), color="accent", width=1.6)
     b.label((3, 1.5), "x^3y^3", pos="right", gap=4)
-    b.label((1, 2), "yxyxxy", pos="above left", color="accent", gap=4)
+    b.label((2, 2), "yxyxxy", pos="above", color="accent", gap=4)
     b.point((0, 0), r=2.2)
     b.point((3, 3), r=2.2)

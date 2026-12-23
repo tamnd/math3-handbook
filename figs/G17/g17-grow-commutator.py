@@ -36,7 +36,7 @@ for _ in range(60):   # the angle with gamma = alpha
 assert round(LOW, 1) == 62.6
 
 TURN = 30
-START = rotation(E1, -38) @ rotation(E2, 42) @ np.array([0.0, 0.0, 1.0])
+START = rotation(E1, 24) @ rotation(E2, 38) @ np.array([0.0, 0.0, 1.0])
 MOVES = [("h^{-1}", E2, -1), ("g^{-1}", E1, -1), ("h", E2, 1), ("g", E1, 1)]
 PATHS, P = [], START
 for _, axis, sign in MOVES:
@@ -94,10 +94,10 @@ def commutator(a, b):
         b.arrow(page(tip), page(1.33 * tip), color="muted", width=0.9)
         b.point(page(tip), color="muted", r=1.4)
         b.label(page(1.33 * tip), name, pos=pos, color="muted")
-    for (name, _, _), pts, pos in zip(MOVES, PATHS, ("above", "left", "below", "right")):
+    for (name, _, _), pts, pos in zip(MOVES, PATHS, ("below", "left", "above", "right")):
         run = [page(p) for p in pts]
         b.path(run, color="accent", width=1.4, arrow="->")
         b.label(run[12], name, pos=pos, color="accent", size="footnotesize", gap=2.5)
     b.point(page(START), r=2.2)
-    b.label(page(START), "P", pos="above right", gap=2.5)
+    b.label(page(START), "P", pos="right", gap=4)
     b.point(page(P), r=2.2, color="accent")

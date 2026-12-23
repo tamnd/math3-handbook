@@ -66,7 +66,7 @@ def tree(a, b):
             b.path([(tx, ty), (tx - 0.36, ty - 0.62), (tx + 0.36, ty - 0.62)], closed=True, width=0.7,
                    color="accent" if on else "muted", fill=tint("accent", 0.75) if on else None)
             b.point((x, y), r=1.6)
-            b.label((tx, ty), letter, pos="above left", size="footnotesize", color="accent" if on else "muted", gap=1.5)
+            b.label((tx - 0.22, ty - 0.36), letter, pos="left", size="footnotesize", color="accent" if on else "muted", gap=3)
         x, y = ox + 0.45 * DEPTH, -0.95 * DEPTH
         b.path([(x, y), (x + 0.2, y - 0.42)], width=0.9, dash="dotted")
         b.label((ox + 0.45, -0.95), "1", pos="right", size="footnotesize", gap=2.5)
