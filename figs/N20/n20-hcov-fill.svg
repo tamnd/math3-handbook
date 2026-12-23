@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.69pt" height="125.1pt" viewBox="0 0 358.69 125.1">
 <!-- figure n20-hcov-fill from figs/N20/n20-hcov-fill.py, function draw; fig:hcov-fill -->
-<metadata id="m3-figure">{"name": "n20-hcov-fill", "source": "figs/N20/n20-hcov-fill.py", "function": "draw", "labels": ["fig:hcov-fill"], "sha256": "779be0e56e2006c13c37a8ff63b2ee9d39dcbee7ac82ac7bb7f735f99d49b6a7"}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-fill", "source": "figs/N20/n20-hcov-fill.py", "function": "draw", "labels": ["fig:hcov-fill"], "sha256": "779be0e56e2006c13c37a8ff63b2ee9d39dcbee7ac82ac7bb7f735f99d49b6a7", "alt": "The same L-shaped set three times. (a) Three large discs, one in each square of side 1. (b) Many small discs stand in the corners between the large ones. (c) Tiny discs fill a large part of the places that were left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.04pt" height="165.21pt" viewBox="0 0 306.04 165.21">
 <!-- figure n20-hcov-isodiametric from figs/N20/n20-hcov-isodiametric.py, function draw; fig:hcov-isodiametric -->
-<metadata id="m3-figure">{"name": "n20-hcov-isodiametric", "source": "figs/N20/n20-hcov-isodiametric.py", "function": "draw", "labels": ["fig:hcov-isodiametric"], "sha256": "29c8486d30224cf2f44215fb578daf60d0de56cad4c406bfab62f9e11ed8ad15"}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-isodiametric", "source": "figs/N20/n20-hcov-isodiametric.py", "function": "draw", "labels": ["fig:hcov-isodiametric"], "sha256": "29c8486d30224cf2f44215fb578daf60d0de56cad4c406bfab62f9e11ed8ad15", "alt": "Six filled shapes in two rows, each with its area written inside: a triangle 0.4330, a square 0.5, a hexagon 0.6495, a pentagon 0.6572, a triangle with round sides 0.7048 and a disc 0.7854."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
