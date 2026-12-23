@@ -36,7 +36,7 @@ Two functions $u$ in $H_0^1(0, 1)$ and their moduli, with the energies $\int |u'
 
 ## The Dirichlet Laplacian
 
-For $-\Delta_U$ we need $|u| \in Q_U$, and the domination below needs two more facts. Let $G_\varepsilon(s) = \operatorname{sign}(s) \, g_\varepsilon(|s|)$ for real $s$, where $g_\varepsilon(r) = 0$ for $r \le \varepsilon$, $g_\varepsilon(r) = (r - \varepsilon)^2 / (2\varepsilon)$ for $\varepsilon \le r \le 2\varepsilon$, and $g_\varepsilon(r) = r - \frac32 \varepsilon$ for $r \ge 2\varepsilon$. Then $G_\varepsilon$ is $C^1$ with $0 \le G_\varepsilon' \le 1$, $G_\varepsilon = 0$ on $[-\varepsilon, \varepsilon]$, and $|G_\varepsilon(s) - s| \le 2\varepsilon$.
+For $-\Delta_U$ we need $|u| \in Q_U$, and the domination below needs two more facts. The proof uses the cutoff $G_\varepsilon$ of @eq:qfrm-cutoff.
 
 ::: lemma lem:qfrm-lattice (The lattice of form domains)
 Let $U \subset \mathbb{R}^n$ be open.
@@ -69,7 +69,7 @@ with $e^{t\Delta_U} f$ extended by $0$ outside $U$ and the heat kernel $K_t$ of 
 $$ p(\min(u, v)) + p(\max(u, v)) = \tfrac12 \big( p(u + v) + p(|u - v|) \big) \le \tfrac12 \big( p(u + v) + p(u - v) \big) = p(u) + p(v) , $$
 while the linear terms add up to $\langle f, u \rangle + \langle f, v \rangle$. So $J(\min(u, v)) + J(\max(u, v)) \le J(u) + J(v)$, which with $J(\min(u, v)) \ge J(u)$ and $J(\max(u, v)) \ge J(v)$ forces $\min(u, v) = u$, that is, $u \le v$.
 
-*The heat operators.* With $R_U = (\lambda - \Delta_U)^{-1}$ and $R_V = (\lambda - \Delta_V)^{-1}$, $0 \le g \le h$ and $g$ supported in $U$ give $R_U g \le R_V g \le R_V h$, so $R_U^k f \le R_V^k f$ for $f \ge 0$. Take $\lambda = k/t$ and let $k \to \infty$: @prop:ston-euler gives $e^{t\Delta_U} f \le e^{t\Delta_V} f$. For complex $f$, $|e^{t\Delta_U} f| \le e^{t\Delta_U} |f| \le e^{t\Delta_V} |f|$. For $V = \mathbb{R}^n$, $e^{t\Delta} |f| = K_t * |f|$ by @prop:spub-laplacian.
+*The heat operators.* With $R_U = (\lambda - \Delta_U)^{-1}$ and $R_V = (\lambda - \Delta_V)^{-1}$, $0 \le g \le h$ and $g$ supported in $U$ give $R_U g \le R_V g \le R_V h$, so $R_U^k f \le R_V^k f$ for $f \ge 0$. Take $\lambda = k/t$ and let $k \to \infty$: @prop:ston-euler gives $e^{t\Delta_U} f \le e^{t\Delta_V} f$. For complex $f$, $|e^{t\Delta_U} f| \le e^{t\Delta_U} |f| \le e^{t\Delta_V} |f|$. The second inequality is the first one for the pair $(V, \mathbb{R}^n)$, since $e^{t\Delta_{\mathbb{R}^n}}$ is the multiplier $e^{-4\pi^2 t |\xi|^2}$ by @prop:spub-laplacian, and this is the transform of $K_t$ (@def:fpde-heat-kernel), so $e^{t\Delta_{\mathbb{R}^n}} |f| = K_t * |f|$ by part 1 of @thm:fpde-heat.
 :::
 
 For the continuous kernel $p_t(x, y)$ of $(0, \pi)$ (@ex:spub-heat-interval), $f \ge 0$ concentrating at $y$ gives $0 \le p_t(x, y) \le K_t(x - y)$ (@fig:qfrm-heat-domination).
