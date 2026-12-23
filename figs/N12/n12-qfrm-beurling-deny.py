@@ -36,19 +36,19 @@ ALT = ("Two panels on the interval from 0 to 1. (a) The sine wave sin 2 pi x, po
 
 @figure("n12-qfrm-beurling-deny", size=(FULL, 2.3), panels=2, aspect="auto", share=False, alt=ALT)
 def beurling_deny(a, b):
-    a.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.06)
+    a.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.14)
     a.function(lambda x: math.sin(2 * math.pi * x), 0, 1, color="series1", dash="dashed")
     a.function(lambda x: abs(math.sin(2 * math.pi * x)), 0, 1, n=401, color="series2")
-    a.label((0.75, -1.0), r"u", pos="right", size="scriptsize", color="series1", gap=3)
-    a.label((0.75, 1.0), r"|u|", pos="right", size="scriptsize", color="series2", gap=3)
+    a.label((0.75, -1.0), r"u", pos="below", size="scriptsize", color="series1", gap=2)
+    a.label((0.75, 1.0), r"|u|", pos="above", size="scriptsize", color="series2", gap=2)
     a.caption = r"$q(u) = q(|u|) = 2\pi^2$"
-    b.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.06)
+    b.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.14)
     b.function(lambda x: math.sin(math.pi * x) * math.cos(2 * math.pi * x), 0, 1, color="series1",
                dash="dashed")
     b.function(lambda x: math.sin(math.pi * x) * math.sin(2 * math.pi * x), 0, 1, color="series3",
                dash="dashed")
     b.function(lambda x: math.sin(math.pi * x), 0, 1, color="series2")
     b.label((0.5, -1.0), r"\operatorname{Re} u", pos="below", size="scriptsize", color="series1", gap=1)
-    b.label((0.22, 0.62), r"\operatorname{Im} u", pos="left", size="scriptsize", color="series3", gap=2)
+    b.label((0.4, 0.559), r"\operatorname{Im} u", pos="right", size="scriptsize", color="series3", gap=3)
     b.label((0.5, 1.0), r"|u|", pos="above", size="scriptsize", color="series2", gap=1)
     b.caption = r"$q(u) = \frac52\pi^2$, $q(|u|) = \frac12\pi^2$"
