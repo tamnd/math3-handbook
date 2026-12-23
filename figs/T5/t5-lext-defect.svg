@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.69pt" height="169.27pt" viewBox="0 0 282.69 169.27">
 <!-- figure t5-lext-defect from figs/T5/t5-lext-defect.py, function plot; fig:lext-defect -->
-<metadata id="m3-figure">{"name": "t5-lext-defect", "source": "figs/T5/t5-lext-defect.py", "function": "plot", "labels": ["fig:lext-defect"], "sha256": "2ce69f770aaf32926d22e5cbe165a3019e7983a681a802801f7d65860ec3bb70", "alt": "Two equal diagrams for the fields K and L. Each has the four levels -1, 0, 1, 2 with the elements 1/t, 1, t and t squared, and under them a row of three circles for the residues 0, 1, 2. An arrow between them has the text degree 3, e = 1, f = 1."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lext-defect", "source": "figs/T5/t5-lext-defect.py", "function": "plot", "labels": ["fig:lext-defect"], "sha256": "5a9d5c908047a84334dfccbc497898068a8bd4cca065264445d72b40a3ef20c7", "alt": "Two equal diagrams for the fields K and L. Each has the four levels -1, 0, 1, 2 with the elements 1/t, 1, t and t squared, and under them a row of three small boxes for the residues 0, 1, 2. An arrow between them has the text degree 3, e = 1, f = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

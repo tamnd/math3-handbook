@@ -85,7 +85,7 @@ Over $\mathbb{Q}_5$ the vertices are $(0, 2)$, $(2, 1)$ and $(5, 0)$. So two roo
 ::: solution exr:lext-exponential
 1. The valuations of $1/k!$ for $k = 0, \dots, 6$ are $0, 0, -1, -1, -3, -3, -4$. The vertices are $(0, 0)$, $(4, -3)$ and $(6, -4)$. So four roots have the valuation $\frac34$, and two have the valuation $\frac12$.
 2. The heights are $-v_p(k!)$. The first slope is $-m_1$ with $m_1 = \max_{k \geq 1} \frac{v_p(k!)}k < \frac1{p - 1}$, and $m_1$ is the largest valuation of a root. Since $p \mid n$, we have $v_p(n!) > v_p(k!)$ for all $k < n$. So the last side goes down, and all slopes are negative. Hence all roots have a positive valuation.
-3. A rational root would have an integer valuation $m$ with $0 < m < 1$. This is impossible.
+3. Choose a prime $p$ that divides $n$. A rational root would have an integer valuation $m$ with $0 < m < 1$. This is impossible.
 :::
 
 ::: solution exr:lext-not-equivalent
@@ -98,7 +98,7 @@ We factor $x^2 + 1$. For $p = 2$ the substitution $x = z + 1$ gives $z^2 + 2z + 
 
 ::: solution exr:lext-krasner-root-two
 1. The other conjugate is $-\sqrt2$, with the distance $\lvert 2\sqrt2 \rvert = 2^{-3/2}$. So the lemma holds for all $r \leq 2^{-3/2}$.
-2. Let $a = \lvert \sqrt{10} - \sqrt2 \rvert$ and $b = \lvert \sqrt{10} + \sqrt2 \rvert$. Then $ab = \lvert 8 \rvert = 2^{-3}$, and the difference of the two elements has the size $2^{-3/2}$. If $a \neq b$, the larger one is $2^{-3/2}$, and then the other is $2^{-3/2}$ too. So $a = b = 2^{-3/2}$. The field $\mathbb{Q}_2(\sqrt{10})$ does not contain $\sqrt2$, because $5$ is not a square in $\mathbb{Q}_2$. For a larger $r$ the statement fails with $b = \sqrt{10}$.
+2. Let $s = \lvert \sqrt{10} - \sqrt2 \rvert$ and $t = \lvert \sqrt{10} + \sqrt2 \rvert$. Then $st = \lvert 8 \rvert = 2^{-3}$, and the difference of the two elements has the size $2^{-3/2}$. If $s \neq t$, the larger one is $2^{-3/2}$, and then the other is $2^{-3/2}$ too. So $s = t = 2^{-3/2}$. The field $\mathbb{Q}_2(\sqrt{10})$ does not contain $\sqrt2$, because $5$ is not a square in $\mathbb{Q}_2$. For a larger $r$ the statement fails with $b = \sqrt{10}$.
 :::
 
 ::: solution exr:lext-trace-onto

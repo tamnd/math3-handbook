@@ -54,7 +54,7 @@ The numbers $\rho$ and $R$ do not depend on the choice of the root $a$, since co
 ::: example ex:lext-near-cubic (The fields near $\sqrt[3]2$)
 Let $g(x) = x^3 - 2$ over $\mathbb{Q}_2$. The roots are $a$, $a\zeta$ and $a\zeta^2$ with $\zeta^2 + \zeta + 1 = 0$. Now $1 - \zeta$ is a unit, because its norm is $3$. So $\rho = \lvert a \rvert = 2^{-1/3}$ and $R = 1$, and the bound is $\rho^3 = \frac12$. We can change the three coefficients by multiples of $4$, and the field $\mathbb{Q}_2(\sqrt[3]2)$ stays. For example, $x^3 + 4x + 6$ has a root in $\mathbb{Q}_2(\sqrt[3]2)$ which generates this field.
 
-The bound is sufficient but not necessary. In @sec:lunr-tame we show that every cubic polynomial with only one side of slope $-\frac13$ gives the same field, for example $x^3 + 2x + 2$.
+The bound is sufficient but not necessary. In @sec:lunr-tame we show that every cubic polynomial whose Newton polygon has only one side, of slope $-\frac13$, gives the same field, for example $x^3 + 2x + 2$.
 :::
 
 ::: corollary cor:lext-number-field (Local fields come from number fields)

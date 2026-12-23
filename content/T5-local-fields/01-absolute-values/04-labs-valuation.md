@@ -16,7 +16,7 @@ A number with a large valuation is small: $v_2(1024) = 10$ and $\lvert 1024 \rve
 
 ## The ring, the ideal and the residue field
 
-The unit disc of $K$ is a ring, because sizes multiply and sums do not grow. We set
+The unit disc of $K$ is a ring, because sizes multiply and the size of a sum is at most the largest size of its terms. We set
 $$ \mathcal{O}_K = \{x \in K : \lvert x \rvert \leq 1\} , \qquad \mathfrak{m}_K = \{x \in K : \lvert x \rvert < 1\} . $$ {#eq:labs-ring}
 By @prop:dede-value-group the first set is a [[valuation-ring|valuation ring]] of $K$: for each $x \neq 0$ it contains $x$ or $x^{-1}$. It is a local ring with the maximal ideal $\mathfrak{m}_K$, and its units are the elements of size $1$. The ring, the ideal and the units are levels of $v$ (@fig:labs-same-ring).
 
