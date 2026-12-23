@@ -10,7 +10,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from tstbkit import R, capsule, has_clique, nbrs, row  # noqa: E402
+from tstbkit import capsule, has_clique, nbrs, row  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 

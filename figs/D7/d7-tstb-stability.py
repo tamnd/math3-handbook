@@ -42,12 +42,12 @@ ALT = ("Three shaded sets with five dots at the top, four at the lower left and 
 @figure("d7-tstb-stability", size=(3.2, 2.7), alt=ALT)
 def stability(c):
     for p, q in ENDS:
-        c.region(capsule(POS[p], POS[q], 0.26), color="accent", k=0.82)
+        c.region(capsule(POS[p], POS[q], 0.26), color="series1", k=0.82)
     for u, v in THIN:
         c.segment(POS[u], POS[v], color="light", width=style.CTRL)
     for u, v in MISSING:
         c.segment(POS[u], POS[v], color="series2", width=1.0, dash="dashed")
     for u, v in INNER:
-        c.segment(POS[u], POS[v], color="accent", width=2.2)
+        c.segment(POS[u], POS[v], color="series1", width=2.2)
     for v in V:
         c.point(POS[v], r=R)

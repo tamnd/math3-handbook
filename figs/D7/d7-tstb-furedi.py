@@ -41,13 +41,13 @@ ALT = ("An upper shaded set V_2 with four dots and a lower shaded set V_1 with s
 @figure("d7-tstb-furedi", size=(4.24, 2.3), alt=ALT)
 def furedi(c):
     c.rounded_rect(-2.5, 1.1, 2.5, 1.6, 0.25, color=None, fill=tint("series2", 0.82), layer=0)
-    c.rounded_rect(-2.5, -1.15, 2.5, 0.38, 0.25, color=None, fill=tint("accent", 0.85), layer=0)
+    c.rounded_rect(-2.5, -1.15, 2.5, 0.38, 0.25, color=None, fill=tint("series1", 0.85), layer=0)
     for u, v in CROSS:
         c.segment(POS[u], POS[v], color="muted", width=style.CTRL)
     for u, v in IN1:
-        c.segment(POS[u], POS[v], color="accent", width=1.8)
+        c.segment(POS[u], POS[v], color="series1", width=1.8)
     for v in V:
-        c.point(POS[v], r=3.8 if v == X else R, color="accent" if v == X else "ink")
+        c.point(POS[v], r=3.8 if v == X else R, color="series1" if v == X else "ink")
     c.label(POS[X], "x_1", pos="below", gap=5.0)
     c.label((-2.5, -0.4), "V_1", pos="left")
     c.label((-2.5, 1.35), "V_2", pos="left")
