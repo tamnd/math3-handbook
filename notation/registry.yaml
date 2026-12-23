@@ -154,6 +154,8 @@ symbols:
         meaning: the distance from a real number x to the nearest integer
       - scope: T5/05-extensions
         meaning: a norm on a vector space over a valued field
+      - scope: G12/12-lattices
+        meaning: 'the distance of a real number from the nearest integer, and for a matrix the operator norm'
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -720,6 +722,8 @@ symbols:
         meaning: a bound for the norms of the coefficients of an operator in a Hölder space
       - scope: N11/07-lp-estimates
         meaning: a bound for the coefficients of lower order of an operator
+      - scope: G12/12-lattices
+        meaning: 'a lattice in R^n'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -925,6 +929,8 @@ symbols:
         meaning: the sum of the curvatures of the boundary at one of its points
       - scope: G8/08-cartan-hadamard-theorem
         meaning: a Hadamard manifold
+      - scope: G12/12-lattices
+        meaning: 'the subgroup of SL(n, R) that preserves a quadratic form Q'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -2423,6 +2429,8 @@ symbols:
         meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
       - scope: C6/10-compressed-sensing
         meaning: the n by n matrix of the numbers y_{i+j} in Prony's method, as H_n
+      - scope: G12/12-lattices
+        meaning: 'the integer points of the group H of a quadratic form, as H_Z'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2525,6 +2533,8 @@ symbols:
         meaning: 'a sheaf of abelian groups on a space'
       - scope: G13
         meaning: a sheaf on a topological space or a scheme
+      - scope: G12/12-lattices
+        meaning: 'the modular domain |tau| >= 1, |Re tau| <= 1/2 in the upper half-plane'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -3246,6 +3256,8 @@ symbols:
         meaning: a representation of a group G on a vector space V, as \rho(g)
       - scope: N12
         meaning: the resolvent set of A
+      - scope: G12/12-lattices
+        meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -3506,6 +3518,8 @@ symbols:
         meaning: 'the power series of log w/(w - 1) in powers of w - 1, also at a linear map'
       - scope: G12/05-haar-measure
         meaning: 'the line l(p, phi) of the plane with x_1 cos(phi) + x_2 sin(phi) = p'
+      - scope: G12/12-lattices
+        meaning: 'the length of a shortest nonzero vector of a lattice, as ell(Lambda)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3537,6 +3551,8 @@ symbols:
         meaning: the witness tree of the step t of a run of the resampling algorithm, as tau(t)
       - scope: C6/01-lti-systems
         meaning: 'the group delay of a filter at the frequency omega, in samples'
+      - scope: G12/12-lattices
+        meaning: 'the shape v_2/v_1 of a positively oriented basis of the plane, a point of the upper half-plane, as tau(g)'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -5038,6 +5054,8 @@ symbols:
         meaning: the Dirichlet eigenvalue number k, in increasing order with repetition, as \lambda_k
       - scope: N11/08-eigenvalue-problems
         meaning: the eigenvalue number k of a symmetric elliptic operator, in increasing order with repetition, as \lambda_k
+      - scope: G12/12-lattices
+        meaning: 'the invariant probability measure on the space X_n of lattices, as lambda_1'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5912,6 +5930,8 @@ symbols:
         meaning: the epsilon-pseudospectrum Lambda_epsilon(A), the set of z with ||(zI - A)^(-1)|| > 1/epsilon
       - scope: T3/09-exponential-sums
         meaning: 'the parts of the von Mangoldt function up to U and above U, as \Lambda_{\le U} and \Lambda_{> U}'
+      - scope: G12/12-lattices
+        meaning: 'the lattice of the vectors (q alpha - p, q) for a real number alpha, as Lambda_alpha'
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -8529,6 +8549,8 @@ symbols:
         meaning: a bound for the slope of the boundary planes, and so for the gradient of a solution
       - scope: G12/03-closed-subgroups
         meaning: 'the subgroup of the unitary matrices of a group of matrices G'
+      - scope: G12/12-lattices
+        meaning: 'the group SO(n) in SL(n, R)'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -9111,6 +9133,8 @@ symbols:
         meaning: 'the morphism from a smooth cubic surface to P^1 x P^1 that two skew lines give'
       - scope: N11/10-krylov-safonov
         meaning: the barrier, a function that is at least 2 on Q_3 and a subsolution outside Q_1
+      - scope: G12/12-lattices
+        meaning: 'the golden number, and a function on SL(2, R) in the proof of the mean value theorem'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -11380,6 +11404,9 @@ symbols:
   - latex: '\Gamma'
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
+    local:
+      - scope: G12/12-lattices
+        meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -12280,6 +12307,9 @@ symbols:
     meaning: the covolume of a lattice $\Lambda$, the volume of a cell
     concept: lattice-covolume
     volume: T2
+    local:
+      - scope: G12/12-lattices
+        meaning: 'the covolume of a discrete subgroup Gamma of a unimodular Lie group G, the mass of G/Gamma, as covol(Gamma)'
   - latex: 'j_K'
     meaning: the canonical embedding of $K$ in $\mathbb{R}^n$
     concept: canonical-embedding-number-field
@@ -13758,4 +13788,13 @@ symbols:
     volume: G12
   - latex: 'd_V'
     meaning: 'the dimension of a representation V of a compact group'
+    volume: G12
+  # G12 Lie Groups, Chapter 12
+  - latex: 'X_n'
+    meaning: 'the space SL(n, R)/SL(n, Z) of the lattices of covolume 1 in R^n'
+    concept: space-of-lattices
+    volume: G12
+  - latex: '\mathfrak{S}'
+    meaning: 'the Siegel set of SL(n, R)'
+    concept: siegel-set
     volume: G12
