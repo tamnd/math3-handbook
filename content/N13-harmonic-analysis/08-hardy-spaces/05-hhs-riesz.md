@@ -15,18 +15,18 @@ The second inequality is @thm:hhs-singular. For the first one we give the proof 
 The idea for $n = 1$: for real $f$ the function $f + i Hf$ is the boundary value of an analytic function $G$ in the upper half-plane. At each point $|G|^{1/2}$ is at most its mean over small circles. So we can use the maximal theorem for $|f + i Hf|^{1/2} \in L^2$ in place of $|f + i Hf| \in L^1$.
 
 ::: lemma lem:hhs-square-root (The square root of an analytic function) {lean="none: new; Mathlib has subharmonic functions, but no statement on powers of analytic functions"}
-Let $G$ be holomorphic on an open set $U \subseteq \mathbb{C}$. For each $a \in U$ and all small $r > 0$
-$$ |G(a)|^{1/2} \le \frac{1}{2\pi} \int_0^{2\pi} |G(a + r e^{is})|^{1/2} \, ds . $$ {#eq:hhs-square-root}
+Let $G$ be holomorphic on an open set $U \subseteq \mathbb{C}$. For each $z_0 \in U$ and all small $r > 0$
+$$ |G(z_0)|^{1/2} \le \frac{1}{2\pi} \int_0^{2\pi} |G(z_0 + r e^{is})|^{1/2} \, ds . $$ {#eq:hhs-square-root}
 :::
 
 ::: proof
-If $G(a) = 0$, the left side is $0$. If $G(a) \ne 0$, then $G$ has no zeros in some disc $D$ around $a$. By @cor:cint-log-simply-connected there is a holomorphic $g$ on $D$ with $g^2 = G$. So $|G|^{1/2} = |g|$ on $D$. By @prop:cif-mean-value $g(a)$ is the mean of $g$ over each circle around $a$ in $D$, and $|g(a)|$ is at most the mean of $|g|$.
+If $G(z_0) = 0$, the left side is $0$. If $G(z_0) \ne 0$, then $G$ has no zeros in some disc $D$ around $z_0$. By @cor:cint-log-simply-connected there is a holomorphic $g$ on $D$ with $g^2 = G$. So $|G|^{1/2} = |g|$ on $D$. By @prop:cif-mean-value $g(z_0)$ is the mean of $g$ over each circle around $z_0$ in $D$, and $|g(z_0)|$ is at most the mean of $|g|$.
 :::
 
 @fig:hhs-subharmonic shows a circle around a zero of $G$ and a circle near it.
 
 ::: figure fig:hhs-subharmonic {fig=n13-hhs-subharmonic width=0.95}
-The function $G(z) = z (z + 2)$ on the circle $|z - a| = r$ for $r = 0.4$ and two centers: the zero $a = 0$ (left) and $a = 0.3$ (right). The curves are $|G|$ and $|G|^{1/2}$ against the angle, the dashed lines are their means, and the dots are their values at $a$.
+The function $G(z) = z (z + 2)$ on the circle $|z - z_0| = r$ for $r = 0.4$ and two centers: the zero $z_0 = 0$ (left) and $z_0 = 0.3$ (right). The curves are $|G|$ and $|G|^{1/2}$ against the angle, the dashed lines are their means, and the dots are their values at $z_0$.
 :::
 
 ::: proof (Proof of @thm:hhs-riesz)
@@ -36,9 +36,11 @@ So $G$ is holomorphic for $t > 0$. For each $\varepsilon > 0$ and $t \ge \vareps
 
 *Boundary values.* We have $P_\varepsilon * f \to f$ almost everywhere by @thm:hmx-fatou. Let $q = Q_1 - \frac{1}{\pi x} 1_{\{|x| > 1\}}$. This function is odd, and $|q| \le P_1$, because $q(x) = - \frac{1}{\pi x (x^2 + 1)}$ for $|x| > 1$. So $Q_\varepsilon * f = H_\varepsilon f + f * q_\varepsilon$, where $H_\varepsilon f$ is the integral in @eq:hht-pointwise. As $\int q = 0$,
 $$ |f * q_\varepsilon(x)| = \Big| \int \big( f(x - y) - f(x) \big) \, q_\varepsilon(y) \, dy \Big| \le \int P_\varepsilon(y) \, |f(x - y) - f(x)| \, dy . $$
-The proof of @thm:hmx-fatou shows that the right side tends to $0$ at each Lebesgue point $x$ of $f$. By @eq:hht-pointwise $H_\varepsilon f \to Hf$ almost everywhere. Hence $G(x + i\varepsilon) \to h(x)$ for almost every $x$. Moreover $|G(x + i\varepsilon)| \le W(x)$ with $W = H^* f + 2 Mf$, and $|\{W > \alpha\}| \le \frac C\alpha \lVert f \rVert_1$ by @cor:hht-pointwise.
+The proof of @thm:hmx-fatou shows that the right side tends to $0$ at each Lebesgue point $x$ of $f$. By @eq:hht-pointwise $H_\varepsilon f \to Hf$ almost everywhere. Hence $G(x + i\varepsilon) \to h(x)$ for almost every $x$. Moreover $|G(x + i\varepsilon)| \le W(x)$ with $W = H^* f + 2 Mf$, and $|\{W > \alpha\}| \le \frac C\alpha \lVert f \rVert_1$ by @cor:hht-pointwise and @thm:ldiff-maximal-inequality.
 
-*A harmonic majorant.* Fix $\varepsilon > 0$. The function $x \mapsto |G(x + i\varepsilon)|^{1/2}$ is continuous and tends to $0$ at infinity. Let $u$ be its Poisson extension. It is harmonic for $t > 0$, continuous for $t \ge 0$, and it tends to $0$ at infinity. Let $D(x, t) = |G(x + i(t + \varepsilon))|^{1/2} - u(x, t)$ for $t \ge 0$. $D$ is continuous, it is $0$ for $t = 0$, and it tends to $0$ at infinity. If $D$ is positive somewhere, it has a largest value $m > 0$. The set where $D = m$ is closed in the half-plane $t > 0$. By @lem:hhs-square-root and the mean value property of $u$, $D$ is at most its mean over small circles, so the set is open too. Then $D = m$ for all $t > 0$, and this contradicts $D = 0$ for $t = 0$. So $D \le 0$, that is,
+*A harmonic majorant.* Fix $\varepsilon > 0$. The function $x \mapsto |G(x + i\varepsilon)|^{1/2}$ is continuous and tends to $0$ at infinity. Let $u$ be its Poisson extension. It is harmonic for $t > 0$ and continuous for $t \ge 0$ by @thm:fpde-half-plane. It also tends to $0$ at infinity. For boundary values with compact support this follows from $P_t(x) \le \frac{1}{\pi \sqrt{x^2 + t^2}}$, and the rest of the boundary values can be uniformly small.
+
+Let $V(x, t) = |G(x + i(t + \varepsilon))|^{1/2} - u(x, t)$ for $t \ge 0$. $V$ is continuous, it is $0$ for $t = 0$, and it tends to $0$ at infinity. If $V$ is positive somewhere, it has a largest value $m > 0$. The set where $V = m$ is closed in the half-plane $t > 0$. By @lem:hhs-square-root and the mean value property of $u$ (@thm:harm-mean-value), $V$ is at most its mean over small circles, so the set is open too. Then $V = m$ for all $t > 0$, and this contradicts $V = 0$ for $t = 0$. So $V \le 0$, that is,
 $$ |G(x + i(t + \varepsilon))|^{1/2} \le \int P_t(x - y) \, |G(y + i\varepsilon)|^{1/2} \, dy . $$ {#eq:hhs-majorant}
 
 *The limit $\varepsilon \to 0$.* The integrand is at most $P_t(x - y) W(y)^{1/2}$. This function is integrable: where $W \le 1$ it is at most $P_t(x - y)$, and the set $\{W > 1\}$ has finite measure, so $W^{1/2}$ is integrable over it by @prop:hmx-kolmogorov. By dominated convergence
@@ -48,7 +50,7 @@ $$ \Big\lVert \sup_{t > 0} |P_t * f| \Big\rVert_1 \le C \int |h| \, dx \le C \bi
 
 *From the Poisson kernel to $M_\Phi$.* The kernel $P_1$ decays only like $x^{-2}$. But a sum of three dilates decays faster:
 $$ \Phi = \frac52 P_1 - 2 P_2 + \frac12 P_3 = \frac{60}{\pi (1 + x^2)(4 + x^2)(9 + x^2)} . $$
-Here $L = 5$, so $p(\Phi) < \infty$, and $\int \Phi = 1$. We have $\Phi_t = \frac52 P_t - 2 P_{2t} + \frac12 P_{3t}$, so $M_\Phi f \le 5 \sup_t |P_t * f|$. By @thm:hhs-maximal and @eq:hhs-poisson-maximal $f \in H^1$ and $\lVert f \rVert_{H^1} \le C (\lVert f \rVert_1 + \lVert Hf \rVert_1)$.
+Here $L = 5$, so $\lVert \Phi \rVert_{(L)} < \infty$, and $\int \Phi = 1$. We have $\Phi_t = \frac52 P_t - 2 P_{2t} + \frac12 P_{3t}$, so $M_\Phi f \le 5 \sup_t |P_t * f|$. By @thm:hhs-maximal and @eq:hhs-poisson-maximal $f \in H^1$ and $\lVert f \rVert_{H^1} \le C (\lVert f \rVert_1 + \lVert Hf \rVert_1)$.
 :::
 
 The step to real $f$ is necessary. For complex $f$ the function $f + i Hf$ does not control $f$: it is $0$ if $\hat f(\xi) = 0$ for all $\xi > 0$.

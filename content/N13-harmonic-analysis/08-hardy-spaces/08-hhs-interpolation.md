@@ -26,7 +26,7 @@ $$ \int |f|^2 \int_{Nf / \beta}^\infty p \alpha^{p-3} \, d\alpha \, dx = \frac{p
 The integral of $p \alpha^{p-1} |\{Nf > \beta \alpha\}|$ is $\beta^{-p} \lVert Nf \rVert_p^p$. Together $\lVert Tf \rVert_p^p \le C (A_2^2 \, \beta^{2-p} + A_1 \, \beta^{1-p}) \lVert f \rVert_p^p$. For $\beta = A_1 / A_2^2$ both terms are $A_1^{2-p} A_2^{2p-2}$. Take the root of order $p$.
 :::
 
-So $H^1$ takes the place of $L^1$ for singular integrals, as BMO takes the place of $L^\infty$ in @thm:hbm-interpolation. @fig:hhs-chart shows the scale.
+In @fig:hhs-chart $H^1$ takes the place of $L^1$, as BMO takes the place of $L^\infty$ in @thm:hbm-interpolation.
 
 ::: figure fig:hhs-chart {fig=n13-hhs-chart width=0.95}
 The spaces on an axis with $\frac1p$: BMO at $0$, $L^p$ for $0 < \frac1p < 1$, $H^1$ at $1$, and $H^p$ with $p < 1$ to the right. The numbers there count the moments that must be $0$ for their atoms if $n = 1$.
@@ -38,7 +38,7 @@ For $0 < p < 1$ one defines $H^p(\mathbb{R}^n)$ with distributions. It consists 
 $$ |a| \le |Q|^{-1/p} , \qquad \int x^\gamma \, a(x) \, dx = 0 \quad \text{for } |\gamma| \le n \Big( \frac1p - 1 \Big) . $$ {#eq:hhs-p-atoms}
 Each $f \in H^p$ is a sum $\sum_j c_j a_j$ of atoms in the sense of distributions, and the infimum of $\big( \sum_j |c_j|^p \big)^{1/p}$ is equivalent to $\lVert M_\Phi f \rVert_p$ [@coifman1974; @latter1978].
 
-If the moments of $a$ up to the order $m$ are $0$, then Taylor's formula in place of the difference in @eq:hhs-atom-grand gives $|a * \Phi_t(x)| \le C |x|^{-n-m-1}$ for large $|x|$. This power is in $L^p$ at infinity if and only if $m + 1 > n(\frac1p - 1)$.
+If the moments of $a$ up to the order $m$ are $0$, Taylor's formula gives $M_\Phi a(x) \le C |x|^{-n-m-1}$ for large $|x|$, and this bound is in $L^p$ at infinity if $m + 1 > n(\frac1p - 1)$.
 
 ::: check chk:hhs-interpolation
 1. Why does the proof use $|f|^q$ with $q > 1$ and not $|f|$?

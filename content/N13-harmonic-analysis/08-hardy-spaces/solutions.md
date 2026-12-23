@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:hhs-maximal
-1. The function $f$ is $2$ times an atom on $[0, 2]$, so $\mathcal{G} f(x) \le \frac{C}{x^2}$ for large $|x|$ by @eq:hhs-atom-grand. The decay is not faster. Let $\varphi \in C_c^\infty$ be $c y$ for $|y| \le 2$, with $c > 0$ such that $p(\varphi) \le 1$. For large $|x|$ and $t = |x|$ we get $f * \varphi_t(x) = \frac{c}{t^2} \int f(y) (x - y) \, dy = \frac{c}{x^2}$.
+1. The function $f$ is $2$ times an atom on $[0, 2]$, so $\mathcal{G} f(x) \le \frac{C}{x^2}$ for large $|x|$ by @eq:hhs-atom-grand. The decay is not faster. Let $\varphi \in C_c^\infty$ be $c y$ for $|y| \le 2$, with $c > 0$ such that $\lVert \varphi \rVert_{(L)} \le 1$. For large $|x|$ and $t = |x|$ we get $f * \varphi_t(x) = \frac{c}{t^2} \int f(y) (x - y) \, dy = \frac{c}{x^2}$.
 2. For $\Lambda < \infty$ in step 2. Without this we cannot divide by $\Lambda^{1/2}$. In step 1 the series for $\varphi$ converges uniformly, and $f \in L^1$ lets us exchange it with the convolution.
 3. The products $b_{k+1,i} \, \eta_{k,j}$ do not have the integral $0$. The numbers $c_{k,j,i}$ make $\int A_{k,j} = 0$, and as $\sum_j c_{k,j,i} = 0$ they do not change the sum over $j$.
 :::
@@ -147,15 +147,15 @@ For $q \ge 2$ this is not negative. For $q < 2$ part 1 with $e = F / |F|$ shows 
 $$ h(x, t) = - \int \frac{\hat f(\xi)}{2\pi |\xi|} \, e^{2\pi i x \cdot \xi - 2\pi t |\xi|} \, d\xi , \qquad F = (\partial_t h, \partial_1 h, \dots, \partial_n h) . $$
 The integral converges, because $\hat f$ is bounded and $\frac{1}{|\xi|}$ is integrable near $0$ for $n \ge 2$. We differentiate under the integral. So $h$ is real and harmonic, $\partial_t h = P_t * f$, and $\partial_j h = P_t * R_j f$ by @prop:hcz-riesz-symbol. The derivatives appear in another order in $F$ than in part 2, which does not change $|F|$. Let $F_0 = (f, R_1 f, \dots, R_n f) \in L^1$ and $q = \frac{n-1}{n} \ge \frac12$.
 
-The function $|F|^q$ is continuous, and it is at most its mean over small spheres: at a zero of $F$ this is clear, and elsewhere it follows from $\Delta |F|^q \ge 0$. For $t \ge \varepsilon$ it tends to $0$ at infinity, because $F = P_t * F_0$ and $F_0 \in L^1$. So the argument for @eq:hhs-majorant gives
+The function $|F|^q$ is continuous, and it is at most its mean over small spheres: at a zero of $F$ this is clear, and elsewhere it follows from $\Delta |F|^q \ge 0$. For $t \ge \varepsilon$ it tends to $0$ at infinity, because $F = P_t * F_0$ and $F_0 \in L^1$. Its boundary values for $t = \varepsilon$ have a Poisson extension that is harmonic for $t > 0$, continuous for $t \ge 0$ and $0$ at infinity, because $P_t(x) \le C (|x|^2 + t^2)^{-n/2}$. So the argument for @eq:hhs-majorant, with spheres in place of circles, gives
 $$ |F(x, t + \varepsilon)|^q \le \int P_t(x - y) \, |F(y, \varepsilon)|^q \, dy . $$
 For $\varepsilon \to 0$ we have $F(\cdot, \varepsilon) = P_\varepsilon * F_0 \to F_0$ in $L^1$. As $\big| |v|^q - |w|^q \big| \le |v - w|^q$, $|F(\cdot, \varepsilon)|^q \to |F_0|^q$ in $L^{1/q}$. Hence
 $$ |P_t * f(x)| \le |F(x, t)| \le \big( M(|F_0|^q)(x) \big)^{1/q} . $$
 As $\frac1q > 1$, $M$ is bounded on $L^{1/q}$, and $\lVert \sup_t |P_t * f| \rVert_1 \le C \int |F_0| \, dx$.
 
-It remains to replace $P_1$ by a kernel $\Phi$ with $p(\Phi) < \infty$. Let $n + 1 + 2I \ge L$. For $1 \le s \le 2$ and $|x| \ge 4$ the binomial series gives
+It remains to replace $P_1$ by a kernel $\Phi$ with $\lVert \Phi \rVert_{(L)} < \infty$. Let $n + 1 + 2I \ge L$. For $1 \le s \le 2$ and $|x| \ge 4$ the binomial series gives
 $$ P_s(x) = c_n \frac{s}{(s^2 + |x|^2)^{(n+1)/2}} = \sum_{i=0}^\infty \beta_i \, s^{2i+1} \, |x|^{-n-1-2i} . $$
-The polynomials $1, s, s^3, \dots, s^{2I-1}$ are linearly independent on $[1, 2]$. So there are finitely many $s_i \in [1, 2]$ and numbers $\kappa_i$ with $\sum_i \kappa_i = 1$ and $\sum_i \kappa_i s_i^{2k+1} = 0$ for $0 \le k < I$. Then $\Phi = \sum_i \kappa_i P_{s_i}$ has the integral $1$. In its series the terms with $i < I$ cancel. We may differentiate the series term by term, so $\Phi$ and its derivatives are at most $C |x|^{-L}$ for $|x| \ge 4$. Thus $p(\Phi) < \infty$ and $M_\Phi f \le \sum_i |\kappa_i| \sup_t |P_t * f|$. Now @thm:hhs-maximal gives the claim.
+The polynomials $1, s, s^3, \dots, s^{2I-1}$ are linearly independent on $[1, 2]$. For $I + 1$ linearly independent functions there are $I + 1$ points at which the matrix of the values is invertible. So there are finitely many $s_i \in [1, 2]$ and numbers $\kappa_i$ with $\sum_i \kappa_i = 1$ and $\sum_i \kappa_i s_i^{2k+1} = 0$ for $0 \le k < I$. Then $\Phi = \sum_i \kappa_i P_{s_i}$ has the integral $1$. In its series the terms with $i < I$ cancel. We may differentiate the series term by term, so $\Phi$ and its derivatives are at most $C |x|^{-L}$ for $|x| \ge 4$. Thus $\lVert \Phi \rVert_{(L)} < \infty$ and $M_\Phi f \le \sum_i |\kappa_i| \sup_t |P_t * f|$. Now @thm:hhs-maximal gives the claim.
 
 For $f \notin L^2$ the paper [@feffermanstein1972] has the proof.
 :::
@@ -165,11 +165,15 @@ We use the proof of $3 \Rightarrow 1$ in Section 8.4 with the same sets, functio
 
 *Convergence.* We have $\int |f - g_k| \le \int_{O_k} |f| + C 2^k |O_k|$. As $\mathcal{G} f \le C Mf$, @eq:hmx-cut-bound gives $2^k |O_k| \le C \int_{\{|f| > c 2^k\}} |f|$, which tends to $0$ for $k \to \infty$. Also $|O_k| \to 0$. So $g_k \to f$ in $L^1$ for $k \to \infty$, and $g_k \to 0$ uniformly for $k \to -\infty$. For fixed $k$ the series $\sum_j A_{k,j}$ converges in $L^1$ to $g_{k+1} - g_k$. Hence $f = \sum_k \sum_j A_{k,j}$ in the sense of distributions.
 
+*One series.* For $\psi \in C_c^\infty$ the double series of the numbers $\int A_{k,j} \psi$ converges absolutely, so the order of the pieces does not matter. Indeed, $\int A_{k,j} = 0$ gives
+$$ \Big| \int A_{k,j} \, \psi \, dx \Big| \le C \, 2^k |Q_{k,j}| \, \min \big( \lVert \psi \rVert_\infty , \; \ell(Q_{k,j}) \, \lVert \nabla \psi \rVert_\infty \big) . $$
+For $k \ge 0$ we use $2^k |O_k| \le C \lVert f \rVert_1$ and $\ell(Q_{k,j}) \le |O_k|^{1/n} \le 2^{-kp/n} \lVert \mathcal{G} f \rVert_p^{p/n}$. For $k < 0$ and $p < 1$ we use $2^k |O_k| \le 2^{k(1 - p)} \lVert \mathcal{G} f \rVert_p^p$. For $p = 1$ the sum of all $2^k |O_k|$ is at most $2 \lVert \mathcal{G} f \rVert_1$.
+
 *Coefficients.* Let $Q = 12 Q_{k,j}$ and $c = C 2^k |Q|^{1/p}$. Then $A_{k,j} = c \, a$ with $|a| \le |Q|^{-1/p}$, $\int a = 0$ and $a = 0$ outside $Q$. The sum is
 $$ \sum |c|^p = C \sum_{k \in \mathbb{Z}} 2^{kp} \sum_j |Q_{k,j}| = C \sum_{k \in \mathbb{Z}} 2^{kp} |O_k| \le C \, \lVert \mathcal{G} f \rVert_p^p . $$
 In the last step the sum of $2^{kp}$ over all $k$ with $2^k < \mathcal{G} f(x)$ is at most $C \, \mathcal{G} f(x)^p$.
 
-*The converse.* Let $a$ be such a function on $Q$ with the center $z$. As in @eq:hhs-atom-grand, $\mathcal{G} a \le C |Q|^{-1/p}$, and $\mathcal{G} a(x) \le C |Q|^{1 - 1/p} \, \ell(Q) \, |x - z|^{-n-1}$ outside $Q^*$. The integral of the $p$-th power over $\mathbb{R}^n \setminus Q^*$ is finite and has a bound that does not depend on $Q$ exactly for $p(n + 1) > n$. So $p > \frac{n}{n+1}$ is enough. It is also necessary. Let $\int y_1 a(y) \, dy = m \ne 0$, and let $\varphi \in C_c^\infty$ be $c y_1$ for $|y| \le 2$ with $p(\varphi) \le 1$. For large $|x|$ and $t = |x|$ we get $a * \varphi_t(x) = - c m \, t^{-n-1}$. So $\mathcal{G} a \ge c |m| \, |x|^{-n-1}$, and this is not in $L^p$ at infinity for $p \le \frac{n}{n+1}$. For these $p$ the atoms of Section 8.8 need more moments, and [@latter1978] proves the decomposition for them.
+*The converse.* Let $a$ be such a function on $Q$ with the center $z$. As in @eq:hhs-atom-grand, $\mathcal{G} a \le C |Q|^{-1/p}$, and $\mathcal{G} a(x) \le C |Q|^{1 - 1/p} \, \ell(Q) \, |x - z|^{-n-1}$ outside $Q^*$. The integral of the $p$-th power over $\mathbb{R}^n \setminus Q^*$ is finite and has a bound that does not depend on $Q$ exactly for $p(n + 1) > n$. So $p > \frac{n}{n+1}$ is enough. It is also necessary. Let $\int y_1 a(y) \, dy = m \ne 0$, and let $\varphi \in C_c^\infty$ be $c y_1$ for $|y| \le 2$ with $\lVert \varphi \rVert_{(L)} \le 1$. For large $|x|$ and $t = |x|$ we get $a * \varphi_t(x) = - c m \, t^{-n-1}$. So $\mathcal{G} a \ge c |m| \, |x|^{-n-1}$, and this is not in $L^p$ at infinity for $p \le \frac{n}{n+1}$. For these $p$ the atoms of Section 8.8 need more moments, and [@latter1978] proves the decomposition for them.
 :::
 
 ::: solution exr:hhs-compute
@@ -218,7 +222,7 @@ theorem sum_atoms {α ι : Type*} [MeasurableSpace α] {μ : Measure α}
           mul_le_of_le_one_right (norm_nonneg _) (h1 j hj)
 ```
 
-One cannot leave out the word integrable. Let $a_1$ be a function on $\mathbb{R}$ that is not integrable, and $a_2 = 1_{[0, 1]} - a_1$. Then $a_2$ is not integrable. In Mathlib the integrals of $a_1$, $a_2$, $|a_1|$ and $|a_2|$ are $0$, but $a_1 + a_2$ has the integral $1$.
+One cannot leave out the word integrable. Let $a_1 = 1$ on $\mathbb{R}$ and $a_2 = 1_{[0, 1]} - 1$. Neither function is integrable. In Mathlib the integrals of $a_1$, $a_2$, $|a_1|$ and $|a_2|$ are $0$, but $a_1 + a_2 = 1_{[0, 1]}$ has the integral $1$.
 
 The code was checked with Lean 4.36.0 and Mathlib.
 :::

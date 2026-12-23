@@ -17,7 +17,7 @@ If $f \in H^1$ and $fb \in L^1$, then $\ell_b(f) = \int fb \, dx$.
 2. Each bounded linear functional $\ell$ on $H^1(\mathbb{R}^n)$ is $\ell_b$ for some $b \in \mathrm{BMO}$. The function $b$ is unique up to a constant, and $\lVert b \rVert_{\mathrm{BMO}} \le 12 \cdot 2^n \lVert \ell \rVert$.
 :::
 
-This is the **duality of $H^1$ and BMO**. The functional of the constant $b = 1$ is $0$, because $\int f = 0$ for $f \in H^1$. This fits: a constant is the zero element of BMO.
+This is the **duality of $H^1$ and BMO**. The functional of the constant $b = 1$ is $0$, because $\int f = 0$ for $f \in H^1$.
 
 Can the right side of @eq:hhs-pairing depend on the decomposition? For bounded $b$ it does not, because then it is $\int fb$. So we cut $b$ to a bounded function, and we need a bound that does not depend on the height of the cut.
 
@@ -35,12 +35,10 @@ Now let $f \in H^1$ with $fb \in L^1$. By @eq:hhs-bounded-pairing the functional
 $$ |\ell(f)| \le \lVert \ell \rVert \, \lVert f \rVert_{H^1} \le 12 \cdot 2^n \, |Q|^{1/2} \, \lVert \ell \rVert \, \lVert f \rVert_2 \qquad (f \in X_Q) . $$
 Hence $\ell$ is bounded on the Hilbert space $X_Q$. By @thm:hilb-riesz-frechet there is exactly one $\beta_Q \in X_Q$ with $\ell(f) = \int f \beta_Q$ for $f \in X_Q$, and $\lVert \beta_Q \rVert_2 \le 12 \cdot 2^n |Q|^{1/2} \lVert \ell \rVert$.
 
-*Part 2, one function.* Let $Q \subseteq R$ be cubes. Let $m$ be the mean of $\beta_R$ over $Q$. Then $(\beta_R - m) 1_Q$ is in $X_Q$, and for $f \in X_Q$ we have $\int f (\beta_R - m) = \int f \beta_R = \ell(f)$. By uniqueness $\beta_R - m = \beta_Q$ on $Q$. So $\beta_R$ and $\beta_Q$ differ by a constant on $Q$. As in the proof of @thm:hbm-singular we take the cubes $Q_N = [-N, N]^n$ and constants $m_N$ such that $\beta_{Q_N} - m_N = \beta_{Q_1}$ on $Q_1$. The functions $\beta_{Q_N} - m_N$ agree where they are defined, and they give one function $b \in L^2_{\mathrm{loc}}(\mathbb{R}^n)$. Each cube $Q$ lies in some $Q_N$, so $b - \beta_Q$ is constant on $Q$. As $\beta_Q$ has the mean $0$, this gives $b - b_Q = \beta_Q$ on $Q$. The mean of $|b - b_Q|$ over $Q$ is at most $|Q|^{-1/2} \lVert \beta_Q \rVert_2 \le 12 \cdot 2^n \lVert \ell \rVert$. So $b \in \mathrm{BMO}$. An atom $a$ on $Q$ is in $X_Q$, and $\ell(a) = \int a \beta_Q = \int ab$. The functionals $\ell$ and $\ell_b$ agree on atoms, so they are equal by part 1. If $\ell_b = \ell_{b'}$, then $\int f (b - b') = 0$ for each bounded $f \in X_Q$ and each cube $Q$. So $b - b'$ is constant on each cube.
+*Part 2, one function.* Let $Q \subseteq R$ be cubes. Let $m$ be the mean of $\beta_R$ over $Q$. Then $(\beta_R - m) 1_Q$ is in $X_Q$, and for $f \in X_Q$ we have $\int f (\beta_R - m) = \int f \beta_R = \ell(f)$. By uniqueness $\beta_R - m = \beta_Q$ on $Q$. So $\beta_R$ and $\beta_Q$ differ by a constant on $Q$. As in the proof of @thm:hbm-singular we take the cubes $R_i = [-i, i]^n$ and constants $m_i$ such that $\beta_{R_i} - m_i = \beta_{R_1}$ on $R_1$. The functions $\beta_{R_i} - m_i$ agree where they are defined, and they give one function $b \in L^2_{\mathrm{loc}}(\mathbb{R}^n)$. Each cube $Q$ lies in some $R_i$, so $b - \beta_Q$ is constant on $Q$. As $\beta_Q$ has the mean $0$, this gives $b - b_Q = \beta_Q$ on $Q$. The mean of $|b - b_Q|$ over $Q$ is at most $|Q|^{-1/2} \lVert \beta_Q \rVert_2 \le 12 \cdot 2^n \lVert \ell \rVert$. So $b \in \mathrm{BMO}$. An atom $a$ on $Q$ is in $X_Q$, and $\ell(a) = \int a \beta_Q = \int ab$. The functionals $\ell$ and $\ell_b$ agree on atoms, so they are equal by part 1. If $\ell_b = \ell_{b'}$, then $\int f (b - b') = 0$ for each bounded $f \in X_Q$ and each cube $Q$. So $b - b'$ is constant on each cube.
 :::
 
-The theorem gives lower bounds of norms in $H^1$. For $f_N = 1_{[0, 1]} - 1_{[N, N+1]}$ and $b = \log |x|$ we have $\int_0^1 \log x \, dx = -1$ and $\int_N^{N+1} \log x \, dx \ge \log N$. So $|\ell_b(f_N)| \ge 1 + \log N$. Together with @ex:hhs-telescoping, $\lVert f_N \rVert_{H^1}$ is between two multiples of $1 + \log N$ for $N = 2^m - 1$, $m \ge 1$.
-
-The space $H^1$ is not reflexive (@exr:hhs-not-reflexive).
+The theorem gives lower bounds of norms in $H^1$. For $f_N = 1_{[0, 1]} - 1_{[N, N+1]}$ and $b = \log |x|$ we have $\int_0^1 \log x \, dx = -1$ and $\int_N^{N+1} \log x \, dx \ge \log N$. So $|\ell_b(f_N)| \ge 1 + \log N$. Together with @ex:hhs-telescoping, $\lVert f_N \rVert_{H^1}$ is between two multiples of $1 + \log N$ for $N = 2^m - 1$, $m \ge 1$. The space $H^1$ is not reflexive (@exr:hhs-not-reflexive).
 
 ::: check chk:hhs-duality
 1. Find $\ell_b(f)$ for $b = \operatorname{sgn}$ and $f = 1_{[0, 1]} - 1_{[-3, -2]}$.

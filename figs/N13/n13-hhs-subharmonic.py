@@ -1,6 +1,6 @@
 """N13, Chapter 8, fig:hhs-subharmonic. |G| and |G|^(1/2) for G(z) = z(z + 2) on two circles of the radius 0.4.
 
-The centers are the zero a = 0 and a = 0.3. The program checks that the value at a is at most the mean over the circle, for both
+The centers are the zero z0 = 0 and z0 = 0.3. The program checks that the value at z0 is at most the mean over the circle, for both
 functions and both centers.
 """
 
@@ -38,8 +38,8 @@ def subharmonic(left, right):
             c.path([(2 * math.pi * k / N, vals[k]) for k in range(0, N + 1, 5)], color=color, width=1.2)
             c.path([(0, mean), (2 * math.pi, mean)], color=color, width=0.8, dash="dashed")
             c.point((0, at), color=color, r=1.9)
-        c.caption = "$a = 0$" if a == 0 else "$a = 0.3$"
+        c.caption = "$z_0 = 0$" if a == 0 else "$z_0 = 0.3$"
     right.label((1.0, DATA[0.3][0][115]), "|G|", pos="above right", size="scriptsize", gap=2)
-    right.label((math.pi, DATA[0.3][1][360]), "|G|^{1/2}", pos="above", size="scriptsize", gap=3)
+    right.label((math.pi, DATA[0.3][1][360]), "|G|^{1/2}", pos="above", size="scriptsize", gap=7)
     left.label((2.0, DATA[0][0][229]), "|G|", pos="below", size="scriptsize", gap=4)
     left.label((2.0, DATA[0][1][229]), "|G|^{1/2}", pos="above", size="scriptsize", gap=4)

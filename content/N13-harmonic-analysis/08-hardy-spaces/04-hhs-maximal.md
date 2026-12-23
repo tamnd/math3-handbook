@@ -5,17 +5,17 @@ title: The maximal function decides
 How can we see that $f \in L^1(\mathbb{R}^n)$ is in $H^1$ if no atoms are given? @lem:hhs-dyadic uses the means $|f_R|$, in which $f$ can cancel. For all of $\mathbb{R}^n$ we take means with smooth weights at all scales.
 
 Let $L = 3n + 2$. For $\varphi \in C^\infty(\mathbb{R}^n)$ let
-$$ p(\varphi) = \max_{|\gamma| \le L} \sup_x \, (1 + |x|)^L \, |\partial^\gamma \varphi(x)| . $$ {#eq:hhs-weight-size}
+$$ \lVert \varphi \rVert_{(L)} = \max_{|\gamma| \le L} \sup_x \, (1 + |x|)^L \, |\partial^\gamma \varphi(x)| . $$ {#eq:hhs-weight-size}
 This number is finite for each Schwartz function.
 
 ::: definition def:hhs-grand (Grand maximal function) {lean="none: Mathlib has no maximal functions over families of kernels"}
 For $f \in L^1(\mathbb{R}^n)$ the **grand maximal function** is
-$$ \mathcal{G} f(x) = \sup \{ |f * \varphi_t(x)| : t > 0, \; \varphi \in C^\infty(\mathbb{R}^n), \; p(\varphi) \le 1 \} . $$ {#eq:hhs-grand}
-For one function $\Phi \in C^\infty(\mathbb{R}^n)$ with $p(\Phi) < \infty$ and $\int \Phi \, dx = 1$ let $M_\Phi f(x) = \sup_{t > 0} |f * \Phi_t(x)|$.
+$$ \mathcal{G} f(x) = \sup \{ |f * \varphi_t(x)| : t > 0, \; \varphi \in C^\infty(\mathbb{R}^n), \; \lVert \varphi \rVert_{(L)} \le 1 \} . $$ {#eq:hhs-grand}
+For one function $\Phi \in C^\infty(\mathbb{R}^n)$ with $\lVert \Phi \rVert_{(L)} < \infty$ and $\int \Phi \, dx = 1$ let $M_\Phi f(x) = \sup_{t > 0} |f * \Phi_t(x)|$.
 :::
 
 Each $f * \varphi_t$ is continuous, because $f \in L^1$ and $\varphi_t$ is bounded and uniformly continuous. So $\{\mathcal{G} f > \alpha\}$ is a union of open sets, and $\mathcal{G} f$ is a Borel function. The same holds for $M_\Phi f$. By @thm:hmx-majorant both are at most $C Mf$. Since $f * \Phi_t \to f$ in $L^1$ for $t \to 0$, some sequence converges almost everywhere, and
-$$ |f| \le M_\Phi f \le p(\Phi) \, \mathcal{G} f \qquad \text{almost everywhere.} $$ {#eq:hhs-below}
+$$ |f| \le M_\Phi f \le \lVert \Phi \rVert_{(L)} \, \mathcal{G} f \qquad \text{almost everywhere.} $$ {#eq:hhs-below}
 
 ::: theorem thm:hhs-maximal (Maximal functions and $H^1$) {lean="none: new; Mathlib has no Hardy spaces of functions on the space"}
 Let $f \in L^1(\mathbb{R}^n)$, and let $\Phi$ be as in @def:hhs-grand. These are equivalent.
@@ -30,7 +30,7 @@ The numbers $\lVert f \rVert_{H^1}$, $\lVert M_\Phi f \rVert_1$ and $\lVert \mat
 So one kernel $\Phi$ is enough, and all $\Phi$ give the same space. We prove $1 \Rightarrow 3$, $2 \Rightarrow 3$ and $3 \Rightarrow 1$, and $3 \Rightarrow 2$ is @eq:hhs-below. In this section $C$ depends only on $n$ and $\Phi$.
 
 ::: proof
-*$1 \Rightarrow 3$.* Let $a$ be an atom on $Q$ with the center $z$, and let $p(\varphi) \le 1$. As $\lVert \varphi \rVert_1 \le C$, we have $|a * \varphi_t| \le \frac{C}{|Q|}$. Let $x \notin Q^*$. Each point $w$ on a segment from $x - z$ to $x - y$ with $y \in Q$ has $|w| \ge \frac12 |x - z|$, and $|\nabla \varphi_t(w)| \le C t^{-n-1} (1 + |w| / t)^{-n-1} \le C |w|^{-n-1}$. Since $\int a = 0$,
+*$1 \Rightarrow 3$.* Let $a$ be an atom on $Q$ with the center $z$, and let $\lVert \varphi \rVert_{(L)} \le 1$. As $\lVert \varphi \rVert_1 \le C$, we have $|a * \varphi_t| \le \frac{C}{|Q|}$. Let $x \notin Q^*$. Each point $w$ on a segment from $x - z$ to $x - y$ with $y \in Q$ has $|w| \ge \frac12 |x - z|$, and $|\nabla \varphi_t(w)| \le C t^{-n-1} (1 + |w| / t)^{-n-1} \le C |w|^{-n-1}$. Since $\int a = 0$,
 $$ |a * \varphi_t(x)| = \Big| \int_Q a(y) \big( \varphi_t(x - y) - \varphi_t(x - z) \big) \, dy \Big| \le C \, \frac{\ell(Q)}{|x - z|^{n+1}} . $$ {#eq:hhs-atom-grand}
 We integrate the first bound over $Q^*$ and the second outside, and get $\lVert \mathcal{G} a \rVert_1 \le C$. If $f = \sum_j c_j a_j$ in $L^1$, then $f * \varphi_t = \sum_j c_j \, a_j * \varphi_t$ at each point. So $\mathcal{G} f \le \sum_j |c_j| \, \mathcal{G} a_j$ and $\lVert \mathcal{G} f \rVert_1 \le C \sum_j |c_j|$.
 :::
@@ -49,15 +49,15 @@ The idea: we write each $\varphi$ as a sum of convolutions with $\Phi$ at small 
 ::: proof
 Let $N = 2n + 1$.
 
-*Step 1: a decomposition of $\varphi$.* Let $p(\varphi) < \infty$. We show that there are functions $\eta^k$ with
-$$ \varphi = \sum_{k=0}^\infty \eta^k * \Phi_{2^{-k}} , \qquad |\eta^k(x)| \le C \, p(\varphi) \, 2^{-kN} (1 + |x|)^{-N} , $$ {#eq:hhs-kernel-sum}
+*Step 1: a decomposition of $\varphi$.* Let $\lVert \varphi \rVert_{(L)} < \infty$. We show that there are functions $\eta^k$ with
+$$ \varphi = \sum_{k=0}^\infty \eta^k * \Phi_{2^{-k}} , \qquad |\eta^k(x)| \le C \, \lVert \varphi \rVert_{(L)} \, 2^{-kN} (1 + |x|)^{-N} , $$ {#eq:hhs-kernel-sum}
 where the series converges uniformly. As $(1 + |x|)^N |\Phi|$ is integrable, $\hat\Phi$ has bounded continuous derivatives up to the order $N$. Also $\hat\Phi(0) = 1$, so $|\hat\Phi| \ge \frac12$ on some ball $|\xi| \le \rho$. Let $\psi_0 \in C_c^\infty$ be $1$ for $|\xi| \le \frac\rho2$ and $0$ for $|\xi| \ge \rho$, and let $\psi_k(\xi) = \psi_0(2^{-k} \xi) - \psi_0(2^{1-k} \xi)$ for $k \ge 1$. Then $\sum_k \psi_k = 1$. Define $\eta^k$ by $\widehat{\eta^k}(\xi) = \psi_k(\xi) \, \hat\varphi(\xi) / \hat\Phi(2^{-k} \xi)$.
 
-On the support of $\psi_k$ the denominator is at least $\frac12$, and $\psi_k$ and $\hat\Phi(2^{-k} \xi)$ have derivatives that are bounded uniformly in $k$. For $|\gamma| \le N$ and $|\beta| \le L$ the function $\partial^\beta (x^\gamma \varphi)$ is at most $C p(\varphi) (1 + |x|)^{N - L}$. This is integrable, because $L - N = n + 1$. So $|\partial^\gamma \hat\varphi(\xi)| \le C p(\varphi) (1 + |\xi|)^{-L}$. For $k \ge 1$ we have $|\xi| \ge \frac14 \rho \, 2^k$ on the support of $\psi_k$, and the measure of the support is at most $C 2^{kn}$. Hence $\int |\partial^\gamma \widehat{\eta^k}| \, d\xi \le C p(\varphi) 2^{-k(L-n)} \le C p(\varphi) 2^{-kN}$ for all $|\gamma| \le N$. By Fourier inversion this bounds $|x^\gamma \eta^k(x)|$, and we have the bound in @eq:hhs-kernel-sum. So the series converges uniformly and in $L^1$. Its sum has the transform $\sum_k \psi_k \hat\varphi = \hat\varphi$, so it is $\varphi$.
+On the support of $\psi_k$ the denominator is at least $\frac12$, and $\psi_k$ and $\hat\Phi(2^{-k} \xi)$ have derivatives that are bounded uniformly in $k$. For $|\gamma| \le N$ and $|\beta| \le L$ the function $\partial^\beta (x^\gamma \varphi)$ is at most $C \lVert \varphi \rVert_{(L)} (1 + |x|)^{N - L}$. This is integrable, because $L - N = n + 1$. So $|\partial^\gamma \hat\varphi(\xi)| \le C \lVert \varphi \rVert_{(L)} (1 + |\xi|)^{-L}$. For $k \ge 1$ we have $|\xi| \ge \frac14 \rho \, 2^k$ on the support of $\psi_k$, and the measure of the support is at most $C 2^{kn}$. Hence $\int |\partial^\gamma \widehat{\eta^k}| \, d\xi \le C \lVert \varphi \rVert_{(L)} 2^{-k(L-n)} \le C \lVert \varphi \rVert_{(L)} 2^{-kN}$ for all $|\gamma| \le N$. By Fourier inversion this bounds $|x^\gamma \eta^k(x)|$, and we have the bound in @eq:hhs-kernel-sum. So the series converges uniformly and in $L^1$. Its sum has the transform $\sum_k \psi_k \hat\varphi = \hat\varphi$, so it is $\varphi$.
 
 *Step 2: a finite quantity.* For fixed $x$ and $t > 0$ let
 $$ \Lambda = \sup_{y \in \mathbb{R}^n, \, k \ge 0} |f * \Phi_{2^{-k} t}(x - y)| \, 2^{-kN} \, \Big( 1 + \frac{|y|}{t} \Big)^{-N} . $$
-As $|f * \Phi_{2^{-k} t}| \le C (2^{-k} t)^{-n} \lVert f \rVert_1$ and $N > n$, $\Lambda$ is finite. Let $h = (M_\Phi f)^{1/2}$, and write $w_k = f * \Phi_{2^{-k} t}$. We split off one half of the exponent, and get for all $y$ and $k$
+As $|f * \Phi_{2^{-k} t}| \le C (2^{-k} t)^{-n} \lVert f \rVert_1$ and $N > n$, $\Lambda$ is finite. Let $h = (M_\Phi f)^{1/2}$. As $M_\Phi f \le C Mf$, $h$ is locally integrable by @thm:ldiff-maximal-inequality and @prop:hmx-kolmogorov. We write $w_k = f * \Phi_{2^{-k} t}$. We split off one half of the exponent, and get for all $y$ and $k$
 $$ |w_k(x - y)| \, 2^{-kN} \Big( 1 + \frac{|y|}{t} \Big)^{-N} \le \Lambda^{1/2} \; h(x - y) \; 2^{-kN/2} \Big( 1 + \frac{|y|}{t} \Big)^{-N/2} . $$ {#eq:hhs-half}
 
 *Step 3: a bound of $\Lambda$ by itself.* We use @eq:hhs-kernel-sum for $\varphi = \Phi$ at the scale $2^{-j} t$ and at the point $x - y$. With the substitution $u = y + v$ in the convolution,
@@ -66,7 +66,7 @@ We multiply by $2^{-jN} (1 + |y| / t)^{-N}$. Since $(1 + |y| / t)(1 + 2^j |u - y
 $$ |w_j(x - y)| \, 2^{-jN} \Big( 1 + \frac{|y|}{t} \Big)^{-N} \le C \Lambda^{1/2} \sum_{k=0}^\infty 2^{jn - (j + k)N/2} \int t^{-n} \Big( 1 + \frac{|u|}{t} \Big)^{-N/2} h(x - u) \, du . $$
 As $\frac N2 > n$, the powers of $2$ have a sum of at most $C$, uniformly in $j$. The function $(1 + |u|)^{-N/2}$ is radial, decreasing and integrable. So by @thm:hmx-majorant the integral is at most $C \, Mh(x)$. The supremum over $y$ and $j$ gives $\Lambda \le C \Lambda^{1/2} Mh(x)$. As $\Lambda < \infty$, we can divide, and $\Lambda \le C (Mh(x))^2$.
 
-*Step 4: all kernels.* Let $p(\varphi) \le 1$. We use @eq:hhs-kernel-sum for $\varphi$ at the scale $t$ and the point $x$. In the same way, with $j = 0$ and $y = 0$, $|f * \varphi_t(x)| \le C \Lambda^{1/2} Mh(x) \le C (Mh(x))^2$.
+*Step 4: all kernels.* Let $\lVert \varphi \rVert_{(L)} \le 1$. We use @eq:hhs-kernel-sum for $\varphi$ at the scale $t$ and the point $x$. In the same way, with $j = 0$ and $y = 0$, $|f * \varphi_t(x)| \le C \Lambda^{1/2} Mh(x) \le C (Mh(x))^2$.
 :::
 
 ## Cutting a function into atoms
@@ -95,7 +95,7 @@ If $x \in \frac54 Q_j$, then $\frac{D}{12} \le d_j \le \frac D3$. So $Q_j$ lies 
 $$ \Big| \frac{\int f \eta \zeta \, dx}{\int \eta \, dx} \Big| \le C \, 2^k . $$ {#eq:hhs-means}
 To see this, choose $x_0 \notin O_k$ with a distance of at most $12 d$ from $Q_{k,j}$, where $d$ is the diameter of $Q_{k,j}$ and $\ell$ is its side. The quotient is $f * \varphi_\ell(x_0)$ with $\varphi(v) = \ell^n \, (\eta \zeta)(x_0 - \ell v) / \int \eta$. This $\varphi$ is $0$ outside a ball whose radius depends only on $n$. If $\frac54 Q_{k,j}$ and $\frac54 Q_{k-1,i}$ meet at $x$, then $O_k \subseteq O_{k-1}$ gives
 $$ 3 d \le \operatorname{dist}(x, \mathbb{R}^n \setminus O_k) \le \operatorname{dist}(x, \mathbb{R}^n \setminus O_{k-1}) \le 12 \operatorname{diam} Q_{k-1,i} . $$ {#eq:hhs-sizes}
-So $\ell \le 4 \ell(Q_{k-1,i})$, and the derivatives of $\zeta$ are at most $C \ell^{-|\gamma|}$ too. Hence $p(\varphi) \le C$, and the quotient is at most $C \mathcal{G} f(x_0) \le C 2^k$.
+So $\ell \le 4 \ell(Q_{k-1,i})$, and the derivatives of $\zeta$ are at most $C \ell^{-|\gamma|}$ too. Hence $\lVert \varphi \rVert_{(L)} \le C$, and the quotient is at most $C \mathcal{G} f(x_0) \le C 2^k$.
 
 *Good parts.* Let $c_{k,j} = \int f \eta_{k,j} / \int \eta_{k,j}$ and $b_{k,j} = (f - c_{k,j}) \eta_{k,j}$, so $\int b_{k,j} = 0$. Let
 $$ g_k = f - \sum_j b_{k,j} = f \, 1_{\mathbb{R}^n \setminus O_k} + \sum_j c_{k,j} \, \eta_{k,j} . $$ {#eq:hhs-good}
@@ -105,7 +105,7 @@ By @eq:hhs-below and @eq:hhs-means $|g_k| \le C 2^k$ almost everywhere. If $O_k$
 $$ c_{k,j,i} = \frac{\int b_{k+1,i} \, \eta_{k,j} \, dx}{\int \eta_{k+1,i} \, dx} , \qquad \sum_j c_{k,j,i} = \frac{\int b_{k+1,i} \, dx}{\int \eta_{k+1,i} \, dx} = 0 . $$
 Let
 $$ A_{k,j} = b_{k,j} - \sum_i \big( b_{k+1,i} \, \eta_{k,j} - c_{k,j,i} \, \eta_{k+1,i} \big) . $$ {#eq:hhs-pieces}
-Then $\int A_{k,j} = 0$. By $\sum_j c_{k,j,i} = 0$ the corrections cancel in the sum over $j$, and $\sum_j A_{k,j} = g_{k+1} - g_k$.
+Since $\sum_j |c_{k,j,i}| \int \eta_{k+1,i} \le \int |b_{k+1,i}|$ and $\sum_i \int |b_{k+1,i}| \, dx \le \int_{O_{k+1}} |f| \, dx + C 2^k |O_{k+1}| < \infty$, the double series over $i$ and $j$ converges absolutely in $L^1$. So $\int A_{k,j} = 0$, the corrections cancel in the sum over $j$ by $\sum_j c_{k,j,i} = 0$, and $\sum_j A_{k,j} = g_{k+1} - g_k$.
 
 *Support and size.* The number $c_{k,j,i}$ is $0$ if $\frac54 Q_{k,j}$ and $\frac54 Q_{k+1,i}$ do not meet. If they meet, @eq:hhs-sizes shows that $Q_{k+1,i}$ has at most $4$ times the side of $Q_{k,j}$. So $A_{k,j} = 0$ outside $12 Q_{k,j}$. In $A_{k,j}$ all terms with $f$ inside $O_{k+1}$ cancel:
 $$ A_{k,j} = f \, 1_{\mathbb{R}^n \setminus O_{k+1}} \, \eta_{k,j} - c_{k,j} \, \eta_{k,j} + \sum_i \big( c_{k+1,i} \, \eta_{k,j} + c_{k,j,i} \big) \, \eta_{k+1,i} . $$

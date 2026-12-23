@@ -2,11 +2,9 @@
 title: Mean zero makes a difference
 ---
 
-Let $f \in L^1(\mathbb{R})$ be $0$ outside $[-r, r]$. For $|x| > r$ we have by @lem:hht-away, which holds for $p = 1$ too by @thm:hht-kolmogorov,
+Let $f \in L^1(\mathbb{R})$ be $0$ outside $[-r, r]$. For almost every $x$ with $|x| > r$ we have by @lem:hht-away, which holds for $p = 1$ too by @thm:hht-kolmogorov,
 $$ Hf(x) = \frac1\pi \int \frac{f(y)}{x - y} \, dy = \frac{1}{\pi x} \int f \, dy + \frac{1}{\pi x} \int \frac{y f(y)}{x - y} \, dy . $$ {#eq:hhs-tail}
 For $|x| \ge 2r$ the second term is at most $\frac{2r}{\pi x^2} \lVert f \rVert_1$. So $Hf$ is integrable at infinity if and only if $\int f = 0$.
-
-Without compact support $\int f = 0$ is necessary too, as Section 8.5 shows.
 
 ## How large is the norm?
 
@@ -22,9 +20,9 @@ For $N = 10$, $100$ and $1000$ the norms are $5.0886$, $8.0193$ and $10.9510$. T
 The norm of $Hf_N$ in $L^1(\mathbb{R})$ against $\log_{10} N$ for $N = 1, 2, 4, \dots, 2^{20}$. The straight line is $\frac4\pi (\log N + 1 + \log 2)$.
 :::
 
-So an integral $0$ gives no bound on $\lVert Hf \rVert_1$. We look for a space with a norm that grows for $f_N$, but only like $\log N$. This space is $H^1(\mathbb{R})$. It does not contain all integrable functions with the integral $0$, as @ex:hhs-not-hardy shows.
+So an integral $0$ gives no bound on $\lVert Hf \rVert_1$. We look for a space whose norm grows for $f_N$ only like $\log N$. This space is $H^1(\mathbb{R})$.
 
-In complex analysis the Hardy spaces consist of analytic functions in the disc, and N29 treats them. In this chapter $H^1(\mathbb{R}^n)$ is always the Hardy space of functions on $\mathbb{R}^n$. The Sobolev space with the same letter is $W^{1,2}(\mathbb{R}^n)$ here.
+The Hardy spaces of analytic functions in the disc are a topic of N29. Here $H^1(\mathbb{R}^n)$ is a space of functions on $\mathbb{R}^n$, and the Sobolev space with the same letter is $W^{1,2}(\mathbb{R}^n)$.
 
 ::: check chk:hhs-opening
 1. For which $c$ is the transform of $1_{[0, 1]} - c \, 1_{[0, 4]}$ integrable?

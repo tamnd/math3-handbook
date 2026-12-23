@@ -12,10 +12,10 @@ $$ \lVert E \cdot B \rVert_{H^1} \le C \, \lVert E \rVert_p \, \lVert B \rVert_{
 with $C$ that depends only on $n$ and $p$.
 :::
 
-This is the **div-curl theorem in $H^1$** [@coifmanlions1993]. By @thm:hhs-maximal we must bound the means of $E \cdot B$ with smooth weights. We integrate by parts: the derivative moves from $v$ to the weight, and we may subtract a constant from $v$. The next inequality then gives back a mean of $|\nabla v|$, with a smaller exponent than Hölder's inequality needs. So we can use the maximal theorem.
+This is the **div-curl theorem in $H^1$** [@coifmanlions1993]. By @thm:hhs-maximal we must bound the means of $E \cdot B$ with smooth weights. We integrate by parts. The next inequality then gives back a mean of $|\nabla v|$ with a smaller exponent than Hölder's inequality needs, so we can use the maximal theorem.
 
 ::: lemma lem:hhs-poincare (Sobolev-Poincaré inequality on a ball) {lean="none: Mathlib has Sobolev inequalities for functions with compact support, but no version with a mean over a ball"}
-Let $1 < r < n$ and $\frac1q = \frac1r - \frac1n$. There is $C$ that depends only on $n$ and $r$ such that for each ball $D$ of radius $t$ and each function $v \in C^1$ on a neighborhood of $\overline D$
+Let $1 < r < n$ and $\frac1q = \frac1r - \frac1n$. There is $C$ that depends only on $n$ and $r$ with the following property. Let $D$ be a ball of radius $t$, let $v \in C^1$ on a neighborhood of $\overline D$, and let $v_D$ be the mean of $v$ over $D$. Then
 $$ \Big( \frac{1}{|D|} \int_D |v - v_D|^q \, dx \Big)^{1/q} \le C \, t \, \Big( \frac{1}{|D|} \int_D |\nabla v|^r \, dx \Big)^{1/r} . $$ {#eq:hhs-poincare}
 :::
 

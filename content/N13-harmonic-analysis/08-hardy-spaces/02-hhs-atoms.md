@@ -63,7 +63,7 @@ For each height $2^k$ we replace $f$ by its mean on the cubes where a mean of $f
 ::: proof
 Let $k \in \mathbb{Z}$. We choose the maximal cubes $R \in \mathcal{D}(Q)$ with this property: $|f_R| > 2^k$, or $|f_{R'}| > 2^k$ for a child $R'$ of $R$. Let $O_k$ be their union. If $R \ne Q$ is chosen, the parent of $R$ does not have the property, so $|f_R| \le 2^k$. For $R = Q$ this holds because $f_Q = 0$. Hence a chosen cube has a child on which $M_Q f > 2^k$, and
 $$ |O_k| \le 2^n \, |\{ M_Q f > 2^k \}| . $$ {#eq:hhs-open-sets}
-Let $g_k = f_R$ on each chosen $R$, and $g_k = f$ outside $O_k$. At $x \in Q \setminus O_k$ all cubes $R \ni x$ have $|f_R| \le 2^k$. So $|g_k| \le 2^k$ almost everywhere, by @thm:ldiff-lebesgue-differentiation.
+Let $g_k = f_R$ on each chosen $R$, and $g_k = f$ outside $O_k$. At $x \in Q \setminus O_k$ all cubes $R \ni x$ have $|f_R| \le 2^k$. So $|g_k| \le 2^k$ almost everywhere, by @prop:ldiff-nicely.
 
 *The atoms.* The property for $k + 1$ implies the one for $k$. So each cube chosen for $k + 1$ lies in a cube $R$ chosen for $k$. Outside $O_k$ we have $g_{k+1} = f = g_k$. On $R$ both $g_{k+1}$ and $g_k$ have the integral $\int_R f$, because we replaced $f$ by means over cubes inside $R$. So $(g_{k+1} - g_k) 1_R$ has the integral $0$ and the bound $3 \cdot 2^k$, and it is $3 \cdot 2^k |R|$ times an atom on $R$.
 

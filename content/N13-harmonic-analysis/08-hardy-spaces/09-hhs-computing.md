@@ -26,11 +26,11 @@ for _, z := range f.Zeros(cells) {
 return sum + math.Abs(before)
 ```
 
-The first and the last term are the exact integrals over the two tails. The result is wrong if two sign changes lie between neighboring points, so we compare the results for $K$ and $2K$. For $f_N$ the program gives the numbers of Section 8.1, and $19.7462$ for $N = 10^6$. For $N \ge 100$ it differs from $\frac4\pi (\log N + 1 + \log 2)$ by less than $10^{-4}$.
+The first and the last term are the exact integrals over the two tails. The result is wrong if two sign changes lie between neighboring points, so we compare the results for $K$ and $2K$. For $f_N$ the program gives the numbers of Section 8.1, and for $N \ge 100$ it is within $10^{-4}$ of $\frac4\pi (\log N + 1 + \log 2)$.
 
 ## Atoms of a table
 
-The proof of @lem:hhs-dyadic is an algorithm. For a table all sums are finite.
+For a table the proof of @lem:hhs-dyadic is a finite algorithm.
 
 ::: algorithm alg:hhs-atoms (Dyadic atoms of a table)
 Input: the values of $f$ on $2^m$ equal cells of $Q = [0, 1)$, with the mean $0$.
@@ -41,7 +41,7 @@ Input: the values of $f$ on $2^m$ equal cells of $Q = [0, 1)$, with the mean $0$
 4. Stop when $g_k = 0$.
 :::
 
-The algorithm stops as soon as $2^k$ is smaller than all $|f_R| \ne 0$. For $300$ random tables the sum of the coefficients is at most $3.2$ times $\int_Q M_Q f \, dx$.
+The algorithm stops at the latest when $2^k$ is smaller than all $|f_R| \ne 0$. In the tests with random tables the sum of the coefficients is less than $4$ times $\int_Q M_Q f \, dx$. The bound of @lem:hhs-dyadic is $12$.
 
 ::: example ex:hhs-table (One high cell)
 Let $f = 2^m - 1$ on the first of $2^m$ cells and $f = -1$ on the others. Then $\lVert f \rVert_1 = 2 - 2^{1-m} < 2$ for all $m$. The program finds $m$ atoms, each with the coefficient $1$, on the intervals $[0, 2^{-i})$ with $0 \le i < m$. This is the sum @eq:hhs-telescoping on another scale.

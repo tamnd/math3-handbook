@@ -10,7 +10,7 @@ The block $1_{[0, 1]}$ is not one of them, because its transform decays only lik
 Left: the transforms of $f = 1_{[0, 1]}$ and of $f_3 = 1_{[0, 1]} - 1_{[3, 4]}$. Right: their absolute values for $x > 10$ on logarithmic scales, with the lines $\frac{1}{\pi x}$ and $\frac{3}{\pi x^2}$. The integral of $f$ is $1$, and the integral of $f_3$ is $0$.
 :::
 
-An integral $0$ is necessary, but it is not sufficient. The right space is the Hardy space $H^1$. It consists of sums of simple pieces: each piece lives on a cube, has the integral $0$, and is not larger than its cube allows. A maximal function decides if a function is in $H^1$, and on the line the Hilbert transform decides it too. The dual space of $H^1$ is BMO.
+An integral $0$ is necessary, but it is not sufficient. The right space is the Hardy space $H^1$. It consists of sums of simple pieces: each piece lives on a cube, has the integral $0$, and is not larger than its cube allows.
 
 ## Goals
 
