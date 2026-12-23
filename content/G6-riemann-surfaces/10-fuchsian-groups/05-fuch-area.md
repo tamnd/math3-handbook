@@ -14,7 +14,7 @@ A *fundamental polygon* of $\Gamma$ is a geodesic polygon $P$, perhaps with vert
 
 Add to $P$ its vertices at infinity and glue the sides. The result is a closed surface by @prop:cw-word-surface. Each $g_s$ reverses the direction in which we go round $P$, so in the word of $P$ each letter occurs once with each exponent. So by @thm:cw-classification the surface is $S^2$ or some $M_g$, and it has a genus $g$. Let $v \in H$ be a vertex of $P$ with the cycle $v_1, \dots, v_n$, and let $m = |\Gamma_v|$. If we go round $v$ across the sides as in Section 10.4, we meet only polygons $hP$ with $h v_k = v$ for some $k$. They fill a disc round $v$ once, so no other $hP$ contains $v$. For each $k$ there are $m$ such $h$. So the angle sum of the cycle is $\frac{2 \pi}{m}$.
 
-::: definition def:fuch-signature (Signature)
+::: definition def:fuch-signature (Signature) {lean="none: the definition uses the genus of the quotient surface, which Mathlib does not have"}
 Let $\Gamma$ have a fundamental polygon $P$. The **signature of the Fuchsian group** $\Gamma$ is $(g; m_1, \dots, m_r; s)$, where $g$ is the genus of the closed surface above. The $m_i$ are the numbers $|\Gamma_v| \geq 2$ for the vertex cycles in $H$, and $s$ is the number of cycles of vertices at infinity. If $s = 0$, we write $(g; m_1, \dots, m_r)$.
 :::
 
@@ -22,7 +22,7 @@ The $m_i$ are the orders of the elliptic points in $H/\Gamma$. If $P$ is compact
 
 ## The area
 
-::: theorem thm:fuch-area (The area of a Fuchsian group)
+::: theorem thm:fuch-area (The area of a Fuchsian group) {lean="none: Mathlib has no hyperbolic area of a fundamental domain"}
 Let $\Gamma$ be a Fuchsian group.
 1. Two fundamental domains of $\Gamma$ whose boundaries have area $0$ have the same area. For a subgroup of finite index $n$ in $\Gamma$ this area is $n$ times as large.
 2. If $\Gamma$ has a fundamental polygon and the signature $(g; m_1, \dots, m_r; s)$, this area is
@@ -40,7 +40,7 @@ and $k - 1 - V = 2g - 2 + s$.
 
 This proves the formula that Section 9.7 announced. For the modular group, $F$ has the angles $0$, $\frac{\pi}{3}$, $\frac{\pi}{3}$ and $\pi$ at $i$. Its area is $2 \pi - \frac{5 \pi}{3} = \frac{\pi}{3}$. The cycles are $\{ \infty \}$, $\{ i \}$ and $\{ \rho, \rho + 1 \}$, so $k = 2$, $g = 0$, and the signature is $(0; 2, 3; 1)$. A Fuchsian group need not have a fundamental polygon, for instance the trivial group. Siegel proved that a Dirichlet domain of finite area has finitely many sides [@siegel1945]. We do not use this.
 
-::: proposition prop:fuch-least-area (The least area)
+::: proposition prop:fuch-least-area (The least area) {lean="none: the proof uses the area formula for a Fuchsian group, which needs hyperbolic area that Mathlib does not have"}
 Let $\Gamma$ have a fundamental polygon of area $A$. Then $A \geq \frac{\pi}{21}$, with equality exactly for the signature $(0; 2, 3, 7)$, and $\Delta(2, 3, 7)$ has this signature. If $s \geq 1$, then $A \geq \frac{\pi}{3}$, with equality exactly for the signature $(0; 2, 3; 1)$ of the modular group.
 :::
 
@@ -54,7 +54,7 @@ Let $s \geq 1$. If $g \geq 1$ or $s \geq 3$, then $\frac{A}{2 \pi} \geq 1$. If $
 
 Section 2.7 proved that a finite group of automorphisms of a compact Riemann surface of genus $g \geq 2$ has at most $84(g - 1)$ elements. Now we show that the whole group of automorphisms is always finite, so the bound applies to it.
 
-::: proposition prop:fuch-hurwitz-area (Automorphisms of a compact hyperbolic surface)
+::: proposition prop:fuch-hurwitz-area (Automorphisms of a compact hyperbolic surface) {lean="none: the proof uses the Hurwitz bound and the area of a Fuchsian group, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g \geq 2$. Then $\operatorname{Aut}(X)$ is finite, with at most $84(g - 1)$ elements.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Cauchy"
 source: content/N9-partial-differential-equations/05-heat-equation/02-pht-cauchy.md
-source_hash: "cfab5df7"
+source_hash: "7cf0b50b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Tích phân có nghĩa với $g$ bị chặn, và cả với dữ kiện tăng, 
 $$ |g(x)| \le A e^{a|x|^2} \qquad (x \in \mathbb{R}^n) . $$ {#eq:pht-growth}
 Nhân chứa $e^{-|y|^2/(4t)}$, nên ta cần $\frac{1}{4t} > a$. Đặt $T_a = \frac{1}{4a}$ khi $a > 0$ và $T_a = \infty$ khi $a = 0$.
 
-::: lemma lem:pht-gaussian-data (Dữ kiện Gauss)
+::: lemma lem:pht-gaussian-data (Dữ kiện Gauss) {lean="none: Mathlib has the Gaussian integrals, but the completion of the square for the heat kernel against e^(c|y|^2) in R^n is a long computation not done here"}
 Cho $c \in \mathbb{R}$ và $t > 0$ với $4ct < 1$. Khi đó
 $$ \int_{\mathbb{R}^n} K_t(x - y) \, e^{c|y|^2} \, dy = (1 - 4ct)^{-n/2} \exp\Big( \frac{c|x|^2}{1 - 4ct} \Big) . $$ {#eq:pht-gaussian-data}
 :::
@@ -27,7 +27,7 @@ $$ -\frac{|x - y|^2}{4t} + c|y|^2 = -\frac{q}{4t} \Big| y - \frac xq \Big|^2 + \
 Tích phân của $(4\pi t)^{-n/2} e^{-q|y - x/q|^2/(4t)}$ theo $y$ bằng $q^{-n/2}$, vì $K_{t/q}$ có tích phân bằng $1$.
 :::
 
-::: theorem thm:pht-cauchy (Nghiệm của bài toán Cauchy)
+::: theorem thm:pht-cauchy (Nghiệm của bài toán Cauchy) {lean="none: Mathlib has no differentiation under the integral for the convolution with the heat kernel and no boundary limits of it"}
 Cho $g$ là một hàm đo được trên $\mathbb{R}^n$ với $|g(x)| \le A e^{a|x|^2}$ với mọi $x$, và cho $u$ xác định bởi @eq:pht-solution với $0 < t < T_a$. Một hàm $g$ bị chặn ứng với trường hợp $a = 0$, khi đó $T_a = \infty$.
 
 1. Hàm $u$ có các đạo hàm riêng liên tục mọi cấp trên $\mathbb{R}^n \times (0, T_a)$. Mỗi đạo hàm đó là tích phân của cùng đạo hàm ấy của $K_t(x - y)$ với $g(y) \, dy$, và $u_t = \Delta u$.
@@ -95,7 +95,7 @@ Lớp nóng @eq:pht-layer tại $t = 0.1$, $1$ và $10$, cùng với giá trị 
 
 ## Tốc độ vô hạn
 
-::: definition def:pht-infinite-speed (Tốc độ lan truyền vô hạn)
+::: definition def:pht-infinite-speed (Tốc độ lan truyền vô hạn) {lean="none: an informal name for the fact that the solution is positive everywhere for t > 0, not a definition to state"}
 Xét một phương trình tiến hóa và một giá trị ban đầu bằng $0$ ở ngoài một tập bị chặn. Nếu tại mỗi thời điểm về sau, nghiệm có thể khác $0$ tại những điểm xa tùy ý, thì phương trình có **tốc độ lan truyền vô hạn**.
 :::
 
@@ -105,7 +105,7 @@ Không nhiệt kế nào thấy được hiệu ứng này. Trong lớp nóng, $
 
 ## Sự suy giảm
 
-::: proposition prop:pht-decay (Sự suy giảm với dữ kiện khả tích)
+::: proposition prop:pht-decay (Sự suy giảm với dữ kiện khả tích) {lean="none: needs the solution formula of the Cauchy problem for the heat equation, which Mathlib does not have"}
 Cho $g$ bị chặn và khả tích trên $\mathbb{R}^n$, cho $m = \int g \, dx$, và cho $u = K_t * g$. Với mọi $t > 0$:
 
 1. ta có $|u(x, t)| \le (4\pi t)^{-n/2} \int |g| \, dy$ với mọi $x$;

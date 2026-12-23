@@ -8,7 +8,7 @@ Let $Q = (0, a_1) \times \dots \times (0, a_n)$ be a box in $\mathbb{R}^n$. A pr
 $$ s_m(x) = \prod_{i=1}^n \sin \frac{m_i \pi x_i}{a_i} , \qquad \lambda_m = \pi^2 \sum_{i=1}^n \frac{m_i^2}{a_i^2} . $$ {#eq:psv-box}
 Are there enough of them? @sec:psv-weyl needs cosines too, so we prove a little more. In each variable we choose one of two lists: all $\sin \frac{m_i \pi x_i}{a_i}$ with $m_i \ge 1$, or all $\cos \frac{m_i \pi x_i}{a_i}$ with $m_i \ge 0$.
 
-::: proposition prop:psv-rectangle (Products on a box)
+::: proposition prop:psv-rectangle (Products on a box) {lean="none: Mathlib has no completeness of products of sine functions in L2 of a box"}
 Choose one of the two lists for each variable $x_i$. The products of one function from each list are orthogonal in $L^2(Q)$, and none of them is $0$. If $f \in L^2(Q)$ is orthogonal to all of them, then $f = 0$ almost everywhere. So after division by their norms they form a complete orthonormal system of $L^2(Q)$. Each product satisfies $-\Delta u = \lambda_m u$ with the $\lambda_m$ of @eq:psv-box.
 :::
 

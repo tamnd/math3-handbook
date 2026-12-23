@@ -40,7 +40,7 @@ A meromorphic function on a compact surface $X$ has finitely many poles, since a
 
 ## The sphere and the tori
 
-::: proposition prop:rsurf-sphere-functions (Meromorphic functions on the sphere)
+::: proposition prop:rsurf-sphere-functions (Meromorphic functions on the sphere) {lean="none: Mathlib does not make the Riemann sphere a complex manifold"}
 The meromorphic functions on $\mathbb{P}^1$ are the rational functions. If $f = p/q$ with polynomials $p \ne 0$ and $q$ without common zero, then
 $$ \operatorname{ord}_\infty f = \deg q - \deg p , \qquad \sum_{x \in \mathbb{P}^1} \operatorname{ord}_x f = 0 . $$ {#eq:rsurf-sphere-orders}
 :::
