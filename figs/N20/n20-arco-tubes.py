@@ -62,7 +62,6 @@ def draw(one, two):
         one.path(line(r), closed=True, color="accent", width=1.0, dash=dash)
     one.segment((1.5, 1), (1.5, 2), color="accent", width=1.0)
     one.label((0.5, 1), "F", pos="center")
-    one.label((1.5, -1), "1", pos="below", size="footnotesize", gap=3)
     one.label((4, 1), "d = 1", pos="right", size="footnotesize", gap=3)
     sx, sy = 4.0, 0.62
 
