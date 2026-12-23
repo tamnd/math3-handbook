@@ -93,6 +93,9 @@ symbols:
     meaning: is less than or equal to
     concept: inequality
     volume: S11
+    local:
+      - scope: G12/09-weyl-formulas
+        meaning: 'the order of the weights: \mu \le \lambda if \lambda - \mu is a sum of positive roots'
   - latex: \ge
     macro: \ge
     meaning: is greater than or equal to
@@ -154,6 +157,8 @@ symbols:
         meaning: the distance from a real number x to the nearest integer
       - scope: T5/05-extensions
         meaning: a norm on a vector space over a valued field
+      - scope: G12/12-lattices
+        meaning: 'the distance of a real number from the nearest integer, and for a matrix the operator norm'
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -177,6 +182,8 @@ symbols:
         meaning: the lower and the upper bound of a uniformly elliptic matrix A, as a_0 and a_1
       - scope: N16/06-continued-fraction-digits
         meaning: 'the digit n of the continued fraction of x, as a_n'
+      - scope: G12/12-lattices
+        meaning: 'the diagonal entries of a in the factorization g = kan of SL(n, R), as a_i'
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -732,6 +739,8 @@ symbols:
         meaning: a bound for the norms of the coefficients of an operator in a Hölder space
       - scope: N11/07-lp-estimates
         meaning: a bound for the coefficients of lower order of an operator
+      - scope: G12/12-lattices
+        meaning: 'a lattice in R^n'
       - scope: N16/07-spectral-theory
         meaning: 'the group of the eigenvalues of an ergodic system'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
@@ -838,6 +847,8 @@ symbols:
         meaning: 'the part of a cubic form with degree 2 in x, y and degree 1 in z, w, for two skew lines'
       - scope: N16/06-continued-fraction-digits
         meaning: 'the transfer operator of the Gauss map for densities with respect to the Gauss measure'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the weights with integer values on the coroots, the weight lattice of a semisimple group'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -945,6 +956,8 @@ symbols:
         meaning: a Hadamard manifold
       - scope: T5/11-hilbert-symbol
         meaning: the hyperbolic form xy, the nondegenerate quadratic form of rank 2 with a zero
+      - scope: G12/12-lattices
+        meaning: 'the subgroup of SL(n, R) that preserves a quadratic form Q'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -2303,6 +2316,8 @@ symbols:
         meaning: the graph of A, a subspace of H \oplus H
       - scope: A10
         meaning: 'the group of the global sections of a sheaf on a space X'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the functions on G in the theorem of Borel and Weil, with f(gt) = e^{-\lambda}(t)f(g) and Zf = 0 for the root vectors Z of the negative roots, as \Gamma(\lambda)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -2344,6 +2359,8 @@ symbols:
         meaning: 'the character of the representation V as \chi_V, and the character of V_m as \chi_m'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the character of a representation V of a compact group, as chi_V'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the character of a representation V as \chi_V, and the character of V(\lambda) as \chi_\lambda'
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2474,6 +2491,8 @@ symbols:
         meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
       - scope: C6/10-compressed-sensing
         meaning: the n by n matrix of the numbers y_{i+j} in Prony's method, as H_n
+      - scope: G12/12-lattices
+        meaning: 'the integer points of the group H of a quadratic form, as H_Z'
       - scope: N16/07-spectral-theory
         meaning: 'the closed span of the eigenfunctions of a system, as H_d, and its orthogonal complement, as H_c'
   # D1 Discrete Mathematics, Chapter 16
@@ -2565,6 +2584,8 @@ symbols:
         meaning: the union of the spaces Omega(D) of linear forms on the repartitions of a curve
       - scope: G12/06-representations-su2
         meaning: 'the differential operator \partial/\partial z_1 \partial/\partial w_2 - \partial/\partial z_2 \partial/\partial w_1 on polynomials in z and w'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the Casimir operator of a compact Lie group with an invariant scalar product, \Omega f = X_1(X_1 f) + ... + X_d(X_d f)'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2578,6 +2599,8 @@ symbols:
         meaning: 'a sheaf of abelian groups on a space'
       - scope: G13
         meaning: a sheaf on a topological space or a scheme
+      - scope: G12/12-lattices
+        meaning: 'the modular domain |tau| >= 1, |Re tau| <= 1/2 in the upper half-plane'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -2825,6 +2848,8 @@ symbols:
         meaning: the energy space of the open set U, as V(U)
       - scope: N13/06-multipliers
         meaning: the variation of m over the line
+      - scope: G12/09-weyl-formulas
+        meaning: 'the irreducible representation of a compact connected Lie group with the highest weight \lambda, as V(\lambda)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3311,6 +3336,8 @@ symbols:
         meaning: a representation of a group G on a vector space V, as \rho(g)
       - scope: N12
         meaning: the resolvent set of A
+      - scope: G12/12-lattices
+        meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -3577,6 +3604,8 @@ symbols:
         meaning: 'the power series of log w/(w - 1) in powers of w - 1, also at a linear map'
       - scope: G12/05-haar-measure
         meaning: 'the line l(p, phi) of the plane with x_1 cos(phi) + x_2 sin(phi) = p'
+      - scope: G12/12-lattices
+        meaning: 'the length of a shortest nonzero vector of a lattice, as ell(Lambda)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3608,6 +3637,8 @@ symbols:
         meaning: the witness tree of the step t of a run of the resampling algorithm, as tau(t)
       - scope: C6/01-lti-systems
         meaning: 'the group delay of a filter at the frequency omega, in samples'
+      - scope: G12/12-lattices
+        meaning: 'the shape v_2/v_1 of a positively oriented basis of the plane, a point of the upper half-plane, as tau(g)'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -5136,6 +5167,8 @@ symbols:
         meaning: the eigenvalue number k of a symmetric elliptic operator, in increasing order with repetition, as \lambda_k
       - scope: G8/12-bochner-method
         meaning: the least positive eigenvalue of -\Delta on a compact Riemannian manifold, as \lambda_1
+      - scope: G12/12-lattices
+        meaning: 'the invariant probability measure on the space X_n of lattices, as lambda_1'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5982,6 +6015,8 @@ symbols:
         meaning: 'the sequence t_k of FISTA, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
       - scope: A9
         meaning: the element of H that represents a linear function lambda on H under the Killing form
+      - scope: G12/12-lattices
+        meaning: 'the quotients a_i/a_{i+1} of the diagonal entries of a in g = kan, as t_i'
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -6040,6 +6075,8 @@ symbols:
         meaning: the epsilon-pseudospectrum Lambda_epsilon(A), the set of z with ||(zI - A)^(-1)|| > 1/epsilon
       - scope: T3/09-exponential-sums
         meaning: 'the parts of the von Mangoldt function up to U and above U, as \Lambda_{\le U} and \Lambda_{> U}'
+      - scope: G12/12-lattices
+        meaning: 'the lattice of the vectors (q alpha - p, q) for a real number alpha, as Lambda_alpha'
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -8062,6 +8099,8 @@ symbols:
         meaning: 'the homogeneous polynomials of degree m in two variables, a representation of SU(2) of dimension m + 1, as V_m'
       - scope: G12/06-representations-su2
         meaning: 'the space of the homogeneous polynomials of degree m in z_1, z_2, a representation of SU(2) of dimension m + 1, as V_m'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the space of the weight \mu in a representation V of a compact group, as V_\mu'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -8681,6 +8720,8 @@ symbols:
         meaning: a bound for the slope of the boundary planes, and so for the gradient of a solution
       - scope: G12/03-closed-subgroups
         meaning: 'the subgroup of the unitary matrices of a group of matrices G'
+      - scope: G12/12-lattices
+        meaning: 'the group SO(n) in SL(n, R)'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -9269,6 +9310,8 @@ symbols:
         meaning: 'the morphism from a smooth cubic surface to P^1 x P^1 that two skew lines give'
       - scope: N11/10-krylov-safonov
         meaning: the barrier, a function that is at least 2 on Q_3 and a subsolution outside Q_1
+      - scope: G12/12-lattices
+        meaning: 'the golden number, and a function on SL(2, R) in the proof of the mean value theorem'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -9351,6 +9394,8 @@ symbols:
         meaning: 'a constant bound of a stopping time, or the regular modification of a martingale'
       - scope: A10/06-group-cohomology
         meaning: 'the norm element of a finite group, the sum of its elements'
+      - scope: G12/12-lattices
+        meaning: 'the group of the real upper triangular n x n matrices with 1 on the diagonal'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -9518,6 +9563,8 @@ symbols:
         meaning: the unitary map (x, y) to (-y, x) on the direct sum of two copies of a Hilbert space
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the conjugate-linear map of C^{2n} with J^2 = -I that comes from multiplication by the quaternion j on the right'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the weight function of the integration formula on a maximal torus, the product of |1 - e^{-\alpha}|^2 over the positive roots'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -10011,6 +10058,8 @@ symbols:
         meaning: 'a zero of zeta(s) or of L(s, \chi), written \rho = \beta + i\gamma'
       - scope: T3/07-explicit-formula
         meaning: 'a nontrivial zero, written \rho = \beta_\rho + i\gamma_\rho'
+      - scope: G12/09-weyl-formulas
+        meaning: 'half the sum of the positive roots of a compact Lie group'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -10822,6 +10871,8 @@ symbols:
     local:
       - scope: G12/05-haar-measure
         meaning: 'the integral f^H of a function f on a group G over the cosets gH of a closed subgroup H'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
   # A8 Representations of Finite Groups, Chapter 9
   - latex: 'S^\lambda'
     meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
@@ -11588,6 +11639,9 @@ symbols:
   - latex: '\Gamma'
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
+    local:
+      - scope: G12/12-lattices
+        meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -11955,6 +12009,9 @@ symbols:
     meaning: the alternating sum of the terms epsilon(w) e^(w nu) over the elements w of the Weyl group
     concept: weyl-denominator
     volume: A9
+    local:
+      - scope: G12/09-weyl-formulas
+        meaning: 'the alternating sum of the functions det(w) e^{w\nu} over the Weyl group of a maximal torus'
   # C8 Classical Mechanics, Chapter 11
   - latex: '\bar f'
     meaning: the mean of a function over the time
@@ -12500,6 +12557,9 @@ symbols:
     meaning: the covolume of a lattice $\Lambda$, the volume of a cell
     concept: lattice-covolume
     volume: T2
+    local:
+      - scope: G12/12-lattices
+        meaning: 'the covolume of a discrete subgroup Gamma of a unimodular Lie group G, the mass of G/Gamma, as covol(Gamma)'
   - latex: 'j_K'
     meaning: the canonical embedding of $K$ in $\mathbb{R}^n$
     concept: canonical-embedding-number-field
@@ -14103,6 +14163,28 @@ symbols:
     volume: G12
   - latex: 'n_\alpha'
     meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
+    volume: G12
+  # G12 Lie Groups, Chapter 12
+  - latex: 'X_n'
+    meaning: 'the space SL(n, R)/SL(n, Z) of the lattices of covolume 1 in R^n'
+    concept: space-of-lattices
+    volume: G12
+  - latex: '\mathfrak{S}'
+    meaning: 'the Siegel set of SL(n, R)'
+    concept: siegel-set
+    volume: G12
+  - latex: 'A'
+    meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
+    volume: G12
+  - latex: 'g_t'
+    meaning: 'the matrix diag(e^t, e^{-t})'
+    volume: G12
+  # G12 Lie Groups, Chapter 9
+  - latex: 'M_k(.)'
+    meaning: 'the mean of |tr g|^{2k} over the unitary group U(n), as M_k(n)'
+    volume: G12
+  - latex: 'c_\lambda'
+    meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
   # N16 Ergodic Theory, Chapter 7
   - latex: 'G_\Lambda'
