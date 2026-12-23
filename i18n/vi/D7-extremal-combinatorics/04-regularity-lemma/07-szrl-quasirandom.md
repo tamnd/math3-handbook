@@ -1,7 +1,7 @@
 ---
 title: "Các đồ thị tựa ngẫu nhiên"
 source: content/D7-extremal-combinatorics/04-regularity-lemma/07-szrl-quasirandom.md
-source_hash: "84cc39b4"
+source_hash: "0fb39e5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Cận dưới $d^4 n^4$ cho mật độ này là $6^4 = 1296$.
 
 Với $n$ tổng quát, cùng phép tính đó cho các trị riêng $\frac{n-1}{2}$ và $\frac{-1 \pm \sqrt{n}}{2}$. Loại thứ hai có cấp $\sqrt{n}$, nhỏ hơn nhiều so với cận $o(n)$ của (e).
 
-::: pitfall pit:szrl-edges-needed (Mỗi tính chất đều cần số cạnh)
+::: pitfall pit:szrl-edges-needed (Số cạnh là một phần của định lý)
 Giả thiết $2 e(G_n) = p n^2 + o(n^2)$ là một phần của định lý. Tính chất (c) với $p = \frac{1}{2}$ đúng với các đồ thị không có cạnh nào, nhưng chúng không tựa ngẫu nhiên với mật độ $\frac{1}{2}$. Với các đồ thị có $o(n^2)$ cạnh, định lý đúng với $p = 0$ và không cho biết gì: khi đó cả năm tính chất đều đúng vì những lý do tầm thường.
 :::
 

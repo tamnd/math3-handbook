@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D7-extremal-combinatorics/04-regularity-lemma/solutions.md
-source_hash: "b1e92e98"
+source_hash: "7289d7c1"
 translator: agent
 reviewed_by: ""
 ---
