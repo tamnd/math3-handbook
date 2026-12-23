@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.7pt" height="152.31pt" viewBox="0 0 196.7 152.31">
 <!-- figure s3-bgr-weather from figs/S3/s3-bgr-weather.py, function weather; fig:bgr-weather -->
-<metadata id="m3-figure">{"name": "s3-bgr-weather", "source": "figs/S3/s3-bgr-weather.py", "function": "weather", "labels": ["fig:bgr-weather"], "sha256": "2337e29cc0f3b8c3d0b870e1410cb71003d384231ad2405dcd7cd58981c53c40"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-weather", "source": "figs/S3/s3-bgr-weather.py", "function": "weather", "labels": ["fig:bgr-weather"], "sha256": "f6c1b9d4c20066b295220b33a1131353e343dff4912da6751cad3a358321a0f9", "alt": "A bar graph titled The weather in June. The scale on the left goes from 0 to 16 in twos. The sunny bar reaches 14, the rainy bar ends half way between 8 and 10, and the cloudy bar half way between 6 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

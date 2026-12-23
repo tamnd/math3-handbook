@@ -135,7 +135,7 @@ x = tr.X
 @fig:prox-lasso-path theo dõi đường đi của một bài toán với $30$ phương trình và $8$ biến, $b = A x^\circ + 0.01 e$, trong đó $x^\circ = (1, 0, -1, 0, 1, 0, -1, 0)$. Ở đây $\lambda_{\max} = 0.3463747$, đạt tại phần tử $6$ của $A^{\mathsf T} b$ (ta đếm từ $0$). Vậy $x_6$ là phần tử đầu tiên rời khỏi $0$, như @prop:prox-lasso-zero dự đoán.
 
 ::: figure fig:prox-lasso-path {fig=c4-prox-lasso-path width=0.8}
-Đường đi lasso của một bài toán với $30$ phương trình và $8$ biến: các phần tử của nghiệm theo $\lambda$ từ $\lambda_{\max}$ xuống $\lambda_{\max}/100$, trên thang logarit. Với $\lambda = \lambda_{\max} 10^{-j/40}$, phần tử $x_6$ rời khỏi $0$ tại $j = 1$, rồi $x_0$ và $x_2$ tại $j = 2$ và $x_4$ tại $j = 9$. Hai phần tử $x_1$ và $x_5$ bằng $0$ trong $x^\circ$ chỉ đi vào tại $j = 58$ và $j = 65$ (màu nhạt). Các phần tử $x_3$ và $x_7$ vẫn bằng $0$. Tại $\lambda_{\max}/100$ nghiệm cách $x^\circ$ một khoảng $0.0533$.
+Đường đi lasso của một bài toán với $30$ phương trình và $8$ biến: các phần tử của nghiệm theo $\lambda$ từ $\lambda_{\max}$ xuống $\lambda_{\max}/100$, trên thang lôgarit. Với $\lambda = \lambda_{\max} 10^{-j/40}$, phần tử $x_6$ rời khỏi $0$ tại $j = 1$, rồi $x_0$ và $x_2$ tại $j = 2$ và $x_4$ tại $j = 9$. Hai phần tử $x_1$ và $x_5$ bằng $0$ trong $x^\circ$ chỉ đi vào tại $j = 58$ và $j = 65$ (màu nhạt). Các phần tử $x_3$ và $x_7$ vẫn bằng $0$. Tại $\lambda_{\max}/100$ nghiệm cách $x^\circ$ một khoảng $0.0533$.
 :::
 
 Bốn phần tử khác không trong $x^\circ$ đi vào trước, sớm hơn hẳn các phần tử khác. Lasso đã tìm ra giá của $x^\circ$ từ $30$ phương trình có nhiễu.

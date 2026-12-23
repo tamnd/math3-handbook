@@ -10,7 +10,12 @@ from s3kit import bar_graph, check
 CANS = [35, 50, 20, 45]
 
 
-@figure("s3-bgr-cans", size=(WIDE, 2.5))
+ALT = ("A bar graph on squared paper titled Cans we collected. The scale on the left goes from 0 to 50 in fives, "
+       "one square for each 5. The bars for 3A, 3B, 3C and 3D reach 35, 50, 20 and 45, so they are 7, 10, 4 and 9 "
+       "squares tall.")
+
+
+@figure("s3-bgr-cans", size=(WIDE, 2.5), alt=ALT)
 def cans(c):
     kid(c)
     bar_graph(c, CANS, ["3A", "3B", "3C", "3D"], 5, 50, sh=0.3, squares=True, title="Cans we collected")

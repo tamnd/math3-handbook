@@ -14,7 +14,7 @@ Tích Kronecker có trước tên gọi của nó. J. G. Zehfuss chứng minh c�
 
 F. L. Hitchcock định nghĩa hạng của một tensor nhiều chỉ số năm 1927 là số nhỏ nhất các tích trong một tổng cho ra tensor đó [@hitchcock1927].
 
-Bài báo năm 1969 của V. Strassen có tiêu đề “Gaussian elimination is not optimal” (Phép khử Gauss không tối ưu) [@strassen1969]: với phép nhân ma trận nhanh, ông còn giải các hệ tuyến tính và nghịch đảo ma trận bằng $O(n^{2.81})$ phép tính. S. Winograd chứng minh năm 1971 rằng bảy tích là cần thiết với các ma trận $2 \times 2$ [@winograd1971]. Cuộc tìm kiếm $\omega$ sau đó, từ các thuật toán xấp xỉ của D. Bini và những người khác năm 1979 tới chặn của năm 2024 [@vassilevskawilliams2024], là câu chuyện của @fig:tp-omega-bounds.
+Bài báo năm 1969 của V. Strassen có tiêu đề “Gaussian elimination is not optimal” (Phép khử Gauss không tối ưu) [@strassen1969]: với phép nhân ma trận nhanh, ông còn giải các hệ tuyến tính và nghịch đảo ma trận bằng $O(n^{2.81})$ phép tính. S. Winograd chứng minh năm 1971 rằng bảy tích là cần thiết với các ma trận $2 \times 2$ [@winograd1971]. Cuộc tìm kiếm $\omega$ sau đó, từ các thuật toán xấp xỉ của D. Bini và những người khác năm 1979 tới cận của năm 2024 [@vassilevskawilliams2024], là câu chuyện của @fig:tp-omega-bounds.
 
 ## Đi tiếp từ đây
 

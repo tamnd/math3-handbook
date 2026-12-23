@@ -146,7 +146,7 @@ Nó là toàn ánh. Cho $(n, p)$, chọn $m_0$ với $g(m_0) = p$, và đặt $m
 ::: solution exr:modh-not-finitely-generated
 1. Giả sử $I = (f_1, \dots, f_k)$. Các $f_i$ chỉ dùng hữu hạn biến, chẳng hạn trong số $x_1, \dots, x_N$. Khi đó $x_{N+1} = \sum_i g_i f_i$ với các $g_i \in R$ nào đó. Áp dụng đồng cấu vành $R \to R$ gửi $x_1, \dots, x_N$ đến $0$ và giữ cố định các biến khác. Mỗi $f_i$ nằm trong $I$, nên hệ số tự do của nó bằng $0$, và nó được gửi đến $0$. Vế trái $x_{N+1}$ được giữ cố định. Vậy $x_{N+1} = 0$, điều này sai.
 2. Môđun $R$ được sinh bởi $1$, và môđun con $I$ của nó không hữu hạn sinh.
-3. Hạt nhân của $R \to R/I$, $r \mapsto r(1 + I)$, là $I$. Một ma trận biểu diễn cho phần tử sinh này sẽ có hữu hạn cột sinh ra $I$, điều mà phần 1 loại trừ.
+3. Hạt nhân của $R \to R/I$, $r \mapsto r(1 + I)$, là $I$. Một ma trận trình bày cho phần tử sinh này sẽ có hữu hạn cột sinh ra $I$, điều mà phần 1 loại trừ.
 :::
 
 ::: solution exr:modh-noether
@@ -162,5 +162,5 @@ Một lời giải nêu tên mục của [@noether1927] nơi các định lý đ
 ::: solution exr:modh-zmodule-compute
 1. `Order` trả về $20$ cho ma trận thứ nhất, vì định thức của nó là $-20$. Ma trận thứ hai có hạng $1$: hàng thứ hai của nó bằng $\tfrac32$ lần hàng thứ nhất, nên hàng thứ hai của dạng bậc thang không có phần tử trụ và môđun là vô hạn. Ma trận thứ ba có định thức $-3$, và cấp là $3$.
 2. Dạng bậc thang là $H = \begin{pmatrix} 2 & 0 \\ -2 & 10 \end{pmatrix}$, nên `Elements` liệt kê $20$ vectơ $(v_1, v_2)$ với $0 \leq v_1 \leq 1$ và $0 \leq v_2 \leq 9$. Lớp của $e_1$ có cấp $10$. Một bội $te_1$ nằm trong bao tuyến tính chỉ khi $t = 2s$ chẵn. Khi đó $(2s, 0) - s(2, -2) = (0, 2s)$ phải nằm trong $\mathbb{Z}(0, 10)$, nên $5 \mid s$. Vậy không phần tử nào có cấp $20$, và môđun không cyclic. Chương 9 chỉ ra rằng nó là $\mathbb{Z}/2 \oplus \mathbb{Z}/10$.
-3. Một lần chạy với $10^5$ ma trận cho mỗi $N$ cho các tỉ lệ sau. Với $N = 5$: $0.0408$ số môđun bằng $0$ và $0.0559$ số môđun vô hạn. Với $N = 20$: $0.0029$ và $0.0059$. Với $N = 100$: $0.0001$ và $0.0005$. Cả hai tỉ lệ giảm nhanh khi $N$ tăng, vì định thức trải ra trên nhiều giá trị hơn. Vậy một ma trận nguyên ngẫu nhiên hầu như luôn biểu diễn một môđun hữu hạn có nhiều hơn một phần tử.
+3. Một lần chạy với $10^5$ ma trận cho mỗi $N$ cho các tỉ lệ sau. Với $N = 5$: $0.0408$ số môđun bằng $0$ và $0.0559$ số môđun vô hạn. Với $N = 20$: $0.0029$ và $0.0059$. Với $N = 100$: $0.0001$ và $0.0005$. Cả hai tỉ lệ giảm nhanh khi $N$ tăng, vì định thức trải ra trên nhiều giá trị hơn. Vậy một ma trận nguyên ngẫu nhiên hầu như luôn trình bày một môđun hữu hạn có nhiều hơn một phần tử.
 :::

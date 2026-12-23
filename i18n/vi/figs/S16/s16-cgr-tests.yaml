@@ -1,3 +1,9 @@
 # The labels of figs/S16/s16-cgr-tests.py in Vietnamese.
 '(a)~three rods: one shape': '(a)~ba thanh: một hình dạng'
 '(b)~four rods: many shapes': '(b)~bốn thanh: nhiều hình dạng'
+alt:
+  s16-cgr-opening: (a) Một tam giác tô màu gồm ba thanh đậm, mỗi chỗ nối có một chấm. (b) Một hình vuông nét đứt, mỗi góc có một chấm, và bên cạnh là một hình thoi tô màu gồm bốn thanh, nghiêng sang phải, có một góc khoảng 60 độ.
+  s16-cgr-matching: 'Bên trái: ABC, C ở trên; AB một vạch, BC hai vạch, CA ba vạch; một cung tại A, hai cung tại B. Bên phải: P ở trên, R ở dưới bên trái, Q bên phải; RQ một vạch, RP hai vạch, PQ ba vạch; hai cung tại R, một cung tại Q.'
+  s16-cgr-sas: 'Bên trái: ABC, C ở trên; AB có một vạch, AC hai vạch, một cung tại A. Bên phải: DEF nằm nghiêng, D ở dưới, E bên phải, F ở trên bên trái; DE có một vạch, DF hai vạch, một cung tại D.'
+  s16-cgr-bisect: Hai đoạn thẳng AB và CD cắt nhau tại M, A ở dưới bên trái, B ở trên bên phải, C ở trên, D ở dưới. Một vạch đánh dấu AM và MB, hai vạch đánh dấu CM và MD. Hai tam giác AMC và BMD được tô màu và chỉ chung nhau điểm M.
+  s16-cgr-ssa: Tam giác tô màu ABC, đáy AC nằm ngang, B ở trên bên phải, một cung tại A. Đoạn BC' đi tới C' nằm giữa A và C; BC' và BC mỗi đoạn có một vạch. Một cung nét đứt tâm B đi qua C' và C.

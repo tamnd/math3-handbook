@@ -14,7 +14,7 @@ Bổ đề trao đổi mang tên Ernst Steinitz, người chứng minh nó năm 
 
 Năm 1942, Paul Halmos viết một cuốn sách về không gian vectơ hữu hạn chiều theo phong cách trừu tượng mà John von Neumann đã dùng cho các không gian của cơ học lượng tử. Lần xuất bản thứ hai năm 1958 của cuốn sách trở thành khuôn mẫu cho các giáo trình của cả một thế hệ [@halmos1958, Sections 5 to 8]. Thứ tự của chương này, gồm độc lập tuyến tính, cơ sở, số chiều và tọa độ, đi theo khuôn mẫu đó. Bốn không gian con ở @sec:four-subspaces đến từ truyền thống kia, truyền thống xuất phát từ ma trận. Gilbert Strang gọi các kết quả về chúng là định lý cơ bản của đại số tuyến tính, và ông vẽ hình của @fig:four-subspaces trong một bài báo năm 1993 [@strang1993].
 
-Định lý Oddtown ở @exr:oddtown là một ví dụ kinh điển của “phương pháp đại số tuyến tính” trong tổ hợp, trong đó một chặn cho một phép đếm đến từ số chiều của một không gian. László Babai và Péter Frankl đã tập hợp nhiều chứng minh như vậy [@babai1992].
+Định lý Oddtown ở @exr:oddtown là một ví dụ kinh điển của “phương pháp đại số tuyến tính” trong tổ hợp, trong đó một cận cho một phép đếm đến từ số chiều của một không gian. László Babai và Péter Frankl đã tập hợp nhiều chứng minh như vậy [@babai1992].
 
 ## Đi tiếp từ đây
 

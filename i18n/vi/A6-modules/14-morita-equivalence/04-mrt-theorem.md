@@ -29,7 +29,7 @@ Cho $P$ là một [[progenerator]] của $R\text{-Mod}$ và $S = \operatorname{E
 
 **Bước 3: mọi môđun.** Cho $M$ là một $R$-môđun trái. Vì $P$ là một môđun sinh, có một ánh xạ toàn ánh $P^{(I)} \to M$ theo @lem:mrt-generator, và một ánh xạ toàn ánh từ $P^{(J)}$ lên hạt nhân của nó. Điều này cho một dãy khớp $P^{(J)} \to P^{(I)} \to M \to 0$. Áp dụng $TH$ và dùng $\mu$ để ánh xạ hàng mới xuống hàng cũ:
 $$ \begin{array}{ccccccc} TH(P^{(J)}) & \to & TH(P^{(I)}) & \to & TH(M) & \to & 0 \\ \downarrow \mu & & \downarrow \mu & & \downarrow \mu_M & & \\ P^{(J)} & \to & P^{(I)} & \to & M & \to & 0 \end{array} $$
-Các hình vuông giao hoán vì $\mu$ tự nhiên, và các hàng khớp theo Bước 1. Thêm hai môđun không vào bên phải mỗi hàng. Hai ánh xạ dọc đầu tiên là đẳng cấu theo Bước 2, nên $\mu_M$ là một đẳng cấu theo [[five-lemma]] (@thm:exsq-five). Với một $S$-môđun $N$, một biểu diễn $S^{(J)} \to S^{(I)} \to N \to 0$ và hàm tử khớp phải $HT$ cho thấy $\nu_N$ là một đẳng cấu theo cùng cách đó.
+Các hình vuông giao hoán vì $\mu$ tự nhiên, và các hàng khớp theo Bước 1. Thêm hai môđun không vào bên phải mỗi hàng. Hai ánh xạ dọc đầu tiên là đẳng cấu theo Bước 2, nên $\mu_M$ là một đẳng cấu theo [[five-lemma]] (@thm:exsq-five). Với một $S$-môđun $N$, một trình bày $S^{(J)} \to S^{(I)} \to N \to 0$ và hàm tử khớp phải $HT$ cho thấy $\nu_N$ là một đẳng cấu theo cùng cách đó.
 
 Nếu $R$ là một $k$-đại số, thì $E$ và $S$ là các $k$-đại số, và $H$ và $T$ là $k$-tuyến tính trên các ánh xạ.
 :::

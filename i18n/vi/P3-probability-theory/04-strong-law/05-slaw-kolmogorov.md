@@ -97,7 +97,7 @@ Cho $X$ có phân phối Pareto với $\mathbb{P}(X > x) = x^{-1.5}$ với $x \g
 Các trung bình tiến tới $3$, nhưng chậm. Tại $n = 10^6$, cả ba đều thấp hơn $3$ một chút: các giá trị lớn hiếm gặp, những giá trị kéo trung bình lên, vẫn chưa xuất hiện hết.
 :::
 
-Chứng minh của Etemadi trong N6 chỉ cần tính độc lập đôi một, còn chứng minh này cần tính độc lập toàn phần cho bất đẳng thức cực đại. Đổi lại, phương pháp chuỗi cho @thm:slaw-kolmogorov với các biến có phân phối khác nhau, điều mà phương pháp của Etemadi không bao quát được.
+Chứng minh của Etemadi trong N6 chỉ cần tính độc lập từng đôi, còn chứng minh này cần tính độc lập toàn phần cho bất đẳng thức cực đại. Đổi lại, phương pháp chuỗi cho @thm:slaw-kolmogorov với các biến có phân phối khác nhau, điều mà phương pháp của Etemadi không bao quát được.
 
 ::: check chk:slaw-kolmogorov
 1. Áp dụng @lem:slaw-kronecker với $b_n = n$ và $x_n = (-1)^n$. Bổ đề nói gì?

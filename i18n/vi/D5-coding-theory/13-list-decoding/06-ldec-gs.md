@@ -72,7 +72,7 @@ Cho $2 \le k \le n \le q$.
 Định lý này là cột mốc của cuốn sách. Bán kính ở đây chính là bán kính trong @prop:ldec-rs-johnson, nơi ta chỉ đếm các từ mã. Thuật toán thì tìm ra chúng. Nếu chỉ cần các từ có nhiều nhất $e$ lỗi, hãy dùng $n - e$ thay cho $t$ ở bước 5. Chia cho $n$, bán kính lớn hơn $1 - \sqrt{R}$ một chút, với tốc độ $R = k/n$. Số này lớn hơn $(1 - R)/2$ với mọi $R < 1$, vì hiệu của chúng là $(1 - \sqrt{R})^2/2$. Trong @fig:ldec-gs-radius, ta thấy bán kính tăng theo $r$ như thế nào.
 
 ::: figure fig:ldec-gs-radius {fig=d5-ldec-gs-radius width=0.8}
-Bán kính cho $\operatorname{RS}_{256}[255, 32]$ theo bội $r$, trên thang logarit. Giải mã duy nhất sửa được 111 lỗi. Bán kính là 144 với $r = 1$, là 165 với $r = 27$ và là 166 với $r = 322$. Đường phía trên là $255 - \sqrt{7905} \approx 166.09$.
+Bán kính cho $\operatorname{RS}_{256}[255, 32]$ theo bội $r$, trên thang lôgarit. Giải mã duy nhất sửa được 111 lỗi. Bán kính là 144 với $r = 1$, là 165 với $r = 27$ và là 166 với $r = 322$. Đường phía trên là $255 - \sqrt{7905} \approx 166.09$.
 :::
 
 ::: example ex:ldec-gs-eleven (Mười một lỗi trong mười sáu chữ cái)

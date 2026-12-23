@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.6pt" height="128.55pt" viewBox="0 0 373.6 128.55">
 <!-- figure s3-tab-chart from figs/S3/s3-tab-chart.py, function chart; fig:tab-chart -->
-<metadata id="m3-figure">{"name": "s3-tab-chart", "source": "figs/S3/s3-tab-chart.py", "function": "chart", "labels": ["fig:tab-chart"], "sha256": "2289ad5a49cde188af423fef0dd92106bfc843cab917dc2c10d5a1a68813fc78"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-chart", "source": "figs/S3/s3-tab-chart.py", "function": "chart", "labels": ["fig:tab-chart"], "sha256": "519b8de0997adfcd2cae7c6f1289f18625b812e1aec0a9fe12135dc8bc29c9a2", "alt": "Three hundred charts side by side, each 10 rows of 10 squares numbered 1 to 100. (a) steps of 2: the columns of 2, 4, 6, 8 and 10 are coloured, every second column. (b) steps of 5: the columns of 5 and 10 are coloured. (c) steps of 10: only the last column, 10 to 100, is coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

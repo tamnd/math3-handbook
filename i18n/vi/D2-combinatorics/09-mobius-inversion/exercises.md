@@ -48,7 +48,7 @@ Cho $P$ là một tập sắp thứ tự hữu hạn trong đó xích dài nhấ
 Cho $A_1, \dots, A_n$ là các tập con của một tập hữu hạn $U$, và gọi $S_j$ là tổng các $\lvert A_J \rvert$ trên các $J \subseteq [n]$ cỡ $j$.
 
 1. Dùng công thức cho $f(J)$ trong chứng minh của @prop:mob-inclusion-exclusion để chứng tỏ rằng số phần tử của $U$ nằm trong đúng $k$ tập là $\sum_{j \ge k} (-1)^{j-k} \binom{j}{k} S_j$.
-2. Tìm theo cách này số các hoán vị của $[5]$ có đúng 2 điểm cố định.
+2. Tìm theo cách này số các hoán vị của $[5]$ có đúng 2 điểm bất động.
 :::
 
 ::: exercise exr:mob-totient {level=2 lean=true}

@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-three-vectors.py in Vietnamese.
 (a)~$\mathbf{w}_3$ in the plane: (a)~$\mathbf{w}_3$ trong mặt phẳng
 (b)~$\mathbf{e}_3$ off the plane: (b)~$\mathbf{e}_3$ ngoài mặt phẳng
+alt:
+  a1-three-vectors: Cả hai hình có các trục x, y, z và một mặt phẳng nghiêng tô màu với các mũi tên w1 và w2. (a) Một mũi tên đậm w3 tới góc xa của hình bình hành nét đứt dựng trên w1 và w2. (b) Một mũi tên đậm e3 dọc trục z, với một đoạn nét đứt từ ngọn của nó tới một chấm trên mặt phẳng.

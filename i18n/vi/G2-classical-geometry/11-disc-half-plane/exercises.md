@@ -39,7 +39,7 @@ Tìm diện tích của một tam giác hyperbolic có các góc $\pi/2$, $\pi/4
 :::
 
 ::: exercise exr:pdh-classify-half {level=2}
-Tìm các điểm cố định trong $\mathbb{U}$ và trên biên của nó của các ánh xạ $z \mapsto (2z + 1)/(z + 1)$, $z \mapsto (z - 1)/z$ và $z \mapsto z/(z + 1)$, và cho biết ánh xạ nào là eliptic, ánh xạ nào là parabolic và ánh xạ nào là một phép tịnh tiến.
+Tìm các điểm bất động trong $\mathbb{U}$ và trên biên của nó của các ánh xạ $z \mapsto (2z + 1)/(z + 1)$, $z \mapsto (z - 1)/z$ và $z \mapsto z/(z + 1)$, và cho biết ánh xạ nào là eliptic, ánh xạ nào là parabolic và ánh xạ nào là một phép tịnh tiến.
 :::
 
 ::: exercise exr:pdh-horocycle-length {level=2}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.71pt" height="111.04pt" viewBox="0 0 137.71 111.04">
 <!-- figure s3-mile-area from figs/S3/s3-mile-area.py, function area; fig:s3-mile-area -->
-<metadata id="m3-figure">{"name": "s3-mile-area", "source": "figs/S3/s3-mile-area.py", "function": "area", "labels": ["fig:s3-mile-area"], "sha256": "e11d2b102aed0a924c502feea58421a6446483c91b44e0610c4e31eec29b5284"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mile-area", "source": "figs/S3/s3-mile-area.py", "function": "area", "labels": ["fig:s3-mile-area"], "sha256": "482253bdd71311c9d38d48364e34baa7bfbe51dfe87fb12b84a3604119a179d2", "alt": "A shape made of equal squares: 2 rows of 5 squares on top, and under them 2 rows of 2 squares, lined up at the left, so the shape looks like an L upside down."}</metadata>
 <path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 124.19 0 L 150.84 0 L 150.84 -26.64 L 124.19 -26.64 Z M 124.19 0 " transform="matrix(0.991, 0, 0, -0.991, -120.452, 2.225)"/>
 <path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 150.84 0 L 177.48 0 L 177.48 -26.64 L 150.84 -26.64 Z M 150.84 0 " transform="matrix(0.991, 0, 0, -0.991, -120.452, 2.225)"/>
 <path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 177.48 0 L 204.12 0 L 204.12 -26.64 L 177.48 -26.64 Z M 177.48 0 " transform="matrix(0.991, 0, 0, -0.991, -120.452, 2.225)"/>

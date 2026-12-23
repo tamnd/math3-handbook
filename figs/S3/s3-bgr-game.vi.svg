@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.91pt" height="137.07pt" viewBox="0 0 209.91 137.07">
 <!-- figure s3-bgr-game from figs/S3/s3-bgr-game.py, function game; fig:bgr-game -->
-<metadata id="m3-figure">{"name": "s3-bgr-game", "source": "figs/S3/s3-bgr-game.py", "function": "game", "labels": ["fig:bgr-game"], "sha256": "740973e6ba96fa2fcf93ca560f1d194ea5a7ff165405cd1a9c6f3a0b39597b77"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-game", "source": "figs/S3/s3-bgr-game.py", "function": "game", "labels": ["fig:bgr-game"], "sha256": "4493013212e837ebed89d0fff915a6adfa30e3416f6227762799b3fed3994aa0", "alt": "Một biểu đồ cột trên giấy kẻ ô vuông có tiêu đề 20 lần gieo xúc xắc. Các số từ 1 đến 6 ở dưới đáy, thang chia bên trái từ 0 đến 6, mỗi ô là một lần gieo. Các cột cao 3, 4, 2, 5, 3 và 3 ô."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

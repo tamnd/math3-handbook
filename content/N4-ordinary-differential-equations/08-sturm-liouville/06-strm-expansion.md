@@ -24,7 +24,7 @@ Then:
 The first part is the solution formula with $g = w f$. If $K f = 0$, then $w f = L(K f) = 0$, and $f = 0$ since $w > 0$. The second part follows from Fubini's theorem and $G(t, s) = G(s, t)$: both sides equal $\int\!\!\int G(t, s) f(s) g(t) w(s) w(t) \, ds \, dt$.
 
 For the third part, apply @thm:cip-cauchy-schwarz to the weighted inner product of $G(t, \cdot)$ and $f$:
-$$ |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \qquad |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . $$
+$$ \begin{gathered} |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \\[6pt] |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . \end{gathered} $$
 The first bound gives $M$. Since $G$ is uniformly continuous on the square, the second integral is small when $|t - t'|$ is small, uniformly in $s$. So the functions $K f_n$ are bounded and equicontinuous, and @thm:asc-arzela-ascoli gives the subsequence.
 :::
 

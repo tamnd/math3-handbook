@@ -52,7 +52,7 @@ Cho $A \subseteq B$ là một mở rộng nguyên. Với mọi iđêan nguyên t
 :::
 
 ::: proof
-Cho $S = A \setminus \mathfrak{p}$, và đặt $B_{\mathfrak{p}} = S^{-1}B$. Theo nửa đầu của chứng minh @prop:intx-normal-local, $A_{\mathfrak{p}} \subseteq B_{\mathfrak{p}}$ là một mở rộng nguyên. Vành $B_{\mathfrak{p}}$ khác không, vì nó chứa $A_{\mathfrak{p}}$, nên nó có một iđêan tối đại $\mathfrak{n}$. Theo phần 2 của @prop:intx-field, $\mathfrak{n} \cap A_{\mathfrak{p}}$ là một iđêan tối đại của $A_{\mathfrak{p}}$. Vành địa phương này chỉ có một iđêan tối đại là $\mathfrak{p}A_{\mathfrak{p}}$ (@prop:lclz-local), nên $\mathfrak{n} \cap A_{\mathfrak{p}} = \mathfrak{p}A_{\mathfrak{p}}$. Cho $\mathfrak{q}$ là tạo ảnh của $\mathfrak{n}$ trong $B$, một iđêan nguyên tố của $B$. Hai ánh xạ $A \to B \to B_{\mathfrak{p}}$ và $A \to A_{\mathfrak{p}} \to B_{\mathfrak{p}}$ trùng nhau. Vậy $\mathfrak{q} \cap A$ là tạo ảnh của $\mathfrak{p}A_{\mathfrak{p}}$ trong $A$, và tạo ảnh này là $\mathfrak{p}$ theo @thm:lclz-prime-correspondence.
+Cho $S = A \setminus \mathfrak{p}$, và đặt $B_{\mathfrak{p}} = S^{-1}B$. Theo nửa đầu của chứng minh @prop:intx-normal-local, $A_{\mathfrak{p}} \subseteq B_{\mathfrak{p}}$ là một mở rộng nguyên. Vành $B_{\mathfrak{p}}$ khác không, vì nó chứa $A_{\mathfrak{p}}$, nên nó có một iđêan tối đại $\mathfrak{n}$. Theo phần 2 của @prop:intx-field, $\mathfrak{n} \cap A_{\mathfrak{p}}$ là một iđêan tối đại của $A_{\mathfrak{p}}$. Vành địa phương này chỉ có một iđêan tối đại là $\mathfrak{p}A_{\mathfrak{p}}$ (@prop:lclz-local), nên $\mathfrak{n} \cap A_{\mathfrak{p}} = \mathfrak{p}A_{\mathfrak{p}}$. Cho $\mathfrak{q}$ là nghịch ảnh của $\mathfrak{n}$ trong $B$, một iđêan nguyên tố của $B$. Hai ánh xạ $A \to B \to B_{\mathfrak{p}}$ và $A \to A_{\mathfrak{p}} \to B_{\mathfrak{p}}$ trùng nhau. Vậy $\mathfrak{q} \cap A$ là nghịch ảnh của $\mathfrak{p}A_{\mathfrak{p}}$ trong $A$, và nghịch ảnh này là $\mathfrak{p}$ theo @thm:lclz-prime-correspondence.
 :::
 
 ::: lean thm:intx-lying-over
@@ -78,7 +78,7 @@ Cho $A \subseteq B$ là một mở rộng nguyên. Cho $\mathfrak{p} \subseteq \
 :::
 
 ::: proof
-Như trong phần 2 của @prop:intx-field, $A/\mathfrak{p} \subseteq B/\mathfrak{q}$ là một mở rộng nguyên. Theo @thm:intx-lying-over, nó có một iđêan nguyên tố $\bar{\mathfrak{q}}'$ nằm trên iđêan nguyên tố $\mathfrak{p}'/\mathfrak{p}$. Tạo ảnh $\mathfrak{q}'$ của nó trong $B$ là một iđêan nguyên tố chứa $\mathfrak{q}$. Một $a \in A$ nằm trong $\mathfrak{q}'$ đúng khi lớp của nó nằm trong $\bar{\mathfrak{q}}' \cap (A/\mathfrak{p}) = \mathfrak{p}'/\mathfrak{p}$, tức là khi $a \in \mathfrak{p}'$.
+Như trong phần 2 của @prop:intx-field, $A/\mathfrak{p} \subseteq B/\mathfrak{q}$ là một mở rộng nguyên. Theo @thm:intx-lying-over, nó có một iđêan nguyên tố $\bar{\mathfrak{q}}'$ nằm trên iđêan nguyên tố $\mathfrak{p}'/\mathfrak{p}$. Nghịch ảnh $\mathfrak{q}'$ của nó trong $B$ là một iđêan nguyên tố chứa $\mathfrak{q}$. Một $a \in A$ nằm trong $\mathfrak{q}'$ đúng khi lớp của nó nằm trong $\bar{\mathfrak{q}}' \cap (A/\mathfrak{p}) = \mathfrak{p}'/\mathfrak{p}$, tức là khi $a \in \mathfrak{p}'$.
 :::
 
 ::: lean thm:intx-going-up

@@ -16,7 +16,7 @@ Grothendieck đặt tên phạm trù abel trong bài báo Tôhoku năm 1957 củ
 
 ## Đi tiếp từ đây
 
-Chương 12 chứng minh rằng các bó nhóm abel trên một không gian lập thành một phạm trù abel, trong đó đối hạt nhân không phải là đối hạt nhân của các tiền bó. Tập A6 chứng minh bổ đề năm và bổ đề con rắn cho môđun và xây dựng tích tenxơ, môđun xạ ảnh và môđun nội xạ, như mục liên kết ở cuối @sec:abc-embedding mô tả. Tập A10 xây dựng các hàm tử dẫn xuất và đối đồng điều trên các nền tảng này.
+Chương 12 chứng minh rằng các bó nhóm abel trên một không gian lập thành một phạm trù abel, trong đó đối hạt nhân không phải là đối hạt nhân của các tiền bó. Tập A6 chứng minh bổ đề năm và bổ đề con rắn cho môđun và xây dựng tích tensor, môđun xạ ảnh và môđun nội xạ, như mục liên kết ở cuối @sec:abc-embedding mô tả. Tập A10 xây dựng các hàm tử dẫn xuất và đối đồng điều trên các nền tảng này.
 
 Gói `abelian` tìm hạt nhân và đối hạt nhân của các ma trận nguyên bằng @alg:abc-kernel, với dạng chuẩn Smith của A4. Nó kiểm tra tính khớp của một dãy các nhóm abel hữu hạn bằng @alg:abc-exact, và nó xây dựng ánh xạ nối của bổ đề con rắn bằng @alg:abc-snake. Các bài kiểm thử của nó kiểm tra bổ đề năm trên các biểu đồ ngẫu nhiên và dãy sáu số hạng của bổ đề con rắn.
 

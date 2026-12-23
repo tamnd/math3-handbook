@@ -108,7 +108,7 @@ theo bất đẳng thức Cauchy-Schwarz $\big(\int_0^1 f \cdot 1\big)^2 \le \in
 :::
 
 ::: solution exr:brown-levy-route
-1. Theo bất đẳng thức Markov, $\mathbb{P}(\lvert Z \rvert > x) \le 3/x^4$. Lấy hợp theo $2^{n-1}$ biến của mức $n$, ta được $\mathbb{P}(M_n > 2^{n/3}) \le 2^{n-1} \cdot 3 \cdot 2^{-4n/3} = \frac32 2^{-n/3}$. Các chặn này có tổng hữu hạn, nên theo bổ đề Borel-Cantelli, hầu chắc chắn $M_n \le 2^{n/3}$ với $n$ đủ lớn. Khi đó $\sup \lvert F_n \rvert \le 2^{-(n+1)/2} 2^{n/3} = 2^{-1/2} 2^{-n/6}$, một chặn khả tổng, và tiêu chuẩn M áp dụng được.
+1. Theo bất đẳng thức Markov, $\mathbb{P}(\lvert Z \rvert > x) \le 3/x^4$. Lấy hợp theo $2^{n-1}$ biến của mức $n$, ta được $\mathbb{P}(M_n > 2^{n/3}) \le 2^{n-1} \cdot 3 \cdot 2^{-4n/3} = \frac32 2^{-n/3}$. Các cận này có tổng hữu hạn, nên theo bổ đề Borel-Cantelli, hầu chắc chắn $M_n \le 2^{n/3}$ với $n$ đủ lớn. Khi đó $\sup \lvert F_n \rvert \le 2^{-(n+1)/2} 2^{n/3} = 2^{-1/2} 2^{-n/6}$, một cận khả tổng, và tiêu chuẩn M áp dụng được.
 2. Trên nửa trái của giá, $\int_0^t h_{n,k}$ tăng tuyến tính với độ dốc $2^{(n-1)/2}$, từ $0$ đến $2^{(n-1)/2} 2^{-n} = 2^{-(n+1)/2}$ tại điểm giữa. Trên nửa phải nó giảm trở về $0$, và nó giữ giá trị $0$ sau giá. Đây chính là $s_{n,k}$. Ngoài ra $\int h_{n,k}^2 = 2^{n-1} \cdot 2 \cdot 2^{-n} = 1$, và $s_0(t) = \int_0^t h_0$.
 3. Mỗi hàm Schauder là $e(t) = \langle \mathbf{1}_{[0, t]}, h \rangle$ với hàm Haar $h$ tương ứng của nó. Đẳng thức Parseval cho $\min(s, t) = \langle \mathbf{1}_{[0, s]}, \mathbf{1}_{[0, t]} \rangle = \sum_h \langle \mathbf{1}_{[0, s]}, h \rangle \langle \mathbf{1}_{[0, t]}, h \rangle = \sum_e e(s) \, e(t)$.
 :::
@@ -117,7 +117,7 @@ theo bất đẳng thức Cauchy-Schwarz $\big(\int_0^1 f \cdot 1\big)^2 \le \in
 1. Với $\mathbb{E} Z^2 = 1$, $\mathbb{E} Z^4 = 3$, $\mathbb{E} Z^6 = 15$ và $\mathbb{E} Z^8 = 105$: $\mathbb{E}(Z^2 - 1)^4 = 105 - 60 + 18 - 4 + 1 = 60$.
 2. Đặt $h = t/n$. Khi đó $Q(B, \pi_n) - t = \sum_k Y_k$ với các $Y_k = h(Z_k^2 - 1)$ độc lập có kỳ vọng $0$. Trong khai triển của $(\sum_k Y_k)^4$, mọi số hạng có một chỉ số chỉ xuất hiện một lần đều có kỳ vọng $0$. Vậy
 $$ \mathbb{E}\Big(\sum_k Y_k\Big)^4 = n \, \mathbb{E} Y_1^4 + 3n(n - 1) (\mathbb{E} Y_1^2)^2 = 60 n h^4 + 12 n(n - 1) h^4 \le 72 n^2 h^4 = \frac{72 t^4}{n^2} . $$
-3. Bất đẳng thức Markov cho $\mathbb{P}(\lvert Q(B, \pi_n) - t \rvert > \varepsilon) \le 72 t^4 / (n^2 \varepsilon^4)$, một chặn khả tổng. Bổ đề Borel-Cantelli cho giới hạn hầu chắc chắn.
+3. Bất đẳng thức Markov cho $\mathbb{P}(\lvert Q(B, \pi_n) - t \rvert > \varepsilon) \le 72 t^4 / (n^2 \varepsilon^4)$, một cận khả tổng. Bổ đề Borel-Cantelli cho giới hạn hầu chắc chắn.
 :::
 
 ::: solution exr:brown-nowhere-route
@@ -141,7 +141,7 @@ Một hợp đếm được theo $M$ và $m$ cho khẳng định.
 ::: solution exr:brown-levy1948
 Theo bước 2 của chứng minh @thm:brown-levy-construction, có một $N$ ngẫu nhiên với $\lvert Z_{n,k} \rvert \le 2\sqrt{n}$ với mọi $n \ge N$. Với $n \ge 1$, $F_n$ tuyến tính từng khúc với các độ dốc không vượt quá $2^{(n-1)/2} \max_k \lvert Z_{n,k} \rvert$, và $\lvert F_n \rvert \le 2^{-(n+1)/2} \max_k \lvert Z_{n,k} \rvert$. Vậy với $n \ge N$ và $\lvert t - s \rvert \le h$,
 $$ \lvert F_n(t) - F_n(s) \rvert \le \min\big(2\sqrt{n} \, 2^{(n-1)/2} h, \; 4\sqrt{n} \, 2^{-(n+1)/2}\big) . $$
-Cho $2^{-m-1} < h \le 2^{-m}$, nên $m \le \log_2(1/h)$. Tổng các chặn theo độ dốc với $N \le n \le m$ không vượt quá $C_1 h \sqrt{m} \, 2^{m/2} \le C_1 \sqrt{m h}$, vì các số hạng tăng theo cấp số nhân. Tổng các chặn theo chiều cao với $n > m$ không vượt quá $C_2 \sqrt{m} \, 2^{-m/2} \le C_2 \sqrt{2 m h}$. Hữu hạn hàm $F_n$ với $n < N$ là Lipschitz với một hằng số ngẫu nhiên $L$, và $L h \le L \sqrt{h \log(1/h)}$ khi $h \le \frac12$. Vì $m \le \log(1/h) / \log 2$, khẳng định được chứng minh. Kết quả chính xác của Lévy là $\limsup_{h \downarrow 0} \sup_{\lvert t - s \rvert \le h} \lvert B_t - B_s \rvert / \sqrt{2h \log(1/h)} = 1$ hầu chắc chắn.
+Cho $2^{-m-1} < h \le 2^{-m}$, nên $m \le \log_2(1/h)$. Tổng các cận theo độ dốc với $N \le n \le m$ không vượt quá $C_1 h \sqrt{m} \, 2^{m/2} \le C_1 \sqrt{m h}$, vì các số hạng tăng theo cấp số nhân. Tổng các cận theo chiều cao với $n > m$ không vượt quá $C_2 \sqrt{m} \, 2^{-m/2} \le C_2 \sqrt{2 m h}$. Hữu hạn hàm $F_n$ với $n < N$ là Lipschitz với một hằng số ngẫu nhiên $L$, và $L h \le L \sqrt{h \log(1/h)}$ khi $h \le \frac12$. Vì $m \le \log(1/h) / \log 2$, khẳng định được chứng minh. Kết quả chính xác của Lévy là $\limsup_{h \downarrow 0} \sup_{\lvert t - s \rvert \le h} \lvert B_t - B_s \rvert / \sqrt{2h \log(1/h)} = 1$ hầu chắc chắn.
 :::
 
 ::: solution exr:brown-grid-max

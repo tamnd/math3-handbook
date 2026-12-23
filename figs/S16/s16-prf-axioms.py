@@ -21,7 +21,11 @@ def ray(o, deg, r):
     return (o[0] + r * math.cos(math.radians(deg)), o[1] + r * math.sin(math.radians(deg)))
 
 
-@figure("s16-prf-ruler", size=(FULL, 0.85))
+ALT_PRF_RULER = ("A number line with ticks numbered from minus 3 to 6. Dots mark A at minus 1, B halfway between 1 "
+                 "and 2, and C at 4.")
+
+
+@figure("s16-prf-ruler", size=(FULL, 0.85), alt=ALT_PRF_RULER)
 def ruler(c):
     c.segment((-3.3, 0), (6.3, 0), arrow="<->", width=0.8)
     for k in range(-3, 7):
@@ -35,7 +39,12 @@ def ruler(c):
     assert ab + bc == ac == 5.0
 
 
-@figure("s16-prf-sides", size=(2.6, 1.6))
+ALT_PRF_SIDES = ("A horizontal line l. The region above it is shaded and labelled side 1; the region below is "
+                 "labelled side 2. P and Q are above l, joined by a segment. R is below l; the segment PR crosses l "
+                 "at X.")
+
+
+@figure("s16-prf-sides", size=(2.6, 1.6), alt=ALT_PRF_SIDES)
 def sides(c):
     c.region([(-0.2, 0), (4.2, 0), (4.2, 1.5), (-0.2, 1.5)], color="series1")
     c.segment((-0.2, 0), (4.2, 0), width=0.9)
@@ -54,7 +63,12 @@ def sides(c):
     c.text((3.6, -0.8), "side 2", size="small")
 
 
-@figure("s16-prf-angle", size=(FULL, 1.6), panels=2)
+ALT_PRF_ANGLE = ("(a) the interior of the angle: rays OA to the right and OB up to the right from O, the region "
+                 "between them shaded; D inside it, on a dashed ray from O. (b) a linear pair, x + y = 180: a line "
+                 "AOB with a ray OC rising to the right; arc x marks angle AOC, arc y angle COB.")
+
+
+@figure("s16-prf-angle", size=(FULL, 1.6), panels=2, alt=ALT_PRF_ANGLE)
 def angle(a, b):
     O = (0, 0)
     A, B = ray(O, 0, 2.6), ray(O, 62, 2.4)
@@ -80,7 +94,12 @@ def angle(a, b):
     b.caption = "a linear pair: $x + y = 180$"
 
 
-@figure("s16-prf-vertical", size=(2.4, 1.6))
+ALT_PRF_VERTICAL = ("Lines AB and CD cross at O: A at the lower left, B upper right, C upper left, D lower right. "
+                    "Arcs at O mark angle 1 between OA and OC, angle 2 between OC and OB, and angle 3 between OB "
+                    "and OD.")
+
+
+@figure("s16-prf-vertical", size=(2.4, 1.6), alt=ALT_PRF_VERTICAL)
 def vertical(c):
     O = (0, 0)
     A, B = ray(O, 200, 1.8), ray(O, 20, 1.8)
@@ -94,7 +113,12 @@ def vertical(c):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-prf-perpendicular", size=(2.6, 1.7))
+ALT_PRF_PERPENDICULAR = ("A horizontal line l with A at the left and P near the middle. A vertical line m through P "
+                         "has a right-angle mark and Q on it. A dashed line n through P tilts slightly to the "
+                         "right, with R on it near Q.")
+
+
+@figure("s16-prf-perpendicular", size=(2.6, 1.7), alt=ALT_PRF_PERPENDICULAR)
 def perpendicular(c):
     P = (0, 0)
     c.segment((-1.9, 0), (1.9, 0), arrow="<->")

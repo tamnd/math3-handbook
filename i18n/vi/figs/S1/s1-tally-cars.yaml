@@ -1,3 +1,5 @@
 # The labels of figs/S1/s1-tally-cars.py in Vietnamese.
 '(a)~the cars': '(a)~các ô tô'
 '(b)~the marks': '(b)~các vạch đếm'
+alt:
+  s1-tally-cars: 'Một con đường có hai làn xe, mỗi làn 4 ô tô, tất cả 8 ô tô. Bên cạnh là các vạch đếm: 4 vạch đứng có vạch thứ năm gạch ngang qua, rồi thêm 3 vạch nữa.'

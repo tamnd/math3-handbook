@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.52pt" height="122.18pt" viewBox="0 0 361.52 122.18">
 <!-- figure s2-break-practice from figs/S2/s2-break-practice.py, function practice; fig:break-practice -->
-<metadata id="m3-figure">{"name": "s2-break-practice", "source": "figs/S2/s2-break-practice.py", "function": "practice", "labels": ["fig:break-practice"], "sha256": "40eb4966f71cad3e646f13f2c7cadde497883407d674bd1a554446acd503f2e4"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-practice", "source": "figs/S2/s2-break-practice.py", "function": "practice", "labels": ["fig:break-practice"], "sha256": "5480aaa38c1476411e07238f6231ee2776ea45ff09004cf623f1f7d6e0f85432", "alt": "Three subtractions in columns, side by side. (a) 74 minus 38, with 44 under the line. (b) 61 minus 25, with the 6 crossed out to 5 and the 1 crossed out to 11, and 36 under the line. (c) 245 minus 163, with the 4 crossed out to 14 and the 2 not changed, and 182 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

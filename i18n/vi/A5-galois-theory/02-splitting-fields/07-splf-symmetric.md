@@ -27,22 +27,22 @@ vì hệ số của $t^{n-k}$ gom một tích của $k$ trong các $x_i$ cho m�
 
 ## Định lý cơ bản
 
-Chứng minh sắp thứ tự các đơn thức. Viết $x^a = x_1^{a_1}\cdots x_n^{a_n}$ với $a = (a_1, \dots, a_n)$. Sắp các số mũ theo thứ tự từ điển: $a > b$ khi phần tử khác không đầu tiên của $a - b$ là dương. Vậy $x^3 > x^2y^5 > x^2y > xyz$. Đây là một thứ tự toàn phần, và nó tôn trọng phép nhân: nếu $a > b$ thì $a + c > b + c$. Số hạng cao nhất của một $p$ khác không là số hạng $c\,x^a$ của nó với $a$ lớn nhất. Số hạng cao nhất của một tích là tích của các số hạng cao nhất. Điều này cần tích của các hệ số cao nhất khác không, điều đúng khi $R$ là một miền nguyên, hoặc khi một trong các hệ số đó bằng 1.
+Chứng minh sắp thứ tự các đơn thức. Viết $x^a = x_1^{a_1}\cdots x_n^{a_n}$ với $a = (a_1, \dots, a_n)$. Sắp các số mũ theo thứ tự từ điển: $a > b$ khi phần tử khác không đầu tiên của $a - b$ là dương. Vậy $x^3 > x^2y^5 > x^2y > xyz$. Đây là một thứ tự toàn phần, và nó tôn trọng phép nhân: nếu $a > b$ thì $a + c > b + c$. Hạng tử cao nhất của một $p$ khác không là hạng tử $c\,x^a$ của nó với $a$ lớn nhất. Hạng tử cao nhất của một tích là tích của các hạng tử cao nhất. Điều này cần tích của các hệ số cao nhất khác không, điều đúng khi $R$ là một miền nguyên, hoặc khi một trong các hệ số đó bằng 1.
 
-Hai sự kiện về số hạng cao nhất dẫn dắt chứng minh.
+Hai sự kiện về hạng tử cao nhất dẫn dắt chứng minh.
 
-1. Nếu $p$ đối xứng với số hạng cao nhất $c\,x^a$, thì $a_1 \geq a_2 \geq \dots \geq a_n$. Thật vậy, nếu $a_i < a_{i+1}$, thì đổi chỗ $x_i$ và $x_{i+1}$ cho số hạng $c\,x^{a'}$ của $p$ với $a_i$ và $a_{i+1}$ đổi chỗ. Khi đó $a' > a$, mâu thuẫn với cách chọn $a$.
-2. Số hạng cao nhất của $e_k$ là $x_1x_2\cdots x_k$. Vậy số hạng cao nhất của $e_1^{b_1}e_2^{b_2}\cdots e_n^{b_n}$ là
+1. Nếu $p$ đối xứng với hạng tử cao nhất $c\,x^a$, thì $a_1 \geq a_2 \geq \dots \geq a_n$. Thật vậy, nếu $a_i < a_{i+1}$, thì đổi chỗ $x_i$ và $x_{i+1}$ cho hạng tử $c\,x^{a'}$ của $p$ với $a_i$ và $a_{i+1}$ đổi chỗ. Khi đó $a' > a$, mâu thuẫn với cách chọn $a$.
+2. Hạng tử cao nhất của $e_k$ là $x_1x_2\cdots x_k$. Vậy hạng tử cao nhất của $e_1^{b_1}e_2^{b_2}\cdots e_n^{b_n}$ là
 $$ x_1^{b_1 + b_2 + \dots + b_n}\, x_2^{b_2 + \dots + b_n} \cdots x_n^{b_n} . $$
 
-Cho $a_1 \geq \dots \geq a_n$, cách chọn $b_i = a_i - a_{i+1}$ (với $a_{n+1} = 0$) làm cho số hạng cao nhất này bằng $x^a$. Vậy trừ $c\,e_1^{b_1}\cdots e_n^{b_n}$ khỏi $p$ sẽ loại bỏ số hạng cao nhất của nó.
+Cho $a_1 \geq \dots \geq a_n$, cách chọn $b_i = a_i - a_{i+1}$ (với $a_{n+1} = 0$) làm cho hạng tử cao nhất này bằng $x^a$. Vậy trừ $c\,e_1^{b_1}\cdots e_n^{b_n}$ khỏi $p$ sẽ loại bỏ hạng tử cao nhất của nó.
 
 ::: theorem thm:splf-symmetric-fundamental (Định lý cơ bản về đa thức đối xứng)
 Mọi đa thức đối xứng $p \in R[x_1, \dots, x_n]$ là một đa thức theo $e_1, \dots, e_n$ với hệ số trong $R$: có $q \in R[y_1, \dots, y_n]$ với $p = q(e_1, \dots, e_n)$. Đa thức $q$ là duy nhất.
 :::
 
 ::: proof
-Sự tồn tại. Cho $p \neq 0$ đối xứng có bậc toàn phần $d$, với số hạng cao nhất $c\,x^a$. Theo sự kiện 1, $a_1 \geq \dots \geq a_n$. Với $b_i = a_i - a_{i+1}$, đặt $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$. Theo sự kiện 2, $p'$ không có số hạng $x^a$, nên nó bằng không hoặc số mũ cao nhất của nó nhỏ hơn $a$. Nó đối xứng, và bậc toàn phần của nó nhiều nhất là $d$, vì $e_1^{b_1}\cdots e_n^{b_n}$ thuần nhất bậc $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$. Có hữu hạn số mũ có bậc toàn phần nhiều nhất là $d$, nên lặp lại bước này sẽ đi tới 0 sau hữu hạn bước. Cộng các số hạng đã trừ đi viết $p$ thành một đa thức theo các $e_k$.
+Sự tồn tại. Cho $p \neq 0$ đối xứng có bậc toàn phần $d$, với hạng tử cao nhất $c\,x^a$. Theo sự kiện 1, $a_1 \geq \dots \geq a_n$. Với $b_i = a_i - a_{i+1}$, đặt $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$. Theo sự kiện 2, $p'$ không có hạng tử $x^a$, nên nó bằng không hoặc số mũ cao nhất của nó nhỏ hơn $a$. Nó đối xứng, và bậc toàn phần của nó nhiều nhất là $d$, vì $e_1^{b_1}\cdots e_n^{b_n}$ thuần nhất bậc $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$. Có hữu hạn số mũ có bậc toàn phần nhiều nhất là $d$, nên lặp lại bước này sẽ đi tới 0 sau hữu hạn bước. Cộng các hạng tử đã trừ đi viết $p$ thành một đa thức theo các $e_k$.
 
 Tính duy nhất. Chỉ cần chỉ ra rằng $q(e_1, \dots, e_n) \neq 0$ với $q \neq 0$. Cho $q = \sum c_b\,y^b$. Theo sự kiện 2, $b \mapsto (b_1 + \dots + b_n, b_2 + \dots + b_n, \dots, b_n)$ là số mũ cao nhất của $e^b = e_1^{b_1}\cdots e_n^{b_n}$, và ánh xạ này là đơn ánh. Vậy các tích $e^b$ với $c_b \neq 0$ có các số mũ cao nhất phân biệt. Số mũ lớn nhất trong chúng chỉ xuất hiện trong một $e^b$, với hệ số $c_b \neq 0$, và không số hạng nào khác triệt tiêu nó.
 :::
@@ -52,22 +52,22 @@ Chứng minh là một thuật toán. @fig:splf-symmetric-reduction chạy nó t
 ::: algorithm alg:splf-symmetric-reduce (Một đa thức đối xứng theo các đa thức đối xứng sơ cấp)
 1. đặt $q = 0$
 2. trong khi $p \neq 0$
-3. | cho $c\,x^a$ là số hạng cao nhất của $p$, với $a_1 \geq \dots \geq a_n$
+3. | cho $c\,x^a$ là hạng tử cao nhất của $p$, với $a_1 \geq \dots \geq a_n$
 4. | đặt $b_i = a_i - a_{i+1}$ với $i = 1, \dots, n$, với $a_{n+1} = 0$
 5. | cộng $c\,y_1^{b_1}\cdots y_n^{b_n}$ vào $q$, và trừ $c\,e_1^{b_1}\cdots e_n^{b_n}$ khỏi $p$
 6. trả về $q$
 :::
 
 ::: example ex:splf-sum-cubes (Tổng của ba lập phương)
-Cho $p = x^3 + y^3 + z^3$. Số hạng cao nhất của nó là $x^3$, với $a = (3, 0, 0)$ và $b = (3, 0, 0)$. Vì $e_1^3 = p + 3\sum x^2y + 6xyz$, trong đó $\sum x^2y$ là tổng của sáu số hạng $x^2y, x^2z, y^2x, y^2z, z^2x, z^2y$,
+Cho $p = x^3 + y^3 + z^3$. Hạng tử cao nhất của nó là $x^3$, với $a = (3, 0, 0)$ và $b = (3, 0, 0)$. Vì $e_1^3 = p + 3\sum x^2y + 6xyz$, trong đó $\sum x^2y$ là tổng của sáu hạng tử $x^2y, x^2z, y^2x, y^2z, z^2x, z^2y$,
 $$ p - e_1^3 = -3\textstyle\sum x^2y - 6xyz . $$
-Số hạng cao nhất của nó là $-3x^2y$, với $a = (2, 1, 0)$ và $b = (1, 1, 0)$. Vì $e_1e_2 = \sum x^2y + 3xyz$,
+Hạng tử cao nhất của nó là $-3x^2y$, với $a = (2, 1, 0)$ và $b = (1, 1, 0)$. Vì $e_1e_2 = \sum x^2y + 3xyz$,
 $$ p - e_1^3 + 3e_1e_2 = 3xyz = 3e_3 . $$
 Vậy $x^3 + y^3 + z^3 = e_1^3 - 3e_1e_2 + 3e_3$.
 :::
 
 ::: figure fig:splf-symmetric-reduction {fig=a5-splf-symmetric-reduction width=0.95}
-Thuật toán số hạng cao nhất trên $x^3 + y^3 + z^3$. Các số mũ $(a_1, a_2, a_3)$ bậc 3 với $a_1 \geq a_2 \geq a_3$ được liệt kê theo thứ tự từ điển từ trái sang phải: $(3,0,0)$, $(2,1,0)$, $(1,1,1)$. Mỗi bước loại bỏ số hạng cao nhất, và số hạng cao nhất tiếp theo nhỏ hơn. Ba bước trừ đi $e_1^3$, $-3e_1e_2$ và $3e_3$.
+Thuật toán hạng tử cao nhất trên $x^3 + y^3 + z^3$. Các số mũ $(a_1, a_2, a_3)$ bậc 3 với $a_1 \geq a_2 \geq a_3$ được liệt kê theo thứ tự từ điển từ trái sang phải: $(3,0,0)$, $(2,1,0)$, $(1,1,1)$. Mỗi bước loại bỏ hạng tử cao nhất, và hạng tử cao nhất tiếp theo nhỏ hơn. Ba bước trừ đi $e_1^3$, $-3e_1e_2$ và $3e_3$.
 :::
 
 Hàm `Reduce` của gói `symmetric` chạy thuật toán với các hệ số hữu tỉ chính xác, và ghi lại mỗi bước.

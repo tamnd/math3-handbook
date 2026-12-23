@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.46pt" height="137.04pt" viewBox="0 0 201.46 137.04">
 <!-- figure s3-trn-factors from figs/S3/s3-trn-factors.py, function factors; fig:trn-factors -->
-<metadata id="m3-figure">{"name": "s3-trn-factors", "source": "figs/S3/s3-trn-factors.py", "function": "factors", "labels": ["fig:trn-factors"], "sha256": "7295a7aeb1e2cea22150a7a5b2e4082c956e25b39b008dd69c60652be9c79b21"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-factors", "source": "figs/S3/s3-trn-factors.py", "function": "factors", "labels": ["fig:trn-factors"], "sha256": "ffa35141f20139812b7fdbb55786ba74639b15f62f93d532019071d55142f3f6", "alt": "An array of 3 rows of 7 counters in a frame. A bracket along the top has 7 over it, and a bracket down the left side has 3 beside it. Under the array: 3 times 7 equals 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

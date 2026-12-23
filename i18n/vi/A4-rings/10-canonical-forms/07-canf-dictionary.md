@@ -10,8 +10,8 @@ A3 đã chứng minh định lý cấu trúc cho các nhóm abel hữu hạn sin
 
 | Nhóm abel, trên $\mathbb{Z}$ | Toán tử, trên $F[x]$ |
 | --- | --- |
-| một số nguyên $n > 0$ | một đa thức đơn khởi $f$ |
-| một số nguyên tố $p$ | một đa thức bất khả quy đơn khởi $q$ |
+| một số nguyên $n > 0$ | một đa thức monic $f$ |
+| một số nguyên tố $p$ | một đa thức bất khả quy monic $q$ |
 | một nhóm abel hữu hạn $G$ | môđun $V_T$ của một toán tử |
 | nhóm cyclic $\mathbb{Z}/n$ | $F[x]/(f)$, với $x$ tác động bởi ma trận đồng hành $C(f)$ |
 | cấp $\lvert G \rvert$ | đa thức đặc trưng $\chi_T$ |
@@ -40,7 +40,7 @@ $$ J_4(0), \quad J_3(0) \oplus J_1(0), \quad J_2(0) \oplus J_2(0), \quad J_2(0) 
 Phân hoạch $2 + 2$ cho $\mathbb{Z}/p^2 \oplus \mathbb{Z}/p^2$ và ma trận $N_1$ của @ex:canf-similar-pair. Phân hoạch $2 + 1 + 1$ cho $N_2$. Số phần tử bị $p$ triệt tiêu trong nhóm, $p^{\,\text{số phần}}$, khớp với số chiều của hạt nhân của ma trận, tức là số phần.
 :::
 
-Từ điển có giới hạn. Vành $\mathbb{Z}/p$ là một trường có $p$ phần tử, nhưng $F[x]/(q)$ là một trường có số chiều $\deg q$ trên $F$, và nó vô hạn khi $F$ vô hạn. Vậy cấp của một nhóm là một số, còn bạn đồng hành của nó là một đa thức có bậc là một số chiều. Các phần tử khả nghịch của $\mathbb{Z}$ là $\pm 1$, còn các phần tử khả nghịch của $F[x]$ là mọi hằng số khác không. Mỗi điều là lý do cho một lựa chọn: phần tử sinh dương ở một bên, phần tử sinh đơn khởi ở bên kia.
+Từ điển có giới hạn. Vành $\mathbb{Z}/p$ là một trường có $p$ phần tử, nhưng $F[x]/(q)$ là một trường có số chiều $\deg q$ trên $F$, và nó vô hạn khi $F$ vô hạn. Vậy cấp của một nhóm là một số, còn bạn đồng hành của nó là một đa thức có bậc là một số chiều. Các phần tử khả nghịch của $\mathbb{Z}$ là $\pm 1$, còn các phần tử khả nghịch của $F[x]$ là mọi hằng số khác không. Mỗi điều là lý do cho một lựa chọn: phần tử sinh dương ở một bên, phần tử sinh monic ở bên kia.
 
 ::: pitfall
 Từ điển đối chiếu các môđun, chứ không đối chiếu từng phần tử của chúng. Nhóm $\mathbb{Z}/4$ có $4$ phần tử, còn bạn đồng hành $F[x]/(x^2)$ của nó với $F = \mathbb{Q}$ có vô hạn phần tử. Cái tương ứng là cấu trúc các môđun con và các bất biến của định lý cấu trúc.

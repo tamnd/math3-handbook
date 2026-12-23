@@ -18,7 +18,7 @@ với [[natural-log|lôgarit tự nhiên]] $\ln$. Hai sự kiện làm cho số 
 Với mọi số thực $x \ne 0$, $e^x > 1 + x$. Chương 6 đã chứng minh điều này với $x = \pm\frac1k$, $k$ là một số nguyên dương (@prop:enum-above). N1 Giải tích chứng minh nó với mọi $x$, và ta lấy kết quả từ đó.
 :::
 
-::: proposition prop:hlf-ln-bounds (Các chặn của lôgarit của 1 + r)
+::: proposition prop:hlf-ln-bounds (Các cận của lôgarit của 1 + r)
 Cho $r > -1$ với $r \ne 0$. Khi đó
 $$ \frac{r}{1 + r} < \ln(1 + r) < r. $$
 :::
@@ -36,7 +36,7 @@ $$ \ln(1 + r) > 1 - \frac{1}{1 + r} = \frac{r}{1 + r}. $$
 
 ## Quy tắc và sai số của nó
 
-::: theorem thm:hlf-seventy-bounds (Các chặn của thời gian nhân đôi)
+::: theorem thm:hlf-seventy-bounds (Các cận của thời gian nhân đôi)
 Cho một đại lượng tăng $p$ % trong mỗi kỳ, với $p > 0$. Thời gian nhân đôi $T$ của nó, tính theo số kỳ, thỏa mãn
 $$ \frac{100 \ln 2}{p} < T < \frac{100 \ln 2}{p} + \ln 2. $$
 :::

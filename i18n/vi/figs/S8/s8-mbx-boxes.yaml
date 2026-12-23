@@ -3,3 +3,9 @@
 'take 2 cubes off each side': 'lấy 2 khối ra khỏi mỗi bên'
 'share each side into 3 equal parts': 'chia mỗi bên thành 3 phần bằng nhau'
 'level: both sides weigh the same': 'thăng bằng: hai bên nặng như nhau'
+alt:
+  s8-mbx-opening: 'Một cân đĩa thăng bằng. Đĩa bên trái có một cái túi ghi dấu chấm hỏi và 7 khối lập phương. Đĩa bên phải có 15 khối lập phương xếp thành 3 hàng, mỗi hàng 5 khối. Bên cạnh, một tấm thẻ ghi ô trống + 7 = 15, kèm dòng chữ thăng bằng: hai bên nặng như nhau.'
+  s8-mbx-box: 'Bốn sơ đồ đoạn thẳng. (a) Ô trống + 7 = 15: một phần ô trống nét đứt và một phần 7, có dấu ngoặc ghi 15 bao cả hai. (b) Ô trống trừ 4 = 9: các phần 9 và 4, có dấu ngoặc ghi ô trống bao cả hai. (c) 4 nhân ô trống = 28: bốn phần ô trống nét đứt bằng nhau dưới dấu ngoặc ghi 28. (d) Ô trống chia 3 = 6: ba phần 6 dưới dấu ngoặc ghi ô trống.'
+  s8-mbx-equal: 'Hai đoạn thẳng dài bằng nhau, đoạn này trên đoạn kia, bên phải có dấu ngoặc ghi 12. Ở trên, 8 + 4: các phần 8 và 4. Ở dưới, ô trống + 5: một phần ô trống nét đứt và một phần 5. Phần ô trống ngắn hơn phần 8 ở trên nó.'
+  s8-mbx-balance: 'Ba cân đĩa thăng bằng, cân này dưới cân kia. (a) 3 nhân ô trống + 2 = 14: bên trái 3 túi ghi dấu chấm hỏi và 2 khối lập phương, bên phải 14 khối lập phương. (b) 3 nhân ô trống = 12: 2 khối bên trái và 2 khối bên phải giờ là các chỗ trống nét đứt. (c) Ô trống = 4: bên trái 1 túi, bên phải 4 khối lập phương.'
+  s8-mbx-tip: 'Một cái cân bị nghiêng: đĩa bên phải thấp hơn. Đĩa bên trái có 3 túi ghi dấu chấm hỏi và 2 chỗ trống nét đứt, nơi trước đó có các khối lập phương. Đĩa bên phải vẫn có 14 khối lập phương.'

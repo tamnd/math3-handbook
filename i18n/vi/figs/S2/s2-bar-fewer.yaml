@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-bar-fewer.py in Vietnamese.
 'Ben': 'Ben'
 'Kim': 'Kim'
+alt:
+  s2-bar-fewer: Hai đoạn thẳng bắt đầu ở cùng một chỗ bên trái. Đoạn của Ben ở trên dài hơn, bên trong có một dấu chấm hỏi. Đoạn của Kim ở dưới ghi 60, nối tiếp là một ô nét đứt, bên dưới có dấu ngoặc ghi 25.

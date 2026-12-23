@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.35pt" height="129.05pt" viewBox="0 0 184.35 129.05">
 <!-- figure s16-ctr-centroid from figs/S16/s16-ctr-figs.py, function centroid_fig; fig:ctr-centroid -->
-<metadata id="m3-figure">{"name": "s16-ctr-centroid", "source": "figs/S16/s16-ctr-figs.py", "function": "centroid_fig", "labels": ["fig:ctr-centroid"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-centroid", "source": "figs/S16/s16-ctr-figs.py", "function": "centroid_fig", "labels": ["fig:ctr-centroid"], "sha256": "6c549e8c61901fd831a32590749fa6ab8899282f13665753747699f89e959dfb", "alt": "ABC with the midpoints D of BC, E of CA and F of AB; one, two and three ticks mark the halves of AB, CA and BC. The medians meet at G; FE is drawn; GFE above G and GBC below are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

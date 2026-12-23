@@ -23,7 +23,12 @@ def rule(n):
 PTS = [(n, rule(n)) for n in range(1, 6)]
 
 
-@figure("s8-drw-opening", size=(FULL, 2.6), panels=2, ratios=(1, 1.25))
+ALT_DRW_OPENING = ("(a) Rows of squares made of sticks, labelled 1 square: 4 sticks, 2 squares: 7 sticks, 3 "
+                   "squares: 10 sticks. (b) A grid with squares 0 to 5 across and sticks 0 to 18 up, in steps of 2. "
+                   "Five dots stand at 4, 7, 10, 13 and 16 above 1 to 5, and a ruler lies along them.")
+
+
+@figure("s8-drw-opening", size=(FULL, 2.6), panels=2, ratios=(1, 1.25), alt=ALT_DRW_OPENING)
 def opening(a, b):
     kid(a)
     for k, n in enumerate((1, 2, 3)):
@@ -53,7 +58,13 @@ def opening(a, b):
     b.caption = "the points of the table"
 
 
-@figure("s8-drw-plot", size=(FULL, 2.6))
+ALT_DRW_PLOT = ("Left: a table with squares 1 to 5 and sticks 4, 7, 10, 13 and 16; the column 3 and 10 is tinted. "
+                "An arrow goes from it to a grid on the right, squares across and sticks up. There the point (3, "
+                "10) is large, with dashed lines down to 3 and across to 10. Four small dots show the other "
+                "columns.")
+
+
+@figure("s8-drw-plot", size=(FULL, 2.6), alt=ALT_DRW_PLOT)
 def plot(c):
     kid(c)
     # the table, upper left
@@ -78,7 +89,12 @@ def plot(c):
     c.arrow((cx, y0 - 2 * h - 0.05), (ch.P(3, 10)[0] - 0.25, ch.P(3, 10)[1] - 0.05), color="accent", width=0.8)
 
 
-@figure("s8-drw-stairs", size=(3.8, 2.9))
+ALT_DRW_STAIRS = ("A grid with input 0 to 5 across and output 0 to 16 up. Six dots at (0, 1), (1, 4), (2, 7), (3, "
+                  "10), (4, 13) and (5, 16) lie on a dashed straight line. A staircase goes from dot to dot: each "
+                  "stair is 1 across and then 3 up, and each rise is labelled 3.")
+
+
+@figure("s8-drw-stairs", size=(3.8, 2.9), alt=ALT_DRW_STAIRS)
 def stairs(c):
     kid(c)
     ch = Chart(c, 5, 16, ystep=2, ux=0.75, uy=0.3, xname="input", yname="output")
@@ -90,7 +106,12 @@ def stairs(c):
     ch.dots(pts)
 
 
-@figure("s8-drw-curve", size=(3.8, 3.0))
+ALT_DRW_CURVE = ("A grid with input 0 to 5 across and output 0 to 25 up. Filled dots for 3n + 1, from (0, 1) to (5, "
+                 "16), lie on a solid straight line. Rings for n times n, at (1, 1), (2, 4), (3, 9), (4, 16) and "
+                 "(5, 25), lie on a dashed curve that bends up and crosses the line between 3 and 4.")
+
+
+@figure("s8-drw-curve", size=(3.8, 3.0), alt=ALT_DRW_CURVE)
 def curve(c):
     kid(c)
     ch = Chart(c, 5, 25, ystep=5, ux=0.75, uy=0.5, xname="input", yname="output")

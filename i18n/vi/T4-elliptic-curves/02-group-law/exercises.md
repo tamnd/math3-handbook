@@ -67,7 +67,7 @@ Hãy hoàn thành chứng minh của @thm:glaw-j-classifies: với các dạng r
 :::
 
 ::: exercise exr:glaw-real-circles {level=3}
-Cho $E$ là $y^2 = x^3 + ax + b$ trên $\mathbb{R}$. Chứng minh rằng $E(\mathbb{R})$ là $\mathbb{R}/\mathbb{Z}$ hoặc $\mathbb{R}/\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$. (a) Chứng minh rằng lưới $\Lambda$ của $E$ thỏa mãn $\bar\Lambda = \Lambda$. (b) Chứng minh rằng các điểm thực đến từ các $z$ với $\bar z - z \in \Lambda$. (c) Tìm nhóm con này của $\mathbb{C}/\Lambda$ khi $\Lambda$ là lưới chữ nhật và khi không phải. (d) Ghép hai trường hợp với dấu của $\Delta$.
+Cho $E$ là $y^2 = x^3 + ax + b$ trên $\mathbb{R}$. Chứng minh rằng $E(\mathbb{R})$ là $\mathbb{R}/\mathbb{Z}$ hoặc $\mathbb{R}/\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$. (a) Chứng minh rằng dàn $\Lambda$ của $E$ thỏa mãn $\bar\Lambda = \Lambda$. (b) Chứng minh rằng các điểm thực đến từ các $z$ với $\bar z - z \in \Lambda$. (c) Tìm nhóm con này của $\mathbb{C}/\Lambda$ khi $\Lambda$ là dàn chữ nhật và khi không phải. (d) Ghép hai trường hợp với dấu của $\Delta$.
 :::
 
 ::: exercise exr:glaw-poincare {level=4 source=poincare1901}

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:hodg-examples
 1. Mọi góc trở thành một đỉnh $q$, vì một cạnh độ dài $1$ không bị cắt ở chỗ nào khác. Mỗi hình vuông trong $3$ hình vuông có $4$ cạnh, được dán theo từng cặp, nên có $6$ cạnh. Khi đó $\chi = 1 - 6 + 3 = -2$ và $g = 2$.
 2. Ta có $2g - 2 = 2$. Dạng $dz$ không có không điểm ngoài $q$ và có một không điểm cấp $2$ tại $q$.
-3. Ta có $J(\varphi) = \int_{-1}^1 x^2 / 4 \, dx = 1/6$. Với $\varepsilon = 0.1$, chặn bằng $0.1 / (2 \arctan 10) \approx 0.034$.
+3. Ta có $J(\varphi) = \int_{-1}^1 x^2 / 4 \, dx = 1/6$. Với $\varepsilon = 0.1$, cận bằng $0.1 / (2 \arctan 10) \approx 0.034$.
 :::
 
 ::: answer chk:hodg-harmonic
@@ -69,8 +69,8 @@ reviewed_by: ""
 
 ::: solution exr:hodg-l-cover
 1. Với $dz = dx + i \, dy$, hàm dưới dấu tích phân bằng $1 + 1 = 2$, nên $\| dz \|^2$ bằng hai lần diện tích, tức là $2 (1 + a + b)$.
-2. Mọi phép tịnh tiến dùng để dán đều là tịnh tiến theo $1$, $1 + a$, $i$ hoặc $i (1 + b)$, và các số này nằm trong lưới. Vậy ánh xạ xác định tốt, và nó chỉnh hình trong các bản đồ $z$. Tại $q$, nó có dạng $w \mapsto w^3$. Một điểm tổng quát của xuyến có một tạo ảnh trong mỗi hình vuông đơn vị trong $1 + a + b$ hình vuông đơn vị của $P$, nên bậc là $1 + a + b$. Điểm phân nhánh duy nhất là $q$ với $e_q = 3$, vì ở những chỗ khác $z$ là một bản đồ. Công thức trở thành $2 = (1 + a + b) \cdot 0 + 2$.
-3. Hàm $\wp \circ f$ ứng với lưới $\mathbb{Z} + i \mathbb{Z}$.
+2. Mọi phép tịnh tiến dùng để dán đều là tịnh tiến theo $1$, $1 + a$, $i$ hoặc $i (1 + b)$, và các số này nằm trong dàn. Vậy ánh xạ xác định tốt, và nó chỉnh hình trong các bản đồ $z$. Tại $q$, nó có dạng $w \mapsto w^3$. Một điểm tổng quát của xuyến có một nghịch ảnh trong mỗi hình vuông đơn vị trong $1 + a + b$ hình vuông đơn vị của $P$, nên bậc là $1 + a + b$. Điểm phân nhánh duy nhất là $q$ với $e_q = 3$, vì ở những chỗ khác $z$ là một bản đồ. Công thức trở thành $2 = (1 + a + b) \cdot 0 + 2$.
+3. Hàm $\wp \circ f$ ứng với dàn $\mathbb{Z} + i \mathbb{Z}$.
 :::
 
 ::: solution exr:hodg-split

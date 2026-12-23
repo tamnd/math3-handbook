@@ -189,7 +189,7 @@ example (B : ℝ≥0 → Ω → ℝ) (hB : IsBrownianReal B P) :
 
 ::: solution exr:bpth-median
 1. Đặt $q_n = \mathbb{P}(\lvert Z_1 \rvert > m_n)$. Khi đó $(1 - q_n)^n = \frac12$, nên $q_n = 1 - 2^{-1/n}$ và $n q_n \to \log 2$.
-2. Ta có $m_n \to \infty$, và theo @lem:bpth-tails, $q_n = \sqrt{2/\pi} \; m_n^{-1} e^{-m_n^2/2} (1 + o(1))$. Lấy logarit trong phần 1: $\frac12 m_n^2 + \log m_n = \log n + O(1)$. Vậy $m_n^2 \sim 2 \log n$ và $\log m_n = \frac12 \log \log n + O(1)$. Thế điều này vào để được $m_n^2 = 2 \log n - \log \log n + O(1)$. Chia cho $2 \log n$ rồi lấy căn bậc hai.
+2. Ta có $m_n \to \infty$, và theo @lem:bpth-tails, $q_n = \sqrt{2/\pi} \; m_n^{-1} e^{-m_n^2/2} (1 + o(1))$. Lấy lôgarit trong phần 1: $\frac12 m_n^2 + \log m_n = \log n + O(1)$. Vậy $m_n^2 \sim 2 \log n$ và $\log m_n = \frac12 \log \log n + O(1)$. Thế điều này vào để được $m_n^2 = 2 \log n - \log \log n + O(1)$. Chia cho $2 \log n$ rồi lấy căn bậc hai.
 3. Với $n = 2^{20}$ ta có $\log n = 13.863$ và $\log \log n = 2.629$, nên công thức bỏ số hạng cuối cho $0.953$. Thương chính xác là $0.944$. Hiệu $0.009$ nhỏ hơn $1 / \log n = 0.072$.
 :::
 

@@ -40,7 +40,7 @@ Ngoài ra $\frac12 N_h^2 = \frac12 (N_g \circ f)^2 f'^2 + (N_g \circ f) N_f f' +
 @fig:logi-schwarzian cho thấy $S f_\mu$ và $S(f_\mu^2)$. Hàm thứ hai có ba đáy, tại ba điểm tới hạn của $f_\mu^2$: điểm $\frac12$, và hai điểm mà $f_\mu$ ánh xạ tới $\frac12$.
 
 ::: figure fig:logi-schwarzian {fig=n10-logi-schwarzian panels=2 width=1.0}
-Đạo hàm Schwarz trên thang logarit, từ $-1$ xuống tới $-10^4$. (a) $S f_\mu(x) = -6/(1 - 2x)^2$, như nhau với mọi $\mu$: nó bằng $-6$ tại hai đầu và dần tới $-\infty$ tại $\frac12$. (b) $S(f_\mu^2)$ với $\mu = 3.2$, được tính theo @eq:logi-composition. Nó âm ở mọi nơi nó được xác định, và nó dần tới $-\infty$ tại ba điểm tới hạn của $f_\mu^2$.
+Đạo hàm Schwarz trên thang lôgarit, từ $-1$ xuống tới $-10^4$. (a) $S f_\mu(x) = -6/(1 - 2x)^2$, như nhau với mọi $\mu$: nó bằng $-6$ tại hai đầu và dần tới $-\infty$ tại $\frac12$. (b) $S(f_\mu^2)$ với $\mu = 3.2$, được tính theo @eq:logi-composition. Nó âm ở mọi nơi nó được xác định, và nó dần tới $-\infty$ tại ba điểm tới hạn của $f_\mu^2$.
 :::
 
 ## Nguyên lý cực tiểu
@@ -52,21 +52,21 @@ Cho $f$ là $C^3$ trên một khoảng $J$ với $f' \ne 0$ và $S f < 0$ trên 
 :::
 
 ::: proof
-Giả sử $f' > 0$ trên $J$; nếu không thì thay $f$ bằng $-f$, hàm này có cùng đạo hàm Schwarz. Cho $x$ là một điểm trong mà tại đó $f'$ có một cực tiểu địa phương. Khi đó $f''(x) = 0$, và $S f(x) = f'''(x)/f'(x) < 0$ cho $f'''(x) < 0$. Vậy theo tiêu chuẩn đạo hàm cấp hai $f'$ có một cực đại địa phương chặt tại $x$, mâu thuẫn với cực tiểu địa phương.
+Giả sử $f' > 0$ trên $J$; nếu không thì thay $f$ bằng $-f$, hàm này có cùng đạo hàm Schwarz. Cho $x$ là một điểm trong mà tại đó $f'$ có một cực tiểu địa phương. Khi đó $f''(x) = 0$, và $S f(x) = f'''(x)/f'(x) < 0$ cho $f'''(x) < 0$. Vậy theo tiêu chuẩn đạo hàm cấp hai $f'$ có một cực đại địa phương ngặt tại $x$, mâu thuẫn với cực tiểu địa phương.
 :::
 
 ## Định lý Singer
 
-Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút của một ánh xạ liên tục $f$ của $[0, 1]$, sao cho mỗi $q_j$ là một điểm bất động hút của $f^m$ (@def:orb-attracting-point). *Miền hút* của $q_j$ là tập các điểm $x$ với $f^{mn}(x) \to q_j$ khi $n \to \infty$. Nó mở, vì nó là hợp các tạo ảnh qua $f^{mn}$ của một lân cận $U$ của $q_j$ như trong @def:orb-attracting-point. *Miền hút trực tiếp* của chu trình là hợp các thành phần của các miền hút này chứa các điểm $q_j$.
+Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút của một ánh xạ liên tục $f$ của $[0, 1]$, sao cho mỗi $q_j$ là một điểm bất động hút của $f^m$ (@def:orb-attracting-point). *Miền hút* của $q_j$ là tập các điểm $x$ với $f^{mn}(x) \to q_j$ khi $n \to \infty$. Nó mở, vì nó là hợp các nghịch ảnh qua $f^{mn}$ của một lân cận $U$ của $q_j$ như trong @def:orb-attracting-point. *Miền hút trực tiếp* của chu trình là hợp các thành phần của các miền hút này chứa các điểm $q_j$.
 
 ::: theorem thm:logi-singer (Định lý Singer)
 Cho $f \colon [0, 1] \to [0, 1]$ là $C^3$ với hữu hạn điểm tới hạn và $S f < 0$ tại mọi điểm khác. Khi đó miền hút trực tiếp của mọi chu trình hút của $f$ chứa một điểm tới hạn của $f$, hoặc điểm $0$, hoặc điểm $1$.
 :::
 
 ::: proof
-Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút, với $q_{j+1} = f(q_j)$, và cho $W_j$ là thành phần của miền hút của $q_j$ chứa $q_j$. Giả sử không $W_j$ nào chứa một điểm tới hạn của $f$, hay $0$ hay $1$. Ánh xạ $f$ đưa miền hút của $q_j$ vào miền hút của $q_{j+1}$, và $f(W_j)$ liên thông và chứa $q_{j+1}$, nên $f(W_j) \subseteq W_{j+1}$, với $W_m = W_0$. Cho $g = f^m$ và $W = W_0 = (a, b)$, một khoảng mở vì nó tránh $0$ và $1$. Khi đó $g(W) \subseteq W$, và $g' \ne 0$ trên $W$ theo quy tắc dây chuyền, vì $W, f(W), \ldots, f^{m-1}(W)$ không chứa điểm tới hạn nào. Vậy $g$ đơn điệu chặt trên $W$, và $S g < 0$ ở đó theo @prop:logi-schwarzian-composition.
+Cho $\{ q_0, \ldots, q_{m-1} \}$ là một chu trình hút, với $q_{j+1} = f(q_j)$, và cho $W_j$ là thành phần của miền hút của $q_j$ chứa $q_j$. Giả sử không $W_j$ nào chứa một điểm tới hạn của $f$, hay $0$ hay $1$. Ánh xạ $f$ đưa miền hút của $q_j$ vào miền hút của $q_{j+1}$, và $f(W_j)$ liên thông và chứa $q_{j+1}$, nên $f(W_j) \subseteq W_{j+1}$, với $W_m = W_0$. Cho $g = f^m$ và $W = W_0 = (a, b)$, một khoảng mở vì nó tránh $0$ và $1$. Khi đó $g(W) \subseteq W$, và $g' \ne 0$ trên $W$ theo quy tắc dây chuyền, vì $W, f(W), \ldots, f^{m-1}(W)$ không chứa điểm tới hạn nào. Vậy $g$ đơn điệu ngặt trên $W$, và $S g < 0$ ở đó theo @prop:logi-schwarzian-composition.
 
-Đầu mút $a$ không nằm trong miền hút của $q_0$, và $g(a) \in [a, b]$ do tính liên tục. Nếu $g(a)$ nằm trong $W$, thì do tính liên tục một lân cận của $a$ sẽ được ánh xạ vào $W$ và sẽ nằm trong miền hút, và thành phần $W$ sẽ lớn hơn. Vậy $g(a) \in \{ a, b \}$, và tương tự $g(b) \in \{ a, b \}$. Vì $g$ đơn điệu chặt trên $[a, b]$, nó ánh xạ $\{ a, b \}$ lên chính nó. Cho $h = g^2$. Nó tăng trên $[a, b]$, giữ cố định $a$, $q_0$ và $b$, và $S h < 0$ trên $W$. Trên $(a, q_0)$ ta có $h(x) > x$: nếu không, theo @lem:logi-monotone, quỹ đạo của $x$ dưới $h$ sẽ giảm tới một điểm bất động trong $[a, x]$, trong khi nó dần tới $q_0$. Tương tự $h(x) < x$ trên $(q_0, b)$. Theo định lý giá trị trung bình có $u \in (a, q_0)$ với $h'(u) = 1$ và $v \in (q_0, b)$ với $h'(v) = 1$.
+Đầu mút $a$ không nằm trong miền hút của $q_0$, và $g(a) \in [a, b]$ do tính liên tục. Nếu $g(a)$ nằm trong $W$, thì do tính liên tục một lân cận của $a$ sẽ được ánh xạ vào $W$ và sẽ nằm trong miền hút, và thành phần $W$ sẽ lớn hơn. Vậy $g(a) \in \{ a, b \}$, và tương tự $g(b) \in \{ a, b \}$. Vì $g$ đơn điệu ngặt trên $[a, b]$, nó ánh xạ $\{ a, b \}$ lên chính nó. Cho $h = g^2$. Nó tăng trên $[a, b]$, giữ cố định $a$, $q_0$ và $b$, và $S h < 0$ trên $W$. Trên $(a, q_0)$ ta có $h(x) > x$: nếu không, theo @lem:logi-monotone, quỹ đạo của $x$ dưới $h$ sẽ giảm tới một điểm bất động trong $[a, x]$, trong khi nó dần tới $q_0$. Tương tự $h(x) < x$ trên $(q_0, b)$. Theo định lý giá trị trung bình có $u \in (a, q_0)$ với $h'(u) = 1$ và $v \in (q_0, b)$ với $h'(v) = 1$.
 
 Vì $q_0$ hút dưới $h$, $h'(q_0) \le 1$, theo @prop:orb-repelling. Nếu $h'(q_0) < 1$, thì $h'$ đạt giá trị nhỏ nhất của nó trên $[u, v]$ tại một điểm trong. Nếu $h'(q_0) = 1$, thì hoặc giá trị nhỏ nhất nhỏ hơn $1$ và đạt tại một điểm trong, hoặc nó bằng $1$ và đạt tại $q_0$. Cả hai trường hợp đều mâu thuẫn với @lem:logi-minimum.
 :::

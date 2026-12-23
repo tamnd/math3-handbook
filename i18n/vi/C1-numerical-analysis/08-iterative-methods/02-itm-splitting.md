@@ -35,7 +35,7 @@ $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad 
 :::
 
 ::: proof
-Giả sử $\rho(G) < 1$, và cho $\varepsilon > 0$ với $\rho(G) + \varepsilon < 1$. Theo công thức Gelfand (@thm:man-gelfand), $\lVert G^{k} \rVert^{1/k} \to \rho(G)$, nên $\lVert G^{k} \rVert \le (\rho(G) + \varepsilon)^{k}$ với mọi $k$ lớn hơn một $k_0$ nào đó. Cho $C$ là số lớn nhất trong số 1 và các số $\lVert G^{k} \rVert / (\rho(G) + \varepsilon)^{k}$ với $k \le k_0$. Khi đó @eq:itm-error cho chặn trên, và $e_k \to 0$.
+Giả sử $\rho(G) < 1$, và cho $\varepsilon > 0$ với $\rho(G) + \varepsilon < 1$. Theo công thức Gelfand (@thm:man-gelfand), $\lVert G^{k} \rVert^{1/k} \to \rho(G)$, nên $\lVert G^{k} \rVert \le (\rho(G) + \varepsilon)^{k}$ với mọi $k$ lớn hơn một $k_0$ nào đó. Cho $C$ là số lớn nhất trong số 1 và các số $\lVert G^{k} \rVert / (\rho(G) + \varepsilon)^{k}$ với $k \le k_0$. Khi đó @eq:itm-error cho cận trên, và $e_k \to 0$.
 
 Ngược lại, giả sử $\rho(G) \ge 1$. Cho $\lambda$ là một trị riêng với $\lvert \lambda \rvert \ge 1$ và $v = a + \mathrm{i} c$ là một vectơ riêng, với $a, c$ thực. Khi đó $G^{k} v = \lambda^{k} v$ không tiến đến 0. Vì $G^{k} v = G^{k} a + \mathrm{i}\, G^{k} c$ và $G$ thực, $G^{k} a$ hoặc $G^{k} c$ không tiến đến 0. Lấy $x_0 = x^{*} - a$ hoặc $x_0 = x^{*} - c$ để có một điểm xuất phát thực mà với nó $e_k$ không tiến đến 0.
 :::

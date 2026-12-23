@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.6pt" height="121.83pt" viewBox="0 0 330.6 121.83">
 <!-- figure s3-tws-choose from figs/S3/s3-tws-choose.py, function choose; fig:tws-choose -->
-<metadata id="m3-figure">{"name": "s3-tws-choose", "source": "figs/S3/s3-tws-choose.py", "function": "choose", "labels": ["fig:tws-choose"], "sha256": "0d580db56bf27bccdaca7f1111dfc39c65f320db7bfc80b884417977cbe10741"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-choose", "source": "figs/S3/s3-tws-choose.py", "function": "choose", "labels": ["fig:tws-choose"], "sha256": "27ed51c5026070c47fa49b43dda7fbd7059645779120aade3e247fa50476e8c0", "alt": "Four bars, each with a brace over it. (a) Parts 9 and 6, with a question mark over the whole. (b) 15 over the whole; the parts are 9 and a question mark. (c) 3 equal parts, each 5, with a question mark over the whole. (d) 15 over the whole; 3 equal parts, each with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

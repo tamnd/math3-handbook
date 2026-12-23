@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tay-bounds
-1. Ta cần $3/(n+1)! < 10^{-12}$. Với $n = 14$, chặn là $2.3 \times 10^{-12}$, và với $n = 15$ nó là $1.4 \times 10^{-13}$. Vậy $n = 15$.
+1. Ta cần $3/(n+1)! < 10^{-12}$. Với $n = 14$, cận là $2.3 \times 10^{-12}$, và với $n = 15$ nó là $1.4 \times 10^{-13}$. Vậy $n = 15$.
 2. $T_1(0.02) = 1.01$. Đạo hàm cấp hai là $-\tfrac14 (1 + t)^{-3/2}$, có giá trị tuyệt đối không quá $\tfrac14$ với $t \ge 0$. Vậy sai số không quá $\tfrac18 (0.02)^2 = 5 \times 10^{-5}$, và $\sqrt{1.02} < 1.01$. Giá trị đúng là $1.0099505\ldots$.
 3. Nó cho sai số không quá $10^5/120 > 833$. Điều này đúng nhưng vô ích, vì $|\sin 10| \le 1$ và $T_3(10) = 10 - 1000/6 < -156$. Đa thức $T_3$ chỉ là một xấp xỉ tốt ở gần 0.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:tay-flat
 1. $p_1(u) = 2u^3$, và $p_2(u) = 2u^3 \cdot 2u^3 - u^2 \cdot 6u^2 = 4u^6 - 6u^4$. Vậy $f''(x) = (4x^{-6} - 6x^{-4}) \exp(-1/x^2)$.
 2. Không. Các đạo hàm của $\exp(-1/x^2)$ tại 0 bằng 0, nên $g$ có chuỗi Taylor của $\exp$ tại 0. Tại $x = 1$, chuỗi này hội tụ về $e$, nhưng $g(1) = e + 1/e$.
-3. Ở đây $R_n(x) = f(x)$ với mọi $n$, một số dương cố định khi $x \ne 0$. Vậy không chặn nào của $R_n(x)$ có thể dần tới 0. Các đạo hàm của $f$ ở gần 0 tăng nhanh theo $n$ đến mức $M/(n+1)!$ không dần tới 0.
+3. Ở đây $R_n(x) = f(x)$ với mọi $n$, một số dương cố định khi $x \ne 0$. Vậy không cận nào của $R_n(x)$ có thể dần tới 0. Các đạo hàm của $f$ ở gần 0 tăng nhanh theo $n$ đến mức $M/(n+1)!$ không dần tới 0.
 :::
 
 ## Bài tập
@@ -58,7 +58,7 @@ Với $h = x - a$:
 ::: solution exr:tay-cbrt-bound
 1. Đặt $f(x) = (1 + x)^{1/3}$. Khi đó $f'(0) = \tfrac13$, $f''(0) = -\tfrac29$ và $T_2(x) = 1 + x/3 - x^2/9$.
 2. $f'''(t) = \tfrac{10}{27} (1 + t)^{-8/3}$, không quá $\tfrac{10}{27}$ với $t \ge 0$. Vậy sai số không quá $\tfrac{10}{27 \cdot 6} (0.1)^3 = \tfrac{5}{81} \times 10^{-3} < 6.2 \times 10^{-5}$.
-3. $T_2(0.1) = 1.0322222\ldots$, và sai số thực là $5.79 \times 10^{-5}$, nhỏ hơn chặn một chút.
+3. $T_2(0.1) = 1.0322222\ldots$, và sai số thực là $5.79 \times 10^{-5}$, nhỏ hơn cận một chút.
 :::
 
 ::: solution exr:tay-second-test-practice
@@ -78,8 +78,8 @@ Với $h = x - a$:
 
 ::: solution exr:tay-sin-cubic
 1. Các đa thức Taylor của $\sin$ tại 0 thỏa mãn $T_3 = T_4 = x - x^3/6$, và đạo hàm cấp năm là $\cos$, với $|\cos| \le 1$. Theo @cor:tay-bound với $n = 4$, sai số không quá $|x|^5/120 \le 0.5^5/120 = 2.604 \times 10^{-4}$.
-2. $T_3(0.5) = 0.4791667$, nên sai số thực là $2.589 \times 10^{-4}$. Chặn rất sát, vì $\cos$ gần 1 trên $[0, 0.5]$.
-3. Số hạng bậc 4 bằng 0, nên $T_3 = T_4$ và ta có thể dùng $R_4$. Phần dư $R_3$ với chặn $|\sin| \le 1$ cho đạo hàm cấp bốn chỉ cho $0.5^4/24 = 2.6 \times 10^{-3}$, lớn gấp mười lần.
+2. $T_3(0.5) = 0.4791667$, nên sai số thực là $2.589 \times 10^{-4}$. Cận rất sát, vì $\cos$ gần 1 trên $[0, 0.5]$.
+3. Số hạng bậc 4 bằng 0, nên $T_3 = T_4$ và ta có thể dùng $R_4$. Phần dư $R_3$ với cận $|\sin| \le 1$ cho đạo hàm cấp bốn chỉ cho $0.5^4/24 = 2.6 \times 10^{-3}$, lớn gấp mười lần.
 :::
 
 ::: solution exr:tay-limits
@@ -118,7 +118,7 @@ print(n, digits(s), digits(hi))
 
 Vòng lặp dừng tại $n = 42$. Hai số trùng nhau ở 51 chữ số thập phân đầu tiên, và do đó
 $$ e = 2.71828182845904523536028747135266249775724709369995\ldots $$
-với 50 chữ số thập phân đã được chứng minh. Với phần 4: một sai số nhỏ hơn $10^{-50}$ không quyết định được chữ số thập phân thứ 50 khi các chữ số sau nó gần với $000\ldots$ hoặc $999\ldots$. Với $n = 41$, chặn dưới và chặn trên khác nhau ở chữ số thập phân thứ 50. Vậy ta phải kiểm tra rằng hai chặn có chung các chữ số.
+với 50 chữ số thập phân đã được chứng minh. Với phần 4: một sai số nhỏ hơn $10^{-50}$ không quyết định được chữ số thập phân thứ 50 khi các chữ số sau nó gần với $000\ldots$ hoặc $999\ldots$. Với $n = 41$, cận dưới và cận trên khác nhau ở chữ số thập phân thứ 50. Vậy ta phải kiểm tra rằng hai cận có chung các chữ số.
 :::
 
 ::: hint exr:tay-higher-test
@@ -130,7 +130,7 @@ Với phần 1, $n!/k!$ là một số nguyên khi $k \le n$. Với phần 2, nh
 :::
 
 ::: hint exr:tay-log-series
-Với phần 2, dạng Lagrange cho $|R_n(x)| = |x|^{n+1}/\big((n + 1)(1 + \xi)^{n+1}\big) \le 1/(n + 1)$. Với phần 3, điểm $\xi$ có thể nằm gần $-0.9$, và khi đó chặn vào khoảng $9^{n+1}/(n + 1)$. Với phần 4, dạng Cauchy cho $|R_n(x)| = |x| \big((\xi - x)/(1 + \xi)\big)^n/(1 + \xi)$ với $x < \xi < 0$. Chứng tỏ rằng $(\xi - x)/(1 + \xi) \le |x|$, và dùng $1 + \xi > 1 + x$.
+Với phần 2, dạng Lagrange cho $|R_n(x)| = |x|^{n+1}/\big((n + 1)(1 + \xi)^{n+1}\big) \le 1/(n + 1)$. Với phần 3, điểm $\xi$ có thể nằm gần $-0.9$, và khi đó cận vào khoảng $9^{n+1}/(n + 1)$. Với phần 4, dạng Cauchy cho $|R_n(x)| = |x| \big((\xi - x)/(1 + \xi)\big)^n/(1 + \xi)$ với $x < \xi < 0$. Chứng tỏ rằng $(\xi - x)/(1 + \xi) \le |x|$, và dùng $1 + \xi > 1 + x$.
 :::
 
 ::: hint exr:tay-bump

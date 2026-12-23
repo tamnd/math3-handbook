@@ -15,7 +15,7 @@ Có bao nhiêu xâu có độ dài nhỏ hơn $n$? Có bao nhiêu xâu có độ
 :::
 
 ::: exercise exr:kolm-go-program {level=1}
-Hãy viết một chương trình Go ngắn in ra $(01)^{4096}$, mẫu lặp có độ dài $8192$. Hãy so sánh độ dài tính bằng bit của nó với $C_D$ và với chặn từ `compress/flate` của @sec:kolm-uses. Vì sao cả ba đều là chặn trên của $C$, sai khác các hằng số?
+Hãy viết một chương trình Go ngắn in ra $(01)^{4096}$, mẫu lặp có độ dài $8192$. Hãy so sánh độ dài tính bằng bit của nó với $C_D$ và với cận từ `compress/flate` của @sec:kolm-uses. Vì sao cả ba đều là cận trên của $C$, sai khác các hằng số?
 :::
 
 ::: exercise exr:kolm-reverse {level=1}
@@ -67,14 +67,14 @@ Hãy đọc bài báo của Kolmogorov. Ông so sánh ba cách định nghĩa l�
 :::
 
 ::: exercise exr:kolm-chaitin1974 {level=4 source=chaitin1974}
-Hãy đọc bài báo của Chaitin. Ông đo thông tin trong một hệ hình thức như thế nào, và ông chứng minh dạng nào của @thm:kolm-chaitin? Hãy so sánh chặn của ông với hằng số $L_T$ trong bài.
+Hãy đọc bài báo của Chaitin. Ông đo thông tin trong một hệ hình thức như thế nào, và ông chứng minh dạng nào của @thm:kolm-chaitin? Hãy so sánh cận của ông với hằng số $L_T$ trong bài.
 :::
 
 ::: exercise exr:kolm-compute {level=2 compute=true}
 Hãy dùng gói Go `examples/F5/kolm`.
 
-1. Hãy chạy `Upper` trên `Pattern(n)`, `PiBits(n)` và `Flips(n)` với $n = 64$ và $n = 8192$. Chặn nào tốt hơn cho xâu nào, và vì sao?
-2. Hãy chạy `Count(n, c)` với $n \le 16$ và $c \le 4$, và kiểm tra mỗi số đếm với chặn $2^{n - c} - 1$. Với những $n$ nào thì `Count(n, 0)` bằng không, và vì sao?
+1. Hãy chạy `Upper` trên `Pattern(n)`, `PiBits(n)` và `Flips(n)` với $n = 64$ và $n = 8192$. Cận nào tốt hơn cho xâu nào, và vì sao?
+2. Hãy chạy `Count(n, c)` với $n \le 16$ và $c \le 4$, và kiểm tra mỗi số đếm với cận $2^{n - c} - 1$. Với những $n$ nào thì `Count(n, 0)` bằng không, và vì sao?
 3. Hãy chạy `OmegaStages(1024)`. Ở những giai đoạn nào $\Omega_{H, s}$ lần đầu đạt $3/4$ và $7/8$?
 :::
 

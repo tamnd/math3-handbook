@@ -58,7 +58,7 @@ Cho $V$ là một không gian tích trong và $W$ là một không gian con hữ
 :::
 
 ::: proof
-Cho $w_1$ và $w_2$ là các xấp xỉ tốt nhất, với $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$. Luật hình bình hành cho $u = f - w_1$ và $v = f - w_2$ cho
+Cho $w_1$ và $w_2$ là các xấp xỉ tốt nhất, với $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$. Đẳng thức hình bình hành cho $u = f - w_1$ và $v = f - w_2$ cho
 $$ \Bigl\lVert f - \frac{w_1 + w_2}{2} \Bigr\rVert^2 = \frac{2 \lVert u \rVert^2 + 2 \lVert v \rVert^2 - \lVert u - v \rVert^2}{4} = d^2 - \frac{\lVert w_1 - w_2 \rVert^2}{4} . $$
 Vì $(w_1 + w_2)/2 \in W$, vế trái ít nhất bằng $d^2$, nên $w_1 = w_2$. Theo Gram-Schmidt, $W$ có một cơ sở trực chuẩn, nên phép chiếu tồn tại, và theo @thm:best-approximation, nó gần $f$ hơn mọi điểm khác của $W$.
 :::

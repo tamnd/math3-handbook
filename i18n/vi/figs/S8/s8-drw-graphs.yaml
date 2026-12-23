@@ -8,3 +8,8 @@
 'squares': 'hình vuông'
 'sticks': 'que'
 '(b)~the points of the table': '(b)~các điểm của bảng'
+alt:
+  s8-drw-opening: '(a) Các hàng hình vuông xếp bằng que, ghi 1 hình vuông: 4 que, 2 hình vuông: 7 que, 3 hình vuông: 10 que. (b) Một lưới ô vuông, trục ngang là hình vuông từ 0 đến 5, trục đứng là que từ 0 đến 18, mỗi bước 2. Năm chấm ở các mức 4, 7, 10, 13 và 16 phía trên 1 đến 5, và một cái thước nằm dọc theo chúng.'
+  s8-drw-plot: 'Bên trái: một bảng có hình vuông 1 đến 5 và que 4, 7, 10, 13 và 16; cột 3 và 10 được tô màu. Một mũi tên đi từ cột đó sang lưới ô vuông bên phải, trục ngang là hình vuông, trục đứng là que. Ở đó điểm (3, 10) được vẽ to, có đường nét đứt xuống 3 và sang 10. Bốn chấm nhỏ ứng với các cột còn lại.'
+  s8-drw-stairs: 'Một lưới ô vuông, trục ngang là đầu vào từ 0 đến 5, trục đứng là đầu ra từ 0 đến 16. Sáu chấm ở (0, 1), (1, 4), (2, 7), (3, 10), (4, 13) và (5, 16) nằm trên một đường thẳng nét đứt. Một cái cầu thang đi từ chấm này sang chấm kia: mỗi bậc sang ngang 1 rồi lên 3, mỗi đoạn lên đều ghi 3.'
+  s8-drw-curve: Một lưới ô vuông, trục ngang là đầu vào từ 0 đến 5, trục đứng là đầu ra từ 0 đến 25. Các chấm tô kín của 3n + 1, từ (0, 1) đến (5, 16), nằm trên một đường thẳng liền. Các vòng tròn của n nhân n, ở (1, 1), (2, 4), (3, 9), (4, 16) và (5, 25), nằm trên một đường cong nét đứt cong dần lên và cắt đường thẳng ở giữa 3 và 4.

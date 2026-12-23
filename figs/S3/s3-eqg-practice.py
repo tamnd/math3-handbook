@@ -10,7 +10,12 @@ from s3kit import check, group
 PICTURES = ((2, 2, 2, 2, 2), (4, 4, 4), (4, 3, 4), (5, 5, 5, 5))
 
 
-@figure("s3-eqg-practice", size=(FULL, 2.4), panels=4, cols=2)
+ALT = ("Four sets of plates with counters, in two rows of panels. (a) top left: 5 plates with 2 each. (b) top "
+       "right: 3 plates with 4 each. (c) bottom left: 3 plates with 4, 3 and 4. (d) bottom right: 4 plates with 5 "
+       "each.")
+
+
+@figure("s3-eqg-practice", size=(FULL, 2.4), panels=4, cols=2, alt=ALT)
 def practice(*panels):
     for p, counts in zip(panels, PICTURES):
         kid(p)

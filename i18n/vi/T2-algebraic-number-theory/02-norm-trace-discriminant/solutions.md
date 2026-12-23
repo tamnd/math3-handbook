@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:nrmd-opening
 1. Với $z = r + s\sqrt5$ các vết là $\operatorname{Tr}(z) = 2r$ và $\operatorname{Tr}(z\sqrt5) = 10s$. Vậy $r$ là một bội của $\tfrac12$ và $s$ là một bội của $\tfrac1{10}$, còn lại $2 \cdot 10 = 20$ số. Các số nguyên trong đó là $0$ và $\frac{1 + \sqrt5}{2}$, vì $\mathcal{O}_K = \mathbb{Z}\bigl[\frac{1 + \sqrt5}{2}\bigr]$ (A7, @prop:intx-quadratic).
 2. Theo định nghĩa $3b = 1 + \theta + \theta^2$. Hãy trừ đi $b$.
-3. Số $283$ là một số nguyên tố, nên nó không có nhân tử chính phương nào lớn hơn $1$. Nếu danh sách bỏ sót một số nguyên, thì một số chính phương $m^2$ với $m > 1$ sẽ chia hết $283$. Vậy đoạn văn đó gợi ý rằng danh sách là một cơ sở của $\mathcal{O}_K$. Chứng minh là @cor:nrmd-squarefree.
+3. Số $283$ là một số nguyên tố, nên nó không có ước chính phương nào lớn hơn $1$. Nếu danh sách bỏ sót một số nguyên, thì một số chính phương $m^2$ với $m > 1$ sẽ chia hết $283$. Vậy đoạn văn đó gợi ý rằng danh sách là một cơ sở của $\mathcal{O}_K$. Chứng minh là @cor:nrmd-squarefree.
 :::
 
 ::: answer chk:nrmd-norm
@@ -45,7 +45,7 @@ reviewed_by: ""
 1. $1 + 3 + 9 + 27 = 40$.
 2. $81 = 3^4$, nên chỉ $3$ có thể chia hết chỉ số. Số $a + 1$ là một nghiệm của $(x - 1)^3 - 3(x - 1) + 1 = x^3 - 3x^2 + 3$, là Eisenstein tại $3$. Theo @lem:nrmd-eisenstein, $3$ không chia hết chỉ số của $\mathbb{Z}[a + 1] = \mathbb{Z}[a]$.
 3. $17 \equiv -1 \pmod 9$, với $h = 17$ và $k = 1$. Cơ sở là $1, \theta, (1 - \theta + \theta^2)/3$, và $d_K = -3 \cdot 17^2 = -867$.
-4. Với $m$ không có nhân tử bình phương và $m \not\equiv \pm1 \pmod 9$. Trong trường hợp 1 chỉ số của $\theta$ là $k$, và trong trường hợp 2 nó là $3k$.
+4. Với $m$ không có ước chính phương và $m \not\equiv \pm1 \pmod 9$. Trong trường hợp 1 chỉ số của $\theta$ là $k$, và trong trường hợp 2 nó là $3k$.
 :::
 
 ::: answer chk:nrmd-stickelberger
@@ -103,7 +103,7 @@ với các hệ số nguyên. Bốn số $1, \sqrt2, \sqrt3, \beta$ là các s�
 ::: solution exr:nrmd-minus-283
 Modulo $2$ đa thức là $x^4 + x + 1$. Nó không có nghiệm trong $\mathbb{F}_2$. Đa thức bậc hai bất khả quy duy nhất trên $\mathbb{F}_2$ là $x^2 + x + 1$, và bình phương của nó là $x^4 + x^2 + 1$. Vậy $x^4 + x + 1$ bất khả quy, và $x^4 - x - 1$ bất khả quy trên $\mathbb{Q}$ (A4, @thm:irrt-mod-p).
 
-Theo @eq:nrmd-trinomial với $n = 4$ và $a = b = -1$, biệt thức là $(-1)^6(256 \cdot (-1) - 27) = -283$. Số $283$ là số nguyên tố, vì $2, 3, 5, 7, 11, 13$ không chia hết nó và $17^2 = 289$. Vậy biệt thức không có nhân tử bình phương, và theo @cor:nrmd-squarefree $\mathcal{O}_K = \mathbb{Z}[a]$ và $d_K = -283$.
+Theo @eq:nrmd-trinomial với $n = 4$ và $a = b = -1$, biệt thức là $(-1)^6(256 \cdot (-1) - 27) = -283$. Số $283$ là số nguyên tố, vì $2, 3, 5, 7, 11, 13$ không chia hết nó và $17^2 = 289$. Vậy biệt thức không có ước chính phương, và theo @cor:nrmd-squarefree $\mathcal{O}_K = \mathbb{Z}[a]$ và $d_K = -283$.
 
 Dấu là âm, nên $r_2$ là lẻ theo @prop:nrmd-sign. Vì $r_1 + 2r_2 = 4$, ta có $r_2 = 1$ và $r_1 = 2$. Đa thức có hai nghiệm thực.
 :::
@@ -185,10 +185,10 @@ là Eisenstein tại $3$, và $\zeta - 1$ là một nghiệm. Theo @lem:nrmd-eis
 :::
 
 ::: solution exr:nrmd-many-monogenic
-1. Cho $q_1, \dots, q_s$ là các số nguyên tố chia hết $n$, và $Q = q_1^2 \cdots q_s^2$. Theo định lý phần dư Trung Hoa các điều kiện $m \equiv 1 + q_i \pmod{q_i^2}$ là một điều kiện $m \equiv c \pmod Q$. Lấy các số $c + jQ$ với $1 \le j \le T$. Chúng không chia hết cho $q_i$ nào. Nếu một số trong đó có nhân tử bình phương, thì nó chia hết cho $p^2$ với một số nguyên tố $p \nmid Q$ mà $p^2 \le c + TQ$. Với một $p$ có nhiều nhất $T/p^2 + 1$ số $j$ như vậy. Vậy số các giá trị $j$ mà $c + jQ$ có nhân tử bình phương nhiều nhất là
+1. Cho $q_1, \dots, q_s$ là các số nguyên tố chia hết $n$, và $Q = q_1^2 \cdots q_s^2$. Theo định lý phần dư Trung Hoa các điều kiện $m \equiv 1 + q_i \pmod{q_i^2}$ là một điều kiện $m \equiv c \pmod Q$. Lấy các số $c + jQ$ với $1 \le j \le T$. Chúng không chia hết cho $q_i$ nào. Nếu một số trong đó có ước chính phương lớn hơn 1, thì nó chia hết cho $p^2$ với một số nguyên tố $p \nmid Q$ mà $p^2 \le c + TQ$. Với một $p$ có nhiều nhất $T/p^2 + 1$ số $j$ như vậy. Vậy số các giá trị $j$ mà $c + jQ$ có ước chính phương lớn hơn 1 nhiều nhất là
 $$ T\sum_p \frac{1}{p^2} + \sqrt{c + TQ} . $$
-Với $p = 2i + 1$ lẻ ta có $\frac{1}{p^2} < \frac{1}{4i(i + 1)}$, và $\sum_{i \ge 1}\frac{1}{i(i + 1)} = 1$. Vậy tổng trên mọi số nguyên tố nhỏ hơn $\tfrac14 + \tfrac14 = \tfrac12$. Ít nhất $\tfrac12T - \sqrt{c + TQ}$ số trong đó không có nhân tử bình phương, và số lượng này tăng không bị chặn theo $T$.
-2. Cho $\theta = \sqrt[n]{m}$ và $L = \mathbb{Q}(\theta)$. Với một số nguyên tố $p \mid m$ đa thức $x^n - m$ là Eisenstein tại $p$, vì $m$ không có nhân tử bình phương. Vậy nó bất khả quy, $[L : \mathbb{Q}] = n$, và $p$ không chia hết chỉ số của $\theta$. Theo @eq:nrmd-trinomial với $a = 0$ và $b = -m$ biệt thức của $\mathbb{Z}[\theta]$ là $\pm n^nm^{n-1}$. Vậy chỉ còn các số nguyên tố $q \mid n$.
+Với $p = 2i + 1$ lẻ ta có $\frac{1}{p^2} < \frac{1}{4i(i + 1)}$, và $\sum_{i \ge 1}\frac{1}{i(i + 1)} = 1$. Vậy tổng trên mọi số nguyên tố nhỏ hơn $\tfrac14 + \tfrac14 = \tfrac12$. Ít nhất $\tfrac12T - \sqrt{c + TQ}$ số trong đó không có ước chính phương, và số lượng này tăng không bị chặn theo $T$.
+2. Cho $\theta = \sqrt[n]{m}$ và $L = \mathbb{Q}(\theta)$. Với một số nguyên tố $p \mid m$ đa thức $x^n - m$ là Eisenstein tại $p$, vì $m$ không có ước chính phương. Vậy nó bất khả quy, $[L : \mathbb{Q}] = n$, và $p$ không chia hết chỉ số của $\theta$. Theo @eq:nrmd-trinomial với $a = 0$ và $b = -m$ biệt thức của $\mathbb{Z}[\theta]$ là $\pm n^nm^{n-1}$. Vậy chỉ còn các số nguyên tố $q \mid n$.
 3. Cho $n = q^el$ với $e \ge 1$ và $q \nmid l$. Đặt $y = \theta^l$ và $E = \mathbb{Q}(y)$. Khi đó $y$ là một nghiệm của $x^{q^e} - m$, bất khả quy theo phần 2 với $q^e$ thay cho $n$. Vậy $[E : \mathbb{Q}] = q^e$ và $[L : E] = l$.
 
    *Số nguyên tố $q$ và $\mathbb{Z}[y]$.* Số $y - m$ là một nghiệm của $(x + m)^{q^e} - m$. Các hệ số của $x^j$ với $0 < j < q^e$ chia hết cho $q$. Hệ số cuối cùng là $m^{q^e} - m$. Từ $m \equiv 1 \pmod q$ ta được $m^q \equiv 1 \pmod{q^2}$, nên $m^{q^e} \equiv 1$ và $m^{q^e} - m \equiv -q \pmod{q^2}$. Vậy đa thức là Eisenstein tại $q$, và $q$ không chia hết $[\mathcal{O}_E : \mathbb{Z}[y]]$.

@@ -5,7 +5,7 @@ same for a quadrilateral with a dent at D.
 fig:pgm-properties: (a) a parallelogram with the diagonal AC and the two pairs of equal alternate angles; (b) the
 diagonals meet at O, and the triangles AOB and COD.
 fig:pgm-diagonals: (a) a convex quadrilateral whose diagonals cross at O; (b) a quadrilateral with a dent at D,
-whose diagonal BD lies outside.
+whose diagonal BD lies inside and whose diagonal AC (dashed) lies outside.
 fig:pgm-tests: (a) diagonals that bisect each other; (b) one pair of sides equal and parallel, with the diagonal AC.
 fig:pgm-crossed: four rods, two of length 5 and two of length 3: (a) a parallelogram; (b) a crossed frame with
 AB = CD and BC = DA whose sides AB and CD cross.
@@ -59,7 +59,12 @@ def quad(c, pts, fill=None, color="ink"):
     c.polygon(list(pts), fill=fill, color=color)
 
 
-@figure("s16-pgm-opening", size=(4.4, 1.7), panels=2)
+ALT_PGM_OPENING = ("Two quadrilaterals ABCD, A at the bottom left, B at the bottom right. In each, the midpoints P, "
+                   "Q, R, S of AB, BC, CD, DA form a shaded quadrilateral. (a) convex. (b) with a dent at D: C is "
+                   "at the top, and D lies inside the triangle ABC.")
+
+
+@figure("s16-pgm-opening", size=(4.4, 1.7), panels=2, alt=ALT_PGM_OPENING)
 def opening(a, b):
     for cv, pts in ((a, [P(0, 0), P(2.3, 0.2), P(2.0, 1.5), P(0.4, 1.2)]),
                     (b, [P(0, 0), P(2.4, 0.1), P(1.5, 1.6), P(1.2, 0.6)])):
@@ -84,7 +89,13 @@ A0, B0, D0 = P(0, 0), P(2.2, 0), P(0.7, 1.1)
 C0 = B0 + D0 - A0
 
 
-@figure("s16-pgm-properties", size=(4.4, 1.6), panels=2)
+ALT_PGM_PROPERTIES = ("Parallelogram ABCD twice, A at the bottom left, B bottom right. (a) Arrows mark the parallel "
+                      "sides. Diagonal AC; one arc at angle BAC and angle DCA, two arcs at angle CAD and angle ACB. "
+                      "(b) The diagonals meet at O; one tick on AO and OC, two on BO and OD; triangles AOB and COD "
+                      "shaded.")
+
+
+@figure("s16-pgm-properties", size=(4.4, 1.6), panels=2, alt=ALT_PGM_PROPERTIES)
 def properties(a, b):
     A, B, C, D = A0, B0, C0, D0
     quad(a, [A, B, C, D])
@@ -119,7 +130,12 @@ def properties(a, b):
     check("AB = CD", dist(A, B), dist(C, D))
 
 
-@figure("s16-pgm-diagonals", size=(3.6, 1.5), panels=2)
+ALT_PGM_DIAGONALS = ("(a) A shaded convex quadrilateral ABCD, A at the bottom left; its diagonals cross at O. (b) A "
+                     "shaded ABCD with a dent at D: A bottom left, B bottom right, C at the top, D pushed in. The "
+                     "diagonal BD lies inside the shape; the dashed diagonal AC lies outside it, across the dent.")
+
+
+@figure("s16-pgm-diagonals", size=(3.6, 1.5), panels=2, alt=ALT_PGM_DIAGONALS)
 def diagonals(a, b):
     A, B, C, D = P(0, 0), P(2.0, 0.1), P(1.7, 1.4), P(0.3, 1.1)
     quad(a, [A, B, C, D], fill=FILL)
@@ -131,13 +147,18 @@ def diagonals(a, b):
     names(a, {"A": A, "B": B, "C": C, "D": D})
     A, B, C, D = P(0, 0), P(2.1, 0.1), P(1.3, 1.5), P(1.0, 0.55)
     quad(b, [A, B, C, D], fill=FILL)
-    b.segment(A, C, color="series3")
-    b.segment(B, D, color="series3", dash="dashed")
+    b.segment(A, C, color="series3", dash="dashed")
+    b.segment(B, D, color="series3")
     names(b, {"A": A, "B": B, "C": C}, centre=(1.1, 0.55))
     b.label(D, "D", pos="left", gap=3)
 
 
-@figure("s16-pgm-tests", size=(4.4, 1.6), panels=2)
+ALT_PGM_TESTS = ("Two parallelograms ABCD, A at the bottom left, B bottom right. (a) The diagonals meet at O; one "
+                 "tick on AO and OC, two on BO and OD; arcs at angle AOB and angle COD; those two triangles shaded. "
+                 "(b) AB and DC have an arrow and a tick each; diagonal AC, with arcs at angle CAB and angle ACD.")
+
+
+@figure("s16-pgm-tests", size=(4.4, 1.6), panels=2, alt=ALT_PGM_TESTS)
 def tests(a, b):
     O = P(1.1, 0.6)
     u, v = P(1.05, 0.5), P(-0.45, 0.55)
@@ -171,7 +192,12 @@ def tests(a, b):
     check("AB = DC", dist(A, B), dist(D, C))
 
 
-@figure("s16-pgm-crossed", size=(4.0, 1.5), panels=2)
+ALT_PGM_CROSSED = ("(a) Parallelogram ABCD, A at the bottom left: one tick on AB and DC, two on AD and BC. (b) A "
+                   "crossed frame: A at the left, D upper left, B upper right, C at the right. The long rods AB and "
+                   "DC, one tick each, cross in the middle; AD and BC have two ticks.")
+
+
+@figure("s16-pgm-crossed", size=(4.0, 1.5), panels=2, alt=ALT_PGM_CROSSED)
 def crossed(a, b):
     A, B = P(0, 0), P(5, 0)
     D = P(3 * math.cos(math.radians(62)), 3 * math.sin(math.radians(62)))
@@ -198,7 +224,13 @@ def crossed(a, b):
     check("DA = 3", dist(D, A), 3.0)
 
 
-@figure("s16-pgm-family", size=(4.6, 1.5), panels=3)
+ALT_PGM_FAMILY = ("Three shapes ABCD with both diagonals, A at the bottom left. (a) rectangle: right angles at the "
+                  "corners, one tick on each half diagonal. (b) rhombus: a right angle where the diagonals cross; "
+                  "halves of AC one tick, of BD two; equal arcs at A beside AC. (c) square: one tick on each half "
+                  "diagonal, a right angle at the crossing.")
+
+
+@figure("s16-pgm-family", size=(4.6, 1.5), panels=3, alt=ALT_PGM_FAMILY)
 def family(a, b, c):
     def diag(cv, A, B, C, D, right=False):
         quad(cv, [A, B, C, D], fill=FILL)
@@ -234,7 +266,12 @@ def family(a, b, c):
     c.caption = "square"
 
 
-@figure("s16-pgm-false", size=(4.0, 1.6), panels=2)
+ALT_PGM_FALSE = ("(a) isosceles trapezoid ABCD: long side AB at the bottom, short side DC at the top, arrows on "
+                 "both; one tick on AD and BC; diagonals AC and BD. (b) kite KLMN: K left, L top, M far right, N "
+                 "bottom; one tick on KL and KN, two on LM and NM; diagonals KM and LN cross at a right angle.")
+
+
+@figure("s16-pgm-false", size=(4.0, 1.6), panels=2, alt=ALT_PGM_FALSE)
 def false(a, b):
     A, B, C, D = P(0, 0), P(2.4, 0), P(1.8, 1.1), P(0.6, 1.1)
     quad(a, [A, B, C, D], fill=FILL)

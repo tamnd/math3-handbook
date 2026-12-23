@@ -45,7 +45,12 @@ def name(c, pts):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-smr-similar", size=(4.0, 1.5))
+ALT_SMR_SIMILAR = ("Two triangles with horizontal bases: the larger ABC on the left, the smaller DEF on the right, "
+                   "the same way round, A and D at the top, B and E at the bottom left. Matching arcs: blue at A "
+                   "and D, orange at B and E, green at C and F.")
+
+
+@figure("s16-smr-similar", size=(4.0, 1.5), alt=ALT_SMR_SIMILAR)
 def similar(c):
     A, B, C = np.array((0.6, 2.1)), np.array((0.0, 0.0)), np.array((3.0, 0.0))
     k = 2 / 3
@@ -61,7 +66,12 @@ def similar(c):
              (D, "D", "above"), (E, "E", "below left"), (F, "F", "below right")))
 
 
-@figure("s16-smr-aa", size=(4.0, 1.6))
+ALT_SMR_AA = ("Left: a large triangle ABC, A at the top, B bottom left, C bottom right; B prime on AB and C prime "
+              "on AC, joined by a dashed segment level with BC. Right: a smaller triangle DEF, the same way round. "
+              "One tick on AB prime and on DE. Blue arcs at A and D; green arcs at B, B prime and E.")
+
+
+@figure("s16-smr-aa", size=(4.0, 1.6), alt=ALT_SMR_AA)
 def aa(c):
     A, B, C = np.array((0.8, 2.4)), np.array((0.0, 0.0)), np.array((3.2, 0.0))
     k = 0.6
@@ -85,7 +95,12 @@ def aa(c):
              (C1, "C'", "right"), (D, "D", "above"), (E, "E", "below left"), (F, "F", "below right")))
 
 
-@figure("s16-smr-not-similar", size=(4.0, 1.1), panels=2)
+ALT_SMR_NOT_SIMILAR = ("(a) same angles: a square and a wider rectangle, each with right-angle marks at all four "
+                       "corners. (b) equal sides: a square and a slanted rhombus, with one tick on each side of "
+                       "both shapes.")
+
+
+@figure("s16-smr-not-similar", size=(4.0, 1.1), panels=2, alt=ALT_SMR_NOT_SIMILAR)
 def not_similar(a, b):
     sq = [np.array(p) for p in ((0, 0), (1, 0), (1, 1), (0, 1))]
     rect = [np.array(p) for p in ((1.6, 0), (3.6, 0), (3.6, 1), (1.6, 1))]
@@ -107,7 +122,12 @@ def not_similar(a, b):
     b.caption = "equal sides"
 
 
-@figure("s16-smr-river", size=(3.6, 1.7))
+ALT_SMR_RIVER = ("A river crosses the picture as a shaded band. A is on the near bank, T straight across, beyond "
+                 "the far bank, with a right angle at A. B and C lie further right on the near bank. CD goes away "
+                 "from the river, with a right angle at C. A dashed line runs from T through B to D.")
+
+
+@figure("s16-smr-river", size=(3.6, 1.7), alt=ALT_SMR_RIVER)
 def river(c):
     T = np.array((0.0, 2.2))                        # the tree on the far bank
     A = np.array((0.0, 0.0))                        # the stake on the near bank, opposite the tree
@@ -128,7 +148,12 @@ def river(c):
              (D, "D", "below")))
 
 
-@figure("s16-smr-bisector", size=(3.0, 1.8))
+ALT_SMR_BISECTOR = ("Triangle ABC, A at the top, B bottom left, C bottom right. AD goes to D on BC, with equal arcs "
+                    "at A on both sides of it. BA is extended by a dashed segment past A to E; AE and AC have two "
+                    "ticks each. A dashed segment CE.")
+
+
+@figure("s16-smr-bisector", size=(3.0, 1.8), alt=ALT_SMR_BISECTOR)
 def bisector(c):
     A, B, C = np.array((1.2, 1.8)), np.array((0.0, 0.0)), np.array((3.4, 0.0))
     u = (B - A) / dist(A, B) + (C - A) / dist(A, C)  # the bisector direction
@@ -148,7 +173,12 @@ def bisector(c):
              (E, "E", "above")))
 
 
-@figure("s16-smr-area", size=(4.0, 1.5), panels=2)
+ALT_SMR_AREA = ("(a) four copies at half size: a triangle cut into 4 small triangles by segments joining the "
+                "midpoints of its sides; the bottom left one is shaded. (b) matching heights: a small triangle and "
+                "a larger one of the same shape, with dashed heights h and kh, each with a right-angle mark.")
+
+
+@figure("s16-smr-area", size=(4.0, 1.5), panels=2, alt=ALT_SMR_AREA)
 def area(a, b):
     A, B, C = np.array((0.8, 2.0)), np.array((0.0, 0.0)), np.array((3.0, 0.0))
     M, N, P = (A + B) / 2, (B + C) / 2, (C + A) / 2

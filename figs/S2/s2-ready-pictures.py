@@ -14,7 +14,12 @@ def clip(c, x, y, L, h):
     c.rounded_rect(x + 0.12 * L, y + 0.18 * h, x + 0.9 * L, y + 0.82 * h, 0.32 * h, color="ink", width=0.6)
 
 
-@figure("s2-ready-pictures", size=(FULL, 1.55), panels=3, ratios=(1.25, 0.8, 1.35))
+ALT = ("Three pictures side by side. (a) Sticks: 3 bundles of ten and 6 loose sticks. (b) A clock: the long hand "
+       "points to the 6 and the short hand is half way between the 4 and the 5. (c) A pencil and clips: a pencil "
+       "over a row of 5 paper clips end to end, as long as the row.")
+
+
+@figure("s2-ready-pictures", size=(FULL, 1.55), panels=3, ratios=(1.25, 0.8, 1.35), alt=ALT)
 def ready(a, b, c):
     for p in (a, b, c):
         kid(p)

@@ -57,7 +57,7 @@ Một đồ thị 0-chính quy không có cạnh nào. Một đồ thị 1-chín
 Bậc là một con số mà mỗi đỉnh tự biết được: một người trong bữa tiệc biết mình đã bắt tay bao nhiêu lần. Nhiều câu hỏi về đồ thị là câu hỏi về bậc. Liệu 9 người có thể mỗi người bắt tay đúng 3 lần không? Trong một bữa tiệc, có nhất thiết có hai người đã bắt tay cùng số lần không? Mục sau trả lời câu hỏi thứ nhất cho mọi đồ thị cùng một lúc, và @exr:graph-same-degree trả lời câu hỏi thứ hai.
 
 ::: pitfall pit:graph-n-and-m (Các chữ n và m)
-Trong tập sách này, $n$ là số đỉnh và $m$ là số cạnh, trừ khi có nói khác. Một số sách dùng $p$ và $q$, hoặc $\lvert G \rvert$ và $\lVert G \rVert$. Một đồ thị có $n$ đỉnh thỏa mãn $m \le n(n-1)/2$; một chặn như $m \le n$ đúng với một số họ đồ thị, chẳng hạn các cây, và sai với các họ khác.
+Trong tập sách này, $n$ là số đỉnh và $m$ là số cạnh, trừ khi có nói khác. Một số sách dùng $p$ và $q$, hoặc $\lvert G \rvert$ và $\lVert G \rVert$. Một đồ thị có $n$ đỉnh thỏa mãn $m \le n(n-1)/2$; một cận như $m \le n$ đúng với một số họ đồ thị, chẳng hạn các cây, và sai với các họ khác.
 :::
 
 ::: check chk:graph-simple

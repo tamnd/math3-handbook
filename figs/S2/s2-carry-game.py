@@ -11,7 +11,11 @@ U = 0.13
 W = blocks_width(0, 4, 17, u=U) + 0.2
 
 
-@figure("s2-carry-game", size=(FULL, 1.5), panels=3)
+ALT = ("Three groups of blocks. (a) 3 rods and 8 small cubes, and two dice showing 5 and 4. (b) 3 rods and 17 small "
+       "cubes, 9 of them white. (c) 4 rods, the last one white, and 7 small cubes; the label says carry: 47.")
+
+
+@figure("s2-carry-game", size=(FULL, 1.5), panels=3, alt=ALT)
 def game(a, b, c):
     for p in (a, b, c):
         kid(p)

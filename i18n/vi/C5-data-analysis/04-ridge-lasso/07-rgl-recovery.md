@@ -104,7 +104,7 @@ $$ \frac{1}{2n} \lVert y - Xb \rVert^2 + \lambda \Big( \alpha \lVert b \rVert_1 
 ::: lean def:rgl-elastic-net
 :::
 
-Với $\alpha = 1$ nó là lasso, và với $\alpha = 0$ nó là hồi quy ridge với trọng số $n\lambda$. Với $\alpha < 1$ hàm mục tiêu lồi chặt, nên điểm cực tiểu là duy nhất, và các cột bằng nhau nhận các hệ số bằng nhau. @fig:rgl-elastic cho thấy quả cầu của nó: quả cầu này giữ các góc của quả cầu chuẩn 1, vốn cho các số 0, và các cạnh của nó phình ra ngoài như các cạnh của quả cầu tròn. Hạ theo tọa độ chỉ cần một thay đổi, trong @exr:rgl-elastic-update.
+Với $\alpha = 1$ nó là lasso, và với $\alpha = 0$ nó là hồi quy ridge với trọng số $n\lambda$. Với $\alpha < 1$ hàm mục tiêu lồi ngặt, nên điểm cực tiểu là duy nhất, và các cột bằng nhau nhận các hệ số bằng nhau. @fig:rgl-elastic cho thấy quả cầu của nó: quả cầu này giữ các góc của quả cầu chuẩn 1, vốn cho các số 0, và các cạnh của nó phình ra ngoài như các cạnh của quả cầu tròn. Hạ theo tọa độ chỉ cần một thay đổi, trong @exr:rgl-elastic-update.
 
 ::: figure fig:rgl-elastic {fig=c5-rgl-elastic width=0.55}
 Ba quả cầu đi qua các điểm $(\pm 1, 0)$ và $(0, \pm 1)$: quả cầu chuẩn 1 (nét liền), quả cầu lưới đàn hồi với $\alpha = \frac12$ (nét đứt), và quả cầu tròn (chấm chấm). Quả cầu lưới đàn hồi cắt đường chéo tại $(0.581, 0.581)$.

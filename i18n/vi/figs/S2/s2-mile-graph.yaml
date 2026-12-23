@@ -4,3 +4,5 @@
 'Wednesday': 'Thứ Tư'
 'Apples we picked': 'Táo chúng mình đã hái'
 '= 2 apples': '= 2 quả táo'
+alt:
+  s2-mile-graph: 'Một biểu đồ tranh có tiêu đề Táo chúng mình đã hái, mỗi ngày một hàng hình quả táo: Thứ Hai 3 hình, Thứ Ba 4 hình và nửa hình, Thứ Tư 2 hình. Dưới biểu đồ có chú thích một hình quả táo = 2 quả táo.'

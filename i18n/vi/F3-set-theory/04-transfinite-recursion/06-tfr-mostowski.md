@@ -8,28 +8,28 @@ reviewed_by: ""
 
 Mỗi thứ tự tốt đẳng cấu với một số thứ tự (@thm:wo-ordinal-type), nên quan hệ thuộc trên các tập bắc cầu là một mô hình của mọi thứ tự tốt. Mục này mở rộng kết quả từ thứ tự tốt sang quan hệ bị chặn dưới tốt. Mỗi quan hệ bị chặn dưới tốt phân biệt các điểm của nó bằng các phần tử đứng trước đều đẳng cấu với quan hệ thuộc trên một tập bắc cầu.
 
-## Quan hệ mở rộng
+## Quan hệ ngoại diên
 
-Quan hệ thuộc trên một tập bắc cầu $T$ có một tính chất suy ra từ tiên đề mở rộng. Với $x \in T$, các phần tử đứng trước $x$ theo $\in$ là các phần tử của $x$, nên $\operatorname{pred}_\in(x) = x$. Hai điểm có cùng các phần tử đứng trước là hai tập bằng nhau.
+Quan hệ thuộc trên một tập bắc cầu $T$ có một tính chất suy ra từ tiên đề ngoại diên. Với $x \in T$, các phần tử đứng trước $x$ theo $\in$ là các phần tử của $x$, nên $\operatorname{pred}_\in(x) = x$. Hai điểm có cùng các phần tử đứng trước là hai tập bằng nhau.
 
-::: definition def:tfr-extensional (Quan hệ mở rộng)
-Một quan hệ $R$ trên một tập $A$ là *mở rộng* nếu với mọi $x, y \in A$, $\operatorname{pred}_R(x) = \operatorname{pred}_R(y)$ kéo theo $x = y$.
+::: definition def:tfr-extensional (Quan hệ ngoại diên)
+Một quan hệ $R$ trên một tập $A$ có tính *ngoại diên* nếu với mọi $x, y \in A$, $\operatorname{pred}_R(x) = \operatorname{pred}_R(y)$ kéo theo $x = y$.
 :::
 
 ::: lean def:tfr-extensional
 :::
 
-::: example ex:tfr-extensional-examples (Mở rộng hay không)
-1. Quan hệ thuộc trên một tập bắc cầu là mở rộng, theo tiên đề mở rộng.
-2. Một thứ tự tốt là mở rộng. Nếu $x < y$, thì $x$ là một phần tử đứng trước $y$ nhưng không đứng trước $x$.
-3. Quan hệ thuộc trên tập $A = \{\emptyset, \{\{\emptyset\}\}\}$ không mở rộng. Hai phần tử của nó không có phần tử đứng trước nào trong $A$, vì $\{\emptyset\} \notin A$. Tập $A$ không bắc cầu.
-4. Quan hệ trên $\{a, b, c\}$ với $a \mathrel{R} c$ và $b \mathrel{R} c$ không mở rộng: cả $a$ và $b$ đều không có phần tử đứng trước nào.
+::: example ex:tfr-extensional-examples (Ngoại diên hay không)
+1. Quan hệ thuộc trên một tập bắc cầu có tính ngoại diên, theo tiên đề ngoại diên.
+2. Một thứ tự tốt có tính ngoại diên. Nếu $x < y$, thì $x$ là một phần tử đứng trước $y$ nhưng không đứng trước $x$.
+3. Quan hệ thuộc trên tập $A = \{\emptyset, \{\{\emptyset\}\}\}$ không có tính ngoại diên. Hai phần tử của nó không có phần tử đứng trước nào trong $A$, vì $\{\emptyset\} \notin A$. Tập $A$ không bắc cầu.
+4. Quan hệ trên $\{a, b, c\}$ với $a \mathrel{R} c$ và $b \mathrel{R} c$ không có tính ngoại diên: cả $a$ và $b$ đều không có phần tử đứng trước nào.
 :::
 
 ## Phép co
 
 ::: theorem thm:tfr-mostowski (Phép co Mostowski)
-Cho $R$ là một quan hệ bị chặn dưới tốt và mở rộng trên một tập $A$. Có đúng một tập bắc cầu $T$ và đúng một song ánh $\pi : A \to T$ sao cho
+Cho $R$ là một quan hệ bị chặn dưới tốt và ngoại diên trên một tập $A$. Có đúng một tập bắc cầu $T$ và đúng một song ánh $\pi : A \to T$ sao cho
 $$ y \mathrel{R} x \iff \pi(y) \in \pi(x) \quad \text{với mọi } x, y \in A . $$
 Nó được cho bởi phép đệ quy $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$.
 :::
@@ -40,7 +40,7 @@ Nó được cho bởi phép đệ quy $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$.
 Ánh xạ $\pi$ là **phép co Mostowski** của $(A, R)$, và $T$ là tập bắc cầu mà $R$ co về. @fig:tfr-mostowski tính nó cho một quan hệ trên năm điểm.
 
 ::: figure fig:tfr-mostowski {fig=f3-tfr-mostowski width=0.75}
-Bên trái: một quan hệ bị chặn dưới tốt và mở rộng $R$, với một mũi tên từ $y$ đến $x$ khi $y \mathrel{R} x$. Bên phải, tô màu: phép co của nó. Điểm $a$ không có phần tử đứng trước nào và đi tới $0 = \emptyset$. Sau đó $b$ đi tới $\{0\} = 1$, $c$ tới $\{1\}$, $d$ tới $\{0, 1\} = 2$ và $e$ tới $\{\{1\}, 2\}$. Ở bên phải mỗi mũi tên có nghĩa là $\in$.
+Bên trái: một quan hệ bị chặn dưới tốt và ngoại diên $R$, với một mũi tên từ $y$ đến $x$ khi $y \mathrel{R} x$. Bên phải, tô màu: phép co của nó. Điểm $a$ không có phần tử đứng trước nào và đi tới $0 = \emptyset$. Sau đó $b$ đi tới $\{0\} = 1$, $c$ tới $\{1\}$, $d$ tới $\{0, 1\} = 2$ và $e$ tới $\{\{1\}, 2\}$. Ở bên phải mỗi mũi tên có nghĩa là $\in$.
 :::
 
 ::: proof
@@ -52,17 +52,17 @@ Theo @thm:tfr-recursion-wf có đúng một hàm $\pi$ trên $A$ với $\pi(x) =
 
 *$y \mathrel{R} x$ kéo theo $\pi(y) \in \pi(x)$*, theo định nghĩa của $\pi$.
 
-Phần còn lại của chứng minh dùng việc $R$ là mở rộng: $\pi$ là đơn ánh, $\pi(y) \in \pi(x)$ kéo theo $y \mathrel{R} x$, và $T$ và $\pi$ là duy nhất. Bạn chứng minh các điều này trong @exr:tfr-mostowski-proof, bằng @prop:tfr-well-founded-induction.
+Phần còn lại của chứng minh dùng việc $R$ có tính ngoại diên: $\pi$ là đơn ánh, $\pi(y) \in \pi(x)$ kéo theo $y \mathrel{R} x$, và $T$ và $\pi$ là duy nhất. Bạn chứng minh các điều này trong @exr:tfr-mostowski-proof, bằng @prop:tfr-well-founded-induction.
 :::
 
-Không có tính mở rộng thì phép đệ quy vẫn định nghĩa $\pi$, và $T = \pi[A]$ vẫn là một tập bắc cầu. Nhưng $\pi$ có thể không đơn ánh. @fig:tfr-non-extensional cho trường hợp nhỏ nhất.
+Không có tính ngoại diên thì phép đệ quy vẫn định nghĩa $\pi$, và $T = \pi[A]$ vẫn là một tập bắc cầu. Nhưng $\pi$ có thể không đơn ánh. @fig:tfr-non-extensional cho trường hợp nhỏ nhất.
 
 ::: figure fig:tfr-non-extensional {fig=f3-tfr-non-extensional width=0.62}
-Một quan hệ bị chặn dưới tốt nhưng không mở rộng. Các điểm $a$ và $b$ có cùng các phần tử đứng trước, tức là không có phần tử nào, nên phép co gửi cả hai tới $\emptyset$, và nó gửi $c$ tới $\{\emptyset\}$. Phép co không đơn ánh: $c$ có hai phần tử đứng trước, nhưng $\{\emptyset\}$ có một phần tử.
+Một quan hệ bị chặn dưới tốt nhưng không có tính ngoại diên. Các điểm $a$ và $b$ có cùng các phần tử đứng trước, tức là không có phần tử nào, nên phép co gửi cả hai tới $\emptyset$, và nó gửi $c$ tới $\{\emptyset\}$. Phép co không đơn ánh: $c$ có hai phần tử đứng trước, nhưng $\{\emptyset\}$ có một phần tử.
 :::
 
 ::: example ex:tfr-collapse-well-order (Phép co của một thứ tự tốt)
-Cho $(W, <)$ là một thứ tự tốt. Nó bị chặn dưới tốt và mở rộng, nên nó có một phép co $\pi$ lên một tập bắc cầu $T$. Vì $\pi$ là một đẳng cấu từ $(W, <)$ lên $(T, \in)$, tập $T$ được sắp thứ tự tốt bởi $\in$, nên nó là một số thứ tự: kiểu thứ tự của $W$. Đây là một chứng minh thứ hai của @thm:wo-ordinal-type, và công thức $\pi(x) = \{\pi(y) : y < x\}$ nói rằng số thứ tự của một điểm là tập các số thứ tự của các điểm dưới nó.
+Cho $(W, <)$ là một thứ tự tốt. Nó bị chặn dưới tốt và ngoại diên, nên nó có một phép co $\pi$ lên một tập bắc cầu $T$. Vì $\pi$ là một đẳng cấu từ $(W, <)$ lên $(T, \in)$, tập $T$ được sắp thứ tự tốt bởi $\in$, nên nó là một số thứ tự: kiểu thứ tự của $W$. Đây là một chứng minh thứ hai của @thm:wo-ordinal-type, và công thức $\pi(x) = \{\pi(y) : y < x\}$ nói rằng số thứ tự của một điểm là tập các số thứ tự của các điểm dưới nó.
 :::
 
 ## Tính phép co
@@ -75,7 +75,7 @@ Với một quan hệ hữu hạn, phép co là một phép tính hữu hạn. �
 3. $\quad$ đặt $c = 0$, mã của $\emptyset$
 4. $\quad$ với mỗi phần tử $y$ đứng trước $x$: đặt bit $c(\pi(y))$ của $c$ bằng 1
 5. $\quad$ đặt $c(\pi(x)) = c$
-6. trả về các mã; $R$ là mở rộng khi và chỉ khi chúng khác nhau
+6. trả về các mã; $R$ có tính ngoại diên khi và chỉ khi chúng khác nhau
 :::
 
 ```go file=examples/F3/wf/wf.go region=collapse
@@ -91,14 +91,14 @@ for _, x := range order { // increasing rank
 }
 ```
 
-Đặt một bit hai lần không thay đổi gì. Vậy hai phần tử đứng trước có cùng ảnh cho một phần tử, như trong @fig:tfr-non-extensional. Với quan hệ của @fig:tfr-mostowski các mã là $0, 1, 2, 3$ và $2^2 + 2^3 = 12$. Các phép kiểm thử lấy quan hệ thuộc trên mỗi tập bắc cầu có mã dưới $2^{16}$, và kiểm tra rằng phép co trả lại mã của các phần tử của nó. Phép co của $\in$ trên một tập bắc cầu là ánh xạ đồng nhất. Chúng cũng kiểm tra trên các quan hệ ngẫu nhiên rằng các mã khác nhau khi và chỉ khi quan hệ là mở rộng.
+Đặt một bit hai lần không thay đổi gì. Vậy hai phần tử đứng trước có cùng ảnh cho một phần tử, như trong @fig:tfr-non-extensional. Với quan hệ của @fig:tfr-mostowski các mã là $0, 1, 2, 3$ và $2^2 + 2^3 = 12$. Các phép kiểm thử lấy quan hệ thuộc trên mỗi tập bắc cầu có mã dưới $2^{16}$, và kiểm tra rằng phép co trả lại mã của các phần tử của nó. Phép co của $\in$ trên một tập bắc cầu là ánh xạ đồng nhất. Chúng cũng kiểm tra trên các quan hệ ngẫu nhiên rằng các mã khác nhau khi và chỉ khi quan hệ có tính ngoại diên.
 
 ## Vì sao phép co quan trọng
 
-Định lý nói rằng mỗi quan hệ bị chặn dưới tốt và mở rộng trên một tập, sai khác một đẳng cấu, là quan hệ thuộc trên một tập bắc cầu. Đây là dạng mà nó đi vào việc nghiên cứu các mô hình của lý thuyết tập hợp. Một mô hình với một quan hệ bị chặn dưới tốt và mở rộng thay cho $\in$ có thể được thay bằng một tập bắc cầu với quan hệ $\in$ thật. Mathlib không có phép co Mostowski, và Mục 4.7 nói nó có gì thay vào đó.
+Định lý nói rằng mỗi quan hệ bị chặn dưới tốt và ngoại diên trên một tập, sai khác một đẳng cấu, là quan hệ thuộc trên một tập bắc cầu. Đây là dạng mà nó đi vào việc nghiên cứu các mô hình của lý thuyết tập hợp. Một mô hình với một quan hệ bị chặn dưới tốt và ngoại diên thay cho $\in$ có thể được thay bằng một tập bắc cầu với quan hệ $\in$ thật. Mathlib không có phép co Mostowski, và Mục 4.7 nói nó có gì thay vào đó.
 
 ::: check chk:tfr-mostowski
-1. Quan hệ trên $\{a, b, c\}$ với $a \mathrel{R} b$, $a \mathrel{R} c$ và $b \mathrel{R} c$ có mở rộng không? Tính phép co của nó.
+1. Quan hệ trên $\{a, b, c\}$ với $a \mathrel{R} b$, $a \mathrel{R} c$ và $b \mathrel{R} c$ có tính ngoại diên không? Tính phép co của nó.
 2. Tính phép co của quan hệ trên $\{a, b, c, d\}$ với $a \mathrel{R} b$, $b \mathrel{R} c$ và $a \mathrel{R} d$. Phép co có đơn ánh không?
-3. Vì sao ảnh của một phép co luôn là một tập bắc cầu, kể cả khi $R$ không mở rộng?
+3. Vì sao ảnh của một phép co luôn là một tập bắc cầu, kể cả khi $R$ không có tính ngoại diên?
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="150.94pt" viewBox="0 0 376.97 150.94">
 <!-- figure s8-pog-shapes from figs/S8/s8-pog-shapes.py, function shapes; fig:pog-shapes -->
-<metadata id="m3-figure">{"name": "s8-pog-shapes", "source": "figs/S8/s8-pog-shapes.py", "function": "shapes", "labels": ["fig:pog-shapes"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-shapes", "source": "figs/S8/s8-pog-shapes.py", "function": "shapes", "labels": ["fig:pog-shapes"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "Hai lưới ô vuông, ngang từ 0 đến 6 và lên từ 0 đến 4. (a) Một hình chữ nhật được tô màu có các đỉnh ở (1, 1), (5, 1), (5, 3) và (1, 3); cạnh đáy ghi 4, cạnh bên trái ghi 2. (b) Các chấm ở (2, 1), (4, 1) và (4, 3), nối bằng các cạnh nét liền. Các cạnh nét đứt dẫn tới một vòng tròn nét đứt có dấu chấm hỏi, ở phía trên (2, 1) và ngang hàng với (4, 3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

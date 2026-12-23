@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.32pt" height="111.41pt" viewBox="0 0 224.32 111.41">
 <!-- figure s2-carry-pitfall from figs/S2/s2-carry-pitfall.py, function pitfall; fig:carry-pitfall -->
-<metadata id="m3-figure">{"name": "s2-carry-pitfall", "source": "figs/S2/s2-carry-pitfall.py", "function": "pitfall", "labels": ["fig:carry-pitfall"], "sha256": "dd7f9c762e701823d652e99a9dac7d2439e1b448e0ae7f2137b0aac4359ae09c"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-pitfall", "source": "figs/S2/s2-carry-pitfall.py", "function": "pitfall", "labels": ["fig:carry-pitfall"], "sha256": "d5f5b9bfb7d188eb223b05bb3ec4ea834def296c92f4c435113a4475bbfc73f7", "alt": "Two copies of 47 plus 26 in columns, side by side. (a) Ben: 613 under the line. (b) Kim: 63 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

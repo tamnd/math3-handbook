@@ -64,7 +64,7 @@ Cho $A$ là Noether. Khi đó $K$ hữu hạn sinh, nên $\alpha_K$ là toàn á
 :::
 
 ::: example ex:acmp-quotient (Đầy đủ hóa một vành thương)
-Cho $A$ là Noether và $J$ là một iđêan của $A$. Với $M = A/J$, mệnh đề cho $\widehat{A/J} \cong \hat{A} \otimes_A A/J \cong \hat{A}/J\hat{A}$, theo A6, @thm:tnsm-quotient. Lấy $A = k[x, y]$, $I = (x, y)$ và $J = (y^2 - x^2(1 + x))$, tức điểm nút. Theo @prop:acmp-power-series, đầy đủ hóa của nó tại gốc tọa độ là $k[[x, y]]/(y^2 - x^2(1 + x))$. Giả sử $2 \neq 0$ trong $k$. Theo @sec:acmp-hensel, vành $k[[x]]$ chứa một chuỗi lũy thừa $w$ với $w^2 = 1 + x$ và hạng tử hằng $1$. Vậy
+Cho $A$ là Noether và $J$ là một iđêan của $A$. Với $M = A/J$, mệnh đề cho $\widehat{A/J} \cong \hat{A} \otimes_A A/J \cong \hat{A}/J\hat{A}$, theo A6, @thm:tnsm-quotient. Lấy $A = k[x, y]$, $I = (x, y)$ và $J = (y^2 - x^2(1 + x))$, tức điểm nút. Theo @prop:acmp-power-series, đầy đủ hóa của nó tại gốc tọa độ là $k[[x, y]]/(y^2 - x^2(1 + x))$. Giả sử $2 \neq 0$ trong $k$. Theo @sec:acmp-hensel, vành $k[[x]]$ chứa một chuỗi lũy thừa $w$ với $w^2 = 1 + x$ và số hạng tự do $1$. Vậy
 $$ y^2 - x^2(1 + x) = (y - xw)(y + xw) $$
 trong $k[[x, y]]$. Không nhân tử nào nằm trong iđêan, vì mỗi nhân tử có cấp $1$, còn các phần tử khác không của iđêan có cấp ít nhất $2$. Điểm nút là một đường cong duy nhất, và $k[x, y]/J$ là một miền nguyên. Đầy đủ hóa của nó không phải miền nguyên, vì nó thấy được hai nhánh tại gốc tọa độ.
 :::

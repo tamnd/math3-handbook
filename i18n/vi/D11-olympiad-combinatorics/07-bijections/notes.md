@@ -14,7 +14,7 @@ Euler chứng minh năm 1748 rằng số phân hoạch thành các phần lẻ b
 
 Bốn bài toán Olympic của chương này đến từ bốn kỳ Olympic Toán học Quốc tế. Bài 6 của kỳ thứ 30, tổ chức tại Braunschweig năm 1989, là bài toán về các cặp bạn của @prop:bij-imo1989 [@imo1989]. Bài 6 của kỳ thứ 36, tổ chức tại Toronto năm 1995, là bài toán về các tập con của @prop:bij-imo1995 [@imo1995]. Bài 1 của kỳ thứ 43, tổ chức tại Glasgow năm 2002, là bài toán tam giác tô màu của @exr:bij-imo2002 [@imo2002]. Bài 5 của kỳ thứ 49, tổ chức tại Madrid năm 2008, là bài toán các ngọn đèn của @prop:bij-lamps [@imo2008].
 
-J. S. Frame, G. de B. Robinson và R. M. Thrall chứng minh công thức độ dài móc của @exr:bij-hook năm 1954 [@frame1954]. C. Greene, A. Nijenhuis và H. S. Wilf đưa ra một chứng minh bằng một bước đi ngẫu nhiên trên biểu đồ năm 1979, và một chứng minh song ánh xuất hiện muộn hơn.
+J. S. Frame, G. de B. Robinson và R. M. Thrall chứng minh công thức độ dài móc của @exr:bij-hook năm 1954 [@frame1954]. C. Greene, A. Nijenhuis và H. S. Wilf đưa ra một chứng minh bằng một bước ngẫu nhiên trên biểu đồ năm 1979, và một chứng minh song ánh xuất hiện muộn hơn.
 
 ## Đi tiếp từ đây
 

@@ -60,7 +60,7 @@ Bài tập này xem xét chứng minh của @prop:zfc-replacement-separation.
 ::: exercise exr:zfc-pairing-replacement {level=2}
 Bài tập này đi theo @prop:zfc-pairing-from-replacement.
 
-1. Chỉ ra rằng $\mathcal{P}(\emptyset) = \{\emptyset\}$ và $\mathcal{P}(\{\emptyset\}) = \{\emptyset, \{\emptyset\}\}$, bằng tiên đề mở rộng.
+1. Chỉ ra rằng $\mathcal{P}(\emptyset) = \{\emptyset\}$ và $\mathcal{P}(\{\emptyset\}) = \{\emptyset, \{\emptyset\}\}$, bằng tiên đề ngoại diên.
 2. Dùng tiên đề thay thế trên $\{\emptyset\}$ để chỉ ra rằng $\{a\}$ là một tập với mỗi tập $a$, không dùng tiên đề cặp.
 3. Trong chứng minh của mệnh đề, ảnh là gì khi $a = b$?
 4. Tiên đề nào cho sự tồn tại của $\emptyset$ trong chứng minh này? Bạn có thể nêu tên một tiên đề thứ hai cũng làm được việc đó không?
@@ -143,7 +143,7 @@ Bài tập này đưa ra một chứng minh thứ hai rằng tiên đề chính 
 Năm 1922 Fraenkel nhận xét rằng các tiên đề năm 1908 của Zermelo cho mỗi tập $\omega, \mathcal{P}(\omega), \mathcal{P}(\mathcal{P}(\omega)), \dots$ nhưng không cho tập nào chứa tất cả chúng. Đặt $W_0 = \omega$, $W_{n+1} = W_n \cup \mathcal{P}(W_n)$, và cho $\mathbf{M}$ là lớp các tập nằm trong một $W_n$ nào đó. Làm việc trong ZFC.
 
 1. Chỉ ra rằng mỗi $W_n$ là bắc cầu: mỗi phần tử của $W_n$ là một tập con của $W_n$.
-2. Chỉ ra rằng $\mathbf{M}$ chứa $\omega$, và rằng nó chứa $\{a, b\}$, $\bigcup x$, $\mathcal{P}(x)$ và mỗi tập con của $x$ khi nó chứa $a$, $b$ và $x$. Vậy tiên đề tách, tiên đề cặp, tiên đề hợp, tiên đề tập lũy thừa và tiên đề vô hạn đúng trong $\mathbf{M}$. Tiên đề mở rộng, tiên đề chính quy và tiên đề chọn cũng đúng ở đó, và bạn có thể thừa nhận điều này.
+2. Chỉ ra rằng $\mathbf{M}$ chứa $\omega$, và rằng nó chứa $\{a, b\}$, $\bigcup x$, $\mathcal{P}(x)$ và mỗi tập con của $x$ khi nó chứa $a$, $b$ và $x$. Vậy tiên đề tách, tiên đề cặp, tiên đề hợp, tiên đề tập lũy thừa và tiên đề vô hạn đúng trong $\mathbf{M}$. Tiên đề ngoại diên, tiên đề chính quy và tiên đề chọn cũng đúng ở đó, và bạn có thể thừa nhận điều này.
 3. Chỉ ra bằng quy nạp rằng $\mathcal{P}^n(\omega) \notin W_n$.
 4. Suy ra rằng tập $\{\mathcal{P}^n(\omega) : n \in \omega\}$ không thuộc $\mathbf{M}$, nên tiên đề thay thế không đúng trong $\mathbf{M}$.
 :::

@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:tnsm-over-z
 1. $\mathbb{Z}/6 \otimes \mathbb{Z}/15 \cong \mathbb{Z}/3$, và $2 \otimes 5 \mapsto 10 \equiv 1$, phần tử này có cấp $3$.
 2. $\mathbb{Q} \otimes \mathbb{Z} \cong \mathbb{Q}$ theo @prop:tnsm-unit. Cùng với @prop:tnsm-direct-sums và @prop:tnsm-q-torsion, $\mathbb{Q} \otimes (\mathbb{Z} \oplus \mathbb{Z}/5) \cong \mathbb{Q} \oplus 0 = \mathbb{Q}$.
-3. Lấy $R = \mathbb{Z}[x]$, $I = (x)$ và $M = \mathbb{Z}[x]/(x - 2)$. Phép thế giá trị tại $2$ cho $M \cong \mathbb{Z}$, và $x$ tác động lên $M$ như phép nhân với $2$. Vậy $IM = xM$ đi đến $2\mathbb{Z}$, và $M/IM \cong \mathbb{Z}/2$. Tương tự, $R/(I + J) = \mathbb{Z}[x]/(x, x - 2) = \mathbb{Z}[x]/(x, 2) \cong \mathbb{Z}/2$.
+3. Lấy $R = \mathbb{Z}[x]$, $I = (x)$ và $M = \mathbb{Z}[x]/(x - 2)$. Phép lấy giá trị tại $2$ cho $M \cong \mathbb{Z}$, và $x$ tác động lên $M$ như phép nhân với $2$. Vậy $IM = xM$ đi đến $2\mathbb{Z}$, và $M/IM \cong \mathbb{Z}/2$. Tương tự, $R/(I + J) = \mathbb{Z}[x]/(x, x - 2) = \mathbb{Z}[x]/(x, 2) \cong \mathbb{Z}/2$.
 4. $\gcd(2, 6) = 2$ và $\gcd(4, 6) = 2$, nên các nhân tử bất biến là $2, 2$.
 :::
 

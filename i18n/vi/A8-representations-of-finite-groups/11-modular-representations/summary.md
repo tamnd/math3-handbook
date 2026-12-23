@@ -19,7 +19,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $J_j$ | môđun k[x]/((x - 1)^j) của C_p, một khối Jordan cỡ j | @sec:modr-opening |
-| $[A, A]$ | không gian sinh bởi các giao hoán tử ab - ba trong một đại số A | @sec:modr-count |
+| $[A, A]$ | không gian sinh bởi các hoán tử ab - ba trong một đại số A | @sec:modr-count |
 | $\varphi_V$ | đặc trưng Brauer của một k[G]-môđun V | @sec:modr-brauer |
 | $D$ | ma trận phân tích của G tại p | @sec:modr-decomposition |
 | $C$ | ma trận Cartan của k[G] | @sec:modr-cartan |

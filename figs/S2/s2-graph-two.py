@@ -11,7 +11,11 @@ from s2kit import check
 ROWS = (("walk", 8), ("bus", 12), ("car", 6), ("bike", 5))
 
 
-@figure("s2-graph-two", size=(FULL, 2.4))
+ALT = ("A picture graph titled How we come to school, with a row of smiling faces for each way: walk 4 faces, bus 6 "
+       "faces, car 3 faces, and bike 2 faces and a half face. Under the graph, a key shows one face = 2 children.")
+
+
+@figure("s2-graph-two", size=(FULL, 2.4), alt=ALT)
 def two(c):
     kid(c)
     for name, k in ROWS:

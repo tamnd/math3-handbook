@@ -1,7 +1,7 @@
 ---
 title: "Không gian Sobolev trên các miền"
 source: content/N12-spectral-theory/06-quadratic-forms/09-qfrm-n11-link.md
-source_hash: "7e883ab4"
+source_hash: "4656254b"
 translator: agent
 reviewed_by: ""
 ---
