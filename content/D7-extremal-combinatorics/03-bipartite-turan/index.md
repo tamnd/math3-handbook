@@ -5,7 +5,7 @@ title: Bipartite Turán problems
 Write zeros and ones into a square table with 7 rows and 7 columns. Four ones form a rectangle if they stand in two rows and two columns. How many ones can the table have if there is no rectangle? @fig:zara-opening shows a table with 21 ones, and next to it the drawing that it comes from.
 
 ::: figure fig:zara-opening {fig=d7-zara-opening width=1}
-(a) A table with 7 rows and 7 columns. The 21 filled squares are the ones, and there is no rectangle. (b) Seven points and seven lines, one of them drawn as a circle. The row $i$ of the table belongs to the point $i$, and its ones show the lines through this point. The line $j$ of the table is the $j$-th of the sets 123, 145, 167, 246, 257, 347, 356.
+(a) A table with 7 rows and 7 columns. The 21 filled squares are the ones, and there is no rectangle. (b) Seven points and seven lines, one of them drawn as a circle. The row $i$ of the table belongs to the point $i$, and its ones show the lines through this point. The line of the column $j$ of the table is the $j$-th of the sets 123, 145, 167, 246, 257, 347, 356.
 :::
 
 Two points lie on one common line, so two rows share one column of ones and not two. The table cannot have 22 ones, and a count of pairs shows this in three lines. So a question about tables has an answer from geometry.
