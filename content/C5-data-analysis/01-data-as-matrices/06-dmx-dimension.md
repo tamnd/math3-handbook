@@ -23,7 +23,7 @@ with the [[gamma-function|gamma function]] $\Gamma$. The fraction $V_d / 2^d$ of
 
 The second face concerns the distances between random points. In high dimensions all of them are nearly equal.
 
-::: theorem thm:dmx-distance-concentration (Concentration of distances)
+::: theorem thm:dmx-distance-concentration (Concentration of distances) {lean="none: Mathlib has the laws of large numbers for one sequence, but not the limit in the dimension of the ratio of the largest and the smallest of n distances, with new coordinates for each d"}
 Let $\xi$ be a random variable with variance $\sigma^2 > 0$ and $\operatorname{E} \xi^4 < \infty$. For each $d$, let $q$ and $x_1, \ldots, x_n$ be independent random vectors in $\mathbb{R}^d$ whose $(n + 1)d$ coordinates are independent copies of $\xi$. Let $D_{\max}$ and $D_{\min}$ be the largest and the smallest of the distances $\lVert x_i - q \rVert_2$. Then for fixed $n$ and every $\varepsilon > 0$,
 $$ \lim_{d \to \infty} P\Big( \frac{D_{\max}}{D_{\min}} > 1 + \varepsilon \Big) = 0 . $$
 :::

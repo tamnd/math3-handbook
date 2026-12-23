@@ -1,7 +1,7 @@
 ---
 title: Hai lời hứa về hàm sinh mômen
 source: content/P3-probability-theory/06-characteristic-functions/06-chf-mgf.md
-source_hash: "a6bba4e1"
+source_hash: "b64b70c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ Cho $f(x) = \frac{1}{x \sqrt{2\pi}} e^{-(\log x)^2/2}$ với $x > 0$ là hàm m�
 $$ g(x) = f(x) \big( 1 + a \sin(2\pi \log x) \big) $$
 cũng là một hàm mật độ, và nó có cùng các mômen $\mathbb{E} X^k = e^{k^2/2}$ với $k = 0, 1, 2, \ldots$ Chương trình Go tính các mômen của $g$ bằng công thức trung điểm theo $y = \log x$, với $200000$ bước trên $[-30, 30]$. Với $k = 0, \ldots, 4$, nó được $1$, $1.648721$, $7.389056$, $90.017131$ và $2980.957987$, đúng bằng $e^{k^2/2}$ tới sáu chữ số thập phân. Thế nhưng $f \ne g$.
 :::
+
+@fig:chf-lognormal vẽ hai hàm mật độ này.
 
 ::: figure fig:chf-lognormal {fig=p3-chf-lognormal width=1.0 panels=2}
 (a) Hàm mật độ lôga chuẩn $f$ và bản song sinh $g = f \cdot (1 + \frac12 \sin(2\pi \log x))$ của nó, có cùng các mômen. (b) Cũng hai phân phối đó cho $Y = \log X$: hàm mật độ chuẩn tắc và cũng hàm mật độ đó nhân với $1 + \frac12 \sin(2\pi y)$.

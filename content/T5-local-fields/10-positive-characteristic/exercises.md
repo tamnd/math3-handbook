@@ -95,7 +95,7 @@ Let $q$ be odd, and let $g \in \mathbb{F}_q[t]$ be monic and squarefree of degre
 1. Show that $a_1$ is the sum of $\chi(g(x))$ over $x \in \mathbb{F}_q$.
 2. Let $e : \mathbb{F}_q \to \mathbb{C}^\times$ be a nontrivial homomorphism of the additive group. For $b \in A$ let $c_2(b)$ be the coefficient of $t^2$ in the remainder of $b$ modulo $g$. Consider the sum $G$ of $\left(\frac bg\right)e(c_2(b))$ over all classes $b$ modulo $g$. Show that $\lvert G \rvert = q^{3/2}$ and that $\lvert G \rvert = \sqrt q\,\lvert a_2 \rvert$. So $\lvert \alpha\beta \rvert = q$.
 3. Let $k \geq 1$. Show that $g$, as a polynomial over $\mathbb{F}_{q^k}$, has the L-function $(1 - \alpha^ku)(1 - \beta^ku)$.
-4. Suppose that there is a constant $C$ such that for each $k \geq 1$ the number of solutions of $y^2 = g(x)$ in $\mathbb{F}_{q^k}$ differs from $q^k$ by at most $Cq^{k/2}$. Show that $\lvert \alpha \rvert = \lvert \beta \rvert = \sqrt q$, and that one may take $C = 2$.
+4. Suppose that there is a constant $C$ such that for each $k \geq 1$ the number of pairs $(x, y)$ in $\mathbb{F}_{q^k}$ with $y^2 = g(x)$ differs from $q^k$ by at most $Cq^{k/2}$. Show that $\lvert \alpha \rvert = \lvert \beta \rvert = \sqrt q$, and that one may take $C = 2$.
 :::
 
 ::: exercise exr:lpos-compute-l {level=2 compute=true}

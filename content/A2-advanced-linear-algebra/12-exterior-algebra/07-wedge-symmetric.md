@@ -13,7 +13,7 @@ Let $V$ be a vector space over $F$ and $k \ge 1$. A **symmetric power** $S^k V$ 
 
 The construction is the one of @prop:wedge-construction with another subspace: $S^k V$ is the quotient of $V^{\otimes k}$ by the span of the differences $\cdots \otimes v_i \otimes \cdots \otimes v_j \otimes \cdots - \cdots \otimes v_j \otimes \cdots \otimes v_i \otimes \cdots$, where the dots stand for the same vectors on both sides. The proof is the same, and @exr:wedge-symmetric-construction asks you to write it out. In $S^k V$ the factors commute, so a product of basis vectors depends only on how many times each $e_i$ appears. For $a = (a_1, \dots, a_n)$ with $a_i \ge 0$ we write $e^a = e_1^{a_1} \cdots e_n^{a_n}$ for the product with $a_i$ factors $e_i$.
 
-::: theorem thm:wedge-symmetric-basis (Basis of the symmetric power)
+::: theorem thm:wedge-symmetric-basis (Basis of the symmetric power) {lean="none: Mathlib has the symmetric power, but not its basis of monomials or its dimension"}
 Let $e_1, \dots, e_n$ be a basis of $V$ and $k \ge 0$. The elements $e^a$ with $a_1 + \dots + a_n = k$ form a basis of $S^k V$, and
 $$ \dim S^k V = \binom{n + k - 1}{k} . $$
 The linear map $S^k V \to F[x_1, \dots, x_n]$ with $e^a \mapsto x_1^{a_1} \cdots x_n^{a_n}$ is an isomorphism onto the homogeneous polynomials of degree $k$.
@@ -41,7 +41,7 @@ This is the expansion $(u + v)^2 = u^2 + 2uv + v^2$ in $S^2 V$. Over $\mathbb{F}
 
 For $k = 2$ both powers are quotients of $V \otimes V$, and if $1 + 1 \ne 0$ they split it. Let $\tau$ be the swap $u \otimes v \mapsto v \otimes u$ of @exr:tp-sym-alt, and let $\mathrm{Sym}$ and $\mathrm{Alt}$ be the tensors with $\tau t = t$ and $\tau t = -t$.
 
-::: proposition prop:wedge-tensor-square (The tensor square splits)
+::: proposition prop:wedge-tensor-square (The tensor square splits) {lean="none: Mathlib has no splitting of the tensor square into its symmetric and alternating parts"}
 If $1 + 1 \ne 0$ in $F$, then $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$. The quotient map $V \otimes V \to \Lambda^2 V$ maps $\mathrm{Alt}$ isomorphically onto $\Lambda^2 V$ and has the kernel $\mathrm{Sym}$, and the quotient map $V \otimes V \to S^2 V$ maps $\mathrm{Sym}$ isomorphically onto $S^2 V$ and has the kernel $\mathrm{Alt}$. In dimensions, $n^2 = \binom{n + 1}{2} + \binom{n}{2}$.
 :::
 

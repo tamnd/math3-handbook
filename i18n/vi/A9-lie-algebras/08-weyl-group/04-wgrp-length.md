@@ -1,7 +1,7 @@
 ---
 title: "Độ dài"
 source: content/A9-lie-algebras/08-weyl-group/04-wgrp-length.md
-source_hash: "6ccba9ca"
+source_hash: "473ed60b"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,11 +100,11 @@ for _, b := range pos {
 
 Trong $A_n$ công thức nói về các hoán vị. Các nghiệm dương là $\varepsilon_i - \varepsilon_j$ với $i < j$, và $w(\varepsilon_i - \varepsilon_j) = \varepsilon_{w(i)} - \varepsilon_{w(j)}$. Vậy $\ell(w)$ là số các cặp $i < j$ với $w(i) > w(j)$, tức là các nghịch thế của hoán vị. Với hoán vị $3142$ các cặp giá trị sai thứ tự là $31$, $32$ và $42$, nên độ dài là $3$.
 
+@fig:wgrp-length-a3 cho thấy các số $1, 3, 5, 6, 5, 3, 1$ phần tử ứng với mỗi độ dài trong $W(A_3)$. Để đếm chúng trong một kiểu khác, hãy chạy @alg:wgrp-orbit từ điểm có $p_j = 1$ với mọi $j$. Mục tiếp theo chứng tỏ rằng quỹ đạo này có một điểm cho mỗi phần tử của $W$. Số bước đến điểm $wv$ là $\ell(w)$.
+
 ::: figure fig:wgrp-length-a3 {fig=a9-wgrp-length-a3 width=1}
 $24$ phần tử của $W(A_3) = S_4$ xếp thành hàng theo độ dài, mỗi phần tử viết thành danh sách $w(1)w(2)w(3)w(4)$. Độ dài ở bên trái, và số các phần tử có độ dài này ở bên phải. $36$ đường nối $w$ và $ws_i$; bước này đổi chỗ hai vị trí kề nhau của danh sách.
 :::
-
-@fig:wgrp-length-a3 cho thấy các số $1, 3, 5, 6, 5, 3, 1$ phần tử ứng với mỗi độ dài. Để đếm chúng trong một kiểu khác, hãy chạy @alg:wgrp-orbit từ điểm có $p_j = 1$ với mọi $j$. Mục tiếp theo chứng tỏ rằng quỹ đạo này có một điểm cho mỗi phần tử của $W$. Số bước đến điểm $wv$ là $\ell(w)$.
 
 ::: check chk:wgrp-length
 1. Tìm độ dài của $s_1s_2s_1s_2s_1$ trong $W(B_2)$ và trong $W(A_2)$.

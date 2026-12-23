@@ -85,7 +85,7 @@ for i, col := range w.Pivots {
 }
 ```
 
-::: proposition prop:quo-normal-form (The normal form)
+::: proposition prop:quo-normal-form (The normal form) {lean="none: the normal form uses the pivot columns of a basis of W in reduced row echelon form, which Mathlib does not have"}
 The normal form of $v$ lies in $v + W$ and is zero in each pivot column. Two vectors $u$ and $v$ lie in the same coset exactly when their normal forms are equal.
 :::
 

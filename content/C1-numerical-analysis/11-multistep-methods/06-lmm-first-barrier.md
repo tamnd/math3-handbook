@@ -6,7 +6,7 @@ A $k$-step method has $2k + 1$ free coefficients, and order $p$ asks for $p + 1$
 
 ## The barrier
 
-::: theorem thm:lmm-first-barrier (First Dahlquist barrier)
+::: theorem thm:lmm-first-barrier (First Dahlquist barrier) {lean="none: the proof needs a power series at the point 1 and the root condition, and it is long"}
 A zero-stable linear $k$-step method has the order
 $$ p \le k + 2 \ \text{ if } k \text{ is even} , \qquad p \le k + 1 \ \text{ if } k \text{ is odd} , \qquad p \le k \ \text{ if the method is explicit} . $$
 :::
@@ -43,7 +43,7 @@ A method of the highest order $k + 2$ pays with roots on the circle. The Milne-S
 
 BDF$k$ has order $k$, below the barrier, and its strength is elsewhere (Chapter 12). But it is zero-stable only for small $k$.
 
-::: proposition prop:lmm-bdf-zero-stable (Zero-stability of BDF)
+::: proposition prop:lmm-bdf-zero-stable (Zero-stability of BDF) {lean="none: the proof needs the roots of six polynomials for k at most 6 and a different argument for k at least 7, and it is long"}
 BDF$k$ is zero-stable for $k \le 6$ and not zero-stable for $k \ge 7$.
 :::
 

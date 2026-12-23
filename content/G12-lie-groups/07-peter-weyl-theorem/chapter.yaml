@@ -1,0 +1,5 @@
+title: Compact groups and the Peter-Weyl theorem
+budget: 34
+concepts: [matrix-coefficient, representative-function, convolution-on-group, regular-representation-compact, peter-weyl-theorem, faithful-representation-compact, induced-representation-compact]
+figures: [g12-pewe-opening, g12-pewe-kernel, g12-pewe-eigen, g12-pewe-blocks, g12-pewe-chain, g12-pewe-frobenius, g12-pewe-projective, g12-pewe-walk, g12-pewe-series]
+sources: [hurwitz1897, schur1905, weyl1925, peterweyl1927, tannaka1939, diaconisshahshahani1981, broeckertomdieck1985, diaconis1988, rosenthal1994, duistermaatkolk2000, bourgaingamburd2008, folland2016, knapp2023, mathlib2026]

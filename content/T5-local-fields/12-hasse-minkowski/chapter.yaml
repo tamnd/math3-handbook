@@ -1,0 +1,5 @@
+title: The Hasse-Minkowski theorem
+budget: 40
+concepts: [hilbert-product-formula, meyer-theorem, davenport-cassels-lemma, lind-reichardt-equation]
+figures: [t5-lhmk-opening, t5-lhmk-product, t5-lhmk-reciprocity, t5-lhmk-common-value, t5-lhmk-induction, t5-lhmk-davenport-cassels, t5-lhmk-three-squares, t5-lhmk-lind-reichardt, t5-lhmk-decision]
+sources: [serre1973, cassels1978, cassels1991, legendre1798, gauss1801, meyer1884, minkowski1890, hilbert1897, hasse1923, hasse1924, lind1940, reichardt1942, selmer1951, weil1984, parimalasuresh2010, mathlib2026]

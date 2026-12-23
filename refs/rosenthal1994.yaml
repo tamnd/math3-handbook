@@ -1,0 +1,12 @@
+key: rosenthal1994
+type: article
+authors: [Jeffrey S. Rosenthal]
+title: "Random rotations: characters and random walks on SO(N)"
+journal: The Annals of Probability
+volume: 22
+number: 1
+year: 1994
+pages: 398-423
+doi: 10.1214/aop/1176988864
+open: true
+note: Turns by a fixed angle in random planes of R^N. Characters give the rate of convergence to Haar measure, and in some cases a cutoff.

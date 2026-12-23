@@ -8,7 +8,7 @@ By @thm:spec-complex, $A$ has an orthonormal basis of eigenvectors $u_1, \dots, 
 $$ R_A(x) = \frac{\sum_i \lambda_i |c_i|^2}{\sum_i |c_i|^2} , $$ {#eq:man-rayleigh-average}
 a weighted average of the eigenvalues. This gives $\lambda_n \le R_A(x) \le \lambda_1$, as in @thm:rayleigh. The next theorem finds every $\lambda_k$ in the same way.
 
-::: theorem thm:man-courant-fischer (Courant and Fischer)
+::: theorem thm:man-courant-fischer (Courant and Fischer) {lean="none: Mathlib has the largest and the smallest eigenvalue as extremes of the Rayleigh quotient, but not the min-max formula for each eigenvalue"}
 Let $A$ be an $n \times n$ Hermitian matrix and $1 \le k \le n$. Then
 $$ \lambda_k(A) = \max_{\dim S = k} \; \min_{x \in S, \, x \ne 0} R_A(x) = \min_{\dim S = n - k + 1} \; \max_{x \in S, \, x \ne 0} R_A(x) , $$ {#eq:man-courant-fischer}
 where $S$ runs over the subspaces of $\mathbb{C}^n$ of the given dimension.
@@ -20,7 +20,7 @@ Let $S$ have dimension $k$, and let $T$ be the span of $u_k, \dots, u_n$, of dim
 
 The theorem describes $\lambda_k$ without the eigenvectors, and so it compares the eigenvalues of different matrices. The first result is H. Weyl's inequality of 1912 [@weyl1912].
 
-::: corollary cor:man-weyl (Weyl)
+::: corollary cor:man-weyl (Weyl) {lean="none: the proof needs the Courant-Fischer formula, which Mathlib does not have"}
 Let $A$ and $E$ be $n \times n$ Hermitian matrices. For every $k$,
 $$ \lambda_k(A) + \lambda_n(E) \le \lambda_k(A + E) \le \lambda_k(A) + \lambda_1(E) . $$
 So $|\lambda_k(A + E) - \lambda_k(A)| \le \lVert E \rVert_2$.
@@ -34,7 +34,7 @@ So the eigenvalues of a Hermitian matrix move by at most the size of the change,
 
 The second result compares $A$ with a principal submatrix, which is what remains after we delete some rows and the same columns.
 
-::: corollary cor:man-interlacing (Cauchy interlacing)
+::: corollary cor:man-interlacing (Cauchy interlacing) {lean="none: the proof needs the Courant-Fischer formula, which Mathlib does not have"}
 Let $A$ be an $n \times n$ Hermitian matrix, and let $B$ be the $(n - 1) \times (n - 1)$ matrix that remains after we delete row $i$ and column $i$. Then
 $$ \lambda_1(A) \ge \lambda_1(B) \ge \lambda_2(A) \ge \lambda_2(B) \ge \dots \ge \lambda_{n - 1}(B) \ge \lambda_n(A) . $$
 :::

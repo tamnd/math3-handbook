@@ -1,7 +1,7 @@
 ---
 title: Phần bù và phép chiếu
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/02-inv-projections.md
-source_hash: "e921e054"
+source_hash: "38e92097"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ return p, nil
 
 Khi $W = U^\perp$ trong $\mathbb{R}^n$, phép chiếu là phép chiếu trực giao của A1 (@def:orthogonal-projection). Ma trận $P$ của nó thỏa mãn $P^2 = P$ và $P^{\mathsf T} = P$ (A1, @prop:orth-projection-matrix). Phương trình thứ hai phân biệt các phép chiếu trực giao với các phép chiếu khác.
 
-::: proposition prop:inv-orthogonal-case (Phép chiếu trực giao)
+::: proposition prop:inv-orthogonal-case (Phép chiếu trực giao) {lean="none: thư viện này chưa có dạng ma trận của một phép chiếu trực giao trên R mũ n, và chứng minh cần phân tích trực giao của R mũ n"}
 Một ma trận chiếu $P$ trên $\mathbb{R}^n$, với $P^2 = P$, là phép chiếu trực giao lên ảnh của nó đúng khi $P^{\mathsf T} = P$.
 :::
 
@@ -126,7 +126,7 @@ Một phép chiếu trực giao không bao giờ làm một vectơ dài ra: $\|v
 
 Một tổng trực tiếp của nhiều không gian con cho nhiều phép chiếu theo cùng cách đó.
 
-::: proposition prop:inv-projection-family (Một họ phép chiếu)
+::: proposition prop:inv-projection-family (Một họ phép chiếu) {lean="none: Mathlib có tổng trực tiếp trong, nhưng không có họ phép chiếu của một tổng trực tiếp với ba tính chất này"}
 Cho $V = V_1 \oplus \dots \oplus V_k$, và cho $P_j$ gửi mỗi vectơ tới phần của nó trong $V_j$. Khi đó mỗi $P_j$ là một phép chiếu với ảnh $V_j$, $P_i P_j = 0$ với $i \neq j$, và $P_1 + \dots + P_k = I$.
 :::
 

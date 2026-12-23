@@ -12,7 +12,7 @@ Since $9 = 1 + 8$, we have $e^{9ix_j} = e^{ix_j} \omega^{8j} = e^{ix_j}$. In gen
 
 ## The aliasing formula
 
-::: theorem thm:tgi-aliasing (Aliasing formula)
+::: theorem thm:tgi-aliasing (Aliasing formula) {lean="none: Mathlib has Fourier series, but not their link with the discrete coefficients of the samples"}
 Let $f(x) = \sum_{k \in \mathbb{Z}} c_k e^{ikx}$ with $\sum_k \lvert c_k \rvert < \infty$, and let $\tilde{c}_k$ be the discrete coefficients @eq:tgi-coefficients of the samples on $N$ points. Then
 $$ \tilde{c}_k = \sum_{m \in \mathbb{Z}} c_{k + mN} . $$ {#eq:tgi-aliasing}
 The trigonometric interpolant $p$ of $f$ satisfies
@@ -41,7 +41,7 @@ For $1/(2 - \cos x)$ the exact coefficients are $c_k = (2 - \sqrt{3})^{\lvert k 
 
 The rate in @fig:tgi-coefficients depends on how far from the real axis the function stays analytic. The function $1/(2 - \cos z)$ has its nearest poles where $\cos z = 2$, that is, at $z = \pm i a$ with $a = \log(2 + \sqrt{3}) = 1.317$. Its coefficients fall like $e^{-a \lvert k \rvert} = (2 - \sqrt{3})^{\lvert k \rvert}$.
 
-::: theorem thm:tgi-geometric (Geometric convergence)
+::: theorem thm:tgi-geometric (Geometric convergence) {lean="none: the proof moves the path of the Fourier integral into the strip of analyticity, which Mathlib does not have for Fourier coefficients"}
 Let $f$ be $2\pi$-periodic on $\mathbb{R}$, and let it extend to a function analytic in the strip $\lvert \operatorname{Im} z \rvert < a$ with $\lvert f(z) \rvert \le M$ there. Then
 $$ \lvert c_k \rvert \le M e^{-a \lvert k \rvert} \qquad (k \in \mathbb{Z}) , $$
 and the trigonometric interpolant on $N$ points satisfies
@@ -64,7 +64,7 @@ The kink of $\lvert \sin x \rvert$ makes $c_k$ fall like $k^{-2}$, so the tail i
 
 The zeroth discrete coefficient is the mean of the samples, and $2\pi \tilde{c}_0$ is the [[trapezoidal-rule|trapezoidal rule]] for $\int_0^{2\pi} f \, dx = 2\pi c_0$. For a periodic function the two end points are the same point, and every point gets the weight $h = 2\pi/N$. The aliasing formula with $k = 0$ gives its error at once.
 
-::: proposition prop:tgi-trapezoid-periodic (The trapezoidal rule for periodic functions)
+::: proposition prop:tgi-trapezoid-periodic (The trapezoidal rule for periodic functions) {lean="none: the proof needs the aliasing formula, which this library has not stated yet"}
 Let $T_N = \frac{2\pi}{N} \sum_{j = 0}^{N - 1} f(x_j)$. Under the assumption of @thm:tgi-aliasing,
 $$ T_N - \int_0^{2\pi} f(x) \, dx = 2\pi \sum_{m \ne 0} c_{mN} . $$
 Under the assumption of @thm:tgi-geometric, $\bigl\lvert T_N - \int_0^{2\pi} f \, dx \bigr\rvert \le 4\pi M/(e^{aN} - 1)$.

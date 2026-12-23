@@ -22,7 +22,7 @@ for step := 0; step < q; step++ { // y = orth(a a^T y)
 }
 ```
 
-::: proposition prop:nla-range-exact (Exact rank)
+::: proposition prop:nla-range-exact (Exact rank) {lean="none: the statement uses a random matrix with independent standard normal entries, and Mathlib has no theorem on the rank of such a matrix"}
 If $A$ has rank $k$ and $\Omega$ is $n \times k$ with independent standard normal entries, then with probability 1 the column space of $A \Omega$ is the column space of $A$, and $Q Q^{\mathsf T} A = A$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Tính A-ổn định và tính L-ổn định"
 source: content/C1-numerical-analysis/12-stiffness/04-stf-a-stability.md
-source_hash: "f058a21e"
+source_hash: "5ef22ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Với một phương pháp đa bước hiện, $\beta_k = 0$ và $\alpha_k = 1$,
 
 Để kiểm tra tính A-ổn định của một hàm hữu tỉ $R$, ta không cần thử mọi điểm của nửa mặt phẳng. Chỉ biên là đủ.
 
-::: proposition prop:stf-maximum-principle (Phép thử trên trục ảo)
+::: proposition prop:stf-maximum-principle (Phép thử trên trục ảo) {lean="none: chứng minh cần nguyên lý môđun cực đại cho một hàm hữu tỉ trên nửa mặt phẳng trái, và nó dài"}
 Một phương pháp Runge-Kutta với hàm ổn định $R$ là A-ổn định khi và chỉ khi $R$ không có cực điểm trong $\mathbb{C}^{-}$ và $\lvert R(i y) \rvert \le 1$ với mọi $y$ thực.
 :::
 

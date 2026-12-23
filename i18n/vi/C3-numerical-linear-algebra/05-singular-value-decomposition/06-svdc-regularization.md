@@ -1,7 +1,7 @@
 ---
 title: Bài toán đặt không chỉnh và chỉnh hóa
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "ad7dcf43"
+source_hash: "2110a07f"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,11 +65,11 @@ $$ \sum_{i = 1}^{n} \bigl( (\sigma_i y_i - c_i)^{2} + \lambda^{2} y_i^{2} \bigr)
 Mỗi số hạng phụ thuộc vào một $y_i$, và đạo hàm $2 \sigma_i (\sigma_i y_i - c_i) + 2 \lambda^{2} y_i$ của nó triệt tiêu tại $y_i = \sigma_i c_i / (\sigma_i^{2} + \lambda^{2}) = \varphi_i c_i / \sigma_i$. Số hạng này là một hàm bậc hai lồi ngặt, nên đây là cực tiểu của nó. Khi đó $\sigma_i y_i - c_i = -(1 - \varphi_i) c_i$, và điều này cho @eq:svdc-lnorms.
 :::
 
+@fig:svdc-filter so sánh hai bộ lọc. Tikhonov giữ các thành phần có $\sigma_i \gg \lambda$ và nhân các thành phần có $\sigma_i \ll \lambda$ với khoảng $\sigma_i^{2} / \lambda^{2}$. Khi đó số hạng nhiễu $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ vào khoảng $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$, một lượng nhỏ.
+
 ::: figure fig:svdc-filter {fig=c3-svdc-filter width=0.8}
 Các hệ số lọc như các hàm của $\sigma$ với $\lambda = 10^{-3}$. SVD cắt cụt giữ các giá trị $\sigma_i > \lambda$ có dạng bậc thang (đen). Chỉnh hóa Tikhonov có đường cong trơn (màu nhấn), bằng $\tfrac12$ tại $\sigma = \lambda$, trên 0.99 khi $\sigma \ge 10 \lambda$ và dưới 0.01 khi $\sigma \le \lambda / 10$.
 :::
-
-@fig:svdc-filter so sánh hai bộ lọc. Tikhonov giữ các thành phần có $\sigma_i \gg \lambda$ và nhân các thành phần có $\sigma_i \ll \lambda$ với khoảng $\sigma_i^{2} / \lambda^{2}$. Khi đó số hạng nhiễu $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ vào khoảng $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$, một lượng nhỏ.
 
 ## Đường cong L
 
@@ -86,11 +86,11 @@ Nếu $\lambda$ quá nhỏ, nhiễu áp đảo, và tại $\lambda = 10^{-6}$ sa
 
 Sau SVD, mỗi $\lambda$ tốn $O(n)$ flop, nên một lưới mịn là rẻ. Các hàm `LCurve` và `Corner` thực hiện các dòng 2 tới 5.
 
+Trong @fig:svdc-lcurve, góc cho sai số tương đối 0.205. Giá trị $\lambda$ tốt nhất trên lưới, $5.37 \cdot 10^{-3}$, cho 0.162, và SVD cắt cụt tốt nhất cho 0.157. Hai giá trị này cần $x$ chính xác, thứ mà một bài toán thực tế không có. Góc là một phương pháp kinh nghiệm, và nó thất bại khi đường cong không có góc rõ ràng.
+
 ::: figure fig:svdc-lcurve {fig=c3-svdc-lcurve width=0.85}
 Đường cong L của bài toán làm mờ với 601 giá trị $\lambda = 10^{-6 + j/100}$: $\lVert x_\lambda \rVert$ theo $\lVert A x_\lambda - b \rVert$, trên các thang lôgarit. Góc (màu nhấn) nằm tại $\lambda = 9.77 \cdot 10^{-4}$, với phần dư $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ và sai số tương đối 0.205. Vòng tròn rỗng đánh dấu $\lambda$ có sai số nhỏ nhất.
 :::
-
-Trong @fig:svdc-lcurve, góc cho sai số tương đối 0.205. Giá trị $\lambda$ tốt nhất trên lưới, $5.37 \cdot 10^{-3}$, cho 0.162, và SVD cắt cụt tốt nhất cho 0.157. Hai giá trị này cần $x$ chính xác, thứ mà một bài toán thực tế không có. Góc là một phương pháp kinh nghiệm, và nó thất bại khi đường cong không có góc rõ ràng.
 
 ::: check chk:svdc-regularization
 1. Vì sao các hệ số $\lvert u_i^{\mathsf T} b \rvert$ trong @fig:svdc-picard ngừng giảm ở gần $5 \cdot 10^{-4}$?

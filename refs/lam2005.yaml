@@ -1,0 +1,11 @@
+key: lam2005
+type: book
+authors: [T. Y. Lam]
+title: Introduction to Quadratic Forms over Fields
+publisher: American Mathematical Society
+series: Graduate Studies in Mathematics 67
+year: 2005
+isbn: 978-0-8218-1095-8
+doi: 10.1090/gsm/067
+open: false
+note: The algebraic theory of quadratic forms over fields of characteristic not 2. Chapter I has the theorems of Witt, and Chapter VI has the forms over local and global fields. The book also treats quaternion algebras, Clifford algebras and the Witt ring.

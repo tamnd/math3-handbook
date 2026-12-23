@@ -1,7 +1,7 @@
 ---
 title: "Vành hoàn chỉnh"
 source: content/T5-local-fields/09-witt-vectors/05-lwit-perfect.md
-source_hash: "2cb01c41"
+source_hash: "9b5eca1e"
 translator: agent
 reviewed_by: ""
 ---

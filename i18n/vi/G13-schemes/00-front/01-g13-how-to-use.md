@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G13-schemes/00-front/01-g13-how-to-use.md
-source_hash: "395beaf1"
+source_hash: "1b5b7122"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bạn không cần đa tạp trơn, hàm tử dẫn xuất, đối đồng đi�
 
 - Từ G7: lộ trình của nó đến cuốn sách này. Đó là các Chương 1 đến 8, các Mục 9.1 đến 9.4 và Chương 12. Hãy đọc cả các Mục 10.1 và 10.2 về đa tạp Grassmann, cho Chương 12.
 - Từ F6: các Chương 1 đến 6 cho hàm tử, tương đương và đối ngẫu, bổ đề Yoneda, giới hạn và hàm tử liên hợp. Hãy đọc cả Chương 9 cho các dãy khớp trong phạm trù abel, và Chương 12 cho bó, thớ của bó và bó hóa.
-- Từ A7: các Chương 1 đến 9, các Mục 10.1 đến 10.6 và Chương 11, chỉ thêm các iđêan phân và nhóm lớp iđêan so với những gì G7 cần. Hãy đọc cả Chương 12 về tính phẳng, cho các Chương 8, 9 và 11, và Chương 13 về cơ sở Gröbner, cho các Mục 5.9, 7.5, 7.9, 11.6 và 11.10.
+- Từ A7: các Chương 1 đến 9, các Mục 10.1 đến 10.6 và Chương 11, chỉ thêm các iđêan phân và nhóm lớp iđêan so với những gì G7 cần. Hãy đọc cả Chương 12 về tính phẳng, cho các Chương 8, 9 và 11, và Chương 13 về cơ sở Gröbner, cho các Mục 5.9, 7.9 và 11.10.
 - Từ A6: Chương 2 cho các dãy khớp, Chương 3 cho các môđun xạ ảnh, Chương 5 cho tích tensor của các môđun và của các đại số, và Mục 12.3 cho bổ đề Nakayama.
 
 Bao đóng của cuốn sách này cũng chứa A1 đến A5, F1, F3, G1, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g13-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu. @sec:g13-recall liệt kê những gì bốn chương đầu nhắc lại từ các tập trước.

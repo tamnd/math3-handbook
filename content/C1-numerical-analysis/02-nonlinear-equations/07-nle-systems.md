@@ -57,7 +57,7 @@ if size <= tol {
 
 A non-example: solving the first equation for $x$ with $y$ fixed, then the second for $y$ with $x$ fixed, is not Newton's method. It ignores the coupling of the unknowns, and in general it converges only linearly.
 
-::: theorem thm:nle-newton-system (Local convergence of Newton's method for systems)
+::: theorem thm:nle-newton-system (Local convergence of Newton's method for systems) {lean="none: the proof needs the mean value inequality for the Jacobian matrix and the Banach lemma on inverses at each step, and it is long"}
 Let $\mathbf{f}$ be continuously differentiable on an open convex set $D$ with $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Use the Euclidean norm and its matrix norm. Let $J = J_{\mathbf{f}}$ satisfy $\lVert J(\mathbf{p})^{-1} \rVert \le \beta$ and $\lVert J(\mathbf{x}) - J(\mathbf{y}) \rVert \le \gamma \lVert \mathbf{x} - \mathbf{y} \rVert$ on $D$. Let the ball $B$ of radius $r < 1/(2 \beta \gamma)$ about $\mathbf{p}$ lie in $D$. Then from every $\mathbf{x}_0 \in B$ Newton's method stays in $B$, converges to $\mathbf{p}$, and $\mathbf{e}_n = \mathbf{x}_n - \mathbf{p}$ satisfies
 $$ \lVert \mathbf{e}_{n + 1} \rVert \le 2 \beta \gamma \lVert \mathbf{e}_n \rVert^2 . $$ {#eq:nle-newton-system-bound}
 :::

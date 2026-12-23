@@ -1,0 +1,12 @@
+key: diaconisfreedman1987
+type: article
+authors: [Persi Diaconis, David Freedman]
+title: A dozen de Finetti-style results in search of a theory
+journal: Annales de l'Institut Henri Poincaré, Probabilités et Statistiques
+volume: 23
+number: S2
+year: 1987
+pages: 397-423
+url: http://www.numdam.org/item/AIHPB_1987__23_S2_397_0/
+open: true
+note: Bounds the variation distance between k coordinates of a random point of a sphere in dimension n and k independent standard normal variables by 2(k + 3)/(n - k - 3). Section 6 traces the limit theorem to Borel and Maxwell, and reports that it is not in the book of Poincaré. Free on Numdam.

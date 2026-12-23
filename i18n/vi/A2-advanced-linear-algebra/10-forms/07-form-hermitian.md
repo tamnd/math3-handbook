@@ -1,7 +1,7 @@
 ---
 title: Dạng Hermite
 source: content/A2-advanced-linear-algebra/10-forms/07-form-hermitian.md
-source_hash: "e0ec9496"
+source_hash: "fd4d3b80"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Trong một cơ sở $v_1, \dots, v_n$, ma trận $A$ với các phần tử $a_
 
 ## Quán tính
 
-::: theorem thm:form-hermitian-inertia (Luật Sylvester cho dạng Hermite)
+::: theorem thm:form-hermitian-inertia (Luật Sylvester cho dạng Hermite) {lean="none: Mathlib có ký số của một dạng toàn phương thực, nhưng không có luật quán tính cho dạng Hermite"}
 Cho $H$ là một dạng Hermite trên một không gian phức $V$ có số chiều $n$. Khi đó $V$ có một cơ sở $v_1, \dots, v_n$ với $H(v_j, v_k) = 0$ với $j \neq k$ và mỗi $H(v_k, v_k)$ bằng $1$, $-1$ hoặc $0$. Các số $n_+$, $n_-$ và $n_0$ đếm mỗi giá trị không phụ thuộc vào cơ sở. Với mỗi ma trận $A$ của $H$, $n_+$ và $n_-$ đếm các trị riêng dương và âm của $A$, tính cả bội.
 :::
 

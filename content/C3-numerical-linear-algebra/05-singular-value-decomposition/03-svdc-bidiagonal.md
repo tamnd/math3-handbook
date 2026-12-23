@@ -23,6 +23,8 @@ The reduction alternates two kinds of [[householder-reflection|Householder refle
 6. $U \leftarrow P_1 \cdots P_n$ and $V \leftarrow Q_1 \cdots Q_{n - 2}$, from the stored vectors if they are needed
 :::
 
+@fig:svdc-bidiagonal-steps shows the reflections one after the other on a $6 \times 4$ matrix.
+
 ::: figure fig:svdc-bidiagonal-steps {fig=c3-svdc-bidiagonal-steps width=0.95}
 @alg:svdc-bidiagonalize on a $6 \times 4$ matrix. Each panel shows the matrix after one more reflection: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. The entries the reflection changed are shaded (accent), the zeros it made are open and marked 0, the zeros made earlier are open, and the entries it kept are grey.
 :::
