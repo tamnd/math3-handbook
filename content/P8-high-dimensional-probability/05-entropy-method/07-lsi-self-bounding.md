@@ -54,7 +54,7 @@ For $n = 10^4$ take $m = 192.3$, the mean of the samples. The bounds in @eq:lsi-
 :::
 
 ::: figure fig:lsi-self-bounding {fig=p8-lsi-self-bounding width=0.9 panels=1}
-Tails of the length $L_n$ for $n = 1{,}000$ points, on a logarithmic scale. Solid: the shares of $20{,}000$ samples with $L_n \le x$ (left of the mean) and with $L_n \ge x$ (right of the mean). Dashed: the bounds of @eq:lsi-self-bounding-tails with the mean $58.0$ of the samples.
+Tails of the length $L_n$ for $n = 1{,}000$ points, on a logarithmic scale. Solid: the shares of $20{,}000$ samples with $L_n \le x$ (left of the mean) and with $L_n \ge x$ (right of the mean). Dashed: the bounds of @eq:lsi-self-bounding-tails with the mean $58.2$ of the samples.
 :::
 
 The entropy method also treats suprema of sums. The next theorem has the form of Bennett's inequality, with the variance and the mean of the supremum in the place of the variance. We state it without a proof.

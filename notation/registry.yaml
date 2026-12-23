@@ -3175,6 +3175,14 @@ symbols:
     meaning: the variance of the random variable X; with a bar, as \operatorname{Var}(Y \mid X), the conditional variance of Y given X (Chapter 8)
     concept: variance
     volume: P1
+  - latex: '\operatorname{Ent}(.)'
+    meaning: 'the entropy functional of a nonnegative random variable Y, E[Y log Y] - EY log EY'
+    concept: entropy-functional
+    volume: P8
+  - latex: '\operatorname{Ent}_{.}(.)'
+    meaning: 'the entropy functional of a function h under a probability measure \mu'
+    concept: entropy-functional
+    volume: P8
   - latex: '\sigma'
     meaning: the standard deviation of a random variable, the square root of its variance
     concept: standard-deviation

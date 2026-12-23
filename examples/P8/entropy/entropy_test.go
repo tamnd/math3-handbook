@@ -168,6 +168,7 @@ func TestDual(t *testing.T) {
 func TestCoins(t *testing.T) {
 	d := Relative([]float64{0.6, 0.4}, []float64{0.5, 0.5})
 	near(t, "D", d, 0.0201, 5e-5)
+	near(t, "bound for one toss", math.Sqrt(d/2), 0.1003, 5e-5)
 	near(t, "bound", math.Sqrt(10*d/2), 0.317, 5e-4)
 	nu, mu := make([]float64, 11), make([]float64, 11)
 	b := 1.0

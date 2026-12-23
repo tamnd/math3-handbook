@@ -7,7 +7,7 @@ $$ W_1(\nu, \mu) = \inf_\pi \int d(x, y) \, d\pi(x, y) . $$ {#eq:lsi-w1}
 @fig:lsi-coupling shows a plan with the least cost.
 
 ::: figure fig:lsi-coupling {fig=p8-lsi-coupling width=0.95 panels=2}
-Two laws on the points $1, \ldots, 5$ with $d(x, y) = \lvert x - y \rvert$. Left: the masses of $\nu$ (dark) and of $\mu$ (light). Right: a coupling with the least cost $W_1(\nu, \mu) = 0.75$. The area of the disc at $(x, y)$ is the mass that goes from $x$ to $y$, and the mass on the diagonal stays.
+Two laws on the points $1, \ldots, 5$ with $d(x, y) = \lvert x - y \rvert$. Left: the masses of $\nu$ (left bar of each pair) and of $\mu$ (right bar). Right: a coupling with the least cost $W_1(\nu, \mu) = 0.75$. The area of the disc at $(x, y)$ is the mass that goes from $x$ to $y$, and the mass on the diagonal stays.
 :::
 
 ::: proposition prop:lsi-transport-concentration (From transportation cost to concentration) {lean="none: planned for finite sets only"}

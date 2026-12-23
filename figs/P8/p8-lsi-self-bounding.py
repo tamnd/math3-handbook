@@ -30,7 +30,7 @@ def length(y):
 rng = np.random.default_rng(5)
 SAMPLE = np.array([length(rng.random(N).tolist()) for _ in range(RUNS)])
 M = SAMPLE.mean()
-assert math.isclose(M, 58.0, abs_tol=0.05), M
+assert math.isclose(M, 58.2, abs_tol=0.05), M
 
 
 def bound(x):
@@ -43,9 +43,9 @@ HIGH = [(x, math.log10((SAMPLE >= x).mean())) for x in range(math.ceil(M), SAMPL
 assert all(y <= bound(x) for x, y in LOW + HIGH)
 X0, X1, BOT = 28, 92, -4.5
 
-ALT = ("Over x from 28 to 92, on a logarithmic scale, a narrow solid peak at the mean 58 falls to one in twenty "
-       "thousand within about ten units on both sides. A wide dashed curve with its top 1 at the mean falls to about "
-       "one thousandth near 34 and near 85.")
+ALT = ("Over x from 28 to 92, on a logarithmic scale, a narrow solid peak at the mean 58 falls to about one in "
+       "ten thousand near 49 and near 70. A wide dashed curve with its top 1 at the mean falls to about "
+       "one thousandth near 32 and near 89.")
 
 
 @figure("p8-lsi-self-bounding", size=(WIDE, 2.2), aspect="auto", alt=ALT)

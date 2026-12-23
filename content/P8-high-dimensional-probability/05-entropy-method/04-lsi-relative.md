@@ -44,7 +44,7 @@ So $D(\nu \Vert \mu) \ge \lambda s - \lambda^2/8$. For $\lambda = 4s$ the right 
 :::
 
 ::: example ex:lsi-coins (Two coins)
-A fair coin and a coin that shows heads with probability $0.6$ have the relative entropy $D = \log 2 + 0.6 \log 0.6 + 0.4 \log 0.4 = 0.0201$. Pinsker's inequality for one toss gives $d_{TV} \le 0.1003$, and the true distance is $0.1$. For $10$ tosses the relative entropy is $10D$, and the inequality gives $d_{TV} \le 0.317$. The true distance is $0.256$. So no test that sees $10$ tosses can have probabilities of the answer "biased" for the two coins that differ by more than $0.256$.
+A fair coin and a coin that shows heads with probability $0.6$ have the relative entropy $D = \log 2 + 0.6 \log 0.6 + 0.4 \log 0.4 = 0.0201$. For one toss the bound $\sqrt{D/2}$ of Pinsker's inequality is $0.1003$, and the true distance is $0.1$. For $10$ tosses the relative entropy is $10D$. The bound is $0.317$, and the true distance is $0.256$. So for each test that sees $10$ tosses, the probabilities of the answer "biased" for the two coins differ by at most this distance.
 :::
 
 ::: check chk:lsi-relative

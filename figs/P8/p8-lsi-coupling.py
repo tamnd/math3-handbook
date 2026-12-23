@@ -34,8 +34,8 @@ F = np.concatenate([[0], np.cumsum(-np.sign(GAP[:4]))])
 assert math.isclose(COST, 0.75, abs_tol=1e-9) and math.isclose(np.abs(GAP).sum(), COST, abs_tol=1e-9), COST
 assert np.all(np.abs(np.subtract.outer(F, F)) <= D) and math.isclose(F @ NU - F @ MU, COST, abs_tol=1e-9)
 
-ALT = ("Two panels. (a) Pairs of bars at the points 1 to 5. The dark bars of nu fall from 0.35 to 0.1, the light bars of "
-       "mu are 0.1, then three times 0.25, then 0.15. (b) A grid with x and y from 1 to 5. Discs on or above the "
+ALT = ("Two panels. (a) Pairs of bars at the points 1 to 5. The left bars, nu, fall from 0.35 to 0.1. The right bars, "
+       "mu, are 0.1, then three times 0.25, then 0.15. (b) A grid with x and y from 1 to 5. Discs on or above the "
        "diagonal show the mass that goes from x to y.")
 
 

@@ -27,7 +27,7 @@ func XLogX(x float64) float64 {
 	return x * math.Log(x)
 }
 
-// region: cube
+// region cube
 
 // Cube takes the table of a function f on {-1, 1}^n. The bit i of an index x
 // is 1 if the sign i is +1, so f has 2^n entries. It returns the variance of
@@ -50,7 +50,7 @@ func Cube(f []float64) (variance, ent, energy float64) {
 	return m2 - m1*m1, mlog/size - XLogX(m2), energy / size
 }
 
-// endregion: cube
+// endregion
 
 // Tabulate returns the table of f on {-1, 1}^n in the order that Cube uses.
 func Tabulate(n int, f func(x []int) float64) []float64 {

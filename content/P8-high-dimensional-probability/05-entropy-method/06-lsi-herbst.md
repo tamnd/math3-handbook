@@ -2,7 +2,7 @@
 title: Herbst's argument
 ---
 
-Let $F(\lambda) = \mathbb{E} e^{\lambda Z}$ be the moment generating function of $Z$. The entropy of $e^{\lambda Z}$ contains only $F$ and its derivative:
+Let $F(\lambda) = \mathbb{E} e^{\lambda Z}$ be the moment generating function of $Z$. For $\lambda \ne 0$ the entropy of $e^{\lambda Z}$ contains only $F$ and its derivative:
 $$ \operatorname{Ent}(e^{\lambda Z}) = \lambda F'(\lambda) - F(\lambda) \log F(\lambda) = \lambda^2 F(\lambda) \, \frac{d}{d\lambda} \Big( \frac{\log F(\lambda)}{\lambda} \Big) . $$ {#eq:lsi-herbst-identity}
 So a bound for the entropy is a differential inequality for $\log F$, and we can integrate it. This is the **Herbst argument**.
 
@@ -19,7 +19,7 @@ By @thm:mgf-moments, $F$ is differentiable with $F'(\lambda) = \mathbb{E}[Z e^{\
 @fig:lsi-herbst shows $H(\lambda)$ for three functions in Gauss space.
 
 ::: figure fig:lsi-herbst {fig=p8-lsi-herbst width=0.8 panels=1}
-The function $H(\lambda) = \frac1\lambda \log \mathbb{E} e^{\lambda(Z - \mathbb{E}Z)}$ for three $1$-Lipschitz functions $Z$ of a Gaussian vector: one coordinate (dashed), which gives the bound $\frac\lambda2$ exactly; the absolute value of one coordinate (solid); and the largest of $10$ coordinates (dotted).
+The function $H(\lambda) = \frac1\lambda \log \mathbb{E} e^{\lambda(Z - \mathbb{E}Z)}$ for three $1$-Lipschitz functions $Z$ of a Gaussian vector. Dashed: one coordinate, which gives the bound $\frac\lambda2$ exactly. Solid: the absolute value of one coordinate. Dotted: the largest of $10$ coordinates.
 :::
 
 ::: theorem thm:lsi-herbst (Gaussian concentration with the best constant) {lean="none: rests on thm:lsi-gauss"}

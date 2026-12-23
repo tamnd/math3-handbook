@@ -17,6 +17,6 @@ title: Summary
 | $\mathbb{E}^{(i)}$, $\operatorname{Var}^{(i)}$, $\operatorname{Ent}^{(i)}$ | mean, variance and entropy over the coordinate $X_i$ | @sec:lsi-opening |
 | $\varepsilon^{(i)}$ | $\varepsilon$ with the $i$-th sign flipped | @sec:lsi-poincare |
 | $\operatorname{Ent}(Y)$, $\operatorname{Ent}_\mu(h)$ | the entropy functional | @sec:lsi-entropy |
-| $D(\nu \Vert \mu)$ | the relative entropy | @sec:lsi-relative |
+| $D(\nu \Vert \mu)$ | the Kullback-Leibler divergence of $\nu$ from $\mu$, or relative entropy | @sec:lsi-relative |
 | $h(u)$ | $(1 + u)\log(1 + u) - u$ for $u \ge -1$ | @sec:lsi-self-bounding |
 | $W_1$, $W_2$ | the least costs for the distance and its square | @sec:lsi-transport |
