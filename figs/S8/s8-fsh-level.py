@@ -19,7 +19,11 @@ KIDS = ["Kim", "Ben", "Mai", "Sam"]
 APPLES = [7, 3, 6, 4]
 
 
-@figure("s8-fsh-opening", size=(FULL, 2.4), panels=2)
+ALT_FSH_OPENING = ("(a) What they picked: four stacks of apples standing on a line, Kim 7, Ben 3, Mai 6 and Sam 4. "
+                   "(b) A fair share: the same four names, each with a stack of 5 apples.")
+
+
+@figure("s8-fsh-opening", size=(FULL, 2.4), panels=2, alt=ALT_FSH_OPENING)
 def opening(a, b):
     m = mean(APPLES)
     check("opening", m, 5)
@@ -51,7 +55,13 @@ def moves(heights, target):
     return before, after
 
 
-@figure("s8-fsh-level", size=(FULL, 2.4), panels=2)
+ALT_FSH_LEVEL = ("(a) Towers labelled Kim: 7, Ben: 3, Mai: 6 and Sam: 4. The top 2 cubes of Kim's tower and the top "
+                 "cube of Mai's are ringed. Arrows take them to dashed empty places on top of Ben's tower and "
+                 "Sam's. (b) Four towers, each labelled 5, reach a dashed line at 5; the moved cubes are ringed on "
+                 "Ben's and Sam's.")
+
+
+@figure("s8-fsh-level", size=(FULL, 2.4), panels=2, alt=ALT_FSH_LEVEL)
 def levels(a, b):
     t = int(mean(APPLES))
     before, after = moves(APPLES, t)
@@ -69,7 +79,12 @@ def levels(a, b):
     b.caption = "all the towers are 5 high"
 
 
-@figure("s8-fsh-goals", size=(3.4, 1.9))
+ALT_FSH_GOALS = ("Five places on a line, labelled game 1 to game 5, with towers of 2, 0, 3, 1 and 4 cubes and the "
+                 "number over each. Game 2 has only the number 0 and no cubes. A dashed line, labelled mean 2, runs "
+                 "across at the height of 2 cubes.")
+
+
+@figure("s8-fsh-goals", size=(3.4, 1.9), alt=ALT_FSH_GOALS)
 def goals(c):
     kid(c, "normalsize")
     g = [2, 0, 3, 1, 4]
@@ -80,7 +95,12 @@ def goals(c):
     level(c, int(m) * u, -0.25, right + 0.25, r"\text{mean } 2")
 
 
-@figure("s8-fsh-gaps", size=(3.4, 2.0))
+ALT_FSH_GAPS = ("Four towers of cubes, Kim 7, Ben 3, Mai 6 and Sam 4, with a dashed line labelled mean 5 across "
+                "them. Above the line, Kim has 2 cubes marked +2 and Mai 1 cube marked +1. Below it, Ben has 2 "
+                "dashed empty places marked minus 2 and Sam 1 marked minus 1.")
+
+
+@figure("s8-fsh-gaps", size=(3.4, 2.0), alt=ALT_FSH_GAPS)
 def gaps(c):
     kid(c, "normalsize")
     t = int(mean(APPLES))
@@ -102,7 +122,11 @@ def gaps(c):
                     gap=2)
 
 
-@figure("s8-fsh-seesaw", size=(FULL, 1.6))
+ALT_FSH_SEESAW = ("A long ruler marked 0 to 10. Four equal square weights sit on it over 3, 4, 6 and 7. Under the "
+                  "ruler, a triangle wedge holds it up at 5.")
+
+
+@figure("s8-fsh-seesaw", size=(FULL, 1.6), alt=ALT_FSH_SEESAW)
 def board(c):
     kid(c, "normalsize")
     w = [3, 4, 6, 7]

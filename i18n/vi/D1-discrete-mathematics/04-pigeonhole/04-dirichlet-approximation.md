@@ -43,7 +43,7 @@ Với $\alpha = \pi$ và $n = 7$, tám số $f_0, \dots, f_7$ xấp xỉ bằng 
 Phần thập phân $f_k$ của $k\pi$ với $k = 0, \dots, 7$, trên một vòng tròn có độ dài 1, theo chiều kim đồng hồ từ điểm trên cùng. Các vạch chia vòng tròn thành tám cung độ dài $1/8$. Các điểm ứng với $k = 0$ và $k = 7$ là cặp gần nhau nhất, cách nhau $\lvert 7\pi - 22 \rvert \approx 0.0088$.
 :::
 
-Chứng minh này cũng cho một thuật toán: tính các số, đặt mỗi số vào hộp của nó, và dừng lại ở hộp đầu tiên nhận số thứ hai. Chương trình trong `examples/D1/lis` làm đúng như vậy; kiểm thử của nó kiểm tra chặn cho một vài số $\alpha$ và mọi $n \le 300$, và tìm ra $22/7$ với $\pi$ và $n = 10$.
+Chứng minh này cũng cho một thuật toán: tính các số, đặt mỗi số vào hộp của nó, và dừng lại ở hộp đầu tiên nhận số thứ hai. Chương trình trong `examples/D1/lis` làm đúng như vậy; kiểm thử của nó kiểm tra cận cho một vài số $\alpha$ và mọi $n \le 300$, và tìm ra $22/7$ với $\pi$ và $n = 10$.
 
 ```go file=examples/D1/lis/lis.go region=dirichlet
 type point struct{ q, p int } // the number q*alpha - p in [0, 1]

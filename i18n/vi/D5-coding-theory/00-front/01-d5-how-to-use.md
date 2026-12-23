@@ -86,7 +86,7 @@ Một tham chiếu như “A5, Mệnh đề 5.3” chỉ đến một kết qu�
 
 ## Bốn phần
 
-Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các cận mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
+Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các cận mà mọi mã đều tuân theo, và cận Gilbert-Varshamov mà các mã tốt đạt tới.
 
 Phần II, Chương 5 đến 9, dựng mã từ đại số. Chương 5 chuẩn bị số học của trường hữu hạn và gói Go cho nó. Chương 6 chỉ ra rằng các mã cyclic là các iđêan. Chương 7 dựng các mã Reed-Solomon và BCH từ các giá trị và các nghiệm của đa thức. Chương 8 giải mã các mã Reed-Solomon tới một nửa khoảng cách bằng bốn thuật toán, và bắt đầu với thuật toán của Berlekamp và Welch. Chương 9 dùng đa thức nhiều biến cho các mã Reed-Muller, và giải mã chúng bằng bỏ phiếu.
 

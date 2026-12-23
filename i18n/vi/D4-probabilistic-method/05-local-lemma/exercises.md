@@ -11,7 +11,7 @@ Một siêu đồ thị 10-đều có mỗi cạnh gặp không quá 100 cạnh 
 :::
 
 ::: exercise exr:lll-3sat-dependencies {level=1}
-Với những $d$ nào thì @thm:lll-ksat áp dụng được cho một công thức 3-SAT? Chứng minh trực tiếp rằng một công thức 3-SAT trong đó mỗi mệnh đề có chung biến với không quá một mệnh đề khác thì thỏa được.
+Với những $d$ nào thì @thm:lll-ksat áp dụng được cho một công thức 3-SAT? Chứng minh trực tiếp rằng một công thức 3-SAT trong đó mỗi mệnh đề tuyển có chung biến với không quá một mệnh đề tuyển khác thì thỏa được.
 :::
 
 ::: exercise exr:lll-union-fails {level=1}
@@ -35,7 +35,7 @@ Cho $H$ là một siêu đồ thị $k$-đều trong đó mỗi đỉnh nằm tr
 :::
 
 ::: exercise exr:lll-ksat-variable-degree {level=2}
-Cho $k \ge 2$. Chứng minh rằng một công thức $k$-SAT trong đó mỗi biến xuất hiện trong không quá $2^k/(ek)$ mệnh đề thì thỏa được.
+Cho $k \ge 2$. Chứng minh rằng một công thức $k$-SAT trong đó mỗi biến xuất hiện trong không quá $2^k/(ek)$ mệnh đề tuyển thì thỏa được.
 :::
 
 ::: exercise exr:lll-vdw-colors {level=2}

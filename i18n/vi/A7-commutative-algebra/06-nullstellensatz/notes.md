@@ -12,7 +12,7 @@ Hilbert chứng minh định lý về không điểm năm 1893, trong một bài
 
 Rabinowitsch suy ra dạng mạnh từ dạng yếu trong một bài báo dài mười ba dòng [@rabinowitsch1930]. Noether dùng phép chuẩn hóa cho các bất biến của nhóm hữu hạn trong đặc số $p$ [@noether1926]. Năm 1947 Zariski đưa ra chứng minh dựa trên bổ đề của ông [@zariski1947b]. Năm 1951, Krull [@krull1951] và Goldman [@goldman1951] độc lập với nhau nghiên cứu các vành mà trong đó mọi iđêan nguyên tố đều là giao của các iđêan tối đại, và chứng minh @prop:nlst-jacobson. Krull đặt tên chúng theo Jacobson, còn Goldman gọi chúng là vành Hilbert. [@goelpatilverma2018] khảo sát các định lý này, cùng với chứng minh của @exr:nlst-uncountable.
 
-Bài báo năm 1926 của Hermann đưa ra chặn đầu tiên cho bậc trong một chứng chỉ [@hermann1926]. Cuốn tiểu sử [@reid1970] kể câu chuyện về Hilbert và thời đại của ông.
+Bài báo năm 1926 của Hermann đưa ra cận đầu tiên cho bậc trong một chứng chỉ [@hermann1926]. Cuốn tiểu sử [@reid1970] kể câu chuyện về Hilbert và thời đại của ông.
 
 ## Đi tiếp từ đây
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="63.74pt" viewBox="0 0 302.16 63.74">
 <!-- figure s3-rem-left from figs/S3/s3-rem-left.py, function left; fig:rem-left -->
-<metadata id="m3-figure">{"name": "s3-rem-left", "source": "figs/S3/s3-rem-left.py", "function": "left", "labels": ["fig:rem-left"], "sha256": "7d550a2e44eecc99fe886be7bdb9effb2cdc5597367e2e7a41c1fcc4c599d23a"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-left", "source": "figs/S3/s3-rem-left.py", "function": "left", "labels": ["fig:rem-left"], "sha256": "c5fe7aee3aee0e6b9834523267b126987f8dd079f67d4d7e47496344a8d9683e", "alt": "3 plates in a row, each with 4 strawberries in 2 rows of 2. To the right, a box with 1 strawberry in it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.2 0 L 73 0 L 73 63.48 L 0.2 63.48 Z M 0.2 0 "/>

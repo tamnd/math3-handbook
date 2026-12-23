@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.11pt" height="136pt" viewBox="0 0 241.11 136">
 <!-- figure s8-fsh-gaps from figs/S8/s8-fsh-level.py, function gaps; fig:fsh-gaps -->
-<metadata id="m3-figure">{"name": "s8-fsh-gaps", "source": "figs/S8/s8-fsh-level.py", "function": "gaps", "labels": ["fig:fsh-gaps"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-gaps", "source": "figs/S8/s8-fsh-level.py", "function": "gaps", "labels": ["fig:fsh-gaps"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "Bốn tháp khối, Kim 7, Ben 3, Mai 6 và Sam 4, với một đường nét đứt ghi trung bình cộng 5 cắt ngang. Trên đường đó, tháp Kim có 2 khối ghi +2 và tháp Mai có 1 khối ghi +1. Dưới đường đó, tháp Ben có 2 chỗ trống nét đứt ghi trừ 2 và tháp Sam có 1 chỗ ghi trừ 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

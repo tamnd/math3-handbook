@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="60.84pt" viewBox="0 0 377.57 60.84">
 <!-- figure s2-count-tens-line from figs/S2/s2-count-tens-line.py, function tens; fig:count-tens-line -->
-<metadata id="m3-figure">{"name": "s2-count-tens-line", "source": "figs/S2/s2-count-tens-line.py", "function": "tens", "labels": ["fig:count-tens-line"], "sha256": "69b30b2247f1ef0fb9fb4ceb94f0c028a6ca36a0464b64212ca8351bc7fd4581"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-tens-line", "source": "figs/S2/s2-count-tens-line.py", "function": "tens", "labels": ["fig:count-tens-line"], "sha256": "ef22538e95e05bcbd7c8618d88ae9989216ef051502cbdb7b08a361d04b510a8", "alt": "A number line with dots at 365, 375, 385, 395, 405, 415 and 425, and six hops of +10 from one dot to the next. A long tick marked 400 stands between 395 and 405, and the hop from 395 to 405 jumps over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

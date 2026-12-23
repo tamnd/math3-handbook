@@ -89,7 +89,7 @@ với các đa thức $g_a$, chỉ hữu hạn đa thức trong số đó khác 
 *Tính độc lập.* Nếu $P(c) = 0$ với một đa thức $P$, thì $P(\tfrac12m(m + 2)) = 0$ với mọi $m \ge 0$. Vậy $P = 0$.
 :::
 
-@exr:pbw-center-sl2 tìm lại tâm bằng các số hạng đầu.
+@exr:pbw-center-sl2 tìm lại tâm bằng các hạng tử cao nhất.
 
 ## Các môđun hữu hạn chiều
 

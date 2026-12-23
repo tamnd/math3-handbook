@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.71pt" height="122.53pt" viewBox="0 0 319.71 122.53">
 <!-- figure s2-col-add-steps from figs/S2/s2-col-add-steps.py, function steps; fig:col-add-steps -->
-<metadata id="m3-figure">{"name": "s2-col-add-steps", "source": "figs/S2/s2-col-add-steps.py", "function": "steps", "labels": ["fig:col-add-steps"], "sha256": "9c1cf3d110a9425b16779013820a12fd926ef383b36039e3633ea13320cbd9ee"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-add-steps", "source": "figs/S2/s2-col-add-steps.py", "function": "steps", "labels": ["fig:col-add-steps"], "sha256": "dd028cc95ded9e8eac26423bce4cb39a67ba7004be3ac08ab1b3b50937d6e049", "alt": "468 cộng 357 theo cột, viết ba lần cạnh nhau, mỗi lần một cột được tô màu. (a) Tô cột đơn vị: số 1 nhớ ở trên hàng chục, kết quả mới có 5. (b) Tô cột chục: số 1 nhớ ở trên hàng chục và hàng trăm, kết quả có 25. (c) Tô cột trăm: kết quả đầy đủ là 825."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

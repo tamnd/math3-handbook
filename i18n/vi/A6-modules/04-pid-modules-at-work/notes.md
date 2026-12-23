@@ -16,7 +16,7 @@ Nhóm tới hạn bắt nguồn từ vật lý. Năm 1990, Dhar nghiên cứu m�
 
 ## Đi tiếp từ đây
 
-Chương 5 tính tích tenxơ của các nhóm abel từ các nhân tử bất biến của chúng. A7 chứng minh @thm:proj-steinitz cho mọi miền Dedekind, điều này hoàn chỉnh bức tranh của @sec:pidm-beyond, và T2 dùng nó cho các vành số nguyên. D3 chứng minh định lý ma trận-cây, mà mục cuối của chương này nối với nhóm tới hạn.
+Chương 5 tính tích tensor của các nhóm abel từ các nhân tử bất biến của chúng. A7 chứng minh @thm:proj-steinitz cho mọi miền Dedekind, điều này hoàn chỉnh bức tranh của @sec:pidm-beyond, và T2 dùng nó cho các vành số nguyên. D3 chứng minh định lý ma trận-cây, mà mục cuối của chương này nối với nhóm tới hạn.
 
 Trong Mathlib [@mathlib2026], `Module.Basis.SmithNormalForm` và `Submodule.smithNormalForm` cho một cơ sở của một môđun tự do trên một miền iđêan chính thích nghi với một môđun con, đó là nội dung của @thm:snf-smith. `ZMod.chineseRemainder` là đẳng cấu vành của @exr:pidm-lean, và `Matrix.aeval_self_charpoly` là định lý Cayley-Hamilton. Dạng chuẩn Hermite và nhóm tới hạn của một đồ thị chưa có trong Mathlib.
 

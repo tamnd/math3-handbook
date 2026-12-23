@@ -167,6 +167,6 @@ and both bounds tend to $\log 2 / \log 3$ as $n \to \infty$.
 
 ::: solution exr:cpt-box-count
 1. Write each left end as $a / 3^m$ with an integer $a$, and compute the box of side $3^{-n}$ as the integer quotient of $a$ by $3^{m-n}$. Integer division avoids the rounding errors of floating point at the ends of the boxes. The quotient has the first $n$ ternary digits of $a / 3^m$, which are $0$ or $2$. So the counts are $1, 2, 4, \dots, 1024$ for $n = 0, \dots, 10$.
-2. The counts for $n = 4, \dots, 20$ are $10, 16, 28, 42, 70, 102, 154, 240, 362, 570, 887, 1334, 2145, 3258, 4952, 7686, 11281$. The least-squares slope is $0.6295$, and $\log 2 / \log 3 \approx 0.6309$.
+2. The counts for $n = 4, \dots, 20$ are $10$, $16$, $28$, $42$, $70$, $102$, $154$, $240$, $362$, $570$, $887$, $1334$, $2145$, $3258$, $4952$, $7686$, $11281$. The least-squares slope is $0.6295$, and $\log 2 / \log 3 \approx 0.6309$.
 3. A box of side $2^{-2k}$ fixes the first $k$ digits in base 4. A box of side $2^{-2k-1}$ also fixes the first binary digit of the next one, which tells $0$ from $3$. So the counts are $2^{\lceil n/2 \rceil}$, that is $4, 8, 8, 16, 16, \dots, 1024, 1024$. The slope over $n = 4, \dots, 20$ is $0.5$, since the extra halves at the odd $n$ lie symmetric about the middle of the range.
 :::

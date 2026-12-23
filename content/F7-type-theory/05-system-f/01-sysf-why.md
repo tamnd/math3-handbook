@@ -11,7 +11,7 @@ $$ \mathrm{id} = \Lambda X.\lambda x{:}X.x \quad\text{of the type}\quad \forall 
 and $\mathrm{id}\,[A]$ is the identity $\lambda x{:}A.x$ of each type $A$. The type $\forall X.X \to X$ says: for every type $X$, a function from $X$ to $X$.
 
 Composition is a single term of this kind too:
-$$ \mathrm{comp} = \Lambda X.\Lambda Y.\Lambda Z.\lambda g{:}Y \to Z.\lambda f{:}X \to Y.\lambda x{:}X.g\,(f\,x) \ :\ \forall X.\forall Y.\forall Z.(Y \to Z) \to (X \to Y) \to X \to Z. $$
+$$ \begin{aligned} \mathrm{comp} &= \Lambda X.\Lambda Y.\Lambda Z.\lambda g{:}Y \to Z.\lambda f{:}X \to Y.\lambda x{:}X.g\,(f\,x) \\ &:\ \forall X.\forall Y.\forall Z.(Y \to Z) \to (X \to Y) \to X \to Z. \end{aligned} $$
 The type of a term of System F tells much about what the term does, since the term has to work in the same way at every type. @sec:sysf-parametricity makes this precise.
 
 Girard found the calculus in 1972 as the system of proof terms of second-order logic, and named it System F [@girard1972]. Reynolds found it in 1974 as the polymorphic λ-calculus, a language in which one program serves many types [@reynolds1974]. These are the two sides of the Curry-Howard correspondence of Chapter 3, and this chapter uses both.

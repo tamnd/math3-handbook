@@ -54,10 +54,10 @@ Phần 1 của mệnh đề là lý do của từ số nguyên: một số hữu
 
 ## Các trường bậc hai
 
-Mọi trường bậc hai là $\mathbb{Q}(\sqrt d)$ với một số nguyên $d \neq 0, 1$ không có nhân tử bình phương. A7, @prop:intx-quadratic, đã tìm các số nguyên.
+Mọi trường bậc hai là $\mathbb{Q}(\sqrt d)$ với một số nguyên $d \neq 0, 1$ không có ước chính phương. A7, @prop:intx-quadratic, đã tìm các số nguyên.
 
 ::: example ex:nfld-quadratic (Số nguyên của các trường bậc hai)
-Cho $d \neq 0, 1$ không có nhân tử bình phương. Vành các số nguyên của $\mathbb{Q}(\sqrt d)$ là $\mathbb{Z} + \mathbb{Z}\omega$ với
+Cho $d \neq 0, 1$ không có ước chính phương. Vành các số nguyên của $\mathbb{Q}(\sqrt d)$ là $\mathbb{Z} + \mathbb{Z}\omega$ với
 $$ \omega = \begin{cases} \sqrt d & \text{nếu } d \equiv 2, 3 \pmod 4, \\ (1 + \sqrt d)/2 & \text{nếu } d \equiv 1 \pmod 4. \end{cases} $$ {#eq:nfld-omega}
 Vậy $\mathbb{Z}[i]$, $\mathbb{Z}[\sqrt{-2}]$, $\mathbb{Z}[\sqrt{-5}]$ và $\mathbb{Z}[\sqrt{10}]$ là các vành số nguyên. Vì $-26 \equiv 2 \pmod 4$, $\mathbb{Z}[\sqrt{-26}]$ cũng vậy, và điều này trả lời câu hỏi thứ nhất của @sec:nfld-opening. Với $d = -23 \equiv 1 \pmod 4$ các số nguyên là $a + b(1 + \sqrt{-23})/2$, và $\omega$ là một nghiệm của $x^2 - x + 6$.
 :::

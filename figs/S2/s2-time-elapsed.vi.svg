@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.96pt" height="79.81pt" viewBox="0 0 298.96 79.81">
 <!-- figure s2-time-elapsed from figs/S2/s2-time-elapsed.py, function elapsed; fig:time-elapsed -->
-<metadata id="m3-figure">{"name": "s2-time-elapsed", "source": "figs/S2/s2-time-elapsed.py", "function": "elapsed", "labels": ["fig:time-elapsed"], "sha256": "309380c58df95ec632d61e56604750a49a61adb18dcb10d225bf4aabaeb0b670"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-elapsed", "source": "figs/S2/s2-time-elapsed.py", "function": "elapsed", "labels": ["fig:time-elapsed"], "sha256": "1216f1fb67545eff21328a05c37a16fa139f6e6f39ddb9bc091bf017a07911e0", "alt": "Một trục thời gian từ 3:30 đến quá 4:15, có một vạch ở mỗi 5 phút, bên dưới ghi 3:30, 3:40, 4:00 và 4:15. Các chấm đánh dấu 3:40 và 4:15; một bước nhảy 20 phút từ 3:40 đến 4:00, rồi một bước nhảy 15 phút từ 4:00 đến 4:15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

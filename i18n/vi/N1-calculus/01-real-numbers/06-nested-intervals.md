@@ -1,7 +1,7 @@
 ---
 title: Khoảng và các khoảng lồng nhau
 source: content/N1-calculus/01-real-numbers/06-nested-intervals.md
-source_hash: "35b6df33"
+source_hash: "9b7cfcd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phương pháp chia đôi nhốt $\sqrt{2}$ trong những khoảng ngày càng n
 
 ::: definition def:reals-interval (Khoảng)
 Cho $a \le b$ là các số thực. Các **khoảng** bị chặn có hai đầu mút $a$ và $b$ là các tập
-$$ [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < x < b \}, \quad [a, b) = \{ x : a \le x < b \}, \quad (a, b] = \{ x : a < x \le b \} . $$
+$$ \begin{gathered} [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < x < b \}, \\[4pt] [a, b) = \{ x : a \le x < b \}, \quad (a, b] = \{ x : a < x \le b \} . \end{gathered} $$
 Khoảng thứ nhất là khoảng đóng, khoảng thứ hai là khoảng mở, và độ dài của mỗi khoảng là $b - a$. Các khoảng không bị chặn là các tia
 $$ [a, \infty) = \{ x : x \ge a \}, \quad (a, \infty) = \{ x : x > a \}, \quad (-\infty, b] = \{ x : x \le b \}, \quad (-\infty, b) = \{ x : x < b \}, $$
 và $(-\infty, \infty) = \mathbb{R}$.

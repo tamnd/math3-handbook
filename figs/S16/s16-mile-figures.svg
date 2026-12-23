@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.57pt" height="97.44pt" viewBox="0 0 220.57 97.44">
 <!-- figure s16-mile-figures from figs/S16/s16-mile.py, function figures; fig:s16-mile-figures -->
-<metadata id="m3-figure">{"name": "s16-mile-figures", "source": "figs/S16/s16-mile.py", "function": "figures", "labels": ["fig:s16-mile-figures"], "sha256": "07e281cc6697374d2f579bd5a2079f28ac3e2df4561a49d7b5038735b5e1f2e2"}</metadata>
+<metadata id="m3-figure">{"name": "s16-mile-figures", "source": "figs/S16/s16-mile.py", "function": "figures", "labels": ["fig:s16-mile-figures"], "sha256": "bda0a79154c139de14bca5a21e6f4f93e634a993833dba323a1589c628e92b88", "alt": "(a) question 2: a kite shape, A at the left, B at the top, C at the right, D at the bottom; one tick on AB and AD, two on CB and CD; dashed diagonal AC. (b) question 12: a trapezoid, long side AB at the bottom, short side DC at the top, diagonals crossing at O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

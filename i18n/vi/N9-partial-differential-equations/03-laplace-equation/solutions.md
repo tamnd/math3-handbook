@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:plp-harnack
-1. Với $\frac{\rho}{R} = \frac13$, các chặn @eq:plp-harnack-r3 là $\frac{2/3}{16/9} = \frac38$ và $\frac{4/3}{4/9} = 3$. Vậy $\frac34 \le u(x) \le 6$.
+1. Với $\frac{\rho}{R} = \frac13$, các cận @eq:plp-harnack-r3 là $\frac{2/3}{16/9} = \frac38$ và $\frac{4/3}{4/9} = 3$. Vậy $\frac34 \le u(x) \le 6$.
 2. Dãy không tăng ở những nơi $x_1 < 0$. Bất đẳng thức $u_k \le u_{k+1}$ phải đúng trên toàn bộ $U$.
 3. Một hàm afin $u \ge 0$ trên $(-1, 1)$ có dạng $a + bx$ với $|b| \le a$. Thương $\frac{a + |b|/2}{a - |b|/2}$ lớn nhất khi $|b| = a$, và khi đó nó bằng $3$. Vậy $C = 3$.
 :::
@@ -103,7 +103,7 @@ Ta có $\Delta(u^2) = 2|\nabla u|^2 + 2u \Delta u = 2|\nabla u|^2$. Vậy $\nabl
 :::
 
 ::: solution exr:plp-ball-source
-Phần 2 của @prop:plp-bound với $g = 0$, $F = 1$, $c = 0$, $R = 1$ cho $u \le \frac{1 - |x|^2}{2n}$. Phần 1 với $0$ và $u$ cho $u \ge 0$. Bản thân hàm $v = \frac{1 - |x|^2}{2n}$ là một nghiệm: $-\Delta v = \frac{2n}{2n} = 1$ và $v = 0$ trên mặt cầu. Theo tính duy nhất $u = v$, và chặn trên đạt được ở mọi nơi.
+Phần 2 của @prop:plp-bound với $g = 0$, $F = 1$, $c = 0$, $R = 1$ cho $u \le \frac{1 - |x|^2}{2n}$. Phần 1 với $0$ và $u$ cho $u \ge 0$. Bản thân hàm $v = \frac{1 - |x|^2}{2n}$ là một nghiệm: $-\Delta v = \frac{2n}{2n} = 1$ và $v = 0$ trên mặt cầu. Theo tính duy nhất $u = v$, và cận trên đạt được ở mọi nơi.
 :::
 
 ::: solution exr:plp-gradient-subharmonic
@@ -124,7 +124,7 @@ Nếu $u \le M$ thì $M + 1 - u$ điều hòa và dương, nên nó là hằng.
 1. Đặt $B = B(x, r)$. Hàm $e \cdot \nabla u = \operatorname{div}(ue)$ điều hòa theo @cor:plp-smooth. Theo tính chất giá trị trung bình và @eq:plp-divergence với $F = ue$,
 $$ e \cdot \nabla u(x) = \frac{1}{\omega_n r^n} \int_B \operatorname{div}(ue) \, dy = \frac{1}{\omega_n r^n} \int_{\partial B} u \, (e \cdot \nu) \, dS . $$
 Ở đây $|e \cdot \nu| \le 1$, và diện tích của $\partial B$ là $n \omega_n r^{n-1}$. Vậy $|e \cdot \nabla u(x)| \le \frac{n}{r} \max_{\partial B} |u|$. Nếu $\nabla u(x) \ne 0$, hãy lấy $e = \nabla u(x)/|\nabla u(x)|$.
-2. Cùng công thức đó cho $|e \cdot \nabla u(x)| \le \frac{n}{r} \max_{\partial B} |u| \cdot \mu$, trong đó $\mu$ là trung bình của $|e \cdot \nu|$ trên mặt cầu. Khi $n = 3$, với $t = e \cdot \nu$ như trong @ex:plp-shell, ta có $\mu = \frac12 \int_{-1}^1 |t| \, dt = \frac12$. Chặn thu được là $\frac{3}{2r} \max_{\partial B} |u|$.
+2. Cùng công thức đó cho $|e \cdot \nabla u(x)| \le \frac{n}{r} \max_{\partial B} |u| \cdot \mu$, trong đó $\mu$ là trung bình của $|e \cdot \nu|$ trên mặt cầu. Khi $n = 3$, với $t = e \cdot \nu$ như trong @ex:plp-shell, ta có $\mu = \frac12 \int_{-1}^1 |t| \, dt = \frac12$. Cận thu được là $\frac{3}{2r} \max_{\partial B} |u|$.
 :::
 
 ::: solution exr:plp-polynomial
@@ -136,7 +136,7 @@ Khi $r \to \infty$ vế phải dần tới $0$. Vậy mọi đạo hàm cấp $k
 ::: solution exr:plp-removable
 1. Đặt $w = u - h$ khi $0 < |x| < \rho$. Cả hai hàm đều bị chặn, nên $|w| \le K$, và $w$ liên tục tới tận $|x| = \rho$ với giá trị $0$ ở đó. Đặt $G(x) = \log \frac{\rho}{|x|}$ khi $n = 2$ và $G(x) = |x|^{2-n} - \rho^{2-n}$ khi $n \ge 3$. Theo @prop:plp-radial, $G$ điều hòa. Nó dương khi $0 < |x| < \rho$, bằng $0$ khi $|x| = \rho$, và $G \to \infty$ khi $x \to 0$.
    Cho $\varepsilon > 0$. Với $\delta > 0$ đủ nhỏ ta có $\varepsilon G \ge K$ trên mặt cầu $|x| = \delta$. Vậy $\pm w - \varepsilon G \le 0$ trên cả hai mặt cầu biên của vành khăn $\delta < |x| < \rho$. Theo nguyên lý cực đại, $|w| \le \varepsilon G$ trong vành khăn. Vì $\delta$ có thể nhỏ tùy ý, điều này đúng khi $0 < |x| < \rho$. Cho $\varepsilon \to 0$. Khi đó $w = 0$, nên $u = h$ khi $0 < |x| < \rho$. Hàm $h$ cũng điều hòa tại $0$, và nó thác triển $u$.
-2. Chặn chỉ được dùng cho $\varepsilon G \ge |w|$ trên mặt cầu nhỏ. Khi $n \ge 3$, chỉ cần $|x|^{n-2} u(x) \to 0$ khi $x \to 0$. Hàm $|x|^{2-n}$ cho thấy ta không thể đòi hỏi ít hơn giới hạn này.
+2. Cận chỉ được dùng cho $\varepsilon G \ge |w|$ trên mặt cầu nhỏ. Khi $n \ge 3$, chỉ cần $|x|^{n-2} u(x) \to 0$ khi $x \to 0$. Hàm $|x|^{2-n}$ cho thấy ta không thể đòi hỏi ít hơn giới hạn này.
 :::
 
 ::: solution exr:plp-exterior
@@ -154,7 +154,7 @@ Khi $r \to \infty$ vế phải dần tới $0$. Vậy mọi đạo hàm cấp $k
 ::: solution exr:plp-harnack-1887
 1. Cho $r < S < R$. Công thức Poisson trong hình tròn bán kính $S$ là
 $$ u(re^{i\theta}) = \frac{1}{2\pi} \int_0^{2\pi} \frac{S^2 - r^2}{S^2 - 2Sr \cos(\theta - t) + r^2} \, u(Se^{it}) \, dt . $$
-Mẫu số nằm giữa $(S - r)^2$ và $(S + r)^2$. Vậy nhân nằm giữa $\frac{S - r}{S + r}$ và $\frac{S + r}{S - r}$. Vì $u \ge 0$, và vì trung bình của $u(Se^{it})$ là $u(0)$, ta được các chặn với $S$ thay cho $R$. Cho $S \to R$.
+Mẫu số nằm giữa $(S - r)^2$ và $(S + r)^2$. Vậy nhân nằm giữa $\frac{S - r}{S + r}$ và $\frac{S + r}{S - r}$. Vì $u \ge 0$, và vì trung bình của $u(Se^{it})$ là $u(0)$, ta được các cận với $S$ thay cho $R$. Cho $S \to R$.
 2. Viết $q = q(r)$. Hàm $M - u$ lớn hơn hay bằng $0$, và $q(|z|) \le q$ khi $|z| \le r$. Vậy $M - u(z) \ge \frac1q (M - u(0))$. Tương tự, $u(z) - m \ge \frac1q (u(0) - m)$. Do đó
 $$ \max_{|z| \le r} u \le M - \frac{M - u(0)}{q} , \qquad \min_{|z| \le r} u \ge m + \frac{u(0) - m}{q} . $$
 Hiệu không vượt quá $(M - m) \big( 1 - \frac1q \big)$, và $1 - \frac{R - r}{R + r} = \frac{2r}{R + r}$.

@@ -10,7 +10,11 @@ from mhb.figlib.school import car, kid, road, tally
 CARS = 8
 
 
-@figure("s1-tally-cars", size=(FULL, 1.75), panels=2, ratios=(2.3, 1))
+ALT = ("A road with two lanes and 4 cars in each lane, 8 cars in all. Beside it, tally marks: 4 upright marks with "
+       "a fifth mark across them, then 3 more marks.")
+
+
+@figure("s1-tally-cars", size=(FULL, 1.75), panels=2, ratios=(2.3, 1), alt=ALT)
 def tally_cars(a, b):
     kid(a)
     kid(b)

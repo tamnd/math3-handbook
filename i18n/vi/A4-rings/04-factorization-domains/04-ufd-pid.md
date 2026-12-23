@@ -71,11 +71,11 @@ Vì $p$ không khả nghịch, nên $(p) \neq R$. Cho $J$ là một iđêan vớ
 Vậy trong một PID, với các phần tử, các từ “bất khả quy” và “nguyên tố” có cùng nghĩa, và các iđêan $(p)$ với $p$ bất khả quy là tối đại. @exr:ufd-pid-prime-maximal chỉ ra rằng mọi iđêan nguyên tố khác không của một PID đều có dạng này. Với các đa thức, điều này cho kết quả sau.
 
 ::: corollary cor:ufd-polynomial-field (Các iđêan của F[x])
-Cho $F$ là một trường. Khi đó $F[x]$ là một PID. Các iđêan nguyên tố khác không của nó là các iđêan $(f)$ với $f$ bất khả quy, chúng đều tối đại, và mỗi iđêan có đúng một phần tử sinh đơn khởi.
+Cho $F$ là một trường. Khi đó $F[x]$ là một PID. Các iđêan nguyên tố khác không của nó là các iđêan $(f)$ với $f$ bất khả quy, chúng đều tối đại, và mỗi iđêan có đúng một phần tử sinh monic.
 :::
 
 ::: proof
-$F[x]$ là miền Euclid, nên nó là một PID theo @thm:ufd-euclidean-pid. Một iđêan khác không $(f)$ là nguyên tố khi và chỉ khi $f$ là một phần tử nguyên tố (@prop:ufd-prime-ideal), và điều này xảy ra khi và chỉ khi $f$ bất khả quy, theo @prop:ufd-prime-irreducible và @prop:ufd-pid-irreducible-maximal. Khi đó $(f)$ là tối đại. Các phần tử sinh của $(f)$ là các phần tử liên kết $cf$ với $c \neq 0$, và đúng một trong số chúng là đơn khởi.
+$F[x]$ là miền Euclid, nên nó là một PID theo @thm:ufd-euclidean-pid. Một iđêan khác không $(f)$ là nguyên tố khi và chỉ khi $f$ là một phần tử nguyên tố (@prop:ufd-prime-ideal), và điều này xảy ra khi và chỉ khi $f$ bất khả quy, theo @prop:ufd-prime-irreducible và @prop:ufd-pid-irreducible-maximal. Khi đó $(f)$ là tối đại. Các phần tử sinh của $(f)$ là các phần tử liên kết $cf$ với $c \neq 0$, và đúng một trong số chúng là monic.
 :::
 
 ::: lean cor:ufd-polynomial-field

@@ -12,7 +12,7 @@ Ma trận đi vào toán học như một cách viết gọn các ánh xạ tuy�
 
 Giuseppe Peano đưa ra hệ tiên đề đầu tiên của không gian vectơ thực vào năm 1888, dưới tên gọi hệ tuyến tính [@peano2000]. Trong cùng cuốn sách, ông định nghĩa các ánh xạ tuyến tính giữa các hệ như vậy và gọi chúng là các phép toán phân phối. Ông nhận xét rằng các ánh xạ từ một hệ vào một hệ khác lại lập thành một hệ tuyến tính, tức không gian $\mathcal{L}(V, W)$ của @sec:maps-and-examples. Thời đó ít nhà toán học đọc phần này trong sách của ông. Cách nhìn trừu tượng về ánh xạ tuyến tính đi vào giáo trình chuẩn muộn hơn nhiều, cùng với hệ tiên đề của không gian vectơ [@moore1995].
 
-Tọa độ thuần nhất bắt nguồn từ hình học xạ ảnh thế kỷ mười chín, ở đó chúng biểu diễn các điểm ở vô cùng của mặt phẳng bằng các vectơ có thành phần cuối bằng 0, như trong @sec:graphics. Đồ họa máy tính tiếp nhận chúng vào những năm 1960, vì chúng biến mọi bước từ mô hình đến màn hình thành một tích ma trận. [@foley1990, Chapter 5] trình bày đầy đủ các phép biến đổi dưới dạng này.
+Tọa độ thuần nhất bắt nguồn từ hình học xạ ảnh thế kỷ mười chín, ở đó chúng biểu diễn các điểm ở vô cực của mặt phẳng bằng các vectơ có thành phần cuối bằng 0, như trong @sec:graphics. Đồ họa máy tính tiếp nhận chúng vào những năm 1960, vì chúng biến mọi bước từ mô hình đến màn hình thành một tích ma trận. [@foley1990, Chapter 5] trình bày đầy đủ các phép biến đổi dưới dạng này.
 
 ## Đi tiếp từ đây
 

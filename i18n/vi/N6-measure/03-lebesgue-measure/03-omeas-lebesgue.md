@@ -83,7 +83,7 @@ Vậy một tập có độ đo $0$ không nhất thiết đếm được. Mọi
 Tập Cantor béo $S$ của N3 (@prop:leb-fat-cantor) ở bước $k$ chỉ bỏ đi từ mỗi khoảng trong $2^{k-1}$ khoảng một khoảng ở giữa dài $4^{-k}$. Các độ dài bị bỏ cộng lại bằng $\sum_k 2^{k-1} 4^{-k} = \frac12$, nên $m(S) = \frac12$. Tập $S$ đóng và không chứa khoảng nào, nhưng có độ đo dương.
 
 ::: remark rem:omeas-l-not-all
-Không phải mọi tập đều đo được Lebesgue: một tập Vitali thì không (@rem:omeas-vitali-fails). Vậy có các bao hàm chặt
+Không phải mọi tập đều đo được Lebesgue: một tập Vitali thì không (@rem:omeas-vitali-fails). Vậy có các bao hàm ngặt
 $$ \mathcal{B}(\mathbb{R}) \subsetneq \mathcal{L} \subsetneq \mathcal{P}(\mathbb{R}). $$
 Thực ra mọi tập đo được Lebesgue sai khác một tập Borel bởi một tập con của một tập Borel có độ đo $0$, nên $\mathcal{L}$ là bổ sung của $\sigma$-đại số Borel theo $m$. Ta chứng minh điều này trong @sec:omeas-regularity.
 :::

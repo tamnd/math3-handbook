@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.51pt" height="105.86pt" viewBox="0 0 386.51 105.86">
 <!-- figure s8-grw-stays from figs/S8/s8-grw-tiles.py, function stays; fig:grw-stays -->
-<metadata id="m3-figure">{"name": "s8-grw-stays", "source": "figs/S8/s8-grw-tiles.py", "function": "stays", "labels": ["fig:grw-stays"], "sha256": "868cd65c1713b557c2d6f0bbb0f8491b0f015b882ae0a6631defc76c808c736a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-stays", "source": "figs/S8/s8-grw-tiles.py", "function": "stays", "labels": ["fig:grw-stays"], "sha256": "c7f7e43e3bd0375d3b8432c0117aeca2ffcba03001f23385d14426a9b10c56d3", "alt": "Ba hình chữ thập của bước 1, 2 và 3, mỗi hình có viên gạch ở giữa màu sẫm và các nhánh màu nhạt. Bên dưới ghi: 1 + 4 nhân 1 = 5, 1 + 4 nhân 2 = 9 và 1 + 4 nhân 3 = 13. Chú thích bên phải ghi sẫm: giữ nguyên, nhạt: lớn thêm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

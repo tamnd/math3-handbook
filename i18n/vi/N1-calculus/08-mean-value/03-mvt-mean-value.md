@@ -29,7 +29,7 @@ Hãy so sánh dạng này với xấp xỉ tuyến tính của @prop:linear-appr
 ::: example ex:mvt-root-101 (Ước lượng một căn)
 Cho $f(x) = \sqrt x$ trên $[100, 101]$. Định lý giá trị trung bình cho một $c \in (100, 101)$ với
 $$ \sqrt{101} - 10 = \frac{1}{2\sqrt c} . $$
-Vì $10 < \sqrt c < \sqrt{101} < 11$, vế phải nằm giữa $\tfrac1{22}$ và $\tfrac1{20}$. Vậy $10.045 < \sqrt{101} < 10.05$. Thật ra $\sqrt{101} = 10.0498\ldots$. Định lý cho một chặn chứ không chỉ một giá trị ước lượng, vì ta biết khoảng chứa $c$.
+Vì $10 < \sqrt c < \sqrt{101} < 11$, vế phải nằm giữa $\tfrac1{22}$ và $\tfrac1{20}$. Vậy $10.045 < \sqrt{101} < 10.05$. Thật ra $\sqrt{101} = 10.0498\ldots$. Định lý cho một cận chứ không chỉ một giá trị ước lượng, vì ta biết khoảng chứa $c$.
 :::
 
 Cauchy chứng minh một dạng của định lý với hai hàm. Cho một điểm chuyển động trong mặt phẳng, với vị trí $\big(g(t), f(t)\big)$ tại thời điểm $t$. Dây cung từ điểm đầu đến điểm cuối có phương $\big(g(b) - g(a), f(b) - f(a)\big)$, và vận tốc tại thời điểm $t$ là $\big(g'(t), f'(t)\big)$. Định lý nói rằng tại một thời điểm nào đó, vận tốc song song với dây cung, như trong @fig:mvt-cauchy-mvt.

@@ -50,7 +50,7 @@ $$ \operatorname{ord}_\infty f = \deg q - \deg p , \qquad \sum_{x \in \mathbb{P}
 :::
 
 ::: proof
-Cho $f$ phân hình trên $\mathbb{P}^1$. Số cực điểm của nó hữu hạn, nên $f$ chỉnh hình trên $|z| > R$ với một $R$ nào đó. Trong bản đồ $w = 1/z$ tại $\infty$, hàm là $f(1/w)$, có một điểm bất thường bỏ được hoặc một cực điểm tại $0$. Vậy $f$ phân hình trên mặt phẳng mở rộng theo nghĩa của N5, và nó là hàm hữu tỉ theo @thm:laur-rational. Ngược lại, một hàm hữu tỉ phân hình trên $\mathbb{C}$, và $f(1/w)$ là một hàm hữu tỉ của $w$. Với $f = p/q$,
+Cho $f$ phân hình trên $\mathbb{P}^1$. Số cực điểm của nó hữu hạn, nên $f$ chỉnh hình trên $|z| > R$ với một $R$ nào đó. Trong bản đồ $w = 1/z$ tại $\infty$, hàm là $f(1/w)$, có một điểm kỳ dị bỏ được hoặc một cực điểm tại $0$. Vậy $f$ phân hình trên mặt phẳng mở rộng theo nghĩa của N5, và nó là hàm hữu tỉ theo @thm:laur-rational. Ngược lại, một hàm hữu tỉ phân hình trên $\mathbb{C}$, và $f(1/w)$ là một hàm hữu tỉ của $w$. Với $f = p/q$,
 $$ f(1/w) = \frac{p(1/w)}{q(1/w)} = w^{\deg q - \deg p} \, \frac{w^{\deg p} p(1/w)}{w^{\deg q} q(1/w)} , $$
 và thương cuối cùng có giá trị $a/b \ne 0$ tại $w = 0$, với $a$ và $b$ là các hệ số cao nhất của $p$ và của $q$. Điều này cho $\operatorname{ord}_\infty f$. Trong $\mathbb{C}$ các không điểm của $p$ có tổng các cấp bằng $\deg p$, và các cực điểm của $f$, tức các không điểm của $q$, có tổng các cấp bằng $\deg q$. Vậy tổng các cấp trong $\mathbb{C}$ là $\deg p - \deg q$, và tổng trên $\mathbb{P}^1$ là $0$.
 :::

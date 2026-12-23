@@ -35,7 +35,7 @@ $$ \ell_k(x) = \max_{1 \le i \le k} \big( f(x_i) - L \lvert x - x_i \rvert \big)
 **Thuật toán Piyavskii** tính $f$ tại $a$ và $b$, rồi tại một điểm thấp nhất của răng cưa hiện tại. Nó dừng khi giá trị tốt nhất tìm được nằm trong phạm vi $\varepsilon$ so với giá trị nhỏ nhất của răng cưa.
 :::
 
-Giá trị nhỏ nhất của $\ell_k$ là một cận dưới của $\min f$, nên khi dừng giá trị tốt nhất nằm trong phạm vi $\varepsilon$ so với $\min f$, một chứng nhận mà không phương pháp địa phương nào cho được.
+Giá trị nhỏ nhất của $\ell_k$ là một cận dưới của $\min f$, nên khi dừng giá trị tốt nhất nằm trong phạm vi $\varepsilon$ so với $\min f$, một chứng chỉ mà không phương pháp địa phương nào cho được.
 
 Điểm thấp nhất dễ tìm. Sắp xếp các điểm, và cho $x_i < x_{i+1}$ là hai điểm kề nhau với các giá trị $f_i$ và $f_{i+1}$. Trên $[x_i, x_{i+1}]$ các hình nón của hai điểm kề nhau này trội hơn các hình nón khác. Với $j < i$, điều kiện Lipschitz cho $f_j - L(x - x_j) = f_j - L(x_i - x_j) - L(x - x_i) \le f_i - L(x - x_i)$, và các điểm bên phải cũng tương tự. Hai hình nón cắt nhau tại điểm thấp nhất của khoảng:
 $$ x = \frac{x_i + x_{i+1}}{2} + \frac{f_i - f_{i+1}}{2L} , \qquad \ell_k(x) = \frac{f_i + f_{i+1}}{2} - \frac{L (x_{i+1} - x_i)}{2} . $$ {#eq:ncvx-sawtooth-min}

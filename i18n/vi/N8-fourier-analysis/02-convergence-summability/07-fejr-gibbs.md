@@ -73,7 +73,7 @@ for step := 0; step < 50; step++ {
 return x, Square(n, x)
 ```
 
-Các phép kiểm thử tìm được các đỉnh $1.18233$, $1.17901$ và $1.17898$ với $N = 9$, $99$ và $999$, tại các vị trí lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ theo quy tắc Simpson.
+Các phép kiểm thử tìm được các đỉnh $1.18233$, $1.17901$ và $1.17898$ với $N = 9$, $99$ và $999$, tại các vị trí lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ theo công thức Simpson.
 
 ## Các bước nhảy khác, và các trung bình Fejér
 

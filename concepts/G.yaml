@@ -1544,10 +1544,10 @@
 - id: evaluation-map
   term:
     en: evaluation map
-    vi: ánh xạ định giá
+    vi: ánh xạ lấy giá trị
   forms:
     en: [evaluation maps, evaluation]
-    vi: [phép định giá]
+    vi: [phép lấy giá trị]
   home: G1/12-function-spaces/04-fsp-evaluation
   prerequisites: [compact-open-topology, product-topology]
   mathlib: ContinuousEval
@@ -3563,10 +3563,10 @@
 - id: maximal-atlas
   term:
     en: maximal atlas
-    vi: tập bản đồ cực đại
+    vi: tập bản đồ tối đại
   forms:
     en: [maximal atlases, maximal smooth atlas]
-    vi: [các tập bản đồ cực đại]
+    vi: [các tập bản đồ tối đại]
   home: G4/01-smooth-manifolds/03-smf-atlases
   prerequisites: [smooth-atlas]
   mathlib: StructureGroupoid.maximalAtlas
@@ -4107,7 +4107,7 @@
     vi: phân thớ vectơ
   forms:
     en: [vector bundles, smooth vector bundle, smooth vector bundles, line bundle, line bundles, rank of a vector bundle]
-    vi: [các phân thớ vectơ, phân thớ đường thẳng]
+    vi: [các phân thớ vectơ, phân thớ đường]
   home: G4/06-vector-bundles/02-vbd-definition
   prerequisites: [smooth-manifold, tangent-bundle]
   mathlib: VectorBundle
@@ -4231,7 +4231,7 @@
     vi: phân thớ tự nhiên
   forms:
     en: [tautological bundles, canonical line bundle]
-    vi: [các phân thớ tự nhiên, phân thớ đường thẳng tự nhiên]
+    vi: [các phân thớ tự nhiên, phân thớ đường tự nhiên]
   home: G4/06-vector-bundles/06-vbd-tautological
   prerequisites: [real-projective-space, grassmannian, vector-bundle]
 - id: clutching-function
@@ -5203,10 +5203,10 @@
 - id: maximal-tree-of-graph
   term:
     en: maximal tree of a graph
-    vi: cây cực đại của đồ thị
+    vi: cây tối đại của đồ thị
   forms:
     en: [maximal tree, maximal trees]
-    vi: [cây cực đại]
+    vi: [cây tối đại]
   home: G5/03-van-kampen/04-svk-graphs
   prerequisites: [topological-graph, path-connected-space]
 - id: bouquet-of-circles
@@ -9445,6 +9445,47 @@
     vi: [các dạng thực]
   home: G12/01-lie-groups-and-algebras/07-gliea-complex
   prerequisites: [lie-algebra, complexification]
+- id: lie-correspondence
+  term:
+    en: Lie correspondence
+    vi: tương ứng Lie
+  home: G12/04-lie-correspondence/01-lcor-opening
+  prerequisites: [lie-algebra-of-group, lie-group-homomorphism, simply-connected-space]
+  mathlib: none
+- id: universal-covering-group
+  term:
+    en: universal covering group
+    vi: nhóm phủ phổ dụng
+  forms:
+    en: [universal covering groups]
+    vi: [các nhóm phủ phổ dụng]
+  home: G12/04-lie-correspondence/03-lcor-universal-cover
+  prerequisites: [universal-cover, lie-group, lie-group-homomorphism]
+  mathlib: none
+- id: integration-of-homomorphism
+  term:
+    en: integration of a Lie algebra homomorphism
+    vi: tích phân của đồng cấu đại số Lie
+  home: G12/04-lie-correspondence/04-lcor-integrate
+  prerequisites: [lie-algebra-homomorphism, lie-group-homomorphism, simply-connected-space]
+  mathlib: none
+- id: lie-third-theorem
+  term:
+    en: "Lie's third theorem"
+    vi: định lý thứ ba của Lie
+  home: G12/04-lie-correspondence/05-lcor-third
+  prerequisites: [lie-algebra-of-group, simply-connected-space, solvable-lie-algebra, semidirect-product-lie-group]
+  mathlib: none
+- id: spin-group
+  term:
+    en: spin group
+    vi: nhóm spin
+  forms:
+    en: [spin groups]
+    vi: [các nhóm spin]
+  home: G12/04-lie-correspondence/06-lcor-spin
+  prerequisites: [universal-covering-group, spin-double-cover, special-orthogonal-group]
+  mathlib: none
 - id: quasi-compact-morphism
   term:
     en: quasi-compact morphism
@@ -9925,6 +9966,52 @@
   home: G12/03-closed-subgroups/08-gsub-polar
   prerequisites: [lie-group, polar-decomposition]
   mathlib: none
+- id: left-haar-measure
+  term:
+    en: left Haar measure
+    vi: độ đo Haar trái
+  forms:
+    en: [left Haar measures]
+    vi: [các độ đo Haar trái]
+  home: G12/05-haar-measure/02-lhaa-existence
+  prerequisites: [lie-group, haar-measure, radon-measure]
+  mathlib: MeasureTheory.Measure.haarMeasure
+- id: modular-function
+  term:
+    en: modular function
+    vi: hàm modula
+  forms:
+    en: [modular functions]
+    vi: [các hàm modula]
+  home: G12/05-haar-measure/03-lhaa-modular
+  prerequisites: [left-haar-measure, adjoint-representation-of-group]
+  mathlib: MeasureTheory.Measure.modularCharacterFun
+- id: unimodular-group
+  term:
+    en: unimodular group
+    vi: nhóm đơn modula
+  forms:
+    en: [unimodular groups]
+    vi: [các nhóm đơn modula]
+  home: G12/05-haar-measure/03-lhaa-modular
+  prerequisites: [modular-function]
+  mathlib: none
+- id: weil-integration-formula
+  term:
+    en: Weil's integration formula
+    vi: công thức tích phân Weil
+  home: G12/05-haar-measure/05-lhaa-quotients
+  prerequisites: [left-haar-measure, quotient-manifold-lie]
+  mathlib: none
+- id: compact-lie-algebra
+  term:
+    en: compact Lie algebra
+    vi: đại số Lie compact
+  forms:
+    en: [compact Lie algebras]
+    vi: [các đại số Lie compact]
+  home: G12/05-haar-measure/06-lhaa-averaging
+  prerequisites: [lie-algebra, killing-form, inner-product]
 - id: invertible-sheaf
   term:
     en: invertible sheaf
@@ -10269,4 +10356,54 @@
     vi: [dạng của một lược đồ, các dạng của một lược đồ]
   home: G13/11-flat-morphisms/09-flm-galois
   prerequisites: [galois-descent, fibre-product-of-schemes]
+  mathlib: none
+- id: continuous-representation
+  term:
+    en: continuous representation
+    vi: biểu diễn liên tục
+  forms:
+    en: [continuous representations]
+    vi: [các biểu diễn liên tục]
+  home: G12/06-representations-su2/02-sutw-representations
+  prerequisites: [lie-group, continuous-map, vector-space]
+  mathlib: none
+- id: character-of-compact-group
+  term:
+    en: character of a continuous representation
+    vi: đặc trưng của biểu diễn liên tục
+  forms:
+    en: [characters of continuous representations]
+    vi: [các đặc trưng của biểu diễn liên tục]
+  home: G12/06-representations-su2/02-sutw-representations
+  prerequisites: [continuous-representation, trace]
+  mathlib: FDRep.character
+- id: harmonic-polynomial
+  term:
+    en: harmonic polynomial
+    vi: đa thức điều hòa
+  forms:
+    en: [harmonic polynomials]
+    vi: [các đa thức điều hòa]
+  home: G12/06-representations-su2/06-sutw-harmonics
+  prerequisites: [laplacian, harmonic-function]
+  mathlib: none
+- id: wigner-matrix
+  term:
+    en: Wigner matrix
+    vi: ma trận Wigner
+  forms:
+    en: [Wigner matrices]
+    vi: [các ma trận Wigner]
+  home: G12/06-representations-su2/07-sutw-wigner
+  prerequisites: [continuous-representation, matrix-of-map]
+  mathlib: none
+- id: self-dual-type
+  term:
+    en: type of a self-dual representation
+    vi: kiểu của biểu diễn tự đối ngẫu
+  forms:
+    en: [types of self-dual representations]
+    vi: [các kiểu của biểu diễn tự đối ngẫu]
+  home: G12/06-representations-su2/08-sutw-types
+  prerequisites: [continuous-representation, bilinear-form, dual-space]
   mathlib: none

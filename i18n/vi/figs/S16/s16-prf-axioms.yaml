@@ -3,3 +3,9 @@
 'side 2': 'phía 2'
 '(a)~the interior of the angle': '(a)~miền trong của góc'
 '(b)~a linear pair: $x + y = 180$': '(b)~hai góc kề bù: $x + y = 180$'
+alt:
+  s16-prf-ruler: Một trục số có các vạch ghi số từ âm 3 đến 6. Các chấm đánh dấu A tại âm 1, B ở giữa 1 và 2, và C tại 4.
+  s16-prf-sides: Một đường thẳng nằm ngang l. Miền phía trên được tô màu và ghi phía 1; miền phía dưới ghi phía 2. P và Q ở phía trên l, được nối bằng một đoạn thẳng. R ở phía dưới l; đoạn thẳng PR cắt l tại X.
+  s16-prf-angle: '(a) miền trong của góc: từ O, tia OA đi sang phải và tia OB đi lên chếch sang phải, miền giữa hai tia được tô màu; D nằm trong đó, trên một tia nét đứt từ O. (b) hai góc kề bù, x + y = 180: đường thẳng AOB và tia OC đi lên chếch sang phải; cung x đánh dấu góc AOC, cung y đánh dấu góc COB.'
+  s16-prf-vertical: 'Hai đường thẳng AB và CD cắt nhau tại O: A ở dưới bên trái, B trên bên phải, C trên bên trái, D dưới bên phải. Các cung tại O đánh dấu góc 1 giữa OA và OC, góc 2 giữa OC và OB, và góc 3 giữa OB và OD.'
+  s16-prf-perpendicular: Một đường thẳng nằm ngang l với A ở bên trái và P gần chính giữa. Một đường thẳng đứng m qua P có kí hiệu góc vuông và điểm Q trên đó. Một đường nét đứt n qua P hơi nghiêng sang phải, có điểm R trên đó gần Q.

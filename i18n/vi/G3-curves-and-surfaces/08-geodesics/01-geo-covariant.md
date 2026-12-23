@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm hiệp biến
 source: content/G3-curves-and-surfaces/08-geodesics/01-geo-covariant.md
-source_hash: "f7cc2eab"
+source_hash: "5f15087c"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Trường quay với tốc độ không đổi $s$ so với cơ sở $\mathbf{e}
 Một mặt nón giải thích góc này. Cho $C$ là mặt nón tiếp xúc với mặt cầu dọc theo đường tròn, có đỉnh nằm trên trục ở độ cao $1/\sin v_0$. Dọc theo đường tròn, mặt nón và mặt cầu có cùng các mặt phẳng tiếp xúc. Đạo hàm hiệp biến của một trường dọc theo đường tròn chỉ dùng trường đó và các mặt phẳng tiếp xúc này. Vậy một trường dọc theo đường tròn là song song trên mặt cầu khi và chỉ khi nó song song trên mặt nón. Khoảng cách từ đỉnh đến đường tròn dọc theo mặt nón là $\cos v_0/\sin v_0$, và đường tròn có độ dài $2\pi\cos v_0$. Vậy mặt nón, khi cắt dọc theo một đường từ đỉnh và trải phẳng ra, là một hình quạt của mặt phẳng với bán kính $\cot v_0$ và góc $2\pi\cos v_0/\cot v_0 = 2\pi\sin v_0$ (@exr:ffm-cone). Việc trải phẳng là một phép đẳng cự địa phương, nên theo @eq:geo-covariant-isometry nó biến các trường song song trên mặt nón thành các trường song song trong mặt phẳng, tức là các trường không đổi. @fig:geo-transport-latitude cho thấy trường không đổi trên hình quạt. Khi ta cuộn hình quạt lại, hai cạnh của nó gặp nhau, và hướng về phía đỉnh ở cuối khác hướng ở đầu đúng bằng góc của hình quạt.
 
 ::: figure fig:geo-transport-latitude {fig=g3-geo-transport-latitude width=1.0}
-Trái: một vectơ của mặt cầu đơn vị được vận chuyển song song quanh vĩ tuyến $v_0 = 0.6$, vẽ tại mười hai điểm, và mặt nón tiếp xúc với mặt cầu dọc theo đường tròn. Vectơ ở cuối khác vectơ ở đầu một góc $2\pi\sin v_0$. Phải: mặt nón trải phẳng thành một hình quạt bán kính $\cot v_0$ và góc $2\pi\sin v_0$, trên đó trường song song là không đổi. Máy tính giải @eq:geo-transport-system bằng phương pháp Runge-Kutta của @alg:geo-transport và kiểm tra @eq:geo-latitude-rotation đến sai số $10^{-9}$.
+(a) Một vectơ của mặt cầu đơn vị được vận chuyển song song quanh vĩ tuyến $v_0 = 0.6$, vẽ tại mười hai điểm, và mặt nón tiếp xúc với mặt cầu dọc theo đường tròn. Vectơ ở cuối khác vectơ ở đầu một góc $2\pi\sin v_0$. (b) Mặt nón trải phẳng thành một hình quạt bán kính $\cot v_0$ và góc $2\pi\sin v_0$, trên đó trường song song là không đổi. Máy tính giải @eq:geo-transport-system bằng phương pháp Runge-Kutta của @alg:geo-transport và kiểm tra @eq:geo-latitude-rotation đến sai số $10^{-9}$.
 :::
 
 Diện tích của chỏm cầu phía trên đường tròn là $2\pi(1 - \sin v_0)$. Sai khác một bội của $2\pi$, góc $-2\pi\sin v_0$ của phép vận chuyển bằng diện tích này, tức là tích phân của $K = 1$ trên chỏm cầu. Đây không phải là sự trùng hợp. Chương 9 chứng minh rằng góc mà phép vận chuyển quanh biên của một miền nhỏ làm quay một vectơ bằng tích phân của $K$ trên miền đó.

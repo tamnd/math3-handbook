@@ -56,7 +56,7 @@ $$ -\Delta u = f \ \text{ trên } U , \qquad \partial_\nu u = h \ \text{ trên }
 
 Với một nhiệt độ dừng, $h = 0$ có nghĩa là biên không cho nhiệt đi qua. Nếu $u$ là một nghiệm thì $u + C$ là một nghiệm với mỗi hằng số $C$. Và dữ kiện phải tương thích với nhau. Nếu $\partial U$ trơn và $u$ trơn đến tận biên thì định lý divergence cho $\int_{\partial U} h \, dS = -\int_U f \, dx$ (@ex:pcl-neumann xét trường hợp $f = 0$). Có những nghiệm sai khác nhau nhiều hơn một hằng số không?
 
-Ta nói $U$ có một hình cầu trong tại $z \in \partial U$ nếu có một hình cầu $B \subseteq U$ với $z \in \partial B$. Nếu $\partial U$ thuộc lớp $C^1$ thì các mặt phẳng tiếp xúc của $\partial B$ và $\partial U$ tại $z$ trùng nhau. Vậy các pháp tuyến ngoài của $B$ và $U$ tại $z$ cũng trùng nhau. Một biên lớp $C^2$ có một hình cầu trong tại mỗi điểm [@gilbargtrudinger2001, Section 3.2].
+Ta nói $U$ có một hình cầu trong tại $z \in \partial U$ nếu có một hình cầu $B \subseteq U$ với $z \in \partial B$. Nếu $\partial U$ thuộc lớp $C^1$ thì các mặt phẳng tiếp xúc của $\partial B$ và $\partial U$ tại $z$ trùng nhau. Vậy các pháp tuyến hướng ra ngoài của $B$ và $U$ tại $z$ cũng trùng nhau. Một biên lớp $C^2$ có một hình cầu trong tại mỗi điểm [@gilbargtrudinger2001, Section 3.2].
 
 ::: corollary cor:plp-neumann (Tính duy nhất sai khác một hằng số) {lean="none: needs the Green identities on a domain with a normal derivative, which Mathlib does not have"}
 Cho $U$ bị chặn, mở và liên thông, với biên lớp $C^1$ và một hình cầu trong tại mỗi điểm biên. Cho $u_1$ và $u_2$ là nghiệm của bài toán Neumann @eq:plp-neumann với cùng dữ kiện $f$ và $h$. Khi đó $u_1 - u_2$ là hằng.

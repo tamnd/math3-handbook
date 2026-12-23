@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="37.12pt" viewBox="0 0 377.57 37.12">
 <!-- figure s8-nxt-groups from figs/S8/s8-nxt-beads.py, function groups; fig:nxt-groups -->
-<metadata id="m3-figure">{"name": "s8-nxt-groups", "source": "figs/S8/s8-nxt-beads.py", "function": "groups", "labels": ["fig:nxt-groups"], "sha256": "dbc15270287e3ab2bdb2930098cb033b9c43fe162e3eee0a6c6569f97d9a076b"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-groups", "source": "figs/S8/s8-nxt-beads.py", "function": "groups", "labels": ["fig:nxt-groups"], "sha256": "395339fdb04f0264e57f5eaabda8844f2eb514f4ac1704488b434fedf3b0a284", "alt": "20 hạt trên một sợi dây, bên dưới đánh số từ 1 đến 20. Các hạt nằm trong các khung 3 hạt, mỗi khung là tím, tím, trắng; khung cuối chỉ có hạt 19 và hạt 20, cả hai đều tím. Hạt 20 được khoanh tròn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

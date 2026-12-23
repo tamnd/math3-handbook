@@ -3,3 +3,10 @@
 '(b)~matching heights': '(b)~các đường cao tương ứng'
 '(a)~same angles': '(a)~các góc bằng nhau'
 '(b)~equal sides': '(b)~các cạnh bằng nhau'
+alt:
+  s16-smr-similar: 'Hai tam giác có đáy nằm ngang: tam giác lớn hơn ABC bên trái, tam giác nhỏ hơn DEF bên phải, đặt cùng chiều, A và D ở trên, B và E ở dưới bên trái. Các cung tương ứng: xanh dương tại A và D, cam tại B và E, xanh lục tại C và F.'
+  s16-smr-aa: 'Bên trái: tam giác lớn ABC, A ở trên, B dưới bên trái, C dưới bên phải; B phẩy trên AB và C phẩy trên AC, nối bằng một đoạn nét đứt nằm ngang như BC. Bên phải: tam giác nhỏ hơn DEF, đặt cùng chiều. AB phẩy và DE có một gạch. Cung xanh dương tại A và D; cung xanh lục tại B, B phẩy và E.'
+  s16-smr-not-similar: '(a) các góc bằng nhau: một hình vuông và một hình chữ nhật rộng hơn, mỗi hình có kí hiệu góc vuông ở cả bốn góc. (b) các cạnh bằng nhau: một hình vuông và một hình thoi nghiêng, mỗi cạnh của cả hai hình có một gạch.'
+  s16-smr-river: Một con sông chạy ngang bức hình thành một dải được tô màu. A nằm trên bờ gần, T ở ngay phía đối diện, sau bờ bên kia, góc vuông tại A. B và C nằm xa hơn về bên phải trên bờ gần. CD đi ra xa con sông, góc vuông tại C. Một đường nét đứt đi từ T qua B đến D.
+  s16-smr-bisector: Tam giác ABC, A ở trên, B dưới bên trái, C dưới bên phải. AD đi đến D trên BC, có hai cung bằng nhau tại A ở hai bên. BA được kéo dài bằng một đoạn nét đứt qua A đến E; AE và AC mỗi đoạn có hai gạch. Một đoạn nét đứt CE.
+  s16-smr-area: '(a) bốn bản sao nhỏ bằng một nửa: một tam giác được chia thành 4 tam giác nhỏ bởi các đoạn nối trung điểm các cạnh; tam giác dưới bên trái được tô màu. (b) các đường cao tương ứng: một tam giác nhỏ và một tam giác lớn hơn cùng hình dạng, có các đường cao nét đứt h và kh, mỗi đường có kí hiệu góc vuông.'

@@ -74,7 +74,7 @@ Akizuki đã chứng minh rằng một vành giao hoán có đơn vị $1$ mà m
 Hopkins và Levitzki đã chứng minh rằng một vành Artin trái, không nhất thiết giao hoán, là vành Noether trái [@levitzki1940].
 
 1. Cho $k$ là một trường và $T$ là vành các ma trận tam giác trên cỡ $2 \times 2$ trên $k$. Tìm một dãy hợp thành của $T$ như một môđun trái trên chính nó, và độ dài của nó.
-2. Chứng minh rằng các ma trận tam giác trên chặt lập thành căn Jacobson của $T$, và bình phương của căn này bằng $0$.
+2. Chứng minh rằng các ma trận tam giác trên ngặt lập thành căn Jacobson của $T$, và bình phương của căn này bằng $0$.
 3. Cho $R$ là một vành Artin trái với căn Jacobson $J$, sao cho $J^n = 0$ và $R/J$ là nửa đơn. Hãy giải thích vì sao chứng minh của @lem:nart-chain-length cho thấy $R$ có độ dài hữu hạn.
 :::
 

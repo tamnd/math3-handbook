@@ -25,7 +25,12 @@ def patch(z, x0, x1, y0, y1):
     return [(x0, y0, z), (x1, y0, z), (x1, y1, z), (x0, y1, z)]
 
 
-@figure("a1-homogeneous-translation", size=(3.6, 2.6), view=VIEW)
+ALT = ("Two level planes, z = 0 with the axes below and z = 1 above. On z = 1, a dashed unit square sits above the "
+       "origin and a solid copy is moved; an arrow labelled (a, b) joins matching corners. A dashed line from the "
+       "origin passes through a dot at the moved corner.")
+
+
+@figure("a1-homogeneous-translation", size=(3.6, 2.6), view=VIEW, alt=ALT)
 def homogeneous(c):
     c.polygon3(patch(0, -0.6, 2.6, -0.6, 2.0), fill="muted", k=0.9, opacity=0.6)
     c.polygon3(patch(1, -0.6, 2.6, -0.6, 2.0), k=0.9, opacity=0.6)

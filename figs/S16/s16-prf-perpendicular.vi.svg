@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.56pt" height="97.52pt" viewBox="0 0 181.56 97.52">
 <!-- figure s16-prf-perpendicular from figs/S16/s16-prf-axioms.py, function perpendicular; fig:prf-perpendicular -->
-<metadata id="m3-figure">{"name": "s16-prf-perpendicular", "source": "figs/S16/s16-prf-axioms.py", "function": "perpendicular", "labels": ["fig:prf-perpendicular"], "sha256": "f08ae7add9998ab99edeeb9295de21d084bfb65aa00517e1e86563f13b745481"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-perpendicular", "source": "figs/S16/s16-prf-axioms.py", "function": "perpendicular", "labels": ["fig:prf-perpendicular"], "sha256": "5c5b27d3ed3d71c1b302aea589aab597690236d08ad3366c275f5c53e2432639", "alt": "Một đường thẳng nằm ngang l với A ở bên trái và P gần chính giữa. Một đường thẳng đứng m qua P có kí hiệu góc vuông và điểm Q trên đó. Một đường nét đứt n qua P hơi nghiêng sang phải, có điểm R trên đó gần Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

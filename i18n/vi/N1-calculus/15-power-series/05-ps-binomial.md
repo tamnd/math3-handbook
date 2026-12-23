@@ -63,7 +63,7 @@ Tại $x = 1$, chuỗi cho $\sqrt 2$ hội tụ chậm. Một điểm xuất ph�
 $$ \sqrt 2 = \frac75 \sqrt{1 + \tfrac{1}{49}} = \frac75 \Bigl(1 + \frac{1}{2 \cdot 49} - \frac{1}{8 \cdot 49^2} + \frac{1}{16 \cdot 49^3} - \cdots\Bigr) . $$
 Kể từ $n = 1$, các số hạng đan dấu và giảm về giá trị tuyệt đối, vì tỉ số của hai số hạng liên tiếp là $\frac{|1/2 - n|}{n + 1} \cdot \frac{1}{49} < 1$. Vậy theo @thm:alternating-series-test, sai số sau số hạng bậc $n$ không vượt quá giá trị tuyệt đối của số hạng tiếp theo nhân với $\frac75$.
 
-| $n$ | $\frac75 S_n$ | sai số | chặn |
+| $n$ | $\frac75 S_n$ | sai số | cận |
 | --- | --- | --- | --- |
 | 1 | $1.414285714\dots$ | $7.2 \times 10^{-5}$ | $7.3 \times 10^{-5}$ |
 | 2 | $1.414212827\dots$ | $7.3 \times 10^{-7}$ | $7.4 \times 10^{-7}$ |

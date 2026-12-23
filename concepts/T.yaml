@@ -1174,7 +1174,7 @@
 - id: hasse-bound
   term:
     en: Hasse's bound
-    vi: chặn Hasse
+    vi: cận Hasse
   forms:
     en: [Hasse bound, Hasse's theorem]
   home: T4/06-curves-finite-fields/03-ecff-hasse
@@ -1207,10 +1207,10 @@
 - id: elliptic-discrete-logarithm
   term:
     en: elliptic curve discrete logarithm problem
-    vi: bài toán logarit rời rạc trên đường cong eliptic
+    vi: bài toán lôgarit rời rạc trên đường cong eliptic
   forms:
     en: [elliptic curve discrete logarithm, ECDLP]
-    vi: [logarit rời rạc trên đường cong eliptic]
+    vi: [lôgarit rời rạc trên đường cong eliptic]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [discrete-logarithm, group-law-elliptic]
 - id: elliptic-diffie-hellman
@@ -1738,10 +1738,10 @@
 - id: ramification-index-prime
   term:
     en: ramification index of a prime ideal
-    vi: chỉ số rẽ nhánh của một iđêan nguyên tố
+    vi: chỉ số phân nhánh của một iđêan nguyên tố
   forms:
     en: [ramification index of a prime, ramification indices of primes]
-    vi: [chỉ số rẽ nhánh của iđêan nguyên tố]
+    vi: [chỉ số phân nhánh của iđêan nguyên tố]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [prime-of-number-field, dedekind-domain]
 - id: residue-degree
@@ -1765,19 +1765,19 @@
 - id: inert-prime
   term:
     en: inert prime
-    vi: số nguyên tố quán tính
+    vi: số nguyên tố trơ
   forms:
     en: [inert primes]
-    vi: [các số nguyên tố quán tính]
+    vi: [các số nguyên tố trơ]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime, residue-degree]
 - id: ramified-prime
   term:
     en: ramified prime
-    vi: số nguyên tố rẽ nhánh
+    vi: số nguyên tố phân nhánh
   forms:
     en: [ramified primes, totally ramified prime]
-    vi: [các số nguyên tố rẽ nhánh]
+    vi: [các số nguyên tố phân nhánh]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime]
 - id: conductor-of-order
@@ -2077,7 +2077,7 @@
     vi: dàn Euclid
   forms:
     en: [Euclidean lattices]
-    vi: [các dàn Euclid, lưới Euclid, các lưới Euclid]
+    vi: [các dàn Euclid]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [basis, linear-independence]
 - id: lattice-covolume
@@ -2086,7 +2086,7 @@
     vi: đối thể tích của dàn
   forms:
     en: [covolume, covolumes]
-    vi: [đối thể tích, đối thể tích của lưới]
+    vi: [đối thể tích]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [euclidean-lattice, determinant]
 - id: blichfeldt-lemma
@@ -2104,7 +2104,7 @@
     vi: định lý Minkowski về vật lồi
   forms:
     en: [Minkowski's lattice point theorem]
-    vi: [định lý điểm lưới của Minkowski]
+    vi: [định lý điểm dàn của Minkowski]
   home: T2/05-geometry-of-numbers/03-geon-minkowski
   prerequisites: [blichfeldt-lemma, convex-set]
 - id: linear-forms-theorem
@@ -2817,7 +2817,7 @@
     vi: định lý Siegel về hàm L
   forms:
     en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
-    vi: [định lý Siegel về L(1, χ), chặn dưới của Siegel cho L(1, χ)]
+    vi: [định lý Siegel về L(1, χ), cận dưới của Siegel cho L(1, χ)]
   home: T3/08-siegel-walfisz/03-ansg-siegel
   prerequisites: [exceptional-zero, dirichlet-l-function]
 - id: ineffective-constant
@@ -3197,6 +3197,62 @@
     vi: công thức Hilbert cho iđêan sai phân
   home: T5/08-different-discriminant/04-ldif-hilbert
   prerequisites: [different-extension, ramification-group]
+- id: witt-polynomial
+  term:
+    en: Witt polynomial
+    vi: đa thức Witt
+  forms:
+    en: [Witt polynomials]
+    vi: [các đa thức Witt]
+  home: T5/09-witt-vectors/02-lwit-polynomials
+  prerequisites: [polynomial-ring]
+  mathlib: wittPolynomial
+- id: witt-vector
+  term:
+    en: Witt vector
+    vi: vectơ Witt
+  forms:
+    en: [Witt vectors]
+    vi: [các vectơ Witt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-polynomial, ring-homomorphism]
+  mathlib: WittVector
+- id: ghost-component
+  term:
+    en: ghost component
+    vi: thành phần ma
+  forms:
+    en: [ghost components]
+    vi: [các thành phần ma]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: WittVector.ghostComponent
+- id: truncated-witt-vector
+  term:
+    en: truncated Witt vector
+    vi: vectơ Witt chặt cụt
+  forms:
+    en: [truncated Witt vectors]
+    vi: [các vectơ Witt chặt cụt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: TruncatedWittVector
+- id: verschiebung
+  term:
+    en: Verschiebung
+    vi: toán tử Verschiebung
+  home: T5/09-witt-vectors/04-lwit-frobenius
+  prerequisites: [witt-vector, ghost-component]
+  mathlib: WittVector.verschiebung
+- id: strict-p-ring
+  term:
+    en: strict p-ring
+    vi: p-vành ngặt
+  forms:
+    en: [strict p-rings]
+    vi: [các p-vành ngặt]
+  home: T5/09-witt-vectors/05-lwit-perfect
+  prerequisites: [frobenius-map, inverse-limit]
 - id: isotropic-form
   term:
     en: isotropic form

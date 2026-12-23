@@ -13,12 +13,12 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Trung bình và phương sai
 
 1. Mỗi cặp trong 45 cặp giữa 10 người là một cặp bạn với xác suất 1/2, độc lập với các cặp khác. Tìm trung bình của số bộ ba người mà cả ba đều là bạn của nhau. Hãy viết số đếm đó thành một tổng các biến chỉ tiêu.
-2. Cho $X$ là một biến nhị thức với $n = 48$ và $p = 1/4$. Tìm trung bình và phương sai của nó. Chặn $\mathbb{P}(X \ge 24)$ bằng bất đẳng thức Markov và bằng bất đẳng thức Chebyshev. Chặn nào tốt hơn?
+2. Cho $X$ là một biến nhị thức với $n = 48$ và $p = 1/4$. Tìm trung bình và phương sai của nó. Chặn $\mathbb{P}(X \ge 24)$ bằng bất đẳng thức Markov và bằng bất đẳng thức Chebyshev. Cận nào tốt hơn?
 3. Cho $B_1$ và $B_2$ là các bit cân đối độc lập, và cho $B_3 = B_1 + B_2 \bmod 2$. Chứng minh rằng $B_1$, $B_2$, $B_3$ độc lập từng đôi nhưng không độc lập. Tìm phương sai của $B_1 + B_2 + B_3$ theo hai cách: từ phân phối của tổng, và như một tổng các phương sai.
 
 ## Đuôi và martingale
 
-4. Tung 100 đồng xu cân đối, và cho $S$ là số mặt ngửa. Chặn $\mathbb{P}(S \ge 60)$ bằng chặn Chernoff $e^{-n D(a \| p)}$, trong đó $D(a \| p) = a \ln(a/p) + (1 - a) \ln((1 - a)/(1 - p))$. So sánh nó với chặn của bất đẳng thức Chebyshev.
+4. Tung 100 đồng xu cân đối, và cho $S$ là số mặt ngửa. Chặn $\mathbb{P}(S \ge 60)$ bằng cận Chernoff $e^{-n D(a \| p)}$, trong đó $D(a \| p) = a \ln(a/p) + (1 - a) \ln((1 - a)/(1 - p))$. So sánh nó với cận của bất đẳng thức Chebyshev.
 5. Tung ba đồng xu cân đối. Cho $X$ là số mặt ngửa, và cho $X_1$ bằng 1 nếu đồng xu thứ nhất ra mặt ngửa và bằng 0 nếu không. Tìm $\mathbb{E}(X \mid X_1)$ và $\mathbb{E}(X^2 \mid X_1)$ dưới dạng hàm của $X_1$.
 6. Một martingale có $M_0 = 0$ và $|M_k - M_{k-1}| \le 1$ với $k = 1, \dots, 100$. Dùng bất đẳng thức Azuma và Hoeffding để chặn $\mathbb{P}(M_{100} \ge 30)$ và $\mathbb{P}(|M_{100}| \ge 30)$.
 
@@ -26,7 +26,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 7. Chứng minh rằng mọi cách tô các cạnh của $K_6$ bằng màu đỏ và màu xanh đều có một tam giác với cả ba cạnh cùng một màu. Hãy đưa ra một cách tô các cạnh của $K_5$ không có tam giác như vậy. Điều này nói gì về số Ramsey $R(3, 3)$?
 8. Tìm số clique $\omega$, số độc lập $\alpha$ và sắc số $\chi$ của chu trình $C_5$. Kiểm tra rằng $\chi \ge n/\alpha$.
-9. Số cạnh lớn nhất của một đồ thị trên 9 đỉnh không chứa $K_4$ là bao nhiêu? Đồ thị nào có số cạnh đó, và chặn Turán $(1 - 1/r) n^2/2$ cho gì ở đây?
+9. Số cạnh lớn nhất của một đồ thị trên 9 đỉnh không chứa $K_4$ là bao nhiêu? Đồ thị nào có số cạnh đó, và cận Turán $(1 - 1/r) n^2/2$ cho gì ở đây?
 10. $(0, 2, 2, 3, 3)$ có phải là dãy điểm của một giải đấu trên 5 đấu thủ không? Còn $(0, 1, 1, 4, 4)$ thì sao? Hãy đưa ra một giải đấu cho mỗi dãy có tính chất đó.
 11. Một vua của một giải đấu là một đấu thủ tới được mọi đấu thủ khác theo một đường đi có hướng độ dài nhiều nhất 2. Chứng minh rằng một đấu thủ có điểm lớn nhất là một vua.
 12. Đồ thị Petersen có các đỉnh là các tập con 2 phần tử của $\{1, 2, 3, 4, 5\}$, và hai tập con kề nhau khi chúng rời nhau. Chứng minh rằng nó không có chu trình độ dài 3 hay 4, và tìm một chu trình độ dài 5. Chu vi vòng của nó là bao nhiêu?

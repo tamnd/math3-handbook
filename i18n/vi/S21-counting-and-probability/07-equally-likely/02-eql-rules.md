@@ -89,7 +89,7 @@ Với hai biến cố bất kỳ, $P(A \cup B) \le P(A) + P(B)$.
 Theo @thm:eql-union, $P(A) + P(B) - P(A \cup B) = P(A \cap B)$, và $P(A \cap B) \ge 0$.
 :::
 
-Vậy tổng $P(A) + P(B)$ là một chặn trên nhanh cho xác suất của “$A$ hoặc $B$”. Nó chính xác khi các biến cố là xung khắc.
+Vậy tổng $P(A) + P(B)$ là một cận trên nhanh cho xác suất của “$A$ hoặc $B$”. Nó chính xác khi các biến cố là xung khắc.
 
 ::: pitfall pit:eql-add-always (Cộng các xác suất chồng lên nhau)
 Mai nói: “Xác suất mưa vào thứ Bảy là 0.5, và vào Chủ nhật là 0.5. Vậy chắc chắn trời sẽ mưa vào cuối tuần, vì $0.5 + 0.5 = 1$.” Các biến cố “mưa vào thứ Bảy” và “mưa vào Chủ nhật” có thể cùng xảy ra, nên công thức cộng không áp dụng được. @prop:eql-at-most chỉ nói rằng xác suất không lớn hơn 1, và giá trị thật phụ thuộc vào phần chồng lên nhau. Trước khi cộng hai xác suất, hãy hỏi: cả hai biến cố có thể cùng xảy ra không?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.32pt" height="155.63pt" viewBox="0 0 314.32 155.63">
 <!-- figure a1-span-line-plane from figs/A1/a1-span-line-plane.py, function spans; fig:span-line-plane -->
-<metadata id="m3-figure">{"name": "a1-span-line-plane", "source": "figs/A1/a1-span-line-plane.py", "function": "spans", "labels": ["fig:span-line-plane"], "sha256": "09f729772aa104cc2a1beec9d6facf31fdfb03e26628829e40ca8669d7dd8547"}</metadata>
+<metadata id="m3-figure">{"name": "a1-span-line-plane", "source": "figs/A1/a1-span-line-plane.py", "function": "spans", "labels": ["fig:span-line-plane"], "sha256": "b6340ab7ed4b4ba0955a788eb4deabef4f6b72afae809057a1ccf258c35f0d02", "alt": "(a) Axes x, y, z and a line through the origin, with an arrow w1 and dots at 2 w1 and minus w1. (b) A shaded plane with grid lines through the origin, holding the arrows w1, w2 and w1 + w2, with dashed lines completing the parallelogram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

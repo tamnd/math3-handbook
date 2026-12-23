@@ -32,7 +32,7 @@ The rule $\mathrm{L}{\to}{\to}$ is the one that removes the loop. It reads: to u
 ## The search stops
 
 We give each formula a weight:
-$$ w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \quad w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. $$
+$$ \begin{gathered} w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \\ w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. \end{gathered} $$
 Let $M$ and $N$ be two finite multisets of numbers. We write $N \prec M$ if $N$ comes from $M$ by the removal of at least one element, and the addition, for each removed element, of finitely many elements smaller than it. The *weight* of a sequent $\Gamma \Rightarrow C$ is the multiset of the weights of the formulas of $\Gamma$ and of $C$.
 
 ::: theorem thm:cutel-g4ip-terminates (G4ip terminates)

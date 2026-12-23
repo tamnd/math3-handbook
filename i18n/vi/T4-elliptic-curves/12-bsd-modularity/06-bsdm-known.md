@@ -10,7 +10,7 @@ Giả thuyết còn mở, nhưng một số phần của nó đã là định l�
 
 ## Hạng giải tích 0 và 1
 
-Kết quả đầu tiên đến với các đường cong có phép nhân phức của Chương 10. Năm 1977, Coates và Wiles chứng minh rằng nếu $E$ có phép nhân phức và $L(E, 1) \ne 0$, thì $E(\mathbb{Q})$ hữu hạn [@coates1977]. Với $y^2 = x^3 - x$, đường cong có phép nhân phức bởi $\mathbb{Z}[i]$, chương trình cho $L(E, 1) = 0.6555143886$. Giá trị này cách xa 0, và một chặn sai số như trong @prop:bsdm-37-check làm cho điều đó chặt chẽ. Vậy hạng bằng 0, điều mà Fermat đã biết bằng phép xuống thang: 1 không là số đồng dư (@thm:cnum-congruent-rank). Trường hợp tổng quát với hạng giải tích không quá 1 đến mười năm sau.
+Kết quả đầu tiên đến với các đường cong có phép nhân phức của Chương 10. Năm 1977, Coates và Wiles chứng minh rằng nếu $E$ có phép nhân phức và $L(E, 1) \ne 0$, thì $E(\mathbb{Q})$ hữu hạn [@coates1977]. Với $y^2 = x^3 - x$, đường cong có phép nhân phức bởi $\mathbb{Z}[i]$, chương trình cho $L(E, 1) = 0.6555143886$. Giá trị này cách xa 0, và một cận sai số như trong @prop:bsdm-37-check làm cho điều đó chặt chẽ. Vậy hạng bằng 0, điều mà Fermat đã biết bằng phép xuống thang: 1 không là số đồng dư (@thm:cnum-congruent-rank). Trường hợp tổng quát với hạng giải tích không quá 1 đến mười năm sau.
 
 ::: theorem thm:bsdm-gross-zagier-kolyvagin (Gross-Zagier và Kolyvagin)
 Cho $E$ là một đường cong eliptic trên $\mathbb{Q}$ với $r_{\mathrm{an}} \le 1$. Khi đó hạng của $E(\mathbb{Q})$ bằng $r_{\mathrm{an}}$, và Ш$(E)$ hữu hạn.

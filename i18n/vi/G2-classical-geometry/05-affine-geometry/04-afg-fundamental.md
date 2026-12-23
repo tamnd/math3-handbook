@@ -16,7 +16,7 @@ Cho $n \ge 2$, và cho $f \colon \mathbb{R}^n \to \mathbb{R}^n$ là một song �
 
 ## Bước 1: không gian con và đường song song
 
-Nghịch đảo $f^{-1}$ cũng biến các đường thẳng thành các đường thẳng: nếu $P'$, $Q'$ nằm trên một đường thẳng $m$ và $P$, $Q$ là các tạo ảnh của chúng, thì $f(PQ) = m$.
+Nghịch đảo $f^{-1}$ cũng biến các đường thẳng thành các đường thẳng: nếu $P'$, $Q'$ nằm trên một đường thẳng $m$ và $P$, $Q$ là các nghịch ảnh của chúng, thì $f(PQ) = m$.
 
 Tiếp theo, cho $S \subseteq \mathbb{R}^n$ là một tập khác rỗng chứa đường thẳng đi qua mỗi hai điểm của nó. Khi đó $S$ là một không gian con afin. Cố định $P \in S$ và cho $W = \{ Q - P : Q \in S \}$. Nếu $w \in W$, điểm $P + tw$ nằm trên đường thẳng qua $P$ và $P + w$, nên $tw \in W$. Nếu $u, w \in W$, các điểm $P + 2u$ và $P + 2w$ thuộc $S$, và trung điểm $P + u + w$ của chúng cũng vậy. Vậy $W$ là một không gian con và $S = P + W$.
 

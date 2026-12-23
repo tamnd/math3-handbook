@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="153.95pt" viewBox="0 0 377.49 153.95">
 <!-- figure a1-elimination-steps from figs/A1/a1-elimination-steps.py, function elimination_steps; fig:elimination-steps -->
-<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "9504f1946ee75fd260954e4d074c1cdc58c2e8021963c82e825ef6583782d07a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "d8aa68dececf2923e8a7b0acaccf6167c0b9d647649ccf7005c70e6fac6d53a3", "alt": "Three boxes with small axes, each with three planes through one dot, one tinted and two grey. (a) The planes at different slants. (b) column 1 cleared: the grey planes run along the x direction, one nearly upright, one nearly flat. (c) echelon form: the upright one has turned level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -93,7 +93,7 @@
 <path clip-rule="nonzero" d="M 260 0.08 L 352 0.08 L 352 25 L 260 25 Z M 260 0.08 "/>
 </clipPath>
 <clipPath id="clip-7">
-<path clip-rule="nonzero" d="M 339 0.08 L 376.98 0.08 L 376.98 53 L 339 53 Z M 339 0.08 "/>
+<path clip-rule="nonzero" d="M 340 0.08 L 376.98 0.08 L 376.98 53 L 340 53 Z M 340 0.08 "/>
 </clipPath>
 <clipPath id="clip-8">
 <path clip-rule="nonzero" d="M 354 54 L 376.98 54 L 376.98 76 L 354 76 Z M 354 54 "/>

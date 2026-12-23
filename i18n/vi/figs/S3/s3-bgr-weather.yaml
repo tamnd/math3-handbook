@@ -3,3 +3,5 @@
 'rainy': 'mưa'
 'cloudy': 'nhiều mây'
 'The weather in June': 'Thời tiết tháng Sáu'
+alt:
+  s3-bgr-weather: Một biểu đồ cột có tiêu đề Thời tiết tháng Sáu. Thang chia bên trái từ 0 đến 16, bước 2. Cột nắng cao tới 14, cột mưa dừng ở giữa 8 và 10, còn cột nhiều mây dừng ở giữa 6 và 8.

@@ -96,7 +96,7 @@ Một công thức gồm các căn bậc hai lồng nhau cho một tháp: liệt
 1. duyệt biểu thức từ trong ra ngoài
 2. | tại mỗi căn bậc hai $\sqrt r$, bỏ qua nó nếu $r$ là bình phương của một số hữu tỉ hoặc đã gặp trước đó
 3. | ngược lại thêm $r$ vào danh sách
-4. trả về danh sách $r_1, \dots, r_k$ và chặn $2^k$
+4. trả về danh sách $r_1, \dots, r_k$ và cận $2^k$
 :::
 
 ```go file=examples/A5/construct/construct.go region=tower
@@ -139,7 +139,7 @@ Trường $\mathbb{Q}(\sqrt{r_1}, \dots, \sqrt{r_k})$ xây theo thứ tự này 
 ::: example ex:rcc-gauss-17 (Công thức của Gauss cho đa giác đều 17 cạnh)
 Năm 1796, Gauss tìm ra rằng
 $$ 16\cos\frac{2\pi}{17} = -1 + \sqrt{17} + \sqrt{34 - 2\sqrt{17}} + 2\sqrt{17 + 3\sqrt{17} - \sqrt{34 - 2\sqrt{17}} - 2\sqrt{34 + 2\sqrt{17}}} . $$
-@alg:rcc-tower-check liệt kê bốn biểu thức dưới dấu căn: $17$, $34 - 2\sqrt{17}$, $34 + 2\sqrt{17}$ và biểu thức dài. Vậy chặn là $2^4 = 16$, và phép thử `TestTowerHeptadecagon` kiểm tra giá trị tới chín chữ số. Bậc thực sự là 8. Tích của căn bậc hai thứ hai và thứ ba là $\sqrt{34^2 - 4 \cdot 17} = 8\sqrt{17}$, nên căn thứ ba thuộc trường của hai căn đầu. Chương 7 giải thích công thức này đến từ đâu.
+@alg:rcc-tower-check liệt kê bốn biểu thức dưới dấu căn: $17$, $34 - 2\sqrt{17}$, $34 + 2\sqrt{17}$ và biểu thức dài. Vậy cận là $2^4 = 16$, và phép thử `TestTowerHeptadecagon` kiểm tra giá trị tới chín chữ số. Bậc thực sự là 8. Tích của căn bậc hai thứ hai và thứ ba là $\sqrt{34^2 - 4 \cdot 17} = 8\sqrt{17}$, nên căn thứ ba thuộc trường của hai căn đầu. Chương 7 giải thích công thức này đến từ đâu.
 :::
 
 ::: check chk:rcc-field

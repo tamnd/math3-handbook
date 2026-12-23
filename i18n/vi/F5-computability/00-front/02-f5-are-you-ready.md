@@ -25,7 +25,7 @@ Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. 
 
 ## Logic bậc nhất
 
-8. Trong ngôn ngữ có một ký hiệu quan hệ hai ngôi $R$, hãy viết một câu nói rằng $R$ là một thứ tự tuyến tính chặt không có phần tử lớn nhất. Cho một cấu trúc là mô hình của câu đó, và một thứ tự tuyến tính chặt không phải là mô hình.
+8. Trong ngôn ngữ có một ký hiệu quan hệ hai ngôi $R$, hãy viết một câu nói rằng $R$ là một thứ tự tuyến tính ngặt không có phần tử lớn nhất. Cho một cấu trúc là mô hình của câu đó, và một thứ tự tuyến tính ngặt không phải là mô hình.
 9. Phát biểu định lý đầy đủ của Gödel. Giả sử một máy có thể liệt kê các tiên đề của một lý thuyết $T$. Vì sao khi đó một máy có thể liệt kê các câu $\sigma$ với $T \models \sigma$?
 10. Một chương trình nhận một cây hữu hạn các công thức và phải quyết định cây đó có là một phép suy dẫn đúng hay không. Nó phải kiểm tra gì tại mỗi nút, và vì sao nó luôn dừng?
 

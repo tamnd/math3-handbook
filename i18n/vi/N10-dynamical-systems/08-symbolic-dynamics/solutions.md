@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:symb-shift
 1. Tám điểm là $\overline{w}$ với các từ $w$ độ dài $3$. Các quỹ đạo là $\{ \overline{0} \}$, $\{ \overline{1} \}$, $\{ \overline{001}, \overline{010}, \overline{100} \}$ và $\{ \overline{011}, \overline{110}, \overline{101} \}$.
-2. Các tạo ảnh là $0\overline{0} = \overline{0}$, $1\overline{0}$ và $2\overline{0}$.
+2. Các nghịch ảnh là $0\overline{0} = \overline{0}$, $1\overline{0}$ và $2\overline{0}$.
 3. Dãy bắt đầu bằng $0\,1\,0\,0\,0\,1\,1\,0\,1\,1 \ldots$, với các vị trí đếm từ $0$. Từ $11$ đầu tiên bắt đầu tại vị trí $5$, bên trong các từ $01\, 10$, nên $k = 5$.
 :::
 
@@ -137,7 +137,7 @@ Hai dòng đầu viết lũy thừa bậc năm thành tích của năm bản sao
 :::
 
 ::: solution exr:symb-shift-proof
-1. Nếu $s \in [w_0 \ldots w_{n-1}]$, thì $\sigma(s)$ bắt đầu bằng $w_1 \ldots w_{n-1}$. Ngược lại, một điểm $t$ của $[w_1 \ldots w_{n-1}]$ là $\sigma(w_0 t)$, và $w_0 t \in [w_0 \ldots w_{n-1}]$. Với $n = 1$, mọi $t$ đều là $\sigma(w_0 t)$. Các tạo ảnh của $s$ là các dãy $j s$, mỗi ký hiệu $j$ một dãy.
+1. Nếu $s \in [w_0 \ldots w_{n-1}]$, thì $\sigma(s)$ bắt đầu bằng $w_1 \ldots w_{n-1}$. Ngược lại, một điểm $t$ của $[w_1 \ldots w_{n-1}]$ là $\sigma(w_0 t)$, và $w_0 t \in [w_0 \ldots w_{n-1}]$. Với $n = 1$, mọi $t$ đều là $\sigma(w_0 t)$. Các nghịch ảnh của $s$ là các dãy $j s$, mỗi ký hiệu $j$ một dãy.
 2. Theo @prop:symb-cylinders mọi tập mở là một hợp các tập trụ, và mỗi tập trụ được biến lên một tập trụ hoặc lên $\Sigma_N$, đều là các tập mở.
 3. $\sigma^n(s)$ và $\sigma^n(t)$ khác nhau tại vị trí $0$, nên $d(\sigma^n(s), \sigma^n(t)) \ge 1$.
 4. Với phép dịch hai phía, cho $s \ne t$ khác nhau tại vị trí $n \in \mathbb{Z}$. Khi đó $\sigma^n(s)$ và $\sigma^n(t)$ khác nhau tại vị trí $0$, và khoảng cách giữa chúng ít nhất là $1$. Với phép dịch một phía, lấy $s = \overline{0}$ và $t = 0^m 1 \overline{0}$ với $m \ge 1$. Các khoảng cách $d(\sigma^n(s), \sigma^n(t))$ bằng $2^{n - m} \le 1$ với $n \le m$, và bằng $0$ sau đó. Vậy không hằng số nào lớn hơn $1$ dùng được cho mọi cặp.

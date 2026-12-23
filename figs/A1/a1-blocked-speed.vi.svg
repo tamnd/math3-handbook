@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.02pt" height="165.17pt" viewBox="0 0 295.02 165.17">
 <!-- figure a1-blocked-speed from figs/A1/a1-blocked-speed.py, function blocked_speed; fig:blocked-speed -->
-<metadata id="m3-figure">{"name": "a1-blocked-speed", "source": "figs/A1/a1-blocked-speed.py", "function": "blocked_speed", "labels": ["fig:blocked-speed"], "sha256": "338336f13046d88ffda2aa9b8788775c64e7ff67a6751b0ce9ec13ec1a14c10d"}</metadata>
+<metadata id="m3-figure">{"name": "a1-blocked-speed", "source": "figs/A1/a1-blocked-speed.py", "function": "blocked_speed", "labels": ["fig:blocked-speed"], "sha256": "f03c0ab030e7e402669f79993d341c5dbb060e1858f523de6cebb9f03b9883f9", "alt": "Ba đường theo n = 128, 256, 512 và 1024, trên thang từ 0 đến 1. Theo ô, t = 64: từ 0.86 giảm xuống 0.56. Theo hàng: từ 0.85 xuống 0.5. Theo phần tử, nét đứt và thấp nhất: 0.64, 0.31, 0.26 và 0.11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

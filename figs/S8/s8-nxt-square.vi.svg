@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.76pt" height="233.74pt" viewBox="0 0 233.76 233.74">
 <!-- figure s8-nxt-square from figs/S8/s8-nxt-grids.py, function square; fig:nxt-square -->
-<metadata id="m3-figure">{"name": "s8-nxt-square", "source": "figs/S8/s8-nxt-grids.py", "function": "square", "labels": ["fig:nxt-square"], "sha256": "e4cbd5ed1c75fe6e195162ef13fb1ecf7737d8692bbfb792d8b74c8013b6880e"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-square", "source": "figs/S8/s8-nxt-grids.py", "function": "square", "labels": ["fig:nxt-square"], "sha256": "7f291eff66a244689eb3acc195011bd4092e24dd7e47cc301452cce8c9857359", "alt": "Một bảng 100 số, gồm 10 hàng, mỗi hàng 10 số, từ 1 đến 100. Cứ cách 3 số lại có một số được tô màu, bắt đầu từ 2: 2, 5, 8, 11, 14, 17, 20, và cứ thế đến 98. Trong mỗi hàng, các ô tô màu cách nhau 3, và sang hàng dưới thì lệch sang trái một ô."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

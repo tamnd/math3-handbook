@@ -15,7 +15,12 @@ SHAPES = (
 )
 
 
-@figure("s3-csq-same", size=(FULL, 1.3), panels=4, cols=4, ratios=(6, 3.5, 3.5, 4.5))
+ALT = ("Four shapes of equal squares in a row. (a) One row of 6. (b) 2 rows of 3. (c) An L: a column of 4 with 2 "
+       "more squares to the right of its bottom square. (d) A step: three pairs of squares, each pair one square "
+       "lower and one square to the right of the pair above.")
+
+
+@figure("s3-csq-same", size=(FULL, 1.3), panels=4, cols=4, ratios=(6, 3.5, 3.5, 4.5), alt=ALT)
 def same(a, b, c, d):
     for p, shape in zip((a, b, c, d), SHAPES):
         kid(p)

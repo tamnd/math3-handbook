@@ -76,7 +76,7 @@ và đây chính là $E^{k+1/2} = E^{k-1/2}$.
 *Phần 2.* Đặt $V = U^{k+1} - U^k$. Khi đó $DU^{k+1}$ và $DU^k$ là $DM^k \pm \frac12 DV$, nên tích của chúng là $\lVert DM^k \rVert^2 - \frac14 \lVert DV \rVert^2$. Từ $(V_{j+1} - V_j)^2 \le 2V_{j+1}^2 + 2V_j^2$ ta được $\lVert DV \rVert^2 \le 4 \lVert V \rVert^2$. Điều này cho @eq:pne-leapfrog-positive. Nếu vế phải bằng $0$ thì $V = 0$ và $M^k = 0$. Cuối cùng, theo bất đẳng thức Cauchy-Schwarz, $|M_j^k| \le \sum_i |(DM^k)_i| \le \frac1\delta \lVert DM^k \rVert \le \frac{\sqrt{2E}}{c}$.
 :::
 
-Điều này nói nhiều hơn những gì @prop:pwv-leapfrog khẳng định. Ở đó chặn @eq:pwv-stable tăng như $k$. Ở đây, giữa hai đầu cố định và với $\lambda < 1$, trung bình của hai hàng bị chặn với mọi thời gian.
+Điều này nói nhiều hơn những gì @prop:pwv-leapfrog khẳng định. Ở đó cận @eq:pwv-stable tăng như $k$. Ở đây, giữa hai đầu cố định và với $\lambda < 1$, trung bình của hai hàng bị chặn với mọi thời gian.
 
 ::: algorithm alg:pne-energy (Năng lượng của lược đồ nhảy cóc)
 Đầu vào: các hàng $U^k$ và $U^{k+1}$ và các số $c$, $\delta$, $\tau$. Đầu ra: năng lượng $E^{k+1/2}$. Cộng các số $\big( \frac{U_j^{k+1} - U_j^k}{\tau} \big)^2 + \frac{c^2}{\delta^2} (DU^{k+1})_j (DU^k)_j$ với $j = 0, \dots, N - 1$, rồi nhân tổng với $\frac\delta2$.

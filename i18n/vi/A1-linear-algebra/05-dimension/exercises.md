@@ -128,7 +128,7 @@ Một siêu phẳng của $\mathbb{R}^n$ là một không gian con có số chi�
 :::
 
 ::: exercise exr:oddtown {level=4 lean=true source=babai1992}
-Một thị trấn có $n$ người, và họ lập ra $m$ câu lạc bộ. Luật của thị trấn quy định mỗi câu lạc bộ có một số lẻ thành viên, và hai câu lạc bộ khác nhau bất kỳ có một số chẵn thành viên chung. Chứng minh rằng $m \le n$. Dùng vectơ $\mathbf{v}_i$ trong $\mathbb{F}_2^n$ có thành phần 1 ở vị trí của mỗi thành viên của câu lạc bộ $i$, và chứng minh rằng $\mathbf{v}_1, \dots, \mathbf{v}_m$ độc lập trên $\mathbb{F}_2$. Sau đó, với mỗi $n$, hãy tìm một thị trấn có $n$ câu lạc bộ, và chỉ ra rằng chặn này không còn đúng khi các câu lạc bộ có số thành viên chẵn.
+Một thị trấn có $n$ người, và họ lập ra $m$ câu lạc bộ. Luật của thị trấn quy định mỗi câu lạc bộ có một số lẻ thành viên, và hai câu lạc bộ khác nhau bất kỳ có một số chẵn thành viên chung. Chứng minh rằng $m \le n$. Dùng vectơ $\mathbf{v}_i$ trong $\mathbb{F}_2^n$ có thành phần 1 ở vị trí của mỗi thành viên của câu lạc bộ $i$, và chứng minh rằng $\mathbf{v}_1, \dots, \mathbf{v}_m$ độc lập trên $\mathbb{F}_2$. Sau đó, với mỗi $n$, hãy tìm một thị trấn có $n$ câu lạc bộ, và chỉ ra rằng cận này không còn đúng khi các câu lạc bộ có số thành viên chẵn.
 
 Babai và Frankl đưa bài toán này làm ví dụ đầu tiên của phương pháp đại số tuyến tính [@babai1992, Chapter 1].
 :::

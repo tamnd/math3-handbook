@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.43pt" height="183.85pt" viewBox="0 0 278.43 183.85">
 <!-- figure s8-drw-two from figs/S8/s8-drw-reading.py, function two; fig:drw-two -->
-<metadata id="m3-figure">{"name": "s8-drw-two", "source": "figs/S8/s8-drw-reading.py", "function": "two", "labels": ["fig:drw-two"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-two", "source": "figs/S8/s8-drw-reading.py", "function": "two", "labels": ["fig:drw-two"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "Hai đường thẳng trên cùng một lưới, trục ngang là km từ 0 đến 5, trục đứng là giá cước từ 0 đến 16. Đường A, k + 5, có các vòng tròn từ 5 đến 10 và đi lên chậm. Đường B, 3k + 1, có các chấm tô kín từ 1 đến 16 và đi lên dốc. Hai đường cắt nhau ở điểm ghi (2, 7)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

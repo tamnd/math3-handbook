@@ -129,7 +129,7 @@ Viết $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ và $T(1) = \frac{a + b}{
 ::: solution exr:conf-schwarz-general
 1. $g(z) = f(z)/z^m$ chỉnh hình và $|g| < r^{-m}$ trên $|z| = r$. Cho $r \to 1$ như trong chứng minh của bổ đề.
 2. Với $|z| = r < R$, $|f(z)/z| \le \frac{M}{r}$. Nguyên lý môđun cực đại và $r \to R$ cho $|f(z)| \le \frac{M |z|}{R}$, và $|f'(0)| = |g(0)| \le \frac{M}{R}$.
-3. Giả sử $|f| \le M$ trên $\mathbb{C}$. Phần 2 cho $f - f(0)$, với chặn $2M$ trên mọi đĩa, cho $|f(z) - f(0)| \le \frac{2M |z|}{R}$ với mọi $R$, nên $f$ là hằng.
+3. Giả sử $|f| \le M$ trên $\mathbb{C}$. Phần 2 cho $f - f(0)$, với cận $2M$ trên mọi đĩa, cho $|f(z) - f(0)| \le \frac{2M |z|}{R}$ với mọi $R$, nên $f$ là hằng.
 :::
 
 ::: solution exr:conf-automorphisms-proof

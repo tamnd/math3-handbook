@@ -53,12 +53,12 @@ Cho $h$ chỉnh hình và bị chặn trên $\mathbb{D}$, không đồng nhất 
 ::: proof
 Gọi $m$ là cấp của $h$ tại $0$, và gọi $a_1, a_2, \dots$ là các không điểm khác. Theo @thm:ent-blaschke-condition, $B$ hội tụ đều địa phương trên $\mathbb{D}$, và các không điểm của nó là các không điểm của $h$, với cùng cấp. Gọi $B_N$ là tích của $z^m$ và $N$ nhân tử đầu tiên.
 
-Thương $h/B_N$ có các điểm bất thường bỏ được tại các không điểm của $B_N$, theo @prop:cif-factor. Tích hữu hạn $B_N$ liên tục trên $\overline{\mathbb{D}}$ và có môđun $1$ trên đường tròn. Vậy $\delta_r = \min_{|z| = r} |B_N(z)| \to 1$ khi $r \to 1$. Với $r$ gần $1$, trên đường tròn $|z| = r$ ta có $|h/B_N| \le c/\delta_r$, và theo nguyên lý môđun cực đại (@cor:cif-maximum-boundary), cùng chặn đó đúng trên đĩa $|z| \le r$. Cho $r \to 1$. Khi đó $|h/B_N| \le c$ trên $\mathbb{D}$.
+Thương $h/B_N$ có các điểm kỳ dị bỏ được tại các không điểm của $B_N$, theo @prop:cif-factor. Tích hữu hạn $B_N$ liên tục trên $\overline{\mathbb{D}}$ và có môđun $1$ trên đường tròn. Vậy $\delta_r = \min_{|z| = r} |B_N(z)| \to 1$ khi $r \to 1$. Với $r$ gần $1$, trên đường tròn $|z| = r$ ta có $|h/B_N| \le c/\delta_r$, và theo nguyên lý môđun cực đại (@cor:cif-maximum-boundary), cùng cận đó đúng trên đĩa $|z| \le r$. Cho $r \to 1$. Khi đó $|h/B_N| \le c$ trên $\mathbb{D}$.
 
 Cho $N \to \infty$. Ngoài các không điểm của $B$, $h/B_N \to h/B$, nên $|h/B| \le c$ tại đó. Gần một không điểm $a$ cấp $k$, @prop:cif-factor viết $h = (z - a)^k h_1$ và $B = (z - a)^k B_1$ với $h_1(a) \ne 0$ và $B_1(a) \ne 0$. Vậy $u = h/B$ thác triển thành một hàm chỉnh hình trên $\mathbb{D}$ không có không điểm, và $|u| \le c$ theo tính liên tục. Cuối cùng, $|h| = |B| |u| \le |u|$, vì $|B| \le 1$ trên $\mathbb{D}$, với $B = 1$ khi $h$ không có không điểm. Vậy $\sup |u| \ge c$.
 :::
 
-Như vậy điều N5, Mục 11.8 đã hứa được thực hiện: tích Blaschke mang các không điểm của $h$, còn nhân tử $u$ không có không điểm và có cùng chặn. Với một hàm trong $u$ của @thm:sptr-beurling, nhân tử $u/B$ bị chặn và không có không điểm.
+Như vậy điều N5, Mục 11.8 đã hứa được thực hiện: tích Blaschke mang các không điểm của $h$, còn nhân tử $u$ không có không điểm và có cùng cận. Với một hàm trong $u$ của @thm:sptr-beurling, nhân tử $u/B$ bị chặn và không có không điểm.
 
 ::: check chk:sptr-link-n5
 1. Tìm hàm $F_x$ với $x = (0, 1, \frac12, \frac14, \ldots)$, và tính $S^* F_x$ theo hai cách.

@@ -11,7 +11,7 @@ $$ a = 2x - 3y, \qquad b = 2y - x , $$
 là các số nguyên với mọi số nguyên $x$ và $y$. Các vectơ $(2, 1)$ và $(1, 3)$ không sinh ra $\mathbb{Z}^2$. Cùng phép tính đó cho $a = (3x - y)/5$ và $b = (2y - x)/5$, không phải là số nguyên với $(x, y) = (1, 0)$. @fig:fab-lattice-bases cho thấy ba cặp này. Hình bình hành của một cặp sinh ra $\mathbb{Z}^2$ có diện tích 1 và không chứa điểm nào khác của lưới. Hình bình hành của $(2, 1)$ và $(1, 3)$ có diện tích 5 và chứa thêm bốn điểm.
 
 ::: figure fig:fab-lattice-bases {fig=a3-fab-lattice-bases width=1.0}
-Ba cặp vectơ trong $\mathbb{Z}^2$ và các hình bình hành chúng căng. (a) Cơ sở chuẩn. (b) Các vectơ $(2, 1)$ và $(3, 2)$ lập thành một cơ sở khác của $\mathbb{Z}^2$; hình bình hành của chúng có diện tích 1. (c) Các vectơ $(2, 1)$ và $(1, 3)$ căng một lưới con chỉ số 5; bốn điểm bên trong hình bình hành của chúng không phải là tổ hợp nguyên của chúng.
+Ba cặp vectơ trong $\mathbb{Z}^2$ và các hình bình hành chúng căng. (a) Cơ sở chuẩn. (b) Các vectơ $(2, 1)$ và $(3, 2)$ lập thành một cơ sở khác của $\mathbb{Z}^2$; hình bình hành của chúng có diện tích 1. (c) Các vectơ $(2, 1)$ và $(1, 3)$ căng một dàn con chỉ số 5; bốn điểm bên trong hình bình hành của chúng không phải là tổ hợp nguyên của chúng.
 :::
 
 ## Cơ sở
@@ -81,7 +81,7 @@ Mọi nhóm con của một nhóm abel hữu hạn sinh đều hữu hạn sinh.
 :::
 
 ::: proof
-Cho $G$ được sinh bởi $n$ phần tử, cho $\varphi \colon \mathbb{Z}^n \to G$ là ánh xạ của @prop:fab-quotient-of-zn, và cho $H \leq G$. Tạo ảnh $\varphi^{-1}(H)$ là một nhóm con của $\mathbb{Z}^n$, nên nó có một cơ sở hữu hạn theo @thm:fab-subgroup-free. Ảnh của các vectơ cơ sở sinh ra $\varphi(\varphi^{-1}(H)) = H$, vì $\varphi$ là toàn ánh.
+Cho $G$ được sinh bởi $n$ phần tử, cho $\varphi \colon \mathbb{Z}^n \to G$ là ánh xạ của @prop:fab-quotient-of-zn, và cho $H \leq G$. Nghịch ảnh $\varphi^{-1}(H)$ là một nhóm con của $\mathbb{Z}^n$, nên nó có một cơ sở hữu hạn theo @thm:fab-subgroup-free. Ảnh của các vectơ cơ sở sinh ra $\varphi(\varphi^{-1}(H)) = H$, vì $\varphi$ là toàn ánh.
 :::
 
 ::: check chk:fab-free

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:ufd-divisibility
 1. Các phần tử liên kết là $2 - i$, $i(2 - i) = 1 + 2i$, $-2 + i$ và $-1 - 2i$. Phần tử nằm trong góc phần tư là $1 + 2i$.
 2. Có: $(3 + 5i)/(1 + i) = (3 + 5i)(1 - i)/2 = 4 + i$. Không: $N(2 + i) = 5$ không chia hết $N(3 + 5i) = 34$.
-3. Các phần tử liên kết là $c(2x^2 - 4)$ với $c \in \mathbb{Q}$, $c \neq 0$. Phần tử đơn khởi là $x^2 - 2$.
+3. Các phần tử liên kết là $c(2x^2 - 4)$ với $c \in \mathbb{Q}$, $c \neq 0$. Phần tử monic là $x^2 - 2$.
 4. $1 - i = -i(1 + i)$, và $-i$ khả nghịch, nên hai phần tử này liên kết và sinh ra cùng một iđêan (@prop:ufd-associates-ideal).
 :::
 

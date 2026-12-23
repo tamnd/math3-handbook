@@ -64,7 +64,7 @@ Với $b \in \ell^q$ và $x \in \ell^p$, bất đẳng thức Hölder cho tổng
 
 Cho $\varphi \in (\ell^p)^*$, và đặt $b_k = \varphi(e_k)$. Cố định $N$, và đặt $x_k = \operatorname{sgn}(b_k) |b_k|^{q-1}$ với $k \le N$ và $x_k = 0$ với $k > N$. Khi đó $(q - 1) p = q$, nên
 $$ \varphi(x) = \sum_{k \le N} |b_k|^q = s_N , \qquad \lVert x \rVert_p = \Big( \sum_{k \le N} |b_k|^{(q-1) p} \Big)^{1/p} = s_N^{1/p} . $$
-Chặn $\varphi(x) \le \lVert \varphi \rVert \, \lVert x \rVert_p$ cho $s_N \le \lVert \varphi \rVert s_N^{1/p}$. Nếu $s_N > 0$, chia cho $s_N^{1/p}$ để được $s_N^{1/q} \le \lVert \varphi \rVert$. Cho $N \to \infty$: $b \in \ell^q$ và $\lVert b \rVert_q \le \lVert \varphi \rVert$. Như trong chứng minh của @thm:bop-dual-ell1, $\varphi$ và $\varphi_b$ trùng nhau trên $c_{00}$, là tập trù mật trong $\ell^p$ với $p < \infty$. Vậy $\varphi = \varphi_b$.
+Cận $\varphi(x) \le \lVert \varphi \rVert \, \lVert x \rVert_p$ cho $s_N \le \lVert \varphi \rVert s_N^{1/p}$. Nếu $s_N > 0$, chia cho $s_N^{1/p}$ để được $s_N^{1/q} \le \lVert \varphi \rVert$. Cho $N \to \infty$: $b \in \ell^q$ và $\lVert b \rVert_q \le \lVert \varphi \rVert$. Như trong chứng minh của @thm:bop-dual-ell1, $\varphi$ và $\varphi_b$ trùng nhau trên $c_{00}$, là tập trù mật trong $\ell^p$ với $p < \infty$. Vậy $\varphi = \varphi_b$.
 
 Với $\varphi = \varphi_b$ cho một $b \in \ell^q$ bất kỳ, điều này cho $\lVert b \rVert_q \le \lVert \varphi_b \rVert$. Cùng với đoạn đầu, $\lVert \varphi_b \rVert = \lVert b \rVert_q$, nên ánh xạ là đơn ánh.
 :::

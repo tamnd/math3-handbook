@@ -1,7 +1,7 @@
 ---
 title: Đường trắc địa trên mặt tròn xoay
 source: content/G3-curves-and-surfaces/08-geodesics/04-geo-clairaut.md
-source_hash: "51fe02bf"
+source_hash: "95fd576e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Một kinh tuyến có $u' = 0$, nên $c = 0$. Một vĩ tuyến $v = v_0$ có t
 @fig:geo-clairaut cho thấy một đường trắc địa của một mặt thắt hẹp ở giữa. Khi nó leo vào phần hẹp, $r$ giảm, nên $\cos\theta$ tăng và đường trắc địa rẽ dần về phía các vĩ tuyến.
 
 ::: figure fig:geo-clairaut {fig=g3-geo-clairaut width=1.0}
-Trái: một đường trắc địa của mặt tròn xoay với $\varphi(v) = 1 + 0.35\sin(1.5v)$ và $\psi(v) = v$, từ $v = -2$ đến $v = 2$, cùng góc $\theta$ giữa đường trắc địa và vĩ tuyến tại một điểm. Phải: dọc theo đường trắc địa, như các hàm của độ dài cung $s$, bán kính $r$, cosin của $\theta$, và tích $r\cos\theta$ của chúng, luôn không đổi. Máy tính đã giải @eq:geo-equations bằng phương pháp Runge-Kutta của @alg:geo-integrate và kiểm tra rằng tốc độ luôn bằng $1$ và $r\cos\theta$ luôn không đổi, với sai số $10^{-9}$.
+(a) Một đường trắc địa của mặt tròn xoay với $\varphi(v) = 1 + 0.35\sin(1.5v)$ và $\psi(v) = v$, từ $v = -2$ đến $v = 2$, cùng góc $\theta$ giữa đường trắc địa và vĩ tuyến tại một điểm. (b) Dọc theo đường trắc địa, như các hàm của độ dài cung $s$, bán kính $r$, cosin của $\theta$, và tích $r\cos\theta$ của chúng, luôn không đổi. Máy tính đã giải @eq:geo-equations bằng phương pháp Runge-Kutta của @alg:geo-integrate và kiểm tra rằng tốc độ luôn bằng $1$ và $r\cos\theta$ luôn không đổi, với sai số $10^{-9}$.
 :::
 
 ## Đường trắc địa từ hằng số
@@ -52,7 +52,7 @@ Vậy $v$ đơn điệu trên mỗi khoảng mà $r > \lvert c \rvert$, và ở 
 $$ \frac{du}{dv} = \pm \frac{c\,\sqrt{G}}{\varphi\,\sqrt{\varphi^2 - c^2}} . $$ {#eq:geo-clairaut-quadrature}
 Tại một điểm mà $\varphi(v_1) = \lvert c \rvert \ne 0$ và $\varphi'(v_1) \ne 0$ ta có $v' = 0$, và phương trình thứ hai của @eq:geo-equations cho
 $$ v'' = \frac{\varphi\varphi'}{G}\,u'^2 = \frac{c^2\,\varphi'}{\varphi^3\,G} \ne 0 . $$ {#eq:geo-turning}
-Vậy $v$ có một cực tiểu hoặc cực đại chặt tại đó, và đường trắc địa chạm vào vĩ tuyến $r = \lvert c \rvert$ rồi quay lại. Dấu của $v''$ là dấu của $\varphi'$, nên đường trắc địa quay lại về phía phần rộng hơn của mặt.
+Vậy $v$ có một cực tiểu hoặc cực đại ngặt tại đó, và đường trắc địa chạm vào vĩ tuyến $r = \lvert c \rvert$ rồi quay lại. Dấu của $v''$ là dấu của $\varphi'$, nên đường trắc địa quay lại về phía phần rộng hơn của mặt.
 
 ## Mặt xuyến
 

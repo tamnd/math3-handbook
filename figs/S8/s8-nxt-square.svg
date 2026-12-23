@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.76pt" height="233.74pt" viewBox="0 0 233.76 233.74">
 <!-- figure s8-nxt-square from figs/S8/s8-nxt-grids.py, function square; fig:nxt-square -->
-<metadata id="m3-figure">{"name": "s8-nxt-square", "source": "figs/S8/s8-nxt-grids.py", "function": "square", "labels": ["fig:nxt-square"], "sha256": "e4cbd5ed1c75fe6e195162ef13fb1ecf7737d8692bbfb792d8b74c8013b6880e"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-square", "source": "figs/S8/s8-nxt-grids.py", "function": "square", "labels": ["fig:nxt-square"], "sha256": "7f291eff66a244689eb3acc195011bd4092e24dd7e47cc301452cce8c9857359", "alt": "A hundred square, 10 rows of 10 numbers, 1 to 100. Every third number from 2 is coloured: 2, 5, 8, 11, 14, 17, 20 and so on, up to 98. In each row the coloured squares are 3 apart, and they shift one place to the left from one row to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

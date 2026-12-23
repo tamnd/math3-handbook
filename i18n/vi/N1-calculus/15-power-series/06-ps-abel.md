@@ -98,7 +98,7 @@ for k = 0; t.Sign() > 0; k++ {
 }
 ```
 
-Với $n = 1000$, chương trình dùng $K_5 = 722$ và $K_{239} = 212$ số hạng, nên $E = 12420$, và $|P/S - \pi| < 1.25 \times 10^{-1006}$. Bước 9 thành công với $g = 10$. Ví dụ `ExamplePi` in ra số số hạng, chặn, cùng 50 chữ số đầu và 50 chữ số cuối:
+Với $n = 1000$, chương trình dùng $K_5 = 722$ và $K_{239} = 212$ số hạng, nên $E = 12420$, và $|P/S - \pi| < 1.25 \times 10^{-1006}$. Bước 9 thành công với $g = 10$. Ví dụ `ExamplePi` in ra số số hạng, cận, cùng 50 chữ số đầu và 50 chữ số cuối:
 
 ```text
 terms: 722 212 bound: 12420

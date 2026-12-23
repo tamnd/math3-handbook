@@ -41,7 +41,7 @@ $$ \nu_{k+1} + 1 = \frac{\nu_k + 1}{1 + \rho} . $$
 Sai số của nhân tử giảm theo hệ số cố định $1 + \rho$ sau mỗi vòng. Với $\rho = 1$ và $\nu_0 = 0$ ta được $\nu_k = -1 + 2^{-k}$, và với $\rho = 10$ sai số là $11^{-k}$ (`TestMultipliers`). @fig:ipm-multipliers cho thấy cả hai trường hợp. Phương pháp phạt với $\rho = 10$ dừng ở sai số ràng buộc $h = -1/11$, trong khi phương pháp nhân tử với cùng $\rho$ đó đạt tới $10^{-8}$ sau tám vòng.
 
 ::: figure fig:ipm-multipliers {fig=c4-ipm-multipliers width=0.8}
-Sai số $\nu_k + 1$ của phương pháp nhân tử cho $x^2 + y^2$ với ràng buộc $x + y = 1$, từ $\nu_0 = 0$, trên thang logarit. Với $\rho = 1$ sai số giảm một nửa sau mỗi vòng, và với $\rho = 10$ nó giảm theo hệ số $11$.
+Sai số $\nu_k + 1$ của phương pháp nhân tử cho $x^2 + y^2$ với ràng buộc $x + y = 1$, từ $\nu_0 = 0$, trên thang lôgarit. Với $\rho = 1$ sai số giảm một nửa sau mỗi vòng, và với $\rho = 10$ nó giảm theo hệ số $11$.
 :::
 
 ## Leo đối ngẫu

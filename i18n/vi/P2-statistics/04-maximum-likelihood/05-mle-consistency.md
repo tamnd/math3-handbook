@@ -30,7 +30,7 @@ Nếu $D(f \,\|\, g) = \infty$ thì không có gì phải chứng minh. Ngược
 $$ E_f Y = \int_{\{f > 0\}} f(x) \frac{g(x)}{f(x)} \, dx = \int_{\{f > 0\}} g(x) \, dx \le 1 . $$
 Lôgarit là hàm lõm, nên bất đẳng thức Jensen (@thm:jensen) cho
 $$ -D(f \,\|\, g) = E_f \ln Y \le \ln E_f Y \le \ln 1 = 0 . $$
-Lôgarit lõm chặt, nên bất đẳng thức thứ nhất là đẳng thức chỉ khi $Y$ là hằng số, $Y = c$ với xác suất 1. Bất đẳng thức thứ hai là đẳng thức chỉ khi $E_f Y = 1$, điều buộc $c = 1$. Vậy $D = 0$ kéo theo $g = f$ ở những nơi $f > 0$, trừ một tập có $f$-xác suất 0. Chiều ngược lại là hiển nhiên.
+Lôgarit lõm ngặt, nên bất đẳng thức thứ nhất là đẳng thức chỉ khi $Y$ là hằng số, $Y = c$ với xác suất 1. Bất đẳng thức thứ hai là đẳng thức chỉ khi $E_f Y = 1$, điều buộc $c = 1$. Vậy $D = 0$ kéo theo $g = f$ ở những nơi $f > 0$, trừ một tập có $f$-xác suất 0. Chiều ngược lại là hiển nhiên.
 :::
 
 ::: lean thm:mle-gibbs
