@@ -144,13 +144,26 @@ $$ \varphi_4(\nu) = |\nu_1| + |\nu_2| , \qquad \varphi_8(\nu) = a \big( |\nu_1| 
 Neither of them is the Euclidean length, and a finer grid does not change this. For $\nu = (\cos \theta, \sin \theta)$ with $0 \le \theta \le 45°$ we have $\varphi_4 = \cos \theta + \sin \theta$. It is $1$ at $0°$ and $\sqrt2$ at $45°$, so the largest error is $41.4$ percent. For eight neighbors $a + 2b = 1$ gives $\varphi_8 = \cos \theta + (\sqrt2 - 1) \sin \theta$. This is $1$ at $0°$ and at $45°$. Its maximum is at $22.5°$, with the value $\frac{1}{\cos 22.5°} = 1.0824$. The largest error is $8.2$ percent. More neighbors with the right costs make the error smaller [@boykovkolmogorov2003].
 
 ::: example ex:fper-grid (Minimum cuts for a double cone and for a half-plane)
-Let $A$ be the unit disc. The program takes the pixels with the center in $A$ as free, and the data fix the others. The costs are integers: $ah$ and $bh$ are rounded to five decimals of $h$. For the double cone with $\alpha = 35°$, for $\alpha = 55°$ and for eight neighbors the least costs are in the table. In the last row are the lengths in @ex:fper-two-arcs. The chords are parallel to the axes, where $\varphi_8 = 1$.
+Let $A$ be the unit disc. The program takes the pixels with the center in $A$ as free, and the data fix the others. The costs are integers: $ah$ and $bh$ are rounded to five decimals of $h$. For the double cone with $\alpha = 35°$, for $\alpha = 55°$ and for eight neighbors the least costs are in the table. The last row has the lengths from @ex:fper-two-arcs. The chords are parallel to the axes, where $\varphi_8 = 1$.
 
-@@CONETABLE@@
+| $h$ | $\alpha = 35°$ | $\alpha = 55°$ |
+| --- | --- | --- |
+| $1/8$ | $2.3535$ | $2.3535$ |
+| $1/16$ | $2.2500$ | $2.2500$ |
+| $1/32$ | $2.3384$ | $2.3384$ |
+| true length | $2.2943$ | $2.2943$ |
+
+The two columns agree. The complement of the cone with $55°$ is the closed cone with $35°$, turned by $90°$. The edges of the cut lie on grid lines and the true chords do not, so the numbers go up and down.
 
 For a half-plane as data, whose edge goes through the center and makes the angle $\theta$ with the $x$-axis, the set of least perimeter has the chord of length $2$. The grid gives the following costs for $h = \frac{1}{32}$. The numbers $2 \varphi$ are the values for a straight edge.
 
-@@HALFTABLE@@
+| $\theta$ | four neighbors | $2 \varphi_4$ | eight neighbors | $2 \varphi_8$ |
+| --- | --- | --- | --- | --- |
+| $0°$ | $2.0000$ | $2.0000$ | $2.0183$ | $2.0000$ |
+| $22.5°$ | $2.6250$ | $2.6131$ | $2.1673$ | $2.1648$ |
+| $45°$ | $2.8750$ | $2.8284$ | $2.0329$ | $2.0000$ |
+
+For $\theta = 0$ the program finds that the minimum cut is unique and is the half-plane of the data. For the other two angles the smallest and the largest minimum cut are different. So on the grid the data do not determine one set of least cost.
 :::
 
 ::: check chk:fper-existence

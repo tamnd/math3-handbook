@@ -137,7 +137,18 @@ For $\psi(x) = |x|$ on $(-1, 1)$ we have $|\psi'| = 1$ almost everywhere, so the
 :::
 
 ::: solution exr:fper-grid-directions
-@@DIRSOL@@
+For the slope $m$ we have $\cos \theta = \frac{1}{\sqrt{1 + m^2}}$ and $\sin \theta = \frac{m}{\sqrt{1 + m^2}}$, and the program has the data $y < mx$. The costs are in the table. The last row has $2 \varphi_4$ and $2 \varphi_8$.
+
+| $h$ | $\frac12$, four | $\frac12$, eight | $\frac13$, four | $\frac13$, eight |
+| --- | --- | --- | --- | --- |
+| $1/8$ | $2.7500$ | $2.2374$ | $2.7500$ | $2.3106$ |
+| $1/16$ | $2.7500$ | $2.2008$ | $2.5000$ | $2.1705$ |
+| $1/32$ | $2.7500$ | $2.2008$ | $2.5625$ | $2.1781$ |
+| $2 \varphi$ | $2.6833$ | $2.1593$ | $2.5298$ | $2.1593$ |
+
+The numbers $2 \varphi_4$ are $\frac{6}{\sqrt5}$ and $\frac{8}{\sqrt{10}}$. The two values of $2 \varphi_8$ are equal. The angles of the two slopes have the sum $45°$, and $\varphi_8 = \frac{\cos(\theta - 22.5°)}{\cos 22.5°}$ for $0 \le \theta \le 45°$. For $h = \frac1{32}$ the costs differ from $2 \varphi$ by at most $3$ percent, but from the length $2$ of the chord by at least $8$ percent.
+
+The minimum cut is not unique. In all twelve cases the smallest and the largest minimum cut are different.
 :::
 
 ::: solution exr:fper-support
@@ -172,6 +183,7 @@ For intervals $a_1 < b_1 < a_2 < b_2 < \dots < b_k$ let $\varphi(a_i) = -1$ and 
 The Lean statement is the upper bound. The intervals are half-open, so they may have common end points, and an interval may be empty.
 
 ```lean
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 open MeasureTheory Set
