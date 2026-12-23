@@ -7,7 +7,7 @@ END, LOGS, THIRD, HALF = 0.62, 0.13, 1 / 3, 1 / 2
 assert 0 < LOGS < THIRD < HALF < END
 ALT = ("A line with marks at 1, a power of log x, x to the 1/3 and the root of x. Over the first part stands Siegel and "
        "Walfisz, over the second and the third part the mean value, with the lengths U = x to the 1/3 and U = x to the 2/3 over r. "
-       "The part beyond the root of x is dashed and has the words no gain.")
+       "The thin line beyond the root of x has the words no gain.")
 
 
 @figure("t3-anbv-ranges", size=(FULL, 1.25), aspect="auto", alt=ALT)

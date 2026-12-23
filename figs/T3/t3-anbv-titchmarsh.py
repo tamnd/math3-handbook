@@ -26,9 +26,9 @@ XS = sorted({round(10 ** (2 + i / 120)) for i in range(481)})
 V = [float(S[x] / x) for x in XS]
 print(min(V), max(V), V[0], V[-1])
 assert 1.4 < min(V) and max(V) < 2.1
-ALT = ("A solid curve for x from 100 to a million on a logarithmic axis. It jumps up and down between %.2f and %.2f at the left, "
+ALT = ("A solid curve for x from 100 to a million on a logarithmic axis. It jumps up and down between %.2f and %.2f for x up to 1000, "
        "becomes smooth and rises slowly to 1.927 at the right. The dashed horizontal line at 1.9436 lies a little above it."
-       % (min(V), max(V)))
+       % (min(V), max(v for x, v in zip(XS, V) if x <= 1000)))
 
 
 @figure("t3-anbv-titchmarsh", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)
