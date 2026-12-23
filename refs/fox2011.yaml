@@ -1,0 +1,12 @@
+key: fox2011
+type: article
+authors: [Jacob Fox]
+title: "A new proof of the graph removal lemma"
+journal: Annals of Mathematics
+volume: 174
+number: 1
+year: 2011
+pages: 561-579
+doi: 10.4007/annals.2011.174.1.17
+open: false
+note: "A proof without the regularity lemma and with a better bound."

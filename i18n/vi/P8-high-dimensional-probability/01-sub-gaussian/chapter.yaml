@@ -1,9 +1,9 @@
 title: Biến dưới Gauss, biến dưới mũ và bất đẳng thức Bernstein
-budget: 27
+budget: 30
 concepts: [sub-gaussian-norm, sub-exponential-norm, orlicz-norm, khinchin-inequality-sub-gaussian, bernstein-inequality-sums, bennett-inequality]
 figures: [p8-sgv-opening, p8-sgv-tails, p8-sgv-psi2, p8-sgv-centring, p8-sgv-sums, p8-sgv-two-regimes, p8-sgv-bennett, p8-sgv-degrees, p8-sgv-maxima]
 sources: [vershynin2018, boucheron2013, bernstein1924, bennett1962, hoeffding1963, khinchin1923, kahane1960, szarek1976, haagerup1981, kearnssaul1998, latalaoleszkiewicz1994, mathlib2026]
 source: content/P8-high-dimensional-probability/01-sub-gaussian/chapter.yaml
-source_hash: "da576aa8"
+source_hash: "ff003fd5"
 translator: agent
 reviewed_by: ""

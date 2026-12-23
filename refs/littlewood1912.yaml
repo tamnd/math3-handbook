@@ -1,0 +1,10 @@
+key: littlewood1912
+type: article
+authors: [John E. Littlewood]
+title: "Quelques conséquences de l'hypothèse que la fonction ζ(s) de Riemann n'a pas de zéros dans le demi-plan Re(s) > 1/2"
+journal: "Comptes rendus hebdomadaires des séances de l'Académie des sciences"
+volume: 154
+year: 1912
+pages: 263-266
+open: false
+note: "Derives the bound for the sum of the Möbius function from the Riemann hypothesis. The data are those of zbMATH (JFM 43.0329.02)."

@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm spin và các nhóm có số chiều thấp"
 source: content/G12-lie-groups/04-lie-correspondence/06-lcor-spin.md
-source_hash: "06c049bb"
+source_hash: "8f8651d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $n \ge 3$. **Nhóm spin** $\mathrm{Spin}(n)$ là nhóm phủ phổ dụng c�
 
 Nó compact, vì hai bản sao của mỗi tập compact được phủ đều cho nghịch ảnh của tập ấy, và hữu hạn tập như vậy phủ $SO(n)$. Số chiều của nó là $n(n - 1)/2$, và nó là duy nhất sai khác một đẳng cấu trên $SO(n)$. Hạt nhân của $\mathrm{Spin}(n) \to SO(n)$ là một nhóm con có hai phần tử nằm trong tâm. Với $n \le 6$, nhóm spin là một nhóm cổ điển của Chương 1, hoặc với $n = 4$ là tích của hai nhóm như vậy.
 
-::: theorem thm:lcor-low-rank (Các phép phủ trong số chiều thấp)
+::: theorem thm:lcor-low-rank (Các phép phủ trong số chiều thấp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các ánh xạ sau là các đồng cấu giữa các nhóm Lie lên nhóm ở bên phải, và mỗi hạt nhân có hai phần tử.
 
 1. $SU(2) \to SO(3)$, ở đó $q$ tác động lên các quaternion thuần ảo bởi $v \mapsto qv\bar q$.

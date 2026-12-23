@@ -4,7 +4,7 @@ title: The Iwasawa decomposition
 
 The Gram-Schmidt process writes a matrix of $SL(n, \mathbb{R})$ as $kan$ with $k$ orthogonal, $a$ diagonal and positive, and $n$ upper triangular with ones on the diagonal (@lem:mahl-kan). The three groups have a meaning in each $G$. We keep the choice of $\theta$, $\mathfrak{a}$ and $\mathfrak{a}^+$ from Section 11.4, and let $A = \exp\mathfrak{a}$ and $N = \exp\mathfrak{n}$.
 
-::: lemma lem:ncss-triangular (An adapted basis)
+::: lemma lem:ncss-triangular (An adapted basis) {lean="none: the proof is long and is left to a later pass"}
 There is a basis of $\mathfrak{g}$, orthonormal for $\kappa_\theta$, in which $\operatorname{ad} U$ is skew for $U \in \mathfrak{k}$, $\operatorname{ad} H$ is diagonal for $H \in \mathfrak{a}$, and $\operatorname{ad} X$ is strictly upper triangular for $X \in \mathfrak{n}$.
 :::
 
@@ -12,7 +12,7 @@ There is a basis of $\mathfrak{g}$, orthonormal for $\kappa_\theta$, in which $\
 Fix $H_0 \in \mathfrak{a}^+$. Take orthonormal bases of the spaces $\mathfrak{g}_\beta$ with $\beta \in \Phi \cup \{0\}$, and order all vectors so that the numbers $\beta(H_0)$ do not increase. If $X \in \mathfrak{g}_\alpha$ with $\alpha \in \Phi^+$, then $\operatorname{ad} X$ takes $\mathfrak{g}_\beta$ to $\mathfrak{g}_{\alpha + \beta}$, and $(\alpha + \beta)(H_0) > \beta(H_0)$. So $\operatorname{ad} X$ takes each vector of the basis to a combination of earlier ones. The rest is @lem:ncss-brackets.
 :::
 
-::: theorem thm:ncss-iwasawa (Iwasawa decomposition)
+::: theorem thm:ncss-iwasawa (Iwasawa decomposition) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $G$ be a connected Lie group with the semisimple Lie algebra $\mathfrak{g} \ne 0$.
 
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{a} \oplus \mathfrak{n}$.
@@ -52,7 +52,7 @@ The orbits of $K$, $A$ and $N$ in the upper half-plane. $K$ turns about $i$. $A$
 The inverse of $kan$ is $n^{-1}a^{-1}k^{-1}$, so also $G = NAK$, with other factors. For $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ the diagonal factor is $\operatorname{diag}(2.2361, 0.4472)$ for $kan$ and $\operatorname{diag}(0.7071, 1.4142)$ for $nak$. The second one follows from $g(i) = \frac{3 + i}{2}$ and @eq:ncss-half-plane. This chapter uses $kan$. Books differ here.
 :::
 
-::: corollary cor:ncss-kak (The decomposition $K\overline{A^+}K$)
+::: corollary cor:ncss-kak (The decomposition $K\overline{A^+}K$) {lean="none: the proof needs the Cartan decomposition of a group, which this library has not stated yet"}
 Each $g \in G$ is $k_1\exp(H)k_2$ with $k_1, k_2 \in K$ and $H \in \overline{\mathfrak{a}^+}$. The element $H$ is unique.
 :::
 

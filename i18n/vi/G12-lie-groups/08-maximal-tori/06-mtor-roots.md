@@ -1,14 +1,14 @@
 ---
 title: "Các nghiệm"
 source: content/G12-lie-groups/08-maximal-tori/06-mtor-roots.md
-source_hash: "c9a60248"
+source_hash: "40c3ef3a"
 translator: agent
 reviewed_by: ""
 ---
 
 Một xuyến tối đại $T$ tác động trên đại số Lie của $G$ bởi $\operatorname{Ad}$. Các trọng của tác động này là các nghiệm. A9 tìm chúng bằng đại số, còn ở đây chúng đến từ nhóm.
 
-::: definition def:mtor-roots (Nghiệm)
+::: definition def:mtor-roots (Nghiệm) {lean="none: định nghĩa dùng biểu diễn phụ hợp của một nhóm Lie, mà Mathlib không có"}
 Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thông $G$. Với $\lambda \in X^*(T)$, cho $\mathfrak{g}_\lambda$ là không gian các $Z \in \mathfrak{g}_{\mathbb{C}}$ với $\operatorname{Ad}(t)Z = e^\lambda(t)Z$ với mọi $t \in T$. Một **nghiệm của nhóm Lie compact** $G$ đối với $T$ là một trọng $\alpha \ne 0$ với $\mathfrak{g}_\alpha \ne 0$. Tập các nghiệm là $\Phi$.
 :::
 
@@ -33,7 +33,7 @@ A9 nghiên cứu các đại số Lie phức nửa đơn. Một nhóm compact c�
 $$ \mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s} , \qquad \mathfrak{s} = [\mathfrak{g}, \mathfrak{g}] , $$ {#eq:mtor-split}
 trong đó $\mathfrak{z}$ là tâm của $\mathfrak{g}$, và dạng Killing của iđêan $\mathfrak{s}$ xác định âm.
 
-::: proposition prop:mtor-roots-a9 (So sánh với các nghiệm của A9)
+::: proposition prop:mtor-roots-a9 (So sánh với các nghiệm của A9) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $G$ là một nhóm Lie compact liên thông với $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ như trong @eq:mtor-split.
 
 1. $G$ là một xuyến khi và chỉ khi $\mathfrak{s} = 0$, và khi và chỉ khi $\Phi$ rỗng.
@@ -61,7 +61,7 @@ $$ (H, H') = -B(H, H') , $$ {#eq:mtor-form}
 $$ \alpha^\vee = \frac{2H_\alpha}{(H_\alpha, H_\alpha)} , \qquad s_\alpha(H) = H - \alpha(H)\alpha^\vee . $$ {#eq:mtor-coroot}
 Vậy $\alpha(\alpha^\vee) = 2$, và $s_\alpha$ là phép phản xạ trực giao qua siêu phẳng $\alpha = 0$.
 
-::: theorem thm:mtor-su2-root (Đồng cấu $SU(2) \to G$ của một nghiệm)
+::: theorem thm:mtor-su2-root (Đồng cấu $SU(2) \to G$ của một nghiệm) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $\alpha \in \Phi$.
 
 1. Có một $E \in \mathfrak{g}_\alpha$ sao cho $F = -\sigma E$ thỏa mãn $[E, F] = \alpha^\vee$. Vậy $[\alpha^\vee, E] = 2E$ và $[\alpha^\vee, F] = -2F$.

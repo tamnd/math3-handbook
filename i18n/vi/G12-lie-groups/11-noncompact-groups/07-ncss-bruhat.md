@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con parabolic và phân tích Bruhat"
 source: content/G12-lie-groups/11-noncompact-groups/07-ncss-bruhat.md
-source_hash: "cf91e721"
+source_hash: "1e5436b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Ta làm đơn giản một ma trận bằng các phép biến đổi cộng mộ
 
 Cho $M = Z_K(\mathfrak{a})$ và $B = MAN$. Với $SL(n, \mathbb{R})$, nhóm $M$ gồm các ma trận đường chéo có các phần tử $\pm1$, và $B$ là nhóm mọi ma trận tam giác trên có định thức $1$.
 
-::: definition def:ncss-parabolic (Các nhóm con parabolic chuẩn)
+::: definition def:ncss-parabolic (Các nhóm con parabolic chuẩn) {lean="none: định nghĩa dùng một cơ sở của hệ nghiệm hạn chế, mà thư viện này chưa định nghĩa"}
 Cho $I$ là một tập con của cơ sở $\{\alpha_1, \dots, \alpha_r\}$, và cho $\Phi_I$ là tập các nghiệm hạn chế nằm trong không gian sinh bởi $I$. Cho
 $$ \mathfrak{q}_I = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi^+ \cup \Phi_I} \mathfrak{g}_\alpha , \qquad P_I = \{ g \in G : \operatorname{Ad}(g)\mathfrak{q}_I = \mathfrak{q}_I \} . $$ {#eq:ncss-parabolic}
 Các nhóm $P_I$ là **các nhóm con parabolic thực chuẩn** của $G$, gọi ngắn gọn là các nhóm con parabolic chuẩn.
 :::
 
-::: proposition prop:ncss-parabolic (Nhóm nhỏ nhất và nhóm lớn nhất)
+::: proposition prop:ncss-parabolic (Nhóm nhỏ nhất và nhóm lớn nhất) {lean="none: phát biểu dùng các nhóm con parabolic chuẩn, mà thư viện này chưa định nghĩa"}
 $P_I$ là một nhóm con đóng có đại số Lie $\mathfrak{q}_I$. Với tập rỗng, nó là $B = MAN$, và với cả cơ sở, nó là $G$.
 :::
 
@@ -32,7 +32,7 @@ Với $SL(n, \mathbb{R})$, tập $I$ nói các số kề nhau $t_i, t_{i + 1}$ n
 
 Cho $\mathbb{F}$ là $\mathbb{R}$ hoặc $\mathbb{C}$, cho $G = SL(n, \mathbb{F})$, và cho $B$ là nhóm mọi ma trận tam giác trên trong $G$. Với một hoán vị $w$ của $1, \dots, n$, chọn một ma trận $\dot w \in G$ có $\dot we_j = \pm e_{w(j)}$. Tập $BwB = B\dot wB$ không phụ thuộc vào các dấu. Một *nghịch thế* của $w$ là một cặp $i < j$ có $w(i) > w(j)$, và $\ell(w)$ là số các nghịch thế. Với một ma trận $g$, cho $r_{ij}(g)$ là hạng của góc *dưới bên trái* của nó, gồm các hàng $i, \dots, n$ và các cột $1, \dots, j$. Hạng này là $0$ với $i = n + 1$ và với $j = 0$.
 
-::: theorem thm:ncss-bruhat (Phân tích Bruhat của $SL(n)$)
+::: theorem thm:ncss-bruhat (Phân tích Bruhat của $SL(n)$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. $SL(n, \mathbb{F})$ là hợp rời của các tập $BwB$ theo $n!$ hoán vị $w$.
 2. Một ma trận $g$ nằm trong $BwB$ đúng với hoán vị $w$ mà $w(j) = i$ khi và chỉ khi
 $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ {#eq:ncss-corners}

@@ -15,16 +15,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\omega_n$ | the volume of the unit ball in R^n, as \omega_n | @eq:hcov-omega |
-| $\mathcal{H}^s$ | the Hausdorff measure with the constant \omega_s 2^{-s} in front of the sum of the (diam U_j)^s, so that \mathcal{H}^n is Lebesgue measure on R^n | @eq:hcov-hausdorff |
-| $\mathcal{H}^s_\delta$ | the Hausdorff sums with the constant \omega_s 2^{-s}, as \mathcal{H}^s_\delta | @eq:hcov-hausdorff |
-| $\mathcal{S}^s$ | the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s | @def:hcov-spherical |
-| $A^s$ | the Steiner symmetrization of a set A in a fixed direction | @eq:hcov-steiner |
-| $N(n)$ | the count 9^n of families of disjoint balls that is enough in the covering theorem of Besicovitch in R^n, as N(n) | @thm:hcov-besicovitch |
-| $D_\mu \nu$ | the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0 | @def:hcov-derivative |
-| $\mu \llcorner A$ | the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B) | @sec:hcov-densities |
-| $\Theta^s(\mu, x)$ | the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x) | @def:hcov-density |
-| $\Theta^{*s}(\mu, x)$ | the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x) | @eq:hcov-density |
-| $\Theta_*^s(\mu, x)$ | the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x) | @eq:hcov-density |
-| $\lvert \nu \rvert$ | the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length | @eq:hcov-variation |
-| $C_c(\Omega; \mathbb{R}^N)$ | the continuous maps with compact support from an open set \Omega to R^N, as C_c(\Omega; \mathbb{R}^N) | @thm:hcov-vector-riesz |
+| $\omega_n$ | the volume of the unit ball in $\mathbb{R}^n$ | @eq:hcov-omega |
+| $\mathcal{H}^s$ | the Hausdorff measure with the constant $\omega_s 2^{-s}$ in front of the sum of the $(\operatorname{diam} U_j)^s$, so that $\mathcal{H}^n$ is Lebesgue measure on $\mathbb{R}^n$ | @eq:hcov-hausdorff |
+| $\mathcal{H}^s_\delta$ | the Hausdorff sums with the constant $\omega_s 2^{-s}$ | @eq:hcov-hausdorff |
+| $\mathcal{S}^s$ | the spherical Hausdorff measure of dimension $s$, from covers by balls only | @def:hcov-spherical |
+| $A^s$ | the Steiner symmetrization of a set $A$ in a fixed direction | @eq:hcov-steiner |
+| $N(n)$ | the count $9^n$ of families of disjoint balls that is enough in the covering theorem of Besicovitch in $\mathbb{R}^n$ | @thm:hcov-besicovitch |
+| $D_\mu \nu$ | the derivative of a Radon measure $\nu$ by a Radon measure $\mu$, the limit of $\nu(B(x, r))/\mu(B(x, r))$ for $r \to 0$ | @def:hcov-derivative |
+| $\mu \llcorner A$ | the restriction of a measure, a form or a current to a set, with $(\mu \llcorner A)(B) = \mu(A \cap B)$ | @sec:hcov-densities |
+| $\Theta^s(\mu, x)$ | the density of dimension $s$ of a measure at a point, the limit of $\mu(B(x, r))/(\omega_s r^s)$ for $r \to 0$ | @def:hcov-density |
+| $\Theta^{*s}(\mu, x)$ | the upper density of dimension $s$ of a measure at a point | @eq:hcov-density |
+| $\Theta_*^s(\mu, x)$ | the lower density of dimension $s$ of a measure at a point | @eq:hcov-density |
+| $\lvert \nu \rvert$ | the total variation of a vector Radon measure; for a set it is Lebesgue measure and for a vector the length | @eq:hcov-variation |
+| $C_c(\Omega; \mathbb{R}^N)$ | the continuous maps with compact support from an open set $\Omega$ to $\mathbb{R}^N$ | @thm:hcov-vector-riesz |

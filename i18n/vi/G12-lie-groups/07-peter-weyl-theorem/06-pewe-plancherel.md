@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Fourier trên một nhóm compact"
 source: content/G12-lie-groups/07-peter-weyl-theorem/06-pewe-plancherel.md
-source_hash: "7099f8fe"
+source_hash: "4a8e49c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ \hat f(V) = \int_G f(g)\,g^{-1}|_V \, dg \colon V \to V . $$ {#eq:pewe-fourie
 Vì $\operatorname{tr}\big( x^{-1}g|_V \big) = \chi_V(x^{-1}g)$, nó cho tích chập với đặc trưng:
 $$ (f * \chi_V)(g) = \int_G f(x)\,\chi_V(x^{-1}g) \, dx = \operatorname{tr}\big( \hat f(V)\,g|_V \big) . $$ {#eq:pewe-part}
 
-::: theorem thm:pewe-plancherel (Chuỗi Fourier và chuẩn)
+::: theorem thm:pewe-plancherel (Chuỗi Fourier và chuẩn) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm compact.
 
 1. Các hàm $\sqrt{d_V}\,\langle e_i, ge_j \rangle$, với mọi $V \in \widehat G$ và một cơ sở trực chuẩn $(e_i)$ của mỗi $V$, là một hệ trực chuẩn đầy đủ của $L^2(G)$. Tập $\widehat G$ hữu hạn hoặc đếm được.
@@ -37,7 +37,7 @@ Công thức thứ nhất của @eq:pewe-plancherel là [công thức Plancherel
 
 ## Hàm lớp
 
-::: corollary cor:pewe-class-functions (Các đặc trưng là một cơ sở của các hàm lớp)
+::: corollary cor:pewe-class-functions (Các đặc trưng là một cơ sở của các hàm lớp) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $f \in L^2(G)$ là một hàm lớp: với mỗi $x \in G$, ta có $f(xgx^{-1}) = f(g)$ với hầu hết mọi $g$. Khi đó trong $L^2(G)$
 $$ f = \sum_{V \in \widehat G} \langle \chi_V, f \rangle\,\chi_V , \qquad \lVert f \rVert^2 = \sum_{V \in \widehat G} |\langle \chi_V, f \rangle|^2 . $$ {#eq:pewe-class-series}
 Vậy các đặc trưng $\chi_V$ với $V \in \widehat G$ là một hệ trực chuẩn đầy đủ của không gian các hàm lớp trong $L^2(G)$.
@@ -57,7 +57,7 @@ Hệ số $c_0$ là góc trung bình, $2.2074$ radian hay $126.48^\circ$. Công 
 
 Sự hội tụ trong $L^2(G)$ không nói gì về từng điểm riêng lẻ. Với các hàm trơn trên một nhóm Lie, ta được nhiều hơn.
 
-::: proposition prop:pewe-smooth-series (Hội tụ đều)
+::: proposition prop:pewe-smooth-series (Hội tụ đều) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact và $f \in C^\infty(G)$. Khi đó chuỗi @eq:pewe-series hội tụ đều đến $f$: với mỗi $\varepsilon > 0$, có một tập hữu hạn $F_0 \subseteq \widehat G$ sao cho $\lVert f - S_Ff \rVert_\infty \le \varepsilon$ với $S_Ff = \sum_{V \in F} d_V \, f * \chi_V$ và mỗi tập hữu hạn $F \supseteq F_0$. Điều tương tự đúng với mọi đạo hàm $X_1 \cdots X_mf$ theo các trường bất biến trái $X_1, \dots, X_m$.
 :::
 

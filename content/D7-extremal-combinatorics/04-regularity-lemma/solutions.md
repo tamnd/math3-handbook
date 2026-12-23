@@ -141,7 +141,7 @@ Multiply by $\frac{n-1}{2}$ and add $\left( \frac{n-1}{2} \right)^4$. For $n = 1
 
 (c) fails: the sum of the fourth powers is $2 \left( \frac{n}{2} - 1 \right)^4 + (n - 2) = \frac{n^4}{8} + o(n^4)$, and (c) asks for $\frac{n^4}{16}$.
 
-2. Let $s = \frac{n}{3}$. We look for eigenvectors that are constant on each part, with the values $x_1, x_2, x_3$. At a vertex of part 1 the matrix gives $s (x_2 + x_3)$. For $x = (1, 1, 1)$ the eigenvalue is $2s = \frac{2n}{3}$. For each $x$ with $x_1 + x_2 + x_3 = 0$ it is $-s = -\frac{n}{3}$, and these vectors have the dimension 2. The $n - 3$ other eigenvalues are 0, with vectors that have the sum 0 on each part. So $\lambda_2 = 0$ for $n > 3$. The density is right, since $2 e(T_n) = n \cdot \frac{2n}{3}$. But for one part $X = Y$ we have $e(X, Y) = 0$ and $\frac{2}{3} \lvert X \rvert \lvert Y \rvert = \frac{2 n^2}{27}$. So the graphs are not quasirandom. In (e) the absolute values count, and $\lvert \lambda_n \rvert = \frac{n}{3}$ is not $o(n)$. The sum of the fourth powers is $\frac{16 + 1 + 1}{81} n^4$, more than the $\frac{16}{81} n^4$ of (c).
+2. Let $s = \frac{n}{3}$. We look for eigenvectors that are constant on each part, with the values $x_1, x_2, x_3$. At a vertex of part 1 the matrix gives $s (x_2 + x_3)$. For $x = (1, 1, 1)$ the eigenvalue is $2s = \frac{2n}{3}$. For each nonzero $x$ with $x_1 + x_2 + x_3 = 0$ it is $-s = -\frac{n}{3}$, and these vectors have the dimension 2. The $n - 3$ other eigenvalues are 0, with vectors that have the sum 0 on each part. So $\lambda_2 = 0$ for $n > 3$. The density is right, since $2 e(T_n) = n \cdot \frac{2n}{3}$. But for one part $X = Y$ we have $e(X, Y) = 0$ and $\frac{2}{3} \lvert X \rvert \lvert Y \rvert = \frac{2 n^2}{27}$. So the graphs are not quasirandom. In (e) the absolute values count, and $\lvert \lambda_n \rvert = \frac{n}{3}$ is not $o(n)$. The sum of the fourth powers is $\frac{16 + 1 + 1}{81} n^4$, more than the $\frac{16}{81} n^4$ of (c).
 :::
 
 ::: solution exr:szrl-compute-energy
@@ -167,7 +167,7 @@ The energy grows by less than $0.002$ in each step, from the first step on. In p
 :::
 
 ::: solution exr:szrl-lean-energy
-Mathlib defines `P.energy G` as the sum of $d(A, B)^2$ over the ordered pairs of *different* parts, divided by the square of the number of parts. So the pairs $(V_i, V_i)$ are missing, and all pairs have the same weight. This fits to equitable partitions. The bound is `Finpartition.energy_le_one`.
+Mathlib defines `P.energy G` as the sum of $d(A, B)^2$ over the ordered pairs of *different* parts, divided by the square of the number of parts. So the pairs $(V_i, V_i)$ are missing, and all pairs have the same weight. This fits equitable partitions. The bound is `Finpartition.energy_le_one`.
 
 For the energy of the text we estimate each square by 1 and add the weights.
 

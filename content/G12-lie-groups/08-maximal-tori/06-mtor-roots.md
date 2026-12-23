@@ -4,7 +4,7 @@ title: Roots
 
 A maximal torus $T$ acts on the Lie algebra of $G$ by $\operatorname{Ad}$. The weights of this action are the roots. A9 finds them with algebra, and here they come from the group.
 
-::: definition def:mtor-roots (Root)
+::: definition def:mtor-roots (Root) {lean="none: the definition uses the adjoint representation of a Lie group, which Mathlib does not have"}
 Let $T$ be a maximal torus of a compact connected Lie group $G$. For $\lambda \in X^*(T)$ let $\mathfrak{g}_\lambda$ be the space of the $Z \in \mathfrak{g}_{\mathbb{C}}$ with $\operatorname{Ad}(t)Z = e^\lambda(t)Z$ for all $t \in T$. A **root of a compact Lie group** $G$ with respect to $T$ is a weight $\alpha \ne 0$ with $\mathfrak{g}_\alpha \ne 0$. The set of the roots is $\Phi$.
 :::
 
@@ -29,7 +29,7 @@ A9 studies semisimple complex Lie algebras. A compact group can have a center of
 $$ \mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s} , \qquad \mathfrak{s} = [\mathfrak{g}, \mathfrak{g}] , $$ {#eq:mtor-split}
 where $\mathfrak{z}$ is the center of $\mathfrak{g}$, and the Killing form of the ideal $\mathfrak{s}$ is negative definite.
 
-::: proposition prop:mtor-roots-a9 (Comparison with the roots of A9)
+::: proposition prop:mtor-roots-a9 (Comparison with the roots of A9) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Let $G$ be a compact connected Lie group with $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ as in @eq:mtor-split.
 
 1. $G$ is a torus exactly if $\mathfrak{s} = 0$, and exactly if $\Phi$ is empty.
@@ -57,7 +57,7 @@ which is a scalar product, and $W$ keeps it. For $\alpha \in \Phi$ let $H_\alpha
 $$ \alpha^\vee = \frac{2H_\alpha}{(H_\alpha, H_\alpha)} , \qquad s_\alpha(H) = H - \alpha(H)\alpha^\vee . $$ {#eq:mtor-coroot}
 So $\alpha(\alpha^\vee) = 2$, and $s_\alpha$ is the orthogonal reflection in the hyperplane $\alpha = 0$.
 
-::: theorem thm:mtor-su2-root (The homomorphism $SU(2) \to G$ of a root)
+::: theorem thm:mtor-su2-root (The homomorphism $SU(2) \to G$ of a root) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Let $\alpha \in \Phi$.
 
 1. There is an $E \in \mathfrak{g}_\alpha$ such that $F = -\sigma E$ satisfies $[E, F] = \alpha^\vee$. So $[\alpha^\vee, E] = 2E$ and $[\alpha^\vee, F] = -2F$.

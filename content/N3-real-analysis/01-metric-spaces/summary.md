@@ -15,11 +15,11 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $d(x, y)$ | the distance between two points of a metric space, the value of its metric; d(x, A) is the distance from a point x to a set A, the infimum of the distances d(x, a) over a in A | @sec:ms-metric-spaces |
-| $\ell^p$ | the space of the real sequences x with \sum \|x_k\|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences | @sec:ms-function-spaces |
+| $\ell^p$ | the space of the real sequences $x$ with $\sum_k \lvert x_k \rvert^p$ finite, with the $p$-norm; $\ell^\infty$ is the space of the bounded sequences | @sec:ms-function-spaces |
 | $d_H(u, v)$ | the Hamming distance of two words of the same length, the number of places where they differ | @sec:ms-hamming |
 | $d_E(s, t)$ | the edit distance of two strings, the least number of insertions, deletions and substitutions that turn one into the other | @sec:ms-hamming |
 | $v_p(x)$ | the p-adic valuation of a nonzero rational number x, the exponent of the prime p in x | @sec:ms-p-adic |
-| $\lvert x\rvert_p$ | the p-adic absolute value of a rational number x, p^{-v_p(x)} for x nonzero and 0 for x = 0 | @sec:ms-p-adic |
+| $\lvert x\rvert_p$ | the $p$-adic absolute value of a rational number $x$, equal to $p^{-v_p(x)}$ for $x \ne 0$ and to 0 for $x = 0$ | @sec:ms-p-adic |
 | $B(x, r)$ | the open ball of radius r around a point x of a metric space; B(X) is the space of the bounded real functions on a set X, with the uniform distance | @sec:ms-balls |
 | $\overline{B}(x, r)$ | the closed ball of radius r around a point x of a metric space | @sec:ms-balls |
 | $\operatorname{diam} A$ | the diameter of a set A of a metric space, the supremum of the distances between two of its points | @sec:ms-balls |

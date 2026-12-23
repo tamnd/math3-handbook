@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cơ bản và tâm"
 source: content/G12-lie-groups/10-compact-classification/03-ccls-pi1-center.md
-source_hash: "467dcba4"
+source_hash: "52376010"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vì sao vòng của một đối nghiệm co lại được. Bên trái: đườ
 
 ## Dàn đối nghiệm của một nhóm đơn liên
 
-::: lemma lem:ccls-simply-connected-lattice (Các đối đặc trưng của một nhóm đơn liên)
+::: lemma lem:ccls-simply-connected-lattice (Các đối đặc trưng của một nhóm đơn liên) {lean="none: phát biểu dùng các đối nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $\widetilde S$ là một nhóm Lie compact đơn liên với một xuyến tối đại $T$, và cho $\{\alpha_1, \dots, \alpha_\ell\}$ là một cơ sở nghiệm của $\Phi$. Khi đó $X_*(T) = \mathbb{Z}\Phi^\vee$, và $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ là một cơ sở của dàn này.
 :::
 
@@ -26,7 +26,7 @@ Cho $\mathfrak{s}$ là đại số Lie của $\widetilde S$. Nhóm này là nử
 
 ## Nhóm cơ bản
 
-::: theorem thm:ccls-fundamental-group (Nhóm cơ bản từ các đối nghiệm)
+::: theorem thm:ccls-fundamental-group (Nhóm cơ bản từ các đối nghiệm) {lean="none: phát biểu dùng các đối nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thông $G$. Ánh xạ $H \mapsto [\ell_H]$ là một đồng cấu toàn ánh từ $X_*(T)$ lên $\pi_1(G, e)$, và hạt nhân của nó là $\mathbb{Z}\Phi^\vee$. Vậy
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee . $$ {#eq:ccls-pi1}
 :::
@@ -41,7 +41,7 @@ Cho $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$, và cho $p \colon \wideti
 *Tính toàn ánh.* Mỗi phần tử của $\ker q$ nằm trong tâm của $\widehat G$. Tâm của $\widehat G$ là $\mathfrak{z} \times Z(\widetilde S)$, và $Z(\widetilde S) \subseteq T_S$ theo @cor:mtor-center. Vậy mỗi phần tử của $\ker q$ là $\widehat{\exp}(2\pi iH)$ với một $H \in i\mathfrak{t}$. Vì $q$ đưa nó đến $e$, ta có $\exp(2\pi iH) = e$ trong $G$, nên $H \in X_*(T)$.
 :::
 
-::: corollary cor:ccls-simply-connected (Các nhóm đơn liên)
+::: corollary cor:ccls-simply-connected (Các nhóm đơn liên) {lean="none: phát biểu dùng các đối nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Một nhóm Lie compact liên thông $G$ là đơn liên khi và chỉ khi $X_*(T) = \mathbb{Z}\Phi^\vee$, và cũng khi và chỉ khi $G$ nửa đơn và $X^*(T) = P$.
 :::
 
@@ -65,7 +65,7 @@ Ta dùng các tọa độ của @ex:mtor-classical-tori, nên $X_*(T) = \mathbb{
 
 Đặt $P^\vee = \{H \in i\mathfrak{t} : \alpha(H) \in \mathbb{Z} \text{ với mọi } \alpha \in \Phi\}$. Nếu $G$ nửa đơn thì đây là dàn đối ngẫu của $\mathbb{Z}\Phi$.
 
-::: theorem thm:ccls-center (Tâm từ các nghiệm)
+::: theorem thm:ccls-center (Tâm từ các nghiệm) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thông $G$.
 
 1. Ta có $Z(G) \cong \operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$, và $H \mapsto \exp(2\pi iH)$ cho một đẳng cấu $P^\vee/X_*(T) \cong Z(G)$.
@@ -83,7 +83,7 @@ Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thôn
 
 Dàn lớn nhất $L = P$ cho $\widetilde S$, và dàn nhỏ nhất $L = \mathbb{Z}\Phi$ cho $\widetilde S/Z(\widetilde S)$, một nhóm có tâm tầm thường. Các dàn khác nhau có thể cho các nhóm đẳng cấu, như @prop:ccls-four-groups cho thấy.
 
-::: proposition prop:ccls-centers (Tâm của các nhóm đơn liên)
+::: proposition prop:ccls-centers (Tâm của các nhóm đơn liên) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\Phi$ bất khả quy. Nhóm $P/\mathbb{Z}\Phi$ là nhóm cyclic cấp $n + 1$ với kiểu $A_n$, và có cấp $2$ với $B_n$ và $C_n$. Với $D_n$, nó là $\mathbb{Z}/4$ nếu $n$ lẻ, và là $\mathbb{Z}/2 \times \mathbb{Z}/2$ nếu $n$ chẵn. Nó có cấp $3$ với $E_6$ và cấp $2$ với $E_7$, và nó tầm thường với $E_8$, $F_4$ và $G_2$.
 :::
 
