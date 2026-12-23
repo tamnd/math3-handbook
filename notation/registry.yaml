@@ -308,6 +308,9 @@ symbols:
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
     volume: A1
+    local:
+      - scope: D7/06-set-systems
+        meaning: the down-shift D_x(F) of a family F of sets, which removes x from each member where the result is new
   - latex: 'E_{.}(.)'
     meaning: the elementary matrix of the row operation R_i -> R_i + c R_j
     concept: elementary-matrix
@@ -435,6 +438,8 @@ symbols:
         meaning: the neighborhood of a vertex v, the set of its neighbors
       - scope: G12/10-compact-classification
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
+      - scope: D7/06-set-systems
+        meaning: a set A of vertices of the cube together with all neighbors of its members, as N(A)
       - scope: P8/06-random-matrices
         meaning: 'the covering number of T for the distance d, with open balls and centres in T, as N(T, d, \varepsilon)'
       - scope: N12/09-min-max
@@ -1864,6 +1869,8 @@ symbols:
     local:
       - scope: N1/15-power-series
         meaning: the binomial coefficient of a real number alpha and an integer n >= 0
+      - scope: D7/06-set-systems
+        meaning: the binomial coefficient, also for a real number on top; with a set A on top, the family of all k-sets in A
   - latex: '\mathbb{Z}'
     meaning: the set of the integers
     concept: integer
@@ -2677,6 +2684,8 @@ symbols:
         meaning: a sheaf on a topological space or a scheme
       - scope: G12/12-lattices
         meaning: 'the modular domain |tau| >= 1, |Re tau| <= 1/2 in the upper half-plane'
+      - scope: D7/06-set-systems
+        meaning: a family of finite sets, often of subsets of [n]
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -3142,6 +3151,9 @@ symbols:
         meaning: sin(2 pi t|xi|)/(2 pi|xi|), the transform of the wave kernel, as S_t(xi)
       - scope: C6/04-filters
         meaning: 'the power spectral density of a wide-sense stationary sequence x at the frequency omega'
+      - scope: D7/06-set-systems
+        meaning: the shift S_ij(F) of a family F of sets, which replaces j by i where the result is new
+        concept: compression-set-family
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -5515,6 +5527,8 @@ symbols:
         meaning: 'the number of edges of a graph G, as e(G), and of edges inside a vertex set, as e(V_i)'
       - scope: G9/04-oriented-intersection
         meaning: the Euler number of an oriented vector bundle E, the self-intersection of its zero section, as e(E)
+      - scope: D7/06-set-systems
+        meaning: the number of edges of the cube with both ends in a set A of vertices, as e(A)
       - scope: D7/04-regularity-lemma
         meaning: 'the number of pairs (a, b) with a in A and b in B that are edges, as e(A, B), and the number of edges of a graph H, as e(H)'
   # F2 Logic, Chapter 3
@@ -10815,6 +10829,8 @@ symbols:
     local:
       - scope: G5/07-exact-sequences-excision
         meaning: also the connecting homomorphism H_n(C) -> H_{n-1}(A) of a short exact sequence of chain complexes
+      - scope: D7/06-set-systems
+        meaning: the smallest size of the shadow of m sets of size k, as partial_k(m)
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -10959,6 +10975,9 @@ symbols:
     local:
       - scope: N20
         meaning: 'the boundary of a current T, the current \omega -> T(d\omega), as \partial T'
+      - scope: D7/06-set-systems
+        meaning: the shadow of a family F of k-sets, the sets that arise from a member by removing one element
+        concept: shadow-set-family
       - scope: G17/04-hyperbolic-groups
         meaning: 'the Gromov boundary of a hyperbolic space X or a hyperbolic group, as \partial X; for a quasi-isometry f, its map of the boundaries'
   - latex: '\bar{\partial} .'
