@@ -12116,7 +12116,6 @@
   home: N13/09-weights/08-hwt-sharp
   prerequisites: [dyadic-cube]
   mathlib: none
-  mathlib: none
 - id: oscillatory-integral
   term:
     en: oscillatory integral
@@ -12226,6 +12225,76 @@
     vi: [các trung bình Bochner-Riesz]
   home: N13/11-restriction/07-hrs-bochner-riesz
   prerequisites: [fourier-multiplier]
+  mathlib: none
+- id: kakeya-needle-problem
+  term:
+    en: Kakeya needle problem
+    vi: bài toán cây kim Kakeya
+  forms:
+    en: [needle problem of Kakeya]
+    vi: [bài toán cây kim]
+  home: N13/12-kakeya/01-hkk-opening
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: besicovitch-set
+  term:
+    en: Besicovitch set
+    vi: tập Besicovitch
+  forms:
+    en: [Besicovitch sets]
+    vi: [các tập Besicovitch]
+  home: N13/12-kakeya/01-hkk-opening
+  prerequisites: [null-set-of-measure]
+  mathlib: none
+- id: perron-tree
+  term:
+    en: Perron tree
+    vi: cây Perron
+  forms:
+    en: [Perron trees]
+    vi: [các cây Perron]
+  home: N13/12-kakeya/02-hkk-perron
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: nikodym-set
+  term:
+    en: Nikodym set
+    vi: tập Nikodym
+  forms:
+    en: [Nikodym sets]
+    vi: [các tập Nikodym]
+  home: N13/12-kakeya/04-hkk-rectangles
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: kakeya-maximal-function
+  term:
+    en: Kakeya maximal function
+    vi: hàm cực đại Kakeya
+  forms:
+    en: [Kakeya maximal functions]
+    vi: [các hàm cực đại Kakeya]
+  home: N13/12-kakeya/05-hkk-maximal
+  prerequisites: [hardy-littlewood-maximal-function, surface-measure]
+  mathlib: none
+- id: ball-multiplier-theorem
+  term:
+    en: ball multiplier theorem
+    vi: định lý nhân tử hình cầu
+  forms:
+    en: [Fefferman's ball multiplier theorem]
+    vi: [định lý Fefferman về nhân tử hình cầu]
+  home: N13/12-kakeya/07-hkk-ball
+  prerequisites: [lp-multiplier, perron-tree]
+  mathlib: none
+- id: kakeya-set-conjecture
+  term:
+    en: Kakeya set conjecture
+    vi: giả thuyết tập Kakeya
+  forms:
+    en: [Kakeya conjecture]
+    vi: [giả thuyết Kakeya]
+  home: N13/12-kakeya/08-hkk-higher
+  prerequisites: [besicovitch-set, hausdorff-dimension]
   mathlib: none
 - id: strongly-continuous-unitary-group
   term:
