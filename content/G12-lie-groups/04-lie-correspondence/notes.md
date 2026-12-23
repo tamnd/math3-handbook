@@ -6,7 +6,7 @@ title: Notes
 
 Lie worked with infinitesimal transformations and with groups near the neutral element [@lie1888]. Schreier studied abstract continuous groups and constructed the universal covering group [@schreier1925]. In the same year Weyl passed between a compact group and a complex one for the representations of the semisimple groups [@weyl1925]. Cartan's survey of 1930 treats Lie groups as global objects [@cartan1930]. Chevalley's book of 1946 has the correspondence for manifolds [@chevalley1946].
 
-In 1936 Birkhoff showed that the quotient of the Heisenberg group by an infinite cyclic central subgroup is not isomorphic to a linear group [@birkhoff1936]. @exr:lcor-heisenberg-not-matrix is the case of continuous isomorphisms, with a different proof. The theorem of Ado is from the same years. We did not see his papers, and [@jacobson1962] has a proof.
+In 1936 Birkhoff showed that the quotient of the Heisenberg group by an infinite cyclic central subgroup is not isomorphic to a linear group [@birkhoff1936]. @exr:lcor-heisenberg-not-matrix proves this. @exr:lcor-solvable-subgroups is a part of Proposition 4.3 of an expository paper of Witte, which names a book of Hochschild for it [@witte2001]. The theorem of Ado is from the same years. We did not see his papers, and [@jacobson1962] has a proof.
 
 ## The physics
 

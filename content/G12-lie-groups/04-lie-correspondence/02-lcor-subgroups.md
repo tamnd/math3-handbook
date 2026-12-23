@@ -13,7 +13,7 @@ where $v^L$ is the left-invariant field with the value $v$ at $e$. This is a smo
 An integral manifold can come back near a point again and again, as the dense line does (@fig:lcor-leaf). So a map that is smooth into $G$ and has its values in $H$ could jump, for the topology of $H$. The next lemma says that this does not happen.
 
 ::: figure fig:lcor-leaf {fig=g12-lcor-leaf width=1.0}
-(a) A chart in which the integral manifolds are horizontal. The set $S \cap U$ consists of countably many pieces at different heights. A continuous curve with values in $S$ stays in one piece, because its height takes only countably many values. (b) The figure eight is an immersed line, but not an integral manifold of a distribution: the two branches at the crossing have different tangents. The dashed path is smooth in the plane. In the line it comes from one end, jumps to the middle, and leaves at the other end.
+(a) A chart in which the integral manifolds are horizontal. The set $S \cap U$ consists of countably many pieces at different heights. A continuous curve with values in $S$ stays in one piece, because its height takes only countably many values. (b) The figure eight is an immersed line, but not an integral manifold of a distribution: the two branches at the crossing have different tangents. The dashed path is smooth in the plane. In the line it runs out at the right end, is at $0$ for one moment, and comes back from the left end.
 :::
 
 ::: lemma lem:lcor-leaf (Maps into an integral manifold)

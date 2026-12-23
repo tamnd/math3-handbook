@@ -11,7 +11,7 @@ By the polar decomposition (@thm:gsub-polar) each $g \in SL(2, \mathbb{R})$ is $
 :::
 
 ::: theorem thm:lcor-not-matrix (The universal covering group of $SL(2, \mathbb{R})$ is not a matrix group)
-Let $p \colon \widetilde G \to SL(2, \mathbb{R})$ be the universal covering, and let $F \colon \widetilde G \to GL(n, \mathbb{C})$ be a continuous homomorphism, for any $n \ge 1$. Then $F$ is trivial on $\ker p \cong \mathbb{Z}$. So $\widetilde G$ is not isomorphic to a subgroup of $GL(n, \mathbb{C})$ for any $n$.
+Let $p \colon \widetilde G \to SL(2, \mathbb{R})$ be the universal covering, and let $F \colon \widetilde G \to GL(n, \mathbb{C})$ be a continuous homomorphism, for any $n \ge 1$. Then $F$ is trivial on $\ker p \cong \mathbb{Z}$. So $F$ is not one to one, and $\widetilde G$ is not isomorphic, as a Lie group, to a Lie subgroup of $GL(n, \mathbb{C})$ for any $n$.
 :::
 
 The idea is that $F$ has a second description. Its differential extends to $\mathfrak{sl}(2, \mathbb{C})$, and there the group is simply connected and a group of matrices.

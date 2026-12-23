@@ -69,7 +69,7 @@ Let $G$ be a simply connected Lie group and $\mathfrak{n}$ an ideal of $\mathfra
 Let $\Gamma$ be a nontrivial discrete subgroup of the center of $\mathrm{Heis}$. Show that $\mathrm{Heis}/\Gamma$ is not isomorphic to a subgroup of $GL(n, \mathbb{C})$ for any $n$, although $\mathrm{Heis}$ is a group of matrices.
 :::
 
-::: exercise exr:lcor-solvable-subgroups {level=4 source=malcev1945}
+::: exercise exr:lcor-solvable-subgroups {level=4 source=witte2001}
 Let $G$ be a simply connected Lie group whose algebra is solvable. Show that each connected Lie subgroup of $G$ is closed and simply connected.
 :::
 
