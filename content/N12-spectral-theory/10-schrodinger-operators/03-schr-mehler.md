@@ -32,7 +32,7 @@ because $c - w = \sigma$ and $w \sigma = \frac12 (1 - w^2)$. So $T g_s = e^{-t} 
 The $g_s$ span a dense subspace: if $\langle f, g_s \rangle = 0$ for all $s$, the entire function $\sum_n s^n \langle f, \varphi_n \rangle / \sqrt{n!}$ vanishes, so $f = 0$. Hence $T = e^{-t \bar H}$.
 :::
 
-This is **Mehler's formula** [@mehler1866]. Completing the square, the exponent is $-\frac{(x - y)^2}{2 \sinh 2t} - \frac{x^2 + y^2}{2} \tanh t$, since $(\cosh 2t - 1)/\sinh 2t = \tanh t$, so $K_t > 0$.
+This is **Mehler's formula** [@mehler1866]. Completing the square, the exponent is $-\frac{(x - y)^2}{2 \sinh 2t} - \frac{x^2 + y^2}{2} \tanh t$, since $(\cosh 2t - 1)/\sinh 2t = \tanh t$, and $K_t > 0$.
 
 ::: example ex:schr-heat-times (Small and large times)
 *Small $t$.* By the form above, $K_t(x, y)$ is $(2\pi \sinh 2t)^{-1/2} e^{-(x - y)^2/(2 \sinh 2t)}$ times $e^{-(x^2 + y^2) (\tanh t)/2}$. As $t \to 0$, $\sinh 2t = 2t (1 + O(t^2))$, so the first factor is the free heat kernel $(4\pi t)^{-1/2} e^{-(x - y)^2/(4t)}$ of $-\frac{d^2}{dx^2}$ up to a factor that tends to $1$ uniformly for $|x - y| \le 1$. The second factor tends to $1$ uniformly on bounded sets. For short times the particle does not feel the potential.
