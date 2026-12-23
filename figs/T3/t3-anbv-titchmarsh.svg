@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.03pt" height="174.13pt" viewBox="0 0 317.03 174.13">
 <!-- figure t3-anbv-titchmarsh from figs/T3/t3-anbv-titchmarsh.py, function ratio; fig:anbv-titchmarsh -->
-<metadata id="m3-figure">{"name": "t3-anbv-titchmarsh", "source": "figs/T3/t3-anbv-titchmarsh.py", "function": "ratio", "labels": ["fig:anbv-titchmarsh"], "sha256": "de839c9a25835ba2f5be3babe0c3ef6f9848c27367b48252bf000f8533fa8de9", "alt": "A solid curve for x from 100 to a million on a logarithmic axis. It jumps up and down between 1.60 and 1.93 at the left, becomes smooth and rises slowly to 1.927 at the right. The dashed horizontal line at 1.9436 lies a little above it."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anbv-titchmarsh", "source": "figs/T3/t3-anbv-titchmarsh.py", "function": "ratio", "labels": ["fig:anbv-titchmarsh"], "sha256": "be952c52183e20e5eeee480fc4acdb72251e976f369408ecf3fcca72d41ed402", "alt": "A solid curve for x from 100 to a million on a logarithmic axis. It jumps up and down between 1.60 and 1.93 at the left, becomes smooth and rises slowly to 1.927 at the right. The dashed horizontal line at 1.9436 lies a little above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
