@@ -1,14 +1,14 @@
 ---
 title: "Những số mũ nào có thể xảy ra?"
 source: content/T5-local-fields/08-different-discriminant/05-ldif-exponent.md
-source_hash: "d54dcb26"
+source_hash: "e4a81bf0"
 translator: agent
 reviewed_by: ""
 ---
 
 Từ đây ta giả sử $\ell/k$ tách được. Khi đã cho $e$, số mũ $d(L/K)$ không thể tùy ý. Ta bắt đầu với trường hợp phân nhánh hoàn toàn, khi có thể đọc được mọi thứ từ các hệ số của một đa thức.
 
-::: proposition prop:ldif-eisenstein (Số mũ từ một đa thức Eisenstein)
+::: proposition prop:ldif-eisenstein (Số mũ từ một đa thức Eisenstein) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L/K$ là một mở rộng tách được, phân nhánh hoàn toàn, có bậc $n$, và gọi $g(x) = \sum_{i = 0}^n a_ix^i$ là đa thức tối tiểu của một phần tử đơn trị hóa $\Pi$, với $a_n = 1$. Khi đó
 $$ d(L/K) = \min_{1 \leq i \leq n} v_L(ia_i\Pi^{i - 1}) = \min_{1 \leq i \leq n} \bigl( n\,v_K(ia_i) + i - 1 \bigr) . $$ {#eq:ldif-eisenstein}
 :::

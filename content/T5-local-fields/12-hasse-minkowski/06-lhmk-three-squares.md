@@ -14,7 +14,7 @@ Let $n \geq 1$ be a whole number. Then $n = x^2 + y^2 + z^2$ has a solution with
 
 This is the [[three-square-theorem]]. T1 stated it (@prop:sqs-three-squares) and proved that the condition is necessary (@prop:sqs-three-squares-obstruction). Now we can prove the hard direction. The theorem of Hasse and Minkowski gives rational numbers $x, y, z$. The next lemma makes them whole.
 
-::: lemma lem:lhmk-davenport-cassels (Davenport and Cassels)
+::: lemma lem:lhmk-davenport-cassels (Davenport and Cassels) {lean="none: the proof is long and is left to a later pass"}
 Let $Q$ be a positive definite quadratic form in $k$ variables over $\mathbb{Q}$ with $Q(x) \in \mathbb{Z}$ for all $x \in \mathbb{Z}^k$. Suppose that for each $x \in \mathbb{Q}^k$ there is a $y \in \mathbb{Z}^k$ with
 $$ Q(x - y) < 1 . $$ {#eq:lhmk-near}
 If $Q$ represents a whole number $n \geq 1$ over $\mathbb{Q}$, then it represents $n$ over $\mathbb{Z}$.
@@ -62,7 +62,7 @@ The condition is necessary by @prop:sqs-three-squares-obstruction. We show that 
 Now we use @lem:lhmk-davenport-cassels. The form $Q$ is positive definite and has whole values on $\mathbb{Z}^3$. For $x \in \mathbb{Q}^3$ choose $y \in \mathbb{Z}^3$ with $\lvert x_i - y_i \rvert \leq \frac12$ for each $i$. Then $Q(x - y) \leq \frac34 < 1$. So $Q$ represents $n$ over $\mathbb{Z}$.
 :::
 
-::: corollary cor:lhmk-triangular (Three triangular numbers)
+::: corollary cor:lhmk-triangular (Three triangular numbers) {lean="none: the proof needs the theorem of three squares, which this library has not stated yet"}
 Each whole number $n \geq 0$ is a sum of three triangular numbers $\frac{m(m + 1)}2$ with $m \geq 0$.
 :::
 

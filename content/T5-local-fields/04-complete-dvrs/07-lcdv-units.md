@@ -8,7 +8,7 @@ where $\pi^{\mathbb{Z}}$ is the group of the powers of $\pi$ and $\mu_{q - 1}$ i
 
 ## Powers with a p-adic exponent
 
-::: lemma lem:lcdv-zp-powers (Principal units as a $\mathbb{Z}_p$-module)
+::: lemma lem:lcdv-zp-powers (Principal units as a $\mathbb{Z}_p$-module) {lean="none: Mathlib has no powers of units near 1 with p-adic exponents"}
 Let $k$ have characteristic $p > 0$, let $u \in U_K^{(1)}$ and $a \in \mathbb{Z}_p$. If the integers $a_j$ converge to $a$ in $\mathbb{Z}_p$, then $u^{a_j}$ converges to an element $u^a \in U_K^{(1)}$ that depends only on $u$ and $a$. With this operation $U_K^{(1)}$ is a $\mathbb{Z}_p$-module, written multiplicatively, and each $U_K^{(n)}$ is a submodule. If $K$ has characteristic $0$, then $\log(u^a) = a\log u$.
 :::
 
@@ -22,7 +22,7 @@ For $p$ odd and $u = 1 + p$ in $\mathbb{Q}_p$ the map $a \mapsto (1 + p)^a$ is a
 
 ## Characteristic 0
 
-::: theorem thm:lcdv-units-zero (Units in characteristic 0)
+::: theorem thm:lcdv-units-zero (Units in characteristic 0) {lean="none: the proof needs the p-adic logarithm, which Mathlib does not have"}
 Let $K$ be a local field of characteristic $0$, of degree $d$ over $\mathbb{Q}_p$. The roots of unity in $K$ whose order is a power of $p$ form a finite cyclic group $\mu_{p^r}$, and
 $$ U_K^{(1)} \cong \mu_{p^r} \times \mathbb{Z}_p^d , \qquad K^\times \cong \mathbb{Z} \times \mathbb{Z}/(q - 1) \times \mathbb{Z}/p^r \times \mathbb{Z}_p^d . $$ {#eq:lcdv-units-zero}
 The first is an isomorphism of $\mathbb{Z}_p$-modules, and both are isomorphisms of topological groups.
@@ -36,7 +36,7 @@ The group $U_K^{(1)}/U_K^{(n)}$ is finite. So $U_K^{(1)}$ is a finitely generate
 The elements of $T$ are the $u \in U_K^{(1)}$ with $u^{p^N} = 1$ for some $N$. By part 3 of @thm:lcdv-log-exp these are the roots of unity of $p$-power order in $K$. A finite subgroup of $K^\times$ is cyclic (@prop:fab-field-cyclic). A $\mathbb{Z}_p$-linear map $\mathbb{Z}_p^d \times T \to U_K^{(1)}$ is continuous, and a continuous bijection from a compact space to a Hausdorff space has a continuous inverse. With @eq:lcdv-three-parts the claim on $K^\times$ follows.
 :::
 
-::: corollary cor:lcdv-units-qp (Units of $\mathbb{Q}_p$)
+::: corollary cor:lcdv-units-qp (Units of $\mathbb{Q}_p$) {lean="none: the proof needs the p-adic logarithm, which Mathlib does not have"}
 For odd $p$ we have $\mathbb{Q}_p^\times \cong \mathbb{Z} \times \mathbb{Z}/(p - 1) \times \mathbb{Z}_p$, and each unit is $\zeta(1 + p)^a$ with exactly one $\zeta \in \mu_{p - 1}$ and exactly one $a \in \mathbb{Z}_p$. For $p = 2$ we have $\mathbb{Q}_2^\times \cong \mathbb{Z} \times \mathbb{Z}/2 \times \mathbb{Z}_2$, and each unit is $\pm 5^a$ with exactly one sign and exactly one $a \in \mathbb{Z}_2$.
 :::
 
@@ -56,7 +56,7 @@ Write $7 = [2] \cdot 6^a$, as in @fig:lcdv-units. Modulo $25$ we have $[2] \equi
 
 ## Characteristic p
 
-::: theorem thm:lcdv-units-p (Units in characteristic $p$)
+::: theorem thm:lcdv-units-p (Units in characteristic $p$) {lean="none: the proof is long and is left to a later pass"}
 Let $K = \mathbb{F}_q((t))$ with $q = p^f$, and let $w_1, \dots, w_f$ be a basis of $\mathbb{F}_q$ over $\mathbb{F}_p$. Let $I$ be the set of pairs $(n, i)$ with $n \geq 1$ prime to $p$ and $1 \leq i \leq f$. The map
 $$ \prod_{(n, i) \in I} \mathbb{Z}_p \to U_K^{(1)} , \qquad (a_{n, i}) \mapsto \prod_{(n, i) \in I} (1 + w_it^n)^{a_{n, i}} , $$ {#eq:lcdv-units-p}
 is an isomorphism of topological groups and of $\mathbb{Z}_p$-modules. So $U_K^{(1)}$ is a product of countably many copies of $\mathbb{Z}_p$.

@@ -13,7 +13,7 @@ The word is German for "shift". We have
 $$ w_0(Vx) = 0 , \qquad w_n(Vx) = \sum_{i = 1}^{n} p^ix_{i - 1}^{p^{n - i}} = p\,w_{n - 1}(x) \quad (n \geq 1) . $$ {#eq:lwit-ghost-v}
 For the shift to the left we need polynomials $f_n$ with $w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1})$.
 
-::: lemma lem:lwit-frobenius (The polynomials of Frobenius)
+::: lemma lem:lwit-frobenius (The polynomials of Frobenius) {lean="none: Mathlib has the Frobenius polynomials, but not their uniqueness and their first terms"}
 There is exactly one sequence of polynomials $f_n \in \mathbb{Z}[X_0, \dots, X_{n + 1}]$, $n \geq 0$, with
 $$ w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1}) \qquad \text{for all } n \geq 0 . $$ {#eq:lwit-frobenius-polynomials}
 We have $f_0 = X_0^p + pX_1$, and $f_n \equiv X_n^p \pmod p$ for all $n$.

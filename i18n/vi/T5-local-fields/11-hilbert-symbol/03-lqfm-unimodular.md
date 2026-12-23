@@ -1,14 +1,14 @@
 ---
 title: "Trường hữu hạn và dạng khả nghịch"
 source: content/T5-local-fields/11-hilbert-symbol/03-lqfm-unimodular.md
-source_hash: "5d3b06f3"
+source_hash: "766f3e3e"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta bắt đầu với các trường dễ nhất sau $\mathbb{R}$ và $\mathbb{C}$. Cho $k$ là một trường hữu hạn có $q$ phần tử, và cho $q$ lẻ. Các bình phương lập thành một nhóm con chỉ số $2$ trong $k^\times$. Vậy $k^\times/k^{\times 2}$ có hai lớp.
 
-::: proposition prop:lqfm-finite (Dạng toàn phương trên một trường hữu hạn)
+::: proposition prop:lqfm-finite (Dạng toàn phương trên một trường hữu hạn) {lean="none: Mathlib không có sự phân loại các dạng toàn phương trên một trường hữu hạn"}
 Cho $k$ là một trường hữu hạn có số phần tử $q$ lẻ.
 
 1. Mọi dạng không suy biến có hạng ít nhất $2$ đều là dạng phổ dụng.
@@ -32,7 +32,7 @@ Cho $K$ là một trường địa phương mà trường thặng dư $k$ có s�
 $$ Q(x) = \sum_{i, j} s_{ij}x_ix_j , \qquad s_{ij} = s_{ji} \in \mathcal{O}_K , \qquad \det(s_{ij}) \in U_K . $$ {#eq:lqfm-unit-form}
 Các sách gọi một dạng như vậy là *unimodular*. Ta nói rằng hai dạng khả nghịch $Q$ và $Q'$ tương đương *trên* $\mathcal{O}_K$ nếu $Q'(x) = Q(Px)$ với một ma trận $P$ có các phần tử thuộc $\mathcal{O}_K$ và có định thức khả nghịch. Khi đó $\det(s_{ij}') = \det(P)^2\det(s_{ij})$. Vậy lớp của định thức trong $U_K/U_K^2$ là một bất biến. Ta vẫn ký hiệu nó là $d(Q)$. Nếu lấy các hệ số modulo $\pi$ thì ta được một dạng không suy biến $\bar Q$ trên $k$.
 
-::: proposition prop:lqfm-unimodular (Các dạng khả nghịch)
+::: proposition prop:lqfm-unimodular (Các dạng khả nghịch) {lean="none: chứng minh cần bổ đề Hensel cho các dạng trên vành các số nguyên, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương mà trường thặng dư có số phần tử lẻ, và cho $Q$ là một dạng khả nghịch hạng $n \geq 1$.
 
 1. Trên $\mathcal{O}_K$, dạng $Q$ tương đương với $\langle 1, \dots, 1, d \rangle$, trong đó $d$ là một phần tử khả nghịch thuộc lớp $d(Q)$. Hai dạng khả nghịch tương đương trên $\mathcal{O}_K$ khi và chỉ khi chúng có cùng hạng và cùng biệt thức. Với mỗi hạng có hai lớp.
@@ -57,7 +57,7 @@ Phần 4 là rõ ràng với $n = 1$, khi không có nghiệm nào, và với $n
 
 Một dạng chéo trên $K$ có các hệ số $\pi^mu$ với $u$ khả nghịch, và ta có thể bỏ các bình phương trong $\pi^m$. Vậy mỗi dạng trên $K$ được tạo thành từ hai dạng khả nghịch.
 
-::: corollary cor:lqfm-two-parts (Hai dạng khả nghịch quyết định)
+::: corollary cor:lqfm-two-parts (Hai dạng khả nghịch quyết định) {lean="none: chứng minh cần các dạng đơn vị, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương mà trường thặng dư có số phần tử lẻ. Mọi dạng không suy biến trên $K$ đều tương đương với $Q_0 \perp \pi Q_1$, trong đó $Q_0$ và $Q_1$ là các dạng khả nghịch và là dạng chéo. Nó đẳng hướng khi và chỉ khi $\bar Q_0$ hoặc $\bar Q_1$ đẳng hướng trên $k$. Vậy mọi dạng có hạng ít nhất $5$ đều đẳng hướng.
 :::
 

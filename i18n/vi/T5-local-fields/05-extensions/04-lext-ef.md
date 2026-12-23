@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số phân nhánh và bậc thặng dư"
 source: content/T5-local-fields/05-extensions/04-lext-ef.md
-source_hash: "f4295cc5"
+source_hash: "8ee2125a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $L$ là một mở rộng của một trường $K$ có giá trị tuyệt �
 
 Với $K$ đầy đủ và $L/K$ hữu hạn, giá trị tuyệt đối của $L$ là duy nhất, nên $e$ và $f$ chỉ phụ thuộc vào các trường. Nếu cả hai định giá đều rời rạc, với các phần tử đơn trị hóa $\pi$ và $\Pi$, thì $\pi\mathcal{O}_L = \Pi^e\mathcal{O}_L$ và $v_L(x) = e\,v_K(x)$ với $x \in K$. Vậy $e$ là chỉ số phân nhánh của iđêan nguyên tố $\mathfrak{m}_L$ trên $\mathfrak{m}_K$ như trong T2. Ta đã biết rằng $ef \leq n$ đối với một mở rộng hữu hạn bậc $n$ (@lem:lcmp-ef-bound).
 
-::: theorem thm:lext-ef (Bậc bằng $ef$)
+::: theorem thm:lext-ef (Bậc bằng $ef$) {lean="none: chứng minh cần khai triển theo phần tử đơn trị hóa, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc, và cho $L$ là một mở rộng của $K$ có bậc hữu hạn $n$, với $e = e(L/K)$ và $f = f(L/K)$.
 
 1. Định giá của $L$ là rời rạc, và $n = ef$.
@@ -28,7 +28,7 @@ Với phần 3, ta viết @eq:lext-extension bằng các định giá: $\frac1n 
 
 Trong A7, bao đóng nguyên của một vành định giá rời rạc trong một mở rộng hữu hạn là một môđun hữu hạn sinh nếu mở rộng đó tách được (@thm:intx-finite-closure). Ở đây ta không cần giả thiết này, vì $K$ đầy đủ.
 
-::: corollary cor:lext-normalized (Các giá trị tuyệt đối chuẩn hóa)
+::: corollary cor:lext-normalized (Các giá trị tuyệt đối chuẩn hóa) {lean="none: chứng minh cần công thức n bằng ef cho các trường đầy đủ, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương và $L$ là một mở rộng hữu hạn của $K$. Khi đó $L$ là một trường địa phương, và các giá trị tuyệt đối chuẩn hóa thỏa mãn
 $$ \lvert y \rvert_L = \lvert N_{L/K}(y) \rvert_K \quad \text{với mọi } y \in L . $$ {#eq:lext-normalized}
 Với $x \in K$, điều này cho $\lvert x \rvert_L = \lvert x \rvert_K^n$.
@@ -40,7 +40,7 @@ Trường $L$ đầy đủ với một định giá rời rạc, và $\ell$ có 
 
 Như vậy, một mở rộng hữu hạn $L$ của một trường địa phương $K$ có hai giá trị tuyệt đối tự nhiên. Một giá trị tuyệt đối giữ nguyên các giá trị trên $K$, còn giá trị tuyệt đối kia là hệ số mà phép nhân làm thay đổi độ đo Haar (@prop:lcmp-haar). Chúng chỉ khác nhau ở số mũ $n$.
 
-::: proposition prop:lext-tower (Tháp mở rộng)
+::: proposition prop:lext-tower (Tháp mở rộng) {lean="none: Mathlib có quy tắc tháp cho iđêan của miền Dedekind, nhưng không có cho mở rộng của trường có giá trị tuyệt đối"}
 Cho $K \subseteq L \subseteq M$ là các trường có giá trị tuyệt đối phi Archimedes, mỗi trường mang hạn chế của giá trị tuyệt đối của $M$. Nếu $e$ và $f$ hữu hạn đối với $M/K$ thì $e(M/K) = e(M/L)e(L/K)$ và $f(M/K) = f(M/L)f(L/K)$.
 :::
 

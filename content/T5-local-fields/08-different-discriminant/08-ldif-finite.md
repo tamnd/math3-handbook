@@ -4,7 +4,7 @@ title: How many fields?
 
 For a prime $p$ and a degree $n$ there are finitely many extensions of $\mathbb{Q}_p$ of degree $n$ (@thm:lunr-finitely-many). For $\mathbb{Q}$ this is false: there are infinitely many quadratic fields. But if we fix the primes that may be ramified, the local bound for the different gives a bound for the discriminant.
 
-::: theorem thm:ldif-finite (Fields with given ramified primes)
+::: theorem thm:ldif-finite (Fields with given ramified primes) {lean="none: Mathlib has the finiteness of number fields with bounded discriminant, but not the bound from the ramified primes"}
 Let $S$ be a finite set of primes and $n \geq 1$. For each number field $E$ of degree $n$ that is unramified outside $S$
 $$ \lvert d_E \rvert \leq \prod_{p \in S} p^{\,n(1 + \lfloor \log_p n \rfloor) - 1} . $$ {#eq:ldif-finite}
 So there are only finitely many number fields $E \subset \mathbb{C}$ of degree $n$ that are unramified outside $S$.

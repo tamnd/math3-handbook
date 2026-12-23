@@ -1,7 +1,7 @@
 ---
 title: "Các đa thức Witt"
 source: content/T5-local-fields/09-witt-vectors/02-lwit-polynomials.md
-source_hash: "d627607a"
+source_hash: "70a5b637"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Trong tổng này, các hệ số nhị thức chia hết cho $p \in J$, và $z^
 
 Những dãy $u_0, u_1, \ldots$ nào là dãy các giá trị của các đa thức $w_0, w_1, \ldots$ tại cùng một dãy $x_0, x_1, \ldots$? Nếu ta được phép chia cho $p$ thì mọi dãy đều như vậy. Bổ đề sau trả lời câu hỏi này trong một vành mà ở đó ta không được phép chia. Bổ đề này là của Dwork.
 
-::: lemma lem:lwit-dwork (Những dãy nào là dãy các giá trị)
+::: lemma lem:lwit-dwork (Những dãy nào là dãy các giá trị) {lean="none: Mathlib không có bổ đề Dwork cho các thành phần ma"}
 Cho $R$ là một vành trong đó $p$ không phải là ước của không. Cho $\varphi: R \to R$ là một đồng cấu vành sao cho $\varphi(x) \equiv x^p \pmod{pR}$ với mọi $x \in R$. Một dãy $u_0, u_1, \ldots$ trong $R$ có dạng $u_n = w_n(x_0, \dots, x_n)$ với $x_i \in R$ khi và chỉ khi
 $$ u_n \equiv \varphi(u_{n - 1}) \pmod{p^nR} \qquad \text{với mọi } n \geq 1 . $$ {#eq:lwit-dwork}
 Khi đó dãy $x_0, x_1, \ldots$ là duy nhất.

@@ -1,7 +1,7 @@
 ---
 title: "Số nhớ là gì?"
 source: content/T5-local-fields/09-witt-vectors/01-lwit-opening.md
-source_hash: "58124452"
+source_hash: "e71e443f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $K$ là một trường đặc số $0$, đầy đủ với một định gi
 $$ [a] + [b] = [a + b] + p[c] + p^2[d] + \cdots $$ {#eq:lwit-first-carry}
 với $c, d, \ldots \in k$. Phần tử $c$ là gì?
 
-::: proposition prop:lwit-carry (Số nhớ đầu tiên)
+::: proposition prop:lwit-carry (Số nhớ đầu tiên) {lean="none: phát biểu dùng số nhớ đầu tiên của phần mở đầu, mà thư viện này chưa phát biểu"}
 Gọi $\alpha, \beta \in k$ là các căn bậc $p$ của $a$ và $b$. Khi đó phần tử $c$ trong @eq:lwit-first-carry là
 $$ c = - \sum_{i = 1}^{p - 1} \frac1p\binom pi\, \alpha^i\beta^{p - i} . $$ {#eq:lwit-carry}
 :::

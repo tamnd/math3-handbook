@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A3-groups/11-free-groups/solutions.md
-source_hash: "50f3d1b9"
+source_hash: "71bd1209"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ Mỗi nhóm con có hạng 3, như @eq:pres-schreier-rank cho với $n = 2$ và 
    - $A_4$: $a = (1\ 2)(3\ 4)$ và $b = (1\ 2\ 3)$, có tích cấp 3.
    - $S_4$: $a = (1\ 2)$ và $b = (2\ 3\ 4)$, có tích là một 4-chu trình. Chúng sinh ra một nhóm con chứa các phần tử cấp 3 và cấp 4 và một hoán vị lẻ, nên nó là $S_4$.
    - $A_5$: $a = (1\ 2)(3\ 4)$ và $b = (1\ 3\ 5)$, có tích là một 5-chu trình. Chúng sinh ra một nhóm con của $A_5$ có cấp chia hết cho 2, 3 và 5. Một nhóm con cấp 30 sẽ có chỉ số 2 và là chuẩn tắc, mà $A_5$ là đơn, nên nhóm con đó là $A_5$.
-2. Các ánh xạ $\alpha$ và $\beta$ là các song ánh của $\mathbb{C}$ với $\alpha^2 = \beta^3 = \mathrm{id}$. Các tích của chúng theo cả hai thứ tự đều có dạng $z \mapsto c - \omega z$, và $-\omega$ là một căn nguyên thủy bậc sáu của đơn vị. Một ánh xạ $z \mapsto \mu z + c$ với $\mu \neq 1$ giữ cố định điểm $z_0 = c/(1 - \mu)$ và tác động như $z - z_0 \mapsto \mu (z - z_0)$, nên cấp của nó là cấp của $\mu$, ở đây là 6. Vậy $a \mapsto \alpha$, $b \mapsto \beta$ tôn trọng các hệ thức của $G_6$. Ảnh chứa $\beta \alpha \beta^{-1} : z \mapsto \omega - z$, và do đó chứa $\alpha \circ \beta \alpha \beta^{-1} : z \mapsto z + 1 - \omega$. Phép tịnh tiến này có cấp vô hạn, nên $G_6$ vô hạn. Các ảnh của $G_6$ tác động như các phép đối xứng của cách lát mặt phẳng bằng các tam giác đều mà giữ nguyên mỗi lớp màu của các đỉnh của nó.
+2. Các ánh xạ $\alpha$ và $\beta$ là các song ánh của $\mathbb{C}$ với $\alpha^2 = \beta^3 = \mathrm{id}$. Các tích của chúng theo cả hai thứ tự đều có dạng $z \mapsto c - \omega z$, và $-\omega$ là một căn nguyên thủy bậc sáu của đơn vị. Một ánh xạ $z \mapsto \mu z + c$ với $\mu \neq 1$ giữ cố định điểm $z_0 = c/(1 - \mu)$ và tác động như $z - z_0 \mapsto \mu (z - z_0)$, nên cấp của nó là cấp của $\mu$, ở đây là 6. Vậy $a \mapsto \alpha$, $b \mapsto \beta$ tôn trọng các hệ thức của $G_6$. Ảnh chứa $\beta \alpha \beta^{-1} : z \mapsto \omega - z$, và do đó chứa $\alpha \circ \beta \alpha \beta^{-1} : z \mapsto z + 1 - \omega$. Phép tịnh tiến này có cấp vô hạn, nên $G_6$ vô hạn. Dùng ba màu để tô các đỉnh $\mathbb{Z}[\omega]$ của cách lát mặt phẳng bằng các tam giác đều, sao cho các đỉnh kề nhau có màu khác nhau. Khi đó $G_6$ tác động như nhóm các phép quay và phép tịnh tiến của cách lát mà giữ nguyên lớp màu của $-\omega$, tâm của $\alpha \circ \beta$. Ánh xạ $\alpha$ hoán đổi hai lớp còn lại.
 :::
 
 ::: solution exr:pres-schreier-transversal

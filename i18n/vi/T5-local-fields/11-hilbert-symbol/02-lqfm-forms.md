@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương trên một trường"
 source: content/T5-local-fields/11-hilbert-symbol/02-lqfm-forms.md
-source_hash: "04e8ee3d"
+source_hash: "5e028318"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cho $Q$ là một dạng toàn phương không suy biến trên $V$.
 
 Dạng $H$ có ma trận với $0$ trên đường chéo và $\frac12$ ở hai vị trí còn lại. Vậy $d(H) = -\frac14 = -1$. Từ $xy = \bigl(\frac{x + y}2\bigr)^2 - \bigl(\frac{x - y}2\bigr)^2$ ta thấy rằng $H \cong \langle 1, -1 \rangle$.
 
-::: proposition prop:lqfm-isotropic (Một nghiệm cho một phần hyperbolic)
+::: proposition prop:lqfm-isotropic (Một nghiệm cho một phần hyperbolic) {lean="none: Mathlib có dạng đẳng hướng và dạng phi đẳng hướng, nhưng không có sự tách ra một mặt phẳng hyperbolic"}
 Cho $Q$ là một dạng toàn phương không suy biến trên một trường $K$ có đặc số khác $2$.
 
 1. Nếu $Q$ đẳng hướng thì $Q \cong H \perp Q'$ với một dạng $Q'$ có hạng $n - 2$, và $Q$ là dạng phổ dụng.
@@ -47,7 +47,7 @@ Cho $Q$ là một dạng toàn phương không suy biến trên một trường 
 Các giá trị của dạng $H = xy$ tại các điểm $(x, y)$ có tọa độ nguyên từ $-3$ đến $3$. Dạng này chỉ bằng $0$ trên hai đường thẳng. Các đường cong là $xy = 2$ và $xy = -2$. Mỗi giá trị $a \neq 0$ đều đạt được, chẳng hạn tại $(a, 1)$.
 :::
 
-::: corollary cor:lqfm-represents (Giá trị là nghiệm khi thêm một biến)
+::: corollary cor:lqfm-represents (Giá trị là nghiệm khi thêm một biến) {lean="none: chứng minh cần sự tách ra một mặt phẳng hyperbolic, mà Mathlib không có"}
 Cho $Q$ là một dạng không suy biến và $a \in K^\times$. Khi đó $Q$ biểu diễn $a$ khi và chỉ khi $Q \perp \langle -a \rangle$ là dạng đẳng hướng.
 :::
 
@@ -63,7 +63,7 @@ Dạng $x^2 + y^2$ trên $\mathbb{F}_3$ nhận các giá trị $1 = 1 + 0$ và $
 
 Ta có thể bỏ cùng một phần khỏi hai dạng tương đương hay không? Với các số nguyên thì không được (@exr:lqfm-cancellation-integers). Năm 1937, Witt chứng minh rằng trên một trường thì điều này được phép [@witt1937]. Trong A2, đây là một bài tập (@exr:form-witt-cancellation), và ở đây ta chứng minh nó.
 
-::: theorem thm:lqfm-cancellation (Định lý giản ước Witt)
+::: theorem thm:lqfm-cancellation (Định lý giản ước Witt) {lean="none: Mathlib không có định lý giản ước Witt"}
 Cho $K$ là một trường có đặc số khác $2$, và cho $Q$, $Q_1$, $Q_2$ là các dạng toàn phương không suy biến trên $K$. Nếu $Q_1 \perp Q \cong Q_2 \perp Q$ thì $Q_1 \cong Q_2$.
 :::
 
@@ -85,7 +85,7 @@ Nếu $F(v - w) \neq 0$, ta lấy $u = v - w$. Ta có $F(u) = 2a - 2B(v, w) = 2B
 Nếu $F(v + w) \neq 0$, ta lấy $u = v + w$. Bây giờ $F(u) = 2a + 2B(v, w) = 2B(v, u)$. Vậy $s_u(v) = v - u = -w$, và $\sigma = -s_u$ có tính chất cần tìm.
 :::
 
-::: theorem thm:lqfm-decomposition (Phân tích Witt)
+::: theorem thm:lqfm-decomposition (Phân tích Witt) {lean="none: Mathlib không có phân tích Witt"}
 Cho $Q$ là một dạng toàn phương không suy biến trên một trường $K$ có đặc số khác $2$. Khi đó
 $$ Q \cong H^m \perp Q_0 $$ {#eq:lqfm-decomposition}
 với một số $m \geq 0$ và một dạng không đẳng hướng $Q_0$, có thể có hạng $0$. Số $m$ và lớp của $Q_0$ được xác định bởi $Q$. Số $m$ là số chiều lớn nhất của một không gian con của $V$ mà trên đó $Q$ bằng $0$.
@@ -123,7 +123,7 @@ Một dạng có nhiều dạng chéo. Chúng liên hệ với nhau như thế n
 $$ \langle a, b \rangle \cong \langle c, abc \rangle . $$ {#eq:lqfm-two-entries}
 Khi hạng lớn hơn, chỉ cần dùng quy tắc này nhiều lần là đủ.
 
-::: lemma lem:lqfm-chain (Bổ đề xích)
+::: lemma lem:lqfm-chain (Bổ đề xích) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Giả sử $\langle a_1, \dots, a_n \rangle \cong \langle b_1, \dots, b_n \rangle$ trên một trường có đặc số khác $2$. Khi đó có một xích các dạng chéo bắt đầu bằng dạng thứ nhất và kết thúc bằng dạng thứ hai. Trong xích này, mỗi bước thay không quá hai hệ số $c_i, c_j$ bằng $c_i', c_j'$ với $\langle c_i, c_j \rangle \cong \langle c_i', c_j' \rangle$. Trong một bước chỉ thay một hệ số, $c_i$ được nhân với một bình phương.
 :::
 

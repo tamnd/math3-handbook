@@ -1,12 +1,12 @@
 ---
 title: "Định lý"
 source: content/T5-local-fields/12-hasse-minkowski/04-lhmk-theorem.md
-source_hash: "3508d812"
+source_hash: "e3cb154f"
 translator: agent
 reviewed_by: ""
 ---
 
-::: theorem thm:lhmk-hasse-minkowski (Hasse và Minkowski)
+::: theorem thm:lhmk-hasse-minkowski (Hasse và Minkowski) {lean="none: Mathlib không có định lý Hasse-Minkowski"}
 Cho $Q$ là một dạng toàn phương $n \geq 1$ biến trên $\mathbb{Q}$. Tồn tại $x \in \mathbb{Q}^n$ với $x \neq 0$ và $Q(x) = 0$ khi và chỉ khi với mỗi chỗ $v$ của $\mathbb{Q}$, tồn tại $x_v \in \mathbb{Q}_v^n$ với $x_v \neq 0$ và $Q(x_v) = 0$.
 :::
 

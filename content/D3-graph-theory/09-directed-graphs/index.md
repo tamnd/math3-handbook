@@ -8,7 +8,7 @@ Five teams play a round robin: each pair of teams plays once, and one of the two
 A round robin of five teams. An arrow goes from the winner to the loser. Team $a$ wins three games and is a king: it reaches each other team along at most two arrows. Team $e$ wins one game only.
 :::
 
-Chapter 1 defined directed graphs and used them to find disjoint paths. This chapter studies them for their own sake. A directed graph without directed cycles has a linear order in which all arcs go forward. A general directed graph splits into strong components, and the components form a directed graph without directed cycles. Tournaments have Hamiltonian paths, and the strong ones have Hamiltonian cycles of every length through every vertex. Landau found which sequences of wins are possible. The longest directed paths over all orientations of a graph give its chromatic number. Euler's theorem for directed graphs builds the de Bruijn sequences, and an induction finds a set of vertices close to all others in every directed graph.
+Chapter 1 defined directed graphs and used them to find disjoint paths. This chapter studies them for their own sake. A directed graph without directed cycles has a linear order in which all arcs go forward. A general directed graph splits into strong components, and the components form a directed graph without directed cycles. Tournaments have Hamiltonian paths, and in a strong tournament on $n$ vertices each vertex lies on directed cycles of every length from 3 to $n$. Landau found which sequences of wins are possible. The longest directed paths over all orientations of a graph give its chromatic number. Euler's theorem for directed graphs builds the de Bruijn sequences, and an induction finds a set of vertices close to all others in every directed graph.
 
 ## Goals
 
@@ -16,7 +16,7 @@ After this chapter you can:
 
 - find a topological order of a directed graph without directed cycles, and the strong components of any directed graph by Tarjan's algorithm;
 - prove Robbins's theorem on strong orientations;
-- prove that every tournament has a Hamiltonian path, and that a strong tournament has a cycle of each length through each vertex;
+- prove that every tournament has a Hamiltonian path, and that a strong tournament on $n$ vertices has a cycle of each length from 3 to $n$ through each vertex;
 - prove Landau's theorems on kings and on score sequences, and test a sequence;
 - prove the Gallai-Roy theorem and Stanley's count of the acyclic orientations;
 - build de Bruijn sequences from Euler circuits;
