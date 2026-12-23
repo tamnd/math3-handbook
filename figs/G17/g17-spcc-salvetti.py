@@ -9,10 +9,10 @@ import itertools
 from mhb.figlib import WIDE, figure
 
 GRAPH = ["ab", "bc", "cd"]
-PLACE = {"b+": (0.0, 1.25), "b-": (0.0, -1.25), "a-": (-2.7, 0.0), "a+": (-1.25, 0.0), "c+": (0.85, 0.0),
-         "c-": (3.4, 0.0), "d+": (2.1, 0.5), "d-": (2.1, -0.5)}
-SIDE = {"b+": "above", "b-": "below", "a-": "left", "a+": "right", "c+": "left", "c-": "right", "d+": "above",
-        "d-": "below"}
+PLACE = {"b+": (0.0, 1.45), "b-": (0.0, -1.45), "a-": (-2.7, 0.0), "a+": (-1.25, 0.0), "c+": (0.85, 0.0),
+         "c-": (3.4, 0.0), "d+": (2.1, 0.38), "d-": (2.1, -0.38)}
+SIDE = {"b+": "above", "b-": "below", "a-": "left", "a+": "right", "c+": "left", "c-": "right", "d+": "below",
+        "d-": "above"}
 LINK = {g: [(g[0] + s, g[1] + t) for s in "+-" for t in "+-"] for g in GRAPH}
 EDGES = [e for g in GRAPH for e in LINK[g]]
 JOINED = {frozenset(e) for e in EDGES}
@@ -33,9 +33,9 @@ ALT = ("A graph with eight vertices, named a, b, c, d with an upper sign plus or
        "with four edges in its own colour. The graph contains no triangle.")
 
 
-@figure("g17-spcc-salvetti", size=(WIDE, 2.2), alt=ALT)
+@figure("g17-spcc-salvetti", size=(WIDE, 2.35), alt=ALT)
 def salvetti(c):
-    c.view(-3.2, 3.9, -1.65, 1.65)
+    c.view(-3.2, 3.9, -1.85, 1.85)
     for g, color in zip(GRAPH, ("series1", "series2", "series3")):
         for p, q in LINK[g]:
             c.path([PLACE[p], PLACE[q]], color=color, width=1.5)
