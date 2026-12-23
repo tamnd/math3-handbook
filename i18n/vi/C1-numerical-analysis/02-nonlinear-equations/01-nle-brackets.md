@@ -1,7 +1,7 @@
 ---
 title: Khoảng chứa nghiệm
 source: content/C1-numerical-analysis/02-nonlinear-equations/01-nle-brackets.md
-source_hash: "93f647d9"
+source_hash: "a8003bee"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Phương pháp dây cung trên $x^3 - 2x - 5$ từ $[2, 3]$. Hàm lồi, nên m�
 
 Đầu mút cố định làm cho phương pháp dây cung hội tụ tuyến tính, như mệnh đề sau chỉ ra.
 
-::: proposition prop:nle-regula-falsi-linear (Phương pháp dây cung hội tụ tuyến tính)
+::: proposition prop:nle-regula-falsi-linear (Phương pháp dây cung hội tụ tuyến tính) {lean="none: chứng minh cần định lý giá trị trung bình ở mỗi bước và một giới hạn của các tỉ số sai số, và nó dài"}
 Cho $f$ khả vi liên tục hai lần trên $[a, b]$ với $f'' > 0$ và $f(a) < 0 < f(b)$. Khi đó $f$ có đúng một nghiệm $p$ trong $(a, b)$. Phương pháp dây cung từ $[a, b]$ giữ đầu mút $b$, các điểm của nó tăng đến $p$, và các sai số $e_n = x_n - p$ của chúng thỏa mãn
 $$ \frac{e_{n + 1}}{e_n} \to 1 - \frac{f'(p) (b - p)}{f(b)} \in (0, 1) . $$ {#eq:nle-falsi-rate}
 :::

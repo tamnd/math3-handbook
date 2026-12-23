@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài hoàn thiện ma trận"
 source: content/C5-data-analysis/12-matrix-completion/07-mcp-beyond.md
-source_hash: "4d217232"
+source_hash: "59745296"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ trong đó $\lVert S \rVert_1 = \sum_{ij} |S_{ij}|$. Hai chuẩn này là các t
 
 Bài toán này đòi hỏi nhiều hơn hoàn thiện ma trận: khi hoàn thiện ta biết phần tử nào bị thiếu, còn ở đây các phần tử sai là chưa biết. Một ma trận vừa hạng thấp vừa thưa, như $e_1 e_1^{\mathsf T}$, có thể được tách theo hai cách, nên lại cần đến tính phi kết hợp. Kết quả sau đây là của Candès, Li, Ma và Wright. Ta phát biểu nó mà không chứng minh.
 
-::: proposition prop:mcp-rpca (Khôi phục chính xác bằng truy đuổi thành phần chính)
+::: proposition prop:mcp-rpca (Khôi phục chính xác bằng truy đuổi thành phần chính) {lean="none: the proof of Candes, Li, Ma and Wright builds a dual certificate by golfing with concentration inequalities for random matrices, which Mathlib does not have"}
 Cho $L_0 \in \mathbb{R}^{n \times n}$ có hạng $r$ và SVD rút gọn $U \Sigma V^{\mathsf T}$, với không gian cột và không gian hàng có độ kết hợp không quá $\mu$ và $\lVert U V^{\mathsf T} \rVert_\infty \le \sqrt{\mu r} / n$. Cho giá của $S_0$ được chọn đều trong các tập gồm $s$ vị trí, với các dấu cố định từ trước hoặc ngẫu nhiên. Có các hằng số $c, \rho_r, \rho_s > 0$ sao cho, nếu $r \le \rho_r n \mu^{-1} (\log n)^{-2}$ và $s \le \rho_s n^2$, thì với xác suất ít nhất $1 - c n^{-10}$ nghiệm duy nhất của @eq:mcp-pcp với $\lambda = 1 / \sqrt n$ là $(L_0, S_0)$ [@candes2011].
 :::
 

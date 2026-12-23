@@ -24,7 +24,7 @@ For $N_1$ and $N_2$ of the chapter opening, the ranks of the powers are $4, 2, 0
 
 Since similar matrices have the same ranks, they have the same Jordan forms. The converse holds as well, because a matrix is similar to each of its Jordan forms. This answers the similarity question of the opening.
 
-::: theorem thm:jor-similarity (The similarity test)
+::: theorem thm:jor-similarity (The similarity test) {lean="none: the proof needs the Jordan form of both matrices and a bridge from ranks of matrices to ranks of operators, and it is long"}
 Let $A$ and $B$ be $n \times n$ matrices over $F$ whose characteristic polynomials split over $F$. The following are equivalent.
 
 1. $A$ and $B$ are similar.
@@ -70,7 +70,7 @@ $$ A \sim J_3(1) \oplus J_1(1) \oplus J_1(1) \oplus J_2(-3), \qquad m_A = (x - 1
 
 For nilpotent matrices, the theorem counts the similarity classes. A nilpotent $n \times n$ matrix has the one eigenvalue $0$, and its blocks have sizes $k_1 \geq k_2 \geq \dots$ with sum $n$: a [partition]{.idx} of $n$. Each partition occurs, as the sizes of a Jordan matrix, and different partitions give matrices that are not similar.
 
-::: corollary cor:jor-nilpotent-classes (Nilpotent classes and partitions)
+::: corollary cor:jor-nilpotent-classes (Nilpotent classes and partitions) {lean="none: Mathlib has the partitions of n, but not their link with the similarity classes of nilpotent matrices"}
 The similarity classes of nilpotent $n \times n$ matrices over a field $F$ correspond one to one to the partitions of $n$. Their number is $p(n)$, the number of partitions of $n$, and it does not depend on $F$.
 :::
 

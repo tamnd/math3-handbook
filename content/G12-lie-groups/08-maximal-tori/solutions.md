@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:mtor-computing
-1. $Q(v_1, v_2, v_3) = (v_3, v_1, v_2)$, so $Qx = x$, and $x$ is a line. An eigenvector perpendicular to it is $x' = \frac{1}{\sqrt2}(1, -1, 0)$. Then $Qx' = \frac{1}{\sqrt2}(0, 1, -1)$ and $c = -\frac12$. So $Qx' + \frac12x' = \frac{1}{2\sqrt2}(1, 1, -2)$. Its length is $\frac{\sqrt3}2$, and $y = \frac{1}{\sqrt6}(1, 1, -2)$. The angle is $120^\circ$. The columns $x', y, x$ of $P$ have the determinant $1$.
+1. $Q(v_1, v_2, v_3) = (v_3, v_1, v_2)$, so $Qx = x$, and $x$ spans a line. An eigenvector perpendicular to it is $x' = \frac{1}{\sqrt2}(1, -1, 0)$. Then $Qx' = \frac{1}{\sqrt2}(0, 1, -1)$ and $c = -\frac12$. So $Qx' + \frac12x' = \frac{1}{2\sqrt2}(1, 1, -2)$. Its length is $\frac{\sqrt3}2$, and $y = \frac{1}{\sqrt6}(1, 1, -2)$. The angle is $120^\circ$. The columns $x', y, x$ of $P$ have the determinant $1$.
 2. The angles in $[0, 2\pi)$ are $\pi, \pi, 0$ with the sum $2\pi$. So $k = 1$, and the point is $(\pi, 0, -\pi)$. It is the middle point of an edge, where $\theta_3 = \theta_1 - 2\pi$.
 3. The null space of $\operatorname{ad} X$ consists of the matrices in $\mathfrak{su}(3)$ with a block of size $2$ and a block of size $1$. It has the dimension $4$ and is not abelian. The check in step 6 finds this. The root $\theta_1 - \theta_2$ is $0$ at $X$.
 :::

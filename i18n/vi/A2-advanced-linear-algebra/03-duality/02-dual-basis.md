@@ -1,7 +1,7 @@
 ---
 title: Cơ sở đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "4df25ce8"
+source_hash: "969d7873"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Dễ nghĩ rằng $\varphi_1$ được xác định bởi $b_1$. Không phải v
 
 Không gian $F^{n \times n}$ có cơ sở gồm các ma trận đơn vị $E_{ij}$, với phần tử 1 ở vị trí $(i, j)$ và 0 ở các chỗ khác. Theo @thm:dual-basis, cơ sở đối ngẫu gồm các phiếm hàm lấy phần tử $X \mapsto x_{ij}$. Vậy mỗi phiếm hàm trên $F^{n \times n}$ là $f(X) = \sum_{i, j} f(E_{ij}) \, x_{ij}$. Quy tắc nhân $E_{ij} E_{kl} = \delta_{jk} E_{il}$ khi đó xác định hẳn vết.
 
-::: proposition prop:dual-trace-unique (Vết là phiếm hàm duy nhất có f(XY) = f(YX))
+::: proposition prop:dual-trace-unique (Vết là phiếm hàm duy nhất có f(XY) = f(YX)) {lean="none: Mathlib có vết, nhưng không có tính chất này, vốn xác định vết sai khác một vô hướng; chứng minh là một phép tính với các ma trận đơn vị cơ sở"}
 Cho $f$ là một phiếm hàm trên $F^{n \times n}$ với $f(XY) = f(YX)$ với mọi ma trận $X$ và $Y$. Khi đó $f = c \operatorname{tr}$ với một vô hướng $c$.
 :::
 

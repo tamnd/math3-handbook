@@ -1,7 +1,7 @@
 ---
 title: Phép lặp nghịch đảo và phép lặp thương Rayleigh
 source: content/C1-numerical-analysis/09-eigenvalue-computation/03-evc-inverse.md
-source_hash: "e95a2ecf"
+source_hash: "de825ba8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ x = unit(y)           // x_{k+1} = y / ||y||
 rq = append(rq, Rayleigh(A, x))
 ```
 
-::: proposition prop:evc-inverse-rate (Tốc độ của phép lặp nghịch đảo)
+::: proposition prop:evc-inverse-rate (Tốc độ của phép lặp nghịch đảo) {lean="none: chứng minh cần khai triển các bước lặp theo một cơ sở vectơ riêng và các cận của góc, và nó dài"}
 Cho $A$ chéo hóa được, cho $\lambda_j$ là trị riêng gần $\sigma$ nhất và $\lambda_k$ là trị riêng gần thứ nhì, với $\lvert \lambda_j - \sigma \rvert < \lvert \lambda_k - \sigma \rvert$, và cho $x_0$ có một thành phần khác không theo $v_j$. Khi đó phép lặp nghịch đảo hội tụ đến đường thẳng của $v_j$, với
 $$ \sin \angle(x_m, v_j) \le C \, \Bigl\lvert \frac{\lambda_j - \sigma}{\lambda_k - \sigma} \Bigr\rvert^{m} . $$ {#eq:evc-inverse-rate}
 Nếu $A$ đối xứng thực, cận @eq:evc-power-tan đúng cho tang với tỉ số này, và sai số của thương Rayleigh giảm theo bình phương của nó.
@@ -52,7 +52,7 @@ x = unit(luSolve(b, p, x)) // x_{k+1} solves (A - sigma_k I) y = x_k, scaled
 
 Mỗi bước cần một phép phân tích mới, tốn $\frac{2}{3} n^{3}$ flop với một ma trận đầy nhưng chỉ $O(n)$ với một ma trận ba đường chéo. Với các ma trận đối xứng, sự hội tụ là bậc ba.
 
-::: theorem thm:evc-rqi-cubic (Sự hội tụ bậc ba của phép lặp thương Rayleigh)
+::: theorem thm:evc-rqi-cubic (Sự hội tụ bậc ba của phép lặp thương Rayleigh) {lean="none: chứng minh dài: một cận của thương Rayleigh và một phép quy nạp trên góc của các bước lặp"}
 Cho $A$ đối xứng thực với một trị riêng đơn $\lambda_j$, vectơ riêng đơn vị $v_j$, và khoảng cách $g = \min_{i \ne j} \lvert \lambda_i - \lambda_j \rvert$, và đặt $M = 2(\lambda_{\max} - \lambda_{\min})/g$. Đặt $\theta_k = \angle(x_k, v_j)$ với các vectơ lặp của phép lặp thương Rayleigh, và giả sử $M \tan^{2} \theta_0 < 1$. Khi đó mọi phép dịch $\sigma_k$ nằm trong khoảng cách $g/2$ từ $\lambda_j$, và chừng nào không có $\sigma_k$ nào bằng $\lambda_j$,
 $$ \tan \theta_{k + 1} \le M \tan^{3} \theta_k . $$ {#eq:evc-rqi-cubic}
 :::

@@ -56,7 +56,7 @@ The pair $\rho, \sigma$ determines the method, so we can speak of the method $(\
 The order of a method is a property of its coefficients. Expand $L[y, h](t)$ by Taylor's theorem in powers of $h$. With $0^{0} = 1$, let
 $$ C_0 = \sum_{j = 0}^{k} \alpha_j , \qquad C_q = \sum_{j = 0}^{k} \Big( \frac{j^{q}}{q!} \alpha_j - \frac{j^{q - 1}}{(q - 1)!} \beta_j \Big) \quad (q \ge 1) . $$ {#eq:lmm-constants}
 
-::: theorem thm:lmm-order-conditions (Order conditions)
+::: theorem thm:lmm-order-conditions (Order conditions) {lean="none: the proof needs Taylor expansions with a remainder of y and y' at k + 1 points, and it is long"}
 Let $y \in C^{p + 2}$. Then
 $$ L[y, h](t) = C_0 y(t) + C_1 h y'(t) + \dots + C_{p + 1} h^{p + 1} y^{(p + 1)}(t) + O(h^{p + 2}) . $$ {#eq:lmm-expansion}
 The method @eq:lmm-method has order $p$ if and only if $C_0 = C_1 = \dots = C_p = 0$. In this case $\tau_{n + k} = C_{p + 1} h^{p + 1} y^{(p + 1)}(t_n) + O(h^{p + 2})$.

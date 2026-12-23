@@ -25,7 +25,7 @@ The coefficients $c_k$ come from one FFT of length $2n$, by @prop:tgi-chebyshev-
 
 The weights follow by putting @eq:bap-coeff-sum into the definition.
 
-::: proposition prop:qdr-clenshaw-curtis-weights (Clenshaw-Curtis weights)
+::: proposition prop:qdr-clenshaw-curtis-weights (Clenshaw-Curtis weights) {lean="none: the proof is long: sums of cosines from the Chebyshev series of the interpolant"}
 Let $n$ be even. The Clenshaw-Curtis rule is $\sum_{j = 0}^{n} w_j f(x_j)$ with
 $$ w_j = \frac{\gamma_j}{n} \Bigl( 1 - \sum_{k = 1}^{n/2} \frac{b_k}{4k^{2} - 1} \cos \frac{2kj\pi}{n} \Bigr) , $$ {#eq:qdr-cc-weights}
 where $\gamma_0 = \gamma_n = 1$ and $\gamma_j = 2$ otherwise, and $b_k = 2$ for $k < n/2$ and $b_{n/2} = 1$. All the weights are positive.

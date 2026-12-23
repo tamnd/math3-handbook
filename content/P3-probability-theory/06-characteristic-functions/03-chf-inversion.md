@@ -6,13 +6,13 @@ Let $U_1$ and $U_2$ be independent and uniform on $[0, 1]$. The sum $U_1 + U_2$ 
 $$ \varphi(t) = \Big( \frac{e^{it} - 1}{it} \Big)^2 . $$
 Can we get the triangle back from $\varphi$? Try the truncated integral
 $$ f_T(x) = \frac{1}{2\pi} \int_{-T}^{T} e^{-itx} \varphi(t) \, dt . $$
-The Go program computes it with the trapezoid rule and compares it with the triangle on $[-0.5, 2.5]$. The largest gap is $0.10449$ for $T = 5$, $0.03320$ for $T = 20$ and $0.00633$ for $T = 100$. The worst point is the top corner $x = 1$, where $f_{100}(1) = 0.99367$. At $x = 0.5$ and $x = 1.5$ the value is $0.5$ to five places.
+The Go program computes it with the trapezoid rule and compares it with the triangle on $[-0.5, 2.5]$. The largest gap is $0.10449$ for $T = 5$, $0.03320$ for $T = 20$ and $0.00633$ for $T = 100$. The worst point is the top corner $x = 1$, where $f_{100}(1) = 0.99367$. At $x = 0.5$ and $x = 1.5$ the value is $0.5$ to five places. @fig:chf-inversion draws the triangle and $f_T$ for $T = 2$, $5$ and $20$.
 
 ::: figure fig:chf-inversion {fig=p3-chf-inversion width=0.8}
 The triangle density of $U_1 + U_2$ (dashed) and the truncated inversion integrals $f_T$ for $T = 2$, $5$ and $20$. As $T$ grows, $f_T$ approaches the triangle. The small waves stay near the three corners, where the density is not smooth.
 :::
 
-The gap falls like $1/T$. Indeed $\lvert e^{it} - 1 \rvert = 2 \lvert \sin(t/2) \rvert \le 2$, so $\lvert \varphi(t) \rvert \le 4/t^2$, and the part of the integral with $\lvert t \rvert > T$ is at most $\frac{1}{2\pi} \cdot 2 \int_T^\infty 4 t^{-2} \, dt = \frac{4}{\pi T}$. This bound is $0.255$, $0.0637$ and $0.0127$ for the three values of $T$, about twice the measured gaps. This section proves that the integral always gives the law back, also for laws with no density.
+The gap falls like $1/T$. Indeed $\lvert e^{it} - 1 \rvert = 2 \lvert \sin(t/2) \rvert \le 2$, so $\lvert \varphi(t) \rvert \le 4/t^2$, and the part of the integral with $\lvert t \rvert > T$ is at most $\frac{1}{2\pi} \cdot 2 \int_T^\infty 4 t^{-2} \, dt = \frac{4}{\pi T}$. This bound is $0.255$, $0.0637$ and $0.0127$ for $T = 5$, $20$ and $100$, about twice the measured gaps. This section proves that the integral always gives the law back, also for laws with no density.
 
 ## The sine integral
 

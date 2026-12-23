@@ -13,7 +13,7 @@ Input: $Q \in SO(m)$ with $m = 2n$ or $m = 2n + 1$. Output: $P \in SO(m)$ and an
 
 1. Find an orthonormal basis of eigenvectors of $\frac12(Q + Q^{\mathsf T})$. Start with an empty list $L$ of vectors.
 2. Subtract from each eigenvector its projection to the span of $L$. Let $x$ be the longest result, scaled to length $1$.
-3. Subtract from $Qx$ its projection to the span of $L$ and $x$. If the result is $0$, then $x$ is a line with $Qx = \pm x$. Put $x$ into $L$. Otherwise scale the result to length $1$. This is $y$, and @eq:mtor-plane gives the angle in $(0, \pi)$. Put $x$ and $y$ into $L$.
+3. Subtract from $Qx$ its projection to the span of $L$ and $x$. If the result is $0$, then $x$ spans a line and $Qx = \pm x$. Put $x$ into $L$. Otherwise scale the result to length $1$. This is $y$, and @eq:mtor-plane gives the angle in $(0, \pi)$. Put $x$ and $y$ into $L$.
 4. Repeat steps 2 and 3 until $L$ has $m$ vectors.
 5. Join the lines with $Qx = -x$ in pairs, with the angle $\pi$. Join the lines with $Qx = x$ in pairs, with the angle $0$. If a line is left, put it at the end.
 6. Write the vectors into the columns of $P$. If $\det P = -1$, change the sign of the last column. For $m = 2n$ this changes the sign of $\theta_n$.

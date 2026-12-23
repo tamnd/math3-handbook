@@ -16,7 +16,7 @@ $$ p(x_j) = f_j \quad \text{and} \quad p'(x_j) = f'_j , \qquad j = 0, \dots, n .
 
 There are $2n + 2$ conditions and $\dim \mathcal{P}_{2n + 1} = 2n + 2$. The next theorem gives existence, uniqueness and the error together.
 
-::: theorem thm:itp-hermite (Hermite interpolation)
+::: theorem thm:itp-hermite (Hermite interpolation) {lean="none: Mathlib has no Hermite interpolation, and the error formula needs Rolle's theorem 2n + 2 times"}
 The problem @eq:itp-hermite has exactly one solution. If $f_j = f(x_j)$ and $f'_j = f'(x_j)$ with $f \in C^{2n + 2}[a, b]$, then for each $x \in [a, b]$ there is a $\xi$ in the least interval that holds $x$ and the nodes, with
 $$ f(x) - p(x) = \frac{f^{(2n + 2)}(\xi)}{(2n + 2)!} \, \ell(x)^2 . $$ {#eq:itp-hermite-error}
 :::

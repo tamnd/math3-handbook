@@ -1,0 +1,5 @@
+title: Random vectors in high dimensions
+budget: 26
+concepts: [isotropic-random-vector, sub-gaussian-vector, poincare-maxwell-borel-theorem, grothendieck-inequality]
+figures: [p8-rvd-opening, p8-rvd-shell, p8-rvd-isotropic, p8-rvd-gallery, p8-rvd-frame, p8-rvd-sphere-density, p8-rvd-angles, p8-rvd-signs, p8-rvd-cut]
+sources: [vershynin2018, wainwright2019, diaconisfreedman1987, maxwell1860, grothendieck1953, krivine1979, alonnaor2006, braverman2013, goemanswilliamson1995, mathlib2026]

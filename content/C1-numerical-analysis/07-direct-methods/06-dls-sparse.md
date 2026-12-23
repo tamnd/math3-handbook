@@ -47,7 +47,7 @@ Non-example: a band matrix without pivoting has fill only inside its band (@prop
 
 For a matrix with a symmetric pattern of nonzeros, such as a positive definite matrix, the fill is best seen on a graph. The graph $G(A)$ has the vertices $1, \dots, n$ and an edge $\{i, j\}$ whenever $i \ne j$ and $a_{ij} \ne 0$.
 
-::: proposition prop:dls-graph-elimination (Elimination on the graph)
+::: proposition prop:dls-graph-elimination (Elimination on the graph) {lean="none: the statement uses the assumption that no numbers cancel exactly, which is not a property of the matrix alone"}
 Let $A$ have a symmetric pattern, and eliminate the unknown $k$ first. Unless numbers cancel exactly, the graph of the remaining block is obtained from $G(A)$ by deleting the vertex $k$ and joining every two neighbours of $k$ by an edge. The new edges are the fill-in of the step.
 :::
 

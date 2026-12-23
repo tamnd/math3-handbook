@@ -74,7 +74,7 @@ The theorem answers the question of @sec:krn-opening. A function $k$ is an inner
 
 On a compact interval a continuous kernel has a feature map made of eigenfunctions, as a Gram matrix has one made of eigenvectors by the spectral theorem.
 
-::: theorem thm:krn-mercer (Mercer)
+::: theorem thm:krn-mercer (Mercer) {lean="none: Mathlib has no spectral theorem for a compact self-adjoint integral operator on L^2 with continuous eigenfunctions, on which the series of Mercer rests"}
 Let $k$ be a continuous positive definite kernel on $[a, b]$, and let $T f(x) = \int_a^b k(x, y) f(y) \, dy$ for continuous $f$. There are numbers $\mu_1 \ge \mu_2 \ge \dots \ge 0$ and continuous functions $e_1, e_2, \dots$ with $T e_j = \mu_j e_j$ and $\int_a^b e_j e_l = 1$ if $j = l$ and $0$ otherwise, such that
 $$ k(x, y) = \sum_j \mu_j \, e_j(x) \, e_j(y) , $$
 where the series converges absolutely and uniformly on $[a, b] \times [a, b]$.

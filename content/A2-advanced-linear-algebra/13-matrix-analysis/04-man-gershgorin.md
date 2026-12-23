@@ -66,7 +66,7 @@ The function `Groups` then joins the discs that overlap, directly or through oth
 
 The discs say where the eigenvalues of $A$ are. A second question is how far they move when $A$ becomes $A + E$. If $A$ is diagonal, the discs of $A + E$ give an answer at once. For a diagonalizable $A$ we change the basis first.
 
-::: proposition prop:man-bauer-fike (Bauer and Fike)
+::: proposition prop:man-bauer-fike (Bauer and Fike) {lean="none: the statement uses the condition number in the p-norms for p equal to 1, 2 and infinity, which this library does not have"}
 Let $A = V \Lambda V^{-1}$ with $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, and let $p$ be $1$, $2$ or $\infty$. Every eigenvalue $\mu$ of $A + E$ has
 $$ \min_i |\mu - \lambda_i| \le \kappa_p(V) \, \lVert E \rVert_p . $$
 :::

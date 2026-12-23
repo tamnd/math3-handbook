@@ -39,11 +39,11 @@ If @eq:svdc-tls-cond fails, the problem may have no solution or many. The functi
 
 The cost is that of two SVDs, of $A$ and of $C$, at least four times that of least squares by QR. When $m$ is much larger than $n$, a QR factorization of $C$ first reduces both to matrices of order $n + 1$, since the leading block of its $R$ factor is that of $A$. The equation $(A^{\mathsf T} A - \sigma^{2} I) x = A^{\mathsf T} b$ compares the methods. Least squares solves it with $\sigma = 0$, and Tikhonov adds $\lambda^{2} I$. Total least squares subtracts $\sigma^{2} I$, which makes the matrix closer to singular. So $\lVert x_{\mathrm{TLS}} \rVert \ge \lVert x_{\mathrm{LS}} \rVert$, and the problem is worse conditioned than least squares.
 
+For a line $y = \eta t$ through the origin, $A = t$ and $b = y$ are columns, and $z = (\eta, -1)$. The quotient $\lVert C z \rVert^{2} / \lVert z \rVert^{2} = \sum (\eta t_i - y_i)^{2} / (1 + \eta^{2})$ is the sum of the squared perpendicular distances to the line. So total least squares is the perpendicular fit, and the minimum is $\sigma_2(C)^{2}$. In @fig:svdc-tls this sum is $5.42$, against $5.81$ for the least squares line. Least squares flattens the slope, since the errors in $t$ act like extra spread in the data. Total least squares assumes that the errors in all columns are independent and of the same size. Otherwise the columns should be scaled first.
+
 ::: figure fig:svdc-tls {fig=c3-svdc-tls width=0.95}
 A line $y = \eta t$ fitted to 12 centred points with errors in both coordinates. Left: least squares, with slope 0.67, which minimizes the squared vertical distances (grey segments). Right: total least squares, with slope 0.82, which minimizes the squared perpendicular distances.
 :::
-
-For a line through the origin, $A = t$ and $b = y$ are columns, and $z = (\eta, -1)$. The quotient $\lVert C z \rVert^{2} / \lVert z \rVert^{2} = \sum (\eta t_i - y_i)^{2} / (1 + \eta^{2})$ is the sum of the squared perpendicular distances to the line. So total least squares is the perpendicular fit, and the minimum is $\sigma_2(C)^{2}$. In @fig:svdc-tls this sum is $5.42$, against $5.81$ for the least squares line. Least squares flattens the slope, since the errors in $t$ act like extra spread in the data. Total least squares assumes that the errors in all columns are independent and of the same size. Otherwise the columns should be scaled first.
 
 ::: check chk:svdc-tls
 1. What is $x_{\mathrm{TLS}}$ when $b$ lies in the column space of $A$?

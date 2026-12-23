@@ -1,7 +1,7 @@
 ---
 title: Dạng thay phiên
 source: content/A2-advanced-linear-algebra/10-forms/06-form-alternating.md
-source_hash: "f0629fb0"
+source_hash: "68909dc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $B$ là một dạng thay phiên trên $V$. Một **cơ sở symplectic** ch
 
 Vì $B$ phản đối xứng, $B(f_k, e_k) = -1$. Trong một cơ sở symplectic, ma trận của $B$ là $J_m$ được thêm $r$ hàng và cột bằng không, và các vectơ $z_j$ sinh ra căn.
 
-::: theorem thm:form-symplectic-basis (Cơ sở symplectic)
+::: theorem thm:form-symplectic-basis (Cơ sở symplectic) {lean="none: Mathlib có nhóm symplectic, nhưng không có cơ sở symplectic của một dạng thay phiên"}
 Mọi dạng thay phiên $B$ trên một không gian hữu hạn chiều $V$ trên một trường bất kỳ đều có một cơ sở symplectic. Vậy hạng của $B$ là một số chẵn $2m$, và hai dạng thay phiên trên $V$ có các ma trận tương đẳng đúng khi chúng có cùng hạng.
 :::
 

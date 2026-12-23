@@ -42,7 +42,7 @@ The **tensor rank** of $t \in V \otimes W$ is the least number $r$ such that $t$
 
 The nonzero pure tensors are the tensors of rank 1. For a tensor in two factors the rank is a familiar number.
 
-::: proposition prop:tp-rank-matrix (Tensor rank is matrix rank)
+::: proposition prop:tp-rank-matrix (Tensor rank is matrix rank) {lean="none: this library has the tensor rank, but not its link with the rank of the coefficient matrix; the proof is long"}
 The tensor rank of $t \in V \otimes W$ is the rank of its coefficient matrix in any pair of bases.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Phân tích thành các không gian riêng suy rộng
 source: content/A2-advanced-linear-algebra/06-jordan-form/02-jor-decomposition.md
-source_hash: "962e3500"
+source_hash: "e11bb758"
 translator: agent
 reviewed_by: ""
 ---
 
 Một toán tử chéo hóa được khi các không gian riêng của nó lấp đầy không gian. Nói chung chúng không lấp đầy, nhưng các không gian riêng suy rộng thì có, ngay khi đa thức đặc trưng tách thành các nhân tử bậc $1$. Trên $\mathbb{C}$ nó luôn tách được, theo định lý cơ bản của đại số.
 
-::: theorem thm:jor-decomposition (Phân tích thành các không gian riêng suy rộng)
+::: theorem thm:jor-decomposition (Phân tích thành các không gian riêng suy rộng) {lean="none: Mathlib có tổng trực tiếp của các không gian riêng suy rộng, nhưng không có số chiều a_i của chúng hay đa thức đặc trưng của các thu hẹp"}
 Giả sử đa thức đặc trưng của $T$ tách thành các nhân tử bậc nhất trên $F$:
 $$ \chi_T = (x - \lambda_1)^{a_1} \cdots (x - \lambda_k)^{a_k}, $$
 với $\lambda_1, \dots, \lambda_k$ phân biệt. Khi đó

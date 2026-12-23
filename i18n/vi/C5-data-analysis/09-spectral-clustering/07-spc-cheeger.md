@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Cheeger"
 source: content/C5-data-analysis/09-spectral-clustering/07-spc-cheeger.md
-source_hash: "2fc1bacf"
+source_hash: "92b383ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Với mỗi $S$, @thm:spc-ncut-relaxation cho $\lambda_2(L_{\mathrm{sym}}) \le \
 
 Nửa khó làm tròn một vectơ thành một tập bằng một ngưỡng. Một vectơ $y$ và một số $t$ cho tập mức $\{ i : y_i > t \}$. Khi $t$ giảm, các tập mức lớn dần, mỗi lần một đỉnh, theo thứ tự của các phần tử.
 
-::: proposition prop:spc-sweep (Một tập mức tốt)
+::: proposition prop:spc-sweep (Một tập mức tốt) {lean="none: Mathlib has no volume or conductance of a vertex set of a weighted graph, and no sweep over the level sets of a vector"}
 Cho $y \in \mathbb{R}^n$ với $y \ge 0$, $y \ne 0$ và $\operatorname{vol} \{ i : y_i > 0 \} \le \operatorname{vol} V / 2$. Khi đó có một tập mức $S_t = \{ i : y_i^2 > t \}$ với $0 \le t < \max_i y_i^2$ thỏa $\varphi(S_t) \le \sqrt{2 R(y)}$, trong đó $R$ là thương Rayleigh của @eq:spc-lambda2.
 :::
 

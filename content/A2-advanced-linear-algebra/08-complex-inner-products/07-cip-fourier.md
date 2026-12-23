@@ -46,7 +46,7 @@ A computer stores a signal as $N$ samples $x = (x_0, \dots, x_{N-1})$ in $\mathb
 $$ f_k(j) = \frac{\omega^{jk}}{\sqrt N} = \frac{e^{2\pi ijk/N}}{\sqrt N}, \qquad j = 0, \dots, N - 1 . $$
 Since $\omega^N = 1$, the vectors $f_k$ and $f_{k+N}$ are equal, so there are $N$ different vectors $f_0, \dots, f_{N-1}$. @fig:cip-opening draws them for $N = 8$.
 
-::: proposition prop:cip-dft-unitary (The Fourier basis is orthonormal)
+::: proposition prop:cip-dft-unitary (The Fourier basis is orthonormal) {lean="none: Mathlib has the discrete Fourier transform on ZMod N, but not the unitary matrix of the Fourier basis of C to the N"}
 For each $N \ge 1$, the vectors $f_0, \dots, f_{N-1}$ form an orthonormal basis of $\mathbb{C}^N$. So the $N \times N$ matrix $U$ with the entries $U_{jk} = \omega^{jk}/\sqrt N$, whose columns are the $f_k$, is unitary.
 :::
 

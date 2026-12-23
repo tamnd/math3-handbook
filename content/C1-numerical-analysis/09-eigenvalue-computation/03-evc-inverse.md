@@ -14,7 +14,7 @@ x = unit(y)           // x_{k+1} = y / ||y||
 rq = append(rq, Rayleigh(A, x))
 ```
 
-::: proposition prop:evc-inverse-rate (Rate of inverse iteration)
+::: proposition prop:evc-inverse-rate (Rate of inverse iteration) {lean="none: the proof needs the expansion of the iterates in a basis of eigenvectors and bounds of the angles, and it is long"}
 Let $A$ be diagonalizable, let $\lambda_j$ be the eigenvalue nearest to $\sigma$ and $\lambda_k$ the next nearest, with $\lvert \lambda_j - \sigma \rvert < \lvert \lambda_k - \sigma \rvert$, and let $x_0$ have a nonzero component along $v_j$. Then inverse iteration converges to the line of $v_j$, with
 $$ \sin \angle(x_m, v_j) \le C \, \Bigl\lvert \frac{\lambda_j - \sigma}{\lambda_k - \sigma} \Bigr\rvert^{m} . $$ {#eq:evc-inverse-rate}
 If $A$ is real symmetric, the bound @eq:evc-power-tan holds for the tangent with this ratio, and the Rayleigh quotient error falls by its square.
@@ -48,7 +48,7 @@ x = unit(luSolve(b, p, x)) // x_{k+1} solves (A - sigma_k I) y = x_k, scaled
 
 Each step needs a new factorization, which costs $\frac{2}{3} n^{3}$ flops for a dense matrix but only $O(n)$ for a tridiagonal one. For symmetric matrices the convergence is cubic.
 
-::: theorem thm:evc-rqi-cubic (Cubic convergence of the Rayleigh quotient iteration)
+::: theorem thm:evc-rqi-cubic (Cubic convergence of the Rayleigh quotient iteration) {lean="none: the proof is long: a bound of the Rayleigh quotient and an induction on the angles of the iterates"}
 Let $A$ be real symmetric with a simple eigenvalue $\lambda_j$, unit eigenvector $v_j$, and gap $g = \min_{i \ne j} \lvert \lambda_i - \lambda_j \rvert$, and let $M = 2(\lambda_{\max} - \lambda_{\min})/g$. Let $\theta_k = \angle(x_k, v_j)$ for the iterates of the Rayleigh quotient iteration, and suppose $M \tan^{2} \theta_0 < 1$. Then every shift $\sigma_k$ lies within $g/2$ of $\lambda_j$, and as long as no $\sigma_k$ equals $\lambda_j$,
 $$ \tan \theta_{k + 1} \le M \tan^{3} \theta_k . $$ {#eq:evc-rqi-cubic}
 :::

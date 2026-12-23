@@ -1,0 +1,86 @@
+---
+title: Signs of Gaussians
+---
+
+Let $A = (a_{ij})$ be a real $m \times n$ matrix. We look for signs $s_i, t_j \in \{-1, 1\}$ that make $\sum a_{ij} s_i t_j$ as large as possible. No fast method is known in general. An easier problem replaces each sign by a unit vector: maximize $\sum a_{ij} \langle u_i, v_j \rangle$ over unit vectors in a space of any dimension. This is a semidefinite program, and volume C4 solves such programs to any given precision in polynomial time. Signs are unit vectors in $\mathbb{R}^1$, so the second maximum is at least the first one. Grothendieck proved that it is larger by a constant factor at most, whatever the size of the matrix. The proof uses a Gaussian vector to turn unit vectors into signs.
+
+## The mean of a product of signs
+
+We write $\operatorname{sgn}(x) = 1$ for $x \ge 0$ and $\operatorname{sgn}(x) = -1$ for $x < 0$.
+
+::: lemma lem:rvd-sign-identity (The sign identity) {lean="none: a new tie, planned for this chapter"}
+Let $u$ and $v$ be unit vectors in $\mathbb{R}^d$, with the angle $\alpha = \arccos \langle u, v \rangle \in [0, \pi]$. Then
+$$ \mathbb{P}\big( \operatorname{sgn} \langle g, u \rangle \ne \operatorname{sgn} \langle g, v \rangle \big) = \frac{\alpha}{\pi} , \qquad \mathbb{E}\big[ \operatorname{sgn} \langle g, u \rangle \, \operatorname{sgn} \langle g, v \rangle \big] = \frac2\pi \arcsin \langle u, v \rangle . $$ {#eq:rvd-sign-identity}
+:::
+
+::: proof
+For $d = 1$ we have $v = \pm u$, and both formulas hold. Let $d \ge 2$. Only the projection of $g$ on a plane that contains $u$ and $v$ matters. In an orthonormal basis of that plane its two coordinates are independent with the law $N(0, 1)$ (@prop:lind-gaussian-linear), so its direction $\theta$ is uniform on the unit circle (@lem:rvd-direction). The sign of $\langle \theta, u \rangle$ is negative on a half circle, and the half circle for $v$ is the same one, turned by $\alpha$. The signs differ on two arcs of the length $\alpha$, up to end points. So the probability is $\frac{2\alpha}{2\pi} = \frac\alpha\pi$, as @fig:rvd-signs shows. The mean of the product is $1 - \frac{2\alpha}{\pi} = \frac2\pi \big( \frac\pi2 - \alpha \big)$, and $\frac\pi2 - \arccos s = \arcsin s$.
+:::
+
+::: figure fig:rvd-signs {fig=p8-rvd-signs width=0.62}
+The two lines orthogonal to $u$ and to $v$ cut the plane into four sectors. In the shaded sectors, each with the angle $\alpha$, the signs of $\langle g, u \rangle$ and $\langle g, v \rangle$ differ. Here $\alpha = 50$ degrees, so the signs differ with the probability $\frac{50}{180} = 0.278$.
+:::
+
+Without the arcsine the identity would solve the problem at once: the signs of $\langle g, u_i \rangle$ and $\langle g, v_j \rangle$ would give, in the mean, $\frac2\pi$ times the value for the vectors. Krivine's proof removes the arcsine. It first replaces the vectors by other unit vectors, whose inner products are sines of multiples of the old ones.
+
+## Grothendieck's inequality
+
+::: theorem thm:rvd-grothendieck (Grothendieck's inequality) {lean="none: not in Mathlib, and the proof needs infinite sums of tensor powers"}
+Let $A = (a_{ij})$ be a real $m \times n$ matrix with $\big\lvert \sum_{i,j} a_{ij} s_i t_j \big\rvert \le 1$ for all signs $s_i, t_j \in \{-1, 1\}$. Then for all unit vectors $u_1, \ldots, u_m, v_1, \ldots, v_n$ in a real Hilbert space
+$$ \Big\lvert \sum_{i,j} a_{ij} \langle u_i, v_j \rangle \Big\rvert \le K , \qquad K = \frac{\pi}{2 \log(1 + \sqrt2)} = 1.7822\ldots $$ {#eq:rvd-grothendieck}
+:::
+
+This is **Grothendieck's inequality**. The constant $K$ does not depend on $m$, on $n$ or on the space.
+
+::: proof
+*Step 1: new vectors.* The $m + n$ given vectors span a space of a finite dimension $d$, so we may assume that they are in $\mathbb{R}^d$. For $x \in \mathbb{R}^d$ and $q \ge 1$ let $x^{\otimes q}$ be the vector in $\mathbb{R}^{d^q}$ with the coordinates $x_{k_1} x_{k_2} \cdots x_{k_q}$ for $1 \le k_1, \ldots, k_q \le d$. It is the tensor $x \otimes \cdots \otimes x$ (@def:tp-tensor-product). The product of $q$ equal sums gives
+$$ \langle x^{\otimes q}, y^{\otimes q} \rangle = \sum_{k_1, \ldots, k_q} x_{k_1} y_{k_1} \cdots x_{k_q} y_{k_q} = \langle x, y \rangle^q . $$ {#eq:rvd-tensor-power}
+Let $c > 0$. The sine has the series $\sin(c s) = \sum_{q \text{ odd}} (-1)^{(q-1)/2} \frac{c^q}{q!} s^q$. Define two vectors with the parts, one for each odd $q$,
+$$ \Phi(x) = \Big( \sqrt{\tfrac{c^q}{q!}} \; x^{\otimes q} \Big)_{q \text{ odd}} , \qquad \Psi(y) = \Big( (-1)^{(q-1)/2} \sqrt{\tfrac{c^q}{q!}} \; y^{\otimes q} \Big)_{q \text{ odd}} . $$
+They are square summable sequences, so they are elements of the Hilbert space $\ell^2$, and by @eq:rvd-tensor-power
+$$ \langle \Phi(x), \Psi(y) \rangle = \sin( c \langle x, y \rangle ) , \qquad \lvert \Phi(x) \rvert^2 = \lvert \Psi(x) \rvert^2 = \sum_{q \text{ odd}} \frac{c^q}{q!} \lvert x \rvert^{2q} = \sinh c \quad \text{for } \lvert x \rvert = 1 . $$
+Choose $c$ with $\sinh c = 1$, that is, $c = \log(1 + \sqrt2)$. Then $U_i = \Phi(u_i)$ and $V_j = \Psi(v_j)$ are unit vectors with
+$$ \langle U_i, V_j \rangle = \sin( c \langle u_i, v_j \rangle ) , \qquad \lvert c \langle u_i, v_j \rangle \rvert \le c < 1 < \tfrac\pi2 . $$ {#eq:rvd-krivine-vectors}
+
+*Step 2: random signs.* The vectors $U_i$ and $V_j$ span a subspace of $\ell^2$ of dimension at most $m + n$. An orthonormal basis of it carries them to unit vectors in $\mathbb{R}^{m+n}$ with the same inner products. Let $g$ be a standard Gaussian vector there, and put $s_i = \operatorname{sgn} \langle g, U_i \rangle$ and $t_j = \operatorname{sgn} \langle g, V_j \rangle$. By @lem:rvd-sign-identity and @eq:rvd-krivine-vectors, $\mathbb{E}[s_i t_j] = \frac2\pi \arcsin \sin( c \langle u_i, v_j \rangle ) = \frac{2c}{\pi} \langle u_i, v_j \rangle$.
+
+*Step 3: the mean.* For every value of $g$, $\lvert \sum a_{ij} s_i t_j \rvert \le 1$. The mean satisfies the same bound:
+$$ 1 \ge \Big\lvert \mathbb{E} \sum_{i,j} a_{ij} s_i t_j \Big\rvert = \frac{2c}{\pi} \Big\lvert \sum_{i,j} a_{ij} \langle u_i, v_j \rangle \Big\rvert . $$
+So @eq:rvd-grothendieck holds with $K = \frac{\pi}{2c}$.
+:::
+
+::: example ex:rvd-two-by-two (A gap of the root of 2)
+Let $A$ have the rows $(1, 1)$ and $(1, -1)$. For signs $\sum a_{ij} s_i t_j = s_1 (t_1 + t_2) + s_2 (t_1 - t_2)$. One of the two brackets is $0$ and the other is $\pm 2$, so the maximum is $2$. For unit vectors the best $u_1$ and $u_2$ point along $v_1 + v_2$ and $v_1 - v_2$, and the value is $\lvert v_1 + v_2 \rvert + \lvert v_1 - v_2 \rvert$. The two squares have the sum $4$, so the value is at most $\sqrt{2 \cdot 4} = 2 \sqrt2$, with equality for orthogonal $v_1$ and $v_2$. The ratio of the two maxima is $\sqrt2$.
+:::
+
+So the best constant in Grothendieck's inequality is at least $1.414$. It is smaller than Krivine's number [@braverman2013], and its value is not known.
+
+## The largest cut
+
+The sign identity also gives an algorithm for graphs. Let a graph have the vertices $1, \ldots, N$ and the weights $w_{ij} \ge 0$ on its edges. The value of a cut into two parts is the weight of the edges between the parts. With signs for the parts the largest cut is
+$$ M = \max_{s \in \{-1, 1\}^N} \sum_{\text{edges } ij} w_{ij} \, \frac{1 - s_i s_j}{2} , \qquad M \le M_v = \max_{\lvert u_i \rvert = 1} \sum_{\text{edges } ij} w_{ij} \, \frac{1 - \langle u_i, u_j \rangle}{2} . $$ {#eq:rvd-cut}
+The second maximum is over unit vectors in $\mathbb{R}^N$, again a semidefinite program. Goemans and Williamson compute such vectors and put $s_i = \operatorname{sgn} \langle g, u_i \rangle$.
+
+::: proposition prop:rvd-rounding (The rounding of Goemans and Williamson) {lean="none: needs the sign identity first"}
+Let $u_1, \ldots, u_N$ be unit vectors with the value $M_v$ in @eq:rvd-cut. The random cut $s_i = \operatorname{sgn} \langle g, u_i \rangle$ has a mean value of at least $\beta M_v$, where
+$$ \beta = \min_{0 < \alpha \le \pi} \frac{2 \alpha}{\pi (1 - \cos \alpha)} = 0.8785\ldots $$ {#eq:rvd-cut-factor}
+So $\beta M_v \le M \le M_v$.
+:::
+
+::: proof
+By @lem:rvd-sign-identity an edge $ij$ is cut with the probability $\alpha_{ij} / \pi$, where $\alpha_{ij}$ is the angle between $u_i$ and $u_j$. By the definition of $\beta$ this is at least $\beta \, \frac{1 - \cos \alpha_{ij}}{2}$, also for $\alpha_{ij} = 0$. Multiply by $w_{ij} \ge 0$ and take the sum over the edges.
+
+The derivative of $F(\alpha) = \alpha / (1 - \cos \alpha)$ has the sign of $k(\alpha) = 1 - \cos \alpha - \alpha \sin \alpha$. Here $k(0) = 0$, $k(\pi) = 2$ and $k'(\alpha) = - \alpha \cos \alpha$. So $k$ decreases on $[0, \frac\pi2]$ and increases on $[\frac\pi2, \pi]$, and it has exactly one zero $\alpha_0$ in $(0, \pi)$. There $F$ has its minimum. Bisection gives $\alpha_0 = 2.3311$ and $\beta = \frac2\pi F(\alpha_0) = 0.87857$, the lowest point in @fig:rvd-cut.
+:::
+
+::: figure fig:rvd-cut {fig=p8-rvd-cut width=0.85}
+The factor $\frac{2 \alpha}{\pi (1 - \cos \alpha)}$ for angles from $40$ to $180$ degrees. The minimum $0.8786$ is at $133.6$ degrees.
+:::
+
+For the cycle with $5$ vertices the ratio is $0.8845$ (@exr:rvd-five-cycle). A bound for each edge is enough here, because the weights are nonnegative. In Grothendieck's inequality the $a_{ij}$ have both signs, so the proof needs Step 1.
+
+::: check chk:rvd-grothendieck
+1. What does @lem:rvd-sign-identity say for $u = v$ and for $u = -v$?
+2. Let $A$ be the $n \times n$ identity matrix. Compare the maximum over signs with the maximum over unit vectors.
+3. Where does the proof use that $c < \frac\pi2$?
+:::

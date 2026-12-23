@@ -13,6 +13,8 @@ Take the closed set $F = [0, 1]$ and the open set $G = (0, 1)$. Both get the mas
 $$ \lim_{s \to 0} \mu_s(F) = \tfrac12 < 1 = \delta_0(F) , \qquad \lim_{s \to 0} \mu_s(G) = \tfrac12 > 0 = \delta_0(G) . $$
 :::
 
+@fig:wconv-portmanteau draws the densities of $\mu_s$ together with the sets $F$ and $G$.
+
 ::: figure fig:wconv-portmanteau {fig=p3-wconv-portmanteau width=1.0 panels=2}
 The densities of $N(0, s^2)$ for $s = 0.5$, $0.2$ and $0.08$, clipped at the height $2$. The limit $\delta_0$ sits at $0$. (a) The closed set $F = [0, 1]$, with filled end points, contains $0$: its mass jumps up in the limit. (b) The open set $G = (0, 1)$, with hollow end points, misses $0$: its mass drops in the limit.
 :::
@@ -20,6 +22,8 @@ The densities of $N(0, s^2)$ for $s = 0.5$, $0.2$ and $0.08$, clipped at the hei
 ::: example ex:wconv-point-masses (Point masses that move)
 Let $x_n \to x$ in a metric space. Then $\delta_{x_n} \Rightarrow \delta_x$, since $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$ for each bounded continuous $f$. Take $x_n = 1/n$ and $x = 0$ on the line, and the set $A = (0, 1]$. Then $\delta_{1/n}(A) = 1$ for each $n$, but $\delta_0(A) = 0$. The boundary of $A$ is $\{0, 1\}$, and the limit puts its whole mass on it.
 :::
+
+@fig:wconv-boundary draws the point masses, the set $A$ and the values $\delta_{1/n}(A)$.
 
 ::: figure fig:wconv-boundary {fig=p3-wconv-boundary width=1.0 panels=2}
 (a) The atoms $1/n$ of the laws $\delta_{1/n}$, the set $A = (0, 1]$, open at $0$, and the atom of the limit $\delta_0$ at the boundary point $0$. (b) The values $\delta_{1/n}(A) = 1$ (filled), which do not tend to $\delta_0(A) = 0$ (dashed), and the values $f(1/n)$ of the continuous function $f(x) = \max(0, 1 - 2x)$ (hollow), which tend to $f(0) = 1$.

@@ -1,0 +1,37 @@
+---
+title: A thousand coins
+---
+
+Toss a fair coin 1,000 times, and let $H$ be the number of heads. Its mean is 500, its variance is 250, and its standard deviation is about 15.8. How probable are 600 heads or more?
+
+| method | what it uses | value for $\mathbb{P}(H \ge 600)$ |
+| --- | --- | --- |
+| Chebyshev (@thm:chebyshev-inequality) | the variance | at most $0.025$ |
+| Hoeffding (@thm:hoeffding) | the values lie in $[0, 1]$ | at most $e^{-20} \approx 2.1 \cdot 10^{-9}$ |
+| exact sum | the whole law | $1.4 \cdot 10^{-10}$ |
+
+Chebyshev's bound is wrong by eight powers of ten, and Hoeffding's bound loses only a factor of about 15. @fig:sgv-opening shows the bounds for all thresholds up to 620.
+
+## Which property is it?
+
+Which property of a coin gives a tail like $e^{-t^2}$? The proof of Hoeffding's inequality in P1 has the answer. It writes $\mathbb{P}(S \ge t) \le e^{-\lambda t}\,\mathbb{E}[e^{\lambda S}]$ and splits the last mean into a product over the independent terms. That the terms are bounded is used only once, for the bound $\mathbb{E}[e^{\lambda X}] \le e^{\lambda^2/8}$ of one centred coin $X$.
+
+So every variable with a bound of the form $\mathbb{E}[e^{\lambda X}] \le e^{a\lambda^2}$ will do as well. A Gaussian variable with mean 0 satisfies it with equality, and it is not bounded. Section 1.2 shows that for a variable with mean 0 it is a property of the tail: $\mathbb{P}(|X| \ge t)$ is at most of the order $e^{-ct^2}$ for some $c > 0$.
+
+## What is left without it?
+
+Now let $X_1, \ldots, X_n$ be independent waiting times with the exponential law with mean 1. One of them has the tail $\mathbb{P}(X_1 \ge s) = e^{-s}$. Their sum $S$ has the mean $n$ and the variance $n$. One large term makes a large sum: $\mathbb{P}(S \ge n + t) \ge \mathbb{P}(X_1 \ge n + t) = e^{-n-t}$. So no bound of the form $2e^{-ct^2/n}$ can hold for all $t$.
+
+But the central limit theorem says that $S$ looks like a Gaussian variable near its mean. So there must be two regimes. For $n = 1000$ the exact tail of $S$ is a finite sum, and the program of @sec:sgv-computing computes it.
+
+| $t$ | $50$ | $100$ | $200$ | $400$ | $1000$ |
+| --- | --- | --- | --- | --- | --- |
+| $\mathbb{P}(S \ge 1000 + t)$ | $5.9 \cdot 10^{-2}$ | $1.1 \cdot 10^{-3}$ | $1.3 \cdot 10^{-9}$ | $8.0 \cdot 10^{-30}$ | $6.8 \cdot 10^{-136}$ |
+| Gaussian tail with the variance $1000$ | $5.7 \cdot 10^{-2}$ | $7.8 \cdot 10^{-4}$ | $1.3 \cdot 10^{-10}$ | $5.7 \cdot 10^{-37}$ | $9.0 \cdot 10^{-220}$ |
+
+For $t = 50$ the two rows are close, and for $t = 1000$ they differ by 84 powers of ten. Bernstein's inequality in @sec:sgv-bernstein describes both regimes with one formula.
+
+::: check chk:sgv-opening
+1. What does Hoeffding's inequality give for at least 550 heads? The exact value is $8.7 \cdot 10^{-4}$.
+2. Let $X$ have the density $\frac{3}{2}|x|^{-4}$ for $|x| \ge 1$. For which $\lambda$ is $\mathbb{E}[e^{\lambda X}]$ finite? Can $X$ satisfy a bound $\mathbb{E}[e^{\lambda X}] \le e^{a\lambda^2}$?
+:::

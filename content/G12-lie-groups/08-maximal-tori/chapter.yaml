@@ -2,4 +2,4 @@ title: Maximal tori and the Weyl group
 budget: 36
 concepts: [topological-generator, compact-maximal-torus, weyl-group-of-torus, lie-group-rank, root-of-compact-group, regular-element-group]
 figures: [g12-mtor-opening, g12-mtor-kronecker, g12-mtor-tori, g12-mtor-normalizer, g12-mtor-degree, g12-mtor-su3, g12-mtor-roots, g12-mtor-weyl, g12-mtor-singular]
-sources: [weyl1925, weyl1926, hopf1940, hopfsamelson1941, samelson1941, stiefel1941, boreldesiebenthal1949, goto1949, hunt1956b, broeckertomdieck1985, bump2013, hall2015, knapp2023, mathlib2026]
+sources: [weyl1925, weyl1926, hopf1940, hopfsamelson1941, samelson1941, stiefel1941, boreldesiebenthal1949, goto1949, hunt1956b, weil1979, broeckertomdieck1985, bump2013, hall2015, knapp2023, mathlib2026]

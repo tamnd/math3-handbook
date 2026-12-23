@@ -1,7 +1,7 @@
 ---
 title: "Các cấu xạ phẳng"
 source: content/G13-schemes/11-flat-morphisms/index.md
-source_hash: "a4447488"
+source_hash: "8b2a821b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần các Chương 1 đến 5, 7 và 9 của cuốn sách này, và từ Chương 10 các lược đồ chính quy (@def:smo-regular) và các cấu xạ trơn (@def:smo-smooth). Các bó tựa mạch lạc (@def:qcoh-quasi-coherent) xuất hiện trong định nghĩa của tính phẳng. Công cụ chính là A7, Chương 12: các [[flat-ring-homomorphism|đồng cấu vành phẳng]], các [[faithfully-flat-module|môđun phẳng trung thành]], tính đi xuống và công thức chiều. @sec:flm-limits và @sec:flm-computing dùng các [[groebner-basis|cơ sở Gröbner]] (A7, Chương 13). @sec:flm-galois dùng nhóm Galois của một mở rộng trường (A5, Chương 6).
+Bạn cần các Chương 1 đến 5, 7 và 9 của cuốn sách này, và từ Chương 10 các lược đồ chính quy (@def:smo-regular) và các cấu xạ trơn (@def:smo-smooth). Các bó tựa mạch lạc (@def:qcoh-quasi-coherent) xuất hiện trong định nghĩa của tính phẳng. Công cụ chính là A7, Chương 12: các [[flat-ring-homomorphism|đồng cấu vành phẳng]], các [[faithfully-flat-module|môđun phẳng trung thành]], tính đi xuống và công thức chiều. @sec:flm-computing dùng các [[groebner-basis|cơ sở Gröbner]] (A7, Chương 13). @sec:flm-galois dùng nhóm Galois của một mở rộng trường (A5, Chương 6).
