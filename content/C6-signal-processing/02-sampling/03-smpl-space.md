@@ -8,7 +8,7 @@ The voltage of a microphone contains tones above $\frac F2$, and sampling folds 
 
 Let $\mathcal{B}_F$ be the set of all $f \in L^2(\mathbb{R})$ that are band-limited to $[-\frac F2, \frac F2]$. We always take their continuous forms. The [[plancherel-theorem|Plancherel theorem]] turns $\mathcal{B}_F$ into the space of all functions in $L^2(\mathbb{R})$ that are $0$ outside $J = [-\frac F2, \frac F2]$. That space is closed, so $\mathcal{B}_F$ is a closed subspace of $L^2(\mathbb{R})$.
 
-::: theorem thm:smpl-orthonormal (Orthonormal system of moved sinc functions)
+::: theorem thm:smpl-orthonormal (Orthonormal system of moved sinc functions) {lean="none: Mathlib has no Paley-Wiener space B_F of band-limited functions, so the complete orthonormal system of moved sinc functions has no statement there"}
 The functions $\varphi_n(t) = \sqrt F \operatorname{sinc}(Ft - n)$, $n \in \mathbb{Z}$, form a complete orthonormal system of $\mathcal{B}_F$. For $f \in \mathcal{B}_F$ the coefficients are samples:
 $$ \langle \varphi_n, f \rangle = \frac{1}{\sqrt F}\, f(n/F) . $$ {#eq:smpl-coefficient}
 :::
@@ -21,11 +21,11 @@ So the samples are the coordinates of $f$ in an orthonormal system. They are ind
 
 ## The ideal filter
 
-::: definition def:smpl-prefilter (Ideal filter before sampling)
+::: definition def:smpl-prefilter (Ideal filter before sampling) {lean="none: Mathlib has the Fourier transform on L^2 as an isometry, but the band projection P_F needs a cut off by an indicator inside L^2 between two transforms, which the Lean files do not define"}
 Let $P_F$ be the map that sends $f \in L^2(\mathbb{R})$ to the function with the transform $\hat f(\xi)\, \mathbf{1}_{[-F/2, F/2]}(\xi)$. A filter that is applied before the sampling at the rate $F$, to remove or weaken the frequencies above $\frac F2$, is an **anti-aliasing filter**, and $P_F$ is the ideal one.
 :::
 
-::: proposition prop:smpl-prefilter (Best approximation, and the cost of folding)
+::: proposition prop:smpl-prefilter (Best approximation, and the cost of folding) {lean="none: the best approximation and the folding error need the band projection P_F of def:smpl-prefilter with the Plancherel theorem on L^2, which the Lean files do not state"}
 Let $f \in L^2(\mathbb{R})$.
 
 1. For every $g \in \mathcal{B}_F$, $\lVert f - g \rVert^2 = \lVert f - P_F f \rVert^2 + \lVert P_F f - g \rVert^2$. So $P_F f$ is the only function of $\mathcal{B}_F$ that is nearest to $f$. The square of its error is $\int_{|\xi| > F/2} |\hat f(\xi)|^2 \, d\xi$, the energy outside the band.

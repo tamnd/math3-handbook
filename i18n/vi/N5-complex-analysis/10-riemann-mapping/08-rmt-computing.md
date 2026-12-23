@@ -1,7 +1,7 @@
 ---
 title: Tính ánh xạ
 source: content/N5-complex-analysis/10-riemann-mapping/08-rmt-computing.md
-source_hash: "c44ba4fe"
+source_hash: "c34ad439"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Cho $U \ne \mathbb{C}$ đơn liên và $a \in U$. Bắt đầu với một ánh 
 
 Điểm $c_n$ tồn tại vì $\mathbb{D} \setminus U_n$ đóng trong $\mathbb{D}$ và khác rỗng (nếu $U_n = \mathbb{D}$ thì ta có thể dừng). Căn bậc hai $s_n$ tồn tại theo @prop:rmt-square-root: ánh xạ $\varphi_{c_n}$ đơn ánh trên $U_n$ và không có không điểm ở đó, vì không điểm duy nhất $c_n$ của nó không thuộc $U_n$.
 
-::: lemma lem:rmt-koebe-step (Một bước)
+::: lemma lem:rmt-koebe-step (Một bước) {lean="none: needs the square root branches of the iteration of Koebe, which are not in the module"}
 Ánh xạ bước $T_n = \varphi_{w_n} \circ s_n$ đơn ánh trên $U_n$, ánh xạ $U_n$ vào $\mathbb{D}$, giữ cố định $0$, và
 $$ |T_n'(0)| = \frac{1 + r_n}{2 \sqrt{r_n}} = 1 + \frac{(1 - \sqrt{r_n})^2}{2 \sqrt{r_n}}. $$ {#eq:rmt-koebe-step}
 :::
@@ -34,7 +34,7 @@ Ba khẳng định đầu suy ra như trong chứng minh của @prop:rmt-onto, v
 
 Vậy mỗi bước nhân đạo hàm tại $a$ với một thừa số lớn hơn $1$, và thừa số này gần $1$ chỉ khi $r_n$ gần $1$. Bổ đề Schwarz cho các cận hai phía của đạo hàm cần tìm tại mỗi bước.
 
-::: proposition prop:rmt-koebe-bracket (Một khoảng kẹp cho đạo hàm)
+::: proposition prop:rmt-koebe-bracket (Một khoảng kẹp cho đạo hàm) {lean="none: rests on lem:rmt-koebe-step"}
 Cho $f$ là ánh xạ Riemann của $U$ với điểm gốc $a$. Khi đó với mọi $n$
 $$ |F_n'(a)| \le f'(a) \le \frac{|F_n'(a)|}{r_n}. $$ {#eq:rmt-koebe-bracket}
 :::
@@ -43,7 +43,7 @@ $$ |F_n'(a)| \le f'(a) \le \frac{|F_n'(a)|}{r_n}. $$ {#eq:rmt-koebe-bracket}
 Ánh xạ $F_n \circ f^{-1}$ đưa $\mathbb{D}$ vào $\mathbb{D}$ và $0$ tới $0$. Theo bổ đề Schwarz (@thm:conf-schwarz-lemma), đạo hàm $F_n'(a)/f'(a)$ của nó tại $0$ có môđun không vượt quá $1$. Đây là bất đẳng thức bên trái. Đĩa $D(0, r_n)$ nằm trong $U_n$, nên $z \mapsto f(F_n^{-1}(r_n z))$ đưa $\mathbb{D}$ vào $\mathbb{D}$ và $0$ tới $0$. Đạo hàm của nó tại $0$ là $r_n f'(a) / F_n'(a)$, và bổ đề Schwarz cho bất đẳng thức bên phải.
 :::
 
-::: theorem thm:rmt-koebe-converges (Phép lặp Koebe hội tụ)
+::: theorem thm:rmt-koebe-converges (Phép lặp Koebe hội tụ) {lean="none: rests on prop:rmt-koebe-bracket"}
 Trong @alg:rmt-koebe, $r_n \to 1$. Cho $\theta_n$ là một acgumen của $F_n'(a)$. Khi đó $e^{-i\theta_n} F_n \to f$ đều địa phương trên $U$, trong đó $f$ là ánh xạ Riemann với điểm gốc $a$.
 :::
 

@@ -31,7 +31,7 @@ on $(2, 386)$ degrees of freedom, with the p-value 0.044. The evidence for diffe
 
 ## The hierarchy of a model
 
-::: proposition prop:linm-interaction (Interactions with a categorical predictor)
+::: proposition prop:linm-interaction (Interactions with a categorical predictor) {lean="none: Mathlib has orthogonal projections, but not design matrices built from indicators and interactions, nor the least squares fit of a line to each level"}
 Let a categorical predictor have $G$ levels with the indicators $d_1, \ldots, d_G$, and let the predictor $x$ take at least two values in each level.
 
 1. The design $[\mathbf{1} \ d_2 \cdots d_G \ x \ x d_2 \cdots x d_G]$ has the same column space as $[d_1 \cdots d_G \ x d_1 \cdots x d_G]$. Its least squares fit is the least squares line of each level fitted to the data of that level only.

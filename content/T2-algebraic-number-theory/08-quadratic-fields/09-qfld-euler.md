@@ -8,7 +8,7 @@ In 1772 Euler remarked that $x^2 - x + 41$ is a prime for $x = 1, \dots, 40$ [@e
 
 The value $n^2 + n + q$ is the norm of $n + \omega$ with $\omega = (1 + \sqrt{1 - 4q})/2$. If all values up to some bound are primes, then small primes do not divide a norm, so they are inert. A field with no small ideals has few classes.
 
-::: theorem thm:qfld-rabinowitsch (Rabinowitsch)
+::: theorem thm:qfld-rabinowitsch (Rabinowitsch) {lean="none: the criterion of Rabinowitsch needs class number one for the discriminant 1 minus 4q and the splitting of small primes, a long proof that Mathlib does not have"}
 Let $q \geq 2$ be an integer for which $d = 1 - 4q$ is a fundamental discriminant. Then $n^2 + n + q$ is a prime for all integers $0 \leq n \leq q - 2$ if and only if $h(d) = 1$.
 :::
 
@@ -36,7 +36,7 @@ The fundamental discriminants $1 - 4q$ with $q \geq 2$ and class number $1$ in t
 
 Is there a larger $q$, with $1 - 4q$ fundamental, for which $n^2 + n + q$ is a prime for all $0 \leq n \leq q - 2$? By the theorem this asks for another field with class number $1$. The answer took more than a century, and we state it without a proof.
 
-::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark)
+::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark) {lean="none: Mathlib does not have the theorem of Heegner, Baker and Stark"}
 There are exactly nine imaginary quadratic fields with class number $1$. Their discriminants are
 $$ -3, \ -4, \ -7, \ -8, \ -11, \ -19, \ -43, \ -67, \ -163 . $$
 :::

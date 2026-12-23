@@ -6,7 +6,7 @@ The argument principle turns the count of zeros into an integral, or into a chan
 
 ## Power sums of the zeros
 
-::: theorem thm:argp-power-sums (Sums over the zeros)
+::: theorem thm:argp-power-sums (Sums over the zeros) {lean="none: rests on thm:argp-argument-principle"}
 Let $f$ and $g$ be holomorphic on an open set $U$, and let $\gamma$ be a closed curve that runs once around a bounded region $D$ with $\bar D \subseteq U$. Suppose that $f$ has no zero on $\gamma^*$, and let $z_1, \dots, z_N$ be its zeros in $D$, repeated by their orders. Then
 $$ \frac{1}{2\pi i} \oint_\gamma g(z) \, \frac{f'(z)}{f(z)} \, dz = \sum_{j = 1}^{N} g(z_j) . $$ {#eq:argp-sums}
 In particular, the power sums $s_p = z_1^p + \dots + z_N^p$ are $s_p = \frac{1}{2\pi i} \oint_\gamma z^p f'(z)/f(z) \, dz$, and $s_0 = N$.

@@ -90,5 +90,5 @@ Hãy chứng minh @lem:anex-geometric trong Lean cho các số nguyên $0 \le n 
 ## Thảo luận
 
 - Hãy dùng một hình vẽ để giải thích cho một người bạn vì sao chuyến đi với các bước $e(n\alpha)$ không ra khỏi một đĩa.
-- “Các số nguyên tố không nhìn thấy tỉ lệ vàng.” Định lý nào nói điều này?
+- “Các số nguyên tố không nhìn thấy tỉ số vàng.” Định lý nào nói điều này?
 - Dự án: chiếu các tổng riêng của $e(n^2\alpha)$ thành một đoạn phim với $\alpha$ gần $\frac13$. Bạn thấy gì?

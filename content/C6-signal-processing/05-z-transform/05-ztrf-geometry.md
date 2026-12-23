@@ -6,7 +6,7 @@ An old record hums at 50 Hz, the frequency of the power line. Where do we put ze
 
 ## Reading a gain with a ruler
 
-::: proposition prop:ztrf-distances (Gain from distances)
+::: proposition prop:ztrf-distances (Gain from distances) {lean="none: the gain and the phase from the distances to the zeros and poles need the factored transfer function on the unit circle, which has no short proof from Mathlib"}
 Let $H = B/A$ be a stable recursion in lowest terms, and let $b_K$ be the first tap that is not $0$. Let $\zeta_1, \dots, \zeta_{M-K}$ be the zeros and $p_1, \dots, p_N$ the poles in $\mathbb{C} \setminus \{0\}$, each written as often as its order. Then
 $$ |\hat h(\omega)| = |b_K|\, \frac{\prod_i |e^{i\omega} - \zeta_i|}{\prod_j |e^{i\omega} - p_j|} . $$ {#eq:ztrf-distances}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Không điểm của mã cyclic"
 source: content/D5-coding-theory/06-cyclic-codes/04-cycc-zeros.md
-source_hash: "5a2f8a29"
+source_hash: "71e810bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $C$ là một mã cyclic độ dài $n$ trên $\mathbb{F}_q$ với đa thứ
 
 Các phần tử $\alpha^i$ với $i \in T$ được gọi là các không điểm của $C$.
 
-::: theorem thm:cycc-zeros (Xác định mã từ các không điểm)
+::: theorem thm:cycc-zeros (Xác định mã từ các không điểm) {lean="none: rests on prop:ffc-coset-degree"}
 Cho $\gcd(n, q) = 1$, và cho $C$ là một mã cyclic độ dài $n$ trên $\mathbb{F}_q$ với tập xác định $T$.
 
 1. Tập $T$ là hợp của các lớp kề chia đường tròn của $q$ modulo $n$, $g = \prod_{i \in T} (x - \alpha^i)$, và $\dim C = n - \lvert T \rvert$.
@@ -34,7 +34,7 @@ Tập xác định phụ thuộc vào $\alpha$. Nếu $\alpha' = \alpha^u$ với
 
 ## Mã Hamming
 
-::: proposition prop:cycc-hamming-cyclic (Mã Hamming nhị phân là mã cyclic)
+::: proposition prop:cycc-hamming-cyclic (Mã Hamming nhị phân là mã cyclic) {lean="none: rests on thm:cycc-zeros"}
 Cho $m \ge 2$, $n = 2^m - 1$, và cho $\alpha$ là một phần tử sinh của $\mathbb{F}_{2^m}^\times$. Mã cyclic nhị phân độ dài $n$ với tập xác định $K_1 = \{1, 2, 4, \dots, 2^{m-1}\}$ tương đương với $\operatorname{Ham}(m, 2)$.
 :::
 
@@ -54,7 +54,7 @@ Cho $\alpha$ là một nghiệm của đa thức $g$ này. Khi đó tập xác �
 Các số mũ $i$ của các nghiệm $\alpha^i$ của $x^{15} - 1$ (trái) và của $x^{23} - 1$ (phải). Các điểm tô đậm tạo thành tập xác định của mã Hamming độ dài 15 và của mã Golay cyclic. Đường khép kín đi theo phép nhân với 2.
 :::
 
-::: proposition prop:cycc-golay-cyclic (Mã Golay nhị phân là mã cyclic)
+::: proposition prop:cycc-golay-cyclic (Mã Golay nhị phân là mã cyclic) {lean="none: needs an explicit permutation of the 23 positions that maps one code onto the other; it is not in the module"}
 Mã cyclic nhị phân độ dài 23 với đa thức sinh trong @eq:cycc-golay-g tương đương với mã Golay $\mathcal{G}_{23}$ của @def:hgol-golay.
 :::
 

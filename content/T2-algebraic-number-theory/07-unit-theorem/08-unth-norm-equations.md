@@ -6,7 +6,7 @@ T1 describes the solutions of $x^2 - dy^2 = m$ by classes: finitely many solutio
 
 Let $E_1 = \{ u \in \mathcal{O}_K^{\times} : \operatorname{N}(u) = 1 \}$. This is a subgroup of $\mathcal{O}_K^{\times}$ of index $1$ or $2$, because units have the norm $1$ or $-1$ (@prop:nrmd-units). If $\operatorname{N}(\alpha) = m$ and $u \in E_1$, then $\operatorname{N}(\alpha u) = m$. So $E_1$ acts on the solutions, and we call the sets $\alpha E_1$ *classes*.
 
-::: proposition prop:unth-norm-equation (Norm equations have finitely many classes)
+::: proposition prop:unth-norm-equation (Norm equations have finitely many classes) {lean="none: the finite number of classes of solutions of a norm equation needs the unit theorem together with the finiteness of the ideals of a given norm, a long proof that Mathlib does not have"}
 Let $m \neq 0$ be an integer. The solutions $\alpha \in \mathcal{O}_K$ of $\operatorname{N}(\alpha) = m$ form finitely many classes $\alpha E_1$. The map $\alpha E_1 \mapsto (\alpha)$ is a bijection from the classes to the ideals of $\mathcal{O}_K$ of norm $\lvert m\rvert$ that have a generator of norm $m$.
 :::
 

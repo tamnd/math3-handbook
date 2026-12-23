@@ -91,7 +91,7 @@ $$ \lVert R(z) \rVert \sim \frac{e^{a}}{2 a} \qquad (a = \operatorname{Re} z \to
 như @exr:ubd-resolvent-norm cho thấy (@fig:ubd-resolvent). Vậy $\lVert R(z) \rVert$ rất lớn, dù phổ là rỗng. Với một toán tử chuẩn tắc bị chặn, và với các toán tử tự liên hợp của Chương 4, $\lVert R(z) \rVert = 1 / \operatorname{dist}(z, \sigma(A))$.
 
 ::: figure fig:ubd-resolvent {fig=n12-ubd-resolvent width=0.85}
-Chuẩn của giải thức $R(z)$ của $A_0$ theo $a = \operatorname{Re} z$, trên thang logarit. Các đường cong đứt nét là $e^{a}/(2a)$ và $1/|a|$, và chấm là chuẩn $2/\pi$ của toán tử Volterra.
+Chuẩn của giải thức $R(z)$ của $A_0$ theo $a = \operatorname{Re} z$, trên thang lôgarit. Các đường cong đứt nét là $e^{a}/(2a)$ và $1/|a|$, và chấm là chuẩn $2/\pi$ của toán tử Volterra.
 :::
 
 ::: check chk:ubd-spectrum

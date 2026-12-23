@@ -8,7 +8,7 @@ In practice $N$ can be many millions. Then we cannot store a matrix with normal 
 
 The scanner chooses frequencies, so its matrix consists of rows of the Fourier matrix. A product with it costs one fast Fourier transform.
 
-::: proposition prop:cpsr-fourier (Random frequencies, stated)
+::: proposition prop:cpsr-fourier (Random frequencies, stated) {lean="none: the book states this result without a proof, and its proof needs chaining bounds for random processes that Mathlib does not have"}
 There is a constant $C$ with the following property. Let $0 < \delta < 1$ and $m \ge C \delta^{-2} k (\log N)^4$. Choose $m$ frequencies $j_1, \dots, j_m$ from $\{0, \dots, N - 1\}$, independently and with equal probabilities, and let $A$ have the entries $\frac{1}{\sqrt m} e^{-2\pi i j_l n/N}$ for $1 \le l \le m$ and $0 \le n < N$. Then $\delta_k \le \delta$ with probability at least $1 - N^{-(\log N)^3}$.
 :::
 
@@ -86,7 +86,7 @@ func Threshold(a [][]float64, y []float64, k, n int) []float64 {
 ```
 :::
 
-::: theorem thm:cpsr-hard-thresholding (The error of iterative hard thresholding)
+::: theorem thm:cpsr-hard-thresholding (The error of iterative hard thresholding) {lean="none: the error of iterative hard thresholding needs the best k-term approximation as an operator and the bound for products of sparse vectors, which the Lean files do not state"}
 Let $3k \le N$, let $x \in \mathbb{K}^N$ be $k$-sparse, and let $y = Ax + e$. Then the vectors in @eq:cpsr-hard satisfy
 $$ \lVert x_{n+1} - x \rVert \le 2 \delta_{3k} \lVert x_n - x \rVert + 2 \sqrt{1 + \delta_{2k}} \, \lVert e \rVert . $$ {#eq:cpsr-hard-error}
 If $\delta_{3k} < \frac12$ and $e = 0$, then $x_n \to x$.

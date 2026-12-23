@@ -1,0 +1,13 @@
+---
+title: "Other sieves"
+---
+
+This section looks ahead to the planned volume T9 (Sieve Methods). No later chapter needs it.
+
+## The sieves of Brun and Selberg {#sec:anls-t9-link}
+
+The sieve of @thm:anls-sieve needs an interval, because $S(\alpha)$ is a sum over an interval of integers. The sieves of T9 start from the inclusion and exclusion of divisors, and they work for every sequence with known counts in the classes 0 modulo $d$: for example $n^2 + 1$, or $p + 2$ for primes $p$.
+
+Brun's sieve cuts the inclusion and exclusion after a fixed number of prime factors. Selberg's sieve replaces $\sum_{d \mid n} \mu(d)$ by a square $\big(\sum_{d \mid n} \lambda_d\big)^2$ with $\lambda_1 = 1$ and $\lambda_d = 0$ for $d > Q$, and it chooses the real numbers $\lambda_d$ so that the sum over $n$ is least. The minimum has the main term $\frac NL$, with the same $L$ as in @eq:anls-sieve. The two methods are dual to each other in the sense of @lem:anls-duality.
+
+Both sieves lose a factor 2 for the primes. T9 explains this limit, which is called the parity problem.

@@ -141,7 +141,7 @@ Vế phải tiến tới $0$ khi $R \to \infty$, còn vế trái tăng theo $R$.
 $$ \int_{B_2^+} \partial_i u \, \partial_n \chi \, dx = -\int_{B_2^+} u \, \partial_{in} \chi \, dx = \int_{B_2^+} \partial_n u \, \partial_i \chi \, dx = -\int_{B_2^+} \partial_{in} u \, \chi \, dx , $$
 và theo @cor:esb-green, tích phân đầu và tích phân cuối sai khác nhau đúng bằng tích phân của $\partial_i u \, \chi$ trên phần biên phẳng. Vậy mọi đạo hàm cấp một của $\tilde u$ thuộc $W^{1,n}(B_2)$.
 2. Bên dưới mặt phẳng, $D^2 \tilde u(x) = -S \, D^2 u(Sx) \, S$. Vậy $-\tilde A : D^2 \tilde u = \tilde f$ với $\tilde A(x) = S A(Sx) S$ và $\tilde f(x) = -f(Sx)$ khi $x_n < 0$. Ma trận $S$ trực giao, nên $\tilde A(x)$ có các giá trị riêng của $A(Sx)$.
-3. Định lý @thm:eks-holder đúng với $\tilde u$ trong $B_2$. Ta có $\sup_{B_2} |\tilde u| = \sup_{B_2^+} |u|$ và $\lVert \tilde f \rVert_{L^n(B_2)} \le 2 \lVert f \rVert_{L^n(B_2^+)}$.
+3. Khẳng định của @thm:eks-holder đúng với $\tilde u$ trong $B_2$. Ta có $\sup_{B_2} |\tilde u| = \sup_{B_2^+} |u|$ và $\lVert \tilde f \rVert_{L^n(B_2)} \le 2 \lVert f \rVert_{L^n(B_2^+)}$.
 4. Nói chung là không. Các phần tử $a_{in}$ với $i < n$ đổi dấu tại mặt phẳng. Chúng chỉ liên tục ở đó nếu chúng bằng $0$ trên mặt phẳng. Các ước lượng Schauder cần các hệ số liên tục Hölder, nên ở đó phép phản xạ chỉ dùng được với các ma trận đặc biệt như $I$. Trong chương này, một bước nhảy của các hệ số không gây hại gì.
 :::
 

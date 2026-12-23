@@ -1,0 +1,10 @@
+key: demailly2012
+type: book
+authors: [Jean-Pierre Demailly]
+title: Complex Analytic and Differential Geometry
+publisher: Université de Grenoble I, open version of 21 June 2012
+address: Grenoble
+year: 2012
+url: https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/agbook.pdf
+open: true
+note: Chapter VI has the theory of Hodge on compact Riemannian manifolds, with the proof of the isomorphism between harmonic forms and cohomology.

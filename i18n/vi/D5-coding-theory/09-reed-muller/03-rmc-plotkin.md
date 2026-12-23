@@ -1,7 +1,7 @@
 ---
 title: "Phép dựng (u | u + v)"
 source: content/D5-coding-theory/09-reed-muller/03-rmc-plotkin.md
-source_hash: "c18262de"
+source_hash: "fbf82570"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Nếu một trong hai mã là $\{0\}$ thì khoảng cách của nó không có n
 
 ## Công thức đệ quy
 
-::: proposition prop:rmc-recursion (Mã Reed-Muller từ các mã ngắn hơn)
+::: proposition prop:rmc-recursion (Mã Reed-Muller từ các mã ngắn hơn) {lean="none: needs the split of a Boolean polynomial by its last variable and a new numbering of the points of the cube; the proof is long"}
 Cho $1 \le r \le m - 1$. Khi đó $\operatorname{RM}(r, m)$ là mã @eq:rmc-uuv với $C_1 = \operatorname{RM}(r, m - 1)$ và $C_2 = \operatorname{RM}(r - 1, m - 1)$.
 :::
 
@@ -45,7 +45,7 @@ với $g$ và $h$ là đa thức theo các biến $x_1, \dots, x_{m-1}$. Khi đ�
 Các mã $\operatorname{RM}(r, m)$ với $m \le 5$. Mỗi mã bên trong tam giác là mã $(u \mid u + v)$ của hai mã ở phía trên nó, $u$ lấy từ bên phải và $v$ lấy từ bên trái. Cạnh trái gồm các mã lặp, còn cạnh phải gồm các toàn không gian.
 :::
 
-::: theorem thm:rmc-distance (Khoảng cách tối thiểu)
+::: theorem thm:rmc-distance (Khoảng cách tối thiểu) {lean="none: rests on prop:rmc-recursion"}
 Với $0 \le r \le m$, khoảng cách tối thiểu của $\operatorname{RM}(r, m)$ là $2^{m-r}$.
 :::
 
@@ -69,7 +69,7 @@ Mã đối ngẫu có số chiều $2^m - \sum_{i \le r} \binom{m}{i} = \sum_{i 
 
 Với $m = 2r + 1$ ta có $m - r - 1 = r$, nên mã $\operatorname{RM}(r, 2r + 1)$ là tự đối ngẫu (@def:lcod-self-dual). Ví dụ là $\operatorname{RM}(1, 3)$ và $\operatorname{RM}(2, 5)$.
 
-::: proposition prop:rmc-extended-hamming (Các mã Hamming mở rộng)
+::: proposition prop:rmc-extended-hamming (Các mã Hamming mở rộng) {lean="none: rests on prop:hgol-modify"}
 Cho $m \ge 2$. Khi đó $\operatorname{RM}(m - 2, m)$ là mã mở rộng của mã Hamming nhị phân $\operatorname{Ham}(m, 2)$. Bit chẵn lẻ là chữ cái tại điểm 0.
 :::
 

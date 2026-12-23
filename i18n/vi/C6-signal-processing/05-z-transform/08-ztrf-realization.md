@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn các hệ số"
 source: content/C6-signal-processing/05-z-transform/08-ztrf-realization.md
-source_hash: "f1d4b253"
+source_hash: "d6347734"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Quả vậy, $s_k = i\Omega_c \cos(\theta_k - i\mu)$, và $\cos(8\theta_k - 8i\m
 
 ## Hai dạng của một bộ lọc
 
-::: definition def:ztrf-sections (Dạng trực tiếp, khâu bậc hai)
+::: definition def:ztrf-sections (Dạng trực tiếp, khâu bậc hai) {lean="none: the direct form and the second-order sections are a description of a computation, a cascade of recursions with real coefficients, and not a mathematical statement to state in Lean"}
 *Dạng trực tiếp* của một bộ lọc đệ quy tính @eq:ztrf-recursion đúng như công thức đã viết. Một **khâu bậc hai** là một bộ lọc đệ quy với $M \le 2$, $N \le 2$ và các hệ số thực. Một bộ lọc chia thành các khâu cho tín hiệu đi qua nhiều khâu, hết khâu này đến khâu khác.
 :::
 
@@ -59,7 +59,7 @@ Các cực điểm của bộ lọc bậc 8 ở gần $z = 1$, cùng một phầ
 
 ## Một cực điểm dịch chuyển bao xa
 
-::: proposition prop:ztrf-sensitivity (Sự dịch chuyển của một nghiệm đơn)
+::: proposition prop:ztrf-sensitivity (Sự dịch chuyển của một nghiệm đơn) {lean="none: the motion of a simple root under small changes of the coefficients needs the implicit function theorem for polynomials with a bound in a disc, which Mathlib does not give in this form"}
 Cho $P(z) = z^N + c_1 z^{N-1} + \dots + c_N$ có nghiệm đơn $p$ và các nghiệm khác $p_2, \dots, p_N$. Có $\varepsilon_0 > 0$, $\rho > 0$ và $C$ với tính chất sau. Nếu các hệ số đổi thành $c_k + e_k$ với $\varepsilon = \max_k |e_k| \le \varepsilon_0$ thì đa thức mới có đúng một nghiệm $\tilde p$ với $|\tilde p - p| < \rho$, và
 $$ \Big|\, \tilde p - p + \frac{\sum_{k=1}^{N} e_k\, p^{N-k}}{\prod_{j=2}^{N} (p - p_j)} \,\Big| \le C \varepsilon^2 . $$ {#eq:ztrf-sensitivity}
 :::

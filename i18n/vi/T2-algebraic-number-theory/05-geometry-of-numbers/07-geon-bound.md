@@ -1,7 +1,7 @@
 ---
 title: "Cận Minkowski"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/07-geon-bound.md
-source_hash: "162c28f4"
+source_hash: "2f91c879"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w
 và $a^2 - \lvert ab \rvert + b^2$ là một số nguyên dương, vì nó ít nhất là $\frac12(a^2 + b^2) > 0$.
 :::
 
-::: algorithm alg:geon-short (Một phần tử ngắn nhất của một iđêan)
+::: algorithm alg:geon-short (Một phần tử ngắn nhất của một iđêan) {lean="none: đầu vào là dạng chuẩn Hermite của một iđêan, mà Mathlib không có"}
 Đầu vào: một iđêan khác không $\mathfrak{a}$ của vành các số nguyên của một trường bậc hai ảo, ở dạng chuẩn Hermite. Đầu ra: một cơ sở rút gọn $v, w$ của $\mathfrak{a}$, nên $v$ là một phần tử có chuẩn nhỏ nhất.
 
 ```go file=examples/T2/lattice/lattice.go region=short

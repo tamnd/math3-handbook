@@ -1,7 +1,7 @@
 ---
 title: "Một bộ lọc biết học"
 source: content/C6-signal-processing/04-filters/08-fltr-lms.md
-source_hash: "b0cc5efe"
+source_hash: "682b47a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Chương trình là `examples/C6/filters/lms.go`. Mỗi mẫu tốn $2L + 1$ ph�
 
 Phân tích sẽ gọn nếu các cặp $(x_n, d[n])$ độc lập với các $n$ khác nhau. Với một bộ lọc thực tế, điều này không đúng, vì $x_n$ và $x_{n+1}$ có chung $L - 1$ mẫu. Kết quả vẫn mô tả tốt các bước nhỏ.
 
-::: proposition prop:fltr-lms-mean (Trung bình của các hệ số)
+::: proposition prop:fltr-lms-mean (Trung bình của các hệ số) {lean="none: the mean of the LMS taps needs the independence of the data from the past taps and the expectation of a recursion of random vectors, which has no short proof from Mathlib"}
 Cho các cặp $(x_n, d[n])$, $n \ge 0$, độc lập và cùng phân phối, với các moment bậc hai hữu hạn. Cho $R = \mathbb{E}\, [x_n x_n^{\mathsf T}]$ xác định dương, và đặt $h^* = R^{-1}\, \mathbb{E}\, [d[n]\, x_n]$. Với một điểm bắt đầu cố định $h_0$, các hệ số của @eq:fltr-lms thỏa mãn
 $$ \mathbb{E}\, h_n - h^* = (I - \mu R)^n\, (h_0 - h^*) . $$ {#eq:fltr-lms-mean}
 Vậy $\mathbb{E}\, h_n \to h^*$ với mọi điểm bắt đầu $h_0$ khi và chỉ khi $0 < \mu < \frac{2}{\lambda_{\max}}$, trong đó $\lambda_{\max}$ là trị riêng lớn nhất của $R$.

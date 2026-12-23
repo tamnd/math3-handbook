@@ -82,7 +82,7 @@ The perturbation result of Mirsky, @thm:svdc-mirsky, gives the bound in one line
 
 ## Two corollaries
 
-::: corollary cor:eym-ky-fan (Ky Fan norms)
+::: corollary cor:eym-ky-fan (Ky Fan norms) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no Ky Fan norms and no Eckart-Young theorem"}
 For $1 \le j \le \nu$ and $0 \le k < \nu$,
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{(j)} = \sigma_{k+1} + \sigma_{k+2} + \dots + \sigma_{k+j} , $$
 where $\sigma_i = 0$ for $i > \nu$.
@@ -92,7 +92,7 @@ where $\sigma_i = 0$ for $i > \nu$.
 The Ky Fan $j$-norm is $\Phi(\sigma(A))$ for $\Phi(x)$ the sum of the $j$ largest $\lvert x_i \rvert$. This $\Phi$ is a symmetric gauge function, and @thm:eym-mirsky-approximation applies. The $j$ largest entries of $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$ are $\sigma_{k+1}, \dots, \sigma_{k+j}$.
 :::
 
-::: corollary cor:eym-nuclear (Nuclear and Schatten norms)
+::: corollary cor:eym-nuclear (Nuclear and Schatten norms) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear or Schatten norms"}
 For $0 \le k < \nu$ and $1 \le p < \infty$,
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_* = \sum_{j > k} \sigma_j , \qquad \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{S_p} = \Bigl( \sum_{j > k} \sigma_j^p \Bigr)^{1/p} . $$ {#eq:eym-nuclear}
 :::
@@ -105,7 +105,7 @@ The Schatten $p$-norm is the $p$-norm of $\sigma(A)$, a symmetric gauge function
 
 The minimizer need not be unique. For $A = \operatorname{diag}(2, 1)$ and $k = 1$, every $B = \operatorname{diag}(b, 0)$ with $1 \le b \le 3$ has $\lVert A - B \rVert_2 = 1$, the least value (@exr:eym-two-norm-unique). If $\sigma_k = \sigma_{k+1}$, the truncated SVD itself is not unique. In the Frobenius norm these are the only failures.
 
-::: theorem thm:eym-frobenius-unique (Uniqueness in the Frobenius norm)
+::: theorem thm:eym-frobenius-unique (Uniqueness in the Frobenius norm) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no truncation A_k and no Eckart-Young theorem"}
 Let $1 \le k < \nu$ and $\sigma_k > \sigma_{k+1}$. If $\operatorname{rank} B \le k$ and $\lVert A - B \rVert_F = \lVert A - A_k \rVert_F$, then $B = A_k$.
 :::
 

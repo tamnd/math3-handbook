@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp thứ nhất của định lý lớn Fermat"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/06-cyfd-first-case.md
-source_hash: "30789cfe"
+source_hash: "9ae42891"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,13 @@ Với một số nguyên tố lẻ $p$, người ta chia định lý lớn Ferma
 
 Với $p$ nhỏ, ta có thể thử một đồng dư. Một lập phương là $0$ hoặc $\pm1$ modulo $9$. Nếu $3 \nmid xyz$ thì $x^3 + y^3$ là $0$ hoặc $\pm2$ modulo $9$, và $z^3$ là $\pm1$. Vậy trường hợp thứ nhất đúng với $p = 3$. Tương tự, một lũy thừa bậc năm là $0$, $\pm1$ hoặc $\pm7$ modulo $25$. Nếu $5 \nmid xyz$ thì $x^5 + y^5$ là $0$, $\pm2$, $\pm6$, $\pm8$ hoặc $\pm14$, và không số nào trong đó là $\pm1$ hay $\pm7$ modulo $25$. Nhưng với $p = 7$, đồng dư modulo $49$ có nghiệm (@exr:cyfd-forty-nine). Vậy ta cần một ý tưởng tốt hơn.
 
-::: theorem thm:cyfd-first-case (Kummer: trường hợp thứ nhất cho một số nguyên tố chính quy)
+::: theorem thm:cyfd-first-case (Kummer: trường hợp thứ nhất cho một số nguyên tố chính quy) {lean="none: trường hợp thứ nhất của Fermat cho các số nguyên tố chính quy là một lập luận dài với bổ đề Kummer về đơn vị, mà Mathlib không có"}
 Cho $p$ là một số nguyên tố chính quy. Khi đó không có các số nguyên $x, y, z$ với $x^p + y^p = z^p$ và $p \nmid xyz$.
 :::
 
 ## Các iđêan nguyên tố cùng nhau
 
-::: lemma lem:cyfd-coprime (Các nhân tử nguyên tố cùng nhau)
+::: lemma lem:cyfd-coprime (Các nhân tử nguyên tố cùng nhau) {lean="none: tính nguyên tố cùng nhau của các iđêan sinh bởi x cộng một lũy thừa của căn của đơn vị nhân y cần số học iđêan trong vành các số nguyên chia đường tròn, một chứng minh dài mà Mathlib không có"}
 Cho $x$ và $y$ là các số nguyên nguyên tố cùng nhau với $p \nmid x + y$. Khi đó các iđêan $(x + \zeta^i y)$ với $0 \leq i < p$ đôi một nguyên tố cùng nhau trong $\mathbb{Z}[\zeta]$.
 :::
 

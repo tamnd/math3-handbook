@@ -1,7 +1,7 @@
 ---
 title: "Nhiễu trong một phổ"
 source: content/C6-signal-processing/03-discrete-fourier-transform/08-fftp-periodogram.md
-source_hash: "3326f0ac"
+source_hash: "1290c868"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $Z = (Z_1, \dots, Z_N)$ có các phần tử độc lập với phân phối
 
 Bạn chứng minh điều này trong @exr:fftp-rotation. Lý do là mật độ đồng thời chỉ phụ thuộc vào khoảng cách đến gốc tọa độ.
 
-::: theorem thm:fftp-periodogram (Chu kỳ đồ của nhiễu trắng Gauss)
+::: theorem thm:fftp-periodogram (Chu kỳ đồ của nhiễu trắng Gauss) {lean="none: the independence and the exponential laws of the periodogram ordinates need the rotation of a Gaussian vector and the chi-squared law with two degrees, which Mathlib does not combine"}
 Cho $N$ chẵn, và cho $x[0], \dots, x[N-1]$ độc lập với phân phối $\mathcal{N}(0, \sigma^2)$, $\sigma > 0$. Khi đó
 
 (a) $\frac N2 + 1$ tung độ $I[0], \dots, I[\frac N2]$ độc lập;
@@ -48,7 +48,7 @@ Số $N$ không xuất hiện trong phân phối ở (b). Một bản ghi dài g
 
 Để có một phổ trơn, ta từ bỏ một phần độ phân giải. Hãy cắt bản ghi thành $K$ đoạn độ dài $N$ và lấy trung bình các chu kỳ đồ của chúng.
 
-::: proposition prop:fftp-averaging (Trung bình trên các đoạn rời nhau)
+::: proposition prop:fftp-averaging (Trung bình trên các đoạn rời nhau) {lean="none: the mean and variance of an averaged periodogram need the laws of thm:fftp-periodogram, which the Lean files do not state"}
 Cho $x[0], \dots, x[KN - 1]$ độc lập với phân phối $\mathcal{N}(0, \sigma^2)$ và $N$ chẵn. Cho $I_j$ là chu kỳ đồ của đoạn $x[jN], \dots, x[jN + N - 1]$, và $P[k] = \frac1K \sum_{j=0}^{K-1} I_j[k]$. Với $0 < k < \frac N2$, số $P[k]$ có trung bình $\sigma^2$ và phương sai $\frac{\sigma^4}{K}$, và $\frac{2K}{\sigma^2} P[k]$ có phân phối $\chi^2(2K)$.
 :::
 
@@ -94,7 +94,7 @@ Nhiễu trắng với $\sigma = 1$. Bên trái: chu kỳ đồ của 256 mẫu. 
 
 Một âm thuần có biên độ $A$ tại một ngăn $k$ với $0 < k < \frac N2$ nâng trung bình của $I[k]$ lên thêm $\frac{A^2 N}{4}$. Số hạng này tăng theo $N$, còn nhiễu thì không. Vậy một bản ghi dài hơn thật sự giúp tìm ra một âm. Nhưng một đỉnh phải cao đến đâu? Một tung độ riêng lẻ vượt quá $3.00\, \sigma^2$ với xác suất $0.05$. Trong 511 tung độ, gần như chắc chắn sẽ có vài tung độ như vậy, nên ta phải xét tung độ lớn nhất.
 
-::: proposition prop:fftp-largest-ordinate (Tung độ lớn nhất)
+::: proposition prop:fftp-largest-ordinate (Tung độ lớn nhất) {lean="none: the law of the largest ordinate needs the independence and the exponential laws of thm:fftp-periodogram, which the Lean files do not state"}
 Cho $x$ như trong @thm:fftp-periodogram, cho $m = \frac N2 - 1 \ge 1$, và cho $\sigma^2$ đã biết. Với $s \ge 0$,
 $$ \mathbb{P}\Big( \max_{0 < k < N/2} I[k] > s \sigma^2 \Big) = 1 - (1 - e^{-s})^m . $$ {#eq:fftp-largest}
 Xác suất này bằng $\alpha \in (0, 1)$ với $s = s_\alpha = -\log\big( 1 - (1 - \alpha)^{1/m} \big)$.

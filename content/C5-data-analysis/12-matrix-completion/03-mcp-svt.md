@@ -16,7 +16,7 @@ $$ \mathcal{D}_\lambda(A) = U \operatorname{diag}\big( S_\lambda(\sigma_1), \dot
 
 If $\sigma_i = \sigma_{i+1}$, the SVD is not unique, but both values move by the same amount, so $\mathcal{D}_\lambda(A)$ does not depend on the choice. Its rank is the number of the $\sigma_i$ above $\lambda$, and $\mathcal{D}_\lambda(A) = 0$ when $\lambda \ge \lVert A \rVert_2$.
 
-::: theorem thm:mcp-svt (The proximal operator of the nuclear norm)
+::: theorem thm:mcp-svt (The proximal operator of the nuclear norm) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no singular value thresholding and no nuclear norm"}
 Let $A \in \mathbb{R}^{m \times n}$ and $\lambda > 0$. Then $\mathcal{D}_\lambda(A)$ is the unique minimizer of
 $$ \tfrac12 \lVert A - Z \rVert_F^2 + \lambda \lVert Z \rVert_* $$ {#eq:mcp-prox}
 over $Z \in \mathbb{R}^{m \times n}$. So $\mathcal{D}_\lambda = \operatorname{prox}_{\lambda \lVert \cdot \rVert_*}$.

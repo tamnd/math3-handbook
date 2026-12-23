@@ -8,7 +8,7 @@ An exact kernel method stores the $n \times n$ Gram matrix, with $10^{10}$ entri
 
 A kernel on $\mathbb{R}^p$ is shift invariant if $k(x, y) = \kappa(x - y)$ for a function $\kappa$, as the Gaussian kernel is. Such kernels are averages of cosines.
 
-::: proposition prop:krn-bochner (Bochner)
+::: proposition prop:krn-bochner (Bochner) {lean="none: Mathlib has the characteristic functions of measures, but not the theorem of Bochner that every continuous positive definite function is one"}
 Let $\kappa \colon \mathbb{R}^p \to \mathbb{R}$ be continuous and even, with $\kappa(0) = 1$. Then $k(x, y) = \kappa(x - y)$ is a positive definite kernel if and only if there is a probability distribution $P$ on $\mathbb{R}^p$ with $\kappa(\delta) = \mathbb{E} \cos \langle w, \delta \rangle$ for $w \sim P$.
 :::
 

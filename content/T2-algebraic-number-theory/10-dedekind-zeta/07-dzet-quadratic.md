@@ -4,7 +4,7 @@ title: Class numbers of quadratic fields
 
 For a quadratic field the formula becomes a computation with whole numbers. Here $K$ is a quadratic field with discriminant $d$ and character $\chi_d$, and $w$, $h$ are $w_K$, $h_K$. For $d > 0$ let $\varepsilon > 1$ be the fundamental unit.
 
-::: proposition prop:dzet-quadratic-factorization (Two factors)
+::: proposition prop:dzet-quadratic-factorization (Two factors) {lean="none: the proof uses the Euler product of the Dedekind zeta function, which Mathlib does not have"}
 We have $\zeta_K(s) = \zeta(s)L(s, \chi_d)$ for $\operatorname{Re} s > 1$. Therefore
 $$ L(1, \chi_d) = \frac{2\pi h}{w\sqrt{\lvert d\rvert}} \quad (d < 0), \qquad L(1, \chi_d) = \frac{2h\log\varepsilon}{\sqrt d} \quad (d > 0) . $$ {#eq:dzet-l-one}
 :::
@@ -19,7 +19,7 @@ The partial sums of $\sum\chi_d(m)/m$ for $d = -4$, $-23$ and $5$, and the value
 
 We extend $\chi_d$ to all integers with the period $\lvert d\rvert$. By @thm:qfld-character we have $\chi_d(-a) = \chi_d(a)$ for $d > 0$ and $\chi_d(-a) = -\chi_d(a)$ for $d < 0$. We write $e(x) = e^{2\pi ix}$. In this section $\sqrt d$ is the positive root for $d > 0$, and $\sqrt d = i\sqrt{\lvert d\rvert}$ for $d < 0$.
 
-::: theorem thm:dzet-gauss-sum (The Gauss sum of a quadratic field)
+::: theorem thm:dzet-gauss-sum (The Gauss sum of a quadratic field) {lean="none: the value of the Gauss sum of a fundamental discriminant needs the sign of the quadratic Gauss sum, which Mathlib does not have"}
 Let $d$ be a fundamental discriminant. For all integers $k$
 $$ G_d(k) = \sum_{a=1}^{\lvert d\rvert}\chi_d(a)\,e\!\left(\frac{ak}{\lvert d\rvert}\right) = \chi_d(k)\sqrt d . $$
 :::
@@ -51,7 +51,7 @@ By Wilson's theorem $(2q)! = (p-1)! \equiv -1$, so $q!\,P \equiv -(-\lambda)^q$.
 
 ## A finite sum for the class number
 
-::: theorem thm:dzet-finite-formula (Dirichlet's finite formulas)
+::: theorem thm:dzet-finite-formula (Dirichlet's finite formulas) {lean="none: the proof uses the factorization of the zeta function of a quadratic field and the Gauss sum of its character, and Mathlib has neither"}
 Let $d$ be a fundamental discriminant.
 
 1. If $d < 0$, then $\displaystyle h = -\frac{w}{2\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a)$. So $\displaystyle h = -\frac{1}{\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a)$ for $d < -4$.
@@ -83,7 +83,7 @@ Since $\varepsilon = (1 + \sqrt5)/2$, we get $h = 1$.
 2. For $d = 229$ the sum of the $228$ logarithms gives $h\log\varepsilon = 8.137\ldots$. The fundamental unit is $\varepsilon = (15 + \sqrt{229})/2$ with $\log\varepsilon = 2.712\ldots$. So $h = 3$. An error below $1$ in the sum would still show this, because $h$ is an integer.
 :::
 
-::: algorithm alg:dzet-class-number (The class number from the finite formula)
+::: algorithm alg:dzet-class-number (The class number from the finite formula) {lean="none: the specification of the algorithm is the finite class number formula of Dirichlet, which Mathlib does not have"}
 Input: a fundamental discriminant $d < 0$. Output: the class number $h(d)$.
 
 ```go file=examples/T2/zeta/zeta.go region=classnumber

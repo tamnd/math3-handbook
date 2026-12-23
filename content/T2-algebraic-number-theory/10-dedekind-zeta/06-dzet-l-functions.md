@@ -42,7 +42,7 @@ The series converges absolutely for $\operatorname{Re} s > 1$. Since $\chi(ab) =
 $$ L(s, \chi) = \prod_p \frac{1}{1 - \chi(p)p^{-s}} . $$ {#eq:dzet-l-euler}
 For the character modulo $1$ this is $\zeta(s)$. Let $\chi \neq 1$. By part 3 of @lem:dzet-characters the sum of $\chi(a)$ over $m$ consecutive integers is $0$. So the sums $\chi(1) + \dots + \chi(N)$ have absolute value at most $m$. By @prop:dzet-half-plane with $b = 0$ the series converges for $\operatorname{Re} s > 0$, and $L(s, \chi)$ is holomorphic there. In particular $L(1, \chi)$ is a number.
 
-::: theorem thm:dzet-factorization (The zeta function of a cyclotomic field)
+::: theorem thm:dzet-factorization (The zeta function of a cyclotomic field) {lean="none: the zeta function of a cyclotomic field as a product of L-functions needs the Euler product over the prime ideals and the splitting law, which Mathlib does not have"}
 Let $m \geq 1$ and $K = \mathbb{Q}(\zeta_m)$. Then for $\operatorname{Re} s > 1$
 $$ \zeta_K(s) = \prod_{\chi} L(s, \chi^*) , $$
 where $\chi$ runs through the $\varphi(m)$ characters modulo $m$.

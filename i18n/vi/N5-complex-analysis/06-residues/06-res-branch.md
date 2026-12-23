@@ -1,7 +1,7 @@
 ---
 title: Vết cắt nhánh
 source: content/N5-complex-analysis/06-residues/06-res-branch.md
-source_hash: "73fdbe28"
+source_hash: "42fd60bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ vì $\arg z \to 0$ từ phía trên và $\arg z \to 2\pi$ từ phía dưới.
 Chu tuyến lỗ khóa với $\varepsilon = 0.35$, $R = 2$ và một khe rộng $2\delta = 0.16$ quanh vết cắt $[0, \infty)$, và cực điểm $-1$ của $\frac{z^{a-1}}{1 + z}$. Trên bờ trên, $z^{a-1}$ gần với $x^{a-1}$, và trên bờ dưới nó gần với $x^{a-1} e^{2\pi i a}$.
 :::
 
-::: proposition prop:res-keyhole (Một tích phân beta)
+::: proposition prop:res-keyhole (Một tích phân beta) {lean="none: needs a change of variables in an improper integral from the beta function of Mathlib; the proof is long"}
 Với $0 < a < 1$,
 $$ \int_0^\infty \frac{x^{a-1}}{1 + x} \, dx = \frac{\pi}{\sin \pi a} . $$ {#eq:res-keyhole}
 :::

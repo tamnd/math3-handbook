@@ -26,7 +26,7 @@ is real. Indeed $\frac{1 - \zeta^{-a}}{1 - \zeta^{-1}} = \zeta^{1-a}\,\frac{1 - 
 
 Now let $u$ be any unit. It can be far from a cyclotomic unit, but the quotient $u/\bar u$ is always on the unit circle, and all its conjugates are there too. This is the idea of the proof, and @fig:cyfd-units shows an example.
 
-::: lemma lem:cyfd-kummer-units (Kummer's lemma on units)
+::: lemma lem:cyfd-kummer-units (Kummer's lemma on units) {lean="none: the lemma of Kummer on units needs the real subfield and an argument of Kronecker on conjugates, a long proof that Mathlib does not have"}
 Let $u$ be a unit of $\mathbb{Z}[\zeta]$. Then $u/\bar u = \zeta^k$ for some integer $k$. There are an integer $r$ and a real unit $\varepsilon$ of $\mathbb{Z}[\zeta]$ with $u = \zeta^r\varepsilon$.
 :::
 
@@ -56,7 +56,7 @@ The real elements of $\mathbb{Q}(\zeta)$ form the field $K^+ = \mathbb{Q}(\zeta 
 
 For $p = 5$ the field $K^+$ is $\mathbb{Q}(\sqrt5)$. Let $\varepsilon = \frac{a + b\sqrt5}{2} > 1$ be a unit of it, with integers $a$ and $b$. Its conjugate $\varepsilon'$ is $\pm1/\varepsilon$, so $a = \varepsilon + \varepsilon' > 0$ and $b\sqrt5 = \varepsilon - \varepsilon' > 0$. Hence $a, b \geq 1$ and $\varepsilon \geq \gamma$. So $\gamma$ is the smallest unit that is larger than $1$. For any unit $\varepsilon > 0$ choose $k$ with $\gamma^k \leq \varepsilon < \gamma^{k+1}$. Then $\varepsilon\gamma^{-k}$ is a unit in $[1, \gamma)$, so it is $1$. So the units of $\mathbb{Z}[\zeta_5]$ are exactly the numbers $\pm\zeta_5^j\gamma^k$, and all of them are cyclotomic units.
 
-::: corollary cor:cyfd-units-integer (A congruence with the conjugate)
+::: corollary cor:cyfd-units-integer (A congruence with the conjugate) {lean="none: the proof uses the lemma of Kummer on units, which Mathlib does not have"}
 Let $x$ and $y$ be integers, let $\alpha \in \mathbb{Z}[\zeta]$, and let $u$ be a unit with $x + \zeta y = u\alpha^p$. Then there is an integer $k$ with
 $$ x + \zeta y \equiv \zeta^k(x + \zeta^{-1}y) \pmod p . $$ {#eq:cyfd-conjugate-congruence}
 :::

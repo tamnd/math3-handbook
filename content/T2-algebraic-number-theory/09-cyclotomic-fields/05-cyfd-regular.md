@@ -46,7 +46,7 @@ So Lamé's step 2 is correct for the exponents $3$ and $5$ with the unit factor 
 
 The number $2$ has two prime factors in $\mathbb{Z}[\zeta_{23}]$ by @ex:ramk-zeta23. Now we show that neither of them has a generator, so no number of the ring has the norm $2^{11}$.
 
-::: proposition prop:cyfd-twenty-three (Unique factorization fails)
+::: proposition prop:cyfd-twenty-three (Unique factorization fails) {lean="none: the proof computes the ideals over 2 in the field of the 23rd roots of unity explicitly, which Mathlib does not do"}
 In $\mathbb{Z}[\zeta_{23}]$ the two primes over $2$ are not principal, and their classes have order $3$. So $\mathbb{Z}[\zeta_{23}]$ does not have unique factorization.
 :::
 
