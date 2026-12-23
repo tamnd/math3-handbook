@@ -61,7 +61,7 @@ Let $L \subset \mathbb{R}^2$ be a line and $\mu = \mathcal{H}^1 \llcorner L$.
 :::
 
 ::: exercise exr:hcov-different-densities {level=2}
-Let $\mu = \mathcal{H}^s \llcorner C$. Show that $\Theta^s_*(\mu, x) < \Theta^{*s}(\mu, x)$ for every $x \in C$. Consider first the end points of the intervals of the construction.
+Let $\mu = \mathcal{H}^s \llcorner C$. Show that $\Theta_*^s(\mu, x) < \Theta^{*s}(\mu, x)$ for every $x \in C$. Consider first the end points of the intervals of the construction.
 :::
 
 ::: exercise exr:hcov-spherical-segment {level=2}

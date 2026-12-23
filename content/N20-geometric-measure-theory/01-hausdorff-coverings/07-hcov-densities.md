@@ -8,7 +8,7 @@ How large is the mass of a small ball compared with $r^s$, and what does this sa
 
 ::: definition def:hcov-density (Density of a measure)
 Let $\mu$ be a Radon measure on an open set $\Omega \subset \mathbb{R}^n$, let $s \ge 0$ and $x \in \Omega$. The *upper density* and the *lower density* of dimension $s$ of $\mu$ at $x$ are
-$$ \Theta^{*s}(\mu, x) = \limsup_{r \to 0} \frac{\mu(\overline{B}(x, r))}{\omega_s r^s} , \qquad \Theta^s_*(\mu, x) = \liminf_{r \to 0} \frac{\mu(\overline{B}(x, r))}{\omega_s r^s} . $$ {#eq:hcov-density}
+$$ \Theta^{*s}(\mu, x) = \limsup_{r \to 0} \frac{\mu(\overline{B}(x, r))}{\omega_s r^s} , \qquad \Theta_*^s(\mu, x) = \liminf_{r \to 0} \frac{\mu(\overline{B}(x, r))}{\omega_s r^s} . $$ {#eq:hcov-density}
 If they are equal, then the common value $\Theta^s(\mu, x)$ is the **density of a measure** at $x$.
 :::
 

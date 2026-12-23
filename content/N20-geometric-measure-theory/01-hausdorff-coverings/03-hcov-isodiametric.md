@@ -67,11 +67,12 @@ This is the **isodiametric inequality**: among all sets with a given diameter th
 Draw an equilateral triangle with side $1$, and around each corner the disc with radius $1$. The intersection of the three discs is the *triangle of Reuleaux*. It consists of the triangle and three caps. Each disc sector with the angle $\frac\pi3$ has the area $\frac\pi6$, so each cap has the area $\frac\pi6 - \frac{\sqrt3}4$, and the total area is $\frac{\sqrt3}4 + 3 ( \frac\pi6 - \frac{\sqrt3}4 ) = \frac{\pi - \sqrt3}2 = 0.7048$. Its diameter is $1$, and between two parallel lines that touch it the distance is always $1$. The disc has the same two properties and the area $\frac\pi4 = 0.7854$. Its number $d^2/a$ in @ex:hcov-four-numbers would be $1/0.7048 = 1.419$.
 :::
 
+@fig:hcov-isodiametric compares six sets. More corners do not always help: the regular pentagon has more area than the regular hexagon.
+
 ::: figure fig:hcov-isodiametric {fig=n20-hcov-isodiametric width=0.95}
 Six sets of diameter $1$ with their areas. The triangle of Reuleaux has the width $1$ in every direction, but only $90$ percent of the area of the disc.
 :::
 
-@fig:hcov-isodiametric compares six sets. More corners do not always help: the regular pentagon has more area than the regular hexagon.
 
 ::: check chk:hcov-isodiametric
 1. Symmetrize the segment from $(0, 0)$ to $(1, 1)$ in the direction $(0, 1)$. What are the length and the diameter before and after?

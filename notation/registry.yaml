@@ -7800,6 +7800,9 @@ symbols:
     meaning: the space of the continuous functions with compact support on a space X
     concept: compactly-supported-continuous-function
     volume: N6
+    local:
+      - scope: N20
+        meaning: 'the continuous maps with compact support from an open set \Omega to R^N, as C_c(\Omega; \mathbb{R}^N)'
   - latex: 'C_0(.)'
     meaning: the space of the continuous functions on a space X that vanish at infinity
     volume: N6
@@ -14758,10 +14761,6 @@ symbols:
   - latex: 'A^s'
     meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization
-    volume: N20
-  - latex: 'C_c(\Omega; \mathbb{R}^N)'
-    meaning: 'the continuous maps with compact support from an open set \Omega to R^N'
-    concept: radon-vector-measure
     volume: N20
   # N20 Geometric Measure Theory, Chapter 2
   - latex: '\operatorname{Lip}(.)'

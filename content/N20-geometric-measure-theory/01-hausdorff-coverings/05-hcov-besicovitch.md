@@ -50,11 +50,12 @@ Take eight points on the line, each with one closed interval around it.
 The largest radius is $2$, so the first interval is $[2, 6]$. It covers the centers $2$, $3$, $4$ and $6$. Of the rest, the center $9$ has the largest radius, and the interval $[7.4, 10.6]$ covers $9$ and $10$. Then comes the center $1$ with $[0, 2]$, and at last $7$ with $[6.5, 7.5]$. The third interval meets the first, and the fourth meets the second. So the families are $\{ [2, 6], [7.4, 10.6] \}$ and $\{ [0, 2], [6.5, 7.5] \}$. One family is not enough. Only $[2, 6]$ contains the center $4$, and both intervals that contain $1$ meet it.
 :::
 
+@fig:hcov-colors shows the families in the plane. The bound of the proof is $81$ there, and the picture needs four.
+
 ::: figure fig:hcov-colors {fig=n20-hcov-colors width=0.95}
 The choice of the proof for $60$ random centers in a square, each with one disc. Chosen discs are drawn in the shade of their family, and discs of one family are disjoint. The dots are the $60$ centers.
 :::
 
-@fig:hcov-colors shows the families in the plane. The bound of the proof is $81$ there, and the picture needs four.
 
 ::: pitfall pit:hcov-centers (Centers matter)
 It is not enough that every point of $A$ lies in some ball of $\mathcal{F}$. For a unit vector $u \in \mathbb{R}^2$ let $\overline{B}_u$ be the closed disc with center $u$ and radius $1$, and let $A$ be the circle with radius $2$ around $0$. The disc $\overline{B}_u$ contains the point $2u$ and no other point of $A$. So we need all discs, but any two of them have the common point $0$. No countable number of families is enough.

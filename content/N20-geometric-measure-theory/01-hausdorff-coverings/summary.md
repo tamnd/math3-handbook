@@ -25,6 +25,6 @@ title: Summary
 | $\mu \llcorner A$ | the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B) | @sec:hcov-densities |
 | $\Theta^s(\mu, x)$ | the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x) | @def:hcov-density |
 | $\Theta^{*s}(\mu, x)$ | the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x) | @eq:hcov-density |
-| $\Theta^s_*(\mu, x)$ | the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x) | @eq:hcov-density |
+| $\Theta_*^s(\mu, x)$ | the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x) | @eq:hcov-density |
 | $\lvert \nu \rvert$ | the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length | @eq:hcov-variation |
-| $C_c(\Omega; \mathbb{R}^N)$ | the continuous maps with compact support from an open set \Omega to R^N | @thm:hcov-vector-riesz |
+| $C_c(\Omega; \mathbb{R}^N)$ | the continuous maps with compact support from an open set \Omega to R^N, as C_c(\Omega; \mathbb{R}^N) | @thm:hcov-vector-riesz |
