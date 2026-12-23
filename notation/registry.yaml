@@ -651,6 +651,8 @@ symbols:
         meaning: the Lagrangian of a Hamiltonian H, its convex conjugate
       - scope: N11
         meaning: an elliptic operator of the second order
+      - scope: T3/10-large-sieve
+        meaning: 'the sum of h(q) over the squarefree q up to Q'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1009,6 +1011,8 @@ symbols:
         meaning: the closed strip where Re z is between 0 and 1
       - scope: N11/12-elliptic-systems
         meaning: the singular set of a weak solution, the points where the scaled energy does not go to 0
+      - scope: T3/10-large-sieve
+        meaning: 'the sum of a_n e(n \alpha) over an interval, as S(\alpha)'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2272,6 +2276,8 @@ symbols:
         meaning: the Frobenius-Schur indicator of a character chi, the average of chi(g^2) over G, as nu(chi)
       - scope: C8/10-liouville-arnold
         meaning: the frequency vector as a function of the actions, nu(I) = dE/dI
+      - scope: T3/10-large-sieve
+        meaning: 'the number of classes modulo p that a set misses, as \nu(p)'
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -3486,6 +3492,8 @@ symbols:
         meaning: 'the determinant that decides whether four lines in space have exactly two common transversals'
       - scope: G7/11-cubic-surfaces
         meaning: 'the form of degree 5 whose zeros are the tritangent planes through a line of a cubic surface'
+      - scope: T3/10-large-sieve
+        meaning: 'a constant in the large sieve inequality, the best one or a bound for it'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4056,6 +4064,9 @@ symbols:
     meaning: the number of Sylow p-subgroups of a finite group
     concept: sylow-number
     volume: A3
+    local:
+      - scope: T3/10-large-sieve
+        meaning: 'the least quadratic nonresidue modulo p'
   - latex: '\operatorname{Syl}_p(.)'
     meaning: the set of the Sylow p-subgroups of a group G
     concept: sylow-subgroup
@@ -5091,6 +5102,8 @@ symbols:
         meaning: 'the joint density of the maximum and the end value, or the radial function of the recurrence proof'
       - scope: T3/08-siegel-walfisz
         meaning: 'the class number of a discriminant D, as h(D)'
+      - scope: T3/10-large-sieve
+        meaning: 'the product of \nu(p)/(p - \nu(p)) over the primes p that divide q, as h(q)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -6648,6 +6661,8 @@ symbols:
         meaning: the number 1 - n/q, where q is the exponent of the data
       - scope: T3/06-zero-free-regions
         meaning: '\sigma - 1, the distance from the line \sigma = 1'
+      - scope: T3/10-large-sieve
+        meaning: 'the least distance of the points on the circle'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -9960,6 +9975,9 @@ symbols:
     meaning: the map (y, z) -> k_* y + l_* z of the Mayer-Vietoris sequence in homology
     concept: mayer-vietoris-homology
     volume: G5
+    local:
+      - scope: T3/10-large-sieve
+        meaning: 'the number of integers up to N^2 without a prime factor above y'
   # G5 Algebraic Topology, Chapter 8
   - latex: '\deg . |_{.}'
     meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x

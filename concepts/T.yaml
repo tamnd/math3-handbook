@@ -2843,3 +2843,58 @@
     vi: [các tổng Kloosterman]
   home: T3/09-exponential-sums/08-anex-complete
   prerequisites: [exponential-sum, modular-inverse]
+# T3 Chapter 10 The large sieve
+- id: large-sieve-inequality
+  term:
+    en: large sieve inequality
+    vi: bất đẳng thức sàng lớn
+  forms:
+    en: [large sieve inequalities, large sieve]
+    vi: [các bất đẳng thức sàng lớn, sàng lớn]
+  home: T3/10-large-sieve/01-anls-opening
+  prerequisites: [exponential-sum]
+- id: well-spaced-points
+  term:
+    en: well-spaced points
+    vi: các điểm tách nhau
+  forms:
+    en: [well-spaced]
+    vi: [tách nhau]
+  home: T3/10-large-sieve/02-anls-points
+  prerequisites: [large-sieve-inequality]
+- id: hilbert-inequality-generalized
+  term:
+    en: generalized Hilbert inequality
+    vi: bất đẳng thức Hilbert tổng quát
+  forms:
+    en: [Hilbert's inequality]
+    vi: [bất đẳng thức Hilbert]
+  home: T3/10-large-sieve/03-anls-sharp
+  prerequisites: [well-spaced-points]
+- id: brun-titchmarsh-inequality
+  term:
+    en: Brun-Titchmarsh inequality
+    vi: bất đẳng thức Brun-Titchmarsh
+  forms:
+    en: [inequality of Brun and Titchmarsh]
+    vi: [bất đẳng thức của Brun và Titchmarsh]
+  home: T3/10-large-sieve/04-anls-sieve
+  prerequisites: [large-sieve-inequality]
+- id: multiplicative-large-sieve
+  term:
+    en: large sieve for characters
+    vi: sàng lớn cho đặc trưng
+  forms:
+    en: [large sieve inequality for characters]
+    vi: [bất đẳng thức sàng lớn cho đặc trưng]
+  home: T3/10-large-sieve/05-anls-characters
+  prerequisites: [large-sieve-inequality, primitive-dirichlet-character]
+- id: dirichlet-polynomial
+  term:
+    en: Dirichlet polynomial
+    vi: đa thức Dirichlet
+  forms:
+    en: [Dirichlet polynomials]
+    vi: [các đa thức Dirichlet]
+  home: T3/10-large-sieve/06-anls-dirichlet-polynomials
+  prerequisites: [dirichlet-series]
