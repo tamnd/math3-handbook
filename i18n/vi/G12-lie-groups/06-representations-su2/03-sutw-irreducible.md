@@ -60,7 +60,7 @@ Theo @cor:lhaa-complete-reducibility, mỗi biểu diễn $V$ của $SU(2)$ có 
 Ta cố định ánh xạ $\rho$. Ứng với điểm $(x, y, z) \in \mathbb{R}^3$ là ma trận
 $$ M(x, y, z) = \begin{pmatrix} iz & -y + ix \\ y + ix & -iz \end{pmatrix} \in \mathfrak{su}(2) , \qquad M(\rho(g)v) = g\,M(v)\,g^{-1} . $$ {#eq:sutw-rotation}
 Đây là ánh xạ của @thm:lgp-su2-so3 cho cơ sở trực chuẩn thuận tay phải $-k, j, i$ của các quaternion thuần ảo: $M(x, y, z)$ là ma trận của quaternion $-xk + yj + zi$ trong @eq:lgp-quaternion-matrix. Vậy $\cos\frac\theta2 + \sin\frac\theta2\,\mathbf{n}$ đi đến phép xoay góc $\theta$ quanh $\mathbf{n}$. Nói riêng
-$$ d(t) \mapsto \text{phép xoay góc } 2t \text{ quanh trục } z , \qquad r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} \mapsto \text{phép xoay góc } \beta \text{ quanh trục } y . $$ {#eq:sutw-turns}
+$$ d(t) \mapsto \text{phép xoay góc } 2t \text{ lấy } z\text{ làm trục} , \qquad r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} \mapsto \text{phép xoay góc } \beta \text{ lấy } y\text{ làm trục} . $$ {#eq:sutw-turns}
 
 ::: pitfall pit:sutw-half-angle (Thừa số 2)
 Tham số $t$ của $d(t)$ là một nửa góc $\theta = 2t$ của phép quay. Vậy $d(t)$ tác động lên $p_j$ bởi $e^{i(m - 2j)t} = e^{i(m/2 - j)\theta}$, và $m/2 - j$ là một số nguyên đúng khi $m$ chẵn.
