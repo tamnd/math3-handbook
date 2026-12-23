@@ -1,0 +1,12 @@
+key: stone1930
+type: article
+authors: [Marshall H. Stone]
+title: "Linear Transformations in Hilbert Space: III. Operational Methods and Group Theory"
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 16
+number: 2
+year: 1930
+pages: 172-175
+doi: 10.1073/pnas.16.2.172
+open: true
+note: The announcement, without proof, that every strongly continuous one-parameter unitary group is e^{itA} for a unique self-adjoint operator A.
