@@ -144,6 +144,7 @@ We apply all 720 permutations of the vertices to it and find all 30 sets, so the
 For part 1, a proper coloring with 3 colors puts $H$ into the complete 3-partite graph with $\lvert V(H) \rvert$ vertices in each part. The theorem in Mathlib with $r = 2$ gives this graph. For part 2, the Turán graph `turanGraph n 2` has a proper coloring with 2 colors, so it does not contain $H$. So $\operatorname{ex}(n, H) \ge \lfloor n^2/4 \rfloor$, which is at least $\frac{1}{2} \binom{n}{2}$ for $n \ge 3$, and the limit is at least $\frac{1}{2}$.
 
 ```lean
+import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 import Mathlib.Combinatorics.SimpleGraph.Extremal.ErdosStoneSimonovits
 import Mathlib.Combinatorics.SimpleGraph.Extremal.Turan
 import Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity

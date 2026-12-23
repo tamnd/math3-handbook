@@ -57,7 +57,7 @@ So for large $n$ some graph has both properties. Take $C = 4/\log(1/p)$, which i
 For $r = 1$ and density $\frac{1}{2}$ we can compute both sides. @fig:esst-logarithm shows the largest $t$ that @thm:tur-kst gives for all graphs, and the smallest $t$ that some graph avoids.
 
 ::: figure fig:esst-logarithm {fig=d7-esst-logarithm width=1}
-FIGCAP
+The size $t$ of the parts against $\log_2 n$, for $n = 2^4, 2^6, \dots, 2^{40}$ and graphs with at least $\frac{1}{2} \binom{n}{2}$ edges. Lower points: the largest $t$ such that the bound of @thm:tur-kst gives a $K_{t,t}$ in each of these graphs. Upper points: the smallest $t$ such that $G(n, \frac{1}{2})$ has fewer than $\frac{1}{2}$ copies of $K_{t,t}$ on average, so that one of these graphs has none.
 :::
 
 How does $c$ depend on $\varepsilon$ and $r$? The proof above gives a small number. Bollobás and Erdős showed the order $\log n$ [@bollobaserdos1973], and Chvátal and Szemerédi showed that $c$ can be a constant divided by $\log(1/\varepsilon)$ for small $\varepsilon$, with a constant that does not depend on $r$ [@chvatalszemeredi1981]. We state this and do not use it.

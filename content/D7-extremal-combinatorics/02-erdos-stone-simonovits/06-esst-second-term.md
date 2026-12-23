@@ -25,7 +25,7 @@ For the second claim, @thm:tur-c4 gives $\operatorname{ex}(\lceil n/2 \rceil, C_
 :::
 
 ::: figure fig:esst-octahedron {fig=d7-esst-octahedron width=1}
-FIGCAP
+The construction. (a) For $n = 9$ the part $A$ has 5 vertices with 6 edges and no 4-cycle, and $B$ has 4 vertices with a matching. With the 20 pairs between the parts this makes 28 edges. (b) An octahedron with four vertices in $A$ has a 4-cycle there. (c) An octahedron with three vertices in $B$ has a path with 3 vertices there.
 :::
 
 ::: example ex:esst-octahedron-small (Exact values up to $n = 9$)

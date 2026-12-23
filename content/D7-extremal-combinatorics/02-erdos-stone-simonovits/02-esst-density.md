@@ -38,7 +38,7 @@ The true value is $\frac{2}{3}$. The bounds need no knowledge of large graphs: a
 @fig:esst-average shows how the quotient falls for three graphs. For $K_3$ and $K_4$ it falls to a positive limit. For the star $K_{1,3}$ an extremal graph has all degrees 2, so $\operatorname{ex}(n, K_{1,3}) = n$ for $n \ge 3$, and the quotient $2/(n-1)$ falls to 0.
 
 ::: figure fig:esst-average {fig=d7-esst-average width=1}
-The quotient $\operatorname{ex}(n, H)/\binom{n}{2}$ for $4 \le n \le 30$ and $H = K_4$, $K_3$ and the star $K_{1,3}$. The values are $t_3(n)$, $\lfloor n^2/4 \rfloor$ and $n$, divided by $\binom{n}{2}$. The dashed lines are the limits $2/3$, $1/2$ and $0$.
+The quotient $\operatorname{ex}(n, H)/\binom{n}{2}$ for $4 \le n \le 30$ and $H = K_4$, $K_3$ and the star $K_{1,3}$. The values are $t_3(n)$, $\lfloor n^2/4 \rfloor$ and $n$, divided by $\binom{n}{2}$. The dashed lines are the limits $2/3$ and $1/2$. The limit for the star is $0$, the axis.
 :::
 
 ::: pitfall pit:esst-below-limit (The density of an extremal graph is above the limit)
@@ -70,7 +70,7 @@ The graph of @fig:esst-supersaturation has 8 vertices and 19 edges, so its densi
 :::
 
 ::: figure fig:esst-supersaturation {fig=d7-esst-supersaturation width=1}
-FIGCAP
+Rich sets of 4 vertices. (a) A graph with 8 vertices and 19 edges: $K_{4,4}$ with the edges $12$, $23$ and $56$. (b) One dot for each of the 70 sets of 4 vertices, in the column of its number of edges. The mean is $57/14 \approx 4.07$. The 20 sets with 5 or 6 edges are marked, and each of them contains a triangle.
 :::
 
 The number $\delta$ of the proof is small. For the triangle, @prop:tur-triangle-count is much better, and @exr:esst-delta-triangle compares the two. What we need later is only that $\delta$ is positive.

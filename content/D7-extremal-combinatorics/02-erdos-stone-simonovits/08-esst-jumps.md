@@ -60,7 +60,7 @@ A preprint of Liu and Mubayi claims that $\frac{4}{9}$ is not a jump for $k = 3$
 @fig:esst-densities puts the known values on two lines. For $k = 2$ the picture is complete. For $k = 3$ it has a few points and one interval that is known to be empty.
 
 ::: figure fig:esst-densities {fig=d7-esst-densities width=1}
-Turán densities of single hypergraphs in $[0, 1]$. Top, $k = 2$: the values $1 - \frac{1}{r}$, all of them up to $r = 12$. Bottom, $k = 3$: the proved values $0$, $\frac{2}{9}$, $\frac{4}{9}$ and $\frac{3}{4}$, and the interval from $\frac{5}{9}$ to $0.5617$ that contains $\pi(K_4^{(3)})$. The hatched parts are the first gaps, from $0$ to $\frac{1}{2}$ and from $0$ to $\frac{2}{9}$.
+Turán densities of single hypergraphs in $[0, 1]$. Top, $k = 2$: the values $1 - \frac{1}{r}$, all of them up to $r = 12$. Bottom, $k = 3$: the proved values $0$, $\frac{2}{9}$, $\frac{4}{9}$ and $\frac{3}{4}$, and the interval from $\frac{5}{9}$ to $0.5617$ that contains $\pi(K_4^{(3)})$. The shaded parts are the first gaps, from $0$ to $\frac{1}{2}$ and from $0$ to $\frac{2}{9}$.
 :::
 
 ::: pitfall pit:esst-gap-open (The gap ends at $2/9$, and what comes next is not known)
