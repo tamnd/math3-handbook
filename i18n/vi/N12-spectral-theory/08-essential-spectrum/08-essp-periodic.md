@@ -17,7 +17,7 @@ và cho $H(\theta)$ là ma trận Hermite $p \times p$ có $v(0), \ldots, v(p - 
 2. Mỗi $E_k$ liên tục, và $\sigma(H) = \sigma_{ess}(H) = \bigcup_{k=1}^p B_k$ với các đoạn $B_k = E_k([0, 2\pi])$.
 :::
 
-Ánh xạ $U$ là **phân tích Floquet-Bloch**, và các đoạn $B_k$ là **các dải phổ** của $H$. Hai dải có thể chạm nhau nhưng không chồng lên nhau, nên phổ là hợp của nhiều nhất $p$ đoạn; các khoảng mở nằm giữa chúng là các khe.
+Ánh xạ $U$ là **phân tích Floquet-Bloch**, và các đoạn $B_k$ là các **dải phổ** của $H$. Hai dải có thể chạm nhau nhưng không chồng lên nhau, nên phổ là hợp của nhiều nhất $p$ đoạn; các khoảng mở nằm giữa chúng là các khe.
 
 ::: proof
 *Phần 1.* $\ell^2(\mathbb{Z})$ là tổng trực giao của các không gian gồm các dãy có giá trên các lớp $j + p\mathbb{Z}$. Trên mỗi lớp, $m \mapsto u(j + mp)$ được biến thành chuỗi Fourier $\sum_m u(j + mp) e^{-im\theta}$ của nó, và ánh xạ này là unita từ $\ell^2(\mathbb{Z})$ lên $L^2([0, 2\pi], \frac{d\theta}{2\pi})$ theo @thm:ltwo-riesz-fischer. Vậy $U$ là unita. Với $u$ có giá hữu hạn và $0 \le j < p - 1$, số hạng $u(j + 1 + mp)$ của $(Hu)(j + mp)$ cho $(U u)_{j+1}$. Với $j = p - 1$, nó là $u(0 + (m + 1)p)$, và $\sum_m u((m + 1)p) e^{-im\theta} = e^{i\theta} (U u)_0$. Tương tự, $u(j - 1 + mp)$ cho $(U u)_{j-1}$ với $j > 0$ và $e^{-i\theta} (U u)_{p-1}$ với $j = 0$. Vậy $U H u = H(\theta) U u$ trên một tập trù mật, và do đó ở mọi nơi, vì cả hai vế đều bị chặn.
