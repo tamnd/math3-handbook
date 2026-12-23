@@ -29,9 +29,10 @@ def wigner(u):
 s = np.linspace(0, 12, 24001)
 assert isclose(wigner(s).sum() * 0.0005, 1, abs_tol=1e-6) and isclose((s * wigner(s)).sum() * 0.0005, 1, abs_tol=1e-6)
 assert isclose(648 * (1 - exp(-0.5)), 255, abs_tol=0.1)
-ALT = ("A histogram of spacings between 0 and 2.8 with bars of width 0.1. There is no bar below 0.1 and a very low one next to it, the highest bars are between 0.7 and 1, and "
-       "few spacings are above 2. The solid curve starts at 0, rises to about 0.94 near 0.9 and falls, close to the tops of the bars. The "
-       "dashed curve falls from 1 and does not fit the bars.")
+ALT = ("A histogram of spacings between 0 and 2.8 with bars of width 0.1. There is no bar below 0.1 and a very low one "
+       "next to it, the highest bars are between 0.7 and 1, and few spacings are above 2. The solid curve starts at 0, "
+       "rises to about 0.94 near 0.9 and falls, close to the tops of the bars. The dashed curve falls from 1 and does "
+       "not fit the bars.")
 
 
 @figure("t3-anrh-spacing", size=(FULL * 0.95, 2.9), aspect="auto", alt=ALT)
