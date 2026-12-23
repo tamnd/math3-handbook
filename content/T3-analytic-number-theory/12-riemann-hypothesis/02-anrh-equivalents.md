@@ -1,0 +1,3 @@
+---
+title: Equivalent forms
+---
