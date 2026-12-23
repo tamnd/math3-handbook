@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.11pt" height="155.33pt" viewBox="0 0 339.11 155.33">
 <!-- figure n20-mdns-center from figs/N20/n20-mdns-center.py, function draw; fig:mdns-center -->
-<metadata id="m3-figure">{"name": "n20-mdns-center", "source": "figs/N20/n20-mdns-center.py", "function": "draw", "labels": ["fig:mdns-center"], "sha256": "d675d19db91910cdf67635c4db519d155060f1f33b10cde52ed3b1f52794fc68", "alt": "Two panels. (a) Two rays start at a point 0 on a horizontal line and go up. A circle of radius r is drawn around 0. An arrow from 0 to the center of mass b(r) points into the upper half. (b) Two large circles of the same size around 0 and y. The two crescents between them are shaded. Two smaller dashed circles around 0 and y do not meet the crescents."}</metadata>
+<metadata id="m3-figure">{"name": "n20-mdns-center", "source": "figs/N20/n20-mdns-center.py", "function": "draw", "labels": ["fig:mdns-center"], "sha256": "ed8a24ece403467c640aff87e56646b9abac8ef9f676d62717792739b8a96d3c", "alt": "Two panels. (a) Two rays start at a point 0 on a horizontal line and go up. A circle of radius r is drawn around 0. An arrow from 0 to the center of mass b(r) points into the upper half. (b) Two large circles of the same size around 0 and y. The two crescents between them are shaded. Two smaller dashed circles around 0 and y lie outside the crescents, and each touches one of them at one point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -41,7 +41,7 @@ assert abs(min(vals) - LOW) < 1e-6 and abs(max(vals) - HIGH) < 1e-3
 for u in np.linspace(-3.99, -1.01, 300):
     assert abs(q(u) - q(u - 1)) < 2e-3
 ALT = ("A curve over the axis log to the base 3 of r, from -4 to 0. In each interval of length 1 it falls smoothly from the upper level "
-       "0.6458 to the lower level 0.4170, and then rises again with many small steps. Two dashed lines show the levels.")
+       "0.6458 to the lower level 0.4170, and then rises again in a zigzag, with many small falls in between. Two dashed lines show the levels.")
 
 
 @figure("n20-mdns-opening", size=(FULL * 0.95, 2.1), aspect="auto", alt=ALT)

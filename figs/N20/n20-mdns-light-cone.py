@@ -26,8 +26,8 @@ for r, a, b in zip(RS, UP, DOWN):
     assert abs(a + b - 4 * math.pi / 3 * r ** 3) < 1e-3 * max(1, r ** 3)
     assert (b < 1e-9) == (r <= math.sqrt(2) + 1e-9)
 SMALL, LARGE = 0.55, 1.75
-ALT = ("Two panels. (a) Two rays from the origin at 45 degrees above and below the horizontal axis. A half disc sits at the origin. "
-       "Around a point a of the upper ray there are two circles. The small one meets only the upper ray, and the large one meets both. "
+ALT = ("Two panels. (a) Two rays from the origin at 45 degrees above and below the horizontal axis. A half circle is drawn around the origin. "
+       "Around a point a of the upper ray there are two circles. The small one meets only the upper ray, and the large one, cut off at the vertical axis, meets both. "
        "(b) Three curves over r from 0 to 2.6: the mass on the upper sheet, the mass on the lower sheet, which starts at the "
        "square root of 2, and the sum.")
 
