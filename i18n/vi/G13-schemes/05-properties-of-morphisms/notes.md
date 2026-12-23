@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G13-schemes/05-properties-of-morphisms/notes.md
-source_hash: "7b53b119"
+source_hash: "95d8f46e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chevalley chứng minh định lý về ảnh trong xêmina về hình học đ�
 
 ## Đi tiếp từ đây
 
-Chương 6 thêm các từ tách và riêng, và trả lời khi nào thì ảnh của một tập đóng vẫn đóng sau mỗi phép đổi cơ sở. Chương 7 mô tả các cấu xạ afin bằng các bó đại số. Chương 11 trở lại với phép trải rộng và với các điểm mà tại đó một tính chất của các thớ đúng, và xét số chiều của thớ của một cấu xạ phẳng. Phần đại số phía sau chương này nằm trong A7: các mở rộng nguyên trong Chương 5, phép chuẩn hóa trên một trường trong Chương 6, và số chiều của các thớ trong Chương 7. Các dạng của những kết quả này cho các đa tạp nằm trong Chương 4 và Chương 12 của G7.
+Chương 6 thêm các từ tách và riêng, và trả lời khi nào thì ảnh của một tập đóng vẫn đóng sau mỗi phép đổi cơ sở. Chương 8 mô tả các cấu xạ afin bằng các bó đại số. Chương 11 trở lại với phép trải rộng và với các điểm mà tại đó một tính chất của các thớ đúng, và xét số chiều của thớ của một cấu xạ phẳng. Phần đại số phía sau chương này nằm trong A7: các mở rộng nguyên trong Chương 5, phép chuẩn hóa trên một trường trong Chương 6, và số chiều của các thớ trong Chương 7. Các dạng của những kết quả này cho các đa tạp nằm trong Chương 4 và Chương 12 của G7.
 
 Trong Mathlib [@mathlib2026], các tính chất là `AlgebraicGeometry.IsAffineHom`, `QuasiCompact`, `LocallyOfFiniteType`, `LocallyOfFinitePresentation`, `IsFinite`, `IsIntegralHom` và `LocallyQuasiFinite`, tất cả trong cùng một không gian tên. Định lý Chevalley là `AlgebraicGeometry.Scheme.Hom.isConstructible_image`, cho các cấu xạ trình bày hữu hạn. Tệp `Normalization.lean` có phép chuẩn hóa tương đối, `Scheme.Hom.normalization`. Với $\operatorname{Spec} L \to X$, nó là lược đồ $X'$ của @thm:mph-normalization. Định lý chính trong `ZariskisMainTheorem.lean` dùng nó: một cấu xạ tựa hữu hạn tách $X \to Y$ là một phép nhúng mở vào phép chuẩn hóa của $Y$ trong $X$, tiếp theo là một cấu xạ nguyên. Theo như ta biết, Mathlib chưa có lớp nào cho các lược đồ chuẩn tắc.
 

@@ -1,0 +1,5 @@
+title: "The spectral theorem for unbounded self-adjoint operators"
+budget: 28
+concepts: [unbounded-spectral-theorem, functional-calculus-self-adjoint, strongly-commuting-operators, joint-spectral-measure, compact-resolvent]
+figures: [n12-spub-opening, n12-spub-cayley, n12-spub-domain, n12-spub-multiplication, n12-spub-gaussian, n12-spub-halfline, n12-spub-oscillator, n12-spub-joint, n12-spub-computing]
+sources: [vonneumann1930, vonneumann1932, stone1932, riesznagy1955, nelson1959, reedsimon1972, schmudgen2012, teschl2014, rudin1991, mathlib2026]

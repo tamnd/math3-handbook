@@ -1,0 +1,12 @@
+key: sinai1970
+type: article
+authors: [Yakov G. Sinai]
+title: "Dynamical systems with elastic reflections"
+journal: "Russian Mathematical Surveys"
+volume: 25
+number: 2
+year: 1970
+pages: 137-189
+doi: 10.1070/rm1970v025n02abeh003794
+open: false
+note: Proves that billiards in tables whose edge bends towards the ball are ergodic and are K-systems.

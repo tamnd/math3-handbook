@@ -40,7 +40,7 @@ Level lines near $p$ on a curve $X$ in the plane. Left: a function in $\mathfrak
 
 A *derivation at $p$* is a $k$-linear map $D : \mathcal{O}_{X,p} \to k$ with $D(fg) = f(p)D(g) + g(p)D(f)$. Derivations at $p$ form a vector space. An example is the derivative in a direction $v$.
 
-::: theorem thm:tspc-cotangent (Tangent vectors without coordinates)
+::: theorem thm:tspc-cotangent (Tangent vectors without coordinates) {lean="none: Mathlib has the cotangent space of a local ring, but no local ring of a variety at a point to compare with the tangent space of the Lean files"}
 Let $X \subseteq \mathbb{A}^n$ be an affine variety, $p \in X$, and let $\mathfrak{m}_p$ be the maximal ideal of $\mathcal{O}_{X,p}$.
 
 1. The linear parts define an isomorphism $\mathfrak{m}_p/\mathfrak{m}_p^2 \to (T_pX)^*$, $g/h \mapsto d_pg/h(p)$. In particular $\dim T_pX = \dim \mathfrak{m}_p/\mathfrak{m}_p^2$, the embedding dimension $\operatorname{edim} \mathcal{O}_{X,p}$ of A7 (@def:rlr-edim).

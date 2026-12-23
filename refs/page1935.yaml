@@ -1,0 +1,12 @@
+key: page1935
+type: article
+authors: [A. Page]
+title: On the Number of Primes in an Arithmetic Progression
+journal: Proceedings of the London Mathematical Society
+volume: s2-39
+number: 1
+year: 1935
+pages: 116-141
+doi: 10.1112/plms/s2-39.1.116
+open: false
+note: Shows that at most one primitive character with a modulus up to a bound can have a real zero very near 1, and counts primes in progressions with an error term uniform in the modulus.

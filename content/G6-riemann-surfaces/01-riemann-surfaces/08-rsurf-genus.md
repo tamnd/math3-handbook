@@ -8,7 +8,7 @@ Let $X$ be a compact Riemann surface. It is connected and Hausdorff, and its cha
 
 The surfaces $N_h$ do not occur. By @prop:rsurf-orientable, $X$ has an oriented atlas. On a smooth manifold an oriented atlas gives a homological orientation, as G5, Section 11.7 shows, so $X$ is orientable in the sense of G5, Chapter 11. By @thm:pdual-top-homology, $H_2(X) \cong \mathbb{Z}$. The same theorem gives $H_2(N_h) = 0$, since $N_h$ is not orientable. Homology is a topological invariant, so $X$ is not homeomorphic to any $N_h$. This proves the first half of the next definition.
 
-::: definition def:rsurf-genus (Genus)
+::: definition def:rsurf-genus (Genus) {lean="none: the definition needs the classification of compact surfaces, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface. Then $X$ is homeomorphic to $S^2$ or to exactly one surface $M_g$ with $g \ge 1$. The **genus of a compact Riemann surface** $X$ is $g(X) = 0$ in the first case and $g(X) = g$ in the second.
 :::
 

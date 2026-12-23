@@ -1,7 +1,7 @@
 ---
 title: "Trường hàm"
 source: content/G6-riemann-surfaces/08-algebraic-curves/02-acrv-function-field.md
-source_hash: "b3344073"
+source_hash: "7fa22fab"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Hàm $f$ là một ánh xạ chỉnh hình $X \to \mathbb{P}^1$ có bậc $n$ n�
 Một hàm $f$ bậc $3$. Ba điểm $p_1, p_2, p_3$ nằm trên $t$ được đánh dấu trên mặt ở phía trên, và $h$ có một giá trị tại mỗi điểm. Tổng và các hàm đối xứng khác của ba giá trị chỉ phụ thuộc vào $t$. Tại điểm rẽ nhánh $t_0$, hai lá gặp nhau.
 :::
 
-::: lemma lem:acrv-symmetric (Các hàm đối xứng trên một thớ)
+::: lemma lem:acrv-symmetric (Các hàm đối xứng trên một thớ) {lean="none: chứng minh dùng các thớ của một ánh xạ chỉnh hình bậc n, và Mathlib không có bậc của một ánh xạ như vậy"}
 Cho $X$ là một mặt Riemann compact, cho $f \in \mathcal{M}(X)$ có bậc $n \geq 1$, và cho $h \in \mathcal{M}(X)$. Với $t \in \mathbb{C}$ nằm ngoài một tập hữu hạn, gọi $c_j(t)$ là hàm đối xứng sơ cấp thứ $j$ của các giá trị $h(p_1), \dots, h(p_n)$ tại các điểm của $f^{-1}(t)$.
 
 1. Mỗi $c_j$ là một hàm hữu tỉ của $t$, và trong $\mathcal{M}(X)$ ta có
@@ -42,7 +42,7 @@ Cho $B \subset \mathbb{P}^1$ là tập hữu hạn gồm $\infty$, các điểm 
 
 Vậy mỗi $h$ thỏa mãn một phương trình đa thức bậc $n$ trên $\mathbb{C}(f)$. Điều này chưa chặn được số chiều của $\mathcal{M}(X)$ trên $\mathbb{C}(f)$, vì các lũy thừa của một hàm $h$ không nhất thiết sinh ra cả trường. Để làm việc đó, ta cần một hàm nhận $n$ giá trị khác nhau trên một thớ.
 
-::: lemma lem:acrv-values (Các giá trị khác nhau tại các điểm cho trước)
+::: lemma lem:acrv-values (Các giá trị khác nhau tại các điểm cho trước) {lean="none: chứng minh cần các hàm phân hình tách các điểm, vốn đến từ phân tích Hodge mà Mathlib không có"}
 Cho $p_1, \dots, p_m$ là các điểm khác nhau của một mặt Riemann compact $X$. Có một $w \in \mathcal{M}(X)$ chỉnh hình tại mọi $p_i$ và nhận $m$ giá trị khác nhau tại đó.
 :::
 
@@ -54,7 +54,7 @@ Ta sẽ dùng lại bước cuối: hữu hạn dạng tuyến tính khác khôn
 
 ## Bậc của mở rộng
 
-::: theorem thm:acrv-finite-extension (Trường hàm là một mở rộng hữu hạn)
+::: theorem thm:acrv-finite-extension (Trường hàm là một mở rộng hữu hạn) {lean="none: chứng minh dùng bậc của một ánh xạ chỉnh hình và các hàm tách các điểm, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact, và cho $f \in \mathcal{M}(X)$ có bậc $n \geq 1$. Khi đó $[\mathcal{M}(X) : \mathbb{C}(f)] = n$. Nếu $w \in \mathcal{M}(X)$ nhận $n$ giá trị hữu hạn khác nhau tại các điểm của một thớ $f^{-1}(t_1)$ với $t_1 \in \mathbb{C}$ thì $1, w, \dots, w^{n - 1}$ là một cơ sở. Một hàm $w$ như vậy tồn tại.
 :::
 
@@ -72,7 +72,7 @@ Ma trận của hệ là $V^T V$ với $V = (w(p_i)^k)$. Vậy định thức c�
 
 Ở đây bậc là số chiều của @def:fld-extension-degree. Vậy số lá của $f$ là bậc của một mở rộng trường.
 
-::: theorem thm:acrv-primitive (Hai hàm và một phương trình)
+::: theorem thm:acrv-primitive (Hai hàm và một phương trình) {lean="none: chứng minh dùng sự kiện trường hàm là một mở rộng hữu hạn, điều này dựa trên bậc của một ánh xạ chỉnh hình mà Mathlib không có"}
 Cho $f$, $n$ và $w$ như trong @thm:acrv-finite-extension. Khi đó $\mathcal{M}(X) = \mathbb{C}(f, w)$. Có một đa thức bất khả quy $P \in \mathbb{C}[x, y]$, duy nhất sai khác một nhân tử hằng, sao cho $P(f, w) = 0$. Đa thức này có bậc $n$ theo $y$. Mọi $R \in \mathbb{C}[x, y]$ với $R(f, w) = 0$ đều là bội của $P$, và $x \mapsto f$, $y \mapsto w$ cho một đẳng cấu
 $$ \mathbb{C}(x)[y]/(P) \cong \mathcal{M}(X) . $$ {#eq:acrv-field-quotient}
 :::
@@ -93,7 +93,7 @@ Hàm $w$ phải tách các điểm của một thớ. Trên $y^2 = x^5 - 1$, cá
 
 Nếu $f$ và $w$ có các cực điểm tại cùng một điểm, phương trình có thể tìm bằng đại số tuyến tính, như trong hai ví dụ đầu của Mục 8.1.
 
-::: algorithm alg:acrv-relation (Các hệ thức giữa hai hàm có một cực điểm)
+::: algorithm alg:acrv-relation (Các hệ thức giữa hai hàm có một cực điểm) {lean="none: chứng minh rằng phương pháp đúng là một lập luận dài về cấp cực của các khai triển Laurent cắt cụt, và nó không có trong Mathlib"}
 Đầu vào: một số nguyên $N \geq 0$, và các hàm $f$ và $w$ trên một mặt Riemann compact, có cực điểm cấp $a, b \geq 1$ tại $p$ và không có cực điểm nào khác. Chúng được cho bởi $N + 1$ hệ số đầu tiên của chuỗi Laurent của chúng trong một bản đồ có tâm tại $p$, kể từ $z^{-a}$ và $z^{-b}$.
 
 Đầu ra: các đơn thức $f^i w^j$ với $a i + b j \leq N$, và một cơ sở của các hệ thức tuyến tính giữa chúng.

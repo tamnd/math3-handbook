@@ -1,0 +1,11 @@
+key: milnor1968
+type: article
+authors: [John Milnor]
+title: A note on curvature and fundamental group
+journal: Journal of Differential Geometry
+volume: 2
+year: 1968
+pages: 1-7
+doi: 10.4310/jdg/1214501132
+open: true
+note: Compares the growth of the fundamental group with the growth of the volume of balls in the universal cover.

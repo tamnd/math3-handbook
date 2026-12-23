@@ -10,7 +10,7 @@ Let $D = \sum_{i} n_i \, p_i$ be an effective divisor on $X$, with different poi
 
 Each $\sigma \in W(D)$ has a class in $H^1(X; \mathbb{C})$. As in @eq:hodg-smooth-representative, let $G_i$ be a primitive of $\sigma$ near $p_i$ and $\chi_i$ a cutoff function that is $1$ near $p_i$. Then $\tilde\sigma = \sigma - \sum_i d(\chi_i G_i)$ is smooth and closed on $X$, and the class $[\tilde\sigma]$ depends only on $\sigma$. Its periods are the integrals of $\sigma$ along cycles that avoid the $p_i$.
 
-::: lemma lem:rroc-second-kind (Counting differentials)
+::: lemma lem:rroc-second-kind (Counting differentials) {lean="none: the proof needs differentials with given singularities and the count of harmonic differentials, which Mathlib does not have"}
 Let $D \geq 0$.
 
 1. $\dim W(D) = \deg D + g$.
@@ -22,7 +22,7 @@ Let $D \geq 0$.
 2. The kernel of $d$ consists of the constants. If $\sigma = df$ with $f \in L(D)$, we may take $G_i = f$ near $p_i$. Then $\tilde\sigma = d(f - \sum_i \chi_i G_i)$, and the function in brackets is smooth on $X$, since it is $0$ near each $p_i$. So $[\tilde\sigma] = 0$. Conversely, if $[\tilde\sigma] = 0$, then $\sigma = df$ with $f \in L(D)$, by the last step in the proof of @thm:hodg-functions-exist.
 :::
 
-::: theorem thm:rroc-riemann-inequality (Riemann's inequality)
+::: theorem thm:rroc-riemann-inequality (Riemann's inequality) {lean="none: the proof needs the meromorphic functions that the Hodge decomposition gives, and the genus, and Mathlib has neither"}
 Let $D$ be an effective divisor on a compact Riemann surface $X$ of genus $g$. Then **Riemann's inequality**
 $$ l(D) \geq \deg D + 1 - g $$ {#eq:rroc-riemann-inequality}
 holds. More exactly, if $r(D)$ is the rank of the map $W(D) \to H^1(X; \mathbb{C})$, then

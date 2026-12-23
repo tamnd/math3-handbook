@@ -16,10 +16,10 @@ chapters:
   - 07-second-variation
   - 08-cartan-hadamard-theorem
   - 09-comparison-theorems
-  - 10-constant-curvature
+  - 10-space-forms
   - 11-symmetric-spaces
   - 12-bochner-method
 source: content/G8-riemannian-geometry/volume.yaml
-source_hash: "7394edcb"
+source_hash: "ca88ffe4"
 translator: agent
 reviewed_by: ""

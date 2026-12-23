@@ -1,7 +1,7 @@
 ---
 title: "Bậc của một vi phân"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/04-sdf-degree.md
-source_hash: "37a3fe37"
+source_hash: "d64813b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một hàm phân hình khác không trên một mặt compact có số không đ
 Cho $X$ là một mặt Riemann compact và $\omega \neq 0$ là một vi phân phân hình trên nó. Theo Mục 3.3, $\omega$ có hữu hạn không điểm và cực điểm. *Bậc* của $\omega$ là số không điểm của nó trừ đi số cực điểm, đếm theo cấp:
 $$ \deg \omega = \sum_{p \in X} \operatorname{ord}_p \omega . $$ {#eq:sdf-degree-def}
 
-::: theorem thm:sdf-degree (Bậc của một vi phân)
+::: theorem thm:sdf-degree (Bậc của một vi phân) {lean="none: chứng minh cần giống và công thức Riemann-Hurwitz, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g$ trên đó có một hàm phân hình khác hằng. Khi đó với mỗi vi phân phân hình $\omega$ khác không trên $X$,
 $$ \deg \omega = 2g - 2 . $$ {#eq:sdf-degree}
 :::

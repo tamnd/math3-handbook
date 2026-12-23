@@ -1,7 +1,7 @@
 ---
 title: "Các phép lát đĩa"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/01-fuch-tilings.md
-source_hash: "1148864d"
+source_hash: "5beb4b2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo Mục 9.6, mỗi mặt Riemann compact có giống $g \geq 2$ là $\mathbb{
 
 Ta dùng đĩa và nửa mặt phẳng với các mêtric của @prop:unfm-hyperbolic-metric. Các *điểm ở vô cực* là các điểm của đường tròn đơn vị, hoặc của $\mathbb{R} \cup \{ \infty \}$ đối với $H$. Một tập là *lồi* nếu nó chứa đoạn trắc địa giữa hai điểm bất kỳ của nó. Một *đa giác trắc địa* với $n$ đỉnh là một tập lồi đóng được bao bởi $n$ cạnh trắc địa, các cạnh này gặp nhau theo thứ tự tại $n$ đỉnh. Một đỉnh có thể là một điểm ở vô cực, và khi đó góc tại đỉnh đó bằng $0$, vì cả hai cạnh đều trực giao với biên tại đó. Ta cũng cho phép một đỉnh có góc $\pi$ nằm bên trong một cạnh thẳng. Một *tam giác trắc địa* có ba đỉnh không cùng nằm trên một đường trắc địa.
 
-::: proposition prop:fuch-triangle-area (Diện tích của một tam giác)
+::: proposition prop:fuch-triangle-area (Diện tích của một tam giác) {lean="none: Mathlib có khoảng cách hyperbolic trên nửa mặt phẳng trên nhưng không có diện tích hyperbolic và không có tam giác trắc địa"}
 Một tam giác trắc địa với các góc $\alpha$, $\beta$, $\gamma$ có diện tích $\pi - \alpha - \beta - \gamma$. Cho phép các đỉnh ở vô cực, với góc $0$.
 :::
 
@@ -23,7 +23,7 @@ Bây giờ cho $A$, $B$, $C$ nằm trong $H$. Kéo dài cạnh từ $A$ qua $B$ 
 $$ (\pi - \alpha - \gamma - \delta) - (\pi - (\pi - \beta) - \delta) = \pi - \alpha - \beta - \gamma . $$
 :::
 
-::: corollary cor:fuch-polygon-area (Diện tích của một đa giác)
+::: corollary cor:fuch-polygon-area (Diện tích của một đa giác) {lean="none: chứng minh dùng diện tích của một tam giác hyperbolic, và Mathlib không có diện tích hyperbolic"}
 Một đa giác trắc địa với $n \geq 3$ đỉnh và các góc $\alpha_1, \dots, \alpha_n$ có diện tích $(n - 2) \pi - (\alpha_1 + \dots + \alpha_n)$.
 :::
 

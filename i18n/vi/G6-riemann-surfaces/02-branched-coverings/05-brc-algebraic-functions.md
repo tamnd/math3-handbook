@@ -1,7 +1,7 @@
 ---
 title: Mặt Riemann của một hàm đại số
 source: content/G6-riemann-surfaces/02-branched-coverings/05-brc-algebraic-functions.md
-source_hash: "8b71e909"
+source_hash: "cf4f4068"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Phía trên một đĩa thủng nhỏ quanh một điểm của $S$ hoặc quanh
 
 Đĩa thủng $D^\ast = \{ 0 < |w| < \delta \}$ có nhóm cơ bản $\mathbb{Z}$, và $\mathbb{Z}$ có đúng một nhóm con chỉ số $k$, cụ thể là $k \mathbb{Z}$. Ánh xạ $t \mapsto t^k$ từ $\{ 0 < |t| < \delta^{1/k} \}$ vào $D^\ast$ là một phép phủ liên thông có $k$ lá, như trong @ex:covr-sheets-examples. Theo @thm:covr-classification, mỗi phép phủ liên thông của $D^\ast$ có $k$ lá đều đẳng cấu với nó. Nếu phép phủ là một đồng phôi địa phương chỉnh hình thì phép đẳng cấu $t$ là chỉnh hình, vì về mặt địa phương $t$ là một nhánh của $w^{1/k}$ hợp với ánh xạ phủ.
 
-::: theorem thm:brc-algebraic-function (Mặt của một hàm đại số)
+::: theorem thm:brc-algebraic-function (Mặt của một hàm đại số) {lean="none: Mathlib không dựng một mặt Riemann compact bằng cách dán các đĩa trên các điểm rẽ nhánh và trên điểm vô cùng"}
 Cho $F$ như trong @eq:brc-algebraic, bất khả quy. Tồn tại một mặt Riemann compact $X$ chứa $X_0$ như một tập mở có phần bù hữu hạn, sao cho $x$ và $y$ mở rộng thành các hàm phân hình trên $X$ với $F(x, y) = 0$. Hàm $x \colon X \to \mathbb{P}^1$ có bậc $n$, và các điểm rẽ nhánh của nó nằm trong $S \cup \{ \infty \}$.
 :::
 
@@ -40,7 +40,7 @@ Cho $F$ như trong @eq:brc-algebraic, bất khả quy. Tồn tại một mặt R
 *Các hàm.* Trong bản đồ $t$ tại một điểm mới, $x = s + t^{k_i}$, hoặc $x = t^{-k_i}$ nếu $s = \infty$, nên $x$ là phân hình với $e = k_i$. Chặn trên của các nghiệm cho $|y| \le C |t|^{-M}$ gần $t = 0$ với $C$ và $M$ nào đó, nên $t^M y$ bị chặn và $y$ có nhiều nhất là một cực điểm tại $t = 0$ (@thm:laur-riemann-removable). Hàm phân hình $F(x, y)$ triệt tiêu trên tập trù mật $X_0$, nên nó bằng $0$. Phía trên $\mathbb{C} \setminus S$, các thớ của $x$ có $n$ điểm với $e = 1$, nên $\deg x = n$.
 :::
 
-::: definition def:brc-algebraic-function (Mặt Riemann của một hàm đại số)
+::: definition def:brc-algebraic-function (Mặt Riemann của một hàm đại số) {lean="none: định nghĩa dùng mặt mà định lý về hàm đại số dựng nên, mà Mathlib không có"}
 Mặt $X$ của @thm:brc-algebraic-function, cùng với các hàm $x$ và $y$, là **mặt Riemann của một hàm đại số** $y$ của $x$ xác định bởi $F(x, y) = 0$.
 :::
 
@@ -62,7 +62,7 @@ Ba nhánh của $y = x^{2/3}$ phía trên đường tròn $|x| = 1$: phần ảo
 
 ## Đường cong phẳng
 
-::: proposition prop:brc-plane-curve-genus (Giống của một đường cong phẳng)
+::: proposition prop:brc-plane-curve-genus (Giống của một đường cong phẳng) {lean="none: chứng minh cần công thức Riemann-Hurwitz và giống của một mặt compact, mà Mathlib không có"}
 Một đường cong phẳng trơn $C \subset \mathbb{P}^2$ bậc $d \ge 1$ là liên thông, và nó có giống $(d - 1)(d - 2)/2$.
 :::
 

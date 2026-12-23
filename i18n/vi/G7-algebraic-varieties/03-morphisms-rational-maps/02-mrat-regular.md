@@ -1,7 +1,7 @@
 ---
 title: "Hàm chính quy"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/02-mrat-regular.md
-source_hash: "1a7d09b7"
+source_hash: "b08f3b95"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Tổng và tích của các hàm chính quy là chính quy, nên $\mathcal{O}_X(
 
 Trên một tập con của $\mathbb{A}^n = U_0$ ta có thể dùng các đa thức thay cho các dạng. Ở đó $G/H$ có giá trị của thương $G(1, x_1, \dots, x_n)/H(1, x_1, \dots, x_n)$. Ngược lại, một thương $g/h$ của các đa thức trở thành một thương của các dạng cùng bậc khi ta thuần nhất hóa và nhân với một lũy thừa của $x_0$. Điều tương tự đúng trong các mảnh khác $U_i$.
 
-::: lemma lem:mrat-continuous (Không điểm và sự bằng nhau của các hàm chính quy)
+::: lemma lem:mrat-continuous (Không điểm và sự bằng nhau của các hàm chính quy) {lean="none: Mathlib has no regular functions on quasi-projective varieties, so their zero sets and their equality on dense sets have no statement there"}
 Cho $X$ là một đa tạp tựa xạ ảnh và $f, g \in \mathcal{O}_X(X)$. Tập không điểm của $f$ là đóng trong $X$. Nếu $f = g$ trên một tập con trù mật của $X$ thì $f = g$.
 :::
 
@@ -38,7 +38,7 @@ Một tập con của $X$ là đóng nếu giao của nó với mỗi tập củ
 
 Với một đa tạp afin $X$ bây giờ ta có hai loại hàm: các hàm đa thức của Chương 1, lập thành $k[X]$, và các hàm chính quy. Định nghĩa của một hàm chính quy cho phép nhiều thương khác nhau. Định lý tiếp theo nói rằng cộng lại chúng không cho điều gì mới.
 
-::: theorem thm:mrat-affine-regular (Hàm chính quy trên một đa tạp afin)
+::: theorem thm:mrat-affine-regular (Hàm chính quy trên một đa tạp afin) {lean="none: Mathlib has no regular functions on a principal open set of an affine variety as sets of points, so their description by b/a^m is not there"}
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin và $a \in k[X]$. Một hàm trên tập mở chính $D(a)$ là chính quy khi và chỉ khi nó có dạng $b/a^m$ với $b \in k[X]$ và $m \ge 0$. Vậy $\mathcal{O}_X(D(a)) = k[X]_a$, và nói riêng $\mathcal{O}_X(X) = k[X]$.
 :::
 
@@ -80,7 +80,7 @@ Hàm $f$ của @ex:mrat-two-formulas. Trên $D(y)$ nó là $x/y$, trên $D(w)$ n
 
 Đôi khi chỉ dáng điệu gần một điểm là quan trọng. Hai hàm chính quy, mỗi hàm được cho trên một lân cận mở của $p$, là *bằng nhau gần $p$* nếu chúng trùng nhau trên một lân cận nào đó của $p$. Các lớp của các hàm gần $p$ lập thành một vành $\mathcal{O}_{X,p}$. Các lớp có giá trị $0$ tại $p$ lập thành một iđêan $\mathfrak{m}_p$. Mọi lớp ngoài $\mathfrak{m}_p$ là một phần tử khả nghịch, vì $1/f$ là chính quy ở nơi $f \ne 0$. Vậy $\mathcal{O}_{X,p}$ là một [[local-ring|vành địa phương]] với iđêan tối đại $\mathfrak{m}_p$, và phép lấy giá trị tại $p$ cho $\mathcal{O}_{X,p}/\mathfrak{m}_p \cong k$. Ta gọi nó là *vành địa phương* của $X$ tại $p$. Nó không thay đổi khi ta thay $X$ bằng một lân cận mở của $p$.
 
-::: proposition prop:mrat-local-ring (Vành địa phương của một đa tạp afin)
+::: proposition prop:mrat-local-ring (Vành địa phương của một đa tạp afin) {lean="none: Mathlib has no local ring of a variety at a point as germs of regular functions, so its identification with the localization is not there"}
 Cho $X$ là một đa tạp afin, $p \in X$, và $M \subseteq k[X]$ là iđêan tối đại gồm các hàm triệt tiêu tại $p$. Khi đó $\mathcal{O}_{X,p}$ là địa phương hóa $k[X]_M$ của A7, @def:lclz-at-prime.
 :::
 

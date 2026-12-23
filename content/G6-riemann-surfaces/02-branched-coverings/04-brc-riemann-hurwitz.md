@@ -6,7 +6,7 @@ A covering map with $n$ sheets multiplies the Euler characteristic by $n$ (@prop
 
 ## The formula
 
-::: theorem thm:brc-riemann-hurwitz (Riemann-Hurwitz)
+::: theorem thm:brc-riemann-hurwitz (Riemann-Hurwitz) {lean="none: Mathlib has no genus or Euler characteristic of a surface and no degree of a holomorphic map"}
 Let $f \colon X \to Y$ be a branched covering of degree $n$, where $X$ has genus $g$ and $Y$ has genus $h$. Then the **Riemann-Hurwitz formula**
 $$ 2g - 2 = n (2h - 2) + \sum_{p \in X} (e_p - 1) $$ {#eq:brc-riemann-hurwitz}
 holds. The sum is finite, since only the ramification points contribute.
@@ -76,13 +76,13 @@ For the torus and $\wp$, @prop:brc-wp-degree gives $n = 2$, $h = 0$ and four poi
 
 ## Hyperelliptic surfaces
 
-::: definition def:brc-hyperelliptic (Hyperelliptic surface)
+::: definition def:brc-hyperelliptic (Hyperelliptic surface) {lean="none: the definition uses the genus of a compact surface, which Mathlib does not have"}
 A compact Riemann surface of genus $g \ge 2$ is a **hyperelliptic Riemann surface** if it has a branched covering of degree $2$ to $\mathbb{P}^1$.
 :::
 
 Let $h \in \mathbb{C}[x]$ have degree $N \ge 1$ and $N$ distinct roots, and let $m = \lceil N/2 \rceil$. Let $X$ be the affine curve $y^2 = h(x)$, glued to the affine curve $v^2 = k(u)$ with $k(u) = u^{2m} h(1/u)$ along $x \ne 0$, $u \ne 0$, by $u = 1/x$ and $v = y/x^m$. This is the construction of @eq:rsurf-second-chart for $x^5 - 1$.
 
-::: proposition prop:brc-hyperelliptic-genus (Genus of $y^2 = h(x)$)
+::: proposition prop:brc-hyperelliptic-genus (Genus of $y^2 = h(x)$) {lean="none: the proof needs the Riemann-Hurwitz formula and the charts of the curve y² = h(x), and Mathlib has neither"}
 The surface $X$ is compact, the function $x$ is a branched covering $X \to \mathbb{P}^1$ of degree $2$ with $2m$ branch points, and $X$ has genus $m - 1$. So for $N = 2g + 1$ or $N = 2g + 2$ with $g \ge 2$, $X$ is hyperelliptic of genus $g$.
 :::
 

@@ -30,7 +30,7 @@ The picture is called the *Fano plane*. The circle is the line $x + y + z = 0$.
 
 How many points has a conic over $\mathbb{F}_q$? The conic $xz = y^2$ has $q + 1$, since @prop:pvar-conic-line holds over every field. @thm:pvar-quadrics does not carry this number to the other conics of rank $3$ over $\mathbb{F}_q$, because its proof takes square roots.
 
-::: proposition prop:pvar-count-conic (Points of a conic of rank 3)
+::: proposition prop:pvar-count-conic (Points of a conic of rank 3) {lean="none: Mathlib has the number of solutions of quadratic equations over finite fields only through Gauss sums, not the q + 1 points of a conic in P^2"}
 Let $q$ be odd, and let $Q(x, y, z)$ be a form of degree $2$ and rank $3$ over $\mathbb{F}_q$. Then the conic $Q = 0$ has exactly $q + 1$ points in $\mathbb{P}^2(\mathbb{F}_q)$.
 :::
 

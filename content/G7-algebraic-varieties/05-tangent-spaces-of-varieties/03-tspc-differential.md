@@ -14,7 +14,7 @@ In coordinates we get the usual matrix. Let $X \subseteq \mathbb{A}^m$ and $Y \s
 $$ d_p\varphi(v) = \big( d_p\varphi_1(v), \dots, d_p\varphi_n(v) \big) = \left( \frac{\partial \varphi_j}{\partial x_i}(p) \right) v . $$ {#eq:tspc-jacobian}
 The definition shows that this vector lies in $T_{\varphi(p)}Y$, and that another choice of the polynomials $\varphi_j$ gives the same map on $T_pX$. For $Y = \mathbb{A}^1$ and a polynomial $f$ we get $d_pf$ from @eq:tspc-linear-part again.
 
-::: proposition prop:tspc-chain (Chain rule)
+::: proposition prop:tspc-chain (Chain rule) {lean="none: the Lean files define the differential of a list of polynomials, but Mathlib has no differential of a morphism of varieties on tangent spaces, which the chain rule needs"}
 Let $\varphi : X \to Y$ and $\psi : Y \to Z$ be morphisms and $p \in X$. Then
 $$ d_p(\psi \circ \varphi) = d_{\varphi(p)}\psi \circ d_p\varphi . $$
 The differential of the identity of $X$ is the identity of $T_pX$. If $\varphi$ is an isomorphism, then $d_p\varphi$ is an isomorphism. The differential of a constant map is $0$.
@@ -22,7 +22,7 @@ The differential of the identity of $X$ is the identity of $T_pX$. If $\varphi$ 
 
 The proof is short, and it is @exr:tspc-chain. For the inclusion of a closed subset the differential is the inclusion $T_pY \subseteq T_pX$ of the last section.
 
-::: proposition prop:tspc-product (Tangent space of a product)
+::: proposition prop:tspc-product (Tangent space of a product) {lean="none: Mathlib has no product of affine varieties with its ideal, so the tangent space of a product has no statement there"}
 Let $p \in X$ and $q \in Y$. The differentials of the two projections give an isomorphism
 $$ T_{(p,q)}(X \times Y) \cong T_pX \times T_qY . $$
 :::
@@ -33,7 +33,7 @@ For $X \subseteq \mathbb{A}^m$ and $Y \subseteq \mathbb{A}^n$ this isomorphism i
 
 Let $F = \varphi^{-1}(q)$ be the fibre through $p$. On $F$ the map is constant. What does its differential do to $T_pF$?
 
-::: proposition prop:tspc-fibre (Tangent space of a fibre)
+::: proposition prop:tspc-fibre (Tangent space of a fibre) {lean="none: Mathlib has no differential of a morphism of varieties and no ideal of a fibre, so this inclusion has no statement there"}
 Let $\varphi : X \to Y$ be a morphism, $p \in X$ and $F = \varphi^{-1}(\varphi(p))$. Then $T_pF \subseteq \ker d_p\varphi$.
 :::
 

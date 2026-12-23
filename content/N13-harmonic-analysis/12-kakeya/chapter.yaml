@@ -1,0 +1,5 @@
+title: Besicovitch sets and the Kakeya problem
+budget: 31
+concepts: [besicovitch-set, kakeya-needle-problem, perron-tree, nikodym-set, kakeya-maximal-function, ball-multiplier-theorem, kakeya-set-conjecture]
+figures: [n13-hkk-opening, n13-hkk-step, n13-hkk-tree, n13-hkk-pal, n13-hkk-tubes, n13-hkk-half-plane, n13-hkk-meyer, n13-hkk-bush, n13-hkk-area]
+sources: [stein1993, mattila2015, grafakos2014b, besicovitch1928, perron1928, schoenberg1962, pal1921, nikodym1927, davies1971, fefferman1971, cordoba1977, wolff1995, dvir2009, katzzahl2021, wangzahl2025, guthwangzahl2026, choudhuri2026, zahl2025, bourgain1991, tao1999, mathlib2026]

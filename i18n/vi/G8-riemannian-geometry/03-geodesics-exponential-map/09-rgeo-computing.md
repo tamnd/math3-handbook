@@ -1,7 +1,7 @@
 ---
 title: "Tính đường trắc địa"
 source: content/G8-riemannian-geometry/03-geodesics-exponential-map/09-rgeo-computing.md
-source_hash: "fc239a6f"
+source_hash: "b75b187c"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ func Shoot(g Metric, p, q, v []float64, n, steps int, tol float64) ([]float64, [
 
 | Bước | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Độ lệch | $4.4 \cdot 10^{-1}$ | $1.1 \cdot 10^{-1}$ | $1.5 \cdot 10^{-2}$ | $2.5 \cdot 10^{-4}$ | $5.2 \cdot 10^{-8}$ | $4.3 \cdot 10^{-15}$ |
+| Độ lệch | $4.4 \cdot 10^{-1}$ | $1.1 \cdot 10^{-1}$ | $1.5 \cdot 10^{-2}$ | $2.4 \cdot 10^{-4}$ | $5.2 \cdot 10^{-8}$ | $< 10^{-14}$ |
 
 Từ bước 2 trở đi, số chữ số đúng tăng khoảng gấp đôi sau mỗi bước.
 

@@ -6,7 +6,7 @@ You can now work in a local field as you work in $\mathbb{Q}$: factor polynomial
 
 ## T6 Class Field Theory
 
-Section 7.8 proved that the norms from a cyclic extension of prime degree $r$ have the index $r$, and Section 11.4 used this for the Hilbert symbol. T6 proves much more: the abelian extensions of a local field $K$ belong to the open subgroups of finite index in $K^\times$. The ramification groups in the upper numbering are then the images of the groups $U_K^{(n)}$. The same theory for number fields contains every reciprocity law, and the product formula of Section 12.2 is one of its first cases. T6 also needs A10 Homological Algebra.
+Section 7.8 proved that the norms from a cyclic extension of prime degree $r$ have the index $r$, and Section 11.4 used this for the Hilbert symbol. T6 proves much more: the finite abelian extensions of a local field $K$ belong to the open subgroups of finite index in $K^\times$. The ramification groups in the upper numbering are then the images of the groups $U_K^{(n)}$. The same theory for number fields contains every reciprocity law, and the product formula of Section 12.2 is one of its first cases. T6 also needs A10 Homological Algebra.
 
 ## A21 Representations of p-adic Groups
 

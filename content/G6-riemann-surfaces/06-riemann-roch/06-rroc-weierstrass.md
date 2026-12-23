@@ -16,7 +16,7 @@ The product of functions with poles of orders $m$ and $n$ at $p$ has a pole of o
 The pole orders at $\infty$ of the functions on $y^2 = x^5 - 1$ without other poles. Filled dots are orders that occur, with a function for each. The two hollow dots are the gaps $1$ and $3$.
 :::
 
-::: proposition prop:rroc-gaps (Gaps and differentials)
+::: proposition prop:rroc-gaps (Gaps and differentials) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 Let $p \in X$.
 
 1. An integer $n \geq 1$ is a gap at $p$ if and only if there is a holomorphic differential on $X$ that has the order $n - 1$ at $p$.
@@ -34,7 +34,7 @@ For example, at $\infty$ on $y^2 = x^5 - 1$ the differential $x \, dx/y$ has the
 
 The expected list of gaps is $1, 2, \dots, g$.
 
-::: definition def:rroc-weierstrass-point (Weierstrass point)
+::: definition def:rroc-weierstrass-point (Weierstrass point) {lean="none: the definition compares the gaps with the numbers 1 to g, where g is the genus, which Mathlib does not have"}
 A point $p \in X$ is a **Weierstrass point** if its gaps are not the numbers $1, 2, \dots, g$.
 :::
 
@@ -47,7 +47,7 @@ Since $n_i \geq i$, $w(p) \geq 0$, and $w(p) > 0$ if and only if $p$ is a Weiers
 
 ## The total weight
 
-::: theorem thm:rroc-weierstrass-weight (Total weight of the Weierstrass points)
+::: theorem thm:rroc-weierstrass-weight (Total weight of the Weierstrass points) {lean="none: the proof uses the Riemann-Roch theorem and a Wronskian of holomorphic differentials, which Mathlib does not have"}
 On a compact Riemann surface $X$ of genus $g$ only finitely many points are Weierstrass points, and
 $$ \sum_{p \in X} w(p) = g^3 - g . $$ {#eq:rroc-total-weight}
 In particular, each surface of genus $g \geq 2$ has a Weierstrass point.
@@ -78,7 +78,7 @@ In the language of Chapter 5, $W$ is a holomorphic section of the line bundle $O
 
 ## Hyperelliptic surfaces
 
-::: proposition prop:rroc-genus-two (Genus 2)
+::: proposition prop:rroc-genus-two (Genus 2) {lean="none: the proof uses the Riemann-Roch theorem and the hyperelliptic equation of a surface of genus 2, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $2$, with a basis $\omega_1, \omega_2$ of $\Omega(X)$. The meromorphic function $f = \omega_1/\omega_2$ is a holomorphic map $X \to \mathbb{P}^1$ of degree $2$. So $X$ is hyperelliptic. The map $f$ has six ramification points. They are the Weierstrass points of $X$, each with the gaps $1, 3$ and the weight $1$, and $f$ takes six different values at them, its branch points.
 :::
 
@@ -92,7 +92,7 @@ Let $K = \operatorname{div} \omega_2$. By @prop:rroc-canonical, $\omega_1$ and $
 The map $f = \omega_1/\omega_2$ of a surface of genus $2$ to $\mathbb{P}^1$. It identifies the points that the half turn about the dashed axis exchanges. The six fixed points on the axis (above) are the ramification points of $f$, and they are the Weierstrass points. Their images (below) are the six branch points.
 :::
 
-::: proposition prop:rroc-hyperelliptic-weierstrass (Weierstrass points of a hyperelliptic surface)
+::: proposition prop:rroc-hyperelliptic-weierstrass (Weierstrass points of a hyperelliptic surface) {lean="none: the proof uses the Riemann-Roch theorem and the basis of the functions on y² = h(x) with poles only at infinity, which Mathlib does not have"}
 Let $f \colon X \to \mathbb{P}^1$ be a holomorphic map of degree $2$ from a surface of genus $g \geq 2$. The Weierstrass points of $X$ are the $2g + 2$ ramification points of $f$. At each of them the gaps are $1, 3, 5, \dots, 2g - 1$, and the weight is $g(g - 1)/2$.
 :::
 

@@ -16,7 +16,7 @@ Let $W \subseteq X$ be open. A **subharmonic function on a Riemann surface** is 
 
 A harmonic function $u$ satisfies $u_B = u$, so it is subharmonic, and a function $u$ is harmonic exactly when $u$ and $-u$ are subharmonic. The definition does not mention a particular chart. The next result shows that one chart at each point is enough to test it.
 
-::: proposition prop:unfm-maximum (Local test and maximum principle)
+::: proposition prop:unfm-maximum (Local test and maximum principle) {lean="none: the proof compares the function with Poisson integrals on each disc by a maximum principle, a long argument that is not in Mathlib"}
 Let $u$ be a continuous real function on an open set $W \subseteq X$. Suppose that for each $p \in W$ there is a chart $z$ with $z(p) = 0$ such that for all small $\rho > 0$
 $$ u(p) \leq \frac{1}{2 \pi} \int_0^{2 \pi} u(\rho e^{it}) \, dt . $$ {#eq:unfm-local-test}
 
@@ -47,7 +47,7 @@ We use the local test. Let $p \in W$ with $\max(u, v)(p) = u(p)$, say. Then $u(p
 
 So $\max(x, -x) = |x|$ is subharmonic on $\mathbb{C}$, and so is $\max(0, \log(R/|z|))$ on $\mathbb{C} \setminus \{ 0 \}$. The minimum of two subharmonic functions need not be subharmonic: $\min(x, -x) = - |x|$ has the value $0$ at $0$ and a negative mean on each circle round $0$.
 
-::: proposition prop:unfm-poisson-modification (Poisson modification)
+::: proposition prop:unfm-poisson-modification (Poisson modification) {lean="none: the proof needs that the Poisson integral of continuous boundary values is harmonic and continuous up to the circle, which Mathlib does not have"}
 Let $u$ be subharmonic on $W$ and $B \subset W$ a closed coordinate disc. Extend $u_B$ to $W$ by $u_B = u$ outside $B$. Then $u_B$ is subharmonic on $W$, harmonic on $\operatorname{int} B$, and $u_B \geq u$. If $v$ is also subharmonic on $W$ and $u \leq v$, then $u_B \leq v_B$.
 :::
 

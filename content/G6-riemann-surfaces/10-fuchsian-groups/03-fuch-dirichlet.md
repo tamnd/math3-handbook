@@ -15,7 +15,7 @@ $$ D_p = \{ z \in H : d(z, p) \leq d(z, gp) \text{ for all } g \in \Gamma \} . $
 
 There are such points $p$. By @thm:fuch-discrete only finitely many elliptic points lie in each compact set. The points with $d(z, p) = d(z, q)$, for $p \neq q$, form the *bisector* of $p$ and $q$.
 
-::: lemma lem:fuch-bisector (Bisectors)
+::: lemma lem:fuch-bisector (Bisectors) {lean="none: a bisector is a geodesic, and Mathlib has no geodesics in the upper half-plane"}
 The bisector of two points $p \neq q$ of $H$ is a geodesic. The set of the points $z$ with $d(z, p) \leq d(z, q)$ is one of its two sides, and it is convex.
 :::
 
@@ -23,7 +23,7 @@ The bisector of two points $p \neq q$ of $H$ is a geodesic. The set of the point
 An automorphism moves the geodesic through $p$ and $q$ to the unit circle and the midpoint between them to $i$. Then $q = - \bar{p}$, and we may assume $\operatorname{Re} p > 0$. By @eq:unfm-cosh $d(z, p) \leq d(z, q)$ means $|z - p| \leq |z + \bar{p}|$, that is, $\operatorname{Re} z \geq 0$. The boundary is the geodesic $\operatorname{Re} z = 0$. On a half circle or a vertical line $\operatorname{Re} z$ is monotone. So a segment with both ends in $\operatorname{Re} z \geq 0$ stays there.
 :::
 
-::: theorem thm:fuch-dirichlet (Dirichlet domains)
+::: theorem thm:fuch-dirichlet (Dirichlet domains) {lean="none: the sides of a Dirichlet domain are bisectors, which are geodesics, and Mathlib has no geodesics in the upper half-plane"}
 Let $\Gamma$ be a Fuchsian group and $D = D_p$ a Dirichlet domain.
 1. $D$ is closed and convex. In each closed disc round $p$ it is bounded by finitely many bisectors of $p$ and points $gp$.
 2. $D$ is a fundamental domain of $\Gamma$, and each compact set meets only finitely many of the sets $gD$.
@@ -48,13 +48,13 @@ Let $g \neq 1$. The set $D \cap gD$ lies in the bisector of $p$ and $gp$, and it
 
 If $s = D \cap gD$ is a side, then $g^{-1} s = g^{-1} D \cap D$ is a side too. The map $g_s = g^{-1}$ moves $s$ to a side $s'$, and $g_{s'} = g = g_s^{-1}$. It can happen that $s' = s$. Then $s$ lies on the bisectors of $p, gp$ and of $p, g^{-1} p$. So $gp = g^{-1} p$, and $g^2 = 1$. For $z \in s$ the midpoint of $z$ and $gz$ is in $s$ and is fixed by $g$. So $g$ is elliptic of order $2$ and fixes the midpoint of $s$. In this case we add the midpoint as a vertex with the angle $\pi$, and $g_s$ exchanges the two halves. After this, no side is paired with itself.
 
-::: definition def:fuch-side-pairing (Side pairing)
+::: definition def:fuch-side-pairing (Side pairing) {lean="none: the definition uses the sides of a Dirichlet domain, which are geodesics, and Mathlib has no geodesics in the upper half-plane"}
 Let $P$ be a geodesic polygon. A **side pairing** of $P$ gives to each side $s$ a side $s' \neq s$ and an automorphism $g_s$ of $H$ with $g_s(s) = s'$, such that $s'' = s$, $g_{s'} = g_s^{-1}$, and $P$ and $g_s P$ lie on different sides of $s'$.
 :::
 
 So a Dirichlet domain that is a geodesic polygon has a side pairing by elements of $\Gamma$. These elements are enough.
 
-::: proposition prop:fuch-pairings-generate (The pairings generate the group)
+::: proposition prop:fuch-pairings-generate (The pairings generate the group) {lean="none: the statement uses the side pairings of a Dirichlet domain, which need geodesics that Mathlib does not have"}
 Let $D$ be a Dirichlet domain of $\Gamma$. The elements $g_s$, for the sides $s$ of $D$, generate $\Gamma$.
 :::
 

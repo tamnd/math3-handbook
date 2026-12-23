@@ -16,7 +16,7 @@ Choose a cover of $X$ by affine open sets that has $U$ and $V$ among its members
 
 So a quasi-compact separated scheme $X$ has a finite cover by affine open sets $U_i$ with affine intersections. The functions on $X$ are then the kernel in the exact sequence
 $$ 0 \to \Gamma(X, \mathcal{O}_X) \to \prod_i \mathcal{O}_X(U_i) \to \prod_{i < j} \mathcal{O}_X(U_i \cap U_j) , \qquad (a_i) \mapsto (a_i - a_j) $$ {#eq:vlc-sections}
-of finitely many modules over rings that we know. We use this in @sec:vlc-proper, and Chapter 12 continues the sequence to the right.
+of finitely many modules over rings that we know. We use this in @sec:vlc-proper. More terms on the right lead to the cohomology of sheaves (A10).
 
 The base has to be affine. The plane with two origins is separated over itself by the identity, and its two affine planes meet in a scheme that is not affine.
 

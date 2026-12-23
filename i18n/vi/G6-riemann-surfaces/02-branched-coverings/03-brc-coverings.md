@@ -1,7 +1,7 @@
 ---
 title: Phủ rẽ nhánh và đơn đạo
 source: content/G6-riemann-surfaces/02-branched-coverings/03-brc-coverings.md
-source_hash: "33d8b226"
+source_hash: "b0ba5b86"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $X$ và $Y$ là các mặt Riemann compact. Một **phủ rẽ nhánh** củ
 
 Vì $B$ hữu hạn và $X$, $Y$ là các mặt liên thông, các tập $Y \setminus B$ và $X \setminus f^{-1}(B)$ liên thông và mở.
 
-::: proposition prop:brc-covering-off-branch (Phép phủ bên ngoài các điểm rẽ nhánh)
+::: proposition prop:brc-covering-off-branch (Phép phủ bên ngoài các điểm rẽ nhánh) {lean="none: chứng minh dùng bậc của một ánh xạ chỉnh hình giữa các mặt compact, mà Mathlib không có"}
 Cho $f \colon X \to Y$ là một phủ rẽ nhánh bậc $n$ với tập rẽ nhánh $B$. Khi đó thu hẹp của $f$ là một ánh xạ phủ $X \setminus f^{-1}(B) \to Y \setminus B$ có $n$ lá, theo nghĩa của @def:covr-covering.
 :::
 
@@ -42,7 +42,7 @@ Vì tích của các đường đóng nâng lên thành tích của các phép n
 
 Bây giờ cho $Y = \mathbb{P}^1$ và $B = \{ b_1, \dots, b_m \}$. Chọn các đĩa đóng rời nhau $D_i$ quanh các $b_i$, và các cung $c_i$ từ $y_0$ tới một điểm của đường tròn $\partial D_i$. Các cung chỉ gặp nhau tại $y_0$, chúng rời $y_0$ theo thứ tự $c_1, \dots, c_m$ ngược chiều kim đồng hồ, và chúng chỉ gặp các đĩa tại các đầu mút của chúng. Cho $\gamma_i$ là đường đóng chạy dọc $c_i$, đi một vòng quanh $\partial D_i$ ngược chiều kim đồng hồ, rồi quay lại dọc $c_i$. Đây là các đường đóng chuẩn cho $B$ (@fig:brc-monodromy). Đơn đạo địa phương tại $b_i$ là $\sigma_i = \rho[\gamma_i]$.
 
-::: proposition prop:brc-monodromy-product (Đơn đạo địa phương)
+::: proposition prop:brc-monodromy-product (Đơn đạo địa phương) {lean="none: Mathlib không xem mặt cầu Riemann là một đa tạp phức và không có các phần tử sinh của nhóm cơ bản của mặt cầu bỏ đi hữu hạn điểm"}
 Cho $f \colon X \to \mathbb{P}^1$ là một phủ rẽ nhánh bậc $n$ có tập rẽ nhánh nằm trong $B = \{ b_1, \dots, b_m \}$, và cho $\sigma_1, \dots, \sigma_m$ là các đơn đạo địa phương của nó.
 
 1. Hoán vị $\sigma_i$ có một chu trình cho mỗi điểm $p$ phía trên $b_i$, với độ dài $e_p$.
@@ -74,7 +74,7 @@ Với đường cong Fermat $C_d$, thớ phía trên $x = 0$ là $\{ (0 : \omega
 
 Gói Go `monodromy` tính các hoán vị này bằng cách theo dõi các nghiệm $y$ của $F(x, y) = 0$ dọc các đường đóng $\gamma_i$, với phép thác triển của @alg:rsurf-continue.
 
-::: algorithm alg:brc-monodromy (Đơn đạo bằng thác triển)
+::: algorithm alg:brc-monodromy (Đơn đạo bằng thác triển) {lean="none: chứng minh rằng phương pháp đúng cần các cận cho khoảng cách giữa các nghiệm dọc đường đi, mà Mathlib không có"}
 Đầu vào: một đa thức $F(x, y)$ bậc $n$ theo $y$, một điểm gốc $x_0$, và một đường đóng đa giác $\gamma$ tại $x_0$ tránh các giá trị rẽ nhánh.
 
 1. Tính $n$ nghiệm $y_1, \dots, y_n$ của $F(x_0, y) = 0$, và đặt $Y_j = y_j$.

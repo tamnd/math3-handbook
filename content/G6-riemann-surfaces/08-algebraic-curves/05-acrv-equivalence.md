@@ -4,7 +4,7 @@ title: Surfaces and function fields
 
 A holomorphic map between surfaces carries functions back. This turns questions about surfaces into questions about fields. In this section homomorphisms between function fields are *over $\mathbb{C}$*: they take each constant to itself. They are injective, as all homomorphisms of fields are.
 
-::: proposition prop:acrv-field-maps (Maps of surfaces and maps of fields)
+::: proposition prop:acrv-field-maps (Maps of surfaces and maps of fields) {lean="none: the proof uses that the function field is a finite extension, which rests on the degree of a holomorphic map that Mathlib does not have"}
 Let $X$ and $Y$ be compact Riemann surfaces.
 
 1. A holomorphic map $F \colon X \to Y$ that is not constant gives a homomorphism $F^* \colon \mathcal{M}(Y) \to \mathcal{M}(X)$, $F^* h = h \circ F$, over $\mathbb{C}$. If $E \colon Y \to Z$ is another such map, then $(E \circ F)^* = F^* E^*$.
@@ -26,7 +26,7 @@ Let $X$ and $Y$ be compact Riemann surfaces.
 On $X$: $y^2 = x^6 - 1$, of genus $2$, and $Y$: $v^2 = u^3 - 1$, of genus $1$, take $\alpha(u) = x^2$ and $\alpha(v) = y$. The equation of $Y$ goes to the equation of $X$, so $\alpha$ is a homomorphism of the fields. It belongs to the map $F(x, y) = (x^2, y)$. The elements $1, x$ form a basis of $\mathcal{M}(X)$ over $\mathbb{C}(x^2, y)$, so $\deg F = 2$. By @eq:brc-riemann-hurwitz $F$ has $2$ ramification points, since $2 = 2 \cdot 0 + 2$. They are the points $(0, \pm i)$.
 :::
 
-::: theorem thm:acrv-equivalence (Surfaces and their fields)
+::: theorem thm:acrv-equivalence (Surfaces and their fields) {lean="none: the proof uses the maps of surfaces and of fields and the construction of a surface from a field of transcendence degree 1, which Mathlib does not have"}
 1. Two compact Riemann surfaces $X$ and $Y$ are biholomorphic if and only if $\mathcal{M}(X)$ and $\mathcal{M}(Y)$ are isomorphic over $\mathbb{C}$. The map $F \mapsto F^*$ is a bijection from the biholomorphic maps $X \to Y$ to the isomorphisms $\mathcal{M}(Y) \to \mathcal{M}(X)$ over $\mathbb{C}$.
 2. Let $P \in \mathbb{C}[x, y]$ be irreducible of degree $n \geq 1$ in $y$, and let $X_P$ be its surface from @thm:brc-algebraic-function. Then $\mathcal{M}(X_P) \cong \mathbb{C}(x)[y]/(P)$.
 3. Every compact Riemann surface is biholomorphic to a surface $X_P$.
@@ -48,7 +48,7 @@ Surfaces on the left and their function fields on the right. A map $F$ of degree
 
 Chapter 2 also promised that each hyperelliptic surface has an equation of the known form.
 
-::: proposition prop:acrv-hyperelliptic-equation (Surfaces with a function of degree 2)
+::: proposition prop:acrv-hyperelliptic-equation (Surfaces with a function of degree 2) {lean="none: the proof uses the function field of a compact surface and the genus, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g$ with a function $f$ of degree $2$. Then $X$ is biholomorphic to the surface $y^2 = h(x)$ of @prop:brc-hyperelliptic-genus for a polynomial $h$ with distinct roots, of degree $2g + 1$ or $2g + 2$. The biholomorphic map takes $f$ to $x$.
 :::
 

@@ -4,13 +4,13 @@ title: Embeddings by divisors of large degree
 
 By @thm:divl-linear-system-map a divisor $D$ with $l(D) = n + 1 \geq 1$ gives a holomorphic map $\varphi_D \colon X \to \mathbb{P}^n$, and by part 3 a hyperplane pulls back to a divisor in $|D|$ if the system has no base point. So the geometry of $\varphi_D$ can be read off from dimensions.
 
-::: definition def:acrv-very-ample (Very ample divisor)
+::: definition def:acrv-very-ample (Very ample divisor) {lean="none: a holomorphic embedding into projective space needs a complex manifold structure on projective space, which Mathlib does not have"}
 A divisor $D$ on a compact Riemann surface is a **very ample divisor** if $l(D) \geq 1$, $|D|$ is base point free, and $\varphi_D$ is an embedding.
 :::
 
 The condition on base points cannot be left out. If $p$ is a base point of $|D|$, then $\varphi_D = \varphi_{D - p}$, so $\varphi_D$ can be an embedding while the hyperplanes do not cut out the divisors in $|D|$.
 
-::: proposition prop:acrv-separate (Separating points and tangents)
+::: proposition prop:acrv-separate (Separating points and tangents) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 Let $D$ be a divisor with $l(D) \geq 1$ on a compact Riemann surface $X$. Then $D$ is very ample if and only if
 $$ l(D - p - q) = l(D) - 2 \quad \text{for all } p, q \in X, \text{ with } p = q \text{ allowed} . $$ {#eq:acrv-separate}
 :::
@@ -29,7 +29,7 @@ Let $f_0, \dots, f_n$ be a basis of $L(D)$. Removing a point lowers $l$ by $0$ o
 The two conditions of @prop:acrv-separate for a curve in the plane, with a dashed line as the hyperplane. (a) A line through $\varphi(q)$ that misses $\varphi(p)$ comes from a function in $L(D - q)$ outside $L(D - p - q)$. (b) A line that crosses the curve at $\varphi(p)$ comes from a function in $L(D - p)$ outside $L(D - 2p)$. The dotted line is the tangent.
 :::
 
-::: theorem thm:acrv-very-ample (Divisors of degree at least 2g + 1)
+::: theorem thm:acrv-very-ample (Divisors of degree at least 2g + 1) {lean="none: the proof uses the Riemann-Roch theorem and embeddings into projective space, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g$, and let $D$ be a divisor with $\deg D \geq 2g + 1$. Then $D$ is very ample, and $\varphi_D$ embeds $X$ in $\mathbb{P}^n$ with $n = \deg D - g$. In particular $X$ has an embedding in $\mathbb{P}^{g + 1}$.
 :::
 
@@ -41,7 +41,7 @@ The map $\varphi_D$ is continuous and injective, and $X$ is compact. So $\varphi
 
 The bound $2g + 1$ is the best one that depends only on the degree. Let $g \geq 1$ and $D = K + p + q$, of degree $2g$. Then $l(D) = g + 1$ and $l(D - p - q) = l(K) = g$ by @prop:rroc-canonical, so $D$ is not very ample. The map $\varphi_D$ takes $p$ and $q$ to the same point, or has derivative $0$ at $p$ if $p = q$.
 
-::: proposition prop:acrv-genus-two-space (Genus 2 in space)
+::: proposition prop:acrv-genus-two-space (Genus 2 in space) {lean="none: the proof uses the theorem that a divisor of degree at least 2g + 1 is very ample, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $2$, and let $\deg D = 5$. Then $\varphi_D$ embeds $X$ in $\mathbb{P}^3$. The image lies in no plane, and each plane meets it in $5$ points, counted by the multiplicities of the divisor @eq:divl-hyperplane-divisor.
 :::
 

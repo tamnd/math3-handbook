@@ -4,7 +4,7 @@ title: Infinitely near points
 
 ## Points over a point
 
-::: definition def:blw-near (Infinitely near points)
+::: definition def:blw-near (Infinitely near points) {lean="none: Mathlib has no blow-ups of surfaces at points with their exceptional curves, so infinitely near points have no statement there"}
 Let $p$ be a smooth point of a surface $S$. An **infinitely near point** of $p$ is a point $q_n$, $n \ge 1$, at the end of a chain $q_0 = p, q_1, \dots, q_n$. Here $S_0 = S$, the surface $S_{i + 1}$ is the blow-up of $S_i$ at $q_i$, and $q_{i + 1}$ is a point of the exceptional curve of this blow-up.
 :::
 
@@ -14,7 +14,7 @@ Let $F$ be a nonzero form, with repeated factors allowed. We carry the equation 
 
 By @prop:bzt-multiplicities, $i_p(F, G)$ is at least $m_p(F)m_p(G)$. The infinitely near points give the exact difference.
 
-::: theorem thm:blw-noether (Noether's formula)
+::: theorem thm:blw-noether (Noether's formula) {lean="none: Mathlib has no infinitely near points and no Bezout's theorem, so Noether's formula has no statement there"}
 Let $F$ and $G$ be nonzero forms in $k[x, y, z]$, and let $p \in \mathbb{P}^2$ be a point through which they have no common component. Then
 $$ i_p(F, G) = \sum_q m_q(F)\,m_q(G) , $$ {#eq:blw-noether}
 where $q$ runs through $p$ and its infinitely near points. Only finitely many terms are not $0$.

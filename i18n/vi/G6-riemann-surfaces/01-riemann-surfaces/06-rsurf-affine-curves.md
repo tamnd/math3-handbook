@@ -1,7 +1,7 @@
 ---
 title: Đường cong phẳng afin trơn
 source: content/G6-riemann-surfaces/01-riemann-surfaces/06-rsurf-affine-curves.md
-source_hash: "72bc56b2"
+source_hash: "944265a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $F \in \mathbb{C}[x, y]$ là một đa thức khác hằng, và cho $C = \{ 
 
 Parabol $y = x^2$ và đường tròn $x^2 + y^2 = 1$ là trơn. Đường cong $y^2 = x^3$ có một điểm kỳ dị tại $(0, 0)$, một điểm lùi, và $y^2 = x^2 (x + 1)$ có một điểm kỳ dị tại $(0, 0)$, một điểm nút. Một đường cong không rỗng: nếu $F$ có bậc $m \ge 1$ theo $y$ thì với hầu hết các giá trị của $x$, đa thức $F(x, y)$ có một nghiệm $y$. Nếu $m = 0$, hãy đổi chỗ $x$ và $y$.
 
-::: theorem thm:rsurf-affine-curve (Các thành phần của đường cong afin trơn là mặt Riemann)
+::: theorem thm:rsurf-affine-curve (Các thành phần của đường cong afin trơn là mặt Riemann) {lean="none: Mathlib không có cấu trúc đa tạp phức trên một đường cong phẳng afin trơn, và các bản đồ của nó theo định lý hàm ẩn là một cách dựng dài"}
 Cho $C$ là một đường cong phẳng afin trơn, cho bởi $F$, và cho $(a, b) \in C$.
 
 1. Nếu $F_y(a, b) \neq 0$ thì có một đĩa $D$ quanh $a$, một lân cận $W$ của $(a, b)$ trong $\mathbb{C}^2$ và một hàm chỉnh hình $g \colon D \to \mathbb{C}$ sao cho $C \cap W$ là đồ thị của $g$. Hơn nữa, $g' = -F_x / F_y$ trên đồ thị. Ánh xạ $(x, y) \mapsto x$ là một bản đồ phức trên $C \cap W$.
@@ -40,7 +40,7 @@ Không có đường cong phẳng afin trơn nào compact. Thật vậy, một t
 
 Cho $h$ là một đa thức bậc $n \ge 1$ có các nghiệm phân biệt $a_1, \dots, a_n$, và cho $C$ là đường cong $y^2 = h(x)$. Phía trên một điểm $x$ không phải là nghiệm, $C$ có hai điểm $(x, \pm y)$, ứng với hai giá trị của $\sqrt{h(x)}$. Phía trên một nghiệm $a_j$, nó có một điểm duy nhất $(a_j, 0)$.
 
-::: proposition prop:rsurf-hyperelliptic-chart (Các bản đồ của y² = h(x))
+::: proposition prop:rsurf-hyperelliptic-chart (Các bản đồ của y² = h(x)) {lean="none: các bản đồ là các bản đồ của một đường cong phẳng afin trơn, và Mathlib không có cấu trúc đa tạp phức trên một đường cong như vậy"}
 Đường cong $C$ là một đường cong phẳng afin trơn và là một mặt Riemann. Gần một điểm với $y \neq 0$, hàm $x$ là một bản đồ. Gần $(a_j, 0)$, hàm $y$ là một bản đồ, trong đó
 $$ x = a_j + \frac{y^2}{h'(a_j)} + O(y^4) . $$ {#eq:rsurf-branch-chart}
 Vậy ánh xạ $(x, y) \mapsto x$ có bội $2$ tại $(a_j, 0)$ và bội $1$ tại các điểm khác.
@@ -62,7 +62,7 @@ Ví dụ xuyên suốt là $y^2 = x^5 - 1$, với các nghiệm là năm căn b�
 
 Các giá trị của $y$ trên một đường trong mặt phẳng $x$ có thể được theo dõi bằng số. Ý tưởng là di chuyển $x$ theo các bước nhỏ và hiệu chỉnh $y$ ở mỗi bước bằng phương pháp Newton theo $y$, xuất phát từ một dự đoán lập bằng đạo hàm $g' = -F_x/F_y$. Bước phải nhỏ so với khoảng cách từ $y$ tới các nghiệm khác của $F(x, \cdot)$. Vậy đường phải tránh xa các điểm mà tại đó hai nghiệm gặp nhau, tức các không điểm của $F_y$ trên $C$.
 
-::: algorithm alg:rsurf-continue (Thác triển một nghiệm dọc một đường)
+::: algorithm alg:rsurf-continue (Thác triển một nghiệm dọc một đường) {lean="none: chứng minh rằng phương pháp đúng cần các cận sai số cho các bước Newton dọc một đường, mà Mathlib không có"}
 1. đầu vào: một đa thức $F(x, y)$, một đường $x(t)$ với $0 \le t \le 1$, một nghiệm $y_0$ của $F(x(0), y)$ với $F_y(x(0), y_0) \ne 0$, một bước đầu $h$ và một dung sai $\tau$.
 2. Đặt $t = 0$ và $y = y_0$.
 3. Khi $t < 1$, đặt $s = \min(t + h, 1)$. Một bước từ $(t, y)$ tới $s$ dự đoán $Y = y - (F_x/F_y)(x(t), y) \, (x(s) - x(t))$, rồi thay $Y$ bằng $Y - F(x(s), Y)/F_y(x(s), Y)$ nhiều nhất $20$ lần, cho tới khi $|F(x(s), Y)| < \tau$.

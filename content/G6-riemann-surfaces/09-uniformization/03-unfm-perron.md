@@ -15,7 +15,7 @@ Let $W$ be a connected open subset of a Riemann surface. A **Perron family on a 
 Its *envelope* is the function $\sup \mathcal{F}$ with the value $\sup_{u \in \mathcal{F}} u(x) \in (- \infty, \infty]$ at $x$.
 :::
 
-::: theorem thm:unfm-perron (Perron's method)
+::: theorem thm:unfm-perron (Perron's method) {lean="none: the proof needs the Poisson modification and the principle of Harnack, which Mathlib does not have"}
 Let $\mathcal{F}$ be a Perron family on $W$. Then the envelope $\sup \mathcal{F}$ is harmonic on $W$, or it is $\infty$ at each point of $W$.
 :::
 
@@ -39,7 +39,7 @@ This is *Perron's method*. To find a harmonic function with a given property, ta
 
 We use the method first for a boundary value problem. Let $X$ be a Riemann surface that is not compact, and let $D$ be the closed coordinate disc $\{ |z| \leq r \}$ of a chart whose image contains $\{ |z| \leq R \}$, with $R > r$. We look for a harmonic function that is $1$ on $\partial D$ and $0$ far away. The boundary far away must be tame, so we choose it well.
 
-::: lemma lem:unfm-domains (Domains with a good boundary)
+::: lemma lem:unfm-domains (Domains with a good boundary) {lean="none: the proof builds an exhaustion of the surface by domains bounded by coordinate discs, a covering construction that Mathlib does not have"}
 Let $X$ be a noncompact Riemann surface and $K \subset X$ compact. There are a connected open set $\Omega \supseteq K$ with compact closure and closed coordinate discs $B_1, \dots, B_k$ that do not meet $\Omega$, such that $\varnothing \neq \partial \Omega \subseteq \partial B_1 \cup \dots \cup \partial B_k$.
 :::
 
@@ -49,7 +49,7 @@ Cover $K$ by finitely many closed coordinate discs and join them by paths. This 
 Its closure is compact. Since $X$ is connected and not compact, $\Omega \neq X$ has a boundary point. Let $x \in \partial \Omega$. No point of $\Omega$ is in the open set $\operatorname{int} B_i$, so $x \notin \operatorname{int} B_i$ for each $i$. So $x \notin \partial V$, and $x \in V$. If $x \in O$, then the component of $O$ that contains $x$ is open and meets $\Omega$, so it is $\Omega$, which is false since $x \notin \Omega$. So $x \in B_i \setminus \operatorname{int} B_i$ for some $i$.
 :::
 
-::: lemma lem:unfm-potential (The potential of a disc)
+::: lemma lem:unfm-potential (The potential of a disc) {lean="none: the proof uses the method of Perron and the exhaustion by good domains, which Mathlib does not have"}
 Let $X$, $D$ and $R$ be as above, and let $\Omega$ be as in @lem:unfm-domains for a compact set that contains $\{ |z| \leq R \}$. There is exactly one continuous function $\omega_\Omega$ on $\bar{\Omega} \setminus \operatorname{int} D$ that is harmonic on $\Omega \setminus D$, $1$ on $\partial D$ and $0$ on $\partial \Omega$. On $\Omega \setminus D$ its values are between $0$ and $1$. If $\Omega'$ is a second such set and $\Omega \subseteq \Omega'$, then $\omega_\Omega \leq \omega_{\Omega'}$ on $\Omega \setminus D$.
 :::
 
@@ -81,7 +81,7 @@ The proofs of @thm:unfm-perron and of the comparison principle do not use the co
 
 The method also works as an algorithm. Take a grid of squares over a bounded plane region, with the value $0$ at the outer points. For Green's function with a pole at a grid point $c$ we want a function $g$ whose value at each inner point other than $c$ is the mean of the four neighbours. Around a pole like $- \log |z|$ the flux through a closed curve is $2 \pi$, so on the grid the four differences $g(c) - g(\text{neighbour})$ should have the sum $2 \pi$. That is, $g(c)$ is the mean of its neighbours plus $\frac{\pi}{2}$.
 
-::: algorithm alg:unfm-discrete-perron (Discrete Perron method for Green's function)
+::: algorithm alg:unfm-discrete-perron (Discrete Perron method for Green's function) {lean="none: the proof that the grid iteration converges to the Green function needs a discrete maximum principle, which Mathlib does not have"}
 Input: an even number $n$, a test that says which points of the square $[-1, 1]^2$ are in the region, and a tolerance. The region contains $0$. A grid point is an inner point if it is in the region and not on the edge of the square. Output: approximate values of Green's function with the pole $0$ at the points of the grid with step $2/n$, and the number of sweeps.
 
 1. Start with the value $0$ at each point.

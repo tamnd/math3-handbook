@@ -6,7 +6,7 @@ The degree of a line bundle counts zeros minus poles of a section. This section 
 
 ## Degree
 
-::: definition def:divl-bundle-degree (Degree of a line bundle)
+::: definition def:divl-bundle-degree (Degree of a line bundle) {lean="none: the definition needs a meromorphic section of the bundle, and Mathlib has no theorem that one exists"}
 Let $L$ be a holomorphic line bundle on a compact Riemann surface $X$, and let $s$ be a nonzero meromorphic section of $L$. The **degree of a line bundle** $L$ is $\deg L = \deg(\operatorname{div} s)$.
 :::
 
@@ -24,7 +24,7 @@ The curvature of the metric is the $2$-form
 $$ \Theta = \bar{\partial} \partial \log h_i . $$ {#eq:divl-curvature}
 It does not depend on $i$. Let $g = g_{ij}$, a holomorphic function without zeros. Locally $\log |g|^2 = \log g + \log \bar{g}$, so $\partial \log |g|^2 = dg/g$ is holomorphic, and $\bar{\partial}$ of it is $0$. Hence $\bar{\partial} \partial \log h_j = \bar{\partial} \partial \log h_i$ on the overlap, and $\Theta$ is a smooth $2$-form on all of $X$. In a chart $z = x + iy$, @eq:sdf-laplace and $\bar{\partial} \partial = - \partial \bar{\partial}$ give $\Theta = \frac{i}{2} (\Delta \log h_i) \, dx \wedge dy$.
 
-::: theorem thm:divl-degree-curvature (The degree as an integral)
+::: theorem thm:divl-degree-curvature (The degree as an integral) {lean="none: Mathlib has no curvature forms and no integration of forms over a surface"}
 Let $L$ be a holomorphic line bundle with a hermitian metric on a compact Riemann surface $X$, with a nonzero meromorphic section. Then
 $$ \deg L = \frac{i}{2 \pi} \int_X \Theta . $$ {#eq:divl-degree-curvature}
 In particular the integral is the same integer for all metrics on $L$.

@@ -6,7 +6,7 @@ title: Real lines and special surfaces
 
 Let $F$ be a form of degree $3$ with real coefficients that is smooth over $\mathbb{C}$. The surface has $27$ complex lines. How many of them have real equations?
 
-::: theorem thm:cubs-real (Real lines)
+::: theorem thm:cubs-real (Real lines) {lean="none: Mathlib has no real lines on real cubic surfaces with the topology of the space of these surfaces, so this count has no statement there"}
 A smooth cubic surface with real coefficients has $27$, $15$, $7$ or $3$ real lines. Each of the four numbers occurs.
 :::
 
@@ -34,7 +34,7 @@ $$ x_0 + x_1 + x_2 + x_3 + x_4 = 0 , \qquad x_0^3 + x_1^3 + x_2^3 + x_3^3 + x_4^
 
 The first equation describes a $\mathbb{P}^3$, so this is a cubic surface. It is smooth: at a singular point the derivatives $3x_i^2$ of the second equation are all equal, so $x_i = \pm 1$ after scaling. The sum of five signs is $\pm 1$, $\pm 3$ or $\pm 5$, and it is not $0$ in $k$. In characteristic $5$ the point $[1 : 1 : 1 : 1 : 1]$ is singular, and in characteristic $3$ the second equation is the cube of the first one.
 
-::: proposition prop:cubs-clebsch (The lines of the Clebsch surface)
+::: proposition prop:cubs-clebsch (The lines of the Clebsch surface) {lean="none: the 27 lines of the Clebsch surface need the solution of the equations of a line in the surface, a computation that Mathlib does not give as a short proof"}
 Let $\rho \in k$ with $\rho^2 + \rho = 1$. The $27$ lines of the Clebsch diagonal surface are
 
 - the $15$ lines $x_i + x_j = x_k + x_l = x_m = 0$, where $i, j, k, l, m$ are the five indices in some order;
@@ -51,7 +51,7 @@ A permutation puts the five indices on a circle in another order. There are $5!/
 
 ## Eckardt points
 
-::: proposition prop:cubs-eckardt (Eckardt points of the two surfaces)
+::: proposition prop:cubs-eckardt (Eckardt points of the two surfaces) {lean="none: the Eckardt points of the Fermat and the Clebsch surfaces need all lines of these surfaces, a computation that Mathlib does not give as a short proof"}
 The Fermat surface has $18$ Eckardt points if $\operatorname{char} k \ne 2, 3$, and $45$ if $\operatorname{char} k = 2$. The Clebsch diagonal surface has $10$ if $\operatorname{char} k \ne 2, 3, 5$: the points with the coordinates $1, -1, 0, 0, 0$ in some order.
 :::
 

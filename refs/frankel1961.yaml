@@ -1,0 +1,12 @@
+key: frankel1961
+type: article
+authors: [Theodore Frankel]
+title: Manifolds with positive curvature
+journal: Pacific Journal of Mathematics
+volume: 11
+year: 1961
+pages: 165-174
+doi: 10.2140/pjm.1961.11.165
+url: https://msp.org/pjm/1961/11-1/pjm-v11-n1-p12-s.pdf
+open: true
+note: Proves that two compact totally geodesic submanifolds of a complete manifold with positive sectional curvature meet if their dimensions are large enough.

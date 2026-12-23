@@ -1,7 +1,7 @@
 ---
 title: Giống
 source: content/G6-riemann-surfaces/01-riemann-surfaces/08-rsurf-genus.md
-source_hash: "d4a4d4ae"
+source_hash: "558ae052"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $X$ là một mặt Riemann compact. Nó liên thông và Hausdorff, và cá
 
 Các mặt $N_h$ không xuất hiện. Theo @prop:rsurf-orientable, $X$ có một tập bản đồ định hướng. Trên một đa tạp trơn, một tập bản đồ định hướng cho một định hướng đồng điều, như G5, Mục 11.7 chứng tỏ, nên $X$ định hướng được theo nghĩa của G5, Chương 11. Theo @thm:pdual-top-homology, $H_2(X) \cong \mathbb{Z}$. Cùng định lý đó cho $H_2(N_h) = 0$, vì $N_h$ không định hướng được. Đồng điều là một bất biến tôpô, nên $X$ không đồng phôi với bất kỳ $N_h$ nào. Điều này chứng minh nửa đầu của định nghĩa sau.
 
-::: definition def:rsurf-genus (Giống)
+::: definition def:rsurf-genus (Giống) {lean="none: định nghĩa cần sự phân loại các mặt compact, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact. Khi đó $X$ đồng phôi với $S^2$ hoặc với đúng một mặt $M_g$ với $g \ge 1$. **Giống của mặt Riemann compact** $X$ là $g(X) = 0$ trong trường hợp thứ nhất và $g(X) = g$ trong trường hợp thứ hai.
 :::
 

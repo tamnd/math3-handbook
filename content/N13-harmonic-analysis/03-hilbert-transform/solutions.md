@@ -187,7 +187,7 @@ The norms stay near $1.2$, far below the bound. This agrees with the theorem of 
 ```lean
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 example (x y z : ℝ) (h1 : x ≠ y) (h2 : y ≠ z) (h3 : z ≠ x) :
     1 / ((x - y) * (y - z)) + 1 / ((y - z) * (z - x)) + 1 / ((z - x) * (x - y)) = 0 := by

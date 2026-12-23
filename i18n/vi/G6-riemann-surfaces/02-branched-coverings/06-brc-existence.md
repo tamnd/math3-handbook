@@ -1,7 +1,7 @@
 ---
 title: Định lý tồn tại Riemann
 source: content/G6-riemann-surfaces/02-branched-coverings/06-brc-existence.md
-source_hash: "24d48ac4"
+source_hash: "52fe828d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục 2.3 đọc ra một danh sách hoán vị từ một phủ rẽ nhánh c�
 
 Cho $B = \{ b_1, \dots, b_m \}$ là một tập con hữu hạn của $\mathbb{P}^1$, và cố định $y_0 \notin B$ cùng các đường đóng chuẩn $\gamma_1, \dots, \gamma_m$ như trong Mục 2.3. Vì $\pi_1(\mathbb{P}^1 \setminus B, y_0)$ là nhóm tự do trên $\gamma_1, \dots, \gamma_{m-1}$, một đồng cấu $\rho$ từ nhóm này vào $S_n$ cũng chính là một danh sách hoán vị $\sigma_1, \dots, \sigma_m$ với $\sigma_1 \cdots \sigma_m = 1$, trong đó $\sigma_i = \rho[\gamma_i]$.
 
-::: theorem thm:brc-existence (Định lý tồn tại Riemann)
+::: theorem thm:brc-existence (Định lý tồn tại Riemann) {lean="none: Mathlib không có định lý tồn tại Riemann, định lý dựng một mặt compact từ các hoán vị"}
 Cho $\rho \colon \pi_1(\mathbb{P}^1 \setminus B, y_0) \to S_n$ là một đồng cấu có ảnh bắc cầu trên $\{ 1, \dots, n \}$. Tồn tại một mặt Riemann compact $X$ cùng một phủ rẽ nhánh $f \colon X \to \mathbb{P}^1$ bậc $n$, có tập rẽ nhánh nằm trong $B$, và một cách đánh số $f^{-1}(y_0)$ để đơn đạo của $f$ là $\rho$. Nếu $f' \colon X' \to \mathbb{P}^1$ là một phủ khác như vậy, thì có một ánh xạ song chỉnh hình $\varphi \colon X \to X'$ với $f' \circ \varphi = f$.
 :::
 

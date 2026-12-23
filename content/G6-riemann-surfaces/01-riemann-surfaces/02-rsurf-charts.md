@@ -36,7 +36,7 @@ The plane $\mathbb{C}$ with the atlas $\{ \mathrm{id} \}$ is a Riemann surface. 
 
 The Hausdorff condition is not automatic. Take two copies of $\mathbb{C}$ and glue them by the identity on $\mathbb{C} \setminus \{ 0 \}$. The quotient has two origins with no disjoint neighbourhoods, and the two copies of $\mathbb{C}$ give a holomorphic atlas. Connectedness is a matter of convention. A space with a complex structure is a union of open connected components, each of them a Riemann surface if it is Hausdorff with a countable base.
 
-::: proposition prop:rsurf-orientable (Riemann surfaces are orientable surfaces)
+::: proposition prop:rsurf-orientable (Riemann surfaces are orientable surfaces) {lean="none: Mathlib has orientations of vector spaces only, not of manifolds"}
 Let $X$ be a Riemann surface. Read each complex chart as a map to $\mathbb{R}^2$. Then the charts of $X$ form a smooth atlas, so $X$ is a smooth $2$-manifold. Each transition map has a positive Jacobian determinant, so the atlas is an [[oriented-atlas]] and $X$ is orientable.
 :::
 
