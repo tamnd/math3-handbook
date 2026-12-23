@@ -2743,6 +2743,8 @@ symbols:
         meaning: a stationary law
       - scope: N16/10-ergodic-decomposition
         meaning: 'the factor map of a system to its factor'
+      - scope: F9/03-choice-gch-in-l
+        meaning: the collapse of an elementary submodel X onto a transitive set
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -9221,6 +9223,8 @@ symbols:
     local:
       - scope: N8/07-poisson-summation
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: F9/03-choice-gch-in-l
+        meaning: the formula that defines the canonical well-order of the constructible universe
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -14621,7 +14625,9 @@ symbols:
   # F9 Forcing, Chapter 3
   - latex: '<_{\mathbf{L}}'
     meaning: the canonical well-order of the constructible universe, by stage, first formula and first parameters
-    concept: canonical-well-order-of-l
+    volume: F9
+  - latex: '\# .'
+    meaning: the Ackermann number of a hereditarily finite set x, as \#x
     volume: F9
   - latex: '\Diamond'
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set

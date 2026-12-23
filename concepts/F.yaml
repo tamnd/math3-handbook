@@ -6066,8 +6066,8 @@
     en: canonical well-order of L
     vi: thứ tự tốt chính tắc của L
   forms:
-    en: [canonical well-order of $\mathbf{L}$]
-    vi: [thứ tự tốt chính tắc của $\mathbf{L}$]
+    en: ['canonical well-order of $\mathbf{L}$']
+    vi: ['thứ tự tốt chính tắc của $\mathbf{L}$']
   home: F9/03-choice-gch-in-l/02-gchl-order
   prerequisites: [constructible-universe, well-order]
 - id: condensation-lemma
