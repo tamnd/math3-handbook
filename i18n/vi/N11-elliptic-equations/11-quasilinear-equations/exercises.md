@@ -85,7 +85,7 @@ Giả sử $U$ trơn và liên thông, và gọi $\lambda_1$ là trị riêng ch
 :::
 
 ::: exercise exr:eql-curvature {level=3}
-Giả sử $U \subset \mathbb{R}^2$ bị chặn với biên là một đường cong trơn có độ cong ít nhất là $\frac1R > 0$ tại mỗi điểm. Khi đó biên có một tham số hóa $x(\theta)$ theo góc $\theta$ của vectơ pháp tuyến ngoài $e(\theta) = (\cos \theta, \sin \theta)$, và $x'(\theta) = \varrho(\theta) \, (-\sin \theta, \cos \theta)$, trong đó $\varrho \le R$ là bán kính cong.
+Giả sử $U \subset \mathbb{R}^2$ bị chặn với biên là một đường cong trơn có độ cong ít nhất là $\frac1R > 0$ tại mỗi điểm. Khi đó biên có một tham số hóa $x(\theta)$ theo góc $\theta$ của vectơ pháp tuyến hướng ra ngoài $e(\theta) = (\cos \theta, \sin \theta)$, và $x'(\theta) = \varrho(\theta) \, (-\sin \theta, \cos \theta)$, trong đó $\varrho \le R$ là bán kính cong.
 
 1. Hãy viết $(x(\theta) - x(0)) \cdot e(\theta)$ dưới dạng một tích phân của $\varrho$.
 2. Hãy chứng tỏ rằng $U$ lồi đều với bán kính $R$.

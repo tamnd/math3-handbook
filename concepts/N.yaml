@@ -11806,10 +11806,10 @@
 - id: commutator-with-function
   term:
     en: commutator with the function
-    vi: giao hoán tử với hàm
+    vi: hoán tử với hàm
   forms:
     en: [commutator with a function, commutators with a function]
-    vi: [các giao hoán tử với hàm]
+    vi: [các hoán tử với hàm]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [calderon-zygmund-operator, bmo-space]
   mathlib: none
