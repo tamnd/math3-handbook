@@ -826,6 +826,8 @@ symbols:
     concept: projection-matrix
     volume: A1
     local:
+      - scope: G12/10-classification
+        meaning: 'the lattice of the weights with integers on all coroots'
       - scope: C3/13-preconditioning
         meaning: 'the block diagonal preconditioner $\operatorname{diag}(A, S)$'
       - scope: G5/06-singular-homology
@@ -3135,6 +3137,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: G12/10-classification
+        meaning: 'the conjugation of a complex semisimple Lie algebra over its compact real form'
       - scope: C4/09-interior-point
         meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
@@ -13453,6 +13457,9 @@ symbols:
   - latex: 'P^\vee'
     meaning: 'the dual complex of a perfect complex P, the derived Hom of P into the ring'
     volume: A10
+    local:
+      - scope: G12/10-classification
+        meaning: 'the lattice of the elements with integers on all roots, the dual notion of P'
   - latex: '\mathbf{R}\Gamma'
     meaning: 'the total derived functor of the sections of sheaves'
     concept: total-derived-functor
@@ -14092,6 +14099,39 @@ symbols:
     volume: G12
   - latex: 'n_\alpha'
     meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
+    volume: G12
+  # G12 Lie Groups, Chapter 10
+  - latex: '\mathbb{Z}\Phi'
+    meaning: 'the lattice that the roots generate'
+    volume: G12
+  - latex: '\mathbb{Z}\Phi^\vee'
+    meaning: 'the lattice that the coroots generate'
+    volume: G12
+  - latex: '\widetilde S'
+    meaning: 'the compact simply connected group of the semisimple part of a compact Lie algebra'
+    volume: G12
+  - latex: '\ell_H'
+    meaning: 'the loop s \mapsto \exp(isH) of a cocharacter H'
+    volume: G12
+  - latex: '\mathfrak{u}'
+    meaning: 'the compact real form of a complex semisimple Lie algebra'
+    concept: compact-real-form
+    volume: G12
+  - latex: '(X, \Phi, X^\vee, \Phi^\vee)'
+    meaning: 'a root datum: two lattices in duality with the roots and the coroots'
+    concept: compact-root-datum
+    volume: G12
+  - latex: '\operatorname{Aut}(R)'
+    meaning: 'the group of the automorphisms of a root datum R'
+    concept: compact-root-datum
+    volume: G12
+  - latex: '\mathbb{O}'
+    meaning: 'the octonions, the real algebra of dimension 8 with a multiplicative norm'
+    concept: octonions
+    volume: G12
+  - latex: 'N(x)'
+    meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
+    concept: octonions
     volume: G12
   # G12 Lie Groups, Chapter 12
   - latex: 'X_n'

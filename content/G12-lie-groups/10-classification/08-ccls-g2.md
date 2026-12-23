@@ -39,7 +39,7 @@ For all $x, y, z \in \mathbb{O}$:
 
 *Part 3.* If we replace $x$ by $x + y$ in $\bar x(xz) = N(x)z$, then the mixed terms give
 $$ \bar x(yz) + \bar y(xz) = 2\langle x, y\rangle z . $$ {#eq:ccls-polar}
-For orthogonal imaginary $x$ and $y$ this is $x(yz) = -y(xz)$, and $z = 1$ gives $xy = -yx$. By part 2 $\langle xy, 1\rangle = \langle y, \bar x\rangle = 0$ and $\langle xy, x\rangle = \langle y, N(x)\rangle = 0$, and the same holds for $y$ because $xy = -yx$.
+For orthogonal imaginary $x$ and $y$ this is $x(yz) = -y(xz)$, and $z = 1$ gives $xy = -yx$. By part 2 we have $\langle xy, 1\rangle = \langle y, \bar x\rangle = 0$ and $\langle xy, x\rangle = \langle y, N(x)\rangle = 0$, and the same holds for $y$ because $xy = -yx$.
 :::
 
 ## Symmetries
@@ -53,7 +53,7 @@ For each basic triple $(u, v, w)$ there is exactly one automorphism $g$ of $\mat
 ::: proof
 Products of $e_1, e_2, e_4$ give all units, so there is at most one $g$. Let $B$ be the span of $1, u, v, uv$. By @lem:ccls-octonion-rules we have $u^2 = v^2 = (uv)^2 = -1$, $uv = -vu$, $u(uv) = -v$ and $(uv)v = -u$. These are the rules of $i, j, k$. So there is an isomorphism $a \mapsto a'$ from $\mathbb{H}$ to $B$ with $i' = u$ and $j' = v$. For $b, c \in B$ we have $\langle bw, c\rangle = \langle w, \bar bc\rangle = 0$, so $Bw$ is orthogonal to $B$. Hence $g(a + b\ell) = a' + b'w$ is a bijective linear map. It keeps products if @eq:ccls-octonion-rules holds for $w$ in the place of $\ell$, and for $a, b \in B$.
 
-First, $wb = \bar bw$ for $b \in B$, because $w$ commutes with $1$ and anticommutes with $u, v, uv$. For the first rule let $a$ be imaginary, since for a real $a$ it is clear. By part 3 of the lemma $a(bw) = a(w\bar b) = -w(a\bar b) = -(b\bar a)w = (ba)w$. The conjugate of $bw$ is $-bw$. So conjugation turns the first rule into $(bw)\bar a = (ba)w$, which is the second rule. For the third one we use @eq:ccls-polar with $x = -aw$, $y = w$ and $z = b$. It gives $(aw)(wb) = -w((aw)b) - 2\operatorname{Re}(a)b$. By the second rule $(aw)b = (a\bar b)w = w(b\bar a)$, and $w(w(b\bar a)) = -b\bar a$. So $(aw)(wb) = b(\bar a - 2\operatorname{Re}a) = -ba$. With $\bar b$ for $b$ we get $(aw)(bw) = -\bar ba$.
+First, $wb = \bar bw$ for $b \in B$, because $w$ commutes with $1$ and anticommutes with $u, v, uv$. For the first rule let $a$ be imaginary, since the rule holds for a real $a$. By part 3 of the lemma $a(bw) = a(w\bar b) = -w(a\bar b) = -(b\bar a)w = (ba)w$. The conjugate of $bw$ is $-bw$. So conjugation turns the first rule into $(bw)\bar a = (ba)w$, which is the second rule. For the third one we use @eq:ccls-polar with $x = -aw$, $y = w$ and $z = b$. It gives $(aw)(wb) = -w((aw)b) - 2\operatorname{Re}(a)b$. By the second rule $(aw)b = (a\bar b)w = w(b\bar a)$, and $w(w(b\bar a)) = -b\bar a$. So $(aw)(wb) = b(\bar a - 2\operatorname{Re}a) = -ba$. With $\bar b$ for $b$ we get $(aw)(bw) = -\bar ba$.
 :::
 
 So the group is as large as the set of the basic triples. We can count its dimension: $u$ lies in a sphere $S^6$, then $v$ in a sphere $S^5$, and $w$ in a sphere $S^3$. This gives $6 + 5 + 3 = 14$.

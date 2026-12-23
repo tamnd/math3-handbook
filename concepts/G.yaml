@@ -10874,3 +10874,53 @@
   home: G12/12-lattices/05-mahl-criterion
   prerequisites: [space-of-lattices, siegel-set]
   mathlib: none
+- id: compact-real-form
+  term:
+    en: compact real form
+    vi: dạng thực compact
+  forms:
+    en: [compact real forms]
+    vi: [các dạng thực compact]
+  home: G12/10-classification/04-ccls-compact-form
+  prerequisites: [real-form]
+  mathlib: none
+- id: compact-root-datum
+  term:
+    en: root datum of a compact group
+    vi: dữ liệu nghiệm của nhóm compact
+  forms:
+    en: [root data of compact groups]
+    vi: [các dữ liệu nghiệm của nhóm compact]
+  home: G12/10-classification/05-ccls-root-datum
+  prerequisites: [root-of-compact-group]
+  mathlib: none
+- id: dual-root-datum-compact
+  term:
+    en: dual root datum of a compact group
+    vi: dữ liệu nghiệm đối ngẫu của nhóm compact
+  forms:
+    en: [dual root data of compact groups]
+    vi: [các dữ liệu nghiệm đối ngẫu của nhóm compact]
+  home: G12/10-classification/05-ccls-root-datum
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: simple-compact-group
+  term:
+    en: simple compact Lie group
+    vi: nhóm Lie compact đơn
+  forms:
+    en: [simple compact Lie groups]
+    vi: [các nhóm Lie compact đơn]
+  home: G12/10-classification/07-ccls-table
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: octonions
+  term:
+    en: octonions
+    vi: các số octonion
+  forms:
+    en: [octonion]
+    vi: [số octonion]
+  home: G12/10-classification/08-ccls-g2
+  prerequisites: []
+  mathlib: none

@@ -59,7 +59,7 @@ For $n \ge 6$ the diagram has only one nontrivial symmetry, which exchanges the 
 The simple types with rank at most $8$, by rank and dimension. The four classical families lie on the curves $n(n + 2)$, $n(2n + 1)$ and $n(2n - 1)$. The types $B_n$ and $C_n$ have the same dimension. The five exceptional types are marked with squares.
 :::
 
-The bounds for $n$ avoid double entries. In low rank there are the isomorphisms of @thm:lcor-low-rank: $\mathrm{Spin}(3) \cong SU(2) = Sp(1) , \quad \mathrm{Spin}(4) \cong SU(2) \times SU(2) , \quad \mathrm{Spin}(5) \cong Sp(2) , \quad \mathrm{Spin}(6) \cong SU(4)$. So $B_2 = C_2$ and $D_3 = A_3$, and $SO(4)$ is not simple.
+The bounds for $n$ avoid double entries. In low rank there are the isomorphisms of @thm:lcor-low-rank: $\mathrm{Spin}(3) \cong SU(2) = Sp(1)$, $\mathrm{Spin}(4) \cong SU(2) \times SU(2)$, $\mathrm{Spin}(5) \cong Sp(2)$ and $\mathrm{Spin}(6) \cong SU(4)$. So $B_2 = C_2$ and $D_3 = A_3$, and $SO(4)$ is not simple.
 
 ::: example ex:ccls-so8 (The three groups of $\mathfrak{so}(8)$)
 The center of $\mathrm{Spin}(8)$ has five subgroups, but there are only three groups: $\mathrm{Spin}(8)$, $SO(8)$ and $PSO(8) = SO(8)/\{\pm I\}$. The quotients of $\mathrm{Spin}(8)$ by the three subgroups of order $2$ are all isomorphic to $SO(8)$. For $\mathfrak{so}(12)$ this fails. There the quotient by a subgroup of order $2$ that belongs to $\mathbf{s}$ is a fourth group. It is called the half-spin group, and it is not isomorphic to $SO(12)$.
