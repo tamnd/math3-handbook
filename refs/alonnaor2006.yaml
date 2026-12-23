@@ -1,0 +1,12 @@
+key: alonnaor2006
+type: article
+authors: [Noga Alon, Assaf Naor]
+title: Approximating the cut-norm via Grothendieck's inequality
+journal: SIAM Journal on Computing
+volume: 35
+number: 4
+year: 2006
+pages: 787-803
+doi: 10.1137/S0097539704441629
+open: false
+note: Turns three proofs of Grothendieck's inequality into algorithms that round a semidefinite program for the cut norm of a matrix.
