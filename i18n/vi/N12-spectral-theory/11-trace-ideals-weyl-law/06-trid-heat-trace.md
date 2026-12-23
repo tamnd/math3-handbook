@@ -1,7 +1,7 @@
 ---
 title: "Vết nhiệt"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/06-trid-heat-trace.md
-source_hash: "9226d6b2"
+source_hash: "6a90efa1"
 translator: agent
 reviewed_by: ""
 ---

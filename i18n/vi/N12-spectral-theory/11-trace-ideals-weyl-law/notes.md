@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/notes.md
-source_hash: "fb2f1e92"
+source_hash: "349d76a2"
 translator: agent
 reviewed_by: ""
 ---

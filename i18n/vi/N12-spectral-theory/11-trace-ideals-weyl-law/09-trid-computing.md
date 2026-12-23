@@ -1,7 +1,7 @@
 ---
 title: "Tính vết nhiệt"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/09-trid-computing.md
-source_hash: "ab8d12fa"
+source_hash: "1e740923"
 translator: agent
 reviewed_by: ""
 ---

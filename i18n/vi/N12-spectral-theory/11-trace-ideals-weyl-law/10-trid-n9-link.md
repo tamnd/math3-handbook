@@ -1,7 +1,7 @@
 ---
 title: "Liên hệ với N9: định luật Weyl bằng phép kẹp"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/10-trid-n9-link.md
-source_hash: "863b8b8f"
+source_hash: "360be740"
 translator: agent
 reviewed_by: ""
 ---
