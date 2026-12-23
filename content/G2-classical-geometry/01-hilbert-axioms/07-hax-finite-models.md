@@ -12,7 +12,7 @@ An affine plane is an incidence geometry in which, for each line $\ell$ and each
 
 Let $K$ be a [[field]] with $q$ elements. The affine plane over $K$ has the points $(x, y)$ with $x, y \in K$, and two kinds of lines: for each $m, b \in K$ the line $y = mx + b$, and for each $c \in K$ the line $x = c$.
 
-::: proposition prop:hax-plane-over-field (The plane over a field)
+::: proposition prop:hax-plane-over-field (The plane over a field) {lean="none: this library has not stated it yet"}
 For each finite field $K$ with $q$ elements, the affine plane over $K$ is a finite affine plane with $q^2$ points and $q^2 + q$ lines.
 :::
 
@@ -26,7 +26,7 @@ For a prime $p$ this gives the plane over $\mathbb{F}_p$ of order $p$. The integ
 
 ## Counting
 
-::: proposition prop:hax-finite-affine-counts (Counts in a finite affine plane)
+::: proposition prop:hax-finite-affine-counts (Counts in a finite affine plane) {lean="none: the proof is long and is left to a later pass"}
 In a finite affine plane there is a number $n \ge 2$, the [order]{.idx key="finite affine plane!order"} of the plane, such that:
 
 1. each line has $n$ points;

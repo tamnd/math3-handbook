@@ -1,7 +1,7 @@
 ---
 title: Các phép đẳng cự của không gian
 source: content/G2-classical-geometry/03-space-isometries/01-isp-space.md
-source_hash: "9dbe614c"
+source_hash: "eec298dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $\Pi$ là một mặt phẳng, $P$ là một điểm của $\Pi$ và $\mathb
 $$\sigma_\Pi(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
 Phần tuyến tính của nó là ma trận Householder $I - 2 \mathbf{n} \mathbf{n}^{\mathsf{T}}$ của A1 (@def:householder-reflection), với định thức $-1$. Chứng minh của @prop:ipl-reflection-facts dùng được nguyên văn. Ánh xạ $\sigma_\Pi$ là một phép đẳng cự nghịch, nó giữ cố định đúng các điểm của $\Pi$, và $\sigma_\Pi \sigma_\Pi = \mathrm{id}$. Nếu $P \ne Q$, các điểm với $|xP| = |xQ|$ tạo thành một mặt phẳng, mặt phẳng trung trực của $PQ$, và phép phản xạ qua nó đổi chỗ $P$ và $Q$.
 
-::: theorem thm:isp-four-reflections (Định lý bốn phép phản xạ)
+::: theorem thm:isp-four-reflections (Định lý bốn phép phản xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự của không gian là tích của nhiều nhất bốn phép phản xạ qua các mặt phẳng.
 :::
 

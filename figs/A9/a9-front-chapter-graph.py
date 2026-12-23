@@ -44,7 +44,7 @@ def chapters(*cs):
 assert all(CHAPTER[u] < CHAPTER[c] or (u, c) == ("10a", 10) for c, us in USES.items() for u in us)
 # The reading paths of the front matter contain every unit that they use.
 CORE = chapters(*range(1, 7))
-PATHS = {"core": CORE, "milestone, A11, A19": CORE | chapters(7, 8, 9), "G12": CORE | chapters(7, 8, 10, 11, 12),
+PATHS = {"core": CORE, "milestone, A11, A19": CORE | chapters(7, 8, 9), "G12": CORE | chapters(7, 8, 9, 10, 11, 12),
          "A20, F25, A28, C14": chapters(*range(1, 13)), "sl2 first": chapters(1, 2) | {"10a"},
          "one semester": chapters(*range(1, 8))}
 assert all(closure(p) == p for p in PATHS.values())

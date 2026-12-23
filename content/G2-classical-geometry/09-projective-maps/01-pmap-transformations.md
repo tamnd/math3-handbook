@@ -20,7 +20,7 @@ maps $[x : y : 1]$ to $[x : y : x + 1]$. In the chart $z \ne 0$ this is the map 
 
 The affine maps of Chapter 5 (@def:afg-affine-map) are projective transformations that keep the line at infinity.
 
-::: proposition prop:pmap-affine-maps (Affine maps as projective maps)
+::: proposition prop:pmap-affine-maps (Affine maps as projective maps) {lean="none: this library has not stated it yet"}
 A projective transformation $f_A$ of $\mathbf{P}^2(F)$ maps the line $z = 0$ onto itself if and only if $A$ is a nonzero multiple of a matrix
 $$\begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix}$$
 with $M \in \mathrm{GL}_2(F)$ and $t \in F^2$. In the chart $z \ne 0$, this map is the affine map $x \mapsto Mx + t$.
@@ -34,7 +34,7 @@ The line $z = 0$ is the subspace spanned by $e_1$ and $e_2$. The map $A$ keeps i
 
 Different matrices can give the same map. The matrix $\lambda I$ with $\lambda \ne 0$ sends $v$ to $\lambda v$, so $f_{\lambda I}$ is the identity.
 
-::: proposition prop:pmap-pgl-kernel (Matrices that give the same map)
+::: proposition prop:pmap-pgl-kernel (Matrices that give the same map) {lean="none: this library has the centre of the general linear group, but not this statement"}
 Let $\dim V \ge 2$. Then $f_A = f_B$ if and only if $B = \lambda A$ for some $\lambda \ne 0$ in $F$.
 :::
 

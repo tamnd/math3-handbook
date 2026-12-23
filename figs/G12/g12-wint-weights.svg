@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.81pt" height="118.55pt" viewBox="0 0 367.81 118.55">
 <!-- figure g12-wint-weights from figs/G12/g12-wint-weights.py, function picture; fig:wint-weights -->
-<metadata id="m3-figure">{"name": "g12-wint-weights", "source": "figs/G12/g12-wint-weights.py", "function": "picture", "labels": ["fig:wint-weights"], "sha256": "ee18d38abba496be1b46abecf2a1fa94373cc37696dcf3fbc5622dc019322cb2"}</metadata>
+<metadata id="m3-figure">{"name": "g12-wint-weights", "source": "figs/G12/g12-wint-weights.py", "function": "picture", "labels": ["fig:wint-weights"], "sha256": "ee18d38abba496be1b46abecf2a1fa94373cc37696dcf3fbc5622dc019322cb2", "alt": "Three patterns of dots with numbers. The first is a hexagon with 1 at its corners and 2 in the middle. The second is a triangle of ten dots with 1 everywhere. The third is a hexagon with 1 outside, then 2, and 3 in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

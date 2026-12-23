@@ -1,7 +1,7 @@
 ---
 title: Nhận dạng một hoa văn
 source: content/G2-classical-geometry/04-wallpaper-groups/06-wpg-recognize.md
-source_hash: "c816523f"
+source_hash: "d1314bcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Lấy các viên gạch của @ex:wpg-chessboard. Bàn cờ có các phép quay 
 
 Tiếp theo ta cắt một hoa văn thành các mảnh nhỏ nhất của nó.
 
-::: definition def:wpg-fundamental-domain (Miền cơ bản)
+::: definition def:wpg-fundamental-domain (Miền cơ bản) {lean="none: Mathlib có miền cơ bản theo một độ đo, nhưng không có miền được bao bởi hữu hạn cung"}
 Một **miền cơ bản** của một nhóm hình nền $G$ là một tập đóng $D$, được bao bởi hữu hạn cung, sao cho các tập $g(D)$ với $g \in G$ phủ mặt phẳng. Ngoài ra phần trong của $g(D)$ và của $g'(D)$ rời nhau khi $g \ne g'$.
 :::
 
@@ -30,7 +30,7 @@ Một ô là một miền cơ bản của một nhóm chỉ gồm các phép t�
 Các miền cơ bản của p1, p2, p4m và p6m, được tô bóng. Diện tích của chúng là diện tích của một ô chia cho $1$, $2$, $8$ và $12$.
 :::
 
-::: proposition prop:wpg-domain-area (Diện tích của một miền cơ bản)
+::: proposition prop:wpg-domain-area (Diện tích của một miền cơ bản) {lean="none: phát biểu dùng miền cơ bản được bao bởi hữu hạn cung, mà thư viện này chưa định nghĩa"}
 Cho $D$ là một miền cơ bản của một nhóm hình nền $G$. Khi đó diện tích của $D$ bằng diện tích của $\Lambda$ chia cho $\lvert G_0 \rvert$.
 :::
 
@@ -46,13 +46,13 @@ Một viên gạch cho p3. (a) Hình thoi $OC_1C_2C_1'$ là một miền cơ b�
 
 Một miền cơ bản với các cạnh được dán lại theo nhóm là một mặt có một số điểm đặc biệt. Conway mô tả mặt này bằng một từ ngắn [@conway2008].
 
-::: definition def:wpg-orbifold-signature (Ký hiệu orbifold)
+::: definition def:wpg-orbifold-signature (Ký hiệu orbifold) {lean="none: định nghĩa dùng các lớp tâm quay và các lớp gương, mà thư viện này chưa định nghĩa"}
 **Ký hiệu orbifold** của một nhóm hình nền là một từ gồm các phần sau, theo thứ tự này. Với mỗi lớp các tâm quay không nằm trên gương, ghi cấp của phép quay. Sau đó, với mỗi lớp các đường thẳng gương bao quanh một mảnh, ghi một dấu sao $*$, tiếp theo là cấp của các phép quay tại các điểm mà các gương gặp nhau trên đó. Sau đó ghi một dấu chéo $\times$ cho mỗi lớp các phép đối xứng trượt lật miền mà không cắt qua gương nào, hoặc ghi $\mathrm{o}$ nếu không có phép quay, không có gương và không có phép đối xứng trượt nào. Hai điểm hoặc hai đường thẳng thuộc cùng một lớp nếu có một phần tử của nhóm biến cái này thành cái kia.
 :::
 
 Với các nhóm của @fig:wpg-seventeen-a, các ký hiệu là o (p1), 2222 (p2), ${*}{*}$ (pm), $\times\times$ (pg), ${*}\times$ (cm), ${*}2222$ (pmm), $22{*}$ (pmg), $22\times$ (pgg), $2{*}22$ (cmm). Với các phép quay cấp ít nhất $3$, chúng là 442 (p4), ${*}442$ (p4m), $4{*}2$ (p4g), 333 (p3), ${*}333$ (p3m1), $3{*}3$ (p31m), 632 (p6) và ${*}632$ (p6m). Với p4g, các phép quay một phần tư vòng không nằm trên gương, điều này cho chữ số 4. Các phép quay nửa vòng nằm tại các góc của các gương, điều này cho ${*}2$.
 
-::: theorem thm:wpg-cost (Giá của một ký hiệu)
+::: theorem thm:wpg-cost (Giá của một ký hiệu) {lean="none: phát biểu dùng ký hiệu orbifold, mà thư viện này chưa định nghĩa"}
 Gán cho mỗi phần của một ký hiệu một giá: $2$ cho $\mathrm{o}$, $1$ cho $*$ và cho $\times$, $(n - 1)/n$ cho một chữ số $n$ đứng trước dấu sao đầu tiên, và $(n - 1)/(2n)$ cho một chữ số $n$ đứng sau nó. Khi đó ký hiệu của mỗi nhóm hình nền có tổng giá bằng $2$. Ngược lại, mỗi từ dạng này có giá bằng $2$ là ký hiệu của một nhóm hình nền.
 :::
 

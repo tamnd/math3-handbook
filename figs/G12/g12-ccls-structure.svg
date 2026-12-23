@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="114.51pt" viewBox="0 0 369.12 114.51">
 <!-- figure g12-ccls-structure from figs/G12/g12-ccls-structure.py, function picture; fig:ccls-structure -->
-<metadata id="m3-figure">{"name": "g12-ccls-structure", "source": "figs/G12/g12-ccls-structure.py", "function": "picture", "labels": ["fig:ccls-structure"], "sha256": "ef4fc0305e55e0e41d8d4a603fe57a3ab52f4c661f9d63d51e5ff3b6b626f22a"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ccls-structure", "source": "figs/G12/g12-ccls-structure.py", "function": "picture", "labels": ["fig:ccls-structure"], "sha256": "ef4fc0305e55e0e41d8d4a603fe57a3ab52f4c661f9d63d51e5ff3b6b626f22a", "alt": "Three sets of points with two opposite arrows. In the first the points lie on one line, in the second they form a coarse grid in diagonal position, in the third a square grid with twice as many points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

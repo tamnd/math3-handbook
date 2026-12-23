@@ -1,7 +1,7 @@
 ---
 title: "Các tam giác mảnh"
 source: content/G8-riemannian-geometry/08-cartan-hadamard-theorem/04-chad-thin.md
-source_hash: "927234f5"
+source_hash: "f0a232eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Hai dây cung của @fig:chad-triangle cho thấy hiệu ứng này lớn đến
 (a) Một tam giác trong $\mathbb{H}^2$ có các cạnh $d(x, y) = 3$, $d(x, z) = 2.8$ và $d(y, z) = 3.2$. Điểm $a$ là trung điểm của $xy$, và $b$ nằm ở $\frac{3}{5}$ đoạn đường từ $x$ đến $z$. Dây cung có $d(a, b) = 1.175$. (b) Tam giác so sánh, trong đó dây cung có độ dài $1.759$. Các tổng góc là $74.6°$ và $180°$.
 :::
 
-Phát biểu 2 chỉ nói về các khoảng cách, không nói về tensor hay đạo hàm. Vậy nó có nghĩa trong cả các không gian không phải là đa tạp, và @sec:chad-g17-link trở lại điều này. Trên mặt cầu, bất đẳng thức không đúng. Trong một tam giác có ba góc vuông, mọi cạnh đều là $\frac{\pi}{2}$. Khoảng cách từ một đỉnh đến trung điểm của cạnh đối là $\frac{\pi}{2}$, còn giá trị so sánh là $\frac{\sqrt{3}}{2} \cdot \frac{\pi}{2}$.
+Phát biểu 2 chỉ nói về các khoảng cách, không nói về tensor hay đạo hàm. Vậy nó có nghĩa trong cả các không gian không phải là đa tạp, và mục cuối của chương này trở lại điều này. Trên mặt cầu, bất đẳng thức không đúng. Trong một tam giác có ba góc vuông, mọi cạnh đều là $\frac{\pi}{2}$. Khoảng cách từ một đỉnh đến trung điểm của cạnh đối là $\frac{\pi}{2}$, còn giá trị so sánh là $\frac{\sqrt{3}}{2} \cdot \frac{\pi}{2}$.
 
 ## Điểm gần nhất của một tập lồi
 

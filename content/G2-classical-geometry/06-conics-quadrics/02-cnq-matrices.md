@@ -43,7 +43,7 @@ A conic $q$ is a **degenerate conic** if $q = \ell_1 \ell_2$ for two polynomials
 
 The degenerate conics include two crossing lines $x^2 - y^2 = (x - y)(x + y)$, two parallel lines $x^2 - 1$ and the double line $x^2$. They also include $x^2 + y^2 = (x + iy)(x - iy)$, with the single real point $0$, and $x^2 + 1 = (x + i)(x - i)$, with no real point.
 
-::: proposition prop:cnq-degenerate-det (Degenerate conics and the determinant)
+::: proposition prop:cnq-degenerate-det (Degenerate conics and the determinant) {lean="none: this library has not stated it yet"}
 A conic $q$ is degenerate if and only if $\det \hat A = 0$.
 :::
 

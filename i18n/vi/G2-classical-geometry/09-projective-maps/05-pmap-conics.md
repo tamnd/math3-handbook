@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
-source_hash: "af96ed93"
+source_hash: "8745641d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $S$ là một ma trận đối xứng khả nghịch cỡ $3 \times 3$ trên
 
 Một phép biến đổi xạ ảnh $[A]$ biến $C_S$ thành một cônic. Thật vậy, $y = Ax$ cho $x^{\mathsf T} S x = y^{\mathsf T} S' y$ với $S' = A^{-\mathsf T} S A^{-1}$, nên $[A](C_S) = C_{S'}$. Ma trận $S'$ vẫn đối xứng và khả nghịch.
 
-::: theorem thm:pmap-conic-normal-form (Sai khác ánh xạ xạ ảnh chỉ có một cônic)
+::: theorem thm:pmap-conic-normal-form (Sai khác ánh xạ xạ ảnh chỉ có một cônic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi cônic xạ ảnh trên $F$ đều là ảnh của cônic $xz = y^2$ qua một phép biến đổi xạ ảnh.
 :::
 
@@ -32,7 +32,7 @@ Trên $\mathbb{R}$, đường tròn $x^2 + y^2 = z^2$ là một cônic, nên v�
 
 Trong bản đồ $z = 1$, đường tròn là một đường elip. Các bản đồ khác cho thấy các đường cong khác. Cônic $xz = y^2$ trong bản đồ $z = 1$ là parabol $x = y^2$, và trong bản đồ $y = 1$ nó là đường hypebol $xz = 1$. Tổng quát, trong một bản đồ, một cônic là một đường elip, một parabol hay một đường hypebol khi nó cắt đường thẳng ở vô cực của bản đồ tại $0$, $1$ hay $2$ điểm. Bạn tìm parabol và đường hypebol như các ảnh của một đường tròn trong @exr:pmap-affine-types.
 
-::: proposition prop:pmap-conic-parametrization (Tham số hóa hữu tỉ)
+::: proposition prop:pmap-conic-parametrization (Tham số hóa hữu tỉ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $[s:t] \mapsto [s^2 : st : t^2]$ là một song ánh từ $\mathbf{P}^1(F)$ lên cônic $xz = y^2$. Vậy một cônic trên $\mathbb{F}_q$ có đúng $q + 1$ điểm.
 :::
 
@@ -42,7 +42,7 @@ Trong bản đồ $z = 1$, đường tròn là một đường elip. Các bản 
 
 Chùm đường thẳng qua một điểm $P$ là một đường thẳng của mặt phẳng đối ngẫu. Vậy một ánh xạ xạ ảnh từ chùm tại $P$ đến chùm tại $Q$ là có nghĩa.
 
-::: theorem thm:pmap-steiner (Phép dựng Steiner)
+::: theorem thm:pmap-steiner (Phép dựng Steiner) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P \ne Q$ là hai điểm của $\mathbf{P}^2(F)$, và $\varphi$ là một ánh xạ xạ ảnh từ chùm tại $P$ đến chùm tại $Q$ với $\varphi(PQ) \ne PQ$. Khi đó các điểm $\ell \cap \varphi(\ell)$ tạo thành một cônic xạ ảnh qua $P$ và $Q$. Mọi cônic qua $P$ và $Q$ đều được tạo ra theo cách này.
 :::
 

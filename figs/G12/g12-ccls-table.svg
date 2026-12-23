@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.61pt" height="205.33pt" viewBox="0 0 306.61 205.33">
 <!-- figure g12-ccls-table from figs/G12/g12-ccls-table.py, function picture; fig:ccls-table -->
-<metadata id="m3-figure">{"name": "g12-ccls-table", "source": "figs/G12/g12-ccls-table.py", "function": "picture", "labels": ["fig:ccls-table"], "sha256": "3beb34e19f431f91fced3419cd68e5e153387c1c16e8865a0742fb470a4dc9e1"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ccls-table", "source": "figs/G12/g12-ccls-table.py", "function": "picture", "labels": ["fig:ccls-table"], "sha256": "3beb34e19f431f91fced3419cd68e5e153387c1c16e8865a0742fb470a4dc9e1", "alt": "A diagram with the rank from 1 to 8 and the dimension from 3 to 248. Three rising curves of points belong to the classical types. Five squares lie on or above the curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

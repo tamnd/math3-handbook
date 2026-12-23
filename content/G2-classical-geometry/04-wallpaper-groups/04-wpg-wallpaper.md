@@ -10,7 +10,7 @@ A **wallpaper group** is a discrete subgroup $G$ of $E(2)$ whose translation sub
 
 Let $G$ be a wallpaper group. The orbit of $O$ under $T$ is the set $\Lambda$, so each disc holds only finitely many vectors of $\Lambda$. By @lem:wpg-discrete-translations, $\Lambda$ is a plane lattice, the lattice of $G$. The group of the chessboard in @ex:wpg-chessboard is a wallpaper group. A frieze group is not one, since its vectors lie on one line. The finite groups of @thm:ipl-leonardo are not wallpaper groups either.
 
-::: theorem thm:wpg-ten-point-groups (The ten point groups)
+::: theorem thm:wpg-ten-point-groups (The ten point groups) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ be a wallpaper group with the lattice $\Lambda$.
 
 1. The point group $G_0$ is finite. It is the cyclic group $C_n$ or a dihedral group $D_n$ of order $2n$, with $n \in \{1, 2, 3, 4, 6\}$.

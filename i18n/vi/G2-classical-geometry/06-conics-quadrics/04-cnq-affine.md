@@ -1,7 +1,7 @@
 ---
 title: Phân loại afin
 source: content/G2-classical-geometry/06-conics-quadrics/04-cnq-affine.md
-source_hash: "10229ed6"
+source_hash: "c59e8e95"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một ánh xạ afin có thể kéo giãn mặt phẳng theo một phương. Vì
 
 Thừa số $\lambda$ trong cụm từ “$q$ sai khác một thừa số” có thể âm, và $q \mapsto -q$ hoán đổi $n_+$ và $n_-$ trong cả hai ký số. Vì thế ta chuẩn hóa: ta chọn dấu của $q$ sao cho $A$ có $n_+ \ge n_-$, và sao cho $\hat A$ có $n_+ \ge n_-$ khi $A$ có $n_+ = n_-$. Hai ký số với cách chọn dấu này tạo thành cặp ký số của $q$. Theo @eq:cnq-change và @thm:form-sylvester, một phép đổi tọa độ afin không làm thay đổi nó.
 
-::: theorem thm:cnq-affine-classification (Phân loại afin của cônic)
+::: theorem thm:cnq-affine-classification (Phân loại afin của cônic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi cônic có một ánh xạ afin, sau khi nhân với một thừa số khác không, đưa nó về đúng một trong chín cônic của bảng. Hai cônic được đưa về cùng một cônic khi và chỉ khi chúng có cùng cặp ký số.
 
 | Dạng chuẩn | Tên | Ký số của $A$ | Ký số của $\hat A$ |
@@ -36,7 +36,7 @@ Loại của một cônic dễ tìm từ các định thức. Nếu $\det A > 0$
 
 ## Elip là ảnh của một đường tròn
 
-::: corollary cor:cnq-ellipse-image-circle (Elip như đường tròn afin)
+::: corollary cor:cnq-ellipse-image-circle (Elip như đường tròn afin) {lean="none: chứng minh cần phân loại afin của cônic, mà thư viện này chưa phát biểu"}
 Mỗi elip là ảnh của đường tròn đơn vị qua một ánh xạ afin. Mỗi hypebol là ảnh của hypebol $xy = 1$, và mỗi parabol là ảnh của parabol $y = x^2$.
 :::
 

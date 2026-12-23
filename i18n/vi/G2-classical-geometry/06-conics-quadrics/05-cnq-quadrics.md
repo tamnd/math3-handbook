@@ -1,7 +1,7 @@
 ---
 title: Mặt bậc hai trong không gian
 source: content/G2-classical-geometry/06-conics-quadrics/05-cnq-quadrics.md
-source_hash: "9b476b15"
+source_hash: "800865e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ và $q(x) = \hat x^{\mathsf T} \hat A \hat x$ với $\hat x = (x_1, x_2, x_3, 1)
 
 Một ánh xạ afin $x = M x' + t$ của không gian đổi các ma trận thành $\hat M^{\mathsf T} \hat A \hat M$ và $M^{\mathsf T} A M$, bằng cùng phép tính như với @eq:cnq-change. Vậy luật quán tính Sylvester cho cùng bất biến như trong mặt phẳng. Ta chọn dấu của $q$ theo quy tắc của @sec:cnq-affine, và gọi hai ký số là cặp ký số của $q$.
 
-::: theorem thm:cnq-quadric-classification (Phân loại afin của mặt bậc hai)
+::: theorem thm:cnq-quadric-classification (Phân loại afin của mặt bậc hai) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi mặt bậc hai có một ánh xạ afin, sau khi nhân với một thừa số khác không, đưa nó về đúng một trong mười bảy mặt bậc hai của bảng. Hai mặt bậc hai được đưa về cùng một mặt bậc hai khi và chỉ khi chúng có cùng cặp ký số.
 
 | | Dạng chuẩn | Các điểm | Ký số của $A$ | Ký số của $\hat A$ |
@@ -70,7 +70,7 @@ Một mặt trụ và một mặt nón là hợp của các đường thẳng. H
 Một **họ đường sinh thẳng** của một mặt $S$ trong $\mathbb{R}^3$ là một họ các đường thẳng nằm trong $S$ sao cho mỗi điểm của $S$ nằm trên đúng một đường thẳng của họ.
 :::
 
-::: theorem thm:cnq-rulings (Hai họ đường sinh thẳng)
+::: theorem thm:cnq-rulings (Hai họ đường sinh thẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Mặt hyperboloid một tầng $x^2 + y^2 - z^2 = 1$ và mặt yên ngựa $z = xy$ mỗi mặt có hai họ đường sinh thẳng. Qua mỗi điểm của mỗi mặt có đúng hai đường thẳng của mặt đó, mỗi đường thuộc một họ.
 :::
 

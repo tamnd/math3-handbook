@@ -42,7 +42,7 @@ The stabilizer $\mathrm{O}(2)$ of the base point $o$ in $\mathrm{E}^2$, on $S^2$
 
 A metric geometry has its distance as an invariant of pairs.
 
-::: proposition prop:erl-invariants-pairs (Invariants of pairs and of four points)
+::: proposition prop:erl-invariants-pairs (Invariants of pairs and of four points) {lean="none: the proof is long and is left to a later pass"}
 1. In each of the geometries $\mathrm{E}^2$, $S^2$ and $\mathbf{H}^2$, two pairs of points $(x, y)$ and $(x', y')$ are congruent exactly when $d(x, y) = d(x', y')$.
 2. In $\mathbb{RP}^2$ with $\mathrm{PGL}_3(\mathbb{R})$, each two pairs of distinct points are congruent. Two lists $(A, B, C, D)$ and $(A', B', C', D')$ of four distinct points, each on one line, are congruent exactly when $(A, B; C, D) = (A', B'; C', D')$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Mười bảy nhóm hình nền
 source: content/G2-classical-geometry/04-wallpaper-groups/05-wpg-seventeen.md
-source_hash: "3dc52e25"
+source_hash: "52724707"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ta đếm các nhóm sai khác một phép đổi tọa độ. Hai nhóm hình n
 
 Trước hết ta cần các lưới được giữ nguyên bởi một phép phản xạ.
 
-::: lemma lem:wpg-reflection-lattice (Các lưới có một gương)
+::: lemma lem:wpg-reflection-lattice (Các lưới có một gương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S$ là một ma trận phản xạ với $S\Lambda = \Lambda$. Cho $\Lambda_+$ là tập các vectơ của $\Lambda$ với $S\mathbf{w} = \mathbf{w}$, và $\Lambda_-$ là tập các vectơ với $S\mathbf{w} = -\mathbf{w}$. Khi đó $\Lambda_+ = \mathbb{Z}\mathbf{a}$ và $\Lambda_- = \mathbb{Z}\mathbf{e}$ với các vectơ $\mathbf{a}, \mathbf{e} \ne 0$, và hoặc $\Lambda = \mathbb{Z}\mathbf{a} + \mathbb{Z}\mathbf{e}$ hoặc $\Lambda = \mathbb{Z}\mathbf{a} + \mathbb{Z}\mathbf{e} + \mathbb{Z}\frac{\mathbf{a} + \mathbf{e}}{2}$.
 :::
 
@@ -24,7 +24,7 @@ Trong trường hợp thứ nhất, $\Lambda$ có một cơ sở nằm trên cá
 
 Với $h > 0$, đặt $\Lambda_r = \mathbb{Z}(1, 0) + \mathbb{Z}(0, h)$, $\Lambda_c = \mathbb{Z}(1, 0) + \mathbb{Z}(1/2, h)$, $\Lambda_4 = \mathbb{Z}^2$ và $\Lambda_6 = \mathbb{Z}(1, 0) + \mathbb{Z}(1/2, \sqrt{3}/2)$, và cho $\Lambda_o$ là một lưới phẳng bất kỳ. Ma trận phản xạ $S_0$ giữ cố định trục $x$, và $S_{\pi/2}$ giữ cố định trục $y$.
 
-::: theorem thm:wpg-seventeen (Mười bảy nhóm hình nền)
+::: theorem thm:wpg-seventeen (Mười bảy nhóm hình nền) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $T$ là nhóm các phép tịnh tiến theo các vectơ của lưới ở cột thứ hai. Mỗi hàng của bảng cho nhóm hình nền sinh bởi $T$ và các phần tử ở cột cuối.
 
 | Nhóm | Lưới | $G_0$ | Phần tử sinh cùng với $T$ |
