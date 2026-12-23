@@ -10,7 +10,12 @@ from s3kit import bar_graph, check
 ROLLS = [3, 4, 2, 5, 3, 3]
 
 
-@figure("s3-bgr-game", size=(WIDE, 2.0))
+ALT = ("A bar graph on squared paper titled 20 rolls of a die. The numbers 1 to 6 are along the bottom, and the "
+       "scale on the left goes from 0 to 6, one square for each roll. The bars are 3, 4, 2, 5, 3 and 3 squares "
+       "tall.")
+
+
+@figure("s3-bgr-game", size=(WIDE, 2.0), alt=ALT)
 def game(c):
     kid(c)
     bar_graph(c, ROLLS, [str(k) for k in range(1, 7)], 1, 6, sh=0.32, squares=True, title="20 rolls of a die")

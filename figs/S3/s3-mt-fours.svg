@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="117.32pt" height="173.33pt" viewBox="0 0 117.32 173.33">
 <!-- figure s3-mt-fours from figs/S3/s3-mt-fours.py, function fours; fig:mt-fours -->
-<metadata id="m3-figure">{"name": "s3-mt-fours", "source": "figs/S3/s3-mt-fours.py", "function": "fours", "labels": ["fig:mt-fours"], "sha256": "834f62871898aa913db047c0c6c99cc3ce199c7b894555486771551e3446eb8a"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-fours", "source": "figs/S3/s3-mt-fours.py", "function": "fours", "labels": ["fig:mt-fours"], "sha256": "414a85676b77bb6c99a689497e7026d3f4534676c98884499f12ab1ff09dd4c4", "alt": "6 rows of 4 counters, with a wide gap down the middle. The left half, 6 rows of 2, is solid coloured counters; the right half, 6 rows of 2, is white rings with a dot. Under each half is written 6 times 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

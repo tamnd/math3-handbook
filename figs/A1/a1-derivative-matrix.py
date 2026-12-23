@@ -28,7 +28,12 @@ def dp(x):
     return np.polynomial.polynomial.polyval(x, DP)
 
 
-@figure("a1-derivative-matrix", size=(FULL, 2.0), panels=2, share=False, ratios=(1, 1.25))
+ALT = ("(a) For x from minus 3 to 1 and y from minus 4 to 8: p solid, p prime dashed. (b) The 4 by 4 matrix [D]B, "
+       "rows marked 1, x, x squared, x cubed, with the shaded entries 1, 2, 3 above the diagonal and zeros "
+       "elsewhere, times the column 2, minus 1, 3, 1, equals the column minus 1, 6, 3, 0.")
+
+
+@figure("a1-derivative-matrix", size=(FULL, 2.0), panels=2, share=False, ratios=(1, 1.25), alt=ALT)
 def derivative_matrix(a, b):
     ys = [-4, 0, 4, 8]
     n0 = len(a.items)

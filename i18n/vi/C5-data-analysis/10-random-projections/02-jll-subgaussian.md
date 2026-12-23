@@ -58,7 +58,7 @@ Số mũ nhỏ nhất tại $t = s/\sigma^2$, nơi nó bằng $-s^2/(2\sigma^2)$
 @fig:jll-subgaussian so sánh cận này với ba đuôi chính xác.
 
 ::: figure fig:jll-subgaussian {fig=c5-jll-subgaussian width=1}
-Các đuôi hai phía $P(\lvert X \rvert \ge s)$ của ba biến thuộc $\operatorname{subG}(1)$ theo $s$, trên thang logarit: một biến chuẩn tắc, một dấu ngẫu nhiên và một biến phân phối đều trên $[-1, 1]$. Đường cong nét đứt là cận $2 e^{-s^2/2}$ của @prop:jll-subgaussian-tail. Dấu ngẫu nhiên và biến phân phối đều không có đuôi vượt quá $s = 1$.
+Các đuôi hai phía $P(\lvert X \rvert \ge s)$ của ba biến thuộc $\operatorname{subG}(1)$ theo $s$, trên thang lôgarit: một biến chuẩn tắc, một dấu ngẫu nhiên và một biến phân phối đều trên $[-1, 1]$. Đường cong nét đứt là cận $2 e^{-s^2/2}$ của @prop:jll-subgaussian-tail. Dấu ngẫu nhiên và biến phân phối đều không có đuôi vượt quá $s = 1$.
 :::
 
 Với một biến chuẩn tắc $Z$, $P(\lvert Z \rvert \ge 3) = 0.0027$, so với cận $2 e^{-4.5} = 0.0222$. Cận này quá lớn, nhưng số mũ của nó thì đúng.

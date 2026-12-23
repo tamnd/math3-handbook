@@ -81,7 +81,7 @@ Chứng minh phần 1 của @thm:dede-factorization mà không dùng iđêan ngh
 :::
 
 ::: exercise exr:dede-class-group {level=3}
-Chứng minh @prop:dede-class-z-sqrt-5 mà không dùng lưới. Cho $A = \mathbb{Z}[\sqrt{-5}]$ và $K = \mathbb{Q}(\sqrt{-5})$, với $N(a + b\sqrt{-5}) = a^2 + 5b^2$ cho $a, b \in \mathbb{Q}$.
+Chứng minh @prop:dede-class-z-sqrt-5 mà không dùng dàn. Cho $A = \mathbb{Z}[\sqrt{-5}]$ và $K = \mathbb{Q}(\sqrt{-5})$, với $N(a + b\sqrt{-5}) = a^2 + 5b^2$ cho $a, b \in \mathbb{Q}$.
 
 1. Chứng minh rằng với mỗi $\alpha \in K$, có $t \in \{1, 2\}$ và $\gamma \in A$ với $N(t\alpha - \gamma) < 1$.
 2. Cho $I$ là một iđêan khác không và $\beta \in I$ là một phần tử khác không có chuẩn nhỏ nhất. Chứng minh rằng $2I \subseteq \beta A$.

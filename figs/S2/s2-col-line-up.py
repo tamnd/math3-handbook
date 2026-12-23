@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-col-line-up", size=(FULL * 0.6, 2.2), panels=2)
+ALT = ("(a) Wrong: 307 with 46 written under its 3 and 0, and 767 under the line. (b) Right: 307 with 46 written "
+       "under its 0 and 7, a small carried 1 over the tens, and 353 under the line.")
+
+
+@figure("s2-col-line-up", size=(FULL * 0.6, 2.2), panels=2, alt=ALT)
 def line_up(a, b):
     kid(a)
     kid(b)

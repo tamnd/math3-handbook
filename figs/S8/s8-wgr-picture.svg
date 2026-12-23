@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="111.64pt" viewBox="0 0 372.43 111.64">
 <!-- figure s8-wgr-picture from figs/S8/s8-wgr-graphs.py, function picture; fig:wgr-picture -->
-<metadata id="m3-figure">{"name": "s8-wgr-picture", "source": "figs/S8/s8-wgr-graphs.py", "function": "picture", "labels": ["fig:wgr-picture"], "sha256": "97dc4b70ff056534c4c63b34274de0007212c1339978d40948d96f7b42e23014"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-picture", "source": "figs/S8/s8-wgr-graphs.py", "function": "picture", "labels": ["fig:wgr-picture"], "sha256": "4721408fe9e8e3426c68f9363a1e613620e8dcbaf569c9d094aa27d07085445a", "alt": "(a) The trick: a small box labelled Ben: 10 kg beside a big box labelled Mai: 20 kg, twice as tall and twice as wide. (b) Fair: Ben has 1 box and Mai has 2 boxes of the same size, with a key showing one box = 10 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

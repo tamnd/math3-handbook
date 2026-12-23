@@ -39,7 +39,7 @@ Bình phương tối thiểu trên một cơ sở là một bộ làm trơn tuy�
 Lấy $f(x) = e^x \cos 4x$ và $\sigma = 0.5$. 50 điểm thiết kế là $x_i = 2u_i - 1$, trong đó $u_1, \dots, u_{50}$ là các số ngẫu nhiên đều từ SplitMix64 với hạt giống 2. Ta lấy trung bình bình phương độ chệch và phương sai trên 201 điểm cách đều của $[-1, 1]$. @fig:msel-bias-variance cho kết quả với các đa thức bậc 0 đến 12.
 
 ::: figure fig:msel-bias-variance {fig=c5-msel-bias-variance width=1}
-Dữ liệu mô phỏng với $f(x) = e^x \cos 4x$ và $\sigma = 0.5$, 50 điểm từ hạt giống 2. Trái: một biến đáp ứng mô phỏng (hạt giống 3), hàm thật (nét đứt) và mô hình khớp bậc 5. Phải: bình phương độ chệch, phương sai và tổng của chúng với các bậc 0 đến 12, lấy trung bình trên 201 điểm của $[-1, 1]$, trên thang logarit. Tổng nhỏ nhất ở bậc 5.
+Dữ liệu mô phỏng với $f(x) = e^x \cos 4x$ và $\sigma = 0.5$, 50 điểm từ hạt giống 2. Trái: một biến đáp ứng mô phỏng (hạt giống 3), hàm thật (nét đứt) và mô hình khớp bậc 5. Phải: bình phương độ chệch, phương sai và tổng của chúng với các bậc 0 đến 12, lấy trung bình trên 201 điểm của $[-1, 1]$, trên thang lôgarit. Tổng nhỏ nhất ở bậc 5.
 :::
 
 Ở bậc 0 bình phương độ chệch là 1.02 và phương sai là 0.005. Ở bậc 5 bình phương độ chệch là 0.0019 và phương sai 0.038, và tổng 0.040 của chúng là nhỏ nhất. Ở bậc 12 phương sai là 0.399. Trên 50 điểm thiết kế, phương sai trung bình của bậc $d$ đúng bằng $\sigma^2 (d + 1)/50$, như câu hỏi thứ hai của phần tự kiểm tra dưới đây cho thấy. Với $d \ge 1$ lưới cho giá trị lớn hơn, vì nó chạm tới hai đầu của $[-1, 1]$, nơi các điểm thưa và các đa thức dao động mạnh.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.65pt" height="133.88pt" viewBox="0 0 365.65 133.88">
 <!-- figure a1-matrix-columns from figs/A1/a1-matrix-columns.py, function matrix_columns; fig:matrix-columns -->
-<metadata id="m3-figure">{"name": "a1-matrix-columns", "source": "figs/A1/a1-matrix-columns.py", "function": "matrix_columns", "labels": ["fig:matrix-columns"], "sha256": "99003134f886aeb3f49abbfed9b1d1bb0a15c52e6fc3df471e2b3b9395cce495"}</metadata>
+<metadata id="m3-figure">{"name": "a1-matrix-columns", "source": "figs/A1/a1-matrix-columns.py", "function": "matrix_columns", "labels": ["fig:matrix-columns"], "sha256": "57b9adf5d9ecf9f2bdae892b6894dc3d5a415c99c4d84cfb3d7c4f100b2bb062", "alt": "(a) Axes x, y, z with arrows e1, e2, e3 along them. (b) Plane axes with arrows T e1, down and to the right, T e2, along the horizontal axis, and T e3, straight up. (c) A shaded matrix with rows 1 2 0 and minus 1 0 3, its columns labelled T e1, T e2, T e3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

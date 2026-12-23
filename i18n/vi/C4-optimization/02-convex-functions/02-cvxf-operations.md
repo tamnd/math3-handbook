@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán giữ tính lồi"
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "25f172d0"
+source_hash: "ac3d052e"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Cho $f(x, y)$ lồi trên $\mathbb{R}^n \times \mathbb{R}^m$, và cho $g(x) = \i
 
 ::: proof
 Cho $x_1, x_2 \in \operatorname{dom} g$, cho $0 \le t \le 1$ và cho $\varepsilon > 0$. Chọn $y_1, y_2$ với $f(x_i, y_i) \le g(x_i) + \varepsilon$. Khi đó
-$$ g((1 - t) x_1 + t x_2) \le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \le (1 - t) g(x_1) + t g(x_2) + \varepsilon . $$
+$$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \\ &\le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \\ &\le (1 - t) g(x_1) + t g(x_2) + \varepsilon . \end{aligned} $$
 Vì $\varepsilon > 0$ tùy ý, $g$ thỏa mãn @eq:cvxf-convex. Nếu $x_1$ hoặc $x_2$ không thuộc $\operatorname{dom} g$ thì bất đẳng thức là hiển nhiên.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.74pt" height="82.56pt" viewBox="0 0 351.74 82.56">
 <!-- figure s3-mile-groups from figs/S3/s3-mile-groups.py, function groups; fig:s3-mile-groups -->
-<metadata id="m3-figure">{"name": "s3-mile-groups", "source": "figs/S3/s3-mile-groups.py", "function": "groups", "labels": ["fig:s3-mile-groups"], "sha256": "4e52eee9b8d31802c4a4c5c32dc55afbda7f1936362f4a921a439656e197b534"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mile-groups", "source": "figs/S3/s3-mile-groups.py", "function": "groups", "labels": ["fig:s3-mile-groups"], "sha256": "7a7bfdc353b7c5fc06d88d919d4aaf77120f3c61396c8a8b03f78425b8dca4f2", "alt": "4 large plates in a row, each with 5 strawberries: 3 on top and 2 under them."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.8 0 L 92 0 L 92 82.12 L 0.8 82.12 Z M 0.8 0 "/>

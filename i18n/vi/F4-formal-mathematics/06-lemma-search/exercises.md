@@ -11,7 +11,7 @@ Hãy tìm một bổ đề cho mỗi mục tiêu bằng `exact?`, rồi thay `ex
 :::
 
 ::: exercise exr:srch-loogle-five {level=1}
-Hãy viết một truy vấn Loogle cho mỗi sự kiện, chạy nó, và nêu tên mà nó tìm ra. (a) Hàm mũ của một tổng là tích của các hàm mũ. (b) Hàm lôgarit tăng chặt trên $(0, \infty)$, dưới dạng một `↔`. (c) Một số nguyên tố chia hết một tích thì chia hết một trong các thừa số. (d) Giá trị tuyệt đối của một hiệu có tính đối xứng. (e) Một ước của một số tự nhiên dương thì nhỏ hơn hoặc bằng số đó. Với mỗi truy vấn, hãy nói có bao nhiêu khai báo qua được bước thứ nhất.
+Hãy viết một truy vấn Loogle cho mỗi sự kiện, chạy nó, và nêu tên mà nó tìm ra. (a) Hàm mũ của một tổng là tích của các hàm mũ. (b) Hàm lôgarit tăng ngặt trên $(0, \infty)$, dưới dạng một `↔`. (c) Một số nguyên tố chia hết một tích thì chia hết một trong các thừa số. (d) Giá trị tuyệt đối của một hiệu có tính đối xứng. (e) Một ước của một số tự nhiên dương thì nhỏ hơn hoặc bằng số đó. Với mỗi truy vấn, hãy nói có bao nhiêu khai báo qua được bước thứ nhất.
 :::
 
 ::: exercise exr:srch-guess-family {level=1 lean=true}

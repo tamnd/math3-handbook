@@ -87,7 +87,7 @@ với $a = a(0)$ và $\omega = \omega(0)$. Nói riêng, $D(0, 0) = D_r(0, 0) = 0
 
 Theo @thm:bder-implicit-function, gần $(0, 0)$ các không điểm của $D$ tạo thành một đường cong trơn $\mu = m(r_0)$ với $m(0) = 0$. Lấy đạo hàm hai lần $D(r_0, m(r_0)) = 0$ tại $r_0 = 0$ cho $m'(0) = -D_r/D_\mu = 0$ và
 $$ m''(0) = -\frac{D_{rr}(0, 0)}{D_\mu(0, 0)} = -\frac{2a}{\alpha'(0)} . $$
-Vậy $m(r_0) = k r_0^2 + O(r_0^3)$ với $k = -a/\alpha'(0) \ne 0$, và $m'(r_0) = 2k r_0 + O(r_0^2)$ có dấu của $k$ với $r_0 > 0$ nhỏ. Do đó $m$ đơn điệu chặt trên $(0, \delta)$, với các giá trị cùng dấu với $k$. Với $\mu$ nhỏ cùng dấu với $k$, tức là với $\alpha'(0)\mu/a < 0$, có đúng một $r^* \in (0, \delta)$ với $m(r^*) = \mu$, và $r^{*2} = (\mu/k)(1 + o(1))$, đó là bán kính đã nêu. Với $\mu$ trái dấu thì không có. Điều này chứng minh các phần về sự tồn tại của 1 và 2.
+Vậy $m(r_0) = k r_0^2 + O(r_0^3)$ với $k = -a/\alpha'(0) \ne 0$, và $m'(r_0) = 2k r_0 + O(r_0^2)$ có dấu của $k$ với $r_0 > 0$ nhỏ. Do đó $m$ đơn điệu ngặt trên $(0, \delta)$, với các giá trị cùng dấu với $k$. Với $\mu$ nhỏ cùng dấu với $k$, tức là với $\alpha'(0)\mu/a < 0$, có đúng một $r^* \in (0, \delta)$ với $m(r^*) = \mu$, và $r^{*2} = (\mu/k)(1 + o(1))$, đó là bán kính đã nêu. Với $\mu$ trái dấu thì không có. Điều này chứng minh các phần về sự tồn tại của 1 và 2.
 
 Về tính ổn định, $P_r = 1 + D + r_0 D_r$, và $D(r^*, \mu) = 0$. Lấy đạo hàm một lần $D(r_0, m(r_0)) = 0$ cho $D_r = -D_\mu \, m'$, và $D_\mu(r^*, \mu) = D_\mu(0, 0) + o(1)$. Vậy
 $$ P_r(r^*, \mu) = 1 - r^* D_\mu \, m'(r^*) = 1 + \frac{4\pi a}{\omega} r^{*2} (1 + o(1)) . $$

@@ -10,7 +10,12 @@ from s3kit import check
 ROWS, COLS, STEP = 3, 5, 0.6
 
 
-@figure("s3-arr-count", size=(FULL, 1.9), panels=2)
+ALT = ("The same array of 3 rows of 5 counters, drawn twice. (a) by rows: a ring round each row, with 5, 10 and 15 "
+       "at the right of the rows. (b) by columns: a ring round each of the 5 columns, with 3, 6, 9, 12 and 15 under "
+       "them.")
+
+
+@figure("s3-arr-count", size=(FULL, 1.9), panels=2, alt=ALT)
 def count(a, b):
     kid(a)
     kid(b)

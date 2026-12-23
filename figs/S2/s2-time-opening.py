@@ -10,7 +10,11 @@ from s2kit import LINE, clock
 TIMES = ("7:50", "8:20", "8:50")
 
 
-@figure("s2-time-opening", size=(FULL, 2.0))
+ALT = ("On the left, a clock with the long hand at the 4 and the short hand just past the 8. On the right, a card "
+       "titled School bus lists 7:50, 8:20 and 8:50, with 8:20 in colour.")
+
+
+@figure("s2-time-opening", size=(FULL, 2.0), alt=ALT)
 def opening(c):
     kid(c)
     clock(c, 8, 20, at=(0.0, 0.0), r=1.3)

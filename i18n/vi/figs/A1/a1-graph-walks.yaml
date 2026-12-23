@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-graph-walks.py in Vietnamese.
 (a)~two walks from 2 to 4: (a)~hai đường đi từ 2 tới 4
 (c)~closed walks at 1: (c)~đường đi khép kín tại 1
+alt:
+  a1-graph-walks: (a) Hai bản của một đồ thị hình vuông, 1 và 2 ở trên, 4 và 3 ở dưới, với đường chéo nối 1 và 3; các mũi tên vẽ đường đi 2, 1, 3, 4 và 2, 3, 1, 4. (b) A mũ 3, các hàng 4 5 5 5, 5 2 5 2, 5 5 4 5, 5 2 5 2, phần tử (2, 4) tô màu. (c) Hai tam giác tô màu, mỗi tam giác có một mũi tên vòng.

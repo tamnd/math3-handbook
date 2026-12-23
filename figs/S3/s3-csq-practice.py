@@ -15,7 +15,12 @@ SHAPES = (
 )
 
 
-@figure("s3-csq-practice", size=(FULL, 1.3), panels=4, cols=4, ratios=(6, 3.5, 3.5, 4.5))
+ALT = ("Four shapes of equal squares in a row. (a) A rectangle of 2 rows of 6. (b) A square of 3 rows of 3. (c) An "
+       "L: 3 rows of 2 above a row of 3, lined up at the left. (d) A row of 2 on top of 2 rows of 4, lined up at "
+       "the left.")
+
+
+@figure("s3-csq-practice", size=(FULL, 1.3), panels=4, cols=4, ratios=(6, 3.5, 3.5, 4.5), alt=ALT)
 def practice(a, b, c, d):
     for p, (shape, n) in zip((a, b, c, d), SHAPES):
         kid(p)

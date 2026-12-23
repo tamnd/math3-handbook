@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.14pt" height="104.58pt" viewBox="0 0 190.14 104.58">
 <!-- figure s16-ara-opening from figs/S16/s16-ara-basics.py, function opening; fig:ara-opening -->
-<metadata id="m3-figure">{"name": "s16-ara-opening", "source": "figs/S16/s16-ara-basics.py", "function": "opening", "labels": ["fig:ara-opening"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-opening", "source": "figs/S16/s16-ara-basics.py", "function": "opening", "labels": ["fig:ara-opening"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "(a) An L of three shaded unit squares, two side by side and one on top of the left one, with dashed lines between them; one bottom edge is marked 1. (b) A larger shaded square with a question mark inside, its side marked square root of 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

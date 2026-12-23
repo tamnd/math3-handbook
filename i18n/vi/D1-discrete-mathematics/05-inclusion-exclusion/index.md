@@ -20,7 +20,7 @@ Học xong chương này, bạn có thể:
 
 - đếm số phần tử của hợp của hai hoặc ba tập, và của phần nằm ngoài chúng trong một tập;
 - phát biểu nguyên lý bao hàm và loại trừ cho $n$ tập và chứng minh nó bằng cách đếm số lần mỗi phần tử được đếm;
-- đếm các hoán vị không điểm cố định, và thấy vì sao tỉ lệ của chúng trong tất cả các hoán vị gần với $1/e$;
+- đếm các hoán vị không điểm bất động, và thấy vì sao tỉ lệ của chúng trong tất cả các hoán vị gần với $1/e$;
 - đếm các toàn ánh từ một tập $n$ phần tử lên một tập $k$ phần tử, và từ đó tìm ra một công thức cho các số Stirling loại hai;
 - chứng minh công thức tích cho hàm phi Euler, và tính các giá trị của nó tới $n$ bằng một cái sàng;
 - chặn trên và chặn dưới một số đếm bằng các số hạng đầu của tổng đan dấu.

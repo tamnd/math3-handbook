@@ -29,7 +29,7 @@ $$ \frac{M}{\varepsilon} |E_n| \le \int_a^b \varphi_n \le M , $$ {#eq:leb-chebys
 nên $|E_n| \le \varepsilon$. Các tập $E_n$ tăng theo $n$, và $E$ nằm trong hợp của chúng. Hợp này là hợp của $E_1$ và các hiệu $E_{n+1} \setminus E_n$. Mỗi tập này lại là hợp của hữu hạn khoảng, và độ dài của tất cả các khoảng này cộng lại bằng $\lim |E_n| \le \varepsilon$. Mở rộng khoảng thứ $j$ trong số này thành một khoảng mở dài hơn $\varepsilon / 2^j$. Các khoảng mở này phủ $E$, với tổng độ dài nhiều nhất là $2 \varepsilon$. Vậy $E$ có độ đo không.
 :::
 
-Chặn @eq:leb-chebyshev là bất đẳng thức Chebyshev cho hàm bậc thang: một hàm không âm có tích phân nhỏ chỉ lớn trên một tập ngắn.
+Cận @eq:leb-chebyshev là bất đẳng thức Chebyshev cho hàm bậc thang: một hàm không âm có tích phân nhỏ chỉ lớn trên một tập ngắn.
 
 ## Hàm trên
 

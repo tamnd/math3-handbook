@@ -2,3 +2,5 @@
 'h': 'tr'
 't': 'ch'
 'o': 'đv'
+alt:
+  s2-carry-columns: 243 cộng 152 viết theo cột, phía trên ba cột có các chữ tr, ch và đv, dưới gạch ngang là kết quả 395.

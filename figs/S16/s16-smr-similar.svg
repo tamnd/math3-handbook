@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.9pt" height="96.82pt" viewBox="0 0 215.9 96.82">
 <!-- figure s16-smr-similar from figs/S16/s16-smr-similar.py, function similar; fig:smr-similar -->
-<metadata id="m3-figure">{"name": "s16-smr-similar", "source": "figs/S16/s16-smr-similar.py", "function": "similar", "labels": ["fig:smr-similar"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-similar", "source": "figs/S16/s16-smr-similar.py", "function": "similar", "labels": ["fig:smr-similar"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "Two triangles with horizontal bases: the larger ABC on the left, the smaller DEF on the right, the same way round, A and D at the top, B and E at the bottom left. Matching arcs: blue at A and D, orange at B and E, green at C and F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

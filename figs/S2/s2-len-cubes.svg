@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="81.59pt" viewBox="0 0 376.97 81.59">
 <!-- figure s2-len-cubes from figs/S2/s2-len-cubes.py, function cubes; fig:len-cubes -->
-<metadata id="m3-figure">{"name": "s2-len-cubes", "source": "figs/S2/s2-len-cubes.py", "function": "cubes", "labels": ["fig:len-cubes"], "sha256": "c0afae0b18267f0a218652065fb644c1539348038360b00aa37891418f5a43a0"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-cubes", "source": "figs/S2/s2-len-cubes.py", "function": "cubes", "labels": ["fig:len-cubes"], "sha256": "d3db8732eb378b261faa93242eadb420054f7b6eb0bf8d487dfa5a233e69b4af", "alt": "(a) A pencil lies on top of a row of 9 small cubes and is exactly as long as the row; the label says 9 cubes: 9 cm. (b) A rod of 10 squares lying down, with a brace under it marked 10 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

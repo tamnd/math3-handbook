@@ -14,7 +14,7 @@ Một ý tưởng dưới ba dạng. Trái: mặt phẳng $\mathbb{R}^2$ như m�
 
 Một môđun trên một vành giao hoán $R$ là một nhóm abel với một phép nhân với các phần tử của $R$ tuân theo các quy tắc của một không gian vectơ. Lý thuyết môđun chứng minh một mệnh đề một lần và nhận được nó cho không gian vectơ, cho nhóm abel và cho toán tử. Các định lý đẳng cấu của A2, A3 và Chương 2 trở thành một định lý. Dạng Smith của A2 cho các ma trận trên $F[x]$ và dạng Smith của A3 cho các ma trận trên $\mathbb{Z}$ trở thành một thuật toán trong Chương 9.
 
-Chương này xây dựng ngôn ngữ. Nó định nghĩa môđun, môđun con, môđun thương và đồng cấu, và chứng minh các định lý đẳng cấu. Nó nghiên cứu tổng trực tiếp, môđun tự do và hạng, các dãy khớp và khi nào chúng chẻ ra, và tính xoắn. Nó kết thúc với các biểu diễn: một môđun được cho bởi các phần tử sinh và các quan hệ, dưới dạng một ma trận. Một gói Go tìm cấp của một môđun trên $\mathbb{Z}$ từ ma trận của nó.
+Chương này xây dựng ngôn ngữ. Nó định nghĩa môđun, môđun con, môđun thương và đồng cấu, và chứng minh các định lý đẳng cấu. Nó nghiên cứu tổng trực tiếp, môđun tự do và hạng, các dãy khớp và khi nào chúng chẻ ra, và tính xoắn. Nó kết thúc với các trình bày: một môđun được cho bởi các phần tử sinh và các quan hệ, dưới dạng một ma trận. Một gói Go tìm cấp của một môđun trên $\mathbb{Z}$ từ ma trận của nó.
 
 ## Mục tiêu
 

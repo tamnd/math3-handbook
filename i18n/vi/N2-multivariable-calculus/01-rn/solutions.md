@@ -65,9 +65,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rn-operator-practice
-1. Ánh xạ biến $\mathbf{e}_1$ thành $(0, -3)$ và $\mathbf{e}_2$ thành $(2, 0)$. Các chặn là $3 \le \lVert A \rVert \le \sqrt{13}$. Vì $\lVert A\mathbf{x} \rVert^2 = 4y^2 + 9x^2 \le 9(x^2 + y^2)$, với dấu bằng tại $\mathbf{e}_1$, chuẩn bằng 3.
-2. Các chặn là $1 \le \lVert A \rVert \le 2$. Ở đây $A\mathbf{x} = (x + y, x + y)$, nên $\lVert A\mathbf{x} \rVert = \sqrt 2 \, |x + y| \le \sqrt 2 \cdot \sqrt 2 \, \lVert \mathbf{x} \rVert$ theo bất đẳng thức Cauchy-Schwarz. Dấu bằng xảy ra tại $(1, 1)/\sqrt 2$, nên $\lVert A \rVert = 2$, bằng chặn trên.
-3. Ánh xạ là $\mathbf{x} \mapsto (1, 2, 2) \cdot \mathbf{x}$, và các chặn là $2 \le \lVert A \rVert \le 3$. Theo bất đẳng thức Cauchy-Schwarz $|(1, 2, 2) \cdot \mathbf{x}| \le 3 \lVert \mathbf{x} \rVert$, với dấu bằng tại $\mathbf{x} = (1, 2, 2)/3$. Vậy $\lVert A \rVert = 3$.
+1. Ánh xạ biến $\mathbf{e}_1$ thành $(0, -3)$ và $\mathbf{e}_2$ thành $(2, 0)$. Các cận là $3 \le \lVert A \rVert \le \sqrt{13}$. Vì $\lVert A\mathbf{x} \rVert^2 = 4y^2 + 9x^2 \le 9(x^2 + y^2)$, với dấu bằng tại $\mathbf{e}_1$, chuẩn bằng 3.
+2. Các cận là $1 \le \lVert A \rVert \le 2$. Ở đây $A\mathbf{x} = (x + y, x + y)$, nên $\lVert A\mathbf{x} \rVert = \sqrt 2 \, |x + y| \le \sqrt 2 \cdot \sqrt 2 \, \lVert \mathbf{x} \rVert$ theo bất đẳng thức Cauchy-Schwarz. Dấu bằng xảy ra tại $(1, 1)/\sqrt 2$, nên $\lVert A \rVert = 2$, bằng cận trên.
+3. Ánh xạ là $\mathbf{x} \mapsto (1, 2, 2) \cdot \mathbf{x}$, và các cận là $2 \le \lVert A \rVert \le 3$. Theo bất đẳng thức Cauchy-Schwarz $|(1, 2, 2) \cdot \mathbf{x}| \le 3 \lVert \mathbf{x} \rVert$, với dấu bằng tại $\mathbf{x} = (1, 2, 2)/3$. Vậy $\lVert A \rVert = 3$.
 :::
 
 ::: solution exr:rn-reverse-triangle
@@ -142,7 +142,7 @@ Vết của $A^{\mathsf T} A$ là tổng bình phương các phần tử của $
 :::
 
 ::: hint exr:rn-norms-compact
-Theo @exr:rn-reverse-triangle và chặn trên của chứng minh, $|\nu(\mathbf{x}) - \nu(\mathbf{y})| \le \nu(\mathbf{x} - \mathbf{y}) \le C \lVert \mathbf{x} - \mathbf{y} \rVert$, nên $\nu$ liên tục. Mặt cầu đơn vị đóng và bị chặn, nên $\nu$ có giá trị nhỏ nhất $c = \nu(\mathbf{a})$ trên đó, và $c > 0$ vì $\mathbf{a} \ne \mathbf{0}$. Với $\mathbf{x} \ne \mathbf{0}$, $\nu(\mathbf{x}) = \lVert \mathbf{x} \rVert \, \nu(\mathbf{x} / \lVert \mathbf{x} \rVert) \ge c \lVert \mathbf{x} \rVert$.
+Theo @exr:rn-reverse-triangle và cận trên của chứng minh, $|\nu(\mathbf{x}) - \nu(\mathbf{y})| \le \nu(\mathbf{x} - \mathbf{y}) \le C \lVert \mathbf{x} - \mathbf{y} \rVert$, nên $\nu$ liên tục. Mặt cầu đơn vị đóng và bị chặn, nên $\nu$ có giá trị nhỏ nhất $c = \nu(\mathbf{a})$ trên đó, và $c > 0$ vì $\mathbf{a} \ne \mathbf{0}$. Với $\mathbf{x} \ne \mathbf{0}$, $\nu(\mathbf{x}) = \lVert \mathbf{x} \rVert \, \nu(\mathbf{x} / \lVert \mathbf{x} \rVert) \ge c \lVert \mathbf{x} \rVert$.
 :::
 
 ::: hint exr:rn-equality-triangle

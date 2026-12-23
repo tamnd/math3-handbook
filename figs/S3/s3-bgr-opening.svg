@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.09pt" height="125.44pt" viewBox="0 0 238.09 125.44">
 <!-- figure s3-bgr-opening from figs/S3/s3-bgr-opening.py, function opening; fig:bgr-opening -->
-<metadata id="m3-figure">{"name": "s3-bgr-opening", "source": "figs/S3/s3-bgr-opening.py", "function": "opening", "labels": ["fig:bgr-opening"], "sha256": "64adedfc6c4c2495dbc3356f26e541b83369a07a110d11d091a7fd0ed9ea2a96"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-opening", "source": "figs/S3/s3-bgr-opening.py", "function": "opening", "labels": ["fig:bgr-opening"], "sha256": "4c4f6729b0486cca226fdbb7b853c476033d6f2b07b512721c6725572aa1e4bd", "alt": "A picture graph with 4 rows, each with a fruit name at the left and a row of round fruits, all drawn alike: apple 6, banana 9, mango 4 and orange 7. The mangoes are drawn much bigger and further apart than the other fruits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

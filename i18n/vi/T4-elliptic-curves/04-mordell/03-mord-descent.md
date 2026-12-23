@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phép xuống thang của Fermat dựng các nghiệm ngày càng nhỏ cho đến khi không còn nghiệm nào (@prop:dio-descent). Chứng minh của Mordell chạy nó theo chiều thuận: từ một điểm, nó dựng các điểm có độ cao nhỏ hơn, cho đến khi độ cao rơi xuống dưới một chặn. Lập luận chỉ dùng nhóm và độ cao, nên ta phát biểu nó cho một nhóm abel trừu tượng $\Gamma$.
+Phép xuống thang của Fermat dựng các nghiệm ngày càng nhỏ cho đến khi không còn nghiệm nào (@prop:dio-descent). Chứng minh của Mordell chạy nó theo chiều thuận: từ một điểm, nó dựng các điểm có độ cao nhỏ hơn, cho đến khi độ cao rơi xuống dưới một cận. Lập luận chỉ dùng nhóm và độ cao, nên ta phát biểu nó cho một nhóm abel trừu tượng $\Gamma$.
 
 ::: theorem thm:mord-descent (Định lý xuống thang)
 Cho $\Gamma$ là một nhóm abel, và cho $h : \Gamma \to \mathbb{R}$ là một hàm với $h(P) \geq 0$ với mọi $P \in \Gamma$. Giả sử các điều sau.
@@ -72,5 +72,5 @@ Với $E(\mathbb{Q})$, các tính chất (a) đến (c) đến từ độ cao ng
 ::: check chk:mord-descent
 1. Chạy phép xuống thang trong $\Gamma = \mathbb{Z}$ với $h(n) = n^2$ và các đại diện 0 và 1, bắt đầu từ 13.
 2. Trong cùng bối cảnh đó, chứng tỏ rằng (b) đúng với $\kappa_Q = 2Q^2$ và (c) đúng với $\kappa = 0$.
-3. Trong chứng minh, vì sao chặn $h(P_{j+1}) < \tfrac34 h(P_j)$ cần $h(P_j) > B$?
+3. Trong chứng minh, vì sao cận $h(P_{j+1}) < \tfrac34 h(P_j)$ cần $h(P_j) > B$?
 :::

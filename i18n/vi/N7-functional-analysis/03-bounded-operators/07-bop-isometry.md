@@ -28,7 +28,7 @@ Với $a \in \ell^2$, đặt $U a = \sum_{n \ge 1} a_n u_n$. Theo đẳng thức
 
 Cùng chứng minh đó áp dụng được cho mọi không gian Hilbert khả li có số chiều vô hạn, với một dãy trực chuẩn đầy đủ bất kỳ (@thm:hilb-separable). Qua $U$, mỗi toán tử $T$ trên $L^2[0, 1]$ trở thành toán tử $U^{-1} T U$ trên $\ell^2$, một ma trận vô hạn với các phần tử $\langle T u_j, u_i \rangle$. Một cơ sở khác cho một ma trận khác. Chương 10 chỉ ra rằng các hàm $\sqrt2 \sin(n\pi x)$ cũng tạo thành một hệ trực chuẩn đầy đủ, và trong cơ sở đó $K$ là ma trận đường chéo với các phần tử $1/(n^2 \pi^2)$.
 
-Không gian $L^2[0, 1]$ không đẳng cự đẳng cấu với $L^1[0, 1]$ hay với $C[0, 1]$. Một đẳng cấu đẳng cự bảo toàn tính lồi chặt, mà $L^2$ có còn hai không gian kia thì không (@prop:bsp-not-strictly-convex).
+Không gian $L^2[0, 1]$ không đẳng cự đẳng cấu với $L^1[0, 1]$ hay với $C[0, 1]$. Một đẳng cấu đẳng cự bảo toàn tính lồi ngặt, mà $L^2$ có còn hai không gian kia thì không (@prop:bsp-not-strictly-convex).
 
 ## Ánh xạ bảo toàn chuẩn nhưng không toàn ánh
 

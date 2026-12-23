@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.47pt" height="167.39pt" viewBox="0 0 347.47 167.39">
 <!-- figure s8-grw-double from figs/S8/s8-grw-sticks.py, function double; fig:grw-double -->
-<metadata id="m3-figure">{"name": "s8-grw-double", "source": "figs/S8/s8-grw-sticks.py", "function": "double", "labels": ["fig:grw-double"], "sha256": "f4c81f1987c7a13b163722ef9882425d79600f897bbb73407db23ff2104016bc"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-double", "source": "figs/S8/s8-grw-sticks.py", "function": "double", "labels": ["fig:grw-double"], "sha256": "8c754a5a8d4488869dd93e080fcf03fd650afb643b055813f561222f93fc5e73", "alt": "Ở trên: hai hàng 5 hình vuông bằng que diêm, giữa hai hàng là dấu cộng, bên phải ghi 32. Ở dưới: một hàng 10 hình vuông, bên phải ghi 31. Que ở giữa hàng này màu sẫm, có mũi tên chỉ vào với dòng chữ một que cho cả hai hàng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

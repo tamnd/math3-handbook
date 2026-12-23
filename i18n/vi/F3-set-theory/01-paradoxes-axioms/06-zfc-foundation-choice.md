@@ -64,7 +64,7 @@ Tiên đề chọn khác các tiên đề khác ở một điểm. Các tiên đ
 ## Các tiên đề của ZFC
 
 ::: definition def:zfc-zfc (ZFC)
-**ZFC** là lý thuyết trong ngôn ngữ $\{\in\}$ với các tiên đề sau: mở rộng, tách (một sơ đồ), cặp, hợp, tập lũy thừa, vô hạn, thay thế (một sơ đồ), chính quy và chọn. Lý thuyết ZF là ZFC không có tiên đề chọn.
+**ZFC** là lý thuyết trong ngôn ngữ $\{\in\}$ với các tiên đề sau: ngoại diên, tách (một sơ đồ), cặp, hợp, tập lũy thừa, vô hạn, thay thế (một sơ đồ), chính quy và chọn. Lý thuyết ZF là ZFC không có tiên đề chọn.
 :::
 
 ::: lean def:zfc-zfc
@@ -74,7 +74,7 @@ Các chữ cái ứng với Zermelo, Fraenkel và chọn (choice). Bảng liệt
 
 | Tiên đề | Cho |
 | --- | --- |
-| Mở rộng | Các tập có cùng các phần tử thì bằng nhau |
+| Ngoại diên | Các tập có cùng các phần tử thì bằng nhau |
 | Tách | $\{x \in A : \varphi(x)\}$ |
 | Cặp | $\{a, b\}$ |
 | Hợp | $\bigcup A$ |

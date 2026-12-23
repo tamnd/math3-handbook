@@ -4,3 +4,5 @@
 'car': 'ô tô'
 'bike': 'xe đạp'
 'How we come to school': 'Chúng mình đến trường bằng gì'
+alt:
+  s3-bgr-school: 'Một biểu đồ cột nằm ngang có tiêu đề Chúng mình đến trường bằng gì. Bên trái ghi từ trên xuống: đi bộ, xe buýt, ô tô, xe đạp. Thang chia ở dưới từ 0 đến 10, mỗi vạch 1. Các cột dài tới 8, 5, 3 và 2.'

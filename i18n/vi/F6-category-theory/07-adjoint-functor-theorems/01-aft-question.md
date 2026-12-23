@@ -34,7 +34,7 @@ Với mỗi bản số $\kappa$, có một đại số Boole đầy đủ $B$ c�
 
 Vậy $U$ không có liên hợp trái. Giả sử $F \dashv U$, và cho $\eta \colon \mathbb{N} \to U(F(\mathbb{N}))$ là đơn vị tại $\mathbb{N}$. Cho $\kappa = |F(\mathbb{N})|$, và cho $B$ như trong @thm:aft-gaifman-hales, được sinh bởi $b_0, b_1, \dots$. Ánh xạ $n \mapsto b_n$ bằng $U(h) \circ \eta$ với một đồng cấu đầy đủ $h \colon F(\mathbb{N}) \to B$. Ảnh của $h$ là một đại số con đầy đủ của $B$, vì $h$ bảo toàn phần bù và mọi cận trên nhỏ nhất và cận dưới lớn nhất. Nó chứa mỗi $b_n$, nên nó là toàn bộ $B$. Khi đó $|B| \le \kappa$, mâu thuẫn.
 
-Với các số thứ tự, vật bị thiếu là một số thứ tự lớn nhất. Ở đây khó khăn khác: các đại số sinh bởi một tập đếm được không có chặn nào về cỡ. Một vật tự do trên $\mathbb{N}$ sẽ phải có một ánh xạ toàn ánh lên mỗi đại số đó.
+Với các số thứ tự, vật bị thiếu là một số thứ tự lớn nhất. Ở đây khó khăn khác: các đại số sinh bởi một tập đếm được không có cận nào về cỡ. Một vật tự do trên $\mathbb{N}$ sẽ phải có một ánh xạ toàn ánh lên mỗi đại số đó.
 
 ## Liên hợp trái như vật đầu
 

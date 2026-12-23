@@ -27,7 +27,7 @@ Ba giám khảo đánh giá bốn thí sinh, như trong @prop:dbc-judges. (a) Ch
 :::
 
 ::: exercise exr:dbc-chains-between {level=1}
-(a) Có bao nhiêu xích cực đại các tập con của $\{1, \dots, 5\}$ đi qua cả $\{1\}$ lẫn $\{1, 2, 3\}$? (b) Cho $A \subseteq B \subseteq \{1, \dots, n\}$. Chứng tỏ rằng số xích cực đại đi qua cả $A$ lẫn $B$ là $\lvert A \rvert! \, (\lvert B \rvert - \lvert A \rvert)! \, (n - \lvert B \rvert)!$.
+(a) Có bao nhiêu xích tối đại các tập con của $\{1, \dots, 5\}$ đi qua cả $\{1\}$ lẫn $\{1, 2, 3\}$? (b) Cho $A \subseteq B \subseteq \{1, \dots, n\}$. Chứng tỏ rằng số xích tối đại đi qua cả $A$ lẫn $B$ là $\lvert A \rvert! \, (\lvert B \rvert - \lvert A \rvert)! \, (n - \lvert B \rvert)!$.
 :::
 
 ::: exercise exr:dbc-cycles-four {level=1}
@@ -35,7 +35,7 @@ Kiểm tra @ex:dbc-cycles với $n = 4$. Phân loại 24 hoán vị của $\{1, 
 :::
 
 ::: exercise exr:dbc-second-moment {level=2}
-Cho $n \ge 2$. (a) Đếm các bộ ba $(\sigma, i, j)$, trong đó $i \ne j$ đều là điểm cố định của hoán vị $\sigma$, theo hai cách, và chứng tỏ rằng $\sum_k k (k - 1) \, p_n(k) = n!$. (b) Suy ra $\sum_k k^2 \, p_n(k) = 2 \cdot n!$, và số $X$ điểm cố định của một hoán vị ngẫu nhiên có phương sai $\mathbb{E}[X^2] - \mathbb{E}[X]^2 = 1$.
+Cho $n \ge 2$. (a) Đếm các bộ ba $(\sigma, i, j)$, trong đó $i \ne j$ đều là điểm bất động của hoán vị $\sigma$, theo hai cách, và chứng tỏ rằng $\sum_k k (k - 1) \, p_n(k) = n!$. (b) Suy ra $\sum_k k^2 \, p_n(k) = 2 \cdot n!$, và số $X$ điểm bất động của một hoán vị ngẫu nhiên có phương sai $\mathbb{E}[X^2] - \mathbb{E}[X]^2 = 1$.
 :::
 
 ::: exercise exr:dbc-steiner {level=2}

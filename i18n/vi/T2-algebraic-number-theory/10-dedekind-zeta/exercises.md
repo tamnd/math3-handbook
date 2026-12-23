@@ -35,7 +35,7 @@ Chứng minh @prop:dzet-euler. So sánh tích theo các iđêan nguyên tố có
 :::
 
 ::: exercise exr:dzet-minus-163 {level=2}
-Cho $K = \mathbb{Q}(\sqrt{-163})$. Mọi số nguyên tố $p < 41$ quán tính trong $K$, và $h_K = 1$. Viết mười hai số hạng đầu tiên của chuỗi $L(1, \chi_{-163})$, và tìm tổng của nó. Vì sao thặng dư của $\zeta_K$ nhỏ như vậy?
+Cho $K = \mathbb{Q}(\sqrt{-163})$. Mọi số nguyên tố $p < 41$ trơ trong $K$, và $h_K = 1$. Viết mười hai số hạng đầu tiên của chuỗi $L(1, \chi_{-163})$, và tìm tổng của nó. Vì sao thặng dư của $\zeta_K$ nhỏ như vậy?
 :::
 
 ::: exercise exr:dzet-quadratic {level=2}

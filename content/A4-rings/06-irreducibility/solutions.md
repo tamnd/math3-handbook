@@ -74,7 +74,7 @@ For $c \in \mathbb{F}_p$ we have $c^p = c$ (@cor:idom-fermat), so $c^p - c - a =
 
 ::: solution exr:irrt-cubics-f3
 A cubic $x^3 + ax^2 + bx + c$ needs $c \neq 0$, and no root at 1 or 2. The search gives the eight cubics
-$$ x^3 + 2x + 1, \; x^3 + 2x + 2, \; x^3 + x^2 + 2, \; x^3 + x^2 + x + 2, \; x^3 + x^2 + 2x + 1, \; x^3 + 2x^2 + 1, \; x^3 + 2x^2 + x + 1, \; x^3 + 2x^2 + 2x + 2 . $$
+$$ \begin{gathered} x^3 + 2x + 1, \; x^3 + 2x + 2, \; x^3 + x^2 + 2, \; x^3 + x^2 + x + 2, \\ x^3 + x^2 + 2x + 1, \; x^3 + 2x^2 + 1, \; x^3 + 2x^2 + x + 1, \; x^3 + 2x^2 + 2x + 2 . \end{gathered} $$
 The formula gives $N_3(3) = (27 - 3)/3 = 8$. By @prop:irrt-frobenius-product, $x^{27} - x$ is the product of the three linear polynomials, whose product is $x^3 - x$, and the eight cubics. The degrees agree: $3 + 8 \cdot 3 = 27$.
 :::
 

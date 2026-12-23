@@ -17,7 +17,11 @@ check("Ben 3", run(3, BEN)[-1], 7)
 check("Ben 10", run(10, BEN)[-1], 21)
 
 
-@figure("s8-iro-opening", size=(FULL, 2.2))
+ALT_IRO_OPENING = ("A closed cardboard box with a question mark on its front. On the left, under in, cards 3 and 10 "
+                   "with arrows into the box. On the right, under out, arrows from the box to cards 7 and 21.")
+
+
+@figure("s8-iro-opening", size=(FULL, 2.2), alt=ALT_IRO_OPENING)
 def opening(c):
     kid(c)
     sl, sr = cardboard_box(c, (0, 0))
@@ -32,7 +36,12 @@ def opening(c):
     c.text((sr[0] + 2.2, 1.15), "out", size="large")
 
 
-@figure("s8-iro-one", size=(FULL, 1.5), panels=2)
+ALT_IRO_ONE = ("Two number machines side by side, each with an arrow in on the left and an arrow out on the right. "
+               "(a) The machine shows times 4: 5 goes in and 20 comes out. (b) The machine shows +7: 5 goes in and "
+               "12 comes out.")
+
+
+@figure("s8-iro-one", size=(FULL, 1.5), panels=2, alt=ALT_IRO_ONE)
 def one(a, b):
     for cv, op, steps, cap in ((a, r"\times 4", [("*", 4)], "multiply by 4"), (b, "+ 7", [("+", 7)], "add 7")):
         kid(cv)
@@ -43,7 +52,12 @@ def one(a, b):
     check("+7", run(5, [("+", 7)])[-1], 12)
 
 
-@figure("s8-iro-two", size=(FULL, 2.9))
+ALT_IRO_TWO = ("Two rows, each with two machines joined by arrows. (a) 3 goes into a times 2 machine, 6 comes out "
+               "and goes into a +1 machine, and 7 comes out. (b) 3 goes into a +1 machine, 4 comes out and goes "
+               "into a times 2 machine, and 8 comes out.")
+
+
+@figure("s8-iro-two", size=(FULL, 2.9), alt=ALT_IRO_TWO)
 def two(c):
     kid(c)
     for k, (ops, steps, tag, want) in enumerate(((["\\times 2", "+ 1"], BEN, "(a)", 7),
@@ -55,7 +69,12 @@ def two(c):
         c.text((-0.45, y), tag, pos="left", size="large")
 
 
-@figure("s8-iro-table", size=(FULL, 2.9))
+ALT_IRO_TABLE = ("Top: two machines in a row, times 3 then +1; 1 goes in, 3 passes between them, and 4 comes out. "
+                 "Below: a table with input 1, 2, 3, 4, 5 and output 4, 7, 10, 13, 16 under them. The column with 1 "
+                 "and 4 is tinted.")
+
+
+@figure("s8-iro-table", size=(FULL, 2.9), alt=ALT_IRO_TABLE)
 def table(c):
     kid(c)
     steps = [("*", 3), ("+", 1)]

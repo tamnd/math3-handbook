@@ -25,7 +25,7 @@ Sau chương này, bạn có thể:
 - tìm chuỗi Taylor của một hàm số, và chứng minh rằng nó hội tụ về hàm số đó;
 - dùng chuỗi nhị thức để tính căn;
 - dùng định lý Abel để tìm tổng của một chuỗi tại một đầu mút;
-- nhân các chuỗi lũy thừa, và tính $\pi$ với một chặn sai số đã được chứng minh.
+- nhân các chuỗi lũy thừa, và tính $\pi$ với một cận sai số đã được chứng minh.
 
 ## Kiến thức cần có
 

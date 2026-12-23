@@ -82,7 +82,7 @@ $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigm
 
 Đây là **định lý Eckart-Young-Mirsky**. C. Eckart và G. Young chứng minh trường hợp Frobenius năm 1936 [@eckart1936], và L. Mirsky chứng minh trường hợp tổng quát năm 1960 [@mirsky1960]. Nói bằng lời: xấp xỉ hạng $k$ tốt nhất theo mọi chuẩn bất biến unita là SVD cắt cụt, và sai số của nó là chuẩn của phần đuôi $(\sigma_{k+1}, \dots, \sigma_\nu)$ của các giá trị kỳ dị. Với chuẩn max của $\sigma$, đây là $\sigma_{k+1}$, và với chuẩn 2 của $\sigma$, nó là $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. Đây là hai trường hợp của @thm:eckart-young, mà A1 đã chứng minh bằng những cách khác.
 
-Kết quả nhiễu loạn của Mirsky, @thm:svdc-mirsky, cho chặn này trong một dòng. Đặt $E = B - A$, nên $A + E = B$. Khi đó $\lVert A - B \rVert \ge \lVert \Sigma(A) - \Sigma(B) \rVert$. Đường chéo của $\Sigma(A) - \Sigma(B)$ có các phần tử $\sigma_i(A) - \sigma_i(B)$ với $i \le k$ và $\sigma_i(A)$ với $i > k$. Vậy @prop:eym-gauge-monotone và một phép hoán vị cho $\lVert A - B \rVert \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Cả hai chứng minh dựa trên cùng một ý: các giá trị kỳ dị dịch chuyển không quá chuẩn của sự thay đổi.
+Kết quả nhiễu loạn của Mirsky, @thm:svdc-mirsky, cho cận này trong một dòng. Đặt $E = B - A$, nên $A + E = B$. Khi đó $\lVert A - B \rVert \ge \lVert \Sigma(A) - \Sigma(B) \rVert$. Đường chéo của $\Sigma(A) - \Sigma(B)$ có các phần tử $\sigma_i(A) - \sigma_i(B)$ với $i \le k$ và $\sigma_i(A)$ với $i > k$. Vậy @prop:eym-gauge-monotone và một phép hoán vị cho $\lVert A - B \rVert \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Cả hai chứng minh dựa trên cùng một ý: các giá trị kỳ dị dịch chuyển không quá chuẩn của sự thay đổi.
 
 ## Hai hệ quả
 

@@ -39,7 +39,7 @@ Chứng minh này đóng mục tiêu. Nếu sự kiện chỉ cần một lần,
 
 ## Làm cho nó tổng quát
 
-Trước khi phát biểu bổ đề, hãy hỏi chứng minh đã dùng những tính chất nào của $\mathbb{R}$. Đồng nhất thức đúng trong mọi vành giao hoán. Phần còn lại cần một thứ tự trong đó các bình phương không âm và $0 < 1$. Vậy sự kiện đúng trong mọi vành giao hoán có một thứ tự chặt tương thích với các phép toán, mà trong Mathlib là lớp `IsStrictOrderedRing` đặt trên `CommRing` và `LinearOrder` (Chương 4). @fig:srch-generalize cho thấy sự kiện đặc biệt và sự kiện tổng quát.
+Trước khi phát biểu bổ đề, hãy hỏi chứng minh đã dùng những tính chất nào của $\mathbb{R}$. Đồng nhất thức đúng trong mọi vành giao hoán. Phần còn lại cần một thứ tự trong đó các bình phương không âm và $0 < 1$. Vậy sự kiện đúng trong mọi vành giao hoán có một thứ tự ngặt tương thích với các phép toán, mà trong Mathlib là lớp `IsStrictOrderedRing` đặt trên `CommRing` và `LinearOrder` (Chương 4). @fig:srch-generalize cho thấy sự kiện đặc biệt và sự kiện tổng quát.
 
 ```lean
 theorem F4.sq_sub_self_add_one_pos {α : Type*} [CommRing α] [LinearOrder α]

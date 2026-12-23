@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.53pt" height="61.9pt" viewBox="0 0 295.53 61.9">
 <!-- figure s2-arrow-cards from figs/S2/s2-arrow-cards.py, function cards; fig:arrow-cards -->
-<metadata id="m3-figure">{"name": "s2-arrow-cards", "source": "figs/S2/s2-arrow-cards.py", "function": "cards", "labels": ["fig:arrow-cards"], "sha256": "671b071dd4a4e3e3957ba31a7693ff3c18e58e73f3ae16f2b1d29000ff622617"}</metadata>
+<metadata id="m3-figure">{"name": "s2-arrow-cards", "source": "figs/S2/s2-arrow-cards.py", "function": "cards", "labels": ["fig:arrow-cards"], "sha256": "47e9c653a1e4d0afcbbb07861ed8ec91e237cbdb7f85c6ad9f1bf17f63e61b9f", "alt": "(a) Three cards in a row, showing 200, 40 and 6. (b) The same three cards laid on top of each other with their right edges together, so the digits that show read 2, 4, 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

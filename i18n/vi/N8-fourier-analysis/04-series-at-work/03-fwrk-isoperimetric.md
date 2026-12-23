@@ -64,7 +64,7 @@ Elip với các bán trục $2$ và $1$ cho thấy độ lớn của độ hụt
 5. trả về $L$, $A$ và tỉ số $4\pi A/L^2$
 :::
 
-Bước 4 là quy tắc hình thang cho $\int |z'|$, hội tụ nhanh vì $|z'|$ trơn và tuần hoàn khi $z'$ không triệt tiêu.
+Bước 4 là công thức hình thang cho $\int |z'|$, hội tụ nhanh vì $|z'|$ trơn và tuần hoàn khi $z'$ không triệt tiêu.
 
 ```go file=examples/N8/heat/heat.go region=area
 area = 0.0

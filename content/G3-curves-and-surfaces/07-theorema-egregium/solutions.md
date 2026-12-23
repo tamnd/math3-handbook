@@ -120,7 +120,7 @@ This is the second display in the proof of @thm:egr-orthogonal with the bracket 
 2. Let $D = EG - F^2$. Expand the first determinant of @eq:egr-brioschi along its first row:
 $$ \big( -\tfrac12E_{vv} + F_{uv} - \tfrac12G_{uu} \big)D - \tfrac12E_u\big( (F_v - \tfrac12G_u)G - \tfrac12FG_v \big) + (F_u - \tfrac12E_v)\big( (F_v - \tfrac12G_u)F - \tfrac12EG_v \big) . $$
 The second determinant is $-\frac14E_v^2G + \frac12FE_vG_u - \frac14EG_u^2$. Four times the difference is
-$$ -2D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . $$
+$$ \begin{aligned} &{-2}D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) \\ &\quad + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . \end{aligned} $$
 With $p = u$ and $q = v$ this is the right side of Gauss's formula, term by term.
 3. Let $\boldsymbol{\varphi}$ be a local isometry that is one to one on a region $R = \mathbf{x}(Q)$ in a chart $\mathbf{x}$. Then $\boldsymbol{\varphi}(R) = (\boldsymbol{\varphi} \circ \mathbf{x})(Q)$, and the chart $\boldsymbol{\varphi} \circ \mathbf{x}$ has the same $E$, $F$, $G$. By @eq:egr-keeps-k it also has the same function $K(u, v)$. So $\iint_R K\,dA$ and $\iint_{\boldsymbol{\varphi}(R)} \bar K\,dA$ are the same integral $\iint_Q K\sqrt{EG - F^2}\,du\,dv$.
 :::

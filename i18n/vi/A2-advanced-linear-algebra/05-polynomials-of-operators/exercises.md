@@ -37,7 +37,7 @@ Cho $A = \begin{bmatrix} 2 & 1 \\ 0 & 2 \end{bmatrix}$ và $B = \begin{bmatrix} 
 :::
 
 ::: exercise exr:minp-invertible {level=2}
-Chứng tỏ rằng $T$ khả nghịch đúng khi số hạng tự do của $m_T$ khác $0$, và khi đó $T^{-1}$ là một đa thức của $T$ có bậc nhỏ hơn $\deg m_T$. Chứng tỏ rằng một toán tử giao hoán với $T$ thì giao hoán với $T^{-1}$.
+Chứng tỏ rằng $T$ khả nghịch đúng khi hạng tử tự do của $m_T$ khác $0$, và khi đó $T^{-1}$ là một đa thức của $T$ có bậc nhỏ hơn $\deg m_T$. Chứng tỏ rằng một toán tử giao hoán với $T$ thì giao hoán với $T^{-1}$.
 :::
 
 ::: exercise exr:minp-same-factors {level=2}

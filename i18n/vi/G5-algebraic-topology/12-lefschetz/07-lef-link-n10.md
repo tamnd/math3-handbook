@@ -14,12 +14,12 @@ N10 gọi $f_A$ là một tự đẳng cấu hyperbolic của xuyến khi $\det 
 $$ L(f_A^n) = \det(I - A^n) = 1 - \operatorname{tr} A^n + \det A^n = 2 - (\lambda^n + \lambda^{-n}) , $$
 trong đó $\lambda = \frac{3 + \sqrt{5}}{2}$ và $\lambda^{-1}$ là các trị riêng của $A$. Vì $\lambda^n + \lambda^{-n} > 2$ với $n \ge 1$, số các điểm bất động dưới $f_A^n$ là
 $$ N_n = \lambda^n + \lambda^{-n} - 2 , $$
-chính là @eq:sst-cat-count của @prop:sst-cat-periodic. N10 chứng minh điều này bằng phép đếm điểm lưới của @lem:sst-lattice-count, tức là phần 2 của @thm:lef-torus cho các ma trận $2 \times 2$. Ở đây số Lefschetz còn cho một dấu: $L(f_A^n) = -N_n$, nên mỗi điểm tuần hoàn có chỉ số $-1$.
+chính là @eq:sst-cat-count của @prop:sst-cat-periodic. N10 chứng minh điều này bằng phép đếm điểm dàn của @lem:sst-lattice-count, tức là phần 2 của @thm:lef-torus cho các ma trận $2 \times 2$. Ở đây số Lefschetz còn cho một dấu: $L(f_A^n) = -N_n$, nên mỗi điểm tuần hoàn có chỉ số $-1$.
 
 Các số $\lambda^n + \lambda^{-n}$ là các số nguyên, chính là các vết của $A^n$. Với tỉ số vàng $\phi = \frac{1 + \sqrt{5}}{2}$, ta có $\lambda = \phi^2$. Vậy $\operatorname{tr} A^n = \phi^{2n} + \phi^{-2n}$ là số Lucas $\ell_{2n}$, trong đó $\ell_0 = 2$, $\ell_1 = 1$ và $\ell_{m+1} = \ell_m + \ell_{m-1}$. Các giá trị $\ell_2, \ell_4, \ldots, \ell_{10}$ là $3, 7, 18, 47, 123$, và $N_n = \ell_{2n} - 2$ cho $1, 5, 16, 45, 121$. Các số đếm tăng như $\lambda^n$, nên $\frac{1}{n} \log N_n \to \log \lambda = 2 \log \phi$ (@fig:lef-counts).
 
 ::: figure fig:lef-counts {fig=g5-lef-counts width=0.8}
-Các số đếm $N_n = |\det(I - A^n)|$ của ánh xạ con mèo với $n = 1, \ldots, 20$, trên thang logarit. Các chấm nằm gần đường thẳng của $\lambda^n$, có hệ số góc $\log \lambda$ với $\lambda = \phi^2$, và $N_{20} = \ell_{40} - 2 = 228826125$.
+Các số đếm $N_n = |\det(I - A^n)|$ của ánh xạ con mèo với $n = 1, \ldots, 20$, trên thang lôgarit. Các chấm nằm gần đường thẳng của $\lambda^n$, có hệ số góc $\log \lambda$ với $\lambda = \phi^2$, và $N_{20} = \ell_{40} - 2 = 228826125$.
 :::
 
 ## Hàm zeta {#sec:lef-link-zeta link=N10}

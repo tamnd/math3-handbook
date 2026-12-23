@@ -37,7 +37,7 @@ Gói các nhân chứng $1, 4, 9$ của $x = k^2$ với $k = 1, 2, 3$, với $t 
 
 `Pack` trong gói Go tính $c$ và $e$.
 
-Có thể bỏ chặn $u$ trên các nhân chứng, và $k$ có thể bắt đầu từ $0$.
+Có thể bỏ cận $u$ cho các nhân chứng, và $k$ có thể bắt đầu từ $0$.
 
 ::: corollary cor:mrdp-bounded (Lượng từ với mọi bị chặn)
 Nếu $R(k, y, a) \subseteq \mathbb{N}^{2 + n}$ là Diophantus, thì $\{ (y, a) : \forall k \le y \; R(k, y, a) \}$ cũng vậy.
@@ -52,5 +52,5 @@ Năm 1953 Davis chứng minh rằng mọi tập c.e. đều có dạng $\{ a : \
 ::: check chk:mrdp-bounded
 1. Trong chứng minh, vì sao mọi ước nguyên tố của $1 + kt$ phải lớn hơn $Q$?
 2. Với $t = 6$ và $y = 3$, hãy kiểm tra rằng $c = 288$ thỏa $c \equiv 3 \pmod{19}$.
-3. Vì sao chứng minh cần chặn $u$?
+3. Vì sao chứng minh cần cận $u$?
 :::

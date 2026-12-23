@@ -12,15 +12,15 @@ Hai phép đếm cuối cùng xét các họ tập con của $\{1, \dots, n\}$, 
 
 Một họ các tập con của $\{1, \dots, n\}$ là một phản xích nếu không tập nào của họ là tập con thực sự của một tập khác. $\binom{n}{k}$ tập con kích thước $k$ tạo thành một phản xích, vì hai tập khác nhau có cùng kích thước không thể chứa nhau. Một phản xích có thể lớn đến đâu? Câu trả lời là hệ số nhị thức lớn nhất, $\binom{n}{\lfloor n/2 \rfloor}$, và chứng minh dưới đây đếm các xích.
 
-Một xích cực đại là một dãy các tập
+Một xích tối đại là một dãy các tập
 $$ \varnothing = C_0 \subset C_1 \subset C_2 \subset \dots \subset C_n = \{1, \dots, n\} , $$
-trong đó mỗi $C_i$ có $i$ phần tử. Mỗi bước thêm một phần tử, nên một xích cực đại cũng chính là một thứ tự của $n$ phần tử: phần tử được thêm đầu tiên, rồi phần tử thứ hai, và cứ thế. Vậy có $n!$ xích cực đại. @fig:dbc-chains vẽ 16 tập con của $\{1, 2, 3, 4\}$ và các xích đi qua một trong số chúng.
+trong đó mỗi $C_i$ có $i$ phần tử. Mỗi bước thêm một phần tử, nên một xích tối đại cũng chính là một thứ tự của $n$ phần tử: phần tử được thêm đầu tiên, rồi phần tử thứ hai, và cứ thế. Vậy có $n!$ xích tối đại. @fig:dbc-chains vẽ 16 tập con của $\{1, 2, 3, 4\}$ và các xích đi qua một trong số chúng.
 
 ::: figure fig:dbc-chains {fig=d11-dbc-chains}
-Các tập con của $\{1, 2, 3, 4\}$ trong năm tầng theo kích thước, với một đoạn nối giữa hai tập khi tập này là tập kia thêm một phần tử. Một xích cực đại leo từ $\varnothing$ lên $\{1, 2, 3, 4\}$ dọc theo các đoạn; có $4! = 24$ xích như vậy. Bốn xích đi qua $\{1, 2\}$ được vẽ đậm: hai bước đầu thêm 1 và 2 theo một thứ tự nào đó, và hai bước cuối thêm 3 và 4 theo một thứ tự nào đó, nên có $2! \cdot 2! = 4$.
+Các tập con của $\{1, 2, 3, 4\}$ trong năm tầng theo kích thước, với một đoạn nối giữa hai tập khi tập này là tập kia thêm một phần tử. Một xích tối đại leo từ $\varnothing$ lên $\{1, 2, 3, 4\}$ dọc theo các đoạn; có $4! = 24$ xích như vậy. Bốn xích đi qua $\{1, 2\}$ được vẽ đậm: hai bước đầu thêm 1 và 2 theo một thứ tự nào đó, và hai bước cuối thêm 3 và 4 theo một thứ tự nào đó, nên có $2! \cdot 2! = 4$.
 :::
 
-Một tập $A$ có $k$ phần tử nằm trong đúng $k! \, (n - k)!$ xích cực đại. Bên dưới $A$, xích thêm các phần tử của $A$ theo một thứ tự nào đó, theo $k!$ cách. Bên trên $A$, nó thêm $n - k$ phần tử còn lại theo một thứ tự nào đó, theo $(n - k)!$ cách.
+Một tập $A$ có $k$ phần tử nằm trong đúng $k! \, (n - k)!$ xích tối đại. Bên dưới $A$, xích thêm các phần tử của $A$ theo một thứ tự nào đó, theo $k!$ cách. Bên trên $A$, nó thêm $n - k$ phần tử còn lại theo một thứ tự nào đó, theo $(n - k)!$ cách.
 
 ::: theorem thm:dbc-lym (Bất đẳng thức LYM)
 Cho $\mathcal{F}$ là một phản xích các tập con của $\{1, \dots, n\}$. Khi đó
@@ -28,7 +28,7 @@ $$ \sum_{A \in \mathcal{F}} \frac{1}{\binom{n}{\lvert A \rvert}} \le 1 . $$
 :::
 
 ::: proof
-Đếm các cặp $(\mathcal{C}, A)$ trong đó $\mathcal{C}$ là một xích cực đại và $A \in \mathcal{F}$ là một tập của $\mathcal{C}$.
+Đếm các cặp $(\mathcal{C}, A)$ trong đó $\mathcal{C}$ là một xích tối đại và $A \in \mathcal{F}$ là một tập của $\mathcal{C}$.
 
 Theo xích: hai tập của cùng một xích so sánh được, vì tập này chứa tập kia. Vậy một xích chứa nhiều nhất một tập của phản xích $\mathcal{F}$, và số cặp nhiều nhất là $n!$.
 
@@ -39,7 +39,7 @@ Chia cho $n!$, và dùng $\frac{k! \, (n - k)!}{n!} = 1 / \binom{n}{k}$.
 
 Mỗi số hạng ở vế trái ít nhất là $1 / \binom{n}{\lfloor n/2 \rfloor}$, vì hệ số nhị thức ở giữa là lớn nhất. Vậy định lý cho cận Sperner: một phản xích các tập con của $\{1, \dots, n\}$ có nhiều nhất $\binom{n}{\lfloor n/2 \rfloor}$ tập. @exr:dbc-sperner làm rõ các chi tiết và trường hợp dấu bằng.
 
-Chứng minh là một phép đếm có trọng số trá hình. Hãy đọc nó như một kỳ vọng: chọn ngẫu nhiên một xích cực đại, và gọi $X$ là số tập của $\mathcal{F}$ nằm trên nó. Khi đó $X \le 1$, và theo tính tuyến tính, $\mathbb{E}[X]$ là tổng trên $A \in \mathcal{F}$ của xác suất để xích đi qua $A$, tức là $1 / \binom{n}{\lvert A \rvert}$. Vậy vế trái của định lý là $\mathbb{E}[X] \le 1$.
+Chứng minh là một phép đếm có trọng số trá hình. Hãy đọc nó như một kỳ vọng: chọn ngẫu nhiên một xích tối đại, và gọi $X$ là số tập của $\mathcal{F}$ nằm trên nó. Khi đó $X \le 1$, và theo tính tuyến tính, $\mathbb{E}[X]$ là tổng trên $A \in \mathcal{F}$ của xác suất để xích đi qua $A$, tức là $1 / \binom{n}{\lvert A \rvert}$. Vậy vế trái của định lý là $\mathbb{E}[X] \le 1$.
 
 ## Vòng tròn Katona
 

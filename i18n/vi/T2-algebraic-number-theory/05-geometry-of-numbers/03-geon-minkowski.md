@@ -80,7 +80,7 @@ Tập $\frac12C$ compact, nên phần 2 của @lem:geon-blichfeldt áp dụng đ
 Trong @exr:geon-compact, bạn suy ra hệ quả từ chính định lý.
 
 ::: pitfall pit:geon-hypotheses (Mỗi giả thiết đều cần)
-Hình vuông mở $-1 < x, y < 1$ lồi và đối xứng với diện tích $4 = 2^2\operatorname{covol}(\mathbb{Z}^2)$, và điểm duy nhất của $\mathbb{Z}^2$ trong nó là $0$ (@fig:geon-sharp). Vậy bất đẳng thức chặt là cần đối với một tập không compact, và nhân tử $2^n$ không thể nhỏ hơn. Hình chữ nhật $0.1 \leq x \leq 0.9$, $-100 \leq y \leq 100$ lồi, và diện tích của nó là $160$. Nó không đối xứng, và nó không chứa điểm nào của $\mathbb{Z}^2$. Một hình vuông lớn quanh $0$, bỏ đi các đĩa nhỏ quanh các điểm của $\mathbb{Z}^2$ khác $0$, là đối xứng. Nó không lồi.
+Hình vuông mở $-1 < x, y < 1$ lồi và đối xứng với diện tích $4 = 2^2\operatorname{covol}(\mathbb{Z}^2)$, và điểm duy nhất của $\mathbb{Z}^2$ trong nó là $0$ (@fig:geon-sharp). Vậy bất đẳng thức ngặt là cần đối với một tập không compact, và nhân tử $2^n$ không thể nhỏ hơn. Hình chữ nhật $0.1 \leq x \leq 0.9$, $-100 \leq y \leq 100$ lồi, và diện tích của nó là $160$. Nó không đối xứng, và nó không chứa điểm nào của $\mathbb{Z}^2$. Một hình vuông lớn quanh $0$, bỏ đi các đĩa nhỏ quanh các điểm của $\mathbb{Z}^2$ khác $0$, là đối xứng. Nó không lồi.
 :::
 
 ::: figure fig:geon-sharp {fig=t2-geon-sharp width=0.75}

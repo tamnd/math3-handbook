@@ -39,11 +39,11 @@ Cho $p$ là gốc tọa độ của một phần afin, với $f$ và $g$ là cá
 
 *Phần 1.* Vành thương bằng $0$ khi và chỉ khi $(f, g) = \mathcal{O}$. Trong một vành địa phương điều này nghĩa là $f$ hoặc $g$ khả nghịch, tức là khác $0$ tại gốc tọa độ.
 
-*Phần 2, có một nhân tử chung.* Cho $h$ là một nhân tử bất khả quy chung với $h(0, 0) = 0$, và giả sử $\mathcal{O}/(f, g)$ có số chiều hữu hạn $N$. Khi đó vành thương $M = \mathcal{O}/(h)$ của nó có số chiều nhiều nhất $N$. Theo bổ đề Nakayama (@thm:jrad-nakayama) xích $M \supseteq \mathfrak{m}M \supseteq \mathfrak{m}^2M \supseteq \cdots$ là chặt cho đến khi nó đạt tới $0$. Vậy $\mathfrak{m}^NM = 0$, và $x^N$ và $y^N$ nằm trong $h\mathcal{O}$. Nhân với một mẫu chung: $ux^N = ha$ với các đa thức $u$ và $a$, và $u(0, 0) \ne 0$. Đa thức bất khả quy $h$ không chia hết $u$, vậy nó chia hết $x$. Tương tự nó chia hết $y$. Điều này không thể xảy ra.
+*Phần 2, có một nhân tử chung.* Cho $h$ là một nhân tử bất khả quy chung với $h(0, 0) = 0$, và giả sử $\mathcal{O}/(f, g)$ có số chiều hữu hạn $N$. Khi đó vành thương $M = \mathcal{O}/(h)$ của nó có số chiều nhiều nhất $N$. Theo bổ đề Nakayama (@thm:jrad-nakayama) xích $M \supseteq \mathfrak{m}M \supseteq \mathfrak{m}^2M \supseteq \cdots$ là ngặt cho đến khi nó đạt tới $0$. Vậy $\mathfrak{m}^NM = 0$, và $x^N$ và $y^N$ nằm trong $h\mathcal{O}$. Nhân với một mẫu chung: $ux^N = ha$ với các đa thức $u$ và $a$, và $u(0, 0) \ne 0$. Đa thức bất khả quy $h$ không chia hết $u$, vậy nó chia hết $x$. Tương tự nó chia hết $y$. Điều này không thể xảy ra.
 
 *Phần 2, không có nhân tử chung.* Viết $f = cf_1$ và $g = cg_1$, trong đó $c$ là một ước chung lớn nhất của $f$ và $g$. Theo giả thiết $c(0, 0) \neq 0$. Vậy $c$ khả nghịch trong $\mathcal{O}$ và $(f, g)\mathcal{O} = (f_1, g_1)\mathcal{O}$. Tập $V(f_1, g_1)$ hữu hạn (@prop:avar-plane-closed). Chọn một đa thức $u$ với $u(0, 0) \neq 0$ triệt tiêu tại các điểm của $V(f_1, g_1)$ khác gốc tọa độ. Khi đó $ux$ và $uy$ triệt tiêu trên $V(f_1, g_1)$. Theo Nullstellensatz (@thm:avar-dictionary) có $N$ với $(ux)^N, (uy)^N \in (f_1, g_1)$. Vì $u$ khả nghịch trong $\mathcal{O}$, cả $x^N$ và $y^N$ đều nằm trong $(f, g)\mathcal{O}$.
 
-Vậy $\mathcal{O}/(f, g)$ là một vành thương của $\mathcal{O}/(x^N, y^N)$. Trong $k[x, y]/(x^N, y^N)$ mỗi đa thức có số hạng hằng khác không đều khả nghịch, vì nó là một hằng số cộng với một phần tử lũy linh. Do đó vành này đã là $\mathcal{O}/(x^N, y^N)$. Số chiều của nó là $N^2$.
+Vậy $\mathcal{O}/(f, g)$ là một vành thương của $\mathcal{O}/(x^N, y^N)$. Trong $k[x, y]/(x^N, y^N)$ mỗi đa thức có hạng tử tự do khác không đều khả nghịch, vì nó là một hằng số cộng với một phần tử lũy linh. Do đó vành này đã là $\mathcal{O}/(x^N, y^N)$. Số chiều của nó là $N^2$.
 :::
 
 ## Đếm các đơn thức

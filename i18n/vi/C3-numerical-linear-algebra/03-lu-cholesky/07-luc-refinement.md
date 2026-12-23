@@ -53,7 +53,7 @@ Vậy phương pháp hội tụ khi $c_n u_f \kappa_\infty(A) < \frac{1}{2}$, đ
 
 ## Một thí nghiệm
 
-Phép kiểm thử `TestRefine` dựng ba ma trận cấp 100 dưới dạng $A = H_1 \Sigma H_2$, với hai phép phản xạ Householder ngẫu nhiên $H_1$, $H_2$ và các giá trị kỳ dị từ 1 giảm xuống $10^{-2}$, $10^{-6}$ và $10^{-10}$, cách đều nhau trên thang logarit. Vậy $\kappa_2(A) = 10^{2}$, $10^{6}$ và $10^{10}$, trong khi $u_f \kappa_2(A)$ khoảng $6 \cdot 10^{-6}$, $0.06$ và 600. Nghiệm $x$ có các phần tử chuẩn tắc tiêu chuẩn. @fig:luc-refinement cho thấy các sai số tương đối $\lVert x_k - x \rVert_\infty / \lVert x \rVert_\infty$.
+Phép kiểm thử `TestRefine` dựng ba ma trận cấp 100 dưới dạng $A = H_1 \Sigma H_2$, với hai phép phản xạ Householder ngẫu nhiên $H_1$, $H_2$ và các giá trị kỳ dị từ 1 giảm xuống $10^{-2}$, $10^{-6}$ và $10^{-10}$, cách đều nhau trên thang lôgarit. Vậy $\kappa_2(A) = 10^{2}$, $10^{6}$ và $10^{10}$, trong khi $u_f \kappa_2(A)$ khoảng $6 \cdot 10^{-6}$, $0.06$ và 600. Nghiệm $x$ có các phần tử chuẩn tắc tiêu chuẩn. @fig:luc-refinement cho thấy các sai số tương đối $\lVert x_k - x \rVert_\infty / \lVert x \rVert_\infty$.
 
 - Với $\kappa = 10^{2}$, các sai số là $9.2 \cdot 10^{-7}$, $1.6 \cdot 10^{-12}$ và $9.7 \cdot 10^{-16}$ sau 0, 1 và 2 bước, rồi nằm giữa $6 \cdot 10^{-16}$ và $1.1 \cdot 10^{-15}$.
 - Với $\kappa = 10^{6}$, các sai số là $1.1 \cdot 10^{-3}$, $2.0 \cdot 10^{-7}$ và $3.8 \cdot 10^{-11}$, rồi nằm giữa $3 \cdot 10^{-12}$ và $8 \cdot 10^{-12}$.

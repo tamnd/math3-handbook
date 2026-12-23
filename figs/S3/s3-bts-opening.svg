@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="66.01pt" viewBox="0 0 377.76 66.01">
 <!-- figure s3-bts-opening from figs/S3/s3-bts-opening.py, function opening; fig:bts-opening -->
-<metadata id="m3-figure">{"name": "s3-bts-opening", "source": "figs/S3/s3-bts-opening.py", "function": "opening", "labels": ["fig:bts-opening"], "sha256": "41142552828c7a3d39614ac8fe55ed6eb3497d7b1a1423cf14de01b6de997637"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-opening", "source": "figs/S3/s3-bts-opening.py", "function": "opening", "labels": ["fig:bts-opening"], "sha256": "d5b43c9090cec9604fd2fce0d77204ebf640bf8389618dec424396b9e390aa31", "alt": "Three buses side by side, each with a row of 5 windows, a door at the front, two wheels, and the number 32 on its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

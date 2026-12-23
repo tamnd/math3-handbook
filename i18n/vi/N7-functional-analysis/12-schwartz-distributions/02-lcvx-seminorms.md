@@ -59,7 +59,7 @@ $$ q(T x) \le C \max_{i \le k} p_i(x) \qquad (x \in X) . $$ {#eq:lcvx-bound}
 ::: proof
 Phần 1 cho phần 2. Giả sử phần 2, và cho $q \in \mathcal{Q}$. Nghịch ảnh của $\{ y : q(y) < 1 \}$ chứa một tập $U(0; p_1, \dots, p_k; r)$. Đặt $m = \max_i p_i(x)$. Nếu $m > 0$ thì $t x$ với $t = r/(2 m)$ nằm trong tập đó, nên $q(T x) < 1/t = 2 m / r$. Nếu $m = 0$ thì $q(T x) < 1/t$ với mỗi $t > 0$, nên $q(T x) = 0$. Đây là @eq:lcvx-bound với $C = 2/r$.
 
-Giả sử phần 3, và cho $U(T x; q_1, \dots, q_l; r)$ là một tập cơ sở. Viết các chặn @eq:lcvx-bound cho $q_1, \dots, q_l$ với cùng một hằng số $C > 0$ và cùng một danh sách $p_1, \dots, p_k$. Nếu $\max_i p_i(y - x) < r/C$ thì $q_j(T y - T x) < r$ với mỗi $j$. Vậy $T$ liên tục tại $x$.
+Giả sử phần 3, và cho $U(T x; q_1, \dots, q_l; r)$ là một tập cơ sở. Viết các cận @eq:lcvx-bound cho $q_1, \dots, q_l$ với cùng một hằng số $C > 0$ và cùng một danh sách $p_1, \dots, p_k$. Nếu $\max_i p_i(y - x) < r/C$ thì $q_j(T y - T x) < r$ với mỗi $j$. Vậy $T$ liên tục tại $x$.
 :::
 
 Vậy một phiếm hàm tuyến tính $f$ trên $X$ liên tục khi và chỉ khi $|f(x)| \le C \max_{i \le k} p_i(x)$ với một $C$ và các $p_i \in \mathcal{P}$ nào đó. Cùng lập luận đó chứng tỏ rằng một nửa chuẩn $q$ trên $X$ liên tục khi và chỉ khi $q \le C \max_{i \le k} p_i$. Các phiếm hàm tuyến tính liên tục trên $X$ lập thành đối ngẫu $X'$.
@@ -71,7 +71,7 @@ Các chứng minh của Mục 4.6 dùng chuẩn ở đúng một chỗ: một h�
 ::: theorem thm:lcvx-hahn-banach (Định lý Hahn-Banach trong một không gian lồi địa phương)
 Cho $X$ là một không gian lồi địa phương với họ $\mathcal{P}$.
 
-1. Cho $M$ là một không gian con của $X$, và cho $g$ là một phiếm hàm tuyến tính trên $M$ với $|g(x)| \le C \max_{i \le k} p_i(x)$ với $x \in M$, trong đó $p_1, \dots, p_k \in \mathcal{P}$. Khi đó $g$ có một mở rộng $f \in X'$ với cùng chặn đó trên $X$.
+1. Cho $M$ là một không gian con của $X$, và cho $g$ là một phiếm hàm tuyến tính trên $M$ với $|g(x)| \le C \max_{i \le k} p_i(x)$ với $x \in M$, trong đó $p_1, \dots, p_k \in \mathcal{P}$. Khi đó $g$ có một mở rộng $f \in X'$ với cùng cận đó trên $X$.
 2. Cho $A$ là một tập con lồi đóng khác rỗng của $X$, và cho $x_0 \notin A$. Khi đó có một $f \in X'$ với $\sup_{x \in A} \operatorname{Re} f(x) < \operatorname{Re} f(x_0)$.
 3. Với mỗi $x \ne 0$ có một $f \in X'$ với $f(x) \ne 0$.
 :::
@@ -100,6 +100,6 @@ Cùng chứng minh đó đúng cho $C(\mathbb{R})$, với một $g$ khác không
 
 ::: check chk:lcvx-seminorms
 1. Hàm $p(x) = |x_1 - x_2|$ có phải là một nửa chuẩn trên $\mathbb{R}^2$ không? Mô tả tập $p < 1$.
-2. Trên $C(\mathbb{R})$, chứng tỏ rằng $T g(x) = g(2 x)$ liên tục, với một chặn @eq:lcvx-bound.
+2. Trên $C(\mathbb{R})$, chứng tỏ rằng $T g(x) = g(2 x)$ liên tục, với một cận @eq:lcvx-bound.
 3. Trên $C(\mathbb{R})$, phiếm hàm $g \mapsto \int_0^5 g(x) \, dx$ có liên tục không? Cho $C$ và nửa chuẩn.
 :::

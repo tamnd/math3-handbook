@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/A1/a1-not-linear.py in Vietnamese.
+alt:
+  a1-not-linear: 'Phía sau cả hai hình là lưới ô vuông màu xám. (a) v thành v + (1, 0.5): một lưới ô vuông bị dời đi; một vòng tròn rỗng ở gốc tọa độ, một chấm tại (1, 0.5). (b) (x, y) thành (x, y + x bình phương chia 4): các đường thẳng đứng giữ nguyên, các đường nằm ngang thành parabol quay lên; một chấm ở gốc tọa độ.'

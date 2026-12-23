@@ -22,7 +22,11 @@ assert all(f(x, y) == (M[0][0] * x + M[0][1] * y, M[1][0] * x + M[1][1] * y) for
 WINDOW = (-2.2, 3.2, -1.2, 2.6)
 
 
-@figure("a1-matrices-opening", size=(FULL, 2.2), panels=2)
+ALT = ("(a) A square grid and the shaded unit square on arrows e1 and e2. (b) A slanted grid and a shaded "
+       "parallelogram on arrows A e1, up to the right, and A e2, up to the left.")
+
+
+@figure("a1-matrices-opening", size=(FULL, 2.2), panels=2, alt=ALT)
 def opening(a, b):
     plane(a, window=WINDOW)
     unit_square(a)

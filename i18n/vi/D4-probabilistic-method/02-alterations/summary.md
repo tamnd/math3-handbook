@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Phương pháp xóa chọn một đối tượng ngẫu nhiên mà trung bình có vài phần xấu, rồi thay đổi đối tượng đó để loại bỏ chúng. Trung bình của các phần xấu chặn chi phí của thay đổi.
 - Xóa một đỉnh khỏi mỗi tập $k$ phần tử đơn sắc của một cách tô ngẫu nhiên cho $R(k, k) > n - \binom{n}{k} 2^{1 - \binom{k}{2}}$ với mọi $n$, và do đó $R(k, k) > (1 + o(1)) k \, 2^{k/2} / e$. Cận này tốt hơn phương pháp mômen bậc nhất một thừa số $\sqrt{2}$.
-- Một tập ngẫu nhiên với $p = 1/d$, sau khi xóa một đầu mút của mỗi cạnh bên trong, cho $\alpha(G) \ge n/(2d)$. Chặn của Caro và Wei tốt hơn, nhưng chứng minh bằng phép xóa mở rộng được cho siêu đồ thị.
+- Một tập ngẫu nhiên với $p = 1/d$, sau khi xóa một đầu mút của mỗi cạnh bên trong, cho $\alpha(G) \ge n/(2d)$. Cận của Caro và Wei tốt hơn, nhưng chứng minh bằng phép xóa mở rộng được cho siêu đồ thị.
 - Số chu trình độ dài $\ell$ trung bình trong $G(n, p)$ là $n^{\underline{\ell}} \, p^\ell / (2 \ell)$. Xóa các chu trình ngắn cho định lý Erdős về chu vi vòng, và cho các đồ thị có chu vi vòng lớn hơn $g$ với khoảng $n^{1 + 1/(g - 1)}/6$ cạnh.
 - Một tập ngẫu nhiên với $p = \ln(\delta + 1)/(\delta + 1)$ và một bước sửa cho $\gamma(G) \le n (1 + \ln(\delta + 1))/(\delta + 1)$. Phương pháp tham lam đạt cận này sai khác một đỉnh, và cận này chặt sai khác một thừa số $1 + o(1)$.
 - Công thức Euler cho $\operatorname{cr}(G) \ge m - 3n + 6$. Áp dụng cho một đồ thị con cảm sinh ngẫu nhiên, nó cho bổ đề giao cắt $\operatorname{cr}(G) \ge m^3 / (64 n^2)$ với $m \ge 4n$. Bổ đề giao cắt cho cận $4 (\lvert P \rvert \lvert L \rvert)^{2/3} + 4 \lvert P \rvert + \lvert L \rvert$ cho số liên thuộc giữa điểm và đường thẳng, và cận này chặt sai khác một thừa số hằng.

@@ -46,7 +46,7 @@ Bây giờ lấy $A = \mathbb{Z}[x]$. Sau đây là một số iđêan nguyên t
 - Iđêan $(f)$ với mỗi $f \in \mathbb{Z}[x]$ bất khả quy có bậc dương, như $(x)$ hoặc $(x^2 + 1)$. Vì $\mathbb{Z}[x]$ là một miền phân tích duy nhất, một phần tử bất khả quy sinh ra một iđêan nguyên tố.
 - Iđêan $(p, f)$, với một số nguyên tố $p$ và một đa thức monic $f \in \mathbb{Z}[x]$ mà rút gọn $\bar{f}$ của nó theo môđun $p$ là bất khả quy. Ở đây $\mathbb{Z}[x]/(p, f) \cong \mathbb{F}_p[x]/(\bar{f})$ là một trường có $p^{\deg f}$ phần tử, nên $(p, f)$ là tối đại.
 
-Theo định lý tương ứng (A4, @thm:rquo-correspondence), các iđêan nguyên tố chứa một số nguyên tố $p$ là các tạo ảnh ngược của các iđêan nguyên tố của $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$. Đó là $(p)$ và các iđêan $(p, f)$. Mumford vẽ chúng thành một đường thẳng đứng phía trên điểm $(p)$ của $\operatorname{Spec}\mathbb{Z}$, gọi là thớ trên $p$, như trong @fig:prsp-opening. Trên đường này $(p)$ là điểm tổng quát và các iđêan $(p, f)$ là các điểm đóng.
+Theo định lý tương ứng (A4, @thm:rquo-correspondence), các iđêan nguyên tố chứa một số nguyên tố $p$ là các nghịch ảnh ngược của các iđêan nguyên tố của $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$. Đó là $(p)$ và các iđêan $(p, f)$. Mumford vẽ chúng thành một đường thẳng đứng phía trên điểm $(p)$ của $\operatorname{Spec}\mathbb{Z}$, gọi là thớ trên $p$, như trong @fig:prsp-opening. Trên đường này $(p)$ là điểm tổng quát và các iđêan $(p, f)$ là các điểm đóng.
 
 Một đa thức $g \in \mathbb{Z}[x]$ có bậc dương cho một đường cong, là tập các iđêan nguyên tố chứa $g$. Nếu $p$ không chia hết mọi hệ số của $g$, đường cong cắt thớ trên $p$ tại các điểm $(p, f)$ với $\bar{f}$ là một nhân tử bất khả quy của $\bar{g}$. Lấy $g = x^2 + 1$.
 

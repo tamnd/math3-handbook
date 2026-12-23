@@ -17,7 +17,7 @@ Từ “bắc cầu” có nghĩa thứ hai trong chương này: một quan hệ
 ## Số thứ tự
 
 ::: definition def:wo-ordinal (Số thứ tự)
-Một **số thứ tự** là một tập bắc cầu $\alpha$ được sắp tốt bởi quan hệ $\in$, theo nghĩa chặt: quan hệ $\{(x, y) \in \alpha \times \alpha : x \in y\}$ là một thứ tự tốt trên $\alpha$. Ta dùng các chữ cái Hy Lạp thường $\alpha, \beta, \gamma, \dots$ cho các số thứ tự, và viết $\alpha < \beta$ thay cho $\alpha \in \beta$.
+Một **số thứ tự** là một tập bắc cầu $\alpha$ được sắp tốt bởi quan hệ $\in$, theo nghĩa ngặt: quan hệ $\{(x, y) \in \alpha \times \alpha : x \in y\}$ là một thứ tự tốt trên $\alpha$. Ta dùng các chữ cái Hy Lạp thường $\alpha, \beta, \gamma, \dots$ cho các số thứ tự, và viết $\alpha < \beta$ thay cho $\alpha \in \beta$.
 :::
 
 ::: lean def:wo-ordinal
@@ -39,7 +39,7 @@ Một **số thứ tự** là một tập bắc cầu $\alpha$ được sắp t�
 Các số thứ tự từ $0$ tới $4$ và $\omega$. Một cung từ một điểm tới một điểm nằm bên trái nó có nghĩa là “là một phần tử của”. Mỗi số thứ tự được nối với mọi số thứ tự đứng trước nó, và không với gì khác: nó là tập các số thứ tự nhỏ hơn nó.
 :::
 
-Định nghĩa không có điều khoản nào nói rằng “$\alpha$ không có phần tử $x$ nào với $x \in x$”. Nó không cần điều khoản đó. Quan hệ $\in$ trên $\alpha$ là một thứ tự chặt, nên nó không phản xạ trên $\alpha$: không có $x \in \alpha$ nào với $x \in x$. Ngoài ra $\alpha \notin \alpha$, vì nếu $\alpha \in \alpha$ thì $\alpha$ là một phần tử $x$ của $\alpha$ với $x \in x$. Vậy định nghĩa cho không phần này của tiên đề chính quy.
+Định nghĩa không có điều khoản nào nói rằng “$\alpha$ không có phần tử $x$ nào với $x \in x$”. Nó không cần điều khoản đó. Quan hệ $\in$ trên $\alpha$ là một thứ tự ngặt, nên nó không phản xạ trên $\alpha$: không có $x \in \alpha$ nào với $x \in x$. Ngoài ra $\alpha \notin \alpha$, vì nếu $\alpha \in \alpha$ thì $\alpha$ là một phần tử $x$ của $\alpha$ với $x \in x$. Vậy định nghĩa cho không phần này của tiên đề chính quy.
 
 ## Các phần tử của một số thứ tự
 
@@ -89,7 +89,7 @@ Vậy thứ tự $<$ trên các số thứ tự là $\in$, và $\le$ là $\subse
 
 ::: proof
 1. Lấy $\alpha \in S$. Nếu $\alpha \cap S$ rỗng thì không phần tử nào của $S$ nằm dưới $\alpha$, và $\alpha$ là phần tử nhỏ nhất của $S$ theo @prop:wo-ordinal-trichotomy. Nếu không, $\alpha \cap S$ là một tập con khác rỗng của $\alpha$, và nó có một phần tử nhỏ nhất $\beta$ theo thứ tự của $\alpha$. Khi đó $\beta$ là phần tử nhỏ nhất của $S$: một phần tử $\gamma \in S$ với $\gamma \in \beta$ thuộc $\alpha$, vì $\alpha$ bắc cầu, nên nó thuộc $\alpha \cap S$ và nằm dưới $\beta$. Phần tử nhỏ nhất $\mu$ là một tập con của mỗi phần tử của $S$, nên $\mu \subseteq \bigcap S$, và $\bigcap S \subseteq \mu$ vì $\mu \in S$.
-2. Cho $T$ là một tập bắc cầu gồm các số thứ tự. Theo @prop:wo-ordinal-trichotomy, quan hệ $\in$ là một thứ tự tuyến tính chặt trên $T$: nó không phản xạ, bắc cầu vì các phần tử của $T$ là các tập bắc cầu, và hai phần tử bất kỳ đều so sánh được. Theo phần 1, mỗi tập con khác rỗng của $T$ có một phần tử nhỏ nhất. Vậy $T$ là một số thứ tự.
+2. Cho $T$ là một tập bắc cầu gồm các số thứ tự. Theo @prop:wo-ordinal-trichotomy, quan hệ $\in$ là một thứ tự tuyến tính ngặt trên $T$: nó không phản xạ, bắc cầu vì các phần tử của $T$ là các tập bắc cầu, và hai phần tử bất kỳ đều so sánh được. Theo phần 1, mỗi tập con khác rỗng của $T$ có một phần tử nhỏ nhất. Vậy $T$ là một số thứ tự.
 3. Tập $\bigcup S$ là một tập các số thứ tự, theo @prop:wo-ordinal-elements. Nó bắc cầu: nếu $y \in x \in \bigcup S$ thì $x \in \alpha$ với một $\alpha \in S$ nào đó, và $y \in \alpha$ vì $\alpha$ bắc cầu. Theo phần 2 nó là một số thứ tự. Mỗi $\alpha \in S$ có $\alpha \subseteq \bigcup S$, nên $\alpha \le \bigcup S$. Nếu $\alpha \le \gamma$ với mỗi $\alpha \in S$ thì $\alpha \subseteq \gamma$ với mỗi $\alpha$, nên $\bigcup S \subseteq \gamma$, tức là $\bigcup S \le \gamma$.
 :::
 

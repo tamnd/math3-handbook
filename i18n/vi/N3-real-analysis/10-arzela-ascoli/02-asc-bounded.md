@@ -1,5 +1,5 @@
 ---
-title: Chặn từng điểm và chặn đều
+title: Cận từng điểm và cận đều
 source: content/N3-real-analysis/10-arzela-ascoli/02-asc-bounded.md
 source_hash: "07e353fa"
 translator: agent
@@ -17,7 +17,7 @@ Một họ $\mathcal{F}$ các hàm thực trên một tập $X$ là một **họ
 
 Một tập con của $C(K)$ bị chặn đều khi và chỉ khi nó là một tập bị chặn của không gian định chuẩn $C(K)$. Một họ bị chặn đều thì bị chặn từng điểm. Chiều ngược lại sai, ngay cả trên $[0, 1]$.
 
-::: example ex:asc-pointwise-not-uniform (Chặn từng điểm mà không chặn đều)
+::: example ex:asc-pointwise-not-uniform (Có cận từng điểm nhưng không có cận đều)
 Với $n \ge 1$, cho $f_n$ là hàm lều trên $[0, 1]$ bằng $0$ bên ngoài $(\tfrac1{2n}, \tfrac1n)$ và nhận giá trị $n$ tại trung điểm $\tfrac{3}{4n}$. Tại $x = 0$, mọi giá trị đều bằng $0$. Tại $x > 0$, chỉ những $n$ với $\tfrac{1}{2n} < x$ và $x < \tfrac1n$ cho một giá trị khác $0$, và có nhiều nhất hữu hạn $n$ như thế. Vậy họ bị chặn từng điểm. Nhưng $\lVert f_n \rVert_\infty = n$, nên họ không bị chặn đều. Họ không đồng liên tục tại $0$: với mỗi $\delta > 0$ và mỗi $n > 1/\delta$, điểm $\tfrac{3}{4n}$ nằm trong khoảng cách $\delta$ tới $0$, và $f_n$ thay đổi một lượng $n \ge 1$ giữa hai điểm.
 :::
 

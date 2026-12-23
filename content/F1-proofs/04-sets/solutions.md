@@ -84,7 +84,8 @@ Here $A = \{2, 4, 6, 8, 10, 12\}$, $B = \{1, 2, 3, 4, 6, 12\}$ and $C = \{8, 9, 
 :::
 
 ::: solution exr:sets-product-compute
-1. $A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}$ and $B \times A = \{(x, 1), (y, 1), (z, 1), (x, 2), (y, 2), (z, 2)\}$.
+1. $A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}$ and
+   $$ B \times A = \{(x, 1), (y, 1), (z, 1), (x, 2), (y, 2), (z, 2)\} . $$
 2. $A \times A = \{(1, 1), (1, 2), (2, 1), (2, 2)\}$, and $\lvert A \times B \times A \rvert = 2 \cdot 3 \cdot 2 = 12$.
 3. A pair in both sets has its first entry in $A$ and in $B$. Since $A \cap B = \varnothing$, there is no such pair, and the intersection is $\varnothing$.
 :::

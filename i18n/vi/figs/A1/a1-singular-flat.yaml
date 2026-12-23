@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-singular-flat.py in Vietnamese.
 (a)~the unit cube, volume 1: (a)~hình lập phương đơn vị, thể tích 1
 (b)~its image, a flat hexagon: (b)~ảnh của nó, một lục giác phẳng
+alt:
+  a1-singular-flat: (a) Hình lập phương khung dây dựng trên các mũi tên e1, e2, e3, mặt đáy tô màu, các cạnh khuất vẽ nét chấm. (b) Một hình lục giác dài tô màu, chứa các mũi tên A e1, A e2 và A e3 từ một đỉnh, A e3 dài nhất, chạy dọc giữa.

@@ -16,7 +16,7 @@ $$
 $$
 vì các số $d_S$ chính là các ước không có ước chính phương của $n$, và $\mu(d_S) = (-1)^{|S|}$. Đây lại là @prop:arf-phi-mobius; D1 chứng minh nó theo cách này.
 
-Sự tương ứng này là tổng quát. Các ước của một số không có ước chính phương $n = p_1 \cdots p_r$ tương ứng với các tập con của $\{1, \dots, r\}$, và $d \mid e$ khi và chỉ khi tập con của $d$ nằm trong tập con của $e$. Qua tương ứng này, nghịch đảo Möbius trên các ước của $n$ là công thức bao hàm và loại trừ cho các tập con. Với một $n$ có thừa số chính phương, các ước tạo thành một lưới, như trong @fig:arf-divisor-lattice, và $\mu$ là tích của các hàm ứng với từng số nguyên tố. Vậy $\mu(e/d)$ khác 0 chỉ khi $e/d$ không có ước chính phương, tức là khi $d$ nằm dưới $e$ nhiều nhất một bước theo mỗi hướng của lưới.
+Sự tương ứng này là tổng quát. Các ước của một số không có ước chính phương $n = p_1 \cdots p_r$ tương ứng với các tập con của $\{1, \dots, r\}$, và $d \mid e$ khi và chỉ khi tập con của $d$ nằm trong tập con của $e$. Qua tương ứng này, nghịch đảo Möbius trên các ước của $n$ là công thức bao hàm và loại trừ cho các tập con. Với một $n$ có ước chính phương lớn hơn 1, các ước tạo thành một lưới, như trong @fig:arf-divisor-lattice, và $\mu$ là tích của các hàm ứng với từng số nguyên tố. Vậy $\mu(e/d)$ khác 0 chỉ khi $e/d$ không có ước chính phương, tức là khi $d$ nằm dưới $e$ nhiều nhất một bước theo mỗi hướng của lưới.
 
 Năm 1964, Rota nhận ra rằng cả hai là trường hợp riêng của một ý tưởng. Mọi [[partial-order|tập sắp thứ tự bộ phận]] hữu hạn đều có một hàm Möbius, định nghĩa bởi một nghịch đảo giống như của @thm:arf-convolution-group, và một công thức nghịch đảo. Với các tập con của một tập, nó cho bao hàm và loại trừ, và với các ước của $n$, nó cho hàm $\mu$ cổ điển.
 

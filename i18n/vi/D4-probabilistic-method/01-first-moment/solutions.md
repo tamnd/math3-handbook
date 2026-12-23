@@ -111,7 +111,7 @@ Gọi $t$ là số nguyên nhỏ nhất lớn hơn $2 \log_2 n + 1$; nếu $t > 
 :::
 
 ::: solution exr:fmm-tournament-constant
-*Gợi ý.* Đặt $n = c k^2 2^k$ với $c = (1 + \varepsilon) \ln 2$. Như trong chứng minh, logarit của cận không vượt quá $k \ln n - \ln k! - (n - k)2^{-k}$. Ở đây $k \ln n = k^2 \ln 2 + 2k \ln k + O(k)$, $\ln k! = k \ln k - O(k)$ và $n 2^{-k} = c k^2$. Vậy logarit không vượt quá $-\varepsilon (\ln 2) k^2 + k \ln k + O(k)$, là số âm khi $k$ đủ lớn. Với $n$ lớn hơn, hàm số giảm như trước.
+*Gợi ý.* Đặt $n = c k^2 2^k$ với $c = (1 + \varepsilon) \ln 2$. Như trong chứng minh, lôgarit của cận không vượt quá $k \ln n - \ln k! - (n - k)2^{-k}$. Ở đây $k \ln n = k^2 \ln 2 + 2k \ln k + O(k)$, $\ln k! = k \ln k - O(k)$ và $n 2^{-k} = c k^2$. Vậy lôgarit không vượt quá $-\varepsilon (\ln 2) k^2 + k \ln k + O(k)$, là số âm khi $k$ đủ lớn. Với $n$ lớn hơn, hàm số giảm như trước.
 :::
 
 ::: solution exr:fmm-local-coloring
