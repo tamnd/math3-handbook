@@ -31,7 +31,7 @@ Prove @thm:essp-confining with the steps after its statement. Show that a bounde
 :::
 
 ::: exercise exr:essp-fredholm {level=2}
-Prove @prop:essp-fredholm. For $\lambda \in \sigma_d(A)$, show that the range of $A - \lambda$ is $\operatorname{ran} E(\{\lambda\})^\perp$ with the spectral theorem. For $\lambda \in \sigma_{ess}(A)$, take a singular Weyl sequence orthogonal to $\ker(A - \lambda)$, and show that the range of $A - \lambda$ cannot be closed if the kernel is finite-dimensional.
+Prove @prop:essp-fredholm. For $\lambda \in \sigma_d(A)$, show that the range of $A - \lambda$ is $\operatorname{ran} E(\{\lambda\})^\perp$ with the spectral theorem. For $\lambda \in \sigma_{ess}(A)$ with $\ker(A - \lambda)$ finite-dimensional, take a singular Weyl sequence orthogonal to $\ker(A - \lambda)$, and show that the range of $A - \lambda$ cannot be closed.
 :::
 
 ::: exercise exr:essp-sech-one {level=2}
@@ -62,7 +62,7 @@ Let $p = 3$. Write out $H(\theta)$, check part 1 of @thm:essp-floquet-bloch dire
 Weyl [@weyl1909] studied the set of limit points of the spectrum of a bounded self-adjoint $A$, together with its eigenvalues of infinite multiplicity. He proved that this set does not change when a compact self-adjoint operator is added.
 
 1. Show that this set is $\sigma_{ess}(A)$, and deduce Weyl's result from @thm:essp-weyl.
-2. Let $r_1, r_2, \ldots$ list the rationals in $[0, 1]$, and let $D$ be diagonal with the eigenvalues $r_j$. Show that $\sigma_{ess}(D) = \sigma_{ess}(M_x) = [0, 1]$ on $L^2(0, 1)$, although $D$ has only eigenvalues and $M_x$ has none.
+2. Let $r_1, r_2, \ldots$ list the rationals in $[0, 1]$, and let $D$ be diagonal with the eigenvalues $r_j$. Show that $\sigma_{ess}(D) = \sigma_{ess}(M_x) = [0, 1]$ on $L^2(0, 1)$, although $D$ has an orthonormal basis of eigenvectors and $M_x$ has no eigenvalue.
 3. Weyl also proved that $D$ can be chosen so that $M_x - U D U^{-1}$ is compact for a unitary $U$. Explain why this does not contradict @thm:essp-weyl.
 :::
 

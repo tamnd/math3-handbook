@@ -6283,6 +6283,8 @@ symbols:
         meaning: the integral of the product of the gradients of u and v, as D(u, v)
       - scope: N12
         meaning: the domain of an operator A
+      - scope: G9
+        meaning: the double of a manifold X with boundary, as D(X)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10369,6 +10371,8 @@ symbols:
         meaning: the differential expression -u'' + q u of a Sturm-Liouville operator
       - scope: N16/05-invariant-measures
         meaning: 'the odometer in base k, which adds 1 with carries to a sequence of digits'
+      - scope: G9/05-tubular-neighbourhoods
+        meaning: the reach of a submanifold of a Euclidean space
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -10556,6 +10560,9 @@ symbols:
     meaning: the connected sum of two closed surfaces
     concept: connected-sum
     volume: G5
+    local:
+      - scope: G9
+        meaning: the connected sum of two connected oriented manifolds of the same dimension
   # A8 Representations of Finite Groups, Chapter 1
   - latex: '\mathrm{GL}(.)'
     meaning: the group of the invertible linear maps of a vector space V
@@ -14559,3 +14566,15 @@ symbols:
     meaning: the limit of a bounded sequence of real numbers along an ultrafilter \omega, as \lim_\omega a_n
     concept: set-ultrafilter
     volume: G17
+  # G9 Differential Topology, Chapter 5
+  - latex: '\overline{D}_c\nu_S'
+    meaning: the set of the vectors of length at most c in the normal bundle of a submanifold S
+    volume: G9
+  - latex: '. \cup_\varphi .'
+    meaning: the space glued from two manifolds along parts of their boundaries by a diffeomorphism \varphi
+    concept: gluing-along-boundary
+    volume: G9
+  - latex: '\varrho(x, y)'
+    meaning: the radius of the circle through y that touches the tangent space of a submanifold at x
+    concept: reach-of-submanifold
+    volume: G9

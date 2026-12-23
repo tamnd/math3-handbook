@@ -8,7 +8,7 @@ Weyl [@weyl1909] proved that the limit points of the spectrum of a bounded quadr
 
 ## Where it goes
 
-Chapter 9 counts the eigenvalues below $\inf \sigma_{ess}$ by the min-max principle, and Chapter 10 finds the eigenvalues of hydrogen that @thm:essp-schrodinger allows below $0$. Chapter 12 studies the continuous spectrum on $[0, \infty)$ with wave operators. Volume C14 uses the theorem of Hunziker, van Winter and Zhislin for atoms, and N47 studies the almost Mathieu operator and random potentials, whose spectra are not unions of finitely many bands. The Fredholm theory of @sec:essp-fredholm is in N7 Chapter 9.
+Chapter 9 counts the eigenvalues below $\inf \sigma_{ess}$ by the min-max principle, and Chapter 10 finds the eigenvalues of hydrogen that @thm:essp-schrodinger allows below $0$. Chapter 12 studies the continuous spectrum on $[0, \infty)$ with wave operators. Volume C14 uses the theorem of Hunziker, van Winter and Zhislin for atoms, and N47 studies the almost Mathieu operator, whose spectrum can be a Cantor set, and random potentials. The Fredholm theory of @sec:essp-fredholm is in N7 Chapter 9.
 
 ## Other books
 
