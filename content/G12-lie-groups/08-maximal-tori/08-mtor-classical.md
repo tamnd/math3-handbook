@@ -81,5 +81,5 @@ The codimension $3$ matters. A set of codimension $2$ can cut off a loop, as a l
 ::: check chk:mtor-classical
 1. Which of the elements $R(\pi, 0)$ and $R(\pi, \frac\pi2)$ of $SO(5)$ are regular?
 2. Find $S_\alpha$, $U_\alpha$ and $K_\alpha$ for $SO(3)$, and the singular set.
-3. Compare $\dim G$ and $|W|$ for $SO(5)$ and $Sp(2)$. Which row of the table shows that the two groups are not isomorphic?
+3. Compare $\dim G$ and $|W|$ for $SO(5)$ and $Sp(2)$. Which column of the table shows that the two groups are not isomorphic?
 :::
