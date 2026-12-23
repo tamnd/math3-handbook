@@ -20,7 +20,7 @@ For $k = 2$ this is $\frac{1}{2}$. For $k = 3$ it is $\frac{6}{27} = \frac{2}{9}
 The gap has a stronger form. A hypergraph with a small positive density contains large parts that are much denser than the whole. Erdős asked for which densities this is so.
 
 ::: definition def:esst-jump (Jump)
-Let $k \ge 2$ and $0 \le \alpha < 1$. The number $\alpha$ is a **jump** for $k$ if there is a $c > 0$ with the following property. For every $\varepsilon > 0$ and every integer $m \ge k$ there is an $n_0$ such that every $k$-uniform hypergraph on $n \ge n_0$ vertices with density at least $\alpha + \varepsilon$ has a set of $m$ vertices on which its density is at least $\alpha + c$.
+Let $k \ge 2$ and $0 \le \alpha < 1$. The number $\alpha$ is a **jump** for $k$ if there is a $c > 0$ with the following property. For every $\varepsilon > 0$ and every integer $m \ge k$ there is an $n_0$. If a $k$-uniform hypergraph on $n \ge n_0$ vertices has density at least $\alpha + \varepsilon$, then it has a set of $m$ vertices on which its density is at least $\alpha + c$.
 :::
 
 The point is that $c$ does not depend on $\varepsilon$ or on $m$. The density above $\alpha$ can be as small as we like, and some subset of any fixed size is denser by a fixed amount.

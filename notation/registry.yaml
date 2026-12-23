@@ -4682,6 +4682,8 @@ symbols:
     local:
       - scope: D3/08-turan
         meaning: the Turán density of a graph H, the limit of ex(n, H) / binom(n, 2)
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the Turán density of a k-uniform hypergraph H, the limit of ex(n, H) / binom(n, k)
       - scope: P2/07-bayesian-inference
         meaning: the prior density of the parameter theta; pi(theta | x) is the posterior density given the data x
       - meaning: the Lévy-Prokhorov distance of two laws
@@ -5114,6 +5116,8 @@ symbols:
     concept: extremal-number
     volume: D3
     local:
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the largest number of edges of a k-uniform hypergraph on n vertices with no copy of the hypergraph H
       - scope: F5/03-primitive-recursion
         meaning: the exponent ex(p, x) of a prime p in x, the largest e such that p^e divides x
   - latex: 't_{.}(.)'
@@ -10553,6 +10557,9 @@ symbols:
     meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
     concept: harmonic-differential
     volume: G6
+    local:
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the blow-up of a hypergraph H, with each vertex replaced by t copies of itself, as \mathcal{H}(t)
   - latex: 'E^\star'
     meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
     concept: square-integrable-form
@@ -14139,3 +14146,11 @@ symbols:
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
+  # D7 Extremal Combinatorics, Chapter 2
+  - latex: 'K_{.}^{(.)}'
+    meaning: 'the complete k-uniform hypergraph on s vertices, as K_s^{(k)}'
+    volume: D7
+  - latex: 'K^{(.)}(.)'
+    meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
+    concept: complete-partite-hypergraph
+    volume: D7
