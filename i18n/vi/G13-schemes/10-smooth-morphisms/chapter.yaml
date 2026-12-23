@@ -1,0 +1,9 @@
+title: "Vi phân và cấu xạ trơn"
+budget: 38
+concepts: [kaehler-differentials, conormal-sheaf, sheaf-of-differentials, euler-sequence, smooth-morphism-schemes, relative-dimension, regular-scheme, etale-morphism, unramified-morphism, infinitesimal-lifting-criterion, canonical-sheaf, adjunction-formula-schemes]
+figures: [g13-smo-opening, g13-smo-kaehler, g13-smo-cusp, g13-smo-euler, g13-smo-standard, g13-smo-regular, g13-smo-etale, g13-smo-lifting, g13-smo-adjunction, g13-smo-bad-primes]
+sources: [kahler1953, illusie2025, zariski1947, grothendieck1967, grothendieck1971, minkowski1891, hartshorne1977, gortzwedhorn2010, vakil2025, matsumura1986, stacksproject2026, mathlib2026]
+source: content/G13-schemes/10-smooth-morphisms/chapter.yaml
+source_hash: "c96e2478"
+translator: agent
+reviewed_by: ""

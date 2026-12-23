@@ -1,0 +1,5 @@
+title: "Restriction of the Fourier transform and the Stein-Tomas theorem"
+budget: 29
+concepts: [restriction-problem-fourier, extension-operator-fourier, tt-star-method, knapp-example, stein-tomas-theorem, bochner-riesz-mean]
+figures: [n13-hrs-opening, n13-hrs-knapp, n13-hrs-diagram, n13-hrs-pieces, n13-hrs-schrodinger, n13-hrs-plane, n13-hrs-circle, n13-hrs-extension]
+sources: [stein1993, mattila2015, demeter2020, fefferman1970, tomas1975, strichartz1977, keeltao1998, zygmund1974, carlesonsjolin1972, bourgain1991, bourgaindemeter2015, guth2016, wangwu2024, foschi2007, mathlib2026]
