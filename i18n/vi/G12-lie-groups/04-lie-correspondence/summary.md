@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G12-lie-groups/04-lie-correspondence/summary.md
-source_hash: "c90622cb"
+source_hash: "a2e905a2"
 translator: agent
 reviewed_by: ""
 ---
