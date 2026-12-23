@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Từ đây trở đi $\mathcal{H}$ là khả ly. Mục đích là biến độ đo giá trị phép chiếu thành phép tương đương unita của @eq:spbd-laplacian-symbol. Bước đầu tiên là một vectơ nhìn thấy toàn bộ $A$.
+Từ đây trở đi $\mathcal{H}$ là khả li. Mục đích là biến độ đo giá trị phép chiếu thành phép tương đương unita của @eq:spbd-laplacian-symbol. Bước đầu tiên là một vectơ nhìn thấy toàn bộ $A$.
 
 ::: definition def:spbd-cyclic (Vectơ cyclic)
 Cho $A \in B(\mathcal{H})$ tự liên hợp, và cho $x \in \mathcal{H}$. Bao tuyến tính đóng $\mathcal{H}_x$ của $x, A x, A^2 x, \dots$ là không gian con cyclic của $x$. Vectơ $x$ là một **vectơ cyclic** của $A$ nếu $\mathcal{H}_x = \mathcal{H}$.
@@ -27,7 +27,7 @@ Cho $z_1, z_2, \dots$ trù mật trong $\mathcal{H}$. Giả sử $x_1, \dots, x_
 Trên một không gian con cyclic, $A$ là một phép nhân. Cho $x$ là một vectơ cyclic và $\mu = \mu_x$. Với $f \in B_b(K)$, đặt $V f = f(A) x$. Theo phần 2 của @thm:spbd-borel-calculus, $\lVert V f \rVert^2 = \int |f|^2 \, d\mu$, nên $V$ bảo toàn chuẩn của $L^2(\mu)$, và nó mở rộng thành một phép đẳng cự từ $L^2(\mu)$ vào $\mathcal{H}$, vì các hàm bị chặn trù mật trong $L^2(\mu)$. Ảnh của nó đóng và chứa mọi $p(A) x$, nên ảnh là $\mathcal{H}_x = \mathcal{H}$, và $V$ là unita. Vì $A f(A) x = (\lambda f)(A) x$, $V^{-1} A V$ là phép nhân với $\lambda$ trên $L^2(\mu)$.
 
 ::: theorem thm:spbd-multiplication-form (Dạng nhân của định lý phổ)
-Cho $\mathcal{H}$ khả ly và $A \in B(\mathcal{H})$ tự liên hợp.
+Cho $\mathcal{H}$ khả li và $A \in B(\mathcal{H})$ tự liên hợp.
 
 1. Có các độ đo Borel hữu hạn $\mu_1, \mu_2, \dots$ trên $\sigma(A)$ và một toán tử unita $V \colon \bigoplus_n L^2(\mu_n) \to \mathcal{H}$ sao cho $V^{-1} A V$ là phép nhân với $\lambda$ trên mỗi hạng tử.
 2. Có một không gian độ đo hữu hạn $(X, \mu)$, một hàm thực đo được bị chặn $g$ trên $X$ và một toán tử unita $W \colon L^2(X, \mu) \to \mathcal{H}$ với $W^{-1} A W = M_g$.

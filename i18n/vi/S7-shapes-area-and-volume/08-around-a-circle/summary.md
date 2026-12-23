@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S7-shapes-area-and-volume/08-around-a-circle/summary.md
-source_hash: "4d55c605"
+source_hash: "9374a376"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,4 +25,4 @@ reviewed_by: ""
 | $d$ | đường kính của một hình tròn | @sec:circum-parts |
 | $C$ | chu vi của một hình tròn | @sec:circum-measure |
 | $\pi$ | số pi, chu vi của một hình tròn chia cho đường kính của nó, khoảng 3.14 | @sec:circum-pi |
-| $\approx$ | xấp xỉ bằng | @sec:circum-pi |
+| $a \approx b$ | $a$ xấp xỉ bằng $b$ | @sec:circum-pi |

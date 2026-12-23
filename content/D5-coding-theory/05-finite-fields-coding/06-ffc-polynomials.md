@@ -19,7 +19,7 @@ Here $r_{i+1} = 0$ or $\deg r_{i+1} < \deg r_i$. The algorithm ends with $r_{h+1
 6. | return the rows
 :::
 
-::: proposition prop:ffc-euclid-degrees (Degrees in Euclid's algorithm)
+::: proposition prop:ffc-euclid-degrees (Degrees in Euclid's algorithm) {lean="none: an invariant of the steps of the extended Euclidean algorithm for the degrees of the cofactors; Mathlib has no such statement"}
 Let $b \ne 0$. Then $r_i = s_i a + t_i b$ for $0 \le i \le h + 1$. If also $a \ne 0$ and $\deg a \ge \deg b$, then
 $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{for } 1 \le i \le h + 1 . $$
 :::

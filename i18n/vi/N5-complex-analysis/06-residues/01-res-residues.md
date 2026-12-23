@@ -1,7 +1,7 @@
 ---
 title: Thặng dư
 source: content/N5-complex-analysis/06-residues/01-res-residues.md
-source_hash: "2837f6f6"
+source_hash: "dd854699"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ vì $a_k^4 = -1$. Tại $a_0 = e^{i\pi/4} = \frac{1 + i}{\sqrt2}$ thặng dư l�
 
 ## Cực điểm cấp cao hơn
 
-::: proposition prop:res-higher-pole (Thặng dư tại cực điểm cấp $m$)
+::: proposition prop:res-higher-pole (Thặng dư tại cực điểm cấp $m$) {lean="none: needs the iterated derivatives of a removable extension and the limit of these derivatives; the proof is long"}
 Nếu $f$ có một cực điểm cấp $m$ tại $a$, thì
 $$ \operatorname{Res}(f, a) = \frac{1}{(m - 1)!} \lim_{z \to a} \frac{d^{m-1}}{dz^{m-1}} \big( (z - a)^m f(z) \big) . $$ {#eq:res-higher-pole}
 :::

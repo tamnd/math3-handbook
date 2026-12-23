@@ -10,7 +10,7 @@ By @lem:rmc-sum the sum of $c$ over the whole space is the coefficient of $x_1 x
 $$ Q_S(b) = \{ x \in \mathbb{F}_2^m : x_i = b_i \text{ for all } i \notin S \} . $$ {#eq:rmc-subcube}
 The coordinates in $S$ are free, so $Q_S(b)$ has $2^{|S|}$ points. There are $2^{m - |S|}$ choices of $b$. The sets $Q_S(b)$ for these $b$ are disjoint and cover all points.
 
-::: proposition prop:rmc-votes (The votes)
+::: proposition prop:rmc-votes (The votes) {lean="none: needs the sums of monomials over the subcubes; the proof is long"}
 Let $c$ be the word of the reduced polynomial $\sum_T a_T x_T$. Let $S$ be a set such that $a_T = 0$ for every $T$ that contains $S$ and is larger than $S$. Then for each of the $2^{m - |S|}$ points $b$
 $$ \sum_{x \in Q_S(b)} c(x) = a_S . $$ {#eq:rmc-votes}
 :::
@@ -59,7 +59,7 @@ for s := r; s >= 0; s-- {
 }
 ```
 
-::: theorem thm:rmc-majority (Reed's algorithm corrects up to half the distance)
+::: theorem thm:rmc-majority (Reed's algorithm corrects up to half the distance) {lean="none: rests on prop:rmc-votes"}
 Let $0 \le r < m$, and let $c \in \operatorname{RM}(r, m)$. If $y$ differs from $c$ in at most $2^{m-r-1} - 1$ positions, then @alg:rmc-majority returns the coefficients of $c$.
 :::
 

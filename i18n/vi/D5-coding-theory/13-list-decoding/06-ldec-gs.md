@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Guruswami-Sudan"
 source: content/D5-coding-theory/13-list-decoding/06-ldec-gs.md
-source_hash: "2213ff14"
+source_hash: "d7e42e23"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Vậy $D \le rn - 1$ và $t \le n$.
 
 Theo @prop:ldec-hasse-conditions, có $nr(r + 1)/2$ phương trình, và số ẩn nhiều hơn số đó. Vậy có một nghiệm $Q \ne 0$ theo @thm:rank-nullity-maps.
 
-::: definition def:ldec-gs (Thuật toán Guruswami-Sudan)
+::: definition def:ldec-gs (Thuật toán Guruswami-Sudan) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
 Cho $2 \le k \le n$ và $r \ge 1$. **Thuật toán Guruswami-Sudan** với bội $r$ cho $\operatorname{RS}_q[n, k]$ là @alg:ldec-gs.
 :::
 
@@ -53,7 +53,7 @@ Viết $a = k - 1$. Số nguyên $t^2 - na$ ít nhất bằng 1, nên $1 \le r \
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
 :::
 
-::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan)
+::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan) {lean="none: rests on prop:ldec-hasse-conditions"}
 Cho $2 \le k \le n \le q$.
 
 1. Với mọi $r \ge 1$ và $y \in \mathbb{F}_q^n$, thuật toán Guruswami-Sudan trả về đúng các đa thức $f$ bậc nhỏ hơn $k$ mà $f(\alpha_i) \ne y_i$ với nhiều nhất $n - t$ chỉ số $i$. Có nhiều nhất $\deg_y Q \le D/(k - 1)$ đa thức như vậy.

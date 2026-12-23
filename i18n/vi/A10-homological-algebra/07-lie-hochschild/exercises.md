@@ -23,7 +23,7 @@ Cho $A = k \times k$ với cơ sở $1$ và $e = (1, 0)$. Cho một biến dạn
 :::
 
 ::: exercise exr:lieh-commutator {level=2}
-Tính $\dim H^1(\mathfrak{g}, k)$ với đại số Lie gồm mọi ma trận $n \times n$, và với đại số Lie gồm các ma trận tam giác trên chặt, với $n \geq 2$.
+Tính $\dim H^1(\mathfrak{g}, k)$ với đại số Lie gồm mọi ma trận $n \times n$, và với đại số Lie gồm các ma trận tam giác trên ngặt, với $n \geq 2$.
 :::
 
 ::: exercise exr:lieh-inner {level=2}

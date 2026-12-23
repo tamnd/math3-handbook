@@ -21,7 +21,7 @@ is holomorphic and injective on $U$ with $|g_0| \le 1$. It is not constant, so $
 
 ## A largest derivative
 
-::: proposition prop:rmt-extremal (The extremal map)
+::: proposition prop:rmt-extremal (The extremal map) {lean="none: rests on thm:rmt-injective-limit"}
 Let $M = \sup \{ |g'(a)| : g \in \mathcal{S}_a \}$. Then $0 < M < \infty$, and there is $f \in \mathcal{S}_a$ with $|f'(a)| = M$.
 :::
 
@@ -33,7 +33,7 @@ Choose $g_n \in \mathcal{S}_a$ with $|g_n'(a)| \to M$. The family $\mathcal{S}_a
 
 ## The extremal map is onto
 
-::: proposition prop:rmt-onto (The extremal map is onto)
+::: proposition prop:rmt-onto (The extremal map is onto) {lean="none: needs the square root trick of Koebe with a computation of the derivative; the proof is long"}
 Let $f \in \mathcal{S}_a$ with $|f'(a)| = M$. Then $f(U) = \mathbb{D}$.
 :::
 

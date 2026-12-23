@@ -14,7 +14,7 @@ Let $r \ge 2$, and let $H$ be an $r \times n$ matrix whose columns are one vecto
 
 The definition leaves a choice: the order of the columns and the vector in each class. Another choice permutes the positions and multiplies them by nonzero scalars, so it gives an equivalent code (@def:lcod-equivalent). For $r = 1$ the matrix would be $[\, a \,]$ with $n = 1$, and the code would be $\{0\}$. We leave this case out.
 
-::: theorem thm:hgol-hamming-perfect (Hamming codes are perfect)
+::: theorem thm:hgol-hamming-perfect (Hamming codes are perfect) {lean="none: the dimension, the distance and the ball count of a check matrix with one column for each projective point; the proof is long"}
 Let $r \ge 2$ and $n = (q^r - 1)/(q - 1)$. The code $\operatorname{Ham}(r, q)$ is an $[n, n - r, 3]_q$ code, and it is perfect with radius 1.
 :::
 

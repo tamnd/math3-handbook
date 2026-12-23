@@ -2977,6 +2977,7 @@
     vi: đánh số Gödel
   forms:
     en: [Gödel number, Gödel numbers]
+    vi: [số Gödel]
   home: F2/11-incompleteness/01-inc-numbering
   prerequisites: [first-order-formula, first-order-derivation, fundamental-theorem-of-arithmetic]
 - id: godel-beta-function
@@ -2993,6 +2994,7 @@
     vi: hàm biểu diễn được
   forms:
     en: [representable functions, represents]
+    vi: [biểu diễn]
   home: F2/11-incompleteness/03-inc-representable
   prerequisites: [robinson-arithmetic, godel-beta-function]
 - id: diagonal-lemma

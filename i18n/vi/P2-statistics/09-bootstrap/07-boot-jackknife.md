@@ -1,7 +1,7 @@
 ---
 title: Phương pháp jackknife
 source: content/P2-statistics/09-bootstrap/07-boot-jackknife.md
-source_hash: "51ed4dcc"
+source_hash: "f2ac792a"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Các ước lượng bỏ một của dữ liệu giấc ngủ. Trên: mười t
 
 @fig:boot-jackknife cho thấy vấn đề. Mọi trung vị bỏ một của dữ liệu giấc ngủ đều bằng 1.3, nên $v_J = 0$, trong khi sai số chuẩn bootstrap là 0.229. Nguyên nhân mang tính tổng quát.
 
-::: proposition prop:boot-jackknife-median (Jackknife của trung vị)
+::: proposition prop:boot-jackknife-median (Jackknife của trung vị) {lean="none: needs the law of the difference of two order statistics of a uniform sample; Mathlib does not have it"}
 Cho $n = 2m$, cho $\hat\theta$ là trung vị, và cho $D = X_{(m+1)} - X_{(m)}$. Khi đó $v_J = \frac{n-1}{4} D^2$. Nếu các $X_i$ có phân phối đều trên $(0, 1)$, thì $P(D > d) = (1 - d)^n$ với $0 \le d \le 1$, và $n v_J$ hội tụ theo phân phối tới $\frac{E^2}{4}$ với $E$ có phân phối mũ trung bình 1. Giá trị đúng là hằng số $\frac14$, phương sai của phân phối giới hạn của $\sqrt n (\hat\theta - \frac12)$.
 :::
 

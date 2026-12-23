@@ -308,6 +308,8 @@ symbols:
     concept: vector-space
     volume: A1
     local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the positive definite symmetric real n x n matrices with the affine-invariant metric
       - scope: C3/11-gmres
         meaning: the set P_k^0 of the real polynomials p of degree at most k with p(0) = 1
       - scope: N9/07-separation-eigenfunctions
@@ -1227,6 +1229,8 @@ symbols:
         meaning: 'the multiplicity of the interpolation polynomial at the received points'
       - scope: G7/08-divisors-riemann-roch
         meaning: a repartition, a family (r_p) of rational functions, one for each point of a curve
+      - scope: S7/08-around-a-circle
+        meaning: the radius of a circle
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1949,6 +1953,9 @@ symbols:
     meaning: is equinumerous to, as in A \approx B when there is a bijection from A to B
     concept: equinumerous
     volume: F1
+    local:
+      - scope: S7/08-around-a-circle
+        meaning: is about equal to, as in a \approx b
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -2008,6 +2015,8 @@ symbols:
     local:
       - scope: A9
         meaning: the bilinear form on the dual space of H that comes from the Killing form
+      - scope: G8/12-bochner-method
+        meaning: the inner product of two forms in L^2, the integral of their inner product at each point
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -2154,6 +2163,8 @@ symbols:
         meaning: the length of a curve c in a metric space, the supremum over partitions, as L(c)
       - scope: T3/04-characters-l-functions
         meaning: the L-function of a character chi modulo q, as L(s, \chi)
+      - scope: S24/01-twelve-functions
+        meaning: the logistic function 1/(1 + e^(-x))
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3432,6 +3443,8 @@ symbols:
         meaning: the polynomial of a curve y^2 = h(x)
       - scope: C6/07-wavelets
         meaning: the low-pass filter of the scaling function
+      - scope: S7/10-volume-of-boxes
+        meaning: the height of a box
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4648,6 +4661,9 @@ symbols:
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
     volume: T1
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the symmetry of a symmetric space at the point p
   - latex: 'n\#'
     meaning: the primorial, the product of the primes p at most n
     concept: primorial
@@ -4691,6 +4707,8 @@ symbols:
         meaning: a conjugation, a conjugate linear isometry with C^2 = 1
       - scope: G12/06-representations-su2
         meaning: 'the Casimir element X_1^2 + X_2^2 + X_3^2 of SU(2)'
+      - scope: S7/08-around-a-circle
+        meaning: the circumference of a circle
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -5064,6 +5082,8 @@ symbols:
         meaning: the Dirichlet eigenvalue number k, in increasing order with repetition, as \lambda_k
       - scope: N11/08-eigenvalue-problems
         meaning: the eigenvalue number k of a symmetric elliptic operator, in increasing order with repetition, as \lambda_k
+      - scope: G8/12-bochner-method
+        meaning: the least positive eigenvalue of -\Delta on a compact Riemannian manifold, as \lambda_1
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5483,6 +5503,8 @@ symbols:
         scope: G4/10-de-rham
       - scope: G5
         meaning: the n-th Betti number b_n(X) of a space, the rank of H_n(X)
+      - scope: G8/12-bochner-method
+        meaning: the k-th Betti number b_k(M) of a manifold, the dimension of H^k(M)
   - latex: '\operatorname{MSE}_{.}(.)'
     meaning: the mean squared error of an estimator T of g(\theta), the mean of (T - g(\theta))^2 under P_\theta
     concept: mean-squared-error
@@ -6205,6 +6227,8 @@ symbols:
         scope: N7
       - scope: G7
         meaning: the dual variety of an irreducible projective variety X, the closure of the set of its tangent hyperplanes
+      - scope: G8/11-symmetric-spaces
+        meaning: the Killing field on G/K of an element X of the Lie algebra of G
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -6898,6 +6922,8 @@ symbols:
         meaning: the number 1 - n/q, where q is the exponent of the data
       - scope: T3/06-zero-free-regions
         meaning: '\sigma - 1, the distance from the line \sigma = 1'
+      - scope: G8/12-bochner-method
+        meaning: the codifferential of forms on a Riemannian manifold, the adjoint of d
       - scope: T3/10-large-sieve
         meaning: 'the least distance of the points on the circle'
   - latex: '\tau F'
@@ -7503,6 +7529,8 @@ symbols:
     local:
       - scope: A10/10-grothendieck-spectral-sequence
         meaning: 'the presheaf of the groups H^q(V, F) of a sheaf F'
+      - scope: G8/12-bochner-method
+        meaning: the space H^k(M) of the harmonic k-forms of a Riemannian manifold M
   - latex: '\mathcal{H}^{.}_{.}'
     meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
     concept: hausdorff-measure
@@ -9361,6 +9389,8 @@ symbols:
         meaning: the Cayley transform (A - i)(A + i)^(-1) of a symmetric operator A
       - scope: T5/09-witt-vectors
         meaning: the Verschiebung of Witt vectors, the shift of the components by one place to the right
+      - scope: S7/10-volume-of-boxes
+        meaning: the volume of a solid
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -10971,6 +11001,8 @@ symbols:
         meaning: 'the differential of a complex'
       - scope: G13/10-smooth-morphisms
         meaning: 'the universal derivation B -> \Omega_{B/A}'
+      - scope: S7/08-around-a-circle
+        meaning: the diameter of a circle
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -11310,6 +11342,9 @@ symbols:
     meaning: the distance of the center of mass of a top from its fixed point
     concept: heavy-top
     volume: C8
+    local:
+      - scope: S7/10-volume-of-boxes
+        meaning: the length of a box
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -11592,6 +11627,8 @@ symbols:
     local:
       - scope: G7/08-divisors-riemann-roch
         meaning: the repartitions in R(D), those whose poles the divisor D allows
+      - scope: G8/12-bochner-method
+        meaning: the curvature term of the formula of Weitzenböck for k-forms
   - latex: '\mathcal{T}(.)'
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
@@ -11615,6 +11652,9 @@ symbols:
     meaning: the number of errors
     concept: bounded-distance-decoding
     volume: D5
+    local:
+      - scope: S7/10-volume-of-boxes
+        meaning: the width of a box
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -12878,6 +12918,39 @@ symbols:
   - latex: 'K_{a,b}'
     meaning: 'the flat Klein bottle whose double cover is the rectangular torus with the sides a and b'
     volume: G8
+  # G8 Riemannian Geometry, Chapter 11
+  - latex: '\tau_t'
+    meaning: the transvection of a symmetric space by t along a geodesic
+    concept: transvection-symmetric-space
+    volume: G8
+  - latex: '\mathfrak{g}^*'
+    meaning: the Lie algebra k + i p of the dual of a symmetric pair with the Lie algebra k + p
+    concept: duality-symmetric-spaces
+    volume: G8
+  - latex: '\mathcal{P}_n^1'
+    meaning: the positive definite symmetric real n x n matrices with determinant 1
+    concept: affine-invariant-metric
+    volume: G8
+  - latex: '\mathfrak{a}'
+    meaning: a maximal abelian subspace of the part p of a symmetric pair
+    concept: rank-symmetric-space
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 12
+  - latex: '\Delta_H'
+    meaning: 'the Hodge Laplacian d\delta + \delta d on forms, equal to -\Delta on functions'
+    concept: hodge-laplacian
+    volume: G8
+  - latex: '\nabla^2_{., .}'
+    meaning: 'the second covariant derivative of a tensor in the direction of two fields X and Y'
+    concept: rough-laplacian
+    volume: G8
+  - latex: '\nabla^* \nabla'
+    meaning: 'the rough Laplacian, minus the trace of the second covariant derivative'
+    concept: rough-laplacian
+    volume: G8
+  - latex: '\Xi \omega'
+    meaning: 'the action of an element \Xi of the second exterior power of a tangent space on a form \omega'
+    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
@@ -13595,9 +13668,15 @@ symbols:
   - latex: '\mathfrak{k}'
     meaning: 'the Lie algebra of the maximal compact subgroup K, the skew-Hermitian matrices in the Lie algebra of G'
     volume: G12
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the Lie algebra of the subgroup K of a symmetric pair (G, K), the eigenspace of the involution for the eigenvalue 1
   - latex: '\mathfrak{p}'
     meaning: 'the space of the Hermitian matrices in the Lie algebra of a group of matrices G'
     volume: G12
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the eigenspace of the involution of a symmetric pair for the eigenvalue -1, the tangent space of G/K
   # T3 Chapter 7 The explicit formula
   - latex: '\psi_0(.)'
     meaning: the sum of Lambda(n) over n < x with half of the term at x

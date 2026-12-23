@@ -3852,7 +3852,7 @@ A10 fixed these words from its plan, before its chapters. The words of A6, F6, G
 | skyscraper sheaf; soft sheaf; global section; gluing axiom; associated sheaf | bó chọc trời; bó mềm; lát cắt toàn cục; tiên đề dán; bó hóa của tiền bó |
 | perfect ring; semiprimary ring; monomial algebra | vành hoàn chỉnh; vành nửa nguyên sơ; đại số đơn thức |
 | coeffaceable functor; universal delta functor; divisible group | hàm tử đối xóa được; $\delta$-hàm tử phổ dụng; nhóm chia được |
-| exponential sequence; principal logarithm; irreducible space | dãy mũ; logarit chính; không gian bất khả quy |
+| exponential sequence; principal logarithm; irreducible space | dãy mũ; lôgarit chính; không gian bất khả quy |
 | splitting; splice of two sequences; Ext algebra; pushout; pullback | phép chẻ; dãy ghép; đại số Ext; đối tích thớ; tích thớ |
 | regular sequence; Koszul homology; graded Betti numbers; Hilbert series | dãy chính quy; đồng điều Koszul; các số Betti phân bậc; chuỗi Hilbert |
 | twisted cubic; pivot; depth; finite length; invariant factors | đường bậc ba xoắn; phần tử trụ; độ sâu; độ dài hữu hạn; nhân tử bất biến |
@@ -3912,7 +3912,7 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình triệt tiêu (VMO) |
 | sharp maximal function; good lambda inequality | hàm cực đại sharp (dấu $\sharp$); bất đẳng thức lambda tốt |
 | Carleson measure; paraproduct | độ đo Carleson; tích para (một phần của tích $fg$) |
-| commutator with a function | giao hoán tử với một hàm; hoán tử stays for groups |
+| commutator with a function | hoán tử với một hàm |
 | H¹ atom; atomic decomposition; real Hardy space | nguyên tử H¹; phân tích nguyên tử; không gian Hardy thực |
 | grand maximal function; duality of H¹ and BMO; div-curl theorem | hàm cực đại lớn; đối ngẫu giữa H¹ và BMO; định lý div-curl |
 | weight function; weighted inequality; Muckenhoupt weight; A_p weight | hàm trọng; bất đẳng thức có trọng; trọng Muckenhoupt; trọng A_p |

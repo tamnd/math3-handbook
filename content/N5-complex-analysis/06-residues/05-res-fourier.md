@@ -62,7 +62,7 @@ Near $c$, $f(z) = \frac{b}{z - c} + g(z)$ with $g$ holomorphic, so $|g| \le K$ o
 
 A half circle collects half of the residue. @exr:res-small-arc treats arcs of other angles.
 
-::: proposition prop:res-dirichlet-integral (The Dirichlet integral)
+::: proposition prop:res-dirichlet-integral (The Dirichlet integral) {lean="none: the Dirichlet integral is not in Mathlib; the proof with an indented contour is long"}
 $$ \int_0^\infty \frac{\sin x}{x} \, dx = \lim_{R \to \infty} \int_0^R \frac{\sin x}{x} \, dx = \frac{\pi}{2} . $$
 :::
 
