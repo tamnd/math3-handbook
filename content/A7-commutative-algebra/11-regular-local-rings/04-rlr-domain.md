@@ -21,6 +21,9 @@ Let $i \le s$. A prime that contains the intersection $J$ contains $\mathfrak{m}
 Put $x = y + z$. Since $z \in \mathfrak{m}^2$, $x \notin \mathfrak{m}^2$. For $i \le s$ we have $y \in \mathfrak{p}_i$ and $z \notin \mathfrak{p}_i$. For $i > s$ we have $z \in \mathfrak{p}_i$ and $y \notin \mathfrak{p}_i$. In both cases $x \notin \mathfrak{p}_i$.
 :::
 
+::: lean lem:rlr-avoid
+:::
+
 ## The theorem
 
 ::: theorem thm:rlr-domain (Regular local rings are domains)
@@ -37,6 +40,9 @@ Let $d \ge 1$. Then $\operatorname{edim} A = d \ne 0$, so $\mathfrak{m} \ne \mat
 Put $B = A/(x)$. A prime $\mathfrak{p}$ with $\dim A/\mathfrak{p} = d$ is minimal, so it does not contain $x$, and $\dim B = d - 1$ by @prop:hsam-hypersurface. By @lem:rlr-cut also $\operatorname{edim} B = d - 1$. So $B$ is regular, and by induction it is a domain. Hence $(x)$ is a prime ideal of $A$.
 
 The prime $(x)$ contains a minimal prime $\mathfrak{p}$ of $A$, and $x \notin \mathfrak{p}$. Let $a \in \mathfrak{p}$. Then $a = xb$ for some $b \in A$. As $\mathfrak{p}$ is prime and $x \notin \mathfrak{p}$, $b \in \mathfrak{p}$. So $\mathfrak{p} = x\mathfrak{p} \subseteq \mathfrak{m}\mathfrak{p}$, and $\mathfrak{p} = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama). Since $0$ is a prime ideal, $A$ is a domain.
+:::
+
+::: lean thm:rlr-domain
 :::
 
 The converse is false: the local ring of the cusp at the origin is a domain and is not regular. The theorem has a meaning for geometry. If two components of a variety pass through a point, then the local ring at this point has two minimal primes, so it is not regular.

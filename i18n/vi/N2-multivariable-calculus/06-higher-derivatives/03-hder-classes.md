@@ -1,7 +1,7 @@
 ---
 title: Các lớp $C^k$ và $C^\infty$
 source: content/N2-multivariable-calculus/06-higher-derivatives/03-hder-classes.md
-source_hash: "af77162e"
+source_hash: "b5d5d104"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong N1, một hàm một biến thuộc lớp $C^k$ khi nó có $k$ đạo hà
 
 ::: definition def:class-ck-rn (Các lớp $C^k$ trên một tập mở)
 Cho $U \subseteq \mathbb{R}^n$ mở và $k \ge 0$ là một số nguyên. Một hàm $f \colon U \to \mathbb{R}$ thuộc lớp $C^k$ trên $U$ khi mọi đạo hàm riêng cấp không quá $k$ của nó tồn tại và liên tục trên $U$. Nó thuộc lớp $C^\infty$, hay trơn, khi nó thuộc lớp $C^k$ với mọi $k$. Một ánh xạ $\mathbf{f} \colon U \to \mathbb{R}^m$ thuộc lớp $C^k$ khi mỗi thành phần của nó thuộc lớp đó. Ta viết $C^k(U)$ cho tập các hàm này.
+:::
+
+::: lean def:class-ck-rn
 :::
 
 Với $k = 0$ lớp này gồm các hàm liên tục, và với $k = 1$ nó là lớp của @def:class-c1-rn. Mỗi hàm thuộc lớp $C^1$ đều khả vi (@thm:c1-implies-differentiable), và một hàm khả vi thì liên tục. Áp dụng điều này cho các đạo hàm riêng cấp $k - 1$ cho thấy các lớp tạo thành một bậc thang, như với một biến:

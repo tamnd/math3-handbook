@@ -10,10 +10,16 @@ On $\mathbb{R}^2$ and $\mathbb{C}^2$ there is a distance. Over the algebraic clo
 For $n \geq 0$, **affine $n$-space** over $k$ is the set $\mathbb{A}^n = k^n$ of the points $a = (a_1, \dots, a_n)$ with $a_i \in k$. The polynomials $f \in k[x_1, \dots, x_n]$ are its functions, with the value $f(a)$ at the point $a$. We call $\mathbb{A}^1$ the affine line and $\mathbb{A}^2$ the affine plane.
 :::
 
+::: lean def:avar-affine-space
+:::
+
 Recall from A4, @def:noeth-variety, the zero set $V(S)$ of a set $S$ of polynomials and the ideal $I(X)$ of a set $X$ of points. An affine variety is a set $V(S)$, and it may be empty or have several pieces. In this chapter "variety" means "affine variety".
 
 ::: definition def:avar-topology (Zariski topology of a variety)
 The Zariski topology of $\mathbb{A}^n$ is the topology in which the closed sets are the affine varieties in $\mathbb{A}^n$. The **Zariski topology of a variety** $X \subseteq \mathbb{A}^n$ is its topology as a subspace. A closed subset of $X$ is called a closed subvariety of $X$, or a subvariety.
+:::
+
+::: lean def:avar-topology
 :::
 
 This is a topology. The sets $\emptyset = V(1)$ and $\mathbb{A}^n = V(0)$ are closed. The union of two closed sets is closed, since $V(J) \cup V(J') = V(JJ')$ (A4, @prop:noeth-variety-operations). An intersection of any family is closed: a point lies in every $V(J_i)$ exactly when it is a zero of all polynomials in all the $J_i$. As $X$ is itself closed, its closed subsets are the varieties contained in $X$.
@@ -51,6 +57,9 @@ Closed sets are therefore small, and open sets are large. In the line two comple
 
 ::: definition def:avar-irreducible (Irreducible variety)
 An affine variety $X$ is an **irreducible variety** if it is an irreducible topological space: $X \neq \emptyset$, and $X$ is not a union of two closed subsets that both differ from $X$.
+:::
+
+::: lean def:avar-irreducible
 :::
 
 This is A7, @def:prsp-irreducible, for the Zariski topology. A line is irreducible, and the two axes $V(xy) = V(x) \cup V(y)$ are not.

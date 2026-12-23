@@ -12,6 +12,9 @@ In this section $f \in L^2(\mathbb{R})$, and $\hat f$ is its transform $\mathcal
 Let $W > 0$. A function $f \in L^2(\mathbb{R})$ is **band-limited** to $[-\frac W2, \frac W2]$ if $\hat f(\xi) = 0$ for almost every $\xi$ with $|\xi| > \frac W2$. The **Nyquist rate** of $f$ is the smallest $W \ge 0$ with this property.
 :::
 
+::: lean def:psum-band-limited
+:::
+
 The Nyquist rate is twice the highest frequency in $f$, and it counts samples per unit of time. We use the same word for a finite sum of waves $\cos 2\pi\nu x$ and $\sin 2\pi\nu x$. Such a sum is not in $L^2(\mathbb{R})$, but its frequencies can be read off, and its Nyquist rate is twice the largest one.
 
 A band-limited function is smooth, up to a change on a null set. By the Cauchy-Schwarz inequality $\int |\hat f| \le \sqrt W \, \lVert \hat f \rVert_2$, so $\hat f$ is integrable. By @thm:plch-plancherel the inverse transform is then given by the integral, and

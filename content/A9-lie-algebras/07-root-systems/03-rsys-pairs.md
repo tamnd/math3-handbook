@@ -33,6 +33,9 @@ $$ \frac{\langle\beta, \alpha\rangle}{\langle\alpha, \beta\rangle} = \frac{(\bet
 So $\langle\alpha, \beta\rangle$ is the factor of smaller absolute value. The product is $p \in \{1, 2, 3\}$. These numbers have only the factorization $1 \cdot p$ into positive integers. So $\langle\alpha, \beta\rangle = \pm1$ and $\langle\beta, \alpha\rangle = \pm p$ with the same sign, and the ratio is $p$. From $\cos\theta = \pm\tfrac12\sqrt p$ we get the angles $60^\circ$, $45^\circ$, $30^\circ$ for the sign $+$ and $120^\circ$, $135^\circ$, $150^\circ$ for the sign $-$.
 :::
 
+::: lean prop:rsys-pairs
+:::
+
 @fig:rsys-angles draws the seven rows. For orthogonal roots each ratio of lengths needs its own look. In $A_1 \times A_1$ it can be any positive number. In $B_2$ two orthogonal roots have equal lengths. Now take the root system of $\mathfrak{so}_7$, with the roots $\pm\varepsilon_i$ and $\pm\varepsilon_i \pm \varepsilon_j$ in $\mathbb{R}^3$ (called $B_3$ in Section 7.9). There the roots $\varepsilon_1$ and $\varepsilon_2 + \varepsilon_3$ are orthogonal with the ratio $\sqrt2$ of the lengths.
 
 ::: figure fig:rsys-angles {fig=a9-rsys-angles width=1}
@@ -54,6 +57,9 @@ Let $\alpha, \beta \in \Phi$ with $\beta \neq \pm\alpha$.
 2. Apply part 1 to $\alpha$ and $-\beta$.
 :::
 
+::: lean cor:rsys-difference
+:::
+
 The converse of part 1 is false. In $B_2$ the roots $\varepsilon_1$ and $\varepsilon_2$ are orthogonal, and both $\varepsilon_1 - \varepsilon_2$ and $\varepsilon_1 + \varepsilon_2$ are roots.
 
 In Chapter 6 the representations of $\mathfrak{sl}_2$ showed that root strings have no gaps. Now we get this from the axioms.
@@ -66,6 +72,9 @@ Let $\alpha, \beta \in \Phi$ with $\beta \neq \pm\alpha$. The integers $i$ with 
 No vector $\beta + i\alpha$ is a multiple of $\alpha$. Let $q$ and $-r$ be the largest and the smallest $i$ with $\beta + i\alpha \in \Phi$. They exist since $\Phi$ is finite, and $-r \leq 0 \leq q$ since $\beta$ is a root. Suppose that some number between them is missing. Then there are integers $a < b$ with $\beta + a\alpha$ and $\beta + b\alpha$ in $\Phi$, and with $\beta + (a + 1)\alpha$ and $\beta + (b - 1)\alpha$ not in $\Phi$. By @cor:rsys-difference, $(\beta + a\alpha, \alpha) \geq 0$ and $(\beta + b\alpha, \alpha) \leq 0$. But $(\beta + b\alpha, \alpha) - (\beta + a\alpha, \alpha) = (b - a)(\alpha, \alpha) > 0$, a contradiction.
 
 The reflection $s_\alpha$ sends $\beta + i\alpha$ to $\beta - (\langle\beta, \alpha\rangle + i)\alpha$. It maps the string to itself and reverses the order, so it sends the end $i = q$ to the end $i = -r$. This gives $\langle\beta, \alpha\rangle + q = r$. For the length, let $\gamma = \beta - r\alpha$ be the first root of the string. The string of $\gamma$ is the same set and starts at $\gamma$, so $\langle\gamma, \alpha\rangle = 0 - (r + q)$. By @prop:rsys-pairs this integer is at least $-3$.
+:::
+
+::: lean prop:rsys-strings
 :::
 
 The value $3$ occurs in $G_2$, and @fig:rtsp-g2-strings shows a string of four roots.

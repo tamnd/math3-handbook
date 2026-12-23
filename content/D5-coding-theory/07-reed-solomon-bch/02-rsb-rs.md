@@ -6,6 +6,9 @@ title: Reed-Solomon codes
 Let $1 \le k \le n \le q$, and let $\alpha_1, \dots, \alpha_n$ be distinct elements of $\mathbb{F}_q$. The **Reed-Solomon code** $\operatorname{RS}_q[n, k]$ with these points is the evaluation code of the polynomials of degree less than $k$.
 :::
 
+::: lean def:rsb-rs
+:::
+
 The notation does not show the points. They matter for the words, but not for the parameters.
 
 ::: theorem thm:rsb-rs-mds (Reed-Solomon codes are MDS)
@@ -14,6 +17,9 @@ Let $1 \le k \le n \le q$. For every choice of the points, $\operatorname{RS}_q[
 
 ::: proof
 Let $f \ne 0$ have degree less than $k$. By @thm:pring-roots it has at most $k - 1$ roots, so its codeword has at least $n - k + 1 \ge 1$ nonzero letters. So no $f \ne 0$ gives the zero word. The evaluation map is linear, so it is one to one, and the dimension is $k$. The minimum distance is the least weight (@thm:lcod-min-weight), so $d \ge n - k + 1$. The Singleton bound (@thm:cbd-singleton) gives $d \le n - k + 1$.
+:::
+
+::: lean thm:rsb-rs-mds
 :::
 
 In @fig:rsb-mds two codewords come as close as they can.
@@ -44,6 +50,9 @@ So $V$ is invertible exactly when the $\alpha_i$ are distinct.
 Let $w_j(x) = (x - \alpha_1) \cdots (x - \alpha_j)$ for $j = 0, \dots, k - 1$, with $w_0 = 1$. This polynomial is $x^j$ plus a combination of $1, \dots, x^{j-1}$. So we can add multiples of the rows above to row $j$ and get the row $w_j(\alpha_1), \dots, w_j(\alpha_k)$. Do this from the last row upward. The determinant does not change. In the new matrix $w_j(\alpha_i) = 0$ for $i \le j$, so it is upper triangular. Its diagonal entries are $w_{i-1}(\alpha_i) = \prod_{l < i} (\alpha_i - \alpha_l)$, and their product is the claim. The product is nonzero exactly when no factor is zero.
 :::
 
+::: lean prop:rsb-vandermonde
+:::
+
 So any $k$ columns of $G$ are independent. By @prop:cbd-mds-columns this proves @thm:rsb-rs-mds a second time. For $\operatorname{RS}_{16}[15, 5]$ the program also draws 1000 random choices of five columns and finds rank 5 each time.
 
 ::: figure fig:rsb-vandermonde {fig=d5-rsb-vandermonde width=0.95}
@@ -57,6 +66,9 @@ The dual of a Reed-Solomon code needs one more freedom, a factor for each positi
 ::: definition def:rsb-grs (Generalized Reed-Solomon code)
 Let $1 \le k \le n \le q$, let $\alpha_1, \dots, \alpha_n \in \mathbb{F}_q$ be distinct, and let $v_1, \dots, v_n \in \mathbb{F}_q$ be nonzero. The **generalized Reed-Solomon code** of dimension $k$ with these points and multipliers, or GRS code, is
 $$ \{ (v_1 f(\alpha_1), \dots, v_n f(\alpha_n)) : f \in \mathbb{F}_q[x], \ \deg f < k \} . $$
+:::
+
+::: lean def:rsb-grs
 :::
 
 This code is equivalent to $\operatorname{RS}_q[n, k]$ in the sense of @def:lcod-equivalent. So it is an $[n, k, n - k + 1]_q$ code too.

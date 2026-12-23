@@ -24,6 +24,9 @@ $$ \chi : I \otimes_A M \to \mathbb{Q}/\mathbb{Z}, \qquad \chi(a \otimes m) = f(
 The right side is additive in $a$ and in $m$, and $f(ra)(m) = (rf(a))(m) = f(a)(rm)$, so $\chi$ exists by A6, @thm:tnsm-universal. Since $\mu_I$ is injective, $\mu_I^+ : M^+ \to (I \otimes_A M)^+$ is onto (A6, @prop:injf-character). So there is $\psi \in M^+$ with $\chi = \psi \mu_I$, that is, $f(a)(m) = \psi(am) = (a\psi)(m)$. Hence $f(a) = a\psi$ for all $a \in I$, and $r \mapsto r\psi$ extends $f$ to $A$.
 :::
 
+::: lean thm:flt-ideal-criterion
+:::
+
 ::: figure fig:flt-ideal-criterion {fig=a7-flt-ideal-criterion width=0.85}
 The criterion for one ideal. The map $\mu_I$ is $I \otimes_A M \to A \otimes_A M$ followed by an isomorphism. Flatness makes the kernel on the left zero. Below, the case $A = \mathbb{Z}$, $I = (2)$, $M = \mathbb{Z}/2$: the kernel is all of $I \otimes_A M \cong \mathbb{Z}/2$.
 :::
@@ -38,6 +41,9 @@ Over a Dedekind domain, a Noetherian integrally closed domain of dimension at mo
 
 ::: proposition prop:flt-dedekind (Flat means torsion-free over a Dedekind domain)
 Let $A$ be a Dedekind domain. An $A$-module $M$ is flat exactly when it has no torsion elements except $0$.
+:::
+
+::: lean prop:flt-dedekind
 :::
 
 The proof is @exr:flt-dedekind. The local rings $A_{\mathfrak{m}}$ are fields or discrete valuation rings (@prop:dede-local), so they are principal ideal domains. There torsion-free modules are flat, and flatness can be tested at the maximal ideals (@prop:flt-local, whose proof does not use this one). In particular every ideal of $\mathbb{Z}[\sqrt{-5}]$ is flat, also the ideal $(2, 1 + \sqrt{-5})$, which is not free.

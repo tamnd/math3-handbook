@@ -14,6 +14,9 @@ Let $L$ be a Lie algebra over any field, and let $I$ be an abelian ideal of $L$.
 Let $x \in I$ and $y \in L$, and put $\varphi = \operatorname{ad} x \operatorname{ad} y$. Since $I$ is an ideal, $\varphi(L) \subseteq I$ and $\operatorname{ad} y(I) \subseteq I$. Since $I$ is abelian, $\operatorname{ad} x(I) = 0$. So $\varphi^2(L) \subseteq \varphi(I) \subseteq \operatorname{ad} x(I) = 0$. A nilpotent map has trace $0$, so $\kappa(x, y) = 0$.
 :::
 
+::: lean lem:kill-abelian-ideal
+:::
+
 ::: lemma lem:kill-rad-solvable (The radical of the Killing form is solvable)
 Let $L$ be a Lie algebra over $k \subseteq \mathbb{C}$. Then $\operatorname{rad} \kappa$ is a solvable ideal, so $\operatorname{rad} \kappa \subseteq \operatorname{Rad} L$.
 :::
@@ -22,12 +25,18 @@ Let $L$ be a Lie algebra over $k \subseteq \mathbb{C}$. Then $\operatorname{rad}
 Put $S = \operatorname{rad} \kappa$. It is an ideal by @prop:kill-perp-ideal. By @prop:kill-ideal-restriction, $\kappa_S$ is the restriction of $\kappa$ to $S$, which is $0$. So $S$ is solvable by @cor:kill-solvable-killing. By the definition of $\operatorname{Rad} L$ it lies in $\operatorname{Rad} L$.
 :::
 
+::: lean lem:kill-rad-solvable
+:::
+
 For $\mathfrak{b}_2$ the dimensions are $2$ and $3$. But the two spaces are $0$ at the same time, and that is the criterion.
 
 ## The criterion
 
 ::: theorem thm:kill-cartan-semisimple (Cartan's criterion for semisimplicity)
 Let $L \neq 0$ be a Lie algebra over $k \subseteq \mathbb{C}$. Then $L$ is semisimple if and only if its Killing form is nondegenerate (@def:form-nondegenerate).
+:::
+
+::: lean thm:kill-cartan-semisimple
 :::
 
 This theorem is **Cartan's criterion for semisimplicity**.

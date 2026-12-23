@@ -10,6 +10,9 @@ Put $u(x, t) = e^{i(k \cdot x - \omega t)}$ into an equation with constant coeff
 Let $P(\partial_x, \partial_t)$ be an operator with constant coefficients on $\mathbb{R}^n \times \mathbb{R}$. Its **dispersion relation** is the equation $P(ik, -i\omega) = 0$ between the wave vector $k \in \mathbb{R}^n$ and the frequency $\omega$. Let $\omega(k)$ be a real and differentiable solution of it. For $k \ne 0$ the *phase speed* is $\frac{\omega(k)}{|k|}$, and the *group velocity* is the gradient $\nabla\omega(k)$. For $n = 1$ the group velocity is $\omega'(k)$.
 :::
 
+::: lean def:pfs-dispersion
+:::
+
 The crests of the wave move in the direction of $k$ with the phase speed. Here $k = 2\pi\xi$ in the letters of the transform. @fig:pfs-dispersion shows five equations on the line:
 
 | Equation | Relation | Phase speed | Group velocity |
@@ -58,6 +61,9 @@ is the transform in $x$ of a smooth solution of @eq:pfs-klein-gordon with $u = g
 Let $u$ be any solution with the property. The bound is integrable over $\mathbb{R}^n$. So we may take the transform of the equation and differentiate twice in $t$ under the integral. By @prop:ftr-derivative $\hat u_{tt} = -\omega^2\hat u$ for each $\xi$, with $\hat u = \hat g$ and $\hat u_t = \hat h$ at $t = 0$. This has the one solution @eq:pfs-klein-gordon-solution, and $\hat u$ determines $u$.
 
 *Part 3.* By Plancherel's theorem (@thm:plch-plancherel) the energy is $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$. For each $\xi$ the integrand is constant in $t$: by the formula it is $\omega^2|\hat g|^2 + |\hat h|^2$ at each time.
+:::
+
+::: lean prop:pfs-klein-gordon
 :::
 
 The crests move faster than light. No signal does. For $n = 1$ and $n = 2$ put $v(x, y, t) = u(x, t) \cos \mu y$ with one more variable $y$. Then $v_{tt} - v_{yy} - \Delta v = (u_{tt} - \Delta u + \mu^2 u) \cos \mu y = 0$. So $v$ solves the wave equation in $n + 1$ dimensions, and by @prop:pwv-huygens $u(x, t)$ depends only on the data at the distance at most $|t|$ from $x$.

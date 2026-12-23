@@ -10,6 +10,9 @@ $$ K_k(X) = \sum_{j=0}^{k} (-1)^j (q - 1)^{k-j} \binom{X}{j} \binom{n - X}{k - j
 where $\binom{X}{j} = X(X - 1) \cdots (X - j + 1)/j!$.
 :::
 
+::: lean def:macw-krawtchouk
+:::
+
 The symbol does not show $n$ and $q$. The leading coefficient of $K_k$ is $(-q)^k/k!$. For an integer $i$ with $0 \le i \le n$ the binomial theorem gives
 $$ \sum_{k=0}^{n} K_k(i) \, z^k = \bigl( 1 + (q - 1)z \bigr)^{n-i} (1 - z)^i . $$ {#eq:macw-generating}
 
@@ -36,6 +39,9 @@ We have $K_0 = 1$, $K_1(X) = (q - 1)n - qX$ and $K_k(0) = \binom{n}{k} (q - 1)^k
 
 ::: proof
 For $k = 1$ the definition gives $(q - 1)(n - X) - X$. For $X = 0$ only the term $j = 0$ is not 0.
+:::
+
+::: lean prop:macw-k1
 :::
 
 ::: proposition prop:macw-orthogonality (Orthogonality and recurrence) {lean="none: needs the generating function of the Krawtchouk polynomials in two variables; the proof is long"}

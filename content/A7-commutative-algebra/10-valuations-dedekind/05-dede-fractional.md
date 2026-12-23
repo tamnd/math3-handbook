@@ -8,10 +8,16 @@ To factor ideals we want to divide by them. A quotient such as $\tfrac12 P$ is n
 A **fractional ideal** of $A$ is an $A$-submodule $I$ of $K$ such that $aI \subseteq A$ for some nonzero $a \in A$. It is principal when $I = \alpha A$ for some $\alpha \in K$.
 :::
 
+::: lean def:dede-fractional
+:::
+
 An ideal of $A$ is a fractional ideal, with $a = 1$. A finitely generated submodule of $K$ is a fractional ideal: take a common denominator. If $A$ is Noetherian, the converse holds, since $I \cong aI$ is an ideal of $A$. The product $IJ$ is the set of finite sums of products $\alpha\beta$ with $\alpha \in I$ and $\beta \in J$. Products, sums and intersections of fractional ideals are again fractional ideals.
 
 ::: definition def:dede-invertible (Invertible ideal)
 A fractional ideal $I$ is an **invertible ideal** when there is a fractional ideal $J$ with $IJ = A$.
+:::
+
+::: lean def:dede-invertible
 :::
 
 For a nonzero fractional ideal $I$ put
@@ -24,6 +30,9 @@ Let $I$ be an invertible fractional ideal of $A$. Then $I$ is a finitely generat
 
 ::: proof
 As $1 \in II^{-1}$, there are $\alpha_i \in I$ and $\beta_i \in I^{-1}$ with $\alpha_1\beta_1 + \dots + \alpha_n\beta_n = 1$. For $\alpha \in I$ we have $\alpha = \sum_i (\alpha\beta_i)\alpha_i$ with $\alpha\beta_i \in A$. So the $\alpha_i$ generate $I$. The maps $I \to A^n$, $\alpha \mapsto (\alpha\beta_i)_i$, and $A^n \to I$, $(c_i)_i \mapsto \sum_i c_i\alpha_i$, compose to the identity of $I$. So $I$ is a direct summand of $A^n$, and it is projective (A6, @thm:proj-equivalent).
+:::
+
+::: lean lem:dede-invertible
 :::
 
 Conversely, a projective nonzero fractional ideal $I$ is invertible. Every homomorphism $f \colon I \to A$ is multiplication by an element of $I^{-1}$, since $f(\alpha)/\alpha$ is the same for all nonzero $\alpha \in I$. So a dual basis (A6, @exr:proj-dual-basis) gives $\alpha_i \in I$ and $\beta_i \in I^{-1}$ with $\sum_i \alpha_i\beta_i = 1$.
@@ -42,6 +51,9 @@ Let $\alpha \in K$ be integral over $A$. Then $I = A[\alpha]$ is a finitely gene
 Let $\mathfrak{p}$ be a nonzero prime and $\mathfrak{m} \supseteq \mathfrak{p}$ a maximal ideal. Then $J = \mathfrak{m}^{-1}\mathfrak{p} \subseteq \mathfrak{m}^{-1}\mathfrak{m} = A$ is an ideal, and $\mathfrak{p} = \mathfrak{m}J$. As $\mathfrak{p}$ is prime, $\mathfrak{m} \subseteq \mathfrak{p}$ or $J \subseteq \mathfrak{p}$. In the second case $\mathfrak{m}^{-1}\mathfrak{p} \subseteq \mathfrak{p}$, and multiplying by $\mathfrak{p}^{-1}$ gives $\mathfrak{m}^{-1} \subseteq A$. Then $A = \mathfrak{m}\mathfrak{m}^{-1} \subseteq \mathfrak{m}$, which is false. So $\mathfrak{p} = \mathfrak{m}$ is maximal, and $\dim A \le 1$.
 :::
 
+::: lean thm:dede-invertible
+:::
+
 So the nonzero fractional ideals of a Dedekind domain form an abelian group under multiplication. In it, to contain is to divide: for nonzero ideals $I \subseteq J$ we have $I = JC$ with the ideal $C = J^{-1}I \subseteq A$.
 
 ## Unique factorization of ideals
@@ -52,6 +64,9 @@ Let $A$ be a Dedekind domain.
 1. Every nonzero ideal of $A$ is a product $\mathfrak{p}_1 \cdots \mathfrak{p}_r$ of nonzero primes with $r \ge 0$, and the factors are unique up to order.
 2. Every nonzero fractional ideal is $I = \prod_{\mathfrak{p}} \mathfrak{p}^{n_{\mathfrak{p}}}$ over the nonzero primes, with unique $n_{\mathfrak{p}} \in \mathbb{Z}$, almost all of them $0$. Here $n_{\mathfrak{p}} = v_{\mathfrak{p}}(I)$, where
 $$ v_{\mathfrak{p}}(I) = \min\{v_{\mathfrak{p}}(\alpha) : \alpha \in I, \ \alpha \ne 0\} . $$ {#eq:dede-ideal-valuation}
+:::
+
+::: lean thm:dede-factorization
 :::
 
 The empty product is $A$. For a field, $A$ is the only nonzero fractional ideal, and the theorem says no more.
@@ -88,12 +103,18 @@ Let $A$ be a Dedekind domain and $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ differe
 2. After multiplying $I$ by a nonzero element of $A$ we may assume $I \subseteq A$. Add to the list the primes that divide $I$, and put $n_i = v_{\mathfrak{p}_i}(I)$. If the list is empty, then $I = A$, and $\alpha = 1$ works. Otherwise choose $a_i \in \mathfrak{p}_i^{n_i}$ with $a_i \notin \mathfrak{p}_i^{n_i + 1}$. This is possible, as the two powers differ by unique factorization. By part 1 there is $\alpha \in A$ with $\alpha \equiv a_i \pmod{\mathfrak{p}_i^{n_i + 1}}$ for all $i$. Then $\alpha$ lies in $\mathfrak{p}_i^{n_i}$ and not in $\mathfrak{p}_i^{n_i + 1}$, so $\alpha \ne 0$ and $v_{\mathfrak{p}_i}(\alpha) = n_i$. At every other prime $v_{\mathfrak{p}}(\alpha) \ge 0 = v_{\mathfrak{p}}(I)$. So $\alpha A \subseteq I$.
 :::
 
+::: lean prop:dede-crt
+:::
+
 ::: proposition prop:dede-two-generators (Two generators)
 Let $A$ be a Dedekind domain, $I$ a nonzero fractional ideal and $\alpha \in I$ nonzero. Then there is $\beta \in I$ with $I = \alpha A + \beta A$.
 :::
 
 ::: proof
 Only finitely many primes $\mathfrak{p}$ have $v_{\mathfrak{p}}(\alpha) \ne v_{\mathfrak{p}}(I)$. By @prop:dede-crt there is $\beta \in I$ with $v_{\mathfrak{p}}(\beta) = v_{\mathfrak{p}}(I)$ at each of them. By @eq:dede-exponents, $v_{\mathfrak{p}}(\alpha A + \beta A) = \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta)) = v_{\mathfrak{p}}(I)$ at every nonzero prime $\mathfrak{p}$. So the two ideals are equal.
+:::
+
+::: lean prop:dede-two-generators
 :::
 
 The first generator is free to choose. In @fig:dede-two-generators it is $3 \in Q$.

@@ -8,6 +8,9 @@ Throughout the chapter rings are commutative with $1$, and $k$ is a field. The z
 A ring map $\varphi : A \to B$ is a **flat ring homomorphism** when $B$, with $ab = \varphi(a)b$, is a flat $A$-module. We also say that $B$ is flat over $A$.
 :::
 
+::: lean def:flt-flat-hom
+:::
+
 Localizations $A \to S^{-1}A$ are flat (A6, @prop:injf-localization-exact). So is $A \to A[x_1, \dots, x_n]$, since the monomials form a basis and free modules are flat (A6, @prop:injf-projective-flat).
 
 ## A family that is flat

@@ -14,6 +14,9 @@ Let $X$ be a reflexive space, and let $\varphi \in X^*$. Then there is an $x \in
 If $\varphi = 0$, take $x = 0$. Otherwise apply part 2 of @thm:hahn-norming in the normed space $X^*$ to the vector $\varphi$. It gives a $\Phi \in X^{**}$ with $\lVert \Phi \rVert = 1$ and $\Phi(\varphi) = \lVert \varphi \rVert$. Since $X$ is reflexive, $\Phi = J x$ for some $x \in X$, and $\lVert x \rVert = \lVert \Phi \rVert = 1$ by @prop:hahn-bidual-isometry. So $\varphi(x) = (J x)(\varphi) = \Phi(\varphi) = \lVert \varphi \rVert$.
 :::
 
+::: lean prop:refl-attain
+:::
+
 In 1964 James proved the converse for Banach spaces [@james1964]. If each bounded functional on a Banach space attains its norm on the unit ball, then the space is reflexive. The proof is long, and this book does not give it. The direction proved above is enough to show that some spaces are not reflexive.
 
 In $c_0$ let $a_k = 2^{-k}$. The functional $\varphi_a(x) = \sum_k 2^{-k} x_k$ has the norm $\lVert a \rVert_1 = 1$. Let $x^{(n)}$ have the first $n$ terms equal to $1$ and the rest $0$. Then $\varphi_a(x^{(n)}) = 1 - 2^{-n}$, so the supremum $1$ is approached, but no $x$ in the unit ball of $c_0$ has $\varphi_a(x) = 1$ (@ex:bsp-no-nearest). In $\ell^1$ let $b_k = 1 - 1/k$. The functional $\varphi_b$ has the norm $\lVert b \rVert_\infty = 1$, and $|\varphi_b(x)| < \lVert x \rVert_1$ for each $x \ne 0$. Both facts come from @exr:bop-dual-c0-attain. By @prop:refl-attain, this proves again that $c_0$ and $\ell^1$ are not reflexive.
@@ -42,6 +45,9 @@ and some $z \in \ker \varphi$ has $\lVert x_0 - z \rVert = \operatorname{dist}(x
 For $z \in \ker \varphi$ we have $|\varphi(x_0)| = |\varphi(x_0 - z)| \le \lVert \varphi \rVert \, \lVert x_0 - z \rVert$. So the distance is at least $|\varphi(x_0)| / \lVert \varphi \rVert$. Let $u \in X$ with $\lVert u \rVert \le 1$ and $\varphi(u) \ne 0$, and let $z = x_0 - \frac{\varphi(x_0)}{\varphi(u)} u$. Then $\varphi(z) = 0$ and $\lVert x_0 - z \rVert \le |\varphi(x_0)| / |\varphi(u)|$. Since $|\varphi(u)|$ comes as close to $\lVert \varphi \rVert$ as we like, @eq:refl-kernel-distance holds. If $\varphi(u) = \lVert \varphi \rVert$, this $z$ is a nearest point.
 
 Conversely, let $z \in \ker \varphi$ be a nearest point, and let $d = \lVert x_0 - z \rVert > 0$. Then $u = (x_0 - z)/d$ has $\lVert u \rVert = 1$ and $|\varphi(u)| = |\varphi(x_0)| / d = \lVert \varphi \rVert$. One of $u$ and $-u$ attains the norm.
+:::
+
+::: lean prop:refl-no-nearest
 :::
 
 In a reflexive space each point has a nearest point in each kernel. For $C[0, 1]$ and the $\varphi$ above, let $x_0(t) = 2 - 4t$. Then $\varphi(x_0) = 1$, so the distance from $x_0$ to $\ker \varphi$ is $1$, and no point of $\ker \varphi$ is at the distance $1$. The proof gives the points $n_k = x_0 - c_k h_k$ of $\ker \varphi$, with $c_k = 1 / \varphi(h_k)$ and $\lVert x_0 - n_k \rVert = c_k \to 1$. @fig:refl-no-nearest shows them.

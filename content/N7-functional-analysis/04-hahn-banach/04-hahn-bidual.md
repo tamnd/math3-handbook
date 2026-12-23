@@ -9,6 +9,9 @@ Let $X$ be a normed space. The **bidual** of $X$ is the dual $X^{**} = (X^*)^*$ 
 $$ (J x)(f) = f(x) \qquad \text{for } f \in X^* . $$
 :::
 
+::: lean def:hahn-bidual
+:::
+
 ## The embedding keeps norms
 
 ::: proposition prop:hahn-bidual-isometry (The canonical embedding is an isometry)
@@ -19,6 +22,9 @@ Let $X$ be a normed space. The map $J$ is linear, and $\lVert J x \rVert = \lVer
 For a fixed $x$, the map $f \mapsto f(x)$ is linear on $X^*$, and $|f(x)| \le \lVert f \rVert \lVert x \rVert$. So $J x \in X^{**}$ with $\lVert J x \rVert \le \lVert x \rVert$. The map $J$ is linear, since each $f$ is linear. By @cor:hahn-separates-points,
 $$ \lVert x \rVert = \max \{ |f(x)| : \lVert f \rVert \le 1 \} = \lVert J x \rVert . $$
 If $X$ is complete, then $J(X)$ is complete, since $J$ keeps distances. A complete subspace of a metric space is closed.
+:::
+
+::: lean prop:hahn-bidual-isometry
 :::
 
 ## Is the embedding onto?

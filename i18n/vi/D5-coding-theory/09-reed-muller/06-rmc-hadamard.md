@@ -1,7 +1,7 @@
 ---
 title: "Mã Hadamard và phép biến đổi nhanh"
 source: content/D5-coding-theory/09-reed-muller/06-rmc-hadamard.md
-source_hash: "eff70496"
+source_hash: "0f7c2d38"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Viết 0 thay cho 1 và 1 thay cho $-1$. Khi đó các hàng của $H$ và của
 Cho $m \ge 1$. **Mã Hadamard** số chiều $m$ là mã nhị phân gồm các từ $(a \cdot x)_{x \in \mathbb{F}_2^m}$ với mọi $a \in \mathbb{F}_2^m$.
 :::
 
+::: lean def:rmc-hadamard-code
+:::
+
 Các từ của nó là các hàng của $H_m$, viết bằng 0 và 1. Đó là một mã $[2^m, m, 2^{m-1}]$, và mọi từ khác không có trọng số $2^{m-1}$. Chữ cái tại $x = 0$ luôn bằng 0. Bỏ chữ cái này đi, với $m \ge 2$, ta được mã đơn hình của Chương 3, mã này đạt dấu bằng trong @thm:cbd-plotkin. Một số sách gọi $\operatorname{RM}(1, m)$ là mã Hadamard, mã này chứa cả các từ bù.
 
 ::: proposition prop:rmc-first-order-weights (Các trọng số của mã bậc 1)
@@ -40,6 +43,9 @@ Cho $m \ge 1$. Mã $\operatorname{RM}(1, m)$ gồm các từ của $a \cdot x + 
 
 ::: proof
 Một đa thức rút gọn bậc nhiều nhất là 1 có dạng $a_1 x_1 + \dots + a_m x_m + b$. Với $a = 0$, từ là hằng, có trọng số 0 hoặc $2^m$. Giả sử $a_i = 1$. Các điểm chia thành các cặp $x, x + e_i$, và hai giá trị trong mỗi cặp khác nhau. Vậy trọng số là $2^{m-1}$.
+:::
+
+::: lean prop:rmc-first-order-weights
 :::
 
 Với $m = 5$, các số này là 1, 62 và 1. Các từ là các hàng của $H_m$ và $-H_m$, nên số từ là lớn nhất có thể với độ dài và khoảng cách này.
@@ -53,6 +59,9 @@ Cho $F \colon \mathbb{F}_2^m \to \mathbb{R}$. [Biến đổi Walsh-Hadamard]{.id
 $$ \widehat{F}(a) = \sum_{x \in \mathbb{F}_2^m} F(x) (-1)^{a \cdot x} . $$ {#eq:rmc-wht}
 :::
 
+::: lean def:rmc-wht
+:::
+
 Nếu ta viết $F$ thành một cột gồm $2^m$ số thì $\widehat{F} = H_m F$. Ma trận $H_m$ đối xứng, nên $H_m^2 = 2^m I$. Vậy biến đổi của $\widehat{F}$ là $2^m F$, và tổng bình phương tăng lên $2^m$ lần:
 $$ \sum_{a} \widehat{F}(a)^2 = F^{\mathsf T} H_m^{\mathsf T} H_m F = 2^m \sum_x F(x)^2 . $$ {#eq:rmc-parseval}
 
@@ -64,6 +73,9 @@ Vậy các từ gần nhất của $\operatorname{RM}(1, m)$ là các từ mà $
 
 ::: proof
 Số $(-1)^b \widehat{F}(a)$ là tổng của $(-1)^{y(x) + a \cdot x + b}$ trên mọi $x$. Một vị trí mà hai từ trùng nhau đóng góp 1, còn một vị trí mà chúng khác nhau đóng góp $-1$. Nếu chúng khác nhau tại $D$ vị trí thì tổng bằng $2^m - 2D$. Giải ra $D$. Khoảng cách nhỏ nhất khi $(-1)^b \widehat{F}(a)$ lớn nhất. Theo @eq:rmc-parseval, không phải mọi $\widehat{F}(a)$ đều bằng 0, nên giá trị lớn nhất này là $\max |\widehat{F}(a)| > 0$.
+:::
+
+::: lean prop:rmc-nearest-affine
 :::
 
 Nếu giá trị lớn nhất của $|\widehat{F}(a)|$ đạt tại nhiều $a$ thì có nhiều từ gần nhất, và bộ giải mã phải chọn một từ.
@@ -90,7 +102,7 @@ for h := 1; h < len(F); h *= 2 {
 }
 ```
 
-::: theorem thm:rmc-fht (Phép biến đổi nhanh) {lean="none: needs an invariant of the rounds of the fast transform and a count of its operations; the proof is long"}
+::: theorem thm:rmc-fht (Phép biến đổi nhanh) {lean="none: chứng minh cần một bất biến qua các vòng của phép biến đổi nhanh và một phép đếm số phép toán; chứng minh dài"}
 Với một danh sách $F$ gồm $2^m$ số, @alg:rmc-fht trả về $\widehat{F}$. Thuật toán dùng $m 2^m$ phép cộng và phép trừ.
 :::
 
@@ -131,6 +143,9 @@ Cho $m \ge 1$, $a \in \mathbb{F}_2^m$ và $0 \le \delta \le 1$. Cho $y$ khác t�
 
 ::: proof
 Điểm $x$ có phân phối đều, nên $y(x)$ sai với xác suất nhiều nhất là $\delta$. Điểm $x + e_i$ cũng có phân phối đều, nên $y(x + e_i)$ sai với xác suất nhiều nhất là $\delta$. Hai biến cố này không độc lập, nhưng xác suất để một trong hai xảy ra nhiều nhất là tổng $2 \delta$. Nếu không biến cố nào xảy ra thì @eq:rmc-two-letters cho $a_i$.
+:::
+
+::: lean prop:rmc-local
 :::
 
 Với $\delta < 1/4$, cách này tốt hơn tung đồng xu, và ta có thể lặp lại nó rồi lấy đa số. Số chữ cái phải đọc không phụ thuộc vào $m$. Cái giá phải trả là tốc độ $m/2^m$.

@@ -14,6 +14,9 @@ $$ \lim_{\mathbf{h} \to \mathbf{0}} \frac{\lVert \mathbf{f}(\mathbf{a} + \mathbf
 Then $T$ is the **total derivative** of $\mathbf{f}$ at $\mathbf{a}$, and we write $D\mathbf{f}(\mathbf{a}) = T$. The map $\mathbf{f}$ is differentiable on $U$ if it is differentiable at each point of $U$.
 :::
 
+::: lean def:total-derivative
+:::
+
 The limit is a limit of a function of $\mathbf{h}$ in the sense of @def:top-function-limit. It is taken over the $\mathbf{h} \ne \mathbf{0}$ with $\mathbf{a} + \mathbf{h} \in U$, and these $\mathbf{h}$ fill a small ball around $\mathbf{0}$ with its centre removed. In the same way as in N1, @eq:tot-derivative says that
 $$ \mathbf{f}(\mathbf{a} + \mathbf{h}) = \mathbf{f}(\mathbf{a}) + D\mathbf{f}(\mathbf{a})\mathbf{h} + \lVert \mathbf{h} \rVert \, \boldsymbol{\varepsilon}(\mathbf{h}) , \qquad \boldsymbol{\varepsilon}(\mathbf{h}) \to \mathbf{0} \quad (\mathbf{h} \to \mathbf{0}) , $$ {#eq:tot-remainder}
 where $\boldsymbol{\varepsilon}(\mathbf{h})$ is the quotient of the error by $\lVert \mathbf{h} \rVert$ for $\mathbf{h} \ne \mathbf{0}$ and $\boldsymbol{\varepsilon}(\mathbf{0}) = \mathbf{0}$. The demand is on all small $\mathbf{h}$ together. For each $\varepsilon > 0$ there must be one $\delta > 0$ that works for all directions, as @fig:tot-linear-approximation-rn shows. This is what the directional derivatives of @sec:tot-not-enough do not give.
@@ -59,6 +62,9 @@ $$ \Big\lVert \frac{\mathbf{f}(\mathbf{a} + t\mathbf{u}) - \mathbf{f}(\mathbf{a}
 As $t \to 0$ we have $\mathbf{h} \to \mathbf{0}$, and the right side tends to 0 by @eq:tot-derivative.
 :::
 
+::: lean prop:tot-directional-linear
+:::
+
 Now the examples of @sec:tot-not-enough are settled. The function $f$ of @ex:tot-bad-function is not differentiable at the origin, since most of its directional derivatives do not exist there. The function $g$ of @ex:tot-all-directions is not differentiable at the origin either, since $\mathbf{u} \mapsto D_{\mathbf{u}} g(0, 0)$ is not linear. The next result gives a third reason for both.
 
 ::: proposition prop:differentiable-continuous-rn (Differentiable maps are continuous)
@@ -69,6 +75,9 @@ If $\mathbf{f}$ is differentiable at $\mathbf{a}$, then $\mathbf{f}$ is continuo
 By @eq:tot-remainder and the operator norm of @def:operator-norm,
 $$ \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) \rVert \le \lVert D\mathbf{f}(\mathbf{a})\mathbf{h} \rVert + \lVert \mathbf{h} \rVert \, \lVert \boldsymbol{\varepsilon}(\mathbf{h}) \rVert \le \big( \lVert D\mathbf{f}(\mathbf{a}) \rVert + \lVert \boldsymbol{\varepsilon}(\mathbf{h}) \rVert \big) \lVert \mathbf{h} \rVert , $$
 and the right side tends to 0 as $\mathbf{h} \to \mathbf{0}$.
+:::
+
+::: lean prop:differentiable-continuous-rn
 :::
 
 ## Rules
@@ -83,6 +92,9 @@ The map $\mathbf{f} = (f_1, \dots, f_m)$ is differentiable at $\mathbf{a}$ if an
 
 ::: proof
 A linear map $T \colon \mathbb{R}^n \to \mathbb{R}^m$ has linear coordinates $T_1, \dots, T_m$, and each list of linear maps $T_i \colon \mathbb{R}^n \to \mathbb{R}$ gives such a $T$. For a vector $\mathbf{y} \in \mathbb{R}^m$ we have $|y_i| \le \lVert \mathbf{y} \rVert \le |y_1| + \dots + |y_m|$. We apply this to $\mathbf{y} = \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h}$, with coordinates $y_i = f_i(\mathbf{a} + \mathbf{h}) - f_i(\mathbf{a}) - T_i\mathbf{h}$. So the quotient in @eq:tot-derivative tends to 0 if and only if the same quotient for each coordinate tends to 0.
+:::
+
+::: lean prop:tot-coordinates
 :::
 
 ::: remark rem:tot-names (Other names)

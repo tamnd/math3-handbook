@@ -1,7 +1,7 @@
 ---
 title: "Vi phân có các kỳ dị cho trước"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/06-hodg-singularities.md
-source_hash: "408706a4"
+source_hash: "90037765"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,8 +44,14 @@ Phần thực $\operatorname{Re} v$ trong phần 1 với $n = 1$ là một hàm 
 Một **vi phân loại hai** trên một mặt Riemann là một vi phân phân hình có ít nhất một cực điểm và mọi thặng dư của nó đều bằng $0$.
 :::
 
+::: lean def:hodg-second-kind
+:::
+
 ::: definition def:hodg-third-kind (Vi phân loại ba)
 Một **vi phân loại ba** trên một mặt Riemann là một vi phân phân hình có ít nhất một thặng dư khác $0$.
+:::
+
+::: lean def:hodg-third-kind
 :::
 
 Các vi phân chỉnh hình là loại một (@exr:sdf-three-kinds). Với mỗi $p$ và $n \ge 1$, định lý cho ta một vi phân loại hai có phần chính $dz/z^{n+1}$ tại $p$, cụ thể là $- \sigma / n$. Trên một mặt compact, hai vi phân có cùng các cực điểm và cùng các phần chính sai khác nhau một phần tử của $\Omega(X)$. Vậy mỗi vi phân như vậy là duy nhất, sai khác $g$ tham số.

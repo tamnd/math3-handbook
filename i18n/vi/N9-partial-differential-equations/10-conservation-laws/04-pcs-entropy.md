@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm entropy của Kruzkov"
 source: content/N9-partial-differential-equations/10-conservation-laws/04-pcs-entropy.md
-source_hash: "08a6965d"
+source_hash: "2511a498"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cho $f \in C^1(\mathbb{R})$, và cho $g$ bị chặn và đo được trên $\ma
 1. với mỗi $k \in \mathbb{R}$ và mỗi hàm thử $\psi \ge 0$ trên $\mathbb{R} \times (0, \infty)$
 $$ \iint \big( |u - k| \, \psi_t + Q(u, k) \, \psi_x \big) \, dx \, dt \ge 0 ; $$ {#eq:pcs-entropy}
 2. với mỗi $R > 0$, $\int_{-R}^R |u(x, t) - g(x)| \, dx \to 0$ khi $t \to 0$ với hầu hết $t$.
+:::
+
+::: lean def:pcs-entropy-solution
 :::
 
 Phần 2 nói dữ kiện được nhận theo nghĩa nào. Phần 1 chứa phương trình. Nếu $|u| \le B$ và $k = B$ thì $|u - k| = B - u$ và $Q(u, k) = f(B) - f(u)$. Các hằng số cho tích phân bằng $0$, và @eq:pcs-entropy trở thành $\iint (u\psi_t + f(u)\psi_x) \le 0$. Với $k = -B$, ta được $\ge 0$. Vậy đẳng thức đúng với $\psi \ge 0$. Mỗi hàm thử là hiệu của hai hàm như vậy: nếu $0 \le \omega \in C^1$ có giá compact và $\omega \ge |\psi|$ thì $\psi = (\psi + \omega) - \omega$. Theo @lem:pcs-start, mọi nghiệm entropy đều là một nghiệm tích phân.

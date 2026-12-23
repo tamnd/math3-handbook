@@ -19,6 +19,9 @@ $$ \max_j \big| U_j^k - u(jh, t_k) \big| \le t_k M \Big( \frac\tau2 + \frac{h^2}
 3. On the whole line, with $j \in \mathbb{Z}$, the scheme with the data $U_j^0 = (-1)^j$ gives $U_j^k = (1 - 4\lambda)^k (-1)^j$. For $\lambda > \frac12$ these values are unbounded as $k \to \infty$.
 :::
 
+::: lean prop:pht-explicit
+:::
+
 @exr:pht-explicit asks for the proof. The exact solution satisfies the scheme up to a small error in each step, and by the maximum principle these errors only add up.
 
 Since $u_{tt} = u_{xxxx}$, one bound $M$ serves for both. With $\tau = \lambda h^2$ the error is of the order $h^2$, for solutions that are smooth up to the start.

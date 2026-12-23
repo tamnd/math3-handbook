@@ -1,7 +1,7 @@
 ---
 title: "Đa thức trong thực hành"
 source: content/D5-coding-theory/05-finite-fields-coding/06-ffc-polynomials.md
-source_hash: "9d782723"
+source_hash: "03fb742d"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,10 @@ $$ r_{i-1} = Q_i r_i + r_{i+1} , \qquad s_{i+1} = s_{i-1} - Q_i s_i , \qquad t_{
 6. | trả về các hàng
 :::
 
-::: proposition prop:ffc-euclid-degrees (Các bậc trong thuật toán Euclid) {lean="none: an invariant of the steps of the extended Euclidean algorithm for the degrees of the cofactors; Mathlib has no such statement"}
+::: lean alg:ffc-poly
+:::
+
+::: proposition prop:ffc-euclid-degrees (Các bậc trong thuật toán Euclid) {lean="none: chứng minh cần một bất biến qua các bước của thuật toán Euclid mở rộng cho bậc của các hệ số nhân; Mathlib không có phát biểu này"}
 Cho $b \ne 0$. Khi đó $r_i = s_i a + t_i b$ với $0 \le i \le h + 1$. Nếu thêm $a \ne 0$ và $\deg a \ge \deg b$ thì
 $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{với } 1 \le i \le h + 1 . $$
 :::
@@ -74,6 +77,9 @@ Một bộ giải mã tìm một đa thức mà các nghiệm của nó chỉ ra
 3. với $k = 0, \dots, q - 2$:
 4. | nếu $w_0 + w_1 + \dots + w_d = 0$: xuất nghiệm $g^k$
 5. | $w_i \leftarrow w_i g^i$ với $i = 1, \dots, d$
+:::
+
+::: lean alg:ffc-roots
 :::
 
 Đây là phép **tìm kiếm Chien**. Ở bước $k$ ta có $w_i = f_i g^{ik}$, nên tổng bằng $f(g^k)$. Mỗi phần tử tốn $d$ phép nhân và $d$ phép cộng, như với quy tắc Horner. Cái lợi nằm ở phần cứng, vì ô $i$ luôn nhân với cùng một hằng số $g^i$. Phép tìm kiếm không thử phần tử 0, và phần tử này là nghiệm đúng khi $f_0 = 0$.

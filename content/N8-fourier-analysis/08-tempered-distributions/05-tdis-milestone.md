@@ -10,8 +10,14 @@ In Chapter 5 the transform maps $L^1(\mathbb{R}^n)$ into the continuous function
 3. If $T$ is a function in $L^1(\mathbb{R}^n)$, then $\hat T$ is the function $\hat T(\xi) = \int T(x) e^{-2\pi i x \cdot \xi} \, dx$.
 :::
 
+::: lean thm:tdis-isomorphism
+:::
+
 ::: theorem thm:tdis-l2-restriction (The restriction to $L^2$)
 Let $T \in \mathcal{S}'(\mathbb{R}^n)$. Then $T \in L^2(\mathbb{R}^n)$ if and only if $\hat T \in L^2(\mathbb{R}^n)$. The restriction of $T \mapsto \hat T$ to $L^2(\mathbb{R}^n)$ is the unitary operator $\mathcal{F}$ of @thm:plch-plancherel, and $\langle \hat T, \hat S \rangle = \langle T, S \rangle$ for $T, S \in L^2(\mathbb{R}^n)$.
+:::
+
+::: lean thm:tdis-l2-restriction
 :::
 
 The proof of both theorems has five steps.

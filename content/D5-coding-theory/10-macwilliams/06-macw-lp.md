@@ -8,6 +8,9 @@ How large can a code of length $n$ with minimum distance $d$ be? The code need n
 Let $C$ be a nonempty set of words of length $n$ over an alphabet with $q \ge 2$ letters. Its distance distribution is $(A_0, \dots, A_n)$, where $A_i$ is $1/|C|$ times the number of pairs $(u, u') \in C \times C$ with $d(u, u') = i$.
 :::
 
+::: lean def:macw-distance-distribution
+:::
+
 Again $A_0 = 1$ and $\sum_i A_i = |C|$. The $A_i$ are averages, so they need not be integers. For a linear code $d(u, u') = \operatorname{wt}(u - u')$, and each codeword is a difference in $|C|$ ways. So the distance distribution is the weight distribution. A nonlinear code has no dual code, but the transform still makes sense.
 
 ::: proposition prop:macw-lp-nonnegative (The transform is nonnegative)

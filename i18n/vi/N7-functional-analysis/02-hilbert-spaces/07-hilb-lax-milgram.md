@@ -1,7 +1,7 @@
 ---
 title: Định lý Lax-Milgram
 source: content/N7-functional-analysis/02-hilbert-spaces/07-hilb-lax-milgram.md
-source_hash: "5aaddcd6"
+source_hash: "7fa3ee47"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Dạng này của bài toán chỉ cần một đạo hàm của $u$, nằm tron
 Cho $H$ là một không gian Hilbert thực và $a : H \times H \to \mathbb{R}$ là một [[bilinear-form|dạng song tuyến tính]]. Dạng $a$ bị chặn nếu có một $C$ sao cho $|a(u, v)| \le C \lVert u \rVert \lVert v \rVert$ với mọi $u, v$. Một dạng bị chặn $a$ là một **dạng song tuyến tính cưỡng bức** nếu có một $\alpha > 0$ sao cho $a(u, u) \ge \alpha \lVert u \rVert^2$ với mọi $u \in H$.
 :::
 
+::: lean def:hilb-coercive
+:::
+
 Dạng này không nhất thiết đối xứng. Một tích trong là một dạng cưỡng bức đối xứng với $\alpha = C = 1$.
 
 ::: example ex:hilb-coercive-form (Một dạng cưỡng bức trên $H_0^1$)
@@ -32,6 +35,9 @@ Một dạng có thể bị chặn mà không cưỡng bức. Đặt $a(u, v) = 
 
 ::: definition def:hilb-weak-solution (Nghiệm yếu)
 Cho $f \in L^2[0, 1]$. Một nghiệm yếu của $-u'' + u = f$ với $u(0) = u(1) = 0$ là một hàm $u \in H_0^1$ sao cho $a(u, v) = \int_0^1 f v$ với mọi $v \in H_0^1$, trong đó $a$ là dạng của @ex:hilb-coercive-form.
+:::
+
+::: lean def:hilb-weak-solution
 :::
 
 Một nghiệm có đạo hàm cấp hai liên tục là một nghiệm yếu, theo phép tích phân từng phần ở trên. Ngược lại, giả sử một nghiệm yếu $u$ có đạo hàm cấp hai liên tục, và $f$ liên tục. Tích phân từng phần theo chiều ngược lại. Khi đó $g = -u'' + u - f$ liên tục và $\int g v = 0$ với mọi $v \in H_0^1$. Nếu $g(x_0) > 0$, một hàm lều nhỏ $v$ quanh $x_0$ cho $\int g v > 0$. Vậy $g = 0$, và $u$ là nghiệm của bài toán.
@@ -48,6 +54,9 @@ và $\lVert u \rVert \le \lVert \ell \rVert / \alpha$.
 Theo @thm:hilb-riesz-frechet, có một ánh xạ tuyến tính bị chặn $A$ với $a(u, v) = \langle A u, v \rangle$ và một vectơ $w$ với $\ell(v) = \langle w, v \rangle$, nên phương trình trở thành $A u = w$. Ở đây $\lVert A u \rVert^2 = a(u, A u) \le C \lVert u \rVert \lVert A u \rVert$, nên $\lVert A \rVert \le C$. Với $\rho > 0$ và $v \in H$,
 $$ \lVert v - \rho A v \rVert^2 = \lVert v \rVert^2 - 2 \rho \, a(v, v) + \rho^2 \lVert A v \rVert^2 \le (1 - 2 \rho \alpha + \rho^2 C^2) \lVert v \rVert^2 . $$
 Lấy $\rho = \alpha / C^2$ và $T u = u - \rho (A u - w)$. Với $v = u - u'$, điều này cho $\lVert T u - T u' \rVert^2 \le (1 - \alpha^2 / C^2) \lVert u - u' \rVert^2$. Vậy $T$ là một ánh xạ co có đúng một điểm bất động, theo @thm:cmap-banach, và các điểm bất động của $T$ chính là các nghiệm. @exr:hilb-lax-milgram-proof cho các chi tiết. Về cận, $\alpha \lVert u \rVert^2 \le a(u, u) = \ell(u) \le \lVert \ell \rVert \lVert u \rVert$.
+:::
+
+::: lean thm:hilb-lax-milgram
 :::
 
 Đây là **định lý Lax-Milgram** [@laxmilgram1954]. Với $a$ đối xứng, định lý Riesz-Fréchet cho tích trong $a$ cho ngay $u$. Định lý này cần cho các dạng không đối xứng, chẳng hạn dạng $b$ của @ex:hilb-coercive-form.
@@ -78,6 +87,9 @@ Cho $H$, $a$ và $\ell$ như trong @thm:hilb-lax-milgram, với nghiệm $u$, v�
 3. Cho $v \in V$. Khi đó $u_V - v \in V$, và phần 2 cho $a(u - u_V, u_V - v) = 0$. Vậy
 $$ \alpha \lVert u - u_V \rVert^2 \le a(u - u_V, u - u_V) = a(u - u_V, u - v) \le C \lVert u - u_V \rVert \lVert u - v \rVert . $$
 Chia cho $\alpha \lVert u - u_V \rVert$, rồi lấy cận dưới đúng theo $v \in V$.
+:::
+
+::: lean prop:hilb-galerkin
 :::
 
 Phần 3 là bổ đề Céa. Với $a$ đối xứng, phần 2 nói rằng $u_V$ là phép chiếu trực giao của $u$ lên $V$ đối với tích trong $a$.

@@ -99,6 +99,9 @@ Use the functions `Product`, `MidpointRule` and `MonteCarlo` of `examples/N2/cub
 In Mathlib the integral is the integral of Lebesgue (@rem:mult-lebesgue), and the rectangle $[a, b] \times [c, d]$ is `Set.Icc a b ×ˢ Set.Icc c d`. Let `f : ℝ × ℝ → ℝ` be continuous. Prove in Lean that the integral of `f` over the rectangle equals the iterated integral, with `MeasureTheory.setIntegral_prod`. Then prove that the two iterated integrals are equal, with `MeasureTheory.integral_integral_swap`. In both cases, first show that `f` is integrable on the rectangle, because it is continuous on a compact set.
 :::
 
+::: lean exr:mult-fubini-lean
+:::
+
 ::: exercise exr:mult-basel {level=4 source=beukers1993}
 This exercise proves that $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$ with a double integral, after Beukers, Calabi and Kolk. It uses the change of variables theorem of Chapter 11 (@thm:change-of-variables) in part 4.
 

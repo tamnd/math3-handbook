@@ -12,6 +12,9 @@ $$ B = \{ ((x, y), [u : v]) \in \mathbb{A}^2 \times \mathbb{P}^1 : xv = yu \} $$
 with the morphism $\sigma : B \to \mathbb{A}^2$, $((x, y), [u : v]) \mapsto (x, y)$. The set $E = \sigma^{-1}(0) = \{ 0 \} \times \mathbb{P}^1$ is the **exceptional curve** of the blow-up.
 :::
 
+::: lean def:blw-plane
+:::
+
 By @prop:mrat-product, $B$ is closed in $\mathbb{A}^2 \times \mathbb{P}^1$. The open sets $u \ne 0$ and $v \ne 0$ cover it. In the first we may take $u = 1$. Then $y = xv$, and $x$ and $v = y/x$ are free. We write $y_1 = v$. In the second, $v = 1$ and $x = yu$, and we write $x_1 = u$. So $B$ is the union of two open sets that are isomorphic to $\mathbb{A}^2$ (@fig:blw-charts). There $\sigma$ is
 $$ (x, y_1) \mapsto (x, xy_1) \qquad \text{and} \qquad (x_1, y) \mapsto (x_1y, y) . $$ {#eq:blw-charts}
 The curve $E$ is the line $x = 0$ in the first chart and the line $y = 0$ in the second. On the common part $x_1 = 1/y_1$ and $y = xy_1$.
@@ -28,6 +31,9 @@ The plane and the two charts of its blow-up. The curve $E$ is the vertical thick
 
 ::: proof
 The two charts are isomorphic to $\mathbb{A}^2$, so $B$ is smooth of dimension $2$. They are irreducible open sets with common points, and so their union $B$ is irreducible. If $(x, y) \ne 0$, then $[x : y]$ is the only $[u : v]$ with $xv = yu$. The inverse of $\sigma$ on $\mathbb{A}^2 \setminus \{ 0 \}$ is the morphism $q \mapsto (q, [x(q) : y(q)])$. This gives part 2, since $\sigma(E) = \{ 0 \}$. A nonempty open subset of the irreducible space $B$ is dense in it, and $B$ is closed.
+:::
+
+::: lean prop:blw-plane
 :::
 
 Over $\mathbb{R}$ we can draw $B$. Turn a line about the origin of a horizontal plane, and lift it at the same time. The lines sweep out a twisted surface (@fig:blw-surface). After a half turn the line is the same again, so the top edge and the bottom edge of the picture must be glued. Near $E$ we get a Möbius band.

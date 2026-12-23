@@ -51,6 +51,9 @@ Let $U$ be a bounded open set. Suppose that for each $x \in U$ there is a functi
 $$ G(x, y) = \Phi(y - x) - h_x(y) , \qquad x \in U , \ y \in \bar U , \ y \ne x . $$ {#eq:pgn-green}
 :::
 
+::: lean def:pgn-green
+:::
+
 To be exact, this is the Green's function of $-\Delta$ with the value $0$ on the boundary. It is the temperature at $y$ from a unit source at $x$, when the boundary is kept at $0$. In electricity, $\partial U$ is a conductor at potential $0$, and $-h_x$ is the potential of the charge that $x$ draws onto it. For each $x$ the function $h_x$ solves a Dirichlet problem with continuous data. So $U$ has a Green's function as soon as the Dirichlet problem on $U$ can be solved for all continuous data. We find $G$ for a ball in @sec:pgn-ball. @sec:pgn-perron treats general sets, and @cor:pgn-green-exists gives the condition there.
 
 ::: example ex:pgn-interval (One dimension)

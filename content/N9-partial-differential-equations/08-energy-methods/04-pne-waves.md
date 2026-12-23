@@ -10,6 +10,9 @@ $$ E(t) = \frac12 \int_U \big( u_t^2 + c^2 |\nabla u|^2 \big) \, dx . $$ {#eq:pn
 The first part is the *kinetic energy* and the second part is the *potential energy*.
 :::
 
+::: lean def:pne-wave-energy
+:::
+
 We put $c = 1$, since $v(x, s) = u(x, \frac sc)$ has the speed $1$ (@eq:pwv-scale). Let $T > 0$. The problem is
 $$ u_{tt} - \Delta u = f \ \text{ in } U \times (0, T] , \qquad u = b \ \text{ on } \partial U \times [0, T] , \qquad u = g , \ u_t = h \ \text{ at } t = 0 . $$ {#eq:pne-wave-problem}
 

@@ -1,7 +1,7 @@
 ---
 title: "Cận Hamming"
 source: content/D5-coding-theory/04-bounds/03-cbd-hamming.md
-source_hash: "b18e55fa"
+source_hash: "603b6a59"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ A_q(n, d) \, V_q(n, t) \le q^n . $$ {#eq:cbd-hamming}
 
 ::: proof
 Cho $C$ là một mã có $M = A_q(n, d)$ từ với mọi khoảng cách ít nhất là $d$. Giả sử một từ $y$ nằm trong các quả cầu bán kính $t$ quanh hai từ mã khác nhau $c$ và $c'$. Khi đó theo bất đẳng thức tam giác, $d(c, c') \le d(c, y) + d(y, c') \le 2t \le d - 1$, điều này không thể xảy ra. Vậy $M$ quả cầu đôi một rời nhau, như trong @fig:cbd-hamming. Mỗi quả cầu có $V_q(n, t)$ từ, và tổng cộng chúng có nhiều nhất $q^n$ từ.
+:::
+
+::: lean thm:cbd-hamming
 :::
 
 ::: figure fig:cbd-hamming {fig=d5-cbd-hamming width=0.7}

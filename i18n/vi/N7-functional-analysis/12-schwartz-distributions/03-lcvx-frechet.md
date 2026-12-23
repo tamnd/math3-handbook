@@ -1,7 +1,7 @@
 ---
 title: "Không gian Fréchet"
 source: content/N7-functional-analysis/12-schwartz-distributions/03-lcvx-frechet.md
-source_hash: "9b6628ea"
+source_hash: "b09a0271"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,10 +26,16 @@ Vậy mỗi hình cầu $B_d(x, \varepsilon)$ chứa một tập cơ sở tại 
 Phần 3. Cùng hai ước lượng đó, với $x_i$ và $x_j$ thay cho $x$ và $y$, chứng tỏ rằng $d(x_i, x_j) \to 0$ khi và chỉ khi mỗi $p_k(x_i - x_j) \to 0$.
 :::
 
+::: lean thm:lcvx-frechet-metric
+:::
+
 Mêtric này không phải là một chuẩn, vì $d \le 1$ trên toàn $X$. Thay $p_k$ bằng $\max_{j \le k} p_j$ thì được cùng tôpô đó và một họ tăng.
 
 ::: definition def:lcvx-frechet (Không gian Fréchet)
 Một **không gian Fréchet** là một không gian lồi địa phương có tôpô sinh bởi một dãy $p_1, p_2, \ldots$ các nửa chuẩn, và đầy đủ: mỗi dãy $(x_j)$ với $p_k(x_i - x_j) \to 0$ khi $i, j \to \infty$ với mỗi $k$ hội tụ trong $X$.
+:::
+
+::: lean def:lcvx-frechet
 :::
 
 Theo @thm:lcvx-frechet-metric, một không gian Fréchet là một không gian mêtric đầy đủ với mêtric bất biến @eq:lcvx-metric.
@@ -50,6 +56,9 @@ Cho $X$ và $Y$ là các không gian Fréchet với các họ $(p_k)$ và $(q_l)
 
 1. Một ánh xạ tuyến tính liên tục $T$ từ $X$ lên $Y$ biến các tập mở thành các tập mở. Vậy một song ánh tuyến tính liên tục $T : X \to Y$ có ánh xạ ngược liên tục.
 2. Cho $T_j : X \to Y$ là các ánh xạ tuyến tính liên tục sao cho $T_j x$ hội tụ với mỗi $x \in X$. Khi đó $T x = \lim_j T_j x$ là một ánh xạ tuyến tính liên tục. Với mỗi $l$ có một $C$ và một $k$ với $q_l(T_j x) \le C \max_{i \le k} p_i(x)$ với mọi $j$ và $x$.
+:::
+
+::: lean thm:lcvx-frechet-baire
 :::
 
 Các chứng minh của Chương 5 vẫn đúng khi thay các hình cầu bằng các tập cơ sở, và ta không lặp lại chúng. Trong chứng minh của @thm:omap-open-mapping, bước 1 áp dụng định lý Baire trong $Y$ cho bao đóng của các tập $n \, T(V)$, với một tập cơ sở lồi và cân $V$ tại $0$. Bước 2 chỉ dùng tính đầy đủ của $X$. Với phần 2, các tập

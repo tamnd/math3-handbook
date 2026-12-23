@@ -12,10 +12,16 @@ $$ D = \sum_{p \in X} n_p \, p , \qquad n_p = D(p) . $$
 Divisors are added point by point, and they form an abelian group $\operatorname{Div}(X)$. The divisor $D$ is an **effective divisor**, written $D \geq 0$, if all $n_p \geq 0$. We write $D \geq E$ if $D - E \geq 0$.
 :::
 
+::: lean def:divl-divisor
+:::
+
 So a divisor is a finite combination of points with integer coefficients, and a point $p$ is itself a divisor, with $n_p = 1$. The group $\operatorname{Div}(X)$ is the free abelian group on the set $X$. Unlike the groups of @def:fab-free-abelian its basis is infinite, but each element uses finitely many basis elements.
 
 ::: definition def:divl-degree (Degree of a divisor)
 The **degree of a divisor** $D = \sum_p n_p \, p$ is $\deg D = \sum_p n_p$.
+:::
+
+::: lean def:divl-degree
 :::
 
 The degree is a homomorphism $\operatorname{Div}(X) \to \mathbb{Z}$. An effective divisor of degree $d$ is a list of $d$ points, repetitions allowed and without order.
@@ -24,6 +30,9 @@ The degree is a homomorphism $\operatorname{Div}(X) \to \mathbb{Z}$. An effectiv
 For a nonzero meromorphic function $f$ on $X$ the divisor of $f$ is
 $$ \operatorname{div} f = \sum_{p \in X} (\operatorname{ord}_p f) \, p . $$ {#eq:divl-div}
 A divisor of this form is a **principal divisor**.
+:::
+
+::: lean def:divl-principal
 :::
 
 The sum is finite, since the zeros and poles of $f$ have no limit point by @prop:rsurf-identity and $X$ is compact. From $\operatorname{ord}_p(fg) = \operatorname{ord}_p f + \operatorname{ord}_p g$ we get
@@ -52,10 +61,16 @@ $$ \operatorname{Cl}(X) = \operatorname{Div}(X) / \{ \operatorname{div} f \} $$ 
 of the classes is the **divisor class group** of $X$.
 :::
 
+::: lean def:divl-linear-equivalence
+:::
+
 By @thm:divl-principal-degree equivalent divisors have the same degree. So the degree is a homomorphism $\operatorname{Cl}(X) \to \mathbb{Z}$, onto since a point has degree $1$. Its kernel is the group $\operatorname{Cl}^0(X)$ of the classes of degree $0$. To know which divisors are principal is to know $\operatorname{Cl}^0(X)$. The group $\operatorname{Cl}(X)$ is also called the Picard group of $X$, for a reason that Section 5.4 gives.
 
 ::: definition def:divl-canonical (Canonical divisor)
 The divisor of a nonzero meromorphic differential $\omega$ on $X$ is $\operatorname{div} \omega = \sum_p (\operatorname{ord}_p \omega) \, p$. A divisor of this form is a **canonical divisor**. We write $K$ for a canonical divisor.
+:::
+
+::: lean def:divl-canonical
 :::
 
 By @thm:hodg-functions-exist there is a nonconstant meromorphic function $f$ on $X$, and $df$ is then a nonzero meromorphic differential. So canonical divisors exist. If $\omega$ and $\eta$ are nonzero meromorphic differentials, then $\omega = \varphi \eta$ with a meromorphic function $\varphi$, and $\operatorname{div} \omega = \operatorname{div} \varphi + \operatorname{div} \eta$ (@prop:sdf-quotient). Conversely $\operatorname{div} \varphi + \operatorname{div} \eta$ is the divisor of $\varphi \eta$. So the canonical divisors form exactly one class in $\operatorname{Cl}(X)$. Its degree is $2g - 2$ by @thm:sdf-degree, where $g$ is the genus of $X$. On $\mathbb{P}^1$ the differential $dz$ gives $K = - 2 \infty$ by @eq:sdf-sphere-dz. On $\mathbb{C}/\Lambda$, $dz$ gives $K = 0$. On $y^2 = x^5 - 1$ we may take $K = 2 \infty$ by @eq:divl-dx.

@@ -110,6 +110,9 @@ Mathlib defines the cross product of vectors `u v : Fin 3 → R` as `crossProduc
 3. $\mathbf{u} \times \mathbf{v} \ne \mathbf{0}$ exactly when $\mathbf{u}$ and $\mathbf{v}$ are linearly independent, the condition of @def:regular-surface-patch.
 :::
 
+::: lean exr:surf-cross-lean
+:::
+
 ::: exercise exr:surf-hat-box {level=4 source=heath1897}
 In *On the Sphere and Cylinder*, Archimedes proved that the sphere of radius $a$ has the same area as the side of the cylinder of radius $a$ and height $2a$ around it [@heath1897]. Prove the following form of the theorem, which carries the name hat-box theorem. Let $Z$ be the cylinder $x^2 + y^2 = a^2$, $-a \le z \le a$, and let $T$ map each point of the sphere other than the poles horizontally away from the $z$-axis onto $Z$:
 $$ T(x, y, z) = \Big( \frac{a x}{\sqrt{x^2 + y^2}}, \ \frac{a y}{\sqrt{x^2 + y^2}}, \ z \Big) . $$

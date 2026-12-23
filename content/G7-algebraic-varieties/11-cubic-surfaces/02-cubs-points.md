@@ -8,6 +8,9 @@ title: Lines through a point
 A **cubic surface** is a variety $S = V(F) \subset \mathbb{P}^3$ with a form $F \ne 0$ of degree $3$ in four variables. It is a *smooth cubic surface* if $F$ is a smooth form, that is, if $F$ and its four partial derivatives have no common zero in $\mathbb{P}^3$.
 :::
 
+::: lean def:cubs-surface
+:::
+
 By @prop:tspc-smooth-form the variety $S$ is then smooth of dimension $2$, and $I(S) = (F)$. So the tangent plane $\mathbb{T}_pS$ at a point $p = [a]$ of $S$ has the equation $\sum_j \frac{\partial F}{\partial x_j}(a) \, x_j = 0$. The plane $x^3 = 0$ shows that it is better to ask for a smooth form and not only for a smooth variety.
 
 To find lines on $S$ we cut $S$ with planes. Let $H$ be a plane. We choose coordinates $x, y, z, w$ such that $H$ is $w = 0$. Then $F_H(x, y, z) = F(x, y, z, 0)$ is $0$ or a form of degree $3$ on $H = \mathbb{P}^2$, and $S \cap H$ is its zero set. We call $F_H$ the *section* of $S$ by $H$.
@@ -55,6 +58,9 @@ Three lines through one point are an exception, and the points where this happen
 
 ::: definition def:cubs-eckardt (Eckardt point)
 A point $p$ of a smooth cubic surface $S$ is an **Eckardt point** of $S$ if three lines of $S$ pass through $p$.
+:::
+
+::: lean def:cubs-eckardt
 :::
 
 ::: example ex:cubs-eckardt-fermat (Eckardt points of the Fermat surface)

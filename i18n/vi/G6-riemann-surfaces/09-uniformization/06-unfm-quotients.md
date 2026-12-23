@@ -1,7 +1,7 @@
 ---
 title: "Thương của ba mô hình"
 source: content/G6-riemann-surfaces/09-uniformization/06-unfm-quotients.md
-source_hash: "4ecf7a6e"
+source_hash: "6fb8fc97"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cho $X$ là một mặt Riemann.
 
 ::: definition def:unfm-hyperbolic-surface (Mặt Riemann hyperbolic)
 Một **mặt Riemann hyperbolic** là một mặt Riemann có không gian phủ đơn liên song chỉnh hình với $\mathbb{D}$.
+:::
+
+::: lean def:unfm-hyperbolic-surface
 :::
 
 ## Danh sách

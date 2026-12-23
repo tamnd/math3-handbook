@@ -15,6 +15,9 @@ Let $W$ be a connected open subset of a Riemann surface. A **Perron family on a 
 Its *envelope* is the function $\sup \mathcal{F}$ with the value $\sup_{u \in \mathcal{F}} u(x) \in (- \infty, \infty]$ at $x$.
 :::
 
+::: lean def:unfm-perron-family
+:::
+
 ::: theorem thm:unfm-perron (Perron's method) {lean="none: the proof needs the Poisson modification and the principle of Harnack, which Mathlib does not have"}
 Let $\mathcal{F}$ be a Perron family on $W$. Then the envelope $\sup \mathcal{F}$ is harmonic on $W$, or it is $\infty$ at each point of $W$.
 :::

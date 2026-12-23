@@ -1,7 +1,7 @@
 ---
 title: "Sóng trên một tập bị chặn"
 source: content/N9-partial-differential-equations/08-energy-methods/04-pne-waves.md
-source_hash: "e8365d42"
+source_hash: "a6297d79"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cái trống có vành cố định nhận một cú đẩy. Cùng một c
 Cho $u$ là một nghiệm của $u_{tt} = c^2 \Delta u$ trên $U$. Tại thời điểm $t$, **năng lượng của sóng** $u$ là
 $$ E(t) = \frac12 \int_U \big( u_t^2 + c^2 |\nabla u|^2 \big) \, dx . $$ {#eq:pne-energy}
 Phần thứ nhất là *động năng* và phần thứ hai là *thế năng*.
+:::
+
+::: lean def:pne-wave-energy
 :::
 
 Ta đặt $c = 1$, vì $v(x, s) = u(x, \frac sc)$ có tốc độ $1$ (@eq:pwv-scale). Cho $T > 0$. Bài toán là

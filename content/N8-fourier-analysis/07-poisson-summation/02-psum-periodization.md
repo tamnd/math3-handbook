@@ -14,6 +14,9 @@ $$ f_{\mathrm{per}}(x) = \sum_{n \in \mathbb{Z}} f(x + n) , $$ {#eq:psum-periodi
 defined at every $x$ where the series converges absolutely.
 :::
 
+::: lean def:psum-periodization
+:::
+
 The box $f = \mathbf{1}_{[0, 1)}$ has $f_{\mathrm{per}} = 1$ everywhere: each $x$ has exactly one $n$ with $x + n \in [0, 1)$. The triangle $\Lambda(x) = \max(1 - |x|, 0)$ also has $\Lambda_{\mathrm{per}} = 1$, since for $0 \le x < 1$ the two terms that are not zero are $1 - x$ and $x$. So different functions can have the same periodization.
 
 @fig:psum-periodization shows two Gaussians of integral $1$. For the wide one almost nothing is left of the shape. The next proposition says what is left: the values of $\hat f$ at the integers.

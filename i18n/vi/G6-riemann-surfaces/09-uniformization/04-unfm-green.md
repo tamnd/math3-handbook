@@ -1,7 +1,7 @@
 ---
 title: "Hàm Green"
 source: content/G6-riemann-surfaces/09-uniformization/04-unfm-green.md
-source_hash: "744f1016"
+source_hash: "8a299b3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $X$ là một mặt Riemann, $p \in X$, và $z$ là một bản đồ với 
 
 ::: definition def:unfm-green (Hàm Green)
 **Hàm Green của một mặt Riemann** $X$ với cực điểm $p$ là hàm điều hòa dương nhỏ nhất $G_p$ trên $X \setminus \{ p \}$ có cực lôgarit tại $p$. Tức là $G_p > 0$, và $G_p \leq h$ với mỗi hàm điều hòa dương $h$ trên $X \setminus \{ p \}$ có cực lôgarit tại $p$.
+:::
+
+::: lean def:unfm-green
 :::
 
 Có nhiều nhất một hàm như vậy, và có thể không có hàm nào. Theo định nghĩa, một ánh xạ song chỉnh hình $F \colon X \to Y$ biến hàm Green này thành hàm Green kia, $G_{F(p)} \circ F = G_p$.

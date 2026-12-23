@@ -1,7 +1,7 @@
 ---
 title: Bản đồ và cấu trúc phức
 source: content/G6-riemann-surfaces/01-riemann-surfaces/02-rsurf-charts.md
-source_hash: "de759e46"
+source_hash: "e0cf4318"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \varphi_{2} \circ \varphi_1^{-1} \colon \varphi_1(U_1 \cap U_2) \to \varphi_2
 là chỉnh hình.
 :::
 
+::: lean def:rsurf-complex-chart
+:::
+
 Ánh xạ chuyển là một song ánh giữa hai tập mở của $\mathbb{C}$. Nếu nó chỉnh hình thì nó đơn diệp, nên ánh xạ ngược $\varphi_1 \circ \varphi_2^{-1}$ của nó chỉnh hình theo @thm:argp-inverse. Vậy quan hệ tương thích là đối xứng, và các ánh xạ chuyển của những bản đồ tương thích là song chỉnh hình với đạo hàm khác không. @fig:rsurf-charts vẽ hai bản đồ tương thích.
 
 ::: figure fig:rsurf-charts {fig=g6-rsurf-charts width=0.85}
@@ -26,6 +29,9 @@ Hai bản đồ $\varphi_1$ và $\varphi_2$ trên một mặt $X$, với các mi
 Một **tập bản đồ chỉnh hình** trên $X$ là một họ các bản đồ phức trên $X$ có miền xác định phủ $X$ và tương thích từng đôi một. Một tập bản đồ chỉnh hình là cực đại khi nó không nằm trong một tập bản đồ chỉnh hình lớn hơn. Một **cấu trúc phức** trên $X$ là một tập bản đồ chỉnh hình cực đại.
 :::
 
+::: lean def:rsurf-holomorphic-atlas
+:::
+
 Mỗi tập bản đồ chỉnh hình $\mathcal{A}$ nằm trong đúng một tập bản đồ tối đại. Tập này gồm mọi bản đồ phức tương thích với mỗi bản đồ của $\mathcal{A}$. Hai tập bản đồ cho cùng một cấu trúc phức khi và chỉ khi hợp của chúng là một tập bản đồ chỉnh hình. Đây là các khẳng định của @thm:smf-maximal-atlas, và chứng minh của nó vẫn đúng khi thay “trơn” bằng “chỉnh hình”. Điểm duy nhất cần kiểm tra là các bản đồ mới tương thích với nhau. Cho $\psi_1$ và $\psi_2$ tương thích với mọi bản đồ của $\mathcal{A}$, và cho $x$ nằm trong cả hai miền xác định. Lấy một bản đồ $\varphi$ của $\mathcal{A}$ tại $x$. Gần $\psi_1(x)$ ta có $\psi_2 \circ \psi_1^{-1} = (\psi_2 \circ \varphi^{-1}) \circ (\varphi \circ \psi_1^{-1})$, một hợp thành của các ánh xạ chỉnh hình. Tính chỉnh hình là một tính chất địa phương, nên $\psi_2 \circ \psi_1^{-1}$ chỉnh hình.
 
 Vì thế trong thực hành một cấu trúc phức được cho bởi một tập bản đồ, thường chỉ có hai hoặc ba bản đồ, và ta gọi tên cấu trúc theo tập bản đồ đó. Một bản đồ của cấu trúc là một tọa độ địa phương. Một bản đồ $\varphi$ với $\varphi(p) = 0$ được gọi là có tâm tại $p$, và ta thường viết $z$ cho $\varphi$ và cho các giá trị của nó.
@@ -34,6 +40,9 @@ Vì thế trong thực hành một cấu trúc phức được cho bởi một t
 
 ::: definition def:rsurf-riemann-surface (Mặt Riemann)
 Một **mặt Riemann** là một [[hausdorff-space|không gian Hausdorff]] liên thông $X$ có cơ sở đếm được, cùng với một cấu trúc phức trên $X$.
+:::
+
+::: lean def:rsurf-riemann-surface
 :::
 
 Mặt phẳng $\mathbb{C}$ với tập bản đồ $\{ \mathrm{id} \}$ là một mặt Riemann. Mỗi tập mở liên thông của $\mathbb{C}$ cũng vậy, với một bản đồ duy nhất cho bởi phép bao hàm. Tập bản đồ $\{ \bar{z} \}$ trên tập $\mathbb{C}$ cho một cấu trúc phức thứ hai, vì $\bar{z}$ không phải là một hàm chỉnh hình của $z$. Nhưng phép liên hợp $z \mapsto \bar z$ biến cấu trúc này thành cấu trúc kia, nên hai mặt là như nhau sai khác một phép đặt lại tên các điểm. Mục 1.5 làm rõ điều này.

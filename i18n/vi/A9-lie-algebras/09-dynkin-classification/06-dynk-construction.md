@@ -1,7 +1,7 @@
 ---
 title: "Các hệ nghiệm của các sơ đồ"
 source: content/A9-lie-algebras/09-dynkin-classification/06-dynk-construction.md
-source_hash: "027d27ba"
+source_hash: "97349c3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ Trong biểu đồ Hasse của $G_2$ ở Chương 7 có một nghiệm ở trên
 
 ::: definition def:dynk-highest-root (Nghiệm cao nhất)
 Cho $\Phi$ bất khả quy với một cơ sở nghiệm $\Delta$. Theo định nghĩa, **nghiệm cao nhất** của $\Phi$ đối với $\Delta$ là nghiệm dương $\theta$ có chiều cao lớn nhất.
+:::
+
+::: lean def:dynk-highest-root
 :::
 
 ::: proposition prop:dynk-highest (Nghiệm cao nhất là duy nhất) {lean="none: the uniqueness of the highest root needs a long argument on irreducible root systems; Mathlib does not have it"}

@@ -9,6 +9,9 @@ Let $f, g \in L^2(\mathbb{R})$. The **short-time Fourier transform** of $f$ with
 $$ V_g f(x, \xi) = \int_{\mathbb{R}} f(t) \, \overline{g(t - x)} \, e^{-2\pi i t \xi} \, dt . $$ {#eq:uncp-stft}
 :::
 
+::: lean def:uncp-stft
+:::
+
 The integrand is a product of two functions in $L^2(\mathbb{R})$, so the integral converges. With $g_{x, \xi}(t) = e^{2\pi i \xi t} g(t - x)$ we have $V_g f(x, \xi) = \langle g_{x, \xi}, f \rangle$. The function $g_{x, \xi}$ is a *time-frequency atom*. If $g$ has the means $\mu(g) = \mu(\hat g) = 0$, then $g_{x, \xi}$ has the mean $x$ and its transform has the mean $\xi$, with the spreads of $g$. The function $|V_g f|^2$ is the *spectrogram* of $f$. In this section $g(t) = 2^{1/4} e^{-\pi t^2}$ unless we say otherwise. It has norm $1$, and by @prop:uncp-equality it has the best product of spreads.
 
 ::: proposition prop:uncp-stft-inversion (Energy and inversion) {lean="none: Mathlib has no short-time Fourier transform and no inversion for it"}

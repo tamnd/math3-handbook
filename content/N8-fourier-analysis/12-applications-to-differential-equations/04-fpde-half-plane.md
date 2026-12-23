@@ -9,6 +9,9 @@ The **Poisson kernel for the half-plane** is the family of functions
 $$ P_y(x) = \frac{1}{\pi} \, \frac{y}{x^2 + y^2} , \qquad y > 0 , \qquad \text{with } \hat P_y(\xi) = e^{-2\pi y |\xi|} . $$ {#eq:fpde-half-plane-kernel}
 :::
 
+::: lean def:fpde-half-plane-kernel
+:::
+
 N5 wrote $Q_y$ for this kernel. We have $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ and $P_y(x) = y^{-1} P_1(x/y)$. So @lem:fpde-means applies with $\varepsilon = y$. The product of the factors gives $P_y * P_{y'} = P_{y + y'}$. With $z = x + iy$ we have $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$, which is harmonic on $U$. The kernel falls only like $x^{-2}$ (@fig:fpde-half-plane).
 
 ::: figure fig:fpde-half-plane {fig=n8-fpde-half-plane width=0.8}

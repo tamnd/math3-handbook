@@ -10,14 +10,23 @@ $$ B(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \math
 and the **closed ball** is $\overline{B}(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \mathbf{a} \rVert \le r \}$.
 :::
 
+::: lean def:open-ball
+:::
+
 In $\mathbb{R}$ the open ball $B(a, r)$ is the interval $(a - r, a + r)$. In $\mathbb{R}^2$ it is a disc without its circle, and in $\mathbb{R}^3$ a solid ball without its sphere. The definition uses the Euclidean norm. A ball of the max norm is a square or a cube, and by @thm:norms-equivalent each ball of one norm contains a ball of the other norm with the same centre. So all the notions of this chapter, which only ask for some ball inside a set, are the same for each norm on $\mathbb{R}^n$.
 
 ::: definition def:open-set (Open set)
 A set $U \subseteq \mathbb{R}^n$ is **open** if for each $\mathbf{a} \in U$ there is an $r > 0$ with $B(\mathbf{a}, r) \subseteq U$.
 :::
 
+::: lean def:open-set
+:::
+
 ::: definition def:closed-set (Closed set)
 A set $F \subseteq \mathbb{R}^n$ is **closed** if its complement $\mathbb{R}^n \setminus F$ is open.
+:::
+
+::: lean def:closed-set
 :::
 
 The radius $r$ may depend on the point. Near the edge of an open disc the radius must be small, but it is never 0.
@@ -59,6 +68,9 @@ So $B(\mathbf{x}, s)$ lies in the complement, and the complement is open.
 2. The complement of an intersection is the union of the complements, and the complement of a union is the intersection of the complements, by De Morgan's laws (@prop:sets-de-morgan-families). Apply part 1 to the complements.
 :::
 
+::: lean prop:top-unions-intersections
+:::
+
 The word "finitely" matters. The open balls $B(\mathbf{0}, 1/k)$ for $k = 1, 2, 3, \dots$ have the intersection $\{\mathbf{0}\}$, which is not open. The closed balls $\overline{B}(\mathbf{0}, 1 - 1/k)$ have the union $B(\mathbf{0}, 1)$, which is not closed.
 
 ## Interior, closure and boundary
@@ -69,12 +81,21 @@ Each set $A$ has a largest open part and a smallest closed set around it. The po
 A point $\mathbf{a}$ is an [interior point]{.idx} of a set $A \subseteq \mathbb{R}^n$ if some ball $B(\mathbf{a}, r)$ lies in $A$. The **interior** $\operatorname{int} A$ is the set of the interior points of $A$.
 :::
 
+::: lean def:interior
+:::
+
 ::: definition def:closure (Closure)
 The **closure** $\overline{A}$ of a set $A \subseteq \mathbb{R}^n$ is the set of the points $\mathbf{a}$ such that each ball $B(\mathbf{a}, r)$ contains a point of $A$.
 :::
 
+::: lean def:closure
+:::
+
 ::: definition def:boundary (Boundary)
 The **boundary** of a set $A \subseteq \mathbb{R}^n$ is the set $\partial A = \overline{A} \setminus \operatorname{int} A$. A point $\mathbf{a}$ lies in $\partial A$ when each ball $B(\mathbf{a}, r)$ contains a point of $A$ and a point of the complement of $A$.
+:::
+
+::: lean def:boundary
 :::
 
 ::: figure fig:top-interior-boundary {fig=n2-interior-boundary width=0.6}
@@ -95,6 +116,9 @@ Let $A \subseteq \mathbb{R}^n$. Then:
 1. Let $\mathbf{a} \in \operatorname{int} A$, with $B(\mathbf{a}, r) \subseteq A$. Each point $\mathbf{x}$ of $B(\mathbf{a}, r)$ has a ball $B(\mathbf{x}, s) \subseteq B(\mathbf{a}, r) \subseteq A$ by @prop:top-balls-open, so $\mathbf{x} \in \operatorname{int} A$. Thus $B(\mathbf{a}, r) \subseteq \operatorname{int} A$, and $\operatorname{int} A$ is open. If $U \subseteq A$ is open, each point of $U$ has a ball in $U$, hence in $A$, so $U \subseteq \operatorname{int} A$.
 2. A point is not in $\overline{A}$ exactly when some ball around it misses $A$, that is, lies in the complement $A^c$. So the complement of $\overline{A}$ is $\operatorname{int}(A^c)$, which is open by part 1, and $\overline{A}$ is closed. If $F \supseteq A$ is closed, then $F^c$ is an open set inside $A^c$, so $F^c \subseteq \operatorname{int}(A^c)$ by part 1, and $\overline{A} \subseteq F$.
 3. If $A$ is open, part 1 with $U = A$ gives $A \subseteq \operatorname{int} A$, and $\operatorname{int} A \subseteq A$ always holds. Conversely $A = \operatorname{int} A$ is open by part 1. The statement on closed sets follows in the same way from part 2.
+:::
+
+::: lean prop:top-interior-closure
 :::
 
 ::: check chk:top-open-sets

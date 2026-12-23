@@ -12,6 +12,9 @@ By @thm:line-integral-reparametrization this number does not change under a repa
 Let $D \subseteq \mathbb{R}^2$ be a closed and bounded set whose boundary is the union of finitely many piecewise $C^1$ closed curves that do not meet. A direction on each of these curves is a **positively oriented boundary** of $D$ if $D$ lies to the left of each curve. That is, at each point $\mathbf{p}$ of a curve where its velocity $\mathbf{v}$ exists and is not $\mathbf{0}$, the points $\mathbf{p} + s(-v_2, v_1)$ lie in $D$ for all small $s > 0$. We write $\partial D$ for the boundary with this direction, and $\int_{\partial D}$ for the sum of the line integrals over its curves.
 :::
 
+::: lean def:positively-oriented-boundary
+:::
+
 The vector $(-v_2, v_1)$ is $\mathbf{v}$ turned by a quarter turn counterclockwise. So if you walk along a positively oriented boundary, the region is on your left hand. For a disc this means that the circle runs counterclockwise. For an annulus the outer circle runs counterclockwise and the inner circle runs clockwise, as we see in @sec:green-pieces.
 
 For the rectangle $R = [a, b] \times [c, d]$ the positively oriented boundary has four sides:
@@ -26,6 +29,9 @@ For the rectangle $R = [a, b] \times [c, d]$ the positively oriented boundary ha
 ::: definition def:scalar-curl (Scalar curl)
 Let $\mathbf{F} = (P, Q)$ be a vector field of class $C^1$ on an open set $U \subseteq \mathbb{R}^2$. The **scalar curl** of $\mathbf{F}$ is the function
 $$ \operatorname{curl} \mathbf{F} = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \quad \text{on } U . $$
+:::
+
+::: lean def:scalar-curl
 :::
 
 For $\mathbf{F} = (-y, x)$ we get $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$. For a gradient field $\mathbf{F} = \nabla f$ with $f$ of class $C^2$ we get $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ by the symmetry of the second derivatives. In @sec:green-flux we see that the scalar curl measures how much the field turns around each point.

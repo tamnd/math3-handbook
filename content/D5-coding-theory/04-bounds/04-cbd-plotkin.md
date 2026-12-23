@@ -22,6 +22,9 @@ we see that this number is at most $M^2 - M^2/q = \theta M^2$. Over the $n$ coor
 So $M(M - 1) d \le \theta n M^2$. Divide by $M$ to get $M(d - \theta n) \le d$. Since $d - \theta n > 0$, we have $M \le d/(d - \theta n)$. As $M$ is an integer, we may round the right side down.
 :::
 
+::: lean thm:cbd-plotkin
+:::
+
 ::: figure fig:cbd-plotkin {fig=d5-cbd-plotkin width=0.85}
 Four words of length 6 with all distances 4. Each column has two zeros and two ones, so it separates $2 \cdot 2 = 4$ pairs of rows. The sum over the 6 columns is 24, and so is the sum of the 6 distances.
 :::

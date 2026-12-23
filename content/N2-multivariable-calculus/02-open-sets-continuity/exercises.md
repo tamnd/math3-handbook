@@ -84,6 +84,9 @@ Let $g \colon \mathbb{R} \to \mathbb{R}$ be continuous.
 In Mathlib, the closed ball $\overline{B}(\mathbf{a}, r)$ is `Metric.closedBall a r`, and a set `K` is compact when `IsCompact K` holds. Prove in Lean that each closed ball of `EuclideanSpace ℝ (Fin 2)` is compact. Then prove that each closed and bounded set of this space is compact, as in @thm:heine-borel.
 :::
 
+::: lean exr:top-compact-lean
+:::
+
 ::: exercise exr:top-image-compact {level=3}
 Let $K \subseteq \mathbb{R}^n$ be compact and let $\mathbf{f} \colon K \to \mathbb{R}^m$ be continuous.
 

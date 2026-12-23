@@ -32,6 +32,9 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 By @thm:fser-uniqueness, $f = g$ almost everywhere. If $f$ is continuous, then $f - g$ is continuous and $0$ almost everywhere, so $f = g$ everywhere.
 :::
 
+::: lean thm:fser-absolute-convergence
+:::
+
 ::: corollary cor:fser-c2-convergence (Convergence for a smooth function) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}
 Let $f \in C^1(\mathbb{T})$ with $f'$ piecewise $C^1$. Then for $N \ge 1$
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
@@ -52,6 +55,9 @@ $$ \sum_{k \text{ odd}} \frac{1}{k^2} = \frac{\pi^2}{8} , \qquad \sum_{n = 1}^{\
 
 ::: proof
 Put $\theta = 0$ in @eq:fser-triangle-sum: $0 = \frac{\pi}{2} - \frac{4}{\pi} \sum_{k \text{ odd}} k^{-2}$. For the second sum, the even terms are $\sum_m (2m)^{-2} = \frac14 \sum_n n^{-2}$. So $\frac34 \sum_n n^{-2} = \pi^2/8$.
+:::
+
+::: lean cor:fser-odd-squares
 :::
 
 N7 found the second sum from Parseval's identity for the sawtooth (@prop:hilb-basel). Here it comes from convergence at a point. The error of the partial sum is
@@ -91,6 +97,9 @@ Let $g(x) = \frac{\pi^2}{6} - \frac{\pi x}{2} + \frac{x^2}{4}$ on $[0, 2\pi]$. T
 $$ \hat g(n) = \frac{\widehat{g'}(n)}{i n} = \frac{1}{2 n^2} \qquad (n \ne 0) . $$
 Also $2\pi \hat g(0) = \int_0^{2\pi} g = \frac{\pi^3}{3} - \pi^3 + \frac{2\pi^3}{3} = 0$. The coefficients are summable and $g$ is continuous, so by @thm:fser-absolute-convergence, for all $x$,
 $$ g(x) = \sum_{n \ne 0} \frac{e^{i n x}}{2 n^2} = \sum_{k = 1}^{\infty} \frac{\cos k x}{k^2} . $$
+:::
+
+::: lean prop:fser-cosine-series
 :::
 
 @fig:fser-cosine-series shows the closed form with the band of N3.

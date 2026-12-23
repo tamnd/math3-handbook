@@ -1,7 +1,7 @@
 ---
 title: "Định lý Riemann"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/05-cdiv-riemann.md
-source_hash: "d8001bb6"
+source_hash: "a2ac5eae"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Vế phải không phụ thuộc vào $m$. Ta gọi nó là $c$. Theo quy tắc 
 
 ::: definition def:cdiv-genus (Giống)
 Số $g$ trong @thm:cdiv-riemann là **giống của đường cong xạ ảnh trơn** $C$. Ta cũng viết $g(C)$.
+:::
+
+::: lean def:cdiv-genus
 :::
 
 Vậy giống là số chiều mà đường cong mất đi so với đường thẳng, với các ước có bậc lớn. Giống được xác định bởi trường $k(C)$ trên $k$, vì các điểm và các cấp cũng được xác định như vậy (@prop:cdiv-points). Các đường cong đẳng cấu có cùng giống. Ở đây không dùng tọa độ và cũng không dùng tôpô.

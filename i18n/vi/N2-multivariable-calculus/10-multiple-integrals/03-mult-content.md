@@ -1,7 +1,7 @@
 ---
 title: Tập có thể tích không
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "d037f8d8"
+source_hash: "bea5aad0"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Ta muốn lấy tích phân trên một hình tròn, một tam giác hay miền 
 ::: definition def:content-zero (Thể tích không)
 Một tập $Z \subseteq \mathbb{R}^n$ có **thể tích không** nếu với mỗi $\varepsilon > 0$ có hữu hạn hộp $B_1, \dots, B_k$ với
 $$ Z \subseteq B_1 \cup \dots \cup B_k \qquad \text{và} \qquad v(B_1) + \dots + v(B_k) < \varepsilon . $$
+:::
+
+::: lean def:content-zero
 :::
 
 Một điểm của $\mathbb{R}^n$ có thể tích không: nó nằm trong một hình lập phương cạnh $s$, và $s^n < \varepsilon$ khi $s$ nhỏ. Vậy mỗi tập hữu hạn có thể tích không. Một tập con của một tập có thể tích không cũng có thể tích không. Một hợp hữu hạn các tập có thể tích không cũng có thể tích không: phủ tập thứ $j$ bằng các hộp có tổng thể tích nhỏ hơn $\varepsilon/m$, trong đó $m$ là số tập. Một đoạn thẳng trong $\mathbb{R}^2$ song song với một trục có thể tích không, vì nó nằm trong một hình chữ nhật mỏng. Tương tự, mỗi mặt của một hộp có thể tích không, nên biên của một hộp có thể tích không.
@@ -61,12 +64,18 @@ Cùng phân hoạch đó chứng minh thêm một sự kiện mà ta cần. Nế
 Một tập bị chặn $D \subseteq \mathbb{R}^n$ là **đo được Jordan** nếu biên $\partial D$ của nó (@def:boundary) có thể tích không.
 :::
 
+::: lean def:jordan-measurable
+:::
+
 Một hình tròn, một tam giác, một đa giác, và một miền nằm giữa hai đồ thị của các hàm liên tục đều đo được Jordan, theo @prop:content-zero-graph.
 
 ::: definition def:integral-over-region (Tích phân trên một miền)
 Cho $D \subseteq \mathbb{R}^n$ đo được Jordan và $f \colon D \to \mathbb{R}$ bị chặn. Chọn một hộp $Q$ chứa $D$, và cho $f_D \colon Q \to \mathbb{R}$ bằng $f$ trên $D$ và bằng 0 trên $Q \setminus D$. Nếu $f_D$ khả tích trên $Q$, thì $f$ khả tích trên $D$ và
 $$ \int_D f = \int_Q f_D . $$
 Thể tích của $D$ là $v(D) = \int_D 1$. Trong $\mathbb{R}^2$ ta cũng gọi nó là diện tích của $D$.
+:::
+
+::: lean def:integral-over-region
 :::
 
 Tích phân không phụ thuộc vào hộp. Nếu $Q \subseteq Q'$ là hai hộp chứa $D$, lấy một phân hoạch của $Q'$ nhận $Q$ làm một hộp con. Hàm $f_D$ bằng 0 trên mọi hộp con khác, nên phần 5 của @thm:mult-integral-properties cho cùng một tích phân trên $Q$ và trên $Q'$. Với hai hộp tổng quát, so sánh cả hai với một hộp chứa cả hai.

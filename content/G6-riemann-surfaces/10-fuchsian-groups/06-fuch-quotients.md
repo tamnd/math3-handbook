@@ -93,6 +93,9 @@ Output: $\mu$, $\nu_2$, $\nu_3$, $\nu_\infty$ and the genus $g$ of $X_0(N)$.
 4. Return these numbers and $g$ from @eq:fuch-genus.
 :::
 
+::: lean alg:fuch-genus
+:::
+
 It finds the genus $0$ for $N = 1$ to $10$, $12$, $13$, $16$, $18$ and $25$, and the genus $1$ for $N = 11$, $14$, $15$, $17$, $19$, $20$, $21$, $24$, $27$, $32$, $36$ and $49$. For all other $N \leq 100$ the genus is at least $2$, for example $2$ for $N = 37$. The counts have closed forms [@diamond2005, Chapter 3], such as $\mu = N \prod_{p \mid N} (1 + \frac{1}{p})$. The tests compare them with the program for $N \leq 100$.
 
 ::: check chk:fuch-quotients

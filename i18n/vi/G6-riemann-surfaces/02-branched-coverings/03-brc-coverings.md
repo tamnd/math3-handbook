@@ -1,7 +1,7 @@
 ---
 title: Phủ rẽ nhánh và đơn đạo
 source: content/G6-riemann-surfaces/02-branched-coverings/03-brc-coverings.md
-source_hash: "b0ba5b86"
+source_hash: "6f27ee82"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bên ngoài các điểm rẽ nhánh, một ánh xạ chỉnh hình khác hằng
 
 ::: definition def:brc-branched-covering (Phủ rẽ nhánh)
 Cho $X$ và $Y$ là các mặt Riemann compact. Một **phủ rẽ nhánh** của $Y$ là một ánh xạ chỉnh hình khác hằng $f \colon X \to Y$. Số lá của nó là $\deg f$, và tập rẽ nhánh của nó là tập hữu hạn $B \subset Y$ gồm các điểm rẽ nhánh của nó.
+:::
+
+::: lean def:brc-branched-covering
 :::
 
 Vì $B$ hữu hạn và $X$, $Y$ là các mặt liên thông, các tập $Y \setminus B$ và $X \setminus f^{-1}(B)$ liên thông và mở.
@@ -36,6 +39,9 @@ Cố định một điểm gốc $y_0 \in Y \setminus B$, và đánh số các �
 **Biểu diễn đơn đạo** của $f$ là đồng cấu
 $$ \rho \colon \pi_1(Y \setminus B, y_0) \to S_n , \qquad x^{\rho [\gamma]} = x \cdot [\gamma] . $$ {#eq:brc-monodromy}
 Ảnh của nó là **nhóm đơn đạo** của $f$.
+:::
+
+::: lean def:brc-monodromy
 :::
 
 Vì tích của các đường đóng nâng lên thành tích của các phép nâng, ta có $\rho([\gamma][\delta]) = \rho[\gamma] \, \rho[\delta]$. Đổi cách đánh số $F$ thì $\rho$ bị liên hợp với một hoán vị. Một đường đi tới một điểm gốc khác cũng có tác dụng như vậy, qua phép nâng. Nhóm đơn đạo bắc cầu, vì $X \setminus f^{-1}(B)$ liên thông đường, như trong chứng minh của @prop:covr-sheets.

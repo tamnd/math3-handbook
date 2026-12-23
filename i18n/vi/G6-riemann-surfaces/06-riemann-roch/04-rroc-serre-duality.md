@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Serre và định lý"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "e91d2241"
+source_hash: "c0e21089"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \dim \Omega(D) = l(K - D) . $$ {#eq:rroc-omega-dimension}
 Với $r \in \mathcal{R}$ và một vi phân phân hình $\omega$ trên $X$, đặt
 $$ \langle r, \omega \rangle = \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega) . $$ {#eq:rroc-residue-pairing}
 *Phép ghép cặp thặng dư* của $H^1(D)$ và $\Omega(D)$ là ánh xạ song tuyến tính gửi lớp của $r$ và $\omega \in \Omega(D)$ tới $\langle r, \omega \rangle$.
+:::
+
+::: lean def:rroc-residue-pairing
 :::
 
 Tổng này hữu hạn, vì cả $r_p$ lẫn $\omega$ đều chỉnh hình tại mọi điểm trừ hữu hạn điểm. Phép ghép cặp được xác định tốt trên các lớp. Cho $\omega \in \Omega(D)$. Nếu $r \in \mathcal{R}(D)$ thì $r_p \omega$ có cấp ít nhất $- D(p) + D(p) = 0$ tại $p$, nên nó không có thặng dư. Nếu $r = f \in \mathcal{M}(X)$ thì $\langle f, \omega \rangle$ là tổng mọi thặng dư của vi phân phân hình $f \omega$, và tổng đó bằng $0$ theo @thm:sdf-residue-theorem.

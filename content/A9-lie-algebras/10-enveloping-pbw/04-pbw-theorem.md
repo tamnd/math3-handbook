@@ -76,6 +76,9 @@ For part 1 we must show that $\varphi$ is injective on each $S^p(L)$. Let $\varp
 A **PBW basis** of $U(L)$ is the basis of the ordered monomials @eq:pbw-ordered for a basis of $L$ with a total order.
 :::
 
+::: lean def:pbw-basis
+:::
+
 ## First consequences
 
 ::: corollary cor:pbw-injective ($L$ lies in $U(L)$) {lean="none: Mathlib does not prove that a Lie algebra embeds in its enveloping algebra over a field"}

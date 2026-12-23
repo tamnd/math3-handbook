@@ -12,6 +12,9 @@ $$ C = \{ [s^3 : s^2t : st^2 : t^3] : [s : t] \in \mathbb{P}^1 \} \subset \mathb
 The image of $C$ under a projective map of $\mathbb{P}^3$ is also called a twisted cubic.
 :::
 
+::: lean def:pvar-twisted-cubic
+:::
+
 A factor $\lambda$ on $s$ and $t$ gives the factor $\lambda^3$ on the four coordinates, and they are not all $0$. In the piece $x_0 \ne 0$ we take $s = 1$, and $C$ is the affine curve $(t, t^2, t^3)$ of @ex:pvar-extra-line. The only other point is $[0 : 0 : 0 : 1]$, for $s = 0$ (@fig:pvar-twisted).
 
 ::: figure fig:pvar-twisted {fig=g7-pvar-twisted width=0.55}
@@ -62,6 +65,9 @@ Two polynomials $f, g \in I(C)$ never generate $I(C)$. This ideal is homogeneous
 
 ::: definition def:pvar-general-position (General linear position)
 Let $n \ge 1$. A finite set of $m \ge n + 1$ points of $\mathbb{P}^n$ consists of **points in general linear position** if no $n + 1$ of them lie in a hyperplane. In other words, any $n + 1$ of their coordinate vectors are a basis of $k^{n + 1}$.
+:::
+
+::: lean def:pvar-general-position
 :::
 
 On $\mathbb{P}^1$ this says that the points are different. In $\mathbb{P}^2$ it says that no three of them are on a line. By @ex:pvar-planes-cubic any set of at least four points of the twisted cubic is in general linear position in $\mathbb{P}^3$.

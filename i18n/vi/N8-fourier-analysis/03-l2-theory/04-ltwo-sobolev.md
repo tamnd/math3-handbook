@@ -1,7 +1,7 @@
 ---
 title: "Không gian Sobolev trên đường tròn"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "c9009644"
+source_hash: "de08e7de"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Theo @prop:fser-derivative, phép lấy đạo hàm nhân $\hat f(n)$ với $i n
 ::: definition def:ltwo-sobolev (Không gian Sobolev trên đường tròn)
 Cho $s \ge 0$. Ta gọi không gian $H^s(\mathbb{T})$ gồm các $f \in L^2(\mathbb{T})$ thỏa mãn điều kiện sau là **không gian Sobolev trên đường tròn**:
 $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^2 < \infty . $$
+:::
+
+::: lean def:ltwo-sobolev
 :::
 
 Vậy $H^0(\mathbb{T}) = L^2(\mathbb{T})$, và $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ với $t < s$. Theo @thm:ltwo-riesz-fischer, $H^s(\mathbb{T})$ là tập các $f$ sao cho $((1 + n^2)^{s/2} \hat f(n))$ thuộc $\ell^2(\mathbb{Z})$, và nó là một không gian Hilbert. Với $s$ nguyên, nó là không gian các hàm có $s$ đạo hàm trong $L^2$.

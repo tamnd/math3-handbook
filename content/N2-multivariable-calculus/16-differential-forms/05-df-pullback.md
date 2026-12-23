@@ -14,6 +14,9 @@ $$ \boldsymbol{\varphi}^{*} \omega = \sum_I (a_I \circ \boldsymbol{\varphi}) \; 
 For a function $f$ on $V$, $\boldsymbol{\varphi}^{*} f = f \circ \boldsymbol{\varphi}$.
 :::
 
+::: lean def:pullback-form
+:::
+
 So we substitute $\mathbf{y} = \boldsymbol{\varphi}(\mathbf{x})$ in the coefficients and replace $dy_i$ by $d\varphi_i$. The value of $d\varphi_i$ on a vector $\mathbf{v}$ is the $i$-th coordinate of $D\boldsymbol{\varphi}(\mathbf{x}) \, \mathbf{v}$. With part 3 of @prop:df-wedge-rules this gives the meaning of the pullback:
 $$ (\boldsymbol{\varphi}^{*} \omega)(\mathbf{x})(\mathbf{v}_1, \dots, \mathbf{v}_k) = \omega(\boldsymbol{\varphi}(\mathbf{x}))\big( D\boldsymbol{\varphi}(\mathbf{x}) \, \mathbf{v}_1, \dots, D\boldsymbol{\varphi}(\mathbf{x}) \, \mathbf{v}_k \big) . $$ {#eq:df-pullback-value}
 To measure vectors at $\mathbf{x}$, the pullback pushes them forward by the derivative and measures the images with $\omega$ (@fig:df-pullback). From @eq:df-pullback, $\boldsymbol{\varphi}^{*}(\alpha \wedge \beta) = \boldsymbol{\varphi}^{*} \alpha \wedge \boldsymbol{\varphi}^{*} \beta$. From @eq:df-pullback-value and the chain rule $D(\boldsymbol{\psi} \circ \boldsymbol{\varphi}) = D\boldsymbol{\psi} \, D\boldsymbol{\varphi}$ (@thm:chain-rule-rn), $(\boldsymbol{\psi} \circ \boldsymbol{\varphi})^{*} \omega = \boldsymbol{\varphi}^{*}(\boldsymbol{\psi}^{*} \omega)$.

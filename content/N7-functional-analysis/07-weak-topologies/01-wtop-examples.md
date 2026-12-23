@@ -17,6 +17,9 @@ Let $(e_n)$ be an orthonormal sequence in a Hilbert space $H$.
 For $n \ne m$, $\lVert e_n - e_m \rVert^2 = \lVert e_n \rVert^2 + \lVert e_m \rVert^2 = 2$ by Pythagoras. A convergent subsequence would be a Cauchy sequence, and its terms are at the distance $\sqrt2$ from each other. By Bessel's inequality (@prop:hilb-bessel), $\sum_n |\langle e_n, y \rangle|^2 \le \lVert y \rVert^2$. The terms of a convergent series tend to $0$, so $\langle e_n, y \rangle \to 0$. Each $f \in H^*$ is $f(x) = \langle y, x \rangle$ for some $y \in H$ (@thm:hilb-riesz-frechet).
 :::
 
+::: lean prop:wtop-orthonormal
+:::
+
 The numbers $\langle e_n, y \rangle$ are the coefficients of $y$ in the orthonormal system. Part 2 says that the coefficients of a vector of $H$ tend to $0$, and the speed depends on $y$. For $y_k = 1/k$ in $\ell^2$, $\langle e_n, y \rangle = 1/n$, as in @fig:wtop-opening. For $y_k = 1/(\sqrt{k} \log(k + 1))$ the decay is slower, and no single rate holds for all $y$.
 
 A computer sees only finitely many coordinates. The next algorithm computes pairings in $\ell^2$ with the first $N$ coordinates of each vector.

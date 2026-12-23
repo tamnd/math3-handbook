@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi của một hàm khả tích"
 source: content/N8-fourier-analysis/05-fourier-transform/02-ftr-l1.md
-source_hash: "c57bf9be"
+source_hash: "43fc9346"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Vế phải không phụ thuộc vào $\xi$. Nó dần tới $0$ khi $h \to 0$ t
 Cho $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ là một hộp. Tích phân của tích $\prod_j \mathbf{1}_{[a_j, b_j]}(x_j) e^{-2\pi i x_j \xi_j}$ tách ra theo @thm:fub-fubini, nên
 $$ \widehat{\mathbf{1}_Q}(\xi) = \prod_{j=1}^{n} \int_{a_j}^{b_j} e^{-2\pi i x_j \xi_j} \, dx_j , \qquad \Big| \int_{a_j}^{b_j} e^{-2\pi i x_j \xi_j} \, dx_j \Big| \le \min\Big( b_j - a_j, \frac{1}{\pi |\xi_j|} \Big) . $$
 Có một tọa độ với $|\xi_j| \ge |\xi| / \sqrt{n}$, nên $|\widehat{\mathbf{1}_Q}(\xi)| \le \frac{\sqrt n}{\pi |\xi|} \prod_{k \ne j} (b_k - a_k)$, và cận này dần tới $0$. Theo tính tuyến tính, $\hat s(\xi) \to 0$ với mọi hàm bậc thang $s$. Cho $\varepsilon > 0$. Các hàm bậc thang trù mật trong $L^1(\mathbb{R}^n)$ (@thm:lsp-dense), nên có $s$ với $\lVert f - s \rVert_1 < \varepsilon$. Khi đó $|\hat f(\xi)| \le \varepsilon + |\hat s(\xi)|$, và $\limsup_{|\xi| \to \infty} |\hat f(\xi)| \le \varepsilon$.
+:::
+
+::: lean thm:ftr-riemann-lebesgue
 :::
 
 Vậy $\hat f$ nằm trong không gian $C_0(\mathbb{R}^n)$ của các hàm liên tục dần tới $0$ ở vô cực. Bổ đề không cho tốc độ nào. Biến đổi $\frac{\sin \pi \xi}{\pi \xi}$ ở phần 1 của @ex:ftr-four dần tới $0$ cỡ $\frac{1}{\pi |\xi|}$, và @fig:ftr-riemann-lebesgue cho thấy điều đó chậm đến đâu. Nó không khả tích (@prop:lint-sinc), nên $\hat f$ không nhất thiết nằm trong $L^1$ khi $f$ nằm trong đó. @exr:ftr-slow-decay xây dựng các hàm khả tích có biến đổi giảm chậm hơn bất kỳ lũy thừa cho trước nào của $|\xi|$.
@@ -45,6 +48,9 @@ Cho $f \in L^1(\mathbb{R}^n)$, cho $h, \eta \in \mathbb{R}^n$, và cho $A$ là m
 Phần 1: thế $x = y + h$, theo tính bất biến tịnh tiến (@prop:lint-translation). Khi đó $e^{-2\pi i (y + h) \cdot \xi} = e^{-2\pi i h \cdot \xi} e^{-2\pi i y \cdot \xi}$. Phần 2: $e^{2\pi i x \cdot \eta} e^{-2\pi i x \cdot \xi} = e^{-2\pi i x \cdot (\xi - \eta)}$. Phần 3: thế $y = Ax$. Theo @thm:cvar-change-of-variables, $dy = |\det A| \, dx$, và $x \cdot \xi = A^{-1} y \cdot \xi = y \cdot A^{-\mathsf T} \xi$. Phép co giãn ứng với $A = \delta I$, và phép đối xứng ứng với $A = -I$. Phần 4: lấy liên hợp @eq:ftr-transform. Nếu $f$ thực và chẵn, các phần 3 và 4 cho $\hat f(\xi) = \hat f(-\xi) = \overline{\hat f(\xi)}$.
 :::
 
+::: lean prop:ftr-rules
+:::
+
 Phép tịnh tiến trở thành một pha, và phép điều biến trở thành phép tịnh tiến. Phép co giãn đổi độ rộng theo $x$ lấy độ rộng theo $\xi$. @fig:ftr-dilation cho thấy điều này với hàm Gauss ở phần 3 của @ex:ftr-four. Hàm $e^{-\pi x^2 / \delta^2}$ có biến đổi $\delta \, e^{-\pi \delta^2 \xi^2}$, nên một hàm hẹp có biến đổi rộng. Chương 11 phát biểu chính xác sự đánh đổi này thành nguyên lý bất định.
 
 ::: figure fig:ftr-dilation {fig=n8-ftr-dilation width=0.95}
@@ -59,6 +65,9 @@ Cho $f \in L^1(\mathbb{R}^n)$ xuyên tâm. Khi đó $\hat f$ xuyên tâm.
 
 ::: proof
 Cho $A$ là một ma trận trực giao. Khi đó $|\det A| = 1$, $A^{-\mathsf T} = A$ và $f(Ax) = f(x)$, nên phần 3 của @prop:ftr-rules cho $\hat f(A \xi) = \hat f(\xi)$. Hai điểm bất kỳ với $|\xi| = |\xi'|$ thỏa mãn $\xi' = A\xi$ với một ma trận trực giao $A$ nào đó, nên $\hat f(\xi') = \hat f(\xi)$.
+:::
+
+::: lean prop:ftr-radial
 :::
 
 ::: check chk:ftr-l1

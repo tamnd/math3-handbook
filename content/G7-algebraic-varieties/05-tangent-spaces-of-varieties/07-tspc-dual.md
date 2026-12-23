@@ -10,6 +10,9 @@ When a point runs along a curve in $\mathbb{P}^2$, its tangent line runs along a
 Let $X \subsetneq \mathbb{P}^n$ be an irreducible projective variety. The **dual variety** $X^* \subseteq \check{\mathbb{P}}^n$ is the closure of the set of all hyperplanes that contain $\mathbb{T}_pX$ for some smooth point $p$ of $X$. If $X$ is a curve in $\mathbb{P}^2$, we call $X^*$ the **dual curve**.
 :::
 
+::: lean def:tspc-dual
+:::
+
 The bad hyperplanes in the proof of @thm:tspc-bertini are the points of $X^*$. For a conic we can find $X^*$ with a matrix. In characteristic not $2$, write the quadratic form as $v^{\mathsf{T}}Av$ with a symmetric matrix $A$. The derivatives of the form at $v$ are the entries of $2Av$. If they are $0$, then $v^{\mathsf{T}}Av = 0$ too. So the form is smooth exactly when $A$ is invertible, and then the conic is irreducible (@thm:pvar-quadrics).
 
 ::: proposition prop:tspc-dual-conic (The dual of a conic) {lean="none: the dual of a conic needs the tangent lines of a conic and the closure in the dual plane, a computation with Projectivization that Mathlib does not give as a short proof"}

@@ -1,13 +1,16 @@
 ---
 title: "Các mã RM(r, m)"
 source: content/D5-coding-theory/09-reed-muller/02-rmc-definition.md
-source_hash: "4e3cf14a"
+source_hash: "d272311f"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:rmc-rm (Mã Reed-Muller)
 Cho $0 \le r \le m$. **Mã Reed-Muller** $\operatorname{RM}(r, m)$ bậc $r$ là tập mọi từ độ dài $2^m$ có đa thức rút gọn bậc nhiều nhất là $r$. Ta cũng đặt $\operatorname{RM}(-1, m) = \{0\}$.
+:::
+
+::: lean def:rmc-rm
 :::
 
 Tổng của hai đa thức rút gọn bậc nhiều nhất là $r$ là một đa thức rút gọn bậc nhiều nhất là $r$, nên đây là một mã tuyến tính. (Ở đây đa thức 0 được tính với mọi $r$.) Thứ tự của các điểm là @eq:rmc-order. Một thứ tự khác cho một mã tương đương (@def:lcod-equivalent). Trong chương này, khi nói một mã “là mã” của một chương khác, ta hiểu là hai mã bằng nhau sai khác thứ tự của các vị trí.
@@ -19,6 +22,9 @@ $$ k = \sum_{i=0}^{r} \binom{m}{i} . $$ {#eq:rmc-dimension}
 
 ::: proof
 Các từ của các đơn thức $x_S$ với $|S| \le r$ sinh ra mã. Theo tính duy nhất trong @prop:rmc-polynomials, không có tổng không tầm thường nào của chúng là từ 0, nên chúng độc lập tuyến tính. Có $\binom{m}{i}$ tập $S$ với $|S| = i$.
+:::
+
+::: lean thm:rmc-dimension
 :::
 
 Vậy $\operatorname{RM}(1, 5)$ có số chiều $1 + 5 = 6$. Đó là mã của phần mở đầu.
@@ -34,6 +40,9 @@ $$ \sum_{x \in \mathbb{F}_2^m} c(x) = a_{\{1, \dots, m\}} . $$ {#eq:rmc-sum}
 
 ::: proof
 Từ của $x_S$ có $2^{m - |S|}$ chữ số 1. Số này lẻ chỉ khi $|S| = m$. Vậy trong $\mathbb{F}_2$, chỉ đơn thức $x_1 x_2 \cdots x_m$ đóng góp vào tổng.
+:::
+
+::: lean lem:rmc-sum
 :::
 
 Một từ có trọng số chẵn khi và chỉ khi tổng các chữ cái của nó bằng 0. Vậy với $m \ge 1$, mã $\operatorname{RM}(m - 1, m)$ là mã trọng số chẵn.

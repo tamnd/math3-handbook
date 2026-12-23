@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Fourier và hệ Haar
 source: content/N7-functional-analysis/02-hilbert-spaces/06-hilb-fourier.md
-source_hash: "f53f79cf"
+source_hash: "ea8d3407"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Các hàm $e_n(x) = e^{i n x}$, $n \in \mathbb{Z}$, tạo thành một hệ tr�
 Tính trực chuẩn là một phép tính tích phân trực tiếp. Về tính đầy đủ, xấp xỉ $f$ trong $L^2$ bởi một hàm liên tục có giá compact, cắt nó lại để nó triệt tiêu tại $\pm \pi$, rồi xấp xỉ đều kết quả bởi một đa thức lượng giác (@cor:sw-trigonometric). @exr:hilb-trig-complete đưa ra các chi tiết.
 :::
 
+::: lean thm:hilb-trig-complete
+:::
+
 Theo @thm:hilb-parseval, mỗi $f \in L^2[-\pi, \pi]$ là tổng của chuỗi Fourier của nó theo chuẩn của $L^2$, và $\lVert f \rVert^2 = \sum_{n \in \mathbb{Z}} |\langle e_n, f \rangle|^2$.
 
 ::: proposition prop:hilb-basel (Tổng nghịch đảo các bình phương)
@@ -36,6 +39,9 @@ $$ \sum_{n = 1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 
 ::: proof
 Áp dụng đẳng thức Parseval cho $f(x) = x$. Các hệ số là $c_0 = 0$ và $|c_n|^2 = \frac{1}{n^2}$ với $n \ne 0$, và $\lVert f \rVert^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} x^2 \, dx = \frac{\pi^2}{3}$. Vậy $\frac{\pi^2}{3} = \sum_{n \ne 0} \frac{1}{n^2} = 2 \sum_{n \ge 1} \frac{1}{n^2}$.
+:::
+
+::: lean prop:hilb-basel
 :::
 
 Cùng các bước đó với $x^2$, có các hệ số $c_0 = \frac{\pi^2}{3}$ và $c_n = \frac{2 (-1)^n}{n^2}$, cho $\sum 1/n^4 = \pi^4/90$ trong @exr:hilb-basel-four.
@@ -58,6 +64,9 @@ Hai hàm Haar cùng mức có giá rời nhau. Với hai mức $j < j'$, hàm $\
 
 ::: proposition prop:hilb-haar-complete (Hệ Haar là đầy đủ)
 Hệ Haar là một hệ trực chuẩn đầy đủ của $L^2[0, 1]$. Với mỗi $n$, cho $V_n$ là không gian các hàm bậc thang là hằng trên mỗi khoảng $[m 2^{-n}, (m + 1) 2^{-n})$. Nó là bao tuyến tính của $1$ và các $\psi_{j,k}$ với $j < n$, và phép chiếu $P_{V_n} f$ lấy giá trị trung bình của $f$ trên mỗi khoảng này.
+:::
+
+::: lean prop:hilb-haar-complete
 :::
 
 @exr:hilb-haar-complete đưa ra chứng minh. Các hàm $1$ và $\psi_{j,k}$ với $j < n$ là $2^n$ vectơ trực chuẩn của $V_n$, và hợp của các $V_n$ là trù mật.

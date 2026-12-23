@@ -1,7 +1,7 @@
 ---
 title: "Một sợi dây dao động"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/01-cst-examples.md
-source_hash: "2426c7c5"
+source_hash: "8611e023"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $\lambda \in \mathbb{C}$, và cho $u$ là một hàm liên tục trên $[0, 
 
 ::: proof
 Giả sử $u$ là nghiệm của bài toán. Hàm $f = \lambda u$ liên tục, và cả $u$ lẫn $K f$ đều là nghiệm của $-w'' = f$ với $w(0) = w(1) = 0$. Hiệu $d$ của chúng có $d'' = 0$, nên nó là hàm tuyến tính, và nó triệt tiêu tại $0$ và $1$. Vậy $u = K f = \lambda K u$. Ngược lại, cho $u = \lambda K u$. Khi đó $u = K(\lambda u)$ với $\lambda u$ liên tục, nên $u$ khả vi liên tục hai lần, $-u'' = \lambda u$, và $u(0) = u(1) = 0$.
+:::
+
+::: lean prop:cst-string
 :::
 
 Với $\lambda \ne 0$, đẳng thức $u = \lambda K u$ nói rằng $K u = \mu u$ với $\mu = 1/\lambda$. Mục 9.6 đã tìm mọi trị riêng của $K$ theo cách này: $\mu_n = 1/(n^2 \pi^2)$, và không gian riêng của $\mu_n$ được sinh bởi $\sin(n \pi x)$. @fig:cst-eigenvalues vẽ chúng trên đường thẳng thực. Chúng dương, giảm dần và dần tới $0$, một điểm nằm trong $\sigma(K)$ nhưng không phải là trị riêng.

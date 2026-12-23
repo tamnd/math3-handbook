@@ -12,6 +12,9 @@ $$ \chi(n) = \begin{cases} \chi(n \bmod q) & \text{if } \gcd(n, q) = 1 , \\ 0 & 
 is a **Dirichlet character** modulo $q$.
 :::
 
+::: lean def:fagr-dirichlet-character
+:::
+
 A [[dirichlet-character|Dirichlet character]] has the period $q$, and $\chi(mn) = \chi(m)\chi(n)$ for all integers $m, n$: if one of them has a common factor with $q$, then so does $mn$, and both sides are $0$. By @eq:fagr-dual-size there are $\varphi(q)$ Dirichlet characters modulo $q$. The one that comes from the trivial character is $\chi_0$. It has the value $1$ at the $n$ with $\gcd(n, q) = 1$ and $0$ at the others.
 
 ::: example ex:fagr-mod-five (The characters modulo 5)
@@ -39,6 +42,9 @@ where $\chi$ runs through the $\varphi(q)$ Dirichlet characters modulo $q$.
 
 ::: proof
 If $\gcd(n, q) = 1$, this is @eq:fagr-dual-orthogonality on the group $G = (\mathbb{Z}/q\mathbb{Z})^\times$, for the classes of $a$ and $n$. If $\gcd(n, q) > 1$, then all $\chi(n) = 0$, and $n \equiv a$ is impossible because $\gcd(a, q) = 1$.
+:::
+
+::: lean prop:fagr-progression
 :::
 
 For $q = 5$ and $a = 2$ the values $\overline{\chi_k(2)}$ are $1, -i, -1, i$. At $n = 2$ the sum is $\frac14(1 + 1 + 1 + 1) = 1$, and at $n = 3$ it is $\frac14(1 - 1 + 1 - 1) = 0$.

@@ -1,7 +1,7 @@
 ---
 title: "Hàm chính quy"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/02-mrat-regular.md
-source_hash: "b08f3b95"
+source_hash: "ab69f502"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ reviewed_by: ""
 Một **đa tạp tựa xạ ảnh** là một tập con mở $X$ của một đa tạp xạ ảnh $Z \subseteq \mathbb{P}^n$, với tôpô Zariski mà nó có với tư cách một tập con của $\mathbb{P}^n$.
 :::
 
+::: lean def:mrat-quasi-projective
+:::
+
 Các đa tạp xạ ảnh là tựa xạ ảnh. Ta coi $\mathbb{A}^n$ là mảnh afin chuẩn $U_0$ của $\mathbb{P}^n$. Khi đó một đa tạp $X \subseteq \mathbb{A}^n$ là tập con mở $\overline{X} \cap U_0$ của bao đóng xạ ảnh của nó, nên nó là tựa xạ ảnh. Một tập con mở của một đa tạp tựa xạ ảnh là tựa xạ ảnh, và một tập con đóng cũng vậy. Như trong Chương 1, các đa tạp có thể khả quy. Khi một mệnh đề cần một đa tạp bất khả quy, chúng tôi nói rõ điều đó.
 
 Thương $G/H$ của hai dạng cùng bậc có một giá trị tại mỗi điểm $p = [a]$ với $H(a) \ne 0$, vì một nhân tử $\lambda$ trong các tọa độ được giản ước. Đó là những hàm mà ta cho phép, gần mỗi điểm.
 
 ::: definition def:mrat-regular (Hàm chính quy)
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp tựa xạ ảnh. Một hàm $f : X \to k$ là một **hàm chính quy** nếu điều sau đúng với mỗi $p \in X$. Có một lân cận mở $U \subseteq X$ của $p$ và hai dạng $G$ và $H$ cùng bậc sao cho $H$ không có không điểm nào trong $U$ và $f = G/H$ trên $U$. Các hàm chính quy trên một tập mở $U \subseteq X$ lập thành tập $\mathcal{O}_X(U)$.
+:::
+
+::: lean def:mrat-regular
 :::
 
 Tổng và tích của các hàm chính quy là chính quy, nên $\mathcal{O}_X(U)$ là một $k$-đại số. Nếu một hàm chính quy $f$ không có không điểm nào thì $1/f = H/G$ là chính quy. Định nghĩa mang tính địa phương: một hàm là chính quy trên $U$ ngay khi nó chính quy trên mỗi tập của một phủ mở của $U$.

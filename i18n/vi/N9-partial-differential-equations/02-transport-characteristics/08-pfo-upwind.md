@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ ngược gió"
 source: content/N9-partial-differential-equations/02-transport-characteristics/08-pfo-upwind.md
-source_hash: "ced6149a"
+source_hash: "e3d2b1af"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \frac{U_j^{k+1} - U_j^k}{\tau} + b \, \frac{U_j^k - U_{j-1}^k}{h} = 0 . $$
 ::: definition def:pfo-upwind (Lược đồ ngược gió)
 Số $\lambda = \frac{b\tau}{h}$ là **số Courant**. **Lược đồ ngược gió** cho $u_t + bu_x = 0$ với $b > 0$ là
 $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \qquad (j \in \mathbb{Z}, \; k \ge 0) . $$ {#eq:pfo-upwind}
+:::
+
+::: lean def:pfo-upwind
 :::
 
 Số Courant là quãng đường gió đi được trong một bước thời gian, đo bằng số ô có độ dài $h$. Với $0 \le \lambda \le 1$, giá trị mới là trung bình của hai giá trị cũ, với các trọng số $1 - \lambda$ và $\lambda$. Có một lý do hình học cho điều này. Nghiệm chính xác lấy giá trị tại $jh$ từ điểm $jh - b\tau = (j - \lambda)h$ ở thời điểm cũ. Với $0 \le \lambda \le 1$, điểm này nằm giữa hai điểm lưới, và lược đồ đọc giá trị ở đó bằng nội suy tuyến tính.
@@ -41,6 +44,9 @@ $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 
 Bước 3, phép cộng. Sai số $E_j^k = U_j^k - u_j^k$ thỏa mãn hệ thức truy hồi của Bước 1 với $r = \frac12 \lambda(1 - \lambda)h^2 M$, và $E_j^0 = 0$. Theo @eq:pfo-stability, $\sup_j |E_j^k| \le kr$. Vì $k\lambda h = kb\tau = bt_k$, đây chính là @eq:pfo-upwind-error. Vì $1 - \lambda \le 1$ và $h \le \tau + h$, cận với hằng số $C$ suy ra từ đó.
 :::
 
+::: lean thm:pfo-upwind
+:::
+
 Chứng minh có hai phần, và hai phần này trở lại trong mọi chứng minh hội tụ của một phương pháp lưới. Lược đồ gần như đúng với nghiệm chính xác (Bước 2), và nó không làm sai số lớn lên (Bước 1). Phần thứ hai là tính ổn định của lược đồ, và đó là chỗ đã dùng $\lambda \le 1$.
 
 Tính ổn định không còn khi $\lambda > 1$. Lấy $U_j^0 = (-1)^j \varepsilon$. Khi đó $U_{j-1}^0 = -U_j^0$, và mỗi bước nhân với $1 - 2\lambda < -1$. Một sai số cỡ $\varepsilon$ tăng như $(2\lambda - 1)^k \varepsilon$. Với $\lambda = 1.5$ và $50$ bước, thừa số là $2^{50} \approx 10^{15}$, nên sai số làm tròn phá hỏng kết quả.
@@ -58,6 +64,9 @@ Với dữ kiện bị chặn $U_j^0 = \cos \frac{j\pi}{2}$, các giá trị th�
 
 ::: proof
 Với $U_j = e^{ij\theta}$, ta có $U_{j+1} - U_{j-1} = (e^{i\theta} - e^{-i\theta}) U_j = 2i \sin \theta \, U_j$. Vậy một bước nhân với $1 - i\lambda \sin \theta$, số có môđun $(1 + \lambda^2 \sin^2 \theta)^{1/2}$. Lược đồ tuyến tính với hệ số thực, nên với phần thực và $\theta = \frac\pi2$ ta được $U_j^k = \operatorname{Re} \big( (1 - i\lambda)^k i^j \big)$. Với $j = 0$ và $j = 1$, đây là phần thực và phần ảo của $(1 - i\lambda)^k$, sai khác dấu. Số lớn hơn trong hai số này ít nhất bằng $\frac{1}{\sqrt2} |1 - i\lambda|^k$.
+:::
+
+::: lean prop:pfo-centered
 :::
 
 Vậy không có số Courant cố định nào giúp được: mọi sóng với $\sin \theta \ne 0$ đều tăng, và với một thời điểm cố định, số bước $k = \frac{t}{\tau}$ tiến ra vô cùng khi $h \to 0$. Một xấp xỉ tốt hơn của đạo hàm đã cho một lược đồ vô dụng. @fig:pfo-upwind cho thấy cả hai lược đồ trên một hàm bậc thang.

@@ -1,7 +1,7 @@
 ---
 title: "Dạng bình phương khả tích"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/03-hodg-l2.md
-source_hash: "4af0477d"
+source_hash: "782b72e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Vậy $(k_n)$ là một dãy Cauchy. Vì $V$ đầy đủ nên dãy này có gi�
 2. Đặt $z = x - k$, lấy $k' \in K$ với $k' \ne 0$, và đặt $c = \langle z, k' \rangle / \| k' \|^2$. Khi đó
 $$ \delta^2 \le \| z - c k' \|^2 = \| z \|^2 - \frac{| \langle z, k' \rangle |^2}{\| k' \|^2} = \delta^2 - \frac{| \langle z, k' \rangle |^2}{\| k' \|^2} , $$
 nên $\langle z, k' \rangle = 0$. Như vậy $x = k + z$ với $z \in K^\perp$. Nếu cũng có $x = k_1 + z_1$ với cùng tính chất đó thì $k - k_1 = z_1 - z$ nằm trong $K$ và trong $K^\perp$. Vậy nó trực giao với chính nó, và nó bằng $0$.
+:::
+
+::: lean thm:hodg-projection
 :::
 
 ::: figure fig:hodg-projection {fig=g6-hodg-projection width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: "Tính phẳng trung thành"
 source: content/A7-commutative-algebra/12-flatness/05-flt-faithful.md
-source_hash: "4c6608b4"
+source_hash: "db1dbbb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,10 +32,16 @@ Cho $\varphi : A \to B$ là một đồng cấu vành.
 3. Phép địa phương hóa $B \to B_{\mathfrak{q}}$ là phẳng, nên $B_{\mathfrak{q}}$ là một $A$-môđun phẳng theo phần 2. Theo phần 1, $A_{\mathfrak{p}} \otimes_A B_{\mathfrak{q}}$ phẳng trên $A_{\mathfrak{p}}$. Đó là $B_{\mathfrak{q}}$ được địa phương hóa tại ảnh của $A \setminus \mathfrak{p}$. Các phần tử của ảnh này vốn đã khả nghịch trong $B_{\mathfrak{q}}$, nên nó chính là $B_{\mathfrak{q}}$.
 :::
 
+::: lean prop:flt-base-change
+:::
+
 ## Các môđun phẳng trung thành
 
 ::: definition def:flt-faithfully-flat (Môđun phẳng trung thành)
 Một $A$-môđun $M$ là một **môđun phẳng trung thành** khi nó phẳng và $N \otimes_A M \neq 0$ với mọi $A$-môđun $N \ne 0$. Một đồng cấu vành $A \to B$ là phẳng trung thành khi $B$ là một $A$-môđun phẳng trung thành.
+:::
+
+::: lean def:flt-faithfully-flat
 :::
 
 Một môđun tự do $A^{(J)}$ với $J \ne \emptyset$ là phẳng trung thành, vì $N \otimes_A A^{(J)} \cong N^{(J)}$. Vậy $A \to A[x]$ là phẳng trung thành. Môđun không thì phẳng trên mọi vành, và nó chỉ phẳng trung thành trên vành không.
@@ -58,6 +64,9 @@ Với một $A$-môđun phẳng $M$, các điều sau tương đương.
 *Phần 3 kéo theo phần 1.* Nếu $N \otimes_A M = 0$, thì $0 \to N \to 0$ trở thành khớp sau khi lấy tích tensor với $M$. Vậy nó khớp, và $N = 0$.
 :::
 
+::: lean prop:flt-faithful-module
+:::
+
 Với các đồng cấu vành, tính phẳng trung thành là một tính chất của ánh xạ giữa các phổ.
 
 ::: theorem thm:flt-faithful (Các đồng cấu vành phẳng trung thành)
@@ -76,12 +85,18 @@ Các phần 1 và 2 tương đương theo @prop:flt-faithful-module.
 *Phần 3 kéo theo phần 2.* Cho $\mathfrak{q}$ là một iđêan nguyên tố của $B$ nằm trên $\mathfrak{m}$. Khi đó $\mathfrak{m}B \subseteq \mathfrak{q} \neq B$.
 :::
 
+::: lean thm:flt-faithful
+:::
+
 ::: corollary cor:flt-local-faithful (Các đồng cấu địa phương phẳng)
 Một đồng cấu địa phương phẳng $A \to B$ giữa các vành địa phương là phẳng trung thành, nên $\operatorname{Spec} B \to \operatorname{Spec} A$ là toàn ánh.
 :::
 
 ::: proof
 Cho $\mathfrak{m}$ và $\mathfrak{n}$ là các iđêan tối đại. Khi đó $\mathfrak{m}B \subseteq \mathfrak{n} \neq B$, và $\mathfrak{m}$ là iđêan tối đại duy nhất của $A$. Vậy phần 2 của @thm:flt-faithful đúng.
+:::
+
+::: lean cor:flt-local-faithful
 :::
 
 Hệ quả này sẽ cho tính đi xuống. Mệnh đề đảo của nó ở trong @exr:flt-local-faithful.

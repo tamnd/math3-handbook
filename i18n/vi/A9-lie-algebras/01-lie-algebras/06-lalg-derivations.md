@@ -1,7 +1,7 @@
 ---
 title: "Phép suy dẫn"
 source: content/A9-lie-algebras/01-lie-algebras/06-lalg-derivations.md
-source_hash: "a01963b7"
+source_hash: "32f3b257"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục 1.2 đã tìm ra quy tắc tích $(fg)' = f'g + fg'$ cho ánh xạ $z \map
 
 ::: definition def:lalg-derivation (Phép suy dẫn)
 Một **phép suy dẫn của đại số Lie** $L$ là một ánh xạ tuyến tính $D : L \to L$ với $D[x, y] = [Dx, y] + [x, Dy]$ với mọi $x, y \in L$. Ta viết $\operatorname{Der} L$ cho tập các phép suy dẫn của $L$.
+:::
+
+::: lean def:lalg-derivation
 :::
 
 $\operatorname{Der} L$ là một không gian con của $\mathfrak{gl}(L)$. Nó không đóng với phép hợp thành, như $(fg)'' = f''g + 2f'g' + fg''$ cho thấy, nhưng móc bỏ đi số hạng thừa.
@@ -26,10 +29,16 @@ $$ DD'[x, y] = D([D'x, y] + [x, D'y]) = [DD'x, y] + [D'x, Dy] + [Dx, D'y] + [x, 
 Đổi chỗ $D$ và $D'$ rồi trừ. Hai số hạng giữa xuất hiện trong cả hai khai triển và triệt tiêu, chỉ còn lại $(DD' - D'D)[x, y] = [(DD' - D'D)x, y] + [x, (DD' - D'D)y]$. Vậy $[D, D'] = DD' - D'D$ là một phép suy dẫn.
 :::
 
+::: lean prop:lalg-der-subalgebra
+:::
+
 Với $x \in L$ ta viết $\operatorname{ad} x$ cho ánh xạ tuyến tính $L \to L$, $y \mapsto [x, y]$. Dạng @eq:lalg-jacobi-leibniz của đồng nhất thức Jacobi nói rằng $\operatorname{ad} x \, [y, z] = [\operatorname{ad} x \, y, z] + [y, \operatorname{ad} x \, z]$. Vậy $\operatorname{ad} x$ là một phép suy dẫn.
 
 ::: definition def:lalg-inner-derivation (Phép suy dẫn trong)
 Một phép suy dẫn của $L$ là một **phép suy dẫn trong** nếu nó bằng $\operatorname{ad} x$ với một $x \in L$ nào đó.
+:::
+
+::: lean def:lalg-inner-derivation
 :::
 
 Các phép suy dẫn trong tạo thành ảnh của $\operatorname{ad} : L \to \operatorname{Der} L$, có hạt nhân là tâm $Z(L)$. Vậy chúng có số chiều $\dim L - \dim Z(L)$. Chúng tạo thành một iđêan của $\operatorname{Der} L$. Với $D \in \operatorname{Der} L$ và $x, y \in L$, $[D, \operatorname{ad} x](y) = D[x, y] - [x, Dy] = [Dx, y] = (\operatorname{ad} Dx)(y)$, nên $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ lại là phép suy dẫn trong.

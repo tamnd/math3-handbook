@@ -1,7 +1,7 @@
 ---
 title: "Định lý Plancherel trên không gian Schwartz"
 source: content/N8-fourier-analysis/06-plancherel/02-plch-schwartz.md
-source_hash: "6a4b987d"
+source_hash: "aaffee01"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ tức là $\langle \hat f, \hat g \rangle = \langle f, g \rangle$. Nói riêng $
 Cho $\psi = \overline{\hat f}$. Nó nằm trong $\mathcal{S}(\mathbb{R}^n)$, vì $\hat f$ nằm trong đó theo @thm:ftr-schwartz-invariant. Lấy liên hợp bên trong tích phân,
 $$ \hat \psi(x) = \int \overline{\hat f(\xi)} \, e^{-2\pi i x \cdot \xi} \, d\xi = \overline{\int \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi} = \overline{f(x)} , $$
 theo phép nghịch đảo Fourier trên $\mathcal{S}(\mathbb{R}^n)$. Cả $g$ và $\psi$ đều khả tích, nên công thức nhân cho $\int \hat g \, \psi = \int g \, \hat \psi$. Đây là @eq:plch-schwartz. Với $g = f$ nó trở thành $\lVert \hat f \rVert_2^2 = \lVert f \rVert_2^2$.
+:::
+
+::: lean thm:plch-schwartz
 :::
 
 Phép biến đổi ngược cũng giữ nguyên chuẩn, vì $\check g(x) = \hat g(-x)$ và phép phản xạ $x \mapsto -x$ giữ nguyên tích phân. Chứng minh đã dùng phép nghịch đảo, và chứng minh của @thm:ftr-inversion dựa trên hàm Gauss.

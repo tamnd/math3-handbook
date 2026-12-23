@@ -1,7 +1,7 @@
 ---
 title: Định lý toán tử ngược bị chặn
 source: content/N7-functional-analysis/05-baire-at-work/04-omap-bounded-inverse.md
-source_hash: "cbe86570"
+source_hash: "bea4d986"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $X$ và $Y$ là các không gian Banach, và cho $T \in B(X, Y)$.
 2. Ảnh $R$ là một không gian con đóng của $Y$, nên nó là một không gian Banach. Phần 1 áp dụng được cho $T \colon X \to R$, và $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert T x \rVert$.
 :::
 
+::: lean thm:omap-bounded-inverse
+:::
+
 Phần 1 là **định lý toán tử ngược bị chặn**, và phần 2 là chiều ngược lại của @thm:bop-closed-range đã được hứa trong Chương 3. Gộp lại, chúng nói rằng một toán tử đơn ánh giữa các không gian Banach có ảnh đóng đúng khi nó bị chặn dưới. Khi $T$ có hạt nhân không tầm thường, phần 2 của @thm:omap-open-mapping chọn một nghiệm tốt trong mỗi lớp $x + \ker T$. Trong ví dụ của Mục 5.3, hạt nhân của $D$ gồm các hằng số, và hằng số tốt nhất $\frac32$ đến từ lựa chọn tốt nhất trong mỗi lớp $V g + C$.
 
 Chẳng hạn, cho $\varphi \in C[0, 1]$, và đặt $(M_\varphi f)(x) = \varphi(x) f(x)$ trên $L^2[0, 1]$. Nếu tập các không điểm của $\varphi$ có độ đo không, thì $M_\varphi$ là đơn ánh. Nếu $|\varphi| \ge c > 0$ trên $[0, 1]$, thì $\lVert M_\varphi f \rVert \ge c \lVert f \rVert$, và ảnh đóng. Bây giờ giả sử tập các không điểm của $\varphi$ có độ đo không, và $\varphi(x_0) = 0$. Khi đó với mỗi $\varepsilon > 0$ có một khoảng $I$ chứa $x_0$ với $|\varphi| < \varepsilon$ trên $I$. Hàm $f = \mathbb{1}_I / \sqrt{|I|}$ có $\lVert f \rVert = 1$ và $\lVert M_\varphi f \rVert \le \varepsilon$. Vậy $M_\varphi$ không bị chặn dưới, và theo phần 2, ảnh của nó không đóng. Toán tử $M$ của Chương 3 là trường hợp $\varphi(x) = x$.
@@ -34,6 +37,9 @@ Cho $\lVert \cdot \rVert_a$ và $\lVert \cdot \rVert_b$ là các chuẩn trên m
 
 ::: proof
 Ánh xạ đồng nhất từ $(X, \lVert \cdot \rVert_a)$ vào $(X, \lVert \cdot \rVert_b)$ là một song ánh bị chặn giữa các không gian Banach. Theo @thm:omap-bounded-inverse, nghịch đảo của nó bị chặn, nên $\lVert x \rVert_a \le C' \lVert x \rVert_b$.
+:::
+
+::: lean prop:omap-equivalent-norms
 :::
 
 Trên $C[0, 1]$ ta có $\lVert f \rVert_1 \le \lVert f \rVert_\infty$, và chuẩn max đầy đủ. Vậy mệnh đề có thể quyết định tính đầy đủ của $\lVert \cdot \rVert_1$ trên $C[0, 1]$, như @exr:omap-l1-incomplete yêu cầu bạn kiểm tra.
@@ -54,6 +60,9 @@ Với $f \in L^1[-\pi, \pi]$, gọi $a_k$ và $b_k$ là các hệ số Fourier c
 *Không phải toàn ánh.* Nếu $F$ là toàn ánh lên $c_0$, thì @thm:omap-bounded-inverse sẽ cho một hằng số $C$ với $\lVert f \rVert_1 \le C \lVert F f \rVert_\infty$ với mọi $f$. Nhân Dirichlet $D_n = 1 + 2 \sum_{k=1}^n \cos k t$ của @eq:baire-dirichlet-kernel có $a_k = 2$ với $0 \le k \le n$ và mọi hệ số khác bằng $0$. Vậy $\lVert F D_n \rVert_\infty = 2$, trong khi $\lVert D_n \rVert_1 = 2 \pi L_n \to \infty$ theo @eq:baire-lebesgue-constants.
 :::
 
+::: lean prop:omap-fourier-not-onto
+:::
+
 Phần thứ nhất là bổ đề Riemann-Lebesgue. Chứng minh rằng $F$ không phải là toàn ánh không chỉ ra một dãy dần về 0 cụ thể nào nằm ngoài ảnh của $F$. Hệ số của các hàm trong $L^1$ dần tới $0$ với nhiều tốc độ khác nhau, như @fig:omap-fourier cho thấy.
 
 ::: figure fig:omap-fourier {fig=n7-omap-fourier width=0.7}
@@ -70,6 +79,9 @@ Cho $X \ne \{0\}$ là một không gian Banach khả li. Có một không gian c
 Mặt cầu đơn vị của $X$ khả li, vì nó là một tập con của một không gian mêtric khả li. Cho $(x_k)$ trù mật trong mặt cầu này, và đặt $T a = \sum_k a_k x_k$ với $a \in \ell^1$. Chuỗi này hội tụ tuyệt đối, và $\lVert T a \rVert \le \lVert a \rVert_1$. Cho $y \in B_X$ với $y \ne 0$, và cho $\varepsilon > 0$. Chọn $k$ với $\lVert x_k - y / \lVert y \rVert \rVert < \varepsilon$. Khi đó $a = \lVert y \rVert e_k$ nằm trong hình cầu đơn vị của $\ell^1$, và $\lVert T a - y \rVert < \varepsilon$. Vậy bao đóng của $T(B_{\ell^1})$ chứa $B_X$, và bước 2 của chứng minh @thm:omap-open-mapping, với $\delta = 1$, chỉ ra rằng $T$ là toàn ánh.
 
 Gọi $M$ là hạt nhân của $T$, một không gian con đóng. Ánh xạ $\tilde T [a] = T a$ xác định tốt trên $\ell^1 / M$, tuyến tính và song ánh. Nó bị chặn, vì $\lVert T a \rVert = \lVert T (a - m) \rVert \le \lVert a - m \rVert_1$ với mỗi $m \in M$. Không gian $\ell^1 / M$ là một không gian Banach theo @thm:bsp-ellp-complete và @thm:bsp-quotient-banach. Theo @thm:omap-bounded-inverse, $\tilde T$ là một đẳng cấu (@def:bsp-isomorphism).
+:::
+
+::: lean prop:omap-quotient-ell1
 :::
 
 Thực ra $\tilde T$ bảo toàn chuẩn (@exr:omap-quotient-isometric).

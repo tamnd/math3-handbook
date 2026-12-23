@@ -2,7 +2,7 @@
 title: "Vành địa phương chính quy là miền nguyên"
 label: sec:rlr-domain
 source: content/A7-commutative-algebra/11-regular-local-rings/04-rlr-domain.md
-source_hash: "aa743f38"
+source_hash: "8993129a"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $i \le s$. Một iđêan nguyên tố chứa giao $J$ thì chứa $\mathfrak
 Đặt $x = y + z$. Vì $z \in \mathfrak{m}^2$, ta có $x \notin \mathfrak{m}^2$. Với $i \le s$ ta có $y \in \mathfrak{p}_i$ và $z \notin \mathfrak{p}_i$. Với $i > s$ ta có $z \in \mathfrak{p}_i$ và $y \notin \mathfrak{p}_i$. Trong cả hai trường hợp $x \notin \mathfrak{p}_i$.
 :::
 
+::: lean lem:rlr-avoid
+:::
+
 ## Định lý
 
 ::: theorem thm:rlr-domain (Vành địa phương chính quy là miền nguyên)
@@ -41,6 +44,9 @@ Cho $d \ge 1$. Khi đó $\operatorname{edim} A = d \ne 0$, nên $\mathfrak{m} \n
 Đặt $B = A/(x)$. Một iđêan nguyên tố $\mathfrak{p}$ với $\dim A/\mathfrak{p} = d$ là tối tiểu, nên nó không chứa $x$, và $\dim B = d - 1$ theo @prop:hsam-hypersurface. Theo @lem:rlr-cut, ta cũng có $\operatorname{edim} B = d - 1$. Vậy $B$ chính quy, và theo giả thiết quy nạp nó là một miền nguyên. Do đó $(x)$ là một iđêan nguyên tố của $A$.
 
 Iđêan nguyên tố $(x)$ chứa một iđêan nguyên tố tối tiểu $\mathfrak{p}$ của $A$, và $x \notin \mathfrak{p}$. Cho $a \in \mathfrak{p}$. Khi đó $a = xb$ với một $b \in A$. Vì $\mathfrak{p}$ là nguyên tố và $x \notin \mathfrak{p}$, ta có $b \in \mathfrak{p}$. Vậy $\mathfrak{p} = x\mathfrak{p} \subseteq \mathfrak{m}\mathfrak{p}$, và $\mathfrak{p} = 0$ theo bổ đề Nakayama (A6, @thm:jrad-nakayama). Vì $0$ là một iđêan nguyên tố, $A$ là một miền nguyên.
+:::
+
+::: lean thm:rlr-domain
 :::
 
 Điều ngược lại sai: vành địa phương của đường cong lùi tại gốc tọa độ là một miền nguyên và không chính quy. Định lý này có ý nghĩa trong hình học. Nếu hai thành phần của một đa tạp cùng đi qua một điểm, thì vành địa phương tại điểm này có hai iđêan nguyên tố tối tiểu, nên nó không chính quy.

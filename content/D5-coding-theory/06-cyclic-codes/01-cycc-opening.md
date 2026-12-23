@@ -16,6 +16,9 @@ In this chapter the positions have the numbers $0, 1, \dots, n - 1$, and we read
 A linear code $C$ of length $n$ over $\mathbb{F}_q$ is a **cyclic code** when for each codeword $(c_0, c_1, \dots, c_{n-1})$ the shifted word $(c_{n-1}, c_0, \dots, c_{n-2})$ is also a codeword.
 :::
 
+::: lean def:cycc-cyclic
+:::
+
 ::: example ex:cycc-first (Cyclic codes and others)
 1. The codes $\{0\}$ and $\mathbb{F}_q^n$ are cyclic. So are the repetition code and the code of all words with $c_0 + \dots + c_{n-1} = 0$. For $q = 2$ the last one is the even weight code.
 2. The code of @ex:cycc-seven is cyclic, but the Hamming code in the order of A1 is not. So this property depends on the order of the positions.

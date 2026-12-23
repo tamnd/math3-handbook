@@ -9,6 +9,9 @@ Let $\sum_{n \ge 0} a_n$ be a series of complex numbers with $\sum_n a_n r^n$ co
 $$ A_r f(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} \hat f(n) e^{in\theta} . $$ {#eq:fejr-abel-mean}
 :::
 
+::: lean def:fejr-abel-mean
+:::
+
 Here the Fourier series is read as $\sum_{n \ge 0} a_n$ with $a_0 = \hat f(0)$ and $a_n = \hat f(n) e^{in\theta} + \hat f(-n) e^{-in\theta}$, whose partial sums are the $S_N f(\theta)$. Since $|\hat f(n)| \le \lVert f \rVert_1$, @eq:fejr-abel-mean converges absolutely for $r < 1$.
 
 For Grandi's series $1 - 1 + 1 - \dots$ the Abel mean is $\sum (-1)^n r^n = \frac{1}{1 + r}$, which tends to $\frac12$, the Cesàro sum.

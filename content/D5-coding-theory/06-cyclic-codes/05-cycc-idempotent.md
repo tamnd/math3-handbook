@@ -16,6 +16,9 @@ and the factor $i$ is a field with $q^{\deg f_i}$ elements. A cyclic code with t
 For $i \ne j$ the polynomials $f_i$ and $f_j$ have gcd 1, so the ideals $(f_i)$ are pairwise coprime (@prop:ufd-pid-bezout). Their intersection consists of the common multiples, so it is $(x^n - 1)$. The [[ring-chinese-remainder|Chinese remainder theorem]] gives the isomorphism (@thm:rcrt-crt). Each factor is a field, because $f_i$ is irreducible (@prop:rquo-irreducible-maximal). A word $c$ lies in $C$ exactly when $g$ divides $c(x)$. Since $g$ is a product of distinct $f_i$, this holds exactly when each of them divides $c(x)$.
 :::
 
+::: lean prop:cycc-crt
+:::
+
 For $\gcd(n, q) > 1$ the proposition fails. For example, $1 + x$ is not 0 in $R_2$ over $\mathbb{F}_2$, but its square $1 + x^2$ is 0. This cannot happen in a product of fields. For $n = 7$ and $q = 2$ see @fig:cycc-crt.
 
 ::: figure fig:cycc-crt {fig=d5-cycc-crt width=0.95}
@@ -50,6 +53,9 @@ Let $\gcd(n, q) = 1$. The **generating idempotent** of a cyclic code $C$ is the 
 2. $h \leftarrow (x^n - 1)/g$
 3. find $a$ and $b$ with $ag + bh = 1$ by Euclid's algorithm (@alg:ffc-poly)
 4. return $ag \bmod (x^n - 1)$
+:::
+
+::: lean alg:cycc-idempotent
 :::
 
 ::: example ex:cycc-idempotent-seven (The idempotent of the code of length 7)

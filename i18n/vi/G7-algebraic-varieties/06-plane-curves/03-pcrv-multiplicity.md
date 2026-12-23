@@ -1,7 +1,7 @@
 ---
 title: "Bội và tiếp tuyến"
 source: content/G7-algebraic-varieties/06-plane-curves/03-pcrv-multiplicity.md
-source_hash: "8d1bd535"
+source_hash: "d0445c7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,12 +21,18 @@ trong đó $f_j$ là $0$ hoặc là một dạng bậc $j$. Số $m_p(f) = m$ l�
 Cho $F$ là một dạng khác không trong $k[x, y, z]$ và $p \in \mathbb{P}^2$. Khi đó $m_p(F)$ và các tiếp tuyến của $F$ tại $p$ là bội và các tiếp tuyến của một khử thuần nhất hóa của $F$ trong một phần afin chứa $p$.
 :::
 
+::: lean def:pcrv-multiplicity
+:::
+
 Phân tích của $f_m$ tồn tại vì $k$ đóng đại số (@prop:pvar-line-hypersurface). Định nghĩa có nghĩa với mọi $f$ khác không, kể cả khi có nhân tử bội. Ta có $m_p(f) = 0$ khi và chỉ khi $f(p) \ne 0$. Phần thứ hai cần một chứng minh, vì $p$ nằm trong nhiều hơn một phần afin (@prop:pcrv-invariant).
 
 Một điểm có $m_p(F) = 1$, $2$, $3$ được gọi là một điểm *đơn*, một điểm *kép*, một điểm *bội ba*. Một điểm đơn có một tiếp tuyến.
 
 ::: definition def:pcrv-ordinary (Điểm bội thường)
 Cho $m \ge 2$. Một điểm $p$ với $m_p(F) = m$ là một **điểm bội thường** của $F$ nếu $F$ có $m$ tiếp tuyến khác nhau tại $p$. Một điểm kép thường còn được gọi là một *điểm nút*.
+:::
+
+::: lean def:pcrv-ordinary
 :::
 
 ::: example ex:pcrv-lemniscate (Đường lemniscate)

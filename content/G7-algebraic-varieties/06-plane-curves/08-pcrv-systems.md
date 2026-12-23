@@ -12,6 +12,9 @@ Let $S_d$ be the space of the forms of degree $d$ in $x, y, z$, together with $0
 Let $W \subseteq S_d$ be a linear subspace with $W \ne 0$. The set of the curves given by the nonzero elements of $W$ is a **linear system of plane curves** of degree $d$. Its *dimension* is $\dim W - 1$. A linear system of dimension $1$ is a *pencil*. A *base point* is a point that lies on all curves of the system.
 :::
 
+::: lean def:pcrv-system
+:::
+
 A pencil consists of the curves $sF + tG$ with $[s : t] \in \mathbb{P}^1$, where $F$ and $G$ are two different curves in it. Its base points are the common points of $F$ and $G$. Through any other point $p$ passes exactly one curve of the pencil, because $sF(p) + tG(p) = 0$ has one solution $[s : t]$.
 
 ::: proposition prop:pcrv-conditions (Conditions from multiple points) {lean="none: Mathlib has the homogeneous components of polynomials, but not the count of the linear conditions that a multiple point puts on forms of degree d"}

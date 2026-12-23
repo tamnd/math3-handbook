@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc xạ ảnh và định lý Bertini"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/06-tspc-bertini.md
-source_hash: "b16c3870"
+source_hash: "1f1a99fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh và $p = [a]$ là 
 ::: definition def:tspc-projective (Không gian tiếp xúc xạ ảnh)
 Ta gọi **không gian tiếp xúc xạ ảnh** của $X$ tại $p = [a]$ là không gian con tuyến tính
 $$ \mathbb{T}_pX = \Big\{ [v] \in \mathbb{P}^n : \sum_{j = 0}^n \frac{\partial F}{\partial x_j}(a) \, v_j = 0 \text{ với mọi dạng } F \in I(X) \Big\} . $$
+:::
+
+::: lean def:tspc-projective
 :::
 
 Một vectơ $a$ khác của $p$ nhân mỗi phương trình với một hằng số. Như trước, chỉ cần các dạng sinh ra $I(X)$. Điểm $p$ nằm trong $\mathbb{T}_pX$ theo đồng nhất thức Euler: một dạng $F$ bậc $d$ thỏa mãn
