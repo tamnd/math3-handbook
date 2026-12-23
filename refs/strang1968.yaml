@@ -1,0 +1,12 @@
+key: strang1968
+type: article
+authors: [Gilbert Strang]
+title: On the Construction and Comparison of Difference Schemes
+journal: SIAM Journal on Numerical Analysis
+volume: 5
+number: 3
+year: 1968
+pages: 506-517
+doi: 10.1137/0705041
+open: false
+note: Builds schemes for systems in several space variables from one-dimensional steps, with the symmetric splitting that is accurate to second order.

@@ -2,12 +2,12 @@
 title: Functions of a self-adjoint operator
 ---
 
-Let $A$ be self-adjoint with projection-valued measure $E$ and spectral measures $\mu_x$. Chapter 4 defines $f(A) = \int f \, dE$ for every Borel $f$ (@def:spub-functional-calculus) and proves its algebraic rules (@prop:spub-integral), which for bounded $f$ are those of @thm:spbd-borel-calculus. This section adds when $f(A)$ is bounded, how functions compose, and how $f(A)$ behaves under limits. A set $N$ with $E(N) = 0$ is called $E$-null, and $f$ is $E$-essentially bounded if $|f| \le C$ off an $E$-null set; the least such $C$ is $\lVert f \rVert_{E, \infty}$. Since $E(\mathbb{R} \setminus \sigma(A)) = 0$ by @prop:spub-spectrum-support, $\lVert f \rVert_{E, \infty} \le \sup_{\sigma(A)} |f|$.
+Let $A$ be self-adjoint with projection-valued measure $E$ and spectral measures $\mu_x$. Chapter 4 defines $f(A) = \int f \, dE$ for every Borel $f$ (@def:spub-functional-calculus) and proves its algebraic rules (@prop:spub-integral), which for bounded $f$ are those of @thm:spbd-borel-calculus. This section adds when $f(A)$ is bounded, how functions compose, and how $f(A)$ behaves under limits. A set $N$ with $E(N) = 0$ is called $E$-null, and $\lVert f \rVert_{E, \infty}$, possibly $\infty$, is the least $C$ with $|f| \le C$ off an $E$-null set. Since $E(\mathbb{R} \setminus \sigma(A)) = 0$ by @prop:spub-spectrum-support, $\lVert f \rVert_{E, \infty} \le \sup_{\sigma(A)} |f|$.
 
 ::: proposition prop:ston-calculus-rules (Rules of the calculus)
 Let $f$, $g$ and $f_n$ be Borel functions on $\mathbb{R}$.
 
-1. $f(A)$ is bounded if and only if $f$ is $E$-essentially bounded. Then $D(f(A)) = \mathcal{H}$ and $\lVert f(A) \rVert = \lVert f \rVert_{E, \infty}$.
+1. $f(A)$ is bounded if and only if $\lVert f \rVert_{E, \infty} < \infty$. Then $D(f(A)) = \mathcal{H}$ and $\lVert f(A) \rVert = \lVert f \rVert_{E, \infty}$.
 2. If $f$ is real, then $f(A)$ is self-adjoint, its projection-valued measure is $\Omega \mapsto E(f^{-1}(\Omega))$, and $g(f(A)) = (g \circ f)(A)$.
 3. If $f_n \to f$ pointwise and $|f_n| \le F$ for a Borel function $F$, then $f_n(A) x \to f(A) x$ for every $x \in D(F(A))$. In particular, bounded pointwise limits give strong limits: if $\sup_n \sup_\lambda |f_n(\lambda)| < \infty$, then $f_n(A) \to f(A)$ strongly.
 :::
@@ -44,7 +44,7 @@ Let $r(\lambda) = (1 + \frac tn \lambda)^{-1}$ for $\lambda \ge 0$ and $r = 0$ o
 @exr:ston-euler-rate sharpens this to $\delta_n \le 1/n$.
 
 ::: example ex:ston-heat-contraction (The heat semigroup as a contraction)
-Let $H = -\Delta$ on $H^2(\mathbb{R}^n)$ and $T(t) = e^{-tH}$ for $t \ge 0$, the multiplier $e^{-4\pi^2 t |\xi|^2}$ of @eq:ston-free-groups. Then $T(t)$ is a contraction, $T(s) T(t) = T(s + t)$, $T(t) u \to u$ as $t \to 0$ by part 3 of @prop:ston-calculus-rules, and $\lVert (1 - \frac tn \Delta)^{-n} - T(t) \rVert \le \delta_n$ for all $t \ge 0$. For $n = 1$ the multiplier $(1 + 4\pi^2 |\xi|^2)^{-1}$ is the transform of the positive kernel $\frac12 e^{-|x|}$, so every step keeps functions positive, and so does the limit $T(t)$.
+Let $H = -\Delta$ on $H^2(\mathbb{R}^d)$ and $T(t) = e^{-tH}$ for $t \ge 0$, the multiplier $e^{-4\pi^2 t |\xi|^2}$ of @eq:ston-free-groups. Then $T(t)$ is a contraction, $T(s) T(t) = T(s + t)$, $T(t) u \to u$ as $t \to 0$ by part 3 of @prop:ston-calculus-rules, and $\lVert (1 - \frac tn \Delta)^{-n} - T(t) \rVert \le \delta_n$ for all $t \ge 0$. In dimension $1$, one step $(1 + 4\pi^2 h |\xi|^2)^{-1}$ with $h = t/n$ is the transform of the positive kernel $(2 \sqrt h)^{-1} e^{-|x| / \sqrt h}$, and in every dimension it is the transform of a positive Bessel kernel. So every step keeps functions positive, and so does the limit $T(t)$.
 :::
 
 ## Multipliers and fractional powers
@@ -73,5 +73,5 @@ The proof is @exr:ston-fractional. @eq:ston-fractional needs only the heat opera
 
 ::: check chk:ston-calculus
 1. Find $\sigma(e^{-A})$ and $\sigma(A^{1/2})$ for $A \ge 0$ with $\sigma(A) = [0, \infty)$.
-2. Use part 2 of @prop:ston-calculus-rules to show that $(A^{1/2})^2 = A$ for $A \ge 0$.
+2. Let $A \ge 0$ and $a = \min \sigma(A)$. Use part 1 of @prop:ston-calculus-rules to show that $\lVert e^{-A} \rVert = e^{-a}$.
 :::

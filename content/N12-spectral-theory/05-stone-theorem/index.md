@@ -8,7 +8,7 @@ N8 solves the heat equation and the free Schrödinger equation with the multipli
 (a) The density $|e^{-itH} u|^2$ for $u = e^{-\pi x^2}$ and $H = -\frac{d^2}{dx^2}$ at $t = 0$, $0.1$, $0.2$ and $0.4$. (b) The area $\lVert e^{-itH} u \rVert^2 = 1/\sqrt 2$ stays fixed, while the width grows almost linearly.
 :::
 
-This chapter first works out the functional calculus for unbounded functions. Then it turns the question around: Stone's theorem says that every strongly continuous unitary group, the form of a reversible time evolution, is $e^{itA}$ for exactly one self-adjoint $A$. So self-adjoint operators, projection-valued measures and unitary groups determine one another. The later sections find cores, relate the long time behavior of $e^{-itA} x$ to the spectral type of $x$, and approximate $e^{it(A + B)}$ by products, which gives the split step method.
+After the functional calculus for unbounded functions, Stone's theorem shows that every strongly continuous unitary group is $e^{itA}$ for exactly one self-adjoint $A$. So self-adjoint operators, projection-valued measures and unitary groups determine one another. The later sections find cores, relate the long time behavior of $e^{-itA} x$ to the spectral type of $x$, and approximate $e^{it(A + B)}$ by products, which gives the split step method.
 
 ## Goals
 

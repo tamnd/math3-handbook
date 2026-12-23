@@ -27,7 +27,7 @@ Prove @prop:ston-spectral-mapping. If $z$ is in the $E$-essential range of $f$, 
 :::
 
 ::: exercise exr:ston-fractional {level=2}
-Prove @prop:ston-fractional. For $x \in D(A)$, show that $\lVert x - e^{-tA} x \rVert \le \min(2 \lVert x \rVert, t \lVert A x \rVert)$, and that the integral over $[a, b]$ is $h_{a, b}(A) x$ for a bounded function $h_{a, b}$; let $a \to 0$ and $b \to \infty$ with part 3 of @prop:ston-calculus-rules.
+Prove @prop:ston-fractional. For $x \in D(A)$, show that $\lVert x - e^{-tA} x \rVert \le \min(\lVert x \rVert, t \lVert A x \rVert)$, and that the integral over $[a, b]$ is $h_{a, b}(A) x$ for a bounded function $h_{a, b}$; let $a \to 0$ and $b \to \infty$ with part 3 of @prop:ston-calculus-rules.
 :::
 
 ::: exercise exr:ston-weak-continuity {level=2}
@@ -47,7 +47,7 @@ Prove part 2 of @thm:ston-rage. Show that $\mathcal{H}_{pp}$ is the closed span 
 :::
 
 ::: exercise exr:ston-oscillator-core {level=3}
-Let $H_n = -\Delta + 4\pi^2 |x|^2$ on $\mathcal{S}(\mathbb{R}^n)$. Take as given that the products $\Phi_k(x) = e_{k_1}(x_1) \cdots e_{k_n}(x_n)$ of the Hermite functions of @prop:spub-oscillator form an orthonormal basis of $L^2(\mathbb{R}^n)$, and let $\bar H_n \Phi_k = 2\pi (2|k| + n) \Phi_k$. Use @thm:ston-core to show that $\mathcal{S}(\mathbb{R}^n)$ is a core for $\bar H_n$, which extends $H_n$. Then use the dilation $U(\theta)$ with $e^{2\theta} = 1/2\pi$ and @prop:ston-dilation to show that $\mathcal{S}(\mathbb{R}^n)$ is a core for the closure of $-\Delta + |x|^2$, with the eigenvalues $2|k| + n$.
+Let $H_n = -\Delta + 4\pi^2 |x|^2$ on $\mathcal{S}(\mathbb{R}^n)$. Take as given that the products $\Phi_k(x) = e_{k_1}(x_1) \cdots e_{k_n}(x_n)$ of the Hermite functions of @prop:spub-oscillator form an orthonormal basis of $L^2(\mathbb{R}^n)$, and let $\bar H_n$ be the self-adjoint operator diagonal in the basis $\Phi_k$, on its maximal domain, with $\bar H_n \Phi_k = 2\pi (2|k| + n) \Phi_k$. Use @thm:ston-core to show that $\mathcal{S}(\mathbb{R}^n)$ is a core for $\bar H_n$, which extends $H_n$. Then use the dilation $U(\theta)$ with $e^{2\theta} = 1/2\pi$ and @prop:ston-dilation to show that $\mathcal{S}(\mathbb{R}^n)$ is a core for the closure of $-\Delta + |x|^2$, with the eigenvalues $2|k| + n$.
 :::
 
 ::: exercise exr:ston-euler-rate {level=3}

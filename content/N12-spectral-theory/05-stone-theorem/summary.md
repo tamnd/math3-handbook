@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - The free heat and Schrödinger evolutions are the functions $e^{-tH}$ and $e^{-itH}$ of $H = -\Delta$ (@eq:ston-free-groups, @ex:ston-free-gaussian).
-- $f(A)$ is bounded exactly when $f$ is $E$-essentially bounded, $g(f(A)) = (g \circ f)(A)$ for real $f$, and dominated pointwise limits give strong limits (@prop:ston-calculus-rules). The spectrum of $f(A)$ is the $E$-essential range of $f$ (@prop:ston-spectral-mapping).
+- $f(A)$ is bounded exactly when $\lVert f \rVert_{E, \infty} < \infty$, $g(f(A)) = (g \circ f)(A)$ for real $f$, and dominated pointwise limits give strong limits (@prop:ston-calculus-rules). The spectrum of $f(A)$ is the $E$-essential range of $f$ (@prop:ston-spectral-mapping).
 - For $A \ge 0$, $n$ implicit Euler steps $(1 + \frac tn A)^{-n}$ converge to $e^{-tA}$ in norm, uniformly in $t$ and $A$ (@prop:ston-euler). A multiplier $m(-\Delta)$ is bounded exactly when $m$ is bounded off a Lebesgue null set (@prop:ston-multiplier), and $A^s$ is an integral of heat operators (@prop:ston-fractional).
 - A strongly continuous unitary group has a generator, defined by $i A x = \lim_{t \to 0} (U(t) x - x)/t$ (@def:ston-unitary-group, @def:ston-generator). For self-adjoint $A$, $e^{itA}$ is such a group with generator $A$ (@prop:ston-exp, @ex:ston-translations, @ex:ston-rotations).
 - Stone's theorem: every strongly continuous unitary group is $e^{itA}$ for exactly one self-adjoint $A$, and the resolvent is the Laplace transform of the group (@thm:ston-stone, @eq:ston-resolvent-laplace).

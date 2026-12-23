@@ -11,11 +11,11 @@ title: Solutions
 
 ::: answer chk:ston-calculus
 1. Both functions are continuous, so @prop:ston-spectral-mapping gives the closures of the images of $[0, \infty)$: $\sigma(e^{-A})$ is the closure of $(0, 1]$, which is $[0, 1]$, and $\sigma(A^{1/2}) = [0, \infty)$.
-2. Let $f(\lambda) = \lambda^{1/2}$ on $[0, \infty)$ and $f = 0$ on $(-\infty, 0)$, which is $E$-null, and $B = f(A)$. By part 4 of @prop:spub-integral, $B B \subset (\mu^2)(B)$ with domain $D(B) \cap D((\mu^2)(B))$, which is $D((\mu^2)(B))$ since $\mu^2 \le 1 + \mu^4$. So $B^2 = (\mu^2)(B)$, and by part 2 of @prop:ston-calculus-rules this is $(f^2)(A)$. Since $f^2(\lambda) = \lambda$ off an $E$-null set, $(f^2)(A) = A$.
+2. The spectrum is closed and lies in $[0, \infty)$, so $a$ exists. By part 1, $\lVert e^{-A} \rVert = \lVert e^{-\lambda} \rVert_{E, \infty}$. Since $\mathbb{R} \setminus \sigma(A)$ is $E$-null (@prop:spub-spectrum-support) and $e^{-\lambda} \le e^{-a}$ on $\sigma(A)$, the norm is at most $e^{-a}$. For $\varepsilon > 0$, $E((a - \varepsilon, a + \varepsilon)) \ne 0$ since $a$ lies in the support $\sigma(A)$ of $E$, and $e^{-\lambda} > e^{-a - \varepsilon}$ there, so the norm is at least $e^{-a - \varepsilon}$.
 :::
 
 ::: answer chk:ston-groups
-1. $\lVert (A - \lambda) x \rVert^2 = \int |\mu - \lambda|^2 \, d\mu_x(\mu) = 0$, so $\mu_x$ lives on $\{ \lambda \}$ and $\lVert x - E(\{ \lambda \}) x \rVert^2 = \mu_x(\mathbb{R} \setminus \{ \lambda \}) = 0$. So $x = E(\{ \lambda \}) x$, and part 3 of @prop:spub-integral gives $e^{itA} x = (e^{it\mu} \chi_{\{\lambda\}})(A) x = e^{it\lambda} E(\{ \lambda \}) x = e^{it\lambda} x$.
+1. $\lVert (A - \lambda) x \rVert^2 = \int |s - \lambda|^2 \, d\mu_x(s) = 0$, so $\mu_x$ lives on $\{ \lambda \}$ and $\lVert x - E(\{ \lambda \}) x \rVert^2 = \mu_x(\mathbb{R} \setminus \{ \lambda \}) = 0$. So $x = E(\{ \lambda \}) x$, and part 3 of @prop:spub-integral gives $e^{itA} x = (e^{its} \chi_{\{\lambda\}})(A) x = e^{it\lambda} E(\{ \lambda \}) x = e^{it\lambda} x$.
 2. $(e^{iat} x - x)/t \to i a x$ for every $x$, so the generator is $a I$ with domain $\mathcal{H}$.
 :::
 
@@ -85,11 +85,11 @@ For $A = M_x$ on $L^2(\mathbb{R})$, $E(\mathbb{Q})$ is multiplication by $\chi_{
 ::: solution exr:ston-fractional
 For $\lambda > 0$ the substitution $u = t\lambda$ gives $\int_0^\infty (1 - e^{-t\lambda}) t^{-1-s} \, dt = \lambda^s \int_0^\infty (1 - e^{-u}) u^{-1-s} \, du$. An integration by parts, with the boundary terms $(1 - e^{-u}) u^{-s}/s$ tending to $0$ at $0$ and at $\infty$, turns the last integral into $\frac1s \int_0^\infty e^{-u} u^{-s} \, du = \Gamma(1 - s)/s$. For $\lambda = 0$ both sides of @eq:ston-subordination vanish.
 
-Since $0 \le 1 - e^{-t\lambda} \le \min(1, t\lambda)$ for $\lambda \ge 0$, @eq:spub-unbounded-norm gives $\lVert x - e^{-tA} x \rVert \le \min(\lVert x \rVert, t \lVert A x \rVert)$, which is stronger than the bound asked for. The map $t \mapsto e^{-tA} x$ is continuous by part 3 of @prop:ston-calculus-rules, and the norm of the integrand is at most $\lVert A x \rVert t^{-s}$ near $0$ and $\lVert x \rVert t^{-1-s}$ near $\infty$, so the integral converges in norm.
+Since $0 \le 1 - e^{-t\lambda} \le \min(1, t\lambda)$ for $\lambda \ge 0$, @eq:spub-unbounded-norm gives $\lVert x - e^{-tA} x \rVert \le \min(\lVert x \rVert, t \lVert A x \rVert)$. The map $t \mapsto e^{-tA} x$ is continuous by part 3 of @prop:ston-calculus-rules, and the norm of the integrand is at most $\lVert A x \rVert t^{-s}$ near $0$ and $\lVert x \rVert t^{-1-s}$ near $\infty$, so the integral converges in norm.
 
 Let $0 < a < b$ and $h_{a, b}(\lambda) = \int_a^b (1 - e^{-t\lambda}) t^{-1-s} \, dt$, a bounded function on $[0, \infty)$. A Riemann sum $\sum_k (x - e^{-t_k A} x) t_k^{-1-s} \Delta t_k$ is $r(A) x$ for the function $r(\lambda) = \sum_k (1 - e^{-t_k \lambda}) t_k^{-1-s} \Delta t_k$. These functions are bounded by $\sum_k t_k^{-1-s} \Delta t_k$, uniformly for fine partitions, and tend to $h_{a, b}$ pointwise, so by part 3 of @prop:ston-calculus-rules the Riemann sums tend to $h_{a, b}(A) x$. So the integral over $[a, b]$ is $h_{a, b}(A) x$. As $a \to 0$ and $b \to \infty$, $h_{a, b}(\lambda)$ increases to $\Gamma(1 - s) \lambda^s / s$ by @eq:ston-subordination, and $\lambda^s \le 1 + \lambda$, which is in $L^2(\mu_x)$ for $x \in D(A)$. Part 3 of @prop:ston-calculus-rules, with $F = \Gamma(1 - s)(1 + \lambda)/s$, gives $h_{a, b}(A) x \to \frac{\Gamma(1 - s)}{s} A^s x$, which is @eq:ston-fractional.
 
-For $A = -\Delta$, @prop:ston-multiplier with $m(\lambda) = \lambda^s$ gives the multiplier $(4\pi^2 |\xi|^2)^s = (2\pi |\xi|)^{2s}$ on the domain of the $u$ with $|\xi|^{2s} \hat u \in L^2$. Since $(1 + |\xi|^2)^{2s}$ lies between $1 + |\xi|^{4s}$ and $2^{2s} (1 + |\xi|^{4s})$, this domain is $H^{2s}(\mathbb{R}^n)$.
+For $A = -\Delta$, @prop:ston-multiplier with $m(\lambda) = \lambda^s$ gives the multiplier $(4\pi^2 |\xi|^2)^s = (2\pi |\xi|)^{2s}$ on the domain of the $u$ with $|\xi|^{2s} \hat u \in L^2$. Since $(1 + r)^p \ge \max(1, r^p) \ge \frac12 (1 + r^p)$ for $r \ge 0$ and $p > 0$, $(1 + |\xi|^2)^{2s}$ lies between $\frac12 (1 + |\xi|^{4s})$ and $2^{2s} (1 + |\xi|^{4s})$, this domain is $H^{2s}(\mathbb{R}^n)$.
 :::
 
 ::: solution exr:ston-weak-continuity
