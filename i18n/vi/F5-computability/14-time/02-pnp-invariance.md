@@ -1,7 +1,7 @@
 ---
 title: "Tính bất biến đa thức"
 source: content/F5-computability/14-time/02-pnp-invariance.md
-source_hash: "e282b558"
+source_hash: "f7dfb697"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \mathrm{P} = \bigcup_{k \ge 1} \mathrm{TIME}(n^k) . $$
 
 ## Nhiều băng
 
-::: theorem thm:pnp-multitape (Nhiều băng tốn một bình phương)
+::: theorem thm:pnp-multitape (Nhiều băng tốn một bình phương) {lean="none: chứng minh dựng một phép mô phỏng nhiều băng trên một băng và đếm số bước của nó, và chứng minh này dài"}
 Cho $M$ có $k$ băng và quyết định $A$, với $t = t_M(n) \ge n \ge 1$. Khi đó một máy một băng quyết định $A$ trong nhiều nhất $(t + 1)(4t + 2k + 5) + 2t + 3 + c\,t$ bước trên các từ độ dài $n$, với một hằng số $c$. Vậy $A \in \mathrm{TIME}(t^2)$, và P không thay đổi nếu các máy được phép có nhiều băng.
 :::
 
@@ -27,7 +27,7 @@ Nói chung không thể bỏ bình phương đi: Pal2 tốn $3n + 4$ bước, v�
 
 ## Chương trình thanh ghi
 
-::: theorem thm:pnp-register-cost (Chương trình thanh ghi và máy)
+::: theorem thm:pnp-register-cost (Chương trình thanh ghi và máy) {lean="none: thư viện này chưa có mô hình chi phí cho chương trình thanh ghi có phép tính số học"}
 Đầu vào và đầu ra là các số trong hệ nhị phân, không có chữ số không ở đầu và với $0$ là từ rỗng, và $n$ là độ dài của đầu vào.
 
 1. Với mọi chương trình thanh ghi $P$ có số học, tồn tại một máy $M$ có nhiều băng và một hằng số $c$ sao cho $M$ dừng đúng khi $P$ dừng, với cùng đầu ra. Nếu lần chạy của $P$ có chi phí lôgarit $C$, thì $M$ tốn nhiều nhất $c(n + C)^2$ bước.
@@ -47,7 +47,7 @@ Với chi phí đơn vị, $\mathrm{mul}$ phá vỡ điều này, vì phép bìn
 $$ \mathrm{inc}(2), \ \mathrm{inc}(2), \ \mathrm{dec}(1, 6), \ \mathrm{mul}(2, 2, 2), \ \mathrm{dec}(3, 3), \ \mathrm{add}(0, 2, 3), \ \mathrm{halt} , $$
 trong đó $R_3 = 0$ biến $\mathrm{dec}(3, 3)$ thành một phép nhảy tới dòng $3$.
 
-::: proposition prop:pnp-unit-cost (Chi phí đơn vị không phải là đa thức)
+::: proposition prop:pnp-unit-cost (Chi phí đơn vị không phải là đa thức) {lean="none: thư viện này chưa có mô hình chi phí cho chương trình thanh ghi có phép tính số học"}
 Trên đầu vào $n$, Square có chi phí đơn vị $3n + 4$ và cho đầu ra $2^{2^n}$, với $2^n + 1$ chữ số nhị phân. Mọi máy Turing tính $n \mapsto 2^{2^n}$ trong hệ nhị phân đều tốn ít nhất $2^n + 1 - \ell(n)$ bước trên $n$.
 :::
 

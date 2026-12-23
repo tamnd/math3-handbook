@@ -1,7 +1,7 @@
 ---
 title: Phép khử như một phép phân tích
 source: content/C1-numerical-analysis/07-direct-methods/01-dls-lu.md
-source_hash: "1b07127d"
+source_hash: "0d9c3498"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Thời gian chạy của hàm Go `Factor` với chọn trụ một phần theo $
 
 Mỗi dòng của phép thế xuôi là một tích trong theo sau bởi một phép chia, nên các sai số làm tròn của Chương 1 áp dụng được.
 
-::: theorem thm:dls-triangular-backward (Sai số ngược của một phép giải tam giác)
+::: theorem thm:dls-triangular-backward (Sai số ngược của một phép giải tam giác) {lean="none: chứng minh dài: quy nạp trên các hàng trong mô hình chuẩn của thư viện này"}
 Cho $L$ là ma trận tam giác dưới cấp $n$ với $nu < 1$, và cho $\hat{y}$ được tính bằng phép thế xuôi trong dấu phẩy động. Khi đó
 $$ (L + \Delta L) \hat{y} = b , \qquad \lvert \Delta l_{ij} \rvert \le \gamma_n \lvert l_{ij} \rvert \ \text{với mọi } i, j . $$ {#eq:dls-triangular-backward}
 Điều tương tự đúng với phép thế ngược cho một ma trận tam giác trên.

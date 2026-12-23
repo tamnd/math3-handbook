@@ -15,7 +15,7 @@ A square matrix $H$ is an upper **Hessenberg matrix** if $h_{ij} = 0$ whenever $
 
 So all the entries below the subdiagonal are 0. A triangular matrix would be better still, but a finite process of rational operations and square roots cannot reach it in general, since it would give the roots of every polynomial through its companion matrix. The Hessenberg form is the best that a finite process gives.
 
-::: theorem thm:nla-hessenberg (Reduction to Hessenberg form)
+::: theorem thm:nla-hessenberg (Reduction to Hessenberg form) {lean="none: the proof is long: an induction on the columns with one Householder reflection for each column"}
 For every real $n \times n$ matrix $A$ there is an orthogonal $Q$, a product of $n - 2$ Householder reflections, such that $Q^{\mathsf T} A Q$ is upper Hessenberg.
 :::
 

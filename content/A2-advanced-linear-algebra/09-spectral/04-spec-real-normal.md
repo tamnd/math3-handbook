@@ -10,7 +10,7 @@ A complex number $a + ib$ acts on the plane $\mathbb{R}^2 = \mathbb{C}$ by multi
 $$ \begin{pmatrix} a & -b \\ b & a \end{pmatrix} = r\begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}, \qquad a + ib = re^{i\theta} , $$ {#eq:spec-rotation-block}
 a turn by $\theta$ followed by a stretch by $r$. Its eigenvalues are $a \pm ib$. These blocks are the building pieces of real normal operators.
 
-::: corollary cor:spec-real-normal-form (Real normal form)
+::: corollary cor:spec-real-normal-form (Real normal form) {lean="none: the proof needs the complexification of a real normal operator and its pairs of conjugate eigenvalues, and it is long"}
 Let $T$ be a normal operator on a finite-dimensional real inner product space $V$. Then $V$ has an orthonormal basis in which the matrix of $T$ is block diagonal. Each block is either a real eigenvalue of order 1 or a block @eq:spec-rotation-block with $b > 0$, where $a \pm ib$ are eigenvalues of $T$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tọa độ trụ và tọa độ cầu
 source: content/N2-multivariable-calculus/11-change-of-variables/04-cov-spherical.md
-source_hash: "4ba8c69c"
+source_hash: "8fc166d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một vành mỏng có cùng khối lượng và bán kính có $I = mR^2$, vì 
 
 ## Tọa độ cầu
 
-::: theorem thm:spherical-integral (Tích phân trong tọa độ cầu)
+::: theorem thm:spherical-integral (Tích phân trong tọa độ cầu) {lean="none: Mathlib không có tọa độ cầu"}
 Cho $0 \le a < b$, $0 \le \varphi_1 < \varphi_2 \le \pi$ và $\theta_1 < \theta_2 \le \theta_1 + 2\pi$, và cho $E$ là ảnh của hộp $D = [a, b] \times [\varphi_1, \varphi_2] \times [\theta_1, \theta_2]$ qua ánh xạ tọa độ cầu $\mathbf{S}$ (@def:spherical-map). Khi đó với mỗi hàm $f$ liên tục trên $E$,
 $$ \iiint_E f \, dV = \int_{\theta_1}^{\theta_2} \int_{\varphi_1}^{\varphi_2} \int_a^b f\big( \mathbf{S}(\rho, \varphi, \theta) \big) \, \rho^2 \sin\varphi \, d\rho \, d\varphi \, d\theta . $$ {#eq:cov-spherical}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T5-local-fields/10-positive-characteristic/notes.md
-source_hash: "82dbfd88"
+source_hash: "61adf899"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Carlitz tìm ra tác động của mình năm 1935 [@carlitz1935], và năm 1938
 
 Chương 11 trình bày các dạng toàn phương trên các trường địa phương, và ở đó năm biến là đủ với mỗi $\mathbb{Q}_p$. Trong T4, hàm zeta của một đường cong trên một trường hữu hạn trở lại, cùng với giả thuyết Riemann cho các đường cong elliptic. T6 trình bày chung các mở rộng abel của mọi trường địa phương và toàn cục. Các trường sinh bởi căn của đơn vị và các trường Carlitz là hai ví dụ tường minh của tập đó. Định lý Fontaine-Wintenberger là điểm xuất phát của T14, trong đó phép nghiêng so sánh cả các không gian.
 
-Mathlib có định lý Chevalley-Warning cho một đa thức (`char_dvd_card_solutions`) và cho một họ đa thức (`char_dvd_card_solutions_of_sum_lt`). Mathlib cũng có lớp `FunctionField` cho các mở rộng hữu hạn của $\mathbb{F}_q(t)$ [@mathlib2026]. Định lý Lang cho chuỗi Laurent là một việc còn để ngỏ cho phần Lean của bộ sách này.
+Mathlib có định lý Chevalley-Warning cho một đa thức (`char_dvd_card_solutions`) và cho một họ đa thức (`char_dvd_card_solutions_of_sum_lt`). Mathlib cũng có định nghĩa `FunctionField` cho các mở rộng hữu hạn của $\mathbb{F}_q(t)$ [@mathlib2026]. Định lý Lang cho chuỗi Laurent là một việc còn để ngỏ cho phần Lean của bộ sách này.
 
 ## Sách khác
 

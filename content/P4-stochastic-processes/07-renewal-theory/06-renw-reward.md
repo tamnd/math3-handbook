@@ -6,7 +6,7 @@ What does the lamp cost per year? The answer needs only two means, one for the c
 
 ## Rewards
 
-::: theorem thm:renw-reward (Renewal reward theorem)
+::: theorem thm:renw-reward (Renewal reward theorem) {lean="none: the proof needs the almost sure limit of the count divided by the time and Wald's identity for the mean part, which are not in Lean yet"}
 Let $(X_n, Y_n)$, $n \ge 1$, be i.i.d. pairs, where the $X_n > 0$ are the gaps of a renewal process with $\mu < \infty$, and $\mathbb{E}|Y_1| < \infty$. Let $C_t = \sum_{n \le N_t} Y_n$ be the reward of the cycles that are complete by the time $t$. Then
 $$ \frac{C_t}{t} \to \frac{\mathbb{E}[Y_1]}{\mu} \quad \text{almost surely, and} \quad \frac{\mathbb{E}[C_t]}{t} \to \frac{\mathbb{E}[Y_1]}{\mu} . $$ {#eq:renw-reward}
 This is the **renewal reward theorem**.
@@ -40,7 +40,7 @@ are i.i.d. The times $S_n$ are its *regeneration times*.
 
 The age $A_t$ and the residual life $R_t$ are regenerative. So is a positive recurrent chain from $x$, drawn as a step function of the time: the cycles are its excursions (@prop:cmc-excursions-iid).
 
-::: proposition prop:renw-regenerative (Long-run fractions of time)
+::: proposition prop:renw-regenerative (Long-run fractions of time) {lean="none: the proof rests on the renewal reward theorem, which is not in Lean yet"}
 Let $(Q_t)$ be regenerative with $\mu < \infty$, and let $g : E \to \mathbb{R}$ be measurable with $\mathbb{E}\big[\int_0^{X_1} |g(Q_s)| \, ds\big] < \infty$. Then
 $$ \frac1t \int_0^t g(Q_s) \, ds \to \frac1\mu \, \mathbb{E}\Big[ \int_0^{X_1} g(Q_s) \, ds \Big] \quad \text{almost surely} . $$ {#eq:renw-regenerative}
 For $g = \mathbf{1}_B$, the fraction of time in $B$ tends to the mean time in $B$ in one cycle over $\mu$.

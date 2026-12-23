@@ -75,7 +75,7 @@ with $m_{T,v}(T) v = 0$. The argument of @lem:minp-killing, with $v$ in place of
 The Krylov sequence of $v = (1, 1, 0)$ for $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$. The vectors $v$, $Av = (3, 2, 0)$ and $A^2 v = (8, 4, 0)$ lie in the plane $z = 0$, and $A^2 v = 4Av - 4v$. So $m_{A,v} = (x - 2)^2$.
 :::
 
-::: proposition prop:minp-lcm (The minimal polynomial from vectors)
+::: proposition prop:minp-lcm (The minimal polynomial from vectors) {lean="none: Mathlib has the minimal polynomial and the least common multiple, but not the minimal polynomial as the least common multiple of the local minimal polynomials of a basis"}
 If $v_1, \dots, v_n$ is a basis of $V$, then $m_T$ is the least common multiple of $m_{T,v_1}, \dots, m_{T,v_n}$: the monic polynomial of least degree that each of them divides.
 :::
 

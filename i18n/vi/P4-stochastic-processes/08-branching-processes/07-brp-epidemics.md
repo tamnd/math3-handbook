@@ -1,7 +1,7 @@
 ---
 title: Dịch bệnh như các quá trình phân nhánh
 source: content/P4-stochastic-processes/08-branching-processes/07-brp-epidemics.md
-source_hash: "c2490306"
+source_hash: "7f005a3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Quy mô cuối cùng của 10 000 dịch bệnh mô phỏng trong $n = 1000$ ng�
 
 Với $p = R_0/n$, số người mà người đầu tiên lây nhiễm có phân phối $\operatorname{Bin}(n, R_0/n)$, gần với phân phối Poisson với trung bình $R_0$ (@thm:poisson-limit). Chừng nào còn ít người bị nhiễm, điều này cũng đúng với mỗi người đang nhiễm về sau. Gọi $N$ là tổng số con cháu của quá trình phân nhánh có số con phân phối Poisson với trung bình $R_0$, và gọi $q$ là xác suất tuyệt chủng của nó.
 
-::: theorem thm:brp-epidemic (Giai đoạn đầu của một dịch bệnh)
+::: theorem thm:brp-epidemic (Giai đoạn đầu của một dịch bệnh) {lean="none: phép ghép cặp dịch bệnh với một quá trình phân nhánh là dài và Lean chưa có"}
 Cố định $R_0 > 0$, và cho $p = R_0/n$ với $n \ge R_0$. Với $1 \le k \le n$,
 $$ \lvert \mathbb{P}(T > k) - \mathbb{P}(N > k) \rvert \le (R_0 + R_0^2) \, \frac{k^2}{n} . $$
 Vậy nếu $k_n \to \infty$ và $k_n^2 / n \to 0$ thì $\mathbb{P}(T > k_n) \to 1 - q$.

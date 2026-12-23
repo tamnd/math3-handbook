@@ -1,0 +1,11 @@
+key: sinai1959
+type: article
+authors: [Yakov G. Sinai]
+title: On the concept of entropy for a dynamic system
+journal: Doklady Akademii Nauk SSSR
+volume: 124
+year: 1959
+pages: 768-771
+url: https://zbmath.org/0086.10102
+open: false
+note: In Russian. Defines the entropy of a system as a supremum over partitions, and computes it from a generator.

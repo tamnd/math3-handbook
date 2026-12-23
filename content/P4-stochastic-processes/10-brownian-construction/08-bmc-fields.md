@@ -4,7 +4,7 @@ title: Fields and other processes
 
 The time can be replaced by a point of a square or a cube. A family $(X_t)$ indexed by $t \in [0, 1]^d$ is often called a random field. One path is then a random surface over $[0, 1]^d$. The chaining is the same, but a grid of the mesh $2^{-n}$ now has about $2^{nd}$ steps, and the moment condition must pay for all of them.
 
-::: theorem thm:bmc-chentsov-fields (Kolmogorov-Chentsov theorem on the cube)
+::: theorem thm:bmc-chentsov-fields (Kolmogorov-Chentsov theorem on the cube) {lean="none: the Kolmogorov-Chentsov theorem on the cube is not in Mathlib"}
 Let $(X_t)_{t \in [0, 1]^d}$ be a family of real random variables, and suppose that there are $\alpha, \beta, C > 0$ with
 $$ \mathbb{E} \lvert X_t - X_s \rvert^\alpha \le C \lvert t - s \rvert^{d + \beta} \qquad \text{for all } s, t \in [0, 1]^d . $$ {#eq:bmc-field-moment}
 Then $X$ has a modification $\tilde X$ such that every path $t \mapsto \tilde X_t$ is Hölder continuous on $[0, 1]^d$ of each order $\gamma \in (0, \beta/\alpha)$.
@@ -24,7 +24,7 @@ because $2^{-m} \le 2r \le 2 \lvert t - s \rvert$. If $r = 1$, go through the mi
 
 The space of parameters enters through the number $d$ only. A large $d$ asks for high moments. Gaussian processes have all moments, and for them a bound on the variance of the increments is enough.
 
-::: corollary cor:bmc-continuous-examples (Continuous Gaussian processes)
+::: corollary cor:bmc-continuous-examples (Continuous Gaussian processes) {lean="none: the proof rests on the Kolmogorov-Chentsov theorem on the cube, which is not in Lean yet"}
 1. Let $(X_t)_{t \in [0, 1]^d}$ be a Gaussian process with the mean $0$, and suppose that $\mathbb{E}(X_t - X_s)^2 \le c \, \lvert t - s \rvert^{2H}$ for all $s, t$, with constants $c > 0$ and $H \in (0, 1]$. Then $X$ has a modification whose paths are Hölder continuous of each order below $H$.
 2. The Brownian sheet, the Gaussian process on $[0, 1]^d$ with the mean $0$ and the covariance $\prod_i \min(s_i, t_i)$, has a modification with Hölder continuous paths of each order below $\frac12$.
 3. The stationary Ornstein-Uhlenbeck process, the Gaussian process on $[0, \infty)$ with the mean $0$ and the covariance $e^{-\lambda \lvert t - s \rvert}$, $\lambda > 0$, has a modification with Hölder continuous paths on each $[0, T]$ of each order below $\frac12$.

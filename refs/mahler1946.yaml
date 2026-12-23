@@ -1,0 +1,12 @@
+key: mahler1946
+type: article
+authors: [Kurt Mahler]
+title: On lattice points in n-dimensional star bodies I. Existence theorems
+journal: Proceedings of the Royal Society of London. Series A
+volume: 187
+number: 1009
+year: 1946
+pages: 151-187
+doi: 10.1098/rspa.1946.0072
+open: false
+note: Studies the lattices of least determinant with no point except 0 inside a star body.

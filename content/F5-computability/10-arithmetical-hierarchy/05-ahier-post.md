@@ -4,7 +4,7 @@ title: Post's theorem
 
 One more $\exists$ in front costs one jump of the oracle.
 
-::: lemma lem:ahier-post-step (One level)
+::: lemma lem:ahier-post-step (One level) {lean="none: the proof needs the jump theorem, which this library has not stated yet"}
 Let $n \ge 0$ and $B \subseteq \mathbb{N}$. The following are equivalent:
 
 1. $B$ is $\Sigma_{n + 1}$;
@@ -22,7 +22,7 @@ $$ x \in B \iff \exists t \, \exists \sigma \, \big( D(x, t, \sigma) \wedge \for
 where $\sigma$ runs over finite strings and $D(x, t, \sigma)$ says that the run of $e$ on $x$, answered by $\sigma$, halts within $t$ steps and asks only below $|\sigma|$. It is decidable by @prop:ahier-use. From left to right, take $t$ the length of the run and $\sigma$ as in @prop:ahier-use. From right to left, the second conjunct says $\sigma \subseteq C$, so $D$ checks the run with the oracle $C$. Now $i \in C$ and $i \notin C$ are $\Sigma_{n + 1}$. By @thm:ahier-closure so is $B$.
 :::
 
-::: theorem thm:ahier-post (Post's theorem)
+::: theorem thm:ahier-post (Post's theorem) {lean="none: the proof needs the jump theorem, which this library has not stated yet"}
 For every $n \ge 0$:
 
 1. $\emptyset^{(n + 1)}$ is $\Sigma_{n + 1}$-complete;
@@ -46,7 +46,7 @@ Part 3. By part 2, $B$ is $\Delta_{n + 1}$ exactly when $B$ and $\overline{B}$ a
 Post's theorem, level by level. An $\exists$ in front of a $\Pi_n$ relation gives a set c.e. in $\emptyset^{(n)}$, and the use principle turns it back into a $\Sigma_{n + 1}$ relation.
 :::
 
-::: theorem thm:ahier-proper (The hierarchy is proper)
+::: theorem thm:ahier-proper (The hierarchy is proper) {lean="none: the proof needs Post's theorem, which this library has not stated yet"}
 For every $n \ge 1$, the set $\emptyset^{(n)}$ is $\Sigma_n$ and not $\Pi_n$. So $\Delta_n \subsetneq \Sigma_n$, $\Sigma_n \neq \Pi_n$ and $\Sigma_n \subsetneq \Sigma_{n + 1}$.
 :::
 

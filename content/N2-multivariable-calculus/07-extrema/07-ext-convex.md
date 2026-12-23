@@ -35,7 +35,7 @@ $$ f(\mathbf{x}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \m
 Multiply the first by $1 - t$ and the second by $t$, and add. Since $(1 - t)(\mathbf{x} - \mathbf{z}) + t(\mathbf{y} - \mathbf{z}) = \mathbf{0}$, the result is $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) \ge f(\mathbf{z})$.
 :::
 
-::: proposition prop:ext-convex-hessian (Convexity and the Hessian matrix)
+::: proposition prop:ext-convex-hessian (Convexity and the Hessian matrix) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 Let $C \subseteq \mathbb{R}^n$ be open and convex, and let $f \colon C \to \mathbb{R}$ be of class $C^2$.
 
 1. The function $f$ is convex if and only if $H_f(\mathbf{x})$ is positive semidefinite for each $\mathbf{x} \in C$.

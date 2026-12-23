@@ -1,0 +1,12 @@
+key: rains1998
+type: article
+authors: [E. M. Rains]
+title: Increasing subsequences and the classical groups
+journal: The Electronic Journal of Combinatorics
+volume: 5
+number: 1
+year: 1998
+pages: R12
+doi: 10.37236/1350
+open: true
+note: The moments of the trace of a random unitary matrix count the permutations with no long increasing subsequence. The paper also treats the orthogonal and the symplectic groups.

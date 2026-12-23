@@ -1,0 +1,9 @@
+key: margulis1989
+type: incollection
+authors: [G. A. Margulis]
+title: Discrete subgroups and ergodic theory
+booktitle: Number Theory, Trace Formulas and Discrete Groups
+year: 1989
+pages: 377-398
+open: false
+note: Proves Oppenheim's conjecture on the values of indefinite quadratic forms at integer points, by the study of orbits in SL(3, R)/SL(3, Z). The volume is the symposium in honor of Atle Selberg, Oslo 1987.

@@ -1,7 +1,7 @@
 ---
 title: Tham số hóa lại theo độ dài cung
 source: content/N2-multivariable-calculus/03-curves/03-cur-arc-parameter.md
-source_hash: "6e5368ca"
+source_hash: "21ea9ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Một đường cong $\boldsymbol{\beta}$ lớp $C^1$ có **tốc độ đơn v�
 
 Với một đường cong tốc độ đơn vị trên $[0, L]$, độ dài của mảnh từ $s_0$ tới $s_1$ là $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$. Khi đó tham số là quãng đường dọc theo đường cong, như các cột cây số dọc một con đường.
 
-::: theorem thm:arc-length-parametrization (Tham số hóa lại theo độ dài cung)
+::: theorem thm:arc-length-parametrization (Tham số hóa lại theo độ dài cung) {lean="none: chứng minh cần một hàm ngược lớp C^1 của hàm độ dài cung, và nó dài"}
 Cho $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ là một đường cong chính quy có độ dài $L$, và cho $s$ là hàm độ dài cung của nó. Khi đó $s$ là một song ánh từ $[a, b]$ lên $[0, L]$ có hàm ngược $t = s^{-1}$ lớp $C^1$, và tham số hóa lại
 $$ \boldsymbol{\beta}(\sigma) = \boldsymbol{\gamma}(t(\sigma)) , \qquad 0 \le \sigma \le L , $$
 có tốc độ đơn vị.

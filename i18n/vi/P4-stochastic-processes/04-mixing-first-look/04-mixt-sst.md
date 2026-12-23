@@ -1,7 +1,7 @@
 ---
 title: Thời điểm đạt phân phối dừng mạnh
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "4dc8f9f5"
+source_hash: "c2904713"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Trên chu trình, cho $U$ là một trạng thái có phân phối đều, đư�
 
 Lấy lá bài trên cùng của một bộ $n$ lá và đặt nó trở lại vào một trong $n$ vị trí, chọn đều, kể cả vị trí trên cùng. Phép xáo từ trên xuống ngẫu nhiên này là một xích trên $n!$ thứ tự. Mỗi thứ tự đều tới được, và mỗi thứ tự đứng yên với xác suất $\frac1n$, nên xích tối giản và không tuần hoàn. Ma trận cũng có tổng mỗi cột bằng 1: một thứ tự có thể đến từ đúng $n$ thứ tự, mỗi thứ tự ứng với một vị trí của lá bài được di chuyển cuối cùng. Vậy phân phối đều là dừng.
 
-::: proposition prop:mixt-top-to-random (Phép xáo từ trên xuống ngẫu nhiên)
+::: proposition prop:mixt-top-to-random (Phép xáo từ trên xuống ngẫu nhiên) {lean="none: chứng minh cần cận thời gian trộn theo một thời điểm đạt phân phối dừng mạnh, mà Lean chưa có"}
 Cho $B$ là lá bài ban đầu nằm dưới đáy, và cho $\tau$ là thời điểm một bước sau lần đầu tiên $B$ nằm trên cùng. Khi đó $\tau$ là một thời điểm đạt phân phối dừng mạnh, có phân phối của thời gian người sưu tầm phiếu với $n$ loại. Do đó
 $$ d(t) \le s(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} \qquad \text{và} \qquad t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil n \log n + n \log \frac1\varepsilon \Big\rceil . $$
 Với $n \ge 4$ ta còn có $t_{\mathrm{mix}}(\frac14) > n \log n - 2.4 \, n$.

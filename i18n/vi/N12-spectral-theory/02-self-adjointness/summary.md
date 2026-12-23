@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/02-self-adjointness/summary.md
-source_hash: "5de39624"
+source_hash: "cb0afe05"
 translator: agent
 reviewed_by: ""
 ---

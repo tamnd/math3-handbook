@@ -12,7 +12,7 @@ Các bảng thực tế đều có lỗ hổng. Trong 398 chiếc xe của Auto 
 
 Cho $R \in \{0, 1\}^{n \times p}$ ghi lại các lỗ hổng, với $r_{ij} = 1$ khi $x_{ij}$ được quan sát. Hãy coi các hàng của $X$ và của $R$ là ngẫu nhiên. Tách $X$ thành phần quan sát được $X_{\mathrm{obs}}$ và phần bị thiếu $X_{\mathrm{mis}}$.
 
-::: definition def:dmx-missing-mechanisms (Các cơ chế của dữ liệu bị thiếu) {lean="none: MAR asks for the law of R given the part X_obs of the data that R itself selects, and Mathlib has no conditional law given such a random part of a vector"}
+::: definition def:dmx-missing-mechanisms (Các cơ chế của dữ liệu bị thiếu) {lean="none: MAR đòi hỏi phân phối của R khi biết phần X_obs của dữ liệu mà chính R chọn ra, và Mathlib không có phân phối có điều kiện khi biết một phần ngẫu nhiên như vậy của một vectơ"}
 Một bảng có **dữ liệu bị thiếu** có những phần tử không được quan sát, được ghi lại bởi $R$. Các giá trị
 
 1. thiếu hoàn toàn ngẫu nhiên (MCAR) nếu phân phối của $R$ không phụ thuộc vào $X$;

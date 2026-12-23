@@ -1,7 +1,7 @@
 ---
 title: Hệ khung Frenet và độ xoắn
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "5d9a4941"
+source_hash: "1f26048d"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Hai vòng của đường đinh ốc $(\cos t, \sin t, 0.25\,t)$ với hệ khun
 
 Độ xoắn đo cách một đường cong rời khỏi một mặt phẳng. Mệnh đề tiếp theo làm điều này chính xác theo một chiều, và @exr:cur-planar-torsion yêu cầu chiều kia.
 
-::: proposition prop:cur-torsion-zero-planar (Độ xoắn bằng 0 cho một đường cong phẳng)
+::: proposition prop:cur-torsion-zero-planar (Độ xoắn bằng 0 cho một đường cong phẳng) {lean="none: chứng minh cần các phương trình Frenet thứ hai và thứ ba, mà thư viện này chưa phát biểu"}
 Cho $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị trong $\mathbb{R}^3$ lớp $C^3$ trên một khoảng, với $\kappa > 0$ và $\tau = 0$ tại mọi điểm. Khi đó $\boldsymbol{\beta}$ nằm trong một mặt phẳng.
 :::
 

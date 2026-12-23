@@ -5,7 +5,7 @@ title: Variation and stochastic integrals
 P3 proves that almost surely the path has infinite total variation on every interval (@prop:brown-unbounded-variation). With the independence of the steps we get the exact growth of the sums. For $t \ge 0$ let
 $$ V_n(t) = \sum_{1 \le k \le 2^n t} \big\lvert B_{k 2^{-n}} - B_{(k-1) 2^{-n}} \big\rvert . $$
 
-::: proposition prop:bpth-infinite-variation (Growth of the variation sums)
+::: proposition prop:bpth-infinite-variation (Growth of the variation sums) {lean="none: the limit of the variation sums needs the strong law along dyadic levels, a long argument that is not in Lean yet"}
 Almost surely
 $$ 2^{-n/2} \, V_n(t) \to \sqrt{\tfrac{2}{\pi}} \; t \qquad \text{for all } t \ge 0 . $$
 In particular, almost surely the path has infinite total variation on every interval of positive length.

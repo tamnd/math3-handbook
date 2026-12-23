@@ -652,7 +652,7 @@ The G4 back matter (milestone check, its answers and Where to go next) chose the
 | antipodal map, closed unit ball, skew matrices | ánh xạ xuyên tâm đối, quả cầu đơn vị đóng, ma trận phản đối xứng (as G4 Chapters 1 to 12) |
 | homotopy invariant, lift, product rule | bất biến đồng luân, phép nâng, quy tắc tích |
 | handle (Morse theory), cobordism, h-cobordism theorem | quai, cobordism, định lý h-cobordism |
-| maximal torus, roots (of a compact Lie group) | xuyến cực đại, nghiệm |
+| maximal torus, roots (of a compact Lie group) | xuyến tối đại, nghiệm |
 | Hamiltonian flow, local invariant, contact manifold | dòng Hamilton, bất biến địa phương, đa tạp tiếp xúc |
 | space-time, Lorentz metric, rigid body, conserved quantity | không thời gian, mêtric Lorentz, vật rắn, đại lượng bảo toàn |
 | currents (geometric measure theory) | các dòng (current) |
@@ -2250,7 +2250,7 @@ D4 Chapter 3 (the second moment method) chose these words. The registry gives ph
 | spread; samples; true value | độ phân tán; mẫu; giá trị thực |
 | 4-set (of vertices); k-set; spans a copy | tập 4 đỉnh; tập $k$ phần tử; sinh ra một bản sao |
 | clique of size k; color class; branch and bound | clique có $k$ đỉnh; lớp màu; nhánh và cận |
-| densest part; dense part; pendant edge | phần đặc nhất; phần đặc; cạnh treo |
+| densest part; dense part; pendant edge | phần dày nhất; phần dày; cạnh treo |
 | small subgraphs; automorphism; overlap | đồ thị con nhỏ; tự đẳng cấu; phần giao |
 | binomial law; normal law; Poisson law | phân phối nhị thức; phân phối chuẩn; phân phối Poisson |
 | central limit theorem; method of moments; Janson inequalities | định lý giới hạn trung tâm; phương pháp mômen; các bất đẳng thức Janson |
@@ -2322,7 +2322,7 @@ D4 Chapter 8 (correlation inequalities) chose these words. The registry gives t�
 |---|---|
 | positively correlated; negatively correlated; gap | tương quan dương; tương quan âm; khoảng chênh |
 | joins; meets (of two families); supermodular | họ các hợp; họ các giao; siêu môđula |
-| intersecting family; maximal intersecting family | họ giao nhau; họ giao nhau cực đại |
+| intersecting family; maximal intersecting family | họ giao nhau; họ giao nhau tối đại |
 | disjoint occurrence; certify; inequality of van den Berg and Kesten | sự xảy ra rời nhau; chứng nhận; bất đẳng thức van den Berg-Kesten |
 | uniform spanning tree; chord; kite | cây khung ngẫu nhiên đều; dây cung; cánh diều |
 | Ising model; positive coupling; distributive lattice; join-irreducible | mô hình Ising; tương tác dương; dàn phân phối; bất khả quy đối với hợp |
@@ -4100,7 +4100,7 @@ Words that need a choice:
 
 | English | Vietnamese |
 |---|---|
-| torus (as a group); maximal torus of a compact group | xuyến (the surface stays mặt xuyến); xuyến tối đại của nhóm compact. The back matter of G4 says xuyến cực đại and A9 Chapter 12 says hình xuyến tối đại; G12 says once that it is the same notion |
+| torus (as a group); maximal torus of a compact group | xuyến (the surface stays mặt xuyến); xuyến tối đại của nhóm compact. A9 Chapter 12 says hình xuyến tối đại; G12 says once that it is the same notion |
 | root; weight; coroot; cocharacter | nghiệm; trọng; đối nghiệm; đối đặc trưng. A solution of an equation is nghiệm của phương trình where both occur |
 | lattice; coset of a lattice; covolume; cocompact lattice | dàn; lớp kề của dàn; đối thể tích; dàn đối compact |
 | modular function $\Delta_G$; unimodular group; unimodular lattice | hàm modula; nhóm unimodular; dàn unimodular. The modular group SL(2, ℤ) stays nhóm modula, as in N5 |
@@ -4282,7 +4282,7 @@ Terms that the plan homes, by chapter:
 
 | Chapter | English | Vietnamese |
 |---|---|---|
-| 1 | Morse's decomposition lemma; Morse-Sard theorem; closed Whitney embedding | bổ đề phân tích của Morse; định lý Morse-Sard; phép nhúng Whitney đóng |
+| 1 | Morse's decomposition lemma; Morse-Sard theorem; closed Whitney embedding | bổ đề phân tách của Morse; định lý Morse-Sard; phép nhúng Whitney đóng |
 | 2 | Whitney approximation theorem | định lý xấp xỉ Whitney |
 | 2 | transversality homotopy theorem; transversality extension theorem | định lý đồng luân về tính hoành; định lý mở rộng về tính hoành |
 | 2 | strong $C^1$ topology; stable class of maps | tôpô $C^1$ mạnh; lớp ánh xạ ổn định |
@@ -4336,3 +4336,117 @@ Words of the running text:
 | ray test; triangle mesh; interval test; certificate | phép thử bằng tia; lưới tam giác; phép thử bằng khoảng; chứng chỉ |
 | ham sandwich theorem; Borsuk-Ulam theorem | định lý bánh mì kẹp thịt; định lý Borsuk-Ulam, as in G5 |
 | link of a singularity; Brieskorn sphere | giao của siêu mặt với một mặt cầu nhỏ quanh điểm kỳ dị; mặt cầu Brieskorn |
+
+### 5.34 Extremal combinatorics (D7)
+
+These words were decided from the plan (docs/plan/72_d7.md) and compared with the front and back matter of D7, with the registry and with the pages of D3 and D4. They hold for the whole volume. The words of D1, D3, D4, A1, P1, P3, P5 and P8 stay, and so does the table of section 5.21. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): cap set, forcing graph, slice rank, cascade representation, colexicographic order, codegree, degree majorization, link, Oddtown and norm graph (đồ thị chuẩn can be read as a standard graph). The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| extremal; extremal graph; near-extremal; nearly attains the bound | cực trị; đồ thị cực trị; gần cực trị; gần đạt cận. The extremal principle of D1 keeps its name, nguyên lý cực hạn |
+| stable; stability; stability theorem | ổn định; tính ổn định; định lý ổn định. Tập ổn định is not used; an independent set is tập độc lập |
+| maximal; maximum (of a size) | tối đại, not contained in a larger one; lớn nhất. So họ giao nhau tối đại, and bậc lớn nhất, bậc nhỏ nhất as in D3 and D4. Cực đại is not used for maximal |
+| $H$-free | không chứa $H$, as in D3 |
+| bound (noun); to bound; tight, sharp; strict | cận; chặn, as in chặn kích thước của một họ; chặt; ngặt. Bounded stays bị chặn |
+| order of growth; order of a graph; degree | cấp, as in cấp $n^{3/2}$; số đỉnh; bậc |
+| blow-up; to blow up; balanced blow-up | đồ thị thổi phồng; thổi phồng; đồ thị thổi phồng cân bằng. Phép nổ is the blow-up of G6 |
+| dense; sparse; densest part | dày; thưa; phần dày nhất, for graphs and for sets of integers. Trù mật is the dense set of topology, and in Chapter 11 a set of graphons can be trù mật |
+| regular graph; ε-regular pair; regular partition; uniform hypergraph | đồ thị chính quy bậc $k$, always with the degree; cặp ε-chính quy; phân hoạch chính quy; siêu đồ thị $k$-đều. A pair that fails is cặp không chính quy |
+| equitable partition; balanced (coloring, complete $r$-partite graph) | phân hoạch cân bằng, all parts of equal size up to 1; cân bằng. Not phân hoạch đều, because đều is uniform. Đồ thị cân bằng of D4 is another notion and always has the noun đồ thị |
+| quasirandom; pseudorandom; random | tựa ngẫu nhiên; giả ngẫu nhiên; ngẫu nhiên |
+| energy (of a partition); energy increment | năng lượng; sự tăng năng lượng |
+| refinement; to refine; common refinement | phân hoạch mịn hơn; làm mịn; phân hoạch mịn chung |
+| part (of a partition, of a multipartite graph); side (of a bipartite graph) | phần; phía |
+| common neighbor; codegree; maximum codegree | đỉnh kề chung, as in D3 and D4; bậc chung, the number of common neighbors or of edges that contain a given set; bậc chung lớn nhất. Not đối bậc, because đối- is the prefix co- of a dual notion |
+| half graph | đồ thị nửa, with the English in brackets at the first use. Nửa đồ thị would be one half of a graph |
+| color-critical graph; critical edge | đồ thị có cạnh tới hạn; cạnh tới hạn, an edge whose removal lowers the chromatic number. One such edge is enough, so đồ thị tới hạn of D3 is another notion |
+| set system; family; ground set | hệ tập, as in D4; họ, as in họ các tập con; tập nền |
+| spread family; $\tau$-spread; spread measure | họ trải; $\tau$-trải; độ đo trải, as in D4. The spread of data is độ phân tán |
+| shadow | bóng, always bóng của một họ or các bóng, never bóng của họ, which can be read as "their shadow". An open ball is hình cầu mở here, so bóng has one meaning in D7 |
+| shifting, shift; compression; down-shift | phép dịch, only for this; phép nén, the general notion; phép dịch xuống. Phép tịnh tiến is a translation of a group. The shift operator of other volumes is toán tử dịch or phép dịch, and D7 has none |
+| trace (of a family on a set); trace (of a matrix) | vết của một họ trên một tập; vết của ma trận |
+| to shatter; shattered set | tách hoàn toàn; tập bị tách hoàn toàn, as in P8 |
+| link (of a vertex); link section | đồ thị liên kết, siêu đồ thị liên kết or họ liên kết, always with the noun; mục liên kết |
+| sunflower; petal; kernel (of a sunflower) | hoa hướng dương; cánh hoa; lõi, as in D4. Hạt nhân is the kernel of a map |
+| chain; antichain; decomposition | xích; phản xích; phân tích, the word of D3 (phân tích tai, phân tích chu trình) |
+| tree decomposition | phân tích cây, as in D3. Phân rã is a splitting field, a disintegration of a measure and radioactive decay |
+| colexicographic order, colex order | thứ tự đối từ điển, in prose also thứ tự colex. Thứ tự từ điển ngược would clash with the graded reverse lexicographic order of A7 |
+| cascade representation | biểu diễn thác, glossed once: a sum of binomial coefficients with falling upper entries |
+| jump (of densities); jump (of a function) | điểm nhảy, as in $\alpha$ là một điểm nhảy của các siêu đồ thị $k$-đều; bước nhảy |
+| cap set; exponent | tập mũ; số mũ. Never shorten either to mũ. The spherical cap is chỏm cầu |
+| slice rank; tensor rank; cut | hạng lát, and lát for a slice of a tensor; hạng tensor; lát cắt. Hạng lát cắt would clash with the cut norm |
+| Combinatorial Nullstellensatz | Nullstellensatz tổ hợp, the word of the front matter. Định lý không điểm tổ hợp is a second form, for links, as for Hilbert's theorem in A7 |
+| Oddtown; Eventown; club | thị trấn lẻ; thị trấn chẵn, each with the English in brackets at the first use; câu lạc bộ |
+| flag; type; $\sigma$-flag; root (of a flag) | cờ; kiểu; cờ kiểu $\sigma$; đỉnh gốc. The flag of A and G is cờ of subspaces; D7 has none, so cờ alone is a graph flag after its definition |
+| flag algebra; averaging operator; unlabeled | đại số cờ; toán tử lấy trung bình; không gán nhãn |
+| semidefinite method; semidefinite program; certificate | phương pháp nửa xác định; bài toán quy hoạch nửa xác định; chứng chỉ |
+| graphon; graph limit; cut norm; cut distance | graphon; giới hạn đồ thị; chuẩn lát cắt; khoảng cách lát cắt |
+| forcing graph; to force | đồ thị cưỡng bức; buộc. The forcing of F3 is phương pháp cưỡng bức, and dạng cưỡng bức is a coercive form in N7; neither occurs in D7. Glossed once: its density forces the graph to be quasirandom |
+| exchangeable array | mảng hoán đổi được, the word of P1 and P3. The definition says that phân phối không đổi khi hoán vị các chỉ số |
+| diagonal Ramsey number | số Ramsey đường chéo $R(k, k)$, as in hàm tử đường chéo and cấu xạ đường chéo. Chéo alone can be read as crossing |
+| container; fingerprint | container, glossed once as hộp chứa; dấu vân tay của tập độc lập, and dấu vân tay alone after the definition. The bare word is the registry term of D12, for the fingerprint of a string |
+| 2-density; densest subgraph | 2-mật độ; đồ thị con dày nhất |
+| claim (of a preprint); claim (inside a proof); stated without proof | tuyên bố; khẳng định; được phát biểu mà không chứng minh |
+| preprint; refereed; referee | bản thảo, as in D5; được bình duyệt, as in D4; người phản biện. So bản thảo chưa được bình duyệt |
+| monochromatic; multiplicity (of an eigenvalue); eigenvalue | đơn sắc; bội; trị riêng |
+| conjecture; restriction; factor | giả thuyết; thu hẹp; nhân tử |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | stability theorem; Andrásfai-Erdős-Sós theorem | định lý ổn định; định lý Andrásfai-Erdős-Sós |
+| 1 | degree majorization; edit distance of graphs; supersaturation of cliques | tính trội về bậc; khoảng cách chỉnh sửa của đồ thị; siêu bão hòa clique |
+| 2 | Erdős-Stone theorem; supersaturation | định lý Erdős-Stone; siêu bão hòa |
+| 2 | Turán density of a hypergraph; complete $k$-partite hypergraph; jump | mật độ Turán của siêu đồ thị; siêu đồ thị $k$-phần đầy đủ; điểm nhảy |
+| 3 | Zarankiewicz function; Kővári-Sós-Turán theorem | hàm Zarankiewicz; định lý Kővári-Sós-Turán |
+| 3 | norm graph; theta graph; unit distance graph | đồ thị chuẩn; đồ thị theta; đồ thị khoảng cách đơn vị |
+| 4 | edge density; ε-regular pair; energy of a partition | mật độ cạnh; cặp ε-chính quy; năng lượng của phân hoạch |
+| 4 | equitable partition; regular partition; reduced graph | phân hoạch cân bằng; phân hoạch chính quy; đồ thị rút gọn |
+| 4 | Szemerédi's regularity lemma; weak regularity lemma | bổ đề chính quy Szemerédi; bổ đề chính quy yếu |
+| 4 | half graph; quasirandom graph | đồ thị nửa; đồ thị tựa ngẫu nhiên |
+| 5 | counting lemma; embedding lemma; triangle removal lemma; graph removal lemma | bổ đề đếm; bổ đề nhúng; bổ đề xóa bỏ tam giác; bổ đề xóa bỏ đồ thị |
+| 5 | Ruzsa-Szemerédi theorem; corners theorem | định lý Ruzsa-Szemerédi; định lý về các góc |
+| 5 | color-critical graph; property testing | đồ thị có cạnh tới hạn; kiểm tra tính chất |
+| 6 | Sperner family; Sperner's theorem; LYM inequality | họ Sperner; định lý Sperner; bất đẳng thức LYM |
+| 6 | symmetric chain decomposition; intersecting family; Erdős-Ko-Rado theorem | phân tích thành xích đối xứng; họ giao nhau; định lý Erdős-Ko-Rado |
+| 6 | compression; shadow; colexicographic order | phép nén; bóng; thứ tự đối từ điển |
+| 6 | cascade representation; Kruskal-Katona theorem | biểu diễn thác; định lý Kruskal-Katona |
+| 6 | shattered set; Sauer-Shelah lemma | tập bị tách hoàn toàn; bổ đề Sauer-Shelah |
+| 7 | delta-system method | phương pháp hệ delta |
+| 7 | union-closed family; union-closed sets conjecture | họ đóng với phép hợp; giả thuyết về họ đóng với phép hợp |
+| 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
+| 8 | two-distance set; Ray-Chaudhuri-Wilson theorem; Frankl-Wilson theorem | tập hai khoảng cách; định lý Ray-Chaudhuri-Wilson; định lý Frankl-Wilson |
+| 8 | Borsuk's problem; skew set-pairs theorem; weakly saturated graph | bài toán Borsuk; định lý cặp tập lệch; đồ thị bão hòa yếu |
+| 9 | Combinatorial Nullstellensatz; cap set | Nullstellensatz tổ hợp; tập mũ |
+| 9 | slice rank; Croot-Lev-Pach lemma | hạng lát; bổ đề Croot-Lev-Pach |
+| 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
+| 10 | positive homomorphism; semidefinite method; Goodman's theorem | đồng cấu dương; phương pháp nửa xác định; định lý Goodman |
+| 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
+| 11 | cut norm; cut distance | chuẩn lát cắt; khoảng cách lát cắt |
+| 11 | Sidorenko property; Sidorenko's conjecture; forcing graph | tính chất Sidorenko; giả thuyết Sidorenko; đồ thị cưỡng bức |
+| 12 | independent set of a hypergraph; maximum codegree | tập độc lập của siêu đồ thị; bậc chung lớn nhất |
+| 12 | container; fingerprint of an independent set; hypergraph container lemma | container; dấu vân tay của tập độc lập; bổ đề container cho siêu đồ thị |
+| 12 | 2-density; random Turán theorem | 2-mật độ; định lý Turán cho đồ thị ngẫu nhiên |
+
+Words of the running text:
+
+| English | Vietnamese |
+|---|---|
+| tight cycle; wheel, rim; pentagon; octahedron | chu trình chặt; bánh xe, vành; ngũ giác; bát diện |
+| incidence matrix; polarity graph; projective plane | ma trận liên thuộc; đồ thị cực, the registry word, never shortened to cực; mặt phẳng xạ ảnh |
+| tower of twos; step function; exponent | tháp các số 2; hàm bậc thang; số mũ |
+| witness; tester; hereditary property | nhân chứng; phép kiểm tra; tính chất di truyền |
+| corner; corner-free set; progression-free set | góc; tập không chứa góc; tập không chứa cấp số cộng |
+| up-set; down-set; increasing family; decreasing family | tập trên; tập dưới, the registry words of D4; họ tăng; họ giảm |
+| star (all members contain one point) | hình sao |
+| edge isoperimetric inequality; cube | bất đẳng thức đẳng chu theo cạnh; hình lập phương $Q_n$, as in D4; the registry term for the graph is đồ thị siêu lập phương |
+| set-pairs inequality; ratio bound | bất đẳng thức cặp tập; cận tỉ số |
+| affine line; hyperplane | đường thẳng afin; siêu phẳng |
+| sum of squares; rounding (to rational numbers) | tổng bình phương; làm tròn |
+| sampling; sample | việc lấy mẫu; mẫu |
+| sum-free set; entropy; martingale | tập không chứa tổng, as in D1; entropy; martingale |

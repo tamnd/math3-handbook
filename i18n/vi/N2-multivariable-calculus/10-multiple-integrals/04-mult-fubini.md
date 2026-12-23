@@ -1,7 +1,7 @@
 ---
 title: Định lý Fubini trên một hộp
 source: content/N2-multivariable-calculus/10-multiple-integrals/04-mult-fubini.md
-source_hash: "8a36a139"
+source_hash: "375de7e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Bây giờ cho $f$ liên tục. Khi đó $f$ khả tích trên $A \times B$, và
 
 Các tích phân ở vế phải của @eq:mult-fubini là các **tích phân lặp**. Ta thường bỏ ngoặc và viết $\int_a^b \int_c^d f(x, y) \, dy \, dx$; tích phân bên trong thuộc về cặp bên trong $\int_c^d \dots dy$. Áp dụng lặp đi lặp lại, định lý đưa mỗi tích phân của một hàm liên tục trên một hộp về $n$ tích phân một biến.
 
-::: corollary cor:mult-iterated (Tích phân lặp)
+::: corollary cor:mult-iterated (Tích phân lặp) {lean="none: phát biểu có n tích phân lồng nhau, còn thư viện này chỉ phát biểu định lý Fubini cho một hộp tách thành hai thừa số"}
 Cho $f$ liên tục trên $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$. Khi đó
 $$ \int_Q f = \int_{a_1}^{b_1} \Big( \int_{a_2}^{b_2} \cdots \Big( \int_{a_n}^{b_n} f(x_1, \dots, x_n) \, dx_n \Big) \cdots dx_2 \Big) dx_1 , $$
 và $n$ tích phân có thể lấy theo bất kỳ thứ tự nào.

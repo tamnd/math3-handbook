@@ -35,7 +35,7 @@ A curve $\boldsymbol{\beta}$ of class $C^1$ has **unit speed**, or is parametriz
 
 For a curve of unit speed on $[0, L]$, the length of the piece from $s_0$ to $s_1$ is $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$. The parameter is then the distance along the curve, as the mile markers along a road.
 
-::: theorem thm:arc-length-parametrization (Reparametrization by arc length)
+::: theorem thm:arc-length-parametrization (Reparametrization by arc length) {lean="none: the proof needs a C^1 inverse of the arc length function, and it is long"}
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be a regular curve of length $L$, and let $s$ be its arc length function. Then $s$ is a bijection from $[a, b]$ to $[0, L]$ with an inverse $t = s^{-1}$ of class $C^1$, and the reparametrization
 $$ \boldsymbol{\beta}(\sigma) = \boldsymbol{\gamma}(t(\sigma)) , \qquad 0 \le \sigma \le L , $$
 has unit speed.

@@ -47,7 +47,7 @@ The Bernoulli polynomials $B_1$ to $B_4$ on $[0, 1]$. $B_1$ and $B_3$ (dashed) a
 
 ## The formula
 
-::: theorem thm:qdr-euler-maclaurin (Euler-Maclaurin formula)
+::: theorem thm:qdr-euler-maclaurin (Euler-Maclaurin formula) {lean="none: Mathlib has the Bernoulli polynomials, but not the Euler-Maclaurin formula"}
 Let $f \in C^{2m}[a, b]$ with $m \ge 1$, let $h = (b - a)/n$, and let $\tilde{B}_{2m}$ be the function of period 1 that equals $B_{2m}$ on $[0, 1)$. Then
 $$ T_n(f) - \int_a^b f = \sum_{k = 1}^{m} \frac{B_{2k}}{(2k)!} \, h^{2k} \bigl( f^{(2k - 1)}(b) - f^{(2k - 1)}(a) \bigr) + R_m , $$ {#eq:qdr-euler-maclaurin}
 with

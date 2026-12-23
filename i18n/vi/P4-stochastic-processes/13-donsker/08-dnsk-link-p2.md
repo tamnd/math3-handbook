@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: kiểm định Kolmogorov-Smirnov"
 source: content/P4-stochastic-processes/13-donsker/08-dnsk-link-p2.md
-source_hash: "b966af0c"
+source_hash: "5d03e72e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $U_1, \ldots, U_n$ độc lập và có phân phối đều trên $[0, 1]$, 
 
 Hàm $F_n$ có bước nhảy, nên nó không thuộc $C[0, 1]$. Gọi $U_{(1)} \le \cdots \le U_{(n)}$ là các điểm xếp theo thứ tự, và gọi $G_n$ là đường gấp khúc qua $(0, 0)$, các điểm $(U_{(i)}, \frac{i}{n+1})$ và $(1, 1)$. Hầu chắc chắn các $U_{(i)}$ khác nhau, và khi đó $\lvert F_n - G_n \rvert \le \frac1n$. Vậy $G_n$ có cùng các giới hạn.
 
-::: proposition prop:dnsk-empirical (Quá trình thực nghiệm đều)
+::: proposition prop:dnsk-empirical (Quá trình thực nghiệm đều) {lean="none: chứng minh dựa vào nguyên lý bất biến Donsker, mà Lean chưa có"}
 Cho $X$ là một cầu Brown. Khi đó $\sqrt n (G_n(t) - t)_{0 \le t \le 1} \Rightarrow X$ trên $C[0, 1]$. Do đó với thống kê Kolmogorov-Smirnov $D_n = \sup_t \lvert F_n(t) - t \rvert$, ta có $\sqrt n \, D_n \Rightarrow \max_t \lvert X_t \rvert$.
 :::
 

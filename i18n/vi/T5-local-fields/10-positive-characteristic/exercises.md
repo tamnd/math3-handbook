@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/10-positive-characteristic/exercises.md
-source_hash: "13eba9be"
+source_hash: "92f82c7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Cho $K = \mathbb{F}_q((t))$.
 :::
 
 ::: exercise exr:lpos-global-lang {level=3}
-1. Hãy chứng tỏ rằng $F = \mathbb{F}_q(t)$ là một trường $C_2$. Gợi ý: lấy các đa thức có bậc không vượt quá $N$ như trong chứng minh của @thm:lpos-lang. Bây giờ dạng đã cho có một nghiệm chính xác khi $N$ đủ lớn.
+1. Hãy chứng tỏ rằng $F = \mathbb{F}_q(t)$ là một trường $C_2$. Gợi ý: lấy các đa thức có bậc không vượt quá $N$ như trong chứng minh của @thm:lpos-lang. Bây giờ dạng đã cho có một nghiệm chính xác không tầm thường khi $N$ đủ lớn.
 2. Hãy suy ra @thm:lpos-lang từ phần 1, bằng cách xấp xỉ các hệ số và dùng @prop:lhen-compactness.
 3. Hãy nêu một dạng bậc $2$ có bốn biến trên $\mathbb{F}_3(t)$ chỉ có nghiệm tầm thường.
 :::

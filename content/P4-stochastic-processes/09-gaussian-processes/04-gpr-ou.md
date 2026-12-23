@@ -42,7 +42,7 @@ Three simulated paths of @eq:gpr-ou-step with $\sigma = \lambda = 1$, started at
 
 Exponential functions are the only continuous functions, other than $0$, with $\rho(a + b) = \rho(a) \rho(b)$, and the Markov property forces this equation. A process $X$ is continuous in probability when $\mathbb{P}(|X_{t+h} - X_t| > \varepsilon) \to 0$ as $h \to 0$, for each $t$ and each $\varepsilon > 0$.
 
-::: proposition prop:gpr-doob (Stationary Gaussian Markov processes)
+::: proposition prop:gpr-doob (Stationary Gaussian Markov processes) {lean="none: the functional equation for the correlation needs an argument on measurable solutions, which is not in Lean yet"}
 Let $(X_t)_{t \ge 0}$ be a stationary Gaussian process that has the Markov property and is continuous in probability. Then there are $\sigma \ge 0$ and $\lambda \ge 0$ with $\operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|}$ for all $s, t \ge 0$.
 :::
 

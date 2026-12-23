@@ -4,7 +4,7 @@ title: Moments by drift
 
 Positive recurrence says that the queue has a stationary law $\pi$ for $\rho < 1$. How long is the line on average under $\pi$? A drift condition with a function $g$ in place of the constant $\varepsilon$ answers such questions.
 
-::: theorem thm:drift-comparison (Comparison theorem)
+::: theorem thm:drift-comparison (Comparison theorem) {lean="none: the proof needs the Cesàro limits from the ergodic theorem for Markov chains, which is not in Lean yet"}
 Let $P$ be irreducible and positive recurrent with the stationary law $\pi$. Let $V, g, s : S \to [0, \infty)$ with $s$ bounded, and suppose that
 $$ PV \le V - g + s \quad \text{on } S . $$ {#eq:drift-comparison}
 Then $\pi(g) \le \pi(s)$. In particular, if $PV \le V - g + b \mathbf{1}_F$ for a set $F \subseteq S$ and a number $b \ge 0$, then $\pi(g) \le b \, \pi(F)$.
@@ -38,7 +38,7 @@ Let $V \ge 1$ satisfy $PV \le \lambda V$ off a set $F$, with $0 < \lambda < 1$. 
 $$ \mathbb{E}_x\big[\lambda^{-\tau_F}\big] \le V(x) , \qquad \text{so} \quad \mathbb{P}_x(\tau_F \ge n) \le V(x) \lambda^n . $$ {#eq:drift-exponential-moment}
 So the time to reach $F$ has an exponential tail. If the drift is of this kind, the chain also converges to its stationary law at a geometric rate.
 
-::: proposition prop:drift-geometric (Geometric drift, stated)
+::: proposition prop:drift-geometric (Geometric drift, stated) {lean="none: the geometric ergodic theorem is not in Mathlib"}
 Let $P$ be irreducible and aperiodic. Let $F$ be finite, $V : S \to [1, \infty)$, $0 < \lambda < 1$ and $b < \infty$ with
 $$ PV \le \lambda V + b \mathbf{1}_F \quad \text{on } S . $$ {#eq:drift-geometric}
 Then $P$ is positive recurrent, and there are constants $C < \infty$ and $r < 1$ with

@@ -43,7 +43,7 @@ The map $x \mapsto \lvert x \rvert$ on one simulated process of rate $40$ in the
 
 Keep each point with a probability that depends on its place.
 
-::: proposition prop:ppp-thinning (Thinning by place)
+::: proposition prop:ppp-thinning (Thinning by place) {lean="none: the proof rests on the marking theorem, which is not in Lean yet"}
 Let $N$ be a Poisson point process with the points $X_i$ and the intensity $\Lambda$, and let $p \colon S \to [0, 1]$ be measurable. Given the points, toss independent coins, and keep $X_i$ with the probability $p(X_i)$. The kept points and the other points form two independent Poisson point processes, with the intensities $\Lambda_1(A) = \int_A p \, d\Lambda$ and $\Lambda_0(A) = \int_A (1 - p) \, d\Lambda$.
 :::
 

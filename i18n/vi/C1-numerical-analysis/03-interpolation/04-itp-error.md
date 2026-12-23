@@ -1,7 +1,7 @@
 ---
 title: Sai số của phép nội suy
 source: content/C1-numerical-analysis/03-interpolation/04-itp-error.md
-source_hash: "4b83b014"
+source_hash: "51610548"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nội suy $e^{x}$ tại năm điểm $0, \frac{1}{4}, \frac{1}{2}, \frac{3}{4}, 
 
 ## Công thức sai số
 
-::: theorem thm:itp-error (Sai số của phép nội suy đa thức)
+::: theorem thm:itp-error (Sai số của phép nội suy đa thức) {lean="none: chứng minh cần định lý Rolle n + 1 lần cho hàm sai số, và nó dài"}
 Cho $f \in C^{n + 1}[a, b]$, cho $x_0, \dots, x_n$ là các điểm phân biệt của $[a, b]$ và cho $p_n \in \mathcal{P}_n$ nội suy $f$ tại các điểm đó. Với mỗi $x \in [a, b]$, có một $\xi$ trong khoảng nhỏ nhất chứa $x$ và các nút, với
 $$ f(x) - p_n(x) = \frac{f^{(n + 1)}(\xi)}{(n + 1)!} \, \ell(x) . $$ {#eq:itp-error}
 :::
@@ -25,7 +25,7 @@ Thừa số thứ nhất chỉ phụ thuộc vào $f$; thừa số thứ hai ch�
 
 ## Các nút cách đều
 
-::: proposition prop:itp-ell-equispaced (Đa thức nút của các nút cách đều)
+::: proposition prop:itp-ell-equispaced (Đa thức nút của các nút cách đều) {lean="none: chứng minh dài: một phép đếm các thừa số của đa thức nút trên mỗi khoảng con"}
 Với các nút $x_j = a + jh$, $j = 0, \dots, n$, trong đó $h = (b - a)/n$, và $x \in [a, b]$,
 $$ \lvert \ell(x) \rvert \le \frac{n! \, h^{n + 1}}{4} . $$
 :::

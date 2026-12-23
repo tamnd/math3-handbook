@@ -1,7 +1,7 @@
 ---
 title: Tuổi, thời gian còn lại và nghịch lý kiểm tra
 source: content/P4-stochastic-processes/07-renewal-theory/05-renw-age.md
-source_hash: "c89fd1a0"
+source_hash: "c72bf321"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ func Simulate(rng *rand.Rand, gap Law, t float64) (times []float64, age, residua
 ```
 :::
 
-::: proposition prop:renw-age-limit (Phân phối giới hạn của tuổi và thời gian còn lại)
+::: proposition prop:renw-age-limit (Phân phối giới hạn của tuổi và thời gian còn lại) {lean="none: chứng minh dựa vào định lý đổi mới then chốt, mà Lean chưa có"}
 Cho phân phối của $X$ không có dạng lưới với $\mu < \infty$.
 
 1. Với $a, r \ge 0$,

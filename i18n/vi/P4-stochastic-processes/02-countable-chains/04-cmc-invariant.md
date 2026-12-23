@@ -1,7 +1,7 @@
 ---
 title: Các độ đo bất biến
 source: content/P4-stochastic-processes/02-countable-chains/04-cmc-invariant.md
-source_hash: "df3b22c1"
+source_hash: "eb41eb68"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \mu_x(y) = \mathbb{E}_x\Big[\sum_{k=0}^{\tau_x^+ - 1} \mathbf{1}_{\{X_k = y\}
 Dạng thứ hai suy ra từ định lý Tonelli cho tổng các số hạng không âm. Độ đo này có $\mu_x(x) = 1$, vì lần thăm $x$ duy nhất trước $\tau_x^+$ là tại thời điểm $0$. Lấy tổng theo $y$ là đếm mọi thời điểm trước $\tau_x^+$, nên
 $$ \sum_{y \in S} \mu_x(y) = \mathbb{E}_x[\tau_x^+] = m_x . $$ {#eq:cmc-excursion-mass}
 
-::: theorem thm:cmc-invariant-measure (Độ đo chuyến đi là bất biến)
+::: theorem thm:cmc-invariant-measure (Độ đo chuyến đi là bất biến) {lean="none: độ đo bất biến dựng từ các chuyến đi cần lý thuyết hồi quy cho xích, mà Mathlib không có"}
 Cho $P$ tối giản và hồi quy, và cho $x \in S$. Khi đó $\mu_x$ là một độ đo bất biến với $\mu_x(x) = 1$ và $0 < \mu_x(y) < \infty$ với mỗi $y$. Mỗi độ đo bất biến $\lambda$ có $0 < \lambda(x) < \infty$ và $\lambda = \lambda(x) \, \mu_x$.
 :::
 
@@ -43,7 +43,7 @@ Cùng lập luận đó với $\nu = \lambda$ chứng tỏ rằng $\lambda(x) = 
 
 Vậy một xích tối giản hồi quy có một độ đo bất biến duy nhất, sai khác một thừa số dương. Việc chọn $x$ chỉ thay đổi thừa số đó: $\mu_y = \mu_x / \mu_x(y)$. Đoạn mã ước lượng $\mu_x$ bằng cách chạy các chuyến đi và đếm các lần thăm.
 
-::: algorithm alg:cmc-excursion-measure (Ước lượng độ đo chuyến đi)
+::: algorithm alg:cmc-excursion-measure (Ước lượng độ đo chuyến đi) {lean="none: chứng minh rằng phương pháp đúng dựa vào sự kiện các chuyến đi độc lập cùng phân phối, mà Lean chưa có"}
 ```go file=examples/P4/chains/chains.go region=excursion-measure
 // ExcursionMeasure runs the chain from x until it has come back to x runs times. It returns the mean number of
 // visits to each state y in one excursion, counting the time 0 and not the return, and the mean length of an

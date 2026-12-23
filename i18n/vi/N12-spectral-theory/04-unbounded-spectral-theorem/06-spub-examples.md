@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/06-spub-examples.md
-source_hash: "abc3e5bd"
+source_hash: "df11adcf"
 translator: agent
 reviewed_by: ""
 ---

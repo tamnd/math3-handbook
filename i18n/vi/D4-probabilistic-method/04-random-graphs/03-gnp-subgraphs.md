@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Số tam giác trung bình trong $G(n, p)$ xấp xỉ $n^3 p^3 / 6$, và Chương 3 đã tìm ngưỡng $n^{-2/3}$ của $K_4$ bằng phương sai. Với một đồ thị tổng quát $H$, trung bình có thể gây hiểu lầm, và đại lượng đúng là mật độ của phần đặc nhất của $H$.
+Số tam giác trung bình trong $G(n, p)$ xấp xỉ $n^3 p^3 / 6$, và Chương 3 đã tìm ngưỡng $n^{-2/3}$ của $K_4$ bằng phương sai. Với một đồ thị tổng quát $H$, trung bình có thể gây hiểu lầm, và đại lượng đúng là mật độ của phần dày nhất của $H$.
 
 ## Mật độ và đồ thị cân bằng
 
@@ -25,7 +25,7 @@ Vậy $m(H) \ge d(H)$, và $m(H)$ là giá trị lớn nhất của $e_H(S)/\lve
 ::: definition def:gnp-balanced (Đồ thị cân bằng và đồ thị cân bằng ngặt)
 Cho $H$ là một đồ thị có ít nhất một cạnh.
 
-1. $H$ là một **đồ thị cân bằng** nếu $m(H) = d(H)$, tức là không có đồ thị con nào đặc hơn $H$.
+1. $H$ là một **đồ thị cân bằng** nếu $m(H) = d(H)$, tức là không có đồ thị con nào dày hơn $H$.
 2. $H$ là một **đồ thị cân bằng ngặt** nếu $d(H') < d(H)$ với mọi đồ thị con $H' \ne H$ có $v_{H'} \ge 1$.
 :::
 
@@ -83,7 +83,7 @@ Cho $H$ là đồ thị của @fig:gnp-density. Khi đó $d(H) = 4/3$ và $m(H) 
 :::
 
 ::: pitfall pit:gnp-mean-count (Trung bình lớn không bảo đảm có bản sao)
-$\mathbb{E} X \to \infty$ không kéo theo $\mathbb{P}(X > 0) \to 1$: một biến cố nhỏ có thể mang một số đếm khổng lồ. Trước khi dùng trung bình để xác định một ngưỡng, bạn hãy kiểm tra rằng không có đồ thị con nào đặc hơn toàn bộ đồ thị.
+$\mathbb{E} X \to \infty$ không kéo theo $\mathbb{P}(X > 0) \to 1$: một biến cố nhỏ có thể mang một số đếm khổng lồ. Trước khi dùng trung bình để xác định một ngưỡng, bạn hãy kiểm tra rằng không có đồ thị con nào dày hơn toàn bộ đồ thị.
 :::
 
 ## Tại ngưỡng

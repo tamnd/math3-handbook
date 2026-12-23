@@ -13,7 +13,7 @@ $$ A(x, y) = \sqrt{\pi(x)} \, P(x, y) \, \frac{1}{\sqrt{\pi(y)}} $$ {#eq:mixt-sy
 is symmetric, since $\sqrt{\pi(x)/\pi(y)} \, P(x, y) = \sqrt{\pi(y)/\pi(x)} \, P(y, x)$. By the spectral theorem of A1 (@thm:spectral-real) $A$ has real eigenvalues and an orthonormal basis $\mathbf{q}_1, \ldots, \mathbf{q}_N$ of eigenvectors. The functions $f_j(x) = \mathbf{q}_j(x)/\sqrt{\pi(x)}$ then satisfy
 $$ P f_j = \lambda_j f_j , \qquad \langle f_i, f_j \rangle_\pi = \mathbf{1}_{\{i = j\}} . $$ {#eq:mixt-eigenbasis}
 
-::: lemma lem:mixt-eigenvalues-range (Where the eigenvalues lie)
+::: lemma lem:mixt-eigenvalues-range (Where the eigenvalues lie) {lean="none: the proof needs the spectral theorem for the inner product weighted by the stationary law, which is not in Lean yet"}
 Let $P$ be irreducible and reversible. Then all its eigenvalues are real and lie in $[-1, 1]$. The eigenvalue 1 is simple, with the constant functions as eigenfunctions. If $P$ is aperiodic, then $-1$ is not an eigenvalue. If $P$ is lazy, then no eigenvalue is negative.
 :::
 
@@ -48,7 +48,7 @@ Expand the function $y \mapsto \mathbf{1}_{\{y = z\}}/\pi(z)$ in the basis $f_1,
 $$ \frac{P^t(x, z)}{\pi(z)} = \sum_{j = 1}^N \lambda_j^t f_j(x) f_j(z) = 1 + \sum_{j = 2}^N \lambda_j^t f_j(x) f_j(z) . $$ {#eq:mixt-expansion}
 Here $f_1 = 1$. For $t = 0$ and $x = z$ we get $\sum_j f_j(x)^2 = \frac{1}{\pi(x)}$.
 
-::: theorem thm:mixt-spectral-bounds (Relaxation time and mixing time)
+::: theorem thm:mixt-spectral-bounds (Relaxation time and mixing time) {lean="none: the proof needs the expansion in eigenvectors for the weighted inner product, which is not in Lean yet"}
 Let $P$ be irreducible, aperiodic and reversible, let $\pi_{\min} = \min_x \pi(x)$, and let $0 < \varepsilon < \frac12$. Then
 $$ (t_{\mathrm{rel}} - 1) \log \frac{1}{2 \varepsilon} \le t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil t_{\mathrm{rel}} \log \frac{1}{\varepsilon \, \pi_{\min}} \Big\rceil . $$
 :::
@@ -69,7 +69,7 @@ The two bounds differ by the factor $\log(1/\pi_{\min})$, up to constants. For a
 
 The two walks of Section 4.3 have eigenvalues in closed form (@fig:mixt-spectrum).
 
-::: proposition prop:mixt-eigenvalues (Eigenvalues of the cycle and the hypercube)
+::: proposition prop:mixt-eigenvalues (Eigenvalues of the cycle and the hypercube) {lean="none: the spectrum of the cycle and of the hypercube needs the characters of the group, which are not in Lean yet"}
 
 1. The lazy walk on $\mathbb{Z}_n$, $n \ge 3$, has the eigenvalues $\frac12 (1 + \cos \frac{2 \pi k}{n})$ for $k = 0, \ldots, n - 1$. So $\gamma = \gamma_* = \frac12 (1 - \cos \frac{2 \pi}{n})$, and
 $$ \frac{n^2}{\pi^2} \le t_{\mathrm{rel}} \le \frac{n^2}{4} . $$
@@ -101,7 +101,7 @@ Take $\varepsilon = \frac14$ and the lazy walks on the cycle of 20 states and on
 For the cycle the lower bound is close to the truth, because few eigenvalues are near 1. For the hypercube $20$ eigenvalues are equal to $\lambda_2$, and the coupling wins. A bound that uses all eigenvalues in place of $\lambda_*$ gives 45 (@exr:mixt-l2).
 :::
 
-::: algorithm alg:mixt-gap (The spectral gap by the power method)
+::: algorithm alg:mixt-gap (The spectral gap by the power method) {lean="none: the proof that the power method is correct needs the expansion in eigenvectors, which is not in Lean yet"}
 The function applies the matrix $\frac12 (I + A)$ again and again to a random vector, with $A$ of @eq:mixt-symmetrized, and removes the part along the eigenvector $\sqrt \pi$ of the eigenvalue 1. The eigenvalues of $\frac12 (I + A)$ are not negative, so the vector turns to the eigenvector of $\lambda_2$ and not to that of $\lambda_N$. The estimate of $\lambda_2$ is a [[rayleigh-quotient|Rayleigh quotient]] of $A$ on the complement of $\sqrt \pi$, so it is never above $\lambda_2$.
 
 ```go file=examples/P4/mixing/mixing.go region=gap

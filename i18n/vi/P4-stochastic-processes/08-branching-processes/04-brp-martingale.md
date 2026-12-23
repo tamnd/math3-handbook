@@ -1,7 +1,7 @@
 ---
 title: Giới hạn martingale
 source: content/P4-stochastic-processes/08-branching-processes/04-brp-martingale.md
-source_hash: "92966a0e"
+source_hash: "24475d31"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Phân số cuối thuộc về phân phối mũ với trung bình $\frac1a$. Cá
 
 Nhưng với các phân phối khác, giới hạn có thể bằng $0$ trên biến cố sống sót. Khi đó $m^n$ là thước đo sai cho kích thước. Định lý của mục này nói chính xác khi nào điều đó xảy ra. Điều kiện của nó mạnh hơn một chút so với trung bình hữu hạn.
 
-::: theorem thm:brp-kesten-stigum (Định lý Kesten-Stigum)
+::: theorem thm:brp-kesten-stigum (Định lý Kesten-Stigum) {lean="none: định lý Kesten-Stigum không có trong Mathlib và cần phương pháp xương sống"}
 Cho $1 < m < \infty$, và cho $\log^+ x = \max(\log x, 0)$ với $\log^+ 0 = 0$.
 
 1. Nếu $\mathbb{E}[\xi \log^+ \xi] < \infty$ thì $\mathbb{E}[W] = 1$, và hầu chắc chắn $W > 0$ nếu dòng sống sót.
@@ -58,7 +58,7 @@ Vì $\hat p_0 = 0$ nên xương sống không bao giờ kết thúc. Gọi $\mat
 Một cây có xương sống, đến thế hệ 4. Xương sống $v_0, v_1, \ldots, v_4$ được tô màu. Các cá thể $v_0, \ldots, v_3$ có số con theo $\hat p$, và các cây con màu xám treo trên xương sống là các cây phân nhánh thông thường.
 :::
 
-::: lemma lem:brp-spine (Phép đổi phân phối)
+::: lemma lem:brp-spine (Phép đổi phân phối) {lean="none: chứng minh cần cây Galton-Watson và một phép đổi độ đo trên cây đó, mà Mathlib không có"}
 Với mỗi $n$, $\mathbb{Q}(A) = \mathbb{E}[W_n ; A]$ với $A \in \mathcal{F}_n$. Hơn nữa
 $$ \mathbb{E}[W] = \mathbb{Q}\big( \liminf_n W_n < \infty \big) . $$
 :::

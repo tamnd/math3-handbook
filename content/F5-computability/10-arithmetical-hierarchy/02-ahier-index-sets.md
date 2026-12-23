@@ -12,7 +12,7 @@ By @exr:rice-k-complete, $K$ is $\Sigma_1$-complete, so $\overline{K}$ is $\Pi_1
 $$ \begin{aligned} e \in \mathrm{Tot} &\iff \forall x \, \exists s \, T(e, x, s), \\ e \in \mathrm{Fin} &\iff \exists n \, \forall x \, \forall s \, (x < n \vee \neg T(e, x, s)), \\ e \in \mathrm{Cof} &\iff \exists n \, \forall x \, \exists s \, (x < n \vee T(e, x, s)). \end{aligned} $$
 So $\mathrm{Tot}$ is $\Pi_2$, $\mathrm{Fin}$ is $\Sigma_2$ after contraction, and $\mathrm{Cof}$ is $\Sigma_3$.
 
-::: theorem thm:ahier-tot (Totality is $\Pi_2$-complete)
+::: theorem thm:ahier-tot (Totality is $\Pi_2$-complete) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{Tot}$ is $\Pi_2$-complete. So $\overline{\mathrm{Tot}}$ is $\Sigma_2$-complete.
 :::
 
@@ -26,7 +26,7 @@ Let $A$ be $\Pi_2$, with $x \in A \iff \forall y \, \exists z \, R(x, y, z)$ and
 Row $x$ shows $\varphi_{f(x)}(y)$, the least $z$ with $x \cdot z = y$, for $y = 0, \dots, 7$. For $x = 1$ every search ends. For $x = 0$ and $x = 2$ the search at $y = 1$ never ends.
 :::
 
-::: proposition prop:ahier-fin (Finiteness is $\Sigma_2$-complete)
+::: proposition prop:ahier-fin (Finiteness is $\Sigma_2$-complete) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{Fin}$ is $\Sigma_2$-complete, and $\overline{\mathrm{Fin}}$ is $\Pi_2$-complete.
 :::
 
@@ -36,7 +36,7 @@ Let $A$ be $\Sigma_2$, with $x \in A \iff \exists y \, \forall z \, R(x, y, z)$ 
 If $x \in A$, take $y_0$ with $\forall z \, R(x, y_0, z)$. For $n \ge y_0$ the search for $y_0$ never ends, so $W_{g(x)} \subseteq \{ 0, \dots, y_0 - 1 \}$ is finite. If $x \notin A$, every $y$ has a $z$ with $\neg R(x, y, z)$, so $W_{g(x)} = \mathbb{N}$. Hence $x \in A \iff g(x) \in \mathrm{Fin}$.
 :::
 
-::: proposition prop:ahier-cof (Cofiniteness)
+::: proposition prop:ahier-cof (Cofiniteness) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{Cof}$ is $\Sigma_3$-complete.
 :::
 

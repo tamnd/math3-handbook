@@ -12,7 +12,7 @@ The sentences $\kappa(\bar{e})$ for $e \in K$ are theorems of $\mathsf{Q}$. A co
 
 The sentence $\kappa(\bar{e})$ is provable when true, but $\mathsf{Q}$ need not refute it when false. Rosser's device repairs this for two disjoint c.e. sets: compare the witness for one with the witnesses for the other, and let the smaller win.
 
-::: proposition prop:ginc-rosser (Rosser's comparison)
+::: proposition prop:ginc-rosser (Rosser's comparison) {lean="none: Mathlib has no proof system for first order logic"}
 Let $A, B \subseteq \mathbb{N}$ be disjoint c.e. sets. There is a formula $\alpha(x)$ such that $\mathsf{Q} \vdash \alpha(\bar{e})$ for each $e \in A$ and $\mathsf{Q} \vdash \neg \alpha(\bar{e})$ for each $e \in B$.
 :::
 
@@ -24,7 +24,7 @@ Let $e \in A$ with the witness $n$. Since $e \notin B$, each $\theta_B(\bar{e}, 
 
 ## Kleene's theorem
 
-::: theorem thm:ginc-undecidable (Kleene)
+::: theorem thm:ginc-undecidable (Kleene) {lean="none: Mathlib has no proof system for first order logic"}
 No decidable set of sentences of $\mathcal{L}_A$ contains every theorem of $\mathsf{Q}$ and no sentence that $\mathsf{Q}$ refutes. Hence:
 
 1. no program decides the theorems of a consistent theory $T \supseteq \mathsf{Q}$ in $\mathcal{L}_A$;
@@ -70,7 +70,7 @@ return -1, limit
 
 ## The truths of arithmetic
 
-::: proposition prop:ginc-th-n-not-ce (Truth is not c.e.)
+::: proposition prop:ginc-th-n-not-ce (Truth is not c.e.) {lean="none: the proof needs the representability theorem, which this library has not stated yet"}
 The theory $\operatorname{Th}(\mathfrak{N})$ is not c.e. Every consistent theory $T \supseteq \mathsf{Q}$ with c.e. axioms leaves some true sentence $\neg \kappa(\bar{e})$ unproved, the negation of a $\Sigma_1$ sentence.
 :::
 

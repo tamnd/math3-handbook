@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N12-spectral-theory/02-self-adjointness/solutions.md
-source_hash: "69b6b136"
+source_hash: "78cc2416"
 translator: agent
 reviewed_by: ""
 ---

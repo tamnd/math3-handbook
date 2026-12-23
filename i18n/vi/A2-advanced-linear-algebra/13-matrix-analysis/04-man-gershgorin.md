@@ -1,7 +1,7 @@
 ---
 title: Các trị riêng nằm ở đâu
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/04-man-gershgorin.md
-source_hash: "6e54245b"
+source_hash: "7b243e14"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Sau đó hàm `Groups` gộp các đĩa chồng lên nhau, trực tiếp hoặc 
 
 Các đĩa cho biết các trị riêng của $A$ ở đâu. Câu hỏi thứ hai là chúng di chuyển bao xa khi $A$ trở thành $A + E$. Nếu $A$ là ma trận chéo, các đĩa của $A + E$ cho câu trả lời ngay. Với một $A$ chéo hóa được, ta đổi cơ sở trước.
 
-::: proposition prop:man-bauer-fike (Bauer và Fike)
+::: proposition prop:man-bauer-fike (Bauer và Fike) {lean="none: phát biểu dùng số điều kiện trong các chuẩn p với p bằng 1, 2 và vô cùng, mà thư viện này không có"}
 Cho $A = V \Lambda V^{-1}$ với $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, và cho $p$ là $1$, $2$ hoặc $\infty$. Mọi trị riêng $\mu$ của $A + E$ thỏa
 $$ \min_i |\mu - \lambda_i| \le \kappa_p(V) \, \lVert E \rVert_p . $$
 :::

@@ -29,7 +29,7 @@ Each rule has exactly one state on each side, so every word that a chain reaches
 The derivation of $[H]$ from $[A]$ in the system of the busy beaver with two states. Each arrow is one rule, named on its left: the rules $A] \to A \sqcup]$ and $B] \to B \sqcup]$ add a blank, the rows of the machine make the steps, and the rules of $H$ erase the tape. The steps that the machine takes are $6$ of the $12$.
 :::
 
-::: theorem thm:rice-word-semigroups (Post, Markov)
+::: theorem thm:rice-word-semigroups (Post, Markov) {lean="none: the proof needs the coding of machine runs by rewriting rules, and it is long"}
 There is a Thue system $T$ such that $K \le_m \{ \pi(x, y) : x \sim y \text{ in } T \}$, with words coded by numbers. So the word problem for semigroups is not decidable, even for one fixed finitely presented semigroup.
 :::
 
@@ -43,7 +43,7 @@ The proof of Post shows why determinism matters. A chain may go back and forth, 
 
 For groups, the relations hold in both directions by definition, and each generator has an inverse. The machine must then be simulated inside a group, which is much harder.
 
-::: theorem thm:rice-word-groups (Novikov, Boone; stated)
+::: theorem thm:rice-word-groups (Novikov, Boone; stated) {lean="none: the book states this result without a proof"}
 There is a group with finitely many generators and finitely many relations whose word problem is not decidable.
 :::
 
@@ -68,7 +68,7 @@ Left, the four counter tiles, with the colours $0$ and $1$ on their edges. Right
 
 A tiling of the plane gives a tiling of every square. Conversely, let every square of side $2n + 1$ have a tiling. Then the plane has one: the tilings of the squares around the origin form an infinite tree with finitely many branches at each node, and König's lemma gives an infinite path. So a set of tiles that does not tile the plane fails on some square, and a search over squares finds it. The sets that do not tile the plane are listable.
 
-::: theorem thm:rice-tiling (Berger; stated)
+::: theorem thm:rice-tiling (Berger; stated) {lean="none: the book states this result without a proof"}
 No algorithm decides, for each finite set of Wang tiles, whether it tiles the plane.
 :::
 

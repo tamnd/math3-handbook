@@ -1,7 +1,7 @@
 ---
 title: Nửa đơn cộng lũy linh
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/07-minp-jordan-chevalley.md
-source_hash: "2f45fbee"
+source_hash: "b3b6b6e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một toán tử $S$ trên một không gian hữu hạn chiều trên $F$ là m
 
 Trên $\mathbb{C}$ các đa thức bất khả quy có bậc $1$, nên theo @thm:minp-diagonalizable một toán tử trên một không gian phức là nửa đơn đúng khi nó chéo hóa được. Trên $\mathbb{R}$, phép quay một góc vuông là nửa đơn, với $m = x^2 + 1$, nhưng nó không chéo hóa được. Một ma trận thực là nửa đơn đúng khi nó chéo hóa được trên $\mathbb{C}$ (@exr:minp-semisimple-real). Tên gọi này đến từ lý thuyết môđun trong Chương 7: một toán tử là nửa đơn đúng khi mỗi không gian con bất biến có một phần bù bất biến.
 
-::: theorem thm:minp-jordan-chevalley (Phân tích Jordan-Chevalley)
+::: theorem thm:minp-jordan-chevalley (Phân tích Jordan-Chevalley) {lean="none: Mathlib có phân tích Jordan-Chevalley với S nửa đơn trên một trường hoàn thiện, nhưng không có dạng với S chéo hóa được khi đa thức đặc trưng tách"}
 Cho $T$ là một toán tử trên một không gian hữu hạn chiều $V$ trên $F$ có đa thức đặc trưng tách thành các nhân tử bậc nhất trên $F$. Có duy nhất các toán tử $S$ và $N$ với
 
 1. $T = S + N$;

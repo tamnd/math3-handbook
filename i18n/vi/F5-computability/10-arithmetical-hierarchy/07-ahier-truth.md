@@ -1,7 +1,7 @@
 ---
 title: "Chân lý và phân cấp"
 source: content/F5-computability/10-arithmetical-hierarchy/07-ahier-truth.md
-source_hash: "df45700b"
+source_hash: "ad8b921e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $n \ge 1$. Một câu $\Sigma_n$ là một câu có $n$ khối lượng từ
 $$ \mathrm{Tr}_{\Sigma_n} = \{ \ulcorner \sigma \urcorner : \sigma \text{ is a } \Sigma_n \text{ sentence and } \mathfrak{N} \models \sigma \} $$
 với phép đánh số Gödel của @def:inc-godel-number.
 
-::: proposition prop:ahier-truth (Chân lý theo từng mức)
+::: proposition prop:ahier-truth (Chân lý theo từng mức) {lean="none: phát biểu dùng một cách đánh số các câu của số học, mà Mathlib không có"}
 1. Với mọi $n \ge 1$, $\mathrm{Tr}_{\Sigma_n}$ là $\Sigma_n$-đầy đủ.
 2. Một tập là tập số học khi và chỉ khi nó định nghĩa được trong $\mathfrak{N}$ (@def:dfn-definable).
 3. $\mathrm{Tr}$ không phải là tập số học.

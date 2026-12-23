@@ -64,13 +64,13 @@ Times of the school product `Plain` and of `Strassen` with the cutoff 64, from t
 
 ## The exponent of matrix multiplication
 
-::: definition def:tp-omega (Exponent of matrix multiplication)
+::: definition def:tp-omega (Exponent of matrix multiplication) {lean="none: the definition counts the arithmetic operations of an algorithm, and Mathlib has no model of algebraic algorithms and their cost"}
 The **exponent of matrix multiplication** over a field $F$ is the infimum $\omega$ of all $\tau$ such that two $n \times n$ matrices over $F$ can be multiplied with $O(n^{\tau})$ additions, subtractions and multiplications in $F$.
 :::
 
 The product has $n^2$ entries and each needs at least one operation, so $2 \le \omega \le 3$. Strassen's algorithm gives $\omega \le \log_2 7$. The same proof works for every bilinear algorithm.
 
-::: theorem thm:tp-rank-omega (Rank bounds the exponent)
+::: theorem thm:tp-rank-omega (Rank bounds the exponent) {lean="none: the statement uses the exponent of matrix multiplication, which needs a model of algorithms and their cost that Mathlib does not have"}
 If the tensor $\langle m, m, m \rangle$ has rank at most $r$, then $\omega \le \log_m r$.
 :::
 

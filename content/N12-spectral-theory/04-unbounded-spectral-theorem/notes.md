@@ -8,7 +8,6 @@ Von Neumann proved the spectral theorem for unbounded self-adjoint operators in 
 
 In 1936 F. Riesz and Lorch gave a proof that avoids the Cayley transform. They apply the bounded spectral theorem to $(I + A^2)^{-1}$ and to $A (I + A^2)^{-1}$, the route that @thm:spub-multiplication-form takes with $h(A)$. Later books often prefer it, since it extends directly to normal operators. The book of Riesz and Sz.-Nagy gives the theory of spectral families in its classical form [@riesznagy1955].
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Nelson's paper on analytic vectors gave the example of @exr:spub-nelson and the positive result quoted in @sec:spub-commuting [@nelson1959]. It also proves that a symmetric operator with a dense set of analytic vectors is essentially self-adjoint.
 
 ## Where it goes

@@ -1,7 +1,7 @@
 ---
 title: "Đệ quy nguyên thủy"
 source: content/F5-computability/03-primitive-recursion/02-prec-recursion.md
-source_hash: "98b7c7e5"
+source_hash: "a0b98fb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ func (t *Term) Eval(calls *int, x ...int) int {
 
 Trên $\operatorname{add}(x, y)$, phép duyệt thực hiện $3y + 2$ lời gọi: một cho gốc, một cho $\operatorname{proj}^1_1$, và ba cho mỗi lượt của vòng lặp, cho phép hợp, phép chiếu và hàm kế tiếp. Trên $\operatorname{mult}(x, y)$ nó thực hiện $2 + y(3x + 5)$ lời gọi, vì lượt $i$ tốn ba lời gọi rồi một phép cộng với đối số cuối $x$. Vậy $\operatorname{mult}(3, 4)$ tốn $58$ lời gọi và $\operatorname{mult}(2, 3)$ tốn $35$. Giai thừa $4! = 24$ tốn $178$ lời gọi. Các hạng thức của mục này tính bằng cách đếm từng đơn vị, như các chương trình thanh ghi, và chi phí tăng theo các giá trị.
 
-::: theorem thm:prec-computable (Các hàm đệ quy nguyên thủy tính được)
+::: theorem thm:prec-computable (Các hàm đệ quy nguyên thủy tính được) {lean="none: chứng minh cần các chương trình thanh ghi cho các hàm cơ sở và các quy tắc, mà thư viện này chưa phát biểu"}
 Mọi hàm đệ quy nguyên thủy đều toàn phần và tính được bởi một chương trình thanh ghi.
 :::
 

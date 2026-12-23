@@ -21,7 +21,7 @@ Let $\mu_1, \mu_2, \ldots$ be laws on $C[0, 1]$. They have a uniformly small mod
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
 :::
 
-::: theorem thm:dnsk-tightness (Tightness in $C[0, 1]$)
+::: theorem thm:dnsk-tightness (Tightness in $C[0, 1]$) {lean="none: the proof joins the Arzelà-Ascoli theorem with a long estimate on the modulus of continuity, which is not in Lean yet"}
 A sequence $(\mu_n)$ of laws on $C[0, 1]$ is [[tight-family|tight]] if and only if
 
 1. for each $\eta > 0$ there is an $a$ with $\mu_n\{x : \lvert x(0) \rvert > a\} \le \eta$ for all $n$, and
@@ -66,7 +66,7 @@ The median of $\omega_x(\delta)$ over $400$ simulated paths from numpy seed $5$,
 
 ## From points to paths
 
-::: proposition prop:dnsk-fdd-tight (Finite-dimensional laws and tightness)
+::: proposition prop:dnsk-fdd-tight (Finite-dimensional laws and tightness) {lean="none: the proof needs Prokhorov's theorem through isCompact_closure_of_isTightMeasureSet and the fact that the finite-dimensional laws fix a law on the continuous functions on the unit interval, which is not in Lean yet"}
 Let $(\mu_n)$ be a tight sequence of laws on $C[0, 1]$. Suppose that for all $t_1, \ldots, t_m \in [0, 1]$ the images of $\mu_n$ under $x \mapsto (x(t_1), \ldots, x(t_m))$ converge weakly to a law on $\mathbb{R}^m$. Then there is a law $\mu$ on $C[0, 1]$ with these limits as finite-dimensional laws, and $\mu_n \Rightarrow \mu$.
 :::
 

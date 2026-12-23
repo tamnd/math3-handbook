@@ -65,7 +65,7 @@ Two turns of the helix $(\cos t, \sin t, 0.25\,t)$ with its Frenet frame at thre
 
 The torsion measures how a curve leaves a plane. The next proposition makes this exact in one direction, and @exr:cur-planar-torsion asks for the other.
 
-::: proposition prop:cur-torsion-zero-planar (Zero torsion gives a plane curve)
+::: proposition prop:cur-torsion-zero-planar (Zero torsion gives a plane curve) {lean="none: the proof needs the second and third Frenet equations, which this library has not stated yet"}
 Let $\boldsymbol{\beta}$ be a unit speed curve in $\mathbb{R}^3$ of class $C^3$ on an interval, with $\kappa > 0$ and $\tau = 0$ at each point. Then $\boldsymbol{\beta}$ lies in a plane.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp một bước ẩn
 source: content/C1-numerical-analysis/10-one-step-methods/06-osm-implicit.md
-source_hash: "7660a83c"
+source_hash: "476da60c"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ có đúng một nghiệm $z \in \mathbb{R}^{n}$, và phép lặp điểm bất 
 
 Với $\theta = 1$ và $g = 0$, đây là bước Euler ẩn, và với $\theta = \frac{1}{2}$ và $g = \frac{1}{2} h f(t_n, y_n)$, đây là bước hình thang.
 
-::: theorem thm:osm-trapezoid-order (Bậc của các phương pháp ẩn)
+::: theorem thm:osm-trapezoid-order (Bậc của các phương pháp ẩn) {lean="none: chứng minh cần định lý Taylor với phần dư cho nghiệm và phương trình ẩn của mỗi bước, và nó dài"}
 Cho $f$ thỏa @eq:osm-lipschitz, và cho $hL \le \frac{1}{2}$. Nếu nghiệm có đạo hàm cấp hai bị chặn, phương pháp Euler ẩn có bậc 1. Nếu nghiệm có đạo hàm cấp ba bị chặn, phương pháp hình thang có bậc 2.
 :::
 

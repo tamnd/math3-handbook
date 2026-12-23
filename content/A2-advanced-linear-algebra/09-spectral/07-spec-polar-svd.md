@@ -13,7 +13,7 @@ A **polar decomposition** of an operator $T$ on a finite-dimensional inner produ
 ::: lean def:spec-polar
 :::
 
-::: theorem thm:spec-polar (Polar decomposition)
+::: theorem thm:spec-polar (Polar decomposition) {lean="none: Mathlib has no polar decomposition of an operator"}
 Every operator $T$ on a finite-dimensional complex inner product space $V$ has a polar decomposition $T = U\sqrt{T^*T}$. In every polar decomposition $T = UP$ the factor $P$ is $\sqrt{T^*T}$. If $T$ is invertible, then $U$ is unique as well.
 :::
 
@@ -43,7 +43,7 @@ The polar decomposition $T = UP$ of the shear $T = \begin{pmatrix} 1 & 2 \\ 0 & 
 
 The polar decomposition and the spectral theorem for $P$ together give the singular value decomposition, in a form without coordinates.
 
-::: corollary cor:spec-svd (Singular value decomposition of an operator)
+::: corollary cor:spec-svd (Singular value decomposition of an operator) {lean="none: Mathlib has no singular value decomposition of an operator"}
 Let $T$ be an operator on a complex inner product space $V$ of dimension $n$. There are orthonormal bases $e_1, \dots, e_n$ and $f_1, \dots, f_n$ of $V$ and numbers $\sigma_1 \ge \dots \ge \sigma_n \ge 0$ with
 $$ Tv = \sigma_1\langle e_1, v \rangle f_1 + \dots + \sigma_n\langle e_n, v \rangle f_n \quad \text{for every } v \text{ in } V . $$
 The numbers $\sigma_k$ are the eigenvalues of $\sqrt{T^*T}$, the [[singular-value|singular values]] of $T$.

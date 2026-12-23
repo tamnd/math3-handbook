@@ -10,7 +10,7 @@ A family of nonnegative numbers $u_t(x, y)$ is a solution of the **Kolmogorov ba
 $$ \frac{d}{dt} u_t(x, y) = \sum_{z \in S} q(x, z) \, u_t(z, y) \quad (t \ge 0) , $$ {#eq:ctq-backward}
 where the sums converge. The equation looks at the start of the path (@fig:ctq-backward), and the column $y$ is fixed.
 
-::: theorem thm:ctq-backward (Backward equation)
+::: theorem thm:ctq-backward (Backward equation) {lean="none: the backward equations need the decomposition at the first jump in continuous time, which is not in Lean yet"}
 The transition matrices $P_t$ of the minimal chain solve the backward equation @eq:ctq-backward. They are its minimal nonnegative solution: each nonnegative solution $u$ has $u_t(x, y) \ge P_t(x, y)$ for all $t$, $x$ and $y$.
 :::
 
@@ -43,7 +43,7 @@ Let $y_0, y_1, \ldots, y_n$ be states with $y_{k-1} \ne y_k$. The probability th
 $$ a_t(y_0, \ldots, y_n) = \prod_{k=1}^{n} q(y_{k-1}, y_k) \int \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) \, dt_1 \cdots dt_n , $$ {#eq:ctq-path-weight}
 where the integral is over $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = t$. Indeed the holding time in $y_{k-1}$ and the jump to $y_k$ give the factor $q(y_{k-1}) e^{-q(y_{k-1}) s} \cdot \Pi(y_{k-1}, y_k)$, and the holding time in $y_n$ exceeds $t - t_n$.
 
-::: proposition prop:ctq-forward (Forward equation)
+::: proposition prop:ctq-forward (Forward equation) {lean="none: the proof rests on the backward equations, which are not in Lean yet"}
 The transition matrices $P_t$ of the minimal chain are also the minimal nonnegative solution of the forward equation @eq:ctq-forward.
 :::
 
@@ -60,7 +60,7 @@ Step 3. Let $u$ be a nonnegative solution. As in the proof of @thm:ctq-backward,
 
 See also [@norris1997, Theorem 2.8.6].
 
-::: proposition prop:ctq-uniqueness (Uniqueness without explosion)
+::: proposition prop:ctq-uniqueness (Uniqueness without explosion) {lean="none: the proof rests on the backward equations, which are not in Lean yet"}
 Let $Q$ be non-explosive. Then $(P_t)$ is the only solution of the backward equation, and the only solution of the forward equation, among the families of nonnegative matrices with all row sums at most $1$.
 :::
 

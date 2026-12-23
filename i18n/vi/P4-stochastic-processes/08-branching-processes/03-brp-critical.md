@@ -1,7 +1,7 @@
 ---
 title: Một dòng tới hạn tuyệt chủng nhanh đến mức nào
 source: content/P4-stochastic-processes/08-branching-processes/03-brp-critical.md
-source_hash: "15d5bf45"
+source_hash: "e3b021b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vì $\mathbb{E}[Z_n] = 1$ nên kích thước trung bình của một dòng còn
 
 Ví dụ trở nên đơn giản khi ta nhìn vào $1/(1 - f_n(0)) = n + 1$. Đại lượng này tăng thêm 1 sau mỗi bước. Với một phân phối tới hạn tổng quát, $1/(1 - f_n(s))$ tăng thêm khoảng $\sigma^2/2$ sau mỗi bước.
 
-::: lemma lem:brp-iterates (Các phép lặp của một phân phối tới hạn)
+::: lemma lem:brp-iterates (Các phép lặp của một phân phối tới hạn) {lean="none: chứng minh cần một ước lượng Taylor của các phép lặp của hàm sinh gần 1, một ước lượng dài mà Lean chưa có"}
 Cho $m = 1$ và $0 < \sigma^2 < \infty$. Khi đó, đều theo $s \in [0, 1)$,
 $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2}{2} \qquad (n \to \infty) . $$
 :::
@@ -35,7 +35,7 @@ Cho $\varepsilon > 0$. Vì $f_j(s) \ge f_j(0) \to q = 1$ nên có một $J$ vớ
 
 Với $s = 0$, bổ đề là một định lý của Kolmogorov.
 
-::: theorem thm:brp-kolmogorov-critical (Sự sống sót của một dòng tới hạn)
+::: theorem thm:brp-kolmogorov-critical (Sự sống sót của một dòng tới hạn) {lean="none: chứng minh dựa vào ước lượng cho các phép lặp của một phân phối tới hạn, mà Lean chưa có"}
 Cho $m = 1$ và $0 < \sigma^2 < \infty$. Khi đó
 $$ n \, \mathbb{P}(Z_n > 0) \to \frac{2}{\sigma^2} , \qquad \text{và do đó} \qquad \frac1n \, \mathbb{E}[Z_n \mid Z_n > 0] \to \frac{\sigma^2}{2} . $$
 :::
@@ -54,7 +54,7 @@ Trong ô (b), $407$ trong số 20 000 dòng mô phỏng còn sống tại $n = 1
 
 Bổ đề đúng với mọi $s$, không chỉ với $s = 0$, nên nó cho nhiều hơn trung bình. Nó cho phân phối giới hạn của kích thước.
 
-::: proposition prop:brp-yaglom (Định luật Yaglom)
+::: proposition prop:brp-yaglom (Định luật Yaglom) {lean="none: chứng minh dựa vào ước lượng cho các phép lặp của một phân phối tới hạn, mà Lean chưa có"}
 Cho $m = 1$ và $0 < \sigma^2 < \infty$. Khi đó với mỗi $x \ge 0$
 $$ \mathbb{P}\Big( \frac{Z_n}{n} > x \;\Big|\; Z_n > 0 \Big) \to e^{-2x/\sigma^2} : $$
 khi biết dòng sống sót đến thời điểm $n$, kích thước co giãn $Z_n/n$ có giới hạn là phân phối mũ với trung bình $\frac{\sigma^2}{2}$.

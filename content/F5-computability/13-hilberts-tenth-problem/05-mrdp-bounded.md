@@ -4,7 +4,7 @@ title: Bounded universal quantifiers
 
 Conjunction, disjunction and $\exists$ keep a relation Diophantine (@prop:mrdp-closure). A bounded universal quantifier $\forall k \le y$ is a conjunction of $y + 1$ conditions, but $y$ is a variable, so the conjunction has no fixed length. The bounded quantifier theorem packs all the witnesses into one number by the Chinese remainder theorem. Davis, Putnam and Robinson proved it for exponential Diophantine relations [@davisputnamrobinson1961], and Davis gave the purely Diophantine form below [@davis1973].
 
-::: theorem thm:mrdp-bounded (Bounded quantifier theorem)
+::: theorem thm:mrdp-bounded (Bounded quantifier theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $P(y, u, k, x_1, \dots, x_m, a_1, \dots, a_n)$ be a polynomial with integer coefficients. Then the relation
 $$ R(y, u, a) \iff \forall k \, (1 \le k \le y \to \exists x_1 \le u \cdots \exists x_m \le u \; P(y, u, k, x, a) = 0) $$
 on $\mathbb{N}^{2 + n}$ is Diophantine.
@@ -35,7 +35,7 @@ Packing the witnesses $1, 4, 9$ of $x = k^2$ for $k = 1, 2, 3$, with $t = 6$. Th
 
 The bound $u$ on the witnesses can be dropped, and $k$ may start at $0$.
 
-::: corollary cor:mrdp-bounded (Bounded universal quantifiers)
+::: corollary cor:mrdp-bounded (Bounded universal quantifiers) {lean="none: the proof needs the bounded quantifier theorem, which this library has not stated yet"}
 If $R(k, y, a) \subseteq \mathbb{N}^{2 + n}$ is Diophantine, then so is $\{ (y, a) : \forall k \le y \; R(k, y, a) \}$.
 :::
 

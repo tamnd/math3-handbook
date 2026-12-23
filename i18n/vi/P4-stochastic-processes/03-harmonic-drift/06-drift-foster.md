@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Foster
 source: content/P4-stochastic-processes/03-harmonic-drift/06-drift-foster.md
-source_hash: "231ab879"
+source_hash: "4c0a116f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Vậy $a$ hồi quy dương, và theo @thm:cmc-positive-recurrence mọi trạng
 
 ## Hàng đợi
 
-::: corollary cor:drift-queue (Hàng đợi ổn định khi và chỉ khi cường độ tải nhỏ hơn một)
+::: corollary cor:drift-queue (Hàng đợi ổn định khi và chỉ khi cường độ tải nhỏ hơn một) {lean="none: chứng minh cần phần hồi quy dương của tiêu chuẩn Foster, mà Lean chưa có"}
 Hàng đợi @eq:drift-queue hồi quy dương khi $\rho < 1$, hồi quy không khi $\rho = 1$ và tạm thời khi $\rho > 1$. Với $\rho < 1$,
 $$ \mathbb{E}_x[\tau_0] = \frac{x}{1 - \rho} \ (x \ge 0) , \qquad m_0 = \frac{1}{1 - \rho} , \qquad \pi(0) = 1 - \rho . $$ {#eq:drift-queue-empty}
 :::
@@ -67,7 +67,7 @@ Cho một xích trên $\mathbb{N}$ đi từ $x \ge 1$ đến $x - 1$, và từ $
 
 ## Chiều đảo
 
-::: proposition prop:drift-foster-converse (Hàm độ trôi luôn tồn tại)
+::: proposition prop:drift-foster-converse (Hàm độ trôi luôn tồn tại) {lean="none: chứng minh dựa vào lý thuyết hồi quy cho xích, mà Lean chưa có"}
 Cho $P$ tối giản và hồi quy dương, và cho $F \subseteq S$ hữu hạn và khác rỗng. Khi đó $V(x) = \mathbb{E}_x[\tau_F]$ hữu hạn, và nó thỏa mãn @eq:drift-foster với $\varepsilon = 1$, với dấu bằng ngoài $F$.
 :::
 
