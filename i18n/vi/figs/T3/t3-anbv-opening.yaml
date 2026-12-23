@@ -1,3 +1,5 @@
 # The labels of figs/T3/t3-anbv-opening.py in Vietnamese.
 '$\text{dots: the largest error}$': '$\text{chấm: sai số lớn nhất}$'
 '$\text{dashes: } \sqrt{x}/\varphi(q)$': '$\text{vạch: } \sqrt{x}/\varphi(q)$'
+alt:
+  t3-anbv-opening: "Các chấm với q từ 1 đến 300. Ở bên trái, các chấm nằm giữa 33 và 138. Các chấm thấp dần và nằm giữa 21 và 38 ở bên phải, với độ phân tán rộng. Các vạch nhỏ đi xuống nhanh hơn nhiều, từ phía trên hình xuống đến giữa 3 và 16. Với q lớn hơn 90, mọi vạch nhỏ đều nằm dưới các chấm."

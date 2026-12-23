@@ -1,0 +1,12 @@
+key: koltchinskiilounici2017
+type: article
+authors: [Vladimir Koltchinskii, Karim Lounici]
+title: "Concentration inequalities and moment bounds for sample covariance operators"
+journal: "Bernoulli"
+volume: 23
+number: 1
+year: 2017
+pages: 110-133
+doi: 10.3150/15-BEJ730
+open: false
+note: "Bounds the error of a sample covariance by the effective rank, from both sides for Gaussian vectors."

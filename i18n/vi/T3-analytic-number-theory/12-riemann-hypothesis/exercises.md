@@ -93,4 +93,4 @@ Mathlib phát biểu giả thuyết Riemann với tên `RiemannHypothesis`. Hãy
 
 - Bằng chứng nào cho giả thuyết thuyết phục bạn nhất: các không điểm đã được tính, định lý Hardy hay các cận cho $N(\sigma, T)$?
 - Nhiều bài báo bắt đầu bằng “ta thừa nhận giả thuyết Riemann”. Một định lý như vậy có giá trị gì nếu giả thuyết sai?
-- Dự án: tính các khoảng cách @eq:anrh-spacing ở gần một độ cao lớn hơn, và so sánh biểu đồ tần suất của chúng với @fig:anrh-spacing.
+- Dự án: tính các khoảng cách @eq:anrh-spacing ở gần một độ cao lớn hơn, và so sánh biểu đồ tần số của chúng với @fig:anrh-spacing.

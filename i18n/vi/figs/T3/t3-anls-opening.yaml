@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anls-opening.py in Vietnamese.
+alt:
+  t3-anls-opening: "Một đường cong trên các số từ 0 đến 1, đối xứng qua một phần hai, với 32 chấm nằm trên đường cong. Đường cong có các đỉnh nhọn cao và mảnh: 94 tại 0 và tại 1, 86 tại một phần hai, 40 tại một phần ba và hai phần ba, 36 tại một phần sáu và năm phần sáu. Có các đỉnh thấp hơn, gần 20, tại các phân số có mẫu số 5 và 10. Ở giữa các đỉnh nhọn, phần lớn đường cong nằm dưới 15."

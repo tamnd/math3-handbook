@@ -1,0 +1,12 @@
+key: polya1961
+type: article
+authors: [George Pólya]
+title: On the eigenvalues of vibrating membranes
+journal: Proceedings of the London Mathematical Society (3)
+volume: 11
+number: 1
+year: 1961
+pages: 419-433
+doi: 10.1112/plms/s3-11.1.419
+open: false
+note: Proves that the Dirichlet eigenvalues of a plane domain that tiles the plane lie above the leading term of Weyl's law, and repeats his conjecture (1954) for every domain.

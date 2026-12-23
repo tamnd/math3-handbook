@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzf-bernoulli.py in Vietnamese.
+alt:
+  t3-anzf-bernoulli: "Bốn đồ thị có chu kỳ 1 trên đoạn từ -1 đến 2. Đồ thị thứ nhất là một đường răng cưa từ -1/2 đến 1/2, có bước nhảy tại các số nguyên. Đồ thị thứ hai gồm các cung parabol, có các điểm gãy ở độ cao 1/6 tại các số nguyên. Đồ thị thứ ba trông giống một sóng sin có độ cao 0.048. Đồ thị thứ tư trông giống một sóng cosin lật ngược, nằm giữa -1/30 và 7/240."

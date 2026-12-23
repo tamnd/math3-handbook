@@ -13881,6 +13881,76 @@
   home: N20/05-densities-marstrand/08-mdns-furstenberg
   prerequisites: [hausdorff-dimension]
   mathlib: none
+- id: schatten-class
+  term:
+    en: Schatten class
+    vi: lớp Schatten
+  forms:
+    en: [Schatten classes, trace ideal, trace ideals]
+    vi: [các lớp Schatten, iđêan vết, các iđêan vết]
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, compact-operator, schatten-norm, trace-class-operator, hilbert-schmidt-operator]
+  mathlib: none
+- id: ky-fan-inequality
+  term:
+    en: Ky Fan inequality
+    vi: bất đẳng thức Ky Fan
+  forms:
+    en: [Ky Fan's inequality]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, ky-fan-norm, compact-operator]
+  mathlib: none
+- id: kato-seiler-simon-inequality
+  term:
+    en: Kato-Seiler-Simon inequality
+    vi: bất đẳng thức Kato-Seiler-Simon
+  forms:
+    en: []
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/04-trid-kss
+  prerequisites: [schatten-class, fourier-multiplier, hilbert-schmidt-operator, holder-inequality]
+  mathlib: none
+- id: birman-schwinger-principle
+  term:
+    en: Birman-Schwinger principle
+    vi: nguyên lý Birman-Schwinger
+  forms:
+    en: [Birman-Schwinger operator]
+    vi: [toán tử Birman-Schwinger]
+  home: N12/11-trace-ideals-weyl-law/05-trid-birman-schwinger
+  prerequisites: [schrodinger-operator, bound-state, hilbert-schmidt-operator, min-max-principle-semibounded]
+  mathlib: none
+- id: heat-trace
+  term:
+    en: heat trace
+    vi: vết nhiệt
+  forms:
+    en: [heat traces]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/06-trid-heat-trace
+  prerequisites: [heat-kernel, trace-class-operator, dirichlet-eigenvalue, trace]
+  mathlib: none
+- id: karamata-tauberian-theorem
+  term:
+    en: Karamata's Tauberian theorem
+    vi: định lý Tauber của Karamata
+  forms:
+    en: [Karamata's theorem]
+    vi: [định lý Karamata]
+  home: N12/11-trace-ideals-weyl-law/07-trid-weyl
+  prerequisites: [laplace-transform, eigenvalue-counting-function]
+  mathlib: none
+- id: berezin-li-yau-inequality
+  term:
+    en: Berezin-Li-Yau inequality
+    vi: bất đẳng thức Berezin-Li-Yau
+  forms:
+    en: [inequality of Berezin, Li and Yau]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/08-trid-li-yau
+  prerequisites: [dirichlet-eigenvalue, weyl-law, fourier-transform]
+  mathlib: none
 - id: bv-function-domain
   term:
     en: BV function on a domain

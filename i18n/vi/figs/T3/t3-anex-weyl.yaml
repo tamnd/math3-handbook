@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anex-weyl.py in Vietnamese.
+alt:
+  t3-anex-weyl: "Một đồ thị trên đoạn từ 0 đến 1 với nhiều đỉnh nhọn hẹp, nhìn từ hai đầu đều như nhau. Độ cao là 60 tại 0 và 1, 42 tại 1/4 và 3/4, 35 tại 1/3 và 2/3, và thấp hơn tại các phân số có mẫu số 5, 7 và 8. Tại 1/2, giá trị là 0. Ở giữa các đỉnh nhọn, đồ thị nằm gần một đường thẳng nét đứt ở độ cao 7.75."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.67pt" height="183.93pt" viewBox="0 0 376.67 183.93">
-<!-- figure t3-anpt-selberg from figs/T3/t3-anpt-selberg.py, function selberg; no label -->
-<metadata id="m3-figure">{"name": "t3-anpt-selberg", "source": "figs/T3/t3-anpt-selberg.py", "function": "selberg", "labels": [], "sha256": "fe3dc9e4799fb9c93b2acd114b136b15f5beeadb195c8581ee5f063f129c3fbe", "alt": "Left: a bar for each integer up to 60. Solid bars at the primes grow from 0.5 to 17, and thin dashed bars at the products of two primes stay below 15. Right: against x on a logarithmic axis up to one million, the sum of all weights up to x divided by x is a curve that runs parallel to the dashed line 2 log x, at a distance near 4.7. Two lower curves are the parts of the primes and of the products."}</metadata>
+<!-- figure t3-anpt-selberg from figs/T3/t3-anpt-selberg.py, function selberg; fig:anpt-selberg -->
+<metadata id="m3-figure">{"name": "t3-anpt-selberg", "source": "figs/T3/t3-anpt-selberg.py", "function": "selberg", "labels": ["fig:anpt-selberg"], "sha256": "54002561684a0536d9e61da79a6f80c3a2afeaaf2070b09fb018b4c0e1cf3294", "alt": "Bên trái: các vạch tại các số nguyên tố và các tích của hai số nguyên tố, đến 60. Các vạch nét liền tại các số nguyên tố cao dần từ 0.5 đến 17, và các vạch mảnh nét đứt tại các tích của hai số nguyên tố luôn thấp hơn 8. Bên phải: theo x trên một trục lôgarit đến một triệu, tổng của tất cả các trọng số đến x, chia cho x, là một đường cong chạy song song với đường nét đứt 2 log x, ở khoảng cách gần 4.7. Hai đường cong thấp hơn là phần của các số nguyên tố và phần của các tích."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

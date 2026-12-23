@@ -22,7 +22,7 @@ for a, b in zip(CUT[:-1], CUT[1:]):                 # large n: the least and the
     for i in sorted((int(part.argmin()), int(part.argmax()))):
         P.append((np.log10(a + i), part[i]))
 ALT = ("A ragged curve over a logarithmic axis from 1 to one million. It starts at 1, falls to about minus 0.9 near x = 5, and then "
-       "waves up and down between about minus one half and one half. Dashed lines at 1 and minus 1 bound it.")
+       "waves up and down. From about x = 100 on it stays between about minus one half and one half. Dashed lines at 1 and minus 1 bound it.")
 
 
 @figure("t3-anrh-mertens", size=(FULL, 2.5), aspect="auto", alt=ALT)

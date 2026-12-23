@@ -1,3 +1,5 @@
 # The labels of figs/T3/t3-anpt-selberg.py in Vietnamese.
 '(a)~weights': '(a)~các trọng số'
 '(b)~sums, divided by x': '(b)~các tổng, chia cho x'
+alt:
+  t3-anpt-selberg: "Bên trái: các vạch tại các số nguyên tố và các tích của hai số nguyên tố, đến 60. Các vạch nét liền tại các số nguyên tố cao dần từ 0.5 đến 17, và các vạch mảnh nét đứt tại các tích của hai số nguyên tố luôn thấp hơn 8. Bên phải: theo x trên một trục lôgarit đến một triệu, tổng của tất cả các trọng số đến x, chia cho x, là một đường cong chạy song song với đường nét đứt 2 log x, ở khoảng cách gần 4.7. Hai đường cong thấp hơn là phần của các số nguyên tố và phần của các tích."

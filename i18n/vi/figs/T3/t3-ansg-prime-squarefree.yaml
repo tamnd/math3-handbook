@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ansg-prime-squarefree.py in Vietnamese.
+alt:
+  t3-ansg-prime-squarefree: "Các chấm cho n đến 1200. Từ n = 300 trở đi, các chấm nằm trong hai dải tách biệt đi lên. Dải trên, gồm các n chẵn, kết thúc giữa 135 và 185. Dải dưới, gồm các n lẻ, kết thúc ở dưới 100. Mỗi dải gồm một vài dải hẹp hơn. Các dấu chéo của số hạng chính nằm trong hoặc gần các dải hẹp này."

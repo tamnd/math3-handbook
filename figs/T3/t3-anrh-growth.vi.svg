@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.18pt" height="200.32pt" viewBox="0 0 317.18 200.32">
 <!-- figure t3-anrh-growth from figs/T3/t3-anrh-growth.py, function growth; fig:anrh-growth -->
-<metadata id="m3-figure">{"name": "t3-anrh-growth", "source": "figs/T3/t3-anrh-growth.py", "function": "growth", "labels": ["fig:anrh-growth"], "sha256": "f6b9ac0942b0ded36a589bdf6d0ed9dae0f66b9ae1c6797430bbf2b312a740e9", "alt": "Three broken lines over sigma from minus one half to 1.5. All follow the line one half minus sigma to the left of 0 and are 0 to the right of 1. Between them the densely dashed segment goes straight from one half to 0, the long dashed one has a corner at the height one sixth over sigma = one half, and the solid one goes down to 0 at sigma = one half and stays there. A dot lies a little below the corner."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-growth", "source": "figs/T3/t3-anrh-growth.py", "function": "growth", "labels": ["fig:anrh-growth"], "sha256": "f6b9ac0942b0ded36a589bdf6d0ed9dae0f66b9ae1c6797430bbf2b312a740e9", "alt": "Ba đường gấp khúc theo sigma từ âm một phần hai đến 1.5. Cả ba đi theo đường thẳng một phần hai trừ sigma ở bên trái 0, và bằng 0 ở bên phải 1. Ở giữa 0 và 1, đoạn nét đứt ngắn đi thẳng từ một phần hai xuống 0. Đường nét đứt dài có một góc ở độ cao một phần sáu tại sigma = một phần hai. Đường nét liền xuống đến 0 tại sigma = một phần hai rồi ở lại đó. Một chấm nằm thấp hơn góc của đường nét đứt dài một chút."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
