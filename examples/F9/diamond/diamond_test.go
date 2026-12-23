@@ -25,8 +25,9 @@ func TestStages(t *testing.T) {
 			place[x] = i
 		}
 		for n := 0; n <= 5; n++ {
-			for _, x := range hfset.StageCodes(n) {
-				if place[x] >= len(hfset.StageCodes(n)) {
+			stage := hfset.StageCodes(n)
+			for _, x := range stage {
+				if place[x] >= len(stage) {
 					t.Errorf("%s: %d is in V_%d and comes too late", name, x, n)
 				}
 			}
