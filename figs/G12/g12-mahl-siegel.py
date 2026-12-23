@@ -47,7 +47,7 @@ def picture(l, r):
             c.path([(s, H), (s, TOP)], color="ink", width=1.2, layer=3)
     l.polygon(CAP, fill=tint("accent", 0.9), color="accent", width=0.0, layer=1)
     l.path([(-0.5, H), (0.5, H)], color="ink", width=1.2, layer=3)
-    l.label((0.5, H), r"y = \frac{\sqrt3}{2}", pos="below right", gap=4, box=(1.2, 0.6))
+    l.label((0, H), r"y = \frac{\sqrt3}{2}", pos="below", gap=4, box=(1.2, 0.6))
     l.label((0, 1.45), r"\mathcal{F}", pos="center")
     r.path(ARC, color="ink", width=1.2, layer=3)
     im = [flip(p) for p in CAP]
