@@ -18,7 +18,7 @@ What do these numbers say about $\sigma_a$ on the other elements? Each $y \in \m
 
 Compare this with a tame extension. For $L = \mathbb{Q}_3(\sqrt3)$ and $\Pi = \sqrt3$ the automorphism maps $\Pi$ to $-\Pi$. The difference $-2\Pi$ has the valuation $1$, so $\sigma$ is not the identity on $\mathcal{O}_L/\Pi^2$. An unramified extension is still further from this: the Frobenius automorphism moves elements of the residue field.
 
-So the group $G = \operatorname{Gal}(L/K)$ has a chain of subgroups. The first one contains the automorphisms that are trivial on the residue field, the next one those that are trivial modulo $\Pi^2$, and so on. The later a subgroup becomes trivial, the deeper is the ramification. This chapter studies this chain. Four questions lead us.
+So the group $G = \operatorname{Gal}(L/K)$ has a chain of subgroups. The first one contains the automorphisms that are trivial on the residue field, the next one those that are trivial modulo $\Pi^2$, and so on. The later the chain becomes trivial, the deeper is the ramification. This chapter studies this chain. Four questions lead us.
 
 1. What are the quotients of the chain? The answer shows that $G$ is solvable (@sec:lrmg-quotients).
 2. How does the chain behave for a field $M$ with $K \subseteq M \subseteq L$? It is easy for the subgroup $\operatorname{Gal}(L/M)$. For the quotient group the numbers must be changed (@sec:lrmg-herbrand).

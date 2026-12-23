@@ -90,7 +90,7 @@ The numbers $-1$, $2$ and $3$ are not norms: the equation $x^2 - 3y^2 = -1$ has 
 Here $t = 2$. So $1 + 8\mathbb{Z}_2$ consists of norms, and $1 + 4\mathbb{Z}_2$ does not. Hence $5$ is not a norm. The norms $-1$ of $1 + \sqrt2$ and $2$ of $2 + \sqrt2$ show that the classes are $1, 2, 7, 14$. Since $3 \equiv -5 \pmod 8$, the number $3$ is $-5$ times a square, so it is no norm either.
 :::
 
-Two different quadratic extensions of $\mathbb{Q}_2$ have different norm groups. This is no accident. For a local field $K$ the map $L \mapsto N_{L/K}(L^\times)$ is a bijection between the finite abelian extensions of $K$ and the open subgroups of finite index in $K^\times$, and the index is $[L : K]$. This is the main theorem of local class field theory, and T6 proves it. For a group that is not abelian the index of the norm group is smaller than the degree. Chapter 12 uses the quadratic case for quadratic forms.
+Two different quadratic extensions of $\mathbb{Q}_2$ have different norm groups. This is no accident. For a local field $K$ the map $L \mapsto N_{L/K}(L^\times)$ is a bijection between the finite abelian extensions of $K$ and the open subgroups of finite index in $K^\times$, and the index is $[L : K]$. This is the main theorem of local class field theory, and T6 proves it. For a group that is not abelian the index of the norm group is smaller than the degree. Chapter 11 uses the quadratic case for the Hilbert symbol.
 
 ::: check chk:lrmg-norm-index
 1. Find the norm group of $\mathbb{Q}_3(\sqrt3)$ in $\mathbb{Q}_3^\times$.

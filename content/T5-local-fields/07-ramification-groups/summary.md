@@ -7,7 +7,7 @@ title: Summary
 - $G_0/G_1$ is a subgroup of $\ell^\times$, and $G_i/G_{i + 1}$ is a subgroup of $\ell$ for $i \geq 1$ (@thm:lrmg-quotients). So $G_1$ is the only Sylow $p$-subgroup of $G_0$, and each finite Galois group over a local field is solvable (@cor:lrmg-solvable).
 - The image of $G_u$ in a quotient $G/H$ has the number $\varphi_{L/M}(u)$ (@thm:lrmg-herbrand). The Herbrand functions compose in towers (@prop:lrmg-tower).
 - In the upper numbering the groups pass to quotients without a change of the number (@thm:lrmg-upper), also for infinite extensions (@cor:lrmg-infinite). For abelian groups the upper breaks are whole numbers. This is the theorem of Hasse and Arf, stated without proof (@thm:lrmg-hasse-arf).
-- For $\mathbb{Q}_p(\zeta_{p^n})$ the group $G^v$ consists of the $a \equiv 1 \pmod{p^m}$, where $m$ is the least whole number $\geq v$ (@prop:lrmg-cyclotomic).
+- For $\mathbb{Q}_p(\zeta_{p^n})$ the group $G^v$ for $v \geq 0$ consists of the $a \equiv 1 \pmod{p^m}$, where $m$ is the least whole number $\geq v$ (@prop:lrmg-cyclotomic).
 - For a cyclic extension of prime degree $r$ of local fields the norm group has the index $r$ (@thm:lrmg-norm-index). The norm is bijective on each level of the units except at the break (@lem:lrmg-norm-filtration).
 - The Newton polygon of $g(\Pi x + \Pi)$ for an Eisenstein polynomial $g(x)$ shows all breaks (@prop:lrmg-ramification-polygon, @alg:lrmg-breaks).
 

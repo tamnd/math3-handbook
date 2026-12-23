@@ -48,7 +48,7 @@ So the absolute Galois group of a local field has one chain $G^v$ that contains 
 
 ## Are the upper breaks whole numbers?
 
-The numbers $\varphi_{L/K}(t)$ are fractions with a denominator that divides $\lvert G_0 \rvert$. In the examples with abelian groups we found whole numbers. This is a deep fact.
+The numbers $\varphi_{L/K}(t)$ are fractions with a denominator that divides $\lvert G_0 \rvert$. In the examples with abelian groups we found whole numbers. This is not an accident.
 
 ::: theorem thm:lrmg-hasse-arf (Theorem of Hasse and Arf)
 Let $L/K$ be a finite Galois extension with an abelian group. Then all breaks in the upper numbering are whole numbers.

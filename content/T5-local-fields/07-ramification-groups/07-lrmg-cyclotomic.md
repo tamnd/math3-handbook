@@ -27,7 +27,7 @@ $$ \frac{\varphi(p^n)}{\varphi(p^{n - m})} = \frac{p^{n - 1}(p - 1)}{p^{n - m - 
 The lower breaks grow like the powers of $p$. For odd $p$ they are $p^m - 1$ with $0 \leq m < n$, and the upper breaks are $0, 1, \dots, n - 1$. For $p = 2$ we have $G(1) = G$, so the first ones are missing: the lower breaks are $1, 3, 7, \dots, 2^{n - 1} - 1$, and the upper breaks are $1, 2, \dots, n - 1$. @fig:lrmg-cyclotomic shows the case $p^n = 27$.
 
 ::: figure fig:lrmg-cyclotomic {fig=t5-lrmg-cyclotomic width=0.95}
-The group $(\mathbb{Z}/27)^\times$ with its $18$ elements $a$. The inner sets are $G(1)$, with $9$ elements, and $G(2) = \{1, 10, 19\}$. The labels give the numbers $u$ and $v$ with $G_u$ and $G^v$ equal to the set. All upper breaks $0, 1, 2$ are whole numbers. The lower breaks are $0, 2, 8$.
+The group $(\mathbb{Z}/27)^\times$ with its $18$ elements $a$. The inner sets are $G(1)$, with $9$ elements, and $G(2) = \{1, 10, 19\}$. The labels give the numbers $u \geq 0$ and $v \geq 0$ with $G_u$ and $G^v$ equal to the set. All upper breaks $0, 1, 2$ are whole numbers. The lower breaks are $0, 2, 8$.
 :::
 
 The upper numbers do not depend on $n$. So they pass to the limit.

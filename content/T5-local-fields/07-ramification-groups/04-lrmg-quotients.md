@@ -55,7 +55,7 @@ The corollary has a consequence for equations. The splitting field of a polynomi
 ::: example ex:lrmg-reduction-five (A decomposition group is never $S_5$)
 The polynomial $g(x) = x^5 - 4x + 2$ has the group $S_5$ over $\mathbb{Q}$ (@thm:quin-example). Let $L$ be its splitting field over $\mathbb{Q}$, and $w$ a place of $L$ over $p$. By @thm:lext-decomposition the group of $L_w/\mathbb{Q}_p$ is the subgroup $D_w$ of $S_5$. It is solvable. The solvable subgroups of $S_5$ have at most $24$ elements, so $L$ has at least $5$ places over each prime $p$.
 
-Take $p = 2$. Then $g(x)$ is an Eisenstein polynomial. Its root generates a totally ramified tame extension of $\mathbb{Q}_2$ of degree $5$, that is $\mathbb{Q}_2(\sqrt[5]{\pi'})$ for a uniformizer $\pi'$ of $\mathbb{Q}_2$. The splitting field also contains $\zeta_5$, and the order of $2$ modulo $5$ is $4$. So $L_w/\mathbb{Q}_2$ has $e = 5$ and $f = 4$, the group $D_w$ has $20$ elements, and $L$ has $6$ places over $2$.
+Take $p = 2$. Then $g(x)$ is an Eisenstein polynomial. Its root generates a totally ramified tame extension of $\mathbb{Q}_2$ of degree $5$, that is $\mathbb{Q}_2(\sqrt[5]{\pi'})$ for a uniformizer $\pi'$ of $\mathbb{Q}_2$ (@thm:lunr-tame). The splitting field also contains $\zeta_5$, and the order of $2$ modulo $5$ is $4$. So $L_w/\mathbb{Q}_2$ has $e = 5$ and $f = 4$, the group $D_w$ has $20$ elements, and $L$ has $6$ places over $2$.
 :::
 
 Which groups are possible? The structure is strong: a normal $p$-group $G_1$, a cyclic group $G_0/G_1$ of order prime to $p$, and a cyclic group on the top.
@@ -65,7 +65,7 @@ Suppose that $G = A_4$ for a local field $K$. The normal subgroups of $A_4$ are 
 :::
 
 ::: pitfall pit:lrmg-wild (Wild does not mean abelian)
-The quotients $G_i/G_{i + 1}$ are abelian, but $G_1$ can be a nonabelian $p$-group. @exr:lrmg-quaternion has an example with the quaternion group of order $8$. Also $G_0$ need not be abelian, as the group $S_3$ over $\mathbb{Q}_3$ shows. In @prop:lunr-tame-group the inertia group was cyclic, because there $G_1 = 1$.
+The quotients $G_i/G_{i + 1}$ are abelian, but $G_1$ can be a nonabelian $p$-group. @exr:lrmg-quaternion studies the case of the quaternion group of order $8$. Also $G_0$ need not be abelian, as the group $S_3$ over $\mathbb{Q}_3$ shows. In @prop:lunr-tame-group the inertia group was cyclic, because there $G_1 = 1$.
 :::
 
 ::: check chk:lrmg-quotients

@@ -8,9 +8,9 @@ The fields $\mathbb{Q}_2(\zeta_8)$ and $\mathbb{Q}_2(\sqrt5, \sqrt3)$ have the s
 The chain of the ramification groups, with the quotients and the fields. $G/G_0$ is the group of the residue extension. $G_0/G_1$ is a subgroup of $\ell^\times$, and each later quotient is a subgroup of $\ell$. The field $L^{G_0} = L_0$ is the largest unramified extension of $K$ in $L$, and $L^{G_1}$ is the largest tame one.
 :::
 
-Chapter 6 split an extension in an unramified and a totally ramified step. It described the tame extensions completely. This chapter looks into the wild part, where the residue characteristic $p$ divides the ramification index. We find the structure of the chain, and with it a strong restriction on the Galois groups over a local field: they are solvable. Then we ask how the chain behaves in a tower of fields. A change of the numbers, found by Herbrand, makes it work for quotient groups.
+Chapter 6 split an extension into an unramified and a totally ramified step. It described the tame extensions completely. This chapter looks into the wild part, where the residue characteristic $p$ divides the ramification index. We find the structure of the chain, and with it a strong restriction on the Galois groups over a local field: they are solvable. Then we ask how the chain behaves in a tower of fields. A change of the numbers, found by Herbrand, makes it work for quotient groups.
 
-At the end the chain answers a question on norms. For a cyclic extension $L/K$ of prime degree $r$ exactly the $r$-th part of $K^\times$ consists of norms. The break of the chain says at which level of the units a norm can fail to exist. This is the first deep fact of class field theory, and T6 starts from it.
+At the end the chain answers a question on norms. For a cyclic extension $L/K$ of prime degree $r$ the norms form a subgroup of index $r$ in $K^\times$. The break of the chain says at which level of the units a norm can fail to exist. This is the first step of class field theory, and T6 starts from it.
 
 ## Goals
 

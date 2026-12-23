@@ -11,7 +11,7 @@ with $i_G(1) = \infty$. For a real number $u \geq -1$ the **ramification group**
 $$ G_u = \{\sigma \in G : i_G(\sigma) \geq u + 1\} . $$ {#eq:lrmg-group}
 :::
 
-If $i \geq -1$ is a whole number, then $G_i$ contains the $\sigma$ with $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ for all $y \in \mathcal{O}_L$. These are the automorphisms that act trivially on $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$. The numbers $i_G(\sigma)$ are whole, so $G_u = G_i$ for $i - 1 < u \leq i$. The real numbers $u$ give no new groups, but they are useful from @sec:lrmg-herbrand on.
+If $i \geq -1$ is a whole number, then $G_i$ consists of the $\sigma$ with $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ for all $y \in \mathcal{O}_L$. These are the automorphisms that act trivially on $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$. The numbers $i_G(\sigma)$ are whole, so $G_u = G_i$ for $i - 1 < u \leq i$. The real numbers $u$ give no new groups, but they are useful from @sec:lrmg-herbrand on.
 
 ::: proposition prop:lrmg-lower (First properties)
 1. If $\mathcal{O}_L = \mathcal{O}_K[x]$, then $i_G(\sigma) = v_L(\sigma(x) - x)$ for each $\sigma \in G$.
@@ -38,7 +38,7 @@ $$ i_G(\sigma) = v_L(\sigma(\Pi) - \Pi) = 1 + v_L\Bigl( \frac{\sigma(\Pi)}\Pi - 
 So $i_G(\sigma) \geq i + 1$ means that $\frac{\sigma(\Pi)}\Pi - 1$ has a valuation of at least $i$.
 :::
 
-The group $G_0$ is the *inertia group* of $L/K$. For number fields T2 defined the [[inertia-group-prime|inertia group]] of a prime $\mathfrak{P}$, and @thm:lext-decomposition shows that the two groups are equal for the completion at $\mathfrak{P}$. The next group also has a name.
+The group $G_0$ is the *inertia group* of $L/K$. For number fields T2 defined the [[inertia-group-prime|inertia group]] of a prime $\mathfrak{P}$, and by @thm:lext-decomposition the two groups are equal for the completion at $\mathfrak{P}$, because the completion has the same residue fields. The next group also has a name.
 
 ::: definition def:lrmg-wild (Wild inertia group and breaks)
 The group $G_1$ is the **wild inertia group** of $L/K$. A real number $t \geq -1$ is a **ramification break** of $L/K$ in the lower numbering if $G_t \neq G_{t + \varepsilon}$ for all $\varepsilon > 0$.
@@ -76,7 +76,7 @@ $$ G_0 = S_3 , \qquad G_1 = G_2 = G_3 = A_3 , \qquad G_4 = 1 . $$
 
 Now replace $3$ by $2$: let $\alpha = \sqrt[3]2$. By @ex:lunr-splitting $\beta = \alpha - 2$ has the valuation $\frac13$, and $\Pi = \frac{\zeta - 1}\beta$ is a uniformizer. With the same $\sigma$ we get
 $$ \frac{\sigma(\Pi)}\Pi - 1 = \frac\beta{\sigma(\beta)} - 1 = \frac{\alpha(1 - \zeta)}{\sigma(\beta)} . $$
-Its valuation is $v_M = 6(\frac12 - \frac13) = 1$, because $\alpha$ is now a unit. So $G_1 = A_3$ and $G_2 = 1$. The two fields have the same degree, the same $e$ and $f$, and the same group. The breaks are $0, 3$ and $0, 1$.
+Its valuation is $v_M = 6(\frac12 - \frac13) = 1$, because $\alpha$ is now a unit. For $\tau$ we have again $\frac{\tau(\Pi)}\Pi = -\zeta^{-1}$, so $\tau \notin G_1$. So $G_1 = A_3$ and $G_2 = 1$. The two fields have the same degree, the same $e$ and $f$, and the same group. The breaks are $0, 3$ and $0, 1$.
 :::
 
 @fig:lrmg-orders compares the chains of three examples.

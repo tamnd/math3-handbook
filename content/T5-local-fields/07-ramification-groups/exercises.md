@@ -47,7 +47,7 @@ Show that $\psi_{L/K}(v)$ is a whole number if $v \geq -1$ is one. Give an examp
 :::
 
 ::: exercise exr:lrmg-norm-squares {level=2}
-Show that the norm group of a quadratic extension $L/K$ contains $K^{\times2}$, and that it contains $-d$ for $L = K(\sqrt d)$. Find the norm group of $\mathbb{Q}_2(i)$. Which odd whole numbers are sums of two squares in $\mathbb{Q}_2$?
+Show that the norm group of a quadratic extension $L/K$ contains $K^{\times2}$, and that it contains $-d$ for $L = K(\sqrt d)$, if the characteristic of $K$ is not $2$. Find the norm group of $\mathbb{Q}_2(i)$. Which odd whole numbers are sums of two squares in $\mathbb{Q}_2$?
 :::
 
 ::: exercise exr:lrmg-commutator {level=3}
