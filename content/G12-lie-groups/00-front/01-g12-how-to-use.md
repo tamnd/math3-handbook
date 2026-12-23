@@ -69,7 +69,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need other tools. The theorem of Gleason and Yamabe on groups with no small subgroups is one of them. The theorem of Borel and Weil is another, and here you find the proof for $SU(2)$. The text marks each of them and says where to find its proof. Three chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are A8 Representations of Finite Groups, G8 Riemannian Geometry and G30 Lattices and Rigidity. No later section of this book uses a Link section.
+Some theorems are stated without proof, because their proofs need other tools. The theorem of Gleason and Yamabe on groups with no small subgroups is one of them. The theorem of Borel and Weil is another in its usual form with holomorphic sections. Section 9.8 proves a form of it that speaks only of functions on the group. The text marks each of them and says where to find its proof. Chapters 6 and 11 end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are A8 Representations of Finite Groups and G8 Riemannian Geometry. Section 12.10 looks ahead in the same way to G30 Lattices and Rigidity. No other section of this book uses one of these three.
 
 ## How to read
 
@@ -120,8 +120,8 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone. For Parts I and II read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.6 and 4.8. Go on with Sections 5.1 to 5.3, 5.5, 5.6, 6.1 to 6.3, 7.1 to 7.4 and 7.6. For Part III read Sections 8.1 to 8.8, 9.1 to 9.6 and 10.1 to 10.7.
 - Harmonic analysis on compact groups, with no roots. Read Sections 1.1 to 1.7, 2.1 to 2.7, 3.1 to 3.8, 4.1 to 4.4 and 4.8. Then read Sections 5.1 to 5.4, 5.6, 6.1 to 6.4, 7.1 to 7.6 and 7.9.
-- The path to N26 Abstract Harmonic Analysis. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4, 4.8 and 5.1 to 5.6. Then read Sections 6.1 to 6.4, 6.6, 7.1 to 7.4, 7.6 to 7.8, 10.4 and 11.1 to 11.6.
-- The path to X8 Homogeneous Dynamics and G30 Lattices and Rigidity. Read Sections 1.1 to 1.7, 2.1 to 2.5, 3.1, 3.2, 3.4, 3.5, 3.8, 4.1 and 4.3. Then read Sections 5.1 to 5.3, 5.5, 5.6, 10.4, 11.1 to 11.7 and 12.1 to 12.8.
+- The path to N26 Abstract Harmonic Analysis. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4, 4.8 and 5.1 to 5.6. Then read Sections 6.1 to 6.4, 6.6, 6.7, 7.1 to 7.4, 7.6 to 7.8, 10.4 and 11.1 to 11.6.
+- The path to X8 Homogeneous Dynamics and G30 Lattices and Rigidity. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1, 3.2, 3.4 to 3.8, 4.1 and 4.3. Then read Sections 5.1 to 5.6, 10.4, 11.1 to 11.7 and 12.1 to 12.8.
 - The path to T11 Automorphic Forms: Chapters 1 to 7, Section 10.4, and Chapters 11 and 12.
 - The path to C16 Quantum Field Theory: Chapters 1 to 10, and Sections 11.1 to 11.4 and 11.8.
 - The path to N42 Smooth Ergodic Theory and Rigidity. Read Sections 1.1 to 1.6, 2.1 to 2.5, 3.1, 3.2 and 3.4 to 3.6. Then read Sections 5.1 to 5.3 and 5.5.
