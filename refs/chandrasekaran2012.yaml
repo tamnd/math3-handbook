@@ -1,0 +1,12 @@
+key: chandrasekaran2012
+type: article
+authors: [Venkat Chandrasekaran, Benjamin Recht, Pablo A. Parrilo, Alan S. Willsky]
+title: "The convex geometry of linear inverse problems"
+journal: "Foundations of Computational Mathematics"
+volume: 12
+number: 6
+year: 2012
+pages: 805-849
+doi: 10.1007/s10208-012-9135-7
+open: false
+note: "Counts Gaussian measurements for sparse vectors and matrices of low rank by the Gaussian width of a cone."

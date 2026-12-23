@@ -4221,3 +4221,30 @@
     vi: []
   home: P8/08-gaussian-comparison/08-gcp-width
   prerequisites: [gordon-inequality, gaussian-width]
+- id: exact-recovery
+  term:
+    en: exact recovery
+    vi: khôi phục chính xác
+  forms:
+    en: []
+    vi: []
+  home: P8/11-applications/01-aps-opening
+  prerequisites: [linear-system]
+- id: descent-cone
+  term:
+    en: descent cone
+    vi: nón giảm
+  forms:
+    en: [descent cones]
+    vi: []
+  home: P8/11-applications/05-aps-recovery
+  prerequisites: [convex-function]
+- id: statistical-dimension
+  term:
+    en: statistical dimension
+    vi: chiều thống kê
+  forms:
+    en: [statistical dimensions]
+    vi: []
+  home: P8/11-applications/08-aps-low-rank
+  prerequisites: [descent-cone, orthogonal-projection]

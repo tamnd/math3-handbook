@@ -85,7 +85,7 @@ Let $T \subseteq S^{n-1}$ be compact and $x \in T$. Let $A_1, \ldots, A_m$ be in
 1. Show that $\mathbb{E} z = x$.
 2. Show that $\lvert \hat x - x \rvert^2 \le 2 \langle z - x, \hat x - x \rangle$.
 3. Write $A_i = \langle A_i, x \rangle x + A_i'$. Show that $\frac{1}{\sqrt m} \sum_i b_i A_i'$ is a standard Gaussian vector in $x^\perp$.
-4. Show that the largest $\lvert \hat x - x \rvert^2$ over all choices of $\hat x$ has a mean of at most $9 w(T)/\sqrt m$.
+4. Show that the largest $\lvert \hat x - x \rvert^2$ over all choices of $\hat x$ has a mean of at most $7 w(T)/\sqrt m$.
 :::
 
 ::: exercise exr:aps-four-moments {level=4 source=srivastavavershynin2013}

@@ -31,11 +31,11 @@ Finally $\lVert x \rVert_1 \ge \lVert y \rVert_1 - d \sqrt n$.
 
 That $\lvert y - x \rvert$ tends to $0$ is a theorem of Lions and Mercier for this method, which we use without a proof [@lionsmercier1979]. The threshold $1$ in @eq:aps-soft fits vectors with coordinates of the order $1$. For other data one divides $b$ by a number first.
 
-In the program the rows of $A$ are first made orthonormal, which does not change the solutions. A random vector $x$ has $s$ random places with $N(0, 1)$ values. The matrix $A$ is Gaussian and new for each $x$. The run is a success if the last $y$ has $\lvert y - x \rvert \le 0.001 \lvert x \rvert$. There are at most $3{,}000$ steps, and $\eta = 10^{-5}$. For $n = 1{,}000$, $s = 10$ and $m = 160$ all ten vectors of the test were found, each in fewer than $L1$ steps. The table has $n = 200$ and $s = 10$, with $50$ vectors for each $m$.
+In the program the rows of $A$ are first made orthonormal, which does not change the solutions. A random vector $x$ has $s$ random places with $N(0, 1)$ values. The matrix $A$ is Gaussian and new for each $x$. The run is a success if the last $y$ has $\lvert y - x \rvert \le 0.001 \lvert x \rvert$. There are at most $1{,}000$ steps, and $\eta = 10^{-5}$. For $n = 1{,}000$, $s = 10$ and $m = 160$ all ten vectors of the test were found. The table has $n = 200$ and $s = 10$, with $50$ vectors for each $m$.
 
 | $m$ | $20$ | $30$ | $40$ | $50$ | $60$ | $70$ |
 | --- | --- | --- | --- | --- | --- | --- |
-| successes | $T1$ | $T2$ | $T3$ | $T4$ | $T5$ | $T6$ |
+| successes | $0$ | $2$ | $26$ | $46$ | $50$ | $50$ |
 
 The bound @eq:aps-descent-width is $72.4$ here, and the best $\tau$ gives $40.8$. For small matrices a test compares the algorithm with a complete search. A linear program has a solution with at most $m$ nonzero coordinates, so for $m = 3$ and $n = 7$ it is enough to solve $\binom73 = 35$ systems.
 
