@@ -13116,3 +13116,53 @@
   home: N16/09-ornstein-theorem/08-orn-k
   prerequisites: [measure-entropy, kolmogorov-automorphism]
   mathlib: none
+- id: conditional-measures
+  term:
+    en: conditional measures of a σ-algebra
+    vi: các độ đo có điều kiện của một σ-đại số
+  forms:
+    en: [conditional measure of a σ-algebra, conditional measures]
+    vi: [độ đo có điều kiện của một σ-đại số, các độ đo có điều kiện]
+  home: N16/10-ergodic-decomposition/03-edc-disintegration
+  prerequisites: [conditional-expectation, disintegration-of-measure]
+  mathlib: ProbabilityTheory.condExpKernel
+- id: ergodic-decomposition
+  term:
+    en: ergodic decomposition
+    vi: phân tích ergodic
+  forms:
+    en: [ergodic decompositions]
+    vi: [các phân tích ergodic]
+  home: N16/10-ergodic-decomposition/04-edc-ergodic
+  prerequisites: [conditional-measures, ergodic-system, invariant-sigma-algebra]
+  mathlib: none
+- id: relatively-independent-joining
+  term:
+    en: relatively independent joining
+    vi: phép nối độc lập tương đối
+  forms:
+    en: [relatively independent joinings]
+    vi: [các phép nối độc lập tương đối]
+  home: N16/10-ergodic-decomposition/06-edc-relative
+  prerequisites: [conditional-measures, factor-of-system, joining-of-systems]
+  mathlib: none
+- id: disjoint-systems
+  term:
+    en: disjoint systems
+    vi: các hệ rời nhau
+  forms:
+    en: [disjoint system]
+    vi: [hệ rời nhau]
+  home: N16/10-ergodic-decomposition/07-edc-joinings
+  prerequisites: [joining-of-systems, ergodic-system]
+  mathlib: none
+- id: conditional-scalar-product
+  term:
+    en: conditional scalar product
+    vi: tích vô hướng có điều kiện
+  forms:
+    en: [conditional scalar products]
+    vi: [các tích vô hướng có điều kiện]
+  home: N16/10-ergodic-decomposition/08-edc-module
+  prerequisites: [conditional-expectation, factor-of-system]
+  mathlib: none

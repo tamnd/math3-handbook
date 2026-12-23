@@ -2726,6 +2726,8 @@ symbols:
         meaning: the permutation character of an action of G on a finite set, pi(g) the number of points that g fixes
       - scope: P4/02-countable-chains
         meaning: a stationary law
+      - scope: N16/10-ergodic-decomposition
+        meaning: 'the factor map of a system to its factor'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3338,6 +3340,8 @@ symbols:
         meaning: 'the element X * Y of a Lie algebra with exp(X * Y) = exp X exp Y, given by the series of Baker, Campbell and Hausdorff'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the convolution of two functions on a compact group, as f * h'
+      - scope: N16
+        meaning: 'the convolution over a factor of a kernel H and a function f, the integral of H(x, x'') f(x'') for the conditional measure at x'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -5242,6 +5246,8 @@ symbols:
         meaning: the scheme of n-th roots of unity, as mu_n
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the law of a random walk on a compact group after n steps, as mu_n, or the Haar measure of total mass 1, as mu_G'
+      - scope: N16
+        meaning: 'the conditional measure of a sigma-algebra at the point x, as \mu_x, and of a factor at its point y, as \mu_y'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -10332,6 +10338,9 @@ symbols:
   - latex: '\mathcal{E}(.)'
     meaning: half the mean squared change of f in one stationary step
     volume: P4
+    local:
+      - scope: N16/10-ergodic-decomposition
+        meaning: 'the ergodic probability measures of a measurable map T of a standard space X, as \mathcal{E}(X, T)'
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
@@ -11869,6 +11878,8 @@ symbols:
     local:
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the span of the matrix coefficients of a representation V of a compact group, as M(V)'
+      - scope: N16/10-ergodic-decomposition
+        meaning: 'the probability measures on a standard space X, as \mathcal{M}(X)'
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -14344,4 +14355,15 @@ symbols:
   - latex: '\widehat{\mathcal{B}}'
     meaning: 'the measure algebra of a system, the classes [B] of the measurable sets up to null sets'
     concept: isomorphism-of-systems
+    volume: N16
+  # N16 Ergodic Theory, Chapter 10
+  - latex: '\mathcal{Y}'
+    meaning: 'a sigma-algebra in the sigma-algebra of a system, often the one of a factor'
+    volume: N16
+  - latex: '\mu \times_{\mathcal{Y}} \mu'
+    meaning: 'the relatively independent joining of a system with itself over the sigma-algebra Y of a factor'
+    concept: relatively-independent-joining
+    volume: N16
+  - latex: 'X \times_Y X'
+    meaning: 'the pairs of points of X on the same fiber of a factor map to Y'
     volume: N16
