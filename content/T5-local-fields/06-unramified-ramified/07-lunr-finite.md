@@ -93,18 +93,12 @@ For $K = \mathbb{Q}_2$ and $n = 2$ the terms are $2^{-(d(L) - 1)}$. The opening 
 For $n$ prime to $q$ all terms are $1$. So the formula says that there are $n$ totally ramified extensions of degree $n$ in $\bar K$. This is @cor:lunr-tame-count.
 :::
 
-For the tame case we can now count all extensions, not only the totally ramified ones.
+If $p$ does not divide $n$, we can count all extensions of degree $n$, and not only the totally ramified ones. Each extension $L$ with residue degree $f$ is totally ramified over the field $K_f$, and there @cor:lunr-tame-count applies again.
 
-::: proposition prop:lunr-number-tame (The number of extensions of a degree prime to $q$)
-Let $K$ be a local field with $q$ elements in the residue field, and let $n \geq 1$ be prime to $q$. Then $\bar K$ contains exactly $\sum_{e \mid n} e$ extensions of $K$ of degree $n$. Here $e$ runs through the positive divisors of $n$, and exactly $e$ of the extensions have the ramification index $e$.
-:::
+::: example ex:lunr-small-degrees (Quadratic, cubic and quartic extensions of $\mathbb{Q}_p$)
+Let $n = 2$ and $p \neq 2$. There is one extension with $f = 2$, and there are two with $e = 2$. So there are three, as in @prop:lunr-quadratic. Let $n = 3$ and $p \neq 3$. There is one extension with $f = 3$, and there are three with $e = 3$. So there are four.
 
-::: proof
-Let $L$ be an extension of degree $n$, with ramification index $e$ and residue degree $f = \frac ne$. The largest unramified extension of $K$ in $L$ is $K_f$, and $L/K_f$ is totally ramified of degree $e$. Conversely, a totally ramified extension $L$ of $K_f$ of degree $e$ has $e(L/K) = e$ and the degree $ef = n$ over $K$. So we count the totally ramified extensions of $K_f$ of degree $e$. The residue field of $K_f$ has $q^f$ elements, and $e$ is prime to $q^f$. By @cor:lunr-tame-count for the field $K_f$ there are $e$ of them.
-:::
-
-::: example ex:lunr-small-degrees (Quadratic, cubic and quartic extensions)
-The proposition gives $1 + 2 = 3$ quadratic extensions of $\mathbb{Q}_p$ for $p \neq 2$, as in @prop:lunr-quadratic. It gives $1 + 3 = 4$ cubic extensions for $p \neq 3$ and $1 + 2 + 4 = 7$ quartic extensions for $p \neq 2$.
+Let $n = 4$ and $p \neq 2$. There is one extension with $f = 4$, and there are four with $e = 4$. An extension with $e = f = 2$ contains the unramified field $K_2$ of degree $2$, and it is one of the two ramified quadratic extensions of $K_2$. So there are $1 + 2 + 4 = 7$ quartic extensions. @exr:lunr-count-tame has the number for each $n$.
 
 How do the four cubic fields split into classes? One is unramified. If $p \equiv 1 \pmod 3$, then $\mathbb{Q}_p$ contains the cube roots of unity, each of the three ramified fields is Galois, and there are four classes. If $p \equiv 2 \pmod 3$, the three ramified fields are the conjugates $\mathbb{Q}_p(\zeta_3^i\sqrt[3]p)$, and there are two classes.
 
