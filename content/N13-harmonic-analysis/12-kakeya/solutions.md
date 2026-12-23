@@ -173,9 +173,7 @@ As at the end of the solution of @exr:hkk-slices, density and @lem:hip-converse 
 :::
 
 ::: solution exr:hkk-box
-*The extension operator.* Let $\frac{2n}{n-1} < s < \infty$, and let $p$ be the exponent with $p' = s$. Then $p < \frac{2n}{n+1}$, and $\frac{n+1}{s} \le n - 1$. So the restriction conjecture holds for $p$ and $q = 1$: $\lVert \hat h \rVert_{L^1(\sigma)} \le C \lVert h \rVert_p$, first for Schwartz functions, and by approximation for simple functions $h$. For a bounded Borel function $g$ on the sphere @eq:hrs-duality gives
-$$ \Big| \int h \, \overline{Eg} \, dx \Big| = \Big| \int \hat h \, \overline g \, d\sigma \Big| \le C \lVert g \rVert_\infty \lVert h \rVert_p . $$
-By @lem:hip-converse $\lVert Eg \rVert_s \le C \lVert g \rVert_\infty$.
+*The extension operator.* Let $\frac{2n}{n-1} < s < \infty$. By @eq:hrs-restriction-conjecture $\lVert Eg \rVert_s \le C \lVert g \rVert_\infty$ for all bounded Borel functions $g$ on the sphere.
 
 *The waves.* Let $\delta > 0$ be small, and let $e_1, \dots, e_N$ be a maximal set of directions with distances of at least $5\delta$. Then $N \ge c \, \delta^{-(n-1)}$. The caps $S_j = \{\xi \in S^{n-1} : |\xi - e_j| \le 2\delta\}$ are disjoint. For points $y_j \in \mathbb{R}^n$ let $g_j(\xi) = e^{-2\pi i y_j \cdot \xi} 1_{S_j}(\xi)$. Then $Eg_j(x) = E1_{S_j}(x - y_j)$. By @eq:hrs-knapp, with $2\delta$ in the place of $\delta$, we have $|Eg_j| \ge c \, \delta^{n-1}$ on
 $$ P_j = \Big\{ y_j + se_j + x' : |s| \le \frac{1}{24\delta^2} , \ x' \perp e_j , \ |x'| \le \frac{1}{24\delta} \Big\} . $$

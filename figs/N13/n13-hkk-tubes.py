@@ -41,5 +41,7 @@ def tubes(left, right):
     left.brace(tube(TH / 2)[2], tube(TH / 2)[1], r"\delta", size="small")
     left.caption = r"$|T_j \cap T_k| = \delta^2 / \sin\theta$"
     for k in range(9):
-        right.path(tube(math.pi * k / 9), color="accent", width=0.6, closed=True, fill="accent!30", opacity=0.45)
+        right.path(tube(math.pi * k / 9), color=None, closed=True, fill="accent", opacity=0.13)
+    for k in range(9):
+        right.path(tube(math.pi * k / 9), color="accent", width=0.6, closed=True)
     right.caption = "nine tubes through one point"

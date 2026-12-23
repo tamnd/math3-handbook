@@ -31,9 +31,18 @@ def bush(c):
     for e in E:
         for s in (1, -1):
             halves.append((s * float(e @ EYE), s * e))
-    for _, e in sorted(halves, key=lambda h: h[0]):      # from the back to the front
+    for depth, e in sorted(halves, key=lambda h: h[0]):  # from the back to the front
         n = np.cross(e, EYE)
-        n = n / np.linalg.norm(n) * W / 2
-        c.path([-n, 0.5 * e - n, 0.5 * e + n, n], color=None, closed=True, fill="accent!25")
-        c.path([-n, 0.5 * e - n, 0.5 * e + n, n], color="accent", width=0.6)
-    c.point((0, 0, 0), color="ink", r=1.8)
+        n = n / np.linalg.norm(n)
+        m = np.cross(e, n)
+        cap = [0.5 * e + W / 2 * (math.cos(a) * n + math.sin(a) * m) for a in np.linspace(0, 2 * math.pi, 33)[:-1]]
+        n = n * W / 2
+        tint = f"accent!{round(30 + 25 * depth)}"        # nearer tubes are darker
+        if depth <= 0:              # the end is behind the tube
+            c.path(cap, color="accent", width=0.5, closed=True, fill=tint)
+        c.path([-n, 0.5 * e - n, 0.5 * e + n, n], color=None, closed=True, fill=tint)
+        for side in (-n, n):
+            c.segment(side, 0.5 * e + side, color="accent", width=0.5)
+        if depth > 0:
+            c.path(cap, color="accent", width=0.5, closed=True, fill="accent!12")
+    c.point((0, 0, 0), color="ink", r=1.4)
