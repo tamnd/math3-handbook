@@ -51,7 +51,7 @@ The exponents $\theta$ in the asymptotic formula for $\pi(x + x^\theta) - \pi(x)
 | Year | $\theta$ larger than | Source | $h = \lfloor x^\theta \rfloor$ | Primes | Quotient |
 | --- | --- | --- | --- | --- | --- |
 | 1936 | $\frac34$ | Tchudakoff [@tchudakoff1936] | 1 000 000 | 54 208 | 0.9985 |
-| 1937 | $\frac58$ | Ingham [@ingham1937] | 100 000 | PPP | QQQ |
+| 1937 | $\frac58$ | Ingham [@ingham1937] | 100 000 | 5 411 | 0.9967 |
 | 1972 | $\frac{7}{12}$ | Huxley [@huxley1972] | 46 415 | 2 531 | 1.0045 |
 | 2026 | $\frac{17}{30}$ | Guth and Maynard [@guthmaynard2026] | 34 145 | 1 854 | 1.0002 |
 |  | $\frac12$ | from the Riemann hypothesis | 10 000 | 551 | 1.0150 |
