@@ -34,10 +34,11 @@ while left:
 assert [(x, d, len(p)) for x, _, p, d in STEPS] == [("x1", 6, 3), ("x2", 3, 3), ("x3", 0, 3)]
 assert max(len(NB[v]) for v in V if v != "x1") == 5
 
-POS = dict(zip(["u", "x1", "v"], row((0.0, 1.0), 3, 0.55)))
+POS = dict(zip(["x1", "u", "v"], row((0.0, 1.0), 3, 0.55)))
 POS.update(zip(["x2", "p", "q"], row((-1.0, -0.55), 3, 0.5, -60)))
-POS.update(zip(["x3", "s", "z"], row((1.0, -0.55), 3, 0.5, 60)))
-ENDS = [("u", "v"), ("x2", "q"), ("x3", "z")]
+POS.update(zip(["z", "s", "x3"], row((1.0, -0.55), 3, 0.5, 60)))
+ENDS = [("x1", "v"), ("x2", "q"), ("z", "x3")]
+MID = ["u", "p", "s"]
 
 ALT = ("Three pictures of the same nine dots, three at the top, three at the lower left and three at the lower right. "
        "First all lines are drawn, a large dot x1 is at the top and the top three are shaded. Then the top three are "
@@ -55,7 +56,7 @@ def majorization(*cs):
         for j in range(k):
             f = ENDS[j]
             c.path(capsule(POS[f[0]], POS[f[1]], 0.27), color="light", width=style.CTRL, closed=True)
-            c.label(POS[STEPS[j][0]], f"V_{j + 1}", pos="center", color="muted")
+            c.label(POS[MID[j]], f"V_{j + 1}", pos="center", color="muted")
         c.region(capsule(POS[e[0]], POS[e[1]], 0.27), color="accent", k=0.78)
         for u, v in EDGES:
             if u in left and v in left:
@@ -63,5 +64,4 @@ def majorization(*cs):
                 c.segment(POS[u], POS[v], color="ink" if inside else "muted", width=1.2 if inside else style.CTRL)
         for v in left:
             c.point(POS[v], r=3.8 if v == x else 2.0, color="accent" if v == x else "ink")
-        c.label([(0, 1.27), POS["x2"], POS["x3"]][k], f"x_{k + 1}", pos=["above", "above left", "below left"][k],
-                gap=[1.0, 7.0, 7.0][k])
+        c.label(POS[x], f"x_{k + 1}", pos=["above left", "above left", "above right"][k], gap=7.0)

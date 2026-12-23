@@ -37,21 +37,21 @@ ALT = ("Left: a pentagon with dark sides and corners c1 to c5, and to its right 
 
 @figure("d7-tstb-minimum-degree", size=(FULL, 2.2), panels=2, alt=ALT)
 def minimum_degree(a, b):
-    pos = {v: on_circle(i, 5, start=180) for i, v in enumerate(C)}
+    pos = {v: on_circle(i, 5, start=0) for i, v in enumerate(C)}
     pos.update(zip(Z, reversed(row((2.6, 0), 3, 0.85, 90))))
     for u, v in OUTER:
         a.segment(pos[u], pos[v], color="muted", width=style.CONSTR)
     for u, v in INNER:
         a.segment(pos[u], pos[v], color="ink", width=1.6)
     for i, v in enumerate(C):
-        a.point(pos[v], f"c_{i + 1}", pos=["left", "below left", "below", "above", "above left"][i], r=R)
+        a.point(pos[v], f"c_{i + 1}", pos=["left", "above", "left", "left", "below"][i], r=R, halo=i == 0)
     for i, v in enumerate(Z):
         a.point(pos[v], f"z_{i + 1}", pos="right", r=R)
 
-    ring = [on_circle(i, 5, start=180) for i in range(5)]
+    ring = [on_circle(i, 5, start=0) for i in range(5)]
     big = (2.6, 0.0)
-    for i in range(5):
-        b.segment(ring[i], big, color="muted", width=style.VECTOR)
+    for i, y in enumerate([0.0, 0.3, 0.3, -0.3, -0.3]):
+        b.segment(ring[i], (big[0], y), color="muted", width=style.VECTOR)
     for i in range(5):
         b.segment(ring[i], ring[(i + 1) % 5], color="ink", width=1.6)
     for p in ring:
