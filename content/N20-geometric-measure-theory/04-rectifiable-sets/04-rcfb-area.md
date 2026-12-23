@@ -31,7 +31,7 @@ For $h = 1$ the integrand on the right is the number of points of $E$ that $f$ m
 :::
 
 ::: proof
-Take the pieces $K_i$ of @lem:rcfb-pieces with $\varepsilon = 1$, and let $A_i = g_i^{-1}(K_i)$. A null set $Z \subset E$ adds nothing on the left. On the right it adds nothing either, because $f(Z)$ is a null set. So it is enough to prove the formula for each $K_i$ and to add. We write $g$, $A$, $K$ for $g_i$, $A_i$, $K_i$.
+Take the pieces $K_i$ of @lem:rcfb-pieces with $\varepsilon = 1$, and let $A_i = g_i^{-1}(K_i)$. A null set $Z \subset E$ adds nothing on the left. On the right it adds nothing either, because $f(Z)$ is a null set. So it is enough to prove the formula for each $K_i$ and to add. We write $g$, $A$, $K$ for $g_i$, $A_i$, $K_i$. By @thm:lipf-kirszbraun we extend $g$ to a Lipschitz map on $\mathbb{R}^m$, which changes nothing near $A$.
 
 The linear maps in @eq:rcfb-chain have the Jacobians $J(f \circ g)(u) = J^E f(g(u)) \, Jg(u)$, because $Dg(u)$ is an isomorphism onto $T_xE$. The map $g$ is injective. So @cor:arco-change, first for $g$ and then for $f \circ g$, gives
 $$ \int_K h \, J^E f \, d\mathcal{H}^m = \int_A h(g(u)) \, J(f \circ g)(u) \, du = \int_{\mathbb{R}^N} \sum_{u \in A, \, f(g(u)) = y} h(g(u)) \, d\mathcal{H}^m(y) . $$
@@ -53,7 +53,7 @@ Let $k < m$. Then for almost every $y \in \mathbb{R}^k$ the slice $E_y = E \cap 
 ::: proof
 *Null sets.* If $\mathcal{H}^m(Z) = 0$, then $\mathcal{H}^{m-k}(Z \cap f^{-1}(y)) = 0$ for almost every $y$, by Eilenberg's inequality (@thm:arco-eilenberg).
 
-*The formula for $h = 1$.* Fix $\varepsilon > 0$ and take the pieces of @lem:rcfb-pieces. Let $\Phi_i = f \circ g_i$ and $A_i = g_i^{-1}(K_i)$, and let
+*The formula for $h = 1$.* Fix $\varepsilon > 0$ and take the pieces of @lem:rcfb-pieces. Let $A_i = g_i^{-1}(K_i)$. As before we extend $g_i$ to a Lipschitz map on $\mathbb{R}^m$ without a change near $A_i$. Let $\Phi_i = f \circ g_i$ and
 $$ a_\varepsilon(y) = \sum_i \mathcal{H}^{m-k} \big( A_i \cap \Phi_i^{-1}(y) \big) , \qquad b(y) = \mathcal{H}^{m-k} \big( E \cap f^{-1}(y) \big) . $$
 The coarea formula (@thm:arco-coarea) says that $a_\varepsilon$ is measurable with $\int a_\varepsilon \, dy = \sum_i \int_{A_i} J\Phi_i \, du$. Let $q = \sqrt{1 + \varepsilon^2}$. We compare up to powers of $q$.
 
@@ -98,7 +98,7 @@ Later chapters work in an open set $\Omega \subset \mathbb{R}^n$. Let $E \subset
 
 Indeed $\Omega$ is the union of countably many open balls $B_1, B_2, \dots$ with closures in $\Omega$. The set $E \cap B_j$ has finite measure, and by @thm:lipf-kirszbraun there is a Lipschitz map $f_j$ on $\mathbb{R}^n$ with $f_j = f$ on $B_j$. For $x \in B_j$ the tangent plane of $E$ at $x$ and the tangential derivative depend only on $E \cap B_j$ and $f_j$. So the first two results hold in each ball. For the formulas use the disjoint parts $E \cap B_j \setminus (B_1 \cup \dots \cup B_{j-1})$, which have the same tangent planes by @cor:rcfb-locality, and add. The slice in $B_j$ is a slice of $E \cap B_j$ by $f_j$. A compact subset of $\Omega$ lies in finitely many balls.
 
-In the same way @thm:rcfb-measure in the next section holds for a Radon measure $\mu$ on $\Omega$: apply it to the measures $\mu \llcorner B_j$ and take the union of the sets $E$.
+In the same way @thm:rcfb-measure in the next section holds for a Radon measure $\mu$ on $\Omega$: apply it to the measures $\mu \llcorner B_j$, and let $E$ be the union of the sets that it gives, each cut with $B_j$. On the overlaps the functions agree almost everywhere, since both are equal to $\Theta^m(\mu, x)$.
 
 ::: check chk:rcfb-area
 1. Let $E$ be a segment in the plane with the angle $\alpha$ and $f(x, y) = x$. What is $J^E f$?
