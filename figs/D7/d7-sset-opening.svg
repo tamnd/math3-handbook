@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.8pt" height="190.24pt" viewBox="0 0 299.8 190.24">
-<!-- figure d7-sset-opening from figs/D7/d7-sset-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-opening", "source": "figs/D7/d7-sset-opening.py", "function": "opening", "labels": [], "sha256": "13dc63ba3b60a04b012a3b8e616819f6c3c7c91a483157164a4ade8ce3e3bb3c", "alt": "The 16 subsets of the numbers 1 to 4 in five rows, with the empty set at the bottom and the set 1234 at the top. Lines join each set to the sets with one more element. The six pairs in the middle row are marked."}</metadata>
+<!-- figure d7-sset-opening from figs/D7/d7-sset-opening.py, function opening; fig:sset-opening -->
+<metadata id="m3-figure">{"name": "d7-sset-opening", "source": "figs/D7/d7-sset-opening.py", "function": "opening", "labels": ["fig:sset-opening"], "sha256": "13dc63ba3b60a04b012a3b8e616819f6c3c7c91a483157164a4ade8ce3e3bb3c", "alt": "The 16 subsets of the numbers 1 to 4 in five rows, with the empty set at the bottom and the set 1234 at the top. Lines join each set to the sets with one more element. The six pairs in the middle row are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

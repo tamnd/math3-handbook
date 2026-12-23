@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.28pt" height="183.63pt" viewBox="0 0 375.28 183.63">
-<!-- figure d7-sset-lym from figs/D7/d7-sset-lym.py, function lym; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-lym", "source": "figs/D7/d7-sset-lym.py", "function": "lym", "labels": [], "sha256": "a9f289a2bacbb5f88917924ae432f660c9dcab62669dbcf6ab35e7889c06cae9", "alt": "Two copies of the picture of the 16 subsets of the numbers 1 to 4. Left, the four paths from the empty set to 1234 through the marked set 12: they use 1 or 2 below it, and 123 or 124 above it. Right, the six paths through the marked set 3: they use one of 13, 23, 34 and then a triple with 3."}</metadata>
+<!-- figure d7-sset-lym from figs/D7/d7-sset-lym.py, function lym; fig:sset-lym -->
+<metadata id="m3-figure">{"name": "d7-sset-lym", "source": "figs/D7/d7-sset-lym.py", "function": "lym", "labels": ["fig:sset-lym"], "sha256": "a9f289a2bacbb5f88917924ae432f660c9dcab62669dbcf6ab35e7889c06cae9", "alt": "Two copies of the picture of the 16 subsets of the numbers 1 to 4. Left, the four paths from the empty set to 1234 through the marked set 12: they use 1 or 2 below it, and 123 or 124 above it. Right, the six paths through the marked set 3: they use one of 13, 23, 34 and then a triple with 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

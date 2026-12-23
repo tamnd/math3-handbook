@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.4pt" height="151.65pt" viewBox="0 0 353.4 151.65">
-<!-- figure d7-sset-cube from figs/D7/d7-sset-cube.py, function cube; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-cube", "source": "figs/D7/d7-sset-cube.py", "function": "cube", "labels": [], "sha256": "1bae88174ce86fdd16b24e0172065901ff5131b13f09ddc808537e0d6d0e5a15", "alt": "Two drawings of a cube with the subsets of 1, 2, 3 at the corners and the element 3 upward. Left, five filled corners: the empty set, 3, 12, 13, 23, with thick edges from 3 to the empty set, to 13 and to 23. Right, five filled corners: the empty set, 1, 2, 3, 12, with the four thick edges of the bottom face and the edge from the empty set to 3."}</metadata>
+<!-- figure d7-sset-cube from figs/D7/d7-sset-cube.py, function cube; fig:sset-cube -->
+<metadata id="m3-figure">{"name": "d7-sset-cube", "source": "figs/D7/d7-sset-cube.py", "function": "cube", "labels": ["fig:sset-cube"], "sha256": "1bae88174ce86fdd16b24e0172065901ff5131b13f09ddc808537e0d6d0e5a15", "alt": "Two drawings of a cube with the subsets of 1, 2, 3 at the corners and the element 3 upward. Left, five filled corners: the empty set, 3, 12, 13, 23, with thick edges from 3 to the empty set, to 13 and to 23. Right, five filled corners: the empty set, 1, 2, 3, 12, with the four thick edges of the bottom face and the edge from the empty set to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

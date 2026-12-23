@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.19pt" height="177.55pt" viewBox="0 0 346.19 177.55">
-<!-- figure d7-sset-circle from figs/D7/d7-sset-circle.py, function circle; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-circle", "source": "figs/D7/d7-sset-circle.py", "function": "circle", "labels": [], "sha256": "d9cac3c2a00fde0636e59841ac9e602bf5a54dc016bf73333c7dcdef6a55626c", "alt": "Two circles with eight numbered places. Left, the arc A along the places 1, 2, 3, and around it two pairs of arcs: L1 along 7, 8, 1 with R1 along 2, 3, 4, and L2 along 8, 1, 2 with R2 along 3, 4, 5. Right, the three arcs along 1, 2, 3, along 2, 3, 4 and along 3, 4, 5, which all contain the marked place 3."}</metadata>
+<!-- figure d7-sset-circle from figs/D7/d7-sset-circle.py, function circle; fig:sset-circle -->
+<metadata id="m3-figure">{"name": "d7-sset-circle", "source": "figs/D7/d7-sset-circle.py", "function": "circle", "labels": ["fig:sset-circle"], "sha256": "d9cac3c2a00fde0636e59841ac9e602bf5a54dc016bf73333c7dcdef6a55626c", "alt": "Two circles with eight numbered places. Left, the arc A along the places 1, 2, 3, and around it two pairs of arcs: L1 along 7, 8, 1 with R1 along 2, 3, 4, and L2 along 8, 1, 2 with R2 along 3, 4, 5. Right, the three arcs along 1, 2, 3, along 2, 3, 4 and along 3, 4, 5, which all contain the marked place 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

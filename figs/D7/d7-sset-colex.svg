@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.37pt" height="137.11pt" viewBox="0 0 376.37 137.11">
-<!-- figure d7-sset-colex from figs/D7/d7-sset-colex.py, function order; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-colex", "source": "figs/D7/d7-sset-colex.py", "function": "order", "labels": [], "sha256": "ce8ea2dc411b8702a0615ea852bbb6949de0715e92b362b187838d3fd2f10e1b", "alt": "Left, the 20 triples of the numbers 1 to 6 in colex order as rows of points in two columns of ten rows. The first 15 rows are marked by color, from 123 to 246. Right, the 15 pairs in colex order in two columns. The first 14 rows are marked, and the last row 56 is not."}</metadata>
+<!-- figure d7-sset-colex from figs/D7/d7-sset-colex.py, function order; fig:sset-colex -->
+<metadata id="m3-figure">{"name": "d7-sset-colex", "source": "figs/D7/d7-sset-colex.py", "function": "order", "labels": ["fig:sset-colex"], "sha256": "ce8ea2dc411b8702a0615ea852bbb6949de0715e92b362b187838d3fd2f10e1b", "alt": "Left, the 20 triples of the numbers 1 to 6 in colex order as rows of points in two columns of ten rows. The first 15 rows are marked by color, from 123 to 246. Right, the 15 pairs in colex order in two columns. The first 14 rows are marked, and the last row 56 is not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

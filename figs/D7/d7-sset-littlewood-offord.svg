@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.23pt" height="157.84pt" viewBox="0 0 357.23 157.84">
-<!-- figure d7-sset-littlewood-offord from figs/D7/d7-sset-littlewood-offord.py, function both; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-littlewood-offord", "source": "figs/D7/d7-sset-littlewood-offord.py", "function": "both", "labels": [], "sha256": "6885b1302413c4fe9aa433315c9a3a0e99622e6eafea643ddc52cd577d8d7248", "alt": "Two number lines from 0 to 7.5 with 32 points each for the sums of five numbers. Above, for 1, 1.1, 1.2, 1.3, 1.4, the sums form groups of 1, 5, 10, 10, 5, 1 points, and the shaded interval from 1.9 to 2.9 contains one group of 10. Below, for 1, 1.3, 1.4, 1.7, 1.9, the sums are spread out, and the shaded interval from 4.05 to 5.05 contains 8 points."}</metadata>
+<!-- figure d7-sset-littlewood-offord from figs/D7/d7-sset-littlewood-offord.py, function both; fig:sset-littlewood-offord -->
+<metadata id="m3-figure">{"name": "d7-sset-littlewood-offord", "source": "figs/D7/d7-sset-littlewood-offord.py", "function": "both", "labels": ["fig:sset-littlewood-offord"], "sha256": "6885b1302413c4fe9aa433315c9a3a0e99622e6eafea643ddc52cd577d8d7248", "alt": "Two number lines from 0 to 7.5 with 32 points each for the sums of five numbers. Above, for 1, 1.1, 1.2, 1.3, 1.4, the sums form groups of 1, 5, 10, 10, 5, 1 points, and the shaded interval from 1.9 to 2.9 contains one group of 10. Below, for 1, 1.3, 1.4, 1.7, 1.9, the sums are spread out, and the shaded interval from 4.05 to 5.05 contains 8 points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.24pt" height="196.34pt" viewBox="0 0 280.24 196.34">
-<!-- figure d7-sset-hilton-milner from figs/D7/d7-sset-hilton-milner.py, function families; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-hilton-milner", "source": "figs/D7/d7-sset-hilton-milner.py", "function": "families", "labels": [], "sha256": "df9307a1b0b9cc9973390628b385ad5cbabbda7b55ec3b83947bdc53c976fc97", "alt": "Two lists of triples of the numbers 1 to 7, each triple a row with three filled points in seven columns. Left, 15 rows that all have the point in column 1. Right, 13 rows: twelve with the point in column 1 and one of the columns 2, 3, 4, and a last marked row with the columns 2, 3 and 4."}</metadata>
+<!-- figure d7-sset-hilton-milner from figs/D7/d7-sset-hilton-milner.py, function families; fig:sset-hilton-milner -->
+<metadata id="m3-figure">{"name": "d7-sset-hilton-milner", "source": "figs/D7/d7-sset-hilton-milner.py", "function": "families", "labels": ["fig:sset-hilton-milner"], "sha256": "df9307a1b0b9cc9973390628b385ad5cbabbda7b55ec3b83947bdc53c976fc97", "alt": "Two lists of triples of the numbers 1 to 7, each triple a row with three filled points in seven columns. Left, 15 rows that all have the point in column 1. Right, 13 rows: twelve with the point in column 1 and one of the columns 2, 3, 4, and a last marked row with the columns 2, 3 and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

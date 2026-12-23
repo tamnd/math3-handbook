@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.8pt" height="190.24pt" viewBox="0 0 299.8 190.24">
-<!-- figure d7-sset-chains from figs/D7/d7-sset-chains.py, function six; no label -->
-<metadata id="m3-figure">{"name": "d7-sset-chains", "source": "figs/D7/d7-sset-chains.py", "function": "six", "labels": [], "sha256": "c8f7cb3497f99c0e4cf025af2b342c4a7d76321728c7b998d4438f07c73399a3", "alt": "The 16 subsets of the numbers 1 to 4 in five rows, aligned on the left. Six thick vertical lines are the chains: empty set, 1, 12, 123, 1234; then 4, 14, 124; then 3, 13, 134; then 2, 23, 234; and the single sets 24 and 34. Thin lines show the other inclusions."}</metadata>
+<!-- figure d7-sset-chains from figs/D7/d7-sset-chains.py, function six; fig:sset-chains -->
+<metadata id="m3-figure">{"name": "d7-sset-chains", "source": "figs/D7/d7-sset-chains.py", "function": "six", "labels": ["fig:sset-chains"], "sha256": "c8f7cb3497f99c0e4cf025af2b342c4a7d76321728c7b998d4438f07c73399a3", "alt": "The 16 subsets of the numbers 1 to 4 in five rows, aligned on the left. Six thick vertical lines are the chains: empty set, 1, 12, 123, 1234; then 4, 14, 124; then 3, 13, 134; then 2, 23, 234; and the single sets 24 and 34. Thin lines show the other inclusions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
