@@ -1,14 +1,14 @@
 ---
 title: "Siêu lý thuyết"
 source: content/F7-type-theory/09-inductive-constructions/05-cic-metatheory.md
-source_hash: "dffd2174"
+source_hash: "34d6d95b"
 translator: agent
 reviewed_by: ""
 ---
 
 Siêu lý thuyết của Chương 7 chuyển sang phép tính này, với hai trường hợp cần thêm cho các hằng và các hàm đệ quy nguyên thủy, và một định lý khó, tính chuẩn hóa, được phát biểu ở đây.
 
-::: theorem thm:cic-confluence (Tính hợp lưu)
+::: theorem thm:cic-confluence (Tính hợp lưu) {lean="none: chứng minh tính hợp lưu cho beta, delta và iota cùng eta trên các hạng thức có kiểu là dài"}
 1. Quan hệ $\to$ gồm các bước β, bước δ và bước ι là hợp lưu trên mọi hạng thức. Vậy $A \equiv B$ đúng, trong phép chuyển đổi không có η, khi và chỉ khi $A$ và $B$ rút gọn về một hạng thức chung.
 2. Với đẳng thức η, tính hợp lưu đúng trên các hạng thức có kiểu của hệ trong @thm:cic-sn, và sai trên các hạng thức không có kiểu [@werner1994].
 :::
@@ -47,7 +47,7 @@ Bằng quy nạp trên $t$, với bổ đề sinh. Một loại $\mathrm{Sort}\,
 
 Định lý tiếp theo là định lý khó. Tính chuẩn hóa mạnh của phép tính các cấu trúc (@thm:dept-coc-sn) dùng các ứng viên khả quy, như ở Chương 6. Các hàm đệ quy nguyên thủy vào $\square$ định nghĩa các kiểu bằng đệ quy, nên các ứng viên cũng phải được định nghĩa bằng đệ quy. Werner đã làm điều này trong luận án của ông, cho hệ sau đây.
 
-::: theorem thm:cic-sn (Chuẩn hóa mạnh, theo Werner)
+::: theorem thm:cic-sn (Chuẩn hóa mạnh, theo Werner) {lean="none: chứng minh tính chuẩn hóa mạnh cho phép tính có kiểu quy nạp là dài"}
 Lấy phép tính các cấu trúc của @def:dept-coc, với các kiểu quy nạp trong $*$ thỏa mãn @def:cic-inductive cùng các hàm đệ quy nguyên thủy của chúng vào $*$. Thêm các hàm đệ quy nguyên thủy vào $\square$ cho mỗi kiểu quy nạp mà các hàm tạo không nhận đối số nào có kiểu trong $\square$. Với phép chuyển đổi bằng β, ι và η, mọi hạng thức có kiểu đều chuẩn hóa mạnh đối với $\to$ [@werner1994].
 :::
 

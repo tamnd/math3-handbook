@@ -1,7 +1,7 @@
 ---
 title: Đa thức bậc bốn
 source: content/A5-galois-theory/10-computing-galois-groups/03-cgal-quartics.md
-source_hash: "400ea8c2"
+source_hash: "421bb86e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Nhóm của một đa thức bậc bốn bất khả quy là một nhóm con b�
 
 Đánh số các nghiệm là $1, 2, 3, 4$. Trong chương này, $V_4$ là nhóm bốn Klein (@def:grp-klein-four) gồm các tích hai chuyển vị rời nhau, $V_4 = \{e, (12)(34), (13)(24), (14)(23)\}$. Nó là một nhóm con chuẩn tắc của $S_4$, vì phép liên hợp giữ nguyên kiểu chu trình. Nhóm nhị diện $D_4$ cấp 8 (@def:grp-dihedral) tác động lên các đỉnh của một hình vuông. Gán nhãn các đỉnh lần lượt là $1, 3, 2, 4$ quanh hình vuông. Khi đó $D_4 = \langle (1324), (12) \rangle$, và $C_4 = \langle (1324) \rangle$ là nhóm con các phép quay của nó.
 
-::: proposition prop:cgal-transitive-s4 (Các nhóm con bắc cầu của S4)
+::: proposition prop:cgal-transitive-s4 (Các nhóm con bắc cầu của S4) {lean="none: phát biểu là một phân loại các nhóm con của S_4 sai khác liên hợp, một phép tính được để lại cho một lượt sau"}
 Một nhóm con bắc cầu của $S_4$ liên hợp với đúng một trong các nhóm
 $$ S_4 \ (24), \quad A_4 \ (12), \quad D_4 \ (8), \quad C_4 \ (4), \quad V_4 \ (4) . $$
 $S_4$, $A_4$ và $V_4$ chuẩn tắc trong $S_4$. Mỗi nhóm $D_4$ và $C_4$ có ba liên hợp.
@@ -40,7 +40,7 @@ Một hoán vị các nghiệm hoán vị ba cách ghép cặp, nên nó hoán v
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 Với $x^4 + px^2 + qx + r$, đây là $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic của Chương 8 đã gặp chính đa thức bậc ba này, với cùng các nghiệm, ở đó được viết là $p - \theta_i$ với các $\theta_i$ của @thm:kumm-quartic.
 
-::: theorem thm:cgal-quartic (Nhóm của một đa thức bậc bốn)
+::: theorem thm:cgal-quartic (Nhóm của một đa thức bậc bốn) {lean="none: phép phân trường hợp theo giải thức bậc ba cần các nhóm con bắc cầu của S_4, và chứng minh được để lại cho một lượt sau"}
 Cho $K$ có đặc số 0, và cho $f \in K[x]$ là một đa thức bậc bốn monic bất khả quy với biệt thức $\Delta$, giải thức bậc ba $R$ và nhóm $G$. Khi đó $R$ có các nghiệm phân biệt, $\Delta(R) = \Delta$, và:
 
 1. nếu $R$ không có nghiệm trong $K$ thì $G = A_4$ khi $\Delta$ là một bình phương trong $K$, và $G = S_4$ trong trường hợp còn lại;
@@ -64,7 +64,7 @@ Một đa thức bậc ba trong $K[x]$ có hai nghiệm trong $K$ thì có nghi�
 
 Trường hợp 3 cần thêm một phép thử. Trong $C_4$, phần tử $(1324)^2 = (12)(34)$ chẵn, còn các phần tử cấp 4 khác lẻ.
 
-::: proposition prop:cgal-c4-d4 (Phân biệt C4 với D4)
+::: proposition prop:cgal-c4-d4 (Phân biệt C4 với D4) {lean="none: phép thử dựa vào phép phân trường hợp cho nhóm của một đa thức bậc bốn, phần này được để lại cho một lượt sau"}
 Trong trường hợp 3 của @thm:cgal-quartic, cho $t \in K$ là nghiệm của $R$. Khi đó $\Delta$ không phải là một bình phương trong $K$. Gọi $u \in K$ là tốt nếu $u = 0$, hoặc $u$ là một bình phương trong $K$, hoặc $u\Delta$ là một bình phương trong $K$. Khi đó $G = C_4$ đúng khi $t^2 - 4d$ và $a^2 - 4(b - t)$ đều tốt. Điều này xảy ra đúng khi $f$ phân tích được trên $K(\sqrt\Delta)$.
 :::
 

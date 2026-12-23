@@ -1,7 +1,7 @@
 ---
 title: Thanh ghi dịch và trường có 256 phần tử
 source: content/A5-galois-theory/05-finite-fields/07-ffld-lfsr.md
-source_hash: "76a01d9f"
+source_hash: "00db5cd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ và $x^n = c_0 + c_1x + \dots + c_{n-1}x^{n-1}$ modulo $f$, vì $-1 = 1$. Vậy 
 Trên: thanh ghi của $f = x^4 + x + 1$, với các ô $s_0, \dots, s_3$. Bit của $s_3$ quay về $s_0$ và được cộng vào $s_1$. Dưới: mười lăm trạng thái từ $1000$, tức lớp 1, viết là $s_0s_1s_2s_3$. Trạng thái sau $k$ bước là $x^k$ modulo $f$, thanh ghi đi qua mỗi trạng thái khác không đúng một lần, và sau 15 bước nó trở về $1000$.
 :::
 
-::: proposition prop:ffld-lfsr-period (Chu kỳ của một thanh ghi)
+::: proposition prop:ffld-lfsr-period (Chu kỳ của một thanh ghi) {lean="none: phát biểu cần cấp của x trong F_2[x]/(f) và chu kỳ của một thanh ghi, và chứng minh được để lại cho một lượt sau"}
 Cho $f \in \mathbb{F}_2[x]$ có bậc $n$ và $f(0) = 1$.
 
 1. Lớp của $x$ là một phần tử khả nghịch trong $\mathbb{F}_2[x]/(f)$, và thanh ghi khởi đầu ở trạng thái $1$ trở về trạng thái đó lần đầu tiên sau $e$ bước, trong đó $e$ là cấp của $x$.

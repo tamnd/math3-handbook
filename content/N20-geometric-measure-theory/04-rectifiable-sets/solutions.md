@@ -143,7 +143,7 @@ The function `Length(6, 1, q)` of the package gives the following numbers.
 
 For $q = 8$ the length is $0.7442$ at each stage from $1$ to $6$. We find the projection of $F$ in this direction. Let $e_j, f_j \in \{0, 1\}$ and $a_j = 3e_j$, $b_j = 3f_j$. Then
 $$ x + 8y = 3 \sum_{j \ge 1} (e_j + 8 f_j) 4^{-j} = 6 f_1 + 3 \sum_{j \ge 1} (e_j + 2 f_{j+1}) 4^{-j} , $$
-because $8 \cdot 4^{-j} = 2 \cdot 4^{-(j-1)}$. The digits $e_j + 2f_{j+1}$ take all values in $\{0, 1, 2, 3\}$, and they do not depend on $f_1$. So the image of $F$ is $[0, 3] \cup [6, 9]$, with the length $6$. The projection has the length $\frac{6}{\sqrt{65}} = 0.7442$. The stages have at least this length since $F \subset F_k$, and the stage $1$ has the length $\frac{24}{4 \sqrt{65}} = \frac{6}{\sqrt{65}}$. Since the stages decrease, all stages have this length.
+because $8 \cdot 4^{-j} = 2 \cdot 4^{-(j-1)}$. The digits $e_j + 2f_{j+1}$ take all values in $\{0, 1, 2, 3\}$, and they do not depend on $f_1$. So the image of $F$ is $[0, 3] \cup [6, 9]$, with the length $6$. The projection has the length $\frac{6}{\sqrt{65}} = 0.7442$. The stages have at least this length since $F \subset F_k$, and the stage $1$ has the length $\frac{24}{4 \sqrt{65}} = \frac{6}{\sqrt{65}}$. Since the stages decrease, all stages from $1$ on have this length.
 :::
 
 ::: solution exr:rcfb-half

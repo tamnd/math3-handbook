@@ -180,7 +180,7 @@ Suppose it has a closed term. By @thm:cuho-normalization it has a closed normal 
 
 ## Decidability
 
-::: theorem thm:cuho-inhabitation-decidable (Inhabitation is decidable)
+::: theorem thm:cuho-inhabitation-decidable (Inhabitation is decidable) {lean="none: the proof that the search stops and is complete needs the subformula property and a long count of the goals"}
 For each formula $A$ without $\vee$, @alg:cuho-inhabit stops, and it returns a closed term of $A$ if and only if $A$ is inhabited. So the provability of formulas without $\vee$ in intuitionistic propositional logic is decidable.
 :::
 
@@ -202,7 +202,7 @@ If $A$ is inhabited, then it has a normal closed term by @thm:cuho-normalization
 
 A branch is short, but the tree can be wide: a node can try many variables and paths, each with its own subtree, and the time of the search can grow exponentially with $A$. Statman proved that no method does much better, unless a well-known open question of complexity theory has an unexpected answer.
 
-::: theorem thm:cuho-statman (Statman)
+::: theorem thm:cuho-statman (Statman) {lean="none: the proof of PSPACE-hardness needs a reduction from quantified Boolean formulas and a model of PSPACE, which Mathlib does not have"}
 The inhabitation problem for the simply typed λ-calculus with $\to$ only, and so the provability problem of the implicational fragment of intuitionistic propositional logic, is PSPACE-complete [@statman1979].
 :::
 

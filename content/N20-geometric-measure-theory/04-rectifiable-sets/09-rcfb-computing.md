@@ -90,7 +90,7 @@ A finite set has $\beta^2(P) < \infty$ in all cases, so the table does not prove
 
 ## Exact projections
 
-Let $p, q \ge 0$ be whole numbers, not both $0$. The stage $F_k$ consists of $4^k$ squares with the corners $4^{-k}(a, b)$, where the digits of $a$ and $b$ in base $4$ are $0$ or $3$. The map $(x, y) \mapsto 4^k (px + qy)$ sends such a square to the interval $[pa + qb, \, pa + qb + p + q]$ with whole ends. So the length of the union is a whole number, and the program finds it without rounding. The length of the projection of $F_k$ in the direction $(p, q)$ is this number divided by $4^k \sqrt{p^2 + q^2}$.
+Let $p, q \ge 0$ be whole numbers, not both $0$. The stage $F_k$ consists of $4^k$ squares with the lower left corners $4^{-k}(a, b)$, where the digits of $a$ and $b$ in base $4$ are $0$ or $3$. The map $(x, y) \mapsto 4^k (px + qy)$ sends such a square to the interval $[pa + qb, \, pa + qb + p + q]$ with whole ends. So the length of the union is a whole number, and the program finds it without rounding. The length of the projection of $F_k$ in the direction $(p, q)$ is this number divided by $4^k \sqrt{p^2 + q^2}$.
 
 ```go file=examples/N20/rectifiable/rectifiable.go region=shadow
 // Shadow returns the length of the projection of the stage F_k in the direction

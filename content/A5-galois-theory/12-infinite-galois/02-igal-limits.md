@@ -76,7 +76,7 @@ func Inverses(a, p, k int) []int {
 
 A path through the tree of @fig:igal-tree is a sequence of binary digits $b_1, b_2, \dots$, with $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$. Every sequence of digits gives a path. So $\mathbb{Z}_2$ is in bijection with the set of all 0-1 sequences. By Cantor's diagonal argument (@thm:cantor-diagonal), $\mathbb{Z}_2$ is uncountable. The integers form the paths whose digits end in all zeros or all ones.
 
-::: proposition prop:igal-zhat-product (The profinite integers as a product)
+::: proposition prop:igal-zhat-product (The profinite integers as a product) {lean="none: the statement compares the profinite integers with a product of p-adic integers, which is left to a later pass"}
 The map that sends $(a_n)_n \in \widehat{\mathbb{Z}}$ to the family $\big((a_{\ell^k})_{k \geq 1}\big)_{\ell}$, over all primes $\ell$, is an isomorphism of rings
 $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ prime}} \mathbb{Z}_\ell . $$
 In particular $\widehat{\mathbb{Z}}$ is uncountable, while its subgroup $\mathbb{Z}$ is countable.

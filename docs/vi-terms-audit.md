@@ -4416,7 +4416,6 @@ Terms that the plan homes, by chapter:
 | 6 | symmetric chain decomposition; intersecting family; Erdős-Ko-Rado theorem | phân tích thành xích đối xứng; họ giao nhau; định lý Erdős-Ko-Rado |
 | 6 | compression; shadow; colexicographic order | phép nén; bóng; thứ tự đối từ điển |
 | 6 | cascade representation; Kruskal-Katona theorem | biểu diễn thác; định lý Kruskal-Katona |
-| 6 | shattered set; Sauer-Shelah lemma | tập bị tách hoàn toàn; bổ đề Sauer-Shelah |
 | 7 | delta-system method | phương pháp hệ delta |
 | 7 | union-closed family; union-closed sets conjecture | họ đóng với phép hợp; giả thuyết về họ đóng với phép hợp |
 | 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
@@ -4499,6 +4498,12 @@ Words that need a choice:
 | corner of a graph; corner of a cube, of a triangle | điểm góc; đỉnh |
 | weak gradient | gradient yếu |
 | slope | độ dốc of a graph or a piecewise linear function; hệ số góc of the line through two data points |
+| area with multiplicity; upper integral; mean shadow | diện tích tính cả số bội; tích phân trên; bóng trung bình. The shadow of a set is bóng, its projection is hình chiếu |
+| Jacobian (of a Lipschitz map); tangential derivative, tangential Jacobian | Jacobi; đạo hàm tiếp tuyến, Jacobi tiếp tuyến |
+| continuum; closed walk; junction | continuum, as in English, set in italics at the first use; đường đi khép kín; điểm nối |
+| $m$-regular (set); uniformly rectifiable | $m$-chính quy; khả trường đều. The word stands next to điểm chính quy and has another meaning, so the noun is always there |
+| dyadic cube, square, interval; neighbor | hình lập phương, hình vuông, đoạn nhị phân; hình lập phương kề, đoạn kề |
+| strip; tube; shell; net | dải; ống; vỏ cầu; mạng |
 
 Terms that the plan homes, by chapter:
 

@@ -36,7 +36,7 @@ Second-order arithmetic $\mathsf{PA}_2$ has variables for numbers and for sets o
 
 This limit cannot be removed. Girard's paper of 1971 and his thesis give an interpretation of $\mathsf{PA}_2$ in System F, in the style of Gödel's Dialectica interpretation of first-order arithmetic in System T. Each theorem of $\mathsf{PA}_2$ becomes a statement about terms of System F, and a proof of $0 = 1$ would give a term whose normal form is impossible [@girard1971; @girard1972]. This argument can be carried out in $\mathsf{PA}_2$.
 
-::: theorem thm:girsn-unprovable (Strength of Girard's theorem)
+::: theorem thm:girsn-unprovable (Strength of Girard's theorem) {lean="none: the statement needs second-order arithmetic and its consistency, which are not defined in Lean"}
 $\mathsf{PA}_2$ proves that if every term of System F is strongly normalizing, then $\mathsf{PA}_2$ is consistent. So, if $\mathsf{PA}_2$ is consistent, it does not prove @thm:girsn-girard.
 :::
 

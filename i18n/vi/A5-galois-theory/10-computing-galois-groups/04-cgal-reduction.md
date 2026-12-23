@@ -1,7 +1,7 @@
 ---
 title: Rút gọn modulo p
 source: content/A5-galois-theory/10-computing-galois-groups/04-cgal-reduction.md
-source_hash: "48a47c82"
+source_hash: "413390da"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Lấy $f = x^3 - 2$. Modulo 31, nó có ba nghiệm 4, 7 và 20, vì $4^3 = 64 \
 
 Kiểu chu trình của một hoán vị là danh sách độ dài các chu trình của nó (@def:alt-cycle-type). Viết bậc của các nhân tử của $\bar f$ theo thứ tự tăng dần. Danh sách này là *mẫu* của $f$ modulo $p$. Phép tính ở trên nói rằng nó là kiểu chu trình của hoán vị Frobenius trên các nghiệm của $\bar f$, liệt kê theo thứ tự tăng dần. **Định lý Dedekind về rút gọn modulo p** nói rằng kiểu chu trình này xuất hiện trong nhóm của $f$.
 
-::: theorem thm:cgal-dedekind (Định lý Dedekind về rút gọn modulo p)
+::: theorem thm:cgal-dedekind (Định lý Dedekind về rút gọn modulo p) {lean="none: định lý Dedekind về rút gọn modulo p không có trong Mathlib, và chứng minh của nó cần lý thuyết số đại số vượt ra ngoài tập này"}
 Cho $f \in \mathbb{Z}[x]$ monic và tách được, bậc $n$, với nhóm $G \leq S_n$ trên $\mathbb{Q}$, và cho $p$ là một số nguyên tố không chia hết $\Delta(f)$. Khi đó $G$ chứa một hoán vị có kiểu chu trình là mẫu của $f$ modulo $p$.
 :::
 
@@ -45,7 +45,7 @@ Với đa thức chia đường tròn $\Phi_n$ và một số nguyên tố $q \n
 
 Một hệ quả đầu tiên giữ một lời hứa của A4. Đa thức $x^4 + 1$ bất khả quy trên $\mathbb{Q}$, và @prop:irrt-x4-plus-1 đã chứng tỏ bằng tay rằng nó khả quy modulo mọi số nguyên tố.
 
-::: proposition prop:cgal-x4-plus-1 (Vì sao x⁴ + 1 khả quy modulo mọi số nguyên tố)
+::: proposition prop:cgal-x4-plus-1 (Vì sao x⁴ + 1 khả quy modulo mọi số nguyên tố) {lean="none: phát biểu dựa vào định lý Dedekind về rút gọn modulo p, mà Mathlib không có"}
 Nhóm của $x^4 + 1$ trên $\mathbb{Q}$ là $V_4$, không có 4-chu trình. Vậy $x^4 + 1$ khả quy modulo mọi số nguyên tố lẻ $p$. Modulo 2, nó là $(x + 1)^4$.
 :::
 

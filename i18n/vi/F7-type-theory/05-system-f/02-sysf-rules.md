@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc"
 source: content/F7-type-theory/05-system-f/02-sysf-rules.md
-source_hash: "7f083a68"
+source_hash: "1295439c"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Quy nạp theo bước rút gọn, đồng thời cho mọi $\Gamma$ và $A$. M�
 
 Phép kiểm thử `TestArithmetic` của gói kiểm tra định lý dọc theo mỗi dãy rút gọn mà nó thực hiện: mọi hạng thức của dãy rút gọn đều nhận kiểu của hạng thức đầu tiên.
 
-::: theorem thm:sysf-church-rosser (Church-Rosser cho Hệ F)
+::: theorem thm:sysf-church-rosser (Church-Rosser cho Hệ F) {lean="none: chứng minh cần phép rút gọn song song cho các hạng thức và kiểu của System F cùng các bổ đề về hai loại phép thế, một việc dài"}
 Nếu $M \twoheadrightarrow_\beta N_1$ và $M \twoheadrightarrow_\beta N_2$ thì $N_1 \twoheadrightarrow_\beta P$ và $N_2 \twoheadrightarrow_\beta P$ với một $P$ nào đó.
 :::
 
@@ -125,7 +125,7 @@ Theo phong cách Curry, các hạng thức là các λ-hạng thức thuần, v�
 $$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash M : \forall X.A}\ (X \notin \operatorname{FTV}(\Gamma)) \qquad \dfrac{\Gamma \vdash M : \forall X.A}{\Gamma \vdash M : A[X := B]} $$
 Quy nạp theo các phép suy dẫn, $\Gamma \vdash M : A$ đúng theo phong cách Curry đúng khi $M = |M'|$ với một hạng thức phong cách Church $M'$ có $\Gamma \vdash M' : A$, trong đó các biến hạng thức trong $\Gamma$ mang cùng các kiểu. Các quy tắc của phong cách Curry không được dẫn dắt bởi cú pháp: không có gì trong $M$ cho thấy hai quy tắc mới được dùng ở đâu, hay với $B$ nào. Với các kiểu đơn giản, Chương 2 đã tìm các kiểu chính bằng phép hợp nhất. Với Hệ F, không có thuật toán như vậy.
 
-::: theorem thm:sysf-wells (Wells)
+::: theorem thm:sysf-wells (Wells) {lean="none: chứng minh cần một phép quy dẫn từ bài toán bán hợp nhất, một việc dài"}
 Với các λ-hạng thức thuần $M$, việc có tồn tại $\Gamma$ và $A$ với $\Gamma \vdash M : A$ trong Hệ F phong cách Curry hay không là không quyết định được. Với $\Gamma$, $M$ và $A$ cho trước, việc $\Gamma \vdash M : A$ có đúng hay không cũng không quyết định được.
 :::
 

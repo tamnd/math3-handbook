@@ -1,7 +1,7 @@
 ---
 title: Định lý 90 của Hilbert
 source: content/A5-galois-theory/08-radicals/04-kumm-hilbert90.md
-source_hash: "cf3b893e"
+source_hash: "80b1beaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Các điểm hữu tỉ $\gamma/\bar\gamma$ của đường tròn đơn vị v�
 
 Trong đặc số $p$, phương pháp của Kummer thất bại với bậc $p$. Không có căn nguyên thủy bậc $p$ nào của đơn vị, vì $x^p - 1 = (x - 1)^p$. Chẳng hạn $\mathbb{F}_4$ là cyclic bậc 2 trên $\mathbb{F}_2$, nhưng nó không phải là $\mathbb{F}_2(\sqrt a)$, vì $0$ và $1$ là căn bậc hai của chính chúng. Dạng cộng của định lý thay thế.
 
-::: proposition prop:kumm-artin-schreier (Mở rộng Artin-Schreier)
+::: proposition prop:kumm-artin-schreier (Mở rộng Artin-Schreier) {lean="none: Mathlib không có lý thuyết Artin-Schreier"}
 Cho $K$ là một trường có đặc số $p > 0$.
 
 1. Nếu $L/K$ là Galois và cyclic bậc $p$ thì $L = K(\beta)$ với $\beta^p - \beta \in K$.

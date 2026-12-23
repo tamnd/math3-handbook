@@ -1,7 +1,7 @@
 ---
 title: Kiểu đồng nhất
 source: content/F7-type-theory/11-identity-types/02-idty-rules.md
-source_hash: "5fc6401f"
+source_hash: "be4faca2"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Cho $D\,x\,y\,p$ là kiểu $\Pi C{:}(\Pi z{:}A.\,\mathrm{Id}_A(x, z) \to \mathr
 
 Nhân kiểm tra của Chương 9 đã chấp nhận khai báo của `Id` ở trên. Hàm đệ quy nguyên thủy `Id.rec.{1}` của nó là quy nạp đường có gốc với động cơ vào `Type`, và mọi phép toán trên đường của chương này là các định nghĩa dựng trên nó.
 
-::: algorithm alg:idty-j (Kiểu đồng nhất và J trong nhân kiểm tra)
+::: algorithm alg:idty-j (Kiểu đồng nhất và J trong nhân kiểm tra) {lean="none: nhân của Chương 9 không có khai báo quy nạp, nên Id và hàm đệ quy của nó không kiểm tra được bằng nhân này"}
 Đầu vào: môi trường của @alg:cic-kernel với `Nat` và `Bool`. Đầu ra: môi trường với `Id`, hàm đệ quy nguyên thủy của nó và định nghĩa `J`, mỗi cái đều đã được kiểm tra.
 
 1. Thêm khai báo của `Id`. Nhân kiểm tra xét năm điều kiện của @def:cic-inductive và tạo ra hàm tạo kiểu, hàm tạo `Id.refl` và hàm đệ quy nguyên thủy `Id.rec.{u}`.

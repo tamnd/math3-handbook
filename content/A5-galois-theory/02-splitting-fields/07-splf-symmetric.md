@@ -88,7 +88,7 @@ for !p.IsZero() {
 
 The theorem has the consequence that Lagrange used.
 
-::: corollary cor:splf-symmetric-roots (Symmetric functions of the roots)
+::: corollary cor:splf-symmetric-roots (Symmetric functions of the roots) {lean="none: the proof is long and is left to a later pass"}
 Let $f \in K[x]$ be monic of degree $n$, and let it split over $L$ as $\prod(x - \alpha_i)$. If $p \in K[x_1, \dots, x_n]$ is symmetric, then $p(\alpha_1, \dots, \alpha_n) \in K$.
 :::
 
@@ -171,7 +171,7 @@ The resultant can be computed without the roots. The Sylvester matrix of $f = \s
 $$ S(f, g) = \begin{pmatrix} a_2 & a_1 & a_0 & 0 \\ 0 & a_2 & a_1 & a_0 \\ b_2 & b_1 & b_0 & 0 \\ 0 & b_2 & b_1 & b_0 \end{pmatrix} . $$
 Then $\operatorname{Res}(f, g) = \det S(f, g)$ (@exr:splf-sylvester). So the resultant is a polynomial in the coefficients of $f$ and $g$ with integer coefficients, and it makes sense when the coefficients lie in a ring such as $K[y]$.
 
-::: proposition prop:splf-resultant-sum (A polynomial for the sum of two roots)
+::: proposition prop:splf-resultant-sum (A polynomial for the sum of two roots) {lean="none: the product formula for the resultant of f(x) and g(y - x) is long and left to a later pass"}
 Let $f, g \in K[x]$ be monic of degrees $m$ and $n$, with roots $\alpha_1, \dots, \alpha_m$ and $\beta_1, \dots, \beta_n$. Then
 $$ h(y) = \operatorname{Res}_x\bigl(f(x), g(y - x)\bigr) = \prod_{i=1}^m\prod_{j=1}^n(y - \alpha_i - \beta_j) . $$
 It is a monic polynomial in $K[y]$ of degree $mn$, and each sum $\alpha_i + \beta_j$ is a root of it.

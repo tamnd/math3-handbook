@@ -54,7 +54,7 @@ The fundamental theorem for $\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$. Left
 
 Cyclotomic fields of different levels fit together by the gcd and the lcm.
 
-::: proposition prop:cycl-compositum (Composites and intersections of cyclotomic fields)
+::: proposition prop:cycl-compositum (Composites and intersections of cyclotomic fields) {lean="none: the proof is long and is left to a later pass"}
 Let $m, n \geq 1$, $d = \gcd(m, n)$ and $l = \operatorname{lcm}(m, n)$. Then $\mathbb{Q}(\zeta_m)\mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_l)$ and $\mathbb{Q}(\zeta_m) \cap \mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_d)$.
 :::
 
