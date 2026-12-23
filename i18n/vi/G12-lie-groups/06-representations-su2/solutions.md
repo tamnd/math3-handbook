@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:sutw-harmonics
 1. $\frac12 \cdot 5 \cdot 6 = 15 = 9 + 5 + 1$, ứng với $\mathcal{H}_4$, $|v|^2\mathcal{H}_2$ và $|v|^4\mathcal{H}_0$.
 2. $L(x^2) = 2$ và $L|v|^2 = 6$. Vậy $x^2 = \big( x^2 - \frac13|v|^2 \big) + \frac13|v|^2$.
-3. Có, một đa thức sai khác một hằng số nhân, vì trọng $0$ xuất hiện một lần trong $V_8$. Nó là $35z^4 - 30z^2|v|^2 + 3|v|^4$. Trên mặt cầu, đây là hàm $f_4$ của @ex:sutw-sum sai khác một hằng số nhân.
+3. Có, đúng một đa thức, sai khác một hằng số nhân, vì trọng $0$ xuất hiện một lần trong $V_8$. Nó là $35z^4 - 30z^2|v|^2 + 3|v|^4$. Trên mặt cầu, đây là hàm $f_4$ của @ex:sutw-sum sai khác một hằng số nhân.
 :::
 
 ::: answer chk:sutw-wigner
@@ -80,7 +80,7 @@ $\chi_3 = \sin\pi/\sin\frac\pi4 = 0$. Từ các trọng $3, 1, -1, -3$ ta đư�
 :::
 
 ::: solution exr:sutw-descend
-Đúng các $V_m$ với $m$ chẵn (@thm:sutw-irreducible): phần tử $-1$ phải tác động như $1$, và nó tác động lên $V_m$ bởi $(-1)^m$. Trên $V_m \otimes V_n$, nó tác động bởi $(-1)^{m+n}$. Vậy $V_1 \otimes V_1 = V_2 \oplus V_0$ là một biểu diễn của $SO(3)$, còn $V_1 \otimes V_2 = V_3 \oplus V_1$ thì không.
+Đó chính là các $V_m$ với $m$ chẵn (@thm:sutw-irreducible): phần tử $-1$ phải tác động như $1$, và nó tác động lên $V_m$ bởi $(-1)^m$. Trên $V_m \otimes V_n$, nó tác động bởi $(-1)^{m+n}$. Vậy $V_1 \otimes V_1 = V_2 \oplus V_0$ là một biểu diễn của $SO(3)$, còn $V_1 \otimes V_2 = V_3 \oplus V_1$ thì không.
 :::
 
 ::: solution exr:sutw-trace
@@ -167,7 +167,7 @@ là các số nguyên $\ge 0$. Đa thức này có bậc $a$ theo $z$, bậc $b$
 :::
 
 ::: solution exr:sutw-hermite
-Theo @cor:sutw-multiplicity, chỉ cần so sánh các đặc trưng trên $d(t)$, nên ta đếm các trọng. $\operatorname{Sym}^n V_m$ có cơ sở gồm các tích $p_{i_1}p_{i_2}\cdots p_{i_n}$ với $m \ge i_1 \ge \dots \ge i_n \ge 0$. Trọng của tích này là $\sum_k (m - 2i_k) = mn - 2(i_1 + \dots + i_n)$. Các số $i_1 \ge \dots \ge i_n$ tạo thành một phân hoạch của tổng $s$ của chúng với nhiều nhất $n$ phần, mỗi phần nhiều nhất là $m$. Vậy trọng $mn - 2s$ xuất hiện đúng bằng số lần có các phân hoạch như vậy.
+Theo @cor:sutw-multiplicity, chỉ cần so sánh các đặc trưng trên $d(t)$, nên ta đếm các trọng. $\operatorname{Sym}^n V_m$ có cơ sở gồm các tích $p_{i_1}p_{i_2}\cdots p_{i_n}$ với $m \ge i_1 \ge \dots \ge i_n \ge 0$. Trọng của tích này là $\sum_k (m - 2i_k) = mn - 2(i_1 + \dots + i_n)$. Các số $i_1 \ge \dots \ge i_n$ tạo thành một phân hoạch của tổng $s$ của chúng với nhiều nhất $n$ phần, mỗi phần nhiều nhất là $m$. Vậy trọng $mn - 2s$ xuất hiện với số lần đúng bằng số các phân hoạch như vậy.
 
 Với $\operatorname{Sym}^m V_n$, ta đếm các phân hoạch của $s$ với nhiều nhất $m$ phần, mỗi phần nhiều nhất là $n$. Vẽ một phân hoạch thành các hàng ô và đổi chỗ các hàng và các cột. Đây là một song ánh giữa hai tập, và $s$ không đổi. Vậy mỗi trọng xuất hiện với số lần như nhau. (Các phân hoạch này cũng xuất hiện trong @exr:sltw-partitions-in-a-box.)
 :::
@@ -181,7 +181,7 @@ Nó có bậc $a$ theo $z$ và bậc $b$ theo $w$, vì $M - (b - r) + r = a$. Nh
 $$ \ell^M = \sum_j \binom Mj \sigma^{M-j}\tau^jz_2^{M-j}(-z_1)^j = \sum_j \sigma^{M-j}\tau^j \, \frac{M!}{\sqrt{(M-j)!\,j!}} \, p_j . $$
 Ta cũng khai triển $\Phi(\ell^M)$. Ta lấy $\tau$ từ $x$ nhân tử của $\ell(z)^{a-r}$ và từ $j - x$ nhân tử của $\ell(w)^{b-r}$, và ta viết
 $$ (z_1w_2 - z_2w_1)^r = \sum_s \binom rs (-1)^s(-z_1)^sw_2^s \, z_2^{r-s}(-w_1)^{r-s} . $$
-Lũy thừa của $-z_1$ là $i = x + s$, và lũy thừa của $-w_1$ là $j - x + r - s = j + r - i = k$. Đơn thức $z_2^{a-i}(-z_1)^i$ là $\sqrt{(a-i)!\,i!}\,p_i$, và điều tương tự đúng với $w$. Ta so sánh các hệ số của $\sigma^{M-j}\tau^j$. Hệ số của $p_i \otimes p_k$ trong $\Phi(p_j)$ là
+Số mũ của $-z_1$ là $i = x + s$, và số mũ của $-w_1$ là $j - x + r - s = j + r - i = k$. Đơn thức $z_2^{a-i}(-z_1)^i$ là $\sqrt{(a-i)!\,i!}\,p_i$, và điều tương tự đúng với $w$. Ta so sánh các hệ số của $\sigma^{M-j}\tau^j$. Hệ số của $p_i \otimes p_k$ trong $\Phi(p_j)$ là
 $$ \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} . $$
 
 *Chuẩn.* $\Phi^*\Phi$ là một $G$-ánh xạ của $V_M$, nên nó là một số $\nu^2$, và $|\Phi(p_j)| = \nu$ với mọi $j$. Với $j = 0$, chỉ $s = i$ và $k = r - i$ cho một số hạng. Vậy

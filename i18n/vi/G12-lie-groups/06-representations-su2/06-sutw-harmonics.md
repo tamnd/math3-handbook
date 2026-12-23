@@ -23,7 +23,7 @@ Các đa thức điều hòa trên mặt cầu, mỗi hàng cho một bậc $l =
 ::: theorem thm:sutw-harmonics (Các đa thức điều hòa)
 1. $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{H}_{l-2} \oplus |v|^4\mathcal{H}_{l-4} \oplus \cdots$, ở đó số hạng cuối là $|v|^l\mathcal{H}_0$ hoặc $|v|^{l-1}\mathcal{H}_1$.
 2. $\dim\mathcal{H}_l = 2l + 1$, và $\mathcal{H}_l$ bất khả quy dưới $SO(3)$ và đẳng cấu với $V_{2l}$.
-3. Phép thu hẹp từ $\mathcal{H}_l$ vào $S^2$ là đơn ánh. Với $k \ne l$, các thu hẹp của $\mathcal{H}_k$ và $\mathcal{H}_l$ trực giao trong $L^2(S^2)$. Tổng của chúng trên mọi $l$ trù mật, nên mỗi $f \in L^2(S^2)$ có một khai triển duy nhất $f = \sum_l f_l$ với $f_l \in \mathcal{H}_l$, hội tụ trong $L^2$.
+3. Phép thu hẹp các đa thức của $\mathcal{H}_l$ lên $S^2$ là đơn ánh. Với $k \ne l$, các thu hẹp của $\mathcal{H}_k$ và $\mathcal{H}_l$ trực giao trong $L^2(S^2)$. Tổng của chúng trên mọi $l$ trù mật, nên mỗi $f \in L^2(S^2)$ có một khai triển duy nhất $f = \sum_l f_l$ với $f_l \in \mathcal{H}_l$, hội tụ trong $L^2$.
 :::
 
 ::: proof
@@ -69,7 +69,7 @@ $$ \sum_k \langle Y_k(v), u \rangle Y_k(v) = \sum_k \langle \mathbf{e}_k, v \tim
 Ta lấy $u = \operatorname{grad} f$ và được $\operatorname{grad} f = \sum_k (Y_kf)Y_k$. Dòng của $Y_k$ bảo toàn dạng diện tích, nên $\operatorname{div} Y_k = 0$ (@eq:stk-divergence). Quy tắc tích $\operatorname{div}(hY) = Yh + h\operatorname{div} Y$ suy ra từ @eq:stk-divergence-chart. Vậy $L_Sf = \operatorname{div}\operatorname{grad} f = \sum_k Y_k(Y_kf) = Cf$.
 :::
 
-Một dạng bất biến khác làm số này thay đổi một hằng số nhân. Dạng vết $\operatorname{tr}(XY)$ cho phần tử $c = -2C$ của @eq:sltw-c, với giá trị $\frac12m(m + 2)$.
+Với một dạng bất biến khác, số này được nhân với một hằng số. Dạng vết $\operatorname{tr}(XY)$ cho phần tử $c = -2C$ của @eq:sltw-c, với giá trị $\frac12m(m + 2)$.
 
 ::: check chk:sutw-harmonics
 1. Tìm số chiều của không gian các đa thức thuần nhất bậc $4$ trên $\mathbb{R}^3$ và của các phần bất khả quy của nó.

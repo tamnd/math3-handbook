@@ -9,7 +9,7 @@ reviewed_by: ""
 Một vật rắn bị kéo giãn một chút. Tại mỗi điểm, sự thay đổi hình dạng là một dạng toàn phương theo ba tọa độ, $Q = ax^2 + by^2 + cz^2 + 2dyz + 2ezx + 2fxy$, với sáu hệ số. Nếu bạn quay các trục, cả sáu số đều thay đổi. Nhưng chúng không trộn vào nhau một cách tùy ý. Tổng $a + b + c$ không đổi, và ở bậc nhất nó đo sự thay đổi thể tích. Phần còn lại của dạng, $Q - \frac13(a + b + c)(x^2 + y^2 + z^2)$, có năm hệ số tự do, và các hệ số này chỉ trộn lẫn với nhau (@fig:sutw-opening).
 
 ::: figure fig:sutw-opening {fig=g12-sutw-opening width=1.0}
-Elipxoit $\frac32x^2 + y^2 + \frac12z^2 = 1$ và hai phần của dạng toàn phương của nó. Phần thứ nhất là $x^2 + y^2 + z^2$, không phép quay nào làm nó thay đổi. Phần thứ hai là $\frac12(x^2 - z^2)$, có vết $0$. Trên phần tô đậm của mặt cầu, nó dương.
+Mặt ellipsoid $\frac32x^2 + y^2 + \frac12z^2 = 1$ và hai phần của dạng toàn phương của nó. Phần thứ nhất là $x^2 + y^2 + z^2$, không phép quay nào làm nó thay đổi. Phần thứ hai là $\frac12(x^2 - z^2)$, có vết $0$. Trên phần tô đậm của mặt cầu, nó dương.
 :::
 
 Vậy sáu số tách thành một và năm. Năm số ấy có thể tách tiếp không? Mục 6.1 chỉ ra rằng không. Sau đó ta đặt câu hỏi tổng quát. Các phép quay tác động lên một không gian vectơ, chẳng hạn lên các dạng bậc ba hoặc lên các hàm trên một mặt cầu. Không gian đó tách thành các phần nhỏ nhất nào?

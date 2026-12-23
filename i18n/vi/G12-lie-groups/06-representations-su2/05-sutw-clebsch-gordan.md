@@ -16,7 +16,7 @@ $\Omega(gP) = g(\Omega P)$ với mọi $g \in SL(2, \mathbb{C})$ và mọi đa t
 ::: proof
 Cho $h = g^{-1}$. Quy tắc dây chuyền cho $\frac{\partial}{\partial z_i}P(hz, hw) = \sum_k h_{ki}\frac{\partial P}{\partial z_k}(hz, hw)$, và tương tự với $w$. Vậy
 $$ \Omega(gP)(z, w) = \sum_{k,l} (h_{k1}h_{l2} - h_{k2}h_{l1}) \frac{\partial^2 P}{\partial z_k\,\partial w_l}(hz, hw) . $$
-Biểu thức trong ngoặc bằng $0$ khi $k = l$, bằng $\det h$ khi $(k, l) = (1, 2)$ và bằng $-\det h$ khi $(2, 1)$. Vì $\det h = 1$, tổng là $(\Omega P)(hz, hw)$.
+Biểu thức trong ngoặc bằng $0$ khi $k = l$, bằng $\det h$ khi $(k, l) = (1, 2)$ và bằng $-\det h$ khi cặp này là $(2, 1)$. Vì $\det h = 1$, tổng là $(\Omega P)(hz, hw)$.
 :::
 
 Với $0 \le r \le \min(m, n)$, ta áp dụng $\Omega$ lên $P$ đúng $r$ lần rồi đặt $w = z$:

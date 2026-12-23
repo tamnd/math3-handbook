@@ -34,7 +34,7 @@ Tích vô hướng trên $V_m$ mà $p_0, \dots, p_m$ là một cơ sở trực c
 :::
 
 ::: proof
-Theo @eq:sutw-ladder, $H$ tự liên hợp và $E^* = F$. Một ma trận trong $\mathfrak{su}(2)$ là $X = isH + \beta E - \bar\beta F$ với $s \in \mathbb{R}$ và $\beta \in \mathbb{C}$. Vậy $X^* = -isH + \bar\beta F - \beta E = -X$ trên $V_m$. Do đó $\exp X$ tác động bởi một ánh xạ unita. Các hàm mũ sinh ra nhóm liên thông $SU(2)$ (@lem:lgp-generated).
+Theo @eq:sutw-ladder, $H$ tự liên hợp và $E^* = F$. Một ma trận trong $\mathfrak{su}(2)$ là $X = isH + \beta E - \bar\beta F$ với $s \in \mathbb{R}$ và $\beta \in \mathbb{C}$. Vậy $X^* = -isH + \bar\beta F - \beta E = -X$ trên $V_m$. Do đó $\exp X$ tác động bởi một ánh xạ unita. Ảnh của ánh xạ mũ sinh ra nhóm liên thông $SU(2)$ (@lem:lgp-generated).
 :::
 
 ## Phân loại

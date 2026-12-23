@@ -20,7 +20,7 @@ Nhóm $G$ gồm các phép quay của một hình lập phương có $24$ phần
 | $V_6$ | $7$ | $-1$ | $1$ | $-1$ | $3$ |
 | $V_8$ | $9$ | $1$ | $0$ | $1$ | $4$ |
 
-Theo @cor:chor-multiplicity, trung bình của $\chi^2$ là tổng các bình phương của các bội. Với các giá trị $1$, $2$, $3$, tổng này cho biết số các phần, và mọi phần đều khác nhau. Vậy $V_2$ vẫn bất khả quy (@thm:chor-irreducibility), giống như $V_0$, $V_4$ có hai phần và $V_6$ có ba phần. Các phần của $V_4 = \mathcal{H}_2$ là không gian sinh bởi $x^2 - y^2$ và $y^2 - z^2$ và không gian sinh bởi $xy$, $yz$ và $zx$, nên $5 = 2 + 3$.
+Theo @cor:chor-multiplicity, trung bình của $\chi^2$ là tổng các bình phương của các bội. Với các giá trị $1$, $2$, $3$, tổng này cho biết số các phần, và mọi phần đều khác nhau. Vậy $V_2$, giống như $V_0$, vẫn bất khả quy (@thm:chor-irreducibility), còn $V_4$ có hai phần và $V_6$ có ba phần. Các phần của $V_4 = \mathcal{H}_2$ là không gian sinh bởi $x^2 - y^2$ và $y^2 - z^2$ và không gian sinh bởi $xy$, $yz$ và $zx$, nên $5 = 2 + 3$.
 
 Với $V_8$, giá trị $4$ có thể là bốn phần khác nhau hoặc một phần xuất hiện hai lần. Trung bình của $\chi$ là số chiều của không gian các vectơ được giữ cố định. Với $V_8$, nó là $\frac{1}{24}(9 + 6 + 0 + 9) = 1$, nên một phần có bội $1$, và có bốn phần khác nhau. Vectơ được giữ cố định trong $V_8 = \mathcal{H}_4$ là
 $$ x^4 + y^4 + z^4 - \tfrac35(x^2 + y^2 + z^2)^2 , $$ {#eq:sutw-cube}

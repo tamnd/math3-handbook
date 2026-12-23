@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các phép quay của $\mathbb{R}^3$ là các ma trận thực. Ta có thể chọn một cơ sở của $\mathbb{C}^2$ trong đó mọi phần tử của $SU(2)$ cũng là các ma trận thực không? Không: một nhóm compact gồm các ma trận thực $2 \times 2$ liên hợp với một nhóm con của $O(2)$, có số chiều $1$, còn $SU(2)$ có số chiều $3$. Với các biểu diễn khác, ta dùng các dạng song tuyến tính.
+Các phép quay của $\mathbb{R}^3$ là các ma trận thực. Ta có thể chọn một cơ sở của $\mathbb{C}^2$ trong đó mọi phần tử của $SU(2)$ cũng là các ma trận thực không? Không: một nhóm compact gồm các ma trận thực $2 \times 2$, sai khác một phép liên hợp, nằm trong $O(2)$, và nhóm này có số chiều $1$, còn $SU(2)$ có số chiều $3$. Với các biểu diễn khác, ta dùng các dạng song tuyến tính.
 
 ::: definition def:sutw-type (Kiểu)
 Cho $V$ là một biểu diễn phức bất khả quy của một nhóm $G$ có số chiều hữu hạn. **Kiểu của biểu diễn tự đối ngẫu** $V$ là

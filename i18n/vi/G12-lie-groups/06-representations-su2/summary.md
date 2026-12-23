@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- $SU(2)$ có, với mỗi $m \ge 0$, một biểu diễn bất khả quy $V_m$ có số chiều $m + 1$, trên các đa thức thuần nhất bậc $m$ của hai biến. $V_m$ là một biểu diễn của $SO(3)$ đúng với các $m$ chẵn (@thm:sutw-irreducible).
+- $SU(2)$ có, với mỗi $m \ge 0$, một biểu diễn bất khả quy $V_m$ có số chiều $m + 1$, trên các đa thức thuần nhất bậc $m$ của hai biến. $V_m$ là một biểu diễn của $SO(3)$ đúng khi $m$ chẵn (@thm:sutw-irreducible).
 - Đặc trưng của $V_m$ tại $d(t)$ là $\sin((m+1)t)/\sin t$, và $d(t)$ là phép xoay góc $2t$. Một hàm lớp có trung bình $\frac2\pi\int_0^\pi f(t)\sin^2 t \, dt$ (@thm:sutw-integration).
 - Các $\chi_m$ trực chuẩn và đầy đủ (@thm:sutw-complete). Đặc trưng xác định biểu diễn.
 - $V_m \otimes V_n = V_{m+n} \oplus V_{m+n-2} \oplus \dots \oplus V_{|m-n|}$, với các ánh xạ tường minh $T_r$ (@thm:sutw-clebsch-gordan).

@@ -63,8 +63,8 @@ Ta không cần tích phân nào để tìm $a_m$. Viết $\chi_V(d(t)) = \sum_k
 $$ a_m = n_m - n_{m+2} . $$ {#eq:sutw-count}
 Đây là @eq:sltw-multiplicity trong ngôn ngữ của các nhóm.
 
-::: example ex:sutw-forms (Dạng bậc hai và dạng bậc ba)
-Không gian các dạng toàn phương trên $\mathbb{R}^3$ với hệ số phức là $\operatorname{Sym}^2 V_2$, vì $V_2$ là không gian các hàm tuyến tính. Các tích của các trọng $2, 0, -2$ có các trọng $4, 2, 0, 0, -2, -4$. Vậy không gian đó là $V_4 \oplus V_0$, với $6 = 5 + 1$ như trong @prop:sutw-five. Với các dạng bậc ba, các trọng $6, 4, 2, 0$ xuất hiện $1, 1, 2, 2$ lần. Vậy không gian đó là $V_6 \oplus V_2$, và $10 = 7 + 3$.
+::: example ex:sutw-forms (Dạng toàn phương và dạng bậc ba)
+Không gian các dạng toàn phương trên $\mathbb{R}^3$ với hệ số phức là $\operatorname{Sym}^2 V_2$, vì $V_2$ là không gian các hàm tuyến tính. Các tích của hai vectơ trọng có trọng $2, 0, -2$ có các trọng $4, 2, 0, 0, -2, -4$. Vậy không gian đó là $V_4 \oplus V_0$, với $6 = 5 + 1$ như trong @prop:sutw-five. Với các dạng bậc ba, các trọng $6, 4, 2, 0$ xuất hiện $1, 1, 2, 2$ lần. Vậy không gian đó là $V_6 \oplus V_2$, và $10 = 7 + 3$.
 :::
 
 ::: check chk:sutw-characters
