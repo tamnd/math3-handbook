@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:hrs-necessary
-1. Only for $n = 1$. The equation $\frac{n+3}{2(n+1)} = \frac{n+1}{2n}$ gives $n^2 + 3n = n^2 + 2n + 1$.
+1. For no $n \ge 2$. The equation $\frac{n+3}{2(n+1)} = \frac{n+1}{2n}$ gives $n^2 + 3n = n^2 + 2n + 1$, so $n = 1$.
 2. The thickness is $\delta^4$, so the tube has the sides $\delta^{-1}$ and $\delta^{-4}$. The condition $\delta \cdot \delta^{-5/p'} \le C \delta^{1/2}$ gives $p' \ge 10$.
 3. We replace $g = 1_{S_\delta}$ by $e^{-2\pi i x_0 \cdot \xi} 1_{S_\delta}(\xi)$.
 :::
@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:hrs-paraboloid
 1. $a = \frac12$, $q = 4$ and $q' = \frac43$.
-2. The solution does not exist for $t < 0$, and the operators for $t > 0$ are not unitary. For $t > 0$ the bound is still true: @eq:hrs-one-time holds with another constant, and the square in @eq:hrs-square contains the operator for the time $t + s \ge |t - s|$.
+2. The solution does not exist for $t < 0$, and the operators for $t > 0$ are not unitary. For $t > 0$ the bound is still true: @eq:hrs-one-time holds with the same constant, and the square in @eq:hrs-square contains the operator for the time $t + s \ge |t - s|$.
 3. Only for $f = 0$. Otherwise the integral over all $t$ is infinite.
 :::
 
@@ -81,7 +81,7 @@ Let $h \in \mathcal{S}(\mathbb{R})$ with $\int h = 1$, and let $g \in \mathcal{S
 :::
 
 ::: solution exr:hrs-tt-star
-*1 implies 2.* Let $g \in L^2(\mu)$. By @eq:hrs-duality and 1, $\big| \int f \, \overline{Eg} \, dx \big| = \big| \int \hat f \, \overline g \, d\mu \big| \le A \lVert f \rVert_p \lVert g \rVert_{L^2(\mu)}$ for $f \in \mathcal{S}(\mathbb{R}^n)$. Let $f$ be a simple function that is $0$ outside a set of finite measure. There are $f_k \in \mathcal{S}(\mathbb{R}^n)$ with $f_k \to f$ in $L^1$ and in $L^p$. The function $Eg$ is bounded, so the inequality holds for $f$ too. Then @lem:hip-converse gives $\lVert Eg \rVert_{p'} \le A \lVert g \rVert_{L^2(\mu)}$.
+*1 implies 2.* This is @eq:hrs-dual-bounds for $q = 2$.
 
 *2 implies 1 and 3.* Let $f \in \mathcal{S}(\mathbb{R}^n)$. The function $Rf$ is bounded, so it is in $L^2(\mu)$. We put $g = Rf$ in @eq:hrs-duality:
 $$ \lVert Rf \rVert_{L^2(\mu)}^2 = \int f \, \overline{E(Rf)} \, dx \le \lVert f \rVert_p \, \lVert E(Rf) \rVert_{p'} \le A \, \lVert f \rVert_p \, \lVert Rf \rVert_{L^2(\mu)} . $$
@@ -93,7 +93,7 @@ We divide and get 1. Then $\lVert f * \check\mu \rVert_{p'} = \lVert E(Rf) \rVer
 ::: solution exr:hrs-constant
 By symmetry $E1 = \hat\sigma$. It is bounded and radial. For large $r = |x|$ @eq:hos-sphere gives $|E1(x)| \le C r^{-(n-1)/2}$. So $\int |E1|^q \, dx$ is finite if $\int_1^\infty r^{n-1-q(n-1)/2} \, dr$ is, and this holds for $q > \frac{2n}{n-1}$.
 
-Now let $q \le \frac{2n}{n-1}$. In each interval of length $\frac12$ there is an interval of length $\frac16$ on which $|{\cos(2\pi r - \frac{\pi(n-1)}{4})}| \ge \frac{\sqrt3}{2}$. For $r \ge r_0$ the error term is at most $\frac12 r^{-(n-1)/2}$, so $|E1| \ge r^{-(n-1)/2}$ on these intervals. Hence the integral is at least $c \sum_{j \ge j_0} j^{n-1-q(n-1)/2}$, and this sum diverges because the exponent is at least $-1$.
+Now let $q \le \frac{2n}{n-1}$. In each interval of length $\frac12$ the set where $|{\cos(2\pi r - \frac{\pi(n-1)}{4})}| \ge \frac{\sqrt3}{2}$ has the measure $\frac16$. For $r \ge r_0$ the error term is at most $\frac12 r^{-(n-1)/2}$, so $|E1| \ge r^{-(n-1)/2}$ on these sets. Hence the integral is at least $c \sum_{j \ge j_0} j^{n-1-q(n-1)/2}$, and this sum diverges because the exponent is at least $-1$.
 :::
 
 ::: solution exr:hrs-knapp
@@ -132,7 +132,7 @@ We use the coordinates $\xi = (r\cos\theta, r\sin\theta, r)$, in which $d\sigma 
 $$ \hat\mu(x) = \int_1^2 e^{-2\pi i r x_3} \Big( \int_0^{2\pi} e^{-2\pi i r|x'| \cos(\theta - \alpha)} \, \psi \, d\theta \Big) \sqrt2 \, r \, dr . $$
 For each $\theta$ one of $|{\sin(\theta - \alpha)}|$ and $|{\cos(\theta - \alpha)}|$ is at least $\frac{1}{\sqrt2}$. So we can cut $[0, 2\pi]$ into at most $10$ intervals. On each of them the second derivative of the phase is at least $\frac{1}{\sqrt2}$ in modulus, or the first one is, and is monotone. By @prop:hos-amplitude the inner integral is at most $C|x'|^{-1/2}$ for $|x'| \ge 1$, with $C$ independent of $r$ and $\alpha$. This proves the claim for $|x_3| \le 2|x'|$. The normals of the cone are the multiples of $(\cos\theta, \sin\theta, -1)$. So no unit vector with $|x_3| \ge 2|x'|$ is normal to $S$, and there part 2 of @thm:hos-surface-decay gives a bound by each power of $|x|$.
 
-*The method.* The cone is a graph over the first two variables. The slices $x_3 = t$ have the norms $C$ on $L^2(\mathbb{R}^2)$ and $C|t|^{-1/2}$ from $L^1$ to $L^\infty$. With $\frac1p = \frac{1 + \theta}{2}$ the norm from $L^p$ to $L^{p'}$ is $C|t|^{-\theta/2}$, and @thm:hip-hls needs $1 - \frac\theta2 = \frac1p - \frac{1}{p'} = \theta$. So $\theta = \frac23$, $p = \frac65$ and $p' = 6$, as for the circle in the plane. Also $p < \frac{1}{\theta} = \frac32$. So the bound holds for $1 \le p \le \frac65$. The cone is flat along its lines, and a box with the sides $1$, $\delta$ and $\delta^2$ around a line shows as in @exr:hrs-knapp that no larger $p$ is possible.
+*The method.* The cone is a graph over the first two variables. The slices $x_3 = t$ have the norms $C$ on $L^2(\mathbb{R}^2)$ and $C|t|^{-1/2}$ from $L^1$ to $L^\infty$. With $\frac1p = \frac{1 + a}{2}$ the norm from $L^p$ to $L^{p'}$ is $C|t|^{-a/2}$, and @thm:hip-hls needs $1 - \frac a2 = \frac1p - \frac{1}{p'} = a$. So $a = \frac23$, $p = \frac65$ and $p' = 6$, as for the circle in the plane. Also $p < \frac{1}{a} = \frac32$. So the bound holds for $1 \le p \le \frac65$. The cone is flat along its lines, and a box with the sides $1$, $\delta$ and $\delta^2$ around a line shows as in @exr:hrs-knapp that no larger $p$ is possible.
 :::
 
 ::: solution exr:hrs-equal
@@ -188,7 +188,11 @@ This is finite if $\varepsilon < a - \max(a(p), 0)$. The bounds for $p \le 2$ fo
 :::
 
 ::: solution exr:hrs-compute
-The program `examples/N13/restriction` lists the points $k$ by $|k|^2$ and applies @alg:hrs-energy. For each $R$ with $N(R) > 0$ the result is equal to $3 - \frac{3}{N(R)}$, as @exr:hrs-equal says. The largest number of points is $48$. It occurs for $R = 5525 = 5^2 \cdot 13 \cdot 17$ and for $R = 9425 = 5^2 \cdot 13 \cdot 29$. The largest value is $3 - \frac{3}{48} = 2.9375$. It is the largest one among sums with all coefficients equal to $1$. Other coefficients can give larger values.
+The program `examples/N13/restriction` lists the points $k$ by $|k|^2$ and applies @alg:hrs-energy. For each $M$ with $N(M) > 0$ the result is equal to $3 - \frac{3}{N(M)}$, as @exr:hrs-equal says. The largest number of points is $48$. It occurs for $M = 5525 = 5^2 \cdot 13 \cdot 17$ and for $M = 9425 = 5^2 \cdot 13 \cdot 29$. The largest value is $3 - \frac{3}{48} = 2.9375$.
+
+No other coefficients give more on a circle around $0$ with $N$ points. Let $A = \sum_k |c_k|^2$. For each of the $\frac N2$ pairs $\{k, -k\}$ let $s = |c_k|^2 + |c_{-k}|^2$ and $g = |c_k| |c_{-k}|$, so $g \le \frac s2$. The sum of $s$ over the pairs is $A$. In the proof of @thm:hrs-zygmund the sums $m \ne 0$ give at most $2A^2 - \sum_k |c_k|^4 - 4 \sum g^2 = 2A^2 - \sum s^2 - 2 \sum g^2$, and $|b_0| \le 2 \sum g$. So
+$$ \lVert P \rVert_4^4 \le 2A^2 - \sum s^2 - 2 \sum g^2 + 4 \Big( \sum g \Big)^2 . $$
+The right side grows with each $g$. We put $g = \frac s2$ and use $\sum s^2 \ge \frac2N A^2$. This gives $\lVert P \rVert_4^4 \le 3A^2 - \frac32 \sum s^2 \le (3 - \frac3N) A^2$. For all circles together the number $3$ is still the best one, because $3 - \frac3N$ tends to $3$.
 :::
 
 ::: solution exr:hrs-lean

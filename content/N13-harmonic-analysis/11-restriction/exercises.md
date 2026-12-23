@@ -67,7 +67,7 @@ Let $n = 2$. Suppose that $B_1^a$ is bounded on $L^4(\mathbb{R}^2)$ for every $a
 :::
 
 ::: exercise exr:hrs-compute {level=2 compute=true}
-For $1 \le R \le 10^4$ let $N(R)$ be the number of integer points on the circle $|k|^2 = R$. Compute $\lVert P \rVert_4^4 / \lVert P \rVert_2^4$ for all these circles with all coefficients equal to $1$, and compare with $3 - \frac3N$. What is the largest value, and for which $R$?
+For $1 \le M \le 10^4$ let $N(M)$ be the number of integer points on the circle $|k|^2 = M$. Compute $\lVert P \rVert_4^4 / \lVert P \rVert_2^4$ for all these circles with all coefficients equal to $1$, and compare with $3 - \frac3N$. What is the largest value, and for which $M$? Can other coefficients give a larger value on one of these circles?
 :::
 
 ::: exercise exr:hrs-lean {level=2 lean=true}

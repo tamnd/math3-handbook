@@ -12,17 +12,17 @@ $$ E1(x) = \hat\sigma(x) = \frac{2 \sin(2\pi |x|)}{|x|} . $$ {#eq:hrs-constant}
 In polar coordinates $\int |E1|^q \, dx$ is a multiple of $\int_0^\infty r^{2-q} |{\sin(2\pi r)}|^q \, dr$. This is finite if and only if $q > 3$. So $E$ does not map $L^\infty(\sigma)$ to $L^3(\mathbb{R}^3)$.
 :::
 
-In $\mathbb{R}^n$ the asymptotic formula @eq:hos-sphere gives in the same way that $E1 \in L^q$ if and only if $q > \frac{2n}{n-1}$ (@exr:hrs-constant). For the restriction to the sphere this is the condition $p' > \frac{2n}{n-1}$, that is, $p < \frac{2n}{n+1}$, for each exponent $q$ on the sphere.
+In $\mathbb{R}^n$ the asymptotic formula @eq:hos-sphere gives in the same way that $E1 \in L^q$ if and only if $q > \frac{2n}{n-1}$ (@exr:hrs-constant). By @eq:hrs-dual-bounds a bound for the restriction to the sphere needs $E1 \in L^{p'}$. This is the condition $p' > \frac{2n}{n-1}$, that is, $p < \frac{2n}{n+1}$, for each exponent $q$ on the sphere.
 
 ## A small cap
 
-The second test is the indicator function of a small cap. For $\delta > 0$ let $S_\delta$ be the part of the unit sphere within the distance $\delta$ of a point $\xi_0$. It has the diameter $2\delta$, but its thickness in the direction $\xi_0$ is only $\frac{\delta^2}{2}$. The waves $e^{2\pi i x \cdot \xi}$ with $\xi \in S_\delta$ are almost in phase as long as $x$ is in the dual tube (@fig:hrs-knapp). Up to constants, this tube has the length $\delta^{-2}$ in the direction $\xi_0$ and the width $\delta^{-1}$.
+The second test is the indicator function of a small cap. For $\delta > 0$ let $S_\delta$ be the part of the unit sphere within the distance $\delta$ of a point $\xi_0$. Its diameter is about $2\delta$, but its thickness in the direction $\xi_0$ is only $\frac{\delta^2}{2}$. The waves $e^{2\pi i x \cdot \xi}$ with $\xi \in S_\delta$ are almost in phase as long as $x$ is in the dual tube (@fig:hrs-knapp). Up to constants, this tube has the length $\delta^{-2}$ in the direction $\xi_0$ and the width $\delta^{-1}$.
 
 ::: figure fig:hrs-knapp {fig=n13-hrs-knapp width=0.95}
 A cap of radius $\delta$ on the unit circle (left) and its dual tube (right), for $\delta = \frac12$. The thickness of the cap is $\frac{\delta^2}{2} = \frac18$. The sides of the tube are in the ratio of $\delta^{-1} = 2$ to $\delta^{-2} = 4$. The narrow side of the cap has the direction of the long side of the tube.
 :::
 
-Let us write $x = x' + s \xi_0$ with $x' \perp \xi_0$, and suppose that $|x'| \le \frac{1}{12\delta}$ and $|s| \le \frac{1}{6\delta^2}$. Then $|x \cdot (\xi - \xi_0)| \le |x'| \, \delta + |s| \, \frac{\delta^2}{2} \le \frac16$ for $\xi \in S_\delta$. So the real part of $e^{2\pi i x \cdot (\xi - \xi_0)}$ is at least $\frac12$, and
+Let us write $x = x' + t \xi_0$ with $x' \perp \xi_0$, and suppose that $|x'| \le \frac{1}{12\delta}$ and $|t| \le \frac{1}{6\delta^2}$. Then $|x \cdot (\xi - \xi_0)| \le |x'| \, \delta + |t| \, \frac{\delta^2}{2} \le \frac16$ for $\xi \in S_\delta$. So the real part of $e^{2\pi i x \cdot (\xi - \xi_0)}$ is at least $\frac12$, and
 $$ |E 1_{S_\delta}(x)| = \Big| \int_{S_\delta} e^{2\pi i x \cdot (\xi - \xi_0)} \, d\sigma(\xi) \Big| \ge \tfrac12 \, \sigma(S_\delta) \ge c \, \delta^{n-1} . $$ {#eq:hrs-knapp}
 The volume of the tube is $c \, \delta^{-(n-1)} \, \delta^{-2} = c \, \delta^{-(n+1)}$. Suppose that $\lVert Eg \rVert_{s} \le C \lVert g \rVert_{L^2(\sigma)}$ for some $s < \infty$. For $g = 1_{S_\delta}$ this gives $\delta^{n-1} \, \delta^{-(n+1)/s} \le C \delta^{(n-1)/2}$. We let $\delta \to 0$ and get $\frac{n+1}{s} \le \frac{n-1}{2}$. This is the **Knapp example**. The same test works for the restriction operator, for each surface and each exponent on it.
 
@@ -40,7 +40,7 @@ We draw the two conditions in the square of the points $(\frac1p, \frac1q)$, see
 The points $(\frac1p, \frac1q)$ for the unit sphere, $n = 2$ (left) and $n = 3$ (right). The slanted line is equality in @eq:hrs-knapp-condition, and the dashed vertical line is $\frac1p = \frac{n+1}{2n}$. The dark region is proved in this chapter. The light strip for $n = 3$ is allowed by both conditions but not proved here. The dot is the exponent of @thm:hrs-stein-tomas.
 :::
 
-If a bound holds at $(\frac1p, \frac1q)$, it holds for the same $p$ and all smaller $q$, because $\mu$ is finite. The bound for $p = 1$ and $q = \infty$ is trivial, and the Riesz-Thorin theorem fills the triangle between it and the dot.
+The bound for $p = 1$ and $q = \infty$ is trivial. So the Riesz-Thorin theorem gives the points of the segment between $(1, 0)$ and the dot. If a bound holds at $(\frac1p, \frac1q)$, it holds for the same $p$ and all smaller $q$, because $\mu$ is finite. This gives all points above the segment.
 
 ::: check chk:hrs-necessary
 1. For which $n$ is the dot in @fig:hrs-diagram on the dashed line?

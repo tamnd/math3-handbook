@@ -17,8 +17,8 @@ In this chapter $\mu$ lives on a smooth hypersurface. The first example is the s
 
 For $f$ in @fig:hrs-opening nothing is in question, because $f$ is integrable. The restriction problem asks for a bound that uses only the size of $f$ in $L^p$. Many bumps far from each other have a small norm in $L^p$ for large $p$, compared with their number. If their waves add up on a large part of the circle, the bound fails.
 
-::: example ex:hrs-two (The exponent 2)
-No bound @eq:hrs-restriction holds for the sphere and $p = 2$. Let $\chi \in C_c^\infty(\mathbb{R})$ with $\chi(0) = 1$, and for $0 < \delta < 1$ let $f_\delta$ be the function with $\hat f_\delta(\xi) = \chi(\frac{|\xi|^2 - 1}{\delta})$. Then $\hat f_\delta = 1$ on $S^{n-1}$, and $\lVert f_\delta \rVert_2 = \lVert \hat f_\delta \rVert_2 \le C \delta^{1/2}$, because $\hat f_\delta$ is $0$ outside a shell of thickness $C\delta$.
+::: example ex:hrs-two (Exponents from 2 on)
+No bound @eq:hrs-restriction holds for the sphere and $p \ge 2$. Let $\chi \in C_c^\infty(\mathbb{R})$ with $\chi(0) = 1$, and for $0 < \delta < 1$ let $f_\delta$ be the function with $\hat f_\delta(\xi) = \chi(\frac{|\xi|^2 - 1}{\delta})$. Then $\hat f_\delta = 1$ on $S^{n-1}$, and $\hat f_\delta$ is $0$ outside a shell of thickness $C\delta$. The dual exponent satisfies $1 \le p' \le 2$. So @cor:hip-hausdorff-young for the inverse transform gives $\lVert f_\delta \rVert_p \le \lVert \hat f_\delta \rVert_{p'} \le C \delta^{1/p'}$, which tends to $0$ for $\delta \to 0$.
 :::
 
 So we need $p < 2$. Is any $p > 1$ possible? For a flat surface it is not.

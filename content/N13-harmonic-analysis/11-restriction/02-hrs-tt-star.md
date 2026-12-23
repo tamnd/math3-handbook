@@ -18,7 +18,11 @@ Let $f \in L^1(\mathbb{R}^n)$ and $g \in L^1(\mu)$. Fubini's theorem gives
 $$ \int_{\mathbb{R}^n} f \, \overline{Eg} \, dx = \int \hat f \, \overline{g} \, d\mu , \qquad E(Rf) = f * \check\mu , \qquad \check\mu(x) = \int e^{2\pi i x \cdot \xi} \, d\mu(\xi) . $$ {#eq:hrs-duality}
 The first formula says that $E$ is the adjoint of $R$. For the second one we write $E(Rf)(x) = \int \int e^{2\pi i (x - y) \cdot \xi} f(y) \, dy \, d\mu(\xi)$ and change the order.
 
-Let $g$ be a bounded Borel function and $1 < q \le \infty$. If $\lVert Eg \rVert_{p'} \le A \lVert g \rVert_{L^{q'}(\mu)}$ holds for all such $g$, then $\lVert \hat f \rVert_{L^q(\mu)} \le A \lVert f \rVert_p$ for $f \in \mathcal{S}(\mathbb{R}^n)$. This follows from the first formula, Hölder's inequality and the converse of Hölder's inequality (@lem:hip-converse).
+Let $1 \le p, q \le \infty$ and $A \ge 0$. The two bounds
+$$ \lVert \hat f \rVert_{L^q(\mu)} \le A \, \lVert f \rVert_p \quad (f \in \mathcal{S}(\mathbb{R}^n)) , \qquad \lVert Eg \rVert_{p'} \le A \, \lVert g \rVert_{L^{q'}(\mu)} \quad (g \in L^{q'}(\mu)) $$ {#eq:hrs-dual-bounds}
+are equivalent. Suppose first that the bound for $E$ holds, at least for bounded Borel functions $g$. Then $\big| \int \hat f \, \overline g \, d\mu \big| = \big| \int f \, \overline{Eg} \, dx \big| \le A \lVert f \rVert_p \lVert g \rVert_{L^{q'}(\mu)}$ for all simple functions $g$. The converse of Hölder's inequality (@lem:hip-converse) gives the bound for $\hat f$.
+
+Now suppose that the bound for $\hat f$ holds. Then the same inequality is true for $f \in \mathcal{S}(\mathbb{R}^n)$ and $g \in L^{q'}(\mu)$. Let $f$ be a simple function that is $0$ outside a set of finite measure. We cut $f$ off outside a large ball and take the convolution with a mollifier. This gives $f_k \in \mathcal{S}(\mathbb{R}^n)$ with $f_k \to f$ in $L^1$ and $\lVert f_k \rVert_p \le \lVert f \rVert_p$. The function $Eg$ is bounded, so the inequality holds for $f$ too, and @lem:hip-converse gives the bound for $Eg$.
 
 ## The method
 

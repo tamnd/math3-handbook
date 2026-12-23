@@ -42,30 +42,32 @@ The idea is this. We cut the kernel into rings. A ring of radius $2^j$ correspon
 ::: proof thm:hrs-bochner-riesz
 We can take $R = 1$. Let $p \le \frac{2(n+1)}{n+3}$ first, and write $K = K_a$.
 
-*Rings.* Let $\eta \in C_c^\infty(\{\frac12 < |x| < 2\})$ and $\eta_0 \in C_c^\infty(\{|x| < 2\})$ be radial with $\eta_0(x) + \sum_{j \ge 1} \eta(2^{-j}x) = 1$. Let $K_0 = \eta_0 K$ and $K_j(x) = \eta(2^{-j}x) K(x)$. The function $K_0$ is bounded with compact support, so Young's inequality bounds the convolution with $K_0$ on $L^p$. For $j \ge 1$ @lem:hrs-kernel gives
-$$ \lVert K_j \rVert_2^2 \le C \, 2^{jn} \, 2^{-j(n + 1 + 2a)} = C \, 2^{-j(1 + 2a)} . $$ {#eq:hrs-ring-mass}
+*Rings.* Let $\eta \in C_c^\infty(\{\frac12 < |x| < 2\})$ and $\eta_0 \in C_c^\infty(\{|x| < 2\})$ be radial with $\eta_0(x) + \sum_{j \ge 1} \eta(2^{-j}x) = 1$. Let $\kappa_0 = \eta_0 K$ and $\kappa_j(x) = \eta(2^{-j}x) K(x)$. The function $\kappa_0$ is bounded with compact support, so Young's inequality bounds the convolution with $\kappa_0$ on $L^p$. For $j \ge 1$ @lem:hrs-kernel gives
+$$ \lVert \kappa_j \rVert_2^2 \le C \, 2^{jn} \, 2^{-j(n + 1 + 2a)} = C \, 2^{-j(1 + 2a)} . $$ {#eq:hrs-ring-mass}
 
 *From $L^p$ to $L^2$.* We claim that for $f \in L^p$ with bounded support
-$$ \lVert f * K_j \rVert_2 \le C \, 2^{-j(1/2 + a)} \, \lVert f \rVert_p . $$ {#eq:hrs-ring-bound}
-Let $f \in \mathcal{S}(\mathbb{R}^n)$. The function $\hat K_j$ is radial, and we write $\hat K_j(r)$ for its value on $|\xi| = r$. Plancherel's theorem and polar coordinates give
-$$ \lVert f * K_j \rVert_2^2 = \int_0^\infty |\hat K_j(r)|^2 \Big( \int_{S^{n-1}} |\hat f(r\omega)|^2 \, d\sigma(\omega) \Big) r^{n-1} \, dr . $$ {#eq:hrs-polar}
+$$ \lVert f * \kappa_j \rVert_2 \le C \, 2^{-j(1/2 + a)} \, \lVert f \rVert_p . $$ {#eq:hrs-ring-bound}
+Let $f \in \mathcal{S}(\mathbb{R}^n)$. The function $\hat\kappa_j$ is radial, and we write $\hat\kappa_j(r)$ for its value on $|\xi| = r$. Plancherel's theorem and polar coordinates give
+$$ \lVert f * \kappa_j \rVert_2^2 = \int_0^\infty |\hat\kappa_j(r)|^2 \Big( \int_{S^{n-1}} |\hat f(r\omega)|^2 \, d\sigma(\omega) \Big) r^{n-1} \, dr . $$ {#eq:hrs-polar}
 The function $\omega \mapsto \hat f(r\omega)$ is the restriction to $S^{n-1}$ of the transform of $r^{-n} f(\frac{x}{r})$. The norm of this function in $L^p$ is $r^{-n/p'} \lVert f \rVert_p$. By @thm:hrs-stein-tomas the inner integral is at most $C r^{-2n/p'} \lVert f \rVert_p^2$. For $r \ge \frac12$ the factor $r^{-2n/p'}$ is bounded. So this part of the integral is at most
-$$ C \lVert f \rVert_p^2 \int_{1/2}^\infty |\hat K_j(r)|^2 r^{n-1} \, dr \le C \lVert f \rVert_p^2 \, \lVert K_j \rVert_2^2 , $$
+$$ C \lVert f \rVert_p^2 \int_{1/2}^\infty |\hat\kappa_j(r)|^2 r^{n-1} \, dr \le C \lVert f \rVert_p^2 \, \lVert \kappa_j \rVert_2^2 , $$
 and @eq:hrs-ring-mass gives the claim.
 
-*The part $r < \frac12$.* Here $\hat K_j$ is small, because $m_a$ is smooth on $|\xi| < 1$. We have
-$$ \hat K_j(\xi) = \int_{\mathbb{R}^n} m_a(\xi - \zeta) \, 2^{jn} \hat\eta(2^j\zeta) \, d\zeta . $$
-The function $\eta$ is $0$ near the origin, so $\int \zeta^\beta \, \hat\eta(\zeta) \, d\zeta = 0$ for all $\beta$. We subtract from $m_a(\xi - \zeta)$ its Taylor polynomial of degree $N - 1$ in $\zeta$. For $|\zeta| \le \frac14$ the difference is at most $C|\zeta|^N$, and for $|\zeta| \ge \frac14$ it is at most $C |\zeta|^N$ too, because $m_a$ is bounded. The integral of $|\zeta|^N 2^{jn} |\hat\eta(2^j\zeta)|$ is $C 2^{-jN}$. So $|\hat K_j(r)| \le C_N 2^{-jN}$ for $r < \frac12$. The integral of $r^{n-1-2n/p'}$ over $(0, \frac12)$ is finite because $p' > 2$. With $N \ge \frac12 + a$ the claim follows for $f \in \mathcal{S}(\mathbb{R}^n)$. For $f \in L^p$ with bounded support we use mollifiers and Fatou's lemma.
+*The part $r < \frac12$.* Here $\hat\kappa_j$ is small, because $m_a$ is smooth on $|\xi| < 1$. We have
+$$ \hat\kappa_j(\xi) = \int_{\mathbb{R}^n} m_a(\xi - \zeta) \, 2^{jn} \hat\eta(2^j\zeta) \, d\zeta . $$
+The function $\eta$ is $0$ near the origin, so $\int \zeta^\beta \, \hat\eta(\zeta) \, d\zeta = 0$ for all $\beta$. We subtract from $m_a(\xi - \zeta)$ its Taylor polynomial of degree $N - 1$ in $\zeta$. Its coefficients are bounded for $|\xi| < \frac12$. For $|\zeta| \le \frac14$ the difference is at most $C|\zeta|^N$. For $|\zeta| \ge \frac14$ it is at most $C |\zeta|^N$ too, because $m_a$ is bounded and the degree of the polynomial is less than $N$. The integral of $|\zeta|^N 2^{jn} |\hat\eta(2^j\zeta)|$ is $C 2^{-jN}$. So $|\hat\kappa_j(r)| \le C_N 2^{-jN}$ for $r < \frac12$. The integral of $r^{n-1-2n/p'}$ over $(0, \frac12)$ is finite because $p' > 2$. With $N \ge \frac12 + a$ the claim follows for $f \in \mathcal{S}(\mathbb{R}^n)$. For $f \in L^p$ with bounded support we use mollifiers and Fatou's lemma.
 
-*Cubes.* We cut $\mathbb{R}^n$ into cubes $Q$ of side $2^j$ and write $f = \sum_Q f 1_Q$. The support of $(f 1_Q) * K_j$ is in the cube $Q^*$ with the same center and the side $5 \cdot 2^j$. Each point is in at most $C$ of the cubes $Q^*$. So by Hölder's inequality and @eq:hrs-ring-bound
-$$ \lVert f * K_j \rVert_p^p \le C \sum_Q \lVert (f1_Q) * K_j \rVert_p^p \le C \sum_Q \Big( |Q^*|^{\frac1p - \frac12} \lVert (f1_Q) * K_j \rVert_2 \Big)^p \le C \Big( 2^{jn(\frac1p - \frac12)} \, 2^{-j(\frac12 + a)} \Big)^p \sum_Q \lVert f1_Q \rVert_p^p . $$ {#eq:hrs-cubes}
+*Cubes.* We cut $\mathbb{R}^n$ into cubes $Q$ of side $2^j$ and write $f = \sum_Q f 1_Q$. The support of $(f 1_Q) * \kappa_j$ is in the cube $Q^*$ with the same center and the side $5 \cdot 2^j$. Each point is in at most $C$ of the cubes $Q^*$. So by Hölder's inequality and @eq:hrs-ring-bound
+$$ \lVert f * \kappa_j \rVert_p^p \le C \sum_Q \lVert (f1_Q) * \kappa_j \rVert_p^p \le C \sum_Q \Big( |Q^*|^{\frac1p - \frac12} \lVert (f1_Q) * \kappa_j \rVert_2 \Big)^p \le C \Big( 2^{jn(\frac1p - \frac12)} \, 2^{-j(\frac12 + a)} \Big)^p \sum_Q \lVert f1_Q \rVert_p^p . $$ {#eq:hrs-cubes}
 The last sum is $\lVert f \rVert_p^p$. The bracket is $2^{-j(a - a(p))}$. For $a > a(p)$ the sum over $j$ converges, and this proves the theorem for $p \le \frac{2(n+1)}{n+3}$.
 
 *Large exponents.* The kernel $K$ is real and even, so $\int (f * K) \, \overline g \, dx = \int f \, \overline{g * K} \, dx$ for $f, g \in \mathcal{S}(\mathbb{R}^n)$. By the converse of Hölder's inequality the bound for $p$ gives the bound for $p'$, and $a(p') = a(p)$.
 :::
 
 ::: example ex:hrs-bochner-riesz-three (Exponents in $\mathbb{R}^3$)
-For $n = 3$ the theorem covers $p \le \frac43$ and $p \ge 4$. At $p = \frac43$ the critical index is $3 \cdot \frac14 - \frac12 = \frac14$. At $p = 1$ it is $1$. For $p = 2$ every $a \ge 0$ is allowed, because $0 \le m_a \le 1$. Between $\frac43$ and $2$ we can interpolate with @thm:hip-stein, because $m_a$ is analytic in $a$. This gives $a > \frac1p - \frac12$, but not all $a > \max(a(p), 0)$.
+For $n = 3$ the theorem covers $p \le \frac43$ and $p \ge 4$. At $p = \frac43$ the critical index is $3 \cdot \frac14 - \frac12 = \frac14$. At $p = 1$ it is $1$. For $p = 2$ every $a \ge 0$ is allowed, because $0 \le m_a \le 1$.
+
+Between $\frac43$ and $2$ we interpolate on each ring. Let $0 < a \le 1$. Then $|m_a(\xi - \zeta) - m_a(\xi)| \le C |\zeta|^a$, and $\int \hat\eta(\zeta) \, d\zeta = 0$. So the formula for $\hat\kappa_j$ in the last proof gives $\sup |\hat\kappa_j| \le C 2^{-ja}$, and this bounds the ring on $L^2$. On $L^{4/3}$ its norm is at most $C 2^{-j(a - 1/4)}$ by @eq:hrs-cubes. By the Riesz-Thorin theorem the norm on $L^p$ is at most $C 2^{-j(a - \frac1p + \frac12)}$, and the sum over $j$ converges for $a > \frac1p - \frac12$. For $a > 1$ the kernel is in $L^1$. The conjectured range $a > \max(a(p), 0)$ is larger (@rem:hrs-conjectures).
 :::
 
 The case $a = 0$ is the multiplier $1_{\{|\xi| < 1\}}$ of the ball. A bounded multiplier on $L^p$ is a function $m$ for which $f \mapsto$ (inverse transform of $m \hat f$) is bounded on $L^p$. Is the indicator function of the ball one for some $p \ne 2$? For $n \ge 2$ it is not. Section 12.7 proves this with a set in the plane that contains thin triangles in many directions.

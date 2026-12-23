@@ -33,18 +33,18 @@ $$ \lVert P \rVert_4^4 = 60 \cdot 4 + 12 \cdot 1 + 144 = 396 , \qquad \frac{\lVe
 The $12$ integer points on $|k| = 5$. Left: the point $m = (7, 1)$ is the sum of only one pair of them. At these two points the circle meets the dashed circle with the same radius and the center $m$. Right: six chords through the center join the pairs with the sum $0$.
 :::
 
-If all $N$ integer points of a circle around $0$ have the coefficient $1$, the fourth power of the ratio is $3 - \frac3N$ (@exr:hrs-equal). There are circles with arbitrarily large $N$, so the number $3$ in @eq:hrs-zygmund cannot be replaced by a smaller one.
+If all $N$ integer points of a circle around $0$ have the coefficient $1$, the fourth power of the ratio is $3 - \frac3N$ (@exr:hrs-equal). There are circles with arbitrarily large $N$. For example, the circle $|k|^2 = 5^j$ has $4(j + 1)$ integer points. So the number $3$ in @eq:hrs-zygmund cannot be replaced by a smaller one.
 
 By duality the theorem is a restriction theorem. For $f \in L^{4/3}(\mathbb{T}^2)$ and each $\rho > 0$
 $$ \Big( \sum_{|k| = \rho} |\hat f(k)|^2 \Big)^{1/2} \le 3^{1/4} \, \lVert f \rVert_{4/3} . $$ {#eq:hrs-zygmund-dual}
-To see this, let $P$ be the polynomial with the coefficients $\hat f(k)$ on the circle. The left side squared is $\int f \overline P$, which is at most $\lVert f \rVert_{4/3} \lVert P \rVert_4$. In $\mathbb{R}^2$ the exponent $\frac43$ is not allowed. On the torus the circle has no arcs that shrink to a point, and the test functions of Section 11.3 are missing.
+To see this, let $P$ be the polynomial with the coefficients $\hat f(k)$ on the circle. The left side squared is $\int f \overline P$, which is at most $\lVert f \rVert_{4/3} \lVert P \rVert_4$. In $\mathbb{R}^2$ the exponent $\frac43$ is not allowed. The torus is compact, so there is no loss at infinity. The circle in $\mathbb{Z}^2$ has no arcs that shrink to a point, and the test functions of Section 11.3 are missing.
 
 ## What is open
 
 ::: remark rem:hrs-conjectures (Three statements beyond this chapter) {lean="none: open statements or statements without proof here"}
-1. The *restriction conjecture* for the unit sphere says that $\lVert \hat f \rVert_{L^q(\sigma)} \le C \lVert f \rVert_p$ holds if $p < \frac{2n}{n+1}$ and $\frac{n+1}{p'} \le \frac{n-1}{q}$. These are the two conditions of Section 11.3. For $n = 2$ this is @thm:hrs-plane. For $n \ge 3$ it is open. The case $q = 1$ has the dual form that for each $s > \frac{2n}{n-1}$ there is a constant $C$ with
+1. The *restriction conjecture* for the unit sphere says that $\lVert \hat f \rVert_{L^q(\sigma)} \le C \lVert f \rVert_p$ holds if $p < \frac{2n}{n+1}$ and $\frac{n+1}{p'} \le \frac{n-1}{q}$. These are the two conditions of Section 11.3. For $n = 2$ this is @thm:hrs-plane. For $n \ge 3$ it is open. By @eq:hrs-dual-bounds the case $q = 1$ says that for each $s > \frac{2n}{n-1}$ there is a constant $C$ with
 $$ \lVert Eg \rVert_{L^s(\mathbb{R}^n)} \le C \, \lVert g \rVert_{L^\infty(\sigma)} \qquad (g \in L^\infty(\sigma)) . $$ {#eq:hrs-restriction-conjecture}
-For $n = 3$ this is the range $s > 3$. Section 11.4 gives $s \ge 4$, and Guth proved it for $s > 3.25$ [@guth2016].
+For $n = 3$ this is the range $s > 3$. Section 11.4 gives $s \ge 4$, and Guth proved it for $s > 3.25$ [@guth2016]. A preprint of Wang and Wu proves it for $s > \frac{22}{7}$ [@wangwu2024].
 2. The *Bochner-Riesz conjecture* says that $B_1^a$ is bounded on $L^p(\mathbb{R}^n)$, $n \ge 2$, if $a > \max(a(p), 0)$ and $1 \le p \le \infty$. For $n = 2$ Carleson and Sjölin proved it [@carlesonsjolin1972]. For $n \ge 3$ it is open.
 3. *Decoupling* is a theorem of Bourgain and Demeter [@bourgaindemeter2015]. Let $S$ be the unit sphere, and cut its $\delta$-neighborhood into pieces $\tau$ of diameter about $\delta^{1/2}$. Let $\hat f$ live in the neighborhood, and let $f_\tau$ be the part of $f$ with the transform in $\tau$. Then for $2 \le s \le \frac{2(n+1)}{n-1}$ and every $\varepsilon > 0$
 $$ \lVert f \rVert_s \le C_\varepsilon \, \delta^{-\varepsilon} \, \Big( \sum_\tau \lVert f_\tau \rVert_s^2 \Big)^{1/2} . $$ {#eq:hrs-decoupling}

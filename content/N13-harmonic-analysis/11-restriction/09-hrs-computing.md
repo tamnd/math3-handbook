@@ -14,7 +14,7 @@ Input: a function $g$ on the unit circle, a point $x \in \mathbb{R}^2$, and a nu
 3. The approximation of $Eg(x)$ is $\frac{2\pi}{M} \, s$.
 :::
 
-How many nodes do we need? The integrand has the frequencies of $e^{2\pi i |x| \cos\theta}$, and these are small only beyond $2\pi|x|$. So $M$ must be larger than $2\pi|x|$. For $g = 1$ and $|x| = 10$ the exact value is $2\pi J_0(20\pi) = 0.4463$, and $2\pi|x| \approx 62.8$. At $x = (10, 0)$ the sum with $M = 60$ nodes has an error larger than $2$. With $M = 100$ the error at $x = (6, 8)$ is below $10^{-9}$.
+How many nodes do we need? The integrand contains the function $e^{2\pi i |x| \cos\theta}$ of $\theta$. Its Fourier coefficients are small only for the frequencies beyond $2\pi|x|$. So $M$ must be larger than $2\pi|x|$. For $g = 1$ and $|x| = 10$ the exact value is $2\pi J_0(20\pi) = 0.4463$, and $2\pi|x| \approx 62.8$. At $x = (10, 0)$ the sum with $M = 60$ nodes has an error larger than $2$. With $M = 100$ the error at $x = (6, 8)$ is below $10^{-9}$.
 
 ```go file=examples/N13/restriction/extension.go region=extension
 var s complex128
