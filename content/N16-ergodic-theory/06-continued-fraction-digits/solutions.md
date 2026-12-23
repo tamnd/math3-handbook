@@ -66,6 +66,8 @@ The digit $2$ has the frequency $1$, and all other digits have the frequency $0$
 The numerators $p_1, p_2, p_3$ are $1, 1, 2$, and the denominators are $1, 2, 3$. By @prop:gkm-cylinder the ends are $\frac23$ and $\frac{2 + 1}{3 + 2} = \frac35$. The rank is odd, so $\frac23$ is the right end, and it does not belong to the interval since $a_3 = 1$. So $I(1, 1, 1) = (\frac35, \frac23)$.
 
 The length is $\frac{1}{3 \cdot 5} = \frac{1}{15}$. The Gauss measure is $\log_2 \frac{5/3}{8/5} = \log_2 \frac{25}{24} = 0.0589$.
+
+The Gauss measure of $[0, \frac12]$ is $\log_2 \frac32 = 0.5850$, more than the length $\frac12$: the density is larger near $0$.
 :::
 
 ::: solution exr:gkm-ten
@@ -139,7 +141,7 @@ The even digits have the set $\bigcup_j I(2j)$ of points $x$, so by @cor:bkh-tim
 $$ \sum_{j \ge 1} c_{2j} = \log_2 \prod_{j=1}^\infty \frac{(2j + 1)^2}{2j (2j + 2)} = \log_2 \prod_{j=1}^\infty \frac{(j + \frac12)^2}{j (j + 1)} . $$
 By $\Gamma(s + 1) = s \, \Gamma(s)$ the product of the first $N$ factors is
 $$ \frac{\Gamma(N + \frac32)^2}{\Gamma(\frac32)^2} \cdot \frac{1}{\Gamma(N + 1) \, \Gamma(N + 2)} . $$
-Put $n = N + 1$. Then $\Gamma(N + 2) = n \, \Gamma(n)$. So the product is $\Gamma(\frac32)^{-2}$ times the square of $\frac{\Gamma(n + 1/2)}{\Gamma(n)} n^{-1/2}$, which tends to $1$. Since $\Gamma(\frac32) = \frac12 \Gamma(\frac12) = \frac{\sqrt \pi}{2}$, the infinite product is $\frac4\pi$.
+Put $n = N + 1$. Then $\Gamma(N + 2) = n \, \Gamma(n)$. So the product is $\Gamma(\frac32)^{-2}$ times the square of $\frac{\Gamma(n + 1/2)}{\Gamma(n)} n^{-1/2}$, which tends to $1$. Since $\Gamma(\frac32) = \frac12 \Gamma(\frac12) = \frac{\sqrt \pi}{2}$ (@ex:tech-gamma-half), the infinite product is $\frac4\pi$.
 
 The share of the even digits is $\log_2 \frac4\pi = 0.3485$. About $65$ percent of the digits are odd.
 :::
@@ -220,7 +222,7 @@ The function `CubeRootFraction` in `examples/N16/gauss/gauss.go` finds the decim
 | share | 0.4173 | 0.1676 | 0.0951 | 0.0636 | 0.0420 |
 | $c_k$ | 0.4150 | 0.1699 | 0.0931 | 0.0589 | 0.0406 |
 
-The geometric mean is $2.6534$, against $K_0 = 2.6855$. The value of $\frac1n \log q_n$ is $1.1767$, against $1.1866$. The largest digit is $12737$, at the place $1990$. All values are near the limits. This shows that $\sqrt[3]{2}$ does not differ from a random number up to this place. It proves nothing about the limits.
+The geometric mean is $2.6534$, against $K_0 = 2.6855$. The value of $\frac1n \log q_n$ is $1.1767$, against $1.1866$. The largest digit is $12737$, at the place $1990$. All values are near the limits. Up to this place these statistics show no difference from a random number. This proves nothing about the limits.
 :::
 
 ::: solution exr:gkm-lean

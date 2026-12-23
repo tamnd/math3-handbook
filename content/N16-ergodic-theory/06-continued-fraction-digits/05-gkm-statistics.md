@@ -56,7 +56,7 @@ For $\lvert u - 1 \rvert \le \frac12$ we have $\lvert \log u \rvert \le 2 \lvert
 
 ::: theorem thm:gkm-levy (Lévy's constant)
 For almost every $x$
-$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.18657\dots \qquad \text{and} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
+$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.18656\dots \qquad \text{and} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
 The first limit is **Lévy's constant**.
 :::
 
@@ -78,7 +78,7 @@ Suppose that you know $n$ decimals of $x$. They put $x$ into an interval $J_n(x)
 
 ::: theorem thm:gkm-lochs (Lochs's theorem)
 For almost every $x$
-$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.9703\dots $$ {#eq:gkm-lochs}
+$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.9702\dots $$ {#eq:gkm-lochs}
 :::
 
 ::: proof
@@ -88,13 +88,13 @@ Let $\eta = \frac{\pi^2}{6 \log 2}$ and let $x \in X$ satisfy @eq:gkm-levy. For 
 
 *Lower bound.* Even a short interval $J_n(x)$ can cross an end of $I_d(x)$. This is rare. Fix $0 < \delta < 1$ and put $r = r_n = \lfloor (1 - \delta) \frac{n \log 10}{\eta} \rfloor$. By @eq:gkm-levy almost every $x$ satisfies, for all large $n$,
 $$ m(I_r(x)) \ge e^{-(1 + \delta) \eta r} \ge 10^{-(1 - \delta^2) n} . $$ {#eq:gkm-lochs-long}
-Let $E_n$ be the set of the $x \in X$ with @eq:gkm-lochs-long and $d_n(x) < r$. For such an $x$ the interval $J_n(x)$ is not inside $I_r(x)$ up to rational points, so it contains an end of $I_r(x)$. So $x$ is within $10^{-n}$ of an end. In one interval $I$ of rank $r$ these points have at most the measure $2 \cdot 10^{-n} \le 2 \cdot 10^{-\delta^2 n} m(I)$. Add this over the intervals: $m(E_n) \le 2 \cdot 10^{-\delta^2 n}$. The sum over $n$ is finite. By @prop:mct-borel-cantelli almost every $x$ is in only finitely many $E_n$, and so $d_n(x) \ge r_n$ for all large $n$. This gives $\liminf \frac{d_n}{n} \ge (1 - \delta) \frac{\log 10}{\eta}$ for almost every $x$. Take $\delta = \frac12, \frac13, \frac14, \dots$
+Let $E_n$ be the set of the $x \in X$ with @eq:gkm-lochs-long and $d_n(x) < r$. Up to rational points it is a countable union of intervals, since $d_n$ and $I_r$ are constant on the intersections of an interval $J_n$ with an interval of rank $r$. For such an $x$ the interval $J_n(x)$ is not inside $I_r(x)$ up to rational points, so it contains an end of $I_r(x)$. So $x$ is within $10^{-n}$ of an end. In one interval $I$ of rank $r$ these points have at most the measure $2 \cdot 10^{-n} \le 2 \cdot 10^{-\delta^2 n} m(I)$. Add this over the intervals: $m(E_n) \le 2 \cdot 10^{-\delta^2 n}$. The sum over $n$ is finite. By @prop:mct-borel-cantelli almost every $x$ is in only finitely many $E_n$, and so $d_n(x) \ge r_n$ for all large $n$. This gives $\liminf \frac{d_n}{n} \ge (1 - \delta) \frac{\log 10}{\eta}$ for almost every $x$. Take $\delta = \frac12, \frac13, \frac14, \dots$
 :::
 
 For $\pi$ the first $1000$ decimals fix $968$ digits (@fig:gkm-lochs).
 
 ::: figure fig:gkm-lochs {fig=n16-gkm-lochs width=0.75}
-The difference $d_n - 0.9703 \, n$ for $\pi$ against the number $n$ of known decimals. The curve falls at large digits, since many decimals are needed to fix them.
+The difference $d_n - 0.9703 \, n$ for $\pi$ against the number $n$ of known decimals. The curve falls at large digits, since many decimals are needed to fix them. The thick black part is the fall at $a_{431} = 20776$.
 :::
 
 ::: check chk:gkm-statistics

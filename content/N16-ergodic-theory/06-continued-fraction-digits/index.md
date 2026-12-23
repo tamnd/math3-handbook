@@ -22,6 +22,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the transfer operator (@prop:mps-transfer), the example of the Gauss map (@ex:mps-gauss), the natural extension (@thm:mps-natural-extension) and the forms of ergodicity (@thm:mps-ergodic-forms). From Chapter 3 you need the pointwise ergodic theorem (@thm:bkh-birkhoff, @cor:bkh-time-space), and from Chapter 4 the test for mixing on a dense family (@prop:wmx-dense-family). N6 gives the regularity of Lebesgue measure (@thm:omeas-regularity) and the first lemma of Borel and Cantelli (@prop:mct-borel-cantelli). Section 6.2 proves what we need about continued fractions.
+From Chapter 1 you need the transfer operator (@prop:mps-transfer), the example of the Gauss map (@ex:mps-gauss), the natural extension (@thm:mps-natural-extension) and the definition of an ergodic system (@def:mps-ergodic). From Chapter 3 you need the pointwise ergodic theorem (@thm:bkh-birkhoff, @cor:bkh-time-space), and from Chapter 4 the test for mixing on a dense family (@prop:wmx-dense-family). N6 gives the regularity of Lebesgue measure (@thm:omeas-regularity) and the first lemma of Borel and Cantelli (@prop:mct-borel-cantelli). Section 6.2 proves what we need about continued fractions.
 
 In this chapter $m$ is Lebesgue measure on $[0, 1)$, $\mu$ is the Gauss measure of @sec:gkm-gauss-measure, and $\log$ is the natural logarithm. The Fibonacci numbers are $F_1 = F_2 = 1$ and $F_{n+2} = F_{n+1} + F_n$.

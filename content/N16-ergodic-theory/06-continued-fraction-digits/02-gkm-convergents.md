@@ -29,10 +29,12 @@ $$ x - \frac{p_n}{q_n} = \frac{(p_{n-1} q_n - p_n q_{n-1}) \, t}{q_n (q_n + q_{n
 This gives the sign and the two inner bounds. The outer ones follow from $a_{n+1} q_n \le q_{n+1} \le (a_{n+1} + 1) q_n$.
 :::
 
+The proof of 1 and of the two bounds in 3 uses only the digits. So these facts hold for each word $a_1, \dots, a_n$ of positive integers.
+
 ## The interval of the first digits
 
 ::: definition def:gkm-cylinder (Interval of rank n)
-Let $w = (a_1, \dots, a_n)$ be a word of positive integers. Its interval $I(w)$, an *interval of rank* $n$, is the set of the $x \in (0, 1)$ whose first $n$ digits exist and are $a_1, \dots, a_n$. For $x \in X$ we write $I_n(x)$ for the interval of rank $n$ with $x$ in it. The only interval of rank $0$ is $[0, 1)$.
+Let $w = (a_1, \dots, a_n)$ be a word of positive integers. Its interval $I(w)$, an *interval of rank* $n$, is the set of the $x \in (0, 1)$ whose first $n$ digits exist and are $a_1, \dots, a_n$. For $x \in X$ we write $I_n(x)$ for the interval of rank $n$ with $x$ in it. By convention the only interval of rank $0$ is $[0, 1)$.
 :::
 
 Let $\psi_w(t) = \dfrac{p_n + p_{n-1} t}{q_n + q_{n-1} t}$ for $0 \le t \le 1$. This is the inverse branch of $G^n$ for the word $w$.

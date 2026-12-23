@@ -22,7 +22,7 @@ $$ m(A_n) \le \Big( 1 - \frac{1}{4 b_n} \Big) m(A_{n-1}) \le \exp \Big( - \sum_{
 So for each $M$, almost every $x$ has some $n \ge M$ with $a_n \ge b_n$. Take the union of the null sets over $M$.
 :::
 
-For example, almost every $x$ has $a_n \ge n \log n$ infinitely often and $a_n \ge n (\log n)^2$ only finitely often. The largest of the first $n$ digits has the size of $n$: divided by $\frac{n}{\log 2}$ it has a limit law (@exr:gkm-largest). For $n = 431$ this unit is $622$, so $20776$ is $33$ times as large. The law gives such a value or a larger one the probability $0.03$ (@fig:gkm-large).
+For example, take $b_n = n \log n$ or $b_n = n (\log n)^2$ for $n \ge 3$. Almost every $x$ has $a_n \ge n \log n$ infinitely often and $a_n \ge n (\log n)^2$ only finitely often. The largest of the first $n$ digits has the size of $n$: divided by $\frac{n}{\log 2}$ it has a limit law (@exr:gkm-largest). For $n = 431$ this unit is $622$, so $20776$ is $33$ times as large. The law gives such a value or a larger one the probability $0.03$ (@fig:gkm-large).
 
 ::: figure fig:gkm-large {fig=n16-gkm-large width=0.75}
 The largest of the first $n$ digits of $\pi$ on two logarithmic scales, with the line $\frac{n}{\log 2}$. The steps are at $n = 2$, $4$, $307$ and $431$.

@@ -49,7 +49,7 @@ The image of $\nu$ under $G^n$ has the density $f_n = P^n f_0$ with respect to $
 
 The **Gauss-Kuzmin theorem** gives the limit law of the digits. With $E = I(k)$ the probability of $a_{n+1} = k$ differs from $c_k$ by at most $\theta^n c_k \log 2$. The theorem is false for the point mass at $[0; 1, 1, 1, \dots]$, which $G$ keeps.
 
-The true factor is smaller than $\theta$. Wirsing proved in 1974 that the error behaves like $(-\lambda)^n$ times a fixed function, with $\lambda = 0.3036630029\dots$ [@wirsing1974]. We do not prove this (@fig:gkm-kuzmin).
+The true factor is smaller than $\theta$. Wirsing proved in 1974 that the error behaves like $(-\lambda)^n$ times a fixed function, with $\lambda = 0.3036630028\dots$ [@wirsing1974]. We do not prove this (@fig:gkm-kuzmin).
 
 ::: figure fig:gkm-kuzmin {fig=n16-gkm-kuzmin width=0.75}
 The largest error of $m\{ G^n x < t \}$ against $\log_2(1 + t)$ for $n \le 8$, on a logarithmic scale. The solid line has the slope of Wirsing's constant, and the dashed line is the bound $\theta^n \log 2$ of @eq:gkm-kuzmin-m.

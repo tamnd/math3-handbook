@@ -58,7 +58,7 @@ Left: the square with lines on which the density of $\widehat\mu$ is constant, a
 
 The factors in @eq:gkm-matrix are symmetric. So the transposed product, with the rows $(p_{n-1}, q_{n-1})$ and $(p_n, q_n)$, is the product for the digits in the reverse order. Its second column gives
 $$ \frac{q_{n-1}}{q_n} = [0; a_n, a_{n-1}, \dots, a_1] . $$ {#eq:gkm-reverse}
-So $\widehat{G}^n(x, 0) = \big( G^n x, \frac{q_{n-1}(x)}{q_n(x)} \big)$ (see @exr:gkm-pair-law).
+If we use the formula of $\widehat{G}$ also for $y = 0$, then $\widehat{G}^n(x, 0) = \big( G^n x, \frac{q_{n-1}(x)}{q_n(x)} \big)$ (see @exr:gkm-pair-law).
 
 ::: check chk:gkm-gauss-measure
 1. Compute $\mu(I(k))$ for the interval $I(k)$ of rank $1$.

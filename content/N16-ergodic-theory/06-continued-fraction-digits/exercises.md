@@ -7,7 +7,7 @@ Find the first four digits of $\sqrt 2 - 1$. Which digits have a positive freque
 :::
 
 ::: exercise exr:gkm-interval-111 {level=1}
-Find the interval $I(1, 1, 1)$, its length and its Gauss measure.
+Find the interval $I(1, 1, 1)$, its length and its Gauss measure. Find the Gauss measure of $[0, \frac12]$ too, and compare it with the length.
 :::
 
 ::: exercise exr:gkm-ten {level=1}

@@ -34,7 +34,7 @@ Let $X$ be the set of the irrational numbers in $(0, 1)$. The rational numbers a
 
 ## The questions
 
-The first digit is $k$ for the $x$ in $(\frac{1}{k+1}, \frac1k]$. So for a random $x$ the first digit is $1$ with the probability $\frac12$. But the share of the digit $1$ in @fig:gkm-opening is near $0.415$, not near $0.5$. The reason is that $G$ does not keep the length.
+The first digit is $k$ for the $x$ in $(\frac{1}{k+1}, \frac1k]$, for $k = 1$ without the point $1$. So for a random $x$ the first digit is $1$ with the probability $\frac12$. But the share of the digit $1$ in @fig:gkm-opening is near $0.415$, not near $0.5$. The reason is that $G$ does not keep the length.
 
 In 1812 Gauss gave the limit law of $G^n x$ in a letter to Laplace [@shallit1992]. Three questions follow from it. Which numbers have the shares of the law? How fast does the law of $G^n x$ come to its limit? How large do the digits get? The ergodic theorem answers the first question with "almost all".
 
