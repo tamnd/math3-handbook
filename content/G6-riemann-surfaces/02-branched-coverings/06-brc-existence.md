@@ -8,7 +8,7 @@ Section 2.3 read a list of permutations off a branched covering of $\mathbb{P}^1
 
 Let $B = \{ b_1, \dots, b_m \}$ be a finite subset of $\mathbb{P}^1$, and fix $y_0 \notin B$ and standard loops $\gamma_1, \dots, \gamma_m$ as in Section 2.3. Since $\pi_1(\mathbb{P}^1 \setminus B, y_0)$ is free on $\gamma_1, \dots, \gamma_{m-1}$, a homomorphism $\rho$ from it to $S_n$ is the same as a list of permutations $\sigma_1, \dots, \sigma_m$ with $\sigma_1 \cdots \sigma_m = 1$, where $\sigma_i = \rho[\gamma_i]$.
 
-::: theorem thm:brc-existence (Riemann existence theorem)
+::: theorem thm:brc-existence (Riemann existence theorem) {lean="none: Mathlib has no Riemann existence theorem, which builds a compact surface from permutations"}
 Let $\rho \colon \pi_1(\mathbb{P}^1 \setminus B, y_0) \to S_n$ be a homomorphism whose image is transitive on $\{ 1, \dots, n \}$. There is a compact Riemann surface $X$ with a branched covering $f \colon X \to \mathbb{P}^1$ of degree $n$, with branch locus in $B$, and a numbering of $f^{-1}(y_0)$ for which the monodromy of $f$ is $\rho$. If $f' \colon X' \to \mathbb{P}^1$ is another one, there is a biholomorphic map $\varphi \colon X \to X'$ with $f' \circ \varphi = f$.
 :::
 

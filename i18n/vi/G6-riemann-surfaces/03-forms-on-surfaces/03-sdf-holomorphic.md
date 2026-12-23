@@ -1,7 +1,7 @@
 ---
 title: "Vi phân chỉnh hình và vi phân phân hình"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/03-sdf-holomorphic.md
-source_hash: "945043be"
+source_hash: "403c3507"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cho $\omega$ là một vi phân phân hình khác $0$, và cho $\omega = f \, dz
 
 Trong một bản đồ khác ta có $g = f / w'$, và $w'$ chỉnh hình, khác $0$ tại $p$. Vậy cấp không phụ thuộc vào bản đồ. Cấp là hữu hạn: nếu $f$ bằng $0$ gần $p$ thì tập các điểm mà gần đó $\omega$ bằng $0$ là mở và khác rỗng. Theo @prop:rsurf-identity áp dụng trong các bản đồ, tập này cũng đóng, và $\omega$ sẽ bằng $0$ trên mặt liên thông $X$. Tương tự, các không điểm của $\omega$ không có điểm giới hạn. Vậy trên một mặt $X$ compact chỉ có hữu hạn không điểm và cực điểm.
 
-::: proposition prop:sdf-quotient (Thương của hai vi phân)
+::: proposition prop:sdf-quotient (Thương của hai vi phân) {lean="none: chứng minh rằng thương của hai vi phân không phụ thuộc bản đồ và phân hình trên cả mặt là dài và không có trong Mathlib"}
 Cho $\omega$ và $\eta$ là các vi phân phân hình trên $X$ với $\eta \neq 0$. Có đúng một hàm phân hình $\varphi$ trên $X$ với $\omega = \varphi \, \eta$. Nếu $\omega \neq 0$ thì $\operatorname{ord}_p \omega = \operatorname{ord}_p \varphi + \operatorname{ord}_p \eta$ tại mỗi điểm.
 :::
 
@@ -48,7 +48,7 @@ Cho $h$ là một đa thức có các nghiệm phân biệt, bậc $2g + 1$ ho�
 $$ y^2 = h(x) , \qquad v^2 = k(u) = u^{2g + 2} \, h(1/u) , \qquad u = \frac{1}{x} , \quad v = \frac{y}{x^{g + 1}} . $$ {#eq:sdf-hyperelliptic-charts}
 Đa thức $k$ cũng có các nghiệm phân biệt, và $X$ có giống $g$ (@prop:brc-hyperelliptic-genus).
 
-::: proposition prop:sdf-hyperelliptic-differentials (Vi phân trên $y^2 = h(x)$)
+::: proposition prop:sdf-hyperelliptic-differentials (Vi phân trên $y^2 = h(x)$) {lean="none: chứng minh cần các bản đồ của y² = h(x) và giống, mà Mathlib không có"}
 Các vi phân
 $$ \frac{dx}{y} , \quad \frac{x \, dx}{y} , \quad \dots , \quad \frac{x^{g - 1} \, dx}{y} $$ {#eq:sdf-hyperelliptic-differentials}
 trên $X$ là chỉnh hình và độc lập tuyến tính. Với $j \geq g$, vi phân $x^j \, dx/y$ có một cực điểm phía trên $x = \infty$.
@@ -66,7 +66,7 @@ Cho $C \subset \mathbb{P}^2$ là một đường cong phẳng xạ ảnh trơn b
 $$ \frac{dx}{f_y} = - \frac{dy}{f_x} $$ {#eq:sdf-plane-form}
 tại nơi cả hai mẫu số đều khác $0$. Với một đa thức $P(x, y)$, cho $\omega_P$ là vi phân trên phần afin bằng $P \, dx/f_y$ tại nơi $f_y \neq 0$ và bằng $- P \, dy/f_x$ tại nơi $f_x \neq 0$. Do tính trơn, hai tập này phủ phần afin. Khi $d \geq 2$, cả $f_x$ lẫn $f_y$ đều không bằng $0$ trên toàn bộ $C$. Chẳng hạn, nếu $f_y$ bằng $0$ trên toàn bộ $C$ thì $F$ bất khả quy sẽ chia hết $F_Y$, một đa thức có bậc thấp hơn, nên $F_Y = 0$. Khi đó $F$ là một đa thức theo $X$ và $Z$, và $(0 : 1 : 0)$ là một điểm kỳ dị của $C$.
 
-::: theorem thm:sdf-plane-curve-differentials (Vi phân trên một đường cong phẳng trơn)
+::: theorem thm:sdf-plane-curve-differentials (Vi phân trên một đường cong phẳng trơn) {lean="none: chứng minh cần cấu trúc đa tạp phức trên một đường cong phẳng trơn, mà Mathlib không có"}
 Cho $C$ là một đường cong phẳng xạ ảnh trơn bậc $d \geq 3$. Với mỗi đa thức $P(x, y)$ bậc không quá $d - 3$, $\omega_P$ mở rộng thành một vi phân chỉnh hình trên $C$. Nếu $P \neq 0$ thì $\omega_P \neq 0$. Vậy các $\omega_P$ tạo thành một không gian vectơ số chiều $(d - 1)(d - 2)/2$ trong $\Omega(C)$.
 :::
 

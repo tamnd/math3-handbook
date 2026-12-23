@@ -1,7 +1,7 @@
 ---
 title: "Hàm Green"
 source: content/G6-riemann-surfaces/09-uniformization/04-unfm-green.md
-source_hash: "ca5ecfba"
+source_hash: "744f1016"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $X$ là một mặt Riemann, $p \in X$, và $z$ là một bản đồ với 
 
 Có nhiều nhất một hàm như vậy, và có thể không có hàm nào. Theo định nghĩa, một ánh xạ song chỉnh hình $F \colon X \to Y$ biến hàm Green này thành hàm Green kia, $G_{F(p)} \circ F = G_p$.
 
-::: proposition prop:unfm-green-disc (Hàm Green của đĩa)
+::: proposition prop:unfm-green-disc (Hàm Green của đĩa) {lean="none: Mathlib không có hàm Green của một miền hay của một mặt Riemann"}
 Cho $a \in \mathbb{D}$. Hàm Green của $\mathbb{D}$ với cực điểm $a$ là
 $$ G_a(z) = - \log \left| \frac{z - a}{1 - \bar{a} z} \right| . $$ {#eq:unfm-green-disc}
 :::
@@ -39,7 +39,7 @@ Các đường mức của hàm Green, với các giá trị $0.1$, $0.25$, $0.5
 
 Cố định một hàm trơn tăng $\beta \colon \mathbb{R} \to [0, 1]$ với $\beta(t) = 0$ khi $t \leq \frac{1}{8}$ và $\beta(t) = 1$ khi $t \geq \frac{1}{2}$ (@lem:pou-step), và cho $c$ là giá trị cực đại của $\beta'$.
 
-::: proposition prop:unfm-compact-no-green (Các mặt compact bỏ đi hữu hạn điểm)
+::: proposition prop:unfm-compact-no-green (Các mặt compact bỏ đi hữu hạn điểm) {lean="none: chứng minh cần các hàm cắt có năng lượng Dirichlet nhỏ quanh mỗi điểm bị bỏ đi, và Mathlib không có năng lượng Dirichlet trên một mặt"}
 Cho $Y$ là một mặt Riemann compact và $E \subset Y$ là một tập hữu hạn, có thể rỗng. Khi đó $Y \setminus E$ có các hàm cắt nhỏ.
 :::
 
@@ -53,7 +53,7 @@ và đại lượng này dần tới $0$ khi $\delta \to 0$.
 
 Vậy $\mathbb{P}^1$, $\mathbb{C}$, $\mathbb{C} \setminus \{ 0, 1 \}$ và mỗi xuyến đều có các hàm cắt nhỏ.
 
-::: lemma lem:unfm-liouville (Các hàm bị chặn là hằng)
+::: lemma lem:unfm-liouville (Các hàm bị chặn là hằng) {lean="none: chứng minh lấy tích phân từng phần với các hàm cắt trên mặt, và Mathlib không có tích phân từng phần trên đa tạp"}
 Giả sử $X$ có các hàm cắt nhỏ. Cho $S$ là một hàm thực trơn bị chặn trên $X$ với $\Delta S \geq 0$ trong mỗi bản đồ. Khi đó $S$ là hằng. Nói riêng, mỗi hàm chỉnh hình bị chặn trên $X$ là hằng.
 :::
 
@@ -67,7 +67,7 @@ Cho $K$ là một tập compact. Với $\chi = 1$ trên $K$ và $\| d\chi \| < \
 
 ## Định lý
 
-::: theorem thm:unfm-green (Sự tồn tại của hàm Green)
+::: theorem thm:unfm-green (Sự tồn tại của hàm Green) {lean="none: chứng minh dùng phương pháp Perron, thế vị của các đĩa và bổ đề rằng các hàm điều hòa bị chặn là hằng, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann và $p \in X$. Khi đó $X$ có một hàm Green với cực điểm $p$ khi và chỉ khi $X$ không có các hàm cắt nhỏ. Vậy nếu hàm Green tồn tại với một cực điểm thì nó tồn tại với mỗi cực điểm. Cho $\mathcal{F}_p$ là tập mọi hàm điều hòa dưới $v \geq 0$ trên $X \setminus \{ p \}$ bằng $0$ bên ngoài một tập con compact của $X$ và sao cho $v + \log |z|$ bị chặn trên gần $p$. Đó là một họ Perron, và nếu $G_p$ tồn tại thì nó là bao trên của $\mathcal{F}_p$.
 :::
 

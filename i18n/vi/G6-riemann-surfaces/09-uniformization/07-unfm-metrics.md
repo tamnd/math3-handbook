@@ -1,7 +1,7 @@
 ---
 title: "Mêtric bảo giác và độ cong"
 source: content/G6-riemann-surfaces/09-uniformization/07-unfm-metrics.md
-source_hash: "3e163b27"
+source_hash: "f737469b"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ K = - \frac{\Delta \log \lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^
 
 ## Các mêtric của các mô hình
 
-::: proposition prop:unfm-hyperbolic-metric (Mêtric hyperbolic)
+::: proposition prop:unfm-hyperbolic-metric (Mêtric hyperbolic) {lean="none: Mathlib có khoảng cách hyperbolic trên nửa mặt phẳng trên nhưng không có độ cong của một mêtric bảo giác"}
 Đặt $m_{\mathbb{D}} = \frac{2 |dz|}{1 - |z|^2}$ trên $\mathbb{D}$ và $m_H = \frac{|dz|}{\operatorname{Im} z}$ trên $H$.
 1. Ánh xạ $C(z) = \frac{z - i}{z + i}$ từ $H$ vào $\mathbb{D}$ thỏa mãn $C^* m_{\mathbb{D}} = m_H$. Cả hai mêtric đều có độ cong $-1$.
 2. Các tự đẳng cấu của $\mathbb{D}$ và $H$ là các phép đẳng cự của các mêtric này. Với mỗi ánh xạ chỉnh hình $f \colon \mathbb{D} \to \mathbb{D}$ và mỗi đường đi $\gamma$, độ dài của $f \circ \gamma$ không lớn hơn độ dài của $\gamma$.
@@ -72,7 +72,7 @@ Chẳng hạn, $d(i, 2i) = \log 2$. Với $i$ và $3 + i$, công thức @eq:unfm
 Bổ đề Schwarz-Pick với $f(z) = z^2$. (a) Các điểm $z = 0.2 + 0.3i$ và $w = -0.5 + 0.4i$ và đường trắc địa giữa chúng, với $d(z, w) = 1.744$. (b) Các ảnh, với $d(f(z), f(w)) = 1.130$. Đường cong liền nét là đường trắc địa giữa các ảnh. Đường cong nét đứt là ảnh của đường trắc địa ở (a). Độ dài của nó cũng không lớn hơn $1.744$.
 :::
 
-::: proposition prop:unfm-area (Diện tích hyperbolic)
+::: proposition prop:unfm-area (Diện tích hyperbolic) {lean="none: Mathlib có khoảng cách hyperbolic trên nửa mặt phẳng trên nhưng không có độ đo diện tích hyperbolic"}
 Các phần tử diện tích của $m_{\mathbb{D}}$ và $m_H$ là
 $$ \frac{4 \, dx \, dy}{(1 - x^2 - y^2)^2} \quad \text{và} \quad \frac{dx \, dy}{y^2} . $$ {#eq:unfm-area}
 Các tự đẳng cấu của $\mathbb{D}$ và của $H$ bảo toàn diện tích của mỗi tập. Một đĩa có bán kính hyperbolic $R$ có diện tích $2 \pi (\cosh R - 1)$.
@@ -87,7 +87,7 @@ Trong mặt phẳng, diện tích là $\pi R^2$. Diện tích hyperbolic lớn h
 
 ## Một mêtric trên mỗi mặt
 
-::: theorem thm:unfm-curvature-metric (Các mêtric có độ cong hằng)
+::: theorem thm:unfm-curvature-metric (Các mêtric có độ cong hằng) {lean="none: chứng minh dùng định lý đơn trị hóa và độ cong của mêtric hyperbolic, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann và $\pi \colon M \to X$ là phủ của nó bởi một mô hình.
 1. Mặt $X$ có một mêtric bảo giác với độ cong hằng $K$, trong đó $K = 1$ nếu $M = \mathbb{P}^1$, $K = 0$ nếu $M = \mathbb{C}$, và $K = -1$ nếu $M = \mathbb{D}$.
 2. Nếu $X$ hyperbolic thì có đúng một mêtric bảo giác $m$ trên $X$ với $\pi^* m = m_{\mathbb{D}}$. Mêtric này không phụ thuộc vào cách chọn $\pi$, và mỗi tự đẳng cấu của $X$ là một phép đẳng cự của nó.
@@ -104,7 +104,7 @@ Mêtric ở phần 2 là *mêtric hyperbolic* của $X$. Vậy một mặt compa
 
 ## Định lý Picard
 
-::: theorem thm:unfm-picard (Định lý Picard nhỏ)
+::: theorem thm:unfm-picard (Định lý Picard nhỏ) {lean="none: Mathlib không có định lý Picard nhỏ, và chứng minh trong sách dùng định lý đơn trị hóa"}
 Cho $f \colon \mathbb{C} \to \mathbb{C}$ là một hàm nguyên, và cho $a \neq b$ là hai số mà $f$ không nhận. Khi đó $f$ là hằng.
 :::
 
