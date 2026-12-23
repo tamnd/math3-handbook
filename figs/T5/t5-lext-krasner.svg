@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.89pt" height="176.47pt" viewBox="0 0 339.89 176.47">
 <!-- figure t5-lext-krasner from figs/T5/t5-lext-krasner.py, function plot; fig:lext-krasner -->
-<metadata id="m3-figure">{"name": "t5-lext-krasner", "source": "figs/T5/t5-lext-krasner.py", "function": "plot", "labels": ["fig:lext-krasner"], "sha256": "30d2cb15378c3c7a27097a9d5385aebb1be4b663515a5f749cad9fe3517fe43b", "alt": "A circle drawn with dashes around the point a, which passes through the two points a' and a''. The three points have equal distances 2^(-1/3). Inside the circle there is another point b near a, and a text says that K(b) contains K(a)."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lext-krasner", "source": "figs/T5/t5-lext-krasner.py", "function": "plot", "labels": ["fig:lext-krasner"], "sha256": "c136032bbbbde7f4d5b075975b5021efd1411b95a7744ec4d60988618af874d3", "alt": "A circle drawn with dashes around the point a, which passes through the two points a' and a''. The three points have equal distances 2^(-1/3). Inside the circle there is another point b near a, and a text says that K(b) contains K(a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,20 +99,20 @@
 <path fill="#1f2328" d="M 161.82 127.69 C 161.82 126.27 160.66 125.11 159.24 125.11 C 157.81 125.11 156.66 126.27 156.66 127.69 C 156.66 129.12 157.81 130.27 159.24 130.27 C 160.66 130.27 161.82 129.12 161.82 127.69 Z M 161.82 127.69 "/>
 <path fill="#84962c" d="M 63.21 66.11 C 63.21 64.68 62.06 63.53 60.63 63.53 C 59.21 63.53 58.05 64.68 58.05 66.11 C 58.05 67.54 59.21 68.69 60.63 68.69 C 62.06 68.69 63.21 67.54 63.21 66.11 Z M 63.21 66.11 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="77.907" y="100.784"/>
+<use xlink:href="#glyph-0-0" x="62.151" y="100.135"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="83.716" y="100.784"/>
+<use xlink:href="#glyph-0-1" x="67.959" y="100.135"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="91.923" y="97.693"/>
+<use xlink:href="#glyph-1-0" x="76.167" y="97.043"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="90.458" y="101.4"/>
+<use xlink:href="#glyph-0-2" x="74.702" y="100.75"/>
 </g>
-<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -56.35 75.94 L -52.64 75.94 " transform="matrix(0.997, 0, 0, -0.997, 151.463, 170.017)"/>
+<path fill="none" stroke-width="0.319" stroke="#1f2328" stroke-miterlimit="10" d="M -56.35 75.94 L -52.65 75.94 " transform="matrix(0.997, 0, 0, -0.997, 135.707, 169.367)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="95.281" y="100.784"/>
+<use xlink:href="#glyph-0-3" x="79.525" y="100.135"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="165.109" y="50.119"/>
@@ -151,13 +151,13 @@
 <use xlink:href="#glyph-0-5" x="53.94" y="62.815"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-0" x="165.109" y="91.063"/>
+<use xlink:href="#glyph-3-0" x="139.22" y="91.063"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-1" x="168.342" y="88.456"/>
-<use xlink:href="#glyph-1-2" x="171.561" y="88.456"/>
-<use xlink:href="#glyph-1-3" x="173.87" y="88.456"/>
-<use xlink:href="#glyph-1-0" x="176.477" y="88.456"/>
+<use xlink:href="#glyph-1-1" x="142.454" y="88.456"/>
+<use xlink:href="#glyph-1-2" x="145.672" y="88.456"/>
+<use xlink:href="#glyph-1-3" x="147.981" y="88.456"/>
+<use xlink:href="#glyph-1-0" x="150.589" y="88.456"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="253.23" y="41.223"/>
