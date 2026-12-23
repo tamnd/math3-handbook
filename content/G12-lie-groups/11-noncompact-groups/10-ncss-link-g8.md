@@ -2,7 +2,7 @@
 title: Symmetric spaces
 ---
 
-This section connects the chapter with the symmetric spaces of G8. Let $\mathfrak{g}$ have no compact simple ideal. A compact ideal acts trivially on $G/K$, so we lose nothing.
+This section connects the chapter with the symmetric spaces of G8. Let $\mathfrak{g}$ have no compact simple ideal. The subgroup of a compact ideal fixes each point of $G/K$, so we lose nothing.
 
 ## The space $G/K$ {#sec:ncss-link-g8-space link=G8}
 

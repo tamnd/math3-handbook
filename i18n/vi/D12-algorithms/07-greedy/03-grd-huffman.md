@@ -1,7 +1,7 @@
 ---
 title: "Mã Huffman"
 source: content/D12-algorithms/07-greedy/03-grd-huffman.md
-source_hash: "8dd3e50a"
+source_hash: "dbe79cc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Các trường hợp bằng nhau có thể được phân định theo cách b�
 
 Chứng minh có hai phần của @sec:grd-greedy. Một lập luận trao đổi cho thấy lần gộp đầu tiên là an toàn. Phần còn lại là một bài toán nhỏ hơn cùng loại.
 
-::: lemma lem:grd-siblings (Hai chữ cái hiếm là anh em)
+::: lemma lem:grd-siblings (Hai chữ cái hiếm là anh em) {lean="none: phát biểu dùng các mã tiền tố tối ưu dưới dạng cây nhị phân, mà thư viện này chưa phát biểu"}
 Cho $x$ và $y$ là hai chữ cái có tần số nhỏ nhất. Một mã tiền tố tối ưu nào đó có các từ mã của $x$ và $y$ là hai lá có cùng cha, ở độ sâu lớn nhất của cây.
 :::
 
@@ -86,7 +86,7 @@ Cho $x$ và $y$ là hai chữ cái có tần số nhỏ nhất. Một mã tiền
 Lấy một cây tối ưu $T$. Nó đầy đủ, như ta đã chứng minh ở trên. Cho $a$ là một lá có độ sâu lớn nhất. Cha của nó có một con thứ hai $b$, và $b$ là một lá, vì một con của $b$ sẽ sâu hơn $a$. Sau khi đổi tên $a$ và $b$, ta có thể giả sử $y \ne a$. Đổi chỗ $x$ với $a$. Chi phí thay đổi một lượng $(f_a - f_x)(\ell_x - \ell_a)$, trong đó $\ell$ là độ sâu trong $T$. Thừa số thứ nhất ít nhất là 0, vì $f_x$ nhỏ nhất, và thừa số thứ hai nhiều nhất là 0, vì $a$ sâu nhất. Vậy chi phí không tăng. Đổi chỗ $y$ với $b$ theo cùng cách. Cây mới là tối ưu, và $x$ và $y$ là anh em ở độ sâu lớn nhất.
 :::
 
-::: theorem thm:grd-huffman (Mã Huffman là tối ưu)
+::: theorem thm:grd-huffman (Mã Huffman là tối ưu) {lean="none: chứng minh cần hai chữ cái hiếm của một mã tối ưu, mà thư viện này chưa phát biểu"}
 Với $n \ge 2$ chữ cái, @alg:grd-huffman cho một mã tiền tố có chi phí nhỏ nhất.
 :::
 

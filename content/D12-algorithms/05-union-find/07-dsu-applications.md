@@ -60,7 +60,7 @@ for _, i := range ask[u] {
 }
 ```
 
-::: theorem thm:dsu-lca (Offline least common ancestors)
+::: theorem thm:dsu-lca (Offline least common ancestors) {lean="none: this library has not stated the offline algorithm of Tarjan for least common ancestors yet"}
 @alg:dsu-offline-lca gives the least common ancestor of each pair of the list. For a tree of $n$ nodes and $q$ pairs, it takes $O((n + q) \, \alpha(n))$ steps.
 :::
 

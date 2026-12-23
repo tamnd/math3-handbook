@@ -42,7 +42,7 @@ The function $\varphi(p) = \sum_i a_i b_i^p$ for three recurrences, and the line
 
 For one part, $a b^p = 1$ gives $p = \log_{1/b} a$, the exponent of the leaves in the master theorem. In general $x^p$ is a weighted count of the leaves of the recursion tree, and the integral below adds the work $g$ of all levels.
 
-::: theorem thm:dac-akra-bazzi (The Akra-Bazzi theorem)
+::: theorem thm:dac-akra-bazzi (The Akra-Bazzi theorem) {lean="none: Mathlib has the Akra-Bazzi theorem only for recurrences on the natural numbers, with a sum in place of the integral"}
 Let $T$ satisfy an Akra-Bazzi recurrence (@def:dac-akra-bazzi-recurrence) whose function $g$ has polynomial growth (@def:dac-polynomial-growth), and let $p$ be the real number with $\sum_i a_i b_i^p = 1$. Then
 $$
 T(x) = \Theta\Bigl( x^p \Bigl( 1 + \int_1^x \frac{g(u)}{u^{p+1}} \, du \Bigr) \Bigr) .

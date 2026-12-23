@@ -1,7 +1,7 @@
 ---
 title: "Matroid"
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "8f126516"
+source_hash: "43a9b703"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Các cột của một ma trận tạo thành một matroid, với các tập c�
 ::: lean def:grd-graphic-matroid
 :::
 
-::: proposition prop:grd-graphic-is-matroid (Các rừng tạo thành một matroid)
+::: proposition prop:grd-graphic-is-matroid (Các rừng tạo thành một matroid) {lean="none: tiên đề trao đổi cho các rừng cần đếm số thành phần của một rừng, và chứng minh dài"}
 Với mỗi đồ thị $G$, matroid đồ thị $M(G)$ là một matroid.
 :::
 
@@ -86,7 +86,7 @@ Hàm Go `MatroidGreedy` nhận phép thử tính độc lập dưới dạng m�
 
 Định lý tiếp theo nói rằng tiên đề trao đổi chính là điều mà tham lam cần.
 
-::: theorem thm:grd-rado-edmonds (Rado và Edmonds)
+::: theorem thm:grd-rado-edmonds (Rado và Edmonds) {lean="none: thư viện này có matroid, nhưng không có thuật toán tham lam trên một hệ tập có trọng số"}
 Cho $(E, \mathcal{I})$ là một hệ độc lập. @alg:grd-matroid-greedy trả về một tập độc lập có trọng số lớn nhất với mọi cách chọn trọng số $w \ge 0$ khi và chỉ khi $(E, \mathcal{I})$ là một matroid.
 :::
 

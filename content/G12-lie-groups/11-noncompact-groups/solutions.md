@@ -176,9 +176,9 @@ $$ e^{2s} = e^{2t}\cos^2\varphi + e^{-2t}\sin^2\varphi . $$
 This is a continuous function of $\varphi$ with the minimum $e^{-2t}$ and the maximum $e^{2t}$. So $s$ takes exactly the values in $[-t, t]$.
 
 *Part 2.* Let $ak = k'a'n'$, and let $a'_1, \dots, a'_n$ be the entries of $a'$. For a set $J = \{j_1 < \dots < j_m\}$ let $e_J = e_{j_1} \wedge \dots \wedge e_{j_m}$ in $\bigwedge^m\mathbb{R}^n$. As $a'n'$ is upper triangular, the coefficient of $e_J$ in $\bigwedge^m(a'n')e_J$ is the product of the $a'_j$ with $j \in J$. The maps $\bigwedge^m k$ and $\bigwedge^m k'$ are orthogonal. So the product is at most the norm of $\bigwedge^m(ak) = \bigwedge^m(k'a'n')$, which is the norm of $\bigwedge^ma$, that is $e^{t_1 + \dots + t_m}$. Hence for $y = y(k)$
-$$ \sum_{j \in J} y_j \le t_1 + \dots + t_m \quad \text{for } |J| = m , \qquad \sum_{j = 1}^n y_j = 0 = \sum_{j = 1}^n t_j . $$ {#eq:ncss-majorize}
+$$ \sum_{j \in J} y_j \le t_1 + \dots + t_m \quad \text{for } |J| = m , \qquad \sum_{j = 1}^n y_j = 0 = \sum_{j = 1}^n t_j . $$
 
-Suppose that $y$ is not in the convex hull $C$ of the $wH$. Then there is a vector $c$ with $\sum c_jy_j > \sum c_jz_j$ for all $z \in C$. Let $\pi$ be a permutation with $c_{\pi(1)} \ge \dots \ge c_{\pi(n)}$. By a sum by parts and @eq:ncss-majorize
+Suppose that $y$ is not in the convex hull $C$ of the $wH$. Then there is a vector $c$ with $\sum c_jy_j > \sum c_jz_j$ for all $z \in C$. Let $\pi$ be a permutation with $c_{\pi(1)} \ge \dots \ge c_{\pi(n)}$. By a sum by parts and the inequalities above
 $$ \sum_j c_{\pi(j)}y_{\pi(j)} = \sum_{m < n} (c_{\pi(m)} - c_{\pi(m + 1)})\sum_{j \le m} y_{\pi(j)} \le \sum_{m < n} (c_{\pi(m)} - c_{\pi(m + 1)})\sum_{j \le m} t_j = \sum_j c_{\pi(j)}t_j . $$
 The right side is $\sum c_jz_j$ for the point $z = wH$ with $z_{\pi(j)} = t_j$. This is a contradiction.
 :::
@@ -194,7 +194,7 @@ The right side is $\sum c_jz_j$ for the point $z = wH$ with $z_{\pi(j)} = t_j$. 
 ::: solution exr:ncss-hexagon
 A random rotation is the factor $k$ of a matrix with independent normal entries, because the law of such a matrix does not change under rotations from the left. If its determinant is negative, exchange two rows first. Then apply step 1 of @alg:ncss-factor to $ak$ and take the logarithms of the diagonal.
 
-All $2000$ points lie in the hexagon whose corners are the six permutations of $(1, \frac14, -\frac54)$. In our run the first coordinate goes from $-1.2013$ to $0.9996$, so the points come close to the ends $-\frac54$ and $1$. The test `TestConvexity` of the package checks the inequalities @eq:ncss-majorize for each point.
+All $2000$ points lie in the hexagon whose corners are the six permutations of $(1, \frac14, -\frac54)$. In our run the first coordinate goes from $-1.2013$ to $0.9996$, so the points come close to the ends $-\frac54$ and $1$. The test `TestConvexity` of the package checks the inequalities in the solution of @exr:ncss-kostant for each point.
 :::
 
 ::: solution exr:ncss-lean

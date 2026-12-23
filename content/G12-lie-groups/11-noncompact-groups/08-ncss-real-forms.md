@@ -52,7 +52,7 @@ We state without proof that the classical list is complete [@cartan1914; @helgas
 
 ## The conjugacy classes of $SL(2, \mathbb{R})$ {#sec:ncss-classes}
 
-In $SL(2, \mathbb{R})$ no single abelian subgroup meets all classes. Let $g \in SL(2, \mathbb{R})$ have the trace $s$, so its eigenvalues are the zeros of $\lambda^2 - s\lambda + 1$.
+In $SL(2, \mathbb{R})$ no single abelian subgroup meets all classes (@fig:ncss-classes). Let $g \in SL(2, \mathbb{R})$ have the trace $s$, so its eigenvalues are the zeros of $\lambda^2 - s\lambda + 1$.
 
 1. Let $|s| > 2$. There are two real eigenvalues. We can scale an eigenvector, so $g$ is conjugate to $\operatorname{diag}(\lambda, 1/\lambda)$ in $SL(2, \mathbb{R})$. There is one class for each $s$. It meets $A$ or $-A$.
 2. Let $|s| < 2$. Then $g$ has the eigenvalues $e^{\pm i\varphi}$ with $0 < \varphi < \pi$. It is conjugate to a rotation by $\varphi$ or by $-\varphi$. These two are conjugate in $GL(2, \mathbb{R})$ by $D = \operatorname{diag}(1, -1)$. They are not conjugate in $SL(2, \mathbb{R})$: each other choice of $h$ is $D$ times a matrix $x + yJ$ that commutes with the rotations, and $\det D(x + yJ) = -(x^2 + y^2) < 0$. So there are two classes for each $s$, and both meet $K$.

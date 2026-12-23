@@ -90,7 +90,7 @@ Search, Insert, Delete, Min and Successor all walk along one path from the root,
 
 Insert $n$ distinct keys in a random order, with all $n!$ orders equally likely. The depth of a node is the number of edges from the root to it, and a search for a key in the tree visits its depth plus 1 nodes.
 
-::: proposition prop:dst-random-bst-depth (Depth of a random search tree)
+::: proposition prop:dst-random-bst-depth (Depth of a random search tree) {lean="none: the statement uses search trees built from a random order of insertion, which this library has not stated yet"}
 Let the keys $1, \dots, n$ be inserted in a random order. The sum of the depths of the nodes has the mean $2(n + 1)H_n - 4n$. So the mean depth of a node is $2(1 + 1/n)H_n - 4 = 2 \ln n + O(1)$.
 :::
 

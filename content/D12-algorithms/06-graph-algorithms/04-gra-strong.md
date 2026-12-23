@@ -67,7 +67,7 @@ func (g *Digraph) Kosaraju() (comp []int, k int) {
 }
 ```
 
-::: theorem thm:gra-kosaraju-sharir (Kosaraju and Sharir)
+::: theorem thm:gra-kosaraju-sharir (Kosaraju and Sharir) {lean="none: the proof needs the finish times of a depth-first search, which this library has not stated yet"}
 The searches of line 4 find exactly the strong components of $G$. The numbers $0, 1, \dots, k - 1$ that line 5 gives are a topological order of the component graph: each arc of $G$ between two components goes to a larger number. The algorithm takes $O(n + m)$ steps.
 :::
 

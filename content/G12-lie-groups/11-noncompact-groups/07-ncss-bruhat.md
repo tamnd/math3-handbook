@@ -9,7 +9,7 @@ Let $M = Z_K(\mathfrak{a})$ and $B = MAN$. For $SL(n, \mathbb{R})$ the group $M$
 ::: definition def:ncss-parabolic (Standard parabolic subgroups)
 Let $I$ be a subset of the base $\{\alpha_1, \dots, \alpha_r\}$, and let $\Phi_I$ be the set of the restricted roots in the span of $I$. Let
 $$ \mathfrak{q}_I = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi^+ \cup \Phi_I} \mathfrak{g}_\alpha , \qquad P_I = \{ g \in G : \operatorname{Ad}(g)\mathfrak{q}_I = \mathfrak{q}_I \} . $$ {#eq:ncss-parabolic}
-The groups $P_I$ are the **standard parabolic subgroups** of $G$.
+The groups $P_I$ are the **standard parabolic subgroups of a semisimple Lie group**, here of $G$.
 :::
 
 ::: proposition prop:ncss-parabolic (The smallest and the largest)
@@ -35,7 +35,7 @@ $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ 
 3. Each $g \in BwB$ is $u\dot wb$ for exactly one $b \in B$ and one $u$ in the group $N_w$ of the unipotent upper triangular matrices whose entry $u_{ik}$ with $i < k$ is $0$ unless $w^{-1}(i) > w^{-1}(k)$. The entries that may be nonzero are $\ell(w)$ in number.
 :::
 
-This is the **Bruhat decomposition**.
+This is the **Bruhat decomposition of a real semisimple group** in the case of $SL(n, \mathbb{F})$.
 
 ::: proof
 *Existence.* The product $gb$ with $b \in B$ comes from $g$ if we scale columns and add multiples of a column to later ones. Let $w(1)$ be the row of the lowest nonzero entry of the first column. Scale it to the entry $\pm1$ of $\dot w$, and subtract multiples of the first column from the later ones until the rest of the row $w(1)$ is $0$. Go on with the second column. Its lowest nonzero entry is in another row $w(2)$. The second column has a $0$ in the row $w(1)$, so the zeros there stay. After $n$ steps the row $w(j)$ has the entry of $\dot w$ in the column $j$ and zeros to its right. In the column $j$ all entries below the row $w(j)$ are $0$. So the result is $u\dot w$, where $u$ has ones on the diagonal. The entry $u_{ik}$ with $k = w(j)$ is, up to the sign, the entry in the row $i$ and the column $j$. It is $0$ unless $i \le k$ and $j \le w^{-1}(i)$. So $u \in N_w$. The scalings have the product $1$, since $\det u\dot w = 1$. Hence $g \in N_w\dot wB$.

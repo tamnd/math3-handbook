@@ -55,7 +55,7 @@ return g, m
 
 The gadget does two jobs at once. The triangle allows one vertex from each clause, and the edges between opposite literals force the choices to agree. The construction is from R. M. Karp's paper of 1972 [@karp1972], where satisfiability reduces to CLIQUE with the complement of this graph.
 
-::: corollary cor:ckl-clique-cover (Clique and vertex cover)
+::: corollary cor:ckl-clique-cover (Clique and vertex cover) {lean="none: the proof needs the NP-completeness of 3-SAT, which this library has not stated yet"}
 CLIQUE and VERTEX-COVER are NP-complete.
 :::
 
