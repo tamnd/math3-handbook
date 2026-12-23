@@ -46,7 +46,7 @@ def area(p):
 
 
 CASES = []
-for d, turn, value in (((0, 0, 1), 0, 1), ((1, 1, 0), 320, 2), ((1, 1, 1), 90, 3)):
+for d, turn, value in (((0, 0, 1), 0, 1), ((1, 1, 0), 320, 2), ((1, 1, 1), 75, 3)):
     m = frame(d, turn)
     assert np.allclose(m @ m.T, np.eye(3)) and math.isclose(np.linalg.det(m), 1)
     shadow = hull([(m @ c)[:2] for c in CORNERS])
@@ -62,7 +62,7 @@ ALT = ("Three panels. In each a cube floats over a floor and has a gray shadow u
 def draw(*panels):
     names = ("1", r"\sqrt{2}", r"\sqrt{3}")
     up = np.array([0, 0, HEIGHT])
-    for canvas, (m, shadow), name in zip(panels, CASES, names):
+    for canvas, (m, shadow), name, shift in zip(panels, CASES, names, (0, 0, -0.33)):
         canvas.polygon3([(*p, 0) for p in shadow], fill="ink", k=0.75, opacity=1.0, edge="muted", width=0.6)
         for a, s in FACES:
             b, c = (a + 1) % 3, (a + 2) % 3
@@ -78,4 +78,4 @@ def draw(*panels):
         for p in shadow:
             low = min((m @ c + up)[2] for c in CORNERS if np.allclose((m @ c)[:2], p, atol=1e-6))
             canvas.segment3((*p, 0), (*p, low), color="muted", width=0.5, dash="dashed")
-        canvas.label((*np.mean(shadow, axis=0), 0), name, pos="center")
+        canvas.label(np.array([*np.mean(shadow, axis=0), 0]) + shift * canvas.camera.right, name, pos="center")

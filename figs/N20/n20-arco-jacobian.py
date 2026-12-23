@@ -39,5 +39,5 @@ def draw(one, two):
     two.path([o, b], width=1.2, arrow="->")
     two.label(a, "L e_1", pos="right", gap=4)
     two.label(b, "L e_2", pos="above left", gap=3)
-    two.label(0.62 * a + 0.5 * b, "3", pos="center")
+    two.label(0.3 * a + 0.55 * b, "3", pos="center")
     two.label((0.0, 1.55, 0), "2", pos="below left", gap=4, color="muted")
