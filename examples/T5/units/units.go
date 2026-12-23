@@ -103,6 +103,8 @@ func LastTerm(m int, p int64, n int) (last int) {
 
 // endregion
 
+// region exp
+
 // Exp returns exp(x) modulo p^n for v_p(x) > 1/(p-1).
 func Exp(x *big.Int, p int64, n int) *big.Int {
 	if x.Sign() == 0 {
@@ -127,6 +129,8 @@ func Exp(x *big.Int, p int64, n int) *big.Int {
 	}
 	return sum.Mod(sum, q)
 }
+
+// endregion
 
 // CountIndex returns the index of the m-th powers in the multiplicative group
 // of Q_p by a count of the units modulo p^n. It is right if n >= 2 v_p(m) + 1.

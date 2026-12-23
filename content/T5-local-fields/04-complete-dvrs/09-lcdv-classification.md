@@ -69,7 +69,7 @@ Step 1 is right by part 2 of @thm:lcdv-teichmuller, since $a^{1/p^n} = a$ in $\m
 
 For the logarithm the denominators cost digits. To know $x^n/n$ modulo $p^N$, we must know $x^n$ modulo $p^{N + v_p(n)}$.
 
-::: algorithm alg:lcdv-log (Logarithm and exponential modulo $p^N$)
+::: algorithm alg:lcdv-log (Logarithm modulo $p^N$)
 Input: a prime $p$, an integer $u = 1 + x$ with $p \mid x$, and $N \geq 1$. Output: $\log u$ modulo $p^N$.
 
 1. Let $m = v_p(x)$. Find the largest $n$ with $nm - v_p(n) < N$, and call it $T$.
@@ -118,7 +118,46 @@ To find $\log 6$ in $\mathbb{Q}_5$ with $N = 100$ digits we need $T = 100$ terms
 The number $g$ of extra digits in @alg:lcdv-log against the number $T$ of terms, for $p = 2$ and $p = 5$. A step occurs at each power of $p$.
 :::
 
-One more idea saves terms. We have $\log u = p^{-s}\log(u^{p^s})$, and $u^{p^s}$ has a higher level. With $s$ near $\sqrt N$ the number of terms falls from about $N$ to about $\sqrt N$, and we lose $s$ digits. The exponential needs more care, since $v_p(n!)$ grows like $\frac n{p - 1}$. For $v(x) = 1$ and $p$ odd the terms $x^n/n!$ have at least the valuation $n - \frac{n - 1}{p - 1}$. The function `Exp` in the package adds $T$ of them with $\frac T{p - 1}$ extra digits.
+One more idea saves terms. We have $\log u = p^{-s}\log(u^{p^s})$, and $u^{p^s}$ has a higher level. With $s$ near $\sqrt N$ the number of terms falls from about $N$ to about $\sqrt N$, and we lose $s$ digits.
+
+The exponential needs more care, since $v_p(n!)$ grows like $\frac n{p - 1}$, and not like a logarithm.
+
+::: algorithm alg:lcdv-exp (Exponential modulo $p^N$)
+Input: a prime $p$, an integer $x$ with $v_p(x) > \frac1{p - 1}$, and $N \geq 1$. Output: $\exp x$ modulo $p^N$.
+
+1. Let $m = v_p(x)$. Find the largest $n$ with $nm - \lfloor \frac{n - 1}{p - 1} \rfloor < N$, and call it $T$.
+2. Compute the powers $x^n$ with $N + \lfloor \frac T{p - 1} \rfloor + 1$ digits. Keep $n! = p^{l_n}b_n$ as the pair of the exponent $l_n$ and of $b_n$ modulo $p^N$.
+3. Add $\frac{x^n}{p^{l_n}} \cdot b_n^{-1}$ for $0 \leq n \leq T$.
+
+```go file=examples/T5/units/units.go region=exp
+// Exp returns exp(x) modulo p^n for v_p(x) > 1/(p-1).
+func Exp(x *big.Int, p int64, n int) *big.Int {
+    if x.Sign() == 0 {
+        return big.NewInt(1)
+    }
+    m, last := Valuation(x, p), 0
+    for k := 1; k*m-(k-1)/int(p-1) < n; k++ {
+        last = k
+    }
+    q := Pow(p, n)
+    guard := Pow(p, n+last/int(p-1)+1)
+    sum, power, fact, lost := big.NewInt(1), big.NewInt(1), big.NewInt(1), 0
+    for k := 1; k <= last; k++ {
+        power.Mul(power, x).Mod(power, guard)
+        r := int64(k)
+        for ; r%p == 0; r /= p {
+            lost++
+        }
+        fact.Mul(fact, big.NewInt(r)).Mod(fact, q)
+        term := new(big.Int).Quo(power, Pow(p, lost))
+        sum.Add(sum, term.Mul(term, new(big.Int).ModInverse(fact, q)))
+    }
+    return sum.Mod(sum, q)
+}
+```
+:::
+
+By @eq:lcdv-denominators we have $l_n \leq \frac{n - 1}{p - 1}$, so the terms with $n > T$ are divisible by $p^N$, and step 2 keeps enough digits. For $\mathbb{Q}_5$, $x = 5$ and $N = 100$ we get $T = 131$ and $33$ extra digits, where the logarithm needs $2$. The test of the package computes $\exp(\log u)$ and finds $u$ again to $40$ digits.
 
 ::: pitfall pit:lcdv-precision (Digits that are not there)
 If $u$ is known only modulo $p^N$, then $\log u$ is known only modulo $p^N$, by part 2 of @thm:lcdv-log-exp for $p$ odd. No larger working precision can give more. The extra digits in step 2 are for the powers $x^n$ of one fixed integer $x$, and not for unknown digits of $u$.
