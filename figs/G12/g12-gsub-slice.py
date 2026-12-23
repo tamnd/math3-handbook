@@ -34,7 +34,7 @@ def slices(l, r):
         l.path([p, q], color="accent", width=1.0)
     for p, q in coset(YG):
         l.path([p, q], color="ink", width=0.6, dash="dashed")
-    l.path([-V * N, V * N], color="ink", width=2.6)
+    l.path([-V * N, V * N], color="ink", width=2.0)
     l.label(GAP / 2 * N + 0.06 * D, r"\exp V", pos="center", size="footnotesize")
     end = max((q for s in coset(0.0) for q in s if abs(np.dot(q, N)) < 1e-9), key=lambda q: q[0])
     l.label(end, "H", pos="right", gap=4, color="accent")

@@ -13,7 +13,7 @@ import numpy as np
 from g12glieakit import Scene
 from mhb.figlib import FULL, figure
 
-LAT = math.radians(28)
+LAT = math.radians(15)
 
 
 def frame(t):
@@ -27,10 +27,10 @@ for t in np.linspace(0, 2 * math.pi, 50):
     assert np.allclose(m.T @ m, np.eye(3)) and math.isclose(np.linalg.det(m), 1)
     assert np.linalg.norm(m - np.column_stack(frame(t + 0.01))) < 0.03
 assert np.allclose(np.column_stack(frame(0)), np.column_stack(frame(2 * math.pi)))
-AZ, EL = -70, 24
+AZ, EL = -70, 36
 EYE = np.array([math.cos(math.radians(EL)) * math.cos(math.radians(AZ)),
                 math.cos(math.radians(EL)) * math.sin(math.radians(AZ)), math.sin(math.radians(EL))])
-ALT = ("On the left a sphere with a circle of latitude. At six points of the circle there are two short arrows, one along "
+ALT = ("On the left a sphere with a circle of latitude. At five points of the circle there are two short arrows, one along "
        "the circle and one toward the north pole. On the right a torus with a curve around its outside and a circle "
        "around its tube.")
 
@@ -45,16 +45,16 @@ def bundle(l, r):
             l.path([p, q], color="ink", width=0.9)
         elif round(a / ts[1]) % 4 < 2:
             l.path([p, q], color="muted", width=0.6)
-    for d in (-120, -95, -70, -45, -20, 5):
+    for d in (-136, -103, -70, -37, -4):
         v, w, p = frame(math.radians(d))
         assert p @ EYE > 0
-        l.path([p, p + 0.27 * v], color="accent", width=1.0, arrow="->")
-        l.path([p, p + 0.27 * w], color="ink", width=1.0, arrow="->")
+        l.path([p, p + 0.36 * v], color="accent", width=1.0, arrow="->")
+        l.path([p, p + 0.36 * w], color="ink", width=1.0, arrow="->")
         l.point(p, r=1.4)
     v, w, p = frame(math.radians(-70))
     l.label(p, "p", pos="below", gap=4)
-    l.label(p + 0.27 * w, "w", pos="above", gap=3)
-    l.label(p + 0.2 * v, "v", pos="below", gap=4, color="accent")
+    l.label(p + 0.36 * w, "w", pos="above", gap=3)
+    l.label(p + 0.36 * v, "v", pos="below", gap=4, color="accent")
     big, tube = 1.0, 0.42
     f = lambda a, b: ((big + tube * math.cos(b)) * math.cos(a), (big + tube * math.cos(b)) * math.sin(a), tube * math.sin(b))
     s = Scene(r)

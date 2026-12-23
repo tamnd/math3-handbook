@@ -52,7 +52,7 @@ def limit(l, r):
         l.path([(0, 0), pts[-1]], color="muted", width=0.4)
         for p in pts:
             l.point(p, r=1.5)
-        l.label(pts[-1], f"m_{k}X_{k}", pos=deg, gap=8)
+        l.label(pts[-1], f"m_{k}X_{k}", pos="left" if k == 2 else deg, gap=5 if k == 2 else 8)
     l.label(MULT[0][0], "X_1", pos="left", gap=4)
     l.point((0, 0), "0", pos="below", gap=4)
     square(r, -0.5)
