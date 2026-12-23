@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.01pt" height="135.56pt" viewBox="0 0 268.01 135.56">
 <!-- figure p8-rmn-volume from figs/P8/p8-rmn-volume.py, function volume; fig:rmn-volume -->
-<metadata id="m3-figure">{"name": "p8-rmn-volume", "source": "figs/P8/p8-rmn-volume.py", "function": "volume", "labels": ["fig:rmn-volume"], "sha256": "ba73586411dc82ac6460e01ee26377c9ab9fffbc58e571faeab9b536d4c86929", "alt": "A graph with logarithmic axes. Over the radius from 0.125 to 1 the upper bound falls from 289 to 9 and the lower bound from 64 to 1. Seven dots for greedy sets are between the two curves."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rmn-volume", "source": "figs/P8/p8-rmn-volume.py", "function": "volume", "labels": ["fig:rmn-volume"], "sha256": "388a427a4257be047f625ee58c5fe5c37f738dd2fc4ec3b3fdd43d811ec75513", "alt": "A graph with logarithmic axes. Over the radius from 0.125 to 1 the upper bound falls from 289 to 9 and the lower bound from 64 to 1. Seven dots for greedy sets are between the two curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
