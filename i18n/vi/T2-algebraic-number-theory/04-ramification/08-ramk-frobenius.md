@@ -1,7 +1,7 @@
 ---
 title: "Phần tử Frobenius"
 source: content/T2-algebraic-number-theory/04-ramification/08-ramk-frobenius.md
-source_hash: "b99c7f6a"
+source_hash: "c266ad03"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một phần tử $\sigma$ của $G$ thỏa @eq:ramk-frobenius thì thuộc $D(\
 
 A5 đã định nghĩa lớp Frobenius của $p$ cho một đa thức, cùng với @thm:cgal-dedekind. Lớp đó là lớp Frobenius của mục này, theo lập luận sau. Chứng minh ở đó lấy các nghiệm $\beta_i$ của $\bar f$ theo một thứ tự bất kỳ. Nếu $\beta_i$ được thay bằng $\beta_{\rho(i)}$ thì $T$ trở thành $\rho^{-1}T$ và $\pi$ trở thành $\rho^{-1}\pi\rho$. Vậy $\tau_0^{-1}\pi\tau_0$ không đổi, và thứ tự không quan trọng. Cho $a_1, \dots, a_n$ là các nghiệm của $f(x)$. Lấy một nguyên tố $\mathfrak{P}$ trên $p$, và cho $\beta_i$ là lớp của $a_i$ modulo $\mathfrak{P}$. Khi đó tích trên $G$ trong chứng minh ấy rút gọn modulo $\mathfrak{P}$ thành tích trên cùng tập $G$. Vậy ở đó $T = G$, và ta có thể lấy $\tau_0 = 1$. Lớp của $p$ khi ấy là lớp của hoán vị $\pi$ với $\beta_i^p = \beta_{\pi(i)}$, và theo @eq:ramk-frobenius đây là $\operatorname{Frob}_{\mathfrak{P}}$ xem như một hoán vị của các nghiệm. Sau đây là định lý trong ngôn ngữ của chương này.
 
-::: proposition prop:ramk-cycles (Chu trình và nhân tử)
+::: proposition prop:ramk-cycles (Chu trình và nhân tử) {lean="none: kiểu chu trình của Frobenius trên các nghiệm cần mối liên hệ giữa các nhân tử của đa thức modulo p và trường phân rã của nó, mà Mathlib không có"}
 Cho $f(x) \in \mathbb{Z}[x]$ là monic với các nghiệm khác nhau, cho $L$ là trường phân rã của nó, và cho $p$ là một số nguyên tố không chia hết $\operatorname{disc} f$. Khi đó $p$ không phân nhánh trong $L$. Với mọi nguyên tố $\mathfrak{P}$ của $L$ trên $p$, phần tử $\operatorname{Frob}_{\mathfrak{P}}$ hoán vị các nghiệm của $f$ theo các chu trình. Độ dài của các chu trình là bậc của các nhân tử bất khả quy của $f$ modulo $p$.
 :::
 
@@ -39,7 +39,7 @@ Theo @eq:ramk-frobenius, $\operatorname{Frob}_{\mathfrak{P}}(a_i) = a_j$ khi và
 
 Nếu $f(x)$ bất khả quy với một nghiệm $a$ thì $p$ không chia hết chỉ số của $a$. Vậy theo @thm:ramk-kummer-dedekind độ dài của các chu trình cũng là các bậc thặng dư của các nguyên tố trên $p$ trong $\mathbb{Q}(a)$. Với một đa thức bậc ba, điều này cho một thuật toán không cần phân tích. Một phần tử Frobenius cố định một nghiệm với mỗi nghiệm của $f$ trong $\mathbb{F}_p$, và đó là các nghiệm của $\gcd(x^p - x, f)$.
 
-::: algorithm alg:ramk-frobenius (Chu trình Frobenius của một đa thức bậc ba)
+::: algorithm alg:ramk-frobenius (Chu trình Frobenius của một đa thức bậc ba) {lean="none: thuật toán đọc các chu trình của Frobenius từ các nhân tử modulo p, một mối liên hệ mà Mathlib không có"}
 Đầu vào: một đa thức bậc ba monic $f$ trên $\mathbb{Z}$, và một số nguyên tố $p$ không chia hết $\operatorname{disc} f$. Đầu ra: độ dài các chu trình của một phần tử Frobenius của $p$ trên các nghiệm của $f$.
 
 ```go file=examples/T2/splitting/splitting.go region=frobenius

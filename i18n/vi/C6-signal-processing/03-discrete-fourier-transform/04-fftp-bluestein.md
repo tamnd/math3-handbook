@@ -1,7 +1,7 @@
 ---
 title: "Mọi độ dài với chi phí cỡ N log N"
 source: content/C6-signal-processing/03-discrete-fourier-transform/04-fftp-bluestein.md
-source_hash: "14614e49"
+source_hash: "9f47db59"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với một độ dài nguyên tố, @thm:fftp-cooley-tukey không có gì để
 $$ 2kn = k^2 + n^2 - (k - n)^2 . $$ {#eq:fftp-square}
 Nó biến tích $kn$ trong số mũ thành hiệu $k - n$, mà một tổng theo các hiệu là một tích chập.
 
-::: theorem thm:fftp-bluestein (Bluestein)
+::: theorem thm:fftp-bluestein (Bluestein) {lean="none: the chirp identity with a circular convolution of length L needs a reindexing of sums modulo L that has no short proof from Mathlib"}
 Cho $N \ge 1$ và $c[n] = e^{-\pi i n^2/N}$ với $n \in \mathbb{Z}$. Cho $L \ge 2N - 1$, và cho $a$ và $b$ là các tín hiệu độ dài $L$ có
 $$ a[n] = x[n]\, c[n] \ (0 \le n < N) , \qquad b[n] = \overline{c[n]} \ (0 \le n < N) , \qquad b[L - n] = \overline{c[n]} \ (0 < n < N) $$
 và mọi giá trị khác bằng $0$. Khi đó

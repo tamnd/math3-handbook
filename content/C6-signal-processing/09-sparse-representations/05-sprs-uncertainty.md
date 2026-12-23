@@ -7,7 +7,7 @@ The spikes and the sinusoids are two orthonormal bases of $\mathbb{C}^m$. The Do
 Let $u_1, \dots, u_m$ and $v_1, \dots, v_m$ be orthonormal bases of $\mathbb{K}^m$, and let $(U \ V)$ be the dictionary of all $2m$ vectors. Its coherence is $\mu = \max_{i,j} |\langle u_i, v_j \rangle|$. Since $\sum_j |\langle u_i, v_j \rangle|^2 = \lVert u_i \rVert^2 = 1$, one of the $m$ terms is at least $\frac1m$. So
 $$ \frac{1}{\sqrt m} \le \mu \le 1 . $$ {#eq:sprs-two-bases-mu}
 
-::: theorem thm:sprs-uncertainty (Uncertainty for two bases)
+::: theorem thm:sprs-uncertainty (Uncertainty for two bases) {lean="none: the uncertainty principle for two bases needs a Cauchy-Schwarz bound on the coefficients in both bases with the coherence, which has no short proof from Mathlib"}
 Let $y \in \mathbb{K}^m$, $y \ne 0$, have $p$ nonzero coefficients in the basis $(u_i)$ and $q$ nonzero coefficients in the basis $(v_j)$. Then
 $$ p \, q \ge \frac{1}{\mu^2} \quad \text{and} \quad p + q \ge \frac2\mu . $$ {#eq:sprs-uncertainty}
 Consequently $\operatorname{spark}(U \ V) \ge \frac2\mu$, and a representation with fewer than $\frac1\mu$ nonzero entries is the only sparsest one.

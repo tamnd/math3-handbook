@@ -1,7 +1,7 @@
 ---
 title: "Lấy mẫu vượt mức"
 source: content/C6-signal-processing/02-sampling/04-smpl-oversampling.md
-source_hash: "b73f81fd"
+source_hash: "98642b6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $f$ có băng tần giới hạn trong $[-\frac W2, \frac W2]$. Lấy mẫu 
 
 Khi $\lambda > 1$, giữa các bản sao của phổ có những khoảng trống rộng $F - W$. Khi đó hàm hộp dùng để cắt lấy một bản sao có thể có các cạnh dốc nằm trong khoảng trống, và nhân của nó giảm nhanh hơn.
 
-::: proposition prop:smpl-fast-kernel (Nhân giảm nhanh)
+::: proposition prop:smpl-fast-kernel (Nhân giảm nhanh) {lean="none: the formula with a fast kernel needs the sampling theorem with oversampling and Fourier inversion for the kernel, which Mathlib does not give in this form"}
 Cho $f$ liên tục và có băng tần giới hạn trong $[-\frac W2, \frac W2]$, và cho $F = \lambda W$ với $\lambda > 1$. Cho $\hat g$ là một hàm đo được bị chặn, bằng $1$ khi $|\xi| \le \frac W2$ và bằng $0$ khi $|\xi| \ge F - \frac W2$, và cho $g(t) = \int \hat g(\xi)\, e^{2\pi i t\xi} \, d\xi$.
 
 1. Với mọi $t$ thực
@@ -50,7 +50,7 @@ Tại $\lambda = 2$, hằng số sai số không quá $\sqrt2$, so với $\infty
 
 Cho các mẫu $f(\frac nF)$ đã biết với mọi $n$ nằm ngoài một tập hữu hạn $E$. Ở tốc độ Nyquist, các mẫu còn thiếu có thể là bất cứ số nào. Khi $\lambda > 1$ thì không.
 
-::: theorem thm:smpl-missing (Các mẫu bị mất)
+::: theorem thm:smpl-missing (Các mẫu bị mất) {lean="none: the linear system for lost samples needs the oversampled sampling formula and the invertibility of an operator on band-limited functions, which Mathlib does not have"}
 Cho $f$ liên tục và có băng tần giới hạn trong $[-\frac W2, \frac W2]$, cho $F = \lambda W$ với $\lambda > 1$, và cho $E \subset \mathbb{Z}$ hữu hạn. Khi đó các số $f(\frac nF)$ với $n \notin E$ xác định tất cả các số còn lại. Các số $v_m = f(\frac mF)$, $m \in E$, là nghiệm duy nhất của hệ tuyến tính
 $$ v_m - \frac1\lambda \sum_{n \in E} \operatorname{sinc}\Big( \frac{m - n}{\lambda} \Big) v_n = \frac1\lambda \sum_{n \notin E} \operatorname{sinc}\Big( \frac{m - n}{\lambda} \Big) f(n/F) \qquad (m \in E) , $$ {#eq:smpl-missing}
 và ma trận của hệ này đối xứng và xác định dương.

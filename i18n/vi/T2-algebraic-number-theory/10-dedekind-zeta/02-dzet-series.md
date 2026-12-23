@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Dirichlet"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/02-dzet-series.md
-source_hash: "b73af1bf"
+source_hash: "0c312bf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ với các hệ số phức $a_m$ và một biến phức $s$.
 
 Ta viết $\operatorname{Re} s$ cho phần thực của $s$. Giá trị tuyệt đối của $m^{-s}$ là $m^{-\operatorname{Re} s}$. Một chuỗi lũy thừa hội tụ trong một đĩa. Với một chuỗi Dirichlet, đĩa trở thành một nửa mặt phẳng, và sự hội tụ tại một điểm cho sự hội tụ trong cả nửa mặt phẳng ở bên phải điểm đó.
 
-::: proposition prop:dzet-half-plane (Sự hội tụ trong một nửa mặt phẳng)
+::: proposition prop:dzet-half-plane (Sự hội tụ trong một nửa mặt phẳng) {lean="none: sự hội tụ từ cận của các tổng riêng có dấu không có trong Mathlib, vì phép thử của Mathlib cho chuỗi L dùng cận của các tổng giá trị tuyệt đối"}
 Cho $A(m) = a_1 + \dots + a_m$.
 
 1. Giả sử có các số thực $C$ và $b \geq 0$ với $\lvert A(m) \rvert \leq Cm^b$ với mọi $m \geq 1$. Khi đó chuỗi $\sum a_mm^{-s}$ hội tụ với mọi $s$ có $\operatorname{Re} s > b$. Sự hội tụ là đều trên các tập con compact của nửa mặt phẳng này, và tổng chỉnh hình ở đó.

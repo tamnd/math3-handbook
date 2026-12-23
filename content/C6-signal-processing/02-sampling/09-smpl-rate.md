@@ -14,7 +14,7 @@ Let $M \ge 1$ be an integer and $x$ a signal. **Downsampling** by $M$ gives the 
 
 Both maps are linear, but they are not time-invariant for $M \ge 2$ (@def:ltis-lti). If you move $x$ by one step, $\downarrow_2 x$ gets the other half of the values. The convolution $h * x$ in the next statement is that of @def:ltis-convolution.
 
-::: proposition prop:smpl-resampling (Rules for a change of rate)
+::: proposition prop:smpl-resampling (Rules for a change of rate) {lean="none: the rules need the discrete time Fourier transform of l^1 signals as a function on the circle with its sums over the M branches, which the Lean files do not develop"}
 Let $M \ge 1$, and let $x \in \ell^1$. For every real $\omega$:
 
 1. $\widehat{\uparrow_M x}(\omega) = \hat x(M\omega)$.

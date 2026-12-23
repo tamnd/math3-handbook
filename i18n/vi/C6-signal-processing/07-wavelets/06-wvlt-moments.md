@@ -1,7 +1,7 @@
 ---
 title: "Mômen triệt tiêu"
 source: content/C6-signal-processing/07-wavelets/06-wvlt-moments.md
-source_hash: "c7eea248"
+source_hash: "73f660ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \int_{\mathbb{R}} x^m \, \psi(x) \, dx = 0 \qquad \text{với } m = 0, 1, \do
 
 Khi đó $\psi$ trực giao với mọi đa thức bậc nhỏ hơn $p$, và mọi $\psi_{j, k}$ cũng vậy. Sóng con Haar có một mômen triệt tiêu, vì mômen bậc nhất của nó là $\int x \, \psi(x) \, dx = -\frac14$.
 
-::: proposition prop:wvlt-strang-fix (Mômen, không điểm và đa thức)
+::: proposition prop:wvlt-strang-fix (Mômen, không điểm và đa thức) {lean="none: the equivalence of vanishing moments, zeros of m_0 and the reproduction of polynomials needs the Strang-Fix theory on L^2 of the line, which Mathlib does not have"}
 Với $p \ge 1$, các điều sau tương đương.
 
 1. Sóng con $\psi$ có $p$ mômen triệt tiêu.
@@ -48,7 +48,7 @@ Với $p = 1$, phương trình @eq:wvlt-constant-sums nói rằng $\sum_k \varph
 
 Theo @def:mcont-holder, một hàm là Hölder bậc $\alpha \le 1$ nếu $|f(x) - f(y)| \le K |x - y|^\alpha$. Với $\alpha > 1$, cho $m$ là số nguyên lớn nhất nhỏ hơn $\alpha$. Ta gọi $f$ là *Hölder bậc* $\alpha$ với hằng số $K$ nếu $f$ có $m$ đạo hàm liên tục và $f^{(m)}$ là Hölder bậc $\alpha - m$ với hằng số $K$. Với $\alpha = 2$, điều này đúng nếu $|f''| \le K$.
 
-::: theorem thm:wvlt-decay (Độ lớn của các hệ số)
+::: theorem thm:wvlt-decay (Độ lớn của các hệ số) {lean="none: the decay of wavelet coefficients of Holder functions needs the vanishing moments and the decay of the wavelet, with a Taylor bound that has no short proof from Mathlib"}
 Cho $\psi$ có $p$ mômen triệt tiêu, và cho $f$ là Hölder bậc $\alpha \le p$ trên $\mathbb{R}$ với hằng số $K$. Khi đó với mọi $j$ và $k$
 $$ |\langle \psi_{j, k}, f \rangle| \le C \, 2^{-j(\alpha + 1/2)} , \qquad C = K \int_{\mathbb{R}} |y|^\alpha \, |\psi(y)| \, dy . $$ {#eq:wvlt-decay}
 Với $j$ và $k$ cho trước, chỉ cần $f$ thỏa mãn điều kiện trên khoảng ngắn nhất chứa $k 2^{-j}$ và giá của $\psi_{j, k}$.

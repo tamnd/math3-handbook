@@ -1,7 +1,7 @@
 ---
 title: "Sai số làm tròn"
 source: content/C6-signal-processing/03-discrete-fourier-transform/07-fftp-rounding.md
-source_hash: "04af88a0"
+source_hash: "e7deea27"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một biến đổi độ dài $2^{20}$ cần khoảng $10^8$ phép toán trong 
 
 Ta dùng mô hình của C3 (@lem:bks-gamma-rules). Mỗi phép toán thực trả về kết quả chính xác nhân với $1 + \delta$, trong đó $\lvert \delta \rvert \le u$, $u$ là [[unit-roundoff|đơn vị làm tròn]], và $\gamma_n = \frac{nu}{1 - nu}$. Không có số nào tràn trên hay tràn dưới. Các hệ số xoay cũng được tính, và ta phải nói rõ chúng được tính tốt đến đâu. Ta giả thiết rằng mỗi hệ số $\hat w$ được tính cho một hệ số chính xác $w$ thỏa mãn $\lvert \hat w - w \rvert \le \mu$. Nếu phần thực và phần ảo là các giá trị chính xác được làm tròn đúng thì có thể lấy $\mu = u$.
 
-::: theorem thm:fftp-rounding (Sai số của biến đổi cơ số 2)
+::: theorem thm:fftp-rounding (Sai số của biến đổi cơ số 2) {lean="none: Mathlib has no model of floating point arithmetic with unit roundoff, so the error bound for the radix-2 transform has no statement there"}
 Cho $N = 2^t$, cho $2u < 1$, và cho $\hat X$ là kết quả của biến đổi cơ số 2 của $x$ trong số học này, với các hệ số xoay có sai số không quá $\mu$. Cho
 $$ \eta = (1 + \mu)(1 + \sqrt2\, \gamma_2)(1 + u) - 1 . $$ {#eq:fftp-eta}
 Nếu $t\eta < 1$ thì

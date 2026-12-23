@@ -16,7 +16,7 @@ In continuous time a signal is a function $f(t)$, and the convolution is the int
 (a) The circuit with a resistor and a capacitor. (b) Its answer to a step of the input from $0$ to $1$ at the time $0$, with $RC = 1$ ms, and the values of the recursion @eq:ltis-rc-recursion at $8000$ samples a second. The dots lie on the curve.
 :::
 
-::: proposition prop:ltis-rc (The circuit as a filter)
+::: proposition prop:ltis-rc (The circuit as a filter) {lean="none: Mathlib has no existence and uniqueness of bounded solutions of a linear differential equation with a piecewise continuous input, given by an integral against an exponential kernel"}
 Let $u$ be bounded and piecewise continuous on $\mathbb{R}$. Among the bounded continuous functions $v$ there is exactly one that satisfies @eq:ltis-rc at every point where $u$ is continuous, namely
 $$ v(t) = \int_0^\infty h(s)\, u(t-s)\, ds, \qquad h(t) = \frac{1}{RC}\, e^{-t/RC} \ \text{ for } t > 0, \quad h(t) = 0 \ \text{ for } t < 0 . $$ {#eq:ltis-rc-response}
 The tone $u(t) = e^{2\pi i \xi t}$ gives $v = \hat h(\xi)\, u$ with
@@ -37,7 +37,7 @@ So the frequency response is the Fourier transform of $h$ on the line (@def:ftr-
 
 Now let the input be constant between the samples, as a converter from numbers to voltages makes it. We look at the capacitor only at the times $nT$.
 
-::: proposition prop:ltis-rc-sampled (The circuit is a recursive filter)
+::: proposition prop:ltis-rc-sampled (The circuit is a recursive filter) {lean="none: the recursion needs the solution formula of the circuit equation from prop:ltis-rc, which the Lean files do not state"}
 Let $T > 0$ and $a = e^{-T/RC}$. Let $v$ be a continuous solution of @eq:ltis-rc for an input with $u(t) = x[n]$ on $[nT, (n+1)T)$. Then for every $n$, exactly,
 $$ v((n+1)T) = a\, v(nT) + (1 - a)\, x[n] . $$ {#eq:ltis-rc-recursion}
 :::

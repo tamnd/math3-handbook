@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi lũy thừa và một phương trình"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/05-padl-series.md
-source_hash: "bf75ee52"
+source_hash: "285780b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Nếu chuỗi hội tụ thì các hiệu $a_n$ của các tổng riêng tiến 
 
 Trên các số thực, chuỗi điều hòa cho thấy điều này sai. Vậy một chuỗi lũy thừa $a_0 + a_1x + a_2x^2 + \cdots$ với $a_n \to 0$ hội tụ với mọi $x \in \mathbb{Z}_p$. Nó hội tụ đều, nên nó là một hàm liên tục trên $\mathbb{Z}_p$. Nó có thể có bao nhiêu không điểm? Một đa thức bậc $N$ có nhiều nhất $N$ không điểm. Với một chuỗi lũy thừa, các hệ số lớn nhất thay cho bậc.
 
-::: theorem thm:padl-strassmann (Strassmann)
+::: theorem thm:padl-strassmann (Strassmann) {lean="none: Mathlib không có định lý Strassmann, mà chứng minh cần định lý chuẩn bị Weierstrass cho chuỗi lũy thừa"}
 Cho $f(x) = a_0 + a_1x + a_2x^2 + \cdots$ với $a_n \in \mathbb{Q}_p$, $a_n \to 0$, và không phải mọi $a_n = 0$. Cho $N$ là chỉ số cuối cùng với $\lvert a_N \rvert_p = \max_n \lvert a_n \rvert_p$. Khi đó $f(x)$ có nhiều nhất $N$ không điểm trong $\mathbb{Z}_p$.
 :::
 
@@ -44,7 +44,7 @@ Từ “cuối cùng” là cần thiết. Với $x - x^2$, các hệ số của
 
 Các số $1, 9, 25, 121$ và $32761 = 181^2$ là các bình phương, và thêm $7$ vào mỗi số thì được một lũy thừa của $2$. Còn số nào nữa không?
 
-::: theorem thm:padl-nagell (Ramanujan và Nagell)
+::: theorem thm:padl-nagell (Ramanujan và Nagell) {lean="none: chứng minh dùng định lý Strassmann, mà Mathlib không có"}
 Phương trình $x^2 + 7 = 2^n$ có nghiệm trong các số nguyên $x$ và $n$ đúng với $n = 3, 4, 5, 7, 15$. Các nghiệm có $\lvert x \rvert = 1, 3, 5, 11, 181$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Các dạng phân rã"
 source: content/T2-algebraic-number-theory/04-ramification/09-ramk-shapes.md
-source_hash: "964ef866"
+source_hash: "4b811b68"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Tỉ lệ của ba dạng phân rã trong $\mathbb{Q}(\sqrt[3]{2})$ trong các s
 
 Với một trường bậc hai, dạng phân rã của $p$ chỉ phụ thuộc vào $p$ modulo $\lvert d_K \rvert$, như Chương 8 chứng minh. Với $K = \mathbb{Q}(\sqrt[3]{2})$ không có số nào như thế.
 
-::: proposition prop:ramk-no-congruence (Phân rã hoàn toàn không phải là một điều kiện đồng dư trong một trường không abel)
+::: proposition prop:ramk-no-congruence (Phân rã hoàn toàn không phải là một điều kiện đồng dư trong một trường không abel) {lean="none: chứng minh dùng định lý mật độ Chebotarev, mà Mathlib không có"}
 Cho $K$ là một trường số, cho $L$ là bao đóng Galois của nó trên $\mathbb{Q}$, và giả sử $\operatorname{Gal}(L/\mathbb{Q})$ không abel. Khi đó với mọi $m \geq 1$ có vô hạn số nguyên tố $p \equiv 1 \pmod m$ phân rã hoàn toàn trong $K$, và vô hạn số nguyên tố $p \equiv 1 \pmod m$ không phân rã hoàn toàn ở đó.
 :::
 

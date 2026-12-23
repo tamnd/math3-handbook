@@ -1,7 +1,7 @@
 ---
 title: "Từ bộ lọc đến hàm"
 source: content/C6-signal-processing/07-wavelets/05-wvlt-cascade.md
-source_hash: "d1348c6a"
+source_hash: "241c86c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho đến nay hàm tỉ lệ có trước và cho ra bộ lọc. Để dựng c
 $$ \hat\varphi(\xi) = m_0\Big( \frac{2\pi\xi}{2} \Big) \, m_0\Big( \frac{2\pi\xi}{4} \Big) \cdots m_0\Big( \frac{2\pi\xi}{2^n} \Big) \, \hat\varphi\Big( \frac{\xi}{2^n} \Big) . $$ {#eq:wvlt-iterate}
 Khi $n \to \infty$, thừa số cuối tiến đến $\hat\varphi(0)$. Vậy bộ lọc xác định $\hat\varphi$, sai khác hằng số này, như một tích vô hạn.
 
-::: theorem thm:wvlt-cohen (Từ bộ lọc đến hàm tỉ lệ)
+::: theorem thm:wvlt-cohen (Từ bộ lọc đến hàm tỉ lệ) {lean="none: Cohen's condition needs the infinite product of the filter response and its convergence in L^2 of the line, which Mathlib does not have"}
 Cho $h[n]$ bằng $0$ trừ khi $N_1 \le n \le N_2$, cho $\sum_n h[n] = \sqrt2$, và cho $h$ là một bộ lọc gương liên hợp. Giả sử $m_0(\omega) \ne 0$ khi $|\omega| \le \frac\pi2$. Khi đó tích
 $$ \Phi(\xi) = \prod_{j=1}^\infty m_0\Big( \frac{2\pi\xi}{2^j} \Big) $$ {#eq:wvlt-product}
 hội tụ với mọi $\xi$, và nó là biến đổi của một hàm $\varphi \in L^2(\mathbb{R})$ bằng $0$ ở ngoài $[N_1, N_2]$. Hàm $\varphi$ này là hàm tỉ lệ của một giải tích đa phân giải, với bộ lọc $h$.
