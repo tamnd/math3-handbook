@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.57pt" height="193.97pt" viewBox="0 0 375.57 193.97">
 <!-- figure t3-anbv-opening from figs/T3/t3-anbv-opening.py, function opening; fig:anbv-opening -->
-<metadata id="m3-figure">{"name": "t3-anbv-opening", "source": "figs/T3/t3-anbv-opening.py", "function": "opening", "labels": ["fig:anbv-opening"], "sha256": "092bdb67121984115bafaf0f6f21a7c9695d052af49c9aa9133ba0e3c6c887fc", "alt": "Dots for q from 1 to 300. They start between 60 and 138 at the left and fall to between 21 and 38 at the right, with a wide spread. Small dashes fall much faster, from above the picture to between 3 and 13, and for q above 90 they all lie below the dots."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anbv-opening", "source": "figs/T3/t3-anbv-opening.py", "function": "opening", "labels": ["fig:anbv-opening"], "sha256": "9561dbdef8c0c90c47d826e67830879c80b21e698c37debcd866f0af0db0a806", "alt": "Dots for q from 1 to 300. They lie between 33 and 138 at the left and fall to between 21 and 38 at the right, with a wide spread. Small dashes fall much faster, from above the picture to between 3 and 16, and for q above 90 they all lie below the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

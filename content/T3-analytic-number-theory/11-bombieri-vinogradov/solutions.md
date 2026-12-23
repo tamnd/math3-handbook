@@ -174,7 +174,16 @@ The triangle inequality for the square roots gives $\big( 1 + \frac{R}{\sqrt z} 
 :::
 
 ::: solution exr:anbv-compute
-TABLE7
+There are $664579$ primes up to $10^7$.
+
+| $Q$ | Sum of the largest errors for $q \le Q$ | Share of $\pi(10^7)$ | Share for $x = 10^6$ |
+| --- | --- | --- | --- |
+| 10 | 2441 | 0.4 percent | 1.1 percent |
+| 100 | 12217 | 1.8 percent | 5.9 percent |
+| 1000 | 73059 | 11.0 percent | 35.0 percent |
+| 3162 | 172293 | 25.9 percent | |
+
+For the same $Q$ the share falls by a factor of about 3, which is $\sqrt{10}$. At $Q = \sqrt x$ it is 35.0 percent for $10^6$ and 25.9 percent for $10^7$. The command `go test -v ./T3/average -run TestLevel -args -level 10000000` in the folder `examples` prints this table.
 :::
 
 ::: solution exr:anbv-lean
