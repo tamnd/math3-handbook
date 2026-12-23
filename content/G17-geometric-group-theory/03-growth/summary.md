@@ -18,7 +18,7 @@ title: Summary
 | $f \lesssim g$ | $f(n) \leq C g(Cn)$ for some $C$ and all $n \geq 1$ | @sec:grow-functions |
 | $\omega$ | the limit of $b(n)^{1/n}$ | @sec:grow-functions |
 | $\operatorname{Lip}(f)$ | the least Lipschitz constant of $f$ | @sec:grow-harmonic |
-| $\lvert\nabla f\rvert^2(x)$ | the sum of $\lvert f(xs) - f(x)\rvert^2$ over $s \in S$ | @sec:grow-harmonic |
+| $\lvert \nabla f \rvert^2(x)$ | the sum of $(f(xs) - f(x))^2$ over $s \in S$ | @sec:grow-harmonic |
 | $\rho(g)$ | the right translation $(\rho(g)f)(x) = f(xg)$ | @sec:grow-harmonic |
 | $\Delta$ | the operator $1 - A$, where $A$ is the mean of the $\rho(s)$ | @sec:grow-harmonic |
 | $Q_R$ | the form $Q_R(f) = \sum_{B(R)} f^2$ | @sec:grow-kleiner |

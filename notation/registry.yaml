@@ -1501,6 +1501,8 @@ symbols:
         meaning: the modulus of continuity of the leading coefficients
       - scope: N11/12-elliptic-systems
         meaning: the direction x/|x| of a point x
+      - scope: G17/03-growth
+        meaning: 'the rate of growth of a group, the limit of b(n)^{1/n}'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2070,6 +2072,8 @@ symbols:
         meaning: the inner product of two forms in L^2, the integral of their inner product at each point
       - scope: T5/11-hilbert-symbol
         meaning: the Hilbert symbol of two nonzero elements of a local field, 1 or -1, as (a, b)
+      - scope: G17/03-growth
+        meaning: 'the element of the first level stabilizer of Grigorchuk''s group with the parts g_0 and g_1'
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -2853,6 +2857,8 @@ symbols:
         meaning: the part Q_E of the configuration space where U < E
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center 0 and side l, as Q_l
+      - scope: G17/03-growth
+        meaning: 'the quadratic form Q_R(f), the sum of f(x)^2 over the ball B(R) of a group'
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -3388,6 +3394,8 @@ symbols:
         meaning: the resolvent set of A
       - scope: G12/12-lattices
         meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
+      - scope: G17/03-growth
+        meaning: 'the right translation of functions on a group, (\rho(g)f)(x) = f(xg)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -3771,6 +3779,8 @@ symbols:
         meaning: 'the form of degree 5 whose zeros are the tritangent planes through a line of a cubic surface'
       - scope: T3/10-large-sieve
         meaning: 'a constant in the large sieve inequality, the best one or a bound for it'
+      - scope: G17/03-growth
+        meaning: 'the operator 1 - A for the mean A of the right translations by the generators of a group'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -14542,4 +14552,21 @@ symbols:
   - latex: '\lim_\omega .'
     meaning: the limit of a bounded sequence of real numbers along an ultrafilter \omega, as \lim_\omega a_n
     concept: set-ultrafilter
+    volume: G17
+  # G17 Geometric Group Theory, Chapter 3
+  - latex: '. \lesssim .'
+    meaning: 'the comparison of growth functions, f(n) \leq C g(Cn) for some C and all n \geq 1'
+    concept: growth-function-group
+    volume: G17
+  - latex: '\operatorname{Lip}(.)'
+    meaning: the least Lipschitz constant of a function f on a group, as \operatorname{Lip}(f)
+    concept: lipschitz-condition
+    volume: G17
+  - latex: '\lvert \nabla . \rvert^2(.)'
+    meaning: the sum of the squares of f(xs) - f(x) over the generators s of a group, as \lvert \nabla f \rvert^2(x)
+    concept: harmonic-function-group
+    volume: G17
+  - latex: '\mathfrak{G}'
+    meaning: Grigorchuk's group of automorphisms of the binary tree
+    concept: grigorchuk-group
     volume: G17

@@ -2,7 +2,7 @@
 title: Between polynomial and exponential
 ---
 
-In all groups up to now the growth was polynomial or exponential. In 1968 the question was open if there is anything between. Grigorchuk found the first examples in the 1980s [@grigorchuk1985]. In this section we need only Sections 3.1 and 3.2.
+In all groups up to now the growth was polynomial or exponential. In 1968 Milnor asked if there is anything between, and in 1983 Grigorchuk found the first examples [@grigorchuk1985]. In this section we need only Sections 3.1 and 3.2.
 
 ::: definition def:grow-intermediate (Intermediate growth)
 A finitely generated group has **intermediate growth** if its growth is subexponential but not polynomial.
@@ -121,7 +121,7 @@ For the spheres of @alg:grow-spheres we need a name for each element in place of
 Four results are beyond this chapter, and we state them without proof.
 
 - *The exponent of $\mathfrak{G}$.* Let $\lambda_0$ be the positive root of $X^3 - X^2 - 2X - 4$. Then $\frac{\log \log b(n)}{\log n}$ converges to $\frac{\log 2}{\log \lambda_0} = 0.7674$ for $n \to \infty$ [@erschlerzheng2020]. Our proof gives a smaller exponent, and @exr:grow-square-root improves it to $\frac12$.
-- *The gap conjecture.* Grigorchuk asks if a group whose growth type is strictly below the one of $e^{\sqrt n}$ always has polynomial growth [@grigorchuk2012]. This is open.
+- *The gap conjecture.* Grigorchuk asks if a group whose growth type is strictly below the one of $e^{\sqrt n}$ always has polynomial growth [@grigorchuk2014]. This is open.
 - *A finite form of Gromov's theorem.* There is a number $C$ with the following property. If one ball satisfies $b(R) \leq R^d$ for some $R > \exp(\exp(Cd^C))$, then $G$ is virtually nilpotent [@shalomtao2010].
 - *Approximate groups.* Breuillard, Green and Tao described the finite sets $E$ in a group for which $E \cdot E$ is covered by a bounded number of translates of $E$. Their result gives a new proof of Gromov's theorem [@breuillardgreentao2012].
 
