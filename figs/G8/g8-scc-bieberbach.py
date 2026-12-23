@@ -44,7 +44,7 @@ def picture(a, b):
     for k in range(4):
         z = v * 4 ** k
         b.arrow((0, 0), (z.real, z.imag), color="series1" if k == 0 else "ink", width=1.3)
-        b.label((z.real, z.imag), names[k], pos=("above", "above", "above", "right")[k], size="footnotesize",
+        b.label((z.real, z.imag), names[k], pos=("above", "above", "below", "right")[k], size="footnotesize",
                 color="series1" if k == 0 else "ink")
         v *= M
     b.point((0, 0), r=1.6)

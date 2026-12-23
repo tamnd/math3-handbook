@@ -70,8 +70,10 @@ def picture(a):
     a.path(xy([1.1 * cmath.exp(1j * math.radians(t)) for t in range(112, 67, -4)]), color="ink", width=0.9, arrow="->")
     a.label((0, 1.1), r"-\frac{1}{z}", pos="above", size="footnotesize", gap=2)
     a.point((0, 1), "i", pos="below")
-    a.point((RHO.real, RHO.imag), r"e^{i\pi/3}", pos="right", gap=5)
-    a.point((-RHO.real, RHO.imag), r"e^{2\pi i/3}", pos="left", gap=5)
+    a.point((RHO.real, RHO.imag))
+    a.point((-RHO.real, RHO.imag))
+    a.label((0.68, 1.12), r"e^{i\pi/3}", pos="center")
+    a.label((-0.69, 1.12), r"e^{2\pi i/3}", pos="center")
     a.point((P.real, P.imag), "0.4 + 1.8i", pos="left", size="footnotesize", color="series2")
     a.label((-0.3, 1.95), "D", pos="center", color="series1", size="normalsize")
     for x in (-1, 0, 1):

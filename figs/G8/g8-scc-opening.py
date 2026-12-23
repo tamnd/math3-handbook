@@ -63,7 +63,7 @@ ALT = ("On the left a dodecahedron with a shaded upper face and a shaded lower f
        "pentagon that is turned against the upper face. On the right three equal polygons around a point, with a thin gap.")
 
 
-@figure("g8-scc-opening", size=(FULL, 2.6), panels=2, share=False, view=(-72, 24), alt=ALT)
+@figure("g8-scc-opening", size=(FULL, 2.6), panels=2, share=False, view=(-81, 22), alt=ALT)
 def picture(a, b):
     b.camera = None
     eye = a.camera.eye
@@ -71,8 +71,9 @@ def picture(a, b):
     a.region(UP, color="series1", k=0.75)
     for p, q, f, g in edges():
         seen = max(NORMALS[f] @ eye, NORMALS[g] @ eye) > 0
-        a.path([p, q], color="ink" if seen else "muted", width=1.1 if seen else 0.5, dash="solid" if seen else "dashed")
-    a.path(DOWN, closed=True, color="series2", width=1.1)
+        low = 6 in (f, g)
+        a.path([p, q], color="series2" if low else "ink" if seen else "muted", width=1.1 if seen else 0.7,
+               dash="solid" if seen else "dashed")
     a.path(LIFT, closed=True, color="series2", width=0.9, dash="densely dashed")
     a.path([(0, 0, -1), (0, 0, 1)], color="muted", width=0.8, arrow="->")
     one = max(DOWN, key=lambda x: x @ a.camera.right)
@@ -91,5 +92,4 @@ def picture(a, b):
         m = r + math.radians(DIHEDRAL / 2)
         b.label((0.62 * math.cos(m), 0.62 * math.sin(m)), r"116.565^\circ", pos="center", size="footnotesize")
     b.point((0, 0), r=1.6)
-    top = 1.2
-    b.label((0, top), r"10.3^\circ", pos="above", size="footnotesize")
+    b.label((0, 1.42), r"10.3^\circ", pos="above", size="footnotesize")
