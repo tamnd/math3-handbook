@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.87pt" height="176.53pt" viewBox="0 0 351.87 176.53">
 <!-- figure g12-gsub-limit from figs/G12/g12-gsub-limit.py, function limit; fig:gsub-limit -->
-<metadata id="m3-figure">{"name": "g12-gsub-limit", "source": "figs/G12/g12-gsub-limit.py", "function": "limit", "labels": ["fig:gsub-limit"], "sha256": "0a620fa5992cf631bcb8ccf69490adc3c4720541e16d3594da3ca511e22c3853", "alt": "On the left a circle and three rays of dots from its center. The rays turn toward an arrow X, and the dots get closer together. On the right a square with parallel steep lines. Dots on the vertical axis show where the lines meet it. The line through the center is thicker."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gsub-limit", "source": "figs/G12/g12-gsub-limit.py", "function": "limit", "labels": ["fig:gsub-limit"], "sha256": "db506f5edfdbb77e819722f791395ca7c72c266536cf5beaa697f919c6d5e0eb", "alt": "On the left a circle and three rays of dots from its center. The rays turn toward an arrow X, and the dots get closer together. On the right a square with parallel steep lines. Dots on the vertical axis show where the lines meet it. The line through the center is thicker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,16 +141,16 @@
 <use xlink:href="#glyph-1-0" x="54.794" y="16.467"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="96.903" y="38.365"/>
+<use xlink:href="#glyph-0-2" x="65.285" y="50.225"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="103.082" y="40.243"/>
+<use xlink:href="#glyph-1-1" x="71.464" y="52.103"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="106.351" y="38.365"/>
+<use xlink:href="#glyph-0-0" x="74.733" y="50.225"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="112.119" y="40.243"/>
+<use xlink:href="#glyph-1-1" x="80.501" y="52.103"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="142.109" y="53.697"/>

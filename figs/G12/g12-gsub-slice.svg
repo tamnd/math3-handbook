@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.86pt" height="173.08pt" viewBox="0 0 368.86 173.08">
 <!-- figure g12-gsub-slice from figs/G12/g12-gsub-slice.py, function slices; fig:gsub-slice -->
-<metadata id="m3-figure">{"name": "g12-gsub-slice", "source": "figs/G12/g12-gsub-slice.py", "function": "slices", "labels": ["fig:gsub-slice"], "sha256": "2c347243e96d2ca3ee4a9b853509376f0b1baaf86a0152d1ee76e57fc394894d", "alt": "On the left a square with parallel shaded bands. A thick short segment crosses the middle band at the center. On the right a circle with a thick arc on its right side, and the points eH and gH on the arc."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gsub-slice", "source": "figs/G12/g12-gsub-slice.py", "function": "slices", "labels": ["fig:gsub-slice"], "sha256": "ad011ef7ada8e041569c9ef5124d94ee21ce52f351fbc82bb2ba00340b97d104", "alt": "On the left a square with parallel shaded bands. A thick short segment crosses the middle band at the center. On the right a circle with a thick arc on its right side, and the points eH and gH on the arc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,7 +94,7 @@
 <g clip-path="url(#clip-5)">
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 10.74 -17.86 L 37.5 0 " transform="matrix(0.995, 0, 0, -0.995, -7.303, 2.479)"/>
 </g>
-<path fill="none" stroke-width="2.59" stroke="#1f2328" stroke-miterlimit="10" d="M 90.99 -82.77 L 80.99 -67.75 " transform="matrix(0.995, 0, 0, -0.995, -7.303, 2.479)"/>
+<path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 90.99 -82.77 L 80.99 -67.75 " transform="matrix(0.995, 0, 0, -0.995, -7.303, 2.479)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="65.153" y="56.703"/>
 <use xlink:href="#glyph-0-1" x="68.697" y="56.703"/>
