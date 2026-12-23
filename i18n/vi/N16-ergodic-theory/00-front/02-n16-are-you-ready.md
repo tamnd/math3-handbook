@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/N16-ergodic-theory/00-front/02-n16-are-you-ready.md
-source_hash: "9741c90a"
+source_hash: "aedc3050"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 Ở đây $m$ là độ đo Lebesgue trên $[0, 1)$.
 
-1. Cho $A_1, A_2, \ldots$ là các tập con đo được của $[0, 1)$ với $\sum m(A_n) < \infty$. Bao nhiêu tập trong số đó chứa một điểm $x$ cho trước? Hãy đưa ra các tập $A_n$ với $m(A_n) = 1/n$ sao cho mọi điểm của $[0, 1)$ thuộc vô hạn tập trong số đó.
+1. Cho $A_1, A_2, \ldots$ là các tập con đo được của $[0, 1)$ với $\sum m(A_n) < \infty$. Bao nhiêu tập trong số đó chứa một điểm $x$ điển hình? Hãy đưa ra các tập $A_n$ với $m(A_n) = 1/n$ sao cho mọi điểm của $[0, 1)$ thuộc vô hạn tập trong số đó.
 2. Cho $T(x) = 2x \bmod 1$ trên $[0, 1)$. Tìm độ đo ảnh của $m$ qua $T$. Bạn có thể làm điều này chỉ với độ đo của các khoảng. Định lý nào nói rằng các khoảng là đủ?
 3. Cho $f_n = n\,1_{(0, 1/n)}$ trên $[0, 1)$. Tìm $\lim_n f_n(x)$ với mỗi $x$, và tìm $\lim_n \int f_n \, dm$. Giả thiết nào của định lý hội tụ bị trội không thỏa mãn? Bổ đề Fatou nói gì ở đây?
 4. Cho $\nu$ là độ đo trên $[0, 1)$ có mật độ $\frac{1}{(1 + x)\log 2}$ đối với $m$. Chứng minh rằng $\nu$ là một độ đo xác suất có cùng các tập không với $m$. Tìm mật độ của $m$ đối với $\nu$.

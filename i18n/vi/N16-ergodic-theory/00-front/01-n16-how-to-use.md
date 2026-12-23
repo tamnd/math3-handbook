@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "e01efb71"
+source_hash: "0b625cd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 1977, Furstenberg tìm ra một chứng minh trong đó hầu như không c
 
 Đó là lý thuyết ergodic. Nó nghiên cứu các ánh xạ bảo toàn một độ đo, và hỏi hầu mọi quỹ đạo làm gì sau một thời gian dài. Cột mốc của cuốn sách này là định lý Furstenberg về hồi quy bội, với hệ quả là định lý Szemerédi.
 
-Cũng lý thuyết này trả lời những câu hỏi thuộc các loại khác. Hãy lấy một số thực và viết nó thành một liên phân số. Chữ số 1 xuất hiện thường xuyên đến mức nào? Trong 1000 chữ số đầu tiên của $\pi$ sau chữ số 3, nó chiếm tỉ lệ 0.413, và với hầu mọi số, tỉ lệ này dần tới $\log_2(4/3) = 0.4150\ldots$. Hãy lấy một đồng xu cân đối và một con xúc xắc ba mặt cân đối, rồi tung mỗi thứ mãi mãi. Có một phép mã hóa nào biến một trong hai dãy ngẫu nhiên này thành dãy kia mà không mất mát gì không? Không có, và một con số, entropy, chứng minh điều đó. Con đường đến những câu trả lời này là con đường đi qua cuốn sách, và @fig:n16-chapter-graph cho thấy nó.
+Cũng lý thuyết này trả lời những câu hỏi thuộc các loại khác. Hãy lấy một số thực và viết nó thành một liên phân số. Chữ số 1 xuất hiện thường xuyên đến mức nào? Trong 1000 chữ số đầu tiên của $\pi$ sau chữ số 3, nó chiếm tỉ lệ 0.413, và với hầu mọi số, tỉ lệ này dần tới $\log_2(4/3) = 0.4150\ldots$. Hãy lấy một đồng xu cân đối và một con xúc xắc ba mặt cân đối, rồi tung mỗi thứ mãi mãi. Có một phép mã hóa nào làm việc theo cùng một quy tắc tại mọi thời điểm, cho một ký hiệu với mỗi ký hiệu, và biến một trong hai dãy ngẫu nhiên này thành dãy kia mà không mất mát gì không? Không có, và một con số, entropy, chứng minh điều đó. Con đường đến những câu trả lời này là con đường đi qua cuốn sách, và @fig:n16-chapter-graph cho thấy nó.
 
 ::: figure fig:n16-chapter-graph {fig=n16-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Các Chương 1 đến 4, 10 và 11, được tô nền, dẫn đến cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng các chương có một đường mũi tên dẫn tới nó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng. Chẳng hạn, các mục của Chương 10 mà cột mốc cần không dùng gì từ các Chương 5 đến 9. Chỉ những mũi tên mà không đường mũi tên nào khác cho ra mới được vẽ.
@@ -22,7 +22,7 @@ Mười hai chương của cuốn sách này, với tên ngắn, trong các khun
 
 ## Vì sao nên đọc
 
-Với phần lớn các ánh xạ, không công thức nào cho điểm sau một triệu bước, và một máy tính lạc mất điểm đó chỉ sau vài chục bước. Nhưng các trung bình dọc theo một quỹ đạo thường đơn giản. Tỉ lệ thời gian mà quỹ đạo ở trong một miền dần tới một giới hạn, và với hầu mọi điểm xuất phát, giới hạn này là như nhau. Đó là định lý ergodic từng điểm của Birkhoff. Luật mạnh số lớn là một trường hợp của nó.
+Với phần lớn các ánh xạ, không công thức nào cho điểm sau một triệu bước, và một máy tính lạc mất điểm đó chỉ sau vài chục bước. Nhưng các trung bình dọc theo một quỹ đạo thường đơn giản. Với hầu mọi điểm xuất phát, tỉ lệ thời gian mà quỹ đạo ở trong một miền dần tới một giới hạn. Nếu hệ là ergodic, giới hạn này là như nhau với hầu mọi điểm xuất phát. Đó là định lý ergodic từng điểm của Birkhoff. Luật mạnh số lớn là một trường hợp của nó.
 
 Cách đổi câu hỏi này làm cho lý thuyết có ích ở những nơi cách xa cơ học. Một dãy biến ngẫu nhiên, các chữ số của một số, một văn bản và một tập số nguyên đều là quỹ đạo của một phép dịch. Vì vậy, một định lý về các trung bình cho một định lý về từng đối tượng đó.
 
