@@ -8,11 +8,11 @@ Stone announced the theorem in 1930, in a note on operational methods and group 
 
 Wiener proved the theorem on atoms in his book on the Fourier integral, as a statement about the Fourier-Stieltjes transform of a measure [@wiener1933]. Ruelle used it to characterize bound states and scattering states by their motion, for Hamiltonians with a compactness property of the kind in @exr:ston-ruelle [@ruelle1969]. Amrein and Georgescu gave the time-mean form for a compact operator $K$ [@amreingeorgescu1973], and Enss made the theorem a tool of scattering theory, in his proof of asymptotic completeness for short-range potentials [@enss1978]. Reed and Simon named the theorem after these four authors.
 
-For matrices the product formula goes back to Lie. Trotter proved it for strongly continuous contraction semigroups on a Banach space whose generators have a sum that generates a semigroup [@trotter1959]. Kato later proved the version for the form sum of two positive self-adjoint operators, which @sec:ston-trotter states without proof. Strang analysed the symmetric splitting for difference schemes in 1968. Cooper's theorem on semigroups of isometries, quoted in @exr:ston-half-line, is from 1947.
+For matrices the product formula goes back to Lie. Trotter proved it for strongly continuous contraction semigroups on a Banach space whose generators have a sum that generates a semigroup [@trotter1959]. Kato later proved the version for form sums stated in @sec:ston-trotter. Strang analysed the symmetric splitting in 1968. Cooper showed in 1947 that every strongly continuous semigroup of isometries is a unitary group plus copies of the shift of @exr:ston-half-line.
 
 ## Where it goes
 
-Chapter 6 builds self-adjoint operators from forms and studies the heat semigroups $e^{-tA}$, for which @prop:ston-euler and @eq:ston-fractional are the first tools. Chapter 7 proves the Kato-Rellich theorem, which makes @thm:ston-trotter apply to $-\Delta + V$ for unbounded $V$. Chapter 10 uses the dilation group of @prop:ston-dilation for the virial theorem, and Chapter 12 builds scattering theory on the time evolution and on the RAGE theorem. The products of @sec:ston-trotter become path integrals in the probability volumes of the P shelf, through the formula of Feynman and Kac.
+Chapter 6 builds self-adjoint operators from forms and studies the heat semigroups $e^{-tA}$, for which @prop:ston-euler and @eq:ston-fractional are the first tools. Chapter 7 proves the Kato-Rellich theorem, which makes @thm:ston-trotter apply to $-\Delta + V$ for unbounded $V$. Chapter 10 uses the dilation group of @prop:ston-dilation for the virial theorem, and Chapter 12 builds scattering theory on the RAGE theorem.
 
 ## Other books
 
