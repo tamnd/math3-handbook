@@ -1,0 +1,11 @@
+key: rudelsonvershynin2013
+type: article
+authors: [Mark Rudelson, Roman Vershynin]
+title: Hanson-Wright inequality and sub-gaussian concentration
+journal: Electronic Communications in Probability
+volume: 18
+year: 2013
+pages: 1-9
+doi: 10.1214/ecp.v18-2865
+open: true
+note: A short proof of the Hanson-Wright inequality with decoupling and a comparison with Gaussian variables, and its use for the distance from a random vector to a subspace.
