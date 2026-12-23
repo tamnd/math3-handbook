@@ -22,7 +22,7 @@ The clutching function of $TS^2$ in Section 6.7 turns twice, and $\chi(S^2) = 2$
 
 ## G12 Lie Groups
 
-Chapter 12 found the Lie algebra of a Lie group, the exponential map, the closed subgroups and the double cover $SU(2) \to SO(3)$. G12 studies compact Lie groups, their maximal tori and roots, and their representations. G12 needs G4 and A9 Lie Algebras.
+Chapter 12 found the Lie algebra of a Lie group, the exponential map, the closed subgroups and the double cover $SU(2) \to SO(3)$. G12 studies compact Lie groups, their maximal tori and roots, and their representations. G12 needs G4, G5, A9 Lie Algebras and N7 Functional Analysis.
 
 ## G16 Symplectic Geometry
 
@@ -42,4 +42,4 @@ G6 Riemann Surfaces studies surfaces with a complex structure. N27 Smooth Dynami
 
 ## Where to start
 
-If you liked the de Rham groups, read G5, and then G9 or G11. If you want curvature, read G8 and then G11. If you liked Chapter 12, read A9 and then G12. If you liked the flows and the canonical forms, read C8 and then G16.
+If you liked the de Rham groups, read G5, and then G9 or G11. If you want curvature, read G8 and then G11. If you liked Chapter 12, read G5, A9 and N7, and then G12. If you liked the flows and the canonical forms, read C8 and then G16.

@@ -1,7 +1,7 @@
 ---
 title: "Ước và các lớp ước"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/02-divl-divisors.md
-source_hash: "eb349bf4"
+source_hash: "a8ff0956"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Tổng này hữu hạn, vì theo @prop:rsurf-identity các không điểm và c
 $$ \operatorname{div}(fg) = \operatorname{div} f + \operatorname{div} g , \qquad \operatorname{div}(1/f) = - \operatorname{div} f . $$ {#eq:divl-div-product}
 Vậy các ước chính lập thành một nhóm con của $\operatorname{Div}(X)$.
 
-::: theorem thm:divl-principal-degree (Ước chính có bậc 0)
+::: theorem thm:divl-principal-degree (Ước chính có bậc 0) {lean="none: chứng minh dùng bậc của một ánh xạ chỉnh hình giữa các mặt compact, mà Mathlib không có"}
 Cho $f$ và $g$ là các hàm phân hình khác không trên mặt Riemann compact $X$.
 
 1. Ta có $\deg(\operatorname{div} f) = 0$.
@@ -66,7 +66,7 @@ Theo @thm:hodg-functions-exist, có một hàm phân hình khác hằng $f$ trê
 
 ## Các lớp trên mặt cầu
 
-::: proposition prop:divl-sphere-classes (Các lớp ước trên mặt cầu)
+::: proposition prop:divl-sphere-classes (Các lớp ước trên mặt cầu) {lean="none: các ước trên mặt cầu Riemann cần mặt cầu như một đa tạp phức, mà Mathlib không có"}
 Hai ước trên $\mathbb{P}^1$ tương đương tuyến tính khi và chỉ khi chúng có cùng bậc. Vậy bậc là một đẳng cấu $\operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$.
 :::
 
@@ -80,7 +80,7 @@ Vậy mỗi ước bậc $d$ trên $\mathbb{P}^1$ tương đương với $d \, \
 
 Trên $X = \mathbb{C}/\Lambda$, ta có thể cộng các điểm. Tổng của một ước $D = \sum_a n_a \, [a]$ là điểm $S(D) = \sum_a n_a a$ của $\mathbb{C}/\Lambda$.
 
-::: proposition prop:divl-torus-classes (Các lớp ước trên một xuyến)
+::: proposition prop:divl-torus-classes (Các lớp ước trên một xuyến) {lean="none: chứng minh cần tổng các không điểm trừ các cực điểm của một hàm eliptic, mà Mathlib không có"}
 Một ước $D$ trên $\mathbb{C}/\Lambda$ là ước chính khi và chỉ khi $\deg D = 0$ và $S(D) = 0$ trong $\mathbb{C}/\Lambda$. Ánh xạ
 $$ \mathbb{C}/\Lambda \to \operatorname{Cl}^0(\mathbb{C}/\Lambda) , \qquad a \mapsto \text{lớp của } [a] - [0] , $$ {#eq:divl-torus-classes}
 là một đẳng cấu nhóm.

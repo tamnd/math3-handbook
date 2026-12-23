@@ -2632,3 +2632,23 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+# T3 Analytic Number Theory, Chapter 5
+- id: prime-number-theorem-progressions
+  term:
+    en: prime number theorem for arithmetic progressions
+    vi: định lý số nguyên tố cho cấp số cộng
+  forms:
+    en: [prime number theorem in arithmetic progressions]
+    vi: [định lý số nguyên tố trong cấp số cộng]
+  home: T3/05-primes-in-progressions/06-anpr-asymptotic
+  prerequisites: [prime-number-theorem, dirichlet-theorem-primes, dirichlet-l-function]
+  mathlib: Nat.isEquivalent_card_prime_modEq
+- id: prime-number-race
+  term:
+    en: prime number race
+    vi: cuộc đua số nguyên tố
+  forms:
+    en: [prime number races]
+    vi: [các cuộc đua số nguyên tố]
+  home: T3/05-primes-in-progressions/07-anpr-races
+  prerequisites: [prime-number-theorem-progressions]

@@ -1,7 +1,7 @@
 ---
 title: "Các tổng riêng thưa"
 source: content/N13-harmonic-analysis/05-littlewood-paley/08-hlp-lacunary.md
-source_hash: "cbc05fe8"
+source_hash: "6ad46fd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \Big\lVert \Big( \sum_{j \ge 0} |\Delta_j f|^2 \Big)^{1/2} \Big\rVert_p \le C
 Nếu $c_0 = 0$, thì ta cũng có $\lVert f \rVert_p \le C \max(p, p') \, \big\lVert \big( \sum_{j \ge 0} |\Delta_j f|^2 \big)^{1/2} \big\rVert_p$.
 :::
 
-Một hàm có chu kỳ $1$ không thuộc $L^p(\mathbb{R})$. Ta cắt nó ở xa và dùng định lý trên đường thẳng. Phép cắt chỉ thay đổi các mảnh ở gần hai điểm cắt.
+Một hàm có chu kỳ $1$ không thuộc $L^p(\mathbb{R})$. Ta cắt nó ở xa và dùng định lý trên đường thẳng. Ở xa hai điểm cắt, các mảnh chỉ thay đổi rất ít.
 
 ::: proof
 Cho $R \ge 2$ là một số nguyên chẵn, đặt $F = f 1_{(-R, R)}$ trên $\mathbb{R}$, và cố định $J$. Với $|x| \le \frac R2$ và $0 \le j \le J$
