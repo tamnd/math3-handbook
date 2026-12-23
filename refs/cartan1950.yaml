@@ -1,0 +1,12 @@
+key: cartan1950
+type: article
+authors: [Henri Cartan]
+title: Idéaux et modules de fonctions analytiques de variables complexes
+journal: Bulletin de la Société Mathématique de France
+volume: 78
+year: 1950
+pages: 29-64
+doi: 10.24033/bsmf.1409
+url: http://www.numdam.org/item?id=BSMF_1950__78__29_0
+open: true
+note: In French. Gives a simpler proof of Oka's theorem and studies the local notion of coherence for ideals and modules of holomorphic functions.

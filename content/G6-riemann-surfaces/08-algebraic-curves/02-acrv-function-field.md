@@ -18,7 +18,7 @@ The function $f$ is a holomorphic map $X \to \mathbb{P}^1$ of some degree $n$. A
 A function $f$ of degree $3$. The three points $p_1, p_2, p_3$ over $t$ are marked on the surface above, and $h$ has a value at each. The sum and the other symmetric functions of the three values depend only on $t$. At the branch point $t_0$ two sheets meet.
 :::
 
-::: lemma lem:acrv-symmetric (Symmetric functions of a fibre)
+::: lemma lem:acrv-symmetric (Symmetric functions of a fibre) {lean="none: the proof uses the fibres of a holomorphic map of degree n, and Mathlib has no degree of such a map"}
 Let $X$ be a compact Riemann surface, let $f \in \mathcal{M}(X)$ have degree $n \geq 1$, and let $h \in \mathcal{M}(X)$. For $t \in \mathbb{C}$ outside a finite set let $c_j(t)$ be the $j$-th elementary symmetric function of the values $h(p_1), \dots, h(p_n)$ at the points of $f^{-1}(t)$.
 
 1. Each $c_j$ is a rational function of $t$, and in $\mathcal{M}(X)$
@@ -38,7 +38,7 @@ Let $B \subset \mathbb{P}^1$ be the finite set of $\infty$, the branch points of
 
 So each $h$ satisfies a polynomial equation of degree $n$ over $\mathbb{C}(f)$. This does not yet bound the dimension of $\mathcal{M}(X)$ over $\mathbb{C}(f)$, since the powers of one $h$ need not span the field. For that we need a function that takes $n$ different values on a fibre.
 
-::: lemma lem:acrv-values (Different values at given points)
+::: lemma lem:acrv-values (Different values at given points) {lean="none: the proof needs meromorphic functions that separate points, which come from the Hodge decomposition that Mathlib does not have"}
 Let $p_1, \dots, p_m$ be different points of a compact Riemann surface $X$. There is a $w \in \mathcal{M}(X)$ that is holomorphic at all $p_i$ and has $m$ different values there.
 :::
 
@@ -50,7 +50,7 @@ We use the last step again: finitely many nonzero linear forms on a vector space
 
 ## The degree of the extension
 
-::: theorem thm:acrv-finite-extension (The function field is a finite extension)
+::: theorem thm:acrv-finite-extension (The function field is a finite extension) {lean="none: the proof uses the degree of a holomorphic map and functions that separate points, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface, and let $f \in \mathcal{M}(X)$ have degree $n \geq 1$. Then $[\mathcal{M}(X) : \mathbb{C}(f)] = n$. If $w \in \mathcal{M}(X)$ has $n$ different finite values at the points of one fibre $f^{-1}(t_1)$ with $t_1 \in \mathbb{C}$, then $1, w, \dots, w^{n - 1}$ is a basis. Such a $w$ exists.
 :::
 
@@ -68,7 +68,7 @@ The matrix is $V^T V$ with $V = (w(p_i)^k)$. So its determinant is the square of
 
 Here the degree is the dimension of @def:fld-extension-degree. So the number of the sheets of $f$ is a degree of fields.
 
-::: theorem thm:acrv-primitive (Two functions and one equation)
+::: theorem thm:acrv-primitive (Two functions and one equation) {lean="none: the proof uses that the function field is a finite extension, which rests on the degree of a holomorphic map that Mathlib does not have"}
 Let $f$, $n$ and $w$ be as in @thm:acrv-finite-extension. Then $\mathcal{M}(X) = \mathbb{C}(f, w)$. There is an irreducible polynomial $P \in \mathbb{C}[x, y]$, unique up to a constant factor, with $P(f, w) = 0$. It has degree $n$ in $y$. Every $R \in \mathbb{C}[x, y]$ with $R(f, w) = 0$ is a multiple of $P$, and $x \mapsto f$, $y \mapsto w$ gives an isomorphism
 $$ \mathbb{C}(x)[y]/(P) \cong \mathcal{M}(X) . $$ {#eq:acrv-field-quotient}
 :::
@@ -89,7 +89,7 @@ The function $w$ must separate a fibre. On $y^2 = x^5 - 1$ the functions $f = x$
 
 If $f$ and $w$ have their poles at one point, the equation can be found by linear algebra, as in the first two examples of Section 8.1.
 
-::: algorithm alg:acrv-relation (The relations of two functions with one pole)
+::: algorithm alg:acrv-relation (The relations of two functions with one pole) {lean="none: the proof that the method is correct is a long argument on the pole orders of truncated Laurent expansions, and it is not in Mathlib"}
 Input: an integer $N \geq 0$, and functions $f$ and $w$ on a compact Riemann surface with poles of the orders $a, b \geq 1$ at $p$ and no other poles. They are given by the first $N + 1$ coefficients of their Laurent series in a chart centred at $p$, from $z^{-a}$ and $z^{-b}$ on.
 
 Output: the monomials $f^i w^j$ with $a i + b j \leq N$, and a basis of the linear relations between them.
