@@ -1,0 +1,12 @@
+key: lenstralenstralovasz1982
+type: article
+authors: [Arjen K. Lenstra, Hendrik W. Lenstra, László Lovász]
+title: Factoring polynomials with rational coefficients
+journal: Mathematische Annalen
+volume: 261
+number: 4
+year: 1982
+pages: 515-534
+doi: 10.1007/BF01457454
+open: false
+note: Gives an algorithm that finds a reduced basis of a lattice in polynomial time, and uses it to factor polynomials with rational coefficients in polynomial time.

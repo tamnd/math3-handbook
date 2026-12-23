@@ -18,7 +18,7 @@ When does the set $V(F)$ determine the curve? By @prop:avar-hypersurface, applie
 $$ I(V(F)) = (F_1F_2 \cdots F_r) . $$ {#eq:pcrv-ideal}
 So a curve without repeated factors is determined by its points, and $V(F)$ has the components $V(F_1), \dots, V(F_r)$. Each of them has dimension $1$ (@thm:vdim-hypersurface).
 
-::: proposition prop:pcrv-finite-singular (Few singular points)
+::: proposition prop:pcrv-finite-singular (Few singular points) {lean="none: Mathlib has no finiteness of the common zeros of two coprime plane curves, which needs resultants or Bezout's theorem"}
 Let $F$ be a curve without repeated factors. Then $V(F)$ has only finitely many singular points.
 :::
 

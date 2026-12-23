@@ -1,0 +1,11 @@
+key: frei2007
+type: inproceedings
+authors: [Günther Frei]
+title: "The Unpublished Section Eight: On the Way to Function Fields over a Finite Field"
+booktitle: The Shaping of Arithmetic after C. F. Gauss's Disquisitiones Arithmeticae
+publisher: Springer
+year: 2007
+pages: 159-198
+doi: 10.1007/978-3-540-34720-0_6
+open: false
+note: Describes the part of the Disquisitiones on congruences for polynomials that Gauss did not print, with his lifting of factorizations.

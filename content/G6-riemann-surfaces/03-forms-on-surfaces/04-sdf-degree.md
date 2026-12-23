@@ -9,7 +9,7 @@ A nonzero meromorphic function on a compact surface has as many zeros as poles. 
 Let $X$ be a compact Riemann surface and $\omega \neq 0$ a meromorphic differential on it. By Section 3.3 it has finitely many zeros and poles. The *degree* of $\omega$ is the number of its zeros minus the number of its poles, counted with their orders:
 $$ \deg \omega = \sum_{p \in X} \operatorname{ord}_p \omega . $$ {#eq:sdf-degree-def}
 
-::: theorem thm:sdf-degree (Degree of a differential)
+::: theorem thm:sdf-degree (Degree of a differential) {lean="none: the proof needs the genus and the Riemann-Hurwitz formula, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g$ on which there is a meromorphic function that is not constant. Then for each nonzero meromorphic differential $\omega$ on $X$,
 $$ \deg \omega = 2g - 2 . $$ {#eq:sdf-degree}
 :::

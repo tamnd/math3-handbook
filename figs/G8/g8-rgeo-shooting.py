@@ -5,7 +5,7 @@ The method of shooting on the ellipsoid (2 sin(phi) cos(theta), 1.5 sin(phi) sin
 the last step. (b) The same curves in the coordinates.
 
 The program solves the equation of geodesics in space (g8rgeokit), so it is a check of examples/G8/geodesics. The
-misses are 4.38e-1, 1.10e-1, 1.54e-2, 2.45e-4, 5.2e-8, and the last vector is (-0.200229, 1.898799).
+misses are 4.4e-1, 1.1e-1, 1.5e-2, 2.4e-4 (2.4456e-4), 5.2e-8, and the last vector is (-0.200229, 1.898799).
 """
 
 import math
@@ -22,8 +22,8 @@ P0, Q0 = np.array([1.2, 0.2]), np.array([1.9, 1.7])
 
 def push(x, v):
     """The vector in space of the vector v in the coordinates at x."""
-    h = 1e-6
-    return (ellipsoid(*(x + h * v)) - ellipsoid(*(x - h * v))) / (2 * h)
+    s, c, st, ct = math.sin(x[0]), math.cos(x[0]), math.sin(x[1]), math.cos(x[1])
+    return np.array([2 * (c * ct * v[0] - s * st * v[1]), 1.5 * (c * st * v[0] + s * ct * v[1]), -s * v[0]])
 
 
 def coords(p):
@@ -42,7 +42,7 @@ for _ in range(6):
     MISS.append(np.linalg.norm(F))
     D = np.array([(coords(shot(v + e)[-1]) - coords(shot(v - e)[-1])) / 2e-5 for e in 1e-5 * np.eye(2)]).T
     LAST, v = v, v - np.linalg.solve(D, F)
-assert [f"{m:.2e}" for m in MISS[:4]] == ["4.38e-01", "1.10e-01", "1.54e-02", "2.45e-04"], MISS
+assert np.allclose(MISS[:4], [4.3763e-1, 1.1045e-1, 1.5441e-2, 2.4456e-4], rtol=1e-2, atol=0) and MISS[5] < 1e-9, MISS
 assert np.abs(LAST - np.array([-0.200229, 1.898799])).max() < 2e-6
 ALT = ("On the left an ellipsoid with four curves from a point p. The first ends far from the point q, the others end "
        "closer and closer, and the last one ends at q. On the right the same curves in the coordinates.")

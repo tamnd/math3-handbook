@@ -1,0 +1,11 @@
+key: weinstein1968
+type: article
+authors: [Alan Weinstein]
+title: A Fixed Point Theorem for Positively Curved Manifolds
+journal: Journal of Mathematics and Mechanics
+volume: 18
+year: 1968
+pages: 149-153
+doi: 10.1512/iumj.1969.18.18016
+open: false
+note: Shows that an isometry of a compact oriented manifold of even dimension with positive sectional curvature has a fixed point if it keeps the orientation.

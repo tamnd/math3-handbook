@@ -1,0 +1,9 @@
+title: "Các bất đẳng thức có trọng và các trọng $A_p$"
+budget: 31
+concepts: [weight-function, muckenhoupt-weight, a1-weight, a-infinity-weight, reverse-holder-weight, doubling-measure, jones-factorization, rubio-de-francia-algorithm, extrapolation-theorem-weights, sparse-family]
+figures: [n13-hwt-opening, n13-hwt-means, n13-hwt-half, n13-hwt-stopping, n13-hwt-classes, n13-hwt-algorithm, n13-hwt-good-lambda, n13-hwt-growth, n13-hwt-sparse]
+sources: [duoandikoetxea2001, grafakos2014, stein1993, cruzuribe2011, muckenhoupt1972, huntmuckenhoupt1973, coifmanfefferman1974, feffermanmuckenhoupt1974, jones1980, coifmanrochberg1980, coifmanjones1983, rubiodefrancia1984, buckley1993, lerner2008, lerner2013, cruzuribemartell2012, hytonen2012, mathlib2026]
+source: content/N13-harmonic-analysis/09-weights/chapter.yaml
+source_hash: "977e716d"
+translator: agent
+reviewed_by: ""
