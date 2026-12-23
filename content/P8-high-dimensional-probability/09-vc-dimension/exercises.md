@@ -76,7 +76,7 @@ Prove @prop:vcu-net. Let $X$ be the sample and $X'$ a second sample of $N$ point
 
 1. Let $E_1$ be the event that $X$ misses some $C \in \mathcal{C}$ with $P(C) > \frac\varepsilon2$. Show that it is enough to prove $\mathbb{P}(E_1) \le \frac12$.
 2. Let $E_2$ be the event that $X$ misses some $C \in \mathcal{C}$ of which $X'$ has at least $\varepsilon N/4$ points. Show that $\mathbb{P}(E_2) \ge \frac12 \mathbb{P}(E_1)$.
-3. Exchange $X_i$ and $X_i'$ with the probability $\frac12$ for each $i$, and show that $\mathbb{P}(E_2) \le \Pi(2N) \, 2^{-\varepsilon N/4}$.
+3. Exchange $X_i$ and $X_i'$ with the probability $\frac12$, independently for each $i$, and show that $\mathbb{P}(E_2) \le \Pi(2N) \, 2^{-\varepsilon N/4}$.
 4. Put in the size of $N$.
 :::
 
@@ -85,7 +85,7 @@ Let $\mathcal{A}$ have the finite VC dimension $d \ge 1$, let $P$ be a law and $
 
 1. Let $V \subset \{0, 1\}^m$ be a nonempty set. As a class of subsets of $\{1, \ldots, m\}$ let it have a VC dimension of at most $d$. Join two vectors of $V$ by an edge if they differ at exactly one place. Show that there are at most $d \lvert V \rvert$ edges.
 2. Let each $v \in V$ have a weight $w(v) \ge 0$, and let an edge have the smaller one of the weights of its two ends. Show that the weights of all edges have a sum of at most $d \sum_v w(v)$.
-3. Let $A_1, \ldots, A_k \in \mathcal{A}$ have distances of at least $\varepsilon$. Take $s = \lceil 4d/\varepsilon^2 \rceil$ independent points with the law $P$. Let $V$ be the set of the vectors $(\mathbf{1}_{A_i}(Y_1), \ldots, \mathbf{1}_{A_i}(Y_s))$, and let $w(v)$ be the number of the indices $i$ with the vector $v$. Find a lower bound for the mean weight of the edges at the last place, for fixed $Y_1, \ldots, Y_{s-1}$.
+3. Let $A_1, \ldots, A_k \in \mathcal{A}$ have distances of at least $\varepsilon$. Take $s = \lceil 4d/\varepsilon^2 \rceil$ independent points $Y_1, \ldots, Y_s$ with the law $P$. Let $V$ be the set of the vectors $(\mathbf{1}_{A_i}(Y_1), \ldots, \mathbf{1}_{A_i}(Y_s))$, and let $w(v)$ be the number of the indices $i$ with the vector $v$. Find a lower bound for the mean weight of the edges at the last place, for fixed $Y_1, \ldots, Y_{s-1}$.
 4. Conclude. Why is there no $\log k$ in this proof?
 :::
 

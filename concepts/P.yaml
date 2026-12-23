@@ -4260,7 +4260,7 @@
 - id: shattered-set
   term:
     en: shattered set
-    vi: tập bị phân mảnh
+    vi: tập bị tách hoàn toàn
   forms:
     en: [shattered sets]
     vi: []
@@ -4278,7 +4278,7 @@
 - id: vc-dimension
   term:
     en: VC dimension
-    vi: chiều VC
+    vi: số chiều VC
   forms:
     en: [VC dimensions]
     vi: []
