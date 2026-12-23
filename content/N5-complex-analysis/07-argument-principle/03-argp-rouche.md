@@ -6,7 +6,7 @@ To count the zeros of $f$ inside a curve, we can compare $f$ with a simpler func
 
 ## The theorem
 
-::: theorem thm:argp-rouche (Rouché's theorem)
+::: theorem thm:argp-rouche (Rouché's theorem) {lean="none: rests on thm:argp-argument-principle"}
 Let $U$ be open, and let $f$ and $g$ be holomorphic on $U$. Let $\Gamma$ be a cycle in $U$ with $n(\Gamma, w) = 0$ for each $w \notin U$. If
 $$ |f(z) - g(z)| < |f(z)| \qquad \text{for all } z \in \Gamma^* , $$ {#eq:argp-rouche}
 then $\sum_a n(\Gamma, a) \, m_a(f) = \sum_a n(\Gamma, a) \, m_a(g)$, where $m_a(f)$ and $m_a(g)$ are the orders of the zeros of $f$ and $g$ at $a$. In particular, if $\gamma$ runs once around a bounded region $D$ with $\bar D \subseteq U$, then $f$ and $g$ have the same number of zeros in $D$.
@@ -44,7 +44,7 @@ The zeros of $z^5 + 3z + 1$ and the circles $|z| = 1$ and $|z| = 2$ of the Rouch
 
 ## Zeros depend continuously on the coefficients
 
-::: corollary cor:argp-roots-continuous (Roots move continuously)
+::: corollary cor:argp-roots-continuous (Roots move continuously) {lean="none: rests on thm:argp-rouche"}
 Let $p$ be a polynomial of degree $n$ with a zero of order $m$ at $a$, and let $\varepsilon > 0$ be less than the distance from $a$ to the other zeros of $p$. Then there is $\eta > 0$ such that every polynomial $q$ of degree at most $n$ whose coefficients differ from those of $p$ by less than $\eta$ has exactly $m$ zeros in $D(a, \varepsilon)$.
 :::
 

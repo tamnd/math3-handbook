@@ -61,7 +61,7 @@ $$ \{ (v_1 f(\alpha_1), \dots, v_n f(\alpha_n)) : f \in \mathbb{F}_q[x], \ \deg 
 
 This code is equivalent to $\operatorname{RS}_q[n, k]$ in the sense of @def:lcod-equivalent. So it is an $[n, k, n - k + 1]_q$ code too.
 
-::: theorem thm:rsb-grs-dual (The dual of a GRS code)
+::: theorem thm:rsb-grs-dual (The dual of a GRS code) {lean="none: needs the sum of the values of a polynomial over the nodes with the Lagrange weights and a count of dimensions; the proof is long"}
 Let $1 \le k < n$. The dual of the GRS code of dimension $k$ with the points $\alpha_i$ and the multipliers $v_i$ is the GRS code of dimension $n - k$ with the same points and the multipliers
 $$ u_i = \Bigl( v_i \prod_{j \ne i} (\alpha_i - \alpha_j) \Bigr)^{-1} \qquad (1 \le i \le n) . $$ {#eq:rsb-dual-multipliers}
 :::

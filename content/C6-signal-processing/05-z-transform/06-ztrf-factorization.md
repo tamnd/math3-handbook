@@ -6,7 +6,7 @@ We want a finite filter with the squared gain $R(\omega) = 5 + 4\cos\omega$. Try
 
 ## The theorem of Fejér and Riesz
 
-::: theorem thm:ztrf-fejer-riesz (Fejér-Riesz theorem)
+::: theorem thm:ztrf-fejer-riesz (Fejér-Riesz theorem) {lean="none: Mathlib has no Fejer-Riesz theorem for nonnegative trigonometric polynomials"}
 Let $R(\omega) = \sum_{k=-M}^{M} r_k e^{-ik\omega}$ be a [[trigonometric-polynomial|trigonometric polynomial]] with $R(\omega) \ge 0$ for all real $\omega$ and $r_M \ne 0$.
 
 (a) There is a polynomial $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ in $\frac1z$, with $h_0 \ne 0$ and $h_M \ne 0$, such that $R(\omega) = |H(e^{i\omega})|^2$ for all $\omega$.
@@ -62,7 +62,7 @@ A finite filter $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ with $h_0 \ne 0$ has **minimu
 
 By the theorem each gain of a finite filter belongs to exactly one filter of minimum phase, up to a constant of modulus $1$. If no zero lies on the circle, the poles of $\frac1H$ are inside, so $H$ has a causal and stable inverse. The echo $1 + az^{-D}$ has minimum phase for $|a| \le 1$.
 
-::: proposition prop:ztrf-energy-delay (The earliest energy)
+::: proposition prop:ztrf-energy-delay (The earliest energy) {lean="none: the partial energies of a minimum-phase filter need the all-pass factors of the zeros outside the disc and their effect on partial sums, which have no short proof from Mathlib"}
 Let $H$ have minimum phase and the taps $h_0, \dots, h_M$. Let $g_0, \dots, g_M$ be the taps of a filter with the same gain, $|\hat g(\omega)| = |\hat h(\omega)|$ for all $\omega$. Then
 $$ \sum_{k=0}^{n} |g_k|^2 \le \sum_{k=0}^{n} |h_k|^2 \qquad (0 \le n \le M) , $$ {#eq:ztrf-energy}
 with equality for $n = M$. In particular $|g_0| \le |h_0|$.

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định khi bình phương
 source: content/P2-statistics/06-hypothesis-tests/07-hyt-chi-squared.md
-source_hash: "c3bf0bfc"
+source_hash: "f97f0a29"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $n$ giá trị rơi vào $k$ ô, một cách độc lập, với các xác s
 $$ G = -2 \ln \Lambda_n = 2 \sum_{i=1}^k O_i \ln \frac{O_i}{E_i} , $$
 với $0 \ln 0 = 0$.
 
-::: proposition prop:hyt-pearson-lr (Thống kê của Pearson xấp xỉ tỉ số hợp lý)
+::: proposition prop:hyt-pearson-lr (Thống kê của Pearson xấp xỉ tỉ số hợp lý) {lean="none: needs the limit law of the multinomial counts in several dimensions and the second order expansion of the logarithm; the proof is long"}
 Cho mọi $p_i^0 > 0$. Dưới $H_0$, $G - X^2 \to 0$ theo xác suất, và cả $G$ lẫn $X^2$ đều hội tụ theo phân phối tới $\chi^2(k-1)$.
 :::
 
@@ -34,7 +34,7 @@ Kiểm định bác bỏ khi $X^2 > \chi^2_{k-1, \alpha}$ là **kiểm định �
 
 Hầu hết các mô hình là các họ, không phải các phân phối đơn lẻ. Một con xúc xắc có thể cân đối; các số đếm các vụ ngựa đá có thể có phân phối Poisson với một trung bình chưa biết. Khi đó $H_0$ nói rằng $p = p(\theta)$ với một $\theta$ nào đó trong một tập mở của $\mathbb R^d$, với $d < k - 1$.
 
-::: proposition prop:hyt-pearson-df (Số bậc tự do khi có tham số được ước lượng)
+::: proposition prop:hyt-pearson-df (Số bậc tự do khi có tham số được ước lượng) {lean="none: the regularity conditions are not listed in the statement; Mathlib has no limit law of the maximum likelihood estimate of a multinomial model"}
 Cho $\hat\theta$ là giá trị ước lượng hợp lý cực đại của $\theta$ từ các số đếm $O_1, \ldots, O_k$, và đặt $E_i = n p_i(\hat\theta)$. Dưới $H_0$ và các điều kiện chính quy, $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$ hội tụ theo phân phối tới $\chi^2(k-1-d)$.
 :::
 
@@ -61,7 +61,7 @@ Hàm `PearsonFit` của `examples/P2/hypothesis` nhận các số đếm, các x
 
 Một mẫu gồm $n$ đơn vị được phân loại theo hai yếu tố, với $r$ và $c$ mức. Số đếm $O_{ij}$ là số đơn vị có mức $i$ của yếu tố thứ nhất và mức $j$ của yếu tố thứ hai. Cho $R_i$ và $C_j$ là các tổng hàng và tổng cột. Giả thuyết không là hai yếu tố độc lập: $p_{ij} = a_i b_j$ với các xác suất hàng $a_i$ và các xác suất cột $b_j$ nào đó.
 
-::: proposition prop:hyt-independence-test (Kiểm định tính độc lập)
+::: proposition prop:hyt-independence-test (Kiểm định tính độc lập) {lean="none: rests on prop:hyt-pearson-df"}
 Dưới giả thiết độc lập, với mọi $a_i, b_j > 0$, thống kê
 $$ X^2 = \sum_{i=1}^r \sum_{j=1}^c \frac{(O_{ij} - E_{ij})^2}{E_{ij}} , \qquad E_{ij} = \frac{R_i C_j}{n} , $$
 hội tụ theo phân phối tới $\chi^2((r-1)(c-1))$.

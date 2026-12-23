@@ -19,7 +19,7 @@ For $f$ not constant, $M(r) \to \infty$ by [[liouville-theorem]], and the order 
 $$ \rho = \limsup_{r \to \infty} \frac{\log \log M(r)}{\log r} . $$ {#eq:ent-order-limsup}
 Indeed, $M(r) \le e^{r^{\lambda}}$ says that $\log \log M(r) \le \lambda \log r$. So the order is the slope of $\log \log M(r)$ against $\log r$ for large $r$, as @fig:ent-order shows.
 
-::: proposition prop:ent-order-examples (Orders of some entire functions)
+::: proposition prop:ent-order-examples (Orders of some entire functions) {lean="none: needs a separate growth estimate for each of the functions; the proof is long"}
 1. A polynomial has the order $0$.
 2. For each integer $k \ge 1$, the function $e^{z^k}$ has the order $k$. The functions $\sin z$ and $\cos z$ have the order $1$.
 3. The function $\cos \sqrt{z} = \sum_{n \ge 0} \frac{(-1)^n z^n}{(2n)!}$ is entire and has the order $\frac{1}{2}$.
@@ -55,7 +55,7 @@ Let $a_1, a_2, \dots$ be nonzero complex numbers with $|a_n| \to \infty$. The **
 
 The exponent of convergence of the zeros of $\sin z$, the points $k\pi$ with $k \ne 0$, is $1$. The zeros $((k + \frac{1}{2})\pi)^2$ of $\cos \sqrt{z}$ have the exponent $\frac{1}{2}$, since $\sum k^{-2s}$ converges exactly when $s > \frac{1}{2}$. The numbers $\log n$ have the exponent $\infty$.
 
-::: proposition prop:ent-zero-count (Zeros of functions of finite order)
+::: proposition prop:ent-zero-count (Zeros of functions of finite order) {lean="none: needs a count of the zeros by the formula of Jensen and a sum by parts; the proof is long"}
 Let $f$ be entire of finite order $\rho$ with $f(0) \ne 0$, and let $a_1, a_2, \dots$ be its zeros, repeated by their orders. Let $\varepsilon > 0$. Then:
 
 1. $n(r) \le r^{\rho + \varepsilon}$ for all large $r$;

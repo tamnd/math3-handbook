@@ -1,7 +1,7 @@
 ---
 title: "Các đối xứng của mã cyclic"
 source: content/D5-coding-theory/06-cyclic-codes/07-cycc-limits.md
-source_hash: "eb948663"
+source_hash: "cd178ca4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương 2 đã định nghĩa nhóm tự đẳng cấu cho các mã nhị phân
 
 Với $u$ thỏa mãn $\gcd(u, n) = 1$, gọi $\mu_u$ là phép hoán vị chuyển chữ cái tại vị trí $i$ tới vị trí $ui$.
 
-::: proposition prop:cycc-multiplier (Phép nhân vị trí)
+::: proposition prop:cycc-multiplier (Phép nhân vị trí) {lean="none: rests on thm:cycc-zeros"}
 Cho $\gcd(n, q) = 1$, và cho $C$ là một mã cyclic độ dài $n$ trên $\mathbb{F}_q$ với tập xác định $T$.
 
 1. Với $\gcd(u, n) = 1$, phép $\mu_u$ biến $C$ lên mã cyclic có tập xác định $u^{-1} T$.
@@ -32,13 +32,13 @@ Viết theo đa thức, $\mu_q$ là ánh xạ $c(x) \mapsto c(x^q)$. Với $\mat
 
 Một mã thặng dư bậc hai mở rộng có nhiều đối xứng hơn. Viết $\infty$ cho vị trí được thêm vào. Vị trí này chứa tổng của các chữ cái còn lại, nên mỗi từ của mã mở rộng có trọng số chẵn. Các vị trí giờ là $\mathbb{Z}/p\mathbb{Z} \cup \{\infty\}$.
 
-::: proposition prop:cycc-gleason-prange (Gleason và Prange)
+::: proposition prop:cycc-gleason-prange (Gleason và Prange) {lean="none: the action of the projective special linear group on the extended quadratic residue codes is not in Mathlib; the proof is long"}
 Cho $C$ là một mã thặng dư bậc hai nhị phân có độ dài nguyên tố $p$, và cho $a, b, c, d \in \mathbb{Z}/p\mathbb{Z}$ với $ad - bc = 1$. Khi đó phép hoán vị $i \mapsto (a i + b)/(c i + d)$ của các vị trí là một tự đẳng cấu của mã mở rộng $\widehat{C}$. Ở đây $\infty$ đi tới $a/c$, một vị trí $i$ với $ci + d = 0$ đi tới $\infty$, và với $c = 0$, vị trí $\infty$ được giữ cố định.
 :::
 
 Ta không chứng minh mệnh đề này. Một chứng minh có trong [@macwilliams1977, Chapter 16]. Với $c = 0$, các ánh xạ là $i \mapsto a^2 i + ab$, và chúng đến từ phép dịch vòng và từ $\mu_u$ với $u = a^2 \in Q$. Ánh xạ mới là $i \mapsto -1/i$. Với mười hai mã trong bảng của Mục 6.6, phép thử `TestResidue` áp dụng nó vào một cơ sở và xác nhận kết quả.
 
-::: corollary cor:cycc-odd-distance (Khoảng cách tối thiểu là số lẻ)
+::: corollary cor:cycc-odd-distance (Khoảng cách tối thiểu là số lẻ) {lean="none: rests on prop:cycc-gleason-prange"}
 Khoảng cách tối thiểu của một mã thặng dư bậc hai nhị phân là một số lẻ. Vậy @thm:cycc-square-root đúng với khoảng cách tối thiểu $d$.
 :::
 

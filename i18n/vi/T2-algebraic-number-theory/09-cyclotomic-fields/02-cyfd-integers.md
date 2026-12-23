@@ -1,7 +1,7 @@
 ---
 title: "Vành các số nguyên của một trường chia đường tròn"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/02-cyfd-integers.md
-source_hash: "db5d8789"
+source_hash: "5674ec4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Nếu $p \nmid n$ thì $p$ không phân nhánh theo @thm:ramk-cyclotomic. Cho $p
 
 Trong phần còn lại của chương, đôi khi một cơ sở nguyên khác với $1, \zeta, \dots, \zeta^{p-2}$ thì tốt hơn. Với $\zeta = \zeta_p$ và $p$ lẻ, hệ thức duy nhất giữa $p$ lũy thừa của $\zeta$ là $1 + \zeta + \dots + \zeta^{p-1} = 0$, sai khác một nhân tử.
 
-::: lemma lem:cyfd-basis (Lấy $p - 1$ lũy thừa bất kỳ)
+::: lemma lem:cyfd-basis (Lấy $p - 1$ lũy thừa bất kỳ) {lean="none: chứng minh rằng p trừ 1 lũy thừa bất kỳ của một căn của đơn vị tạo thành một cơ sở cần một phép tính định thức mà Mathlib không có"}
 Bất kỳ $p - 1$ số nào trong các số $1, \zeta, \dots, \zeta^{p-1}$ cũng là một cơ sở nguyên của $\mathbb{Q}(\zeta_p)$. Nếu một tổng $\sum_{i=0}^{p-1} a_i\zeta^i$ với các số nguyên $a_i$ chia hết cho $p$ trong $\mathbb{Z}[\zeta]$ và một trong các $a_i$ bằng $0$ thì $p$ chia hết mọi $a_i$.
 :::
 

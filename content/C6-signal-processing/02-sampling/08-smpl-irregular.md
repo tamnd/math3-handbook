@@ -8,7 +8,7 @@ A radio station uses the frequencies from $910$ to $930$ kHz. The Nyquist rate o
 
 A real signal also has its band at the negative frequencies. So we look at a function whose transform is $0$ outside $[-b, -a] \cup [a, b]$. To sample it at a rate below $2b$ is **bandpass sampling**.
 
-::: proposition prop:smpl-bandpass (Bandpass sampling)
+::: proposition prop:smpl-bandpass (Bandpass sampling) {lean="none: the bandpass sampling formula needs the sampling theorem for functions with a spectrum in two bands, which Mathlib does not have"}
 Let $0 \le a < b$, let $B = b - a$, and let $\frac aB$ be an integer. Let $f \in L^2(\mathbb{R})$ be continuous with $\hat f(\xi) = 0$ for almost every $\xi$ outside $[-b, -a] \cup [a, b]$. Then for $F = 2B$ and every real $t$
 $$ f(t) = \sum_n f(n/F)\, k(t - n/F) \quad \text{with } k(t) = \frac1B \big( b \operatorname{sinc}(2bt) - a \operatorname{sinc}(2at) \big) , $$ {#eq:smpl-bandpass}
 and the sums over $|n| \le N$ converge uniformly in $t$.
@@ -36,7 +36,7 @@ Now the band is $[-\frac W2, \frac W2]$ again, and the samples are at times $t_j
 
 For a continuous function $h$ let $m_j = \frac{t_j + t_{j+1}}{2}$, and let $Vh$ be the function with $Vh(t) = h(t_j)$ for $m_{j-1} \le t < m_j$. Let $P_W$ be the ideal filter for the band $[-\frac W2, \frac W2]$ (@def:smpl-prefilter).
 
-::: theorem thm:smpl-irregular (Iteration for uneven samples)
+::: theorem thm:smpl-irregular (Iteration for uneven samples) {lean="none: the iteration needs the Paley-Wiener space, the projection P_W and the Wirtinger inequality for uneven samples, none of which Mathlib has in this form"}
 Let $f$ be continuous and band-limited to $[-\frac W2, \frac W2]$. Let $t_{j+1} - t_j \le \delta$ for all $j$, with $\delta W < 1$. Put $f_0 = 0$ and
 $$ f_{k+1} = f_k + P_W V(f - f_k) \qquad (k \ge 0) . $$ {#eq:smpl-iteration}
 Then $\lVert f - f_k \rVert \le (\delta W)^k\, \lVert f \rVert$, and $|f(t) - f_k(t)| \le \sqrt W\, (\delta W)^k\, \lVert f \rVert$ for every $t$. The norm is that of $L^2(\mathbb{R})$.

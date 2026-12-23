@@ -1,7 +1,7 @@
 ---
 title: Bức tranh địa phương và định lý ánh xạ mở
 source: content/N5-complex-analysis/07-argument-principle/04-argp-open-mapping.md
-source_hash: "6fb61d7b"
+source_hash: "2e933fc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Một **hàm đơn diệp** trên một tập mở $U$ là một hàm chỉnh h�
 ::: lean def:argp-univalent
 :::
 
-::: proposition prop:argp-univalent-derivative (Đạo hàm của một hàm đơn diệp)
+::: proposition prop:argp-univalent-derivative (Đạo hàm của một hàm đơn diệp) {lean="none: needs the exact number of the preimages near a zero of the derivative; the proof is long"}
 Nếu $f$ đơn diệp trên $U$, thì $f'(z) \ne 0$ với mọi $z \in U$.
 :::
 
@@ -72,7 +72,7 @@ Cho $a \in U$. Hàm $f$ không là hằng gần $a$, vì nó là đơn ánh. N�
 
 Hàm thực $x^3$ là đơn ánh với $(x^3)' = 0$ tại $0$, nên mệnh đề không có tương tự thực. Chiều ngược lại sai: $(e^z)' \ne 0$, nhưng $e^z$ chỉ đơn diệp trên những tập nhỏ hơn như dải $|\operatorname{Im} z| < \pi$.
 
-::: theorem thm:argp-inverse (Hàm ngược của một hàm đơn diệp)
+::: theorem thm:argp-inverse (Hàm ngược của một hàm đơn diệp) {lean="none: rests on prop:argp-univalent-derivative"}
 Cho $f$ đơn diệp trên một tập mở $U$. Khi đó $V = f(U)$ mở, và hàm ngược $f^{-1} \colon V \to U$ chỉnh hình với
 $$ (f^{-1})'(w) = \frac{1}{f'(f^{-1}(w))} . $$ {#eq:argp-inverse-derivative}
 :::

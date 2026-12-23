@@ -1,12 +1,11 @@
 key: hunt1956b
 type: article
-authors: [Gilbert A. Hunt]
-title: A theorem of Elie Cartan
+authors: [G. A. Hunt]
+title: A theorem of Élie Cartan
 journal: Proceedings of the American Mathematical Society
 volume: 7
-number: 2
-year: 1956
 pages: 307-308
+year: 1956
 doi: 10.1090/S0002-9939-1956-0077075-9
 open: false
-note: A two-page article on the conjugacy of the maximal tori of a compact Lie group.
+note: Two pages with a short proof that the maximal tori of a compact Lie group are conjugate.

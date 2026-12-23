@@ -1,7 +1,7 @@
 ---
 title: Dáng điệu tại biên và hàm Koebe
 source: content/N5-complex-analysis/10-riemann-mapping/07-rmt-boundary.md
-source_hash: "bedafa38"
+source_hash: "37cf7706"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Cho $J$ là một đường cong Jordan. Theo định lý đường cong Jordan (@thm:jordan-curve), phần bù của nó có hai thành phần, một phần trong bị chặn $U$ và một phần ngoài không bị chặn, và $J$ là biên của mỗi thành phần. Phần bù của $U$ là $J$ cùng với phần ngoài. Tập này đóng, liên thông và không bị chặn, nên $U$ đơn liên theo @ex:rmt-complement. Vậy phần trong của một đường cong Jordan có một ánh xạ Riemann.
 
-::: theorem thm:rmt-caratheodory (Carathéodory)
+::: theorem thm:rmt-caratheodory (Carathéodory) {lean="none: the theorem of Caratheodory on the boundary is not in Mathlib; the proof is long"}
 Cho $U$ là phần trong của một đường cong Jordan $J$, và cho $f \colon U \to \mathbb{D}$ là ánh xạ bảo giác. Khi đó $f$ thác triển thành một phép đồng phôi từ $\bar U = U \cup J$ lên đĩa đóng $\bar{\mathbb{D}}$.
 :::
 
@@ -55,13 +55,13 @@ Hàm Koebe ánh xạ các đường tròn $|z| = 0.2, 0.4, 0.6, 0.8$ và mười
 
 Vậy hàm Koebe là một ánh xạ đơn diệp chuẩn hóa có ảnh chứa $D(0, \frac14)$ và không chứa đĩa nào tâm $0$ lớn hơn. Định lý tiếp theo nói rằng đây là trường hợp xấu nhất.
 
-::: theorem thm:rmt-koebe-quarter (Định lý một phần tư Koebe)
+::: theorem thm:rmt-koebe-quarter (Định lý một phần tư Koebe) {lean="none: the area theorem and the bound of Bieberbach are not in Mathlib; the proof is long"}
 Cho $f$ đơn diệp trên $\mathbb{D}$ với $f(0) = 0$ và $f'(0) = 1$. Khi đó $f(\mathbb{D}) \supseteq D(0, \frac14)$. Hàm Koebe cho thấy hằng số $\frac14$ không thể làm lớn hơn.
 :::
 
 Ta gọi @thm:rmt-koebe-quarter là **định lý một phần tư Koebe**. Koebe chứng minh rằng có một hằng số như vậy, và Bieberbach tìm ra giá trị $\frac14$. Chứng minh dùng một đánh giá diện tích cho các hệ số của ánh xạ đơn diệp, và @exr:rmt-quarter dẫn qua nó. Ta chỉ dùng định lý này trong hệ quả tiếp theo.
 
-::: corollary cor:rmt-conformal-radius (Bán kính bảo giác và khoảng cách)
+::: corollary cor:rmt-conformal-radius (Bán kính bảo giác và khoảng cách) {lean="none: rests on thm:rmt-koebe-quarter"}
 Cho $U \ne \mathbb{C}$ đơn liên, $a \in U$, $d$ là khoảng cách từ $a$ tới $\mathbb{C} \setminus U$, và $f$ là ánh xạ Riemann của $U$ với điểm gốc $a$. Khi đó
 $$ \frac{1}{4d} \le f'(a) \le \frac{1}{d}. $$ {#eq:rmt-conformal-radius}
 Vậy bán kính bảo giác $R = 1/f'(a)$ thỏa mãn $d \le R \le 4d$.

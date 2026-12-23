@@ -31,7 +31,7 @@ This can be large. In 1986 Strang proposed as a [[preconditioner]] the circulant
 $$ c_N[n] = \begin{cases} t[n] & \text{if } 0 \le n \le \frac N2 , \\ t[N - n] & \text{if } \frac N2 < n < N . \end{cases} $$ {#eq:fftp-strang}
 A **circulant preconditioner** is a circulant matrix $C$ near $T$ that is used in @alg:pcd-pcg. Each step then costs two transforms of the length $L \ge 2N - 1$ for $T$, two of the length $N$ for $C$, and some sums. The next theorem says how near Strang's matrix is.
 
-::: theorem thm:fftp-circulant-preconditioner (Strang's preconditioner)
+::: theorem thm:fftp-circulant-preconditioner (Strang's preconditioner) {lean="none: Mathlib has no clustering of the eigenvalues of a product of a Toeplitz matrix and the inverse of a circulant one, nor the Wielandt or Weyl bounds in this form"}
 Let $t$ be real with $t[-k] = t[k]$, $\sum_k \lvert t[k] \rvert < \infty$ and $\hat t(\omega) > 0$ for all $\omega$. Let $m$ and $M$ be the minimum and the maximum of $\hat t$. Let $0 < \varepsilon \le \frac12$, and choose $K$ so large that
 $$ \sum_{\lvert k \rvert > K} \lvert t[k] \rvert \le \varepsilon m . $$ {#eq:fftp-tail}
 Then for every $N > 2K$:

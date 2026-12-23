@@ -18,7 +18,7 @@ Let $Z = (Z_1, \dots, Z_N)$ have independent standard normal entries, and let $Q
 
 You prove this in @exr:fftp-rotation. The reason is that the joint density depends only on the distance from the origin.
 
-::: theorem thm:fftp-periodogram (Periodogram of Gaussian white noise)
+::: theorem thm:fftp-periodogram (Periodogram of Gaussian white noise) {lean="none: the independence and the exponential laws of the periodogram ordinates need the rotation of a Gaussian vector and the chi-squared law with two degrees, which Mathlib does not combine"}
 Let $N$ be even, and let $x[0], \dots, x[N-1]$ be independent with the law $\mathcal{N}(0, \sigma^2)$, $\sigma > 0$. Then
 
 (a) the $\frac N2 + 1$ ordinates $I[0], \dots, I[\frac N2]$ are independent;
@@ -44,7 +44,7 @@ The number $N$ does not appear in the law of (b). A record that is 16 times long
 
 To get a smooth spectrum we give up resolution. Cut the record into $K$ segments of length $N$ and take the mean of their periodograms.
 
-::: proposition prop:fftp-averaging (Averages of separate segments)
+::: proposition prop:fftp-averaging (Averages of separate segments) {lean="none: the mean and variance of an averaged periodogram need the laws of thm:fftp-periodogram, which the Lean files do not state"}
 Let $x[0], \dots, x[KN - 1]$ be independent with the law $\mathcal{N}(0, \sigma^2)$ and $N$ even. Let $I_j$ be the periodogram of the segment $x[jN], \dots, x[jN + N - 1]$, and $P[k] = \frac1K \sum_{j=0}^{K-1} I_j[k]$. For $0 < k < \frac N2$ the number $P[k]$ has the mean $\sigma^2$ and the variance $\frac{\sigma^4}{K}$, and $\frac{2K}{\sigma^2} P[k]$ has the law $\chi^2(2K)$.
 :::
 
@@ -90,7 +90,7 @@ White noise with $\sigma = 1$. Left: the periodogram of 256 samples. Middle: of 
 
 A pure tone of the amplitude $A$ at a bin $k$ with $0 < k < \frac N2$ raises the mean of $I[k]$ by $\frac{A^2 N}{4}$. This term grows with $N$, and the noise does not. So a longer record does help to find a tone. But how high must a peak be? A single ordinate exceeds $3.00\, \sigma^2$ with the probability $0.05$. Among 511 ordinates some will do so almost certainly, so we must ask for the largest one.
 
-::: proposition prop:fftp-largest-ordinate (The largest ordinate)
+::: proposition prop:fftp-largest-ordinate (The largest ordinate) {lean="none: the law of the largest ordinate needs the independence and the exponential laws of thm:fftp-periodogram, which the Lean files do not state"}
 Let $x$ be as in @thm:fftp-periodogram, let $m = \frac N2 - 1 \ge 1$, and let $\sigma^2$ be known. For $s \ge 0$,
 $$ \mathbb{P}\Big( \max_{0 < k < N/2} I[k] > s \sigma^2 \Big) = 1 - (1 - e^{-s})^m . $$ {#eq:fftp-largest}
 This probability is $\alpha \in (0, 1)$ for $s = s_\alpha = -\log\big( 1 - (1 - \alpha)^{1/m} \big)$.

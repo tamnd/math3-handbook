@@ -1,14 +1,14 @@
 ---
 title: "Không còn mã hoàn hảo nào khác"
 source: content/D5-coding-theory/03-hamming-golay/07-hgol-perfect.md
-source_hash: "eb0dec38"
+source_hash: "1b71bbda"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta đã có hai họ và hai ngoại lệ. Khi kích thước của bảng chữ cái là một lũy thừa của số nguyên tố, việc tìm kiếm thêm đã hoàn tất.
 
-::: theorem thm:hgol-perfect-classification (Tham số của các mã hoàn hảo)
+::: theorem thm:hgol-perfect-classification (Tham số của các mã hoàn hảo) {lean="none: the theorem of Tietavainen and van Lint is not in Mathlib; the proof is long"}
 Cho $q$ là một lũy thừa của số nguyên tố, và cho $C$ là một mã hoàn hảo độ dài $n$ trên một bảng chữ cái có $q$ chữ cái. Giả sử $C$ không tầm thường, tức là nó có ít nhất hai từ, không phải toàn bộ không gian, và không phải là một mã lặp nhị phân độ dài lẻ, sai khác một phép tương đương. Khi đó độ dài, số từ và khoảng cách tối thiểu $(n, M, d)$ của nó trùng với các tham số của
 
 1. một mã Hamming: $n = (q^r - 1)/(q - 1)$ với $r \ge 2$, $M = q^{n-r}$ và $d = 3$;

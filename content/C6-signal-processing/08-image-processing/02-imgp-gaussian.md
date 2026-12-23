@@ -4,7 +4,7 @@ title: Smoothing
 
 Which weights should a smoothing filter have? We ask for two properties. The filter should be a product, so that it is fast. And it should not prefer a direction.
 
-::: theorem thm:imgp-gaussian (Product and rotation)
+::: theorem thm:imgp-gaussian (Product and rotation) {lean="none: the characterization of the Gaussian by product form and rotation invariance needs a functional equation for continuous functions on the plane, which has no short proof from Mathlib"}
 Let $h \colon \mathbb{R}^2 \to \mathbb{R}$ be continuous and integrable. Suppose that $h(x, y) = p(x) \, q(y)$ for two functions $p, q \colon \mathbb{R} \to \mathbb{R}$, and that $h$ does not change under rotations about $0$. Then $h = 0$, or there are $c \ne 0$ and $a > 0$ with
 $$ h(x, y) = c \, e^{-a(x^2 + y^2)} . $$
 :::
@@ -28,7 +28,7 @@ In the plane let $G_s(x) = \frac{1}{2\pi s^2} e^{-|x|^2/(2s^2)}$ for $s > 0$. It
 $$ G_{s_1} * G_{s_2} = G_{\sqrt{s_1^2 + s_2^2}} $$ {#eq:imgp-semigroup}
 by @thm:ftr-convolution and @cor:ftr-injective, first almost everywhere, and then everywhere since both sides are continuous. Smoothing with the widths $3$ and $4$ in turn is smoothing with the width $5$. The squares of the widths add, so $t = \frac12 s^2$ is a natural clock.
 
-::: proposition prop:imgp-scale-space (Smoothing solves the heat equation)
+::: proposition prop:imgp-scale-space (Smoothing solves the heat equation) {lean="none: the heat equation for the Gaussian smoothing needs differentiation under the integral sign on the plane and the limit as t tends to 0, which Mathlib does not give as a short proof"}
 Let $f \colon \mathbb{R}^2 \to \mathbb{R}$ be bounded and continuous, and let $u(x, t) = (G_s * f)(x)$ with $s = \sqrt{2t}$ for $t > 0$. Then:
 
 1. $\frac{\partial u}{\partial t} = \Delta u$ for $t > 0$, and $u(x, t) \to f(x)$ as $t \to 0$ for every $x$;

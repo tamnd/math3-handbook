@@ -8,7 +8,7 @@ Kummer's work left questions that later mathematicians answered with stronger to
 
 Let $\mathfrak{p}$ be a prime of $\mathbb{Q}(\zeta_n)$ that does not contain $n$. For characters of order $n$ of the residue field one defines Jacobi sums in the same way. They have only conjugates of $\mathfrak{p}$ as prime factors. So each Jacobi sum gives a product of conjugates $\sigma_a(\mathfrak{p})$ that is principal. For $n = 3$ this is @prop:cyfd-jacobi-prime. Stickelberger found the general rule [@stickelberger1890]. We state it for a prime exponent.
 
-::: theorem thm:cyfd-stickelberger (Stickelberger 1890)
+::: theorem thm:cyfd-stickelberger (Stickelberger 1890) {lean="none: the theorem of Stickelberger needs the factorization of Gauss sums in the field of the p-th and q-th roots of unity, which Mathlib does not have"}
 Let $p$ be an odd prime, and let $\mathfrak{a}$ be a nonzero ideal of $\mathbb{Z}[\zeta_p]$. For every integer $b$ with $p \nmid b$, $b \geq 2$, the ideal
 $$ \prod_{a=1}^{p-1}\sigma_a^{-1}(\mathfrak{a})^{\left\lfloor \frac{ab}{p} \right\rfloor} $$ {#eq:cyfd-stickelberger}
 is principal.
@@ -24,7 +24,7 @@ For $b = 2$ the exponent $\lfloor 2a/p \rfloor$ is $0$ for $a < p/2$ and $1$ for
 
 Kummer's criterion says that $p$ is irregular if some $B_k$ has a numerator divisible by $p$. The index $k$ contains more information. The Galois group $(\mathbb{Z}/p\mathbb{Z})^\times$ acts on the ideal classes of order $1$ or $p$. This group of classes is a vector space over $\mathbb{F}_p$, and it splits into parts $C_i$, on which $\sigma_a$ is multiplication by $a^i$. Here $i$ is taken modulo $p - 1$.
 
-::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976)
+::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976) {lean="none: the theorem of Herbrand and Ribet needs the Galois representations attached to modular forms, which Mathlib does not have"}
 Let $k$ be even with $2 \leq k \leq p - 3$. Then $C_{p-k} \neq 0$ exactly when $p$ divides the numerator of $B_k$.
 :::
 
@@ -34,7 +34,7 @@ Herbrand proved that $C_{p-k} \neq 0$ implies the divisibility [@herbrand1932]. 
 
 The numbers $8 = 2^3$ and $9 = 3^2$ are powers that differ by $1$. Catalan conjectured that there is no other pair [@catalan1844].
 
-::: theorem thm:cyfd-mihailescu (Mihailescu 2004)
+::: theorem thm:cyfd-mihailescu (Mihailescu 2004) {lean="none: Mathlib does not have the theorem of Mihailescu, which proves the conjecture of Catalan"}
 The only solution of $x^m - y^n = 1$ in integers $x, y > 0$ and $m, n > 1$ is $3^2 - 2^3 = 1$.
 :::
 

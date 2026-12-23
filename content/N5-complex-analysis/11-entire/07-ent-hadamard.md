@@ -17,7 +17,7 @@ By @thm:ent-weierstrass with all $p_n = p$, the canonical product converges and 
 
 ## The theorem
 
-::: theorem thm:ent-hadamard (Hadamard's factorization theorem)
+::: theorem thm:ent-hadamard (Hadamard's factorization theorem) {lean="none: the factorization theorem of Hadamard is not in Mathlib; the proof is long"}
 Let $f$ be entire of finite order $\rho$, with a zero of order $m \ge 0$ at $0$ and the other zeros $a_1, a_2, \dots$, repeated by their orders. Let $p$ be the integer with $p \le \rho < p + 1$. Then $\sum_n |a_n|^{-(p + 1)} < \infty$, and
 $$ f(z) = z^m e^{g(z)} \prod_{n} E_p \Big( \frac{z}{a_n} \Big) $$ {#eq:ent-hadamard}
 with a polynomial $g$ of degree at most $p$.
@@ -59,7 +59,7 @@ The function $\cos \sqrt{x}$ for $-3 \le x \le 130$, a function of order $\frac{
 
 A polynomial $g$ of degree $d$ gives $e^{g}$ of order $d$, an integer. So a function of finite order with finitely many zeros has an integer order. This gives the following.
 
-::: corollary cor:ent-noninteger-order (Functions of order that is not an integer)
+::: corollary cor:ent-noninteger-order (Functions of order that is not an integer) {lean="none: rests on thm:ent-hadamard"}
 An entire function of finite order $\rho$ that is not an integer has infinitely many zeros. It takes every value $w \in \mathbb{C}$ infinitely often.
 :::
 

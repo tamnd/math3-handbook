@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế từ các mã Golay"
 source: content/D5-coding-theory/11-assmus-mattson/05-asm-golay.md
-source_hash: "afcc538a"
+source_hash: "e90f26e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Các trọng số của mã tự đối ngẫu $\mathcal{G}_{24}$ cùng số t�
 
 Giá của các từ trọng số 8 được gọi là các bộ tám, và giá của các từ trọng số 12 là các bộ mười hai. Với các bộ tám, phép đếm @eq:hgol-octads trong Mục 3.7 là một chứng minh ngắn hơn, vì hai bộ tám không thể có chung năm vị trí. Với các bộ mười hai thì không có lập luận như vậy: hai bộ mười hai có thể có chung tới 8 vị trí.
 
-::: proposition prop:asm-dodecads (Các bộ mười hai)
+::: proposition prop:asm-dodecads (Các bộ mười hai) {lean="none: rests on thm:asm-assmus-mattson"}
 Giá của 2576 từ trọng số 12 của $\mathcal{G}_{24}$ tạo thành một thiết kế $5$-$(24, 12, 48)$. Thiết kế này có $(\lambda_0, \dots, \lambda_5) = (2576, 1288, 616, 280, 120, 48)$.
 :::
 

@@ -6,7 +6,7 @@ The ripples of a cut filter come from the sudden end of its taps. A window helps
 
 ## A window blurs the response
 
-::: proposition prop:fltr-window (Response of a filter times a window)
+::: proposition prop:fltr-window (Response of a filter times a window) {lean="none: the response of a windowed filter as a convolution on the circle needs the identification of l^2 signals with L^2 of the circle and a convolution there, which the Lean files do not develop"}
 Let $h \in \ell^2$, and let $w$ be a finite signal. The filter $g[n] = w[n]\, h[n]$ has the response
 $$ \hat g(\omega) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \hat h(\nu)\, \hat w(\omega - \nu)\, d\nu . $$ {#eq:fltr-window}
 :::

@@ -6,7 +6,7 @@ For $1 \le \nu \le t$ let $H_\nu$ be the $\nu \times \nu$ matrix with the entry 
 $$ H_w \, (\Lambda_w, \dots, \Lambda_1)^{\mathsf T} = -(S_{w+1}, \dots, S_{2w})^{\mathsf T} . $$ {#eq:bwd-pgz}
 We do not know $w$, but the matrices tell us.
 
-::: theorem thm:bwd-pgz (The number of errors)
+::: theorem thm:bwd-pgz (The number of errors) {lean="none: needs the factorization of the Hankel matrix of the syndromes by Vandermonde matrices; the proof is long"}
 Let $w \le t$. If $w \ge 1$, then $H_w$ is invertible. For $w < \nu \le t$ the matrix $H_\nu$ is singular.
 :::
 

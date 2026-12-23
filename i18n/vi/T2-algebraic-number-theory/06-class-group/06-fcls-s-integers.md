@@ -1,7 +1,7 @@
 ---
 title: "Làm cho các iđêan trở thành iđêan chính"
 source: content/T2-algebraic-number-theory/06-class-group/06-fcls-s-integers.md
-source_hash: "36c7ab60"
+source_hash: "73845d10"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $S$ là một tập hữu hạn các iđêan nguyên tố khác không của
 
 Tập $\mathcal{O}_{K,S}$ là một vành, vì $v_{\mathfrak{p}}(\alpha\beta) = v_{\mathfrak{p}}(\alpha) + v_{\mathfrak{p}}(\beta)$ và $v_{\mathfrak{p}}(\alpha + \beta) \geq \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta))$. Nó chứa $\mathcal{O}_K$. Tập $S$ có thể rỗng, và khi đó $\mathcal{O}_{K,S} = \mathcal{O}_K$ (@prop:idfn-divides). Với $K = \mathbb{Q}$ và $S = \{(2), (5)\}$, các số S-nguyên là các phân số $a/10^m$, tức là các số thập phân hữu hạn. Mệnh đề tiếp theo nói rằng ví dụ này là điển hình.
 
-::: proposition prop:fcls-s-integers (Vành các số S-nguyên)
+::: proposition prop:fcls-s-integers (Vành các số S-nguyên) {lean="none: mô tả vành các số S-nguyên như một địa phương hóa và nhóm lớp của nó cần một lập luận dài mà Mathlib không có"}
 Cho $S$ là một tập hữu hạn các iđêan nguyên tố khác không của $K$.
 
 1. Có một $f \in \mathcal{O}_K$ nằm trong các iđêan nguyên tố của $S$ và không nằm trong iđêan nguyên tố nào khác, và $\mathcal{O}_{K,S} = \mathcal{O}_K[1/f]$.
@@ -47,7 +47,7 @@ Cái giá là một nhóm lớn hơn các phần tử khả nghịch: giờ đâ
 
 Cách thứ hai giữ nguyên các mẫu số và mở rộng trường. Theo @thm:idfn-ideal-numbers, một iđêan riêng lẻ trở thành iđêan chính trong một mở rộng thích hợp, phụ thuộc vào iđêan đó. Giờ ta đã có tính hữu hạn, một mở rộng dùng được cho tất cả.
 
-::: corollary cor:fcls-all-principal (Mọi iđêan của $K$ trở thành iđêan chính)
+::: corollary cor:fcls-all-principal (Mọi iđêan của $K$ trở thành iđêan chính) {lean="none: chứng minh dùng định lý rằng các iđêan trở thành iđêan chính trong một trường lớn hơn, mà Mathlib không có"}
 Cho $K$ là một trường số. Có một mở rộng $L$ của $K$ với $[L : K] \leq h_K$ sao cho $\mathfrak{a}\mathcal{O}_L$ là iđêan chính với mọi iđêan $\mathfrak{a}$ của $\mathcal{O}_K$.
 :::
 

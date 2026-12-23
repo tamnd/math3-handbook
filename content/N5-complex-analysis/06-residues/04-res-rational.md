@@ -27,7 +27,7 @@ For $f(z) = \frac{1}{1 + z^4}$, the bound $\frac{\pi R}{R^4 - 1}$ of @prop:res-a
 
 ## Rational functions
 
-::: proposition prop:res-rational (Integrals of rational functions)
+::: proposition prop:res-rational (Integrals of rational functions) {lean="none: rests on thm:res-residue-theorem"}
 Let $P$ and $Q$ be polynomials with $\deg Q \ge \deg P + 2$, and let $Q$ have no real zeros. Then
 $$ \int_{-\infty}^{\infty} \frac{P(x)}{Q(x)} \, dx = 2\pi i \sum_{\operatorname{Im} a > 0} \operatorname{Res}\Big( \frac{P}{Q}, a \Big) , $$ {#eq:res-rational}
 where the sum runs over the zeros of $Q$ in the upper half plane.

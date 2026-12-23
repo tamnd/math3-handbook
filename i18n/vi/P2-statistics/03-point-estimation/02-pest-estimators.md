@@ -1,7 +1,7 @@
 ---
 title: Ước lượng
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "5bee5716"
+source_hash: "3bd7ada2"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Sai số bình phương trung bình của $W/(n-1)$, $W/n$ và $W/(n+1)$ như c�
 
 Ta quay lại với các máy của Sara. Trong mô hình số sê-ri, $n$ số được rút không hoàn lại từ $1, \dots, N$. Cho $M$ là số lớn nhất nhìn thấy và $\bar X$ là trung bình của các số.
 
-::: proposition prop:pest-uniform-max (Các ước lượng từ giá trị lớn nhất)
+::: proposition prop:pest-uniform-max (Các ước lượng từ giá trị lớn nhất) {lean="none: needs the law of the maximum of a sample and of a sample without replacement; the proof is long"}
 1. Trong mô hình đều trên $(0, \theta)$, ước lượng $\frac{n+1}{n} M_n$ không chệch với sai số bình phương trung bình $\frac{\theta^2}{n(n+2)}$, và $2 \bar X_n$ không chệch với sai số bình phương trung bình $\frac{\theta^2}{3n}$.
 2. Trong mô hình số sê-ri, $(1 + \frac1n) M - 1$ và $2 \bar X - 1$ là các ước lượng không chệch của $N$, với các phương sai
 $$ \frac{(N - n)(N + 1)}{n(n + 2)} \qquad \text{và} \qquad \frac{(N - n)(N + 1)}{3n} . $$

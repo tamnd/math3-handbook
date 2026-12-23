@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng Galois"
 source: content/T2-algebraic-number-theory/04-ramification/07-ramk-galois.md
-source_hash: "1723ffe3"
+source_hash: "9997fb33"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Cho $\theta = \sqrt[3]{2}$, $\omega = \zeta_3$ và $L = \mathbb{Q}(\theta, \omeg
 
 Các nhóm phân rã cũng cho biết dạng phân rã trong các trường không phải là Galois. Điều này có ích với một trường $E$ nằm trong bao đóng Galois của nó.
 
-::: proposition prop:ramk-split-subfield (Phân rã hoàn toàn trong một trường con)
+::: proposition prop:ramk-split-subfield (Phân rã hoàn toàn trong một trường con) {lean="none: tiêu chuẩn cho một trường con cần một phép đếm các nguyên tố theo các lớp kép của nhóm Galois, mà Mathlib không có"}
 Cho $L/K$ là Galois với nhóm $G$, cho $K \subseteq E \subseteq L$, và cho $H = \operatorname{Gal}(L/E)$. Một nguyên tố $\mathfrak{p}$ của $K$ phân rã hoàn toàn trong $E$ khi và chỉ khi $D(\mathfrak{P}) \subseteq H$ với mọi nguyên tố $\mathfrak{P}$ của $L$ trên $\mathfrak{p}$. Nếu $L$ là bao đóng Galois của $E$ trên $K$ thì $\mathfrak{p}$ phân rã hoàn toàn trong $E$ khi và chỉ khi nó phân rã hoàn toàn trong $L$.
 :::
 

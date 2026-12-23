@@ -1,7 +1,7 @@
 ---
 title: "Các trường chia đường tròn và các hàm L"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/06-dzet-l-functions.md
-source_hash: "6bbc233a"
+source_hash: "9947a1dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Chuỗi hội tụ tuyệt đối với $\operatorname{Re} s > 1$. Vì $\chi(ab)
 $$ L(s, \chi) = \prod_p \frac{1}{1 - \chi(p)p^{-s}} . $$ {#eq:dzet-l-euler}
 Với đặc trưng modulo $1$, đây là $\zeta(s)$. Cho $\chi \neq 1$. Theo phần 3 của @lem:dzet-characters, tổng của $\chi(a)$ trên $m$ số nguyên liên tiếp là $0$. Vậy các tổng $\chi(1) + \dots + \chi(N)$ có giá trị tuyệt đối nhiều nhất là $m$. Theo @prop:dzet-half-plane với $b = 0$, chuỗi hội tụ với $\operatorname{Re} s > 0$, và $L(s, \chi)$ chỉnh hình ở đó. Nói riêng, $L(1, \chi)$ là một số.
 
-::: theorem thm:dzet-factorization (Hàm zeta của một trường chia đường tròn)
+::: theorem thm:dzet-factorization (Hàm zeta của một trường chia đường tròn) {lean="none: hàm zeta của một trường chia đường tròn như một tích các hàm L cần tích Euler trên các iđêan nguyên tố và luật phân rã, mà Mathlib không có"}
 Cho $m \geq 1$ và $K = \mathbb{Q}(\zeta_m)$. Khi đó với $\operatorname{Re} s > 1$
 $$ \zeta_K(s) = \prod_{\chi} L(s, \chi^*) , $$
 trong đó $\chi$ chạy qua $\varphi(m)$ đặc trưng modulo $m$.

@@ -4,7 +4,7 @@ title: Spaces of details
 
 Let $V_j$ be the space of the functions in $L^2(\mathbb{R})$ that are constant on each interval $[k 2^{-j}, (k + 1) 2^{-j})$. The orthogonal projection on $V_j$ takes mean values over these intervals. When $j$ grows by $1$ the space grows, and the step from $V_j$ to $V_{j + 1}$ adds the details of one scale (@fig:wvlt-spaces). Mallat and Meyer saw that a few properties of these spaces are enough for a theory.
 
-::: definition def:wvlt-mra (Multiresolution analysis)
+::: definition def:wvlt-mra (Multiresolution analysis) {lean="none: Mathlib has no dilation and translation operators on L^2 of the line as maps on the closed subspaces, so a multiresolution analysis has no short definition there"}
 A **multiresolution analysis** is a family of closed subspaces $V_j \subseteq L^2(\mathbb{R})$, $j \in \mathbb{Z}$, with these four properties.
 
 1. $V_j \subseteq V_{j + 1}$ for all $j$.
@@ -35,7 +35,7 @@ $$ m_0(\omega) = \frac{1}{\sqrt2} \, \hat h(\omega) = \frac{1}{\sqrt2} \sum_n h[
 The transform of $\varphi(2x - n)$ is $\frac12 e^{-i\pi n \xi} \hat\varphi(\frac\xi2)$ by the rules for moves and for changes of scale (@prop:ftr-rules). They hold on $L^2(\mathbb{R})$ too, because both sides depend continuously on $\varphi$ in $L^2$, as for @eq:plch-rules. So @eq:wvlt-refinement becomes a product:
 $$ \hat\varphi(\xi) = m_0(\pi\xi) \, \hat\varphi\big( \tfrac\xi2 \big) . $$ {#eq:wvlt-refinement-hat}
 
-::: proposition prop:wvlt-refinement (Orthonormal translates)
+::: proposition prop:wvlt-refinement (Orthonormal translates) {lean="none: the orthonormal translates and the refinement equation need the periodization of the Fourier transform on L^2 and the dilation operator, which Mathlib does not have"}
 Let $\varphi \in L^2(\mathbb{R})$.
 
 1. The translates $\varphi(x - k)$, $k \in \mathbb{Z}$, are orthonormal exactly when

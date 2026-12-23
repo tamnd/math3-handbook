@@ -47,7 +47,7 @@ A chain of discs $D_0, \dots, D_5$ along the path $\gamma(s) = 4s + 1.2 i \sin(\
 
 Two chains along the same path can use different discs and different points $s_j$. The next theorem says that the end result does not depend on these choices.
 
-::: theorem thm:gz-uniqueness (Uniqueness of continuation along a path)
+::: theorem thm:gz-uniqueness (Uniqueness of continuation along a path) {lean="none: needs a common subdivision of two continuations along a path; the proof is long"}
 Let $(f_0, D_0), \dots, (f_n, D_n)$ with the points $s_j$, and $(g_0, E_0), \dots, (g_m, E_m)$ with the points $t_k$, be two continuations along the same path $\gamma$. If $f_0 = g_0$ near $\gamma(0)$, then $f_n = g_m$ on $D_n \cap E_m$.
 :::
 
