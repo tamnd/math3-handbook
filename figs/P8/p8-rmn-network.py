@@ -39,7 +39,7 @@ def network(a, b, c):
         panel.scatter([(x + 0.5, y + 0.5) for x, y in zip(i, j)], color="accent", r=0.45)
         panel.curve([(0, 0), (SHOW, 0), (SHOW, SHOW), (0, SHOW), (0, 0)], color="ink", width=0.6)
         panel.caption = words
-    c.axes(0, N, -2.6, 2.6, xlabel="", ylabel="", xticks=[200, 400], yticks=[-2, -1, 1, 2], over=0.1)
+    c.axes(0, N, -2.6, 2.6, xlabel="", ylabel="", xticks=[100, 300, 400], yticks=[-2, -1, 1, 2], over=0.1)
     for y in (-1, 1):
         c.segment((0, y), (N, y), color="muted", width=0.7, dash="dashed")
     c.curve([(k + 0.5, float(u)) for k, u in enumerate(np.sort(w) * math.sqrt(N))], color="accent", width=1.2)

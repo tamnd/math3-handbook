@@ -33,8 +33,9 @@ ALT = ("A wave with two periods over the angle from 0 to 2 pi, between -1.2 and 
 
 @figure("p8-rmn-net-norm", size=(0.85 * FULL, 1.7), aspect="auto", alt=ALT)
 def net_norm(c):
-    c.axes(0, 2 * math.pi, -1.4, 2.4, xlabel=r"\varphi", ylabel="", xticks=[math.pi, 2 * math.pi],
+    c.axes(0, 2 * math.pi, -1.4, 2.4, xlabel="", ylabel="", xticks=[math.pi, 2 * math.pi],
            xticklabels=[r"\pi", r"2\pi"], yticks=[-1, 1, 2], over=0.15)
+    c.label((2 * math.pi + 0.15, 0), r"\varphi", pos="right")
     for y in (2.2, BEST):
         c.segment((0, y), (2 * math.pi, y), color="muted", width=0.7, dash="dashed")
     c.curve([(float(t), form(t)) for t in np.linspace(0, 2 * math.pi, 201)], color="accent")

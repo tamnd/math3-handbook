@@ -30,7 +30,7 @@ Write $y = \langle y, x \rangle x + h$ with $h$ orthogonal to $x$. Then $\lvert 
 The gap is necessary. For $\gamma = 0$ the eigenvector $x$ itself is not determined, and a small change of $S$ can turn it by any angle. @fig:rmn-angle has an example with $\gamma = 1$.
 
 ::: figure fig:rmn-angle {fig=p8-rmn-angle width=0.85 panels=2}
-(a) The unit eigenvectors $x$ of $S = \operatorname{diag}(2, 1)$ and $y$ of $T = S + E$ for the largest eigenvalue, where $E$ has zeros on the diagonal and $0.3$ beside it. The angle is $\alpha = 15.5$ degrees. (b) The solid line is $\sin \alpha$ if the entry of $E$ is $r$ in place of $0.3$, so that $\lVert E \rVert = r$. The dashed line is the bound $2r$.
+(a) The unit eigenvectors $x$ of $S = \operatorname{diag}(2, 1)$ and $y$ of $T = S + E$ for the largest eigenvalue, where $E$ has zeros on the diagonal and $0.3$ beside it. The angle is $\alpha = 15.5$ degrees, and the grey line is a part of the unit circle. (b) The solid line is $\sin \alpha$ if the entry of $E$ is $r$ in place of $0.3$, so that $\lVert E \rVert = r$. The dashed line is the bound $2r$.
 :::
 
 ::: theorem thm:rmn-communities (Finding two groups) {lean="none: rests on thm:rmn-upper"}

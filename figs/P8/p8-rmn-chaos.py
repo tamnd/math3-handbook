@@ -46,7 +46,8 @@ ALT = ("Three graphs over t from 0 to 200. The solid curve starts at -0.8, bends
 
 @figure("p8-rmn-chaos", size=(0.85 * FULL, 1.9), aspect="auto", alt=ALT)
 def chaos(c):
-    c.axes(0, 200, -13, 0, xlabel="t", ylabel="", xticks=[50, 100, 150, 200], yticks=[-5, -10], over=4)
+    c.axes(0, 200, -13, 0, xlabel="", ylabel="", xticks=[50, 100, 150, 200], yticks=[-5, -10], over=4)
+    c.label((204, 0), "t", pos="right")
     ts = np.linspace(0, 200, 101)
     c.curve([(float(t), log_tail(t)) for t in ts], color="accent", width=1.2)
     end = math.sqrt(13 * 4 * FROB2)
