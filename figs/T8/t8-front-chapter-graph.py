@@ -65,7 +65,7 @@ SEC_USES = {
 }
 # The sections that name another section only to compare with it, and those that take from it a statement that the
 # section states again. A reader needs only the statement, so a reading path need not hold the section that it names.
-NAMED = {(2, 6): [(2, 5)], (3, 1): [(2, 5)], (6, 8): [(10, 2)], (8, 1): [(7, 6)], (8, 8): [(2, 6)], (8, 9): [(2, 6)],
+NAMED = {(2, 6): [(2, 5)], (3, 1): [(2, 5)], (6, 8): [(10, 2)], (8, 1): [(7, 6)], (8, 3): [(7, 8)], (8, 8): [(2, 6)], (8, 9): [(2, 6)],
          (10, 6): [(6, 6)], (10, 7): [(9, 8)]}
 LINKS = {(1, 9), (2, 9), (11, 9)}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}

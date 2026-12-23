@@ -4657,24 +4657,26 @@ Words that need a choice:
 | Diophantine approximation; Diophantine equation; Diophantine | xấp xỉ Diophantus; phương trình Diophantus; Diophantus, always with this spelling and never Đi-ô-phăng |
 | approximation (the act; a fraction near α) | phép xấp xỉ or sự xấp xỉ; phân số xấp xỉ. Phân số hội tụ is the convergent of T1 and is not used for another fraction |
 | to approximate; approximable by fractions | xấp xỉ; xấp xỉ được bằng các phân số |
-| badly approximable (number, vector); very well approximable; well approximable | xấp xỉ kém, as in N16; xấp xỉ rất tốt; xấp xỉ tốt |
+| badly approximable (number, vector); very well approximable; well approximable | xấp xỉ kém, as in N16; xấp xỉ rất tốt; xấp xỉ tốt. As a noun: số xấp xỉ rất tốt |
 | best approximation; semiconvergent; partial quotient | xấp xỉ tốt nhất; phân số hội tụ trung gian; thương riêng |
 | bound; upper bound, lower bound; to bound | cận; cận trên, cận dưới; chặn. Bound is never giới hạn |
 | effective, ineffective (bound, constant, theorem) | hữu hiệu, không hữu hiệu, as in T3. Tính được stays for computability |
 | irrationality exponent; irrationality measure; transcendence measure | số mũ vô tỉ; độ đo tính vô tỉ; độ đo tính siêu việt. The last two are functions that bound from below, not measures of N6, and Chapter 3 says so once |
-| measure (Lebesgue); measure zero; almost every, almost no | độ đo (Lebesgue); độ đo không; hầu mọi, hầu như không có |
+| measure (Lebesgue); measure zero; almost every, almost no | độ đo (Lebesgue); độ đo không; hầu mọi, hầu như không có. Hầu mọi số stands before a noun, and the registry phrase hầu khắp nơi is for almost everywhere |
 | transcendental; transcendence; algebraic | siêu việt; tính siêu việt; đại số |
 | algebraically independent; linearly independent over $\mathbb{Q}$ | độc lập đại số; độc lập tuyến tính trên $\mathbb{Q}$ |
 | lattice; covolume; reduced basis; sublattice | dàn, as in T2; đối thể tích; cơ sở rút gọn; dàn con. Lưới is the plane lattice of G2 and is not used here |
 | convex body; symmetric convex body; Minkowski's convex body theorem | vật lồi; vật lồi đối xứng; định lý Minkowski về vật lồi, as in T2. P8 says vật thể lồi, and that word stays there |
 | successive minima; first minimum | các cực tiểu liên tiếp; cực tiểu thứ nhất |
 | polar body; dual lattice | vật đối cực; dàn đối ngẫu |
+| parametric body; compound body | vật lồi có tham số; vật lồi ghép |
 | linear form; system of linear forms; norm form | dạng tuyến tính; hệ dạng tuyến tính; dạng norm. Dạng chuẩn is the normal form of A2 and F4, so the norm form keeps the English word; the norm of a number stays chuẩn |
 | linear form in logarithms | dạng tuyến tính của các lôgarit |
-| height (of a number, of a polynomial, of a point); naive height; Weil height | độ cao; độ cao ngây thơ; độ cao Weil. Chiều cao is the length in a figure |
+| height (of a number, of a polynomial, of a point); naive height; Weil height | độ cao; độ cao ngây thơ; độ cao Weil. Chiều cao is the length in a figure. The height of a plane is độ cao của mặt phẳng |
 | house (of an algebraic number) | nhà, as in T2, always with the noun: nhà của số đại số α |
 | place; finite place; infinite place; local degree | chỗ; chỗ hữu hạn; chỗ vô hạn; bậc địa phương |
-| unit; S-unit; S-integer; unit equation | phần tử khả nghịch; phần tử S-khả nghịch; S-số nguyên; phương trình phần tử S-khả nghịch. Đơn vị is the unit of measure |
+| unit; S-unit; S-integer; unit equation | phần tử khả nghịch; phần tử S-khả nghịch; S-số nguyên; phương trình phần tử S-khả nghịch. Đơn vị is the unit of measure and is not used for a unit of a ring |
+| root of unity; reciprocal polynomial | căn của đơn vị, the only use of đơn vị here; đa thức thuận nghịch |
 | auxiliary function; auxiliary polynomial | hàm phụ trợ; đa thức phụ trợ |
 | exponential polynomial; exponential sum | đa thức mũ; tổng các hàm mũ, or tổng mũ for the sums of T3 and N10 |
 | index (of a polynomial at a point); index (of a sublattice) | chỉ số for both; the text always says chỉ số của $P$ tại điểm or chỉ số của dàn con |
@@ -4702,7 +4704,7 @@ Terms that the plan homes, by chapter:
 | Chapter | English | Vietnamese |
 |---|---|---|
 | 1 | successive minima; Minkowski's second theorem; polar body | các cực tiểu liên tiếp; định lý Minkowski thứ hai; vật đối cực |
-| 1 | Khinchin's transference principle; Kronecker's approximation theorem | nguyên lý chuyển Khinchin; định lý xấp xỉ Kronecker |
+| 1 | Khinchin's transference principle; Kronecker's approximation theorem | nguyên lý chuyển của Khinchin; định lý xấp xỉ Kronecker |
 | 1 | badly approximable vector; LLL-reduced basis | vectơ xấp xỉ kém; cơ sở rút gọn LLL |
 | 2 | Lagrange spectrum; Markov spectrum; Markov number; Markov's theorem on the spectrum | phổ Lagrange; phổ Markov; số Markov; định lý Markov về phổ |
 | 2 | continued fraction of $e$; Padé approximant; irrationality exponent | liên phân số của $e$; xấp xỉ Padé; số mũ vô tỉ |

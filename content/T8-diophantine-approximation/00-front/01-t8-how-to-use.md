@@ -100,7 +100,7 @@ There are two ways to measure an approximation, by $\left| \xi - \frac{p}{q} \ri
 
 The numbers $\alpha$, $\beta$ and $\gamma$ are algebraic, except in Chapters 1, 2 and 11, where they are real. A number $\xi$ or $\theta$ is real, with no other hypothesis. A lattice is $\Lambda$, and $\lambda_1 \le \cdots \le \lambda_n$ are its successive minima. In Chapter 6 the letter $\Lambda$ is a sum of logarithms.
 
-A number field is $K$, and its ring of integers is $\mathcal{O}_K$. A place of $K$ is $v$, with the absolute value $\lVert x \rVert_v$, always with its index. The set $S$ is a finite set of places that contains all infinite ones. In T2 the set $S$ has only the primes, and the group of the S-units is the same. The logarithmic height of an algebraic number is $h(\alpha)$, and $H(P)$ is the largest absolute value of a coefficient of a polynomial $P$. All logarithms are natural. The Lebesgue measure of a set $E$ of real numbers is $\operatorname{leb}(E)$. A reference such as "T2, Section 7.7" points to a section of T2.
+A number field is $K$, and its ring of integers is $\mathcal{O}_K$. A place of $K$ is $v$, with the absolute value $\lvert x \rvert_v$, always with its index. The set $S$ is a finite set of places that contains all infinite ones. In T2 the set $S$ has only the primes, and the group of the S-units is the same. The logarithmic height of an algebraic number is $h(\alpha)$, and $H(P)$ is the largest absolute value of a coefficient of a polynomial $P$. All logarithms are natural. The Lebesgue measure of a set $E$ of real numbers is $\operatorname{leb}(E)$. A reference such as "T2, Section 7.7" points to a section of T2.
 
 ## The four parts
 
