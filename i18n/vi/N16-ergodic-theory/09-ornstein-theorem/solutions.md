@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/09-ornstein-theorem/solutions.md
-source_hash: "1ff9109d"
+source_hash: "5976b631"
 translator: agent
 reviewed_by: ""
 ---
