@@ -77,12 +77,12 @@ def octagon(a, b):
     sides = [geodesic(corner(k), corner(k + 1)) for k in range(N)]
     m, c = middle(0), corner(1)
     half = geodesic(m, c)
-    a.region(xy([0j] + half), color="accent", edge=None)
+    a.region(xy([0j] + half), color="series1", edge=None)
     for s in sides:
         a.path(xy(s), color="ink", width=1.0)
-    a.path(xy([0j, m]), color="accent", width=1.1)
-    a.path(xy([0j, c]), color="accent", width=1.1)
-    a.path(xy(half), color="accent", width=1.4)
+    a.path(xy([0j, m]), color="series1", width=1.1)
+    a.path(xy([0j, c]), color="series1", width=1.1)
+    a.path(xy(half), color="series1", width=1.4)
     a.angle((0, 0), xy([m])[0], xy([c])[0], r=24)
     a.angle(xy([c])[0], (0, 0), xy([half[-3]])[0], r=20)
     a.right_angle(xy([m])[0], (0, 0), xy([half[1]])[0])
