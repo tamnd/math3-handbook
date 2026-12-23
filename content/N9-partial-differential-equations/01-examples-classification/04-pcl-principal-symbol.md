@@ -29,7 +29,7 @@ For $n = 2$ the product of the two eigenvalues is $\det M = ac - b^2$, so the de
 The heat equation $k \Delta u - u_t = 0$ has the eigenvalues $k, \dots, k, 0$. The equation $u_{xx} = 0$ in the variables $(x, t)$ also has the signs $(+, 0)$. To exclude it, many books ask in addition that the derivative of order $1$ in the direction of the zero eigenvalue occurs.
 :::
 
-::: proposition prop:pcl-sylvester (The numbers of signs, and normal forms)
+::: proposition prop:pcl-sylvester (The numbers of signs, and normal forms) {lean="none: Mathlib has no Sylvester law of inertia for real quadratic forms with the numbers of positive and negative eigenvalues"}
 1. A change of variables $y = y(x)$ of class $C^2$ with an invertible Jacobian matrix does not change $n_+$, $n_-$ and $n_0$ at a point.
 2. If the $a_{ij}$ are constant, there is an invertible linear change of variables that brings @eq:pcl-linear-n to the form
 $$ v_{y_1 y_1} + \dots + v_{y_p y_p} - v_{y_{p+1} y_{p+1}} - \dots - v_{y_{p+q} y_{p+q}} + \text{terms of order at most } 1 = f , $$
@@ -66,7 +66,7 @@ An elliptic operator has no characteristic surface, by definition. For the heat 
 
 The Cauchy data of $u$ on $S$ are $u$ and its normal derivative $\partial_\nu u = \nabla u \cdot \nu$ on $S$. Do they and the equation give the second derivatives of $u$ on $S$?
 
-::: proposition prop:pcl-cauchy-data (Cauchy data and second derivatives)
+::: proposition prop:pcl-cauchy-data (Cauchy data and second derivatives) {lean="none: Mathlib has no Cauchy data on a hypersurface and no computation of second derivatives from them"}
 Let the coefficients of @eq:pcl-linear-n and $f$ be continuous near a point $P$ of $S$.
 
 1. Let $S$ be not characteristic at $P$, and let $u$ and $w$ be solutions of class $C^2$ near $P$ with the same Cauchy data on $S$. Then all their second derivatives at $P$ are equal.

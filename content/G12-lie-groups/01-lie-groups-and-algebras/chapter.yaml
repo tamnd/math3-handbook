@@ -1,0 +1,5 @@
+title: Lie groups and their Lie algebras
+budget: 27
+concepts: [quaternionic-unitary-group, identity-component, semidirect-product-lie-group, heisenberg-lie-group, poincare-lie-group, adjoint-representation-of-group, complex-lie-group, real-form]
+figures: [g12-gliea-opening, g12-gliea-commutator, g12-gliea-classical, g12-gliea-components, g12-gliea-coset, g12-gliea-semidirect, g12-gliea-axb, g12-gliea-adjoint, g12-gliea-real-forms]
+sources: [lie1888, killing1888, bianchi1898, schur1905b, weyl1939, chevalley1946, broeckertomdieck1985, mirzakhani1998, hawkins2000, lee2013, hall2015, knapp2023, mathlib2026]

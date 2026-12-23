@@ -9042,4 +9042,284 @@
     vi: [các nhóm không có nhóm con nhỏ]
   home: G12/02-exponential-map/07-gexp-small
   prerequisites: [topological-group]
+- id: quaternionic-unitary-group
+  term:
+    en: compact symplectic group
+    vi: nhóm symplectic compact
+  forms:
+    en: [compact symplectic groups]
+    vi: [các nhóm symplectic compact]
+  home: G12/01-lie-groups-and-algebras/02-gliea-classical
+  prerequisites: [matrix-lie-group, unit-quaternion-group]
+  mathlib: none
+- id: identity-component
+  term:
+    en: identity component
+    vi: thành phần đơn vị
+  forms:
+    en: [identity components]
+    vi: [các thành phần đơn vị]
+  home: G12/01-lie-groups-and-algebras/03-gliea-components
+  prerequisites: [lie-group, connected-component, normal-subgroup]
+  mathlib: Subgroup.connectedComponentOfOne
+- id: semidirect-product-lie-group
+  term:
+    en: semidirect product of Lie groups
+    vi: tích nửa trực tiếp của các nhóm Lie
+  forms:
+    en: [semidirect products of Lie groups]
+    vi: [các tích nửa trực tiếp của các nhóm Lie]
+  home: G12/01-lie-groups-and-algebras/05-gliea-semidirect
+  prerequisites: [lie-group, semidirect-product]
+  mathlib: none
+- id: heisenberg-lie-group
+  term:
+    en: Heisenberg group
+    vi: nhóm Heisenberg
+  forms:
+    en: [Heisenberg groups]
+    vi: [các nhóm Heisenberg]
+  home: G12/01-lie-groups-and-algebras/05-gliea-semidirect
+  prerequisites: [semidirect-product-lie-group, heisenberg-lie-algebra]
+  mathlib: none
+- id: poincare-lie-group
+  term:
+    en: Poincaré group
+    vi: nhóm Poincaré
+  forms:
+    en: [Poincaré groups]
+    vi: [các nhóm Poincaré]
+  home: G12/01-lie-groups-and-algebras/05-gliea-semidirect
+  prerequisites: [semidirect-product-lie-group]
+  mathlib: none
+- id: adjoint-representation-of-group
+  term:
+    en: adjoint representation of a Lie group
+    vi: biểu diễn phụ hợp của nhóm Lie
+  forms:
+    en: [adjoint representations of Lie groups]
+    vi: [các biểu diễn phụ hợp của nhóm Lie]
+  home: G12/01-lie-groups-and-algebras/06-gliea-adjoint
+  prerequisites: [lie-algebra-of-group, lie-group-homomorphism]
+  mathlib: none
+- id: complex-lie-group
+  term:
+    en: complex Lie group
+    vi: nhóm Lie phức
+  forms:
+    en: [complex Lie groups]
+    vi: [các nhóm Lie phức]
+  home: G12/01-lie-groups-and-algebras/07-gliea-complex
+  prerequisites: [lie-group, lie-algebra-of-group]
+  mathlib: none
+- id: real-form
+  term:
+    en: real form
+    vi: dạng thực
+  forms:
+    en: [real forms]
+    vi: [các dạng thực]
+  home: G12/01-lie-groups-and-algebras/07-gliea-complex
+  prerequisites: [lie-algebra, complexification]
+- id: quasi-compact-morphism
+  term:
+    en: quasi-compact morphism
+    vi: cấu xạ tựa compact
+  forms:
+    en: [quasi-compact morphisms]
+    vi: [các cấu xạ tựa compact]
+  home: G13/05-properties-of-morphisms/02-mph-permanence
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.QuasiCompact
+- id: affine-morphism
+  term:
+    en: affine morphism
+    vi: cấu xạ afin
+  forms:
+    en: [affine morphisms]
+    vi: [các cấu xạ afin]
+  home: G13/05-properties-of-morphisms/02-mph-permanence
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsAffineHom
+- id: finite-type-morphism
+  term:
+    en: morphism of finite type
+    vi: cấu xạ kiểu hữu hạn
+  forms:
+    en: [morphisms of finite type]
+    vi: [các cấu xạ kiểu hữu hạn]
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [quasi-compact-morphism, affine-algebra]
+  mathlib: AlgebraicGeometry.LocallyOfFiniteType
+- id: finite-presentation-morphism
+  term:
+    en: morphism of finite presentation
+    vi: cấu xạ trình bày hữu hạn
+  forms:
+    en: [morphisms of finite presentation]
+    vi: [các cấu xạ trình bày hữu hạn]
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [finite-type-morphism, quasi-separated-scheme]
+  mathlib: AlgebraicGeometry.LocallyOfFinitePresentation
+- id: chevalley-theorem-images
+  term:
+    en: "Chevalley's theorem on images"
+    vi: định lý Chevalley về ảnh
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [finite-type-morphism, constructible-set, noetherian-induction]
+  mathlib: AlgebraicGeometry.Scheme.Hom.isConstructible_image
+- id: finite-morphism-schemes
+  term:
+    en: finite morphism of schemes
+    vi: cấu xạ hữu hạn các lược đồ
+  forms:
+    en: [finite morphisms of schemes]
+    vi: [các cấu xạ hữu hạn các lược đồ]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [affine-morphism, finite-algebra]
+  mathlib: AlgebraicGeometry.IsFinite
+- id: integral-morphism
+  term:
+    en: integral morphism
+    vi: cấu xạ nguyên
+  forms:
+    en: [integral morphisms]
+    vi: [các cấu xạ nguyên]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [affine-morphism, integral-extension]
+  mathlib: AlgebraicGeometry.IsIntegralHom
+- id: quasi-finite-morphism
+  term:
+    en: quasi-finite morphism
+    vi: cấu xạ tựa hữu hạn
+  forms:
+    en: [quasi-finite morphisms]
+    vi: [các cấu xạ tựa hữu hạn]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [finite-type-morphism, fibre-of-morphism]
+  mathlib: AlgebraicGeometry.LocallyQuasiFinite
+- id: dimension-of-scheme
+  term:
+    en: dimension of a scheme
+    vi: số chiều của một lược đồ
+  forms:
+    en: [dimensions of schemes]
+    vi: [các số chiều của lược đồ]
+  home: G13/05-properties-of-morphisms/06-mph-dimension
+  prerequisites: [scheme, krull-dimension]
+  mathlib: topologicalKrullDim
+- id: codimension-in-scheme
+  term:
+    en: codimension of a closed subset
+    vi: đối chiều của một tập con đóng
+  forms:
+    en: [codimensions of closed subsets]
+    vi: [các đối chiều của tập con đóng]
+  home: G13/05-properties-of-morphisms/06-mph-dimension
+  prerequisites: [dimension-of-scheme]
+  mathlib: none
+- id: spreading-out
+  term:
+    en: spreading out
+    vi: phép trải rộng
+  home: G13/05-properties-of-morphisms/07-mph-spreading
+  prerequisites: [finite-type-morphism, generic-point]
+  mathlib: none
+- id: normal-scheme
+  term:
+    en: normal scheme
+    vi: lược đồ chuẩn tắc
+  forms:
+    en: [normal schemes]
+    vi: [các lược đồ chuẩn tắc]
+  home: G13/05-properties-of-morphisms/08-mph-normal
+  prerequisites: [scheme, integrally-closed-domain]
+  mathlib: none
+- id: normalization-of-scheme
+  term:
+    en: normalization of an integral scheme
+    vi: phép chuẩn hóa của một lược đồ nguyên
+  forms:
+    en: [normalizations of integral schemes]
+    vi: [các phép chuẩn hóa của lược đồ nguyên]
+  home: G13/05-properties-of-morphisms/08-mph-normal
+  prerequisites: [normal-scheme, integral-closure, integral-morphism]
+  mathlib: AlgebraicGeometry.Scheme.Hom.normalization
+- id: zariski-main-theorem
+  term:
+    en: "Zariski's main theorem"
+    vi: định lý chính Zariski
+  home: G13/05-properties-of-morphisms/09-mph-computing
+  prerequisites: [quasi-finite-morphism, finite-morphism-schemes, open-immersion-schemes]
+  mathlib: AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization
+- id: diagonal-morphism
+  term:
+    en: diagonal morphism
+    vi: cấu xạ đường chéo
+  forms:
+    en: [diagonal morphisms]
+    vi: [các cấu xạ đường chéo]
+  home: G13/06-separated-and-proper/02-vlc-separated
+  prerequisites: [fibre-product-of-schemes, immersion-of-schemes]
+  mathlib: CategoryTheory.Limits.pullback.diagonal
+- id: separated-morphism
+  term:
+    en: separated morphism
+    vi: cấu xạ tách
+  forms:
+    en: [separated morphisms]
+    vi: [các cấu xạ tách]
+  home: G13/06-separated-and-proper/02-vlc-separated
+  prerequisites: [diagonal-morphism, closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsSeparated
+- id: specialization-of-points
+  term:
+    en: specialization of points
+    vi: phép đặc biệt hóa các điểm
+  forms:
+    en: [specialization, specializations]
+    vi: [phép đặc biệt hóa, điểm đặc biệt hóa]
+  home: G13/06-separated-and-proper/04-vlc-specialization
+  prerequisites: [generic-point, scheme]
+  mathlib: Specializes
+- id: valuative-criterion-separated
+  term:
+    en: valuative criterion of separatedness
+    vi: tiêu chuẩn định giá của tính tách
+  home: G13/06-separated-and-proper/05-vlc-valuative-separated
+  prerequisites: [separated-morphism, valuation-ring, quasi-separated-scheme]
+  mathlib: AlgebraicGeometry.IsSeparated.eq_valuativeCriterion
+- id: universally-closed-morphism
+  term:
+    en: universally closed morphism
+    vi: cấu xạ đóng phổ dụng
+  forms:
+    en: [universally closed morphisms, universally closed]
+    vi: [các cấu xạ đóng phổ dụng, đóng phổ dụng]
+  home: G13/06-separated-and-proper/06-vlc-proper
+  prerequisites: [base-change-of-scheme]
+  mathlib: AlgebraicGeometry.UniversallyClosed
+- id: proper-morphism
+  term:
+    en: proper morphism of schemes
+    vi: cấu xạ riêng các lược đồ
+  forms:
+    en: [proper morphism, proper morphisms]
+    vi: [cấu xạ riêng, các cấu xạ riêng]
+  home: G13/06-separated-and-proper/06-vlc-proper
+  prerequisites: [separated-morphism, finite-type-morphism, universally-closed-morphism]
+  mathlib: AlgebraicGeometry.IsProper
+- id: valuative-criterion-proper
+  term:
+    en: valuative criterion of properness
+    vi: tiêu chuẩn định giá của tính riêng
+  home: G13/06-separated-and-proper/07-vlc-valuative-proper
+  prerequisites: [proper-morphism, valuative-criterion-separated]
+  mathlib: AlgebraicGeometry.IsProper.eq_valuativeCriterion
+- id: nagata-compactification
+  term:
+    en: "Nagata's compactification theorem"
+    vi: định lý compact hóa Nagata
+  home: G13/06-separated-and-proper/08-vlc-curves
+  prerequisites: [proper-morphism, open-immersion-schemes]
   mathlib: none
