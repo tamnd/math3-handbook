@@ -19,7 +19,7 @@ Với một toán tử co $U$ của $H$ và $f \in H$ ta có $Uf = f$ khi và ch
 ::: proof
 Toán tử liên hợp có cùng chuẩn, nên nó là một toán tử co. Cho $Uf = f$. Khi đó
 $$ \lVert U^*f - f \rVert^2 = \lVert U^*f \rVert^2 - 2 \operatorname{Re} \langle f, U^*f \rangle + \lVert f \rVert^2 \le 2 \lVert f \rVert^2 - 2 \operatorname{Re} \langle Uf, f \rangle = 0 . $$
-Vì $U^{**} = U$, cùng lập luận ấy cho $U^*$ cho chiều ngược lại.
+Vì $U^{**} = U$, cùng lập luận ấy áp dụng cho $U^*$ cho ta chiều ngược lại.
 :::
 
 ::: theorem thm:bkh-von-neumann (Định lý ergodic trung bình)

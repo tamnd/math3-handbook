@@ -51,8 +51,8 @@ Hệ của @ex:bkh-two-parts. Trái: ánh xạ. Phải: các trung bình của $
 
 Chương 10 cho thấy rằng ví dụ này là điển hình. Mỗi hệ chuẩn được ghép từ các phần ergodic, và giới hạn của $A_N f$ tại $x$ là tích phân của $f$ trên phần chứa $x$.
 
-::: pitfall pit:bkh-null-set (Tập không phụ thuộc vào $f$)
-Định lý cho một tập không cho mỗi $f$, chứ không phải một tập không chung cho mọi $f$. Cho $x$ là một điểm của $[0, 1)$ và cho $f$ là hàm chỉ thị của quỹ đạo của nó dưới ánh xạ nhân đôi. Quỹ đạo là đếm được, nên $\int f \, dm = 0$. Nhưng $A_N f(x) = 1$ với mọi $N$. Vậy mỗi điểm là ngoại lệ với một $f$ nào đó. Với đếm được hàm thì một tập không là đủ, vì một hợp đếm được các tập không là một tập không.
+::: pitfall pit:bkh-null-set (Mỗi $f$ có tập không của riêng nó)
+Với mỗi $f$, định lý cho ta một tập không, chứ không nói rằng mọi $f$ có chung một tập không. Cho $x$ là một điểm của $[0, 1)$ và cho $f$ là hàm chỉ thị của quỹ đạo của nó dưới ánh xạ nhân đôi. Quỹ đạo là đếm được, nên $\int f \, dm = 0$. Nhưng $A_N f(x) = 1$ với mọi $N$. Vậy mỗi điểm là ngoại lệ với một $f$ nào đó. Với đếm được hàm, ta chỉ cần một tập không, vì một hợp đếm được các tập không là một tập không.
 :::
 
 ::: check chk:bkh-pointwise

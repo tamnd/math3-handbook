@@ -138,7 +138,7 @@ Bây giờ cho $R$ là tập các $n \ge 1$ có @eq:bkh-khinchin, và giả sử
 $$ S_N 1_A(x) \le 2 m_N + 1 . $$
 Theo @thm:bkh-birkhoff và tính ergodic $\frac{S_n f(x)}{n} \to 0$ với hầu mọi $x$. Với một $x$ như vậy ta cũng có $\frac{m_N}{N} \to 0$: cho trước $\varepsilon > 0$, ta có $\lvert S_n f(x) \rvert \le \varepsilon n$ với mọi $n \ge n_0$, nên $m_N \le \varepsilon N + m_{n_0}$. Do đó $A_N 1_A \to 0$ hầu khắp nơi. Giới hạn là $\mu(A)$, nên $\mu(A) = 0$.
 
-Khi đó $\bigcup_{k \ge 0} T^{-k}A$ là một tập không. Cho $x$ nằm ngoài tập này. Có một $n_1 \ge 1$ với $S_{n_1} f(x) = 0$. Vì $T^{n_1}x \notin A$, có một $m \ge 1$ với $S_m f(T^{n_1}x) = 0$, và $S_{n_1 + m} f(x) = S_{n_1} f(x) + S_m f(T^{n_1}x) = 0$. Theo cách này ta tìm được vô hạn số không. Tính ergodic chỉ được dùng cho $\frac{S_n f}{n} \to 0$.
+Khi đó $\bigcup_{k \ge 0} T^{-k}A$ là một tập không. Cho $x$ nằm ngoài tập này. Có một $n_1 \ge 1$ với $S_{n_1} f(x) = 0$. Vì $T^{n_1}x \notin A$, có một $m \ge 1$ với $S_m f(T^{n_1}x) = 0$, và $S_{n_1 + m} f(x) = S_{n_1} f(x) + S_m f(T^{n_1}x) = 0$. Theo cách này ta tìm được vô hạn thời điểm mà tổng bằng không. Tính ergodic chỉ được dùng cho $\frac{S_n f}{n} \to 0$.
 :::
 
 ::: solution exr:bkh-zero-exponent
@@ -166,7 +166,7 @@ Theo @thm:dirichlet-approximation có một $k_j \ge 1$ mà khoảng cách $\del
 
 Các số hạng về sau nhỏ: $\sum_{i > j} c_i = \frac{c_j}{19}$. Gộp lại, với mỗi $x$ và mỗi $j$,
 $$ \lvert A_{N_j} f(x) \rvert \ge \Big( \frac{9}{10} - \frac{1}{10} - \frac{1}{19} \Big) c_j \ge \frac{c_j}{2} \ge \frac j2 \, a_{N_j} . $$
-Vậy giới hạn trên là $\infty$ tại mỗi $x$. Với mỗi $x$, điều này cũng đúng cho phần thực hoặc cho phần ảo của $f$. @thm:bkh-krengel cho một hàm thực dùng được với hầu mọi $x$, và nó đúng cho mỗi ánh xạ khả nghịch và ergodic của khoảng mà bảo toàn $m$.
+Vậy giới hạn trên là $\infty$ tại mỗi $x$. Với mỗi $x$, điều này cũng đúng cho phần thực hoặc cho phần ảo của $f$. @thm:bkh-krengel cho một hàm thực dùng được với hầu mọi $x$, và nó đúng cho mỗi ánh xạ ergodic khả nghịch của khoảng, miễn là ánh xạ ấy bảo toàn $m$.
 :::
 
 ::: solution exr:bkh-wiener-wintner
@@ -186,7 +186,7 @@ Theo @prop:mct-borel-cantelli hầu mọi $x$ chỉ thuộc hữu hạn tập tr
 ::: solution exr:bkh-fibonacci-run
 Gọi `TopExponent` của gói `averages` cho $100$ khối gồm $10^5$ bước với một bộ sinh ngẫu nhiên (PCG với hạt giống $(4, 16)$). Cho $l_1, \dots, l_{100}$ là các kết quả. Trung bình của chúng là $0.12395$. Độ lệch chuẩn của các $l_i$ chia cho $\sqrt{100}$ là sai số chuẩn, $0.000116$. Vậy có lẽ $\lambda$ nằm giữa $0.12372$ và $0.12418$, tức là trong phạm vi hai sai số chuẩn.
 
-Giá trị đã biết $0.12398$ nằm trong phạm vi này, cao hơn trung bình $0.2$ sai số chuẩn. Ta không thể trông chờ điều này. Một phạm vi hai sai số chuẩn sai trong khoảng một trên hai mươi lần chạy. Nó sai với hạt giống $1$ của @sec:bkh-computing. Còn một sai số nữa, vì mỗi khối bắt đầu với ma trận đơn vị. Theo @eq:bkh-exponent-inf giá trị kỳ vọng của một khối ít nhất là $\lambda$, với chuẩn toán tử. Với $n$ bước, các cận của @ex:bkh-fibonacci cao hơn $\lambda$ khoảng $\frac{0.7}{n}$. Vậy độ chệch này khoảng $10^{-5}$. Chương trình lấy phần tử lớn nhất thay cho chuẩn toán tử. Điều này làm giảm một khối nhiều nhất $\frac{\log 2}{10^5} < 10^{-5}$. Cả hai sai số đều nhỏ so với sai số chuẩn.
+Giá trị đã biết $0.12398$ nằm trong phạm vi này, cao hơn $0.2$ sai số chuẩn so với trung bình. Ta không thể trông chờ điều này. Một phạm vi hai sai số chuẩn sai trong khoảng một trên hai mươi lần chạy. Nó sai với hạt giống $1$ của @sec:bkh-computing. Còn một sai số nữa, vì mỗi khối bắt đầu với ma trận đơn vị. Theo @eq:bkh-exponent-inf giá trị kỳ vọng của một khối ít nhất là $\lambda$, với chuẩn toán tử. Với $n$ bước, các cận của @ex:bkh-fibonacci cao hơn $\lambda$ khoảng $\frac{0.7}{n}$. Vậy độ chệch này khoảng $10^{-5}$. Chương trình lấy phần tử lớn nhất thay cho chuẩn toán tử. Điều này làm giảm một khối nhiều nhất $\frac{\log 2}{10^5} < 10^{-5}$. Cả hai sai số đều nhỏ so với sai số chuẩn.
 :::
 
 ::: solution exr:bkh-lean

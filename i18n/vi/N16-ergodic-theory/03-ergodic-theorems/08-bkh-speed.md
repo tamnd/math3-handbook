@@ -48,9 +48,9 @@ Nguồn là [@krengel1978]. Với một phép quay vô tỉ, có một cách d�
 
 Vậy một mệnh đề về tốc độ cần có giả thiết về $f$ và về hệ.
 
-## Một tập không cho mọi tần số
+## Mọi tần số có chung một tập không
 
-Lấy $\theta \in \mathbb{R}$ và xét các trung bình với một thừa số quay, $\frac1N \sum_{n<N} e^{2 \pi i n \theta} f(T^n x)$. Chúng đo xem các giá trị dọc theo quỹ đạo có chứa tần số $\theta$ hay không. Với một $\theta$ cố định chúng hội tụ hầu khắp nơi. Muốn thấy điều này, hãy áp dụng @thm:bkh-birkhoff cho $F(x, y) = f(x) \, e^{2 \pi i y}$ trên $X \times \mathbb{T}$ với ánh xạ $(x, y) \mapsto (Tx, y + \theta)$, vốn bảo toàn $\mu \times m$. Thừa số $e^{2 \pi i y}$ đưa được ra ngoài các tổng, và giới hạn tồn tại với hầu mọi $x$. Nhưng tập không phụ thuộc vào $\theta$, và các $\theta$ nhiều không đếm được. Định lý sau loại bỏ trở ngại này. Ta phát biểu nó mà không chứng minh.
+Lấy $\theta \in \mathbb{R}$ và xét các trung bình với một thừa số quay, $\frac1N \sum_{n<N} e^{2 \pi i n \theta} f(T^n x)$. Chúng đo xem các giá trị dọc theo quỹ đạo có chứa tần số $\theta$ hay không. Với một $\theta$ cố định chúng hội tụ hầu khắp nơi. Muốn thấy điều này, hãy áp dụng @thm:bkh-birkhoff cho $F(x, y) = f(x) \, e^{2 \pi i y}$ trên $X \times \mathbb{T}$ với ánh xạ $(x, y) \mapsto (Tx, y + \theta)$, vốn bảo toàn $\mu \times m$. Thừa số $e^{2 \pi i y}$ đưa được ra ngoài các tổng, và giới hạn tồn tại với hầu mọi $x$. Nhưng mỗi $\theta$ có tập không của riêng nó, và các $\theta$ nhiều không đếm được. Định lý sau loại bỏ trở ngại này. Ta phát biểu nó mà không chứng minh.
 
 ::: theorem thm:bkh-wiener-wintner (Định lý Wiener-Wintner, phát biểu không chứng minh)
 Cho $f \in L^1(\mu)$. Có một tập $X' \in \mathcal{B}$ với $\mu(X') = 1$ sao cho với mỗi $x \in X'$ và mỗi $\theta \in \mathbb{R}$, các trung bình $\frac1N \sum_{n=0}^{N-1} e^{2 \pi i n \theta} f(T^n x)$ hội tụ.
