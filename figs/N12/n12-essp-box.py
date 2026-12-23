@@ -107,7 +107,7 @@ def clipped(xs, ys, top):
 
 @figure("n12-essp-box", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def box(a, b):
-    a.axes(0, 12, -4.6, TOPA, xlabel="L", ylabel="E", xticks=[4, 8, 12], yticks=[-4, -1, 1, 2],
+    a.axes(0, 12.8, -4.6, TOPA, xlabel="L", ylabel="E", xticks=[4, 8, 12], yticks=[-4, -1, 1, 2],
            halo=("y-4", "y-1"))
     for e in (-4, -1):
         a.segment((0, e), (12, e), color="muted", width=0.5, dash="dashed")

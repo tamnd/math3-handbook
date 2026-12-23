@@ -53,7 +53,7 @@ ALT = ("Two panels. Left: against theta from 0 to 2 pi, an upper curve from sqrt
 def bands(a, b):
     tp = 2 * math.pi
     s5 = math.sqrt(5)
-    a.axes(0, tp, -2.6, 2.6, xlabel="\\theta", ylabel="E", xticks=[math.pi, tp], xticklabels=["\\pi", "2\\pi"],
+    a.axes(0, tp + 0.5, -2.6, 2.6, xlabel="\\theta", ylabel="E", xticks=[math.pi, tp], xticklabels=["\\pi", "2\\pi"],
            yticks=[-2, -1, 1, 2], halo=("y-1", "y1"))
     for lo, hi in ((1, s5), (-s5, -1)):
         a.region([(0, lo), (tp, lo), (tp, hi), (0, hi)], color="series1", k=0.9)
@@ -69,6 +69,6 @@ def bands(a, b):
     b.function(lambda x: -math.sqrt(x * x + 4), 0, 3, n=100, color="series1", width=0.6)
     b.segment((0, 0), (3, 3), color="series1", width=0.6)
     b.segment((0, 0), (3, -3), color="series1", width=0.6)
-    b.label((2.4, 0), "\\text{gap}", pos="center", size="scriptsize", halo=True)
+    b.label((2.4, 1.2), "\\text{gap}", pos="center", size="scriptsize", halo=True)
     a.caption = r"$\sigma(H(\theta))$ for $a = 1$"
     b.caption = r"$\sigma(H)$ against $a$"

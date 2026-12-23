@@ -36,12 +36,14 @@ ALT = ("Two panels. Left: the curve -1/r rising towards 0 for r from 3 to 40, an
 
 @figure("n12-essp-coulomb", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def coulomb(a, b):
-    a.axes(0, RMAX, -0.3, 0.05, xlabel="r", ylabel="", xticks=[4, 16, 36], yticks=[-0.25, -0.0625],
-           yticklabels=["-\\tfrac14", "-\\tfrac1{16}"], halo=("x4", "x16", "x36"))
-    a.function(lambda r: -1 / r, 1 / 0.3, RMAX, n=300, color="ink")
+    # panel (a) is drawn in the units 0.01 of energy, so that both axes have spans of about 35
+    a.axes(0, RMAX, -30, 2, xlabel="r", ylabel="", xticks=[4, 16, 36], yticks=[-25, -6.25, 0],
+           yticklabels=["-\\tfrac14", "-\\tfrac1{16}", "0"], origin=(0, -30))
+    a.segment((0, 0), (RMAX, 0), color="muted", width=0.5, dash="dashed")
+    a.function(lambda r: -100 / r, 1 / 0.3, RMAX, n=300, color="ink")
     for k, e in zip(KS, LEV):
-        a.segment((0, e), (min(4 * k * k, RMAX), e), color="series2", width=0.6)
-    a.label((12, -1 / 12), "-1/r", pos="below right", size="scriptsize")
+        a.segment((0, 100 * e), (min(4 * k * k, RMAX), 100 * e), color="series2", width=0.6)
+    a.label((12, -100 / 12), "-1/r", pos="below right", size="scriptsize")
     b.path([(-0.29, -0.06), (0.14, 0.08)], color=None)
     b.path([(-0.29, 0), (0.14, 0)], color="ink", width=0.5, arrow="->")
     b.label((0.14, 0), "E", pos="below left", gap=2)

@@ -65,7 +65,7 @@ def branch(c, q):
 
 @figure("n12-essp-confining", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def confining(a, b):
-    a.axes(-5, 5, -5, 5, xlabel="x", ylabel="y", xticks=[-4, 4], yticks=[-4, 4], over=0.5)
+    a.axes(-5, 5, -5, 5, xlabel="x", ylabel="y", xticks=[-4, 4], yticks=[-4, 4], over=0.5, halo=True)
     quads = [(1, 1), (-1, 1), (-1, -1), (1, -1)]
     pts = []
     for q in quads:
