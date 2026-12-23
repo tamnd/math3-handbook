@@ -272,6 +272,8 @@ symbols:
         meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
       - scope: A10/03-resolutions
         meaning: 'the term of degree -n of a projective resolution, as P_n'
+      - scope: G13/11-flat-morphisms
+        meaning: 'the Hilbert polynomial of a closed subscheme Z of a projective space, as P_Z'
       - scope: N16/04-mixing
         meaning: 'the part of a stochastic matrix P with the rows and columns in a set S of states, as P_S'
   - latex: 'D_{.}(.)'
@@ -1208,6 +1210,8 @@ symbols:
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
         meaning: the i-th unit vector of the lattice
+      - scope: G13/11-flat-morphisms
+        meaning: the map that inserts a 1 after i factors of B, in the Amitsur complex
       - scope: D5/09-reed-muller
         meaning: the point of F_2^m with a single 1 in place i
 
@@ -3306,6 +3310,8 @@ symbols:
         meaning: the map of a curve to a projective space given by a basis of L(D), as \varphi_D
       - scope: N11/08-eigenvalue-problems
         meaning: an eigenfunction for the eigenvalue number k, as \varphi_k
+      - scope: G13/11-flat-morphisms
+        meaning: 'the pullbacks of a descent datum \varphi to the triple tensor product, as \varphi_{12}, \varphi_{23} and \varphi_{13}'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4182,6 +4188,8 @@ symbols:
         meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
       - scope: N11/08-eigenvalue-problems
         meaning: the energy whose critical points are the solutions of the equation with the power p - 1, as J(w)
+      - scope: T5/03-hensels-lemma
+        meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6444,6 +6452,9 @@ symbols:
     meaning: Spearman's rank correlation, the correlation of the ranks of the two coordinates
     concept: spearman-rank-correlation
     volume: P2
+    local:
+      - scope: G13/11-flat-morphisms
+        meaning: the action of s in the Galois group G on Y_L
   - latex: 'D_{m,n}'
     meaning: the two-sample Kolmogorov-Smirnov statistic, the largest distance between two empirical distribution functions
     concept: kolmogorov-smirnov-test
@@ -6532,6 +6543,8 @@ symbols:
         meaning: the integral closure of Z in a quadratic field Q(sqrt d)
       - scope: G6/08-algebraic-curves
         meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
+      - scope: T5/03-hensels-lemma
+        meaning: the valuation ring of K, short for O_K
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -7199,6 +7212,8 @@ symbols:
         meaning: 'the ideal quotient (I : x), the a with ax in I'
       - scope: G13/07-proj
         meaning: 'the ideal of the F with x_i^N F in I for some N, as (I : x_i^\infty)'
+      - scope: G13/11-flat-morphisms
+        meaning: 'the ideal of the F with \pi^N F in I for some N, as (I : \pi^\infty)'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -7869,6 +7884,8 @@ symbols:
         meaning: 'the time-dependent vector field of the Moser argument, as Z_t'
       - scope: P4/09-gaussian-processes
         meaning: the k-th coefficient of the Karhunen-Loève expansion
+      - scope: G13/11-flat-morphisms
+        meaning: 'the fibre of a flat family Z over a point, and over the special point o the flat limit, as Z_o'
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -9997,6 +10014,9 @@ symbols:
     meaning: the invariant vectors of a representation V of G
     concept: invariant-vectors
     volume: A8
+    local:
+      - scope: G13/11-flat-morphisms
+        meaning: the vectors fixed by G, for a semilinear action of a Galois group
   # C5 Data Analysis, Chapter 2
   - latex: 'w_i'
     meaning: the weight min(1, c/|r_i|) of observation i in a step of iteratively reweighted least squares
@@ -11553,6 +11573,9 @@ symbols:
   - latex: '\bar f'
     meaning: the mean of a function over the time
     volume: C8
+    local:
+      - scope: T5/03-hensels-lemma
+        meaning: the reduction of a polynomial f over a valuation ring modulo the maximal ideal
   - latex: '\bar g'
     meaning: the mean of a function over the torus
     volume: C8
@@ -13423,6 +13446,10 @@ symbols:
   - latex: 'U_K^{(n)}'
     meaning: the group of the units of the ring of integers that are 1 modulo the n-th power of a uniformizer
     volume: T5
+  # G13 Schemes, Chapter 11
+  - latex: 'Z^\ast'
+    meaning: the part of a family over C \setminus \{o\}, for a point o of a curve C
+    volume: G13
   # N16 Ergodic Theory, Chapter 3
   - latex: 'A_N f'
     meaning: 'the average of f over the first N points of the orbit of a point'

@@ -2544,6 +2544,34 @@
     vi: [công thức đối xứng của Selberg]
   home: T3/03-prime-number-theorem/07-anpt-selberg
   prerequisites: [von-mangoldt-function, chebyshev-function, partial-summation]
+- id: hensel-factorization
+  term:
+    en: Hensel's lemma for factorizations
+    vi: bổ đề Hensel cho phân tích nhân tử
+  forms:
+    en: [factorization form of Hensel's lemma]
+    vi: [dạng phân tích nhân tử của bổ đề Hensel]
+  home: T5/03-hensels-lemma/02-lhen-factorization
+  prerequisites: [valuation-ring, hensel-lemma-p-adic, resultant]
+- id: primitive-zero
+  term:
+    en: primitive zero of a form
+    vi: nghiệm nguyên thủy của một dạng
+  forms:
+    en: [primitive zeros of a form, primitive zero, primitive zeros]
+    vi: [nghiệm nguyên thủy]
+  home: T5/03-hensels-lemma/06-lhen-congruences
+  prerequisites: [valuation-ring, multivariate-polynomial-ring]
+- id: henselian-ring
+  term:
+    en: henselian ring
+    vi: vành Hensel
+  forms:
+    en: [henselian rings, henselian local ring, henselian]
+    vi: [các vành Hensel]
+  home: T5/03-hensels-lemma/07-lhen-henselian
+  prerequisites: [local-ring, hensel-factorization]
+  mathlib: HenselianLocalRing
 # T3 Analytic Number Theory, Chapter 4
 - id: principal-character
   term:

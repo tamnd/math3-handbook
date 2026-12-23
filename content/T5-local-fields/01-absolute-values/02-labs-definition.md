@@ -48,7 +48,7 @@ For a number field these are the [[place-of-number-field|places of a number fiel
 A place is a way to say what "near" means. By @prop:padl-equivalent two nontrivial absolute values belong to the same place exactly when the same sequences converge to $0$. Then they also have the same open sets, because an open ball for one is an open ball for the other with another radius.
 
 ::: pitfall pit:labs-powers (Which powers are allowed)
-If $\lvert x \rvert$ is an absolute value, then $\lvert x \rvert^s$ is one for $0 < s \leq 1$. For $s > 1$ this is guaranteed only in the nonarchimedean case. So the class of a nonarchimedean place contains all powers. The class of an archimedean place has a largest exponent. For $\mathbb{Q}$ it is the usual absolute value itself.
+If $\lvert x \rvert$ is an absolute value, then $\lvert x \rvert^s$ is one for $0 < s \leq 1$. For $s > 1$ this is guaranteed only in the nonarchimedean case. So the class of a nonarchimedean place contains all powers. In the class of an archimedean place the exponents have a largest value. For $\mathbb{Q}$ this largest exponent belongs to the usual absolute value.
 :::
 
 How many places can a field have? A finite field has none, and neither has an algebraic extension of it. The field $\mathbb{Q}$ has countably many. For $\mathbb{Q}(t)$ there are uncountably many. Two different transcendental real numbers $a$ and $b$ give inequivalent absolute values $\lvert f(a) \rvert_\infty$ and $\lvert f(b) \rvert_\infty$. Suppose that the first is the $s$-th power of the second. The constant $f = 2$ shows $s = 1$, and then $\lvert a - q \rvert_\infty = \lvert b - q \rvert_\infty$ for all $q \in \mathbb{Q}$. For $q$ near $a$ this is impossible.
