@@ -12,7 +12,7 @@ Which weights certify that $T(x)$ is large? We need a bound for the sum of their
 All points $x_1, \ldots, x_N \in [0, 1]^2$, with $N \ge 1$, have a tour in which the sum of the squares of the steps is at most $4$.
 :::
 
-Cut the square by a diagonal into two right triangles. In each of them one can go from one end of the hypotenuse to the other through all the points in it, such that the sum of the squares is at most the square of the hypotenuse. @exr:tcd-squares has the steps. The constant $4$ is the best possible: two opposite corners of the square have the only tour with two steps $\sqrt2$.
+Cut the square by a diagonal into two right triangles. In each of them there is a path from one end of the hypotenuse to the other through all the points $x_i$ in it. We can choose it such that the sum of the squares of its steps is at most the square of the hypotenuse. @exr:tcd-squares has the steps. The constant $4$ is the best possible: two opposite corners of the square have the only tour with two steps $\sqrt2$.
 
 ::: theorem thm:tcd-tour (The length of the shortest tour) {lean="none: rests on thm:tcd-weights"}
 Let $X_1, \ldots, X_N$ be independent random points of $[0, 1]^2$, with any laws, and let $M$ be a median of $T(X)$. Then for each $t \ge 0$

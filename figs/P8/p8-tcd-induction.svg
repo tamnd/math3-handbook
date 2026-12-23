@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.4pt" height="140.62pt" viewBox="0 0 269.4 140.62">
 <!-- figure p8-tcd-induction from figs/P8/p8-tcd-induction.py, function induction; fig:tcd-induction -->
-<metadata id="m3-figure">{"name": "p8-tcd-induction", "source": "figs/P8/p8-tcd-induction.py", "function": "induction", "labels": ["fig:tcd-induction"], "sha256": "ba1de3c43bbb5b74f29bef13dd063dc971220f21a014e4f0172f38502ba0e3e3", "alt": "A bent shaded region A in a rectangle with the horizontal axis S' and the vertical axis for the last coordinate. A point (x, omega) is on the left of A. A horizontal arrow at the height omega goes from it to a thick segment, the section of A. A second arrow goes down to the right to the leftmost point of A. On the horizontal axis a thick segment marks the projection B, which is longer than the section. Two dashed lines join its ends to A."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-induction", "source": "figs/P8/p8-tcd-induction.py", "function": "induction", "labels": ["fig:tcd-induction"], "sha256": "3a1d4cb10eac098931300769e9c698277f5aa66bdc189044962860c6aa76bb9b", "alt": "A bent shaded region A in a rectangle with the horizontal axis S' and the vertical axis for the last coordinate. A thin horizontal line marks the height omega. The point (x, omega) on it is on the left of A. An arrow on this line goes from the point to a thick segment, the section of A. A second arrow goes down to the right to the leftmost point of A. On the horizontal axis a thick segment marks the projection B, which is longer than the section. Two dashed lines join its ends to A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

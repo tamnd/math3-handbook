@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="104.43pt" viewBox="0 0 378.71 104.43">
 <!-- figure p8-tcd-norms from figs/P8/p8-tcd-norms.py, function norm_panels; fig:tcd-norms -->
-<metadata id="m3-figure">{"name": "p8-tcd-norms", "source": "figs/P8/p8-tcd-norms.py", "function": "norm_panels", "labels": ["fig:tcd-norms"], "sha256": "0892b1e4fa4c1614737d48489b72359a43284cc79c3087c1f3a96c3d763350ce", "alt": "Four histograms of operator norms, for n = 25, 50, 100 and 200. Each is a narrow bell of about the same width, with nearly all values within 1 of the median. The medians 9.19, 13.43, 19.39 and 27.79 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-norms", "source": "figs/P8/p8-tcd-norms.py", "function": "norm_panels", "labels": ["fig:tcd-norms"], "sha256": "b4dd26e6a7c69932e2d4face89985b24de9c1ad0451866ba641e7219f33bb971", "alt": "Four histograms of operator norms, for n = 25, 50, 100 and 200. Each is a narrow bell of about the same width, with all values within 2 of the median. The medians 9.19, 13.43, 19.39 and 27.79 are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
