@@ -57,7 +57,7 @@ The bounds hold because $\sum_i \lVert P_{\mathcal U} e_i \rVert^2 = \operatorna
 
 The next theorem is the form given by Recht of the result of Candès and Recht. We state it without proof. In it $M$ has the compact SVD $U \Sigma V^{\mathsf T}$, and $\lVert A \rVert_\infty$ is the largest $|A_{ij}|$.
 
-::: theorem thm:mcp-recovery (Exact recovery)
+::: theorem thm:mcp-recovery (Exact recovery) {lean="none: the proof uses the noncommutative Bernstein inequality and the golfing scheme, and Mathlib has no concentration inequalities for random matrices"}
 Let $M \in \mathbb{R}^{n_1 \times n_2}$ have rank $r$, with $n_1 \le n_2$. Suppose that its column space and its row space have coherence at most $\mu_0$, and that $\lVert U V^{\mathsf T} \rVert_\infty \le \mu_1 \sqrt{r / (n_1 n_2)}$. Let $\Omega$ hold $m$ positions chosen uniformly at random. If, for some $\beta > 1$,
 $$ m \ge 32 \max(\mu_1^2, \mu_0) \, r (n_1 + n_2) \, \beta \log^2 (2 n_2) , $$
 then $M$ is the unique solution of @eq:mcp-nuclear-min with probability at least $1 - 6 \log(n_2) (n_1 + n_2)^{2 - 2\beta} - n_2^{2 - 2\sqrt\beta}$ [@recht2011].

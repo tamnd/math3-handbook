@@ -13,7 +13,7 @@ Let the steps $X_k$ be independent and uniform on $[-\sqrt{3}, \sqrt{3}]$, with 
 | $100$ | $0.60623$ | $0.13425$ | $0.00109$ |
 | limit | $0.60653$ | $0.13534$ | |
 
-The limit row is $e^{-1/2}$ and $e^{-2}$, the values of the standard normal characteristic function. The gap falls like $1/n$: times $n$, it is $0.110$ for $n = 20$ and $0.109$ for $n = 100$. The reason is in the Taylor series of $\varphi$. This law is symmetric with $\mathbb{E} X^4 = 9/5$, so $\varphi(s) = 1 - s^2/2 + 3s^4/40 + O(s^6)$ and $\log \varphi(s) = -s^2/2 - s^4/20 + O(s^6)$. Then $n \log \varphi(t/\sqrt{n}) = -t^2/2 - t^4/(20n) + O(1/n^2)$, and the gap is close to $e^{-t^2/2} t^4 / (20n)$. This is largest at $t = 2$, where it is $16 e^{-2} / (20n) = 0.108/n$.
+The limit row is $e^{-1/2}$ and $e^{-2}$, the values of the standard normal characteristic function. The gap falls like $1/n$: times $n$, it is $0.110$ for $n = 20$ and $0.109$ for $n = 100$. The reason is in the Taylor series of $\varphi$. This law is symmetric with $\mathbb{E} X^4 = 9/5$, so $\varphi(s) = 1 - s^2/2 + 3s^4/40 + O(s^6)$ and $\log \varphi(s) = -s^2/2 - s^4/20 + O(s^6)$. Then $n \log \varphi(t/\sqrt{n}) = -t^2/2 - t^4/(20n) + O(1/n^2)$, and the gap is close to $e^{-t^2/2} t^4 / (20n)$. This is largest at $t = 2$, where it is $16 e^{-2} / (20n) = 0.108/n$. @fig:chf-clt draws the functions $\varphi(t/\sqrt{n})^n$ for four values of $n$, with their limit.
 
 ::: figure fig:chf-clt {fig=p3-chf-clt width=0.8}
 The characteristic functions $\varphi(t/\sqrt{n})^n$ of the standardized sums of $n$ uniform steps, for $n = 1$, $2$, $5$ and $20$, against the standard normal characteristic function $e^{-t^2/2}$ (dashed). Already for $n = 5$ the curves are close.

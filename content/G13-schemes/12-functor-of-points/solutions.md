@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:fop-yoneda
 1. Such a rule is a natural map from the functor of $\mathbb{A}^1$ to itself. So it is given by a polynomial $f \in \mathbb{Z}[t]$, and it sends $a$ to $f(a)$. Examples are $a \mapsto a^2$ and $a \mapsto 3a^5 - 1$. The rule that sends $0$ to $0$ and all other elements to $1$ is not compatible with $\mathbb{Z} \to \mathbb{Z}/2$, because $2$ goes to $0$.
 2. These are the pairs that are not $0$ modulo $2$ and not $0$ modulo $3$. So there are $3 \cdot 8 = 24$.
-3. The equation $ab = 0$ holds modulo $6$ if it holds modulo $2$ and modulo $3$. There are $3 \cdot 5 = 15$ solutions. The two axes contain $11$ pairs. The other four solutions are $(2, 3)$, $(4, 3)$, $(3, 2)$ and $(3, 4)$.
+3. The equation $ab = 0$ holds modulo $6$ exactly when it holds modulo $2$ and modulo $3$. There are $3 \cdot 5 = 15$ solutions. The two axes contain $11$ pairs. The other four solutions are $(2, 3)$, $(4, 3)$, $(3, 2)$ and $(3, 4)$.
 4. We use it where the morphisms on the affine open subsets of $X$ are glued to one morphism $X \to Y$.
 :::
 

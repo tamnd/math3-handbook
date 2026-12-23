@@ -12,6 +12,8 @@ Let $\mu_n = \delta_n$, the point mass at $n$. Its distribution function $F_n$ i
 Let $\mu_n$ be the normal law $N(0, n)$, with $F_n(x) = \Phi(x / \sqrt{n})$. For each fixed $x$, $F_n(x) \to \Phi(0) = \frac12$. At $x = 1$ and $n = 100$ the value is already $\Phi(0.1) = 0.5398$. Half of the mass moves to $+\infty$ and half to $-\infty$.
 :::
 
+@fig:wconv-escape draws the distribution functions of both sequences.
+
 ::: figure fig:wconv-escape {fig=p3-wconv-escape width=1.0 panels=2}
 (a) The distribution functions of $\delta_n$ for $n = 1$, $2$ and $4$: steps that move to the right, with the limit $0$ at each $x$. (b) The distribution functions of $N(0, n)$ for $n = 1$, $10$ and $100$: they flatten toward the line at the height $\frac12$ (dashed).
 :::
@@ -53,6 +55,8 @@ The choice of $n_k$ in Step 1 is the diagonal argument. It is the same argument 
 ::: example ex:wconv-helly-sine (Centres that wander)
 Let $\mu_n = N(m_n, 1)$ with $m_n = 2 \sin n$. The centres $m_n$ fill the interval $[-2, 2]$ densely, so $F_n(x) = \Phi(x - m_n)$ has no limit. The figure program picks $n_1 = 1$ and then each next $n$ whose distance $2 - m_n$ to $2$ is less than half the distance for the one before. It finds $n_k = 1, 8, 33, 366, 15609$ for the first five, with $m_8 = 1.97872$ and $m_{33} = 1.99982$. Along the full such subsequence, $F_{n_k}(x) \to \Phi(x - 2)$ at each $x$. Here the limit is a distribution function, since the centres stay bounded.
 :::
+
+@fig:wconv-helly draws the first ten distribution functions of the sequence, and a subsequence that converges.
 
 ::: figure fig:wconv-helly {fig=p3-wconv-helly width=1.0 panels=2}
 (a) The distribution functions of $N(2 \sin n, 1)$ for $n = 1, \ldots, 10$: the sequence has no limit. (b) A subsequence whose centres tend to $2$, with the limit $\Phi(x - 2)$ (dashed).

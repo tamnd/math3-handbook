@@ -1,7 +1,7 @@
 ---
 title: Định lý ánh xạ liên tục
 source: content/P3-probability-theory/05-weak-convergence/03-wconv-mapping.md
-source_hash: "5369a5eb"
+source_hash: "0a4cbe97"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,8 @@ Cho $X_n$ là số đếm nhị thức chuẩn hóa với $p = 0.3$, và $Z$ là
 
 Số $3.8415 \approx 1.96^2$ là điểm mà tại đó phân phối khi bình phương có đuôi trên bằng $0.05$. Một phép kiểm định bác bỏ khi $X_n^2 > 3.8415$ có mức ý nghĩa gần $0.05$ khi $n$ lớn, và bằng $0.0756$ khi $n = 10$.
 :::
+
+@fig:wconv-mapping so sánh hàm phân phối của $X_n^2$ với hàm phân phối của phân phối khi bình phương, với $n = 10$ và $n = 100$.
 
 ::: figure fig:wconv-mapping {fig=p3-wconv-mapping width=1.0 panels=2}
 Hàm phân phối của $X_n^2$ với số đếm nhị thức chuẩn hóa ứng với $p = 0.3$ (bậc thang), so với hàm phân phối của phân phối khi bình phương với một bậc tự do (nét đứt). (a) $n = 10$. (b) $n = 100$. Chú thích của mỗi hình cho khoảng cách lớn nhất theo chiều dọc.

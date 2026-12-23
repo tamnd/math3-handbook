@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G13-schemes/12-functor-of-points/solutions.md
-source_hash: "99944b42"
+source_hash: "e0b4ae93"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:fop-yoneda
 1. Một quy tắc như vậy là một ánh xạ tự nhiên từ hàm tử của $\mathbb{A}^1$ đến chính nó. Vậy nó được cho bởi một đa thức $f \in \mathbb{Z}[t]$, và nó gửi $a$ đến $f(a)$. Các ví dụ là $a \mapsto a^2$ và $a \mapsto 3a^5 - 1$. Quy tắc gửi $0$ đến $0$ và mọi phần tử khác đến $1$ không tương thích với $\mathbb{Z} \to \mathbb{Z}/2$, vì $2$ đi đến $0$.
 2. Đây là các cặp khác $0$ modulo $2$ và khác $0$ modulo $3$. Vậy có $3 \cdot 8 = 24$ cặp.
-3. Phương trình $ab = 0$ đúng modulo $6$ nếu nó đúng modulo $2$ và modulo $3$. Có $3 \cdot 5 = 15$ nghiệm. Hai trục chứa $11$ cặp. Bốn nghiệm còn lại là $(2, 3)$, $(4, 3)$, $(3, 2)$ và $(3, 4)$.
+3. Phương trình $ab = 0$ đúng modulo $6$ khi và chỉ khi nó đúng modulo $2$ và modulo $3$. Có $3 \cdot 5 = 15$ nghiệm. Hai trục chứa $11$ cặp. Bốn nghiệm còn lại là $(2, 3)$, $(4, 3)$, $(3, 2)$ và $(3, 4)$.
 4. Ta dùng nó ở chỗ các cấu xạ trên các tập con mở afin của $X$ được dán lại thành một cấu xạ $X \to Y$.
 :::
 

@@ -97,11 +97,11 @@ We find $\ell(w)$ without this word. The point $wv$ is in $C$. So for a positive
 
 If $v \in C$, no simple reflection fixes $v$. So the stabilizer is $\{e\}$, and by the orbit-stabilizer theorem (@thm:act-orbit-stabilizer) the orbit has $\lvert W\rvert$ points. The vector with $\langle v, \alpha_j\rangle = 1$ for all $j$ is of this kind. For a point on a mirror the orbit is smaller, as in @ex:wgrp-orbit-a2.
 
+@fig:wgrp-permutohedron is a picture of @fig:wgrp-length-a3 in space, with the same $24$ vertices and $36$ edges. In Chapter 11 the points of $\overline{C}$ with integer values $\langle v, \alpha_i\rangle$ will label modules.
+
 ::: figure fig:wgrp-permutohedron {fig=a9-wgrp-permutohedron width=0.6}
 The orbit of $\gamma = (2, 1, 0)$ under $W(A_3)$, in the coordinates of $D_3$ with $\alpha_1 = \varepsilon_2 - \varepsilon_3$, $\alpha_2 = \varepsilon_1 - \varepsilon_2$, $\alpha_3 = \varepsilon_2 + \varepsilon_3$. The $24$ points are the corners of a truncated octahedron with $8$ hexagons and $6$ squares. Its edges join $w\gamma$ and $ws_i\gamma$. The three edges at $\gamma$ are drawn in color, and the edges at the back are dashed.
 :::
-
-@fig:wgrp-permutohedron is a picture of @fig:wgrp-length-a3 in space, with the same $24$ vertices and $36$ edges. In Chapter 11 the points of $\overline{C}$ with integer values $\langle v, \alpha_i\rangle$ will label modules.
 
 ::: check chk:wgrp-chambers
 1. In @fig:wgrp-b2-chambers find the two neighbors of the chamber $s_1s_2C$. Which chamber is $s_1(s_1s_2C)$?
