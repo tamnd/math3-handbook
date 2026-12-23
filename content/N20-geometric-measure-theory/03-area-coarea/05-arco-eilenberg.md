@@ -30,7 +30,7 @@ For $j \to \infty$ we get @eq:arco-eilenberg.
 :::
 
 ::: figure fig:arco-eilenberg {fig=n20-arco-eilenberg width=0.8}
-The idea of the proof for $f(x, y) = x$. The sets $U_i$ cover the curve $A$, and the bars are their shadows $V_i$ on the line. The dashed line over a point $y$ meets only sets $U_i$ whose shadow contains $y$. So the number of shadows over $y$ is at least the number of sets that are needed for the slice.
+The idea of the proof for $f(x, y) = x$. The sets $U_i$ cover the curve $A$, and the bars are the shadows $V_i$ of the pieces $A \cap U_i$. The dashed line over a point $y$ meets $A$ only in sets $U_i$ with $y \in V_i$. So these sets cover the slice, and their number is the number of the shadows over $y$.
 :::
 
 The proof counts each covering set in the integral with the size of its shadow. We use two consequences.
