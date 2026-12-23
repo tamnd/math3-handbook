@@ -105,7 +105,7 @@ Nếu $(f, g) \ne 0$, thì $(\overline{g}, -\overline{f}) \ne 0$, nên không gi
 ::: solution exr:spbd-spectrum-supports
 Cho $S$ là bao đóng của hợp các giá. Nếu $E(U) = 0$ với một tập mở $U$, thì $\mu_x(U) = \lVert E(U) x \rVert^2 = 0$, nên theo @prop:spbd-support, mỗi giá nằm trong $\sigma(A)$, và $S \subseteq \sigma(A)$. Ngược lại, cho $\lambda \in \sigma(A)$ và $I$ là một khoảng mở quanh $\lambda$. Khi đó $E(I) \ne 0$, nên $\mu_x(I) > 0$ với một $x$ nào đó, và giá của $\mu_x$ gặp $I$. Vậy $\lambda \in S$.
 
-Cho $\mathcal{H}$ khả ly, và lấy $x = \sum_n x_n$ với các $x_n$ của @lem:spbd-cyclic-decomposition, $\lVert x_n \rVert = 2^{-n}$. Các không gian con $\mathcal{H}_{x_n}$ trực giao với nhau và rút gọn $A$, nên $\mu_x = \sum_n \mu_{x_n}$. Nếu $\mu_x(I) = 0$ với một tập mở $I$, thì $E(I) x_n = 0$ với mọi $n$. Vì $E(I)$ giao hoán với $A$, $E(I) p(A) x_n = p(A) E(I) x_n = 0$, nên $E(I)$ triệt tiêu trên mọi $\mathcal{H}_{x_n}$ và $E(I) = 0$. Do đó giá của $\mu_x$ là giá của $E$, tức là $\sigma(A)$. Với toán tử đồng nhất trên $\mathbb{C}^2$, $p(I) x = p(1) x$, nên không vectơ nào là cyclic.
+Cho $\mathcal{H}$ khả li, và lấy $x = \sum_n x_n$ với các $x_n$ của @lem:spbd-cyclic-decomposition, $\lVert x_n \rVert = 2^{-n}$. Các không gian con $\mathcal{H}_{x_n}$ trực giao với nhau và rút gọn $A$, nên $\mu_x = \sum_n \mu_{x_n}$. Nếu $\mu_x(I) = 0$ với một tập mở $I$, thì $E(I) x_n = 0$ với mọi $n$. Vì $E(I)$ giao hoán với $A$, $E(I) p(A) x_n = p(A) E(I) x_n = 0$, nên $E(I)$ triệt tiêu trên mọi $\mathcal{H}_{x_n}$ và $E(I) = 0$. Do đó giá của $\mu_x$ là giá của $E$, tức là $\sigma(A)$. Với toán tử đồng nhất trên $\mathbb{C}^2$, $p(I) x = p(1) x$, nên không vectơ nào là cyclic.
 :::
 
 ::: solution exr:spbd-cantor-singular

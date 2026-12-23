@@ -2589,7 +2589,7 @@
     vi: phép đẳng cự địa phương
   forms:
     en: [local isometries, locally isometric]
-    vi: []
+    vi: [đẳng cự địa phương]
   home: G3/04-first-fundamental-form/04-ffm-isometries
   prerequisites: [isometry-of-surfaces]
 - id: conformal-map-of-surfaces

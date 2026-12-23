@@ -17,7 +17,7 @@ $$ \sum_j a(\varphi_j, \varphi_i) \, z_j = \ell(\varphi_i) , $$ {#eq:ewk-system}
 với một phương trình cho mỗi đỉnh $p_i$ trong $U$. Số $a(\varphi_j, \varphi_i)$ bằng $0$ trừ khi $p_i$ và $p_j$ thuộc cùng một tam giác. Vậy ma trận chỉ có vài phần tử khác không trong mỗi hàng (@fig:ewk-fem).
 
 ::: figure fig:ewk-fem {fig=n11-ewk-fem width=0.95}
-(a) Một lưới của hình vuông đơn vị với $h = \frac{\sqrt 2}{8}$. Sáu tam giác quanh một đỉnh mang hàm cơ sở của đỉnh đó. (b) Hàm cơ sở này có dạng một cái lều. (c) Sai số $\lVert \nabla (u - u_\mathcal{T}) \rVert$ cho $-\Delta u = 1$ theo bước $\frac1m$ của lưới, với $m = 4, 8, 16, 32, 64$, trên các thang logarit. Đường thẳng có độ dốc $1$.
+(a) Một lưới của hình vuông đơn vị với $h = \frac{\sqrt 2}{8}$. Sáu tam giác quanh một đỉnh mang hàm cơ sở của đỉnh đó. (b) Hàm cơ sở này có dạng một cái lều. (c) Sai số $\lVert \nabla (u - u_\mathcal{T}) \rVert$ cho $-\Delta u = 1$ theo bước $\frac1m$ của lưới, với $m = 4, 8, 16, 32, 64$, trên các thang lôgarit. Đường thẳng có độ dốc $1$.
 :::
 
 ## Sai số

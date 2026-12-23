@@ -1,5 +1,5 @@
 ---
-title: "Giao hoán tử"
+title: "Hoán tử"
 source: content/N13-harmonic-analysis/07-bmo/08-hbm-commutator.md
 source_hash: "417eca93"
 translator: agent
@@ -8,14 +8,14 @@ reviewed_by: ""
 
 Thứ tự quan trọng đến mức nào, khi ta nhân với $b$ và áp dụng $T$? Với $T = H$ hiệu có nhân $\frac1\pi \cdot \frac{b(x) - b(y)}{x - y}$. Điều kiện chính xác để hiệu này bị chặn là $b \in \mathrm{BMO}$.
 
-Cho $T$ là một toán tử Calderón-Zygmund và $b \in \mathrm{BMO}(\mathbb{R}^n)$. Gọi $L^\infty_c$ là không gian các hàm bị chặn $f$ bằng $0$ ở ngoài một tập bị chặn. **Giao hoán tử với hàm** $b$ là
+Cho $T$ là một toán tử Calderón-Zygmund và $b \in \mathrm{BMO}(\mathbb{R}^n)$. Gọi $L^\infty_c$ là không gian các hàm bị chặn $f$ bằng $0$ ở ngoài một tập bị chặn. **Hoán tử với hàm** $b$ là
 $$ [b, T] f = b \, Tf - T(b f) \qquad (f \in L^\infty_c) . $$ {#eq:hbm-commutator}
 Theo @cor:hbm-lp-norms $b f \in L^m$ và $b \in L^m$ của mỗi hình lập phương với mọi $m < \infty$. Vậy $T(bf)$ và $Tf$ thuộc $L^2$, và $[b, T] f$ khả tích địa phương. Với một hằng số $c$ ta có $[b + c, T] = [b, T]$.
 
 ::: example ex:hbm-commutator-x (Phép nhân với $x$)
 Cho $n = 1$, $b(x) = x$ và $T = H$. Các tích phân @eq:hht-pointwise của $x Hf(x)$ và của $H(y f)(x)$ có hiệu
 $$ [b, H] f(x) = \lim_{\varepsilon \to 0} \frac1\pi \int_{|x - y| > \varepsilon} \frac{x - y}{x - y} \, f(y) \, dy = \frac1\pi \int f \, dy . $$ {#eq:hbm-commutator-x}
-Nhân là hằng số $\frac1\pi$, và kết quả là một hàm hằng. Vậy giao hoán tử với $x$ không bị chặn trên $L^p$ nào với $p < \infty$. Hàm $x$ không thuộc BMO.
+Nhân là hằng số $\frac1\pi$, và kết quả là một hàm hằng. Vậy hoán tử với $x$ không bị chặn trên $L^p$ nào với $p < \infty$. Hàm $x$ không thuộc BMO.
 :::
 
 ::: lemma lem:hbm-commutator-sharp (Cận từng điểm) {lean="none: new; Mathlib has no singular integrals and no sharp function"}
@@ -39,7 +39,7 @@ $$ C A \sum_{k=0}^\infty 2^{-k \delta} \, \frac{1}{|2^{k+1} Q^*|} \int_{2^{k+1} 
 Theo @eq:hbm-drift $b_{2^{k+1} Q^*}$ và $\beta$ khác nhau không quá $2^n (k + 1) \lVert b \rVert_{\mathrm{BMO}}$. Cùng với bất đẳng thức Hölder, trung bình thứ $k$ không quá $C (k + 2) \, \lVert b \rVert_{\mathrm{BMO}} \, M_s f(x)$. Tổng theo $k$ hội tụ.
 :::
 
-::: theorem thm:hbm-commutator (Giao hoán tử với các hàm của BMO) {lean="none: new; Mathlib has no singular integrals and no BMO"}
+::: theorem thm:hbm-commutator (Hoán tử với các hàm của BMO) {lean="none: new; Mathlib has no singular integrals and no BMO"}
 Cho $T$ là một toán tử Calderón-Zygmund với các hằng số $A$ và $\delta$, cho $b \in \mathrm{BMO}(\mathbb{R}^n)$ và $1 < p < \infty$. Có $C$ chỉ phụ thuộc vào $n$, $\delta$ và $p$ sao cho
 $$ \lVert [b, T] f \rVert_p \le C A \, \lVert b \rVert_{\mathrm{BMO}} \lVert f \rVert_p \qquad (f \in L^\infty_c) . $$ {#eq:hbm-commutator-bound}
 Vậy $[b, T]$ có đúng một thác triển bị chặn lên $L^p(\mathbb{R}^n)$, với cùng cận đó.
@@ -63,11 +63,11 @@ Vì $\frac ps > 1$, định lý cực đại cho $\lVert M_s g \rVert_p = \lVert
 Cho $b \in L^1_{\mathrm{loc}}(\mathbb{R})$ và $B_0 \ge 0$ sao cho $\lVert b \, Hf - H(bf) \rVert_2 \le B_0 \lVert f \rVert_2$ với mọi $f \in L^\infty_c$. Khi đó $b \in \mathrm{BMO}(\mathbb{R})$ và $\lVert b \rVert_{\mathrm{BMO}} \le \frac{\pi}{\sqrt 3} B_0$.
 :::
 
-Ở đây $bf \in L^1$, và $H(bf)$ là hàm xác định hầu khắp nơi của Chương 3. Chứng minh là @exr:hbm-commutator-converse. Trong $\mathbb{R}^n$ điều tương tự đúng nếu các giao hoán tử của $b$ với mọi phép biến đổi Riesz đều bị chặn trên $L^2$ [@coifmanrochbergweiss1976].
+Ở đây $bf \in L^1$, và $H(bf)$ là hàm xác định hầu khắp nơi của Chương 3. Chứng minh là @exr:hbm-commutator-converse. Trong $\mathbb{R}^n$ điều tương tự đúng nếu các hoán tử của $b$ với mọi phép biến đổi Riesz đều bị chặn trên $L^2$ [@coifmanrochbergweiss1976].
 
-## VMO và các giao hoán tử compact
+## VMO và các hoán tử compact
 
-Với $b \in C_c^\infty$ giao hoán tử là compact, và điều này cũng đúng với bao đóng của các hàm này.
+Với $b \in C_c^\infty$ hoán tử là compact, và điều này cũng đúng với bao đóng của các hàm này.
 
 ::: definition def:hbm-vmo (Dao độ trung bình triệt tiêu) {lean="none: Mathlib has no functions of bounded mean oscillation"}
 Không gian **VMO**, hay $\mathrm{VMO}(\mathbb{R}^n)$, là bao đóng của $C_c^\infty(\mathbb{R}^n)$ trong $\mathrm{BMO}(\mathbb{R}^n)$. Các phần tử của nó có **dao độ trung bình triệt tiêu**.
@@ -91,7 +91,7 @@ Trong bài báo của Sarason, và trong những cuốn sách khác, tên VMO d�
 Các không gian gồm các hàm thu hẹp lên hình lập phương $(-1, 1)^n$, với một hàm trong mỗi khoảng trống. Các không gian $L^\infty$ và VMO nằm trong BMO, nhưng trong hai không gian đó không có không gian nào chứa không gian kia. BMO nằm trong $L^p$ của hình lập phương với mỗi $p < \infty$. Hàm $\log \log \frac{1}{|x|}$ được thay bởi $0$ với $|x| \ge \frac1e$, như trong @ex:hbm-vmo.
 :::
 
-::: corollary cor:hbm-compact (Các giao hoán tử compact) {lean="none: new; Mathlib has no singular integrals and no VMO"}
+::: corollary cor:hbm-compact (Các hoán tử compact) {lean="none: new; Mathlib has no singular integrals and no VMO"}
 Cho $T$ là một toán tử Calderón-Zygmund, cho $b \in \mathrm{VMO}(\mathbb{R}^n)$ và $1 < p < \infty$. Khi đó $[b, T]$ là một toán tử compact trên $L^p(\mathbb{R}^n)$.
 :::
 

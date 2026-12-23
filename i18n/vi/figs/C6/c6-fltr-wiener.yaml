@@ -1,5 +1,5 @@
 # The labels of figs/C6/c6-fltr-wiener.py in Vietnamese.
-# Alt: Ba đồ thị. Đồ thị thứ nhất có 150 mẫu của một tín hiệu ngẫu nhiên chậm, vẽ bằng một đường mảnh, và bản ghi có nhiễu nhảy lên xuống quanh nó. Trong đồ thị thứ hai, đầu ra của bộ lọc bám sát tín hiệu. Đồ thị thứ ba có các phổ trên thang logarit: phổ của tín hiệu giảm từ 19 đến 0.05 và cắt hằng số 1 của nhiễu. Đáp ứng của bộ lọc giảm từ 0.95 đến 0.05.
+# Alt: Ba đồ thị. Đồ thị thứ nhất có 150 mẫu của một tín hiệu ngẫu nhiên chậm, vẽ bằng một đường mảnh, và bản ghi có nhiễu nhảy lên xuống quanh nó. Trong đồ thị thứ hai, đầu ra của bộ lọc bám sát tín hiệu. Đồ thị thứ ba có các phổ trên thang lôgarit: phổ của tín hiệu giảm từ 19 đến 0.05 và cắt hằng số 1 của nhiễu. Đáp ứng của bộ lọc giảm từ 0.95 đến 0.05.
 '(a)~the record': '(a)~bản ghi'
 '(b)~the output': '(b)~đầu ra'
 '(c)~spectra and response': '(c)~các phổ và đáp ứng'
