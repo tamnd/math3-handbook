@@ -2598,6 +2598,8 @@ symbols:
     concept: complete-graph
     volume: D1
     local:
+      - scope: T5/06-unramified-ramified
+        meaning: the unramified extension of degree n of a local field K, as K_n
       - scope: F5/06-halting-problem
         meaning: the halting set for pairs, the numbers pi(e, x) with phi_e(x) defined, as K_0
       - scope: F5/12-kolmogorov-complexity
@@ -3173,6 +3175,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: T5/06-unramified-ramified
+        meaning: the valuation of the discriminant of an Eisenstein polynomial of a uniformizer of L, for a totally ramified extension L, as d(L)
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -12476,6 +12480,9 @@ symbols:
     meaning: the operator L without its last term cu, as L_0
     concept: nondivergence-form-operator
     volume: N11
+    local:
+      - scope: T5/06-unramified-ramified
+        meaning: the largest unramified extension of K in L
   - latex: '\Sigma_\lambda'
     meaning: the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda
     concept: moving-planes-method
@@ -12844,3 +12851,8 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+  # T5 Local Fields, Chapter 6
+  - latex: 'K^{ur}'
+    meaning: the maximal unramified extension of K
+    concept: maximal-unramified-extension
+    volume: T5
