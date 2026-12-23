@@ -43,7 +43,7 @@ The constant cannot be smaller for all $n$ at once, because by the next section 
 ::: example ex:rvd-basis (A random vector of the basis)
 Let $X = \sqrt n \, e_J$. For $x = e_1$ the variable $\langle X, x \rangle$ is $\sqrt n$ with the probability $\frac1n$ and $0$ otherwise. The mean of $\exp(\langle X, x \rangle^2 / s^2)$ is $1 + \frac1n (e^{n/s^2} - 1)$, and it is $2$ for $e^{n/s^2} = n + 1$. So
 $$ \lVert X \rVert_{\psi_2} \ge \sqrt{\frac{n}{\log(n + 1)}} , $$ {#eq:rvd-basis-norm}
-and @exr:rvd-basis-norm shows that this is an equality. For $n = 10{,}000$ the norm is $33.0$. The crude bound @eq:rvd-crude is almost reached.
+and @exr:rvd-basis-norm shows that this is an equality. For $n = 10{,}000$ the norm is $33.0$. No vector of the length $\sqrt n$ has a norm above $\sqrt{n/\log 2} = 120$.
 :::
 
 The reason is that the basis has few points. Let $X$ be isotropic and uniform on $N$ points of $\mathbb{R}^n$, and let $K = \lVert X \rVert_{\psi_2}$. Since $\mathbb{E} \lvert X \rvert^2 = n$, one of the points, $a$, has $\lvert a \rvert \ge \sqrt n$. The projection on the direction of $a$ gives $2 \ge \frac1N e^{\lvert a \rvert^2/K^2} \ge \frac1N e^{n/K^2}$, so

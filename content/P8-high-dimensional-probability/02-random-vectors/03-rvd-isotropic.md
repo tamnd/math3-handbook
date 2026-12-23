@@ -30,7 +30,7 @@ $$ \mathbb{E} \big[ \Sigma^{-1/2} X \, (\Sigma^{-1/2} X)^{\mathsf T} \big] = \Si
 In statistics this map is called whitening. @fig:rvd-isotropic shows a cloud before and after the map.
 
 ::: figure fig:rvd-isotropic {fig=p8-rvd-isotropic width=1.0 panels=2}
-(a) A sample of 400 points with the mean $0$ and the matrix $\Sigma$ with the rows $(4, 1.5)$ and $(1.5, 1)$. The curve is the ellipse $x^{\mathsf T} \Sigma^{-1} x = 1$ with its two axes, which are eigenvectors of $\Sigma$. (b) The same points after the map $\Sigma^{-1/2}$. The ellipse is now the unit circle.
+(a) A sample of 400 points with the mean $0$ and the matrix $\Sigma$ with the rows $(4, 1.5)$ and $(1.5, 1)$. The curve is the ellipse $x^{\mathsf T} \Sigma^{-1} x = 1$ with its two half axes, which are eigenvectors of $\Sigma$. (b) The same points after the map $\Sigma^{-1/2}$. The ellipse is now the unit circle.
 :::
 
 Isotropy concerns only second moments. It does not bound the tails, and it does not make the length concentrate.

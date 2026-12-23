@@ -5,7 +5,7 @@ title: Random vectors in high dimensions
 Draw $1{,}000$ independent standard normal numbers and write them as one vector $g$. Its length is a sum of $1{,}000$ random squares under a root, so it could be almost anything. It is not. The length is between $28$ and $36$ with a probability above $0.99999$, and its standard deviation is $0.71$. A second vector, drawn in the same way, is almost orthogonal to the first. @fig:rvd-opening compares the lengths in three dimensions.
 
 ::: figure fig:rvd-opening {fig=p8-rvd-opening width=1.0 panels=2}
-The length $\lvert g \rvert$ of $4{,}000$ standard Gaussian vectors in dimension $n$. (a) Each column of points has the $\lvert g \rvert$ of one sample, for $n = 2$, $20$ and $1{,}000$. The means are $1.25$, $4.42$ and $31.6$. (b) The same lengths, divided by $\sqrt n$. For $n = 1{,}000$ they are all close to $1$.
+The length $\lvert g \rvert$ of $150$ standard Gaussian vectors in each of the dimensions $n = 2$, $20$ and $1{,}000$. (a) The lengths, with short lines at the means $1.25$, $4.42$ and $31.6$. (b) The same lengths, divided by $\sqrt n$. For $n = 1{,}000$ they are all close to $1$.
 :::
 
 In the plane a Gaussian cloud is most dense at the origin, and most points are not far from it. In dimension $1{,}000$ the density is still largest at the origin, but no point of the sample is near it. The points are in a thin shell. This chapter measures the shell for many laws, and it finds which laws behave like the Gaussian law in every direction. The bounds of Chapter 1 do the work, because a length and a projection are each one random variable.
