@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D7-extremal-combinatorics/00-front/01-d7-how-to-use.md
-source_hash: "6fef2ea8"
+source_hash: "3620193d"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Phần IV, Chương 10 đến 12, làm việc với mọi đồ thị lớn cùn
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng đến, và chương trình của @fig:d7-chapter-graph kiểm tra điều này theo từng mục. Một vài mục nêu tên một kết quả trước đó chỉ để so sánh, và một lộ trình có thể bỏ kết quả ấy ra ngoài.
 
 - Lộ trình ngắn nhất tới cột mốc: Mục 1.1 đến 1.5 và 2.1 đến 2.4, và Chương 12 trừ Mục 12.8.
-- Lộ trình tới D8 Tổ hợp cộng tính: Mục 1.1 đến 1.5 và 2.1 đến 2.4, Chương 4 và 5, và Mục 9.1 đến 9.7, 12.1 đến 12.5 và 12.8.
+- Lộ trình tới D8 Tổ hợp cộng tính: Mục 1.1 đến 1.5 và 2.1 đến 2.4, và Chương 4 và 5. Tiếp theo là Mục 9.1 đến 9.7, 12.1 đến 12.5 và 12.8.
 - Lộ trình tới D23 Hình học liên thuộc và phương pháp đa thức: Chương 3, 8 và 9.
 - Đồ thị dày: Chương 1, 2, 4, 5, 10 và 11.
 - Các hệ tập hợp: Chương 6 đến 9.

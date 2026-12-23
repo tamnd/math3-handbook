@@ -108,7 +108,7 @@ Part IV, Chapters 10 to 12, works with all large graphs at the same time. Chapte
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:d7-chapter-graph checks this section by section. A few sections name an earlier result only to compare with it, and a path can leave that result out.
 
 - The shortest path to the milestone: Sections 1.1 to 1.5 and 2.1 to 2.4, and Chapter 12 without Section 12.8.
-- The path to D8 Additive Combinatorics: Sections 1.1 to 1.5 and 2.1 to 2.4, Chapters 4 and 5, and Sections 9.1 to 9.7, 12.1 to 12.5 and 12.8.
+- The path to D8 Additive Combinatorics: Sections 1.1 to 1.5 and 2.1 to 2.4, and Chapters 4 and 5. Then come Sections 9.1 to 9.7, 12.1 to 12.5 and 12.8.
 - The path to D23 Incidence Geometry and the Polynomial Method: Chapters 3, 8 and 9.
 - Dense graphs: Chapters 1, 2, 4, 5, 10 and 11.
 - Set systems: Chapters 6 to 9.
