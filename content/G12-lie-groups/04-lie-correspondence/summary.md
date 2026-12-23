@@ -22,6 +22,6 @@ title: Summary
 | $\operatorname{Aut}(G)$ | the group of the automorphisms of $G$ | @sec:lcor-third |
 | $\mathrm{Spin}(n)$ | the spin group, the universal covering group of $SO(n)$ | @sec:lcor-spin |
 | $\varphi_{\mathbb{C}}$ | the complex linear extension of $\varphi$ | @sec:lcor-not-matrix |
-| $V_m$ | the polynomials of degree $m$ in two variables, a representation of $SU(2)$ of dimension $m + 1$ | @sec:lcor-unitary-trick |
+| $V_m$ | the homogeneous polynomials of degree $m$ in two variables, a representation of $SU(2)$ of dimension $m + 1$ | @sec:lcor-unitary-trick |
 | $\sigma(A)$ | the unit quaternion with positive real part over the rotation $A$ | @sec:lcor-computing |
 | $w(\gamma)$ | the winding number of a closed path in $SL(2, \mathbb{R})$ | @sec:lcor-computing |

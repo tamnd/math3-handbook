@@ -17,7 +17,7 @@ The map $f \mapsto f^H$ is a linear map from $C_c(G)$ onto $C_c(G/H)$. Each $F \
 :::
 
 ::: proof
-Let $S$ be the support of $f$. If $g$ stays in a compact set $C$, then $f(gh) \ne 0$ only for $h$ in the compact set $C^{-1}S \cap H$. There $f(gh)$ is uniformly continuous in $g$. So $g \mapsto f^H(gH)$ is continuous on $G$, and hence $f^H$ is continuous on $G/H$. Its support is in $\pi(S)$.
+Let $S$ be the support of $f$. If $g$ stays in a compact set $C$, then $f(gh) \ne 0$ only for $h$ in the compact set $C^{-1}S \cap H$. On $C$ the function $f(gh)$ is continuous in $g$, uniformly for $h$ in this compact set. So $g \mapsto f^H(gH)$ is continuous on $G$, and hence $f^H$ is continuous on $G/H$. Its support is in $\pi(S)$.
 
 Let $F \in C_c(G/H)$ with the support $L$. The images under $\pi$ of the open sets of $G$ with compact closure cover $L$, and finitely many of them are enough. So there is a compact set $C \subseteq G$ with $\pi(C) \supseteq L$. By @thm:rmk-urysohn-lch there is a function $u \ge 0$ in $C_c(G)$ with $u = 1$ on $C$. Then $u^H > 0$ on $L$. Let $f(g) = u(g)F(gH)/u^H(gH)$ where $u^H(gH) > 0$, and $f(g) = 0$ elsewhere. This is continuous, because the open sets $\{u^H \circ \pi > 0\}$ and $G \setminus \pi^{-1}(L)$ cover $G$. Its support is in the support of $u$. The factor $F/u^H$ is constant on cosets, so $f^H = Fu^H/u^H = F$. If $F \ge 0$, then $f \ge 0$.
 :::

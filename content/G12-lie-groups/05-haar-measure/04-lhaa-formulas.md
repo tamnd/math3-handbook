@@ -23,7 +23,7 @@ So $\alpha$, $\gamma$ and $\cos\beta$ are uniform, but $\beta$ is not (@fig:lhaa
 :::
 
 ::: figure fig:lhaa-euler {fig=g12-lhaa-euler width=1.0}
-Haar measure of $SO(3)$ in Euler angles. (a) The density $\frac12\sin\beta$ of the angle $\beta$. The six strips have equal probability, and they are wide near $0$ and $\pi$. (b) The point $R_z(\alpha)R_y(\beta)\mathbf{e}_3$ on the sphere has the angle $\beta$ to $\mathbf{e}_3$. The same six values of $\beta$ cut the sphere into zones of equal height, so $\cos\beta$ is uniform.
+Haar measure of $SO(3)$ in Euler angles. (a) The density $\frac12\sin\beta$ of the angle $\beta$. The six strips have equal probability, and they are wide near $0$ and $\pi$. (b) The point $R_z(\alpha)R_y(\beta)\mathbf{e}_3$ on the sphere has the angle $\beta$ to $\mathbf{e}_3$. The five values of $\beta$ between the strips cut the sphere into six zones of equal height, so $\cos\beta$ is uniform.
 :::
 
 ## Coordinates of the first kind
@@ -38,7 +38,7 @@ $$ j(X) = j(-X) = \prod_\lambda \Big| \frac{\sinh(\lambda/2)}{\lambda/2} \Big| .
 :::
 
 ::: proof
-By @cor:gexp-regular $\exp$ is a local diffeomorphism at each point of $V$, and it is injective. So it is a diffeomorphism onto an open set. By @thm:gexp-derivative the left velocities of the coordinate curves are the columns of the matrix of $\beta(\operatorname{ad} X)$ with $\beta(z) = (1 - e^{-z})/z$. Now @eq:lhaa-velocities gives the integral with $j(X) = |\det\beta(\operatorname{ad} X)|$. Over $\mathbb{C}$ we can write $\operatorname{ad} X$ as a triangular matrix. Then $\beta(\operatorname{ad} X)$ is triangular with the numbers $\beta(\lambda)$ on the diagonal.
+By @cor:gexp-regular $\exp$ is a local diffeomorphism at each point of $V$, and it is injective. So it is a diffeomorphism onto an open set. By @thm:gexp-derivative the left velocities of the coordinate curves are the columns of the matrix of $\beta(\operatorname{ad} X)$. Here $\beta$ is not an angle but the function $\beta(z) = (1 - e^{-z})/z$ of Chapter 2. Now @eq:lhaa-velocities gives the integral with $j(X) = |\det\beta(\operatorname{ad} X)|$. Over $\mathbb{C}$ we can write $\operatorname{ad} X$ as a triangular matrix. Then $\beta(\operatorname{ad} X)$ is triangular with the numbers $\beta(\lambda)$ on the diagonal.
 
 By part 2 of @prop:lhaa-modular the right Haar measure has the density $\Delta_G(\exp X)^{-1}j(X)$. This is $|\det e^{\operatorname{ad} X}| \, j(X)$, and $e^z\beta(z) = \beta(-z)$, so it is $j(-X)$. For a connected unimodular group the sum of the $\lambda$ is $\operatorname{tr}\operatorname{ad} X = 0$, because $1 = \det\operatorname{Ad}(\exp tX) = e^{t\operatorname{tr}\operatorname{ad} X}$ for all $t$. So we can multiply the product by $\prod_\lambda e^{\lambda/2} = 1$.
 :::

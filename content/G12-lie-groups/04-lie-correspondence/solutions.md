@@ -139,23 +139,19 @@ Let $r \colon \mathbb{R} \to \widetilde G$ be the lift of $\theta \mapsto R(\the
 :::
 
 ::: solution exr:lcor-ideal-closed
-The quotient $\mathfrak{g}/\mathfrak{n}$ is a Lie algebra. By @thm:lcor-lie-third there is a simply connected group $Q$ with this algebra. By @thm:lcor-integrate the projection $\mathfrak{g} \to \mathfrak{g}/\mathfrak{n}$ integrates to a homomorphism $F \colon G \to Q$. The kernel of $F$ is a closed normal subgroup with the algebra $\mathfrak{n}$ (@prop:gliea-constant-rank). Let $N$ be the identity component of $\ker F$. It is closed in $\ker F$ and so in $G$. It is a connected Lie subgroup of $G$ with the algebra $\mathfrak{n}$. So it is the subgroup of @thm:lcor-subgroup. Conjugation by $g \in G$ is a homeomorphism of $\ker F$ that fixes $e$, so it maps $N$ to itself, and $N$ is normal.
+The quotient $\mathfrak{g}/\mathfrak{n}$ is a Lie algebra. By @thm:lcor-lie-third there is a simply connected group $Q$ with this algebra. For a general quotient this uses the theorem of Ado. By @thm:lcor-integrate the projection $\mathfrak{g} \to \mathfrak{g}/\mathfrak{n}$ integrates to a homomorphism $F \colon G \to Q$. The kernel of $F$ is a closed normal subgroup with the algebra $\mathfrak{n}$ (@prop:gliea-constant-rank). Let $N$ be the identity component of $\ker F$. It is closed in $\ker F$ and so in $G$. It is a connected Lie subgroup of $G$ with the algebra $\mathfrak{n}$. So it is the subgroup of @thm:lcor-subgroup. Conjugation by $g \in G$ is a homeomorphism of $\ker F$ that fixes $e$, so it maps $N$ to itself, and $N$ is normal.
 
 In the torus $\mathbb{R}^2/\mathbb{Z}^2$ each subspace of the algebra is an ideal. The line $\mathbb{R}(1, \sqrt2)$ gives a dense subgroup, which is not closed.
 :::
 
 ::: solution exr:lcor-heisenberg-not-matrix
-The group $\mathrm{Heis}$ is a group of matrices by @eq:gliea-heisenberg. As in @exr:lcor-heisenberg-groups let $\Gamma = \{(0, 0, cm) : m \in \mathbb{Z}\}$ with $c > 0$. We show that a continuous homomorphism $F \colon \mathrm{Heis}/\Gamma \to GL(n, \mathbb{C})$ is not one to one.
+The group $\mathrm{Heis}$ is a group of matrices by @eq:gliea-heisenberg. As in @exr:lcor-heisenberg-groups let $\Gamma = \{(0, 0, cm) : m \in \mathbb{Z}\}$ with $c > 0$. Let $F \colon \mathrm{Heis}/\Gamma \to GL(n, \mathbb{C})$ be a homomorphism. We show that $F$ is not one to one. The proof does not need that $F$ is continuous.
 
-By @thm:gexp-continuous-smooth it is smooth. Let $X$, $Y$, $Z$ be the images under $dF$ of the basis $x, y, z$ of the algebra with $[x, y] = z$. Then $Z = XY - YX$, and $Z$ commutes with $X$ and $Y$.
+Take a prime number $p > n$, and let $u$ be the class of $(0, 0, c/p)$. It is in the center, and $u^p$ is the neutral element. It is also the commutator $xyx^{-1}y^{-1}$ of the classes $x$ of $(1, 0, 0)$ and $y$ of $(0, c/p, 0)$.
 
-*The matrix $Z$ is nilpotent.* Let $\lambda$ be an eigenvalue of $Z$, and let $W = \ker(Z - \lambda I)^n$, of dimension $d \ge 1$. Since $X$ and $Y$ commute with $Z$, they map $W$ to itself. So the trace of $Z$ on $W$ is the trace of a commutator, which is $0$. It is also $d\lambda$. Hence $\lambda = 0$.
+Suppose that $F(u) \ne I$. Since $F(u)^p = I$, the matrix $F(u)$ is diagonalizable, and it has an eigenvalue $\zeta \ne 1$ with $\zeta^p = 1$. Let $W$ be its eigenspace. The matrices $F(x)$ and $F(y)$ commute with $F(u)$, so they map $W$ to itself. On $W$ the commutator of $F(x)$ and $F(y)$ has determinant $1$. It is also $\zeta I$, with determinant $\zeta^{\dim W}$. So $\zeta^{\dim W} = 1$, and $p$ divides $\dim W$. But $1 \le \dim W \le n < p$, a contradiction.
 
-*The matrix $Z$ is $0$.* The element $\exp(cz) = (0, 0, c)$ lies in $\Gamma$, so $e^{cZ} = I$. With the nilpotent matrix $M = cZ$ this says
-$$ 0 = e^M - I = M\big( I + \tfrac12M + \tfrac16M^2 + \dots \big) . $$
-The factor in brackets is $I$ plus a nilpotent matrix, so it is invertible. Hence $M = 0$ and $Z = 0$.
-
-So $F$ takes the class of $(0, 0, t) = \exp(tz)$ to $e^{tZ} = I$ for each $t$. For $0 < t < c$ this class is not the neutral element, and $F$ is not one to one.
+So $F(u) = I$. The class $u$ is not the neutral element, because $0 < c/p < c$. Hence $F$ is not one to one.
 :::
 
 ::: solution exr:lcor-solvable-subgroups

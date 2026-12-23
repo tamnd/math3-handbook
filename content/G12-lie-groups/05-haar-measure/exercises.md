@@ -71,11 +71,11 @@ Let $c \colon [0, L] \to \mathbb{R}^2$ be a continuously differentiable curve wi
 3. Let $B_1 \subseteq B_2$ be two such sets. Show that $L_1 \le L_2$.
 :::
 
-::: exercise exr:lhaa-unitary-moments {level=4 source=weingarten1978}
+::: exercise exr:lhaa-unitary-moments {level=4 source=collinssniady2006}
 Let $u$ be random in $U(n)$ with the law $\mu_{U(n)}$. Find the means of these products.
 
 1. $u_{ij}$ and $u_{ij}\overline{u_{kl}}$.
-2. $|u_{11}|^4$ and $|u_{11}|^2|u_{12}|^2$. Hint: turn the first two columns by $45^\circ$.
+2. $|u_{11}|^4$, and $|u_{11}|^2|u_{12}|^2$ for $n \ge 2$. Hint: turn the first two columns by $45^\circ$.
 3. $|u_{11}|^2|u_{22}|^2$ and $u_{11}u_{22}\overline{u_{12}u_{21}}$ for $n \ge 2$.
 :::
 
