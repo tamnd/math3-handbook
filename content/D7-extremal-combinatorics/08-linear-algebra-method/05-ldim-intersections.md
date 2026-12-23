@@ -69,7 +69,7 @@ Two different triples in $[5]$ have 1 or 2 common elements, so $L = \{1, 2\}$ an
 
 For large $n$ the bound of @thm:ldim-ray-chaudhuri-wilson has the order $n^s$, and it does not depend on $k$. A simple family shows that the order can be right. For $L = \{0, 1\}$ and $k = 3$ the triples with at most one common point each use 3 pairs, and no pair is used twice. So there are at most $\frac13 \binom{n}{2}$ of them, and triple systems of this size exist for infinitely many $n$. The bound $\binom{n}{2}$ has the right order and a constant that is 3 times too large. For other sets $L$ the right order can be smaller than $n^s$.
 
-A remarkable case of equality has $n = 23$ and $k = 7$. There are 253 sets with 7 elements in $[23]$ such that every two of them have 1 or 3 common elements, and $253 = \binom{23}{2}$. This is the Steiner system with the parameters $(4, 7, 23)$. We state this without proof [@raychaudhuri1975].
+A remarkable case of equality has $n = 23$ and $k = 7$. There are 253 sets with 7 elements in $[23]$ such that every two of them have 1 or 3 common elements, and $253 = \binom{23}{2}$. This is the Steiner system with the parameters $(4, 7, 23)$. We state this without proof [@witt1938; @raychaudhuri1975].
 
 How do the bounds compare with Chapter 6? For $n \ge 2k$ @thm:sset-ekr gives $\binom{n-1}{k-1}$ for families with $L = \{1, \dots, k - 1\}$. The theorem of this section gives $\binom{n}{k-1}$, and this is $\frac{n}{n-k+1}$ times larger. So for the full interval of sizes the older theorem is better. The strength of the new bounds is that they accept every set $L$, and that a prime can put many sizes into few classes.
 
