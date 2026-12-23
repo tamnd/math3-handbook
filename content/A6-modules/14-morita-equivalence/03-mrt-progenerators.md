@@ -10,7 +10,7 @@ In @thm:mrt-matrix the module $S E_{11}$ of $S = M_n(R)$ did the work: $E_{11}N$
 A left $R$-module $P$ is a **generator of a module category**, here of $R\text{-Mod}$, when $R$ is isomorphic to a direct summand of $P^n$ for some $n \geq 1$. We then call $P$ a generator.
 :::
 
-::: lemma lem:mrt-generator (Generators and quotients)
+::: lemma lem:mrt-generator (Generators and quotients) {lean="none: the three forms of a generator need direct sums of copies of a module and a lift of the unit, a long argument that is not in Lean yet"}
 For a left $R$-module $P$ the following are equivalent.
 
 1. $P$ is a generator.

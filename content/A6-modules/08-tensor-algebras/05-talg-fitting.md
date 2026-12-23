@@ -15,7 +15,7 @@ $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operat
 
 In practice we use a presentation matrix $A$ (@def:modh-presentation), whose columns generate $K$.
 
-::: lemma lem:talg-fitting-matrix (Minors of a presentation matrix)
+::: lemma lem:talg-fitting-matrix (Minors of a presentation matrix) {lean="none: Mathlib has no Fitting ideals, and a change of the presentation matrix needs a long argument on minors"}
 Let the columns of an $n \times k$ matrix $A$ generate the relations $K$ of $m_1, \dots, m_n$. Then $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ for $0 \leq j < n$. For matrices $B$ and $C$, $I_r(BC) \subseteq I_r(B)$, and $I_r(PB) = I_r(B)$ for each invertible $P$.
 :::
 
@@ -25,7 +25,7 @@ Each column of an $r \times r$ submatrix of $BC$ is a combination of columns of 
 
 ## The ideals do not depend on the generators
 
-::: theorem thm:talg-fitting-invariant (Fitting ideals are invariants)
+::: theorem thm:talg-fitting-invariant (Fitting ideals are invariants) {lean="none: the proof rests on the lemma on the minors of a presentation matrix, which is not in Lean yet"}
 Let $M$ be a finitely generated module. The ideals $\operatorname{Fitt}_j(M)$ do not depend on the choice of the generators. Isomorphic modules have the same Fitting ideals.
 :::
 
@@ -39,7 +39,7 @@ For two sets of generators, add the second set to the first one element at a tim
 
 If $M$ has $j$ generators, then $\operatorname{Fitt}_j(M) = R$. So $\operatorname{Fitt}_j(M) \neq R$ means that $M$ needs more than $j$ generators. Let $\operatorname{Ann}(M) = \{r \in R : rM = 0\}$.
 
-::: proposition prop:talg-fitting-annihilator (The ideal $\operatorname{Fitt}_0$ kills the module)
+::: proposition prop:talg-fitting-annihilator (The ideal $\operatorname{Fitt}_0$ kills the module) {lean="none: the proof rests on the lemma on the minors of a presentation matrix, which is not in Lean yet"}
 For each finitely generated module $M$, $\operatorname{Fitt}_0(M) \subseteq \operatorname{Ann}(M)$.
 :::
 
@@ -69,7 +69,7 @@ Since $\operatorname{Fitt}_1(I) \neq R$, $I$ is not principal: this proves @prop
 
 ## Computing over the integers
 
-::: algorithm alg:talg-fitting (Fitting ideals over the integers)
+::: algorithm alg:talg-fitting (Fitting ideals over the integers) {lean="none: the proof that the method is correct rests on the lemma on the minors of a presentation matrix, which is not in Lean yet"}
 Input: an $n \times k$ integer matrix $A$. Output: integers $g_0, \dots, g_n \geq 0$ with $\operatorname{Fitt}_j(\mathbb{Z}^n / A\mathbb{Z}^k) = (g_j)$.
 
 1. for $j = 0, 1, \dots, n$:

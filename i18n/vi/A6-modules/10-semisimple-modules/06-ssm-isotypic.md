@@ -1,7 +1,7 @@
 ---
 title: Thành phần đẳng hình và đế
 source: content/A6-modules/10-semisimple-modules/06-ssm-isotypic.md
-source_hash: "00eecf73"
+source_hash: "ac243e55"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Vậy các thành phần đẳng hình không phụ thuộc vào cách phân tí
 
 Bội có thể tìm được mà không cần một cách phân tích. Đặt $D = \operatorname{End}_R(S)$. Các ánh xạ $S \to M$ tạo thành một không gian vectơ phải $\operatorname{Hom}_R(S, M)$ trên $D$, với $\varphi \cdot d = \varphi \circ d$.
 
-::: proposition prop:ssm-multiplicity (Bội như một số chiều)
+::: proposition prop:ssm-multiplicity (Bội như một số chiều) {lean="none: chứng minh cần Hom từ một tổng trực tiếp và bổ đề Schur trên một vành chia, một lập luận dài mà Lean chưa có"}
 Cho $M = S_1 \oplus \dots \oplus S_r$ với các $S_i$ đơn, và $S$ đơn với $D = \operatorname{End}_R(S)$. Khi đó $n_S = \dim_D \operatorname{Hom}_R(S, M)$.
 :::
 
@@ -71,7 +71,7 @@ Một môđun không nửa đơn vẫn có một môđun con nửa đơn lớn n
 
 Đế là nửa đơn theo chính định nghĩa của nó, và mọi môđun con nửa đơn đều nằm trong nó. Vậy $M$ nửa đơn khi và chỉ khi $\operatorname{soc}(M) = M$. Một ánh xạ $R$-tuyến tính $f : M \to N$ biến mỗi môđun con đơn thành $0$ hoặc thành một môđun con đơn, nên $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.
 
-::: proposition prop:ssm-socle-zn (Đế của một nhóm cyclic)
+::: proposition prop:ssm-socle-zn (Đế của một nhóm cyclic) {lean="none: chứng minh cần các nhóm con đơn của một nhóm cyclic hữu hạn, một lập luận dài mà Lean chưa có"}
 Cho $n \geq 2$, và cho $r$ là tích các số nguyên tố phân biệt chia hết $n$. Khi đó $\operatorname{soc}(\mathbb{Z}/n)$ là nhóm con sinh bởi $n/r$, và nó là nhóm cyclic cấp $r$. Vậy $\mathbb{Z}/n$ nửa đơn khi và chỉ khi $n$ không có ước chính phương. Tương tự, với một trường $k$ và $f \in k[x]$ khác hằng, $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$, trong đó $r$ là tích các nhân tử bất khả quy monic phân biệt của $f$.
 :::
 

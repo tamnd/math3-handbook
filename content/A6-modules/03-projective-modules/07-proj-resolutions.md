@@ -54,7 +54,7 @@ The tests resolve $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \mathbb{
 
 Over $R = k[x, y]$ the module $k = R/(x, y)$, on which $x$ and $y$ act as $0$, needs a longer resolution.
 
-::: theorem thm:proj-koszul (The Koszul resolution)
+::: theorem thm:proj-koszul (The Koszul resolution) {lean="none: exactness of the Koszul complex needs the complex and a long homotopy argument, which are not in Lean yet"}
 Let $R = k[x, y]$ with $k$ a field, and let $\varepsilon: R \to k$ send a polynomial to its constant term. The sequence
 $$ 0 \to R \xrightarrow{d_2} R^2 \xrightarrow{d_1} R \xrightarrow{\varepsilon} k \to 0, \qquad d_2(r) = \begin{pmatrix} -yr \\ xr \end{pmatrix}, \quad d_1\begin{pmatrix} a \\ b \end{pmatrix} = xa + yb , $$ {#eq:proj-koszul}
 is exact. So it is a free resolution of $k$ of length $2$.
@@ -74,7 +74,7 @@ The resolution @eq:proj-koszul is the case $n = 2$ of a general construction. Fo
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 where the hat marks the factor that is left out. For $n = 2$ it sends $e_1 \wedge e_2$ to $x_1e_2 - x_2e_1$ and $e_i$ to $x_i$, which is @eq:proj-koszul. For $R = k[x_1, \dots, x_n]$ the Koszul complex of $x_1, \dots, x_n$ is a free resolution of $k$ of length $n$. Hilbert proved that no module needs more [@hilbert1890].
 
-::: theorem thm:proj-syzygy (Hilbert's syzygy theorem)
+::: theorem thm:proj-syzygy (Hilbert's syzygy theorem) {lean="none: the Hilbert syzygy theorem is not in Mathlib"}
 Let $k$ be a field. Every finitely generated module over $k[x_1, \dots, x_n]$ has a free resolution of length at most $n$ by finitely generated free modules.
 :::
 
@@ -82,7 +82,7 @@ We state it without proof; A10 proves it.
 
 ## A resolution that never stops
 
-::: proposition prop:proj-periodic (A periodic resolution)
+::: proposition prop:proj-periodic (A periodic resolution) {lean="none: the periodic resolution needs an infinite complex and a proof that it is exact, which are not in Lean yet"}
 Let $k$ be a field, $R = k[x]/(x^2)$, and $\varepsilon: R \to k$, $a + bx \mapsto a$.
 
 1. The sequence $\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, with every map after $\varepsilon$ the multiplication by $x$, is a free resolution of $k$.

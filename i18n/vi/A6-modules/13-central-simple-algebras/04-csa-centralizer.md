@@ -1,7 +1,7 @@
 ---
 title: Định lý tâm hóa tử kép
 source: content/A6-modules/13-central-simple-algebras/04-csa-centralizer.md
-source_hash: "76bc665f"
+source_hash: "08f24719"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Tập $C_A(B)$ là một đại số con của $A$. Ngoài ra $C_A(A)$ là tâm 
 
 ## Định lý
 
-::: lemma lem:csa-centralizer-tensor (Tâm hóa tử trong một tích tensor)
+::: lemma lem:csa-centralizer-tensor (Tâm hóa tử trong một tích tensor) {lean="none: chứng minh cần một cơ sở của nhân tử trường và một lập luận theo tọa độ trong tích tensor, một lập luận dài mà Lean chưa có"}
 Cho $B$ là một đại số con của $A$, và cho $E$ là một đại số. Trong $A \otimes E$,
 $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 :::
@@ -32,7 +32,7 @@ $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 Vế phải nằm trong vế trái. Cho $z = \sum_t a_t \otimes e_t$ giao hoán với $B \otimes 1$, trong đó các $e_t$ độc lập tuyến tính. Với $b \in B$, $0 = \sum_t (ba_t - a_tb) \otimes e_t$, nên mỗi $ba_t = a_tb$ theo @thm:tnsm-free. Vậy mỗi $a_t \in C_A(B)$.
 :::
 
-::: theorem thm:csa-double-centralizer (Định lý tâm hóa tử kép)
+::: theorem thm:csa-double-centralizer (Định lý tâm hóa tử kép) {lean="none: định lý tâm hóa tử kép không có trong Mathlib"}
 Cho $A$ là đại số đơn tâm trên $k$, cho $B$ là một đại số con đơn của $A$, và đặt $C = C_A(B)$.
 
 1. $C$ đơn, và $\dim_k B \cdot \dim_k C = \dim_k A$.
@@ -58,7 +58,7 @@ Với phần 3, tâm của $C$ bây giờ là $k$. Theo @lem:csa-commuting, $b \
 
 Một trường con của $A$ là một đại số con đồng thời là một trường. Nó chứa $k$, vì nó là một đại số con.
 
-::: proposition prop:csa-maximal-subfield (Trường con tối đại)
+::: proposition prop:csa-maximal-subfield (Trường con tối đại) {lean="none: chứng minh dựa vào định lý tâm hóa tử kép, mà Lean chưa có"}
 Cho $A$ là đại số đơn tâm trên $k$ có bậc $n$, và cho $K$ là một trường con của $A$. Khi đó $[K : k] \leq n$, với dấu bằng đúng khi $C_A(K) = K$. Nếu $A = D$ là một đại số chia thì $K$ là một trường con tối đại của $D$ (một trường con không nằm trong trường con nào lớn hơn) đúng khi $[K : k] = n$.
 :::
 

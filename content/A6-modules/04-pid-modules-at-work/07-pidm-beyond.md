@@ -38,7 +38,7 @@ Over $\mathbb{Z}$ the second hypothesis matters. The rationals have no torsion, 
 
 The product $\mathbb{Z}^{\mathbb{N}}$ of countably many copies of $\mathbb{Z}$ is the group of all integer sequences, with the sum taken term by term. It has no torsion, and it contains the direct sum $\mathbb{Z}^{(\mathbb{N})}$ of the sequences with finitely many nonzero terms, which is free with the basis $e_0, e_1, e_2, \dots$ The product itself is not free. We state this without proof.
 
-::: theorem thm:pidm-baer-specker (Baer and Specker)
+::: theorem thm:pidm-baer-specker (Baer and Specker) {lean="none: the Baer-Specker theorem is not in Mathlib"}
 1. The group $\mathbb{Z}^{\mathbb{N}}$ is not a free abelian group [@baer1937].
 2. Every countable subgroup of $\mathbb{Z}^{\mathbb{N}}$ is free [@specker1950].
 3. Every homomorphism $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ is zero on the sequences that start with $N$ zeros, for some $N$. So $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$, by restriction to the $e_n$ [@specker1950].

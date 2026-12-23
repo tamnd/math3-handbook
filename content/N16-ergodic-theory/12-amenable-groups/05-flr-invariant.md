@@ -2,7 +2,7 @@
 title: Invariant measures
 ---
 
-Each continuous map of a compact metric space has an invariant probability measure (@prop:uqe-set). Now $\Gamma$ acts by homeomorphisms: each $g \in \Gamma$ has a homeomorphism $T_g$ of $X$, with $T_1 = \mathrm{id}$ and $T_gT_h = T_{gh}$. Is there a probability measure that all $T_g$ keep? Two maps need not have a common one.
+Each continuous map of a nonempty compact metric space has an invariant probability measure (@prop:uqe-set). Now $\Gamma$ acts by homeomorphisms: each $g \in \Gamma$ has a homeomorphism $T_g$ of $X$, with $T_1 = \mathrm{id}$ and $T_gT_h = T_{gh}$. Is there a probability measure that all $T_g$ keep? Two maps need not have a common one.
 
 ::: example ex:flr-no-common (Two maps with no common measure)
 Glue the ends $0$ and $1$ of $[0, 1]$ to get the circle $\mathbb{T}$. Let $R$ be the rotation $x \mapsto x + \alpha$ with an irrational $\alpha$, and let $h(x) = x^2$. This is a homeomorphism of the circle with the fixed point $0$, and it draws each other point to $0$. By @ex:uqe-square the invariant probability measures of $x^2$ on $[0, 1]$ are the mixtures of $\delta_0$ and $\delta_1$. On the circle these two are the same. So $\delta_0$ is the only invariant probability measure of $h$. But $R$ moves $\delta_0$ to $\delta_\alpha \ne \delta_0$.
@@ -24,7 +24,7 @@ So $\int f \circ T_h \, d\mu = \int f \, d\mu$ for all $f \in C(X)$ and $h \in \
 The function $\Phi(x) = \sum_{s \in K} \big( x_s(s) - x_s(1) \big)$ is continuous on $Z$. On the orbit it is $\Phi(T_hy) = \sum_s (\varphi_s(sh) - \varphi_s(h)) \ge \delta$. So $\Phi \ge \delta$ on $Y$. Suppose that $\mu$ is an invariant probability measure on $Y$, and let $e_s(x) = x_s(1)$. Then $x_s(s) = e_s(T_sx)$, so $\int \Phi \, d\mu = \sum_s \big( \int e_s \circ T_s \, d\mu - \int e_s \, d\mu \big) = 0$. This contradicts $\Phi \ge \delta$.
 :::
 
-By @cor:flr-abelian commuting homeomorphisms $T_1, \dots, T_d$ of a compact metric space have a common invariant probability measure. And @ex:flr-no-common gives a second proof that the free group is not amenable: put $R$ for $a$ and $h$ for $b$ in each reduced word.
+By @cor:flr-abelian commuting homeomorphisms $T_1, \dots, T_d$ of a nonempty compact metric space have a common invariant probability measure. And @ex:flr-no-common gives a second proof that the free group is not amenable: put $R$ for $a$ and $h$ for $b$ in each reduced word.
 
 The first part of the proof shows more: each limit of averages over a Følner sequence, from any starting point, is an invariant measure. If there is only one, then all averages converge to the same number (@exr:flr-uniform).
 
