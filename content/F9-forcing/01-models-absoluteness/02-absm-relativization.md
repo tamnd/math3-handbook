@@ -94,13 +94,13 @@ Let $T$ be ZFC, and let $S$ be ZFC with the axiom of infinity replaced by its ne
 In the same way $V_{\omega + \omega}$ shows that the other axioms do not prove replacement (@prop:cum-zermelo-model). To be exact, we should name one false case of replacement, and we do it: the case of the map $n \mapsto \omega + n$ for $n \in \omega$.
 :::
 
-The volume has three uses of this method. In Section 1.6, $N$ is the class of the well-founded sets, and $S$ adds the axiom of foundation. In Chapter 2, $N$ is the constructible universe $\mathbf{L}$. An [[inner-model|inner model]] is a transitive class that contains all ordinals and satisfies ZF, and both classes will be of this kind.
+The volume has three uses of this method. In Section 1.6, $N$ is the class of the well-founded sets, and $S$ adds the axiom of foundation. In Chapter 2, $N$ is the constructible universe $\mathbf{L}$. That class is of the following kind.
 
 ::: definition def:absm-inner-model (Inner model)
 An **inner model** is a transitive class $N$ with $\mathbf{Ord} \subseteq N$ such that each axiom of ZF is true in $N$.
 :::
 
-"Each axiom of ZF is true in $N$" is a scheme here, by the first of the two meanings above. The smallest example of the definition is $\mathbf{L}$, as Section 2.5 proves, and the largest one is $\mathbf{V}$. An inner model cannot be used for the negation of CH, as Section 4.2 explains. For that we need the third use of the method, in which $N$ is replaced by a countable set.
+"Each axiom of ZF is true in $N$" is a scheme here, by the first of the two meanings above. The smallest example of the definition is $\mathbf{L}$, as Section 2.5 proves, and the largest one is $\mathbf{V}$. Inner models cannot be used for the negation of CH. If $\mathbf{V} = \mathbf{L}$, then $\mathbf{V}$ is the only inner model, and CH is true in it. So ZFC does not prove that some inner model satisfies the negation of CH, unless ZFC is inconsistent. For that we need the third use of the method, in which $N$ is replaced by an extension of a countable set.
 
 ::: check chk:absm-relativization
 1. Write out $\varphi^M$ for the formula $\varphi$: $\exists y\, \forall z\, (z \in y \leftrightarrow z \subseteq x)$. Write out the sign $\subseteq$ first.
