@@ -1,0 +1,12 @@
+key: faudreesimonovits1983
+type: article
+authors: [R. J. Faudree, M. Simonovits]
+title: On a class of degenerate extremal graph problems
+journal: Combinatorica
+volume: 3
+number: 1
+year: 1983
+pages: 83-93
+doi: 10.1007/BF02579343
+open: false
+note: Proves the upper bound of the order n^{1+1/k} for graphs that consist of paths of length k between two vertices.

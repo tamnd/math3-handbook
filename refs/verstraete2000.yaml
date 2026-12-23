@@ -1,0 +1,12 @@
+key: verstraete2000
+type: article
+authors: [Jacques Verstraëte]
+title: On arithmetic progressions of cycle lengths in graphs
+journal: Combinatorics, Probability and Computing
+volume: 9
+number: 4
+year: 2000
+pages: 369-373
+doi: 10.1017/S0963548300004478
+open: false
+note: Finds cycles of many consecutive even lengths in a graph with a large average degree, by paths between the two parts of a cycle with a chord.
