@@ -12,7 +12,7 @@ Số $\pi$ bằng $3$ cộng một phân số có tử số $1$. Mẫu số củ
 Các cột: tỉ lệ của các chữ số từ $1$ đến $10$ trong $1000$ chữ số đầu tiên của liên phân số của $\pi$ sau chữ số $3$. Các chấm: luật Gauss.
 :::
 
-Các chữ số đến từ một ánh xạ $G$ của khoảng đơn vị. Ánh xạ $G$ không bảo toàn độ dài. Nó bảo toàn một độ đo có mật độ $\frac{1}{(1 + x) \log 2}$, và nó là ergodic. Vậy định lý ergodic cho ta tỉ lệ của mỗi chữ số và tốc độ tăng của các mẫu số, với hầu mọi số. Nó cũng cho ta số các chữ số mà $n$ chữ số thập phân xác định. Về một số cho trước như $\pi$ thì định lý không nói gì.
+Các chữ số đến từ một ánh xạ $G$ của khoảng đơn vị. Ánh xạ $G$ không bảo toàn độ dài. Nó bảo toàn một độ đo có mật độ $\frac{1}{(1 + x) \log 2}$, và nó là ergodic. Vậy với hầu mọi số, định lý ergodic cho ta tỉ lệ của mỗi chữ số và tốc độ tăng của các mẫu số. Cũng với hầu mọi số, nó cho ta số các chữ số mà $n$ chữ số thập phân xác định. Về một số cho trước như $\pi$ thì định lý không nói gì.
 
 ## Mục tiêu
 

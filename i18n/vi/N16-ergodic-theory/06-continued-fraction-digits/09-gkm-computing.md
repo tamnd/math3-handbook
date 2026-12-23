@@ -14,7 +14,7 @@ Giả sử $x$ là số vô tỉ và $\frac uv < x < \frac wz$. Khi đó $\frac 
 Đầu vào: các số nguyên $0 \le a < d$. Đầu ra: mọi chữ số mà các số vô tỉ $x$ với $\frac ad < x < \frac{a+1}{d}$ có chung.
 
 1. Đặt $(u, v) = (a, d)$ và $(w, z) = (a + 1, d)$.
-2. Nếu $u = 0$, dừng lại. Cho $k = \lfloor z / w \rfloor$ và $l = \lfloor (v - 1) / u \rfloor$. Nếu $k \ne l$, dừng lại.
+2. Nếu $u = 0$, dừng lại. Đặt $k = \lfloor z / w \rfloor$ và $l = \lfloor (v - 1) / u \rfloor$. Nếu $k \ne l$, dừng lại.
 3. Đưa ra $k$. Thay $(u, v)$ bằng $(z - k w, w)$ và $(w, z)$ bằng $(v - k u, u)$, cả hai cùng một lúc. Quay lại bước 2.
 :::
 
@@ -51,7 +51,7 @@ Với $5$ chữ số thập phân ta biết rằng $0.14159 < x < 0.14160$, và 
 
 ## Phân phối của các lần lặp
 
-Cho $\Phi_n(t) = m \{ x : G^n x < t \}$. Vậy $\Phi_0(t) = t$, và các nghịch ảnh của $[0, t)$ cho
+Đặt $\Phi_n(t) = m \{ x : G^n x < t \}$. Vậy $\Phi_0(t) = t$, và các nghịch ảnh của $[0, t)$ cho
 $$ \Phi_{n+1}(t) = \sum_{k \ge 1} \Big( \Phi_n \Big( \frac1k \Big) - \Phi_n \Big( \frac{1}{k + t} \Big) \Big) . $$ {#eq:gkm-law-step}
 Ta lưu các giá trị của $\Phi_n$ trên một lưới và nội suy bằng các đa thức bậc ba. Ta cộng $K$ số hạng đầu tiên. Một tích phân thay cho tổng trên $k > K$. Đó là tích phân của $\Phi_n(\frac1s)$ trên $K + \frac12 < s < K + \frac12 + t$, khoảng $t \, \Phi_n \big( \frac{1}{K + 1/2 + t/2} \big)$.
 

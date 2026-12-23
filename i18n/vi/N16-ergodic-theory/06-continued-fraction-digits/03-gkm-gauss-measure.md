@@ -38,7 +38,7 @@ Các nhánh đầu tiên của $G$ với $E = [0.4, 0.7]$ trên trục tung và 
 Chứng minh trên kiểm tra mật độ, nhưng nó không nói làm thế nào để tìm ra mật độ ấy. Ánh xạ $G$ quên chữ số đầu tiên. Ta hãy lưu các chữ số mà nó quên vào một tọa độ thứ hai $y$: khi $x$ trở thành $Gx$, thì $y$ nhận chữ số đầu tiên mới $a_1(x)$.
 
 ::: proposition prop:gkm-extension (Mở rộng tự nhiên của phép biến đổi Gauss)
-Trên $X \times X$ cho
+Trên $X \times X$, đặt
 $$ \widehat{G}(x, y) = \Big( Gx, \ \frac{1}{a_1(x) + y} \Big) , \qquad \widehat\mu(E) = \frac{1}{\log 2} \iint_E \frac{dx \, dy}{(1 + xy)^2} . $$ {#eq:gkm-extension}
 
 1. Ánh xạ $\widehat{G}$ là một song ánh từ $X \times X$ lên chính nó, và nó bảo toàn độ đo xác suất $\widehat\mu$.
@@ -49,7 +49,7 @@ $$ \widehat{G}(x, y) = \Big( Gx, \ \frac{1}{a_1(x) + y} \Big) , \qquad \widehat\
 ::: proof
 1. Một điểm $(u, v) \in X \times X$ có đúng một nghịch ảnh: $a_1(x)$ phải là $k = a_1(v)$, và khi đó $y = \frac1v - k$ và $x = \frac{1}{k + u}$. Trên dải $a_1(x) = k$ ta có $u = \frac1x - k$ và $v = \frac{1}{k + y}$. Vậy định thức Jacobi có giá trị tuyệt đối $x^{-2} (k + y)^{-2}$, và $1 + uv = \frac{1/x + y}{k + y} = \frac{1 + xy}{x (k + y)}$. Vậy $(1 + uv)^{-2} \, du \, dv = (1 + xy)^{-2} \, dx \, dy$. Theo phép đổi biến (@thm:cvar-change-of-variables) $\widehat{G}$ bảo toàn $\widehat\mu$ trên mỗi dải. Các ảnh của các dải rời nhau, và chúng lấp đầy $X \times X$.
 2. Với $0 < x < 1$ ta có $\int_0^1 \frac{dy}{(1 + xy)^2} = \frac1x \big( 1 - \frac{1}{1 + x} \big) = \frac{1}{1 + x}$. Vậy ảnh này có mật độ của $\mu$, và $\widehat\mu$ là một độ đo xác suất.
-3. Một điểm của mở rộng tự nhiên trong @thm:mps-natural-extension là một lịch sử $(x_0, x_1, \dots)$ trong $X$ với $G x_{i+1} = x_i$. Đưa $(x, y)$ tới lịch sử gồm các tọa độ thứ nhất của $\widehat{G}^{-i}(x, y)$. Với $y = [0; b_1, b_2, \dots]$ lịch sử này là $x_0 = x$ và $x_i = [0; b_i, \dots, b_1, a_1, a_2, \dots]$. Vậy ánh xạ này là đơn ánh, và nó là toàn ánh, vì $b_i = a_1(x_i)$ đọc được từ lịch sử. Nó đo được, và ánh xạ ngược của nó cũng vậy, vì $y$ là giới hạn của các số $[0; a_1(x_1), \dots, a_1(x_n)]$. Nó chuyển $\widehat{G}$ thành ánh xạ của mở rộng tự nhiên. Với mỗi $n$ tọa độ $x_n$ có phân phối $\mu$, theo phần 1 và phần 2. Theo phần 1 của @thm:mps-natural-extension chỉ có một độ đo xác suất như vậy.
+3. Một điểm của mở rộng tự nhiên trong @thm:mps-natural-extension là một lịch sử $(x_0, x_1, \dots)$ trong $X$ với $G x_{i+1} = x_i$. Đưa $(x, y)$ tới lịch sử gồm các tọa độ thứ nhất của $\widehat{G}^{-i}(x, y)$. Với $y = [0; b_1, b_2, \dots]$ lịch sử này là $x_0 = x$ và $x_i = [0; b_i, \dots, b_1, a_1, a_2, \dots]$. Vậy ánh xạ này là đơn ánh, và nó là toàn ánh, vì $b_i = a_1(x_i)$ đọc được từ lịch sử. Nó đo được, và ánh xạ ngược của nó cũng vậy, vì $y$ là giới hạn của các số $[0; a_1(x_1), \dots, a_1(x_n)]$. Nó chuyển $\widehat{G}$ thành ánh xạ của mở rộng tự nhiên. Với mỗi $n$, tọa độ $x_n$ có phân phối $\mu$, theo phần 1 và phần 2. Theo phần 1 của @thm:mps-natural-extension chỉ có một độ đo xác suất như vậy.
 :::
 
 Mật độ $(1 + xy)^{-2}$ đối xứng theo $x$ và $y$. Vậy các chữ số có cùng phân phối khi ta đọc chúng từ phải sang trái.

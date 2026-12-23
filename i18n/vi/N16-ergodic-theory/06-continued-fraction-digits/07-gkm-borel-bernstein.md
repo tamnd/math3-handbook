@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong $430$ chữ số đầu tiên của $\pi$ chữ số lớn nhất là $436$. Sau đó đến $a_{431} = 20776$. Nếu các chữ số độc lập, hai bổ đề Borel-Cantelli sẽ cho biết những cận $b_n$ nào bị vượt qua vô hạn lần. Chúng không độc lập, và @eq:gkm-quasi phải giúp ta.
+Trong $430$ chữ số đầu tiên của $\pi$, chữ số lớn nhất là $436$. Sau đó đến $a_{431} = 20776$. Nếu các chữ số độc lập thì hai bổ đề Borel-Cantelli sẽ cho biết những cận $b_n$ nào bị vượt qua vô hạn lần. Chúng không độc lập, nên ta phải dùng @eq:gkm-quasi thay cho tính độc lập.
 
-::: theorem thm:gkm-borel-bernstein (Định lý Borel và Bernstein)
+::: theorem thm:gkm-borel-bernstein (Định lý Borel-Bernstein)
 Cho $b_1, b_2, \dots \ge 1$ là các số thực.
 
 1. Nếu $\sum \frac{1}{b_n} < \infty$, thì với hầu mọi $x$ ta có $a_n(x) \ge b_n$ chỉ với hữu hạn $n$.
@@ -48,12 +48,12 @@ $$ \Big\lvert x - \frac pq \Big\rvert < \frac{\psi(q)}{q} . $$ {#eq:gkm-approx}
 Dịch $x$ đi một số nguyên chỉ làm thay đổi $p$. Vậy cho $x \in (0, 1)$.
 
 1. Gọi $E_q$ là tập các $x \in (0, 1)$ mà với chúng có một $p$ thỏa mãn @eq:gkm-approx. Khi đó số nguyên $p$ gần $qx$ nhất cũng thỏa mãn, và $0 \le p \le q$. Vậy $m(E_q) \le (q + 1) \frac{2 \psi(q)}{q} \le 4 \psi(q)$. Theo @prop:mct-borel-cantelli hầu mọi $x$ chỉ thuộc hữu hạn tập $E_q$. Với mỗi $q$ chỉ có hữu hạn $p$ có thể.
-2. Cho $\phi(q) = q \psi(q)$, một dãy không tăng. Khi đó $\psi(q)$ cũng không tăng. Vậy tiêu chuẩn cô đọng (@prop:ser-condensation) cho $\sum_j \phi(2^j) = \sum_j 2^j \psi(2^j) = \infty$. Vì $\phi(2^{2n}) + \phi(2^{2n+1}) \le 2 \phi(4^n)$, ta cũng có $\sum_n \phi(4^n) = \infty$. Cho $b_{n+1} = \max(1, 1 / \phi(4^n))$. Khi đó $\sum \frac{1}{b_{n+1}} = \sum \min(1, \phi(4^n)) = \infty$. Theo @thm:gkm-borel-bernstein hầu mọi $x$ có $a_{n+1} \ge b_{n+1}$ với vô hạn $n$. Theo @thm:gkm-levy nó cũng có $q_n \le 4^n$ với mọi $n$ đủ lớn, vì $\frac{\pi^2}{12 \log 2} < \log 4$. Với $x$ và $n$ như vậy ta được $a_{n+1} \ge \frac{1}{\phi(4^n)} \ge \frac{1}{\phi(q_n)}$, và @eq:gkm-error cho
+2. Đặt $\phi(q) = q \psi(q)$, một dãy không tăng. Khi đó $\psi(q)$ cũng không tăng. Vậy tiêu chuẩn cô đọng (@prop:ser-condensation) cho $\sum_j \phi(2^j) = \sum_j 2^j \psi(2^j) = \infty$. Vì $\phi(2^{2n}) + \phi(2^{2n+1}) \le 2 \phi(4^n)$, ta cũng có $\sum_n \phi(4^n) = \infty$. Đặt $b_{n+1} = \max(1, 1 / \phi(4^n))$. Khi đó $\sum \frac{1}{b_{n+1}} = \sum \min(1, \phi(4^n)) = \infty$. Theo @thm:gkm-borel-bernstein hầu mọi $x$ có $a_{n+1} \ge b_{n+1}$ với vô hạn $n$. Theo @thm:gkm-levy nó cũng có $q_n \le 4^n$ với mọi $n$ đủ lớn, vì $\frac{\pi^2}{12 \log 2} < \log 4$. Với $x$ và $n$ như vậy ta được $a_{n+1} \ge \frac{1}{\phi(4^n)} \ge \frac{1}{\phi(q_n)}$, và @eq:gkm-error cho
 $$ \Big\lvert x - \frac{p_n}{q_n} \Big\rvert < \frac{1}{a_{n+1} q_n^2} \le \frac{\phi(q_n)}{q_n^2} = \frac{\psi(q_n)}{q_n} . $$
 Các phân số hội tụ là các phân số khác nhau, nên có vô hạn phân số như vậy.
 :::
 
-Với $\psi(q) = \frac{1}{q \log q}$ khi $q \ge 2$ chuỗi phân kỳ, và với $\frac{1}{q (\log q)^2}$ chuỗi hội tụ.
+Với $\psi(q) = \frac{1}{q \log q}$ khi $q \ge 2$, chuỗi phân kỳ, còn với $\frac{1}{q (\log q)^2}$ thì chuỗi hội tụ.
 
 Nếu $q \psi(q) \le \frac12$ với mọi $q$, thì mọi nghiệm của @eq:gkm-approx là phân số hội tụ. Đây là bổ đề tiếp theo, mà Mục 6.8 cũng cần.
 

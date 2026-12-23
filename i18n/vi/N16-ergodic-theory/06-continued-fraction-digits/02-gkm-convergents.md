@@ -25,10 +25,10 @@ $$ \frac{1}{(a_{n+1} + 2) \, q_n^2} \le \frac{1}{q_n (q_n + q_{n+1})} < \Big\lve
 :::
 
 ::: proof
-1. Mỗi nhân tử trong @eq:gkm-matrix có định thức $-1$, và định thức của một tích là tích của các định thức. Một ước chung của $p_n$ và $q_n$ chia hết $(-1)^n$.
+1. Mỗi nhân tử trong @eq:gkm-matrix có định thức $-1$, và định thức của một tích là tích của các định thức. Mỗi ước chung của $p_n$ và $q_n$ đều là ước của $(-1)^n$.
 2. Áp dụng $n$ ánh xạ này cho $t = G^n x$. Đây là @eq:gkm-expansion.
 3. Ta có $q_1 = a_1 \ge 1 = F_2$ và $q_0 = F_1$, còn $p_1 = 1 = F_1$ và $p_2 = a_2 \ge F_2$. Vậy @eq:gkm-recurrence cho hai cận này bằng quy nạp. Trong @eq:gkm-matrix các nhân tử sau nhân tử đầu tiên cho ma trận của $Gx$ với $n - 1$ chữ số. Nhân tử đầu tiên chép hàng thứ hai của ma trận ấy vào hàng thứ nhất. Vậy $p_n(x) = q_{n-1}(Gx)$.
-4. Cho $t = G^n x$ và $t' = G^{n+1}x$, nên $\frac1t = a_{n+1} + t'$ với $0 < t' < 1$. Theo phần 2 và phần 1 ta có
+4. Đặt $t = G^n x$ và $t' = G^{n+1}x$. Khi đó $\frac1t = a_{n+1} + t'$ với $0 < t' < 1$. Theo phần 2 và phần 1 ta có
 $$ x - \frac{p_n}{q_n} = \frac{(p_{n-1} q_n - p_n q_{n-1}) \, t}{q_n (q_n + q_{n-1} t)} = \frac{(-1)^n}{q_n \big( \frac{q_n}{t} + q_{n-1} \big)} = \frac{(-1)^n}{q_n (q_{n+1} + q_n t')} . $$
 Điều này cho dấu và hai cận bên trong. Các cận bên ngoài suy ra từ $a_{n+1} q_n \le q_{n+1} \le (a_{n+1} + 1) q_n$.
 :::
@@ -41,7 +41,7 @@ Chứng minh của phần 1 và của hai cận trong phần 3 chỉ dùng các 
 Cho $w = (a_1, \dots, a_n)$ là một từ gồm các số nguyên dương. Khoảng $I(w)$ của nó, một *khoảng hạng* $n$, là tập các $x \in (0, 1)$ có $n$ chữ số đầu tiên tồn tại và bằng $a_1, \dots, a_n$. Với $x \in X$ ta viết $I_n(x)$ cho khoảng hạng $n$ chứa $x$. Theo quy ước, khoảng hạng $0$ duy nhất là $[0, 1)$.
 :::
 
-Cho $\psi_w(t) = \dfrac{p_n + p_{n-1} t}{q_n + q_{n-1} t}$ với $0 \le t \le 1$. Đây là nhánh ngược của $G^n$ ứng với từ $w$.
+Đặt $\psi_w(t) = \dfrac{p_n + p_{n-1} t}{q_n + q_{n-1} t}$ với $0 \le t \le 1$. Đây là nhánh ngược của $G^n$ ứng với từ $w$.
 
 ::: proposition prop:gkm-cylinder (Khoảng của n chữ số)
 Cho $w = (a_1, \dots, a_n)$ với $n \ge 1$.
@@ -54,7 +54,7 @@ $$ m(I(w)) = \frac{1}{q_n (q_n + q_{n-1})} , \qquad \text{nên} \qquad \frac{1}{
 :::
 
 ::: proof
-Cho $0 < t < 1$. Điểm $\frac{1}{a_n + t}$ nằm trong $(0, 1)$, chữ số đầu tiên của nó là $a_n$, và $G$ đưa nó tới $t$. Lặp lại điều này với $a_{n-1}, \dots, a_1$. Vậy $\psi_w(t)$ nằm trong $I(w)$ và $G^n(\psi_w(t)) = t$. Theo cùng cách đó $\psi_w(0) \in I(w)$ nếu $a_n \ge 2$. Ngược lại, cho $x \in I(w)$ và $t = G^n x \in [0, 1)$. Khi đó $x = \frac{1}{a_1 + Gx}$ và cứ thế tiếp tục, nên $x = \psi_w(t)$. Nếu $a_n = 1$ thì $t \ne 0$, vì $t = 0$ cho $G^{n-1}x = \frac{1}{a_n} = 1$, một số không nằm trong $[0, 1)$.
+Cho $0 < t < 1$. Điểm $\frac{1}{a_n + t}$ nằm trong $(0, 1)$, chữ số đầu tiên của nó là $a_n$, và $G$ đưa nó tới $t$. Lặp lại điều này với $a_{n-1}, \dots, a_1$. Vậy $\psi_w(t)$ nằm trong $I(w)$ và $G^n(\psi_w(t)) = t$. Theo cùng cách đó $\psi_w(0) \in I(w)$ nếu $a_n \ge 2$. Ngược lại, cho $x \in I(w)$ và $t = G^n x \in [0, 1)$. Khi đó $x = \frac{1}{a_1 + Gx}$ và cứ thế tiếp tục, nên $x = \psi_w(t)$. Nếu $a_n = 1$ thì $t \ne 0$, vì $t = 0$ cho $G^{n-1}x = \frac{1}{a_n} = 1$, và giá trị này không thuộc $[0, 1)$.
 
 Đạo hàm của $\psi_w$ có tử số $p_{n-1} q_n - p_n q_{n-1} = (-1)^n$, và điều này cho @eq:gkm-derivative. Vậy $\psi_w$ đơn điệu, và $I(w)$ là $\psi_w((0, 1))$, có hoặc không có đầu mút $\psi_w(0) = \frac{p_n}{q_n}$. Đầu mút kia là $\psi_w(1)$. Hiệu của hai đầu mút có tử số $p_{n-1} q_n - p_n q_{n-1}$ và mẫu số $q_n (q_n + q_{n-1})$. Cuối cùng, $0 \le q_{n-1} \le q_n$.
 :::
@@ -85,5 +85,5 @@ Vậy các khoảng của mọi hạng sinh ra các tập Borel của $X$.
 
 ::: check chk:gkm-convergents
 1. Tính $p_n$ và $q_n$ với các chữ số $7, 15, 1$. Bạn được phân số quen thuộc nào sau khi cộng thêm $3$?
-2. Tìm $I(2, 1)$ và độ dài của nó. Có đầu mút nào của nó thuộc nó không?
+2. Tìm $I(2, 1)$ và độ dài của nó. Khoảng này có chứa đầu mút nào của nó không?
 :::

@@ -13,7 +13,7 @@ Các chữ số của $e - 2$ là $1, 2, 1, \ 1, 4, 1, \ 1, 6, 1, \dots$ [@euler
 :::
 
 ::: definition def:gkm-badly-approximable (Số xấp xỉ kém)
-Một số vô tỉ $x$ là một **số xấp xỉ kém** nếu có một $c > 0$ với $\lvert x - \frac pq \rvert \ge \frac{c}{q^2}$ với mọi phân số $\frac pq$.
+Một số vô tỉ $x$ là một **số xấp xỉ kém** nếu có một $c > 0$ sao cho $\lvert x - \frac pq \rvert \ge \frac{c}{q^2}$ với mọi phân số $\frac pq$.
 :::
 
 ::: proposition prop:gkm-badly-approximable (Các chữ số bị chặn)

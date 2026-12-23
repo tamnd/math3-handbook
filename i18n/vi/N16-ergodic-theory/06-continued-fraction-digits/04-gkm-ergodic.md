@@ -9,7 +9,7 @@ reviewed_by: ""
 Ánh xạ nhân đôi là ergodic vì $T^n$ kéo giãn đều mỗi khoảng nhị phân ra toàn bộ không gian. Các nhánh của $G^n$ không thẳng. Nhưng chúng chỉ cong một ít, và độ cong này không tăng theo $n$.
 
 ::: definition def:gkm-distortion (Độ méo bị chặn)
-Cho $T$ là một ánh xạ của một khoảng, và cho $C \ge 1$. Các lần lặp của $T$ có **độ méo bị chặn** với hằng số $C$ nếu $\lvert (T^n)'(x) \rvert \le C \, \lvert (T^n)'(x') \rvert$ với mọi $x, x'$ trong phần trong của $J$. Điều này phải đúng, với cùng một hằng số, cho mỗi $n \ge 1$ và mỗi khoảng $J$ mà trên đó $T^n$ là một nhánh.
+Cho $T$ là một ánh xạ của một khoảng, và cho $C \ge 1$. Xét mỗi $n \ge 1$ và mỗi khoảng $J$ mà trên đó $T^n$ là một nhánh. Các lần lặp của $T$ có **độ méo bị chặn** với hằng số $C$ nếu trong mọi trường hợp ấy $\lvert (T^n)'(x) \rvert \le C \, \lvert (T^n)'(x') \rvert$ với mọi $x, x'$ trong phần trong của $J$.
 :::
 
 ::: lemma lem:gkm-distortion (Độ méo của phép biến đổi Gauss)
@@ -48,11 +48,11 @@ Cho $C = (0, 1) \setminus B$ và $\varepsilon > 0$. Theo @thm:omeas-regularity c
 Mục 6.6 chứng minh rằng hệ này thậm chí là hệ trộn (@cor:gkm-mixing).
 
 ::: corollary cor:gkm-unique (Chỉ có một mật độ bất biến)
-Cho $\nu$ là một độ đo xác suất trên $[0, 1)$ với $\nu(G^{-1}E) = \nu(E)$ với mỗi tập Borel $E$, và giả sử $\nu$ có mật độ đối với $m$. Khi đó $\nu = \mu$.
+Cho $\nu$ là một độ đo xác suất trên $[0, 1)$ sao cho $\nu(G^{-1}E) = \nu(E)$ với mỗi tập Borel $E$, và giả sử $\nu$ có mật độ đối với $m$. Khi đó $\nu = \mu$.
 :::
 
 ::: proof
-Cho $E$ là một tập Borel. Theo @cor:bkh-time-space các trung bình $\frac1N \sum_{n < N} 1_E(G^n x)$ dần tới $\mu(E)$ bên ngoài một tập $Z$ với $m(Z) = 0$. Vì $\nu$ có mật độ, $\nu(Z) = 0$. Tích phân của mỗi trung bình đối với $\nu$ là $\nu(E)$, và các trung bình này nhiều nhất là $1$. Vậy $\nu(E) = \mu(E)$ theo định lý hội tụ bị trội (@thm:mct-dominated).
+Cho $E$ là một tập Borel. Theo @cor:bkh-time-space các trung bình $\frac1N \sum_{n < N} 1_E(G^n x)$ dần tới $\mu(E)$ bên ngoài một tập $Z$ với $m(Z) = 0$. Vì $\nu$ có mật độ nên $\nu(Z) = 0$. Tích phân của mỗi trung bình đối với $\nu$ là $\nu(E)$, và các trung bình này nhiều nhất là $1$. Vậy $\nu(E) = \mu(E)$ theo định lý hội tụ bị trội (@thm:mct-dominated).
 :::
 
 Có những độ đo xác suất bất biến khác không có mật độ, chẳng hạn khối lượng điểm tại $[0; 1, 1, 1, \dots]$.

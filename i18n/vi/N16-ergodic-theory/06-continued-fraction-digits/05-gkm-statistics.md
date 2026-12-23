@@ -31,7 +31,7 @@ Cặp $(1, 1)$ có tần suất $\mu(I(1, 1)) = \log_2 \frac{10}{9} = 0.1520$ (@
 ## Trung bình của các chữ số
 
 ::: theorem thm:gkm-khinchin (Hằng số Khinchin)
-Với hầu mọi $x$ trung bình nhân của $n$ chữ số đầu tiên hội tụ, và
+Với hầu mọi $x$, trung bình nhân của $n$ chữ số đầu tiên hội tụ, và
 $$ (a_1 a_2 \cdots a_n)^{1/n} \to K_0 = \prod_{k=1}^\infty \Big( 1 + \frac{1}{k(k+2)} \Big)^{\log_2 k} = 2.685452\dots $$ {#eq:gkm-khinchin}
 Số $K_0$ là **hằng số Khinchin**.
 :::
@@ -40,7 +40,7 @@ Số $K_0$ là **hằng số Khinchin**.
 Lôgarit của vế trái là trung bình của $f(x) = \log a_1(x)$ dọc theo quỹ đạo của $x$. Ta có $f \ge 0$, và $\int f \, d\mu = \sum_k c_k \log k \le \frac{1}{\log 2} \sum_k \frac{\log k}{k^2} < \infty$. Vậy $f$ khả tích, và các trung bình dần tới $\int f \, d\mu = \log K_0$ với hầu mọi $x$.
 :::
 
-Trung bình cộng thì khác. Ở đây $f = a_1$, và $\sum_k k \, c_k = \infty$, vì $k^2 c_k \to \frac{1}{\log 2}$. Vậy @thm:bkh-birkhoff không áp dụng được cho $a_1$, nhưng nó áp dụng được cho $\min(a_1, K)$ với mỗi $K$. Điều này cho thấy trung bình cộng dần tới $\infty$ với hầu mọi $x$ (@exr:gkm-arithmetic). Với $1000$ chữ số đầu tiên của $\pi$ trung bình nhân là $2.663$ và trung bình cộng là $28.1$. Chữ số $a_{431} = 20776$ góp $20.8$ vào con số $28.1$ ấy.
+Trung bình cộng thì khác. Ở đây $f = a_1$, và $\sum_k k \, c_k = \infty$, vì $k^2 c_k \to \frac{1}{\log 2}$. Vậy @thm:bkh-birkhoff không áp dụng được cho $a_1$, nhưng nó áp dụng được cho $\min(a_1, K)$ với mỗi $K$. Điều này cho thấy trung bình cộng dần tới $\infty$ với hầu mọi $x$ (@exr:gkm-arithmetic). Với $1000$ chữ số đầu tiên của $\pi$, trung bình nhân là $2.663$ và trung bình cộng là $28.1$. Chữ số $a_{431} = 20776$ góp $20.8$ vào con số $28.1$ ấy.
 
 ## Sự tăng của các mẫu số
 
@@ -86,13 +86,13 @@ $$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.9702\dots $$ {#eq:gkm
 :::
 
 ::: proof
-Đặt $\eta = \frac{\pi^2}{6 \log 2}$ và cho $x \in X$ thỏa mãn @eq:gkm-levy. Với mỗi $d$ điểm $x$ nằm bên trong $I_d(x)$, và $J_n(x)$ co lại về $x$. Vậy $d_n(x) \to \infty$.
+Đặt $\eta = \frac{\pi^2}{6 \log 2}$ và cho $x \in X$ thỏa mãn @eq:gkm-levy. Với mỗi $d$, điểm $x$ nằm bên trong $I_d(x)$, và $J_n(x)$ co lại về $x$. Vậy $d_n(x) \to \infty$.
 
 *Cận trên.* Với $d = d_n(x)$ ta có $10^{-n} = m(J_n(x)) \le m(I_d(x))$. Vậy $\frac{n \log 10}{d} \ge -\frac1d \log m(I_d(x)) \to \eta$, và $\limsup \frac{d_n}{n} \le \frac{\log 10}{\eta}$.
 
 *Cận dưới.* Ngay cả một khoảng ngắn $J_n(x)$ cũng có thể vượt qua một đầu mút của $I_d(x)$. Điều này hiếm khi xảy ra. Cố định $0 < \delta < 1$ và đặt $r = r_n = \lfloor (1 - \delta) \frac{n \log 10}{\eta} \rfloor$. Theo @eq:gkm-levy hầu mọi $x$ thỏa mãn, với mọi $n$ đủ lớn,
 $$ m(I_r(x)) \ge e^{-(1 + \delta) \eta r} \ge 10^{-(1 - \delta^2) n} . $$ {#eq:gkm-lochs-long}
-Gọi $E_n$ là tập các $x \in X$ có @eq:gkm-lochs-long và $d_n(x) < r$. Sai khác các điểm hữu tỉ, nó là một hợp đếm được các khoảng. Lý do là $d_n$ và $I_r$ không đổi trên giao của một khoảng $J_n$ với một khoảng hạng $r$. Với một $x$ như vậy khoảng $J_n(x)$ không nằm trong $I_r(x)$, kể cả khi bỏ qua các điểm hữu tỉ, nên nó chứa một đầu mút của $I_r(x)$. Vậy $x$ cách một đầu mút không quá $10^{-n}$. Trong một khoảng $I$ hạng $r$, tập các điểm này có độ đo nhiều nhất $2 \cdot 10^{-n} \le 2 \cdot 10^{-\delta^2 n} m(I)$. Cộng theo các khoảng: $m(E_n) \le 2 \cdot 10^{-\delta^2 n}$. Tổng theo $n$ là hữu hạn. Theo @prop:mct-borel-cantelli hầu mọi $x$ chỉ thuộc hữu hạn tập $E_n$, và do đó $d_n(x) \ge r_n$ với mọi $n$ đủ lớn. Điều này cho $\liminf \frac{d_n}{n} \ge (1 - \delta) \frac{\log 10}{\eta}$ với hầu mọi $x$. Lấy $\delta = \frac12, \frac13, \frac14, \dots$
+Gọi $E_n$ là tập các $x \in X$ có @eq:gkm-lochs-long và $d_n(x) < r$. Sai khác các điểm hữu tỉ, nó là một hợp đếm được các khoảng. Lý do là $d_n$ và $I_r$ không đổi trên giao của một khoảng $J_n$ với một khoảng hạng $r$. Với một $x$ như vậy, khoảng $J_n(x)$ không nằm trong $I_r(x)$, kể cả khi bỏ qua các điểm hữu tỉ, nên nó chứa một đầu mút của $I_r(x)$. Vậy $x$ cách một đầu mút không quá $10^{-n}$. Trong một khoảng $I$ hạng $r$, tập các điểm này có độ đo nhiều nhất $2 \cdot 10^{-n} \le 2 \cdot 10^{-\delta^2 n} m(I)$. Cộng theo các khoảng: $m(E_n) \le 2 \cdot 10^{-\delta^2 n}$. Tổng theo $n$ là hữu hạn. Theo @prop:mct-borel-cantelli hầu mọi $x$ chỉ thuộc hữu hạn tập $E_n$, và do đó $d_n(x) \ge r_n$ với mọi $n$ đủ lớn. Điều này cho $\liminf \frac{d_n}{n} \ge (1 - \delta) \frac{\log 10}{\eta}$ với hầu mọi $x$. Lấy $\delta = \frac12, \frac13, \frac14, \dots$
 :::
 
 Với $\pi$, $1000$ chữ số thập phân đầu tiên xác định $968$ chữ số (@fig:gkm-lochs).

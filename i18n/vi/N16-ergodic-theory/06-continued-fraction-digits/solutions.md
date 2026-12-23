@@ -49,7 +49,7 @@ reviewed_by: ""
 ::: answer chk:gkm-exceptions
 1. Ở đây $q_n = F_{n+1}$, tăng như $\varphi^n$ với $\varphi = \frac{1 + \sqrt 5}{2}$. Giới hạn là $\log \varphi = 0.4812$.
 2. Các số $\sqrt 3$ và $\frac{1 + \sqrt 5}{2}$ là số vô tỉ bậc hai, nên các chữ số của chúng bị chặn và chúng là số xấp xỉ kém. Các chữ số của $e$ không bị chặn, nên $e$ không phải là số xấp xỉ kém.
-3. Cho chữ số ở vị trí $2^j$ là $j + 1$ với $j \ge 1$, và mọi chữ số khác là $1$. Các chữ số không bị chặn. Trong $n$ vị trí đầu tiên có nhiều nhất $\log_2 n$ vị trí có chữ số khác $1$, và $\frac{\log_2 n}{n} \to 0$.
+3. Lấy chữ số ở vị trí $2^j$ bằng $j + 1$ với $j \ge 1$, và mọi chữ số khác bằng $1$. Các chữ số không bị chặn. Trong $n$ vị trí đầu tiên có nhiều nhất $\log_2 n$ vị trí có chữ số khác $1$, và $\frac{\log_2 n}{n} \to 0$.
 :::
 
 ::: answer chk:gkm-computing
@@ -61,7 +61,7 @@ reviewed_by: ""
 ## Lời giải
 
 ::: solution exr:gkm-sqrt2
-Cho $x = \sqrt 2 - 1$. Khi đó $\frac1x = \sqrt 2 + 1 = 2 + x$. Vậy $a_1 = 2$ và $Gx = x$, và mọi chữ số là $2$. Bốn chữ số đầu tiên là $2, 2, 2, 2$.
+Đặt $x = \sqrt 2 - 1$. Khi đó $\frac1x = \sqrt 2 + 1 = 2 + x$. Vậy $a_1 = 2$ và $Gx = x$, và mọi chữ số là $2$. Bốn chữ số đầu tiên là $2, 2, 2, 2$.
 
 Chữ số $2$ có tần suất $1$, và mọi chữ số khác có tần suất $0$. Luật Gauss cho $c_2 = 0.1699$ với chữ số $2$. Điều này không mâu thuẫn, vì @cor:gkm-frequencies nói về hầu mọi $x$. Số $\sqrt 2 - 1$ thuộc tập có độ đo không mà hệ quả ấy bỏ ra ngoài.
 :::
@@ -81,7 +81,7 @@ Ta có $a_1(x) \ge 10$ khi và chỉ khi $0 < x \le \frac{1}{10}$. Theo @cor:bkh
 ::: solution exr:gkm-pair
 Theo @cor:gkm-frequencies tần suất là $\mu(I(1, 1))$. Theo @ex:gkm-interval ta có $I(1, 1) = (\frac12, \frac23)$. Vậy tần suất là $\log_2 \frac{5/3}{3/2} = \log_2 \frac{10}{9} = 0.1520$.
 
-Một tỉ lệ $c_1 = 0.4150$ các vị trí có chữ số $1$. Trong các vị trí này, tỉ lệ các vị trí có một chữ số $1$ ở vị trí kế tiếp là $\frac{0.1520}{0.4150} = 0.3662$. Số này nhỏ hơn $0.4150$. Vậy sau một chữ số $1$, khả năng gặp một chữ số $1$ thấp hơn.
+Tỉ lệ các vị trí có chữ số $1$ là $c_1 = 0.4150$. Trong các vị trí này, tỉ lệ các vị trí có một chữ số $1$ ở vị trí kế tiếp là $\frac{0.1520}{0.4150} = 0.3662$. Số này nhỏ hơn $0.4150$. Vậy sau một chữ số $1$, khả năng gặp một chữ số $1$ thấp hơn.
 :::
 
 ::: solution exr:gkm-arithmetic
@@ -117,7 +117,7 @@ Lấy một $f$ chỉ phụ thuộc vào tọa độ thứ hai. Mật độ củ
 :::
 
 ::: solution exr:gkm-quadratic
-*Các chữ số lặp lại.* Cho $a_{n+r} = a_n$ với mọi $n > s$, với một $r \ge 1$ nào đó. Khi đó $y = G^s x$ và $G^r y$ có cùng các chữ số, nên $G^r y = y$ theo @prop:gkm-expansion. Cho $p_r$, $q_r$ ứng với các chữ số $a_{s+1}, \dots, a_{s+r}$. Phần 2 của @prop:gkm-convergents cho $y = \frac{p_r + p_{r-1} y}{q_r + q_{r-1} y}$, tức là
+*Các chữ số lặp lại.* Cho $a_{n+r} = a_n$ với mọi $n > s$, với một $r \ge 1$ nào đó. Khi đó $y = G^s x$ và $G^r y$ có cùng các chữ số, nên $G^r y = y$ theo @prop:gkm-expansion. Gọi $p_r$, $q_r$ là tử số và mẫu số ứng với các chữ số $a_{s+1}, \dots, a_{s+r}$. Phần 2 của @prop:gkm-convergents cho $y = \frac{p_r + p_{r-1} y}{q_r + q_{r-1} y}$, tức là
 $$ q_{r-1} y^2 + (q_r - p_{r-1}) y - p_r = 0 . $$
 Ở đây $p_r \ge 1$, nên đa thức này của $y$ khác $0$.
 
@@ -129,11 +129,11 @@ với một số nguyên $B_n$. Ma trận trong @eq:gkm-matrix có định thứ
 
 Theo @eq:gkm-error ta có $p_n = q_n x + \frac{\varepsilon}{q_n}$ với $\lvert \varepsilon \rvert < 1$. Vậy
 $$ C_n = q_n^2 (A x^2 + B x + C) + 2 A x \varepsilon + B \varepsilon + \frac{A \varepsilon^2}{q_n^2} , \qquad \lvert C_n \rvert \le 3 \lvert A \rvert + \lvert B \rvert . $$
-Với $n \ge 1$ ta có $A_n = C_{n-1}$, nên $A_n$ có cùng cận ấy. Khi đó $B_n^2 = B^2 - 4AC + 4 A_n C_n$ cũng bị chặn. Vậy chỉ có hữu hạn bộ ba $(A_n, B_n, C_n)$. Mỗi bộ ba có nhiều nhất hai nghiệm, nên các $y_n$ chỉ nhận hữu hạn giá trị. Vậy $G^j x = G^{j+l} x$ với $j \ge 1$ và $l \ge 1$ nào đó. Điều này có nghĩa là $a_{n+l} = a_n$ với mọi $n > j$.
+Với $n \ge 1$ ta có $A_n = C_{n-1}$, nên $A_n$ có cùng cận ấy. Khi đó $B_n^2 = B^2 - 4AC + 4 A_n C_n$ cũng bị chặn. Vậy chỉ có hữu hạn bộ ba $(A_n, B_n, C_n)$. Mỗi bộ ba cho nhiều nhất hai nghiệm, nên các $y_n$ chỉ nhận hữu hạn giá trị. Vậy $G^j x = G^{j+l} x$ với $j \ge 1$ và $l \ge 1$ nào đó. Điều này có nghĩa là $a_{n+l} = a_n$ với mọi $n > j$.
 :::
 
 ::: solution exr:gkm-periodic
-Cho $B = b_1 b_2 \cdots b_r$, và cho chu kỳ bắt đầu sau vị trí $s$. Với $n > s$, $n$ chữ số đầu tiên chứa $\lfloor \frac{n - s}{r} \rfloor$ chu kỳ đầy đủ. Các chữ số còn lại có số lượng nhiều nhất là $s + r$, và tất cả thuộc một tập hữu hạn. Vậy $\log(a_1 \cdots a_n) = \frac{n - s}{r} \log B + O(1)$. Chia cho $n$: trung bình nhân dần tới $B^{1/r}$, trung bình nhân của chu kỳ.
+Đặt $B = b_1 b_2 \cdots b_r$, và giả sử chu kỳ bắt đầu sau vị trí $s$. Khi $n > s$, trong $n$ chữ số đầu tiên có $\lfloor \frac{n - s}{r} \rfloor$ chu kỳ đầy đủ. Các chữ số còn lại có số lượng nhiều nhất là $s + r$, và tất cả thuộc một tập hữu hạn. Vậy $\log(a_1 \cdots a_n) = \frac{n - s}{r} \log B + O(1)$. Chia cho $n$: trung bình nhân dần tới $B^{1/r}$, trung bình nhân của chu kỳ.
 
 *Lớn hơn $M$.* Lấy một số nguyên $b > M$ và cho mọi chữ số là $b$. Theo @exr:gkm-quadratic số này là một số vô tỉ bậc hai. Giới hạn là $b > M$.
 
@@ -167,7 +167,7 @@ Nếu $a_n \le M$ với mọi $n \ge 1$, hai trường hợp cuối bao gồm m�
 :::
 
 ::: solution exr:gkm-log
-Cho $b_1 = 1$ và $b_{n+1} = n \log 4$ với $n \ge 1$. Mọi số này ít nhất là $1$, và $\sum \frac{1}{b_n} = \infty$. Theo @thm:gkm-borel-bernstein hầu mọi $x$ có $a_{n+1} \ge n \log 4$ với vô hạn $n$.
+Đặt $b_1 = 1$ và $b_{n+1} = n \log 4$ với $n \ge 1$. Mọi số này ít nhất là $1$, và $\sum \frac{1}{b_n} = \infty$. Theo @thm:gkm-borel-bernstein hầu mọi $x$ có $a_{n+1} \ge n \log 4$ với vô hạn $n$.
 
 Theo @thm:gkm-levy hầu mọi $x$ có $\frac1n \log q_n \to 1.18657$, và số này nhỏ hơn $\log 4 = 1.386$. Vậy $\log q_n \le n \log 4$ với mọi $n$ đủ lớn. Với các $n$ có cả hai tính chất, @eq:gkm-error cho
 $$ \Big\lvert x - \frac{p_n}{q_n} \Big\rvert < \frac{1}{a_{n+1} q_n^2} \le \frac{1}{n \log 4 \cdot q_n^2} \le \frac{1}{q_n^2 \log q_n} . $$
@@ -175,7 +175,7 @@ $$ \Big\lvert x - \frac{p_n}{q_n} \Big\rvert < \frac{1}{a_{n+1} q_n^2} \le \frac
 :::
 
 ::: solution exr:gkm-monotone
-Cho $f$ là một hàm không giảm trên $[0, 1]$. Nó bị chặn. Cho $0 \le x < x' \le 1$ và $u_k = f(\frac{1}{k + x})$. Khi đó $f(\frac{1}{k + x'}) \le u_k$, nên $Pf(x') \le \sum_k \pi_k(x') \, u_k$. Các $u_k$ không tăng theo $k$. Gọi $u$ là giới hạn của chúng. Với $s_k = \pi_1 + \dots + \pi_k \to 1$, phép lấy tổng từng phần cho
+Cho $f$ là một hàm không giảm trên $[0, 1]$. Nó bị chặn. Cho $0 \le x < x' \le 1$ và đặt $u_k = f(\frac{1}{k + x})$. Khi đó $f(\frac{1}{k + x'}) \le u_k$, nên $Pf(x') \le \sum_k \pi_k(x') \, u_k$. Các $u_k$ không tăng theo $k$. Gọi $u$ là giới hạn của chúng. Với $s_k = \pi_1 + \dots + \pi_k \to 1$, phép lấy tổng từng phần cho
 $$ \sum_k \pi_k(x') \, u_k = u + \sum_k s_k(x') (u_k - u_{k+1}) \le u + \sum_k s_k(x) (u_k - u_{k+1}) = Pf(x) . $$
 Bất đẳng thức đúng vì $u_k - u_{k+1} \ge 0$ và $s_k = \frac{k}{k + 1 + x}$ giảm theo $x$ (@eq:gkm-weights). Vậy $Pf$ không tăng. Với $-f$ thay cho $f$ ta thấy rằng $Pf$ không giảm nếu $f$ không tăng.
 
@@ -191,23 +191,23 @@ $$ \frac{1 + t}{(1 + \psi_w(t)) (q_r + q_{r-1} t)^2} = \frac{1 + t}{\big( (q_r +
 $$ \lvert \mu(A \cap G^{-(r + g)}B) - \mu(A) \mu(B) \rvert \le 15 \, \theta^g \mu(A) \mu(B) \qquad (*) $$
 với $A = I$. Ta cộng các bất đẳng thức như vậy. Vậy $(*)$ đúng với mỗi $A$ là một hợp các khoảng hạng $r$.
 
-*Các biến cố.* Cố định $s > 0$ và cho $N = \lfloor \frac{s n}{\log 2} \rfloor + 1$. Cho $A_j = \{ a_j \ge N \}$ và $p = \mu(A_j) = \log_2(1 + \frac1N)$. Khi đó $n p \to \frac1s$. Ta cần giới hạn của độ đo của $V = \{ L_n < N \}$, biến cố mà trong đó không $A_j$ nào với $j \le n$ xảy ra. Theo $(*)$ với $g = 0$ ta có $\mu(A_i \cap A_j) \le 16 p^2$ với $i < j$.
+*Các biến cố.* Cố định $s > 0$ và đặt $N = \lfloor \frac{s n}{\log 2} \rfloor + 1$. Đặt $A_j = \{ a_j \ge N \}$ và $p = \mu(A_j) = \log_2(1 + \frac1N)$. Khi đó $n p \to \frac1s$. Ta cần giới hạn của độ đo của $V = \{ L_n < N \}$, biến cố không có $A_j$ nào với $j \le n$ xảy ra. Theo $(*)$ với $g = 0$ ta có $\mu(A_i \cap A_j) \le 16 p^2$ với $i < j$.
 
-*Các khối.* Cố định $k$, và cho $l = \lfloor \frac nk \rfloor$ và $g = \lfloor \sqrt n \rfloor$. Với $i = 1, \dots, k$ gọi $V_i$ là biến cố không $A_j$ nào xảy ra với $(i - 1) l < j \le i l - g$. Tập $V_1 \cap \dots \cap V_i$ là một hợp các khoảng hạng $i l - g$, sai khác các điểm hữu tỉ, và $V_{i+1} = G^{-i l} V_1$. Vậy ta dùng $(*)$ trong $k - 1$ bước và được
+*Các khối.* Cố định $k$, và đặt $l = \lfloor \frac nk \rfloor$ và $g = \lfloor \sqrt n \rfloor$. Với $i = 1, \dots, k$ gọi $V_i$ là biến cố không có $A_j$ nào xảy ra với $(i - 1) l < j \le i l - g$. Tập $V_1 \cap \dots \cap V_i$ là một hợp các khoảng hạng $i l - g$, sai khác các điểm hữu tỉ, và $V_{i+1} = G^{-i l} V_1$. Vậy ta dùng $(*)$ trong $k - 1$ bước và được
 $$ \lvert \mu(V_1 \cap \dots \cap V_k) - \mu(V_1)^k \rvert \le 15 k \, \theta^g \to 0 \qquad (n \to \infty) . $$
 Có nhiều nhất $k g + k$ vị trí nằm ngoài các khối, và $(k g + k) p \to 0$. Vậy $\mu(V) - \mu(V_1)^k \to 0$.
 
-*Một khối.* Xác suất để có $A_j$ nào đó trong khối đầu tiên xảy ra nhiều nhất là $l p$. Nó ít nhất là $(l - g) p - \sum_{i < j \le l} \mu(A_i \cap A_j) \ge (l - g) p - 8 l^2 p^2$. Vì $l p \to \frac{1}{k s}$ và $g p \to 0$, mọi điểm giới hạn của $\mu(V_1)$ nằm giữa $1 - \frac{1}{k s}$ và $1 - \frac{1}{k s} + \frac{8}{k^2 s^2}$. Vậy với $k > \frac1s$ mọi điểm giới hạn của $\mu(V)$ nằm giữa
+*Một khối.* Xác suất để ít nhất một $A_j$ trong khối đầu tiên xảy ra nhiều nhất là $l p$. Nó ít nhất là $(l - g) p - \sum_{i < j \le l} \mu(A_i \cap A_j) \ge (l - g) p - 8 l^2 p^2$. Vì $l p \to \frac{1}{k s}$ và $g p \to 0$, mọi điểm giới hạn của $\mu(V_1)$ nằm giữa $1 - \frac{1}{k s}$ và $1 - \frac{1}{k s} + \frac{8}{k^2 s^2}$. Vậy với $k > \frac1s$, mọi điểm giới hạn của $\mu(V)$ nằm giữa
 $$ \Big( 1 - \frac{1}{k s} \Big)^k \qquad \text{và} \qquad \Big( 1 - \frac{1}{k s} + \frac{8}{k^2 s^2} \Big)^k . $$
 Điều này đúng với mỗi $k$ như vậy. Khi $k \to \infty$ cả hai cận dần tới $e^{-1/s}$. Vậy $\mu(V) \to e^{-1/s}$. Cuối cùng, $L_n \le \frac{s n}{\log 2}$ có cùng nghĩa với $L_n < N$, vì $L_n$ là một số nguyên.
 :::
 
 ::: solution exr:gkm-nearest
-Cho $h(x) = \frac{1}{\varphi + x} + \frac{1}{\varphi^2 - x}$. Ta có $\lvert T'(x) \rvert = x^{-2}$. Vậy theo @prop:mps-transfer ta phải chỉ ra rằng tổng của $x^2 h(x)$ trên các nghịch ảnh $x$ của hầu mọi $y$ là $h(y)$.
+Đặt $h(x) = \frac{1}{\varphi + x} + \frac{1}{\varphi^2 - x}$. Ta có $\lvert T'(x) \rvert = x^{-2}$. Vậy theo @prop:mps-transfer ta phải chỉ ra rằng tổng của $x^2 h(x)$ trên các nghịch ảnh $x$ của hầu mọi $y$ là $h(y)$.
 
 *Các nghịch ảnh.* Cho $0 < y < \frac12$. Ta có $Tx = y$ khi và chỉ khi $\frac1x = k + y$ hoặc $\frac1x = k - y$ với một số nguyên $k$. Vì $x \le \frac12$, ta cần $\frac1x \ge 2$. Vậy $k \ge 2$ trong trường hợp thứ nhất và $k \ge 3$ trong trường hợp thứ hai.
 
-*Một số hạng.* Cho $x = \frac1s$. Với $\varphi^2 = \varphi + 1$, ta có
+*Một số hạng.* Đặt $x = \frac1s$. Với $\varphi^2 = \varphi + 1$, ta có
 $$ \frac{1}{s^2} \cdot \frac{1}{\varphi + \frac1s} = \frac{1}{s (\varphi s + 1)} = \frac1s - \frac{1}{s + \varphi^{-1}} , \qquad \frac{1}{s^2} \cdot \frac{1}{\varphi^2 - \frac1s} = \frac{1}{s (\varphi^2 s - 1)} = \frac{1}{s - \varphi^{-2}} - \frac1s . $$
 Đặt $u(s) = \frac{1}{s - \varphi^{-2}}$. Ta có $\varphi^{-1} + \varphi^{-2} = 1$. Vậy tổng của hai số hạng là $\frac{1}{s - \varphi^{-2}} - \frac{1}{s + \varphi^{-1}} = u(s) - u(s + 1)$.
 

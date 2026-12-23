@@ -11,7 +11,7 @@ Lấy $x = \pi - 3 = 0.141593$. Phần nguyên của $\frac1x$ là $7$, và ph�
 ::: definition def:gkm-map (Phép biến đổi Gauss)
 **Phép biến đổi Gauss của liên phân số** là $G : [0, 1) \to [0, 1)$ với $G(0) = 0$ và
 $$ Gx = \frac1x - \Big\lfloor \frac1x \Big\rfloor \qquad (0 < x < 1) . $$ {#eq:gkm-map}
-Với $0 < x < 1$ chữ số đầu tiên của $x$ là $a_1(x) = \lfloor 1/x \rfloor$. Chữ số thứ $n$ là $a_n(x) = a_1(G^{n-1}x)$, chừng nào $G^{n-1}x \ne 0$.
+Với $0 < x < 1$, chữ số đầu tiên của $x$ là $a_1(x) = \lfloor 1/x \rfloor$. Chữ số thứ $n$ là $a_n(x) = a_1(G^{n-1}x)$, chừng nào $G^{n-1}x \ne 0$.
 :::
 
 Theo @eq:gkm-map ta có $x = \frac{1}{a_1 + Gx}$. Ta thay công thức này vào chính nó nhiều lần và được
@@ -42,7 +42,7 @@ Chữ số đầu tiên là $k$ với các $x$ trong $(\frac{1}{k+1}, \frac1k]$,
 
 Năm 1812, Gauss nêu phân phối giới hạn của $G^n x$ trong một bức thư gửi Laplace [@shallit1992]. Ba câu hỏi nảy sinh từ đó. Những số nào có các tỉ lệ của luật ấy? Phân phối của $G^n x$ tới giới hạn của nó nhanh đến đâu? Các chữ số lớn đến đâu? Định lý ergodic trả lời câu hỏi thứ nhất bằng “hầu mọi số”.
 
-Luật này không đúng với mọi số. Số $e$ là $[2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, \dots]$, và hai phần ba các chữ số của nó là $1$ [@euler1744].
+Không phải số nào cũng tuân theo luật này. Số $e$ là $[2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, \dots]$, và hai phần ba các chữ số của nó là $1$ [@euler1744].
 
 ::: check chk:gkm-opening
 1. Tính các chữ số của $\frac{5}{13}$ bằng ánh xạ $G$. Điều gì xảy ra ở cuối?
