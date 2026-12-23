@@ -4221,3 +4221,48 @@
     vi: []
   home: P8/08-gaussian-comparison/08-gcp-width
   prerequisites: [gordon-inequality, gaussian-width]
+- id: sub-gaussian-process
+  term:
+    en: process with sub-Gaussian increments
+    vi: quá trình có gia số dưới Gauss
+  forms:
+    en: [processes with sub-Gaussian increments]
+    vi: []
+  home: P8/10-chaining/02-chn-increments
+  prerequisites: [stochastic-process, sub-gaussian-norm]
+- id: separable-process
+  term:
+    en: separable process
+    vi: quá trình tách được
+  forms:
+    en: [separable processes]
+    vi: []
+  home: P8/10-chaining/02-chn-increments
+  prerequisites: [stochastic-process]
+- id: chaining
+  term:
+    en: chaining
+    vi: phương pháp xích
+  forms:
+    en: []
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [sub-gaussian-process, covering-number]
+- id: dudley-inequality
+  term:
+    en: Dudley's inequality
+    vi: bất đẳng thức Dudley
+  forms:
+    en: []
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [chaining, entropy-integral]
+- id: entropy-integral
+  term:
+    en: entropy integral
+    vi: tích phân entropy
+  forms:
+    en: [entropy integrals]
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [covering-number]

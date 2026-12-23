@@ -1,0 +1,12 @@
+key: ajtai1984
+type: article
+authors: [Miklós Ajtai, János Komlós, Gábor Tusnády]
+title: On optimal matchings
+journal: Combinatorica
+volume: 4
+number: 4
+year: 1984
+pages: 259-264
+doi: 10.1007/bf02579135
+open: false
+note: Finds the order of the cost of the best matching between two samples of N uniform points in the unit square.
