@@ -1,0 +1,9 @@
+title: "Sự so sánh các vectơ Gauss: Slepian, Sudakov-Fernique và Gordon"
+budget: 27
+concepts: [canonical-metric-process, gaussian-integration-by-parts, gaussian-interpolation, slepian-inequality, sudakov-fernique-inequality, gordon-inequality, chevet-inequality, sudakov-minoration, gaussian-width, escape-theorem]
+figures: [p8-gcp-opening, p8-gcp-path, p8-gcp-slepian, p8-gcp-smooth, p8-gcp-matrices, p8-gcp-sudakov, p8-gcp-maurey, p8-gcp-width, p8-gcp-escape]
+sources: [vershynin2018, ledouxtalagrand1991, adlertaylor2007, slepian1962, sudakov1971, fernique1975, gordon1985, gordon1988, chevet1978, kahane1986, pisier1981, mathlib2026]
+source: content/P8-high-dimensional-probability/08-gaussian-comparison/chapter.yaml
+source_hash: "192b0d12"
+translator: agent
+reviewed_by: ""

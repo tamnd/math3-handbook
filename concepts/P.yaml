@@ -4134,10 +4134,10 @@
 - id: canonical-metric-process
   term:
     en: canonical metric of a process
-    vi: metric chính tắc của quá trình
+    vi: mêtric chính tắc của quá trình
   forms:
     en: [canonical metric]
-    vi: [metric chính tắc]
+    vi: [mêtric chính tắc]
   home: P8/08-gaussian-comparison/01-gcp-opening
   prerequisites: [gaussian-process, metric-space]
 - id: gaussian-integration-by-parts
@@ -4152,7 +4152,7 @@
 - id: gaussian-interpolation
   term:
     en: Gaussian interpolation
-    vi: nội suy Gauss
+    vi: phép nội suy Gauss
   forms:
     en: []
     vi: []
@@ -4197,7 +4197,7 @@
 - id: sudakov-minoration
   term:
     en: Sudakov minoration
-    vi: chặn dưới Sudakov
+    vi: cận dưới Sudakov
   forms:
     en: []
     vi: []
@@ -4215,7 +4215,7 @@
 - id: escape-theorem
   term:
     en: Gordon's escape theorem
-    vi: định lý thoát của Gordon
+    vi: định lý thoát Gordon
   forms:
     en: [escape theorem]
     vi: []
