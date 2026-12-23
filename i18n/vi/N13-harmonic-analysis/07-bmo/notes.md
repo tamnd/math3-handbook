@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N13-harmonic-analysis/07-bmo/notes.md
-source_hash: "e999df80"
+source_hash: "336a2a0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Sarason đưa ra các hàm có dao độ trung bình triệt tiêu vào năm 197
 
 ## Đi tiếp từ đây
 
-Chương 8 chứng minh đối ngẫu giữa $H^1$ và BMO, với @cor:hbm-lp-norms và các độ đo Carleson làm công cụ. Trong Chương 9 lôgarit của một trọng $A_2$ thuộc BMO, và một bội nhỏ của mỗi hàm thực trong BMO là lôgarit của một trọng $A_2$.
+Chương 8 chứng minh đối ngẫu giữa $H^1$ và BMO bằng các hàm bị cắt của một hàm trong BMO. Trong Chương 9 lôgarit của một trọng $A_2$ thuộc BMO, và một bội nhỏ của mỗi hàm thực trong BMO là lôgarit của một trọng $A_2$.
 
 ## Sách khác
 

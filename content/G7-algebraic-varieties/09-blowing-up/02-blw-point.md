@@ -40,7 +40,7 @@ The real blow-up of the plane at a point. Each line through the point is drawn a
 
 The pairs in $B$ with $q \ne 0$ are the graph of the map $q \mapsto [x(q) : y(q)]$, the projection from the origin. This works for every variety.
 
-::: definition def:blw-variety (Blow-up of a variety at a point)
+::: definition def:blw-variety (Blow-up of a variety at a point) {lean="none: Mathlib has no projection from a point and no products of quasi-projective varieties, so the blow-up of a variety at a point has no statement there"}
 Let $X \subseteq \mathbb{P}^n$ be a quasi-projective variety, $p \in X$, and $\pi_p$ the projection from $p$ (@def:vdim-projection). The *blow-up of $X$ at $p$* is the closure $\widetilde{X}$ of the graph
 $$ \{ (q, \pi_p(q)) : q \in X, \ q \ne p \} \subseteq X \times \mathbb{P}^{n - 1} $$
 in $X \times \mathbb{P}^{n - 1}$, with the first projection $\sigma : \widetilde{X} \to X$. The set $E = \sigma^{-1}(p)$ is the *exceptional set*, and it is the exceptional curve if it is a curve.
@@ -52,7 +52,7 @@ If $X$ is projective, then $\widetilde{X}$ is projective, as a closed subset of 
 
 The definition uses the embedding of $X$. On a smooth surface only two functions matter, and every choice of local parameters gives the same result.
 
-::: proposition prop:blw-local (Blow-up of a smooth point of a surface)
+::: proposition prop:blw-local (Blow-up of a smooth point of a surface) {lean="none: Mathlib has no local parameters at a point of a variety as regular functions, so the local form of the blow-up has no statement there"}
 Let $X$ be a quasi-projective variety and $p$ a smooth point of $X$ with $\dim_p X = 2$. Let $s, t$ be local parameters at $p$. Then $p$ has an open neighbourhood $U$ on which $s$ and $t$ are regular, with $p$ as their only common zero, and with an isomorphism over $U$
 $$ \sigma^{-1}(U) \;\cong\; U_{s, t} = \{ (q, [a : b]) \in U \times \mathbb{P}^1 : s(q)\,b = t(q)\,a \} . $$ {#eq:blw-local}
 So $E$ is isomorphic to $\mathbb{P}^1$. All points of $E$ are smooth on $\widetilde{X}$. At the point $(p, [1 : c])$ the functions $s$ and $t/s - c$ are local parameters, and $E$ has the equation $s = 0$ there.
@@ -74,7 +74,7 @@ for column vectors $w$ of length $2$ and $v$ of length $n$, up to factors. The f
 
 So near $E$ the blow-up looks like the blow-up of the plane, with $s$ and $t$ for $x$ and $y$. An isomorphism of surfaces near $p$ gives an isomorphism of the blow-ups near $E$. We call a point of $E$ a *direction* at $p$.
 
-::: corollary cor:blw-smooth-surface (Blow-ups can be repeated)
+::: corollary cor:blw-smooth-surface (Blow-ups can be repeated) {lean="none: Mathlib has no blow-up of a variety and no smooth projective surfaces, so this corollary has no statement there"}
 Let $X$ be a smooth irreducible projective surface and $p \in X$. Then $\widetilde{X}$ is a smooth irreducible projective surface. If every point of $X$ has a neighbourhood that is isomorphic to an open subset of $\mathbb{A}^2$, then $\widetilde{X}$ has this property too.
 :::
 

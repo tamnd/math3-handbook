@@ -4,7 +4,7 @@ title: The Riemann-Roch theorem
 
 ## The theorem
 
-::: theorem thm:cdiv-riemann-roch (Riemann-Roch theorem)
+::: theorem thm:cdiv-riemann-roch (Riemann-Roch theorem) {lean="none: Mathlib has no Riemann-Roch theorem for curves, which needs the duality of repartitions that is not there either"}
 Let $C$ be a smooth projective curve of genus $g$, and let $K$ be a canonical divisor. For every divisor $D$ on $C$
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:cdiv-riemann-roch}
 :::
@@ -17,7 +17,7 @@ So $f \mapsto f\omega$ is an isomorphism $L(K - D) \to \Omega(D)$, and $l(K - D)
 
 This is the **Riemann-Roch theorem for curves**. The number $i(D)$ was a dimension of conditions on polar parts. Now it is the dimension of a space of functions on the same curve. The equation is symmetric: if we replace $D$ by $K - D$, both sides change their sign.
 
-::: corollary cor:cdiv-canonical-degree (Degree of $K$, and the exact bound)
+::: corollary cor:cdiv-canonical-degree (Degree of $K$, and the exact bound) {lean="none: Mathlib has no Riemann-Roch theorem for curves, so the degree of the canonical divisor has no statement there"}
 1. $l(K) = g$ and $\deg K = 2g - 2$.
 2. If $\deg D \ge 2g - 1$, then $l(D) = \deg D + 1 - g$.
 :::
@@ -33,7 +33,7 @@ The bound $2g - 1$ cannot be improved, since $l(K) = g$ is larger than $\deg K +
 The degree axis for genus $g = 4$. The map $D \mapsto K - D$ is the reflection at $g - 1$. It exchanges the range $\deg D < 0$, where $l(D) = 0$, with the range $\deg D > 2g - 2$, where $l(K - D) = 0$.
 :::
 
-::: lemma lem:cdiv-canonical-test (A test for canonical divisors)
+::: lemma lem:cdiv-canonical-test (A test for canonical divisors) {lean="none: Mathlib has no Riemann-Roch theorem for curves, so this test for canonical divisors has no statement there"}
 A divisor $D$ with $\deg D = 2g - 2$ and $l(D) \ge g$ is a canonical divisor.
 :::
 
@@ -47,7 +47,7 @@ Let $\operatorname{char} k \ne 2$, $\deg h = 2m + 1$ with only simple roots, and
 
 ## Maps from divisors of large degree
 
-::: proposition prop:cdiv-large-degree (Base points and embeddings)
+::: proposition prop:cdiv-large-degree (Base points and embeddings) {lean="none: Mathlib has no Riemann-Roch theorem and no maps phi_D of curves to projective space, so this statement is not there"}
 Let $D$ be a divisor on a curve of genus $g$.
 
 1. If $\deg D \ge 2g$, then $|D|$ has no base point.
@@ -61,7 +61,7 @@ Let $D$ be a divisor on a curve of genus $g$.
 
 So every smooth projective curve of genus $g$ is isomorphic to a curve of degree $2g + 1$ in $\mathbb{P}^{g + 1}$. For genus $0$ this is a line in $\mathbb{P}^1$. For genus $1$ it is a cubic in the plane.
 
-::: corollary cor:cdiv-affine (Without one point a curve is affine)
+::: corollary cor:cdiv-affine (Without one point a curve is affine) {lean="none: Mathlib has no Riemann-Roch theorem and no affine varieties among quasi-projective ones, so this corollary has no statement there"}
 Let $p \in C$. Then $C \setminus \{ p \}$ is an affine variety.
 :::
 
@@ -71,7 +71,7 @@ Let $n = 2g + 1$. The divisor $np$ is a hyperplane section of $C \subseteq \math
 
 ## Genus zero and genus one
 
-::: proposition prop:cdiv-low-genus (Curves of low genus)
+::: proposition prop:cdiv-low-genus (Curves of low genus) {lean="none: Mathlib has no Riemann-Roch theorem for curves, so the curves of genus 0 and 1 have no statement there"}
 Let $C$ be a smooth projective curve of genus $g$.
 
 1. $g = 0$ if and only if $C \cong \mathbb{P}^1$.

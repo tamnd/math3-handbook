@@ -1,14 +1,14 @@
 ---
 title: "Đa tạp hữu tỉ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/08-mrat-rational-varieties.md
-source_hash: "eda78f17"
+source_hash: "59ffe803"
 translator: agent
 reviewed_by: ""
 ---
 
 Các điểm của $\mathbb{P}^n$ dễ liệt kê. Nếu một đa tạp là song hữu tỉ với $\mathbb{P}^n$ thì gần như mọi điểm của nó có thể được liệt kê bằng $n$ tham số tự do, như với đường tròn.
 
-::: definition def:mrat-rational-variety (Đa tạp hữu tỉ)
+::: definition def:mrat-rational-variety (Đa tạp hữu tỉ) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so rational varieties have no statement there"}
 Một đa tạp tựa xạ ảnh bất khả quy $X$ là một **đa tạp hữu tỉ** nếu nó song hữu tỉ với $\mathbb{P}^n$ với một $n \ge 0$ nào đó. Theo @cor:mrat-birational điều này có nghĩa là $k(X)$ là một mở rộng siêu việt thuần túy $k(t_1, \dots, t_n)$ của $k$.
 :::
 
@@ -16,7 +16,7 @@ Một đa tạp tựa xạ ảnh bất khả quy $X$ là một **đa tạp hữu
 
 Các đường thẳng đi qua một điểm của một đường tròn tìm ra mọi điểm khác. Với một mặt bậc hai trong không gian ta làm như vậy (@fig:mrat-projection).
 
-::: proposition prop:mrat-quadric (Mặt bậc hai bất khả quy là hữu tỉ)
+::: proposition prop:mrat-quadric (Mặt bậc hai bất khả quy là hữu tỉ) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so the rationality of a quadric has no statement there"}
 Cho $\operatorname{char} k \ne 2$, và cho $X \subseteq \mathbb{P}^n$ là một mặt bậc hai hạng $r \ge 3$. Khi đó $X$ bất khả quy, và nó song hữu tỉ với $\mathbb{P}^{n - 1}$.
 :::
 
@@ -116,7 +116,7 @@ Với $\mathbb{P}^n$ câu trả lời quyết định miền xác định: vì $
 
 Một đa tạp $X$ là *đơn hữu tỉ* nếu có một ánh xạ hữu tỉ trội $\mathbb{P}^n \dashrightarrow X$ với một $n$ nào đó. Với $n = 1$ điều này không tổng quát hơn hữu tỉ.
 
-::: corollary cor:mrat-luroth (Các đường cong có một ánh xạ từ đường thẳng)
+::: corollary cor:mrat-luroth (Các đường cong có một ánh xạ từ đường thẳng) {lean="none: Mathlib has Luroth's theorem only for fields, not for rational maps from P^1 to a variety"}
 Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy không là một điểm. Nếu có một ánh xạ hữu tỉ trội $\mathbb{P}^1 \dashrightarrow X$ thì $X$ song hữu tỉ với $\mathbb{P}^1$.
 :::
 
@@ -128,13 +128,13 @@ Theo @thm:mrat-function-fields có một đồng cấu $k(X) \to k(\mathbb{P}^1)
 
 Đường bậc ba có điểm nút $y^2 = x^3 + x^2$ có phép tham số hóa $(t^2 - 1, t^3 - t)$ (@prop:avar-node-points). Đường cong $y^2 = x^3 - x$ trông tương tự, nhưng nó không có phép tham số hóa nào.
 
-::: proposition prop:mrat-cubic-not-rational (Một đường bậc ba không hữu tỉ)
+::: proposition prop:mrat-cubic-not-rational (Một đường bậc ba không hữu tỉ) {lean="none: Mathlib has no rational maps to a curve, and the proof needs the four squares lemma for polynomials, which is not there either"}
 Cho $\operatorname{char} k \ne 2$. Đường cong $X = V(y^2 - x^3 + x) \subseteq \mathbb{A}^2$ bất khả quy, và nó không hữu tỉ.
 :::
 
 Chứng minh là phép xuống thang của Fermat. Nó tạo ra các nghiệm nhỏ hơn của một phương trình từ các nghiệm lớn hơn, với các đa thức thay cho các số nguyên. Bậc đo độ lớn.
 
-::: lemma lem:mrat-four-squares (Bốn bình phương trong một chùm)
+::: lemma lem:mrat-four-squares (Bốn bình phương trong một chùm) {lean="none: the descent argument with square roots in k[t] and the degrees of p and q is a long proof that Mathlib does not give"}
 Cho $\operatorname{char} k \ne 2$, và cho $p, q \in k[t]$ nguyên tố cùng nhau. Giả sử $\lambda p + \mu q$ là một bình phương trong $k[t]$ với bốn điểm khác nhau $[\lambda : \mu] \in \mathbb{P}^1$. Khi đó $p$ và $q$ là hằng.
 :::
 

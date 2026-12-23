@@ -16,7 +16,7 @@ On the circle, let $\operatorname{char} k \ne 2$. At $p = (0, 1)$ the tangent li
 
 Now let $f \in \mathcal{O}_{X,p}$. The difference $f - f(p)$ lies in $\mathfrak{m}_p$, so it is $\sum_i c_iu_i$ up to an element of $\mathfrak{m}_p^2$, with $c_i \in k$. That element is a quadratic form in the $u_i$ with constant coefficients, up to an element of $\mathfrak{m}_p^3$. We go on in this way.
 
-::: proposition prop:tspc-power-series (Taylor series at a smooth point)
+::: proposition prop:tspc-power-series (Taylor series at a smooth point) {lean="none: Mathlib has no local ring of a variety at a smooth point, so the Taylor series in local parameters has no statement there"}
 Let $u_1, \dots, u_r$ be local parameters at the smooth point $p$ of $X$. For each $f \in \mathcal{O}_{X,p}$ there is exactly one formal power series $T(f) \in k[[U_1, \dots, U_r]]$ with
 $$ f - T_m(f)(u_1, \dots, u_r) \in \mathfrak{m}_p^{m + 1} \qquad \text{for all } m \ge 0 , $$ {#eq:tspc-taylor}
 where $T_m(f)$ is the sum of the terms of $T(f)$ of degree at most $m$. The map $f \mapsto T(f)$ is an injective homomorphism of $k$-algebras.
@@ -48,7 +48,7 @@ By A7, @exr:rlr-completion, the ring $k[[U_1, \dots, U_r]]$ is the completion of
 Let $X$ and $Y$ be closed subsets of open subsets of $\mathbb{A}^n$ or of $\mathbb{P}^n$, and $p \in X \cap Y$. The varieties $X$ and $Y$ meet *transversally* at $p$ if $p$ is a smooth point of $X$ and of $Y$ and $T_pX + T_pY$ is the full tangent space $T_p\mathbb{A}^n$ or $T_p\mathbb{P}^n$. A **transversal intersection of varieties** is one that is transversal at each common point.
 :::
 
-::: proposition prop:tspc-transversal (Transversal intersections are smooth)
+::: proposition prop:tspc-transversal (Transversal intersections are smooth) {lean="none: Mathlib has no dimension of a variety at a point that would bound the tangent space of an intersection from below"}
 Let $X$ and $Y$ meet transversally at $p$, with $r = \dim_p X$ and $s = \dim_p Y$. Then $p$ is a smooth point of $X \cap Y$, $\dim_p(X \cap Y) = r + s - n$, and $T_p(X \cap Y) = T_pX \cap T_pY$.
 :::
 
