@@ -104,7 +104,7 @@ for k := 1; k <= maxSteps && math.Sqrt(rr) > stop; k++ {
 }
 ```
 
-::: theorem thm:nla-cg-optimal (Conjugate gradients minimize the error)
+::: theorem thm:nla-cg-optimal (Conjugate gradients minimize the error) {lean="none: the proof needs the orthogonality of the residuals of conjugate gradients by an induction on the steps, and it is long"}
 If $r_0, \dots, r_{k - 1} \neq 0$, then $x_k$ is the unique vector of $\mathcal{K}_k(A, b)$ that minimizes $\lVert x - y \rVert_A$ over $y \in \mathcal{K}_k(A, b)$. The residuals $r_0, \dots, r_k$ are orthogonal, so $r_k = 0$ for some $k \le n$ and then $x_k = x$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Cầu phương Clenshaw-Curtis
 source: content/C1-numerical-analysis/06-quadrature/06-qdr-clenshaw-curtis.md
-source_hash: "c5af8f7d"
+source_hash: "de7d38ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Các hệ số $c_k$ đến từ một FFT độ dài $2n$, theo @prop:tgi-cheby
 
 Các trọng số suy ra bằng cách đưa @eq:bap-coeff-sum vào định nghĩa.
 
-::: proposition prop:qdr-clenshaw-curtis-weights (Các trọng số Clenshaw-Curtis)
+::: proposition prop:qdr-clenshaw-curtis-weights (Các trọng số Clenshaw-Curtis) {lean="none: chứng minh dài: các tổng côsin từ chuỗi Chebyshev của đa thức nội suy"}
 Cho $n$ chẵn. Công thức Clenshaw-Curtis là $\sum_{j = 0}^{n} w_j f(x_j)$ với
 $$ w_j = \frac{\gamma_j}{n} \Bigl( 1 - \sum_{k = 1}^{n/2} \frac{b_k}{4k^{2} - 1} \cos \frac{2kj\pi}{n} \Bigr) , $$ {#eq:qdr-cc-weights}
 trong đó $\gamma_0 = \gamma_n = 1$ và $\gamma_j = 2$ trong các trường hợp còn lại, và $b_k = 2$ với $k < n/2$ và $b_{n/2} = 1$. Mọi trọng số đều dương.

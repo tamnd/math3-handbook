@@ -13,7 +13,7 @@ An operator $S$ on a finite-dimensional space over $F$ is a **semisimple operato
 
 Over $\mathbb{C}$ the irreducible polynomials have degree $1$, so by @thm:minp-diagonalizable an operator on a complex space is semisimple exactly when it is diagonalizable. Over $\mathbb{R}$ the rotation by a right angle is semisimple, with $m = x^2 + 1$, but it is not diagonalizable. A real matrix is semisimple exactly when it is diagonalizable over $\mathbb{C}$ (@exr:minp-semisimple-real). The name comes from the theory of modules in Chapter 7: an operator is semisimple exactly when each invariant subspace has an invariant complement.
 
-::: theorem thm:minp-jordan-chevalley (Jordan-Chevalley decomposition)
+::: theorem thm:minp-jordan-chevalley (Jordan-Chevalley decomposition) {lean="none: Mathlib has the Jordan-Chevalley decomposition with S semisimple over a perfect field, but not the form with S diagonalizable for a split characteristic polynomial"}
 Let $T$ be an operator on a finite-dimensional space $V$ over $F$ whose characteristic polynomial splits over $F$. There are unique operators $S$ and $N$ with
 
 1. $T = S + N$;

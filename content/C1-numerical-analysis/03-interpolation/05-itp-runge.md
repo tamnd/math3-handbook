@@ -66,7 +66,7 @@ They are the projections onto the axis of $n + 1$ equally spaced points on the u
 The Chebyshev points for $n = 10$. Eleven points divide the upper half circle into arcs of $\pi/10$; their projections (accent) crowd toward $\pm 1$.
 :::
 
-::: proposition prop:itp-weights-chebyshev (Node polynomial and weights of Chebyshev points)
+::: proposition prop:itp-weights-chebyshev (Node polynomial and weights of Chebyshev points) {lean="none: the statement uses the barycentric weights of the Chebyshev points, which this library has not stated yet"}
 For the Chebyshev points of degree $n \ge 1$ and $x = \cos \theta$,
 $$ \ell(x) = -2^{1 - n} \sin \theta \, \sin n \theta , $$
 so $\lvert \ell(x) \rvert \le 2^{1 - n}$ on $[-1, 1]$. The barycentric weights are proportional to $(-1)^{j} \delta_j$, with $\delta_0 = \delta_n = \frac{1}{2}$ and $\delta_j = 1$ otherwise.
@@ -90,7 +90,7 @@ return x
 
 The weights also give a proof that $\Lambda_n$ grows only like $\log n$.
 
-::: proposition prop:itp-chebyshev-log (A logarithmic bound)
+::: proposition prop:itp-chebyshev-log (A logarithmic bound) {lean="none: the proof needs a bound of a sum of cotangents by a logarithm, and it is long"}
 For the Chebyshev points of degree $n \ge 1$, $\Lambda_n \le 2 \log n + 2 + 2\pi$.
 :::
 

@@ -4,7 +4,7 @@ title: Elementary divisors and the Jordan form again
 
 A companion block $C(d)$ can split further when $d$ has coprime factors. This splitting uses the factorization of $d$ into irreducible polynomials (@prop:minp-unique-factorization). It gives a second canonical form, and when $\chi_A$ splits, it gives the Jordan form.
 
-::: proposition prop:rcf-companion-split (A companion matrix splits by coprime factors)
+::: proposition prop:rcf-companion-split (A companion matrix splits by coprime factors) {lean="none: Mathlib has no companion matrix of a polynomial"}
 Let $p = q_1^{e_1} \cdots q_r^{e_r}$, with $q_1, \dots, q_r$ distinct monic irreducible polynomials. Then
 $$ C(p) \sim C(q_1^{e_1}) \oplus \dots \oplus C(q_r^{e_r}). $$
 :::
@@ -22,7 +22,7 @@ Let $A$ have the invariant factors $d_1, \dots, d_s$. Write each $d_i$ as a prod
 ::: lean def:rcf-elementary-divisors
 :::
 
-::: theorem thm:rcf-elementary-form (The elementary divisor form)
+::: theorem thm:rcf-elementary-form (The elementary divisor form) {lean="none: Mathlib has no companion matrix of a polynomial and no elementary divisors of a matrix"}
 Each $A$ is similar to the direct sum of the companion matrices $C(q^e)$ of its elementary divisors. Two matrices are similar exactly when they have the same list of elementary divisors.
 :::
 
@@ -40,7 +40,7 @@ The exponents of $x - 1$ and $x^2 + 1$ in the invariant factors $d_1, d_2, d_3$ 
 
 When $q = x - \lambda$, the block $C((x - \lambda)^k)$ is similar to the Jordan block of Chapter 6.
 
-::: lemma lem:rcf-jordan-block (A Jordan block is a companion matrix)
+::: lemma lem:rcf-jordan-block (A Jordan block is a companion matrix) {lean="none: Mathlib has no companion matrix of a polynomial"}
 $J_k(\lambda) \sim C\big((x - \lambda)^k\big)$.
 :::
 
@@ -48,7 +48,7 @@ $J_k(\lambda) \sim C\big((x - \lambda)^k\big)$.
 In $xI - J_k(\lambda)$, delete the first column and the last row. What remains has $-1$ on its diagonal and zeros above it, so this minor is $(-1)^{k-1}$, and $D_{k-1} = 1$. The determinant is $(x - \lambda)^k$. So $J_k(\lambda)$ has the one invariant factor $(x - \lambda)^k$, like the companion matrix (@lem:rcf-companion-smith), and @thm:rcf-similarity applies.
 :::
 
-::: corollary cor:rcf-jordan-again (The Jordan form from the elementary divisors)
+::: corollary cor:rcf-jordan-again (The Jordan form from the elementary divisors) {lean="none: the proof needs the elementary divisor form, which Mathlib does not have"}
 If $\chi_A$ splits over $F$, then each elementary divisor of $A$ is $(x - \lambda)^k$ for an eigenvalue $\lambda$, and
 $$ A \sim \bigoplus J_k(\lambda), $$
 with one block for each elementary divisor $(x - \lambda)^k$. The Jordan form is unique up to the order of the blocks.

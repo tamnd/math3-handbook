@@ -1,14 +1,14 @@
 ---
 title: Không gian con như tích ngoài và tọa độ Plücker
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/05-wedge-plucker.md
-source_hash: "2e3afe7d"
+source_hash: "d6854838"
 translator: agent
 reviewed_by: ""
 ---
 
 Một mặt phẳng qua 0 trong $\mathbb{R}^3$ có nhiều cơ sở, và mỗi cơ sở $u, v$ cho một tích ngoài $u \wedge v$. Các tích ngoài này chỉ khác nhau một thừa số. Vậy mặt phẳng cho một đường thẳng trong $\Lambda^2 \mathbb{R}^3$, và bạn có thể tính toán với đường thẳng đó thay cho mặt phẳng. Mục này làm như vậy cho các không gian con có số chiều bất kỳ.
 
-::: proposition prop:wedge-subspace (Một không gian con cho một tích ngoài sai khác một thừa số)
+::: proposition prop:wedge-subspace (Một không gian con cho một tích ngoài sai khác một thừa số) {lean="none: chứng minh cần tích ngoài của k vectơ dưới một phép đổi cơ sở bằng ma trận C, và nó dài"}
 Cho $U$ là một không gian con của $V$ với một cơ sở $u_1, \dots, u_k$.
 
 1. Nếu $u_1', \dots, u_k'$ là một cơ sở khác của $U$, với $u_j' = \sum_i c_{ij} u_i$, thì $u_1' \wedge \dots \wedge u_k' = \det C \; u_1 \wedge \dots \wedge u_k$, và $\det C \ne 0$.
@@ -38,7 +38,7 @@ Tập các đường thẳng qua 0 trong một không gian $W$ là không gian x
 $$ \mathrm{Gr}(k, V) \to \mathbb{P}(\Lambda^k V), \qquad U \mapsto \text{đường thẳng qua } u_1 \wedge \dots \wedge u_k , $$
 được định nghĩa tốt và là đơn ánh. Ảnh của nó là tập các đường thẳng của các $k$-vectơ khả phân khác không. Với $k = 2$, có một phép thử tính khả phân bằng các phương trình bậc hai.
 
-::: theorem thm:wedge-decomposable (Các hệ thức Plücker)
+::: theorem thm:wedge-decomposable (Các hệ thức Plücker) {lean="none: Mathlib không có các hệ thức Plücker"}
 Cho $V$ có cơ sở $e_1, \dots, e_n$, và cho $\omega = \sum_{i < j} p_{ij}\, e_i \wedge e_j$ là một 2-vectơ. Khi đó $\omega$ khả phân khi và chỉ khi
 $$ p_{ab}\, p_{cd} - p_{ac}\, p_{bd} + p_{ad}\, p_{bc} = 0 \quad \text{với mọi } a < b < c < d . $$
 Nếu $1 + 1 \ne 0$ trong $F$, điều này đúng khi và chỉ khi $\omega \wedge \omega = 0$.

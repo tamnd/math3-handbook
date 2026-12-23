@@ -22,7 +22,7 @@ After this chapter you can:
 - add and multiply in $W_n(A)$, and use ghost components without an error in characteristic $p$;
 - work with $F$, $V$ and $[a]$, and say when $VF = p$ holds;
 - recognize $W(A)$ for a perfect ring $A$, and lift maps to it;
-- describe each complete discrete valuation ring of mixed characteristic with a perfect residue field by $W(k)$ and one Eisenstein polynomial;
+- describe each complete discrete valuation ring of mixed characteristic with a perfect residue field $k$ by $W(k)$ and one Eisenstein polynomial;
 - write down cyclic extensions of degree $p^n$ of a field of characteristic $p$.
 
 ## Prerequisites

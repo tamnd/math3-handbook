@@ -21,7 +21,7 @@ The recurrence comes from expanding $\det(T_i - xI)$ along its last row. It has 
 $$ d_1 = a_1 - x , \qquad d_i = a_i - x - \frac{b_{i - 1}^{2}}{d_{i - 1}} . $$
 The sequence changes sign from $q_{i - 1}$ to $q_i$ exactly when $d_i < 0$, so $\nu(x)$ is the number of negative pivots.
 
-::: theorem thm:evc-sturm-count (Sturm count)
+::: theorem thm:evc-sturm-count (Sturm count) {lean="none: the proof needs Cauchy interlacing for the leading submatrices, which Mathlib does not have"}
 Let $T$ be real symmetric tridiagonal, and let $x$ be a real number with $q_i(x) \ne 0$ for $i = 1, \dots, n$. Then $\nu(x)$ is the number of eigenvalues of $T$ that are less than $x$.
 :::
 
@@ -80,7 +80,7 @@ for p := 0; p < n-1; p++ {
 
 A later rotation fills in entries that an earlier one made zero, so the method does not end. The measure of progress is $\operatorname{off}(A)$, the Frobenius norm of the off-diagonal part.
 
-::: proposition prop:evc-jacobi-off (Progress of a Jacobi rotation)
+::: proposition prop:evc-jacobi-off (Progress of a Jacobi rotation) {lean="none: this library has no Jacobi rotation as a matrix yet, and the proof is a long computation"}
 A rotation that makes $a_{pq}$ zero gives $\operatorname{off}(A')^{2} = \operatorname{off}(A)^{2} - 2 a_{pq}^{2}$. If $\lvert a_{pq} \rvert$ is the largest off-diagonal entry, then
 $$ \operatorname{off}(A')^{2} \le \Bigl( 1 - \frac{2}{n (n - 1)} \Bigr) \operatorname{off}(A)^{2} . $$ {#eq:evc-jacobi-off}
 :::

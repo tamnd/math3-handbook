@@ -63,7 +63,7 @@ Non-example: the iteration $x_{k + 1} = x_k + \tau r_k$ with a fixed $\tau$ also
 
 ## The rate
 
-::: theorem thm:itm-descent-rate (Rate of steepest descent)
+::: theorem thm:itm-descent-rate (Rate of steepest descent) {lean="none: the proof needs the Kantorovich inequality, which Mathlib does not have"}
 Let $A$ be symmetric positive definite with the condition number $\kappa$, and $e_k = x^{*} - x_k$. Steepest descent satisfies
 $$ \lVert e_{k + 1} \rVert_A \le \frac{\kappa - 1}{\kappa + 1} \lVert e_k \rVert_A . $$
 :::

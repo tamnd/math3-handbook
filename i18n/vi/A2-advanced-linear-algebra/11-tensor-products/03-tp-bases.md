@@ -1,7 +1,7 @@
 ---
 title: Cơ sở và hạng
 source: content/A2-advanced-linear-algebra/11-tensor-products/03-tp-bases.md
-source_hash: "b0d8a014"
+source_hash: "3c4e5bcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Tensor chỉ phụ thuộc vào $v$ và $w$; ma trận còn phụ thuộc vào c
 
 Các tensor thuần khác không chính là các tensor hạng 1. Với một tensor có hai thừa số, hạng là một số quen thuộc.
 
-::: proposition prop:tp-rank-matrix (Hạng tensor là hạng ma trận)
+::: proposition prop:tp-rank-matrix (Hạng tensor là hạng ma trận) {lean="none: thư viện này có hạng tensor, nhưng không có liên hệ của nó với hạng của ma trận hệ số; chứng minh dài"}
 Hạng tensor của $t \in V \otimes W$ bằng hạng của ma trận hệ số của nó trong một cặp cơ sở bất kỳ.
 :::
 

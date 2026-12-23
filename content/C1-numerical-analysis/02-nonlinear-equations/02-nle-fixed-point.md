@@ -23,7 +23,7 @@ then $\lambda$ is the **asymptotic error constant** of the order $q$; for $q = 1
 
 An order $q > 1$ in this sense gives superlinear convergence. The constant $\lambda$ decides the digits gained for large $n$, while the bound $C$ of @def:order-of-convergence holds for all $n \ge N$. A non-example: $e_n = 1/n!$ converges superlinearly, but $\lvert e_{n + 1} \rvert / \lvert e_n \rvert^q \to \infty$ for every $q > 1$, so no order above 1 has a finite constant.
 
-::: theorem thm:nle-fixed-point-order (The order of a fixed point iteration)
+::: theorem thm:nle-fixed-point-order (The order of a fixed point iteration) {lean="none: the proof needs Taylor's theorem with a remainder at each step and a limit of the error ratios, and it is long"}
 Let $q \ge 2$, let $g$ be $q$ times continuously differentiable near a fixed point $p$, and let
 $$ g'(p) = \dots = g^{(q - 1)}(p) = 0 \ne g^{(q)}(p) . $$
 Then for $x_0$ close to $p$ the iteration converges to $p$, and if $e_n \ne 0$ for all $n$,
@@ -85,7 +85,7 @@ if d == 0 {
 xn := x - (y-x)*(y-x)/d
 ```
 
-::: theorem thm:nle-steffensen (Steffensen's method has order 2)
+::: theorem thm:nle-steffensen (Steffensen's method has order 2) {lean="none: the proof needs Taylor's theorem with a remainder for g at two points and a limit as x tends to p, and it is long"}
 Let $g$ be twice continuously differentiable near a fixed point $p$ with $\lambda = g'(p) \ne 1$. Then for $x$ near $p$, $x \ne p$, the denominator of @eq:nle-steffensen is not 0, and
 $$ \frac{S(x) - p}{(x - p)^2} \to \frac{\lambda \, g''(p)}{2 (\lambda - 1)} \qquad (x \to p) . $$
 :::

@@ -945,6 +945,8 @@ symbols:
         meaning: the sum of the curvatures of the boundary at one of its points
       - scope: G8/08-cartan-hadamard-theorem
         meaning: a Hadamard manifold
+      - scope: T5/11-hilbert-symbol
+        meaning: the hyperbolic form xy, the nondegenerate quadratic form of rank 2 with a zero
       - scope: G12/12-lattices
         meaning: 'the subgroup of SL(n, R) that preserves a quadratic form Q'
   - latex: '\hat{\mathbf{x}}'
@@ -985,6 +987,8 @@ symbols:
     concept: svd
     volume: A1
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P2
         meaning: the covariance matrix of a random vector
       - scope: N11/03-weak-solutions
@@ -1083,6 +1087,8 @@ symbols:
     local:
       - meaning: the measures are mutually singular, as \mu \perp \nu
         scope: N6/09-radon-nikodym
+      - scope: T5/11-hilbert-symbol
+        meaning: the orthogonal sum of two quadratic forms, as Q \perp Q'
 
   # S12 Chapter 2
 
@@ -2031,6 +2037,8 @@ symbols:
         meaning: the bilinear form on the dual space of H that comes from the Killing form
       - scope: G8/12-bochner-method
         meaning: the inner product of two forms in L^2, the integral of their inner product at each point
+      - scope: T5/11-hilbert-symbol
+        meaning: the Hilbert symbol of two nonzero elements of a local field, 1 or -1, as (a, b)
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -3061,6 +3069,10 @@ symbols:
     local:
       - meaning: the number of partitions of n into an odd number of distinct parts, as o(n)
         scope: D11
+      - scope: T5/12-hasse-minkowski
+        meaning: 'the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)'
+      - scope: T5/11-hilbert-symbol
+        meaning: the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -3400,6 +3412,10 @@ symbols:
         meaning: the exponent of the different of a finite separable extension L/K, as d(L/K)
       - scope: G12/06-representations-su2
         meaning: 'the element of SU(2) over the turn by 2t about the z-axis, the diagonal matrix with the entries e^{it} and e^{-it}, as d(t)'
+      - scope: T5/12-hasse-minkowski
+        meaning: 'the discriminant of a nondegenerate quadratic form Q over the rational numbers, a class in Q^*/Q^{*2}, as d(Q)'
+      - scope: T5/11-hilbert-symbol
+        meaning: the discriminant of a nondegenerate quadratic form Q, the class of a_1 ... a_n in K^*/K^{*2}, as d(Q)
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4723,6 +4739,8 @@ symbols:
     concept: cantor-set
     volume: N3
     local:
+      - scope: P8
+        meaning: a large universal constant, which can change from line to line
       - meaning: the Chernoff information of two laws
         scope: P3/08-large-deviations
       - meaning: the continuous paths
@@ -5227,6 +5245,10 @@ symbols:
         meaning: the exponential e^{2 pi i x}, as e(x)
       - scope: T5/05-extensions
         meaning: the ramification index of an extension of valued fields, the index of the value group of K in that of L, as e(L/K)
+      - scope: T5/12-hasse-minkowski
+        meaning: 'the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)'
+      - scope: T5/11-hilbert-symbol
+        meaning: the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5690,6 +5712,8 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
+      - scope: P8
+        meaning: a small universal constant, which can change from line to line
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -5727,6 +5751,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'a random point of the sphere S^{n-1} with the uniform law'
       - scope: C4/12-nonconvex
         meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
@@ -7795,6 +7821,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
         meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
@@ -9703,6 +9731,8 @@ symbols:
         meaning: the number of closed points of degree d over a finite field, as N_d
       - scope: T5/07-ramification-groups
         meaning: the norm on the level m of the units, from U_L^(psi(m))/U_L^(psi(m)+1) to U_K^(m)/U_K^(m+1), as N_m
+      - scope: T5/11-hilbert-symbol
+        meaning: the group of the norms from K(sqrt a) to K, as N_a
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -11088,6 +11118,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: P8
+        meaning: a standard Gaussian variable, or a standard Gaussian vector in R^n
       - scope: C8/07-hamiltonian-mechanics
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi
@@ -14015,6 +14047,28 @@ symbols:
     meaning: 'the number of places at which the word u occurs in the word w'
     concept: substitution-on-words
     volume: N16
+  # T5 Local Fields, Chapter 11
+  - latex: '(., .)_{.}'
+    meaning: the Hilbert symbol in the completion Q_v, as (a, b)_v
+    concept: hilbert-symbol
+    volume: T5
+  - latex: '\varepsilon(.)'
+    meaning: the Hasse invariant of a nondegenerate quadratic form over a local field, as \varepsilon(Q)
+    concept: hasse-invariant
+    volume: T5
+    local:
+      - scope: A9/12-weyl-character-formula
+        meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
+  # T5 Chapter 12
+  - latex: '\varepsilon_{.}(.)'
+    meaning: 'the Hasse invariant of a quadratic form over the rational numbers at the place v, as \varepsilon_v(Q)'
+    volume: T5
+  - latex: '\mathbb{Q}_\infty'
+    meaning: 'the field of the real numbers, as the completion of the rational numbers at the place \infty'
+    volume: T5
+  - latex: '\mathsf A_{a,b}'
+    meaning: the quaternion algebra over K with i^2 = a and j^2 = b
+    volume: T5
   # G12 Lie Groups, Chapter 7
   - latex: '\widehat{G}'
     meaning: 'the set of the isomorphism classes of the irreducible representations of a compact group G'

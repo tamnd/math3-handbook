@@ -1,7 +1,7 @@
 ---
 title: Các công thức ghép và công thức Euler-Maclaurin
 source: content/C1-numerical-analysis/06-quadrature/04-qdr-euler-maclaurin.md
-source_hash: "c6a7434e"
+source_hash: "c6a48cf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Các đa thức Bernoulli $B_1$ đến $B_4$ trên $[0, 1]$. $B_1$ và $B_3$ (n�
 
 ## Công thức
 
-::: theorem thm:qdr-euler-maclaurin (Công thức Euler-Maclaurin)
+::: theorem thm:qdr-euler-maclaurin (Công thức Euler-Maclaurin) {lean="none: Mathlib có các đa thức Bernoulli, nhưng không có công thức Euler-Maclaurin"}
 Cho $f \in C^{2m}[a, b]$ với $m \ge 1$, cho $h = (b - a)/n$, và cho $\tilde{B}_{2m}$ là hàm tuần hoàn chu kỳ 1 bằng $B_{2m}$ trên $[0, 1)$. Khi đó
 $$ T_n(f) - \int_a^b f = \sum_{k = 1}^{m} \frac{B_{2k}}{(2k)!} \, h^{2k} \bigl( f^{(2k - 1)}(b) - f^{(2k - 1)}(a) \bigr) + R_m , $$ {#eq:qdr-euler-maclaurin}
 với

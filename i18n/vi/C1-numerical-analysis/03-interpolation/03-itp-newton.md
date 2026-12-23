@@ -1,7 +1,7 @@
 ---
 title: Dạng Newton và tỉ sai phân
 source: content/C1-numerical-analysis/03-interpolation/03-itp-newton.md
-source_hash: "d7679f49"
+source_hash: "398b77cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ thuộc $\mathcal{P}_k$. Nó nhận giá trị $f(x_0)$ tại $x_0$ và $f(x_k)$
 
 ## Dạng Newton
 
-::: proposition prop:itp-newton (Dạng Newton)
+::: proposition prop:itp-newton (Dạng Newton) {lean="none: Mathlib có nội suy Lagrange, nhưng không có tỉ sai phân"}
 Đa thức $p_n \in \mathcal{P}_n$ nội suy $f$ tại các nút phân biệt $x_0, \dots, x_n$ là
 $$ p_n(x) = \sum_{k = 0}^{n} f[x_0, \dots, x_k] \prod_{i = 0}^{k - 1} (x - x_i) . $$ {#eq:itp-newton}
 Biểu thức này là **dạng Newton** của $p_n$.
@@ -85,7 +85,7 @@ Phép kiểm thử của gói kiểm tra rằng giá trị này khớp với cô
 
 ## Tỉ sai phân và đạo hàm
 
-::: theorem thm:itp-divided-mean (Tỉ sai phân và đạo hàm)
+::: theorem thm:itp-divided-mean (Tỉ sai phân và đạo hàm) {lean="none: Mathlib không có tỉ sai phân, và chứng minh cần định lý Rolle n lần"}
 Cho $f \in C^{n}[a, b]$ và cho $x_0, \dots, x_n$ là các điểm phân biệt của $[a, b]$. Khi đó có một $\xi$ nằm giữa nút nhỏ nhất và nút lớn nhất với
 $$ f[x_0, \dots, x_n] = \frac{f^{(n)}(\xi)}{n!} . $$
 :::

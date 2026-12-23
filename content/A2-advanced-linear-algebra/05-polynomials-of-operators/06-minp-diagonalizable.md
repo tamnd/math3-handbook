@@ -4,7 +4,7 @@ title: Diagonalizability
 
 A1 decided diagonalizability by counting eigenvectors: a matrix is diagonalizable when the geometric multiplicity of each eigenvalue equals its algebraic multiplicity (A1, @cor:eig-diagonalizable-multiplicities). The minimal polynomial gives a test that needs no eigenvectors.
 
-::: theorem thm:minp-diagonalizable (Diagonalizability)
+::: theorem thm:minp-diagonalizable (Diagonalizability) {lean="none: Mathlib has no diagonalizable operators in the sense of a basis of eigenvectors"}
 An operator $T$ on a finite-dimensional space over $F$ is diagonalizable exactly when its minimal polynomial splits over $F$ with distinct roots:
 $$ m_T = (x - \lambda_1)(x - \lambda_2) \cdots (x - \lambda_k), \qquad \lambda_i \neq \lambda_j \text{ for } i \neq j. $$
 :::
@@ -32,7 +32,7 @@ Two matrices with the same characteristic polynomial $(x - 1)^2$ and different m
 
 The minimal polynomial of the restriction $T|_U$ to an invariant subspace divides $m_T$, since $m_T$ kills $T|_U$. A divisor of a product of distinct factors $x - \lambda_i$ is again such a product. This gives a short proof of a lemma of Chapter 4 (@lem:inv-restriction-diagonalizable).
 
-::: corollary cor:minp-restriction (Restrictions)
+::: corollary cor:minp-restriction (Restrictions) {lean="none: Mathlib has the restriction of a semisimple operator, but no diagonalizable operators in the sense of a basis of eigenvectors"}
 If $T$ is diagonalizable and $U$ is invariant under $T$, then $T|_U$ is diagonalizable.
 :::
 

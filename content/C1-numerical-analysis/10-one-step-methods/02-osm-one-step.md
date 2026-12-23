@@ -66,7 +66,7 @@ $$ \lvert \tau_{n + 1} \rvert \le C h^{p + 1} \quad \text{for all } 0 < h \le h_
 
 The largest such $p$ is the **order of the method**. The local error has the power $p + 1$, one more than the order. The reason is that about $(T - t_0)/h$ local errors add up to the global error, and the global error will be of size $h^{p}$. Euler's method has order 1, and Heun's method has order 2.
 
-::: proposition prop:osm-consistent-order-one (Consistency and order one)
+::: proposition prop:osm-consistent-order-one (Consistency and order one) {lean="none: the proof needs Taylor's theorem with a remainder for the solution and limits that are uniform in n, and it is long"}
 Let the solution $y$ of @eq:osm-ivp have a bounded second derivative on $[t_0, T]$, and let $\lvert \Phi(t, z; h) - \Phi(t, z; 0) \rvert \le M h$ for all $t$, $z$ and $h$. If the method is consistent, it has order at least 1. Conversely, if $\tau_{n + 1} / h \to 0$ as $h \to 0$ for every solution of every start value, uniformly in $n$, then the method is consistent.
 :::
 

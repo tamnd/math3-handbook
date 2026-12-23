@@ -19,7 +19,7 @@ In a basis $v_1, \dots, v_n$ the matrix $A$ with the entries $a_{jk} = H(v_j, v_
 
 ## Inertia
 
-::: theorem thm:form-hermitian-inertia (Sylvester's law for Hermitian forms)
+::: theorem thm:form-hermitian-inertia (Sylvester's law for Hermitian forms) {lean="none: Mathlib has the signature of a real quadratic form, but not the law of inertia for Hermitian forms"}
 Let $H$ be a Hermitian form on a complex space $V$ of dimension $n$. Then $V$ has a basis $v_1, \dots, v_n$ with $H(v_j, v_k) = 0$ for $j \neq k$ and each $H(v_k, v_k)$ equal to $1$, $-1$ or $0$. The numbers $n_+$, $n_-$ and $n_0$ of each value do not depend on the basis. For each matrix $A$ of $H$, $n_+$ and $n_-$ count the positive and the negative eigenvalues of $A$, with multiplicity.
 :::
 

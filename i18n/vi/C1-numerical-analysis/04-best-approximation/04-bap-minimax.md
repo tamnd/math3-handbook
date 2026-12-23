@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ minimax
 source: content/C1-numerical-analysis/04-best-approximation/04-bap-minimax.md
-source_hash: "38669068"
+source_hash: "923898d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $f \in C[a, b]$ và $n \ge 0$. Một đa thức $p^* \in \mathcal{P}_n$ vớ
 Theo @thm:bap-existence, xấp xỉ minimax tồn tại. Ta nói rằng $e = f - p$ dao động đều tại $m$ điểm nếu có các điểm $a \le x_1 < x_2 < \dots < x_m \le b$ và một dấu $\sigma = \pm 1$ với
 $$ e(x_i) = \sigma \, (-1)^{i} \, \lVert e \rVert_\infty \qquad (i = 1, \dots, m) . $$ {#eq:bap-alternation}
 
-::: theorem thm:bap-equioscillation (Định lý dao động đều)
+::: theorem thm:bap-equioscillation (Định lý dao động đều) {lean="none: Mathlib không có lý thuyết xấp xỉ đều tốt nhất bằng đa thức, và chứng minh dài"}
 Cho $f \in C[a, b]$ và $p \in \mathcal{P}_n$. Khi đó $p$ là một xấp xỉ minimax bậc $n$ cho $f$ khi và chỉ khi $f - p$ dao động đều tại $n + 2$ điểm của $[a, b]$. Xấp xỉ minimax là duy nhất.
 :::
 
@@ -46,7 +46,7 @@ Một phản ví dụ: dao động đều tại ít điểm hơn là không đ�
 
 Lập luận cho điều kiện đủ chứng minh được nhiều hơn: mọi sự xen kẽ dấu, kể cả với độ lớn không bằng nhau, đều cho một cận dưới của $E_n(f)$.
 
-::: proposition prop:bap-de-la-vallee-poussin (Cận dưới de la Vallée Poussin)
+::: proposition prop:bap-de-la-vallee-poussin (Cận dưới de la Vallée Poussin) {lean="none: chứng minh cần xấp xỉ đều tốt nhất E_n của f, mà Mathlib không có"}
 Cho $p \in \mathcal{P}_n$, và cho $a \le x_1 < \dots < x_{n + 2} \le b$ là các điểm tại đó $f - p$ khác không với dấu xen kẽ. Khi đó
 $$ \min_{i} \lvert f(x_i) - p(x_i) \rvert \le E_n(f) \le \lVert f - p \rVert_\infty . $$
 :::

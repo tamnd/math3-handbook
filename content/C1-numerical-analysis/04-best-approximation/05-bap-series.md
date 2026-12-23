@@ -55,7 +55,7 @@ return c
 
 The first rate concerns functions with finitely many derivatives. For a function $g$ that is continuously differentiable on $[-1, 1]$ except at finitely many points, where it may jump, we let $V(g)$ be $\int_{-1}^{1} \lvert g' \rvert \, dx$ plus the sum of the sizes of the jumps. This is the total variation of $g$.
 
-::: proposition prop:bap-bv-decay (Decay for limited smoothness)
+::: proposition prop:bap-bv-decay (Decay for limited smoothness) {lean="none: Mathlib has no Chebyshev series, and the proof needs integration by parts against a function of bounded variation"}
 Let $\nu \ge 0$, let $f, f', \dots, f^{(\nu - 1)}$ be continuous on $[-1, 1]$, and let $f^{(\nu)}$ be of the kind above with total variation $V$. Then for $k > \nu$
 $$ \lvert a_k \rvert \le \frac{2V}{\pi \, k (k - 1) \cdots (k - \nu)} . $$
 :::
@@ -87,7 +87,7 @@ The map sends the unit circle onto $[-1, 1]$, twice, and the annulus $1 < \lvert
 Bernstein ellipses $E_\rho$ for $\rho = 1.22$, $1.5$ and $2$ around the interval $[-1, 1]$ (thick). The poles $\pm i/5$ of Runge's function (dots) lie on the ellipse with $\rho = 1.2198$ (accent).
 :::
 
-::: theorem thm:bap-analytic-decay (Decay for analytic functions)
+::: theorem thm:bap-analytic-decay (Decay for analytic functions) {lean="none: the proof needs Chebyshev series and a contour integral on the Bernstein ellipse, which Mathlib does not have"}
 Let $f$ be analytic in the open region bounded by $E_\rho$, with $\lvert f \rvert \le M$ there. Then
 1. $\lvert a_k \rvert \le 2M \rho^{-k}$ for $k \ge 1$;
 2. $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$ for the truncation $f_n$;

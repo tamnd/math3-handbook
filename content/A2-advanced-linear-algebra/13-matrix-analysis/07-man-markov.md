@@ -4,7 +4,7 @@ title: How fast a Markov chain mixes
 
 A1 proved that $P^k x \to q$ for a regular chain when $P$ is diagonalizable. Now the spectral radius gives the rate for every regular chain, with no condition on $P$. As in A1, $P$ is stochastic, its columns are probability vectors, and $q$ is the steady state. We write $\mathbf{1} = (1, \dots, 1)$, so that $\mathbf{1}^{\mathsf T} P = \mathbf{1}^{\mathsf T}$ and $\mathbf{1}^{\mathsf T} q = 1$.
 
-::: theorem thm:man-markov-rate (The rate of a Markov chain)
+::: theorem thm:man-markov-rate (The rate of a Markov chain) {lean="none: the proof needs the Perron-Frobenius theorem for primitive matrices and Gelfand's formula for the matrix Q, and it is long"}
 Let $P$ be a primitive stochastic matrix with steady state $q$, and let $\gamma$ be the largest size of an eigenvalue of $P$ other than the eigenvalue $1$, with $\gamma = 0$ for $n = 1$. Then $\gamma < 1$, and with $Q = P - q \mathbf{1}^{\mathsf T}$,
 $$ P^k x - q = Q^k x, \qquad \lim_{k \to \infty} \lVert Q^k \rVert^{1/k} = \gamma , $$
 for every probability vector $x$, every $k \ge 1$ and every operator norm. So $\lVert P^k x - q \rVert \le C_\varepsilon (\gamma + \varepsilon)^k$ for each $\varepsilon > 0$, with a constant $C_\varepsilon$.

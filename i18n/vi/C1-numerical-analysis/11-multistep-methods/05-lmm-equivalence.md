@@ -1,7 +1,7 @@
 ---
 title: Định lý tương đương của Dahlquist
 source: content/C1-numerical-analysis/11-multistep-methods/05-lmm-equivalence.md
-source_hash: "f709939b"
+source_hash: "80f56f54"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ các giá trị tính được thỏa mãn $\max_{t_n \le T} \lvert y(t_n) - y_n
 
 Định lý tiếp theo là **định lý tương đương của Dahlquist** [@dahlquist1956]. @fig:lmm-equivalence cho thấy sơ đồ chứng minh của nó.
 
-::: theorem thm:lmm-equivalence (Định lý tương đương của Dahlquist)
+::: theorem thm:lmm-equivalence (Định lý tương đương của Dahlquist) {lean="none: chứng minh dài: nó cần các lũy thừa bị chặn của ma trận đồng hành và một cận Gronwall rời rạc"}
 Một phương pháp đa bước tuyến tính là hội tụ khi và chỉ khi nó nhất quán và có tính ổn định không.
 :::
 
@@ -65,7 +65,7 @@ Số hạng thứ nhất tiến về 0 theo giả thiết về các giá trị k
 
 Cận @eq:lmm-global-bound cho nhiều hơn sự hội tụ. Nếu các sai số địa phương là $O(h^{p + 1})$, tổng của chúng trên $(T - t_0)/h$ bước là $O(h^{p})$.
 
-::: theorem thm:lmm-order-convergence (Bậc hội tụ)
+::: theorem thm:lmm-order-convergence (Bậc hội tụ) {lean="none: chứng minh dài: nó cần các lũy thừa bị chặn của ma trận đồng hành và một cận Gronwall rời rạc"}
 Cho phương pháp @eq:lmm-method có tính ổn định không và có bậc $p \ge 1$, cho nghiệm $y$ thuộc $C^{p + 1}[t_0, T]$, và cho các giá trị khởi đầu thỏa mãn $\max_{j < k} \lvert y(t_j) - y_j \rvert \le C_0 h^{p}$. Khi đó có $C$ và $h_0 > 0$ với
 $$ \max_{t_n \le T} \lvert y(t_n) - y_n \rvert \le C h^{p} \qquad (0 < h \le h_0) . $$
 :::
