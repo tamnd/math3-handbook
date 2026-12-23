@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số khuyết"
 source: content/N12-spectral-theory/02-self-adjointness/05-sadj-deficiency.md
-source_hash: "f293ff32"
+source_hash: "9eef0628"
 translator: agent
 reviewed_by: ""
 ---
