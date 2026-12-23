@@ -58,7 +58,7 @@ Conversely let $x = \frac gh$ with polynomials $g$ and $h$ without a common fact
 2. If $a_{n + m} = a_n$ for all $n \geq N$, then @eq:lcmp-recursion holds with $d = m$, $c_m = 1$ and the other $c_i = 0$. Conversely, let @eq:lcmp-recursion hold. The $d$ elements $(a_{n - d}, \ldots, a_{n - 1})$ determine $a_n$, and so all later coefficients. There are only finitely many lists of $d$ elements of $k$. So the same list occurs for two numbers $n$, and from there on the sequence is periodic.
 :::
 
-For infinite $k$ part 2 is false: $\frac{1}{1 - 2t} = \sum 2^nt^n$ over $\mathbb{Q}$ is not periodic.
+For infinite $k$ part 2 can be false: $\frac{1}{1 - 2t} = \sum 2^nt^n$ over $\mathbb{Q}$ is not periodic.
 
 ::: example ex:lcmp-fibonacci (Fibonacci numbers modulo $p$)
 The coefficients of $x = \frac{1}{1 - t - t^2}$ satisfy $a_n = a_{n - 1} + a_{n - 2}$ with $a_0 = a_1 = 1$. They are the Fibonacci numbers in $k$. Over $\mathbb{F}_2$ they are $1, 1, 0, 1, 1, 0, \ldots$ with the period 3. So
