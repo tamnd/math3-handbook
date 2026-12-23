@@ -1434,6 +1434,8 @@ symbols:
         scope: C8/11-perturbation-kam
       - scope: G12/05-haar-measure
         meaning: 'the measure |omega| of a differential form omega of top degree without zeros'
+      - scope: G17
+        meaning: 'the word length of an element g of a group for the generators S, as |g| or |g|_S'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1940,6 +1942,8 @@ symbols:
         scope: F5/13-hilberts-tenth-problem
       - scope: A9
         meaning: a chain of reflections, shifted by rho, leads from lambda down to mu, as mu \preceq lambda
+      - scope: G17/01-cayley-graphs
+        meaning: 'f is at most g, up to constants and a linear term'
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -2863,6 +2867,8 @@ symbols:
         meaning: the least number of generators of an ideal of definition of a local ring A
       - scope: G7/09-blowing-up
         meaning: the dimension of O'/O for the local ring O of a curve at p and its integral closure O'
+      - scope: G17/01-cayley-graphs
+        meaning: 'the Dehn function of a finite presentation'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2880,6 +2886,8 @@ symbols:
         meaning: the triangle group Delta(p, q, r) with the angles pi/p, pi/q, pi/r
       - scope: C6/06-time-frequency
         meaning: the spread of a function g in L^2(R), the standard deviation of the density |g|^2/||g||^2, as \Delta(g)
+      - scope: G17/01-cayley-graphs
+        meaning: 'the distortion of a subgroup'
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -3402,6 +3410,8 @@ symbols:
         meaning: 'the discriminant of a nondegenerate quadratic form Q over the rational numbers, a class in Q^*/Q^{*2}, as d(Q)'
       - scope: T5/11-hilbert-symbol
         meaning: the discriminant of a nondegenerate quadratic form Q, the class of a_1 ... a_n in K^*/K^{*2}, as d(Q)
+      - scope: G17
+        meaning: 'the word metric, |g^{-1}h|'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -3506,6 +3516,8 @@ symbols:
         meaning: the constant in the product of \xi(s, \chi) over its zeros, as B(\chi)
       - scope: T3/05-primes-in-progressions
         meaning: the constant in the sum of 1/p over a class, as B(q, a)
+      - scope: G17
+        meaning: 'the ball of radius n about 1 in a group, as B(n)'
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -5198,6 +5210,8 @@ symbols:
         meaning: the matrix of the second derivatives of a form F, as H(F)
       - scope: C6/05-z-transform
         meaning: 'the transfer function of a filter, as H(z)'
+      - scope: G17
+        meaning: 'the integer Heisenberg group H(\mathbb{Z}), with z = [x, y]'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5977,6 +5991,8 @@ symbols:
         meaning: the integral of e^{it^2} over [0, u], as F(u)
       - scope: T3/08-siegel-walfisz
         meaning: 'the product of four L-functions'
+      - scope: G17
+        meaning: 'the free group F(S) on a set S'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -6577,6 +6593,8 @@ symbols:
         meaning: 'the Laplace-Beltrami operator of the unit sphere S^2, as L_S'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the translation of functions on a group, (L_a h)(g) = h(a^{-1} g)'
+      - scope: G17
+        meaning: 'the lamplighter group L_2'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -13873,6 +13891,8 @@ symbols:
     local:
       - scope: T3/09-exponential-sums
         meaning: 'the sawtooth function, the fractional part of x minus 1/2'
+      - scope: G17
+        meaning: 'the number of elements of the ball B(n) of a group'
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'
     meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w
@@ -14057,3 +14077,16 @@ symbols:
   - latex: 'n_\alpha'
     meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
     volume: G12
+  # G17 Geometric Group Theory, Chapter 1
+  - latex: '\mathrm{Cay}(., .)'
+    meaning: the Cayley graph of a group G and a set S of generators, with edges of length 1
+    concept: cayley-graph
+    volume: G17
+  - latex: '\operatorname{Area}(.)'
+    meaning: the area of a word w that names 1
+    concept: area-of-word
+    volume: G17
+  - latex: 'BS(., .)'
+    meaning: the Baumslag-Solitar group of the integers m and n
+    concept: baumslag-solitar-group
+    volume: G17

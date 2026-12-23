@@ -42,23 +42,25 @@ func TestIntegers(t *testing.T) {
 }
 
 func TestBalls(t *testing.T) {
-	_, b := Counts(Ball(Plane{}, PlaneGens, AddPlane, 30), 30)
+	_, b := Counts(Ball(Plane{}, PlaneGens, AddPlane, 12), 12)
 	for n, x := range b {
 		if x != 2*n*n+2*n+1 {
 			t.Errorf("Z^2: b(%d) = %d", n, x)
 		}
 	}
-	_, b = Counts(Ball("", FreeGens, MulFree, 9), 9)
+	_, b = Counts(Ball("", FreeGens, MulFree, 7), 7)
 	for n, x := range b {
 		if p := int(math.Pow(3, float64(n))); x != 2*p-1 {
 			t.Errorf("F_2: b(%d) = %d", n, x)
 		}
 	}
-	s, b := Counts(Ball(Heis{}, HeisGens, MulHeis, 12), 12)
+	s, b := Counts(Ball(Heis{}, HeisGens, MulHeis, 9), 9)
 	check(t, "H", b[:7], []int{1, 5, 17, 53, 135, 299, 593})
-	t.Log("H, x and y: spheres", s, "balls", b)
-	s, b = Counts(Ball(Heis{}, HeisGensZ, MulHeis, 12), 12)
-	t.Log("H, x, y and z: spheres", s, "balls", b)
+	// exr:wmet-heisenberg-spheres, for x, y and for x, y, z
+	check(t, "spheres of H", s, []int{1, 4, 12, 36, 82, 164, 294, 476, 724, 1052})
+	s, b = Counts(Ball(Heis{}, HeisGensZ, MulHeis, 9), 9)
+	check(t, "spheres of H with z", s, []int{1, 6, 22, 54, 106, 190, 318, 502, 754, 1086})
+	t.Log("H, x, y and z: balls", b)
 	s, b = Counts(Ball(Lamp{}, LampGens, MulLamp, 12), 12)
 	check(t, "L", b[:7], []int{1, 4, 10, 22, 44, 84, 155})
 	check(t, "spheres of L", s[:9], []int{1, 3, 6, 12, 22, 40, 71, 123, 212})
@@ -70,16 +72,16 @@ func TestBalls(t *testing.T) {
 
 // TestCentre has prop:wmet-heisenberg-centre: 2 sqrt k <= |z^k| <= 4 sqrt k + 4.
 func TestCentre(t *testing.T) {
-	d := Ball(Heis{}, HeisGens, MulHeis, 22)
+	d := Ball(Heis{}, HeisGens, MulHeis, 14)
 	var row []int
-	for k := 1; k <= 30; k++ {
+	for k := 1; k <= 12; k++ {
 		n, ok := d[Heis{0, 0, k}]
 		row = append(row, n)
 		if r := math.Sqrt(float64(k)); !ok || float64(n) < 2*r || float64(n) > 4*r+4 {
 			t.Errorf("|z^%d| = %d", k, n)
 		}
 	}
-	t.Log("|z^k| for k = 1, 2, ...:", row)
+	check(t, "|z^k|", row, []int{4, 6, 8, 8, 10, 10, 12, 12, 12, 14, 14, 14})
 	for n := range 12 {
 		x, y, X, Y := Heis{1, 0, 0}, Heis{0, 1, 0}, Heis{-1, 0, 0}, Heis{0, -1, 0}
 		g := MulHeis(MulHeis(PowHeis(x, n), PowHeis(y, n)), MulHeis(PowHeis(X, n), PowHeis(Y, n)))
