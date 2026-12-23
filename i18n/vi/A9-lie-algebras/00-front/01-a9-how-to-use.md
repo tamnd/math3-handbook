@@ -76,7 +76,7 @@ Bạn có thể kiểm tra một số con số của cuốn sách ngay bây gi�
 
 ## Ký hiệu
 
-Mọi đại số Lie đều trên một trường $k$, và từ Chương 4 trở đi trên $\mathbb{C}$ trừ khi một mục nói khác. $L$ là một đại số Lie và $\mathfrak{g}$ là một đại số Lie nửa đơn. $[x, y]$ là móc, và $\operatorname{ad} x$ là ánh xạ $y \mapsto [x, y]$. $\mathfrak{n}_n$ và $\mathfrak{b}_n$ là các ma trận $n \times n$ tam giác trên chặt và tam giác trên. $V(m)$ là môđun bất khả quy của $\mathfrak{sl}_2$ có số chiều $m + 1$. $L^{(i)}$ là dãy dẫn xuất, $L^i$ là dãy tâm dưới, $Z(L)$ là tâm và $\kappa$ là dạng Killing.
+Mọi đại số Lie đều trên một trường $k$, và từ Chương 4 trở đi trên $\mathbb{C}$ trừ khi một mục nói khác. $L$ là một đại số Lie và $\mathfrak{g}$ là một đại số Lie nửa đơn. $[x, y]$ là móc, và $\operatorname{ad} x$ là ánh xạ $y \mapsto [x, y]$. $\mathfrak{n}_n$ và $\mathfrak{b}_n$ là các ma trận $n \times n$ tam giác trên ngặt và tam giác trên. $V(m)$ là môđun bất khả quy của $\mathfrak{sl}_2$ có số chiều $m + 1$. $L^{(i)}$ là dãy dẫn xuất, $L^i$ là dãy tâm dưới, $Z(L)$ là tâm và $\kappa$ là dạng Killing.
 
 $\mathfrak{h}$ là một đại số con Cartan, $\Phi$ là tập các nghiệm và $L_\alpha$ là không gian nghiệm của một nghiệm $\alpha$. $\langle \beta, \alpha \rangle = 2(\beta, \alpha)/(\alpha, \alpha)$, và $s_\alpha$ là phép phản xạ theo $\alpha$. $\alpha_1, \dots, \alpha_\ell$ là các nghiệm đơn, $\Phi^+$ là các nghiệm dương, $W$ là nhóm Weyl, $\omega_1, \dots, \omega_\ell$ là các trọng cơ bản và $\rho$ là vectơ Weyl. $U(L)$ là đại số bao phổ dụng, $M(\lambda)$ là môđun Verma và $L(\lambda)$ là thương bất khả quy của nó.
 

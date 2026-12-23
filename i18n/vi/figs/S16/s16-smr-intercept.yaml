@@ -2,3 +2,9 @@
 '(a)~a parallel cut': '(a)~một đường cắt song song'
 '(b)~two triangles on one base': '(b)~hai tam giác chung một đáy'
 '$\text{shadow } L$': '$\text{bóng } L$'
+alt:
+  s16-smr-opening: 'Một đường mặt đất ở dưới cùng. Bên trái: một kim tự tháp được tô màu, nhìn từ bên cạnh, có chiều cao H vẽ chấm xuống giữa đáy; một tia nắng nét đứt từ đỉnh xuống mặt đất, và dấu ngoặc ghi bóng L từ giữa đáy đến đó. Bên phải: cây gậy thẳng đứng h, tia nắng nét đứt của nó, và dấu ngoặc ghi bóng l.'
+  s16-smr-intercept: 'Tam giác ABC vẽ hai lần, A ở trên, B dưới bên trái, C dưới bên phải, D trên AB, E trên AC. (a) một đường cắt song song: đoạn thẳng DE, nằm ngang như BC. (b) hai tam giác chung một đáy: hai đoạn BE và CD cắt nhau; tam giác BDE và CDE chồng lên nhau, tô hai màu, trên đáy DE.'
+  s16-smr-third-ratio: Tam giác ABC, A ở trên, B ở dưới bên trái, C ở dưới bên phải. D nằm trên AB, E trên AC và F trên BC. Các đoạn thẳng nối D với E, nằm ngang như BC, và E với F, nghiêng cùng hướng với AB.
+  s16-smr-converse-fail: 'Tam giác ABC: A ở trên bên phải, B dưới bên trái, C dưới bên phải. D nằm trên AB; E và E phẩy nằm trên AC, E phẩy cao hơn. Đoạn DE nằm ngang như BC; đoạn nét đứt DE phẩy đi chếch lên. DE và DE phẩy mỗi đoạn có một gạch.'
+  s16-smr-divide: Một đoạn thẳng nằm ngang AB. Một tia đi lên từ A sang phải có năm điểm cách đều, từ P1 đến P5. Đoạn P5B vẽ liền; các đoạn nét đứt từ P1, P2, P3 và P4, cùng hướng, gặp AB tại bốn điểm; điểm thứ hai tính từ A là X.

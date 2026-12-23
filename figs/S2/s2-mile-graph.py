@@ -24,7 +24,11 @@ def apple(c, p, half=False, i=0, s=0.42):
     c.polygon(pts, color="ink", width=THIN, fill=tint("accent", 0.5))
 
 
-@figure("s2-mile-graph", size=(FULL, 2.0))
+ALT = ("A picture graph titled Apples we picked, with a row of apples for each day: Monday 3 apples, Tuesday 4 "
+       "apples and a half apple, Wednesday 2 apples. Under the graph, a key shows one apple = 2 apples.")
+
+
+@figure("s2-mile-graph", size=(FULL, 2.0), alt=ALT)
 def graph(c):
     kid(c)
     check("apples", sum(k for _, k in ROWS), 19)

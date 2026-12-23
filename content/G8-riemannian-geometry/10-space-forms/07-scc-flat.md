@@ -50,7 +50,7 @@ By @thm:shom-hurewicz $H_1$ is $\Gamma$ made abelian. In $\Gamma$ we have $be_1b
 The axes of the screw motions $a$, $b$, $c$ in the unit cell $0 \le x, y, z \le 1$ of the lattice. The axis of $a$ is the line $y = \frac14$, $z = 0$. For $b$ it is $x = 0$, $z = \frac14$, and for $c$ it is $x = \frac14$, $y = 0$. Each motion turns by $180°$ and moves by $\frac12$ along the axis, as the arrow shows. No two axes meet.
 :::
 
-No vector of $\mathbb{R}^3$ except $0$ is fixed by the three rotation parts. So no parallel field exists on this manifold, and each of its closed curves has a multiple that bounds.
+No vector of $\mathbb{R}^3$ except $0$ is fixed by the three rotation parts. So no parallel field except $0$ exists on this manifold, and each of its closed curves has a multiple that bounds.
 
 ## The space of flat tori
 

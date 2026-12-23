@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cho $E$ là một đường cong eliptic trên $\mathbb{Q}$, cho bởi một phương trình Weierstrass tối tiểu với các hệ số nguyên và biệt thức $\Delta$. Với một số nguyên tố $p \nmid \Delta$, đường cong có rút gọn tốt tại $p$ (@def:tors-good-reduction), và ta viết
 $$ N_p = \#\tilde{E}(\mathbb{F}_p) = p + 1 - a_p $$
-cho số điểm của đường cong rút gọn, với $a_p$ là vết Frobenius của Chương 6. Chặn Hasse cho $|a_p| \le 2\sqrt{p}$ (@thm:ecff-hasse), nên $N_p/p$ nằm giữa $(1 - 1/\sqrt{p})^2$ và $(1 + 1/\sqrt{p})^2$.
+cho số điểm của đường cong rút gọn, với $a_p$ là vết Frobenius của Chương 6. Cận Hasse cho $|a_p| \le 2\sqrt{p}$ (@thm:ecff-hasse), nên $N_p/p$ nằm giữa $(1 - 1/\sqrt{p})^2$ và $(1 + 1/\sqrt{p})^2$.
 
 ## Các tích của Birch và Swinnerton-Dyer
 

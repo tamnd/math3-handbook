@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.56pt" height="127.28pt" viewBox="0 0 361.56 127.28">
 <!-- figure s3-eqg-skip from figs/S3/s3-eqg-skip.py, function skip; fig:eqg-skip -->
-<metadata id="m3-figure">{"name": "s3-eqg-skip", "source": "figs/S3/s3-eqg-skip.py", "function": "skip", "labels": ["fig:eqg-skip"], "sha256": "bd0eb389ec868289100294323f618f538c2f8aa889550c64baaf2fa92084347c"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-skip", "source": "figs/S3/s3-eqg-skip.py", "function": "skip", "labels": ["fig:eqg-skip"], "sha256": "61e79fe866369042f5cefb9872ef3024790426883f7d891e8336be0c58f3e30c", "alt": "(a) 6 cái đĩa, mỗi đĩa 5 vật để đếm, xếp 2 hàng, mỗi hàng 3 đĩa; dưới hàng trên ghi 5, 10, 15, dưới hàng dưới ghi 20, 25, 30. (b) Một tia số từ 0 đến 30, mỗi số có một vạch nhỏ, ghi 0, 5, 10, cứ thế đến 30; 6 bước nhảy bằng nhau đi từ 0 đến 30, mỗi bước từ một số được ghi đến số tiếp theo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

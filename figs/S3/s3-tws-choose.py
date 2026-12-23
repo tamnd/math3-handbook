@@ -16,7 +16,12 @@ BARS = (
 )
 
 
-@figure("s3-tws-choose", size=(FULL, 2.2), panels=4, cols=2)
+ALT = ("Four bars, each with a brace over it. (a) Parts 9 and 6, with a question mark over the whole. (b) 15 over "
+       "the whole; the parts are 9 and a question mark. (c) 3 equal parts, each 5, with a question mark over the "
+       "whole. (d) 15 over the whole; 3 equal parts, each with a question mark.")
+
+
+@figure("s3-tws-choose", size=(FULL, 2.2), panels=4, cols=2, alt=ALT)
 def choose(a, b, c, d):
     check("parts", 9 + 6, 15)
     check("equal parts", 3 * 5, 15)

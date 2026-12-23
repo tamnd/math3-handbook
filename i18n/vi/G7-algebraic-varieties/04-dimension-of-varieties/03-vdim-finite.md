@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ hữu hạn"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/03-vdim-finite.md
-source_hash: "6a89f556"
+source_hash: "7ef6c0c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,13 +19,13 @@ Hai ánh xạ từ hypebol $xy = 1$ đến một đường thẳng. Trái: dọc
 
 Sự khác nhau nằm ở đại số. Hàm $x$ thỏa mãn phương trình $x^2 - tx + 1 = 0$ với hệ số cao nhất $1$ trên $k[t]$. Vậy $k[X] = k[x, 1/x]$ được sinh bởi $1$ và $x$ với tư cách một môđun trên $k[t]$. Với tư cách một môđun trên $k[x]$ nó cần mọi lũy thừa $1/x, 1/x^2, \dots$, và nó không hữu hạn sinh.
 
-::: definition def:vdim-finite (Cấu xạ hữu hạn)
+::: definition def:vdim-finite (Cấu xạ hữu hạn) {lean="none: Mathlib has no affine open neighbourhoods of points of quasi-projective varieties, so finite morphisms of varieties have no statement there"}
 Một cấu xạ $\varphi : X \to Y$ của các đa tạp tựa xạ ảnh là một **cấu xạ hữu hạn** nếu mọi điểm của $Y$ có một lân cận mở afin $V$ với hai tính chất. Tập $\varphi^{-1}(V)$ là afin, và vành $k[\varphi^{-1}(V)]$ của nó là một [[finite-algebra|đại số hữu hạn]] trên $k[V]$ qua đồng cấu $\varphi^*$.
 :::
 
 Hãy nhớ lại rằng một đại số hữu hạn là một đại số hữu hạn sinh *với tư cách một môđun* (A7, @def:intx-finite-algebra). Nếu $V$ như trong định nghĩa và $g \in k[V]$ thì $D(g) \subseteq V$ là một lân cận khác như vậy. Ở đó $\varphi^{-1}(D(g)) = D(\varphi^*g)$, và các phần tử sinh của môđun trên $k[V]$ cũng sinh ra nó sau khi ta cho phép mẫu $g$. Các đẳng cấu và các phép nhúng của các tập con đóng là hữu hạn, vì một vành thương của $k[V]$ được sinh bởi $1$. Có thể hợp thành các đại số hữu hạn. Nếu hữu hạn phần tử $b_i$ sinh ra $B$ với tư cách một môđun trên $A$, và hữu hạn phần tử $c_j$ sinh ra $C$ với tư cách một môđun trên $B$, thì các tích $b_ic_j$ sinh ra $C$ trên $A$.
 
-::: proposition prop:vdim-finite (Các tính chất của cấu xạ hữu hạn)
+::: proposition prop:vdim-finite (Các tính chất của cấu xạ hữu hạn) {lean="none: Mathlib has finite algebras and going up, but no finite morphisms of quasi-projective varieties, so their fibres and images have no statement there"}
 Cho $\varphi : X \to Y$ là một cấu xạ hữu hạn và $Z \subseteq X$ là một tập con đóng.
 
 1. Mọi thớ của $\varphi$ là hữu hạn.
@@ -47,13 +47,13 @@ Phép chiếu của hypebol đến trục $x$ có các thớ hữu hạn, nhưng
 
 ## Các phép chiếu
 
-::: definition def:vdim-projection (Phép chiếu từ một điểm)
+::: definition def:vdim-projection (Phép chiếu từ một điểm) {lean="none: Mathlib has no morphisms from open subsets of P^n to P^(n - 1), so the projection from a point has no statement there"}
 Cho $p \in \mathbb{P}^n$, và chọn các dạng tuyến tính $L_0, \dots, L_{n - 1}$ là một cơ sở của không gian các dạng tuyến tính triệt tiêu tại $p$. Khi đó **phép chiếu từ một điểm** $p$ là cấu xạ $\pi_p : \mathbb{P}^n \setminus \{ p \} \to \mathbb{P}^{n - 1}$, $x \mapsto [L_0(x) : \dots : L_{n - 1}(x)]$.
 :::
 
 Với $p = [0 : \dots : 0 : 1]$ ánh xạ này quên tọa độ cuối cùng. Các điểm có cùng ảnh với $x$ là các điểm của đường thẳng đi qua $p$ và $x$, trừ $p$. Một cơ sở khác thay đổi $\pi_p$ bằng một phép biến đổi xạ ảnh của $\mathbb{P}^{n - 1}$.
 
-::: theorem thm:vdim-projection (Các phép chiếu là hữu hạn)
+::: theorem thm:vdim-projection (Các phép chiếu là hữu hạn) {lean="none: Mathlib has no projection from a point and no finite morphisms of varieties, so the projective Noether normalization has no statement there"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh.
 
 1. Nếu $p \notin X$ thì $\pi_p : X \to \mathbb{P}^{n - 1}$ là một cấu xạ hữu hạn, và ảnh của nó là một đa tạp xạ ảnh có cùng số chiều với $X$.
@@ -80,7 +80,7 @@ Dạng afin của định lý là [[noether-normalization|chuẩn hóa Noether]]
 
 Một đa tạp xạ ảnh không thiếu điểm nào ở vô cực. Ở đó các thớ hữu hạn là đủ, với mọi cấu xạ.
 
-::: proposition prop:vdim-finite-fibres (Các thớ hữu hạn trên một đa tạp xạ ảnh)
+::: proposition prop:vdim-finite-fibres (Các thớ hữu hạn trên một đa tạp xạ ảnh) {lean="none: Mathlib has no finite morphisms of quasi-projective varieties, so a criterion by finite fibres has no statement there"}
 Cho $X$ là một đa tạp xạ ảnh và $\varphi : X \to Y$ là một cấu xạ đến một đa tạp tựa xạ ảnh sao cho mọi thớ là hữu hạn. Khi đó $\varphi$ là một cấu xạ hữu hạn.
 :::
 

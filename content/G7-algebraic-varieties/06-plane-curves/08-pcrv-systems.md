@@ -14,7 +14,7 @@ Let $W \subseteq S_d$ be a linear subspace with $W \ne 0$. The set of the curves
 
 A pencil consists of the curves $sF + tG$ with $[s : t] \in \mathbb{P}^1$, where $F$ and $G$ are two different curves in it. Its base points are the common points of $F$ and $G$. Through any other point $p$ passes exactly one curve of the pencil, because $sF(p) + tG(p) = 0$ has one solution $[s : t]$.
 
-::: proposition prop:pcrv-conditions (Conditions from multiple points)
+::: proposition prop:pcrv-conditions (Conditions from multiple points) {lean="none: Mathlib has the homogeneous components of polynomials, but not the count of the linear conditions that a multiple point puts on forms of degree d"}
 Let $p_1, \dots, p_r$ be different points of $\mathbb{P}^2$, and let $m_1, \dots, m_r \ge 0$ and $d \ge 1$ be integers. Let $W \subseteq S_d$ consist of $0$ and all forms $F$ with $m_{p_i}(F) \ge m_i$ for all $i$.
 
 1. $W$ is a linear subspace of $S_d$, and its codimension is at most $\sum_i \frac{1}{2}m_i(m_i + 1)$.
@@ -55,7 +55,7 @@ In Chapter 7 we show more: every cubic through eight of the points also passes t
 
 An irreducible curve of degree $d \ge 2$ has no point of multiplicity $d$, since a form of degree $d$ in two variables is a product of lines. Multiplicity $d - 1$ is possible: for $d = 3$ we get the singular cubics of @thm:pcrv-cubics.
 
-::: proposition prop:pcrv-monoid (A point of multiplicity one less than the degree)
+::: proposition prop:pcrv-monoid (A point of multiplicity one less than the degree) {lean="none: Mathlib has no rational curves in P^2 and no lines through a point of multiplicity d - 1 as a parametrization"}
 Let $F$ be an irreducible curve of degree $d \ge 2$ with a point $p$ of multiplicity $d - 1$. Then $V(F)$ is a rational curve.
 :::
 

@@ -41,7 +41,7 @@ Phần 3. Công thức tích của các hàm sin cho $2 \sin \frac{t}{2} \sin \b
 $$ \sum_{k=0}^{N} D_k(t) = \sum_{k=0}^{N} \frac{\sin \big( (k + \frac12) t \big)}{\sin \frac{t}{2}} = \frac{\sin^2 \big( (N + 1) t / 2 \big)}{\sin^2 (t/2)} . $$
 Tại $t = 0$, phần 2 cho $\sum_n \big( 1 - \frac{|n|}{N + 1} \big) = (2N + 1) - \frac{N (N + 1)}{N + 1} = N + 1$.
 
-Phần 4. Phần 3 cho thấy $F_N \ge 0$, và trung bình là hệ số của $e^{i0t}$ trong phần 2, bằng $1$. Theo phần 2 và bất đẳng thức tam giác, $F_N(t) \le F_N(0) = N + 1$. Theo phần 3, $\sin^2 \le 1$ ở tử số, và $|\sin \frac{t}{2}| \ge \frac{|t|}{\pi}$ với $|t| \le \pi$, điều này cho chặn thứ hai.
+Phần 4. Phần 3 cho thấy $F_N \ge 0$, và trung bình là hệ số của $e^{i0t}$ trong phần 2, bằng $1$. Theo phần 2 và bất đẳng thức tam giác, $F_N(t) \le F_N(0) = N + 1$. Theo phần 3, $\sin^2 \le 1$ ở tử số, và $|\sin \frac{t}{2}| \ge \frac{|t|}{\pi}$ với $|t| \le \pi$, điều này cho cận thứ hai.
 :::
 
 @fig:fejr-fejer so sánh hai nhân.

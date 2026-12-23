@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.89pt" viewBox="0 0 378.07 114.89">
 <!-- figure a1-elementary-matrices from figs/A1/a1-elementary-matrices.py, function elementary; fig:elementary-matrices -->
-<metadata id="m3-figure">{"name": "a1-elementary-matrices", "source": "figs/A1/a1-elementary-matrices.py", "function": "elementary", "labels": ["fig:elementary-matrices"], "sha256": "995f02c69321ea942a492853c4575197ca51b666f4f5281e13f9af53e0c087e7"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elementary-matrices", "source": "figs/A1/a1-elementary-matrices.py", "function": "elementary", "labels": ["fig:elementary-matrices"], "sha256": "6cde006c4585cc886f6abb7341d63773c00d013d0a731c0e000043eba872cb1f", "alt": "Mỗi hình có ngôi nhà vẽ nét đứt và ảnh tô màu của nó trên lưới. (a) Ngôi nhà nằm nghiêng, mái hướng sang phải. (b) Nó rộng gấp đôi. (c) Nó xiên sang phải, trên lưới gồm các đường xiên."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

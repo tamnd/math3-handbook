@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nếu $\mathfrak{p}$ không rẽ nhánh thì nhóm quán tính là $1$ và nhóm phân rã là nhóm Galois của các trường thặng dư. Nhóm đó có một phần tử sinh đặc biệt, là ánh xạ lũy thừa. Vậy một nguyên tố không rẽ nhánh cho một phần tử của nhóm Galois. Trong mục này ta tính phần tử đó, và nó giải thích quy luật modulo $20$.
+Nếu $\mathfrak{p}$ không phân nhánh thì nhóm quán tính là $1$ và nhóm phân rã là nhóm Galois của các trường thặng dư. Nhóm đó có một phần tử sinh đặc biệt, là ánh xạ lũy thừa. Vậy một nguyên tố không phân nhánh cho một phần tử của nhóm Galois. Trong mục này ta tính phần tử đó, và nó giải thích quy luật modulo $20$.
 
 ## Định nghĩa
 
-Cho $L/K$ là Galois, và cho $\mathfrak{P}$ là một nguyên tố của $L$ trên một nguyên tố không rẽ nhánh $\mathfrak{p}$ của $K$. Cho $k$ và $\ell$ là các trường thặng dư. Nhóm $\operatorname{Gal}(\ell/k)$ là cyclic, và nó được sinh bởi ánh xạ $x \mapsto x^{\operatorname{N}\mathfrak{p}}$ (A5, @thm:ffld-galois-cyclic). Theo @prop:ramk-decomposition với $e = 1$, $D(\mathfrak{P}) \to \operatorname{Gal}(\ell/k)$ là một đẳng cấu.
+Cho $L/K$ là Galois, và cho $\mathfrak{P}$ là một nguyên tố của $L$ trên một nguyên tố không phân nhánh $\mathfrak{p}$ của $K$. Cho $k$ và $\ell$ là các trường thặng dư. Nhóm $\operatorname{Gal}(\ell/k)$ là cyclic, và nó được sinh bởi ánh xạ $x \mapsto x^{\operatorname{N}\mathfrak{p}}$ (A5, @thm:ffld-galois-cyclic). Theo @prop:ramk-decomposition với $e = 1$, $D(\mathfrak{P}) \to \operatorname{Gal}(\ell/k)$ là một đẳng cấu.
 
 ::: definition def:ramk-frobenius (Phần tử Frobenius)
 Ta gọi **phần tử Frobenius** $\operatorname{Frob}_{\mathfrak{P}}$ là phần tử duy nhất $\sigma$ của $D(\mathfrak{P})$ với
@@ -28,7 +28,7 @@ Một phần tử $\sigma$ của $G$ thỏa @eq:ramk-frobenius thì thuộc $D(\
 A5 đã định nghĩa lớp Frobenius của $p$ cho một đa thức, cùng với @thm:cgal-dedekind. Lớp đó là lớp Frobenius của mục này, theo lập luận sau. Chứng minh ở đó lấy các nghiệm $\beta_i$ của $\bar f$ theo một thứ tự bất kỳ. Nếu $\beta_i$ được thay bằng $\beta_{\rho(i)}$ thì $T$ trở thành $\rho^{-1}T$ và $\pi$ trở thành $\rho^{-1}\pi\rho$. Vậy $\tau_0^{-1}\pi\tau_0$ không đổi, và thứ tự không quan trọng. Cho $a_1, \dots, a_n$ là các nghiệm của $f(x)$. Lấy một nguyên tố $\mathfrak{P}$ trên $p$, và cho $\beta_i$ là lớp của $a_i$ modulo $\mathfrak{P}$. Khi đó tích trên $G$ trong chứng minh ấy rút gọn modulo $\mathfrak{P}$ thành tích trên cùng tập $G$. Vậy ở đó $T = G$, và ta có thể lấy $\tau_0 = 1$. Lớp của $p$ khi ấy là lớp của hoán vị $\pi$ với $\beta_i^p = \beta_{\pi(i)}$, và theo @eq:ramk-frobenius đây là $\operatorname{Frob}_{\mathfrak{P}}$ xem như một hoán vị của các nghiệm. Sau đây là định lý trong ngôn ngữ của chương này.
 
 ::: proposition prop:ramk-cycles (Chu trình và nhân tử)
-Cho $f(x) \in \mathbb{Z}[x]$ là monic với các nghiệm khác nhau, cho $L$ là trường phân rã của nó, và cho $p$ là một số nguyên tố không chia hết $\operatorname{disc} f$. Khi đó $p$ không rẽ nhánh trong $L$. Với mọi nguyên tố $\mathfrak{P}$ của $L$ trên $p$, phần tử $\operatorname{Frob}_{\mathfrak{P}}$ hoán vị các nghiệm của $f$ theo các chu trình. Độ dài của các chu trình là bậc của các nhân tử bất khả quy của $f$ modulo $p$.
+Cho $f(x) \in \mathbb{Z}[x]$ là monic với các nghiệm khác nhau, cho $L$ là trường phân rã của nó, và cho $p$ là một số nguyên tố không chia hết $\operatorname{disc} f$. Khi đó $p$ không phân nhánh trong $L$. Với mọi nguyên tố $\mathfrak{P}$ của $L$ trên $p$, phần tử $\operatorname{Frob}_{\mathfrak{P}}$ hoán vị các nghiệm của $f$ theo các chu trình. Độ dài của các chu trình là bậc của các nhân tử bất khả quy của $f$ modulo $p$.
 :::
 
 ::: proof
@@ -78,17 +78,17 @@ Các lũy thừa của $x$ modulo $f$ cần khoảng $\log_2 p$ phép bình phư
 Trong $\mathbb{Q}(\zeta_n)$ phần tử Frobenius có một công thức. Nhóm của trường này gồm các tự đẳng cấu $\sigma_a \colon \zeta_n \mapsto \zeta_n^a$ với các lớp $a$ trong $(\mathbb{Z}/n\mathbb{Z})^\times$ (A5, @thm:cycl-galois-group).
 
 ::: theorem thm:ramk-cyclotomic (Các nguyên tố trong một trường chia đường tròn)
-Cho $p$ là một số nguyên tố không chia hết $n$. Khi đó $p$ không rẽ nhánh trong $\mathbb{Q}(\zeta_n)$, và $\operatorname{Frob}_p = \sigma_p$. Bậc thặng dư $f$ là cấp của $p$ modulo $n$, và có $g = \varphi(n)/f$ nguyên tố trên $p$. Nói riêng, $p$ phân rã hoàn toàn khi và chỉ khi $p \equiv 1 \pmod n$.
+Cho $p$ là một số nguyên tố không chia hết $n$. Khi đó $p$ không phân nhánh trong $\mathbb{Q}(\zeta_n)$, và $\operatorname{Frob}_p = \sigma_p$. Bậc thặng dư $f$ là cấp của $p$ modulo $n$, và có $g = \varphi(n)/f$ nguyên tố trên $p$. Nói riêng, $p$ phân rã hoàn toàn khi và chỉ khi $p \equiv 1 \pmod n$.
 :::
 
 ::: proof
-Cho $\zeta = \zeta_n$ và $\mathfrak{P}$ là một nguyên tố trên $p$. Đa thức $x^n - 1$ có đạo hàm $nx^{n-1}$, và $\zeta^n = 1$. Các nghiệm của nó là các $\zeta^i$, nên $\prod_{i \neq j}(\zeta^i - \zeta^j) = \prod_i n\zeta^{i(n-1)}$ là $\pm n^n$. Vậy $p$ không chia hết $\operatorname{disc}(x^n - 1)$. Theo @prop:ramk-cycles, $p$ không rẽ nhánh, và các lũy thừa của $\zeta$ có các lớp khác nhau modulo $\mathfrak{P}$. Phần tử $\operatorname{Frob}_{\mathfrak{P}}$ gửi $\zeta$ tới một lũy thừa của $\zeta$ đồng dư với $\zeta^p$. Vậy nó gửi $\zeta$ tới $\zeta^p$, và nó là $\sigma_p$. Cấp của $\sigma_p$ là cấp của $p$ trong $(\mathbb{Z}/n\mathbb{Z})^\times$. Phần còn lại là @eq:ramk-efg.
+Cho $\zeta = \zeta_n$ và $\mathfrak{P}$ là một nguyên tố trên $p$. Đa thức $x^n - 1$ có đạo hàm $nx^{n-1}$, và $\zeta^n = 1$. Các nghiệm của nó là các $\zeta^i$, nên $\prod_{i \neq j}(\zeta^i - \zeta^j) = \prod_i n\zeta^{i(n-1)}$ là $\pm n^n$. Vậy $p$ không chia hết $\operatorname{disc}(x^n - 1)$. Theo @prop:ramk-cycles, $p$ không phân nhánh, và các lũy thừa của $\zeta$ có các lớp khác nhau modulo $\mathfrak{P}$. Phần tử $\operatorname{Frob}_{\mathfrak{P}}$ gửi $\zeta$ tới một lũy thừa của $\zeta$ đồng dư với $\zeta^p$. Vậy nó gửi $\zeta$ tới $\zeta^p$, và nó là $\sigma_p$. Cấp của $\sigma_p$ là cấp của $p$ trong $(\mathbb{Z}/n\mathbb{Z})^\times$. Phần còn lại là @eq:ramk-efg.
 :::
 
 Đây lại là định lý của A5 về $\Phi_n$ modulo $p$ (@thm:cycl-mod-q). Nó chứng minh điều ta đã thấy trong @ex:ramk-zeta5. Nó không cần tới vành các số nguyên của $\mathbb{Q}(\zeta_n)$. Chương 9 chứng tỏ rằng vành này là $\mathbb{Z}[\zeta_n]$ với mọi $n$.
 
 ::: example ex:ramk-zeta23 (Hai trường chia đường tròn)
-Trong $\mathbb{Q}(\zeta_7)$ phần tử Frobenius của $p$ nhân các số mũ của $\zeta_7$ với $p$ (@fig:ramk-frobenius). Vậy $2$ có $f = 3$ và $g = 2$, $3$ quán tính, $13 \equiv -1$ có $f = 2$ và $g = 3$, và $29 \equiv 1$ phân rã hoàn toàn.
+Trong $\mathbb{Q}(\zeta_7)$ phần tử Frobenius của $p$ nhân các số mũ của $\zeta_7$ với $p$ (@fig:ramk-frobenius). Vậy $2$ có $f = 3$ và $g = 2$, $3$ trơ, $13 \equiv -1$ có $f = 2$ và $g = 3$, và $29 \equiv 1$ phân rã hoàn toàn.
 
 Trong $\mathbb{Q}(\zeta_{23})$ số nguyên tố $2$ có cấp $11$ modulo $23$, vì $2^{11} - 1 = 23 \cdot 89$. Vậy $(2) = \mathfrak{p}\mathfrak{q}$ với hai nguyên tố có chuẩn $2^{11} = 2048$. Đây là trường mà ở đó tính phân tích duy nhất sai lần đầu tiên trong các $\mathbb{Q}(\zeta_p)$, và Chương 9 trở lại với hai nguyên tố này.
 :::

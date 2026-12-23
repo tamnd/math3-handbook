@@ -55,7 +55,12 @@ def names(c, pts):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-ara-triangle-rectangle", size=(4.3, 1.6), panels=2)
+ALT_ARA_TRIANGLE_RECTANGLE = ("(a) The triangle ABC, cut by MN and by CP, perpendicular to MN at P, into three "
+                              "shaded pieces. (b) The rectangle ABN'M', with M and N on its top side and right "
+                              "angles marked at M' and N'. A dotted outline shows the old top.")
+
+
+@figure("s16-ara-triangle-rectangle", size=(4.3, 1.6), panels=2, alt=ALT_ARA_TRIANGLE_RECTANGLE)
 def triangle_rectangle(a, b):
     Aa, B, C = P(0, 0), P(5, 0), P(1.8, 3)
     assert dist(Aa, B) > max(dist(Aa, C), dist(B, C))
@@ -88,7 +93,12 @@ def triangle_rectangle(a, b):
     b.caption = "the same pieces"
 
 
-@figure("s16-ara-shear", size=(FULL, 1.45), panels=2, ratios=(1.0, 1.35))
+ALT_ARA_SHEAR = ("(a) ABCD, solid, and ABEF, dashed, on AB, with D, F, C, E in that order along the top. (b) A "
+                 "shaded rectangle on AB under a line m, a long thin ABCD with D and C far right on m, and dashed "
+                 "parallelograms between them.")
+
+
+@figure("s16-ara-shear", size=(FULL, 1.45), panels=2, ratios=(1.0, 1.35), alt=ALT_ARA_SHEAR)
 def shear(a, b):
     Aa, B = P(0, 0), P(3, 0)
     D, F = P(0.8, 1.6), P(2.0, 1.6)
@@ -121,7 +131,12 @@ def shear(a, b):
     b.caption = "a chain of steps"
 
 
-@figure("s16-ara-given-side", size=(FULL, 1.6), panels=3, ratios=(0.8, 1.15, 1.0))
+ALT_ARA_GIVEN_SIDE = ("(a) Two shaded half-rectangles, stacked, then side by side. (b) The rectangle ABCD and the "
+                      "dashed parallelogram ABEF, F on DC, E beyond C, AF marked c. (c) ABEF with AF marked c, and "
+                      "a tilted rectangle on AF below it, with a right-angle mark at A.")
+
+
+@figure("s16-ara-given-side", size=(FULL, 1.6), panels=3, ratios=(0.8, 1.15, 1.0), alt=ALT_ARA_GIVEN_SIDE)
 def given_side(a, b, c):
     x, y = 1.2, 2.4
     a.polygon([P(0, 0), P(x, 0), P(x, y / 2), P(0, y / 2)], fill=tint("series1", 0.8), width=0.6)

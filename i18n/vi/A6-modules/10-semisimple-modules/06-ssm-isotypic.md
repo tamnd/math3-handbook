@@ -72,7 +72,7 @@ Một môđun không nửa đơn vẫn có một môđun con nửa đơn lớn n
 Đế là nửa đơn theo chính định nghĩa của nó, và mọi môđun con nửa đơn đều nằm trong nó. Vậy $M$ nửa đơn khi và chỉ khi $\operatorname{soc}(M) = M$. Một ánh xạ $R$-tuyến tính $f : M \to N$ biến mỗi môđun con đơn thành $0$ hoặc thành một môđun con đơn, nên $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.
 
 ::: proposition prop:ssm-socle-zn (Đế của một nhóm cyclic)
-Cho $n \geq 2$, và cho $r$ là tích các số nguyên tố phân biệt chia hết $n$. Khi đó $\operatorname{soc}(\mathbb{Z}/n)$ là nhóm con sinh bởi $n/r$, và nó là nhóm cyclic cấp $r$. Vậy $\mathbb{Z}/n$ nửa đơn khi và chỉ khi $n$ không có nhân tử bình phương. Tương tự, với một trường $k$ và $f \in k[x]$ khác hằng, $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$, trong đó $r$ là tích các nhân tử bất khả quy monic phân biệt của $f$.
+Cho $n \geq 2$, và cho $r$ là tích các số nguyên tố phân biệt chia hết $n$. Khi đó $\operatorname{soc}(\mathbb{Z}/n)$ là nhóm con sinh bởi $n/r$, và nó là nhóm cyclic cấp $r$. Vậy $\mathbb{Z}/n$ nửa đơn khi và chỉ khi $n$ không có ước chính phương. Tương tự, với một trường $k$ và $f \in k[x]$ khác hằng, $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$, trong đó $r$ là tích các nhân tử bất khả quy monic phân biệt của $f$.
 :::
 
 ::: proof

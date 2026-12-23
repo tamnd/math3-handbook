@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="92.97pt" viewBox="0 0 377.76 92.97">
 <!-- figure s8-mbx-wrap from figs/S8/s8-mbx-solve.py, function wrap; fig:mbx-wrap -->
-<metadata id="m3-figure">{"name": "s8-mbx-wrap", "source": "figs/S8/s8-mbx-solve.py", "function": "wrap", "labels": ["fig:mbx-wrap"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-wrap", "source": "figs/S8/s8-mbx-solve.py", "function": "wrap", "labels": ["fig:mbx-wrap"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Left: three nested squares. The inner one is an empty box, the middle layer is marked times 3, the outer layer +4, and = 19 is written beside them. Right: 19, an arrow minus 4 (undo + 4) to 15, then an arrow divided by 3 (undo times 3) to a tinted 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

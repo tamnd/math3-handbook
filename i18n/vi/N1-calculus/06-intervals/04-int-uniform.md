@@ -21,7 +21,7 @@ Một hàm $f : D \to \mathbb{R}$ là **liên tục đều** trên $D$ khi với
 $$ |f(x) - f(y)| < \varepsilon \quad\text{với mọi } x, y \in D \text{ thỏa mãn } |x - y| < \delta . $$
 :::
 
-Một hàm liên tục đều thì liên tục tại mọi điểm: chỉ cần đặt $y = a$. Những ví dụ đầu tiên đến từ các chặn dạng $|f(x) - f(y)| \le K|x - y|$, như trong @exr:cont-lipschitz; khi đó $\delta = \varepsilon/K$ dùng được.
+Một hàm liên tục đều thì liên tục tại mọi điểm: chỉ cần đặt $y = a$. Những ví dụ đầu tiên đến từ các cận dạng $|f(x) - f(y)| \le K|x - y|$, như trong @exr:cont-lipschitz; khi đó $\delta = \varepsilon/K$ dùng được.
 
 ::: example ex:int-uniform (Các hàm liên tục đều)
 1. $x^2$ trên $[0, 1]$, với $\delta = \varepsilon/2$, như ở trên. Trên $[-R, R]$, cùng lập luận đó cho $|x^2 - y^2| \le 2R|x - y|$ và $\delta = \varepsilon/(2R)$.

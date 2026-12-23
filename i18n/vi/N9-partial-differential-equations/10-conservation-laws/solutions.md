@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:pcs-lax-oleinik
 1. $A = \frac{(x - y)^2}{2t} + \frac{y^2}{2}$ có điểm cực tiểu $y = \frac{x}{1 + t}$. Vậy $u = \frac{x - y}{t} = \frac{x}{1 + t}$, và $u_x = \frac{1}{1 + t} < \frac1t$. Hàm $g$ này không bị chặn, nhưng phép tính vẫn như vậy.
 2. $G(y) = \min(y, 0)$. Với $y \ge 0$, giá trị tốt nhất là $0$ tại $y = x$ nếu $x \ge 0$. Với $y \le 0$, giá trị đó là $x - \frac t2$ tại $y = x - t$ nếu $x \le t$. Vậy $U = \min(0, x - \frac t2)$, và có hai điểm cực tiểu trên đường thẳng $x = \frac t2$.
-3. Tính lồi của $f$ cho $r_\varepsilon \ge 0$. Chặn @eq:pcs-one-sided được dùng cho $(u_\varepsilon)_x \le \frac{1}{\theta t_0}$ trong số hạng $-r_\varepsilon \eta''(u_\varepsilon)(u_\varepsilon)_x\psi$. Tại những nơi $u$ giảm, số hạng này dương và không gây hại gì.
+3. Tính lồi của $f$ cho $r_\varepsilon \ge 0$. Cận @eq:pcs-one-sided được dùng cho $(u_\varepsilon)_x \le \frac{1}{\theta t_0}$ trong số hạng $-r_\varepsilon \eta''(u_\varepsilon)(u_\varepsilon)_x\psi$. Tại những nơi $u$ giảm, số hạng này dương và không gây hại gì.
 :::
 
 ::: answer chk:pcs-riemann
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: answer chk:pcs-godunov
 1. $F(1, 1) = \frac12$, $F(1, 0) = \max(\frac12, 0) = \frac12$ và $F(0, 0) = 0$. Ô bên phải bước nhảy nhận giá trị $0 - \frac12 (0 - \frac12) = \frac14$, và mọi giá trị khác không đổi. Tổng lượng đã tăng thêm $\frac14 h = \frac12 \tau$, đúng bằng lượng cần có.
 2. $F(-1, 1) = f(0) = 0$, vì quạt có giá trị $0$ tại $x = 0$. $F(1, -1) = \frac12$, vì sóng xung kích đứng yên và cả hai phía đều có thông lượng $\frac12$.
-3. Phần 1. Nếu dữ kiện nằm giữa $0$ và $1$ thì mọi giá trị cũng vậy. Phần 2 cũng loại trừ các dao động giữa hai chặn này.
+3. Phần 1. Nếu dữ kiện nằm giữa $0$ và $1$ thì mọi giá trị cũng vậy. Phần 2 cũng loại trừ các dao động giữa hai cận này.
 :::
 
 ## Bài tập
@@ -172,8 +172,8 @@ Diện tích của hai tam giác của $N$ là $P$ và $Q$. Vậy với $t$ lớ
 :::
 
 ::: solution exr:pcs-oleinik1957
-1. Trong Bước 5 của chứng minh @thm:pcs-lax-oleinik, chỉ có ba tính chất của $u$ được dùng. Nó bị chặn, nó thỏa mãn phương trình tích phân với các hàm thử trên $t > 0$, và nó có chặn @eq:pcs-one-sided tại hầu hết mọi điểm. Với $E$ thay cho $\frac1\theta$, các giá trị trung bình thỏa mãn $(u_\varepsilon)_x \le \frac{E}{t_0}$ trên giá của $\psi$, và phần còn lại không thay đổi. Vậy $u$ thỏa mãn @eq:pcs-entropy. Theo giả thiết, nó nhận dữ kiện, nên nó là một nghiệm entropy. Theo @cor:pcs-unique, nó là nghiệm duy nhất, và nó được cho bởi @eq:pcs-lax-oleinik.
-2. Ý tưởng cần tìm là một chứng minh bằng đối ngẫu. Với hai nghiệm $u$ và $v$, ta viết $f(u) - f(v) = b(x, t)(u - v)$ với $b = \int_0^1 f'(v + s(u - v)) \, ds$. Nếu dữ kiện bằng nhau thì các phương trình tích phân cho $\iint (u - v)(\psi_t + b\psi_x) = 0$. Nếu ta giải được phương trình vận chuyển tuyến tính $\psi_t + b\psi_x = \chi$ với mỗi hàm thử $\chi$ thì $u = v$. Hàm $b$ không liên tục, nên trước hết nó được làm trơn. Chặn một phía nói rằng $b_x$ bị chặn trên. Vậy các đường đặc trưng của $b$ không rời xa nhau quá nhanh khi $t$ tăng, và điều này cho một chặn của $\psi_x$.
+1. Trong Bước 5 của chứng minh @thm:pcs-lax-oleinik, chỉ có ba tính chất của $u$ được dùng. Nó bị chặn, nó thỏa mãn phương trình tích phân với các hàm thử trên $t > 0$, và nó có cận @eq:pcs-one-sided tại hầu hết mọi điểm. Với $E$ thay cho $\frac1\theta$, các giá trị trung bình thỏa mãn $(u_\varepsilon)_x \le \frac{E}{t_0}$ trên giá của $\psi$, và phần còn lại không thay đổi. Vậy $u$ thỏa mãn @eq:pcs-entropy. Theo giả thiết, nó nhận dữ kiện, nên nó là một nghiệm entropy. Theo @cor:pcs-unique, nó là nghiệm duy nhất, và nó được cho bởi @eq:pcs-lax-oleinik.
+2. Ý tưởng cần tìm là một chứng minh bằng đối ngẫu. Với hai nghiệm $u$ và $v$, ta viết $f(u) - f(v) = b(x, t)(u - v)$ với $b = \int_0^1 f'(v + s(u - v)) \, ds$. Nếu dữ kiện bằng nhau thì các phương trình tích phân cho $\iint (u - v)(\psi_t + b\psi_x) = 0$. Nếu ta giải được phương trình vận chuyển tuyến tính $\psi_t + b\psi_x = \chi$ với mỗi hàm thử $\chi$ thì $u = v$. Hàm $b$ không liên tục, nên trước hết nó được làm trơn. Cận một phía nói rằng $b_x$ bị chặn trên. Vậy các đường đặc trưng của $b$ không rời xa nhau quá nhanh khi $t$ tăng, và điều này cho một cận của $\psi_x$.
 :::
 
 ::: solution exr:pcs-order
@@ -187,7 +187,7 @@ Chương trình `examples/N9/conservation/conservation.go` chứa lược đồ 
 | $1/160$ | $0.01130$ | $0.82$ | $0.01175$ | $0.83$ |
 | $1/320$ | $0.00631$ | $0.84$ | $0.00655$ | $0.84$ |
 
-Bậc là logarit cơ số $2$ của thương hai sai số. Nó nhỏ hơn $1$ và tăng chậm. Tại $t = 1$, thương của sai số và $h\log\frac1h$ giảm từ $0.40$ xuống $0.35$. Vậy sai số diễn biến gần như $h\log\frac1h$. Một nghiệm có sóng xung kích và không có quạt sẽ cho sai số tỉ lệ với $h$, vì lược đồ giữ sóng xung kích trong phạm vi vài ô. Thừa số logarit đến từ điểm bắt đầu của quạt tại bước nhảy của dữ kiện, nơi độ dốc $\frac1t$ của quạt lớn. Dữ kiện liên tục tăng từ $0$ lên $1$ trên một khoảng cho sai số tỉ lệ với $h$, mặc dù nghiệm có cùng hai góc.
+Bậc là lôgarit cơ số $2$ của thương hai sai số. Nó nhỏ hơn $1$ và tăng chậm. Tại $t = 1$, thương của sai số và $h\log\frac1h$ giảm từ $0.40$ xuống $0.35$. Vậy sai số diễn biến gần như $h\log\frac1h$. Một nghiệm có sóng xung kích và không có quạt sẽ cho sai số tỉ lệ với $h$, vì lược đồ giữ sóng xung kích trong phạm vi vài ô. Thừa số lôgarit đến từ điểm bắt đầu của quạt tại bước nhảy của dữ kiện, nơi độ dốc $\frac1t$ của quạt lớn. Dữ kiện liên tục tăng từ $0$ lên $1$ trên một khoảng cho sai số tỉ lệ với $h$, mặc dù nghiệm có cùng hai góc.
 :::
 
 ::: solution exr:pcs-lean

@@ -51,7 +51,7 @@ Hàm `SketchRatios` của `examples/C5/sketch/ls.go` rút một ma trận dấu,
 Bài toán thứ nhất là mô phỏng, với $n = 5000$ hàng và $p = 10$ cột gồm các số độc lập theo phân phối chuẩn tắc. Biến đáp ứng của mỗi hàng là tổng các phần tử của hàng đó cộng với một nhiễu chuẩn tắc (hạt giống 13). Bài toán thứ hai là dữ liệu rượu vang của @sec:jll-subspace, với $[\mathbf{1} \ X]$ có $p = 12$ cột và phần dư nhỏ nhất $\lVert X \hat b - y \rVert = 25.815$. @fig:jll-sketch cho thấy 20 bản phác thảo dấu của mỗi bài toán.
 
 ::: figure fig:jll-sketch {fig=c5-jll-sketch width=1}
-Bình phương tối thiểu sau khi phác thảo bằng các ma trận dấu. Mỗi chấm là tỉ số $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ của một trong 20 bản phác thảo, với $m$ trên thang logarit. Đường liền nối các giá trị giữa, tức là tỉ số thứ 11 trong 20 tỉ số. Trái: bài toán mô phỏng (các bản phác thảo với hạt giống 14). Phải: dữ liệu rượu vang (các bản phác thảo với hạt giống 16).
+Bình phương tối thiểu sau khi phác thảo bằng các ma trận dấu. Mỗi chấm là tỉ số $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ của một trong 20 bản phác thảo, với $m$ trên thang lôgarit. Đường liền nối các giá trị giữa, tức là tỉ số thứ 11 trong 20 tỉ số. Trái: bài toán mô phỏng (các bản phác thảo với hạt giống 14). Phải: dữ liệu rượu vang (các bản phác thảo với hạt giống 16).
 :::
 
 Tại $m = 100$ tỉ số giữa là 1.052 với bài toán mô phỏng và 1.059 với dữ liệu rượu vang, và cả 20 tỉ số mô phỏng đều không quá 1.088. Các tỉ số gần 1 hơn nhiều so với điều định lý hứa, vì định lý đòi bản phác thảo giữ mọi vectơ của $V$.

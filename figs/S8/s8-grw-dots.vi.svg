@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.91pt" height="112.31pt" viewBox="0 0 376.91 112.31">
 <!-- figure s8-grw-dots from figs/S8/s8-grw-dotpats.py, function dots; fig:grw-dots -->
-<metadata id="m3-figure">{"name": "s8-grw-dots", "source": "figs/S8/s8-grw-dotpats.py", "function": "dots", "labels": ["fig:grw-dots"], "sha256": "03861d813700c575ce78f7bd10ed7450218b53f77782c5020fb2042c090658a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-dots", "source": "figs/S8/s8-grw-dotpats.py", "function": "dots", "labels": ["fig:grw-dots"], "sha256": "7c9ec2028afc9df141318b7584f4345b2b236bfb5bdbacb6e757874cb0b287bf", "alt": "Bốn hình chữ L bằng chấm, ghi bước 1 đến bước 4. Mỗi hình có một chấm góc màu tím ở dưới bên trái, một nhánh chấm đen đi lên và một nhánh chấm đen sang phải. Các nhánh dài 1, 2, 3 và 4 chấm, nên các bước có 3, 5, 7 và 9 chấm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

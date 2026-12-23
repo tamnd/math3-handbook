@@ -16,7 +16,7 @@ Kaplansky hỏi vành giao hoán nào cho phép rút gọn đường chéo mọi
 
 ## Đi tiếp từ đây
 
-Chương 10 áp dụng định lý cấu trúc cho $R = F[x]$ và môđun $V_A$, được biểu diễn bởi $xI - A$. Các nhân tử bất biến cho dạng chính tắc hữu tỉ, và các ước sơ cấp cho dạng Jordan của A2. Chương 11 thay các iđêan chính bằng các iđêan hữu hạn sinh, khi đó môđun con của môđun hữu hạn sinh vẫn hữu hạn sinh nhưng không nhất thiết tự do. A6 Môđun nghiên cứu môđun trên miền Dedekind, nơi iđêan không nhất thiết chính và định lý cấu trúc có một dạng mới. T2 Lý thuyết số đại số dùng các cơ sở xếp chồng cho các lưới trong trường số, chẳng hạn một iđêan bên trong vành số nguyên của nó.
+Chương 10 áp dụng định lý cấu trúc cho $R = F[x]$ và môđun $V_A$, được trình bày bởi $xI - A$. Các nhân tử bất biến cho dạng chính tắc hữu tỉ, và các ước sơ cấp cho dạng Jordan của A2. Chương 11 thay các iđêan chính bằng các iđêan hữu hạn sinh, khi đó môđun con của môđun hữu hạn sinh vẫn hữu hạn sinh nhưng không nhất thiết tự do. A6 Môđun nghiên cứu môđun trên miền Dedekind, nơi iđêan không nhất thiết chính và định lý cấu trúc có một dạng mới. T2 Lý thuyết số đại số dùng các cơ sở xếp chồng cho các dàn trong trường số, chẳng hạn một iđêan bên trong vành số nguyên của nó.
 
 ## Sách khác
 

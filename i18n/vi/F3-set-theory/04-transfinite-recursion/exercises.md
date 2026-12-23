@@ -33,7 +33,7 @@ Quan hệ nào sau đây là bị chặn dưới tốt? Với mỗi quan hệ kh
 :::
 
 ::: exercise exr:tfr-which-extensional {level=1}
-Quan hệ nào sau đây là mở rộng (@def:tfr-extensional)?
+Quan hệ nào sau đây có tính ngoại diên (@def:tfr-extensional)?
 
 1. $<$ trên $\omega$.
 2. $\in$ trên tập $\{\emptyset, \{\emptyset\}, \{\{\emptyset\}\}\}$.
@@ -100,7 +100,7 @@ Chứng minh @thm:tfr-fixed-point. Cho $f$ là chuẩn tắc và $\beta = \sup_n
 :::
 
 ::: exercise exr:tfr-mostowski-proof {level=3}
-Hoàn thành chứng minh của @thm:tfr-mostowski. Cho $R$ bị chặn dưới tốt và mở rộng trên $A$, và cho $\pi$ và $T$ như trong chứng minh.
+Hoàn thành chứng minh của @thm:tfr-mostowski. Cho $R$ bị chặn dưới tốt và ngoại diên trên $A$, và cho $\pi$ và $T$ như trong chứng minh.
 
 1. Chứng minh rằng $\pi$ là đơn ánh. Dùng @prop:tfr-well-founded-induction trên tập các $x$ sao cho $\pi(x) = \pi(y)$ kéo theo $x = y$ với mỗi $y \in A$.
 2. Chứng minh rằng $\pi(y) \in \pi(x)$ kéo theo $y \mathrel{R} x$.
@@ -137,7 +137,7 @@ Với một tập đóng $P$ các số thực, tập dẫn xuất $P'$ của nó
 Trên $A = \{a, b, c, d, e, f\}$, cho $R$ có các cặp
 $$ a \mathrel{R} b , \quad b \mathrel{R} c , \quad a \mathrel{R} d , \quad b \mathrel{R} d , \quad a \mathrel{R} e , \quad c \mathrel{R} e , \quad d \mathrel{R} f , \quad e \mathrel{R} f . $$
 
-1. Tính các hạng bằng @alg:tfr-rank, và kiểm tra rằng $R$ là mở rộng.
+1. Tính các hạng bằng @alg:tfr-rank, và kiểm tra rằng $R$ có tính ngoại diên.
 2. Tính phép co $\pi(x)$ của mỗi điểm dưới dạng một tập, và mã Ackermann của nó bằng @alg:tfr-collapse.
-3. Thêm một điểm $g$ với $a \mathrel{R} g$. Quan hệ còn mở rộng không? Điểm $g$ nhận mã nào?
+3. Thêm một điểm $g$ với $a \mathrel{R} g$. Quan hệ còn có tính ngoại diên không? Điểm $g$ nhận mã nào?
 :::

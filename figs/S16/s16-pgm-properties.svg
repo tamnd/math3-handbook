@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.11pt" height="92.89pt" viewBox="0 0 315.11 92.89">
 <!-- figure s16-pgm-properties from figs/S16/s16-pgm-quads.py, function properties; fig:pgm-properties -->
-<metadata id="m3-figure">{"name": "s16-pgm-properties", "source": "figs/S16/s16-pgm-quads.py", "function": "properties", "labels": ["fig:pgm-properties"], "sha256": "7cf2b17c45ea954b1a9cadc7b64f1fac71d63bae5dcd9053ad606236194cb042"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-properties", "source": "figs/S16/s16-pgm-quads.py", "function": "properties", "labels": ["fig:pgm-properties"], "sha256": "92835f75abec1f7bbd382e65e64bdf43668adcb47e3074bc9c32052da780038d", "alt": "Parallelogram ABCD twice, A at the bottom left, B bottom right. (a) Arrows mark the parallel sides. Diagonal AC; one arc at angle BAC and angle DCA, two arcs at angle CAD and angle ACB. (b) The diagonals meet at O; one tick on AO and OC, two on BO and OD; triangles AOB and COD shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

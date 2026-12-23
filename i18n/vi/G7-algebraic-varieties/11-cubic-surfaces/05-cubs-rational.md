@@ -1,7 +1,7 @@
 ---
 title: "Hai đường thẳng chéo nhau"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/05-cubs-rational.md
-source_hash: "f97a6305"
+source_hash: "5346229e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $l$ và $m$ là hai đường thẳng chéo nhau trên một mặt bậc ba trơn $S$. Chúng tồn tại theo @cor:cubs-skew. Một đường thẳng cắt cả hai được gọi là một *đường cắt chung* của $l$ và $m$.
 
-::: proposition prop:cubs-transversals (Các đường thẳng cắt hai đường thẳng chéo nhau)
+::: proposition prop:cubs-transversals (Các đường thẳng cắt hai đường thẳng chéo nhau) {lean="none: the Lean files state the configuration of the 27 lines, but the lines of a smooth cubic surface that meet two skew lines need the five planes theorem, which is not there"}
 Có đúng năm đường thẳng của $S$ cắt cả $l$ và $m$. Không có hai đường nào trong năm đường này cắt nhau.
 :::
 
@@ -36,7 +36,7 @@ Với một điểm $q = ([x : y], [z : w])$ của $\mathbb{P}^1 \times \mathbb{
 $$ F(\sigma x, \sigma y, \tau z, \tau w) = \sigma\tau \, \big( \sigma P(x, y, z, w) + \tau R(x, y, z, w) \big) . $$ {#eq:cubs-third-point}
 Các không điểm $\tau = 0$ và $\sigma = 0$ là các điểm trên $l$ và $m$. Không điểm thứ ba là $[\sigma : \tau] = [R : -P]$.
 
-::: theorem thm:cubs-rational (Các mặt bậc ba trơn là hữu tỉ)
+::: theorem thm:cubs-rational (Các mặt bậc ba trơn là hữu tỉ) {lean="none: Mathlib has no morphisms of a cubic surface to P^1 x P^1 and no birational equivalence of varieties, so this theorem has no statement there"}
 Cho $S$ là một mặt bậc ba trơn với hai đường thẳng chéo nhau $l$, $m$ trong các tọa độ ở trên.
 
 1. Có một cấu xạ $\varphi : S \to \mathbb{P}^1 \times \mathbb{P}^1$ với $\varphi([x : y : z : w]) = ([x : y], [z : w])$ ở ngoài $l$ và $m$.

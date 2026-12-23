@@ -30,7 +30,7 @@ C1 đã định nghĩa [[eigenvalue-condition-number|số điều kiện]] của
 $$ E x + A x'(0) = \lambda'(0) x + \lambda x'(0) . $$
 Nhân với $y^{*}$ triệt tiêu các số hạng chứa $x'(0)$ và còn lại $y^{*} E x = \lambda'(0) \, y^{*} x$.
 
-Chặn $\lvert \lambda'(0) \rvert \le \kappa(\lambda) \lVert E \rVert$ đạt được với $E = y x^{*} / (\lVert y \rVert \lVert x \rVert)$. Giá trị nhỏ nhất 1 của nó đạt được khi $y$ là một bội của $x$, như với mọi trị riêng của một ma trận chuẩn tắc.
+Cận $\lvert \lambda'(0) \rvert \le \kappa(\lambda) \lVert E \rVert$ đạt được với $E = y x^{*} / (\lVert y \rVert \lVert x \rVert)$. Giá trị nhỏ nhất 1 của nó đạt được khi $y$ là một bội của $x$, như với mọi trị riêng của một ma trận chuẩn tắc.
 
 Với ma trận có các hàng $(1, c)$ và $(0, 2)$, trị riêng 1 có $x = e_1$ và $y = (1, -c)$, nên
 $$ \kappa(1) = \sqrt{1 + c^{2}} . $$ {#eq:ept-kappa-2x2}
@@ -48,7 +48,7 @@ Nếu $V$ có các cột đơn vị $x_i$, các hàng $y_i^{*}$ của $V^{-1}$ c
 
 Một $\kappa(\lambda)$ lớn có nghĩa là $A$ gần một ma trận có trị riêng bội. Wilkinson đã chứng minh [@wilkinson1972]: nếu $\kappa(\lambda) > 1$ thì có một $E$ với
 $$ \lVert E \rVert \le \frac{\lVert A \rVert}{\sqrt{\kappa(\lambda)^{2} - 1}} $$ {#eq:ept-wilkinson}
-sao cho $A + E$ có một trị riêng bội. Với ma trận của @eq:ept-kappa-2x2 và $c$ lớn, chặn này xấp xỉ $\lVert A \rVert / c \approx 1$, nhưng phần tử góc $-1 / (4 c)$ là đủ (@exr:ept-wilkinson).
+sao cho $A + E$ có một trị riêng bội. Với ma trận của @eq:ept-kappa-2x2 và $c$ lớn, cận này xấp xỉ $\lVert A \rVert / c \approx 1$, nhưng phần tử góc $-1 / (4 c)$ là đủ (@exr:ept-wilkinson).
 
 ## Điều kiện của một vectơ riêng
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="151.13pt" viewBox="0 0 377.47 151.13">
 <!-- figure s8-drw-plot from figs/S8/s8-drw-graphs.py, function plot; fig:drw-plot -->
-<metadata id="m3-figure">{"name": "s8-drw-plot", "source": "figs/S8/s8-drw-graphs.py", "function": "plot", "labels": ["fig:drw-plot"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-plot", "source": "figs/S8/s8-drw-graphs.py", "function": "plot", "labels": ["fig:drw-plot"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "Left: a table with squares 1 to 5 and sticks 4, 7, 10, 13 and 16; the column 3 and 10 is tinted. An arrow goes from it to a grid on the right, squares across and sticks up. There the point (3, 10) is large, with dashed lines down to 3 and across to 10. Four small dots show the other columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

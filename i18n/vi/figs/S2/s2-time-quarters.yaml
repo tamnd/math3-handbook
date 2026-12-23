@@ -3,3 +3,5 @@
 '(b)~quarter past 3': '(b)~3 giờ 15 phút'
 '(c)~half past 3': '(c)~3 giờ rưỡi'
 '(d)~quarter to 4': '(d)~4 giờ kém 15 phút'
+alt:
+  s2-time-quarters: 'Bốn mặt đồng hồ xếp thành hàng. (a) 3 giờ đúng: kim dài ở số 12, kim ngắn ở số 3. (b) 3 giờ 15 phút: kim dài ở số 3, kim ngắn qua số 3 một chút. (c) 3 giờ rưỡi: kim dài ở số 6, kim ngắn ở giữa số 3 và số 4. (d) 4 giờ kém 15 phút: kim dài ở số 9, kim ngắn gần số 4.'

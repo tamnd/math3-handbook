@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.05pt" height="103.91pt" viewBox="0 0 215.05 103.91">
 <!-- figure s16-cgr-matching from figs/S16/s16-cgr-tests.py, function matching; fig:cgr-matching -->
-<metadata id="m3-figure">{"name": "s16-cgr-matching", "source": "figs/S16/s16-cgr-tests.py", "function": "matching", "labels": ["fig:cgr-matching"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-matching", "source": "figs/S16/s16-cgr-tests.py", "function": "matching", "labels": ["fig:cgr-matching"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "Left: ABC, C on top; one tick on AB, two on BC, three on CA; one arc at A, two at B. Right: P on top, R bottom left, Q right; one tick on RQ, two on RP, three on PQ; two arcs at R, one at Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

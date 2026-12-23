@@ -10,7 +10,11 @@ from s2kit import check, place_chart
 N = 246
 
 
-@figure("s2-chart-246", size=(WIDE, 2.0))
+ALT = ("A place value chart with three columns, hundreds, tens and ones. The hundreds hold 2 flats, the tens hold 4 "
+       "rods and the ones hold 6 small cubes, with the digits 2, 4 and 6 under the columns.")
+
+
+@figure("s2-chart-246", size=(WIDE, 2.0), alt=ALT)
 def chart(c):
     kid(c)
     h, t, o = N // 100, N // 10 % 10, N % 10

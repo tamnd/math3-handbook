@@ -9,3 +9,16 @@
 '(b)~the parallel through $P$': '(b)~đường song song qua $P$'
 '(a)~equilateral': '(a)~tam giác đều'
 '(b)~three sides': '(b)~ba cạnh'
+alt:
+  s16-cns-opening: '(a) Góc tại A; một cung tâm A cắt hai cạnh tại B và C, các cung nhỏ cắt nhau tại D, nét đứt AD chia đôi góc, mỗi nửa một cung. Nhãn: chia đôi: dễ. (b) Góc tại O ghi 60 độ; hai tia nét đứt kết thúc bằng dấu chấm hỏi. Nhãn: chia ba: dấu chấm hỏi.'
+  s16-cns-two-circles: 'Đường tròn lớn tâm A, nhỏ tâm B. (a) Tách rời; nét đứt AB. Nhãn: d lớn hơn r cộng s. (b) Cắt nhau tại P và Q. Nhãn: d nằm giữa giá trị tuyệt đối của r trừ s và r cộng s. (c) Lồng nhau. Nhãn: d nhỏ hơn giá trị tuyệt đối của r trừ s.'
+  s16-cns-triangles: (a) Tam giác đều ABC; các cung tròn tâm A và B cắt nhau tại C. (b) Tam giác ABC với BC ghi a, CA ghi b và AB ghi c; hai cung cắt nhau tại A ở trên BC, và hai cung nét đứt cắt nhau tại một điểm mờ A' ở dưới BC.
+  s16-cns-copy-angle: (a) Góc ABC; một cung tâm B cắt hai cạnh tại P và Q; nét đứt PQ. (b) Tia ED có X nằm trên; các cung tâm E và tâm X cắt nhau tại Y; tia EY và nét đứt XY.
+  s16-cns-bisect: (a) Đoạn thẳng AB; các cung cắt nhau tại P ở trên, Q ở dưới; PQ vuông góc với AB tại M, AM và MB mỗi đoạn một vạch. (b) Góc tại A; một cung cắt hai cạnh tại C và B, nét đứt CB; các cung nhỏ cắt nhau tại D; tia AD gặp CB tại M.
+  s16-cns-perp-parallel: (a) Đường thẳng l, P ở trên; một cung tâm P cắt l tại A và B, các cung nhỏ cắt nhau tại Q ở dưới, PQ vuông góc với l tại F. (b) Hai đường thẳng l và n, n qua P; m vuông góc với l tại F và với n tại P.
+  s16-cns-tangents: Một đường tròn tâm O bên trái, P bên phải. Đường tròn nét đứt đường kính OP, tâm M, cắt nó tại T1 ở trên và T2 ở dưới. Dấu góc vuông tại T1 và T2 nằm giữa OT1, OT2 và các đường thẳng từ P qua T1 và T2.
+  s16-cns-ssa: Một tia nằm ngang gốc A và AB, ghi 10, tạo một góc ghi 30 độ. Đoạn nét đứt BF, ghi 5, vuông góc với tia tại F. Một cung tròn tâm B cắt tia tại C1 và C2; BC1 và BC2 được vẽ, BC2 ghi 7.
+  s16-cns-divide: AB nằm ở dưới và một tia gốc A đi chéo lên bên phải, có các điểm A1 đến A5 cách đều nhau. A5B được vẽ, và các đường nét đứt từ A1 đến A4, song song với A5B, gặp AB tại B1, B2, B3 và B4.
+  s16-cns-arithmetic: '(a) Các tia gốc O qua A, B và qua C, X; AC và BX được vẽ. Nhãn: OX bằng bc chia a. (b) Nửa đường tròn trên AB; AH ghi a, HB ghi 1; HC, ghi căn bậc hai của a, vuông góc với AB; CA, CB được vẽ.'
+  s16-cns-neusis: Đường tròn tâm O; một đường nằm ngang từ D ở xa bên trái qua O đến A trên đường tròn. Một đường thẳng từ D cắt đường tròn tại C và B. DC, CO, OB mỗi đoạn một vạch. Góc tại D ghi x, góc AOB ghi 3x.
+  s16-cns-wrong-trisection: Một tam giác rộng ABC, A ở trên, BC ở dưới. D và E chia BC thành ba phần, mỗi phần có một vạch, và AD, AE được vẽ. Các góc tại A ghi 30, 60 và 30 độ, từ trái sang phải.

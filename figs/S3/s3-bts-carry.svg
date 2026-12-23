@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="99.08pt" height="105.29pt" viewBox="0 0 99.08 105.29">
 <!-- figure s3-bts-carry from figs/S3/s3-bts-carry.py, function carry; fig:bts-carry -->
-<metadata id="m3-figure">{"name": "s3-bts-carry", "source": "figs/S3/s3-bts-carry.py", "function": "carry", "labels": ["fig:bts-carry"], "sha256": "ac2809574fcdf6cb0a266a92701e817865f0f177b2b7745f56f6ea4dbcb3b15d"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-carry", "source": "figs/S3/s3-bts-carry.py", "function": "carry", "labels": ["fig:bts-carry"], "sha256": "f4cfd12c3a5cb8acc3c95e6d25814fc57ec5eabc931f1ff6791e8dd3616829c9", "alt": "A multiplication written in columns: 26 on the top line; a times sign at the left and 4 under the 6 on the second line; 104 under the line. A small coloured 2 sits above the 2 of 26, in the tens column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

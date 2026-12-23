@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.32pt" height="152.7pt" viewBox="0 0 177.32 152.7">
 <!-- figure a1-arrow-in-space from figs/A1/a1-arrow-in-space.py, function arrow_in_space; fig:arrow-in-space -->
-<metadata id="m3-figure">{"name": "a1-arrow-in-space", "source": "figs/A1/a1-arrow-in-space.py", "function": "arrow_in_space", "labels": ["fig:arrow-in-space"], "sha256": "1d414cd2bcb1bd5fcb6fb0745664d6212eae0df5eb065d65c4d7f35f137aa072"}</metadata>
+<metadata id="m3-figure">{"name": "a1-arrow-in-space", "source": "figs/A1/a1-arrow-in-space.py", "function": "arrow_in_space", "labels": ["fig:arrow-in-space"], "sha256": "4d4b4585404b86cf0b3ebfda66a5595bcec823aa89fa3ad68fbdd57b4f19119e", "alt": "Axes x, y, z from O and a bold arrow a = (1, 2, 2). Dashed lines under it: a floor rectangle with the side 1 on the x axis and the side 2 along the y axis, its diagonal from O, and an upright edge marked 2 from its far corner to the tip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

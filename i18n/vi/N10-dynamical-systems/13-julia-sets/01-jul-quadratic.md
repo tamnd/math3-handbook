@@ -12,7 +12,7 @@ Mặt phẳng $\mathbb{R}^2$ là tập $\mathbb{C}$ các số phức $z = x + iy
 Với $c \in \mathbb{C}$, đặt $f_c(z) = z^2 + c$, một ánh xạ từ $\mathbb{C}$ vào chính nó. Các ánh xạ $f_c$ với $c \in \mathbb{C}$ tạo thành **họ bậc hai**. Khi $c$ cố định, ta viết $f$ thay cho $f_c$.
 :::
 
-Đạo hàm $f'(z) = 2z$ là một đa thức, được tính bằng cùng các quy tắc như với đa thức thực. Nó chỉ triệt tiêu tại $0$, điểm tới hạn của $f$, và giá trị tới hạn là $f(0) = c$. Mỗi điểm $w$ có các tạo ảnh $\pm\sqrt{w - c}$. Chúng là hai điểm, trừ khi $w = c$, khi đó tạo ảnh duy nhất là $0$. Vậy $f$ là hai đối một trừ tại điểm tới hạn, và điều này làm $0$ trở nên đặc biệt trong mọi thứ sau đây.
+Đạo hàm $f'(z) = 2z$ là một đa thức, được tính bằng cùng các quy tắc như với đa thức thực. Nó chỉ triệt tiêu tại $0$, điểm tới hạn của $f$, và giá trị tới hạn là $f(0) = c$. Mỗi điểm $w$ có các nghịch ảnh $\pm\sqrt{w - c}$. Chúng là hai điểm, trừ khi $w = c$, khi đó nghịch ảnh duy nhất là $0$. Vậy $f$ là hai đối một trừ tại điểm tới hạn, và điều này làm $0$ trở nên đặc biệt trong mọi thứ sau đây.
 
 Vì sao chỉ xét $z^2 + c$? Mọi đa thức bậc hai đều hành xử như một trong các ánh xạ đó, sau khi dời và co giãn tọa độ.
 

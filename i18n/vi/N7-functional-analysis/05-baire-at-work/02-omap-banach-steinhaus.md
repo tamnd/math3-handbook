@@ -31,7 +31,7 @@ $$ \lVert T_n x - T_m x \rVert \le \lVert T_n (x - d) \rVert + \lVert T_n d - T_
 Số hạng cuối nhỏ hơn $\varepsilon$ với $m$ và $n$ đủ lớn. Vậy $(T_n x)$ là một dãy Cauchy, và nó hội tụ vì $Y$ đầy đủ. Giới hạn $T$ tuyến tính, và $\lVert T x \rVert = \lim_n \lVert T_n x \rVert \le \liminf_n \lVert T_n \rVert \, \lVert x \rVert$.
 :::
 
-Bất đẳng thức cho $\lVert T \rVert$ có thể là chặt: các lũy thừa $L^n$ của phép dịch trái có chuẩn $1$ và giới hạn $0$. Chứng minh 2 từ 1 dùng tính đầy đủ của $X$, và chứng minh 1 từ 2 dùng tính đầy đủ của $Y$. Trong điều kiện 2, tập $D$ có thể được thay bằng một tập có bao tuyến tính trù mật, vì tập các $x$ mà $T_n x$ hội tụ là một không gian con. Đây là dạng của định lý mà Banach và Steinhaus đã chứng minh năm 1927, và nó là **định lý Banach-Steinhaus**.
+Bất đẳng thức cho $\lVert T \rVert$ có thể là ngặt: các lũy thừa $L^n$ của phép dịch trái có chuẩn $1$ và giới hạn $0$. Chứng minh 2 từ 1 dùng tính đầy đủ của $X$, và chứng minh 1 từ 2 dùng tính đầy đủ của $Y$. Trong điều kiện 2, tập $D$ có thể được thay bằng một tập có bao tuyến tính trù mật, vì tập các $x$ mà $T_n x$ hội tụ là một không gian con. Đây là dạng của định lý mà Banach và Steinhaus đã chứng minh năm 1927, và nó là **định lý Banach-Steinhaus**.
 
 ## Các tổng riêng Fourier
 

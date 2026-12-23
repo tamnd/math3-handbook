@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pou-degree-mod-2
-1. Ánh xạ xuyên tâm đối là một vi phôi, nên mỗi giá trị là chính quy với một tạo ảnh, và $\deg_2 = 1$.
+1. Ánh xạ xuyên tâm đối là một vi phôi, nên mỗi giá trị là chính quy với một nghịch ảnh, và $\deg_2 = 1$.
 2. Các nghiệm của $2\theta \equiv \pi \pmod{2\pi}$ là $\theta = \pi/2$ và $\theta = 3\pi/2$. Có hai nghiệm, một số chẵn, phù hợp với $\deg_2 = 0$.
 3. Cả hai đều giữ cố định $\mathbf{0}$. Một phép quay với góc không phải là bội của $2\pi$ không giữ cố định điểm nào khác.
 :::
@@ -71,7 +71,7 @@ Hàm $\psi_k$ bằng $1$ khi $S(x - k + 1/2) = 1$ và $S(x - k - 1/2) = 0$, tứ
 :::
 
 ::: solution exr:pou-cube-map
-Theo góc, $F$ là $\theta \mapsto 3\theta$. Các tạo ảnh của $w = e^{i\phi}$ là $e^{i(\phi + 2\pi j)/3}$ với $j = 0, 1, 2$. Đạo hàm bằng $3 \ne 0$, nên mỗi điểm là chính quy. Vậy $\deg_2 F = 1$, và số đếm có dấu là $3$. Ánh xạ $G$ là $\theta \mapsto -3\theta$. Các tạo ảnh của $w$ là $e^{-i(\phi + 2\pi j)/3}$, cũng là ba điểm chính quy, nhưng mỗi điểm mang dấu $-1$. Vậy $\deg_2 G = 1$, và số đếm có dấu là $-3$.
+Theo góc, $F$ là $\theta \mapsto 3\theta$. Các nghịch ảnh của $w = e^{i\phi}$ là $e^{i(\phi + 2\pi j)/3}$ với $j = 0, 1, 2$. Đạo hàm bằng $3 \ne 0$, nên mỗi điểm là chính quy. Vậy $\deg_2 F = 1$, và số đếm có dấu là $3$. Ánh xạ $G$ là $\theta \mapsto -3\theta$. Các nghịch ảnh của $w$ là $e^{-i(\phi + 2\pi j)/3}$, cũng là ba điểm chính quy, nhưng mỗi điểm mang dấu $-1$. Vậy $\deg_2 G = 1$, và số đếm có dấu là $-3$.
 :::
 
 ::: solution exr:pou-height-squared
@@ -140,7 +140,7 @@ Cho $\varepsilon > 0$. Đạo hàm $f'$ liên tục đều trên $[0, 1]$, nên 
 :::
 
 ::: solution exr:pou-perron
-1. Dời một điểm trong về $\mathbf{0}$, sao cho $B_r \subseteq K \subseteq B_R$. Đặt $\mu(\mathbf{x}) = \inf \{ s > 0 : \mathbf{x} \in sK \}$. Tính lồi cho $\mu(\mathbf{x} + \mathbf{y}) \le \mu(\mathbf{x}) + \mu(\mathbf{y})$, và $\lVert \mathbf{x} \rVert/R \le \mu(\mathbf{x}) \le \lVert \mathbf{x} \rVert/r$. Vậy $\lvert \mu(\mathbf{x}) - \mu(\mathbf{y}) \rvert \le \lVert \mathbf{x} - \mathbf{y} \rVert/r$, và $\mu$ liên tục. Vì $K$ đóng, $K = \{ \mu \le 1 \}$. Ánh xạ $\Phi(\mathbf{x}) = \mu(\mathbf{x}) \mathbf{x}/\lVert \mathbf{x} \rVert$, với $\Phi(\mathbf{0}) = \mathbf{0}$, liên tục nhờ các chặn trên, và nó biến $K$ lên $\bar{B}^k$ với ánh xạ ngược $\mathbf{y} \mapsto \lVert \mathbf{y} \rVert \mathbf{y}/\mu(\mathbf{y})$. Nếu $g \colon K \to K$ liên tục, thì $\Phi \circ g \circ \Phi^{-1}$ có một điểm bất động theo @thm:pou-brouwer, và ảnh của điểm đó qua $\Phi^{-1}$ là một điểm bất động của $g$.
+1. Dời một điểm trong về $\mathbf{0}$, sao cho $B_r \subseteq K \subseteq B_R$. Đặt $\mu(\mathbf{x}) = \inf \{ s > 0 : \mathbf{x} \in sK \}$. Tính lồi cho $\mu(\mathbf{x} + \mathbf{y}) \le \mu(\mathbf{x}) + \mu(\mathbf{y})$, và $\lVert \mathbf{x} \rVert/R \le \mu(\mathbf{x}) \le \lVert \mathbf{x} \rVert/r$. Vậy $\lvert \mu(\mathbf{x}) - \mu(\mathbf{y}) \rvert \le \lVert \mathbf{x} - \mathbf{y} \rVert/r$, và $\mu$ liên tục. Vì $K$ đóng, $K = \{ \mu \le 1 \}$. Ánh xạ $\Phi(\mathbf{x}) = \mu(\mathbf{x}) \mathbf{x}/\lVert \mathbf{x} \rVert$, với $\Phi(\mathbf{0}) = \mathbf{0}$, liên tục nhờ các cận ở trên, và nó biến $K$ lên $\bar{B}^k$ với ánh xạ ngược $\mathbf{y} \mapsto \lVert \mathbf{y} \rVert \mathbf{y}/\mu(\mathbf{y})$. Nếu $g \colon K \to K$ liên tục, thì $\Phi \circ g \circ \Phi^{-1}$ có một điểm bất động theo @thm:pou-brouwer, và ảnh của điểm đó qua $\Phi^{-1}$ là một điểm bất động của $g$.
 2. Đơn hình $\Delta$ compact và lồi trong siêu phẳng $\sum_i x_i = 1$, một bản sao của $\mathbb{R}^{n-1}$, và $(1/n, \dots, 1/n)$ là một điểm trong của nó trong siêu phẳng này. Với $\mathbf{x} \in \Delta$, các phần tử của $A\mathbf{x}$ đều dương, vì $\mathbf{x} \ge \mathbf{0}$ và $\mathbf{x} \ne \mathbf{0}$. Vậy $T(\mathbf{x}) = A\mathbf{x}/\sum_i (A\mathbf{x})_i$ là một ánh xạ liên tục $\Delta \to \Delta$. Một điểm bất động thỏa mãn $A\mathbf{x} = \lambda \mathbf{x}$ với $\lambda = \sum_i (A\mathbf{x})_i > 0$, và $\mathbf{x} = A\mathbf{x}/\lambda$ có các phần tử dương.
 :::
 

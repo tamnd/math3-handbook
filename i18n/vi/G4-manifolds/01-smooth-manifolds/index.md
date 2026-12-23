@@ -20,7 +20,7 @@ Sau chương này, bạn có thể:
 
 - giải thích vì sao một đa tạp phải Hausdorff và đếm được thứ hai, với đường thẳng có hai gốc và đường thẳng dài làm ví dụ;
 - tính ánh xạ chuyển của hai bản đồ và kiểm tra xem hai bản đồ có tương thích trơn không;
-- mô tả tập bản đồ cực đại của một tập bản đồ trơn, và chứng minh rằng các bản đồ $x$ và $x^3$ của $\mathbb{R}$ cho hai cấu trúc trơn;
+- mô tả tập bản đồ tối đại của một tập bản đồ trơn, và chứng minh rằng các bản đồ $x$ và $x^3$ của $\mathbb{R}$ cho hai cấu trúc trơn;
 - dựng một đa tạp trơn từ một tập hợp và một họ ánh xạ bằng bổ đề bản đồ;
 - đưa ra các tập bản đồ trơn cho các tập mở, đồ thị, tích, các mặt cầu $S^n$, các mặt xuyến $T^n$, các không gian xạ ảnh thực và các đa tạp Grassmann;
 - mô tả $SO(3)$ bằng trục và góc và bằng phép biến đổi Cayley, và liên hệ nó với $\mathbb{R}P^3$;

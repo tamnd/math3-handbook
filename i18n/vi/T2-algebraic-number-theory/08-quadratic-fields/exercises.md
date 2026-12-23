@@ -71,8 +71,8 @@ Các trường bậc hai thực Euclid theo chuẩn là các trường $\mathbb{
 $$ m = 2, 3, 5, 6, 7, 11, 13, 17, 19, 21, 29, 33, 37, 41, 57, 73 . $$ {#eq:qfld-euclidean-list}
 Chứng minh là công trình của nhiều tác giả. Chatland và Davenport đã xử lý một trong những phạm vi biệt thức cuối cùng [@chatlanddavenport1950]. Năm 1952, Barnes và Swinnerton-Dyer loại $m = 97$ khỏi danh sách, như Lemmermeyer kể trong bài lịch sử của ông [@lemmermeyer1995]. Ở đây ta chứng minh một phần.
 
-1. Cho $m \equiv 3 \pmod 4$ không có nhân tử bình phương, và cho $t$ là một số nguyên lẻ với $5m < t^2 < 6m$. Chứng tỏ rằng $\mathbb{Q}(\sqrt m)$ không phải Euclid theo chuẩn. Gợi ý: lấy $\xi = \frac tm\sqrt m$ và làm việc modulo $8$.
-2. Cho $m \equiv 2 \pmod 4$ không có nhân tử bình phương, và cho $t$ là một số nguyên lẻ với $2m < t^2 < 3m$. Chứng tỏ rằng $\mathbb{Q}(\sqrt m)$ không phải Euclid theo chuẩn.
+1. Cho $m \equiv 3 \pmod 4$ không có ước chính phương, và cho $t$ là một số nguyên lẻ với $5m < t^2 < 6m$. Chứng tỏ rằng $\mathbb{Q}(\sqrt m)$ không phải Euclid theo chuẩn. Gợi ý: lấy $\xi = \frac tm\sqrt m$ và làm việc modulo $8$.
+2. Cho $m \equiv 2 \pmod 4$ không có ước chính phương, và cho $t$ là một số nguyên lẻ với $2m < t^2 < 3m$. Chứng tỏ rằng $\mathbb{Q}(\sqrt m)$ không phải Euclid theo chuẩn.
 3. Suy ra một trường Euclid theo chuẩn $\mathbb{Q}(\sqrt m)$ với $m > 0$ và $m \equiv 2, 3 \pmod 4$ có $m \in \{2, 3, 6, 7, 11, 14, 19, 26, 35, 47, 59\}$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.94pt" height="73.03pt" viewBox="0 0 297.94 73.03">
 <!-- figure s16-cgr-opening from figs/S16/s16-cgr-tests.py, function opening; fig:cgr-opening -->
-<metadata id="m3-figure">{"name": "s16-cgr-opening", "source": "figs/S16/s16-cgr-tests.py", "function": "opening", "labels": ["fig:cgr-opening"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-opening", "source": "figs/S16/s16-cgr-tests.py", "function": "opening", "labels": ["fig:cgr-opening"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "(a) Một tam giác tô màu gồm ba thanh đậm, mỗi chỗ nối có một chấm. (b) Một hình vuông nét đứt, mỗi góc có một chấm, và bên cạnh là một hình thoi tô màu gồm bốn thanh, nghiêng sang phải, có một góc khoảng 60 độ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

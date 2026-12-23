@@ -13,7 +13,12 @@ S = 0.0105
 RH = 0.62
 
 
-@figure("s2-count-guess-game", size=(FULL, 3.3))
+ALT = ("Seven number lines from 0 to 1000, one under the other, each with a tick at every hundred. Each line has a "
+       "dot at a guess and a tinted part that gets shorter line by line: 1. less at 500, 2. more at 250, 3. less at "
+       "380, 4. more at 320, 5. less at 350, 6. more at 335, and 7. yes at 340.")
+
+
+@figure("s2-count-guess-game", size=(FULL, 3.3), alt=ALT)
 def game(c):
     kid(c)
     lo, hi = 0, 1000

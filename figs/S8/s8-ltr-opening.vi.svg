@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="402.83pt" height="86.43pt" viewBox="0 0 402.83 86.43">
 <!-- figure s8-ltr-opening from figs/S8/s8-ltr-sticks.py, function opening; fig:ltr-opening -->
-<metadata id="m3-figure">{"name": "s8-ltr-opening", "source": "figs/S8/s8-ltr-sticks.py", "function": "opening", "labels": ["fig:ltr-opening"], "sha256": "9053305f61f0a2c69d162516478151645914da656d684f4e5b600d308186aead"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ltr-opening", "source": "figs/S8/s8-ltr-sticks.py", "function": "opening", "labels": ["fig:ltr-opening"], "sha256": "13ec42cdf34e525d841c6fb54cdf32e5b7ef6ab06006be8a208cfee53f91accf", "alt": "Một hàng hình vuông xếp bằng que kem: 4 hình vuông, rồi ba dấu chấm cho phần bỏ qua, rồi thêm 2 hình vuông. Một dấu ngoặc dưới cả hàng ghi 100 hình vuông, và bên phải ghi bao nhiêu que?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

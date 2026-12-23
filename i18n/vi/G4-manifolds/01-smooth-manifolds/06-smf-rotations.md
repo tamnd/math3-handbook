@@ -12,7 +12,7 @@ Các phép quay của không gian tạo thành nhóm $SO(3)$ gồm các ma trậ
 
 Với một vectơ $\mathbf{w} = (w^1, w^2, w^3)$, cho
 $$ \hat{\mathbf{w}} = \begin{pmatrix} 0 & -w^3 & w^2 \\ w^3 & 0 & -w^1 \\ -w^2 & w^1 & 0 \end{pmatrix} , \qquad \hat{\mathbf{w}} \mathbf{v} = \mathbf{w} \times \mathbf{v} . $$
-Mỗi ma trận phản xứng cỡ $3 \times 3$ là $\hat{\mathbf{w}}$ với đúng một $\mathbf{w}$. Với một vectơ đơn vị $\mathbf{n}$ và một góc $\theta$, cho $K = \hat{\mathbf{n}}$ và
+Mỗi ma trận phản đối xứng cỡ $3 \times 3$ là $\hat{\mathbf{w}}$ với đúng một $\mathbf{w}$. Với một vectơ đơn vị $\mathbf{n}$ và một góc $\theta$, cho $K = \hat{\mathbf{n}}$ và
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 Đây là công thức Rodrigues. Ta kiểm tra rằng $R(\mathbf{n}, \theta)$ quay không gian một góc $\theta$ quanh $\mathbf{n}$. Vì $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$, nó giữ nguyên $\mathbf{n}$. Với một vectơ đơn vị $\mathbf{a} \perp \mathbf{n}$, cho $\mathbf{b} = \mathbf{n} \times \mathbf{a}$. Khi đó $K\mathbf{a} = \mathbf{b}$ và $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$, nên $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$. Tương tự, $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$. Trong cơ sở trực chuẩn $\mathbf{a}, \mathbf{b}, \mathbf{n}$, ma trận là phép quay một góc $\theta$ trong mặt phẳng của $\mathbf{a}$ và $\mathbf{b}$, với trục thứ ba đứng yên. Vậy $R(\mathbf{n}, \theta) \in SO(3)$, và vết của nó là $1 + 2\cos\theta$.
 
@@ -25,7 +25,7 @@ Trước hết, $1$ là một trị riêng của $A$. Thật vậy, theo các qu
 $$ \det(A - I) = \det(A - A A^{\mathsf T}) = \det A \, \det(I - A^{\mathsf T}) = \det(I - A) = -\det(A - I) , $$
 vì $I - A$ có cỡ $3 \times 3$. Vậy $\det(A - I) = 0$. Cho $\mathbf{n}$ là một vectơ đơn vị với $A\mathbf{n} = \mathbf{n}$. Khi đó $A$ đưa mặt phẳng $\mathbf{n}^\perp$ vào chính nó, vì nó giữ nguyên tích trong. Trong một cơ sở trực chuẩn $\mathbf{a}, \mathbf{b} = \mathbf{n} \times \mathbf{a}$ của mặt phẳng, ma trận của nó trực giao với định thức $\det A = 1$. Vậy nó là ma trận của một phép quay mặt phẳng một góc $\theta \in (-\pi, \pi]$ nào đó. Nếu $\theta < 0$, thay $\mathbf{n}$ bởi $-\mathbf{n}$ và $\mathbf{b}$ bởi $-\mathbf{b}$, điều này đổi $\theta$ thành $-\theta$. Bây giờ $A$ và $R(\mathbf{n}, \theta)$ trùng nhau trên cơ sở $\mathbf{a}, \mathbf{b}, \mathbf{n}$, nên chúng bằng nhau.
 
-Vết cho ta $\cos\theta$, và do đó cho $\theta \in [0, \pi]$. Từ @eq:smf-rodrigues, $A - A^{\mathsf T} = 2\sin\theta \, K$, vì $K$ phản xứng và $K^2$ đối xứng. Với $\theta = \pi$, $A = I + 2K^2$, và $K^2 = \mathbf{n}\mathbf{n}^{\mathsf T} - I$ vì $K^2\mathbf{v} = \mathbf{n} \times (\mathbf{n} \times \mathbf{v}) = (\mathbf{n} \cdot \mathbf{v})\mathbf{n} - \mathbf{v}$. Ma trận $\mathbf{n}\mathbf{n}^{\mathsf T}$ xác định $\mathbf{n}$ sai khác dấu.
+Vết cho ta $\cos\theta$, và do đó cho $\theta \in [0, \pi]$. Từ @eq:smf-rodrigues, $A - A^{\mathsf T} = 2\sin\theta \, K$, vì $K$ phản đối xứng và $K^2$ đối xứng. Với $\theta = \pi$, $A = I + 2K^2$, và $K^2 = \mathbf{n}\mathbf{n}^{\mathsf T} - I$ vì $K^2\mathbf{v} = \mathbf{n} \times (\mathbf{n} \times \mathbf{v}) = (\mathbf{n} \cdot \mathbf{v})\mathbf{n} - \mathbf{v}$. Ma trận $\mathbf{n}\mathbf{n}^{\mathsf T}$ xác định $\mathbf{n}$ sai khác dấu.
 :::
 
 ## Quả cầu bán kính $\pi$
@@ -41,7 +41,7 @@ Cho $\bar B$ là quả cầu đóng bán kính $\pi$ trong $\mathbb{R}^3$, và �
 ::: proof
 1. Với $\mathbf{v} = \theta\mathbf{n}$, @eq:smf-rodrigues trở thành
 $$ F(\mathbf{v}) = I + \frac{\sin \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \rVert} \, \hat{\mathbf{v}} + \frac{1 - \cos \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \rVert^2} \, \hat{\mathbf{v}}^2 . $$
-Hai hệ số thác triển thành các hàm liên tục tại $\mathbf{v} = \mathbf{0}$, với các giá trị $1$ và $1/2$. Vậy $F$ liên tục. Nó là toàn ánh theo @lem:smf-axis. Nếu $F(\mathbf{v}) = F(\mathbf{w})$, các vết cho $\lVert \mathbf{v} \rVert = \lVert \mathbf{w} \rVert$. Khi độ dài chung này nằm trong $(0, \pi)$, các phần phản xứng cho $\mathbf{v}/\lVert \mathbf{v} \rVert = \mathbf{w}/\lVert \mathbf{w} \rVert$, nên $\mathbf{v} = \mathbf{w}$. Khi nó bằng $\pi$, các trục trùng nhau sai khác dấu. Và $R(\mathbf{n}, \pi) = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I = R(-\mathbf{n}, \pi)$.
+Hai hệ số thác triển thành các hàm liên tục tại $\mathbf{v} = \mathbf{0}$, với các giá trị $1$ và $1/2$. Vậy $F$ liên tục. Nó là toàn ánh theo @lem:smf-axis. Nếu $F(\mathbf{v}) = F(\mathbf{w})$, các vết cho $\lVert \mathbf{v} \rVert = \lVert \mathbf{w} \rVert$. Khi độ dài chung này nằm trong $(0, \pi)$, các phần phản đối xứng cho $\mathbf{v}/\lVert \mathbf{v} \rVert = \mathbf{w}/\lVert \mathbf{w} \rVert$, nên $\mathbf{v} = \mathbf{w}$. Khi nó bằng $\pi$, các trục trùng nhau sai khác dấu. Và $R(\mathbf{n}, \pi) = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I = R(-\mathbf{n}, \pi)$.
 
 2. Theo phần 1, $F$ hằng trên các lớp của $\sim$, nên nó cho một song ánh liên tục từ $\bar B/{\sim}$ lên $SO(3)$. Thương compact, vì là một ảnh của $\bar B$, và $SO(3)$ Hausdorff. Một song ánh liên tục từ một không gian compact lên một không gian Hausdorff là một phép đồng phôi, theo G1.
 
@@ -66,7 +66,7 @@ $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:
 ::: proof
 Cho $A \in V$ và $S = (I - A)(I + A)^{-1}$. Các ma trận $I - A$ và $(I + A)^{-1}$ giao hoán, vì $I \pm A$ giao hoán. Với $A^{\mathsf T} = A^{-1}$,
 $$ S^{\mathsf T} = (I + A^{-1})^{-1}(I - A^{-1}) = (I + A)^{-1} A \, A^{-1}(A - I) = -(I + A)^{-1}(I - A) = -S , $$
-nên $S$ phản xứng và $c(A)$ xác định. Ngược lại, cho $S$ phản xứng. Nếu $(I + S)\mathbf{x} = \mathbf{0}$, thì $\mathbf{x} \cdot \mathbf{x} = -\mathbf{x} \cdot S\mathbf{x} = 0$, nên $I + S$ khả nghịch. Cho $A = (I - S)(I + S)^{-1}$. Vì các nhân tử giao hoán và $S^{\mathsf T} = -S$,
+nên $S$ phản đối xứng và $c(A)$ xác định. Ngược lại, cho $S$ phản đối xứng. Nếu $(I + S)\mathbf{x} = \mathbf{0}$, thì $\mathbf{x} \cdot \mathbf{x} = -\mathbf{x} \cdot S\mathbf{x} = 0$, nên $I + S$ khả nghịch. Cho $A = (I - S)(I + S)^{-1}$. Vì các nhân tử giao hoán và $S^{\mathsf T} = -S$,
 $$ A^{\mathsf T} A = (I - S)^{-1}(I + S)(I - S)(I + S)^{-1} = I , \qquad \det A = \frac{\det(I - S)}{\det(I + S)} = \frac{\det (I + S)^{\mathsf T}}{\det(I + S)} = 1 . $$
 Ngoài ra $I + A = 2(I + S)^{-1}$ khả nghịch, nên $A \in V$. Phương trình $A(I + S) = I - S$ tương đương với $S(I + A) = I - A$. Vậy hai ánh xạ là nghịch đảo của nhau. Cả hai đều liên tục, với các phần tử là thương của các đa thức có mẫu khác $0$.
 
@@ -95,13 +95,13 @@ nên $B^{\mathsf T} A$ có góc nhỏ hơn $\pi$, và $A \in V_B$.
 
 ## Tính toán với các phép quay
 
-Gói `examples/G4/atlas` biến các công thức này thành mã. Trục và góc được lấy từ vết và phần phản xứng của $A$, trừ khi góc gần $\pi$. Khi đó phần phản xứng gần $0$, và ta lấy trục từ ma trận $A + I = 2\mathbf{n}\mathbf{n}^{\mathsf T}$.
+Gói `examples/G4/atlas` biến các công thức này thành mã. Trục và góc được lấy từ vết và phần phản đối xứng của $A$, trừ khi góc gần $\pi$. Khi đó phần phản đối xứng gần $0$, và ta lấy trục từ ma trận $A + I = 2\mathbf{n}\mathbf{n}^{\mathsf T}$.
 
 ::: algorithm alg:smf-axis-angle (Trục và góc của một phép quay)
 Đầu vào: một phép quay $A \in SO(3)$.
 
 1. Đặt $\theta = \arccos\big( (\operatorname{tr} A - 1)/2 \big)$, với đối số được cắt về $[-1, 1]$. Nếu $\theta$ bằng $0$ sai khác sai số làm tròn, trả về $\mathbf{0}$.
-2. Nếu $\theta$ không gần $\pi$, cho $\mathbf{w}$ là vectơ của phần phản xứng $(A - A^{\mathsf T})/2$, và đặt $\mathbf{n} = \mathbf{w}/\sin\theta$.
+2. Nếu $\theta$ không gần $\pi$, cho $\mathbf{w}$ là vectơ của phần phản đối xứng $(A - A^{\mathsf T})/2$, và đặt $\mathbf{n} = \mathbf{w}/\sin\theta$.
 3. Trái lại, cho $\mathbf{n}$ là cột dài nhất của $A + I$, đã chuẩn hóa. Thay $\mathbf{n}$ bởi $-\mathbf{n}$ nếu phần tử khác không đầu tiên của nó âm, để chọn một trong hai điểm được dán.
 4. Trả về điểm $\theta\mathbf{n}$ của quả cầu bán kính $\pi$.
 :::

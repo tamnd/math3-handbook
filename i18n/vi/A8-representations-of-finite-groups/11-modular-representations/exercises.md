@@ -31,7 +31,7 @@ Hãy chứng minh phần 1 của @prop:modr-p-group bằng cách đếm. Cho $G$
 :::
 
 ::: exercise exr:modr-s3-reduction {level=2}
-Cho $\rho$ là biểu diễn của $S_3$ trên lưới $L$ các vectơ có tổng $0$ trong $\mathbb{Z}^3$. Hãy tìm một dãy hợp thành của $L/3L$ trên $\mathbb{F}_3$, và từ đó kiểm tra hàng của $\chi_2$ trong $D_{S_3, 3}$. Hãy làm tương tự cho $L/2L$ trên $\mathbb{F}_2$.
+Cho $\rho$ là biểu diễn của $S_3$ trên dàn $L$ các vectơ có tổng $0$ trong $\mathbb{Z}^3$. Hãy tìm một dãy hợp thành của $L/3L$ trên $\mathbb{F}_3$, và từ đó kiểm tra hàng của $\chi_2$ trong $D_{S_3, 3}$. Hãy làm tương tự cho $L/2L$ trên $\mathbb{F}_2$.
 :::
 
 ::: exercise exr:modr-coprime-brauer {level=2}

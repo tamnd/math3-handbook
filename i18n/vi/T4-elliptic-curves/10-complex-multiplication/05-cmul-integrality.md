@@ -14,7 +14,7 @@ $$ H_D(x) = \prod_f \big(x - j(\tau_f)\big) , $$
 tích lấy trên $h(D)$ dạng rút gọn nguyên thủy $f$ có biệt thức $D$.
 :::
 
-Vậy $H_D$ là đa thức đơn khởi bậc $h(D)$, và các nghiệm của nó là các môđun kỳ dị có biệt thức $D$. Chẳng hạn $H_{-3}(x) = x$, $H_{-4}(x) = x - 1728$ và $H_{-7}(x) = x + 3375$.
+Vậy $H_D$ là đa thức monic bậc $h(D)$, và các nghiệm của nó là các môđun kỳ dị có biệt thức $D$. Chẳng hạn $H_{-3}(x) = x$, $H_{-4}(x) = x - 1728$ và $H_{-7}(x) = x + 3375$.
 
 ::: theorem thm:cmul-integrality (Tính nguyên của các môđun kỳ dị)
 Với mỗi $D < 0$ thỏa $D \equiv 0, 1 \pmod 4$, đa thức $H_D(x)$ có các hệ số nguyên và bất khả quy trên $\mathbb{Q}$. Vậy mỗi môđun kỳ dị $j(\tau_f)$ là một số nguyên đại số bậc $h(D)$.
@@ -29,7 +29,7 @@ Cùng với @prop:cmul-forms-curves, định lý trả lời câu hỏi mở đ�
 
 ## Hai đa thức lớp bậc 2
 
-Với $D = -15$, chặn $3a^2 \le 15$ cho $a \le 2$, và $b$ lẻ. Các dạng rút gọn là $[1, 1, 4]$ và $[2, 1, 2]$, nên $h(-15) = 2$. Dạng $[2, -1, 2]$ không thỏa điều kiện về dấu khi $a = c$. Các nghiệm của chúng là $(-1 + \sqrt{-15})/2$ và $(-1 + \sqrt{-15})/4$, và @alg:cmul-j cho
+Với $D = -15$, cận $3a^2 \le 15$ cho $a \le 2$, và $b$ lẻ. Các dạng rút gọn là $[1, 1, 4]$ và $[2, 1, 2]$, nên $h(-15) = 2$. Dạng $[2, -1, 2]$ không thỏa điều kiện về dấu khi $a = c$. Các nghiệm của chúng là $(-1 + \sqrt{-15})/2$ và $(-1 + \sqrt{-15})/4$, và @alg:cmul-j cho
 $$ j\Big(\frac{-1 + \sqrt{-15}}{2}\Big) \approx -191657.8328 , \qquad j\Big(\frac{-1 + \sqrt{-15}}{4}\Big) \approx 632.8328 . $$
 Tổng của chúng là $-191025.0000$ và tích của chúng là $-121287375.0000$, đến các chữ số được ghi. Vậy
 $$ H_{-15}(x) = x^2 + 191025x - 121287375 , $$ {#eq:cmul-h-15}
@@ -73,7 +73,7 @@ Mệnh đề không cho biết số nguyên đó là số nào. Một phép tín
 $$ e^{\pi\sqrt{163}} = 262537412640768743.99999999999925\ldots , \qquad j(\tau) = -640320^3 . $$
 
 ::: figure fig:cmul-q-series {fig=t4-cmul-q-series width=0.85}
-Các tổng riêng $S_n = 1/q + 744 + c_1q + \cdots + c_nq^n$ của @eq:cmul-q-expansion tại $\tau = (1 + \sqrt{-163})/2$, với $S_{-1} = 1/q$. Đồ thị cho thấy sai số $|S_n - j(\tau)|$ trên thang logarit với $n = -1, 0, 1, \dots, 5$. Nó giảm từ khoảng 744 với $S_{-1}$ xuống $7.5 \cdot 10^{-13}$ với $S_0$, rồi giảm 15 bậc độ lớn trở lên sau mỗi số hạng.
+Các tổng riêng $S_n = 1/q + 744 + c_1q + \cdots + c_nq^n$ của @eq:cmul-q-expansion tại $\tau = (1 + \sqrt{-163})/2$, với $S_{-1} = 1/q$. Đồ thị cho thấy sai số $|S_n - j(\tau)|$ trên thang lôgarit với $n = -1, 0, 1, \dots, 5$. Nó giảm từ khoảng 744 với $S_{-1}$ xuống $7.5 \cdot 10^{-13}$ với $S_0$, rồi giảm 15 bậc độ lớn trở lên sau mỗi số hạng.
 :::
 
 ## Trở lại với mật mã học

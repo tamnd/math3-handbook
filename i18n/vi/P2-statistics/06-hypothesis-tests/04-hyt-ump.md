@@ -1,7 +1,7 @@
 ---
 title: Kiểm định mạnh nhất đều
 source: content/P2-statistics/06-hypothesis-tests/04-hyt-ump.md
-source_hash: "0af2f16f"
+source_hash: "fcd4eea1"
 translator: agent
 reviewed_by: ""
 ---

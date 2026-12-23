@@ -11,7 +11,11 @@ PARTS = (236, 358)
 U = 0.012
 
 
-@figure("s2-bar-parts", size=(WIDE, 1.5))
+ALT = ("One bar cut into two parts: a shaded part 236 on the left with Year 1 under it, and a longer part 358 on "
+       "the right with Year 2 under it. A brace over the whole bar has a question mark.")
+
+
+@figure("s2-bar-parts", size=(WIDE, 1.5), alt=ALT)
 def parts(c):
     kid(c)
     check("whole", sum(PARTS), 594)

@@ -10,11 +10,11 @@ Giờ bạn có thể tìm các số nguyên của một trường số, biệt 
 
 ## T5 Trường địa phương
 
-Chương 11 đã dựng trường $\mathbb{Q}_p$ và chứng minh rằng một nguyên tố của $K$ cho một bổ sung đầy đủ có bậc $ef$ trên nó. T5 nghiên cứu riêng các bổ sung đầy đủ này và các mở rộng của chúng. Nó tách một mở rộng thành một phần không rẽ nhánh và một phần rẽ nhánh hoàn toàn, và làm mịn nhóm quán tính của Mục 4.7 thành một dãy các nhóm rẽ nhánh. Iđêan sai phân của Mục 4.6 trở lại, mỗi lần tại một nguyên tố. Cột mốc của nó là định lý Hasse-Minkowski cho các dạng toàn phương có số biến bất kỳ, mà Mục 11.6 đã chứng minh trường hợp ba biến. Nó cũng cần G1 Tôpô.
+Chương 11 đã dựng trường $\mathbb{Q}_p$ và chứng minh rằng một nguyên tố của $K$ cho một bổ sung đầy đủ có bậc $ef$ trên nó. T5 nghiên cứu riêng các bổ sung đầy đủ này và các mở rộng của chúng. Nó tách một mở rộng thành một phần không phân nhánh và một phần phân nhánh hoàn toàn, và làm mịn nhóm quán tính của Mục 4.7 thành một dãy các nhóm phân nhánh. Iđêan sai phân của Mục 4.6 trở lại, mỗi lần tại một nguyên tố. Cột mốc của nó là định lý Hasse-Minkowski cho các dạng toàn phương có số biến bất kỳ, mà Mục 11.6 đã chứng minh trường hợp ba biến. Nó cũng cần G1 Tôpô.
 
 ## T6 Lý thuyết trường các lớp
 
-Trong Mục 8.7, một đồng dư modulo 20 quyết định những số nguyên tố nào có dạng $x^2 + 5y^2$, còn trong Mục 8.8, không đồng dư nào modulo 56 làm được điều đó cho $x^2 + 14y^2$. T6 giải thích sự khác nhau này. Với một mở rộng có nhóm Galois abel, cách một nguyên tố phân rã phụ thuộc vào lớp của nó trong một nhóm được dựng từ trường dưới. Các phần tử Frobenius của Mục 4.8 cho ánh xạ giữa hai nhóm. Cột mốc của T6 là luật thuận nghịch Artin, và luật thuận nghịch bậc hai là một trường hợp riêng của nó. T6 cũng chứng minh định lý Chebotarev về mật độ, và dựng trường các lớp Hilbert, mở rộng abel không rẽ nhánh lớn nhất. Nó cần T5 và A10 Đại số đồng điều.
+Trong Mục 8.7, một đồng dư modulo 20 quyết định những số nguyên tố nào có dạng $x^2 + 5y^2$, còn trong Mục 8.8, không đồng dư nào modulo 56 làm được điều đó cho $x^2 + 14y^2$. T6 giải thích sự khác nhau này. Với một mở rộng có nhóm Galois abel, cách một nguyên tố phân rã phụ thuộc vào lớp của nó trong một nhóm được dựng từ trường dưới. Các phần tử Frobenius của Mục 4.8 cho ánh xạ giữa hai nhóm. Cột mốc của T6 là luật thuận nghịch Artin, và luật thuận nghịch bậc hai là một trường hợp riêng của nó. T6 cũng chứng minh định lý Chebotarev về mật độ, và dựng trường các lớp Hilbert, mở rộng abel không phân nhánh lớn nhất. Nó cần T5 và A10 Đại số đồng điều.
 
 ## T3 Lý thuyết số giải tích
 

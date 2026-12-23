@@ -18,7 +18,7 @@ Cho $E$ là một đường cong eliptic trên $\mathbb{Q}$. Khi đó nhóm $E(\
 
 Một nhóm abel hữu hạn sinh có một dạng chuẩn (@thm:fab-structure). Viết $E(\mathbb{Q})_{\mathrm{tors}}$ cho nhóm con xoắn của $E(\mathbb{Q})$, tức các điểm có cấp hữu hạn (@def:fab-torsion). Khi đó định lý Mordell cho
 $$ E(\mathbb{Q}) \cong \mathbb{Z}^r \times E(\mathbb{Q})_{\mathrm{tors}} , $$ {#eq:mord-structure}
-với $E(\mathbb{Q})_{\mathrm{tors}}$ hữu hạn và $r \geq 0$ là một số nguyên chỉ phụ thuộc vào $E$. Theo định lý Mazur (@thm:tors-mazur), phần xoắn là một trong mười lăm nhóm, trong khi chưa biết chặn nào cho $r$.
+với $E(\mathbb{Q})_{\mathrm{tors}}$ hữu hạn và $r \geq 0$ là một số nguyên chỉ phụ thuộc vào $E$. Theo định lý Mazur (@thm:tors-mazur), phần xoắn là một trong mười lăm nhóm, trong khi chưa biết cận nào cho $r$.
 
 ::: definition def:mord-rank (Hạng của một đường cong eliptic)
 Cho $E$ là một đường cong eliptic trên $\mathbb{Q}$. **Hạng của đường cong eliptic** $E$ là số nguyên $r$ trong @eq:mord-structure, tức hạng (@def:fab-rank) của nhóm abel tự do $E(\mathbb{Q})/E(\mathbb{Q})_{\mathrm{tors}}$.

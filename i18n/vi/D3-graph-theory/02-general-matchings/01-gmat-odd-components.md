@@ -35,7 +35,7 @@ trong đó $S$ chạy qua mọi tập đỉnh, kể cả tập rỗng.
 
 Tập rỗng cho $\operatorname{def}(G) \ge \operatorname{odd}(G) \ge 0$. Điều kiện Tutte nói rằng $\operatorname{def}(G) = 0$.
 
-::: proposition prop:gmat-deficiency-parity (Chặn theo độ thiếu hụt)
+::: proposition prop:gmat-deficiency-parity (Cận theo độ thiếu hụt)
 Cho $G$ có $n$ đỉnh, và cho $S$ là một tập đỉnh.
 
 1. $\operatorname{odd}(G - S) - \lvert S \rvert \equiv n \pmod 2$.
@@ -55,7 +55,7 @@ Cho $M$ là một cặp ghép. Nếu một thành phần lẻ $K$ được phủ
 Trong @fig:gmat-opening, tập $S = \{s, t\}$ cho $\operatorname{odd}(G - S) - \lvert S \rvert = 4 - 2 = 2$. Vậy mọi cặp ghép để lại ít nhất hai sinh viên tự do, và $\nu(G) \le 5$. Cặp ghép $\{sa, bc, de, tf, hi\}$ có năm cạnh, nên $\nu(G) = 5$ và $\operatorname{def}(G) = 2$.
 :::
 
-@sec:gmat-tutte-berge chứng minh rằng chặn của mệnh đề luôn đạt được. Có một tập $S$ làm phép đếm trở nên chính xác.
+@sec:gmat-tutte-berge chứng minh rằng cận của mệnh đề luôn đạt được. Có một tập $S$ làm phép đếm trở nên chính xác.
 
 ::: check chk:gmat-odd-components
 1. Tìm $\nu$ và $\operatorname{def}$ của hình sao $K_{1,3}$ và của đường đi $P_5$.

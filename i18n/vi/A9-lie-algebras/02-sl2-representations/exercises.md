@@ -114,7 +114,7 @@ Cho $f$ tác động lên các tích $v_\pi$ trong $S^aV(b)$, trong đó $\pi$ c
 1. Chỉ ra rằng $fv_\pi$ là một tổng của các $v_{\pi'}$ với các hệ số nguyên dương, lấy trên các $\pi'$ có biểu đồ là biểu đồ của $\pi$ thêm một ô. Tìm các hệ số.
 2. Cho $2s < ab$. Chỉ ra rằng $f$ là đơn ánh trên không gian sinh bởi các $v_\pi$ với $\pi \in P_s$. Vậy $p(s) \le p(s + 1)$.
 3. Suy ra rằng với $2s < ab$ có một đơn ánh $P_s \to P_{s+1}$ thêm một ô vào mỗi phân hoạch.
-4. Chỉ ra rằng một đối xích các phân hoạch trong hộp có không quá $p(\lfloor ab/2 \rfloor)$ phần tử.
+4. Chỉ ra rằng một phản xích các phân hoạch trong hộp có không quá $p(\lfloor ab/2 \rfloor)$ phần tử.
 :::
 
 ::: exercise exr:sltw-spin {level=4 source=hall2015}

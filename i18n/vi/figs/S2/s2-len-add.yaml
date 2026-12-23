@@ -2,3 +2,5 @@
 '? cm': '? cm'
 '245 cm': '245 cm'
 '130 cm': '130 cm'
+alt:
+  s2-len-add: 'Một đoạn thẳng chia thành hai phần: phần tô màu 245 cm bên trái và phần ngắn hơn 130 cm bên phải. Dấu ngoặc ở trên cả đoạn ghi ? cm.'

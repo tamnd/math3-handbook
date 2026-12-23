@@ -1,7 +1,7 @@
 ---
 title: "Vi phân"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/08-cdiv-differentials.md
-source_hash: "54c1f91f"
+source_hash: "5a171f2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ta muốn tìm lớp chính tắc trên một đường cong cho trước. Trên
 
 Một *phép đạo hàm* của $k(C)$ là một ánh xạ $k$-tuyến tính $\delta : k(C) \to k(C)$ với $\delta(fg) = f\delta(g) + g\delta(f)$. Một ví dụ trên đường thẳng là $d/dt$. Các phép đạo hàm lập thành một không gian vectơ trên $k(C)$.
 
-::: lemma lem:cdiv-derivations (Các phép đạo hàm của trường hàm)
+::: lemma lem:cdiv-derivations (Các phép đạo hàm của trường hàm) {lean="none: Mathlib has derivations, but not that the derivations of a function field of transcendence degree 1 form a space of dimension 1, which needs a separating transcendental element"}
 Không gian các phép đạo hàm của $k(C)$ có số chiều $1$ trên $k(C)$.
 :::
 
@@ -28,7 +28,7 @@ Một **vi phân hữu tỉ** trên $C$ là một ánh xạ $k(C)$-tuyến tính
 
 Theo bổ đề, các vi phân hữu tỉ lập thành một không gian vectơ có số chiều $1$ trên $k(C)$. Ta có $d(fg) = f \, dg + g \, df$, và $dc = 0$ với $c \in k$. Nếu $dx \ne 0$ thì mọi vi phân hữu tỉ là $f \, dx$ với đúng một $f \in k(C)$. Trong đặc số $0$ ta có $dx \ne 0$ với mọi $x$ khác hằng, vì $k(C)$ tách được trên $k(x)$. Trong đặc số $p > 0$ ta có $d(x^p) = px^{p - 1}dx = 0$.
 
-::: lemma lem:cdiv-uniformizer-differential (Vi phân tại một điểm)
+::: lemma lem:cdiv-uniformizer-differential (Vi phân tại một điểm) {lean="none: Mathlib has no Taylor series in a uniformizer at a point of a curve, so the differential of f in terms of dt has no statement there"}
 Cho $t$ là một phần tử đơn trị hóa tại $p \in C$.
 
 1. Ta có $dt \ne 0$.
@@ -59,7 +59,7 @@ Cho $\omega = h \, dt$ tại $p$. Nếu $h$ có một cực điểm cấp $N$ t�
 Cho $\operatorname{char} k = 0$. **Thặng dư của vi phân hữu tỉ** $\omega = h \, dt$ tại $p$ là $\operatorname{Res}_p\omega = a_{-1}$, hệ số của $t^{-1}$ trong chuỗi Laurent của $h$ theo một phần tử đơn trị hóa $t$ tại $p$.
 :::
 
-::: lemma lem:cdiv-residue (Thặng dư không phụ thuộc vào $t$)
+::: lemma lem:cdiv-residue (Thặng dư không phụ thuộc vào $t$) {lean="none: Mathlib has Laurent series, but not the invariance of the residue under a change of the variable s = c_1 t + c_2 t^2 + ..."}
 Cho $\operatorname{char} k = 0$. Cho $s = c_1t + c_2t^2 + \dots \in k[[t]]$ với $c_1 \ne 0$, và cho $s'$ là đạo hàm của nó. Nếu các chuỗi Laurent $h = \sum a_nt^n$ và $\sum b_ns^n$ thỏa mãn $h = s' \sum b_ns^n$ thì $a_{-1} = b_{-1}$.
 :::
 
@@ -69,7 +69,7 @@ Cho $\operatorname{char} k = 0$. Cho $s = c_1t + c_2t^2 + \dots \in k[[t]]$ vớ
 
 Cho $s$ là một phần tử đơn trị hóa khác trong $\mathcal{O}_{C,p}$. Theo @lem:cdiv-uniformizer-differential, $ds = s'dt$, nên bổ đề cho thấy $\operatorname{Res}_p\omega$ được xác định tốt. Nó bằng $0$ nếu $\omega$ chính quy tại $p$. Bổ đề cũng cho phép một chuỗi $s$ không phải là một hàm trên $C$. Ta cần điều này trong chứng minh tiếp theo.
 
-::: proposition prop:cdiv-residues (Định lý thặng dư)
+::: proposition prop:cdiv-residues (Định lý thặng dư) {lean="none: Mathlib has no residues of rational differentials at the points of a curve, so the residue theorem has no statement there"}
 Cho $\operatorname{char} k = 0$. Với mọi vi phân hữu tỉ $\omega$ trên một đường cong xạ ảnh trơn $C$ ta có $\sum_{p \in C}\operatorname{Res}_p\omega = 0$.
 :::
 
@@ -87,7 +87,7 @@ như các chuỗi Laurent theo $s$. Cả hai vế tương thích với phép nh�
 *Kết thúc.* Vế phải của @eq:cdiv-trace-residue là hệ số của $s^{-1}$ trong @eq:cdiv-trace-series, tức là tổng của các số $e_pb_{-e_p}^{(p)}$. Ở vế trái, $ds = e\tau^{e - 1}\tau'dt$. Vậy $h \, ds$ ứng với chuỗi $\sum_jeb_j\tau^{j + e - 1}$ theo $\tau$, và theo @lem:cdiv-residue thặng dư của nó là hệ số ứng với $j = -e$. Đó là $eb_{-e}$.
 :::
 
-::: proposition prop:cdiv-canonical (Vi phân cho lớp chính tắc)
+::: proposition prop:cdiv-canonical (Vi phân cho lớp chính tắc) {lean="none: Mathlib has no residues of rational differentials at the points of a curve and no duality of repartitions, so this statement is not there"}
 Cho $\operatorname{char} k = 0$, và cho $\omega \ne 0$ là một vi phân hữu tỉ trên $C$. Ánh xạ
 $$ r \mapsto \sum_{p \in C}\operatorname{Res}_p(r_p \, \omega) $$ {#eq:cdiv-residue-pairing}
 là một phần tử khác không của $\Omega$, và ước của nó theo nghĩa của @lem:cdiv-form-divisor là $\operatorname{div}\omega$. Vậy $\operatorname{div}\omega$ là một ước chính tắc, và mọi ước chính tắc đều có dạng này.
@@ -107,7 +107,7 @@ Vậy trong đặc số $0$ không gian $L(\operatorname{div}\omega)$ tương �
 
 Định lý tiếp theo đúng trong mọi đặc số, và chứng minh của nó không dùng vi phân.
 
-::: theorem thm:cdiv-plane-genus (Giống của một đường cong phẳng trơn)
+::: theorem thm:cdiv-plane-genus (Giống của một đường cong phẳng trơn) {lean="none: Mathlib has no Riemann-Roch theorem and no differentials on plane curves with their divisors, so the genus formula has no statement there"}
 Cho $F$ là một dạng trơn bậc $d \ge 1$ theo ba biến, đặt $C = V(F) \subseteq \mathbb{P}^2$, và cho $H$ là một thiết diện đường thẳng của $C$. Giống của $C$ là
 $$ g = \frac{(d - 1)(d - 2)}{2} , $$ {#eq:cdiv-plane-genus}
 và $(d - 3)H$ là một ước chính tắc.
@@ -135,7 +135,7 @@ Giống của một đường cong phẳng trơn bậc $d$ là số các đơn t
 
 Đường cong $y^2 = x^5 - 1$ với $\operatorname{char} k \ne 2, 5$ có giống $2$. Vậy nó không đẳng cấu với một đường cong phẳng trơn nào.
 
-::: proposition prop:cdiv-plane-differentials (Vi phân trên một đường cong phẳng)
+::: proposition prop:cdiv-plane-differentials (Vi phân trên một đường cong phẳng) {lean="none: Mathlib has no differentials on plane curves with their divisors, so the differential dx/f_y has no statement there"}
 Cho $C = V(F)$ như trong @thm:cdiv-plane-genus, và giả sử $z$ không chia hết $F$. Đặt $f(x, y) = F(x, y, 1)$ và $H_\infty = \operatorname{div} z$. Khi đó $f_x \, dx = -f_y \, dy$ trên $C$, và vi phân
 $$ \omega = \frac{dx}{f_y} = -\frac{dy}{f_x} $$ {#eq:cdiv-plane-differential}
 có ước $(d - 3)H_\infty$. Các vi phân không có cực điểm là các $h\omega$, trong đó $h$ là một đa thức theo $x$ và $y$ có bậc nhiều nhất $d - 3$.

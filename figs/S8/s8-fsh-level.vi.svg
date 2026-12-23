@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="163.06pt" viewBox="0 0 369.82 163.06">
 <!-- figure s8-fsh-level from figs/S8/s8-fsh-level.py, function levels; fig:fsh-level -->
-<metadata id="m3-figure">{"name": "s8-fsh-level", "source": "figs/S8/s8-fsh-level.py", "function": "levels", "labels": ["fig:fsh-level"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-level", "source": "figs/S8/s8-fsh-level.py", "function": "levels", "labels": ["fig:fsh-level"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "(a) Các tháp ghi Kim: 7, Ben: 3, Mai: 6 và Sam: 4. 2 khối trên cùng của tháp Kim và khối trên cùng của tháp Mai được khoanh. Các mũi tên đưa chúng tới những chỗ trống nét đứt trên đỉnh tháp Ben và tháp Sam. (b) Bốn tháp, mỗi tháp ghi 5, cao tới một đường nét đứt ở mức 5; các khối đã chuyển được khoanh trên tháp Ben và tháp Sam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

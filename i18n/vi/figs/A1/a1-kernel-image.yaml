@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-kernel-image.py in Vietnamese.
 (a)~the kernel, in the domain: (a)~hạt nhân, trong tập nguồn
 (b)~the image, in the target: (b)~ảnh, trong tập đích
+alt:
+  a1-kernel-image: (a) Các trục x, y, z và một đường thẳng ghi ker A qua gốc tọa độ, có mũi tên trên đó tới (1, 1, âm 1). (b) Một mặt phẳng nghiêng tô màu ghi im A qua gốc tọa độ, chứa các mũi tên A e1, A e2 và A e3.

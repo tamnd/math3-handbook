@@ -53,7 +53,7 @@ Ba lớp của $\mathbb{Q}(\sqrt{-23})$ như các hình dạng của dàn: các 
 Phép nhân với một số $\lambda$ quay và kéo giãn mặt phẳng. Vậy các iđêan của một lớp là các dàn có cùng một hình dạng, và có ba hình dạng.
 
 ::: example ex:fcls-minus-14 (Trường $\mathbb{Q}(\sqrt{-14})$ có nhóm lớp cyclic cấp $4$)
-Ở đây $\mathcal{O}_K = \mathbb{Z}[\sqrt{-14}]$, $d_K = -56$ và $M_K = 4.764\ldots$. Số nguyên tố $2$ rẽ nhánh, $(2) = \mathfrak{p}_2^2$ với $\mathfrak{p}_2 = (2, \sqrt{-14})$. Số nguyên tố $3$ phân rã, vì $-14 \equiv 1 \pmod 3$, thành $\mathfrak{p}_3 = (3, 1 + \sqrt{-14})$ và $\mathfrak{p}_3' = (3, 1 - \sqrt{-14})$. Không có iđêan nguyên tố nào khác có chuẩn nhiều nhất là $4$.
+Ở đây $\mathcal{O}_K = \mathbb{Z}[\sqrt{-14}]$, $d_K = -56$ và $M_K = 4.764\ldots$. Số nguyên tố $2$ phân nhánh, $(2) = \mathfrak{p}_2^2$ với $\mathfrak{p}_2 = (2, \sqrt{-14})$. Số nguyên tố $3$ phân rã, vì $-14 \equiv 1 \pmod 3$, thành $\mathfrak{p}_3 = (3, 1 + \sqrt{-14})$ và $\mathfrak{p}_3' = (3, 1 - \sqrt{-14})$. Không có iđêan nguyên tố nào khác có chuẩn nhiều nhất là $4$.
 
 *Các quan hệ.* Số $2 + \sqrt{-14}$ có chuẩn $18 = 2 \cdot 3^2$. Nó không chia hết cho $3$, và $2 + \sqrt{-14} = 3 - (1 - \sqrt{-14})$ nằm trong $\mathfrak{p}_3'$. Vậy $(2 + \sqrt{-14}) = \mathfrak{p}_2\mathfrak{p}_3'^2$. Với $c = [\mathfrak{p}_3]$, điều này cho $[\mathfrak{p}_2] = c^2$. Vậy $c$ sinh ra nhóm, và $c^4 = [\mathfrak{p}_2]^2 = 1$.
 
@@ -67,7 +67,7 @@ Nhóm lớp của $\mathbb{Q}(\sqrt{-14})$ như một chu trình có độ dài 
 :::
 
 ::: example ex:fcls-minus-30 (Nhóm lớp của $\mathbb{Q}(\sqrt{-30})$ là $\mathbb{Z}/2 \times \mathbb{Z}/2$)
-Ở đây $\mathcal{O}_K = \mathbb{Z}[\sqrt{-30}]$, $d_K = -120$ và $M_K = 6.973\ldots$. Các số nguyên tố $2$, $3$ và $5$ chia hết $d_K$, nên chúng rẽ nhánh, và các iđêan nguyên tố có chuẩn nhiều nhất là $6$ là $\mathfrak{p}_2$, $\mathfrak{p}_3$ và $\mathfrak{p}_5$ với $\mathfrak{p}_p = (p, \sqrt{-30})$.
+Ở đây $\mathcal{O}_K = \mathbb{Z}[\sqrt{-30}]$, $d_K = -120$ và $M_K = 6.973\ldots$. Các số nguyên tố $2$, $3$ và $5$ chia hết $d_K$, nên chúng phân nhánh, và các iđêan nguyên tố có chuẩn nhiều nhất là $6$ là $\mathfrak{p}_2$, $\mathfrak{p}_3$ và $\mathfrak{p}_5$ với $\mathfrak{p}_p = (p, \sqrt{-30})$.
 
 *Các quan hệ.* Các bình phương là $(2)$, $(3)$ và $(5)$. Số $\sqrt{-30}$ có chuẩn $30$ và nằm trong cả ba iđêan nguyên tố, nên $(\sqrt{-30}) = \mathfrak{p}_2\mathfrak{p}_3\mathfrak{p}_5$. Vậy $[\mathfrak{p}_5] = [\mathfrak{p}_2][\mathfrak{p}_3]$, và nhóm gồm $1$, $[\mathfrak{p}_2]$, $[\mathfrak{p}_3]$ và $[\mathfrak{p}_2\mathfrak{p}_3]$.
 
@@ -81,7 +81,7 @@ Vậy $\mathbb{Q}(\sqrt{-14})$ và $\mathbb{Q}(\sqrt{-30})$ có cùng số lớp
 Trong một trường thực, phương trình chuẩn $x^2 - dy^2 = m$ khó hơn, vì vế trái của nó nhận cả các giá trị dương và âm khi $x$ và $y$ lớn. Một cận cho các biến không còn có sẵn nữa. Thường thì một đồng dư giúp được.
 
 ::: example ex:fcls-sqrt-10 (Trường $\mathbb{Q}(\sqrt{10})$ có số lớp $2$)
-Ở đây $\mathcal{O}_K = \mathbb{Z}[\sqrt{10}]$, $d_K = 40$ và $M_K = \frac12\sqrt{40} = 3.162\ldots$. Số nguyên tố $2$ rẽ nhánh, với $\mathfrak{p}_2 = (2, \sqrt{10})$. Số nguyên tố $3$ phân rã thành $\mathfrak{p}_3 = (3, 1 + \sqrt{10})$ và $\mathfrak{p}_3' = (3, 1 - \sqrt{10})$.
+Ở đây $\mathcal{O}_K = \mathbb{Z}[\sqrt{10}]$, $d_K = 40$ và $M_K = \frac12\sqrt{40} = 3.162\ldots$. Số nguyên tố $2$ phân nhánh, với $\mathfrak{p}_2 = (2, \sqrt{10})$. Số nguyên tố $3$ phân rã thành $\mathfrak{p}_3 = (3, 1 + \sqrt{10})$ và $\mathfrak{p}_3' = (3, 1 - \sqrt{10})$.
 
 *Các quan hệ.* Ta có $\mathfrak{p}_2^2 = (2)$ và $\mathfrak{p}_3\mathfrak{p}_3' = (3)$. Số $4 + \sqrt{10} = 3 + (1 + \sqrt{10})$ có chuẩn $6$ và nằm trong $\mathfrak{p}_2$ và trong $\mathfrak{p}_3$, nên $(4 + \sqrt{10}) = \mathfrak{p}_2\mathfrak{p}_3$. Mọi lớp là $1$ hoặc $[\mathfrak{p}_2]$, và $[\mathfrak{p}_2]^2 = 1$.
 

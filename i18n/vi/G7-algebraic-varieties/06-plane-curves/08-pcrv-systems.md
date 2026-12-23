@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong với những điểm cho trước"
 source: content/G7-algebraic-varieties/06-plane-curves/08-pcrv-systems.md
-source_hash: "cb4a4d2d"
+source_hash: "0fdbcead"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $W \subseteq S_d$ là một không gian con tuyến tính với $W \ne 0$. T
 
 Một chùm gồm các đường cong $sF + tG$ với $[s : t] \in \mathbb{P}^1$, trong đó $F$ và $G$ là hai đường cong khác nhau trong chùm. Các điểm cơ sở của nó là các điểm chung của $F$ và $G$. Qua bất kỳ điểm $p$ nào khác có đúng một đường cong của chùm đi qua, vì $sF(p) + tG(p) = 0$ có một nghiệm $[s : t]$.
 
-::: proposition prop:pcrv-conditions (Các điều kiện từ những điểm bội)
+::: proposition prop:pcrv-conditions (Các điều kiện từ những điểm bội) {lean="none: Mathlib has the homogeneous components of polynomials, but not the count of the linear conditions that a multiple point puts on forms of degree d"}
 Cho $p_1, \dots, p_r$ là các điểm khác nhau của $\mathbb{P}^2$, và cho $m_1, \dots, m_r \ge 0$ và $d \ge 1$ là các số nguyên. Cho $W \subseteq S_d$ gồm $0$ và mọi dạng $F$ với $m_{p_i}(F) \ge m_i$ với mọi $i$.
 
 1. $W$ là một không gian con tuyến tính của $S_d$, và đối chiều của nó nhiều nhất là $\sum_i \frac{1}{2}m_i(m_i + 1)$.
@@ -39,7 +39,7 @@ Với nhiều điểm $W$ là giao của các không gian ứng với từng đi
 Vậy $W \ne 0$ ngay khi $\frac{1}{2}(d + 1)(d + 2) > \sum_i \frac{1}{2}m_i(m_i + 1)$.
 
 ::: pitfall pit:pcrv-dependent (Các điều kiện có thể phụ thuộc lẫn nhau)
-Với nhiều điểm bất đẳng thức có thể là chặt. Lấy các đường conic có điểm kép tại hai điểm $p \ne q$. Phép đếm cho $6$ điều kiện, và $\dim S_2 = 6$. Nhưng $L^2$ là một đường conic như vậy, trong đó $L$ là đường thẳng đi qua $p$ và $q$. Không có đường nào khác: theo @prop:pcrv-lines $L$ là một thành phần, và đường thẳng còn lại cũng đi qua cả hai điểm. Vậy đối chiều là $5$.
+Với nhiều điểm bất đẳng thức có thể là ngặt. Lấy các đường conic có điểm kép tại hai điểm $p \ne q$. Phép đếm cho $6$ điều kiện, và $\dim S_2 = 6$. Nhưng $L^2$ là một đường conic như vậy, trong đó $L$ là đường thẳng đi qua $p$ và $q$. Không có đường nào khác: theo @prop:pcrv-lines $L$ là một thành phần, và đường thẳng còn lại cũng đi qua cả hai điểm. Vậy đối chiều là $5$.
 :::
 
 ::: example ex:pcrv-grid (Các đường bậc ba đi qua chín điểm)
@@ -60,7 +60,7 @@ Trong Chương 7 ta chứng minh nhiều hơn: mọi đường bậc ba đi qua 
 
 Một đường cong bất khả quy bậc $d \ge 2$ không có điểm bội $d$, vì một dạng bậc $d$ theo hai biến là một tích các đường thẳng. Bội $d - 1$ thì có thể: với $d = 3$ ta được các đường bậc ba kỳ dị của @thm:pcrv-cubics.
 
-::: proposition prop:pcrv-monoid (Một điểm có bội kém bậc một đơn vị)
+::: proposition prop:pcrv-monoid (Một điểm có bội kém bậc một đơn vị) {lean="none: Mathlib has no rational curves in P^2 and no lines through a point of multiplicity d - 1 as a parametrization"}
 Cho $F$ là một đường cong bất khả quy bậc $d \ge 2$ có một điểm $p$ bội $d - 1$. Khi đó $V(F)$ là một đường cong hữu tỉ.
 :::
 

@@ -168,7 +168,7 @@ func Slab(g int) Mesh {
 The tests of the package check that each mesh is closed, that each edge is run once in each direction by its two triangles, that $\chi = 2 - 2g$, and that the defects add up to $2\pi\chi$. The results:
 
 | $g$ | $V$ | $E$ | $F$ | $\chi$ | $\sum_i D_i$ | $2\pi\chi$ |
-|---:|---:|---:|---:|---:|---:|---:|
+|---:|---:|---:|---:|---:|-------:|-------:|
 | 0 | 16 | 42 | 28 | 2 | 12.566370614359 | 12.566370614359 |
 | 1 | 32 | 96 | 64 | 0 | 0.000000000000 | 0 |
 | 2 | 48 | 150 | 100 | -2 | -12.566370614359 | -12.566370614359 |

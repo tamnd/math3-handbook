@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-eqg-equal.py in Vietnamese.
 '(a)~equal groups': '(a)~các nhóm bằng nhau'
 '(b)~not equal': '(b)~không bằng nhau'
+alt:
+  s3-eqg-equal: 'Hai nhóm, mỗi nhóm 3 cái đĩa cùng cỡ có bánh tròn ở trên. (a) các nhóm bằng nhau, bên trái: mỗi đĩa 3 cái bánh. (b) không bằng nhau, bên phải: lần lượt 2, 4 và 3 cái bánh.'

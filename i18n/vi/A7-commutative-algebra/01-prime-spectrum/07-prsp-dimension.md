@@ -48,7 +48,7 @@ $\dim\mathbb{Z}[x] = 2$.
 ::: proof
 Xích $(0) \subsetneq (2) \subsetneq (2, x)$ có độ dài $2$. Ở đây $(2)$ là nguyên tố vì $\mathbb{Z}[x]/(2) \cong \mathbb{F}_2[x]$ là một miền nguyên, và $(2, x)$ là tối đại vì $\mathbb{Z}[x]/(2, x) \cong \mathbb{F}_2$. Các bao hàm là thực sự, vì $x \notin (2)$ và $2 \neq 0$. Vậy $\dim\mathbb{Z}[x] \ge 2$.
 
-Với chặn theo chiều ngược lại, ta dùng hai sự kiện mà @exr:prsp-dim-zx chứng minh. Thứ nhất, một iđêan nguyên tố khác không $P$ với $P \cap \mathbb{Z} = 0$ có dạng $(f)$ với một $f$ bất khả quy có bậc dương. Thứ hai, mọi iđêan nguyên tố lớn thực sự hơn một $(f)$ như vậy đều chứa một số nguyên tố. Cho $P_0 \subsetneq \dots \subsetneq P_n$ là một xích. Các iđêan $P_i \cap \mathbb{Z}$ là các iđêan nguyên tố của $\mathbb{Z}$ tăng theo $i$, nên vài iđêan đầu bằng $0$ và các iđêan còn lại là cùng một iđêan $(p)$. Theo sự kiện thứ hai, có nhiều nhất hai iđêan nguyên tố của xích giao $\mathbb{Z}$ theo $0$, cụ thể là $(0)$ và một $(f)$. Các iđêan nguyên tố với $P_i \cap \mathbb{Z} = (p)$ nằm trong $V(p) \cong \operatorname{Spec}\mathbb{F}_p[x]$, có số chiều $1$, nên có nhiều nhất hai iđêan như vậy. Nếu có hai, iđêan nhỏ hơn là $(p)$, điểm tổng quát của thớ. Vậy một xích có độ dài $3$ sẽ là $(0) \subsetneq (f) \subsetneq (p) \subsetneq P_3$. Khi đó $p$ chia hết $f$, điều không thể xảy ra với một $f$ bất khả quy có bậc dương. Vậy $n \le 2$.
+Với cận theo chiều ngược lại, ta dùng hai sự kiện mà @exr:prsp-dim-zx chứng minh. Thứ nhất, một iđêan nguyên tố khác không $P$ với $P \cap \mathbb{Z} = 0$ có dạng $(f)$ với một $f$ bất khả quy có bậc dương. Thứ hai, mọi iđêan nguyên tố lớn thực sự hơn một $(f)$ như vậy đều chứa một số nguyên tố. Cho $P_0 \subsetneq \dots \subsetneq P_n$ là một xích. Các iđêan $P_i \cap \mathbb{Z}$ là các iđêan nguyên tố của $\mathbb{Z}$ tăng theo $i$, nên vài iđêan đầu bằng $0$ và các iđêan còn lại là cùng một iđêan $(p)$. Theo sự kiện thứ hai, có nhiều nhất hai iđêan nguyên tố của xích giao $\mathbb{Z}$ theo $0$, cụ thể là $(0)$ và một $(f)$. Các iđêan nguyên tố với $P_i \cap \mathbb{Z} = (p)$ nằm trong $V(p) \cong \operatorname{Spec}\mathbb{F}_p[x]$, có số chiều $1$, nên có nhiều nhất hai iđêan như vậy. Nếu có hai, iđêan nhỏ hơn là $(p)$, điểm tổng quát của thớ. Vậy một xích có độ dài $3$ sẽ là $(0) \subsetneq (f) \subsetneq (p) \subsetneq P_3$. Khi đó $p$ chia hết $f$, điều không thể xảy ra với một $f$ bất khả quy có bậc dương. Vậy $n \le 2$.
 :::
 
 ::: lean prop:prsp-dim-zx
@@ -72,7 +72,7 @@ Lấy một xích $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r = \
 ::: lean prop:prsp-height-dim
 :::
 
-Bất đẳng thức có thể chặt. Cho $A = k[x] \times k$. Theo @eq:prsp-spec-product, $\operatorname{Spec} A$ là một đường thẳng cùng với một điểm nữa, iđêan nguyên tố $\mathfrak{p} = k[x] \times 0$. Khi đó $\dim A = 1$, trong khi $\operatorname{ht}(\mathfrak{p}) = 0$ và $\dim A/\mathfrak{p} = \dim k = 0$. Với các miền nguyên kiểu hữu hạn trên một trường, Chương 6 cho thấy đẳng thức xảy ra.
+Bất đẳng thức có thể ngặt. Cho $A = k[x] \times k$. Theo @eq:prsp-spec-product, $\operatorname{Spec} A$ là một đường thẳng cùng với một điểm nữa, iđêan nguyên tố $\mathfrak{p} = k[x] \times 0$. Khi đó $\dim A = 1$, trong khi $\operatorname{ht}(\mathfrak{p}) = 0$ và $\dim A/\mathfrak{p} = \dim k = 0$. Với các miền nguyên kiểu hữu hạn trên một trường, Chương 6 cho thấy đẳng thức xảy ra.
 
 ## Vành đa thức
 

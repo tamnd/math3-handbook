@@ -32,4 +32,4 @@ Trong Mathlib [@mathlib2026], một phương trình Weierstrass là một `Weier
 
 ## Liên kết
 
-N5, Chương 13 dựng đường cong eliptic trên $\mathbb{C}$ từ một lưới, và định lý cộng của nó (@thm:ell-addition) là luật nhóm của chương này trên $\mathbb{C}$. A3, Chương 8 cho cấu trúc của các nhóm abel hữu hạn (@thm:fab-structure), và cấu trúc đó mô tả các nhóm $E(\mathbb{F}_p)$ của @sec:glaw-fields. A5, Chương 10 định nghĩa biệt thức của một đa thức (@def:cgal-discriminant), và @def:glaw-discriminant bằng 16 lần biệt thức của đa thức bậc ba.
+N5, Chương 13 dựng đường cong eliptic trên $\mathbb{C}$ từ một dàn, và định lý cộng của nó (@thm:ell-addition) là luật nhóm của chương này trên $\mathbb{C}$. A3, Chương 8 cho cấu trúc của các nhóm abel hữu hạn (@thm:fab-structure), và cấu trúc đó mô tả các nhóm $E(\mathbb{F}_p)$ của @sec:glaw-fields. A5, Chương 10 định nghĩa biệt thức của một đa thức (@def:cgal-discriminant), và @def:glaw-discriminant bằng 16 lần biệt thức của đa thức bậc ba.

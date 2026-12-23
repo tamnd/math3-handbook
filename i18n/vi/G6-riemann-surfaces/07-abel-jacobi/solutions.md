@@ -65,7 +65,7 @@ reviewed_by: ""
 
 ::: solution exr:ajac-sphere
 1. Ta có $\Omega(\mathbb{P}^1) = 0$, nên $\operatorname{Jac} \mathbb{P}^1 = \mathbb{C}^0$ là một điểm, và $A$ là hằng.
-2. Hàm cần tìm là $f(z) = z^2 (z - 1)/(z - i)^3$. Tại vô cùng nó nhận giá trị $1$, nên ở đó nó không có không điểm hay cực điểm. Mọi nghiệm khác có dạng $cf$ với $c \neq 0$.
+2. Hàm cần tìm là $f(z) = z^2 (z - 1)/(z - i)^3$. Ở vô cực nó nhận giá trị $1$, nên ở đó nó không có không điểm hay cực điểm. Mọi nghiệm khác có dạng $cf$ với $c \neq 0$.
 3. Hàm có ước $p - q$ tồn tại, đó là $(z - p)/(z - q)$ với $p$ và $q$ hữu hạn. Hàm này có bậc $1$, và với $\mathbb{P}^1$ điều này không có gì mâu thuẫn. Ánh xạ $A$ cũng không phải là một phép dìm, vì không có vi phân chỉnh hình nào khác không tại $p$.
 :::
 

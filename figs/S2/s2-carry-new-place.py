@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-carry-new-place", size=(FULL * 0.6, 2.3), panels=2)
+ALT = ("Two sums in columns, side by side, each with a small carried 1 over the tens and over the hundreds. (a) 85 "
+       "plus 47, with 132 under the line. (b) 365 plus 35, with 400 under the line.")
+
+
+@figure("s2-carry-new-place", size=(FULL * 0.6, 2.3), panels=2, alt=ALT)
 def new_place(a, b):
     kid(a)
     kid(b)

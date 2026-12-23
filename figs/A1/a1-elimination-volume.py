@@ -21,7 +21,12 @@ assert det2(R1, R2) == det2(R1, S2) == det2(S1, S2) == 5
 STEPS = [(R1, R2, None), (R1, S2, (R2, S2)), (S1, S2, (R1, S1))]     # the rows, and the move of a tip
 
 
-@figure("a1-elimination-volume", size=(FULL, 1.75), panels=3)
+ALT = ("Each panel shows a shaded shape marked 5 on arrows r1 and r2. (a) A parallelogram. (b) r2 now points "
+       "straight up; an arrow shows its tip sliding parallel to r1, the old shape dashed. (c) A rectangle, r1 flat "
+       "and r2 upright; an arrow shows the tip of r1 sliding down, the old shape dashed.")
+
+
+@figure("a1-elimination-volume", size=(FULL, 1.75), panels=3, alt=ALT)
 def elimination(a, b, c):
     for k, (cv, (r1, r2, move)) in enumerate(zip((a, b, c), STEPS, strict=True)):
         cv.view(-0.5, 3.7, -0.4, 4.3)

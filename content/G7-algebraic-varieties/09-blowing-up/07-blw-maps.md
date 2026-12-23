@@ -8,7 +8,7 @@ The rational map $\mathbb{A}^2 \dashrightarrow \mathbb{P}^1$, $(x, y) \mapsto [x
 
 We can blow up several points of a surface one after another. Each blow-up changes the surface only over its own point, so the order does not matter.
 
-::: proposition prop:blw-cremona (The Cremona transformation by blow-ups)
+::: proposition prop:blw-cremona (The Cremona transformation by blow-ups) {lean="none: Mathlib has no blow-up of P^2 at points, so the Cremona transformation by blow-ups has no statement there"}
 Let
 $$ G = \{ ([x : y : z], [x' : y' : z']) \in \mathbb{P}^2 \times \mathbb{P}^2 : xx' = yy' = zz' \} , $$ {#eq:blw-cremona}
 with the two projections $\sigma, \tau : G \to \mathbb{P}^2$.
@@ -36,7 +36,7 @@ The triangle of the coordinate lines, the hexagon on the blown-up plane, and the
 
 The projection of a smooth quadric from one of its points is a birational map to the plane. We use the model $\mathbb{P}^1 \times \mathbb{P}^1$ of @prop:mrat-segre with the coordinates $[a : b]$ and $[c : d]$.
 
-::: proposition prop:blw-quadric (A quadric and a plane)
+::: proposition prop:blw-quadric (A quadric and a plane) {lean="none: Mathlib has no blow-ups of P^2 and of P^1 x P^1 at points, so this statement is not there"}
 Let
 $$ B_2 = \{ ([X : Y : Z], [a : b], [c : d]) \in \mathbb{P}^2 \times \mathbb{P}^1 \times \mathbb{P}^1 : Xb = Za , \ Xd = Yc \} . $$ {#eq:blw-quadric}
 The projection to the first factor is the blow-up of $\mathbb{P}^2$ at the points $p_2 = [0 : 1 : 0]$ and $p_3 = [0 : 0 : 1]$. The projection to the other two factors is the blow-up of $\mathbb{P}^1 \times \mathbb{P}^1$ at the point $o = ([0 : 1], [0 : 1])$. Its exceptional curve is the strict transform of the line $X = 0$ through $p_2$ and $p_3$. The strict transforms of the two lines $a = 0$ and $c = 0$ of the quadric through $o$ are the exceptional curves over $p_3$ and $p_2$.

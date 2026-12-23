@@ -108,7 +108,7 @@ Trong phần 1 có $a > 0$ với $\int_0^a \chi \ne 0$, vì nếu không thì $\
 :::
 
 ::: hint exr:pont-compact-discrete
-Trong phần 1 không gian $L^2(G)$ khả ly, và theo @eq:pont-orthogonal các đặc trưng là một hệ trực chuẩn trong đó. Trong phần 2 cho $x_1, x_2, \dots$ là các điểm của $G$. Chứng tỏ rằng $d(\chi, \psi) = \sum_k 2^{-k} |\chi(x_k) - \psi(x_k)|$ là một mêtric cho tôpô của sự hội tụ tại mỗi điểm.
+Trong phần 1 không gian $L^2(G)$ khả li, và theo @eq:pont-orthogonal các đặc trưng là một hệ trực chuẩn trong đó. Trong phần 2 cho $x_1, x_2, \dots$ là các điểm của $G$. Chứng tỏ rằng $d(\chi, \psi) = \sum_k 2^{-k} |\chi(x_k) - \psi(x_k)|$ là một mêtric cho tôpô của sự hội tụ tại mỗi điểm.
 :::
 
 ::: hint exr:pont-plancherel

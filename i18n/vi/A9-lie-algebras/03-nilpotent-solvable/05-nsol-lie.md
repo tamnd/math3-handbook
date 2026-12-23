@@ -124,7 +124,7 @@ Cho $L$ là một đại số Lie giải được hữu hạn chiều trên $\ma
 :::
 
 ::: proof
-Theo @cor:nsol-triangular, phần 1, áp dụng cho đại số giải được $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$, có một cơ sở của $L$ mà trong đó mọi $\operatorname{ad} x$ là tam giác trên. Móc của hai ma trận tam giác trên là tam giác trên chặt, như trong @sec:nsol-opening, và $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. Vậy $\operatorname{ad}_L u$ là tam giác trên chặt, do đó lũy linh, với mọi $u \in [L, L]$. Khi đó hạn chế của $\operatorname{ad}_L u$ lên $[L, L]$ cũng lũy linh. Theo @thm:nsol-engel, $[L, L]$ lũy linh.
+Theo @cor:nsol-triangular, phần 1, áp dụng cho đại số giải được $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$, có một cơ sở của $L$ mà trong đó mọi $\operatorname{ad} x$ là tam giác trên. Móc của hai ma trận tam giác trên là tam giác trên ngặt, như trong @sec:nsol-opening, và $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. Vậy $\operatorname{ad}_L u$ là tam giác trên ngặt, do đó lũy linh, với mọi $u \in [L, L]$. Khi đó hạn chế của $\operatorname{ad}_L u$ lên $[L, L]$ cũng lũy linh. Theo @thm:nsol-engel, $[L, L]$ lũy linh.
 :::
 
 Chẳng hạn $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ lũy linh. Chiều ngược lại đúng trên mọi trường. Nếu $[L, L]$ lũy linh, nó giải được theo @prop:nsol-nilpotent-solvable. Ngoài ra $L/[L, L]$ là abel, nên $L$ giải được theo @prop:nsol-solvable-closed.

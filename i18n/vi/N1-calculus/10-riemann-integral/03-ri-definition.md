@@ -1,7 +1,7 @@
 ---
 title: Tích phân và tiêu chuẩn Riemann
 source: content/N1-calculus/10-riemann-integral/03-ri-definition.md
-source_hash: "88422c69"
+source_hash: "8e722dda"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Theo @lem:ri-lower-upper, mỗi tổng trên là một cận trên của tập m
 
 ::: definition def:ri-lower-upper-integral (Tích phân dưới và tích phân trên)
 Cho $f$ bị chặn trên $[a, b]$. **Tích phân dưới** và **tích phân trên** của $f$ trên $[a, b]$ là
-$$ L(f) = \sup \{ L(f, P) : P \text{ là một phân hoạch của } [a, b] \} , \qquad U(f) = \inf \{ U(f, P) : P \text{ là một phân hoạch của } [a, b] \} . $$
+$$ \begin{gathered} L(f) = \sup \{ L(f, P) : P \text{ là một phân hoạch của } [a, b] \} , \\ U(f) = \inf \{ U(f, P) : P \text{ là một phân hoạch của } [a, b] \} . \end{gathered} $$
 :::
 
 ::: proposition prop:ri-lower-le-upper (Tích phân dưới không vượt quá tích phân trên)

@@ -33,7 +33,7 @@ Với $M = N!$, vế phải bằng $\pi \sum_{n \le N} n! \, n^{-4}$, và đại
 @fig:pne-hadamard cho thấy hàm $g$ và sự tăng của tích phân.
 
 ::: figure fig:pne-hadamard {fig=n9-pne-hadamard width=0.95}
-(a) Các tổng riêng của $g$ với $3$ và với $5$ số hạng khi $0 \le \theta \le \pi$. Các số hạng sau đó làm tổng thay đổi ít hơn $\sum_{n > 5} n^{-2} < 0.182$. (b) Tích phân Dirichlet trên cả đĩa của tổng riêng gồm $N$ số hạng của $u$, chia cho $\pi$, với $N = 1, \dots, 10$, trên thang logarit.
+(a) Các tổng riêng của $g$ với $3$ và với $5$ số hạng khi $0 \le \theta \le \pi$. Các số hạng sau đó làm tổng thay đổi ít hơn $\sum_{n > 5} n^{-2} < 0.182$. (b) Tích phân Dirichlet trên cả đĩa của tổng riêng gồm $N$ số hạng của $u$, chia cho $\pi$, với $N = 1, \dots, 10$, trên thang lôgarit.
 :::
 
 Vậy bài toán Dirichlet với $g$ có nghiệm, nhưng nguyên lý Dirichlet không tìm được nghiệm đó. Hadamard đã công bố lập luận này với các tần số $2^{2p}$ và các hệ số $2^{-p}$ [@hadamard1906b]. Hàm $g$ liên tục, nhưng đồ thị của nó gồ ghề đến mức một màng căng trên nó sẽ cần năng lượng vô hạn.

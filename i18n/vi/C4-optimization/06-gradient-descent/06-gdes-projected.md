@@ -144,7 +144,7 @@ vì $(k + 1)(k + 3) = (k + 2)^2 - 1$. Quy nạp theo $k$ cho khẳng định.
 Tốc độ không tốt lên khi có tính lồi mạnh, nhưng mỗi bước rẻ [@beck2017]. `TestFrankWolfe` viết tam giác dưới dạng đơn hình của $\mathbb{R}^3$ và bắt đầu tại đỉnh $(0, 0)$. Bước đầu đi đến đỉnh $x_1 = (0, 1)$, rồi các điểm lặp nhảy dọc theo cạnh: $x_2 = (\frac23, \frac13)$, $x_3 = (\frac13, \frac23)$, $x_4 = (\frac35, \frac25)$. Với $L = 4$ và $D^2 = 2$, cận là $16/(k + 2)$. Sai số là $1.78 \cdot 10^{-3}$ tại $k = 3$ nhưng $0.144$ tại $k = 4$, nên nó không đơn điệu, và nó là $3.4 \cdot 10^{-4}$ tại $k = 100$ (@fig:gdes-frank-wolfe).
 
 ::: figure fig:gdes-frank-wolfe {fig=c4-gdes-frank-wolfe width=0.95}
-Phương pháp Frank-Wolfe trên bài toán của @fig:gdes-projected. (a) Các điểm lặp nhảy dọc theo cạnh, lần lượt về phía hai đỉnh, và tiến dần đến $x^*$. Các bước nhảy được vẽ thành các cung ở hai bên cạnh để chúng không chồng lên nhau. (b) Trên thang logarit: sai số $f(x_k) - f^*$, khe Frank-Wolfe ở trên nó, và cận $16/(k + 2)$.
+Phương pháp Frank-Wolfe trên bài toán của @fig:gdes-projected. (a) Các điểm lặp nhảy dọc theo cạnh, lần lượt về phía hai đỉnh, và tiến dần đến $x^*$. Các bước nhảy được vẽ thành các cung ở hai bên cạnh để chúng không chồng lên nhau. (b) Trên thang lôgarit: sai số $f(x_k) - f^*$, khe Frank-Wolfe ở trên nó, và cận $16/(k + 2)$.
 :::
 
 ::: check chk:gdes-projected

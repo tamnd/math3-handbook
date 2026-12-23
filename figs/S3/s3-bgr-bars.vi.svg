@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.13pt" height="159.15pt" viewBox="0 0 226.13 159.15">
 <!-- figure s3-bgr-bars from figs/S3/s3-bgr-bars.py, function bars; fig:bgr-bars -->
-<metadata id="m3-figure">{"name": "s3-bgr-bars", "source": "figs/S3/s3-bgr-bars.py", "function": "bars", "labels": ["fig:bgr-bars"], "sha256": "254f30be92fc704d6d45aa7722c5988776fa662367df5c68d686189c6973db4e"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-bars", "source": "figs/S3/s3-bgr-bars.py", "function": "bars", "labels": ["fig:bgr-bars"], "sha256": "4b8297f898fecd211a1f7b8609ef82e355af8a950b4c2e726b5c2363a3fbbba8", "alt": "Một biểu đồ cột có tiêu đề Quả cho buổi liên hoan. Thang chia bên trái từ 0 đến 10, mỗi vạch 1, mỗi số có một đường kẻ ngang. Bốn cột đứng trên đường đáy: táo cao tới 6, chuối tới 9, xoài tới 4 và cam tới 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

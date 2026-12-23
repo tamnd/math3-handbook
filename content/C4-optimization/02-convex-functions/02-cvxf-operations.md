@@ -49,7 +49,7 @@ Let $f(x, y)$ be convex on $\mathbb{R}^n \times \mathbb{R}^m$, and let $g(x) = \
 
 ::: proof
 Let $x_1, x_2 \in \operatorname{dom} g$, let $0 \le t \le 1$ and let $\varepsilon > 0$. Choose $y_1, y_2$ with $f(x_i, y_i) \le g(x_i) + \varepsilon$. Then
-$$ g((1 - t) x_1 + t x_2) \le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \le (1 - t) g(x_1) + t g(x_2) + \varepsilon . $$
+$$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \\ &\le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \\ &\le (1 - t) g(x_1) + t g(x_2) + \varepsilon . \end{aligned} $$
 Since $\varepsilon > 0$ is arbitrary, $g$ satisfies @eq:cvxf-convex. If $x_1$ or $x_2$ is not in $\operatorname{dom} g$, the inequality is clear.
 :::
 

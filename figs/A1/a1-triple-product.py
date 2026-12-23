@@ -23,7 +23,11 @@ assert sum(HIDDEN) >= 2          # the hidden corner is not the tip of one of th
 FOOT = np.array([W[0], W[1], 0])
 
 
-@figure("a1-triple-product", size=(2.45, 2.4), view=VIEW)
+ALT = ("A slanted box on arrows u, v and w from one corner. The base on u and v is shaded and marked 6. A dashed "
+       "segment marked 2 drops from the tip of w to the base. The three edges at the far corner are dotted.")
+
+
+@figure("a1-triple-product", size=(2.45, 2.4), view=VIEW, alt=ALT)
 def box(c):
     base = [CORNER[k] for k in [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]]
     c.polygon3(base, k=0.85, opacity=0.85, edge=None)

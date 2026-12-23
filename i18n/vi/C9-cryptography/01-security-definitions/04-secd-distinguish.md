@@ -24,7 +24,7 @@ Nó đạt được với bộ phân biệt trả về 1 đúng trên tập $B =
 ::: proof
 Đặt $d(x) = \Pr[X = x] - \Pr[Y = x]$ và $r(x) = \Pr[\mathcal{D}(x) = 1]$. Các lựa chọn của $\mathcal{D}$ độc lập với đầu vào của nó, nên
 $$ \Pr[\mathcal{D}(X) = 1] - \Pr[\mathcal{D}(Y) = 1] = \sum_{x \in S} r(x)\, d(x) . $$
-Vì $0 \le r(x) \le 1$, tổng này không quá $\sum_{x \in B} d(x)$, và theo @prop:markov-tv-formula, số đó bằng $\Delta(X, Y)$. Nó ít nhất là tổng của các $d(x)$ âm. Mọi $d(x)$ có tổng 0, nên tổng đó là $-\Delta(X, Y)$. Điều này chặn mọi lợi thế bởi $\Delta(X, Y)$. Với $r = 1$ trên $B$ và $r = 0$ ở ngoài, chặn thứ nhất trở thành đẳng thức.
+Vì $0 \le r(x) \le 1$, tổng này không quá $\sum_{x \in B} d(x)$, và theo @prop:markov-tv-formula, số đó bằng $\Delta(X, Y)$. Nó ít nhất là tổng của các $d(x)$ âm. Mọi $d(x)$ có tổng 0, nên tổng đó là $-\Delta(X, Y)$. Điều này chặn mọi lợi thế bởi $\Delta(X, Y)$. Với $r = 1$ trên $B$ và $r = 0$ ở ngoài, cận thứ nhất trở thành đẳng thức.
 :::
 
 ::: algorithm alg:secd-distinguish (Bộ phân biệt tốt nhất của hai phân phối hữu hạn)
@@ -69,7 +69,7 @@ Lý do rất ngắn: ai phân biệt được $f(X)$ với $f(Y)$ thì cũng ph�
 Trong @fig:secd-biased, khoảng cách của dãy đệm lệch tăng theo độ dài. Một khoảng cách như vậy có thể tăng nhanh đến đâu? Hãy thay từng bit một, và xem các phân phối ở giữa.
 
 ::: figure fig:secd-biased {fig=c9-secd-biased width=0.86}
-Khoảng cách từ dãy đệm lệch đến phân phối đều theo số bit $n$. Nó vượt $1/2$ ở 45 bit và bằng $0.685472$ ở 100 bit. Đường dốc đứt nét là chặn $0.1\,n$ từ @eq:secd-product.
+Khoảng cách từ dãy đệm lệch đến phân phối đều theo số bit $n$. Nó vượt $1/2$ ở 45 bit và bằng $0.685472$ ở 100 bit. Đường dốc đứt nét là cận $0.1\,n$ từ @eq:secd-product.
 :::
 
 ::: theorem thm:secd-hybrid (Lập luận lai)
@@ -108,6 +108,6 @@ $\mathcal{B}$ tự dựng $k - 1$ thành phần còn lại. Nếu một phân ph
 
 ::: check chk:secd-distinguish
 1. Hãy tìm $\Delta(X, Y)$ với $X$ phân phối đều trên $\{1, 2, 3, 4\}$ và $Y$ phân phối đều trên $\{1, 2, 3\}$, và một bộ phân biệt tốt nhất.
-2. Chặn từ lập luận lai cho dãy đệm lệch với 10 bit là $10 \cdot 0.1 = 1$. Khoảng cách đúng là bao nhiêu, và vì sao điều này không mâu thuẫn?
+2. Cận từ lập luận lai cho dãy đệm lệch với 10 bit là $10 \cdot 0.1 = 1$. Khoảng cách đúng là bao nhiêu, và vì sao điều này không mâu thuẫn?
 3. Một bộ phân biệt có lợi thế $2^{-20}$ giữa $2^{10}$ bản sao của $X$ và của $Y$. @cor:secd-many-samples cho gì với một bản sao?
 :::

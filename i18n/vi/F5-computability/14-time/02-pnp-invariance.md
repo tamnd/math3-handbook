@@ -30,8 +30,8 @@ Nói chung không thể bỏ bình phương đi: Pal2 tốn $3n + 4$ bước, v�
 ::: theorem thm:pnp-register-cost (Chương trình thanh ghi và máy)
 Đầu vào và đầu ra là các số trong hệ nhị phân, không có chữ số không ở đầu và với $0$ là từ rỗng, và $n$ là độ dài của đầu vào.
 
-1. Với mọi chương trình thanh ghi $P$ có số học, tồn tại một máy $M$ có nhiều băng và một hằng số $c$ sao cho $M$ dừng đúng khi $P$ dừng, với cùng đầu ra. Nếu lần chạy của $P$ có chi phí logarit $C$, thì $M$ tốn nhiều nhất $c(n + C)^2$ bước.
-2. Với mọi máy một băng $M$, tồn tại một chương trình thanh ghi $P$ không có $\mathrm{mul}$ và một hằng số $c$ sao cho $P$ dừng đúng khi $M$ dừng, với băng của $M$ được mã hóa trong các thanh ghi của nó. Nếu $M$ tốn $t$ bước, thì $P$ có chi phí đơn vị nhiều nhất $c(n + t + 1)$ và chi phí logarit nhiều nhất $c(n + t + 1)^2$.
+1. Với mọi chương trình thanh ghi $P$ có số học, tồn tại một máy $M$ có nhiều băng và một hằng số $c$ sao cho $M$ dừng đúng khi $P$ dừng, với cùng đầu ra. Nếu lần chạy của $P$ có chi phí lôgarit $C$, thì $M$ tốn nhiều nhất $c(n + C)^2$ bước.
+2. Với mọi máy một băng $M$, tồn tại một chương trình thanh ghi $P$ không có $\mathrm{mul}$ và một hằng số $c$ sao cho $P$ dừng đúng khi $M$ dừng, với băng của $M$ được mã hóa trong các thanh ghi của nó. Nếu $M$ tốn $t$ bước, thì $P$ có chi phí đơn vị nhiều nhất $c(n + t + 1)$ và chi phí lôgarit nhiều nhất $c(n + t + 1)^2$.
 :::
 
 ::: proof
@@ -39,7 +39,7 @@ Nói chung không thể bỏ bình phương đi: Pal2 tốn $3n + 4$ bước, v�
 2. Ta theo @thm:turm-regm-simulates với cơ số $d = 2^b \ge |\Gamma|$ và băng nằm trong các số $L$ và $R$ của @eq:turm-move-numbers. Nhân với $d$ là $b$ lệnh $\mathrm{add}(i, i, i)$, $\lfloor R / d \rfloor$ là $b$ lệnh $\mathrm{half}$, và $R \bmod d = R \mathbin{\dot -} d \lfloor R / d \rfloor$. Trước hết $P$ chuyển các chữ số của đầu vào vào $R$, bắt đầu từ chữ số thấp nhất, bằng $R := d R + i$ với chỉ số $i$ của mỗi chữ số, trong $O(n)$ lệnh. Sau đó mỗi bước của $M$ tốn nhiều nhất $c$ lệnh. Các ô không trống nằm trong nhiều nhất $n + t$ ô, nên mỗi lệnh bị tính chi phí nhiều nhất $1 + 3b(n + t + 2)$.
 :::
 
-Vậy theo cả hai phần và @thm:pnp-multitape, một tập thuộc P đúng khi có một chương trình thanh ghi quyết định nó với chi phí logarit bị chặn bởi một đa thức theo $n$.
+Vậy theo cả hai phần và @thm:pnp-multitape, một tập thuộc P đúng khi có một chương trình thanh ghi quyết định nó với chi phí lôgarit bị chặn bởi một đa thức theo $n$.
 
 ## Chi phí đơn vị
 
@@ -55,12 +55,12 @@ Trên đầu vào $n$, Square có chi phí đơn vị $3n + 4$ và cho đầu ra
 Sau $r$ lượt qua các dòng $3$ tới $5$, mỗi lượt ba lệnh, ta có $R_1 = n - r$ và $R_2 = 2^{2^r}$. Sau đó $\mathrm{dec}(1, 6)$ nhảy và $\mathrm{add}$ chép $R_2$ sang $R_0$, nên chi phí đơn vị là $2 + 3n + 2$. Đầu ra có $2^n + 1$ ô không trống, và nhiều nhất $\ell(n)$ ô trong số đó đã chứa đầu vào. Mỗi bước viết một ô.
 :::
 
-Vì $\ell(n) \le 3n + 4$, không có đa thức nào theo chi phí đơn vị chặn được thời gian của một máy Turing, khác với chi phí logarit của @thm:pnp-register-cost.
+Vì $\ell(n) \le 3n + 4$, không có đa thức nào theo chi phí đơn vị chặn được thời gian của một máy Turing, khác với chi phí lôgarit của @thm:pnp-register-cost.
 
-Trên đầu vào $10$, `Run` cho Square chi phí đơn vị $34$ và chi phí logarit $4188$, với $1025$ chữ số đầu ra (@fig:pnp-unit-cost).
+Trên đầu vào $10$, `Run` cho Square chi phí đơn vị $34$ và chi phí lôgarit $4188$, với $1025$ chữ số đầu ra (@fig:pnp-unit-cost).
 
 ::: figure fig:pnp-unit-cost {fig=f5-pnp-unit-cost width=1.0}
-Square trên các đầu vào $n = 0, \dots, 10$, trên thang logarit. Chi phí đơn vị $3n + 4$ tăng chậm, trong khi độ dài $2^n + 1$ của đầu ra và chi phí logarit tăng gấp đôi theo mỗi $n$.
+Square trên các đầu vào $n = 0, \dots, 10$, trên thang lôgarit. Chi phí đơn vị $3n + 4$ tăng chậm, trong khi độ dài $2^n + 1$ của đầu ra và chi phí lôgarit tăng gấp đôi theo mỗi $n$.
 :::
 
 Theo **luận đề Cobham-Edmonds**, các bài toán giải được trong thực tế là các bài toán thuộc P [@cobham1965; @edmonds1965]. Giống như luận đề Church-Turing (@def:murec-church-turing), nó không thể được chứng minh.

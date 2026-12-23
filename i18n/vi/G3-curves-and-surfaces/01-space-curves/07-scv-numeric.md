@@ -64,7 +64,7 @@ với $y = h\omega$. Vậy mỗi bước làm hệ khung co lại theo một th�
 @fig:scv-rebuild kiểm tra điều này trên đường cong với $\kappa = 2 + \cos s$ và $\tau = \sin s$. Ở đây $\omega$ nằm giữa $1$ và $3$. Trên $s \in [0, 200]$, độ trôi ở điểm cuối là $0.98$ với $h = 0.4$, $0.14$ với $h = 0.2$, $4.7 \times 10^{-3}$ với $h = 0.1$, và $1.5 \times 10^{-4}$ với $h = 0.05$. Hai tỉ số cuối vào khoảng $30$, đúng như dự đoán. Khi có bước sửa, độ trôi giữ ở mức sai số làm tròn, khoảng $2 \times 10^{-16}$.
 
 ::: figure fig:scv-rebuild {fig=g3-scv-rebuild width=1.0}
-Bên trái: đường cong với $\kappa = 2 + \cos s$ và $\tau = \sin s$ với $0 \le s \le 8\pi$, dựng lại với $4000$ bước và có bước sửa. Các chấm đánh dấu $s = 2\pi k$. Bên phải: độ trôi của hệ khung khi không có bước sửa, với các bước $h = 0.4$, $0.2$ và $0.1$, trên thang logarit.
+Bên trái: đường cong với $\kappa = 2 + \cos s$ và $\tau = \sin s$ với $0 \le s \le 8\pi$, dựng lại với $4000$ bước và có bước sửa. Các chấm đánh dấu $s = 2\pi k$. Bên phải: độ trôi của hệ khung khi không có bước sửa, với các bước $h = 0.4$, $0.2$ và $0.1$, trên thang lôgarit.
 :::
 
 Các hàm $\kappa$ và $\tau$ của hình vẽ có chu kỳ $2\pi$. Theo @cor:scv-periodic, mảnh của đường cong trên mỗi chu kỳ là ảnh của mảnh trước nó qua một phép dời hình thuận $M$. Đường cong không khép lại: sau một chu kỳ nó ở tại $(1.41, 0.90, 0.91)$, không phải tại gốc tọa độ. Các điểm được đánh dấu là quỹ đạo $\mathbf{0}, M(\mathbf{0}), M^2(\mathbf{0}), \dots$ của một phép chuyển động xoắn, nên chúng nằm trên một đường đinh ốc tròn.

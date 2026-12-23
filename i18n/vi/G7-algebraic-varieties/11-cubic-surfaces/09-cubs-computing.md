@@ -1,7 +1,7 @@
 ---
 title: "Tìm các đường thẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/09-cubs-computing.md
-source_hash: "bcc69b52"
+source_hash: "fccf5242"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ func (F Cubic) Contains(f Field, L Line) bool {
 
 Bảng này cho thấy các đường thẳng phụ thuộc vào trường như thế nào. Mặt Fermat cần các căn bậc ba của $1$. Chúng có trong $\mathbb{F}_4$ và $\mathbb{F}_7$, nhưng $\mathbb{F}_5$ chỉ chứa căn $1$. Mặt Clebsch cần một nghiệm của $\rho^2 + \rho = 1$. Nghiệm đó có trong $\mathbb{F}_{11}$, với $\rho = 3$, nhưng không có trong $\mathbb{F}_7$. Ở các hàng có $27$ đường thẳng, số điểm tuân theo một quy tắc.
 
-::: proposition prop:cubs-points (Các điểm của một mặt có 27 đường thẳng trên trường này)
+::: proposition prop:cubs-points (Các điểm của một mặt có 27 đường thẳng trên trường này) {lean="none: Mathlib has no lines over F_q on cubic surfaces and no count of the points of a blown-up plane, so this count has no statement there"}
 Nếu cả $27$ đường thẳng của $S$ là các đường thẳng trên $\mathbb{F}_q$, thì $S$ có đúng $q^2 + 7q + 1$ điểm trên $\mathbb{F}_q$.
 :::
 
