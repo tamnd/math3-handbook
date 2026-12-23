@@ -3017,3 +3017,27 @@
     vi: định lý Hasse-Arf
   home: T5/07-ramification-groups/06-lrmg-upper
   prerequisites: [upper-numbering, abelian-group]
+- id: different-extension
+  term:
+    en: different of an extension
+    vi: iđêan sai phân của một mở rộng
+  forms:
+    en: [differents of extensions]
+    vi: [các iđêan sai phân của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [different-ideal, discrete-valuation-ring, field-trace]
+- id: discriminant-extension
+  term:
+    en: discriminant of an extension
+    vi: biệt thức của một mở rộng
+  forms:
+    en: [discriminants of extensions]
+    vi: [các biệt thức của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [field-discriminant, discrete-valuation-ring, field-trace]
+- id: hilbert-different-formula
+  term:
+    en: Hilbert's formula for the different
+    vi: công thức Hilbert cho iđêan sai phân
+  home: T5/08-different-discriminant/04-ldif-hilbert
+  prerequisites: [different-extension, ramification-group]

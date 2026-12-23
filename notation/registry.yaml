@@ -3235,6 +3235,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: T5/08-different-discriminant
+        meaning: the exponent of the different of a finite separable extension L/K, as d(L/K)
       - scope: T5/06-unramified-ramified
         meaning: the valuation of the discriminant of an Eisenstein polynomial of a uniformizer of L, for a totally ramified extension L, as d(L)
       - scope: P4/04-mixing-first-look
@@ -7779,6 +7781,8 @@ symbols:
     concept: gmres-method
     volume: C3
     local:
+      - scope: T5/08-different-discriminant
+        meaning: the exponent of the prime p in the discriminant of a number field E, as s_p
       - scope: C4/08-newton-quasi-newton
         meaning: the step s_k = x_{k+1} - x_k of a quasi-Newton method
       - scope: C4/10-proximal-methods
@@ -13301,4 +13305,9 @@ symbols:
   - latex: '\psi_{L/K}'
     meaning: the inverse of the Herbrand function of L/K
     concept: herbrand-function
+    volume: T5
+  # T5 Local Fields, Chapter 8
+  - latex: '\mathfrak{d}_{L/K}'
+    meaning: the discriminant of a finite separable extension L/K, an ideal of O_K
+    concept: discriminant-extension
     volume: T5
