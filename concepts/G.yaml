@@ -10971,3 +10971,25 @@
   home: G12/10-compact-classification/08-ccls-g2
   prerequisites: []
   mathlib: none
+# G9 Differential Topology, Chapter 1: Sard's theorem.
+- id: flat-decomposition-lemma
+  term:
+    en: Morse's decomposition lemma
+    vi: bổ đề phân tách của Morse
+  home: G9/01-sard-theorem/03-msrd-flat
+  prerequisites: [implicit-function, measure-zero]
+- id: morse-sard-theorem
+  term:
+    en: Morse-Sard theorem
+    vi: định lý Morse-Sard
+  home: G9/01-sard-theorem/04-msrd-theorem
+  prerequisites: [flat-decomposition-lemma, sard-theorem, critical-value-smooth-map]
+- id: closed-whitney-embedding
+  term:
+    en: closed Whitney embedding
+    vi: phép nhúng Whitney đóng
+  forms:
+    en: [closed Whitney embeddings]
+    vi: [các phép nhúng Whitney đóng]
+  home: G9/01-sard-theorem/07-msrd-whitney
+  prerequisites: [whitney-embedding-theorem, exhaustion-function, proper-map]

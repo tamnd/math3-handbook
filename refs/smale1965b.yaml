@@ -1,0 +1,12 @@
+key: smale1965b
+type: article
+authors: [Stephen Smale]
+title: An infinite dimensional version of Sard's theorem
+journal: American Journal of Mathematics
+volume: 87
+number: 4
+year: 1965
+pages: 861-866
+doi: 10.2307/2373250
+open: false
+note: Extends Sard's theorem to Fredholm maps between Banach manifolds, with sets of first category in the place of sets of measure zero.

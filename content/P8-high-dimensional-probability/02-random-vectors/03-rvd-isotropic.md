@@ -23,7 +23,7 @@ Let $X$ be a random vector in $\mathbb{R}^n$ with $\mathbb{E} \lvert X \rvert^2 
 @exr:rvd-isotropic-proof asks for the proof. Part 1 uses that a quadratic form determines its symmetric matrix. Part 2 takes the trace. Part 3 computes the mean over $Y$ first.
 :::
 
-Part 1 shows that isotropy does not depend on the orthonormal basis. By part 3 the product $\langle X, Y \rangle$ is of the order $\sqrt n$. So two isotropic vectors with lengths near $\sqrt n$ are almost orthogonal, like the Gaussian vectors in @sec:rvd-opening.
+Part 1 shows that isotropy does not depend on the orthonormal basis. By part 3 the product $\langle X, Y \rangle$ is of the order $\sqrt n$. So two independent isotropic vectors with lengths near $\sqrt n$ are almost orthogonal, like the Gaussian vectors in @sec:rvd-opening.
 
 Every law with an invertible matrix $\Sigma$ becomes isotropic by a linear map. By @eq:rvd-sigma, $\Sigma$ is invertible exactly when no projection $\langle X, x \rangle$ with $x \ne 0$ is almost surely $0$: for a positive semidefinite matrix, $x^{\mathsf T} \Sigma x = 0$ gives $\Sigma x = 0$. Then $\Sigma$ is positive definite and has a positive definite square root (@thm:spec-square-root), and with $\Sigma^{-1/2} = (\Sigma^{1/2})^{-1}$
 $$ \mathbb{E} \big[ \Sigma^{-1/2} X \, (\Sigma^{-1/2} X)^{\mathsf T} \big] = \Sigma^{-1/2} \, \Sigma \, \Sigma^{-1/2} = I_n . $$ {#eq:rvd-whitening}
