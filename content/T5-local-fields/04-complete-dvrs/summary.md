@@ -22,5 +22,4 @@ title: Summary
 | $U_K^{(n)}$ | the n-th higher unit group, the units that are 1 modulo the n-th power of a uniformizer | @sec:lcdv-filtration |
 | $\log u$ | the p-adic logarithm of a principal unit u | @sec:lcdv-logarithm |
 | $\exp x$ | the p-adic exponential, the sum of x^n/n! for x of large valuation | @sec:lcdv-logarithm |
-| $u^a$ | the power of a principal unit u with an exponent a in Z_p | @sec:lcdv-units |
 | $\mu_m(K)$ | the group of the elements x of K with x^m = 1 | @sec:lcdv-powers |
