@@ -435,6 +435,8 @@ symbols:
         meaning: the eigenvalue counting function of A, as N(lambda, A)
       - scope: D7/03-bipartite-turan
         meaning: 'the norm x^2 - d y^2 of an element x + y sqrt(d) over the field with p elements, as N(X)'
+      - scope: N20/01-hausdorff-coverings
+        meaning: 'the count 9^n of families of disjoint balls that is enough in the covering theorem of Besicovitch in R^n, as N(n)'
       - scope: D7/04-regularity-lemma
         meaning: 'the neighborhood of a vertex v, the set of its neighbors'
   - latex: '. + .'
@@ -1476,6 +1478,8 @@ symbols:
         meaning: 'the measure |omega| of a differential form omega of top degree without zeros'
       - scope: G17
         meaning: 'the word length of an element g of a group for the generators S, as |g| or |g|_S'
+      - scope: N20/01-hausdorff-coverings
+        meaning: 'the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -7818,6 +7822,9 @@ symbols:
     meaning: the space of the continuous functions with compact support on a space X
     concept: compactly-supported-continuous-function
     volume: N6
+    local:
+      - scope: N20
+        meaning: 'the continuous maps with compact support from an open set \Omega to R^N, as C_c(\Omega; \mathbb{R}^N)'
   - latex: 'C_0(.)'
     meaning: the space of the continuous functions on a space X that vanish at infinity
     volume: N6
@@ -14047,6 +14054,9 @@ symbols:
     meaning: the cube with the center of the cube Q and 2 sqrt(n) times its side
     concept: bmo-space
     volume: N13
+    local:
+      - scope: N20/02-lipschitz-functions
+        meaning: the cube with the center of the cube Q and 5/4 times its side
   - latex: 'NF'
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
@@ -14727,24 +14737,29 @@ symbols:
   - latex: '\mathcal{S}^{.}'
     meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
     volume: N20
+    concept: spherical-measure
   - latex: '. \llcorner .'
     meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
     volume: N20
   - latex: '\Theta^{.}(., .)'
     meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
     volume: N20
+    concept: measure-density
   - latex: '\Theta^{*.}(., .)'
     meaning: 'the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x)'
     volume: N20
+    concept: measure-density
   - latex: '\Theta_*^{.}(., .)'
     meaning: 'the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x)'
     volume: N20
+    concept: measure-density
   - latex: '\eta_{x,r}'
     meaning: 'the map y -> (y - x)/r, which blows up a neighborhood of the point x'
     volume: N20
   - latex: 'D_\mu\nu'
     meaning: 'the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0'
     volume: N20
+    concept: derivative-of-measure
   - latex: '\partial^* .'
     meaning: 'the reduced boundary of a set E of locally finite perimeter, as \partial^* E'
     volume: N20
@@ -14793,6 +14808,20 @@ symbols:
     meaning: 'the number of pairs of points of a finite set P in the plane at distance 1, as u(P), and the largest such number for n points, as u(n)'
     concept: unit-distance-graph
     volume: D7
+  - latex: 'A^s'
+    meaning: 'the Steiner symmetrization of a set A in a fixed direction'
+    concept: steiner-symmetrization
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 2
+  - latex: '\operatorname{Lip}(.)'
+    meaning: 'the smallest Lipschitz constant of a map f, as \operatorname{Lip}(f)'
+    volume: N20
+  - latex: 'F^+'
+    meaning: 'the largest extension of real data with a given Lipschitz constant'
+    volume: N20
+  - latex: 'F^-'
+    meaning: 'the smallest extension of real data with a given Lipschitz constant'
+    volume: N20
   # Chapter 4 Szemerédi's regularity lemma
   - latex: '\hom(., .)'
     meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
