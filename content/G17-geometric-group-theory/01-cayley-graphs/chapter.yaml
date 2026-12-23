@@ -1,0 +1,5 @@
+title: "Cayley graphs and the word metric"
+budget: 26
+concepts: [word-length, word-metric, geodesic-metric-space, cayley-complex, finitely-presented-group, area-of-word, dehn-function, commensurable-groups, virtual-property, integer-heisenberg-group, lamplighter-group, baumslag-solitar-group, distortion-of-subgroup, residually-finite-group, hopfian-group]
+figures: [g17-wmet-opening, g17-wmet-balls, g17-wmet-complex, g17-wmet-area, g17-wmet-index, g17-wmet-heisenberg, g17-wmet-lamplighter, g17-wmet-bs]
+sources: [cayley1878, dehn1911, mckinsey1943, malcev1940, novikov1955, sabidussi1958, baumslagsolitar1962, baumslag1963, bridsonhaefliger1999, loh2017, drutukapovich2018, mathlib2026]
