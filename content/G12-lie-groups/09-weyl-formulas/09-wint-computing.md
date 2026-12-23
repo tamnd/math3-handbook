@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-A character is a finite sum with whole coefficients. So a program can store it as a table from weights to integers, and there are no rounding errors. We store a weight $\mu$ by the numbers $\mu(\alpha_1^\vee), \dots, \mu(\alpha_\ell^\vee)$. Then $\rho = (1, \dots, 1)$, and $s_i\mu = \mu - \mu(\alpha_i^\vee)\alpha_i$.
+A program can store a character as a table from weights to integers, with no rounding errors. We store a weight $\mu$ by the numbers $\mu(\alpha_1^\vee), \dots, \mu(\alpha_\ell^\vee)$. Then $\rho = (1, \dots, 1)$, and $s_i\mu = \mu - \mu(\alpha_i^\vee)\alpha_i$.
 
 ## Characters
 
@@ -49,11 +49,11 @@ func (g Group) divide(n map[Weight]int, alpha Weight) map[Weight]int {
 }
 ```
 
-The keys come in descending order. So a sum starts at the top of its line in the direction $\alpha$. The tests compare the sum of the multiplicities with @cor:wint-dimension for $SU(n)$ with $n \le 5$, $Sp(n)$ with $n \le 4$, $SO(m)$ with $m \le 9$ and $G_2$. For $SO(m)$ the program also checks which weights are in $X^*(T)$. A torus as a factor of $G$ needs no program.
+The keys come in descending order, so a sum starts at the top of its line in the direction $\alpha$. The tests compare the sum of the multiplicities with @cor:wint-dimension for $SU(n)$ with $n \le 5$, $Sp(n)$ with $n \le 4$, $SO(m)$ with $m \le 9$ and $G_2$. For $SO(m)$ the program also checks which weights are in $X^*(T)$.
 
 ## Tensor products
 
-How does $V(\lambda) \otimes V(\mu)$ split? One way takes off the highest weights: find the largest weight in the product of the two characters, subtract the character of its representation, and repeat. There is a faster way. As in @eq:wint-add-box
+One way to split $V(\lambda) \otimes V(\mu)$ takes off the highest weights: find a maximal weight in the product of the two characters, subtract the character of its representation, and repeat. There is a faster way. As in @eq:wint-add-box
 $$ \chi_\lambda\,A_{\mu + \rho} = \sum_\nu (\dim V(\lambda)_\nu)\,A_{\mu + \nu + \rho} , $$ {#eq:wint-tensor}
 because $W$ permutes the weights $\nu$ of $V(\lambda)$ and keeps the multiplicities. This is @lem:wchf-tensor for the group. The left side is $\sum_\kappa n_\kappa A_{\kappa + \rho}$, where $n_\kappa$ is the multiplicity of $V(\kappa)$ in the product.
 
@@ -105,9 +105,7 @@ Step 2 ends, because each $s_i$ makes $x$ larger in the order, and the orbit is 
 | $SU(3)$ | $3 \otimes 3$ | $6 + \bar3$ |
 | $SU(3)$ | $3 \otimes 3 \otimes 3$ | $10 + 8 + 8 + 1$ |
 | $SU(3)$ | $8 \otimes 8$ | $27 + 10 + \overline{10} + 8 + 8 + 1$ |
-| $SU(4)$ | $6 \otimes 6$ | $20 + 15 + 1$ |
 | $Sp(2)$ | $4 \otimes 4$ | $10 + 5 + 1$ |
-| $Sp(2)$ | $4 \otimes 5$ | $16 + 4$ |
 | $G_2$ | $7 \otimes 7$ | $27 + 14 + 7 + 1$ |
 
 ## Patterns and averages

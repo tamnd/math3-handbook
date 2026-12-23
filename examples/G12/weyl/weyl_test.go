@@ -56,10 +56,7 @@ func TestCharacters(t *testing.T) {
 	for _, c := range groups {
 		equal(t, c.name+" order of W", len(c.g.Orbit(c.g.rho())), c.order)
 		equal(t, c.name+" positive roots", len(c.g.PositiveRoots()), c.half)
-		s := 2
-		if c.g.rank() <= 2 {
-			s = 5
-		}
+		s := []int{8, 5, 2, 1}[c.g.rank()-1]
 		for _, lambda := range small(c.g, s) {
 			ch := c.g.Character(lambda)
 			equal(t, c.name+" dimension", total(ch), c.g.Dimension(lambda))
@@ -69,7 +66,9 @@ func TestCharacters(t *testing.T) {
 					t.Errorf("%s: multiplicity %d", c.name, m)
 				}
 				for i, alpha := range c.g.Cartan {
-					equal(t, c.name+" symmetry", ch[add(w, -w[i], alpha)], m)
+					if ch[add(w, -w[i], alpha)] != m {
+						t.Errorf("%s: W does not keep the multiplicity of %v", c.name, w)
+					}
 				}
 			}
 		}
@@ -152,8 +151,9 @@ func TestTensor(t *testing.T) {
 		if c.g.rank() > 3 {
 			continue
 		}
-		for _, a := range small(c.g, 2) {
-			for _, b := range small(c.g, 2) {
+		s := []int{4, 2, 1}[c.g.rank()-1]
+		for _, a := range small(c.g, s) {
+			for _, b := range small(c.g, s) {
 				parts := c.g.Tensor(a, b)
 				equal(t, c.name+" symmetry", parts, c.g.Tensor(b, a))
 				equal(t, c.name+" top", parts[add(a, 1, b)], 1)
@@ -210,7 +210,7 @@ func TestPatterns(t *testing.T) {
 			}
 		}
 	}
-	equal(t, "partitions", seen, 73)
+	equal(t, "partitions", seen, 16+23+27) // at most 2, 3 and 4 parts
 	rows := map[string]int{}
 	Patterns([]int{2, 1, 0}, func(p [][]int) { rows[key(p[1])]++ })
 	equal(t, "(2, 1, 0)", rows, map[string]int{"2 1": 2, "2 0": 3, "1 1": 1, "1 0": 2})

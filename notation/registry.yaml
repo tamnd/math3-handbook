@@ -93,6 +93,9 @@ symbols:
     meaning: is less than or equal to
     concept: inequality
     volume: S11
+    local:
+      - scope: G12/09-weyl-formulas
+        meaning: 'the order of the weights: \mu \le \lambda if \lambda - \mu is a sum of positive roots'
   - latex: \ge
     macro: \ge
     meaning: is greater than or equal to
@@ -834,6 +837,8 @@ symbols:
         meaning: 'the part of a cubic form with degree 2 in x, y and degree 1 in z, w, for two skew lines'
       - scope: N16/06-continued-fraction-digits
         meaning: 'the transfer operator of the Gauss map for densities with respect to the Gauss measure'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the weights with integer values on the coroots, the weight lattice of a semisimple group'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -2328,6 +2333,8 @@ symbols:
         meaning: 'the character of the representation V as \chi_V, and the character of V_m as \chi_m'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the character of a representation V of a compact group, as chi_V'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the character of a representation V as \chi_V, and the character of V(\lambda) as \chi_\lambda'
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2547,6 +2554,8 @@ symbols:
         meaning: the union of the spaces Omega(D) of linear forms on the repartitions of a curve
       - scope: G12/06-representations-su2
         meaning: 'the differential operator \partial/\partial z_1 \partial/\partial w_2 - \partial/\partial z_2 \partial/\partial w_1 on polynomials in z and w'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the Casimir operator of a compact Lie group with an invariant scalar product, \Omega f = X_1(X_1 f) + ... + X_d(X_d f)'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2807,6 +2816,8 @@ symbols:
         meaning: the energy space of the open set U, as V(U)
       - scope: N13/06-multipliers
         meaning: the variation of m over the line
+      - scope: G12/09-weyl-formulas
+        meaning: 'the irreducible representation of a compact connected Lie group with the highest weight \lambda, as V(\lambda)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -8004,6 +8015,8 @@ symbols:
         meaning: 'the homogeneous polynomials of degree m in two variables, a representation of SU(2) of dimension m + 1, as V_m'
       - scope: G12/06-representations-su2
         meaning: 'the space of the homogeneous polynomials of degree m in z_1, z_2, a representation of SU(2) of dimension m + 1, as V_m'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the space of the weight \mu in a representation V of a compact group, as V_\mu'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -9455,6 +9468,8 @@ symbols:
         meaning: the unitary map (x, y) to (-y, x) on the direct sum of two copies of a Hilbert space
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the conjugate-linear map of C^{2n} with J^2 = -I that comes from multiplication by the quaternion j on the right'
+      - scope: G12/09-weyl-formulas
+        meaning: 'the weight function of the integration formula on a maximal torus, the product of |1 - e^{-\alpha}|^2 over the positive roots'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -9943,6 +9958,8 @@ symbols:
         meaning: 'a zero of zeta(s) or of L(s, \chi), written \rho = \beta + i\gamma'
       - scope: T3/07-explicit-formula
         meaning: 'a nontrivial zero, written \rho = \beta_\rho + i\gamma_\rho'
+      - scope: G12/09-weyl-formulas
+        meaning: 'half the sum of the positive roots of a compact Lie group'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -11511,6 +11528,9 @@ symbols:
   - latex: '\Gamma'
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
+    local:
+      - scope: G12/09-weyl-formulas
+        meaning: 'the functions f on G with f(gt) = e^{-\lambda}(t)f(g) that the root spaces of the negative roots kill, as \Gamma(\lambda)'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -11876,6 +11896,9 @@ symbols:
     meaning: the alternating sum of the terms epsilon(w) e^(w nu) over the elements w of the Weyl group
     concept: weyl-denominator
     volume: A9
+    local:
+      - scope: G12/09-weyl-formulas
+        meaning: 'the alternating sum of the functions det(w) e^{w\nu} over the Weyl group of a maximal torus'
   # C8 Classical Mechanics, Chapter 11
   - latex: '\bar f'
     meaning: the mean of a function over the time
@@ -14002,4 +14025,14 @@ symbols:
     volume: G12
   - latex: 'n_\alpha'
     meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
+    volume: G12
+  # G12 Lie Groups, Chapter 9
+  - latex: 'M_k(.)'
+    meaning: 'the mean of |tr g|^{2k} over the unitary group U(n), as M_k(n)'
+    volume: G12
+  - latex: 'f^\lambda'
+    meaning: 'the multiplicity of the representation with the highest weight \lambda in a tensor power of C^n under U(n)'
+    volume: G12
+  - latex: 'c_\lambda'
+    meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12

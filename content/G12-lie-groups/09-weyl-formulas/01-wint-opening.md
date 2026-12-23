@@ -12,23 +12,23 @@ $$ M_k(n) = \int_{U(n)} |\operatorname{tr} g|^{2k} \, dg , \qquad k = 0, 1, 2, \
 | $M_k(3)$ | $1$ | $2$ | $6$ | $23$ | $103$ | $513$ |
 | $M_k(4)$ | $1$ | $2$ | $6$ | $24$ | $119$ | $694$ |
 
-These values are exact, and Section 9.9 computes them. The second row consists of [Catalan numbers]{.idx}. We met them in Chapter 6 (@exr:sutw-catalan). In each column the numbers grow to $k!$, and they reach it for $n = k$.
+These values are exact, and Section 9.9 computes them. The second row consists of the [Catalan numbers]{.idx} of @exr:sutw-catalan. In each column the numbers grow to $k!$, and they reach it for $n = k$.
 
 ## Why whole numbers?
 
-The function $g \mapsto \operatorname{tr} g$ is the character of the representation $\mathbb{C}^n$ of $U(n)$. Characters multiply when we take tensor products. So $(\operatorname{tr} g)^k$ is the character of
+The trace is the character of the representation $\mathbb{C}^n$ of $U(n)$. Characters multiply when we take tensor products. So $(\operatorname{tr} g)^k$ is the character of
 $$ (\mathbb{C}^n)^{\otimes k} = \mathbb{C}^n \otimes \dots \otimes \mathbb{C}^n \quad (k \text{ factors}) . $$
 Let this representation contain $m_V$ copies of the irreducible representation $V$. By @cor:pewe-characters the mean of the square of the absolute value of a character is the sum of the squares of its multiplicities:
 $$ M_k(n) = \sum_{V} m_V^2 . $$ {#eq:wint-squares}
 So $M_k(n)$ is a whole number for each $k$ and each $n$.
 
-For $k = 2$ and $n \ge 2$ we have $\mathbb{C}^n \otimes \mathbb{C}^n = S^2\mathbb{C}^n \oplus \Lambda^2\mathbb{C}^n$. The value $M_2(n) = 2 = 1^2 + 1^2$ says that these two parts are irreducible and different. For $k = 3$ and $n \ge 3$ the sum is $6 = 1^2 + 2^2 + 1^2$. So there are three different parts, and one of them occurs twice. For $k = 4$ and $n = 3$ we find $23$. To explain such a number we have to know all the parts.
+For $k = 2$ and $n \ge 2$ we have $\mathbb{C}^n \otimes \mathbb{C}^n = S^2\mathbb{C}^n \oplus \Lambda^2\mathbb{C}^n$. The value $M_2(n) = 2 = 1^2 + 1^2$ says that these two parts are irreducible and different. For $k = 3$ and $n \ge 3$ the sum is $6 = 1^2 + 2^2 + 1^2$. So there are three different parts, and one of them occurs twice. To explain the number $23$ for $k = 4$ and $n = 3$ we have to know all the parts.
 
 ## The eigenvalues are not independent
 
-The trace depends only on the eigenvalues $e^{i\theta_1}, \dots, e^{i\theta_n}$ of $g$. How are they distributed? A first guess is that they are $n$ independent random points on the circle. We test the guess for $n = 2$. For independent points the mean of $|e^{i\theta_1} + e^{i\theta_2}|^2 = 2 + 2\cos(\theta_1 - \theta_2)$ is $2$. But $M_1(2) = 1$. So the guess is wrong, and $\cos(\theta_1 - \theta_2)$ has the mean $-\frac12$. The two eigenvalues tend to lie on opposite sides of the circle.
+The trace depends only on the eigenvalues $e^{i\theta_1}, \dots, e^{i\theta_n}$ of $g$. Are they $n$ independent random points on the circle? We test this for $n = 2$. For independent points the mean of $|e^{i\theta_1} + e^{i\theta_2}|^2 = 2 + 2\cos(\theta_1 - \theta_2)$ is $2$. But $M_1(2) = 1$. So the answer is no, and $\cos(\theta_1 - \theta_2)$ has the mean $-\frac12$. The two eigenvalues tend to lie on opposite sides of the circle.
 
-The reason is in the shape of the group. A matrix with two equal eigenvalues in $U(2)$ is a scalar matrix. These matrices form a circle in a group of dimension $4$. The matrices with two given different eigenvalues form a sphere of dimension $2$. So few matrices have eigenvalues that are close together. Section 9.2 computes the exact density. It is proportional to $|e^{i\theta_1} - e^{i\theta_2}|^2$.
+The reason is in the shape of the group. A matrix with two equal eigenvalues in $U(2)$ is a scalar matrix. These matrices form a circle in a group of dimension $4$. The matrices with two given different eigenvalues form a sphere of dimension $2$. So few matrices have eigenvalues that are close together. Section 9.2 computes the density.
 
 ## What we use
 

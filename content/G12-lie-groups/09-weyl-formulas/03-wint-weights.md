@@ -2,7 +2,7 @@
 title: Weights and lattices
 ---
 
-By Chapter 8 the irreducible representations of a torus $T$ are the $e^\lambda$ with $\lambda \in X^*(T)$. We now restrict a representation of $G$ to $T$ and look at the weights that occur.
+The irreducible representations of a torus $T$ are the $e^\lambda$ with $\lambda \in X^*(T)$. We now restrict a representation of $G$ to $T$ and look at the weights that occur.
 
 ## Two lattices of the torus
 
@@ -16,7 +16,7 @@ $$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ for
 It is dominant if $\lambda(\alpha^\vee) \ge 0$ for all $\alpha \in \Phi^+$.
 :::
 
-These are the lattices of @eq:mtor-lattices, and both have the rank $\dim T$. The word "analytically" marks the difference to A9. There a weight is integral if its values on the coroots are integers. We write
+These are the lattices of @eq:mtor-lattices, and both have the rank $\dim T$. In A9 a weight is integral if its values on the coroots are integers. We write
 $$ P = \{\lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ for all } \alpha \in \Phi\} . $$ {#eq:wint-algebraic}
 If $G$ is semisimple, then this is the [[weight-lattice|weight lattice]] of A9. It depends only on the Lie algebra. The lattice $X^*(T)$ depends on the group.
 
@@ -39,7 +39,7 @@ If $G$ has a center of positive dimension, then the first two inclusions still h
 :::
 
 ::: figure fig:wint-lattices {fig=g12-wint-lattices width=0.75}
-The weights of $SU(3)$. The large dots are the points of the root lattice $\mathbb{Z}\Phi$, and the small ones are the other points of $P = X^*(T)$. One of three points of $P$ is in $\mathbb{Z}\Phi$. The shaded cone contains the dominant weights, which start at $0$, $\omega_1$ and $\omega_2$. The arrows are the roots $\alpha_1$ and $\alpha_2$.
+The weights of $SU(3)$. The large dots are the points of the root lattice $\mathbb{Z}\Phi$, and the small ones are the other points of $P = X^*(T)$. The shaded cone contains the dominant weights, which start at $0$, $\omega_1$ and $\omega_2$. The arrows are the roots $\alpha_1$ and $\alpha_2$.
 :::
 
 ## The weights of a representation
@@ -50,7 +50,7 @@ The $\mu$ with $V_\mu \ne 0$ are the weights of $V$, and $\dim V_\mu$ is the mul
 $$ \chi_V|_T = \sum_{\mu} (\dim V_\mu)\, e^\mu , \qquad \dim V_{w\mu} = \dim V_\mu \;\; \text{for } w \in W . $$ {#eq:wint-character-sum}
 For the second equation let $w = nT$. Then $nV_\mu = V_{w\mu}$, because $tnv = n(n^{-1}tn)v = e^\mu(w^{-1}t)nv = e^{w\mu}(t)nv$.
 
-By @thm:mtor-conjugacy the character is known on $G$ when it is known on $T$. So by @cor:pewe-characters the weights of $V$ with their multiplicities determine $V$ up to isomorphism. For example, the weights of $\mathbb{C}^n$ under $U(n)$ are $\theta_1, \dots, \theta_n$. The weights of $\mathfrak{g}_{\mathbb{C}}$ under $\operatorname{Ad}$ are the roots, each once, and $0$ with the multiplicity $\dim T$.
+By @thm:mtor-conjugacy the character is known on $G$ when it is known on $T$. So by @cor:pewe-characters the weights of $V$ with their multiplicities determine $V$ up to isomorphism. The weights of $\mathbb{C}^n$ under $U(n)$ are $\theta_1, \dots, \theta_n$. The weights of $\mathfrak{g}_{\mathbb{C}}$ under $\operatorname{Ad}$ are the roots, each once, and $0$ with the multiplicity $\dim T$.
 
 ## The order
 

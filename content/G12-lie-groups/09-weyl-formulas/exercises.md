@@ -64,7 +64,7 @@ times. Conclude that $n_\nu = \dim V(\lambda)_{\nu - \mu}$ if $\mu + \kappa$ is 
 ::: exercise exr:wint-permutations {level=4 source=rains1998}
 Rains [@rains1998] proved that $M_k(n)$ is the number of the permutations of $1, \dots, k$ with no increasing subsequence longer than $n$. Prove these cases.
 
-1. $M_k(n) = k!$ for $k \le n$. For functions on the set of the partitions let $U$ add a box and $D$ take one away, and show that $DU - UD = 1$.
+1. $M_k(n) = k!$ for $k \le n$. For formal sums of partitions let $U$ add $1$ to one part in all possible ways, and let $D$ take $1$ away. Show that $DU - UD = 1$.
 2. $M_{n+1}(n) = (n + 1)! - 1$.
 3. $M_k(2)$ is the Catalan number $\frac{1}{k + 1}\binom{2k}{k}$.
 :::

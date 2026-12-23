@@ -34,7 +34,7 @@ Let $V$ be an irreducible representation of a compact connected Lie group $G$. T
 $$ \chi_V = \frac{A_{\lambda + \rho}}{A_\rho} = \frac{\sum_{w \in W} \det(w)\, e^{w(\lambda + \rho)}}{\sum_{w \in W} \det(w)\, e^{w\rho}} . $$ {#eq:wint-character-formula}
 :::
 
-We call $\lambda$ the [[highest-weight|highest weight]] of $V$.
+We call $\lambda$ the [[highest-weight-module|highest weight]] of $V$.
 
 ::: proof
 *One term.* Put $f = \chi_VA_\rho$. By @eq:wint-character-sum this is a finite sum of $e^\kappa$ with $\kappa \in \rho + X^*(T)$ and with whole coefficients. As $W$ keeps $\chi_V$, the function $f$ is alternating. So $f = \sum_\nu c_\nu A_\nu$ with integers $c_\nu$, as in @lem:wint-alternating. Now we integrate. The mean of $|\chi_V|^2$ over $G$ is $1$ (@cor:pewe-characters), so by @eq:wint-class and @eq:wint-a-rho
@@ -46,7 +46,7 @@ A sum of squares of integers is $1$ only if one of them is $\pm1$ and all others
 So $V$ has only one maximal weight, namely $\lambda$. Each weight of $V$ lies below a maximal one, so it is $\le \lambda$.
 :::
 
-Where $A_\rho = 0$, the quotient has no meaning. There $\chi_V$ is the limit of the quotient, or the value of the finite sum @eq:wint-character-sum. The proof has used the group in two places: in the integral over $T$, and in the fact that the coefficients are whole numbers.
+Where $A_\rho = 0$, the quotient has no meaning. There $\chi_V$ is the limit of the quotient, or the value of the finite sum @eq:wint-character-sum.
 
 ::: example ex:wint-characters (Three characters)
 *Torus.* Here $A_\nu = e^\nu$, so $\chi_V = e^\lambda$.
@@ -62,7 +62,7 @@ This is the character of dimension $2l + 1$ in @eq:sutw-character-so3.
 The two alternating sums for the representation of dimension $8$ of $SU(3)$. Left: the six points $w\rho$ of $A_\rho$ with the signs $\det(w)$. Right: the six points $w(\lambda + \rho)$ of $A_{\lambda + \rho}$ with $\lambda = \rho$. The lines are the mirrors, and the small dots are the weights in $P$.
 :::
 
-@fig:wint-character shows the values of the same character. By @ex:mtor-su3-triangle the classes of $SU(3)$ correspond to the points of a triangle. The value is $8$ at the three elements of the center, and it falls to $-1$ in the middle.
+By @ex:mtor-su3-triangle the classes of $SU(3)$ correspond to the points of a triangle. @fig:wint-character shows the values of the same character there.
 
 ::: figure fig:wint-character {fig=g12-wint-character width=0.62}
 The character of the representation of dimension $8$ on the triangle $T/W$ of $SU(3)$, with curves on which it is constant. It is $|\operatorname{tr} g|^2 - 1$. So it is $8$ at the corners, which are the elements of the center, and $-1$ at the point in the middle, where the trace is $0$.

@@ -2,7 +2,7 @@
 title: The unitary group
 ---
 
-For $U(n)$ we can see everything. The characters are symmetric polynomials, and each weight space splits further until only lines are left.
+For $U(n)$ the characters are symmetric polynomials, and each weight space splits further until only lines are left.
 
 ## The characters
 
@@ -59,19 +59,19 @@ A **Gelfand-Tsetlin pattern** with the top row $\lambda = (\lambda_1, \dots, \la
 
 So the dimension of $V(\lambda)$ is the number of the patterns with the top row $\lambda$. By @eq:wint-branch-weight the pattern with the rows $r_n = \lambda, r_{n-1}, \dots, r_1$ belongs to a vector of the weight $\mu$ with
 $$ \mu_k = |r_k| - |r_{k-1}| , \qquad |r_0| = 0 . $$ {#eq:wint-pattern-weight}
-So the multiplicity of $\mu$ is the number of the patterns with this weight. The $V(\mu)$ in @thm:wint-branching are pairwise different. So the lines are determined by the chain $U(1) \subset U(2) \subset \dots \subset U(n)$ and by an invariant scalar product, and $V(\lambda)$ has an orthogonal basis with one vector for each pattern, up to factors.
+So the multiplicity of $\mu$ is the number of the patterns with this weight. The $V(\mu)$ in @thm:wint-branching are pairwise different. So the chain $U(1) \subset \dots \subset U(n)$ determines the lines, and $V(\lambda)$ has an orthogonal basis with one vector for each pattern, unique up to factors.
 
 ::: figure fig:wint-pattern {fig=g12-wint-pattern width=1.0}
 The eight patterns with the top row $(2, 1, 0)$, in four groups by the second row. The groups are the parts of $V(2, 1, 0)$ under $U(2)$, and they have the dimensions $2$, $3$, $1$ and $2$. Below each pattern stands its weight. The weight $(1, 1, 1)$ occurs twice.
 :::
 
 ::: example ex:wint-patterns (The representation of dimension 8)
-For $\lambda = (2, 1, 0)$ the second row $(p, q)$ satisfies $2 \ge p \ge 1 \ge q \ge 0$. This gives $V(2, 1)$, $V(2, 0)$, $V(1, 1)$ and $V(1, 0)$, and $8 = 2 + 3 + 1 + 2$ (@fig:wint-pattern). There are six patterns with a weight like $(2, 1, 0)$ and two with the weight $(1, 1, 1)$. On $SU(3)$ the weight $(1, 1, 1)$ is $0$, so this is the representation of dimension $8$ of @ex:wint-characters.
+For $\lambda = (2, 1, 0)$ the second row $(p, q)$ satisfies $2 \ge p \ge 1 \ge q \ge 0$. This gives $V(2, 1)$, $V(2, 0)$, $V(1, 1)$ and $V(1, 0)$, and $8 = 2 + 3 + 1 + 2$ (@fig:wint-pattern). On $SU(3)$ the weight $(1, 1, 1)$ is $0$, so this is the representation of dimension $8$ of @ex:wint-characters.
 :::
 
 ## The parts of the tensor powers
 
-Now we can answer the question of Section 9.1. The group $W$ permutes $\theta_1, \dots, \theta_n$, so
+The group $W$ permutes $\theta_1, \dots, \theta_n$, so
 $$ (e^{\theta_1} + \dots + e^{\theta_n})\,A_{\lambda + \rho} = \sum_{w, j} \det(w)\,e^{w(\lambda + \rho) + w\theta_j} = \sum_{j=1}^n A_{\lambda + \theta_j + \rho} . $$ {#eq:wint-add-box}
 If $\lambda + \theta_j$ is not dominant, then $\lambda_{j-1} = \lambda_j$. In this case a transposition fixes $\lambda + \theta_j + \rho$, and the term is $0$. So
 $$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{for all } j \text{ with } \lambda + \theta_j \text{ dominant} . $$ {#eq:wint-pieri}

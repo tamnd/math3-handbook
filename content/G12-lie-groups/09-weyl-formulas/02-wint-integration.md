@@ -2,7 +2,7 @@
 title: The Weyl integration formula
 ---
 
-A class function on $G$ is determined by its values on $T$. So its integral over $G$ must be an integral over $T$. But a point $t$ of $T$ stands for its whole conjugacy class, and the classes have different sizes. The map
+A class function on $G$ is determined by its values on $T$. So its integral over $G$ must be an integral over $T$. But the conjugacy classes have different sizes. The map
 $$ q \colon G/T \times T \to G , \qquad q(gT, t) = gtg^{-1} , $$
 of @eq:mtor-q tells us the size.
 
@@ -56,8 +56,6 @@ For $f = 1$ the right side is $c|W|$ by @lem:wint-denominator, so $c = 1$. Each 
 *Class functions.* If $f$ is a class function, then $f(gtg^{-1}) = f(t)$, and the inner integral is $f(t)$.
 :::
 
-Take for $f$ the function that is $1$ at the singular elements and $0$ elsewhere. On $T$ it is $0$ where $J \ne 0$. So the singular elements have measure $0$, in accordance with @prop:mtor-singular-codimension.
-
 ::: example ex:wint-so3 (Rotations and unit quaternions)
 *$SO(3)$.* Let $T$ consist of the turns $R(\theta)$ about the $z$-axis. By @ex:mtor-coroots the roots are $\pm\alpha$ with $e^\alpha(R(\theta)) = e^{i\theta}$. So $J = |1 - e^{-i\theta}|^2 = 2 - 2\cos\theta$, and $|W| = 2$. For a class function
 $$ \int_{SO(3)} f = \frac12 \int_{-\pi}^{\pi} f(R(\theta))\,(2 - 2\cos\theta) \, \frac{d\theta}{2\pi} = \int_0^\pi f(R(\theta))\, \frac{1 - \cos\theta}{\pi} \, d\theta , $$
@@ -80,17 +78,17 @@ Let $T$ be the diagonal torus. The function $f$ on $T$ is continuous and $W = S_
 So the angles $(\theta_1, \dots, \theta_n)$, in a random order, have the density $\frac{1}{n!(2\pi)^n}\prod_{j<k} |e^{i\theta_j} - e^{i\theta_k}|^2$. For $n = 2$ this is $\frac{1}{4\pi^2}(1 - \cos(\theta_1 - \theta_2))$, see @fig:wint-density.
 
 ::: figure fig:wint-density {fig=g12-wint-density width=0.72}
-The density of the two angles of a random matrix of $U(2)$, on the square $[0, 2\pi]^2$ whose opposite sides are glued. Dark means a large density. It is $0$ on the diagonal $\theta_1 = \theta_2$ and largest for $\theta_1 = \theta_2 \pm \pi$. The points are the angles of $400$ random matrices, each with its two angles in a random order.
+The density of the two angles of a random matrix of $U(2)$, on the square $[0, 2\pi]^2$ whose opposite sides are glued. It is $0$ on the diagonal $\theta_1 = \theta_2$ and largest for $\theta_1 = \theta_2 \pm \pi$. The points are the angles of $400$ random matrices, each with its two angles in a random order.
 :::
 
-How often are the two eigenvalues close? Let $0 < \varepsilon < \pi$. The angle $\psi$ between them has the density $\frac{1}{2\pi}(1 - \cos\psi)$ on $[-\pi, \pi]$. So the probability that $|\psi| < \varepsilon$ is $\frac1\pi(\varepsilon - \sin\varepsilon)$, which is about $\frac{\varepsilon^3}{6\pi}$ for a small $\varepsilon$. For two independent points it is $\frac\varepsilon\pi$. One says that the eigenvalues repel each other. With many eigenvalues we can see this in one picture (@fig:wint-spacing).
+Let $0 < \varepsilon < \pi$. The angle $\psi$ between them has the density $\frac{1}{2\pi}(1 - \cos\psi)$ on $[-\pi, \pi]$. So the probability that $|\psi| < \varepsilon$ is $\frac1\pi(\varepsilon - \sin\varepsilon)$, which is about $\frac{\varepsilon^3}{6\pi}$ for a small $\varepsilon$. For two independent points it is $\frac\varepsilon\pi$. One says that the eigenvalues repel each other (@fig:wint-spacing).
 
 ::: figure fig:wint-spacing {fig=g12-wint-spacing width=0.95}
-Left: the $20$ eigenvalues of one random matrix of $U(20)$. Right: $20$ independent random points. The independent points form groups and leave holes. The eigenvalues are spread more evenly.
+Left: the $20$ eigenvalues of one random matrix of $U(20)$. Right: $20$ independent random points. The eigenvalues are spread more evenly.
 :::
 
 ::: pitfall pit:wint-weight (Two factors that are easy to forget)
-If you leave out $J$, you get the mean over $T$ and not over $G$. For $U(2)$ the mean of $|\operatorname{tr} t|^2$ over $T$ is $2$, but over $G$ it is $1$. If you leave out $\frac{1}{|W|}$, then the function $1$ has the mean $|W|$. Test each formula of this kind with $f = 1$ first.
+If you leave out $J$, you get the mean over $T$ and not over $G$. For $U(2)$ the mean of $|\operatorname{tr} t|^2$ over $T$ is $2$, but over $G$ it is $1$. If you leave out $\frac{1}{|W|}$, then the function $1$ has the mean $|W|$. Test each such formula with $f = 1$ first.
 :::
 
 ::: check chk:wint-integration

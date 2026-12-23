@@ -2,7 +2,7 @@
 title: The Laplace operator and the flag manifold
 ---
 
-The matrix coefficients of $V(\lambda)$ are functions on $G$. They are eigenfunctions of a differential operator, and some of them form a copy of $V(\lambda)$.
+The matrix coefficients of $V(\lambda)$ are eigenfunctions of a differential operator on $G$, and some of them form a copy of $V(\lambda)$.
 
 ## The Casimir operator
 
@@ -26,17 +26,17 @@ $$ (\alpha, \alpha)(Y^2 + Z^2)v_\lambda = -\tfrac12(\alpha, \alpha)\lambda(\alph
 The sum over all planes is $-2(\lambda, \rho)v_\lambda$. This gives $c_\lambda$. As $\lambda$ is dominant, $(\lambda, \rho) \ge 0$. So $c_\lambda \ge |\lambda|^2$.
 :::
 
-By @thm:pewe-peter-weyl the coefficients span a dense subspace of $L^2(G)$. So the numbers $c_\lambda$ are all eigenvalues of $-\Omega$, and $V(\lambda)$ contributes $d_{V(\lambda)}^2$ to the multiplicity of $c_\lambda$. For a torus this is the Fourier series, with $c_\lambda = |\lambda|^2$.
+By @thm:pewe-peter-weyl the coefficients span a dense subspace of $L^2(G)$. So the numbers $c_\lambda$ are all eigenvalues of $-\Omega$, and $V(\lambda)$ contributes $d_{V(\lambda)}^2$ to the multiplicity of $c_\lambda$.
 
 ::: example ex:wint-casimir ($SU(2)$ and $SU(3)$)
 Take $\langle X, Y \rangle = -2\operatorname{tr}(XY)$. Then $(\alpha, \alpha) = 1$ for each root. For $SU(2)$ and $\lambda = m\frac\alpha2$ we get $c_\lambda = \frac14(m + 1)^2 - \frac14 = \frac14m(m + 2)$, as in @prop:sutw-casimir. For $SU(3)$ and $\lambda = a\omega_1 + b\omega_2$
 $$ c_\lambda = \tfrac13(a^2 + ab + b^2) + a + b . $$ {#eq:wint-casimir-su3}
-The dimensions $3$, $8$, $6$, $10$ and $27$ have the numbers $\frac43$, $3$, $\frac{10}3$, $6$ and $8$. The smallest eigenvalue other than $0$ is $\frac43$. It belongs to $V(1, 0)$ and $V(0, 1)$, so it has the multiplicity $9 + 9 = 18$.
+The dimensions $3$, $8$, $6$, $10$ and $27$ have the numbers $\frac43$, $3$, $\frac{10}3$, $6$ and $8$. The smallest eigenvalue other than $0$ is $\frac43$, with the multiplicity $9 + 9 = 18$ from $V(1, 0)$ and $V(0, 1)$.
 :::
 
 ## The representation as a space of functions
 
-Section 9.5 has proved that $V(\lambda)$ exists, but where is it? For $\lambda \in X^*(T)$ let $\Gamma(\lambda)$ be the space of the smooth functions $f \colon G \to \mathbb{C}$ with
+For $\lambda \in X^*(T)$ let $\Gamma(\lambda)$ be the space of the smooth functions $f \colon G \to \mathbb{C}$ with
 $$ f(gt) = e^{-\lambda}(t)f(g) \;\; (t \in T) , \qquad Zf = 0 \;\; (Z \in \mathfrak{g}_{-\alpha}, \; \alpha \in \Phi^+) . $$ {#eq:wint-sections}
 Here $(X + iY)f = Xf + i(Yf)$. The group acts by $(af)(g) = f(a^{-1}g)$.
 
@@ -53,10 +53,10 @@ It remains to show that $\Gamma(\lambda)$ has no other elements. Let $f \in \Gam
 :::
 
 ::: example ex:wint-borel-weil (Polynomials)
-Let $G = SU(2)$ and $\lambda = m\frac\alpha2$, so $e^\lambda(d(t)) = e^{imt}$. The first column of $g$ is determined by the second column $z \in S^3$, so a function on $G$ is a function $h(z)$ on $S^3$. The first condition is $h(e^{-it}z) = e^{-imt}h(z)$. The space $\mathfrak{g}_{-\alpha}$ is spanned by $F$, and $g\exp(sF)$ has the same second column as $g$. So polynomials $h$ in $z_1, z_2$, without $\bar z_1, \bar z_2$, satisfy $Ff = 0$. The homogeneous polynomials of degree $m$ satisfy both conditions, and they have the dimension $m + 1$. By the theorem they are all of $\Gamma(\lambda)$. The action $h(a^{-1}z)$ is the one of @eq:sutw-action. So $\Gamma(\lambda)$ is the space $V_m$ of Chapter 6. For $m < 0$ there are no such polynomials, and $\Gamma(\lambda) = 0$.
+Let $G = SU(2)$ and $\lambda = m\frac\alpha2$, so $e^\lambda(d(t)) = e^{imt}$. The first column of $g$ is determined by the second column $z \in S^3$, so a function on $G$ is a function $h(z)$ on $S^3$. The first condition is $h(e^{-it}z) = e^{-imt}h(z)$. The space $\mathfrak{g}_{-\alpha}$ is spanned by $F$. A polynomial $h$ in $z_1, z_2$, without $\bar z_1, \bar z_2$, is a holomorphic function of the matrix $g$, also on $SL(2, \mathbb{C})$. So $Ff(g)$ is the derivative of $h$ along $g\exp(sF)$ at $s = 0$. This matrix has the same second column as $g$, so $Ff = 0$. The homogeneous polynomials of degree $m$ satisfy both conditions, and they have the dimension $m + 1$. By the theorem they are all of $\Gamma(\lambda)$. The action $h(a^{-1}z)$ is the one of @eq:sutw-action. So $\Gamma(\lambda)$ is the space $V_m$ of Chapter 6. For $m < 0$ there are no such polynomials, and $\Gamma(\lambda) = 0$.
 :::
 
-The first condition says that $f$ is a section of a line bundle over $G/T$, as in Section 7.8. The manifold $G/T$ is called the flag manifold, because for $U(n)$ its points are the chains $L_1 \subset \dots \subset L_n = \mathbb{C}^n$ of subspaces with $\dim L_k = k$. We state without proof how the usual form of the theorem reads (Knapp [@knapp2023], Bröcker and tom Dieck [@broeckertomdieck1985]). The manifold $G/T$ and the line bundle have complex structures, and the second condition says that the section is holomorphic. So $V(\lambda)$ is the space of the holomorphic sections. In the example $G/T$ is the sphere $S^2 = \mathbb{CP}^1$.
+The first condition says that $f$ is a section of a line bundle over $G/T$, as in Section 7.8. The manifold $G/T$ is called the flag manifold, because for $U(n)$ its points are the chains $L_1 \subset \dots \subset L_n = \mathbb{C}^n$ of subspaces with $\dim L_k = k$. We state without proof how the usual form of the theorem reads (Knapp [@knapp2023], Bröcker and tom Dieck [@broeckertomdieck1985]). The manifold $G/T$ and the line bundle have complex structures, and the second condition says that the section is holomorphic. So $V(\lambda)$ is the space of the holomorphic sections.
 
 ::: check chk:wint-laplacian
 1. Find $c_\lambda$ for $SO(3)$ and the scalar product of @ex:wint-casimir, and find the multiplicity of each eigenvalue on $L^2(SO(3))$.
