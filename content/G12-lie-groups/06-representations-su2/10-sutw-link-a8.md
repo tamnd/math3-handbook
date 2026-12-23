@@ -31,7 +31,6 @@ The $21$ coefficients of the elastic law are $V_8 \oplus 2V_4 \oplus 2V_0$ (@exr
 ## The icosahedron {#sec:sutw-link-a8-icosahedron link=A8}
 
 The rotations of an icosahedron form a group of $60$ elements: the identity, $12$ turns by $72^\circ$, $12$ by $144^\circ$, $20$ by $120^\circ$ and $15$ by $180^\circ$. The mean of $\chi_{2l}$ gives the dimension of the fixed vectors in $V_{2l}$. For $l \ge 1$ it is $0$ up to $l = 5$, and the first spaces with a fixed vector are $V_{12}$, $V_{20}$, $V_{24}$, $V_{30}$, $V_{32}$ and $V_{36}$.
-So a function on the sphere with the symmetry of the icosahedron has no harmonic part of the degrees $1$ to $5$.
 
 The odd $V_m$ need subgroups of $SU(2)$. The preimage in $SU(2)$ of the group of the cube has $48$ elements. It contains $-1$, which acts on $V_m$ by $(-1)^m$. So it fixes no vector $v \ne 0$ in $V_m$ for odd $m$.
 

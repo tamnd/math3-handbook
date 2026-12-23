@@ -4,8 +4,7 @@ title: Six numbers that split into one and five
 
 Write a quadratic form on $\mathbb{R}^3$ as $Q(v) = v^{\mathsf{T}}Sv$ with a real symmetric $3 \times 3$ matrix $S$. A rotation $R \in SO(3)$ moves the form with the body: the new form is $v \mapsto Q(R^{-1}v)$, with the matrix
 $$ R S R^{\mathsf{T}} . $$ {#eq:sutw-turn-form}
-The symmetric matrices form a space of dimension $6$. It contains two subspaces that every rotation keeps: the line of the matrices $cI$, and the space $S_0$ of the symmetric matrices with trace $0$, of dimension $5$. Each symmetric matrix is in a unique way a sum
-$$ S = \tfrac13(\operatorname{tr} S) I + \big( S - \tfrac13(\operatorname{tr} S) I \big) . $$ {#eq:sutw-trace-part}
+The symmetric matrices form a space of dimension $6$. It contains two subspaces that every rotation keeps: the line of the matrices $cI$, and the space $S_0$ of the symmetric matrices with trace $0$, of dimension $5$. Each $S$ is in a unique way a sum of two such matrices, $\frac13(\operatorname{tr} S)I$ and $S - \frac13(\operatorname{tr} S)I$.
 
 ::: proposition prop:sutw-five (The five numbers do not split)
 The only subspaces of $S_0$ that all rotations keep are $0$ and $S_0$.

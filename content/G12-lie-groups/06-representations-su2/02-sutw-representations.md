@@ -14,9 +14,7 @@ In finite dimension the condition for each $v$ is the same as the first one: app
 
 A linear map $A \colon V \to W$ between two representations is a [$G$-map]{.idx} if $A(gv) = g(Av)$ for all $g$ and $v$. The representations are isomorphic if there is a bijective $G$-map. Invariant subspaces and irreducible representations are defined in @sec:lhaa-averaging. If $G$ is compact, then $V$ has an invariant scalar product (@thm:lhaa-averaging), and $V$ is a direct sum of irreducible representations (@cor:lhaa-complete-reducibility).
 
-From $V$ and $W$ we make new representations. On $V \oplus W$ the group acts in both parts. On the [[tensor-product|tensor product]] and on the [[dual-space|dual space]] it acts by
-$$ g(v \otimes w) = gv \otimes gw , \qquad (g\varphi)(v) = \varphi(g^{-1}v) , $$ {#eq:sutw-constructions}
-and on the linear maps $A \colon V \to W$ by $gAg^{-1}$. The inverse makes the second rule a homomorphism. The [[symmetric-power|symmetric power]] $\operatorname{Sym}^2 V$ and the [[exterior-power|exterior power]] $\Lambda^2 V$ are the images of the two projections $\frac12(1 \pm s)$ of $V \otimes V$, where $s(v \otimes w) = w \otimes v$. As $s$ is a $G$-map, $V \otimes V = \operatorname{Sym}^2 V \oplus \Lambda^2 V$ as a representation.
+From $V$ and $W$ we make new representations. On $V \oplus W$ the group acts in both parts. On the [[tensor-product|tensor product]] and on the [[dual-space|dual space]] it acts by $g(v \otimes w) = gv \otimes gw$ and $(g\varphi)(v) = \varphi(g^{-1}v)$, and on the linear maps $A \colon V \to W$ by $gAg^{-1}$. The inverse makes the second rule a homomorphism. The [[symmetric-power|symmetric power]] $\operatorname{Sym}^2 V$ and the [[exterior-power|exterior power]] $\Lambda^2 V$ are the images of the two projections $\frac12(1 \pm s)$ of $V \otimes V$, where $s(v \otimes w) = w \otimes v$. As $s$ is a $G$-map, $V \otimes V = \operatorname{Sym}^2 V \oplus \Lambda^2 V$ as a representation.
 
 ::: proposition prop:sutw-schur (Schur's lemma)
 Let $V$ and $W$ be irreducible complex representations of $G$ of finite dimension.
@@ -40,8 +38,7 @@ The orthogonal projection onto $W$ is a $G$-map, because $W$ and $W^\perp$ are i
 :::
 
 ::: definition def:sutw-character (Character)
-Let $V$ be a complex continuous representation of $G$ of finite dimension. The **character of a continuous representation** $V$ is the function
-$$ \chi_V \colon G \to \mathbb{C} , \qquad \chi_V(g) = \operatorname{tr}\big( g \text{ on } V \big) . $$
+Let $V$ be a complex continuous representation of $G$ of finite dimension. The **character of a continuous representation** $V$ is the function $\chi_V \colon G \to \mathbb{C}$ for which $\chi_V(g)$ is the trace of $g$ on $V$.
 :::
 
 The character is continuous, $\chi_V(e) = \dim V$, and $\chi_V(hgh^{-1}) = \chi_V(g)$. A function with the last property is called a [class function]{.idx}. Isomorphic representations have the same character. From the traces of block matrices we get

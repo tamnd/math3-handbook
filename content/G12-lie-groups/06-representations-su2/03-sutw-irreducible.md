@@ -49,7 +49,7 @@ By @eq:sutw-ladder $H$ is self-adjoint and $E^* = F$. A matrix in $\mathfrak{su}
 *Part 3.* The homomorphism $\rho \colon SU(2) \to SO(3)$ is onto and has the kernel $\{1, -1\}$ (@thm:lgp-su2-so3). The element $-1$ acts on $V_m$ by $p(z) \mapsto p(-z) = (-1)^mp(z)$. If the action of $g$ depends only on $\rho(g)$, then $-1$ acts as $1$, so $m$ is even. Conversely, let $m$ be even. Then $\rho(g) \mapsto (g \text{ on } V_m)$ is a well-defined homomorphism. It is continuous, because $SO(3)$ is the quotient $SU(2)/\{1, -1\}$. A representation of $SO(3)$ and its composite with $\rho$ have the same invariant subspaces, so part 2 gives the last claim.
 :::
 
-By @cor:lhaa-complete-reducibility each representation $V$ of $SU(2)$ of finite dimension is a sum of spaces $V_m$. We write $V \cong \bigoplus_m a_mV_m$, where $a_m$ is the multiplicity of $V_m$. Chapter 7 proves that a compact group has no irreducible unitary representation of infinite dimension. We do not use this here.
+By @cor:lhaa-complete-reducibility each representation $V$ of $SU(2)$ of finite dimension is a sum of spaces $V_m$. We write $V \cong \bigoplus_m a_mV_m$, where $a_m$ is the multiplicity of $V_m$.
 
 ## The rotations
 

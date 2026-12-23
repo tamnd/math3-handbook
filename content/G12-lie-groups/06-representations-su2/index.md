@@ -2,9 +2,7 @@
 title: Representations of SU(2) and SO(3)
 ---
 
-A solid body is stretched a little. At each point the change of shape is a quadratic form in the three coordinates,
-$$ Q = ax^2 + by^2 + cz^2 + 2dyz + 2ezx + 2fxy , $$
-with six coefficients. If you turn the axes, all six numbers change. But they do not mix in an arbitrary way. The sum $a + b + c$ stays the same, and to first order it measures the change of volume. The rest of the form, $Q - \frac13(a + b + c)(x^2 + y^2 + z^2)$, has five free coefficients, and these mix only among themselves (@fig:sutw-opening).
+A solid body is stretched a little. At each point the change of shape is a quadratic form in the three coordinates, $Q = ax^2 + by^2 + cz^2 + 2dyz + 2ezx + 2fxy$, with six coefficients. If you turn the axes, all six numbers change. But they do not mix in an arbitrary way. The sum $a + b + c$ stays the same, and to first order it measures the change of volume. The rest of the form, $Q - \frac13(a + b + c)(x^2 + y^2 + z^2)$, has five free coefficients, and these mix only among themselves (@fig:sutw-opening).
 
 ::: figure fig:sutw-opening {fig=g12-sutw-opening width=1.0}
 The ellipsoid $\frac32x^2 + y^2 + \frac12z^2 = 1$ and the two parts of its quadratic form. The first part is $x^2 + y^2 + z^2$, which no rotation changes. The second part is $\frac12(x^2 - z^2)$ with the trace $0$. On the shaded part of the sphere it is positive.

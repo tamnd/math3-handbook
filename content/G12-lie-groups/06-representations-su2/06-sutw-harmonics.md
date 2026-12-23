@@ -23,8 +23,7 @@ Harmonic polynomials on the sphere, one row for each degree $l = 0, 1, 2, 3$. Th
 :::
 
 ::: proof
-*Part 1.* For $p, q \in \mathcal{P}_l$ let $\langle p, q \rangle = \bar p(\partial)q$: replace $x, y, z$ in $\bar p$ by the partial derivatives and apply the operator to $q$. Different monomials give $0$, and $\langle x^ay^bz^c, x^ay^bz^c \rangle = a!\,b!\,c!$. So this is a scalar product. The factor $|v|^2$ becomes the operator $L$, hence
-$$ \langle |v|^2p, q \rangle = \langle p, Lq \rangle \qquad \text{for } p \in \mathcal{P}_{l-2} , \; q \in \mathcal{P}_l . $$ {#eq:sutw-adjoint}
+*Part 1.* For $p, q \in \mathcal{P}_l$ let $\langle p, q \rangle = \bar p(\partial)q$: replace $x, y, z$ in $\bar p$ by the partial derivatives and apply the operator to $q$. Different monomials give $0$, and $\langle x^ay^bz^c, x^ay^bz^c \rangle = a!\,b!\,c!$. So this is a scalar product. The factor $|v|^2$ becomes the operator $L$. Hence $\langle |v|^2p, q \rangle = \langle p, Lq \rangle$ for $p \in \mathcal{P}_{l-2}$ and $q \in \mathcal{P}_l$.
 So $\mathcal{H}_l$ is the orthogonal complement of $|v|^2\mathcal{P}_{l-2}$, and $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{P}_{l-2}$. Repeat this for $\mathcal{P}_{l-2}$.
 
 *Part 2.* Multiplication by $|v|^2$ is injective. So $\dim\mathcal{H}_l = \frac12(l + 1)(l + 2) - \frac12(l - 1)l = 2l + 1$. The polynomial $(x - iy)^l$ is harmonic, because its second derivatives in $x$ and in $y$ have the sum $l(l - 1)(1 + i^2)(x - iy)^{l-2} = 0$. The turn by $\theta = 2t$ about the $z$-axis takes $x - iy$ to $e^{i\theta}(x - iy)$ (@ex:sutw-small). So one of the irreducible parts $V_m$ of $\mathcal{H}_l$ has the weight $2l$. Then $m \ge 2l$, and the dimension of this part is at least $2l + 1 = \dim\mathcal{H}_l$. So $\mathcal{H}_l \cong V_{2l}$.
