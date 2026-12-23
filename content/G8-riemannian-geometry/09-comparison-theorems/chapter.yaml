@@ -1,0 +1,5 @@
+title: The comparison theorems of Rauch and Toponogov
+budget: 33
+concepts: [sturm-comparison-geodesic, hessian-comparison-theorem, rauch-comparison-theorem, geodesic-hinge, toponogov-theorem, pinched-curvature, critical-point-distance-function, sphere-theorem, short-generators]
+figures: [g8-rtop-opening, g8-rtop-sturm, g8-rtop-rauch, g8-rtop-toponogov, g8-rtop-support, g8-rtop-klingenberg, g8-rtop-critical, g8-rtop-sphere, g8-rtop-generators]
+sources: [rauch1951, klingenberg1959, klingenberg1961, berger1962, toponogov1959, groveshiohama1977, gromov1978, gromov1981, cheegergromoll1972, brendleschoen2009, bruenabersemola2025, wilking2006, abreschmeyer1997, sturm1836, cheegerebin1975, petersen2016, docarmo1992, mathlib2026]

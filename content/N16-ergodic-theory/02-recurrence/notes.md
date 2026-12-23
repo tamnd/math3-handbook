@@ -10,7 +10,7 @@ Van der Waerden proved his theorem in 1927 by a double induction on finite color
 
 ## Where it goes
 
-The columns over a set come back in Chapter 5 for continued fractions. Chapter 8 uses towers for the entropy, and Chapter 9 for isomorphisms. Chapter 11 proves multiple recurrence with a measure, and with it Szemerédi's theorem.
+The columns over a set come back in Chapter 6 for continued fractions. Chapter 8 uses towers for the entropy, and Chapter 9 for isomorphisms. Chapter 11 proves multiple recurrence with a measure, and with it Szemerédi's theorem.
 
 ## Other books
 
