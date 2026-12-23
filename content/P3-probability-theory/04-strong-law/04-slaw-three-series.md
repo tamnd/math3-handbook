@@ -2,7 +2,7 @@
 title: The three series theorem
 ---
 
-A series can converge although its terms have infinite variances. In @chk:slaw-random-series the term $X_k$ is $\pm 2^k$ with the probability $2^{-k}$ and $0$ otherwise. Then $\operatorname{Var}(X_k) = 2^k$, but $\sum_k \mathbb{P}(X_k \ne 0) = 1$, so by the first lemma of Borel and Cantelli only finitely many terms are not $0$, and the series converges. The large values are rare, and they do not matter. The method is to cut them off.
+A series can converge although the variances of its terms add up to infinity. In @chk:slaw-random-series the term $X_k$ is $\pm 2^k$ with the probability $2^{-k}$ and $0$ otherwise. Then $\operatorname{Var}(X_k) = 2^k$, but $\sum_k \mathbb{P}(X_k \ne 0) = 1$, so by the first lemma of Borel and Cantelli only finitely many terms are not $0$, and the series converges. The large values are rare, and they do not matter. The method is to cut them off.
 
 ::: definition def:slaw-truncation (Truncation)
 Let $X$ be a random variable and $c > 0$. The truncation of $X$ at the level $c$ is $Y = X \mathbf{1}\{|X| \le c\}$. It is bounded by $c$, so it has all moments, and $Y = X$ on the event $\{|X| \le c\}$.

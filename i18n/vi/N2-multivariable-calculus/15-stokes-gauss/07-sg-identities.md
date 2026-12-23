@@ -1,7 +1,7 @@
 ---
 title: Grad, rot và div
 source: content/N2-multivariable-calculus/15-stokes-gauss/07-sg-identities.md
-source_hash: "51bd23f3"
+source_hash: "69ebeb5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hai đồng nhất thức này khớp với các định lý tích phân. Nếu 
 
 Có phải mỗi trường có rot bằng không là một gradient? Có phải mỗi trường có độ phân kỳ bằng không là một rot? Trên một tập lồi, cả hai câu trả lời đều là có. Với rot, đó là @thm:poincare-lemma của Chương 12: một trường thuộc lớp $C^1$ với $\operatorname{curl} \mathbf{F} = \mathbf{0}$ trên một tập mở hình sao, chẳng hạn một tập lồi, là một gradient. Với độ phân kỳ, ta chứng minh điều đó trên một hình hộp. Một trường $\mathbf{A}$ với $\operatorname{curl} \mathbf{A} = \mathbf{G}$ là một **thế vectơ** của $\mathbf{G}$.
 
-::: proposition prop:sg-vector-potential (Một thế vectơ trên một hình hộp)
+::: proposition prop:sg-vector-potential (Một thế vectơ trên một hình hộp) {lean="none: chứng minh cần lấy đạo hàm dưới dấu tích phân theo từng tọa độ, và chứng minh này dài"}
 Cho $U$ là một hình hộp mở, cho $\mathbf{G} = (G_1, G_2, G_3)$ thuộc lớp $C^2$ trên $U$ với $\operatorname{div} \mathbf{G} = 0$, và cho $(x_0, y_0, z_0)$ là một điểm của $U$. Định nghĩa $\mathbf{A} = (A_1, A_2, 0)$ bởi
 $$ A_1 = \int_{z_0}^{z} G_2(x, y, t) \, dt - \int_{y_0}^{y} G_3(x, s, z_0) \, ds , \qquad A_2 = -\int_{z_0}^{z} G_1(x, y, t) \, dt . $$
 Khi đó $\operatorname{curl} \mathbf{A} = \mathbf{G}$ trên $U$.

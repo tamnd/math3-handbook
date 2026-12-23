@@ -22,7 +22,7 @@ Let $F^q(x) \ge x + p$. Since $F^q$ increases and commutes with the integer tran
 ::: theorem thm:rotn-rational (Rational rotation numbers)
 Let $f$ be a circle homeomorphism and $p/q$ a fraction in lowest terms.
 
-1. $\rho(f) = p/q$ modulo $1$ if and only if $f$ has a periodic point of prime period $q$. Then, for the lift $F$ with $\rho(F) = p/q$, the point $x$ is periodic exactly when $F^q(x) = x + p$.
+1. If $\rho(f) = p/q$ modulo $1$, then $f$ has a periodic point of prime period $q$, and for the lift $F$ with $\rho(F) = p/q$ the point $x$ is periodic exactly when $F^q(x) = x + p$. Conversely, if $f$ has a periodic point of prime period $q$, then $\rho(f) = k/q$ modulo $1$ for some integer $k$ coprime to $q$.
 2. If $\rho(f) = p/q$, every periodic point of $f$ has the prime period $q$.
 3. If $\rho(f)$ is irrational, $f$ has no periodic points.
 :::

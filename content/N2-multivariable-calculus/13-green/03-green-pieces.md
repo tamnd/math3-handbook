@@ -4,7 +4,7 @@ title: Regions cut into pieces
 
 Many regions are not elementary, but we can cut them into finitely many elementary pieces. An L-shaped region is the union of two rectangles, and an annulus is the union of four quarters.
 
-::: proposition prop:green-pieces (Green's theorem for a region cut into pieces)
+::: proposition prop:green-pieces (Green's theorem for a region cut into pieces) {lean="none: the proof needs Green's theorem for an elementary region, which this library has not stated yet"}
 Let $D$ be a closed and bounded set whose boundary is the union of finitely many piecewise $C^1$ closed curves that do not meet. Suppose that $D = D_1 \cup \dots \cup D_k$, where each $D_i$ is an elementary region and two pieces meet at most in finitely many piecewise $C^1$ curves of their boundaries. Let $\mathbf{F} = (P, Q)$ be of class $C^1$ on an open set that contains $D$. Then
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::

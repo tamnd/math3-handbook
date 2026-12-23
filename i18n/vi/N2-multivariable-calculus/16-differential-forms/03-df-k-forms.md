@@ -1,7 +1,7 @@
 ---
 title: Dạng bậc cao
 source: content/N2-multivariable-calculus/16-differential-forms/03-df-k-forms.md
-source_hash: "a592f3ad"
+source_hash: "620c310e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,13 +35,13 @@ Có $\binom{n}{k}$ danh sách tăng có độ dài $k$, nên một $k$-dạng tr
 
 Ký hiệu $\wedge$ trong $dx \wedge dy$ là một phép nhân các dạng. Với các chỉ số $j_1, \dots, j_k$ theo thứ tự bất kỳ, cho $dx_{j_1} \wedge \dots \wedge dx_{j_k}$ được xác định bởi @eq:df-dx-list với các hàng $j_1, \dots, j_k$ theo đúng thứ tự này. Nếu hai chỉ số bằng nhau, ma trận có hai hàng bằng nhau và dạng bằng 0. Nếu không, sắp xếp các hàng theo thứ tự tăng; mỗi lần đổi chỗ hai hàng làm đổi dấu. Vậy $dx_{j_1} \wedge \dots \wedge dx_{j_k} = \pm dx_I$, trong đó $I$ là danh sách đã sắp xếp.
 
-::: definition def:wedge-product (Tích ngoài)
+::: definition def:wedge-product (Tích ngoài) {lean="none: Mathlib chỉ có tích ngoài cho các ánh xạ thay phiên không có tôpô, nhưng không có tích ngoài cho các ánh xạ thay phiên liên tục"}
 Cho $\alpha = \sum_I a_I \, dx_I$ là một $k$-dạng và $\beta = \sum_J b_J \, dx_J$ là một $l$-dạng trên $U$. **Tích ngoài** của chúng là $(k + l)$-dạng
 $$ \alpha \wedge \beta = \sum_{I} \sum_{J} a_I b_J \; dx_{i_1} \wedge \dots \wedge dx_{i_k} \wedge dx_{j_1} \wedge \dots \wedge dx_{j_l} . $$ {#eq:df-wedge}
 Với một hàm $f$, $f \wedge \beta = f \beta$.
 :::
 
-::: proposition prop:df-wedge-rules (Các quy tắc của tích ngoài)
+::: proposition prop:df-wedge-rules (Các quy tắc của tích ngoài) {lean="none: phát biểu dùng tích ngoài của các dạng vi phân, mà thư viện này chưa định nghĩa"}
 Cho $\alpha$ là một $k$-dạng, $\beta$ là một $l$-dạng và $\gamma$ là một $m$-dạng trên $U$.
 
 1. Tích tuyến tính theo từng thừa số, và $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.

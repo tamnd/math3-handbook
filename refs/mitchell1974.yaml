@@ -1,0 +1,12 @@
+key: mitchell1974
+type: article
+authors: [B. F. Mitchell, V. F. Dem'yanov, V. N. Malozemov]
+title: Finding the point of a polyhedron closest to the origin
+journal: SIAM Journal on Control
+volume: 12
+number: 1
+year: 1974
+pages: 19-26
+doi: 10.1137/0312003
+open: false
+note: Gives an iteration that moves weight from the worst vertex in use to the best vertex, and proves that it converges to the nearest point.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/04-series-at-work/solutions.md
-source_hash: "d1f0648d"
+source_hash: "11e039ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ Vậy các hệ số của $z$ khả tổng, và $z$ là tổng của chuỗi c�
 :::
 
 ::: solution exr:fwrk-counts-compute
-1. Các số đếm là $501$ và $500002$. Phép kiểm tra bằng số nguyên của Mục 4.4 đếm các $n$ mà $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ là số chẵn, với một căn bậc hai nguyên chính xác, và cho cùng các số đó.
+1. Các số đếm là $501$ và $500002$. Phép kiểm tra bằng số nguyên đếm các $n$ mà $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ là số chẵn, với một căn bậc hai nguyên chính xác, và cho cùng các số đó.
 2. Các độ lệch là $0.0147186$, $0.0016944$, $0.000264698$, $3.17697 \cdot 10^{-5}$ và $3.76123 \cdot 10^{-6}$. Các giá trị của $N D_N / \log N$ là $0.3196$, $0.2453$, $0.2874$, $0.2759$ và $0.2722$. Chúng vẫn bị chặn: với $\sqrt2$, có liên phân số $[1; 2, 2, \dots]$, độ lệch có cấp $\log N / N$ [@kuipers1974, Chapter 2].
 :::
 

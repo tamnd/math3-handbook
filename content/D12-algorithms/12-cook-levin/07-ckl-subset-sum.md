@@ -16,7 +16,7 @@ All other digits are 0. In each place at most five numbers have the digit 1: two
 The numbers for $C_1 = (x_1 \vee \neg x_2 \vee x_3)$ and $C_2 = (\neg x_1 \vee x_2 \vee x_3)$, one digit for each variable and each clause. The highlighted rows, for $x_1 = x_2 = 1$ and $x_3 = 0$, together with all four slack numbers, sum to the target 11133.
 :::
 
-::: theorem thm:ckl-subset-sum (Subset sum is NP-complete)
+::: theorem thm:ckl-subset-sum (Subset sum is NP-complete) {lean="none: the proof is a reduction from 3-SAT with numbers written digit by digit, and it is long"}
 $\varphi$ is satisfiable if and only if some of the numbers above sum to $t$. So SUBSET-SUM is NP-complete.
 :::
 
@@ -71,7 +71,7 @@ The other problems of this chapter stay NP-complete when all numbers in them are
 
 The **partition problem** asks whether positive integers $a_1, \dots, a_k$ can be split into two sets with equal sums.
 
-::: corollary cor:ckl-knapsack-partition (Knapsack and partition)
+::: corollary cor:ckl-knapsack-partition (Knapsack and partition) {lean="none: the proof needs the NP-completeness of subset sum, which this library has not stated yet"}
 The decision form of the [[knapsack-problem|knapsack problem]] (@def:dyp-knapsack), "is there a feasible set of value at least $V$?", and PARTITION are NP-complete.
 :::
 

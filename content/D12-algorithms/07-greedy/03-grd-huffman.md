@@ -74,7 +74,7 @@ Ties may be broken in any way. Different ties give different trees, but all of t
 
 The proof has the two parts of @sec:grd-greedy. An exchange argument shows that the first merge is safe. The rest is a smaller problem of the same kind.
 
-::: lemma lem:grd-siblings (Two rare letters are siblings)
+::: lemma lem:grd-siblings (Two rare letters are siblings) {lean="none: the statement uses optimal prefix codes as binary trees, which this library has not stated yet"}
 Let $x$ and $y$ be two letters of least frequency. Some optimal prefix code has the code words of $x$ and $y$ as two leaves with the same parent, at the largest depth of the tree.
 :::
 
@@ -82,7 +82,7 @@ Let $x$ and $y$ be two letters of least frequency. Some optimal prefix code has 
 Take an optimal tree $T$. It is full, as we showed above. Let $a$ be a leaf of largest depth. Its parent has a second child $b$, and $b$ is a leaf, since a child of $b$ would be deeper than $a$. After a change of the names $a$ and $b$ we may assume that $y \ne a$. Swap $x$ with $a$. The cost changes by $(f_a - f_x)(\ell_x - \ell_a)$, where $\ell$ is the depth in $T$. The first factor is at least 0, as $f_x$ is least, and the second factor is at most 0, as $a$ is deepest. So the cost does not grow. Swap $y$ with $b$ in the same way. The new tree is optimal, and $x$ and $y$ are siblings at the largest depth.
 :::
 
-::: theorem thm:grd-huffman (Huffman codes are optimal)
+::: theorem thm:grd-huffman (Huffman codes are optimal) {lean="none: the proof needs the two rare letters of an optimal code, which this library has not stated yet"}
 For $n \ge 2$ letters, @alg:grd-huffman gives a prefix code of least cost.
 :::
 

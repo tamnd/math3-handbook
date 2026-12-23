@@ -1,7 +1,7 @@
 ---
 title: "Thành phần liên thông mạnh"
 source: content/D12-algorithms/06-graph-algorithms/04-gra-strong.md
-source_hash: "d06b57ff"
+source_hash: "5130039e"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ func (g *Digraph) Kosaraju() (comp []int, k int) {
 }
 ```
 
-::: theorem thm:gra-kosaraju-sharir (Kosaraju và Sharir)
+::: theorem thm:gra-kosaraju-sharir (Kosaraju và Sharir) {lean="none: chứng minh cần các thời điểm kết thúc của một lần tìm kiếm theo chiều sâu, mà thư viện này chưa phát biểu"}
 Các lần tìm kiếm ở dòng 4 tìm ra đúng các thành phần liên thông mạnh của $G$. Các số $0, 1, \dots, k - 1$ mà dòng 5 gán là một thứ tự tôpô của đồ thị thành phần: mỗi cung của $G$ giữa hai thành phần đi tới một số lớn hơn. Thuật toán mất $O(n + m)$ bước.
 :::
 

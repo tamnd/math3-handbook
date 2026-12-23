@@ -41,7 +41,7 @@ Is the factor $\alpha(n)$ needed, or can a better analysis remove it? The answer
 
 A pointer algorithm keeps the sets in nodes that point to other nodes. Each element has a node, and a find must follow pointers from the node of the element to the node of the name of its set. The forests of this chapter are pointer algorithms. Tarjan's theorem needs a condition called separability, which roughly says that the nodes of different sets do not point to each other. All the forests of this chapter satisfy it.
 
-::: theorem thm:dsu-lower-bound (Lower bounds for disjoint sets)
+::: theorem thm:dsu-lower-bound (Lower bounds for disjoint sets) {lean="none: this library has no separable pointer algorithms and no cell probe model yet"}
 1. Each separable pointer algorithm for the disjoint-set problem needs $\Omega(m \, \alpha(m, n))$ steps for some sequence of $n - 1$ unions and $m \geq n$ finds on $n$ elements [@tarjan1979].
 2. In the cell probe model with cells of $\log_2 n$ bits, each disjoint-set structure needs $\Omega(m \, \alpha(m, n))$ cell probes for some sequence of $m \geq n$ operations on $n$ elements [@fredman1989].
 :::

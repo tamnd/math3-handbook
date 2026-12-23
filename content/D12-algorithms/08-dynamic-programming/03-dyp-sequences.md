@@ -37,7 +37,7 @@ Input: a sequence $a_1, \dots, a_n$ of numbers.
 
 The array $T$ holds the tops of the piles of @alg:patience-sorting. The proposition below reads them as a table of a dynamic program.
 
-::: proposition prop:dyp-lis-patience (The tops are the least ends)
+::: proposition prop:dyp-lis-patience (The tops are the least ends) {lean="none: this library has not stated patience sorting yet"}
 After step $j$ of @alg:dyp-lis, for each $k \le L$, the entry $T[k]$ is the least last term of an increasing subsequence of length $k$ in $a_1, \dots, a_j$, and no increasing subsequence of length $L + 1$ exists. So $T[1] < T[2] < \dots < T[L]$, and the output $L$ is the length of a longest increasing subsequence.
 :::
 

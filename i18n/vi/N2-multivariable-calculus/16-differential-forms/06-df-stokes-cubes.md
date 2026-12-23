@@ -1,7 +1,7 @@
 ---
 title: Định lý Stokes cho các hình lập phương
 source: content/N2-multivariable-calculus/16-differential-forms/06-df-stokes-cubes.md
-source_hash: "0feab0e4"
+source_hash: "a8ac92b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hình vuông đơn vị $I^2$ và bốn mặt của nó. Mặt $(i, \alpha)$ c�
 
 ## Định lý
 
-::: theorem thm:stokes-cube (Định lý Stokes cho các hình lập phương)
+::: theorem thm:stokes-cube (Định lý Stokes cho các hình lập phương) {lean="none: phát biểu dùng biên của một lập phương kỳ dị, mà thư viện này chưa định nghĩa"}
 Cho $k \ge 1$, cho $\omega$ là một $(k - 1)$-dạng thuộc lớp $C^1$ trên $U$, và cho $c$ là một $k$-lập phương kỳ dị trong $U$. Khi đó
 $$ \int_c d\omega = \int_{\partial c} \omega . $$ {#eq:df-stokes-cube}
 :::

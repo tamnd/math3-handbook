@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:fejr-good-kernels
 1. $K_n \ge 0$ and $\frac{1}{2\pi} (n + 1) \frac{2\pi}{n + 1} = 1$, so properties 1 and 2 hold with $A = 1$. For a given $\delta$, $K_n = 0$ on $\delta \le |t| \le \pi$ once $\frac{2\pi}{n + 1} < \delta$. The convolution $K_n * f(\theta)$ is the mean of $f$ over $[\theta - \frac{2\pi}{n+1}, \theta]$, which is not a trigonometric polynomial in general.
 2. If $K_n \ge 0$, then $|K_n| = K_n$ and the mean of $|K_n|$ is $1$.
-3. Property 3. The mean of $|1 + 2 \cos nt|$ over $\delta \le |t| \le \pi$ does not tend to $0$: with $u = nt$ it tends to $\frac{\pi - \delta}{\pi}$ times the mean of $|1 + 2 \cos u|$ over a period.
+3. Property 3. The integral of $|1 + 2 \cos nt|$ over $\delta \le |t| \le \pi$ does not tend to $0$: with $u = nt$ it tends to $2(\pi - \delta)$ times the mean of $|1 + 2 \cos u|$ over a period.
 :::
 
 ::: answer chk:fejr-fejer

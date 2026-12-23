@@ -1,7 +1,7 @@
 ---
 title: So sánh các ước lượng
 source: content/P2-statistics/03-point-estimation/08-pest-comparison.md
-source_hash: "fb86adf1"
+source_hash: "490440b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Hiệu quả tương đối $4 f(0)^2 \sigma^2$ của trung vị so với trung 
 
 ## Hiệu quả hay bền vững
 
-Trung bình là ước lượng không chệch tốt nhất của tâm một phân phối chuẩn (@ex:pest-umvu-cases). Nó mất khoảng một phần ba thông tin với phân phối chuẩn, nhưng nó bền vững. Một giá trị bất thường có thể đẩy trung bình đi xa tùy ý, nhưng nó chỉ đẩy trung vị tới nhiều nhất một quan sát kế bên. Khi đuôi nặng, hoặc một vài giá trị có thể sai, trung vị thắng. [[trimmed-mean|Trung bình cắt tỉa]] của Chương 1 (@def:desc-trimmed-mean) nằm giữa hai ước lượng này.
+Trung bình là ước lượng không chệch tốt nhất của tâm một phân phối chuẩn (@ex:pest-umvu-cases). Trung vị mất khoảng một phần ba thông tin với phân phối chuẩn, nhưng nó bền vững. Một giá trị bất thường có thể đẩy trung bình đi xa tùy ý, nhưng nó chỉ đẩy trung vị tới nhiều nhất một quan sát kế bên. Khi đuôi nặng, hoặc một vài giá trị có thể sai, trung vị thắng. [[trimmed-mean|Trung bình cắt tỉa]] của Chương 1 (@def:desc-trimmed-mean) nằm giữa hai ước lượng này.
 
 Lựa chọn phụ thuộc vào điều ta tin về dữ liệu, và đó lại là câu hỏi về mô hình (@pit:pest-model-assumption). P7 nghiên cứu những ước lượng giữ hiệu quả trên cả một dải mô hình.
 

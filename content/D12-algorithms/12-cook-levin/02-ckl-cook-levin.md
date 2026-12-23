@@ -36,7 +36,7 @@ For a cell $j$ of row $i + 1$, the **window** is the cells $j - 1$, $j$, $j + 1$
 ::: lean def:ckl-window
 :::
 
-::: lemma lem:ckl-windows (Windows fix the next row)
+::: lemma lem:ckl-windows (Windows fix the next row) {lean="none: the proof checks each window against the step of the machine, and it is long"}
 Let row $i$ be a configuration of $M$ with the head at a cell $h \le T - 1$. A row of $T + 1$ symbols is the successor configuration of row $i$ if and only if all its windows with row $i$ are legal.
 :::
 
@@ -54,7 +54,7 @@ In the Go package the function `next` computes $\nu(a, b, c)$ from the rules of 
 
 ## The theorem
 
-::: theorem thm:ckl-cook-levin (Cook-Levin)
+::: theorem thm:ckl-cook-levin (Cook-Levin) {lean="none: the proof needs the lemma that the windows fix the next row, which this library has not stated yet"}
 CNF-SAT is NP-complete.
 :::
 

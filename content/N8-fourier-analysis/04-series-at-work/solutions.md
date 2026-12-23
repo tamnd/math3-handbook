@@ -134,7 +134,7 @@ So the coefficients of $z$ are summable, and $z$ is the sum of its series by @th
 :::
 
 ::: solution exr:fwrk-counts-compute
-1. The counts are $501$ and $500002$. The integer test of Section 4.4 counts the $n$ for which $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ is even, with an exact integer square root, and gives the same numbers.
+1. The counts are $501$ and $500002$. The integer test counts the $n$ for which $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ is even, with an exact integer square root, and gives the same numbers.
 2. The discrepancies are $0.0147186$, $0.0016944$, $0.000264698$, $3.17697 \cdot 10^{-5}$ and $3.76123 \cdot 10^{-6}$. The values of $N D_N / \log N$ are $0.3196$, $0.2453$, $0.2874$, $0.2759$ and $0.2722$. They stay bounded: for $\sqrt2$, with the continued fraction $[1; 2, 2, \dots]$, the discrepancy is of order $\log N / N$ [@kuipers1974, Chapter 2].
 :::
 

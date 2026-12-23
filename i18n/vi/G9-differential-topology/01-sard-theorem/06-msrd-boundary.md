@@ -1,14 +1,14 @@
 ---
 title: "Giá trị chính quy và biên"
 source: content/G9-differential-topology/01-sard-theorem/06-msrd-boundary.md
-source_hash: "9a8e9af3"
+source_hash: "e2cd6944"
 translator: agent
 reviewed_by: ""
 ---
 
 Từ đây trở đi mọi ánh xạ đều trơn, và định lý Sard ở dạng của G4 là đủ (@thm:pou-sard).
 
-::: corollary cor:msrd-dense (Các giá trị chính quy trù mật)
+::: corollary cor:msrd-dense (Các giá trị chính quy trù mật) {lean="none: Mathlib không có giá trị chính quy của ánh xạ giữa các đa tạp"}
 Cho $N$ là một đa tạp trơn, và cho $f_j \colon M_j \to N$ với $j = 1, 2, \dots$ là đếm được các ánh xạ trơn từ các đa tạp trơn. Tập các điểm của $N$ là giá trị chính quy của mọi $f_j$ trù mật trong $N$, và các điểm còn lại có độ đo không. Nếu một ánh xạ $f \colon M \to N$ là [[proper-map|ánh xạ riêng]] thì tập các giá trị chính quy của nó còn là tập mở.
 :::
 
@@ -22,7 +22,7 @@ Nếu $M$ compact thì mọi ánh xạ đều là ánh xạ riêng. Nếu $f$ kh
 
 Cho $X$ là một đa tạp trơn $m$ chiều có biên và $f \colon X \to N$ là một ánh xạ trơn vào một đa tạp $n$ chiều không có biên. Trong một bản đồ ở gần một điểm biên, $f$ là thu hẹp lên nửa không gian $\mathbb{H}^m$ của một ánh xạ trơn trên một tập mở của $\mathbb{R}^m$ (@def:smf-half-space). Ánh xạ $\partial f$ là thu hẹp của $f$ lên $\partial X$, một đa tạp có số chiều $m - 1$ (@thm:smf-boundary-manifold; với $m = 1$ đây là một tập rời rạc). Một giá trị $c$ là chính quy đối với $f$ nếu $df_p$ là toàn ánh với mỗi $p \in f^{-1}(c)$, kể cả khi $p \in \partial X$.
 
-::: theorem thm:msrd-preimage-boundary (Nghịch ảnh có biên)
+::: theorem thm:msrd-preimage-boundary (Nghịch ảnh có biên) {lean="none: Mathlib không có định lý nào về nghịch ảnh của giá trị chính quy"}
 Cho $c \in N$ là một giá trị chính quy của $f$ và của $\partial f$. Khi đó $S = f^{-1}(c)$ là tập rỗng hoặc là một đa tạp trơn có biên có số chiều $m - n$. Nó là một tập con đóng của $X$, và $\partial S = S \cap \partial X$.
 :::
 
@@ -44,7 +44,7 @@ Cho $X = \mathbb{H}^2$ là nửa mặt phẳng $y \geq 0$, và đặt $f(x, y) =
 
 Áp dụng @cor:msrd-dense cho $f$ trên phần trong của $X$ và cho $\partial f$, ta thấy hầu hết mọi $c \in N$ thỏa mãn cả hai điều kiện. Các Chương 2 đến 4 dùng định lý theo cách này.
 
-::: proposition prop:msrd-sublevel (Các tập mức dưới)
+::: proposition prop:msrd-sublevel (Các tập mức dưới) {lean="none: Mathlib không có định lý nào về nghịch ảnh của giá trị chính quy"}
 Cho $M$ là một đa tạp trơn $n$ chiều không có biên với $n \geq 1$, và cho $c$ là một giá trị chính quy của một hàm trơn $f \colon M \to \mathbb{R}$. Khi đó $M_c = \{ p \in M : f(p) \leq c \}$ là tập rỗng hoặc là một đa tạp trơn $n$ chiều có biên, và $\partial M_c = f^{-1}(c)$.
 :::
 

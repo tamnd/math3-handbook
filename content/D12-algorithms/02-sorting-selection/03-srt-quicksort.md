@@ -14,7 +14,7 @@ Merge sort splits the array in the middle without looking at the keys, sorts the
 5. exchange $a_{i+1}$ and $a_{hi}$, and return $q = i + 1$
 :::
 
-::: lemma lem:srt-partition (Partition)
+::: lemma lem:srt-partition (Partition) {lean="none: this library has not stated the partition step as a program on an array with a count of its comparisons"}
 @alg:srt-partition permutes $a_{lo}, \dots, a_{hi}$ with exactly $hi - lo$ comparisons, and it returns a position $q$ with
 $$
 a_k \le a_q \text{ for } lo \le k < q, \qquad a_q = x, \qquad a_k > a_q \text{ for } q < k \le hi .

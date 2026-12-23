@@ -14,7 +14,7 @@ Mục 5.4 đã tìm ba số hạng lập thành cấp số cộng trong một t�
 
 ## D17 Lý thuyết Ramsey
 
-Mục 8.6 đã dựng tường minh các đồ thị Ramsey, và Mục 10.1 đã đếm các tam giác đơn sắc. D17 nghiên cứu các số Ramsey tăng nhanh đến đâu. Cột mốc của nó là cận $(4 - \varepsilon)^k$ của Campos, Griffiths, Morris và Sahasrabudhe cho số Ramsey chéo.
+Mục 8.6 đã dựng tường minh các đồ thị Ramsey, và Mục 10.1 đã đếm các tam giác đơn sắc. D17 nghiên cứu các số Ramsey tăng nhanh đến đâu. Cột mốc của nó là cận $(4 - \varepsilon)^k$ của Campos, Griffiths, Morris và Sahasrabudhe cho số Ramsey đường chéo.
 
 ## D18 Đồ thị ngẫu nhiên
 
@@ -30,7 +30,7 @@ Mục 3.8 đã đếm các khoảng cách đơn vị, và Chương 9 đã dùng 
 
 ## D10 Lý thuyết đồ thị cấu trúc
 
-Cuốn sách này hỏi bao nhiêu cạnh thì buộc phải có một đồ thị con. D10 hỏi một đồ thị trông như thế nào nếu nó tránh một minor hoặc một đồ thị con cảm sinh. Các phân rã cây thay chỗ cho các phân hoạch chính quy. Nó cũng cần G5.
+Cuốn sách này hỏi bao nhiêu cạnh thì buộc phải có một đồ thị con. D10 hỏi một đồ thị trông như thế nào nếu nó tránh một minor hoặc một đồ thị con cảm sinh. Các phân tích cây thay chỗ cho các phân hoạch chính quy. Nó cũng cần G5.
 
 ## F19 Tính ổn định và tân ổn định, và X13 Toán học và học máy
 
@@ -44,7 +44,7 @@ Mục 7.7 và 7.8 đã dùng bốn quy tắc của entropy, và P5 xây dựng l
 
 Bốn cuốn sách bao quát phần lớn nội dung của cuốn này, mỗi cuốn có thứ tự và phong cách riêng.
 
-- B. Bollobás, *Combinatorics*, trình bày các hệ tập hợp, bóng, các họ giao nhau và siêu đồ thị. Hãy đọc nó song song với Chương 6 và 7.
+- B. Bollobás, *Combinatorics*, trình bày các hệ tập, bóng, các họ giao nhau và siêu đồ thị. Hãy đọc nó song song với Chương 6 và 7.
 - S. Jukna, *Extremal Combinatorics*, có các chương ngắn về nhiều phương pháp, với các ứng dụng trong khoa học máy tính. Cuốn này hợp để đọc cùng Chương 6 đến 9.
 - L. Lovász, *Large Networks and Graph Limits*, là tài liệu tham khảo chuẩn cho Chương 11. Nó cũng có phần đại số đứng sau Chương 10.
 - Y. Zhao, *Graph Theory and Additive Combinatorics*, bao quát Chương 1 đến 5 và 11, rồi đi tới tổ hợp cộng tính. Nó là một chiếc cầu tốt tới D8.

@@ -15,7 +15,7 @@ A circle, the boundary of a rectangle and the boundary of a convex polygon are s
 
 It seems clear that a simple closed curve cuts the plane into an inside and an outside. For a general continuous curve this is a hard theorem.
 
-::: theorem thm:jordan-curve (Jordan curve theorem)
+::: theorem thm:jordan-curve (Jordan curve theorem) {lean="none: Mathlib has no Jordan curve theorem"}
 Let $C$ be the trace of a simple closed curve in $\mathbb{R}^2$. Then $\mathbb{R}^2 \setminus C$ is the union of two disjoint open sets that are path connected, the [inside]{.idx} of $C$, which is bounded, and the [outside]{.idx} of $C$, which is not bounded. The curve $C$ is the boundary of each of them.
 :::
 
@@ -23,7 +23,7 @@ We do not prove the **Jordan curve theorem**.
 
 In the general form of Green's theorem, the region $D$ is the inside of a curve together with the curve, and $\partial D$ is the curve run with $D$ on its left. Equivalently, the winding number of $\partial D$ around each point inside is $+1$ (@def:winding-number). A region can also have holes, each of them the inside of another simple closed curve.
 
-::: theorem thm:green-general (Green's theorem)
+::: theorem thm:green-general (Green's theorem) {lean="none: the proof needs the Jordan curve theorem and Green's theorem for an elementary region, which this library has not stated yet"}
 Let $C_0, C_1, \dots, C_k$ be piecewise $C^1$ simple closed curves that do not meet, such that $C_1, \dots, C_k$ lie inside $C_0$ and each $C_i$ with $i \ge 1$ lies outside the other curves $C_j$ with $j \ge 1$. Let $D$ be the set of points that lie on $C_0$ or inside it, and do not lie inside any $C_i$ with $i \ge 1$. Let $\mathbf{F} = (P, Q)$ be of class $C^1$ on an open set that contains $D$. Then
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA , $$
 where $\partial D$ consists of $C_0$ run counterclockwise and of $C_1, \dots, C_k$ run clockwise.
@@ -39,7 +39,7 @@ A short computation gives
 $$ \frac{\partial}{\partial x} \frac{x}{x^2 + y^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = \frac{\partial}{\partial y} \frac{-y}{x^2 + y^2} , $$
 so $\operatorname{curl} \mathbf{A} = 0$. On the circle $C_r$ of radius $r$, run counterclockwise as $(r\cos t, r\sin t)$, we get $\mathbf{A} \cdot d\mathbf{r} = (\sin^2 t + \cos^2 t) \, dt$, so $\int_{C_r} \mathbf{A} \cdot d\mathbf{r} = 2\pi$. This does not contradict Green's theorem for the disc, because $\mathbf{A}$ is not defined at the centre. It is the reason why $\mathbf{A}$ is not a gradient field (@prop:angle-form-not-exact).
 
-::: proposition prop:green-angle-field (Line integrals of the angle field)
+::: proposition prop:green-angle-field (Line integrals of the angle field) {lean="none: the proof needs Green's theorem in general and the Jordan curve theorem, which this library has not stated yet"}
 Let $C$ be a piecewise $C^1$ simple closed curve that does not pass through the origin, run counterclockwise. Then $\int_C \mathbf{A} \cdot d\mathbf{r} = 0$ if the origin lies outside $C$, and $\int_C \mathbf{A} \cdot d\mathbf{r} = 2\pi$ if the origin lies inside $C$.
 :::
 

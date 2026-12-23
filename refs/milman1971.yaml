@@ -1,0 +1,12 @@
+key: milman1971
+type: article
+authors: [Vitali D. Milman]
+title: New proof of the theorem of A. Dvoretzky on intersections of convex bodies
+journal: Functional Analysis and Its Applications
+volume: 5
+number: 4
+year: 1971
+pages: 288-295
+doi: 10.1007/BF01086740
+open: false
+note: English translation of a paper in Russian. Milman uses Lévy's concentration on the sphere to find sections of convex bodies that are almost ellipsoids.

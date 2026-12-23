@@ -21,7 +21,7 @@ A disc, a triangle, a rectangle and the region between the graphs of $y = x^2$ a
 The region $D$ between $y = x^2$ and $y = x$ for $0 \le x \le 1$, described in two ways. On the left it is the region between the graphs of $\varphi_1(x) = x^2$ and $\varphi_2(x) = x$, cut by vertical strips. On the right it is the region between the graphs of $\psi_1(y) = y$ and $\psi_2(y) = \sqrt{y}$ over the $y$-axis, cut by horizontal strips. In both pictures the boundary runs counterclockwise.
 :::
 
-::: theorem thm:green-elementary (Green's theorem for an elementary region)
+::: theorem thm:green-elementary (Green's theorem for an elementary region) {lean="none: the proof needs line integrals over the graphs that bound an elementary region, and it is long"}
 Let $D$ be an elementary region, let $U$ be an open set that contains $D$, and let $\mathbf{F} = (P, Q)$ be a vector field of class $C^1$ on $U$. Then
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::
