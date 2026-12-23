@@ -6,7 +6,7 @@ title: Notes
 
 Schreier proved that subgroups of free groups are free [@schreier1927], and Kurosh found the subgroups of free products [@kurosh1934]. Higman, Neumann and Neumann introduced the extensions that carry their initials, to embed groups in groups with a prescribed property [@higmanneumann1949]. The lemma of Britton comes from his work on the word problem [@britton1963]. Stallings proved his theorem on ends first for torsion-free groups [@stallings1968] and then in general [@stallings1971].
 
-Serre gave a course on trees and amalgams at the Collège de France in 1968/69, and the book *Trees* grew out of it [@serre1980]. In the introduction of the French edition of 1977 he writes that the final form of the definitions and theorems for the general case of Sections 6.4 and 6.5, and the proofs, are due to Bass. The book also studies property FA. A later paper of Bass gives the theory with coverings of graphs of groups [@bass1993].
+Serre gave a course on trees and amalgams at the Collège de France in 1968/69, and the book *Trees* grew out of it [@serre1980]. Sections 6.4 and 6.5 treat the general case. In the introduction of the French edition of 1977 Serre writes that its definitions and theorems in their final form, and the proofs, are due to Bass. The book also studies property FA. A later paper of Bass gives the theory with coverings of graphs of groups [@bass1993].
 
 ## Where it goes
 
