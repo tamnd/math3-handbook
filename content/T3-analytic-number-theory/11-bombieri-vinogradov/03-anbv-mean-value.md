@@ -32,8 +32,9 @@ The three terms of the theorem for $x = 10^6$ against $Q$, both axes logarithmic
 The proof has the pattern of @thm:anex-vinogradov. There we had one additive character $e(n\alpha)$, and the denominator $q$ of $\frac aq$ gave the saving. Here the saving comes from the number of characters.
 
 ::: proof
-Let $S(x, Q)$ be the left side and $L = \log 4x$, so that $L = O(\log x)$. All constants below are absolute. We use three bounds from the proof of @thm:anex-vinogradov. They hold for $1 \le t \le 2x$:
+Let $S(x, Q)$ be the left side and $L = \log 4x$, so that $L = O(\log x)$. All constants below are absolute. We use three bounds for $1 \le t \le 2x$:
 $$ \sum_{n \le t} \Lambda(n) \le 4t , \qquad \sum_{n \le t} \Lambda(n)^2 \le 4tL , \qquad \sum_{k \le t} \tau(k)^2 \le t (1 + \log t)^3 \le 8 t L^3 . $$ {#eq:anbv-three-bounds}
+The first is @thm:cheb-bounds, and the second follows from it, since $\Lambda(n) \le L$. For the third let $\tau_4(k)$ be the number of ways to write $k$ as an ordered product of four factors. Then $\tau^2 \le \tau_4$ at prime powers, so everywhere, and $\sum_{k \le t} \tau_4(k) \le \sum_{a, b, c \le t} \frac{t}{abc}$.
 
 *Step 1: large $Q$.* Let $Q > \sqrt x$. In @thm:anls-bilinear we take $M = 1$, $a_1 = 1$, $N = \lfloor x \rfloor$ and $b_n = \Lambda(n)$. Then $A = 1$ and $B^2 \le 4xL$, so $S(x, Q) = O\big( \sqrt{1 + Q^2} \, \sqrt{x + Q^2} \, \sqrt{xL} \, L \big) = O\big( x^{1/2} Q^2 L^{3/2} \big)$. From now on let $Q \le \sqrt x$. The term with $r = 1$ is $\max_{y \le x} \psi(y) \le 4x$, and we take $1 < r \le Q$.
 
