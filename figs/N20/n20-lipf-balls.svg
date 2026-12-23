@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.07pt" height="169.4pt" viewBox="0 0 345.07 169.4">
 <!-- figure n20-lipf-balls from figs/N20/n20-lipf-balls.py, function draw; fig:lipf-balls -->
-<metadata id="m3-figure">{"name": "n20-lipf-balls", "source": "figs/N20/n20-lipf-balls.py", "function": "draw", "labels": ["fig:lipf-balls"], "sha256": "dbd18d09ef17307e6bbf32f710ad7eee604e06bdeb7cb34c6f79f5e41d328cd3", "alt": "Two panels. (a) Three circles of equal radius around the corners of an equilateral triangle. They meet in one point, the center of the triangle. (b) Three circles of the same radius around the corners of a triangle with a right angle. The region common to all three discs is shaded, and a dot in it is the midpoint of the longest side."}</metadata>
+<metadata id="m3-figure">{"name": "n20-lipf-balls", "source": "figs/N20/n20-lipf-balls.py", "function": "draw", "labels": ["fig:lipf-balls"], "sha256": "25cd570574de02b498222de8d404153999bb28c6b89a30f59763c6fe754d6976", "alt": "Two panels. (a) Three circles of equal radius around the corners of an equilateral triangle. They meet in one point, the center of the triangle. (b) Three circles of the same radius around the corners of a triangle with a right angle. The region common to all three discs is shaded, and a dot in it is the midpoint of the longest side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -71,7 +71,7 @@
 <use xlink:href="#glyph-1-2" x="81.018" y="40.315"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-0-1" x="85.108" y="81.469"/>
+<use xlink:href="#glyph-0-1" x="88.3" y="80.791"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="75.945" y="161.687"/>
@@ -92,10 +92,10 @@
 <path fill="#1f2328" d="M 238.91 58.87 C 238.91 57.83 238.07 56.98 237.03 56.98 C 235.98 56.98 235.14 57.83 235.14 58.87 C 235.14 59.91 235.98 60.75 237.03 60.75 C 238.07 60.75 238.91 59.91 238.91 58.87 Z M 238.91 58.87 "/>
 <path fill="#1f2328" d="M 270.76 75.59 C 270.76 74.27 269.7 73.21 268.38 73.21 C 267.06 73.21 266 74.27 266 75.59 C 266 76.91 267.06 77.97 268.38 77.97 C 269.7 77.97 270.76 76.91 270.76 75.59 Z M 270.76 75.59 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="226.551" y="99.477"/>
+<use xlink:href="#glyph-0-2" x="224.122" y="93.229"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="230.518" y="101.353"/>
+<use xlink:href="#glyph-1-0" x="228.089" y="95.106"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="302.975" y="99.477"/>
@@ -104,10 +104,10 @@
 <use xlink:href="#glyph-1-1" x="306.942" y="101.353"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="226.551" y="53.537"/>
+<use xlink:href="#glyph-0-2" x="224.122" y="59.785"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="230.518" y="55.413"/>
+<use xlink:href="#glyph-1-2" x="228.089" y="61.661"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="263.489" y="161.687"/>
