@@ -43,7 +43,11 @@ func TestRobinFEM(t *testing.T) {
 			prev = l
 		}
 	}
-	want(t, "h = 10, N = 64", RobinFEM(10, 64, 1, 1e-12), 4, 6.9056)
+	// The value is about 6.90565, on the edge between 6.9056 and 6.9057
+	// at four decimals, so compare with a tolerance instead of rounding.
+	if x := RobinFEM(10, 64, 1, 1e-12); math.Abs(x-6.9056) > 1e-4 {
+		t.Errorf("h = 10, N = 64: %.7f, want 6.9056 within 1e-4", x)
+	}
 }
 
 // Section 6.7: the parameter 0 gives the Neumann eigenvalues 0 and about

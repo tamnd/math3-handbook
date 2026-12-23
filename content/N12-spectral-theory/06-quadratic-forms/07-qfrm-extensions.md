@@ -11,7 +11,7 @@ On $L^2(0, 1)$ consider three forms with the expression $\int_0^1 |u'|^2$.
 2. *Neumann.* $q_N(u) = \int_0^1 |u'|^2$ on $H^1(0, 1)$. The form norm is the graph norm of the closed operator $-i \frac{d}{dx}$ on $H^1(0, 1)$, so $q_N$ is closed. If $q_N(u, v) = \langle u, f \rangle$ for all $u \in H^1(0, 1)$, then $u \in C_c^\infty(0, 1)$ gives $-v'' = f$, so $v \in H^2(0, 1)$ (@lem:sadj-weak-derivative), and parts for general $u$ leave $\overline{u(1)} v'(1) - \overline{u(0)} v'(0) = 0$: the Neumann operator of @sec:sadj-extensions, with the natural condition $v'(0) = v'(1) = 0$.
 3. *Robin.* $q_h(u) = \int_0^1 |u'|^2 + h \big( |u(0)|^2 + |u(1)|^2 \big)$ on $H^1(0, 1)$, for real $h$. By @eq:ubd-ftc, $|u(0)| \le |u(x)| + \delta^{1/2} \lVert u' \rVert$ for $x \le \delta \le 1$, and averaging over $x \in [0, \delta]$ gives $|u(0)|^2 \le 2\delta \lVert u' \rVert^2 + \frac{2}{\delta} \lVert u \rVert^2$. With $2\delta = \varepsilon$,
 $$ |u(0)|^2 \le \varepsilon \lVert u' \rVert^2 + \frac{4}{\varepsilon} \lVert u \rVert^2 \qquad (0 < \varepsilon \le 2) , $$ {#eq:qfrm-trace-bound}
-and the same at $1$. With $\varepsilon = 1 / (4|h|)$ for $|h| \ge \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 32 h^2 \lVert u \rVert^2$. So $q_h$ is bounded below, with a form norm equivalent to that of $H^1(0, 1)$, and closed. Parts as in item 2 leave $\overline{u(1)} (v'(1) + h v(1)) - \overline{u(0)} (v'(0) - h v(0)) = 0$, the Robin conditions $v'(0) = h v(0)$ and $v'(1) = -h v(1)$ of @sec:sadj-extensions.
+and the same at $1$. With $\varepsilon = 1 / (4|h|)$ for $|h| \ge \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 32 h^2 \lVert u \rVert^2$, and with $\varepsilon = 2$ for $|h| < \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 4|h| \lVert u \rVert^2$; in both cases $q_h(u) \ge -(32 h^2 + 1) \lVert u \rVert^2$. So $q_h$ is bounded below, with a form norm equivalent to that of $H^1(0, 1)$, and closed. Parts as in item 2 leave $\overline{u(1)} (v'(1) + h v(1)) - \overline{u(0)} (v'(0) - h v(0)) = 0$, the Robin conditions $v'(0) = h v(0)$ and $v'(1) = -h v(1)$ of @sec:sadj-extensions.
 
 For $h \ge 0$ the forms are ordered: $q_D = q_h$ on $H_0^1(0, 1)$, and $q_h \ge q_N$ on $H^1(0, 1)$. By part 1 of @thm:qfrm-representation, $0 = \lambda_1(q_N) \le \lambda_1(q_h) \le \lambda_1(q_D) = \pi^2$, and $\lambda_1(q_h)$ increases with $h$. By @alg:sadj-robin-eigenvalues, $\lambda_1(q_h)$ is $6.9047$ for $h = 10$ and $9.4865$ for $h = 100$.
 :::
@@ -20,7 +20,7 @@ For $h \ge 0$ the forms are ordered: $q_D = q_h$ on $H_0^1(0, 1)$, and $q_h \ge 
 First eigenfunctions of self-adjoint extensions of $-\frac{d^2}{dx^2}$ on $C_c^\infty(0, 1)$, normalized in $L^2$. (a) The Dirichlet function $\sqrt 2 \sin \pi x$, the Robin functions for $h = 1$ and $h = 10$, and the Neumann constant $1$. (b) The Krein extension: the eigenvalue $0$ has the two eigenfunctions $1$ and $\sqrt{12} (x - \frac12)$.
 :::
 
-On a box $R$ the Robin form $\int_R |\nabla u|^2 + h \int_{\partial R} |u|^2 \, dS$, on functions smooth up to the boundary, is closable: @eq:qfrm-trace-bound on each segment parallel to an axis bounds $\int_{\partial R} |u|^2$ by $\varepsilon \lVert \nabla u \rVert^2 + C_\varepsilon \lVert u \rVert^2$. If $\varphi_j$ is a Robin eigenfunction of $(0, a_j)$ with the eigenvalue $\lambda_j$, then $v(x) = \prod_j \varphi_j(x_j)$ has $q(u, v) = \langle u, (\lambda_1 + \cdots + \lambda_n) v \rangle$ by parts, and part 4 of @thm:qfrm-representation makes $v$ an eigenfunction.
+On a box $R$ the Robin form $\int_R |\nabla u|^2 + h \int_{\partial R} |u|^2 \, dS$, on functions smooth up to the boundary, is closable: @eq:qfrm-trace-bound on each segment parallel to an axis bounds $\int_{\partial R} |u|^2$ by $\varepsilon \lVert \nabla u \rVert^2 + C_\varepsilon \lVert u \rVert^2$. With $\varepsilon |h| \le \frac12$ the form norm is therefore equivalent to the norm $(\lVert \nabla u \rVert^2 + \lVert u \rVert^2)^{1/2}$ of $H^1(R)$, so the boundary term extends continuously to the closure of these functions in $H^1(R)$, and the extended form is closed there. If $\varphi_j$ is a Robin eigenfunction of $(0, a_j)$ with the eigenvalue $\lambda_j$, then $v(x) = \prod_j \varphi_j(x_j)$ has $q(u, v) = \langle u, (\lambda_1 + \cdots + \lambda_n) v \rangle$ by parts, and part 4 of @thm:qfrm-representation makes $v$ an eigenfunction.
 
 ## The smallest extension
 
@@ -53,7 +53,7 @@ except that the two corner entries of the first matrix are $1/\ell$ and those of
 6. return $\mathrm{hi}$, an upper bound for the $k$-th Robin eigenvalue up to $\tau$
 :::
 
-By Sylvester's law of inertia, the number of negative pivots of $K - \sigma M$ is the number of eigenvalues of $K x = \lambda M x$ below $\sigma$, and the bound $-32 h^2$ of the form holds for them.
+By Sylvester's law of inertia, the number of negative pivots of $K - \sigma M$ is the number of eigenvalues of $K x = \lambda M x$ below $\sigma$. Since the hat functions lie in $H^1(0, 1)$, these eigenvalues are at least the bound $-32 h^2 - 1$ of the form.
 
 ```go file=examples/N12/forms/forms.go region=robinfem
 lo, hi := -32*h*h-1, 1.0

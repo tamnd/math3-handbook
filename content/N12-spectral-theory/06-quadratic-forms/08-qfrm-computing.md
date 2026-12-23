@@ -31,7 +31,7 @@ since $V_\ell \subset Q_U$. Halving $\ell$ cuts each triangle into four, so $V_\
 6. solve $K y = M x$ by conjugate gradients, starting from $x / \lambda$, and set $x = y$
 :::
 
-This is inverse iteration with $K^{-1} M$, whose largest eigenvalue is $1 / \lambda_\ell$, and conjugate gradients need only the products of the stencil. Since $K^{-1}$ and $M$ have entries $\ge 0$, the first eigenvector is positive and not orthogonal to the starting vector. Each step reduces the error of the eigenvector by the factor $\lambda_\ell / \lambda_{2,\ell}$, about $9.64 / 15.20$ for the L-shape.
+This is inverse iteration with $K^{-1} M$, whose largest eigenvalue is $1 / \lambda_\ell$, and conjugate gradients need only the products of the stencil. Since $K^{-1}$ and $M$ have entries $\ge 0$, the theorem of Perron and Frobenius gives a first eigenvector $e \ge 0$ with $e \ne 0$. Then $e^T M x > 0$ for $x = (1, \dots, 1)$, so $e$ is not $M$-orthogonal to the starting vector. Each step reduces the error of the eigenvector by the factor $\lambda_\ell / \lambda_{2,\ell}$, about $9.64 / 15.20$ for the L-shape.
 
 ```go file=examples/N12/forms/forms.go region=inverse
 for it := 0; it < 500; it++ {
