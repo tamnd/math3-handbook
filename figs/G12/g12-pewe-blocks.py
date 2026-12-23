@@ -37,9 +37,9 @@ def block(c, x, y, d, first=False):
     c.path([(x, y), (x + d * Q, y), (x + d * Q, y + d * Q), (x, y + d * Q)], closed=True, color="accent", width=1.1)
 
 
-@figure("g12-pewe-blocks", size=(0.95 * FULL, 2.5), alt=ALT)
+@figure("g12-pewe-blocks", size=(0.95 * FULL, 2.3), alt=ALT)
 def picture(c):
-    x, y = 0.0, 5 * Q + 1.15
+    x, y = 0.0, 5 * Q + 0.8
     for s in ("1", "z", "z^{-1}", "z^2", "z^{-2}", "z^3", "z^{-3}"):
         block(c, x, y, 1)
         c.label((x + Q / 2, y), s, pos="below", gap=3.2, size="footnotesize")

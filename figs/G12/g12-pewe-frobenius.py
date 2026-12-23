@@ -42,9 +42,7 @@ def picture(l, r):
         s = "1" if j == 0 else ("e^{%si\\theta}" % {1: "", -1: "-", 2: "2", -2: "-2"}[j])
         l.label((j, 0), s, pos="below", gap=6, color="ink" if j else "accent")
     l.label((0, 0), "v_0", pos="above", gap=6, color="accent")
-    l.path([(0, 0.65), (0, 1.1)], color=None)
     # the caps: the upper one is seen as a whole, the lower one between its front arc and the outline
-    top = [ring(Z, t) for t in np.linspace(0, 2 * math.pi, 121)]
     hidden = math.asin(Z / math.cos(E))
     arc = np.linspace(hidden, math.pi - hidden, 60)
     cut = math.acos(Z * math.tan(E) / RHO)
@@ -54,7 +52,6 @@ def picture(l, r):
     r.region([ring(-Z, t) for t in front] + [(math.cos(s), -math.sin(s)) for s in arc], k=0.82)
     assert math.dist(ring(-Z, cut), (math.cos(hidden), -math.sin(hidden))) < 1e-9
     assert math.dist(ring(Z, math.pi - cut), (math.cos(hidden), math.sin(hidden))) < 1e-9
-    assert len(top) == 121
     r.path([ring(Z, t) for t in back], color="accent", width=1.0)
     r.path([ring(Z, t) for t in np.linspace(math.pi - cut, math.pi + cut, 30)], color="accent", width=0.6, dash="dashed")
     r.path([ring(-Z, t) for t in front], color="accent", width=1.0)
