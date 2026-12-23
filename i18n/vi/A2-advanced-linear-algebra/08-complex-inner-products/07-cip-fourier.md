@@ -1,7 +1,7 @@
 ---
 title: Tổng Fourier và biến đổi Fourier rời rạc
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/07-cip-fourier.md
-source_hash: "cdff5009"
+source_hash: "efcb386b"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Máy tính lưu một tín hiệu dưới dạng $N$ mẫu $x = (x_0, \dots, x_{
 $$ f_k(j) = \frac{\omega^{jk}}{\sqrt N} = \frac{e^{2\pi ijk/N}}{\sqrt N}, \qquad j = 0, \dots, N - 1 . $$
 Vì $\omega^N = 1$, các vectơ $f_k$ và $f_{k+N}$ bằng nhau, nên có $N$ vectơ khác nhau $f_0, \dots, f_{N-1}$. @fig:cip-opening vẽ chúng với $N = 8$.
 
-::: proposition prop:cip-dft-unitary (Cơ sở Fourier là trực chuẩn)
+::: proposition prop:cip-dft-unitary (Cơ sở Fourier là trực chuẩn) {lean="none: Mathlib có biến đổi Fourier rời rạc trên ZMod N, nhưng không có ma trận unita của cơ sở Fourier của C mũ N"}
 Với mỗi $N \ge 1$, các vectơ $f_0, \dots, f_{N-1}$ lập thành một cơ sở trực chuẩn của $\mathbb{C}^N$. Do đó ma trận $U$ cỡ $N \times N$ với các phần tử $U_{jk} = \omega^{jk}/\sqrt N$, có các cột là các $f_k$, là unita.
 :::
 

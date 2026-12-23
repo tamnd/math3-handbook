@@ -1,7 +1,7 @@
 ---
 title: "Bài toán NP-khó và NP-đầy đủ"
 source: content/D12-algorithms/11-np-reductions/05-npc-complete.md
-source_hash: "f4e36777"
+source_hash: "6ffa1cd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ for v := range h {
 return c
 ```
 
-::: theorem thm:npc-search-decision (Tìm kiếm quy về quyết định với clique)
+::: theorem thm:npc-search-decision (Tìm kiếm quy về quyết định với clique) {lean="none: phát biểu đếm số lời gọi tới một thủ tục quyết định, mà thư viện này chưa có mô hình cho các lời gọi như vậy"}
 @alg:npc-search-clique gọi $D$ nhiều nhất $n + 1$ lần. Nếu $G$ có một clique gồm $k$ đỉnh, nó trả về một clique như vậy. Vậy nếu CLIQUE thuộc P, một clique gồm $k$ đỉnh có thể được tìm trong thời gian đa thức.
 :::
 

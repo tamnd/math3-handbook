@@ -1,7 +1,7 @@
 ---
 title: Điểm kỳ dị cốt yếu
 source: content/N5-complex-analysis/05-laurent/05-laur-essential.md
-source_hash: "a86d34d3"
+source_hash: "f8ed4da5"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Các điểm $z_k$ với $e^{1/z_k} = 2i$ (chấm đặc) và với $e^{1/z_k} =
 
 Năm 1879 và 1880 Émile Picard chứng minh rằng ví dụ $e^{1/z}$ thể hiện trường hợp tổng quát. Ta phát biểu định lý của ông mà không chứng minh. Các chứng minh cần những công cụ mà cuốn sách này không xây dựng, như hàm modular hay các định lý của Bloch và Montel.
 
-::: theorem thm:laur-picard (Định lý Picard lớn)
+::: theorem thm:laur-picard (Định lý Picard lớn) {lean="none: the great theorem of Picard is not in Mathlib"}
 Cho $f$ có một điểm kỳ dị cốt yếu tại $a$. Khi đó trong mỗi đĩa thủng quanh $a$ trên đó $f$ chỉnh hình, $f$ nhận mọi giá trị phức vô hạn lần, với nhiều nhất một ngoại lệ.
 :::
 

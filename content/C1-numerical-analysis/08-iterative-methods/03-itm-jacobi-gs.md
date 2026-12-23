@@ -87,7 +87,7 @@ Example: on the $3 \times 3$ system above, Gauss-Seidel gives $x_1 = (0.75, 0.68
 
 Non-example: Gauss-Seidel is not a symmetric method. For symmetric $A$ its $M = D - L$ is not symmetric, and a sweep in the reverse order gives a different result. A forward sweep followed by a backward sweep is the [symmetric Gauss-Seidel]{.idx} method.
 
-::: proposition prop:itm-gauss-seidel-spd (Gauss-Seidel converges for positive definite matrices)
+::: proposition prop:itm-gauss-seidel-spd (Gauss-Seidel converges for positive definite matrices) {lean="none: the proof needs the energy norm of a positive definite matrix and the spectral radius of a matrix, and it is long"}
 If $A$ is real symmetric positive definite, then $\rho(G_{GS}) < 1$, and the Gauss-Seidel iteration converges for every start.
 :::
 
@@ -105,7 +105,7 @@ The numerator is less than the denominator if and only if $a^{2} < (\delta - a)^
 
 For the model problem we can find both spectral radii exactly, from a property of the row by row order. Give the point $(i, j)$ the [level]{.idx} $s = i + j$. A neighbour that comes before $(i, j)$ in the order, $(i - 1, j)$ or $(i, j - 1)$, has level $s - 1$, and a neighbour that comes after it has level $s + 1$. So $L$ links each level to the one below, and $U$ links it to the one above.
 
-::: proposition prop:itm-model-rates (Jacobi and Gauss-Seidel on the model problem)
+::: proposition prop:itm-model-rates (Jacobi and Gauss-Seidel on the model problem) {lean="none: the proof needs all the eigenvalues of the model problem, and this library has only some of them"}
 For the model problem with $h = 1/(m + 1)$, in the row by row order,
 $$ \rho(G_J) = \cos \pi h , \qquad \rho(G_{GS}) = \cos^{2} \pi h . $$
 More precisely, every nonzero eigenvalue of $G_{GS}$ is the square of an eigenvalue of $G_J$.

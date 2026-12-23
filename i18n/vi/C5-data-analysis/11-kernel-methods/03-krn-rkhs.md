@@ -1,7 +1,7 @@
 ---
 title: "Không gian Hilbert hạch tái sinh"
 source: content/C5-data-analysis/11-kernel-methods/03-krn-rkhs.md
-source_hash: "8ba94a20"
+source_hash: "f3573273"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ và vế phải tiến tới 0. Vậy $h_m$ hội tụ tới một $h \in \mathc
 
 Trên một khoảng compact, một hạch liên tục có một ánh xạ đặc trưng tạo từ các hàm riêng, giống như một ma trận Gram có một ánh xạ đặc trưng tạo từ các vectơ riêng theo định lý phổ.
 
-::: theorem thm:krn-mercer (Mercer)
+::: theorem thm:krn-mercer (Mercer) {lean="none: Mathlib không có định lý phổ cho một toán tử tích phân compact tự liên hợp trên L^2 với các hàm riêng liên tục, điều mà chuỗi Mercer dựa vào"}
 Cho $k$ là một hạch xác định dương liên tục trên $[a, b]$, và đặt $T f(x) = \int_a^b k(x, y) f(y) \, dy$ với $f$ liên tục. Tồn tại các số $\mu_1 \ge \mu_2 \ge \dots \ge 0$ và các hàm liên tục $e_1, e_2, \dots$ với $T e_j = \mu_j e_j$, và $\int_a^b e_j e_l = 1$ nếu $j = l$ và $0$ nếu ngược lại, sao cho
 $$ k(x, y) = \sum_j \mu_j \, e_j(x) \, e_j(y) , $$
 trong đó chuỗi hội tụ tuyệt đối và đều trên $[a, b] \times [a, b]$.

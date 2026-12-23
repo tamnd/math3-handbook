@@ -1,7 +1,7 @@
 ---
 title: "k-means++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "e10d1785"
+source_hash: "a4d56c4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ for len(M) < k {
 
 ## Bảo đảm
 
-::: theorem thm:kmc-plusplus (Arthur và Vassilvitskii)
+::: theorem thm:kmc-plusplus (Arthur và Vassilvitskii) {lean="none: Mathlib không có mô hình của khởi tạo k-means++ như một dãy ngẫu nhiên các tâm, trên đó chứng minh chạy phép quy nạp; lem:kmc-uncovered-cluster được phát biểu cho một bước"}
 Cho $M$ là $k$ tâm của phép khởi tạo k-means++. Khi đó
 $$ E \, \varphi(M) \le 8 (\ln k + 2) \, W_k . $$
 :::

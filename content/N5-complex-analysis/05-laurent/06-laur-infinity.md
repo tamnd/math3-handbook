@@ -29,7 +29,7 @@ If $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ is the Laurent series on $|z| > R$, 
 
 The Taylor series $f(z) = \sum_{n \ge 0} a_n z^n$ of an entire function converges on the whole plane (@thm:cif-analytic). It is also the Laurent series on $|z| > 0$. So the principal part of $f$ at $\infty$ is $\sum_{n \ge 1} a_n z^n$, and the three types give the following theorem at once.
 
-::: theorem thm:laur-entire-polynomial (Entire functions at infinity)
+::: theorem thm:laur-entire-polynomial (Entire functions at infinity) {lean="none: needs the growth of an entire function at infinity from its order at the inverse point; the proof is long"}
 Let $f$ be entire.
 
 1. The point $\infty$ is a removable singularity of $f$ exactly when $f$ is constant.
@@ -43,7 +43,7 @@ Part 1 together with @thm:laur-riemann-removable is [[liouville-theorem]] again.
 
 A function $f$ is meromorphic on $\hat{\mathbb{C}}$ when it is meromorphic on $\mathbb{C}$, holomorphic on some set $\{ |z| > R \}$, and has a removable singularity or a pole at $\infty$. A rational function $P/Q$ is of this kind. Its poles in $\mathbb{C}$ are among the zeros of $Q$, and at $\infty$ it has a pole of order $\deg P - \deg Q$ if this number is positive and a removable singularity otherwise. The converse is the main result of the section.
 
-::: theorem thm:laur-rational (Meromorphic functions on the sphere are rational)
+::: theorem thm:laur-rational (Meromorphic functions on the sphere are rational) {lean="none: rests on thm:laur-entire-polynomial"}
 Let $f$ be meromorphic on $\hat{\mathbb{C}}$. Then $f$ is a rational function. More precisely, let $a_1, \dots, a_k$ be the poles of $f$ in $\mathbb{C}$, let $P_j$ be the principal part of $f$ at $a_j$, and let $P_\infty$ be the principal part of $f$ at $\infty$. Then there is a constant $c$ with
 $$ f(z) = c + P_\infty(z) + \sum_{j = 1}^{k} P_j(z) . $$ {#eq:laur-rational}
 :::

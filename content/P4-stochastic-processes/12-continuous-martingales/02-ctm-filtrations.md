@@ -26,7 +26,7 @@ Each stopping time for $(\mathcal{F}_t)$ is one for $(\mathcal{F}_{t+})$. The la
 
 The main examples are the hitting times $T_A = \inf\{t \ge 0 : X_t \in A\}$, with $\inf \emptyset = \infty$. If $X_0 \in A$, then $T_A = 0$.
 
-::: proposition prop:ctm-hitting-times (Hitting times)
+::: proposition prop:ctm-hitting-times (Hitting times) {lean="none: hitting times of closed sets for continuous paths need a countable approximation argument, which is not in Lean yet"}
 Let $X$ be adapted with values in $\mathbb{R}^d$, and let all its paths be continuous.
 
 1. If $A$ is closed, then $T_A$ is a stopping time for $(\mathcal{F}_t)$, and $X_{T_A} \in A$ on $\{T_A < \infty\}$.

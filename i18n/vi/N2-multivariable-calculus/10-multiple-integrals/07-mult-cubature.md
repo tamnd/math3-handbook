@@ -1,7 +1,7 @@
 ---
 title: Tính các tích phân bội
 source: content/N2-multivariable-calculus/10-multiple-integrals/07-mult-cubature.md
-source_hash: "e0000453"
+source_hash: "2304a81b"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Trên một hộp có các đỉnh $\mathbf{a}$ và $\mathbf{b}$, trước hết
 
 Công thức trung điểm tích là một tổng Riemann với các điểm là tâm của các hộp con, nên nó hội tụ tới tích phân của mọi hàm liên tục theo @eq:mult-riemann-sum-error. Với các hàm trơn, nó tốt hơn nhiều so với một tổng Riemann với các điểm tùy ý.
 
-::: proposition prop:mult-midpoint-error (Sai số của công thức trung điểm)
+::: proposition prop:mult-midpoint-error (Sai số của công thức trung điểm) {lean="none: phát biểu dùng phân hoạch của một hộp, mà thư viện này chưa định nghĩa"}
 Cho $f$ thuộc lớp $C^2$ trên một tập mở chứa hộp $Q$, và giả sử ma trận Hesse (@def:hessian) của nó thỏa mãn $|\mathbf{v} \cdot H_f(\mathbf{x}) \mathbf{v}| \le M \lVert \mathbf{v} \rVert^2$ với mọi $\mathbf{x}$ trong $Q$ và mọi $\mathbf{v}$. Cho $P$ là một phân hoạch của $Q$ thành các hộp con có đường kính không quá $d$, với các tâm $\mathbf{c}_R$. Khi đó
 $$ \Big| \int_Q f - \sum_R f(\mathbf{c}_R) \, v(R) \Big| \le \frac{M d^2}{8} \, v(Q) . $$
 :::

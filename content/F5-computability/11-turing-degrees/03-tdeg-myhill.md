@@ -6,7 +6,7 @@ Two sets that are $1$-equivalent differ only by a renaming of the numbers, and t
 
 A *computable isomorphism* from $A$ to $B$ is a computable bijection $h \colon \mathbb{N} \to \mathbb{N}$ with $x \in A \iff h(x) \in B$ for all $x$. Its inverse is computable too: to find $h^{-1}(y)$, search for the $x$ with $h(x) = y$.
 
-::: theorem thm:tdeg-myhill-isomorphism (Myhill's isomorphism theorem)
+::: theorem thm:tdeg-myhill-isomorphism (Myhill's isomorphism theorem) {lean="none: the proof builds the isomorphism by a back and forth construction, and it is long"}
 If $A \le_1 B$ and $B \le_1 A$, then there is a computable isomorphism from $A$ to $B$.
 :::
 
@@ -41,7 +41,7 @@ Let $A$ be the even numbers and $B$ the multiples of $3$. The maps `F`, $f(x) = 
 The first $10$ steps of `BackForth` for the even numbers (top, shaded) and the multiples of $3$ (bottom, shaded). Solid lines are forth steps, dashed lines back steps, and each line carries its step number. Step $3$ follows the chain $f(1) = 1 = h(3)$, $f(3) = 4$.
 :::
 
-::: proposition prop:tdeg-creative-iso (All creative sets are copies of $K$)
+::: proposition prop:tdeg-creative-iso (All creative sets are copies of $K$) {lean="none: the proof needs Myhill's theorems, which this library has not stated yet"}
 Every creative set is computably isomorphic to $K$. In particular this holds for $K_0$ and for $\mathrm{Thm}_T$ of @prop:tdeg-theory-creative.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Edmonds-Karp"
 source: content/D12-algorithms/09-network-flows/05-flw-edmonds-karp.md
-source_hash: "387e8abe"
+source_hash: "d49d393b"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Trên mạng của @fig:flw-slow, thuật toán lấy các đường đi $s, a, 
 
 Cho $d_f(v)$ là khoảng cách từ $s$ tới $v$ trong $N_f$, số cung ít nhất của một đường đi, với $d_f(v) = \infty$ nếu $s$ không tới được $v$. Phép phân tích dựa trên một bổ đề.
 
-::: lemma lem:flw-distances (Các khoảng cách không bao giờ giảm)
+::: lemma lem:flw-distances (Các khoảng cách không bao giờ giảm) {lean="none: phát biểu dùng các đường tăng ngắn nhất của thuật toán Edmonds-Karp, mà thư viện này chưa phát biểu"}
 Cho $f'$ là luồng sau một lần tăng luồng của @alg:flw-edmonds-karp, từ luồng $f$. Khi đó $d_{f'}(v) \ge d_f(v)$ với mỗi đỉnh $v$.
 :::
 
@@ -91,7 +91,7 @@ Khoảng cách từ $s$ của mỗi đỉnh trong mạng thặng dư, trước m
 
 Một cung $(u, v)$ của một đường đi $P$ là tới hạn nếu khả năng thông qua thặng dư của nó bằng $\delta$, khả năng thông qua thặng dư của $P$. Mỗi đường tăng có ít nhất một cung tới hạn, và sau lần tăng luồng, các cung tới hạn của nó có khả năng thông qua thặng dư 0, theo @prop:flw-augment. Vậy chúng rời khỏi mạng thặng dư.
 
-::: theorem thm:flw-edmonds-karp (Edmonds và Karp)
+::: theorem thm:flw-edmonds-karp (Edmonds và Karp) {lean="none: chứng minh cần các khoảng cách trong mạng thặng dư, mà thư viện này chưa phát biểu"}
 Với mọi khả năng thông qua thực, @alg:flw-edmonds-karp dừng sau nhiều nhất $nm$ lần tăng luồng và trả về một luồng cực đại. Nếu mỗi đỉnh nằm trên một cung, nó chạy trong $O(nm^2)$ bước.
 :::
 

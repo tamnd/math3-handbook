@@ -1,14 +1,14 @@
 ---
 title: Chuỗi Wiener
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "d941adef"
+source_hash: "e1785d62"
 translator: agent
 reviewed_by: ""
 ---
 
 Trước hết hãy cố định điểm cuối. Với một chuyển động Brown $B$ trên $[0, 1]$, biến $\xi_0 = B_1$ có phân phối chuẩn, và $B_t - t B_1$ bắt đầu và kết thúc tại $0$. Một quỹ đạo như vậy là một sợi dây có hai đầu cố định, và ta khai triển nó theo các hàm sin $\sin(k \pi t)$. Bây giờ ta đi theo chiều ngược lại. Ta bắt đầu từ các hệ số chuẩn độc lập và chứng minh rằng tổng là một chuyển động Brown.
 
-::: theorem thm:bmc-wiener-series (Chuỗi Wiener)
+::: theorem thm:bmc-wiener-series (Chuỗi Wiener) {lean="none: sự hội tụ đều của chuỗi ngẫu nhiên cần một cận theo phương pháp chaining, mà Lean chưa có"}
 Cho $\xi_0, \xi_1, \xi_2, \ldots$ là các biến $N(0, 1)$ độc lập. Hầu chắc chắn chuỗi
 $$ B_t = \xi_0 t + \sqrt2 \sum_{k=1}^{\infty} \xi_k \, \frac{\sin(k \pi t)}{k \pi} $$ {#eq:bmc-wiener-series}
 hội tụ đều theo $t \in [0, 1]$. Tổng của nó, với $B_t = 0$ với mọi $t$ khi chuỗi không hội tụ đều, là một chuyển động Brown trên $[0, 1]$ có mọi quỹ đạo liên tục.
@@ -16,7 +16,7 @@ hội tụ đều theo $t \in [0, 1]$. Tổng của nó, với $B_t = 0$ với m
 
 Tổng @eq:bmc-wiener-series là **chuỗi Wiener**. Các hệ số của nó có cỡ $1/k$, và $\sum 1/k = \infty$. Vậy tiêu chuẩn M không áp dụng được, và chứng minh phải dùng việc các số hạng là ngẫu nhiên và triệt tiêu lẫn nhau.
 
-::: lemma lem:bmc-sine-complete (Các hàm sin nhận ra mọi hàm liên tục)
+::: lemma lem:bmc-sine-complete (Các hàm sin nhận ra mọi hàm liên tục) {lean="none: chứng minh cần tính đầy đủ của hệ hàm sin, suy từ cơ sở Fourier trên AddCircle bằng thác triển lẻ, mà Lean chưa có"}
 Cho $f$ liên tục trên $[0, 1]$ với $f(0) = f(1) = 0$. Nếu $\int_0^1 f(t) \sin(k \pi t) \, dt = 0$ với mọi $k \ge 1$, thì $f = 0$.
 :::
 

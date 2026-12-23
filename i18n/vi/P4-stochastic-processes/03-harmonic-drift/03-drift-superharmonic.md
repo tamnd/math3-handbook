@@ -1,7 +1,7 @@
 ---
 title: Hàm siêu điều hòa và tính hồi quy
 source: content/P4-stochastic-processes/03-harmonic-drift/03-drift-superharmonic.md
-source_hash: "139cf74e"
+source_hash: "56479578"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $D \subseteq S$. Một hàm $f : S \to \mathbb{R}$ là siêu điều hòa tr
 
 Với mỗi $A \subseteq S$, xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$ là siêu điều hòa: nó điều hòa ngoài $A$, và trên $A$ ta có $Ph \le 1 = h$.
 
-::: lemma lem:drift-supermartingale (Hàm siêu điều hòa dọc theo một quỹ đạo)
+::: lemma lem:drift-supermartingale (Hàm siêu điều hòa dọc theo một quỹ đạo) {lean="none: chứng minh cần tính Markov của phân phối quỹ đạo của một xích ở dạng dùng được, mà Mathlib không có"}
 Cho $F \subseteq S$, và cho $V : S \to [0, \infty)$ siêu điều hòa trên $S \setminus F$. Dưới mỗi $\mathbb{P}_x$, quá trình $V(X_{n \wedge \tau_F})$ là một martingale trên không âm. Nó hội tụ hầu chắc chắn đến một giới hạn hữu hạn, và
 $$ \mathbb{E}_x\big[ V(X_{\tau_F}) \mathbf{1}_{\{\tau_F < \infty\}} \big] \le V(x) . $$ {#eq:drift-stopped}
 :::
@@ -25,7 +25,7 @@ $$ \mathbb{E}_x\big[ V(X_{\tau_F}) \mathbf{1}_{\{\tau_F < \infty\}} \big] \le V(
 
 Với $F = \emptyset$, bổ đề nói rằng $V(X_n)$ hội tụ với mỗi hàm siêu điều hòa không âm $V$ của xích. Chứng minh trong P3 dựa trên định lý hội tụ Doob (@thm:mconv-doob). Một xích hồi quy thăm mỗi trạng thái hết lần này đến lần khác, và điều này không để lại cho $V$ một lựa chọn nào.
 
-::: theorem thm:drift-recurrence-superharmonic (Tính hồi quy và hàm siêu điều hòa)
+::: theorem thm:drift-recurrence-superharmonic (Tính hồi quy và hàm siêu điều hòa) {lean="none: chứng minh dựa vào hàm siêu điều hòa dọc theo một quỹ đạo và lý thuyết hồi quy cho xích, mà Lean chưa có"}
 Cho $P$ tối giản. Khi đó $P$ hồi quy khi và chỉ khi mọi hàm siêu điều hòa không âm của $P$ đều là hằng.
 :::
 
@@ -39,7 +39,7 @@ Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, vốn hồi quy, đ
 
 ## Hàm điều hòa bị chặn
 
-::: proposition prop:drift-liouville (Hàm điều hòa bị chặn của một xích hồi quy)
+::: proposition prop:drift-liouville (Hàm điều hòa bị chặn của một xích hồi quy) {lean="none: chứng minh dựa vào mối liên hệ giữa tính hồi quy và hàm siêu điều hòa, mà Lean chưa có"}
 Cho $P$ tối giản và hồi quy. Khi đó mọi hàm điều hòa bị chặn của $P$ đều là hằng.
 :::
 

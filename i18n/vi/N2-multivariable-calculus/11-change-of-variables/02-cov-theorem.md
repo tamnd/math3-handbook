@@ -1,7 +1,7 @@
 ---
 title: Định lý đổi biến
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "aa1d306a"
+source_hash: "b7128512"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Chứng minh dựa trên một ước lượng: một hình lập phương nhỏ
 Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ afin tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
 :::
 
-::: lemma lem:cov-near-parallelogram (Hình lập phương nhỏ biến thành gần hình bình hành)
+::: lemma lem:cov-near-parallelogram (Hình lập phương nhỏ biến thành gần hình bình hành) {lean="none: chứng minh cần các cận đều của đạo hàm của một vi phôi trên một tập compact, và chứng minh này dài"}
 Cho $\boldsymbol{\Phi} \colon U \to V$ là một vi phôi, cho $K \subseteq U$ compact, và cho $\varepsilon > 0$. Khi đó có một số $\delta > 0$ với tính chất sau. Nếu $C \subseteq K$ là một hình lập phương có tâm $\mathbf{c}$ và cạnh nhỏ hơn $\delta$, thì
 $$ \boldsymbol{\Phi}(C) \subseteq \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c}) \big( (1 + \varepsilon)(C - \mathbf{c}) \big) , \qquad v\big( \boldsymbol{\Phi}(C) \big) \le (1 + \varepsilon)^n \, |\det J_{\boldsymbol{\Phi}}(\mathbf{c})| \, v(C) . $$
 :::

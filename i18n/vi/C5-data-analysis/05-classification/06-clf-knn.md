@@ -1,7 +1,7 @@
 ---
 title: "Các láng giềng gần nhất"
 source: content/C5-data-analysis/05-classification/06-clf-knn.md
-source_hash: "ae1bc0e5"
+source_hash: "77ec6575"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Các miền k-NN với $k = 1$, 5 và 25 (từ trái sang phải) trên dữ li�
 
 Một $k$ nhỏ bám theo nhiễu của tập huấn luyện, còn một $k$ lớn lấy trung bình trên những miền mà $p(x)$ thay đổi. Trong trường hợp giới hạn $k = n$, quy tắc xếp mọi điểm vào lớp chiếm đa số. Ngay cả $k = 1$ cũng không vô vọng, như Cover và Hart đã chỉ ra.
 
-::: proposition prop:clf-cover-hart (Cover và Hart)
+::: proposition prop:clf-cover-hart (Cover và Hart) {lean="none: Mathlib không có sự hội tụ của láng giềng gần nhất trong một mẫu về điểm được hỏi, điều mà giới hạn của lỗi 1-NN dựa vào"}
 Giả sử các cặp huấn luyện là các bản sao độc lập của $(X, Y)$, với hai lớp, hậu nghiệm $p(x)$ và một phân phối bất kỳ của $X$ trên $\mathbb{R}^p$. Khi $n \to \infty$, tỉ lệ lỗi kỳ vọng của bộ phân loại 1-NN tiến tới $R_{\mathrm{NN}} = E[2 p(X) (1 - p(X))]$, và
 $$ R^* \le R_{\mathrm{NN}} \le 2 R^* (1 - R^*) \le 2 R^* . $$
 :::

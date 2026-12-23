@@ -24,7 +24,7 @@ The last fraction belongs to the exponential law with the mean $\frac1a$. These 
 
 But for other laws the limit can be $0$ on survival. Then $m^n$ is the wrong measure of the size. The theorem of this section says exactly when. Its condition is a little stronger than a finite mean.
 
-::: theorem thm:brp-kesten-stigum (Kesten-Stigum theorem)
+::: theorem thm:brp-kesten-stigum (Kesten-Stigum theorem) {lean="none: the Kesten-Stigum theorem is not in Mathlib and needs the spine method"}
 Let $1 < m < \infty$, and let $\log^+ x = \max(\log x, 0)$ with $\log^+ 0 = 0$.
 
 1. If $\mathbb{E}[\xi \log^+ \xi] < \infty$, then $\mathbb{E}[W] = 1$, and almost surely $W > 0$ if the line survives.
@@ -54,7 +54,7 @@ Since $\hat p_0 = 0$, the spine never ends. Let $\mathbb{Q}$ be the law of the s
 A tree with a spine, up to generation 4. The spine $v_0, v_1, \ldots, v_4$ is in colour. The individuals $v_0, \ldots, v_3$ have $\hat p$-many children, and the grey subtrees that hang from the spine are ordinary branching trees.
 :::
 
-::: lemma lem:brp-spine (Change of law)
+::: lemma lem:brp-spine (Change of law) {lean="none: the proof needs the Galton-Watson tree and a change of measure on it, which Mathlib does not have"}
 For each $n$, $\mathbb{Q}(A) = \mathbb{E}[W_n ; A]$ for $A \in \mathcal{F}_n$. Moreover
 $$ \mathbb{E}[W] = \mathbb{Q}\big( \liminf_n W_n < \infty \big) . $$
 :::

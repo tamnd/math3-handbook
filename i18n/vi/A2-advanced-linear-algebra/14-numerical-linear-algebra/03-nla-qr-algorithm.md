@@ -1,7 +1,7 @@
 ---
 title: Thuật toán QR
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/03-nla-qr-algorithm.md
-source_hash: "9732349a"
+source_hash: "1ebccca7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một ma trận vuông $H$ là một **ma trận Hessenberg** trên nếu $h_{ij
 
 Vậy mọi phần tử nằm dưới đường chéo phụ dưới đều bằng 0. Một ma trận tam giác còn tốt hơn nữa, nhưng nói chung một quá trình hữu hạn gồm các phép toán hữu tỉ và phép khai căn bậc hai không thể đạt tới nó, vì nếu được thì nó sẽ cho các nghiệm của mọi đa thức thông qua ma trận đồng hành. Dạng Hessenberg là dạng tốt nhất mà một quá trình hữu hạn cho ra.
 
-::: theorem thm:nla-hessenberg (Đưa về dạng Hessenberg)
+::: theorem thm:nla-hessenberg (Đưa về dạng Hessenberg) {lean="none: chứng minh dài: quy nạp trên các cột với một phép phản xạ Householder cho mỗi cột"}
 Với mọi ma trận thực $A$ cỡ $n \times n$ tồn tại một ma trận trực giao $Q$, là tích của $n - 2$ phép phản xạ Householder, sao cho $Q^{\mathsf T} A Q$ là ma trận Hessenberg trên.
 :::
 

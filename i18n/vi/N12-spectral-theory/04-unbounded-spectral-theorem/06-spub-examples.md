@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/06-spub-examples.md
-source_hash: "abc3e5bd"
+source_hash: "df11adcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Cho $H = -\frac{d^2}{dx^2} + 4\pi^2 x^2$ trên $\mathcal{S}(\mathbb{R})$, và ch
 :::
 
 ::: proof
-$H$ đối xứng trên $\mathcal{S}(\mathbb{R})$, nhờ hai lần tích phân từng phần, và $H e_n = \lambda_n e_n$ theo @prop:uncp-oscillator. Cho $U u = (\langle e_n, u \rangle)_{n \ge 0}$, một ánh xạ unita từ $L^2(\mathbb{R})$ lên $\ell^2$ theo @thm:plch-hermite-basis, và cho $T = U^{-1} M U$, với $M$ là phép nhân với $\lambda_n$ trên miền xác định cực đại của nó trong $\ell^2$. $T$ tự liên hợp. Với $u \in \mathcal{S}(\mathbb{R})$, $\langle e_n, H u \rangle = \langle H e_n, u \rangle = \lambda_n \langle e_n, u \rangle$, nên $U u \in D(M)$ và $U H u = M U u$. Do đó $\bar H \subset T$. Đảo lại, cho $u \in D(T)$ và $u_N = \sum_{n < N} \langle e_n, u \rangle e_n \in \mathcal{S}(\mathbb{R})$. Khi đó $u_N \to u$ và $H u_N = \sum_{n < N} \lambda_n \langle e_n, u \rangle e_n \to T u$, nên $u \in D(\bar H)$ và $\bar H u = T u$. Vậy $\bar H = T$ tự liên hợp. Theo @ex:spub-diagonal và @eq:spub-unitary-invariance, $E_{\bar H}(\Omega) u = \sum_{\lambda_n \in \Omega} \langle e_n, u \rangle e_n$, và điều này cho công thức của $f(\bar H)$. Giá của độ đo này là tập đóng $\{ \lambda_n \}$, và theo @prop:spub-spectrum-support mỗi $\lambda_n$ là một trị riêng.
+$H$ đối xứng trên $\mathcal{S}(\mathbb{R})$, nhờ hai lần tích phân từng phần, và $H e_n = \lambda_n e_n$ theo @prop:uncp-oscillator. Cho $U u = (\langle e_n, u \rangle)_{n \ge 0}$, một ánh xạ unita từ $L^2(\mathbb{R})$ lên $\ell^2$ theo @thm:plch-hermite-basis, và cho $T = U^{-1} M U$, với $M$ là phép nhân với $\lambda_n$ trên miền xác định tối đại của nó trong $\ell^2$. $T$ tự liên hợp. Với $u \in \mathcal{S}(\mathbb{R})$, $\langle e_n, H u \rangle = \langle H e_n, u \rangle = \lambda_n \langle e_n, u \rangle$, nên $U u \in D(M)$ và $U H u = M U u$. Do đó $\bar H \subset T$. Đảo lại, cho $u \in D(T)$ và $u_N = \sum_{n < N} \langle e_n, u \rangle e_n \in \mathcal{S}(\mathbb{R})$. Khi đó $u_N \to u$ và $H u_N = \sum_{n < N} \lambda_n \langle e_n, u \rangle e_n \to T u$, nên $u \in D(\bar H)$ và $\bar H u = T u$. Vậy $\bar H = T$ tự liên hợp. Theo @ex:spub-diagonal và @eq:spub-unitary-invariance, $E_{\bar H}(\Omega) u = \sum_{\lambda_n \in \Omega} \langle e_n, u \rangle e_n$, và điều này cho công thức của $f(\bar H)$. Giá của độ đo này là tập đóng $\{ \lambda_n \}$, và theo @prop:spub-spectrum-support mỗi $\lambda_n$ là một trị riêng.
 :::
 
 Độ đo phổ của $u$ là $\sum_n |\langle e_n, u \rangle|^2 \delta_{\lambda_n}$. Với hàm Gauss $u = e^{-\pi x^2} = 2^{-1/4} e_0$, nó là một nguyên tử duy nhất $2^{-1/2} \delta_{2\pi}$, còn đối với $-\frac{d^2}{dx^2}$ cùng hàm $u$ đó có độ đo trải rộng của @eq:spub-gaussian-density. @fig:spub-oscillator cho thấy các mức. Toán tử $-\frac{d^2}{dx^2} + x^2$ của @ex:sadj-oscillator là $(2\pi)^{-1}$ lần $\bar H$ sau phép đổi tỉ lệ $x \mapsto x / \sqrt{2\pi}$, với các trị riêng $2n + 1$.

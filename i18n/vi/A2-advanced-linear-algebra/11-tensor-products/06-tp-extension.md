@@ -1,7 +1,7 @@
 ---
 title: Mở rộng vô hướng
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "221e76e5"
+source_hash: "0fd3f574"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Các quy tắc của @prop:tp-map-product cho $z \cdot (z' \cdot t) = (zz') \cdo
 
 Ánh xạ $T_{\mathbb{C}}$ là tuyến tính phức: $T_{\mathbb{C}}$ và $m_z \otimes \mathrm{id}$ giao hoán, vì theo @prop:tp-map-product cả hai ánh xạ hợp đều là $m_z \otimes T$.
 
-::: proposition prop:tp-complex-basis (Vectơ và cơ sở của $V_{\mathbb{C}}$)
+::: proposition prop:tp-complex-basis (Vectơ và cơ sở của $V_{\mathbb{C}}$) {lean="none: thư viện này có phức hóa, nhưng không có cơ sở của nó từ một cơ sở thực hay ma trận của ánh xạ phức hóa"}
 Cho $V$ là một không gian vectơ thực.
 
 1. Mọi phần tử của $V_{\mathbb{C}}$ viết được theo đúng một cách dưới dạng $1 \otimes x + i \otimes y$ với $x, y \in V$. Ta viết nó là $x + iy$.
@@ -43,7 +43,7 @@ Không gian $V_{\mathbb{C}}$ có một phép liên hợp, $\overline{x + iy} = x
 
 Một vectơ riêng phức của $T_{\mathbb{C}}$ cho một mặt phẳng thực mà $T$ ánh xạ vào chính nó.
 
-::: proposition prop:tp-real-plane (Mặt phẳng của một trị riêng phức)
+::: proposition prop:tp-real-plane (Mặt phẳng của một trị riêng phức) {lean="none: chứng minh cần phần thực và phần ảo của một vectơ của phức hóa, mà thư viện này chưa phát biểu"}
 Cho $T$ là một toán tử trên một không gian vectơ thực $V$, và cho $\lambda = a + ib$ với $b \ne 0$ là một trị riêng của $T_{\mathbb{C}}$ với vectơ riêng $u = x + iy$. Khi đó $x$ và $y$ độc lập tuyến tính, và
 $$ Tx = ax - by, \qquad Ty = bx + ay. $$ {#eq:tp-real-plane}
 Vậy mặt phẳng $P$ sinh bởi $x$ và $y$ bất biến dưới $T$, và ma trận của $T$ trên $P$ trong cơ sở $x, y$ là $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$.

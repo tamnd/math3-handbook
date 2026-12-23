@@ -1,0 +1,23 @@
+code: G9
+title: "Tôpô vi phân"
+slug: differential-topology
+level: graduate
+budget: 405
+prerequisites: [G4, G5]
+lean_lib: G9
+chapters:
+  - 01-sard-theorem
+  - 02-transversality
+  - 03-intersection-mod-2
+  - 04-oriented-intersection
+  - 05-tubular-neighbourhoods
+  - 06-morse-theory
+  - 07-handle-decompositions
+  - 08-cobordism
+  - 09-h-cobordism-theorem
+  - 10-exotic-spheres
+  - 11-immersions-h-principle
+source: content/G9-differential-topology/volume.yaml
+source_hash: "cdcc2f28"
+translator: agent
+reviewed_by: ""

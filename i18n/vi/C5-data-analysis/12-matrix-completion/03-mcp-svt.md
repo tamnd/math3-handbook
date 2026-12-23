@@ -1,7 +1,7 @@
 ---
 title: "Ngưỡng hóa các giá trị kỳ dị"
 source: content/C5-data-analysis/12-matrix-completion/03-mcp-svt.md
-source_hash: "5d31f0fc"
+source_hash: "7eeda694"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \mathcal{D}_\lambda(A) = U \operatorname{diag}\big( S_\lambda(\sigma_1), \dot
 
 Nếu $\sigma_i = \sigma_{i+1}$ thì SVD không duy nhất, nhưng cả hai giá trị dịch đi cùng một lượng, nên $\mathcal{D}_\lambda(A)$ không phụ thuộc vào cách chọn. Hạng của nó là số các $\sigma_i$ lớn hơn $\lambda$, và $\mathcal{D}_\lambda(A) = 0$ khi $\lambda \ge \lVert A \rVert_2$.
 
-::: theorem thm:mcp-svt (Toán tử gần kề của chuẩn hạt nhân)
+::: theorem thm:mcp-svt (Toán tử gần kề của chuẩn hạt nhân) {lean="none: Mathlib không có phân tích giá trị kỳ dị của ma trận chữ nhật, nên không có phép lấy ngưỡng giá trị kỳ dị và chuẩn hạt nhân"}
 Cho $A \in \mathbb{R}^{m \times n}$ và $\lambda > 0$. Khi đó $\mathcal{D}_\lambda(A)$ là điểm cực tiểu duy nhất của
 $$ \tfrac12 \lVert A - Z \rVert_F^2 + \lambda \lVert Z \rVert_* $$ {#eq:mcp-prox}
 theo $Z \in \mathbb{R}^{m \times n}$. Vậy $\mathcal{D}_\lambda = \operatorname{prox}_{\lambda \lVert \cdot \rVert_*}$.

@@ -10,7 +10,6 @@ $$ K_+ = \ker(A^* - i) = \operatorname{ran}(A + i)^\perp , \qquad K_- = \ker(A^*
 and the **deficiency indices** of $A$ are the pair $(n_+, n_-)$ of their dimensions, $n_\pm = \dim K_\pm \in \{0, 1, 2, \dots, \infty\}$.
 :::
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 The two descriptions of $K_\pm$ agree by @prop:sadj-sum-product and @prop:sadj-kernel-range. Since $(\bar A)^* = A^*$, the operators $A$ and $\bar A$ have the same indices. By @thm:sadj-basic-criterion and @cor:sadj-essential-criterion, $A$ is essentially self-adjoint if and only if $n_+ = n_- = 0$.
 
 ::: example ex:sadj-momentum-indices (Momentum on three intervals)
@@ -18,7 +17,6 @@ Let $I$ be $(0, 1)$, $(0, \infty)$ or $\mathbb{R}$, and let $A_c = -i \frac{d}{d
 
 1. On $(0, 1)$ both are square integrable, and the indices are $(1, 1)$.
 2. On $(0, \infty)$ only $e^{-x}$ is square integrable (@fig:sadj-deficiency), and the indices are $(1, 0)$.
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 3. On $\mathbb{R}$ neither is, and the indices are $(0, 0)$. So $-i \frac{d}{dx}$ on $C_c^\infty(\mathbb{R})$ is essentially self-adjoint, and its closure is the operator $P$ of @sec:sadj-examples.
 
 On $(-\infty, 0)$ the indices are $(0, 1)$ (@exr:sadj-half-line-indices).

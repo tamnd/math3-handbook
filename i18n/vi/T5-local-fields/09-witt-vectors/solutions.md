@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/09-witt-vectors/solutions.md
-source_hash: "a3ade7a1"
+source_hash: "e39e46f1"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Quá trình Poisson phức hợp và quá trình Lévy
 source: content/P4-stochastic-processes/05-poisson-processes/07-ppp-levy.md
-source_hash: "c41bd318"
+source_hash: "5d08f744"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các khoản bồi thường tới công ty bảo hiểm tại các thời đi�
 Cho $(N_t)$ là một quá trình Poisson cường độ $\lambda > 0$, và cho $\xi_1, \xi_2, \ldots$ là các biến thực độc lập có cùng phân phối $\rho$, độc lập với $(N_t)$. Quá trình $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, là một **quá trình Poisson phức hợp** với cường độ $\lambda$ và phân phối bước nhảy $\rho$.
 :::
 
-::: proposition prop:ppp-compound (Số gia và hàm đặc trưng)
+::: proposition prop:ppp-compound (Số gia và hàm đặc trưng) {lean="none: phân phối của tổng phức hợp cần phép lấy điều kiện theo số đếm, mà Lean chưa có"}
 Đặt $\varphi(u) = \mathbb{E}[e^{iu\xi_1}]$. Với một quá trình Poisson phức hợp $(X_t)$:
 
 1. các số gia trên các khoảng rời nhau là độc lập, và $X_t - X_s$ có phân phối của $X_{t-s}$ khi $s < t$;
@@ -49,7 +49,7 @@ Số bước nhảy có cỡ không vượt quá $1$ trong $(s, t]$ có phân ph
 
 Một độ trôi, một phần Brown và các bước nhảy là tất cả những gì một quá trình Lévy có thể có. Các bước nhảy là các điểm của một quá trình Poisson, với một hiệu chỉnh khi các bước nhảy nhỏ không có tổng hữu hạn.
 
-::: proposition prop:ppp-levy-khintchine (Công thức Lévy-Khintchine)
+::: proposition prop:ppp-levy-khintchine (Công thức Lévy-Khintchine) {lean="none: công thức Lévy-Khintchine không có trong Mathlib"}
 Cho $(X_t)$ là một quá trình Lévy. Có đúng một $b \in \mathbb{R}$, một $\sigma^2 \ge 0$ và một độ đo $\nu$ trên $\mathbb{R}$ với $\nu(\{0\}) = 0$ và $\int \min(y^2, 1) \, \nu(dy) < \infty$ sao cho $\mathbb{E}[e^{iuX_t}] = e^{t \psi(u)}$ với mọi $t \ge 0$ và mọi số thực $u$, trong đó
 $$ \psi(u) = ibu - \frac{\sigma^2 u^2}{2} + \int \big(e^{iuy} - 1 - iuy \, \mathbf{1}\{\lvert y \rvert \le 1\}\big) \, \nu(dy) . $$ {#eq:ppp-levy-khintchine}
 Ngược lại, mỗi bộ ba $(b, \sigma^2, \nu)$ như vậy ứng với một quá trình Lévy.
@@ -63,7 +63,7 @@ Lundberg nghiên cứu thặng dư của một công ty bảo hiểm trong luậ
 $$ U_t = u + ct - \sum_{i=1}^{N_t} \xi_i , $$ {#eq:ppp-surplus}
 một quá trình Lévy xuất phát từ $u$. Phá sản là biến cố $U_t < 0$ với một $t$ nào đó. Nếu các khoản bồi thường có trung bình $\mu$ thì trung bình công ty bảo hiểm trả $\lambda \mu$ trong một đơn vị thời gian, nên nó cần $c > \lambda \mu$.
 
-::: proposition prop:ppp-ruin (Phá sản với các khoản bồi thường mũ)
+::: proposition prop:ppp-ruin (Phá sản với các khoản bồi thường mũ) {lean="none: cận xác suất phá sản cần martingale của quá trình phức hợp trong thời gian liên tục, mà Lean chưa có"}
 Giả sử các khoản bồi thường có phân phối mũ với trung bình $\mu$, và $c > \lambda \mu$. Xác suất phá sản là
 $$ \mathbb{P}(U_t < 0 \text{ với ít nhất một } t) = \frac{\lambda \mu}{c} \, e^{-Ru} , \qquad R = \frac{1}{\mu} - \frac{\lambda}{c} . $$ {#eq:ppp-ruin}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "0b625cd3"
+source_hash: "e0b89ebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Cột mốc: các Mục 1.1 đến 1.4, 1.6 đến 1.8, 2.6, 3.2, 3.4, 3.5 và 4.1 đến 4.6. Sau đó đọc các Mục 10.1 đến 10.4, 10.6, 10.8, 11.1 đến 11.3 và 11.5 đến 11.8.
 - Các con số: các Mục 1.1 đến 1.8, 2.5, 3.1 đến 3.6, 4.1 đến 4.5 và 5.1 đến 5.6, và Chương 6.
-- Entropy: các Mục 1.1 đến 1.8, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5 và 4.1 đến 4.6. Sau đó đọc các Mục 5.2, 6.1 đến 6.4 và 7.2, và các Chương 8 và 9.
+- Entropy: các Mục 1.1 đến 1.8, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 3.7 và 4.1 đến 4.6. Sau đó đọc các Mục 5.2, 6.1 đến 6.4 và 7.2, và các Chương 8 và 9.
 - Lộ trình tới N27 Hệ động lực trơn: các Chương 1 đến 6 và 8, và các Mục 10.1 đến 10.5.
 - Lộ trình tới N43 Lý thuyết Ramsey ergodic: cột mốc, các Mục 5.1 đến 5.6 và 7.1 đến 7.7, phần còn lại của Chương 11, và Chương 12.
 - Lộ trình tới N37: các Chương 1 và 3, và các Mục 2.5, 4.1 đến 4.5, 5.1 đến 5.6 và 7.1 đến 7.5. Sau đó đọc các Mục 12.1 đến 12.3, 12.6 và 12.7.

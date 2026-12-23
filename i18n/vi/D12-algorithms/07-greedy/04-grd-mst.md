@@ -1,7 +1,7 @@
 ---
 title: "Trở lại cây khung nhỏ nhất"
 source: content/D12-algorithms/07-greedy/04-grd-mst.md
-source_hash: "fca684c4"
+source_hash: "06d0303d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 D1 đã tìm một [[minimum-spanning-tree|cây khung nhỏ nhất]] của một đồ thị có trọng số liên thông $G = (V, E)$ với $n$ đỉnh và $m$ cạnh theo hai cách tham lam. Thuật toán Kruskal (@alg:kruskal) lấy các cạnh từ nhẹ nhất trở lên và giữ mỗi cạnh không khép chu trình nào. Thuật toán Prim (@alg:prim) cho một cây lớn dần từ một đỉnh và thêm cạnh nhẹ nhất rời khỏi cây. Cả hai đều dựa trên tính chất lát cắt (@thm:cut-property). Lấy một tập cạnh nằm trong một cây khung nhỏ nhất và không cắt qua lát cắt của một tập $S$. Khi đó có thể thêm vào tập đó một cạnh nhẹ nhất trong lát cắt. Chứng minh tính chất lát cắt trong D1 là một lập luận trao đổi. Một tính chất thứ hai là ảnh gương của nó. Nó cho biết những cạnh nào không bao giờ cần.
 
-::: proposition prop:grd-cycle-property (Tính chất chu trình)
+::: proposition prop:grd-cycle-property (Tính chất chu trình) {lean="none: thư viện này chưa có cây khung nhỏ nhất"}
 Cho $C$ là một chu trình của $G$, và cho $e$ là một cạnh của $C$ nặng hơn mọi cạnh khác của $C$. Khi đó không cây khung nhỏ nhất nào chứa $e$.
 :::
 
@@ -20,7 +20,7 @@ Cho $T$ là một cây khung chứa $e = uv$. Bỏ $e$ khỏi $T$ để lại ha
 
 Tính chất chu trình cho một thuật toán tham lam thứ ba, đảo ngược của thuật toán Kruskal: lấy các cạnh từ nặng nhất trở xuống, và bỏ mỗi cạnh mà việc bỏ nó không làm đồ thị mất liên thông. Khi các trọng số khác nhau, hai tính chất này cũng cho thấy cây là duy nhất.
 
-::: proposition prop:grd-mst-unique (Các trọng số khác nhau cho một cây)
+::: proposition prop:grd-mst-unique (Các trọng số khác nhau cho một cây) {lean="none: thư viện này chưa có cây khung nhỏ nhất"}
 Nếu các trọng số của các cạnh của $G$ đôi một khác nhau, thì $G$ có đúng một cây khung nhỏ nhất.
 :::
 
@@ -78,7 +78,7 @@ for {
 }
 ```
 
-::: theorem thm:grd-boruvka (Thuật toán Borůvka)
+::: theorem thm:grd-boruvka (Thuật toán Borůvka) {lean="none: chứng minh cần cây khung nhỏ nhất và tính chất lát cắt, mà thư viện này chưa phát biểu"}
 Với một đồ thị liên thông có các trọng số khác nhau, @alg:grd-boruvka trả về cây khung nhỏ nhất. Mỗi pha làm số thành phần giảm ít nhất một nửa, nên có nhiều nhất $\lfloor \log_2 n \rfloor$ pha, và thuật toán chạy trong $O(m \log n)$ bước.
 :::
 

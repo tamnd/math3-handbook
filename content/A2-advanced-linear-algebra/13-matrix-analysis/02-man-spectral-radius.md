@@ -27,7 +27,7 @@ Let $Ax = \lambda x$ with $x \ne 0$. Then $|\lambda| \, \lVert x \rVert = \lVert
 
 The bound can be poor, as for the matrix $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$. But for each matrix there is a norm that comes close.
 
-::: lemma lem:man-norm-near-rho (A norm near the spectral radius)
+::: lemma lem:man-norm-near-rho (A norm near the spectral radius) {lean="none: the proof needs the Schur triangular form and a scaling by a diagonal matrix, and it is long"}
 Let $A$ be a complex $n \times n$ matrix and $\varepsilon > 0$. There is a norm on $\mathbb{C}^n$ whose operator norm has $\lVert A \rVert \le \rho(A) + \varepsilon$.
 :::
 

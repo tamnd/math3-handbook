@@ -1,0 +1,11 @@
+key: minkowski1890
+type: article
+authors: [Hermann Minkowski]
+title: Ueber die Bedingungen, unter welchen zwei quadratische Formen mit rationalen Coefficienten in einander rational transformirt werden können
+journal: Journal für die reine und angewandte Mathematik
+volume: 106
+year: 1890
+pages: 5-26
+doi: 10.1515/crll.1890.106.5
+open: false
+note: In German. Gives the invariants that decide if two quadratic forms with rational coefficients are equivalent over the rational numbers, with one sign for each prime.

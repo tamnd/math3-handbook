@@ -1,14 +1,14 @@
 ---
 title: Định lý ergodic
 source: content/P4-stochastic-processes/02-countable-chains/06-cmc-ergodic.md
-source_hash: "302c005b"
+source_hash: "225a49c5"
 translator: agent
 reviewed_by: ""
 ---
 
 P1 đã phát biểu định lý ergodic cho các xích hữu hạn và phác thảo chứng minh của nó (@thm:markov-ergodic). Các chuyến đi cho chứng minh đầy đủ trên một tập đếm được. Mỗi chuyến đi từ một trạng thái cố định góp vào tổng một số hạng độc lập, và luật mạnh làm nốt phần còn lại. Với một phân phối $\pi$ trên $S$ và một hàm $f : S \to \mathbb{R}$ với $\sum_y \pi(y) |f(y)| < \infty$, ta viết $\pi(f) = \sum_y \pi(y) f(y)$.
 
-::: theorem thm:cmc-ergodic (Định lý ergodic cho xích Markov)
+::: theorem thm:cmc-ergodic (Định lý ergodic cho xích Markov) {lean="none: định lý ergodic cho xích cần lý thuyết hồi quy, mà Mathlib không có"}
 Cho $P$ tối giản và hồi quy dương, với phân phối dừng $\pi$. Cho $f : S \to \mathbb{R}$ thỏa mãn $\sum_y \pi(y) |f(y)| < \infty$. Khi đó với mỗi phân phối ban đầu $\mu$,
 $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-hầu chắc chắn} . $$ {#eq:cmc-ergodic}
 :::
@@ -46,7 +46,7 @@ Từ $40$, bước ngẫu nhiên phản xạ với $p = 0.4$ cần trung bình $
 
 Một xích không hồi quy dương thì không có phân phối dừng, và tỉ lệ thời gian nó ở tại mỗi trạng thái nhỏ dần đến triệt tiêu.
 
-::: proposition prop:cmc-null-fraction (Các xích không hồi quy dương)
+::: proposition prop:cmc-null-fraction (Các xích không hồi quy dương) {lean="none: chứng minh dựa vào định lý ergodic cho xích Markov, mà Lean chưa có"}
 Cho $P$ tối giản và không hồi quy dương. Với mỗi phân phối ban đầu $\mu$ và mỗi trạng thái $y$, ta có $V_y(n)/n \to 0$ $\mathbb{P}_\mu$-hầu chắc chắn. Vậy với mỗi tập hữu hạn $F \subseteq S$, tỉ lệ các thời điểm $k < n$ với $X_k \in F$ tiến đến $0$.
 :::
 

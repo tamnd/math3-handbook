@@ -1,7 +1,7 @@
 ---
 title: "Các tập đơn"
 source: content/F5-computability/11-turing-degrees/04-tdeg-simple.md
-source_hash: "184e82b8"
+source_hash: "9607ec00"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ for x := 2*e + 1; x < s; x++ {
 }
 ```
 
-::: theorem thm:tdeg-post-simple (Post)
+::: theorem thm:tdeg-post-simple (Post) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Tập $S$ dựng bởi @alg:tdeg-simple, khi chạy qua mọi giai đoạn, là đơn.
 :::
 
@@ -44,7 +44,7 @@ $S$ là c.e.: các giai đoạn tạo thành một phép tính, và $S$ là tậ
 Một lần chạy `Simple` qua $40$ giai đoạn. Hàng $e$ đánh dấu các phần tử của $W_e$ nhỏ hơn $16$, và vạch đánh dấu $2e$. Số được khoanh tròn là phần tử mà $e$ đưa vào $S$, kèm theo giai đoạn. Ở đây $S = \{ 1, 6, 9 \}$.
 :::
 
-::: proposition prop:tdeg-simple-not-creative (Các tập đơn không sáng tạo)
+::: proposition prop:tdeg-simple-not-creative (Các tập đơn không sáng tạo) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Một tập sản sinh có một tập con c.e. vô hạn. Vậy một tập đơn không sáng tạo, và theo @thm:tdeg-myhill-creative nó không đầy đủ m: $K \not\le_m S$.
 :::
 

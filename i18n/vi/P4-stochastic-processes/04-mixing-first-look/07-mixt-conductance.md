@@ -1,7 +1,7 @@
 ---
 title: Độ dẫn và bất đẳng thức Cheeger
 source: content/P4-stochastic-processes/04-mixing-first-look/07-mixt-conductance.md
-source_hash: "f413fe98"
+source_hash: "f8327f8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ \mathcal{E}(f) = \langle (I - P) f, f \rangle_\pi = \frac12 \sum_{x, y} \pi(x
 Để thấy dạng thứ hai, hãy khai triển bình phương. Các số hạng chứa $f(x)^2$ và chứa $f(y)^2$ đều có tổng bằng $\langle f, f \rangle_\pi$, số hạng sau là do tính dừng. Trong cơ sở của @eq:mixt-eigenbasis, ta có $\mathcal{E}(f) = \sum_j (1 - \lambda_j) \langle f, f_j \rangle_\pi^2$. Vậy
 $$ \mathcal{E}(f) \ge \gamma \, \langle f, f \rangle_\pi \quad \text{nếu } \pi(f) = 0 , \qquad \text{với dấu bằng khi } f = f_2 . $$ {#eq:mixt-gap-minimum}
 
-::: theorem thm:mixt-cheeger (Bất đẳng thức Cheeger cho xích)
+::: theorem thm:mixt-cheeger (Bất đẳng thức Cheeger cho xích) {lean="none: bất đẳng thức Cheeger cần một vectơ riêng và một lập luận dài theo các tập mức, mà Lean chưa có"}
 Cho $P$ tối giản và khả nghịch. Khi đó
 $$ \frac{\Phi_*^2}{2} \le \gamma \le 2 \Phi_* . $$
 :::

@@ -21,7 +21,7 @@ If $Su = 0$, then $S(Tu) = T(Su) = T0 = 0$, so $Tu$ is in $\ker S$. If $v = Sx$,
 $A = \operatorname{diag}(1, 1, 2)$ has the eigenspace $E$, the plane $z = 0$, for the eigenvalue $1$. A matrix $B$ that commutes with $A$ maps each vector $u$ of $E$ to a vector $Bu$ of $E$. Here $B$ turns the plane by $60^\circ$ and stretches the $z$-axis by $\tfrac{3}{2}$.
 :::
 
-::: proposition prop:inv-common-eigenvector (A common eigenvector)
+::: proposition prop:inv-common-eigenvector (A common eigenvector) {lean="none: Mathlib has the joint generalized eigenspaces of commuting operators, but not a common eigenvector of two commuting operators with split characteristic polynomials"}
 Let $V \neq \{0\}$ be finite-dimensional over $F$, and let $S$ and $T$ be commuting operators on $V$ whose characteristic polynomials split over $F$. Then $S$ and $T$ have a common eigenvector. Over $\mathbb{C}$ this holds for each pair of commuting operators.
 :::
 
@@ -29,7 +29,7 @@ Let $V \neq \{0\}$ be finite-dimensional over $F$, and let $S$ and $T$ be commut
 The characteristic polynomial of $S$ has a root $\lambda$ in $F$, so the eigenspace $E$ of $S$ for $\lambda$ is not $\{0\}$. By @prop:inv-commuting-eigenspaces it is invariant under $T$. By @cor:inv-charpoly-factors the characteristic polynomial of $T|_E$ divides that of $T$, so it splits, and $T|_E$ has an eigenvector $v$ in $E$. Then $Tv = \mu v$, and $Sv = \lambda v$ because $v$ is in $E$.
 :::
 
-::: proposition prop:inv-simultaneous-triangular (Simultaneous triangularization)
+::: proposition prop:inv-simultaneous-triangular (Simultaneous triangularization) {lean="none: the statement uses triangularizable operators, which Mathlib does not have"}
 Let $S$ and $T$ be commuting operators on a space $V$ with $1 \leq \dim V < \infty$, and let their characteristic polynomials split over $F$. Then one basis of $V$ gives upper triangular matrices to both $S$ and $T$.
 :::
 
@@ -39,7 +39,7 @@ Follow the proof of @thm:inv-triangularization, with a common eigenvector $v_1$ 
 
 For diagonalizable operators we can say more. First, the restriction keeps diagonalizability.
 
-::: lemma lem:inv-restriction-diagonalizable (Restrictions of diagonalizable operators)
+::: lemma lem:inv-restriction-diagonalizable (Restrictions of diagonalizable operators) {lean="none: Mathlib has the restriction of a semisimple operator, but no diagonalizable operators in the sense of a basis of eigenvectors"}
 Let $T$ be diagonalizable on a finite-dimensional $V$, and let $U$ be invariant under $T$. Then $T|_U$ is diagonalizable.
 :::
 
@@ -47,7 +47,7 @@ Let $T$ be diagonalizable on a finite-dimensional $V$, and let $U$ be invariant 
 Let $\mu_1, \dots, \mu_r$ be the distinct eigenvalues of $T$, with eigenspaces $E_1, \dots, E_r$, so $V = E_1 \oplus \dots \oplus E_r$ by @ex:inv-eigenspace-sum. Take $u$ in $U$ and write $u = x_1 + \dots + x_r$ with $x_l$ in $E_l$. Fix $i$, and apply the product of the operators $T - \mu_l I$ over all $l \neq i$. This product maps $x_l$ to $0$ for $l \neq i$, and maps $x_i$ to $c_i x_i$, where $c_i$ is the product of the numbers $\mu_i - \mu_l$ over $l \neq i$. So the image of $u$ is $c_i x_i$. The subspace $U$ is invariant under each $T - \mu_l I$ by @prop:inv-sum-intersection, so also under their product, and $c_i x_i$ is in $U$. Since $c_i \neq 0$, $x_i$ is in $U$. Thus $U = (U \cap E_1) + \dots + (U \cap E_r)$, and this sum is direct by test 2 of @thm:inv-direct-sum-many. A basis of each $U \cap E_l$ consists of eigenvectors, and these bases joined form a basis of $U$ of eigenvectors of $T|_U$.
 :::
 
-::: theorem thm:inv-simultaneous-diagonal (Simultaneous diagonalization)
+::: theorem thm:inv-simultaneous-diagonal (Simultaneous diagonalization) {lean="none: Mathlib has no diagonalizable operators in the sense of a basis of eigenvectors, so no common basis of eigenvectors of two of them"}
 Let $S$ and $T$ be diagonalizable operators on a finite-dimensional space $V$. One basis of $V$ consists of eigenvectors of both $S$ and $T$ exactly when $ST = TS$.
 :::
 

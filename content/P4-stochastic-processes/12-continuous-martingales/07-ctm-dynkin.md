@@ -4,7 +4,7 @@ title: Dynkin's formula and recurrence
 
 For a chain in continuous time with the Q-matrix $Q$ and a function $f$ that is $1$ at one state and $0$ elsewhere, the mean of $f(X_t)$ has the derivative $\mathbb{E}[(Qf)(X_t)]$. This is the forward equation of Chapter 6. For Brownian motion the operator $\frac12 \Delta$ plays the part of $Q$, where $\Delta f = \sum_i \partial_i^2 f$. P6 has the general theory. Here we need one formula.
 
-::: theorem thm:ctm-dynkin (Dynkin's formula)
+::: theorem thm:ctm-dynkin (Dynkin's formula) {lean="none: the proof needs the heat semigroup and martingales in continuous time, which are not in Lean yet"}
 Let $f \in C^2(\mathbb{R}^d)$ have compact support, and let $B$ start at $x$. Then
 $$ N_t = f(B_t) - \int_0^t \tfrac12 \Delta f(B_s) \, ds $$ {#eq:ctm-dynkin-martingale}
 is a martingale for $(\mathcal{F}_t)$. If $\tau$ is a stopping time for $(\mathcal{F}_{t+})$ with $\mathbb{E}_x[\tau] < \infty$, then **Dynkin's formula** holds:
@@ -27,7 +27,7 @@ $$ \mathbb{E}_x[f(B_t)] = f(x) + \int_0^t \mathbb{E}_x\big[\tfrac12 \Delta f(B_s
 If $\Delta f = 0$ up to the time $\tau$, then $f(B_\tau)$ has the mean $f(x)$. We use this between two spheres. A function of $\rho = \lvert y \rvert$ has $\Delta h = h'' + \frac{d-1}{\rho} h'$ for $y \ne 0$, so the following functions have $\Delta h = 0$ away from $0$:
 $$ h(y) = \lvert y \rvert \;\; (d = 1) , \qquad h(y) = \ln \lvert y \rvert \;\; (d = 2) , \qquad h(y) = \lvert y \rvert^{2 - d} \;\; (d \ge 3) . $$ {#eq:ctm-radial}
 
-::: proposition prop:ctm-recurrence (Recurrence and transience)
+::: proposition prop:ctm-recurrence (Recurrence and transience) {lean="none: the proof rests on Dynkin's formula, which is not in Lean yet"}
 Let $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$, and let $0 < r < \lvert x \rvert < R$.
 
 1. With $h$ from @eq:ctm-radial, written as a function of $\lvert y \rvert$, $\displaystyle \mathbb{P}_x(S_r < S_R) = \frac{h(R) - h(\lvert x \rvert)}{h(R) - h(r)}$.

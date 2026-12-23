@@ -8,7 +8,7 @@ Let $n \ge 1$. A $\Sigma_n$ sentence is a sentence with $n$ alternating blocks o
 $$ \mathrm{Tr}_{\Sigma_n} = \{ \ulcorner \sigma \urcorner : \sigma \text{ is a } \Sigma_n \text{ sentence and } \mathfrak{N} \models \sigma \} $$
 with the Gödel numbering of @def:inc-godel-number.
 
-::: proposition prop:ahier-truth (Truth by levels)
+::: proposition prop:ahier-truth (Truth by levels) {lean="none: the statement uses a numbering of the sentences of arithmetic, which Mathlib does not have"}
 1. For every $n \ge 1$, $\mathrm{Tr}_{\Sigma_n}$ is $\Sigma_n$-complete.
 2. A set is arithmetical if and only if it is definable in $\mathfrak{N}$ (@def:dfn-definable).
 3. $\mathrm{Tr}$ is not arithmetical.

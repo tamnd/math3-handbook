@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "353a0145"
+source_hash: "b29a4651"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,11 +99,11 @@ Cho $k$ là một trường, $R = k[x]/(x^2)$, và $\varepsilon: R \to k$, $a + 
 2. Giả sử $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ là khớp. Mỗi số hạng là một không gian vectơ hữu hạn chiều trên $k$, và $\dim_k R^{n_i} = 2n_i$. Tổng đan dấu của các số chiều trong một dãy khớp bằng $0$ (@exr:exsq-alternating), nên $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$. Vế phải là số chẵn, điều này không thể xảy ra.
 :::
 
+@fig:proj-periodic minh họa giải thức này. Vành $k[x]/(x^2)$ không phải là một vành đa thức, và định lý của Hilbert không đúng cho nó. Vành $R$ là vành địa phương (@exr:proj-kaplansky, phần 4), nên mọi $R$-môđun xạ ảnh hữu hạn sinh đều tự do theo @exr:proj-kaplansky, do đó phần 2 cũng loại trừ các giải thức xạ ảnh hữu hạn gồm các môđun hữu hạn sinh. A10 đo hiện tượng này bằng chiều xạ ảnh: $k$ có chiều xạ ảnh $1$ trên $k[x]$, $2$ trên $k[x, y]$, và chiều xạ ảnh vô hạn trên $k[x]/(x^2)$.
+
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
 Trên $R = k[x]/(x^2)$, phép nhân với $x$ biến $1 \mapsto x$ và $x \mapsto 0$. Hạt nhân và ảnh của nó đều là đường thẳng $kx$, cũng là hạt nhân của ánh xạ bổ sung $\varepsilon: R \to k$. Vậy $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$ là một giải thức tự do của $k$ không bao giờ dừng.
 :::
-
-@fig:proj-periodic minh họa giải thức này. Vành $k[x]/(x^2)$ không phải là một vành đa thức, và định lý của Hilbert không đúng cho nó. Vành $R$ là vành địa phương (@exr:proj-kaplansky, phần 4), nên mọi $R$-môđun xạ ảnh hữu hạn sinh đều tự do theo @exr:proj-kaplansky, do đó phần 2 cũng loại trừ các giải thức xạ ảnh hữu hạn gồm các môđun hữu hạn sinh. A10 đo hiện tượng này bằng chiều xạ ảnh: $k$ có chiều xạ ảnh $1$ trên $k[x]$, $2$ trên $k[x, y]$, và chiều xạ ảnh vô hạn trên $k[x]/(x^2)$.
 
 ::: check chk:proj-resolutions
 1. Viết một giải thức tự do của $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ trên $\mathbb{Z}$.

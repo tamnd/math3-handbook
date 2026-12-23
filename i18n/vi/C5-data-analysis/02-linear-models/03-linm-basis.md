@@ -1,7 +1,7 @@
 ---
 title: "Khai triển cơ sở"
 source: content/C5-data-analysis/02-linear-models/03-linm-basis.md
-source_hash: "174bb77c"
+source_hash: "17fff7df"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bước lên bậc 2 loại bỏ một phần năm tổng bình phương phần 
 Số điều kiện của thiết kế đa thức theo bậc $d$, trên thang lũy thừa của mười. Các lũy thừa thô của mã lực tăng theo một đường thẳng, từ 322 ở $d = 1$ đến $7.0 \cdot 10^{26}$ ở $d = 10$, và vượt qua $1/u = 2^{53} \approx 9.0 \cdot 10^{15}$ (nét đứt) giữa $d = 6$ và $d = 7$. Với mã lực được ánh xạ lên $[-1, 1]$, số điều kiện tăng chậm, từ 2.77 đến khoảng 4100.
 :::
 
-::: proposition prop:linm-vandermonde (Số điều kiện của một thiết kế Vandermonde)
+::: proposition prop:linm-vandermonde (Số điều kiện của một thiết kế Vandermonde) {lean="none: Mathlib có định thức Vandermonde, nhưng không có các giá trị kỳ dị hay số điều kiện kappa_2 của một ma trận chữ nhật"}
 Cho $V \in \mathbb{R}^{n \times (d + 1)}$ có các phần tử $v_{ij} = x_i^{\,j}$ với $j = 0, \ldots, d$, tại $n \ge d + 1$ điểm phân biệt $x_i$.
 
 1. Nếu $\lvert x_i \rvert \ge m \ge 1$ với mọi $i$, thì $\kappa_2(V) \ge m^d$.
@@ -75,7 +75,7 @@ Cho $a < \xi_1 < \cdots < \xi_K < b$ là các nút, đặt $\xi_0 = a$ và $\xi_
 
 Với $k = 3$, đây là các [[cubic-spline|spline bậc ba]] của C1 (@def:itp-spline), vốn đặt một nút tại mỗi điểm dữ liệu. Một spline hồi quy có ít nút.
 
-::: proposition prop:linm-spline-dimension (Số chiều của một không gian spline)
+::: proposition prop:linm-spline-dimension (Số chiều của một không gian spline) {lean="none: Mathlib không có spline, tức các đa thức từng khúc có k - 1 đạo hàm liên tục tại các nút, cũng không có cơ sở lũy thừa cắt cụt"}
 Các spline bậc $k$ với các nút $\xi_1 < \cdots < \xi_K$ trong $(a, b)$ tạo thành một không gian vectơ có số chiều $k + 1 + K$. Các hàm
 $$ 1, \ x, \ \ldots, \ x^k, \ (x - \xi_1)_+^k, \ \ldots, \ (x - \xi_K)_+^k $$ {#eq:linm-truncated-power}
 tạo thành một cơ sở, gọi là cơ sở lũy thừa cắt cụt.

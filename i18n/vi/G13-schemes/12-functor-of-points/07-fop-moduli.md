@@ -1,7 +1,7 @@
 ---
 title: "Các họ như hàm tử"
 source: content/G13-schemes/12-functor-of-points/07-fop-moduli.md
-source_hash: "7dc52287"
+source_hash: "1701cf62"
 translator: agent
 reviewed_by: ""
 ---

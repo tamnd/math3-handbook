@@ -8,7 +8,7 @@ Claims reach an insurer at the arrival times $T_1 < T_2 < \cdots$ of a Poisson p
 Let $(N_t)$ be a Poisson process of rate $\lambda > 0$, and let $\xi_1, \xi_2, \ldots$ be independent real variables with one law $\rho$, independent of $(N_t)$. The process $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, is a **compound Poisson process** with the rate $\lambda$ and the jump law $\rho$.
 :::
 
-::: proposition prop:ppp-compound (Increments and characteristic function)
+::: proposition prop:ppp-compound (Increments and characteristic function) {lean="none: the law of the compound sum needs conditioning on the count, which is not in Lean yet"}
 Let $\varphi(u) = \mathbb{E}[e^{iu\xi_1}]$. For a compound Poisson process $(X_t)$:
 
 1. the increments over disjoint intervals are independent, and $X_t - X_s$ has the law of $X_{t-s}$ for $s < t$;
@@ -45,7 +45,7 @@ The number of jumps of size at most $1$ in $(s, t]$ has the law $\operatorname{P
 
 A drift, a Brownian part and jumps are all that a Lévy process can have. The jumps are the points of a Poisson process, with a correction when the small jumps have no finite sum.
 
-::: proposition prop:ppp-levy-khintchine (Lévy-Khintchine formula)
+::: proposition prop:ppp-levy-khintchine (Lévy-Khintchine formula) {lean="none: the Lévy-Khintchine formula is not in Mathlib"}
 Let $(X_t)$ be a Lévy process. There are exactly one $b \in \mathbb{R}$, one $\sigma^2 \ge 0$ and one measure $\nu$ on $\mathbb{R}$ with $\nu(\{0\}) = 0$ and $\int \min(y^2, 1) \, \nu(dy) < \infty$ such that $\mathbb{E}[e^{iuX_t}] = e^{t \psi(u)}$ for all $t \ge 0$ and real $u$, with
 $$ \psi(u) = ibu - \frac{\sigma^2 u^2}{2} + \int \big(e^{iuy} - 1 - iuy \, \mathbf{1}\{\lvert y \rvert \le 1\}\big) \, \nu(dy) . $$ {#eq:ppp-levy-khintchine}
 Conversely, each such triple $(b, \sigma^2, \nu)$ belongs to a Lévy process.
@@ -59,7 +59,7 @@ Lundberg studied the surplus of an insurer in his thesis of 1903 [@lundberg1903]
 $$ U_t = u + ct - \sum_{i=1}^{N_t} \xi_i , $$ {#eq:ppp-surplus}
 a Lévy process with the start $u$. Ruin is the event that $U_t < 0$ for some $t$. If the claims have the mean $\mu$, the insurer pays $\lambda \mu$ on average in a unit of time, so it needs $c > \lambda \mu$.
 
-::: proposition prop:ppp-ruin (Ruin with exponential claims)
+::: proposition prop:ppp-ruin (Ruin with exponential claims) {lean="none: the ruin bound needs the martingale of the compound process in continuous time, which is not in Lean yet"}
 Let the claims be exponential with the mean $\mu$, and let $c > \lambda \mu$. The probability of ruin is
 $$ \mathbb{P}(U_t < 0 \text{ for some } t) = \frac{\lambda \mu}{c} \, e^{-Ru} , \qquad R = \frac{1}{\mu} - \frac{\lambda}{c} . $$ {#eq:ppp-ruin}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Nhiễu của hệ tuyến tính
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/03-man-perturbation.md
-source_hash: "b3710a5c"
+source_hash: "47744fff"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Viết $A + E = A (I + A^{-1} E)$. Vì $\lVert -A^{-1} E \rVert \le \lVert A^{-1
 
 Vậy mọi ma trận $A + E$ với $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ đều khả nghịch: $1 / \kappa(A)$ là một cận dưới cho khoảng cách tương đối từ $A$ tới các ma trận suy biến. Với chuẩn 2, nó chính là khoảng cách đó, như A1 đã tìm ra bằng định lý Eckart và Young.
 
-::: theorem thm:man-perturbation (Nhiễu của một hệ tuyến tính)
+::: theorem thm:man-perturbation (Nhiễu của một hệ tuyến tính) {lean="none: chứng minh cần cận chuỗi Neumann cho nghịch đảo của A cộng E trong một chuẩn toán tử, và nó dài"}
 Cho $A$ khả nghịch, $Ax = b$ với $b \ne 0$, và $(A + E) y = b + e$, theo một chuẩn toán tử với $\kappa(A) \lVert E \rVert / \lVert A \rVert < 1$. Khi đó
 $$ \frac{\lVert y - x \rVert}{\lVert x \rVert} \le \frac{\kappa(A)}{1 - \kappa(A) \lVert E \rVert / \lVert A \rVert} \left( \frac{\lVert E \rVert}{\lVert A \rVert} + \frac{\lVert e \rVert}{\lVert b \rVert} \right) . $$ {#eq:man-perturbation}
 :::
@@ -47,7 +47,7 @@ Cho $y$ là một nghiệm tính được. Sai số $y - x$ chưa biết, nhưng
 $$ \frac{\lVert y - x \rVert}{\lVert x \rVert} \le \kappa(A) \frac{\lVert r \rVert}{\lVert b \rVert} . $$ {#eq:man-residual-bound}
 Phần dư nhỏ không có nghĩa là sai số nhỏ khi $\kappa(A)$ lớn. Phần dư đo một thứ khác, đó là sai số ngược.
 
-::: proposition prop:man-backward-error (Sai số ngược của một nghiệm)
+::: proposition prop:man-backward-error (Sai số ngược của một nghiệm) {lean="none: thư viện này chưa phát biểu kết quả này: chứng minh là một phép tính với ma trận hạng một r nhân y sao"}
 Cho $y \ne 0$ và $r = b - Ay$. Ma trận $E = r y^* / \lVert y \rVert_2^2$ thỏa $(A + E) y = b$ và $\lVert E \rVert_2 = \lVert r \rVert_2 / \lVert y \rVert_2$, và mọi $E'$ với $(A + E') y = b$ đều có $\lVert E' \rVert_2 \ge \lVert r \rVert_2 / \lVert y \rVert_2$.
 :::
 

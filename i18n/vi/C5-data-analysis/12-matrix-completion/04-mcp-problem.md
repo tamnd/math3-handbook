@@ -1,7 +1,7 @@
 ---
 title: "Bài toán hoàn thiện"
 source: content/C5-data-analysis/12-matrix-completion/04-mcp-problem.md
-source_hash: "04dd2598"
+source_hash: "68c7bb5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Các cận này đúng vì $\sum_i \lVert P_{\mathcal U} e_i \rVert^2 = \operato
 
 Định lý tiếp theo là dạng do Recht đưa ra cho kết quả của Candès và Recht. Ta phát biểu nó mà không chứng minh. Trong định lý, $M$ có SVD rút gọn $U \Sigma V^{\mathsf T}$, và $\lVert A \rVert_\infty$ là $|A_{ij}|$ lớn nhất.
 
-::: theorem thm:mcp-recovery (Khôi phục chính xác)
+::: theorem thm:mcp-recovery (Khôi phục chính xác) {lean="none: chứng minh dùng bất đẳng thức Bernstein phi giao hoán và lược đồ golfing, và Mathlib không có các bất đẳng thức tập trung cho ma trận ngẫu nhiên"}
 Cho $M \in \mathbb{R}^{n_1 \times n_2}$ có hạng $r$, với $n_1 \le n_2$. Giả sử không gian cột và không gian hàng của nó có độ kết hợp không quá $\mu_0$, và $\lVert U V^{\mathsf T} \rVert_\infty \le \mu_1 \sqrt{r / (n_1 n_2)}$. Cho $\Omega$ chứa $m$ vị trí được chọn ngẫu nhiên đều. Nếu, với một $\beta > 1$ nào đó,
 $$ m \ge 32 \max(\mu_1^2, \mu_0) \, r (n_1 + n_2) \, \beta \log^2 (2 n_2) , $$
 thì $M$ là nghiệm duy nhất của @eq:mcp-nuclear-min với xác suất ít nhất $1 - 6 \log(n_2) (n_1 + n_2)^{2 - 2\beta} - n_2^{2 - 2\sqrt\beta}$ [@recht2011].

@@ -1,7 +1,7 @@
 ---
 title: "Định lý MRDP"
 source: content/F5-computability/13-hilberts-tenth-problem/06-mrdp-theorem.md
-source_hash: "2cfb7a42"
+source_hash: "0296ed13"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Một chương trình $I_1, \dots, I_n$ (@def:rgm-program) ở *dạng chuẩn* 
 
 Cố định một lần chạy có $s$ bước và các cấu hình $(\ell_t; r_{0, t}, \dots, r_{m, t})$, và một cơ số $B = 2^K$. Đặt mỗi bước $t$ ở vị trí $B^t$: đặt $I = \sum_{t \le s} B^t$, $R_j = \sum_t r_{j, t} B^t$, cho $Z_j$ có chữ số $1$ ở những chỗ $r_{j, t} > 0$, và cho $L_i$ có chữ số $1$ ở những chỗ $\ell_t = i$. Với một dòng $i$ chứa $\mathrm{dec}(r, k)$, cho $M_i$ có chữ số $1$ ở những chỗ $\ell_t = i$ và $r_{r, t} > 0$, và đặt $X_i = L_i + Z_r - 2 M_i$.
 
-::: proposition prop:mrdp-register (Số học hóa một lần chạy)
+::: proposition prop:mrdp-register (Số học hóa một lần chạy) {lean="none: chứng minh mã hóa một lần chạy của máy thanh ghi bằng các chữ số, và chứng minh này dài"}
 Cho $I_1, \dots, I_n$ là một chương trình ở dạng chuẩn với các thanh ghi $R_0, \dots, R_m$, và cho $x \in \mathbb{N}^k$, với $x_j = 0$ khi $j = 0$ và khi $j > k$. Lần chạy trên $x$ tới dòng $n + 1$ khi và chỉ khi có $s$, $K$, $B$, $I$, $R_j$, $Z_j$, $L_i$, $M_i$ và $X_i$ với
 
 1. $B = 2^K$, $B / 2 > n + 1$ và $B / 2 > x_j$ với mọi $j$;

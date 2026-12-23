@@ -1,0 +1,12 @@
+key: wynerziv1989
+type: article
+authors: [Aaron D. Wyner, Jacob Ziv]
+title: Some asymptotic properties of the entropy of a stationary ergodic data source with applications to data compression
+journal: IEEE Transactions on Information Theory
+volume: 35
+number: 6
+year: 1989
+pages: 1250-1258
+doi: 10.1109/18.45281
+open: false
+note: Links the return time of a word to the entropy of the source, with convergence in probability, and uses it for data compression.

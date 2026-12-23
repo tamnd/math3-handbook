@@ -1,0 +1,12 @@
+key: goemanswilliamson1995
+type: article
+authors: [Michel X. Goemans, David P. Williamson]
+title: Improved approximation algorithms for maximum cut and satisfiability problems using semidefinite programming
+journal: Journal of the ACM
+volume: 42
+number: 6
+year: 1995
+pages: 1115-1145
+doi: 10.1145/227683.227684
+open: false
+note: Solves a relaxation of the largest cut with unit vectors and cuts the vectors by a random hyperplane, which gives at least 0.878 of the largest cut.

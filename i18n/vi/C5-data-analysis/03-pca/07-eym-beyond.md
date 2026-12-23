@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài các thành phần chính"
 source: content/C5-data-analysis/03-pca/07-eym-beyond.md
-source_hash: "fabb730c"
+source_hash: "984d3588"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ với $\mu \in \mathbb{R}^p$, $W \in \mathbb{R}^{p \times q}$, $y \sim N(0, I_q)
 
 Tên này thường được rút gọn thành PCA xác suất. Theo mô hình, $x$ có [[multivariate-normal-distribution|phân phối chuẩn nhiều chiều]] $N(\mu, C)$ với $C = W W^{\mathsf T} + \sigma^2 I_p$. Ở đây $C$ là ma trận hiệp phương sai của phân phối của các hàng, như trong P2. Vectơ $y$ chứa $q$ nhân tố ẩn, và nhiễu $\varepsilon$ có cùng phương sai theo mọi hướng. Thay $W$ bằng $W R$ với một ma trận trực giao $R$ không làm thay đổi $C$, nên chỉ có thể ước lượng không gian cột của $W$.
 
-::: theorem thm:eym-ppca (Tipping và Bishop)
+::: theorem thm:eym-ppca (Tipping và Bishop) {lean="none: Mathlib không có lý thuyết hợp lý cực đại cho mô hình chuẩn với hiệp phương sai W W^T + sigma^2 I"}
 Cho $x_1, \dots, x_n$ là các lần rút độc lập từ mô hình @eq:eym-ppca. Cho $S_n = X_c^{\mathsf T} X_c / n$ có các trị riêng $\lambda_1 \ge \dots \ge \lambda_p$ và các vectơ riêng trực chuẩn $v_1, \dots, v_p$, với $\lambda_q > \lambda_{q+1}$ và $\lambda_{q+1} + \dots + \lambda_p > 0$, để $\hat \sigma^2 > 0$ ở dưới. Khi đó một [[maximum-likelihood-estimator|ước lượng hợp lý cực đại]] của $(\mu, W, \sigma^2)$ là
 $$ \hat \mu = \bar x , \qquad \hat \sigma^2 = \frac{\lambda_{q+1} + \dots + \lambda_p}{p - q} , \qquad \hat W = V_q \bigl( \Lambda_q - \hat \sigma^2 I_q \bigr)^{1/2} R , $$ {#eq:eym-ppca-mle}
 với $\Lambda_q = \operatorname{diag}(\lambda_1, \dots, \lambda_q)$ và $R \in \mathbb{R}^{q \times q}$ trực giao bất kỳ. Mọi ước lượng hợp lý cực đại đều có dạng này.

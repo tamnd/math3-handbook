@@ -1,14 +1,14 @@
 ---
 title: Mômen qua độ trôi
 source: content/P4-stochastic-processes/03-harmonic-drift/07-drift-comparison.md
-source_hash: "2f13b75d"
+source_hash: "d381bd39"
 translator: agent
 reviewed_by: ""
 ---
 
 Tính hồi quy dương nói rằng hàng đợi có một phân phối dừng $\pi$ khi $\rho < 1$. Dưới $\pi$, trung bình hàng chờ dài bao nhiêu? Một điều kiện độ trôi với một hàm $g$ thay cho hằng số $\varepsilon$ trả lời những câu hỏi như vậy.
 
-::: theorem thm:drift-comparison (Định lý so sánh)
+::: theorem thm:drift-comparison (Định lý so sánh) {lean="none: chứng minh cần các giới hạn Cesàro từ định lý ergodic cho xích Markov, mà Lean chưa có"}
 Cho $P$ tối giản và hồi quy dương với phân phối dừng $\pi$. Cho $V, g, s : S \to [0, \infty)$ với $s$ bị chặn, và giả sử
 $$ PV \le V - g + s \quad \text{trên } S . $$ {#eq:drift-comparison}
 Khi đó $\pi(g) \le \pi(s)$. Nói riêng, nếu $PV \le V - g + b \mathbf{1}_F$ với một tập $F \subseteq S$ và một số $b \ge 0$ thì $\pi(g) \le b \, \pi(F)$.
@@ -42,7 +42,7 @@ Cho $V \ge 1$ thỏa mãn $PV \le \lambda V$ ngoài một tập $F$, với $0 < 
 $$ \mathbb{E}_x\big[\lambda^{-\tau_F}\big] \le V(x) , \qquad \text{nên} \quad \mathbb{P}_x(\tau_F \ge n) \le V(x) \lambda^n . $$ {#eq:drift-exponential-moment}
 Vậy thời gian để đến $F$ có đuôi mũ. Nếu độ trôi thuộc loại này thì xích cũng hội tụ về phân phối dừng của nó với tốc độ hình học.
 
-::: proposition prop:drift-geometric (Độ trôi hình học, phát biểu không chứng minh)
+::: proposition prop:drift-geometric (Độ trôi hình học, phát biểu không chứng minh) {lean="none: định lý ergodic hình học không có trong Mathlib"}
 Cho $P$ tối giản và không tuần hoàn. Cho $F$ hữu hạn, $V : S \to [1, \infty)$, $0 < \lambda < 1$ và $b < \infty$ với
 $$ PV \le \lambda V + b \mathbf{1}_F \quad \text{trên } S . $$ {#eq:drift-geometric}
 Khi đó $P$ hồi quy dương, và có các hằng số $C < \infty$ và $r < 1$ với

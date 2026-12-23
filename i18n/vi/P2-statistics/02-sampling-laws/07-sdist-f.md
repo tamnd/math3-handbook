@@ -1,7 +1,7 @@
 ---
 title: Phân phối F của Snedecor
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "d03e7fd9"
+source_hash: "d41d6fb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ là **phân phối F** với $m$ và $n$ bậc tự do. Ta viết $F \sim F(m, n
 
 Thứ tự của $m$ và $n$ là quan trọng: $m$ thuộc về tử số và $n$ thuộc về mẫu số. Mỗi đại lượng $\frac Um$ và $\frac Vn$ có kỳ vọng 1, nên $F$ gần 1 khi $m$ và $n$ lớn.
 
-::: proposition prop:sdist-f-density (Mật độ của phân phối $F$ và liên hệ của nó với phân phối beta)
+::: proposition prop:sdist-f-density (Mật độ của phân phối $F$ và liên hệ của nó với phân phối beta) {lean="none: Mathlib has no F law and no density of a quotient of independent variables; the proof is long"}
 Cho $F \sim F(m, n)$. Khi đó $F$ có mật độ
 $$ f_{m,n}(x) = \frac{(m/n)^{m/2}}{\mathrm{B}(\frac m2, \frac n2)} \, x^{m/2 - 1} \Big(1 + \frac{m}{n}x\Big)^{-(m+n)/2} , \qquad x > 0 , $$ {#eq:sdist-f-density}
 và biến $Y = \frac{mF}{mF + n}$ có phân phối $\operatorname{Beta}(\frac m2, \frac n2)$.

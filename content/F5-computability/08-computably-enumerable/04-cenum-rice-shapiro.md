@@ -8,7 +8,7 @@ By Rice's theorem, no nontrivial index set is decidable. Some index sets are sti
 A *finite function* is a partial function $\theta \colon \mathbb{N} \rightharpoonup \mathbb{N}$ with a finite domain. For partial functions $\theta$ and $\psi$, $\theta \subseteq \psi$ means that $\psi(x) = \theta(x)$ for each $x$ in the domain of $\theta$. A class $\mathcal{C}$ of partial computable functions of one argument is *c.e.* if its index set $\{ e : \varphi_e \in \mathcal{C} \}$ is c.e.
 :::
 
-::: theorem thm:cenum-rice-shapiro (Rice-Shapiro theorem)
+::: theorem thm:cenum-rice-shapiro (Rice-Shapiro theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{C}$ be a c.e. class of partial computable functions. Then for every partial computable $\psi$,
 $$ \psi \in \mathcal{C} \iff \theta \in \mathcal{C} \text{ for some finite } \theta \subseteq \psi . $$
 :::

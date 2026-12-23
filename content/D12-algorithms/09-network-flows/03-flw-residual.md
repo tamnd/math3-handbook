@@ -27,7 +27,7 @@ In the right panel of @fig:flw-residual the arc $(s, b)$ has room 1 and the arc 
 
 To augment $f$ along a path $P$ of $N_f$ by an amount $0 < \delta' \le \delta$, treat each arc $(u, v)$ of $P$ in turn. Let $a = \min(\delta', f(v, u))$. Lower $f(v, u)$ by $a$ and raise $f(u, v)$ by $\delta' - a$. So the path first cancels flow on the reverse arc and uses the room on $(u, v)$ for the rest. In both cases the net flow $f(u, v) - f(v, u)$ from $u$ to $v$ grows by exactly $\delta'$.
 
-::: proposition prop:flw-augment (Augmenting raises the value)
+::: proposition prop:flw-augment (Augmenting raises the value) {lean="none: this library has augmenting paths, but not the flow after an augmentation"}
 Let $P$ be an augmenting path for $f$ with residual capacity $\delta$, and let $0 < \delta' \le \delta$. Augmenting $f$ along $P$ by $\delta'$ gives a flow $f'$ with $|f'| = |f| + \delta'$. Its residual capacities are $c_{f'}(u, v) = c_f(u, v) - \delta'$ and $c_{f'}(v, u) = c_f(v, u) + \delta'$ for each arc $(u, v)$ of $P$, and they do not change on the other pairs.
 :::
 
@@ -59,7 +59,7 @@ Input: a flow network $N$ with the source $s$ and the sink $t$.
 
 A search from $s$ in $N_f$, by depth or by breadth, finds a path or reports that there is none, in $O(n + m)$ steps. By @prop:flw-augment, each step of the loop keeps $f$ a flow and raises its value. For integer capacities this proves that the loop stops.
 
-::: proposition prop:flw-ford-fulkerson-integer (Integer capacities)
+::: proposition prop:flw-ford-fulkerson-integer (Integer capacities) {lean="none: the proof needs the augmentation along a path, which this library has not stated yet"}
 If all capacities are integers, then @alg:flw-ford-fulkerson stops. All flows that it computes take integer values. If $f^*$ is the flow it returns, it makes at most $|f^*|$ augmentations, in $O((n + m) |f^*|)$ steps.
 :::
 

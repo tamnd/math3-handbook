@@ -1,7 +1,7 @@
 ---
 title: "Chi phí kỳ vọng"
 source: content/D12-algorithms/01-ram-amortized/07-amz-expected.md
-source_hash: "440fb0df"
+source_hash: "7982340a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Loại thứ hai mạnh hơn, vì không thể có một đầu vào xấu. Hai 
 
 Một kỷ lục của một dãy $a_1, \dots, a_n$ gồm các số phân biệt là một phần tử $a_k$ lớn hơn $a_1, \dots, a_{k-1}$. Phần tử $a_1$ luôn là một kỷ lục. Dãy 3 1 4 5 2 có các kỷ lục 3, 4 và 5. Việc đếm dựa trên một sự kiện. Phần tử $a_k$ là một kỷ lục đúng khi nó là phần tử lớn nhất trong $k$ phần tử đầu tiên.
 
-::: theorem thm:amz-records (Kỷ lục của một hoán vị ngẫu nhiên)
+::: theorem thm:amz-records (Kỷ lục của một hoán vị ngẫu nhiên) {lean="none: chứng minh cần xác suất để phần tử thứ k của một hoán vị ngẫu nhiên là một kỷ lục, mà thư viện này chưa phát biểu"}
 Cho $a_1, \dots, a_n$ là một thứ tự ngẫu nhiên đều của $n$ số phân biệt. Số kỷ lục kỳ vọng là số điều hòa $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$, và do đó nó nằm giữa $\ln(n+1)$ và $1 + \ln n$.
 :::
 

@@ -6,7 +6,7 @@ title: Codes on graphs in practice
 
 The expander codes of this chapter have a linear decoder, but we encode them by a matrix, with a quadratic cost. D. A. Spielman removed this gap. He combined graphs in layers, so that the check letters of one layer protect those of another.
 
-::: proposition prop:expc-spielman (Linear time for both directions, stated)
+::: proposition prop:expc-spielman (Linear time for both directions, stated) {lean="none: the codes of Spielman are not in Mathlib; the book gives no proof"}
 There is a family of binary linear codes of rate $1/4$, whose lengths tend to infinity, with the following properties. The codes can be built in polynomial time. Encoding and decoding take $O(n)$ operations, and the decoder corrects every pattern of at most $\varepsilon n$ errors, for some fixed $\varepsilon > 0$.
 :::
 

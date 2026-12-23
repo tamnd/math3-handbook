@@ -1,7 +1,7 @@
 ---
 title: "Miền ổn định của các phương pháp đa bước"
 source: content/C1-numerical-analysis/12-stiffness/03-stf-multistep-regions.md
-source_hash: "2072905a"
+source_hash: "18900f76"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Nếu $z$ nằm trên biên của $\mathcal{S}$ thì một nghiệm nào đó c�
 $$ \Gamma = \Big\{ \frac{\rho(e^{i \theta})}{\sigma(e^{i \theta})} : 0 \le \theta \le 2 \pi \Big\} , $$ {#eq:stf-locus}
 gọi là **quỹ tích biên** của phương pháp. Đường cong cắt mặt phẳng thành các mảnh liên thông, và trên mỗi mảnh, số nghiệm nằm trong hình tròn không thay đổi.
 
-::: proposition prop:stf-boundary-locus (Quỹ tích biên)
+::: proposition prop:stf-boundary-locus (Quỹ tích biên) {lean="none: chứng minh cần các thành phần liên thông của phần bù của một đường cong và một phép đếm các nghiệm của một đa thức trên mỗi thành phần, và nó dài"}
 Cho $G$ là một thành phần liên thông của $\mathbb{C} \setminus \Gamma$, và cho $z_\infty = \alpha_k/\beta_k$ khi $\beta_k \ne 0$. Khi đó hoặc mọi điểm của $G$ khác $z_\infty$ đều nằm trong $\mathcal{S}$, hoặc không điểm nào của $G$ nằm trong đó. Vậy biên của $\mathcal{S}$ nằm trong $\Gamma$.
 :::
 

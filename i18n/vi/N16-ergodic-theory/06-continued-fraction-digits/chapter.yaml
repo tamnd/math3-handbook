@@ -1,0 +1,9 @@
+title: "Liên phân số và phép biến đổi Gauss"
+budget: 27
+concepts: [gauss-map-continued-fractions, gauss-measure, bounded-distortion, khinchin-constant, levy-constant, gauss-kuzmin-theorem, badly-approximable-number, khinchin-approximation-theorem]
+figures: [n16-gkm-opening, n16-gkm-map, n16-gkm-cylinders, n16-gkm-extension, n16-gkm-distortion, n16-gkm-levy, n16-gkm-lochs, n16-gkm-kuzmin, n16-gkm-large]
+sources: [einsiedler2011, khinchin1964, iosifescukraaikamp2002, kuzmin1932, levy1929, levy1936, khinchin1924b, khinchin1926, khinchin1935, lochs1964, wirsing1974, ryllnardzewski1951, borel1909, borel1912, bernstein1911, artin1924b, series1985, nakada1981, shallit1992, euler1744, knuth1997, mathlib2026]
+source: content/N16-ergodic-theory/06-continued-fraction-digits/chapter.yaml
+source_hash: "7656d45f"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,11 @@
+key: kearnssaul1998
+type: inproceedings
+authors: [Michael Kearns, Lawrence Saul]
+title: Large Deviation Methods for Approximate Probabilistic Inference
+booktitle: Proceedings of the Fourteenth Conference on Uncertainty in Artificial Intelligence (UAI1998)
+pages: 311-319
+year: 1998
+url: https://arxiv.org/abs/1301.7392
+doi: 10.48550/arXiv.1301.7392
+open: true
+note: Uses exponential bounds for sums of independent variables to bound the probabilities in large networks, and contains the bound for the moment generating function of a biased coin with the best constant.

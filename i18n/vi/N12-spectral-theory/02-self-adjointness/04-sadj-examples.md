@@ -1,7 +1,7 @@
 ---
 title: "Ví dụ"
 source: content/N12-spectral-theory/02-self-adjointness/04-sadj-examples.md
-source_hash: "38daa306"
+source_hash: "0cf45d6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ vì $\langle y, B x \rangle = \langle U^{-1} y, A U^{-1} x \rangle$, và khi $x$
 
 ## Toán tử nhân
 
-Theo @ex:sadj-multiplication-adjoint, $M_g$ là tự liên hợp trên miền xác định cực đại của nó khi $g$ là hàm thực, và theo @thm:ubd-multiplication-spectrum, phổ của nó là miền giá trị cốt yếu của $g$, một tập con đóng của $\mathbb{R}$. Một toán tử đường chéo là trường hợp của độ đo đếm trên $\mathbb{Z}$.
+Theo @ex:sadj-multiplication-adjoint, $M_g$ là tự liên hợp trên miền xác định tối đại của nó khi $g$ là hàm thực, và theo @thm:ubd-multiplication-spectrum, phổ của nó là miền giá trị cốt yếu của $g$, một tập con đóng của $\mathbb{R}$. Một toán tử đường chéo là trường hợp của độ đo đếm trên $\mathbb{Z}$.
 
 ## Động lượng và toán tử Laplace trên toàn không gian
 

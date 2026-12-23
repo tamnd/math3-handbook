@@ -18,7 +18,7 @@ Các mêtric của Mục 7.3 là điểm xuất phát của G8. G8 thêm liên t
 
 ## G9 Tôpô vi phân
 
-Chương 4 đã chứng minh định lý Sard và định lý nhúng Whitney cho các đa tạp compact, và dùng các giá trị chính quy để định nghĩa bậc modulo $2$. G9 xây dựng tiếp trên các công cụ này và trên tính hoành của Mục 4.6. Một hàm Morse dựng một đa tạp từ các quai, mỗi quai ứng với một điểm tới hạn. Lý thuyết đối bờ phân loại các đa tạp theo các đa tạp mà chúng làm biên, và cột mốc của G9 là định lý h-đối bờ của Smale. G9 cần G4 và G5.
+Chương 4 đã chứng minh định lý Sard và định lý nhúng Whitney cho các đa tạp compact, và dùng các giá trị chính quy để định nghĩa bậc modulo $2$. G9 xây dựng tiếp trên các công cụ này và trên tính hoành của Mục 4.6. Một hàm Morse dựng một đa tạp từ các quai, mỗi quai ứng với một điểm tới hạn. Lý thuyết cobordism phân loại các đa tạp theo các đa tạp mà chúng làm biên, và cột mốc của G9 là định lý h-cobordism của Smale. G9 cần G4 và G5.
 
 ## G11 Các lớp đặc trưng
 
@@ -26,7 +26,7 @@ Hàm dán của $TS^2$ trong Mục 6.7 quay hai vòng, và $\chi(S^2) = 2$. G11 
 
 ## G12 Nhóm Lie
 
-Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến cực đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
+Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến tối đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
 
 ## G16 Hình học symplectic
 

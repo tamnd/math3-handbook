@@ -1,7 +1,7 @@
 ---
 title: "Chu trình Hamilton"
 source: content/D12-algorithms/12-cook-levin/06-ckl-hamiltonian.md
-source_hash: "3714281f"
+source_hash: "f51cd9c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một hàng được duyệt từ trái sang phải nghĩa là $x_i = 1$, và t�
 Đồ thị có hướng cho một mệnh đề tuyển duy nhất $C_1 = (x_1 \vee \neg x_2 \vee x_3)$, với một hàng sáu nút cho mỗi biến. Chu trình được tô sáng đi sang phải trong các hàng của $x_1$ và $x_3$ và sang trái trong hàng của $x_2$, và ghé thăm $c_1$ bằng một đường vòng từ hàng của $x_1$.
 :::
 
-::: lemma lem:ckl-detour (Đường vòng quay trở lại)
+::: lemma lem:ckl-detour (Đường vòng quay trở lại) {lean="none: chứng minh theo dõi một chu trình Hamilton qua đồ thị của các khối ghép, và chứng minh này dài"}
 Nếu một chu trình Hamilton $H$ của $D_\varphi$ đi vào $c_j$ từ một nút $a$ của hàng $i$, thì nó rời $c_j$ tới nút $b$ của hàng $i$ mà mệnh đề tuyển $C_j$ ghép cặp với $a$.
 :::
 
@@ -30,7 +30,7 @@ Giả sử $H$ rời $c_j$ tới một nút khác. Các cung đi vào $b$ đến
 
 ## Phép quy dẫn
 
-::: theorem thm:ckl-hamiltonian (Chu trình Hamilton là NP-đầy đủ)
+::: theorem thm:ckl-hamiltonian (Chu trình Hamilton là NP-đầy đủ) {lean="none: chứng minh cần bổ đề về các đường vòng, mà thư viện này chưa phát biểu"}
 $\varphi$ thỏa được khi và chỉ khi $D_\varphi$ có một chu trình Hamilton. Vậy DIR-HAM-CYCLE là NP-đầy đủ.
 :::
 
@@ -86,7 +86,7 @@ Các nút đệm là quan trọng. Nếu không có nút đệm giữa đầu c�
 
 ## Từ có hướng sang vô hướng
 
-::: proposition prop:ckl-undirected (Có thể bỏ hướng)
+::: proposition prop:ckl-undirected (Có thể bỏ hướng) {lean="none: chứng minh thay mỗi đỉnh bằng một đường đi gồm ba đỉnh, và chứng minh này dài"}
 Cho $D$ là một đồ thị có hướng với ít nhất hai nút. Thay mỗi nút $v$ bằng một đường đi $v_{\mathrm{in}}$, $v_{\mathrm{mid}}$, $v_{\mathrm{out}}$, và mỗi cung $(u, v)$ bằng cạnh $u_{\mathrm{out}} v_{\mathrm{in}}$. Đồ thị $G$ thu được có một chu trình Hamilton khi và chỉ khi $D$ có. Vậy HAM-CYCLE là NP-đầy đủ.
 :::
 
@@ -110,7 +110,7 @@ for v := range n {
 return h
 ```
 
-::: corollary cor:ckl-tsp (Bài toán người du lịch là NP-khó)
+::: corollary cor:ckl-tsp (Bài toán người du lịch là NP-khó) {lean="none: chứng minh cần tính NP-đầy đủ của bài toán chu trình Hamilton, mà thư viện này chưa phát biểu"}
 Dạng quyết định của [[travelling-salesman-problem|bài toán người du lịch]], “có một lộ trình độ dài nhiều nhất $L$ không?”, là NP-đầy đủ.
 :::
 

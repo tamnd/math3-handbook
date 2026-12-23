@@ -4,7 +4,7 @@ title: Wiener's series
 
 Fix the end point first. For a Brownian motion $B$ on $[0, 1]$ the variable $\xi_0 = B_1$ is normal, and $B_t - t B_1$ starts and ends at $0$. Such a path is a string with fixed ends, and we expand it in the sines $\sin(k \pi t)$. We now go the other way. We start from independent normal coefficients and show that the sum is a Brownian motion.
 
-::: theorem thm:bmc-wiener-series (Wiener's series)
+::: theorem thm:bmc-wiener-series (Wiener's series) {lean="none: uniform convergence of the random series needs a chaining bound, which is not in Lean yet"}
 Let $\xi_0, \xi_1, \xi_2, \ldots$ be independent $N(0, 1)$ variables. Almost surely the series
 $$ B_t = \xi_0 t + \sqrt2 \sum_{k=1}^{\infty} \xi_k \, \frac{\sin(k \pi t)}{k \pi} $$ {#eq:bmc-wiener-series}
 converges uniformly in $t \in [0, 1]$. Its sum, with $B_t = 0$ for all $t$ where the convergence fails, is a Brownian motion on $[0, 1]$ with every path continuous.
@@ -12,7 +12,7 @@ converges uniformly in $t \in [0, 1]$. Its sum, with $B_t = 0$ for all $t$ where
 
 The sum @eq:bmc-wiener-series is the **Wiener series**. Its coefficients have the size $1/k$, and $\sum 1/k = \infty$. So the M-test does not apply, and the proof must use that the terms are random and cancel.
 
-::: lemma lem:bmc-sine-complete (Sines see every continuous function)
+::: lemma lem:bmc-sine-complete (Sines see every continuous function) {lean="none: the proof needs that the sine system is complete, by odd extension from the Fourier basis on AddCircle, which is not in Lean yet"}
 Let $f$ be continuous on $[0, 1]$ with $f(0) = f(1) = 0$. If $\int_0^1 f(t) \sin(k \pi t) \, dt = 0$ for all $k \ge 1$, then $f = 0$.
 :::
 

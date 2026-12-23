@@ -1,7 +1,7 @@
 ---
 title: Tính biểu diễn được
 source: content/F5-computability/09-incompleteness-theorems/03-ginc-representability.md
-source_hash: "3a025eca"
+source_hash: "80ad7c49"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ F2 đã phát biểu rằng mọi hàm tính được đều biểu diễn đư�
 
 Viết $x \preceq y$ cho công thức $\exists v \, (v + x = y)$. Trong $\mathfrak{N}$, nó nói rằng $x \leq y$. Biến $v$ đứng ở bên trái, nơi các tiên đề Q4 và Q5 của @def:pa-robinson tính toán được với một số hạng số ở bên phải: $\mathsf{Q} \vdash a + \bar{n} = S^n(a)$ với mỗi $n$, bằng quy nạp theo $n$ ở bên ngoài lý thuyết.
 
-::: lemma lem:ginc-order (So sánh với các số hạng số)
+::: lemma lem:ginc-order (So sánh với các số hạng số) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Với mỗi $n \in \mathbb{N}$:
 
 1. $\mathsf{Q} \vdash x \preceq \bar{n} \to (x = \bar{0} \vee x = \bar{1} \vee \dots \vee x = \bar{n})$;
@@ -23,7 +23,7 @@ Làm việc trong một mô hình của $\mathsf{Q}$ và dùng quy nạp theo $n
 Với phần 2 khi $n = 0$, $x + 0 = x$ theo Q4, nên $\bar{0} \preceq x$. Với bước quy nạp, giả sử $x \preceq \bar{n}$. Khi đó $x = \bar{k}$ với $k \leq n$ theo phần 1, và $\overline{n + 1 - k} + \bar{k} = \overline{n + 1}$ theo @prop:pa-numerals. Trong trường hợp còn lại, $v + \bar{n} = x$. Nếu $v = 0$ thì $x = \bar{n}$ và $\bar{1} + x = \overline{n + 1}$. Nếu $v = S(u)$ thì $x = S^{n+1}(u) = u + \overline{n + 1}$, nên $\overline{n + 1} \preceq x$.
 :::
 
-::: theorem thm:ginc-representability (Định lý biểu diễn)
+::: theorem thm:ginc-representability (Định lý biểu diễn) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Mọi hàm toàn phần tính được $f : \mathbb{N}^k \to \mathbb{N}$ đều biểu diễn được trong $\mathsf{Q}$, và mọi tập quyết định được $R \subseteq \mathbb{N}^k$ cũng vậy (@def:inc-representable).
 :::
 

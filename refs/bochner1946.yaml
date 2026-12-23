@@ -1,0 +1,11 @@
+key: bochner1946
+type: article
+authors: [Salomon Bochner]
+title: Vector fields and Ricci curvature
+journal: Bulletin of the American Mathematical Society
+volume: 52
+year: 1946
+pages: 776-797
+doi: 10.1090/S0002-9904-1946-08647-4
+open: true
+note: Compares the sign of the Ricci curvature of a compact manifold with its harmonic and Killing vector fields.

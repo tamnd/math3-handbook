@@ -67,7 +67,7 @@ Let $\alpha = \sqrt[3]2$ and $\zeta = \zeta_3$. We find $e$ and $f$ of $M = \mat
 $$ (x + 2)^3 - 2 = x^3 + 6x^2 + 12x + 6 , $$
 an Eisenstein polynomial. So $v(\beta) = \frac13$, and $\mathbb{Q}_3(\alpha)$ is totally ramified of degree $3$. The number $\zeta - 1$ is a root of $(x + 1)^2 + (x + 1) + 1 = x^2 + 3x + 3$, so $v(\zeta - 1) = \frac12$. Then $\frac{\zeta - 1}\beta$ has the valuation $\frac16$. So $e(M/\mathbb{Q}_3) \geq 6$, and $M$ is totally ramified of degree $6$. This element is a uniformizer, and its minimal polynomial is an Eisenstein polynomial of degree $6$.
 
-*$p = 5$.* We have $3^3 = 27 \equiv 2 \pmod 5$, and the derivative $3x^2$ is a unit at $3$. So $\mathbb{Q}_5$ contains one cube root of $2$. The order of $5$ modulo $3$ is $2$, so $M = \mathbb{Q}_5(\zeta)$ is unramified of degree $2$.
+*$p = 5$.* We have $3^3 = 27 \equiv 2 \pmod 5$, and the derivative $3x^2$ is a unit at $3$. So $\mathbb{Q}_5$ contains exactly one cube root of $2$. The order of $5$ modulo $3$ is $2$, so $M = \mathbb{Q}_5(\zeta)$ is unramified of degree $2$.
 
 *$p = 7$.* The cubes modulo $7$ are $0, 1, -1$. So $x^3 - 2$ is irreducible modulo $7$, and $M = \mathbb{Q}_7(\alpha)$ is unramified of degree $3$. It contains $\zeta$, since $\mathbb{Q}_7$ does.
 

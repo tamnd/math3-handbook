@@ -21,7 +21,7 @@ On a box with the corners $\mathbf{a}$ and $\mathbf{b}$ we first map $[0, 1]^n$ 
 
 The product midpoint rule is a Riemann sum with the centres of the sub-boxes as points, so it converges to the integral of each continuous function by @eq:mult-riemann-sum-error. For smooth functions it is much better than a Riemann sum with arbitrary points.
 
-::: proposition prop:mult-midpoint-error (The error of the midpoint rule)
+::: proposition prop:mult-midpoint-error (The error of the midpoint rule) {lean="none: the statement uses partitions of a box, which this library has not defined yet"}
 Let $f$ be of class $C^2$ on an open set that contains the box $Q$, and suppose that its Hessian (@def:hessian) satisfies $|\mathbf{v} \cdot H_f(\mathbf{x}) \mathbf{v}| \le M \lVert \mathbf{v} \rVert^2$ for all $\mathbf{x}$ in $Q$ and all $\mathbf{v}$. Let $P$ be a partition of $Q$ into sub-boxes of diameter at most $d$, with the centres $\mathbf{c}_R$. Then
 $$ \Big| \int_Q f - \sum_R f(\mathbf{c}_R) \, v(R) \Big| \le \frac{M d^2}{8} \, v(Q) . $$
 :::

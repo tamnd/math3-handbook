@@ -4,7 +4,7 @@ title: "The equivalence of the models"
 
 Three definitions of a computable function are now on the table: by register programs (@def:rgm-computable), by Turing machines (@def:turm-computable) and by recursive terms (@def:murec-partial-recursive). They were made in different ways, with different primitives, and they agree.
 
-::: theorem thm:murec-equivalence (Equivalence of the models)
+::: theorem thm:murec-equivalence (Equivalence of the models) {lean="none: the proof needs the normal form and the programs for the partial recursive functions, which this library has not stated yet"}
 For a partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ with $k \ge 1$, the following are equivalent:
 
 1. $f$ is computable by a register program;
@@ -26,7 +26,7 @@ Since the three classes agree, the volume uses the words *computable*, *partial 
 
 The models compute on numbers, and the codes of Chapter 1 carry the computations to other finite objects. A function on strings, on integers or on lists is computable when the function that it induces on the codes is. For integers we use the code $\zeta(n) = 2n$ for $n \ge 0$ and $\zeta(n) = -2n - 1$ for $n < 0$, which lists $0, -1, 1, -2, 2, \dots$ as $0, 1, 2, 3, 4, \dots$. Lists of natural numbers have the codes of @thm:rgm-sequence-coding, and strings over $\{1, \dots, b\}$ the codes $\operatorname{str}_b$ of @prop:rgm-strings.
 
-::: proposition prop:murec-strings (Computing on codes)
+::: proposition prop:murec-strings (Computing on codes) {lean="none: the proof is long and is left to a later pass"}
 The following functions of the codes are primitive recursive.
 
 1. For strings over $\{1, \dots, b\}$: the last letter, the rest without the last letter, adding a letter at the end, the length and concatenation.

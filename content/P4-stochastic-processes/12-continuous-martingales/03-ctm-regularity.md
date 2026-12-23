@@ -4,7 +4,7 @@ title: Regularity and the inequalities
 
 A right-continuous process on $[0, T]$ is fixed by its values on a countable dense set. So the inequalities of P3 pass to continuous time by a limit.
 
-::: proposition prop:ctm-doob (Doob's inequalities)
+::: proposition prop:ctm-doob (Doob's inequalities) {lean="none: Mathlib has maximal_ineq for discrete time only, and the passage to right-continuous paths is long"}
 Let $T > 0$.
 
 1. Let $X$ be a submartingale, and let all its paths be right-continuous. Then $\lambda \, \mathbb{P}\big(\sup_{t \le T} X_t \ge \lambda\big) \le \mathbb{E}[X_T^+]$ for $\lambda > 0$.
@@ -25,7 +25,7 @@ $$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) \le e^{-a^2/(2t)} . $$
 For $a = 2$ and $t = 1$ this is $0.1353$. @cor:ctm-maximum gives the exact value $0.0455$. The bound has the right exponent, and its proof needs no symmetry. So it also works for other processes with an exponential martingale.
 :::
 
-::: proposition prop:ctm-convergence (Convergence)
+::: proposition prop:ctm-convergence (Convergence) {lean="none: the proof needs the upcrossing bound on dyadic times, which is not in Lean yet"}
 Let $X$ be a submartingale, let all its paths be right-continuous, and let $\sup_t \mathbb{E}[X_t^+] < \infty$. Then $X_t$ converges almost surely as $t \to \infty$ to an integrable variable $X_\infty$. If $M$ is a uniformly integrable martingale, and all its paths are right-continuous, then also $M_t \to M_\infty$ in $L^1$, and $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$ almost surely for each $t$.
 :::
 
@@ -37,7 +37,7 @@ For $M$, @thm:mconv-ui gives $M_n \to M_\infty$ in $L^1$ along the integers. For
 
 Both results need right-continuous paths. For the inequalities @ex:ctm-bad-version shows this. For the convergence, take the $U$ of that example, and let $M_t = 1$ if $t - U$ is one of the numbers $0, 1, 2, \ldots$ and $M_t = 0$ otherwise. Again $M_t = 0$ almost surely for each $t$, but no path converges. The next theorem says that good paths can be had. Two processes $M$ and $N$ are modifications of each other if $\mathbb{P}(M_t = N_t) = 1$ for each $t$ (@def:bmc-modification).
 
-::: theorem thm:ctm-cadlag (Càdlàg modification)
+::: theorem thm:ctm-cadlag (Càdlàg modification) {lean="none: the càdlàg modification needs the upcrossing bound and the usual conditions, which are not in Lean yet"}
 Let the filtration satisfy the usual conditions, and let $M$ be a martingale. Then $M$ has a modification $N$ that is a martingale and whose paths are all càdlàg.
 :::
 

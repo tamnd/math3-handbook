@@ -30,7 +30,7 @@ The sentence $\sigma_w$ is computed from $M$ and $w$ by writing down these parts
 The run of the busy beaver with two states as a one-way machine, as a table: the row $t$ shows the cells after $t$ steps, with the state above the head. In the intended structure, $\mathsf{C}_a(t, x)$ holds when the cell in row $t$ and column $x$ holds $a$, and $\mathsf{Q}_q(t, x)$ when the head is there in the state $q$. As a one-way machine it halts after $4$ steps, not $6$, since its move left at cell $0$ keeps the head there. The arrows show what the formula of $\rho$ for the head at cell $0$ says about the step from $t = 2$ to $t = 3$. In row $4$, the state $H$ has no row, so $\eta$ holds.
 :::
 
-::: proposition prop:rice-tableau-sentence (Valid exactly when the machine halts)
+::: proposition prop:rice-tableau-sentence (Valid exactly when the machine halts) {lean="none: the proof needs a first order sentence that describes the runs of a machine, and it is long"}
 $\sigma_w$ is valid exactly when the run of $M$ on $w$ halts.
 :::
 
@@ -42,7 +42,7 @@ For $t = 0$ this is $\iota$, since the value of $\bar{x}$ for $x \ge n$ differs 
 Let the run not halt. Take the intended structure with universe $\mathbb{N}$ and with $\mathsf{Q}_q$ and $\mathsf{C}_a$ read off the run, which goes on for every $t$. It satisfies $\alpha$ and $\iota$. It satisfies each formula of $\rho$: if $\mathsf{Q}_q(t, x)$ and $\mathsf{C}_a(t, x)$ hold, then after $t$ steps the machine is in $q$ on cell $x$, reading $a$, and the row for $q, a$ describes step $t + 1$. It does not satisfy $\eta$, since at no time does the machine meet a pair without a row. So $\sigma_w$ is false in it, and not valid.
 :::
 
-::: theorem thm:rice-church (Church, Turing)
+::: theorem thm:rice-church (Church, Turing) {lean="none: the statement uses a numbering of first order sentences, which Mathlib does not have"}
 There is a finite language $\mathcal{L}$ such that the set of valid sentences of $\mathcal{L}$ is not decidable, and $K$ is m-reducible to it. This proves @thm:henk-church.
 :::
 

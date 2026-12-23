@@ -1,7 +1,7 @@
 ---
 title: Toán tử Laplace và hàm điều hòa
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "9e86acfb"
+source_hash: "55ac5562"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Phương trình $\Delta u = 0$ cho biết gì về các giá trị của $u$? L�
 Sơ đồ năm điểm trên một lưới bước $h$. Giá trị tại tâm nhận trọng số $-4$ và mỗi điểm trong bốn điểm lân cận nhận trọng số $1$; tổng có trọng số chia cho $h^2$ xấp xỉ toán tử Laplace tại tâm. Với một hàm điều hòa, giá trị tại tâm gần với trung bình của bốn điểm lân cận.
 :::
 
-::: proposition prop:hder-five-point (Công thức năm điểm)
+::: proposition prop:hder-five-point (Công thức năm điểm) {lean="none: chứng minh cần công thức Taylor cấp ba dọc theo mỗi trục, và chứng minh này dài"}
 Cho $u$ thuộc lớp $C^4$ trên một tập mở $U \subseteq \mathbb{R}^2$ chứa hình vuông tâm $\mathbf{a}$ và nửa cạnh $h$. Cho $M$ là một cận của $|u_{xxxx}|$ và $|u_{yyyy}|$ trên hình vuông này. Khi đó
 $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u(\mathbf{a} + h\mathbf{e}_2) + u(\mathbf{a} - h\mathbf{e}_2) - 4u(\mathbf{a})}{h^2} - \Delta u(\mathbf{a}) \Big| \le \frac{M h^2}{6} . $$
 :::

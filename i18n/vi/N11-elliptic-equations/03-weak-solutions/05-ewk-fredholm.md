@@ -69,7 +69,7 @@ Cho $\mu \le -\beta$ và $Lu = \mu u$ với $u \in H_0^1(U)$. Theo @eq:ewk-energ
 Với $L = -\Delta$, tập $\Sigma$ là tập các trị riêng $\lambda_k$ của N9 (@thm:psv-eigenfunctions). @fig:ewk-fredholm cho thấy nghiệm lớn lên thế nào khi $\mu$ tới gần một số ngoại lệ. Chương 8 nghiên cứu $\Sigma$ với $L$ tổng quát.
 
 ::: figure fig:ewk-fredholm {fig=n11-ewk-fredholm width=0.95}
-Chuẩn $\lVert u \rVert$ trong $L^2(0, 1)$ của nghiệm của $-u'' - \mu u = f$, $u(0) = u(1) = 0$, theo $\frac{\mu}{\pi^2}$, trên thang logarit. (a) Với $f = x$, có một cực điểm tại mỗi trị riêng $\pi^2 k^2$. (b) Với $f = 1$, không có cực điểm tại $\mu = 4\pi^2$, vì $\int_0^1 \sin 2\pi x \, dx = 0$.
+Chuẩn $\lVert u \rVert$ trong $L^2(0, 1)$ của nghiệm của $-u'' - \mu u = f$, $u(0) = u(1) = 0$, theo $\frac{\mu}{\pi^2}$, trên thang lôgarit. (a) Với $f = x$, có một cực điểm tại mỗi trị riêng $\pi^2 k^2$. (b) Với $f = 1$, không có cực điểm tại $\mu = 4\pi^2$, vì $\int_0^1 \sin 2\pi x \, dx = 0$.
 :::
 
 ::: check chk:ewk-fredholm

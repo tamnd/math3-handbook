@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Knuth-Morris-Pratt"
 source: content/D12-algorithms/10-strings/04-str-kmp.md
-source_hash: "c341b9b3"
+source_hash: "c392b893"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Vòng lặp Go đếm mỗi phép so sánh một chữ cái của mẫu với m�
 
 Với một từ $x$, cho $\sigma(x)$ là độ dài của tiền tố dài nhất của $p$ là một hậu tố của $x$ và ngắn hơn $p$. Bộ so khớp giữ $q = \sigma(t[0:i])$.
 
-::: theorem thm:str-kmp (Tính đúng đắn và chi phí của bộ so khớp)
+::: theorem thm:str-kmp (Tính đúng đắn và chi phí của bộ so khớp) {lean="none: thư viện này chưa phát biểu bộ so khớp của Knuth, Morris và Pratt như một chương trình"}
 Lúc bắt đầu mỗi lượt $i$ của vòng lặp của @alg:str-kmp, $q = \sigma(t[0:i])$. Thuật toán báo đúng các lần xuất hiện của $p$ trong $t$, và nó thực hiện nhiều nhất $2n$ phép so sánh chữ cái. Cùng với hàm tiền tố, nó chạy trong $O(n + m)$ bước.
 :::
 

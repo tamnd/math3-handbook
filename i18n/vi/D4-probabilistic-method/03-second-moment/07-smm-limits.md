@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Khi một vài kết cục hiếm mang phần lớn trung bình, phương sai lớn và phương pháp thất bại. Ta tìm toàn bộ khoảng giá trị của $p$ mà điều này xảy ra với đồ thị của @sec:fmm-limits.
 
-## Một đồ thị có một phần đặc
+## Một đồ thị có một phần dày
 
 Cho $H$ là $K_4$ trên các đỉnh 1, 2, 3, 4, cùng với một đỉnh 5 nữa nối với đỉnh 1. Nó có $v = 5$ đỉnh và $e = 7$ cạnh, nên $e/v = 7/5$. Phần $K_4$ của nó có $6/4 = 3/2$ cạnh trên mỗi đỉnh, nhiều hơn chính $H$. @fig:smm-unbalanced vẽ $H$ và các số mũ của $n$ trong trung bình của hai số đếm.
 
@@ -31,7 +31,7 @@ vì $a > 2/3$. Với khẳng định cuối, trường hợp $\theta = 0$ của 
 
 Nếu một số đếm bằng 0 whp thì mômen bậc hai của nó lớn hơn nhiều so với bình phương trung bình của nó. Phương sai đến từ biến cố hiếm là $G$ có một $K_4$. Khi đó $X_H$ xấp xỉ $4np \to \infty$, vì mỗi đỉnh của $K_4$ có khoảng $np$ láng giềng bên ngoài nó. Hai bản sao của $H$ có cùng $K_4$ và có cạnh treo tại cùng một đỉnh thì chung 6 trong 7 cạnh của chúng, và các cặp này làm $\Delta$ lớn.
 
-Vậy ngưỡng của $H$ không phải là $n^{-5/7}$, nơi trung bình của nó trở nên lớn. Ngưỡng là $n^{-2/3}$, tức ngưỡng của phần đặc nhất của nó. Phía trên $n^{-2/3}$ một $K_4$ xuất hiện, và cùng với nó là một bản sao của $H$. Chương 4 chứng minh rằng ngưỡng của mọi đồ thị cố định đều được xác định theo cách này bởi phần đặc nhất của nó.
+Vậy ngưỡng của $H$ không phải là $n^{-5/7}$, nơi trung bình của nó trở nên lớn. Ngưỡng là $n^{-2/3}$, tức ngưỡng của phần dày nhất của nó. Phía trên $n^{-2/3}$ một $K_4$ xuất hiện, và cùng với nó là một bản sao của $H$. Chương 4 chứng minh rằng ngưỡng của mọi đồ thị cố định đều được xác định theo cách này bởi phần dày nhất của nó.
 
 ## Các giới hạn khác
 

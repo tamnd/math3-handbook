@@ -4109,6 +4109,7 @@
     vi: định lý phân tích Weierstrass
   forms:
     en: [Weierstrass product theorem]
+    vi: [định lý tích Weierstrass]
   home: N5/11-entire/03-ent-weierstrass
   prerequisites: [weierstrass-elementary-factor, entire-function, order-of-zero]
 - id: mittag-leffler-theorem
@@ -4155,7 +4156,7 @@
     vi: tích Blaschke
   forms:
     en: [Blaschke products, finite Blaschke product]
-    vi: [các tích Blaschke]
+    vi: [các tích Blaschke, tích Blaschke hữu hạn]
   home: N5/11-entire/08-ent-blaschke
   prerequisites: [disc-automorphism, infinite-product]
 # N5 Complex Analysis, Chapter 12
@@ -4174,7 +4175,7 @@
     vi: thác triển giải tích
   forms:
     en: [direct analytic continuation, continuation, continued analytically]
-    vi: [thác triển]
+    vi: [thác triển, thác triển giải tích trực tiếp]
   home: N5/12-gamma-zeta/01-gz-continuation
   prerequisites: [function-element, identity-theorem]
 - id: continuation-along-path
@@ -6000,7 +6001,7 @@
 - id: golden-mean-shift
   term:
     en: golden mean shift
-    vi: phép dịch tỉ lệ vàng
+    vi: phép dịch tỉ số vàng
   forms:
     en: [golden mean shifts]
   home: N10/08-symbolic-dynamics/03-symb-sft
@@ -10656,10 +10657,10 @@
 - id: stopping-cubes
   term:
     en: stopping cubes
-    vi: các khối lập phương dừng
+    vi: các hình lập phương dừng
   forms:
     en: [stopping cube, stopping intervals]
-    vi: [khối lập phương dừng, các khoảng dừng]
+    vi: [hình lập phương dừng, các khoảng dừng]
   home: N11/07-lp-estimates/02-ecz-cubes
   prerequisites: [lebesgue-point]
   mathlib: none
@@ -11806,10 +11807,10 @@
 - id: commutator-with-function
   term:
     en: commutator with the function
-    vi: giao hoán tử với hàm
+    vi: hoán tử với hàm
   forms:
     en: [commutator with a function, commutators with a function]
-    vi: [các giao hoán tử với hàm]
+    vi: [các hoán tử với hàm]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [calderon-zygmund-operator, bmo-space]
   mathlib: none
@@ -12524,4 +12525,414 @@
     vi: [công thức tích Trotter, công thức Trotter]
   home: N12/05-stone-theorem/07-ston-trotter
   prerequisites: [stone-theorem, self-adjoint-operator]
+  mathlib: none
+- id: generic-point-of-measure
+  term:
+    en: generic point of a measure
+    vi: điểm điển hình của một độ đo
+  forms:
+    en: [generic points of a measure]
+    vi: [các điểm điển hình của một độ đo]
+  home: N16/05-invariant-measures/03-uqe-generic
+  prerequisites: [weak-convergence-of-measures, dirac-measure]
+  mathlib: none
+- id: group-rotation
+  term:
+    en: group rotation
+    vi: phép quay của nhóm
+  forms:
+    en: [group rotations]
+    vi: [các phép quay của nhóm]
+  home: N16/05-invariant-measures/04-uqe-groups
+  prerequisites: [topological-group, haar-measure]
+  mathlib: none
+- id: odometer
+  term:
+    en: odometer
+    vi: máy đếm cộng một có nhớ
+  forms:
+    en: [odometers]
+    vi: []
+  home: N16/05-invariant-measures/04-uqe-groups
+  prerequisites: [group-rotation, uniquely-ergodic]
+  mathlib: none
+- id: thue-morse-sequence
+  term:
+    en: Thue-Morse sequence
+    vi: dãy Thue-Morse
+  forms:
+    en: []
+    vi: []
+  home: N16/05-invariant-measures/07-uqe-substitutions
+  prerequisites: [word]
+  mathlib: none
+- id: substitution-on-words
+  term:
+    en: substitution on words
+    vi: phép thế trên các từ
+  forms:
+    en: [substitutions on words]
+    vi: []
+  home: N16/05-invariant-measures/07-uqe-substitutions
+  prerequisites: [word, primitive-matrix]
+  mathlib: none
+- id: substitution-system
+  term:
+    en: substitution system
+    vi: hệ động lực của phép thế
+  forms:
+    en: [substitution systems]
+    vi: []
+  home: N16/05-invariant-measures/07-uqe-substitutions
+  prerequisites: [substitution-on-words, minimal-set, uniquely-ergodic]
+  mathlib: none
+- id: gauss-map-continued-fractions
+  term:
+    en: Gauss map of continued fractions
+    vi: phép biến đổi Gauss của liên phân số
+  forms:
+    en: [map of Gauss]
+    vi: [phép biến đổi của Gauss]
+  home: N16/06-continued-fraction-digits/01-gkm-opening
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: gauss-measure
+  term:
+    en: Gauss measure
+    vi: độ đo Gauss
+  forms:
+    en: [measure of Gauss]
+    vi: [độ đo của Gauss]
+  home: N16/06-continued-fraction-digits/03-gkm-gauss-measure
+  prerequisites: [gauss-map-continued-fractions, transfer-operator]
+  mathlib: none
+- id: bounded-distortion
+  term:
+    en: bounded distortion
+    vi: độ méo bị chặn
+  forms:
+    en: [distortion]
+    vi: [độ méo]
+  home: N16/06-continued-fraction-digits/04-gkm-ergodic
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: khinchin-constant
+  term:
+    en: Khinchin's constant
+    vi: hằng số Khinchin
+  forms:
+    en: [constant of Khinchin]
+    vi: [hằng số của Khinchin]
+  home: N16/06-continued-fraction-digits/05-gkm-statistics
+  prerequisites: [gauss-measure, pointwise-ergodic-theorem]
+  mathlib: none
+- id: levy-constant
+  term:
+    en: Lévy's constant
+    vi: hằng số Lévy
+  forms:
+    en: [constant of Lévy]
+    vi: [hằng số của Lévy]
+  home: N16/06-continued-fraction-digits/05-gkm-statistics
+  prerequisites: [gauss-measure, pointwise-ergodic-theorem]
+  mathlib: none
+- id: gauss-kuzmin-theorem
+  term:
+    en: Gauss-Kuzmin theorem
+    vi: định lý Gauss-Kuzmin
+  forms:
+    en: [theorem of Gauss and Kuzmin]
+    vi: [định lý của Gauss và Kuzmin]
+  home: N16/06-continued-fraction-digits/06-gkm-kuzmin
+  prerequisites: [gauss-measure, transfer-operator]
+  mathlib: none
+- id: badly-approximable-number
+  term:
+    en: badly approximable number
+    vi: số xấp xỉ kém
+  forms:
+    en: [badly approximable]
+    vi: [xấp xỉ kém]
+  home: N16/06-continued-fraction-digits/08-gkm-exceptions
+  prerequisites: [gauss-map-continued-fractions]
+  mathlib: none
+- id: khinchin-approximation-theorem
+  term:
+    en: Khinchin's theorem on approximation
+    vi: định lý Khinchin về xấp xỉ
+  forms:
+    en: [theorem of Khinchin on approximation]
+    vi: [định lý của Khinchin về xấp xỉ]
+  home: N16/06-continued-fraction-digits/07-gkm-borel-bernstein
+  prerequisites: [bounded-distortion, levy-constant]
+  mathlib: none
+- id: sesquilinear-form
+  term:
+    en: sesquilinear form
+    vi: dạng nửa song tuyến
+  forms:
+    en: [sesquilinear forms]
+    vi: [các dạng nửa song tuyến]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [hilbert-space]
+  mathlib: none
+- id: form-domain
+  term:
+    en: form domain
+    vi: miền xác định của dạng
+  forms:
+    en: [form domains]
+    vi: [các miền xác định của dạng]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [sesquilinear-form]
+  mathlib: none
+- id: semibounded-operator
+  term:
+    en: semibounded operator
+    vi: toán tử bị chặn một phía
+  forms:
+    en: [semibounded operators, semibounded]
+    vi: [các toán tử bị chặn một phía, bị chặn một phía]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [unbounded-operator, sesquilinear-form]
+  mathlib: none
+- id: closed-sesquilinear-form
+  term:
+    en: closed sesquilinear form
+    vi: dạng nửa song tuyến đóng
+  forms:
+    en: [closed sesquilinear forms]
+    vi: [các dạng nửa song tuyến đóng]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [sesquilinear-form, form-domain, hilbert-space]
+  mathlib: none
+- id: form-core
+  term:
+    en: form core
+    vi: lõi của dạng
+  forms:
+    en: [form cores]
+    vi: [các lõi của dạng]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [closed-sesquilinear-form, operator-core]
+  mathlib: none
+- id: kato-representation-theorem
+  term:
+    en: representation theorem for forms
+    vi: định lý biểu diễn cho dạng
+  forms:
+    en: []
+    vi: []
+  home: N12/06-quadratic-forms/03-qfrm-representation
+  prerequisites: [closed-sesquilinear-form, self-adjoint-operator, riesz-frechet-theorem]
+  mathlib: none
+- id: friedrichs-extension
+  term:
+    en: Friedrichs extension
+    vi: mở rộng Friedrichs
+  forms:
+    en: [Friedrichs extensions]
+    vi: [các mở rộng Friedrichs]
+  home: N12/06-quadratic-forms/04-qfrm-friedrichs
+  prerequisites: [semibounded-operator, kato-representation-theorem, closable-operator]
+  mathlib: none
+- id: dirichlet-laplacian
+  term:
+    en: Dirichlet Laplacian
+    vi: toán tử Laplace Dirichlet
+  forms:
+    en: [Dirichlet Laplacians]
+    vi: [các toán tử Laplace Dirichlet]
+  home: N12/06-quadratic-forms/05-qfrm-dirichlet
+  prerequisites: [friedrichs-extension, laplacian, compact-operator]
+  mathlib: none
+- id: beurling-deny-criterion
+  term:
+    en: Beurling-Deny criterion
+    vi: tiêu chuẩn Beurling-Deny
+  forms:
+    en: [criterion of Beurling and Deny]
+    vi: [tiêu chuẩn của Beurling và Deny]
+  home: N12/06-quadratic-forms/06-qfrm-positivity
+  prerequisites: [closed-sesquilinear-form, kato-representation-theorem, heat-equation]
+  mathlib: none
+- id: krein-extension
+  term:
+    en: Krein extension
+    vi: mở rộng Krein
+  forms:
+    en: [Krein extensions]
+    vi: [các mở rộng Krein]
+  home: N12/06-quadratic-forms/07-qfrm-extensions
+  prerequisites: [friedrichs-extension, semibounded-operator]
+  mathlib: none
+- id: spectral-isomorphism
+  term:
+    en: spectral isomorphism
+    vi: đẳng cấu phổ
+  forms:
+    en: [spectrally isomorphic]
+    vi: [đẳng cấu phổ với nhau]
+  home: N16/07-spectral-theory/02-kpm-koopman
+  prerequisites: [koopman-operator]
+  mathlib: none
+- id: spectral-measure-of-function
+  term:
+    en: spectral measure of a function
+    vi: độ đo phổ của một hàm
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/03-kpm-herglotz
+  prerequisites: [koopman-operator]
+  mathlib: none
+- id: cyclic-subspace-unitary
+  term:
+    en: cyclic subspace of a unitary operator
+    vi: không gian con cyclic của toán tử unita
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/04-kpm-cyclic
+  prerequisites: [spectral-measure-of-function]
+  mathlib: none
+- id: maximal-spectral-type
+  term:
+    en: maximal spectral type
+    vi: kiểu phổ tối đại
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/04-kpm-cyclic
+  prerequisites: [cyclic-subspace-unitary]
+  mathlib: none
+- id: discrete-spectrum-system
+  term:
+    en: discrete spectrum
+    vi: phổ rời rạc
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/06-kpm-discrete
+  prerequisites: [eigenfunction-of-system, group-rotation]
+  mathlib: none
+- id: kronecker-factor
+  term:
+    en: Kronecker factor
+    vi: nhân tử Kronecker
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/07-kpm-kronecker
+  prerequisites: [discrete-spectrum-system, factor-of-system]
+  mathlib: none
+- id: countable-lebesgue-spectrum
+  term:
+    en: countable Lebesgue spectrum
+    vi: phổ Lebesgue đếm được
+  forms:
+    en: []
+    vi: []
+  home: N16/07-spectral-theory/08-kpm-lebesgue
+  prerequisites: [cyclic-subspace-unitary]
+  mathlib: none
+- id: join-of-partitions
+  term:
+    en: join of partitions
+    vi: phân hoạch mịn chung
+  forms:
+    en: [joins of partitions, join of two partitions]
+    vi: [phân hoạch mịn chung của hai phân hoạch]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [partition, sigma-algebra]
+  mathlib: none
+- id: information-function
+  term:
+    en: information function
+    vi: hàm thông tin
+  forms:
+    en: [information of a partition]
+    vi: [thông tin của phân hoạch]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [partition, conditional-expectation]
+  mathlib: none
+- id: entropy-of-partition
+  term:
+    en: entropy of a partition
+    vi: entropy của phân hoạch
+  forms:
+    en: [entropy of a probability vector]
+    vi: [entropy của vectơ xác suất]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [information-function]
+  mathlib: Real.negMulLog
+- id: conditional-entropy
+  term:
+    en: conditional entropy
+    vi: entropy có điều kiện
+  forms:
+    en: [conditional entropies]
+    vi: [các entropy có điều kiện]
+  home: N16/08-entropy/02-kse-partitions
+  prerequisites: [entropy-of-partition, conditional-expectation]
+  mathlib: none
+- id: measure-entropy
+  term:
+    en: entropy of a system
+    vi: entropy của hệ
+  forms:
+    en: [Kolmogorov-Sinai entropy, metric entropy]
+    vi: [entropy Kolmogorov-Sinai, entropy metric]
+  home: N16/08-entropy/03-kse-entropy
+  prerequisites: [measure-preserving-system, entropy-of-partition, join-of-partitions]
+  mathlib: none
+- id: generating-partition
+  term:
+    en: generating partition
+    vi: phân hoạch sinh
+  forms:
+    en: [generator of a system, two-sided generator]
+    vi: [phần tử sinh của hệ, phân hoạch sinh hai phía]
+  home: N16/08-entropy/04-kse-generators
+  prerequisites: [measure-entropy]
+  mathlib: none
+- id: shannon-mcmillan-breiman-theorem
+  term:
+    en: Shannon-McMillan-Breiman theorem
+    vi: định lý Shannon-McMillan-Breiman
+  forms:
+    en: [theorem of Shannon, McMillan and Breiman]
+    vi: [định lý của Shannon, McMillan và Breiman]
+  home: N16/08-entropy/06-kse-smb
+  prerequisites: [measure-entropy, information-function, pointwise-ergodic-theorem]
+  mathlib: none
+- id: variational-principle-entropy
+  term:
+    en: variational principle for entropy
+    vi: nguyên lý biến phân cho entropy
+  forms:
+    en: [variational principle of entropy]
+    vi: [nguyên lý biến phân của entropy]
+  home: N16/08-entropy/09-kse-variational
+  prerequisites: [topological-entropy, measure-entropy]
+  mathlib: none
+- id: measure-of-maximal-entropy
+  term:
+    en: measure of maximal entropy
+    vi: độ đo có entropy cực đại
+  forms:
+    en: [measures of maximal entropy]
+    vi: [các độ đo có entropy cực đại]
+  home: N16/08-entropy/09-kse-variational
+  prerequisites: [variational-principle-entropy]
+  mathlib: none
+- id: parry-measure
+  term:
+    en: Parry measure
+    vi: độ đo Parry
+  forms:
+    en: [Parry measures]
+    vi: [các độ đo Parry]
+  home: N16/08-entropy/09-kse-variational
+  prerequisites: [markov-shift, subshift-of-finite-type, measure-of-maximal-entropy]
   mathlib: none

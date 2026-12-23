@@ -1,0 +1,12 @@
+key: allouche1999
+type: incollection
+authors: [Jean-Paul Allouche, Jeffrey Shallit]
+title: The ubiquitous Prouhet-Thue-Morse sequence
+booktitle: Sequences and their Applications
+publisher: Springer
+year: 1999
+pages: 1-16
+doi: 10.1007/978-1-4471-0551-0_1
+url: https://cs.uwaterloo.ca/~shallit/Papers/ubiq15.pdf
+open: true
+note: A survey of the places where the Thue-Morse sequence occurs, with its history from Prouhet, Thue and Morse.

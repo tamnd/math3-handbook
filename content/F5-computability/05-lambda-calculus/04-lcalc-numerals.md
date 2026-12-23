@@ -13,7 +13,7 @@ where $f^0 x = x$ and $f^{n + 1} x = f (f^n x)$. So $c_0 = \lambda f x.\, x$, $c
 Numerals are normal forms, so by @thm:lcalc-unique-normal-form two different ones are not β-equal. Since $c_n F A \twoheadrightarrow_\beta F^n A$, the operations are
 $$ \begin{aligned} \mathsf{succ} &= \lambda n f x.\, f (n f x), & \mathsf{add} &= \lambda m n f x.\, m f (n f x), \\ \mathsf{mult} &= \lambda m n f.\, m (n f), & \mathsf{exp} &= \lambda m n.\, n m. \end{aligned} $$ {#eq:lcalc-arith}
 
-::: proposition prop:lcalc-arithmetic (Arithmetic on numerals)
+::: proposition prop:lcalc-arithmetic (Arithmetic on numerals) {lean="none: the proof follows the reductions of the terms for every numeral, and it is long"}
 For all $m, n \in \mathbb{N}$: $\mathsf{succ}\, c_n \twoheadrightarrow_\beta c_{n + 1}$, $\mathsf{add}\, c_m c_n \twoheadrightarrow_\beta c_{m + n}$, $\mathsf{mult}\, c_m c_n \twoheadrightarrow_\beta c_{m n}$, and $\mathsf{exp}\, c_m c_n \twoheadrightarrow_\beta c_{m^n}$ for $n \ge 1$.
 :::
 
@@ -53,7 +53,7 @@ So $\mathsf{fst}\, (\mathsf{pair}\, a b) \twoheadrightarrow_\beta a$ and $\maths
 Adding one to a numeral is easy, but a numeral cannot apply $f$ one time fewer. Kleene found the way in 1932: iterate on pairs, and keep the previous value. Let
 $$ \mathsf{next} = \lambda p.\, \mathsf{pair}\, (\mathsf{snd}\, p)\, (\mathsf{succ}\, (\mathsf{snd}\, p)), \qquad \mathsf{pred} = \lambda n.\, \mathsf{fst}\, (n\, \mathsf{next}\, (\mathsf{pair}\, c_0 c_0)). $$ {#eq:lcalc-pred}
 
-::: proposition prop:lcalc-predecessor (Predecessor)
+::: proposition prop:lcalc-predecessor (Predecessor) {lean="none: the proof follows the reductions of the terms for every numeral, and it is long"}
 $\mathsf{pred}\, c_0 \twoheadrightarrow_\beta c_0$, and $\mathsf{pred}\, c_{n + 1} \twoheadrightarrow_\beta c_n$ for every $n$.
 :::
 

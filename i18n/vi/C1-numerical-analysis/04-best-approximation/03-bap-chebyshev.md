@@ -1,7 +1,7 @@
 ---
 title: Đa thức Chebyshev
 source: content/C1-numerical-analysis/04-best-approximation/03-bap-chebyshev.md
-source_hash: "6c80db07"
+source_hash: "beb2596b"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ vì cả hai vế thỏa mãn hệ thức truy hồi với cùng $T_0$ và $T_1$
 
 ## Tính chất cực tiểu
 
-::: theorem thm:bap-chebyshev-minimal (Tính chất cực tiểu của đa thức Chebyshev)
+::: theorem thm:bap-chebyshev-minimal (Tính chất cực tiểu của đa thức Chebyshev) {lean="none: Mathlib có các đa thức Chebyshev, nhưng không có tính chất cực tiểu của chúng trong chuẩn cực đại"}
 Cho $n \ge 1$. Mọi đa thức monic $p$ bậc $n$ thỏa mãn
 $$ \max_{-1 \le x \le 1} \lvert p(x) \rvert \ge 2^{1 - n} , $$
 với dấu bằng khi $p = 2^{1 - n} T_n$.

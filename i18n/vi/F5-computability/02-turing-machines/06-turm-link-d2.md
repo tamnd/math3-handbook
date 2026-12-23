@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: ôtômat hữu hạn"
 source: content/F5-computability/02-turing-machines/06-turm-link-d2.md
-source_hash: "ddd1fc86"
+source_hash: "009213f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Mục này nối chương với các [[finite-automaton|ôtômat hữu hạn]] của D2 (@def:tfm-automaton), và phần còn lại của tập sách không phụ thuộc vào nó. Một ôtômat đọc một từ từng chữ cái một, từ trái sang phải, và không giữ gì ngoài trạng thái của nó. Một máy Turing làm được điều tương tự: nó đọc chữ cái dưới đầu đọc, dịch sang phải, và không bao giờ nhìn lại. Vậy một ôtômat là một máy Turing có đầu đọc chỉ dịch sang phải, và đầu đọc có thể quay lại là cái mà máy thêm vào.
 
-::: proposition prop:turm-automaton (Ôtômat là các máy Turing dịch sang phải)
+::: proposition prop:turm-automaton (Ôtômat là các máy Turing dịch sang phải) {lean="none: thư viện này chưa có mối liên hệ giữa ôtômat của Mathlib và các máy của chương này"}
 1. Cho $A$ là một ôtômat hữu hạn trên $\Sigma$ với các trạng thái $S$, trạng thái bắt đầu $s_0$ và các phép chuyển $\delta_A$. Máy Turing $M_A$ với các trạng thái $S$, trạng thái bắt đầu $s_0$ và các hàng $s, a \mapsto a, \mathrm{R}, \delta_A(s, a)$ với $s \in S$ và $a \in \Sigma$ có lần chạy như sau. Trên mọi từ $w$, nó dừng sau $|w|$ bước, trong trạng thái mà $A$ kết thúc trên $w$.
 2. Cho $M$ là một máy Turing dịch đầu đọc sang phải ở mọi bước, và cho $H$ là một tập các trạng thái của nó. Các từ $w \in \Sigma^*$ mà trên đó $M$ dừng trong một trạng thái của $H$ tạo thành một [[regular-language|ngôn ngữ chính quy]].
 :::

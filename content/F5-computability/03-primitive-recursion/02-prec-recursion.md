@@ -102,7 +102,7 @@ func (t *Term) Eval(calls *int, x ...int) int {
 
 On $\operatorname{add}(x, y)$ the walk makes $3y + 2$ calls: one for the root, one for $\operatorname{proj}^1_1$, and three for each pass of the loop, for the composition, the projection and the successor. On $\operatorname{mult}(x, y)$ it makes $2 + y(3x + 5)$ calls, since pass $i$ costs three calls and then an addition with the last argument $x$. So $\operatorname{mult}(3, 4)$ takes $58$ calls and $\operatorname{mult}(2, 3)$ takes $35$. The factorial $4! = 24$ takes $178$ calls. The terms of this section compute by counting in units, as register programs do, and the costs grow with the values.
 
-::: theorem thm:prec-computable (Primitive recursive functions are computable)
+::: theorem thm:prec-computable (Primitive recursive functions are computable) {lean="none: the proof needs register programs for the basic functions and the rules, which this library has not stated yet"}
 Every primitive recursive function is total and computable by a register program.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Định lý Kolmogorov-Chentsov
 source: content/P4-stochastic-processes/10-brownian-construction/03-bmc-chentsov.md
-source_hash: "e83feae1"
+source_hash: "8f546ec1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giả sử ta biết một quá trình tại các thời điểm nhị phân. N�
 
 Nhắc lại từ N3 rằng một hàm $f$ trên một tập $A \subseteq \mathbb{R}$ là liên tục Hölder bậc $\gamma > 0$ nếu có một số $L$ với $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ với mọi $s, t \in A$. Trên một tập bị chặn, $\gamma$ càng lớn thì đòi hỏi càng mạnh. N3 lấy $\gamma \le 1$. Ta cũng cho phép $\gamma > 1$, nhưng khi đó trên một khoảng chỉ các hàm hằng có tính chất này.
 
-::: theorem thm:bmc-kolmogorov-chentsov (Định lý Kolmogorov-Chentsov)
+::: theorem thm:bmc-kolmogorov-chentsov (Định lý Kolmogorov-Chentsov) {lean="none: Mathlib có điều kiện mômen IsKolmogorovProcess nhưng không có định lý Kolmogorov-Chentsov"}
 Cho $(X_t)_{t \ge 0}$ là một quá trình thực. Giả sử có $\alpha, \beta > 0$, và với mỗi $T > 0$ có một hằng số $C_T$, sao cho
 $$ \mathbb{E} \lvert X_t - X_s \rvert^\alpha \le C_T \lvert t - s \rvert^{1 + \beta} \qquad \text{với mọi } s, t \in [0, T] . $$ {#eq:bmc-moment}
 Khi đó $X$ có một bản sửa đổi $\tilde X$ có mọi quỹ đạo đều liên tục. Hơn nữa, với mỗi $\gamma \in (0, \beta/\alpha)$ và mỗi $T > 0$, mọi quỹ đạo của $\tilde X$ đều liên tục Hölder bậc $\gamma$ trên $[0, T]$.

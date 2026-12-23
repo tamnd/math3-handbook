@@ -1,0 +1,13 @@
+key: bump2013
+type: book
+authors: [Daniel Bump]
+title: Lie Groups
+edition: 2
+series: Graduate Texts in Mathematics 225
+publisher: Springer
+address: New York
+year: 2013
+isbn: 978-1-4614-8023-5
+doi: 10.1007/978-1-4614-8024-2
+open: false
+note: A graduate text. Chapters 15 to 20 treat tori, maximal tori, the Weyl integration formula, the root system and Weyl groups.

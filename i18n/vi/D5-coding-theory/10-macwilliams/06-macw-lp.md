@@ -1,7 +1,7 @@
 ---
 title: "Cận quy hoạch tuyến tính"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "d683ffe8"
+source_hash: "4f2bd8dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = 
 
 Như vậy các số chưa biết $A_d, \dots, A_n$ thỏa các bất đẳng thức tuyến tính. Một bài toán quy hoạch tuyến tính cực đại hóa một hàm tuyến tính, ở đây là tổng của chúng, dưới các ràng buộc là bất đẳng thức tuyến tính.
 
-::: theorem thm:macw-lp (Cận quy hoạch tuyến tính của Delsarte)
+::: theorem thm:macw-lp (Cận quy hoạch tuyến tính của Delsarte) {lean="none: rests on prop:macw-orthogonality"}
 Cho $q \ge 2$ và $1 \le d \le n$.
 
 1. Số $A_q(n, d)$ không vượt quá giá trị lớn nhất của $1 + x_d + \dots + x_n$, lấy trên mọi bộ số thực $x_i \ge 0$ thỏa
@@ -90,7 +90,7 @@ Với $(24, 8)$, cận bằng kích thước của $\mathcal{G}_{24}$, nên khô
 
 Một cách chọn $\beta$ cho mọi $n$ cho ta một đường cong. R. J. McEliece và các đồng tác giả đã tìm ra hai đường cong như vậy với $q = 2$. Đường thứ nhất là @prop:cbd-mrrw, và đường thứ hai tốt ít nhất bằng đường thứ nhất.
 
-::: proposition prop:macw-mrrw (Cận thứ hai của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu)
+::: proposition prop:macw-mrrw (Cận thứ hai của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu) {lean="none: the second linear programming bound of McEliece, Rodemich, Rumsey and Welch is not in Mathlib; the book gives no proof"}
 Đặt $g(s) = h\bigl( \frac{1}{2} (1 - \sqrt{1 - s}) \bigr)$ với $0 \le s \le 1$, trong đó $h$ là hàm entropy nhị phân. Với $0 < \delta < 1/2$,
 $$ \alpha_2(\delta) \le \min_{0 \le u \le 1 - 2\delta} \bigl( 1 + g(u^2) - g(u^2 + 2\delta u + 2\delta) \bigr) . $$ {#eq:macw-mrrw}
 :::

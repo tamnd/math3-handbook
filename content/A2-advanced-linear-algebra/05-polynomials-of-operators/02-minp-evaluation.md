@@ -68,7 +68,7 @@ The matrix $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ has eigenvectors $
 
 The same holds for a triangular matrix. The diagonal entries of a product of upper triangular matrices are the products of the diagonal entries. So if $A$ is upper triangular with diagonal $\lambda_1, \dots, \lambda_n$, then $p(A)$ is upper triangular with diagonal $p(\lambda_1), \dots, p(\lambda_n)$. With the triangular form of Chapter 4 (@thm:inv-triangularization), this gives the next result.
 
-::: proposition prop:minp-spectral-mapping (Eigenvalues of p(T))
+::: proposition prop:minp-spectral-mapping (Eigenvalues of p(T)) {lean="none: Mathlib has the spectral mapping theorem for polynomials over an algebraically closed field, but not the characteristic polynomial of p(T)"}
 Let the characteristic polynomial of $T$ split, as $\chi_T = (x - \lambda_1) \cdots (x - \lambda_n)$. Then the characteristic polynomial of $p(T)$ is $(x - p(\lambda_1)) \cdots (x - p(\lambda_n))$. In particular, the eigenvalues of $p(T)$ are the numbers $p(\lambda)$ for the eigenvalues $\lambda$ of $T$.
 :::
 

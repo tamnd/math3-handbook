@@ -6,7 +6,7 @@ A1 solved $x' = Ax$ and $u_{k+1} = Au_k$ for a diagonalizable $A$, and announced
 
 The matrices $\lambda I$ and $N$ commute, and $N^j$ has ones in the entries $(i, i + j)$ and zeros elsewhere, with $N^k = 0$. So the binomial theorem applies, and its sum stops after $k$ terms.
 
-::: proposition prop:jor-power (Powers of a Jordan block)
+::: proposition prop:jor-power (Powers of a Jordan block) {lean="none: this library has not stated it yet: the proof is the binomial theorem for the commuting matrices lambda I and N"}
 For $m \geq 0$,
 $$ J_k(\lambda)^m = \sum_{j=0}^{k-1} \binom{m}{j} \lambda^{m-j} N^j . $$
 So the entry $(i, i + j)$ of $J_k(\lambda)^m$ is $\binom{m}{j} \lambda^{m-j}$, with $\binom{m}{j} = 0$ for $j > m$, and the entries below the diagonal are $0$.
@@ -15,7 +15,7 @@ So the entry $(i, i + j)$ of $J_k(\lambda)^m$ is $\binom{m}{j} \lambda^{m-j}$, w
 For example,
 $$ J_3(\lambda)^m = \begin{bmatrix} \lambda^m & m \lambda^{m-1} & \binom{m}{2} \lambda^{m-2} \\ 0 & \lambda^m & m \lambda^{m-1} \\ 0 & 0 & \lambda^m \end{bmatrix}. $$
 
-::: theorem thm:jor-exp-block (The exponential of a Jordan block)
+::: theorem thm:jor-exp-block (The exponential of a Jordan block) {lean="none: Mathlib has the matrix exponential, but not its value on a Jordan block"}
 For each real $t$,
 $$ e^{t J_k(\lambda)} = e^{\lambda t} \sum_{j=0}^{k-1} \frac{t^j}{j!} N^j = e^{\lambda t} \begin{bmatrix} 1 & t & \frac{t^2}{2!} & \cdots & \frac{t^{k-1}}{(k-1)!} \\ & 1 & t & \ddots & \vdots \\ & & \ddots & \ddots & \frac{t^2}{2!} \\ & & & 1 & t \\ & & & & 1 \end{bmatrix}. $$
 :::
@@ -65,7 +65,7 @@ Solutions of $x' = J_2(-1)x$. There is one line of eigenvectors, the $x_1$ axis.
 
 The entries of $J^m$ and $e^{tJ}$ give the stability test for each matrix. A1 proved it for diagonalizable matrices only (@prop:stability).
 
-::: corollary cor:jor-stability (Stability for each matrix)
+::: corollary cor:jor-stability (Stability for each matrix) {lean="none: the proof needs the exponential of a Jordan block and the Jordan form of A, and it is long"}
 Let $A$ be a real or complex $n \times n$ matrix.
 
 1. The system $x' = Ax$ is stable exactly when each eigenvalue of $A$ has a negative real part.
@@ -82,7 +82,7 @@ Part 2. Let each $|\lambda| < 1$. An entry of $J^m$ is $0$ or $\binom{m}{j} \lam
 
 The Jordan form changes the speed, not the limit. The solutions decay like $t^{k-1} e^{t \operatorname{Re} \lambda}$, where $k$ is the size of the largest block, and a large block can make a solution grow for a long time before it decays (@fig:jor-exp-entries). For an eigenvalue with $\operatorname{Re} \lambda = 0$, a block of size $1$ gives bounded solutions, and a block of size $2$ or more gives solutions that grow like $t^{k-1}$.
 
-::: proposition prop:jor-det-exp (Determinant of an exponential)
+::: proposition prop:jor-det-exp (Determinant of an exponential) {lean="none: Mathlib has the matrix exponential, but not the formula that its determinant is the exponential of the trace"}
 For each complex $n \times n$ matrix $A$, $\det e^A = e^{\operatorname{tr} A}$. In particular $e^A$ is invertible.
 :::
 
@@ -101,7 +101,7 @@ Let $a, b$ be real with $b \neq 0$, let $C = \begin{bmatrix} a & -b \\ b & a \en
 ::: lean def:jor-real-form
 :::
 
-::: theorem thm:jor-real (The real Jordan form)
+::: theorem thm:jor-real (The real Jordan form) {lean="none: Mathlib has no real Jordan form"}
 Each real square matrix $A$ is similar, by a real invertible matrix, to a real Jordan form. Each pair of blocks $J_k(a - bi)$ and $J_k(a + bi)$ in the complex Jordan form of $A$ becomes one block $C_k(a, b)$.
 :::
 

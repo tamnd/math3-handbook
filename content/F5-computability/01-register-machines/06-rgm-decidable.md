@@ -18,7 +18,7 @@ Every finite set is decidable: a program can compare the input with each element
 
 ## Closure under the Boolean operations
 
-::: theorem thm:rgm-decidable-closure (Closure of the decidable sets)
+::: theorem thm:rgm-decidable-closure (Closure of the decidable sets) {lean="none: the proof needs the macros, which this library has not stated yet"}
 Let $A$ and $B$ be decidable subsets of $\mathbb{N}^k$. Then the complement $\mathbb{N}^k \setminus A$, the union $A \cup B$ and the intersection $A \cap B$ are decidable.
 :::
 

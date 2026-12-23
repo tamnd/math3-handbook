@@ -1,7 +1,7 @@
 ---
 title: Phân tích nguyên sơ
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/05-minp-primary.md
-source_hash: "6cbfbb28"
+source_hash: "83405fc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Thay $T$ vào đẳng thức: $s(T) p(T) + t(T) q(T) = I$. Đặt $E = (tq)(T)$ 
 ::: lean lem:minp-coprime-kernels
 :::
 
-::: theorem thm:minp-primary-decomposition (Phân tích nguyên sơ)
+::: theorem thm:minp-primary-decomposition (Phân tích nguyên sơ) {lean="none: Mathlib có tổng trực tiếp của các không gian riêng suy rộng, nhưng không có phân tích nguyên sơ theo các nhân tử bất khả quy của đa thức tối tiểu cùng các phép chiếu là đa thức theo T"}
 Cho $m_T = p_1^{e_1} \cdots p_k^{e_k}$, với các $p_i$ bất khả quy chuẩn hóa phân biệt, và đặt $V_i = \ker p_i(T)^{e_i}$. Khi đó:
 
 1. $V = V_1 \oplus \dots \oplus V_k$, và mỗi $V_i$ bất biến dưới $T$;
