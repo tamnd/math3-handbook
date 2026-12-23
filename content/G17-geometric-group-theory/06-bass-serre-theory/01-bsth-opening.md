@@ -8,7 +8,7 @@ The group $\mathbb{Z}$ moves the line by whole steps. When we glue the points of
 
 In this chapter a *graph* is a connected topological graph (@def:svk-graph). Each edge $e$ has a *start* $e_-$ and an *end* $e_+$. The two can be equal, and two vertices can be joined by several edges. A Cayley graph has one edge from $g$ to $gs$ for each pair $(g, s)$. A path can run through an edge forward or backward. A path is *reduced* if it never runs through an edge and then at once through the same edge back.
 
-A *tree* is a graph in which no closed path of positive length has distinct edges. Then no closed path of positive length is reduced. For the shortest closed part of such a path passes different vertices and does not turn back, so its edges are distinct. So any two vertices $v$ and $w$ of a tree are the ends of exactly one reduced path. We write $[v, w]$ for it, and $d(v, w)$ for its length.
+A *tree* is a graph in which no closed path of positive length has distinct edges. Then no closed path of positive length is reduced. For the shortest closed part of such a path passes different vertices and does not turn back, so its edges are distinct. So any two vertices $v$ and $w$ of a tree are the ends of exactly one reduced path. We write $[v, w]$ for it and $d(v, w)$ for its length.
 
 ::: lemma lem:bsth-local (Locally injective maps to a tree)
 Let $f \colon X \to T$ be a map from a graph to a tree that sends vertices to vertices and edges to edges and keeps the directions. Suppose that at each vertex of $X$ different starting edges have different images, and different ending edges too. Then $f$ is injective, and $X$ is a tree.
@@ -18,7 +18,7 @@ Let $f \colon X \to T$ be a map from a graph to a tree that sends vertices to ve
 The image of a reduced path is a reduced path. If $f(v) = f(w)$ for two vertices $v \neq w$, then a reduced path from $v$ to $w$ has a closed reduced image of positive length. This is impossible in $T$. So $f$ is injective on the vertices. Two edges with the same image have then the same start, so they are equal. A closed reduced path in $X$ has a closed reduced image, so its length is $0$.
 :::
 
-A second tool shrinks parts of a tree. Let $E'$ be a set of edges of a tree $T$. Shrink each component of $T$ without these edges to a point. The result is a graph with the edges $E'$, and it is again a tree. For in a closed reduced path of it we can insert reduced paths inside the components that were shrunk. This gives a closed reduced path in $T$, so its length is $0$.
+We can also shrink parts of a tree. Let $E'$ be a set of edges of a tree $T$, and shrink each component of $T$ without these edges to a point. The result is again a tree. For in a closed reduced path of it we can insert reduced paths inside the components. This gives a closed reduced path in $T$, so its length is $0$.
 
 ## Actions
 
@@ -33,7 +33,7 @@ Inversions are easy to remove. Put a new vertex in the middle of each edge. An e
 ::: example ex:bsth-three (Three actions)
 @fig:bsth-opening shows three trees with their quotient graphs.
 
-- **$\mathbb{Z}$ on a line.** The vertices are the integers, and $n$ moves $x$ to $x + n$. The quotient graph is one loop.
+- **$\mathbb{Z}$ on a line.** The number $n$ moves the vertex $x \in \mathbb{Z}$ to $x + n$. The quotient graph is one loop.
 - **$F_2$ on its Cayley graph.** There is one orbit of vertices, and there is one orbit of edges for each letter. The quotient graph has one vertex and two loops.
 - **$D_\infty$ on a line.** The reflections $x \mapsto -x$ and $x \mapsto 1 - x$ generate the group. The second one inverts the edge from $0$ to $1$, so we subdivide. The quotient graph is one edge. Its two vertices come from $0$ and $\frac12$, and their stabilizers have order $2$.
 :::
@@ -65,7 +65,7 @@ Let $G$ be free with basis $S$. A closed reduced path in the Cayley graph of $G$
 
 Now let $G$ act freely and without inversions on $T$, with directions that $G$ keeps. The subtrees $gT_0$ contain all vertices. They are disjoint: if $gx = hy$ with $x, y \in T_0$, then $x$ and $y$ lie in one orbit. So $x = y$, and $g^{-1}h$ fixes $x$, so $g = h$. Shrink each $gT_0$ to a point. The result is a tree $T'$, and its vertices correspond to the elements of $G$.
 
-Let $e$ be an edge of $T'$ that starts at $1$. It ends at some $s \neq 1$, and $s \in S$. Different edges $e$ give different $s$, since two edges with the same ends would form a circuit in $T'$. For each $g \in G$ the edges that start at $g$ go to the elements $gs$ with $s \in S$. So $T'$ is the Cayley graph of $G$ and $S$. It is connected, so $S$ generates $G$. An edge from $1$ to $s$ and an edge from $1$ to $s^{-1}$ cannot both exist. For $s$ would move the second one to an edge from $s$ to $1$, and there would be two edges with the ends $1$ and $s$. So $S$ and $S^{-1}$ are disjoint, and a nonempty reduced word in the letters of $S$ is a reduced path in $T'$. This path is not closed, so the word is not $1$ in $G$. So $S$ is a basis. Each orbit of edges outside the translates of $T_0$ has exactly one edge that starts in $T_0$, and this gives the last claim.
+Let $e$ be an edge of $T'$ that starts at $1$. It ends at some $s \neq 1$, and $s \in S$. Different edges $e$ give different $s$, since two edges with the same ends would form a circuit in $T'$. For each $g \in G$ the edges that start at $g$ go to the elements $gs$ with $s \in S$. So $T'$ is the Cayley graph of $G$ and $S$. It is connected, so $S$ generates $G$. An edge from $1$ to $s$ and an edge from $1$ to $s^{-1}$ cannot both exist. For $s$ would move the second one to an edge from $s$ to $1$, and there would be two edges with the ends $1$ and $s$. So $S$ and $S^{-1}$ are disjoint, and a nonempty reduced word in the letters of $S$ is a reduced path in $T'$. This path is not closed, so the word is not $1$ in $G$. So $S$ is a basis. Each orbit of edges outside the translates of $T_0$ has one edge that starts in $T_0$, and this gives the last claim.
 :::
 
 If the quotient graph is finite with $V$ vertices and $E$ edges, then the rank is

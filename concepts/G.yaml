@@ -11725,6 +11725,89 @@
   home: G17/05-ends-of-groups/08-gend-computing
   prerequisites: [ends-of-group]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 6: Bass-Serre theory.
+- id: group-action-on-tree
+  term:
+    en: action on a tree
+    vi: tác động lên một cây
+  forms:
+    en: [actions on a tree, act on a tree, acts on a tree]
+  home: G17/06-bass-serre-theory/01-bsth-opening
+  prerequisites: [group-action, topological-graph]
+  mathlib: none
+- id: hnn-extension
+  term:
+    en: HNN extension
+    vi: mở rộng HNN
+  forms:
+    en: [HNN extensions]
+  home: G17/06-bass-serre-theory/03-bsth-hnn
+  prerequisites: [amalgamated-free-product, group-presentation]
+  mathlib: HNNExtension
+- id: britton-lemma
+  term:
+    en: Britton's lemma
+    vi: bổ đề Britton
+  home: G17/06-bass-serre-theory/03-bsth-hnn
+  prerequisites: [hnn-extension]
+  mathlib: HNNExtension.ReducedWord
+- id: graph-of-groups
+  term:
+    en: graph of groups
+    vi: đồ thị các nhóm
+  forms:
+    en: [graphs of groups]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [topological-graph, group-homomorphism]
+  mathlib: none
+- id: fundamental-group-graph-of-groups
+  term:
+    en: fundamental group of a graph of groups
+    vi: nhóm cơ bản của một đồ thị các nhóm
+  forms:
+    en: [fundamental groups of graphs of groups]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [graph-of-groups, maximal-tree-of-graph, hnn-extension]
+  mathlib: none
+- id: bass-serre-tree
+  term:
+    en: Bass-Serre tree
+    vi: cây Bass-Serre
+  forms:
+    en: [Bass-Serre trees]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [fundamental-group-graph-of-groups, group-action-on-tree]
+  mathlib: none
+- id: kurosh-subgroup-theorem
+  term:
+    en: Kurosh subgroup theorem
+    vi: định lý Kurosh về nhóm con
+  home: G17/06-bass-serre-theory/05-bsth-structure
+  prerequisites: [bass-serre-tree, free-product-of-groups]
+  mathlib: none
+- id: virtually-free-group
+  term:
+    en: virtually free group
+    vi: nhóm tự do ảo
+  forms:
+    en: [virtually free groups]
+  home: G17/06-bass-serre-theory/06-bsth-modular
+  prerequisites: [virtual-property, free-group]
+  mathlib: none
+- id: stallings-ends-theorem
+  term:
+    en: Stallings' theorem on ends
+    vi: định lý Stallings về các đầu
+  home: G17/06-bass-serre-theory/07-bsth-stallings
+  prerequisites: [ends-of-group, structure-tree, hnn-extension]
+  mathlib: none
+- id: property-fa
+  term:
+    en: property FA
+    vi: tính chất FA
+  home: G17/06-bass-serre-theory/08-bsth-fa
+  prerequisites: [group-action-on-tree]
+  mathlib: none
 # G9 Differential Topology, Chapter 6: Morse theory.
 - id: nondegenerate-critical-point
   term:

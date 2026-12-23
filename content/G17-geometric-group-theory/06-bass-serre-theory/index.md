@@ -2,13 +2,13 @@
 title: "Bass-Serre theory"
 ---
 
-A tree is a poor space: between two points there is only one way. So a group that acts on a tree cannot hide much. In @fig:bsth-opening three groups act on trees, and the quotient graphs below are small. The quotient graph alone does not give the group back. But if we also write the stabilizers at its vertices and edges, then we get the whole group.
+In @fig:bsth-opening three groups act on trees, and the quotient graphs below are small. The quotient graph alone does not give the group back. But if we also write the stabilizers at its vertices and edges, then we get the whole group.
 
 ::: figure fig:bsth-opening {fig=g17-bsth-opening width=1.0}
 Three groups act on trees. Below each tree is its quotient graph. For $D_\infty$ the hollow vertices are the middle points of the old edges.
 :::
 
-Free groups, amalgams and the groups $BS(m, n)$ are examples. The theory gives normal forms for them, and it describes their subgroups without a computation with words. With the tree of Chapter 5 it proves the theorem of Stallings: a group with more than one end splits over a finite group. At the end we meet groups for which no such splitting exists.
+The theory gives normal forms for amalgams and for the groups $BS(m, n)$, and it describes their subgroups. With the tree of Chapter 5 it proves the theorem of Stallings: a finitely generated group with more than one end splits over a finite group. At the end we meet groups that do not split at all.
 
 ## Goals
 

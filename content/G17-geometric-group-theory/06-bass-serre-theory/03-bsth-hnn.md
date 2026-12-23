@@ -5,7 +5,7 @@ title: "HNN extensions"
 Take a space $X$ and attach the ends of a cylinder to two curves $\gamma$ and $\delta$ in $X$ (@fig:bsth-hnn). There is a new loop $t$ that runs along the cylinder, and in the new space $t\gamma t^{-1}$ is homotopic to $\delta$.
 
 ::: figure fig:bsth-hnn {fig=g17-bsth-hnn width=0.95}
-Left: a space $X$ and a cylinder that joins the curves $\gamma$ and $\delta$. The loop $t$ runs through the cylinder from $\delta$ to $\gamma$. Right: a covering space in which the cylinders are unrolled. Each copy of $X$ gives a vertex of a tree, and each cylinder an edge.
+Left: a space $X$ and a cylinder that joins the curves $\gamma$ and $\delta$. Right: a covering space in which the cylinders are unrolled. Each copy of $X$ gives a vertex of a tree, and each cylinder an edge.
 :::
 
 ::: definition def:bsth-hnn (HNN extension)
@@ -14,7 +14,7 @@ $$ A *_\varphi = \langle A, t \mid t c t^{-1} = \varphi(c) \text{ for all } c \i
 the quotient of $A * \langle t \rangle$ by the normal closure of the elements $tct^{-1}\varphi(c)^{-1}$. $A$ is the *base group*, and $t$ is the *stable letter*.
 :::
 
-The name honours Higman, Neumann and Neumann. For $A = \langle a \rangle \cong \mathbb{Z}$, $C = \langle a^m \rangle$, $D = \langle a^n \rangle$ and $\varphi(a^m) = a^n$ we get the group $BS(m, n)$ of @def:wmet-bs. For $C = D = 1$ we get $A * \mathbb{Z}$. For $C = D = A$ we get a semidirect product of $A$ and $\mathbb{Z}$.
+For $A = \langle a \rangle \cong \mathbb{Z}$, $C = \langle a^m \rangle$, $D = \langle a^n \rangle$ and $\varphi(a^m) = a^n$ we get the group $BS(m, n)$ of @def:wmet-bs. For $C = D = 1$ we get $A * \mathbb{Z}$. For $C = D = A$ we get a semidirect product of $A$ and $\mathbb{Z}$.
 
 More generally, let $\varphi_i \colon C_i \to D_i$ for $i \in I$ be isomorphisms between subgroups of $A$. We add one stable letter $t_i$ for each $i$, with the relations $t_ict_i^{-1} = \varphi_i(c)$ for $c \in C_i$. Section 6.4 needs this.
 
@@ -22,7 +22,7 @@ More generally, let $\varphi_i \colon C_i \to D_i$ for $i \in I$ be isomorphisms
 
 An element of the new group $G$ is a word
 $$ w = g_0 \, t_{i_1}^{\varepsilon_1} \, g_1 \, t_{i_2}^{\varepsilon_2} \cdots t_{i_n}^{\varepsilon_n} \, g_n , \qquad g_k \in A, \quad \varepsilon_k = \pm 1 . $$ {#eq:bsth-word}
-A *pinch* in $w$ is a part $t_ict_i^{-1}$ with $c \in C_i$, or $t_i^{-1}dt_i$ with $d \in D_i$. We can replace it by $\varphi_i(c)$ or by $\varphi_i^{-1}(d)$. This removes two stable letters. A word without a pinch is *reduced*.
+A *pinch* in $w$ is a part $t_ict_i^{-1}$ with $c \in C_i$, or $t_i^{-1}dt_i$ with $d \in D_i$. We can replace it by $\varphi_i(c)$ or by $\varphi_i^{-1}(d)$. A word without a pinch is *reduced*.
 
 ::: theorem thm:bsth-britton (Britton's lemma) {lean="none: Mathlib has HNNExtension.ReducedWord; the tie is not made yet"}
 A word as in @eq:bsth-word with $n \geq 1$ that is $1$ in $G$ contains a pinch. If a reduced word equals another reduced word in $G$, then both have the same number of stable letters. The map $A \to G$ is injective.
@@ -37,7 +37,7 @@ that contains no part $t_i1t_i^{-1}$ or $t_i^{-1}1t_i$ and in which $x_k \in R_{
 
 *The action.* An element $a \in A$ changes $\alpha$ to $\alpha a$. To multiply by $t_i$, write $\alpha = xd$ with $x \in R_{D_i}$ and $d \in D_i$. In $G$ we have $xdt_i = xt_i\varphi_i^{-1}(d)$. So we replace $\alpha$ by $xt_i\varphi_i^{-1}(d)$, except if $x = 1$ and the letter before $\alpha$ is $t_i^{-1}$. In this case the end of the word is $x_nt_i^{-1}d$, and we replace it by $x_n\varphi_i^{-1}(d)$. For $t_i^{-1}$ we do the same with $\alpha = xc$, $x \in R_{C_i}$, $c \in C_i$ and $\varphi_i$ in place of $\varphi_i^{-1}$.
 
-*Inverse maps.* We apply $t_i$ and then $t_i^{-1}$. In the first case the word now ends in $xt_i\varphi_i^{-1}(d)$, and $\varphi_i^{-1}(d) \in C_i$ has the representative $1$. So this is the exceptional case for $t_i^{-1}$, and we get $xd = \alpha$ back. In the exceptional case the new last entry is $x_n\varphi_i^{-1}(d)$ with $x_n \in R_{C_i}$. If $x_n = 1$, then the letter before it is not $t_i$, since the old word was a normal form. So $t_i^{-1}$ gives $x_nt_i^{-1}d$, the old word. The other order is similar. So $t_i$ acts as a bijection.
+*Inverse maps.* We apply $t_i$ and then $t_i^{-1}$. In the first case the word now ends in $xt_i\varphi_i^{-1}(d)$. This is the exceptional case for $t_i^{-1}$, and we get $xd = \alpha$ back. In the exceptional case the new last entry is $x_n\varphi_i^{-1}(d)$ with $x_n \in R_{C_i}$. If $x_n = 1$, then the letter before it is not $t_i$, since the old word was a normal form. So $t_i^{-1}$ gives $x_nt_i^{-1}d$, the old word. The other order is similar. So $t_i$ acts as a bijection.
 
 *Relations.* Let $c \in C_i$. Multiply first by $\varphi_i(c)$ and then by $t_i$. The entry $\alpha = xd$ becomes $xd\varphi_i(c)$, with the same $x$. So the result is as for $t_i$, but with $\varphi_i^{-1}(d)c$ in place of $\varphi_i^{-1}(d)$. This is also the result of $t_i$ and then $c$. So $G$ acts on $\Omega$.
 
@@ -63,27 +63,27 @@ The relation is kept, since $ta^4t^{-1} = a^6$. The image contains $t$, $a^2$ an
 ::: example ex:bsth-lamplighter (The lamplighter group is not finitely presented)
 Let $a_i = t^iat^{-i}$. The group $L_2$ has the generators $a, t$ and the relators $a^2$ and $[a_i, a_j]$ (@def:wmet-lamplighter). Suppose that $L_2$ is finitely presented. By @prop:wmet-fp-generators finitely many of these relators are enough. So there is $N \geq 1$ such that $L_2$ is the group $G_N$ with the relators $a^2$ and $[a_i, a_j]$ for $|i - j| \leq N$.
 
-Let $B$ be the group $(\mathbb{Z}/2)^{N+1}$ with the basis $a_0, \dots, a_N$, and let $\varphi(a_i) = a_{i+1}$ for $i < N$. This is an isomorphism from $C = \langle a_0, \dots, a_{N-1} \rangle$ to $D = \langle a_1, \dots, a_N \rangle$. The HNN extension $B *_\varphi$ is $G_N$, since in it $a_i = t^ia_0t^{-i}$ for $i \leq N$. The element $a_{N+1} = ta_Nt^{-1}$ of $L_2$ commutes with $a_0$. But the word
+Let $B$ be the group $(\mathbb{Z}/2)^{N+1}$ with the basis $a_0, \dots, a_N$, and let $\varphi(a_i) = a_{i+1}$ for $i < N$. This is an isomorphism from $C = \langle a_0, \dots, a_{N-1} \rangle$ to $D = \langle a_1, \dots, a_N \rangle$. The HNN extension $B *_\varphi$ is $G_N$, since in it $a_i = t^ia_0t^{-i}$ for $i \leq N$. In $L_2$ the element $a_{N+1} = ta_Nt^{-1}$ commutes with $a_0$. But the word
 $$ [a_{N+1}, a_0] = ta_Nt^{-1} \, a_0 \, ta_Nt^{-1} \, a_0 $$
 is reduced in $B *_\varphi$, since $a_N \notin C$ and $a_0 \notin D$. So it is not $1$, a contradiction.
 :::
 
 ## The tree
 
-Let $T$ be the graph whose vertices are the cosets $gA$ and whose edges are the cosets $gD$, where $gD$ starts at $gA$ and ends at $gtA$. The end is well defined, since $gdtA = gt\varphi^{-1}(d)A = gtA$. The group $A *_\varphi$ acts on $T$ from the left, and the quotient graph is a loop. The edges that start at $A$ are the cosets $aD$ with $a \in A$. The edges that end at $A$ are the cosets $at^{-1}D$, and they depend only on $aC$. A word as in @eq:bsth-word is a path from $A$ in this graph, and the path turns back exactly at a pinch. So @thm:bsth-britton says that $T$ is a tree. @thm:bsth-graph-tree below gives the details for all graphs of groups.
+Let $T$ be the graph whose vertices are the cosets $gA$ and whose edges are the cosets $gD$, where $gD$ starts at $gA$ and ends at $gtA$. The group $A *_\varphi$ acts on $T$ from the left, and the quotient graph is a loop. The edges that start at $A$ are the cosets $aD$ with $a \in A$. The edges that end at $A$ are the cosets $at^{-1}D$, and they depend only on $aC$. A word as in @eq:bsth-word is a path from $A$ in this graph, and the path turns back exactly at a pinch. So @thm:bsth-britton says that $T$ is a tree. @thm:bsth-graph-tree below gives the details for all graphs of groups.
 
 ::: example ex:bsth-bs-tree (Trees of Baumslag-Solitar groups)
-The tree of $BS(m, n)$ has at each vertex $|n|$ starting and $|m|$ ending edges. For $BS(2, 3)$ all valences are $5$. The word of @ex:bsth-not-one runs through $4$ edges and never turns back (@fig:bsth-britton).
+The tree of $BS(m, n)$ has at each vertex $|n|$ starting and $|m|$ ending edges. The word of @ex:bsth-not-one runs through $4$ edges of the tree of $BS(2, 3)$ and never turns back (@fig:bsth-britton).
 
-For $BS(1, 2)$ the valence is $3$, and exactly one edge ends at each vertex. So a reduced path first runs backward and then forward, and the backward rays from any two vertices meet. They all belong to one end of $T$. The group fixes this end, and it fixes no vertex. This is the tree behind the sheets of the Cayley graph in Chapter 1.
+For $BS(1, 2)$ the valence is $3$, and exactly one edge ends at each vertex. So a reduced path first runs backward and then forward, and the backward rays from any two vertices meet. They all belong to one end of $T$. The group fixes this end, and it fixes no vertex.
 :::
 
 ::: figure fig:bsth-britton {fig=g17-bsth-britton width=0.95}
-The tree of $BS(2, 3)$ near the vertex $A = \langle a \rangle$. Three arrows start at each vertex, and two end there. The heavy path belongs to the word $tat^{-1}ata^{-1}t^{-1}a^{-1}$. It ends at a vertex different from $A$.
+The tree of $BS(2, 3)$ near the vertex $A = \langle a \rangle$. Three arrows start at each vertex, and two end there. The heavy path belongs to the word $tat^{-1}ata^{-1}t^{-1}a^{-1}$.
 :::
 
 ::: example ex:bsth-surface-handle (A curve that does not separate)
-Cut the surface $M_2$ along the curve $a$ of @fig:bsth-surface. The relation $[a, b][c, d] = 1$ says $bab^{-1} = [c, d]a$. So $\pi_1(M_2)$ is the HNN extension of the free group $F(a, c, d)$ with the stable letter $b$, $C = \langle a \rangle$ and $D = \langle [c, d]a \rangle$. The base group is the group of the cut surface, and its boundary circles are $a$ and $[c, d]a$.
+Cut the surface $M_2$ along the curve $a$ of @fig:bsth-surface. The relation $[a, b][c, d] = 1$ says $bab^{-1} = [c, d]a$. So $\pi_1(M_2)$ is the HNN extension of the free group $F(a, c, d)$ with the stable letter $b$, $C = \langle a \rangle$ and $D = \langle [c, d]a \rangle$. The boundary circles of the cut surface are $a$ and $[c, d]a$.
 :::
 
 ::: check chk:bsth-hnn

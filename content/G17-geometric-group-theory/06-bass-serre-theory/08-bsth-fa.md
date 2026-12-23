@@ -2,7 +2,7 @@
 title: "Groups that fix a vertex of each tree"
 ---
 
-Some infinite groups fix a vertex of each tree, as finite groups do. Then no splitting is possible.
+Some infinite groups fix a vertex of each tree, as finite groups do. They cannot split.
 
 ::: definition def:bsth-fa (Property FA)
 A group $G$ has **property FA** if each action of $G$ without inversions on a tree has a vertex that $G$ fixes.
@@ -25,12 +25,12 @@ If $G$ is not countable, then condition 1 changes: $G$ is not the union of a str
 
 Suppose that $G$ is not finitely generated. Since $G$ is countable, it is the union of groups $G_0 \subsetneq G_1 \subsetneq G_2 \subsetneq \cdots$. Let the vertices of $T$ be the cosets $gG_n$ for all $n \geq 0$, with an edge from $gG_n$ to $gG_{n+1}$. If $g^{-1}h \in G_k$, then $gG_k = hG_k$, so $T$ is connected. Exactly one edge starts at each vertex. So a closed path turns back at its vertices with the least $n$, and $T$ is a tree. If $G$ fixed the vertex $gG_n$, then $G = G_n$, which is false.
 
-*The conditions give property FA.* Let $G$ act without inversions on $T$. By @thm:bsth-structure, $G$ is the fundamental group of a graph of groups on $Y = G \backslash T$. If we map all vertex groups to $1$, then we get the free group on the edges outside a maximal tree. By condition 2 there are no such edges, so $Y$ is a tree. So the stabilizers of the vertices of $T_0$ generate $G$, and finitely many of them are enough. Let $T_1 \subseteq T_0$ be a finite subtree that contains their vertices. If $g$ fixes a vertex of $T_1$, then $T_1$ and $gT_1$ meet. So the union of all $gT_1$ is a subtree that $G$ keeps, with finitely many orbits of edges.
+*The conditions give property FA.* Let $G$ act without inversions on $T$. By @thm:bsth-structure, $G$ is the fundamental group of a graph of groups on $Y = G \backslash T$. If we map all vertex groups to $1$, then we get the free group on the edges outside a maximal tree. By condition 2 there are no such edges. So the stabilizers of the vertices of $T_0$ generate $G$, and finitely many of them are enough. Let $T_1 \subseteq T_0$ be a finite subtree that contains their vertices. If $g$ fixes a vertex of $T_1$, then $T_1$ and $gT_1$ meet. So the union of all $gT_1$ is a subtree that $G$ keeps, with finitely many orbits of edges.
 
 Among all such subtrees choose $T'$ with the least number of orbits of edges. If there is no edge, then $T'$ is one vertex, and $G$ fixes it. Otherwise choose an edge $e$ of $T'$, and shrink all edges outside the orbit $Ge$. By condition 2 the new quotient graph is not a loop, so $G = A *_C B$, where $A$ and $B$ are the stabilizers of the ends of $e$ in the new tree. By condition 3, $G = B$ or $G = A$. So $G$ keeps one of the components that were shrunk. It is a subtree with fewer orbits of edges, which contradicts the choice of $T'$.
 :::
 
-For example, the group of Grigorchuk (@thm:grow-grigorchuk) has property FA. It is finitely generated and each element has finite order, but in an amalgam as in condition 3 the products $ab$ with $a \in A \setminus C$ and $b \in B \setminus C$ have infinite order. By @thm:bsth-stallings a countable group with property FA has at most one end.
+For example, the group of Grigorchuk (@thm:grow-grigorchuk) has property FA. It is finitely generated and each element has finite order, but in an amalgam as in condition 3 a product $ab$ with $a \in A \setminus C$ and $b \in B \setminus C$ has infinite order. By @thm:bsth-stallings a countable group with property FA has at most one end.
 
 ## One element and several
 
@@ -41,7 +41,7 @@ Let $g$ act on a tree $T$ without an inversion and without a fixed vertex. Then 
 :::
 
 ::: proof
-Choose a vertex $v$ for which $\ell = d(v, gv)$ is as small as possible. We claim that the paths $[v, gv]$ and $[gv, g^2v]$ form together a reduced path. Let $x$ be the vertex before $gv$ on the first path, and $x'$ the vertex after $v$. The second path begins with the edge from $gv$ to $gx'$. If the path turns back at $gv$, then $gx' = x$. For $\ell = 1$ this means $g^2v = v$, and $g$ inverts an edge. For $\ell \geq 2$ it means $d(x', gx') = d(x', x) = \ell - 2$, which contradicts the choice of $v$. So the paths $g^k[v, gv]$ for $k \in \mathbb{Z}$ form a line without turning back. By @lem:bsth-local it is a line in $T$. For a vertex $p$ with the distance $r$ from this line, the path from $p$ to $gp$ goes to the line, along it and then to $gp$. So $d(p, gp) = 2r + \ell$. On a second line that $g$ keeps, $g$ is also a translation, so $r$ is constant. But the distances of neighbouring vertices from the axis differ if one of them is not on it. So $r = 0$, and the lines are equal.
+Choose a vertex $v$ for which $\ell = d(v, gv)$ is as small as possible. We claim that the paths $[v, gv]$ and $[gv, g^2v]$ form together a reduced path. Let $x$ be the vertex before $gv$ on the first path, and $x'$ the vertex after $v$. The second path begins with the edge from $gv$ to $gx'$. If the path turns back at $gv$, then $gx' = x$. For $\ell = 1$ this means that $g$ inverts an edge. For $\ell \geq 2$ it means $d(x', gx') = d(x', x) = \ell - 2$, which contradicts the choice of $v$. So the paths $g^k[v, gv]$ for $k \in \mathbb{Z}$ form a line without turning back. By @lem:bsth-local it is a line in $T$. For a vertex $p$ with the distance $r$ from this line, the path from $p$ to $gp$ goes to the line, along it and then to $gp$. So $d(p, gp) = 2r + \ell$. On a second line that $g$ keeps, $g$ is also a translation, so $r$ is constant. But the distances of neighbouring vertices from the axis differ if one of them is not on it. So $r = 0$, and the lines are equal.
 :::
 
 ::: lemma lem:bsth-bridge (Two elements with fixed vertices) {lean="none: Mathlib has no actions on trees"}
@@ -53,7 +53,7 @@ Let $[p, q]$ be the shortest path between the two subtrees, the *bridge* in @fig
 :::
 
 ::: figure fig:bsth-fixed {fig=g17-bsth-fixed width=0.9}
-The subtrees that $a$ and $b$ fix (thick), and the bridge $[p, q]$ between them, here with $k = 2$. The element $ab$ moves $q$ to $aq$. The dashed line is a part of the axis of $ab$.
+The subtrees that $a$ and $b$ fix (thick), and the bridge $[p, q]$ between them, here with $k = 2$. The dashed line is a part of the axis of $ab$.
 :::
 
 ::: lemma lem:bsth-helly (Subtrees that meet in pairs) {lean="none: no statement in Mathlib"}
@@ -73,7 +73,7 @@ $$ e_{12}, \ e_{13}, \ e_{23}, \ e_{21}, \ e_{31}, \ e_{32} . $$
 Neighbours commute, and each matrix is the commutator of its two neighbours in a suitable order (@fig:bsth-sl3). For example $[e_{12}, e_{23}] = e_{13}$, $[e_{23}, e_{31}] = e_{21}$ and $[e_{31}, e_{12}] = e_{32}$.
 
 ::: figure fig:bsth-sl3 {fig=g17-bsth-sl3 width=0.7}
-The six elementary matrices. Lines join matrices that commute, and each matrix is a commutator of its two neighbours. The three filled dots generate the group.
+The six elementary matrices. Lines join matrices that commute. The three filled dots generate the group.
 :::
 
 ::: theorem thm:bsth-sl3 (SL(3, Z) has property FA) {lean="none: Mathlib has no actions on trees"}
@@ -90,7 +90,7 @@ Let $SL(3, \mathbb{Z})$ act without inversions on a tree.
 *All three.* By @lem:bsth-helly there is a vertex that $e_{12}$, $e_{23}$ and $e_{31}$ fix. They generate the group, since their commutators are the other three matrices.
 :::
 
-So $SL(3, \mathbb{Z})$ does not split over any subgroup, but $SL(2, \mathbb{Z})$ splits over $\{ \pm I \}$. A later chapter gives a second reason, the property of Kazhdan.
+So $SL(3, \mathbb{Z})$ does not split over any subgroup, but $SL(2, \mathbb{Z})$ splits over $\{ \pm I \}$.
 
 ::: check chk:bsth-fa
 1. Which of the three conditions of @thm:bsth-fa fails for $\mathbb{Q}$, for $\mathbb{Z}^2$ and for $SL(2, \mathbb{Z})$?
