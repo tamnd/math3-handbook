@@ -18,7 +18,7 @@ Một toán tử đối xứng $S$ là **bị chặn một phía**, bị chặn 
 
 Với một toán tử tự liên hợp $A$, cận dưới đọc được từ phổ: $A \ge m$ khi và chỉ khi $\sigma(A) \subset [m, \infty)$, và
 $$ \inf \sigma(A) = \inf \{ \langle x, A x \rangle : x \in D(A), \ \lVert x \rVert = 1 \} . $$ {#eq:qfrm-bottom}
-Thật vậy, $\langle x, A x \rangle = \int \lambda \, d\mu_x(\lambda)$ (@prop:spub-integral) với $\mu_x$ nằm trên $\sigma(A)$ (@prop:spub-spectrum-support). Hơn nữa, với $\lambda_0 \in \sigma(A)$, một vectơ đơn vị $x$ trong ảnh của $E((\lambda_0 - \varepsilon, \lambda_0 + \varepsilon)) \ne 0$ có $\langle x, A x \rangle \le \lambda_0 + \varepsilon$.
+Thật vậy, $\langle x, A x \rangle = \int \lambda \, d\mu_x(\lambda)$ (@prop:spub-integral) với $\mu_x$ tập trung trên $\sigma(A)$ (@prop:spub-spectrum-support). Hơn nữa, với $\lambda_0 \in \sigma(A)$, một vectơ đơn vị $x$ trong ảnh của $E((\lambda_0 - \varepsilon, \lambda_0 + \varepsilon)) \ne 0$ có $\langle x, A x \rangle \le \lambda_0 + \varepsilon$.
 
 ## Dạng đóng
 
@@ -55,11 +55,11 @@ Vậy $(v_N)$ là Cauchy theo chuẩn của dạng và hội tụ trong $Q(q)$ t
 :::
 
 ::: figure fig:qfrm-closed {fig=n12-qfrm-closed width=0.95}
-Các giá trị $q(u_n)$ dọc theo $u_n \to u$ trong $L^2$, và $q(u)$. (a) Dạng đóng $\int_0^1 |u'|^2$ trên $H_0^1(0, 1)$ và $u_n = \sin \pi x + \frac1n \sin n\pi x$: $q(u_n) = \pi^2$ với $n \ge 2$, và $q(u) = \pi^2/2$. (b) Dạng điểm $|u(0)|^2$ của @ex:qfrm-point-form và $u_n = (1 - e^{-n^2 x^2}) e^{-x^2}$: $q(u_n) = 0$, và giới hạn có giá trị lớn hơn, bằng $1$.
+Các giá trị $q(u_n)$ khi $u_n \to u$ trong $L^2$, và $q(u)$. (a) Dạng đóng $\int_0^1 |u'|^2$ trên $H_0^1(0, 1)$ và $u_n = \sin \pi x + \frac1n \sin n\pi x$: $q(u_n) = \pi^2$ với $n \ge 2$, và $q(u) = \pi^2/2$. (b) Dạng điểm $|u(0)|^2$ của @ex:qfrm-point-form và $u_n = (1 - e^{-n^2 x^2}) e^{-x^2}$: $q(u_n) = 0$, và giới hạn có giá trị lớn hơn, bằng $1$.
 :::
 
 ::: example ex:qfrm-point-form (Một dạng đóng hóa được trong không gian này mà không đóng hóa được trong không gian khác)
-Các phần tử của $H^1(\mathbb{R})$ là liên tục. Theo @thm:tdis-sobolev-embedding với $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ với $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, đối với chuẩn $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ của N8. Chuẩn của dạng $\lVert u' \rVert^2 + \lVert u \rVert^2$ là $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$. Với nó, cùng lập luận cho hằng số $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, và hằng số này là chặt, với đẳng thức tại $e^{-|x|}$. Đặt $p(u) = |u(0)|^2$.
+Các phần tử của $H^1(\mathbb{R})$ là liên tục. Theo @thm:tdis-sobolev-embedding với $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ với $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, đối với chuẩn $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ của N8. Chuẩn của dạng $\lVert u' \rVert^2 + \lVert u \rVert^2$ là $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$. Với nó, cùng lập luận cho hằng số $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, và hằng số này là tốt nhất, với đẳng thức xảy ra tại $e^{-|x|}$. Đặt $p(u) = |u(0)|^2$.
 
 Trong $L^2(\mathbb{R})$ với $Q(p) = H^1(\mathbb{R})$, $p$ không đóng hóa được: $u_n = e^{-n^2 x^2}$ có $\lVert u_n \rVert^2 = \sqrt{\pi/2} / n \to 0$ và $p(u_n - u_k) = 0$, nhưng $p(u_n) = 1$, nên @eq:qfrm-closable không đúng. Trong không gian Hilbert $H^1(\mathbb{R})$, $p(u) \le \pi \lVert u \rVert_{H^1}^2$, nên $p$ đóng.
 :::

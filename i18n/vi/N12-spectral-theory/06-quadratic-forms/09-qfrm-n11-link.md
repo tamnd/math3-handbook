@@ -14,9 +14,9 @@ Với $U$ bị chặn, N11 giải $-\Delta u = f$ trong $H_0^1(U)$ bằng địn
 $$ D(-\Delta_U) = H^2(U) \cap H_0^1(U) , $$
 với chuẩn đồ thị tương đương với chuẩn của $H^2(U)$ theo @eq:edq-global. Điều này cũng đúng với $U$ lồi (@thm:edq-convex). Tại một góc lõm thì nó sai: @prop:edq-corner xét hàm của @sec:qfrm-opening, và @ex:edq-l-shape là hình chữ L của ta.
 
-N11 chứng minh @lem:qfrm-compact-embedding dưới tên định lý Rellich-Kondrachov (@thm:esm-rellich-kondrachov), trên các miền Lipschitz thì cả cho $H^1(U)$. Quyển này xét các bài toán Neumann và Robin bằng các dạng của @sec:qfrm-extensions (@thm:ewk-neumann, @prop:ewk-robin) và chặn sai số của phần tử hữu hạn (@thm:ewk-fem).
+N11 chứng minh @lem:qfrm-compact-embedding dưới tên định lý Rellich-Kondrachov (@thm:esm-rellich-kondrachov), và trên các miền Lipschitz thì chứng minh cả cho $H^1(U)$. Quyển đó xét các bài toán Neumann và Robin bằng các dạng của @sec:qfrm-extensions (@thm:ewk-neumann, @prop:ewk-robin) và chặn sai số của phần tử hữu hạn (@thm:ewk-fem).
 
-Chương 8 của N11 tiếp tục @thm:qfrm-dirichlet-compact. @thm:eei-spectrum cho công thức min-max. Phần 3 của @cor:eei-monotone, phát biểu cho mọi $\lambda_k$ trên các tập bị chặn, chứa bất đẳng thức của @prop:qfrm-domain-inclusion cho các tập bị chặn. Theo @thm:eei-principal, trị riêng đầu tiên là đơn với một hàm riêng dương. Theo bất đẳng thức Faber-Krahn (@eq:eei-faber-krahn), hình chữ L, với diện tích $3$, có $\lambda_1 \ge 18.168 / 3 = 6.056$.
+Chương 8 của N11 tiếp tục @thm:qfrm-dirichlet-compact. @thm:eei-spectrum cho công thức min-max. Phần 3 của @cor:eei-monotone, phát biểu cho mọi $\lambda_k$ trên các tập bị chặn, chứa bất đẳng thức của @prop:qfrm-domain-inclusion cho các tập bị chặn. Theo @thm:eei-principal, trị riêng đầu tiên là đơn và có một hàm riêng dương. Theo bất đẳng thức Faber-Krahn (@eq:eei-faber-krahn), hình chữ L, với diện tích $3$, có $\lambda_1 \ge 18.168 / 3 = 6.056$.
 
 ::: check chk:qfrm-link-n11
 1. Chứng minh rằng phép thác triển bởi $0$ đưa $H_0^1(U)$ của N11 đẳng cự lên toàn bộ $Q_U$.

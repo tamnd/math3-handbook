@@ -13,7 +13,7 @@ reviewed_by: ""
 - Toán tử Laplace Dirichlet $-\Delta_U$ là mở rộng Friedrichs của $-\Delta$ trên $C_c^\infty(U)$ (@def:qfrm-dirichlet-laplacian). Với $U$ bị chặn, nó có giải thức compact (@thm:qfrm-dirichlet-compact), và $\lambda_1$ giảm khi $U$ lớn lên (@prop:qfrm-domain-inclusion).
 - Toán tử $e^{-tA}$ bảo toàn các hàm dương khi và chỉ khi $q(|u|) \le q(u)$ (@thm:qfrm-beurling-deny), và $|e^{t\Delta_U} f| \le e^{t\Delta_V} |f| \le K_t * |f|$ với $U \subset V$ (@prop:qfrm-domination).
 - Các dạng Dirichlet, Neumann và Robin cho ba toán tử, hai toán tử sau với các điều kiện tự nhiên (@ex:qfrm-interval-forms). Mở rộng Krein là mở rộng không âm nhỏ nhất (@thm:qfrm-krein).
-- Phần tử hữu hạn cho các cận trên giảm dần (@alg:qfrm-fem-eigen); trên hình chữ L, góc lõm làm tốc độ chậm lại còn $\frac43$.
+- Phần tử hữu hạn cho các cận trên giảm dần (@alg:qfrm-fem-eigen); trên hình chữ L, góc lõm làm tốc độ giảm còn $\frac43$.
 - Trong N11, $Q_U = H_0^1(U)$, và với các biên tốt $D(-\Delta_U) = H^2(U) \cap H_0^1(U)$.
 
 ## Ký hiệu

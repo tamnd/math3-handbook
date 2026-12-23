@@ -12,10 +12,10 @@ Các dạng đóng có cùng biểu thức và miền xác định lớn hơn ch
 Trên $L^2(0, 1)$, xét ba dạng với biểu thức $\int_0^1 |u'|^2$.
 
 1. *Dirichlet.* Dạng $q_D(u) = \int_0^1 |u'|^2$ trên $H_0^1(0, 1)$. Toán tử của nó là $A_D$, theo @ex:qfrm-friedrichs-interval.
-2. *Neumann.* Dạng $q_N(u) = \int_0^1 |u'|^2$ trên $H^1(0, 1)$. Chuẩn của dạng là chuẩn đồ thị của toán tử đóng $-i \frac{d}{dx}$ trên $H^1(0, 1)$, nên $q_N$ đóng. Nếu $q_N(u, v) = \langle u, f \rangle$ với mọi $u \in H^1(0, 1)$, thì $u \in C_c^\infty(0, 1)$ cho $-v'' = f$, nên $v \in H^2(0, 1)$ (@lem:sadj-weak-derivative). Tích phân từng phần với $u$ tổng quát còn lại $\overline{u(1)} v'(1) - \overline{u(0)} v'(0) = 0$: đó là toán tử Neumann của @sec:sadj-extensions, với điều kiện tự nhiên $v'(0) = v'(1) = 0$.
+2. *Neumann.* Dạng $q_N(u) = \int_0^1 |u'|^2$ trên $H^1(0, 1)$. Chuẩn của dạng là chuẩn đồ thị của toán tử đóng $-i \frac{d}{dx}$ trên $H^1(0, 1)$, nên $q_N$ đóng. Nếu $q_N(u, v) = \langle u, f \rangle$ với mọi $u \in H^1(0, 1)$, thì $u \in C_c^\infty(0, 1)$ cho $-v'' = f$, nên $v \in H^2(0, 1)$ (@lem:sadj-weak-derivative). Tích phân từng phần với $u$ tổng quát thì còn lại $\overline{u(1)} v'(1) - \overline{u(0)} v'(0) = 0$: đó là toán tử Neumann của @sec:sadj-extensions, với điều kiện tự nhiên $v'(0) = v'(1) = 0$.
 3. *Robin.* Dạng $q_h(u) = \int_0^1 |u'|^2 + h \big( |u(0)|^2 + |u(1)|^2 \big)$ trên $H^1(0, 1)$, với $h$ thực. Theo @eq:ubd-ftc, $|u(0)| \le |u(x)| + \delta^{1/2} \lVert u' \rVert$ với $x \le \delta \le 1$, và lấy trung bình theo $x \in [0, \delta]$ thì được $|u(0)|^2 \le 2\delta \lVert u' \rVert^2 + \frac{2}{\delta} \lVert u \rVert^2$. Với $2\delta = \varepsilon$,
 $$ |u(0)|^2 \le \varepsilon \lVert u' \rVert^2 + \frac{4}{\varepsilon} \lVert u \rVert^2 \qquad (0 < \varepsilon \le 2) , $$ {#eq:qfrm-trace-bound}
-và cũng như vậy tại $1$. Với $\varepsilon = 1 / (4|h|)$ khi $|h| \ge \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 32 h^2 \lVert u \rVert^2$, và với $\varepsilon = 2$ khi $|h| < \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 4|h| \lVert u \rVert^2$; trong cả hai trường hợp $q_h(u) \ge -(32 h^2 + 1) \lVert u \rVert^2$. Vậy $q_h$ bị chặn dưới, với chuẩn của dạng tương đương với chuẩn của $H^1(0, 1)$, và đóng. Tích phân từng phần như trong mục 2 còn lại $\overline{u(1)} (v'(1) + h v(1)) - \overline{u(0)} (v'(0) - h v(0)) = 0$, tức là các điều kiện Robin $v'(0) = h v(0)$ và $v'(1) = -h v(1)$ của @sec:sadj-extensions.
+và ta có đánh giá tương tự tại $1$. Với $\varepsilon = 1 / (4|h|)$ khi $|h| \ge \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 32 h^2 \lVert u \rVert^2$, và với $\varepsilon = 2$ khi $|h| < \frac18$, $q_h(u) \ge \frac12 \lVert u' \rVert^2 - 4|h| \lVert u \rVert^2$; trong cả hai trường hợp $q_h(u) \ge -(32 h^2 + 1) \lVert u \rVert^2$. Vậy $q_h$ bị chặn dưới, với chuẩn của dạng tương đương với chuẩn của $H^1(0, 1)$, và đóng. Tích phân từng phần như trong mục 2 thì còn lại $\overline{u(1)} (v'(1) + h v(1)) - \overline{u(0)} (v'(0) - h v(0)) = 0$, tức là các điều kiện Robin $v'(0) = h v(0)$ và $v'(1) = -h v(1)$ của @sec:sadj-extensions.
 
 Với $h \ge 0$ các dạng này được sắp thứ tự: $q_D = q_h$ trên $H_0^1(0, 1)$, và $q_h \ge q_N$ trên $H^1(0, 1)$. Theo phần 1 của @thm:qfrm-representation, $0 = \lambda_1(q_N) \le \lambda_1(q_h) \le \lambda_1(q_D) = \pi^2$, và $\lambda_1(q_h)$ tăng theo $h$. Theo @alg:sadj-robin-eigenvalues, $\lambda_1(q_h)$ là $6.9047$ với $h = 10$ và $9.4865$ với $h = 100$.
 :::
@@ -49,11 +49,11 @@ $$ K = \frac1\ell \operatorname{tridiag}(-1, 2, -1) + h (E_{00} + E_{NN}) , \qqu
 trừ hai phần tử ở góc trên bên trái và góc dưới bên phải: ở ma trận thứ nhất chúng là $1/\ell$ và ở $M$ chúng là $\ell/3$. Ở đây $E_{ii}$ có phần tử bằng một tại vị trí tương ứng trên đường chéo và bằng không ở mọi vị trí khác. Theo nguyên lý Ritz của Chương 9, các trị riêng của $K x = \lambda M x$ là các cận trên của các trị riêng Robin.
 
 ::: algorithm alg:qfrm-robin (Các trị riêng Robin bằng phần tử hữu hạn)
-1. đầu vào: tham số $h$, số $N$ các khoảng, chỉ số $k$ của trị riêng, một ngưỡng sai số $\tau$
+1. đầu vào: tham số $h$, số khoảng $N$, chỉ số $k$ của trị riêng, một ngưỡng sai số $\tau$
 2. lập các đường chéo của $K$ và $M$ như trên, cỡ $N + 1$
 3. định nghĩa $\operatorname{count}(\sigma)$: thực hiện phép phân tích $L D L^T$ của ma trận ba đường chéo $K - \sigma M$, với $d_0 = a_0$ và $d_i = a_i - b_{i-1}^2 / d_{i-1}$, và trả về số các $d_i < 0$
 4. cho $\mathrm{lo} = -32 h^2 - 1$ và $\mathrm{hi} = 1$; nhân đôi $\mathrm{hi}$ cho tới khi $\operatorname{count}(\mathrm{hi}) \ge k$
-5. khi $\mathrm{hi} - \mathrm{lo} > \tau$: cho $\sigma = (\mathrm{lo} + \mathrm{hi})/2$; nếu $\operatorname{count}(\sigma) \ge k$ thì đặt $\mathrm{hi} = \sigma$, nếu không thì đặt $\mathrm{lo} = \sigma$
+5. chừng nào $\mathrm{hi} - \mathrm{lo} > \tau$: đặt $\sigma = (\mathrm{lo} + \mathrm{hi})/2$; nếu $\operatorname{count}(\sigma) \ge k$ thì đặt $\mathrm{hi} = \sigma$, nếu không thì đặt $\mathrm{lo} = \sigma$
 6. trả về $\mathrm{hi}$, một cận trên của trị riêng Robin thứ $k$, sai khác không quá $\tau$
 :::
 
@@ -75,7 +75,7 @@ for hi-lo > tol {
 return hi
 ```
 
-Với $h = 10$ trị riêng đầu tiên là $6.90468$, và mã cho $6.92022$, $6.90856$, $6.90565$ và $6.90492$ với $N = 16, 32, 64, 128$: sai số giảm theo một hệ số gần $4$ mỗi khi $N$ tăng gấp đôi.
+Với $h = 10$ trị riêng đầu tiên là $6.90468$, và mã cho $6.92022$, $6.90856$, $6.90565$ và $6.90492$ với $N = 16, 32, 64, 128$: sai số giảm đi gần $4$ lần mỗi khi $N$ tăng gấp đôi.
 
 ::: check chk:qfrm-extensions
 1. Chứng minh rằng dạng Krein của @ex:qfrm-krein-interval là $\int_0^1 |u'|^2 - |u(1) - u(0)|^2$ trên $D(A_K)$, và rằng dạng này $\ge 0$.

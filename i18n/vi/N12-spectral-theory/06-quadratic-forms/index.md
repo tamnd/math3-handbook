@@ -18,7 +18,7 @@ Chương này dựng các toán tử tự liên hợp từ các năng lượng. 
 
 Sau chương này bạn có thể:
 
-- quyết định một dạng có đóng hay đóng hóa được không;
+- xét xem một dạng có đóng hoặc đóng hóa được hay không;
 - dựng toán tử của một dạng đóng và mở rộng Friedrichs của một toán tử đối xứng bị chặn một phía;
 - chứng minh rằng toán tử Laplace Dirichlet của một tập mở bị chặn có một cơ sở trực chuẩn gồm các hàm riêng;
 - kiểm tra tính dương của một nửa nhóm nhiệt bằng tiêu chuẩn của Beurling và Deny;

@@ -35,7 +35,7 @@ vì $V_\ell \subset Q_U$. Giảm $\ell$ một nửa thì mỗi tam giác bị c�
 6. giải $K y = M x$ bằng phương pháp gradient liên hợp, bắt đầu từ $x / \lambda$, và đặt $x = y$
 :::
 
-Đây là phép lặp nghịch đảo với $K^{-1} M$, ma trận có trị riêng lớn nhất là $1 / \lambda_\ell$, và phương pháp gradient liên hợp chỉ cần các tích với khuôn. Vì $K^{-1}$ và $M$ có các phần tử $\ge 0$, định lý Perron-Frobenius cho một vectơ riêng đầu tiên $e \ge 0$ với $e \ne 0$. Khi đó $e^T M x > 0$ với $x = (1, \dots, 1)$, nên $e$ không trực giao theo $M$ với vectơ ban đầu. Mỗi bước giảm sai số của vectơ riêng theo hệ số $\lambda_\ell / \lambda_{2,\ell}$, vào khoảng $9.64 / 15.20$ với hình chữ L.
+Đây là phép lặp nghịch đảo với $K^{-1} M$, ma trận có trị riêng lớn nhất là $1 / \lambda_\ell$, và phương pháp gradient liên hợp chỉ cần các tích với khuôn. Vì $K^{-1}$ và $M$ có các phần tử $\ge 0$, định lý Perron-Frobenius cho một vectơ riêng đầu tiên $e \ge 0$ với $e \ne 0$. Khi đó $e^T M x > 0$ với $x = (1, \dots, 1)$, nên $e$ không trực giao theo $M$ với vectơ ban đầu. Mỗi bước nhân sai số của vectơ riêng với hệ số $\lambda_\ell / \lambda_{2,\ell}$, vào khoảng $9.64 / 15.20$ với hình chữ L.
 
 ```go file=examples/N12/forms/forms.go region=inverse
 for it := 0; it < 500; it++ {
@@ -63,7 +63,7 @@ for it := 0; it < 500; it++ {
 
 ## Góc lõm làm chậm sự hội tụ
 
-Bảng sau cho các kết quả của `examples/N12/forms` với hình chữ L và hình vuông đơn vị, có trị riêng đầu tiên $2\pi^2 \approx 19.73921$ (@ex:qfrm-box). Tốc độ là $\log_2 \big( (\lambda_{4\ell} - \lambda_{2\ell}) / (\lambda_{2\ell} - \lambda_\ell) \big)$, không cần giá trị đúng nào.
+Bảng sau cho các kết quả của `examples/N12/forms` với hình chữ L và hình vuông đơn vị, trong đó hình vuông có trị riêng đầu tiên $2\pi^2 \approx 19.73921$ (@ex:qfrm-box). Tốc độ là $\log_2 \big( (\lambda_{4\ell} - \lambda_{2\ell}) / (\lambda_{2\ell} - \lambda_\ell) \big)$, và công thức này không cần giá trị đúng.
 
 | $\ell$ | hình chữ L: $\lambda_\ell$ | sai số | tốc độ | hình vuông: $\lambda_\ell$ | sai số | tốc độ |
 | --- | --- | --- | --- | --- | --- | --- |

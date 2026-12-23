@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:qfrm-multiplication {level=1}
-Cho $\mu$ là một độ đo σ-hữu hạn trên $X$ và $g \ge 0$ đo được. Cho $q(u) = \int g |u|^2 \, d\mu$ trên $Q(q) = \{ u \in L^2 : g^{1/2} u \in L^2 \}$. Chứng minh rằng $q$ đóng, và rằng toán tử của nó là $M_g$ trên miền xác định tối đại $\{ u : g u \in L^2 \}$. Chứng minh rằng $C = \{ u \in L^2 : u = 0 \text{ tại các điểm mà } g > n, \text{ với một số } n \}$ là một lõi của dạng.
+Cho $\mu$ là một độ đo σ-hữu hạn trên $X$ và $g \ge 0$ đo được. Cho $q(u) = \int g |u|^2 \, d\mu$ trên $Q(q) = \{ u \in L^2 : g^{1/2} u \in L^2 \}$. Chứng minh rằng $q$ đóng, và rằng toán tử của nó là $M_g$ trên miền xác định tối đại $\{ u : g u \in L^2 \}$. Chứng minh rằng $C = \{ u \in L^2 : u = 0 \text{ tại mọi điểm có } g > n, \text{ với ít nhất một } n \}$ là một lõi của dạng.
 :::
 
 ::: exercise exr:qfrm-c1-closure {level=1}
@@ -51,11 +51,11 @@ Với $n = 2$, hãy so sánh với giá trị đúng $j_{0,1}^2 \approx 5.7832$ 
 :::
 
 ::: exercise exr:qfrm-punctured-disk {level=3}
-Cho $D$ là hình tròn đơn vị, $p_k = (2^{-k}, 0)$ với $k \ge 1$, và $U = D \setminus (\{0\} \cup \{ p_k : k \ge 1 \})$, một tập mở có biên vô hạn. Chứng minh rằng $Q_U = Q_D$ và $-\Delta_U = -\Delta_D$. Dùng các hàm cắt của @ex:qfrm-punctured: trước hết bỏ đi một lân cận của $0$, rồi bỏ đi hữu hạn điểm $p_k$ còn lại trong giá.
+Cho $D$ là hình tròn đơn vị, $p_k = (2^{-k}, 0)$ với $k \ge 1$, và $U = D \setminus (\{0\} \cup \{ p_k : k \ge 1 \})$, một tập mở có biên gồm vô hạn điểm. Chứng minh rằng $Q_U = Q_D$ và $-\Delta_U = -\Delta_D$. Dùng các hàm cắt của @ex:qfrm-punctured: trước hết bỏ đi một lân cận của $0$, rồi bỏ đi hữu hạn điểm $p_k$ còn lại trong giá.
 :::
 
 ::: exercise exr:qfrm-krein-zero {level=3}
-Cho $A_K$ là toán tử của @ex:qfrm-krein-interval. Bằng tích phân từng phần, chứng minh trực tiếp rằng $A_K$ đối xứng và $\ge 0$, và rằng $\ker A_K$ được sinh bởi $1$ và $x$. Chứng minh rằng $A_K - z$ là toàn ánh với $z = -1$, nên $A_K$ tự liên hợp. Tìm mọi trị riêng: chứng minh rằng các hàm riêng lẻ $\sin k (x - \frac12)$ cần $\tan \frac k2 = \frac k2$, và tìm nghiệm đầu tiên $k \approx 8.9868$ bằng phép chia đôi.
+Cho $A_K$ là toán tử của @ex:qfrm-krein-interval. Bằng tích phân từng phần, chứng minh trực tiếp rằng $A_K$ đối xứng và $\ge 0$, và rằng $\ker A_K$ được sinh bởi $1$ và $x$. Chứng minh rằng $A_K - z$ là toàn ánh với $z = -1$, nên $A_K$ tự liên hợp. Tìm mọi trị riêng: chứng minh rằng các hàm riêng lẻ $\sin k (x - \frac12)$ đòi hỏi $\tan \frac k2 = \frac k2$, và tìm nghiệm đầu tiên $k \approx 8.9868$ bằng phép chia đôi.
 :::
 
 ::: exercise exr:qfrm-interval-positivity {level=3}
@@ -63,15 +63,15 @@ Dùng phần 2 của @thm:qfrm-beurling-deny và dạng $q_D$, chứng minh rằ
 :::
 
 ::: exercise exr:qfrm-half-square {level=3}
-Cho $T = \{ (x, y) : 0 < y < x < \pi \}$, nửa của hình vuông $W = (0, \pi)^2$ nằm dưới đường chéo. Chứng minh rằng $u = \sin x \sin 2y - \sin 2x \sin y$ triệt tiêu trên $\partial T$, rằng $-\Delta u = 5 u$, và rằng $u \ne 0$ trong $T$. Cho $v$ là một hàm riêng của $-\Delta_T$, và thác triển nó lên $W$ bởi $v(y, x) = -v(x, y)$. Chứng minh rằng thác triển này nằm trong $Q_W$ và là một hàm riêng của $-\Delta_W$, và suy ra rằng $\lambda_1(T) = 5$.
+Cho $T = \{ (x, y) : 0 < y < x < \pi \}$, nửa của hình vuông $W = (0, \pi)^2$ nằm dưới đường chéo. Chứng minh rằng $u = \sin x \sin 2y - \sin 2x \sin y$ triệt tiêu trên $\partial T$, rằng $-\Delta u = 5 u$, và rằng $u \ne 0$ tại mọi điểm của $T$. Cho $v$ là một hàm riêng của $-\Delta_T$, và thác triển nó lên $W$ bởi $v(y, x) = -v(x, y)$. Chứng minh rằng thác triển này nằm trong $Q_W$ và là một hàm riêng của $-\Delta_W$, và suy ra rằng $\lambda_1(T) = 5$.
 :::
 
 ::: exercise exr:qfrm-friedrichs1934 {level=4 source=friedrichs1934}
 Friedrichs dựng mở rộng của mình mà không dùng ngôn ngữ các dạng [@friedrichs1934]. Cho $S$ đối xứng, có miền xác định trù mật, với $S \ge 1$.
 
 1. Trên $D(S)$ cho $[u, v] = \langle u, S v \rangle$. Chứng minh rằng đây là một tích trong với $[u, u] \ge \lVert u \rVert^2$, và cho $\mathcal{K}$ là bổ sung đầy đủ.
-2. Chứng minh rằng phép bao hàm của $D(S)$ vào $\mathcal{H}$ thác triển thành một ánh xạ bị chặn đơn ánh $\mathcal{K} \to \mathcal{H}$. Về tính đơn ánh, cho $u_n$ là một dãy Cauchy đối với $[\cdot, \cdot]$ với $u_n \to 0$ trong $\mathcal{H}$, và dùng $[u_n, u_n] = [u_n, u_n - u_m] + \langle S u_n, u_m \rangle$.
-3. Với $f \in \mathcal{H}$, cho $Gf \in \mathcal{K}$ thỏa mãn $[w, Gf] = \langle w, f \rangle$ với $w \in \mathcal{K}$. Chứng minh rằng $G$ bị chặn, đơn ánh và tự liên hợp trên $\mathcal{H}$, và rằng $A = G^{-1}$ mở rộng $S$.
+2. Chứng minh rằng phép bao hàm của $D(S)$ vào $\mathcal{H}$ thác triển thành một đơn ánh bị chặn $\mathcal{K} \to \mathcal{H}$. Về tính đơn ánh, cho $u_n$ là một dãy Cauchy đối với $[\cdot, \cdot]$ với $u_n \to 0$ trong $\mathcal{H}$, và dùng $[u_n, u_n] = [u_n, u_n - u_m] + \langle S u_n, u_m \rangle$.
+3. Với $f \in \mathcal{H}$, gọi $Gf \in \mathcal{K}$ là phần tử thỏa mãn $[w, Gf] = \langle w, f \rangle$ với $w \in \mathcal{K}$. Chứng minh rằng $G$ bị chặn, đơn ánh và tự liên hợp trên $\mathcal{H}$, và rằng $A = G^{-1}$ mở rộng $S$.
 4. Chứng minh rằng $A$ là toán tử $A_F$ của @thm:qfrm-friedrichs.
 :::
 

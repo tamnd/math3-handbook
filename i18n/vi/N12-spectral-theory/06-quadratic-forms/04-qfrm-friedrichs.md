@@ -26,7 +26,7 @@ Như trong định lý biểu diễn, ta có thể giả sử $m = 1$, nên $\lV
 $$ q_S(u_n) = q_S(u_n, u_n - u_k) + \langle S u_n, u_k \rangle . $$
 Cho $\varepsilon > 0$, chọn $N$ sao cho $q_S(u_n - u_k) \le \varepsilon^2$ với mọi $n, k \ge N$. Theo bất đẳng thức Cauchy-Schwarz cho dạng dương $q_S$, số hạng thứ nhất không quá $C^{1/2} \varepsilon$. Với một $n \ge N$ cố định, số hạng thứ hai dần tới $0$ khi $k \to \infty$. Vậy $q_S(u_n) \le C^{1/2} \varepsilon$ với $n \ge N$, và $q_S(u_n) \to 0$.
 
-*Phần 2.* Cho $v \in D(S)$. Đẳng thức $\bar q_S(u, v) = \langle u, S v \rangle$ đúng với $u \in D(S)$, và theo tính liên tục theo chuẩn của dạng, đúng với mọi $u \in Q(\bar q_S)$. Theo phần 4 của @thm:qfrm-representation, $v \in D(A_F)$ và $A_F v = S v$. Cận dưới suy ra từ phần 1 của @thm:qfrm-representation, vì $D(S)$ là một lõi của dạng.
+*Phần 2.* Cho $v \in D(S)$. Đẳng thức $\bar q_S(u, v) = \langle u, S v \rangle$ đúng với $u \in D(S)$, và do tính liên tục theo chuẩn của dạng, nó đúng với mọi $u \in Q(\bar q_S)$. Theo phần 4 của @thm:qfrm-representation, $v \in D(A_F)$ và $A_F v = S v$. Cận dưới suy ra từ phần 1 của @thm:qfrm-representation, vì $D(S)$ là một lõi của dạng.
 
 *Phần 3.* Cho $v \in D(A_F)$ và $u \in D(S)$. Theo phần 2, $\langle S u, v \rangle = \overline{\bar q_S(v, u)} = \bar q_S(u, v) = \langle u, A_F v \rangle$, nên $v \in D(S^*)$ và $S^* v = A_F v$. Ngược lại, cho $v \in D(S^*) \cap Q(\bar q_S)$. Với $u \in D(S)$, $\bar q_S(u, v) = \overline{\bar q_S(v, u)} = \overline{\langle v, S u \rangle} = \langle u, S^* v \rangle$, và theo tính liên tục điều này đúng với mọi $u \in Q(\bar q_S)$. Phần 4 của @thm:qfrm-representation cho $v \in D(A_F)$.
 
