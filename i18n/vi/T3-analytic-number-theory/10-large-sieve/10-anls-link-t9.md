@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này nhìn trước tới tập T9 (Phương pháp sàng) đang được dự định viết. Các chương sau không cần mục này.
+Mục này nhìn trước tới tập T9 (Phương pháp sàng), một tập đã có trong kế hoạch. Các chương sau không cần mục này.
 
 ## Các sàng của Brun và Selberg {#sec:anls-t9-link}
 

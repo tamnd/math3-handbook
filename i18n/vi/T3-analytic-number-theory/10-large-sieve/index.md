@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy lấy một tổng với 100 số hạng, $S(\alpha) = \sum_{n \le 100} a_n \, e(n\alpha)$, trong đó $e(x) = e^{2\pi i x}$. @fig:anls-opening cho thấy giá trị tuyệt đối của nó với $a_n = \Lambda(n)$. Các đỉnh nằm tại những phân số có mẫu số nhỏ, và chúng tôi đã đánh dấu 32 điểm $\frac aq$ với $q \le 10$ và $\gcd(a, q) = 1$.
+Hãy lấy một tổng với 100 số hạng, $S(\alpha) = \sum_{n \le 100} a_n \, e(n\alpha)$, trong đó $e(x) = e^{2\pi i x}$. @fig:anls-opening cho thấy giá trị tuyệt đối của nó với $a_n = \Lambda(n)$. Các đỉnh nằm tại những phân số có mẫu số nhỏ, và ta đã đánh dấu 32 điểm $\frac aq$ với $q \le 10$ và $\gcd(a, q) = 1$.
 
 ::: figure fig:anls-opening {fig=t3-anls-opening width=0.98}
 Giá trị tuyệt đối của $\sum_{n \le 100} \Lambda(n) e(n\alpha)$ với $0 \le \alpha \le 1$. Các chấm đánh dấu 32 phân số có mẫu số không vượt quá 10. Số ghi ở một đỉnh là phân số của đỉnh đó.
 :::
 
-Tại một điểm, một tổng với $N$ số hạng có thể lớn bằng cận tầm thường. Chương này hỏi tổng có thể lớn tới đâu tại nhiều điểm cùng một lúc. Câu trả lời là một bất đẳng thức duy nhất. Các hệ số $a_n$ là tùy ý, và chỉ có khoảng cách giữa các điểm tham gia vào. Từ bất đẳng thức này, ta chặn số các số nguyên tố trong một khoảng ngắn và số các số nguyên tố sinh đôi. Nó cũng kiểm soát cùng một lúc mọi đặc trưng theo mọi môđun $q \le Q$.
+Tại một điểm, một tổng với $N$ số hạng có thể lớn bằng cận tầm thường. Chương này hỏi tổng có thể lớn tới đâu tại nhiều điểm cùng một lúc. Câu trả lời là một bất đẳng thức duy nhất. Các hệ số $a_n$ là tùy ý, và chỉ khoảng cách giữa các điểm mới có vai trò. Từ bất đẳng thức này, ta chặn số các số nguyên tố trong một khoảng ngắn và số các số nguyên tố sinh đôi. Bất đẳng thức này cũng kiểm soát cùng một lúc mọi đặc trưng theo mọi môđun $q \le Q$.
 
 ## Mục tiêu
 

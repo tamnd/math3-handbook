@@ -53,7 +53,7 @@ Cho $p$ là một số nguyên tố lẻ. Hãy chứng tỏ rằng $\sum_{\chi \
 :::
 
 ::: exercise exr:anls-one-modulus {level=2}
-Hãy chứng tỏ rằng với mọi $q \ge 1$, với một tổng trên mọi đặc trưng modulo $q$,
+Hãy chứng tỏ rằng với mọi $q \ge 1$, trong đó tổng được lấy trên mọi đặc trưng modulo $q$,
 $$ \sum_{\chi \bmod q} \Big| \sum_{n = M + 1}^{M + N} a_n \chi(n) \Big|^2 \le \varphi(q) \Big( \frac Nq + 1 \Big) \sum_{n = M + 1}^{M + N} |a_n|^2 . $$
 Hãy tìm một trường hợp có dấu bằng nếu không kể số 1 trong ngoặc.
 :::
@@ -77,7 +77,7 @@ Cho $C_2 = \prod_{p > 2} \big(1 - \frac1{(p - 1)^2}\big) = 0.6601\dots$
 :::
 
 ::: exercise exr:anls-linnik-note {level=4 source=linnik1941}
-Cho $\mathcal Z$ là một tập gồm $Z$ số nguyên dương không vượt quá $X$. Với $Y$ số nguyên tố $p \le \sqrt X$, giả sử tập này bỏ trống ít nhất $f(p)$ lớp modulo $p$, với $0 < \tau \le \frac{f(p)}p < 1$. Bài điểm của bài ngắn này trên zbMATH (Zbl 0024.29302) ghi cận của Linnik là $YZ \le 20\pi X \tau^{-2}$.
+Cho $\mathcal Z$ là một tập gồm $Z$ số nguyên dương không vượt quá $X$. Với $Y$ số nguyên tố $p \le \sqrt X$, giả sử tập này bỏ trống ít nhất $f(p)$ lớp modulo $p$, với $0 < \tau \le \frac{f(p)}p < 1$. Bài điểm về bài ngắn này trên zbMATH (Zbl 0024.29302) ghi cận của Linnik là $YZ \le 20\pi X \tau^{-2}$.
 
 1. Hãy suy ra $YZ \le 2X\tau^{-1}$ từ @thm:anls-sieve.
 2. Hãy đọc bài ngắn đó, và so sánh chứng minh của nó với các Mục 10.2 đến 10.4. Thừa số $\tau^{-1}$ thứ hai đến từ đâu?

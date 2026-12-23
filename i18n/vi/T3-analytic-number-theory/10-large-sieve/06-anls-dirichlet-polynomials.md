@@ -33,7 +33,7 @@ Với $T \ge 2$ ta có $\int_0^T |\zeta(\frac12 + it)|^2 \, dt = T \log T + O(T)
 :::
 
 ::: proof
-Cho $T \ge 1$ và $T \le t \le 2T$. Theo @lem:anzf-approximation với $x = T$,
+Cho $T \ge 1$ và $T \le t \le 2T$. Theo @lem:anzf-approximation với $x = T$, ta có
 $$ \zeta(\tfrac12 + it) = D(t) + E(t) , \quad D(t) = \sum_{n \le T} n^{-1/2 - it} , \quad E(t) = \frac{T^{1/2 - it}}{-\frac12 + it} + O(T^{-1/2}) . $$
 Vì $|{-\frac12} + it| \ge T$, ta có $E(t) = O(T^{-1/2})$ trên cả khoảng. Theo @thm:anls-mean-value và @prop:ands-basic-sums,
 $$ \int_T^{2T} |D(t)|^2 \, dt = \sum_{n \le T} \frac1n (T + O(n)) = T \log T + O(T) . $$

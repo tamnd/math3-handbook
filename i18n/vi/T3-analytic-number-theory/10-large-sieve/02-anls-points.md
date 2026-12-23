@@ -45,7 +45,7 @@ Trước hết ta dời các tần số về quanh gốc. Đặt $k = M + \lceil
 
 Áp dụng @lem:anls-gallagher cho $f = T^2$ tại mỗi điểm $\alpha_r$, với khoảng $I_r$ có độ dài $\delta$ quanh $\alpha_r$:
 $$ |S(\alpha_r)|^2 \le \frac1\delta \int_{I_r} |T|^2 \, d\alpha + \int_{I_r} |T \, T'| \, d\alpha . $$
-Theo @eq:anls-spaced, modulo 1 hai khoảng bất kỳ trong số này có chung nhiều nhất các đầu mút. Với $R = 1$, khoảng duy nhất có độ dài không vượt quá 1. Vì $T$ có chu kỳ 1, tổng theo $r$ không vượt quá
+Theo @eq:anls-spaced, hai khoảng bất kỳ trong số này, xét modulo 1, chỉ có thể chung nhau ở các đầu mút. Với $R = 1$, khoảng duy nhất có độ dài không vượt quá 1. Vì $T$ có chu kỳ 1, tổng theo $r$ không vượt quá
 $$ \frac1\delta \int_0^1 |T|^2 \, d\alpha + \int_0^1 |T \, T'| \, d\alpha . $$
 Theo @eq:anls-parseval, tích phân thứ nhất là $\sum |a_n|^2$. Đạo hàm $T'$ có các hệ số $2\pi i (n - k) a_n$, nên $\int_0^1 |T'|^2 \, d\alpha \le (\pi N)^2 \sum |a_n|^2$. Bất đẳng thức Cauchy-Schwarz đúng cho tích phân của các hàm liên tục, vì tích phân là giới hạn của các tổng. Nó cho cận $\pi N \sum |a_n|^2$ của tích phân thứ hai.
 :::

@@ -33,7 +33,7 @@ Lấy $Q = 3$, $N = 3$ và $a_n = 1$. Các đặc trưng nguyên thủy là 1 v�
 
 ## Bất đẳng thức nói gì
 
-Số các đặc trưng nguyên thủy có môđun không vượt quá $Q$ vào khoảng một hằng số nhân với $Q^2$. Nếu $N \le Q^2$, thì định lý nói rằng trung bình của $\big|\sum a_n \chi(n)\big|^2$ không vượt quá một hằng số nhân với $\sum |a_n|^2$. Đây là độ lớn của một tổng với các dấu ngẫu nhiên. Với $a_n = \Lambda(n)$ và một đặc trưng riêng lẻ, ta chỉ biết một cận như vậy khi giả thiết giả thuyết Riemann tổng quát, sai khác các lôgarit. Khi $Q$ nhỏ hơn $\sqrt N$ nhiều, định lý quá yếu cho các số nguyên tố, và Chương 11 cần dạng song tuyến tính của Mục 10.8.
+Số các đặc trưng nguyên thủy có môđun không vượt quá $Q$ vào khoảng một hằng số nhân với $Q^2$. Nếu $N \le Q^2$, thì định lý nói rằng trung bình của $\big|\sum a_n \chi(n)\big|^2$ không vượt quá một hằng số nhân với $\sum |a_n|^2$. Đây là độ lớn của một tổng với các dấu ngẫu nhiên. Với $a_n = \Lambda(n)$ và một đặc trưng riêng lẻ, ta chỉ biết một cận như vậy khi thừa nhận giả thuyết Riemann tổng quát, sai khác các lôgarit. Khi $Q$ nhỏ hơn $\sqrt N$ nhiều, định lý quá yếu cho các số nguyên tố, và Chương 11 cần dạng song tuyến tính của Mục 10.8.
 
 Bất đẳng thức này sai nếu lấy mọi đặc trưng cùng một lúc. Lấy $a_n = 1$ với $K$ số nguyên tố trong $(\sqrt N, N]$ và $a_n = 0$ trong trường hợp còn lại, và $Q = \sqrt N$. Mỗi đặc trưng chính modulo $q \le Q$ cho số hạng $K^2$, nên tổng cộng chúng cho ít nhất $QK^2$. Vế phải của @eq:anls-multiplicative là $2NK$. Số này nhỏ hơn khi $N$ lớn, vì $K$ vào khoảng $\frac N{\log N}$. Với một môđun $q$ và mọi đặc trưng của nó thì có một bất đẳng thức khác (@exr:anls-one-modulus).
 

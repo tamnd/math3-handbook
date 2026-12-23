@@ -72,7 +72,7 @@ $$ \pi(x + y; q, a) - \pi(x; q, a) \le \frac{w + 1 + Q^2}{L_q} + Q , \qquad L_q 
 $$ L_1 \le \sum_{d \mid q} \frac{\mu(d)^2}{\varphi(d)} \, L_q = \prod_{p \mid q} \Big(1 + \frac1{p - 1}\Big) L_q = \frac q{\varphi(q)} L_q . $$
 Do đó $L_q \ge \frac{\varphi(q)}q \log Q$.
 
-*Cách chọn $Q$.* Với $w$ lớn hơn một số tuyệt đối nào đó, đặt $Q = \lfloor \sqrt{w/\log w} \rfloor \ge 2$. Khi đó $Q^2 \le \frac w{\log w}$ và $\log Q = \frac12 \log w + O(\log\log w)$. Số hạng thứ nhất của @eq:anls-bt-raw không vượt quá
+*Cách chọn $Q$.* Với $w$ lớn hơn một hằng số tuyệt đối nào đó, đặt $Q = \lfloor \sqrt{w/\log w} \rfloor \ge 2$. Khi đó $Q^2 \le \frac w{\log w}$ và $\log Q = \frac12 \log w + O(\log\log w)$. Số hạng thứ nhất của @eq:anls-bt-raw không vượt quá
 $$ \frac q{\varphi(q)} \cdot \frac{w + 1 + w/\log w}{\log Q} = \frac q{\varphi(q)} \cdot \frac{2w}{\log w} \Big(1 + O\Big(\frac{\log\log w}{\log w}\Big)\Big) , $$
 và $Q \le \sqrt w$ đi vào số hạng sai số. Vì $qw = y$, đó là điều phải chứng minh. Với $w$ trong một miền bị chặn, vế trái không vượt quá $w + 1 \le 2w$. Khi đó với $3 \le w$, khẳng định đúng với một $C$ lớn, vì $\varphi(q) \le q$ và $\log\log w \ge \log\log 3 > 0$. Với $1 < w \le 3$ ta có $\frac y{\varphi(q) \log w} \ge \frac w{\log 3}$, và điều này cho khẳng định cuối cùng.
 :::

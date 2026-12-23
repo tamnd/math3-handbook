@@ -16,7 +16,7 @@ Với một điểm, bất đẳng thức Cauchy-Schwarz (@thm:cauchy-schwarz) c
 $$ |S(\alpha)|^2 \le N \sum_n |a_n|^2 , $$ {#eq:anls-trivial}
 với dấu bằng khi $a_n = e(-n\alpha)$. Với trung bình trên mọi điểm, ta nhân ra. Tích phân của $e((n - m)\alpha)$ trên $[0, 1]$ bằng 1 khi $n = m$ và bằng 0 trong trường hợp còn lại, nên
 $$ \int_0^1 |S(\alpha)|^2 \, d\alpha = \sum_n |a_n|^2 . $$ {#eq:anls-parseval}
-Trung bình này nhỏ hơn giá trị lớn nhất có thể có $N$ lần. Bây giờ hãy lấy $R$ điểm $\alpha_1, \dots, \alpha_R$. Ta tìm số nhỏ nhất $\Delta$ sao cho
+So với giá trị lớn nhất có thể có, trung bình này nhỏ hơn $N$ lần. Bây giờ hãy lấy $R$ điểm $\alpha_1, \dots, \alpha_R$. Ta tìm số nhỏ nhất $\Delta$ sao cho
 $$ \sum_{r = 1}^R |S(\alpha_r)|^2 \le \Delta \sum_{n = M + 1}^{M + N} |a_n|^2 \quad\text{với mọi } a_n . $$ {#eq:anls-ls}
 Một bất đẳng thức có dạng này là một **bất đẳng thức sàng lớn**. Cận tầm thường là $\Delta \le RN$.
 
@@ -44,7 +44,7 @@ Cận tầm thường cho thương là $32 \cdot 100 = 3200$. Hằng số tốt 
 
 ## Vì sao đó là một cái sàng?
 
-Cho $\mathcal Z$ là một tập số nguyên trong khoảng $(M, M + N]$, và đặt $a_n = 1$ khi $n \in \mathcal Z$ và $a_n = 0$ trong trường hợp còn lại. Khi đó cả $S(0)$ và $\sum |a_n|^2$ đều là số phần tử $Z$. Nếu mọi phần tử của $\mathcal Z$ đều lẻ, thì $S(\frac12) = -Z$. Cũng như vậy, một tập bỏ trống một lớp modulo $p$ có $S(\frac ap)$ lớn với một $a$ nào đó. Nếu nhiều số nguyên tố cùng đóng góp, thì @eq:anls-ls nói rằng $Z^2$ nhân với một số lớn không vượt quá $\Delta Z$. Vậy $Z$ nhỏ.
+Cho $\mathcal Z$ là một tập số nguyên trong khoảng $(M, M + N]$, và đặt $a_n = 1$ khi $n \in \mathcal Z$ và $a_n = 0$ trong trường hợp còn lại. Khi đó cả $S(0)$ và $\sum |a_n|^2$ đều là số phần tử $Z$. Nếu mọi phần tử của $\mathcal Z$ đều lẻ, thì $S(\frac12) = -Z$. Cũng như vậy, một tập bỏ trống một lớp modulo $p$ có $S(\frac ap)$ lớn với một $a$ nào đó. Nếu nhiều số nguyên tố cùng đóng góp, thì @eq:anls-ls nói rằng $Z^2$ nhân với một số lớn thì không vượt quá $\Delta Z$. Vậy $Z$ nhỏ.
 
 Linnik tìm ra điều này vào năm 1941 [@linnik1941]. Cái sàng của ông là *lớn* vì nó có thể loại nhiều lớp modulo mỗi số nguyên tố, chẳng hạn một nửa số lớp.
 

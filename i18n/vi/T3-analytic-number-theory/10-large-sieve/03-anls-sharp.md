@@ -68,7 +68,7 @@ $$ \sum_{r = 1}^R |S(\alpha_r)|^2 \le \Big(N + \frac1\delta\Big) \sum_{n = M + 1
 :::
 
 ::: proof
-Với $R = 1$, điều này suy ra từ @eq:anls-trivial. Cho $R \ge 2$, nên $\delta \le \frac12$.
+Với $R = 1$, điều này suy ra từ @eq:anls-trivial. Giả sử $R \ge 2$, khi đó $\delta \le \frac12$.
 
 *Hàm sin thay cho hiệu.* Ta khẳng định rằng với mọi số phức $b_r$
 $$ \Big| \sum_{r \ne s} \frac{b_r \overline{b_s}}{\sin \pi(\alpha_r - \alpha_s)} \Big| \le \frac1\delta \sum_r |b_r|^2 . $$ {#eq:anls-sine}

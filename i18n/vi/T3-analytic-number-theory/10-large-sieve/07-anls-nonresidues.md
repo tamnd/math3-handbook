@@ -27,7 +27,7 @@ Với một $k$ cố định, tỉ lệ $2^{-k}$ là một định lý: theo lu�
 
 ## Vì sao sàng lớn thích hợp
 
-Cho $p$ là một số nguyên tố với $n_p > y$. Khi đó các số mà mọi thừa số nguyên tố đều không vượt quá $y$ là thặng dư bậc hai, nên chúng bỏ trống *một nửa* số lớp modulo $p$. Nếu có nhiều $p$ như vậy, thì cái sàng nói rằng có ít số như vậy. Nhưng thực ra có nhiều.
+Cho $p$ là một số nguyên tố với $n_p > y$. Khi đó các số mà mọi thừa số nguyên tố đều không vượt quá $y$ là thặng dư bậc hai, nên chúng bỏ trống *một nửa* số lớp modulo $p$. Nếu có nhiều $p$ như vậy, thì cái sàng nói rằng chỉ có ít số loại này. Nhưng thực ra có nhiều số loại này.
 
 ::: lemma lem:anls-exceptions
 Cho $N \ge 1$ và $y \ge 1$ là các số thực. Gọi $B$ là số các số nguyên tố lẻ $p \le N$ với $n_p > y$, và gọi $\Psi$ là số các số nguyên dương $n \le N^2$ không có thừa số nguyên tố nào lớn hơn $y$. Khi đó
@@ -40,7 +40,7 @@ Gọi $\mathcal Z$ là tập gồm $\Psi$ số nguyên đó. Nó nằm trong $(0
 
 Bổ đề này mạnh khi $y$ là một lũy thừa nhỏ của $N$.
 
-## Các số không có thừa số nguyên tố lớn
+## Các số chỉ có thừa số nguyên tố nhỏ
 
 ::: lemma lem:anls-smooth
 Với mọi số nguyên $k \ge 2$, tồn tại một hằng số $c_k > 0$ có tính chất sau. Với mọi số thực $x \ge 1$, có ít nhất $c_k x$ số nguyên dương $n \le x$ không có thừa số nguyên tố nào lớn hơn $x^{1/k}$.

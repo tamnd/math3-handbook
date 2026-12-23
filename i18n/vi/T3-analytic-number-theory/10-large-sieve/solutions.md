@@ -72,17 +72,17 @@ Vậy một hằng số đúng cho mọi hệ điểm có khoảng cách $\delta
 ::: solution exr:anls-two-rows
 Ma trận có các hàng $(1, 1, 0)$ và $(0, 1, 1)$. Dạng đối ngẫu là
 $$ |b_1|^2 + |b_1 + b_2|^2 + |b_2|^2 = 2|b_1|^2 + 2|b_2|^2 + 2 \operatorname{Re} b_1 \overline{b_2} \le 3 \big( |b_1|^2 + |b_2|^2 \big) , $$
-vì $2 |b_1 b_2| \le |b_1|^2 + |b_2|^2$. Dấu bằng xảy ra đúng khi $b_1 = b_2$. Vậy $\Delta = 3$ là hằng số nhỏ nhất, trong cả hai dạng.
+vì $2 |b_1 b_2| \le |b_1|^2 + |b_2|^2$. Dấu bằng xảy ra khi và chỉ khi $b_1 = b_2$. Vậy $\Delta = 3$ là hằng số nhỏ nhất, trong cả hai dạng.
 
 Trong dạng thứ nhất, hiệu của hai vế là một tổng các bình phương:
 $$ 3 \sum_n |a_n|^2 - |a_1 + a_2|^2 - |a_2 + a_3|^2 = |a_1 - a_2 + a_3|^2 + |a_1 - a_3|^2 . $$
-Vậy dấu bằng xảy ra đúng với các bội của $(1, 2, 1)$. Chứng minh của tính đối ngẫu cho cùng vectơ này: với $b_1 = b_2 = 1$, các số $\sum_r c_{rn} b_r$ là $1, 2, 1$.
+Vậy dấu bằng xảy ra khi và chỉ khi vectơ các hệ số là một bội của $(1, 2, 1)$. Chứng minh của tính đối ngẫu cho cùng vectơ này: với $b_1 = b_2 = 1$, các số $\sum_r c_{rn} b_r$ là $1, 2, 1$.
 :::
 
 ::: solution exr:anls-hilbert-classical
 Với một số nguyên $k \ne 0$, một lần tích phân từng phần cho $\int_0^1 (x - \frac12) e(kx) \, dx = \frac1{2\pi i k}$. Với $k = 0$, tích phân bằng 0. Ta nhân $|U|^2 = \sum_{r, s} u_r \overline{u_s} \, e((r - s)x)$ ra và được
 $$ \int_0^1 \Big( x - \frac12 \Big) |U(x)|^2 \, dx = \frac1{2\pi i} \sum_{r \ne s} \frac{u_r \overline{u_s}}{r - s} . $$
-Trên $[0, 1]$ ta có $|x - \frac12| \le \frac12$, và $\int_0^1 |U|^2 = \sum |u_r|^2$ theo @eq:anls-parseval. Vậy tích phân có giá trị tuyệt đối không vượt quá $\frac12 \sum |u_r|^2$. Nhân với $2\pi$. Với $u \ne 0$, bất đẳng thức là chặt (không có dấu bằng), vì $|x - \frac12| < \frac12$ với $0 < x < 1$.
+Trên $[0, 1]$ ta có $|x - \frac12| \le \frac12$, và $\int_0^1 |U|^2 = \sum |u_r|^2$ theo @eq:anls-parseval. Vậy tích phân có giá trị tuyệt đối không vượt quá $\frac12 \sum |u_r|^2$. Nhân với $2\pi$. Với $u \ne 0$, bất đẳng thức là ngặt, vì $|x - \frac12| < \frac12$ với $0 < x < 1$.
 :::
 
 ::: solution exr:anls-gallagher-best
@@ -105,7 +105,7 @@ Ta có thể lấy $N \ge 4$. Đặt $Q = \lfloor \sqrt N \rfloor$. Nếu $n^2 +
 $$ \sum_{n \le Q} \frac{r(n)}n \le \sum_\ell \frac1{\ell^2} \sum_m \frac{r(m)}m \le \frac{\pi^2}6 L . $$
 Theo @prop:ands-circle và phép lấy tổng từng phần, vế trái là $\frac\pi4 \log Q + O(1)$. Nó ít nhất bằng $r(1) = 1$. Vậy $L \ge c \log Q$ với một hằng số tuyệt đối $c > 0$.
 
-Các $n$ với $n^2 + 1 \le Q$ có ít hơn $\sqrt Q$ số. Theo @thm:anls-sieve, tổng cộng có nhiều nhất $\sqrt Q + \frac{2N}{c \log Q} = O\big( \frac N{\log N} \big)$ số.
+Có ít hơn $\sqrt Q$ số $n$ với $n^2 + 1 \le Q$. Theo @thm:anls-sieve, tổng cộng có nhiều nhất $\sqrt Q + \frac{2N}{c \log Q} = O\big( \frac N{\log N} \big)$ số.
 :::
 
 ::: solution exr:anls-two-p-plus-one
@@ -125,13 +125,13 @@ $$ C_k L \ge \sum_{n \le Q} \frac{d_k(n)}n \ge \Big( \sum_{a \le Q^{1/k}} \frac1
 ::: solution exr:anls-zeta-derivative
 Cho $T$ lớn, $x = 2T$ và $r = \frac1{\log x}$. Với $s$ gần đường tới hạn, đặt $D(s) = \sum_{n \le x} n^{-s}$ và $E(s) = \zeta(s) - D(s)$. Hàm $E$ chỉnh hình với $s \ne 1$, vì $x$ cố định.
 
-*Sai số.* Cho $s_0 = \frac12 + it$ với $T \le t \le 2T$, và $|s - s_0| \le r$. Khi đó $|x^{1/2 - s}| \le x^r = e$. Theo @lem:anzf-approximation
+*Sai số.* Cho $s_0 = \frac12 + it$ với $T \le t \le 2T$, và $|s - s_0| \le r$. Khi đó $|x^{1/2 - s}| \le x^r = e$. Theo @lem:anzf-approximation, ta có
 $$ |E(s)| \le \frac{e \sqrt x}{|s - 1|} + O(e \, x^{-1/2}) = O(T^{-1/2}) . $$
 Theo @thm:cif-estimates, $E'(s_0) = O(T^{-1/2} \log T)$. Vậy $\int_T^{2T} |E'(\frac12 + it)|^2 \, dt = O(\log^2 T)$.
 
-*Phần chính.* Ta có $D'(\frac12 + it) = -\sum_{n \le x} \frac{\log n}{\sqrt n} n^{-it}$. Theo @thm:anls-mean-value và phép lấy tổng từng phần
+*Phần chính.* Ta có $D'(\frac12 + it) = -\sum_{n \le x} \frac{\log n}{\sqrt n} n^{-it}$. Theo @thm:anls-mean-value và phép lấy tổng từng phần, ta có
 $$ \int_T^{2T} |D'(\tfrac12 + it)|^2 \, dt = \sum_{n \le 2T} \frac{\log^2 n}n (T + O(n)) = \frac T3 \log^3 T + O(T \log^2 T) . $$
-Theo bất đẳng thức Cauchy-Schwarz, các số hạng hỗn hợp là $O((T \log^3 T \cdot \log^2 T)^{1/2}) = O(T)$. Vậy tích phân của $|\zeta'|^2$ trên $[T, 2T]$ là $\frac T3 \log^3 T + O(T \log^2 T)$ với mọi $T$ lớn hơn một số tuyệt đối $T_1$.
+Theo bất đẳng thức Cauchy-Schwarz, các số hạng hỗn hợp là $O((T \log^3 T \cdot \log^2 T)^{1/2}) = O(T)$. Vậy tích phân của $|\zeta'|^2$ trên $[T, 2T]$ là $\frac T3 \log^3 T + O(T \log^2 T)$ với mọi $T$ lớn hơn một hằng số tuyệt đối $T_1$.
 
 *Cả đoạn $[0, T]$.* Dùng điều này cho $2^{-j}T$ chừng nào $2^{-j}T \ge T_1$. Phần còn lại của khoảng cho $O(1)$. Vì $(\log T - j \log 2)^3 = \log^3 T + O(j^3 \log^2 T)$ với $1 \le j = O(\log T)$ và $\sum j^3 2^{-j}$ hội tụ, tổng là $\frac T3 \log^3 T + O(T \log^2 T)$.
 :::
@@ -141,7 +141,7 @@ Theo bất đẳng thức Cauchy-Schwarz, các số hạng hỗn hợp là $O((T
 $$ w_a = \lim_{K \to \infty} \Big( \sum_{k = 0}^K \frac1{\sqrt{a + kp}} - 2 \sqrt{\frac Kp} \Big) = \frac1{\sqrt a} + c_a . $$
 Các số hạng với $k \ge 1$ là $\frac1{\sqrt p} (k + \frac ap)^{-1/2}$. Tổng của chúng tới $K$ nằm giữa các tổng của $\frac1{\sqrt p} (k + 1)^{-1/2}$ và của $\frac1{\sqrt p} k^{-1/2}$, và cả hai tổng này khác $2 \sqrt{K/p}$ một lượng $O(p^{-1/2})$. Vậy $c_a = O(p^{-1/2})$ với một hằng số tuyệt đối. Giới hạn tồn tại, vì hiệu giữa các số hạng và $\frac2{\sqrt p} (\sqrt k - \sqrt{k - 1})$ là $O(p^{-1/2} k^{-3/2})$. Vì $\sum_a \chi(a) = 0$, số hạng bị trừ đi không làm thay đổi gì, và $L(\frac12, \chi) = \sum_{a = 1}^{p - 1} \chi(a) w_a$.
 
-*Tính trực giao.* Theo @thm:anch-orthogonality
+*Tính trực giao.* Theo @thm:anch-orthogonality, ta có
 $$ \sum_{\chi \bmod p} \Big| \sum_a \chi(a) w_a \Big|^2 = (p - 1) \sum_{a = 1}^{p - 1} w_a^2 . $$
 Ở đây $\sum_a w_a^2 = \sum_a \frac1a + O\big( p^{-1/2} \sum_a a^{-1/2} \big) + O(1) = \log p + O(1)$. Đặc trưng chính cho $\big( \sum_a w_a \big)^2 = O(\sqrt p)^2 = O(p)$. Ta trừ nó đi và được $p \log p + O(p)$.
 
@@ -199,7 +199,7 @@ $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(
 Vậy $G = \frac1{2C_2}$ và $L \sim \frac{\log^2 Q}{4C_2}$.
 2. Đặt $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$. Khi đó $Q^2 = o(x)$ và $\log Q \sim \frac12 \log x$, nên $L \sim \frac{\log^2 x}{16 C_2}$. Số các số nguyên tố sinh đôi không vượt quá
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
-Số hạng đầu đếm các số nguyên tố đến $Q$, nên có thể thay $Q$ bằng $\pi(Q)$. Khi đó, với $x = 10^6$, giá trị $Q$ tốt nhất cho cận 41868.0, và con số được phỏng đoán là 6917.5. Thương là 6.1. Giới hạn 8 vẫn còn xa, vì $L$ có một số hạng thứ hai cỡ $\log Q$.
+Số hạng đầu đếm các số nguyên tố không vượt quá $Q$, nên có thể thay $Q$ bằng $\pi(Q)$. Khi đó, với $x = 10^6$, giá trị $Q$ tốt nhất cho cận 41868.0, và con số được phỏng đoán là 6917.5. Thương là 6.1. Giới hạn 8 vẫn còn xa, vì $L$ có một số hạng thứ hai cỡ $\log Q$.
 :::
 
 ::: solution exr:anls-linnik-note
@@ -209,7 +209,7 @@ Số hạng đầu đếm các số nguyên tố đến $Q$, nên có thể thay
 
 ::: solution exr:anls-random-points
 1. Cho $\alpha_r = \frac rR$. Theo tính trực giao của các số $e(\frac{br}R)$ ta có $\sum_r |S(\frac rR)|^2 = R \sum_{b \bmod R} \big| \sum_{n \equiv b} a_n \big|^2$. Một lớp modulo $R$ có nhiều nhất $\lceil \frac NR \rceil$ phần tử trong khoảng, và có một lớp đạt đúng số này. Vậy bất đẳng thức Cauchy-Schwarz cho hằng số $R \lceil \frac NR \rceil$. Dấu bằng xảy ra nếu $a_n = 1$ trên lớp này và bằng 0 ở các lớp khác.
-2. Chương trình lấy 50 tập điểm ngẫu nhiên cho mỗi $R$, với hạt giống 7, và tính trung bình của kết quả của @alg:anls-best-constant.
+2. Chương trình lấy 50 tập điểm ngẫu nhiên cho mỗi $R$, với hạt giống 7, và lấy trung bình các kết quả của @alg:anls-best-constant.
 
 | $R$ | Điểm ngẫu nhiên, trung bình của $\Delta$ | Điểm cách đều nhau |
 | --- | --- | --- |

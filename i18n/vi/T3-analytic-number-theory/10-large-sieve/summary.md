@@ -11,7 +11,7 @@ reviewed_by: ""
 - Một tập bỏ trống $\nu(p)$ lớp modulo $p$ có các tổng lớn tại các phân số. Điều này cho cái sàng (@thm:anls-sieve), thừa số 2 cho các số nguyên tố trong một khoảng hoặc một lớp (@thm:anls-brun-titchmarsh) và cỡ của Brun cho các số nguyên tố sinh đôi (@cor:anls-twin).
 - Các tổng Gauss chuyển bất đẳng thức sang các đặc trưng nguyên thủy (@thm:anls-multiplicative). Một giá trị lớn nhất theo $mn \le u$ tốn một lôgarit (@thm:anls-bilinear).
 - Tích phân của $\big|\sum a_n n^{-it}\big|^2$ trên một khoảng có độ dài $T$ là $\sum |a_n|^2 (T + O(n))$ (@thm:anls-mean-value). Vậy $\int_0^T |\zeta(\frac12 + it)|^2 \, dt = T \log T + O(T)$ (@thm:anls-zeta-mean-square).
-- Trong các số nguyên tố không vượt quá $N$, chỉ một số lượng bị chặn không có phi thặng dư bậc hai nào từ 1 đến $N^\varepsilon$ (@thm:anls-linnik).
+- Số các số nguyên tố không vượt quá $N$ mà không có phi thặng dư bậc hai nào từ 1 đến $N^\varepsilon$ là bị chặn (@thm:anls-linnik).
 
 ## Ký hiệu
 

@@ -10,7 +10,7 @@ Chương 11 cần các tổng theo các tích $mn$ với một điều kiện $m
 
 ## Khi không có điều kiện
 
-Cho $a_1, \dots, a_M$ và $b_1, \dots, b_N$ là các số phức, và đặt $A^2 = \sum_m |a_m|^2$ và $B^2 = \sum_n |b_n|^2$ với $A, B \ge 0$. Vì $\chi(mn) = \chi(m) \chi(n)$, một tổng trên mọi cặp là một tích. Theo bất đẳng thức Cauchy-Schwarz và hai lần dùng @thm:anls-multiplicative
+Cho $a_1, \dots, a_M$ và $b_1, \dots, b_N$ là các số phức, và đặt $A^2 = \sum_m |a_m|^2$ và $B^2 = \sum_n |b_n|^2$ với $A, B \ge 0$. Vì $\chi(mn) = \chi(m) \chi(n)$, một tổng trên mọi cặp là một tích. Theo bất đẳng thức Cauchy-Schwarz và hai lần dùng @thm:anls-multiplicative, ta có
 $$ \sum_{q \le Q} \frac q{\varphi(q)} {\sum_{\chi \bmod q}}^{\!\!*} \, \Big| \sum_{m \le M} \sum_{n \le N} a_m b_n \chi(mn) \Big| \le \sqrt{M + Q^2} \, \sqrt{N + Q^2} \, A B . $$ {#eq:anls-product}
 Khi $M$ và $N$ gần $Q^2$, vế phải vào khoảng $Q^2 A B$. Cận tầm thường vào khoảng $Q^2 \sqrt{MN} \, A B$. Vậy mỗi biến trong hai biến tiết kiệm được một căn bậc hai.
 
