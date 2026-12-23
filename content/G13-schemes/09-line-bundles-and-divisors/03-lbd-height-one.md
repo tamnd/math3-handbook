@@ -6,7 +6,7 @@ title: Codimension one
 
 In the plane a function that is regular outside one point is regular at the point (@prop:aff-punctured). A pole of a rational function in two variables fills a curve. We now prove this for each Noetherian ring that is integrally closed. The statement is about primes of height one, the generic points of the closed subsets of codimension one.
 
-::: lemma lem:lbd-associated (Associated primes of a principal ideal)
+::: lemma lem:lbd-associated (Associated primes of a principal ideal) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be a Noetherian integrally closed domain and $a \in A$, $a \neq 0$. Each associated prime $\mathfrak{p}$ of the module $A/aA$ has height $1$, and $A_{\mathfrak{p}}$ is a discrete valuation ring.
 :::
 
@@ -18,7 +18,7 @@ Suppose that $\beta\mathfrak{m} \subseteq \mathfrak{m}$. The multiplication by $
 Hence $\beta\mathfrak{m} = B$, and $\mathfrak{m} = \beta^{-1}B$ is principal. By @thm:kpit-principal the height of $\mathfrak{p}$ is at most $1$, and it is not $0$. So $B$ is a Noetherian local domain of dimension $1$ with a principal maximal ideal. By @thm:dede-dvr it is a discrete valuation ring.
 :::
 
-::: theorem thm:lbd-intersection (Regular in codimension one)
+::: theorem thm:lbd-intersection (Regular in codimension one) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be a Noetherian integrally closed domain with the field of fractions $K$. Then
 $$ A = \bigcap_{\operatorname{ht}\mathfrak{p} = 1} A_{\mathfrak{p}} $$ {#eq:lbd-intersection}
 in $K$. For a field $A$ there is no prime of height $1$, and the empty intersection is $K$.
@@ -36,7 +36,7 @@ Let $A = k[x^2, x^3, y, xy]$, the ring of the polynomials in which the monomial 
 
 Let $X$ be an integral scheme. We use the function field $K(X)$ of @prop:schm-function-field. It is the local ring at the generic point, and the rings of sections and the local rings are subrings of it. We say that $f \in K(X)$ is *regular* at $x$ if $f \in \mathcal{O}_{X, x}$. For a point $x$ the number $\dim\mathcal{O}_{X, x}$ is the codimension of the closure of $x$ (@prop:mph-dimension-local). We call $x$ a *point of codimension one* if it is $1$.
 
-::: corollary cor:lbd-codim-one (Functions and sections)
+::: corollary cor:lbd-codim-one (Functions and sections) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a Noetherian integral normal scheme.
 
 1. If $f \in K(X)$ is regular at all points of codimension one, then $f \in \Gamma(X, \mathcal{O}_X)$. If $f$ is also a unit in the local rings at these points, then $f \in \Gamma(X, \mathcal{O}_X)^\times$.

@@ -1,14 +1,14 @@
 ---
 title: "Các thớ thặng dư và hạng của chúng"
 source: content/G13-schemes/08-quasi-coherent-sheaves/07-qcoh-fibres.md
-source_hash: "fad2f946"
+source_hash: "ed50c06d"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Thớ thặng dư và giá
 
-::: definition def:qcoh-fibre (Thớ thặng dư và hạng)
+::: definition def:qcoh-fibre (Thớ thặng dư và hạng) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $\mathcal{F}$ là một $\mathcal{O}_X$-môđun trên một lược đồ $X$, và $x \in X$. **Thớ thặng dư của một bó môđun** $\mathcal{F}$ tại $x$ là không gian vectơ
 $$ \mathcal{F} \otimes \kappa(x) = \mathcal{F}_x \otimes_{\mathcal{O}_{X, x}} \kappa(x) = \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x $$ {#eq:qcoh-fibre}
 trên trường thặng dư $\kappa(x)$. Số chiều của nó là *hạng* của $\mathcal{F}$ tại $x$, viết là $\operatorname{rk}_x\mathcal{F}$.
@@ -24,7 +24,7 @@ Với $\widetilde{M}$, đó là giá của môđun $M$ (@def:lclz-support).
 
 ## Các phần tử sinh của thớ thặng dư
 
-::: proposition prop:qcoh-nakayama (Các phần tử sinh trải rộng ra)
+::: proposition prop:qcoh-nakayama (Các phần tử sinh trải rộng ra) {lean="none: phát biểu dùng thớ và hạng của một bó môđun, mà thư viện này chưa phát biểu"}
 Cho $\mathcal{F}$ là một bó tựa mạch lạc kiểu hữu hạn trên một lược đồ $X$, cho $x \in X$, và cho $s_1, \dots, s_n$ là các lát cắt của $\mathcal{F}$ trên một lân cận mở của $x$. Nếu các giá trị $s_1(x), \dots, s_n(x)$ sinh ra thớ thặng dư $\mathcal{F} \otimes \kappa(x)$ thì $s_1, \dots, s_n$ sinh ra $\mathcal{F}|_V$ với một lân cận mở $V$ của $x$.
 :::
 
@@ -34,7 +34,7 @@ Ta có thể lấy $X = \operatorname{Spec} A$, $\mathcal{F} = \widetilde{M}$ v�
 
 Nói riêng, nếu thớ thặng dư của một bó $\mathcal{F}$ như vậy tại $x$ là $0$ thì $\mathcal{F} = 0$ gần $x$.
 
-::: theorem thm:qcoh-semicontinuous (Hạng nhảy lên trên các tập đóng)
+::: theorem thm:qcoh-semicontinuous (Hạng nhảy lên trên các tập đóng) {lean="none: phát biểu dùng thớ và hạng của một bó môđun, mà thư viện này chưa phát biểu"}
 Cho $\mathcal{F}$ là một bó tựa mạch lạc kiểu hữu hạn trên một lược đồ $X$.
 
 1. Với mỗi $n$, tập $\{x \in X : \operatorname{rk}_x\mathcal{F} \ge n\}$ là đóng. Nói cách khác, hạng là nửa liên tục trên.
@@ -56,7 +56,7 @@ Giá là một tập đóng. Nó có phải là một lược đồ con đóng k
 
 Một bó tự do địa phương hạng $r$ có hạng $r$ tại mỗi điểm. Khi nào thì điều ngược lại đúng?
 
-::: theorem thm:qcoh-constant-rank (Hạng hằng)
+::: theorem thm:qcoh-constant-rank (Hạng hằng) {lean="none: phát biểu dùng thớ và hạng của một bó môđun, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ rút gọn, và $\mathcal{F}$ là một bó tựa mạch lạc kiểu hữu hạn trên $X$ với $\operatorname{rk}_x\mathcal{F} = r$ với mọi $x \in X$. Khi đó $\mathcal{F}$ là tự do địa phương hạng $r$.
 :::
 
@@ -77,7 +77,7 @@ Hai họ trên một đường thẳng. Trái: thớ thặng dư là một đư�
 2. *Kiểu hữu hạn.* Cho $A$ là một vành định giá rời rạc với trường thặng dư $k$ và trường các thương $K$, và $M = K \oplus k$. Tại điểm tổng quát, thớ thặng dư là $K$. Tại điểm đóng, nó là $(K \otimes_A k) \oplus k = k$, vì phần tử đơn trị hóa tác động lên $K$ như một song ánh. Vậy hạng là $1$ ở mọi nơi. Nhưng $M$ không tự do, vì $k \subset M$ bị phần tử đơn trị hóa triệt tiêu.
 :::
 
-::: corollary cor:qcoh-generic-free (Tự do trên một tập mở)
+::: corollary cor:qcoh-generic-free (Tự do trên một tập mở) {lean="none: phát biểu dùng thớ và hạng của một bó môđun, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ nguyên với điểm tổng quát $\eta$, và $\mathcal{F}$ là một bó tựa mạch lạc kiểu hữu hạn. Hạng tại mỗi điểm ít nhất là $r = \operatorname{rk}_\eta\mathcal{F}$. Các điểm có hạng $r$ tạo thành một tập mở khác rỗng $U$, và $U$ là tập mở lớn nhất mà trên đó $\mathcal{F}$ là tự do địa phương.
 :::
 

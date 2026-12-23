@@ -26,7 +26,7 @@ Let $X$ be a scheme over a field $k$. It is a **geometrically irreducible scheme
 
 The field $k$ is part of the definition. The scheme $\operatorname{Spec}\mathbb{C}$ is geometrically irreducible over $\mathbb{C}$ but not over $\mathbb{R}$. The definition asks for all fields $K$. We show that $K = \overline{k}$ is enough. The algebra comes from G7.
 
-::: lemma lem:fpr-domain (Domains over an algebraically closed field)
+::: lemma lem:fpr-domain (Domains over an algebraically closed field) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ be an algebraically closed field, and let $A$ and $B$ be $k$-algebras that are domains. Then $A \otimes_k B$ is a domain.
 :::
 
@@ -34,7 +34,7 @@ Let $k$ be an algebraically closed field, and let $A$ and $B$ be $k$-algebras th
 Let $uv = 0$ in $A \otimes_k B$. Finitely many elements of $A$ and $B$ occur in $u$ and $v$. They generate subalgebras $A_0$ and $B_0$, and $A_0 \otimes_k B_0 \to A \otimes_k B$ is injective, because modules over a field are flat (@prop:injf-projective-flat). So $uv = 0$ in $A_0 \otimes_k B_0$. This ring is a domain by @cor:avar-tensor-domain. Hence $u = 0$ or $v = 0$.
 :::
 
-::: proposition prop:fpr-geometric-test (The algebraic closure is enough)
+::: proposition prop:fpr-geometric-test (The algebraic closure is enough) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme over a field $k$. If $X_{\overline{k}}$ is irreducible, then $X$ is geometrically irreducible.
 :::
 
@@ -50,7 +50,7 @@ The same is true for connected schemes. The last step of the solution of @exr:fp
 
 ## Reduced over a perfect field
 
-::: proposition prop:fpr-perfect (Reduced schemes over a perfect field)
+::: proposition prop:fpr-perfect (Reduced schemes over a perfect field) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme over a field $k$.
 
 1. If $k$ is perfect and $X$ is reduced, then $X$ is geometrically reduced.

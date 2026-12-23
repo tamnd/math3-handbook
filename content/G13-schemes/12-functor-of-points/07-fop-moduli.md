@@ -6,7 +6,7 @@ title: Families as a functor
 
 What is a family of $n$ points on a line? Two points can come together, so sets are not enough. We take closed subschemes that stay of degree $n$. For a scheme $T$ let $F_n(T)$ be the set of the closed subschemes $Z \subseteq \mathbb{A}^1_T$ such that $\pi : Z \to T$ is finite and $\pi_\ast\mathcal{O}_Z$ is locally free of rank $n$. A base change keeps these conditions, so $F_n$ is a functor.
 
-::: proposition prop:fop-points-on-line (Points on a line are polynomials)
+::: proposition prop:fop-points-on-line (Points on a line are polynomials) {lean="none: the proof is long and is left to a later pass"}
 For every ring $A$ each element of $F_n(\operatorname{Spec} A)$ is $\operatorname{Spec} A[x]/(f)$ for exactly one monic polynomial
 $$ f = x^n - c_1x^{n - 1} + c_2x^{n - 2} - \dots + (-1)^nc_n . $$ {#eq:fop-monic}
 So $\mathbb{A}^n$ with the coordinates $c_1, \dots, c_n$ represents $F_n$.
@@ -36,7 +36,7 @@ For $n = 2$ we write $f = x^2 - sx + p$ with the sum $s$ and the product $p$. Th
 
 The same question makes sense for subschemes of any space.
 
-::: definition def:fop-hilbert (Hilbert functor)
+::: definition def:fop-hilbert (Hilbert functor) {lean="none: Mathlib has no Hilbert functor"}
 Let $X$ be an $S$-scheme. The **Hilbert functor** of $X$ over $S$ sends an $S$-scheme $T$ to the set of the closed subschemes $Z \subseteq X_T$ that are flat, proper and of finite presentation over $T$, with the pullback of subschemes.
 :::
 
@@ -52,7 +52,7 @@ This is proved in [@grothendieck1961b, Section 3], and [@fantechi2005] has a pro
 
 Line bundles on $X_T$ look like a similar example. But the first test of @thm:fop-representable fails.
 
-::: proposition prop:fop-pic (The functor of line bundles is not a sheaf)
+::: proposition prop:fop-pic (The functor of line bundles is not a sheaf) {lean="none: the statement uses the Picard group of a scheme, which Mathlib does not have"}
 Let $X$ be a nonempty scheme over a field $k$. The functor $T \mapsto \operatorname{Pic}(X_T)$ on $k$-schemes is not a Zariski sheaf. So no scheme represents it.
 :::
 

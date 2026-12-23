@@ -1,7 +1,7 @@
 ---
 title: "Ước Weil"
 source: content/G13-schemes/09-line-bundles-and-divisors/04-lbd-weil.md
-source_hash: "79d843b7"
+source_hash: "9d8c5146"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **ước nguyên tố trên một lược đồ** $X$ là một lược đ
 
 Một lược đồ con đóng nguyên được xác định bởi điểm tổng quát của nó. Vậy các ước nguyên tố ứng với các điểm $y$ có $\dim\mathcal{O}_{X, y} = 1$. Một vành địa phương như vậy là Noether và đóng nguyên. Vậy nó là một vành định giá rời rạc (@thm:dede-dvr), với một định giá $v_Y : K^\times \to \mathbb{Z}$. Ta gọi $v_Y(f)$ là *cấp* của $f$ dọc theo $Y$. Nếu nó dương thì $f$ có một không điểm dọc theo $Y$, và nếu nó âm thì hàm có một cực điểm.
 
-::: lemma lem:lbd-finite (Hữu hạn không điểm và cực điểm)
+::: lemma lem:lbd-finite (Hữu hạn không điểm và cực điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với $f \in K^\times$, chỉ có hữu hạn ước nguyên tố $Y$ có $v_Y(f) \neq 0$.
 :::
 
@@ -28,7 +28,7 @@ Vậy *ước của hàm* $f$ được xác định:
 $$ \operatorname{div} f = \sum_Y v_Y(f)\,Y . $$ {#eq:lbd-div}
 Vì $v_Y(fg) = v_Y(f) + v_Y(g)$, các ước của các hàm lập thành một nhóm con. Chúng được gọi là các ước *chính*.
 
-::: definition def:lbd-class-group (Nhóm lớp)
+::: definition def:lbd-class-group (Nhóm lớp) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 **Nhóm lớp ước Weil** của $X$ là thương $\operatorname{Cl}(X)$ của $\operatorname{Div}(X)$ theo các ước chính. Hai ước là *tương đương tuyến tính*, viết là $D \sim E$, nếu $D - E$ là ước chính.
 :::
 
@@ -44,7 +44,7 @@ Hệ số tại $V_+(z)$ được tính trên $D_+(x)$: ở đó $f = (1 - (y/x)
 Hàm $f = z(xy - z^2)/(x + y)^3$ trên mặt phẳng, vẽ theo các tọa độ $x/z$ và $y/z$. Đường hypebol $xy = z^2$ là một không điểm cấp $1$. Đường thẳng $x + y = 0$ là một cực điểm cấp $3$. Đường thẳng $z = 0$ ở vô cực không có trong hình, và ở đó $f$ có một không điểm cấp $1$. Các dấu cho biết nơi $f$ dương và nơi nó âm.
 :::
 
-::: proposition prop:lbd-factorial-ring (Nhóm lớp bằng không)
+::: proposition prop:lbd-factorial-ring (Nhóm lớp bằng không) {lean="none: phát biểu dùng nhóm lớp của một lược đồ, mà thư viện này chưa phát biểu"}
 Cho $A$ là một miền nguyên Noether đóng nguyên. Khi đó $\operatorname{Cl}(\operatorname{Spec} A) = 0$ khi và chỉ khi $A$ là một miền phân tích duy nhất. Trong trường hợp này, các ước nguyên tố là các $V(f)$ với $f$ là các phần tử nguyên tố, và $\operatorname{div} f = V(f)$.
 :::
 
@@ -56,7 +56,7 @@ Vậy $\operatorname{Cl}(\mathbb{A}^n_k) = 0$ với mỗi trường $k$, và $\o
 
 ## Bỏ đi một tập con đóng
 
-::: proposition prop:lbd-open (Nhóm lớp của một tập con mở)
+::: proposition prop:lbd-open (Nhóm lớp của một tập con mở) {lean="none: phát biểu dùng nhóm lớp của một lược đồ, mà thư viện này chưa phát biểu"}
 Cho $Z$ là một tập con đóng của $X$ với $Z \neq X$, và $U = X \setminus Z$. Gọi $Z_1, \dots, Z_r$ là các thành phần bất khả quy của $Z$ có đối chiều $1$ trong $X$. Khi đó dãy
 $$ \mathbb{Z}^r \xrightarrow{\ (n_i) \mapsto \sum n_i[Z_i]\ } \operatorname{Cl}(X) \xrightarrow{\ Y \mapsto Y \cap U\ } \operatorname{Cl}(U) \to 0 $$ {#eq:lbd-open}
 là khớp. Ở đây $Y \cap U$ được tính là $0$ nếu nó rỗng. Nói riêng, $\operatorname{Cl}(X) \cong \operatorname{Cl}(U)$ nếu mỗi thành phần của $Z$ có đối chiều ít nhất là $2$.
@@ -68,7 +68,7 @@ Các điểm có đối chiều một của $U$ là các điểm như vậy củ
 Cho $D \in \operatorname{Div}(X)$ thu hẹp thành $\operatorname{div}_U f$. Khi đó chỉ các ước nguyên tố $Y \subseteq Z$ xuất hiện trong $D - \operatorname{div}_X f$. Một $Y$ như vậy nằm trong một thành phần bất khả quy $Z'$ của $Z$, và $Z' \neq X$. Vì đối chiều của $Y$ là $1$, ta được $Y = Z'$. Vậy $Y$ là một trong các $Z_i$.
 :::
 
-::: theorem thm:lbd-class-pn (Nhóm lớp của không gian xạ ảnh)
+::: theorem thm:lbd-class-pn (Nhóm lớp của không gian xạ ảnh) {lean="none: phát biểu dùng nhóm lớp của một lược đồ, mà thư viện này chưa phát biểu"}
 Cho $k$ là một trường và $n \geq 1$. Các ước nguyên tố của $\mathbb{P}^n_k$ là các $V_+(F)$ với $F$ là các dạng bất khả quy, và $F$ là duy nhất sai khác một nhân tử trong $k^\times$. Quy tắc $V_+(F) \mapsto \deg F$ cho một đẳng cấu
 $$ \deg : \operatorname{Cl}(\mathbb{P}^n_k) \to \mathbb{Z} . $$ {#eq:lbd-class-pn}
 :::
@@ -87,7 +87,7 @@ Theo @eq:lbd-form-divisor, mỗi lớp là một bội của $[H]$. Giả sử $
 
 Cùng với mệnh đề trước, điều này cho nhóm lớp của mặt phẳng bỏ đi một đường cong (@fig:lbd-complement).
 
-::: corollary cor:lbd-complement (Mặt phẳng bỏ đi một đường cong)
+::: corollary cor:lbd-complement (Mặt phẳng bỏ đi một đường cong) {lean="none: phát biểu dùng nhóm lớp của một lược đồ, mà thư viện này chưa phát biểu"}
 Cho $F$ là một dạng bất khả quy bậc $d$ ba biến trên $k$. Nhóm lớp của $\mathbb{P}^2_k \setminus V_+(F)$ là $\mathbb{Z}/d$.
 :::
 

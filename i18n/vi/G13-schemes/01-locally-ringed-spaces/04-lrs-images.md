@@ -1,7 +1,7 @@
 ---
 title: "Chuyển các bó dọc theo một ánh xạ"
 source: content/G13-schemes/01-locally-ringed-spaces/04-lrs-images.md
-source_hash: "4c68494e"
+source_hash: "9cad64f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Số bản sao của $\mathbb{Z}$ có bước nhảy tại $y = 0$, nơi hai đi
 
 ## Tính khớp
 
-::: proposition prop:lrs-exact (Các ảnh và các dãy khớp)
+::: proposition prop:lrs-exact (Các ảnh và các dãy khớp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho ánh xạ liên tục $f : X \to Y$.
 
 1. Hàm tử $f^{-1}$ là khớp trên các bó nhóm abel: nó gửi một dãy khớp các bó trên $Y$ đến một dãy khớp trên $X$.

@@ -1,7 +1,7 @@
 ---
 title: "Không gian vành"
 source: content/G13-schemes/01-locally-ringed-spaces/05-lrs-ringed.md
-source_hash: "512e5e54"
+source_hash: "ffc1ca91"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Trong một không gian với các hàm $X$ trên $k$, một mầm $h_x$ có gi�
 
 Trong G7, một cấu xạ là một ánh xạ có một tính chất: các hợp thành $h \circ \varphi$ là chính quy. Với các không gian vành, đồng cấu $f^\flat$ là một dữ liệu thêm vào. Hai khái niệm này trùng nhau nếu $f^\flat$ là tuyến tính trên $k$.
 
-::: proposition prop:lrs-functions (Các không gian với các hàm là không gian vành)
+::: proposition prop:lrs-functions (Các không gian với các hàm là không gian vành) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ là một trường đóng đại số, và cho $X$ và $Y$ là các không gian với các hàm trên $k$ theo nghĩa của G7.
 
 1. Không gian $X$ cùng với các hàm chính quy của nó là một không gian vành. Một lát cắt của $\mathcal{O}_X$ trên $U$ là một hàm $U \to k$, và nó được xác định bởi các giá trị của nó.

@@ -1,7 +1,7 @@
 ---
 title: "Proj của một vành phân bậc"
 source: content/G13-schemes/07-proj/02-prj-proj.md
-source_hash: "3ee740e7"
+source_hash: "7ed7c1e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Cho $f \in S_0$. Khi đó $D_+(f)$ là một tập mở, nhưng nói chung nó k
 
 ## Trở lại với không gian xạ ảnh
 
-::: proposition prop:prj-projective-space (Không gian xạ ảnh là một Proj)
+::: proposition prop:prj-projective-space (Không gian xạ ảnh là một Proj) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $A$ là một vành và $n \ge 0$, và cho $S_\bullet = A[x_0, \dots, x_n]$ với mọi $x_i$ có bậc $1$. Khi đó $\operatorname{Proj} S_\bullet$ là lược đồ $\mathbb{P}^n_A$ của @def:schm-projective-space, và $D_+(x_i)$ là mảnh $U_i$.
 :::
 
@@ -77,7 +77,7 @@ Một iđêan nguyên tố chứa mọi $x_i$ thì chứa $S_+$. Vậy các tậ
 
 ## Tính tách, và khi nào thì tựa compact
 
-::: lemma lem:prj-radical (Một tập đóng rỗng)
+::: lemma lem:prj-radical (Một tập đóng rỗng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $I$ là một iđêan thuần nhất của $S_\bullet$ và $g$ là thuần nhất có bậc dương. Khi đó $V_+(I) \subseteq V_+(g)$ khi và chỉ khi $g^N \in I$ với một $N \ge 1$ nào đó.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phép hạ xuống"
 source: content/G13-schemes/11-flat-morphisms/08-flm-descent.md
-source_hash: "bb713833"
+source_hash: "e5abf175"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $d = \sum_{i = 0}^{n} (-1)^ie_i$. Ta có $e_je_i = e_ie_{j - 1}$ với $i < 
 $$ 0 \to M \xrightarrow{d} M \otimes B \xrightarrow{d} M \otimes B \otimes B \xrightarrow{d} \cdots $$ {#eq:flm-amitsur}
 là **phức Amitsur** của $M$ cho $A \to B$. Hai ánh xạ đầu tiên của nó là $m \mapsto m \otimes 1$ và $m \otimes b \mapsto m \otimes 1 \otimes b - m \otimes b \otimes 1$.
 
-::: theorem thm:flm-amitsur (Phức Amitsur là khớp)
+::: theorem thm:flm-amitsur (Phức Amitsur là khớp) {lean="none: Mathlib không có phức Amitsur"}
 Cho $A \to B$ là phẳng trung thành và $M$ là một $A$-môđun. Khi đó dãy @eq:flm-amitsur là khớp.
 :::
 
@@ -42,7 +42,7 @@ Nói riêng, $m \mapsto m \otimes 1$ là đơn ánh. Một phần tử $x \in M 
 
 Khi nào thì một $B$-môđun đến từ $A$? Với một $B$-môđun $N$, hai môđun $N \otimes B$ và $B \otimes N$ trên $B \otimes B$ là các kéo lùi của $N$ theo hai phép chiếu của $\operatorname{Spec} B \times_{\operatorname{Spec} A} \operatorname{Spec} B$. Nếu $N = M \otimes B$ thì cả hai đều là kéo lùi của $M$, nên chúng đẳng cấu với nhau một cách tự nhiên.
 
-::: definition def:flm-descent-datum (Dữ liệu hạ xuống)
+::: definition def:flm-descent-datum (Dữ liệu hạ xuống) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $N$ là một $B$-môđun và $\varphi : N \otimes B \to B \otimes N$ là một đẳng cấu của các $B \otimes B$-môđun. Nó cho ba đẳng cấu của các $B \otimes B \otimes B$-môđun
 $$ \varphi_{12} = \varphi \otimes \operatorname{id} : N \otimes B \otimes B \to B \otimes N \otimes B, \qquad \varphi_{23} = \operatorname{id} \otimes \varphi : B \otimes N \otimes B \to B \otimes B \otimes N $$
 và $\varphi_{13} : N \otimes B \otimes B \to B \otimes B \otimes N$, trong đó $\varphi$ tác động lên các nhân tử ở hai đầu: nếu $\varphi(n \otimes c) = \sum_i b_i \otimes n_i$ thì $\varphi_{13}(n \otimes b \otimes c) = \sum_i b_i \otimes b \otimes n_i$. Nếu
@@ -58,7 +58,7 @@ Cả hai vế của @eq:flm-cocycle đều ánh xạ $(m \otimes b) \otimes b' \
 Phép hạ xuống cho $A \to B$. Bên dưới: các vành và các ánh xạ chèn thêm một số $1$. Bên trên: một môđun $N$ trên $B$, hai kéo lùi của nó lên $B \otimes B$ với đẳng cấu $\varphi$, và ba kéo lùi của nó lên $B \otimes B \otimes B$. Tam giác phải giao hoán. Khi đó $N$ đến từ một môđun $M$ trên $A$.
 :::
 
-::: theorem thm:flm-descent (Phép hạ xuống phẳng trung thành cho các môđun)
+::: theorem thm:flm-descent (Phép hạ xuống phẳng trung thành cho các môđun) {lean="none: chứng minh cần tính khớp của phức Amitsur, mà thư viện này chưa phát biểu"}
 Cho $A \to B$ là phẳng trung thành.
 
 1. Với các $A$-môđun $M$ và $M'$, ánh xạ $f \mapsto f \otimes \operatorname{id}$ là một song ánh từ $\operatorname{Hom}_A(M, M')$ đến tập các ánh xạ $B$-tuyến tính $M \otimes B \to M' \otimes B$ tương thích với các dữ liệu hạ xuống chính tắc.

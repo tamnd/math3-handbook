@@ -38,7 +38,7 @@ By part 3 this is a condition on one subset. The kernel of $A \otimes_R A \to A$
 
 ## A test on affine pieces
 
-::: proposition prop:vlc-cover (Separatedness on a cover)
+::: proposition prop:vlc-cover (Separatedness on a cover) {lean="none: the proof is long and is left to a later pass"}
 Let $S = \operatorname{Spec} R$ and let $X = \bigcup_i U_i$ be a cover by affine open sets. Then $X$ is separated over $S$ if and only if for all $i$ and $j$ the intersection $U_i \cap U_j$ is affine and the homomorphism
 $$ \mathcal{O}_X(U_i) \otimes_R \mathcal{O}_X(U_j) \to \mathcal{O}_X(U_i \cap U_j) , \qquad a \otimes b \mapsto a|_{U_i \cap U_j} \, b|_{U_i \cap U_j} $$ {#eq:vlc-cover}
 is surjective.
@@ -100,7 +100,7 @@ A closed immersion is affine by @cor:fpr-closed-pieces, so it is quasi-compact. 
 
 Let $k$ be algebraically closed. By @thm:schm-varieties a reduced scheme $Y$ of finite type over $k$ is the same as a prevariety $Y_0$, the set of its closed points. The [[separated-prevariety|separated prevarieties]] of G7 are those with a closed diagonal in $Y_0 \times Y_0$ (@def:vspc-variety).
 
-::: proposition prop:vlc-g7 (The two definitions agree)
+::: proposition prop:vlc-g7 (The two definitions agree) {lean="none: the statement compares with the definition of G7, a link that is left to a later pass"}
 Let $k$ be an algebraically closed field and $Y$ a reduced scheme of finite type over $k$. Then $Y$ is separated over $k$ if and only if $Y_0$ is a separated prevariety.
 :::
 

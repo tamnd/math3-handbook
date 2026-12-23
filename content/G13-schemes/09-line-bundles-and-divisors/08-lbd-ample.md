@@ -6,7 +6,7 @@ title: Ample line bundles
 
 The sections of $\mathcal{O}(1)$ separate the points of $\mathbb{P}^n$, and each coherent sheaf has enough sections after a twist (@thm:qcoh-serre). Each of these two properties can be a definition for an arbitrary $\mathcal{L}$. The main theorem of this section says that they agree up to a power of $\mathcal{L}$.
 
-::: definition def:lbd-ample (Very ample and ample)
+::: definition def:lbd-ample (Very ample and ample) {lean="none: Mathlib has no ample sheaves"}
 1. Let $X$ be a scheme over a ring $A$. An invertible sheaf $\mathcal{L}$ on $X$ is a **very ample invertible sheaf** relative to $A$ if there are an $N \geq 0$ and an immersion $i : X \to \mathbb{P}^N_A$ over $A$ with $\mathcal{L} \cong i^\ast\mathcal{O}(1)$.
 2. Let $X$ be a Noetherian scheme. An invertible sheaf $\mathcal{L}$ on $X$ is an **ample invertible sheaf** if for each coherent sheaf $\mathcal{F}$ on $X$ there is an $n_0$ such that $\mathcal{F} \otimes \mathcal{L}^n$ is globally generated for all $n \geq n_0$.
 :::
@@ -15,7 +15,7 @@ These are the definitions of Hartshorne. Grothendieck lets the immersion go into
 
 "Very ample" depends on $A$, and "ample" does not. For the sheaf $\mathcal{O}$ on an affine Noetherian scheme each coherent sheaf is globally generated, so $\mathcal{O}$ is ample there. The same holds on an open subscheme $W$ of such a scheme, for example on the plane without the origin. A coherent sheaf on $W$ extends to a coherent sheaf by @prop:qcoh-extend-coherent, and its sections restrict.
 
-::: lemma lem:lbd-ample-rules (Powers and closed subschemes)
+::: lemma lem:lbd-ample-rules (Powers and closed subschemes) {lean="none: the statement uses ample sheaves, which Mathlib does not have"}
 Let $X$ be Noetherian and $\mathcal{L}$ invertible on $X$.
 
 1. For $m \geq 1$ the sheaf $\mathcal{L}$ is ample if and only if $\mathcal{L}^m$ is ample.
@@ -27,7 +27,7 @@ Let $X$ be Noetherian and $\mathcal{L}$ invertible on $X$.
 2. Let $\mathcal{G}$ be coherent on $Z$. Then $j_\ast\mathcal{G}$ is coherent. If $j_\ast\mathcal{G} \otimes \mathcal{L}^n$ is globally generated, then so is its pullback $\mathcal{G} \otimes (j^\ast\mathcal{L})^n$, because $j^\ast j_\ast\mathcal{G} = \mathcal{G}$.
 :::
 
-::: theorem thm:lbd-ample (Ample means that a power is very ample)
+::: theorem thm:lbd-ample (Ample means that a power is very ample) {lean="none: the statement uses ample sheaves, which Mathlib does not have"}
 Let $A$ be a Noetherian ring, $X$ a scheme of finite type over $A$, and $\mathcal{L}$ invertible on $X$. Then $\mathcal{L}$ is ample if and only if $\mathcal{L}^m$ is very ample relative to $A$ for some $m \geq 1$.
 :::
 

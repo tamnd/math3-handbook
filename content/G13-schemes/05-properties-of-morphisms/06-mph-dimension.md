@@ -12,7 +12,7 @@ Let $X$ be a scheme. The **dimension of a scheme** $X$ is the supremum $\dim X$ 
 Let $Z \subseteq X$ be an irreducible closed subset. The **codimension of a closed subset** $Z$ in $X$ is the supremum $\operatorname{codim}(Z, X)$ of the $n$ for which there is such a chain with $Z_0 = Z$.
 :::
 
-::: proposition prop:mph-dimension-local (Dimension and local rings)
+::: proposition prop:mph-dimension-local (Dimension and local rings) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme.
 
 1. $\dim\operatorname{Spec} A = \dim A$, the Krull dimension of the ring.
@@ -34,7 +34,7 @@ The scheme $\operatorname{Spec}\mathbb{Z}_{(p)}$ has dimension $1$. Its generic 
 
 ## Schemes of finite type over a field
 
-::: proposition prop:mph-dimension (Dimension over a field)
+::: proposition prop:mph-dimension (Dimension over a field) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be an irreducible scheme of finite type over a field $k$, and let $K$ be the function field of $X_{\mathrm{red}}$.
 
 1. For each nonempty open set $U$ we have $\dim U = \dim X = \operatorname{trdeg}_k K$. In particular $\dim X$ is finite.
@@ -72,7 +72,7 @@ Let $\beta : X \to \mathbb{A}^2_k$ be the [[blow-up-at-point|blow-up]] of the pl
 The blow-up of the plane at the origin. Left: the surface $X$ with the curve $\beta^{-1}(0)$. Lines through the origin in different directions are separated. The highest and the lowest line are the same line of $X$. Right: the plane, with the dimension of the fibre at each point: $1$ at the origin and $0$ elsewhere.
 :::
 
-::: theorem thm:mph-fibre-dimension (The dimension of the fibres)
+::: theorem thm:mph-fibre-dimension (The dimension of the fibres) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ and $Y$ be schemes of finite type over a field $k$ and $f : X \to Y$ a $k$-morphism. For $x \in X$ let $X_{f(x)}$ be the fibre through $x$, a scheme of finite type over $\kappa(f(x))$.
 
 1. Let $X$ and $Y$ be integral, let $f(X)$ be dense in $Y$, and let $e = \dim X - \dim Y$. Then $\dim_x X_{f(x)} \ge e$ for all $x \in X$. There is a nonempty open set $V \subseteq Y$ with $\dim_x X_{f(x)} = e$ for all $x \in f^{-1}(V)$.

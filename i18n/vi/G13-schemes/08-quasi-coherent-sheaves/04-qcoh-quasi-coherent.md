@@ -1,7 +1,7 @@
 ---
 title: "Các bó tựa mạch lạc"
 source: content/G13-schemes/08-quasi-coherent-sheaves/04-qcoh-quasi-coherent.md
-source_hash: "e405825b"
+source_hash: "4ada192f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một bó tự do địa phương là tựa mạch lạc, với $J = \varnothing
 
 Còn có bó nào khác trên một lược đồ afin không? Trước hết ta xét trường hợp mà cách trình bày được cho trên toàn không gian.
 
-::: lemma lem:qcoh-presented (Một cách trình bày toàn cục)
+::: lemma lem:qcoh-presented (Một cách trình bày toàn cục) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = \operatorname{Spec} A$, và cho $\mathcal{O}_X^{(J)} \to \mathcal{O}_X^{(I)} \to \mathcal{F} \to 0$ là khớp. Khi đó $\mathcal{F} \cong \widetilde{M}$ với một $A$-môđun $M$.
 :::
 
@@ -30,7 +30,7 @@ Bó $\mathcal{O}_X^{(I)}$ liên kết với môđun $A^{(I)}$. Vậy theo @prop:
 
 Định nghĩa chỉ cho một cách trình bày như vậy ở gần mỗi điểm. Bổ đề tiếp theo chuyển sang toàn không gian.
 
-::: lemma lem:qcoh-affine-extension (Các lát cắt trên một tập mở cơ bản)
+::: lemma lem:qcoh-affine-extension (Các lát cắt trên một tập mở cơ bản) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = \operatorname{Spec} A$, cho $\mathcal{F}$ là một bó tựa mạch lạc trên $X$, và $f \in A$.
 
 1. Cho $s \in \Gamma(X, \mathcal{F})$ với $s|_{D(f)} = 0$. Khi đó $f^n s = 0$ với một $n \ge 0$ nào đó.
@@ -58,7 +58,7 @@ Mỗi điểm có một lân cận $D(g)$ nằm trong một tập $U$ như trong
 
 Vậy một tính chất mà ta biết cho các môđun là một tính chất của các bó tựa mạch lạc trên các lược đồ afin. Công dụng đầu tiên là ở đó, việc lấy các lát cắt toàn cục bảo toàn tính khớp.
 
-::: corollary cor:qcoh-sections-exact (Các lát cắt trên một tập mở afin)
+::: corollary cor:qcoh-sections-exact (Các lát cắt trên một tập mở afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ là một dãy khớp các bó tựa mạch lạc trên một lược đồ $X$, và $U$ là một tập mở afin. Khi đó
 $$ 0 \to \Gamma(U, \mathcal{F}') \to \Gamma(U, \mathcal{F}) \to \Gamma(U, \mathcal{F}'') \to 0 $$ {#eq:qcoh-sections-exact}
 là khớp.

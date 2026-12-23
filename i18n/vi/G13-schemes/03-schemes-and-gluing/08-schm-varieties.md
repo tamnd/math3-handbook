@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp là những lược đồ"
 source: content/G13-schemes/03-schemes-and-gluing/08-schm-varieties.md
-source_hash: "45b31374"
+source_hash: "0ffe9702"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một tiền đa tạp của G7 là một không gian với các hàm, và là h
 
 Với một $k$-lược đồ $Y$, gọi $Y_0 \subseteq Y$ là tập các điểm đóng, với tôpô của một tập con. Với một tập mở $U \subseteq Y$, đặt $U_0 = U \cap Y_0$.
 
-::: lemma lem:schm-closed-points (Các điểm đóng)
+::: lemma lem:schm-closed-points (Các điểm đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Y$ là một $k$-lược đồ có kiểu hữu hạn trên $k$.
 
 1. Với $y \in Y$ và một tập mở afin $U$ với $y \in U$, các điều sau tương đương: điểm $y$ đóng trong $Y$; điểm $y$ đóng trong $U$; đồng cấu $k \to \kappa(y)$ là một đẳng cấu. Vậy $Y_0$ là tập $Y(k)$ các $k$-cấu xạ $\operatorname{Spec} k \to Y$.
@@ -34,7 +34,7 @@ Cho $Y$ là một $k$-lược đồ có kiểu hữu hạn trên $k$.
 
 Một hàm $f \in \mathcal{O}_Y(U)$ có một giá trị $f(y) \in \kappa(y) = k$ tại mỗi $y \in U_0$. Vậy nó cho một hàm $f_0 : U_0 \to k$. Gọi $\mathcal{O}_{Y_0}(U_0)$ là tập tất cả các hàm này.
 
-::: theorem thm:schm-varieties (Các tiền đa tạp là những lược đồ rút gọn)
+::: theorem thm:schm-varieties (Các tiền đa tạp là những lược đồ rút gọn) {lean="none: phát biểu so sánh với các tiền đa tạp của G7, một liên hệ được để lại cho một lượt sau"}
 Cho $k$ là một trường đóng đại số.
 
 1. Với mọi $k$-lược đồ rút gọn $Y$ có kiểu hữu hạn trên $k$, không gian $Y_0$ với các hàm $f_0$ là một tiền đa tạp. Ánh xạ $\mathcal{O}_Y(U) \to \mathcal{O}_{Y_0}(U_0)$ là một đẳng cấu với mỗi tập mở $U$. Nếu $Y = \operatorname{Spec} A$ thì $Y_0$ là đa tạp afin với vành $A$.

@@ -1,7 +1,7 @@
 ---
 title: "Từ môđun đến bó"
 source: content/G13-schemes/08-quasi-coherent-sheaves/03-qcoh-tilde.md
-source_hash: "94e77175"
+source_hash: "9616243c"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ là song ánh. Nói riêng, $\operatorname{Hom}_{\mathcal{O}_X}(\widetilde{M}, \
 Cho $u : M \to \Gamma(X, \mathcal{F})$ là tuyến tính. Trên $\mathcal{F}(D(f))$ hàm $f$ tác động như một song ánh. Vậy $u$ cho đúng một ánh xạ $A_f$-tuyến tính $M_f \to \mathcal{F}(D(f))$ với $m/f^n \mapsto f^{-n}\, u(m)|_{D(f)}$. Các ánh xạ này giao hoán với phép thu hẹp. Theo phần 3 của @thm:lrs-basis, chúng đến từ đúng một cấu xạ $\widetilde{M} \to \mathcal{F}$, và cấu xạ này là tuyến tính vì nó tuyến tính trên các tập $D(f)$.
 :::
 
-::: proposition prop:qcoh-tilde-rules (Các quy tắc cho bó của một môđun)
+::: proposition prop:qcoh-tilde-rules (Các quy tắc cho bó của một môđun) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = \operatorname{Spec} A$.
 
 1. Một dãy $M \to N \to P$ các $A$-môđun là khớp đúng khi $\widetilde{M} \to \widetilde{N} \to \widetilde{P}$ là khớp.
@@ -76,7 +76,7 @@ Cho $X = \operatorname{Spec} A$.
 
 Phần 3 chứa phép thu hẹp lên một tập mở cơ bản: $\widetilde{M}|_{D(f)}$ là bó của $A_f$-môđun $M_f$.
 
-::: proposition prop:qcoh-free-modules (Các môđun tự do địa phương)
+::: proposition prop:qcoh-free-modules (Các môđun tự do địa phương) {lean="none: phát biểu dùng các bó tự do địa phương, mà thư viện này chưa phát biểu"}
 Cho $M$ là một $A$-môđun trình bày hữu hạn. Bó $\widetilde{M}$ là tự do địa phương đúng khi $M$ là tự do địa phương theo nghĩa của A7, tức là khi $M_{\mathfrak{p}}$ là một $A_{\mathfrak{p}}$-môđun tự do với mỗi iđêan nguyên tố $\mathfrak{p}$.
 :::
 

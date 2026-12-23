@@ -54,7 +54,7 @@ is bijective. In particular $\operatorname{Hom}_{\mathcal{O}_X}(\widetilde{M}, \
 Let $u : M \to \Gamma(X, \mathcal{F})$ be linear. On $\mathcal{F}(D(f))$ the function $f$ acts as a bijection. So $u$ gives exactly one $A_f$-linear map $M_f \to \mathcal{F}(D(f))$ with $m/f^n \mapsto f^{-n}\, u(m)|_{D(f)}$. These maps commute with restriction. By part 3 of @thm:lrs-basis they come from exactly one morphism $\widetilde{M} \to \mathcal{F}$, and it is linear because it is linear over the sets $D(f)$.
 :::
 
-::: proposition prop:qcoh-tilde-rules (Rules for the sheaf of a module)
+::: proposition prop:qcoh-tilde-rules (Rules for the sheaf of a module) {lean="none: the proof is long and is left to a later pass"}
 Let $X = \operatorname{Spec} A$.
 
 1. A sequence $M \to N \to P$ of $A$-modules is exact exactly when $\widetilde{M} \to \widetilde{N} \to \widetilde{P}$ is exact.
@@ -72,7 +72,7 @@ Let $X = \operatorname{Spec} A$.
 
 Part 3 contains the restriction to a basic open set: $\widetilde{M}|_{D(f)}$ is the sheaf of the $A_f$-module $M_f$.
 
-::: proposition prop:qcoh-free-modules (Locally free modules)
+::: proposition prop:qcoh-free-modules (Locally free modules) {lean="none: the statement uses locally free sheaves, which this library has not stated yet"}
 Let $M$ be an $A$-module of finite presentation. The sheaf $\widetilde{M}$ is locally free exactly when $M$ is locally free in the sense of A7, that is, when $M_{\mathfrak{p}}$ is a free $A_{\mathfrak{p}}$-module for each prime $\mathfrak{p}$.
 :::
 

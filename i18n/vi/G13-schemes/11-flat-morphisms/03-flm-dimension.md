@@ -1,7 +1,7 @@
 ---
 title: "Số chiều"
 source: content/G13-schemes/11-flat-morphisms/03-flm-dimension.md
-source_hash: "520abc97"
+source_hash: "ea1f4ba7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Phép nổ mặt phẳng có một thớ quá lớn. Định lý của mục này biến “quá lớn” thành một con số.
 
-::: theorem thm:flm-dimension (Các số chiều trong một họ phẳng)
+::: theorem thm:flm-dimension (Các số chiều trong một họ phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to S$ là một cấu xạ phẳng của các lược đồ Noether địa phương, $x \in X$ và $s = f(x)$. Khi đó
 $$ \dim\mathcal{O}_{X,x} = \dim\mathcal{O}_{S,s} + \dim\mathcal{O}_{X_s,x} . $$ {#eq:flm-dimension}
 :::
@@ -37,7 +37,7 @@ Với một cấu xạ bất kỳ của các lược đồ Noether địa phươ
 
 Với các lược đồ trên một trường, ta có thể loại các vành địa phương khỏi phát biểu. Nhớ lại rằng $\dim_x X$ là số chiều lớn nhất của một thành phần đi qua $x$ (@eq:mph-local-dimension).
 
-::: corollary cor:flm-equal-dimension (Mọi thớ có cùng số chiều)
+::: corollary cor:flm-equal-dimension (Mọi thớ có cùng số chiều) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ và $S$ là các lược đồ bất khả quy kiểu hữu hạn trên một trường $k$, và cho $f : X \to S$ là một $k$-cấu xạ phẳng. Khi đó
 $$ \dim_x X_{f(x)} = \dim X - \dim S \quad\text{với mọi } x \in X . $$ {#eq:flm-equal-dimension}
 Vậy mỗi thành phần của mỗi thớ khác rỗng có số chiều $\dim X - \dim S$.

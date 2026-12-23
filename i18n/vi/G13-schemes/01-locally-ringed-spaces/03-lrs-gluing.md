@@ -1,7 +1,7 @@
 ---
 title: "Dán các bó"
 source: content/G13-schemes/01-locally-ringed-spaces/03-lrs-gluing.md
-source_hash: "ea5dcb80"
+source_hash: "bc98dbbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Với một tập mở $U \subseteq X$, thu hẹp $\mathcal{F}|_U$ là bó trên $U$ có cùng các lát cắt, $\mathcal{F}|_U(W) = \mathcal{F}(W)$ với $W \subseteq U$ (@ex:shv-images).
 
-::: lemma lem:lrs-glue-maps (Các cấu xạ giữa các bó dán được với nhau)
+::: lemma lem:lrs-glue-maps (Các cấu xạ giữa các bó dán được với nhau) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = \bigcup_i U_i$ là một phủ mở, và cho $\mathcal{F}$ và $\mathcal{G}$ là các bó trên $X$. Cho $\varphi_i : \mathcal{F}|_{U_i} \to \mathcal{G}|_{U_i}$ là các cấu xạ trùng nhau trên mọi $U_i \cap U_j$. Khi đó có đúng một cấu xạ $\varphi : \mathcal{F} \to \mathcal{G}$ sao cho $\varphi|_{U_i} = \varphi_i$ với mọi $i$. Nếu mọi $\varphi_i$ là đẳng cấu thì $\varphi$ cũng là đẳng cấu.
 :::
 
@@ -22,7 +22,7 @@ Cho $s \in \mathcal{F}(W)$. Các lát cắt $\varphi_i(s|_{W \cap U_i})$ trùng 
 
 Cho $X = \bigcup_{i \in I} U_i$ là một phủ mở. Ta viết $U_{ij} = U_i \cap U_j$ và $U_{ijl} = U_i \cap U_j \cap U_l$.
 
-::: definition def:lrs-gluing-data (Dữ liệu dán các bó)
+::: definition def:lrs-gluing-data (Dữ liệu dán các bó) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một **dữ liệu dán các bó** trên phủ $(U_i)$ gồm một bó $\mathcal{F}_i$ trên $U_i$ với mỗi $i$, và một đẳng cấu $\varphi_{ij} : \mathcal{F}_i|_{U_{ij}} \to \mathcal{F}_j|_{U_{ij}}$ với mỗi cặp $(i, j)$, sao cho
 $$ \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \quad \text{trên } U_{ijl} $$ {#eq:lrs-cocycle}
 với mọi $i, j, l \in I$, kể cả khi một số chỉ số bằng nhau. Đây là *điều kiện đối chu trình* (@fig:lrs-cocycle).
@@ -34,7 +34,7 @@ Với $i = j = l$, điều kiện trở thành $\varphi_{ii} = \varphi_{ii} \cir
 Điều kiện đối chu trình. Trái: ba tập mở có phần giao chung $U_{123}$. Phải: trên $U_{123}$, đường đi từ $\mathcal{F}_1$ đến $\mathcal{F}_3$ qua $\mathcal{F}_2$ phải cho cùng kết quả với đường đi thẳng.
 :::
 
-::: theorem thm:lrs-glue-sheaves (Phép dán các bó)
+::: theorem thm:lrs-glue-sheaves (Phép dán các bó) {lean="none: phát biểu dùng phép dán các bó, mà thư viện này chưa phát biểu"}
 Cho $(\mathcal{F}_i, \varphi_{ij})$ là một dữ liệu dán các bó tập hợp, bó nhóm abel hay bó vành trên phủ $X = \bigcup_i U_i$.
 
 1. Có một bó $\mathcal{F}$ trên $X$ và các đẳng cấu $\psi_i : \mathcal{F}|_{U_i} \to \mathcal{F}_i$ sao cho $\psi_j = \varphi_{ij} \circ \psi_i$ trên $U_{ij}$ với mọi $i, j$.
@@ -74,11 +74,11 @@ Các tờ $-1$, $0$ và $1$ của hai bó trên một đường tròn. Trái: tr
 
 ## Giá của một lát cắt
 
-::: definition def:lrs-support (Giá của một lát cắt)
+::: definition def:lrs-support (Giá của một lát cắt) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $\mathcal{F}$ là một bó nhóm abel và $s \in \mathcal{F}(U)$. Ta gọi **giá của một lát cắt** $s$ là tập $\operatorname{supp} s = \{ x \in U : s_x \ne 0 \}$.
 :::
 
-::: proposition prop:lrs-support (Giá là một tập đóng)
+::: proposition prop:lrs-support (Giá là một tập đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{F}$ là một bó nhóm abel trên $X$ và $s \in \mathcal{F}(U)$. Khi đó $\operatorname{supp} s$ đóng trong $U$, và $U \setminus \operatorname{supp} s$ là tập con mở lớn nhất của $U$ mà trên đó $s$ bằng $0$. Nói riêng, $s = 0$ khi và chỉ khi $\operatorname{supp} s = \varnothing$.
 :::
 
