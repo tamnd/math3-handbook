@@ -13386,6 +13386,57 @@
   home: N16/12-amenable-groups/07-flr-pointwise
   prerequisites: [folner-sequence]
   mathlib: none
+# min-max-principle-semibounded generalizes min-max-principle-compact (N7); the schema has no generalizes field, so min-max-principle-compact is a prerequisite.
+- id: min-max-principle-semibounded
+  term:
+    en: min-max principle for semibounded operators
+    vi: nguyên lý min-max cho toán tử bị chặn một phía
+  forms:
+    en: []
+    vi: []
+  home: N12/09-min-max/02-mmax-principle
+  prerequisites: [min-max-principle-compact, semibounded-operator, kato-representation-theorem, essential-spectrum]
+  mathlib: none
+- id: eigenvalue-counting-function
+  term:
+    en: eigenvalue counting function
+    vi: hàm đếm trị riêng
+  forms:
+    en: [counting function, counting functions, eigenvalue counting functions]
+    vi: [hàm đếm]
+  home: N12/09-min-max/03-mmax-consequences
+  prerequisites: [projection-valued-measure, semibounded-operator]
+  mathlib: none
+- id: glazman-lemma
+  term:
+    en: Glazman's lemma
+    vi: bổ đề Glazman
+  forms:
+    en: []
+    vi: []
+  home: N12/09-min-max/03-mmax-consequences
+  prerequisites: [eigenvalue-counting-function, form-domain]
+  mathlib: none
+- id: dirichlet-neumann-bracketing
+  term:
+    en: Dirichlet-Neumann bracketing
+    vi: phép kẹp Dirichlet-Neumann
+  forms:
+    en: [bracketing]
+    vi: []
+  home: N12/09-min-max/04-mmax-bracketing
+  prerequisites: [dirichlet-laplacian, glazman-lemma, eigenvalue-counting-function]
+  mathlib: none
+- id: temple-inequality
+  term:
+    en: Temple's inequality
+    vi: bất đẳng thức Temple
+  forms:
+    en: []
+    vi: []
+  home: N12/09-min-max/05-mmax-ritz
+  prerequisites: [min-max-principle-semibounded, unbounded-spectral-theorem]
+  mathlib: none
 - id: spherical-measure
   term:
     en: spherical Hausdorff measure

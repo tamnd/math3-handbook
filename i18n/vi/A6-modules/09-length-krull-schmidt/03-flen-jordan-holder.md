@@ -1,7 +1,7 @@
 ---
 title: Dãy hợp thành của môđun
 source: content/A6-modules/09-length-krull-schmidt/03-flen-jordan-holder.md
-source_hash: "8bc1d29a"
+source_hash: "2a9959d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Hai dãy hợp thành của $\mathbb{Z}/60$, cùng với cấp của mỗi nhóm
 
 A3 đã chứng minh định lý Jordan-Hölder cho các nhóm hữu hạn từ bổ đề Zassenhaus (@lem:jh-zassenhaus). Với môđun, cùng chứng minh đó vẫn đúng, với tổng các môđun con thay cho tích các nhóm con. Ta trình bày chứng minh đầy đủ, vì các môđun có thể vô hạn.
 
-::: lemma lem:flen-zassenhaus (Bổ đề Zassenhaus cho môđun)
+::: lemma lem:flen-zassenhaus (Bổ đề Zassenhaus cho môđun) {lean="none: Mathlib không có bổ đề con bướm Zassenhaus cho môđun"}
 Cho $A' \subseteq A$ và $B' \subseteq B$ là các môđun con của $M$. Khi đó
 $$ \frac{A' + (A \cap B)}{A' + (A \cap B')} \cong \frac{A \cap B}{(A' \cap B) + (A \cap B')} \cong \frac{B' + (A \cap B)}{B' + (A' \cap B)} . $$
 :::

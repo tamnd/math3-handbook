@@ -1,0 +1,9 @@
+title: "Nguyên lý min-max"
+budget: 26
+concepts: [min-max-principle-semibounded, eigenvalue-counting-function, glazman-lemma, dirichlet-neumann-bracketing, temple-inequality]
+figures: [n12-mmax-opening, n12-mmax-principle, n12-mmax-monotone, n12-mmax-bracketing, n12-mmax-counting, n12-mmax-ritz, n12-mmax-temple, n12-mmax-coulomb, n12-mmax-weak-coupling]
+sources: [rayleigh1877, ritz1909, fischer1905, weyl1912, courant1920, temple1928, kato1949, simon1976, reedsimon1978, teschl2014, liebloss2001, franklaptevweidl2022, mathlib2026]
+source: content/N12-spectral-theory/09-min-max/chapter.yaml
+source_hash: "2f95db96"
+translator: agent
+reviewed_by: ""
