@@ -137,7 +137,7 @@ for name, path in PATHS.items():
 # Part III has the two lower rows on the right, and Part IV the lowest row on the left. The arrows go up from Chapter 3
 # to Chapter 4 and from Chapter 5 to Chapter 6, so that Chapter 5 has a free way down to Chapter 12.
 W, H = 5.0, 1.0
-XS = [2.75, 8.9, 14.9, 20.4]
+XS = [2.75, 8.9, 15.0, 20.4]
 YS = [0.8, 3.6, 6.8, 8.6]
 AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[1], YS[3]), 5: (XS[2], YS[2]),
       6: (XS[3], YS[3]), 7: (XS[3], YS[2]), 8: (XS[3], YS[1]), 9: (XS[2], YS[1]), 10: (XS[2], YS[0]),
@@ -160,11 +160,11 @@ LOW = 5.45                                            # the free height between 
 SIDE = 23.2                                           # the free column on the right of Chapters 6 and 7
 SHIFT = 0.25                                          # how far the two arrows into Chapter 6 are from its middle
 X5, X7, X9 = AT[5][0] - 1.4, AT[7][0], AT[9][0]
-X12 = AT[12][0] + 1.0
+X8, X12 = AT[8][0] + 1.5, AT[12][0] + 1.0
 ROUTE = {(4, 6): [(BOX[4][2] + g, YS[3] + SHIFT), (BOX[6][0] - g, YS[3] + SHIFT)],
          (5, 6): [(AT[5][0], BOX[5][3] + g), (AT[5][0], YS[3] - SHIFT), (BOX[6][0] - g, YS[3] - SHIFT)],
          (5, 12): [(X5, BOX[5][1] - g), (X5, LOW), (X12, LOW), (X12, BOX[12][3] + g)],
-         (6, 8): [(BOX[6][2] + g, YS[3]), (SIDE, YS[3]), (SIDE, YS[1]), (BOX[8][2] + g, YS[1])],
+         (6, 8): [(BOX[6][2] + g, YS[3]), (SIDE, YS[3]), (SIDE, LOW), (X8, LOW), (X8, BOX[8][3] + g)],
          (7, 9): [(X7, BOX[7][1] - g), (X7, LOW), (X9, LOW), (X9, BOX[9][3] + g)]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
