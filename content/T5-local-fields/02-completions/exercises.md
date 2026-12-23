@@ -104,3 +104,6 @@ example {K : Type*} [NormedField K] [IsUltrametricDist K] [CompleteSpace K]
 2. The rings $\mathbb{Z}_2$ and $\mathbb{F}_2[[t]]$ are the same metric space. Which questions about a ring can be answered with the metric only, and for which do you need the carries?
 3. A local field has infinitely many uniformizers, and none is better than the others. Compare this with the choice of a unit of length, or of a basis in a vector space. Which formulas of this chapter depend on the choice?
 4. The definition of a local field asks for a finite residue field. What would we lose if we allowed $\mathbb{C}((t))$?
+5. *Teach it.* Explain to a friend, with a pencil and no formula for the limit, why the sum $1 + 2 + 4 + 8 + \cdots$ is $-1$ in $\mathbb{Q}_2$. Use the picture of the discs, and let your friend find the sum $1 + 3 + 9 + \cdots$ in $\mathbb{Q}_3$.
+
+A small project: take the seven quadratic extensions of $\mathbb{Q}$ by $\sqrt{-1}$, $\sqrt2$, $\sqrt{-2}$, $\sqrt3$, $\sqrt{-3}$, $\sqrt5$ and $\sqrt7$. For each prime $p \leq 13$ find the completions of the field at the places over $p$. Make a table that shows for which $p$ there are two places, and look for a rule in the residues of $p$.
