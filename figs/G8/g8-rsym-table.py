@@ -32,8 +32,8 @@ ALT = ("A plot with the dimension from 0 to 24 on the horizontal axis and the ra
 def picture(ax):
     p = Plot(ax, (0, 25), (0.5, 5.5), xlabel=r"\dim M", ylabel=r"\mathrm{rank}\,M",
              xticks=[(d, str(d)) for d in range(0, 25, 4)], yticks=[(r, str(r)) for r in range(1, 6)], W=9.0, H=3.4)
-    for r in range(1, 6):
-        p.path([(0, r + 0.5), (25, r + 0.5)], color="light", width=0.4)
+    for r in range(1, 5):
+        p.path([(0 if r < 3 else 8.4, r + 0.5), (25, r + 0.5)], color="light", width=0.4)
     for pts, shift, col, hollow, _ in FAMILIES:
         for d, r in pts:
             p.dot((d, r + shift), color=col, hollow=hollow, r=1.9)

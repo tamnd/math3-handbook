@@ -46,19 +46,19 @@ ALT = ("On the left a sphere with eight arcs that start at its top, with dots at
        "become larger much faster.")
 
 
-@figure("g8-rsym-duality", size=(FULL, 2.55), panels=2, ratios=(1.0, 2.05), share=True, view=(-68, 38), alt=ALT)
+@figure("g8-rsym-duality", size=(FULL, 2.55), panels=2, ratios=(1.0, 2.05), share=True, view=(-68, 50), alt=ALT)
 def picture(a, b):
     for ax, sign, end in ((a, -1, math.pi), (b, 1, RMAX)):
         s = Scene(ax)
-        s.surface(grid(lambda r, u, g=sign: curve(g, r, u), 0, end, 0, 360, 24, 48), color="muted", edge="muted",
+        s.surface(grid(lambda r, u, g=sign: curve(g, r, u), 0, end, 0, 360, 18, 40), color="muted", edge="muted",
                   width=0.05, k=(0.62, 0.95))
         for d in DEGS:
-            s.curve([curve(sign, t, d + 11) for t in np.linspace(0, RMAX, 31)], bias=0.1, color="series1", width=1.0)
+            s.curve([curve(sign, t, d + 11) for t in np.linspace(0, RMAX, 31)], bias=0.07, color="series1", width=1.0)
             for r in (0.5, 1.0, 1.5):
-                s.dot(curve(sign, r, d + 11), r=0.035, color="ink", bias=0.16)
+                s.dot(curve(sign, r, d + 11), r=0.035, color="ink", bias=0.12)
         for r in (0.5, 1.0, 1.5):
-            s.curve([curve(sign, r, u) for u in range(0, 361, 5)], bias=0.08, color="series2", width=0.9)
+            s.curve([curve(sign, r, u) for u in range(0, 361, 5)], bias=0.06, color="series2", width=0.9)
         s.dot(curve(sign, 0, 0), r=0.045, bias=0.2)
         s.draw()
-    a.label((0, 0, 1), "o", pos="above", gap=4)
-    b.label((0, 0, 1), "o", pos="below", gap=5)
+    a.label((0, 0, 1), "o", pos="above left", gap=4, halo=True)
+    b.label((0, 0, 1), "o", pos="below left", gap=4, halo=True)

@@ -32,7 +32,7 @@ The matrix $C = [V, W]$ is skew, so $\operatorname{tr}(C^2) = -\operatorname{tr}
 The number $\frac{1}{4}$ in the curvature comes from the factor $2$ in @eq:rsym-two. @fig:rsym-cone shows the space for $n = 2$.
 
 ::: figure fig:rsym-cone {fig=g8-rsym-cone width=0.85}
-The cone $\mathcal{P}_2$, with the coordinates $x = \frac{1}{2}(a_{11} - a_{22})$, $y = a_{12}$, $z = \frac{1}{2}(a_{11} + a_{22})$, so that $\det A = z^2 - x^2 - y^2$. The surface is $\det A = 1$, up to the distance $1.6$ from the matrix $1$. The curves are geodesics $e^{tV}$ from $1$. For $\operatorname{tr} V = 0$ they stay in the surface. The dashed line is $e^t \cdot 1$.
+The cone $\mathcal{P}_2$, with the coordinates $x = \frac{1}{2}(a_{11} - a_{22})$, $y = a_{12}$, $z = \frac{1}{2}(a_{11} + a_{22})$, so that $\det A = z^2 - x^2 - y^2$. The surface is $\det A = 1$, up to the distance $1.6$ from the matrix $1$. The curves are geodesics $e^{tV}$ from $1$. For $\operatorname{tr} V = 0$ they stay in the surface. The dashed line is $e^t \cdot 1$. The front of the cone is left out.
 :::
 
 ## Splitting off the determinant

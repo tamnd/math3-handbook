@@ -20,7 +20,7 @@ for _ in range(20):
         c = a @ b - b @ a
         assert abs(c - sign * c.T).max() < 1e-12
 KC, PC = "series1", "series2"
-SYM = [["a", "x", "y"], ["x", "b", "z"], ["y", "z", "c"]]
+SYM = [["a", "x", "y"], ["x", "b", "z"], ["y", "z", "-a-b"]]
 SKEW = [["0", "-x", "-y"], ["x", "0", "-z"], ["y", "z", "0"]]
 SHARE = {"x": 0.45, "y": 0.62, "z": 0.8}
 ALT = ("On the left a table with two rows and two columns. The cells on the diagonal have the letter k and the others the letter "
