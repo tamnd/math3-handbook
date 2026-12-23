@@ -24,7 +24,7 @@ Let $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. The fiber over $p$ is the set o
 :::
 
 ::: figure fig:gsub-bundle {fig=g12-gsub-bundle width=1.0}
-The bundle $SO(3) \to S^2$ over a circle of latitude. (a) At each point $p$ of the circle, one frame $(v, w)$ of the tangent plane, with $v$ along the circle. (b) All frames over the circle form a torus. Its coordinates are the position of $p$ and the angle by which the frame is turned. The horizontal line is the choice in (a), and the vertical line is one fiber.
+The bundle $SO(3) \to S^2$ over a circle of latitude. (a) At each point $p$ of the circle, one frame $(v, w)$ of the tangent plane, with $v$ along the circle. (b) All frames over the circle form a torus. Its coordinates are the position of $p$ and the angle by which the frame is turned. The horizontal curve is the choice in (a), and the vertical circle is one fiber.
 :::
 
 ## Lifting

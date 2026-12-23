@@ -61,7 +61,7 @@ because $4s \le (s + 1)^2$. Take the maximum over $i$.
 The number of correct digits doubles with each step, once $\tau^{2^k}$ is small. If a step changes the matrix by $10^{-8}$, the new error is less than $10^{-16}$ in exact arithmetic. If $A$ is not invertible, $X_1$ does not exist, and the program returns an error.
 
 ::: algorithm alg:gsub-polar (Polar decomposition in a group)
-Input: an element $A$ of a group $G$ as in @thm:gsub-polar, and a tolerance $\delta$. Output: approximations of $k \in K$ and $P = e^X$ with $A = ke^X$.
+Input: an element $A$ of a group $G$ as in @thm:gsub-polar, and a tolerance $\delta > 0$. Output: approximations of $k \in K$ and $P = e^X$ with $A = ke^X$.
 
 1. Put $Y = A$.
 2. Compute $Y' = \frac12(Y + (Y^*)^{-1})$, and let $c$ be the Frobenius norm of $Y' - Y$. Put $Y = Y'$.

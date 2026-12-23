@@ -73,7 +73,7 @@ Let $G$ be a Lie group.
 :::
 
 ::: example ex:gsub-normalizer (Connected is needed in part 2)
-Let $G = SL(2, \mathbb{R})$ and let $H$ be the group of the matrices $\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$ with $n \in \mathbb{Z}$. It is closed and discrete, so $\mathfrak{h} = 0$, and $[X, \mathfrak{h}] \subseteq \mathfrak{h}$ holds for all $X$. But $\operatorname{diag}(a, 1/a)$ takes $n$ to $a^2n$, so it normalizes $H$ only for $a = \pm 1$. The normalizer has the dimension $1$, not $3$.
+Let $G = SL(2, \mathbb{R})$ and let $H$ be the group of the matrices $\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$ with $n \in \mathbb{Z}$. It is closed and discrete, so $\mathfrak{h} = 0$, and $[X, \mathfrak{h}] \subseteq \mathfrak{h}$ holds for all $X$. An element that normalizes $H$ keeps the line $\mathbb{R}e_1$ that $H$ fixes, so it is upper triangular. With the diagonal $(a, 1/a)$ it takes $n$ to $a^2n$, so $a = \pm 1$. The normalizer has the dimension $1$, not $3$.
 :::
 
 ::: check chk:gsub-closed

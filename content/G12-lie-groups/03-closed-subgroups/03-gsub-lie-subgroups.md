@@ -19,7 +19,7 @@ Let $H$ be a Lie subgroup of $G$, where the topology of $H$ has a countable base
 ::: proof
 Let $H$ be closed. By @thm:gsub-closed-subgroup there is a Lie group $H'$ with the same elements that is an embedded submanifold. The inclusion $H \to G$ is smooth with values in $H'$, so the identity $H \to H'$ is smooth (@thm:sie-immersed-smooth). It is a bijective homomorphism of Lie groups, and $H$ has a countable base. So it is a diffeomorphism by @cor:gliea-bijective.
 
-Let $H$ be embedded. In a slice chart at $e$ we see an open set $U \ni e$ of $G$ such that $H \cap U$ is closed in $U$. Let $x$ be in the closure $\bar H$. The set $xU^{-1}$ is a neighborhood of $x$, so it contains some $h \in H$. Write $h = xu^{-1}$ with $u \in U$. Then $u = h^{-1}x$ is in $\bar H$, because $\bar H$ is a subgroup. So $u$ is a point of $U$ and a limit of points of $H$. These points are in $U$ at last, since $U$ is open. As $H \cap U$ is closed in $U$, we get $u \in H$, and $x = hu \in H$.
+Let $H$ be embedded. In a slice chart at $e$ we see an open set $U \ni e$ of $G$ such that $H \cap U$ is closed in $U$. Let $x$ be in the closure $\bar H$. The set $xU^{-1}$ is a neighborhood of $x$, so it contains some $h \in H$. Write $h = xu^{-1}$ with $u \in U$. Then $u = h^{-1}x$ is in $\bar H$, because $\bar H$ is a subgroup. So $u$ is a point of $U$ and the limit of a sequence of $H$. From some index on the sequence is in $U$, since $U$ is open. As $H \cap U$ is closed in $U$, we get $u \in H$, and $x = hu \in H$.
 :::
 
 The proof shows more. A subgroup that is closed near one of its points is closed everywhere, because the translations carry the picture at $e$ to each point.
