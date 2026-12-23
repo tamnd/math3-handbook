@@ -6,7 +6,7 @@ The square of the length of a Gaussian vector is a sum of squares. But the squar
 
 ## The second norm
 
-::: definition def:sgv-psi1 (The sub-exponential norm)
+::: definition def:sgv-psi1 (The sub-exponential norm) {lean="none: Mathlib has no Orlicz norm"}
 Let $X$ be a real random variable. The **sub-exponential norm** of $X$ is
 $$ \lVert X \rVert_{\psi_1} = \inf\Big\{ s > 0 : \mathbb{E}\exp\Big(\frac{|X|}{s}\Big) \le 2 \Big\} , $$
 with the value $\infty$ if there is no such $s$. We call $X$ sub-exponential if $\lVert X \rVert_{\psi_1} < \infty$.

@@ -6,7 +6,7 @@ A light tail can be described by the tail itself, by the growth of the moments, 
 
 We take the third as the definition, because it gives a norm.
 
-::: definition def:sgv-psi2 (The sub-Gaussian norm)
+::: definition def:sgv-psi2 (The sub-Gaussian norm) {lean="none: Mathlib has no Orlicz norm"}
 Let $X$ be a real random variable. The **sub-Gaussian norm** of $X$ is
 $$ \lVert X \rVert_{\psi_2} = \inf\Big\{ s > 0 : \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) \le 2 \Big\} , $$
 with the value $\infty$ if there is no such $s$. We call $X$ sub-Gaussian if $\lVert X \rVert_{\psi_2} < \infty$.

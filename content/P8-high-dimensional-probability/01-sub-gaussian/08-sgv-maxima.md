@@ -46,7 +46,7 @@ The mean of the largest of $N$ independent standard Gaussian variables (dots) an
 
 One definition treats all kinds of tails together.
 
-::: definition def:sgv-orlicz (Orlicz norm)
+::: definition def:sgv-orlicz (Orlicz norm) {lean="none: Mathlib has no Orlicz norm"}
 Let $\psi : [0, \infty) \to [0, \infty)$ be convex and strictly increasing with $\psi(0) = 0$. The **Orlicz norm** of a random variable $X$ is
 $$ \lVert X \rVert_\psi = \inf\Big\{ s > 0 : \mathbb{E}\,\psi\Big(\frac{|X|}{s}\Big) \le 1 \Big\} , $$
 with the value $\infty$ if there is no such $s$.
