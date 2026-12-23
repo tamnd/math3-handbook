@@ -23,13 +23,13 @@ ALT = ("Three panels. First, a board with 4 rows and 5 columns, whose columns ha
 
 @figure("d7-zara-double-count", size=(FULL, 1.75), panels=3, aspect="equal", alt=ALT)
 def double_count(a, b, c):
-    board(a, COLS, 4, color="series1")
+    board(a, COLS, 4, color="muted")
     for j, col in enumerate(COLS, 1):
         for i in range(1, 5):
             b.point((j, 5 - i), r=2.0, hollow=i not in col, color="ink" if i in col else "muted")
         for u, v in combinations(sorted(col), 2):
             y0, y1 = 5 - u, 5 - v
-            bulge = 0.34 if v - u == 1 else 0.62
+            bulge = 0.24 if v - u == 1 else 0.66
             pts = [(j + 4 * bulge * t * (1 - t), y0 + (y1 - y0) * t) for t in [i / 24 for i in range(25)]]
             b.curve(pts, color="series1" if (u, v) == (1, 2) else "series2", width=1.2)
         b.label((j, 5.0), str(j), pos="center", size="footnotesize", color="muted")

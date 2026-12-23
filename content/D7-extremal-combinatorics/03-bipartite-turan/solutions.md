@@ -178,7 +178,8 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.NormNum
 
-/-- A matrix of zeros and ones with 3 rows and 3 columns and without a rectangle has at most 6 ones. -/
+/-- A matrix of zeros and ones with 3 rows and 3 columns and without a rectangle
+has at most 6 ones. -/
 example (M : Matrix (Fin 3) (Fin 3) ℕ) (h01 : ∀ i j, M i j ≤ 1)
     (h : ∀ i i' j j', i < i' → j < j' →
       ¬ (M i j = 1 ∧ M i j' = 1 ∧ M i' j = 1 ∧ M i' j' = 1)) :
@@ -211,7 +212,8 @@ example : ∃ M : Matrix (Fin 3) (Fin 3) ℕ, (∀ i j, M i j ≤ 1) ∧
     (∀ i i' j j', i < i' → j < j' →
       ¬ (M i j = 1 ∧ M i j' = 1 ∧ M i' j = 1 ∧ M i' j' = 1)) ∧
     ∑ i, ∑ j, M i j = 6 :=
-  ⟨!![1, 1, 0; 0, 1, 1; 1, 0, 1], by decide, by decide, by decide⟩
+  ⟨!![1, 1, 0; 0, 1, 1; 1, 0, 1], by simp [Fin.forall_fin_succ], by simp [Fin.forall_fin_succ],
+    by simp [Fin.sum_univ_three]⟩
 ```
 
 For part 2, there are $\binom{n}{2}^2$ rectangles, and each entry is in $(n - 1)^2$ of them. So $(n - 1)^2 S \le 3 \binom{n}{2}^2$, that is, $S \le \frac{3}{4} n^2$. This is far from the order $n^{3/2}$. For $n = 3$ it gives 6 after rounding, but for $n = 4$ it gives 12, and the truth is 9.
