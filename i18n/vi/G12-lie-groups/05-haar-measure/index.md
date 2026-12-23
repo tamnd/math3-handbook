@@ -21,10 +21,10 @@ Mục 5.1 và Mục 5.2 dựng độ đo bất biến và chứng minh rằng n�
 Sau chương này, bạn có thể:
 
 - viết ra độ đo Haar trái và độ đo Haar phải của một nhóm Lie trong tọa độ;
-- tính hàm modula, và quyết định một nhóm có đơn modula hay không;
-- quyết định $G/H$ có một độ đo bất biến hay không, và lấy tích phân trên $G$ theo hai bước;
+- tính hàm modula, và xác định một nhóm có đơn modula hay không;
+- xác định $G/H$ có một độ đo bất biến hay không, và lấy tích phân trên $G$ theo hai bước;
 - làm cho một tích vô hướng bất biến dưới một nhóm compact;
-- quyết định một đại số Lie có thuộc về một nhóm compact hay không;
+- xác định một đại số Lie có thuộc về một nhóm compact hay không;
 - tạo một ma trận trực giao ngẫu nhiên, và kiểm thử chương trình.
 
 ## Kiến thức cần có
