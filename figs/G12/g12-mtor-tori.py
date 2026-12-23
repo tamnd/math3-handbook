@@ -56,4 +56,4 @@ def picture(c):
         c.point(-a, color="accent", r=1.8)
         c.label(a, name, pos=-60 if name == "u" else math.degrees(math.atan2(a[1], a[0])), gap=6)
     c.point((0, 0), r=1.6)
-    c.label((0, 0), "e", pos="below", gap=4)
+    c.label((0, 0), "e", pos=-68, gap=6)

@@ -33,7 +33,7 @@ The group $SO(5)$ has the four mirrors $\theta_1 = 0$, $\theta_2 = 0$, $\theta_1
 :::
 
 ::: figure fig:mtor-weyl {fig=g12-mtor-weyl width=0.6}
-The plane $i\mathfrak{t}$ of $SU(3)$ with the mirrors of the three pairs of roots. The six points are the images of one $H$ under $W$. The shaded chamber is $\theta_1 > \theta_2 > \theta_3$. The dashed hexagon joins neighbours, and each of its edges is perpendicular to a mirror.
+The plane $i\mathfrak{t}$ of $SU(3)$ with the mirrors of the three pairs of roots. The six points are the images of one $H$ under $W$. The shaded chamber is $\theta_1 > \theta_2 > \theta_3$. The dashed hexagon joins neighbors, and each of its edges is perpendicular to a mirror.
 :::
 
 ::: example ex:mtor-inverse (Elements that are conjugate to their inverse)
