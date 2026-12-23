@@ -11485,3 +11485,81 @@
   home: G17/02-quasi-isometries/07-qiso-cones
   prerequisites: [set-ultrafilter, quasi-isometry]
   mathlib: none
+- id: isotopy-of-embeddings
+  term:
+    en: isotopy of embeddings
+    vi: phép đẳng luân của các phép nhúng
+  forms:
+    en: [isotopies of embeddings]
+    vi: [các phép đẳng luân của các phép nhúng]
+  home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
+  prerequisites: [smooth-embedding, smooth-homotopy]
+- id: ambient-isotopy
+  term:
+    en: ambient isotopy
+    vi: phép đẳng luân bao quanh
+  forms:
+    en: [ambient isotopies]
+    vi: [các phép đẳng luân bao quanh]
+  home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
+  prerequisites: [isotopy-of-embeddings]
+- id: isotopy-extension-theorem
+  term:
+    en: isotopy extension theorem
+    vi: định lý mở rộng phép đẳng luân
+  home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
+  prerequisites: [ambient-isotopy, flow-of-vector-field, smooth-partition-of-unity]
+- id: collar-of-boundary
+  term:
+    en: collar of the boundary
+    vi: cổ áo của biên
+  forms:
+    en: [collars of the boundary]
+    vi: [các cổ áo của biên]
+  home: G9/05-tubular-neighbourhoods/05-tubn-gluing
+  prerequisites: [manifold-with-boundary, flow-of-vector-field]
+- id: gluing-along-boundary
+  term:
+    en: gluing along the boundary
+    vi: phép dán dọc theo biên
+  home: G9/05-tubular-neighbourhoods/05-tubn-gluing
+  prerequisites: [collar-of-boundary]
+- id: double-of-manifold
+  term:
+    en: double of a manifold
+    vi: đa tạp kép của một đa tạp có biên
+  forms:
+    en: [doubles of manifolds]
+    vi: [các đa tạp kép]
+  home: G9/05-tubular-neighbourhoods/05-tubn-gluing
+  prerequisites: [gluing-along-boundary]
+- id: disc-theorem-of-palais
+  term:
+    en: disc theorem
+    vi: định lý đĩa
+  home: G9/05-tubular-neighbourhoods/06-tubn-discs
+  prerequisites: [isotopy-extension-theorem, orientation-of-manifold]
+- id: smooth-connected-sum
+  term:
+    en: connected sum of smooth manifolds
+    vi: tổng liên thông của các đa tạp trơn
+  forms:
+    en: [connected sums of smooth manifolds]
+    vi: [các tổng liên thông của các đa tạp trơn]
+  home: G9/05-tubular-neighbourhoods/06-tubn-discs
+  prerequisites: [connected-sum, disc-theorem-of-palais, gluing-along-boundary]
+- id: ehresmann-fibration-theorem
+  term:
+    en: Ehresmann's fibration theorem
+    vi: định lý phân thớ của Ehresmann
+  home: G9/05-tubular-neighbourhoods/08-tubn-ehresmann
+  prerequisites: [submersion, proper-map, flow-of-vector-field]
+- id: reach-of-submanifold
+  term:
+    en: reach of a submanifold
+    vi: tầm với của một đa tạp con
+  forms:
+    en: [reaches of submanifolds]
+    vi: [tầm với của các đa tạp con]
+  home: G9/05-tubular-neighbourhoods/09-tubn-computing
+  prerequisites: [normal-bundle, tubular-neighbourhood]
