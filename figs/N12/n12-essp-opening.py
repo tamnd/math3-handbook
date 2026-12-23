@@ -48,21 +48,21 @@ def strip(c, top):
 
 @figure("n12-essp-opening", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def opening(a, b):
-    a.axes(-5, 5, -2.3, 1.0, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-2, -1], halo=("y-1",))
+    a.axes(-5, 5, -2.3, 1.0, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-2, -1], halo=("y-1",), zero="")
     strip(a, 1.0)
     a.function(lambda x: -2 * sech(x) ** 2, -5, 5, n=300, color="ink")
     a.segment((-5, -1), (5, -1), color="muted", width=0.5, dash="dashed")
     a.function(lambda x: -1 + 0.8 * sech(x), -5, 5, n=300, color="series2")
     a.label((-4.8, -1), "E = -1", pos="above right", size="scriptsize", color="series2")
     b.axes(-5, 5, -6.5, 2.5, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-6, -4, -1],
-           halo=("y-4", "y-1"))
+           halo=("y-4", "y-1"), zero="")
     strip(b, 2.5)
     b.function(lambda x: -6 * sech(x) ** 2, -5, 5, n=300, color="ink")
     for e in (-4, -1):
         b.segment((-5, e), (5, e), color="muted", width=0.5, dash="dashed")
     b.function(lambda x: -4 + 1.5 * sech(x) ** 2, -5, 5, n=300, color="series2")
-    b.function(lambda x: -1 + 2.5 * sech(x) * np.tanh(x), -5, 5, n=300, color="series3")
-    b.label((-4.8, -4), "E = -4", pos="above right", size="scriptsize", color="series2")
-    b.label((-4.8, -1), "E = -1", pos="above right", size="scriptsize", color="series3")
+    b.function(lambda x: -1 + 1.6 * sech(x) * np.tanh(x), -5, 5, n=300, color="series3")
+    b.label((4.8, -4), "E = -4", pos="below left", size="scriptsize", color="series2")
+    b.label((4.8, -1), "E = -1", pos="below left", size="scriptsize", color="series3")
     a.caption = r"$V = -2 \,\mathrm{sech}^2 x$"
     b.caption = r"$V = -6 \,\mathrm{sech}^2 x$"
