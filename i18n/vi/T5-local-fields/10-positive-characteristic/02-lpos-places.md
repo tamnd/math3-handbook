@@ -1,7 +1,7 @@
 ---
 title: "Các chỗ của trường hàm hữu tỉ"
 source: content/T5-local-fields/10-positive-characteristic/02-lpos-places.md
-source_hash: "a54aaef3"
+source_hash: "a02ae382"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mọi chỗ đều cùng một loại. Phép thế $t \mapsto \frac1t$ là một
 
 Bây giờ ta xét các mở rộng bậc hai khi $q$ lẻ. Mỗi mở rộng như vậy có dạng $F(\sqrt g)$ với một đa thức $g \in A$ không có nhân tử bình phương, vì ta có thể nhân $g$ với các bình phương. Ta muốn biết điều gì xảy ra trên mỗi chỗ. Đối với $\mathbb{Q}(\sqrt m)$, câu trả lời có một trường hợp đặc biệt tại số nguyên tố $2$. Ở đây không có trường hợp nào như vậy.
 
-::: proposition prop:lpos-quadratic (Các chỗ trong một mở rộng bậc hai)
+::: proposition prop:lpos-quadratic (Các chỗ trong một mở rộng bậc hai) {lean="none: Mathlib không có các chỗ của một mở rộng bậc hai của trường hàm hữu tỉ"}
 Cho $q$ lẻ, và cho $g \in A$ là một đa thức không có nhân tử bình phương, có bậc $n \geq 1$ và hệ số cao nhất $c$. Đặt $L = F(\sqrt g)$.
 
 1. Nếu $P \mid g$ thì chỉ có một chỗ của $L$ nằm trên $P$. Chỗ này phân nhánh với $e = 2$.

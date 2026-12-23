@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.54pt" height="178.45pt" viewBox="0 0 349.54 178.45">
 <!-- figure g12-wint-spacing from figs/G12/g12-wint-spacing.py, function picture; fig:wint-spacing -->
-<metadata id="m3-figure">{"name": "g12-wint-spacing", "source": "figs/G12/g12-wint-spacing.py", "function": "picture", "labels": ["fig:wint-spacing"], "sha256": "f3259427450e89df34440ed89dffbb656cd187e2cb05a6030fcf07e6a3783fa8"}</metadata>
+<metadata id="m3-figure">{"name": "g12-wint-spacing", "source": "figs/G12/g12-wint-spacing.py", "function": "picture", "labels": ["fig:wint-spacing"], "sha256": "f3259427450e89df34440ed89dffbb656cd187e2cb05a6030fcf07e6a3783fa8", "alt": "Two circles with 20 dots each. On the first one the dots have similar distances. On the second one some dots nearly touch and there are large empty arcs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

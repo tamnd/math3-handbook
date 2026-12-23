@@ -4,7 +4,7 @@ title: The Cartesian model
 
 So far the axioms have had small models and no large one. This section checks that $\mathbb{R}^2$ is a Hilbert plane, which proves the axioms consistent if the real numbers are. Then it changes one relation to show that SAS does not follow from the other axioms.
 
-::: theorem thm:hax-cartesian-model (The Cartesian plane)
+::: theorem thm:hax-cartesian-model (The Cartesian plane) {lean="none: the proof needs a check of each axiom of a Hilbert plane in coordinates, and it is long"}
 Let the points be the elements of $\mathbb{R}^2$, and the lines the sets $\{ (x, y) : ax + by = c \}$ with $(a, b) \ne (0, 0)$. Let $B$ be between $A$ and $C$ when $B = A + t(C - A)$ for some $t$ with $0 < t < 1$. Let segments be congruent when they have the same length $\lVert B - A \rVert$, and angles when they have the same measure, where $\angle BAC$ has the measure $\arccos \frac{(B - A) \cdot (C - A)}{\lVert B - A \rVert \, \lVert C - A \rVert}$ in degrees. This is a Hilbert plane, with a degree measure, in which Playfair's axiom and the axiom of Archimedes hold.
 :::
 
@@ -30,7 +30,7 @@ In the rational plane of @ex:hax-rational-plane, with betweenness as in $\mathbb
 
 Hilbert's axioms of incidence, order and congruence do not make circles meet either. There are Hilbert planes with Playfair's axiom in which a line through a point inside a circle misses the circle, and two circles that should meet do not [@greenberg2010]. Hilbert's fifth group of axioms closes these gaps. Archimedes' axiom is one of them, and the other is an axiom of completeness. It says that we cannot add new points and lines to the plane so that the larger system still satisfies the other axioms. With all five groups there is only one model.
 
-::: theorem thm:hax-categorical (One model)
+::: theorem thm:hax-categorical (One model) {lean="none: the statement uses the axiom of completeness, which this library has not defined yet"}
 Each Hilbert plane that satisfies Playfair's axiom, the axiom of Archimedes and the axiom of completeness is isomorphic to the Cartesian plane of @thm:hax-cartesian-model.
 :::
 
@@ -42,7 +42,7 @@ Keep the points, the lines, the betweenness and the congruence of angles of $\ma
 $$d_T(P, Q) = \lvert p_1 - q_1 \rvert + \lvert p_2 - q_2 \rvert.$$
 This is the distance that a taxi drives in a city of square blocks [@krause1975].
 
-::: proposition prop:hax-taxicab-sas (SAS is independent)
+::: proposition prop:hax-taxicab-sas (SAS is independent) {lean="none: the statement uses the taxicab plane, which this library has not defined yet"}
 The taxicab plane satisfies the axioms of incidence and order and the axioms C1 to C5, and it does not satisfy SAS.
 :::
 

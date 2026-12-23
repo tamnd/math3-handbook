@@ -67,7 +67,7 @@ Let $D = W + U + F (Q - P)$. We show $S \vee T = P + D$. The set $P + D$ is an a
 So $\dim(S \vee T) = \dim D$, which is $\dim (W + U)$ when $Q - P \in W + U$ and $\dim(W + U) + 1$ otherwise.
 :::
 
-::: corollary cor:afg-lines-planes (Lines and planes)
+::: corollary cor:afg-lines-planes (Lines and planes) {lean="none: this library has not stated it yet"}
 1. Two lines in an affine plane are equal, parallel, or meet in one point.
 2. Two planes in an affine space of dimension $3$ are equal, parallel, or meet in a line.
 3. In an affine space of dimension $3$, two lines that do not meet and are not parallel span the whole space.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.47pt" height="152.62pt" viewBox="0 0 267.47 152.62">
 <!-- figure g12-ncss-volume from figs/G12/g12-ncss-volume.py, function picture; fig:ncss-volume -->
-<metadata id="m3-figure">{"name": "g12-ncss-volume", "source": "figs/G12/g12-ncss-volume.py", "function": "picture", "labels": ["fig:ncss-volume"], "sha256": "5ac1d4e854c99931bb2c7d3b9a2daf3321dacc56c1989133e59954544b3837e7"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ncss-volume", "source": "figs/G12/g12-ncss-volume.py", "function": "picture", "labels": ["fig:ncss-volume"], "sha256": "5ac1d4e854c99931bb2c7d3b9a2daf3321dacc56c1989133e59954544b3837e7", "alt": "Three rising curves over r from 0 to 3.6 with a logarithmic scale. The solid curve comes from below and joins the dashed straight line. The dotted curve bends away below them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

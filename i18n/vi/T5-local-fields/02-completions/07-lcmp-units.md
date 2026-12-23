@@ -1,7 +1,7 @@
 ---
 title: "Nhóm nhân"
 source: content/T5-local-fields/02-completions/07-lcmp-units.md
-source_hash: "9008cdb6"
+source_hash: "e9cc5948"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các tập này là các nhóm con của $U_K$: nếu $\lvert x - 1 \rvert \leq 
 $$ \bigl\lvert x^{-1} - y^{-1} \bigr\rvert = \frac{\lvert x - y \rvert}{\lvert x \rvert \lvert y \rvert} $$ {#eq:lcmp-inverse-distance}
 cho thấy phép lấy nghịch đảo là liên tục. Các đĩa $U_K^{(n)}$ là một cơ sở lân cận của 1.
 
-::: proposition prop:lcmp-units (Cấu trúc của $K^\times$)
+::: proposition prop:lcmp-units (Cấu trúc của $K^\times$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ có định giá rời rạc với phần tử đơn trị hóa $\pi$.
 
 1. Ánh xạ $\mathbb{Z} \times U_K \to K^\times$, $(n, u) \mapsto \pi^nu$, là một đẳng cấu của các nhóm tôpô, trong đó $\mathbb{Z}$ là rời rạc.

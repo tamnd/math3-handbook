@@ -1,14 +1,14 @@
 ---
 title: "Một phần tử sinh cho vành các số nguyên"
 source: content/T5-local-fields/07-ramification-groups/02-lrmg-monogenic.md
-source_hash: "ad947fb6"
+source_hash: "d0f331b5"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong phần mở đầu, ta chỉ cần xét một phần tử, vì $\mathcal{O}_L = \mathbb{Z}_2[\Pi]$. Bây giờ ta chứng tỏ rằng trong trường hợp tổng quát, một phần tử cũng là đủ.
 
-::: theorem thm:lrmg-monogenic (Một phần tử sinh)
+::: theorem thm:lrmg-monogenic (Một phần tử sinh) {lean="none: chứng minh cần trường con không phân nhánh lớn nhất và các phần tử sinh Eisenstein, mà Mathlib không có"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc, và $L/K$ là một mở rộng hữu hạn có mở rộng thặng dư $\ell/k$ tách được. Khi đó có một phần tử $x \in \mathcal{O}_L$ với $\mathcal{O}_L = \mathcal{O}_K[x]$.
 :::
 
@@ -46,7 +46,7 @@ Với một trường địa phương, trường thặng dư là hữu hạn, v�
 
 Từ đây trở đi, ta dùng một phần tử sinh để đo các tự đẳng cấu.
 
-::: lemma lem:lrmg-one-element (Chỉ cần đo trên một phần tử)
+::: lemma lem:lrmg-one-element (Chỉ cần đo trên một phần tử) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L/K$ là một mở rộng Galois hữu hạn với nhóm $G$, và giả sử $\mathcal{O}_L = \mathcal{O}_K[x]$. Khi đó với $\sigma \in G$ và $y \in \mathcal{O}_L$, ta có
 $$ v_L(\sigma(y) - y) \geq v_L(\sigma(x) - x) . $$ {#eq:lrmg-one-element}
 :::

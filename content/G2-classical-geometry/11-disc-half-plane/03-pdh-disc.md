@@ -24,7 +24,7 @@ and the unit circle is infinitely far from $0$. As $x$ runs to infinity along th
 
 ## Distance and lines
 
-::: proposition prop:pdh-distance-disc (Distance in the disc)
+::: proposition prop:pdh-distance-disc (Distance in the disc) {lean="none: this library has not stated it yet"}
 For $z$ and $w$ in $\mathbb{D}$,
 $$\cosh d(z, w) = 1 + \frac{2 |z - w|^2}{(1 - |z|^2)(1 - |w|^2)}.$$
 :::
@@ -49,7 +49,7 @@ Lines of $\mathbb{D}$. Through the point $P$ pass two limiting parallels to the 
 
 ## Reflections and isometries
 
-::: theorem thm:pdh-disc-isometric (Reflections are inversions)
+::: theorem thm:pdh-disc-isometric (Reflections are inversions) {lean="none: the proof is long and is left to a later pass"}
 The inversion $\iota$ in the generalized circle $C_n$ maps $\mathbb{D}$ to itself and keeps the distance of @prop:pdh-distance-disc. It corresponds to the hyperbolic reflection in $L_n$: $\sigma(r_n(x)) = \iota(\sigma(x))$ for all $x$ in $\mathbf{H}^2$.
 :::
 
@@ -63,7 +63,7 @@ So $f = \sigma^{-1} \iota \sigma$ is a hyperbolic isometry, and by @thm:hyb-isom
 
 By @thm:hyb-three-reflections each isometry of $\mathbb{D}$ is a product of at most three inversions in circles orthogonal to the unit circle, and so it is a Möbius or an anti-Möbius map (@thm:pdh-inversive-mobius). These maps keep Euclidean angles, and they give the hyperbolic angles of @def:hyb-angle too. At $e_3$ the segment with the direction $u$ is $\cosh t \, e_3 + \sinh t \, u$, and $\sigma$ sends it to the radius $\tanh(t/2) (u_1 + i u_2)$. So at $0$ the hyperbolic angle between two segments is their Euclidean angle. An isometry moves each point to $0$ (@lem:hyb-transitive) and keeps both kinds of angle, so the hyperbolic angle equals the Euclidean angle at every point of $\mathbb{D}$.
 
-::: theorem thm:pdh-disc-isometries (The isometries of the disc)
+::: theorem thm:pdh-disc-isometries (The isometries of the disc) {lean="none: the proof is long and is left to a later pass"}
 The isometries of $\mathbb{D}$ are the maps
 $$z \mapsto e^{i\theta} \frac{z - a}{1 - \overline{a} z} \qquad \text{and} \qquad z \mapsto e^{i\theta} \frac{\overline{z} - a}{1 - \overline{a} \, \overline{z}},$$
 with $\theta$ real and $|a| < 1$. The first kind keep the orientation.

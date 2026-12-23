@@ -1,14 +1,14 @@
 ---
 title: "Bao đóng đại số không đầy đủ"
 source: content/T5-local-fields/05-extensions/09-lext-complex.md
-source_hash: "bd756acf"
+source_hash: "2d5fe501"
 translator: agent
 reviewed_by: ""
 ---
 
 Giá trị tuyệt đối của $\mathbb{Q}_p$ thác triển lên $\bar{\mathbb{Q}}_p$ theo đúng một cách. Mỗi mở rộng hữu hạn trong $\bar{\mathbb{Q}}_p$ đều đầy đủ. Hợp của chúng thì không.
 
-::: proposition prop:lext-not-complete (Một chuỗi không có giới hạn)
+::: proposition prop:lext-not-complete (Một chuỗi không có giới hạn) {lean="none: chứng minh cần các căn của đơn vị có cấp nguyên tố với p trong các mở rộng hữu hạn của số p-adic, mà thư viện này chưa phát biểu"}
 Với $n \geq 1$, cho $a_n \in \bar{\mathbb{Q}}_p$ là một căn của đơn vị có cấp $p^{n!} - 1$. Chuỗi $\sum_{n \geq 1} a_np^n$ không có giới hạn trong $\bar{\mathbb{Q}}_p$. Vậy $\bar{\mathbb{Q}}_p$ không đầy đủ.
 :::
 

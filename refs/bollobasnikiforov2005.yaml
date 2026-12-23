@@ -1,0 +1,12 @@
+key: bollobasnikiforov2005
+type: article
+authors: [Béla Bollobás, Vladimir Nikiforov]
+title: Books in graphs
+journal: European Journal of Combinatorics
+volume: 26
+number: 2
+year: 2005
+pages: 259-270
+doi: 10.1016/j.ejc.2004.01.007
+open: false
+note: Studies the largest number of triangles that share an edge, in a graph with n vertices and a given number of edges.

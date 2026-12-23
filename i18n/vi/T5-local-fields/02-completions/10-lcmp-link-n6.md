@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: độ lớn của một tập"
 source: content/T5-local-fields/02-completions/10-lcmp-link-n6.md
-source_hash: "fcfa163e"
+source_hash: "7c30d3df"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $K$ là một trường địa phương với $q$ phần tử trong trườn
 
 Vành $\mathcal{O}_K$ là hợp rời của $q^n$ tập tịnh tiến của $\pi^n\mathcal{O}_K$ (@exr:lcmp-index). Các tập này có cùng độ đo, nên $\mu(\pi^n\mathcal{O}_K) = q^{-n}$. Một đĩa của $\mathbb{Q}_p$ với bán kính $p^{-n}$ có độ đo $p^{-n}$. Tập các phần tử khả nghịch có độ đo $\mu(U_K) = \mu(\mathcal{O}_K) - \mu(\pi\mathcal{O}_K) = 1 - \frac1q$.
 
-::: proposition prop:lcmp-haar (Giá trị tuyệt đối chuẩn hóa như một hệ số)
+::: proposition prop:lcmp-haar (Giá trị tuyệt đối chuẩn hóa như một hệ số) {lean="none: Mathlib có đặc trưng Haar của một trường, nhưng không có đẳng thức của nó với giá trị tuyệt đối chuẩn hóa"}
 Với $x \in K^\times$ và mỗi tập Borel $E \subseteq K$, ta có $\mu(xE) = \lvert x \rvert_K \, \mu(E)$.
 :::
 

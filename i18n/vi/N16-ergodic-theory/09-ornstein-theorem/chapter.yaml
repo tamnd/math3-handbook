@@ -1,0 +1,9 @@
+title: "Đẳng cấu, phép dịch Bernoulli và định lý Ornstein"
+budget: 26
+concepts: [isomorphism-of-systems, sliding-block-code, d-bar-distance, joining-of-systems, kolmogorov-automorphism, pinsker-algebra]
+figures: [n16-orn-opening, n16-orn-baker, n16-orn-brackets, n16-orn-code, n16-orn-open, n16-orn-dbar, n16-orn-joining, n16-orn-k, n16-orn-hierarchy]
+sources: [adler1970, burtonkeaneserafin2000, burtonrothstein1977, delarue2020, denhollandersteif2006, friedmanornstein1970, glasner2003, kalikow1982, kalikowmccutcheon2010, katznelson1971, keanesmorodinsky1979, kolmogorov1958, krieger1970, marcus1978, meshalkin1959, ornstein1970, ornstein1970b, paternain2006, petersen1983, rokhlinsinai1961, seward2022, shields1996, sinai1962]
+source: content/N16-ergodic-theory/09-ornstein-theorem/chapter.yaml
+source_hash: "01ba75cc"
+translator: agent
+reviewed_by: ""

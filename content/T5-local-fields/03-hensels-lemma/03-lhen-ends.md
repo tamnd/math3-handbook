@@ -4,7 +4,7 @@ title: The coefficients at the two ends
 
 A polynomial over a complete field that is large in the middle must split. This is a direct consequence of @thm:lhen-factorization, and Chapter 5 builds the extension of absolute values on it.
 
-::: corollary cor:lhen-ends (The largest coefficient is at an end)
+::: corollary cor:lhen-ends (The largest coefficient is at an end) {lean="none: the proof needs Hensel's lemma for factorizations, which Mathlib does not have"}
 Let $K$ be complete, and let $f(x) = a_nx^n + \dots + a_1x + a_0 \in K[x]$ be irreducible of degree $n \geq 1$.
 
 1. $\lVert f \rVert = \max(\lvert a_0 \rvert, \lvert a_n \rvert)$.

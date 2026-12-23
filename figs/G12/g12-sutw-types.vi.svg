@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.36pt" height="133.04pt" viewBox="0 0 369.36 133.04">
 <!-- figure g12-sutw-types from figs/G12/g12-sutw-types.py, function picture; fig:sutw-types -->
-<metadata id="m3-figure">{"name": "g12-sutw-types", "source": "figs/G12/g12-sutw-types.py", "function": "picture", "labels": ["fig:sutw-types"], "sha256": "47ac8f4e9eb74b9db107aa6af1bae45e32472ee1561d54c76c76204ee53c9508"}</metadata>
+<metadata id="m3-figure">{"name": "g12-sutw-types", "source": "figs/G12/g12-sutw-types.py", "function": "picture", "labels": ["fig:sutw-types"], "sha256": "47ac8f4e9eb74b9db107aa6af1bae45e32472ee1561d54c76c76204ee53c9508", "alt": "A table with three rows. Real: symmetric form, J squared is 1, integral 1. Complex: no form, integral 0. Quaternionic: alternating form, J squared is -1, integral -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

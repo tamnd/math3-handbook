@@ -24,7 +24,7 @@ Let $Q$ be a nondegenerate quadratic form on $V$.
 
 The form $H$ has the matrix with $0$ on the diagonal and $\frac12$ in the other two places. So $d(H) = -\frac14 = -1$. From $xy = \bigl(\frac{x + y}2\bigr)^2 - \bigl(\frac{x - y}2\bigr)^2$ we see that $H \cong \langle 1, -1 \rangle$.
 
-::: proposition prop:lqfm-isotropic (One zero gives a hyperbolic part)
+::: proposition prop:lqfm-isotropic (One zero gives a hyperbolic part) {lean="none: Mathlib has isotropic and anisotropic forms, but not the splitting of a hyperbolic plane"}
 Let $Q$ be a nondegenerate quadratic form over a field $K$ of characteristic not $2$.
 
 1. If $Q$ is isotropic, then $Q \cong H \perp Q'$ for a form $Q'$ of rank $n - 2$, and $Q$ is universal.
@@ -43,7 +43,7 @@ Let $Q$ be a nondegenerate quadratic form over a field $K$ of characteristic not
 The values of the form $H = xy$ at the points $(x, y)$ with whole coordinates from $-3$ to $3$. The form is $0$ on two lines and nowhere else. The curves are $xy = 2$ and $xy = -2$. Each value $a \neq 0$ is taken, for example at $(a, 1)$.
 :::
 
-::: corollary cor:lqfm-represents (Values are zeros in one more variable)
+::: corollary cor:lqfm-represents (Values are zeros in one more variable) {lean="none: the proof needs the splitting of a hyperbolic plane, which Mathlib does not have"}
 Let $Q$ be nondegenerate and $a \in K^\times$. Then $Q$ represents $a$ if and only if $Q \perp \langle -a \rangle$ is isotropic.
 :::
 
@@ -59,7 +59,7 @@ The form $x^2 + y^2$ over $\mathbb{F}_3$ takes the values $1 = 1 + 0$ and $2 = 1
 
 Can we remove the same part from two equivalent forms? For whole numbers this fails (@exr:lqfm-cancellation-integers). Over a field Witt proved in 1937 that it is allowed [@witt1937]. In A2 it is an exercise (@exr:form-witt-cancellation), and we prove it here.
 
-::: theorem thm:lqfm-cancellation (Witt's cancellation theorem)
+::: theorem thm:lqfm-cancellation (Witt's cancellation theorem) {lean="none: Mathlib has no Witt cancellation theorem"}
 Let $K$ be a field of characteristic not $2$, and let $Q$, $Q_1$, $Q_2$ be nondegenerate quadratic forms over $K$. If $Q_1 \perp Q \cong Q_2 \perp Q$, then $Q_1 \cong Q_2$.
 :::
 
@@ -81,7 +81,7 @@ If $F(v - w) \neq 0$, take $u = v - w$. We have $F(u) = 2a - 2B(v, w) = 2B(v, u)
 If $F(v + w) \neq 0$, take $u = v + w$. Now $F(u) = 2a + 2B(v, w) = 2B(v, u)$. So $s_u(v) = v - u = -w$, and $\sigma = -s_u$ has the property.
 :::
 
-::: theorem thm:lqfm-decomposition (Witt decomposition)
+::: theorem thm:lqfm-decomposition (Witt decomposition) {lean="none: Mathlib has no Witt decomposition"}
 Let $Q$ be a nondegenerate quadratic form over a field $K$ of characteristic not $2$. Then
 $$ Q \cong H^m \perp Q_0 $$ {#eq:lqfm-decomposition}
 with a number $m \geq 0$ and an anisotropic form $Q_0$, which may have rank $0$. The number $m$ and the class of $Q_0$ are determined by $Q$. The number $m$ is the largest dimension of a subspace of $V$ on which $Q$ is $0$.
@@ -119,7 +119,7 @@ One form has many diagonal forms. How are they connected? In rank $2$ there is a
 $$ \langle a, b \rangle \cong \langle c, abc \rangle . $$ {#eq:lqfm-two-entries}
 In higher rank this rule, used again and again, is enough.
 
-::: lemma lem:lqfm-chain (The chain lemma)
+::: lemma lem:lqfm-chain (The chain lemma) {lean="none: the proof is long and is left to a later pass"}
 Let $\langle a_1, \dots, a_n \rangle \cong \langle b_1, \dots, b_n \rangle$ over a field of characteristic not $2$. Then there is a chain of diagonal forms that starts with the first and ends with the second, in which each step replaces at most two entries $c_i, c_j$ by $c_i', c_j'$ with $\langle c_i, c_j \rangle \cong \langle c_i', c_j' \rangle$. In a step with one entry $c_i$ is multiplied by a square.
 :::
 

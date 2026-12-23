@@ -10,7 +10,7 @@ A point $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ is primitive if $\max \lvert a
 
 Every nonzero zero of a form in $K^n$ becomes primitive after division by a coordinate with the largest absolute value.
 
-::: proposition prop:lhen-compactness (Congruences decide)
+::: proposition prop:lhen-compactness (Congruences decide) {lean="none: the proof is long and is left to a later pass"}
 Let $K$ be a local field, and let $f_1, f_2, \dots$ be finitely or infinitely many polynomials in $\mathcal{O}[x_1, \dots, x_n]$.
 
 1. They have a common zero in $\mathcal{O}^n$ exactly when for each $m \geq 1$ they have a common zero modulo $\pi^m$.
@@ -25,7 +25,7 @@ For part 2 replace $\mathcal{O}^n$ by the set of primitive points. It is the com
 
 The proposition does not say how large $m$ must be. In the other direction, one solution modulo $\pi$ is enough if it is smooth.
 
-::: proposition prop:lhen-smooth (Smooth zeros lift)
+::: proposition prop:lhen-smooth (Smooth zeros lift) {lean="none: the proof needs Hensel's lemma in several unknowns, which Mathlib does not have"}
 Let $K$ be a local field and $f \in \mathcal{O}[x_1, \dots, x_n]$. Call a zero $a$ of $f$ modulo $\pi^m$ smooth if $\partial f/\partial x_j(a) \not\equiv 0 \pmod \pi$ for some $j$.
 
 1. Every smooth zero modulo $\pi$ is the reduction of a zero in $\mathcal{O}^n$.

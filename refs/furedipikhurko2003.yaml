@@ -1,0 +1,12 @@
+key: furedipikhurko2003
+type: article
+authors: [Z. Füredi, O. Pikhurko, M. Simonovits]
+title: The Turán density of the hypergraph {abc, ade, bde, cde}
+journal: Electronic Journal of Combinatorics
+volume: 10
+number: 1
+year: 2003
+pages: R18
+doi: 10.37236/1711
+open: true
+note: Shows that this 3-uniform hypergraph has Turán density 4/9.

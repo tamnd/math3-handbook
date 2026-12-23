@@ -1,7 +1,7 @@
 ---
 title: Mục tiêu xạ ảnh và định lý cơ bản
 source: content/G2-classical-geometry/09-projective-maps/02-pmap-frames.md
-source_hash: "0c6fd65f"
+source_hash: "329fb1db"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một ánh xạ tuyến tính của $F^{n+1}$ được xác định bởi ảnh 
 Một **mục tiêu xạ ảnh** của $\mathbf{P}^n(F)$ là một danh sách gồm $n + 2$ điểm sao cho mọi $n + 1$ điểm trong đó đều được sinh bởi các vectơ độc lập tuyến tính. Trong $\mathbf{P}^2(F)$, một mục tiêu là một danh sách gồm bốn điểm, không có ba điểm nào nằm trên một đường thẳng. Mục tiêu chuẩn là $[e_1], \dots, [e_{n+1}], [e_1 + \dots + e_{n+1}]$.
 :::
 
-::: theorem thm:pmap-frame (Mục tiêu xác định ánh xạ xạ ảnh)
+::: theorem thm:pmap-frame (Mục tiêu xác định ánh xạ xạ ảnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P_1, \dots, P_{n+2}$ và $Q_1, \dots, Q_{n+2}$ là hai mục tiêu xạ ảnh của $\mathbf{P}^n(F)$. Có đúng một phép biến đổi xạ ảnh $f$ với $f(P_i) = Q_i$ với mọi $i$.
 :::
 
@@ -40,7 +40,7 @@ Nhóm $\mathrm{PGL}_3(F)$ tác động trên các mục tiêu có thứ tự c�
 
 Trên các số thực, giữ nguyên đường thẳng là đủ để là ánh xạ xạ ảnh.
 
-::: theorem thm:pmap-fundamental (Định lý cơ bản của hình học xạ ảnh thực)
+::: theorem thm:pmap-fundamental (Định lý cơ bản của hình học xạ ảnh thực) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi phép cộng tuyến của $\mathbb{RP}^2$ đều là một phép biến đổi xạ ảnh.
 :::
 

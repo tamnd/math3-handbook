@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ afin
 source: content/G2-classical-geometry/05-affine-geometry/03-afg-maps.md
-source_hash: "ad38d16b"
+source_hash: "e455bc45"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Ngược lại, cho $f$ giữ nguyên các tổ hợp afin. Cố định một �
 
 Vậy một ánh xạ afin biến một đường thẳng thành một đường thẳng hoặc một điểm, giữ nguyên trung điểm và tọa độ trọng tâm, và biến $P + W$ thành $f(P) + L(W)$, nên các không gian con song song vẫn song song.
 
-::: theorem thm:afg-maps-basis (Ánh xạ afin và cơ sở)
+::: theorem thm:afg-maps-basis (Ánh xạ afin và cơ sở) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $P_0, \dots, P_n$ là một cơ sở afin của $\mathcal{A}$, và cho $Q_0, \dots, Q_n$ là các điểm của $\mathcal{B}$. Có đúng một ánh xạ afin $f$ với $f(P_i) = Q_i$ với mỗi $i$. Nó biến điểm có tọa độ trọng tâm $(\lambda_0, \dots, \lambda_n)$ thành $\lambda_0 Q_0 + \dots + \lambda_n Q_n$. Nếu $\mathcal{B}$ có số chiều $n$, thì $f$ là một song ánh khi và chỉ khi $Q_0, \dots, Q_n$ là một cơ sở afin của $\mathcal{B}$.
 :::
 
@@ -60,7 +60,7 @@ Quy tắc $M(Nx + s) + t = MNx + (Ms + t)$ cho tích
 $$ (M, t)(N, s) = (MN, \ Ms + t) . $$ {#eq:afg-agl-product}
 Đây là tích của các ma trận khối của @prop:affine-matrix.
 
-::: proposition prop:afg-semidirect (Nhóm afin là một tích nửa trực tiếp)
+::: proposition prop:afg-semidirect (Nhóm afin là một tích nửa trực tiếp) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các phép tịnh tiến $T = \{ (I, t) \}$ tạo thành một nhóm con chuẩn tắc của $\mathrm{AGL}_n(F)$, đẳng cấu với nhóm cộng $F^n$. Các ánh xạ $H = \{ (M, 0) \}$ giữ cố định $0$ tạo thành một nhóm con đẳng cấu với $\mathrm{GL}_n(F)$. Vậy
 $$ \mathrm{AGL}_n(F) \cong F^n \rtimes \mathrm{GL}_n(F) , $$
 trong đó $M \in \mathrm{GL}_n(F)$ tác động trên $F^n$ bởi $t \mapsto Mt$.

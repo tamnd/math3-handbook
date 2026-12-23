@@ -36,7 +36,7 @@ The number of correct digits $v_2(\xi - a_n)$ of the Newton steps for $P(x)$, fr
 
 ## Roots of unity
 
-::: proposition prop:lhen-roots-of-unity (Roots of unity of order prime to $p$)
+::: proposition prop:lhen-roots-of-unity (Roots of unity of order prime to $p$) {lean="none: the proof needs Hensel's lemma over a general local field, which this library has not stated yet"}
 Let $K$ be a local field whose residue field has $q$ elements and characteristic $p$. The equation $x^{q - 1} = 1$ has $q - 1$ solutions in $K$, one in each nonzero class modulo $\mathfrak{m}$. They are all the roots of unity in $K$ whose order is prime to $p$.
 :::
 

@@ -24,7 +24,7 @@ Two distinct lines of $\mathbf{H}^2$ are **limiting parallel** if they do not me
 Two lines of $\mathbf{H}^2$ are **ultraparallel lines** if they do not meet and have no common ideal point.
 :::
 
-::: proposition prop:hyb-two-reflections (Two lines and two reflections)
+::: proposition prop:hyb-two-reflections (Two lines and two reflections) {lean="none: the proof is long and is left to a later pass"}
 Let $m \ne \pm n$ be unit normals, and let $c = \langle m, n \rangle$. Then $\operatorname{tr}(r_m r_n) = 4 c^2 - 1$, and:
 
 1. If $|c| < 1$, the lines $L_m$ and $L_n$ meet at the angle $\theta$ with $\cos \theta = |c|$, and $r_m r_n$ is a rotation by $2 \theta$ about the common point.
@@ -38,7 +38,7 @@ Expand $(I - 2 m m^{\mathsf{T}} J)(I - 2 n n^{\mathsf{T}} J)$ and use $\operator
 
 In case 3 the line with the normal $J(m \times n)$ is perpendicular to both lines, and $\delta$ is the distance between them along it (@exr:hyb-ultraparallel-distance).
 
-::: proposition prop:hyb-distance-to-line (Distance to a line)
+::: proposition prop:hyb-distance-to-line (Distance to a line) {lean="none: this library has not stated it yet"}
 The distance $d$ from a point $p$ to the nearest point of $L_n$ satisfies $\sinh d = |\langle p, n \rangle|$.
 :::
 
@@ -50,7 +50,7 @@ This is smallest at $q' = q$, where $\cosh d = \sqrt{1 + s^2}$.
 
 ## Many parallels
 
-::: proposition prop:hyb-many-parallels (Many parallels)
+::: proposition prop:hyb-many-parallels (Many parallels) {lean="none: the proof is long and is left to a later pass"}
 Let $p$ lie at the distance $d > 0$ from a line $L$. Through $p$ pass exactly two lines that are limiting parallel to $L$, and infinitely many that are ultraparallel to $L$.
 :::
 
@@ -64,11 +64,11 @@ The line $\phi = 0$ is the perpendicular from $e_3$ to $L$. @fig:hyb-parallels d
 A point $p$ at the distance $0.9$ from a line $L$, drawn by the central projection. The perpendicular $d$ meets $L$ at a right angle. The two limiting parallels end at the ends of $L$ and leave $p$ at the angle $\Pi$ to the perpendicular. The grey lines between them are ultraparallel to $L$.
 :::
 
-::: definition def:hyb-angle-of-parallelism (Angle of parallelism)
+::: definition def:hyb-angle-of-parallelism (Angle of parallelism) {lean="none: the definition uses the distance from a point to a line, which this library has not defined yet"}
 Let $p$ lie at the distance $d > 0$ from a line $L$. The **angle of parallelism** $\Pi(d)$ is the angle at $p$ between the perpendicular to $L$ and a limiting parallel to $L$.
 :::
 
-::: theorem thm:hyb-angle-of-parallelism (Lobachevsky's formula)
+::: theorem thm:hyb-angle-of-parallelism (Lobachevsky's formula) {lean="none: the statement uses the angle of parallelism, which this library has not defined yet"}
 For each $d > 0$, $\sin \Pi(d) = 1 / \cosh d$. Equivalently, $\tan(\Pi(d) / 2) = e^{-d}$.
 :::
 
@@ -81,7 +81,7 @@ Lobachevsky found the second form in 1840 [@lobachevsky1840]. The angle tends to
 
 ## Independence of the parallel postulate
 
-::: theorem thm:hyb-independence (A Hilbert plane without Playfair's axiom)
+::: theorem thm:hyb-independence (A Hilbert plane without Playfair's axiom) {lean="none: the proof needs a check of each axiom of a Hilbert plane, and it is long"}
 Take the points and lines of $\mathbf{H}^2$. Let $y$ be between $x$ and $z$ when the three points are distinct and $d(x, y) + d(y, z) = d(x, z)$. Let segments be congruent when they have the same length, and angles when they have the same measure. This is a Hilbert plane in which Playfair's axiom fails.
 :::
 

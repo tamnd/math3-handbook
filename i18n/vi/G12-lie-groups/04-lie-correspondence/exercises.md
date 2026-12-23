@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/04-lie-correspondence/exercises.md
-source_hash: "6e299691"
+source_hash: "23e9257c"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Chứng minh trong Lean: một quaternion đơn vị $q$ thỏa mãn $qx\bar q =
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

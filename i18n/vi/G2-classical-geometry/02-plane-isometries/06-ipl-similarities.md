@@ -1,7 +1,7 @@
 ---
 title: Phép đồng dạng
 source: content/G2-classical-geometry/02-plane-isometries/06-ipl-similarities.md
-source_hash: "9562439c"
+source_hash: "5dd8ba20"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Một phép đồng dạng xoắn $f$ với tâm $c$, góc $30^\circ$ và tỉ s
 
 Các phép đồng dạng có một dạng ngắn gọn bằng số phức. Đồng nhất điểm $(x, y)$ với $z = x + iy$. Phép quay $R_\theta$ là phép nhân với $e^{i\theta}$, và phép phản xạ qua trục $x$ là phép lấy liên hợp $z \mapsto \overline{z}$.
 
-::: proposition prop:ipl-complex-form (Phép đồng dạng dưới dạng phức)
+::: proposition prop:ipl-complex-form (Phép đồng dạng dưới dạng phức) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các phép đồng dạng thuận là các ánh xạ $z \mapsto az + b$ với $a \ne 0$, và các phép đồng dạng nghịch là các ánh xạ $z \mapsto a\overline{z} + b$ với $a \ne 0$. Tỉ số là $|a|$, nên các phép đẳng cự là các ánh xạ với $|a| = 1$. Nếu $a \ne 1$, ánh xạ $z \mapsto az + b$ có điểm bất động $b/(1 - a)$.
 :::
 

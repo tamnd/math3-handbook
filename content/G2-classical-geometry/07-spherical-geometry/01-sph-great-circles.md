@@ -20,7 +20,7 @@ The points $x$ and $-x$ of $S^2$ are **antipodal points**. The point $-x$ is the
 
 If $x$ lies on a great circle, then $-x$ lies on it too, since $\langle n, -x \rangle = -\langle n, x \rangle$. So each great circle is a union of antipodal pairs.
 
-::: proposition prop:sph-great-circles-meet (Great circles and points)
+::: proposition prop:sph-great-circles-meet (Great circles and points) {lean="none: this library has not stated it yet"}
 1. Two distinct great circles meet in exactly two points, and these points are antipodal.
 2. Two points $x$ and $y$ of $S^2$ with $y \ne \pm x$ lie on exactly one great circle. Its pole is $(x \times y) / |x \times y|$.
 3. Two antipodal points lie on infinitely many great circles.

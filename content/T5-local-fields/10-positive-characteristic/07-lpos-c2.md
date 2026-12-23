@@ -42,7 +42,7 @@ So each quadratic form in three variables over $\mathbb{F}_q$ has a nontrivial z
 
 ## Laurent series over a finite field
 
-::: theorem thm:lpos-lang (Lang's theorem for Laurent series)
+::: theorem thm:lpos-lang (Lang's theorem for Laurent series) {lean="none: Mathlib has the Chevalley-Warning theorem, but not Lang's theorem for Laurent series fields"}
 The field $K = \mathbb{F}_q((t))$ is a $C_2$ field: each form of degree $d$ over $K$ in $n > d^2$ variables has a nontrivial zero in $K$.
 :::
 
@@ -80,7 +80,7 @@ has only the trivial zero in $\mathbb{F}_q((t))$. For $x^2 - uy^2$ is the norm o
 The same construction works for each local field and each degree $d$, with the norm form of the unramified extension of degree $d$ and with $1, \pi, \dots, \pi^{d - 1}$ as factors. For $\mathbb{Q}_p$ and $d = 3$ this is @exr:lpos-nine.
 :::
 
-::: corollary cor:lpos-five (Quadratic forms in five variables)
+::: corollary cor:lpos-five (Quadratic forms in five variables) {lean="none: the proof needs Lang's theorem, which Mathlib does not have"}
 Each quadratic form in at least five variables over $\mathbb{F}_q((t))$ has a nontrivial zero. This includes even $q$.
 :::
 

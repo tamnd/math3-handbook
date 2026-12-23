@@ -8,7 +8,7 @@ A linear map of $F^{n+1}$ is fixed by the images of $n + 1$ basis vectors. A pro
 A **projective frame** of $\mathbf{P}^n(F)$ is a list of $n + 2$ points such that any $n + 1$ of them are spanned by linearly independent vectors. In $\mathbf{P}^2(F)$ a frame is a list of four points, no three on a line. The standard frame is $[e_1], \dots, [e_{n+1}], [e_1 + \dots + e_{n+1}]$.
 :::
 
-::: theorem thm:pmap-frame (Frames fix projective maps)
+::: theorem thm:pmap-frame (Frames fix projective maps) {lean="none: the proof is long and is left to a later pass"}
 Let $P_1, \dots, P_{n+2}$ and $Q_1, \dots, Q_{n+2}$ be two projective frames of $\mathbf{P}^n(F)$. There is exactly one projective transformation $f$ with $f(P_i) = Q_i$ for all $i$.
 :::
 
@@ -36,7 +36,7 @@ The group $\mathrm{PGL}_3(F)$ acts on the ordered frames of $\mathbf{P}^2(F)$, a
 
 Over the real numbers, keeping lines is enough to be projective.
 
-::: theorem thm:pmap-fundamental (Fundamental theorem of real projective geometry)
+::: theorem thm:pmap-fundamental (Fundamental theorem of real projective geometry) {lean="none: the proof is long and is left to a later pass"}
 Every collineation of $\mathbb{RP}^2$ is a projective transformation.
 :::
 

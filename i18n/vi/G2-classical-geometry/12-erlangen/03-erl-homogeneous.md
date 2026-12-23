@@ -1,7 +1,7 @@
 ---
 title: Không gian thuần nhất
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "bd6cffe7"
+source_hash: "0dbc12c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Nhóm con ổn định $\mathrm{O}(2)$ của điểm gốc $o$ trong $\mathrm{E}
 
 Một hình học mêtric có khoảng cách của nó là một bất biến của các cặp điểm.
 
-::: proposition prop:erl-invariants-pairs (Bất biến của cặp điểm và của bốn điểm)
+::: proposition prop:erl-invariants-pairs (Bất biến của cặp điểm và của bốn điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Trong mỗi hình học $\mathrm{E}^2$, $S^2$ và $\mathbf{H}^2$, hai cặp điểm $(x, y)$ và $(x', y')$ bằng nhau khi và chỉ khi $d(x, y) = d(x', y')$.
 2. Trong $\mathbb{RP}^2$ với $\mathrm{PGL}_3(\mathbb{R})$, hai cặp bất kỳ gồm các điểm phân biệt đều bằng nhau. Hai danh sách $(A, B, C, D)$ và $(A', B', C', D')$, mỗi danh sách gồm bốn điểm phân biệt nằm trên một đường thẳng, bằng nhau khi và chỉ khi $(A, B; C, D) = (A', B'; C', D')$.
 :::

@@ -6,7 +6,7 @@ title: Complete fields with an archimedean absolute value
 
 How much of the triangle inequality do we need? The next lemma has the answer.
 
-::: lemma lem:labs-factor-two (The factor two)
+::: lemma lem:labs-factor-two (The factor two) {lean="none: the proof is long and is left to a later pass"}
 Let $K$ be a field, and let $x \mapsto \lvert x \rvert$ be a function from $K$ to the real numbers $\geq 0$ with $\lvert x \rvert = 0$ exactly for $x = 0$, with $\lvert xy \rvert = \lvert x \rvert \lvert y \rvert$, and with
 $$ \lvert x + y \rvert \leq 2\max(\lvert x \rvert, \lvert y \rvert) $$ {#eq:labs-factor-two}
 for all $x, y \in K$. Then $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$ for all $x, y$. So the function is an absolute value.
@@ -24,7 +24,7 @@ Conversely, every absolute value satisfies @eq:labs-factor-two. So a function wi
 
 ## Ostrowski's second theorem
 
-::: theorem thm:labs-archimedean (Ostrowski's theorem on complete fields)
+::: theorem thm:labs-archimedean (Ostrowski's theorem on complete fields) {lean="none: Mathlib has Ostrowski's theorem only for normed fields that are algebras over the real numbers"}
 Let $K$ be a complete valued field with an archimedean absolute value. Then there are an isomorphism of fields $\sigma$ from $K$ onto $\mathbb{R}$ or onto $\mathbb{C}$ and a number $s$ with $0 < s \leq 1$ such that
 $$ \lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s \quad \text{for all } x \in K . $$ {#eq:labs-archimedean}
 :::
@@ -63,7 +63,7 @@ For $n \to \infty$ the right side converges to $1$. So $f(z_1) \leq m$, a contra
 
 So a complete archimedean field cannot be larger than $\mathbb{C}$. For example, no absolute value on $\mathbb{C}(t)$ extends the usual one of $\mathbb{C}$. By Step 3 its completion would be algebraic over $\mathbb{R}$, but $t$ is transcendental.
 
-::: corollary cor:labs-archimedean-embedding (Archimedean places are embeddings)
+::: corollary cor:labs-archimedean-embedding (Archimedean places are embeddings) {lean="none: the proof needs Ostrowski's theorem on complete fields, which Mathlib does not have"}
 Let $\lvert x \rvert$ be an archimedean absolute value on a field $K$. Then there are an embedding $\sigma \colon K \to \mathbb{C}$ and $s$ with $0 < s \leq 1$ such that $\lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s$ for all $x \in K$.
 :::
 

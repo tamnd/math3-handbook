@@ -1,0 +1,12 @@
+key: friedmanornstein1970
+type: article
+authors: [Nathaniel A. Friedman, Donald S. Ornstein]
+title: On isomorphism of weak Bernoulli transformations
+journal: Advances in Mathematics
+volume: 5
+number: 3
+year: 1970
+pages: 365-394
+doi: 10.1016/0001-8708(70)90010-1
+open: false
+note: Shows that weak Bernoulli transformations are isomorphic to Bernoulli shifts. Mixing Markov shifts are an example.

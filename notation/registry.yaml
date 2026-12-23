@@ -422,6 +422,8 @@ symbols:
         meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
       - scope: G12/08-maximal-tori
         meaning: 'the normalizer of a subgroup, as N(T)'
+      - scope: D7/01-turan-stability
+        meaning: the neighborhood of a vertex v, the set of its neighbors
       - scope: G12/10-compact-classification
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
   - latex: '. + .'
@@ -1651,6 +1653,9 @@ symbols:
     meaning: the power set of a set, the set of its subsets
     concept: power-set
     volume: F1
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the Pinsker algebra of a system, as \mathcal{P}(T)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -2723,6 +2728,8 @@ symbols:
         meaning: the permutation character of an action of G on a finite set, pi(g) the number of points that g fixes
       - scope: P4/02-countable-chains
         meaning: a stationary law
+      - scope: N16/10-ergodic-decomposition
+        meaning: 'the factor map of a system to its factor'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3039,6 +3046,8 @@ symbols:
         meaning: the Tate module T_l(E) of an elliptic curve E at a prime l, the inverse limit of the groups E[l^k]
       - scope: N8
         meaning: the de la Vallee Poussin kernel T_N(t) = 2F_{2N+1}(t) - F_N(t)
+      - scope: D7/01-turan-stability
+        meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -3335,6 +3344,8 @@ symbols:
         meaning: 'the element X * Y of a Lie algebra with exp(X * Y) = exp X exp Y, given by the series of Baker, Campbell and Hausdorff'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the convolution of two functions on a compact group, as f * h'
+      - scope: N16
+        meaning: 'the convolution over a factor of a kernel H and a function f, the integral of H(x, x'') f(x'') for the conditional measure at x'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -4161,6 +4172,9 @@ symbols:
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
     volume: A2
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the set of the ergodic joinings of two measures, as J_e(\mu, \nu)'
   # A3 Groups, Chapter 1
   - latex: '\mathbb{Z}/n'
     meaning: the integers modulo n under addition
@@ -4400,6 +4414,8 @@ symbols:
         meaning: the energy whose critical points are the solutions of the equation with the power p - 1, as J(w)
       - scope: T5/03-hensels-lemma
         meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the set of the joinings of two measures, as J(\mu, \nu)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -4734,6 +4750,8 @@ symbols:
         scope: P3/05-weak-convergence
       - scope: P4/02-countable-chains
         meaning: the mean of a function under the stationary law
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the Turán density of a k-uniform hypergraph H, the limit of ex(n, H) / binom(n, k)
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -5120,6 +5138,8 @@ symbols:
         meaning: the t distribution t(k) with k degrees of freedom
       - scope: A8/09-young-tableaux
         meaning: the number t(i, j) in the box (i, j) of a tableau t
+      - scope: D7/01-turan-stability
+        meaning: the number of triangles that contain the vertex v, as t(v)
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -5166,6 +5186,8 @@ symbols:
     local:
       - scope: F5/03-primitive-recursion
         meaning: the exponent ex(p, x) of a prime p in x, the largest e such that p^e divides x
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the largest number of edges of a k-uniform hypergraph on n vertices with no copy of the hypergraph H
   - latex: 't_{.}(.)'
     meaning: the number t_r(n) of edges of the Turán graph T_r(n)
     concept: turan-graph
@@ -5203,6 +5225,8 @@ symbols:
         meaning: the least positive eigenvalue of -\Delta on a compact Riemannian manifold, as \lambda_1
       - scope: G12/12-lattices
         meaning: 'the invariant probability measure on the space X_n of lattices, as lambda_1'
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the joining on the graph of a factor map \varphi, as \lambda_\varphi'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5236,6 +5260,8 @@ symbols:
         meaning: the scheme of n-th roots of unity, as mu_n
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the law of a random walk on a compact group after n steps, as mu_n, or the Haar measure of total mass 1, as mu_G'
+      - scope: N16
+        meaning: 'the conditional measure of a sigma-algebra at the point x, as \mu_x, and of a factor at its point y, as \mu_y'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5318,6 +5344,8 @@ symbols:
         meaning: 'the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)'
       - scope: T5/11-hilbert-symbol
         meaning: the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)
+      - scope: D7/01-turan-stability
+        meaning: 'the number of edges of a graph G, as e(G), and of edges inside a vertex set, as e(V_i)'
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -8276,6 +8304,15 @@ symbols:
     meaning: the smooth map f is transverse to the submanifold Z
     concept: transverse-maps
     volume: G4
+  # G9 Differential Topology, Chapter 3
+  - latex: 'I_2(., .)'
+    meaning: the intersection number modulo 2 of a map f with a submanifold Z, as I_2(f, Z), or of two maps
+    concept: mod-2-intersection-number
+    volume: G9
+  - latex: 'W_2(., .)'
+    meaning: the winding number modulo 2 of a map f around a point y, as W_2(f, y)
+    concept: mod-2-winding-number
+    volume: G9
   # N6 Measure, Chapter 5
   - latex: '\int . \, d\mu'
     meaning: the integral of a function with respect to a measure mu
@@ -9748,6 +9785,9 @@ symbols:
     meaning: the product f . g of two paths, f followed by g
     concept: path-homotopy
     volume: G5
+    local:
+      - scope: G9/03-intersection-mod-2
+        meaning: the intersection number modulo 2 of two submanifolds, as S . Z
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -9974,6 +10014,8 @@ symbols:
     local:
       - scope: N16/06-continued-fraction-digits
         meaning: 'the number of digits of the continued fraction of x that n decimals of x fix, as d_n(x)'
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the least mean share of differing places over the couplings of two laws of blocks of length n, as d_n(\mu, \nu)'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
@@ -10322,6 +10364,9 @@ symbols:
   - latex: '\bar d(.)'
     meaning: the largest distance between the laws from two starts
     volume: P4
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the d-bar distance of two invariant measures of a shift, as \bar d(\mu, \nu)'
   - latex: 'a(n, r)'
     meaning: the number of orders of n cards with r rising sequences
     concept: riffle-shuffle
@@ -10339,6 +10384,9 @@ symbols:
   - latex: '\mathcal{E}(.)'
     meaning: half the mean squared change of f in one stationary step
     volume: P4
+    local:
+      - scope: N16/10-ergodic-decomposition
+        meaning: 'the ergodic probability measures of a measurable map T of a standard space X, as \mathcal{E}(X, T)'
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
@@ -10510,6 +10558,8 @@ symbols:
         meaning: the constant sheaf of the function field of an integral scheme
       - scope: N16/07-spectral-theory
         meaning: 'the σ-algebra of the Kronecker factor of a system'
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the σ-algebra in the definition of a Kolmogorov automorphism'
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -10666,6 +10716,9 @@ symbols:
     meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
     concept: harmonic-differential
     volume: G6
+    local:
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the blow-up of a hypergraph H, with each vertex replaced by t copies of itself, as \mathcal{H}(t)
   - latex: 'E^\star'
     meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
     concept: square-integrable-form
@@ -11859,6 +11912,9 @@ symbols:
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the probability that a bracket has no partner within n places, 2^{-n} times the middle binomial coefficient of n'
   - latex: 'Q_t'
     meaning: a regenerative process, or the number in a system at the time t
     concept: regenerative-process
@@ -11871,6 +11927,8 @@ symbols:
     local:
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the span of the matrix coefficients of a representation V of a compact group, as M(V)'
+      - scope: N16/10-ergodic-decomposition
+        meaning: 'the probability measures on a standard space X, as \mathcal{M}(X)'
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -14294,6 +14352,11 @@ symbols:
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
+  # D7 Extremal Combinatorics
+  # Chapter 1 Stability and the removal of edges
+  - latex: 'k_{.}(.)'
+    meaning: 'the number of complete subgraphs on s vertices of a graph G, as k_s(G)'
+    volume: D7
   # N16 Ergodic Theory, Chapter 7
   - latex: 'G_\Lambda'
     meaning: 'the compact group of the homomorphisms of a countable group \Lambda of eigenvalues to the circle'
@@ -14373,3 +14436,31 @@ symbols:
   - latex: 'r_{ij}(.)'
     meaning: 'the rank of the corner of a matrix with the rows i, ..., n and the columns 1, ..., j'
     volume: G12
+  # D7 Extremal Combinatorics, Chapter 2
+  - latex: 'K_{.}^{(.)}'
+    meaning: 'the complete k-uniform hypergraph on s vertices, as K_s^{(k)}'
+    volume: D7
+  - latex: 'K_{.}(.)'
+    meaning: 'the complete multipartite graph with r + 1 parts of size t, as K_{r+1}(t)'
+    concept: complete-multipartite-graph
+    volume: D7
+  - latex: 'K^{(.)}(.)'
+    meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
+    concept: complete-partite-hypergraph
+    volume: D7
+  # N16 Ergodic Theory, Chapter 9
+  - latex: '\widehat{\mathcal{B}}'
+    meaning: 'the measure algebra of a system, the classes [B] of the measurable sets up to null sets'
+    concept: isomorphism-of-systems
+    volume: N16
+  # N16 Ergodic Theory, Chapter 10
+  - latex: '\mathcal{Y}'
+    meaning: 'a sigma-algebra in the sigma-algebra of a system, often the one of a factor'
+    volume: N16
+  - latex: '\mu \times_{\mathcal{Y}} \mu'
+    meaning: 'the relatively independent joining of a system with itself over the sigma-algebra Y of a factor'
+    concept: relatively-independent-joining
+    volume: N16
+  - latex: 'X \times_Y X'
+    meaning: 'the pairs of points of X on the same fiber of a factor map to Y'
+    volume: N16

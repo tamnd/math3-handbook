@@ -1,7 +1,7 @@
 ---
 title: Lưới phẳng và giới hạn tinh thể học
 source: content/G2-classical-geometry/04-wallpaper-groups/03-wpg-lattices.md
-source_hash: "27775962"
+source_hash: "2d8d5ad8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một **cơ sở rút gọn** của một lưới phẳng là một cơ sở $\m
 
 Cơ sở $(1, 1)$, $(1, -1)$ của lưới bàn cờ là rút gọn. Cơ sở $(1, 0)$, $(1, 1)$ của $\mathbb{Z}^2$ thì không, vì $2 (1, 0) \cdot (1, 1) = 2 > 1$.
 
-::: proposition prop:wpg-reduced-basis (Các cơ sở rút gọn)
+::: proposition prop:wpg-reduced-basis (Các cơ sở rút gọn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Mỗi lưới phẳng có một cơ sở rút gọn.
 2. Cho $\mathbf{u}, \mathbf{v}$ là một cơ sở rút gọn. Khi đó $\mathbf{u}$ là một vectơ khác không ngắn nhất của $\Lambda$, và $\mathbf{v}$ là một vectơ ngắn nhất của $\Lambda$ không nằm trên đường thẳng $\mathbb{R}\mathbf{u}$. Các vectơ của $\Lambda$ nằm ngoài đường thẳng này có độ dài $\lVert \mathbf{v} \rVert$ là $\pm\mathbf{v}$, cùng với $\pm(\mathbf{v} - \varepsilon\mathbf{u})$ nếu $2\mathbf{u} \cdot \mathbf{v} = \varepsilon \lVert \mathbf{u} \rVert^2$ với $\varepsilon = \pm 1$.
 :::
@@ -43,7 +43,7 @@ Lấy $\mathbf{u} = (5, 3)$ và $\mathbf{v} = (8, 5)$. Khi đó $\mathbf{u} \cdo
 
 Một cơ sở rút gọn cho ta biết nhóm của lưới. @fig:wpg-lattices cho thấy năm trường hợp.
 
-::: theorem thm:wpg-five-lattices (Năm kiểu lưới phẳng)
+::: theorem thm:wpg-five-lattices (Năm kiểu lưới phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathbf{u}, \mathbf{v}$ là một cơ sở rút gọn của một lưới phẳng $\Lambda$. Khi đó $H(\Lambda)$ được cho bởi bảng.
 
 | Kiểu | Cơ sở rút gọn | $H(\Lambda)$ |
@@ -71,7 +71,7 @@ Giả sử $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$. Nếu $2\mathb
 Năm kiểu lưới phẳng. Trong mỗi hình, hai mũi tên chỉ một cơ sở rút gọn, và hình bình hành tô bóng là ô mà nó sinh ra.
 :::
 
-::: definition def:wpg-lattice-type (Kiểu lưới)
+::: definition def:wpg-lattice-type (Kiểu lưới) {lean="none: định nghĩa dùng nhóm đối xứng của một lưới, mà thư viện này chưa định nghĩa"}
 Một lưới phẳng $\Lambda$ là xiên nếu $H(\Lambda) = C_2$, vuông nếu $H(\Lambda) = D_4$ và lục giác nếu $H(\Lambda) = D_6$. Nếu $H(\Lambda) = D_2$, nó là chữ nhật khi nó có một cơ sở gồm các vectơ nằm trên hai gương của $H(\Lambda)$, và chữ nhật tâm khi nó không có cơ sở như vậy. Đây là năm **kiểu lưới**.
 :::
 
@@ -79,7 +79,7 @@ Một lưới phẳng $\Lambda$ là xiên nếu $H(\Lambda) = C_2$, vuông nếu
 
 Bây giờ đến giới hạn chính, **giới hạn tinh thể học**. Một ngũ giác đều có một phép quay cấp $5$, nhưng không lưới nào có.
 
-::: theorem thm:wpg-crystallographic (Giới hạn tinh thể học)
+::: theorem thm:wpg-crystallographic (Giới hạn tinh thể học) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nếu một ma trận quay $R_\theta$ biến một lưới phẳng $\Lambda$ thành chính nó thì cấp của $R_\theta$ là $1$, $2$, $3$, $4$ hoặc $6$.
 :::
 

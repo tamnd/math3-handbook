@@ -6,7 +6,7 @@ In this section $K = \mathbb{F}_q((t))$ with $q = p^f$. For $n$ prime to $p$ the
 
 ## The inseparable extension
 
-::: proposition prop:lpos-inseparable (One inseparable extension)
+::: proposition prop:lpos-inseparable (One inseparable extension) {lean="none: the proof is long and is left to a later pass"}
 The field $K$ has exactly one inseparable extension of degree $p$ in $\bar K$. It is $K(\sqrt[p]t) = \mathbb{F}_q((\sqrt[p]t))$, and it consists of the $p$-th roots of all elements of $K$.
 :::
 
@@ -26,7 +26,7 @@ We fix an element $c_0 \in \mathbb{F}_q$ with $\operatorname{Tr}_{\mathbb{F}_q/\
 $$ a = jc_0 + \sum_{m > 0,\ p \nmid m} a_mt^{-m} , \qquad 0 \leq j < p , \quad a_m \in \mathbb{F}_q , $$ {#eq:lpos-reduced}
 with finitely many $a_m \neq 0$.
 
-::: theorem thm:lpos-artin-schreier (Cyclic extensions of degree $p$)
+::: theorem thm:lpos-artin-schreier (Cyclic extensions of degree $p$) {lean="none: Mathlib has no Artin-Schreier theory for Laurent series fields"}
 Let $K = \mathbb{F}_q((t))$.
 
 1. Each class of $K/\wp(K)$ contains exactly one reduced element.
@@ -65,7 +65,7 @@ The reduction of $a = t^{-6} + t^{-4} + t^{-1} + 1$ over $\mathbb{F}_2$. In each
 The order of the pole of $a$ is the break only if it is prime to $p$. For $a = t^{-p^2}$ the reduced element is $t^{-1}$, and the break is $1$. Over a residue field that is not perfect, the coefficient $a_{-pm}$ may have no $p$-th root. Then the reduction stops earlier, and the theorem is false.
 :::
 
-::: corollary cor:lpos-infinitely-many (Infinitely many extensions)
+::: corollary cor:lpos-infinitely-many (Infinitely many extensions) {lean="none: the proof needs the classification of Artin-Schreier extensions, which this library has not stated yet"}
 The field $K$ has infinitely many cyclic extensions of degree $p$ in $\bar K$. For each $m \geq 1$ with $p \nmid m$ there is one with the break $m$.
 :::
 

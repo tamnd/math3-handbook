@@ -20,7 +20,7 @@ In this picture the line $z = 0$ is the boundary circle, in which opposite point
 
 In $\mathbb{R}^2$ a line cuts the plane into two sides. In $\mathbb{RP}^2$ it does not.
 
-::: proposition prop:rpp-line-not-separating (A line does not separate the projective plane)
+::: proposition prop:rpp-line-not-separating (A line does not separate the projective plane) {lean="none: the proof needs paths in the real projective plane, and it is long"}
 Let $\ell$ be a line of $\mathbb{RP}^2$. Any two points not on $\ell$ are joined by a path in $\mathbb{RP}^2$ that does not meet $\ell$.
 :::
 

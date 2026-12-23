@@ -1,14 +1,14 @@
 ---
 title: Phép hợp và phép liên hợp
 source: content/G2-classical-geometry/02-plane-isometries/05-ipl-composition.md
-source_hash: "4043a1b2"
+source_hash: "e5afd1ba"
 translator: agent
 reviewed_by: ""
 ---
 
 Sự tự do trong @prop:ipl-two-reflections biến các tích của phép đẳng cự thành một trò chơi với các đường thẳng. Ví dụ đầu tiên là tích của hai phép quay quanh hai điểm khác nhau.
 
-::: proposition prop:ipl-rotation-product (Tích của hai phép quay)
+::: proposition prop:ipl-rotation-product (Tích của hai phép quay) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P \ne Q$, và cho $\alpha$ và $\beta$ là các góc nằm ngặt giữa $0$ và $2\pi$.
 
 1. Nếu $\alpha + \beta$ khác $2\pi$ thì $\rho_{Q, \beta} \rho_{P, \alpha}$ là phép quay một góc $\alpha + \beta$ quanh một điểm $R$. Nếu $\alpha + \beta < 2\pi$ thì $R$ là đỉnh thứ ba của một tam giác $PQR$ có các góc tại $P$ và tại $Q$ là $\alpha/2$ và $\beta/2$.
@@ -27,7 +27,7 @@ Tích của hai phép quay. Đường thẳng $m$ qua $P$ tạo góc $\alpha/2$ 
 
 Tiếp theo ta lấy liên hợp. Trong một nhóm, liên hợp của $h$ bởi $g$ là $g h g^{-1}$. Với các phép đẳng cự, đó là ánh xạ $h$ nhìn qua $g$: nó làm tại $g(P)$ điều mà $h$ làm tại $P$.
 
-::: proposition prop:ipl-conjugation (Liên hợp của các phép đẳng cự)
+::: proposition prop:ipl-conjugation (Liên hợp của các phép đẳng cự) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $g(x) = Ax + b$ là một phép đẳng cự.
 
 1. $g \tau_{\mathbf{v}} g^{-1} = \tau_{A\mathbf{v}}$.
@@ -51,7 +51,7 @@ Mệnh đề này cho ta [[conjugacy-class|các lớp liên hợp]] của $E(2)$
 Bây giờ ta tìm các nhóm con hữu hạn của $E(2)$. Một hình bị chặn, như một bông hoa hay mặt bằng của một tòa nhà, có một nhóm đối xứng không chứa phép tịnh tiến nào, và thường thì nhóm đó hữu hạn. Mỗi điểm là trọng tâm của hữu hạn điểm, và các phép đẳng cự giữ nguyên trọng tâm, vì chúng là afin: với các trọng số $\lambda_i$ có tổng bằng $1$,
 $$g\Big(\sum_i \lambda_i x_i\Big) = A \sum_i \lambda_i x_i + b = \sum_i \lambda_i (A x_i + b) = \sum_i \lambda_i\, g(x_i).$$
 
-::: theorem thm:ipl-leonardo (Các nhóm hữu hạn các phép đẳng cự)
+::: theorem thm:ipl-leonardo (Các nhóm hữu hạn các phép đẳng cự) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ là một nhóm con hữu hạn của $E(2)$ có $n$ phần tử. Khi đó mọi phần tử của $G$ giữ nguyên một điểm $c$, và một trong hai điều sau xảy ra:
 
 1. $G$ là nhóm cyclic gồm các phép quay quanh $c$ một góc là bội của $2\pi/n$;

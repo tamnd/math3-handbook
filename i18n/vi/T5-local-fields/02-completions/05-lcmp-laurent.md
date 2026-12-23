@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Laurent hình thức"
 source: content/T5-local-fields/02-completions/05-lcmp-laurent.md
-source_hash: "6e0a58b0"
+source_hash: "bff7fa79"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vậy $K$ chứa trường $\mathbb{F}_3(\iota) = \mathbb{F}_9$. Chín phần t�
 
 Các chữ số của một số hữu tỉ là tuần hoàn kể từ một vị trí nào đó (@prop:padl-periodic). Với các chuỗi trên một trường hữu hạn, điều tương tự cũng đúng, và chứng minh ngắn hơn.
 
-::: proposition prop:lcmp-rational (Các chuỗi hữu tỉ)
+::: proposition prop:lcmp-rational (Các chuỗi hữu tỉ) {lean="none: Mathlib không có tiêu chuẩn cho chuỗi lũy thừa hữu tỉ qua các hệ thức truy hồi tuyến tính"}
 Cho $k$ là một trường và $x = \sum_{i \geq 0} a_it^i \in k[[t]]$.
 
 1. $x \in k(t)$ khi và chỉ khi có $d \geq 1$, $c_1, \ldots, c_d \in k$ và $N \geq d$ với

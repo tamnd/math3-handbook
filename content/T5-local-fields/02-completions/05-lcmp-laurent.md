@@ -42,7 +42,7 @@ So $K$ contains the field $\mathbb{F}_3(\iota) = \mathbb{F}_9$. Its nine element
 
 A rational number has digits that are periodic from some place on (@prop:padl-periodic). For series over a finite field the same holds, and the proof is shorter.
 
-::: proposition prop:lcmp-rational (Rational series)
+::: proposition prop:lcmp-rational (Rational series) {lean="none: Mathlib has no criterion for rational power series by linear recurrences"}
 Let $k$ be a field and $x = \sum_{i \geq 0} a_it^i \in k[[t]]$.
 
 1. $x \in k(t)$ exactly when there are $d \geq 1$, $c_1, \ldots, c_d \in k$ and $N \geq d$ with

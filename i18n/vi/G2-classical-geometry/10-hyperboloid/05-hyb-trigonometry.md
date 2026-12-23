@@ -1,7 +1,7 @@
 ---
 title: Lượng giác
 source: content/G2-classical-geometry/10-hyperboloid/05-hyb-trigonometry.md
-source_hash: "735c786b"
+source_hash: "a83d9b17"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **tam giác hyperbolic** gồm ba điểm $A$, $B$, $C$ của $\mathbf{H}^
 
 Mỗi góc nằm trong $(0, \pi)$, và bất đẳng thức tam giác là ngặt. Trong các chứng minh, ta viết $x = \cosh a$, $y = \cosh b$ và $z = \cosh c$.
 
-::: theorem thm:hyb-law-cosines (Định lý côsin)
+::: theorem thm:hyb-law-cosines (Định lý côsin) {lean="none: chứng minh cần bất đẳng thức tam giác hyperbolic, mà thư viện này chưa phát biểu"}
 Trong một tam giác hyperbolic, $\cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamma$.
 :::
 
@@ -24,11 +24,11 @@ Trong một tam giác hyperbolic, $\cosh c = \cosh a \cosh b - \sinh a \sinh b \
 
 Thay $a$ và $b$ bằng $i a$ và $i b$. Vì $\cosh(i a) = \cos a$ và $\sinh(i a) = i \sin a$, định lý trở thành định lý cầu của @thm:sph-law-cosines. Mặt phẳng hyperbolic giống như một mặt cầu có bán kính ảo. Với $\gamma = \pi / 2$, ta được sự kiện tiếp theo.
 
-::: theorem thm:hyb-pythagoras (Tam giác vuông)
+::: theorem thm:hyb-pythagoras (Tam giác vuông) {lean="none: chứng minh cần định lý côsin hyperbolic, mà thư viện này chưa phát biểu"}
 Nếu $\gamma = \pi / 2$, thì $\cosh c = \cosh a \cosh b$.
 :::
 
-::: theorem thm:hyb-law-sines (Định lý sin)
+::: theorem thm:hyb-law-sines (Định lý sin) {lean="none: chứng minh cần định lý côsin hyperbolic, mà thư viện này chưa phát biểu"}
 Trong một tam giác hyperbolic,
 $$\frac{\sin \alpha}{\sinh a} = \frac{\sin \beta}{\sinh b} = \frac{\sin \gamma}{\sinh c}.$$
 :::
@@ -39,7 +39,7 @@ $$\sin^2 \gamma = \frac{(x^2 - 1)(y^2 - 1) - (x y - z)^2}{\sinh^2 a \sinh^2 b} =
 Vậy $\sin^2 \gamma / \sinh^2 c = \Delta / (\sinh^2 a \sinh^2 b \sinh^2 c)$, đối xứng theo $a$, $b$, $c$.
 :::
 
-::: theorem thm:hyb-dual-law-cosines (Định lý côsin cho các góc)
+::: theorem thm:hyb-dual-law-cosines (Định lý côsin cho các góc) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trong một tam giác hyperbolic, $\cos \gamma = -\cos \alpha \cos \beta + \sin \alpha \sin \beta \cosh c$.
 :::
 
@@ -53,7 +53,7 @@ và cả hai vế khai triển thành $x y z^2 - x y + z - z^3$.
 
 Với tam giác vuông có hai cạnh góc vuông bằng $1$ và $1$, $\cosh c = \cosh^2 1$ và $c \approx 1.513$, trong khi giá trị Euclid là $\sqrt{2} \approx 1.414$. Các tam giác nhỏ gần như Euclid, như trên mặt cầu (@prop:sph-small-triangles), nhưng cạnh thứ ba dài hơn.
 
-::: theorem thm:hyb-angle-sum (Tổng các góc)
+::: theorem thm:hyb-angle-sum (Tổng các góc) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các góc của một tam giác hyperbolic thỏa $\alpha + \beta + \gamma < \pi$.
 :::
 

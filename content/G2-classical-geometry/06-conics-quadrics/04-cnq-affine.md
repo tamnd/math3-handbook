@@ -6,7 +6,7 @@ An affine map can stretch the plane in one direction. So it turns a circle into 
 
 The factor $\lambda$ in "$q$ up to a factor" can be negative, and $q \mapsto -q$ swaps $n_+$ and $n_-$ in both signatures. So we normalise: we choose the sign of $q$ so that $A$ has $n_+ \ge n_-$, and so that $\hat A$ has $n_+ \ge n_-$ when $A$ has $n_+ = n_-$. The two signatures with this choice of sign form the signature pair of $q$. By @eq:cnq-change and @thm:form-sylvester, an affine change of coordinates does not change it.
 
-::: theorem thm:cnq-affine-classification (Affine classification of conics)
+::: theorem thm:cnq-affine-classification (Affine classification of conics) {lean="none: the proof is long and is left to a later pass"}
 For each conic there is an affine map that moves it, after a nonzero factor, to exactly one of the nine conics in the table. Two conics are moved to the same conic exactly when they have the same signature pair.
 
 | Normal form | Name | Signature of $A$ | Signature of $\hat A$ |
@@ -32,7 +32,7 @@ The type of a conic is easy to find from the determinants. If $\det A > 0$, the 
 
 ## Ellipses are images of a circle
 
-::: corollary cor:cnq-ellipse-image-circle (Ellipses as affine circles)
+::: corollary cor:cnq-ellipse-image-circle (Ellipses as affine circles) {lean="none: the proof needs the affine classification of conics, which this library has not stated yet"}
 Every ellipse is the image of the unit circle under an affine map. Every hyperbola is the image of the hyperbola $xy = 1$, and every parabola is the image of the parabola $y = x^2$.
 :::
 

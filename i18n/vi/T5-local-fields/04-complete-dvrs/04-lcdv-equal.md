@@ -1,7 +1,7 @@
 ---
 title: "Đặc số bằng nhau"
 source: content/T5-local-fields/04-complete-dvrs/04-lcdv-equal.md
-source_hash: "f4ca3874"
+source_hash: "c6294723"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nếu $K$ có đặc số $p > 0$ thì $p = 0$ trong $\mathcal{O}_K$ và trong $
 
 Trong đặc số hỗn hợp, không có trường $k_0 \subset \mathcal{O}_K$ nào có thể đại diện cho $k$. Một trường $k_0$ như vậy sẽ chứa $\mathbb{Q}$, nhưng $\frac1p \notin \mathcal{O}_K$. Trong đặc số bằng nhau thì có một trường như thế.
 
-::: theorem thm:lcdv-equal-characteristic (Đặc số bằng nhau)
+::: theorem thm:lcdv-equal-characteristic (Đặc số bằng nhau) {lean="none: Mathlib không có trường hệ số của các vành định giá rời rạc đầy đủ"}
 Cho $K$ và $k$ có cùng đặc số, và giả sử $k$ hoàn chỉnh.
 
 1. Vành $\mathcal{O}_K$ chứa một trường $k_0$ mà phép rút gọn ánh xạ đẳng cấu lên $k$.
