@@ -43,4 +43,4 @@ def draw(c):
     c.label((8, 8 * lg(3)), "3^n", pos="above left", size="footnotesize")
     c.label((9.95, lg(BOUND[10])), "3M(n)", pos="below", color="accent", size="footnotesize", gap=6)
     c.label((9, 9 * lg(2)), "2^n", pos="below right", color="muted", size="footnotesize")
-    c.label((6, lg(112)), "112", pos="below right", size="footnotesize")
+    c.label((6, lg(112)), "112", pos="above", size="footnotesize")

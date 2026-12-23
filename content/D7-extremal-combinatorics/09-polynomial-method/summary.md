@@ -18,7 +18,6 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $c(n)$ | the largest number of points of a cap set in $\mathbb{F}_3^n$ | @sec:capm-opening |
-| $\deg f$ | the total degree of the polynomial $f$ | @sec:capm-nullstellensatz |
 | $w_S(a)$ | the weight of the point $a$ of the finite set $S$ | @sec:capm-nullstellensatz |
 | $F^A$ | the vector space of all functions from $A$ to $F$ | @sec:capm-slice-rank |
 | $T(x, y, z)$ | the polynomial that sees lines, or sunflowers | @sec:capm-cap-sets |

@@ -3144,6 +3144,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: D7/09-polynomial-method
+        meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
       - scope: P8/09-vc-dimension
         meaning: 'the number of subsets that half-planes cut out of N points in general position, as c(N)'
       - scope: N12/07-perturbation-theory
@@ -4563,6 +4565,8 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
+      - scope: D7/09-polynomial-method
+        meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
       - scope: N12/07-perturbation-theory
         meaning: an analytic family of operators of type (A), as T(beta)
       - scope: G7/05-tangent-spaces-of-varieties
@@ -6060,8 +6064,6 @@ symbols:
         meaning: 'a maximal torus of a compact Lie group'
       - scope: N12/10-schrodinger-operators
         meaning: the kinetic energy of an eigenvector psi, the square of the norm of grad psi
-      - scope: D7/09-polynomial-method
-        meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -15304,10 +15306,6 @@ symbols:
     meaning: 'the link of the set S in the family F: the sets A minus S for the members A that contain S'
     volume: D7
   # D7 Extremal Combinatorics, Chapter 9
-  - latex: 'c(.)'
-    meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
-    concept: cap-set
-    volume: D7
   - latex: 'w_{.}(.)'
     meaning: 'the weight of the element a of a finite set S in a field: the product of 1/(a - b) for b in S different from a, as w_S(a)'
     concept: combinatorial-nullstellensatz

@@ -53,7 +53,7 @@ To use the theorem we look for a polynomial $f$ which is 0 on the whole grid if 
 How many planes cover the eight vertices of a cube in $\mathbb{R}^3$? Two are enough, $x_1 = 0$ and $x_1 = 1$. Now let the planes cover seven vertices and miss the last one. @fig:capm-cube shows two ways with three planes.
 
 ::: figure fig:capm-cube {fig=d7-capm-cube width=1}
-Three planes that cover all vertices of the cube but the origin. Left: $x_1 = 1$, $x_2 = 1$ and $x_3 = 1$. Right: $x_1 + x_2 + x_3 = k$ for $k = 1, 2, 3$. The picture shows a small piece of the plane for $k = 3$.
+Three planes that cover all vertices of the cube but the origin. (a) $x_1 = 1$, $x_2 = 1$ and $x_3 = 1$. (b) $x_1 + x_2 + x_3 = k$ for $k = 1, 2, 3$. The picture shows a small piece of the plane for $k = 3$.
 :::
 
 ::: theorem thm:capm-cube-cover (Alon and Füredi)

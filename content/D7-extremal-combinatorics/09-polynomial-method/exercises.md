@@ -107,7 +107,7 @@ Let $q_1, \dots, q_r$ be powers of the same prime $p$ with $q_i \ge 2$, let $G =
 :::
 
 ::: exercise exr:capm-dimension-four {level=4 source=davismaclagan2003}
-Show that a cap in $\mathbb{F}_3^4$ has at most 20 points. Suppose that $A$ is a cap with 21 points. For each of the 40 classes of three parallel hyperplanes let $P$ be the number of pairs, and $T$ the number of triples, of points of $A$ that lie in a common hyperplane of the class.
+Show that a cap in $\mathbb{F}_3^4$ has at most 20 points. Suppose that $A$ is a cap with 21 points. The space has 40 classes of three parallel hyperplanes. For each class let $P$ be the number of pairs of points of $A$ in a common hyperplane of the class, and $T$ the number of triples.
 
 1. Show that the sum of $P$ over all classes is $13 \binom{21}{2} = 2730$, and that the sum of $T$ is $4 \binom{21}{3} = 5320$.
 2. Which numbers of points can the three hyperplanes of a class have? Compute $3T - 16P$ in all cases.
