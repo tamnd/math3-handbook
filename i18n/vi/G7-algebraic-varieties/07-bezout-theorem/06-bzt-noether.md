@@ -1,7 +1,7 @@
 ---
 title: "Định lý Noether"
 source: content/G7-algebraic-varieties/07-bezout-theorem/06-bzt-noether.md
-source_hash: "4d5fb42c"
+source_hash: "8ec54cd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 
 Cho $F$ và $G$ là hai đường cong không có thành phần chung. Mọi dạng $AF + BG$ triệt tiêu tại các điểm chung của chúng. Những dạng $H$ nào có thể viết được theo cách này? Chỉ việc $H$ triệt tiêu tại các điểm chung thì chưa đủ: với $F = y$ và $G = x^2 - yz$ dạng $x$ có tính chất đó, nhưng $x \notin (F, G)$. Điều kiện phải thấy được các bội. Kết quả tiếp theo là **định lý cơ bản của Noether**.
 
-::: theorem thm:bzt-noether (Max Noether)
+::: theorem thm:bzt-noether (Max Noether) {lean="none: Mathlib has no local conditions of Max Noether with the local rings at the common points of two curves, so this theorem has no statement there"}
 Cho $F, G \in k[x, y, z]$ là các dạng bậc $d, e \ge 1$ không có nhân tử chung, và cho $H$ là một dạng khác không bậc $h$. Cho phép các nhân tử bội, và đặc số là bất kỳ. Các điều sau tương đương.
 
 1. $H = AF + BG$, trong đó mỗi $A$ và $B$ là $0$ hoặc là một dạng, có bậc $h - d$ và $h - e$.
@@ -28,7 +28,7 @@ Cho 2 đúng. Như trong chứng minh của @thm:bzt-bezout, chọn tọa độ 
 
 Nếu mọi điểm chung đều trơn trên $F$ thì điều kiện này là một bất đẳng thức giữa các số. Đường cong $G$ có thể kỳ dị ở đó.
 
-::: corollary cor:bzt-noether-smooth (Định lý Noether tại các điểm trơn)
+::: corollary cor:bzt-noether-smooth (Định lý Noether tại các điểm trơn) {lean="none: Mathlib has no Max Noether theorem and no local rings of plane curves at smooth points, so this corollary has no statement there"}
 Cho $F, G$ là các dạng bậc $d, e \ge 1$ không có nhân tử chung, và cho mọi điểm chung của $F$ và $G$ là một điểm trơn của $F$. Cho $H$ là một dạng khác không bậc $h$ với
 $$ i_p(F, H) \ge i_p(F, G) \quad \text{tại mọi điểm chung } p \text{ của } F \text{ và } G . $$
 Khi đó $H = AF + BG$, trong đó mỗi $A$ và $B$ là $0$ hoặc là một dạng, có bậc $h - d$ và $h - e$.
@@ -46,7 +46,7 @@ Nếu $F$ là một đường cong trơn thì điều kiện về các điểm c
 
 Trong @ex:pcrv-grid các đường bậc ba đi qua chín điểm của một lưới tạo thành một chùm, mặc dù ta chỉ chờ đợi một đường bậc ba. Khẳng định sau đây là **định lý Cayley-Bacharach cho các đường cong bậc ba**.
 
-::: theorem thm:bzt-cayley-bacharach (Cayley và Bacharach)
+::: theorem thm:bzt-cayley-bacharach (Cayley và Bacharach) {lean="none: Mathlib has no Bezout's theorem and no Max Noether theorem, which the theorem of Cayley and Bacharach needs"}
 Cho $F$ và $G$ là các đường bậc ba gặp nhau tại đúng chín điểm khác nhau $p_1, \dots, p_9$. Khi đó mọi đường bậc ba $H$ đi qua $p_1, \dots, p_8$ là $H = aF + bG$ với $a, b \in k$. Nói riêng, nó đi qua $p_9$.
 :::
 
@@ -74,7 +74,7 @@ Chín điểm phải khác nhau. Nếu không, một đường bậc ba đi qua 
 
 Một định lý mà Pascal in năm 1640 là một trường hợp riêng (@fig:bzt-pascal). Trong đó hai đường bậc ba là các tích của những đường thẳng.
 
-::: corollary cor:bzt-pascal (Định lý Pascal)
+::: corollary cor:bzt-pascal (Định lý Pascal) {lean="none: Mathlib has no Cayley-Bacharach theorem for cubics, and the lines and points of P^2 in Pascal's configuration are not there either"}
 Cho $Q$ là một đường conic trơn và cho $q_1, \dots, q_6$ là sáu điểm khác nhau của $Q$. Cho $L_i$ là đường thẳng đi qua $q_i$ và $q_{i + 1}$, với $q_7 = q_1$. Khi đó ba giao điểm
 $$ r_1 = L_1 \cap L_4 , \qquad r_2 = L_2 \cap L_5 , \qquad r_3 = L_3 \cap L_6 $$
 khác nhau, không nằm trên $Q$, và cùng nằm trên một đường thẳng.

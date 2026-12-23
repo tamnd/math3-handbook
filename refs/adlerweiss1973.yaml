@@ -1,0 +1,11 @@
+key: adlerweiss1973
+type: article
+authors: [Roy L. Adler, Benjamin Weiss]
+title: The ergodic infinite measure preserving transformation of Boole
+journal: Israel Journal of Mathematics
+volume: 16
+year: 1973
+pages: 263-278
+doi: 10.1007/BF02756706
+open: false
+note: Proves that the map x - 1/x of the line is ergodic for Lebesgue measure.

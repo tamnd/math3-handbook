@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp đại số Grassmann"
 source: content/G7-algebraic-varieties/10-grassmannians/02-grsm-variety.md
-source_hash: "041a64fa"
+source_hash: "13fc732d"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Vậy $a, b, c, d$ là các tọa độ trên tập $p_{01} \ne 0$, và mọi đ
 Các bản đồ $p_{01} \ne 0$ và $p_{13} \ne 0$ của $\mathrm{Gr}(2, 4)$. Các cột tô màu chứa ma trận đơn vị, và bốn phần tử còn lại là tự do. Một đường thẳng có cả hai định thức con $p_{01}$ và $p_{13}$ khác $0$ thì có một ma trận thuộc mỗi dạng.
 :::
 
-::: proposition prop:grsm-charts (Các bản đồ của đa tạp Grassmann)
+::: proposition prop:grsm-charts (Các bản đồ của đa tạp Grassmann) {lean="none: Mathlib has no Grassmannian as a projective variety with its charts, so the isomorphism of G_I with affine space has no statement there"}
 Cho $0 < r < n$. Với một tập $I \subset \{ 0, \dots, n - 1 \}$ có $r$ phần tử, gọi $G_I$ là tập mọi $W \in \mathrm{Gr}(r, n)$ với $p_I(W) \ne 0$.
 
 1. Các tập $G_I$ là mở và phủ $\mathrm{Gr}(r, n)$, và mỗi $G_I$ đẳng cấu với $\mathbb{A}^{r(n - r)}$.

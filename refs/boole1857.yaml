@@ -1,0 +1,11 @@
+key: boole1857
+type: article
+authors: [George Boole]
+title: On the comparison of transcendents, with certain applications to the theory of definite integrals
+journal: Philosophical Transactions of the Royal Society of London
+volume: 147
+year: 1857
+pages: 745-803
+doi: 10.1098/rstl.1857.0037
+open: false
+note: Has the formula that the substitution x - 1/x does not change an integral over the line.

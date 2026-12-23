@@ -1,7 +1,7 @@
 ---
 title: "Một đường conic"
 source: content/G7-algebraic-varieties/02-projective-varieties/01-pvar-opening.md
-source_hash: "50a84152"
+source_hash: "9e8827c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trước hết hãy lấy các số thực để ta có thể vẽ. Mặt nón $
 
 Bây giờ hãy nối mỗi điểm của một đường cong với $0$. Ta được một đường thẳng của mặt nón.
 
-::: proposition prop:pvar-three-views (Ba góc nhìn của một mặt nón)
+::: proposition prop:pvar-three-views (Ba góc nhìn của một mặt nón) {lean="none: the bijections from the circle, the parabola and the hyperbola onto the lines of the real cone are a computation in R^3 that Mathlib does not state"}
 Cho $\mathcal{L}$ là tập các đường thẳng đi qua $0$ trên mặt nón thực $x^2 + y^2 = z^2$.
 
 1. Phép nối một điểm với $0$ là một song ánh từ đường tròn đến $\mathcal{L}$.

@@ -29,7 +29,7 @@ Let $C$ have genus $g$. The **index of speciality** of a divisor $D$ is $i(D) = 
 
 By Riemann's theorem $i(D) \ge 0$ for all $D$, and $i(D) = 0$ if $\deg D$ is large. A divisor with $i(D) > 0$ is called *special*.
 
-::: lemma lem:cdiv-index-step (Two divisors)
+::: lemma lem:cdiv-index-step (Two divisors) {lean="none: Mathlib has no finiteness of the quotients of repartitions, so the dimension formula for two divisors has no statement there"}
 If $D \le E$, then
 $$ \dim_k \frac{\mathcal{R}(E) + k(C)}{\mathcal{R}(D) + k(C)} = i(D) - i(E) . $$ {#eq:cdiv-index-step}
 :::
@@ -41,7 +41,7 @@ The map from $\mathcal{R}(E)/\mathcal{R}(D)$ to the quotient in @eq:cdiv-index-s
 $$ (\deg E - \deg D) - (l(E) - l(D)) = i(D) - i(E) . $$
 :::
 
-::: proposition prop:cdiv-index (The index is a dimension)
+::: proposition prop:cdiv-index (The index is a dimension) {lean="none: Mathlib has no finiteness of l(D) and of the quotients of repartitions, so the index as a dimension has no statement there"}
 For every divisor $D$ on $C$
 $$ \dim_k \mathcal{R}/(\mathcal{R}(D) + k(C)) = i(D) . $$ {#eq:cdiv-index}
 :::
@@ -68,7 +68,7 @@ If $\omega \in \Omega(D)$ and $f \ne 0$, then $f\omega \in \Omega(D + \operatorn
 Let $C = \mathbb{P}^1$ and $u = 1/t$. For a repartition $r$ there is $f \in k(t)$ such that $r_a - f$ is regular at every $a \ne \infty$. It is unique up to adding a polynomial. Write $r_\infty - f = \sum_j c_ju^j$ up to terms of high order in $u$, and put $\omega(r) = c_1$. A polynomial in $t = u^{-1}$ does not change $c_1$, so $\omega$ is well defined. It is $0$ on $k(t)$ and on $\mathcal{R}(-2[\infty])$. It is not $0$, since the repartition with the entry $u$ at $\infty$ and $0$ elsewhere has $\omega(r) = 1$. So $\omega \in \Omega(-2[\infty])$.
 :::
 
-::: proposition prop:cdiv-dual (Dimension one)
+::: proposition prop:cdiv-dual (Dimension one) {lean="none: Mathlib has no space of the linear forms on repartitions that vanish on some R(D) + k(C), so its dimension over k(C) has no statement there"}
 The vector space $\Omega$ over $k(C)$ has dimension $1$.
 :::
 
@@ -84,7 +84,7 @@ This is false if $n$ is large.
 
 ## The canonical class
 
-::: lemma lem:cdiv-form-divisor (The largest divisor of a form)
+::: lemma lem:cdiv-form-divisor (The largest divisor of a form) {lean="none: Mathlib has no divisors of the linear forms on repartitions, so the largest divisor of a form has no statement there"}
 Let $\omega \in \Omega$ with $\omega \ne 0$. Among the divisors $D$ with $\omega \in \Omega(D)$ there is a largest one. We call it $\operatorname{div} \omega$. For $f \in k(C)$ with $f \ne 0$ we have $\operatorname{div}(f\omega) = \operatorname{div} f + \operatorname{div} \omega$.
 :::
 
@@ -94,7 +94,7 @@ If $\omega \in \Omega(D)$, then $i(D) \ge 1$, so $\deg D$ is bounded above by @t
 We saw above that $f\omega \in \Omega(\operatorname{div}\omega + \operatorname{div} f)$. So $\operatorname{div}(f\omega) \ge \operatorname{div} f + \operatorname{div}\omega$. The same inequality for $1/f$ and the form $f\omega$ gives the other direction.
 :::
 
-::: definition def:cdiv-canonical (Canonical divisor)
+::: definition def:cdiv-canonical (Canonical divisor) {lean="none: Mathlib has no divisors of the linear forms on repartitions, so canonical divisors have no statement there"}
 A divisor $K = \operatorname{div}\omega$ with a nonzero $\omega \in \Omega$ is a *canonical divisor* of $C$. By @prop:cdiv-dual and @lem:cdiv-form-divisor the canonical divisors form exactly one class in $\operatorname{Cl}(C)$. This is the **canonical class of a curve**.
 :::
 

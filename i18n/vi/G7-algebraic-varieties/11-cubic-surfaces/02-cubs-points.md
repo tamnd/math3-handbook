@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng đi qua một điểm"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/02-cubs-points.md
-source_hash: "1cdff03c"
+source_hash: "9339f6d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Theo @prop:tspc-smooth-form, khi đó đa tạp $S$ trơn, có số chiều $2$,
 
 Để tìm các đường thẳng trên $S$ ta cắt $S$ bằng các mặt phẳng. Cho $H$ là một mặt phẳng. Ta chọn các tọa độ $x, y, z, w$ sao cho $H$ là $w = 0$. Khi đó $F_H(x, y, z) = F(x, y, z, 0)$ bằng $0$ hoặc là một dạng bậc $3$ trên $H = \mathbb{P}^2$, và $S \cap H$ là tập không điểm của nó. Ta gọi $F_H$ là *thiết diện* của $S$ cắt bởi $H$.
 
-::: proposition prop:cubs-plane-sections (Thiết diện phẳng)
+::: proposition prop:cubs-plane-sections (Thiết diện phẳng) {lean="none: Mathlib has no smooth cubic surfaces with their tangent planes and no factorization of plane cubics, so the plane sections have no statement there"}
 Cho $S = V(F)$ là một mặt bậc ba trơn và $H$ là một mặt phẳng.
 
 1. Ta có $F_H \ne 0$, và $F_H$ không có nhân tử bội.
@@ -37,7 +37,7 @@ Cho $S = V(F)$ là một mặt bậc ba trơn và $H$ là một mặt phẳng.
 
 ## Nhiều nhất là ba đường thẳng
 
-::: proposition prop:cubs-three-lines (Các đường thẳng đi qua một điểm)
+::: proposition prop:cubs-three-lines (Các đường thẳng đi qua một điểm) {lean="none: Mathlib has no tangent planes of a cubic surface with the lines through a point, so this statement is not there"}
 Cho $p$ là một điểm của một mặt bậc ba trơn $S = V(F)$.
 
 1. Mọi đường thẳng đi qua $p$ và nằm trong $S$ đều nằm trong mặt phẳng tiếp xúc $H = \mathbb{T}_pS$.
