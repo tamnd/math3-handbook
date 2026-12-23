@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.7pt" height="182.27pt" viewBox="0 0 376.7 182.27">
-<!-- figure d7-sunf-product from figs/D7/d7-sunf-product.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-sunf-product", "source": "figs/D7/d7-sunf-product.py", "function": "draw", "labels": [], "sha256": "e7d999ca2a91cd68c663c3b513b09d035f4e0080a7253680bb02cff0c42c2287", "alt": "A table with six rows 12, 13, 23, 45, 46, 56 and six columns ab, ac, bc, de, df, ef. Each of the 36 cells shows the union of its row and its column, such as 12ab. The row of 12 is shaded."}</metadata>
+<!-- figure d7-sunf-product from figs/D7/d7-sunf-product.py, function draw; fig:sunf-product -->
+<metadata id="m3-figure">{"name": "d7-sunf-product", "source": "figs/D7/d7-sunf-product.py", "function": "draw", "labels": ["fig:sunf-product"], "sha256": "e7d999ca2a91cd68c663c3b513b09d035f4e0080a7253680bb02cff0c42c2287", "alt": "A table with six rows 12, 13, 23, 45, 46, 56 and six columns ab, ac, bc, de, df, ef. Each of the 36 cells shows the union of its row and its column, such as 12ab. The row of 12 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

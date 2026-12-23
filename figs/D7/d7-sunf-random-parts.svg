@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.4pt" height="187.81pt" viewBox="0 0 186.4 187.81">
-<!-- figure d7-sunf-random-parts from figs/D7/d7-sunf-random-parts.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-sunf-random-parts", "source": "figs/D7/d7-sunf-random-parts.py", "function": "draw", "labels": [], "sha256": "e695d5cf85b9108c2d537d67c2a5035a0b19e41fa8e97a001de7fdbdf2ddc551", "alt": "A grid of six by six points. At each point stands a digit from 1 to 6, the number of its random part. Lines join neighboring points with the same digit. Three of the lines, for three different digits, are thick."}</metadata>
+<!-- figure d7-sunf-random-parts from figs/D7/d7-sunf-random-parts.py, function draw; fig:sunf-random-parts -->
+<metadata id="m3-figure">{"name": "d7-sunf-random-parts", "source": "figs/D7/d7-sunf-random-parts.py", "function": "draw", "labels": ["fig:sunf-random-parts"], "sha256": "e695d5cf85b9108c2d537d67c2a5035a0b19e41fa8e97a001de7fdbdf2ddc551", "alt": "A grid of six by six points. At each point stands a digit from 1 to 6, the number of its random part. Lines join neighboring points with the same digit. Three of the lines, for three different digits, are thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

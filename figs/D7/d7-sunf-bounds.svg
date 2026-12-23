@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.04pt" height="183.63pt" viewBox="0 0 378.04 183.63">
-<!-- figure d7-sunf-bounds from figs/D7/d7-sunf-bounds.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-sunf-bounds", "source": "figs/D7/d7-sunf-bounds.py", "function": "draw", "labels": [], "sha256": "447b7fa89fcfb620906ed276c128a9185194bae8546076e6b9f7d87e2a886482", "alt": "Two panels. On the left, for r equal to 3 and w from 1 to 3000, a curve rises and crosses a step line one time, between 1430 and 1431. On the right, for r equal to 10 and w from 940 to 1080, a rising curve crosses a step at 963, the step jumps above it at 1024, and the curve crosses again at 1059."}</metadata>
+<!-- figure d7-sunf-bounds from figs/D7/d7-sunf-bounds.py, function draw; fig:sunf-bounds -->
+<metadata id="m3-figure">{"name": "d7-sunf-bounds", "source": "figs/D7/d7-sunf-bounds.py", "function": "draw", "labels": ["fig:sunf-bounds"], "sha256": "447b7fa89fcfb620906ed276c128a9185194bae8546076e6b9f7d87e2a886482", "alt": "Two panels. On the left, for r equal to 3 and w from 1 to 3000, a curve rises and crosses a step line one time, between 1430 and 1431. On the right, for r equal to 10 and w from 940 to 1080, a rising curve crosses a step at 963, the step jumps above it at 1024, and the curve crosses again at 1059."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

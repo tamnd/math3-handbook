@@ -20,7 +20,7 @@ PHI = (1 + math.sqrt(5)) / 2
 LAM = 1 / PHI
 GRID = [k / 10000 for k in range(1, 10000)]
 assert all(q(x) >= PHI - 1e-12 for x in GRID)
-assert abs(q(LAM) - PHI) < 1e-12 and abs(min(GRID, key=q) - LAM) < 1e-4
+assert abs(q(LAM) - PHI) < 1e-12 and abs(min((q(x), x) for x in GRID)[1] - LAM) < 1e-4
 assert 1.9 < q(1e-12) < 2 and 1.9 < q(1 - 1e-9) < 2
 
 ALT = ("A graph over the interval from 0 to 1. It falls from the height 2 at the left end to the golden ratio 1.618 at "

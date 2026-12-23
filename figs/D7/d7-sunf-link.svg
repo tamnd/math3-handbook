@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356pt" height="188.31pt" viewBox="0 0 356 188.31">
-<!-- figure d7-sunf-link from figs/D7/d7-sunf-link.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-sunf-link", "source": "figs/D7/d7-sunf-link.py", "function": "draw", "labels": [], "sha256": "7fe406fd7ffc5d753537fa88e59faf4d220134ee3902b804e76eb470c6398b4c", "alt": "On the left a table with nine rows for the triples 123, 124, 125, 126, 127, 147, 345, 367, 456 and seven columns for the points. A dot shows that the point lies in the triple. The first five rows are shaded and have dots in the columns 1 and 2. On the right the same five rows without the columns 1 and 2: each has one dot, and the dots go down the diagonal from 3 to 7."}</metadata>
+<!-- figure d7-sunf-link from figs/D7/d7-sunf-link.py, function draw; fig:sunf-link -->
+<metadata id="m3-figure">{"name": "d7-sunf-link", "source": "figs/D7/d7-sunf-link.py", "function": "draw", "labels": ["fig:sunf-link"], "sha256": "7fe406fd7ffc5d753537fa88e59faf4d220134ee3902b804e76eb470c6398b4c", "alt": "On the left a table with nine rows for the triples 123, 124, 125, 126, 127, 147, 345, 367, 456 and seven columns for the points. A dot shows that the point lies in the triple. The first five rows are shaded and have dots in the columns 1 and 2. On the right the same five rows without the columns 1 and 2: each has one dot, and the dots go down the diagonal from 3 to 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
