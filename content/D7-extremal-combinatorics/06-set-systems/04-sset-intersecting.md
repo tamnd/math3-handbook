@@ -93,10 +93,10 @@ Let $\mathcal{F}$ be a family of subsets of $[n]$.
 :::
 
 ::: example ex:sset-shift (A triangle moves down)
-Take $\mathcal{F} = \{23, 24, 34\}$. The shift $S_{12}$ replaces $23$ by $13$ and $24$ by $14$. Then $S_{23}$ replaces $13$ by $12$ and $34$ by $24$, and we have $\{12, 14, 24\}$. The shift $S_{34}$ gives $\{12, 13, 23\}$. This family is stable under all shifts. The set $23$ stays, although $S_{12}$ and $S_{13}$ could move it to $13$ or $12$, because both are in the family. The sum of all elements goes from 18 to $15$, $14$ and $12$.
+Take $\mathcal{F} = \{23, 24, 34\}$. The shift $S_{12}$ replaces $23$ by $13$ and $24$ by $14$. Then $S_{23}$ replaces $13$ by $12$ and $34$ by $24$, and we have $\{12, 14, 24\}$. The shift $S_{34}$ gives $\{12, 13, 23\}$. This family is stable under all shifts. The set $23$ stays, although $S_{12}$ and $S_{13}$ could move it to $13$ or $12$, because both are in the family. The sum of all elements goes from 18 to 16, 14 and 12.
 :::
 
-The final family can depend on the order of the shifts. But it always has a strong property: if $j \in A \in \mathcal{F}$, $i \notin A$ and $i < j$, then $(A \setminus \{j\}) \cup \{i\} \in \mathcal{F}$.
+The final family can depend on the order of the shifts. From $12, 14, 23$ the shift $S_{34}$ leads to $12, 13, 23$, and $S_{12}$ leads to $12, 13, 14$, and both are stable. But the final family always has this property: if $j \in A \in \mathcal{F}$, $i \notin A$ and $i < j$, then $(A \setminus \{j\}) \cup \{i\} \in \mathcal{F}$.
 
 ::: check chk:sset-intersecting
 1. How many intersecting families of 4 pairs are there in $[5]$? Which theorem gives the answer?

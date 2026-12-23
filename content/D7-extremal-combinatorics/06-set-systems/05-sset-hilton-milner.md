@@ -51,7 +51,7 @@ Now we apply only shifts $S_{ab}$ with $a, b \notin \{x, y\}$. They do not chang
 
 *Step 2: all members meet inside $Y$.* We claim that
 $$ F \cap F' \cap Y \ne \emptyset \quad \text{for all } F, F' \in \mathcal{F} . $$ {#eq:sset-meet-in-y}
-Suppose that this is false, and take $F, F'$ with $F \cap F' \cap Y = \emptyset$ such that $\lvert F \cap F' \rvert$ is as small as possible. Here $F = F'$ is allowed. The family is intersecting, so there is an element $j \in F \cap F'$, and $j \notin Y$. Both $F$ and $F'$ have at most $k - 1$ elements in $Y$, and these elements are different.
+Suppose that this is false, and take $F, F'$ with $F \cap F' \cap Y = \emptyset$ such that $\lvert F \cap F' \rvert$ is as small as possible. Here $F = F'$ is allowed. The family is intersecting, so there is an element $j \in F \cap F'$, and $j \notin Y$. So $F$ and $F'$ have at most $k - 1$ elements each in $Y$.
 
 We look for an element $i \in Y$ with $i \notin F \cup F'$. In Case 1 it exists, because $2(k-1) < 2k$. In Case 2 we want $i$ in $Y \setminus \{x, y\}$, which has $2k - 2$ elements. Each of $F$ and $F'$ uses at least one of its places in $Y$ for $x$ or $y$. So at most $2(k-2)$ elements of $Y \setminus \{x, y\}$ are in $F \cup F'$, and $i$ exists.
 
