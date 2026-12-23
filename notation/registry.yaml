@@ -210,6 +210,8 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the polynomial over Z for the n-th component of the negative of a Witt vector, as I_n
       - scope: C8/10-liouville-arnold
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
@@ -242,6 +244,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the polynomial over Z for the n-th component of a product of Witt vectors, as P_n
       - meaning: the path graph with n vertices, as P_n
         scope: D1
       - meaning: the parabolic isometry P_s of the hyperboloid model that fixes the lightlike vector (1, 0, 1)
@@ -817,6 +821,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the ring of the sequences of p-th roots in the valuation ring of C_p
       - scope: C3/13-preconditioning
         meaning: 'the remainder $L U - A$ of an incomplete factorization'
       - meaning: the resolvent cubic of a quartic
@@ -1804,6 +1810,8 @@ symbols:
     concept: equivalence-class
     volume: F1
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the Witt vector with the components a, 0, 0, ... for an element a of a ring
       - scope: G13/03-schemes-and-gluing
         meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
   - latex: 'A/{\sim}'
@@ -3907,6 +3915,8 @@ symbols:
     concept: symmetric-group
     volume: A3
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the polynomial over Z for the n-th component of a sum of Witt vectors
       - meaning: the partial sum X_1 + \cdots + X_n
         scope: P3/04-strong-law
       - meaning: the holding times
@@ -4415,6 +4425,8 @@ symbols:
     concept: chebyshev-function
     volume: T1
     local:
+      - scope: T5/09-witt-vectors
+        meaning: Fontaine's map from W(R) to the valuation ring of C_p
       - scope: G3
         meaning: an angle function of the unit tangent of a plane curve
       - scope: G6/07-abel-jacobi
@@ -4728,6 +4740,8 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the ring of Witt vectors over a ring A, as W(A)
       - scope: N7
         meaning: the numerical range of a bounded operator T on a Hilbert space, the set of <x, Tx> over the unit vectors x
       - scope: C3
@@ -5449,6 +5463,8 @@ symbols:
     concept: pivot-growth-factor
     volume: C3
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the ring of truncated Witt vectors of length n over a ring A, as W_n(A)
       - scope: C3/11-gmres
         meaning: the matrix W_k of the left vectors w_1, ..., w_k of the Lanczos biorthogonalization
       - scope: F5
@@ -8609,6 +8625,8 @@ symbols:
     meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
     volume: C4
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the Frobenius of Witt vectors, which shifts the ghost components by one place to the left
       - scope: P4/03-harmonic-drift
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
       - scope: C8/10-liouville-arnold
@@ -8954,6 +8972,8 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: T5/09-witt-vectors
+        meaning: the Verschiebung of Witt vectors, the shift of the components by one place to the right
       - scope: P4/03-harmonic-drift
         meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
       - scope: C8/05-symmetry-noether
@@ -12844,3 +12864,14 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+  # T5 Local Fields, Chapter 9
+  - latex: 'w_n'
+    meaning: the n-th Witt polynomial, and the n-th ghost component of a Witt vector
+    concept: witt-polynomial
+    volume: T5
+  - latex: '\wp'
+    meaning: the map y -> F(y) - y on Witt vectors over a ring of characteristic p; for the length 1 it is y -> y^p - y
+    volume: T5
+  - latex: 'K^\flat'
+    meaning: the tilt of a perfectoid field K
+    volume: T5

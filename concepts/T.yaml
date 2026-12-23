@@ -2632,3 +2632,59 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+- id: witt-polynomial
+  term:
+    en: Witt polynomial
+    vi: đa thức Witt
+  forms:
+    en: [Witt polynomials]
+    vi: [các đa thức Witt]
+  home: T5/09-witt-vectors/02-lwit-polynomials
+  prerequisites: [polynomial-ring]
+  mathlib: wittPolynomial
+- id: witt-vector
+  term:
+    en: Witt vector
+    vi: vectơ Witt
+  forms:
+    en: [Witt vectors]
+    vi: [các vectơ Witt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-polynomial, ring-homomorphism]
+  mathlib: WittVector
+- id: ghost-component
+  term:
+    en: ghost component
+    vi: thành phần ma
+  forms:
+    en: [ghost components]
+    vi: [các thành phần ma]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: WittVector.ghostComponent
+- id: truncated-witt-vector
+  term:
+    en: truncated Witt vector
+    vi: vectơ Witt chặt cụt
+  forms:
+    en: [truncated Witt vectors]
+    vi: [các vectơ Witt chặt cụt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: TruncatedWittVector
+- id: verschiebung
+  term:
+    en: Verschiebung
+    vi: toán tử Verschiebung
+  home: T5/09-witt-vectors/04-lwit-frobenius
+  prerequisites: [witt-vector, ghost-component]
+  mathlib: WittVector.verschiebung
+- id: strict-p-ring
+  term:
+    en: strict p-ring
+    vi: p-vành ngặt
+  forms:
+    en: [strict p-rings]
+    vi: [các p-vành ngặt]
+  home: T5/09-witt-vectors/05-lwit-perfect
+  prerequisites: [frobenius-map, inverse-limit]
