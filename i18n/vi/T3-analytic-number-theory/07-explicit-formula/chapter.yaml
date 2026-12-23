@@ -1,0 +1,9 @@
+title: Công thức tường minh
+budget: 33
+concepts: [perron-formula, mellin-inversion-holomorphic, riemann-von-mangoldt-formula, zeta-argument-function, riemann-explicit-formula]
+figures: [t3-anxf-opening, t3-anxf-waves, t3-anxf-perron-kernel, t3-anxf-count, t3-anxf-argument, t3-anxf-rectangle, t3-anxf-gibbs, t3-anxf-error, t3-anxf-oscillation]
+sources: [davenport2000, montgomeryvaughan2007, ingham1932, titchmarsh1986, edwards1974, riemann1859, vonmangoldt1895, littlewood1914]
+source: content/T3-analytic-number-theory/07-explicit-formula/chapter.yaml
+source_hash: "5c8bcfa2"
+translator: agent
+reviewed_by: ""
