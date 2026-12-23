@@ -126,6 +126,11 @@ func OrderedPair() Formula {
 	return ExistsIn{U, Z, ExistsIn{X, U, ExistsIn{V, Z, ExistsIn{Y, V, IsOrderedPair(Z, X, Y, P, Q, W)}}}}
 }
 
+// OrderedPairUnbounded is the same statement with two quantifiers over the whole model.
+func OrderedPairUnbounded() Formula {
+	return Exists{X, Exists{Y, IsOrderedPair(Z, X, Y, P, Q, W)}}
+}
+
 // NaturalNumber is "variable X is a natural number", with bounded quantifiers only: X is transitive and linearly
 // ordered by membership, and X and each member of X is empty or a successor.
 func NaturalNumber() Formula {
@@ -155,7 +160,9 @@ func Pairing() Formula { return Forall(X, Forall(Y, Exists{Z, And{Member{X, Z}, 
 func Union() Formula { return Forall(X, Exists{U, ForallIn(Y, X, ForallIn(Z, Y, Member{Z, U}))}) }
 
 // PowerSet: for each x some p contains each subset of x.
-func PowerSet() Formula { return Forall(X, Exists{P, Forall(Y, Implies(Subset(Y, X, W), Member{Y, P}))}) }
+func PowerSet() Formula {
+	return Forall(X, Exists{P, Forall(Y, Implies(Subset(Y, X, W), Member{Y, P}))})
+}
 
 // Infinity: there is an inductive set.
 func Infinity() Formula {

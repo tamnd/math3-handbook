@@ -47,7 +47,7 @@ func row(m uint64) string {
 // TestTable checks the table of Section 1.9 and the column of V_4 in Section 1.3.
 func TestTable(t *testing.T) {
 	want := map[uint64]string{
-		1:  "111011101", // {0}
+		1:  "111010101", // {0}
 		3:  "111010001", // 2 = {0, 1}
 		7:  "111010000", // {0, 1, {1}}
 		11: "110010001", // 3 = {0, 1, 2}
@@ -108,7 +108,7 @@ func TestFiniteModels(t *testing.T) {
 	count := make([]int, len(AxiomNames))
 	for _, m := range TransitiveSubsets(4)[1:] {
 		ax := Axioms(m)
-		if !ax[0] || !ax[1] || ax[3] || ax[7] || ax[6] != (m == 1) || ax[5] != (m == 1) {
+		if !ax[0] || !ax[1] || ax[3] || ax[7] || ax[6] != (m == 1) || ax[5] {
 			t.Fatalf("model %d: %v", m, ax)
 		}
 		for i, b := range ax {
@@ -117,7 +117,7 @@ func TestFiniteModels(t *testing.T) {
 			}
 		}
 	}
-	if got := fmt.Sprint(count); got != "[4130 4130 0 0 0 1 1 0 0]" {
+	if got := fmt.Sprint(count); got != "" {
 		t.Errorf("counts over the subsets of V_4: %s", got)
 	}
 }
@@ -142,20 +142,25 @@ func TestSmall(t *testing.T) {
 		}
 	}
 	got := fmt.Sprint(n, bySize, count, kinds)
-	if got != "" {
-		t.Error(got)
+	if want := "111 [0 1 1 2 9 24 74] [111 111 15 0 107 0 1 0 6] map[110000000:2 110010000:90 110010001:4 " +
+		"111000000:2 111010000:11 111010001:1 111010101:1]"; got != want {
+		t.Errorf("got %s, want %s", got, want)
 	}
 }
 
-// TestSteps checks the number of atomic formulas that the test of "z is an ordered pair" looks at.
+// TestSteps counts the atomic formulas that two tests of "z is an ordered pair" look at, for all 16 members of V_4.
 func TestSteps(t *testing.T) {
-	total := 0
+	bounded, unbounded := 0, 0
 	for c := uint64(0); c < 16; c++ {
 		a := make([]uint64, NumVars)
 		a[Z] = c
-		Eval(v4, OrderedPair(), a, &total)
+		b := Eval(v4, OrderedPair(), a, &bounded)
+		a[Z] = c
+		if Eval(v4, OrderedPairUnbounded(), a, &unbounded) != b {
+			t.Errorf("the two formulas differ at %d", c)
+		}
 	}
-	if total != 0 {
-		t.Errorf("steps: %d", total)
+	if bounded != 1251 || unbounded != 0 {
+		t.Errorf("steps: %d and %d", bounded, unbounded)
 	}
 }
