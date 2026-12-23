@@ -1,7 +1,7 @@
 ---
 title: "Các phép thế"
 source: content/N16-ergodic-theory/05-invariant-measures/07-uqe-substitutions.md
-source_hash: "7ba560ac"
+source_hash: "3310a7fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Các số đếm của $a$ và $b$ trong $\zeta^n(a)$ và $\zeta^n(b)$ với ph�
 :::
 
 ::: check chk:uqe-substitutions
-1. Phép thế $0 \to 01$, $1 \to 1$ có nguyên thủy không? Những dãy nào có mọi từ hữu hạn của chúng nằm trong ngôn ngữ của nó?
+1. Phép thế $0 \to 01$, $1 \to 1$ có nguyên thủy không? Những dãy hai phía nào có mọi từ hữu hạn của chúng nằm trong số các từ xuất hiện trong một $\zeta^n(a)$ nào đó?
 2. Trong hệ của phép thế Fibonacci mỗi $b$ có hai chữ cái kề là $a$ và $a$. Từ đó tìm $\mu([ab])$, $\mu([ba])$ và $\mu([aa])$.
 3. Trong hệ Thue-Morse, $\mu([0110])$ bằng bao nhiêu? Dùng việc $\mu([011]) = \frac16$.
 :::

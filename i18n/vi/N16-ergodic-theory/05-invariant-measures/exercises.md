@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N16-ergodic-theory/05-invariant-measures/exercises.md
-source_hash: "a9b9d785"
+source_hash: "f2c3a544"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Cho $T$ là một hoán vị của một tập hữu hạn $X$. Tìm $M(X, T)$ v
 :::
 
 ::: exercise exr:uqe-three-ergodic {level=1}
-Nêu ba độ đo ergodic của ánh xạ nhân đôi. Hai độ đo nào trong số đó là kỳ dị lẫn nhau?
+Nêu ba độ đo ergodic của ánh xạ nhân đôi. Những cặp nào trong số đó là kỳ dị lẫn nhau?
 :::
 
 ::: exercise exr:uqe-fibonacci-word {level=1}

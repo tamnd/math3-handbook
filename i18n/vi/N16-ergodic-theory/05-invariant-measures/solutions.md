@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/05-invariant-measures/solutions.md
-source_hash: "55c25ad7"
+source_hash: "bbaa0786"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:uqe-substitutions
-1. Không. Chữ cái $0$ không xuất hiện trong $\zeta^n(1) = 1$. Ngôn ngữ gồm các từ $1^l$ và $01^l$. Trong một dãy hai phía, một $0$ sẽ có một chữ cái đứng trước nó, mà không từ nào của ngôn ngữ có $0$ ở một vị trí sau vị trí đầu tiên. Vậy chỉ dãy hằng $\dots 111 \dots$ có mọi từ hữu hạn của nó nằm trong ngôn ngữ.
+1. Không. Chữ cái $0$ không xuất hiện trong $\zeta^n(1) = 1$. Các từ xuất hiện là $1^l$ và $01^l$. Trong một dãy hai phía, một $0$ sẽ có một chữ cái đứng trước nó, mà không từ nào trong các từ này có $0$ ở một vị trí sau vị trí đầu tiên. Vậy dãy hằng $\dots 111 \dots$ là dãy duy nhất.
 2. Sau mỗi $b$ là một $a$, nên $\mu([ba]) = \mu([b]) = 1 - \frac1r = \frac{1}{r^2}$, và theo cùng cách đó $\mu([ab]) = \frac{1}{r^2}$. Phần còn lại là $\mu([aa]) = \mu([a]) - \mu([ab]) = \frac1r - \frac{1}{r^2} = \frac{1}{r^3} = 0.2360\ldots$
 3. Từ $0111$ không xuất hiện, nên sau mỗi $011$ là một $0$. Do đó $\mu([0110]) = \frac16$.
 :::

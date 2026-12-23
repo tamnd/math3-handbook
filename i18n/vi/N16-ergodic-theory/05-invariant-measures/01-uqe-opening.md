@@ -1,7 +1,7 @@
 ---
 title: "Các chữ số đầu của các lũy thừa với số mũ chính phương"
 source: content/N16-ergodic-theory/05-invariant-measures/01-uqe-opening.md
-source_hash: "6291d798"
+source_hash: "332bd2c0"
 translator: agent
 reviewed_by: ""
 ---
