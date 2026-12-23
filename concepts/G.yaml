@@ -8779,6 +8779,85 @@
   home: G8/08-cartan-hadamard-theorem/08-chad-infinity
   prerequisites: [hadamard-manifold, geodesic-ray]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 9: The comparison theorems of Rauch and Toponogov.
+- id: sturm-comparison-geodesic
+  term:
+    en: Sturm comparison along a geodesic
+    vi: so sánh Sturm dọc theo một đường trắc địa
+  home: G8/09-comparison-theorems/02-rtop-hessian
+  prerequisites: [jacobi-field]
+  mathlib: none
+- id: hessian-comparison-theorem
+  term:
+    en: Hessian comparison theorem
+    vi: định lý so sánh dạng Hesse
+  home: G8/09-comparison-theorems/02-rtop-hessian
+  prerequisites: [riemannian-hessian, sturm-comparison-geodesic, radial-curvature-equation]
+  mathlib: none
+- id: rauch-comparison-theorem
+  term:
+    en: Rauch comparison theorem
+    vi: định lý so sánh Rauch
+  forms:
+    en: ["Rauch's theorem"]
+    vi: [định lý Rauch]
+  home: G8/09-comparison-theorems/03-rtop-rauch
+  prerequisites: [sturm-comparison-geodesic, conjugate-point-geodesic]
+  mathlib: none
+- id: geodesic-hinge
+  term:
+    en: geodesic hinge
+    vi: bản lề trắc địa
+  forms:
+    en: [geodesic hinges]
+    vi: [các bản lề trắc địa]
+  home: G8/09-comparison-theorems/01-rtop-opening
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: toponogov-theorem
+  term:
+    en: "Toponogov's theorem"
+    vi: định lý Toponogov
+  forms:
+    en: [theorem of Toponogov]
+    vi: [định lý của Toponogov]
+  home: G8/09-comparison-theorems/04-rtop-statement
+  prerequisites: [geodesic-hinge, hessian-comparison-theorem]
+  mathlib: none
+- id: pinched-curvature
+  term:
+    en: pinched curvature
+    vi: độ cong bị kẹp
+  home: G8/09-comparison-theorems/07-rtop-sphere
+  prerequisites: [sectional-curvature]
+  mathlib: none
+- id: critical-point-distance-function
+  term:
+    en: critical point of a distance function
+    vi: điểm tới hạn của một hàm khoảng cách
+  forms:
+    en: [critical points of distance functions]
+    vi: [các điểm tới hạn của các hàm khoảng cách]
+  home: G8/09-comparison-theorems/07-rtop-sphere
+  prerequisites: [riemannian-distance, cut-locus]
+  mathlib: none
+- id: sphere-theorem
+  term:
+    en: sphere theorem
+    vi: định lý mặt cầu
+  forms:
+    en: [sphere theorems]
+    vi: [các định lý mặt cầu]
+  home: G8/09-comparison-theorems/07-rtop-sphere
+  prerequisites: [toponogov-theorem, critical-point-distance-function]
+  mathlib: none
+- id: short-generators
+  term:
+    en: short generators
+    vi: các phần tử sinh ngắn
+  home: G8/09-comparison-theorems/08-rtop-nonnegative
+  prerequisites: [toponogov-theorem]
+  mathlib: none
 # G8 Riemannian Geometry, Chapter 10: Spaces of constant curvature.
 - id: space-form
   term:

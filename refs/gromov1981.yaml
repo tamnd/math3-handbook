@@ -1,0 +1,11 @@
+key: gromov1981
+type: article
+authors: [Michael Gromov]
+title: "Curvature, diameter and Betti numbers"
+journal: Commentarii Mathematici Helvetici
+volume: 56
+pages: 179-195
+year: 1981
+doi: 10.1007/bf02566208
+open: false
+note: Bounds the sum of the Betti numbers of a manifold of nonnegative curvature by a constant that depends only on the dimension.

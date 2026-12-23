@@ -12334,13 +12334,39 @@ symbols:
     meaning: the displacement x -> d(x, phi(x)) of an isometry phi
     concept: axial-isometry
     volume: G8
+  # G8 Riemannian Geometry, Chapter 9
+  - latex: 'M_k^2'
+    meaning: the model plane of curvature k, the complete simply connected surface with constant curvature k
+    concept: geodesic-hinge
+    volume: G8
+  - latex: 'D_k'
+    meaning: the diameter of the model plane of curvature k, pi/sqrt(k) for k > 0 and infinity otherwise
+    concept: geodesic-hinge
+    volume: G8
+  - latex: '\mathrm{cs}_k'
+    meaning: the derivative of the function sn_k
+    concept: hessian-comparison-theorem
+    volume: G8
+  - latex: '\mathrm{md}_k'
+    meaning: the integral of the function sn_k from 0
+    concept: hessian-comparison-theorem
+    volume: G8
+  - latex: '\operatorname{side}_k(a, b, \alpha)'
+    meaning: the distance of the ends of a hinge in the model plane of curvature k with the sides a and b and the angle \alpha
+    concept: geodesic-hinge
+    volume: G8
+  - latex: '\angle_k(a, b, c)'
+    meaning: the angle opposite the side c in the triangle of the model plane of curvature k with the sides a, b, c
+    concept: toponogov-theorem
+    volume: G8
+  - latex: '\Gamma_x'
+    meaning: the initial vectors of the shortest geodesics from the point x to a fixed point
+    concept: critical-point-distance-function
+    volume: G8
   # G8 Riemannian Geometry, Chapter 10
   - latex: 'M_k^n'
     meaning: 'the model space of dimension n and constant curvature k'
     concept: space-form
-    volume: G8
-  - latex: '\mathrm{cs}_k'
-    meaning: 'the derivative of \mathrm{sn}_k, that is, \cos \sqrt{k} r, 1 or \cosh \sqrt{-k} r'
     volume: G8
   - latex: 'T_q'
     meaning: 'the generator (z_1, z_2) -> (\zeta z_1, \zeta^q z_2) of the group of the lens space L(p, q)'
