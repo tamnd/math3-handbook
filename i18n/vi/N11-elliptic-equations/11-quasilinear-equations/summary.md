@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/11-quasilinear-equations/summary.md
-source_hash: "a24a5766"
+source_hash: "dbc27117"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $W$ | số sqrt(1 + s^2) của một đồ thị có độ dốc s, diện tích của nó trên một đơn vị diện tích | @sec:eql-opening |
-| $\mathcal{A}(u)$ | diện tích đồ thị của hàm u, viết là \mathcal{A}(u) | @eq:eql-area |
+| $\mathcal{A}(u)$ | diện tích đồ thị của hàm $u$ | @eq:eql-area |
 | $c$ | hằng số của một màng giữa hai vòng, lực kéo thẳng đứng của nó chia cho 2 pi | @eq:eql-first-integral |
 | $\operatorname{arcosh} x$ | hàm ngược của cosh với giá trị >= 0, bằng log(x + sqrt(x^2 - 1)) với x >= 1 | @eq:eql-catenoid |
 | $Q$ | một toán tử eliptic tựa tuyến tính với các hệ số phụ thuộc vào gradient, viết là Qu | @def:eql-quasilinear |

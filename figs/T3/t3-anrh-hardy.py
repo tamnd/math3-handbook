@@ -30,8 +30,9 @@ def hardy_figure(c):
     lo, hi = float(Z.min()), float(Z.max())
     for pts, area in PARTS:
         c.region([(pts[0][0], 0)] + pts + [(pts[-1][0], 0)], color="series1" if area > 0 else "muted", k=0.75)
-    c.axes(A, B, np.floor(lo), np.ceil(hi), xlabel="t", ylabel="Z(t)", xticks=[100, 105, 110, 115, 120], yticks=[-2, 2, 4, 6],
+    c.axes(A, B, np.floor(lo), np.ceil(hi), xlabel="", ylabel="Z(t)", xticks=[100, 105, 110, 115, 120], yticks=[-2, 2, 4, 6],
            origin=(A, 0), over=0.4, zero="", bare=("x100", "x105", "x110", "x115", "x120"))
+    c.label((B + 0.4, 0), "t", pos="right", gap=2)   # past the arrow, so that it stays clear of the last tick
     for x in (100, 105, 110, 115, 120):
         c.label((x, np.floor(lo)), str(x), pos="below", size="footnotesize")
     c.curve(list(zip(T, Z)), color="series1", width=1.2)

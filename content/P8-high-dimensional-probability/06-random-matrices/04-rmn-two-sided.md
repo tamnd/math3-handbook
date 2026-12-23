@@ -25,7 +25,7 @@ $$ 9^n \cdot 2 \exp\Big( - \frac{m \delta^2}{64 K^4} \Big) = 2 \exp\Big( n \log 
 because $144/64 = 2.25 > \log 9 > 1$.
 :::
 
-The theorem says something about $s_n(A)$ only if $m$ is larger than $C^2 K^4 n$. Then $A / \sqrt m$ changes no length by more than a small factor. We solve $\delta = C K^2 (\sqrt n + t)/\sqrt m$ for $m$.
+The theorem says something about $s_n(A)$ only if $m$ is larger than $C^2 K^4 n$. If $m$ is much larger than that, then $A / \sqrt m$ changes no length by more than a small factor. We solve $\delta = C K^2 (\sqrt n + t)/\sqrt m$ for $m$.
 
 ::: corollary cor:rmn-isometry (Tall random matrices are nearly isometries) {lean="none: rests on thm:rmn-two-sided"}
 Let $A$ be as in @thm:rmn-two-sided, let $0 < \delta \le 1$ and $t \ge 0$. If $m \ge 144 K^4 (\sqrt n + t)^2 / \delta^2$, then with a probability of at least $1 - 2e^{-t^2}$
