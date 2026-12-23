@@ -1,0 +1,10 @@
+key: cartier1962
+type: inproceedings
+authors: [Pierre Cartier]
+title: Groupes algébriques et groupes formels
+booktitle: Colloque sur la théorie des groupes algébriques, Bruxelles, 1962
+publisher: Centre Belge de Recherches Mathématiques
+year: 1962
+pages: 87-111
+open: false
+note: In French. Defines an algebraic group as a representable functor from commutative algebras to groups, and describes a duality between commutative algebraic groups and commutative formal groups (review Zbl 0173.49001).
