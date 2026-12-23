@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong cả chương, $m$ và $n$ là các số nguyên với $1 \le m \le n$. Một tập là đo được nếu nó là $\mathcal{H}^m$-đo được.
 
 ::: definition def:rcfb-rectifiable (Tập khả trường)
-Một tập đo được $E \subset \mathbb{R}^n$ là một **tập $m$-khả trường** (từ này không chỉ nói về độ dài) nếu có một số đếm được các ánh xạ Lipschitz $f_i \colon \mathbb{R}^m \to \mathbb{R}^n$ với
+Một tập đo được $E \subset \mathbb{R}^n$ là một tập $m$-khả trường, gọi gọn là **tập khả trường** (từ này không chỉ nói về độ dài), nếu có một số đếm được các ánh xạ Lipschitz $f_i \colon \mathbb{R}^m \to \mathbb{R}^n$ với
 $$ \mathcal{H}^m \Big( E \setminus \bigcup_i f_i(\mathbb{R}^m) \Big) = 0 . $$ {#eq:rcfb-rectifiable}
 :::
 
