@@ -85,7 +85,7 @@ For $G = U(n)$ we have $\mathfrak{z} = i\mathbb{R}I$ and $\mathfrak{s} = \mathfr
 :::
 
 ::: figure fig:ccls-structure {fig=g12-ccls-structure width=1.0}
-Cocharacters in the plane $i\mathfrak{t}$ of $U(2)$. Left: the universal covering group $\mathbb{R} \times SU(2)$ has only the multiples of the coroot $(1, -1)$. Middle: $U(1) \times SU(2)$. Right: $U(2)$, with all points of $\mathbb{Z}^2$. The more points, the smaller the covering group.
+Cocharacters in the plane $i\mathfrak{t}$ of $U(2)$. Left: the universal covering group $\mathbb{R} \times SU(2)$ has only the multiples of the coroot $(1, -1)$, which are the filled points. Middle: $U(1) \times SU(2)$. Right: $U(2)$, with all points of $\mathbb{Z}^2$. The more points, the smaller the covering group.
 :::
 
 ::: check chk:ccls-structure

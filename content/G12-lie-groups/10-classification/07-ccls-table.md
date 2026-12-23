@@ -58,7 +58,7 @@ For $n \ge 6$ the diagram has only one nontrivial symmetry, which exchanges the 
 The dimensions are in @fig:ccls-table.
 
 ::: figure fig:ccls-table {fig=g12-ccls-table width=1.0}
-The simple types with rank at most $8$, by rank and dimension. The four classical families lie on the curves $n(n + 2)$, $n(2n + 1)$ and $n(2n - 1)$. The types $B_n$ and $C_n$ have the same dimension. The five exceptional types are marked with squares.
+The simple types with rank at most $8$, by rank and dimension, with a logarithmic scale for the dimension. The four classical families lie on the curves $n(n + 2)$, $n(2n + 1)$ and $n(2n - 1)$. The types $B_n$ and $C_n$ have the same dimension. The five exceptional types are marked with squares.
 :::
 
 The bounds for $n$ avoid double entries. In low rank there are the isomorphisms of @thm:lcor-low-rank: $\mathrm{Spin}(3) \cong SU(2) = Sp(1)$, $\mathrm{Spin}(4) \cong SU(2) \times SU(2)$, $\mathrm{Spin}(5) \cong Sp(2)$ and $\mathrm{Spin}(6) \cong SU(4)$. So $B_2 = C_2$ and $D_3 = A_3$, and $SO(4)$ is not simple.

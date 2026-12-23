@@ -40,12 +40,11 @@ LABEL = {5: 210, 6: 330, 7: 90, 1: 30, 2: 150, 3: 270, 4: 0}
 def picture(c):
     for a, m, b in LINES:
         for p, q in ((P[a], P[m]), (P[m], P[b])):
-            h = p + 0.58 * (q - p)
-            c.path([p, h], color="ink", width=0.8, arrow="->")
-            c.path([h, q], color="ink", width=0.8)
+            c.path([p, q], color="ink", width=0.8)
+            c.path([p, p + 0.58 * (q - p)], color="ink", width=0.8, arrow="->")
     for a0 in (30, 150, 270):
-        c.arc((0, 0), R / 2, a0, a0 + 66, color="accent", width=1.0, arrow="->")
-        c.arc((0, 0), R / 2, a0 + 64, a0 + 120, color="accent", width=1.0)
+        c.arc((0, 0), R / 2, a0, a0 + 120, color="accent", width=1.0)
+        c.arc((0, 0), R / 2, a0, a0 + 48, color="accent", width=1.0, arrow="->")
     for k, p in P.items():
         c.point(p, r=2.4)
         c.label(p, f"e_{k}", pos=LABEL[k], gap=6 if k != 4 else 8)

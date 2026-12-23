@@ -56,7 +56,7 @@ def picture(a, b, c):
     for s in (b, c):
         s.circle((0, 0), 1.0, color="muted", width=0.5)
     draw(b, EYE, circle(0.0), color="accent", width=1.2, back=0.8)
-    b.label(EYE.page(np.array([0.0, 0, -1])), "-I", pos="above right", gap=5)
+    b.label(EYE.page(np.array([0.0, 0, -1])), "-I", pos="above", gap=7)
     b.point(EYE.page(np.array([0.0, 0, -1])), hollow=True, r=1.8)
     for f in PHI:
         draw(c, EYE, circle(f), color="accent", width=1.2 if f == 0 else 0.7, back=0.5)

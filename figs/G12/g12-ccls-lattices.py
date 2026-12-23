@@ -14,15 +14,15 @@ import numpy as np
 from _ccls import draw, points
 from mhb.figlib import FULL, figure
 
-BOX = (1.6, 1.6)
+BOX = (1.1, 1.1)
 COROOTS = [(1, 0), (-1, 0), (0, 1), (0, -1)]
 Z2 = [(1, 0), (0, 1)]
 DATA = [(Z2, {(1, 1)}, r"$SU(2) \times SU(2)$"), ([(0.5, 0.5), (0, 1)], {(1, 1), (-1, -1)}, "$SO(4)$"),
         ([(0.5, 0), (0, 0.5)], {(1, 1), (-1, -1), (1, -1), (-1, 1)}, r"$SO(3) \times SO(3)$")]
 for basis, gamma, _ in DATA:
     found = []
-    for x in np.arange(-6, 7) / 4:
-        for y in np.arange(-6, 7) / 4:
+    for x in np.arange(-4, 5) / 4:
+        for y in np.arange(-4, 5) / 4:
             z = [cmath.exp(2j * math.pi * t) for t in (x, y)]
             if any(abs(z[0] - g[0]) + abs(z[1] - g[1]) < 1e-9 for g in gamma):
                 found.append((x, y))
