@@ -158,6 +158,11 @@ The map $f$ gives a bijection from the part to its image. Both have the same num
 ```lean
 import Mathlib
 
-@@LEAN@@
+example {α : Type*} [Finite α] (p : α → Prop) (f : {x // p x} → α)
+    (hf : Function.Injective f) : ∃ σ : Equiv.Perm α, ∀ x : {x // p x}, σ x = f x := by
+  classical
+  have := Fintype.ofFinite α
+  let e : {x // p x} ≃ {y // y ∈ Set.range f} := Equiv.ofInjective f hf
+  exact ⟨e.extendSubtype, fun x => e.extendSubtype_apply_of_mem x x.2⟩
 ```
 :::
