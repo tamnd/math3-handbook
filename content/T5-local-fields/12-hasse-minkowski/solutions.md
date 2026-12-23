@@ -92,7 +92,7 @@ By @eq:lqfm-ternary the form $\langle a, b, -1 \rangle$ is bad exactly at the pl
 
 1. $a = 2$, $b = 15$. The signs at $3$ and $5$ are $\left(\frac23\right) = \left(\frac25\right) = -1$. At $2$ the sign is $(-1)^{o(15)} = 1$.
 2. $a = -1$, $b = -3$. The sign at $\infty$ is $-1$, and at $3$ it is $\left(\frac{-1}3\right) = -1$. At $2$ it is $1$, because $-3 \equiv 1 \pmod 4$.
-3. $a = -7$, $b = -15$. At $\infty$ the sign is $-1$. At $3$ and $5$ it is $\left(\frac{-7}3\right) = \left(\frac23\right) = -1$ and $\left(\frac{-7}5\right) = \left(\frac35\right) = -1$. At $7$ it is $\left(\frac{-15}7\right) = \left(\frac{-1}7\right) = -1$. The number of signs is even, so the sign at $2$ is $1$.
+3. $a = -7$, $b = -15$. At $\infty$ the sign is $-1$. At $3$ and $5$ it is $\left(\frac{-7}3\right) = \left(\frac23\right) = -1$ and $\left(\frac{-7}5\right) = \left(\frac35\right) = -1$. At $7$ it is $\left(\frac{-15}7\right) = \left(\frac{-1}7\right) = -1$. The number of signs $-1$ is even, so the sign at $2$ is $1$.
 :::
 
 ::: solution exr:lhmk-all-points
