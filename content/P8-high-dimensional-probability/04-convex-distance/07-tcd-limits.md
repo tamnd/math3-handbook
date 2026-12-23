@@ -18,7 +18,7 @@ For the longest increasing chain of $n$ uniform points we now have three answers
 | convex distance | $n^{1/4}$ | median $-58.0$, $+67.4$ |
 | the law itself | $n^{1/6}$ | from $185$ to $201$ |
 
-Each interval has a probability of at least $0.95$. For the first line, sort the points by the first coordinate. Then $L_n$ is a function of $n$ independent uniform ranks: the $k$-th rank is the place of the $k$-th second coordinate among the first $k$. A change of one rank moves one point of the sequence, so it changes $L_n$ by at most $1$. Part 2 of @exr:mart-mcdiarmid gives $2e^{-2s^2/n} = 0.05$ for $s = 135.8$. The third line is from the samples of @ex:tcd-lis.
+Each of the first two intervals has a probability of at least $0.95$, and the third one contains at least $95$ percent of the samples of @ex:tcd-lis. For the first line, sort the points by the first coordinate. The second coordinates, in this order, are still independent and uniform. A change of one of them moves one point, so it changes $L_n$ by at most $1$. Part 2 of @exr:mart-mcdiarmid is for variables with finitely many values. So round the second coordinates up to multiples of $1/m$ and let $m \to \infty$. This gives $2e^{-2s^2/n} = 0.05$ for $s = 135.8$.
 
 The order $n^{1/6}$ is a theorem, and it comes with the limit law.
 
