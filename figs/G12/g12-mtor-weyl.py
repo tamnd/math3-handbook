@@ -42,4 +42,4 @@ def picture(c):
         own = np.allclose(v, H)
         c.point(p, color="accent", r=2.2)
         if own:
-            c.label(p, "H", pos="above right", gap=3)
+            c.label(p, "H", pos="above left", gap=3)

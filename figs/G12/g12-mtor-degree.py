@@ -70,7 +70,7 @@ def picture(a, b, c):
     for q in (ez, -ez, U, -U):
         c.point(eye.page(q), r=1.5)
     c.point(eye.page(x), color="accent", r=2.2)
-    c.label(eye.page(x), "x", pos="below left", gap=4, color="accent")
+    c.label(eye.page(x), "x", pos=20, gap=4, color="accent")
     c.label(eye.page(ez), "1", pos="above", gap=6)
     c.label(eye.page(-ez), "-1", pos="below", gap=6)
     c.label(u, "u", pos="below left", gap=4)
