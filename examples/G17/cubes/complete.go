@@ -2,8 +2,6 @@ package cubes
 
 import "slices"
 
-// region partial
-
 // Partial is a finite complex with a local isometry to a Salvetti complex, as a set of arrows between vertices.
 // Step[x][p] is the end of the arrow with the letter x that starts in p, or -1.
 type Partial struct {
@@ -21,6 +19,8 @@ func (p *Partial) addVertex() int {
 	}
 	return len(p.Step[0]) - 1
 }
+
+// region attach
 
 // Attach adds an arrow with the letter x at the vertex q, and all squares that it needs.
 func (p *Partial) Attach(q int, x Letter) {
@@ -42,6 +42,8 @@ func (p *Partial) Attach(q int, x Letter) {
 	}
 }
 
+// endregion attach
+
 // Read follows the word w from the vertex q, and attaches the arrows that are missing.
 func (p *Partial) Read(q int, w []Letter) int {
 	for _, x := range w {
@@ -52,6 +54,8 @@ func (p *Partial) Read(q int, w []Letter) int {
 	}
 	return q
 }
+
+// region close
 
 // Close adds an arrow from the end of each longest path of arrows with one letter to its start.
 func (p *Partial) Close() {
@@ -70,7 +74,7 @@ func (p *Partial) Close() {
 	}
 }
 
-// endregion partial
+// endregion close
 
 // NewPartial makes a complex with n vertices and no arrows.
 func NewPartial(g Graph, n int) *Partial {
