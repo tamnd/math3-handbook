@@ -1,0 +1,11 @@
+key: benson1966
+type: article
+authors: [Clark T. Benson]
+title: Minimal regular graphs of girths eight and twelve
+journal: Canadian Journal of Mathematics
+volume: 18
+year: 1966
+pages: 1091-1094
+doi: 10.4153/CJM-1966-109-8
+open: false
+note: Builds regular graphs of girth 8 and girth 12 with the least possible number of vertices.

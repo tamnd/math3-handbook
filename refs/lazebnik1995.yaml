@@ -1,0 +1,12 @@
+key: lazebnik1995
+type: article
+authors: [Felix Lazebnik, Vasiliy A. Ustimenko, Andrew J. Woldar]
+title: A new series of dense graphs of high girth
+journal: Bulletin of the American Mathematical Society
+volume: 32
+number: 1
+year: 1995
+pages: 73-79
+doi: 10.1090/s0273-0979-1995-00569-0
+open: true
+note: Builds graphs of high girth with more edges than all graphs known before for most values of the girth.

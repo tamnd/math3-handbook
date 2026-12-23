@@ -5715,6 +5715,46 @@
     vi: định lý Andrásfai-Erdős-Sós
   home: D7/01-turan-stability/06-tstb-minimum-degree
   prerequisites: [vertex-degree, chromatic-number]
+# Chapter 3 Bipartite Turán problems
+- id: zarankiewicz-function
+  term:
+    en: Zarankiewicz function
+    vi: hàm Zarankiewicz
+  home: D7/03-bipartite-turan/01-zara-opening
+  prerequisites: [complete-bipartite-graph, bipartite-graph]
+- id: kovari-sos-turan-theorem
+  term:
+    en: Kővári-Sós-Turán theorem
+    vi: định lý Kővári-Sós-Turán
+  home: D7/03-bipartite-turan/02-zara-matrix
+  prerequisites: [zarankiewicz-function, extremal-number]
+- id: norm-graph
+  term:
+    en: norm graph
+    vi: đồ thị chuẩn
+  forms:
+    en: [norm graphs]
+    vi: [các đồ thị chuẩn]
+  home: D7/03-bipartite-turan/04-zara-norm-graph
+  prerequisites: [simple-graph]
+- id: theta-graph
+  term:
+    en: theta graph
+    vi: đồ thị theta
+  forms:
+    en: [theta graphs]
+    vi: [các đồ thị theta]
+  home: D7/03-bipartite-turan/05-zara-even-cycles
+  prerequisites: [cycle-graph]
+- id: unit-distance-graph
+  term:
+    en: unit distance graph
+    vi: đồ thị khoảng cách đơn vị
+  forms:
+    en: [unit distance graphs]
+    vi: [các đồ thị khoảng cách đơn vị]
+  home: D7/03-bipartite-turan/08-zara-unit-distances
+  prerequisites: [simple-graph]
 # Chapter 4 Szemerédi's regularity lemma
 - id: edge-density
   term:

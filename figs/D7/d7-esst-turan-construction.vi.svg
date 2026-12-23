@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.25pt" height="179.03pt" viewBox="0 0 377.25 179.03">
 <!-- figure d7-esst-turan-construction from figs/D7/d7-esst-turan-construction.py, function construction; fig:esst-turan-construction -->
-<metadata id="m3-figure">{"name": "d7-esst-turan-construction", "source": "figs/D7/d7-esst-turan-construction.py", "function": "construction", "labels": ["fig:esst-turan-construction"], "sha256": "3955b660b5c4a5333e06bf52c514f19fe9eb1428fc06b51cc6ff666011b0eb33"}</metadata>
+<metadata id="m3-figure">{"name": "d7-esst-turan-construction", "source": "figs/D7/d7-esst-turan-construction.py", "function": "construction", "labels": ["fig:esst-turan-construction"], "sha256": "3955b660b5c4a5333e06bf52c514f19fe9eb1428fc06b51cc6ff666011b0eb33", "alt": "Two panels with three round classes at the corners of a triangle, with three vertices each and arrows from each class to the next one outside the triangle. Left, a shaded triangle has one vertex in each class. Right, a shaded triangle has two vertices in the top class and one in the class at the lower left, which is next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

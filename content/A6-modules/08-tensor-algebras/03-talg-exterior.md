@@ -52,7 +52,7 @@ So the coefficients of $x \wedge y$ in $\Lambda^2(R^3)$ are the $2 \times 2$ min
 
 ## Direct sums and the three series
 
-::: proposition prop:talg-exterior-sum (The exterior algebra of a direct sum)
+::: proposition prop:talg-exterior-sum (The exterior algebra of a direct sum) {lean="none: Mathlib has no splitting of the exterior algebra of a direct sum into tensor products of exterior powers"}
 Let $M$ and $N$ be free of finite rank. Then for each $k$,
 $$ \Lambda^k(M \oplus N) \cong \bigoplus_{i + j = k} \Lambda^i(M) \otimes \Lambda^j(N) , $$
 with $(x_1 \wedge \dots \wedge x_i) \otimes (y_1 \wedge \dots \wedge y_j) \mapsto x_1 \wedge \dots \wedge x_i \wedge y_1 \wedge \dots \wedge y_j$.
@@ -64,7 +64,7 @@ Take a basis $e_1, \dots, e_m$ of $M$ and $e_{m+1}, \dots, e_{m+n}$ of $N$. Spli
 
 It holds for all modules $M$ and $N$ [@bourbaki1989]. One power series records the ranks of the three algebras (@fig:talg-hilbert).
 
-::: proposition prop:talg-hilbert-series (Hilbert series)
+::: proposition prop:talg-hilbert-series (Hilbert series) {lean="none: the proof needs the ranks of the graded parts and identities of power series, a long computation that is not in Lean yet"}
 Let $M$ be free of rank $n$. The power series $\sum_k (\operatorname{rank} A^k)\, t^k$ for $A^k = T^k(M)$, $S^k(M)$ and $\Lambda^k(M)$ are
 $$ \frac{1}{1 - nt} , \qquad \frac{1}{(1 - t)^n} , \qquad (1 + t)^n . $$ {#eq:talg-hilbert}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Các độ đo bất biến"
 source: content/N16-ergodic-theory/12-amenable-groups/05-flr-invariant.md
-source_hash: "c23df119"
+source_hash: "64fa2f91"
 translator: agent
 reviewed_by: ""
 ---

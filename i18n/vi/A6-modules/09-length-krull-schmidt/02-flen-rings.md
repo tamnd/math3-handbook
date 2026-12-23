@@ -1,7 +1,7 @@
 ---
 title: Vành không giao hoán
 source: content/A6-modules/09-length-krull-schmidt/02-flen-rings.md
-source_hash: "c0bd1b24"
+source_hash: "ea2597d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $R$ là vành các ma trận
 $$ \begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \qquad (a \in \mathbb{Z},\ b, c \in \mathbb{Q}) , $$
 với phép cộng và phép nhân thông thường. Tích của hai ma trận như vậy có các phần tử $aa'$, $ab' + bc'$ và $cc'$, nên nó lại thuộc $R$.
 
-::: proposition prop:flen-left-not-right (Chỉ Noether ở bên phải)
+::: proposition prop:flen-left-not-right (Chỉ Noether ở bên phải) {lean="none: chứng minh cần một mô tả các iđêan một phía của vành tam giác, một lập luận dài mà Lean chưa có"}
 Vành $R$ ở trên là Noether phải và không là Noether trái. Nó không là Artin trái cũng không là Artin phải.
 :::
 

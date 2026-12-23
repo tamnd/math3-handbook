@@ -1,7 +1,7 @@
 ---
 title: Các bất biến Morita của vành
 source: content/A6-modules/14-morita-equivalence/05-mrt-invariants.md
-source_hash: "830cb327"
+source_hash: "8cf1c9d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một tính chất của vành là bất biến Morita khi từ $R \sim S$ và $
 
 ## Tâm
 
-::: lemma lem:mrt-center-functor (Tâm lấy từ phạm trù môđun)
+::: lemma lem:mrt-center-functor (Tâm lấy từ phạm trù môđun) {lean="none: chứng minh cần các phép biến đổi tự nhiên của hàm tử đồng nhất của một phạm trù môđun, một lập luận dài mà Lean chưa có"}
 Gọi $\mathcal{Z}(R)$ là tập các phép biến đổi tự nhiên $\alpha$ từ hàm tử đồng nhất của $R\text{-Mod}$ vào chính nó, là một vành với phép cộng và phép hợp thành. Khi đó $a \mapsto (m \mapsto am)$ là một đẳng cấu vành $Z(R) \to \mathcal{Z}(R)$, với nghịch đảo $\alpha \mapsto \alpha_R(1)$.
 :::
 
@@ -18,7 +18,7 @@ Gọi $\mathcal{Z}(R)$ là tập các phép biến đổi tự nhiên $\alpha$ t
 Với $a$ thuộc tâm, ánh xạ $m \mapsto am$ là $R$-tuyến tính và giao hoán với mỗi ánh xạ $R$-tuyến tính, nên nó tự nhiên. Ngược lại, cho $\alpha$ tự nhiên và $a = \alpha_R(1)$. Với $m \in M$, ánh xạ $\rho_m \colon R \to M$, $x \mapsto xm$, là $R$-tuyến tính, và tính tự nhiên cho $\alpha_M(m) = \alpha_M(\rho_m(1)) = \rho_m(\alpha_R(1)) = am$. Với $b \in R$, ánh xạ $x \mapsto xb$ trên $R$ là $R$-tuyến tính, nên $\alpha_R(b) = \alpha_R(1)b = ab$. Ngoài ra $\alpha_R(b) = b\alpha_R(1) = ba$, vì $\alpha_R$ là $R$-tuyến tính. Vậy $a$ thuộc tâm. Hai ánh xạ là nghịch đảo của nhau, và tích được gửi đến hợp thành.
 :::
 
-::: theorem thm:mrt-center (Tâm là bất biến Morita)
+::: theorem thm:mrt-center (Tâm là bất biến Morita) {lean="none: chứng minh dựa vào tâm như các phép biến đổi tự nhiên của hàm tử đồng nhất, mà Lean chưa có"}
 Nếu $R$ và $S$ tương đương Morita với nhau, thì $Z(R) \cong Z(S)$.
 :::
 
@@ -28,7 +28,7 @@ Cho $F$, $G$, $\eta$, $\varepsilon$ là một tương đương. Với $\alpha \i
 Tính tự nhiên của $\alpha$ đối với $\eta_M \colon M \to GFM$ cho $\alpha_{GFM} = \eta_M\alpha_M\eta_M^{-1}$. Vậy $\beta_{FM} = \theta^{-1}F(\alpha_M)\theta$ với $\theta = (\varepsilon_{FM}F(\eta_M))^{-1}$, một tự đẳng cấu của $FM$. Vì $F$ đầy đủ và trung thành, $\theta = F(c)$ với một tự đẳng cấu $c$ của $M$. Tính tự nhiên của $\alpha$ đối với $c$ cho $c\alpha_M = \alpha_Mc$, nên $\theta$ giao hoán với $F(\alpha_M)$, và $\beta_{FM} = F(\alpha_M)$. Khi đó $\alpha'_M = \eta_M^{-1}GF(\alpha_M)\eta_M = \alpha_M$ theo tính tự nhiên của $\eta$. Cùng với @lem:mrt-center-functor, $Z(R) \cong \mathcal{Z}(R) \cong \mathcal{Z}(S) \cong Z(S)$.
 :::
 
-::: theorem thm:mrt-commutative (Vành giao hoán)
+::: theorem thm:mrt-commutative (Vành giao hoán) {lean="none: chứng minh dựa vào tính bất biến Morita của tâm, mà Lean chưa có"}
 Các vành giao hoán tương đương Morita với nhau đúng khi chúng đẳng cấu.
 :::
 
@@ -42,7 +42,7 @@ Vậy $\mathbb{Z}$ tương đương Morita với mỗi $M_n(\mathbb{Z})$, nhưng
 
 Một iđêan hai phía $I$ của $R$ cho lớp $\mathcal{C}_I$ gồm các môđun trái $M$ với $IM = 0$, tức là các môđun trên $R/I$.
 
-::: proposition prop:mrt-ideals (Iđêan là bất biến Morita)
+::: proposition prop:mrt-ideals (Iđêan là bất biến Morita) {lean="none: các lớp môđun bị một iđêan linh hóa và các tính chất đóng của chúng cần một lập luận dài với các linh hóa tử, mà Lean chưa có"}
 1. Một lớp $\mathcal{C}$ các $R$-môđun trái là một lớp $\mathcal{C}_I$ đúng khi nó đóng với môđun con, thương và tích. Khi đó $I$ là duy nhất, và $I \subseteq J$ đúng khi $\mathcal{C}_J \subseteq \mathcal{C}_I$.
 2. Nếu $R \sim S$, có một song ánh từ các iđêan hai phía của $R$ lên các iđêan hai phía của $S$ bảo toàn quan hệ bao hàm. Đặc biệt, $R$ là một vành đơn đúng khi $S$ là vành đơn.
 :::
@@ -55,7 +55,7 @@ Một iđêan hai phía $I$ của $R$ cho lớp $\mathcal{C}_I$ gồm các môđ
 
 ## Vành nửa đơn
 
-::: proposition prop:mrt-semisimple (Lớp Morita của một vành nửa đơn)
+::: proposition prop:mrt-semisimple (Lớp Morita của một vành nửa đơn) {lean="none: chứng minh dựa vào định lý Morita, mà Lean chưa có"}
 Cho $R = M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$ với các vành chia $D_i$. Các vành tương đương Morita với $R$, sai khác một đẳng cấu, là các vành $M_{m_1}(D_1) \times \dots \times M_{m_r}(D_r)$ với mọi $m_i \geq 1$.
 :::
 

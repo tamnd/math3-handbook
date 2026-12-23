@@ -1,7 +1,7 @@
 ---
 title: Chỉ số của một ánh xạ
 source: content/A6-modules/02-exact-sequences/06-exsq-index.md
-source_hash: "cf3ed919"
+source_hash: "c6de9af8"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Cũng chứng minh đó, với tổng các số chiều thay cho tích các cấ
 
 ## Chỉ số của một ánh xạ hợp
 
-::: theorem thm:exsq-index-product (Chỉ số có tính nhân)
+::: theorem thm:exsq-index-product (Chỉ số có tính nhân) {lean="none: chứng minh cần dãy sáu số hạng gồm các hạt nhân và đối hạt nhân của một hợp thành, một lập luận dài mà Lean chưa có"}
 Cho $f: L \to M$ và $g: M \to N$ là các đồng cấu môđun có hạt nhân và đối hạt nhân hữu hạn. Khi đó $gf$ có hạt nhân và đối hạt nhân hữu hạn, và $i(gf) = i(g) \, i(f)$.
 :::
 

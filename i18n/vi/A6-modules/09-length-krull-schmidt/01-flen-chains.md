@@ -1,7 +1,7 @@
 ---
 title: Điều kiện dây chuyền cho môđun
 source: content/A6-modules/09-length-krull-schmidt/01-flen-chains.md
-source_hash: "790143de"
+source_hash: "403412ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset 8\mathbb{Z} \supse
 không dừng.
 4. Nhóm Prüfer $\mathbb{Z}(p^\infty)$ của @def:injf-prufer-group thì ngược lại.
 
-::: proposition prop:flen-prufer (Nhóm Prüfer)
+::: proposition prop:flen-prufer (Nhóm Prüfer) {lean="none: chứng minh cần dãy các nhóm con của nhóm Prüfer, mà Lean chưa có"}
 Cho $p$ là một số nguyên tố. $\mathbb{Z}$-môđun $\mathbb{Z}(p^\infty)$ là Artin và không là Noether.
 :::
 

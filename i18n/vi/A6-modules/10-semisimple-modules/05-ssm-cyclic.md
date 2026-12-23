@@ -1,7 +1,7 @@
 ---
 title: Đại số nhóm của các nhóm cyclic
 source: content/A6-modules/10-semisimple-modules/05-ssm-cyclic.md
-source_hash: "2201e142"
+source_hash: "41152a0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trên $\mathbb{C}$, đa thức $x^n - 1$ có $n$ nghiệm phân biệt $\zeta^j$
 $$ e_j = \frac{1}{n} \sum_{t=0}^{n-1} \zeta^{-jt} g^t . $$ {#eq:ssm-fourier}
 Một phép dịch chỉ số $t$ cho $g e_j = \zeta^j e_j$. Vậy $g^t e_l = \zeta^{lt} e_l$, và $e_j e_l = \frac{1}{n} \sum_t \zeta^{(l - j)t} e_l = \delta_{jl} e_l$. Tổng $\sum_j \zeta^{-jt}$ bằng $n$ khi $t = 0$ và bằng $0$ trong các trường hợp khác, nên $\sum_j e_j = 1$. Vậy $\mathbb{C}[C_n] = \bigoplus_j \mathbb{C} e_j$, và các tọa độ của một phần tử trong cơ sở $e_j$ là biến đổi Fourier rời rạc của nó. Với $n = 2$, hai lũy đẳng là $(1 + g)/2$ và $(1 - g)/2$. Trên $\mathbb{F}_p$ với $p \nmid n$, A4 đã tìm ra các nhân tử: $\Phi_d$ tách thành $\varphi(d)/e$ nhân tử bất khả quy có bậc $e$ bằng cấp của $p$ modulo $d$ (@prop:irrt-cyclotomic-mod-q). Chẳng hạn, $x^7 - 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1)$ trên $\mathbb{F}_2$, nên $\mathbb{F}_2[C_7] \cong \mathbb{F}_2 \times \mathbb{F}_8 \times \mathbb{F}_8$.
 
-::: algorithm alg:ssm-cyclic (Các hạng tử đơn của đại số nhóm của một nhóm cyclic)
+::: algorithm alg:ssm-cyclic (Các hạng tử đơn của đại số nhóm của một nhóm cyclic) {lean="none: chứng minh rằng phương pháp đúng cần các nhân tử của x^n - 1 theo các đa thức chia đường tròn trên trường số hữu tỉ và trên các trường hữu hạn, một lập luận dài mà Lean chưa có"}
 Đầu vào: $n \geq 1$, và $p = 0$ cho trường $\mathbb{Q}$ hoặc một số nguyên tố $p$ cho $\mathbb{F}_p$. Đầu ra: số chiều của các hạng tử đơn của $k[C_n]$, hoặc “không nửa đơn”.
 
 1. nếu $p > 0$ và $p \mid n$: trả về “không nửa đơn”
@@ -75,7 +75,7 @@ Các phép thử kiểm tra số chiều trên $\mathbb{Q}$ với $n \leq 30$, v
 
 ## Trường hợp nhỏ nhất không thỏa
 
-::: proposition prop:ssm-f2-c2 (Đại số nhóm của $C_2$ trên $\mathbb{F}_2$)
+::: proposition prop:ssm-f2-c2 (Đại số nhóm của $C_2$ trên $\mathbb{F}_2$) {lean="none: danh sách mọi môđun con cần đại số nhóm như một kiểu cụ thể và một phép xét trường hợp, một phép tính dài mà Lean chưa có"}
 Vành $\mathbb{F}_2[C_2] = \{0, 1, g, 1 + g\}$, xem như một môđun trên chính nó, có đúng ba môđun con: $0$, $L = \{0, 1 + g\}$ và toàn bộ vành. Vậy $L$ không có phần bù, và $\mathbb{F}_2[C_2]$ không nửa đơn.
 :::
 

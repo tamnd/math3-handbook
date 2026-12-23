@@ -1,7 +1,7 @@
 ---
 title: Căn của một vành Artin
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "88a7be83"
+source_hash: "591340c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Theo @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{
 
 Cho $A$ là một đại số hữu hạn chiều trên một trường $k$. Khi đó $A$ là Artin trái, vì một iđêan trái là một không gian con.
 
-::: proposition prop:jrad-finite-dimensional (Căn của một đại số)
+::: proposition prop:jrad-finite-dimensional (Căn của một đại số) {lean="none: phép thử vết trong đặc số 0 cần vết của các lũy thừa của các phép nhân trái lũy linh, một lập luận dài mà Lean chưa có"}
 Cho $A$ là một đại số hữu hạn chiều trên một trường $k$.
 
 1. $x \in J(A)$ đúng khi $ax$ lũy linh với mỗi $a \in A$.
@@ -62,7 +62,7 @@ Cho $A$ là một đại số hữu hạn chiều trên một trường $k$.
 
 Phần 2 không còn đúng trong đặc số $p$. Trong $\mathbb{F}_2[C_2]$, ánh xạ $L_1$ là ánh xạ đồng nhất của một mặt phẳng, với vết $2 = 0$, và $L_g$ hoán đổi cơ sở $1, g$, với vết $0$. Vậy mọi vết đều bằng không, trong khi $J = \mathbb{F}_2(1 + g)$ là một đường thẳng.
 
-::: algorithm alg:jrad-radical (Căn của một đại số nhỏ)
+::: algorithm alg:jrad-radical (Căn của một đại số nhỏ) {lean="none: chứng minh rằng phương pháp đúng dựa vào phép thử vết cho căn, mà Lean chưa có"}
 Đầu vào: một đại số $A$ trên $\mathbb{Q}$ hoặc trên một trường nhỏ $\mathbb{F}_p$, cho bởi các hằng số cấu trúc $e_i e_j = \sum_l c_{ijl} e_l$. Đầu ra: một cơ sở của $J(A)$.
 
 1. trên $\mathbb{Q}$: lập ma trận $T_{ij} = \operatorname{tr}(L_{e_i e_j})$, và trả về một cơ sở của hạt nhân $\{ x : Tx = 0 \}$

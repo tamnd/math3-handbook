@@ -26,7 +26,7 @@ The map $n \mapsto (n \bmod 2, n \bmod 3)$ identifies $\mathbb{Z}/6$ with $\math
 
 Let $S = M_n(k)$ with $k$ a field and $n \geq 2$, and let $e_{ii}$ be the matrix units on the diagonal. They are idempotents with $e_{11} + \cdots + e_{nn} = 1$ and $e_{ii}e_{jj} = 0$ for $i \neq j$. For a matrix $a$, the product $ae_{jj}$ keeps column $j$ of $a$ and makes the other columns $0$.
 
-::: proposition prop:proj-columns (The columns of a matrix ring)
+::: proposition prop:proj-columns (The columns of a matrix ring) {lean="none: the proof needs a rank count for modules over a matrix ring, a long argument that is not in Lean yet"}
 The left $S$-module $V = k^n$ of columns is projective and not free over $S = M_n(k)$, and $S \cong V^n$.
 :::
 

@@ -1,0 +1,12 @@
+key: furedi1996
+type: article
+authors: [Zoltán Füredi]
+title: New asymptotics for bipartite Turán numbers
+journal: Journal of Combinatorial Theory, Series A
+volume: 75
+number: 1
+year: 1996
+pages: 141-144
+doi: 10.1006/jcta.1996.0067
+open: false
+note: Finds the leading term of ex(n, K_{2,t+1}) for each fixed t.

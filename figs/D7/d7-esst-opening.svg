@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.49pt" height="157.28pt" viewBox="0 0 321.49 157.28">
 <!-- figure d7-esst-opening from figs/D7/d7-esst-opening.py, function opening; fig:esst-opening -->
-<metadata id="m3-figure">{"name": "d7-esst-opening", "source": "figs/D7/d7-esst-opening.py", "function": "opening", "labels": ["fig:esst-opening"], "sha256": "8ff854476569644fbf49a97b64f057f3b339671f0459cef8b52ca3c5cd9f2274"}</metadata>
+<metadata id="m3-figure">{"name": "d7-esst-opening", "source": "figs/D7/d7-esst-opening.py", "function": "opening", "labels": ["fig:esst-opening"], "sha256": "8ff854476569644fbf49a97b64f057f3b339671f0459cef8b52ca3c5cd9f2274", "alt": "Two graphs on the corners of a hexagon. Left, the octahedron: all pairs of corners are joined except the three pairs of opposite corners, which are dashed. Right, all pairs are joined except two dashed pairs that share the top corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
