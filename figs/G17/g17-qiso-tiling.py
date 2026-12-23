@@ -87,12 +87,12 @@ def tiling(a, b):
     for panel in (a, b):
         panel.view(-1.02, 1.02, -1.02, 1.02)
         panel.circle((0, 0), 1.0, color="muted", width=0.6)
-    for n, (k, width) in enumerate(((0.55, 0.8), (0.32, 0.6), (0.16, 0.45), (0.06, 0.25))):
+    for n, (k, width) in enumerate(((0.4, 0.8), (0.62, 0.6), (0.8, 0.45), (0.92, 0.25))):
         for m in SPHERES[n]:
             a.path(outline(m), color="ink", width=width, closed=True, fill=tint("accent", k))
     for n in range(3):
         for m in SPHERES[n]:
-            b.path(outline(m), color="light", width=0.4, closed=True)
+            b.path(outline(m), color="muted", width=0.3, closed=True)
     small = [m for s in SPHERES[:3] for m in s]
     centre = [m[0, 1] / m[1, 1] for m in small]
     edges = 0
