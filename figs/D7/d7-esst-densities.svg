@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.93pt" height="120.93pt" viewBox="0 0 377.93 120.93">
 <!-- figure d7-esst-densities from figs/D7/d7-esst-densities.py, function densities; fig:esst-densities -->
-<metadata id="m3-figure">{"name": "d7-esst-densities", "source": "figs/D7/d7-esst-densities.py", "function": "densities", "labels": ["fig:esst-densities"], "sha256": "2b648c8a52e049347610c1b674bf3d2ad57435b2963d7423974e120a3f5fc4e4", "alt": "Two horizontal lines from 0 to 1. The upper one has dots at 0, 1/2, 2/3, 3/4 and further ones that crowd towards 1, and the part from 0 to 1/2 is shaded. The lower one has dots at 0, 2/9, 4/9 and 3/4, a short thick mark a little above 5/9, and the part from 0 to 2/9 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d7-esst-densities", "source": "figs/D7/d7-esst-densities.py", "function": "densities", "labels": ["fig:esst-densities"], "sha256": "24d56f88931972da329b9a00a55ce2a0787953dbdb0ce66425835bd8dc1ebec5", "alt": "Two horizontal lines from 0 to 1. The upper one has dots at 0, 1/2, 2/3, 3/4 and further ones that crowd towards 1, and the part from 0 to 1/2 is shaded. The lower one has dots at 0, 2/9, 4/9 and 3/4, a short thick mark a little above 5/9, and the part from 0 to 2/9 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
