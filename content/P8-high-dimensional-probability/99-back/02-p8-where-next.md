@@ -14,11 +14,11 @@ Chapter 11 found a sparse vector from few measurements. P15 studies the estimate
 
 ## C12 Mathematics of Machine Learning
 
-A machine learns when its error on new data is close to its error on the sample. Chapter 9 bounded the difference for classes with a finite VC dimension. C12 builds the theory of learning from this point, with margins, kernels and neural networks. It needs C5 Numerical Optimization and Data Science as well.
+A machine learns when its error on new data is close to its error on the sample. Chapter 9 bounded the difference for classes with a finite VC dimension. C12 builds the theory of learning from this point, with margins, kernels and neural networks. It needs C5 Data Analysis as well.
 
 ## C26 Randomized Numerical Linear Algebra
 
-A large matrix can be replaced by a small random sketch of it. The bounds of Chapters 6 and 7 say how small the sketch can be. C26 uses this for least squares, for singular values and for low rank approximation. It needs C3 Numerical Analysis as well.
+A large matrix can be replaced by a small random sketch of it. The bounds of Chapters 6 and 7 say how small the sketch can be. C26 uses this for least squares, for singular values and for low rank approximation. It needs C3 Numerical Linear Algebra as well.
 
 ## N46 and G42: convex bodies in high dimension
 

@@ -8,7 +8,7 @@ The answer depends on the set. If $T$ is the whole sphere, then the largest prod
 
 So the number of points does not decide the size, and neither do their lengths. Each of the three cases also shows a second fact. The largest product is a function of 1,000 independent variables, and it is almost constant.
 
-The milestone of this book is a theorem of Talagrand on this question. It says that the mean of the largest product is given, up to two constant factors, by the geometry of $T$ and nothing else. One number $\gamma_2(T)$ measures how well finite sets with 2, 4, 16, 256 points and so on can come near to all points of $T$ at the same time. The constants are the same for every set in every dimension.
+The milestone of this book is a theorem of Talagrand on this question. It says that the mean of the largest product is given, up to two constant factors, by the geometry of $T$ and nothing else. One number $\gamma_2(T)$ measures how well finite sets with 1, 4, 16, 256 points and so on can come near to all points of $T$ at the same time. The constants are the same for every set in every dimension.
 
 Such questions are everywhere. The norm of a random matrix is the largest of the numbers $\langle Ax, y\rangle$ over all unit vectors $x$ and $y$. The error of an estimate from a sample is the largest error over a class of functions. The way from a sum of coin tosses to Talagrand's theorem is the way through this book, and @fig:p8-chapter-graph shows it.
 
@@ -81,7 +81,7 @@ A few examples come back in many chapters. Test each new theorem on them.
 
 - The sum of $n$ random signs, and its largest value over a set of coefficients.
 - A standard Gaussian vector $g$ in $\mathbb{R}^n$, its length and its largest coordinate.
-- A random vector of the scaled basis $\sqrt{n}\,e_1, \ldots, \sqrt{n}\,e_n$. It has the same covariance matrix as $g$, and it behaves worse in every way.
+- A random vector of the scaled basis $\sqrt{n}\,e_1, \ldots, \sqrt{n}\,e_n$. The matrix $\mathbb{E}[XX^\top]$ is $I$, as for $g$, but its projections can have much heavier tails.
 - An $m \times n$ matrix with independent random signs or Gaussian entries.
 - The points $e_k/\sqrt{1 + \log k}$, for which simple methods fail.
 
@@ -97,7 +97,7 @@ $N(T, d, \varepsilon)$ is the covering number: the least number of open balls wi
 
 $C$ and $c$ are universal constants, $C$ large and $c$ small. They can change from line to line, and they never depend on the dimension, on the law of the variables or on the set $T$. If a constant depends on something, the text says on what. A reference such as "P3, Section 7.5" points to a section of P3.
 
-A supremum over a set $T$ that is not countable needs care, since it need not be a random variable. In this book it is the supremum over a countable dense subset, or the process is separable, so that both are the same. Section 8.1 explains this rule.
+A supremum over a set $T$ that is not countable needs care, since it need not be a random variable. In this book it is the supremum over a countable dense subset, or the process is separable, so that both are the same. Sections 8.1, 9.1 and 10.2 explain this rule.
 
 ## The five parts
 
