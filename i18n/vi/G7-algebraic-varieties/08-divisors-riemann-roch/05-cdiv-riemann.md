@@ -1,7 +1,7 @@
 ---
 title: "Định lý Riemann"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/05-cdiv-riemann.md
-source_hash: "0c83c227"
+source_hash: "d8001bb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo @prop:cdiv-bound, $l(D)$ nhiều nhất là $\deg D + 1$ nếu $\deg D \ge 
 $$ s(D) = \deg D + 1 - l(D) . $$ {#eq:cdiv-defect}
 Trên $y^2 = h(x)$ với $\deg h = 2m + 1$ và $\operatorname{char} k \ne 2$, @eq:cdiv-hyperelliptic-count cho $s(nO) = m$ với mọi $n$ đủ lớn. Với $m = 1$ và $n = 0, 1, 2, 3$ các giá trị là $0, 1, 1, 1$. Định lý Riemann nói rằng trên mỗi đường cong độ hụt bị chặn bởi một số chung cho mọi ước.
 
-::: lemma lem:cdiv-defect (Ba quy tắc)
+::: lemma lem:cdiv-defect (Ba quy tắc) {lean="none: the rules for s(D) = deg D + 1 - l(D) need the finiteness of l(D), which Mathlib does not have for the spaces L(D) of the Lean files"}
 1. Ta có $s(0) = 0$.
 2. Nếu $D \sim E$ thì $s(D) = s(E)$.
 3. Nếu $D \le E$ thì $s(D) \le s(E)$.
@@ -22,7 +22,7 @@ Trên $y^2 = h(x)$ với $\deg h = 2m + 1$ và $\operatorname{char} k \ne 2$, @e
 Quy tắc 1 là $l(0) = 1$. Các ước tương đương có cùng bậc và cùng $l$. Với quy tắc 3, ta đi từ $D$ đến $E$ bằng cách mỗi lần thêm một điểm. Trong mỗi bước bậc tăng thêm $1$, và $l$ tăng nhiều nhất $1$ (@lem:cdiv-one-step).
 :::
 
-::: theorem thm:cdiv-riemann (Định lý Riemann)
+::: theorem thm:cdiv-riemann (Định lý Riemann) {lean="none: Mathlib has no finiteness of l(D) and no bound by the degree, which Riemann's theorem needs"}
 Cho $C$ là một đường cong xạ ảnh trơn.
 
 1. Có một số nguyên nhỏ nhất $g \ge 0$ sao cho $l(D) \ge \deg D + 1 - g$ với mọi ước $D$ trên $C$.

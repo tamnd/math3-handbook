@@ -1,7 +1,7 @@
 ---
 title: "Bốn đường thẳng"
 source: content/G7-algebraic-varieties/10-grassmannians/07-grsm-four-lines.md
-source_hash: "00691d63"
+source_hash: "c227e261"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các số $b_{ij} = B(p_i, p_j)$ cho biết những đường nào trong bốn �
 $$ x = b_{12}b_{34} , \quad y = b_{13}b_{24} , \quad z = b_{14}b_{23} , \qquad \Delta = x^2 + y^2 + z^2 - 2xy - 2yz - 2zx . $$ {#eq:grsm-delta}
 Nếu ta nhân một trong các vectơ $p_i$ với $c \in k^*$ thì $x$, $y$ và $z$ được nhân với $c$, và $\Delta$ được nhân với $c^2$. Vậy điều kiện $\Delta \ne 0$ chỉ phụ thuộc vào các đường thẳng.
 
-::: theorem thm:grsm-four-lines (Bốn đường thẳng)
+::: theorem thm:grsm-four-lines (Bốn đường thẳng) {lean="none: Mathlib has no Grassmannian G(2, 4) as a variety, so the two lines that meet four general lines have no statement there"}
 Cho $k$ là một trường đóng đại số có đặc số bất kỳ.
 
 1. Nếu $\Delta \ne 0$ thì có đúng hai đường thẳng trong $\mathbb{P}^3$ cắt cả bốn đường thẳng $L_1, \dots, L_4$. Điều kiện $\Delta \ne 0$ đúng trên một tập con mở khác rỗng của đa tạp bất khả quy $\mathrm{Gr}(2, 4)^4$.
@@ -61,7 +61,7 @@ Ba đường thẳng chéo nhau nằm trên một mặt bậc hai, và các đư
 
 Có một cách cũ hơn để tìm ra số hai: đưa các đường thẳng vào một vị trí đặc biệt mà ở đó ta nhìn thấy câu trả lời.
 
-::: proposition prop:grsm-rules (Các điều kiện trên các đường thẳng trong không gian)
+::: proposition prop:grsm-rules (Các điều kiện trên các đường thẳng trong không gian) {lean="none: Mathlib has no lines and planes of P^3 with the incidence of lines, so these conditions on lines in space have no statement there"}
 Cho $M, M'$ là các đường thẳng, $P, P'$ là các điểm và $H, H'$ là các mặt phẳng trong $\mathbb{P}^3$.
 
 1. Cho $M$ và $M'$ cắt nhau tại đúng một điểm $P$ và nằm trong mặt phẳng $H$. Khi đó các đường thẳng cắt cả hai là các đường thẳng đi qua $P$ và các đường thẳng trong $H$.
@@ -91,7 +91,7 @@ Vậy @eq:grsm-sigma-four là một phát biểu đúng về bốn đường th�
 
 Với các bài toán khác bước này khó hơn. Vào thời của Schubert người ta giả định rằng con số không thay đổi, miễn là nó vẫn hữu hạn. Bài toán thứ mười lăm của Hilbert đòi hỏi một chứng minh [@hilbert1902b]. Định lý dưới đây là một dạng của câu trả lời. Ta phát biểu nó mà không chứng minh. Một *cờ đầy đủ* $E$ trong $k^n$ là một xích các không gian con như trong @eq:grsm-flag, và $X_I(E)$ là đa tạp Schubert ứng với cờ $E$ thay cho cờ chuẩn. Đối chiều của nó trong $\mathrm{Gr}(r, n)$ là $r(n - r) - d(I)$.
 
-::: theorem thm:grsm-schubert (Phép tính Schubert, chỉ phát biểu)
+::: theorem thm:grsm-schubert (Phép tính Schubert, chỉ phát biểu) {lean="none: Mathlib has no Schubert varieties with their intersections and no cohomology of Grassmannians, so Schubert calculus has no statement there"}
 Cho $k$ đóng đại số có đặc số $0$, và cho $0 < r < n$.
 
 1. Cho các đối chiều của $X_{I_1}, \dots, X_{I_m}$ có tổng $r(n - r)$. Có một tập mở khác rỗng gồm các danh sách $(E^1, \dots, E^m)$ những cờ đầy đủ mà với chúng $X_{I_1}(E^1) \cap \dots \cap X_{I_m}(E^m)$ là một tập hữu hạn. Số $N(I_1, \dots, I_m)$ các điểm của nó là như nhau với mọi danh sách trong tập mở này.

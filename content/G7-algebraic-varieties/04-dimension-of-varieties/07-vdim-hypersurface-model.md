@@ -14,7 +14,7 @@ So no information is lost: the space curve is isomorphic to the plane curve @eq:
 
 The proof uses the primitive element theorem, and this needs a separable extension. Here is an example of what can go wrong in characteristic $p$. Take the line with the function field $k(y)$, and let $x = y^p$. Then $x$ is a transcendence basis of $k(y)$ over $k$, but $k(y)$ is not separable over $k(x)$. The other choice $y$ is a good one. A good choice always exists.
 
-::: lemma lem:vdim-separating (A separating transcendence basis)
+::: lemma lem:vdim-separating (A separating transcendence basis) {lean="none: Mathlib has separable extensions and transcendence bases, but not a separating transcendence basis chosen among the generators over a perfect field"}
 Let $k$ be a perfect field and $K = k(a_1, \dots, a_m)$ a finitely generated extension field. Then some of the elements $a_i$ form a transcendence basis of $K$ over $k$ such that $K$ is a finite separable extension of the field that they generate over $k$.
 :::
 
@@ -28,7 +28,7 @@ Let $\partial G/\partial T_i \ne 0$, and let $L$ be the field generated over $k$
 
 An algebraically closed field is perfect (A5, @def:sepn-perfect), so the lemma holds for our $k$.
 
-::: theorem thm:vdim-hypersurface-model (Every variety is birational to a hypersurface)
+::: theorem thm:vdim-hypersurface-model (Every variety is birational to a hypersurface) {lean="none: Mathlib has no birational equivalence of varieties and no primitive element theorem combined with a separating transcendence basis"}
 Let $X$ be an irreducible quasi-projective variety of dimension $r$. Then $X$ is birational to an irreducible hypersurface in $\mathbb{A}^{r + 1}$, and to one in $\mathbb{P}^{r + 1}$.
 :::
 

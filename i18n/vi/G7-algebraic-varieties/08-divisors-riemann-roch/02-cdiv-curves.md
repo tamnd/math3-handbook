@@ -1,7 +1,7 @@
 ---
 title: "Đường cong xạ ảnh trơn và trường hàm của chúng"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/02-cdiv-curves.md
-source_hash: "aea351a7"
+source_hash: "ccbee528"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Trên đường thẳng, $t - a$ là một phần tử đơn trị hóa tại $a
 Cho $\operatorname{char} k \ne 2$ và $C : y^2 = x^3 - x$, với điểm $O$ ở vô cực. Tiếp tuyến tại $O$ là $z = 0$, nên $w = x/y$ là một phần tử đơn trị hóa tại đó. Theo @eq:cdiv-cubic-infinity và @eq:cdiv-cubic-orders, $\operatorname{ord}_O x = -2$ và $\operatorname{ord}_O y = -3$. Tại điểm $(0, 0)$ tiếp tuyến là $x = 0$. Vậy $y$ là một phần tử đơn trị hóa, và $x = y^2/(x^2 - 1)$ có cấp $2$. Theo cùng cách đó, $x - 1$ và $x + 1$ có cấp $2$ tại $(1, 0)$ và $(-1, 0)$. Tại một điểm $(a, b)$ với $b \ne 0$ tiếp tuyến không thẳng đứng, và $x - a$ là một phần tử đơn trị hóa.
 :::
 
-::: lemma lem:cdiv-finite (Hữu hạn không điểm và cực điểm)
+::: lemma lem:cdiv-finite (Hữu hạn không điểm và cực điểm) {lean="none: Mathlib has no function field of a smooth projective curve with its orders at points, so the finiteness of zeros and poles has no statement there"}
 Một hàm khác không $f \in k(C)$ chỉ có hữu hạn không điểm và cực điểm.
 :::
 
@@ -46,7 +46,7 @@ Miền xác định của $f$ là một tập mở khác rỗng, nên phần bù
 Các điểm thực của $y^2 = x^3 - x$ và một số đường thẳng đi qua $p = (0, 0)$ và một điểm thứ hai $q$ của đường cong. Ánh xạ hữu tỉ gửi $q$ tới đường thẳng của nó lúc đầu không có giá trị tại $p$. Khi $q$ tiến tới $p$, các đường thẳng quay về tiếp tuyến $x = 0$, và đó là giá trị tại $p$.
 :::
 
-::: proposition prop:cdiv-extend (Ánh xạ hữu tỉ từ một đường cong trơn)
+::: proposition prop:cdiv-extend (Ánh xạ hữu tỉ từ một đường cong trơn) {lean="none: Mathlib has no rational maps from curves to projective varieties, so their extension at smooth points has no statement there"}
 Cho $U$ là một đa tạp tựa xạ ảnh bất khả quy có số chiều $1$ mà mọi điểm đều trơn, và cho $Y$ là một đa tạp xạ ảnh. Mọi ánh xạ hữu tỉ $\varphi : U \dashrightarrow Y$ đều là một cấu xạ: miền xác định của nó là $U$.
 :::
 
@@ -56,7 +56,7 @@ Cho $Y \subseteq \mathbb{P}^n$ và $p \in U$. Trên một tập mở khác rỗn
 
 Mỗi giả thiết đều cần thiết. Mặt phẳng có số chiều $2$. Với $\operatorname{char} k \ne 2$ đường cong có điểm nút $y^2 = x^2 + x^3$ không trơn, và ánh xạ $[x : y]$ có hai giới hạn tại điểm kép của nó. Nếu $Y$ là $\mathbb{A}^1$ và không xạ ảnh thì $1/t$ không có giá trị tại $t = 0$. Với $Y = \mathbb{P}^1$ nó có giá trị $\infty$. Theo cách này mỗi hàm khác hằng $f \in k(C)$ là một cấu xạ $f : C \to \mathbb{P}^1$, và các cực điểm của nó là các điểm nằm trên $\infty$.
 
-::: corollary cor:cdiv-fields (Đường cong và trường)
+::: corollary cor:cdiv-fields (Đường cong và trường) {lean="none: Mathlib has no morphisms of smooth projective curves and no function fields of them, so the equivalence with fields has no statement there"}
 Cho $C$ và $C'$ là các đường cong xạ ảnh trơn.
 
 1. Một cấu xạ $\varphi : C \to C'$ là hằng hoặc toàn ánh.
@@ -74,7 +74,7 @@ Vậy một ánh xạ song hữu tỉ giữa các đường cong xạ ảnh trơ
 
 ## Điểm là vành định giá
 
-::: proposition prop:cdiv-points (Điểm và vành định giá rời rạc)
+::: proposition prop:cdiv-points (Điểm và vành định giá rời rạc) {lean="none: Mathlib has no local rings of a smooth projective curve at its points, so the bijection with discrete valuation rings of k(C) has no statement there"}
 Ánh xạ $p \mapsto \mathcal{O}_{C,p}$ là một song ánh từ tập các điểm của $C$ đến tập các vành định giá rời rạc $V$ với $k \subseteq V$ và trường các thương $k(C)$.
 :::
 
@@ -92,7 +92,7 @@ Với $k(t)$ điều này nói rằng các vành định giá rời rạc của 
 
 Cho $M$ là một trường mở rộng hữu hạn sinh của $k$ có bậc siêu việt $1$. Ta tìm một đường cong có trường hàm này. Theo @thm:vdim-hypersurface-model có một đường cong phẳng như thế, nhưng nó có thể có điểm kỳ dị. Bao đóng nguyên loại bỏ các điểm đó.
 
-::: theorem thm:cdiv-model (Mô hình xạ ảnh trơn)
+::: theorem thm:cdiv-model (Mô hình xạ ảnh trơn) {lean="none: Mathlib has no smooth projective model of a function field of transcendence degree 1, which needs the normalization of curves"}
 Cho $M$ là một trường mở rộng hữu hạn sinh của $k$ với $\operatorname{trdeg}_k M = 1$. Có một đường cong xạ ảnh trơn $C$ với $k(C) \cong M$ như các $k$-đại số, và hai đường cong bất kỳ như thế đẳng cấu với nhau. Các điểm của $C$ tương ứng với các vành định giá rời rạc $V$ với $k \subseteq V$ và trường các thương $M$.
 :::
 
