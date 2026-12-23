@@ -18,13 +18,11 @@ At the end we go to the algebraic closure of $\mathbb{Q}_p$. It is not complete.
 
 After this chapter you can:
 
-- compare two norms on a vector space of finite dimension over a complete field;
-- compute the absolute value of an algebraic element from its minimal polynomial;
+- compute the absolute value of an algebraic element from its minimal polynomial, and say why there is only one extension;
 - find the ramification index, the residue degree and a basis of the ring $\mathcal{O}_L$;
 - read the valuations of the roots of a polynomial from its Newton polygon, and split the polynomial over $K$;
 - decide with Krasner's lemma that two polynomials give the same field;
-- find all places of a finite separable extension over a given place, and their degrees;
-- describe the action of a Galois group on places;
+- find all places of a finite separable extension over a given place, their degrees, and the action of a Galois group on them;
 - say why $\bar{\mathbb{Q}}_p$ is not complete, and why $\mathbb{C}_p$ is algebraically closed.
 
 ## Prerequisites
