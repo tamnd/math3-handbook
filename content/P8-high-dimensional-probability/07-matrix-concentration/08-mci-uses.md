@@ -16,7 +16,7 @@ So if $d \ge \frac{16}{3} \delta^{-2} \log n$, then $\lVert A - \mathbb{E} A \rV
 For $i < j$ let $B_{ij} = e_i e_j^{\mathsf T} + e_j e_i^{\mathsf T}$, and let $a_{ij}$ be the entries of $A$. The matrices $X_{ij} = (a_{ij} - p_{ij}) B_{ij}$ are independent with mean $0$, their sum is $A - \mathbb{E} A$, and $\lVert X_{ij} \rVert \le 1$. Since $B_{ij}^2 = e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$, the matrix $\sum_{i<j} \mathbb{E} X_{ij}^2$ is diagonal with the entries $\sum_j p_{ij} (1 - p_{ij}) \le d$. So $\sigma^2 \le d$. For $\sigma = 0$ we have $A = \mathbb{E} A$ almost surely. Otherwise @thm:mci-bernstein with $t = \delta d$ has the exponent $-\frac{\delta^2 d}{2(1 + \delta/3)} \le -\frac38 \delta^2 d$.
 :::
 
-Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. So $\lVert A - \mathbb{E} A \rVert \ge \sqrt k - d$, which is larger than $\delta d$ for a large $k$. In the simulation of @fig:mci-graph the bound is between $2$ and $2.4$ times the mean.
+Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k \ge 0$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. So $\lVert A - \mathbb{E} A \rVert \ge \sqrt k - d$, which is larger than $\delta d$ for a large $k$. In the simulation of @fig:mci-graph the bound is between $2$ and $2.4$ times the mean.
 
 ::: figure fig:mci-graph {fig=p8-mci-graph width=0.85}
 The mean of $\lVert A - \mathbb{E} A \rVert / d$ for $20$ random graphs $G(400, p)$ each, against the expected degree $d$ on a logarithmic axis: the dots. The solid line is $2/\sqrt d$. The dashed line is the bound @eq:mci-expectation with $\sigma^2 = d$ and $M = 1$, divided by $d$. It is cut at the top.
@@ -36,7 +36,7 @@ $$ \mathbb{E} ZZ^{\mathsf T} = \sum_{p_k > 0} \frac{\lvert c_k \rvert^2}{p_k} b_
 with a norm of at most $2r \lVert B \rVert^2 \lVert C \rVert^2$, and $\mathbb{E} Z^{\mathsf T} Z$ has the same bound. The matrices $X_i = \frac1N (Z_i - BC)$ have $\lVert X_i \rVert \le \frac{2r}{N} \lVert B \rVert \lVert C \rVert$, and $\mathbb{E} X_i X_i^{\mathsf T} \preceq \frac{1}{N^2} \mathbb{E} ZZ^{\mathsf T}$. So $\sigma^2 \le \frac{2r}{N} \lVert B \rVert^2 \lVert C \rVert^2$ in @cor:mci-rectangular.
 :::
 
-So $N \ge C r \log(m + n)/\eta^2$ terms give a mean error of at most $\eta \lVert B \rVert \lVert C \rVert$ for $0 < \eta \le 1$. The number $K$ does not occur.
+So if $N$ is at least a constant times $r \log(m + n)/\eta^2$, then the mean error is at most $\eta \lVert B \rVert \lVert C \rVert$ for $0 < \eta \le 1$. The number $K$ does not occur.
 
 ::: example ex:mci-columns (A sample of $1{,}000$ columns)
 Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^{\mathsf T}$ be $5$. For $N = 1{,}000$ and $L = \log 200$ the bound is $0.3255 + 0.0177 = 0.3432$ times $\lVert B \rVert^2$.

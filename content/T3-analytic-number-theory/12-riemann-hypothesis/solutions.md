@@ -30,7 +30,7 @@ title: Solutions
 ::: answer chk:anrh-short
 1. In Step 2, for the upper limit $1 - \eta$ of the integral. Near $\sigma = 1$ the density estimate allows $\log^6 T$ zeros. A zero with $\beta_\rho$ close enough to 1 contributes $x^{\beta_\rho - 1} \approx 1$, and this does not tend to $0$.
 2. From $1 - \frac1A$ we get $\theta > \frac{7}{12}$ and $\theta > \frac{17}{30}$.
-3. $1 - \frac{0.1}{6.4} = \frac{63}{64} = 0.984375$.
+3. Every $\theta > 1 - \frac{0.1}{6.4} = \frac{63}{64} = 0.984375$.
 :::
 
 ::: answer chk:anrh-lindelof
@@ -171,7 +171,7 @@ The first term is $O(L)$, and its integral over an interval of length $a$ is $O(
 $$ \int_{-\infty}^\infty e^{-2|v|} \, \Big| \sum_{0 < \gamma \le T} T^{i\alpha\gamma} e^{i\gamma v} \Big|^2 \, dv \ge 0 . $$
 The exchange of $\gamma$ and $\gamma'$ replaces $\alpha$ by $-\alpha$ and does not change the sum.
 
-2. This is a reading task. The outline is as follows. Near $\alpha = 0$ the function $F(\alpha, T)$ has a peak with the integral 1, which the limit for a fixed $\alpha \neq 0$ does not show. Multiply $F$ by $\frac1\lambda \max\big( 0, 1 - \frac{|\alpha|}{\lambda} \big)$ with $0 < \lambda < 1$, and integrate. The peak gives $\frac1\lambda$, and $|\alpha|$ gives $\frac\lambda3$. On the other side stands a sum over pairs of zeros with the weight $\big( \frac{\sin x}{x} \big)^2 \ge 0$, where $x = \frac{\lambda}{2} (\gamma - \gamma') \log T$. The pairs with $\gamma = \gamma'$ give $\sum_\rho m_\rho$, where $m_\rho$ is the order of $\rho$ and each zero is counted with its order. So $\sum_\rho m_\rho \le \big( \frac1\lambda + \frac\lambda3 + o(1) \big) N(T)$. For $\lambda \to 1$ the bound is $\frac43 N(T)$. Since $2 - m_\rho \le 0$ for $m_\rho \ge 2$, the number of simple zeros is at least $\sum_\rho (2 - m_\rho) \ge \big( \frac23 - o(1) \big) N(T)$.
+2. This is a reading task. The outline is as follows. Near $\alpha = 0$ the function $F(\alpha, T)$ has a peak with the integral 1, which the limit for a fixed $\alpha \neq 0$ does not show. Multiply $F$ by $\frac1\lambda \max\big( 0, 1 - \frac{|\alpha|}{\lambda} \big)$ with $0 < \lambda < 1$, and integrate. The peak gives $\frac1\lambda$, and $|\alpha|$ gives $\frac\lambda3$. On the other side stands a sum over pairs of zeros with the weight $\big( \frac{\sin x}{x} \big)^2 \frac{4}{4 + (\gamma - \gamma')^2} \ge 0$, where $x = \frac{\lambda}{2} (\gamma - \gamma') \log T$. The pairs with $\gamma = \gamma'$ give $\sum_\rho m_\rho$, where $m_\rho$ is the order of $\rho$ and each zero is counted with its order. So $\sum_\rho m_\rho \le \big( \frac1\lambda + \frac\lambda3 + o(1) \big) N(T)$. For $\lambda \to 1$ the bound is $\frac43 N(T)$. Since $2 - m_\rho \le 0$ for $m_\rho \ge 2$, the number of simple zeros is at least $\sum_\rho (2 - m_\rho) \ge \big( \frac23 - o(1) \big) N(T)$.
 :::
 
 ::: solution exr:anrh-compute

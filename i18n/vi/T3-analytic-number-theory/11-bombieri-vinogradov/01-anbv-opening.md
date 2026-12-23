@@ -43,7 +43,7 @@ Ta biết gì về $E^*(x, q)$ với một môđun? Định lý Siegel-Walfisz c
 $$ \sum_{q \le Q} E^*(x, q) = O\big( Q \sqrt x \, \log^2 x \big) \qquad (1 \le Q \le x, \ x \ge 2) . $$ {#eq:anbv-under-grh}
 Tổng này nhỏ hơn $\frac{x}{(\log x)^A}$ với $Q$ tới $\sqrt x$ chia cho một lũy thừa của $\log x$.
 
-**Mục tiêu** là kết luận cuối này mà không cần giả thuyết. Với mỗi $A > 0$, ta tìm một $B$ sao cho
+Mục tiêu là kết luận cuối này mà không cần giả thuyết. Với mỗi $A > 0$, ta tìm một $B$ sao cho
 $$ \sum_{q \le Q} E^*(x, q) = O_A\Big( \frac{x}{(\log x)^A} \Big) \qquad \text{với } Q = \frac{\sqrt x}{(\log x)^B} . $$ {#eq:anbv-goal}
 Khi đó một môđun $q$ riêng lẻ gần $Q$ vẫn có thể có sai số lớn, nhưng chỉ ít môđun có thể như vậy.
 

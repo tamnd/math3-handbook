@@ -1,0 +1,12 @@
+key: furedi1992
+type: article
+authors: [Zoltán Füredi]
+title: "The maximum number of edges in a minimal graph of diameter 2"
+journal: Journal of Graph Theory
+volume: 16
+number: 1
+year: 1992
+pages: 81-98
+doi: 10.1002/jgt.3190160110
+open: false
+note: "Proves the bound n^2/4 for all large n."

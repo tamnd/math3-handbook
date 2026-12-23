@@ -1,0 +1,12 @@
+key: naglerodlschacht2006
+type: article
+authors: [Brendan Nagle, Vojtěch Rödl, Mathias Schacht]
+title: "The counting lemma for regular k-uniform hypergraphs"
+journal: "Random Structures & Algorithms"
+volume: 28
+number: 2
+year: 2006
+pages: 113-179
+doi: 10.1002/rsa.20117
+open: false
+note: "Cited for the removal lemma for hypergraphs."
