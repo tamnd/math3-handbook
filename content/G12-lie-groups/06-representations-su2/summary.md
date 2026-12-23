@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- $SU(2)$ has one irreducible representation $V_m$ in each dimension $m + 1$, on the polynomials of degree $m$ in two variables. $V_m$ is a representation of $SO(3)$ exactly for even $m$ (@thm:sutw-irreducible).
+- $SU(2)$ has, for each $m \ge 0$, one irreducible representation $V_m$ of dimension $m + 1$, on the homogeneous polynomials of degree $m$ in two variables. $V_m$ is a representation of $SO(3)$ exactly for even $m$ (@thm:sutw-irreducible).
 - The character of $V_m$ at $d(t)$ is $\sin((m+1)t)/\sin t$, and $d(t)$ is the turn by $2t$. A class function has the mean $\frac2\pi\int_0^\pi f(t)\sin^2 t \, dt$ (@thm:sutw-integration).
 - The $\chi_m$ are orthonormal and complete (@thm:sutw-complete). The character determines the representation.
 - $V_m \otimes V_n = V_{m+n} \oplus V_{m+n-2} \oplus \dots \oplus V_{|m-n|}$, with the explicit maps $T_r$ (@thm:sutw-clebsch-gordan).
