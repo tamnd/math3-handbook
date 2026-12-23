@@ -1,7 +1,7 @@
 ---
 title: "Khung"
 source: content/C6-signal-processing/06-time-frequency/04-tfrq-frames.md
-source_hash: "ab42b7b8"
+source_hash: "bd13f6f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vì $\Phi^*$ bị chặn, tổng thứ nhất hội tụ với mọi $c \in \ell
 
 Toán tử khung khả nghịch. Theo bất đẳng thức Cauchy-Schwarz $\lVert \Phi^* \Phi f \rVert \ge A \lVert f \rVert$, nên nó là đơn ánh và ảnh của nó đóng (@thm:bop-closed-range). Một vectơ trực giao với ảnh thì nằm trong hạt nhân của $(\Phi^* \Phi)^* = \Phi^* \Phi$, nên nó bằng $0$. Do đó ảnh là $\mathcal{H}$, và nghịch đảo có chuẩn không quá $\frac1A$.
 
-::: theorem thm:tfrq-dual-frame (Khung đối ngẫu)
+::: theorem thm:tfrq-dual-frame (Khung đối ngẫu) {lean="none: Mathlib has no frame operator with its inverse and the dual frame in a Hilbert space"}
 Cho $(\varphi_n)$ là một khung với các cận $A$, $B$, và cho $\tilde\varphi_n = (\Phi^* \Phi)^{-1} \varphi_n$.
 
 1. $(\tilde\varphi_n)$ là một khung với các cận $\frac1B$, $\frac1A$, và với mọi $f \in \mathcal{H}$
@@ -90,7 +90,7 @@ for n, p := range phi {
 return u, c
 ```
 
-::: proposition prop:tfrq-frame-algorithm (Tốc độ)
+::: proposition prop:tfrq-frame-algorithm (Tốc độ) {lean="none: the rate of the frame algorithm needs the frame operator and the spectral bound of a self-adjoint operator between A and B, which Mathlib does not combine in this form"}
 Cho $u_K$ là kết quả của @alg:tfrq-frame, và cho $u$ là nghiệm của $\Phi^* \Phi u = h$. Khi đó
 $$ \lVert u - u_K \rVert \le \Big( \frac{B - A}{B + A} \Big)^K \lVert u \rVert . $$ {#eq:tfrq-frame-rate}
 :::

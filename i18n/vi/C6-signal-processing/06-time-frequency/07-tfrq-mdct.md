@@ -1,7 +1,7 @@
 ---
 title: "Lối ra của mã hóa âm thanh"
 source: content/C6-signal-processing/06-time-frequency/07-tfrq-mdct.md
-source_hash: "af113730"
+source_hash: "ed3f759d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ w[2N - 1 - n] = w[n] , \qquad w[n]^2 + w[n + N]^2 = 1 \quad (0 \le n < N) . $
 $$ \varphi_{m, k}[mN + n] = w[n] \, c_k[n] , \qquad c_k[n] = \sqrt{\frac2N} \, \cos \Big( \frac\pi N \Big( n + \frac12 + \frac N2 \Big) \Big( k + \frac12 \Big) \Big) , $$ {#eq:tfrq-mdct}
 với $0 \le n < 2N$, và bằng $0$ tại mọi vị trí khác. Ở đây $m \in \mathbb{Z}$ là số thứ tự của khối và $0 \le k < N$. Một khối gồm $2N$ mẫu chỉ có $N$ tần số.
 
-::: theorem thm:tfrq-mdct (Các côsin nhân với cửa sổ)
+::: theorem thm:tfrq-mdct (Các côsin nhân với cửa sổ) {lean="none: the orthonormal basis of windowed cosines needs the Princen-Bradley condition and the time domain aliasing cancellation, which has no short proof from Mathlib"}
 Nếu $w$ thỏa mãn @eq:tfrq-pb, các vectơ $\varphi_{m, k}$, $m \in \mathbb{Z}$, $0 \le k < N$, là một cơ sở trực chuẩn của $\ell^2(\mathbb{Z})$.
 :::
 

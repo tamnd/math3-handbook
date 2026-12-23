@@ -1,14 +1,14 @@
 ---
 title: "Tích chập dài"
 source: content/C6-signal-processing/03-discrete-fourier-transform/05-fftp-overlap.md
-source_hash: "c4ecd38a"
+source_hash: "2b2436d0"
 translator: agent
 reviewed_by: ""
 ---
 
 Một bộ lọc có $M + 1$ hệ số tác động lên một tín hiệu theo $y[n] = \sum_{m=0}^{M} h[m]\, x[n - m]$. Việc này tốn $M + 1$ phép nhân cho mỗi mẫu. Một phép biến đổi cho cả tín hiệu thì rẻ hơn, nhưng một cuộc điện thoại đang diễn ra thì chưa có mẫu cuối cùng. Ta cắt tín hiệu thành các khối.
 
-::: proposition prop:fftp-overlap-add (Chồng và cộng)
+::: proposition prop:fftp-overlap-add (Chồng và cộng) {lean="none: the block decomposition of a convolution with the overlaps of the blocks is a bookkeeping of finite sums with no short proof from Mathlib"}
 Cho $h$ là một bộ lọc có $h[n] = 0$ với $n < 0$ và với $n > M$. Cho $x$ là một tín hiệu có $x[n] = 0$ với $n < 0$, cho $B \ge 1$, và cho
 $$ x_j[n] = \begin{cases} x[n] & \text{nếu } jB \le n < (j+1)B , \\ 0 & \text{trong trường hợp còn lại,} \end{cases} \qquad j = 0, 1, 2, \dots $$
 

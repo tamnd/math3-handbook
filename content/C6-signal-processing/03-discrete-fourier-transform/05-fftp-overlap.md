@@ -4,7 +4,7 @@ title: Long convolutions
 
 A filter with $M + 1$ taps acts on a signal by $y[n] = \sum_{m=0}^{M} h[m]\, x[n - m]$. That costs $M + 1$ products per sample. One transform of the whole signal would be cheaper, but a telephone call has no last sample yet. We cut the signal into blocks.
 
-::: proposition prop:fftp-overlap-add (Overlap and add)
+::: proposition prop:fftp-overlap-add (Overlap and add) {lean="none: the block decomposition of a convolution with the overlaps of the blocks is a bookkeeping of finite sums with no short proof from Mathlib"}
 Let $h$ be a filter with $h[n] = 0$ for $n < 0$ and for $n > M$. Let $x$ be a signal with $x[n] = 0$ for $n < 0$, let $B \ge 1$, and let
 $$ x_j[n] = \begin{cases} x[n] & \text{if } jB \le n < (j+1)B , \\ 0 & \text{otherwise,} \end{cases} \qquad j = 0, 1, 2, \dots $$
 

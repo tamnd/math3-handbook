@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử khả nghịch với hữu hạn số nguyên tố ở mẫu số"
 source: content/T2-algebraic-number-theory/07-unit-theorem/07-unth-s-units.md
-source_hash: "5b5a9f43"
+source_hash: "a04543cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một **phần tử S-khả nghịch** của $K$ là một phần tử khả ngh
 
 Nói cách khác, iđêan $(u)$ là một tích các lũy thừa của các iđêan nguyên tố trong $S$, với các số mũ trong $\mathbb{Z}$. Với $K = \mathbb{Q}$ và $S = \{2, 3\}$, các phần tử $S$-khả nghịch là các số $\pm2^a3^b$. Với $S = \emptyset$, chúng là các phần tử khả nghịch của $K$.
 
-::: theorem thm:unth-s-units (Định lý về các phần tử S-khả nghịch)
+::: theorem thm:unth-s-units (Định lý về các phần tử S-khả nghịch) {lean="none: Mathlib không có định lý về các phần tử S-khả nghịch, mà chứng minh mở rộng định lý Dirichlet về phần tử khả nghịch bằng các nguyên tố trong S"}
 Cho $K$ là một trường số có ký số $(r_1, r_2)$ và $S$ là một tập hữu hạn các iđêan nguyên tố khác không của $\mathcal{O}_K$. Khi đó
 $$ \mathcal{O}_{K,S}^{\times} \cong \mu_K \times \mathbb{Z}^{r_1+r_2-1+\lvert S\rvert} . $$
 :::
@@ -55,7 +55,7 @@ Cho $x = \pm2^a$ và $y = \pm2^b$ với $x + y = 1$. Nếu cả hai dương thì
 $$ (\tfrac12, \tfrac12), \quad (2, -1), \quad (-1, 2) . $$
 :::
 
-::: proposition prop:unth-two-three (Trường hợp $S = \{2, 3\}$)
+::: proposition prop:unth-two-three (Trường hợp $S = \{2, 3\}$) {lean="none: 21 nghiệm cho các nguyên tố 2 và 3 cần một phép xét trường hợp đầy đủ mà Mathlib không có"}
 Phương trình $x + y = 1$ có đúng $21$ nghiệm $(x, y)$ là các phần tử $S$-khả nghịch của $\mathbb{Q}$ với $S = \{2, 3\}$. Chúng đến từ bốn đẳng thức
 $$ 1 + 1 = 2, \qquad 1 + 2 = 3, \qquad 1 + 3 = 4, \qquad 1 + 8 = 9 $$
 khi ta chia cho một trong các số hạng và đổi dấu.
@@ -65,7 +65,7 @@ Chứng minh là @exr:unth-two-three. Sau khi bỏ các nhân tử chung, ta ph�
 
 Với các trường và các tập $S$ lớn hơn, những lập luận sơ cấp như vậy không đủ. Nhưng tính hữu hạn là tổng quát.
 
-::: theorem thm:unth-s-unit-equation (Tính hữu hạn, phát biểu mà không chứng minh)
+::: theorem thm:unth-s-unit-equation (Tính hữu hạn, phát biểu mà không chứng minh) {lean="none: tính hữu hạn của các phương trình phần tử S-khả nghịch cần lý thuyết của Baker hoặc của Schmidt, mà Mathlib không có"}
 Cho $K$ là một trường số và $S$ là một tập hữu hạn các iđêan nguyên tố khác không của $\mathcal{O}_K$. Phương trình $x + y = 1$ chỉ có hữu hạn nghiệm là các phần tử $S$-khả nghịch của $K$.
 :::
 

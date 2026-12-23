@@ -1,7 +1,7 @@
 ---
 title: "Không gian các hàm có băng tần giới hạn"
 source: content/C6-signal-processing/02-sampling/03-smpl-space.md
-source_hash: "4d177040"
+source_hash: "6c68c508"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Gọi $\mathcal{B}_F$ là tập mọi $f \in L^2(\mathbb{R})$ có băng tần giới hạn trong $[-\frac F2, \frac F2]$. Ta luôn lấy dạng liên tục của chúng. [[plancherel-theorem|Định lý Plancherel]] biến $\mathcal{B}_F$ thành không gian mọi hàm trong $L^2(\mathbb{R})$ bằng $0$ ở ngoài $J = [-\frac F2, \frac F2]$. Không gian đó đóng, nên $\mathcal{B}_F$ là một không gian con đóng của $L^2(\mathbb{R})$.
 
-::: theorem thm:smpl-orthonormal (Hệ trực chuẩn gồm các hàm sinc đã dời)
+::: theorem thm:smpl-orthonormal (Hệ trực chuẩn gồm các hàm sinc đã dời) {lean="none: Mathlib has no Paley-Wiener space B_F of band-limited functions, so the complete orthonormal system of moved sinc functions has no statement there"}
 Các hàm $\varphi_n(t) = \sqrt F \operatorname{sinc}(Ft - n)$, $n \in \mathbb{Z}$, tạo thành một hệ trực chuẩn đầy đủ của $\mathcal{B}_F$. Với $f \in \mathcal{B}_F$, các hệ số là các mẫu:
 $$ \langle \varphi_n, f \rangle = \frac{1}{\sqrt F}\, f(n/F) . $$ {#eq:smpl-coefficient}
 :::
@@ -25,11 +25,11 @@ Vậy các mẫu là các tọa độ của $f$ trong một hệ trực chuẩn.
 
 ## Bộ lọc lý tưởng
 
-::: definition def:smpl-prefilter (Bộ lọc lý tưởng đặt trước phép lấy mẫu)
+::: definition def:smpl-prefilter (Bộ lọc lý tưởng đặt trước phép lấy mẫu) {lean="none: Mathlib has the Fourier transform on L^2 as an isometry, but the band projection P_F needs a cut off by an indicator inside L^2 between two transforms, which the Lean files do not define"}
 Gọi $P_F$ là ánh xạ đưa $f \in L^2(\mathbb{R})$ đến hàm có biến đổi $\hat f(\xi)\, \mathbf{1}_{[-F/2, F/2]}(\xi)$. Một bộ lọc được áp dụng trước khi lấy mẫu ở tốc độ $F$, để loại bỏ hoặc làm yếu các tần số trên $\frac F2$, là một **bộ lọc chống chồng phổ**, và $P_F$ là bộ lọc lý tưởng loại này.
 :::
 
-::: proposition prop:smpl-prefilter (Xấp xỉ tốt nhất, và cái giá của sự gập)
+::: proposition prop:smpl-prefilter (Xấp xỉ tốt nhất, và cái giá của sự gập) {lean="none: the best approximation and the folding error need the band projection P_F of def:smpl-prefilter with the Plancherel theorem on L^2, which the Lean files do not state"}
 Cho $f \in L^2(\mathbb{R})$.
 
 1. Với mọi $g \in \mathcal{B}_F$, $\lVert f - g \rVert^2 = \lVert f - P_F f \rVert^2 + \lVert P_F f - g \rVert^2$. Vậy $P_F f$ là hàm duy nhất của $\mathcal{B}_F$ gần $f$ nhất. Bình phương sai số của nó là $\int_{|\xi| > F/2} |\hat f(\xi)|^2 \, d\xi$, phần năng lượng nằm ngoài băng tần.

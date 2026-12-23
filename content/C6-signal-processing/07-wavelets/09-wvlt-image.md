@@ -4,7 +4,7 @@ title: Two directions
 
 An image is a function of two variables. We transform it in the direction $x$ and then in the direction $y$. For one step this gives four quarters: averages in both directions, details in one of them, and details in both. In terms of functions:
 
-::: proposition prop:wvlt-two-dimensions (Wavelets in the plane)
+::: proposition prop:wvlt-two-dimensions (Wavelets in the plane) {lean="none: the wavelets in the plane need a multiresolution analysis on L^2 of the line and tensor products of Hilbert bases of L^2, which Mathlib does not have"}
 Let $\varphi$ and $\psi$ be the scaling function and the wavelet of a multiresolution analysis. The functions
 $$ \varphi_{j, k}(x) \, \psi_{j, l}(y) , \qquad \psi_{j, k}(x) \, \varphi_{j, l}(y) , \qquad \psi_{j, k}(x) \, \psi_{j, l}(y) , \qquad j, k, l \in \mathbb{Z} , $$ {#eq:wvlt-plane}
 are an orthonormal basis of $L^2(\mathbb{R}^2)$.

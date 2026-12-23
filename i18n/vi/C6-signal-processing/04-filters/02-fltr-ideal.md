@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc thông thấp lý tưởng"
 source: content/C6-signal-processing/04-filters/02-fltr-ideal.md
-source_hash: "2316d65b"
+source_hash: "3aee43ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $0 < \omega_c < \pi$. **Bộ lọc thông thấp lý tưởng** với tần 
 $$ h[n] = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} e^{in\omega}\, d\omega = \frac{\sin \omega_c n}{\pi n} \quad (n \ne 0), \qquad h[0] = \frac{\omega_c}{\pi} . $$ {#eq:fltr-ideal-taps}
 Với $\omega_c = \frac{\pi}{2}$, các hệ số là $\frac12$ tại $0$, rồi $\frac1\pi, 0, -\frac{1}{3\pi}, 0, \frac{1}{5\pi}, \dots$ ở cả hai phía.
 
-::: proposition prop:fltr-ideal (Bộ lọc lý tưởng làm được gì và không làm được gì)
+::: proposition prop:fltr-ideal (Bộ lọc lý tưởng làm được gì và không làm được gì) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but the Lean files do not identify l^2 signals with L^2 of the circle, which the ideal filter as an orthogonal projection needs"}
 Bộ lọc thông thấp lý tưởng với tần số cắt $\omega_c$ là phép chiếu trực giao của $\ell^2$ lên tập các tín hiệu $x$ có $\hat x(\omega) = 0$ với hầu hết $\omega$ thỏa mãn $\omega_c < \lvert \omega \rvert \le \pi$. Nó không nhân quả và cũng không ổn định.
 :::
 
@@ -32,7 +32,7 @@ Bộ lọc lý tưởng cần cả bản ghi, kể cả tương lai. Một độ
 
 Một bộ lọc nhân quả khác có thể bằng đúng $0$ trên một dải không? Tại từng tần số riêng lẻ thì việc này dễ: trung bình của ba mẫu kề nhau xóa $\frac{2\pi}{3}$. Trên một khoảng thì không thể.
 
-::: theorem thm:fltr-causal-gap (Bộ lọc nhân quả ổn định không có khe)
+::: theorem thm:fltr-causal-gap (Bộ lọc nhân quả ổn định không có khe) {lean="none: Mathlib has no theorem that a causal l^1 filter whose response vanishes on an interval is 0, which needs the boundary uniqueness of functions in the Hardy space"}
 Cho $h \in \ell^1$ với $h[n] = 0$ khi $n < 0$. Nếu $\hat h(\omega) = 0$ với mọi $\omega$ trong một khoảng có độ dài dương thì $h = 0$.
 :::
 

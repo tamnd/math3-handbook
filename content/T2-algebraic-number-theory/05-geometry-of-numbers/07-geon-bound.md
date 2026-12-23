@@ -74,7 +74,7 @@ $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w
 and $a^2 - \lvert ab \rvert + b^2$ is a positive integer, since it is at least $\frac12(a^2 + b^2) > 0$.
 :::
 
-::: algorithm alg:geon-short (A shortest element of an ideal)
+::: algorithm alg:geon-short (A shortest element of an ideal) {lean="none: the input is the Hermite normal form of an ideal, which Mathlib does not have"}
 Input: a nonzero ideal $\mathfrak{a}$ of the ring of integers of an imaginary quadratic field, in Hermite normal form. Output: a reduced basis $v, w$ of $\mathfrak{a}$, so $v$ is an element of smallest norm.
 
 ```go file=examples/T2/lattice/lattice.go region=short

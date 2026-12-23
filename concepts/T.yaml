@@ -2660,6 +2660,54 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+- id: unramified-extension
+  term:
+    en: unramified extension
+    vi: mở rộng không phân nhánh
+  forms:
+    en: [unramified extensions]
+    vi: [các mở rộng không phân nhánh]
+  home: T5/06-unramified-ramified/02-lunr-unramified
+  prerequisites: [ramification-index-fields, residue-degree-fields, separable-extension]
+- id: maximal-unramified-extension
+  term:
+    en: maximal unramified extension
+    vi: mở rộng không phân nhánh cực đại
+  home: T5/06-unramified-ramified/04-lunr-maximal
+  prerequisites: [unramified-extension, algebraic-closure]
+- id: totally-ramified-extension
+  term:
+    en: totally ramified extension
+    vi: mở rộng phân nhánh hoàn toàn
+  forms:
+    en: [totally ramified extensions]
+    vi: [các mở rộng phân nhánh hoàn toàn]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [ramification-index-fields]
+- id: eisenstein-polynomial
+  term:
+    en: Eisenstein polynomial
+    vi: đa thức Eisenstein
+  forms:
+    en: [Eisenstein polynomials]
+    vi: [các đa thức Eisenstein]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [discrete-valuation, eisenstein-criterion]
+- id: tamely-ramified-extension
+  term:
+    en: tamely ramified extension
+    vi: mở rộng phân nhánh hiền
+  forms:
+    en: [tamely ramified extensions, tame extension, tame extensions]
+    vi: [các mở rộng phân nhánh hiền]
+  home: T5/06-unramified-ramified/06-lunr-tame
+  prerequisites: [ramification-index-fields, unramified-extension]
+- id: serre-mass-formula
+  term:
+    en: Serre's mass formula
+    vi: công thức khối lượng Serre
+  home: T5/06-unramified-ramified/07-lunr-finite
+  prerequisites: [totally-ramified-extension, eisenstein-polynomial]
 
 # T3 Analytic Number Theory, Chapter 5
 - id: prime-number-theorem-progressions
@@ -3132,3 +3180,131 @@
     vi: [các số phức p-adic, trường các số phức p-adic]
   home: T5/05-extensions/09-lext-complex
   prerequisites: [p-adic-number, completion, algebraic-closure]
+- id: ramification-group
+  term:
+    en: ramification group
+    vi: nhóm phân nhánh
+  forms:
+    en: [ramification groups]
+    vi: [các nhóm phân nhánh]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [galois-group, residue-field-valued, uniformizer]
+- id: wild-inertia-group
+  term:
+    en: wild inertia group
+    vi: nhóm quán tính hoang dã
+  forms:
+    en: [wild inertia groups, wild inertia]
+    vi: [các nhóm quán tính hoang dã]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [ramification-group, inertia-group-prime]
+- id: ramification-break
+  term:
+    en: ramification break
+    vi: điểm nhảy phân nhánh
+  forms:
+    en: [ramification breaks]
+    vi: [các điểm nhảy phân nhánh]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [ramification-group]
+- id: herbrand-function
+  term:
+    en: Herbrand function
+    vi: hàm Herbrand
+  forms:
+    en: [Herbrand functions]
+    vi: [các hàm Herbrand]
+  home: T5/07-ramification-groups/05-lrmg-herbrand
+  prerequisites: [ramification-group, ramification-break]
+- id: upper-numbering
+  term:
+    en: upper numbering
+    vi: cách đánh số trên
+  home: T5/07-ramification-groups/06-lrmg-upper
+  prerequisites: [herbrand-function]
+- id: hasse-arf-theorem
+  term:
+    en: Hasse-Arf theorem
+    vi: định lý Hasse-Arf
+  home: T5/07-ramification-groups/06-lrmg-upper
+  prerequisites: [upper-numbering, abelian-group]
+- id: different-extension
+  term:
+    en: different of an extension
+    vi: iđêan sai phân của một mở rộng
+  forms:
+    en: [differents of extensions]
+    vi: [các iđêan sai phân của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [different-ideal, discrete-valuation-ring, field-trace]
+- id: discriminant-extension
+  term:
+    en: discriminant of an extension
+    vi: biệt thức của một mở rộng
+  forms:
+    en: [discriminants of extensions]
+    vi: [các biệt thức của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [field-discriminant, discrete-valuation-ring, field-trace]
+- id: hilbert-different-formula
+  term:
+    en: Hilbert's formula for the different
+    vi: công thức Hilbert cho iđêan sai phân
+  home: T5/08-different-discriminant/04-ldif-hilbert
+  prerequisites: [different-extension, ramification-group]
+- id: witt-polynomial
+  term:
+    en: Witt polynomial
+    vi: đa thức Witt
+  forms:
+    en: [Witt polynomials]
+    vi: [các đa thức Witt]
+  home: T5/09-witt-vectors/02-lwit-polynomials
+  prerequisites: [polynomial-ring]
+  mathlib: wittPolynomial
+- id: witt-vector
+  term:
+    en: Witt vector
+    vi: vectơ Witt
+  forms:
+    en: [Witt vectors]
+    vi: [các vectơ Witt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-polynomial, ring-homomorphism]
+  mathlib: WittVector
+- id: ghost-component
+  term:
+    en: ghost component
+    vi: thành phần ma
+  forms:
+    en: [ghost components]
+    vi: [các thành phần ma]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: WittVector.ghostComponent
+- id: truncated-witt-vector
+  term:
+    en: truncated Witt vector
+    vi: vectơ Witt cắt cụt
+  forms:
+    en: [truncated Witt vectors]
+    vi: [các vectơ Witt cắt cụt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: TruncatedWittVector
+- id: verschiebung
+  term:
+    en: Verschiebung
+    vi: toán tử Verschiebung
+  home: T5/09-witt-vectors/04-lwit-frobenius
+  prerequisites: [witt-vector, ghost-component]
+  mathlib: WittVector.verschiebung
+- id: strict-p-ring
+  term:
+    en: strict p-ring
+    vi: p-vành ngặt
+  forms:
+    en: [strict p-rings]
+    vi: [các p-vành ngặt]
+  home: T5/09-witt-vectors/05-lwit-perfect
+  prerequisites: [frobenius-map, inverse-limit]

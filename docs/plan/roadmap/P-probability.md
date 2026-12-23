@@ -213,7 +213,7 @@ level: graduate
 prereqs: [P3, N7]
 pages: 400
 msc: [60E, 60B, 60G]
-status: planned
+status: writing
 ```
 
 **Why read it.** In high dimension, random objects are more predictable than in low dimension: a Lipschitz function of many independent variables is almost constant, and a random matrix has a predictable norm. This volume gives the tools that make such statements exact, and modern statistics, learning theory and random matrix theory use them all.

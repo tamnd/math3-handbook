@@ -6,7 +6,7 @@ Is the recursion $y[n] = 1.2\, y[n-1] - 0.8\, y[n-2] + 0.3\, y[n-3] + x[n]$ stab
 
 ## Poles inside the unit circle
 
-::: theorem thm:ztrf-stability (Stability of a recursion)
+::: theorem thm:ztrf-stability (Stability of a recursion) {lean="none: the stability criterion needs the impulse responses of thm:ztrf-rational and the absolute summability of polynomials times powers, which the Lean files do not state"}
 Let the recursion @eq:ztrf-recursion with a zero past have the transfer function $H = B/A$ in lowest terms. It is stable if and only if every pole $p \ne 0$ of $H$ has $|p| < 1$.
 :::
 

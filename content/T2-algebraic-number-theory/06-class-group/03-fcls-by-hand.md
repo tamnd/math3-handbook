@@ -6,7 +6,7 @@ The ideals of norm at most $M_K$ represent all classes. We need fewer ideals tha
 
 ## Generators and relations
 
-::: proposition prop:fcls-generators (Generators of the class group)
+::: proposition prop:fcls-generators (Generators of the class group) {lean="none: the generators and the relations of the class group from the primes of small norm need the factorization of small ideals and a reduction of the lattice of relations, which Mathlib does not have"}
 Let $\mathfrak{p}_1, \dots, \mathfrak{p}_k$ be the primes of $K$ with norm at most $M_K$.
 
 1. The classes $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$ generate $\operatorname{Cl}(K)$.

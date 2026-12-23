@@ -8,7 +8,7 @@ Random matrices need about $k \log \frac Nk$ rows. Could a clever matrix do with
 
 The idea is to find many sparse vectors that are far from each other in the 1-norm. Their images must then be far from each other too, in a suitable norm on $\mathbb{R}^m$. But in $\mathbb{R}^m$ there is room only for $3^m$ such points. The proof follows [@foucartrauhut2013, Chapter 10].
 
-::: lemma lem:cpsr-packing (Many sets with small intersections)
+::: lemma lem:cpsr-packing (Many sets with small intersections) {lean="none: the packing of k-sets with small intersections needs a counting argument with binomial coefficients and a greedy choice, which has no short proof from Mathlib"}
 Let $1 \le k \le \frac N2$. There are at least $\big( \frac{N}{4k} \big)^{k/2}$ sets of $k$ indices from $\{1, \dots, N\}$ such that any two of them have fewer than $\frac k2$ indices in common.
 :::
 
@@ -20,7 +20,7 @@ $$ \frac{\binom Nk}{2^k \binom{N-k}{p}} = \frac{1}{2^k} \cdot \frac{N (N-1) \cdo
 In the first inequality the last $p$ factors of the numerator are at least the $p$ factors of the denominator. Since $q \ge \frac k2$, the result is at least $\big( \frac{N}{4k} \big)^{k/2}$.
 :::
 
-::: theorem thm:cpsr-lower-bound (A lower bound for the measurements)
+::: theorem thm:cpsr-lower-bound (A lower bound for the measurements) {lean="none: the lower bound for the measurements needs the packing lemma and a volume argument for the images of the 1-balls, which Mathlib does not give in this form"}
 Let $A$ be a real $m \times N$ matrix with $2k \le N$, and suppose that every $2k$-sparse $x \in \mathbb{R}^N$ is a solution of basis pursuit for $y = Ax$. Then
 $$ m \ge \frac{1}{\log 9} \, k \log \frac{N}{4k} . $$ {#eq:cpsr-lower}
 :::
@@ -42,7 +42,7 @@ So the order $k \log \frac Nk$ in @thm:cpsr-gaussian cannot be improved. The con
 
 In 1795 Prony studied the pressure of vapors and wanted to write measured values as sums of exponential functions [@prony1795]. **Prony's method** solves our problem with $2k$ numbers.
 
-::: proposition prop:cpsr-prony (Sparse vectors from $2k$ numbers)
+::: proposition prop:cpsr-prony (Sparse vectors from $2k$ numbers) {lean="none: Prony's method needs the Hankel matrices of the power sums as products of Vandermonde matrices with their ranks and the polynomial with the given zeros, which has no short proof from Mathlib"}
 Let $t_1, \dots, t_N \in \mathbb{K}$ be distinct, let $x \in \mathbb{K}^N$ be $k$-sparse with $2k \le N$, and let
 $$ y_j = \sum_{i=1}^{N} x_i t_i^{\,j} , \qquad j = 0, 1, \dots, 2k - 1 . $$ {#eq:cpsr-powers}
 For $1 \le n \le k$ let $H_n$ be the $n \times n$ matrix with the entries $y_{i+j}$, $0 \le i, j < n$. Let $r = \lVert x \rVert_0 \ge 1$.
