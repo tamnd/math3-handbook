@@ -12118,19 +12118,19 @@
 - id: framed-submanifold
   term:
     en: framed submanifold
-    vi: đa tạp con có khung
+    vi: đa tạp con có khung pháp
   forms:
     en: [framed submanifolds]
-    vi: [các đa tạp con có khung]
+    vi: [các đa tạp con có khung pháp]
   home: G9/08-cobordism/04-cobd-framed
   prerequisites: [embedded-submanifold, normal-bundle]
 - id: framed-cobordism
   term:
     en: framed cobordism
-    vi: cobordism có khung
+    vi: cobordism có khung pháp
   forms:
     en: [framed cobordisms]
-    vi: [các cobordism có khung]
+    vi: [các cobordism có khung pháp]
   home: G9/08-cobordism/04-cobd-framed
   prerequisites: [framed-submanifold, cobordism]
 - id: thom-space

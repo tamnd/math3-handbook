@@ -17,9 +17,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\overline{D}_c\nu_S$ | the normal vectors of S of length at most c | @sec:tubn-tubes |
+| $\overline{D}_c\nu_S$ | the normal vectors of $S$ of length at most $c$ | @sec:tubn-tubes |
 | $X_1 \cup_\varphi X_2$ | the manifold glued from two manifolds along a part of their boundaries by a diffeomorphism | @sec:tubn-gluing |
-| $D(X)$ | the double of a manifold X with boundary | @sec:tubn-gluing |
+| $D(X)$ | the double of a manifold $X$ with boundary | @sec:tubn-gluing |
 | $M \# N$ | the connected sum of two connected oriented manifolds of the same dimension | @sec:tubn-discs |
 | $\tau$ | the reach of a submanifold of a Euclidean space | @sec:tubn-computing |
-| $\varrho(x, y)$ | the radius of the circle through y that touches the tangent space at x | @sec:tubn-computing |
+| $\varrho(x, y)$ | the radius of the circle through $y$ that touches the tangent space at $x$ | @sec:tubn-computing |

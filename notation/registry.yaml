@@ -6350,6 +6350,8 @@ symbols:
         meaning: the number of the ideals of norm at most X, in the ring of integers of K as I_K(X), or in an ideal class C as I_C(X)
       - scope: N16/07-spectral-theory
         meaning: 'the periodogram of the first N terms of a sequence, as I_N(x)'
+      - meaning: 'the s-energy of a finite measure \mu, as I_s(\mu)'
+        scope: N20
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -15196,6 +15198,11 @@ symbols:
   - latex: '\delta_X'
     meaning: the countable ordinal X \cap \omega_1 of a countable elementary submodel X
     volume: F9
+  # N20 Geometric Measure Theory, Chapter 5
+  - latex: '\operatorname{Tan}(\mu, x)'
+    meaning: 'the set of the tangent measures of a Radon measure \mu at the point x'
+    concept: tangent-measure
+    volume: N20
   # D7 Extremal Combinatorics, Chapter 7
   - latex: 'f_{.}(.)'
     meaning: 'the largest number of members of a family of w-sets without a sunflower with r petals, as f_r(w)'
