@@ -68,7 +68,7 @@ The lines that meet a disk of radius $r$ about $0$ are those with $|p| \le r$. T
 :::
 
 ::: figure fig:lhaa-lines {fig=g12-lhaa-lines width=0.6}
-Sixty random lines that meet the disk of radius $1$. The angle $\varphi$ is uniform on $[0, \pi)$ and $p$ is uniform on $[-1, 1]$. The ellipse has the half-axes $0.7$ and $0.4$ and the length $3.52$. So a line meets it with the probability $3.52/(2\pi) \approx 0.560$. Here $NN$ of the $60$ lines meet it.
+Sixty random lines that meet the disk of radius $1$. The angle $\varphi$ is uniform on $[0, \pi)$ and $p$ is uniform on $[-1, 1]$. The ellipse has the half-axes $0.7$ and $0.4$ and the length $3.52$. So a line meets it with the probability $3.52/(2\pi) \approx 0.560$. Here $36$ of the $60$ lines meet it.
 :::
 
 ::: check chk:lhaa-quotients
