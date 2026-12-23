@@ -58,7 +58,7 @@ The relative efficiency $4 f(0)^2 \sigma^2$ of the median to the mean for Studen
 
 ## Efficient or resistant
 
-The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). It loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
+The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). The median loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
 
 The choice depends on what we believe about the data, which is again the question of the model (@pit:pest-model-assumption). P7 studies estimators that stay efficient over a whole range of models.
 

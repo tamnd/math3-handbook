@@ -1,7 +1,7 @@
 ---
 title: Định lý Zsigmondy
 source: content/T1-elementary-number-theory/12-olympiad-methods/04-oly-zsigmondy.md
-source_hash: "82540eff"
+source_hash: "803a280c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các ước nguyên tố nguyên thủy $p$ của $2^n - 1$ với $2 \leq n \leq
 
 ## Một chứng minh cho $a \geq 3$
 
-Ta chứng minh trường hợp $b = 1$ và $a \geq 3$ bằng các đa thức chia đường tròn của @def:cheb-cyclotomic. Các ước nguyên tố nguyên thủy của $a^n - 1$ chia hết $\Phi_n(a)$, vì $x^n - 1$ là tích của $\Phi_n(x)$ và các $x^k - 1$ với $k$ chạy qua các ước thực sự của $n$. Theo @prop:cheb-cyclotomic-divisors, một ước nguyên tố $q$ của $\Phi_n(a)$ với $q \nmid n$ là nguyên thủy. Các ước nguyên tố còn lại rất ít.
+Ta chứng minh trường hợp $b = 1$ và $a \geq 3$ bằng các đa thức chia đường tròn của @def:cheb-cyclotomic. Các ước nguyên tố nguyên thủy của $a^n - 1$ chia hết $\Phi_n(a)$: $x^n - 1$ là tích của các $\Phi_k(x)$ với $k$ chạy qua các ước của $n$, và với một ước thực sự $k$, số $\Phi_k(a)$ là ước của $a^k - 1$, mà một ước nguyên tố nguyên thủy không chia hết $a^k - 1$. Theo @prop:cheb-cyclotomic-divisors, một ước nguyên tố $q$ của $\Phi_n(a)$ với $q \nmid n$ là nguyên thủy. Các ước nguyên tố còn lại rất ít.
 
 ::: proposition prop:oly-zsigmondy-weak (Các ước nguyên tố không nguyên thủy của $\Phi_n(a)$)
 Cho $a \geq 2$ và $n \geq 3$, và cho $q$ là một ước nguyên tố của $\Phi_n(a)$ mà không là ước nguyên tố nguyên thủy của $a^n - 1$. Khi đó $q$ là ước nguyên tố lớn nhất của $n$, và $q^2 \nmid \Phi_n(a)$. Nếu $a \geq 3$, thì $a^n - 1$ có một ước nguyên tố nguyên thủy.

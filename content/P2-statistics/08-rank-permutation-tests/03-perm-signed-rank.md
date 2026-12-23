@@ -97,7 +97,7 @@ The **Hodges-Lehmann estimator** of the centre $\theta$ of a symmetric law is th
 ::: lean def:perm-hodges-lehmann
 :::
 
-For Darwin's data the 120 Walsh averages have the median 25 eighths of an inch, which is 3.1 inches (@fig:perm-walsh). The mean is 20.9 and the median 24. The estimator lies between the two: like the median, it resists a few wild values, and like the mean, it uses all the data. Hodges and Lehmann proposed it in 1963 [@hodges1963].
+For Darwin's data the 120 Walsh averages have the median 25 eighths of an inch, which is 3.1 inches (@fig:perm-walsh). The mean is 20.9 and the median 24. The estimate 25 is a little above both. Like the median, the estimator resists a few wild values, and like the mean, it uses all the data. Hodges and Lehmann proposed it in 1963 [@hodges1963].
 
 ::: figure fig:perm-walsh {fig=p2-perm-walsh width=0.82}
 Darwin's 15 differences (top row) and their 120 Walsh averages (dots below, stacked in bins of width 4). The dashed line is the median of the Walsh averages, 25, the Hodges-Lehmann estimate.
