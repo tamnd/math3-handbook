@@ -44,6 +44,8 @@ def draw(c):
     c.helper((math.degrees(math.atan(2)), 0), (math.degrees(math.atan(2)), top))
     for k in range(1, 5):
         c.path([(math.degrees(a), length(k, a)) for a in GRID], color=f"series{k}", width=1.1)
-        c.label((45, length(k, math.pi / 4)), str(k), pos="above", color=f"series{k}", gap=3)
+        if k < 4:
+            c.label((90, length(k, 0.0)), str(k), pos="right", color=f"series{k}", gap=3)
+    c.label((45, length(4, math.pi / 4)), "4", pos="below", color="series4", gap=3)
     c.point((math.degrees(math.atan(2)), top), r=2.0)
     c.label((math.degrees(math.atan(2)), top), r"3/\sqrt5", pos="above right")

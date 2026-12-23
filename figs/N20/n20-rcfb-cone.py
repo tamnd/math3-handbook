@@ -49,7 +49,7 @@ def draw(c):
         c.path(p, color="accent", width=1.8)
     c.point((0, 0), r=2.2)
     c.label((0, 0), "x", pos="above", gap=6)
-    c.label((-2.2, 1.0), "X(x, T, a)", pos="center")
+    c.label((-1.95, 0.62), "X(x, T, a)", pos="center")
     c.label((R * math.cos(-0.95), R * math.sin(-0.95)), "B(x, r_x)", pos="below right", gap=3)
     c.label((0.5, 1.75), "E", pos="right", color="accent", gap=5)
     c.label((e, g(e)), r"\operatorname{graph}(\varphi)", pos="right", gap=3)

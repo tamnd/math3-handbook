@@ -10,10 +10,10 @@ import numpy as np
 
 from mhb.figlib import FULL, figure
 
-X = np.linspace(0, 9, 36001)
+X = np.linspace(0, 9.6, 38401)
 Y = 1.55 + 1.05 * np.sin(0.85 * X + 0.35)
 P = np.stack([X, Y], axis=1)
-SQUARES = [((1.0, 2.0), 1.0), ((4.5, 0.5), 0.5), ((7.25, 1.75), 0.25)]
+SQUARES = [((1.0, 2.0), 1.0), ((4.5, 0.5), 0.5), ((8.5, 2.5), 0.25)]
 
 
 def cross(a, b, c):
@@ -71,19 +71,19 @@ for (x, y), s in SQUARES:
     BETA.append(w / (2 * s))
     big = box((x - s, y - s), 3 * s)
     DATA.append(((x, y), s, big, cut(cut(big, n, hi), -n, -lo)))
-assert BETA[0] > 1.5 * BETA[1] > 2.2 * BETA[2] > 0
+assert BETA[0] > 1.5 * BETA[1] > 2.2 * BETA[2] > 0.2
 ALT = ("A wave with three squares of different sizes on it, each in the middle of a square three times as large. In each large "
-       "square a shaded strip holds the wave. In the largest square the strip is wide. In the smallest square it is nearly a "
-       "line.")
+       "square a shaded strip holds the wave. In the largest square the strip is wide. In the smallest square it is thin "
+       "compared with the square.")
 
 
 @figure("n20-rcfb-beta", size=(FULL * 0.9, 2.1), alt=ALT)
 def draw(c):
     for q, s, big, part in DATA:
-        c.region(part, color="accent", k=0.72)
+        c.region(part, color="accent", k=0.68)
         c.path(big, color="muted", width=0.7, closed=True)
         c.path(box(q, s), color="ink", width=0.9, closed=True)
-    c.path(P[::200], color="accent", width=1.2)
+    c.path(P[::200], color="accent", width=0.8)
     (x, y), s = SQUARES[0]
     c.label((x, y), "Q", pos="above right", gap=3)
     c.label((x - s, y + 2 * s), "3Q", pos="below right", gap=3)

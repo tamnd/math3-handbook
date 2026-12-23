@@ -40,10 +40,9 @@ ALT = ("Two panels. (a) A sphere with seven horizontal circles at different heig
        "height 2 pi, and the region under it is shaded.")
 
 
-@figure("n20-rcfb-coarea", size=(FULL * 0.9, 2.2), panels=2, share=False, ratios=(1, 1.3), view=(AZ, EL), aspect="auto",
-        alt=ALT)
+@figure("n20-rcfb-coarea", size=(FULL * 0.9, 2.2), panels=2, share=False, ratios=(1, 1.3), view=(AZ, EL), alt=ALT)
 def draw(one, two):
-    one.aspect = "equal"
+    two.aspect = "auto"
     one.circle((0, 0), 1, color="ink", width=0.9)
     for h in HEIGHTS:
         front, back = level(h)
