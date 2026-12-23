@@ -1,7 +1,7 @@
 ---
 title: Thác triển giải tích
 source: content/N5-complex-analysis/12-gamma-zeta/01-gz-continuation.md
-source_hash: "70419fb4"
+source_hash: "f1901842"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một dãy các đĩa $D_0, \dots, D_5$ dọc đường $\gamma(s) = 4s + 1.2 i 
 
 Hai dãy dọc cùng một đường có thể dùng các đĩa khác nhau và các điểm $s_j$ khác nhau. Định lý tiếp theo nói rằng kết quả cuối cùng không phụ thuộc vào các lựa chọn này.
 
-::: theorem thm:gz-uniqueness (Tính duy nhất của thác triển dọc một đường)
+::: theorem thm:gz-uniqueness (Tính duy nhất của thác triển dọc một đường) {lean="none: needs a common subdivision of two continuations along a path; the proof is long"}
 Cho $(f_0, D_0), \dots, (f_n, D_n)$ với các điểm $s_j$, và $(g_0, E_0), \dots, (g_m, E_m)$ với các điểm $t_k$, là hai thác triển dọc cùng một đường $\gamma$. Nếu $f_0 = g_0$ gần $\gamma(0)$, thì $f_n = g_m$ trên $D_n \cap E_m$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Tiến về dung lượng"
 source: content/D5-coding-theory/13-list-decoding/08-ldec-limits.md
-source_hash: "47c0f11a"
+source_hash: "72aea341"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Theo @thm:ldec-capacity, có những mã trên bảng chữ cái lớn cho phép
 
 ## Hai họ mã tốt hơn
 
-::: proposition prop:ldec-parvaresh-vardy (Parvaresh và Vardy, chỉ phát biểu)
+::: proposition prop:ldec-parvaresh-vardy (Parvaresh và Vardy, chỉ phát biểu) {lean="none: the codes of Parvaresh and Vardy are not in Mathlib; the book gives no proof"}
 Với mỗi số nguyên $m \ge 1$, có những họ mã tốc độ $R$ trên các bảng chữ cái ngày càng lớn, với $0 < R < 1/m$. Chúng giải mã được theo danh sách trong thời gian đa thức với mọi tỉ lệ lỗi nhỏ hơn
 $$ 1 - (mR)^{m/(m+1)} . $$ {#eq:ldec-parvaresh-vardy}
 :::
@@ -27,7 +27,7 @@ Phép gấp với $m = 4$ và $n = 16$ trên $\mathbb{F}_{17}$. Bốn giá trị
 
 Tốc độ không thay đổi. Một bộ giải mã có thể dùng việc các giá trị trong một cột có liên hệ với nhau: chúng là giá trị của $f(x), f(\gamma x), f(\gamma^2 x), \dots$ tại một điểm.
 
-::: proposition prop:ldec-folded (Guruswami và Rudra, chỉ phát biểu)
+::: proposition prop:ldec-folded (Guruswami và Rudra, chỉ phát biểu) {lean="none: the theorem of Guruswami and Rudra on folded codes is not in Mathlib; the book gives no proof"}
 Cho $0 < R < 1$ và $\varepsilon > 0$. Có một họ mã Reed-Solomon gấp có tốc độ ít nhất $R$, giải mã được theo danh sách với tỉ lệ lỗi $1 - R - \varepsilon$. Thời gian, kích thước danh sách và kích thước bảng chữ cái là đa thức theo độ dài.
 :::
 

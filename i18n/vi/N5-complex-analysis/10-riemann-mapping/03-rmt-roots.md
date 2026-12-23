@@ -1,7 +1,7 @@
 ---
 title: Căn bậc hai và giới hạn của các ánh xạ đơn ánh
 source: content/N5-complex-analysis/10-riemann-mapping/03-rmt-roots.md
-source_hash: "19e8ca3c"
+source_hash: "c396e8e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Với một miền $U$ và một điểm $a \in U$, đặt
 $$ \mathcal{S}_a = \{ g \in H(U) : g \text{ đơn ánh}, \ g(U) \subseteq \mathbb{D}, \ g(a) = 0 \} . $$ {#eq:rmt-family}
 Đây là họ mà trong đó chứng minh định lý ánh xạ tìm ánh xạ của nó. Các phần tử của họ bị chặn bởi $1$, nên họ chuẩn tắc theo định lý Montel. Định lý tiếp theo tìm các giới hạn của họ.
 
-::: theorem thm:rmt-injective-limit (Các giới hạn trong họ)
+::: theorem thm:rmt-injective-limit (Các giới hạn trong họ) {lean="none: rests on cor:argp-univalent-limits"}
 Cho $U$ là một miền, $a \in U$, và cho $g_n \in \mathcal{S}_a$ hội tụ đều địa phương tới $g$. Khi đó hoặc $g \in \mathcal{S}_a$ hoặc $g$ là hằng số $0$. Vậy bao đóng của $\mathcal{S}_a$ trong $H(U)$ là $\mathcal{S}_a \cup \{ 0 \}$.
 :::
 

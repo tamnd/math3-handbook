@@ -1,7 +1,7 @@
 ---
 title: Định lý Mittag-Leffler
 source: content/N5-complex-analysis/11-entire/04-ent-mittag-leffler.md
-source_hash: "5e1574ca"
+source_hash: "aefb4647"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Một [[principal-part|phần chính]] tại một điểm $b$ là một tổng hữu hạn $\sum_{k=1}^{m} c_k (z - b)^{-k}$, một đa thức không có hạng tử tự do theo $\frac{1}{z - b}$.
 
-::: theorem thm:ent-mittag-leffler (Định lý Mittag-Leffler)
+::: theorem thm:ent-mittag-leffler (Định lý Mittag-Leffler) {lean="none: the theorem of Mittag-Leffler for meromorphic functions is not in Mathlib; the proof is long"}
 Cho $b_1, b_2, \dots$ là các điểm phân biệt với $|b_n| \to \infty$, và cho $h_n(z)$ là một phần chính tại $b_n$ với mỗi $n$. Khi đó có các đa thức $q_n$ sao cho
 $$ f(z) = \sum_{n=1}^{\infty} \big( h_n(z) - q_n(z) \big) $$ {#eq:ent-mittag-leffler}
 hội tụ đều địa phương trên $\mathbb{C}$ bỏ đi các điểm $b_n$. Hàm $f$ phân hình trên $\mathbb{C}$, các cực điểm của nó là các điểm $b_n$, và phần chính của nó tại $b_n$ là $h_n$. Mọi hàm phân hình trên $\mathbb{C}$ có các cực điểm và các phần chính này đều có dạng $f + \varphi$ với $\varphi$ là hàm nguyên.
@@ -58,7 +58,7 @@ Theo [[liouville-theorem|định lý Liouville]], $g$ là hằng, và giới h�
 
 Một hàm phân hình trên $\mathbb{C}$ có thể có vô hạn cực điểm, như $\pi \cot \pi z$. Nó vẫn là thương của hai hàm nguyên.
 
-::: theorem thm:ent-quotient (Hàm phân hình là thương)
+::: theorem thm:ent-quotient (Hàm phân hình là thương) {lean="none: rests on thm:ent-weierstrass"}
 Cho $f$ phân hình trên $\mathbb{C}$. Khi đó $f = g/h$ với $g$ và $h$ là các hàm nguyên, và có thể chọn $h$ có các không điểm đúng tại các cực điểm của $f$, với cùng cấp.
 :::
 
