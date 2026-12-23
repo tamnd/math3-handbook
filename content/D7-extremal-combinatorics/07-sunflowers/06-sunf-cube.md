@@ -26,7 +26,7 @@ The same count for all $a$-sets in $[n]$ gives $\binom na \binom aw = \binom{n}{
 $$ \lvert \mathcal{F}_a \rvert \le \binom na \, \frac{C^w}{\binom{n-a+w}{w}} . $$ {#eq:sunf-cube-level}
 The binomial coefficient in the denominator is the product of the numbers $\frac{n-a+i}{i}$ for $i = 1, \dots, w$. The smallest factor is the last one, and $n - a \ge \frac n3 \ge 2Cw$. So
 $$ \binom{n-a+w}{w} \ge \Big( \frac{n-a+w}{w} \Big)^w \ge (2C)^w , $$
-and $\lvert \mathcal{F}_a \rvert \le 2^{-w} \binom na$. For $w = 0$ this is trivially true. The sum over all $a$ in the middle is at most $2^{n-w}$. Since $w > \frac{n}{6C} - 1$, it is at most $2 \cdot 2^{(1-c)n}$.
+and $\lvert \mathcal{F}_a \rvert \le 2^{-w} \binom na$. For $w = 0$ this holds too. The sum over all $a$ in the middle is at most $2^{n-w}$. Since $w > \frac{n}{6C} - 1$, it is at most $2 \cdot 2^{(1-c)n}$.
 
 *Step 2, the outer sizes.* For $a \le \frac n3$ we have $1 \le 2^{n/3 - a}$. So
 $$ \sum_{0 \le a \le n/3} \binom na \le \sum_{a=0}^{n} \binom na \, 2^{n/3 - a} = 2^{n/3} \Big( \frac 32 \Big)^n = 2^{\beta n} , \qquad \beta = \log_2 3 - \frac 23 = 0.9182\ldots $$

@@ -36,7 +36,7 @@ For $0 \le x \le 1$ we have $h(x^2) \ge \varphi \, x \, h(x)$. Equality holds ex
 
 @fig:sunf-inequality shows the quotient of the two sides. It has the value $\varphi$ only at one point, and there the graph touches the line. So a proof with rough estimates cannot work. We count zeros of derivatives.
 
-::: figure fig:sunf-inequality {fig=d7-sunf-inequality width=1}
+::: figure fig:sunf-inequality {fig=d7-sunf-inequality width=0.68}
 The quotient $\frac{h(x^2)}{x \, h(x)}$ for $0 < x < 1$. It tends to 2 at both ends, and its smallest value is $\varphi$, at $x = \lambda = \frac 1\varphi$.
 :::
 

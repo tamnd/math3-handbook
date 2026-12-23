@@ -32,7 +32,7 @@ def draw(a, b):
         a.polygon([(0, 0), *p], width=style.VECTOR)
         for z in p:
             a.point(z)
-    a.point((0, 0), "1", pos="above", color="accent", r=3)
+    a.point((0, 0), "1", pos="left", color="accent", r=3)
     v = [(math.cos(math.radians(d)), math.sin(math.radians(d))) for d in (90, 210, 330)]
     for i, j in ((0, 1), (1, 2), (2, 0)):
         (x0, y0), (x1, y1) = v[i], v[j]

@@ -30,4 +30,4 @@ def draw(a, b):
         for t in (x, x * x):
             c.helper((t, 0), (t, h(t)))
         c.point((x, h(x)), "h(x)", pos="above right" if x > 0.5 else "above", hollow=True)
-        c.point((x * x, h(x * x)), "h(x^2)", pos="above right" if x > 0.5 else "above left")
+        c.point((x * x, h(x * x)), "h(x^2)", pos="above right" if x > 0.5 else "below right")

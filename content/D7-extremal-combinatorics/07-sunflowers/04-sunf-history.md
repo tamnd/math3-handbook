@@ -20,7 +20,7 @@ For $r = 3$ the values, rounded to two decimals, are:
 
 The new bound is better for the first time at $w = 1431$, and it stays better for all larger $w$, as we show below.
 
-For $r = 10$ the first time is $w = 963$, with $a_{10}(963) = 3202.86$ and $b_{10} = 3200$. But at $w = 1024$ the right side jumps to 3520, and $a_{10}(1024) = 3404.93$ is smaller. So for $w$ from 1024 to 1058 the old bound is better again. From $w = 1059$ on the new one is better, with $a_{10}(1059) = 3520.86$. @fig:sunf-bounds shows both cases.
+For $r = 10$ the first time is $w = 963$, with $a_{10}(963) = 3202.86$ and $b_{10} = 3200$. But at $w = 1024$ the right side jumps to 3520, and $a_{10}(1024) = 3404.93$ is smaller. So for $w$ from 1024 to 1058 the old bound is better again. From $w = 1059$ on the new one is better, with $a_{10}(1059) = 3520.86$. @fig:sunf-bounds shows both.
 :::
 
 ::: figure fig:sunf-bounds {fig=d7-sunf-bounds width=1}
@@ -49,7 +49,7 @@ A. Rao simplified the argument with ideas from coding theory and got $(C r \log(
 The bound @eq:sunf-fknp is false without the logarithm, even with a larger constant. In the block family with $w$ blocks of $m$ points the spread parameter is $\frac 1m$. A random set with a density $p$ meets all $w$ blocks with the probability $(1 - (1-p)^m)^w$, and this is small unless $pm$ is at least about $\log w$. A proof of the conjecture needs another way to find disjoint members of a spread family.
 :::
 
-What is known about the conjecture itself? A preprint of OpenAI, dated November 24, 2026, claims a proof, with a formal proof in Lean for the statement about sets of size exactly $w$ [@openai2026b]. It is not refereed at the time of writing, and this chapter does not use it.
+A preprint of OpenAI, dated November 24, 2026, claims a proof of the sunflower conjecture, with a formal proof in Lean for the statement about sets of size exactly $w$ [@openai2026b]. It is not refereed at the time of writing, and this chapter does not use it.
 
 ::: check chk:sunf-history
 1. For $r = 3$ compute $b_3(w)$ for $w = 2047$ and $w = 2048$. By what factor does the bound @eq:sunf-log-bound itself change?
