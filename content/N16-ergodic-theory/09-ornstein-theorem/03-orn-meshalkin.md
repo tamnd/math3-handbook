@@ -8,7 +8,7 @@ The frequent symbol of the second source is $o$, an open bracket without a bit. 
 
 ## Partners
 
-Let $t = (t_i)_{i \in \mathbb{Z}}$ be a sequence of signs. Let $S_0 = 0$ and $S_{i+1} - S_i = t_i$ for all $i \in \mathbb{Z}$. An open bracket at $i$ has the *partner* $j$ if $j > i$ is the least place with $S_{j+1} = S_i$. This is the usual rule for brackets. At the partner $t_j = -1$. Conversely, let $t_j = -1$, and let $i$ be the largest place $i < j$ with $S_i = S_{j+1}$. Then $t_i = 1$, and $j$ is the partner of $i$. So partners come in pairs, one open and one close bracket. How long must we wait for a partner?
+Let $t = (t_i)_{i \in \mathbb{Z}}$ be a sequence of signs. Let $S_0 = 0$ and $S_{i+1} - S_i = t_i$ for all $i \in \mathbb{Z}$. An open bracket at $i$ has the *partner* $j$ if $j > i$ is the least place with $S_{j+1} = S_i$. This is the usual rule for brackets. At the partner $t_j = -1$. Conversely, let $t_j = -1$, and let $i$ be the largest place $i < j$ with $S_i = S_{j+1}$, if there is one. Then $t_i = 1$, and $j$ is the partner of $i$. So partners come in pairs, one open and one close bracket. How long must we wait for a partner?
 
 ::: lemma lem:orn-open (Open brackets)
 Let the signs be independent and fair. For $n \ge 1$ the probability that an open bracket has no partner among the next $n$ places is

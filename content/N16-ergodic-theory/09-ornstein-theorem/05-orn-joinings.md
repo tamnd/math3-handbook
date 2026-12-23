@@ -17,7 +17,7 @@ So a joining is a coupling that respects the time. There are two extreme cases, 
 So we look for an isomorphism as a joining that lies on a graph from both sides.
 
 ::: figure fig:orn-joining {fig=n16-orn-joining width=0.95 panels=3}
-Three joinings of the shift of $(\frac12, \frac12)$ with itself. Each axis shows the number with the binary digits $x_0, x_1, \dots$ or $y_0, y_1, \dots$. Left: the product. Right: the graph of the identity. Middle: at each place $x_i = y_i$ with probability $0.9$, independently.
+Three joinings of the shift of $(\frac12, \frac12)$ with itself. Each axis shows the number with the binary digits $x_0, x_1, \dots$ or $y_0, y_1, \dots$. Left: the product. Right: the graph of the identity. Middle: at each place $x_i = y_i$ with probability $0.9$, independently. Squares with less than a thousandth of the largest mass stay white.
 :::
 
 ## The space of the joinings
@@ -37,7 +37,7 @@ Let $\mu$ and $\nu$ be ergodic measures of the shifts on $A^{\mathbb{Z}}$ and $B
 
 *Part 2.* Let $C_1, C_2, \dots$ be the cylinders of $(A \times B)^{\mathbb{Z}}$. For a joining $\lambda$ let
 $$ I_{j,n}(\lambda) = \int \Big( \frac1n \sum_{k=0}^{n-1} 1_{C_j} \circ \sigma^k - \lambda(C_j) \Big)^2 d\lambda = \frac{1}{n^2} \sum_{k, l = 0}^{n-1} \lambda(\sigma^{-k}C_j \cap \sigma^{-l}C_j) - \lambda(C_j)^2 . $$
-This is a continuous function of $\lambda$. By @thm:bkh-von-neumann, as $n \to \infty$ it tends to $\lVert P 1_{C_j} - \lambda(C_j) \rVert^2$, where $P$ is the projection of $L^2(\lambda)$ onto the invariant functions. If $\lambda$ is ergodic, these limits are $0$. If they are all $0$, then $Pf = \int f \, d\lambda$ for all $f$ in the span of the $1_{C_j}$. This span is dense in $L^2(\lambda)$, so each invariant function is constant and $\lambda$ is ergodic. The limit exists for each $\lambda$, so it is $0$ if the numbers $I_{j,n}(\lambda)$ come arbitrarily near to $0$. Hence $J_e(\mu, \nu)$ is the intersection over $j, m \ge 1$ of the open sets $\bigcup_{n \ge 1} \{ \lambda : I_{j,n}(\lambda) < \frac1m \}$.
+This is a continuous function of $\lambda$. By @thm:bkh-von-neumann, as $n \to \infty$ it tends to $\lVert P 1_{C_j} - \lambda(C_j) \rVert^2$, where $P$ is the projection of $L^2(\lambda)$ onto the invariant functions. If $\lambda$ is ergodic, these limits are $0$. If they are all $0$, then $Pf = \int f \, d\lambda$ for all $f$ in the span of the $1_{C_j}$. This span is dense in $L^2(\lambda)$, so each invariant function is constant and $\lambda$ is ergodic. Conversely, the mean of $kn$ terms is the mean of the $k$ functions $\frac1n \sum_{m<n} 1_{C_j} \circ \sigma^{m + in}$ with $0 \le i < k$. By the triangle inequality $I_{j,kn}(\lambda) \le I_{j,n}(\lambda)$, and $k \to \infty$ shows that the limit is at most $I_{j,n}(\lambda)$ for each $n$. So the limit is $0$ if these numbers come arbitrarily near to $0$. Hence $J_e(\mu, \nu)$ is the intersection over $j, m \ge 1$ of the open sets $\bigcup_{n \ge 1} \{ \lambda : I_{j,n}(\lambda) < \frac1m \}$.
 
 *Part 3.* This is the step from (1) to (4) in @thm:wmx-forms.
 :::

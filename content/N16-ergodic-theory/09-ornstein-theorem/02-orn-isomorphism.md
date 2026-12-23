@@ -2,7 +2,7 @@
 title: When two systems are the same
 ---
 
-In earlier chapters two systems were isomorphic if a map between them is one to one up to null sets. Here is the full definition, on top of @def:mps-factor.
+In earlier chapters two systems were isomorphic if a map between them is one to one up to null sets, as in @eq:kpm-isomorphic. Here is the full definition, on top of @def:mps-factor.
 
 ::: definition def:orn-isomorphism (Isomorphism)
 Let $(X, \mathcal{B}, \mu, T)$ and $(Y, \mathcal{C}, \nu, S)$ be systems. An **isomorphism of systems** is a factor map $\varphi : X' \to Y$ that is a bijection from $X'$ to a set $Y' \in \mathcal{C}$ with $\nu(Y') = 1$, such that the inverse $Y' \to X'$ is measurable. If there is one, the two systems are isomorphic.
@@ -39,7 +39,7 @@ An invariant is a property or a number that isomorphic systems share. Each notio
 
 - Ergodic, mixing of each kind (@thm:wmx-forms), and the operator $U_T$ up to unitary maps (@thm:kpm-lebesgue). They separate rotations from Bernoulli shifts, but not two Bernoulli shifts.
 - The eigenvalues. They decide everything for ergodic systems with discrete spectrum, by @thm:kpm-halmos-von-neumann, and say nothing about Bernoulli shifts.
-- Entropy (@prop:kse-invariant). It is $0$ for each rotation. For Bernoulli shifts this chapter shows that it decides everything.
+- Entropy (@prop:kse-invariant). It is $0$ for each rotation. For two-sided Bernoulli shifts with finitely many symbols this chapter shows, from one stated lemma, that it decides everything.
 
 ## The baker's map is a coin
 

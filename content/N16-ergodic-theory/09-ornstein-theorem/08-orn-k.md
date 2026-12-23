@@ -61,7 +61,7 @@ Let $T$ be an invertible system on a standard space. Then $T$ is a K-automorphis
 
 We state the following results without proof.
 
-- Each mixing two-sided Markov shift is isomorphic to a Bernoulli shift (Friedman and Ornstein [@friedmanornstein1970]).
+- Each mixing two-sided Markov shift with finitely many states is isomorphic to a Bernoulli shift (Friedman and Ornstein [@friedmanornstein1970]).
 - Each ergodic automorphism of the torus $\mathbb{T}^d$ is isomorphic to a Bernoulli shift (Katznelson [@katznelson1971]). So the cat map and the shift of any law with the entropy $\log \frac{3 + \sqrt 5}{2}$ are the same system.
 - Two Bernoulli shifts with finitely many symbols and the same entropy have an isomorphism that is finitary in both directions (Keane and Smorodinsky [@keanesmorodinsky1979]). @exr:orn-finitary defines this word.
 - A K-automorphism need not be Bernoulli. Take a fair coin $x$ and an independent fair coin $z$ with signs, and let $R(z, x) = (\sigma z, \sigma^{z_0}x)$. So a walker with the steps $z_i$ reads the scenery $x$. This skew product is a K-automorphism [@denhollandersteif2006, Theorem 2.1] and is not isomorphic to a Bernoulli shift (Kalikow [@kalikow1982]).
@@ -69,7 +69,7 @@ We state the following results without proof.
 @fig:orn-hierarchy shows the classes, with a system in each gap.
 
 ::: figure fig:orn-hierarchy {fig=n16-orn-hierarchy width=0.95}
-Classes of invertible systems, each inside the next. The system on the right lies in its class but not in the smaller one.
+Classes of invertible systems, each inside the next. Outside the innermost box, the system on the right lies in its class but not in the smaller one.
 :::
 
 In the figure the rotation is not weakly mixing by @thm:wmx-eigenfunctions, and Chacon's map is not mixing by @thm:wmx-chacon. The time-one map of the horocycle flow on a compact surface of constant negative curvature is mixing [@marcus1978] and has entropy $0$ [@paternain2006, Section 1]. So by @thm:orn-rokhlin-sinai it is not a K-automorphism.

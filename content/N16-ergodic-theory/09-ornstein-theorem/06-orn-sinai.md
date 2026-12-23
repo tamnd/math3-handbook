@@ -11,7 +11,7 @@ Let $(X, \mathcal{B}, \mu, T)$ be an invertible ergodic system, on a standard sp
 2. If $h_\mu(T) > H(p)$, then there is such a partition.
 :::
 
-Part 2 is the definition of $h_\mu(T)$ as a supremum over finite partitions (@def:kse-entropy). If $h_\mu(T) = H(p)$, the supremum must be attained. By Krieger's theorem an ergodic invertible system of finite entropy on a standard space without atoms has a finite two-sided generator [@krieger1970]. Then @thm:kse-kolmogorov-sinai gives the partition. This volume has only a part of Krieger's theorem, in @exr:kse-krieger.
+Our proof of part 1 rests on @lem:orn-approximation, which this volume states without proof. Part 2 is the definition of $h_\mu(T)$ as a supremum over finite partitions (@def:kse-entropy). If $h_\mu(T) = H(p)$, the supremum must be attained. By Krieger's theorem an ergodic invertible system of finite entropy on a standard space without atoms has a finite two-sided generator [@krieger1970]. Then @thm:kse-kolmogorov-sinai gives the partition. This volume has only a part of Krieger's theorem, in @exr:kse-krieger.
 
 ## The lemma that we take from a source
 
@@ -22,7 +22,7 @@ Let $A$ and $B$ be finite. Let $q$ be a law on $B$ with $H(q) > 0$, and let $\nu
 $$ \lambda' \{ (x, y) : y_0 \ne f(x_{-n}, \dots, x_n) \} < \varepsilon . $$ {#eq:orn-approximation}
 :::
 
-The lemma says that near each ergodic joining there is one that is almost on a graph. Burton, Keane and Serafin prove it inside the proof of their Theorem 2 [@burtonkeaneserafin2000, Section 4]. They say that the partition by $y_0$ differs little from a partition by finitely many coordinates of $x$, and such a partition gives the function $f$. The hypothesis on the entropies is needed. If $H(q)$ is larger than $h_\nu(\sigma)$, no joining is on a graph over $x$. The source uses three tools that this volume does not have in full: finite generators, the finite determinedness of Bernoulli measures, and joinings that are independent over a common factor.
+The lemma says that near each ergodic joining there is one that is almost on a graph. Burton, Keane and Serafin prove it inside the proof of their Theorem 2 [@burtonkeaneserafin2000, Sections 3 and 4]. They say that the partition by $y_0$ differs little from a partition by finitely many coordinates of $x$, and such a partition gives the function $f$. Their Theorem 1 asks that $h_\nu(\sigma)$ is less than the logarithm of the number of symbols. If $q$ is uniform, as for the fair coin, we add to $B$ a symbol that $q$ does not use. The hypothesis on the entropies is needed. If $H(q)$ is larger than $h_\nu(\sigma)$, no joining is on a graph over $x$. The source uses three tools that this volume does not have in full: finite generators, the finite determinedness of Bernoulli measures, and joinings that are independent over a common factor.
 
 ## From approximation to a code
 
@@ -31,7 +31,7 @@ We prove part 1 of @thm:orn-sinai from @lem:orn-approximation.
 
 *Step 1: a shift.* Let $A$ be the set of the cells of $\xi$. The map $x \mapsto (\text{cell of } T^i x)_{i \in \mathbb{Z}}$ is a factor map from $X$ to $A^{\mathbb{Z}}$ with an ergodic measure $\nu$. Its entropy is $h = h_\mu(T, \xi) \ge H(p)$. A factor of a factor is a factor, so it is enough to find the shift of $p$ as a factor of $(A^{\mathbb{Z}}, \nu, \sigma)$. If $H(p) = 0$, then $p$ sits on one symbol, and there is nothing to do. So let $H(p) > 0$.
 
-*Step 2: equal entropies.* There is a law $r$ on a finite set $R$ with $H(r) = h - H(p)$. Indeed, on a set with $m$ elements the laws $(1 - s)\delta + s \cdot \text{uniform}$ with $0 \le s \le 1$ have entropies that go continuously from $0$ to $\log m$. Let $q = p \times r$. Its entropy is $h$. If we forget the second part of each symbol, we get a factor map from the shift of $q$ to the shift of $p$. So it is enough to find the shift of $q$ as a factor of $\nu$. From now on $B$ is the alphabet of $q$.
+*Step 2: equal entropies.* There is a law $r$ on a finite set $R$ with $H(r) = h - H(p)$. Indeed, on a set with $m$ elements the laws $(1 - s)\delta + s \cdot \text{uniform}$ with $0 \le s \le 1$ have entropies that go continuously from $0$ to $\log m$. If $h = H(p)$, the set $R$ has one element. Let $q = p \times r$. Its entropy is $h$. If we forget the second part of each symbol, we get a factor map from the shift of $q$ to the shift of $p$. So it is enough to find the shift of $q$ as a factor of $\nu$. From now on $B$ is the alphabet of $q$.
 
 *Step 3: the right space.* Let $J = J(\nu, q^{\mathbb{Z}})$ and $J_e = J_e(\nu, q^{\mathbb{Z}})$. By part 3 of @prop:orn-ergodic-joinings $J_e$ contains $\nu \times q^{\mathbb{Z}}$. By part 2 there are open sets $U_1, U_2, \dots$ of $J$ with $J_e = \bigcap_j U_j$. Let $K$ be the closure of $J_e$ in $J$. It is a nonempty compact metric space, so it is complete.
 

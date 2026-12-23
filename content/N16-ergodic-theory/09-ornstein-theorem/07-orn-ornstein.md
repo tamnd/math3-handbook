@@ -8,6 +8,8 @@ Let $p$ and $q$ be two laws with the same entropy. By @thm:orn-sinai each of the
 Let $p$ and $q$ be laws on finite sets. The shifts of $p$ and $q$ are isomorphic exactly if $H(p) = H(q)$.
 :::
 
+Our proof that the condition is sufficient rests on @lem:orn-approximation, which this volume states without proof.
+
 ::: proof
 Isomorphic systems have the same entropy by @prop:kse-invariant, and the shift of $p$ has the entropy $H(p)$ by @cor:kse-bernoulli. So the condition is necessary.
 
