@@ -104,7 +104,7 @@ $$ \sum_{1 \le n \le v} g(n) = \int_0^v g(u) \, du - b(v) g(v) + b(0) g(0) + \in
 Here the first integral is the area of a sector and a triangle, and the second is $O(1)$ by a partial integration. As in Step 1, $\lfloor v \rfloor + \lfloor v \rfloor^2 = v^2 - 2v \, b(v) + O(1)$. So $Q = \frac{\pi x}{4} - w - 2 \sum b(g(n)) + O(1)$, and the number of points is $1 + 4 \lfloor w \rfloor + 4Q = \pi x - 8 \sum b(g(n)) + O(1)$. Since $-g''(u) = x (x - u^2)^{-3/2}$ lies between $\frac1w$ and $\frac{3}{w}$, @lem:anex-fractional-sum with $\lambda = \frac1w$ and $N \le w$ gives $O(w^{2/3} + w^{1/2}) = O(x^{1/3})$.
 :::
 
-For $x = 10^{10}$ the divisor error is 622.6 and the circle error is $-1078.9$, while $x^{1/3} = 2154.4$ and $x^{1/4} = 316.2$.
+For $x = 10^{10}$ the divisor error is 622.6 and the circle error is $-1078.9$, while $x^{1/3} = 2154.4$ and $x^{1/4} = 316.2$. @fig:anex-divisor-error shows smaller $x$.
 
 ::: figure fig:anex-divisor-error {fig=t3-anex-divisor-error width=0.95}
 The error $\Delta(x) = \sum_{n \le x} \tau(n) - x \log x - (2\gamma - 1) x$ for $x \le 10^5$, with the curves $\pm x^{1/3}$ (dashed) and $\pm x^{1/4}$.
