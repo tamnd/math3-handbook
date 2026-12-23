@@ -46,13 +46,13 @@ func Errors(s Sequence, Q int) []Row {
 
 The number $\sum_a e_a$ is a test of the program. By the check in @sec:anbv-opening it is $\pi(x) - \operatorname{li}(x) - \omega(q)$ for $q \le x$.
 
-::: figure fig:anbv-sum {fig=t3-anbv-sum width=0.85}
-The sum of the largest errors for $q \le Q$, divided by $\pi(x)$. Solid: $x = 10^6$. Dashed: $x = 10^5$. Dotted: $x = 10^4$. The horizontal line is the share $0.1$.
-:::
-
 ## The measured level
 
 @fig:anbv-sum shows the sum of the largest errors as a function of $Q$. Where does it reach a given share of $\pi(x)$? Let $Q_s$ be the greatest $Q$ for which the sum is at most $s \, \pi(x)$. The number $\frac{\log Q_s}{\log x}$ is a measured level for this $x$ and $s$.
+
+::: figure fig:anbv-sum {fig=t3-anbv-sum width=0.85}
+The sum of the largest errors for $q \le Q$, divided by $\pi(x)$. Solid: $x = 10^6$. Dashed: $x = 10^5$. Dotted: $x = 10^4$. The horizontal line is the share $0.1$.
+:::
 
 | $x$ | $Q_s$ for $s = 0.05$ | $\frac{\log Q_s}{\log x}$ | $Q_s$ for $s = 0.1$ | $\frac{\log Q_s}{\log x}$ | $Q_s$ for $s = 0.2$ | $\frac{\log Q_s}{\log x}$ |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -50,11 +50,11 @@ So the gap contributes $O\big( \frac{x \log L}{L} \big)$. We add the parts and m
 
 In the gap an upper bound of the right size is enough, because the gap is short on the scale of $\log d$.
 
+@fig:anbv-titchmarsh shows a slow approach, as the error term lets us expect: $\frac{\log\log x}{\log x}$ is still 0.19 for $x = 10^6$. The proof needs only the class $a = 1$. For one fixed class one can go beyond $\sqrt x$, and then the error becomes much smaller (@sec:anbv-level).
+
 ::: figure fig:anbv-titchmarsh {fig=t3-anbv-titchmarsh width=0.85}
 Solid: $\frac1x \sum_{p \le x} \tau(p - 1)$ for $x$ from $10^2$ to $10^6$, on a logarithmic axis. Dashed: the limit $1.9436$.
 :::
-
-@fig:anbv-titchmarsh shows a slow approach, as the error term lets us expect: $\frac{\log\log x}{\log x}$ is still 0.19 for $x = 10^6$. The proof needs only the class $a = 1$. For one fixed class one can go beyond $\sqrt x$, and then the error becomes much smaller (@sec:anbv-level).
 
 ::: check chk:anbv-titchmarsh
 1. Write the pairs $(d, m)$ for $p = 13$. Which of them does @eq:anbv-symmetry count before the factor 2?

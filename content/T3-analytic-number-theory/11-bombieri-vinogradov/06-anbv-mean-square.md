@@ -44,11 +44,11 @@ The block has the factor $1 + \log \frac QR$ in @eq:anbv-square-collected. The t
 *The last claim.* For $Q \ge x L^{-A}$ we have $QxL \ge x^2 L^{1 - A} \ge x^2 L^{-A}$. So the second term is $O_A(QxL)$.
 :::
 
+@fig:anbv-bdh shows that the sum approaches the line $Qx \log x$ from below. For $Q = x$ the quotient tends to 1 (@exr:anbv-bdh-asymptotic).
+
 ::: figure fig:anbv-bdh {fig=t3-anbv-bdh width=0.85}
 The sum of the squares for $\psi$, for all $Q \le 1000$, both axes logarithmic. Solid: $x = 10^6$. Dashed: $x = 10^5$. Dotted: $x = 10^4$. The thin straight lines are $Q x \log x$ for the same $x$.
 :::
-
-@fig:anbv-bdh shows that the sum approaches the line $Qx \log x$ from below. For $Q = x$ the quotient tends to 1 (@exr:anbv-bdh-asymptotic).
 
 ## Why larger moduli are possible
 

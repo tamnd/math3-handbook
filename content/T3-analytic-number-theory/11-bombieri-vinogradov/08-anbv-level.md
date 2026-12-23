@@ -23,13 +23,13 @@ If the errors were random with the size $\sqrt{x / q}$, their sum for $q \le Q$ 
 
 Could one replace $x^{1 - \varepsilon}$ by $x (\log x)^{-B}$? The random model would allow it, but the answer is no. Friedlander and Granville take one integer $a$ and add the errors $|\psi(x; q, a) - \frac{x}{\varphi(q)}|$ over the $q \le x (\log x)^{-B}$ that are prime to $a$. For every fixed $B > 0$ there are arbitrarily large $x$ and $a$ for which this sum is at least a positive constant times $x$ [@friedlandergranville1989]. In such a range a class has only a few primes, a power of $\log x$ of them. The conjecture for each fixed $\theta < 1$ is still open.
 
-::: figure fig:anbv-levels {fig=t3-anbv-levels width=0.95}
-Exponents $\theta$ of $Q = x^\theta$. Up to $\frac12$: the Bombieri-Vinogradov theorem. Up to $\frac12 + \frac{1}{584}$: smooth moduli and the classes that Zhang needs. Up to $\frac47$: one fixed class and special weights. Up to 1: the conjecture of Elliott and Halberstam. The lower line enlarges the part near $\frac12$.
-:::
-
 ## Moduli beyond the square root
 
 No level larger than $\frac12$ is proved. But there are results with moduli beyond $\sqrt x$, if we ask for less than the maximum over all classes and the absolute values. @fig:anbv-levels shows two of them. We state them without proof.
+
+::: figure fig:anbv-levels {fig=t3-anbv-levels width=0.95}
+Exponents $\theta$ of $Q = x^\theta$. Up to $\frac12$: the Bombieri-Vinogradov theorem. Up to $\frac12 + \frac{1}{584}$: smooth moduli and the classes that Zhang needs. Up to $\frac47$: one fixed class and special weights. Up to 1: the conjecture of Elliott and Halberstam. The lower line enlarges the part near $\frac12$.
+:::
 
 Bombieri, Friedlander and Iwaniec fix one integer $a \ne 0$. They study sums of $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$ over $q \le Q$ with $\gcd(a, q) = 1$, where the weights $\lambda(q)$ have special forms. For weights that factor well they reach $Q = x^{4/7 - \varepsilon}$. For the constant weight $\lambda(q) = 1$ the errors may cancel, and they reach $Q = x (\log x)^{-B}$ with $B$ depending on $A$. This gives a second main term in the problem of Titchmarsh and an error smaller than $x$ by any power of $\log x$ [@bfi1986].
 

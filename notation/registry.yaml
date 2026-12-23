@@ -2807,6 +2807,8 @@ symbols:
         meaning: the spectral projection E(Omega) of a Borel set Omega
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the group of the isometries of R^n, as E(n)'
+      - scope: T3/11-bombieri-vinogradov
+        meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4668,9 +4670,9 @@ symbols:
         meaning: a conjugation, a conjugate linear isometry with C^2 = 1
       - scope: G12/06-representations-su2
         meaning: 'the Casimir element X_1^2 + X_2^2 + X_3^2 of SU(2)'
-  # N3 Real Analysis, Chapter 5
       - scope: T3/11-bombieri-vinogradov
         meaning: 'the product of 1 + 1/(p(p - 1)) over all primes p, 1.9436...'
+  # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
     concept: modulus-of-continuity
@@ -13647,10 +13649,6 @@ symbols:
       - scope: T3/09-exponential-sums
         meaning: 'the sawtooth function, the fractional part of x minus 1/2'
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
-  - latex: 'E(. ; . , .)'
-    meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
-    concept: bombieri-vinogradov-theorem
-    volume: T3
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
     concept: bombieri-vinogradov-theorem

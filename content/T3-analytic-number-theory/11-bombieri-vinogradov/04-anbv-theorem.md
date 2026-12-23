@@ -26,11 +26,11 @@ $$ O\Big( \frac{x L^5}{R_1} + x^{5/6} L^6 + x^{1/2} Q L^5 \Big) . $$ {#eq:anbv-l
 The first term is $x L^{-A}$ by the choice of $R_1$. The second is $O_A(x L^{-A})$. The third is at most $x L^{5 - B} = x L^{-A}$ by the choice of $B$.
 :::
 
+@fig:anbv-ranges shows where each part of the proof works. The third term of @eq:anbv-large-conductors stops us at $\sqrt x$. It comes from the term $Q^2$ in the large sieve, which counts the characters. For $Q > \sqrt x$ there are more characters than numbers $n \le x$, and the large sieve gains nothing from the length of the sum. The first term stops us at the other end: it is good only if $r$ is larger than a power of $\log x$. So the large sieve needs help for small conductors.
+
 ::: figure fig:anbv-ranges {fig=t3-anbv-ranges width=0.95}
 The conductors $r$ on a logarithmic scale, and the tool for each range: Siegel and Walfisz up to $(\log x)^{A + 5}$, then the mean value theorem with $U = x^{1/3}$ and with $U = x^{2/3} r^{-1}$. Beyond $\sqrt x$ the bound is worse than the trivial one.
 :::
-
-@fig:anbv-ranges shows where each part of the proof works. The third term of @eq:anbv-large-conductors stops us at $\sqrt x$. It comes from the term $Q^2$ in the large sieve, which counts the characters. For $Q > \sqrt x$ there are more characters than numbers $n \le x$, and the large sieve gains nothing from the length of the sum. The first term stops us at the other end: it is good only if $r$ is larger than a power of $\log x$. So the large sieve needs help for small conductors.
 
 ## What can be computed
 
