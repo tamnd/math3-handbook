@@ -46,7 +46,7 @@ For orthogonal imaginary $x$ and $y$ this is $x(yz) = -y(xz)$, and $z = 1$ gives
 
 An automorphism of $\mathbb{O}$ is a bijective real linear map $g$ with $g(xy) = g(x)g(y)$. How many are there? Orthonormal imaginary octonions $u$, $v$, $w$ form a basic triple if $w$ is also orthogonal to $uv$. For example $(e_1, e_2, e_4)$ is one.
 
-::: lemma lem:ccls-basic-triples (Basic triples)
+::: lemma lem:ccls-basic-triples (Basic triples) {lean="none: the proof is long and is left to a later pass"}
 For each basic triple $(u, v, w)$ there is exactly one automorphism $g$ of $\mathbb{O}$ with $g(e_1) = u$, $g(e_2) = v$ and $g(e_4) = w$.
 :::
 
@@ -58,7 +58,7 @@ First, $wb = \bar bw$ for $b \in B$, because $w$ commutes with $1$ and anticommu
 
 So the group is as large as the set of the basic triples. We can count its dimension: $u$ lies in a sphere $S^6$, then $v$ in a sphere $S^5$, and $w$ in a sphere $S^3$. This gives $6 + 5 + 3 = 14$.
 
-::: theorem thm:ccls-g2 (The group $G_2$)
+::: theorem thm:ccls-g2 (The group $G_2$) {lean="none: the statement uses the Lie group structure of the automorphism group of the octonions, which this library has not defined yet"}
 The group $\operatorname{Aut}(\mathbb{O})$ is a compact, connected and simply connected Lie group of dimension $14$ with a trivial center. Its root system has the type $G_2$. It acts transitively on the unit sphere $S^6$ of the imaginary octonions, and the subgroup that fixes a point of $S^6$ is isomorphic to $SU(3)$.
 :::
 

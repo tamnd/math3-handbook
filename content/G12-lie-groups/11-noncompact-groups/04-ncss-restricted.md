@@ -12,7 +12,7 @@ Let $\mathfrak{a}$ be a maximal abelian subspace of $\mathfrak{p}$. For a linear
 Here $\mathfrak{a}$ is the space of the diagonal matrices $H = \operatorname{diag}(t_1, \dots, t_n)$ of trace $0$. As $[H, E_{ij}] = (t_i - t_j)E_{ij}$, the restricted roots are $t_i - t_j$ for $i \ne j$, all with multiplicity $1$. They form the system $A_{n - 1}$. For $SL(n, \mathbb{C})$ the space $\mathfrak{a}$ is the same, but $E_{ij}$ and $iE_{ij}$ span $\mathfrak{g}_\alpha$ over $\mathbb{R}$, so $m_\alpha = 2$.
 :::
 
-::: lemma lem:ncss-root-spaces (The decomposition)
+::: lemma lem:ncss-root-spaces (The decomposition) {lean="none: the proof is long and is left to a later pass"}
 1. $\mathfrak{g} = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha$, an orthogonal sum for $\kappa_\theta$, and $\Phi$ is finite and spans $\mathfrak{a}^*$.
 2. $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] \subseteq \mathfrak{g}_{\alpha + \beta}$ and $\theta\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$.
 3. $\mathfrak{g}_0 = \mathfrak{m} \oplus \mathfrak{a}$, where $\mathfrak{m} = \{U \in \mathfrak{k} : [U, \mathfrak{a}] = 0\}$.
@@ -33,7 +33,7 @@ Here $\mathfrak{a}$ is the space of the diagonal matrices $H = \operatorname{dia
 
 A symmetric matrix can be diagonalized by a rotation. We find such a rotation by a maximum. The fixed element $Z$ in the lemma will help us later.
 
-::: lemma lem:ncss-maximum (Moving one space to another)
+::: lemma lem:ncss-maximum (Moving one space to another) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $\mathfrak{a}$ and $\mathfrak{b}$ be maximal abelian subspaces of $\mathfrak{p}$, and let $Z \in \mathfrak{a} \cap \mathfrak{b}$. There is a $k \in K$ with $\operatorname{Ad}(k)Z = Z$ and $\operatorname{Ad}(k)\mathfrak{b} = \mathfrak{a}$.
 :::
 
@@ -41,7 +41,7 @@ Let $\mathfrak{a}$ and $\mathfrak{b}$ be maximal abelian subspaces of $\mathfrak
 Let $H \in \mathfrak{a}$ and $B \in \mathfrak{b}$ be regular. The group $L = \{l \in \operatorname{Ad}(K) : lZ = Z\}$ is compact, since $\operatorname{Ad}(K) = K_1$ is. Let $l$ be a point where $l \mapsto \kappa(lB, H)$ has its maximum on $L$, and $Y = lB \in \mathfrak{p}$. For $U \in \mathfrak{k}$ with $[U, Z] = 0$ the derivative of $\kappa(e^{t\operatorname{ad} U}Y, H)$ at $t = 0$ is $\kappa([U, Y], H) = \kappa(U, [Y, H]) = 0$. Now $[Y, H]$ lies in $\mathfrak{k}$. It commutes with $Z$, because $Y$ and $H$ do. So we can take $U = [Y, H]$, and $U = 0$ since $\kappa$ is negative definite on $\mathfrak{k}$. By @lem:ncss-root-spaces $Y \in \mathfrak{a}$. The elements of $\mathfrak{p}$ that commute with $Y$ are those of $l\mathfrak{b}$, so $\mathfrak{a} \subseteq l\mathfrak{b}$. As $\mathfrak{a}$ is maximal, $\mathfrak{a} = l\mathfrak{b}$.
 :::
 
-::: theorem thm:ncss-a-conjugate (Maximal abelian subspaces are conjugate)
+::: theorem thm:ncss-a-conjugate (Maximal abelian subspaces are conjugate) {lean="none: the proof needs the adjoint representation of a Lie group, which Mathlib does not have"}
 1. If $\mathfrak{a}$ and $\mathfrak{b}$ are maximal abelian subspaces of $\mathfrak{p}$, then $\mathfrak{a} = \operatorname{Ad}(k)\mathfrak{b}$ for some $k \in K$.
 2. For each $X \in \mathfrak{p}$ there is a $k \in K$ with $\operatorname{Ad}(k)X \in \mathfrak{a}$.
 :::
@@ -60,7 +60,7 @@ It depends only on $\mathfrak{g}$, by @thm:ncss-a-conjugate and @thm:ncss-conjug
 
 The form $\kappa$ is an inner product on $\mathfrak{a}$. For $\alpha \in \mathfrak{a}^*$ let $H_\alpha \in \mathfrak{a}$ be the vector with $\kappa(H, H_\alpha) = \alpha(H)$, and let $(\alpha, \beta) = \kappa(H_\alpha, H_\beta)$. The reflection $s_\alpha$ is $s_\alpha(H) = H - \alpha(H)\frac{2H_\alpha}{(\alpha, \alpha)}$ on $\mathfrak{a}$, and it acts on $\mathfrak{a}^*$ in the same way. Let $W$ be the group that the $s_\alpha$ with $\alpha \in \Phi$ generate. Let $N_K(\mathfrak{a})$ and $Z_K(\mathfrak{a})$ be the groups of the $k \in K$ for which $\operatorname{Ad}(k)$ keeps the space $\mathfrak{a}$, and keeps each of its points.
 
-::: theorem thm:ncss-restricted-system (The restricted root system)
+::: theorem thm:ncss-restricted-system (The restricted root system) {lean="none: Mathlib has root systems, but not the restricted root system of a real semisimple Lie algebra"}
 Let $\mathfrak{a} \ne 0$.
 
 1. For $\alpha, \beta \in \Phi$ the number $2(\beta, \alpha)/(\alpha, \alpha)$ is an integer, $s_\alpha\Phi = \Phi$, and $m_{s_\alpha\beta} = m_\beta$. If $c\alpha \in \Phi$ for a number $c$, then $c \in \{\pm\frac12, \pm1, \pm2\}$.
@@ -82,7 +82,7 @@ Let $\mathfrak{a} \ne 0$.
 *The torus.* The space $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$ is a real Lie algebra in $\mathfrak{g}_{\mathbb{C}}$, and $\kappa$ is negative definite on it. Let $U$ be the identity component of $\operatorname{Aut}(\mathfrak{u})$. It is a closed subgroup of an orthogonal group, so it is compact, and its Lie algebra is $\operatorname{ad}\mathfrak{u}$. The connected group $\operatorname{Ad}(K)$ acts on $\mathfrak{g}_{\mathbb{C}}$ and keeps $\mathfrak{u}$, so it acts on $\mathfrak{u}$ by elements of $U$. The closure $S$ of the group $\{e^{t\operatorname{ad} iH_0}\}$ in $U$ is a torus, and $\operatorname{Ad}(k)$ commutes with it. By @thm:mtor-centralizer the centralizer $Z_U(S)$ is connected. Its Lie algebra is $\operatorname{ad}$ of the space of all $X \in \mathfrak{u}$ with $[H_0, X] = 0$. As $H_0$ is regular, this space is $\mathfrak{m} \oplus i\mathfrak{a}$, and it commutes with $\mathfrak{a}$. So each element of $Z_U(S)$ fixes each point of $i\mathfrak{a}$. In particular $w = 1$.
 :::
 
-::: corollary cor:ncss-orbits (Orbits in $\mathfrak{a}$)
+::: corollary cor:ncss-orbits (Orbits in $\mathfrak{a}$) {lean="none: the statement uses the adjoint representation of a Lie group, which Mathlib does not have"}
 If $H, H' \in \mathfrak{a}$ and $H' = \operatorname{Ad}(k)H$ with $k \in K$, then $H' = wH$ for some $w \in W$.
 :::
 

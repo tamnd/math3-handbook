@@ -1,7 +1,7 @@
 ---
 title: "Thủ thuật Weyl"
 source: content/G12-lie-groups/04-lie-correspondence/08-lcor-unitary-trick.md
-source_hash: "cbace5a8"
+source_hash: "23604005"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bước đi từ $\mathfrak{sl}(2, \mathbb{R})$ đến $\mathfrak{sl}(2, \mathbb
 
 Một biểu diễn $\Phi \colon SL(n, \mathbb{C}) \to GL(V)$ trên một không gian phức hữu hạn chiều là chỉnh hình nếu các phần tử của $\Phi(g)$ là các hàm chỉnh hình của các phần tử của $g$, theo nghĩa của @def:gliea-complex-lie-group. Điều này xảy ra đúng khi $d\Phi_I$ tuyến tính phức: vi phân tại $g$ là $gZ \mapsto \Phi(g) \, d\Phi_I(Z)$.
 
-::: proposition prop:lcor-unitary-trick (Các biểu diễn của $SU(n)$ và của $SL(n, \mathbb{C})$)
+::: proposition prop:lcor-unitary-trick (Các biểu diễn của $SU(n)$ và của $SL(n, \mathbb{C})$) {lean="none: chứng minh cần phép lấy tích phân các đồng cấu đại số Lie, mà thư viện này chưa phát biểu"}
 Cho $n \ge 2$, và cho $V$ là một không gian vectơ phức hữu hạn chiều. Phép thu hẹp và phép lấy vi phân cho các song ánh giữa:
 
 - các biểu diễn chỉnh hình của $SL(n, \mathbb{C})$ trên $V$;

@@ -6,7 +6,7 @@ title: Computing
 
 In @eq:sutw-wigner-formula the terms have both signs, and for large $m$ they are much larger than the sum. For $m = 40$ and $\beta = 90^\circ$ the middle entry is $P_{20}(0) \approx 0.176$, but the largest term of its sum is $\binom{20}{10}^2/2^{20} \approx 32553$. So digits are lost. A recursion in the degree avoids this.
 
-::: proposition prop:sutw-recursion (From degree $m - 1$ to degree $m$)
+::: proposition prop:sutw-recursion (From degree $m - 1$ to degree $m$) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 For $m \ge 1$ the linear map $W \colon V_m \to V_{m-1} \otimes V_1$ with
 $$ Wp_k = \sqrt{\tfrac{m-k}{m}} \; p_k \otimes p_0 + \sqrt{\tfrac km} \; p_{k-1} \otimes p_1 $$ {#eq:sutw-lift}
 is a $G$-map that keeps the scalar product. So $D^m(g) = W^*\big( D^{m-1}(g) \otimes g \big)W$.

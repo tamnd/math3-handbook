@@ -1,7 +1,7 @@
 ---
 title: "Nhóm unita"
 source: content/G12-lie-groups/09-weyl-formulas/07-wint-unitary.md
-source_hash: "d47c4433"
+source_hash: "9f8f97d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với $U(n)$, các đặc trưng là các đa thức đối xứng, và mỗi kh
 
 Với $\lambda = (\lambda_1, \dots, \lambda_n)$, ta viết $|\lambda| = \lambda_1 + \dots + \lambda_n$. Tổng này có thể âm.
 
-::: proposition prop:wint-schur (Các đặc trưng của $U(n)$)
+::: proposition prop:wint-schur (Các đặc trưng của $U(n)$) {lean="none: chứng minh cần công thức đặc trưng Weyl, mà thư viện này chưa phát biểu"}
 Cho $\lambda_1 \ge \dots \ge \lambda_n$ là các số nguyên.
 
 1. Nếu $z_1, \dots, z_n \in U(1)$ đôi một khác nhau thì
@@ -36,7 +36,7 @@ $$ \chi_{(2,1,0)} = z_1^2z_2 + z_1^2z_3 + z_2^2z_1 + z_2^2z_3 + z_3^2z_1 + z_3^2
 
 Cho $n \ge 2$, và cho $U(n - 1)$ là nhóm con gồm các ma trận $\operatorname{diag}(h, 1)$ trong $U(n)$.
 
-::: theorem thm:wint-branching (Quy tắc rẽ nhánh)
+::: theorem thm:wint-branching (Quy tắc rẽ nhánh) {lean="none: chứng minh cần công thức đặc trưng Weyl, mà thư viện này chưa phát biểu"}
 Dưới $U(n - 1)$, biểu diễn $V(\lambda)$ của $U(n)$ là tổng trực tiếp của các $V(\mu)$ với
 $$ \lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \dots \ge \mu_{n-1} \ge \lambda_n , $$ {#eq:wint-interlace}
 mỗi biểu diễn một lần.

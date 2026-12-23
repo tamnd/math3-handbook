@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần và tâm"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "38644581"
+source_hash: "751c9b9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Các tích của $k$ phần tử của một lân cận $U$ của $e$. (a) Trong
 
 ## Những nhóm cổ điển nào liên thông
 
-::: proposition prop:gliea-connected (Các nhóm cổ điển liên thông)
+::: proposition prop:gliea-connected (Các nhóm cổ điển liên thông) {lean="none: chứng minh cần tính liên thông của các nhóm ma trận, mà Mathlib không có"}
 Với $n \ge 1$, các nhóm $U(n)$, $SU(n)$, $SO(n)$, $Sp(n)$, $SL(n, \mathbb{R})$ và $SL(n, \mathbb{C})$ liên thông.
 :::
 

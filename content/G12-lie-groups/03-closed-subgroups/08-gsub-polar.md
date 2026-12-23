@@ -4,7 +4,7 @@ title: The polar decomposition of a matrix group
 
 A2 writes each invertible matrix in exactly one way as $A = UP$ with $U$ unitary and $P$ positive definite (@thm:spec-polar). For many groups of matrices both factors stay in the group. Then the topology of the group is that of a compact group.
 
-::: theorem thm:gsub-polar (Polar decomposition of a matrix group)
+::: theorem thm:gsub-polar (Polar decomposition of a matrix group) {lean="none: Mathlib has no polar decomposition of matrices"}
 Let $S$ be a set of polynomials with real coefficients in the real and imaginary parts of the entries of an $n \times n$ matrix. Suppose that $G = \{ A \in GL(n, \mathbb{C}) : p(A) = 0 \text{ for all } p \in S \}$ is a group, and that $A^* \in G$ for each $A \in G$. Let
 $$ K = G \cap U(n) , \qquad \mathfrak{p} = \{ X \in \mathfrak{g} : X^* = X \} . $$ {#eq:gsub-kp}
 
@@ -46,7 +46,7 @@ The group of the matrices $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$ with $x
 | $SL(n, \mathbb{R})$ | $SO(n)$ | $n(n + 1)/2 - 1$ |
 | $O(p, q)$ | $O(p) \times O(q)$ | $pq$ |
 
-::: corollary cor:gsub-components (Components and fundamental groups)
+::: corollary cor:gsub-components (Components and fundamental groups) {lean="none: the proof needs the polar decomposition of a matrix group, which Mathlib does not have"}
 1. Let $p, q \ge 1$. Then $O(p, q)$ has $4$ components and $SO(p, q)$ has $2$.
 2. $SL(2, \mathbb{R})$ is diffeomorphic to $S^1 \times \mathbb{R}^2$, and $\pi_1(SL(2, \mathbb{R})) \cong \mathbb{Z}$.
 :::

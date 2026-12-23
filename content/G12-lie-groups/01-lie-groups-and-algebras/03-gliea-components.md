@@ -36,7 +36,7 @@ The products of $k$ elements of a neighborhood $U$ of $e$. (a) In the circle gro
 
 ## Which classical groups are connected
 
-::: proposition prop:gliea-connected (Connected classical groups)
+::: proposition prop:gliea-connected (Connected classical groups) {lean="none: the proof needs the connectedness of matrix groups, which Mathlib does not have"}
 For $n \ge 1$ the groups $U(n)$, $SU(n)$, $SO(n)$, $Sp(n)$, $SL(n, \mathbb{R})$ and $SL(n, \mathbb{C})$ are connected.
 :::
 

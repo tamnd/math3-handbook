@@ -1,14 +1,14 @@
 ---
 title: "Định lý liên hợp"
 source: content/G12-lie-groups/08-maximal-tori/04-mtor-conjugacy.md
-source_hash: "2b434d33"
+source_hash: "d2e21d99"
 translator: agent
 reviewed_by: ""
 ---
 
 Từ đây trở đi, $G$ là một nhóm Lie compact liên thông, và $T$ là một xuyến tối đại của $G$ với nhóm Weyl $W$.
 
-::: theorem thm:mtor-conjugacy (Các xuyến tối đại liên hợp với nhau)
+::: theorem thm:mtor-conjugacy (Các xuyến tối đại liên hợp với nhau) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie compact liên thông và $T$ là một xuyến tối đại của $G$.
 
 1. Mỗi phần tử của $G$ liên hợp với một phần tử của $T$.
@@ -61,7 +61,7 @@ Mỗi $x \in S^3$ với $x \ne \pm1$ có hai nghịch ảnh $(u, \theta)$ và $(
 
 ## Các hệ quả đầu tiên
 
-::: corollary cor:mtor-exp-onto (Ánh xạ mũ là toàn ánh)
+::: corollary cor:mtor-exp-onto (Ánh xạ mũ là toàn ánh) {lean="none: Mathlib không có ánh xạ mũ của một nhóm Lie"}
 Cho $G$ là một nhóm Lie compact liên thông. Khi đó $\exp \colon \mathfrak{g} \to G$ là toàn ánh.
 :::
 
@@ -69,7 +69,7 @@ Cho $G$ là một nhóm Lie compact liên thông. Khi đó $\exp \colon \mathfra
 Cho $x = gtg^{-1}$ với $t \in T$. Theo @thm:gexp-abelian, $t = \exp H$ với $H \in \mathfrak{t}$. Vậy $x = \exp(\operatorname{Ad}(g)H)$.
 :::
 
-::: corollary cor:mtor-center (Tâm)
+::: corollary cor:mtor-center (Tâm) {lean="none: chứng minh cần tính liên hợp của các xuyến tối đại, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact liên thông. [[center-of-group|Tâm]] $Z(G)$ là giao của mọi xuyến tối đại của $G$.
 :::
 

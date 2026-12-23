@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/G12-lie-groups/06-representations-su2/09-sutw-computing.md
-source_hash: "b6889a0b"
+source_hash: "10422380"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong @eq:sutw-wigner-formula, các số hạng có cả hai dấu, và với $m$ lớn, chúng lớn hơn tổng rất nhiều. Với $m = 40$ và $\beta = 90^\circ$, phần tử ở giữa là $P_{20}(0) \approx 0.176$, nhưng số hạng lớn nhất trong tổng của nó là $\binom{20}{10}^2/2^{20} \approx 32553$. Vậy các chữ số bị mất. Một phép truy hồi theo bậc tránh được điều này.
 
-::: proposition prop:sutw-recursion (Từ bậc $m - 1$ đến bậc $m$)
+::: proposition prop:sutw-recursion (Từ bậc $m - 1$ đến bậc $m$) {lean="none: phát biểu dùng các biểu diễn V_m của SU(2), mà thư viện này chưa định nghĩa"}
 Với $m \ge 1$, ánh xạ tuyến tính $W \colon V_m \to V_{m-1} \otimes V_1$ với
 $$ Wp_k = \sqrt{\tfrac{m-k}{m}} \; p_k \otimes p_0 + \sqrt{\tfrac km} \; p_{k-1} \otimes p_1 $$ {#eq:sutw-lift}
 là một $G$-ánh xạ bảo toàn tích vô hướng. Vậy $D^m(g) = W^*\big( D^{m-1}(g) \otimes g \big)W$.

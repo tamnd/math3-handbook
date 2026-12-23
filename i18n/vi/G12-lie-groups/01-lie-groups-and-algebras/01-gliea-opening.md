@@ -1,7 +1,7 @@
 ---
 title: "Hai phép quay nhỏ"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/01-gliea-opening.md
-source_hash: "adc289c5"
+source_hash: "2dd93133"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ A9 đã khai triển hoán tử của hai ma trận nhỏ ở gần $I$ đến b
 Cho $X = \hat{e}_1$, $Y = \hat{e}_2$ và $Z = \hat{e}_3$ là các ma trận của $\mathfrak{so}(3)$ ứng với ba trục. Theo @prop:lgp-so3-cross, $[X, Y] = Z$. Các phép xoay góc $t$ quanh $x$ và $y$ là $R_x(t) = e^{tX}$ và $R_y(t) = e^{tY}$ (@prop:lgp-rodrigues). Phép xoay thứ nhất đứng ở bên phải, nên bốn phép xoay cùng nhau là
 $$ P(t) = R_y(-t) \, R_x(-t) \, R_y(t) \, R_x(t) . $$ {#eq:gliea-four-turns}
 
-::: proposition prop:gliea-four-turns (Góc của bốn phép xoay)
+::: proposition prop:gliea-four-turns (Góc của bốn phép xoay) {lean="none: phát biểu dùng góc của một phép quay trong không gian, mà thư viện này chưa định nghĩa"}
 Với $0 \le t \le \pi$, $P(t)$ là một phép quay góc
 $$ \theta(t) = 4 \arcsin\big( \sin^2 \tfrac{t}{2} \big) $$ {#eq:gliea-angle}
 quanh một trục nào đó, và $P(t) = I - t^2 [X, Y] + t^3 S(t)$ với $S(t)$ bị chặn khi $0 \le t \le 1$.

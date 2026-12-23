@@ -1,7 +1,7 @@
 ---
 title: "Các đẳng cấu và dạng thực compact"
 source: content/G12-lie-groups/10-compact-classification/04-ccls-compact-form.md
-source_hash: "2e69dbc2"
+source_hash: "300029bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong mục này, $L$ là một đại số Lie phức nửa đơn với một �
 
 A9 phát biểu định lý tiếp theo và suy ra nó từ định lý của Serre, mà A9 không chứng minh (@thm:dynk-isomorphism). Ta cho một chứng minh không dùng định lý của Serre.
 
-::: theorem thm:ccls-isomorphism (Định lý đẳng cấu)
+::: theorem thm:ccls-isomorphism (Định lý đẳng cấu) {lean="none: Mathlib có đại số Lie nửa đơn và hệ nghiệm, nhưng không có định lý đẳng cấu"}
 Cho $L'$ là một đại số Lie phức nửa đơn thứ hai, với $H'$, $\Phi'$, và cho $\varphi \colon \Phi \to \Phi'$ là một đẳng cấu giữa các hệ nghiệm. Khi đó các $\alpha'_i = \varphi(\alpha_i)$ là một cơ sở nghiệm của $\Phi'$. Chọn $e'_i$, $f'_i$ và $h'_i$ cho nó theo cùng cách. Khi đó có đúng một đẳng cấu $g \colon L \to L'$ với $g(e_i) = e'_i$ và $g(f_i) = f'_i$ với mọi $i$. Nó thỏa mãn $g(h_i) = h'_i$, $g(H) = H'$ và $g(L_\beta) = L'_{\varphi(\beta)}$ với mỗi $\beta \in \Phi$.
 :::
 
@@ -44,7 +44,7 @@ Cho $L$ là một đại số Lie phức hữu hạn chiều. Một **dạng th�
 
 Vậy $\mathfrak{su}(n)$ là một dạng thực compact của $\mathfrak{sl}(n, \mathbb{C})$. Trên dạng này, ánh xạ $\sigma X = -X^*$ là ánh xạ đồng nhất. Trên $\mathfrak{sl}(n, \mathbb{C})$, ánh xạ này phản tuyến tính, nó là một tự đẳng cấu của đại số Lie thực, và nó đưa vectơ nghiệm $E_{jk}$ đến $-E_{kj}$. Ta tìm một ánh xạ như vậy trong trường hợp tổng quát.
 
-::: theorem thm:ccls-compact-form (Dạng thực compact)
+::: theorem thm:ccls-compact-form (Dạng thực compact) {lean="none: Mathlib không có dạng thực compact của một đại số Lie phức nửa đơn"}
 Cho $L$ là một đại số Lie phức nửa đơn với $H$, $\Phi$ và $e_i, f_i, h_i$ như trên, và với dạng Killing $\kappa$.
 
 1. Có đúng một ánh xạ phản tuyến tính $\sigma \colon L \to L$ với $\sigma[x, y] = [\sigma x, \sigma y]$ với mọi $x, y$ và

@@ -1,7 +1,7 @@
 ---
 title: "Hệ số ma trận"
 source: content/G12-lie-groups/07-peter-weyl-theorem/02-pewe-orthogonality.md
-source_hash: "07113394"
+source_hash: "733ee2e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ là một **hệ số ma trận của một biểu diễn**, cụ thể là củ
 
 Nếu $e_1, \dots, e_d$ là một cơ sở trực chuẩn của $V$ thì $\varphi_{e_i, e_j}(g) = \langle e_i, ge_j \rangle$ là phần tử $(i, j)$ của ma trận của $g$. $d^2$ phần tử này sinh ra $\mathcal{M}(V)$. $\mathcal{M}(V)$ cũng là không gian sinh bởi các hàm $g \mapsto \ell(gw)$ với các dạng tuyến tính $\ell$. Vậy nó không phụ thuộc vào tích vô hướng, và $\mathcal{M}(V) = \mathcal{M}(V')$ nếu $V \cong V'$.
 
-::: proposition prop:pewe-algebra (Các hàm biểu diễn)
+::: proposition prop:pewe-algebra (Các hàm biểu diễn) {lean="none: thư viện này có các hệ số ma trận, nhưng không có đại số do chúng sinh ra"}
 $\mathcal{R}(G)$ là một đại số các hàm liên tục. Nó chứa các hằng số, và cùng với $f$ nó chứa $\bar f$, $f(ag)$ và $f(ga)$ với $a \in G$, và $f(g^{-1})$. Mỗi $f \in \mathcal{R}(G)$ là một hệ số ma trận $\langle v, gw \rangle$ của một biểu diễn.
 :::
 
@@ -46,7 +46,7 @@ $S^1$ giao hoán, nên theo bổ đề Schur, mỗi $g$ tác động lên một 
 
 Ta dùng tích vô hướng $\langle f, h \rangle = \int_G \overline{f(g)}\,h(g) \, dg$ trên $L^2(G)$, với chuẩn $\lVert f \rVert$. Chuẩn cực đại của một hàm liên tục là $\lVert f \rVert_\infty$, và $\lVert f \rVert \le \lVert f \rVert_\infty$.
 
-::: theorem thm:pewe-orthogonality (Tính trực giao của các hệ số ma trận)
+::: theorem thm:pewe-orthogonality (Tính trực giao của các hệ số ma trận) {lean="none: thư viện này có các hệ số ma trận, nhưng không có tính trực giao của chúng"}
 Cho $V$ và $V'$ là các biểu diễn bất khả quy của một nhóm compact $G$.
 
 1. Nếu $V \not\cong V'$ thì $\mathcal{M}(V)$ và $\mathcal{M}(V')$ trực giao trong $L^2(G)$.
@@ -72,7 +72,7 @@ Cho $SU(2)$ tác động lên $\mathbb{C}^2$, với $g = \begin{pmatrix} a & b \
 
 Cho $\widehat G$ là tập các lớp đẳng cấu của các biểu diễn bất khả quy của $G$. Ta chọn một biểu diễn từ mỗi lớp. Một tổng trên $V \in \widehat G$ là một tổng trên các biểu diễn này.
 
-::: corollary cor:pewe-characters (Đặc trưng)
+::: corollary cor:pewe-characters (Đặc trưng) {lean="none: Mathlib chỉ có tính trực giao của các đặc trưng cho các nhóm hữu hạn"}
 Cho $G$ là một nhóm compact.
 
 1. $\langle \chi_V, \chi_{V'} \rangle$ là $1$ với $V = V'$ và là $0$ với $V \ne V'$ trong $\widehat G$.
