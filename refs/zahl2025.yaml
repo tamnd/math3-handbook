@@ -1,0 +1,8 @@
+key: zahl2025
+type: preprint
+authors: [Joshua Zahl]
+title: A Survey of the Kakeya conjecture, 2000-2025
+year: 2025
+arxiv: "2512.09397"
+open: true
+note: Version 1 of December 10, 2025. Section 3.3 says why the proof for dimension 3 does not give the bound for the maximal function.

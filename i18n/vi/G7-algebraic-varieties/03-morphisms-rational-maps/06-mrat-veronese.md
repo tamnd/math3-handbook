@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng Veronese"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/06-mrat-veronese.md
-source_hash: "58749c17"
+source_hash: "d8b191e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một thiết diện siêu phẳng dễ hiểu hơn một thiết diện với m
 
 Viết $x^\alpha = x_0^{\alpha_0} \cdots x_n^{\alpha_n}$ cho một vectơ số mũ $\alpha = (\alpha_0, \dots, \alpha_n)$, và cho $|\alpha|$ là tổng các phần tử của nó. Có $\binom{n + d}{n}$ đơn thức với $|\alpha| = d$. Cho $N = \binom{n + d}{n} - 1$, và cho các tọa độ $z_\alpha$ của $\mathbb{P}^N$ có các vectơ với $|\alpha| = d$ làm chỉ số.
 
-::: proposition prop:mrat-veronese (Phép nhúng Veronese)
+::: proposition prop:mrat-veronese (Phép nhúng Veronese) {lean="none: Mathlib has no Veronese map of projective spaces, and the isomorphism onto its image needs morphisms of quasi-projective varieties that Mathlib does not have"}
 Cho $d \ge 1$. Ánh xạ
 $$ \nu_d : \mathbb{P}^n \to \mathbb{P}^N , \qquad \nu_d([x]) = [x^\alpha]_{|\alpha| = d} $$ {#eq:mrat-veronese}
 là một đẳng cấu từ $\mathbb{P}^n$ lên đa tạp xạ ảnh $V$ với các phương trình

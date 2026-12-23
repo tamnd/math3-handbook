@@ -1,0 +1,11 @@
+key: vallee1899
+type: article
+authors: [Charles-Jean de la Vallée Poussin]
+title: Sur la fonction ζ(s) de Riemann et le nombre des nombres premiers inférieurs à une limite donnée
+journal: Mémoires couronnés et autres mémoires publiés par l'Académie royale des sciences, des lettres et des beaux-arts de Belgique, Collection in-8°
+volume: 59
+number: 1
+year: 1899
+pages: 1-74
+doi: 10.3406/marb.1899.2449
+note: In French. Gives the first region without zeros of ζ to the left of the line Re s = 1, of the width c/log t, and the error term of the prime number theorem that follows from it.

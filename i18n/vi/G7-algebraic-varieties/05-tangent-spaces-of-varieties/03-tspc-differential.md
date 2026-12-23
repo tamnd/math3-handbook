@@ -1,7 +1,7 @@
 ---
 title: "Vi phân"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/03-tspc-differential.md
-source_hash: "b25eab81"
+source_hash: "3e6c0ede"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong tọa độ ta được ma trận quen thuộc. Cho $X \subseteq \mathbb{A
 $$ d_p\varphi(v) = \big( d_p\varphi_1(v), \dots, d_p\varphi_n(v) \big) = \left( \frac{\partial \varphi_j}{\partial x_i}(p) \right) v . $$ {#eq:tspc-jacobian}
 Định nghĩa cho thấy vectơ này nằm trong $T_{\varphi(p)}Y$, và một cách chọn khác của các đa thức $\varphi_j$ cho cùng một ánh xạ trên $T_pX$. Với $Y = \mathbb{A}^1$ và một đa thức $f$ ta lại được $d_pf$ của @eq:tspc-linear-part.
 
-::: proposition prop:tspc-chain (Quy tắc dây chuyền)
+::: proposition prop:tspc-chain (Quy tắc dây chuyền) {lean="none: the Lean files define the differential of a list of polynomials, but Mathlib has no differential of a morphism of varieties on tangent spaces, which the chain rule needs"}
 Cho $\varphi : X \to Y$ và $\psi : Y \to Z$ là các cấu xạ và $p \in X$. Khi đó
 $$ d_p(\psi \circ \varphi) = d_{\varphi(p)}\psi \circ d_p\varphi . $$
 Vi phân của ánh xạ đồng nhất của $X$ là ánh xạ đồng nhất của $T_pX$. Nếu $\varphi$ là một đẳng cấu thì $d_p\varphi$ là một đẳng cấu. Vi phân của một ánh xạ hằng là $0$.
@@ -27,7 +27,7 @@ Vi phân của ánh xạ đồng nhất của $X$ là ánh xạ đồng nhất c
 
 Chứng minh này ngắn, và đó là @exr:tspc-chain. Với phép nhúng của một tập con đóng, vi phân là phép nhúng $T_pY \subseteq T_pX$ của mục trước.
 
-::: proposition prop:tspc-product (Không gian tiếp xúc của một tích)
+::: proposition prop:tspc-product (Không gian tiếp xúc của một tích) {lean="none: Mathlib has no product of affine varieties with its ideal, so the tangent space of a product has no statement there"}
 Cho $p \in X$ và $q \in Y$. Vi phân của hai phép chiếu cho một đẳng cấu
 $$ T_{(p,q)}(X \times Y) \cong T_pX \times T_qY . $$
 :::
@@ -38,7 +38,7 @@ Với $X \subseteq \mathbb{A}^m$ và $Y \subseteq \mathbb{A}^n$ đẳng cấu n�
 
 Cho $F = \varphi^{-1}(q)$ là thớ đi qua $p$. Trên $F$ ánh xạ là hằng. Vi phân của nó làm gì với $T_pF$?
 
-::: proposition prop:tspc-fibre (Không gian tiếp xúc của một thớ)
+::: proposition prop:tspc-fibre (Không gian tiếp xúc của một thớ) {lean="none: Mathlib has no differential of a morphism of varieties and no ideal of a fibre, so this inclusion has no statement there"}
 Cho $\varphi : X \to Y$ là một cấu xạ, $p \in X$ và $F = \varphi^{-1}(\varphi(p))$. Khi đó $T_pF \subseteq \ker d_p\varphi$.
 :::
 

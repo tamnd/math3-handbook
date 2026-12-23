@@ -16,7 +16,7 @@ For a curve in the plane we find the strict transform by a division. Let $f \in 
 $$ f(x, xy_1) = x^mf_1(x, y_1) , \qquad f_1 = f_m(1, y_1) + xf_{m + 1}(1, y_1) + x^2f_{m + 2}(1, y_1) + \cdots . $$ {#eq:blw-strict}
 We call the polynomial $f_1$ the strict transform of $f$ in the first chart. In the second chart we divide $f(x_1y, y)$ by $y^m$ in the same way.
 
-::: proposition prop:blw-strict (The equation of the strict transform)
+::: proposition prop:blw-strict (The equation of the strict transform) {lean="none: the strict transform in the first chart needs the factor x^m of f(x, xy) and the irreducibility of f_1, which Mathlib does not give as a short proof"}
 Let $f \in k[x, y]$ be nonzero with multiplicity $m$ and lowest part $f_m$ at the origin.
 
 1. If $f$ is irreducible and not divisible by $x$, then $f_1$ is irreducible. We have $(fg)_1 = f_1g_1$ for every nonzero $g$. If $f$ has no repeated factors, then $f_1$ has none.
@@ -54,7 +54,7 @@ For another point $p \in X$ we translate $p$ to the origin.
 
 The set $C_0X$ contains $0$, and with $v$ all multiples of $v$. It lies in the tangent space $T_0X$, because $f_* = d_0f$ if $d_0f \ne 0$. For a plane curve $f$ without repeated factors, all elements of $I(X)$ are products $gf$, and $(gf)_* = g_*f_*$. So $C_0X$ is the union of the tangent lines of $f$ at the origin.
 
-::: theorem thm:blw-tangent-cone (The exceptional set is the tangent cone)
+::: theorem thm:blw-tangent-cone (The exceptional set is the tangent cone) {lean="none: Mathlib has no blow-up of a variety with its exceptional set, so its comparison with the tangent cone has no statement there"}
 Let $X \subseteq \mathbb{A}^n$ be closed with $0 \in X$, and let $E \subseteq \{ 0 \} \times \mathbb{P}^{n - 1}$ be the exceptional set of the blow-up of $X$ at $0$.
 
 1. $E = \{ (0, [v]) : v \in C_0X, \ v \ne 0 \}$.

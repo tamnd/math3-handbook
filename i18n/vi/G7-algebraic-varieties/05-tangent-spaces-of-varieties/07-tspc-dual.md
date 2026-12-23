@@ -1,7 +1,7 @@
 ---
 title: "Đường cong đối ngẫu và tính trơn tổng quát"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/07-tspc-dual.md
-source_hash: "0da03cd1"
+source_hash: "a45b0a45"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $X \subsetneq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy. 
 
 Các siêu phẳng xấu trong chứng minh của @thm:tspc-bertini là các điểm của $X^*$. Với một đường conic ta có thể tìm $X^*$ bằng một ma trận. Trong đặc số khác $2$, viết dạng toàn phương là $v^{\mathsf{T}}Av$ với một ma trận đối xứng $A$. Các đạo hàm của dạng này tại $v$ là các phần tử của $2Av$. Nếu chúng bằng $0$ thì cũng có $v^{\mathsf{T}}Av = 0$. Vậy dạng này là trơn khi và chỉ khi $A$ khả nghịch, và khi đó đường conic là bất khả quy (@thm:pvar-quadrics).
 
-::: proposition prop:tspc-dual-conic (Đối ngẫu của một đường conic)
+::: proposition prop:tspc-dual-conic (Đối ngẫu của một đường conic) {lean="none: the dual of a conic needs the tangent lines of a conic and the closure in the dual plane, a computation with Projectivization that Mathlib does not give as a short proof"}
 Cho $\operatorname{char} k \ne 2$, và cho $C = \{ [v] \in \mathbb{P}^2 : v^{\mathsf{T}}Av = 0 \}$ với một ma trận đối xứng khả nghịch $A$. Khi đó
 $$ C^* = \{ [w] \in \check{\mathbb{P}}^2 : w^{\mathsf{T}}A^{-1}w = 0 \} , $$
 và $C^{**} = C$.
@@ -79,7 +79,7 @@ Cho $\varphi : \mathbb{A}^2 \to \mathbb{A}^1$, $\varphi(x, y) = y^2 - x^3$. Th�
 Vậy trong các đặc số $2$ và $3$ mọi thớ đều kỳ dị, mặc dù mặt phẳng là trơn.
 :::
 
-::: lemma lem:tspc-generic-surjective (Toàn ánh tại một điểm tổng quát)
+::: lemma lem:tspc-generic-surjective (Toàn ánh tại một điểm tổng quát) {lean="none: Mathlib has no separable function fields of varieties and no differentials of morphisms of varieties, so this lemma has no statement there"}
 Cho $\operatorname{char} k = 0$, và cho $\varphi : X \to Y$ là một cấu xạ trội giữa các đa tạp tựa xạ ảnh bất khả quy. Có một tập mở khác rỗng gồm các điểm trơn $p$ của $X$ sao cho $\varphi(p)$ là một điểm trơn của $Y$ và $d_p\varphi$ là toàn ánh.
 :::
 
@@ -91,7 +91,7 @@ Các điểm $p \in X$ với $e_j(p) \ne 0$ với mọi $j$ lập thành một t
 
 Đặc số $0$ chỉ vào cuộc ở một chỗ: đạo hàm $\partial P_j/\partial U$ khác $0$. Với ánh xạ Frobenius $x \mapsto t = x^p$ hệ thức là $P(T, U) = U^p - T$, và $\partial P/\partial U = 0$.
 
-::: theorem thm:tspc-generic-smooth (Tính trơn tổng quát)
+::: theorem thm:tspc-generic-smooth (Tính trơn tổng quát) {lean="none: Mathlib has no morphisms of varieties with differentials and no theorem on the dimension of fibres, so generic smoothness has no statement there"}
 Cho $\operatorname{char} k = 0$. Cho $\varphi : X \to Y$ là một cấu xạ trội giữa các đa tạp tựa xạ ảnh bất khả quy, với $X$ trơn, $r = \dim X$ và $s = \dim Y$. Có một tập mở khác rỗng $V \subseteq Y$ gồm các điểm trơn của $Y$ sao cho với mọi $q \in V$ thớ $\varphi^{-1}(q)$ là khác rỗng và trơn, có số chiều thuần $r - s$. Tại mỗi điểm $p$ của một thớ như thế $d_p\varphi$ là toàn ánh, với hạt nhân $T_p\varphi^{-1}(q)$.
 :::
 

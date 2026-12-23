@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc xạ ảnh và định lý Bertini"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/06-tspc-bertini.md
-source_hash: "cdd07df8"
+source_hash: "b16c3870"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một vectơ $a$ khác của $p$ nhân mỗi phương trình với một hằng 
 $$ \sum_{j = 0}^n x_j \frac{\partial F}{\partial x_j} = d \cdot F . $$ {#eq:tspc-euler}
 Với một đơn thức, vế trái đếm các biến của nó, và có $d$ biến.
 
-::: lemma lem:tspc-chart (Không gian tiếp xúc trong một bản đồ)
+::: lemma lem:tspc-chart (Không gian tiếp xúc trong một bản đồ) {lean="none: Mathlib has no projective closure of an affine subspace, so the comparison of the projective and affine tangent spaces has no statement there"}
 Cho $p \in X \cap U_0$. Khi đó $\mathbb{T}_pX$ là bao đóng xạ ảnh của không gian afin $p + T_p(X \cap U_0)$ trong $U_0 = \mathbb{A}^n$. Nói riêng $\dim \mathbb{T}_pX = \dim T_pX$.
 :::
 
@@ -32,7 +32,7 @@ Với $v_0 = 1$ đó là các phương trình của $p + T_p(X \cap U_0)$. Các 
 
 Vậy $X$ trơn tại $p$ khi và chỉ khi $\dim \mathbb{T}_pX = \dim_p X$, và ta có thể kiểm tra điều này bằng tọa độ thuần nhất. Với một phương trình điều này cho kết quả sau. Ta gọi một dạng $F$ bậc $d \ge 1$ theo $x_0, \dots, x_n$ là một *dạng trơn* nếu $F$ và mọi đạo hàm riêng của nó không có không điểm chung trong $\mathbb{P}^n$. Nếu không thì nó là một *dạng kỳ dị*.
 
-::: proposition prop:tspc-smooth-form (Các dạng trơn)
+::: proposition prop:tspc-smooth-form (Các dạng trơn) {lean="none: Mathlib has no Jacobian criterion for hypersurfaces and no smooth hypersurfaces in P^n, so this criterion has no statement there"}
 Cho $n \ge 1$, và cho $F$ là một dạng bậc $d \ge 1$. Khi đó $F$ là một dạng trơn khi và chỉ khi $F$ không có nhân tử bội và siêu mặt $V(F)$ là một đa tạp đại số trơn. Với một dạng trơn, $I(V(F)) = (F)$, và $V(F)$ có số chiều thuần $n - 1$.
 :::
 
@@ -60,7 +60,7 @@ Một siêu phẳng $c_0x_0 + \dots + c_nx_n = 0$ của $\mathbb{P}^n$ là một
 Các thiết diện phẳng của mặt bậc hai $x^2 + y^2 - z^2 = 1$. Bên trái: một mặt phẳng tổng quát cắt nó theo một đường conic trơn. Bên phải: mặt phẳng tiếp xúc tại $p$ cắt nó theo hai đường thẳng cắt nhau tại $p$.
 :::
 
-::: theorem thm:tspc-bertini (Định lý Bertini)
+::: theorem thm:tspc-bertini (Định lý Bertini) {lean="none: Mathlib has no theorem on the dimension of fibres and no incidence varieties of hyperplanes, which Bertini's theorem needs"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy trơn có số chiều $r \ge 1$. Có một tập mở khác rỗng $U \subseteq \check{\mathbb{P}}^n$ sao cho với mọi siêu phẳng $H \in U$ đa tạp $X \cap H$ là khác rỗng và trơn, có số chiều thuần $r - 1$.
 :::
 
@@ -86,7 +86,7 @@ Các dạng bậc $d$ trên $X$ trở thành các dạng tuyến tính sau phép
 
 Các dạng bậc $d$ theo $x_0, \dots, x_n$, sai khác nhân tử hằng, là các điểm của một không gian xạ ảnh $\mathbb{P}^N$ với $N = \binom{n + d}{d} - 1$. Có bao nhiêu dạng trong số đó là kỳ dị?
 
-::: proposition prop:tspc-general-hypersurface (Các dạng trơn là tổng quát)
+::: proposition prop:tspc-general-hypersurface (Các dạng trơn là tổng quát) {lean="none: Mathlib has no discriminant of forms of degree d and no incidence variety of singular forms, so this statement is not there"}
 Cho $n \ge 1$ và $d \ge 1$. Các dạng trơn là một tập con mở khác rỗng của $\mathbb{P}^N$. Nếu $d \ge 2$ thì các dạng kỳ dị là một tập con đóng bất khả quy có số chiều $N - 1$, và chúng là tập không điểm của một đa thức theo các hệ số.
 :::
 

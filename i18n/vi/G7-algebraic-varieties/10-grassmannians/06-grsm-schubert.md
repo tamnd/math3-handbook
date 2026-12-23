@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp Schubert"
 source: content/G7-algebraic-varieties/10-grassmannians/06-grsm-schubert.md
-source_hash: "4be09378"
+source_hash: "dd226817"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Ta cố định cờ này. Với $W \in \mathrm{Gr}(r, n)$ các số $\dim (W \c
 Cho $0 < r < n$, và cho $I \subset \{ 0, \dots, n - 1 \}$ có $r$ phần tử. **Ô Schubert** $C_I$ là tập mọi $W \in \mathrm{Gr}(r, n)$ mà các số $i$ với $W \cap E_i \ne W \cap E_{i + 1}$ là các phần tử của $I$. Bao đóng $X_I$ của $C_I$ trong $\mathrm{Gr}(r, n)$ là một **đa tạp Schubert**.
 :::
 
-::: theorem thm:grsm-cells (Các ô của đa tạp Grassmann)
+::: theorem thm:grsm-cells (Các ô của đa tạp Grassmann) {lean="none: Mathlib has no reduced echelon form of subspaces and no Grassmannian as a variety, so the cells and their dimensions have no statement there"}
 Cho $0 < r < n$, và cho $I = \{ i_1 < \dots < i_r \}$ là một tập con của $\{ 0, \dots, n - 1 \}$.
 
 1. Ta có $W \in C_I$ khi và chỉ khi các phần tử trụ của ma trận bậc thang rút gọn của $W$ nằm trong các cột $I$. Ô $C_I$ là một tập con đóng của bản đồ $G_I$. Nó đẳng cấu với $\mathbb{A}^{d(I)}$, trong đó $d(I)$ là số các cặp $(i, j)$ với $i \in I$, $j \notin I$ và $i < j$.
@@ -74,7 +74,7 @@ $$ P = [e_3] , \qquad M = \{ x_0 = x_1 = 0 \} , \qquad H = \{ x_0 = 0 \} , \qqua
 
 Với cột cuối ta cần các bao đóng. Viết $J \ge I$ nếu $j_l \ge i_l$ với mọi $l$, trong đó các phần tử của cả hai tập được xếp theo thứ tự tăng dần. Với các tập con có hai phần tử của $\{ 0, 1, 2, 3 \}$ đây là thứ tự trong @fig:grsm-cells, với các tập lớn hơn ở bên dưới.
 
-::: proposition prop:grsm-closure (Bao đóng của các ô)
+::: proposition prop:grsm-closure (Bao đóng của các ô) {lean="none: Mathlib has no Zariski topology on the Grassmannian, so the closures of the Schubert cells have no statement there"}
 1. Với mọi tập $I$ hợp của các ô $C_J$ với $J \ge I$ là đóng trong $\mathrm{Gr}(r, n)$. Nó gồm các điểm có $p_J = 0$ với mọi $J$ không thỏa mãn $J \ge I$. Nó chứa $X_I$.
 2. Với $\mathrm{Gr}(2, 4)$ hợp này bằng $X_I$.
 :::

@@ -2652,3 +2652,38 @@
     vi: [các cuộc đua số nguyên tố]
   home: T3/05-primes-in-progressions/07-anpr-races
   prerequisites: [prime-number-theorem-progressions]
+# T3 Chapter 6 Zero-free regions
+- id: borel-caratheodory-lemma
+  term:
+    en: Borel-Carathéodory lemma
+    vi: bổ đề Borel-Carathéodory
+  forms:
+    en: [lemma of Borel and Carathéodory, inequality of Borel and Carathéodory]
+    vi: [bổ đề của Borel và Carathéodory, bất đẳng thức của Borel và Carathéodory]
+  home: T3/06-zero-free-regions/02-anzr-lemmas
+  prerequisites: [holomorphic-function, maximum-modulus-principle]
+  mathlib: Complex.borelCaratheodory
+- id: zero-free-region
+  term:
+    en: zero-free region
+    vi: miền không chứa không điểm
+  forms:
+    en: [zero-free regions, region without zeros, regions without zeros]
+    vi: [các miền không chứa không điểm]
+  home: T3/06-zero-free-regions/03-anzr-classical
+  prerequisites: [riemann-zeta-function, nontrivial-zero]
+- id: exceptional-zero
+  term:
+    en: exceptional zero
+    vi: không điểm ngoại lệ
+  forms:
+    en: [exceptional zeros, Siegel zero, Siegel zeros]
+    vi: [các không điểm ngoại lệ, không điểm Siegel]
+  home: T3/06-zero-free-regions/05-anzr-characters
+  prerequisites: [zero-free-region, real-dirichlet-character, dirichlet-l-function]
+- id: generalized-riemann-hypothesis
+  term:
+    en: generalized Riemann hypothesis
+    vi: giả thuyết Riemann tổng quát
+  home: T3/06-zero-free-regions/05-anzr-characters
+  prerequisites: [riemann-hypothesis, dirichlet-l-function]

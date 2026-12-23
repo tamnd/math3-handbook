@@ -22,7 +22,7 @@ For a line we know the number already. Let $f = y$ and $p = (a, 0)$. Then $\math
 $$ i_{(a, 0)}(y, g) = \text{the order of the zero of } g(x, 0) \text{ at } x = a , $$ {#eq:bzt-line}
 which is $\infty$ if $g(x, 0) = 0$. After a change of coordinates this is the number of @prop:pcrv-lines for an arbitrary line.
 
-::: proposition prop:bzt-finite (When the number is zero or infinite)
+::: proposition prop:bzt-finite (When the number is zero or infinite) {lean="none: the Lean files define the intersection number as a dimension over k, but its finiteness needs the Nullstellensatz for the ideal (f, g) in the local ring, which Mathlib does not give as a short proof"}
 Let $F$ and $G$ be nonzero forms in $k[x, y, z]$ and $p \in \mathbb{P}^2$.
 
 1. $i_p(F, G) = 0$ if and only if $F(p) \ne 0$ or $G(p) \ne 0$.

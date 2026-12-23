@@ -18,7 +18,7 @@ An **incidence variety** is a closed subset of a product of varieties whose poin
 
 For $d \ge 1$ let $S_d$ be the space of the forms of degree $d$ in $S = k[x_0, \dots, x_{n - 1}]$. The hypersurfaces of degree $d$ in $\mathbb{P}^{n - 1}$ are given by the points $[F]$ of the projective space $\mathbb{P}(S_d)$ of dimension $\binom{n - 1 + d}{d} - 1$. We allow all nonzero forms, also those with multiple factors.
 
-::: proposition prop:grsm-incidence (Two incidence varieties)
+::: proposition prop:grsm-incidence (Two incidence varieties) {lean="none: Mathlib has no products of Grassmannians with projective spaces as varieties and no theorem on the dimension of fibres, so these incidence varieties have no statement there"}
 Let $0 < r < n$ and $d \ge 1$.
 
 1. The set $\{ (x, W) \in \mathbb{P}^{n - 1} \times \mathrm{Gr}(r, n) : x \in W \}$ is closed and irreducible, of dimension $r(n - r) + r - 1$.
@@ -38,7 +38,7 @@ In part 2 the number $\binom{r - 1 + d}{d}$ is the number of conditions: this is
 
 ## Lines that meet a variety
 
-::: proposition prop:grsm-meeting (Lines that meet a variety)
+::: proposition prop:grsm-meeting (Lines that meet a variety) {lean="none: Mathlib has no Grassmannian as a variety and no theorem on the dimension of fibres, so the variety of lines that meet X has no statement there"}
 Let $X \subsetneq \mathbb{P}^{n - 1}$ be an irreducible projective variety of dimension $m$, with $n \ge 3$. The set of the lines that meet $X$ is a closed irreducible subset of $\mathrm{Gr}(2, n)$ of dimension $m + n - 2$.
 :::
 
