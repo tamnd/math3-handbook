@@ -3,11 +3,11 @@ title: Exercises
 ---
 
 ::: exercise exr:sset-two-sizes {level=1}
-Consider Sperner families of subsets of $[4]$ whose members have exactly two different sizes. Show that the largest number of members is 4, and give a family for each pair of sizes that reaches 4.
+Consider Sperner families of subsets of $[4]$ whose members have exactly two different sizes. Show that the largest number of members is 4. For which pairs of sizes is this number reached?
 :::
 
 ::: exercise exr:sset-chains-by-hand {level=1}
-1. Write the three symmetric chains for $n = 3$ and check that each pair $\{A, [3] \setminus A\}$ has one set of size at most 1.
+1. How many symmetric chain decompositions does $\mathcal{P}([3])$ have? List them.
 2. How many chains of each length does a symmetric chain decomposition for $n = 5$ have? Check that the lengths add up to 32.
 3. Use @eq:sset-two-chains to find the chain for $n = 5$ that starts at $\{5\}$.
 :::
@@ -98,7 +98,7 @@ You may use this without proof.
 
 1. Which eigenvalue is the smallest one?
 2. Deduce the bound @eq:sset-ekr from the [[ratio-bound|ratio bound]] (@thm:gmx-ratio-bound).
-3. Let $a_1, \dots, a_n$ be real numbers with sum 0. Show that $f(S) = \sum_{x \in S} a_x$ is an eigenvector for $j = 1$, if the $a_x$ are not all 0 and $n > k$.
+3. Let $a_1, \dots, a_n$ be real numbers with sum 0. Show that $f(S) = \sum_{x \in S} a_x$ is an eigenvector for $j = 1$, if the $a_x$ are not all 0.
 :::
 
 ::: exercise exr:sset-complexes {level=3}
@@ -113,12 +113,13 @@ Let $k \ge 2$ and let $m \ge 1$ have the cascade @eq:sset-cascade. A family of $
 
 1. Show that $m = \binom{a}{k}$ is rigid for all integers $a \ge k$.
 2. Show that $m = \binom{a}{k} - 1$ is rigid for all integers $a > k$.
-3. Let $s = 1$ in the cascade of $m$, and let $q = a_2 - a_1$. Suppose that $m$ is not of the form in Part 2. Show that $m$ is not rigid.
+3. Let $s = 1$ in the cascade of $m$, and let $q = a_2 - a_1$. Show that the first $m + q$ sets have a shadow of the same size as the first $m$ sets.
+4. Let $s = 1$, and suppose that $m$ is not of the form in Part 2. Show that $m$ is not rigid.
 :::
 
 ::: exercise exr:sset-count-families {level=2 compute=true}
 1. Write a program that finds all intersecting families of the largest size among the triples in $[6]$. How many are there?
-2. Group them by the names of the elements: two families are of the same type if a permutation of $[6]$ maps one to the other. How many types are there? Which type has the largest number of families that are equal to it up to names, and which type is the most symmetric one?
+2. Group them by the names of the elements: two families are of the same type if a permutation of $[6]$ maps one to the other. How many types are there? Describe the two types with the smallest number of families.
 3. One type has every element in exactly 5 triples. How many families are of this type?
 :::
 

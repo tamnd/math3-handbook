@@ -83,7 +83,7 @@ We use the same induction, on $k$ and then on $m = \binom{x}{k}$. For $k = 1$ th
 :::
 
 ::: example ex:sset-seven-triples (Seven triples)
-Let $k = 3$ and $m = 7$. The cascade is $7 = \binom{4}{3} + \binom{3}{2}$, so the shadow has at least $\binom{4}{2} + \binom{3}{1} = 9$ pairs. In the form of Lovász we solve $\binom{x}{3} = 7$ and get $x \approx 4.572$. Then $\binom{x}{2} \approx 8.17$, and since the shadow has an integer number of pairs, the bound is again 9. For $m = 5$ the exact bound is 8. Here $x \approx 4.215$ and $\binom{x}{2} \approx 6.77$, so the form of Lovász gives only 7.
+Let $k = 3$ and $m = 7$. The cascade is $7 = \binom{4}{3} + \binom{3}{2}$, so the shadow has at least $\binom{4}{2} + \binom{3}{1} = 9$ pairs. In the form of Lovász we solve $\binom{x}{3} = 7$ and get $x \approx 4.572$. Then $\binom{x}{2} \approx 8.17$, and since the shadow has an integer number of pairs, the bound is again 9. For $m = 5$ the exact bound is 8. Here $x \approx 4.214$ and $\binom{x}{2} \approx 6.77$, so the form of Lovász gives only 7.
 :::
 
 ::: figure fig:sset-kruskal-katona {fig=d7-sset-kruskal-katona width=1}

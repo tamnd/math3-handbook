@@ -101,5 +101,5 @@ The final family can depend on the order of the shifts. From $12, 14, 23$ the sh
 ::: check chk:sset-intersecting
 1. How many intersecting families of 4 pairs are there in $[5]$? Which theorem gives the answer?
 2. For $n = 8$ and $k = 3$, in how many cyclic orders is a given triple an arc? Check that @eq:sset-circle-count gives the bound 21.
-3. Apply $S_{12}$ to the family $\{2\}, \{1, 3\}, \{2, 3\}$. Which member stays, and why?
+3. Apply $S_{12}$ to the family $\{2\}, \{1, 3\}, \{2, 3\}$. Which members stay, and why?
 :::
