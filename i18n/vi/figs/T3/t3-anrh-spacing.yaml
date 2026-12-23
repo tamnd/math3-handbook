@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anrh-spacing.py in Vietnamese.
+alt:
+  t3-anrh-spacing: "Một biểu đồ tần số của các khoảng cách từ 0 đến 2.8, với các cột có độ rộng 0.1. Không có cột nào ở dưới 0.1, và có một cột rất thấp ngay bên cạnh. Các cột cao nhất nằm giữa 0.7 và 1, và chỉ có ít khoảng cách lớn hơn 2. Đường cong nét liền bắt đầu ở 0, lên đến khoảng 0.94 ở gần 0.9 rồi đi xuống, sát với đỉnh của các cột. Đường cong nét đứt đi xuống từ 1 và không khớp với các cột."

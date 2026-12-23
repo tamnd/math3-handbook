@@ -1,7 +1,7 @@
 ---
 title: Định lý nhúng Whitney
 source: content/G4-manifolds/04-partitions-whitney/05-pou-whitney.md
-source_hash: "54613727"
+source_hash: "b32959d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ trong đó $\Delta$ là đường chéo. Miền xác định của nó là một
 $$ \tau \colon TM \to \mathbb{R}^N , \qquad \tau(\mathbf{x}, v) = d\iota_{\mathbf{x}}(v) , $$
 trong đó $\iota$ là phép bao hàm. Miền xác định của nó là phân thớ tiếp xúc, có số chiều $2n$ (@thm:tgt-tangent-bundle), và nó trơn trong các bản đồ tự nhiên. Một vectơ $\mathbf{a}$ song song với một cát tuyến khi và chỉ khi $\mathbf{a}$ là một giá trị của $\sigma$, và $\mathbf{a}$ nằm trong một không gian tiếp xúc khi và chỉ khi $\mathbf{a}$ là một giá trị của $\tau$.
 
-::: theorem thm:pou-whitney (Định lý nhúng Whitney, dạng compact)
+::: theorem thm:pou-whitney (Định lý nhúng Whitney, dạng compact) {lean="none: Mathlib có một phép nhúng của mỗi đa tạp compact vào một không gian Euclid nào đó, nhưng không có phép nhúng vào không gian có số chiều 2n cộng 1"}
 Cho $M$ là một đa tạp trơn compact $n$ chiều. Khi đó có một phép nhúng trơn của $M$ vào $\mathbb{R}^{2n+1}$ và một phép dìm của $M$ vào $\mathbb{R}^{2n}$.
 :::
 
@@ -73,7 +73,7 @@ Cải tiến thứ hai hạ số chiều. Năm 1944, Whitney chứng minh rằng
 
 ## Mặt phẳng xạ ảnh trong bốn chiều
 
-::: proposition prop:pou-rp2-r4 (Một phép nhúng của mặt phẳng xạ ảnh)
+::: proposition prop:pou-rp2-r4 (Một phép nhúng của mặt phẳng xạ ảnh) {lean="none: phát biểu dùng cấu trúc trơn của mặt phẳng xạ ảnh, mà thư viện này chưa định nghĩa"}
 Ánh xạ $G \colon S^2 \to \mathbb{R}^4$, $G(x, y, z) = (x^2 - y^2, \ xy, \ xz, \ yz)$, thỏa $G(-\mathbf{p}) = G(\mathbf{p})$. Ánh xạ $F \colon \mathbb{R}P^2 \to \mathbb{R}^4$ với $F([\mathbf{p}]) = G(\mathbf{p})$ là một phép nhúng trơn.
 :::
 

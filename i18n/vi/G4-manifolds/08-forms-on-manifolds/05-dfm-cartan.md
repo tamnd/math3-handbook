@@ -1,7 +1,7 @@
 ---
 title: Công thức Cartan
 source: content/G4-manifolds/08-forms-on-manifolds/05-dfm-cartan.md
-source_hash: "69a3276b"
+source_hash: "baf43387"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ \mathcal{L}_X\big( f \, dx^{i_1} \wedge \dots \wedge dx^{i_k} \big) = (Xf) \,
 
 Một toán tử thứ hai có cùng ba quy tắc được dựng từ $d$ và phép nhân trong.
 
-::: theorem thm:dfm-cartan (Công thức Cartan)
+::: theorem thm:dfm-cartan (Công thức Cartan) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Với một trường vectơ $X$ và một dạng $\omega$ trên $M$,
 $$ \mathcal{L}_X \omega = d(i_X \omega) + i_X(d\omega) . $$ {#eq:dfm-cartan}
 :::
@@ -67,7 +67,7 @@ $$ i_Y \omega = y \, dx - x \, dy , \qquad \mathcal{L}_Y \omega = d(y \, dx - x 
 Trên $\mathbb{R}^n$, đặt $\mathrm{vol} = dx^1 \wedge \dots \wedge dx^n$. Với một trường vectơ $X$, @eq:dfm-interior-covectors cho
 $$ i_X \mathrm{vol} = \sum_{i=1}^n (-1)^{i-1} X^i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n . $$
 
-::: proposition prop:dfm-divergence-free (Độ phân kỳ và thể tích)
+::: proposition prop:dfm-divergence-free (Độ phân kỳ và thể tích) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Với một trường vectơ $X$ trên một tập mở của $\mathbb{R}^n$, $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$. Vậy dòng của $X$ bảo toàn dạng thể tích khi và chỉ khi $\operatorname{div} X = 0$.
 :::
 

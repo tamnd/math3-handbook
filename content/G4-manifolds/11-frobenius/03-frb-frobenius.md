@@ -16,7 +16,7 @@ Let $\mathcal{D}$ be a distribution of rank $k$ on $M$. A chart $(U, (x^i))$ is 
 
 In a flat chart the slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ are integral manifolds. So a distribution with a flat chart at each point is integrable. On $\mathbb{R}^3 \setminus \{0\}$ the spherical angles and the radius, in this order, give flat charts for the planes $p^\perp$ away from the $z$-axis, and after a rotation near it.
 
-::: theorem thm:frb-frobenius (The Frobenius theorem)
+::: theorem thm:frb-frobenius (The Frobenius theorem) {lean="none: Mathlib has no Frobenius theorem"}
 For a distribution $\mathcal{D}$ of rank $k$ on $M$ the following are equivalent.
 
 1. $\mathcal{D}$ is involutive.
@@ -44,7 +44,7 @@ Step 3: the chart. By the assumption for rank $k - 1$, there is a chart $(z^2, \
 
 Coordinate fields commute and are independent. Section 5.7 promised the converse.
 
-::: theorem thm:frb-commuting-frame (Commuting frames)
+::: theorem thm:frb-commuting-frame (Commuting frames) {lean="none: the proof needs the theorem on commuting flows, which this library has not stated yet"}
 Let $X_1, \dots, X_k$ be smooth fields near $p \in M$ with $[X_i, X_j] = 0$ for all $i, j$, independent at $p$. There is a chart $(x^i)$ at $p$ with $X_i = \partial/\partial x^i$ for $i \le k$.
 :::
 

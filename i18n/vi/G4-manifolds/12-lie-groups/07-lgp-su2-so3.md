@@ -1,7 +1,7 @@
 ---
 title: SU(2) và SO(3)
 source: content/G4-manifolds/12-lie-groups/07-lgp-su2-so3.md
-source_hash: "8da175d5"
+source_hash: "a1f6130b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với các quaternion thuần ảo $v$ và $w$, các quy tắc nhân @eq:lgp-ham
 $$ vw = -\, v \cdot w + v \times w , $$ {#eq:lgp-pure-product}
 trong đó tích vô hướng và tích có hướng là của $\mathbb{R}^3$. Đặc biệt $v^2 = -\lVert v \rVert^2$, và $vw = -wv$ khi $v \perp w$. Một quaternion $p$ là thuần ảo đúng khi $\bar{p} = -p$, và $\overline{pq} = \bar{q} \, \bar{p}$.
 
-::: theorem thm:lgp-su2-so3 (Phủ kép của SO(3))
+::: theorem thm:lgp-su2-so3 (Phủ kép của SO(3)) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với một quaternion đơn vị $q \in S^3$, đặt $\rho(q)(v) = q v \bar{q}$ với $v$ thuần ảo.
 
 1. $\rho(q) \in SO(3)$, và $q \mapsto \rho(q)$ là một đồng cấu nhóm Lie $\rho \colon S^3 \to SO(3)$.
@@ -97,7 +97,7 @@ tức các phép quay $g \, R(\mathbf{n}, \theta)$ với $|\theta| < \pi$. Trên
 $$ a = \tfrac{1}{2}\sqrt{1 + \operatorname{tr} A} , \qquad (b, c, d) = \frac{(A_{32} - A_{23}, \; A_{13} - A_{31}, \; A_{21} - A_{12})}{4a} . $$ {#eq:lgp-section}
 Vì $\operatorname{tr} A > -1$ trên $V_I$, nên $a > 0$ ở đó, và $s$ liên tục. Với $q = a + bi + cj + dk$ trong $S^3$, @eq:lgp-rotation-matrix cho $\operatorname{tr} \rho(q) = 3a^2 - b^2 - c^2 - d^2 = 4a^2 - 1$. Các phần tử của nó cũng cho $\rho(q)_{32} - \rho(q)_{23} = 4ab$, $\rho(q)_{13} - \rho(q)_{31} = 4ac$ và $\rho(q)_{21} - \rho(q)_{12} = 4ad$. Vậy nếu $\rho(q) = A \in V_I$, thì $a \ne 0$, và $s(A)$ bằng $q$ nếu $a > 0$ và bằng $-q$ nếu $a < 0$. Vì $\rho$ là toàn ánh, $\rho \circ s$ là ánh xạ đồng nhất của $V_I$, và $\rho^{-1}(V_I)$ là hợp rời của $s(V_I)$, nơi $a > 0$, và $-s(V_I)$, nơi $a < 0$. Vì $\rho(q_g q) = g \rho(q)$, nghịch ảnh $\rho^{-1}(V_g)$ là $q_g \rho^{-1}(V_I)$, hợp rời của các tập mở $\pm q_g \, s(V_I)$. Trên mỗi tập đó, $\rho$ là một song ánh liên tục lên $V_g$ với nghịch đảo liên tục $A \mapsto \pm q_g \, s(g^{-1}A)$.
 
-::: lemma lem:lgp-lifting (Nâng qua phủ kép)
+::: lemma lem:lgp-lifting (Nâng qua phủ kép) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $K$ là $[a, b]$ hoặc một hình chữ nhật $[a, b] \times [c, d]$, cho $f \colon K \to SO(3)$ liên tục, cho $k_0$ là một đỉnh của $K$, và cho $\rho(q_0) = f(k_0)$. Khi đó có đúng một ánh xạ liên tục $\tilde{f} \colon K \to S^3$ với $\rho \circ \tilde{f} = f$ và $\tilde{f}(k_0) = q_0$.
 :::
 
@@ -105,7 +105,7 @@ Cho $K$ là $[a, b]$ hoặc một hình chữ nhật $[a, b] \times [c, d]$, cho
 Tính duy nhất: nếu $\tilde{f}_1$ và $\tilde{f}_2$ là hai phép nâng như vậy, thì $\tilde{f}_2(k) = \pm \tilde{f}_1(k)$ tại mỗi $k$ theo phần 3 của @thm:lgp-su2-so3. Các tập nơi $\tilde{f}_2 = \tilde{f}_1$ và nơi $\tilde{f}_2 = -\tilde{f}_1$ là đóng, rời nhau và phủ $K$. Vì $K$ liên thông và tập thứ nhất chứa $k_0$, nó là toàn bộ $K$. Sự tồn tại: các tập $f^{-1}(V_g)$ tạo thành một phủ mở của tập compact $K$. Phủ này có một số Lebesgue $\lambda > 0$: mỗi quả cầu trong $K$ bán kính $\lambda$ nằm trong một phần tử của phủ. Nếu không, có các $k_m \in K$ sao cho quả cầu bán kính $1/m$ tâm $k_m$ không nằm trong phần tử nào. Một dãy con hội tụ tới một $k$ nào đó, điểm này nằm trong một phần tử $f^{-1}(V_g)$ cùng với một quả cầu bán kính $r$, và quả cầu này chứa quả cầu tâm $k_m$ khi $1/m < r/2$ và $|k_m - k| < r/2$. Bây giờ cắt $K$ thành các khoảng nhỏ hoặc các hình vuông nhỏ có đường kính nhỏ hơn $\lambda$, và lấy chúng theo thứ tự, từng hàng một từ đỉnh $k_0$. Mỗi mảnh $Q$ có $f(Q) \subseteq V_g$ với một $g$ nào đó, và giao với hợp của các mảnh trước đó theo một tập liên thông, hoặc chỉ tại $k_0$ với mảnh đầu tiên. Trên $Q$ đặt $\tilde{f} = \pm q_g \, s(g^{-1} f)$, với dấu sao cho nó khớp với phép nâng trước đó tại một điểm của tập giao. Theo tính duy nhất trên tập liên thông đó, nó khớp trên toàn bộ tập này, và các mảnh ghép lại thành một phép nâng liên tục.
 :::
 
-::: proposition prop:lgp-loop (Vòng lặp các phép quay đến $2\pi$)
+::: proposition prop:lgp-loop (Vòng lặp các phép quay đến $2\pi$) {lean="none: chứng minh cần bổ đề nâng qua phủ kép, mà thư viện này chưa phát biểu"}
 1. Vòng lặp $\gamma$ không đồng luân với vòng lặp hằng tại $I$ tương đối với các đầu mút của nó.
 2. Vòng lặp $\gamma^2$ đồng luân với vòng lặp hằng tại $I$ tương đối với các đầu mút của nó.
 :::

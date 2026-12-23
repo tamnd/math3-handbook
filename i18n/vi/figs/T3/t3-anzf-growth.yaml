@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzf-growth.py in Vietnamese.
+alt:
+  t3-anzf-growth: "Một đồ thị với sigma từ -1/2 đến 3/2. Một đường nét liền giảm từ độ cao 1 xuống độ cao 1/2 tại sigma = 0, và một đường nét liền khác chạy dọc theo trục hoành từ sigma = 1 trở đi. Một đoạn thẳng nét đứt nối hai điểm (0, 1/2) và (1, 0). Một đường chấm chấm giảm từ (0, 1/2) xuống (1/2, 0) rồi đi theo trục hoành. Một điểm tại sigma = 1/2 có độ cao 13/84, nằm giữa góc của đường chấm chấm ở độ cao 0 và đoạn thẳng nét đứt ở độ cao 1/4."

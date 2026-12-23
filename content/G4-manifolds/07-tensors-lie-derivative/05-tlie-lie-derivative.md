@@ -14,7 +14,7 @@ Let $X$ be a smooth vector field on $M$ with the flow $\theta \colon \mathcal{D}
 
 In each case $(\theta_t^* \cdot)_p$ lies in one vector space for all $t$: $\mathbb{R}$, $T_pM$ or $T^k(T_p^*M)$. So we can take its derivative in $t$.
 
-::: definition def:tlie-lie-derivative (Lie derivative)
+::: definition def:tlie-lie-derivative (Lie derivative) {lean="none: Mathlib has the Lie bracket of vector fields, but not the Lie derivative of tensor fields"}
 Let $X$ be a smooth vector field on $M$ with the flow $\theta$. The **Lie derivative** along $X$ of a smooth function $f$, a smooth vector field $Y$ or a smooth covariant tensor field $A$ is
 $$ (\mathcal{L}_X f)(p) = \frac{d}{dt}\Big|_{t = 0} f(\theta_t(p)) , \qquad (\mathcal{L}_X Y)_p = \frac{d}{dt}\Big|_{t = 0} (\theta_t^* Y)_p , \qquad (\mathcal{L}_X A)_p = \frac{d}{dt}\Big|_{t = 0} (\theta_t^* A)_p . $$ {#eq:tlie-lie-derivative}
 :::
@@ -30,7 +30,7 @@ $$ \mathcal{L}_X f = Xf . $$ {#eq:tlie-lie-function}
 
 On a vector field, the Lie derivative is the bracket of Chapter 5. @prop:vff-lie-derivative proved this in coordinates. Here is a proof that tests the two sides on functions, without coordinates.
 
-::: theorem thm:tlie-lie-bracket (The Lie derivative of a vector field)
+::: theorem thm:tlie-lie-bracket (The Lie derivative of a vector field) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 For smooth vector fields $X$ and $Y$ on $M$, $\mathcal{L}_X Y = [X, Y]$.
 :::
 

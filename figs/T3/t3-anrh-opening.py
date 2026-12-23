@@ -10,7 +10,7 @@ assert len(G) == 30 and abs(G[0] - 14.1347) < 1e-4 and abs(G[-1] - 101.3179) < 1
 B, H = 0.78, 45.0
 ALT = ("A long horizontal strip between the lines sigma = 0 and sigma = 1. On the dashed middle line sigma = one half are 30 dots on the "
        "right of the point t = 0 and 30 on the left, closer together at the ends. Four hollow squares, two above and two below the "
-       "middle line at the heights plus and minus 45, are an example of four symmetric points.")
+       "middle line at t = plus and minus 45, are an example of four symmetric points.")
 
 
 @figure("t3-anrh-opening", size=(FULL, 1.75), aspect="auto", alt=ALT)

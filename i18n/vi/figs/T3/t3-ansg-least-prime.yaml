@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ansg-least-prime.py in Vietnamese.
+alt:
+  t3-ansg-least-prime: "Các chấm cho q từ 3 đến 300. Các chấm tỏa ra từ gần 0 ở bên trái đến các độ cao giữa 1000 và 13000 ở bên phải. Một đường cong nét đứt hơi cong lên trên và đạt đến 9760 tại q = 300. Chỉ có 18 chấm nằm phía trên đường cong, và chấm cao nhất nằm tại q = 283."

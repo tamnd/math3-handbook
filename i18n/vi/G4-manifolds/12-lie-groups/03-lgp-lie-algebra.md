@@ -1,7 +1,7 @@
 ---
 title: Đại số Lie
 source: content/G4-manifolds/12-lie-groups/03-lgp-lie-algebra.md
-source_hash: "6b38a4f5"
+source_hash: "ed97c227"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Không gian $T_eG$ với móc này là **đại số Lie của một nhóm Lie**
 
 Với các nhóm ma trận, móc có một công thức.
 
-::: proposition prop:lgp-commutator (Móc của một nhóm ma trận là hoán tử)
+::: proposition prop:lgp-commutator (Móc của một nhóm ma trận là hoán tử) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Đại số Lie của $\mathrm{GL}_n(\mathbb{R})$ là $\mathfrak{gl}(n, \mathbb{R}) = M(n, \mathbb{R})$ với móc $[A, B] = AB - BA$. Cho $H$ là một nhóm Lie ma trận. Khi đó $\mathfrak{h} = T_I H$ đóng với hoán tử, và móc của $\mathfrak{h}$ là hoán tử.
 :::
 

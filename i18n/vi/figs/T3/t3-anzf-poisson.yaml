@@ -1,3 +1,5 @@
 # The labels of figs/T3/t3-anzf-poisson.py in Vietnamese.
 '(a)~the shifts and their sum': '(a)~các bản tịnh tiến và tổng của chúng'
 '(b)~the Fourier sums': '(b)~các tổng Fourier'
+alt:
+  t3-anzf-poisson: "Hai đồ thị với x từ -1 đến 2. Bên trái: các đường hình chuông hẹp có độ cao 1 tại các số nguyên, và một đường cong đậm đi qua các đỉnh của chúng, đó là tổng của các đường hình chuông. Bên phải: cũng đường cong đậm đó, một đường thẳng nằm ngang chấm chấm ở độ cao một phần hai, một sóng cosin nét đứt nằm thấp hơn đường cong đậm một chút tại các số nguyên, và một đường cong mảnh nằm trùng lên đường cong đậm."

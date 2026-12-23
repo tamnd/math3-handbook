@@ -22,7 +22,7 @@ The exterior derivative on $\mathbb{R}^3$. The top row is the chain $\Omega^0 \t
 
 On a manifold, $d$ is fixed by three of its properties.
 
-::: theorem thm:dfm-exterior-derivative (Existence and uniqueness of d)
+::: theorem thm:dfm-exterior-derivative (Existence and uniqueness of d) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 Let $M$ be a smooth manifold. There are unique linear maps $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$, for $k \ge 0$, such that:
 
 1. for a function $f$, $df$ is the differential of $f$;
@@ -40,13 +40,13 @@ Next, $d$ obeys @eq:dfm-d-coordinates in each chart $(U, (x^i))$. Fix $p \in U$ 
 For the existence, define $d_U$ on $\Omega(U)$ in each chart by @eq:dfm-d-coordinates. It has the three properties on $U$, by @eq:tgt-df-coordinates, the product rule of N2 (@prop:df-d-product) and the symmetry of the second partial derivatives. For a second chart $V$, $d_U$ and $d_V$ both have the three properties on $U \cap V$, so they agree there by the uniqueness, applied to the manifold $U \cap V$. So $(d\omega)_p = (d_U \omega)_p$ for any chart $U$ at $p$ is well defined. It is smooth, and it has the three properties, since they can be checked in charts.
 :::
 
-::: definition def:dfm-exterior-derivative (Exterior derivative)
+::: definition def:dfm-exterior-derivative (Exterior derivative) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 The **exterior derivative on a manifold** $M$ is the family of maps $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ of @thm:dfm-exterior-derivative.
 :::
 
 The rule $d(df) = 0$ extends to all forms.
 
-::: theorem thm:dfm-dd-zero (d after d is zero)
+::: theorem thm:dfm-dd-zero (d after d is zero) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 For every $k$-form $\omega$ on $M$, $d(d\omega) = 0$.
 :::
 
@@ -60,7 +60,7 @@ On $\mathbb{R}^n$ property 3 is the symmetry $\partial_i \partial_j f = \partial
 
 There is a second reason why the formula does not depend on the chart. A change of charts is a diffeomorphism $\tau$ between open sets of $\mathbb{R}^n$, and the components in the two charts are related by the pullback $\tau^*$. N2 proved that pullback commutes with $d$ (@thm:pullback-commutes-d), so the formula in one chart pulls back to the formula in the other. The same holds for all smooth maps of manifolds.
 
-::: theorem thm:dfm-pullback-d (Pullback commutes with d)
+::: theorem thm:dfm-pullback-d (Pullback commutes with d) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 Let $F \colon M \to N$ be smooth and $\omega \in \Omega^k(N)$. Then $F^*(d\omega) = d(F^*\omega)$.
 :::
 
@@ -78,7 +78,7 @@ On $\mathbb{R}^3$, a vector field $\mathbf{F} = (F_1, F_2, F_3)$ gives a $1$-for
 $$ \omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz , \qquad \Phi_{\mathbf{F}} = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy . $$
 Write $\mathrm{vol} = dx \wedge dy \wedge dz$. The form $\Phi$ of @eq:dfm-area-form-r3 is the flux form of the position field.
 
-::: proposition prop:dfm-grad-curl-div (Gradient, curl and divergence)
+::: proposition prop:dfm-grad-curl-div (Gradient, curl and divergence) {lean="none: this library has not stated it yet"}
 For a function $f$ and a vector field $\mathbf{F}$ on an open set of $\mathbb{R}^3$,
 $$ df = \omega_{\nabla f} , \qquad d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}} , \qquad d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol} . $$ {#eq:dfm-grad-curl-div}
 So $d \circ d = 0$ says that $\operatorname{curl} \nabla f = 0$ and $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$.
@@ -94,7 +94,7 @@ The table of @fig:dfm-table is this proposition. N2 drew the same chain in @fig:
 
 The value of $d\omega$ on two vector fields has a formula with no chart in it.
 
-::: proposition prop:dfm-invariant-formula (The invariant formula)
+::: proposition prop:dfm-invariant-formula (The invariant formula) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 For a $1$-form $\omega$ and vector fields $X$ and $Y$ on $M$,
 $$ d\omega(X, Y) = X\big( \omega(Y) \big) - Y\big( \omega(X) \big) - \omega([X, Y]) . $$ {#eq:dfm-invariant-formula}
 :::

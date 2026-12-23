@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzr-opening.py in Vietnamese.
+alt:
+  t3-anzr-opening: "Trục hoành cho 1 trừ sigma theo thang lôgarit, từ 1 ở bên trái đến nhỏ hơn 0.00001 một chút ở bên phải. Trục tung cho t từ 0 đến 240. Một trăm chấm nằm trên đường thẳng đứng 1 - sigma = một phần hai, chấm thấp nhất ở 14.1 và chấm cao nhất ở 236.5. Một đường cong nét liền bắt đầu ở gần đáy tại 0.25 và đi dần sang phải, đến 0.032 ở trên cùng. Mọi thứ ở bên phải đường cong này được tô màu. Một đường cong nét đứt bên trong phần được tô màu đi từ 0.00035 ở dưới cùng đến 0.000044 ở trên cùng."

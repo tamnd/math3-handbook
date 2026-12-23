@@ -1,7 +1,7 @@
 ---
 title: Đồng cấu và nhóm con đóng
 source: content/G4-manifolds/12-lie-groups/05-lgp-closed-subgroups.md
-source_hash: "4f7c213d"
+source_hash: "7096128f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **đồng cấu nhóm Lie** là một ánh xạ trơn $F \colon G \to H$ g
 
 Một nhóm con một tham số là một đồng cấu nhóm Lie $\mathbb{R} \to G$. Ánh xạ $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, là một đồng cấu lên $S^1$ với hạt nhân $2\pi\mathbb{Z}$. Với mỗi $g \in G$, phép liên hợp $C_g(h) = g h g^{-1}$ là một đẳng cấu từ $G$ lên chính nó.
 
-::: theorem thm:lgp-homomorphism (Đồng cấu và đạo hàm của chúng)
+::: theorem thm:lgp-homomorphism (Đồng cấu và đạo hàm của chúng) {lean="none: phát biểu dùng ánh xạ mũ của một nhóm Lie, mà thư viện này chưa định nghĩa"}
 Cho $F \colon G \to H$ là một đồng cấu nhóm Lie, và đặt $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$.
 
 1. $F(\exp v) = \exp\big( \varphi(v) \big)$ với mỗi $v \in \mathfrak{g}$.
@@ -34,7 +34,7 @@ Phần 3 không nói rằng mỗi đồng cấu đại số Lie đều đến t�
 
 Hệ quả đầu tiên là một công thức mà định lý về đồng cấu cho ngay lập tức.
 
-::: proposition prop:lgp-det-exp (Định thức và vết)
+::: proposition prop:lgp-det-exp (Định thức và vết) {lean="none: Mathlib có hàm mũ ma trận, nhưng không có công thức này"}
 Với mỗi $A \in M(n, \mathbb{R})$,
 $$ \det e^A = e^{\operatorname{tr} A} . $$ {#eq:lgp-det-exp}
 :::
@@ -51,7 +51,7 @@ Với $A$ chéo, công thức là $\prod e^{a_{ii}} = e^{\sum a_{ii}}$, và vớ
 
 Mỗi nhóm ma trận trong @prop:lgp-dimensions là một tập con đóng của $\mathrm{GL}_n(\mathbb{R})$, được cắt ra bởi các phương trình, và mỗi nhóm là một đa tạp con. Định lý tiếp theo nói rằng tính chất thứ nhất cho ngay tính chất thứ hai, không cần phương trình nào để lấy đạo hàm. Định lý này thuộc về von Neumann cho các nhóm ma trận [@vonneumann1929] và về Cartan trong trường hợp tổng quát [@cartan1930].
 
-::: theorem thm:lgp-closed-subgroup (Nhóm con đóng của các nhóm ma trận)
+::: theorem thm:lgp-closed-subgroup (Nhóm con đóng của các nhóm ma trận) {lean="none: Mathlib không có định lý nhóm con đóng"}
 Cho $H$ là một nhóm con của $\mathrm{GL}_n(\mathbb{R})$ đồng thời là một tập con đóng. Khi đó $H$ là một đa tạp con nhúng, nên là một nhóm Lie ma trận, và đại số Lie của nó là
 $$ \mathfrak{h} = \{ X \in M(n, \mathbb{R}) : e^{tX} \in H \text{ với mọi } t \in \mathbb{R} \} . $$ {#eq:lgp-closed-algebra}
 :::
@@ -86,7 +86,7 @@ Hai nhóm con một tham số của xuyến $T^2$. (a) Hệ số góc $2/3$: đ�
 
 Một nhóm con đóng có một đại số Lie con, và phần 2 của @thm:lgp-homomorphism nói rằng ánh xạ bao hàm mang móc thành móc. Chiều ngược lại đi qua định lý Frobenius của Chương 11, định lý đã tiên đoán điều này.
 
-::: proposition prop:lgp-subalgebra (Đại số con cho nhóm con)
+::: proposition prop:lgp-subalgebra (Đại số con cho nhóm con) {lean="none: chứng minh cần định lý Frobenius, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie và $\mathfrak{h} \subseteq \mathfrak{g}$ là một đại số Lie con. Khi đó lá đi qua $e$ của phân bố $D_g = \{ v^L(g) : v \in \mathfrak{h} \}$ là một nhóm con $H$, và là một đa tạp con dìm, đồng thời là một nhóm Lie với đại số Lie $\mathfrak{h}$.
 :::
 

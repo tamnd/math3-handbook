@@ -1,7 +1,7 @@
 ---
 title: Phân thớ tự nhiên
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "2ec06aa0"
+source_hash: "8584381f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Thương này không phụ thuộc vào cách chọn $\mathbf{x}$, và nó khôn
 
 Không gian $\mathbb{R}P^1$ là một đường tròn. Ánh xạ $h(\cos t, \sin t) = [\cos\tfrac{t}{2} : \sin\tfrac{t}{2}]$ là một vi phôi $S^1 \to \mathbb{R}P^1$: khi $t$ thay đổi một lượng $2\pi$, vectơ $(\cos\tfrac{t}{2}, \sin\tfrac{t}{2})$ đổi thành vectơ đối của nó, và vectơ đối này cho cùng một đường thẳng. Khi điểm đi một vòng quanh $S^1$, đường thẳng quay được nửa vòng. Thớ của $\gamma^1_1$ quay theo, nên nó trở về trong trạng thái bị lật ngược, như trong dải Möbius.
 
-::: proposition prop:vbd-tautological-mobius (Phân thớ tự nhiên trên đường thẳng xạ ảnh)
+::: proposition prop:vbd-tautological-mobius (Phân thớ tự nhiên trên đường thẳng xạ ảnh) {lean="none: phát biểu dùng cấu trúc trơn của đường thẳng xạ ảnh, mà thư viện này chưa định nghĩa"}
 Ánh xạ
 $$ [t, v] \mapsto \Big( \big[ \cos\tfrac{t}{2} : \sin\tfrac{t}{2} \big], \ v \big( \cos\tfrac{t}{2}, \sin\tfrac{t}{2} \big) \Big) $$ {#eq:vbd-tautological-mobius}
 là một đẳng cấu phân thớ từ dải Möbius $E_1$ lên $\gamma^1_1$ trên vi phôi $h$. Vậy $\gamma^1_1$ là một dải Möbius.
@@ -42,7 +42,7 @@ là một đẳng cấu phân thớ từ dải Möbius $E_1$ lên $\gamma^1_1$ t
 
 ## Lát cắt nào cũng có không điểm
 
-::: proposition prop:vbd-tautological-nontrivial (Phân thớ tự nhiên không tầm thường)
+::: proposition prop:vbd-tautological-nontrivial (Phân thớ tự nhiên không tầm thường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $n \ge 1$, mỗi lát cắt liên tục của $\gamma^1_n$ đều có một không điểm. Vậy $\gamma^1_n$ không tầm thường.
 :::
 

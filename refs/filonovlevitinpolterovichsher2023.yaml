@@ -1,0 +1,12 @@
+key: filonovlevitinpolterovichsher2023
+type: article
+authors: [Nikolay Filonov, Michael Levitin, Iosif Polterovich, David A. Sher]
+title: Pólya's conjecture for Euclidean balls
+journal: Inventiones Mathematicae
+volume: 234
+number: 1
+year: 2023
+pages: 129-169
+doi: 10.1007/s00222-023-01198-1
+open: true
+note: Proves Pólya's conjecture for the Dirichlet and Neumann eigenvalues of the disk and of planar sectors, and for the Dirichlet eigenvalues of balls in every dimension, by counting lattice points under curves that come from uniform bounds for the zeros of Bessel functions.

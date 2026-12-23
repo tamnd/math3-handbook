@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzf-opening.py in Vietnamese.
+alt:
+  t3-anzf-opening: "Bản đồ của một dải dài, với t từ 0 đến 40 về bên phải và sigma từ -1 đến 2 lên trên. Mép dưới có màu sáng khi t lớn, và phần trên có màu xám vừa. Sáu vết tối nằm trên đường chấm chấm ở giữa, sigma = 1/2, tại t = 14.1, 21.0, 25.0, 30.4, 32.9 và 37.6. Ở mép trái có một vết sáng tại sigma = 1 và một góc tối tại sigma = -1."

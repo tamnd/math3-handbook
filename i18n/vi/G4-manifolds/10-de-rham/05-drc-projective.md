@@ -1,7 +1,7 @@
 ---
 title: Không gian xạ ảnh và bậc cao nhất
 source: content/G4-manifolds/10-de-rham/05-drc-projective.md
-source_hash: "427c6a76"
+source_hash: "d03e39ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Dạng diện tích $\sigma$ của $S^2$ sinh ra $H^2(S^2)$. Mặt phẳng xạ 
 
 Cho $\pi \colon S^n \to \mathbb{R}P^n$ là ánh xạ thương, một vi phôi địa phương hai đối một, với $\pi \circ a = \pi$ cho $a(p) = -p$. Một $k$-dạng $\eta$ trên $S^n$ là bất biến nếu $a^*\eta = \eta$. Vì $\pi \circ a = \pi$, mỗi kéo lùi $\pi^*\omega$ đều bất biến. Ngược lại, mỗi dạng bất biến $\eta$ là $\pi^*\omega$ với một dạng $\omega$ duy nhất trên $\mathbb{R}P^n$. Gần $[p]$, $\pi$ có một nghịch đảo địa phương đi qua $p$ và một nghịch đảo địa phương đi qua $-p$, và $\eta$ cho cùng một dạng qua cả hai vì $a^*\eta = \eta$.
 
-::: lemma lem:drc-invariant (Các lớp bất biến)
+::: lemma lem:drc-invariant (Các lớp bất biến) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Ánh xạ $\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ là đơn ánh, và ảnh của nó là không gian các lớp $c$ với $a^*c = c$.
 :::
 
@@ -20,7 +20,7 @@ Cho $\pi \colon S^n \to \mathbb{R}P^n$ là ánh xạ thương, một vi phôi đ
 Cho $\pi^*\omega = d\eta$ với một dạng $\eta$ trên $S^n$. Khi đó cũng có $\pi^*\omega = a^*\pi^*\omega = d(a^*\eta)$, nên $\pi^*\omega = d\bar{\eta}$ với $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$. Dạng $\bar{\eta}$ bất biến, nên $\bar{\eta} = \pi^*\lambda$. Khi đó $\pi^*(\omega - d\lambda) = 0$, và $\omega = d\lambda$ vì $\pi$ là một vi phôi địa phương. Vậy $\pi^*$ là đơn ánh. Mỗi lớp $\pi^*[\omega]$ đều bất biến. Nếu $a^*[\eta] = [\eta]$ thì $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ đóng và bất biến, và $[\bar{\eta}] = [\eta]$. Vậy $[\eta] = \pi^*[\omega]$ với dạng $\omega$ thỏa $\pi^*\omega = \bar{\eta}$.
 :::
 
-::: proposition prop:drc-projective (Các không gian xạ ảnh)
+::: proposition prop:drc-projective (Các không gian xạ ảnh) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $n \ge 1$. Khi đó $H^0(\mathbb{R}P^n) \cong \mathbb{R}$, và $H^k(\mathbb{R}P^n) = 0$ với $0 < k < n$. Nhóm bậc cao nhất $H^n(\mathbb{R}P^n)$ bằng $\mathbb{R}$ khi $n$ lẻ và bằng $0$ khi $n$ chẵn.
 :::
 
@@ -34,7 +34,7 @@ Vậy $b_0 = 1$ và $b_1 = b_2 = 0$ với $\mathbb{R}P^2$, và $\chi(\mathbb{R}P
 
 Các không gian xạ ảnh cho thấy một quy luật. $\mathbb{R}P^n$ định hướng được khi và chỉ khi $n$ lẻ, và đó cũng là lúc $H^n(\mathbb{R}P^n) \ne 0$. Tích phân cho lý do theo một chiều.
 
-::: theorem thm:drc-top-cohomology (Đối đồng điều bậc cao nhất)
+::: theorem thm:drc-top-cohomology (Đối đồng điều bậc cao nhất) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $M$ là một đa tạp compact liên thông có số chiều $n \ge 1$ và không có biên.
 1. Nếu $M$ được định hướng thì tích phân cho một đẳng cấu $H^n(M) \to \mathbb{R}$, $[\omega] \mapsto \int_M \omega$.
 2. Nếu $M$ không định hướng được thì $H^n(M) = 0$.

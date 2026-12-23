@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anls-sieve.py in Vietnamese.
+alt:
+  t3-anls-sieve: "Bảy hàng, mỗi hàng 15 ô, với các số nguyên từ 1 đến 105. Trong 48 ô, số được để lại trên nền tô màu nhạt. Mỗi ô khác có một dấu: một vạch trong mỗi ô của 35 bội của 3, một dấu chéo trong 14 bội khác của 5, và một vòng tròn trong 8 bội khác của 7. Các bội của 3 và của 5 lấp đầy trọn các cột."

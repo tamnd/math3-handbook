@@ -1,7 +1,7 @@
 ---
 title: Trường Killing
 source: content/G4-manifolds/07-tensors-lie-derivative/07-tlie-killing.md
-source_hash: "20394094"
+source_hash: "87277eb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các phép đẳng cự của một đa tạp Riemann hợp thành một dòng t
 
 ## Phương trình Killing
 
-::: definition def:tlie-killing (Trường Killing)
+::: definition def:tlie-killing (Trường Killing) {lean="none: định nghĩa dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Một **trường Killing** trên một đa tạp Riemann $(M, g)$ là một trường vectơ trơn $X$ với $\mathcal{L}_X g = 0$.
 :::
 
@@ -22,7 +22,7 @@ Với mêtric Euclid $\bar{g} = \sum_i (dx^i)^2$, các thành phần $g_{ij} = \
 $$ \frac{\partial X^j}{\partial x^i} + \frac{\partial X^i}{\partial x^j} = 0 \qquad \text{với mọi } i, j . $$ {#eq:tlie-killing-euclid}
 Vậy ma trận $DX$ phản đối xứng tại mỗi điểm.
 
-::: proposition prop:tlie-killing-plane (Các trường Killing của không gian Euclid)
+::: proposition prop:tlie-killing-plane (Các trường Killing của không gian Euclid) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Cho $U \subseteq \mathbb{R}^n$ là một tập mở liên thông với mêtric Euclid. Các trường Killing trên $U$ là các trường $X(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$, với $A$ là một ma trận phản đối xứng cỡ $n \times n$ và $\mathbf{b} \in \mathbb{R}^n$ là một vectơ. Chúng tạo thành một đại số Lie có số chiều $n(n + 1)/2$.
 :::
 
@@ -38,7 +38,7 @@ Dòng của $A\mathbf{x}$ là $\mathbf{x} \mapsto e^{tA}\mathbf{x}$, và $e^{tA}
 
 Trường quay $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ của Chương 5 tiếp xúc với $S^2$. Dòng của nó gồm các phép quay quanh trục $\mathbf{a}$, và đó là các phép đẳng cự của mêtric tròn theo @ex:tlie-sphere-isometries. Vậy mỗi $V_{\mathbf{a}}$ là một trường Killing trên $S^2$, theo @thm:tlie-invariance. @fig:tlie-killing-sphere cho thấy ba trường $L_x$, $L_y$ và $L_z$. Định lý tiếp theo nói rằng không có trường Killing nào khác.
 
-::: theorem thm:tlie-killing-sphere (Các trường Killing của mặt cầu tròn)
+::: theorem thm:tlie-killing-sphere (Các trường Killing của mặt cầu tròn) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Các trường Killing của $S^2$ với mêtric tròn chính là các trường $V_{\mathbf{a}}$ với $\mathbf{a} \in \mathbb{R}^3$. Chúng tạo thành một đại số Lie có số chiều $3$, với móc $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$.
 :::
 

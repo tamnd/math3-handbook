@@ -7,7 +7,7 @@ ZEROS = [(0.8, 1.3), (1.15, 3.1), (0.65, 4.8)]
 assert all(A < b < B and LOW < g < TOP for b, g in ZEROS)
 ALT = ("A rectangle with the sides sigma = a, sigma = b, t = T1 and t = T2. Three dots inside are zeros. From each dot a dashed line goes "
        "left to the side sigma = a. Three thin arrows from the right side to the left show how the logarithm is continued, one of them "
-       "ends at a dot and the others run over the full width. A brace under one cut marks its length beta minus a.")
+       "stops near a dot and the others run over the full width. A brace under one cut marks its length beta minus a.")
 
 
 @figure("t3-anrh-littlewood", size=(FULL * 0.7, 2.8), aspect="auto", alt=ALT)

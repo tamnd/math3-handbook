@@ -55,7 +55,7 @@ Let $e_1, \dots, e_n$ be a basis of $V$, with the dual basis $\varepsilon^1, \do
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 By @eq:dfm-wedge-det, $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ is $1$ for $(j_1, \dots, j_k) = I$, and $0$ for every other increasing tuple $J$, since then some row of the matrix $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ is $0$.
 
-::: proposition prop:dfm-wedge-basis (A basis of the alternating tensors)
+::: proposition prop:dfm-wedge-basis (A basis of the alternating tensors) {lean="none: this library has not stated it yet"}
 The tensors $\varepsilon^I$, for the increasing $k$-tuples $I$ of $\{1, \dots, n\}$, form a basis of $\Lambda^k(V^*)$. Each $\alpha \in \Lambda^k(V^*)$ is
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 so $\dim \Lambda^k(V^*) = \binom{n}{k}$. For $k = n$ there is one basis element, and $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ is the determinant of the matrix of the coordinates of $v_1, \dots, v_n$.

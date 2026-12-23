@@ -1,7 +1,7 @@
 ---
 title: Đường cong tích phân
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "a15965d6"
+source_hash: "624a5734"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ nằm trên $S^2$ và có vận tốc $(-r\sin(\alpha + t), r\cos(\alpha + t), 0
 
 Các định lý của N3 cho các nghiệm của @eq:vff-ode. Chúng cần một điều kiện Lipschitz trên toàn $\mathbb{R}^n$, nên trước hết ta cắt trường.
 
-::: lemma lem:vff-cutoff (Cắt một trường)
+::: lemma lem:vff-cutoff (Cắt một trường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon W \to \mathbb{R}^n$ trơn trên một tập mở $W \subseteq \mathbb{R}^n$, và cho $\bar{B}$ là một quả cầu đóng trong $W$. Có một ánh xạ trơn $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ bằng $F$ trên $\bar{B}$, triệt tiêu bên ngoài một tập con compact của $W$, và là [[lipschitz-map|ánh xạ Lipschitz]] trên $\mathbb{R}^n$.
 :::
 
@@ -60,7 +60,7 @@ Cho $X$ là một trường vectơ trơn trên $M$ và $p \in M$.
 
 Trên mặt xuyến, các đường cong tích phân của một trường hằng là các đường thẳng trong các bản đồ góc. Dáng điệu của chúng phụ thuộc vào hệ số góc, như trong @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Dòng Kronecker)
+::: proposition prop:vff-kronecker (Dòng Kronecker) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\alpha \in \mathbb{R}$, và cho $X = \partial/\partial u + \alpha \, \partial/\partial v$ trên mặt xuyến $T^2$ của @eq:smf-torus. Đường cong tích phân cực đại đi qua $\mathbf{x}(u_0, v_0)$ là
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 

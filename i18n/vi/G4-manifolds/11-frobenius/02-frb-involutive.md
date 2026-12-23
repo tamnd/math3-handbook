@@ -1,7 +1,7 @@
 ---
 title: Phân bố đối hợp
 source: content/G4-manifolds/11-frobenius/02-frb-involutive.md
-source_hash: "e232e101"
+source_hash: "acb19637"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Chỉ cần kiểm tra một khung địa phương $X_1, \dots, X_k$ gần mỗi
 $$ [f X_i, g X_j] = fg \, [X_i, X_j] + f \, (X_i g) \, X_j - g \, (X_j f) \, X_i , $$
 và hai số hạng cuối nằm trong $\mathcal{D}$. Vậy $\mathcal{D}$ là đối hợp khi mỗi $[X_i, X_j]$ nằm trong $\mathcal{D}$. Với các mặt phẳng $\ker(dz - y \, dx)$, móc $-\partial/\partial z$ không nằm trong đó, nên chúng không đối hợp. Với các mặt phẳng $p^\perp$, móc của các trường quay là các trường quay, theo @eq:vff-rotation-brackets, nên chúng đối hợp.
 
-::: theorem thm:frb-integrable-involutive (Khả tích suy ra đối hợp)
+::: theorem thm:frb-integrable-involutive (Khả tích suy ra đối hợp) {lean="none: thư viện này có phân bố, đa tạp tích phân và phân bố đối hợp, nhưng không có kết quả này"}
 Mỗi phân bố khả tích đều đối hợp.
 :::
 
@@ -46,7 +46,7 @@ Vậy các mặt phẳng $\ker(dz - y \, dx)$ không có đa tạp tích phân n
 
 ## Phép thử bằng các dạng
 
-::: proposition prop:frb-form-criterion (Tiêu chuẩn bằng các dạng)
+::: proposition prop:frb-form-criterion (Tiêu chuẩn bằng các dạng) {lean="none: phát biểu dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Cho $M$ có số chiều $n \ge 2$, và cho $\theta$ là một $1$-dạng trên $M$ không triệt tiêu ở đâu. Khi đó $\ker\theta$ là đối hợp khi và chỉ khi $\theta \wedge d\theta = 0$. Điều này đúng khi và chỉ khi, gần mỗi điểm, $d\theta = \beta \wedge \theta$ với một $1$-dạng $\beta$.
 :::
 
@@ -62,13 +62,13 @@ Khi đó $d\theta_p$ triệt tiêu trên $\ker\theta_p$ đúng khi mọi $c_{ij}
 
 Trên một đa tạp $3$ chiều, $\theta \wedge d\theta$ là một bội của một dạng thể tích trong một bản đồ, nên phép thử là một phương trình.
 
-::: definition def:frb-contact-form (Dạng tiếp xúc)
+::: definition def:frb-contact-form (Dạng tiếp xúc) {lean="none: định nghĩa dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Một $1$-dạng $\theta$ trên một đa tạp $3$ chiều là một **dạng tiếp xúc** khi $\theta \wedge d\theta \ne 0$ tại mỗi điểm. Khi đó trường mặt phẳng $\ker\theta$ của nó là một **cấu trúc tiếp xúc**.
 :::
 
 Theo chứng minh của @prop:frb-form-criterion, một cấu trúc tiếp xúc xa tính đối hợp nhất có thể, vì $d\theta(X, Y) = -\theta([X, Y])$ tại mỗi điểm. Không có hai trường nào trong $\ker\theta$ có móc nằm trong $\ker\theta$ tại một điểm mà ở đó chúng độc lập. Trên một đa tạp có số chiều $2m + 1$, điều kiện là $\theta \wedge (d\theta)^m \ne 0$.
 
-::: proposition prop:frb-contact (Các mặt phẳng của cấu trúc tiếp xúc)
+::: proposition prop:frb-contact (Các mặt phẳng của cấu trúc tiếp xúc) {lean="none: thư viện này chưa phát biểu kết quả này"}
 $1$-dạng $\theta = dz - y \, dx$ trên $\mathbb{R}^3$ là một dạng tiếp xúc, với $\theta \wedge d\theta = dx \wedge dy \wedge dz$. Vậy $\ker\theta$ không đối hợp, và không có mặt nào tiếp xúc với nó gần bất kỳ điểm nào. Trường mặt phẳng $\mathcal{H}$ của @ex:frb-four-fields trên $S^3$ cũng không đối hợp.
 :::
 

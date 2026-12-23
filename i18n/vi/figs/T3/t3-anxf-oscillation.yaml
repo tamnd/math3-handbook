@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anxf-oscillation.py in Vietnamese.
+alt:
+  t3-anxf-oscillation: "Một đường lởm chởm theo x từ 10 đến một triệu, trên một trục lôgarit. Đường này lên xuống giữa khoảng âm 0.95 và 0.71 mà không có xu hướng nào nhìn thấy được. Hai đường thẳng nét đứt ở cộng và trừ 0.0707 nằm sát trục hoành, và đường lởm chởm cắt cả hai đường thẳng này nhiều lần."
