@@ -179,6 +179,13 @@ For the whole group $\Gamma$ these numbers give only the lower bound $\eta \geq 
 By the definition $\sinh x = \frac12(e^x - e^{-x})$. For $x = \log(1 + \sqrt2)$ this is $\frac12 \bigl( 1 + \sqrt2 - \frac{1}{1 + \sqrt2} \bigr)$, and $\frac{1}{1 + \sqrt2} = \sqrt2 - 1$.
 
 ```lean
-@@LEAN@@
+import Mathlib
+
+example : Real.sinh (Real.log (1 + √2)) = 1 := by
+  have h : (0 : ℝ) < 1 + √2 := by positivity
+  have h2 : √2 * √2 = (2 : ℝ) := Real.mul_self_sqrt (by norm_num)
+  rw [Real.sinh_eq, Real.exp_neg, Real.exp_log h]
+  field_simp
+  linarith
 ```
 :::
