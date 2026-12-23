@@ -9,7 +9,7 @@ Take $u = 6$ in $\mathbb{Z}_5$ and raise it to the fifth power again and again.
 | $6^{5^n}$ modulo $5^5$ | $6$ | $1526$ | $1376$ | $626$ |
 | $v_5(6^{5^n} - 1)$ | $1$ | $2$ | $3$ | $4$ |
 
-The reason is the binomial formula. If $u = 1 + 5^ny$ with $n \geq 1$, then
+The reason is the binomial formula. Let $u = 1 + 5^ny$ with $n \geq 1$ and with $y \in \mathbb{Z}_5$ not divisible by $5$. We say that $u$ has the *level* $n$. Then
 $$ u^5 = 1 + 5 \cdot 5^ny + 10 \cdot 5^{2n}y^2 + 10 \cdot 5^{3n}y^3 + 5 \cdot 5^{4n}y^4 + 5^{5n}y^5 . $$ {#eq:lcdv-fifth-power}
 All terms from the third on are divisible by $5^{n + 2}$. So $u^5 \equiv 1 + 5^{n + 1}y \pmod{5^{n + 2}}$. The unit $u$ moves from level $n$ to level $n + 1$, and its first digit there is the old one.
 
@@ -18,7 +18,7 @@ $$ \log(1 + x) = x - \frac{x^2}2 + \frac{x^3}3 - \frac{x^4}4 + \cdots $$
 In $\mathbb{Q}_5$ the term $x^n/n$ can be larger than $x^n$, since we divide by $n$. The division by $5$, by $25$ and so on costs digits. Is $x^n$ small enough to pay for this?
 
 ::: example ex:lcdv-level-jump (Irregular jumps for $p = 2$)
-In $\mathbb{Z}_2$ the unit $5 = 1 + 4$ has level $2$, and $5^2 - 1 = 24$ has level $3$. The unit $3 = 1 + 2$ has level $1$, but $3^2 - 1 = 8$ has level $3$. For $7 = 1 + 6$ the level goes from $1$ to $4$, because $7^2 - 1 = 48$. And $-1$ has level $1$, while $(-1)^2 - 1 = 0$ lies in every level. So a power can jump over levels. We shall see that this happens for one level at most, here for the level $1$.
+In $\mathbb{Z}_2$ the unit $5 = 1 + 4$ has level $2$, and $5^2 - 1 = 24$ has level $3$. The unit $3 = 1 + 2$ has level $1$, but $3^2 - 1 = 8$ has level $3$. For $7 = 1 + 6$ the level goes from $1$ to $4$, because $7^2 - 1 = 48$. And $-1$ has level $1$, while $(-1)^2 - 1 = 0$ lies in every level. So two units of the same level can have squares of different levels. We shall see that this happens for one level at most, here for the level $1$.
 :::
 
 If there is a logarithm on the whole group $1 + 2\mathbb{Z}_2$ that turns products into sums, then $2\log(-1) = \log 1 = 0$. So it cannot be injective. The roots of unity in $K$ are an obstacle for the logarithm, and we must know them.

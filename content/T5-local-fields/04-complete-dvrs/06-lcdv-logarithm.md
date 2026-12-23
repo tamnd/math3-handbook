@@ -71,7 +71,7 @@ So the rational numbers $\sum_{n \leq N} 2^n/n$ are divisible by high powers of 
 :::
 
 ::: pitfall pit:lcdv-domains (The domains are different)
-The logarithm is defined for $v(u - 1) > 0$, and the exponential only for $v(x) > \frac e{p - 1}$. In $\mathbb{Q}_2$ the number $\log 3$ is defined, and it has valuation $2$. So $\exp(\log 3)$ is defined, but it is $-3$ and not $3$: we have $\log(-3) = \log(-1) + \log 3 = \log 3$ and $-3 \in 1 + 4\mathbb{Z}_2$. The formula $\exp(\log u) = u$ holds only on $U_K^{(n)}$ with $n > \frac e{p - 1}$. There is no number $e = \exp 1$ in $\mathbb{Q}_p$.
+The logarithm is defined for $v(u - 1) > 0$, and the exponential only for $v(x) > \frac e{p - 1}$. In $\mathbb{Q}_2$ the number $\log 3$ is defined, and it has valuation $2$. So $\exp(\log 3)$ is defined, but it is $-3$ and not $3$: we have $\log(-3) = \log(-1) + \log 3 = \log 3$ and $-3 \in 1 + 4\mathbb{Z}_2$. The formula $\exp(\log u) = u$ holds only on $U_K^{(n)}$ with $n > \frac e{p - 1}$. The series of $\exp 1$ does not converge in $\mathbb{Q}_p$ (@exr:padl-exponential).
 :::
 
 ::: check chk:lcdv-logarithm

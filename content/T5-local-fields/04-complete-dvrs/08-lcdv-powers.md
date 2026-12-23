@@ -23,7 +23,7 @@ The group $K^\times[m]$ is $\mu_m(K)$, which is contained in $U_K$. This gives b
 
 **Characteristic $p$, with $p \nmid m$.** Now $U_K$ is the product of the finite group $\mu_{q - 1}$ and of the $\mathbb{Z}_p$-module $U_K^{(1)}$. The integer $m$ is a unit in $\mathbb{Z}_p$, so $u \mapsto u^m$ is bijective on $U_K^{(1)}$. So $h(U_K) = 1$ and $\lvert m \rvert_K = 1$.
 
-**Characteristic $p$, with $p \mid m$.** Then $K^{\times m} \subseteq K^{\times p}$. The field $K$ is isomorphic to $\mathbb{F}_q((t))$ by @thm:lcdv-equal-characteristic, so @thm:lcdv-units-p applies. The quotient of $U_K^{(1)}$ by the $p$-th powers is a product of infinitely many copies of $\mathbb{Z}_p/p\mathbb{Z}_p$. So $U_K^{(1)}$ has infinite index modulo its $p$-th powers. By @eq:lcdv-three-parts the group $K^\times/K^{\times p}$ is infinite too.
+**Characteristic $p$, with $p \mid m$.** Then $K^{\times m} \subseteq K^{\times p}$. The field $K$ is isomorphic to $\mathbb{F}_q((t))$ by @thm:lcdv-equal-characteristic, so @thm:lcdv-units-p applies. The quotient of $U_K^{(1)}$ by the $p$-th powers is a product of infinitely many copies of $\mathbb{Z}_p/p\mathbb{Z}_p$. So the $p$-th powers have infinite index in $U_K^{(1)}$. By @eq:lcdv-three-parts the group $K^\times/K^{\times p}$ is infinite too.
 :::
 
 ::: corollary cor:lcdv-square-classes (Square classes)
@@ -62,7 +62,7 @@ Let $K$ be a local field and $m \geq 1$. Then $K^{\times m}$ is open in $K^\time
 If the characteristic does not divide $m$, then $K^{\times m}$ is open by @prop:lhen-powers. The index is finite by the theorem. Now let $K$ have characteristic $p$ and let $p$ divide $m$. If $K^{\times m}$ were open, then it would contain some $U_K^{(n)}$. But $1 + t^l$ with $l \geq n$ prime to $p$ is not a $p$-th power, since all $p$-th powers are series in $t^p$.
 :::
 
-The theorem will come back in two places. T6 needs the index to compute the size of norm groups. In Chapter 11 the group $K^\times/K^{\times 2}$ is a vector space over $\mathbb{F}_2$ of dimension $2$ or $d + 2$, and the Hilbert symbol is a bilinear form on it.
+The theorem will come back in two places. T6 needs the index to compute the size of norm groups. In Chapter 11 the characteristic of $K$ is not $2$. Then the group $K^\times/K^{\times 2}$ is a vector space over $\mathbb{F}_2$ of dimension $2$ or $d + 2$, and the Hilbert symbol is a bilinear form on it.
 
 ::: check chk:lcdv-powers
 1. What is the index of the fourth powers in $\mathbb{Q}_5^\times$, and in $\mathbb{Q}_2^\times$?

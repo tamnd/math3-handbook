@@ -72,7 +72,7 @@ For the logarithm the denominators cost digits. To know $x^n/n$ modulo $p^N$, we
 ::: algorithm alg:lcdv-log (Logarithm modulo $p^N$)
 Input: a prime $p$, an integer $u = 1 + x$ with $p \mid x$, and $N \geq 1$. Output: $\log u$ modulo $p^N$.
 
-1. Let $m = v_p(x)$. Find the largest $n$ with $nm - v_p(n) < N$, and call it $T$.
+1. Let $m = v_p(x)$. If $x = 0$ or $m \geq N$, the output is $0$. Otherwise find the largest $n$ with $nm - v_p(n) < N$, and call it $T$.
 2. Let $g$ be the largest integer with $p^g \leq T$. Compute with $N + g$ digits.
 3. Add $\pm x^n/n$ for $n \leq T$. For $n = p^ab$ with $p \nmid b$, divide the integer $x^n$ by $p^a$ exactly, and multiply by the inverse of $b$ modulo $p^N$.
 
@@ -125,7 +125,7 @@ The exponential needs more care, since $v_p(n!)$ grows like $\frac n{p - 1}$, an
 ::: algorithm alg:lcdv-exp (Exponential modulo $p^N$)
 Input: a prime $p$, an integer $x$ with $v_p(x) > \frac1{p - 1}$, and $N \geq 1$. Output: $\exp x$ modulo $p^N$.
 
-1. Let $m = v_p(x)$. Find the largest $n$ with $nm - \lfloor \frac{n - 1}{p - 1} \rfloor < N$, and call it $T$.
+1. Let $m = v_p(x)$. If $x = 0$ or $m \geq N$, the output is $1$. Otherwise find the largest $n$ with $nm - \lfloor \frac{n - 1}{p - 1} \rfloor < N$, and call it $T$.
 2. Compute the powers $x^n$ with $N + \lfloor \frac T{p - 1} \rfloor + 1$ digits. Keep $n! = p^{l_n}b_n$ as the pair of the exponent $l_n$ and of $b_n$ modulo $p^N$.
 3. Add $\frac{x^n}{p^{l_n}} \cdot b_n^{-1}$ for $0 \leq n \leq T$.
 

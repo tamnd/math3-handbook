@@ -47,7 +47,7 @@ For odd $p$ we saw above that $1 + p$ generates $U_K^{(1)}$. For $p = 2$ the log
 @fig:lcdv-units draws the three parts for $p = 5$: an integer, a root of unity and a $5$-adic integer.
 
 ::: figure fig:lcdv-units {fig=t5-lcdv-units width=0.95}
-The three parts of $\mathbb{Q}_5^\times$. An element $5^m\zeta(1 + 5)^a$ has a level $m \in \mathbb{Z}$, a root of unity $\zeta \in \{[1], [2], [3], [4]\}$, and an exponent $a \in \mathbb{Z}_5$, drawn as a tree of residue classes. The marked path belongs to $7 = [2] \cdot 6^a$ with $a \equiv 20 \pmod{25}$.
+The three parts of $\mathbb{Q}_5^\times$. An element $5^m\zeta(1 + 5)^a$ has a valuation $m \in \mathbb{Z}$, a root of unity $\zeta \in \{[1], [2], [3], [4]\}$, and an exponent $a \in \mathbb{Z}_5$, drawn as a tree of residue classes. The marked path belongs to $7 = [2] \cdot 6^a$ with $a \equiv 20 \pmod{25}$.
 :::
 
 ::: example ex:lcdv-unit-seven (The coordinates of 7 in $\mathbb{Q}_5^\times$)

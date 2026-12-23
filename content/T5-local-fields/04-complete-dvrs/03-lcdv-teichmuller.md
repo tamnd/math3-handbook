@@ -63,7 +63,7 @@ Since $[2]^2 = [4]$ and $[4] = -1$, this is a square root of $-1$. As a test, $2
 ::: example ex:lcdv-digits-of-two (The number 2 in the new digits)
 We write $2 = \sum [a_i]5^i$ in $\mathbb{Z}_5$. The first digit is $a_0 = 2$, and
 $$ 2 - [2] \equiv 2 - 2057 = -5 \cdot 411 \pmod{5^5} . $$
-Now $-411 \equiv 4 \pmod 5$, so $a_1 = 4$. With $[4] = -1$ the rest is $-411 + 1 = -5 \cdot 82$, and $-82 \equiv 3 \pmod 5$, so $a_2 = 3$. The next rest is $-82 - [3] = -82 + [2] \equiv 1975 \pmod{5^3}$, and $1975 = 5^2 \cdot 79$. So $a_3 = 0$. An ordinary integer has infinitely many digits here: $2 = [2] + [4]5 + [3]5^2 + [0]5^3 + [4]5^4 + \cdots$
+Now $-411 \equiv 4 \pmod 5$, so $a_1 = 4$. With $[4] = -1$ the rest is $-411 + 1 = -5 \cdot 82$, and $-82 \equiv 3 \pmod 5$, so $a_2 = 3$. The next rest is $-82 - [3] = -82 + [2] \equiv 1975 \pmod{5^3}$, and $1975 = 5^2 \cdot 79$. So $a_3 = 0$. The integer $2$ has infinitely many digits here: $2 = [2] + [4]5 + [3]5^2 + [0]5^3 + [4]5^4 + \cdots$ Indeed, a finite sum lies in $\mathbb{Z}[i]$ with $i = [2]$. Its real part is divisible by $5$, since the first digit is $i$, so it is not $2$.
 :::
 
 ::: pitfall pit:lcdv-teichmuller-sum (The digits do not respect sums)

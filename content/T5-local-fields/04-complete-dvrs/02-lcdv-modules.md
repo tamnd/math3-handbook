@@ -60,7 +60,7 @@ has these quotients for $j = 0, \dots, e - 1$. So the classes of all $w_i\Pi^j$ 
 Let $B = \mathbb{Z}_2[i]$ with $i^2 = -1$. The polynomial $x^2 + 1$ has no root in $\mathbb{Z}_2$, since $-1$ is not a square modulo $4$. So $B$ is a domain and free over $\mathbb{Z}_2$ with the basis $1, i$. Put $\Pi = 1 + i$. Then $\Pi^2 = 2i$, so $\Pi^2B = 2B$ and $e = 2$. We have $B/\Pi B = \mathbb{Z}_2[x]/(x^2 + 1, x + 1) = \mathbb{F}_2$, so $f = 1$. The proposition gives the basis $1, 1 + i$ again. Each element of $B$ is a sum $\sum_{j \geq 0} s_j\Pi^j$ with $s_j \in \{0, 1\}$, by the argument of @thm:lcmp-expansion. For example $2 = -i\Pi^2$, and $-i = 1 - \Pi$.
 :::
 
-Chapter 5 applies the proposition to $B = \mathcal{O}_L$ for a finite extension $L$ of $K$. Then $ef = [L : K]$ follows, with $e$ the ramification index and $f$ the degree of the residue fields. For now we have the special case in @prop:lcdv-over-qp. Each local field of characteristic $0$ has a well-defined pair $(e_K, f)$ with $e_Kf = [K : \mathbb{Q}_p]$.
+Chapter 5 applies the proposition to $B = \mathcal{O}_L$ for a finite extension $L$ of $K$. Then $ef = [L : K]$ follows, with $e$ the ramification index and $f$ the degree of the residue fields. Chapter 5 also shows that each finite extension of $\mathbb{Q}_p$ is a local field. Some of our examples and exercises use this for quadratic extensions, but no proof of a theorem does. For now we have the special case in @prop:lcdv-over-qp. Each local field of characteristic $0$ has a well-defined pair $(e_K, f)$ with $e_Kf = [K : \mathbb{Q}_p]$.
 
 ::: check chk:lcdv-modules
 1. Let $M$ be a finitely generated $\mathbb{Z}_p$-module with $M/pM \cong \mathbb{F}_p$. Which modules are possible?
