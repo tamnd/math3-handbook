@@ -10407,3 +10407,103 @@
   home: G12/06-representations-su2/08-sutw-types
   prerequisites: [continuous-representation, bilinear-form, dual-space]
   mathlib: none
+- id: functor-of-points
+  term:
+    en: functor of points
+    vi: hàm tử điểm
+  forms:
+    en: [functors of points]
+    vi: [các hàm tử điểm]
+  home: G13/12-functor-of-points/02-fop-yoneda
+  prerequisites: [scheme, yoneda-lemma, representable-functor]
+  mathlib: CategoryTheory.yoneda
+- id: zariski-sheaf-functor
+  term:
+    en: Zariski sheaf
+    vi: bó Zariski
+  forms:
+    en: [Zariski sheaves]
+    vi: [các bó Zariski]
+  home: G13/12-functor-of-points/03-fop-zariski
+  prerequisites: [functor-of-points]
+  mathlib: AlgebraicGeometry.Scheme.zariskiTopology
+- id: open-subfunctor
+  term:
+    en: open subfunctor
+    vi: hàm tử con mở
+  forms:
+    en: [open subfunctors]
+    vi: [các hàm tử con mở]
+  home: G13/12-functor-of-points/03-fop-zariski
+  prerequisites: [functor-of-points]
+  mathlib: CategoryTheory.MorphismProperty.presheaf
+- id: grassmannian-scheme
+  term:
+    en: Grassmannian scheme
+    vi: lược đồ Grassmann
+  forms:
+    en: [Grassmannian schemes]
+    vi: [các lược đồ Grassmann]
+  home: G13/12-functor-of-points/04-fop-grassmannian
+  prerequisites: [functor-of-points, grassmannian-variety]
+  mathlib: Module.Grassmannian.functor
+- id: projective-bundle
+  term:
+    en: projective bundle
+    vi: phân thớ xạ ảnh
+  forms:
+    en: [projective bundles]
+    vi: [các phân thớ xạ ảnh]
+  home: G13/12-functor-of-points/04-fop-grassmannian
+  prerequisites: [functor-of-points, invertible-sheaf, locally-free-sheaf]
+  mathlib: none
+- id: tangent-space-of-functor
+  term:
+    en: tangent space of a functor
+    vi: không gian tiếp xúc của một hàm tử
+  forms:
+    en: [tangent spaces of functors]
+    vi: [các không gian tiếp xúc của hàm tử]
+  home: G13/12-functor-of-points/05-fop-tangent
+  prerequisites: [functor-of-points, dual-numbers-ring, zariski-tangent-space]
+  mathlib: none
+- id: group-scheme
+  term:
+    en: group scheme
+    vi: lược đồ nhóm
+  forms:
+    en: [group schemes]
+    vi: [các lược đồ nhóm]
+  home: G13/12-functor-of-points/06-fop-groups
+  prerequisites: [functor-of-points, group]
+  mathlib: CategoryTheory.GrpObj
+- id: roots-of-unity-scheme
+  term:
+    en: scheme of n-th roots of unity
+    vi: lược đồ các căn bậc n của đơn vị
+  forms:
+    en: [schemes of n-th roots of unity]
+    vi: [các lược đồ căn bậc n của đơn vị]
+  home: G13/12-functor-of-points/06-fop-groups
+  prerequisites: [group-scheme]
+  mathlib: none
+- id: hilbert-functor
+  term:
+    en: Hilbert functor
+    vi: hàm tử Hilbert
+  forms:
+    en: [Hilbert functors]
+    vi: [các hàm tử Hilbert]
+  home: G13/12-functor-of-points/07-fop-moduli
+  prerequisites: [functor-of-points, flat-family, hilbert-polynomial]
+  mathlib: none
+- id: fine-moduli-space
+  term:
+    en: fine moduli space
+    vi: không gian moduli mịn
+  forms:
+    en: [fine moduli spaces]
+    vi: [các không gian moduli mịn]
+  home: G13/12-functor-of-points/07-fop-moduli
+  prerequisites: [representable-functor, universal-element]
+  mathlib: none
