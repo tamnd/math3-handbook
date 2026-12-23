@@ -37,7 +37,7 @@ Phần 4 là @exr:spub-integral-rules.
 Các bao hàm thức của phần 4 có thể là ngặt. Nếu $f(\lambda) = \lambda$ và $g(\lambda) = -\lambda$, thì $f + g = 0$ và $I(f + g) = 0$ được định nghĩa khắp nơi, còn $I(f) + I(g)$ chỉ được định nghĩa trên $D_f$. Việc $x$ có nằm trong $D_f$ hay không chỉ phụ thuộc vào đuôi của $\mu_x$. Hai vectơ đơn vị có thể nằm ở hai phía khác nhau của ranh giới này (@fig:spub-domain).
 
 ::: figure fig:spub-domain {fig=n12-spub-domain width=0.95}
-Hai vectơ đơn vị $x$ và $y$ cho toán tử $A = \int \lambda \, dE$ của @sec:spub-opening. (a) Các mật độ của $\mu_x$, tỉ lệ với $e^{-\lambda/2\pi} \lambda^{-1/2}$, và của $\mu_y$, tỉ lệ với $(1 + \lambda)^{-5/2}$, trên thang logarit. Đuôi của $\mu_y$ là đuôi nặng hơn. (b) Các tích phân riêng phần $\int_0^\Lambda \lambda^2 \, d\mu$. Với $x$ chúng hội tụ, nên $x \in D(A)$. Với $y$ chúng tăng như $\Lambda^{1/2}$, nên $y \notin D(A)$.
+Hai vectơ đơn vị $x$ và $y$ cho toán tử $A = \int \lambda \, dE$ của @sec:spub-opening. (a) Các mật độ của $\mu_x$, tỉ lệ với $e^{-\lambda/2\pi} \lambda^{-1/2}$, và của $\mu_y$, tỉ lệ với $(1 + \lambda)^{-5/2}$, trên thang lôgarit. Đuôi của $\mu_y$ là đuôi nặng hơn. (b) Các tích phân riêng phần $\int_0^\Lambda \lambda^2 \, d\mu$. Với $x$ chúng hội tụ, nên $x \in D(A)$. Với $y$ chúng tăng như $\Lambda^{1/2}$, nên $y \notin D(A)$.
 :::
 
 ::: pitfall

@@ -32,7 +32,7 @@ Các họ giao hoán có một độ đo giá trị phép chiếu đồng thời
 Cho $A_1, \dots, A_n$ là các toán tử tự liên hợp giao hoán mạnh từng đôi một.
 
 1. Có đúng một độ đo giá trị phép chiếu $E$ trên $\mathbb{R}^n$ với $E(\Omega_1 \times \dots \times \Omega_n) = E_{A_1}(\Omega_1) \cdots E_{A_n}(\Omega_n)$ với mọi $\Omega_k \subseteq \mathbb{R}$ Borel. Với độ đo đó, $A_k = \int \lambda_k \, dE(\lambda)$ với mỗi $k$.
-2. Nếu $\mathcal{H}$ khả ly, thì có một không gian độ đo hữu hạn $(X, \mu)$, các hàm thực đo được $g_1, \dots, g_n$ trên $X$ và một ánh xạ unita $W \colon L^2(X, \mu) \to \mathcal{H}$ với $W^{-1} A_k W = M_{g_k}$ với mọi $k$.
+2. Nếu $\mathcal{H}$ khả li, thì có một không gian độ đo hữu hạn $(X, \mu)$, các hàm thực đo được $g_1, \dots, g_n$ trên $X$ và một ánh xạ unita $W \colon L^2(X, \mu) \to \mathcal{H}$ với $W^{-1} A_k W = M_{g_k}$ với mọi $k$.
 :::
 
 ::: proof
