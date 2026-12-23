@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.86pt" height="161.7pt" viewBox="0 0 320.86 161.7">
 <!-- figure n20-lipf-stepanov from figs/N20/n20-lipf-stepanov.py, function draw; fig:lipf-stepanov -->
-<metadata id="m3-figure">{"name": "n20-lipf-stepanov", "source": "figs/N20/n20-lipf-stepanov.py", "function": "draw", "labels": ["fig:lipf-stepanov"], "sha256": "c695e6d23495d7763ba9d30eefee184526c679262d1e5a6d9842c4f646bf259e", "alt": "A thick graph of separate arcs that jump between a parabola that opens upward and one that opens downward. The arcs become short and flat near 0. A thin broken line runs above all arcs and another one below, and both touch the graph at 0."}</metadata>
+<metadata id="m3-figure">{"name": "n20-lipf-stepanov", "source": "figs/N20/n20-lipf-stepanov.py", "function": "draw", "labels": ["fig:lipf-stepanov"], "sha256": "4cc618f8c899169e87d2bd52201bc9bc7a3ece8e41fad602a495627f55bb96c4", "alt": "A thick graph of separate arcs that jump between a parabola that opens upward and one that opens downward. The arcs become short and flat near 0. A thin broken line runs above all arcs and another one below, and both touch the graph at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -107,10 +107,10 @@
 <use xlink:href="#glyph-2-0" x="312.185" y="83.087"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="35.677" y="66.469"/>
+<use xlink:href="#glyph-2-1" x="29.662" y="66.356"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="276.92" y="101.682"/>
+<use xlink:href="#glyph-2-2" x="282.872" y="101.795"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-2-3" x="270.711" y="16.64"/>
