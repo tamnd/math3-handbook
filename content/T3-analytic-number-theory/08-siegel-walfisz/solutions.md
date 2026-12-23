@@ -12,7 +12,7 @@ title: Solutions
 ::: answer chk:ansg-exceptional-term
 1. The sum of $\chi_1(a)$ over the classes is $0$, because $\chi_1 \neq \chi_0$. So the bad terms cancel, and the sum of the main terms is $x$.
 2. They come from the factors $1 - \chi^*(p) p^{-s}$. The proof does not use them as zeros. Their part of $\psi(x, \chi)$ is in the extra term $O(\log q \log x)$ of @eq:anxf-imprimitive.
-3. For $(1 - \beta_1) \log x = \log 10$, so $x = 10^{1/(1 - \beta_1)}$. For $\beta_1 = 0.99$ this is $10^{100}$.
+3. We need $(1 - \beta_1) \log x = \log 10$, so $x = 10^{1/(1 - \beta_1)}$. For $\beta_1 = 0.99$ this is $10^{100}$.
 :::
 
 ::: answer chk:ansg-siegel
@@ -271,7 +271,7 @@ We divide by $L(1, \chi_1) L(1, \chi_1 \chi) = O_{q_1}(\log 2q)$, and $q^{-2\del
 :::
 
 ::: solution exr:ansg-compute
-The command `go test -v ./T3/siegel -args -long` in `examples` prints the list.
+The command `go test -v ./T3/siegel -args -long` in `examples` computes all class numbers and checks this list.
 
 | $D$ | $h(D)$ | $L(1, \chi_D)$ | $L(1, \chi_D) \log \log \lvert D \rvert$ |
 |---|---|---|---|
