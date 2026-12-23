@@ -7,15 +7,15 @@ budget: 400
 prerequisites: [N10, N7, P3]
 lean_lib: N16
 chapters:
-  - 01-systems
+  - 01-measure-preserving
   - 02-recurrence
   - 03-ergodic-theorems
   - 04-mixing
   - 05-invariant-measures
-  - 06-continued-fractions
+  - 06-continued-fraction-digits
   - 07-spectral-theory
   - 08-entropy
-  - 09-isomorphism
+  - 09-ornstein-theorem
   - 10-ergodic-decomposition
   - 11-multiple-recurrence
   - 12-amenable-groups
