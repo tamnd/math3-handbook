@@ -34,7 +34,7 @@ Một **phép xạ ảnh** từ một đường thẳng $\ell$ đến một đư
 
 Theo @prop:pmap-perspectivity-projective, mỗi phép xạ ảnh là một ánh xạ xạ ảnh giữa các đường thẳng. Điều ngược lại đến sau định lý tiếp theo, chính là @thm:pmap-frame cho một đường thẳng.
 
-::: theorem thm:pmap-three-points (Ba điểm xác định một ánh xạ giữa các đường thẳng) {lean="none: chứng minh cần định lý mục tiêu xác định ánh xạ xạ ảnh, mà thư viện này chưa phát biểu"}
+::: theorem thm:pmap-three-points (Ba điểm xác định một ánh xạ giữa các đường thẳng) {lean="none: chứng minh cần định lý nói rằng mỗi mục tiêu xác định một ánh xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Cho $A$, $B$, $C$ là ba điểm phân biệt của một đường thẳng $\ell$, và $A'$, $B'$, $C'$ là ba điểm phân biệt của một đường thẳng $m$. Có đúng một ánh xạ xạ ảnh $\varphi \colon \ell \to m$ với $\varphi(A) = A'$, $\varphi(B) = B'$ và $\varphi(C) = C'$. Với mỗi $X$ trên $\ell$, $\varphi(X)$ là điểm $X'$ với $(A', B'; C', X') = (A, B; C, X)$.
 :::
 

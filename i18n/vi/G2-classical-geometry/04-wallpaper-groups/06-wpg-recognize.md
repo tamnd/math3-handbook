@@ -46,7 +46,7 @@ Một viên gạch cho p3. (a) Hình thoi $OC_1C_2C_1'$ là một miền cơ b�
 
 Một miền cơ bản với các cạnh được dán lại theo nhóm là một mặt có một số điểm đặc biệt. Conway mô tả mặt này bằng một từ ngắn [@conway2008].
 
-::: definition def:wpg-orbifold-signature (Ký hiệu orbifold) {lean="none: định nghĩa dùng các lớp tâm quay và các lớp đường gương, mà thư viện này chưa định nghĩa"}
+::: definition def:wpg-orbifold-signature (Ký hiệu orbifold) {lean="none: định nghĩa dùng các lớp tâm quay và các lớp gương, mà thư viện này chưa định nghĩa"}
 **Ký hiệu orbifold** của một nhóm hình nền là một từ gồm các phần sau, theo thứ tự này. Với mỗi lớp các tâm quay không nằm trên gương, ghi cấp của phép quay. Sau đó, với mỗi lớp các đường thẳng gương bao quanh một mảnh, ghi một dấu sao $*$, tiếp theo là cấp của các phép quay tại các điểm mà các gương gặp nhau trên đó. Sau đó ghi một dấu chéo $\times$ cho mỗi lớp các phép đối xứng trượt lật miền mà không cắt qua gương nào, hoặc ghi $\mathrm{o}$ nếu không có phép quay, không có gương và không có phép đối xứng trượt nào. Hai điểm hoặc hai đường thẳng thuộc cùng một lớp nếu có một phần tử của nhóm biến cái này thành cái kia.
 :::
 

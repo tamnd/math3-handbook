@@ -71,7 +71,7 @@ Giả sử $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$. Nếu $2\mathb
 Năm kiểu lưới phẳng. Trong mỗi hình, hai mũi tên chỉ một cơ sở rút gọn, và hình bình hành tô bóng là ô mà nó sinh ra.
 :::
 
-::: definition def:wpg-lattice-type (Kiểu lưới) {lean="none: định nghĩa dùng nhóm các đối xứng của một lưới, mà thư viện này chưa định nghĩa"}
+::: definition def:wpg-lattice-type (Kiểu lưới) {lean="none: định nghĩa dùng nhóm đối xứng của một lưới, mà thư viện này chưa định nghĩa"}
 Một lưới phẳng $\Lambda$ là xiên nếu $H(\Lambda) = C_2$, vuông nếu $H(\Lambda) = D_4$ và lục giác nếu $H(\Lambda) = D_6$. Nếu $H(\Lambda) = D_2$, nó là chữ nhật khi nó có một cơ sở gồm các vectơ nằm trên hai gương của $H(\Lambda)$, và chữ nhật tâm khi nó không có cơ sở như vậy. Đây là năm **kiểu lưới**.
 :::
 
