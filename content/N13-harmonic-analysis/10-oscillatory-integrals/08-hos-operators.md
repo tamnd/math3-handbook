@@ -42,5 +42,4 @@ For $p = 2$ this is the theorem. For $p = 1$ we have $|T_\lambda f(x)| \le \lVer
 1. For $n = 1$ find the mixed Hessian of $\varphi(x, y) = (x - y)^2$ and of $\varphi(x, y) = (x + y)^3$. Where does @thm:hos-hormander apply?
 2. Why does the proof divide the phase by $|y - y'|$?
 3. Let $a(x_0, y_0) \ne 0$, and let $f(y) = e^{-i\lambda\varphi(x_0, y)}$ for $|y - y_0| \le \frac\varepsilon\lambda$ and $f(y) = 0$ for the other $y$. Use $f$ to show that the order $\lambda^{-n/2}$ is the best one.
-4. Let $a(x, y)$ be only bounded and measurable in $y$, but smooth in $x$ with uniform bounds. Does the proof still work?
 :::

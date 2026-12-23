@@ -32,7 +32,7 @@ $$ \int_{-\infty}^\infty e^{i\lambda x^2} \, dx = \lim_{u, v \to \infty} \int_{-
 Theorems such as dominated convergence do not hold for improper integrals. So we prove bounds on finite intervals that do not depend on the interval, and take the limit at the end. If also $\lambda \to \infty$, the limit in the interval comes first, for fixed $\lambda$.
 
 ::: check chk:hos-opening
-1. For which $x$ does the phase $\lambda x^2$ differ from its value at $x = 1$ by at most $1$, for large $\lambda$? Compare the length of this zone with $\lambda^{-1/2}$.
+1. For which $x$ does the phase $\lambda x^2$ differ from its value at $x = 1$ by at most $1$, for large $\lambda$?
 2. Use @eq:hos-improper to find $\int_{-\infty}^\infty e^{i\lambda (x^2 + 2x)} \, dx$ as an improper integral.
 3. Why does @eq:hos-fresnel-size say nothing for small $\lambda$?
 :::

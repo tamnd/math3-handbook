@@ -43,8 +43,8 @@ ALT = ("Two curves over x from -15 to 3. The solid curve oscillates for negative
 
 @figure("n13-hos-airy", size=(FULL * 0.9, 2.2), aspect="auto", alt=ALT)
 def picture(c):
-    c.axes(-15, 3, -0.5, 0.65, xlabel="x", ylabel="", xticks=[-15, -10, -5, 3], yticks=[-0.4, 0.4], yticklabels=["-0.4", "0.4"],
-           zero="", over=0.12)
+    c.axes(-15, 3.5, -0.5, 0.65, xlabel="x", ylabel="", xticks=[-15, -10, -5], yticks=[-0.4, 0.4], yticklabels=["-0.4", "0.4"],
+           zero="", halo=("x-10", "x-5", "y0.4"), over=0.12)
     c.curve([(-15 + i * 0.03, airy(round(-15 + i * 0.03, 2))) for i in range(601)], color="accent", width=1.4)
     c.path([(-15 + i * 0.02, main_term(-15 + i * 0.02)) for i in range(731)], color="ink", width=0.8, dash="dashed")
     c.label((1.1, airy(1.1)), r"\operatorname{Ai}", pos="above right", color="accent")

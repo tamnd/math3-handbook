@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:hos-nonstationary
 1. Here $v = 1$ and $Da = i a'$. Integration by parts gives $\int e^{i\lambda x} a \, dx = -\frac{1}{i\lambda} \int e^{i\lambda x} a' \, dx = \frac1\lambda \int e^{i\lambda x} \, i a' \, dx$.
 2. For all $a \in C_c^\infty(\mathbb{R})$, because $\varphi' \ge 1$ everywhere.
-3. The first integration by parts has no boundary term, because the amplitude is continuous. In the second one the jumps of its derivative remain. So a jump in the derivative of order $k$ allows only the decay $\lambda^{-k-1}$.
+3. The integral is $2 \int_0^1 (1 - x) \cos(\lambda x) \, dx = \frac2\lambda \int_0^1 \sin(\lambda x) \, dx = 2\lambda^{-2} (1 - \cos\lambda)$. The first integration by parts has no boundary term, because the amplitude is continuous. In the second one the jumps of its derivative remain. So a jump in the derivative of order $k$ allows only the decay $\lambda^{-k-1}$.
 4. For fixed $\lambda$ the integral tends to $\int a \, dx \ne 0$ for $s \to 0$. With one constant this would give $|\int a \, dx| \le \frac{C_1}{\lambda}$ for all $\lambda$, which is false. The gradient $|\varphi_s'| = s$ has no common lower bound.
 :::
 
@@ -51,7 +51,6 @@ title: Solutions
 1. For $(x - y)^2$ it is $-2$, and the theorem applies for all $a$. For $(x + y)^3$ it is $6(x + y)$, and the theorem applies if $x + y \ne 0$ on $\operatorname{supp} a$.
 2. After the division the gradient is at least $c$ and the derivatives have common bounds, also for $y'$ close to $y$. So one constant holds for all pairs $y, y'$.
 3. If $|x - x_0| \le \varepsilon$, then $\varphi(x, y) - \varphi(x_0, y)$ changes on the ball $|y - y_0| \le \frac\varepsilon\lambda$ by at most $C\varepsilon \cdot \frac\varepsilon\lambda$. So for small $\varepsilon$ and large $\lambda$ nothing cancels, and $|T_\lambda f(x)| \ge c \, (\frac\varepsilon\lambda)^n$. As $\lVert f \rVert_2 = \omega_n^{1/2} (\frac\varepsilon\lambda)^{n/2}$, the norm of $T_\lambda$ is at least $c_\varepsilon \lambda^{-n/2}$.
-4. Yes, if $\operatorname{supp} a$ is compact and $M$ is invertible there. The proof integrates by parts only in $x$. In $y$ it uses only absolute values.
 :::
 
 ::: answer chk:hos-spherical

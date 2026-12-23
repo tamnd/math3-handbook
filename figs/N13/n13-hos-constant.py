@@ -35,7 +35,7 @@ ALT = ("A curve over lambda from 0 to 60. It starts at 0, rises steeply to 2.379
 
 @figure("n13-hos-constant", size=(FULL * 0.8, 2.2), aspect="auto", alt=ALT)
 def constant(c):
-    c.axes(0, 60, 0, 2.6, xlabel=r"\lambda", ylabel="", xticks=[TOP[0], 20, 40, 60], xticklabels=["2.30", "20", "40", "60"],
+    c.axes(0, 62, 0, 2.6, xlabel=r"\lambda", ylabel="", xticks=[TOP[0], 20, 40, 60], xticklabels=["2.30", "20", "40", "60"],
            yticks=[1, LIMIT, TOP[1]], yticklabels=["1", r"\sqrt\pi", "2.379"], zero="0", over=0.2)
     c.path([(0, LIMIT), (60, LIMIT)], color="muted", width=0.7, dash="dashed")
     c.path([(TOP[0], 0), TOP, (0, TOP[1])], color="muted", width=0.7, dash="dotted")

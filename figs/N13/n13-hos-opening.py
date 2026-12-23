@@ -31,7 +31,7 @@ ALT = ("A curve in the plane with the shape of a long S. It is almost straight n
 @figure("n13-hos-opening", size=(FULL * 0.62, 2.7), alt=ALT)
 def opening(c):
     c.axes(-1.1, 1.1, -1.05, 1.05, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[], yticks=[], zero="", over=0.12)
-    c.curve([(-z.real, -z.imag) for z in reversed(F)] + [(z.real, z.imag) for z in F[1:]], color="accent", width=0.9)
+    c.curve([(-z.real, -z.imag) for z in reversed(F)] + [(z.real, z.imag) for z in F[1:]], color="accent", width=0.6)
     c.point((0, 0), "0", pos="below right")
     c.point((LIMIT.real, LIMIT.imag))
     c.point((-LIMIT.real, -LIMIT.imag))

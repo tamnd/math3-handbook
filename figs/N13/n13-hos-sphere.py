@@ -40,7 +40,7 @@ def sphere(left, right):
     left.label((1.6 * u[0], 1.6 * u[1]), r"\xi", pos="above left")
     left.point((0, 0), "0", pos="below right")
     left.caption = r"the caps normal to $\xi$"
-    right.axes(0, 6, -3.2, 6.6, xlabel=r"|\xi|", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[2 * math.pi], yticklabels=[r"2\pi"],
+    right.axes(0, 6.3, -3.2, 6.6, xlabel=r"|\xi|", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[2 * math.pi], yticklabels=[r"2\pi"],
                zero="0", over=0.3)
     for sign in (1, -1):
         right.path([(s / 100, sign * 2 * (s / 100) ** -0.5) for s in range(40, 601, 5)], color="muted", width=0.8, dash="dashed")
