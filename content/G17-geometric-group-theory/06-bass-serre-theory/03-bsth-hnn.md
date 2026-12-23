@@ -50,7 +50,7 @@ The first claim is **Britton's lemma**. It decides whether a word is $1$: remove
 Let $w = tat^{-1}\,a\,ta^{-1}t^{-1}\,a^{-1}$ in $BS(2, 3)$, where $C = \langle a^2 \rangle$ and $D = \langle a^3 \rangle$. A pinch would need $a^{\pm 1} \in C$ or $a \in D$. Both are false, so $w$ is reduced, and $w \neq 1$.
 :::
 
-Now we can finish the example of Baumslag and Solitar from Chapter 1.
+Now we can finish an example from Chapter 1.
 
 ::: proposition prop:bsth-not-hopfian (BS(2, 3) is not Hopfian) {lean="none: no Mathlib theorem about these groups"}
 The map $a \mapsto a^2$, $t \mapsto t$ gives a surjective homomorphism from $BS(2, 3)$ to itself that is not injective. So $BS(2, 3)$ is not Hopfian and not residually finite.
@@ -63,9 +63,7 @@ The relation is kept, since $ta^4t^{-1} = a^6$. The image contains $t$, $a^2$ an
 ::: example ex:bsth-lamplighter (The lamplighter group is not finitely presented)
 Let $a_i = t^iat^{-i}$. The group $L_2$ has the generators $a, t$ and the relators $a^2$ and $[a_i, a_j]$ (@def:wmet-lamplighter). Suppose that $L_2$ is finitely presented. By @prop:wmet-fp-generators finitely many of these relators are enough. So there is $N \geq 1$ such that $L_2$ is the group $G_N$ with the relators $a^2$ and $[a_i, a_j]$ for $|i - j| \leq N$.
 
-Let $B$ be the group $(\mathbb{Z}/2)^{N+1}$ with the basis $a_0, \dots, a_N$, and let $\varphi(a_i) = a_{i+1}$ for $i < N$. This is an isomorphism from $C = \langle a_0, \dots, a_{N-1} \rangle$ to $D = \langle a_1, \dots, a_N \rangle$. The HNN extension $B *_\varphi$ is $G_N$, since in it $a_i = t^ia_0t^{-i}$ for $i \leq N$. In $L_2$ the element $a_{N+1} = ta_Nt^{-1}$ commutes with $a_0$. But the word
-$$ [a_{N+1}, a_0] = ta_Nt^{-1} \, a_0 \, ta_Nt^{-1} \, a_0 $$
-is reduced in $B *_\varphi$, since $a_N \notin C$ and $a_0 \notin D$. So it is not $1$, a contradiction.
+Let $B$ be the group $(\mathbb{Z}/2)^{N+1}$ with the basis $a_0, \dots, a_N$, and let $\varphi(a_i) = a_{i+1}$ for $i < N$. This is an isomorphism from $C = \langle a_0, \dots, a_{N-1} \rangle$ to $D = \langle a_1, \dots, a_N \rangle$. The HNN extension $B *_\varphi$ is $G_N$, since in it $a_i = t^ia_0t^{-i}$ for $i \leq N$. In $L_2$ the element $a_{N+1} = ta_Nt^{-1}$ commutes with $a_0$. But the word $[a_{N+1}, a_0] = ta_Nt^{-1} \, a_0 \, ta_Nt^{-1} \, a_0$ is reduced in $B *_\varphi$, since $a_N \notin C$ and $a_0 \notin D$. So it is not $1$, a contradiction.
 :::
 
 ## The tree

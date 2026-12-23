@@ -19,9 +19,7 @@ $\Phi$ is an isomorphism, and $T$ is isomorphic to the Bass-Serre tree $T(\mathc
 :::
 
 ::: proof
-We write $\pi$ for $\pi_1(\mathcal{G}, Y_0)$, and define a map $f \colon T(\mathcal{G}) \to T$ by
-$$ xG_v \mapsto \Phi(x)\tilde{v} , \qquad x\alpha_e(G_e) \mapsto \Phi(x)\tilde{e} . $$
-It is well defined and keeps starts. It keeps ends, since $xt_eG_{e_+}$ goes to $\Phi(x)t_e\tilde{w}$, the end of $\Phi(x)\tilde{e}$. Also $f(xy) = \Phi(x)f(y)$ for $x \in \pi$.
+We write $\pi$ for $\pi_1(\mathcal{G}, Y_0)$, and define a map $f \colon T(\mathcal{G}) \to T$ by $xG_v \mapsto \Phi(x)\tilde{v}$ and $x\alpha_e(G_e) \mapsto \Phi(x)\tilde{e}$. It is well defined and keeps starts. It keeps ends, since $xt_eG_{e_+}$ goes to $\Phi(x)t_e\tilde{w}$, the end of $\Phi(x)\tilde{e}$. Also $f(xy) = \Phi(x)f(y)$ for $x \in \pi$.
 
 *$f$ is injective.* By @lem:bsth-local it is enough to look at the edges at one vertex, and we may take the vertex $G_v$. Two edges that start there are $g\alpha_e(G_e)$ and $g'\alpha_{e'}(G_{e'})$ with $g, g' \in G_v$. If $g\tilde{e} = g'\tilde{e}'$, then $e = e'$ and $g^{-1}g' \in G_e$, so the edges are equal. Two edges that end there are $gt_e^{-1}\alpha_e(G_e)$ and $g't_{e'}^{-1}\alpha_{e'}(G_{e'})$ with $g, g' \in G_v$. If they have the same image, then $e = e'$ and $t_eg^{-1}g't_e^{-1} \in G_e$. So $g^{-1}g' \in \omega_e(G_e)$, and again the edges are equal.
 

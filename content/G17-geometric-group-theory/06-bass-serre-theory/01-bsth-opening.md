@@ -26,7 +26,7 @@ We can also shrink parts of a tree. Let $E'$ be a set of edges of a tree $T$, an
 An **action on a tree** $T$ of a group $G$ is an action on the vertices and on the edges of $T$ such that $g$ maps the ends of $e$ to the ends of $ge$. An element $g$ *inverts* $e$ if $ge = e$ and $g$ exchanges the ends of $e$. The action is *without inversions* if no element inverts an edge.
 :::
 
-Let $G$ act without inversions. Then we can choose the directions of the edges such that $G$ keeps them, one choice for each orbit. The *quotient graph* $G \backslash T$ has the orbits of vertices as its vertices and the orbits of edges as its edges, with the start and the end that they inherit. It can have loops and double edges. We write $G_v$ and $G_e$ for the stabilizers of a vertex and an edge. Without inversions, $G_e$ lies in $G_{e_-}$ and in $G_{e_+}$.
+Let $G$ act without inversions. Then we can choose the directions of the edges such that $G$ keeps them, one choice for each orbit. The *quotient graph* $G \backslash T$ has the orbits of vertices as its vertices and the orbits of edges as its edges, with the start and the end that they inherit. It can have loops and double edges. We write $G_v$ and $G_e$ for the stabilizers of a vertex and an edge. $G_e$ lies in $G_{e_-}$ and in $G_{e_+}$.
 
 Inversions are easy to remove. Put a new vertex in the middle of each edge. An element that inverted $e$ now fixes this vertex. So on the *subdivided* tree each action is without inversions.
 
@@ -37,8 +37,6 @@ Inversions are easy to remove. Put a new vertex in the middle of each edge. An e
 - **$F_2$ on its Cayley graph.** There is one orbit of vertices, and there is one orbit of edges for each letter. The quotient graph has one vertex and two loops.
 - **$D_\infty$ on a line.** The reflections $x \mapsto -x$ and $x \mapsto 1 - x$ generate the group. The second one inverts the edge from $0$ to $1$, so we subdivide. The quotient graph is one edge. Its two vertices come from $0$ and $\frac12$, and their stabilizers have order $2$.
 :::
-
-
 
 In the first two examples only the element $1$ fixes a vertex. Such an action is *free*.
 
@@ -56,7 +54,7 @@ Consider the subtrees that contain at most one vertex of each orbit. The union o
 If $e$ and $ge$ are edges of $T_0$, then their starts lie in one orbit, so they are equal. In the same way their ends are equal, and so $ge = e$. So the map to the quotient graph is injective. Its image is a tree with all vertices.
 :::
 
-::: theorem thm:bsth-free (Free groups and trees) {lean="none: Mathlib states the theorem on subgroups by free groupoids and has no actions on trees"}
+::: theorem thm:bsth-free (Free groups and trees) {lean="none: Mathlib has no actions on trees"}
 A group $G$ is free exactly if it acts freely and without inversions on a tree. In this case let $T_0$ be as in @lem:bsth-lift, and let $S$ be the set of all $s \in G$ with $s \neq 1$ for which an edge starts in $T_0$ and ends in $sT_0$. Then $S$ is a basis of $G$. Its elements correspond to the edges of $G \backslash T$ outside the maximal tree.
 :::
 
@@ -79,7 +77,7 @@ Each subgroup of a free group is free.
 A free group acts freely and without inversions on a tree, and each subgroup does the same.
 :::
 
-This is @thm:pres-nielsen-schreier, and @cor:covr-nielsen-schreier proves it by covering spaces. If $H \leq F(S)$ and $T$ is the Cayley graph, then $H \backslash T$ is the Schreier graph of $H$. In the rest of the chapter we ask what the group is if the stabilizers are not trivial.
+This is @thm:pres-nielsen-schreier, and @cor:covr-nielsen-schreier proves it by covering spaces. In the rest of the chapter the stabilizers are not trivial.
 
 ::: check chk:bsth-opening
 1. Let $\mathbb{Z}/2$ act on a tree with one edge by exchanging the two vertices. What does the subdivision change?

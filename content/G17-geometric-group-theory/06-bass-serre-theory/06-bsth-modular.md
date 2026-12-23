@@ -21,9 +21,7 @@ of orders $4$ and $6$ and with $S^2 = U^3 = -I$, we have $SL(2, \mathbb{Z}) = \l
 :::
 
 ::: proof
-*Connected.* We show that each pair $\{ \pm v, \pm w \}$ is joined to the pair of the unit vectors $e_1, e_2$. We use induction on $|v|^2 + |w|^2$. Let $|v| \geq |w|$, and choose the signs such that $k = v \cdot w \geq 0$. Since $v, w$ is a basis,
-$$ |v|^2|w|^2 = \det(v, w)^2 + (v \cdot w)^2 = 1 + k^2 . $$
-If $k = 0$, then both vectors have length $1$, and the pair is $\{ \pm e_1, \pm e_2 \}$. If $k \geq 1$, then $|w|^4 \leq 1 + k^2 < (k + 1)^2$, so $|w|^2 \leq k$. Thus $|v - w|^2 = |v|^2 - 2k + |w|^2 < |v|^2$. The pairs $\{ \pm v, \pm w \}$ and $\{ \pm(v - w), \pm w \}$ lie in one triple, and the second pair has a smaller sum.
+*Connected.* We show that each pair $\{ \pm v, \pm w \}$ is joined to the pair of the unit vectors $e_1, e_2$. We use induction on $|v|^2 + |w|^2$. Let $|v| \geq |w|$, and choose the signs such that $k = v \cdot w \geq 0$. Since $v, w$ is a basis, $|v|^2|w|^2 = \det(v, w)^2 + (v \cdot w)^2 = 1 + k^2$. If $k = 0$, then both vectors have length $1$, and the pair is $\{ \pm e_1, \pm e_2 \}$. If $k \geq 1$, then $|w|^4 \leq 1 + k^2 < (k + 1)^2$, so $|w|^2 \leq k$. Thus $|v - w|^2 = |v|^2 - 2k + |w|^2 < |v|^2$. The pairs $\{ \pm v, \pm w \}$ and $\{ \pm(v - w), \pm w \}$ lie in one triple, and the second pair has a smaller sum.
 
 *No circuit.* A closed reduced path of positive length passes through a pair. We start it at this pair $\{ \pm v, \pm w \}$ and choose the signs such that the first triple contains $v + w$. We claim that all later pairs have the form $\{ \pm x, \pm y \}$, where $x$ and $y$ are combinations of $v$ and $w$ with coefficients $\geq 0$, and that the sum of the coefficients grows. If the path leaves the pair $\{ \pm x, \pm y \}$ to the triple with $x + y$, then the next pair is $\{ \pm x, \pm(x + y) \}$ or $\{ \pm y, \pm(x + y) \}$, and the sum has grown. The other triple at the pair $\{ \pm x, \pm(x + y) \}$ contains $2x + y$, the sum of the two vectors. So the situation repeats itself. The path never returns to the first pair.
 

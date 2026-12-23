@@ -28,8 +28,6 @@ Repeat the splitting over finite groups as long as a vertex group has more than 
 
 ## Groups with a free subgroup of finite index
 
-
-
 ::: lemma lem:bsth-pieces (The pieces are finitely generated) {lean="none: no Mathlib theorem of this kind"}
 Let $G$ be finitely generated, and let $G = A *_C B$ or $G = A *_\varphi$ with a finite group $C$. Then $A$ is finitely generated, and so is $B$.
 :::

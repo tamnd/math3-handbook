@@ -34,9 +34,7 @@ Fix a vertex $v_0$. Then $\pi_1(\mathcal{G}, Y_0)$ is isomorphic to the subgroup
 :::
 
 ::: proof
-For each vertex $v$ let $p_v$ be the product of the letters $t_e^{\pm 1}$ along the reduced path in $Y_0$ from $v_0$ to $v$. We define
-$$ \sigma(g) = p_v g p_v^{-1} \ \text{ for } g \in G_v , \qquad \sigma(t_e) = p_{e_-} t_e \, p_{e_+}^{-1} . $$
-For an edge $e$ of $Y_0$ this gives $\sigma(t_e) = 1$, and the first relations hold too. So $\sigma$ is a homomorphism $\pi_1(\mathcal{G}, Y_0) \to F(\mathcal{G})$. Let $\rho$ be the homomorphism back that sends each generator to itself. Then $\rho(p_v) = 1$, so $\rho\sigma$ is the identity, and $\sigma$ is injective. On $G_v$ it is a conjugation, and $G_v \to P \to F(\mathcal{G})$ is injective. So $G_v$ is a subgroup of $\pi_1(\mathcal{G}, Y_0)$.
+For each vertex $v$ let $p_v$ be the product of the letters $t_e^{\pm 1}$ along the reduced path in $Y_0$ from $v_0$ to $v$. We define $\sigma(g) = p_v g p_v^{-1}$ for $g \in G_v$, and $\sigma(t_e) = p_{e_-} t_e \, p_{e_+}^{-1}$. For an edge $e$ of $Y_0$ this gives $\sigma(t_e) = 1$, and the first relations hold too. So $\sigma$ is a homomorphism $\pi_1(\mathcal{G}, Y_0) \to F(\mathcal{G})$. Let $\rho$ be the homomorphism back that sends each generator to itself. Then $\rho(p_v) = 1$, so $\rho\sigma$ is the identity, and $\sigma$ is injective. On $G_v$ it is a conjugation, and $G_v \to P \to F(\mathcal{G})$ is injective. So $G_v$ is a subgroup of $\pi_1(\mathcal{G}, Y_0)$.
 
 Each $\sigma(g)$ and $\sigma(t_e)$ is a path word from $v_0$ to $v_0$. Now read a path word $w$ from $v_0$ to $v_0$ in $\pi_1(\mathcal{G}, Y_0)$ and apply $\sigma$. The factors $p_{v_k}^{-1}p_{v_k}$ between two letters cancel, and $p_{v_0} = 1$. The result is $w$ in $F(\mathcal{G})$. This proves the two other claims.
 :::
