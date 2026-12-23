@@ -14618,3 +14618,12 @@ symbols:
   - latex: '\delta_X'
     meaning: the countable ordinal X \cap \omega_1 of a countable elementary submodel X
     volume: F9
+  # F9 Forcing, Chapter 3
+  - latex: '<_{\mathbf{L}}'
+    meaning: the canonical well-order of the constructible universe, by stage, first formula and first parameters
+    concept: canonical-well-order-of-l
+    volume: F9
+  - latex: '\Diamond'
+    meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
+    concept: diamond-principle
+    volume: F9

@@ -59,7 +59,7 @@ This table gives the places of five sets among the first 65536, if we count from
 | $2$ | 3 | 3 | 2 |
 | $3$ | 11 | 12 | 14 |
 | $V_3$ | 15 | 15 | 4 |
-| $4$ | 2059 | PLACES | PLACEL |
+| $4$ | 2059 | 718 | 724 |
 | $V_4$ | 65535 | 65535 | 16 |
 
 So *the order depends on the list of formulas*, and even on their order in the list. The stages do not. In both orders the first 16 places belong to $L_4$. A theorem about $<_{\mathbf{L}}$ uses only what is true for each list: it is a well-order, the stages are initial segments, and the order is absolute.
