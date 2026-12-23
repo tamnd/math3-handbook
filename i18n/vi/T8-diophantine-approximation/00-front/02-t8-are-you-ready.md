@@ -20,7 +20,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Trường số và dàn
 
 5. Tìm chuẩn của $p - q\sqrt[3]{2}$ từ $\mathbb{Q}(\sqrt[3]{2})$ xuống $\mathbb{Q}$. Dùng nó để chứng minh rằng $\left| \sqrt[3]{2} - \frac{p}{q} \right| \ge \frac{1}{6q^3}$ với mọi số nguyên $p$ và $q \ge 1$.
-6. Tìm mọi số nguyên đại số trong $\mathbb{Q}(\sqrt{5})$ có hai liên hợp với giá trị tuyệt đối không quá 2. Những số nào trong đó có cả hai giá trị tuyệt đối không quá 1? Định lý Kronecker nói gì về một số nguyên đại số khác không mà mọi liên hợp đều có giá trị tuyệt đối không quá 1?
+6. Tìm mọi số nguyên đại số trong $\mathbb{Q}(\sqrt{5})$ mà cả hai liên hợp đều có giá trị tuyệt đối không quá 2. Những số nào trong đó có cả hai giá trị tuyệt đối không quá 1? Định lý Kronecker nói gì về một số nguyên đại số khác không mà mọi liên hợp đều có giá trị tuyệt đối không quá 1?
 7. Cho $\Lambda$ là tập mọi $(x, y) \in \mathbb{Z}^2$ với $x \equiv 3y \pmod 7$. Đối thể tích của $\Lambda$ là bao nhiêu? Dùng định lý Minkowski để chứng minh rằng $\Lambda$ có một điểm khác 0 với $\lvert x \rvert \le 2$ và $\lvert y \rvert \le 2$. Hãy tìm một điểm như vậy.
 8. Cho $x_1$ và $x_2$ là các số thực và $N \ge 1$ là một số nguyên. Định lý Dirichlet nói gì về một mẫu số $q$ chung cho cả hai số? Tìm số $q \ge 1$ nhỏ nhất sao cho $q\sqrt{2}$ và $q\sqrt{3}$ đều cách số nguyên gần nhất một khoảng nhỏ hơn $\frac15$.
 9. Hạng của nhóm các phần tử khả nghịch của $\mathbb{Z}[\sqrt{2}]$ là bao nhiêu? Hạng của nhóm các phần tử S-khả nghịch là bao nhiêu nếu $S$ gồm các nguyên tố của $\mathbb{Z}[\sqrt{2}]$ nằm trên 2 và trên 7? Tìm mọi nghiệm của $x + y = 1$ trong các số hữu tỉ có dạng $\pm 2^a$ với $a \in \mathbb{Z}$.
@@ -35,4 +35,4 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 13. Với một số nguyên $q \ge 1$, cho $E_q$ là tập mọi $\xi \in [0, 1)$ thỏa mãn $\left| \xi - \frac{p}{q} \right| < \frac{1}{q^{2.1}}$ với một số nguyên $p$ nào đó. Chứng minh rằng độ đo của $E_q$ không quá $\frac{2}{q^{1.1}}$. Hầu mọi số $\xi$ nằm trong bao nhiêu tập $E_q$?
 14. Một tập số thực đo được $A$ chiếm nhiều nhất một nửa của mỗi khoảng: độ đo của $A \cap I$ không quá một nửa độ dài của $I$. Độ đo của $A$ là bao nhiêu? Hãy nêu tên định lý mà bạn dùng.
-15. Độ đo Lebesgue và số chiều Hausdorff của tập Cantor ba phần là bao nhiêu? Số chiều Hausdorff của $\mathbb{Q}$ là bao nhiêu? Một tập $E$ mang một độ đo $\mu$ với $\mu(E) = 1$ và $\mu(B) \le 5r^{1/2}$ với mỗi hình cầu $B$ có bán kính $r \le 1$. Từ đó suy ra điều gì về số chiều của $E$?
+15. Độ đo Lebesgue và số chiều Hausdorff của tập Cantor bỏ một phần ba ở giữa là bao nhiêu? Số chiều Hausdorff của $\mathbb{Q}$ là bao nhiêu? Một tập $E$ mang một độ đo $\mu$ với $\mu(E) = 1$ và $\mu(B) \le 5r^{1/2}$ với mỗi hình cầu $B$ có bán kính $r \le 1$. Từ đó suy ra điều gì về số chiều của $E$?

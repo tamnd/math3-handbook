@@ -10,11 +10,11 @@ Phương trình $x^2 - 2y^2 = 1$ có vô hạn nghiệm trong các số nguyên 
 
 Hãy đọc một nghiệm như một phân số. Nếu $x^3 - 2y^3 = m$ và $y$ lớn, thì $x/y$ gần $\sqrt[3]{2}$. Sai số vào khoảng $\frac{\lvert m \rvert}{3\sqrt[3]{4}\,y^3}$, nên nó nhỏ cỡ $1/y^3$. Đó là một đòi hỏi mạnh. Mỗi số vô tỉ có vô hạn phân số $p/q$ với sai số dưới $1/q^2$. Với $\sqrt[3]{2}$, vài phân số trong số đó là $5/4$, $63/50$ và $635/504$. Chúng cho $5^3 - 2 \cdot 4^3 = -3$, rồi $63^3 - 2 \cdot 50^3 = 47$, và rồi $635^3 - 2 \cdot 504^3 = -253$. Các giá trị này không giữ được nhỏ. Vậy câu hỏi về một phương trình nay là câu hỏi về một số: $\sqrt[3]{2}$ có thể có vô hạn phân số với sai số cỡ $1/q^3$ không?
 
-Năm 1844 Liouville chứng minh rằng một số đại số bậc $n$ không có phân số nào tốt hơn $1/q^n$ nhiều. Với $\sqrt[3]{2}$, điều này vừa vặn quá yếu để trả lời câu hỏi. Năm 1909 Thue tìm ra số mũ đầu tiên tốt hơn, và nhờ nó ông chứng minh rằng các phương trình như $x^3 - 2y^3 = m$ có hữu hạn nghiệm. Năm 1955 Roth tìm ra số mũ tốt nhất. Với một số vô tỉ đại số $\alpha$ và mỗi $\varepsilon > 0$, chỉ có hữu hạn phân số thỏa mãn
+Năm 1844 Liouville chứng minh rằng một số đại số bậc $n$ không có phân số nào tốt hơn $1/q^n$ nhiều. Với $\sqrt[3]{2}$, kết quả này chỉ yếu hơn một chút so với mức cần để trả lời câu hỏi. Năm 1909 Thue tìm ra số mũ đầu tiên tốt hơn, và nhờ nó ông chứng minh rằng các phương trình như $x^3 - 2y^3 = m$ có hữu hạn nghiệm. Năm 1955 Roth tìm ra số mũ tốt nhất. Với một số vô tỉ đại số $\alpha$ và mỗi $\varepsilon > 0$, chỉ có hữu hạn phân số thỏa mãn
 $$ \left| \alpha - \frac{p}{q} \right| < \frac{1}{q^{2 + \varepsilon}} . $$
 Định lý này là cột mốc của cuốn sách.
 
-Xấp xỉ Diophantus nghiên cứu xem các phân số, hay các số được dựng từ các số nguyên, có thể đến gần một số cho trước tới mức nào. Một sự kiện nhỏ nằm sau phần lớn cuốn sách: một số nguyên khác không có giá trị tuyệt đối ít nhất là 1. Vì vậy một số vừa là số nguyên vừa nằm giữa $-1$ và $1$ thì bằng không. Với sự kiện này và một hàm được chọn khéo, bạn sẽ chứng minh rằng $e$ và $\pi$ không là nghiệm của đa thức khác không nào với hệ số nguyên, và $2^{\sqrt{2}}$ không phải là số đại số. Bạn cũng sẽ cho thấy rằng một số phương trình chỉ có các nghiệm mà một máy tính tìm được trong một bảng ngắn. Con đường đến các kết quả này được vẽ trong @fig:t8-chapter-graph.
+Xấp xỉ Diophantus nghiên cứu xem các phân số, hay các số được dựng từ các số nguyên, có thể đến gần một số cho trước tới mức nào. Một sự kiện nhỏ nằm sau phần lớn cuốn sách: một số nguyên khác 0 có giá trị tuyệt đối ít nhất là 1. Vì vậy một số vừa là số nguyên vừa nằm giữa $-1$ và $1$ thì bằng không. Với sự kiện này và một hàm được chọn khéo, bạn sẽ chứng minh rằng $e$ và $\pi$ không là nghiệm của bất kỳ đa thức khác 0 nào có hệ số nguyên, và $2^{\sqrt{2}}$ không phải là số đại số. Bạn cũng sẽ cho thấy rằng một số phương trình chỉ có các nghiệm mà một máy tính tìm được trong một bảng ngắn. Con đường đến các kết quả này được vẽ trong @fig:t8-chapter-graph.
 
 ::: figure fig:t8-chapter-graph {fig=t8-front-chapter-graph width=0.95}
 Mười một chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 5, 7 và 8, được tô nền, dẫn đến cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương có một đường mũi tên dẫn tới nó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng. Chẳng hạn, chứng minh của cột mốc cần hai mục của Chương 5 và không cần gì từ các Chương 1 đến 4. Chỉ những mũi tên mà không đường mũi tên nào khác cho ra mới được vẽ.
@@ -24,7 +24,7 @@ Mười một chương của cuốn sách này, với tên ngắn, trong các kh
 
 Một máy tính có thể tìm các nghiệm của một phương trình, nhưng không cuộc tìm kiếm nào cho thấy rằng không còn nghiệm nào nữa. Các định lý của cuốn sách này làm được điều đó. Chúng nói rằng một nghiệm vượt quá một cỡ nào đó sẽ cho một phân số, hay một tích các lũy thừa, ở quá gần một số. Khi đó danh sách các nghiệm là hữu hạn, và nhiều khi có thể viết nó ra trọn vẹn.
 
-Cũng phương pháp này chứng minh rằng một số cho trước là siêu việt. Dễ chứng minh rằng phần lớn các số là siêu việt, vì chỉ có đếm được các số đại số. Khó chứng minh điều đó cho một số mà bạn không được chọn, chẳng hạn $\pi$. Hermite làm được cho $e$ năm 1873, và Lindemann làm được cho $\pi$ năm 1882. Vì vậy không phép dựng hình nào bằng thước kẻ và compa biến một hình tròn thành một hình vuông có cùng diện tích.
+Cũng phương pháp này chứng minh rằng một số cho trước là siêu việt. Dễ chứng minh rằng phần lớn các số là siêu việt, vì tập các số đại số chỉ là một tập đếm được. Khó chứng minh điều đó cho một số không do bạn chọn, chẳng hạn $\pi$. Hermite làm được cho $e$ năm 1873, và Lindemann làm được cho $\pi$ năm 1882. Vì vậy không phép dựng hình nào bằng thước kẻ và compa biến một hình tròn thành một hình vuông có cùng diện tích.
 
 Khi đọc xong cuốn sách, bạn có thể:
 
@@ -32,12 +32,12 @@ Khi đọc xong cuốn sách, bạn có thể:
 - tính xem một số vô tỉ bậc hai được xấp xỉ tốt đến mức nào, và tìm các số đầu tiên của phổ Markov;
 - chứng minh rằng $e$ và $\pi$ siêu việt, và rằng các số $e^{\alpha_1}, \ldots, e^{\alpha_n}$ độc lập tuyến tính trên các số đại số nếu các số mũ đại số khác nhau từng đôi;
 - chứng minh rằng $2^{\sqrt{2}}$ và $e^\pi$ siêu việt;
-- chặn một tổng các lôgarit cách xa số không, và dùng cận đó để giải trọn vẹn một phương trình;
+- chặn dưới khoảng cách từ một tổng các lôgarit đến số 0, và dùng cận đó để giải trọn vẹn một phương trình;
 - tính độ cao của một số đại số, và chứng minh rằng chỉ có hữu hạn số có bậc bị chặn và độ cao bị chặn;
 - xây dựng một đa thức phụ trợ, và chứng minh các định lý của Thue và của Roth;
 - phát biểu định lý không gian con Schmidt, chứng minh nó cho ba biến, và suy ra từ nó các định lý hữu hạn;
 - chứng minh rằng $x + y = 1$ có hữu hạn nghiệm trong các phần tử S-khả nghịch;
-- quyết định xem một tập số được định nghĩa bằng sự xấp xỉ có độ đo không hay độ đo đầy đủ, và tìm số chiều Hausdorff của nó.
+- quyết định xem một tập số được định nghĩa bằng sự xấp xỉ có độ đo bằng 0 hay có độ đo đầy đủ, và tìm số chiều Hausdorff của nó.
 
 ## Cuốn sách này dành cho ai
 
@@ -50,7 +50,7 @@ Bạn không cần giải tích hàm, lý thuyết ergodic, đường cong elipt
 - Từ N6: các Chương 1 đến 6, 10 và 13. Chúng cho các độ đo, độ đo Lebesgue trên đường thẳng, bổ đề Borel-Cantelli, định lý mật độ Lebesgue và số chiều Hausdorff. Chỉ Mục 3.2 và Chương 11 của cuốn sách này dùng chúng.
 - Từ N5: các Chương 1 đến 6 và Mục 11.5. Nguyên lý cực đại, công thức tích phân Cauchy và định lý thặng dư được dùng nhiều nhất.
 - Từ A5: các Mục 1.4, 1.7 và 2.7 và Chương 11. Chúng cho các số đại số và các số siêu việt, các đa thức đối xứng, định lý Liouville và tính độc lập đại số.
-- Từ N3: định lý Baire trong Chương 9, cho Mục 3.2.
+- Từ N3: định lý Baire trong Chương 9, dùng cho Mục 3.2.
 
 Bao đóng của cuốn sách này còn chứa A1 đến A4, A6, A7, F1, F3, G1, N1 và N2, cùng các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:t8-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -88,23 +88,23 @@ Với mỗi định lý hữu hạn, hãy hỏi xem nó có hữu hiệu không.
 
 Hãy xem một hằng số phụ thuộc vào gì. Cuốn sách viết $c(\alpha, \varepsilon)$ cho một hằng số chỉ phụ thuộc vào $\alpha$ và $\varepsilon$. Chữ $c$ có thể chỉ một số khác trong mỗi định lý.
 
-Năm số trở lại trong nhiều chương. Hãy thử mỗi định lý mới trên chúng.
+Có năm số trở lại trong nhiều chương. Hãy thử mỗi định lý mới trên chúng.
 
 - Tỉ số vàng $\frac{1 + \sqrt{5}}{2}$, số mà các phân số xấp xỉ kém nhất.
 - $\sqrt[3]{2}$, một số đại số bậc 3. Không ai biết các thương riêng của nó có bị chặn không.
 - $e$, số có liên phân số theo một quy luật đơn giản.
-- $\pi$, số mà người ta không biết quy luật nào.
+- $\pi$, số có liên phân số mà người ta chưa biết quy luật nào.
 - $\frac{\log 2}{\log 3}$, số nói các lũy thừa của 2 đến gần các lũy thừa của 3 tới mức nào.
 
 ## Ký hiệu
 
-Khoảng cách từ một số thực $x$ đến số nguyên gần nhất là $\lVert x \rVert$, nên $\lVert 3.8 \rVert = 0.2$. Một chuẩn trên $\mathbb{R}^n$ có một vạch ở mỗi bên và một chỉ số, như $\lvert x \rvert_\infty$ cho giá trị tuyệt đối lớn nhất của một tọa độ. Một phân số $p/q$ có $q \ge 1$, và $p_n/q_n$ là một phân số hội tụ, với các thương riêng $a_n$, như trong T1.
+Khoảng cách từ một số thực $x$ đến số nguyên gần nhất là $\lVert x \rVert$, nên $\lVert 3.8 \rVert = 0.2$. Một chuẩn trên $\mathbb{R}^n$ có một vạch ở mỗi bên và một chỉ số, như $\lvert x \rvert_\infty$ cho giá trị tuyệt đối lớn nhất của các tọa độ. Một phân số $p/q$ có $q \ge 1$, và $p_n/q_n$ là một phân số hội tụ, với các thương riêng $a_n$, như trong T1.
 
 Có hai cách đo một sự xấp xỉ, bằng $\left| \xi - \frac{p}{q} \right|$ và bằng $\lVert q\xi \rVert$. Số thứ hai bằng $q$ lần số thứ nhất với $p$ tốt nhất, nên các số mũ của chúng khác nhau 1. Các sách chọn khác nhau. Trong cuốn sách này, số mũ vô tỉ của một số thuộc về cách thứ nhất, và định lý Roth có số mũ 2. Các số mũ của các hệ trong Mục 1.2 thuộc về cách thứ hai.
 
-Các số $\alpha$, $\beta$ và $\gamma$ là số đại số, trừ trong các Chương 1, 2 và 11, nơi chúng là số thực. Một số $\xi$ hay $\theta$ là số thực, không có giả thiết nào khác. Một dàn là $\Lambda$, và $\lambda_1 \le \cdots \le \lambda_n$ là các cực tiểu liên tiếp. Trong Chương 6, chữ $\Lambda$ là một tổng các lôgarit.
+Các số $\alpha$, $\beta$ và $\gamma$ là số đại số, trừ trong các Chương 1, 2 và 11, nơi chúng là số thực. Các số $\xi$ và $\theta$ là số thực, không có giả thiết nào khác. Một dàn là $\Lambda$, và $\lambda_1 \le \cdots \le \lambda_n$ là các cực tiểu liên tiếp của nó. Trong Chương 6, chữ $\Lambda$ là một tổng các lôgarit.
 
-Một trường số là $K$, và vành các số nguyên của nó là $\mathcal{O}_K$. Một chỗ của $K$ là $v$, với giá trị tuyệt đối $\lvert x \rvert_v$, luôn có chỉ số của nó. Tập $S$ là một tập hữu hạn các chỗ chứa mọi chỗ vô hạn. Trong T2, tập $S$ chỉ có các nguyên tố, và nhóm các phần tử S-khả nghịch là như nhau. Độ cao lôgarit của một số đại số là $h(\alpha)$, và $H(P)$ là giá trị tuyệt đối lớn nhất của một hệ số của đa thức $P$. Một lôgarit là lôgarit tự nhiên nếu văn bản không nêu cơ số khác. Độ đo Lebesgue của một tập số thực $E$ là $\operatorname{leb}(E)$. Một tham chiếu như “T2, Mục 7.7” chỉ đến một mục của T2.
+Một trường số là $K$, và vành các số nguyên của nó là $\mathcal{O}_K$. Một chỗ của $K$ là $v$, với giá trị tuyệt đối $\lvert x \rvert_v$, luôn có chỉ số của nó. Tập $S$ là một tập hữu hạn các chỗ chứa mọi chỗ vô hạn. Trong T2, tập $S$ chỉ có các nguyên tố, và nhóm các phần tử S-khả nghịch vẫn là nhóm đó. Độ cao lôgarit của một số đại số là $h(\alpha)$, và $H(P)$ là giá trị tuyệt đối lớn nhất của các hệ số của đa thức $P$. Một lôgarit là lôgarit tự nhiên nếu văn bản không nêu cơ số khác. Độ đo Lebesgue của một tập số thực $E$ là $\operatorname{leb}(E)$. Một tham chiếu như “T2, Mục 7.7” chỉ đến một mục của T2.
 
 ## Bốn phần
 
@@ -114,7 +114,7 @@ Phần II, các Chương 3 đến 6, nói về các số siêu việt. Chương 
 
 Phần III, các Chương 7 đến 10, nói về các số đại số. Chương 7 chứng minh định lý Thue bằng một đa thức hai biến. Chương 8 dùng nhiều biến và chứng minh định lý Roth. Chương 9 đi từ một số đến nhiều số, với định lý không gian con Schmidt. Chương 10 nói về các phương trình: các phương trình Thue, và $x + y = 1$ trong các phần tử S-khả nghịch.
 
-Phần IV, Chương 11, hỏi điều gì đúng với hầu mọi số. Nó chứng minh rằng các tập số được định nghĩa bằng sự xấp xỉ có độ đo không hay độ đo đầy đủ, quyết định xem trường hợp nào xảy ra trong nhiều tình huống, và tìm số chiều của một số tập có độ đo không.
+Phần IV, Chương 11, hỏi điều gì đúng với hầu mọi số. Nó chứng minh rằng các tập số được định nghĩa bằng sự xấp xỉ có độ đo bằng 0 hoặc có độ đo đầy đủ, quyết định xem trường hợp nào xảy ra trong nhiều tình huống, và tìm số chiều của một số tập có độ đo bằng 0.
 
 ## Các lộ trình đọc
 

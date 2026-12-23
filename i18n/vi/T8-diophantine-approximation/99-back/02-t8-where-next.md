@@ -10,11 +10,11 @@ Giờ bạn có thể chứng minh rằng một số cách xa mọi phân số, 
 
 ## T21 Độ cao và giao bất thường
 
-Cuốn sách này đo độ lớn của một số đại số bằng độ cao của nó. T21 làm như vậy với các điểm của một đường cong hay của một đa tạp abel. Cột mốc của nó là giả thuyết Bogomolov, mà Ullmo và Zhang chứng minh năm 1998. Giả thuyết này nói rằng một đường cong có giống ít nhất 2 trong Jacobian của nó chỉ có hữu hạn điểm có độ cao dưới một cận dương nào đó. T21 đi tiếp đến các cận của những năm gần đây cho số điểm hữu tỉ trên một đường cong. Định lý Northcott trong Mục 6.2 là công cụ đầu tiên của nó. T21 còn cần T10 Đa tạp abel.
+Cuốn sách này đo độ lớn của một số đại số bằng độ cao của nó. T21 làm như vậy với các điểm của một đường cong hay của một đa tạp abel. Cột mốc của nó là giả thuyết Bogomolov, mà Ullmo và Zhang chứng minh năm 1998. Giả thuyết này nói rằng một đường cong có giống ít nhất 2, nằm trong đa tạp Jacobi của nó, chỉ có hữu hạn điểm có độ cao dưới một cận dương nào đó. T21 đi tiếp đến các cận của những năm gần đây cho số điểm hữu tỉ trên một đường cong. Định lý Northcott trong Mục 6.2 là công cụ đầu tiên của nó. T21 còn cần T10 Đa tạp abel.
 
 ## T22 Siêu việt và chu kỳ
 
-Các Chương 3 đến 6 chứng minh rằng các giá trị của hàm mũ và của lôgarit là siêu việt. T22 hỏi điều tương tự cho các tích phân của các hàm đại số. Nó chứng minh định lý Siegel-Shidlovskii, mà Mục 4.7 chỉ phát biểu, và định lý Schneider-Lang, định lý chứa các định lý của Lindemann và của Gelfond và Schneider. Cột mốc của nó là định lý của Ball và Rivoal (2001): vô hạn số trong các số $\zeta(3), \zeta(5), \zeta(7), \ldots$ là vô tỉ. Các tích phân của Mục 3.7 cho $\zeta(2)$ là bước đầu tiên. T22 còn cần G14 Đối đồng điều của lược đồ.
+Các Chương 3 đến 6 chứng minh rằng các giá trị của hàm mũ và của lôgarit là siêu việt. T22 hỏi điều tương tự cho các tích phân của các hàm đại số. Nó chứng minh định lý Siegel-Shidlovskii, mà Mục 4.7 chỉ phát biểu, và định lý Schneider-Lang, vốn chứa định lý Lindemann và định lý Gelfond-Schneider. Cột mốc của nó là định lý của Ball và Rivoal (2001): vô hạn số trong các số $\zeta(3), \zeta(5), \zeta(7), \ldots$ là vô tỉ. Các tích phân của Mục 3.7 cho $\zeta(2)$ là bước đầu tiên. T22 còn cần G14 Đối đồng điều của lược đồ.
 
 ## X8 Động lực học thuần nhất
 
@@ -30,11 +30,11 @@ Mục 10.9 chứng minh rằng một số đường cong $y^2 = f(x)$ có hữu 
 
 ## T13 Điểm hữu tỉ
 
-Mục 10.9 phát biểu định lý Siegel: một đường cong có giống dương có hữu hạn điểm nguyên. T13 hỏi về mọi điểm hữu tỉ. Cột mốc của nó là định lý Faltings (1983): một đường cong có giống ít nhất 2 trên một trường số có hữu hạn điểm hữu tỉ. T13 cũng có các phương pháp tìm những điểm này trên nhiều đường cong, và nó giải thích vì sao tất cả các bổ sung đầy đủ của $\mathbb{Q}$ cùng nhau có thể cấm một điểm hữu tỉ. Nó cần T10 Đa tạp abel và T12 Biểu diễn Galois, và không cần cuốn sách này.
+Mục 10.9 phát biểu định lý Siegel: một đường cong có giống dương có hữu hạn điểm nguyên. T13 hỏi về mọi điểm hữu tỉ. Cột mốc của nó là định lý Faltings (1983): một đường cong có giống ít nhất 2 trên một trường số có hữu hạn điểm hữu tỉ. T13 cũng có các phương pháp tìm những điểm này trên nhiều đường cong, và nó giải thích bằng cách nào tất cả các bổ sung đầy đủ của $\mathbb{Q}$ cùng nhau có thể loại trừ mọi điểm hữu tỉ. Nó cần T10 Đa tạp abel và T12 Biểu diễn Galois, và không cần cuốn sách này.
 
 ## C9 Mật mã học
 
-Thuật toán LLL của Mục 1.8 tìm các vectơ ngắn của một dàn, nhưng cận của nó tăng nhanh theo số chiều. Một số hệ mật mã mới chỉ an toàn nếu không máy tính nào tìm được các vectơ ngắn hơn nhiều trong số chiều từ 500 trở lên. C9 xây dựng các hệ như vậy và cho thấy một cuộc tấn công bằng dàn hoạt động như thế nào. Nó cần T4 và P1 Xác suất, và không cần cuốn sách này.
+Thuật toán LLL của Mục 1.8 tìm các vectơ ngắn của một dàn, nhưng cận của nó tăng nhanh theo số chiều. Một số hệ mật mã gần đây chỉ an toàn nếu không máy tính nào tìm được các vectơ ngắn hơn nhiều trong số chiều từ 500 trở lên. C9 xây dựng các hệ như vậy và cho thấy một cuộc tấn công bằng dàn hoạt động như thế nào. Nó cần T4 và P1 Xác suất, và không cần cuốn sách này.
 
 ## Các sách khác
 
@@ -47,4 +47,4 @@ Sáu cuốn sách bao quát phần lớn nội dung của cuốn này, mỗi cu�
 - E. Bombieri và W. Gubler, *Heights in Diophantine Geometry*, trình bày các định lý của các Chương 7 đến 10 trên các trường số và với mọi chỗ, rồi đi tiếp đến độ cao trên các đa tạp.
 - J.-H. Evertse và K. Győry, *Unit Equations in Diophantine Number Theory*, tiếp tục Chương 10. Sách có các cận hữu hiệu và các cận cho số nghiệm mà cuốn sách này phát biểu.
 
-Hãy đọc lại ghi chép của chính bạn với một câu hỏi trong đầu. Với mỗi định lý, số nào quá nhỏ đến mức chỉ có thể là không, và vì sao nó khác không? Người đọc nào trả lời được câu này cho một chứng minh thì có thể tự tìm lại chứng minh đó.
+Hãy đọc lại ghi chép của chính bạn với một câu hỏi trong đầu. Với mỗi định lý, số nào nhỏ đến mức chỉ có thể bằng 0, và vì sao nó lại khác 0? Người đọc nào trả lời được câu này cho một chứng minh thì có thể tự tìm lại chứng minh đó.
