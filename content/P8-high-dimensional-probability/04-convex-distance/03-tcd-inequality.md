@@ -2,7 +2,7 @@
 title: Talagrand's inequality
 ---
 
-Let $A$ be a compact set with $\mathbb{P}(A) \ge \frac12$. We show that $\mathbb{P}(d_T(X, A) \ge t) \le 2e^{-t^2/4}$, for each product and each $n$. The theorem says more: it bounds an exponential moment, and it holds for sets of any probability.
+The theorem of this section bounds an exponential moment of the convex distance, for sets of any probability.
 
 ::: theorem thm:tcd-talagrand (Talagrand's inequality) {lean="none: not in Mathlib; the induction needs measures on sections"}
 Let $X = (X_1, \ldots, X_n)$ have independent coordinates with values in closed sets $S_i \subseteq \mathbb{R}^d$, and let $A \subseteq S$ be nonempty and compact. Then
@@ -21,8 +21,6 @@ A limit can only make coordinates equal, and it cannot make equal coordinates di
 
 ## One inequality for numbers
 
-The induction joins two bounds with weights $\lambda$ and $1 - \lambda$. The next lemma gives the best that we can get from this.
-
 ::: lemma lem:tcd-exponent (The best weight) {lean="none: a new tie, planned for this chapter"}
 For each $r \in (0, 1]$ there is a $\lambda \in [0, 1]$ with
 $$ r^{-\lambda} e^{(1 - \lambda)^2/4} \le 2 - r . $$ {#eq:tcd-exponent}
@@ -40,7 +38,7 @@ The least value of $r^{-\lambda} e^{(1-\lambda)^2/4}$ over $\lambda \in [0, 1]$ 
 The proof is an induction on $n$. Cut the set $A \subseteq S' \times S_{n+1}$ at the last coordinate $\omega$. The section $A_\omega$ can be small. The projection $B$ of $A$ to $S'$ is larger, but it costs one more change, in the last coordinate. We go to $A_\omega$ with the weight $\lambda$ and to $B$ with the weight $1 - \lambda$. @fig:tcd-induction shows the sets.
 
 ::: figure fig:tcd-induction {fig=p8-tcd-induction width=0.72}
-A compact set $A$ (shaded) in a product $S' \times S_{n+1}$, its section $A_\omega$ at the height $\omega$ (thick) and its projection $B$ to $S'$ (thick, on the axis, under the dashed lines). From $(x, \omega)$ one can move at the height $\omega$ to $A_\omega$, or change the last coordinate and move to a point of $A$ over $B$.
+A compact set $A$ (shaded) in a product $S' \times S_{n+1}$, its section $A_\omega$ at the height $\omega$ (thick) and its projection $B$ to $S'$ (thick, on the axis, under the dashed lines). The thin horizontal line is the height $\omega$. From $(x, \omega)$ one can move at the height $\omega$ to $A_\omega$, or change the last coordinate and move to a point of $A$ over $B$.
 :::
 
 ::: proof (Proof of @thm:tcd-talagrand)
@@ -71,7 +69,7 @@ $$ \mathbb{P}(A) \, \mathbb{E} \exp\Big( \frac{d_T(X, A)^2}4 \Big) \le \frac{\ma
 
 ## All Borel sets
 
-For applications $A$ is often a set $\{ f \le a \}$, which need not be compact. The next form of the inequality avoids all questions about measurable distances.
+The next form of the inequality avoids all questions about measurable distances.
 
 ::: corollary cor:tcd-borel (Two sets at a distance) {lean="none: rests on thm:tcd-talagrand"}
 Let $A, B \subseteq S$ be Borel sets, let $A \ne \emptyset$, and let $t \ge 0$. If $d_T(x, A) \ge t$ for each $x \in B$, then
@@ -82,12 +80,10 @@ $$ \mathbb{P}(A) \, \mathbb{P}(B) \le e^{-t^2/4} . $$ {#eq:tcd-borel}
 Let $\mathbb{P}(A) > 0$, and let $0 < \delta < \mathbb{P}(A)$. The law of $X$ is a Borel measure on $\mathbb{R}^{nd}$ with total mass $1$, so by @thm:rmk-regular there is a compact $K \subseteq A$ with $\mathbb{P}(K) \ge \mathbb{P}(A) - \delta$. For $x \in B$ we have $d_T(x, K) \ge d_T(x, A) \ge t$. So @thm:tcd-talagrand and Markov's inequality give $\mathbb{P}(K) \, \mathbb{P}(B) \le e^{-t^2/4}$. Let $\delta \to 0$.
 :::
 
-::: example ex:tcd-half (A set with half of the probability)
-Let $\mathbb{P}(A) = \frac12$, and let $B$ be a Borel set in which $d_T(\cdot, A) \ge t$. Then $\mathbb{P}(B) \le 2e^{-t^2/4}$. This is below $1$ percent for $t \ge 4.61$, for each $n$ and each law of the coordinates. By @eq:tcd-compare we can take the points with $d_H(x, A) \ge t \sqrt n$ as $B$, if they are a Borel set. This is a window of the order $\sqrt n$ for the Hamming distance, as in @prop:cms-cube.
-:::
+For $\mathbb{P}(A) = \frac12$ this is $\mathbb{P}(B) \le 2e^{-t^2/4}$, which is below $1$ percent for $t \ge 4.61$.
 
 ::: remark rem:tcd-general (Other products)
-Talagrand proved @eq:tcd-talagrand for arbitrary probability spaces in the place of the closed sets $S_i$, and for each set $A$ of the product [@talagrand1995, Section 4.1]. There $d_T(\cdot, A)$ need not be measurable, and an upper integral takes the place of the mean.
+Talagrand proved @eq:tcd-talagrand for arbitrary probability spaces in the place of the closed sets $S_i$, and for each measurable set $A$ of the product [@talagrand1995, Section 4.1]. There $d_T(\cdot, A)$ need not be measurable, and an upper integral takes the place of the mean.
 :::
 
 ::: check chk:tcd-inequality

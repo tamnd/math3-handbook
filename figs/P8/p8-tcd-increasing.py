@@ -3,7 +3,7 @@
 Panel (a) draws 200 uniform points of the square with a fixed seed and one longest increasing chain, found by dynamic
 programming and checked against patience sorting. Panel (b) is the histogram of L_n in 2000 samples with n = 10^4, and
 below the axis the interval from the median - 58.1 to the median + 67.5 of the corollary. The program checks the median,
-the standard deviation, the quantiles and the three ratios sd / n^(1/6) that the text gives.
+the standard deviation and the quantiles that the text gives.
 """
 
 import math
@@ -43,16 +43,11 @@ assert len(CHAIN) == length(PTS[:, 1]) == best.max()
 assert all(p[0] < q[0] and p[1] < q[1] for p, q in zip(CHAIN, CHAIN[1:]))
 
 RUNS = 2000
-SAMPLE = {}
-for n in (100, 1000, 10_000):
-    gen = np.random.default_rng(1)
-    SAMPLE[n] = np.array([length(gen.random(n).tolist()) for _ in range(RUNS)])
-LAST = np.sort(SAMPLE[10_000])
+gen = np.random.default_rng(1)
+LAST = np.sort([length(gen.random(10_000).tolist()) for _ in range(RUNS)])
 M = int(np.median(LAST))
 assert len(CHAIN) == 25 and M == np.median(LAST) == 192 and math.isclose(LAST.std(), 4.0, abs_tol=0.05)
 assert np.mean((LAST >= 185) & (LAST <= 201)) >= 0.95 and 180 < LAST[0] and LAST[-1] < 212
-for n, want in ((100, 0.74), (1000, 0.85), (10_000, 0.87)):
-    assert math.isclose(SAMPLE[n].std() / n ** (1 / 6), want, abs_tol=5e-3)
 UP = (math.log(80) + math.sqrt(math.log(80) ** 2 + math.log(80) * M)) * 2
 DOWN = 2 * math.sqrt(M * math.log(80))
 assert math.isclose(2 * math.exp(-(UP**2) / (4 * (M + UP))), 0.025)

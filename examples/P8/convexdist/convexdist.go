@@ -38,8 +38,6 @@ func Dot(x, y []float64) float64 {
 	return s
 }
 
-// region leastnorm
-
 // LeastNorm returns numbers lower <= d <= upper with upper - lower <= tol,
 // where d is the least length of a point in the convex hull of us. The vectors
 // us are not empty and have no negative entries, and tol > 0.
@@ -84,8 +82,6 @@ func LeastNorm(us [][]float64, tol float64) (lower, upper float64) {
 		}
 	}
 }
-
-// endregion
 
 // Distance returns the convex distance from x to the finite set a, which is
 // not empty, with an error of at most 1e-9.

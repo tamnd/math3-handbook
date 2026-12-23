@@ -17,8 +17,6 @@ The weights depend on $x$ and not on $y$. We do not ask that $\alpha$ is a measu
 Let $a \in \mathbb{R}$ and $t > 0$, and let $A = \{ f \le a \}$ and $D = \{ f \ge a + t \}$. Suppose that both sets are nonempty, and let $x \in D$. For all $y \in A$, @eq:tcd-weights gives $\sum_i \alpha_i(x) \mathbf{1}_{x_i \ne y_i} \ge f(x) - f(y) \ge t$. So $\alpha(x) \ne 0$. With the prices $\alpha(x)/\lvert \alpha(x) \rvert$ in @def:tcd-convex-distance we get $d_T(x, A) \ge t/\lvert \alpha(x) \rvert \ge t/\sigma$. By @cor:tcd-borel, $\mathbb{P}(f \le a) \, \mathbb{P}(f \ge a + t) \le e^{-t^2/(4\sigma^2)}$. This is trivial if one of the sets is empty. The level $a = Mf$ gives the upper tail, and $a = Mf - t$ gives the lower tail. For $t = 0$ both bounds are $2$.
 :::
 
-The two tails come from two different sets $A$: the points below the median, and the points far below it. In both cases the weights belong to the point with the larger value.
-
 ## Weights that depend on the value
 
 For a function that counts something, the length of $\alpha(x)$ often grows with $f(x)$.
@@ -61,10 +59,10 @@ If a median were above $3 \sqrt n$, then $L_n \ge k$ would have at least the pro
 *The window.* For $t = sn^{1/4} \le \sqrt n$ we have $M + t \le 4 \sqrt n$, so both exponents are at most $-\frac{s^2 \sqrt n}{16 \sqrt n}$. For $s = 0$ the bound is trivial.
 :::
 
-So $L_n$ has the order $\sqrt n$ at most, and its fluctuations have at most the order $n^{1/4}$. Bounded differences give only the order $\sqrt n$ for the fluctuations, because all $n$ points can matter. The certificate has only $L_n$ points.
+So $L_n$ has the order $\sqrt n$ at most, and its fluctuations have at most the order $n^{1/4}$.
 
 ::: example ex:tcd-lis (Ten thousand points)
-In $2{,}000$ samples with $n = 10^4$ the median of $L_n$ was $192$, and the standard deviation was $4.0$. With $M = 192$ the upper bound in @eq:tcd-increasing is below $0.025$ for $t = 67.5$, and so is the lower one for $t = 58.1$. So $L_n$ is in an interval of the length $125.6$ with a probability of at least $0.95$. In the samples, at least $95$ percent of the values are from $185$ to $201$.
+In $2{,}000$ samples with $n = 10^4$ the median of $L_n$ was $192$, and the standard deviation was $4.0$. With $M = 192$, @eq:tcd-increasing gives an interval of the length $125.6$ that contains $L_n$ with a probability of at least $0.95$.
 :::
 
 ::: check chk:tcd-certificate

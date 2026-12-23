@@ -37,7 +37,7 @@ Prove @lem:tcd-exponent.
 
 1. For a fixed $r$ find the $\lambda \in [0, 1]$ for which $-\lambda \log r + \frac14 (1 - \lambda)^2$ is least.
 2. Prove @eq:tcd-exponent for $r \le e^{-1/2}$.
-3. Let $r = e^{-y}$ with $0 \le y \le \frac12$. Show that the claim is $h(y) \ge 0$ for $h(y) = \log(2 - e^{-y}) - y + y^2$, and that $h(0) = h'(0) = 0$ and $h'' \ge 0$.
+3. Let $r = e^{-y}$ with $0 \le y \le \frac12$. Show that the claim is $g(y) \ge 0$ for $g(y) = \log(2 - e^{-y}) - y + y^2$, and that $g(0) = g'(0) = 0$ and $g'' \ge 0$.
 :::
 
 ::: exercise exr:tcd-mean {level=2}
@@ -66,16 +66,16 @@ Prove @lem:tcd-measurable. Let $x^{(k)} \to x$ in $S$ with $d_T(x^{(k)}, A) \le 
 Prove @lem:tcd-squares.
 
 1. Let $D$ be a right triangle with the hypotenuse from $P$ to $Q$, and let $p \in D$. Show that $\lvert P - p \rvert^2 + \lvert p - Q \rvert^2 \le \lvert P - Q \rvert^2$.
-2. Let $D$ be a right triangle with two equal sides and the hypotenuse from $P$ to $Q$ of length $h$. Show that for finitely many points of $D$ there is a path from $P$ to $Q$ through all of them for which the sum of the squares of the steps is at most $h^2$. Hint: cut $D$ by the altitude from the right angle at $R$ into two triangles, join a path from $P$ to $R$ and a path from $R$ to $Q$, and leave out $R$.
+2. Let $D$ be a right triangle with two equal sides and the hypotenuse from $P$ to $Q$ of length $c$. Show that for finitely many points of $D$ there is a path from $P$ to $Q$ through all of them for which the sum of the squares of the steps is at most $c^2$. Hint: cut $D$ by the altitude from the right angle at $R$ into two triangles, join a path from $P$ to $R$ and a path from $R$ to $Q$, and leave out $R$.
 3. Cut the square by a diagonal and prove the lemma.
 :::
 
 ::: exercise exr:tcd-bins {level=3}
-A bin holds a total weight of $1$. Let $B(x)$ be the least number of bins that hold $n$ items with the weights $x_1, \ldots, x_n \in [0, b]$, where $0 < b \le 1$.
+A bin holds a total weight of $1$. Let $B(x)$ be the least number of bins for $n$ items with the weights $x_1, \ldots, x_n \in [0, b]$, where $0 < b \le 1$.
 
 1. Show that items with the total weight $w$ fit into at most $2w + 1$ bins.
 2. Show that $B(x) \le B(y) + 1 + 2 \sum_i x_i \mathbf{1}_{x_i \ne y_i}$ for all $x, y \in [0, b]^n$.
-3. Let $X_1, \ldots, X_n$ be independent with values in $[0, b]$, and let $M$ be a median of $B(X)$. Show that $\mathbb{P}(\lvert B(X) - M \rvert \ge 1 + t) \le 4 e^{-t^2/(16b^2n)}$ for $t > 0$.
+3. Let $X_1, \ldots, X_n$ be independent in $[0, b]$, and let $M$ be a median of $B(X)$. Show that $\mathbb{P}(\lvert B(X) - M \rvert \ge 1 + t) \le 4 e^{-t^2/(16b^2n)}$ for $t > 0$.
 :::
 
 ::: exercise exr:tcd-tour-mean {level=3}
@@ -94,27 +94,27 @@ Where does the lower tail of @thm:tcd-convex use the convexity?
 :::
 
 ::: exercise exr:tcd-banach {level=3}
-Let $N = \lVert \sum \varepsilon_i v_i \rVert$ and $\sigma > 0$ be as in @cor:tcd-banach.
+Let $Z = \lVert \sum \varepsilon_i v_i \rVert$ and $\sigma > 0$ be as in @cor:tcd-banach.
 
 1. Show that $\sigma$ is finite, and that $g(x) = \lVert \sum x_i v_i \rVert$ has the Lipschitz constant $\sigma$ on $[-1, 1]^n$. Prove @cor:tcd-banach.
 2. Show that $g$ has no smaller Lipschitz constant.
-3. Show that $\mathbb{E}N^2 - (\mathbb{E}N)^2 \le 64\sigma^2$.
+3. Show that $\mathbb{E}Z^2 - (\mathbb{E}Z)^2 \le 64\sigma^2$.
 :::
 
 ::: exercise exr:tcd-constant {level=3}
-Let $\kappa > \frac14$. Show that $\mathbb{P}(A) \, \mathbb{E} \, e^{\kappa d_T(X, A)^2} \le 1$ is false for some product and some set $A$. We may take $\kappa < \frac12$, because the left side grows with $\kappa$.
+Let $\kappa > \frac14$. Show that $\mathbb{P}(A) \, \mathbb{E} \, e^{\kappa d_T(X, A)^2} \le 1$ is false for some product and some set $A$. The left side grows with $\kappa$, so let $\kappa < \frac12$.
 
-Choose $p \in (0, 1)$ with $\kappa' = \kappa(1 - p) > \frac14$. Let $X_1, \ldots, X_n$ be independent and $1$ with the probability $p$, and $0$ otherwise. Let $s_n = \sqrt{np(1-p)}$ and $a, b > 0$, and let $A$ be the set of the points of $\{0, 1\}^n$ with at most $np - as_n$ ones.
+Choose $p \in (0, 1)$ with $\kappa' = \kappa(1 - p) > \frac14$. Let $X_1, \ldots, X_n$ be independent bits that are $1$ with the probability $p$. Let $s_n = \sqrt{np(1-p)}$ and $a, b > 0$, and let $A$ be the set of the points of $\{0, 1\}^n$ with at most $np - as_n$ ones.
 
-1. Let $x$ have at least $np + bs_n$ ones. Show with @eq:tcd-levels that $d_T(x, A)^2 \ge \frac{(a + b)^2s_n^2}{np + bs_n}$.
+1. Let $n$ be large, and let $x$ have at least $np + bs_n$ ones. Show with @eq:tcd-levels that $d_T(x, A)^2 \ge \frac{(a + b)^2s_n^2}{np + bs_n}$.
 2. Show that $\liminf_{n \to \infty} \mathbb{P}(A) \, \mathbb{E} \, e^{\kappa d_T(X, A)^2} \ge \Phi(-a) \, \Phi(-b) \, e^{\kappa'(a + b)^2}$.
 3. Take $b = \frac{2\kappa'a}{1 - 2\kappa'}$ and let $a \to \infty$.
 :::
 
 ::: exercise exr:tcd-passage {level=4 source=kesten1993}
-Number the edges between neighbors of the lattice $\mathbb{Z}^d$, $d \ge 2$, and give the edge $k$ a random time $X_k \in [0, 1]$, independently. The time of a path is the sum of the times of its edges. Let $T_n$ be the infimum of the times of the paths from $0$ to the point $(n, 0, \ldots, 0)$. This is the first passage time, and the method is from [@talagrand1995].
+Number the edges between neighbors of the lattice $\mathbb{Z}^d$, $d \ge 2$, and give the edge $k$ a random time $X_k \in [0, 1]$, independently. The time of a path is the sum of the times of its edges. The first passage time $T_n$ is the infimum of the times of the paths from $0$ to $(n, 0, \ldots, 0)$. The method is from [@talagrand1995].
 
-1. Suppose that $X_k \ge \delta > 0$ for all $k$. Show that a path with the least time exists, and that it has at most $n/\delta$ edges. So $T_n$ depends only on finitely many edges.
+1. Let $X_k \ge \delta > 0$ for all $k$. Show that a path with the least time exists, and that it has at most $n/\delta$ edges. So $T_n$ depends only on finitely many edges.
 2. Let $\pi(x)$ be a path with the least time for the values $x$. Show that $-T_n$ satisfies @eq:tcd-weights with $\alpha_k(x) = 1$ for $k \in \pi(x)$ and $0$ otherwise. Prove $\mathbb{P}(\lvert T_n - M \rvert \ge t) \le 4e^{-\delta t^2/(4n)}$ for a median $M$ and $t \ge 0$.
 :::
 
@@ -143,6 +143,6 @@ example {n : ℕ} {β : Type*} [DecidableEq β] (x y : Fin n → β) (α : Fin n
 
 ## Talk about it
 
-- **Teach a classmate.** Explain the convex distance as a game: one player sets the prices of the coordinates, and the other one chooses a point of $A$. Play it for @ex:tcd-two-points.
-- **Discuss.** Which hypotheses of @thm:tcd-tour hold for the daily tour of a delivery service?
-- **Project.** Choose a function of $n$ random inputs, such as the length of a longest common subsequence. Find weights as in @eq:tcd-weights, and compare with a simulation.
+- **Teach a classmate.** Explain the convex distance as a game: one player sets the prices, and the other one chooses a point of $A$. Play it for @ex:tcd-two-points.
+- **Discuss.** Which hypotheses of @thm:tcd-tour hold for a delivery service?
+- **Project.** Find weights as in @eq:tcd-weights for the length of a longest common subsequence, and compare the bound with a simulation.

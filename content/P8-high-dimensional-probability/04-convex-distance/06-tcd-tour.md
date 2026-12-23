@@ -6,13 +6,13 @@ A drone visits $N$ random places in a square town and returns to its start. How 
 
 A tour of the points $x_1, \ldots, x_N$ of $[0, 1]^2$ visits the points in some cyclic order $i_1, i_2, \ldots, i_N, i_1$. Its steps are the distances $\lvert x_{i_{k+1}} - x_{i_k} \rvert$, and its length is their sum. Let $T(x)$ be the least length of a tour. For $N = 1$ it is $0$, and for $N = 2$ it is twice the distance of the points.
 
-Which weights certify that $T(x)$ is large? We need a bound for the sum of their squares, so we want a tour in which the sum of the squares of the steps is bounded for all $N$. This is plausible, because $N$ steps of the order $1/\sqrt N$ have a bounded sum of squares.
+Which weights certify that $T(x)$ is large? We need a bound for the sum of their squares, so we want a tour in which the sum of the squares of the steps is bounded for all $N$.
 
 ::: lemma lem:tcd-squares (A tour with small steps) {lean="none: a recursion on triangles in the plane, not in Mathlib"}
 All points $x_1, \ldots, x_N \in [0, 1]^2$, with $N \ge 1$, have a tour in which the sum of the squares of the steps is at most $4$.
 :::
 
-The proof cuts the square into right triangles again and again. In a right triangle one can go from one end of the hypotenuse to the other through all points, such that the sum of the squares is at most the square of the hypotenuse. This is the theorem of Pythagoras, used once for each cut. @exr:tcd-squares has the steps. The constant $4$ is the best possible: two opposite corners of the square have the only tour with two steps $\sqrt2$.
+Cut the square by a diagonal into two right triangles. In each of them one can go from one end of the hypotenuse to the other through all the points in it, such that the sum of the squares is at most the square of the hypotenuse. @exr:tcd-squares has the steps. The constant $4$ is the best possible: two opposite corners of the square have the only tour with two steps $\sqrt2$.
 
 ::: theorem thm:tcd-tour (The length of the shortest tour) {lean="none: rests on thm:tcd-weights"}
 Let $X_1, \ldots, X_N$ be independent random points of $[0, 1]^2$, with any laws, and let $M$ be a median of $T(X)$. Then for each $t \ge 0$
@@ -33,7 +33,7 @@ Let $J$ be nonempty. Start with a tour of $y$ that has the length $T(y)$. It vis
 Now visit the points of $x$ in the order in which the walk reaches them for the first time, and leave out all other stops. By the triangle inequality this tour of $x$ is not longer than the walk.
 :::
 
-In this proof the weights change with $x$. If one point moves, the tour can change by a constant. So bounded differences give only a window of the order $\sqrt N$, and this is the order of the length itself.
+If one point moves, the tour can change by a constant. So bounded differences give only a window of the order $\sqrt N$, and this is the order of the length itself.
 
 ::: proposition prop:tcd-tour-mean (The order of the length) {lean="none: a computation with a nearest neighbor"}
 Every $x \in ([0, 1]^2)^N$ has $T(x) \le 2\sqrt N$. If the $X_i$ are independent and uniform and $N \ge 2$, then $\mathbb{E} \, T(X) \ge \frac12 \sqrt N$.
@@ -45,7 +45,7 @@ The upper bound is @lem:tcd-squares with the Cauchy-Schwarz inequality. For the 
 Left: a tour of $200$ random points, found by local search, with the length $10.77$. Right: the lengths of the tours that the same search finds for $40$ random sets with $N = 25$, $50$, $100$ and $200$ points (dots), and the bounds $\frac12 \sqrt N$ and $2 \sqrt N$ of @prop:tcd-tour-mean (dashed).
 :::
 
-The search need not find the shortest tour, so the lengths in @fig:tcd-tour are upper bounds for $T(X)$. In the samples their standard deviation is between $0.24$ and $0.35$ for each $N$, while their median grows from $4.28$ to $11.02$.
+The search need not find the shortest tour, so these lengths are upper bounds.
 
 Jillian Beardwood, John Halton and John Hammersley proved more about the size. For independent uniform points $T(X)/\sqrt N$ converges to a constant with probability $1$ [@beardwood1959]. No formula for the constant is known.
 

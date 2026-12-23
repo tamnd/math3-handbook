@@ -74,9 +74,9 @@ By @ex:tcd-one-point, $d_T(X, A)^2 = d_H(X, y)$ is a sum of $n$ independent bits
 ::: solution exr:tcd-exponent
 1. The derivative in $\lambda$ is $-\log r - \frac12(1 - \lambda)$, and the second derivative is $\frac12 > 0$. The derivative is $0$ for $\lambda = 1 + 2\log r$. This is in $[0, 1]$ exactly for $r \ge e^{-1/2}$. For $r < e^{-1/2}$ the derivative is positive on $[0, 1]$, so $\lambda = 0$ is the best choice.
 2. For $\lambda = 0$ the left side of @eq:tcd-exponent is $e^{1/4} < 1.285$. The right side is at least $2 - e^{-1/2} > 1.39$.
-3. With $\lambda = 1 - 2y$ the logarithm of the left side is $\lambda y + \frac14 (2y)^2 = y - 2y^2 + y^2 = y - y^2$. So the claim is $y - y^2 \le \log(2 - e^{-y})$, which is $h(y) \ge 0$. Put $w = e^{-y} \in (0, 1]$. Then
-$$ h'(y) = \frac w{2 - w} - 1 + 2y , \qquad h''(y) = 2 - \frac{2w}{(2 - w)^2} . $$
-So $h(0) = 0$ and $h'(0) = 0$. Since $w \le 1 \le (2 - w)^2$, we have $h'' \ge 0$. So $h' \ge 0$ and $h \ge 0$ for $y \ge 0$.
+3. With $\lambda = 1 - 2y$ the logarithm of the left side is $\lambda y + \frac14 (2y)^2 = y - 2y^2 + y^2 = y - y^2$. So the claim is $y - y^2 \le \log(2 - e^{-y})$, which is $g(y) \ge 0$. Put $w = e^{-y} \in (0, 1]$. Then
+$$ g'(y) = \frac w{2 - w} - 1 + 2y , \qquad g''(y) = 2 - \frac{2w}{(2 - w)^2} . $$
+So $g(0) = 0$ and $g'(0) = 0$. Since $w \le 1 \le (2 - w)^2$, we have $g'' \ge 0$. So $g' \ge 0$ and $g \ge 0$ for $y \ge 0$.
 :::
 
 ::: solution exr:tcd-mean
@@ -100,7 +100,7 @@ The sum is $a + \frac2a = 2.355 + 0.849 < 3.21$.
 ::: solution exr:tcd-squares
 1. For $p = P$ or $p = Q$ there is equality. For another $p$ the angle at $p$ in the triangle with the corners $P$, $p$ and $Q$ is at least $90$ degrees, because $D$ is inside the disc with the diameter from $P$ to $Q$. So $\langle P - p, Q - p \rangle \le 0$, and
 $$ \lvert P - Q \rvert^2 = \lvert P - p \rvert^2 + \lvert p - Q \rvert^2 - 2 \langle P - p, Q - p \rangle \ge \lvert P - p \rvert^2 + \lvert p - Q \rvert^2 . $$
-2. If $D$ has no points, take the step from $P$ to $Q$. If all points are at one place $p$, use part 1. In all other cases cut $D$ by the altitude from $R$. The two parts are again right triangles with two equal sides. Their hypotenuses, from $P$ to $R$ and from $R$ to $Q$, have the length $h/\sqrt2$. Give the points on the cut to the first part. After finitely many cuts each triangle is so small that all its points are at one place, so we can use the claim for the two parts. The two paths together have the sum at most $\frac{h^2}2 + \frac{h^2}2 = h^2$.
+2. If $D$ has no points, take the step from $P$ to $Q$. If all points are at one place $p$, use part 1. In all other cases cut $D$ by the altitude from $R$. The two parts are again right triangles with two equal sides. Their hypotenuses, from $P$ to $R$ and from $R$ to $Q$, have the length $c/\sqrt2$. Give the points on the cut to the first part. After finitely many cuts each triangle is so small that all its points are at one place, so we can use the claim for the two parts. The two paths together have the sum at most $\frac{c^2}2 + \frac{c^2}2 = c^2$.
 
    Now leave out the stop at $R$. Let $p$ be the stop before $R$ and $q$ the stop after it. They are in $D$, so $\langle p - R, q - R \rangle \ge 0$, because the angle of $D$ at $R$ is $90$ degrees. So $\lvert p - q \rvert^2 \le \lvert p - R \rvert^2 + \lvert R - q \rvert^2$, and the sum does not grow.
 3. Cut the square by the diagonal from $P = (0, 0)$ to $Q = (1, 1)$. Both triangles have the hypotenuse $\sqrt2$. Part 2 gives a path from $P$ to $Q$ through the points of the first triangle and a path from $Q$ to $P$ through the other points. Together they have the sum at most $2 + 2 = 4$. Leave out the stops $P$ and $Q$ as in part 2, since the angles of the square are $90$ degrees. For $N \ge 2$ this is a tour of the points. For $N = 1$ the only step has the length $0$.
@@ -135,7 +135,7 @@ $$ g(x) - g(y) \le \Big\lVert \sum (x_i - y_i)v_i \Big\rVert = \sum (x_i - y_i)\
    The function $g$ is convex by the triangle inequality. The rescaled form of @thm:tcd-convex with $\ell = 2$ and $L = \sigma$ gives @cor:tcd-banach.
 2. Let $\lVert \varphi \rVert \le 1$ and $w = (\varphi(v_1), \ldots, \varphi(v_n)) \ne 0$. For a small $c > 0$ the point $x = cw$ is in $[-1, 1]^n$, and $g(x) - g(0) \ge \varphi\big( \sum x_iv_i \big) = c \lvert w \rvert^2 = \lvert w \rvert \lvert x \rvert$. So no Lipschitz constant is below $\lvert w \rvert$, and the supremum of $\lvert w \rvert$ is $\sigma$.
 3. The mean is the best constant in the square mean, so
-$$ \mathbb{E}N^2 - (\mathbb{E}N)^2 \le \mathbb{E}(N - M)^2 = \int_0^\infty 2t \, \mathbb{P}(\lvert N - M \rvert \ge t) \, dt \le \int_0^\infty 8t \, e^{-t^2/(16\sigma^2)} \, dt = 64\sigma^2 . $$
+$$ \mathbb{E}Z^2 - (\mathbb{E}Z)^2 \le \mathbb{E}(Z - M)^2 = \int_0^\infty 2t \, \mathbb{P}(\lvert Z - M \rvert \ge t) \, dt \le \int_0^\infty 8t \, e^{-t^2/(16\sigma^2)} \, dt = 64\sigma^2 . $$
 :::
 
 ::: solution exr:tcd-constant
@@ -148,7 +148,7 @@ It is positive for $\frac14 < \kappa' < \frac12$ and grows like $a^2$, so the lo
 
 ::: solution exr:tcd-passage
 1. The straight path has $n$ edges, so $T_n \le n$. A path with more than $n/\delta$ edges has a time above $n$. So only paths with at most $n/\delta$ edges matter. These are finitely many paths, and the least time is attained by one of them. All their edges are in a finite box.
-2. Take $S$ as the product of the intervals $[\delta, 1]$ over the edges of this box. The function $T_n$ is continuous there, as a minimum of finitely many sums. Let $x, y \in S$. The time of the path $\pi(x)$ for the values $y$ is at most $T_n(x) + \sum_{k \in \pi(x)} \mathbf{1}_{x_k \ne y_k}$, because a time is at most $1$. So $T_n(y) \le T_n(x) + \sum_k \alpha_k(x) \mathbf{1}_{x_k \ne y_k}$, and this is @eq:tcd-weights for $f = -T_n$. Here $\lvert \alpha(x) \rvert^2$ is the number of the edges of $\pi(x)$, so $\sigma^2 = \frac n\delta$. Now use @thm:tcd-weights and add the tails.
+2. Take $S$ as the product of the intervals $[\delta, 1]$ over the edges of this box. The function $T_n$ is continuous there, as a minimum of finitely many sums. Let $x, y \in S$. The time of the path $\pi(x)$ for the values $y$ is at most $T_n(x) + \sum_{k \in \pi(x)} \mathbf{1}_{x_k \ne y_k}$, because a time is at most $1$. So $T_n(y) \le T_n(x) + \sum_k \alpha_k(x) \mathbf{1}_{x_k \ne y_k}$, and this is @eq:tcd-weights for $f = -T_n$. The path $\pi(x)$ uses no edge twice, because leaving out a loop would save at least $\delta$. So $\lvert \alpha(x) \rvert^2$ is the number of the edges of $\pi(x)$, so $\sigma^2 = \frac n\delta$. Now use @thm:tcd-weights and add the tails.
 
 Without the hypothesis $X_k \ge \delta$ one needs a bound for the number of the edges of the best path. Harry Kesten has such bounds, and he bounded the fluctuations of $T_n$ by a martingale [@kesten1993].
 :::

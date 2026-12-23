@@ -15,7 +15,7 @@ $$ \frac{\min_{u \in U} \langle v, u \rangle}{\lvert v \rvert} \le d_T(x, A) \le
 The upper bound is @prop:tcd-hull. The coordinates of $v$ are not negative, so $\alpha = v/\lvert v \rvert$ is allowed in @eq:tcd-convex-distance. It gives the lower bound.
 :::
 
-If the two bounds are equal, $v$ is the nearest point. If they are not, some $u \in U$ has $\langle v, u \rangle < \lvert v \rvert^2$, and a move in the direction of $u$ makes $v$ shorter. The next method takes the weight for this move from the vector that points most away from $0$.
+If the two bounds are equal, $v$ is the nearest point.
 
 ::: algorithm alg:tcd-least-norm (The least norm in a convex hull)
 Input: vectors $u_1, \ldots, u_N$ with no negative coordinates, and a tolerance $\tau > 0$.
@@ -27,60 +27,13 @@ Input: vectors $u_1, \ldots, u_N$ with no negative coordinates, and a tolerance 
 5. Put $s = \min\big( w_q, \langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2 \big)$. Move the weight $s$ from $u_q$ to $u_p$, so $v$ becomes $v + s(u_p - u_q)$. Go to step 2.
 :::
 
-```go file=examples/P8/convexdist/convexdist.go region=leastnorm
-// LeastNorm returns numbers lower <= d <= upper with upper - lower <= tol,
-// where d is the least length of a point in the convex hull of us. The vectors
-// us are not empty and have no negative entries, and tol > 0.
-func LeastNorm(us [][]float64, tol float64) (lower, upper float64) {
-    w := make([]float64, len(us)) // the weights of the point v
-    first := 0
-    for j := range us {
-        if Dot(us[j], us[j]) < Dot(us[first], us[first]) {
-            first = j
-        }
-    }
-    w[first] = 1
-    v := slices.Clone(us[first])
-    for {
-        up := math.Sqrt(Dot(v, v))
-        if up <= tol {
-            return 0, up
-        }
-        lo, hi := 0, first
-        g := make([]float64, len(us))
-        for j := range us {
-            g[j] = Dot(v, us[j])
-            if g[j] < g[lo] {
-                lo = j
-            }
-            if w[j] > 0 && (w[hi] == 0 || g[j] > g[hi]) {
-                hi = j
-            }
-        }
-        if up-g[lo]/up <= tol {
-            return g[lo] / up, up
-        }
-        q := 0.0
-        for i := range v {
-            q += (us[hi][i] - us[lo][i]) * (us[hi][i] - us[lo][i])
-        }
-        s := min(w[hi], (g[hi]-g[lo])/q)
-        w[hi] -= s
-        w[lo] += s
-        for i := range v {
-            v[i] += s * (us[lo][i] - us[hi][i])
-        }
-    }
-}
-```
+The function `LeastNorm` in `examples/P8/convexdist/convexdist.go` is this algorithm, and `Distance` applies it to the patterns of a point and a set.
 
-The function `Distance` applies this to the patterns of a point $x$ and a set $A$.
-
-*Why it works.* The returned bounds are right by @prop:tcd-certify. In step 5 we have $\langle v, u_q \rangle \ge \lvert v \rvert^2 > \langle v, u_p \rangle$, because $\lvert v \rvert^2$ is an average of the values $\langle v, u_j \rangle$ with positive weights. The number $\langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2$ is the $s$ for which $v + s(u_p - u_q)$ is shortest. So each step makes $v$ shorter. The points $v$ converge to the nearest point, so the loop ends for each $\tau > 0$ [@mitchell1974].
+*Why it works.* The returned bounds are right by @prop:tcd-certify. In step 5 we have $\langle v, u_q \rangle \ge \lvert v \rvert^2 > \langle v, u_p \rangle$, because $\lvert v \rvert^2$ is an average of the values $\langle v, u_j \rangle$ with positive weights. So $\lvert v + s(u_p - u_q) \rvert$ decreases in $s$ from $0$ to $\langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2$, and each step makes $v$ shorter. The points $v$ converge to the nearest point, so the loop ends for each $\tau > 0$ [@mitchell1974].
 
 For @ex:tcd-two-points one step is enough. The start is $v = (0, 0, 1)$, with $u_p = (1, 1, 0)$ and $u_q = v$. Then $s = \min(1, \frac13)$, and the new point is $(\frac13, \frac13, \frac23)$. Both bounds are now $\sqrt{2/3}$.
 
-The tests also compute the left side of @eq:tcd-talagrand for each of the $255$ nonempty subsets of $\{0, 1\}^3$ and three laws of the bits. All values are at most $1$, and the largest value is $1$, for the whole cube.
+The tests check @eq:tcd-talagrand for all $255$ nonempty subsets of $\{0, 1\}^3$ and three laws of the bits.
 
 ::: check chk:tcd-computing
 1. What does the algorithm return if $x \in A$?

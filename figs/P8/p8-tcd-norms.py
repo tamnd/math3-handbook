@@ -37,7 +37,7 @@ assert NORM[200].min() > 26.9 and NORM[200].max() < 28.8
 assert math.isclose(4 * math.exp(-8.4**2 / 16), 0.05, abs_tol=2e-3)
 
 ALT = ("Four histograms of operator norms, for n = 25, 50, 100 and 200. Each is a narrow bell of about the same width, "
-       "with nearly all values within 1 of the median. The medians 9.19, 13.43, 19.39 and 27.79 are marked.")
+       "with all values within 2 of the median. The medians 9.19, 13.43, 19.39 and 27.79 are marked.")
 
 
 @figure("p8-tcd-norms", size=(FULL, 1.5), panels=4, share=False, aspect="auto", alt=ALT)

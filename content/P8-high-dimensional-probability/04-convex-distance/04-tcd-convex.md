@@ -2,7 +2,7 @@
 title: Convex functions
 ---
 
-Let $K$ be a convex set in the cube $[0, 1]^n$, and let $x$ be a point of the cube. If $x$ is far from $K$ in the Euclidean distance, it is also far in the convex distance. @fig:tcd-convex shows that the convex distance can be much larger. This connects @thm:tcd-talagrand with geometry.
+Let $K$ be a convex set in the cube $[0, 1]^n$, and let $x$ be a point of the cube. If $x$ is far from $K$ in the Euclidean distance, it is also far in the convex distance, which can be much larger (@fig:tcd-convex).
 
 ::: lemma lem:tcd-convex-set (The Euclidean distance to a convex set) {lean="none: it uses the convex distance"}
 Let $K \subseteq [0, 1]^n$ be nonempty and convex, and let $x \in [0, 1]^n$. Then $d(x, K) \le d_T(x, K)$ for the Euclidean distance $d$.
@@ -25,8 +25,6 @@ $$ \mathbb{P}\big( \lvert f(X) - Mf \rvert \ge t \big) \le 4e^{-t^2/4} . $$ {#eq
 
 There is no hypothesis about the laws of the $X_i$. They can be discrete, and they can be different.
 
-The proof applies @cor:tcd-borel to a set where $f$ is small, which is convex, and a set where $f$ is large. Two choices of the level give the two tails.
-
 ::: proof
 Let $a \in \mathbb{R}$ and $t > 0$. Put $A = \{ x : f(x) \le a \}$ and $D = \{ x : f(x) \ge a + t \}$. We show that
 $$ \mathbb{P}\big( f(X) \le a \big) \, \mathbb{P}\big( f(X) \ge a + t \big) \le e^{-t^2/4} . $$ {#eq:tcd-two-levels}
@@ -48,10 +46,10 @@ $$ \mathbb{P}\big( \big\lvert \lVert R \rVert - M \big\rvert \ge t \big) \le 4e^
 The norm is a convex function of the $mn$ entries, by the triangle inequality. For two matrices $R$ and $R'$ we have $\big\lvert \lVert R \rVert - \lVert R' \rVert \big\rvert \le \lVert R - R' \rVert$. This is at most the root of the sum of the squares of the entries of $R - R'$ (@thm:norm-sigma), which is the Euclidean distance. So the norm is $1$-Lipschitz, and we use @thm:tcd-convex with $\ell = 2$ and $L = 1$.
 :::
 
-The bound contains neither $m$ nor $n$. The norm itself grows: each row has the length $\sqrt n$ if the entries are signs, so $\lVert R \rVert \ge \sqrt n$.
+The bound contains neither $m$ nor $n$. The norm itself grows: for random signs $\lVert R \rVert \ge \sqrt n$, because each row has the length $\sqrt n$.
 
 ::: example ex:tcd-signs (The matrices of the opening)
-For $m = n = 200$ and random signs, $1{,}000$ runs gave the median $27.79$ and the standard deviation $0.31$. The bound @eq:tcd-matrix-norm is below $0.05$ for $t = 8.4$. So it is far from sharp here, but it has the right form: the window does not grow with $n$. @fig:tcd-norms shows four sizes.
+For $m = n = 200$ and random signs the bound @eq:tcd-matrix-norm is below $0.05$ for $t = 8.4$. The standard deviation in @fig:tcd-norms is $0.31$, so the bound is far from sharp here.
 :::
 
 ## Sums of vectors with random signs
@@ -61,10 +59,10 @@ $$ \sigma^2 = \sup \Big\{ \sum_{i=1}^n \varphi(v_i)^2 : \varphi \in E^*, \ \lVer
 It is the supremum of the variances of the real variables $\varphi\big( \sum \varepsilon_i v_i \big)$ with $\lVert \varphi \rVert \le 1$.
 
 ::: corollary cor:tcd-banach (A random sum in a normed space) {lean="none: rests on thm:tcd-convex"}
-Let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, let $\sigma > 0$, and let $M$ be a median of $N = \big\lVert \sum \varepsilon_i v_i \big\rVert$. Then $\mathbb{P}(\lvert N - M \rvert \ge t) \le 4e^{-t^2/(16\sigma^2)}$ for each $t \ge 0$.
+Let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, let $\sigma > 0$, and let $M$ be a median of $Z = \big\lVert \sum \varepsilon_i v_i \big\rVert$. Then $\mathbb{P}(\lvert Z - M \rvert \ge t) \le 4e^{-t^2/(16\sigma^2)}$ for each $t \ge 0$.
 :::
 
-The function $x \mapsto \lVert \sum x_i v_i \rVert$ is convex, and @exr:tcd-banach shows that $\sigma$ is its least Lipschitz constant. For the matrix with random signs the $v_i$ are the $mn$ matrices with a single entry $1$. There $\sigma = 1$, while $M \ge \sqrt n$.
+The function $x \mapsto \lVert \sum x_i v_i \rVert$ is convex, and @exr:tcd-banach shows that $\sigma$ is its least Lipschitz constant. For the matrix with random signs the $v_i$ are the $mn$ matrices with a single entry $1$. There $\sigma = 1$, because the norm is $1$-Lipschitz, and no smaller constant works: a matrix with one entry $1$ and zeros elsewhere has the norm $1$. But $M \ge \sqrt n$.
 
 ::: check chk:tcd-convex
 1. Let $f$ be concave and $1$-Lipschitz on $[0, 1]^n$. Does @eq:tcd-convex hold for $f$?
