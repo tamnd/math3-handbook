@@ -28,7 +28,7 @@ For each $\varepsilon > 0$ there is a number $q$ such that @alg:rmvl-tester has 
 ::: proof
 The first part is clear, since the test rejects only when it sees a triangle.
 
-Let $\delta$ be the number of @thm:rmvl-triangle-removal for $\varepsilon$, let $s = \lceil \frac{1}{5 \delta} \rceil$ and $q = 3s$. Let $G$ have $n$ vertices and be $\varepsilon$-far from triangle-free. Then the deletion of $\varepsilon n^2$ edges does not make $G$ triangle-free, so $G$ has more than $\delta n^3$ triangles. Three independent random vertices form a triangle with probability more than $\frac{6 \delta n^3}{n^3} = 6 \delta$, since each triangle has 6 orders. Divide the $q$ vertices into $s$ groups of three. The groups are independent. So the probability that no group is a triangle is at most $(1 - 6 \delta)^s \le e^{-6 \delta s} \le e^{-6/5} < \frac{1}{3}$.
+Let $\delta$ be the number of @thm:rmvl-triangle-removal for $\varepsilon$, let $s = \lceil \frac{1}{5 \delta} \rceil$ and $q = 3s$. Let $G$ have $n$ vertices and be $\varepsilon$-far from triangle-free. Then no deletion of at most $\varepsilon n^2$ edges makes $G$ triangle-free, so $G$ has more than $\delta n^3$ triangles. Three independent random vertices form a triangle with probability more than $\frac{6 \delta n^3}{n^3} = 6 \delta$, since each triangle has 6 orders. Divide the $q$ vertices into $s$ groups of three. The groups are independent. So the probability that no group is a triangle is at most $(1 - 6 \delta)^s \le e^{-6 \delta s} \le e^{-6/5} < \frac{1}{3}$.
 :::
 
 The hard part is not the test. It is the fact that a graph that needs many deletions has many triangles.
