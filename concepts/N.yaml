@@ -12159,7 +12159,7 @@
 - id: pointwise-ergodic-theorem
   term:
     en: pointwise ergodic theorem
-    vi: định lý ergodic theo điểm
+    vi: định lý ergodic từng điểm
   forms:
     en: [Birkhoff's ergodic theorem, pointwise ergodic theorems]
     vi: [định lý ergodic của Birkhoff]
