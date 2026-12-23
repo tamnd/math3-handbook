@@ -2,7 +2,7 @@
 title: The simple compact groups
 ---
 
-A semisimple root system is a union of irreducible parts. So the classification has two steps: list the simple parts, and then divide products of them by finite central subgroups. This section makes the list.
+The root system of a semisimple group is a union of irreducible parts. So the classification has two steps: list the simple parts, and then divide products of them by finite central subgroups. This section makes the list.
 
 ::: definition def:ccls-simple (Simple compact Lie group)
 A **simple compact Lie group** is a compact connected Lie group whose Lie algebra is not abelian and has no ideals except $0$ and itself.

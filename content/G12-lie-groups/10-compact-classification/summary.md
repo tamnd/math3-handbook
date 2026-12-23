@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- Four connected groups have the Lie algebra $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ (@prop:ccls-four-groups).
+- Up to isomorphism, four connected groups have the Lie algebra $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ (@prop:ccls-four-groups).
 - A compact connected group is $(A \times \widetilde S)/\Gamma$ with a torus $A$, a compact simply connected $\widetilde S$ and a finite central $\Gamma$ (@thm:ccls-structure). The compactness of $\widetilde S$ is @thm:ccls-weyl-finite.
 - $\pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee$ (@thm:ccls-fundamental-group), and $Z(G) \cong \operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$ (@thm:ccls-center).
 - An isomorphism of root systems gives an isomorphism of the Lie algebras (@thm:ccls-isomorphism). Each semisimple complex Lie algebra has a compact real form (@thm:ccls-compact-form).
