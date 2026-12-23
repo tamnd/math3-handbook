@@ -5,7 +5,7 @@ title: Covariance of a bounded vector
 Many vectors have no good sub-Gaussian norm. The scaled basis vector $\sqrt n \, e_J$ of @ex:rvd-basis is isotropic, but its $K$ grows with $n$. For such vectors we replace the tails of the projections by a bound for the length. The trace of $\Sigma$ is $\mathbb{E} \lvert X \rvert^2$, and $r(\Sigma) = \operatorname{tr} \Sigma / \lVert \Sigma \rVert$ is the effective rank from @eq:mci-effective-rank.
 
 ::: theorem thm:aps-covariance-general (Covariance of a bounded vector) {lean="none: not in Mathlib"}
-Let $\Sigma \ne 0$, and suppose that $\lvert X \rvert^2 \le K^2 \, \mathbb{E} \lvert X \rvert^2$ almost surely for a number $K$. Then with $r = r(\Sigma) \le n$
+Let $\Sigma \ne 0$, and suppose that $\lvert X \rvert^2 \le K^2 \, \mathbb{E} \lvert X \rvert^2$ almost surely for a number $K > 0$. Then with $r = r(\Sigma) \le n$
 $$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le \Big( \sqrt{\frac{2 K^2 r \log(2n)}{N}} + \frac{K^2 r \log(2n)}{3N} \Big) \lVert \Sigma \rVert . $$ {#eq:aps-covariance-general}
 :::
 

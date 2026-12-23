@@ -5828,6 +5828,9 @@ symbols:
     meaning: the determinantal divisor Delta_k(A), a gcd of the k by k minors of a matrix A over a principal ideal domain
     concept: smith-normal-form
     volume: A4
+    local:
+      - scope: P8/11-applications
+        meaning: 'the largest distance of two points of a set T with the same measurements, as \Delta_A(T)'
   # F3 Set Theory, Chapter 4
   - latex: '\operatorname{pred}_{.}(.)'
     meaning: the set of the predecessors of x under a relation R

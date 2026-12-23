@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:aps-covariance
 1. The number $\log 9$ comes from the $9^n$ points of the net. A factor $2$ of the constant $8$ comes from the passage from the net to the sphere.
-2. A random sign has the $\psi_2$ norm $1/\sqrt{\log 2}$, and $X$ is isotropic. So @prop:rvd-product gives $K = \frac{4}{\sqrt{3 \log 2}} \le 2.78$.
+2. A random sign has the $\psi_2$ norm $1/\sqrt{\log 2}$, and $X$ is isotropic. So the proof of @prop:rvd-product gives $K = \frac{4}{\sqrt{3 \log 2}} \le 2.78$.
 3. Use $X$ in the place of $Z$. Then $\mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^2 (\sqrt{n/N} + n/N)$, with no factor $\lVert \Sigma \rVert$. So the error is not measured against $\Sigma$.
 :::
 

@@ -12,7 +12,7 @@ Gordon stated his escape theorem in 1988 [@gordon1988]. Rudelson and Vershynin u
 
 ## Where it goes
 
-Chapter 12 proves @thm:aps-effective-rank and extends the isometry to random matrices on any set. C6 uses the recovery theorems for images and signals. P9 finds the limit law of all eigenvalues of $\Sigma_N$ when $n/N$ tends to a number.
+Chapter 12 proves @thm:aps-effective-rank and extends the isometry to random matrices on any set. C6 uses the recovery theorems for images and signals. P15 estimates covariance matrices and sparse vectors from noisy data, and C26 computes with random sketches of large matrices. P9 finds the limit law of all eigenvalues of $\Sigma_N$ when $n/N$ tends to a number.
 
 ## Other books
 

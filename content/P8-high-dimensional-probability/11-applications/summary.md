@@ -7,7 +7,7 @@ title: Summary
 - The first principal component is found up to the error of $\Sigma_N$ divided by the gap (@prop:aps-components).
 - The effective rank replaces the dimension if the spread is in few directions (@thm:aps-effective-rank).
 - A vector is recovered exactly when the kernel of $A$ meets its descent cone only in $0$ (@prop:aps-kernel). For a Gaussian $A$ a little more than $w(T)^2$ measurements are enough (@thm:aps-escape-recovery).
-- For $s$-sparse vectors $w(T)^2$ is about $2s \log(n/s)$ (@lem:aps-descent-width), and for matrices of rank $r$ it is at most $3r(n_1 + n_2 - r)$ (@prop:aps-low-rank).
+- For $s$-sparse vectors $w(T)^2$ is at most about $2s \log(n/s)$ (@lem:aps-descent-width), and for matrices of rank $r$ it is at most $3r(n_1 + n_2 - r)$ (@prop:aps-low-rank).
 - A random matrix with about $s \log(en/s)$ rows, up to a constant, almost keeps the length of all $s$-sparse vectors (@thm:aps-isometry). Then one matrix recovers all of them (@thm:aps-isometry-recovery).
 - A random section of codimension $m$ of a bounded set has a mean diameter of the order $w(T)/\sqrt m$ at most (@thm:aps-section), and this bounds the error with noise (@cor:aps-noise).
 

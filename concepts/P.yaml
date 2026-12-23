@@ -4328,7 +4328,7 @@
     en: [descent cones]
     vi: []
   home: P8/11-applications/05-aps-recovery
-  prerequisites: [convex-function]
+  prerequisites: [convex-function, norm]
 - id: statistical-dimension
   term:
     en: statistical dimension
@@ -4337,4 +4337,4 @@
     en: [statistical dimensions]
     vi: []
   home: P8/11-applications/08-aps-low-rank
-  prerequisites: [descent-cone, orthogonal-projection]
+  prerequisites: [descent-cone, orthogonal-projection, gaussian-random-vector]

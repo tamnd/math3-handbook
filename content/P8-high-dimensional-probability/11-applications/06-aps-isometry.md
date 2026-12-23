@@ -13,7 +13,7 @@ hold with a probability of at least $1 - 2e^{-c \delta^2 m/K^4}$.
 :::
 
 ::: proof
-Let $J$ be a set of $s$ coordinates and $A_J$ the matrix of the columns of $A$ with an index in $J$. The rows of $A_J$ are independent and isotropic in $\mathbb{R}^s$. By @prop:rvd-product their $\psi_2$ norms are at most $\frac{4}{\sqrt3} K$. So @cor:rmn-isometry for $A_J$ needs
+Let $J$ be a set of $s$ coordinates and $A_J$ the matrix of the columns of $A$ with an index in $J$. The rows of $A_J$ are independent and isotropic in $\mathbb{R}^s$. By the proof of @prop:rvd-product their $\psi_2$ norms are at most $\frac{4}{\sqrt3} K$. So @cor:rmn-isometry for $A_J$ needs
 $$ m \ge 144 \Big( \frac{4K}{\sqrt3} \Big)^4 \frac{(\sqrt s + t)^2}{\delta^2} = \frac{4096 K^4 (\sqrt s + t)^2}{\delta^2} . $$
 Put $t^2 = \delta^2 m/(16384 K^4)$, and let $C = 32768$ in @eq:aps-isometry-m. Then $t^2 \ge 2s \log(en/s) \ge 2s$. By $(\sqrt s + t)^2 \le 2s + 2t^2 \le 3t^2$ the condition on $m$ holds. So @eq:aps-isometry fails for some $x$ with a support in $J$ with a probability of at most $2e^{-t^2}$.
 

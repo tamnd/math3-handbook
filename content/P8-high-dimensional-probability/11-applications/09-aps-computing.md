@@ -16,7 +16,7 @@ and the second one is the orthogonal projection on the solutions of $Az = b$. If
 7. | replace $z$ by $z + y - x$
 :::
 
-The point $x$ is sparse, and $y$ solves $Ay = b$. When the two agree, the point is a solution of the program. The next bound says this with an error, so the stopping rule is safe.
+The point $x$ has many zero coordinates in most steps, and $y$ solves $Ay = b$. When the two agree, the point is a solution of the program. The next bound says this with an error, so the stopping rule is safe.
 
 ::: proposition prop:aps-stopping (The stopping rule) {lean="none: not in Mathlib"}
 Let $x$ and $y$ be the points of one step of @alg:aps-l1, and let $d = \lvert y - x \rvert$. For each $u$ with $Au = b$

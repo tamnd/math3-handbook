@@ -32,7 +32,7 @@ print("errors", ERROR)
 assert ERROR[0] > ERROR[1] > ERROR[2]
 
 ALT = ("Three panels with dots, a dashed ellipse that rises to the right, and a solid ellipse. (a) With five dots the "
-       "solid ellipse has a different size or direction. (b) With 20 dots the two are closer. (c) With 200 dots they "
+       "solid ellipse is much thinner and longer. (b) With 20 dots the two are closer. (c) With 200 dots they "
        "nearly agree.")
 
 

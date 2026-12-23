@@ -22,7 +22,7 @@ $$ V = \Big\{ \frac{h}{\lvert h \rvert} : h \in T - T, \ \lvert h \rvert \ge \rh
 This is a closed subset of the unit sphere. If $h$ is as in $V$, then $h/\lvert h \rvert$ is $\frac{\rho}{\lvert h \rvert} \cdot \frac h\rho$ with a factor in $(0, 1]$. Since $0 \in T - T$, this is a point of the convex hull of $\frac1\rho (T - T)$. So by @prop:gcp-width, if $V$ is not empty,
 $$ w(V) \le \frac{w(T - T)}\rho = \frac{2w}\rho = \frac{a_m}2 . $$
 
-*Escape.* By @thm:gcp-escape $\ker A \cap V = \emptyset$ with a probability of at least $1 - e^{-a_m^2/8}$. Then no $h \in T - T$ with $\lvert h \rvert \ge \rho$ has $Ah = 0$, so $\Delta_A(T) \le \rho$. Otherwise we use $\Delta_A(T) \le \Delta(T) \le \sqrt{2\pi} \, w$. So
+*Escape.* By @thm:gcp-escape $\ker A \cap V = \emptyset$ with a probability of at least $1 - e^{-a_m^2/8}$. Then no $h \in T - T$ with $\lvert h \rvert \ge \rho$ has $Ah = 0$, so $\Delta_A(T) \le \rho$. Otherwise we use the diameter $\Delta(T)$ of $T$. By part 4 of @prop:gcp-width $\Delta_A(T) \le \Delta(T) \le \sqrt{2\pi} \, w$. So
 $$ \mathbb{E} \Delta_A(T) \le \frac{4w}{a_m} + \sqrt{2\pi} \, w \, e^{-a_m^2/8} \le \frac{7.05 \, w}{a_m} , $$
 because $e^{-u} \le (2eu)^{-1/2}$ for $u > 0$. Finally $a_m \ge \sqrt{2m/\pi}$, since $\lvert g \rvert \ge \frac1{\sqrt m} \sum_{i \le m} \lvert g_i \rvert$.
 :::
@@ -37,7 +37,7 @@ For $m \le n$ the kernel is almost surely a random subspace of the dimension $n 
 The ball $\lVert x \rVert_1 \le 1$ has the diameter $2$ and by @prop:gcp-width-table a width of at most $\sqrt{2 \log(2n)}$. So the largest section by a random subspace of codimension $m$ has a mean diameter of at most $9 \sqrt{2 \log(2n)/m}$. With $m = n/2$ this is of the order $\sqrt{\log(n)/n}$. The ball contains a Euclidean ball of radius $1/\sqrt n$, so half of the dimensions already remove all long directions up to a logarithm.
 :::
 
-So a point $x \in T$ is known from $b = Ax$ up to an error with the mean $C w(T)/\sqrt m$. Any point $z \in T$ with $Az = b$ is an estimate. An error in $b$ adds one term.
+So a point $x \in T$ is known from $b = Ax$ up to an error with a mean of at most $C w(T)/\sqrt m$. Any point $z \in T$ with $Az = b$ is an estimate. An error in $b$ adds one term.
 
 ::: corollary cor:aps-noise (Recovery with noise) {lean="none: rests on thm:gcp-escape"}
 Let $T$ and $A$ be as in @thm:aps-section and $\eta \ge 0$. With a probability of at least $1 - e^{-m/13}$ the matrix $A$ has this property: for all $x, z \in T$ and $b \in \mathbb{R}^m$ with $\lvert Ax - b \rvert \le \eta \sqrt m$ and $\lvert Az - b \rvert \le \eta \sqrt m$

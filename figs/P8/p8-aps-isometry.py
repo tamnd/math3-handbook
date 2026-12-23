@@ -34,7 +34,7 @@ ALT = ("Three lines above and three lines below a dotted horizontal line at the 
 
 @figure("p8-aps-isometry", size=(0.75 * FULL, 1.9), aspect="auto", alt=ALT)
 def isometry(c):
-    c.axes(20, 400, 0, 2, xlabel="m", ylabel="", xticks=[100, 200, 300, 400], yticks=[0.5, 1, 1.5, 2], origin=(20, 0),
+    c.axes(20, 400, 0, 2, xlabel="m", ylabel="", xticks=[100, 200, 300, 400], yticks=[0.5, 1, 1.5], origin=(20, 0),
            over=0.03, zero="")
     c.segment((20, 1), (400, 1), color="ink", width=0.7, dash="dotted")
     for s, dash in ((1, "solid"), (2, "dashed"), (3, "dotted")):
