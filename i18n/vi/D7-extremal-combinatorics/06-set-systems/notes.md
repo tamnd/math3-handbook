@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D7-extremal-combinatorics/06-set-systems/notes.md
-source_hash: "c4391beb"
+source_hash: "dd905a31"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bài báo của P. Erdős, Chao Ko và R. Rado xuất hiện năm 1961 [@ekr1961
 
 ## Đi tiếp từ đây
 
-Chương 7 nghiên cứu các hoa hướng dương, và dùng chúng cho các họ trong đó hai thành viên bất kỳ có ít nhất $t$ phần tử chung. Chương 8 dùng không gian vectơ và đa thức để chặn các họ mà giao của các thành viên có những kích thước cho trước. Việc nghiên cứu các họ tập hợp với một thứ tự, tức quan hệ bao hàm, là một phần của lý thuyết về các tập sắp thứ tự, được trình bày trong D2. Các tập bị tách hoàn toàn là một khái niệm cơ bản của lý thuyết học. Theo lý thuyết này, một lớp hàm có thể học được từ các ví dụ nếu chiều của nó theo nghĩa của @sec:sset-traces là hữu hạn.
+Chương 7 nghiên cứu các hoa hướng dương, và dùng chúng cho các họ trong đó hai thành viên bất kỳ có ít nhất $t$ phần tử chung. Chương 8 dùng không gian vectơ và đa thức để chặn các họ mà giao của các thành viên có những kích thước cho trước. Việc nghiên cứu các họ tập hợp với một thứ tự, tức quan hệ bao hàm, là một phần của lý thuyết về các tập sắp thứ tự, được trình bày trong D2. Các tập bị tách hoàn toàn là một khái niệm cơ bản của xác suất và của lý thuyết học. Chương 9 của P8 cho một chứng minh khác của bổ đề của Sauer và Shelah, và dùng nó cho các luật số lớn đều. Trong lý thuyết học, một lớp hàm có thể học được từ các ví dụ nếu số chiều của nó theo nghĩa của @sec:sset-traces là hữu hạn.
 
 ## Sách khác
 

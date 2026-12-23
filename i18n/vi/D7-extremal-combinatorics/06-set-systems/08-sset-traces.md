@@ -1,7 +1,7 @@
 ---
 title: "Vết và các cạnh của hình lập phương"
 source: content/D7-extremal-combinatorics/06-set-systems/08-sset-traces.md
-source_hash: "35bc91cc"
+source_hash: "d8b7c5c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các phép dịch $S_{ij}$ bảo toàn kích thước của mỗi thành viên. 
 *Vết* của một họ $\mathcal{F}$ trên một tập $T$ là họ $\{ F \cap T : F \in \mathcal{F} \}$. Nó cho biết bạn nhìn thấy bao nhiêu phần của $\mathcal{F}$ qua cửa sổ $T$.
 
 ::: definition def:sset-shattered (Tập bị tách hoàn toàn)
-Một họ $\mathcal{F}$ *tách hoàn toàn* một tập hữu hạn $T$ nếu vết của nó trên $T$ gồm tất cả $2^{\lvert T \rvert}$ tập con của $T$. Khi đó $T$ là một **tập bị tách hoàn toàn** bởi $\mathcal{F}$.
+Một họ $\mathcal{F}$ *tách hoàn toàn* một tập hữu hạn $T$ nếu vết của nó trên $T$ gồm tất cả $2^{\lvert T \rvert}$ tập con của $T$. Khi đó $T$ là một *tập bị tách hoàn toàn* bởi $\mathcal{F}$.
 :::
 
 Mọi họ khác rỗng đều tách hoàn toàn $\emptyset$. Nếu $\mathcal{F}$ tách hoàn toàn $T$, thì nó tách hoàn toàn mỗi tập con của $T$. Một họ có ít hơn $2^d$ thành viên không tách hoàn toàn tập $d$ phần tử nào. Cần bao nhiêu thành viên để buộc có một tập bị tách hoàn toàn với kích thước này?
@@ -52,7 +52,7 @@ Gọi $\mathcal{D}$ là họ cuối cùng của các phép dịch xuống. Nó c
 Tổng trong @eq:sset-sauer là số tập con của $[n]$ có ít hơn $d$ phần tử. Vậy một trong các tập bị tách hoàn toàn có ít nhất $d$ phần tử, và các tập con $d$ phần tử của nó cũng bị tách hoàn toàn. Họ gồm mọi tập có ít hơn $d$ phần tử không tách hoàn toàn tập $T$ nào có $d$ phần tử, vì $T$ không thuộc vết trên $T$. Vậy cận này không thể nhỏ hơn.
 :::
 
-Đây là **bổ đề Sauer-Shelah**. Kích thước lớn nhất của một tập bị tách hoàn toàn được gọi là *chiều Vapnik-Chervonenkis* của họ.
+Đây là bổ đề của Sauer và Shelah. Kích thước lớn nhất của một tập bị tách hoàn toàn được gọi là *số chiều Vapnik-Chervonenkis* của họ.
 
 ::: example ex:sset-twelve (Mười hai tập con của một tập có bốn phần tử)
 Lấy 12 tập con bất kỳ của $[4]$. Vì $1 + 4 = 5 < 12$, có một cặp bị tách hoàn toàn. Vì $1 + 4 + 6 = 11 < 12$, có một bộ ba bị tách hoàn toàn: ba phần tử sao cho cả 8 tập con đều xuất hiện trong vết. Với 11 tập con, điều này có thể không đúng, chẳng hạn với họ gồm mọi tập có không quá hai phần tử. Một họ có ít hơn 16 tập thì không tách hoàn toàn $[4]$.
