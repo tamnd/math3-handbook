@@ -60,9 +60,9 @@ We prove parts 1 and 2 together by induction on $\alpha$. For $\alpha = 0$ there
 :::
 
 ::: example ex:gchl-two-reals (Two reals, two formulas)
-Let $E$ be the set of the even numbers. Over $L_\omega$ it is defined by this formula: "$x_0$ is a natural number, and there is a set $s \subseteq x_0 + 1$ with $0 \in s$ and $x_0 \in s$ such that for each $k < x_0$ exactly one of $k$ and $k + 1$ is in $s$." It needs no parameter, and $E \in L_{\omega + 1}$. The set $E$ is not in $L_\omega$, since it is infinite. So the order of construction of $E$ is $\omega$.
+Let $E$ be the set of the even numbers. Call a set $s \subseteq n + 1$ a *ladder* for $n$ if $0 \in s$, $n \in s$, and for each $k < n$ exactly one of $k$ and $k + 1$ is in $s$. Over $L_\omega$ the set $E$ is defined by this formula: "$x_0$ is a natural number, and there is a ladder for $x_0$". It needs no parameter, and $E \in L_{\omega + 1}$. The set $E$ is not in $L_\omega$, since it is infinite. So the order of construction of $E$ is $\omega$.
 
-The second real is $\mathrm{Tr}$. Its formula speaks about $L_{\omega + 1}$: "$x_0$ is the code of a sentence of arithmetic, and there is a set $T$ of codes that obeys the clauses of truth for the subformulas of $x_0$ and contains $x_0$" (@prop:cstr-arithmetical). The order of construction of $\mathrm{Tr}$ is $\omega + 1$. So $E <_{\mathbf{L}} \mathrm{Tr}$, and we did not have to look at the formulas.
+The second real is $\mathrm{Tr}$. Its formula speaks about $L_{\omega + 1}$ (@prop:cstr-arithmetical). It says that $x_0$ is the code of a sentence of arithmetic, and that some set $T$ of codes contains $x_0$. This set $T$ must obey the clauses of truth for the subformulas of $x_0$. The order of construction of $\mathrm{Tr}$ is $\omega + 1$. So $E <_{\mathbf{L}} \mathrm{Tr}$, and we did not have to look at the formulas.
 
 Now compare $E$ with the set $O$ of the odd numbers. Both are new in $L_{\omega + 1}$. The formula for $E$ above is *some* formula for $E$, and the definition asks for the *first* one. The formula above is only an upper bound for $\varphi_E$. To find out which of $E$ and $O$ comes first we would have to test all codes below the two bounds. The order is completely fixed, and in most cases nobody knows the answer.
 :::

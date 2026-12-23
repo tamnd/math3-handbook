@@ -8,7 +8,7 @@ For the cardinals $\kappa \ge \omega_1$ the old proof works, since $A \subseteq 
 
 ## Condensation with a parameter
 
-Let $\sigma(z)$ be the following formula with one free variable $z$: the conjunction of a finite list of axioms of ZF without the power set axiom, and "each set is in $L_\alpha[z]$ for some ordinal $\alpha$". The list is chosen as for $\sigma$ in @eq:cstr-sigma, now for the function $\alpha \mapsto L_\alpha[z]$. This function is absolute for transitive classes that contain $z$, by the proof of @thm:cstr-l-of-a. So we get two facts with the proofs of Section 2.6.
+Let $\sigma(z)$ be the following formula with one free variable $z$. It is the conjunction of a finite list of axioms of ZF without the power set axiom, and of "each set is in $L_\alpha[z]$ for some ordinal $\alpha$". The list is chosen as for $\sigma$ in @eq:cstr-sigma, now for the function $\alpha \mapsto L_\alpha[z]$. This function is absolute for transitive classes that contain $z$, by the proof of @thm:cstr-l-of-a. So we get two facts with the proofs of Section 2.6.
 
 1. If $M$ is a transitive set, $z \in M$, and $\sigma(z)$ is true in $M$, then $M = L_\delta[z]$ for the limit ordinal $\delta = M \cap \mathbf{Ord}$.
 2. If $\mathbf{V} = \mathbf{L}[A]$ for a set $A$ of ordinals, then for each ordinal $\alpha$ there is a limit ordinal $\delta > \alpha$ with $A \in L_\delta[A]$ such that $\sigma(A)$ is true in $L_\delta[A]$. This is the reflection of @lem:cstr-reflection for the stages $L_\alpha[A]$.

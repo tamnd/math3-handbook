@@ -152,7 +152,7 @@ So $K$ is dense. In the same way, a successor of the root on the left of the one
 
 ## Diamond gives a Suslin tree
 
-We build a tree in $\omega_1$ steps. Its levels must be countable, and each antichain must stay countable for ever. There are $2^{\aleph_1}$ possible antichains. If we find one at a limit step $\alpha$ and it is maximal so far, we can *seal* it: we choose the nodes of the level $\alpha$ so that each of them is above an element of the antichain. Then every later node is above an element too, and nothing can be added to the antichain any more. The principle $\Diamond$ tells us at each step which antichain we should seal. @fig:gchl-seal shows one such step.
+We build a tree in $\omega_1$ steps. Its levels must be countable, and each antichain must stay countable for ever. There are $2^{\aleph_1}$ possible antichains. If we find one at a limit step $\alpha$ and it is maximal so far, we can *seal* it. To do this, we choose the nodes of the level $\alpha$ so that each of them is above an element of the antichain. Then every later node is above an element too, and nothing can be added to the antichain any more. The principle $\Diamond$ tells us at each step which antichain we should seal. @fig:gchl-seal shows one such step.
 
 ::: figure fig:gchl-seal {fig=f9-gchl-seal width=0.95}
 The limit step $\alpha$. The guess $A_\alpha$ is a maximal antichain of the tree below $\alpha$ (rings). For each node $x$ we choose a branch through $x$ that contains a ring, and we put a new node on top of it. All later nodes are above the level $\alpha$, so they are above a ring.
