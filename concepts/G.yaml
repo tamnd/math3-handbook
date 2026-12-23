@@ -9762,3 +9762,130 @@
   home: G12/03-closed-subgroups/08-gsub-polar
   prerequisites: [lie-group, polar-decomposition]
   mathlib: none
+- id: invertible-sheaf
+  term:
+    en: invertible sheaf
+    vi: bó khả nghịch
+  forms:
+    en: [invertible sheaf, invertible sheaves]
+    vi: [bó khả nghịch, các bó khả nghịch]
+  home: G13/09-line-bundles-and-divisors/02-lbd-picard
+  prerequisites: [locally-free-sheaf, algebraic-line-bundle]
+  mathlib: none
+- id: picard-group-of-scheme
+  term:
+    en: Picard group of a scheme
+    vi: nhóm Picard của một lược đồ
+  forms:
+    en: [Picard group of a scheme, Picard groups of schemes]
+    vi: [nhóm Picard của một lược đồ, các nhóm Picard của các lược đồ]
+  home: G13/09-line-bundles-and-divisors/02-lbd-picard
+  prerequisites: [invertible-sheaf, sheaf-hom, picard-group-variety]
+  mathlib: none
+- id: prime-divisor-scheme
+  term:
+    en: prime divisor on a scheme
+    vi: ước nguyên tố trên một lược đồ
+  forms:
+    en: [prime divisor on a scheme, prime divisors on a scheme]
+    vi: [ước nguyên tố trên một lược đồ, các ước nguyên tố trên một lược đồ]
+  home: G13/09-line-bundles-and-divisors/04-lbd-weil
+  prerequisites: [normal-scheme, codimension-in-scheme, discrete-valuation-ring]
+  mathlib: none
+- id: weil-divisor
+  term:
+    en: Weil divisor
+    vi: ước Weil
+  forms:
+    en: [Weil divisor, Weil divisors]
+    vi: [ước Weil, các ước Weil]
+  home: G13/09-line-bundles-and-divisors/04-lbd-weil
+  prerequisites: [prime-divisor-scheme]
+  mathlib: AlgebraicGeometry.AlgebraicCycle.IsWeilDivisor
+- id: weil-divisor-class-group
+  term:
+    en: Weil divisor class group
+    vi: nhóm lớp ước Weil
+  forms:
+    en: [Weil divisor class group, Weil divisor class groups]
+    vi: [nhóm lớp ước Weil, các nhóm lớp ước Weil]
+  home: G13/09-line-bundles-and-divisors/04-lbd-weil
+  prerequisites: [weil-divisor, principal-divisor, function-field-of-scheme]
+  mathlib: none
+- id: cartier-divisor
+  term:
+    en: Cartier divisor
+    vi: ước Cartier
+  forms:
+    en: [Cartier divisor, Cartier divisors]
+    vi: [ước Cartier, các ước Cartier]
+  home: G13/09-line-bundles-and-divisors/05-lbd-cartier
+  prerequisites: [integral-scheme, function-field-of-scheme, constant-sheaf]
+  mathlib: none
+- id: sheaf-of-divisor
+  term:
+    en: sheaf of a Cartier divisor
+    vi: bó của một ước Cartier
+  forms:
+    en: [sheaf of a Cartier divisor, sheaves of Cartier divisors]
+    vi: [bó của một ước Cartier, các bó của các ước Cartier]
+  home: G13/09-line-bundles-and-divisors/05-lbd-cartier
+  prerequisites: [cartier-divisor, invertible-sheaf]
+  mathlib: none
+- id: effective-cartier-divisor
+  term:
+    en: effective Cartier divisor
+    vi: ước Cartier hữu hiệu
+  forms:
+    en: [effective Cartier divisor, effective Cartier divisors]
+    vi: [ước Cartier hữu hiệu, các ước Cartier hữu hiệu]
+  home: G13/09-line-bundles-and-divisors/05-lbd-cartier
+  prerequisites: [cartier-divisor, sheaf-of-ideals, invertible-sheaf]
+  mathlib: none
+- id: locally-factorial-scheme
+  term:
+    en: locally factorial scheme
+    vi: lược đồ phân tích duy nhất địa phương
+  forms:
+    en: [locally factorial scheme, locally factorial schemes]
+    vi: [lược đồ phân tích duy nhất địa phương, các lược đồ phân tích duy nhất địa phương]
+  home: G13/09-line-bundles-and-divisors/06-lbd-factorial
+  prerequisites: [unique-factorization-domain, weil-divisor, cartier-divisor]
+  mathlib: none
+- id: linear-system-scheme
+  term:
+    en: linear system on a scheme
+    vi: hệ tuyến tính trên một lược đồ
+  forms:
+    en: [linear system on a scheme, linear systems on a scheme]
+    vi: [hệ tuyến tính trên một lược đồ, các hệ tuyến tính trên một lược đồ]
+  home: G13/09-line-bundles-and-divisors/07-lbd-maps
+  prerequisites: [invertible-sheaf, linear-system-divisors, base-point-linear-system]
+  mathlib: none
+- id: very-ample-sheaf
+  term:
+    en: very ample invertible sheaf
+    vi: bó khả nghịch rất dồi dào
+  forms:
+    en: [very ample invertible sheaf, very ample invertible sheaves]
+    vi: [bó khả nghịch rất dồi dào, các bó khả nghịch rất dồi dào]
+  home: G13/09-line-bundles-and-divisors/08-lbd-ample
+  prerequisites: [invertible-sheaf, immersion-of-schemes, twisting-sheaf]
+  mathlib: none
+- id: ample-sheaf
+  term:
+    en: ample invertible sheaf
+    vi: bó khả nghịch dồi dào
+  forms:
+    en: [ample invertible sheaf, ample invertible sheaves]
+    vi: [bó khả nghịch dồi dào, các bó khả nghịch dồi dào]
+  home: G13/09-line-bundles-and-divisors/08-lbd-ample
+  prerequisites: [invertible-sheaf, coherent-sheaf, globally-generated-sheaf]
+  mathlib: none
+- id: universal-property-blow-up
+  term:
+    en: universal property of the blow-up
+    vi: tính chất phổ dụng của phép nổ
+  home: G13/09-line-bundles-and-divisors/09-lbd-blow-up
+  prerequisites: [blow-up-of-subscheme, effective-cartier-divisor]
+  mathlib: none

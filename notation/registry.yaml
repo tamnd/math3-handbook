@@ -1814,6 +1814,8 @@ symbols:
         meaning: two divisors on a curve are linearly equivalent, D - E is the divisor of a function
       - scope: T3
         meaning: f is asymptotic to g, the quotient f(x)/g(x) tends to 1 as x tends to infinity
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: linear equivalence of divisors, the difference of the two divisors is principal
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -2260,6 +2262,8 @@ symbols:
         meaning: the degree of a divisor, the sum of its coefficients, or of a holomorphic map or a polynomial
       - scope: G7/07-bezout-theorem
         meaning: the degree of a projective variety X, as deg X
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the degree of a divisor on a curve, the sum of its coefficients times the degrees of the residue fields
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -4235,6 +4239,8 @@ symbols:
         meaning: the Hardy function of a character, a real function with the absolute value of L(1/2 + it, \chi), as Z(t, \chi)
       - scope: G12
         meaning: 'the center of a group G, the elements that commute with every element'
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the zero scheme of a section s of an invertible sheaf
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -6784,6 +6790,8 @@ symbols:
         meaning: 'the logarithm of q(|t| + 2)'
       - scope: N16
         meaning: the transfer operator of a map of an interval
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: an invertible sheaf on a scheme
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7315,6 +7323,9 @@ symbols:
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
     volume: F6
+    local:
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the canonical section of the sheaf of an effective Cartier divisor D
   - latex: '\mathsf{Set}'
     meaning: the category of sets and functions
     concept: category
@@ -9968,6 +9979,9 @@ symbols:
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
     volume: G5
+    local:
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the constant sheaf of the function field of an integral scheme
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -10130,10 +10144,16 @@ symbols:
     meaning: the group of the divisors on a compact Riemann surface X
     concept: divisor-on-riemann-surface
     volume: G6
+    local:
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the group of the Weil divisors on a scheme X
   - latex: '\operatorname{div} .'
     meaning: the divisor of a nonzero meromorphic function, differential or section of a line bundle, the sum of its orders times the points
     concept: principal-divisor
     volume: G6
+    local:
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the divisor of a rational function f, the sum of its orders times the prime divisors
   - latex: '\operatorname{Cl}(.)'
     meaning: the divisor class group of a compact Riemann surface X, the divisors modulo the principal divisors; Cl^0(X) is the part of degree 0
     concept: divisor-class-group
@@ -10147,6 +10167,8 @@ symbols:
         meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
       - scope: G7/08-divisors-riemann-roch
         meaning: the group of the classes of divisors on a smooth projective curve C; Cl^0(C) is the part of degree 0
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the class group of a Noetherian integral normal scheme X, the Weil divisors modulo the principal divisors
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -11829,6 +11851,8 @@ symbols:
     local:
       - scope: G13
         meaning: the ring of the sections of the structure sheaf of a ringed space X over an open set U
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the sheaf of a Cartier divisor D, the submodule of the constant sheaf of the function field that the inverses of the local equations generate
   - latex: '\mathcal{O}_{X,p}'
     meaning: the local ring of the functions that are regular near the point p of a variety X
     concept: regular-function-variety
@@ -12232,10 +12256,15 @@ symbols:
     local:
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the twisting sheaf on projective space over any ring'
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the twisting sheaf on projective space, or the sheaf p^*O(a) \otimes q^*O(b) on a product of projective spaces, as O(a, b)
   - latex: '\operatorname{Pic}(.)'
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
     volume: G7
+    local:
+      - scope: G13/09-line-bundles-and-divisors
+        meaning: the group of the invertible sheaves on a scheme X up to isomorphism, with the tensor product
   - latex: '\mathcal{G}'
     meaning: 'a sheaf of abelian groups on a space'
     volume: A10
@@ -13197,3 +13226,21 @@ symbols:
     meaning: the sum of the coefficients a_n over n < x with half of the term at x
     concept: perron-formula
     volume: T3
+  # G13 Schemes, Chapter 9
+  - latex: '\mathcal{L}^\vee'
+    meaning: the dual of an invertible sheaf
+    volume: G13
+  - latex: 'v_Y(.)'
+    meaning: the order of a rational function f along the prime divisor Y
+    concept: prime-divisor-scheme
+    volume: G13
+  - latex: '[D]'
+    meaning: the Weil divisor of a Cartier divisor D
+    concept: weil-divisor
+    volume: G13
+  - latex: '(s_0 : \dots : s_n)'
+    meaning: the morphism to projective space that sections of an invertible sheaf give
+    volume: G13
+  - latex: '\mathcal{I}\mathcal{O}_T'
+    meaning: the ideal sheaf of the inverse image of a closed subscheme under a morphism from T
+    volume: G13

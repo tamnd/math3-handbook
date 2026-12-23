@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G13-schemes/06-separated-and-proper/notes.md
-source_hash: "6a9fef76"
+source_hash: "0b045304"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Grothendieck nói về các cấu xạ chứ không chỉ về các đa tạp. �
 
 ## Đi tiếp từ đây
 
-Chương 7 dựng các lược đồ xạ ảnh trên một cơ sở, và tất cả chúng đều là riêng. Chương 9 dùng các hằng số của @prop:vlc-constants và các lược đồ tách với các phủ afin của chúng. Trong Chương 12, các đường cong chuẩn tắc và các trường hàm của chúng trở thành hai cách nhìn về một đối tượng, nhờ @thm:vlc-extend và @exr:vlc-curves-isomorphic. Các vành định giá và định lý về quan hệ trội hơn nằm trong Chương 10 của A7. Phía tôpô là Mục 5.6 của G1. Các đa tạp của chương này nằm trong các Mục 3.5, 12.4 và 12.5 của G7.
+Chương 7 dựng các lược đồ xạ ảnh trên một cơ sở, và tất cả chúng đều là riêng. Chương 9 dùng các hằng số của @prop:vlc-constants và các lược đồ tách với các phủ afin của chúng. Theo @thm:vlc-extend, một đường cong chuẩn tắc và riêng trên $k$ được xác định bởi trường hàm của nó (@exr:vlc-curves-isomorphic). Các vành định giá và định lý về quan hệ trội hơn nằm trong Chương 10 của A7. Phía tôpô là Mục 5.6 của G1. Các đa tạp của chương này nằm trong các Mục 3.5, 12.4 và 12.5 của G7.
 
 Trong Mathlib [@mathlib2026], các tính chất là `AlgebraicGeometry.IsSeparated`, `UniversallyClosed` và `IsProper`. Một biểu đồ định giá là một `ValuativeCommSq`, và `ValuativeCriterion` nói rằng mỗi biểu đồ có đúng một phép nâng. Hai định lý là `IsSeparated.eq_valuativeCriterion` và `IsProper.eq_valuativeCriterion`. Trong thư viện, @prop:vlc-agree có tên `ext_of_isDominant_of_isSeparated`. Ngoài ra, @lem:vlc-spread là một trường hợp của `spread_out_of_isGermInjective'`, và @exr:vlc-quasi-finite là một trường hợp của `IsFinite.iff_isProper_and_locallyQuasiFinite`. Ta không tìm thấy @thm:vlc-extend trong thư viện này.
 

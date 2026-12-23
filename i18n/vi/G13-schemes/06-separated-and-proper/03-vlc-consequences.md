@@ -1,7 +1,7 @@
 ---
 title: "Tính tách cho ta điều gì"
 source: content/G13-schemes/06-separated-and-proper/03-vlc-consequences.md
-source_hash: "e497287a"
+source_hash: "dbaccf9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Chọn một phủ của $X$ gồm các tập mở afin, trong đó có $U$ và 
 
 Vậy một lược đồ tựa compact tách $X$ có một phủ hữu hạn gồm các tập mở afin $U_i$ với các giao afin. Khi đó các hàm trên $X$ là hạt nhân trong dãy khớp
 $$ 0 \to \Gamma(X, \mathcal{O}_X) \to \prod_i \mathcal{O}_X(U_i) \to \prod_{i < j} \mathcal{O}_X(U_i \cap U_j) , \qquad (a_i) \mapsto (a_i - a_j) $$ {#eq:vlc-sections}
-gồm hữu hạn môđun trên các vành mà ta đã biết. Ta dùng điều này trong @sec:vlc-proper, và Chương 12 kéo dài dãy này sang bên phải.
+gồm hữu hạn môđun trên các vành mà ta đã biết. Ta dùng điều này trong @sec:vlc-proper. Thêm các hạng tử ở bên phải thì ta đi đến đối đồng điều của các bó (A10).
 
 Cơ sở phải là afin. Mặt phẳng có hai gốc tách trên chính nó qua cấu xạ đồng nhất, và hai mặt phẳng afin của nó cắt nhau theo một lược đồ không afin.
 
