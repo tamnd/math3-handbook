@@ -160,8 +160,8 @@ theorem sum_zero {n : ℕ} (v : Fin (n + 1) → (Fin n → ZMod 2)) :
     simp at this
   obtain ⟨g, hg, i, hi⟩ := Fintype.not_linearIndependent_iff.mp h
   refine ⟨univ.filter (fun j => g j ≠ 0), ⟨i, by simp [hi]⟩, ?_⟩
-  rw [sum_filter, ← hg]
-  refine sum_congr rfl fun j _ => ?_
+  rw [sum_filter]
+  refine Eq.trans (sum_congr rfl fun j _ => ?_) hg
   have two : ∀ x : ZMod 2, x = 0 ∨ x = 1 := by decide
   rcases two (g j) with hj | hj <;> simp [hj]
 
