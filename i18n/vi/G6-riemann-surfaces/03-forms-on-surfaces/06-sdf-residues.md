@@ -1,7 +1,7 @@
 ---
 title: "Thặng dư"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/06-sdf-residues.md
-source_hash: "ffe31b23"
+source_hash: "c9484c16"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
 Ta dùng cùng định nghĩa này khi $p$ là một điểm bất thường cốt yếu.
 :::
 
-::: proposition prop:sdf-residue-chart (Thặng dư không phụ thuộc vào bản đồ)
+::: proposition prop:sdf-residue-chart (Thặng dư không phụ thuộc vào bản đồ) {lean="none: Mathlib không có quy tắc đổi các hệ số Laurent dưới một phép đổi tọa độ chỉnh hình"}
 Với mỗi $\rho > 0$ đủ nhỏ, $\operatorname{Res}_p \omega = \frac{1}{2 \pi i} \int_{|z| = \rho} \omega$, trong đó đường tròn được đi ngược chiều kim đồng hồ. Số $\operatorname{Res}_p \omega$ là như nhau với mọi bản đồ có tâm tại $p$.
 :::
 
@@ -31,7 +31,7 @@ $$ \operatorname{Res}_p \frac{df}{f} = \operatorname{ord}_p f . $$ {#eq:sdf-resi
 
 ## Định lý thặng dư
 
-::: theorem thm:sdf-residue-theorem (Định lý thặng dư trên một mặt compact)
+::: theorem thm:sdf-residue-theorem (Định lý thặng dư trên một mặt compact) {lean="none: Mathlib không có tích phân các dạng trên một mặt compact và không có định lý Stokes trên đa tạp"}
 Cho $X$ là một mặt Riemann compact, $S \subset X$ là một tập hữu hạn, và $\omega$ là một vi phân chỉnh hình trên $X \setminus S$. Khi đó
 $$ \sum_{p \in S} \operatorname{Res}_p \omega = 0 . $$ {#eq:sdf-residue-theorem}
 Nói riêng, tổng các thặng dư của một vi phân phân hình trên $X$ bằng $0$.
@@ -56,7 +56,7 @@ $$ \int_{\partial D} \omega = 2 \pi i \sum_{p \in D} \operatorname{Res}_p \omega
 
 *Xuyến.* Một hàm phân hình trên $\mathbb{C}/\Lambda$ là một hàm eliptic $f$, và $\operatorname{Res}_{[a]} (f \, dz) = \operatorname{Res}(f, a)$. Điều này cho @thm:ell-residue-sum.
 
-::: proposition prop:sdf-elliptic-residue (Không có một cực điểm đơn duy nhất)
+::: proposition prop:sdf-elliptic-residue (Không có một cực điểm đơn duy nhất) {lean="none: chứng minh cần định lý thặng dư trên một hình bình hành, mà Mathlib không có"}
 Cho $f$ là một hàm phân hình trên $\mathbb{C}/\Lambda$. Tổng các thặng dư của $f \, dz$ bằng $0$. Vậy $f$ không thể có đúng một cực điểm mà cực điểm đó là đơn.
 :::
 

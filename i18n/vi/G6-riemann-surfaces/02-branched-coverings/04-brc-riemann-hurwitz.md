@@ -1,7 +1,7 @@
 ---
 title: Công thức Riemann-Hurwitz
 source: content/G6-riemann-surfaces/02-branched-coverings/04-brc-riemann-hurwitz.md
-source_hash: "a1d4d35e"
+source_hash: "2dfe7714"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một ánh xạ phủ có $n$ lá nhân đặc trưng Euler lên $n$ lần (@pro
 
 ## Công thức
 
-::: theorem thm:brc-riemann-hurwitz (Riemann-Hurwitz)
+::: theorem thm:brc-riemann-hurwitz (Riemann-Hurwitz) {lean="none: Mathlib không có giống hay đặc trưng Euler của một mặt, cũng không có bậc của một ánh xạ chỉnh hình"}
 Cho $f \colon X \to Y$ là một phủ rẽ nhánh bậc $n$, trong đó $X$ có giống $g$ và $Y$ có giống $h$. Khi đó **công thức Riemann-Hurwitz**
 $$ 2g - 2 = n (2h - 2) + \sum_{p \in X} (e_p - 1) $$ {#eq:brc-riemann-hurwitz}
 đúng. Tổng là hữu hạn, vì chỉ các điểm phân nhánh mới đóng góp.
@@ -80,13 +80,13 @@ Với hình xuyến và $\wp$, @prop:brc-wp-degree cho $n = 2$, $h = 0$ và bố
 
 ## Mặt siêu eliptic
 
-::: definition def:brc-hyperelliptic (Mặt siêu eliptic)
+::: definition def:brc-hyperelliptic (Mặt siêu eliptic) {lean="none: định nghĩa dùng giống của một mặt compact, mà Mathlib không có"}
 Một mặt Riemann compact giống $g \ge 2$ là một **mặt Riemann siêu eliptic** nếu nó có một phủ rẽ nhánh bậc $2$ lên $\mathbb{P}^1$.
 :::
 
 Cho $h \in \mathbb{C}[x]$ có bậc $N \ge 1$ và $N$ nghiệm phân biệt, và cho $m = \lceil N/2 \rceil$. Cho $X$ là đường cong afin $y^2 = h(x)$, dán với đường cong afin $v^2 = k(u)$, trong đó $k(u) = u^{2m} h(1/u)$, dọc theo $x \ne 0$, $u \ne 0$, bởi $u = 1/x$ và $v = y/x^m$. Đây là cách dựng của @eq:rsurf-second-chart cho $x^5 - 1$.
 
-::: proposition prop:brc-hyperelliptic-genus (Giống của $y^2 = h(x)$)
+::: proposition prop:brc-hyperelliptic-genus (Giống của $y^2 = h(x)$) {lean="none: chứng minh cần công thức Riemann-Hurwitz và các bản đồ của đường cong y² = h(x), và Mathlib không có cả hai"}
 Mặt $X$ compact, hàm $x$ là một phủ rẽ nhánh $X \to \mathbb{P}^1$ bậc $2$ với $2m$ điểm rẽ nhánh, và $X$ có giống $m - 1$. Vậy với $N = 2g + 1$ hoặc $N = 2g + 2$ và $g \ge 2$, $X$ là mặt siêu eliptic giống $g$.
 :::
 

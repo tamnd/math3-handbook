@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và ánh xạ vào không gian xạ ảnh"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/06-divl-linear-systems.md
-source_hash: "ef6920aa"
+source_hash: "ee7b3852"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Chẳng hạn, trên $y^2 = x^5 - 1$ ta có $L(3 \infty) = L(2 \infty)$ theo @eq
 
 Không gian $\mathbb{P}^n$ là tập các đường thẳng qua $0$ trong $\mathbb{C}^{n + 1}$, với các tọa độ thuần nhất $(X_0 : \dots : X_n)$. Đó chính là $\mathbb{C}P^n$ của G5. Một ánh xạ $\varphi \colon X \to \mathbb{P}^n$ là chỉnh hình nếu gần mỗi điểm nó có dạng $(F_0 : \dots : F_n)$ với các hàm chỉnh hình $F_j$ không có không điểm chung. Nó là một phép dìm tại $p$ nếu, với một chỉ số $k$ có $F_k(p) \neq 0$, một trong các thương $F_j/F_k$ có đạo hàm khác không tại $p$ trong một bản đồ. Một ánh xạ chỉnh hình là đơn ánh và là phép dìm tại mọi điểm được gọi là một phép nhúng.
 
-::: theorem thm:divl-linear-system-map (Ánh xạ của một hệ tuyến tính)
+::: theorem thm:divl-linear-system-map (Ánh xạ của một hệ tuyến tính) {lean="none: Mathlib không có cấu trúc đa tạp phức trên không gian xạ ảnh"}
 Cho $D$ là một ước trên mặt Riemann compact $X$ với $l(D) = n + 1 \geq 1$, và cho $f_0, \dots, f_n$ là một cơ sở của $L(D)$.
 
 1. Có đúng một ánh xạ chỉnh hình $\varphi_D \colon X \to \mathbb{P}^n$ với $\varphi_D(p) = (f_0(p) : \dots : f_n(p))$ tại mỗi điểm $p$ không là cực điểm của một $f_j$ nào và không là không điểm chung của các $f_j$.

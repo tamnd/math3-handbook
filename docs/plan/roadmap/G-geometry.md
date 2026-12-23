@@ -17,7 +17,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G9 | Differential Topology | graduate | | G4, G5 | 400 |
 | G10 | Homotopy Theory | graduate | | G5, A10 | 450 |
 | G11 | Characteristic Classes | graduate | | G5, G8 | 400 |
-| G12 | Lie Groups | graduate | | G4, A9 | 450 |
+| G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 500 |
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
@@ -366,10 +366,10 @@ code: G12
 title: Lie Groups
 slug: lie-groups
 level: graduate
-prereqs: [G4, A9]
+prereqs: [G4, G5, A9, N7]
 pages: 450
 msc: [22E, 22C, 17B]
-status: planned
+status: writing
 ```
 
 **Why read it.** The symmetries of space form groups that are also manifolds: rotations, Lorentz transformations, unitary matrices. This volume shows you how the Lie algebra codes a whole Lie group, and how the compact Lie groups are classified and represented.
@@ -382,7 +382,7 @@ status: planned
 
 **Sources.** Bröcker and tom Dieck, Representations of Compact Lie Groups (1985); Knapp, Lie Groups Beyond an Introduction (2002); Hall, Lie Groups, Lie Algebras, and Representations (2015).
 
-**Mathlib.** `Mathlib/Geometry/Manifold/Algebra/LieGroup.lean`, `Mathlib/Geometry/Manifold/GroupLieAlgebra.lean`, `Mathlib/MeasureTheory/Measure/Haar`, `Mathlib/Topology/Algebra/Group`, `Mathlib/RepresentationTheory`. There is no Peter-Weyl theorem and no classification.
+**Mathlib.** `Mathlib/Geometry/Manifold/Algebra/LieGroup.lean`, `Mathlib/Geometry/Manifold/GroupLieAlgebra.lean`, `Mathlib/MeasureTheory/Measure/Haar`, `Mathlib/MeasureTheory/Group/ModularCharacter.lean`, `Mathlib/Topology/Algebra/Group`, `Mathlib/LinearAlgebra/RootSystem`, `Mathlib/RepresentationTheory`. There is no exponential map of a Lie group, no closed subgroup theorem, no Peter-Weyl theorem and no classification.
 
 ### G13 Schemes
 
@@ -1204,7 +1204,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G4 Manifolds: N2 is a new prerequisite ([32_g4.md](../32_g4.md)), because the change of variables, the forms on open sets of R^n and Stokes' theorem for cubes, on which G4 builds, have their home in N2. Chapters 3 and 4 swap, since the Whitney embedding theorem needs immersions and Sard's theorem; chapter 7 adds Riemannian metrics.
 - G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone. G5 is a new prerequisite ([62_g8.md](../62_g8.md)), because the fundamental group, covering maps and the universal cover have their home there, and the milestone is about a fundamental group.
 - G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem.
-- G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30.
+- G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30. G5 and N7 are new prerequisites ([67_g12.md](../67_g12.md)). The fundamental group and the universal cover have their home in G5, and the classification of compact groups rests on them. The Peter-Weyl theorem rests on the spectral theorem for compact operators of N7, which also brings the measures of N6.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.
 - G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes.
 - G18 Low-Dimensional Topology: Khovanov homology (old chapter 11) moves to G32; a new chapter on fibred 3-manifolds and the Thurston norm prepares G31.
