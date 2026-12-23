@@ -92,7 +92,7 @@ The projective plane as a disc whose opposite boundary points are glued. (a) Two
 :::
 
 ::: example ex:mint-diagonal (Fixed points)
-Let $M$ be compact without boundary, $\Delta \subset M \times M$ the diagonal, and $f \colon M \to M$ homotopic to the identity. The map $x \mapsto (x, f(x))$ is homotopic to the inclusion of $\Delta$. It is transverse to $\Delta$ exactly if $\operatorname{id} - df_x$ is invertible at each fixed point $x$. Then the number of fixed points is congruent to $\Delta \cdot \Delta$.
+Let $M$ be compact without boundary, $\Delta \subset M \times M$ the diagonal, and $f \colon M \to M$ homotopic to the identity. The map $x \mapsto (x, f(x))$ is homotopic to the inclusion of $\Delta$. It is transverse to $\Delta$ exactly if $\operatorname{id} - df_x$ is invertible at each fixed point $x$. Then the number of fixed points is congruent to $\Delta \cdot \Delta$ modulo $2$.
 
 For $S^2$ a rotation different from the identity has $2$ such fixed points, so $\Delta \cdot \Delta = 0$. For $\mathbb{R}P^2$ take the map of the matrix $\operatorname{diag}(1, 2, 3)$. It is homotopic to the identity by $\operatorname{diag}(1, 1 + t, 1 + 2t)$. Its fixed points are the three coordinate axes. In the coordinates $y/x$ and $z/x$ near the first one it is $\operatorname{diag}(2, 3)$, and at the others $\operatorname{diag}(\frac12, \frac32)$ and $\operatorname{diag}(\frac13, \frac23)$. No eigenvalue is $1$, so $\Delta \cdot \Delta = 1$. Hence each map $\mathbb{R}P^2 \to \mathbb{R}P^2$ that is homotopic to the identity has a fixed point.
 :::

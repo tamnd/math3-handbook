@@ -54,13 +54,13 @@ Let $X$, $N$ and $Z$ be as in @def:mint-intersection-number, let $\dim X \geq 1$
 :::
 
 ::: proof
-Let $f$ be homotopic to the constant map with the value $p$. The codimension of $Z$ is $\dim X \geq 1$, so $Z$ contains no open set of $N$. Hence each connected neighbourhood of $p$ contains a point $q \notin Z$. A path from $p$ to $q$ is a homotopy from one constant map to the other. The constant map with the value $q$ is transverse to $Z$, and it has no point over $Z$.
+Let $f$ be homotopic to the constant map with the value $p$. The codimension of $Z$ is $\dim X \geq 1$, so $Z$ contains no nonempty open set of $N$. Hence each connected neighbourhood of $p$ contains a point $q \notin Z$. A path from $p$ to $q$ is a homotopy from one constant map to the other. The constant map with the value $q$ is transverse to $Z$, and it has no point over $Z$.
 :::
 
 ## Straight curves on the torus
 
 ::: example ex:mint-torus (Six numbers)
-Let $Z_{(c,d)}$ be the image in $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ of the line through $\mathbf{0}$ and $(c, d)$, for integers $c$ and $d$ without a common factor. It is a circle, and $s \mapsto s(c, d)$ runs through it once for $0 \leq s < 1$. Let $f \colon S^1 \to T^2$ be a loop of the class $(a, b)$. It is homotopic to $t \mapsto t(a, b)$, by a homotopy of straight segments in the plane.
+Let $Z_{(c,d)}$ be the image in $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ of the line through $\mathbf{0}$ and $(c, d)$, for integers $c$ and $d$ without a common factor larger than $1$. It is a circle, and $s \mapsto s(c, d)$ runs through it once for $0 \leq s < 1$. Let $f \colon S^1 \to T^2$ be a loop of the class $(a, b)$. It is homotopic to $t \mapsto t(a, b)$, by a homotopy of straight segments in the plane.
 
 If $\det \begin{pmatrix} a & c \\ b & d \end{pmatrix} = ad - bc \neq 0$, the straight loop is transverse to $Z_{(c,d)}$. The points over $Z_{(c, d)}$ are the solutions of $t(a, b) - s(c, d) \in \mathbb{Z}^2$ with $s$ and $t$ in $[0, 1)$. Let $A$ be the matrix with the columns $(a, b)$ and $-(c, d)$. The solutions are the elements of $A^{-1}\mathbb{Z}^2/\mathbb{Z}^2$, a group that is isomorphic to $\mathbb{Z}^2 / A\mathbb{Z}^2$. This group has $|\det A|$ elements. If $ad - bc = 0$, a translate of the straight loop misses $Z_{(c, d)}$. So in all cases
 $$ I_2(f, Z_{(c, d)}) \equiv ad - bc \pmod 2 . $$ {#eq:mint-torus}
