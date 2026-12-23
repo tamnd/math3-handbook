@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.86pt" height="137.88pt" viewBox="0 0 306.86 137.88">
-<!-- figure p8-gcp-opening from figs/P8/p8-gcp-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "p8-gcp-opening", "source": "figs/P8/p8-gcp-opening.py", "function": "opening", "labels": [], "sha256": "418b8dc8097d46ec72f57768293d767e22aad075ce246d94f5c1486d4b474dba", "alt": "Two panels with a line through 0 and an arrow g on it. (a) Three points near 0, whose feet on the line are close together. (b) Three points of a larger triangle, whose feet on the line are far apart. In both panels the foot of the first point is the farthest in the direction of g."}</metadata>
+<!-- figure p8-gcp-opening from figs/P8/p8-gcp-opening.py, function opening; fig:gcp-opening -->
+<metadata id="m3-figure">{"name": "p8-gcp-opening", "source": "figs/P8/p8-gcp-opening.py", "function": "opening", "labels": ["fig:gcp-opening"], "sha256": "418b8dc8097d46ec72f57768293d767e22aad075ce246d94f5c1486d4b474dba", "alt": "Two panels with a line through 0 and an arrow g on it. (a) Three points near 0, whose feet on the line are close together. (b) Three points of a larger triangle, whose feet on the line are far apart. In both panels the foot of the first point is the farthest in the direction of g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
