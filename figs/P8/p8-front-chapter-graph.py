@@ -11,7 +11,7 @@ checks the drawing: no arrow runs through a box, and no two arrows cross.
 from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Tails", 2: "Vectors", 3: "Concentration", 4: "Products", 5: "Entropy", 6: "Nets", 7: "Matrix sums",
-          8: "Comparison", 9: "VC dimension", 10: "Chaining", 11: "Applications", 12: "Milestone"}
+          8: "Comparison", 9: "VC classes", 10: "Chaining", 11: "Uses", 12: "Milestone"}
 PARTS = {"I": [1, 2], "II": [3, 4, 5], "III": [6, 7], "IV": [8, 9, 10], "V": [11, 12]}
 MILESTONE = {1, 3, 6, 8, 10, 12}   # the chapters that lead to the milestone
 # The chapters that each chapter uses, from the section plans of docs/plan/69_p8.md, Sections 3 and 4.
@@ -114,8 +114,8 @@ for name, path in PATHS.items():
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. The boxes stand in five columns and
 # four rows. Part II is above Parts I and III, and Parts IV and V are on the right. The arrow from 6 to 8 runs between
 # Part II and Part III, and the arrow from 7 to 11 runs below Part IV and up at the right edge.
-W, H = 4.0, 1.0
-XS = [2.25, 7.2, 12.15, 17.1, 22.05]
+W, H = 4.4, 1.0
+XS = [2.4, 7.5, 12.6, 17.7, 22.8]
 YS = [0.8, 3.0, 6.4, 8.6]
 AT = {1: (XS[0], YS[0]), 2: (XS[0], YS[1]), 3: (XS[0], YS[2]), 4: (XS[0], YS[3]), 5: (XS[1], YS[2]),
       6: (XS[1], YS[1]), 7: (XS[1], YS[0]), 8: (XS[2], YS[2]), 9: (XS[2], YS[1]), 10: (XS[3], YS[1]),
@@ -126,16 +126,16 @@ for a in BOX:   # no two boxes overlap
         if a < b:
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
-FRAME = {"I": (0.0, 0.0, 4.5, 4.4), "II": (0.0, 5.5, 9.45, 10.0), "III": (4.95, 0.0, 9.45, 4.4),
-         "IV": (9.9, 2.1, 19.35, 7.8), "V": (19.8, 2.1, 24.3, 7.8)}
+FRAME = {"I": (0.0, 0.0, 4.8, 4.4), "II": (0.0, 5.5, 9.9, 10.0), "III": (5.1, 0.0, 9.9, 4.4),
+         "IV": (10.2, 2.1, 20.1, 7.8), "V": (20.4, 2.1, 25.2, 7.8)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
     assert all(f[0] < BOX[n][0] and BOX[n][2] < f[2] and f[1] < BOX[n][1] and BOX[n][3] < f[3] for n in chs), p
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-GAP, EDGE = 4.95, 24.7   # the height of the arrow from 6 to 8, and the place of the arrow from 7 to 11 on the right
-ROUTE = {(6, 8): [(XS[1], BOX[6][3] + g), (XS[1], GAP), (XS[2], GAP), (XS[2], BOX[8][1] - g)],
+GAP, EDGE = 4.95, 25.6   # the height of the arrow from 6 to 8, and the place of the arrow from 7 to 11 on the right
+ROUTE = {(6, 8): [(XS[1] + 0.6, BOX[6][3] + g), (XS[1] + 0.6, GAP), (XS[2], GAP), (XS[2], BOX[8][1] - g)],
          (8, 10): [(BOX[8][2] + g, YS[2] - 0.25), (XS[3], YS[2] - 0.25), (XS[3], BOX[10][3] + g)],
          (8, 11): [(BOX[8][2] + g, YS[2] + 0.25), (BOX[11][0] - g, YS[2] + 0.25)],
          (7, 11): [(BOX[7][2] + g, YS[0]), (EDGE, YS[0]), (EDGE, YS[2]), (BOX[11][2] + g, YS[2])]}
