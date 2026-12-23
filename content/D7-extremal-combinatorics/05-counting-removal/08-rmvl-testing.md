@@ -31,7 +31,7 @@ The first part is clear, since the test rejects only when it sees a triangle.
 Let $\delta$ be the number of @thm:rmvl-triangle-removal for $\varepsilon$, let $s = \lceil \frac{1}{5 \delta} \rceil$ and $q = 3s$. Let $G$ have $n$ vertices and be $\varepsilon$-far from triangle-free. Then the deletion of $\varepsilon n^2$ edges does not make $G$ triangle-free, so $G$ has more than $\delta n^3$ triangles. Three independent random vertices form a triangle with probability more than $\frac{6 \delta n^3}{n^3} = 6 \delta$, since each triangle has 6 orders. Divide the $q$ vertices into $s$ groups of three. The groups are independent. So the probability that no group is a triangle is at most $(1 - 6 \delta)^s \le e^{-6 \delta s} \le e^{-6/5} < \frac{1}{3}$.
 :::
 
-The theorem is the removal lemma in other words. The hard part is not the test. It is the fact that a graph that needs many deletions has many triangles.
+The hard part is not the test. It is the fact that a graph that needs many deletions has many triangles.
 
 ::: example ex:rmvl-test (A complete tripartite graph)
 Let $G$ be the complete tripartite graph with the classes $A$, $B$, $C$ of the sizes $a \le b \le c$. It becomes triangle-free if we delete the $ab$ edges between $A$ and $B$. Fewer deletions are not enough. Number the vertices of each class from 0, and take the triangles with the numbers $i$, $j$ and $(i + j) \bmod c$ for $i < a$ and $j < b$. These $ab$ triangles have no common edges.

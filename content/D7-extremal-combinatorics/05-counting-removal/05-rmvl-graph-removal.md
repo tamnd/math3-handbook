@@ -28,7 +28,7 @@ $$ 2 \Delta \varepsilon \lvert V_i \rvert - \Delta \varepsilon \lvert V_i \rvert
 vertices that are neither bad nor used. Choose $x_i$ among them. Then @eq:rmvl-candidates holds again. The vertex $x_i \in C_i$ is adjacent to all $x_j$ with $j < i$ and $ij \in E(H)$.
 :::
 
-The sets $V_i$ may be equal, for example for two vertices of $H$ that are not adjacent. In this way a graph with many vertices fits into few parts. The number $h$ may even grow in proportion to the sizes of the parts, while $d$, $\varepsilon$ and $\Delta$ are fixed. So a graph with $cn$ vertices and bounded degrees can be found in a graph with $n$ vertices.
+The sets $V_i$ may be equal, for example for two vertices of $H$ that are not adjacent. In this way a graph with many vertices fits into few parts. The number $h$ may even grow in proportion to the sizes of the parts, while $d$, $\varepsilon$ and $\Delta$ are fixed.
 
 ## Counting copies
 

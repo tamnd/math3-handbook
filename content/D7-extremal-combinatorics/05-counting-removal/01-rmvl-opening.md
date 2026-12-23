@@ -3,7 +3,7 @@ title: Six points, three triples
 ---
 
 ::: definition def:rmvl-six-three (The six-point condition)
-A set $S$ of triples of points satisfies the *six-point condition* if no 6 points contain 3 of the triples of $S$. For integers $n \ge 3$, $v \ge 4$ and $e \ge 2$ let $f(n; v, e)$ be the largest number of triples on $n$ points such that no $v$ of the points contain $e$ of the triples. So $f(n; 6, 3)$ is the largest size of a set of triples on $n$ points with the six-point condition.
+A set $S$ of triples of points satisfies the *six-point condition* if no set of at most 6 points contains 3 of the triples of $S$. For integers $n \ge 3$, $v \ge 4$ and $e \ge 2$ let $f(n; v, e)$ be the largest number of triples on $n$ points such that no set of at most $v$ of the points contains $e$ of the triples. So $f(n; 6, 3)$ is the largest size of a set of triples on $n$ points with the six-point condition.
 :::
 
 For $n \le 6$ all triples lie on at most 6 points, so $f(4; 6, 3) = f(5; 6, 3) = f(6; 6, 3) = 2$. A search by computer finds the next values 3, 4 and 6 for $n = 7$, 8 and 9 (@sec:rmvl-computing).
@@ -64,8 +64,8 @@ The graph of the system with $m = 3$ and $A = \{0, 1\}$. The three classes $X$, 
 
 The number of triples is $m \lvert A \rvert$. So the opening question is tied to a question on numbers: how large can a set $A$ be? If there were sets with $\lvert A \rvert \ge cm$ for a fixed $c > 0$ and all large $m$, then we would get $c m^2$ triples. We shall see that both are impossible, and that the reason is a statement on triangles in graphs.
 
-::: pitfall pit:rmvl-even (The modulus must be odd)
-For $m = 4$ and $A = \{0, 2\}$ the triples of $x$ are $\{x, x, x\}$ and $\{x, x + 2, x\}$ in the classes $X, Y, Z$. They have two common points. The step from $2a$ to $a$ fails when $m$ is even.
+::: pitfall pit:rmvl-even (An even modulus)
+For $m = 4$ the set $A = \{0, 2\}$ has no three different residues in progression. But $0 + 0 \equiv 2 \cdot 2 \pmod 4$, so $A$ does not satisfy the condition of @prop:rmvl-construction. The triples $\{x, x, x\}$ and $\{x, x + 2, x\}$ in the classes $X, Y, Z$ have two common points. For an odd $m$ two different residues $a$ and $c$ never satisfy $a + a \equiv 2c$.
 :::
 
 ::: check chk:rmvl-opening

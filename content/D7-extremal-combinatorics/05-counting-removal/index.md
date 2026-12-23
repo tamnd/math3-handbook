@@ -2,7 +2,7 @@
 title: Counting and removal lemmas
 ---
 
-Take $n$ points and choose triples of them, such that no 6 of the points contain 3 of the chosen triples. How many triples can you choose? On 6 points you can choose 2, and on 9 points you can choose 6. @fig:rmvl-opening shows 4 of the 36 triples of a system on 27 points.
+Take $n$ points and choose triples of them, such that no 6 of the points contain 3 of the chosen triples. How many triples can you choose? On 6 points you can choose 2, and on 9 points you can choose 6. @fig:rmvl-opening shows a system of 36 triples on 27 points, with four of them as thick lines.
 
 ::: figure fig:rmvl-opening {fig=d7-rmvl-opening width=0.8}
 A system of 36 triples on 27 points. The points stand in three columns, and each column has the residues 0 to 8 modulo 9. For each residue $x$ and each $a$ in the set $\{1, 2, 4, 5\}$ there is one triple: $x$ in the first column, $x + a$ in the second, $x + 2a$ in the third. The picture shows the four triples with $x = 0$ as thick lines, and the other 32 as thin lines.

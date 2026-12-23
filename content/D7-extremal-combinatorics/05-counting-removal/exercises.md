@@ -92,7 +92,7 @@ Let $G$ be a graph on $n$ vertices such that any two different vertices are adja
 :::
 
 ::: exercise exr:rmvl-seven-four {level=3}
-Let $f(n; 7, 4)$ be the largest number of triples on $n$ points such that no 7 points contain 4 of the triples.
+Let $f(n; 7, 4)$ be the largest number of triples on $n$ points such that no set of at most 7 points contains 4 of the triples.
 
 1. Let $S$ be a linear set of triples with the six-point condition. Show that no 7 points contain 4 triples of $S$. (Suppose that 4 triples lie on 7 points. At least how many of the 6 pairs of these triples have a common point?)
 2. Deduce that $f(n; 7, 4) \ge \frac{n \, r_3(n)}{64}$ for $n \ge 3$, so $f(n; 7, 4) \ge n^{2 - \gamma}$ for each $\gamma > 0$ and all large $n$.
@@ -117,15 +117,15 @@ Let $\Gamma$ be a finite abelian group.
 :::
 
 ::: exercise exr:rmvl-fox {level=4 source=fox2011}
-This exercise proves the bound of Fox for triangles: in @thm:rmvl-triangle-removal one can take $\frac{1}{\delta}$ to be a tower of twos of height at most $C \log \frac{1}{\varepsilon}$, for a constant $C$ and all $\varepsilon \le \frac{1}{4}$.
+This exercise proves the bound of Fox for triangles: in @thm:rmvl-triangle-removal one can take $\frac{1}{\delta}$ to be a tower of twos of height at most $K \log \frac{1}{\varepsilon}$, for a constant $K$ and all $\varepsilon \le \frac{1}{4}$.
 
 Let $A$, $B$ be sets of vertices and $0 < \alpha \le 1$. Take a partition of $A$ and a partition of $B$, each into at most $2^{32/\alpha^2}$ parts. If the pairs of parts with density less than $\alpha$ cover at least $\frac{1}{8}$ of $A \times B$, then we say that these partitions *shatter* the pair $(A, B)$. The pair is *$\alpha$-shattered* if there are such partitions.
 
 1. *The main lemma.* Let $A$, $B$, $C$ be nonempty sets of vertices, and suppose that at most $\frac{\alpha^3}{2048} \lvert A \rvert \lvert B \rvert \lvert C \rvert$ triples $(a, b, c) \in A \times B \times C$ form triangles. Show that one of the pairs $(B, C)$, $(A, C)$, $(A, B)$ is $\alpha$-shattered, in these steps. Let $B_a = N(a) \cap B$ and $C_a = N(a) \cap C$ for $a \in A$. Call $a$ *thin* if there are at most $\frac{\alpha^3}{256} \lvert B \rvert \lvert C \rvert$ edges between $B_a$ and $C_a$.
    - At least $\frac{7}{8} \lvert A \rvert$ vertices of $A$ are thin.
    - Choose thin vertices $a_1, a_2, \dots$ as long as the new one adds at least $\frac{\alpha^2}{32} \lvert B \rvert \lvert C \rvert$ pairs to the set $U = \bigcup_i B_{a_i} \times C_{a_i}$. If $\lvert U \rvert \ge \frac{1}{4} \lvert B \rvert \lvert C \rvert$ at the end, then $(B, C)$ is $\alpha$-shattered.
-   - If not, let $U^c$ be the set of all $b$ with $(b, c) \in U$, and let $C'$ be the set of all $c \in C$ with $\lvert U^c \rvert \le \frac{1}{2} \lvert B \rvert$. Then $\lvert C' \rvert \ge \frac{1}{2} \lvert C \rvert$. If at least $\frac{1}{4} \lvert A \rvert$ vertices of $A$ have fewer than $\alpha \lvert C' \rvert$ neighbors in $C'$, then $(A, C)$ is $\alpha$-shattered.
-   - If not, choose $\lceil \frac{8}{\alpha} \rceil$ random vertices $c \in C'$. Show that with positive probability for at least half of all $a \in A$ one of them satisfies $\lvert B_a \setminus U^c \rvert \le \frac{\alpha}{8} \lvert B \rvert$. Then $(A, B)$ is $\alpha$-shattered.
+   - If not, let $U(c)$ be the set of all $b$ with $(b, c) \in U$, and let $C'$ be the set of all $c \in C$ with $\lvert U(c) \rvert \le \frac{1}{2} \lvert B \rvert$. Then $\lvert C' \rvert \ge \frac{1}{2} \lvert C \rvert$. If at least $\frac{1}{4} \lvert A \rvert$ vertices of $A$ have fewer than $\alpha \lvert C' \rvert$ neighbors in $C'$, then $(A, C)$ is $\alpha$-shattered.
+   - If not, choose $\lceil \frac{8}{\alpha} \rceil$ random vertices $c \in C'$. Show that with positive probability for at least half of all $a \in A$ one of them satisfies $\lvert B_a \setminus U(c) \rvert \le \frac{\alpha}{8} \lvert B \rvert$. Then $(A, B)$ is $\alpha$-shattered.
 2. *The gain.* Let $f(x) = x \log x$ and $f(0) = 0$. For a partition of the vertices of a graph into $V_1, \dots, V_k$ let $\Phi = \sum_{i,j} \frac{\lvert V_i \rvert \lvert V_j \rvert}{n^2} f(d(V_i, V_j))$, where the sum is over all ordered pairs, also with $i = j$. Show that a refinement does not make $\Phi$ smaller. Let $(V_i, V_j)$ have density $d \ge 2 \alpha$ and be $\alpha$-shattered. Show that its partitions increase the term of $(i, j)$ by at least $\frac{d}{60} \cdot \frac{\lvert V_i \rvert \lvert V_j \rvert}{n^2}$.
 3. *The end.* Let more than $\varepsilon n^2$ deletions be necessary to make a graph triangle-free. Take $t \ge \frac{\varepsilon}{3} n^2$ edge-disjoint triangles, let $G_0$ be their union, and let $p = \frac{6t}{n^2}$ and $\alpha = \frac{p}{24}$. For a partition into $k$ parts, show that at least $\frac{t}{2}$ of the triangles have all three pairs of density at least $2 \alpha$ and all three parts of size at least $\frac{pn}{24k}$. If $G_0$ has too few triangles, deduce that a refinement increases $\Phi$ by at least $\frac{p}{360}$. How often is this possible?
 :::

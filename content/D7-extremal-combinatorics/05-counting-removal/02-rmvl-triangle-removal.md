@@ -78,7 +78,7 @@ The converse is easy: an edge is in fewer than $n$ triangles. So a graph that be
 A graph with $n = 10^6$ vertices has fewer than $5 \cdot 10^{11}$ edges, and it can have more than $10^{17}$ triangles. Let it have $10^{12}$ triangles. This is only the part $10^{-6}$ of $n^3$, but it is still more triangles than edges. The deletion of one edge from each triangle can therefore not explain the theorem. An edge that is deleted must destroy many triangles, and the partition shows which edges do this.
 :::
 
-The number $M$ comes from the regularity lemma, so $\frac{1}{\delta}$ is at most a tower of twos whose height is a power of $\frac{1}{\varepsilon}$ (@prop:szrl-tower). J. Fox found a proof without the regularity lemma in which the height is $O\left( \log \frac{1}{\varepsilon} \right)$. @exr:rmvl-fox proves this for triangles. On the other side, $\delta$ cannot be a fixed power of $\varepsilon$. This follows from the sets of the next section.
+The number $M$ comes from the regularity lemma, so $\frac{1}{\delta}$ is at most a tower of twos whose height is a power of $\frac{1}{\varepsilon}$ (the proof of @thm:szrl-equitable gives such a bound, as in @prop:szrl-tower). J. Fox found a proof without the regularity lemma in which the height is $O\left( \log \frac{1}{\varepsilon} \right)$. @exr:rmvl-fox proves this for triangles. On the other side, $\delta$ cannot be a fixed power of $\varepsilon$ (@ex:rmvl-power).
 
 ::: check chk:rmvl-triangle-removal
 1. Where does the proof of @lem:rmvl-triangle-counting use that $(Y, Z)$ is regular? Where does it use that the densities are at least $2 \varepsilon$?

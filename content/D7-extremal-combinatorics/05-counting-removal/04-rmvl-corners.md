@@ -58,7 +58,7 @@ For $\varepsilon = \frac{1}{2}$ the best $n_0$ comes from the values of $r_3(n)$
 
 ## Longer progressions and Fourier analysis {#sec:rmvl-d8-link}
 
-Roth's proof of 1953 uses no graphs. It compares the number of progressions in a set $S$ with the number in a random set of the same density. The difference is a sum over the Fourier coefficients of $S$. If a coefficient is large, then $S$ is denser on a long progression, and one starts again there. This gives a far better bound than the removal lemma. The best upper bound for $r_3(n)$ comes from Z. Kelley and R. Meka [@kelleymeka2023], and it has a form similar to Behrend's lower bound @eq:rmvl-behrend.
+Roth's proof of 1953 uses no graphs. It compares the number of progressions in a set $S$ with the number in a random set of the same density. The difference is a sum over the Fourier coefficients of $S$. If a coefficient is large, then $S$ is denser on a long progression, and one starts again there. This gives a far better bound than the removal lemma. In 2023 Z. Kelley and R. Meka proved an upper bound for $r_3(n)$ that has a form similar to Behrend's lower bound @eq:rmvl-behrend [@kelleymeka2023].
 
 E. Szemerédi proved in 1975 that a dense set of whole numbers contains progressions of each length [@szemeredi1975]. The regularity lemma began as a tool in this proof. The way of this chapter also leads there. For four terms one replaces the lines by planes and the graph by a hypergraph with three vertices in each edge. A removal lemma for hypergraphs, which we state in @sec:rmvl-testing, then does the work. D8 Additive Combinatorics proves Roth's theorem with Fourier analysis, constructs Behrend's sets, and treats the longer progressions.
 
