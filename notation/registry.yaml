@@ -3213,6 +3213,14 @@ symbols:
     meaning: the variance of the random variable X; with a bar, as \operatorname{Var}(Y \mid X), the conditional variance of Y given X (Chapter 8)
     concept: variance
     volume: P1
+  - latex: '\operatorname{Ent}(.)'
+    meaning: 'the entropy functional of a nonnegative random variable Y, E[Y log Y] - EY log EY'
+    concept: entropy-functional
+    volume: P8
+  - latex: '\operatorname{Ent}_{.}(.)'
+    meaning: 'the entropy functional of a function h under a probability measure \mu'
+    concept: entropy-functional
+    volume: P8
   - latex: '\sigma'
     meaning: the standard deviation of a random variable, the square root of its variance
     concept: standard-deviation
@@ -4006,6 +4014,8 @@ symbols:
         meaning: the index of a subgroup H in G, the number of its left cosets
       - scope: T2/02-norm-trace-discriminant
         meaning: the degree of an extension of number fields, or the index of a subgroup of the ring of integers
+      - scope: G9/06-morse-theory
+        meaning: the coefficient of the cell tau in the cellular boundary of the cell sigma
   - latex: '.[x]'
     meaning: the polynomials in x with coefficients in a field
     concept: polynomial
@@ -6772,6 +6782,8 @@ symbols:
         meaning: 'the translation of functions on a group, (L_a h)(g) = h(a^{-1} g)'
       - scope: G17
         meaning: 'the lamplighter group L_2'
+      - scope: G9/06-morse-theory
+        meaning: the squared distance L_p(z) = |z - p|^2 from a point p
       - scope: N16/12-amenable-groups
         meaning: 'the left shift of a function on a group, (L_s\varphi)(g) = \varphi(sg)'
   - latex: 'r_{.}'
@@ -12079,6 +12091,9 @@ symbols:
     meaning: the number of elements of Inv(w) for an element w of the Weyl group, equal to the length of w, as n(w)
     concept: weyl-group-length
     volume: A9
+    local:
+      - scope: G9/06-morse-theory
+        meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
@@ -14447,6 +14462,9 @@ symbols:
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
+    local:
+      - scope: G9/06-morse-theory
+        meaning: the number c_\lambda of critical points of index \lambda of a Morse function
   # D7 Extremal Combinatorics
   # Chapter 1 Stability and the removal of edges
   - latex: 'k_{.}(.)'
@@ -14607,6 +14625,31 @@ symbols:
     meaning: 'the upper density of a set E of integers, as \overline{d}(E), the upper limit of the share of E in {1, ..., N}'
     concept: upper-density
     volume: N16
+  # G9 Differential Topology, Chapter 6
+  - latex: '\operatorname{Hess}_p f'
+    meaning: the Hessian of a smooth function f at a critical point p, a symmetric bilinear form on the tangent space
+    concept: nondegenerate-critical-point
+    volume: G9
+  - latex: 'X_a'
+    meaning: the set of the points of a manifold X where a function f is at most a
+    concept: sublevel-set-of-morse-function
+    volume: G9
+  - latex: 'D_-(p)'
+    meaning: the descending disc of a critical point p of a Morse function
+    concept: descending-disc
+    volume: G9
+  - latex: 'D_+(p)'
+    meaning: the ascending disc of a critical point p of a Morse function
+    concept: ascending-disc
+    volume: G9
+  - latex: 'S_-(p)'
+    meaning: the boundary sphere of the descending disc of a critical point p
+    concept: descending-disc
+    volume: G9
+  - latex: 'S_+(p)'
+    meaning: the boundary sphere of the ascending disc of a critical point p
+    concept: ascending-disc
+    volume: G9
   # N16 Ergodic Theory, Chapter 12
   - latex: '\mathcal{I}_\Gamma'
     meaning: 'the σ-algebra of the sets that each element of an acting group \Gamma keeps'

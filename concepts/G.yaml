@@ -11563,3 +11563,100 @@
     vi: [tầm với của các đa tạp con, tầm với]
   home: G9/05-tubular-neighbourhoods/09-tubn-computing
   prerequisites: [normal-bundle, tubular-neighbourhood]
+# G9 Differential Topology, Chapter 6: Morse theory.
+- id: nondegenerate-critical-point
+  term:
+    en: nondegenerate critical point
+    vi: điểm tới hạn không suy biến
+  forms:
+    en: [nondegenerate critical points, Morse function, Morse functions]
+    vi: [các điểm tới hạn không suy biến, hàm Morse, các hàm Morse]
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [critical-point, hessian-matrix, smooth-manifold]
+- id: index-of-critical-point
+  term:
+    en: index of a critical point
+    vi: chỉ số của điểm tới hạn
+  forms:
+    en: [indices of critical points]
+    vi: [các chỉ số của điểm tới hạn]
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [nondegenerate-critical-point, quadratic-form]
+- id: morse-lemma
+  term:
+    en: Morse lemma
+    vi: bổ đề Morse
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [nondegenerate-critical-point, index-of-critical-point]
+- id: gradient-like-vector-field
+  term:
+    en: gradient-like vector field
+    vi: trường vectơ kiểu gradient
+  forms:
+    en: [gradient-like vector fields, gradient-like field, gradient-like fields]
+    vi: [các trường vectơ kiểu gradient, trường kiểu gradient, các trường kiểu gradient]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [morse-lemma, vector-field-on-manifold]
+- id: sublevel-set-of-morse-function
+  term:
+    en: sublevel manifold
+    vi: đa tạp mức dưới
+  forms:
+    en: [sublevel manifolds]
+    vi: [các đa tạp mức dưới]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [sublevel-set, manifold-with-boundary]
+- id: descending-disc
+  term:
+    en: descending disc
+    vi: đĩa đi xuống
+  forms:
+    en: [descending discs]
+    vi: [các đĩa đi xuống]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [gradient-like-vector-field, flow-of-vector-field]
+- id: ascending-disc
+  term:
+    en: ascending disc
+    vi: đĩa đi lên
+  forms:
+    en: [ascending discs]
+    vi: [các đĩa đi lên]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [gradient-like-vector-field, flow-of-vector-field]
+- id: reeb-sphere-theorem
+  term:
+    en: Reeb's sphere theorem
+    vi: định lý mặt cầu Reeb
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [morse-lemma, sublevel-set-of-morse-function]
+- id: morse-inequalities
+  term:
+    en: Morse inequalities
+    vi: bất đẳng thức Morse
+  home: G9/06-morse-theory/06-mrse-inequalities
+  prerequisites: [index-of-critical-point, cellular-homology, betti-number]
+- id: perfect-morse-function
+  term:
+    en: perfect Morse function
+    vi: hàm Morse hoàn hảo
+  forms:
+    en: [perfect Morse functions]
+    vi: [các hàm Morse hoàn hảo]
+  home: G9/06-morse-theory/06-mrse-inequalities
+  prerequisites: [morse-inequalities]
+- id: andreotti-frankel-theorem
+  term:
+    en: Andreotti-Frankel theorem
+    vi: định lý Andreotti-Frankel
+  home: G9/06-morse-theory/08-mrse-affine
+  prerequisites: [index-of-critical-point, cw-complex, homotopy-equivalence]
+- id: discrete-gradient
+  term:
+    en: discrete gradient
+    vi: gradient rời rạc
+  forms:
+    en: [discrete gradients]
+    vi: [các gradient rời rạc]
+  home: G9/06-morse-theory/09-mrse-computing
+  prerequisites: [cellular-chain-complex]
