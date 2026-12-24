@@ -4714,6 +4714,11 @@ Words of the running text:
 | node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
 | normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
 | club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
+| entry (of a name); an entry counts; clause (of a definition) | mục, in small letters, because Mục with a number is a section; mục đó được tính; điều khoản, because Mệnh đề is a proposition |
+| to force; $p$ decides $\varphi$; statement about names; forcing table | cưỡng bức; $p$ quyết định $\varphi$; phát biểu về các tên; bảng cưỡng bức |
+| domain of a name; level of a name; to glue names | miền xác định của tên; tầng của tên; dán các tên |
+| generic over $M$; generic for $\mathbb{P}$ over $M$ | generic trên $M$; generic trên $\mathbb{P}$ đối với $M$ |
+| forcing argument; metatheory; base theory; normal form | lập luận forcing; siêu lý thuyết; lý thuyết cơ sở; dạng chuẩn |
 | open dense set of conditions; predense set; dense below $p$ | tập điều kiện mở trù mật; tập tiền trù mật; trù mật dưới $p$ |
 | incompatible conditions; stronger (condition); equal in strength; atomless | các điều kiện không tương thích; mạnh hơn; mạnh như nhau; không có nguyên tử |
 | to meet (a dense set); downward closure; greatest common extension | gặp; bao đóng xuống dưới; mở rộng chung lớn nhất |
