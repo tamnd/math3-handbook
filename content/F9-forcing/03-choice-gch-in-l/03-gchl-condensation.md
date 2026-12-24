@@ -30,7 +30,7 @@ The stage $L_\delta$ is transitive, so extensionality is true in it, and so in $
 
 *Part 1.* The sentence $\sigma$ is true in $L_\delta$. As $X$ is an elementary submodel, it is true in $X$. Isomorphic structures satisfy the same sentences (@thm:fol-isomorphism-invariance), so $\sigma$ is true in $M$. By @thm:cstr-recognition, $M = L_\beta$ for the limit ordinal $\beta = M \cap \mathbf{Ord}$.
 
-The formula "$x$ is an ordinal" is $\Delta_0$. Let $x \in X$. Then $x$ is an ordinal exactly if the formula holds of $x$ in $L_\delta$, and exactly if it holds of $x$ in $X$. This is so exactly if it holds of $\pi(x)$ in $M$, and exactly if $\pi(x)$ is an ordinal. So $\pi$ maps $X \cap \delta$ onto $\beta$, and it keeps the order. This says that $\beta$ is the order type of $X \cap \delta$. The inverse map $j : \beta \to \delta$ is increasing. So $j(\gamma) \ge \gamma$ for each $\gamma < \beta$ (@lem:wo-increasing), and $\gamma \le j(\gamma) < \delta$. This gives $\beta \le \delta$.
+The formula "$x$ is an ordinal" is $\Delta_0$. Let $x \in X$. Then $x$ is an ordinal exactly if the formula holds of $x$ in $L_\delta$, and exactly if it holds of $x$ in $X$. This is so exactly if it holds of $\pi(x)$ in $M$, and exactly if $\pi(x)$ is an ordinal. So $\pi$ maps $X \cap \delta$ onto $\beta$, and it keeps the order. This says that $\beta$ is the order type of $X \cap \delta$. The inverse map $j : \beta \to \delta$ is increasing. Suppose that $\delta < \beta$. Then $j$ maps $\beta$ into $\delta \subseteq \beta$, so $j(\delta) \ge \delta$ by @lem:wo-increasing. But all values of $j$ are less than $\delta$. So $\beta \le \delta$.
 
 *Part 2.* This is part 2 of @lem:absm-collapse.
 

@@ -56,7 +56,7 @@ Let $\kappa$ be a weakly inaccessible cardinal. Then "$\kappa$ is inaccessible" 
 *The model $L_\kappa$.* By @prop:cstr-l-kappa, $L_\kappa$ satisfies all axioms of ZF except perhaps the power set axiom, and $\mathbf{V} = \mathbf{L}$. We work in $\mathbf{L}$ and let $x \in L_\kappa$. Then $x \subseteq L_\alpha$ for some infinite cardinal $\alpha < \kappa$ of $\mathbf{L}$. As in @ex:gchl-powers, each subset of $L_\alpha$ is in $L_\gamma$ for $\gamma = (\alpha^+)^{\mathbf{L}} < \kappa$. So $\{y \in L_\gamma : y \subseteq x\}$ is the power set of $x$ in $L_\kappa$, and it is an element of $L_{\gamma + 1} \subseteq L_\kappa$. Choice is true in $L_\kappa$ by @thm:gchl-choice.
 :::
 
-So $\mathbf{V} = \mathbf{L}$ does not remove the small large cardinals. If ZFC with an inaccessible cardinal is consistent, then so is ZFC with an inaccessible cardinal and $\mathbf{V} = \mathbf{L}$. Chapter 10 shows that this ends at the measurable cardinals. If one of them exists, then $\mathbf{V} \ne \mathbf{L}$.
+So $\mathbf{V} = \mathbf{L}$ does not remove the small large cardinals. If ZFC with an inaccessible cardinal is consistent, then so is ZFC with an inaccessible cardinal and $\mathbf{V} = \mathbf{L}$. Chapter 10 shows that this ends at the measurable cardinals at the latest. If one of them exists, then $\mathbf{V} \ne \mathbf{L}$.
 
 Can we prove that inaccessible cardinals exist? And if not, can we prove that they do no harm? These are two questions. Write I for the sentence "there is an inaccessible cardinal", and $\operatorname{Con}(T)$ for the sentence of arithmetic that says that the theory $T$ is consistent.
 
@@ -66,14 +66,14 @@ Can we prove that inaccessible cardinals exist? And if not, can we prove that th
 :::
 
 ::: proof
-ZFC with I proves $\operatorname{Con}(\mathrm{ZFC})$. Indeed, let $\kappa$ be inaccessible. Then $V_\kappa$ is a set and a model of ZFC (@thm:cum-inaccessible-model), and a theory with a model is consistent. ZFC can carry out this argument, as @sec:cum-inaccessible explains.
+ZFC with I proves $\operatorname{Con}(\mathrm{ZFC})$. Indeed, let $\kappa$ be inaccessible. Then $V_\kappa$ is a set and a model of ZFC (@thm:cum-inaccessible-model), and a theory with a model is consistent. ZFC can carry out this argument, as @sec:cum-inaccessible explains. ZFC interprets arithmetic by the set $\omega$ with its sum and product. So the second incompleteness theorem holds for ZFC and for ZFC with I too.
 
 *Part 1.* If ZFC proves I, then ZFC proves $\operatorname{Con}(\mathrm{ZFC})$. By the second incompleteness theorem of Gödel (@thm:inc-second), ZFC is then inconsistent.
 
 *Part 2.* Suppose that ZFC proves the implication. ZFC with I proves its hypothesis, so ZFC with I proves $\operatorname{Con}(\mathrm{ZFC} + \mathrm{I})$. This is a theory that proves its own consistency. By the second incompleteness theorem it is inconsistent.
 :::
 
-Compare part 2 with @thm:gchl-consistency. For AC, for GCH and for $\mathbf{V} = \mathbf{L}$ we can prove that they add no new contradiction. For I such a proof cannot exist, even if we may use all of ZFC, unless ZFC with I is inconsistent. So the theory ZFC with I is stronger in a strict sense. One says that it has a higher *consistency strength*. In Section 7.7 and in Chapter 10 we meet statements about the real line and about ultrafilters that have at least this strength.
+Compare part 2 with @thm:gchl-consistency. For AC, for GCH and for $\mathbf{V} = \mathbf{L}$ we can prove that they add no new contradiction. For I such a proof cannot exist, even if we may use all of ZFC, unless ZFC with I is inconsistent. So the theory ZFC with I is stronger in a strict sense. One says that it has a higher *consistency strength*. In Section 7.7 we meet a statement about trees that has at least this strength, in Chapter 10 statements about ultrafilters, and in Section 11.8 one about sets of real numbers.
 
 ::: check chk:gchl-consistency
 1. Somebody finds a contradiction in ZFC with GCH. What follows for ZF?

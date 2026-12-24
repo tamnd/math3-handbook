@@ -10,7 +10,7 @@ Michail Suslin's question is Problem 3 in the first volume of Fundamenta Mathema
 
 ## Where it goes
 
-Chapters 6 and 8 often start from a model of GCH, and @thm:gchl-consistency gives it at no cost. Section 7.6 uses Suslin trees as posets, and Section 9.4 gives a model without them. Chapter 10 uses the condensation lemma for the measurable cardinals. Section 11.6 looks at the reals of $\mathbf{L}$ and their well-order.
+Chapters 6 and 8 often start from a model of GCH, and @thm:gchl-consistency gives it at no cost. Section 7.6 uses Suslin trees as posets, and Sections 9.4 and 9.7 give a model without them. Chapter 10 uses the condensation lemma for the measurable cardinals. Section 11.6 looks at the reals of $\mathbf{L}$ and their well-order.
 
 ## Other books
 

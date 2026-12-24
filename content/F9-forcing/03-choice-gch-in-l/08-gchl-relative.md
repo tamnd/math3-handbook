@@ -44,12 +44,12 @@ Let $\gamma$ be a countable infinite ordinal. Choose a bijection $f$ from $\omeg
 $$ a = \{2^m 3^n : f(m) < f(n)\} . $$
 In $\mathbf{L}[a]$ we find the relation $\{(m, n) : 2^m 3^n \in a\}$ on $\omega$. It is a well-order of type $\gamma$. The type of a well-order is absolute, so $\mathbf{L}[a]$ contains an isomorphism from this order to $\gamma$. So $\gamma$ is countable in $\mathbf{L}[a]$, and $\gamma < \omega_1^{\mathbf{L}[a]}$.
 
-For each countable ordinal there is a real of this kind. Is there *one* real $a$ that works for all countable ordinals at the same time? Then $\omega_1^{\mathbf{L}[a]} = \omega_1$. Under $\mathbf{V} = \mathbf{L}$ each real works, for example $a = \emptyset$. In general there need not be such a real.
+For each countable ordinal there is a real of this kind. Is there *one* real $a$ that works for all countable ordinals at the same time? Then $\omega_1^{\mathbf{L}[a]} = \omega_1$. Under $\mathbf{V} = \mathbf{L}$ each real works, for example $a = \emptyset$. If ZFC with an inaccessible cardinal is consistent, then ZFC does not prove that there is such a real.
 :::
 
 With a subset of $\omega_1$ in place of a real it is always possible. Choose a function $f_\gamma$ from $\omega$ onto each countable $\gamma > 0$, and let $A \subseteq \omega_1$ code all triples $(\gamma, n, f_\gamma(n))$ by one bijection between $\omega_1^3$ and $\omega_1$ that is in $\mathbf{L}$. Then $\mathbf{L}[A]$ is a model of GCH, and $\omega_1^{\mathbf{L}[A]} = \omega_1$.
 
-If no real works, then something surprising follows: $\omega_1$ is an inaccessible cardinal in each $\mathbf{L}[a]$. @exr:gchl-omega-one-inaccessible proves it, and the proof uses GCH in $\mathbf{L}[a]$. So a statement about countable ordinals and reals has the strength of an inaccessible cardinal. Section 10.5 and Section 11.6 come back to this.
+If no real works, then something surprising follows: $\omega_1$ is an inaccessible cardinal in each $\mathbf{L}[a]$. @exr:gchl-omega-one-inaccessible proves it, and the proof uses GCH in $\mathbf{L}[a]$. So a statement about countable ordinals and reals has at least the strength of an inaccessible cardinal. Section 10.7 finds the same situation below a measurable cardinal, and Section 11.6 looks at the reals of $\mathbf{L}$ again.
 
 ::: check chk:gchl-relative
 1. Where does the proof in the case $\kappa = \omega$ use that $A$ is a subset of $\omega_1$, and not of $\omega_2$?

@@ -19,10 +19,11 @@ LOWER = [[i for i in range(len(I)) if inside(j, i)] for j in range(len(I))]
 assert [len(s) for s in LOWER] == [0, 0, 1, 1, 1, 2]
 STEP = 0.75
 
-ALT = ("Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three "
-       "in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each "
-       "bar to the next larger one. Right, a tree with a node x that has two successors y and y'. Two thick paths go "
-       "through them, up to the points b and b' of a horizontal line at the top, with b on the left.")
+ALT = ("Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, "
+       "three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines "
+       "join each bar to the next larger one. Right, a tree with a node x that has four successors, two of them with "
+       "the names y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the "
+       "top, with b on the left.")
 
 
 @figure("f9-gchl-line-tree", size=(FULL * 0.95, 2.05), alt=ALT)

@@ -129,7 +129,7 @@ Let $T$ be a Suslin tree. Its levels are countable.
 $$ c_0 = 0, \qquad c_{\xi + 1} = g(c_\xi), \qquad c_\lambda = \sup_{\xi < \lambda} c_\xi \ \text{ for limits } \lambda < \omega_1 . $$
 Let $T^2$ be the set of the nodes of $T^1$ whose height is some $c_\xi$. In $T^2$ such a node has the height $\xi$. Now conditions 1, 2 and 3 are true, and $T^2$ is still a part of $T$.
 
-*Step 3: limits.* For a limit $\lambda$ and a node $x \in T^2$ of height $\lambda$, let $b_x$ be the set of the nodes below $x$. We remove all nodes of limit height, and for each set $b_x$ we put one new node $n(b_x)$ in the place of all $x'$ with $b_{x'} = b_x$. The new node is above the nodes of $b_x$ that are still there, and below all nodes that were above some $x'$ with $b_{x'} = b_x$. Let $T^3$ be the new tree. A node of $T^2$ with a height that is not a limit has the same height in $T^3$. So conditions 1, 3 and 4 are true. Condition 2 holds for $n(b_x)$, as the immediate successors of $x$ are immediate successors of $n(b_x)$.
+*Step 3: limits.* For a limit $\lambda$ and a node $x \in T^2$ of height $\lambda$, let $b_x$ be the set of the nodes below $x$. We remove all nodes of limit height, and for each set $b_x$ we put one new node $n(b_x)$ in the place of all $x'$ with $b_{x'} = b_x$. The new node is above the nodes of $b_x$ that are still there, and below all nodes that were above some $x'$ with $b_{x'} = b_x$. The order of two new nodes follows by transitivity. Let $T^3$ be the new tree. A node of $T^2$ with a height that is not a limit has the same height in $T^3$. So conditions 1, 3 and 4 are true. Condition 2 holds for $n(b_x)$, as the immediate successors of $x$ are immediate successors of $n(b_x)$.
 
 *$T^3$ is a Suslin tree.* Its height is $\omega_1$. Let $A$ be an antichain in $T^3$. Replace each new node in $A$ by one of its immediate successors. The result is an antichain of the same size, and it is a subset of $T^2$. So $A$ is countable. Let $B$ be an uncountable chain in $T^3$. The set of all nodes below nodes of $B$ is also a chain, and it contains a node of each successor height. So it gives an uncountable chain in $T^2$. This is impossible.
 :::
@@ -202,7 +202,7 @@ If $\mathbf{V} = \mathbf{L}$, then there is a Suslin line. So if ZF is consisten
 The first statement follows from @thm:gchl-diamond, @thm:gchl-suslin-tree and @thm:gchl-suslin-line. The second one follows from the first one and @thm:gchl-consistency.
 :::
 
-Is SH consistent too? It is, and this needs forcing. S. Tennenbaum, and independently T. Jech, first used forcing to get a Suslin tree [@tennenbaum1968; @jech1967]. R. Solovay and Tennenbaum then found a model in which there is no Suslin tree [@solovaytennenbaum1971]. We construct such a model in Chapter 7, and Chapter 9 uses the same method for other questions.
+Is SH consistent too? It is, and this needs forcing. S. Tennenbaum, and independently T. Jech, first used forcing to get a Suslin tree [@tennenbaum1968; @jech1967]. R. Solovay and Tennenbaum then found a model in which there is no Suslin tree [@solovaytennenbaum1971]. Section 7.6 looks at a Suslin tree as a poset, and Chapter 9 constructs a model without Suslin trees.
 
 ::: check chk:gchl-suslin
 1. Let $T$ be the tree of all finite sequences of zeros and ones. What is its height? Find an infinite antichain and a cofinal branch.

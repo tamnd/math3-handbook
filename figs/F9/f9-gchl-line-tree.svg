@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.82pt" height="113.09pt" viewBox="0 0 361.82 113.09">
 <!-- figure f9-gchl-line-tree from figs/F9/f9-gchl-line-tree.py, function line_tree; fig:gchl-line-tree -->
-<metadata id="m3-figure">{"name": "f9-gchl-line-tree", "source": "figs/F9/f9-gchl-line-tree.py", "function": "line_tree", "labels": ["fig:gchl-line-tree"], "sha256": "322c9343c6a4d855019550f29693dd3de6dd93064d5df267184f888110b6f675", "alt": "Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each bar to the next larger one. Right, a tree with a node x that has two successors y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the top, with b on the left."}</metadata>
+<metadata id="m3-figure">{"name": "f9-gchl-line-tree", "source": "figs/F9/f9-gchl-line-tree.py", "function": "line_tree", "labels": ["fig:gchl-line-tree"], "sha256": "ab136c2ef0f4e2e0fbae9fe3bbd6cd8b131a8400be3f7480de5b65b98a12e890", "alt": "Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each bar to the next larger one. Right, a tree with a node x that has four successors, two of them with the names y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the top, with b on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

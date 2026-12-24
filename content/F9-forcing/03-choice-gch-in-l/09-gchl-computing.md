@@ -10,10 +10,10 @@ For finite $n$ we have $L_n = V_n$ (@prop:cstr-levels). So $L_4$ has 16 elements
 
 A direct use of @def:gchl-order would need all codes of formulas, and most of them are huge numbers. The method works for every list of formulas that is long enough to define all new sets. So we fix a short list. Let $E_k$ be the formula
 $$ x_0 = x_1 \ \vee \ x_0 = x_2 \ \vee \ \dots \ \vee \ x_0 = x_k , $$ {#eq:gchl-list}
-and let $E_0$ be a false formula. The *short list* is $E_0, E_1, E_2, \dots$ Over a finite stage it defines every subset: a set with $k$ elements is defined by $E_k$, with its elements as the parameters.
+and let $E_0$ be a false formula. The *short list* is $E_0, E_1, E_2, \dots$ Over a finite stage it defines every subset: a set with $k$ elements is defined by $E_k$, with its elements as the parameters. So for a stage with $m$ elements the finite list $E_0, \dots, E_m$ is enough.
 
 ::: algorithm alg:gchl-order (The next stage in its order)
-Input: the elements of $L_n$ in their order, and a list of formulas that defines each subset of $L_n$. Output: the elements of $L_{n+1}$ in their order.
+Input: the elements of $L_n$ in their order, and a finite list of formulas that defines each subset of $L_n$. Output: the elements of $L_{n+1}$ in their order.
 
 1. Start the output with the elements of $L_n$ in their order.
 2. For each formula $\varphi$ in the list, in the order of the list:
@@ -62,7 +62,7 @@ This table gives the places of five sets among the first 65536, if we count from
 | $4$ | 2059 | 718 | 724 |
 | $V_4$ | 65535 | 65535 | 16 |
 
-So *the order depends on the list of formulas*, and even on their order in the list. The stages do not. In both orders the first 16 places belong to $L_4$. A theorem about $<_{\mathbf{L}}$ uses only what is true for each list: it is a well-order, the stages are initial segments, and the order is absolute.
+So *the order depends on the list of formulas*, and even on their order in the list. The stages do not. In both orders the first 16 places belong to $L_4$. A theorem about $<_{\mathbf{L}}$ uses only what is true for each list that an absolute formula defines: it is a well-order, the stages are initial segments, and the order is absolute.
 
 At the stage $\omega$ the short list is not enough. It defines only the finite sets, and $L_{\omega + 1}$ contains the set of the even numbers too. From there on we need all formulas.
 

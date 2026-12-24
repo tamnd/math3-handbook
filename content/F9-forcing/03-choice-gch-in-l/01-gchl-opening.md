@@ -25,7 +25,7 @@ In case 1 all reals are in $L_{\omega_1}$. This set has only $\aleph_1$ elements
 
 The same question exists one step higher. A subset of $\omega_1$ appears at some stage. If all of them appear before the stage $\omega_2$, then there are at most $\aleph_2$ of them, and $2^{\aleph_1} = \aleph_2$. So one good answer for all infinite cardinals $\kappa$ would prove the whole [[generalized-continuum-hypothesis|generalized continuum hypothesis]] (@def:cof-gch) under the hypothesis $\mathbf{V} = \mathbf{L}$.
 
-Gödel found this answer in 1938. The idea is short, and we use it in each section of this chapter. A real may appear for the first time in a large world $L_\delta$. We choose a countable part $X$ of this world, in which the same sentences are true and which contains the real. Then we push $X$ together so that no gaps are left. The real does not change, and the small world is again one of the stages.
+Gödel found this answer in 1938. The idea is short, and it is the main tool of this chapter. A real may appear for the first time in a large world $L_\delta$. We choose a countable part $X$ of this world, in which the same sentences are true and which contains the real. Then we push $X$ together so that no gaps are left. The real does not change, and the small world is again one of the stages.
 
 ::: check chk:gchl-opening
 1. Is there a countable $\alpha$ such that each real in $\mathbf{L}$ is in $L_\alpha$? Assume $\mathbf{V} = \mathbf{L}$.

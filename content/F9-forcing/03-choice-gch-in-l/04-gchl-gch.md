@@ -45,7 +45,7 @@ Both statements are theorems of ZF with the axiom $\mathbf{V} = \mathbf{L}$. The
 
 Let $\kappa = \omega$. Under $\mathbf{V} = \mathbf{L}$ each real is in $L_{\omega_1}$, so each real appears at a countable stage. No new real comes at $\omega_1$ or later, and $\mathfrak{c} = \aleph_1$. This is case 1 of @sec:gchl-opening.
 
-Each countable stage misses some real, and this real comes at a later countable stage. So the countable $\alpha$ for which $L_{\alpha + 1}$ contains a new real are unbounded in $\omega_1$. The new reals do not come at each step. There are countable $\alpha$ with no new real in $L_{\alpha + 1}$, and even long intervals of them. The reals come in waves, and the last wave ends exactly at $\omega_1$.
+Each countable stage misses some real, and this real comes at a later countable stage. So the countable $\alpha$ for which $L_{\alpha + 1}$ contains a new real are unbounded in $\omega_1$. The new reals do not come at each step. Take $\alpha$ and $L_\beta$ as in @ex:gchl-collapse-omega-two. In $L_{\omega_2}$ it is true that each real is in $L_{\omega_1}$. So in $L_\beta$ it is true that each real is in $L_\alpha$, and no new real comes between the stages $\alpha$ and $\beta$. The reals come in waves, and there is no last wave below $\omega_1$.
 
 ::: example ex:gchl-powers (All powers are known)
 Assume $\mathbf{V} = \mathbf{L}$. The reals number $\aleph_1$, the subsets of $\omega_1$ number $\aleph_2$, and the subsets of $\omega_\omega$ number $\aleph_{\omega + 1}$. GCH also computes powers with other bases (@prop:cof-gch-powers): there are $\aleph_1^{\aleph_0} = \aleph_1$ functions from $\omega$ to $\omega_1$, and $\aleph_\omega^{\aleph_0} = \aleph_{\omega + 1}$ functions from $\omega$ to $\omega_\omega$. Nothing in the arithmetic of cardinals stays open.
@@ -58,7 +58,7 @@ The argument in the example is general. If $T$ is a transitive set of size $\kap
 *What if $\mathbf{V} \ne \mathbf{L}$?* The theorem then speaks about the inner model. In $\mathbf{L}$ the sentences AC and GCH are true, and $\mathbf{L}$ has its own cardinals. All reals of $\mathbf{L}$ are in $L_\gamma$ for $\gamma = \omega_1^{\mathbf{L}}$, and this ordinal may be countable (@ex:cstr-cardinals). In $\mathbf{V}$ there may be more reals, and the theorem says nothing about their number.
 
 ::: pitfall
-The proof does not work for a subset $B$ of $\omega_1$ and a countable submodel. Here $\pi(B) = B \cap \alpha$ by @eq:gchl-restrict, and this is another set. To keep a subset of $\kappa$ in its place we need $\kappa \subseteq X$, so $X$ has at least $\kappa$ elements. This is why the bound is $\kappa^+$ and not smaller.
+The proof does not work for a subset $B$ of $\omega_1$ and a countable submodel. Here $\pi(B) = B \cap \alpha$ by @eq:gchl-restrict, and this is another set if $B$ is unbounded in $\omega_1$. To keep a subset of $\kappa$ in its place we need $\kappa \subseteq X$, so $X$ has at least $\kappa$ elements. This is why the bound is $\kappa^+$ and not smaller.
 :::
 
 ::: check chk:gchl-gch

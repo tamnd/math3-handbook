@@ -21,8 +21,7 @@ After this chapter you can:
 - collapse a countable submodel of $L_{\omega_2}$ and find the images of $\omega_1$ and its subsets;
 - explain what Gödel's theorem says about proofs in ZFC, and what it does not say;
 - state the diamond principle and use it in a construction of length $\omega_1$;
-- build an Aronszajn tree in ZFC and a Suslin tree from $\Diamond$;
-- turn a Suslin line into a Suslin tree and back.
+- build an Aronszajn tree in ZFC and a Suslin tree from $\Diamond$, and turn a Suslin line into a Suslin tree and back.
 
 ## Prerequisites
 
