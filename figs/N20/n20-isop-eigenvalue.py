@@ -3,7 +3,7 @@
 The function sum_j a_j J_{kj}(s r) cos(kj t) satisfies -Laplace u = s^2 u and has the symmetry of the polygon with k sides. The program
 looks for the least s for which such a sum with 9 terms is nearly 0 at 60 points of half a side, measured against its size inside
 (the method of particular solutions). It checks the triangle and the square against 4 pi^2 / sqrt(3) and 2 pi^2, and all values
-against the finite differences of the Go package.
+against the finite differences of the Go package, which are in the table of the chapter.
 """
 
 import math
@@ -62,6 +62,8 @@ DISC = math.pi * 2.404825557695773 ** 2
 print("eigenvalues", [round(v, 4) for v in VAL], round(DISC, 4))
 assert abs(VAL[0] - 4 * math.pi ** 2 / math.sqrt(3)) < 2e-3 and abs(VAL[1] - 2 * math.pi ** 2) < 2e-3
 assert all(v > DISC for v in VAL)
+for k, v in {3: 22.79, 4: 19.74, 5: 18.92, 6: 18.59, 8: 18.34, 12: 18.22}.items():
+    assert abs(VAL[k - 3] - v) < 0.008
 ALT = ("Ten points show the first eigenvalue against the number of sides from 3 to 12. The first point is at 22.79 and the second at "
        "19.74. The next points are lower, and they come close to a dashed line at 18.17, the value of the disc.")
 

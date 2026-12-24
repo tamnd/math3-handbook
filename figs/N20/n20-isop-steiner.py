@@ -1,6 +1,6 @@
 """N20, Chapter 7, fig:isop-steiner. An L-shaped polygon after one, two and six Steiner symmetrizations in random directions.
 
-The angles are pi x / (2^31 - 1) with x -> 48271 x mod 2^31 - 1 and the start 1, as in the Go package of the chapter. The program
+The angles are pi x / (2^31 - 1) with x -> 48271 x mod 2^31 - 1 and the start 1, as in the Go package of the chapter. The first number is not used. The program
 symmetrizes a polygon in vertical strips, checks that the area is 5 each time and that the perimeter falls, and compares the
 perimeters with the table of the chapter. The pictures are turned back, so that all of them have the same axes.
 """
@@ -60,7 +60,7 @@ def steiner(p):
 
 P = np.array([(0, 0), (3, 0), (3, 1), (1, 1), (1, 3), (0, 3)], dtype=float)
 P -= center(P)
-SHOW, seed, total, last = {0: (P, None)}, 1, 0.0, perimeter(P)
+SHOW, seed, total, last = {0: (P, None)}, 48271, 0.0, perimeter(P)
 for k in range(1, 7):
     seed = seed * 48271 % M
     t = math.pi * seed / M
@@ -72,7 +72,7 @@ for k in range(1, 7):
     SHOW[k] = turn(P, -total), total
 PER = {k: perimeter(SHOW[k][0]) for k in (0, 1, 2, 6)}
 print("perimeters", PER)
-assert abs(PER[0] - 12) < 1e-9
+assert [round(PER[k], 3) for k in (0, 1, 2, 6)] == [12, 11.184, 9.585, 8.091]
 ALT = ("Four pictures of the same area. The first is an L-shaped polygon. The second and the third are irregular polygons that are "
        "symmetric to a dashed line. The fourth, after six steps, is nearly round. Under them are the perimeters.")
 

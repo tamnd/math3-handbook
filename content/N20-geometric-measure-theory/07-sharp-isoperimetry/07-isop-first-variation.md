@@ -36,7 +36,7 @@ The measure $\mathcal{H}^{n-1}(\partial^*E) = P(E)$ is finite. Integrate and use
 
 The number $\operatorname{div}_E X$ is the *tangential divergence*. It leaves out the stretch in the direction of the normal, which does not change the area.
 
-Let $0 < |E| < \infty$ and $P(E) < \infty$. We call $E$ **critical** for the isoperimetric problem if $\int_{\partial^*E} \operatorname{div}_E X = 0$ for all $X \in C_c^1(\mathbb{R}^n; \mathbb{R}^n)$ with $\int_{\partial^*E} X \cdot \nu_E = 0$.
+Let $0 < |E| < \infty$ and $P(E) < \infty$. We call $E$ *critical* for the isoperimetric problem if $\int_{\partial^*E} \operatorname{div}_E X = 0$ for all $X \in C_c^1(\mathbb{R}^n; \mathbb{R}^n)$ with $\int_{\partial^*E} X \cdot \nu_E = 0$.
 
 ::: corollary cor:isop-critical (The multiplier)
 Let $0 < |E| < \infty$ and $P(E) < \infty$.

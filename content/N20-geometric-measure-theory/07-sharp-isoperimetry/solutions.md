@@ -53,7 +53,9 @@ title: Answers and solutions
 :::
 
 ::: answer chk:isop-computing
-TODO
+1. The section over $x$ has the length $1 - x$. So we get the triangle with the corners $(0, -\frac12), (1, 0), (0, \frac12)$. The perimeter falls from $2 + \sqrt2 = 3.414$ to $1 + \sqrt5 = 3.236$.
+2. @thm:isop-steiner says that the perimeter does not increase. The turns do not change it.
+3. The polygon is scaled by $2$, so the eigenvalue is divided by $4$. This gives $\frac{18.59}{4} = 4.65$.
 :::
 
 ## Exercises
@@ -130,7 +132,9 @@ Reflect the region in the shore. The region and its image together have a bounda
 :::
 
 ::: solution exr:isop-random
-TODO
+The quotients for the seeds $1$ to $5$ are $0.9944$, $0.9992$, $0.9997$, $0.9990$ and $0.9916$. The number for the L-shaped polygon itself is $\frac{4\pi \cdot 5}{144} = 0.4363$.
+
+If we use only the two axes, then after one step in each direction the set is symmetric to both axes. It is a plus sign with $12$ corners. Its sections in both directions are intervals with the middle point $0$, so more steps do not change it. The perimeter is still $12$, and the quotient is $0.4363$. So a set that no step in two directions changes can be far from a disc.
 :::
 
 ::: solution exr:isop-wulff-max

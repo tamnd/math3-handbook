@@ -52,7 +52,7 @@ func Steiner(p []Point) []Point {
 		xs[i] = a.X
 	}
 	slices.Sort(xs)
-	xs = slices.CompactFunc(xs, func(a, b float64) bool { return b-a < 1e-12 })
+	xs = slices.CompactFunc(xs, func(a, b float64) bool { return math.Abs(b-a) < 1e-12 })
 	var low, high []Point
 	for i := 1; i < len(xs); i++ {
 		left, right := 0.0, 0.0 // the lengths at the ends of the strip
@@ -71,19 +71,24 @@ func Steiner(p []Point) []Point {
 		high = append(high, Point{xs[i-1], left}, Point{xs[i], right})
 	}
 	slices.Reverse(high)
-	return slices.CompactFunc(append(low, high...), func(a, b Point) bool {
-		return math.Hypot(a.X-b.X, a.Y-b.Y) < 1e-12
-	})
+	same := func(a, b Point) bool { return math.Hypot(a.X-b.X, a.Y-b.Y) < 1e-12 }
+	q := slices.CompactFunc(append(low, high...), same)
+	if same(q[0], q[len(q)-1]) {
+		q = q[1:]
+	}
+	return q
 }
 
 // endregion
 
 // Random returns the perimeters of p and of the polygons after 1, 2, ...,
 // rounds symmetrizations in random directions. The angles come from the
-// numbers x -> 48271 x mod 2^31 - 1 with the start seed.
+// numbers x -> 48271 x mod 2^31 - 1 with the start seed. The first number is
+// not used, because it is small for a small seed.
 func Random(p []Point, seed, rounds int) ([]float64, []Point) {
 	const m = 1<<31 - 1
 	out := []float64{Perimeter(p)}
+	seed = seed * 48271 % m
 	for range rounds {
 		seed = seed * 48271 % m
 		p = Steiner(Turn(p, math.Pi*float64(seed)/m))
