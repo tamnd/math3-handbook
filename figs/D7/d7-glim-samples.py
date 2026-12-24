@@ -18,7 +18,7 @@ for n in SIZES:
     g, x = sample(lambda s, t: s * t, n, 1)
     order = sorted(range(n), key=lambda i: x[i])
     PICTURES.append([[g[i][j] for j in order] for i in order])
-assert [round(edge_density(g), 4) for g in PICTURES] == [0.3550, 0.2425, 0.2433]
+assert all(abs(edge_density(g) - d) < 1e-4 for g, d in zip(PICTURES, (0.3550, 0.2425, 0.2433), strict=True))
 BIG = PICTURES[2]
 PICTURES[2] = [[sum(BIG[8 * i + s][8 * j + t] for s in range(8) for t in range(8)) / 64 for j in range(40)]
                for i in range(40)]
