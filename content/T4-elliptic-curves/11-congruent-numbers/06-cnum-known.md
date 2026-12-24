@@ -59,9 +59,11 @@ This is [@tian2014, Theorem 1.1]. The case $k = 0$ is @prop:cnum-heegner, and th
 
 ## Numbers that are not congruent
 
-For $n \equiv 1, 2, 3 \pmod 8$ the root number is $+1$, and the rank is even if Ш is finite. Then $n$ is congruent exactly when the rank is at least 2. The conjecture of Birch and Swinnerton-Dyer, with @thm:cnum-tunnell, predicts that most of these $n$ are not congruent. What is proved is weaker. A preprint of OpenAI, dated October 7, 2026, claims that for every elliptic curve over $\mathbb{Q}$ the analytic ranks 0 and 1 each have density $\frac12$ among its quadratic twists [@openai2026p]. This would give the prediction. The preprint is not refereed at the time of writing, and this chapter does not use it.
+For $n \equiv 1, 2, 3 \pmod 8$ the root number is $+1$, and the rank is even if Ш is finite. Then $n$ is congruent exactly when the rank is at least 2. The conjecture of Birch and Swinnerton-Dyer, with @thm:cnum-tunnell, predicts that most of these $n$ are not congruent. Burungale and Tian proved this in 2026 [@burungaletian2026, Theorem 1.2]. They show that $L(E_n, 1) \neq 0$ for a set of density 1 among the squarefree $n \equiv 1, 2, 3 \pmod 8$. For these $n$ the rank is 0 by the theorem of Coates and Wiles, so $n$ is not congruent. Their proof uses Smith's theorem on the distribution of the Selmer groups for the powers of 2 [@smith2026]. A set of density 1 can leave out infinitely many $n$, so the theorem does not decide a given $n$.
 
-Heath-Brown studied the Selmer rank $s$ of Chapter 5 on average over squarefree $n$ [@heathbrown1993; @heathbrown1994]. He proved that the average of $2^s$ over the squarefree $n \leq X$ with $n \equiv 1 \pmod 8$ tends to 3 as $X$ grows, and the same for $n \equiv 3 \pmod 8$. We cite this.
+A preprint of OpenAI, dated October 7, 2026, claims that for every elliptic curve over $\mathbb{Q}$ the analytic ranks 0 and 1 each have density $\frac12$ among its quadratic twists [@openai2026p]. The preprint is not refereed at the time of writing, and this chapter does not use it.
+
+An older and weaker result has a short proof from an average. Heath-Brown studied the Selmer rank $s$ of Chapter 5 on average over squarefree $n$ [@heathbrown1993; @heathbrown1994]. He proved that the average of $2^s$ over the squarefree $n \leq X$ with $n \equiv 1 \pmod 8$ tends to 3 as $X$ grows, and the same for $n \equiv 3 \pmod 8$. We cite this.
 
 ::: proposition prop:cnum-third (A third are not congruent)
 Let $\varepsilon > 0$. For all large $X$, at least a proportion $1/3 - \varepsilon$ of the odd squarefree $n \leq X$ with $n \equiv 1 \pmod 8$ are not congruent. The same holds for $n \equiv 3 \pmod 8$.
@@ -75,7 +77,7 @@ The data below 1000 go further. Of the 199 odd squarefree $n < 1000$ with $n \eq
 
 | $n \bmod 8$ | Root number | Proved | Predicted |
 | --- | --- | --- | --- |
-| 1, 2, 3 | $+1$ | not congruent when Tunnell's criterion fails (@thm:cnum-tunnell); congruent when a point is found | congruent exactly when the criterion holds |
+| 1, 2, 3 | $+1$ | not congruent for a set of $n$ of density 1; not congruent when Tunnell's criterion fails (@thm:cnum-tunnell); congruent when a point is found | congruent exactly when the criterion holds |
 | 5, 6, 7 | $-1$ | congruent for $p$ and $2p$ (@prop:cnum-heegner) and for Tian's families (@prop:cnum-tian); congruent when a point is found | always congruent |
 
 @fig:cnum-history puts the results of this chapter in order.

@@ -1,13 +1,13 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/summary.md
-source_hash: "b3626e36"
+source_hash: "8214ee40"
 translator: agent
 reviewed_by: ""
 ---
 
 - Sai số trong một lớp modulo $q$ là một trung bình theo các đặc trưng modulo $q$. Ta có thể thay chúng bằng các đặc trưng nguyên thủy, và việc này tốn $O(\log^2 qy)$ (@lem:anbv-reduction). Khi đó một đặc trưng nguyên thủy modulo $r$ được tính với trọng số khoảng $\frac{1}{\varphi(r)}$, sai khác một lôgarit (@lem:anbv-phi-sum).
-- Các dẫn tử tới một lũy thừa của $\log x$ cần định lý Siegel-Walfisz (@lem:anbv-small-conductors). Chứng minh của nó không cho cách nào để tính các hằng số.
+- Các dẫn tử tới một lũy thừa của $\log x$ cần định lý Siegel-Walfisz (@lem:anbv-small-conductors). Với các lũy thừa lớn, chứng minh của nó không cho cách nào để tính hằng số trong số hạng sai số.
 - Với các dẫn tử lớn hơn, đồng nhất thức Vaughan và sàng lớn chặn tổng của mọi $\max_y |\psi(y, \chi)|$ bởi $(x + x^{5/6} Q + x^{1/2} Q^2) \log^4 x$ (@thm:anbv-vaughan-mean).
 - Các sai số lớn nhất với mọi $q \le \sqrt x \, (\log x)^{-A - 5}$ có tổng là $O_A(x (\log x)^{-A})$ (@thm:anbv-bombieri-vinogradov). Điều này cũng đúng cho $\pi$ (@cor:anbv-pi-form), với các trọng số $\tau(q)^k$ và một lũy thừa lớn hơn (@cor:anbv-weighted), và cho $\mu$ (@thm:anbv-mobius).
 - Trung bình bình phương trên mọi lớp là nhỏ với các môđun tới $x (\log x)^{-A}$ (@thm:anbv-bdh). Nó không nói gì về lớp xấu nhất hoặc về một lớp cố định.
