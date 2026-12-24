@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N12-spectral-theory/12-scattering/solutions.md
-source_hash: "f844ba60"
+source_hash: "a8a86ba0"
 translator: agent
 reviewed_by: ""
 ---
