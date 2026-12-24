@@ -34,7 +34,7 @@ The group $\mathbb{Z}$ does not have property (T). By @eq:kazh-shift its represe
 
 This excludes free groups and fundamental groups of closed orientable surfaces of genus at least $1$. It does not exclude $SL(2, \mathbb{Z})$, whose abelianization has $12$ elements (@cor:bsth-sl2-free). We come back to this group in the next section.
 
-The functions $f_n$ on $\mathbb{Z}$ are the indicator functions of sets with a small boundary, up to a factor. In Chapter 7 the groups with such sets had a name.
+Up to a factor the functions $f_n$ on $\mathbb{Z}$ are the indicator functions of sets with a small boundary. The groups with such sets are the amenable groups of Chapter 7.
 
 ::: theorem thm:kazh-amenable (Amenable groups with property (T))
 An amenable group with property (T) is finite.
@@ -48,9 +48,7 @@ $$ \| \rho(s)f - f \|^2 = \frac{|Fs^{-1} \setminus F| + |F \setminus Fs^{-1}|}{|
 So $f$ is $(S, \varepsilon)$-invariant, and there is a function $\neq 0$ in $\ell^2(G)$ that all $\rho(g)$ fix. It is constant, so $G$ is finite.
 :::
 
-Hence an infinite group cannot be amenable and have property (T). More is true: the image of a group with property (T) in an amenable group is finite, since the image is amenable and has property (T). For example, each homomorphism from such a group to a solvable group has a finite image.
-
-There are many groups between the two classes. The free group $F_2$ is not amenable and does not have property (T).
+More is true: the image of a group with property (T) in an amenable group is finite, since the image is amenable and has property (T). There are many groups between the two classes. The free group $F_2$ is not amenable and does not have property (T).
 
 ::: check chk:kazh-first
 1. Show that $SL(3, \mathbb{Q})$ is not finitely generated. Why does it follow that it does not have property (T)?

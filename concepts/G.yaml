@@ -12069,6 +12069,86 @@
   prerequisites: [cayley-graph]
   mathlib: none
 
+# G17 Geometric Group Theory, Chapter 8: Kazhdan's property (T).
+- id: almost-invariant-vectors
+  term:
+    en: almost invariant vectors
+    vi: vectơ hầu bất biến
+  forms:
+    en: [almost invariant vector]
+    vi: [các vectơ hầu bất biến]
+  home: G17/08-property-t/02-kazh-pairs
+  prerequisites: [hilbert-space, unitary-operator]
+  mathlib: none
+- id: kazhdan-pair
+  term:
+    en: Kazhdan pair
+    vi: cặp Kazhdan
+  forms:
+    en: [Kazhdan pairs]
+    vi: [các cặp Kazhdan]
+  home: G17/08-property-t/02-kazh-pairs
+  prerequisites: [almost-invariant-vectors]
+  mathlib: none
+- id: property-t
+  term:
+    en: Kazhdan's property (T)
+    vi: tính chất (T) của Kazhdan
+  forms:
+    en: [property (T)]
+    vi: [tính chất (T)]
+  home: G17/08-property-t/02-kazh-pairs
+  prerequisites: [kazhdan-pair]
+  mathlib: none
+- id: affine-isometric-action
+  term:
+    en: affine isometric action
+    vi: tác động đẳng cự afin
+  forms:
+    en: [affine isometric actions]
+    vi: [các tác động đẳng cự afin]
+  home: G17/08-property-t/04-kazh-affine
+  prerequisites: [group-action, hilbert-space]
+  mathlib: none
+- id: property-fh
+  term:
+    en: property (FH)
+    vi: tính chất (FH)
+  home: G17/08-property-t/04-kazh-affine
+  prerequisites: [affine-isometric-action]
+  mathlib: none
+- id: zuk-criterion
+  term:
+    en: Żuk's criterion
+    vi: tiêu chuẩn Żuk
+  home: G17/08-property-t/05-kazh-zuk
+  prerequisites: [property-t]
+  mathlib: none
+- id: relative-property-t
+  term:
+    en: relative property (T)
+    vi: tính chất (T) tương đối
+  home: G17/08-property-t/06-kazh-sl3
+  prerequisites: [property-t]
+  mathlib: none
+- id: bounded-generation
+  term:
+    en: bounded generation
+    vi: tính sinh bị chặn
+  home: G17/08-property-t/06-kazh-sl3
+  prerequisites: []
+  mathlib: none
+- id: expander-family
+  term:
+    en: expander family
+    vi: họ đồ thị giãn nở
+  forms:
+    en: [expander families]
+    vi: [các họ đồ thị giãn nở]
+  home: G17/08-property-t/07-kazh-expanders
+  prerequisites: [graph-spectrum]
+  mathlib: none
+
 # G17 Geometric Group Theory, Chapter 9: CAT(0) spaces and the groups that act on them.
 - id: cat-zero-space
   term:

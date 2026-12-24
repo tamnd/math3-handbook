@@ -2287,6 +2287,8 @@ symbols:
         meaning: the logistic function 1/(1 + e^(-x))
       - scope: T8
         meaning: 'the length of a polynomial P, the sum of the absolute values of its coefficients, as L(P)'
+      - scope: G17/08-property-t
+        meaning: 'the link graph of a finite set S of generators, as L(S)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2568,6 +2570,8 @@ symbols:
         meaning: 'the weights that certify the value f(x), as \alpha(x)'
       - scope: P8/03-concentration
         meaning: 'the concentration function of a metric space with a probability measure'
+      - scope: G17/08-property-t
+        meaning: 'an affine isometric action of a group on a Hilbert space, as \alpha(g)'
   # D1 Discrete Mathematics, Chapter 15
   - latex: 'H_{.}'
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
@@ -3931,6 +3935,8 @@ symbols:
         meaning: 'a constant in the large sieve inequality, the best one or a bound for it'
       - scope: G17/03-growth
         meaning: 'the operator 1 - A for the mean A of the right translations by the generators of a group'
+      - scope: G17/08-property-t
+        meaning: 'the element |S| - \sum_{s \in S} s of the group ring for a finite set S of generators'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -14566,6 +14572,8 @@ symbols:
         meaning: 'the sawtooth function, the fractional part of x minus 1/2'
       - scope: G17
         meaning: 'the number of elements of the ball B(n) of a group'
+      - scope: G17/08-property-t
+        meaning: 'the cocycle of an affine isometric action, the image of 0 under \alpha(g), as b(g)'
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'

@@ -2,7 +2,7 @@
 title: Expanders
 ---
 
-A network with $n$ nodes and few cables should stay connected when some cables fail. So each set of at most half of the nodes should have many cables to the other nodes. In 1973 Margulis found the first explicit networks of this kind, and property (T) was his tool [@margulis1973; @hoory2006].
+In a good network each set of at most half of the nodes has many cables to the other nodes, although each node has only few cables. In 1973 Margulis found the first explicit networks of this kind, and property (T) was his tool [@margulis1973; @hoory2006].
 
 ::: definition def:kazh-expander (Expander family)
 An **expander family** is a sequence of finite connected graphs $\Gamma_1, \Gamma_2, \dots$ with the following properties. All vertices of all graphs have the same number $d$ of edges, the number of the vertices goes to infinity, and there is a $c > 0$ with $\lambda_1(\Gamma_i) \geq c$ for all $i$. Here $\lambda_1$ is the least positive eigenvalue of $1 - A$, and $A$ takes the mean over the $d$ neighbours.
@@ -18,7 +18,7 @@ Let $\Gamma$ be a finite connected graph with $d$ edges at each vertex, and let 
 Let $V$ be the set of the vertices and $f = 1_F - \frac{|F|}{|V|}$. This function has the sum $0$, so $\langle (1 - A)f, f \rangle \geq \lambda_1\|f\|^2$. As in @eq:kazh-link-energy the left side is $\frac1d \sum |f(x) - f(y)|^2$ over the edges, which is $\frac1d|\partial F|$. And $\|f\|^2 = |F|\big( 1 - \frac{|F|}{|V|} \big) \geq \frac12|F|$.
 :::
 
-Now let $G$ be a group with the finite set $S$ of generators, and let $N$ be a normal subgroup of finite index. Let $\Gamma(G/N)$ be the graph with the vertex set $G/N$ in which each $s \in S$ gives an edge from $x$ to $xs$ for each $x$. So each vertex has $2|S|$ edges, one for each $s$ and one for each $s^{-1}$, also if some of them become equal in $G/N$.
+Now let $G$ be a group with the finite set $S$ of generators, and let $N$ be a normal subgroup of finite index. Let $\Gamma(G/N)$ be the graph with the vertex set $G/N$ in which each $s \in S$ gives an edge from $x$ to $xs$ for each $x$. So each vertex has $2|S|$ edges, also if some generators become equal in $G/N$.
 
 ::: theorem thm:kazh-margulis (Margulis)
 Let $(S, \varepsilon)$ be a Kazhdan pair of $G$. For each normal subgroup $N$ of finite index
@@ -32,8 +32,6 @@ $$ \langle (1 - A)f, f \rangle = \frac{1}{4|S|} \sum_{s \in S} \big( \|\rho(s)f 
 since $s_0$ and $s_0^{-1}$ move $f$ by the same length.
 :::
 
-So one Kazhdan pair of one infinite group is a bound for infinitely many finite graphs.
-
 ::: example ex:kazh-sl3-gaps (The groups SL(3, Z/p))
 Reduction mod a prime $p$ sends $SL(3, \mathbb{Z})$ onto $SL(3, \mathbb{Z}/p)$, since the elementary matrices generate this group too. Its order is $p^3(p^3 - 1)(p^2 - 1)$. With the six elementary matrices each vertex has $12$ edges. For $p = 2$ each $e_{ij}$ is its own inverse, and its edges are double. The gaps come from a program, and beside them stand the gaps of the cycles with the same number of vertices.
 
@@ -44,7 +42,7 @@ Reduction mod a prime $p$ sends $SL(3, \mathbb{Z})$ onto $SL(3, \mathbb{Z}/p)$, 
 | $5$ | $372000$ | 0.147 | $1.4 \cdot 10^{-10}$ |
 | $7$ | $5630688$ | 0.123 | $6.2 \cdot 10^{-13}$ |
 
-The bound @eq:kazh-margulis with $\varepsilon = \frac{1}{480}$ is only $3.6 \cdot 10^{-7}$, but it holds for all $p$. The computer proof of [@kalubanowak2018] gives $0.0450$ for all finite quotients of $SL(3, \mathbb{Z})$. By @prop:kazh-boundary, in each of these graphs a set $F$ of at most half of the vertices has at least $0.27\,|F|$ edges to its complement.
+The bound @eq:kazh-margulis with $\varepsilon = \frac{1}{480}$ is only $3.6 \cdot 10^{-7}$, but it holds for all $p$. The computer proof of [@kalubanowak2018] gives $0.0450$ for all finite quotients of $SL(3, \mathbb{Z})$.
 :::
 
 ::: figure fig:kazh-gaps {fig=g17-kazh-gaps width=0.85}
@@ -60,7 +58,7 @@ Input: a finite group with a list of generators that contains the inverses, and 
 4. Replace $f$ by $\frac12(f + Af)$, normalize it as in step 2, and go to step 3.
 :::
 
-All eigenvalues of $\frac12(1 + A)$ are in $[0, 1]$, so an eigenvalue $-1$ of $A$ does no harm. On the functions with the sum $0$ the largest one is $1 - \frac12\lambda_1$, and its eigenvectors win. For each $f$ of the iteration $E \geq \lambda_1$, so the output is never too small, except for rounding.
+All eigenvalues of $\frac12(1 + A)$ are in $[0, 1]$. On the functions with the sum $0$ the largest one is $1 - \frac12\lambda_1$, and its eigenvectors win. Always $E \geq \lambda_1$, so the output is never too small, except for rounding.
 
 ```go file=examples/G17/property_t/gap.go region=gap
 ```

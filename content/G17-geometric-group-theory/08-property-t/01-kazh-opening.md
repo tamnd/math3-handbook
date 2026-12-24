@@ -14,9 +14,9 @@ The function $f_{25}$ (filled dots) and its translate $\pi(2)f_{25}$ (circles). 
 
 A finite group behaves differently. Let $G$ have $m$ elements, and suppose that each $g \in G$ moves a vector $v$ of length $1$ by less than $1$. The mean $\bar v = \frac1m \sum_g \pi(g)v$ is fixed by the group. Its distance from $v$ is less than $1$, so it is not $0$. Here an almost invariant vector has an invariant vector near it.
 
-For which infinite groups does an almost invariant vector always have such a reason? The question is about all actions of the group on Hilbert spaces at the same time. So the property looks hard to check, and it is not evident that an infinite group can have it. Kazhdan defined it in 1967 and proved it for many groups of matrices, among them $SL(3, \mathbb{Z})$ [@kazhdan1967].
+For which infinite groups does an almost invariant vector always have such a reason? The question is about all actions of the group on Hilbert spaces at the same time. So it is not evident that an infinite group can have this property. Kazhdan defined it in 1967 [@kazhdan1967].
 
-We will first derive what the property implies. An infinite group that has it is far from $\mathbb{Z}$ and far from all amenable groups. It is finitely generated, and it fixes a point whenever it acts on a Hilbert space or on a tree. Then we prove the property in three ways: from the eigenvalues of a finite graph, from the motion of measures on a torus, and from an equation in the group ring that a computer can find. Between them stands an application of 1973: the finite quotients of one infinite group give networks with few edges in which every set of vertices has a large boundary.
+We first derive what the property implies: such a group is finitely generated, and it fixes a point whenever it acts on a Hilbert space or on a tree. Then we prove the property in three ways: from the eigenvalues of a finite graph, from the motion of measures on a torus, and from an equation in the group ring that a computer can find.
 
 ::: check chk:kazh-opening
 1. For which $n$ does each of the translations by $1$, $2$ and $3$ move $f_n$ by less than $\frac{1}{10}$?

@@ -2,7 +2,7 @@
 title: The group SL(3, Z)
 ---
 
-In $SL(3, \mathbb{Z})$ lie copies of $\mathbb{Z}^2$, and each of them is moved by a copy of $SL(2, \mathbb{Z})$. Neither of these two groups has property (T). But together they force each almost invariant vector to be near a vector that $\mathbb{Z}^2$ fixes. Six such copies then control all of $SL(3, \mathbb{Z})$.
+$SL(3, \mathbb{Z})$ contains copies of $\mathbb{Z}^2$, and a copy of $SL(2, \mathbb{Z})$ acts on each of them. Neither of these two groups has property (T). But together they force each almost invariant vector to be near a vector that $\mathbb{Z}^2$ fixes. Three such copies then control all of $SL(3, \mathbb{Z})$.
 
 ## Relative property (T)
 
@@ -10,7 +10,7 @@ In $SL(3, \mathbb{Z})$ lie copies of $\mathbb{Z}^2$, and each of them is moved b
 Let $N$ be a normal subgroup of $G$. The pair $(G, N)$ has **relative property (T)** if there are a finite set $S \subseteq G$ and an $\varepsilon > 0$ such that each unitary representation of $G$ with an $(S, \varepsilon)$-invariant vector has a vector $\neq 0$ that $N$ fixes. Then $(S, \varepsilon)$ is a *Kazhdan pair of $(G, N)$*.
 :::
 
-For $N = G$ this is property (T). @lem:kazh-near holds in this setting too, with the projection $P$ to the space $\mathcal{H}^N$ of the vectors that $N$ fixes, and with $g \in N$ in the second inequality. The proof is the same, since $\pi(g)\mathcal{H}^N = \mathcal{H}^{gNg^{-1}} = \mathcal{H}^N$.
+For $N = G$ this is property (T). @lem:kazh-near holds here too, with the projection $P$ to the space $\mathcal{H}^N$ of the vectors that $N$ fixes, and with $g \in N$ in the second inequality. The proof is the same, since $\pi(g)\mathcal{H}^N = \mathcal{H}^{gNg^{-1}} = \mathcal{H}^N$.
 
 The group $SL(2, \mathbb{Z})$ acts on the column vectors of $\mathbb{Z}^2$. In $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$ the product is $(m, g)(m', g') = (m + gm', gg')$, and $gmg^{-1} = gm$ for $m \in \mathbb{Z}^2$. Let $e_1 = \binom10$, $e_2 = \binom01$ and
 $$ u = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \qquad l = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix} . $$
@@ -19,11 +19,11 @@ $$ u = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \qquad l = \begin{pmatrix}
 Let $S = \{ e_1, e_2, u, l \}$. Then $(S, \frac15)$ is a Kazhdan pair of $(\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z}), \mathbb{Z}^2)$. So this pair has relative property (T).
 :::
 
-Burger proved that the pair has the property, and Shalom gave a proof with the number $\frac1{10}$ [@shalom1999, Theorem 2.1]. Ours is his proof with a change in one estimate.
+The property of this pair is a result of Burger. We follow Shalom, who has the number $\frac1{10}$ [@shalom1999, Theorem 2.1].
 
 ## A measure on the torus
 
-The characters of $\mathbb{Z}^2$ are the maps $m \mapsto e(m \cdot \theta)$ with $e(x) = e^{2\pi ix}$, for $\theta$ in the torus $\mathbb{T}^2 = \mathbb{R}^2/\mathbb{Z}^2$. A unit vector in a representation gives a probability measure on the set of the characters.
+The characters of $\mathbb{Z}^2$ are the maps $m \mapsto e(m \cdot \theta)$ with $e(x) = e^{2\pi ix}$, for $\theta$ in the torus $\mathbb{T}^2 = \mathbb{R}^2/\mathbb{Z}^2$.
 
 ::: lemma lem:kazh-measure (The measure of a vector)
 Let $\pi$ be a unitary representation of $\mathbb{Z}^2$ on $\mathcal{H}$, and let $P$ be the projection to its fixed vectors. For each $v \in \mathcal{H}$ there is exactly one finite Borel measure $\mu_v$ on $\mathbb{T}^2$ with
@@ -49,11 +49,11 @@ $$ \int f \, d\mu_v - \int f \, d\mu_w = \langle Bv, v \rangle - \langle Bw, w \
 The absolute value is at most $\frac12\|v - w\| \cdot \|v + w\| \leq \|v - w\|$. The indicator function of $E$ is a limit of such functions $f$ in $L^1(\mu_v + \mu_w)$ (@thm:rmk-cc-dense, and cut off at $0$ and $1$).
 :::
 
-Now let $\pi$ be a representation of $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$. For $g \in SL(2, \mathbb{Z})$
+In a representation $\pi$ of $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$ we have for $g \in SL(2, \mathbb{Z})$
 $$ \langle \pi(m)\pi(g)v, \pi(g)v \rangle = \langle \pi(g^{-1}m)v, v \rangle = \int e\big( m \cdot (g^{-1})^{\mathsf T}\theta \big) \, d\mu_v(\theta) , $$
 and $(g^{-1})^{\mathsf T}\theta \in E$ means $\theta \in g^{\mathsf T}E$. So the group moves the measure by the transposed matrices:
 $$ \mu_{\pi(g)v}(E) = \mu_v(g^{\mathsf T}E) . $$ {#eq:kazh-transpose}
-Note that $u^{\mathsf T} = l$ and $l^{\mathsf T} = u$. If $v$ is almost invariant, then $\mu_v$ is almost invariant under $u$ and $l$. But near $0$ these two matrices push the points of the plane apart.
+Note that $u^{\mathsf T} = l$ and $l^{\mathsf T} = u$. If $v$ is almost invariant, then so is $\mu_v$ under $u$ and $l$. But near $0$ these two matrices push the points of the plane apart.
 
 ::: proof
 (of @thm:kazh-relative) Suppose that a representation has a unit vector $v$ that each element of $S$ moves by less than $\varepsilon = \frac15$, and that $\mathbb{Z}^2$ fixes no vector $\neq 0$. Let $\mu = \mu_v$. Then $\mu(\mathbb{T}^2) = 1$ and $\mu(\{ 0 \}) = 0$.
@@ -79,15 +79,15 @@ But for $\varepsilon = \frac15$ the right side is $0.88$.
 Left: the two double sectors in the square $Q$. Middle: the images of $E_+$ under $u$ and $l$ are disjoint and stay in $W_+$. Right: the images of $E_-$ under $u^{-1}$ and $l^{-1}$ are disjoint and stay in $W_-$. The dashed square has the side $1$.
 :::
 
-The largest $\varepsilon$ for which this argument works is the root $\frac{\sqrt6}{2} - 1 = 0.2247$ of $4\varepsilon + 2\varepsilon^2 = 1$. @exr:kazh-explicit improves the number to $\sin 15^\circ = 0.2588$.
+@exr:kazh-explicit improves the number $\frac15$ to $\sin 15^\circ = 0.2588$.
 
-## Six copies
+## Three copies
 
 The *elementary matrix* $e_{ij}$ with $i \neq j$ has the entry $1$ on the diagonal and at the place $(i, j)$, and $0$ elsewhere. The power $e_{ij}^k$ has the entry $k$ at this place.
 
 For each column $j$ the two matrices $e_{ij}$ with $i \neq j$ generate a group $N_j \cong \mathbb{Z}^2$. The matrices of $SL(3, \mathbb{Z})$ that change only the other two coordinates form a group $H_j \cong SL(2, \mathbb{Z})$. For $j = 3$ the products are
 $$ \begin{pmatrix} g & m \\ 0 & 1 \end{pmatrix} \begin{pmatrix} g' & m' \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} gg' & m + gm' \\ 0 & 1 \end{pmatrix} . $$
-So $N_3H_3 \cong \mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$, and $e_{13}, e_{23}, e_{12}, e_{21}$ correspond to $e_1, e_2, u, l$. With another order of the coordinates we get the same for the columns $1$ and $2$ (@fig:kazh-matrices). Each of the six elementary matrices lies in one group $N_j$, and all generators of the three copies are among these six matrices.
+So $N_3H_3 \cong \mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$, and $e_{13}, e_{23}, e_{12}, e_{21}$ correspond to $e_1, e_2, u, l$. With another order of the coordinates we get the same for the columns $1$ and $2$ (@fig:kazh-matrices). Each elementary matrix lies in one group $N_j$, and the generators of the three copies are the six elementary matrices.
 
 ::: figure fig:kazh-matrices {fig=g17-kazh-matrices width=0.95}
 The three copies of $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$ in $SL(3, \mathbb{Z})$. The dark places in the column $j$ belong to $N_j$, the light places to $H_j$.
@@ -103,7 +103,7 @@ For example $\mathbb{Z}^n$ has the property. The free group $F_2$ and $SL(2, \ma
 Each matrix in $SL(3, \mathbb{Z})$ is a product of at most $48$ powers $e_{ij}^k$ of elementary matrices.
 :::
 
-A proof with this number is in [@bekka2008, Theorem 4.1.3]. It uses the theorem of Dirichlet on primes in arithmetic progressions. Row operations alone do not give it: the number of the steps of the algorithm of Euclid has no bound.
+A proof with this number is in [@bekka2008, Theorem 4.1.3]. The algorithm of Euclid does not give it, since the number of its steps has no bound.
 
 ::: theorem thm:kazh-sl3 (SL(3, Z) has property (T))
 Let $S$ be the set of the six elementary matrices. Then $(S, \frac{1}{480})$ is a Kazhdan pair of $SL(3, \mathbb{Z})$.
@@ -112,10 +112,10 @@ Let $S$ be the set of the six elementary matrices. Then $(S, \frac{1}{480})$ is 
 ::: proof
 Let $\pi$ be a unitary representation with a unit vector $v$ that each $e_{ij}$ moves by less than $\frac{1}{480}$. Choose $\delta < \frac{1}{96}$ such that they all move $v$ by at most $\delta \cdot \frac15$. We restrict $\pi$ to $N_jH_j$. By @thm:kazh-relative and @lem:kazh-near for the pair $(N_jH_j, N_j)$, each element of $N_j$ moves $v$ by at most $2\delta$. So for all $i \neq j$ and *all* $k \in \mathbb{Z}$
 $$ \| \pi(e_{ij}^k)v - v \| \leq 2\delta < \frac{1}{48} . $$
-For a product, $\|\pi(gh)v - v\| \leq \|\pi(g)v - v\| + \|\pi(h)v - v\|$. By @thm:kazh-carter-keller each $g \in SL(3, \mathbb{Z})$ moves $v$ by at most $96\delta < 1$. So $\pi$ has a fixed vector $\neq 0$ by @cor:kazh-bounded.
+Since $\|\pi(gh)v - v\| \leq \|\pi(g)v - v\| + \|\pi(h)v - v\|$, each $g \in SL(3, \mathbb{Z})$ moves $v$ by at most $96\delta < 1$ (@thm:kazh-carter-keller). So $\pi$ has a fixed vector $\neq 0$ by @cor:kazh-bounded.
 :::
 
-This is the method of Shalom. The number $\frac{1}{480} = 0.0021$ is far from the truth. A computer proof gives $0.3001$ for the same six matrices [@kalubanowak2018], and no number above $\sqrt{2/3} = 0.8165$ is possible [@bekka2008, Section 4.2]. With the same steps $SL(n, \mathbb{Z})$ has property (T) for each $n \geq 3$.
+This is the method of Shalom. The number $\frac{1}{480} = 0.0021$ is far from the truth: a computer proof gives $0.3001$ for the same six matrices [@kalubanowak2018].
 
 ::: check chk:kazh-sl3
 1. Which measure $\mu_v$ belongs to a vector $v$ that $\mathbb{Z}^2$ fixes? And to an eigenvector with $\pi(m)v = e(m \cdot \theta_0)v$?

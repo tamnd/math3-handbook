@@ -1,0 +1,11 @@
+key: shalom1999
+type: article
+authors: [Yehuda Shalom]
+title: "Bounded generation and Kazhdan's property (T)"
+journal: "Publications Mathématiques de l'IHÉS"
+volume: 90
+year: 1999
+pages: 145-168
+doi: 10.1007/BF02698832
+open: true
+note: Theorem 2.1 gives an explicit constant for the pair of SL(2, Z) and the plane lattice. Bounded generation then gives property (T) for SL(n, Z) with an explicit constant.
