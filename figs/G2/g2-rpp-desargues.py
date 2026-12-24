@@ -32,8 +32,8 @@ R = meet(X["B"], X["C"], Y["B"], Y["C"])
 assert abs(np.linalg.det(np.array([h(P), h(Q), h(R)]))) < 1e-9
 
 ALT = ("Three lines leave a point O on the left. Each carries two points: A and A', B and B', C and C'. The "
-       "triangles ABC and A'B'C' are drawn. Their sides AB and A'B' are extended to meet at P, AC and A'C' at Q, "
-       "and BC and B'C' at R. The points P, Q and R lie on one line, drawn in colour.")
+       "triangles ABC and A'B'C' are drawn. Their sides AB and A'B' are extended to meet at P, AC and A'C' at Q, and "
+       "BC and B'C' at R. The points P, Q and R lie on one line, drawn thick and black.")
 
 
 @figure("g2-rpp-desargues", size=(3.4, 3.4), alt=ALT)

@@ -96,10 +96,10 @@ ARR = [(u, v) for u in np.linspace(-math.pi, math.pi, 12, endpoint=False) + 0.13
        for v in np.linspace(-math.pi, math.pi, 8, endpoint=False) + 0.2]
 MARKS = [(u0, v0) for u0 in (0.0, math.pi - 0.05, -math.pi + 0.05)
          for v0 in np.linspace(-math.pi, math.pi, 9)[1:-1]]
-ALT = ("Two panels. On the left, a torus standing upright, covered with arrows that point upwards along its "
-       "surface, with four dots on its vertical axis. On the right, a square with curves that carry arrows; most "
-       "curves run from one dot at the left middle to one dot at the right middle, and straight lines through the "
-       "dots on the top and bottom edges split the square.")
+ALT = ("Two panels. On the left, a torus standing upright, covered with arrows that point upwards along its surface, "
+       "with four dots on its vertical axis. On the right, a square with curves that carry arrows; most curves run "
+       "from one dot at the left middle to one dot at the right middle, and two upright straight lines, each through "
+       "a dot of the middle and a dot on the top edge, split the square.")
 
 
 @figure("g4-tlie-gradient", size=(FULL, 2.6), panels=2, view=(-72, 12), share=False, alt=ALT)

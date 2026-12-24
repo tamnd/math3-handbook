@@ -45,7 +45,7 @@ def opening(a, b, c, d):
     s = Scene(b)
     s.surface(T, color="series2", edge="series2", width=0.05, k=(0.3, 0.85))
     s.draw()
-    b.label((0, 0, -0.8), "T^2", pos="below")
+    b.label((0, 0, -1.65), "T^2", pos="below", gap=6)
     # (c) the disc with antipodal gluing; 2D points pass the camera unchanged
     c.region([(math.cos(t), math.sin(t)) for t in np.linspace(0, 2 * math.pi, 120)], color="series3", k=0.75)
     c.circle((0, 0), 1, color="ink", width=0.8)

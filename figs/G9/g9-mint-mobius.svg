@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.79pt" height="111.95pt" viewBox="0 0 334.79 111.95">
 <!-- figure g9-mint-mobius from figs/G9/g9-mint-mobius.py, function mobius; fig:mint-mobius -->
-<metadata id="m3-figure">{"name": "g9-mint-mobius", "source": "figs/G9/g9-mint-mobius.py", "function": "mobius", "labels": ["fig:mint-mobius"], "sha256": "035b49d6d7914fcb65db51e2cb5047d7666cc727c3029d0a88058b7e95965056", "alt": "Three panels. On the left, a strip with opposite arrows on its ends: a curve starts above the middle line, crosses it once and ends below it. In the middle, a strip with equal arrows: a curve runs beside the middle line. On the right, a square with two vertical lines and one horizontal line that crosses both."}</metadata>
+<metadata id="m3-figure">{"name": "g9-mint-mobius", "source": "figs/G9/g9-mint-mobius.py", "function": "mobius", "labels": ["fig:mint-mobius"], "sha256": "7ece9f0275ca5a2359a33bb7fb2b3912acf8658daf1bbeb868353344d1c0558d", "alt": "Three panels. On the left, a strip with opposite arrows on its ends: a curve starts above the middle line, crosses it once and ends below it. In the middle, a strip with equal arrows: a curve runs beside the middle line. On the right, a square with two vertical lines and one horizontal line that crosses both. The left and the right side of the square have equal arrows. On the top and the bottom side the arrows are opposite, in the left half and in the right half separately."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
