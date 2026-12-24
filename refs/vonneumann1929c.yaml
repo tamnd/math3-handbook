@@ -1,11 +1,11 @@
 key: vonneumann1929c
 type: article
 authors: [John von Neumann]
-title: "Über eine Widerspruchfreiheitsfrage in der axiomatischen Mengenlehre"
-journal: Journal für die reine und angewandte Mathematik
-volume: 160
+title: "Zur allgemeinen Theorie des Maßes"
+journal: "Fundamenta Mathematicae"
+volume: 13
 year: 1929
-pages: 227-241
-doi: 10.1515/crll.1929.160.227
+pages: 73-116
+doi: 10.4064/fm-13-1-73-116
 open: false
-note: In German. Gives a proof of relative consistency for his axiom system of set theory.
+note: "Groups with an invariant mean, and the free group behind the paradox of Banach and Tarski."

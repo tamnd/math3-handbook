@@ -1,7 +1,7 @@
 ---
 title: Hai mẫu
 source: content/P2-statistics/05-interval-estimation/03-cint-two-samples.md
-source_hash: "7d025b07"
+source_hash: "8bc849d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,13 +37,16 @@ $$ \frac{Z}{\sqrt{V/(m+n-2)}} = \frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sq
 với mọi giá trị của các tham số. Đây là một đại lượng trục, giảm theo $\mu_1 - \mu_2$, và @thm:cint-pivot-interval cho khoảng.
 :::
 
+::: lean thm:cint-two-sample-t
+:::
+
 Với dữ liệu của Ana, $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$, nên $s_p = 1.647$ và sai số chuẩn là $1.647 \sqrt{\frac18 + \frac1{10}} = 0.781$. Với $t_{16, 0.025} = 2.120$, khoảng là $2.245 \pm 1.656 = [0.59, 3.90]$ giờ. Nhãn hiệu A dùng lâu hơn, hơn từ nửa giờ đến bốn giờ.
 
 ## Phương sai không bằng nhau
 
 Nếu $\sigma_1 \ne \sigma_2$, phương sai gộp trộn lẫn hai đại lượng khác nhau, và ta mất đại lượng trục chính xác. Đây là bài toán Behrens-Fisher, và không có khoảng chính xác đơn giản nào cho nó. Câu trả lời xấp xỉ tiêu chuẩn là của Welch.
 
-::: proposition prop:cint-welch (Khoảng của Welch) {lean="none: the statement says that a law is close to a t law and gives no bound of the error, so it has no exact form"}
+::: proposition prop:cint-welch (Khoảng của Welch) {lean="none: phát biểu nói rằng một phân phối gần với một phân phối t và không cho cận nào của sai số, nên nó không có dạng chính xác"}
 Cho hai mẫu có phân phối chuẩn với các phương sai $\sigma_1^2$ và $\sigma_2^2$. Đặt $W^2 = \frac{S_1^2}{m} + \frac{S_2^2}{n}$ và
 $$ \nu = \frac{W^4}{\frac{(S_1^2/m)^2}{m - 1} + \frac{(S_2^2/n)^2}{n - 1}} . $$
 Phân phối của $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{W}$ gần với $t(\nu)$, và $\bar X - \bar Y \pm t_{\nu, \alpha/2} W$ có mức gần với $1 - \alpha$.
@@ -67,6 +70,9 @@ Cho $(X_1, Y_1), \ldots, (X_n, Y_n)$ là các cặp i.i.d. sao cho các hiệu s
 
 ::: proof
 Các $D_i$ là một mẫu chuẩn i.i.d., và @thm:cint-t-interval áp dụng cho chúng.
+:::
+
+::: lean prop:cint-paired
 :::
 
 Với dữ liệu giấc ngủ, $\bar d = 1.58$, $s_D = 1.230$, và sai số chuẩn là 0.389. Khoảng 95 phần trăm là $1.58 \pm 2.262 \cdot 0.389 = [0.70, 2.46]$ giờ, khoảng ở phần mở đầu. @fig:cint-paired cho thấy vì sao ghép cặp có ích.

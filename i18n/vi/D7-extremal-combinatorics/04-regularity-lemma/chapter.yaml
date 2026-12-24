@@ -1,0 +1,9 @@
+title: "Bổ đề chính quy Szemerédi"
+budget: 36
+concepts: [edge-density, epsilon-regular-pair, partition-energy, regular-partition, szemeredi-regularity-lemma, equitable-partition, reduced-graph, half-graph, weak-regularity-lemma, quasirandom-graph]
+figures: [d7-szrl-opening, d7-szrl-regular-pair, d7-szrl-energy, d7-szrl-boost, d7-szrl-iteration, d7-szrl-reduced, d7-szrl-half-graph, d7-szrl-weak, d7-szrl-quasirandom]
+sources: [zhao2023, diestel2017, lovasz2012, szemeredi1975, thomason1987, chunggrahamwilson1989, alonduke1994, gowers1997, friezekannan1999, moshkovitzshapira2016, foxlovasz2017, mathlib2026]
+source: content/D7-extremal-combinatorics/04-regularity-lemma/chapter.yaml
+source_hash: "935672bf"
+translator: agent
+reviewed_by: ""

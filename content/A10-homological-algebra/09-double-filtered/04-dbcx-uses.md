@@ -4,7 +4,7 @@ title: Lemmas that become short
 
 ## Exact rows and exact columns
 
-::: corollary cor:dbcx-exact (Exact lines in a half plane)
+::: corollary cor:dbcx-exact (Exact lines in a half plane) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $C$ be a double complex.
 
 1. If $C^{p,q} = 0$ for all $q < q_0$ and all columns are exact, then $\operatorname{Tot}^{\oplus}(C)$ is acyclic.
@@ -32,7 +32,7 @@ The five lemma on two rows. The kernels are in the row $0$ and the cokernels in 
 
 We often replace each term of a complex by a resolution. This does not change the cohomology.
 
-::: proposition prop:dbcx-resolution-each (Resolutions in each degree)
+::: proposition prop:dbcx-resolution-each (Resolutions in each degree) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $M$ be a complex, $C$ a double complex, and read $M$ as a double complex with the one row $0$.
 
 1. Let $C^{p,q} = 0$ for $q < 0$, and let $\eta\colon M \to C$ be a morphism of double complexes such that $0 \to M^p \to C^{p,0} \to C^{p,1} \to \cdots$ is exact for each $p$. Then $\eta\colon M \to \operatorname{Tot}^{\oplus}(C)$ is a quasi-isomorphism.

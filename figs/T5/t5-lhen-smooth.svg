@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.79pt" viewBox="0 0 378.1 168.79">
 <!-- figure t5-lhen-smooth from figs/T5/t5-lhen-smooth.py, function plot; fig:lhen-smooth -->
-<metadata id="m3-figure">{"name": "t5-lhen-smooth", "source": "figs/T5/t5-lhen-smooth.py", "function": "plot", "labels": ["fig:lhen-smooth"], "sha256": "aa4d2b21d8cd39856b468ac0351179165c94a9b35075f361800579a1cc9df75c", "alt": "Two square grids of 25 points. In the left one, x and y run from 0 to 4 modulo 5, and the filled points are (0, 1), (0, 4), (2, 1), (2, 4), (3, 1), (3, 4), (4, 2) and (4, 3). In the right one, x is 0, 5, 10, 15, 20 and y is 1, 6, 11, 16, 21, and the filled points are (0, 1), (5, 16), (10, 6), (15, 21) and (20, 11)."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lhen-smooth", "source": "figs/T5/t5-lhen-smooth.py", "function": "plot", "labels": ["fig:lhen-smooth"], "sha256": "a254c573a6ef9c2caabc427c4de861ae167bdf287a0acfebc3223b3c44d612c0", "alt": "Two square grids of 25 points. In the left one, x and y run from 0 to 4 modulo 5, and the filled points are (0, 1), (0, 4), (2, 1), (2, 4), (3, 1), (3, 4), (4, 2) and (4, 3). The point (0, 1) has a ring, and an arrow leads from it to the right grid. In the right one, x is 0, 5, 10, 15, 20 and y is 1, 6, 11, 16, 21, and the filled points are (0, 1), (5, 16), (10, 6), (15, 21) and (20, 11)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

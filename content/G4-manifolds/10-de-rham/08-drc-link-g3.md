@@ -6,7 +6,7 @@ G3 defined the Euler characteristic of a compact surface as $V - E + F$ for a tr
 
 ## Two Euler characteristics {#sec:drc-link-g3-euler link=G3}
 
-::: proposition prop:drc-euler (The two Euler characteristics agree)
+::: proposition prop:drc-euler (The two Euler characteristics agree) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $S$ be a compact surface with a triangulation $\mathcal{T}$ that has $V$ vertices, $E$ edges and $F$ faces. Then
 $$ V - E + F = b_0(S) - b_1(S) + b_2(S) = \chi(S) . $$ {#eq:drc-euler}
 :::

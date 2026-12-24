@@ -6,7 +6,7 @@ title: Tilting and derived equivalences
 
 Two rings have equivalent module categories exactly when one ring has a finitely generated projective generator with the other ring as its ring of endomorphisms (@thm:mrt-morita). For derived categories we can replace the generator by something weaker. Write $\operatorname{add} T$ for the direct summands of the finite direct sums of copies of $T$.
 
-::: definition def:tdrf-tilting (Tilting module)
+::: definition def:tdrf-tilting (Tilting module) {lean="none: Mathlib has no tilting modules and tilting complexes"}
 A left $R$-module $T$ is a **tilting module** if
 
 1. $T$ has a finite resolution by finitely generated projective modules;
@@ -17,7 +17,7 @@ A left $R$-module $T$ is a **tilting module** if
 Let $S = \operatorname{End}_R(T)^{\mathrm{op}}$. Then $T$ is an $(R, S)$-bimodule with $x \cdot s = s(x)$. By @thm:tdrf-adjunction the functor
 $$ \Psi = T \otimes^{\mathbf{L}}_S -\colon \mathsf{D}(S) \to \mathsf{D}(R) \quad \text{is left adjoint to} \quad \Phi = \mathbf{R}\operatorname{Hom}_R(T, -) . $$ {#eq:tdrf-tilting-pair}
 
-::: theorem thm:tdrf-tilting (Tilting modules give equivalences)
+::: theorem thm:tdrf-tilting (Tilting modules give equivalences) {lean="none: the statement uses tilting modules and tilting complexes, which Mathlib does not have"}
 Let $T$ be a tilting module over $R$, and let $S = \operatorname{End}_R(T)^{\mathrm{op}}$. Then $\Phi\colon \mathsf{D}(R) \to \mathsf{D}(S)$ and $\Psi$ are inverse equivalences of triangulated categories. $\Phi$ sends $T$ to $S$.
 :::
 
@@ -107,13 +107,13 @@ The second step ends, because the kernel lives on later vertices. The program fi
 
 A ring can have the same derived category as $R$ without a tilting module. Then complexes replace the module $T$.
 
-::: definition def:tdrf-equivalence (Derived equivalence and tilting complex)
+::: definition def:tdrf-equivalence (Derived equivalence and tilting complex) {lean="none: Mathlib has no tilting modules and tilting complexes"}
 A **derived equivalence** between rings $R$ and $S$ is an equivalence of triangulated categories $\mathsf{D}(R) \to \mathsf{D}(S)$. A **tilting complex** over $R$ is a perfect complex $T$ with two properties. First, $\operatorname{Hom}_{\mathsf{D}(R)}(T, T[n]) = 0$ for all $n \neq 0$. Second, $R$ belongs to the smallest triangulated subcategory of $\mathsf{D}(R)$ that contains $T$ and is closed under direct summands.
 :::
 
 A tilting module is a tilting complex. An equivalence $\mathsf{D}(S) \to \mathsf{D}(R)$ sends $S$ to a tilting complex, because perfect complexes are the compact objects (@thm:dcat-perfect). Rickard proved the converse.
 
-::: theorem thm:tdrf-rickard (Rickard)
+::: theorem thm:tdrf-rickard (Rickard) {lean="none: the statement uses tilting modules and tilting complexes, which Mathlib does not have"}
 For rings $R$ and $S$ these are equivalent.
 
 1. There is a derived equivalence $\mathsf{D}(R) \to \mathsf{D}(S)$.

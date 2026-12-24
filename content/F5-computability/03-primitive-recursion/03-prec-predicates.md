@@ -12,6 +12,9 @@ $$ \mu y \le z \, [P(x, y)] = \begin{cases} \text{the least } y \le z \text{ wit
 of the $k + 1$ arguments $x$ and $z$.
 :::
 
+::: lean def:prec-bounded-minimization
+:::
+
 Bounded minimization is a search that stops at $z$ at the latest, so it always has a value. The value $z + 1$ reports that the search failed. Chapter 4 drops the bound, and then a search may run for ever.
 
 ## The closure rules

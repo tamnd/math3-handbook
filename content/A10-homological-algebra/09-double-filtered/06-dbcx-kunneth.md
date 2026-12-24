@@ -6,7 +6,7 @@ title: The Künneth spectral sequence
 
 Let $C$ be a complex of flat right $R$-modules and $N$ a left $R$-module. The groups $H_n(C)$ do not determine $H_n(C \otimes_R N)$, but they determine a second page.
 
-::: theorem thm:dbcx-kunneth (Künneth spectral sequence)
+::: theorem thm:dbcx-kunneth (Künneth spectral sequence) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $C$ be a complex of flat right $R$-modules with $C_q = 0$ for all $q < q_0$, and let $N$ be a left $R$-module. There is a spectral sequence
 $$ E^2_{p,q} = \operatorname{Tor}_p^R(H_q(C), N) \Rightarrow H_{p+q}(C \otimes_R N) , $$ {#eq:dbcx-kunneth}
 the **Künneth spectral sequence**.

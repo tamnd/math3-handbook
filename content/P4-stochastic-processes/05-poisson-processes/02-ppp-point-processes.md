@@ -10,6 +10,9 @@ $$ N(A) = \sum_{i=1}^{\kappa} \mathbf{1}_A(X_i) , \qquad A \in \mathcal{B}(S) . 
 Suppose that there are Borel sets $S_1 \subseteq S_2 \subseteq \cdots$ with $\bigcup_n S_n = S$ and $N(S_n) < \infty$ almost surely for each $n$. Then the family $N = (N(A))_{A \in \mathcal{B}(S)}$ is a **point process** on $S$, and $X_1, \ldots, X_\kappa$ are its points.
 :::
 
+::: lean def:ppp-point-process
+:::
+
 For each $\omega$, the map $A \mapsto N(A)$ is a sum of unit point masses $\sum_{i \le \kappa} \delta_{X_i}$, so it is a measure. A point process is a random counting measure. For a measurable $f \colon S \to [0, \infty]$ the integral is the sum over the points,
 $$ \int f \, dN = \sum_{i=1}^{\kappa} f(X_i) , $$ {#eq:ppp-integral}
 and it is a random variable with values in $[0, \infty]$. The sets $S_n$ allow infinitely many points in all, for example on $\mathbb{R}$, but finitely many in each piece.
@@ -44,6 +47,9 @@ with the sum over finite $n_j$, since $s_j^\infty = 0$. A power series that vani
 
 ::: definition def:ppp-intensity (Intensity measure)
 The **intensity measure** of a point process $N$ on $S$ is $\Lambda(A) = \mathbb{E}[N(A)] \in [0, \infty]$, for $A \in \mathcal{B}(S)$.
+:::
+
+::: lean def:ppp-intensity
 :::
 
 It is a measure: for disjoint $A_1, A_2, \ldots$ we have $N(\bigcup_j A_j) = \sum_j N(A_j)$ for each $\omega$, and the expectation of a sum of nonnegative variables is the sum of the expectations. When $S = \mathbb{R}^d$ and $\Lambda$ has a density $\lambda(x)$, the value $\lambda(x) \, dx$ is the mean number of points in a small cell $dx$ at $x$. Clarke's squares suggest the constant density $537/144 \approx 3.73$ hits for each square kilometre.

@@ -11485,6 +11485,107 @@
   home: G17/02-quasi-isometries/07-qiso-cones
   prerequisites: [set-ultrafilter, quasi-isometry]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 3: Growth and Gromov's polynomial growth theorem.
+- id: growth-function-group
+  term:
+    en: growth function of a group
+    vi: hàm tăng trưởng của một nhóm
+  forms:
+    en: [growth functions of groups, growth function]
+    vi: [các hàm tăng trưởng của các nhóm, hàm tăng trưởng]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [word-metric]
+  mathlib: none
+- id: polynomial-growth-group
+  term:
+    en: group of polynomial growth
+    vi: nhóm có tăng trưởng đa thức
+  forms:
+    en: [groups of polynomial growth, polynomial growth]
+    vi: [các nhóm có tăng trưởng đa thức, tăng trưởng đa thức]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [growth-function-group]
+  mathlib: none
+- id: exponential-growth-group
+  term:
+    en: group of exponential growth
+    vi: nhóm có tăng trưởng theo hàm mũ
+  forms:
+    en: [groups of exponential growth]
+    vi: [các nhóm có tăng trưởng theo hàm mũ]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [growth-function-group]
+  mathlib: none
+- id: virtually-nilpotent-group
+  term:
+    en: virtually nilpotent group
+    vi: nhóm lũy linh ảo
+  forms:
+    en: [virtually nilpotent groups, virtually nilpotent]
+    vi: [các nhóm lũy linh ảo, lũy linh ảo]
+  home: G17/03-growth/03-grow-nilpotent
+  prerequisites: [nilpotent-group, group-index]
+  mathlib: Group.IsVirtuallyNilpotent
+- id: polycyclic-group
+  term:
+    en: polycyclic group
+    vi: nhóm đa cyclic
+  forms:
+    en: [polycyclic groups, polycyclic]
+    vi: [các nhóm đa cyclic, đa cyclic]
+  home: G17/03-growth/04-grow-solvable
+  prerequisites: [solvable-group]
+  mathlib: none
+- id: milnor-wolf-theorem
+  term:
+    en: Milnor-Wolf theorem
+    vi: định lý Milnor-Wolf
+  forms:
+    en: [theorem of Milnor and Wolf]
+    vi: [định lý của Milnor và Wolf]
+  home: G17/03-growth/04-grow-solvable
+  prerequisites: [polycyclic-group, virtually-nilpotent-group, exponential-growth-group]
+  mathlib: none
+- id: harmonic-function-group
+  term:
+    en: harmonic function on a group
+    vi: hàm điều hòa trên một nhóm
+  forms:
+    en: [harmonic functions on a group, harmonic functions on groups]
+    vi: [các hàm điều hòa trên một nhóm, các hàm điều hòa trên các nhóm]
+  home: G17/03-growth/05-grow-harmonic
+  prerequisites: [cayley-graph]
+  mathlib: none
+- id: gromov-polynomial-growth-theorem
+  term:
+    en: "Gromov's polynomial growth theorem"
+    vi: định lý Gromov về tăng trưởng đa thức
+  forms:
+    en: ["Gromov's theorem on polynomial growth"]
+    vi: [định lý Gromov về các nhóm có tăng trưởng đa thức]
+  home: G17/03-growth/08-grow-gromov
+  prerequisites: [polynomial-growth-group, virtually-nilpotent-group]
+  mathlib: none
+- id: intermediate-growth
+  term:
+    en: intermediate growth
+    vi: tăng trưởng trung gian
+  forms:
+    en: [group of intermediate growth, groups of intermediate growth]
+    vi: [nhóm có tăng trưởng trung gian, các nhóm có tăng trưởng trung gian]
+  home: G17/03-growth/09-grow-intermediate
+  prerequisites: [polynomial-growth-group, exponential-growth-group]
+  mathlib: none
+- id: grigorchuk-group
+  term:
+    en: "Grigorchuk's group"
+    vi: nhóm Grigorchuk
+  forms:
+    en: [Grigorchuk group]
+    vi: [nhóm của Grigorchuk]
+  home: G17/03-growth/09-grow-intermediate
+  prerequisites: [finitely-generated-group]
+  mathlib: none
 - id: isotopy-of-embeddings
   term:
     en: isotopy of embeddings
@@ -11563,3 +11664,641 @@
     vi: [tầm với của các đa tạp con, tầm với]
   home: G9/05-tubular-neighbourhoods/09-tubn-computing
   prerequisites: [normal-bundle, tubular-neighbourhood]
+# G17 Geometric Group Theory, Chapter 5: Ends of groups.
+- id: ends-of-graph
+  term:
+    en: ends of a graph
+    vi: đầu của một đồ thị
+  forms:
+    en: [end of a graph, space of ends]
+    vi: [các đầu của một đồ thị, không gian các đầu]
+  home: G17/05-ends-of-groups/02-gend-graph
+  prerequisites: [topological-graph, connected-component]
+  mathlib: SimpleGraph.end
+- id: ends-of-group
+  term:
+    en: ends of a group
+    vi: đầu của một nhóm
+  forms:
+    en: [end of a group]
+    vi: [các đầu của một nhóm]
+  home: G17/05-ends-of-groups/02-gend-graph
+  prerequisites: [ends-of-graph, cayley-graph, quasi-isometry]
+  mathlib: none
+- id: narrow-cut
+  term:
+    en: narrow cut
+    vi: lát cắt hẹp
+  forms:
+    en: [narrow cuts]
+    vi: [các lát cắt hẹp]
+  home: G17/05-ends-of-groups/05-gend-cuts
+  prerequisites: [ends-of-graph]
+  mathlib: none
+- id: nested-cuts
+  term:
+    en: nested cuts
+    vi: lát cắt lồng nhau
+  forms:
+    en: [nested cut]
+    vi: [các lát cắt lồng nhau]
+  home: G17/05-ends-of-groups/06-gend-nested
+  prerequisites: [narrow-cut]
+  mathlib: none
+- id: structure-tree
+  term:
+    en: structure tree
+    vi: cây cấu trúc
+  forms:
+    en: [structure trees]
+    vi: [các cây cấu trúc]
+  home: G17/05-ends-of-groups/07-gend-tree
+  prerequisites: [nested-cuts, tree]
+  mathlib: none
+- id: accessible-group
+  term:
+    en: accessible group
+    vi: nhóm tiếp cận được
+  forms:
+    en: [accessible groups]
+    vi: [các nhóm tiếp cận được]
+  home: G17/05-ends-of-groups/08-gend-computing
+  prerequisites: [ends-of-group]
+  mathlib: none
+# G17 Geometric Group Theory, Chapter 6: Bass-Serre theory.
+- id: group-action-on-tree
+  term:
+    en: action on a tree
+    vi: tác động lên một cây
+  forms:
+    en: [actions on a tree, act on a tree, acts on a tree]
+  home: G17/06-bass-serre-theory/01-bsth-opening
+  prerequisites: [group-action, topological-graph]
+  mathlib: none
+- id: hnn-extension
+  term:
+    en: HNN extension
+    vi: mở rộng HNN
+  forms:
+    en: [HNN extensions]
+  home: G17/06-bass-serre-theory/03-bsth-hnn
+  prerequisites: [amalgamated-free-product, group-presentation]
+  mathlib: HNNExtension
+- id: britton-lemma
+  term:
+    en: Britton's lemma
+    vi: bổ đề Britton
+  home: G17/06-bass-serre-theory/03-bsth-hnn
+  prerequisites: [hnn-extension]
+  mathlib: HNNExtension.ReducedWord
+- id: graph-of-groups
+  term:
+    en: graph of groups
+    vi: đồ thị các nhóm
+  forms:
+    en: [graphs of groups]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [topological-graph, group-homomorphism]
+  mathlib: none
+- id: fundamental-group-graph-of-groups
+  term:
+    en: fundamental group of a graph of groups
+    vi: nhóm cơ bản của một đồ thị các nhóm
+  forms:
+    en: [fundamental groups of graphs of groups]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [graph-of-groups, maximal-tree-of-graph, hnn-extension]
+  mathlib: none
+- id: bass-serre-tree
+  term:
+    en: Bass-Serre tree
+    vi: cây Bass-Serre
+  forms:
+    en: [Bass-Serre trees]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [fundamental-group-graph-of-groups, group-action-on-tree]
+  mathlib: none
+- id: kurosh-subgroup-theorem
+  term:
+    en: Kurosh subgroup theorem
+    vi: định lý Kurosh về nhóm con
+  home: G17/06-bass-serre-theory/05-bsth-structure
+  prerequisites: [bass-serre-tree, free-product-of-groups]
+  mathlib: none
+- id: virtually-free-group
+  term:
+    en: virtually free group
+    vi: nhóm tự do ảo
+  forms:
+    en: [virtually free groups]
+  home: G17/06-bass-serre-theory/06-bsth-modular
+  prerequisites: [virtual-property, free-group]
+  mathlib: none
+- id: stallings-ends-theorem
+  term:
+    en: Stallings' theorem on ends
+    vi: định lý Stallings về các đầu
+  home: G17/06-bass-serre-theory/07-bsth-stallings
+  prerequisites: [ends-of-group, structure-tree, hnn-extension]
+  mathlib: none
+- id: property-fa
+  term:
+    en: property FA
+    vi: tính chất FA
+  home: G17/06-bass-serre-theory/08-bsth-fa
+  prerequisites: [group-action-on-tree]
+  mathlib: none
+# G9 Differential Topology, Chapter 6: Morse theory.
+- id: nondegenerate-critical-point
+  term:
+    en: nondegenerate critical point
+    vi: điểm tới hạn không suy biến
+  forms:
+    en: [nondegenerate critical points, Morse function, Morse functions]
+    vi: [các điểm tới hạn không suy biến, hàm Morse, các hàm Morse]
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [critical-point, hessian-matrix, smooth-manifold]
+- id: index-of-critical-point
+  term:
+    en: index of a critical point
+    vi: chỉ số của điểm tới hạn
+  forms:
+    en: [indices of critical points]
+    vi: [các chỉ số của điểm tới hạn]
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [nondegenerate-critical-point, quadratic-form]
+- id: morse-lemma
+  term:
+    en: Morse lemma
+    vi: bổ đề Morse
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [nondegenerate-critical-point, index-of-critical-point]
+- id: gradient-like-vector-field
+  term:
+    en: gradient-like vector field
+    vi: trường vectơ kiểu gradient
+  forms:
+    en: [gradient-like vector fields, gradient-like field, gradient-like fields]
+    vi: [các trường vectơ kiểu gradient, trường kiểu gradient, các trường kiểu gradient]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [morse-lemma, vector-field-on-manifold]
+- id: sublevel-set-of-morse-function
+  term:
+    en: sublevel manifold
+    vi: đa tạp mức dưới
+  forms:
+    en: [sublevel manifolds]
+    vi: [các đa tạp mức dưới]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [sublevel-set, manifold-with-boundary]
+- id: descending-disc
+  term:
+    en: descending disc
+    vi: đĩa đi xuống
+  forms:
+    en: [descending discs]
+    vi: [các đĩa đi xuống]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [gradient-like-vector-field, flow-of-vector-field]
+- id: ascending-disc
+  term:
+    en: ascending disc
+    vi: đĩa đi lên
+  forms:
+    en: [ascending discs]
+    vi: [các đĩa đi lên]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [gradient-like-vector-field, flow-of-vector-field]
+- id: reeb-sphere-theorem
+  term:
+    en: Reeb's sphere theorem
+    vi: định lý mặt cầu Reeb
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [morse-lemma, sublevel-set-of-morse-function]
+- id: morse-inequalities
+  term:
+    en: Morse inequalities
+    vi: bất đẳng thức Morse
+  home: G9/06-morse-theory/06-mrse-inequalities
+  prerequisites: [index-of-critical-point, cellular-homology, betti-number]
+- id: perfect-morse-function
+  term:
+    en: perfect Morse function
+    vi: hàm Morse hoàn hảo
+  forms:
+    en: [perfect Morse functions]
+    vi: [các hàm Morse hoàn hảo]
+  home: G9/06-morse-theory/06-mrse-inequalities
+  prerequisites: [morse-inequalities]
+- id: andreotti-frankel-theorem
+  term:
+    en: Andreotti-Frankel theorem
+    vi: định lý Andreotti-Frankel
+  home: G9/06-morse-theory/08-mrse-affine
+  prerequisites: [index-of-critical-point, cw-complex, homotopy-equivalence]
+- id: discrete-gradient
+  term:
+    en: discrete gradient
+    vi: gradient rời rạc
+  forms:
+    en: [discrete gradients]
+    vi: [các gradient rời rạc]
+  home: G9/06-morse-theory/09-mrse-computing
+  prerequisites: [cellular-chain-complex]
+# G17 Geometric Group Theory, Chapter 4: Hyperbolic groups.
+- id: slim-triangle
+  term:
+    en: slim triangle
+    vi: tam giác mỏng
+  forms:
+    en: [slim triangles]
+    vi: [các tam giác mỏng]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [geodesic-metric-space]
+  mathlib: none
+- id: gromov-hyperbolic-space
+  term:
+    en: Gromov hyperbolic space
+    vi: không gian hyperbolic theo Gromov
+  forms:
+    en: [Gromov hyperbolic spaces]
+    vi: [các không gian hyperbolic theo Gromov]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [slim-triangle]
+  mathlib: none
+- id: gromov-product
+  term:
+    en: Gromov product
+    vi: tích Gromov
+  forms:
+    en: [Gromov products]
+    vi: [các tích Gromov]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [metric-space]
+  mathlib: none
+- id: morse-lemma-quasi-geodesics
+  term:
+    en: Morse lemma for quasi-geodesics
+    vi: bổ đề Morse cho các đường tựa trắc địa
+  home: G17/04-hyperbolic-groups/03-hypg-morse
+  prerequisites: [quasi-geodesic, gromov-hyperbolic-space]
+  mathlib: none
+- id: hyperbolic-group
+  term:
+    en: hyperbolic group
+    vi: nhóm hyperbolic
+  forms:
+    en: [hyperbolic groups]
+    vi: [các nhóm hyperbolic]
+  home: G17/04-hyperbolic-groups/03-hypg-morse
+  prerequisites: [gromov-hyperbolic-space, cayley-graph]
+  mathlib: none
+- id: dehn-presentation
+  term:
+    en: Dehn presentation
+    vi: phép trình bày Dehn
+  forms:
+    en: [Dehn presentations]
+    vi: [các phép trình bày Dehn]
+  home: G17/04-hyperbolic-groups/04-hypg-dehn
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: linear-isoperimetric-inequality
+  term:
+    en: linear isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tuyến tính
+  forms:
+    en: [linear isoperimetric inequalities]
+    vi: [các bất đẳng thức đẳng chu tuyến tính]
+  home: G17/04-hyperbolic-groups/04-hypg-dehn
+  prerequisites: [area-of-word]
+  mathlib: none
+- id: ping-pong-lemma
+  term:
+    en: ping-pong lemma
+    vi: bổ đề bóng bàn
+  home: G17/04-hyperbolic-groups/06-hypg-ping-pong
+  prerequisites: [free-group, group-action]
+  mathlib: FreeGroup.injective_lift_of_ping_pong
+- id: gromov-boundary
+  term:
+    en: Gromov boundary
+    vi: biên Gromov
+  forms:
+    en: [Gromov boundaries]
+    vi: [các biên Gromov]
+  home: G17/04-hyperbolic-groups/07-hypg-boundary
+  prerequisites: [gromov-hyperbolic-space]
+  mathlib: none
+- id: rips-complex
+  term:
+    en: Rips complex
+    vi: phức Rips
+  forms:
+    en: [Rips complexes]
+    vi: [các phức Rips]
+  home: G17/04-hyperbolic-groups/08-hypg-common
+  prerequisites: [simplicial-complex, metric-space]
+  mathlib: none
+
+# G17 Geometric Group Theory, Chapter 9: CAT(0) spaces and the groups that act on them.
+- id: cat-zero-space
+  term:
+    en: CAT(0) space
+    vi: không gian CAT(0)
+  forms:
+    en: [CAT(0) spaces]
+    vi: [các không gian CAT(0)]
+  home: G17/09-cat-zero-spaces/02-catz-definition
+  prerequisites: [geodesic-metric-space]
+  mathlib: none
+- id: cn-inequality
+  term:
+    en: CN inequality
+    vi: bất đẳng thức CN
+  forms:
+    en: [CN inequalities]
+    vi: [các bất đẳng thức CN]
+  home: G17/09-cat-zero-spaces/02-catz-definition
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: circumcentre-cat-zero
+  term:
+    en: circumcentre of a bounded set
+    vi: tâm ngoại tiếp của một tập bị chặn
+  home: G17/09-cat-zero-spaces/03-catz-centres
+  prerequisites: [cat-zero-space, complete-metric-space]
+  mathlib: none
+- id: link-condition
+  term:
+    en: link condition
+    vi: điều kiện về đồ thị liên kết
+  home: G17/09-cat-zero-spaces/04-catz-link
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: translation-length
+  term:
+    en: translation length
+    vi: độ dài tịnh tiến
+  forms:
+    en: [translation lengths]
+    vi: [các độ dài tịnh tiến]
+  home: G17/09-cat-zero-spaces/05-catz-isometries
+  prerequisites: [isometry, metric-space]
+  mathlib: none
+- id: semisimple-isometry
+  term:
+    en: semisimple isometry
+    vi: phép đẳng cự nửa đơn
+  forms:
+    en: [semisimple isometries]
+    vi: [các phép đẳng cự nửa đơn]
+  home: G17/09-cat-zero-spaces/05-catz-isometries
+  prerequisites: [translation-length]
+  mathlib: none
+- id: flat-strip-theorem
+  term:
+    en: flat strip theorem
+    vi: định lý dải phẳng
+  home: G17/09-cat-zero-spaces/06-catz-strips
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: flat-torus-theorem
+  term:
+    en: flat torus theorem
+    vi: định lý xuyến phẳng
+  home: G17/09-cat-zero-spaces/07-catz-torus
+  prerequisites: [semisimple-isometry, free-abelian-group]
+  mathlib: none
+- id: cat-zero-group
+  term:
+    en: CAT(0) group
+    vi: nhóm CAT(0)
+  forms:
+    en: [CAT(0) groups]
+    vi: [các nhóm CAT(0)]
+  home: G17/09-cat-zero-spaces/08-catz-groups
+  prerequisites: [cat-zero-space, geometric-action]
+  mathlib: none
+# G9 Differential Topology, Chapter 7: Handle decompositions.
+- id: handle-of-index
+  term:
+    en: handle of index $\lambda$
+    vi: quai chỉ số $\lambda$
+  forms:
+    en: [handles of index $\lambda$]
+    vi: [các quai chỉ số $\lambda$]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [manifold-with-boundary, index-of-critical-point]
+- id: attaching-sphere
+  term:
+    en: attaching sphere
+    vi: mặt cầu dán
+  forms:
+    en: [attaching spheres]
+    vi: [các mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: belt-sphere
+  term:
+    en: belt sphere
+    vi: mặt cầu đai
+  forms:
+    en: [belt spheres]
+    vi: [các mặt cầu đai]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: framing-of-attaching-sphere
+  term:
+    en: framing of an attaching sphere
+    vi: khung pháp của mặt cầu dán
+  forms:
+    en: [framings of an attaching sphere]
+    vi: [các khung pháp của mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [attaching-sphere, normal-bundle, tubular-neighbourhood]
+- id: handle-decomposition
+  term:
+    en: handle decomposition
+    vi: phân tích quai
+  forms:
+    en: [handle decompositions]
+    vi: [các phân tích quai]
+  home: G9/07-handle-decompositions/03-hndl-morse
+  prerequisites: [handle-of-index, gradient-like-vector-field, morse-lemma]
+- id: handle-chain-complex
+  term:
+    en: handle chain complex
+    vi: phức xích quai
+  forms:
+    en: [handle chain complexes]
+    vi: [các phức xích quai]
+  home: G9/07-handle-decompositions/05-hndl-complex
+  prerequisites: [handle-decomposition, relative-homology, oriented-intersection-number, belt-sphere]
+- id: handle-slide
+  term:
+    en: handle slide
+    vi: phép trượt quai
+  forms:
+    en: [handle slides]
+    vi: [các phép trượt quai]
+  home: G9/07-handle-decompositions/06-hndl-slides
+  prerequisites: [handle-chain-complex, isotopy-of-embeddings]
+- id: heegaard-splitting
+  term:
+    en: Heegaard splitting
+    vi: phép tách Heegaard
+  forms:
+    en: [Heegaard splittings]
+    vi: [các phép tách Heegaard]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [handle-decomposition, surface-classification-theorem]
+- id: surgery-on-sphere
+  term:
+    en: surgery on a sphere
+    vi: phẫu thuật trên một mặt cầu
+  forms:
+    en: [surgeries on spheres]
+    vi: [các phẫu thuật trên mặt cầu]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [framing-of-attaching-sphere, handle-of-index]
+- id: trace-of-surgery
+  term:
+    en: trace of a surgery
+    vi: vết của phẫu thuật
+  forms:
+    en: [traces of surgeries]
+    vi: [vết của các phẫu thuật]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [surgery-on-sphere]
+- id: cobordism
+  term:
+    en: cobordism
+    vi: cobordism
+  forms:
+    en: [cobordisms]
+    vi: [các cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [manifold-with-boundary, boundary-orientation]
+- id: cobordism-group
+  term:
+    en: cobordism group
+    vi: nhóm cobordism
+  forms:
+    en: [cobordism groups]
+    vi: [các nhóm cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism, abelian-group]
+- id: cobordism-ring
+  term:
+    en: cobordism ring
+    vi: vành cobordism
+  forms:
+    en: [cobordism rings]
+    vi: [các vành cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism-group, graded-ring]
+- id: framed-submanifold
+  term:
+    en: framed submanifold
+    vi: đa tạp con có khung pháp
+  forms:
+    en: [framed submanifolds]
+    vi: [các đa tạp con có khung pháp]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [embedded-submanifold, normal-bundle]
+- id: framed-cobordism
+  term:
+    en: framed cobordism
+    vi: cobordism có khung pháp
+  forms:
+    en: [framed cobordisms]
+    vi: [các cobordism có khung pháp]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [framed-submanifold, cobordism]
+- id: thom-space
+  term:
+    en: Thom space
+    vi: không gian Thom
+  forms:
+    en: [Thom spaces]
+    vi: [các không gian Thom]
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [vector-bundle, one-point-compactification]
+- id: pontryagin-thom-construction
+  term:
+    en: Pontryagin-Thom construction
+    vi: phép dựng Pontryagin-Thom
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [thom-space, tubular-neighbourhood, tautological-bundle]
+- id: signature-of-manifold
+  term:
+    en: signature of a manifold
+    vi: ký số của đa tạp
+  forms:
+    en: [signatures of manifolds]
+    vi: [ký số của các đa tạp]
+  home: G9/08-cobordism/06-cobd-numbers
+  prerequisites: [signature, intersection-form]
+# G9 Differential Topology, Chapter 9: The h-cobordism theorem.
+- id: h-cobordism
+  term:
+    en: h-cobordism
+    vi: h-cobordism
+  forms:
+    en: [h-cobordisms, h-cobordant]
+    vi: [các h-cobordism, h-cobordant]
+  home: G9/09-h-cobordism-theorem/02-hcob-statement
+  prerequisites: [cobordism, homotopy-equivalence]
+  mathlib: none
+- id: h-cobordism-theorem
+  term:
+    en: h-cobordism theorem
+    vi: định lý h-cobordism
+  home: G9/09-h-cobordism-theorem/02-hcob-statement
+  prerequisites: [h-cobordism, simply-connected-space]
+  mathlib: none
+- id: cancellation-of-handles
+  term:
+    en: cancellation of handles
+    vi: phép khử quai
+  forms:
+    en: [cancellations of handles]
+    vi: [các phép khử quai]
+  home: G9/09-h-cobordism-theorem/03-hcob-first
+  prerequisites: [handle-decomposition, attaching-sphere, belt-sphere, ambient-isotopy]
+  mathlib: none
+- id: whitney-disc
+  term:
+    en: Whitney disc
+    vi: đĩa Whitney
+  forms:
+    en: [Whitney discs]
+    vi: [các đĩa Whitney]
+  home: G9/09-h-cobordism-theorem/04-hcob-whitney
+  prerequisites: [oriented-intersection-number]
+  mathlib: none
+- id: whitney-trick
+  term:
+    en: Whitney trick
+    vi: thủ thuật Whitney
+  home: G9/09-h-cobordism-theorem/04-hcob-whitney
+  prerequisites: [whitney-disc, ambient-isotopy]
+  mathlib: none
+- id: homotopy-sphere
+  term:
+    en: homotopy sphere
+    vi: mặt cầu đồng luân
+  forms:
+    en: [homotopy spheres]
+    vi: [các mặt cầu đồng luân]
+  home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-equivalence, simply-connected-space]
+  mathlib: none
+- id: generalized-poincare-conjecture
+  term:
+    en: generalized Poincaré conjecture
+    vi: giả thuyết Poincaré tổng quát
+  home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-sphere]
+  mathlib: none

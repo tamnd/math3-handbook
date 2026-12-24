@@ -4416,7 +4416,6 @@ Terms that the plan homes, by chapter:
 | 6 | symmetric chain decomposition; intersecting family; Erdős-Ko-Rado theorem | phân tích thành xích đối xứng; họ giao nhau; định lý Erdős-Ko-Rado |
 | 6 | compression; shadow; colexicographic order | phép nén; bóng; thứ tự đối từ điển |
 | 6 | cascade representation; Kruskal-Katona theorem | biểu diễn thác; định lý Kruskal-Katona |
-| 6 | shattered set; Sauer-Shelah lemma | tập bị tách hoàn toàn; bổ đề Sauer-Shelah |
 | 7 | delta-system method | phương pháp hệ delta |
 | 7 | union-closed family; union-closed sets conjecture | họ đóng với phép hợp; giả thuyết về họ đóng với phép hợp |
 | 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
@@ -4450,6 +4449,103 @@ Words of the running text:
 | sum of squares; rounding (to rational numbers) | tổng bình phương; làm tròn |
 | sampling; sample | việc lấy mẫu; mẫu |
 | sum-free set; entropy; martingale | tập không chứa tổng, as in D1; entropy; martingale |
+| delta-system; block family; spread parameter | hệ delta; họ khối; tham số trải |
+| conditional entropy of $X$ given $Y$; chain rule (of entropy) | entropy có điều kiện của $X$ khi biết $Y$; quy tắc dây chuyền, as in N16 |
+
+### 5.35 Geometric measure theory (N20)
+
+These words were decided from the plan (docs/plan/73_n20.md) and compared with the front and back matter of N20, with the registry and with the pages of N6, N7, N11 and G4. They hold for the whole volume. The words of N3, N6, N7, N9, N11, A2 and G4 stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): current, comass, tilt excess, calibration, sub-calibration, blow-up at a point, purely unrectifiable, isodiametric, coarea, essential boundary and beta number. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| rectifiable; $m$-rectifiable; rectifiability | khả trường, the registry word for a curve, now for a set of any whole dimension; $m$-khả trường; tính khả trường. Chapter 4 says at the definition that the word does not speak of length only |
+| purely unrectifiable | thuần túy không khả trường |
+| current; integral current; normal current; rectifiable current | dòng, from the French courant; dòng nguyên; dòng chuẩn tắc; dòng khả trường. Never dòng điện, and dòng alone for a flow does not occur in N20 |
+| varifold; weight of a varifold | varifold, as in English; độ đo trọng lượng |
+| mass; point mass; to lose mass | khối lượng; khối lượng điểm; mất khối lượng |
+| comass; $m$-vector; simple $m$-vector | đối khối lượng; $m$-vectơ; $m$-vectơ đơn |
+| flat norm; flat convergence | chuẩn phẳng; hội tụ phẳng. The cut norm of D7 is chuẩn lát cắt |
+| slice (of a current); slicing | lát cắt của dòng; phép cắt lát |
+| density (of a measure, of a set at a point); upper, lower density | mật độ; mật độ trên, mật độ dưới |
+| perimeter; relative perimeter; set of finite perimeter | chu vi, the registry word of the school volumes, in every dimension; chu vi trong $U$; tập có chu vi hữu hạn |
+| reduced boundary; essential boundary; topological boundary | biên rút gọn; biên cốt yếu; biên tôpô |
+| boundary (of a set, of a current) | biên for both; biên của dòng when both occur |
+| blow-up (at a point) | phép phóng to, glossed once with blow-up. Phép nổ is the blow-up of G6, đồ thị thổi phồng is the blow-up of D7, and bùng nổ is the blow-up of N11 and N22 in finite time |
+| blow-up cone; tangent cone; tangent measure | nón phóng to; nón tiếp xúc; độ đo tiếp xúc |
+| approximate tangent plane | mặt phẳng tiếp xúc xấp xỉ. Mặt phẳng is used in every dimension $m$, as English uses plane; siêu phẳng for $m = n - 1$ |
+| scale; small scale; rescaled | tỉ lệ; tỉ lệ nhỏ; đổi tỉ lệ, as in N11 |
+| minimizer; perimeter minimizer; mass-minimizing | tập cực tiểu hóa, dòng cực tiểu hóa or hàm cực tiểu hóa, always with the noun; tập cực tiểu hóa chu vi, as in N11; cực tiểu hóa khối lượng |
+| minimal surface, minimal hypersurface; surface of least area | mặt cực tiểu, siêu mặt cực tiểu, with mean curvature 0; mặt có diện tích nhỏ nhất. The two are not the same, and the text keeps them apart |
+| hypersurface; hypercone; cone; vertex (of a cone) | siêu mặt; siêu nón; nón, hình nón in prose; đỉnh |
+| first variation; second variation; stationary; stable | biến phân bậc nhất; biến phân bậc hai, as in G8; dừng; ổn định |
+| excess; tilt excess | độ dôi; độ dôi nghiêng. Độ lệch is a deviation in P and S |
+| calibration; calibrated; sub-calibration | dạng định cỡ; được định cỡ; định cỡ dưới |
+| regular point; singular point; singular set | điểm chính quy; điểm kỳ dị; tập kỳ dị |
+| isoperimetric; isodiametric | đẳng chu; đẳng kính |
+| area formula; coarea formula | công thức diện tích; công thức đối diện tích |
+| level set; superlevel set | tập mức; tập trên mức |
+| null set | tập có độ đo không, as in N6. Tập không is the short form and is not used in N20 |
+| lower semicontinuous | nửa liên tục dưới, as in N7. Not bán liên tục dưới |
+| torus; ball; disc; sphere | mặt xuyến; hình cầu; hình tròn; mặt cầu, in every dimension |
+| saddle point; min-max | điểm yên ngựa; min-max |
+| free boundary; obstacle; harmonic measure; analytic capacity; removable | biên tự do; vật cản; độ đo điều hòa; dung lượng giải tích; bỏ được |
+| claim (of a preprint); preprint; stated without proof | tuyên bố; bản thảo; được phát biểu mà không chứng minh, as in D7 |
+| Hausdorff content | dung tích Hausdorff, short dung tích, glossed once with content. Dung lượng is kept for capacity, as in dung lượng giải tích |
+| upper semicontinuous | nửa liên tục trên, next to nửa liên tục dưới |
+| Reuleaux triangle; cap of a disc; width in a direction | tam giác Reuleaux; hình viên phân; bề rộng theo một hướng |
+| corner of a graph; corner of a cube, of a triangle | điểm góc; đỉnh |
+| weak gradient | gradient yếu |
+| slope | độ dốc of a graph or a piecewise linear function; hệ số góc of the line through two data points |
+| area with multiplicity; upper integral; mean shadow | diện tích tính cả số bội; tích phân trên; bóng trung bình. The shadow of a set is bóng, its projection is hình chiếu |
+| Jacobian (of a Lipschitz map); tangential derivative, tangential Jacobian | Jacobi; đạo hàm tiếp tuyến, Jacobi tiếp tuyến |
+| continuum; closed walk; junction | continuum, as in English, set in italics at the first use; đường đi khép kín; điểm nối |
+| $m$-regular (set); uniformly rectifiable | $m$-chính quy; khả trường đều. The word stands next to điểm chính quy and has another meaning, so the noun is always there |
+| dyadic cube, square, interval; neighbor | hình lập phương, hình vuông, đoạn nhị phân; hình lập phương kề, đoạn kề |
+| strip; tube; shell; net | dải; ống; vỏ cầu; mạng |
+| quotient (of the mass of a ball and $(2r)^s$); ratio (of a similarity) | thương; tỉ số |
+| $s$-uniform measure; one-sided measure; natural measure | độ đo $s$-đều; độ đo một phía; độ đo tự nhiên |
+| light cone; sheet (of the cone) | nón ánh sáng; tầng, as in tầng trên, tầng dưới |
+| load, full (of a dyadic cube); capacity of a cube | tải, đầy tải; dung lượng. Dung tích stays the Hausdorff content |
+| exceptional direction | hướng ngoại lệ |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | spherical Hausdorff measure; Steiner symmetrization; isodiametric inequality | độ đo Hausdorff cầu; phép đối xứng hóa Steiner; bất đẳng thức đẳng kính |
+| 1 | derivative of a measure; density of a measure | đạo hàm của độ đo; mật độ của độ đo |
+| 1 | vector Radon measure; weak-star convergence of measures | độ đo Radon vectơ; hội tụ yếu-sao của các độ đo |
+| 2 | Rademacher's theorem; Stepanov's theorem; Kirszbraun's theorem | định lý Rademacher; định lý Stepanov; định lý Kirszbraun |
+| 2 | McShane extension; Whitney extension theorem; Whitney cubes; Lusin approximation | mở rộng McShane; định lý mở rộng Whitney; các hình lập phương Whitney; xấp xỉ Lusin |
+| 3 | Jacobian of a Lipschitz map; area formula; coarea formula | Jacobi của một ánh xạ Lipschitz; công thức diện tích; công thức đối diện tích |
+| 3 | Eilenberg's inequality; Cauchy's surface area formula | bất đẳng thức Eilenberg; công thức diện tích mặt của Cauchy |
+| 4 | rectifiable set; approximate tangent plane; purely unrectifiable set | tập khả trường; mặt phẳng tiếp xúc xấp xỉ; tập thuần túy không khả trường |
+| 4 | four-corner Cantor set; Besicovitch-Federer projection theorem | tập Cantor bốn góc; định lý phép chiếu Besicovitch-Federer |
+| 4 | beta number; Gołąb's theorem | số beta; định lý Gołąb |
+| 5 | tangent measure; uniformly distributed measure; Preiss's theorem | độ đo tiếp xúc; độ đo phân bố đều; định lý Preiss |
+| 5 | Marstrand's density theorem; Marstrand's projection theorem | định lý mật độ Marstrand; định lý phép chiếu Marstrand |
+| 5 | energy of a measure; Frostman's lemma; Furstenberg set | năng lượng của độ đo; bổ đề Frostman; tập Furstenberg |
+| 6 | BV function on a domain; set of finite perimeter; relative isoperimetric inequality | hàm BV trên một miền; tập có chu vi hữu hạn; bất đẳng thức đẳng chu tương đối |
+| 6 | reduced boundary; essential boundary; De Giorgi's structure theorem; Gauss-Green formula | biên rút gọn; biên cốt yếu; định lý cấu trúc De Giorgi; công thức Gauss-Green |
+| 7 | sharp isoperimetric inequality; Knothe map; Wulff shape | bất đẳng thức đẳng chu với hằng số tốt nhất; ánh xạ Knothe; hình Wulff |
+| 7 | Brunn-Minkowski inequality; Prékopa-Leindler inequality; Pólya-Szegő inequality | bất đẳng thức Brunn-Minkowski; bất đẳng thức Prékopa-Leindler; bất đẳng thức Pólya-Szegő |
+| 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
+| 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
+| 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
+| 9 | deformation theorem; Federer-Fleming compactness theorem; closure theorem | định lý biến dạng; định lý compact Federer-Fleming; định lý đóng |
+| 9 | mass-minimizing current; calibration; calibrated current; Wirtinger's inequality for forms | dòng cực tiểu hóa khối lượng; dạng định cỡ; dòng được định cỡ; bất đẳng thức Wirtinger cho dạng |
+| 10 | varifold; rectifiable varifold; stationary varifold; first variation of a varifold | varifold; varifold khả trường; varifold dừng; biến phân bậc nhất của varifold |
+| 10 | generalized mean curvature; monotonicity formula for area; tilt excess; Allard's regularity theorem | độ cong trung bình suy rộng; công thức đơn điệu cho diện tích; độ dôi nghiêng; định lý chính quy Allard |
+| 11 | perimeter minimizer; almost minimizer; blow-up cone; minimizing cone | tập cực tiểu hóa chu vi; tập gần cực tiểu hóa; nón phóng to; nón cực tiểu hóa |
+| 11 | epsilon-regularity theorem; Federer's dimension reduction; singular set of a minimizer | định lý chính quy epsilon; phép giảm số chiều Federer; tập kỳ dị của một tập cực tiểu hóa |
+| 12 | second variation of area; stable minimal hypersurface; Simons' identity; Simons cone | biến phân bậc hai của diện tích; siêu mặt cực tiểu ổn định; đồng nhất thức Simons; nón Simons |
+| 12 | sub-calibration; entire minimal graph; Bernstein problem | định cỡ dưới; đồ thị cực tiểu toàn cục; bài toán Bernstein |
+
+Volumes named in the front and back matter: N33 Bài toán biên tự do; N34 Mặt cực tiểu và lý thuyết min-max; G44 Mặt cực tiểu và độ cong vô hướng; N46 Giải tích hình học tiệm cận; N52 Độ đo điều hòa và tính khả trường.
 
 ### 5.36 Forcing (F9)
 
@@ -4474,6 +4570,13 @@ Words that need a choice:
 | relativization; relativized to $M$ | sự tương đối hóa; tương đối hóa về $M$ |
 | constructible (in the sense of Gödel); constructible universe | xây dựng được; vũ trụ xây dựng được. The constructible sets of G7 are another notion, and Chapter 2 says so once. Kiến thiết is the word for constructive mathematics |
 | definable; definable from ordinals | định nghĩa được; định nghĩa được từ số thứ tự |
+| definable over $A$; with parameters; without parameters | định nghĩa được trên $A$; với tham số; không có tham số |
+| a formula picks (a subset); a formula names (a set) | chọn ra; chỉ ra, or gọi tên when the name is a thing by itself (Section 2.8) |
+| order of construction | bậc xây dựng, with the English in brackets the first time |
+| hierarchy: cumulative; constructible | phân cấp tích lũy, the word of the registry; phân cấp xây dựng được. Phân tầng is not used |
+| to reflect (a formula); reflection; reflection principle | phản chiếu; sự phản chiếu; nguyên lý phản chiếu |
+| true in $M$; truth in $M$; relation of truth | đúng trong $M$; tính đúng trong $M$; quan hệ thỏa mãn |
+| almost universal (class) | hầu như phổ dụng, with the English in brackets the first time |
 | level (of $V$, of $L$, of a tree); rank; height | tầng, for all three; hạng; chiều cao |
 | tree in set theory; branch; cofinal branch | cây trong lý thuyết tập hợp; nhánh; nhánh đồng cuối. Cây alone is the tree of set theory after the definition; it is not the tree of graph theory |
 | condensation lemma | bổ đề cô đặc. Phép co stays the collapse of Mostowski |
@@ -4563,5 +4666,100 @@ Words of the running text:
 | upward closed; to extend (a condition); to decide (a formula) | đóng lên trên; mở rộng; quyết định |
 | ultrapower; Łoś's theorem | siêu lũy thừa; định lý Łoś |
 | predecessors (in a well-founded relation) | các phần tử đứng trước |
+| hereditarily finite set | tập hữu hạn di truyền |
+| arithmetical set; sentence of arithmetic; Gödel number; standard model | tập số học; câu của số học; số Gödel; mô hình chuẩn của số học |
+| code (of a formula); assignment; connective; conjunction; disjunction | mã; phép gán; phép nối; hội; tuyển |
+| witness; to obey the rules up to $n$ | nhân chứng; tuân theo các quy tắc đến $n$ |
+| axiom of dependent choice; axiom of countable choice | tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
+| class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
+| the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
+
+### 5.37 Diophantine approximation (T8)
+
+These words were decided from the plan (docs/plan/75_t8.md) and compared with the registry, with Sections 5.19 (T2) and 5.23 (T3), and with the pages of T2 and N16. They hold for the whole volume. The words of T1, T2, A5, N3, N5, N6 and N16 stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): successive minima, polar body, transference principle, gap principle, measure of irrationality, measure of transcendence, very well approximable, interpolation determinant, zero estimate, norm form, winning set, subword complexity, nondegenerate solution and house. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Diophantine approximation; Diophantine equation; Diophantine | xấp xỉ Diophantus; phương trình Diophantus; Diophantus, always with this spelling and never Đi-ô-phăng |
+| approximation (the act; a fraction near α) | phép xấp xỉ or sự xấp xỉ; phân số xấp xỉ. Phân số hội tụ is the convergent of T1 and is not used for another fraction |
+| to approximate; approximable by fractions | xấp xỉ; xấp xỉ được bằng các phân số |
+| badly approximable (number, vector); very well approximable; well approximable | xấp xỉ kém, as in N16; xấp xỉ rất tốt; xấp xỉ tốt. As a noun: số xấp xỉ rất tốt |
+| best approximation; semiconvergent; partial quotient | xấp xỉ tốt nhất; phân số hội tụ trung gian; thương riêng |
+| bound; upper bound, lower bound; to bound | cận; cận trên, cận dưới; chặn. Bound is never giới hạn |
+| effective, ineffective (bound, constant, theorem) | hữu hiệu, không hữu hiệu, as in T3. Tính được stays for computability |
+| irrationality exponent; irrationality measure; transcendence measure | số mũ vô tỉ; độ đo tính vô tỉ; độ đo tính siêu việt. The last two are functions that bound from below, not measures of N6, and Chapter 3 says so once |
+| measure (Lebesgue); measure zero; almost every, almost no | độ đo (Lebesgue); độ đo không; hầu mọi, hầu như không có. Hầu mọi số stands before a noun, and the registry phrase hầu khắp nơi is for almost everywhere |
+| transcendental; transcendence; algebraic | siêu việt; tính siêu việt; đại số |
+| algebraically independent; linearly independent over $\mathbb{Q}$ | độc lập đại số; độc lập tuyến tính trên $\mathbb{Q}$ |
+| lattice; covolume; reduced basis; sublattice | dàn, as in T2; đối thể tích; cơ sở rút gọn; dàn con. Lưới is the plane lattice of G2 and is not used here |
+| convex body; symmetric convex body; Minkowski's convex body theorem | vật lồi; vật lồi đối xứng; định lý Minkowski về vật lồi, as in T2. P8 says vật thể lồi, and that word stays there |
+| successive minima; first minimum | các cực tiểu liên tiếp; cực tiểu thứ nhất |
+| polar body; dual lattice | vật đối cực; dàn đối ngẫu |
+| parametric body; compound body | vật lồi có tham số; vật lồi ghép |
+| linear form; system of linear forms; norm form | dạng tuyến tính; hệ dạng tuyến tính; dạng norm. Dạng chuẩn is the normal form of A2 and F4, so the norm form keeps the English word; the norm of a number stays chuẩn |
+| linear form in logarithms | dạng tuyến tính của các lôgarit |
+| height (of a number, of a polynomial, of a point); naive height; Weil height | độ cao; độ cao ngây thơ; độ cao Weil. Chiều cao is the length in a figure. The height of a plane is độ cao của mặt phẳng |
+| house (of an algebraic number) | nhà, as in T2, always with the noun: nhà của số đại số α |
+| place; finite place; infinite place; local degree | chỗ; chỗ hữu hạn; chỗ vô hạn; bậc địa phương |
+| unit; S-unit; S-integer; unit equation | phần tử khả nghịch; phần tử S-khả nghịch; S-số nguyên; phương trình phần tử S-khả nghịch. Đơn vị is the unit of measure and is not used for a unit of a ring |
+| root of unity; reciprocal polynomial | căn của đơn vị, the only use of đơn vị here; đa thức thuận nghịch |
+| auxiliary function; auxiliary polynomial | hàm phụ trợ; đa thức phụ trợ |
+| exponential polynomial; exponential sum | đa thức mũ; tổng các hàm mũ, or tổng mũ for the sums of T3 and N10 |
+| index (of a polynomial at a point); index (of a sublattice) | chỉ số for both; the text always says chỉ số của $P$ tại điểm or chỉ số của dàn con |
+| to vanish at a point; order of vanishing; zero estimate | triệt tiêu tại một điểm; cấp triệt tiêu; ước lượng không điểm |
+| zero (of a function); root (of a polynomial); solution (of an equation) | không điểm; nghiệm; nghiệm. When a polynomial and an equation occur in one sentence, write nghiệm của đa thức and nghiệm của phương trình |
+| gap principle; gap | nguyên lý khoảng trống; khoảng trống |
+| transference principle; mass transference principle | nguyên lý chuyển; nguyên lý chuyển khối lượng |
+| pigeonhole principle | nguyên lý chuồng bồ câu, the registry word. Nguyên lý Dirichlet is not used, because of the theorem of Dirichlet |
+| subspace; proper subspace; hyperplane | không gian con; không gian con thực sự; siêu phẳng |
+| subword; subword complexity; automatic number | từ con; độ phức tạp từ con; số tự động |
+| degenerate, nondegenerate solution; vanishing subsum | nghiệm suy biến, nghiệm không suy biến; tổng con bằng không |
+| primitive (point, solution); primitive polynomial | nguyên thủy; đa thức nguyên bản |
+| integral point; integer point; rational point | điểm nguyên; điểm nguyên or điểm có tọa độ nguyên; điểm hữu tỉ |
+| game; winning set; winning strategy; Alice, Bob | trò chơi; tập thắng; chiến lược thắng; Alice, Bob |
+| zero-one law; limsup set | luật 0-1, as in P4; tập giới hạn trên |
+| ball; mass (of a measure); mass distribution | hình cầu, or khoảng on the line; khối lượng; phân bố khối lượng |
+| spectrum (of Lagrange, of Markov) | phổ. It has no link with the spectrum of an operator, and Chapter 2 says so once |
+| Roth's theorem | định lý Roth về xấp xỉ at the first use in a chapter, because N16 and D7 have another theorem of Roth |
+| Hermite's theorem; Lindemann's theorem; Liouville's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$; định lý Liouville về xấp xỉ. The theorems of T2 and N5 with the same names keep their full names |
+| conjecture; open problem; heuristic argument | giả thuyết; bài toán mở; lập luận kinh nghiệm |
+| milestone (of the volume); stated without proof | cột mốc; được phát biểu mà không chứng minh |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | successive minima; Minkowski's second theorem; polar body | các cực tiểu liên tiếp; định lý Minkowski thứ hai; vật đối cực |
+| 1 | Khinchin's transference principle; Kronecker's approximation theorem | nguyên lý chuyển của Khinchin; định lý xấp xỉ Kronecker |
+| 1 | badly approximable vector; LLL-reduced basis | vectơ xấp xỉ kém; cơ sở rút gọn LLL |
+| 2 | Lagrange spectrum; Markov spectrum; Markov number; Markov's theorem on the spectrum | phổ Lagrange; phổ Markov; số Markov; định lý Markov về phổ |
+| 2 | continued fraction of $e$; Padé approximant; irrationality exponent | liên phân số của $e$; xấp xỉ Padé; số mũ vô tỉ |
+| 2 | three-distance theorem; Zaremba's conjecture | định lý ba khoảng cách; giả thuyết Zaremba |
+| 3 | measure of irrationality; measure of transcendence; auxiliary function | độ đo tính vô tỉ; độ đo tính siêu việt; hàm phụ trợ |
+| 3 | Hermite's theorem; Lindemann's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$ |
+| 4 | Lindemann-Weierstrass theorem; exponential sum with algebraic coefficients | định lý Lindemann-Weierstrass; tổng các hàm mũ với hệ số đại số |
+| 4 | E-function; Siegel-Shidlovskii theorem; Schanuel's conjecture | hàm E; định lý Siegel-Shidlovskii; giả thuyết Schanuel |
+| 5 | Gelfond-Schneider theorem; Hilbert's seventh problem; Siegel's lemma | định lý Gelfond-Schneider; bài toán thứ bảy của Hilbert; bổ đề Siegel |
+| 5 | interpolation determinant; six exponentials theorem; Liouville's inequality | định thức nội suy; định lý sáu hàm mũ; bất đẳng thức Liouville |
+| 6 | linear form in logarithms; Baker's theorem; Baker-Wüstholz theorem; Matveev's theorem | dạng tuyến tính của các lôgarit; định lý Baker; định lý Baker-Wüstholz; định lý Matveev |
+| 6 | absolute Weil height; logarithmic Weil height; Mahler measure | độ cao Weil tuyệt đối; độ cao Weil lôgarit; độ đo Mahler |
+| 6 | Northcott's theorem; Lehmer's problem; Baker-Davenport reduction | định lý Northcott; bài toán Lehmer; phép rút gọn Baker-Davenport |
+| 7 | Bombieri-Vaaler theorem; index of a polynomial; auxiliary polynomial | định lý Bombieri-Vaaler; chỉ số của một đa thức; đa thức phụ trợ |
+| 7 | Thue's theorem on approximation; gap principle; Dyson's theorem; effective bound | định lý Thue về xấp xỉ; nguyên lý khoảng trống; định lý Dyson; cận hữu hiệu |
+| 8 | Roth's theorem on approximation; Roth's lemma; generalized Wronskian; Ridout's theorem | định lý Roth về xấp xỉ; bổ đề Roth; định thức Wronski suy rộng; định lý Ridout |
+| 9 | Schmidt's subspace theorem; parametric subspace theorem; $p$-adic subspace theorem | định lý không gian con Schmidt; định lý không gian con có tham số; định lý không gian con $p$-adic |
+| 9 | norm form equation; theorem of Adamczewski and Bugeaud | phương trình dạng norm; định lý Adamczewski và Bugeaud |
+| 10 | Thue equation; Thue-Mahler equation; hypergeometric method; nondegenerate solution | phương trình Thue; phương trình Thue-Mahler; phương pháp siêu bội; nghiệm không suy biến |
+| 10 | Mason-Stothers theorem; abc conjecture; Siegel's theorem on integral points | định lý Mason-Stothers; giả thuyết abc; định lý Siegel về điểm nguyên |
+| 11 | Gallagher's zero-one law; Duffin-Schaeffer theorem, conjecture; Koukoulopoulos-Maynard theorem | luật 0-1 Gallagher; định lý, giả thuyết Duffin-Schaeffer; định lý Koukoulopoulos-Maynard |
+| 11 | very well approximable; Jarník-Besicovitch theorem; mass transference principle | xấp xỉ rất tốt; định lý Jarník-Besicovitch; nguyên lý chuyển khối lượng |
+| 11 | Schmidt's game; winning set; Khinchin-Groshev theorem; Littlewood's conjecture | trò chơi Schmidt; tập thắng; định lý Khinchin-Groshev; giả thuyết Littlewood |
+
+Volumes named in the front and back matter: T3 Lý thuyết số giải tích; T5 Trường địa phương; T13 Điểm hữu tỉ; T21 Độ cao và giao bất thường; T22 Siêu việt và chu kỳ; N16 Lý thuyết ergodic.

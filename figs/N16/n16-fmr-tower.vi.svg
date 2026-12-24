@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="234.07pt" viewBox="0 0 301.76 234.07">
-<!-- figure n16-fmr-tower from figs/N16/n16-fmr-tower.py, function tower; no label -->
-<metadata id="m3-figure">{"name": "n16-fmr-tower", "source": "figs/N16/n16-fmr-tower.py", "function": "tower", "labels": [], "sha256": "15a922c36dd2579a620853bc5731c0f9c21ce546a6717c73fb5889c81a1d303a"}</metadata>
+<!-- figure n16-fmr-tower from figs/N16/n16-fmr-tower.py, function tower; fig:fmr-tower -->
+<metadata id="m3-figure">{"name": "n16-fmr-tower", "source": "figs/N16/n16-fmr-tower.py", "function": "tower", "labels": ["fig:fmr-tower"], "sha256": "15a922c36dd2579a620853bc5731c0f9c21ce546a6717c73fb5889c81a1d303a", "alt": "Seven boxes one above the other, from the trivial σ-algebra at the bottom to the whole σ-algebra B at the top. Arrows go up. From bottom to top they have the names compact, compact, limit of a chain, compact, more steps, and weakly mixing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

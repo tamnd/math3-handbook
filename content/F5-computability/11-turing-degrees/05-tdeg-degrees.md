@@ -8,6 +8,9 @@ Turing reducibility is a preorder (@prop:ahier-preorder), so it groups sets into
 The **Turing degree** of a set $A$ is $\deg(A) = \{ B : B \equiv_T A \}$. We write $\deg(A) \le \deg(B)$ if $A \le_T B$, and $\deg(A) < \deg(B)$ if $A <_T B$. Let $\mathbf{0} = \deg(\emptyset)$ and $\mathbf{0}' = \deg(\emptyset')$. A degree is *c.e.* if it holds a c.e. set.
 :::
 
+::: lean def:tdeg-turing-degree
+:::
+
 Bold letters $\mathbf{a}, \mathbf{b}, \dots$ stand for degrees. The order is well defined and is a partial order, as for m-degrees. $\mathbf{0}$ is the set of decidable sets, and it is the least degree, since a decidable set is $\le_T$ every set. $\mathbf{0}' = \deg(K)$ by @prop:ahier-empty-jump. The join $\deg(A) \vee \deg(B) = \deg(A \oplus B)$ is the least upper bound (@exr:tdeg-join-lub). The jump $\deg(A)' = \deg(A')$ is well defined by @prop:ahier-jump-monotone, and $\mathbf{a} < \mathbf{a}'$ by @thm:ahier-jump. Every c.e. set is $\le_1 \emptyset'$ by the same theorem, so every c.e. degree lies in the interval from $\mathbf{0}$ to $\mathbf{0}'$. @fig:tdeg-degrees draws these facts.
 
 ::: figure fig:tdeg-degrees {fig=f5-tdeg-degrees width=0.9}

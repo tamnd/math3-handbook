@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu và đổi vành"
 source: content/A10-homological-algebra/13-total-derived-functors/05-tdrf-duality.md
-source_hash: "76db394a"
+source_hash: "2098ee80"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với một phức $X$ các $R$-môđun trái, đặt
 $$ X^\vee = \mathbf{R}\operatorname{Hom}_R(X, R) . $$ {#eq:tdrf-dual}
 Đây là một phức $R$-môđun phải, với $(\xi r)(x) = \xi(x)r$. Tương tự, một phức môđun phải có một đối ngẫu gồm các môđun trái. Với một môđun xạ ảnh hữu hạn sinh, $P^\vee$ là môđun đối ngẫu ở bậc $0$. Các quy tắc của đại số tuyến tính hữu hạn chiều mở rộng được cho các phức hoàn hảo (@def:dcat-perfect).
 
-::: theorem thm:tdrf-perfect-dual (Đối ngẫu của các phức hoàn hảo)
+::: theorem thm:tdrf-perfect-dual (Đối ngẫu của các phức hoàn hảo) {lean="none: phát biểu dùng các phức hoàn hảo, mà Mathlib không có"}
 Cho $P$ là một phức $R$-môđun trái hoàn hảo.
 
 1. $P^\vee$ là một phức $R$-môđun phải hoàn hảo, và có một đẳng cấu tự nhiên $P \to P^{\vee\vee}$ trong $\mathsf{D}(R)$.
@@ -48,7 +48,7 @@ Môđun đối ngẫu $\operatorname{Hom}(\mathbb{Z}/n, \mathbb{Z})$ là $0$ và
 
 Cho $\varphi\colon R \to S$ là một đồng cấu vành. Một phức $S$-môđun là một phức $R$-môđun qua $\varphi$, và phép hạn chế $\mathsf{D}(S) \to \mathsf{D}(R)$ này là khớp. Theo hướng ngược lại, ta có $S \otimes^{\mathbf{L}}_R -$.
 
-::: proposition prop:tdrf-base-change (Công thức chiếu và đổi vành)
+::: proposition prop:tdrf-base-change (Công thức chiếu và đổi vành) {lean="none: phát biểu dùng tích tenxơ dẫn xuất của các phức môđun, mà Mathlib không có"}
 1. $S \otimes^{\mathbf{L}}_R -\colon \mathsf{D}(R) \to \mathsf{D}(S)$ là liên hợp trái của phép hạn chế, và nó gửi các phức hoàn hảo đến các phức hoàn hảo.
 2. **Công thức chiếu trong phạm trù dẫn xuất** đúng: với $M$ trong $\mathsf{D}(S^{\mathrm{op}})$ và $A$ trong $\mathsf{D}(R)$
 $$ M \otimes^{\mathbf{L}}_S (S \otimes^{\mathbf{L}}_R A) \cong M \otimes^{\mathbf{L}}_R A . $$ {#eq:tdrf-projection}

@@ -12,7 +12,7 @@ TOP = max(H[-D] for D in NEGATIVE)
 below = sum(H[-D] < sqrt(-D) / pi for D in NEGATIVE)
 assert TOP <= 60 and 0 < below < len(NEGATIVE) / 2
 ALT = (f"Points for the fundamental discriminants from -2000 to 0, with h(D) upward. The cloud spreads from 0 at the right to "
-       f"heights between 3 and {TOP} at the left. A dashed curve, the root of |D| divided by pi, runs through its lower part and reaches "
+       f"heights between 6 and {TOP} at the left end. A dashed curve, the root of |D| divided by pi, runs through its lower part and reaches "
        "14 at the left. Nine points at the height 1 near the right end have circles. The one farthest to the left is at -163.")
 
 

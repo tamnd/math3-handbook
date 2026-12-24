@@ -1,14 +1,14 @@
 ---
 title: "Các tâm hóa tử và các lớp liên hợp"
 source: content/G12-lie-groups/08-maximal-tori/05-mtor-centralizers.md
-source_hash: "d780e970"
+source_hash: "f074a688"
 translator: agent
 reviewed_by: ""
 ---
 
 Những phần tử nào giao hoán với một xuyến $S \subseteq G$ cho trước? Chúng tạo thành tâm hóa tử $Z_G(S)$, một nhóm con đóng. Trong chứng minh dưới đây, một xuyến và thêm một phần tử được đặt chung vào một xuyến tối đại.
 
-::: theorem thm:mtor-centralizer (Các tâm hóa tử của các xuyến)
+::: theorem thm:mtor-centralizer (Các tâm hóa tử của các xuyến) {lean="none: chứng minh cần tính liên hợp của các xuyến tối đại, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact liên thông, và cho $S \subseteq G$ là một xuyến.
 
 1. Nếu $x \in G$ giao hoán với mỗi phần tử của $S$ thì một xuyến tối đại nào đó của $G$ chứa $S$ và $x$.
@@ -34,7 +34,7 @@ Cho $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, phép xoay góc $180^\circ$ 
 
 ## Các phần tử liên hợp của xuyến
 
-::: proposition prop:mtor-conjugate-in-t (Phép liên hợp trong một xuyến tối đại)
+::: proposition prop:mtor-conjugate-in-t (Phép liên hợp trong một xuyến tối đại) {lean="none: chứng minh cần tính liên hợp của các xuyến tối đại, mà thư viện này chưa phát biểu"}
 Cho $s, t \in T$ liên hợp với nhau trong $G$. Khi đó có một $w \in W$ với $t = ws$.
 :::
 
@@ -46,7 +46,7 @@ $$ h(g^{-1}Tg)h^{-1} = T . $$ {#eq:mtor-two-tori}
 
 Chứng minh cũng đúng cho một tập $M \subseteq T$ thay cho $s$: nếu $gMg^{-1} \subseteq T$ thì một $n \in N(T)$ nào đó có $nmn^{-1} = gmg^{-1}$ với mọi $m \in M$. Ở đây $K$ là thành phần đơn vị của $Z_G(M)$.
 
-::: corollary cor:mtor-classes (Không gian các lớp liên hợp)
+::: corollary cor:mtor-classes (Không gian các lớp liên hợp) {lean="none: chứng minh cần tính liên hợp của các xuyến tối đại, mà thư viện này chưa phát biểu"}
 Mỗi lớp liên hợp của $G$ gặp $T$ theo một quỹ đạo của $W$. Ánh xạ đưa quỹ đạo $Wt$ đến lớp của $t$ là một phép đồng phôi từ $T/W$ lên không gian các [[conjugacy-class|lớp liên hợp]] của $G$.
 :::
 

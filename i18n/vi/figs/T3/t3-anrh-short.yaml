@@ -1,0 +1,8 @@
+# The labels of figs/T3/t3-anrh-short.py in Vietnamese.
+'$\text{Riemann hypothesis}$': '$\text{giả thuyết Riemann}$'
+'$\frac34 \ \text{Tchudakoff}$': '$\frac34 \ \text{Tchudakoff}$'
+'$\frac58 \ \text{Ingham}$': '$\frac58 \ \text{Ingham}$'
+'$\frac{7}{12} \ \text{Huxley}$': '$\frac{7}{12} \ \text{Huxley}$'
+'$\frac{17}{30} \ \text{Guth, Maynard}$': '$\frac{17}{30} \ \text{Guth, Maynard}$'
+alt:
+  t3-anrh-short: "Một đường bậc thang đi xuống theo các năm từ 1930 đến 2030. Các bậc nằm ở 0.75 vào năm 1936, 0.625 vào năm 1937, 0.583 vào năm 1972 và 0.567 vào năm 2026, mỗi bậc có một chấm và một tên. Một đường thẳng nét đứt ở một phần hai nằm dưới tất cả các bậc này."

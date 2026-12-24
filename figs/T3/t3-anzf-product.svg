@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.95pt" height="154.24pt" viewBox="0 0 312.95 154.24">
 <!-- figure t3-anzf-product from figs/T3/t3-anzf-product.py, function the_product; fig:anzf-product -->
-<metadata id="m3-figure">{"name": "t3-anzf-product", "source": "figs/T3/t3-anzf-product.py", "function": "the_product", "labels": ["fig:anzf-product"], "sha256": "9816243cbef8b564d8aae7c586a492f486b95437fd59c3f09510330ed2c7cd9b", "alt": "Four curves for t from 0 to 16 that start at height 0.498 and fall to 0 at t = 14.13. The solid curve is the lowest one. The products with 100, 20 and 5 pairs lie above it, in this order."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzf-product", "source": "figs/T3/t3-anzf-product.py", "function": "the_product", "labels": ["fig:anzf-product"], "sha256": "4aad58abf9eed88dff87391b3b2025d9a347c1e4ece175735c6a7a30dbac55a2", "alt": "Four curves for t from 0 to 16 that start at height 0.498 and fall to 0 at t = 14.13. Up to there the solid curve is the lowest one, and the products with 100, 20 and 5 pairs lie above it, in this order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,7 @@ The inaccessibles cannot be avoided. Lean proves $\mathrm{Con}_{\mathsf{ZFC}}$, 
 
 Write $\mathsf{ZFC}_n$ for ZFC with the axiom that there are $n$ inaccessible cardinals. Werner numbers the universes from $\mathrm{Type}_1$, with $\mathrm{Prop} : \mathrm{Type}_1$, so his $\mathrm{Type}_1$ is `Type 0` of Lean. Write $\mathrm{CIC}_n$ for the calculus of inductive constructions with the $n$ universes $\mathrm{Type}_1, \ldots, \mathrm{Type}_n$. Werner compared the two hierarchies in both directions, with the excluded middle and two type-theoretic axioms, of description (TTDA) and of choice (TTCA) [@werner1997].
 
-::: theorem thm:tstr-werner (Sets in types, types in sets, after Werner)
+::: theorem thm:tstr-werner (Sets in types, types in sets, after Werner) {lean="none: the statement needs models of CIC in ZFC with inaccessible cardinals, which are not defined in Lean"}
 1. If $\mathsf{ZFC}_{n-1}$ is consistent, then so is $\mathrm{CIC}_n$ with the excluded middle, TTDA and TTCA, for $n \ge 1$.
 2. ZFC can be encoded in $\mathrm{CIC}_3$ with the excluded middle, TTDA and TTCA.
 :::
@@ -33,7 +33,7 @@ The two directions of @thm:tstr-werner. Left, the set theories $\mathsf{ZFC}_0, 
 
 Carneiro wrote out the type theory of Lean 3 and built its set model [@carneiro2019].
 
-::: theorem thm:tstr-carneiro (The set model of Lean, after Carneiro)
+::: theorem thm:tstr-carneiro (The set model of Lean, after Carneiro) {lean="none: the set model of Lean with strong limit cardinals is not defined in Lean"}
 Let $\kappa_0 < \kappa_1 < \cdots$ be strong limit cardinals, enough of them inaccessible. Reading `Prop` as $\{\emptyset, \{\emptyset\}\}$ and `Type u` as $V_{\kappa_u}$ gives a sound model of each derivation in the type theory of Lean 3 with its three axioms. So Lean is consistent if ZFC with the axioms that there are $n$ inaccessible cardinals, for each $n$, is consistent (Corollary 6.8).
 :::
 

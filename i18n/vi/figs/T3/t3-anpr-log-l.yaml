@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpr-log-l.py in Vietnamese.
+alt:
+  t3-anpr-log-l: "Ba đường cong với s từ 1 đến 2. Đường nét liền của đặc trưng chính giảm từ trên 3 ở gần s = 1 xuống khoảng 0.46 tại s = 2. Đường nét đứt của hai đặc trưng phức đi từ khoảng -0.12 đến -0.03. Đường chấm chấm của đặc trưng thực đi từ -0.84 đến -0.35. Hai đường sau đều có một chấm tại giới hạn của chúng ở s = 1."

@@ -1,0 +1,25 @@
+code: N20
+title: Lý thuyết độ đo hình học
+slug: geometric-measure-theory
+level: graduate
+year: 5
+budget: 530
+prerequisites: [N11, G4]
+lean_lib: N20
+chapters:
+  - 01-hausdorff-coverings
+  - 02-lipschitz-functions
+  - 03-area-coarea
+  - 04-rectifiable-sets
+  - 05-densities-marstrand
+  - 06-finite-perimeter
+  - 07-sharp-isoperimetry
+  - 08-currents
+  - 09-federer-fleming
+  - 10-varifolds-allard
+  - 11-minimizing-hypersurfaces
+  - 12-simons-cone-bernstein
+source: content/N20-geometric-measure-theory/volume.yaml
+source_hash: "78ec4cde"
+translator: agent
+reviewed_by: ""

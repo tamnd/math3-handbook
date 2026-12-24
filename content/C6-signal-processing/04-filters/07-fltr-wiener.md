@@ -12,6 +12,9 @@ $$ c_x[k] = \mathbb{E}\big[ (x[n+k] - m)\, \overline{(x[n] - m)} \big] $$ {#eq:f
 does not depend on $n$ for any $k \in \mathbb{Z}$. The signal $c_x$ is its [autocovariance]{.idx}.
 :::
 
+::: lean def:fltr-wide-sense
+:::
+
 From now on all means are $0$. Then $c_x[k] = \mathbb{E}\big[ x[n+k]\, \overline{x[n]} \big]$, and $c_x[0]$ is the mean power. By the Cauchy-Schwarz inequality $\lvert c_x[k] \rvert \le c_x[0]$, and $c_x[-k] = \overline{c_x[k]}$.
 
 White noise with the variance $\sigma^2$ has $c_w = \sigma^2 \delta$. Our second example is the signal of the noisy record from the front matter. Let $w$ be white noise with the variance $1$, and let
@@ -21,6 +24,9 @@ Then $c_x[k] = 0.19 \sum_{j \ge 0} 0.9^{j}\, 0.9^{j+k} = 0.9^k$ for $k \ge 0$, s
 ::: definition def:fltr-power-spectrum (Power spectral density)
 Let $x$ be wide-sense stationary with $c_x \in \ell^1$. Its **power spectral density** is the continuous function
 $$ S_x(\omega) = \hat c_x(\omega) = \sum_{k \in \mathbb{Z}} c_x[k]\, e^{-ik\omega} . $$ {#eq:fltr-density}
+:::
+
+::: lean def:fltr-power-spectrum
 :::
 
 The name has three reasons. First, $S_x \ge 0$: for the mean $0$ we have

@@ -4,7 +4,7 @@ title: "Metatheory"
 
 The metatheory of Chapter 7 carries over to the calculus, with two cases to add for constants and recursors, and one hard theorem, normalization, which is stated here.
 
-::: theorem thm:cic-confluence (Confluence)
+::: theorem thm:cic-confluence (Confluence) {lean="none: the proof of confluence for beta, delta and iota with eta on typed terms is long"}
 1. The relation $\to$ of β-steps, δ-steps and ι-steps is confluent on all terms. So $A \equiv B$ holds, in the conversion without η, exactly when $A$ and $B$ reduce to a common term.
 2. With the η-equation, confluence holds on the typed terms of the system of @thm:cic-sn, and fails on untyped terms [@werner1994].
 :::
@@ -43,7 +43,7 @@ By induction on $t$, with generation. A sort $\mathrm{Sort}\,u$ has types conver
 
 The next theorem is the hard one. Strong normalization of the calculus of constructions (@thm:dept-coc-sn) uses candidates of reducibility, as in Chapter 6. Recursors into $\square$ define types by recursion, so the candidates must be defined by recursion as well. Werner did this in his thesis, for the following system.
 
-::: theorem thm:cic-sn (Strong normalization, after Werner)
+::: theorem thm:cic-sn (Strong normalization, after Werner) {lean="none: the proof of strong normalization for the calculus with inductive types is long"}
 Take the calculus of constructions of @def:dept-coc, with inductive types in $*$ that satisfy @def:cic-inductive and their recursors into $*$. Add recursors into $\square$ for each inductive type whose constructors take no argument of a type in $\square$. With conversion by β, ι and η, every term that has a type is strongly normalizing for $\to$ [@werner1994].
 :::
 

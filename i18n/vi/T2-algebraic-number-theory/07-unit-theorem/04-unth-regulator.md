@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử khả nghịch cơ bản và số điều chỉnh"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "892c9438"
+source_hash: "62b608d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ u = \zeta\,\varepsilon_1^{k_1}\cdots\varepsilon_r^{k_r}, \qquad \zeta \in \mu
 Các phần tử khả nghịch $\varepsilon_1, \dots, \varepsilon_r$ có tính chất này khi và chỉ khi $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ sinh ra $\Lambda_K$.
 :::
 
+::: lean cor:unth-fundamental
+:::
+
 Chứng minh là @exr:unth-fundamental. Những phần tử khả nghịch như vậy tạo thành một **hệ phần tử khả nghịch cơ bản** của $K$. Với $r = 1$ và một trường có một phép nhúng thực, có đúng bốn cách chọn, $\pm\varepsilon$ và $\pm\varepsilon^{-1}$. Ta lấy một phép nhúng thực cố định và gọi phần tử lớn hơn $1$ là *phần tử khả nghịch cơ bản* của trường. Nó là phần tử khả nghịch nhỏ nhất lớn hơn $1$. Với $r \geq 2$ có vô hạn hệ: cùng với $\varepsilon_1, \varepsilon_2$ thì $\varepsilon_1\varepsilon_2^k, \varepsilon_2$ cũng là một hệ.
 
 Vậy ta tìm một số mà mọi hệ đều có chung. Với một dàn, đó là thể tích của một ô (@prop:geon-bases). Ở đây dàn nằm trong $H$ chứ không trong $\mathbb{R}^r$, nên ta bỏ đi một tọa độ. Phát biểu tiếp theo nói rằng bỏ tọa độ nào cũng như nhau.
@@ -28,10 +31,16 @@ Cho $r \geq 1$, cho $\varepsilon_1, \dots, \varepsilon_r$ là các phần tử k
 3. Nó bằng $1/\sqrt{r+1}$ nhân thể tích của ô của $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ trong không gian Euclid $H$.
 :::
 
+::: lean prop:unth-regulator
+:::
+
 Chứng minh là @exr:unth-regulator. Phần 1 chỉ dùng việc các hàng có tổng bằng $0$. @fig:unth-regulator cho thấy phần 2.
 
 ::: definition def:unth-regulator (Số điều chỉnh)
 Ta gọi **số điều chỉnh của một trường số** $K$, viết là $R_K$, là số của phần 2 của @prop:unth-regulator đối với một hệ phần tử khả nghịch cơ bản. Với $r = 0$ ta đặt $R_K = 1$.
+:::
+
+::: lean def:unth-regulator
 :::
 
 ::: figure fig:unth-regulator {fig=t2-unth-regulator width=0.72}
@@ -90,6 +99,9 @@ func Regulator(f []int64, units ...[]int64) float64 {
     return math.Abs(d)
 }
 ```
+:::
+
+::: lean alg:unth-regulator
 :::
 
 Chương trình bỏ đi phép nhúng cuối. Nó dùng các nghiệm $a_1, \dots, a_{r_1}$ của $f$ là số thực, và sau đó một nghiệm từ mỗi cặp nghiệm phức.

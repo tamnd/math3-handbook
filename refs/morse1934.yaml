@@ -1,0 +1,11 @@
+key: morse1934
+type: book
+authors: [Marston Morse]
+title: The Calculus of Variations in the Large
+series: American Mathematical Society Colloquium Publications 18
+publisher: American Mathematical Society
+address: New York
+year: 1934
+doi: 10.1090/coll/018
+open: false
+note: Applies the theory of critical points to functionals on spaces of curves, with geodesics as critical points.

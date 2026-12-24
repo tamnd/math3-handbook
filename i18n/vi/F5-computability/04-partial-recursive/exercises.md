@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/04-partial-recursive/exercises.md
-source_hash: "78daff39"
+source_hash: "282a1548"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,4 +106,7 @@ Dùng gói Go `examples/F5/mu`, với `go test ./F5/mu` từ `examples`, hoặc 
 
 ::: exercise exr:murec-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh `Computable (fun n : ℕ => n * n + 1)` từ `Primrec.nat_mul`, `Primrec.succ`, `Primrec.id`, `Primrec.comp`, `Primrec₂.comp` và `Primrec.to_comp`. Rồi đọc các phát biểu của `Nat.rfind_spec`, `Nat.rfind_min` và `Nat.Partrec.Code.exists_code`, và nói chúng ứng với những kết quả nào của chương này.
+:::
+
+::: lean exr:murec-lean
 :::

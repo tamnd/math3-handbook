@@ -12,7 +12,7 @@ A homotopy in the punctured plane. (a) The unit circle and a second loop that go
 
 Let $M$ be a manifold, and let $i_t \colon M \to M \times \mathbb{R}$ be the map $i_t(p) = (p, t)$. Let $\partial_t$ be the vector field on $M \times \mathbb{R}$ along the factor $\mathbb{R}$. Its flow is $\theta_s(p, t) = (p, t + s)$, and $i_{t+s} = \theta_s \circ i_t$.
 
-::: definition def:drc-homotopy-operator (Homotopy operator)
+::: definition def:drc-homotopy-operator (Homotopy operator) {lean="none: this library has no homotopy operator yet"}
 The **homotopy operator** of $M$ is the linear map $K \colon \Omega^k(M \times \mathbb{R}) \to \Omega^{k-1}(M)$, for $k \ge 1$, given by
 $$ K\omega = \int_0^1 i_t^* \big( i_{\partial_t} \omega \big) \, dt . $$ {#eq:drc-homotopy-operator}
 For $k = 0$ we put $K\omega = 0$.
@@ -20,7 +20,7 @@ For $k = 0$ we put $K\omega = 0$.
 
 The integral is taken pointwise: at $p \in M$ and for tangent vectors $v_1, \dots, v_{k-1}$, the value of $K\omega$ is $\int_0^1 \omega_{(p, t)}(\partial_t, v_1, \dots, v_{k-1}) \, dt$. The integrand is smooth in $(p, t)$, so $K\omega$ is a smooth form. In local coordinates $x$ on $M$, write $\omega = \sum_I a_I \, dx^I + \sum_J b_J \, dt \wedge dx^J$. Then $K\omega = \sum_J \big( \int_0^1 b_J(x, t) \, dt \big) dx^J$.
 
-::: lemma lem:drc-homotopy-formula (The homotopy formula)
+::: lemma lem:drc-homotopy-formula (The homotopy formula) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 For each $k$-form $\omega$ on $M \times \mathbb{R}$,
 $$ i_1^*\omega - i_0^*\omega = d(K\omega) + K(d\omega) . $$ {#eq:drc-homotopy-formula}
 :::
@@ -35,7 +35,7 @@ Integrate from $t = 0$ to $t = 1$. The integral of the left side is $i_1^*\omega
 
 Recall that a smooth homotopy from $F$ to $G$ is a smooth map $H \colon M \times \mathbb{R} \to N$ with $H \circ i_0 = F$ and $H \circ i_1 = G$ (@def:pou-smooth-homotopy).
 
-::: theorem thm:drc-homotopy-invariance (Homotopy invariance)
+::: theorem thm:drc-homotopy-invariance (Homotopy invariance) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $F, G \colon M \to N$ be smoothly homotopic. Then $F^* = G^*$ as maps $H^k(N) \to H^k(M)$, for each $k$.
 :::
 
@@ -61,7 +61,7 @@ A set $U \subseteq \mathbb{R}^n$ is star-shaped with respect to $0$ if $tx \in U
 The Poincaré lemma. (a) A star-shaped open set of $\mathbb{R}^2$ that is not convex, with the segments from the centre $0$ to several points. The primitive $f(x) = \int_0^1 \omega_{tx}(x) \, dt$ of a closed $1$-form integrates along these segments. (b) The annulus is not star-shaped: the segment from $0$ to a point does not lie in the set, and the angle form on it has no primitive.
 :::
 
-::: theorem thm:drc-poincare-lemma (Poincaré lemma)
+::: theorem thm:drc-poincare-lemma (Poincaré lemma) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $U \subseteq \mathbb{R}^n$ be an open set that is star-shaped with respect to $0$. Then $H^0(U) \cong \mathbb{R}$ and $H^k(U) = 0$ for $k \ge 1$.
 :::
 

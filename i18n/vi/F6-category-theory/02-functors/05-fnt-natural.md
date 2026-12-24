@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi tự nhiên
 source: content/F6-category-theory/02-functors/05-fnt-natural.md
-source_hash: "26961e03"
+source_hash: "0acad644"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,6 +130,9 @@ Giữa các hàm tử của các phạm trù hữu hạn, ta có thể liệt k�
 ::: algorithm alg:fnt-natural (Liệt kê các phép biến đổi tự nhiên từ F đến G)
 1. với mỗi cách chọn $a_x \in \mathcal{D}(F(x), G(x))$, một phần tử cho mỗi vật $x$
 2. | nếu $G(f) \circ a_x = a_y \circ F(f)$ với mỗi $f \colon x \to y$, xuất ra $(a_x)$
+:::
+
+::: lean alg:fnt-natural
 :::
 
 ```go file=examples/F6/functors/functors.go region=natural

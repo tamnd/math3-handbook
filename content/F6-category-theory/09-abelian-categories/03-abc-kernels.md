@@ -48,7 +48,7 @@ Part 2 fails without the preadditive structure. In $\mathsf{Set}_\ast$ let $f \c
 
 An $n \times k$ integer matrix $A$ is a homomorphism $\mathbb{Z}^k \to \mathbb{Z}^n$. Its kernel in $\mathsf{Ab}$ is a subgroup of $\mathbb{Z}^k$, which is free (@thm:snf-submodule-free). Its cokernel is the group $\mathbb{Z}^n / A \mathbb{Z}^k$. The [[smith-normal-form|Smith normal form]] $P A Q = D$ (@thm:snf-smith) finds both. Here $P$ and $Q$ are invertible integer matrices, and $D$ has the diagonal entries $d_1 \mid d_2 \mid \dots \mid d_r$, all nonzero, and zeros elsewhere.
 
-::: algorithm alg:abc-kernel (Kernel and cokernel of an integer matrix)
+::: algorithm alg:abc-kernel (Kernel and cokernel of an integer matrix) {lean="none: Mathlib proves only that a Smith normal form exists and does not compute the two invertible matrices and the diagonal, and the other steps read off this form"}
 1. compute $P$, $Q$ and $D = P A Q$ in Smith normal form, with rank $r$
 2. let $K$ be the $k \times (k - r)$ matrix of the columns $r + 1, \dots, k$ of $Q$
 3. let $T$ be the list of the $d_i$ with $d_i > 1$

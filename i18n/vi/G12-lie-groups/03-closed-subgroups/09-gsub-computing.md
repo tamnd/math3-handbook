@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/G12-lie-groups/03-closed-subgroups/09-gsub-computing.md
-source_hash: "c7ce3450"
+source_hash: "40fdaec2"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ A2 tính nhân tử unita của một ma trận khả nghịch $A$ bằng phép 
 $$ X_0 = A , \qquad X_{k+1} = \tfrac12\big( X_k + (X_k^*)^{-1} \big) , $$ {#eq:gsub-newton}
 và phác thảo vì sao nó hội tụ (@alg:spec-polar-newton). Ở đây ta tìm sai số chính xác, và một phép kiểm thử cho biết khi nào thì dừng. Cho $s_1, \dots, s_n > 0$ là các [[singular-value|giá trị kỳ dị]] của $A$. Với một ma trận $M$, cho $\lVert M \rVert$ là chuẩn toán tử.
 
-::: proposition prop:gsub-newton (Sai số của phép lặp Newton)
+::: proposition prop:gsub-newton (Sai số của phép lặp Newton) {lean="none: phát biểu dùng phân tích cực của một ma trận, mà Mathlib không có"}
 Cho $A$ là một ma trận phức $n \times n$ khả nghịch với $A = UP$, ở đó $U$ unita và $P$ xác định dương. Khi đó mọi $X_k$ của @eq:gsub-newton khả nghịch, và $X_k \to U$. Với $\tau = \max_i |s_i - 1|/(s_i + 1) < 1$,
 $$ \lVert X_k - U \rVert = \frac{2\tau^{2^k}}{1 - \tau^{2^k}} \quad (k \ge 1) , \qquad \lVert X_{k+1} - U \rVert \le \lVert X_{k+1} - X_k \rVert^2 \quad (k \ge 0) . $$ {#eq:gsub-newton-error}
 :::

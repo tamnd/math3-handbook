@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ trơn
 source: content/G4-manifolds/02-tangent-spaces/01-tgt-smooth-maps.md
-source_hash: "5352dd05"
+source_hash: "59504dea"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Sau đây là vài ví dụ đầu tiên. Các phép quay của $S^2$ là các v
 
 Chương 1 để lại một câu hỏi về đường thẳng. Các bản đồ $\varphi(t) = t$ và $\psi(t) = t^3$ cho hai tập bản đồ tối đại khác nhau trên tập $\mathbb{R}$ (@prop:smf-cube-root). Gọi $\mathbb{R}_\psi$ là đường thẳng với tập bản đồ của $\psi$, và $\mathbb{R}$ là đường thẳng với tập bản đồ thông thường.
 
-::: proposition prop:tgt-cube-root (Hai đường thẳng vi phôi với nhau)
+::: proposition prop:tgt-cube-root (Hai đường thẳng vi phôi với nhau) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$, là một vi phôi. Vậy hai cấu trúc trơn khác nhau trên cùng một tập có thể cho các đa tạp vi phôi với nhau.
 :::
 

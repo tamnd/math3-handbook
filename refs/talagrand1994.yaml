@@ -1,0 +1,11 @@
+key: talagrand1994
+type: article
+authors: [Michel Talagrand]
+title: On Russo's approximate zero-one law
+journal: The Annals of Probability
+volume: 22
+year: 1994
+pages: 1576-1587
+doi: 10.1214/aop/1176988612
+open: true
+note: Improves the variance inequality on the cube by the ratio of two norms of the differences.

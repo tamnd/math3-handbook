@@ -12,6 +12,9 @@ Let the rate be $1$, and let each sample have an error of size at most $\varepsi
 Let $f$ be band-limited to $[-\frac W2, \frac W2]$. To sample $f$ at a rate $F = \lambda W$ with $\lambda > 1$ is **oversampling** by the factor $\lambda$.
 :::
 
+::: lean def:smpl-oversampling
+:::
+
 For $\lambda > 1$ there are gaps of width $F - W$ between the copies of the spectrum. The box that cuts out one copy may then have sloping sides inside the gaps, and its kernel decays faster.
 
 ::: proposition prop:smpl-fast-kernel (Fast kernels) {lean="none: the formula with a fast kernel needs the sampling theorem with oversampling and Fourier inversion for the kernel, which Mathlib does not give in this form"}

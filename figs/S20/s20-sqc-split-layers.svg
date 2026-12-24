@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.49pt" height="93.97pt" viewBox="0 0 282.49 93.97">
 <!-- figure s20-sqc-split-layers from figs/S20/s20-sqc-split-layers.py, function split_layers; fig:sqc-split-layers -->
-<metadata id="m3-figure">{"name": "s20-sqc-split-layers", "source": "figs/S20/s20-sqc-split-layers.py", "function": "split_layers", "labels": ["fig:sqc-split-layers"], "sha256": "ac8c489d71eb3f638d0d745d659299c5c55e7043334f6599aa26bd77602d2480", "alt": "Four squares of balls: 1, 2 by 2, 3 by 3 and 4 by 4. In each square a staircase of dark balls, on and below the diagonal, holds 1, 3, 6 and 10 balls. The light balls above the diagonal number 0, 1, 3 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "s20-sqc-split-layers", "source": "figs/S20/s20-sqc-split-layers.py", "function": "split_layers", "labels": ["fig:sqc-split-layers"], "sha256": "6473f3085cd8297781dfc4c415239239139a785393c8282b0e26e91f2ff9c161", "alt": "Four squares of balls: 1, 2 by 2, 3 by 3 and 4 by 4. In each square a staircase of dark balls, on and above the diagonal from the bottom left to the top right, holds 1, 3, 6 and 10 balls. The light balls below the diagonal number 0, 1, 3 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

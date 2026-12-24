@@ -43,7 +43,7 @@ A2 computes the unitary factor of an invertible matrix $A$ by the iteration of N
 $$ X_0 = A , \qquad X_{k+1} = \tfrac12\big( X_k + (X_k^*)^{-1} \big) , $$ {#eq:gsub-newton}
 and sketches why it converges (@alg:spec-polar-newton). Here we find the exact error, and a test for when to stop. Let $s_1, \dots, s_n > 0$ be the [[singular-value|singular values]] of $A$. For a matrix $M$ let $\lVert M \rVert$ be the operator norm.
 
-::: proposition prop:gsub-newton (The error of the Newton iteration)
+::: proposition prop:gsub-newton (The error of the Newton iteration) {lean="none: the statement uses the polar decomposition of a matrix, which Mathlib does not have"}
 Let $A$ be an invertible complex $n \times n$ matrix with $A = UP$, where $U$ is unitary and $P$ is positive definite. Then all $X_k$ of @eq:gsub-newton are invertible, and $X_k \to U$. With $\tau = \max_i |s_i - 1|/(s_i + 1) < 1$,
 $$ \lVert X_k - U \rVert = \frac{2\tau^{2^k}}{1 - \tau^{2^k}} \quad (k \ge 1) , \qquad \lVert X_{k+1} - U \rVert \le \lVert X_{k+1} - X_k \rVert^2 \quad (k \ge 0) . $$ {#eq:gsub-newton-error}
 :::

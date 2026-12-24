@@ -10,7 +10,7 @@ A **simple compact Lie group** is a compact connected Lie group whose Lie algebr
 
 Such a group can have normal subgroups. For example $SU(n)$ has the center $\mathbb{Z}/n$. But they are all small.
 
-::: proposition prop:ccls-simple (Simple groups and their roots)
+::: proposition prop:ccls-simple (Simple groups and their roots) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 For a compact connected Lie group $G \ne \{e\}$ the following are equivalent:
 
 1. $G$ is a simple compact Lie group;
@@ -28,7 +28,7 @@ In this case each such $N$ lies in $Z(G)$.
 *From 3 to 2.* The center of $G$ is finite, so $G$ is semisimple by @cor:ccls-semisimple. Suppose that $\Phi$ is not irreducible. Then $\mathfrak{g}_{\mathbb{C}}$ is a sum of two nonzero ideals, each spanned by the $\alpha^\vee$ and $\mathfrak{g}_\alpha$ for a part of $\Phi$. As $\sigma\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$, they are the complexifications of two ideals $\mathfrak{a}$ and $\mathfrak{b}$ with $\mathfrak{g} = \mathfrak{a} \oplus \mathfrak{b}$. The simply connected group with the algebra $\mathfrak{a}$ is compact. Its image in $G$ is a closed normal subgroup that is neither finite nor $G$. This is a contradiction.
 :::
 
-::: proposition prop:ccls-table (Table of the simple compact groups)
+::: proposition prop:ccls-table (Table of the simple compact groups) {lean="none: the proof needs the classification by root data, which this library has not stated yet"}
 Each simple compact Lie group is isomorphic to $\widetilde S/\Gamma$, where $\widetilde S$ is exactly one group of the following table and $\Gamma$ is a subgroup of $Z(\widetilde S)$. The last column gives the number of these quotients up to isomorphism.
 
 | Type | $\widetilde S$ | $\dim$ | $\lvert W\rvert$ | $Z(\widetilde S)$ | Quotients |
@@ -69,7 +69,7 @@ The center of $\mathrm{Spin}(8)$ has five subgroups, but there are only three gr
 
 A general compact connected group is now a quotient of a product.
 
-::: corollary cor:ccls-product (All compact connected groups)
+::: corollary cor:ccls-product (All compact connected groups) {lean="none: the proof needs the classification by root data, which this library has not stated yet"}
 Each compact connected Lie group is isomorphic to $(A \times S_1 \times \dots \times S_m)/\Gamma$ with a torus $A$, groups $S_j$ from the table, and a finite central subgroup $\Gamma$.
 :::
 

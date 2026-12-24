@@ -1,0 +1,10 @@
+key: sudakov1971
+type: article
+authors: [Vladimir N. Sudakov]
+title: Gaussian random processes and measures of solid angles in Hilbert space
+journal: Soviet Mathematics Doklady
+volume: 12
+year: 1971
+pages: 412-415
+open: false
+note: Translation of a paper in Doklady Akademii Nauk SSSR 197. Compares Gaussian processes by their distances in the mean square and bounds the supremum from below by the number of separated points.

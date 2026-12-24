@@ -1,7 +1,7 @@
 ---
 title: Đường horocycle và các phép lát
 source: content/G2-classical-geometry/11-disc-half-plane/06-pdh-tilings.md
-source_hash: "78ed849c"
+source_hash: "ab2ac421"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Các đường horocycle tâm $1$ (các đường tròn tiếp xúc với đư�
 
 ::: definition def:pdh-ideal-triangle (Tam giác lý tưởng)
 Một **tam giác lý tưởng** có ba điểm lý tưởng làm các đỉnh và ba đường thẳng nối chúng làm các cạnh. @fig:pdh-ideal cho thấy một tam giác như vậy trong $\mathbb{U}$.
+:::
+
+::: lean def:pdh-ideal-triangle
 :::
 
 ::: proposition prop:pdh-ideal-area (Các tam giác lý tưởng) {lean="none: chứng minh cần diện tích của tam giác bằng độ hụt của nó, mà thư viện này chưa phát biểu"}

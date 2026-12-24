@@ -48,6 +48,9 @@ $$ (S \otimes T)(e_j \otimes f_l) = Se_j \otimes Tf_l = \sum_{i=1}^{m} \sum_{k=1
 The basis vector $e_j \otimes f_l$ is number $(j - 1)q + l$ in the order of $V \otimes W$, and $e'_i \otimes f'_k$ is number $(i - 1)p + k$ in the order of $V' \otimes W'$. So the matrix has the entry $a_{ij} b_{kl}$ in row $(i - 1)p + k$ and column $(j - 1)q + l$, which is the entry of $A \otimes B$.
 :::
 
+::: lean thm:tp-kronecker-matrix
+:::
+
 With @prop:tp-map-product, the theorem turns rules for maps into rules for matrices.
 
 ::: proposition prop:tp-kronecker-rules (Rules of the Kronecker product)

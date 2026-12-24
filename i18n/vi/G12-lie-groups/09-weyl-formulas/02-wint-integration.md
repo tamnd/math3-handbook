@@ -1,7 +1,7 @@
 ---
 title: "Công thức tích phân Weyl"
 source: content/G12-lie-groups/09-weyl-formulas/02-wint-integration.md
-source_hash: "9c5d6930"
+source_hash: "ac8c7a1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với $t \in T$, cho
 $$ J(t) = \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 = \prod_{\alpha \in \Phi} (1 - e^{\alpha}(t)) . $$ {#eq:wint-density}
 Hai tích bằng nhau, vì $\overline{e^\alpha(t)} = e^{-\alpha}(t)$. Theo @lem:mtor-regular, $J(t) = 0$ khi và chỉ khi $t$ kỳ dị. Ta cần khối lượng toàn phần của $J$, và để có nó, ta cần đồng nhất thức mẫu thức của A9.
 
-::: lemma lem:wint-denominator (Mẫu thức trên xuyến)
+::: lemma lem:wint-denominator (Mẫu thức trên xuyến) {lean="none: phát biểu dùng mẫu thức Weyl, mà thư viện này chưa định nghĩa"}
 Với $w \in W$, cho $\det(w) = \pm1$ là định thức của $w$ trên $i\mathfrak{t}$. Khi đó $w\rho - \rho$ là một tổng các nghiệm, nên nó nằm trong $X^*(T)$, và
 $$ \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) = \sum_{w \in W} \det(w)\, e^{w\rho - \rho} \quad \text{trên } T , \qquad \int_T J(t) \, dt = |W| . $$ {#eq:wint-denominator}
 :::
@@ -34,7 +34,7 @@ Cho $H_\rho \in i\mathfrak{t}$ là phần tử với $(H_\rho, H) = \rho(H)$ đ�
 Nhóm $G$ tác động lên $G/T$. Cho $d(gT)$ là độ đo ảnh của $dg$ trên $G/T$ qua ánh xạ $G \to G/T$. Nó bất biến và có khối lượng toàn phần $1$, và
 $$ \int_{G/T} F(gT) \, d(gT) = \int_G F(gT) \, dg . $$ {#eq:wint-quotient}
 
-::: theorem thm:wint-integration (Công thức tích phân Weyl)
+::: theorem thm:wint-integration (Công thức tích phân Weyl) {lean="none: chứng minh cần tính liên hợp của các xuyến tối đại, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact liên thông với một xuyến tối đại $T$. Với mỗi hàm liên tục $f \colon G \to \mathbb{C}$
 $$ \int_G f(x) \, dx = \frac{1}{|W|}\int_T \Big( \int_{G/T} f(gtg^{-1}) \, d(gT) \Big) \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 \, dt . $$ {#eq:wint-integration}
 Công thức cũng đúng với mỗi hàm Borel $f \ge 0$, và với mỗi $f \in L^1(G)$. Nếu $f$ là một hàm lớp thì
@@ -70,7 +70,7 @@ vì $R(\theta)$ và $R(-\theta)$ liên hợp với nhau. Đây là mật độ c
 
 ## Các trị riêng của một ma trận unita ngẫu nhiên
 
-::: corollary cor:wint-eigenvalues (Trị riêng của một ma trận unita ngẫu nhiên)
+::: corollary cor:wint-eigenvalues (Trị riêng của một ma trận unita ngẫu nhiên) {lean="none: chứng minh cần công thức tích phân Weyl, mà thư viện này chưa phát biểu"}
 Cho $f$ là một hàm liên tục trên $U(1)^n$ không thay đổi khi các biến của nó được hoán vị. Với $g \in U(n)$, cho $f(g)$ là giá trị của nó tại các trị riêng của $g$, kể cả bội. Khi đó
 $$ \int_{U(n)} f(g) \, dg = \frac{1}{n!\,(2\pi)^n}\int_{[0, 2\pi]^n} f(e^{i\theta_1}, \dots, e^{i\theta_n}) \prod_{j<k} |e^{i\theta_j} - e^{i\theta_k}|^2 \, d\theta_1 \cdots d\theta_n . $$ {#eq:wint-eigenvalues}
 :::

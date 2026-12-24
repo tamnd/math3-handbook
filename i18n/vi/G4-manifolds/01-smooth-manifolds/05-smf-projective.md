@@ -1,7 +1,7 @@
 ---
 title: Không gian xạ ảnh và đa tạp Grassmann
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "7a223ac6"
+source_hash: "868864ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Giá trị này không phụ thuộc vào cách chọn $\mathbf{x}$ trên đư�
 Các bản đồ afin của $\mathbb{R}P^2$. Một đường thẳng $\ell$ qua $0$ cắt mỗi mặt phẳng $x = 1$, $y = 1$ và $z = 1$ tại một điểm, cho ta tọa độ của nó trong ba bản đồ. Đường nét đứt $\ell'$ nằm trong mặt phẳng $x = 0$. Nó không cắt mặt phẳng $x = 1$, nên nó không nằm trong miền $U_1$.
 :::
 
-::: theorem thm:smf-projective (Không gian xạ ảnh là một đa tạp)
+::: theorem thm:smf-projective (Không gian xạ ảnh là một đa tạp) {lean="none: Mathlib có không gian xạ ảnh của một không gian vectơ, nhưng không có cấu trúc đa tạp của nó"}
 $\mathbb{R}P^n$ là một $n$-đa tạp tôpô compact, và $n + 1$ bản đồ afin tạo thành một tập bản đồ trơn của nó. Các ánh xạ chuyển của chúng là
 $$ \varphi_j \circ \varphi_i^{-1}(\mathbf{u}) = \varphi_j[\mathbf{v}] , \qquad \mathbf{v} = (u^1, \dots, u^{i-1}, 1, u^i, \dots, u^n) , $$
 trên tập mở các $\mathbf{u}$ với $v^j \ne 0$.
@@ -60,7 +60,7 @@ Thật vậy, phép chiếu $S$ lên $P$ dọc theo $Q$ là đơn ánh, vì hạ
 
 Trong tọa độ, ta chọn $k$ trong $n$ chỉ số, một tập $I$, và cho $P$ được sinh bởi các vectơ tọa độ $\mathbf{e}_i$ với $i \in I$, còn $Q$ được sinh bởi các vectơ còn lại. Một không gian con $S$ là không gian cột của một ma trận $X$ cỡ $n \times k$ có hạng $k$. Khi đó $S \in U_Q$ khi và chỉ khi ma trận $X_I$ cỡ $k \times k$ gồm các hàng có chỉ số trong $I$ là khả nghịch. Ma trận $X X_I^{-1}$ cũng sinh ra $S$, và các hàng có chỉ số trong $I$ của nó tạo thành ma trận đơn vị. $n - k$ hàng còn lại của nó tạo thành ma trận cỡ $(n - k) \times k$ của $A$.
 
-::: proposition prop:smf-grassmannian-dimension (Đa tạp Grassmann là một đa tạp có số chiều $k(n - k)$)
+::: proposition prop:smf-grassmannian-dimension (Đa tạp Grassmann là một đa tạp có số chiều $k(n - k)$) {lean="none: Mathlib không có cấu trúc trơn trên đa tạp Grassmann"}
 Các bản đồ $(U_Q, \varphi_{P,Q})$, với mọi phân tích $\mathbb{R}^n = P \oplus Q$ có $\dim P = k$, thỏa các điều kiện của @thm:smf-chart-lemma. Vậy $\mathrm{Gr}(k, \mathbb{R}^n)$ là một đa tạp trơn có số chiều $k(n - k)$. Với $k = 1$, nó là $\mathbb{R}P^{n-1}$, với cùng tôpô và cùng cấu trúc trơn.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier thời gian ngắn"
 source: content/C6-signal-processing/06-time-frequency/02-tfrq-stft.md
-source_hash: "11d966e1"
+source_hash: "3f13594e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nguyên tử $g_{x, \xi}$ là cửa sổ được dời đến thời điểm $x
 
 ::: definition def:tfrq-spectrogram (Phổ đồ)
 Cho $f, g \in L^2(\mathbb{R})$ với $\lVert g \rVert = 1$. **Phổ đồ** của $f$ với cửa sổ $g$ là hàm $|V_g f|^2$ trên $\mathbb{R}^2$.
+:::
+
+::: lean def:tfrq-spectrogram
 :::
 
 N8 làm việc với một cửa sổ Gauss, và chỉ chứng minh phép nghịch đảo cho các hàm Schwartz (@prop:uncp-stft-inversion). Thật ra mọi cửa sổ trong $L^2(\mathbb{R})$ đều dùng được, và ta còn có thể dựng lại tín hiệu bằng một cửa sổ thứ hai.

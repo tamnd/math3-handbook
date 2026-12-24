@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ands-table.py in Vietnamese.
+alt:
+  t3-ands-table: "Năm hàng, mỗi hàng 30 vị trí, với n từ 1 đến 30. Hàng zeta(2s) có hệ số 1 chỉ tại 1, 4, 9, 16 và 25. Hàng zeta(s)/zeta(2s) có 1 tại các số không có ước chính phương. Hàng 1/zeta(s) có 1 và -1 tại các số không có ước chính phương, và 0 tại các số khác. Hàng zeta(2s)/zeta(s) có 1 hoặc -1 tại mọi n. Hàng zeta(s) bình phương chia cho zeta(2s) có 1 tại 1, có 2 tại các lũy thừa của số nguyên tố, có 4 tại các số có hai ước nguyên tố khác nhau, và có 8 tại 30."

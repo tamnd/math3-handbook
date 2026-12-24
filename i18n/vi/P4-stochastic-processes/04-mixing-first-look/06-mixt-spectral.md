@@ -1,7 +1,7 @@
 ---
 title: Khe phổ
 source: content/P4-stochastic-processes/04-mixing-first-look/06-mixt-spectral.md
-source_hash: "7a3162e2"
+source_hash: "5ab2ef83"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,10 +38,16 @@ Cho $P$ tối giản và khả nghịch. **Khe phổ** của nó là $\gamma = 1
 $$ \gamma_* = 1 - \lambda_* , \qquad \lambda_* = \max \{ |\lambda_j| : 2 \le j \le N \} . $$
 :::
 
+::: lean def:mixt-spectral-gap
+:::
+
 Vậy $0 \le \gamma_* \le \gamma$. Với một xích lười, mọi trị riêng đều không âm, và $\gamma_* = \gamma$. Với một xích không lười, một trị riêng gần $-1$ có thể làm $\gamma_*$ nhỏ dù $\gamma$ lớn. Bước ngẫu nhiên luôn di chuyển trên một chu trình độ dài chẵn có trị riêng $-1$, và $\gamma_* = 0$. Sự trộn liên quan đến các lũy thừa của $P$, nên $\gamma_*$ là khe quan trọng đối với nó. Độ dẫn của mục sau liên quan đến $\gamma$.
 
 ::: definition def:mixt-relaxation-time (Thời gian hồi phục)
 **Thời gian hồi phục** của một xích tối giản, không tuần hoàn và khả nghịch là $t_{\mathrm{rel}} = 1/\gamma_*$.
+:::
+
+::: lean def:mixt-relaxation-time
 :::
 
 Tên gọi đến từ sự suy giảm của một trung bình. Nếu $\pi(f) = 0$ thì @eq:mixt-eigenbasis cho $\langle P^t f, P^t f \rangle_\pi \le \lambda_*^{2t} \langle f, f \rangle_\pi$, và $\lambda_*^t \le e^{-t/t_{\mathrm{rel}}}$. Vậy sau $t_{\mathrm{rel}}$ bước, độ lệch của $P^t f$ khỏi trung bình của nó giảm đi ít nhất $e$ lần, theo chuẩn của $\langle \cdot , \cdot \rangle_\pi$. Thời gian trộn đòi hỏi nhiều hơn, vì nó cần phân phối từ một điểm xuất phát duy nhất.

@@ -12,7 +12,7 @@ By @eq:vff-bracket-coordinates, with $S$ constant,
 $$ [V, S] = -\frac{\partial V}{\partial \varphi} = \sin\varphi \, \frac{\partial}{\partial x} - \cos\varphi \, \frac{\partial}{\partial y} . $$ {#eq:frb-sideways}
 This is the unit vector at a right angle to the heading, pointing to the right. It is the motion that the wheels forbid, since $\theta([V, S]) = 1$. So the plane field is not involutive. In fact $d\theta = \cos\varphi \, d\varphi \wedge dx + \sin\varphi \, d\varphi \wedge dy$ and $\theta \wedge d\theta = -dx \wedge dy \wedge d\varphi$, so $\theta$ is a contact form.
 
-::: proposition prop:frb-parking (Parallel parking)
+::: proposition prop:frb-parking (Parallel parking) {lean="none: this library has not stated it yet"}
 From $p = (x, y, \varphi)$, the four moves drive $t$, steer $t$, drive $-t$, steer $-t$ end at $p + t^2 \, [V, S](p) + O(t^3)$. From $p = 0$ they end exactly at $\big( t(1 - \cos t), \, -t\sin t, \, 0 \big)$.
 :::
 
@@ -70,7 +70,7 @@ At $p = (0.3, -0.2, 0.7)$ the tests check that the error of the quotient stays b
 
 The bracket gave the car a third direction of motion, beyond $V$ and $S$. The following theorem says that brackets of enough order always let a curve tangent to a distribution reach every point.
 
-::: theorem thm:frb-chow (Chow's theorem)
+::: theorem thm:frb-chow (Chow's theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $M$ be connected, and let $\mathcal{D}$ be a distribution on $M$ such that at each point $p$ the values at $p$ of the fields in $\mathcal{D}$ and of their iterated brackets span $T_pM$. Then any two points of $M$ are joined by a piecewise smooth curve tangent to $\mathcal{D}$.
 :::
 

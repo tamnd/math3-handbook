@@ -1,7 +1,7 @@
 ---
 title: "Phép tính các cấu trúc"
 source: content/F7-type-theory/07-dependent-types/05-dept-coc.md
-source_hash: "6c729fd3"
+source_hash: "bd0b0993"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ end Dept
 
 Tính đối xứng cần một tính chất được chọn riêng cho mục đích đó (@exr:dept-leibniz).
 
-::: theorem thm:dept-coc-sn (Tính chuẩn hóa mạnh của phép tính các cấu trúc)
+::: theorem thm:dept-coc-sn (Tính chuẩn hóa mạnh của phép tính các cấu trúc) {lean="none: chứng minh tính chuẩn hóa mạnh cho phép tính các cấu trúc là dài"}
 Mọi hạng thức có kiểu trong $\lambda C$ đều chuẩn hóa mạnh.
 :::
 

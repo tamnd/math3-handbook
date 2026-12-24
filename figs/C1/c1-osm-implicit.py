@@ -25,9 +25,8 @@ TOP, BOT = 3.3, -2.5
 ALT = ("Two panels side by side, t from 0 to 1.5 and y from -2.5 to 3.3, each with the grey curve cos t. Panel (a), "
        "Euler's method: with h = 0.03 the values jump above and below the curve for the first few steps and then "
        "follow it; with h = 0.042 the values swing between about 2 and 0 and then ever wider, and leave the panel "
-       "near t = 0.4. "
-       "Panel (b), the implicit Euler method: with h = 0.1 and with h = 0.3 the values rise to the curve in one step "
-       "and then follow it closely, with no swings.")
+       "near t = 0.4. Panel (b), the implicit Euler method: the values rise close to the curve, with h = 0.3 in one "
+       "step and with h = 0.1 in two steps, and then follow it closely, with no swings.")
 
 
 def clip(h, ys):

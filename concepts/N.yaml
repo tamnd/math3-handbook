@@ -13326,3 +13326,698 @@
   home: N16/11-multiple-recurrence/08-fmr-dichotomy
   prerequisites: [upper-banach-density, multiple-recurrence, furstenberg-correspondence]
   mathlib: none
+- id: measure-preserving-action
+  term:
+    en: measure-preserving action
+    vi: tác động bảo toàn độ đo
+  forms:
+    en: [measure-preserving actions, action that keeps a measure]
+    vi: [các tác động bảo toàn độ đo]
+  home: N16/12-amenable-groups/02-flr-actions
+  prerequisites: [group-action, measure-preserving-system]
+  mathlib: none
+- id: folner-sequence
+  term:
+    en: Følner sequence
+    vi: dãy Følner
+  forms:
+    en: [Følner sequences]
+    vi: [các dãy Følner]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [group-action]
+  mathlib: IsFoelner
+- id: amenable-group
+  term:
+    en: amenable group
+    vi: nhóm amenable
+  forms:
+    en: [amenable groups, amenable]
+    vi: [các nhóm amenable]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [folner-sequence]
+  mathlib: none
+- id: invariant-mean
+  term:
+    en: invariant mean on a group
+    vi: trung bình bất biến trên một nhóm
+  forms:
+    en: [invariant mean, invariant means]
+    vi: [trung bình bất biến, các trung bình bất biến]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [group-action, banach-limit]
+  mathlib: none
+- id: reiter-condition
+  term:
+    en: Reiter's condition
+    vi: điều kiện Reiter
+  forms:
+    en: [condition of Reiter]
+    vi: [điều kiện của Reiter]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [amenable-group]
+  mathlib: none
+- id: tempered-folner-sequence
+  term:
+    en: tempered Følner sequence
+    vi: dãy Følner ôn hòa
+  forms:
+    en: [tempered Følner sequences, tempered sequence]
+    vi: [các dãy Følner ôn hòa]
+  home: N16/12-amenable-groups/07-flr-pointwise
+  prerequisites: [folner-sequence]
+  mathlib: none
+# min-max-principle-semibounded generalizes min-max-principle-compact (N7); the schema has no generalizes field, so min-max-principle-compact is a prerequisite.
+- id: min-max-principle-semibounded
+  term:
+    en: min-max principle for semibounded operators
+    vi: nguyên lý min-max cho toán tử bị chặn một phía
+  forms:
+    en: []
+    vi: []
+  home: N12/09-min-max/02-mmax-principle
+  prerequisites: [min-max-principle-compact, semibounded-operator, kato-representation-theorem, essential-spectrum]
+  mathlib: none
+- id: eigenvalue-counting-function
+  term:
+    en: eigenvalue counting function
+    vi: hàm đếm trị riêng
+  forms:
+    en: [counting function, counting functions, eigenvalue counting functions]
+    vi: [hàm đếm]
+  home: N12/09-min-max/03-mmax-consequences
+  prerequisites: [projection-valued-measure, semibounded-operator]
+  mathlib: none
+- id: glazman-lemma
+  term:
+    en: Glazman's lemma
+    vi: bổ đề Glazman
+  forms:
+    en: []
+    vi: []
+  home: N12/09-min-max/03-mmax-consequences
+  prerequisites: [eigenvalue-counting-function, form-domain]
+  mathlib: none
+- id: dirichlet-neumann-bracketing
+  term:
+    en: Dirichlet-Neumann bracketing
+    vi: phép kẹp Dirichlet-Neumann
+  forms:
+    en: [bracketing]
+    vi: []
+  home: N12/09-min-max/04-mmax-bracketing
+  prerequisites: [dirichlet-laplacian, glazman-lemma, eigenvalue-counting-function]
+  mathlib: none
+- id: temple-inequality
+  term:
+    en: Temple's inequality
+    vi: bất đẳng thức Temple
+  forms:
+    en: []
+    vi: []
+  home: N12/09-min-max/05-mmax-ritz
+  prerequisites: [min-max-principle-semibounded, unbounded-spectral-theorem]
+  mathlib: none
+- id: spherical-measure
+  term:
+    en: spherical Hausdorff measure
+    vi: độ đo Hausdorff cầu
+  forms:
+    en: [spherical measure, spherical Hausdorff measures]
+    vi: [độ đo cầu]
+  home: N20/01-hausdorff-coverings/02-hcov-normalized
+  prerequisites: [hausdorff-measure, unit-ball-volume]
+  mathlib: none
+- id: steiner-symmetrization
+  term:
+    en: Steiner symmetrization
+    vi: phép đối xứng hóa Steiner
+  forms:
+    en: [Steiner symmetrizations]
+    vi: [các phép đối xứng hóa Steiner]
+  home: N20/01-hausdorff-coverings/03-hcov-isodiametric
+  prerequisites: [lebesgue-measure, set-diameter]
+  mathlib: none
+- id: isodiametric-inequality
+  term:
+    en: isodiametric inequality
+    vi: bất đẳng thức đẳng kính
+  forms:
+    en: []
+    vi: []
+  home: N20/01-hausdorff-coverings/03-hcov-isodiametric
+  prerequisites: [steiner-symmetrization, set-diameter, unit-ball-volume]
+  mathlib: none
+- id: derivative-of-measure
+  term:
+    en: derivative of a measure
+    vi: đạo hàm của độ đo
+  forms:
+    en: [derivatives of measures, derivative of the measure]
+    vi: [đạo hàm của một độ đo]
+  home: N20/01-hausdorff-coverings/06-hcov-differentiation
+  prerequisites: [radon-measure, radon-nikodym-derivative]
+  mathlib: Besicovitch.ae_tendsto_rnDeriv
+- id: measure-density
+  term:
+    en: density of a measure
+    vi: mật độ của độ đo
+  forms:
+    en: [densities of a measure, densities of measures, upper density of a measure, lower density of a measure]
+    vi: [mật độ của một độ đo]
+  home: N20/01-hausdorff-coverings/07-hcov-densities
+  prerequisites: [radon-measure, hausdorff-measure, unit-ball-volume]
+  mathlib: none
+- id: radon-vector-measure
+  term:
+    en: vector Radon measure
+    vi: độ đo Radon vectơ
+  forms:
+    en: [vector Radon measures]
+    vi: [các độ đo Radon vectơ]
+  home: N20/01-hausdorff-coverings/08-hcov-vector-measures
+  prerequisites: [radon-measure, total-variation-measure]
+  mathlib: none
+- id: weak-star-convergence-measures
+  term:
+    en: weak-star convergence of measures
+    vi: hội tụ yếu-sao của các độ đo
+  forms:
+    en: []
+    vi: [hội tụ yếu-sao của độ đo]
+  home: N20/01-hausdorff-coverings/08-hcov-vector-measures
+  prerequisites: [radon-vector-measure, weak-star-topology]
+  mathlib: none
+- id: mcshane-extension
+  term:
+    en: McShane extension
+    vi: mở rộng McShane
+  forms:
+    en: [McShane extensions]
+    vi: []
+  home: N20/02-lipschitz-functions/02-lipf-extension
+  prerequisites: [lipschitz-map, infimum]
+  mathlib: LipschitzOnWith.extend_real
+- id: kirszbraun-theorem
+  term:
+    en: Kirszbraun's theorem
+    vi: định lý Kirszbraun
+  forms:
+    en: [theorem of Kirszbraun]
+    vi: []
+  home: N20/02-lipschitz-functions/02-lipf-extension
+  prerequisites: [mcshane-extension, convex-hull]
+  mathlib: none
+- id: rademacher-theorem
+  term:
+    en: Rademacher's theorem
+    vi: định lý Rademacher
+  forms:
+    en: [theorem of Rademacher]
+    vi: []
+  home: N20/02-lipschitz-functions/03-lipf-rademacher
+  prerequisites: [lipschitz-map, frechet-derivative, morrey-inequality]
+  mathlib: LipschitzWith.ae_differentiableAt
+- id: stepanov-theorem
+  term:
+    en: Stepanov's theorem
+    vi: định lý Stepanov
+  forms:
+    en: [theorem of Stepanov]
+    vi: []
+  home: N20/02-lipschitz-functions/04-lipf-stepanov
+  prerequisites: [rademacher-theorem]
+  mathlib: none
+- id: whitney-cubes
+  term:
+    en: Whitney cubes
+    vi: các hình lập phương Whitney
+  forms:
+    en: [cubes of Whitney]
+    vi: []
+  home: N20/02-lipschitz-functions/05-lipf-whitney
+  prerequisites: [metric-compact-set]
+  mathlib: none
+- id: whitney-extension-theorem
+  term:
+    en: Whitney extension theorem
+    vi: định lý mở rộng Whitney
+  forms:
+    en: [Whitney's extension theorem, theorem of Whitney]
+    vi: []
+  home: N20/02-lipschitz-functions/05-lipf-whitney
+  prerequisites: [whitney-cubes, continuously-differentiable]
+  mathlib: none
+- id: lusin-property-lipschitz
+  term:
+    en: Lusin approximation
+    vi: xấp xỉ Lusin
+  forms:
+    en: [Lusin approximations]
+    vi: []
+  home: N20/02-lipschitz-functions/06-lipf-lusin
+  prerequisites: [rademacher-theorem, whitney-extension-theorem]
+  mathlib: none
+# N12 Spectral Theory, Chapter 10: Schrödinger operators: the harmonic oscillator and the hydrogen atom.
+- id: schrodinger-operator
+  term:
+    en: Schrödinger operator
+    vi: toán tử Schrödinger
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/index
+  prerequisites: [laplacian, self-adjoint-operator, kato-schrodinger-theorem]
+  mathlib: none
+- id: quantum-harmonic-oscillator
+  term:
+    en: quantum harmonic oscillator
+    vi: dao động tử điều hòa lượng tử
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [schrodinger-operator, hermite-function, schwartz-space]
+  mathlib: none
+- id: annihilation-operator
+  term:
+    en: annihilation operator
+    vi: toán tử hủy hạt
+  forms:
+    en: [ladder operator]
+    vi: [toán tử bậc thang]
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [schwartz-space, commutator]
+  mathlib: none
+- id: creation-operator
+  term:
+    en: creation operator
+    vi: toán tử sinh hạt
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [annihilation-operator, commutator]
+  mathlib: none
+- id: mehler-formula
+  term:
+    en: Mehler's formula
+    vi: công thức Mehler
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/03-schr-mehler
+  prerequisites: [quantum-harmonic-oscillator, heat-kernel, hermite-function]
+  mathlib: none
+- id: canonical-commutation-relations
+  term:
+    en: canonical commutation relations
+    vi: các hệ thức giao hoán chính tắc
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/04-schr-ccr
+  prerequisites: [strongly-continuous-unitary-group, commutator, unitary-operator]
+  mathlib: none
+- id: bound-state
+  term:
+    en: bound state
+    vi: trạng thái liên kết
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [schrodinger-operator, eigenvector, essential-spectrum]
+  mathlib: none
+- id: ground-state-energy
+  term:
+    en: ground state
+    vi: trạng thái cơ bản
+  forms:
+    en: [ground state energy]
+    vi: [năng lượng trạng thái cơ bản]
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [bound-state, bounded-below]
+  mathlib: none
+- id: hydrogen-atom-spectrum
+  term:
+    en: spectrum of the hydrogen atom
+    vi: phổ của nguyên tử hiđrô
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [schrodinger-operator, spherical-harmonic, discrete-spectrum, essential-spectrum]
+  mathlib: none
+- id: quantum-virial-theorem
+  term:
+    en: quantum virial theorem
+    vi: định lý virial lượng tử
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/07-schr-virial
+  prerequisites: [schrodinger-operator, strongly-continuous-unitary-group, eigenvector]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 3
+- id: lipschitz-jacobian
+  term:
+    en: Jacobian of a Lipschitz map
+    vi: Jacobi của một ánh xạ Lipschitz
+  forms:
+    en: [Jacobians of Lipschitz maps]
+    vi: []
+  home: N20/03-area-coarea/02-arco-jacobian
+  prerequisites: [lipschitz-map, jacobian-determinant, rademacher-theorem]
+  mathlib: none
+- id: area-formula
+  term:
+    en: area formula
+    vi: công thức diện tích
+  forms:
+    en: [area formulas]
+    vi: []
+  home: N20/03-area-coarea/03-arco-area
+  prerequisites: [lipschitz-jacobian, hausdorff-measure]
+  mathlib: MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul
+- id: eilenberg-inequality
+  term:
+    en: Eilenberg's inequality
+    vi: bất đẳng thức Eilenberg
+  forms:
+    en: [inequality of Eilenberg]
+    vi: []
+  home: N20/03-area-coarea/05-arco-eilenberg
+  prerequisites: [lipschitz-map, isodiametric-inequality]
+  mathlib: none
+- id: coarea-formula
+  term:
+    en: coarea formula
+    vi: công thức đối diện tích
+  forms:
+    en: [coarea formulas]
+    vi: []
+  home: N20/03-area-coarea/06-arco-coarea
+  prerequisites: [area-formula, eilenberg-inequality]
+  mathlib: none
+- id: cauchy-surface-area-formula
+  term:
+    en: Cauchy's surface area formula
+    vi: công thức diện tích mặt của Cauchy
+  forms:
+    en: [surface area formula of Cauchy]
+    vi: []
+  home: N20/03-area-coarea/08-arco-cauchy
+  prerequisites: [area-formula]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 4
+- id: rectifiable-set
+  term:
+    en: rectifiable set
+    vi: tập khả trường
+  forms:
+    en: [rectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/02-rcfb-definition
+  prerequisites: [hausdorff-measure, lipschitz-map]
+  mathlib: none
+- id: approximate-tangent-plane
+  term:
+    en: approximate tangent plane
+    vi: mặt phẳng tiếp xúc xấp xỉ
+  forms:
+    en: [approximate tangent planes]
+    vi: []
+  home: N20/04-rectifiable-sets/03-rcfb-tangent
+  prerequisites: [rectifiable-set, weak-star-convergence-measures]
+  mathlib: none
+- id: purely-unrectifiable-set
+  term:
+    en: purely unrectifiable set
+    vi: tập thuần túy không khả trường
+  forms:
+    en: [purely unrectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [rectifiable-set]
+  mathlib: none
+- id: four-corner-cantor-set
+  term:
+    en: four-corner Cantor set
+    vi: tập Cantor bốn góc
+  forms:
+    en: [four-corner set]
+    vi: []
+  home: N20/04-rectifiable-sets/01-rcfb-opening
+  prerequisites: [cantor-set, hausdorff-measure]
+  mathlib: none
+- id: besicovitch-federer-theorem
+  term:
+    en: Besicovitch-Federer projection theorem
+    vi: định lý phép chiếu Besicovitch-Federer
+  forms:
+    en: [projection theorem of Besicovitch and Federer]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [purely-unrectifiable-set, orthogonal-projection]
+  mathlib: none
+- id: beta-number
+  term:
+    en: beta number
+    vi: số beta
+  forms:
+    en: [beta numbers]
+    vi: []
+  home: N20/04-rectifiable-sets/08-rcfb-beta
+  prerequisites: [dyadic-cube, rectifiable-set]
+  mathlib: none
+- id: golab-theorem
+  term:
+    en: Gołąb's theorem
+    vi: định lý Gołąb
+  forms:
+    en: [theorem of Gołąb]
+    vi: []
+  home: N20/04-rectifiable-sets/07-rcfb-continua
+  prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 5
+- id: tangent-measure
+  term:
+    en: tangent measure
+    vi: độ đo tiếp xúc
+  forms:
+    en: [tangent measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure, weak-star-convergence-measures]
+  mathlib: none
+- id: uniform-measure-geometric
+  term:
+    en: uniformly distributed measure
+    vi: độ đo phân bố đều
+  forms:
+    en: [uniformly distributed measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure]
+  mathlib: none
+- id: marstrand-density-theorem
+  term:
+    en: Marstrand's density theorem
+    vi: định lý mật độ Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/04-mdns-marstrand
+  prerequisites: [measure-density, tangent-measure, uniform-measure-geometric]
+  mathlib: none
+- id: preiss-theorem
+  term:
+    en: Preiss's theorem
+    vi: định lý Preiss
+  forms:
+    en: [theorem of Preiss]
+    vi: []
+  home: N20/05-densities-marstrand/05-mdns-uniform
+  prerequisites: [measure-density, rectifiable-set, tangent-measure]
+  mathlib: none
+- id: riesz-energy-measure
+  term:
+    en: energy of a measure
+    vi: năng lượng của độ đo
+  forms:
+    en: [energies of measures]
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [radon-measure, hausdorff-dimension]
+  mathlib: none
+- id: frostman-lemma
+  term:
+    en: Frostman's lemma
+    vi: bổ đề Frostman
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [hausdorff-measure, mass-distribution-principle, weak-star-convergence-measures]
+  mathlib: none
+- id: marstrand-projection-theorem
+  term:
+    en: Marstrand's projection theorem
+    vi: định lý phép chiếu Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/07-mdns-projections
+  prerequisites: [hausdorff-dimension, riesz-energy-measure]
+  mathlib: none
+- id: furstenberg-set
+  term:
+    en: Furstenberg set
+    vi: tập Furstenberg
+  forms:
+    en: [Furstenberg sets]
+    vi: []
+  home: N20/05-densities-marstrand/08-mdns-furstenberg
+  prerequisites: [hausdorff-dimension]
+  mathlib: none
+- id: schatten-class
+  term:
+    en: Schatten class
+    vi: lớp Schatten
+  forms:
+    en: [Schatten classes, trace ideal, trace ideals]
+    vi: [các lớp Schatten, iđêan vết, các iđêan vết]
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, compact-operator, schatten-norm, trace-class-operator, hilbert-schmidt-operator]
+  mathlib: none
+- id: ky-fan-inequality
+  term:
+    en: Ky Fan inequality
+    vi: bất đẳng thức Ky Fan
+  forms:
+    en: [Ky Fan's inequality]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, ky-fan-norm, compact-operator]
+  mathlib: none
+- id: kato-seiler-simon-inequality
+  term:
+    en: Kato-Seiler-Simon inequality
+    vi: bất đẳng thức Kato-Seiler-Simon
+  forms:
+    en: []
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/04-trid-kss
+  prerequisites: [schatten-class, fourier-multiplier, hilbert-schmidt-operator, holder-inequality]
+  mathlib: none
+- id: birman-schwinger-principle
+  term:
+    en: Birman-Schwinger principle
+    vi: nguyên lý Birman-Schwinger
+  forms:
+    en: [Birman-Schwinger operator]
+    vi: [toán tử Birman-Schwinger]
+  home: N12/11-trace-ideals-weyl-law/05-trid-birman-schwinger
+  prerequisites: [schrodinger-operator, bound-state, hilbert-schmidt-operator, min-max-principle-semibounded]
+  mathlib: none
+- id: heat-trace
+  term:
+    en: heat trace
+    vi: vết nhiệt
+  forms:
+    en: [heat traces]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/06-trid-heat-trace
+  prerequisites: [heat-kernel, trace-class-operator, dirichlet-eigenvalue, trace]
+  mathlib: none
+- id: karamata-tauberian-theorem
+  term:
+    en: Karamata's Tauberian theorem
+    vi: định lý Tauber của Karamata
+  forms:
+    en: [Karamata's theorem]
+    vi: [định lý Karamata]
+  home: N12/11-trace-ideals-weyl-law/07-trid-weyl
+  prerequisites: [laplace-transform, eigenvalue-counting-function]
+  mathlib: none
+- id: berezin-li-yau-inequality
+  term:
+    en: Berezin-Li-Yau inequality
+    vi: bất đẳng thức Berezin-Li-Yau
+  forms:
+    en: [inequality of Berezin, Li and Yau]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/08-trid-li-yau
+  prerequisites: [dirichlet-eigenvalue, weyl-law, fourier-transform]
+  mathlib: none
+- id: bv-function-domain
+  term:
+    en: BV function on a domain
+    vi: hàm BV trên một miền
+  forms:
+    en: [BV functions on a domain, BV function, BV functions]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [sobolev-space-domain, bounded-variation, radon-vector-measure]
+  mathlib: none
+- id: finite-perimeter-set
+  term:
+    en: set of finite perimeter
+    vi: tập có chu vi hữu hạn
+  forms:
+    en: [sets of finite perimeter]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [bv-function-domain]
+  mathlib: none
+- id: relative-isoperimetric-inequality
+  term:
+    en: relative isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tương đối
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/05-fper-poincare
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: reduced-boundary
+  term:
+    en: reduced boundary
+    vi: biên rút gọn
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/06-fper-reduced
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: de-giorgi-structure-theorem
+  term:
+    en: De Giorgi's structure theorem
+    vi: định lý cấu trúc De Giorgi
+  forms:
+    en: [structure theorem of De Giorgi]
+    vi: []
+  home: N20/06-finite-perimeter/07-fper-degiorgi
+  prerequisites: [reduced-boundary, rectifiable-set, approximate-tangent-plane, weak-star-convergence-measures]
+  mathlib: none
+- id: essential-boundary
+  term:
+    en: essential boundary
+    vi: biên cốt yếu
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [measure-density, hausdorff-measure]
+  mathlib: none
+- id: gauss-green-formula
+  term:
+    en: Gauss-Green formula
+    vi: công thức Gauss-Green
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [reduced-boundary, divergence-theorem]
+  mathlib: none

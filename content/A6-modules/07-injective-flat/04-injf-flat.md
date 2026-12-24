@@ -36,7 +36,7 @@ Let $R$ be a ring.
 
 Let $R$ be an integral domain, $N$ an $R$-module, and $rn = 0$ with $r \neq 0$ and $n \neq 0$. Multiplication by $r$ is injective on $R$. Tensored with $N$, it becomes multiplication by $r$ on $N$, which kills $n$. So a flat module over a domain has no torsion. This explains $\mathbb{Z}/2$. To show that $\mathbb{Q}$ is flat, we reduce to finitely generated submodules.
 
-::: lemma lem:injf-finite (Flatness from finitely generated pieces)
+::: lemma lem:injf-finite (Flatness from finitely generated pieces) {lean="none: the proof needs that each element of a tensor product comes from a finitely generated submodule, a flatness lemma that Mathlib does not have in this form"}
 Let $N$ be a left $R$-module such that each finitely generated submodule of $N$ lies in a flat submodule of $N$. Then $N$ is flat.
 :::
 

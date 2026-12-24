@@ -26,7 +26,7 @@ In $\mathbb{Z}/72$ with $a = 3$ the steps are $3 \mapsto 45 \mapsto 9$ (@fig:jra
 The $72$ elements of $\mathbb{Z}/72$ on a circle, with the class $3 + (6)$ marked: the twelve elements $3, 9, 15, \dots, 69$. The step $a \mapsto 3a^2 - 2a^3$ sends $3$ to $45$ and $45$ to $9$, inside the class. The errors $a^2 - a$ are $6$, $36$ and $0$, so $9$ is idempotent.
 :::
 
-::: algorithm alg:jrad-lift (Lifting an idempotent)
+::: algorithm alg:jrad-lift (Lifting an idempotent) {lean="none: the proof needs the explicit iteration and its bound on the number of steps, which are not in Lean yet"}
 Input: a ring $R$, a test for membership in a nil ideal $N$, an element $a$ with $a^2 - a \in N$, and a bound $s$ on the steps. Output: an idempotent $e$ with $e - a \in N$.
 
 1. check that $a^2 - a \in N$
@@ -69,7 +69,7 @@ An idempotent $e \neq 0$ is a **primitive idempotent** when it is not the sum of
 
 Let $R$ be left Artinian with $J = J(R)$. Write the semisimple ring $\bar R = R/J$ as a direct sum of simple left ideals, $\bar R = \bar R \bar e_1 \oplus \dots \oplus \bar R \bar e_r$, with complete orthogonal idempotents $\bar e_i$. By @prop:jrad-lift-orthogonal they lift to $e_1, \dots, e_r$, and $R = Re_1 \oplus \dots \oplus Re_r$. For an idempotent $e$, the map $Re \to \bar R \bar e$ is onto with kernel $Re \cap J = Je$, since $x = xe$ for $x \in Re$. So $Re/Je \cong \bar R \bar e$. This quotient is the top of $Re$.
 
-::: proposition prop:jrad-pim-simple (Principal indecomposable and simple modules)
+::: proposition prop:jrad-pim-simple (Principal indecomposable and simple modules) {lean="none: the proof needs the lifting of idempotents and projective covers in several steps, a long argument that is not in Lean yet"}
 Let $R$ be a left Artinian ring and $J = J(R)$.
 
 1. If $e$ is a primitive idempotent, then $Re/Je$ is simple.

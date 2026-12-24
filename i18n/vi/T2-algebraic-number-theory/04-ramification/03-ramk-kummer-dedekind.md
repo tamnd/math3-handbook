@@ -1,7 +1,7 @@
 ---
 title: "Phân tích một đa thức thay cho iđêan"
 source: content/T2-algebraic-number-theory/04-ramification/03-ramk-kummer-dedekind.md
-source_hash: "50a8d014"
+source_hash: "2f3e787f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một iđêan là một tập các số, và một iđêan nguyên tố là mộ
 ::: definition def:ramk-conductor (Dẫn tử)
 Cho $R$ là một thứ tự trong trường số $K$. Ta gọi **dẫn tử của thứ tự** $R$ là
 $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq:ramk-conductor}
+:::
+
+::: lean def:ramk-conductor
 :::
 
 Dẫn tử là một iđêan của $\mathcal{O}_K$ và nó nằm trong $R$, vì $1 \in \mathcal{O}_K$. Mọi iđêan của $\mathcal{O}_K$ nằm trong $R$ đều nằm trong $\mathfrak{f}$. Vậy $\mathfrak{f}$ là iđêan lớn nhất như thế. Nó chứa chỉ số $[\mathcal{O}_K : R]$, nên nó khác $0$. Với $R = \mathbb{Z} + m\mathcal{O}_K$ trong một trường bậc hai, dẫn tử là $m\mathcal{O}_K$. Dẫn tử gom lại các nguyên tố mà tại đó $R$ và $\mathcal{O}_K$ khác nhau, như bổ đề tiếp theo nói.
@@ -43,6 +46,9 @@ Giả sử $p$ không chia hết chỉ số $[\mathcal{O}_K : \mathbb{Z}[a]]$. K
 $$ \mathfrak{p}_i = (p, h_i(a)) , \qquad i = 1, \dots, r , $$ {#eq:ramk-kd-primes}
 là các nguyên tố của $K$ trên $p$, và chúng khác nhau. Chỉ số phân nhánh của $\mathfrak{p}_i$ là $e_i$, và bậc thặng dư của nó là bậc của $h_i(x)$. Vậy
 $$ p\mathcal{O}_K = \mathfrak{p}_1^{e_1} \cdots \mathfrak{p}_r^{e_r} , \qquad \operatorname{N}\mathfrak{p}_i = p^{\deg h_i} . $$ {#eq:ramk-kd}
+:::
+
+::: lean thm:ramk-kummer-dedekind
 :::
 
 Đây là **định lý Kummer-Dedekind**. Chứng minh đọc các nguyên tố từ một đẳng cấu và đọc các số mũ từ một phép đếm.

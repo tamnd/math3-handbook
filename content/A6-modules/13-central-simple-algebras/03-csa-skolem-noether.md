@@ -6,7 +6,7 @@ For a unit $u$ of an algebra $A$, the map $x \mapsto uxu^{-1}$ is an automorphis
 
 ## The theorem
 
-::: theorem thm:csa-skolem-noether (The Skolem-Noether theorem)
+::: theorem thm:csa-skolem-noether (The Skolem-Noether theorem) {lean="none: the Skolem-Noether theorem is not in Mathlib"}
 Let $A$ be central simple over $k$, let $B$ be a simple algebra over $k$ of finite dimension, and let $f, g : B \to A$ be homomorphisms of algebras. There is a unit $u \in A$ with $g(b) = u f(b) u^{-1}$ for all $b \in B$. In particular, each automorphism of $A$ over $k$ is inner.
 :::
 
@@ -42,7 +42,7 @@ Let $P = \{ v \in \mathbb{H} : \bar v = -v \} = \mathbb{R}i + \mathbb{R}j + \mat
 $$ vv' = -\langle v, v' \rangle + v \times v' , $$ {#eq:csa-pure-product}
 where $\langle\,,\rangle$ is the dot product and $\times$ the cross product of $\mathbb{R}^3$. Let $S^3 = \{ u \in \mathbb{H} : N(u) = 1 \}$, a group under the product, with $u^{-1} = \bar u$.
 
-::: proposition prop:csa-rotations (The automorphisms of the quaternions are rotations)
+::: proposition prop:csa-rotations (The automorphisms of the quaternions are rotations) {lean="none: the proof needs the action of the unit quaternions on the pure quaternions and the rotation angle formula, which are not in Lean yet"}
 For $u \in S^3$, the map $c_u(v) = uv\bar u$ maps $P$ to $P$ and is a rotation. Let $w \in P$ with $N(w) = 1$, and let $u = \cos(\theta/2) + \sin(\theta/2)\, w$. Then $c_u$ is the rotation by the angle $\theta$ about the axis $w$. The map $u \mapsto c_u$ is a surjective homomorphism $S^3 \to \mathrm{SO}(3)$ with kernel $\{\pm 1\}$, and
 $$ \operatorname{Aut}_{\mathbb{R}} \mathbb{H} \cong S^3/\{\pm 1\} \cong \mathrm{SO}(3) . $$
 :::

@@ -25,8 +25,8 @@ for n, want in ((5, 0.13109), (20, 0.07777), (100, 0.05187)):
     assert abs(product(10.0, n) - want) < 1e-5 and 0.497 < product(0.0, n) < 0.499
 assert abs(xi([0.5 + 10j])[0].real - 0.03797) < 1e-5 and 0.497 < XI[0] < 0.499
 
-ALT = ("Four curves for t from 0 to 16 that start at height 0.498 and fall to 0 at t = 14.13. The solid curve is the "
-       "lowest one. The products with 100, 20 and 5 pairs lie above it, in this order.")
+ALT = ("Four curves for t from 0 to 16 that start at height 0.498 and fall to 0 at t = 14.13. Up to there the solid "
+       "curve is the lowest one, and the products with 100, 20 and 5 pairs lie above it, in this order.")
 
 
 @figure("t3-anzf-product", size=(WIDE + 0.2, 2.2), aspect="auto", alt=ALT)

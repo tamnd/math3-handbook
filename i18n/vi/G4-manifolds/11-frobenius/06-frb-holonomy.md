@@ -1,7 +1,7 @@
 ---
 title: "Khi định lý Frobenius thất bại: đỗ xe"
 source: content/G4-manifolds/11-frobenius/06-frb-holonomy.md
-source_hash: "d4516665"
+source_hash: "8d695e85"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Theo @eq:vff-bracket-coordinates, với $S$ hằng,
 $$ [V, S] = -\frac{\partial V}{\partial \varphi} = \sin\varphi \, \frac{\partial}{\partial x} - \cos\varphi \, \frac{\partial}{\partial y} . $$ {#eq:frb-sideways}
 Đây là vectơ đơn vị vuông góc với hướng của xe, chỉ sang phải. Đó là chuyển động mà các bánh xe ngăn cấm, vì $\theta([V, S]) = 1$. Vậy trường mặt phẳng này không đối hợp. Thật ra $d\theta = \cos\varphi \, d\varphi \wedge dx + \sin\varphi \, d\varphi \wedge dy$ và $\theta \wedge d\theta = -dx \wedge dy \wedge d\varphi$, nên $\theta$ là một dạng tiếp xúc.
 
-::: proposition prop:frb-parking (Đỗ xe song song)
+::: proposition prop:frb-parking (Đỗ xe song song) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Từ $p = (x, y, \varphi)$, bốn bước lái $t$, xoay $t$, lái $-t$, xoay $-t$ kết thúc tại $p + t^2 \, [V, S](p) + O(t^3)$. Từ $p = 0$, chúng kết thúc đúng tại $\big( t(1 - \cos t), \, -t\sin t, \, 0 \big)$.
 :::
 
@@ -74,7 +74,7 @@ Tại $p = (0.3, -0.2, 0.7)$, các phép thử kiểm tra rằng sai số của 
 
 Móc Lie đã cho chiếc xe một hướng chuyển động thứ ba, ngoài $V$ và $S$. Định lý sau nói rằng các móc có bậc đủ cao luôn cho phép một đường cong tiếp xúc với một phân bố đi tới mọi điểm.
 
-::: theorem thm:frb-chow (Định lý Chow)
+::: theorem thm:frb-chow (Định lý Chow) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $M$ liên thông, và cho $\mathcal{D}$ là một phân bố trên $M$ sao cho tại mỗi điểm $p$, các giá trị tại $p$ của các trường trong $\mathcal{D}$ và của các móc lặp của chúng sinh ra $T_pM$. Khi đó hai điểm bất kỳ của $M$ được nối bởi một đường cong trơn từng khúc tiếp xúc với $\mathcal{D}$.
 :::
 

@@ -20,6 +20,9 @@ $$ \sum_{v \in \mathbb{F}_q^n} \chi(u \cdot v) f(v) = \prod_{j=1}^{n} \Bigl( \su
 Here the factor is $x + (q - 1)y$ if $u_j = 0$. If $u_j \ne 0$, then $u_j b$ runs through $\mathbb{F}_q$ with $b$. By @prop:macw-character-sum the values $\chi(u_j b)$ with $b \ne 0$ have the sum $-1$, and the factor is $x - y$. The sum over $u \in C$ is $W_C(x + (q - 1)y, x - y)$.
 :::
 
+::: lean thm:macw-identity
+:::
+
 For $C = \{0\}$ the formula gives $(x + (q - 1)y)^n$, the weight enumerator of the whole space. The substitution applied twice gives $(qx, qy)$, and $W_C(qx, qy) = q^n W_C(x, y)$. This agrees with $(C^{\perp})^{\perp} = C$ and $|C| \, |C^{\perp}| = q^n$.
 
 ::: example ex:macw-hamming (The Hamming codes)
@@ -49,6 +52,9 @@ The nonzero numbers of the weight distributions are as follows.
 2. By @prop:hgol-ternary-self-dual and @thm:hgol-ternary-perfect the code is self-dual, with weights among $0, 6, 9, 12$. It has $3^6 = 729$ words and no words of weight 1 or 2. The coefficients of $y$ and $y^2$ in $(1 + 2y)^{12-i} (1 - y)^i$ are $24, 6, -3, -12$ and $264, 3, -6, 66$ for $i = 0, 6, 9, 12$. So
 $$ \begin{aligned} A_6 + A_9 + A_{12} &= 728 , \\ 24 + 6A_6 - 3A_9 - 12A_{12} &= 0 , \\ 264 + 3A_6 - 6A_9 + 66A_{12} &= 0 . \end{aligned} $$ {#eq:macw-g12}
 The determinant of this system is $-729$, so it has one solution, and the numbers above solve it.
+:::
+
+::: lean prop:macw-golay-weights
 :::
 
 @exr:macw-golay-punctured finds the weights of $\mathcal{G}_{23}$ and $\mathcal{G}_{11}$ in the same way.

@@ -15,7 +15,7 @@ If there is no invariant bilinear form $b \ne 0$, then $V$ is not self-dual, and
 
 Here $b$ is invariant if $b(gv, gw) = b(v, w)$. An invariant $b$ is the same as a $G$-map $V \to V^*$, $v \mapsto b(v, \cdot)$. The dual $V^*$ is irreducible too. By @prop:sutw-schur a map $b \ne 0$ is bijective, so $V \cong V^*$ is [self-dual]{.idx}, and $b$ is unique up to a factor. The form $b'(v, w) = b(w, v)$ is invariant too, so $b' = cb$, and $b'' = b$ gives $c = \pm1$. Hence each $V$ has exactly one type.
 
-::: proposition prop:sutw-structure (What the types mean)
+::: proposition prop:sutw-structure (What the types mean) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ be a compact Lie group and $V$ irreducible.
 
 1. $V$ has the real type exactly if there is a basis of $V$ in which all $g$ are real matrices.
@@ -34,7 +34,7 @@ If $\varepsilon = -1$, then $J$ is the map of part 2. Conversely, from $J$ with 
 
 In part 2 $V$ is a vector space over the quaternions, with $J$ as the multiplication by $j$.
 
-::: proposition prop:sutw-types ($SU(2)$ and $SO(3)$)
+::: proposition prop:sutw-types ($SU(2)$ and $SO(3)$) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 $V_m$ has the real type if $m$ is even, and the quaternionic type if $m$ is odd. So all irreducible representations of $SO(3)$ have the real type.
 :::
 
@@ -46,7 +46,7 @@ For $m = 2l$ the space $V_{2l}$ is $\mathcal{H}_l$, and the real harmonic polyno
 
 ## The indicator
 
-::: theorem thm:sutw-indicator (The integral of $\chi(g^2)$)
+::: theorem thm:sutw-indicator (The integral of $\chi(g^2)$) {lean="none: the proof needs the orthogonality of characters for compact groups, which Mathlib does not have"}
 Let $G$ be a compact Lie group with the measure $dg$ of total mass $1$, and let $V$ be an irreducible complex representation of finite dimension. Then
 $$ \int_G \chi_V(g^2) \, dg = \begin{cases} 1 & \text{for the real type,} \\ 0 & \text{for the complex type,} \\ -1 & \text{for the quaternionic type.} \end{cases} $$ {#eq:sutw-indicator}
 :::

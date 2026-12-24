@@ -20,8 +20,8 @@ for x, r in zip(rest, (-4.34660, -4.57613, -4.64294, -4.65909, -4.66580)):
     assert abs(rest[x] - r) < 1e-5
 assert abs(W2[6] - 2 * log(2) * log(3)) < 1e-12 and abs(W2[4] - log(2) ** 2) < 1e-12
 XS = [int(round(10 ** (1 + 5 * k / 200))) for k in range(201)]
-ALT = ("Left: a bar for each integer up to 60. Solid bars at the primes grow from 0.5 to 17, and thin dashed bars at the "
-       "products of two primes stay below 15. Right: against x on a logarithmic axis up to one million, the sum "
+ALT = ("Left: bars at the primes and at the products of two primes up to 60. Solid bars at the primes grow from 0.5 to 17, and thin dashed bars at the "
+       "products stay below 8. Right: against x on a logarithmic axis up to one million, the sum "
        "of all weights up to x divided by x is a curve that runs parallel to the dashed line 2 log x, at a distance "
        "near 4.7. Two lower curves are the parts of the primes and of the products.")
 

@@ -28,7 +28,7 @@ lies on $S^2$ and has the velocity $(-r\sin(\alpha + t), r\cos(\alpha + t), 0) =
 
 The theorems of N3 give the solutions of @eq:vff-ode. They need a Lipschitz condition on all of $\mathbb{R}^n$, so we first cut the field off.
 
-::: lemma lem:vff-cutoff (Cutting off a field)
+::: lemma lem:vff-cutoff (Cutting off a field) {lean="none: this library has not stated it yet"}
 Let $F \colon W \to \mathbb{R}^n$ be smooth on an open set $W \subseteq \mathbb{R}^n$, and let $\bar{B}$ be a closed ball in $W$. There is a smooth map $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ that equals $F$ on $\bar{B}$, vanishes outside a compact subset of $W$, and is [[lipschitz-map|Lipschitz]] on $\mathbb{R}^n$.
 :::
 
@@ -56,7 +56,7 @@ The curve $\gamma_p$ is the **maximal integral curve** of $X$ that starts at $p$
 
 On the torus the integral curves of a constant field are lines in the angle charts. Their behaviour depends on the slope, as in @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Kronecker flows)
+::: proposition prop:vff-kronecker (Kronecker flows) {lean="none: this library has not stated it yet"}
 Let $\alpha \in \mathbb{R}$, and let $X = \partial/\partial u + \alpha \, \partial/\partial v$ on the torus $T^2$ of @eq:smf-torus. The maximal integral curve through $\mathbf{x}(u_0, v_0)$ is
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 

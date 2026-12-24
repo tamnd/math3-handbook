@@ -34,7 +34,7 @@ In $\mathbb{F}_9 = \mathbb{F}_3[i]$, the map $\operatorname{Fr}(a + bi) = (a + b
 
 The conjugates of an element are the other roots of its minimal polynomial. Over a finite field they are its images under the powers of $\operatorname{Fr}$.
 
-::: proposition prop:ffld-conjugates (Conjugates and the Frobenius map)
+::: proposition prop:ffld-conjugates (Conjugates and the Frobenius map) {lean="none: the proof is long and is left to a later pass"}
 Let $a \in \mathbb{F}_{p^n}$, and let $d$ be the least $k \geq 1$ with $a^{p^k} = a$. Then:
 
 1. the elements $a, a^p, a^{p^2}, \dots, a^{p^{d-1}}$ are distinct;

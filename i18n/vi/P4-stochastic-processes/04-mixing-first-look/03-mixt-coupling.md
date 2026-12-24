@@ -1,7 +1,7 @@
 ---
 title: Ghép cặp hai bản sao
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "6b117985"
+source_hash: "696925d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ d(t) \le \bar d(t) \le \max_{x, y \in S} \mathbb{P}(T_{x, y} > t) . $$
 
 ::: proof
 Cặp $(X_t, Y_t)$ là một phép ghép cặp của các phân phối $P^t(x, \cdot)$ và $P^t(y, \cdot)$. Bất đẳng thức ghép cặp của P1 (@lem:coupling-inequality) cho $d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) \le \mathbb{P}(X_t \ne Y_t)$. Nếu $X_t \ne Y_t$ thì $T_{x, y} > t$. Lấy cực đại theo $x$ và $y$, rồi dùng $d(t) \le \bar d(t)$.
+:::
+
+::: lean thm:mixt-coupling-bound
 :::
 
 Một phép ghép cặp thường được dựng từng bước: một quy tắc di chuyển cặp, và mỗi thành phần của cặp, khi xét riêng, di chuyển theo $P$. Quy tắc có thể cho hai bước đi di chuyển cùng nhau một khi chúng đã gặp nhau. Khi đó $T_{x, y}$ là thời điểm đầu tiên với $X_t = Y_t$. Định lý biến việc phân tích một ma trận thành việc thiết kế một quy tắc, và một quy tắc tốt làm hai bản sao gặp nhau nhanh.

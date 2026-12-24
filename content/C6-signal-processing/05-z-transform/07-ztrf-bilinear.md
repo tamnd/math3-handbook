@@ -13,6 +13,9 @@ The **Butterworth filter** of order $N \ge 1$ with the cutoff $\Omega_c > 0$ is 
 $$ |G(i\Omega)|^2 = \frac{1}{1 + (\Omega/\Omega_c)^{2N}} \qquad (\Omega \in \mathbb{R}) . $$ {#eq:ztrf-butterworth}
 :::
 
+::: lean def:ztrf-butterworth
+:::
+
 ::: proposition prop:ztrf-butterworth (Poles of the Butterworth filter) {lean="none: the poles of the Butterworth filter come from the roots of 1 + (s / i Omega)^(2N) and the factorization of its left half plane part, which Mathlib does not give as a short proof"}
 (a) There is exactly one such $G$. With $\theta_k = \frac{(2k-1)\pi}{2N}$ its poles are
 $$ s_k = \Omega_c\, (-\sin\theta_k + i\cos\theta_k) , \qquad k = 1, \dots, N , $$ {#eq:ztrf-butterworth-poles}
@@ -35,6 +38,9 @@ Let $\beta(z) = \dfrac{z - 1}{z + 1}$ for $z \ne -1$.
 (b) $\beta(e^{i\omega}) = i\tan\frac\omega2$ for $|\omega| < \pi$.
 
 (c) Let $G = P/Q$ be a rational function with $\deg P \le \deg Q = N$ and all poles in $\operatorname{Re} s < 0$. Then $H(z) = G(\beta(z))$ is the transfer function of a stable recursion with at most $N + 1$ taps and at most $N$ old outputs, and $\hat h(\omega) = G(i\tan\frac\omega2)$ for $|\omega| < \pi$.
+:::
+
+::: lean prop:ztrf-bilinear
 :::
 
 The proof is @exr:ztrf-bilinear. It starts from $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$. So stability is kept, and the order does not grow. The whole axis $-\infty < \Omega < \infty$ goes to $-\pi < \omega < \pi$, each point once, but it is bent by $\Omega = \tan\frac\omega2$ (@fig:ztrf-bilinear). The point $\Omega = \infty$ goes to $\omega = \pi$. So for the edge $\omega_c$ design $G$ with $\Omega_c = \tan\frac{\omega_c}{2}$.

@@ -65,7 +65,7 @@ The ends of the interval run into the point $\beta(0) = (0, 0)$, since $\beta(t)
 
 The rank can drop at a point, as at the four points of the torus, but it cannot drop near a point.
 
-::: proposition prop:sie-rank-semicontinuous (The rank can only go up nearby)
+::: proposition prop:sie-rank-semicontinuous (The rank can only go up nearby) {lean="none: this library has not stated it yet"}
 Let $F \colon M \to N$ be smooth and $\operatorname{rank}_p F = r$. Then $p$ has a neighbourhood $U$ with $\operatorname{rank}_q F \ge r$ for all $q \in U$. In particular, if $F$ is an immersion or a submersion at $p$, then it is one on a neighbourhood of $p$.
 :::
 

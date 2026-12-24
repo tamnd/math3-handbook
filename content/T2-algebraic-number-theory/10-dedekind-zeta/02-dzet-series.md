@@ -12,6 +12,9 @@ $$ f(s) = \sum_{m=1}^{\infty} \frac{a_m}{m^s}, \qquad m^s = e^{s\log m} , $$
 with complex coefficients $a_m$ and a complex variable $s$.
 :::
 
+::: lean def:dzet-dirichlet-series
+:::
+
 We write $\operatorname{Re} s$ for the real part of $s$. The absolute value of $m^{-s}$ is $m^{-\operatorname{Re} s}$. A power series converges in a disc. For a Dirichlet series the disc becomes a half plane, and convergence at one point gives convergence in the whole half plane to its right.
 
 ::: proposition prop:dzet-half-plane (Convergence in a half plane) {lean="none: convergence from bounds on the signed partial sums is not in Mathlib, whose test for L-series bounds the sums of the absolute values"}
@@ -43,6 +46,9 @@ extends to a holomorphic function on the half plane $\operatorname{Re} s > b$. S
 We have $\lvert A(m) \rvert \leq (\lvert c \rvert + C)m$ for $m \geq 1$, because $m^b \leq m$. So the series converges for $\operatorname{Re} s > 1$ by part 1 of @prop:dzet-half-plane. In this half plane the series of $\zeta(s)$ converges too, and
 $$ f(s) = c\,\zeta(s) + \sum_{m=1}^{\infty}\frac{a_m - c}{m^s} . $$ {#eq:dzet-split}
 The first $m$ coefficients of the last series have the sum $A(m) - cm$. By part 1 of @prop:dzet-half-plane this series converges for $\operatorname{Re} s > b$, and its sum is holomorphic there. The function $\zeta(s) - \frac{1}{s-1}$ extends to a holomorphic function on $\operatorname{Re} s > 0$ (N5, @thm:gz-zeta-continuation). Since $b \geq 0$, it is holomorphic on $\operatorname{Re} s > b$. By @eq:dzet-split the function $f(s) - \frac{c}{s-1}$ is $c$ times this extension plus the last series.
+:::
+
+::: lean thm:dzet-tauberian-easy
 :::
 
 The bound must hold with an exponent $b$ below $1$. From $A(m)/m \to c$ we do not get a half plane larger than $\operatorname{Re} s > 1$. The way back, from a pole to the sums $A(m)$, is harder. Theorems of that kind are called *Tauberian*.

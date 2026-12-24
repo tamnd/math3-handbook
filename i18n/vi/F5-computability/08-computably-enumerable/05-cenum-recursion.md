@@ -1,7 +1,7 @@
 ---
 title: Định lý đệ quy
 source: content/F5-computability/08-computably-enumerable/05-cenum-recursion.md
-source_hash: "40092911"
+source_hash: "1c1c05a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một trình biên dịch, một bộ tối ưu hóa và một chương trình c
 
 ::: theorem thm:cenum-recursion (Định lý đệ quy Kleene)
 Với mọi hàm toàn phần tính được $f \colon \mathbb{N} \to \mathbb{N}$, có một $e$ với $\varphi_{f(e)} = \varphi_e$.
+:::
+
+::: lean thm:cenum-recursion
 :::
 
 Một $e$ như vậy là một *điểm bất động* của $f$. Nó là điểm bất động theo hàm, không theo số: $f(e) = e + 1$ không có số bất động nào, nhưng mỗi điểm bất động $e$ của nó có $P_e$ và $P_{e + 1}$ cùng tính một hàm.
@@ -68,6 +71,9 @@ Với mọi hàm toàn phần tính được $f \colon \mathbb{N}^2 \to \mathbb{
 
 ::: proof
 Cho $P_b$ trên $(y, x)$ cho kết quả $f(d(x), y)$, và cho $v(y) = s^1_1(b, y)$. Khi đó $v(y)$ là một chỉ số của $x \mapsto f(d(x), y)$. Cho $n(y) = d(v(y))$. Theo @eq:cenum-d, $\varphi_{n(y)} = \varphi_{\varphi_{v(y)}(v(y))} = \varphi_{f(n(y), y)}$.
+:::
+
+::: lean prop:cenum-parameters
 :::
 
 Bài báo của Kleene có một dạng khác: với mọi hàm bộ phận tính được $\psi(z, x)$, có một $e$ với $\varphi_e(x) \simeq \psi(e, x)$ (@exr:cenum-kleene1938). Mathlib có dạng này dưới tên `Nat.Partrec.Code.fixed_point₂`. Nó cho phép một chương trình tham chiếu tới chỉ số của chính nó. Để định nghĩa một chương trình, ta có thể viết “trên $x$, cho $e$ là số của chính tôi, rồi ...” và định lý cung cấp $e$ đó.

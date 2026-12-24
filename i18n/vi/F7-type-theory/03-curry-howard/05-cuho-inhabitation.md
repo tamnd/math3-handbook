@@ -1,7 +1,7 @@
 ---
 title: Bài toán cư trú
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "4c136439"
+source_hash: "6fc875e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -184,7 +184,7 @@ Giả sử nó có một hạng thức đóng. Theo @thm:cuho-normalization nó 
 
 ## Tính quyết định được
 
-::: theorem thm:cuho-inhabitation-decidable (Bài toán cư trú là quyết định được)
+::: theorem thm:cuho-inhabitation-decidable (Bài toán cư trú là quyết định được) {lean="none: chứng minh rằng phép tìm kiếm dừng và đầy đủ cần tính chất công thức con và một phép đếm dài các mục tiêu"}
 Với mỗi công thức $A$ không có $\vee$, @alg:cuho-inhabit dừng, và nó trả về một hạng thức đóng của $A$ khi và chỉ khi $A$ có cư dân. Vậy tính chứng minh được của các công thức không có $\vee$ trong logic mệnh đề trực giác là quyết định được.
 :::
 
@@ -206,7 +206,7 @@ Nếu $A$ có cư dân, thì nó có một hạng thức đóng chuẩn tắc th
 
 Một nhánh thì ngắn, nhưng cây có thể rộng: một nút có thể thử nhiều biến và nhiều đường đi, mỗi cái có cây con riêng, và thời gian của cuộc tìm kiếm có thể tăng theo hàm mũ theo $A$. Statman đã chứng minh rằng không phương pháp nào làm tốt hơn nhiều, trừ khi một câu hỏi mở nổi tiếng của lý thuyết độ phức tạp có một câu trả lời bất ngờ.
 
-::: theorem thm:cuho-statman (Statman)
+::: theorem thm:cuho-statman (Statman) {lean="none: chứng minh tính PSPACE-khó cần một phép quy dẫn từ các công thức Boole có lượng từ và một mô hình của PSPACE, mà Mathlib không có"}
 Bài toán cư trú cho phép tính λ có kiểu đơn giản chỉ với $\to$, và vì thế bài toán chứng minh được của mảnh kéo theo của logic mệnh đề trực giác, là PSPACE-đầy đủ [@statman1979].
 :::
 

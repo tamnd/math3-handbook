@@ -19,11 +19,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $-M$ | the manifold M with the opposite orientation | @sec:oint-orientation |
-| $I(f, Z)$ | the oriented intersection number of a map f with a submanifold Z | @sec:oint-number |
-| $S \cdot Z$ | the same number for the inclusion of a compact submanifold S | @sec:oint-number |
+| $-M$ | the manifold $M$ with the opposite orientation | @sec:oint-orientation |
+| $I(f, Z)$ | the oriented intersection number of a map $f$ with a submanifold $Z$ | @sec:oint-number |
+| $S \cdot Z$ | the same number for the inclusion of a compact submanifold $S$ | @sec:oint-number |
 | $\deg(f)$ | the degree of a map, the number of the preimages of a point with signs | @sec:oint-number |
-| $\operatorname{ind}_p(V)$ | the index of an isolated zero p of a vector field V | @sec:oint-index |
-| $\eta_S$ | a dual form of a submanifold S | @sec:oint-duality |
-| $e(E)$ | the Euler number of an oriented vector bundle E | @sec:oint-duality |
-| $\operatorname{lk}(K, L)$ | the linking number of K and L | @sec:oint-linking |
+| $\operatorname{ind}_p(V)$ | the index of an isolated zero $p$ of a vector field $V$ | @sec:oint-index |
+| $\eta_S$ | a dual form of a submanifold $S$ | @sec:oint-duality |
+| $e(E)$ | the Euler number of an oriented vector bundle $E$ | @sec:oint-duality |
+| $\operatorname{lk}(K, L)$ | the linking number of $K$ and $L$ | @sec:oint-linking |

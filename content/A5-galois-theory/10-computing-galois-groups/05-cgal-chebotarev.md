@@ -4,7 +4,7 @@ title: Counting primes
 
 Dedekind's theorem says which cycle types can occur as patterns. The next theorem, **Chebotarev's density theorem**, says how often each one occurs. For a set $S$ of primes, its *density* is the limit, if it exists, of the share of the primes $p \leq X$ that lie in $S$, as $X \to \infty$.
 
-::: theorem thm:cgal-chebotarev (Chebotarev's density theorem)
+::: theorem thm:cgal-chebotarev (Chebotarev's density theorem) {lean="none: Chebotarev's density theorem is not in Mathlib, and its proof is beyond this volume"}
 Let $f \in \mathbb{Z}[x]$ be monic and separable with group $G$ over $\mathbb{Q}$, and let $C$ be a conjugacy class of $G$. Then the primes $p \nmid \Delta(f)$ whose Frobenius class is $C$ have density $\lvert C\rvert / \lvert G\rvert$.
 :::
 
@@ -12,7 +12,7 @@ We do not prove the theorem. Its proof uses complex analysis, through the zeta f
 
 A pattern sees only the cycle type of the Frobenius class, and a cycle type can contain several classes of $G$. Adding over those classes gives a coarser form. It already follows from the theorem that Frobenius proved in 1896 [@frobenius1896].
 
-::: corollary cor:cgal-frobenius-density (The density of a pattern)
+::: corollary cor:cgal-frobenius-density (The density of a pattern) {lean="none: the statement rests on Chebotarev's density theorem, which is not in Mathlib"}
 In the setting of @thm:cgal-chebotarev, let $\lambda$ be a cycle type. The primes $p \nmid \Delta(f)$ with pattern $\lambda$ have density equal to the share of the elements of $G$ with cycle type $\lambda$. In particular, every cycle type that occurs in $G$ occurs as a pattern for infinitely many primes, and $f$ splits into linear factors modulo a set of primes of density $1/\lvert G\rvert$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định cho dữ liệu chuẩn
 source: content/P2-statistics/06-hypothesis-tests/05-hyt-t-tests.md
-source_hash: 17fd6506
+source_hash: "6a70b839"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Kiểm định bác bỏ $H_0 : \mu = \mu_0$ khi $|T| > t_{n-1, \alpha/2}$ có k
 
 ::: proof
 Khi $\mu = \mu_0$, $T$ có phân phối $t(n-1)$ với mọi $\sigma$ (@cor:sdist-t-normal-sample), nên $P(|T| > t_{n-1, \alpha/2}) = \alpha$. Với kiểm định một phía và $\mu < \mu_0$, viết $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$, trong đó $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ có phân phối $t(n-1)$. Số hạng thứ hai âm, nên $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$, với dấu bằng tại $\mu = \mu_0$.
+:::
+
+::: lean prop:hyt-t-test
 :::
 
 Đây là **kiểm định t**. Giá trị p của nó cho kiểm định hai phía là $2 P(t(n-1) \ge |t|)$, với giá trị quan sát $t$. Hàm `OneSampleT` của `examples/P2/hypothesis` trả về $t$, số bậc tự do và giá trị p này.
@@ -42,6 +45,9 @@ có phân phối $t(m+n-2)$. Kiểm định bác bỏ khi $|T| > t_{m+n-2, \alph
 
 ::: proof
 Chứng minh của @thm:cint-two-sample-t cho thấy $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ có phân phối $t(m+n-2)$ với mọi $\mu_1$, $\mu_2$ và $\sigma$. Dưới $H_0$, số hạng $\mu_1 - \mu_2$ bằng 0.
+:::
+
+::: lean prop:hyt-two-sample
 :::
 
 Đây là **kiểm định t hai mẫu**. Với các cục pin của Ana (@ex:cint-batteries), các trung bình là 19.825 và 17.580 giờ, và $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$. Vậy

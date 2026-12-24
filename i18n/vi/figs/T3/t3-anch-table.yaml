@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anch-table.py in Vietnamese.
+alt:
+  t3-anch-table: "Hai bảng gồm các vòng tròn nhỏ, mỗi bảng có bốn hàng. Bên trái: các giá trị tại n = 1 đến 5 của các đặc trưng modulo 5. Trong hàng chi(2) = i, các mũi tên lần lượt chỉ sang phải, lên trên, xuống dưới và sang trái, và tại n = 5 là một chấm. Bên phải: các giá trị tại n = 1 đến 8 modulo 8. Mọi mũi tên chỉ sang phải hoặc sang trái, và tại các số n chẵn là các chấm."

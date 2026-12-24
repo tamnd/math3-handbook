@@ -26,7 +26,7 @@ is a **matrix coefficient of a representation**, namely of $V$. The span of all 
 
 If $e_1, \dots, e_d$ is an orthonormal basis of $V$, then $\varphi_{e_i, e_j}(g) = \langle e_i, ge_j \rangle$ is the entry $(i, j)$ of the matrix of $g$. These $d^2$ entries span $\mathcal{M}(V)$. Equally $\mathcal{M}(V)$ is the span of the functions $g \mapsto \ell(gw)$ with linear forms $\ell$. So it does not depend on the scalar product, and $\mathcal{M}(V) = \mathcal{M}(V')$ if $V \cong V'$.
 
-::: proposition prop:pewe-algebra (The representative functions)
+::: proposition prop:pewe-algebra (The representative functions) {lean="none: this library has matrix coefficients, but not the algebra that they span"}
 $\mathcal{R}(G)$ is an algebra of continuous functions. It contains the constants, and with $f$ it contains $\bar f$, $f(ag)$ and $f(ga)$ for $a \in G$, and $f(g^{-1})$. Each $f \in \mathcal{R}(G)$ is one matrix coefficient $\langle v, gw \rangle$ of one representation.
 :::
 
@@ -42,7 +42,7 @@ $S^1$ is abelian, so by Schur's lemma each $g$ acts on an irreducible $V$ by a s
 
 We use the scalar product $\langle f, h \rangle = \int_G \overline{f(g)}\,h(g) \, dg$ on $L^2(G)$, with the norm $\lVert f \rVert$. The maximum norm of a continuous function is $\lVert f \rVert_\infty$, and $\lVert f \rVert \le \lVert f \rVert_\infty$.
 
-::: theorem thm:pewe-orthogonality (Orthogonality of matrix coefficients)
+::: theorem thm:pewe-orthogonality (Orthogonality of matrix coefficients) {lean="none: this library has matrix coefficients, but not their orthogonality"}
 Let $V$ and $V'$ be irreducible representations of a compact group $G$.
 
 1. If $V \not\cong V'$, then $\mathcal{M}(V)$ and $\mathcal{M}(V')$ are orthogonal in $L^2(G)$.
@@ -68,7 +68,7 @@ The character of $V$ is $\chi_V(g) = \operatorname{tr}(g|_V) = \sum_i \langle e_
 
 Let $\widehat G$ be the set of the isomorphism classes of the irreducible representations of $G$. We choose one representation from each class. A sum over $V \in \widehat G$ is a sum over these.
 
-::: corollary cor:pewe-characters (Characters)
+::: corollary cor:pewe-characters (Characters) {lean="none: Mathlib has the orthogonality of characters only for finite groups"}
 Let $G$ be a compact group.
 
 1. $\langle \chi_V, \chi_{V'} \rangle$ is $1$ for $V = V'$ and $0$ for $V \ne V'$ in $\widehat G$.

@@ -1,7 +1,7 @@
 ---
 title: Dãy suy diễn cổ điển
 source: content/F7-type-theory/04-cut-elimination/07-cutel-lk.md
-source_hash: "4f38b16e"
+source_hash: "ab24750b"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ R→   ⇒ ¬¬p → p
 
 Mọi quy tắc của LK có một tính chất mà LJ không có: một phép gán chân trị bác bỏ kết luận khi và chỉ khi nó bác bỏ một tiền đề nào đó. Với $\mathrm{L}{\to}$, kết luận sai dưới $v$ nếu mọi công thức của $\Gamma$ và $A \to B$ đều đúng và mọi công thức của $\Delta$ đều sai. Khi đó $A$ sai hoặc $B$ đúng, và do đó tiền đề trái hoặc tiền đề phải sai. Các quy tắc khác được kiểm tra theo cùng cách. Vì vậy thứ tự của các quy tắc không quan trọng, và một phép tìm kiếm không bao giờ phải quay lui.
 
-::: algorithm alg:cutel-lk (Tìm kiếm trong LK)
+::: algorithm alg:cutel-lk (Tìm kiếm trong LK) {lean="none: Lean chưa định nghĩa phép tính cổ điển LK"}
 Đầu vào: một dãy suy diễn $\Gamma \Rightarrow \Delta$. Đầu ra: một phép suy dẫn trong LK, hoặc một phép gán chân trị bác bỏ dãy suy diễn.
 
 1. Nếu một nguyên tử của $\Delta$ nằm trong $\Gamma$, hoặc $\bot$ nằm trong $\Gamma$, thì trả về tiên đề hoặc $\mathrm{L}{\bot}$.
@@ -76,7 +76,7 @@ for _, m := range delta {
 }
 ```
 
-::: theorem thm:cutel-lk (Tính đầy đủ không có cắt của LK)
+::: theorem thm:cutel-lk (Tính đầy đủ không có cắt của LK) {lean="none: Lean chưa định nghĩa phép tính cổ điển LK và các quy tắc khả nghịch của nó"}
 Một dãy suy diễn $\Gamma \Rightarrow \Delta$ suy dẫn được trong LK khi và chỉ khi nó đúng dưới mọi phép gán chân trị. @alg:cutel-lk dừng trên mọi dãy suy diễn, và nó trả về một phép suy dẫn nếu dãy suy diễn đúng dưới mọi phép gán, và một phép gán bác bỏ nếu không.
 :::
 

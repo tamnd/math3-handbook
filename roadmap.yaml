@@ -984,9 +984,9 @@ volumes:
     shelf: N
     level: graduate
     budget: 400
-    prerequisites: [N7, G4]
+    prerequisites: [N11, G4]
     msc: ["28A", "26B", "49Q"]
-    status: planned
+    status: writing
   - code: N21
     title: Optimal Transport
     slug: optimal-transport
@@ -1751,7 +1751,7 @@ volumes:
     shelf: T
     level: graduate
     budget: 350
-    prerequisites: [T2]
+    prerequisites: [T2, N6]
     msc: ["11J"]
     status: planned
   - code: T9

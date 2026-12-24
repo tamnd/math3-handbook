@@ -1,7 +1,7 @@
 ---
 title: "Đáp ứng tần số"
 source: content/C6-signal-processing/01-lti-systems/05-ltis-frequency.md
-source_hash: "0e34b310"
+source_hash: "ed2453f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này tính số mà một bộ lọc nhân vào một âm.
 [Biến đổi của tín hiệu]{.idx} $x \in \ell^1$ là hàm
 $$ \hat x(\omega) = \sum_{n \in \mathbb{Z}} x[n]\, e^{-in\omega}, \qquad \omega \in \mathbb{R} . $$ {#eq:ltis-transform}
 Với $x \in \ell^2$ ta dùng cùng công thức đó, trong đó tổng là giới hạn trong $L^2$ trên một chu kỳ của các tổng lấy theo $\lvert n \rvert \le N$. Khi đó $\hat x$ chỉ được xác định ở ngoài một tập có độ đo không. **Đáp ứng tần số** của một bộ lọc với đáp ứng xung $h \in \ell^1$ hoặc $h \in \ell^2$ là hàm $\hat h$.
+:::
+
+::: lean def:ltis-frequency-response
 :::
 
 Với $x \in \ell^1$ chuỗi hội tụ đều theo tiêu chuẩn M (@thm:weierstrass-m-test), nên $\hat x$ liên tục, và $\lvert \hat x(\omega) \rvert \le \lVert x \rVert_1$. Hàm này có chu kỳ $2\pi$, nên đoạn $[-\pi, \pi]$ chứa mọi thông tin, và âm nhanh nhất có $\omega = \pi$.
@@ -36,6 +39,9 @@ Với $\omega \in \mathbb{R}$, đặt $e_\omega[n] = e^{i\omega n}$, và cho $h 
 (b) Nếu $x \ne 0$ bị chặn và $Sx = \lambda x$ với $\lambda \in \mathbb{C}$, thì $\lambda = e^{-i\omega}$ và $x = c\, e_\omega$ với một $\omega \in \mathbb{R}$ và một $c \ne 0$ nào đó.
 
 (c) Nếu $h$ thực thì $\hat h(-\omega) = \overline{\hat h(\omega)}$. Viết $\hat h(\omega) = \lvert \hat h(\omega) \rvert\, e^{i\theta}$. Đầu vào $\cos \omega n$ cho đầu ra $\lvert \hat h(\omega) \rvert \cos(\omega n + \theta)$.
+:::
+
+::: lean prop:ltis-eigenvectors
 :::
 
 Phần (a) chỉ cần một dòng: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors yêu cầu chứng minh hai phần còn lại. Vậy mọi bộ lọc ổn định có chung các vectơ riêng là các âm, và các trị riêng tạo thành đáp ứng tần số. Trường hợp hữu hạn là @prop:fagr-circulant. Trên $\ell^2$ phép dời không có vectơ riêng, vì $e_\omega$ có năng lượng vô hạn.

@@ -23,6 +23,9 @@ $$ \frac{1 - \zeta_q^a}{1 - \zeta_q} = 1 + \zeta_q + \dots + \zeta_q^{a-1} , \qq
 So the quotient and its inverse are both integers, and the quotient is a unit. Hence $p$ is a unit times $\lambda^m$, and $(p) = (\lambda)^m$. The degree is $m$, so $\sum e_i f_i = m$ (@thm:ramk-fundamental) leaves only one prime with $e = m$ and $f = 1$.
 :::
 
+::: lean lem:cyfd-lambda
+:::
+
 ::: proposition prop:cyfd-prime-power (Integers for a prime power)
 The ring of integers of $\mathbb{Q}(\zeta_q)$ is $\mathbb{Z}[\zeta_q]$, and the discriminant is $\pm$ a power of $p$.
 :::
@@ -31,6 +34,9 @@ The ring of integers of $\mathbb{Q}(\zeta_q)$ is $\mathbb{Z}[\zeta_q]$, and the 
 First we look at the discriminant $D$ of $1, \zeta_q, \dots, \zeta_q^{m-1}$. By @prop:nrmd-power-basis it is $\pm\operatorname{N}(\Phi_q'(\zeta_q))$. We differentiate $x^q - 1 = \Phi_q(x)h(x)$, where $h(x) = x^{q/p} - 1$, and put $x = \zeta_q$. This gives $q\zeta_q^{q-1} = \Phi_q'(\zeta_q)h(\zeta_q)$. All three factors are integers, so $\operatorname{N}(\Phi_q'(\zeta_q))$ divides $\operatorname{N}(q) = q^m$. So $D$ is $\pm$ a power of $p$. By @thm:nrmd-index the index of $\mathbb{Z}[\zeta_q]$ in the ring of integers has a square that divides $D$, so the index is a power of $p$.
 
 Now we show that $p$ does not divide the index. The ring $\mathbb{Z}[\zeta_q]$ is also $\mathbb{Z}[\zeta_q - 1]$, and the minimal polynomial of $\zeta_q - 1$ is $g(x) = \Phi_q(x + 1)$. Modulo $p$ we have $\Phi_q(x) \cdot (x - 1)^{q/p} = (x - 1)^q$, so $\Phi_q(x) \equiv (x - 1)^m$ and $g(x) \equiv x^m$. The constant term is $g(0) = \Phi_q(1) = p$. So $g$ is an Eisenstein polynomial at $p$, and by @lem:nrmd-eisenstein $p$ does not divide the index. The index is $1$.
+:::
+
+::: lean prop:cyfd-prime-power
 :::
 
 ## The general case
@@ -47,12 +53,18 @@ We use induction on the number of primes that divide $n$. For $n = 1$ and $n = 2
 By A5, @prop:cycl-compositum the composite $KL$ is $\mathbb{Q}(\zeta_n)$. Its degree is $\varphi(n) = \varphi(q)\varphi(s)$, the product of the degrees. The discriminant of $K$ is $\pm$ a power of $p$ or $1$, and by induction the discriminant of $L$ has only prime factors of $s$. So the two discriminants are coprime. By @thm:nrmd-composite the products $\zeta_q^i\zeta_s^j$ are an integral basis of $\mathbb{Q}(\zeta_n)$, and the discriminant is $d_K^{\varphi(s)}d_L^{\varphi(q)}$. Its prime factors divide $n$. Each product $\zeta_q^i\zeta_s^j$ is a power of $\zeta_n$, so the ring of integers is contained in $\mathbb{Z}[\zeta_n]$. The other inclusion is clear, because $\zeta_n$ is an integer. The powers $\zeta_n^i$ with $i < \varphi(n)$ generate the group $\mathbb{Z}[\zeta_n]$, since $\Phi_n$ is monic, and they are linearly independent.
 :::
 
+::: lean thm:cyfd-integers
+:::
+
 So $\mathbb{Q}(\zeta_n)$ has a power integral basis for every $n$. The proof also gives a formula for the discriminant.
 
 ::: proposition prop:cyfd-discriminant (Discriminant of a cyclotomic field)
 For $n \geq 3$ the discriminant of $\mathbb{Q}(\zeta_n)$ is
 $$ d = (-1)^{\varphi(n)/2} \, \frac{n^{\varphi(n)}}{\prod_{p \mid n} p^{\varphi(n)/(p-1)}} , $$ {#eq:cyfd-discriminant}
 where the product is over the primes that divide $n$.
+:::
+
+::: lean prop:cyfd-discriminant
 :::
 
 @exr:cyfd-discriminant asks for the proof. For the sign, note that $\mathbb{Q}(\zeta_n)$ has no real embedding for $n \geq 3$, so $r_2 = \varphi(n)/2$, and @prop:nrmd-sign gives the sign. For $n = 1$ and $n = 2$ the discriminant is $1$.
@@ -75,6 +87,9 @@ Let $n \not\equiv 2 \pmod 4$. A prime $p$ is ramified in $\mathbb{Q}(\zeta_n)$ e
 
 ::: proof
 If $p \nmid n$, then $p$ is unramified by @thm:ramk-cyclotomic. Let $p \mid n$, and let $q$ be the largest power of $p$ that divides $n$. By hypothesis $q > 2$, so $\varphi(q) > 1$. The prime $p$ is totally ramified in $\mathbb{Q}(\zeta_q)$, so by @eq:ramk-tower-ef it is ramified in $\mathbb{Q}(\zeta_n)$.
+:::
+
+::: lean cor:cyfd-ramified
 :::
 
 In the rest of the chapter an integral basis other than $1, \zeta, \dots, \zeta^{p-2}$ is sometimes better. For $\zeta = \zeta_p$ with $p$ odd the only relation between the $p$ powers of $\zeta$ is $1 + \zeta + \dots + \zeta^{p-1} = 0$, up to a factor.

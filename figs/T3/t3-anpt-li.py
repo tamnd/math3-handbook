@@ -20,8 +20,9 @@ Q = {n: [(k / 20, terms(10 ** (k / 20), n) / li(10 ** (k / 20))) for k in range(
 assert all(a[1] < b[1] < d[1] < 1 for a, b, d in zip(Q[1], Q[2], Q[3]))      # three terms are the best of the three
 assert abs(Q[1][-1][1] - 0.9623) < 1e-4 and Q[3][-1][1] > 0.999
 ALT = ("Three curves against x on a logarithmic axis from one hundred to ten to the twelfth: the sum of one, two and "
-       "three terms, divided by li of x. All rise toward the height 1. The curve of one term goes from 0.75 to 0.96, "
-       "the dashed one of two terms from 0.91 to 0.997, and the dotted one of three terms is the nearest to 1.")
+       "three terms, divided by li of x. All approach the height 1 at the right. The curve of one term rises from 0.75 to 0.96, "
+       "and the dashed one of two terms from 0.91 to 0.997. The dotted one of three terms first falls a little and then rises, "
+       "and it is the nearest to 1.")
 
 
 @figure("t3-anpt-li", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)

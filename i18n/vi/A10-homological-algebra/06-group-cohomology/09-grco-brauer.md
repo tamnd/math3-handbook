@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Brauer"
 source: content/A10-homological-algebra/06-group-cohomology/09-grco-brauer.md
-source_hash: "1b9117a0"
+source_hash: "ade75769"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ reviewed_by: ""
 
 *Đại số đồng điều thêm vào điều gì.* Nó đếm các lớp này. Trong mục mở đầu, một bình phương $u^2$ mô tả một nhóm trên một hạt nhân. Cùng ý tưởng đó, với $L^\times$ thay cho hạt nhân, mô tả một đại số trên một trường. Các quaternion của Hamilton là $\mathbb{C} \oplus \mathbb{C}j$ với $jx = \bar xj$ và $j^2 = -1$, và bình phương $-1$ là một lớp trong $H^2(C_2, \mathbb{C}^\times)$.
 
-::: definition def:grco-crossed-product (Đại số tích chéo)
+::: definition def:grco-crossed-product (Đại số tích chéo) {lean="none: Mathlib không có các đại số tích chéo"}
 Cho $f\colon G \times G \to L^\times$ là một đối chu trình chuẩn hóa, viết theo lối nhân. **Đại số tích chéo** $A_f$ là $L$-không gian vectơ $\bigoplus_{\sigma \in G} L u_\sigma$ với phép nhân
 $$ (xu_\sigma)(yu_\tau) = x \, \sigma(y) \, f(\sigma, \tau) \, u_{\sigma\tau} , \qquad x, y \in L . $$ {#eq:grco-crossed-product}
 :::
 
 Vậy $u_\sigma x = \sigma(x)u_\sigma$ và $u_\sigma u_\tau = f(\sigma, \tau)u_{\sigma\tau}$. Như trong chứng minh của @thm:grco-extensions, phép nhân là kết hợp vì $f$ là một đối chu trình, và $u_1 = 1$ vì $f$ là chuẩn hóa. Mỗi $u_\sigma$ là một phần tử khả nghịch. Số chiều của $A_f$ trên $k$ là $n^2$. Với $f = 1$ và $n = 3$, @fig:grco-brauer cho thấy $A_f$ như một đại số các ma trận.
 
-::: proposition prop:grco-crossed-product (Tích chéo là đơn tâm)
+::: proposition prop:grco-crossed-product (Tích chéo là đơn tâm) {lean="none: phát biểu dùng các đại số tích chéo, mà Mathlib không có"}
 $A_f$ là một $k$-đại số đơn tâm bậc $n$, và $L$ phân rã nó.
 :::
 
@@ -35,7 +35,7 @@ Tích chéo cho đối chu trình tầm thường và $G = C_3 = \{1, \sigma, \s
 
 ## Các lớp đại số là các lớp đối chu trình
 
-::: lemma lem:grco-splitting (Một đại số chứa trường phân rã)
+::: lemma lem:grco-splitting (Một đại số chứa trường phân rã) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $B$ là một $k$-đại số đơn tâm mà $L$ phân rã. Khi đó lớp của $B$ chứa một đại số $A$ bậc $n = [L : k]$ với $L \subseteq A$.
 :::
 
@@ -43,7 +43,7 @@ Cho $B$ là một $k$-đại số đơn tâm mà $L$ phân rã. Khi đó lớp c
 Cho $m$ là bậc của $B$. Đại số đối cũng phân rã, nên $B^{\mathrm{op}} \otimes_k L \cong \operatorname{End}_L(V)$ với một $L$-không gian vectơ $V$ có số chiều $m$. Vậy $V$ là một $k$-không gian vectơ có số chiều $mn$, và $B^{\mathrm{op}}$ là một đại số con của $\operatorname{End}_k(V)$, vì nó đơn. Cho $A$ là tâm hóa tử của nó. Theo @thm:csa-double-centralizer, $A$ là đơn tâm, $B^{\mathrm{op}} \otimes_k A \cong \operatorname{End}_k(V)$ và $\dim_k A = (mn)^2/m^2 = n^2$. Vậy $[A] = [B^{\mathrm{op}}]^{-1} = [B]$. Các phần tử của $B^{\mathrm{op}}$ tác động lên $V$ bằng các ánh xạ $L$-tuyến tính. Vậy các phép nhân với các phần tử của $L$ nằm trong $A$.
 :::
 
-::: theorem thm:grco-brauer (Nhóm Brauer như một nhóm đối đồng điều)
+::: theorem thm:grco-brauer (Nhóm Brauer như một nhóm đối đồng điều) {lean="none: Mathlib không có nhóm Brauer như một nhóm đối đồng điều"}
 Cho $L/k$ là một mở rộng Galois hữu hạn có nhóm $G$. Ánh xạ $f \mapsto [A_f]$ cảm sinh một đẳng cấu $H^2(G, L^\times) \cong \operatorname{Br}(L/k)$.
 :::
 
@@ -61,7 +61,7 @@ $$ (xw_\sigma)(a \otimes b) = xu_\sigma a \otimes v_\sigma b . $$
 Điều này được định nghĩa tốt: $u_\sigma xa \otimes v_\sigma b$ và $u_\sigma a \otimes v_\sigma xb$ đều là $\sigma(x)(u_\sigma a \otimes v_\sigma b)$. Nó là một tác động, vì $w_\sigma w_\tau$ tác động như $u_\sigma u_\tau \otimes v_\sigma v_\tau = f(\sigma, \tau)g(\sigma, \tau)(u_{\sigma\tau} \otimes v_{\sigma\tau})$. Hai tác động giao hoán với nhau. Vậy $(A_f \otimes_k A_g)^{\mathrm{op}}$ ánh xạ vào tâm hóa tử $C$ của $A_{fg}$ trong $\operatorname{End}_k(V)$. Ánh xạ này là đơn ánh, vì đại số này đơn. Bây giờ $\dim_LV = n^2$, nên $\dim_kV = n^3$, và $\dim_kC = n^6/n^2 = n^4$. Vậy ánh xạ là một đẳng cấu. Theo @thm:csa-double-centralizer, $[A_{fg}][C] = 1$, và do đó $[A_{fg}] = [A_f][A_g]$.
 :::
 
-::: corollary cor:grco-cyclic-algebra (Đại số cyclic)
+::: corollary cor:grco-cyclic-algebra (Đại số cyclic) {lean="none: phát biểu dùng nhóm Brauer như một nhóm đối đồng điều, mà Mathlib không có"}
 Cho $L/k$ là một mở rộng Galois cyclic bậc $n$ với phần tử sinh $\sigma$ của nhóm của nó, và cho $b \in k^\times$. Đại số cyclic
 $$ (L/k, \sigma, b) = \bigoplus_{i=0}^{n-1} Lu^i , \qquad ux = \sigma(x)u , \quad u^n = b , $$
 là đơn tâm. Ánh xạ $b \mapsto [(L/k, \sigma, b)]$ cảm sinh một đẳng cấu $k^\times/N(L^\times) \cong \operatorname{Br}(L/k)$, trong đó $N$ là chuẩn. Vậy đại số cyclic của $b$ là một đại số ma trận đúng khi $b$ là chuẩn của một phần tử của $L$.

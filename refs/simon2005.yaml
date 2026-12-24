@@ -1,0 +1,13 @@
+key: simon2005
+type: book
+authors: [Barry Simon]
+title: Trace Ideals and Their Applications
+edition: 2
+publisher: American Mathematical Society
+address: Providence, RI
+series: Mathematical Surveys and Monographs
+volume: 120
+year: 2005
+doi: 10.1090/surv/120
+open: false
+note: The standard monograph on the Schatten classes. Chapters 1 to 4 treat singular values, the trace, Hölder's inequality and the operators f(x)g(-i∇), with the Kato-Seiler-Simon inequality; later chapters treat determinants and bounds on bound states.

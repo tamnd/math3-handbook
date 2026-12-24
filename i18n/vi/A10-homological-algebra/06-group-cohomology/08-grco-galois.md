@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều Galois"
 source: content/A10-homological-algebra/06-group-cohomology/08-grco-galois.md
-source_hash: "c0798468"
+source_hash: "ec7b9e51"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vậy $f(\sigma) = b/\sigma(b) = \sigma(b^{-1})/b^{-1}$, và $f$ là chính.
 
 Nếu $G$ là cyclic với phần tử sinh $\sigma$, thì @thm:grco-cyclic biến định lý thành phát biểu sau: một phần tử có chuẩn $1$ có dạng $\sigma(c)/c$. Đây là dạng của Hilbert (@thm:kumm-hilbert90). Chứng minh là giá trị trung bình của các mục trước, với các số $\tau(c)$ làm trọng số. Đặc số của $k$ có thể chia hết $\lvert G \rvert$, nên các trọng số bằng nhau sẽ không dùng được.
 
-::: theorem thm:grco-additive (Nhóm cộng của một trường)
+::: theorem thm:grco-additive (Nhóm cộng của một trường) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L/k$ là một mở rộng Galois hữu hạn có nhóm $G$. Khi đó $H^n(G, L) = 0$ với mọi $n \geq 1$.
 :::
 
@@ -39,7 +39,7 @@ Ta lặp lại chứng minh của @lem:grco-average. Nhân $(df)(g_1, \dots, g_n
 Cho $k_s$ là một bao đóng tách được của $k$, tức là hợp của các mở rộng Galois hữu hạn của $k$ bên trong một bao đóng đại số. Cho $G_k = \operatorname{Gal}(k_s/k)$. Với một nhóm con chuẩn tắc mở $U$, trường $L = k_s^U$ là một mở rộng Galois hữu hạn có nhóm $G_k/U$. Mỗi phần tử của $k_s$ nằm trong một trường như vậy, nên $k_s$ và $k_s^\times$ là các môđun rời rạc. Vậy theo @thm:grco-profinite
 $$ H^1(G_k, k_s^\times) = 0 , \qquad H^n(G_k, k_s) = 0 \quad (n \geq 1) . $$ {#eq:grco-separable}
 
-::: corollary cor:grco-kummer (Kummer và Artin-Schreier)
+::: corollary cor:grco-kummer (Kummer và Artin-Schreier) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Cho $n$ là một số nguyên dương khác $0$ trong $k$, và cho $\mu_n \subset k_s^\times$ là nhóm các căn bậc $n$ của đơn vị. Khi đó $H^1(G_k, \mu_n) \cong k^\times/(k^\times)^n$. Nếu $\mu_n \subset k$, đây là một đẳng cấu $k^\times/(k^\times)^n \cong \operatorname{Hom}_c(G_k, \mu_n)$, gửi $a$ đến $\sigma \mapsto \sigma(\sqrt[n]{a})/\sqrt[n]{a}$.
 2. Cho $k$ có đặc số $p > 0$, và cho $\wp(x) = x^p - x$. Khi đó $k/\wp(k) \cong \operatorname{Hom}_c(G_k, \mathbb{F}_p)$, và $H^n(G_k, \mathbb{F}_p) = 0$ với $n \geq 2$.
 :::

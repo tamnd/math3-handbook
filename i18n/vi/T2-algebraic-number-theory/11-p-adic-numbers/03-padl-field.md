@@ -1,7 +1,7 @@
 ---
 title: "Trường các số p-adic"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/03-padl-field.md
-source_hash: "f2e50f8f"
+source_hash: "8958d24c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $F$ là một trường với một giá trị tuyệt đối, và cho $\hat
 Cho $x_n \to x$ và $y_n \to y$ với $x_n, y_n \in F$. Các dãy hội tụ bị chặn, chẳng hạn bởi $M$. Từ $\lvert x_ny_n - x_my_m \rvert \leq M\lvert x_n - x_m \rvert + M\lvert y_n - y_m \rvert$, ta thấy $(x_ny_n)$ là một dãy Cauchy. Cùng ước lượng đó cho thấy giới hạn của nó chỉ phụ thuộc vào $x$ và $y$. Với tổng thì điều này dễ hơn. Nếu $x \neq 0$ thì có $c > 0$ với $\lvert x_n \rvert \geq c$ từ một $n$ nào đó trở đi, và $\lvert 1/x_n - 1/x_m \rvert \leq c^{-2}\lvert x_n - x_m \rvert$. Vậy $(1/x_n)$ hội tụ tới một nghịch đảo của $x$. Các luật của một trường và các quy tắc của một giá trị tuyệt đối đúng với các số hạng, nên chúng đúng với các giới hạn.
 :::
 
+::: lean lem:padl-completion
+:::
+
 Vậy $\mathbb{Q}_p$ là một trường chứa $\mathbb{Q}$ như một trường con trù mật, và $\lvert x \rvert_p$ là một giá trị tuyệt đối phi Archimedes trên nó (N3, @exr:cmpl-qp-field). Nó đầy đủ. Cho $x_n \to x \neq 0$ với $x_n \in \mathbb{Q}$. Theo @eq:padl-isosceles, ta có $\lvert x_n \rvert_p = \lvert x \rvert_p$ ngay khi $\lvert x_n - x \rvert_p < \lvert x \rvert_p$. Vậy $\lvert x \rvert_p$ vẫn là một lũy thừa của $p$, và $\lvert x \rvert_p = p^{-v_p(x)}$ định nghĩa $v_p(x) \in \mathbb{Z}$ với mọi $x \in \mathbb{Q}_p$ khác không.
 
 ## Vành các số nguyên p-adic
@@ -28,6 +31,9 @@ Theo quy tắc 2 và bất đẳng thức tam giác mạnh, hình cầu đơn v�
 Ta gọi **vành các số nguyên p-adic** là $\mathbb{Z}_p = \{x \in \mathbb{Q}_p : \lvert x \rvert_p \leq 1\}$.
 :::
 
+::: lean def:padl-integers
+:::
+
 ::: proposition prop:padl-ring (Vành $\mathbb{Z}_p$)
 1. $\mathbb{Z}_p$ là một vành định giá rời rạc với phần tử đơn trị hóa $p$ và trường các thương $\mathbb{Q}_p$. Các phần tử khả nghịch của nó là các $x$ với $\lvert x \rvert_p = 1$, và các iđêan khác không của nó là $p^k\mathbb{Z}_p$ với $k \geq 0$.
 2. Với $k \geq 0$, phép bao hàm $\mathbb{Z} \to \mathbb{Z}_p$ cho một đẳng cấu $\mathbb{Z}/p^k\mathbb{Z} \cong \mathbb{Z}_p/p^k\mathbb{Z}_p$. Nói riêng, $\mathbb{Z}$ trù mật trong $\mathbb{Z}_p$, và trường thặng dư là $\mathbb{F}_p$.
@@ -36,6 +42,9 @@ Ta gọi **vành các số nguyên p-adic** là $\mathbb{Z}_p = \{x \in \mathbb{
 ::: proof
 1. Ánh xạ $v_p$ là một [[discrete-valuation|định giá rời rạc]] trên $\mathbb{Q}_p$ với $v_p(p) = 1$, và $\mathbb{Z}_p$ là vành của nó (A7, @def:dede-dvr, @def:dede-uniformizer). Một phần tử với $v_p(x) = k$ là $p^k$ nhân một phần tử khả nghịch. Vậy một iđêan được sinh bởi bất kỳ phần tử nào của nó có $v_p$ nhỏ nhất.
 2. Một số nguyên nằm trong $p^k\mathbb{Z}_p$ khi và chỉ khi $p^k$ chia hết nó, nên ánh xạ là đơn ánh. Cho $x \in \mathbb{Z}_p$. Có một phân số tối giản $\frac ab$ với $\lvert x - \frac ab \rvert_p \leq p^{-k}$. Khi đó $\lvert \frac ab \rvert_p \leq 1$, nên $p$ không chia hết $b$. Cho $c$ là một số nguyên với $bc \equiv 1 \pmod{p^k}$. Khi đó $\frac ab - ac = \frac ab(1 - bc)$ nằm trong $p^k\mathbb{Z}_p$, và $x - ac$ cũng vậy. Vậy ánh xạ là toàn ánh.
+:::
+
+::: lean prop:padl-ring
 :::
 
 Ta viết $x \equiv y \pmod{p^k}$ với $x, y \in \mathbb{Z}_p$ nếu $x - y \in p^k\mathbb{Z}_p$. Theo phần 2, đây là đồng dư thông thường đối với các số nguyên. Lớp của $a$ modulo $p^k$ là hình cầu đóng bán kính $p^{-k}$ quanh $a$. Vậy $\mathbb{Z}_p$ là hợp của $p$ hình cầu bán kính $1/p$, mỗi hình cầu đó là hợp của $p$ hình cầu bán kính $1/p^2$, và cứ thế tiếp tục. Các hình cầu tạo thành một cây, như @fig:padl-tree cho thấy với $p = 3$.
@@ -50,6 +59,9 @@ Không gian $\mathbb{Z}_p$ là compact. Vậy mọi hình cầu đóng của $\m
 
 ::: proof
 Không gian $\mathbb{Q}_p$ đầy đủ và $\mathbb{Z}_p$ đóng trong nó. Với mỗi $k$, nó là hợp của $p^k$ hình cầu $a + p^k\mathbb{Z}_p$ với $0 \leq a < p^k$, nên nó hoàn toàn bị chặn. Theo N3, @cor:cpt-closed-totally-bounded, nó compact. Một hình cầu đóng của $\mathbb{Q}_p$ có nhiều hơn một điểm là $c + p^k\mathbb{Z}_p$ với $c \in \mathbb{Q}_p$ và $k \in \mathbb{Z}$ nào đó, và $x \mapsto c + p^kx$ liên tục.
+:::
+
+::: lean prop:padl-compact
 :::
 
 ## Các chữ số
@@ -109,6 +121,9 @@ func (x Num) Mul(y Num) Num {
     return reduce(x.P, x.V+y.V, min(x.N, y.N), u)
 }
 ```
+:::
+
+::: lean alg:padl-arithmetic
 :::
 
 ::: check chk:padl-field

@@ -78,6 +78,9 @@ $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = (X^{\mathsf T}X)^
 Multiply by $\mathbf{x}_i^{\mathsf T}$ to get $\hat Y_i - \hat y_{(i)} = h_{ii}(Y_i - \hat y_{(i)})$. Then $Y_i - \hat y_{(i)} = e_i + (\hat Y_i - \hat y_{(i)}) = e_i + h_{ii}(Y_i - \hat y_{(i)})$, so $(1 - h_{ii})(Y_i - \hat y_{(i)}) = e_i$. If $h_{ii} = 1$, then $h_{ij} = 0$ for $j \ne i$ by the proof of @prop:ols-hat-value-bounds, and $H\mathbf{u} = \mathbf{u}$ for the unit vector $\mathbf{u}$ of row $i$. So $\mathbf{u} \in C(X)$, and the columns of $X$ without row $i$ are dependent, against the assumption. Hence $h_{ii} < 1$, and we can divide.
 :::
 
+::: lean lem:ols-delete-one
+:::
+
 Put the first formula into the definition. Since $\mathbf{x}_i^{\mathsf T}(X^{\mathsf T}X)^{-1}X^{\mathsf T}X(X^{\mathsf T}X)^{-1}\mathbf{x}_i = h_{ii}$,
 $$ D_i = \frac{e_i^2 h_{ii}}{p s^2 (1 - h_{ii})^2} = \frac{r_i^2}{p} \cdot \frac{h_{ii}}{1 - h_{ii}} . $$ {#eq:ols-cook-formula}
 A point has a large distance when its standardized residual or its hat value is large. A common rule of thumb calls $D_i > 1$ large.

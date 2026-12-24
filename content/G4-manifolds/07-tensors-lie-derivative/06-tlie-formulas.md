@@ -6,7 +6,7 @@ The definition of the Lie derivative needs the flow, and flows are hard to compu
 
 ## The product rule
 
-::: proposition prop:tlie-product-rule (The product rule)
+::: proposition prop:tlie-product-rule (The product rule) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Let $X$ be a smooth vector field on $M$, let $f$ be a smooth function, and let $A$ and $B$ be smooth covariant tensor fields, with $A$ of order $k$.
 
 1. $\mathcal{L}_X(fA) = (Xf) \, A + f \, \mathcal{L}_X A$.
@@ -29,7 +29,7 @@ Read from right to left, @eq:tlie-lie-formula computes $\mathcal{L}_X A$ with br
 $$ (\mathcal{L}_X A)(Y_1, \dots, Y_k) = X\big( A(Y_1, \dots, Y_k) \big) - \sum_{i=1}^k A(Y_1, \dots, [X, Y_i], \dots, Y_k) . $$
 Each vector at $p$ is the value of a smooth vector field, by a bump function as in @sec:tlie-tensor-bundles. So this formula determines $(\mathcal{L}_X A)_p$, and many books take it as the definition. For a covector field it reads $(\mathcal{L}_X \omega)(Y) = X(\omega(Y)) - \omega([X, Y])$.
 
-::: proposition prop:tlie-lie-d (The Lie derivative commutes with d)
+::: proposition prop:tlie-lie-d (The Lie derivative commutes with d) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 For a smooth function $f$ and a smooth vector field $X$, $\mathcal{L}_X(df) = d(\mathcal{L}_X f) = d(Xf)$. In particular, in a chart, $\mathcal{L}_X(dx^i) = dX^i$.
 :::
 
@@ -153,7 +153,7 @@ The package `examples/G4/flow` of Chapter 5 provides the flow. The tests check t
 
 The Lie derivative is the derivative of $\theta_t^*A$ at $t = 0$. The group law of the flow gives the derivative at every time.
 
-::: lemma lem:tlie-flow-derivative (The derivative along the flow)
+::: lemma lem:tlie-flow-derivative (The derivative along the flow) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Let $A$ be a smooth covariant tensor field and $X$ a smooth vector field with the flow $\theta \colon \mathcal{D} \to M$. For $(t, p) \in \mathcal{D}$,
 $$ \frac{d}{dt} (\theta_t^* A)_p = \big( \theta_t^* (\mathcal{L}_X A) \big)_p . $$ {#eq:tlie-flow-derivative}
 :::
@@ -166,7 +166,7 @@ The map $B \mapsto B(d(\theta_t)_p \, \cdot, \dots)$ from $T^k(T_q^*M)$ to $T^k(
 
 A tensor field $A$ is invariant under the flow of $X$ when $\theta_t^* A = A$ on the domain of $\theta_t$, for all $t$.
 
-::: theorem thm:tlie-invariance (Invariant tensor fields)
+::: theorem thm:tlie-invariance (Invariant tensor fields) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Let $X$ be a smooth vector field and $A$ a smooth covariant tensor field on $M$. Then $A$ is invariant under the flow of $X$ if and only if $\mathcal{L}_X A = 0$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Biến dạng"
 source: content/A10-homological-algebra/07-lie-hochschild/07-lieh-deformation.md
-source_hash: "b72e04cc"
+source_hash: "fd72d04c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $A$ là một đại số trên $k$ và $M$ là một $A$-song môđun. Một **mở rộng có bình phương bằng $0$** của $A$ bởi $M$ là một đại số $E$ với một đồng cấu toàn ánh $p\colon E \to A$, có hạt nhân là $M$ với $M \cdot M = 0$, sao cho $p(e)m = em$ và $mp(e) = me$ với $e \in E$ và $m \in M$. Phép tương đương là một đẳng cấu là đồng nhất trên $M$ và trên $A$. Mở rộng *chẻ ra* khi có một đồng cấu đại số $s\colon A \to E$ với $ps = 1$.
 
-::: theorem thm:lieh-square-zero (Mở rộng có bình phương bằng $0$ và $HH^2$)
+::: theorem thm:lieh-square-zero (Mở rộng có bình phương bằng $0$ và $HH^2$) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Chọn một lát cắt tuyến tính $s$ của $p$ và đặt $f(a, b) = s(a)s(b) - s(ab) \in M$. Ánh xạ $E \mapsto [f]$ là một song ánh từ các lớp tương đương của các mở rộng có bình phương bằng $0$ của $A$ bởi $M$ đến $HH^2(A, M)$. Một mở rộng chẻ ra đúng khi lớp của nó là $0$.
 :::
 
@@ -28,13 +28,13 @@ vì $h(a)h(b) = 0$. Đây là $f + bh$. Hai mở rộng với $f' = f + bh$ là 
 
 ## Các tích phụ thuộc vào một tham số
 
-::: definition def:lieh-deformation (Biến dạng)
+::: definition def:lieh-deformation (Biến dạng) {lean="none: Mathlib không có các biến dạng cấp một của một đại số"}
 Một **biến dạng cấp một** của $A$ là một tích kết hợp trên $A[t]/(t^2) = A \oplus At$ song tuyến tính trên $k[t]/(t^2)$ và là tích của $A$ modulo $t$. Hai biến dạng là *tương đương* khi một song ánh $k[t]/(t^2)$-tuyến tính $A[t]/(t^2) \to A[t]/(t^2)$ là đồng nhất modulo $t$ đưa tích này đến tích kia. Tương tự, một *biến dạng hình thức* là một tích trên các chuỗi lũy thừa $A[[t]]$ trên $k[[t]]$.
 :::
 
 Một tích song tuyến tính trên $k[t]/(t^2)$ được xác định bởi các giá trị của nó trên $A$. Chúng là $a \ast b = ab + t\,m_1(a, b)$, như trong @eq:lieh-opening.
 
-::: theorem thm:lieh-deformation (Biến dạng cấp một và $HH^2$)
+::: theorem thm:lieh-deformation (Biến dạng cấp một và $HH^2$) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Ánh xạ đưa $\ast$ đến lớp của $m_1$ là một song ánh từ các lớp tương đương của các biến dạng cấp một của $A$ đến $HH^2(A)$.
 :::
 
@@ -57,7 +57,7 @@ Các bảng nhân của $k[x]/(x^2)$, của biến dạng của nó với $x^2 =
 Giả sử một tích $\ast$ trên $A[t]/(t^{n+1})$ có tính kết hợp, với các ánh xạ $m_1, \dots, m_n$. Đọc cùng công thức đó modulo $t^{n+2}$. Khi đó *hiệu kết hợp* $(a \ast b) \ast c - a \ast (b \ast c)$ là $t^{n+1}o(a, b, c)$ với
 $$ o(a, b, c) = \sum_{i=1}^{n} \big( m_i(m_{n+1-i}(a, b), c) - m_i(a, m_{n+1-i}(b, c)) \big) . $$ {#eq:lieh-obstruction}
 
-::: theorem thm:lieh-obstruction (Lớp cản trở)
+::: theorem thm:lieh-obstruction (Lớp cản trở) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Ánh xạ $o$ là một đối chu trình trong $C^3(A, A)$. Một ánh xạ song tuyến tính $m_{n+1}$ làm cho $\ast + t^{n+1}m_{n+1}$ có tính kết hợp modulo $t^{n+2}$ đúng khi $bm_{n+1} = o$. Vậy biến dạng mở rộng lên $A[t]/(t^{n+2})$ đúng khi **lớp cản trở** $[o] \in HH^3(A)$ là $0$.
 :::
 
@@ -71,7 +71,7 @@ vì mỗi tích trong năm tích của $a, b, c, d$ xuất hiện hai lần, v�
 Năm tích của bốn phần tử. Mỗi cạnh của ngũ giác là một lần dùng luật kết hợp, và nhãn của nó là hiệu kết hợp đo độ lệch. Tổng quanh ngũ giác, có dấu, là @eq:lieh-pentagon.
 :::
 
-::: corollary cor:lieh-rigid (Các đại số cứng)
+::: corollary cor:lieh-rigid (Các đại số cứng) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Nếu $HH^2(A) = 0$, thì mọi biến dạng hình thức của $A$ tương đương với tích của $A[[t]]$ có mọi $m_i = 0$. Nếu $HH^3(A) = 0$, thì mọi biến dạng cấp một mở rộng thành một biến dạng hình thức.
 :::
 
@@ -85,7 +85,7 @@ Vậy $M_2(k)$ không chuyển động, và không đại số tách được n�
 
 Cho $A$ có số chiều hữu hạn trên $k$, với căn Jacobson $J = \operatorname{rad} A$. Khi đó $J$ là lũy linh (@thm:jrad-artinian-nilpotent), và $A/J$ là nửa đơn.
 
-::: theorem thm:lieh-wedderburn (Định lý chính của Wedderburn)
+::: theorem thm:lieh-wedderburn (Định lý chính của Wedderburn) {lean="none: chứng minh cần định lý chính của Wedderburn, mà Mathlib không có"}
 Cho $A$ là một đại số có số chiều hữu hạn với $A/J$ tách được. Khi đó $A$ có một đại số con $S$ với $A = S \oplus J$ như các không gian vectơ. Vậy $S \cong A/J$.
 :::
 

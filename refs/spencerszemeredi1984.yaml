@@ -1,0 +1,10 @@
+key: spencerszemeredi1984
+type: chapter
+authors: [J. Spencer, E. Szemerédi, W. T. Trotter]
+title: Unit distances in the Euclidean plane
+booktitle: Graph Theory and Combinatorics (Cambridge, 1983)
+publisher: Academic Press
+year: 1984
+pages: 293-303
+open: false
+note: Proves the upper bound of the order n^{4/3} for the number of pairs at distance 1 between n points of the plane.

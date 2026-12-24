@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F5-computability/12-kolmogorov-complexity/exercises.md
-source_hash: "0a1ab9bd"
+source_hash: "dd469ebe"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,4 +80,7 @@ Hãy dùng gói Go `examples/F5/kolm`.
 
 ::: exercise exr:kolm-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh `∑ k ∈ Finset.range n, 2 ^ k < 2 ^ n` với mọi số tự nhiên `n`, dùng `Nat.geomSum_eq`. Điều này kiểm tra bước nào của @thm:kolm-incompressible?
+:::
+
+::: lean exr:kolm-lean
 :::

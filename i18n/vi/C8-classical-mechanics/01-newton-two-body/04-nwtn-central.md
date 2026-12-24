@@ -1,7 +1,7 @@
 ---
 title: "Mômen động lượng và lực xuyên tâm"
 source: content/C8-classical-mechanics/01-newton-two-body/04-nwtn-central.md
-source_hash: "c913c795"
+source_hash: "a8860bb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ Mặt trời kéo một hành tinh dọc theo đường thẳng nối chúng. M�
 Với một điểm khối lượng $m$ tại $\mathbf{x}$, ta gọi $\mathbf{M} = m \, \mathbf{x} \times \mathbf{x}'$ là **mômen động lượng** của nó đối với gốc tọa độ, với [[cross-product|tích có hướng]] của @def:cross-product. Mômen lực của một lực $\mathbf{F}$ tại $\mathbf{x}$ là $\mathbf{x} \times \mathbf{F}$.
 :::
 
+::: lean def:nwtn-angular-momentum
+:::
+
 Mỗi thành phần của $\mathbf{x} \times \mathbf{x}'$ là một tổng các tích, nên quy tắc đạo hàm của tích đúng. Nếu $m\mathbf{x}'' = \mathbf{F}$, thì vì $\mathbf{x}' \times \mathbf{x}' = \mathbf{0}$ theo @prop:cross-rules,
 $$ \mathbf{M}' = m \, \mathbf{x}' \times \mathbf{x}' + m \, \mathbf{x} \times \mathbf{x}'' = \mathbf{x} \times \mathbf{F} . $$ {#eq:nwtn-torque}
 
 ::: definition def:nwtn-central-force (Lực xuyên tâm)
 Một **lực xuyên tâm** là một trường $\mathbf{F}(\mathbf{x}) = f(\lvert \mathbf{x} \rvert) \, \mathbf{x}/\lvert \mathbf{x} \rvert$ trên $\mathbb{R}^3 \setminus \{\mathbf{0}\}$, với $f$ thuộc lớp $C^1$ trên $(0, \infty)$.
+:::
+
+::: lean def:nwtn-central-force
 :::
 
 Một lực xuyên tâm là bảo toàn: với $U(r) = -\int_1^r f(s) \, ds$ và $r = \lvert \mathbf{x} \rvert$, $-\nabla U(r) = -U'(r) \, \mathbf{x}/r = \mathbf{F}$. Ngược lại, mỗi thế năng $U(\lvert \mathbf{x} \rvert)$ thuộc lớp $C^2$ cho một lực xuyên tâm với $f = -U'$.
@@ -37,6 +43,9 @@ Cho một điểm chuyển động trong một trường xuyên tâm. Khi đó:
 2. Theo @prop:cross-orthogonal, $\mathbf{x} \cdot (\mathbf{x} \times \mathbf{x}') = 0$, nên $\mathbf{x}(t) \cdot \mathbf{M} = 0$ tại mỗi thời điểm.
 
 3. Phần này là @exr:nwtn-central-planar.
+:::
+
+::: lean prop:nwtn-central-planar
 :::
 
 @exr:nwtn-lean-torque kiểm tra bước $\mathbf{x} \times (c\mathbf{x}) = \mathbf{0}$ trong Lean. Từ đây trở đi, cho $\mathbf{M} = M\mathbf{e}_3$ với $M > 0$. Chuyển động nằm trong mặt phẳng $x_3 = 0$, và $\mathbf{x} \ne \mathbf{0}$, vì $\mathbf{x} \times \mathbf{x}' \ne \mathbf{0}$. Vậy có các tọa độ cực $r(t) > 0$ và $\theta(t)$ thuộc lớp $C^2$ với $\mathbf{x} = r\mathbf{e}_r$, trong đó $\mathbf{e}_r = (\cos\theta, \sin\theta, 0)$ và $\mathbf{e}_\theta = (-\sin\theta, \cos\theta, 0)$. Khi đó
@@ -58,6 +67,9 @@ Trong một trường xuyên tâm, đoạn thẳng từ tâm đến điểm qué
 Theo @eq:nwtn-m-polar, $\frac12 r^2 \theta' = M/(2m)$ không đổi. Một khoảng thời gian mà trong đó góc tăng nhiều hơn $2\pi$ là một tổng của các khoảng ngắn hơn.
 :::
 
+::: lean cor:nwtn-areal
+:::
+
 Định luật này đúng trong mọi trường xuyên tâm. @fig:nwtn-areal cho thấy nó trên quỹ đạo xuyên suốt của @fig:nwtn-opening, với $m = 1$, $\mathbf{M} = \mathbf{x}_0 \times \mathbf{v}_0 = (0, 0, 1.2)$ và tốc độ quét $0.6$.
 
 ::: figure fig:nwtn-areal {fig=c8-nwtn-areal width=0.8}
@@ -70,6 +82,9 @@ Theo @eq:nwtn-m-polar, $\frac12 r^2 \theta' = M/(2m)$ không đổi. Một kho�
 Với một điểm khối lượng $m$ trong trường xuyên tâm có thế năng $U(r)$ và với mômen động lượng $M > 0$, ta gọi $U_{\mathrm{eff}}(r) = U(r) + M^2/(2mr^2)$ là **thế năng hiệu dụng**.
 :::
 
+::: lean def:nwtn-effective-potential
+:::
+
 Số hạng mới là động năng $\frac12 m r^2\theta'^2$ của phần quay, viết theo @eq:nwtn-m-polar như một hàm của $r$.
 
 ::: proposition prop:nwtn-effective-potential (Rút gọn về một bậc tự do)
@@ -80,6 +95,9 @@ năng lượng là $E = \frac12 m r'^2 + U_{\mathrm{eff}}(r)$, và góc suy ra t
 
 ::: proof
 Theo @eq:nwtn-polar-velocity, phần $\mathbf{e}_r$ của $m\mathbf{x}'' = -U'(r)\mathbf{e}_r$ là $m(r'' - r\theta'^2) = -U'(r)$. Theo @eq:nwtn-m-polar, $m r\theta'^2 = M^2/(mr^3)$, nên $m r'' = -U'(r) + M^2/(mr^3) = -U_{\mathrm{eff}}'(r)$. Ngoài ra $\lvert \mathbf{x}' \rvert^2 = r'^2 + r^2\theta'^2$, nên $E = \frac12 m r'^2 + M^2/(2mr^2) + U(r)$.
+:::
+
+::: lean prop:nwtn-effective-potential
 :::
 
 Vậy @sec:nwtn-one-degree áp dụng cho $r$. Nếu $U_{\mathrm{eff}} = E$ tại $r_{\min} < r_{\max}$, $U_{\mathrm{eff}} < E$ giữa chúng, và $U_{\mathrm{eff}}'(r_{\min}) < 0 < U_{\mathrm{eff}}'(r_{\max})$, thì theo @prop:nwtn-period, $r$ dao động giữa các điểm quay lại $r_{\min}$ và $r_{\max}$.

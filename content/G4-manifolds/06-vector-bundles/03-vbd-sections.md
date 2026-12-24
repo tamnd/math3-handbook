@@ -22,7 +22,7 @@ A chart $(U, (x^i))$ gives the local frame $\partial/\partial x^1, \dots, \parti
 A vector bundle $E$ of rank $k$ over $M$ is a **trivial bundle** if it is isomorphic to the product $M \times \mathbb{R}^k$, that is, if it has a global trivialization. We write $\varepsilon^k$ for the product bundle $M \times \mathbb{R}^k$.
 :::
 
-::: theorem thm:vbd-frame-trivial (Frames and trivializations)
+::: theorem thm:vbd-frame-trivial (Frames and trivializations) {lean="none: this library has not stated it yet"}
 Let $E$ be a vector bundle of rank $k$ over $M$, and $U \subseteq M$ open. For each local frame $s_1, \dots, s_k$ over $U$ there is exactly one local trivialization $\Phi$ over $U$ with $\Phi(s_i(p)) = (p, \mathbf{e}_i)$. In particular, $E$ is trivial if and only if it has a global frame.
 :::
 
@@ -40,7 +40,7 @@ A smooth manifold $M$ is **parallelizable** if its tangent bundle $TM$ is trivia
 
 Every open set of $\mathbb{R}^n$ is parallelizable, with the frame $\partial/\partial x^1, \dots, \partial/\partial x^n$. The circle is parallelizable with the frame $\partial_\theta$ of @sec:vbd-pictures. On the torus of revolution @eq:smf-torus, the angle fields $\partial/\partial u$ and $\partial/\partial v$ are smooth on all of $T^2$, since two angle charts differ by a translation, and they are a basis of each tangent plane. So the torus is parallelizable (@exr:vbd-tt2). The sphere $S^3$ is the next example. Write a point of $\mathbb{R}^4$ as a quaternion $q = x_1 + x_2 i + x_3 j + x_4 k$, with $i^2 = j^2 = k^2 = ijk = -1$.
 
-::: proposition prop:vbd-ts3-trivial (The sphere S^3 is parallelizable)
+::: proposition prop:vbd-ts3-trivial (The sphere S^3 is parallelizable) {lean="none: this library has not stated it yet"}
 For $q \in S^3$ let $X_1(q) = iq$, $X_2(q) = jq$ and $X_3(q) = kq$, the products of quaternions. In coordinates,
 $$ X_1 = (-x_2, x_1, -x_4, x_3) , \quad X_2 = (-x_3, x_4, x_1, -x_2) , \quad X_3 = (-x_4, -x_3, x_2, x_1) . $$ {#eq:vbd-s3-frame}
 These are smooth vector fields on $S^3$, and at each point $q$ they are an orthonormal basis of $T_qS^3$. So $TS^3$ is trivial.
@@ -58,7 +58,7 @@ The frame $X_1, X_2, X_3$ of @prop:vbd-ts3-trivial at eight points of one Hopf c
 
 The same construction with the octonions shows that $S^7$ is parallelizable. A theorem of 1958, due to Bott and Milnor and to Kervaire, says that $S^0$, $S^1$, $S^3$ and $S^7$ are the only parallelizable spheres. The sphere $S^2$ is not parallelizable.
 
-::: theorem thm:vbd-ts2-nontrivial (The tangent bundle of S^2)
+::: theorem thm:vbd-ts2-nontrivial (The tangent bundle of S^2) {lean="none: the proof needs the hairy ball theorem, which Mathlib does not have"}
 The tangent bundle $TS^2$ is not trivial: there are no two smooth vector fields on $S^2$ that are a basis of $T_pS^2$ at each point $p$.
 :::
 

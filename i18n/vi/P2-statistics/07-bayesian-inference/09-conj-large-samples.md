@@ -1,7 +1,7 @@
 ---
 title: "Mẫu lớn và hệ số Bayes"
 source: content/P2-statistics/07-bayesian-inference/09-conj-large-samples.md
-source_hash: "d944dfdd"
+source_hash: "71474125"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ P(|p - p_0| > \varepsilon \mid K_n) \to 0 \quad \text{khi } n \to \infty . $$
 Hậu nghiệm là $\operatorname{Beta}(a + K_n, b + n - K_n)$. Gọi $m_n$ và $v_n$ là kỳ vọng và phương sai của nó. Bất đẳng thức Chebyshev (@thm:chebyshev-inequality), áp dụng cho phân phối hậu nghiệm, cho
 $$ P(|p - p_0| > \varepsilon \mid K_n) \le \frac{E((p - p_0)^2 \mid K_n)}{\varepsilon^2} = \frac{v_n + (m_n - p_0)^2}{\varepsilon^2} . $$
 Một phân phối beta $\operatorname{Beta}(c, d)$ có phương sai $\frac{c}{c+d}\frac{d}{c+d}\frac{1}{c+d+1} \le \frac{1}{4(c + d + 1)}$, nên $v_n \le \frac{1}{4(a + b + n + 1)} \to 0$. Theo @prop:conj-posterior-mean-weights, $m_n = w_n \frac{K_n}{n} + (1 - w_n)\frac{a}{a+b}$ với $w_n \to 1$. Theo luật mạnh số lớn (@thm:strong-law), $\frac{K_n}{n} \to p_0$ với xác suất 1, nên $m_n \to p_0$. Vậy cận trên dần về 0.
+:::
+
+::: lean prop:conj-concentration
 :::
 
 Điều tương tự đúng cho một lớp rộng các mô hình và tiên nghiệm, miễn là tiên nghiệm gán khối lượng xác suất dương cho mọi lân cận của giá trị thật. @pit:conj-zero-prior cho thấy vì sao cần điều kiện đó.

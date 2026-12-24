@@ -1,0 +1,12 @@
+key: wenger1991
+type: article
+authors: [R. Wenger]
+title: Extremal graphs with no C4's, C6's, or C10's
+journal: Journal of Combinatorial Theory, Series B
+volume: 52
+number: 1
+year: 1991
+pages: 113-116
+doi: 10.1016/0095-8956(91)90097-4
+open: true
+note: Builds graphs with no cycle of length 4, 6 or 10 and with the largest possible order of the number of edges.

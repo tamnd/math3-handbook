@@ -12,6 +12,9 @@ Take the samples $3$, $5$, $4$ at the times $0$, $1$, $2$. The staircase is $3$ 
 Let $x$ be a signal at the rate $F$. The **zero-order hold** of $x$ is the function $Hx$ with $Hx(t) = x[n]$ for $\frac nF \le t < \frac{n + 1}{F}$. The function $Lx$ is continuous, has the values $x[n]$ at the times $\frac nF$, and is linear between them.
 :::
 
+::: lean def:smpl-hold
+:::
+
 ::: proposition prop:smpl-hold (The factors of hold and lines) {lean="none: the Fourier transforms of the hold and line signals need the Fourier transform of a box and a triangle in sinc form, which Mathlib does not have"}
 Let $F > 0$, and let $x$ be a signal with $\sum_n |x[n]| < \infty$. For every real $\xi$
 $$ \widehat{Hx}(\xi) = \frac1F\, e^{-\pi i \xi/F} \operatorname{sinc}\Big( \frac \xi F \Big)\, \hat x\Big( \frac{2\pi \xi}{F} \Big) \quad \text{and} \quad \widehat{Lx}(\xi) = \frac1F \operatorname{sinc}\Big( \frac \xi F \Big)^2 \hat x\Big( \frac{2\pi \xi}{F} \Big) . $$ {#eq:smpl-hold}

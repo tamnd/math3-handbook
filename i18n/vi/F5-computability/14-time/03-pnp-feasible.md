@@ -1,7 +1,7 @@
 ---
 title: "Quyết định được nhưng không khả thi"
 source: content/F5-computability/14-time/03-pnp-feasible.md
-source_hash: "61c3f5e6"
+source_hash: "7adb8ead"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Một tập c.e. đòi hỏi một $y$ nào đó trong một quan hệ quyết �
 
 ::: definition def:pnp-np (NP)
 Một *bộ kiểm chứng* cho $A \subseteq \{ 0, 1 \}^*$ là một máy $V$ cùng với một đa thức $p$. Nó quyết định một tập các từ $x \# y$ trong thời gian đa thức, và $x \in A$ đúng khi $V$ trả lời $1$ trên $x \# y$ với một $y \in \{ 0, 1 \}^*$ nào đó có $|y| \le p(|x|)$. NP là lớp các tập có một bộ kiểm chứng, và coNP là lớp các phần bù của chúng. $A \le_p B$ nếu một hàm $f$ tính được trong thời gian đa thức có $f(x) \in B$ đúng khi $x \in A$. Một tập $B \in \mathrm{NP}$ là *NP-đầy đủ* nếu $A \le_p B$ với mọi $A \in \mathrm{NP}$, và các tập coNP-đầy đủ được định nghĩa theo cùng cách.
+:::
+
+::: lean def:pnp-np
 :::
 
 ::: proposition prop:pnp-np-sigma-one (NP là $\Sigma_1$ bị chặn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

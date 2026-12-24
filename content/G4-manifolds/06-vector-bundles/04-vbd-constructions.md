@@ -29,7 +29,7 @@ Let $\nu$ be the line subbundle $\{ (p, cp) : p \in S^2, c \in \mathbb{R} \}$ of
 
 A nontrivial bundle can become trivial when we add a trivial bundle to it.
 
-::: proposition prop:vbd-ts2-sum (The tangent bundle of S^2 plus a line)
+::: proposition prop:vbd-ts2-sum (The tangent bundle of S^2 plus a line) {lean="none: this library has not stated it yet"}
 The map
 $$ TS^2 \oplus \varepsilon^1 \to S^2 \times \mathbb{R}^3 , \qquad (p, v, c) \mapsto (p, \, v + cp) $$ {#eq:vbd-ts2-sum}
 is an isomorphism of vector bundles. So $TS^2 \oplus \varepsilon^1$ is trivial, but $TS^2$ is not.

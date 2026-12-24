@@ -1,7 +1,7 @@
 ---
 title: Nhóm chia được
 source: content/A6-modules/07-injective-flat/03-injf-divisible.md
-source_hash: "6accc314"
+source_hash: "2c76568f"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Nhóm Prüfer $\mathbb{Z}(2^\infty)$ trên đường tròn $\mathbb{R}/\mathbb{Z
 
 Vậy $\mathbb{Z}(p^\infty)$ là hợp của xích các nhóm cyclic $\mathbb{Z}/p \subset \mathbb{Z}/p^2 \subset \cdots$ trong @fig:injf-prufer. Nó không hữu hạn sinh, vì một tập hữu hạn các phần tử nằm trong một $H_k$. Chứng minh của phần 1 là một thuật toán.
 
-::: algorithm alg:injf-prufer (Phép chia trong một nhóm Prüfer)
+::: algorithm alg:injf-prufer (Phép chia trong một nhóm Prüfer) {lean="none: chứng minh cần các nhóm con của nhóm Prüfer, mà Lean chưa có"}
 Đầu vào: một số nguyên tố $p$, một phần tử $x = a/p^k$ của $\mathbb{Z}(p^\infty)$, và $n \geq 1$. Đầu ra: mọi $y \in \mathbb{Z}(p^\infty)$ với $ny = x$.
 
 1. viết $n = p^j m$ với $p \nmid m$

@@ -48,7 +48,7 @@ On $S^1$, the map $L_{e^{is}}$ is the rotation by the angle $s$. On $\mathrm{GL}
 
 The translations give a frame of the tangent bundle. Choose a basis $v_1, \dots, v_n$ of $T_eG$ and put $E_k(g) = d(L_g)_e v_k$. On the affine group, with $v_1 = \partial/\partial a$ and $v_2 = \partial/\partial b$ at $(1, 0)$, this gives $E_1 = a \, \partial/\partial a$ and $E_2 = a \, \partial/\partial b$.
 
-::: proposition prop:lgp-orientable (Lie groups are parallelizable)
+::: proposition prop:lgp-orientable (Lie groups are parallelizable) {lean="none: this library has not stated it yet"}
 Let $G$ be a Lie group with a basis $v_1, \dots, v_n$ of $T_eG$. The fields $E_k(g) = d(L_g)_e v_k$ are smooth, and they are a basis of $T_gG$ at each point $g$. So $G$ is parallelizable, and in particular orientable.
 :::
 

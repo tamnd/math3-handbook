@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc của các nhóm compact liên thông"
 source: content/G12-lie-groups/10-compact-classification/02-ccls-structure.md
-source_hash: "f91124ee"
+source_hash: "fcec9e8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhóm $U(2)$ không phải là tích của một xuyến và $SU(2)$, nhưng g�
 
 ## Hai bổ đề
 
-::: lemma lem:ccls-pi1-generated (Các nhóm cơ bản hữu hạn sinh)
+::: lemma lem:ccls-pi1-generated (Các nhóm cơ bản hữu hạn sinh) {lean="none: Mathlib có nhóm cơ bản của một không gian, nhưng không có kết quả này cho các đa tạp compact"}
 Cho $M$ là một đa tạp compact liên thông. Khi đó nhóm $\pi_1(M)$ là hữu hạn sinh.
 :::
 
@@ -26,7 +26,7 @@ Với bổ đề thứ hai, cho $T$ là một xuyến tối đại của một n
 $$ P = \{ \lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ với mọi } \alpha \in \Phi \} . $$ {#eq:ccls-weight-lattice}
 Nếu $\mathfrak{g}$ có tâm bằng $0$ thì $\Phi$ là hệ nghiệm của $\mathfrak{g}_{\mathbb{C}}$ (@prop:mtor-roots-a9), và $P$ là dàn trọng của nó (@def:hwm-weight-lattice).
 
-::: lemma lem:ccls-center-bound (Tâm và các dàn)
+::: lemma lem:ccls-center-bound (Tâm và các dàn) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $G$ là một nhóm Lie compact liên thông với một xuyến tối đại $T$.
 
 1. Tâm $Z(G)$ đẳng cấu với nhóm $\operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$.
@@ -41,7 +41,7 @@ Cho $G$ là một nhóm Lie compact liên thông với một xuyến tối đạ
 
 ## Định lý Weyl về các phép phủ hữu hạn
 
-::: theorem thm:ccls-weyl-finite (Định lý Weyl về phép phủ phổ dụng)
+::: theorem thm:ccls-weyl-finite (Định lý Weyl về phép phủ phổ dụng) {lean="none: chứng minh cần nhóm phủ phổ dụng, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie compact liên thông mà đại số Lie của nó có tâm bằng $0$. Khi đó $\pi_1(G)$ và $Z(G)$ hữu hạn, và nhóm phủ phổ dụng $\widetilde G$ là compact.
 :::
 
@@ -57,7 +57,7 @@ Với $U(1)$, định lý sai: nhóm phủ phổ dụng của nó là $\mathbb{R
 
 ## Định lý cấu trúc
 
-::: theorem thm:ccls-structure (Cấu trúc của các nhóm compact liên thông)
+::: theorem thm:ccls-structure (Cấu trúc của các nhóm compact liên thông) {lean="none: chứng minh cần nhóm phủ phổ dụng, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie compact liên thông, với $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ như trong @eq:mtor-split. Cho $A$ là thành phần đơn vị của $Z(G)$, và $\widetilde S$ là nhóm Lie đơn liên có đại số Lie $\mathfrak{s}$.
 
 1. Nhóm $A$ là một xuyến có đại số Lie $\mathfrak{z}$, và $\widetilde S$ compact.
@@ -74,7 +74,7 @@ $$ G \cong (A \times \widetilde S)/\Gamma . $$ {#eq:ccls-structure}
 *Phần 3.* Đặt $K = p(\widetilde S)$. Nhóm con này compact, nên nó đóng, và đại số Lie của nó là $\mathfrak{s}$. Theo phần 2, ta có $G = AK$ với $A$ nằm trong tâm, nên $[G, G] = [K, K] \subseteq K$. Với bao hàm thức còn lại, ta chứng minh rằng $K$ được sinh bởi các hoán tử. Các ảnh $\varphi_\alpha(SU(2))$ với $\alpha \in \Phi$ (@thm:mtor-su2-root) nằm trong $K$. Các đại số Lie của chúng sinh ra không gian $\mathfrak{s}$, vì các đối nghiệm sinh ra $\mathfrak{t}_{\mathfrak{s}}$ trên $i\mathbb{R}$, và các không gian nghiệm cho phần còn lại. Cho $X_1, \dots, X_d$ là một cơ sở của $\mathfrak{s}$ lấy từ các đại số này. Ánh xạ $(t_1, \dots, t_d) \mapsto \exp(t_1X_1) \cdots \exp(t_dX_d)$ có đạo hàm song ánh tại $0$, nên ảnh của nó chứa một lân cận của $e$ trong $K$. Vì $K$ liên thông, các nhóm con $\varphi_\alpha(SU(2))$ sinh ra $K$. Mỗi phần tử của $SU(2)$ liên hợp với một $d(2t)$ nào đó. Với ma trận $J$ của @eq:mtor-j, ta có $Jd(t)^{-1}J^{-1} = d(t)$, nên $d(2t) = d(t)Jd(t)^{-1}J^{-1}$ là một hoán tử. Vậy $K \subseteq [G, G]$.
 :::
 
-::: corollary cor:ccls-semisimple (Các nhóm compact nửa đơn)
+::: corollary cor:ccls-semisimple (Các nhóm compact nửa đơn) {lean="none: chứng minh cần định lý Weyl về phép phủ phổ dụng, mà thư viện này chưa phát biểu"}
 Với một nhóm Lie compact liên thông $G$, các điều sau tương đương: $\mathfrak{g}$ có tâm bằng $0$; $Z(G)$ hữu hạn; $\pi_1(G)$ hữu hạn; $G = [G, G]$. Một nhóm như vậy được gọi là nửa đơn.
 :::
 

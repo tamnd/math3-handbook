@@ -1,7 +1,7 @@
 ---
 title: "Tích nửa trực tiếp"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/05-gliea-semidirect.md
-source_hash: "bb9b07f1"
+source_hash: "44bb6eae"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hai phép dời hình của mặt phẳng viết thành các cặp $(b, R)$, và
 
 Các vi phân $a_h = d(\alpha_h)_e$ là các tự đẳng cấu của đại số Lie $\mathfrak{n}$ của $N$, và $a_{hh'} = a_h a_{h'}$. Ánh xạ $h \mapsto a_hY$ trơn: $a_hY$ là giá trị của vi phân của $(h, n) \mapsto \alpha_h(n)$ tại vectơ $(0, Y)$ trên $(h, e)$ (@prop:tgt-global-differential). Vậy $a \colon H \to GL(\mathfrak{n})$ là một đồng cấu giữa các nhóm Lie. Cho $\delta = da_e \colon \mathfrak{h} \to \mathfrak{gl}(\mathfrak{n})$.
 
-::: proposition prop:gliea-semidirect-algebra (Đại số Lie của một tích nửa trực tiếp)
+::: proposition prop:gliea-semidirect-algebra (Đại số Lie của một tích nửa trực tiếp) {lean="none: Mathlib không có tích nửa trực tiếp của các đại số Lie"}
 Mỗi $\delta(A)$ là một [[lie-derivation|phép suy dẫn]] của $\mathfrak{n}$. Đại số Lie của $N \rtimes H$ là $\mathfrak{n} \oplus \mathfrak{h}$ với móc
 $$ [(X, A), (Y, B)] = \big( [X, Y] + \delta(A)Y - \delta(B)X, \; [A, B] \big) . $$ {#eq:gliea-semidirect-bracket}
 :::

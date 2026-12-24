@@ -10,7 +10,7 @@ The encodings of @sec:sysf-encodings depend on this. The predecessor uses the nu
 
 In the simply typed λ-calculus a type can be read as a set: an atom as any set, and $A \to B$ as the set of all functions from the set of $A$ to that of $B$. A term is then a function, and β-equal terms are the same function. For System F this reading fails.
 
-::: theorem thm:sysf-reynolds (Reynolds)
+::: theorem thm:sysf-reynolds (Reynolds) {lean="none: the statement is about models of System F in classical set theory, which are not defined in Lean"}
 Let a model of System F in classical set theory give a set to each type and an element of that set to each term, once the free variables are sent to sets and elements. Suppose that the model has these properties:
 1. a type variable gives the set it is sent to, and $A \to B$ gives the set of all functions from the set of $A$ to that of $B$;
 2. an element of the set of $\forall X.A$ gives an element of the set of $A$ for each set that $X$ is sent to, and is determined by them;

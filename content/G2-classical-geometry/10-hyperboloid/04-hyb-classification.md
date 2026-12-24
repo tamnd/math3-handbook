@@ -18,12 +18,21 @@ So $\det(I - A) = 0$. Now let the fixed vectors form a plane $W$, let $m$ span $
 Let $A \ne I$ lie in $\mathrm{O}^+(2,1)$ with $\det A = 1$. The isometry $A$ is an **elliptic isometry** if its fixed vectors are timelike.
 :::
 
+::: lean def:hyb-elliptic
+:::
+
 ::: definition def:hyb-parabolic (Parabolic isometry)
 An isometry $A$ as in @def:hyb-elliptic is a **parabolic isometry** if its fixed vectors are lightlike.
 :::
 
+::: lean def:hyb-parabolic
+:::
+
 ::: definition def:hyb-translation (Hyperbolic translation)
 An isometry $A$ as in @def:hyb-elliptic is a **hyperbolic translation** if its fixed vectors are spacelike.
+:::
+
+::: lean def:hyb-translation
 :::
 
 An elliptic isometry fixes a point of $\mathbf{H}^2$, and the other two fix none. A translation that fixes $m$ maps the line $L_m$, its axis, to itself. The model matrices are $R_\theta$, which fixes $e_3$, $B_t$, which fixes $e_2$ and moves its axis $x_2 = 0$ by $t$, and

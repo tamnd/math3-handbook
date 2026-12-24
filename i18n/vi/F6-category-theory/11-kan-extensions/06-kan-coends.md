@@ -1,7 +1,7 @@
 ---
 title: Mút và đối mút
 source: content/F6-category-theory/11-kan-extensions/06-kan-coends.md
-source_hash: "8668d6e6"
+source_hash: "dfdbc710"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một phần tử của mút là một họ $\alpha_c \in \mathcal{D}(F(c), G(c)
 
 ## Công thức theo điểm như một đối mút
 
-::: proposition prop:kan-coend-formula (Công thức theo điểm như một đối mút)
+::: proposition prop:kan-coend-formula (Công thức theo điểm như một đối mút) {lean="none: Mathlib có đối mút như một đối giới hạn nhưng không tính nó cho tập hợp và không nối nó với mở rộng Kan trái theo điểm, và việc so sánh hai đối giới hạn thì dài"}
 Cho $K \colon \mathcal{C} \to \mathcal{D}$ và $F \colon \mathcal{C} \to \mathsf{Set}$ là các hàm tử, với $\mathcal{C}$ nhỏ và $\mathcal{D}$ nhỏ địa phương. Khi đó
 $$ (\operatorname{Lan}_K F)(d) \cong \int^{c} \mathcal{D}(K(c), d) \times F(c) . $$ {#eq:kan-coend-formula}
 :::

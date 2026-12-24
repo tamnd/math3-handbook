@@ -6,7 +6,7 @@ title: The interval and the circle
 
 We now compute the cohomology of two spaces with infinitely many points. The idea is old: cut the space into pieces on which the class dies, and glue the pieces.
 
-::: theorem thm:drvf-interval (The cohomology of an interval)
+::: theorem thm:drvf-interval (The cohomology of an interval) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $J \subseteq \mathbb{R}$ be a nonempty interval, open, closed or half open, bounded or not, and let $A$ be an abelian group. Then $H^0(J, A) = A$ and $H^i(J, A) = 0$ for all $i > 0$.
 :::
 
@@ -30,7 +30,7 @@ The limit of the groups $H^i(U_n, A)$ is only half of the answer in general, and
 
 ## The circle
 
-::: proposition prop:drvf-circle (The cohomology of the circle)
+::: proposition prop:drvf-circle (The cohomology of the circle) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $A$ be an abelian group. Then $H^0(S^1, A) \cong A$, $H^1(S^1, A) \cong A$, and $H^i(S^1, A) = 0$ for $i \geq 2$.
 :::
 

@@ -13,12 +13,18 @@ Let $W \subseteq \mathbb{R}^d$ be open, let $\mathbf{g} = (g_1, \dots, g_k) \col
 $$ \mathbf{g}(\mathbf{x}(t)) = \mathbf{c} \qquad \text{at every time } t . $$ {#eq:lagm-constraint}
 :::
 
+::: lean def:lagm-holonomic-constraint
+:::
+
 At a regular value the gradients $\nabla g_1(\mathbf{x}), \dots, \nabla g_k(\mathbf{x})$ are linearly independent at each point of the level set. So no equation of the constraint repeats another one, even to first order.
 
 ::: definition def:lagm-configuration-space (Configuration space)
 The **configuration space** of a system with the constraint @eq:lagm-constraint is $Q = \mathbf{g}^{-1}(\mathbf{c})$. By @thm:sie-regular-level-set it is an [[embedded-submanifold|embedded submanifold]] of $\mathbb{R}^d$ of dimension $n = d - k$, with the tangent spaces
 $$ T_{\mathbf{x}}Q = \{ \mathbf{v} \in \mathbb{R}^d : \nabla g_j(\mathbf{x}) \cdot \mathbf{v} = 0 \text{ for } j = 1, \dots, k \} . $$ {#eq:lagm-tangent}
 Without a constraint, $Q$ is an open set of $\mathbb{R}^d$. The number $n$ is the number of degrees of freedom of the system.
+:::
+
+::: lean def:lagm-configuration-space
 :::
 
 ::: example ex:lagm-spaces (Four configuration spaces)
@@ -34,6 +40,9 @@ In part 4 we did not write the equations between the positions. The manifold is 
 
 ::: definition def:lagm-generalized-coordinates (Generalized coordinates)
 **Generalized coordinates** of a system with the configuration space $Q$ are the coordinates $q = (q^1, \dots, q^n)$ of a [[smooth-chart|smooth chart]] of $Q$. For a motion in the chart we write $q(t)$, and $q'(t)$ for the generalized velocities. The inverse of the chart is a map $\mathbf{x} = \mathbf{X}(q)$ into $\mathbb{R}^d$, and the vectors $\partial \mathbf{X}/\partial q^i$ form a basis of $T_{\mathbf{x}}Q$.
+:::
+
+::: lean def:lagm-generalized-coordinates
 :::
 
 The last statement holds since $\mathbf{X}$ is the inclusion of $Q$ in a chart. The inclusion is an immersion, and its differential maps the coordinate vectors to $\partial\mathbf{X}/\partial q^i$. @fig:lagm-pendulums shows the coordinates of three pendulums. We measure angles from the lowest position, and the third axis points up:

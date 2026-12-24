@@ -13,6 +13,9 @@ A set $A$ of primes has the **Dirichlet density** $\delta$ if
 $$ \lim_{s \to 1,\ s > 1}\ \frac{\sum_{p \in A}p^{-s}}{\log\frac{1}{s-1}} = \delta . $$
 :::
 
+::: lean def:dzet-density
+:::
+
 The set of all primes has the density $1$, and a finite set has the density $0$. If $A$ and $B$ are disjoint and have densities, then the density of $A \cup B$ is their sum. By @thm:dzet-dirichlet the primes $p \equiv a \pmod m$ with $\gcd(a, m) = 1$ have the Dirichlet density $1/\varphi(m)$.
 
 A5 uses the *natural density*. This is the limit, if it exists, of the share of the primes $p \leq x$ that lie in $A$. The two notions agree in one direction.

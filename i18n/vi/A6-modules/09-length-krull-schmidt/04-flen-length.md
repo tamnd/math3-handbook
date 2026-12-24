@@ -1,7 +1,7 @@
 ---
 title: Độ dài
 source: content/A6-modules/09-length-krull-schmidt/04-flen-length.md
-source_hash: "b276ee3a"
+source_hash: "0efcfd78"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Phần 3 không đúng với $\mathbb{Z}$: phép nhân với $2$ là đơn ánh 
 
 ## Môđun cyclic trên một miền iđêan chính
 
-::: proposition prop:flen-zn-length (Độ dài của $R/(a)$)
+::: proposition prop:flen-zn-length (Độ dài của $R/(a)$) {lean="none: chứng minh cần một dãy hợp thành dựng từ một phân tích thành thừa số nguyên tố, một lập luận dài mà Lean chưa có"}
 Cho $R$ là một miền iđêan chính, và cho $a = p_1 p_2 \cdots p_t$ với các $p_i$ nguyên tố, không nhất thiết khác nhau.
 
 1. $R/(a)$ có độ dài $t$, và các nhân tử hợp thành của nó là các $R/(p_i)$, mỗi cái xuất hiện với số lần bằng số lần nó xuất hiện trong $a$.
@@ -61,7 +61,7 @@ Ví dụ $\ell(\mathbb{Z}/60) = \Omega(2^2 \cdot 3 \cdot 5) = 4$, như trong @ex
 
 Theo phần 3, mọi nhóm abel cấp $n$ đều có cùng độ dài và cùng các nhân tử hợp thành. Vậy độ dài không phân biệt được $\mathbb{Z}/4$ với $\mathbb{Z}/2 \oplus \mathbb{Z}/2$.
 
-::: algorithm alg:flen-length (Độ dài từ một phân tích thành nhân tử)
+::: algorithm alg:flen-length (Độ dài từ một phân tích thành nhân tử) {lean="none: chứng minh rằng phương pháp đúng dựa vào độ dài của một thương của một miền iđêan chính, mà Lean chưa có"}
 Đầu vào: các nhân tử bất biến $d_1, \dots, d_s \geq 1$ của một nhóm abel hữu hạn $G = \bigoplus \mathbb{Z}/d_i$. Đầu ra: $\ell(G)$ và các nhân tử hợp thành.
 
 1. $\ell \gets 0$, và $c(p) \gets 0$ với mỗi số nguyên tố $p$

@@ -14,6 +14,9 @@ We add the vanishing points to the plane itself. Recall from @sec:hax-incidence 
 Let $A$ be an affine plane. A **point at infinity** of $A$ is a class of parallel lines of $A$. The **line at infinity** is the set of all the points at infinity. The extended plane $\bar{A}$ has as points the points of $A$ and the points at infinity. Its lines are the line at infinity and, for each line $\ell$ of $A$, the set $\bar{\ell}$ of the points of $\ell$ together with the class of $\ell$.
 :::
 
+::: lean def:rpp-point-at-infinity
+:::
+
 Two lines $\bar{\ell}$ and $\bar{m}$ that were parallel now meet at their common point at infinity. Two lines that met at a point of $A$ lie in different classes, so they still meet in exactly one point. Each line $\bar{\ell}$ meets the line at infinity at the class of $\ell$. In $\bar{A}$ any two distinct lines meet in exactly one point. We prove this with the axioms in @thm:rpp-affine-completion.
 
 ::: example ex:rpp-slope (The point at infinity of a line)

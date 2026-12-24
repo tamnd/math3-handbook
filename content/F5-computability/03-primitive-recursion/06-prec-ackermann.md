@@ -9,6 +9,9 @@ The **Ackermann-Péter function** $A \colon \mathbb{N}^2 \to \mathbb{N}$ is give
 $$ A(0, n) = n + 1, \qquad A(m + 1, 0) = A(m, 1), \qquad A(m + 1, n + 1) = A(m, A(m + 1, n)). $$ {#eq:prec-ackermann}
 :::
 
+::: lean def:prec-ackermann
+:::
+
 The equations define a function. Order the pairs lexicographically: $(m', n') < (m, n)$ when $m' < m$, or $m' = m$ and $n' < n$. Each equation gives $A(m, n)$ from values at smaller pairs: $(m, 1)$ and $(m, A(m + 1, n))$ are below $(m + 1, \cdot)$, and $(m + 1, n)$ is below $(m + 1, n + 1)$. The lexicographic order on $\mathbb{N}^2$ has no infinite descending chain, so induction along it proves that there is exactly one function that satisfies @eq:prec-ackermann. The recursion is *nested*: the second argument of the outer call is a value of the function.
 
 ## The rows
@@ -86,6 +89,9 @@ The stack of @alg:prec-ackermann on the input $2, 1$, one column for each step $
 2. $A$ is total by its definition. A register program can keep the stack $a_1, \dots, a_k$, with $a_k$ on top, in one register as the number $\operatorname{code}(a_k, \dots, a_1)$ of @prop:prec-coding, top first. Then popping is $\operatorname{hd}$ and $\operatorname{tl}$, pushing $a$ is $z \mapsto \operatorname{cons}(a, z)$, and the test for two numbers is $\operatorname{lh}(z) \ge 2$. These are computable by @prop:prec-coding and @thm:prec-computable. So @alg:prec-ackermann is a macro program with a loop, and @prop:rgm-macro turns it into a register program. By part 1 it computes $A$.
 :::
 
+::: lean prop:prec-ackermann-computable
+:::
+
 The number of passes of the loop of this program is not known in advance, and it grows with $A$. A step raises the largest number on the stack by at most $1$, so the run takes at least $A(m, n) - \max(m, n)$ steps (@exr:prec-compute). Let $N(m, n)$ be the number of steps. By the proof of part 1,
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 So $N(1, n) = 2n + 2$, and the rows $m = 2$ and $m = 3$ begin
@@ -119,6 +125,9 @@ By parts 2 and 4, $A(m, n) \le A(m', n')$ whenever $m \le m'$ and $n \le n'$.
 3. By induction on $n$. For $n = 0$ both sides are $A(m, 1)$. For $n + 1$: by induction $A(m + 1, n) \ge A(m, n + 1) > n + 1$, so $A(m + 1, n) \ge n + 2$. Then $A(m + 1, n + 1) = A(m, A(m + 1, n)) \ge A(m, n + 2)$, by part 2.
 4. $A(m + 1, n) \ge A(m, n + 1) > A(m, n)$, by parts 3 and 2. So $A(m, 0)$ grows strictly with $m$ from $A(0, 0) = 1$, and $A(m, 0) \ge m + 1$.
 5. By the remark after the statement, $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. By part 4, $A(K, n) < A(K + 1, n)$, so by part 2, $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. By part 3, $A(K + 1, n + 1) \le A(K + 2, n)$.
+:::
+
+::: lean prop:prec-ackermann-monotone
 :::
 
 ::: theorem thm:prec-ackermann-dominates (Ackermann-Péter dominates) {lean="none: Mathlib has the bound by the Ackermann-Péter function only for functions of one argument"}
@@ -157,6 +166,9 @@ The function $n \mapsto A(n, n)$ is not primitive recursive, and neither is $A$.
 
 ::: proof
 Suppose that $d(n) = A(n, n)$ is primitive recursive. By @thm:prec-ackermann-dominates there is an $m$ with $d(n) < A(m, n)$ for all $n$. At $n = m$ this says $A(m, m) < A(m, m)$, which is false. If $A$ were primitive recursive, so would be $d = A \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)$. Both are computable by @prop:prec-ackermann-computable.
+:::
+
+::: lean thm:prec-ackermann-not-pr
 :::
 
 So the primitive recursive functions are not all the total computable functions. By @thm:prec-loop, no LOOP program computes $A$, whatever its depth: the program of @alg:prec-ackermann needs a loop whose number of passes is not known when it starts.

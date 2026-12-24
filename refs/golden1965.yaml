@@ -1,0 +1,12 @@
+key: golden1965
+type: article
+authors: [Sidney Golden]
+title: Lower bounds for the Helmholtz function
+journal: Physical Review
+volume: 137
+number: 4B
+year: 1965
+pages: B1127-B1128
+doi: 10.1103/physrev.137.b1127
+open: false
+note: One of the two sources of the inequality tr exp(A + B) <= tr exp(A) exp(B).

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.77pt" height="137.42pt" viewBox="0 0 367.77 137.42">
-<!-- figure t3-anzf-stirling from figs/T3/t3-anzf-stirling.py, function stirling; no label -->
-<metadata id="m3-figure">{"name": "t3-anzf-stirling", "source": "figs/T3/t3-anzf-stirling.py", "function": "stirling", "labels": [], "sha256": "03f87592257d7ff3cf857e9faab118da10e9154ccc4647616e7b80cfddd49073", "alt": "Left: the plane with a shaded sector that leaves out a narrow wedge around the negative real axis, and three rays from 0 in it, to the right, straight up, and to the upper left. Right: three curves for |z| from 0.4 to 6. The solid one is flat, the dashed one falls a little, and the dotted one starts at twice the height and swings. All three approach a thin horizontal line at one twelfth."}</metadata>
+<!-- figure t3-anzf-stirling from figs/T3/t3-anzf-stirling.py, function stirling; fig:anzf-stirling -->
+<metadata id="m3-figure">{"name": "t3-anzf-stirling", "source": "figs/T3/t3-anzf-stirling.py", "function": "stirling", "labels": ["fig:anzf-stirling"], "sha256": "843447431ff6bbfab372d20410083630bb2d42405f63eed27d83ba9c76f69065", "alt": "Bên trái: mặt phẳng với một hình quạt được tô màu, chừa ra một góc hẹp quanh nửa trục thực âm, và ba tia đi từ điểm 0 trong hình quạt: sang phải, thẳng lên trên, và lên phía trên bên trái. Bên phải: ba đường cong với |z| từ 0.4 đến 6. Đường nét liền tăng một chút, đường nét đứt giảm một chút, còn đường chấm chấm bắt đầu ở độ cao gấp đôi rồi dao động. Cả ba tiến tới một đường thẳng nằm ngang mảnh ở độ cao một phần mười hai."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

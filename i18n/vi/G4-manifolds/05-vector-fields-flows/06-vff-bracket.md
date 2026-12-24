@@ -1,7 +1,7 @@
 ---
 title: Móc Lie
 source: content/G4-manifolds/05-vector-fields-flows/06-vff-bracket.md
-source_hash: "f9bb3dd4"
+source_hash: "8552664a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
 
 Toán tử $[X, Y]$ tuyến tính, và nó tuân theo quy tắc tích: khi ta khai triển $X(Y(fg)) - Y(X(fg))$, các số hạng có một đạo hàm trên mỗi thừa số triệt tiêu nhau từng cặp, như @exr:vff-bracket-derivation yêu cầu bạn kiểm tra. Vậy theo @prop:vff-derivation, $[X, Y]$ là một trường vectơ trơn, gọi là **móc Lie của các trường vectơ** $X$ và $Y$. Tại một điểm, $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$.
 
-::: proposition prop:vff-bracket-coordinates (Móc trong tọa độ)
+::: proposition prop:vff-bracket-coordinates (Móc trong tọa độ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trong một bản đồ $(x^i)$ với $X = \sum_j X^j \, \partial/\partial x^j$ và $Y = \sum_j Y^j \, \partial/\partial x^j$,
 $$ [X, Y] = \sum_{i=1}^n \sum_{j=1}^n \Big( X^j \frac{\partial Y^i}{\partial x^j} - Y^j \frac{\partial X^i}{\partial x^j} \Big) \frac{\partial}{\partial x^i} . $$ {#eq:vff-bracket-coordinates}
 Với các trường trên một tập mở của $\mathbb{R}^n$, viết như các ánh xạ vào $\mathbb{R}^n$, công thức này là $[X, Y] = DY \, X - DX \, Y$.
@@ -56,7 +56,7 @@ Với một vi phôi, mục 4 nói rằng $F_*[X, Y] = [F_*X, F_*Y]$. Vậy móc
 
 Với $\mathbf{a} \in \mathbb{R}^3$, đặt $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$, [[cross-product|tích có hướng]] của A1. Nó là trường vận tốc của phép quay quanh trục $\mathbf{a}$, và nó tiếp xúc với $S^2$, vì $\mathbf{x} \cdot (\mathbf{a} \times \mathbf{x}) = 0$. Các trường của @ex:vff-sphere-rotation là $L_x = V_{\mathbf{e}_1} = (0, -z, y)$, $L_y = V_{\mathbf{e}_2} = (z, 0, -x)$ và $L_z = V_{\mathbf{e}_3} = (-y, x, 0)$.
 
-::: proposition prop:vff-rotation-brackets (Móc của các trường quay)
+::: proposition prop:vff-rotation-brackets (Móc của các trường quay) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $\mathbf{a}, \mathbf{b} \in \mathbb{R}^3$, $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ trên $\mathbb{R}^3$ và trên $S^2$. Nói riêng
 $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ {#eq:vff-rotation-brackets}
 :::
@@ -75,7 +75,7 @@ Vậy móc của các trường quay là tích có hướng của các trục c�
 $$ (x_0 + t, \, y_0) , \quad (x_0 + t, \, y_0 + t(x_0 + t)) , \quad (x_0, \, y_0 + t(x_0 + t)) , \quad (x_0, \, y_0 + t(x_0 + t) - tx_0) , $$
 và điểm cuối là $(x_0, y_0 + t^2)$. Độ hở là $t^2 \, \partial/\partial y = t^2 [X, Y]$, như hình (a) của @fig:vff-bracket-gap cho thấy.
 
-::: proposition prop:vff-bracket-gap (Độ hở của bốn dòng)
+::: proposition prop:vff-bracket-gap (Độ hở của bốn dòng) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $X$ và $Y$ là các trường trơn trên $M$ với các dòng $\theta$ và $\psi$, và cho $p \in M$. Với $|t|$ nhỏ, điểm
 $$ c(t) = \psi_{-t} \circ \theta_{-t} \circ \psi_t \circ \theta_t(p) $$
 xác định, và trong một bản đồ tại $p$,
@@ -99,7 +99,7 @@ Vậy móc là sai lệch cấp hai của các dòng. Các số hạng cấp m�
 
 Độ hở cho một cách nhìn thứ hai về móc. Dòng $\theta_{-t}$ mang vectơ $Y$ tại $\theta_t(p)$ trở về điểm $p$. Đạo hàm của kết quả là móc.
 
-::: proposition prop:vff-lie-derivative (Móc như một đạo hàm dọc theo dòng)
+::: proposition prop:vff-lie-derivative (Móc như một đạo hàm dọc theo dòng) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $X$ và $Y$ là các trường trơn trên $M$, cho $\theta$ là dòng của $X$, và cho $p \in M$. Khi đó
 $$ [X, Y]_p = \frac{d}{dt}\Big|_{t = 0} \, d(\theta_{-t})_{\theta_t(p)} \big( Y_{\theta_t(p)} \big) . $$ {#eq:vff-lie-derivative}
 :::
@@ -112,7 +112,7 @@ Các vectơ ở vế phải nằm trong $T_pM$, và trong một bản đồ chú
 
 Móc quyết định hai dòng có giao hoán hay không. Ta phát biểu điều này cho các trường đầy đủ; @exr:vff-commuting-local bỏ giả thiết này ở gần một điểm.
 
-::: theorem thm:vff-commuting-flows (Các dòng giao hoán)
+::: theorem thm:vff-commuting-flows (Các dòng giao hoán) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $X$ và $Y$ là các trường trơn đầy đủ trên $M$ với các dòng $\theta$ và $\psi$. Các điều sau tương đương.
 
 1. $[X, Y] = 0$.

@@ -27,6 +27,9 @@ Let $m(x)$ be the minimal polynomial of $\alpha$ over $K$, of degree $d$, and le
 *Part 3.* Each $\sigma_i(\alpha)$ is a root of the same monic integer polynomial as $\alpha$. Sums and products of such numbers are integral over $\mathbb{Z}$ (A7, @prop:intx-tower). So $\tau(\operatorname{N}_{L/K}(\alpha))$ is integral over $\mathbb{Z}$, and since $\tau$ is injective, so is $\operatorname{N}_{L/K}(\alpha)$, an element of $K$. The same holds for the trace.
 :::
 
+::: lean prop:nrmd-embeddings
+:::
+
 For $K$ of degree $n$ over $\mathbb{Q}$ with embeddings $\sigma_1, \dots, \sigma_n$ this says
 $$ \operatorname{N}(\alpha) = \prod_{i=1}^n \sigma_i(\alpha) , \qquad \operatorname{Tr}(\alpha) = \sum_{i=1}^n \sigma_i(\alpha) , $$ {#eq:nrmd-absolute}
 and *integers of $K$ have norm and trace in $\mathbb{Z}$*, because $\mathcal{O}_K \cap \mathbb{Q} = \mathbb{Z}$.
@@ -54,6 +57,9 @@ Let $\alpha$ be a nonzero element of $\mathcal{O}_K$.
 
 1. The number $\operatorname{N}(\alpha)/\alpha$ is in $\mathcal{O}_K$. So $\alpha$ divides $\operatorname{N}(\alpha)$ in $\mathcal{O}_K$.
 2. $\alpha$ is a unit of $\mathcal{O}_K$ exactly when $\operatorname{N}(\alpha)$ is $1$ or $-1$.
+:::
+
+::: lean prop:nrmd-units
 :::
 
 The proof is @exr:nrmd-units. For $\alpha = 1 + \sqrt 2$ the norm is $-1$, and the inverse is $-(1 - \sqrt 2) = \sqrt 2 - 1$. In $\mathbb{Q}(\sqrt[3]{2})$ with $\theta = \sqrt[3]{2}$, A5, @exr:fext-norm-cubic, gives the norm

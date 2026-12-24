@@ -27,7 +27,7 @@ Choose $v_j \in \Lambda$ with $p(v_j) = v_j'$ for $j \ge 2$. The elements of $\L
 If the basis has the wrong orientation, replace $v_n$ by $-v_n$. Then only $k_n$ and the signs of the $n_{in}$ change. For covolume $1$ the matrix $g$ with these columns is in $SL(n, \mathbb{R})$ and in $\mathfrak{S}$.
 :::
 
-::: corollary cor:mahl-hermite (Hermite's bound)
+::: corollary cor:mahl-hermite (Hermite's bound) {lean="none: the proof needs the reduction to a Siegel set, which this library has not stated yet"}
 Each lattice of covolume $1$ in $\mathbb{R}^n$ has a nonzero vector of length at most $(4/3)^{(n - 1)/4}$.
 :::
 

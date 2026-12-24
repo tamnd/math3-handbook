@@ -1,0 +1,12 @@
+key: erdosszemeredi1978
+type: article
+authors: [P. Erdős, E. Szemerédi]
+title: "Combinatorial properties of systems of sets"
+journal: Journal of Combinatorial Theory, Series A
+volume: 24
+number: 3
+year: 1978
+pages: 308-313
+doi: 10.1016/0097-3165(78)90060-2
+open: false
+note: Asks for the largest families of subsets of an n-set without a sunflower with r petals.

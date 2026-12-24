@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định"
 source: content/C6-signal-processing/01-lti-systems/04-ltis-stability.md
-source_hash: "79ed7eea"
+source_hash: "f8c139a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Tổng tích lũy $y[n] = y[n-1] + x[n]$ có đáp ứng xung là bước nhảy
 Một bộ lọc với đáp ứng xung $h$ là **ổn định đầu vào bị chặn đầu ra bị chặn**, gọi tắt là ổn định, nếu với mọi tín hiệu bị chặn $x$, tích chập $x * h$ tồn tại và bị chặn.
 :::
 
+::: lean def:ltis-stable
+:::
+
 Định nghĩa không đòi hỏi một hằng số dùng chung cho mọi đầu vào, nhưng một hằng số như vậy là hệ quả.
 
 ::: theorem thm:ltis-stability (Tính ổn định)
@@ -28,6 +31,9 @@ Nếu $h \in \ell^1$ thì theo @prop:ltis-convolution-rules[(a)] với $p = \inf
 Ngược lại, cho bộ lọc ổn định. Ta chọn đầu vào làm cho mọi tích trong tổng tại thời điểm $0$ đều dương:
 $$ x[k] = \frac{\overline{h[-k]}}{\lvert h[-k] \rvert} \quad \text{nếu } h[-k] \ne 0, \qquad x[k] = 0 \quad \text{trong trường hợp còn lại}. $$ {#eq:ltis-worst-input}
 Tín hiệu này bị chặn bởi $1$, và $x[k]\, h[-k] = \lvert h[-k] \rvert$. Vì $(x * h)[0]$ tồn tại nên $\sum_k \lvert h[-k] \rvert < \infty$, tức là $h \in \ell^1$. Với $h \ne 0$, chính đầu vào này có $\lVert x \rVert_\infty = 1$ và $(x * h)[0] = \lVert h \rVert_1$. Vậy chuẩn ít nhất là $\lVert h \rVert_1$.
+:::
+
+::: lean thm:ltis-stability
 :::
 
 Xem @fig:ltis-worst-input.

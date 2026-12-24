@@ -74,6 +74,9 @@ $$ \operatorname{Var} \hat G_B(x) = E\big[\operatorname{Var}(\hat G_B(x) \mid \t
 which is the last formula.
 :::
 
+::: lean prop:boot-mc-error
+:::
+
 The first term does not depend on $B$, and the second falls like $\frac1B$. So once $B$ is large compared with $n$, more resamples do not help: the statistical error dominates.
 
 ::: pitfall pit:boot-no-new-data (Resampling makes no new data)

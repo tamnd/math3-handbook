@@ -1,7 +1,7 @@
 ---
 title: Trường đầy đủ
 source: content/G4-manifolds/05-vector-fields-flows/04-vff-complete.md
-source_hash: "f0672e20"
+source_hash: "acd2838b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các trường của $S^1$, $S^2$, $T^2$ và $S^3$ trong @sec:vff-fields là đ�
 
 Giá của một trường $X$ là bao đóng của tập các điểm mà tại đó $X_p \ne 0$.
 
-::: lemma lem:vff-uniform-time (Một thời gian đều)
+::: lemma lem:vff-uniform-time (Một thời gian đều) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $K \subseteq M$ là tập compact. Tồn tại $\varepsilon > 0$ sao cho $(-\varepsilon, \varepsilon) \times K \subseteq \mathcal{D}$.
 :::
 
@@ -26,7 +26,7 @@ Cho $K \subseteq M$ là tập compact. Tồn tại $\varepsilon > 0$ sao cho $(-
 Theo @thm:vff-fundamental-flows, $\mathcal{D}$ mở và chứa $\{0\} \times K$. Vậy mỗi $p \in K$ có một lân cận $(-\varepsilon_p, \varepsilon_p) \times U_p$ nằm trong $\mathcal{D}$. Hữu hạn tập $U_p$ phủ $K$. Lấy $\varepsilon$ là số nhỏ nhất trong các $\varepsilon_p$ của chúng.
 :::
 
-::: theorem thm:vff-compact-complete (Giá compact cho tính đầy đủ)
+::: theorem thm:vff-compact-complete (Giá compact cho tính đầy đủ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một trường vectơ trơn có giá compact là đầy đủ. Nói riêng, mọi trường vectơ trơn trên một đa tạp compact đều đầy đủ.
 :::
 
@@ -38,7 +38,7 @@ Giả sử $J_p = (a, b)$ với $b < \infty$. Lấy $s \in J_p$ với $s > b - \
 
 Chứng minh cho ta nhiều hơn thế. Nếu một đường cong tích phân cực đại có một đầu mút hữu hạn, nó không thể ở lại trong một tập compact gần đầu mút đó.
 
-::: proposition prop:vff-escape (Bổ đề thoát)
+::: proposition prop:vff-escape (Bổ đề thoát) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\gamma \colon J \to M$ là một đường cong tích phân cực đại của một trường trơn $X$, và cho $b = \sup J < \infty$. Khi đó với mỗi tập compact $K \subseteq M$ có một $t_0 \in J$ sao cho $\gamma(t) \notin K$ với $t_0 < t < b$.
 :::
 
@@ -56,7 +56,7 @@ Dòng của một trường đầy đủ là một ánh xạ trơn $\theta \colo
 $$ \theta_0 = \mathrm{id}_M , \qquad \theta_s \circ \theta_t = \theta_{s + t} \quad \text{với mọi } s, t \in \mathbb{R} . $$ {#eq:vff-one-parameter}
 Mỗi $\theta_t$ là một vi phôi của $M$, với ánh xạ ngược $\theta_{-t}$. Một ánh xạ trơn $\theta \colon \mathbb{R} \times M \to M$ có các tính chất @eq:vff-one-parameter là một **nhóm một tham số các vi phôi** của $M$. Vậy $t \mapsto \theta_t$ là một đồng cấu từ nhóm cộng $\mathbb{R}$ vào nhóm các vi phôi của $M$.
 
-::: proposition prop:vff-one-parameter (Nhóm một tham số là dòng)
+::: proposition prop:vff-one-parameter (Nhóm một tham số là dòng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\theta$ là một nhóm một tham số các vi phôi của $M$. Đặt $X_p = \frac{d}{dt}\big|_{t = 0} \theta_t(p)$, vận tốc tại $0$ của đường cong $t \mapsto \theta_t(p)$. Khi đó $X$ là một trường vectơ trơn đầy đủ, và $\theta$ là dòng của nó.
 :::
 

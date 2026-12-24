@@ -6,7 +6,7 @@ title: Products and limits
 
 Let $A$ and $B$ be $G$-modules. In this section $A \otimes B$ is the tensor product over $\mathbb{Z}$, with the action $g(a \otimes b) = ga \otimes gb$. The product of an invariant of $A$ and an invariant of $B$ is an invariant of $A \otimes B$. The **cup product in group cohomology** extends this product to all degrees.
 
-::: definition def:grco-cup (Cup product)
+::: definition def:grco-cup (Cup product) {lean="none: Mathlib has no the cup product on group cohomology"}
 Let $x \in C^p(G, A)$ and $y \in C^q(G, B)$. Their *cup product* $x \cup y \in C^{p+q}(G, A \otimes B)$ is
 $$ (x \cup y)(g_1, \dots, g_{p+q}) = x(g_1, \dots, g_p) \otimes g_1 \cdots g_p \, y(g_{p+1}, \dots, g_{p+q}) . $$ {#eq:grco-cup}
 :::
@@ -15,7 +15,7 @@ The formula is easier to use on the tuples of @eq:grco-bar-homogeneous. Let $X\c
 $$ (X \cup Y)(g_0, \dots, g_{p+q}) = X(g_0, \dots, g_p) \otimes Y(g_p, \dots, g_{p+q}) . $$ {#eq:grco-cup-homogeneous}
 So a path is cut at its corner $g_p$. The first piece goes to $X$, and the second one to $Y$.
 
-::: proposition prop:grco-cup-rules (Rules for the cup product)
+::: proposition prop:grco-cup-rules (Rules for the cup product) {lean="none: the statement uses the cup product on group cohomology, which Mathlib does not have"}
 1. $d(x \cup y) = dx \cup y + (-1)^p x \cup dy$. So there is a bilinear product $H^p(G, A) \times H^q(G, B) \to H^{p+q}(G, A \otimes B)$.
 2. The product is associative, and $1 \in H^0(G, \mathbb{Z})$ is its identity.
 3. Let $0 \to A' \to A \to A'' \to 0$ be exact, and let it stay exact after $\otimes B$. Then $\delta(x \cup y) = \delta(x) \cup y$ for $x \in H^p(G, A'')$. If the sequence stays exact after $B \otimes$, then $\delta(y \cup x) = (-1)^q y \cup \delta(x)$ for $y \in H^q(G, B)$.
@@ -40,7 +40,7 @@ $$ t(Y \otimes X)\tau\Delta = (-1)^{pq}(X \otimes Y)\Delta = (-1)^{pq} X \cup Y 
 
 Let $R$ be a commutative ring on which $G$ acts by automorphisms of the ring. Then the multiplication $R \otimes R \to R$ makes $H^\ast(G, R) = \bigoplus_n H^n(G, R)$ a graded ring, and $yx = (-1)^{pq}xy$ in it.
 
-::: proposition prop:grco-cyclic-ring (The cohomology ring of a cyclic group)
+::: proposition prop:grco-cyclic-ring (The cohomology ring of a cyclic group) {lean="none: the statement uses the cup product on group cohomology, which Mathlib does not have"}
 $H^\ast(C_n, \mathbb{Z}) = \mathbb{Z}[t]/(nt)$ with a generator $t$ of degree $2$. For every $C_n$-module $A$ and $i \geq 1$, $x \mapsto t \cup x$ is an isomorphism $H^i(C_n, A) \to H^{i+2}(C_n, A)$.
 :::
 
@@ -54,13 +54,13 @@ are isomorphisms for $i \geq 1$, and they are onto for $i = 0$. Let $t = \delta\
 
 A *profinite group* is a limit $G = \varprojlim G_i$ of finite groups. It has the topology in which the kernels of the maps $G \to G_i$ and their finite intersections are a base of neighborhoods of $1$. So the open normal subgroups $U$ form such a base, and each $G/U$ is finite. The group is compact, since it is a closed subset of a product of finite sets. Also $G = \varprojlim G/U$: the map from $G$ to this limit is injective, because the intersection of all $U$ is $1$. It is onto, because its image is compact and dense. Two examples are $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ (@fig:grco-profinite) and the Galois group of an infinite Galois extension.
 
-::: definition def:grco-discrete (Discrete module)
+::: definition def:grco-discrete (Discrete module) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $G$ be a profinite group. A **discrete $G$-module** is a $G$-module $A$ in which the stabilizer of each element is open. Let $C^n_c(G, A)$ be the group of the *continuous* functions $G^n \to A$, where $A$ has the discrete topology. The cohomology of the complex $C^\bullet_c(G, A)$ with the differential @eq:grco-cochain is $H^n(G, A)$. The action $G \times A \to A$ is continuous, since the stabilizers are open. So the differential of a continuous function is continuous.
 :::
 
 A module is discrete exactly when $A = \bigcup_U A^U$ over the open normal $U$. For a profinite group the symbol $H^n(G, A)$ always has this meaning. If $G$ is finite, it is the old one.
 
-::: theorem thm:grco-profinite (Cohomology of a profinite group)
+::: theorem thm:grco-profinite (Cohomology of a profinite group) {lean="none: the statement uses the cohomology of profinite groups with discrete modules, which Mathlib does not have"}
 Let $G$ be a profinite group and $A$ a discrete $G$-module.
 
 1. $H^n(G, A) = \varinjlim_U H^n(G/U, A^U)$ over the open normal subgroups $U$, with the maps that compose a cochain with $G/V \to G/U$ for $V \subseteq U$.

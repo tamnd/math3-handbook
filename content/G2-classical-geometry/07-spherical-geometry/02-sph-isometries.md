@@ -8,6 +8,9 @@ A motion of the sphere keeps all distances. In this section we prove that the mo
 An **isometry of the sphere** is a map $f : S^2 \to S^2$ such that $d(f(x), f(y)) = d(x, y)$ for all $x$ and $y$ in $S^2$.
 :::
 
+::: lean def:sph-isometry
+:::
+
 Since $d(x, y) = \arccos \langle x, y \rangle$ and arccos is injective, a map $f$ of the sphere is an isometry exactly when it keeps inner products: $\langle f(x), f(y) \rangle = \langle x, y \rangle$ for all $x$ and $y$.
 
 ## Reflections
@@ -20,6 +23,9 @@ $$\sigma_C(x) = x - 2 \langle x, n \rangle n$$
 from $S^2$ to $S^2$.
 :::
 
+::: lean def:sph-reflection
+:::
+
 The map $\sigma_C$ fixes each point of $C$, and $\sigma_C \circ \sigma_C$ is the identity. It is an orthogonal matrix with the determinant $-1$, so it keeps inner products and is an isometry. For the equator, $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$.
 
 ::: lemma lem:sph-swap (The reflection that swaps two points)
@@ -28,6 +34,9 @@ Let $x \ne y$ be points of $S^2$, and let $C$ be the great circle with the pole 
 
 ::: proof
 We have $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ and $|x - y|^2 = 2 - 2 \langle x, y \rangle$. So $2 \langle x, n \rangle n = 2 (1 - \langle x, y \rangle)(x - y)/|x - y|^2 = x - y$, and $\sigma_C(x) = x - (x - y) = y$. Since $\sigma_C$ is its own inverse, $\sigma_C(y) = x$. For the second claim, $d(z, x) = d(z, y)$ holds exactly when $\langle z, x \rangle = \langle z, y \rangle$, that is, when $\langle z, x - y \rangle = 0$.
+:::
+
+::: lean lem:sph-swap
 :::
 
 ## All isometries

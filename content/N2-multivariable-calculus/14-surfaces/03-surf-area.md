@@ -117,6 +117,9 @@ $$ \lVert \mathbf{c} - \mathbf{q} \rVert = \sqrt{\frac{1}{n^2} + \Big( 1 - \cos\
 The area of the $2mn$ triangles is $2mn \cdot \tfrac{1}{2} \cdot 2\sin(\pi/m)$ times this height, which is the formula.
 :::
 
+::: lean prop:schwarz-lantern
+:::
+
 The factor $2m \sin(\pi/m)$ tends to $2\pi$ as $m \to \infty$. The factor under the root depends on how fast $n$ grows with $m$. By the Taylor series of the cosine, $1 - \cos(\pi/m)$ is close to $\pi^2 / (2m^2)$. So if both $m$ and $n$ tend to $\infty$ and all triangles become small:
 
 1. with $n = m$, the term $n (1 - \cos(\pi/m))$ is close to $\pi^2/(2m)$, which tends to 0, and $A(m, m) \to 2\pi$;

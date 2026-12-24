@@ -1,7 +1,7 @@
 ---
 title: "Các biểu thức cấp"
 source: content/F7-type-theory/10-universes/03-univ-levels.md
-source_hash: "b21a8829"
+source_hash: "dc09eda5"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Một đồ thị các ràng buộc cấp và các kết luận của @alg:univ-
 
 Một khai báo có các biến cấp là một họ các khai báo, mỗi khai báo cho một cách chọn các cấp. Đây là **tính đa hình vũ trụ**. Lean liệt kê các biến của một khai báo sau tên của nó: `List.{u}`, `ULift.{r, s}`. Mỗi lần dùng hằng sẽ chọn các cấp, và Lean tìm chúng bằng phép hợp nhất khi người dùng không viết ra.
 
-::: proposition prop:univ-polymorphism (Các thể hiện của một khai báo đa hình)
+::: proposition prop:univ-polymorphism (Các thể hiện của một khai báo đa hình) {lean="none: Lean không định nghĩa nhân nào có tham số cấp"}
 Giả sử nhân chấp nhận một khai báo `c : A := t` với các biến cấp $u_1, \dots, u_n$. Với mọi biểu thức cấp $l_1, \dots, l_n$, thể hiện với $u_i := l_i$ trong $A$ và trong $t$ cũng được chấp nhận.
 :::
 

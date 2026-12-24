@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpt-legendre.py in Vietnamese.
+alt:
+  t3-anpt-legendre: "Một cây có số 100 ở trên cùng. Mỗi nút có hai nhánh đi xuống: nhánh nét liền giữ nguyên số, và nhánh nét đứt chia số đó cho 7 ở tầng thứ nhất, cho 5 ở tầng thứ hai, cho 3 ở tầng thứ ba và cho 2 ở tầng thứ tư, bỏ phần dư. Mười sáu số ở dưới cùng là 100, 50, 33, 16, 20, 10, 6, 3, 14, 7, 4, 2, 2, 1, 0 và 0. Kèm theo dấu, các số này có tổng là 22."

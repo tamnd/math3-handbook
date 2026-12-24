@@ -22,7 +22,7 @@ Then $X + iY \mapsto X + iY$ is an isomorphism from the [[complexification|compl
 $$ X = \tfrac12 (X - X^*) + i \cdot \tfrac{1}{2i} (X + X^*) , $$ {#eq:gliea-skew-hermitian}
 and both $X - X^*$ and $\frac1i(X + X^*)$ are skew-Hermitian. $\mathfrak{gl}(n, \mathbb{R})$ is another real form of the same algebra.
 
-::: proposition prop:gliea-two-real-forms (Two real forms of $\mathfrak{sl}(2, \mathbb{C})$)
+::: proposition prop:gliea-two-real-forms (Two real forms of $\mathfrak{sl}(2, \mathbb{C})$) {lean="none: this library has the definition of a real form, but not this result"}
 $\mathfrak{su}(2)$ and $\mathfrak{sl}(2, \mathbb{R})$ are real forms of $\mathfrak{sl}(2, \mathbb{C})$, and they are not isomorphic. Their Killing forms have the signatures $(0, 3)$ and $(2, 1)$.
 :::
 
@@ -40,7 +40,7 @@ Level sets of the Killing form in the coordinates $x, y, z$ of the proof. (a) $\
 
 @exr:gliea-sl2-real-forms shows that there are no others up to isomorphism. The groups differ in the same way: $SU(2)$ is compact and $SL(2, \mathbb{R})$ is not. A compact real form will be the main tool of Chapter 10.
 
-::: proposition prop:gliea-compact-complex (Compact complex groups are abelian)
+::: proposition prop:gliea-compact-complex (Compact complex groups are abelian) {lean="none: the proof needs the adjoint representation of a Lie group, which Mathlib does not have"}
 A connected compact complex Lie group is abelian.
 :::
 

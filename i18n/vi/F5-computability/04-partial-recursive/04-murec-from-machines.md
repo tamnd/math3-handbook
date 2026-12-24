@@ -1,7 +1,7 @@
 ---
 title: "Các máy đều đệ quy"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "6a37505f"
+source_hash: "7388f879"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,6 +159,9 @@ Mọi hàm đệ quy bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{
 
 ::: proof
 Theo @thm:murec-recursive-computable, $f = \varphi^{(k)}_e$ với một $e$ nào đó. Theo @thm:murec-normal-form, $f(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$. Lấy $g(x, s) = \overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ và $u = U$; cả hai đều đệ quy nguyên thủy, và các hạng thức của chúng không có $\operatorname{Mu}$. Nếu $f$ toàn phần thì lần chạy dừng trên mọi $x$ và phép tìm kiếm dừng.
+:::
+
+::: lean prop:murec-one-mu
 :::
 
 Một hạng thức có thể dùng nhiều phép tìm kiếm, lồng vào nhau và lồng trong các phép đệ quy. @prop:murec-one-mu nói rằng tất cả chúng có thể được đổi thành một phép tìm kiếm ở ngoài cùng, với cái giá là dịch hạng thức thành một chương trình và tìm kiếm lần chạy.

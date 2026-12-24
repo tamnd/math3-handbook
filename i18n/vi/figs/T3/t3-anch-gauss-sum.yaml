@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anch-gauss-sum.py in Vietnamese.
+alt:
+  t3-anch-gauss-sum: "Một đường đi gồm mười hai mũi tên có độ dài bằng nhau, bắt đầu tại tâm của một nửa đường tròn nét đứt. Các mũi tên được đánh số từ 1 đến 12. Đường đi hướng về bên trái, tự cắt một lần và kết thúc tại một điểm trên đường tròn. Một đoạn thẳng mảnh nối tâm với điểm này."

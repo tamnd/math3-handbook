@@ -1,7 +1,7 @@
 ---
 title: Tâm và độ phân tán
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: "19edff8b"
+source_hash: "285a70fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Viết $x_i - c = (x_i - \bar{x}) + (\bar{x} - c)$ và khai triển bình phươ
 
 ::: proof
 Mỗi số hạng $\lvert x_i - c \rvert$ là một hàm liên tục của $c$ với hệ số góc $-1$ khi $c < x_i$ và $+1$ khi $c > x_i$. Vậy $g$ liên tục và tuyến tính từng khúc. Tại một điểm $c$ không phải là một giá trị dữ liệu, hệ số góc của nó là $L(c) - R(c)$, trong đó $L(c)$ là số giá trị nằm dưới $c$ và $R(c) = n - L(c)$ là số giá trị nằm trên $c$. Hệ số góc âm khi có ít hơn $\frac{n}{2}$ giá trị nằm dưới $c$, và dương khi có nhiều hơn $\frac{n}{2}$ giá trị như vậy. Với $n$ lẻ, hệ số góc đổi dấu tại $x_{((n+1)/2)}$, nên $g$ giảm cho đến điểm này và tăng sau nó. Với $n$ chẵn, hệ số góc bằng 0 giữa $x_{(n/2)}$ và $x_{(n/2+1)}$, nên $g$ không đổi ở đó. Nó giảm trước khoảng này và tăng sau khoảng này.
+:::
+
+::: lean prop:desc-median-minimizes
 :::
 
 @fig:desc-mean-median biểu diễn hai hàm này cho dữ liệu giấc ngủ. Tổng bình phương là một parabol có đỉnh tại $\bar{x} = 1.58$. Tổng các giá trị tuyệt đối là một đường gấp khúc có giá trị nhỏ nhất trên $[1.3, 1.3]$, tức là điểm duy nhất 1.3, vì hai giá trị ở giữa bằng nhau.

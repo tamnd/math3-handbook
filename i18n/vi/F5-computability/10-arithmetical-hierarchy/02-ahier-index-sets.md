@@ -1,7 +1,7 @@
 ---
 title: "Các tập chỉ số trong phân cấp"
 source: content/F5-computability/10-arithmetical-hierarchy/02-ahier-index-sets.md
-source_hash: "dbd3b634"
+source_hash: "3a163251"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chương 8 đã chỉ ra rằng $\mathrm{Tot}$, $\overline{\mathrm{Tot}}$ và $\
 
 ::: definition def:ahier-complete (Tập đầy đủ)
 Cho $\Gamma$ là $\Sigma_n$ hoặc $\Pi_n$. Một tập $A$ thuộc $\Gamma$ là **$\Gamma$-đầy đủ** nếu $B \le_m A$ với mọi $B$ thuộc $\Gamma$.
+:::
+
+::: lean def:ahier-complete
 :::
 
 Theo @exr:rice-k-complete, $K$ là $\Sigma_1$-đầy đủ, nên $\overline{K}$ là $\Pi_1$-đầy đủ. Với $\mathrm{Cof} = \{ e : W_e \text{ is cofinite} \}$,

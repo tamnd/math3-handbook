@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm hạn chế"
 source: content/G12-lie-groups/11-noncompact-groups/04-ncss-restricted.md
-source_hash: "1c47b638"
+source_hash: "08b8b35b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $\mathfrak{a}$ là một không gian con abel tối đại của $\mathfrak{
 Ở đây $\mathfrak{a}$ là không gian các ma trận đường chéo $H = \operatorname{diag}(t_1, \dots, t_n)$ có vết $0$. Vì $[H, E_{ij}] = (t_i - t_j)E_{ij}$, các nghiệm hạn chế là $t_i - t_j$ với $i \ne j$, tất cả đều có bội $1$. Chúng tạo thành hệ $A_{n - 1}$. Với $SL(n, \mathbb{C})$, không gian $\mathfrak{a}$ vẫn như vậy, nhưng $E_{ij}$ và $iE_{ij}$ sinh ra $\mathfrak{g}_\alpha$ trên $\mathbb{R}$, nên $m_\alpha = 2$.
 :::
 
-::: lemma lem:ncss-root-spaces (Phân tích thành các không gian nghiệm)
+::: lemma lem:ncss-root-spaces (Phân tích thành các không gian nghiệm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. $\mathfrak{g} = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha$, một tổng trực giao đối với $\kappa_\theta$, và $\Phi$ hữu hạn và sinh ra $\mathfrak{a}^*$.
 2. $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] \subseteq \mathfrak{g}_{\alpha + \beta}$ và $\theta\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$.
 3. $\mathfrak{g}_0 = \mathfrak{m} \oplus \mathfrak{a}$, trong đó $\mathfrak{m} = \{U \in \mathfrak{k} : [U, \mathfrak{a}] = 0\}$.
@@ -37,7 +37,7 @@ Cho $\mathfrak{a}$ là một không gian con abel tối đại của $\mathfrak{
 
 Một ma trận đối xứng có thể được chéo hóa bằng một phép quay. Ta tìm một phép quay như vậy bằng một giá trị cực đại. Phần tử cố định $Z$ trong bổ đề sẽ giúp ta về sau.
 
-::: lemma lem:ncss-maximum (Đưa một không gian đến một không gian khác)
+::: lemma lem:ncss-maximum (Đưa một không gian đến một không gian khác) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $\mathfrak{a}$ và $\mathfrak{b}$ là các không gian con abel tối đại của $\mathfrak{p}$, và cho $Z \in \mathfrak{a} \cap \mathfrak{b}$. Có một $k \in K$ với $\operatorname{Ad}(k)Z = Z$ và $\operatorname{Ad}(k)\mathfrak{b} = \mathfrak{a}$.
 :::
 
@@ -45,7 +45,7 @@ Cho $\mathfrak{a}$ và $\mathfrak{b}$ là các không gian con abel tối đại
 Cho $H \in \mathfrak{a}$ và $B \in \mathfrak{b}$ chính quy. Nhóm $L = \{l \in \operatorname{Ad}(K) : lZ = Z\}$ compact, vì $\operatorname{Ad}(K) = K_1$ compact. Cho $l$ là một điểm mà tại đó $l \mapsto \kappa(lB, H)$ đạt giá trị cực đại trên $L$, và $Y = lB \in \mathfrak{p}$. Với $U \in \mathfrak{k}$ có $[U, Z] = 0$, đạo hàm của $\kappa(e^{t\operatorname{ad} U}Y, H)$ tại $t = 0$ là $\kappa([U, Y], H) = \kappa(U, [Y, H]) = 0$. Bây giờ $[Y, H]$ nằm trong $\mathfrak{k}$. Nó giao hoán với $Z$, vì $Y$ và $H$ giao hoán với $Z$. Vậy ta có thể lấy $U = [Y, H]$, và $U = 0$ vì $\kappa$ xác định âm trên $\mathfrak{k}$. Theo @lem:ncss-root-spaces, $Y \in \mathfrak{a}$. Các phần tử của $\mathfrak{p}$ giao hoán với $Y$ là các phần tử của $l\mathfrak{b}$, nên $\mathfrak{a} \subseteq l\mathfrak{b}$. Vì $\mathfrak{a}$ tối đại, $\mathfrak{a} = l\mathfrak{b}$.
 :::
 
-::: theorem thm:ncss-a-conjugate (Các không gian con abel tối đại liên hợp với nhau)
+::: theorem thm:ncss-a-conjugate (Các không gian con abel tối đại liên hợp với nhau) {lean="none: chứng minh cần biểu diễn phụ hợp của một nhóm Lie, mà Mathlib không có"}
 1. Nếu $\mathfrak{a}$ và $\mathfrak{b}$ là các không gian con abel tối đại của $\mathfrak{p}$ thì $\mathfrak{a} = \operatorname{Ad}(k)\mathfrak{b}$ với một $k \in K$ nào đó.
 2. Với mỗi $X \in \mathfrak{p}$ có một $k \in K$ với $\operatorname{Ad}(k)X \in \mathfrak{a}$.
 :::
@@ -64,7 +64,7 @@ Nó chỉ phụ thuộc vào $\mathfrak{g}$, theo @thm:ncss-a-conjugate và @thm
 
 Dạng $\kappa$ là một tích vô hướng trên $\mathfrak{a}$. Với $\alpha \in \mathfrak{a}^*$, cho $H_\alpha \in \mathfrak{a}$ là vectơ có $\kappa(H, H_\alpha) = \alpha(H)$, và cho $(\alpha, \beta) = \kappa(H_\alpha, H_\beta)$. Phép phản xạ $s_\alpha$ là $s_\alpha(H) = H - \alpha(H)\frac{2H_\alpha}{(\alpha, \alpha)}$ trên $\mathfrak{a}$, và nó tác động trên $\mathfrak{a}^*$ theo cùng một cách. Cho $W$ là nhóm được sinh bởi các $s_\alpha$ với $\alpha \in \Phi$. Cho $N_K(\mathfrak{a})$ là nhóm các $k \in K$ mà $\operatorname{Ad}(k)$ giữ không gian $\mathfrak{a}$, và cho $Z_K(\mathfrak{a})$ là nhóm các $k \in K$ mà $\operatorname{Ad}(k)$ cố định mỗi điểm của $\mathfrak{a}$.
 
-::: theorem thm:ncss-restricted-system (Hệ nghiệm hạn chế)
+::: theorem thm:ncss-restricted-system (Hệ nghiệm hạn chế) {lean="none: Mathlib có hệ nghiệm, nhưng không có hệ nghiệm hạn chế của một đại số Lie thực nửa đơn"}
 Cho $\mathfrak{a} \ne 0$.
 
 1. Với $\alpha, \beta \in \Phi$, số $2(\beta, \alpha)/(\alpha, \alpha)$ là một số nguyên, $s_\alpha\Phi = \Phi$, và $m_{s_\alpha\beta} = m_\beta$. Nếu $c\alpha \in \Phi$ với một số $c$ thì $c \in \{\pm\frac12, \pm1, \pm2\}$.
@@ -86,7 +86,7 @@ Cho $\mathfrak{a} \ne 0$.
 *Xuyến.* Không gian $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$ là một đại số Lie thực trong $\mathfrak{g}_{\mathbb{C}}$, và $\kappa$ xác định âm trên nó. Cho $U$ là thành phần đơn vị của $\operatorname{Aut}(\mathfrak{u})$. Nó là một nhóm con đóng của một nhóm trực giao, nên nó compact, và đại số Lie của nó là $\operatorname{ad}\mathfrak{u}$. Nhóm liên thông $\operatorname{Ad}(K)$ tác động trên $\mathfrak{g}_{\mathbb{C}}$ và giữ $\mathfrak{u}$, nên nó tác động trên $\mathfrak{u}$ bởi các phần tử của $U$. Bao đóng $S$ của nhóm $\{e^{t\operatorname{ad} iH_0}\}$ trong $U$ là một xuyến, và $\operatorname{Ad}(k)$ giao hoán với nó. Theo @thm:mtor-centralizer, tâm hóa tử $Z_U(S)$ liên thông. Đại số Lie của nó là $\operatorname{ad}$ của không gian mọi $X \in \mathfrak{u}$ có $[H_0, X] = 0$. Vì $H_0$ chính quy, không gian này là $\mathfrak{m} \oplus i\mathfrak{a}$, và nó giao hoán với $\mathfrak{a}$. Vậy mỗi phần tử của $Z_U(S)$ cố định mỗi điểm của $i\mathfrak{a}$. Nói riêng, $w = 1$.
 :::
 
-::: corollary cor:ncss-orbits (Các quỹ đạo trong $\mathfrak{a}$)
+::: corollary cor:ncss-orbits (Các quỹ đạo trong $\mathfrak{a}$) {lean="none: phát biểu dùng biểu diễn phụ hợp của một nhóm Lie, mà Mathlib không có"}
 Nếu $H, H' \in \mathfrak{a}$ và $H' = \operatorname{Ad}(k)H$ với $k \in K$ thì $H' = wH$ với một $w \in W$ nào đó.
 :::
 

@@ -17,16 +17,25 @@ Let $f$, $g$, $f_1, \dots, f_l$ be partial functions of the right numbers of arg
 Part 1 is the meaning of $\simeq$ for a composite. For part 2, induction on $y$: $h(x, 0) \simeq f(x)$ is defined when $f(x)$ is, and $h(x, y + 1)$ is defined when $h(x, y)$ is and $g$ is defined at $(x, y, h(x, y))$. Part 3 is @def:murec-minimization.
 :::
 
+::: lean prop:murec-composition-partial
+:::
+
 In part 1 the composite is undefined when some $f_i(x)$ is undefined, even when $g$ does not use that argument: $\operatorname{zero}(f(x))$ is undefined where $f$ is. This is the rule a program follows. It computes every argument before it calls $g$, as the macro of @prop:rgm-macro does.
 
 ::: definition def:murec-partial-recursive (Partial recursive function)
 The **partial recursive functions** are the partial functions $\mathbb{N}^k \rightharpoonup \mathbb{N}$, for $k \ge 1$, in the smallest class that contains the initial functions $\operatorname{zero}$, $\operatorname{succ}$ and $\operatorname{proj}^k_i$ of @def:prec-initial and is closed under composition, primitive recursion and minimization. The domains are those of @prop:murec-composition-partial.
 :::
 
+::: lean def:murec-partial-recursive
+:::
+
 As in Chapter 3, a function is partial recursive exactly when some term denotes it. The terms are those of Chapter 3 with one more rule, $\operatorname{Mu}(f)$, for $\mu y \, [\, f(x, y) = 0 \,]$, where $f$ has $k + 1 \ge 2$ arguments. We do not need the constant recursion $\operatorname{Rec}(a, g)$ of Chapter 3. Since $\operatorname{zero}$ and the projections take at least one argument, a recursion in one argument can carry a dummy first argument, as the term for $\operatorname{pred}$ in the package `mu` does.
 
 ::: definition def:murec-total-recursive (Total recursive function)
 A **total recursive function** is a partial recursive function that is total. A predicate is *recursive* when its indicator function is total recursive.
+:::
+
+::: lean def:murec-total-recursive
 :::
 
 Many books say *recursive function* for total recursive function, and *recursive set* for a set with a recursive indicator function. Every primitive recursive function is total recursive, since the rules of Chapter 3 are among the rules here. The Ackermann-Péter function is total recursive by the search at the end of @sec:murec-minimization, and not primitive recursive. So the total recursive functions are a larger class.
@@ -43,6 +52,9 @@ Let $f \colon \mathbb{N} \to \mathbb{N}$ be total recursive and strictly increas
 ::: proof
 1. The function $(y, x) \mapsto |f(x) - y|$ is total recursive, and $f^{-1}$ is its minimization. A strictly increasing $f$ is one-to-one, so $f^{-1}(y)$ is the unique $x$ with $f(x) = y$ when there is one, and undefined otherwise.
 2. A strictly increasing $f$ satisfies $f(x) \ge x$, by induction on $x$. So $f(x) \ge y$ for $x = y$, and the search $g(y) = \mu x \, [\, f(x) \ge y \,]$ stops at some $x \le y$. Then $y$ is in the range of $f$ exactly when $f(g(y)) = y$, since $f(x) < y$ for $x < g(y)$ and $f(x) > f(g(y))$ for $x > g(y)$. The search is bounded by $y$, so for a primitive recursive $f$ it is the bounded minimization of @def:prec-bounded-minimization, and the test is primitive recursive.
+:::
+
+::: lean prop:murec-inverse
 :::
 
 For $f(x) = x^2$ this gives the exact square root on the squares. For $f(n) = p_n$, the $n$-th prime of @prop:prec-nth-prime, it gives the index of a prime, $\mu n \, [\, p_n = y \,]$, defined on the primes.

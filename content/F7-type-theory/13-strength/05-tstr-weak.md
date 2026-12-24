@@ -20,7 +20,7 @@ Equality of sets is defined by recursion on both trees. Two sets $\mathrm{sup}\,
 Sets as well-founded trees in Aczel's interpretation. The empty set is $\mathrm{sup}\,\bot\,f$, a root with no branches. The set $\{\emptyset\}$ has one branch, indexed by the unit type, to the empty set. The set $\{\emptyset, \{\emptyset\}\}$ has two branches, indexed by `Bool`. The order of the branches does not matter, and a repeated branch gives an equal set.
 :::
 
-::: theorem thm:tstr-aczel (Aczel's interpretation)
+::: theorem thm:tstr-aczel (Aczel's interpretation) {lean="none: the constructive set theory CZF and its interpretation in type theory are not defined in Lean"}
 With the equality and the membership above, every axiom of the constructive set theory CZF holds in $V$. So CZF is consistent relative to Martin-Löf type theory with one universe and W-types.
 :::
 

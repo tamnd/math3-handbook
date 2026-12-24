@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên bên trong một quỹ đạo Brown"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "90555da4"
+source_hash: "c7ca3631"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
     }
 }
 ```
+:::
+
+::: lean alg:dnsk-embed
 :::
 
 Trong $20000$ lần chạy với bước thời gian $0.01$ và hạt giống $3$, các giá trị $-1, 0, 2$ xuất hiện với các tỉ lệ 0.4013, 0.4009 và 0.1977, và trung bình của $\tau$ là 1.199. Chương trình lấy điểm cuối của bước thời gian làm $\tau$, tức là muộn hơn một chút.

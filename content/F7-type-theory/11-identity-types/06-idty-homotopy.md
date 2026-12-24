@@ -55,7 +55,7 @@ The univalence axiom. On the left the type of the paths from $A$ to $B$ in the u
 
 Univalence decides the question of function extensionality from Section 11.5.
 
-::: theorem thm:idty-ua-funext (Univalence implies function extensionality)
+::: theorem thm:idty-ua-funext (Univalence implies function extensionality) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
 In Martin-Löf type theory with Π-types, Σ-types, identity types and a universe $\mathrm{Type}$ that satisfies the univalence axiom, function extensionality holds for all functions $f, g : \Pi x{:}A.\,B\,x$ with $A : \mathrm{Type}$ and $B : A \to \mathrm{Type}$. The proof is due to Voevodsky [@hottbook2013, Section 4.9].
 :::
 

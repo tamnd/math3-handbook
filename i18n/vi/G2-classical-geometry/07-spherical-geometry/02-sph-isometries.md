@@ -1,7 +1,7 @@
 ---
 title: Các phép đẳng cự của mặt cầu
 source: content/G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md
-source_hash: "772c767a"
+source_hash: "9e1416e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một chuyển động của mặt cầu giữ nguyên mọi khoảng cách. Tro
 
 ::: definition def:sph-isometry (Phép đẳng cự của mặt cầu)
 Một **phép đẳng cự của mặt cầu** là một ánh xạ $f : S^2 \to S^2$ sao cho $d(f(x), f(y)) = d(x, y)$ với mọi $x$ và $y$ trong $S^2$.
+:::
+
+::: lean def:sph-isometry
 :::
 
 Vì $d(x, y) = \arccos \langle x, y \rangle$ và arccos là đơn ánh, một ánh xạ $f$ của mặt cầu là một phép đẳng cự đúng khi nó giữ nguyên tích trong: $\langle f(x), f(y) \rangle = \langle x, y \rangle$ với mọi $x$ và $y$.
@@ -24,6 +27,9 @@ $$\sigma_C(x) = x - 2 \langle x, n \rangle n$$
 từ $S^2$ vào $S^2$.
 :::
 
+::: lean def:sph-reflection
+:::
+
 Ánh xạ $\sigma_C$ giữ cố định mỗi điểm của $C$, và $\sigma_C \circ \sigma_C$ là ánh xạ đồng nhất. Nó là một ma trận trực giao có định thức $-1$, nên nó giữ nguyên tích trong và là một phép đẳng cự. Với xích đạo, $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$.
 
 ::: lemma lem:sph-swap (Phép đối xứng hoán đổi hai điểm)
@@ -32,6 +38,9 @@ Cho $x \ne y$ là các điểm của $S^2$, và cho $C$ là đường tròn lớ
 
 ::: proof
 Ta có $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ và $|x - y|^2 = 2 - 2 \langle x, y \rangle$. Vậy $2 \langle x, n \rangle n = 2 (1 - \langle x, y \rangle)(x - y)/|x - y|^2 = x - y$, và $\sigma_C(x) = x - (x - y) = y$. Vì $\sigma_C$ là nghịch đảo của chính nó, $\sigma_C(y) = x$. Với khẳng định thứ hai, $d(z, x) = d(z, y)$ đúng khi và chỉ khi $\langle z, x \rangle = \langle z, y \rangle$, tức là khi $\langle z, x - y \rangle = 0$.
+:::
+
+::: lean lem:sph-swap
 :::
 
 ## Mọi phép đẳng cự

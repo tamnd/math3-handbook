@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ giữa các môđun của ma trận
 source: content/A6-modules/06-hom-adjunction/06-hadj-commuting.md
-source_hash: "1271e20a"
+source_hash: "ae195180"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $k$ là một trường, $A$ là một ma trận cỡ $n \times n$ và $B$ l
 $$ \operatorname{Hom}_{k[x]}(V_A, V_B) = \{ X \in k^{m \times n} : XA = BX \} . $$
 Với $B = A$, đây là vành các ma trận giao hoán với $A$, tức vành tự đồng cấu của $V_A$ (@def:lmod-endomorphism-ring). Chương 1 tìm nó bằng cách giải các phương trình tuyến tính (@alg:lmod-commutant). Định lý cấu trúc cho số chiều của nó mà không cần giải.
 
-::: theorem thm:hadj-commuting-dimension (Các ma trận với $XA = BX$)
+::: theorem thm:hadj-commuting-dimension (Các ma trận với $XA = BX$) {lean="none: chứng minh cần dạng chính tắc hữu tỉ và số chiều của Hom giữa các môđun cyclic trên một vành đa thức, mà Mathlib không có"}
 Giả sử $A$ có các nhân tử bất biến $d_1 \mid \dots \mid d_s$ và $B$ có các nhân tử bất biến $e_1 \mid \dots \mid e_t$. Khi đó
 $$ \dim_k \{ X \in k^{m \times n} : XA = BX \} = \sum_{i=1}^{s} \sum_{j=1}^{t} \deg \gcd(d_i, e_j) . $$
 :::
@@ -51,7 +51,7 @@ Với một ma trận lũy linh có các khối Jordan cỡ $p_1 \geq \dots \geq
 
 Ví dụ, cho $A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ và $B = \operatorname{diag}(1, 2)$. Khi đó $d_1 = (x - 1)^2$, $e_1 = (x - 1)(x - 2)$ và ước chung lớn nhất là $x - 1$. Vậy các nghiệm của $XA = BX$ tạo thành một đường thẳng, sinh bởi $X = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$, và $XA - BX = C$ vô nghiệm với một số $C$.
 
-::: algorithm alg:hadj-commutant-dimension (Số chiều của không gian các $X$ với $XA = BX$)
+::: algorithm alg:hadj-commutant-dimension (Số chiều của không gian các $X$ với $XA = BX$) {lean="none: chứng minh rằng phương pháp đúng dựa vào công thức số chiều cho các ma trận X với XA = BX, mà Lean chưa có"}
 Đầu vào: một ma trận $A$ cỡ $n \times n$ và một ma trận $B$ cỡ $m \times m$ trên $\mathbb{Q}$. Đầu ra: $\dim \{X : XA = BX\}$, tính theo hai cách.
 
 1. dựng hệ $mn \times mn$ theo các phần tử của $X$: $(XA - BX)_{ij} = \sum_l X_{il} A_{lj} - \sum_l B_{il} X_{lj}$

@@ -1,7 +1,7 @@
 ---
 title: Vành ma trận trên vành chia
 source: content/A6-modules/11-artin-wedderburn/01-artw-matrix-rings.md
-source_hash: "daa208fc"
+source_hash: "d1533e1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ba đường thẳng qua $0$ trong $\mathbb{F}_2^2$, và ba iđêan trái của 
 
 Lý do là phép nhân trái tác động lên các hàng. Hàng $i$ của $BA$ là $\sum_k b_{ik} \cdot (\text{hàng } k \text{ của } A)$, một tổ hợp của các hàng của $A$ với các hệ số ở bên trái. Điều tương tự đúng trên mỗi vành chia $D$. Viết $D^{1 \times n}$ cho không gian hàng, một không gian vectơ trái trên $D$, và cho $E_{ij}$ là các ma trận đơn vị cơ sở.
 
-::: proposition prop:artw-left-ideals (Iđêan trái và không gian con)
+::: proposition prop:artw-left-ideals (Iđêan trái và không gian con) {lean="none: song ánh với các không gian con cần một lập luận theo từng hàng với các ma trận đơn vị cơ sở, một lập luận dài mà Lean chưa có"}
 Cho $D$ là một vành chia và $n \geq 1$. Với một không gian con trái $W$ của $D^{1 \times n}$, cho $L_W$ là tập các ma trận trong $M_n(D)$ có mọi hàng nằm trong $W$. Khi đó $W \mapsto L_W$ là một song ánh từ các không gian con trái của $D^{1 \times n}$ lên các iđêan trái của $M_n(D)$, và nó bảo toàn quan hệ bao hàm.
 :::
 

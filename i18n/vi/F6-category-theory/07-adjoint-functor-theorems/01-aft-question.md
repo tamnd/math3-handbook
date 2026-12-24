@@ -1,7 +1,7 @@
 ---
 title: Khi nào liên hợp trái tồn tại?
 source: content/F6-category-theory/07-adjoint-functor-theorems/01-aft-question.md
-source_hash: "c5848251"
+source_hash: "606042d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Phạm trù $\mathsf{CBA}$ là đầy đủ, và $U$ bảo toàn giới hạn. T
 
 Một đại số con đầy đủ của $A$ là một tập con đóng với phép lấy phần bù và với mọi cận trên nhỏ nhất và cận dưới lớn nhất trong $A$. Giao của các đại số con đầy đủ là một đại số con đầy đủ, nên mỗi tập con $T$ của $A$ nằm trong một đại số con đầy đủ nhỏ nhất, đại số con đầy đủ sinh bởi $T$. Định lý sau được Gaifman và Hales chứng minh độc lập vào năm 1964 [@gaifman1964; @hales1964]. Chứng minh của nó dài, và ta không trình bày.
 
-::: theorem thm:aft-gaifman-hales (Gaifman và Hales)
+::: theorem thm:aft-gaifman-hales (Gaifman và Hales) {lean="none: Mathlib không có đại số Boole đầy đủ tự do và không có định lý Gaifman và Hales"}
 Với mỗi bản số $\kappa$, có một đại số Boole đầy đủ $B$ có nhiều hơn $\kappa$ phần tử và được sinh, như một đại số Boole đầy đủ, bởi một tập đếm được.
 :::
 

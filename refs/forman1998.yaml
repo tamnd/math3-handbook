@@ -1,0 +1,12 @@
+key: forman1998
+type: article
+authors: [Robin Forman]
+title: Morse theory for cell complexes
+journal: Advances in Mathematics
+volume: 134
+number: 1
+year: 1998
+pages: 90-145
+doi: 10.1006/aima.1997.1650
+open: false
+note: Founds discrete Morse theory for finite CW complexes, with discrete gradients, critical cells and the complex of critical cells.

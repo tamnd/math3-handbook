@@ -1,7 +1,7 @@
 ---
 title: "Một dãy khớp ngắn là một nón"
 source: content/A10-homological-algebra/02-long-exact-sequences/05-lexh-ses-cone.md
-source_hash: "e31a8f17"
+source_hash: "76ffcf68"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ là một dãy khớp ng
 $$ \varphi\colon \operatorname{cone}(f) \to C, \qquad \varphi(a, b) = gb . $$ {#eq:lexh-phi}
 Cấu xạ này giao hoán với các vi phân, vì $g(fa + db) = dgb$.
 
-::: proposition prop:lexh-ses-cone (Nón và thương)
+::: proposition prop:lexh-ses-cone (Nón và thương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với một dãy khớp ngắn các phức trong một phạm trù abel, $\varphi\colon \operatorname{cone}(f) \to C$ là một tựa đẳng cấu.
 :::
 
@@ -26,7 +26,7 @@ Với $n\colon C \to C$, đây là khẳng định của @ex:lexh-cones rằng $
 
 Bây giờ $H^i(C)$ có hai cấu xạ đến $H^{i+1}(A)$: cấu xạ nối $\delta$, và $H^i(\pi) H^i(\varphi)^{-1}$ đi qua nón. Chúng không bằng nhau.
 
-::: proposition prop:lexh-triangle-sign (Dấu của tam giác)
+::: proposition prop:lexh-triangle-sign (Dấu của tam giác) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với một dãy khớp ngắn các phức trong một phạm trù abel,
 $$ \delta \circ H^i(\varphi) = -H^i(\pi) . $$ {#eq:lexh-sign}
 Vậy hợp thành $H^i(C) \cong H^i(\operatorname{cone}(f)) \to H^{i+1}(A)$ là $-\delta$.
@@ -46,14 +46,14 @@ Cuốn sách này giữ $\pi$ và đặt dấu vào phép so sánh. @exr:lexh-ne
 
 Khi nào $\varphi$ là một tương đương đồng luân? Trong @ex:chcx-no-inverse thì không: với dãy $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ ở bậc $0$, cấu xạ $\varphi$ là tựa đẳng cấu $P \to \mathbb{Z}/2$, và nó không có nghịch đảo trong $\mathsf{K}(\mathsf{Ab})$.
 
-::: definition def:lexh-split (Dãy chẻ ra theo từng bậc)
+::: definition def:lexh-split (Dãy chẻ ra theo từng bậc) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một **dãy chẻ ra theo từng bậc** trong một phạm trù cộng tính gồm các cấu xạ phức $A \xrightarrow{f} B \xrightarrow{g} C$ và các cấu xạ $s^i\colon C^i \to B^i$ và $r^i\colon B^i \to A^i$ với mọi $i$, với
 $$ rf = 1, \qquad gs = 1, \qquad gf = 0, \qquad rs = 0, \qquad fr + sg = 1 . $$ {#eq:lexh-split}
 :::
 
 Vậy mỗi $B^i$ là song tích $A^i \oplus C^i$, nhưng $s$ và $r$ không nhất thiết giao hoán với các vi phân. Một dãy khớp ngắn các phức trong một phạm trù abel thuộc loại này khi mỗi $g^i$ có một lát cắt $s^i$. Khi đó $r^i$ được xác định bởi $fr = 1 - sg$. Điều này luôn xảy ra khi các $C^i$ là xạ ảnh, hoặc khi các $A^i$ là nội xạ. Dãy @eq:lexh-cone-ses của một nón chẻ ra ở từng bậc, với $s(a) = (a, 0)$ và $r(a, b) = b$.
 
-::: theorem thm:lexh-split-cone (Dãy chẻ ra theo từng bậc và nón)
+::: theorem thm:lexh-split-cone (Dãy chẻ ra theo từng bậc và nón) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A \xrightarrow{f} B \xrightarrow{g} C$ với $s$ và $r$ là một dãy chẻ ra theo từng bậc trong một phạm trù cộng tính. Đặt
 $$ \theta = r\,d\,s\colon C^i \to A^{i+1} . $$ {#eq:lexh-theta}
 
@@ -85,12 +85,12 @@ Vậy trong $\mathsf{K}(\mathcal{A})$, dãy $A \to B \to C$ cùng với $-\theta
 
 Mọi cấu xạ trở thành cấu xạ thứ nhất của một dãy chẻ ra theo từng bậc, nếu ta thay đích của nó bằng một phức tương đương đồng luân.
 
-::: definition def:lexh-cylinder (Trụ của một cấu xạ)
+::: definition def:lexh-cylinder (Trụ của một cấu xạ) {lean="none: Mathlib không có trụ của một cấu xạ các phức"}
 Cho $f\colon A \to B$ là một cấu xạ phức trong một phạm trù cộng tính. **Trụ của một cấu xạ** $f$ là phức $\operatorname{cyl}(f)$ với
 $$ \operatorname{cyl}(f)^i = A^i \oplus A^{i+1} \oplus B^i, \qquad d(a, a', b) = (da - a',\ -da',\ fa' + db) . $$ {#eq:lexh-cylinder}
 :::
 
-::: proposition prop:lexh-cylinder (Trụ và nón)
+::: proposition prop:lexh-cylinder (Trụ và nón) {lean="none: phát biểu dùng trụ của một cấu xạ các phức, mà Mathlib không có"}
 Đặt $k(a) = (a, 0, 0)$, $j(b) = (0, 0, b)$ và $q(a, a', b) = fa + b$. Khi đó $d^2 = 0$ trong $\operatorname{cyl}(f)$, và $k$, $j$ và $q$ là các cấu xạ phức với $qk = f$ và $qj = 1$. Cấu xạ $q\colon \operatorname{cyl}(f) \to B$ là một tương đương đồng luân với nghịch đảo $j$. Có một dãy chẻ ra theo từng bậc
 $$ A \xrightarrow{\ k\ } \operatorname{cyl}(f) \xrightarrow{\ (a, a', b) \mapsto (a', b)\ } \operatorname{cone}(f) . $$ {#eq:lexh-cylinder-sequence}
 :::

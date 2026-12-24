@@ -1,0 +1,5 @@
+title: "Actions of amenable groups and Følner sequences"
+budget: 25
+concepts: [measure-preserving-action, folner-sequence, amenable-group, invariant-mean, reiter-condition, tempered-folner-sequence]
+figures: [n16-flr-opening, n16-flr-definitions, n16-flr-free, n16-flr-lamplighter, n16-flr-average, n16-flr-vitali, n16-flr-bad, n16-flr-ledrappier, n16-flr-shares]
+sources: [banachtarski1924, bowenl2010, calderon1968, day1957, delarue2006b, dye1959, einsiedler2011, einsiedlerkatoklindenstrauss2006, folner1955, furstenbergkatznelson1978, glasner2003, grigorchuk1985, kerrli2016, ledrappier1978, lindenstrauss2001, mathlib2026, olshanskii1980, ornsteinweiss1980, ornsteinweiss1987, tarski1938, vonneumann1929c, wiener1939]

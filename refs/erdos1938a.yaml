@@ -1,0 +1,10 @@
+key: erdos1938a
+type: article
+authors: [Paul Erdős]
+title: On sequences of integers no one of which divides the product of two others and on some related problems
+journal: Mitteilungen des Forschungsinstituts für Mathematik und Mechanik der Universität Tomsk
+volume: 2
+year: 1938
+pages: 74-82
+open: false
+note: Bounds the size of a set of integers in which all products of two members are different. The proof is about graphs without a 4-cycle.

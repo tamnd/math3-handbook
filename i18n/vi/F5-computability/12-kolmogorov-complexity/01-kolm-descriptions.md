@@ -1,7 +1,7 @@
 ---
 title: "Các mô tả ngắn"
 source: content/F5-computability/12-kolmogorov-complexity/01-kolm-descriptions.md
-source_hash: "d1d72cef"
+source_hash: "0163c297"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một chương trình được đọc từ băng cần biết các phần của 
 Một *máy* là một hàm bộ phận tính được $M$ từ các xâu vào các xâu, tức là $M(p) = \mathrm{str}(f(\mathrm{num}(p)))$ với một hàm tính được $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$. Khi $M(p) = x$, xâu $p$ là một *$M$-mô tả* của $x$. Độ phức tạp của $x$ đối với $M$ là
 $$ C_M(x) = \min \{ |p| : M(p) = x \}, $$
 hoặc $\infty$ khi $x$ không có $M$-mô tả nào. Đặt $M_e(p) = \mathrm{str}(\varphi_e(\mathrm{num}(p)))$, và đặt $U(\hat{e} \, p) = M_e(p)$, với $U$ không xác định trên các xâu không có dạng này. Ta gọi **độ phức tạp Kolmogorov** của $x$ là $C(x) = C_U(x)$.
+:::
+
+::: lean def:kolm-complexity
 :::
 
 Mỗi máy đều là $M_e$ với một $e$ nào đó, nên $U$ chạy được mọi máy. $U$ là một máy, vì hàm phổ dụng tính được (@thm:halt-universal): với đầu vào $q$, đọc $\hat{e}$ từ đầu $q$, rồi chạy chương trình $e$ trên phần còn lại. Mỗi xâu đều có một $U$-mô tả, nên $C(x)$ là một số.
@@ -48,6 +51,9 @@ Với mỗi máy $M$ có một hằng số $c_M$ sao cho $C(x) \le C_M(x) + c_M$
 Đặt $M = M_e$. Nếu $M(p) = x$ thì $U(\hat{e} \, p) = M_e(p) = x$, và $|\hat{e} \, p| = |\hat{e}| + |p|$. Hãy lấy $p$ có độ dài $C_M(x)$.
 :::
 
+::: lean thm:kolm-invariance
+:::
+
 Đây là **định lý bất biến**. Hằng số phụ thuộc vào $M$ và vào $U$, không phụ thuộc vào $x$. Một máy $U'$ được dựng theo cùng cách từ một phép đánh số khác cũng thỏa mãn nó, nên $|C_U(x) - C_{U'}(x)| \le c$ với một hằng số $c$ và mọi $x$. Các phát biểu về $C$ “sai khác một hằng số cộng” không phụ thuộc vào lựa chọn này. @fig:kolm-invariance minh họa chứng minh.
 
 ::: figure fig:kolm-invariance {fig=f5-kolm-invariance width=0.9}
@@ -62,6 +68,9 @@ Chứng minh của định lý bất biến. Một mô tả $p$ của $x$ cho m�
 ::: proof
 1. Áp dụng @thm:kolm-invariance cho máy $M(p) = p$, mà với nó $C_M(x) = |x|$.
 2. Đặt $M(p) = f(U(p))$. Khi đó $M$ là một máy, và một $U$-mô tả $p$ của $x$ là một $M$-mô tả của $f(x)$. Vậy $C_M(f(x)) \le C(x)$, và @thm:kolm-invariance cho khẳng định.
+:::
+
+::: lean prop:kolm-upper
 :::
 
 Theo ý 1 và @thm:kolm-invariance áp dụng cho $D$, $C(x) \le \min(|x|, C_D(x)) + c$. Với $x = (01)^k$, điều này cho $C(x) \le 2 \log_2(k + 1) + c'$, nhỏ hơn rất nhiều so với $|x| = 2k$.

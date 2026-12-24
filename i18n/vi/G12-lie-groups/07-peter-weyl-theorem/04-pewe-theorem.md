@@ -1,14 +1,14 @@
 ---
 title: "Định lý Peter-Weyl"
 source: content/G12-lie-groups/07-peter-weyl-theorem/04-pewe-theorem.md
-source_hash: "0d5b5e60"
+source_hash: "d9bfeed0"
 translator: agent
 reviewed_by: ""
 ---
 
 Đến đây, ta chưa biết một nhóm compact có biểu diễn bất khả quy nào ngoài biểu diễn tầm thường hay không. Các không gian riêng của các toán tử $T_k$ sẽ cho đủ các biểu diễn như vậy. Trước hết, ta chứng minh rằng mỗi hàm trong một không gian riêng như thế là một hệ số ma trận.
 
-::: lemma lem:pewe-finite (Các không gian hàm hữu hạn chiều)
+::: lemma lem:pewe-finite (Các không gian hàm hữu hạn chiều) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F$ là một không gian các hàm liên tục trên $G$, có số chiều hữu hạn, với $R_aF \subseteq F$ với mọi $a \in G$. Khi đó mỗi $f \in F$ là một hệ số ma trận của một biểu diễn của $G$ trên $F$.
 :::
 
@@ -19,7 +19,7 @@ $$ f(g) = (R_gf)(e) = \langle v, R_gf \rangle . $$ {#eq:pewe-evaluation}
 
 Với một nhóm compact, **định lý Peter-Weyl** có ba phần.
 
-::: theorem thm:pewe-peter-weyl (Peter-Weyl)
+::: theorem thm:pewe-peter-weyl (Peter-Weyl) {lean="none: chứng minh cần định lý phổ cho các toán tử compact tự liên hợp, mà Mathlib không có"}
 Cho $G$ là một nhóm compact.
 
 1. $\mathcal{R}(G)$ trù mật trong $C(G)$ theo chuẩn cực đại.

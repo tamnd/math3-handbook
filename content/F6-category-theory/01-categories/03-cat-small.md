@@ -42,6 +42,9 @@ The package `fincat` builds $\mathsf{B}M$ from the table of a monoid with elemen
 4. check the axioms with @alg:cat-check, which checks that the table is a monoid
 :::
 
+::: lean alg:cat-monoid
+:::
+
 ```go file=examples/F6/fincat/fincat.go region=monoid
 n := len(table)
 c := &Cat{Objects: 1, Id: []int{e}, Src: make([]int, n), Tgt: make([]int, n), Comp: make([][]int, n)}
@@ -104,6 +107,9 @@ The package builds the category of a finite preorder from the relation, and it r
 2. for each $x$, let the identity be the morphism of $x \le x$, or report that $\le$ is not reflexive
 3. for each pair of morphisms $x \le y$ and $y \le z$
 4. | let the composite be the morphism of $x \le z$, or report that $\le$ is not transitive
+:::
+
+::: lean alg:cat-poset
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=poset

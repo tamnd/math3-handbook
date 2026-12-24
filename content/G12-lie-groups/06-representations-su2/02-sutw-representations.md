@@ -29,7 +29,7 @@ The kernel and the image of $A$ are invariant. If $A \ne 0$, then the kernel is 
 
 This is [[schur-lemma|Schur's lemma]] for groups. If $V = V_1 \oplus \dots \oplus V_r$ with irreducible $V_i$, and $W$ is irreducible, then the $G$-maps $W \to V$ form a space whose dimension is the number of the $V_i$ that are isomorphic to $W$. So this number depends only on $V$. We call it the multiplicity of $W$ in $V$.
 
-::: lemma lem:sutw-orthogonal (Orthogonal pieces)
+::: lemma lem:sutw-orthogonal (Orthogonal pieces) {lean="none: this library has not stated it yet"}
 Let $U$ and $W$ be irreducible subspaces of a representation $V$ with an invariant scalar product, where $V$ can be a Hilbert space and $U$, $W$ have finite dimension. If $U$ and $W$ are not isomorphic, then $U \perp W$.
 :::
 

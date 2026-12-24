@@ -156,7 +156,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N16](N-analysis.md#n16-ergodic-theory) | Ergodic Theory | N10, N7, P3 | 400 |
 | [N17](N-analysis.md#n17-calculus-of-variations) | Calculus of Variations | N11, C8 | 400 |
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
-| [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N7, G4 | 400 |
+| [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 400 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
 | [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 450 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 400 |
@@ -186,7 +186,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [T5](T-number-theory.md#t5-local-fields) | Local Fields | T2, G1 | 400 |
 | [T6](T-number-theory.md#t6-class-field-theory) | Class Field Theory | T5, A10 | 450 |
 | [T7](T-number-theory.md#t7-modular-forms) | Modular Forms | T3, G6 | 450 |
-| [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2 | 350 |
+| [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2, N6 | 350 |
 | [T10](T-number-theory.md#t10-abelian-varieties) | Abelian Varieties | T4, G14 | 400 |
 | [T11](T-number-theory.md#t11-automorphic-forms) | Automorphic Forms | T6, T7, G12, N12, A21 | 500 |
 | [T16](T-number-theory.md#t16-arithmetic-of-elliptic-curves) | Arithmetic of Elliptic Curves | T4, T6 | 400 |

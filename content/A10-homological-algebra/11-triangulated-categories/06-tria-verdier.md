@@ -50,7 +50,7 @@ TR4: Let $\alpha\colon X \to Y$ and $\beta\colon Y \to Z$ be morphisms of $\math
 
 ## What becomes zero
 
-::: proposition prop:tria-verdier-kernel (The kernel of the quotient)
+::: proposition prop:tria-verdier-kernel (The kernel of the quotient) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{N}$ be a triangulated subcategory of $\mathcal{T}$. Then $Q(X) = 0$ exactly when $X$ is a direct summand of an object of $\mathcal{N}$. If $\mathcal{N}$ is thick, then $Q(X) = 0$ exactly when $X \in \mathcal{N}$.
 :::
 

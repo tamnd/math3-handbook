@@ -1,14 +1,14 @@
 ---
 title: "Các quỹ đạo"
 source: content/G12-lie-groups/03-closed-subgroups/05-gsub-orbits.md
-source_hash: "3cba7794"
+source_hash: "5f4b3203"
 translator: agent
 reviewed_by: ""
 ---
 
 G4 phác thảo một chứng minh rằng một đa tạp với một tác động bắc cầu là một thương của nhóm (@thm:lgp-homogeneous). Với @thm:gsub-quotient, ta có thể xét mỗi [[orbit|quỹ đạo]] của mỗi tác động trơn, và hoàn thành chứng minh đó.
 
-::: proposition prop:gsub-orbit (Các quỹ đạo là các thương)
+::: proposition prop:gsub-orbit (Các quỹ đạo là các thương) {lean="none: chứng minh cần cấu trúc trơn trên thương G/H, mà Mathlib không có"}
 Cho một nhóm Lie $G$ tác động trơn lên một đa tạp $M$. Cho $x \in M$ có quỹ đạo $Gx$ và nhóm con ổn định $G_x$, và cho
 $$ j \colon G/G_x \to M , \qquad j(gG_x) = gx . $$ {#eq:gsub-orbit-map}
 
@@ -55,7 +55,7 @@ Các cờ trong $\mathbb{C}^3$ tạo thành một đa tạp có số chiều $9 
 Một cờ đầy đủ trong $\mathbb{R}^3$. (a) Một đường thẳng $E_1$ trong một mặt phẳng $E_2$. (b) Thiết diện với mặt phẳng $z = 1$ cho một điểm $p$ trên một đường thẳng $\ell$ của mặt phẳng xạ ảnh.
 :::
 
-::: proposition prop:gsub-flag (Hai nhóm, một đa tạp cờ)
+::: proposition prop:gsub-flag (Hai nhóm, một đa tạp cờ) {lean="none: chứng minh cần cấu trúc trơn trên thương G/H, mà Mathlib không có"}
 Cho $B$ là nhóm các ma trận tam giác trên khả nghịch trong $GL(n, \mathbb{C})$. Ánh xạ $U(n)/T^n \to GL(n, \mathbb{C})/B$, $gT^n \mapsto gB$, là một vi phôi.
 :::
 

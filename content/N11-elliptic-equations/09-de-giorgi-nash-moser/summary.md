@@ -27,5 +27,5 @@ title: Summary
 | $\operatorname{cap}_A(E)$ | the capacity of the compact set E for the matrix A, the least energy of a function that is at least 1 on E | @sec:edg-green |
 | $p_t(x, y)$ | the heat kernel of the operator div(A grad u), as p_t(x, y) | @sec:edg-green |
 | $H_{\mathrm{per}}^1$ | the functions with period 1 in each variable that are in H^1 of each ball | @sec:edg-homogenization |
-| $\chi_e$ | the periodic correction of the linear function e . y in a cell of a mixture, as \chi_e | @sec:edg-homogenization |
+| $\chi_e$ | the periodic correction of the linear function $e \cdot y$ in a cell of a mixture | @sec:edg-homogenization |
 | $\bar A$ | the homogenized coefficient of a periodic matrix A | @sec:edg-homogenization |
