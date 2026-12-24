@@ -119,7 +119,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Proofs by conversation: Sections 1.2 to 1.6, 2.2, 3.2, 3.6, 3.8, 5.2, 5.3, 7.2, 10.2, 10.6 and 10.7.
 - Counting: Sections 1.2 to 1.6, 2.2, 4.2, 4.4, 5.2, 5.3 and 7.1 to 7.7.
 - Quantum computers, also the path to C38 Quantum Computation: Sections 1.2 to 1.6, 2.2, 4.2, 4.4, 5.2, 5.3 and 7.2, and Chapter 8.
-- The path to D24 Circuit and Proof Complexity: Sections 1.2 to 1.6, 2.2, 3.2, 3.3, 3.6, 4.2 to 4.4, 4.8, 5.2 and 5.3, Chapter 6, and Sections 9.4 to 9.8.
-- The path to D16 Pseudorandomness: Sections 1.2 to 1.6, 2.2, 3.2, 3.3, 5.2, 5.3, 5.6 to 5.9, 6.2, 6.3, 11.2 to 11.9 and 12.2 to 12.4.
+- The path to D24 Circuit and Proof Complexity: Sections 1.2 to 1.6, 2.2, 3.2, 3.3, 3.6, 4.2 to 4.4, 4.8, 5.2 and 5.3. Then read Chapter 6 and Sections 9.4 to 9.8.
+- The path to D16 Pseudorandomness: Sections 1.2 to 1.6, 2.2, 3.2, 3.3, 5.2, 5.3, 5.6 to 5.9, 6.2 and 6.3. Then read Sections 11.2 to 11.9 and 12.2 to 12.4.
 - The path to A22 Constraint Satisfaction: Sections 1.2, 5.7, 5.8, 6.2, 11.2 to 11.9, 12.2, 12.3, 12.5, 12.8 and 12.9.
 - A course of one semester: Sections 1.2 to 1.6, 2.2, 2.4, 3.2 to 3.6, 3.8, 4.2 to 4.4, 4.8 and 5.2 to 5.5. Then read Sections 6.2, 6.4, 6.5, 7.1 to 7.4, 10.2, 10.6 and 10.7.
