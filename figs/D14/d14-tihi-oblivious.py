@@ -40,7 +40,8 @@ assert sum(x == B for _, x in SIM) == 2 * B == 18
 
 ALT = ("Two graphs of the position of a head against the time, with the cells -9, 0 and 9 marked. "
        "Left, two paths over nine steps that start at cell 0. The solid one goes up to cell 2, back to 0, and "
-       "then twice up to cell 1 and back. The dashed one goes down to cell -3 and comes back to 0. Right, one regular zigzag line "
+       "then twice up to cell 1 and back. The dashed one goes down to cell -3, back to 0, and "
+       "then once down to cell -1 and back. Right, one regular zigzag line "
        "over 657 steps that goes eighteen times from cell -9 to cell 9 and back.")
 
 

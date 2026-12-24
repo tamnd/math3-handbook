@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="115.62pt" viewBox="0 0 377.96 115.62">
 <!-- figure d14-tihi-zones from figs/D14/d14-tihi-zones.py, function zones; fig:tihi-zones -->
-<metadata id="m3-figure">{"name": "d14-tihi-zones", "source": "figs/D14/d14-tihi-zones.py", "function": "zones", "labels": ["fig:tihi-zones"], "sha256": "ba1ff5d774dc21e60d8841de14a5b57d7a72f8233adce446f861e10bd9bbb6e3", "alt": "Two rows of cells, one above the other, with cell 0 in the middle of each row. On both sides of it follow zone 0 with six blocks of one cell, zone 1 with six blocks of two cells, and zone 2 with six blocks of four cells. Shaded blocks are full and white blocks are empty, and in each zone the full blocks are nearest to cell 0. In the upper row, after round 3, zones 0 and 1 have four full blocks on the left and two on the right, and zone 2 has three on each side. In the lower row, after round 4, zones 0 and 1 have three on each side, and zone 2 has four on the left and two on the right. In a darker shade: on the left two blocks of zone 1 above and one block of zone 2 below, and on the right one block of zone 2 above and two blocks of zone 1 below. Arrows join them."}</metadata>
+<metadata id="m3-figure">{"name": "d14-tihi-zones", "source": "figs/D14/d14-tihi-zones.py", "function": "zones", "labels": ["fig:tihi-zones"], "sha256": "6f1c6a08b8f2cd4f4cc1f0ce7ead4ceff783775635b7be6aab086c8a810b6a5d", "alt": "Two rows of cells, one above the other, with cell 0 in the middle of each row. On both sides of it follow zone 0 with six blocks of one cell, zone 1 with six blocks of two cells, and zone 2 with six blocks of four cells. Shaded blocks are full and white blocks are empty, and in each zone the full blocks are nearest to cell 0. In the upper row, after round 3, zones 0 and 1 have four full blocks on the left and two on the right, and zone 2 has three on each side. In the lower row, after round 4, zones 0 and 1 have three on each side, and zone 2 has four on the left and two on the right. In a darker shade: on the left two blocks of zone 1 above and one block of zone 2 below, and on the right one block of zone 2 above and two blocks of zone 1 below. Arrows join them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,9 +181,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="44.606" y="71.52"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="187.118" y="111.066"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="163.196" y="111.688"/>
