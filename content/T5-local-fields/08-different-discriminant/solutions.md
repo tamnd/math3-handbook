@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:ldif-exponent
-1. The smallest terms are $4$ for $i = 1$, then $4 + 2 = 6$ for $i = 3$, and $8 + 3 = 11$ for $i = 4$. So $d$ is $4$, $6$ and $11$.
+1. The smallest terms are $4$ for $i = 1$, then $4 + 2 = 6$ for $i = 3$, and $8 + 3 = 11$ for $i = 4$. So $d$ is $4$, $6$ and $11$, respectively.
 2. The terms for $i = 1, 2, 4, 5$ are $6v(a_i) + i - 1$, the term for $i = 3$ is at least $12 + 2$, and the term for $i = 6$ is $6 + 5 = 11$. So the exponents are $6$, $7$, $9$, $10$ and $11$.
 3. By @thm:ldif-exponent $d$ is $2$ or $3$, since $v_L(2) = 2$. The exponent of the discriminant is $f \cdot d$. So the powers are $2^6$ and $2^9$. Both occur, for $\sqrt3$ and $\sqrt2$ adjoined to the unramified extension of degree $3$.
 :::

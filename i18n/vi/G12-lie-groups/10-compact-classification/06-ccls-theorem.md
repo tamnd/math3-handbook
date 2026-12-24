@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân loại"
 source: content/G12-lie-groups/10-compact-classification/06-ccls-theorem.md
-source_hash: "d57a0c06"
+source_hash: "6b99ccf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,11 +102,11 @@ $$ SU(2) \times U(1)^k , \qquad SO(3) \times U(1)^k , \qquad U(2) \times U(1)^{k
 :::
 
 ::: proof
-Ta phân loại các cặp $\alpha \in X$, $\alpha^\vee \in X^\vee$ với $\langle\alpha, \alpha^\vee\rangle = 2$. Viết $\alpha = a\alpha_0$ và $\alpha^\vee = b\beta_0$ với các số nguyên $a, b \ge 1$ và các phần tử $\alpha_0$, $\beta_0$ không phải là bội trong các dàn của chúng. Khi đó $ab\langle\alpha_0, \beta_0\rangle = 2$. Vậy $(a, b)$ là $(2, 1)$, $(1, 2)$ hoặc $(1, 1)$. Một đẳng cấu bảo toàn $a$ và $b$, nên ba trường hợp loại trừ lẫn nhau.
+Ta phân loại các cặp $\alpha \in X$, $\alpha^\vee \in X^\vee$ với $\langle\alpha, \alpha^\vee\rangle = 2$. Viết $\alpha = a\alpha_0$ và $\alpha^\vee = b\beta_0$ với các số nguyên $a, b \ge 1$ và các phần tử $\alpha_0$, $\beta_0$ không phải là $m$ lần một phần tử của dàn tương ứng với số nguyên $m \ge 2$ nào. Khi đó $ab\langle\alpha_0, \beta_0\rangle = 2$. Vậy $(a, b)$ là $(2, 1)$, $(1, 2)$ hoặc $(1, 1)$. Một đẳng cấu bảo toàn $a$ và $b$, nên ba trường hợp loại trừ lẫn nhau.
 
 Cho $K \subset X^\vee$ là hạt nhân của $\alpha_0$, có hạng $k$. Trong hai trường hợp đầu, $\alpha_0(\beta_0) = 1$, nên $X^\vee = \mathbb{Z}\beta_0 \oplus K$. Trong cơ sở gồm $\beta_0$ và một cơ sở của $K$, ta có $\alpha = (2, 0)$ và $\alpha^\vee = (1, 0)$, hoặc $\alpha = (1, 0)$ và $\alpha^\vee = (2, 0)$. Đây là các dữ liệu nghiệm của $SU(2) \times U(1)^k$ và của $SO(3) \times U(1)^k$.
 
-Trong trường hợp thứ ba, có một $v \in X^\vee$ với $\alpha(v) = 1$, vì $\alpha = \alpha_0$ không phải là một bội. Khi đó $X^\vee = \mathbb{Z}v \oplus K$ và $\alpha^\vee = 2v + u$ với $u \in K$. Vì $\alpha^\vee$ không phải là hai lần một phần tử, $u \notin 2K$. Nếu ta thay $v$ bằng $v + w$ với $w \in K$, thì $u$ trở thành $u - 2w$. Vậy ta có thể đạt được rằng $u$ chỉ có các tọa độ $0$ và $1$ trong một cơ sở của $K$, và không phải mọi tọa độ đều bằng $0$. Một $u$ như vậy là một phần của một cơ sở của $K$. Vậy mọi dữ liệu nghiệm của trường hợp thứ ba đẳng cấu với nhau. Nhóm $U(2) \times U(1)^{k - 1}$ thuộc trường hợp này, vì $\alpha$ và $\alpha^\vee$ của $U(2)$ đều là $(1, -1)$.
+Trong trường hợp thứ ba, có một $v \in X^\vee$ với $\alpha(v) = 1$, vì $\alpha = \alpha_0$ không phải là $m$ lần một phần tử của $X$ với $m \ge 2$ nào. Khi đó $X^\vee = \mathbb{Z}v \oplus K$ và $\alpha^\vee = 2v + u$ với $u \in K$. Vì $\alpha^\vee$ không phải là hai lần một phần tử, $u \notin 2K$. Nếu ta thay $v$ bằng $v + w$ với $w \in K$, thì $u$ trở thành $u - 2w$. Vậy ta có thể đạt được rằng $u$ chỉ có các tọa độ $0$ và $1$ trong một cơ sở của $K$, và không phải mọi tọa độ đều bằng $0$. Một $u$ như vậy là một phần của một cơ sở của $K$. Vậy mọi dữ liệu nghiệm của trường hợp thứ ba đẳng cấu với nhau. Nhóm $U(2) \times U(1)^{k - 1}$ thuộc trường hợp này, vì $\alpha$ và $\alpha^\vee$ của $U(2)$ đều là $(1, -1)$.
 :::
 
 Với $k = 1$, đây là ba nhóm compact liên thông với đại số Lie $\mathfrak{u}(2)$. Với $k = 0$ có hai nhóm, $SU(2)$ và $SO(3)$.

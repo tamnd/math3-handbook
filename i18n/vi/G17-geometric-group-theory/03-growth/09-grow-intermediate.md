@@ -1,7 +1,7 @@
 ---
 title: "Giữa đa thức và hàm mũ"
 source: content/G17-geometric-group-theory/03-growth/09-grow-intermediate.md
-source_hash: "acd6bb7f"
+source_hash: "4f75ad9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ func IsOne(w string) bool {
 Bốn kết quả sau vượt ra ngoài chương này, và ta phát biểu chúng mà không chứng minh.
 
 - *Số mũ của $\mathfrak{G}$.* Cho $\lambda_0$ là nghiệm dương của $X^3 - X^2 - 2X - 4$. Khi đó $\frac{\log \log b(n)}{\log n}$ hội tụ đến $\frac{\log 2}{\log \lambda_0} = 0.7674$ khi $n \to \infty$ [@erschlerzheng2020]. Chứng minh của ta cho một số mũ nhỏ hơn, và @exr:grow-square-root cải thiện nó thành $\frac12$.
-- *Giả thuyết về khoảng trống.* Grigorchuk hỏi một nhóm có kiểu tăng trưởng nhỏ hơn ngặt kiểu của $e^{\sqrt n}$ có luôn có tăng trưởng đa thức hay không [@grigorchuk2014]. Câu hỏi này còn mở.
+- *Giả thuyết về khoảng trống.* Grigorchuk hỏi một nhóm có kiểu tăng trưởng nhỏ hơn ngặt kiểu của $e^{\sqrt n}$ có luôn có tăng trưởng đa thức hay không [@grigorchuk2014]. Đến tháng 12 năm 2026, ta không biết chứng minh hay phản ví dụ nào.
 - *Một dạng hữu hạn của định lý Gromov.* Có một số $C$ với tính chất sau. Nếu một hình cầu thỏa mãn $b(R) \leq R^d$ với một $R > \exp(\exp(Cd^C))$ nào đó, thì $G$ lũy linh ảo [@shalomtao2010].
 - *Các nhóm xấp xỉ.* Trong một nhóm, xét các tập hữu hạn $E = E^{-1}$ với $1 \in E$ mà $E \cdot E$ được phủ bởi một số bị chặn các bản tịnh tiến của $E$. Breuillard, Green và Tao mô tả các tập như vậy. Kết quả của họ cho một chứng minh mới của định lý Gromov [@breuillardgreentao2012].
 

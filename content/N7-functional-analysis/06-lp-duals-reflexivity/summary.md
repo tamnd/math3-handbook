@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $u_f$ | the norming function of f in L^p, the function abs(f)^(p-1) sgn f divided by the norm of f to the power p - 1 | @sec:refl-examples |
-| $\varphi_g$ | the functional f ↦ the integral of f g on L^p, for a g in L^q | @sec:refl-examples |
-| $W^{1,p}$ | the space of the absolutely continuous functions f on [0, 1] with f' in L^p, with the norm of f plus the norm of f' in L^p | @sec:refl-properties |
-| $\operatorname{ba}(\mu)$ | the space of the bounded additive set functions that vanish on the null sets of a measure mu, with the total variation | @sec:refl-l1-dual |
-| $\delta_X(\varepsilon)$ | the modulus of convexity of a normed space X | @sec:refl-milman-pettis |
+| $u_f$ | the norming function of $f$ in $L^p$, the function $\lvert f \rvert^{p - 1} \operatorname{sgn} f$ divided by the norm of $f$ to the power $p - 1$ | @sec:refl-examples |
+| $\varphi_g$ | the functional $f \mapsto \int f g$ on $L^p$, for a function $g$ in $L^q$ | @sec:refl-examples |
+| $W^{1,p}$ | the space of the absolutely continuous functions $f$ on $[0, 1]$ with $f'$ in $L^p$, with the norm of $f$ plus the norm of $f'$ in $L^p$ | @sec:refl-properties |
+| $\operatorname{ba}(\mu)$ | the space of the bounded additive set functions that vanish on the null sets of a measure $\mu$, with the total variation | @sec:refl-l1-dual |
+| $\delta_X(\varepsilon)$ | the modulus of convexity of a normed space $X$ | @sec:refl-milman-pettis |

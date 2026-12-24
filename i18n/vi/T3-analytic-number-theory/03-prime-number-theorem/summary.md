@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/summary.md
-source_hash: "68008014"
+source_hash: "bfe417a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{li}(x)$ | tích phân lôgarit, tức tích phân của 1/log t từ 2 đến x | @sec:anpt-opening |
-| $M(x)$ | tổng của hàm Möbius mu(n) trên các n không vượt quá x | @sec:anpt-mobius |
+| $\operatorname{li}(x)$ | tích phân lôgarit, tức tích phân của $1/\log t$ từ 2 đến $x$ | @sec:anpt-opening |
+| $M(x)$ | tổng của hàm Möbius $\mu(n)$ trên các $n$ không vượt quá $x$ | @sec:anpt-mobius |

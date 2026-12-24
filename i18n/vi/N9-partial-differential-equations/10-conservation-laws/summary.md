@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/10-conservation-laws/summary.md
-source_hash: "9aac60e9"
+source_hash: "5aad1203"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f$ | thông lượng của một luật bảo toàn, một hàm của giá trị u | @sec:pcs-opening |
-| $u_-$ | giới hạn bên trái của u tại một bước nhảy | @sec:pcs-integral |
-| $u_+$ | giới hạn bên phải của u tại một bước nhảy | @sec:pcs-integral |
-| $[q]$ | bước nhảy của q qua một đường cong, giới hạn bên phải trừ giới hạn bên trái | @sec:pcs-integral |
-| $Q(u, k)$ | thông lượng của entropy Kruzkov với hằng số k | @sec:pcs-entropy |
-| $A(y; x, t)$ | hàm mà cực tiểu của nó theo y cho nghiệm tại (x, t) | @sec:pcs-lax-oleinik |
-| $N_t$ | tập đếm được các điểm x có nhiều hơn một điểm cực tiểu tại thời điểm t | @sec:pcs-lax-oleinik |
-| $u^\varepsilon$ | nghiệm với độ nhớt ε | @sec:pcs-burgers |
-| $F(a, b)$ | thông lượng giữa hai ô có giá trị a và b | @sec:pcs-godunov |
-| $U_j^k$ | trung bình tính được trên ô số j tại thời điểm k tau | @sec:pcs-godunov |
+| $f$ | thông lượng của một luật bảo toàn, một hàm của giá trị $u$ | @sec:pcs-opening |
+| $u_-$ | giới hạn bên trái của $u$ tại một bước nhảy | @sec:pcs-integral |
+| $u_+$ | giới hạn bên phải của $u$ tại một bước nhảy | @sec:pcs-integral |
+| $[q]$ | bước nhảy của $q$ qua một đường cong, giới hạn bên phải trừ giới hạn bên trái | @sec:pcs-integral |
+| $Q(u, k)$ | thông lượng của entropy Kruzkov với hằng số $k$ | @sec:pcs-entropy |
+| $A(y; x, t)$ | hàm mà cực tiểu của nó theo $y$ cho nghiệm tại $(x, t)$ | @sec:pcs-lax-oleinik |
+| $N_t$ | tập đếm được các điểm $x$ có nhiều hơn một điểm cực tiểu tại thời điểm $t$ | @sec:pcs-lax-oleinik |
+| $u^\varepsilon$ | nghiệm với độ nhớt $\varepsilon$ | @sec:pcs-burgers |
+| $F(a, b)$ | thông lượng giữa hai ô có giá trị $a$ và $b$ | @sec:pcs-godunov |
+| $U_j^k$ | trung bình tính được trên ô số $j$ tại thời điểm $k \tau$ | @sec:pcs-godunov |

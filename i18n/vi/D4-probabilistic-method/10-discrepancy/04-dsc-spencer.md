@@ -1,7 +1,7 @@
 ---
 title: "Sáu độ lệch chuẩn"
 source: content/D4-probabilistic-method/10-discrepancy/04-dsc-spencer.md
-source_hash: "a1a8f45c"
+source_hash: "38c50133"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Năm 1985, Spencer chứng minh rằng $n$ tập trên $n$ điểm có độ l�
 Cỡ $\sqrt{n}$ là tốt nhất có thể. Theo @thm:dsc-hadamard-lower, các tập Hadamard cấp $n$ có độ lệch ít nhất $\sqrt{n}/2$, và theo @prop:dsc-random-lower, phần lớn các hệ ngẫu nhiên cũng vậy, với $\sqrt{n}/8$. Vậy hằng số tốt nhất $K$ sao cho mọi hệ gồm $n$ tập trên $n$ điểm, với mọi $n$, có $\operatorname{disc} \le K \sqrt{n}$ nằm giữa 1 và 6, vì một tập gồm một điểm đã đòi hỏi $K \ge 1$.
 
 ::: pitfall pit:dsc-constants (Các hằng số lớn)
-Cận của @thm:dsc-random là $\sqrt{2 n \ln(2n)}$, và cận của @thm:dsc-spencer là $120 \sqrt{n}$. Với $n = 10^6$, chúng vào khoảng $5\,386$ và $120\,000$. Cận $120 \sqrt{n}$ chỉ nhỏ hơn khi $2 \ln(2n) > 14\,400$, và ngay cả $6 \sqrt{n}$ cũng chỉ nhỏ hơn với $n > e^{18}/2 > 3 \cdot 10^7$. Định lý này là một khẳng định về cỡ tăng trưởng.
+Cận của @thm:dsc-random là $\sqrt{2 n \ln(2n)}$, và cận của @thm:dsc-spencer là $120 \sqrt{n}$. Với $n = 10^6$, chúng vào khoảng $5\,387$ và $120\,000$. Cận $120 \sqrt{n}$ chỉ nhỏ hơn khi $2 \ln(2n) > 14\,400$, và ngay cả $6 \sqrt{n}$ cũng chỉ nhỏ hơn với $n > e^{18}/2 > 3 \cdot 10^7$. Định lý này là một khẳng định về cỡ tăng trưởng.
 :::
 
 ::: check chk:dsc-spencer

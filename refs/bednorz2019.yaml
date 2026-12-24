@@ -1,0 +1,12 @@
+key: bednorz2019
+type: article
+authors: [Adam Bednorz, Witold Bednorz]
+title: Analytic sphere eversion using ruled surfaces
+journal: Differential Geometry and its Applications
+volume: 64
+year: 2019
+pages: 59-79
+doi: 10.1016/j.difgeo.2019.02.004
+url: https://arxiv.org/abs/1711.10466
+open: true
+note: Gives a sphere eversion by closed formulas. The middle stages come from ruled surfaces that are bent around an axis.

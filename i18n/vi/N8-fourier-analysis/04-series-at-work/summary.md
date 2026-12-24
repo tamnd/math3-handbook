@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/04-series-at-work/summary.md
-source_hash: "8af29ba5"
+source_hash: "d568d774"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{A}(z)$ | diện tích có hướng của một đường cong đóng z, bằng một nửa tích phân của x nhân đạo hàm của y trừ y nhân đạo hàm của x trên một chu kỳ | @sec:fwrk-isoperimetric |
-| $H_t$ | nhân nhiệt trên đường tròn tại thời điểm t, tổng của e^{-n^2 t} e^{i n theta} trên mọi n | @sec:fwrk-heat-kernel |
-| $T_N$ | nhân de la Vallée Poussin 2 F_{2N+1} - F_N | @sec:fwrk-nowhere |
+| $\mathcal{A}(z)$ | diện tích có hướng của một đường cong đóng $z$, bằng một nửa tích phân của $x y' - y x'$ trên một chu kỳ | @sec:fwrk-isoperimetric |
+| $H_t$ | nhân nhiệt trên đường tròn tại thời điểm $t$, tổng của $e^{-n^2 t} e^{i n \theta}$ trên mọi $n$ | @sec:fwrk-heat-kernel |
+| $T_N$ | nhân de la Vallée Poussin $2 F_{2N+1} - F_N$ | @sec:fwrk-nowhere |

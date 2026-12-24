@@ -1,0 +1,12 @@
+key: grzesik2012
+type: article
+authors: [A. Grzesik]
+title: On the maximum number of five-cycles in a triangle-free graph
+journal: Journal of Combinatorial Theory, Series B
+volume: 102
+number: 5
+year: 2012
+pages: 1061-1066
+doi: 10.1016/j.jctb.2012.04.001
+open: false
+note: Proves by flag algebras that a triangle-free graph with n vertices has at most (n/5)^5 cycles of length five.

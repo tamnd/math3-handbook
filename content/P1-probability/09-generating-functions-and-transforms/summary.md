@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $G_X(s)$ | the probability generating function of a count X | @sec:gf-pgf |
-| $M_X(t)$ | the moment generating function of X | @sec:gf-mgf |
+| $G_X(s)$ | the probability generating function of a count $X$ | @sec:gf-pgf |
+| $M_X(t)$ | the moment generating function of $X$ | @sec:gf-mgf |

@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-capm-growth.py in Vietnamese.
+alt:
+  d7-capm-growth: "Hai đường thẳng và hai dãy điểm theo n từ 1 đến 10 trên thang lôgarit. Đường thẳng phía trên là 3 mũ n. Cận 3M(n) tăng theo các bước không đều và nằm dưới đường thẳng này từ n bằng 4 trở đi. Các giá trị đã biết 2, 4, 9, 20, 45, 112 bắt đầu trên đường thẳng 2 mũ n và nằm phía trên nó từ n bằng 3 trở đi."

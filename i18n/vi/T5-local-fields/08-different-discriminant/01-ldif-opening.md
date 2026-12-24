@@ -1,7 +1,7 @@
 ---
 title: "Một biệt thức gồm ba phần địa phương"
 source: content/T5-local-fields/08-different-discriminant/01-ldif-opening.md
-source_hash: "c856d35c"
+source_hash: "1ff9a24c"
 translator: agent
 reviewed_by: ""
 ---

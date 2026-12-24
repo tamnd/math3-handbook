@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Weyl"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/04-hodg-weyl.md
-source_hash: "b2a86fcc"
+source_hash: "6498c334"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,5 +100,5 @@ Toán tử sao biến $\xi$ thành $\star \xi$, mà phần trong $E$ của nó l
 ::: check chk:hodg-weyl
 1. Trong Bước 1, điều gì xảy ra với $P_\varepsilon$ và $Q_\varepsilon$ nếu chỉ có phương trình thứ nhất của @eq:hodg-weak đúng?
 2. Bước 2 dùng việc $\rho$ xuyên tâm ở đâu?
-3. Hãy kiểm tra @lem:hodg-poisson tại một điểm: cho $\kappa$ chỉ phụ thuộc vào $|z|$. Hãy biểu diễn $u(0)$ bằng một tích phân theo $s$. Dấu của $u(0)$ là gì nếu $\kappa \ge 0$ có giá nằm trong $|z| < 1$ và khác $0$?
+3. Hãy kiểm tra @lem:hodg-poisson tại một điểm: cho $\kappa$ chỉ phụ thuộc vào $|z|$. Hãy biểu diễn $u(0)$ bằng một tích phân theo $s$. Dấu của $u(0)$ là gì nếu $\kappa \ge 0$ có giá nằm trong $|z| < 1$ và không đồng nhất bằng $0$?
 :::

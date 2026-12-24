@@ -2,7 +2,7 @@
 title: "Combinators"
 ---
 
-Schönfinkel showed in 1924 that they can be removed: two fixed terms and application suffice.
+Schönfinkel showed in 1924 that bound variables can be removed: two fixed terms and application suffice.
 
 A **combinator** is a closed λ-term. Three of them have names:
 $$ \mathsf{I} = \lambda x.\, x, \qquad \mathsf{K} = \lambda x y.\, x, \qquad \mathsf{S} = \lambda x y z.\, x z (y z). $$ {#eq:lcalc-ski}

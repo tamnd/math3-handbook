@@ -13,8 +13,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mu_k(A)$ | the k-th min-max value of A | @sec:mmax-principle |
-| $\Sigma$ | the bottom of the essential spectrum of A | @sec:mmax-principle |
-| $N(\lambda, A)$ | the eigenvalue counting function of A | @sec:mmax-consequences |
+| $\mu_k(A)$ | the $k$-th min-max value of $A$ | @sec:mmax-principle |
+| $\Sigma$ | the bottom of the essential spectrum of $A$ | @sec:mmax-principle |
+| $N(\lambda, A)$ | the eigenvalue counting function of $A$ | @sec:mmax-consequences |
 | $N_D(\lambda)$ | the sum of the Dirichlet counting functions of the boxes | @sec:mmax-bracketing |
 | $N_N(\lambda)$ | the sum of the Neumann counting functions of the boxes | @sec:mmax-bracketing |

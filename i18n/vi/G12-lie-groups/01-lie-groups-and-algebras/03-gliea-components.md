@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần và tâm"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "751c9b9d"
+source_hash: "7fd1e0eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Ta nối mỗi phần tử với $I$ bằng một đường đi trong nhóm.
 *$SL(n)$.* Cho $E_{ij}$ có phần tử $1$ ở vị trí $(i, j)$ và $0$ ở các chỗ khác. Ta chứng minh rằng $A$ là một tích của các ma trận $I + tE_{ij}$ với $i \ne j$, khi $n \ge 2$. Khi đó đường đi cho mỗi $t$ tiến về $0$ nối $A$ với $I$. Phép nhân với $I + tE_{ij}$ cộng một bội của một hàng, hoặc của một cột, vào một hàng hoặc cột khác. Cột thứ nhất của $A$ khác $0$. Vậy một bước như vậy làm cho $a_{21} \ne 0$, nếu nó bằng $0$. Bước tiếp theo cộng một bội của hàng 2 vào hàng 1 và làm cho $a_{11} = 1$. Các bước sau đó khử phần còn lại của cột thứ nhất và của hàng thứ nhất. Còn lại một khối cỡ $n - 1$ có định thức $1$. Tiếp tục cho đến khi khối có cỡ 1.
 :::
 
-Các nhóm $SO(p, q)$ với $pq > 0$ không liên thông. Một vectơ có $v^*I_{p,q}v > 0$ không có ảnh trong $\{0\} \times \mathbb{R}^q$, nên khối gồm $p$ hàng đầu và $p$ cột đầu có một định thức không bao giờ bằng $0$. Định thức này bằng $1$ tại $I$ và bằng $-1$ tại ma trận đường chéo có $-1$ ở vị trí đầu và vị trí cuối. Trong $SO(1, 1)$, khối là một phần tử $a$, và dấu của nó tách hai thành phần. $GL(n, \mathbb{R})$ có hai thành phần, và $GL(n, \mathbb{C})$ liên thông (@exr:gliea-gl-components).
+Các nhóm $SO(p, q)$ với $pq > 0$ không liên thông. Không phần tử nào của nhóm đưa một vectơ có $v^*I_{p,q}v > 0$ vào $\{0\} \times \mathbb{R}^q$, nên khối gồm $p$ hàng đầu và $p$ cột đầu có một định thức không bao giờ bằng $0$. Định thức này bằng $1$ tại $I$ và bằng $-1$ tại ma trận đường chéo có $-1$ ở vị trí đầu và vị trí cuối. Trong $SO(1, 1)$, khối là một phần tử $a$, và dấu của nó tách hai thành phần. $GL(n, \mathbb{R})$ có hai thành phần, và $GL(n, \mathbb{C})$ liên thông (@exr:gliea-gl-components).
 
 ::: example ex:gliea-center-sun (Tâm của $SU(n)$)
 Cho $n \ge 2$ và cho $A$ nằm trong tâm của $SU(n)$. Có một ma trận đường chéo $D \in SU(n)$ với $n$ phần tử khác nhau. Từ $AD = DA$ suy ra $A$ là ma trận đường chéo. Với $j \ne k$, nhóm chứa ma trận $B$ có $Be_j = e_k$, $Be_k = -e_j$ và giữ cố định các vectơ cơ sở khác. Từ $AB = BA$ suy ra các phần tử thứ $j$ và thứ $k$ của $A$ bằng nhau. Vậy $A = zI$ với $z^n = \det A = 1$. Tâm là nhóm cyclic gồm $n$ ma trận $e^{2\pi i k/n} I$.

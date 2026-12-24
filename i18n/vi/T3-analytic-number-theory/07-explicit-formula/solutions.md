@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/07-explicit-formula/solutions.md
-source_hash: "f63e4e08"
+source_hash: "8d9099a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -171,7 +171,7 @@ Vậy cạnh trái cho $O_x(\log T)$. Khi đi từ $T_1$ trở về $T$, ta bỏ
 ::: solution exr:anxf-half-plane
 1. Nếu $\psi(x) - x = O(x^\theta)$, thì tích phân trong @eq:anxf-difference-integral hội tụ tuyệt đối và đều trên $\sigma \ge \theta + \varepsilon$ với mỗi $\varepsilon > 0$. Vậy giá trị của nó chỉnh hình với $\sigma > \theta$. Vế trái có một cực điểm tại mỗi không điểm của $\zeta(s)$. Do đó không có không điểm nào với $\sigma > \theta$, và $\Theta \le \theta$.
 2. Ta lấy $T = x$ và $\eta = 1 - \Theta$ trong phần 1 của @prop:anxf-region-to-error. Sai số là $O\big( (x^\Theta + 1) \log^2 x \big)$.
-3. Theo phần 1, chỉ có thể dùng $\theta \ge \Theta$, và theo phần 2, mọi $\theta > \Theta$ đều dùng được. Ta biết rằng $\frac12 \le \Theta \le 1$. Nhưng chưa ai chứng minh được $\Theta < 1$. Vậy ta không biết số $\theta < 1$ nào dùng được.
+3. Theo phần 1, chỉ có thể dùng $\theta \ge \Theta$, và theo phần 2, mọi $\theta > \Theta$ đều dùng được. Ta biết rằng $\frac12 \le \Theta \le 1$. Nhưng tính đến tháng 12 năm 2026, chưa có chứng minh nào đã được bình duyệt cho $\Theta < 1$. Vậy chưa có số $\theta < 1$ nào được chứng minh là dùng được. (@sec:anzr-general nêu một bản thảo tuyên bố $\Theta \le \frac78$. Lời giải này không dùng đến nó.)
 :::
 
 ::: solution exr:anxf-region-from-error

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/07-joint-distributions/summary.md
-source_hash: "4750ad89"
+source_hash: "316b15da"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $F_{X,Y}(x, y)$ | hàm phân phối đồng thời của cặp (X, Y) | @sec:jd-random-vectors |
-| $\mu_{X,Y}$ | phân phối đồng thời của cặp (X, Y) | @sec:jd-random-vectors |
+| $F_{X,Y}(x, y)$ | hàm phân phối đồng thời của cặp $(X, Y)$ | @sec:jd-random-vectors |
+| $\mu_{X,Y}$ | phân phối đồng thời của cặp $(X, Y)$ | @sec:jd-random-vectors |
 | $p_{X,Y}(x, y)$ | hàm khối xác suất đồng thời của một cặp rời rạc | @sec:jd-joint-densities |
 | $f_{X,Y}(x, y)$ | mật độ đồng thời của một cặp | @sec:jd-joint-densities |
 | $p * q$, $f * g$ | tích chập của hai hàm khối xác suất hoặc của hai mật độ | @sec:jd-sums |
-| $\operatorname{Cov}(X, Y)$ | hiệp phương sai của X và Y | @sec:jd-covariance |
-| $\rho(X, Y)$ | hệ số tương quan của X và Y | @sec:jd-covariance |
+| $\operatorname{Cov}(X, Y)$ | hiệp phương sai của $X$ và $Y$ | @sec:jd-covariance |
+| $\rho(X, Y)$ | hệ số tương quan của $X$ và $Y$ | @sec:jd-covariance |

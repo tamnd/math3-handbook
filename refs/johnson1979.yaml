@@ -1,0 +1,12 @@
+key: johnson1979
+type: article
+authors: [Dennis L. Johnson]
+title: "Homeomorphisms of a surface which act trivially on homology"
+journal: Proceedings of the American Mathematical Society
+volume: 75
+number: 1
+year: 1979
+pages: 119-125
+doi: 10.1090/S0002-9939-1979-0529227-4
+open: true
+note: Uses the lantern relation and shows that for genus at least 3 the maps for pairs of curves of genus 1 generate the Torelli group.

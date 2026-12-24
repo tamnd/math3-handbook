@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: phương trình Pell"
 source: content/F5-computability/13-hilberts-tenth-problem/07-mrdp-link-t1.md
-source_hash: "8b250923"
+source_hash: "a2adbe99"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,4 +17,4 @@ Chương 9 của T1 xử lý các [[diophantine-equation|phương trình Diophan
 
 ## Các vành khác {#sec:mrdp-link-rings link=T1}
 
-Trên $\mathbb{Z}$, bài toán giống như trên $\mathbb{N}$, theo @sec:mrdp-problem. Trên $\mathbb{Q}$, bài toán còn mở. Julia Robinson đã chứng tỏ rằng $\mathbb{Z}$ định nghĩa được trong trường $\mathbb{Q}$ bằng một công thức bậc nhất [@robinson1949], nên toàn bộ lý thuyết bậc nhất của $\mathbb{Q}$ là không quyết định được (@prop:ginc-robinson-q). Công thức của bà dùng các lượng từ với mọi, nên nó không cho một định nghĩa Diophantus nào của $\mathbb{Z}$ trong $\mathbb{Q}$. Trên vành các số nguyên của một trường số, Koymans và Pagano đã chứng minh năm 2024 rằng không có thuật toán nào, và do đó điều này đúng với mọi vành vô hạn hữu hạn sinh trên $\mathbb{Z}$ [@koymanspagano2024]. Alpöge, Bhargava, Ho và Shnidman đã đưa ra một chứng minh độc lập cho các vành số nguyên [@alpogebhargavahoshnidman2025].
+Trên $\mathbb{Z}$, bài toán giống như trên $\mathbb{N}$, theo @sec:mrdp-problem. Trên $\mathbb{Q}$, tính đến tháng 12 năm 2026 chưa có câu trả lời nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 6 tháng 10 năm 2026, tuyên bố rằng trên $\mathbb{Q}$ cũng không có thuật toán nào [@openai2026aa], và chương này không dùng đến nó. Julia Robinson đã chứng tỏ rằng $\mathbb{Z}$ định nghĩa được trong trường $\mathbb{Q}$ bằng một công thức bậc nhất [@robinson1949], nên toàn bộ lý thuyết bậc nhất của $\mathbb{Q}$ là không quyết định được (@prop:ginc-robinson-q). Công thức của bà dùng các lượng từ với mọi, nên nó không cho một định nghĩa Diophantus nào của $\mathbb{Z}$ trong $\mathbb{Q}$. Trên vành các số nguyên của một trường số, Koymans và Pagano đã chứng minh năm 2024 rằng không có thuật toán nào, và do đó điều này đúng với mọi vành vô hạn hữu hạn sinh trên $\mathbb{Z}$ [@koymanspagano2024]. Alpöge, Bhargava, Ho và Shnidman đã đưa ra một chứng minh độc lập cho các vành số nguyên [@alpogebhargavahoshnidman2025].

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D11-olympiad-combinatorics/04-extremal/summary.md
-source_hash: "ce023c6e"
+source_hash: "3b6ad21e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $d(P, \ell)$ | khoảng cách từ một điểm P tới một đường thẳng, khoảng cách nhỏ nhất từ P tới một điểm của đường thẳng | @sec:xtr-geometry |
+| $d(P, \ell)$ | khoảng cách từ một điểm $P$ tới một đường thẳng, khoảng cách nhỏ nhất từ $P$ tới một điểm của đường thẳng | @sec:xtr-geometry |

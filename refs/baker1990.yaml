@@ -1,0 +1,11 @@
+key: baker1990
+type: book
+authors: [Alan Baker]
+title: Transcendental Number Theory
+publisher: Cambridge University Press
+series: Cambridge Mathematical Library
+year: 1990
+isbn: 9780521397919
+url: https://openlibrary.org/books/OL5954255W
+open: false
+note: New edition of the book of 1975. Chapter 1 has the proof of the Lindemann-Weierstrass theorem with one integral for each exponent.

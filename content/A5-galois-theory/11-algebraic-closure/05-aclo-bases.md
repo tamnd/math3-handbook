@@ -48,7 +48,7 @@ Part 1 is the analogue of @thm:fld-basis-exists for vector spaces.
 2. $L/K$ is algebraic exactly when $\operatorname{trdeg}_K L = 0$, with the empty basis. So $\operatorname{trdeg}_{\mathbb{Q}} \overline{\mathbb{Q}} = 0$ and $\operatorname{trdeg}_{\mathbb{F}_p} \overline{\mathbb{F}}_p = 0$.
 3. Let $L = \mathbb{Q}(x, y, z)$ with $z = \sqrt{x^2 + y^2}$. Then $\{x, y\}$ is a transcendence basis, since $z$ is a root of $Z^2 - x^2 - y^2$ over $\mathbb{Q}(x, y)$. So $\operatorname{trdeg}_{\mathbb{Q}} L = 2$. The set $\{x, z\}$ is another basis, since $y$ is a root of $Y^2 - (z^2 - x^2)$, and so is $\{y, z\}$.
 4. $\mathbb{Q}(e, e^2) = \mathbb{Q}(e)$ has transcendence degree 1, since $e$ is transcendental by @prop:aclo-hermite-lindemann.
-5. $\mathbb{Q}(e, \pi)$ has transcendence degree 1 or 2, and nobody knows which.
+5. $\mathbb{Q}(e, \pi)$ has transcendence degree 1 or 2. It is conjectured that the degree is 2 (see the notes).
 6. The function field of the circle (@prop:aclo-circle) is $\mathbb{Q}(x, y)$ with $x$ transcendental and $y^2 = 1 - x^2$. Its transcendence degree is 1, with the basis $\{x\}$.
 :::
 

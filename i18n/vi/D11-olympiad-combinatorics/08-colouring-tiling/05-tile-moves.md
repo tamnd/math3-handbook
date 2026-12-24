@@ -1,7 +1,7 @@
 ---
 title: "Cách tô màu cho các nước đi"
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/05-tile-moves.md
-source_hash: "fdb415e5"
+source_hash: "c47ec93f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Chứng minh có hai phần: một cách tô màu cho thấy trường hợp $n$
 ::: proof
 Tô ô $(x, y)$ bằng $(x + y) \bmod 3$, như ở bên trái của @fig:tile-solitaire. Gọi $a_0$, $a_1$ và $a_2$ là số quân trên các ô màu 0, 1 và 2. Một bước nhảy dùng ba ô liên tiếp của một hàng hoặc một cột. Các tổng $x + y$ của ba ô này là ba số nguyên liên tiếp, nên ba ô có ba màu khác nhau. Bước nhảy lấy các quân khỏi hai ô và đặt một quân lên ô thứ ba. Vậy hai trong các số $a_0, a_1, a_2$ giảm 1 và một số tăng 1. Mỗi số trong ba số đổi tính chẵn lẻ, nên tính chẵn lẻ của $a_0 - a_1$ và $a_1 - a_2$ không đổi.
 
-Cho $n = 3m$. Mỗi hàng của khối có $n$ ô liên tiếp, và chứa $m$ ô mỗi màu. Vậy lúc đầu $a_0 = a_1 = a_2 = 3m^2$, và $a_0 - a_1$ và $a_1 - a_2$ chẵn. Khi còn một quân, các số là 1, 0 và 0 theo một thứ tự nào đó, và một trong hai hiệu là lẻ. Vậy không có dãy bước nhảy nào dẫn từ lúc đầu đến một quân.
+Cho $n = 3m$. Mỗi hàng của khối có $n$ ô liên tiếp, và chứa $m$ ô mỗi màu. Vậy lúc đầu $a_0 = a_1 = a_2 = 3m^2$, và $a_0 - a_1$ và $a_1 - a_2$ chẵn. Khi còn một quân, các số là 1, 0 và 0 theo một thứ tự nào đó, và ít nhất một trong hai hiệu là lẻ. Vậy không có dãy bước nhảy nào dẫn từ lúc đầu đến một quân.
 
 Bây giờ giả sử $n$ không chia hết cho 3. Phép xây dựng dùng một nước gồm ba bước nhảy, vẽ ở bên phải của @fig:tile-solitaire. Giả sử ba quân đứng trên một cột, tại $(x, y)$, $(x, y - 1)$ và $(x, y - 2)$, một quân thứ tư đứng tại $(x - 1, y)$, và ô $(x + 1, y)$ trống. Quân tại $(x - 1, y)$ nhảy đến $(x + 1, y)$. Quân tại $(x, y - 2)$ nhảy đến $(x, y)$. Quân tại $(x + 1, y)$ nhảy trở lại $(x - 1, y)$. Ba quân của cột đã bị loại, quân thứ tư trở lại chỗ cũ, và không ô nào khác thay đổi. Cùng nước đó dùng được sau mọi phép xoay hoặc phép đối xứng của bàn cờ.
 

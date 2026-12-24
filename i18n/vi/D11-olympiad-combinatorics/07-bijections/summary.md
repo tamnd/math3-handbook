@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D11-olympiad-combinatorics/07-bijections/summary.md
-source_hash: "61d35efa"
+source_hash: "256d2930"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e(n)$ | số phân hoạch của n thành một số chẵn các phần phân biệt | @sec:bij-partitions |
-| $o(n)$ | số phân hoạch của n thành một số lẻ các phần phân biệt | @sec:bij-partitions |
+| $e(n)$ | số phân hoạch của $n$ thành một số chẵn các phần phân biệt | @sec:bij-partitions |
+| $o(n)$ | số phân hoạch của $n$ thành một số lẻ các phần phân biệt | @sec:bij-partitions |

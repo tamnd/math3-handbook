@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N13-harmonic-analysis/06-multipliers/summary.md
-source_hash: "4687e821"
+source_hash: "03bd55b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $T_m$ | toán tử có ký hiệu m | @sec:hml-opening |
-| $\mathcal{M}_p$ | không gian các nhân tử trên L^p, với chuẩn của chúng | @sec:hml-rules |
-| $V(m)$ | biến phân của m trên đường thẳng | @sec:hml-half-spaces |
-| $J_s$ | toán tử có ký hiệu (1 + abs(xi)^2)^{s/2} | @sec:hml-derivatives |
-| $H^{s,p}$ | không gian thế vị Bessel gồm các u với J_s u thuộc L^p | @sec:hml-derivatives |
-| $W^{k,p}$ | các hàm có các đạo hàm đến cấp k thuộc L^p | @sec:hml-derivatives |
-| $\tilde T_m$ | toán tử trên hình xuyến với các nhân tử m(k) | @sec:hml-transference |
+| $T_m$ | toán tử có ký hiệu $m$ | @sec:hml-opening |
+| $\mathcal{M}_p$ | không gian các nhân tử trên $L^p$, với chuẩn của chúng | @sec:hml-rules |
+| $V(m)$ | biến phân của $m$ trên đường thẳng | @sec:hml-half-spaces |
+| $J_s$ | toán tử có ký hiệu $(1 + \lvert \xi \rvert^2)^{s/2}$ | @sec:hml-derivatives |
+| $H^{s,p}$ | không gian thế vị Bessel gồm các $u$ với $J_s u \in L^p$ | @sec:hml-derivatives |
+| $W^{k,p}$ | các hàm có các đạo hàm đến cấp $k$ thuộc $L^p$ | @sec:hml-derivatives |
+| $\tilde T_m$ | toán tử trên hình xuyến với các nhân tử $m(k)$ | @sec:hml-transference |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/07-lp-estimates/summary.md
-source_hash: "8e0cf234"
+source_hash: "e72adfbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $T$ | toán tử đưa f tới một đạo hàm cấp hai của nghiệm u của -Laplace u = f | @sec:ecz-weak-bound |
-| $K$ | nhân của T, một đạo hàm cấp hai của nghiệm cơ bản | @sec:ecz-weak-bound |
-| $m$ | nhân tử của T, một hàm của hướng của tần số | @sec:ecz-weak-bound |
-| $f_Q$ | trung bình của f trên hình lập phương Q | @sec:ecz-cubes |
-| $\mathbb{R}^n_+$ | nửa không gian mở gồm các điểm của R^n có tọa độ cuối dương | @sec:ecz-inequality |
+| $T$ | toán tử đưa $f$ tới một đạo hàm cấp hai của nghiệm $u$ của $-\Delta u = f$ | @sec:ecz-weak-bound |
+| $K$ | nhân của $T$, một đạo hàm cấp hai của nghiệm cơ bản | @sec:ecz-weak-bound |
+| $m$ | nhân tử của $T$, một hàm của hướng của tần số | @sec:ecz-weak-bound |
+| $f_Q$ | trung bình của $f$ trên hình lập phương $Q$ | @sec:ecz-cubes |
+| $\mathbb{R}^n_+$ | nửa không gian mở gồm các điểm của $\mathbb{R}^n$ có tọa độ cuối dương | @sec:ecz-inequality |
 | $\omega$ | môđun liên tục của các hệ số cấp cao nhất | @sec:ecz-variable |
 | $\Lambda$ | một cận cho các hệ số cấp thấp của một toán tử | @sec:ecz-variable |
 | $M$ | một cận cho dao độ trung bình hoặc hằng số của một bất đẳng thức Hölder ngược | @sec:ecz-oscillation |

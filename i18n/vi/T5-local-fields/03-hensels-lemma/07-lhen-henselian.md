@@ -1,7 +1,7 @@
 ---
 title: "Vành Hensel"
 source: content/T5-local-fields/03-hensels-lemma/07-lhen-henselian.md
-source_hash: "82cdc3db"
+source_hash: "1d0f7b4b"
 translator: agent
 reviewed_by: ""
 ---

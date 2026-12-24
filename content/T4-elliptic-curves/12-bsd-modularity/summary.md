@@ -15,14 +15,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N$ | the conductor of an elliptic curve over Q | @sec:bsdm-l-function |
-| $L(E, s)$ | the L-function of an elliptic curve E over Q | @sec:bsdm-l-function |
-| $\Lambda(E, s)$ | the completed L-function (sqrt(N)/(2 pi))^s Gamma(s) L(E, s) | @sec:bsdm-l-function |
-| $w(E)$ | the root number of E, the sign of its functional equation | @sec:bsdm-l-function |
-| $r_{\mathrm{an}}$ | the analytic rank, the order of vanishing of L(E, s) at s = 1 | @sec:bsdm-conjecture |
-| $R_E$ | the regulator of E, the determinant of the height pairing on a basis of E(Q) modulo torsion | @sec:bsdm-conjecture |
-| $\Gamma_0(N)$ | the congruence subgroup of the matrices in SL_2(Z) with lower left entry divisible by N | @sec:bsdm-modular |
-| $M_2(\Gamma_0(N))$ | the space of the modular forms of weight 2 for Gamma_0(N) | @sec:bsdm-modular |
-| $S_2(\Gamma_0(N))$ | the space of the cusp forms of weight 2 for Gamma_0(N) | @sec:bsdm-modular |
+| $N$ | the conductor of an elliptic curve over $\mathbb{Q}$ | @sec:bsdm-l-function |
+| $L(E, s)$ | the L-function of an elliptic curve $E$ over $\mathbb{Q}$ | @sec:bsdm-l-function |
+| $\Lambda(E, s)$ | the completed L-function $(\sqrt{N}/(2\pi))^s \Gamma(s) L(E, s)$ | @sec:bsdm-l-function |
+| $w(E)$ | the root number of $E$, the sign of its functional equation | @sec:bsdm-l-function |
+| $r_{\mathrm{an}}$ | the analytic rank, the order of vanishing of $L(E, s)$ at $s = 1$ | @sec:bsdm-conjecture |
+| $R_E$ | the regulator of $E$, the determinant of the height pairing on a basis of $E(\mathbb{Q})$ modulo torsion | @sec:bsdm-conjecture |
+| $\Gamma_0(N)$ | the congruence subgroup of the matrices in $\mathrm{SL}_2(\mathbb{Z})$ with lower left entry divisible by $N$ | @sec:bsdm-modular |
+| $M_2(\Gamma_0(N))$ | the space of the modular forms of weight 2 for $\Gamma_0(N)$ | @sec:bsdm-modular |
+| $S_2(\Gamma_0(N))$ | the space of the cusp forms of weight 2 for $\Gamma_0(N)$ | @sec:bsdm-modular |
 | $\mathbb{H}$ | the upper half-plane, the complex numbers with positive imaginary part | @sec:bsdm-modular |
-| $q$ | the number e^(2 pi i tau) | @sec:bsdm-modular |
+| $q$ | the number $e^{2 \pi i \tau}$ | @sec:bsdm-modular |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/04-l2-regularity/summary.md
-source_hash: "d5d5f0f9"
+source_hash: "652cce2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $D_k^h u$ | tỉ sai phân của một hàm theo hướng k với bước h, viết là D_k^h u | @sec:edq-quotients |
+| $D_k^h u$ | tỉ sai phân của một hàm theo hướng $k$ với bước $h$ | @sec:edq-quotients |
 | $\Phi$ | ánh xạ làm phẳng biên ở gần một điểm của biên | @sec:edq-boundary |
-| $S_\omega$ | hình quạt có góc omega và bán kính 1, viết là S_omega | @sec:edq-corners |
-| $s$ | hàm góc r^alpha sin(alpha theta) của một hình quạt | @sec:edq-corners |
-| $\alpha$ | số mũ pi/omega của hàm góc trong một hình quạt có góc omega | @sec:edq-corners |
+| $S_\omega$ | hình quạt có góc $\omega$ và bán kính 1, viết là $S_{\omega}$ | @sec:edq-corners |
+| $s$ | hàm góc $r^\alpha \sin(\alpha\theta)$ của một hình quạt | @sec:edq-corners |
+| $\alpha$ | số mũ $\pi/\omega$ của hàm góc trong một hình quạt có góc $\omega$ | @sec:edq-corners |
 | $H$ | tổng các độ cong của biên tại một điểm của biên | @sec:edq-corners |

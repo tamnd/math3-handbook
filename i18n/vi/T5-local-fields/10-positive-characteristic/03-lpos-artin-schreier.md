@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng bậc p"
 source: content/T5-local-fields/10-positive-characteristic/03-lpos-artin-schreier.md
-source_hash: "d764ff28"
+source_hash: "721f24c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Với $K = \mathbb{Q}_p$ và $p$ lẻ, chỉ còn lại $m = 1$, và với $K = 
 Các điểm nhảy của các mở rộng cyclic bậc $p$ phân nhánh hoàn toàn, với $p = 2$, $3$ và $5$. Các ô vuông đặc là các điểm nhảy trên $\mathbb{Q}_p$, còn các vòng tròn rỗng là các điểm nhảy trên $\mathbb{F}_p((t))$. Các vòng tròn kéo dài mãi và bỏ qua các bội của $p$. Điểm nhảy $2$ đối với $\mathbb{Q}_2$ là một bội của $p$.
 :::
 
-Trên trường toàn cục $F = \mathbb{F}_q(t)$, các phương trình này cũng có một tính chất mới. Mở rộng của $F$ cho bởi $y^p - y = t$ không phân nhánh tại mỗi $P$, vì modulo $P$ đa thức $x^p - x - t$ có đạo hàm $-1$ và không có nghiệm bội. Tại $\infty$, phần tử $t = (1/t)^{-1}$ là một phần tử rút gọn, và điểm nhảy là $1$. Vậy một chỗ là đủ cho một mở rộng phân nhánh, và với $y^p - y = t^m$ ta có vô số mở rộng bậc $p$ chỉ phân nhánh tại $\infty$. Đối với các trường số, @thm:ldif-finite loại trừ điều này.
+Trên trường toàn cục $F = \mathbb{F}_q(t)$, các phương trình này cũng có một tính chất mới. Mở rộng của $F$ cho bởi $y^p - y = t$ không phân nhánh tại mỗi $P$, vì modulo $P$ đa thức $x^p - x - t$ có đạo hàm $-1$ và không có nghiệm bội. Tại $\infty$, phần tử $t = (1/t)^{-1}$ là một phần tử rút gọn, và điểm nhảy là $1$. Vậy một chỗ là đủ cho một mở rộng phân nhánh, và với $y^p - y = t^m$ và $p \nmid m$ ta có vô số mở rộng bậc $p$ chỉ phân nhánh tại $\infty$. Đối với các trường số, @thm:ldif-finite loại trừ điều này.
 
 ::: check chk:lpos-artin-schreier
 1. Hãy đưa $t^{-9} + t^{-3} + 2$ trên $\mathbb{F}_3((t))$ về dạng rút gọn. Điểm nhảy và số mũ của iđêan sai phân bằng bao nhiêu?

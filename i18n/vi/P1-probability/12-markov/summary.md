@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/12-markov/summary.md
-source_hash: "f456b7c5"
+source_hash: "40829970"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $P(i, j)$ | xác suất chuyển P(i, j) của một xích Markov, xác suất của một bước từ trạng thái i đến trạng thái j | @sec:markov-property |
-| $P^n(i, j)$ | xác suất chuyển n bước P^n(i, j), xác suất ở tại j sau n bước từ i | @sec:markov-n-step |
-| $\pi$ | một phân phối dừng của một xích Markov, một phân phối trên các trạng thái với sum_i pi(i) P(i, j) = pi(j) | @sec:markov-stationary |
+| $P(i, j)$ | xác suất chuyển $P(i, j)$ của một xích Markov, xác suất của một bước từ trạng thái $i$ đến trạng thái $j$ | @sec:markov-property |
+| $P^n(i, j)$ | xác suất chuyển $n$ bước $P^n(i, j)$, xác suất ở tại $j$ sau $n$ bước từ $i$ | @sec:markov-n-step |
+| $\pi$ | một phân phối dừng của một xích Markov, một phân phối trên các trạng thái với $\sum_i \pi(i) P(i, j) = \pi(j)$ | @sec:markov-stationary |
 | $d_{TV}(\mu, \nu)$ | khoảng cách biến phân toàn phần giữa hai phân phối, hiệu lớn nhất của các xác suất của một biến cố | @sec:markov-convergence |

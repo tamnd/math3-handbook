@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Kummer và các số nguyên tố không chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/08-cyfd-criterion.md
-source_hash: "c5bf1df1"
+source_hash: "74c67686"
 translator: agent
 reviewed_by: ""
 ---

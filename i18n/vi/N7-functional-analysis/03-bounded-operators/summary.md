@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/03-bounded-operators/summary.md
-source_hash: "71b77f7e"
+source_hash: "425b65bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $B(X, Y)$ | không gian các ánh xạ tuyến tính bị chặn từ X vào Y, với chuẩn toán tử; B(X) = B(X, X) | @sec:bop-examples |
-| $T_k$ | toán tử tích phân với nhân k | @sec:bop-examples |
-| $V$ | toán tử Volterra, Vf(x) = tích phân của f từ 0 đến x | @sec:bop-examples |
-| $K$ | toán tử của sợi dây trên L^2[0, 1], với nhân min(x, y) - xy | @sec:bop-examples |
+| $B(X, Y)$ | không gian các ánh xạ tuyến tính bị chặn từ $X$ vào $Y$, với chuẩn toán tử; $B(X) = B(X, X)$ | @sec:bop-examples |
+| $T_k$ | toán tử tích phân với nhân $k$ | @sec:bop-examples |
+| $V$ | toán tử Volterra, $V f(x)$ là tích phân của $f$ từ 0 đến $x$ | @sec:bop-examples |
+| $K$ | toán tử của sợi dây trên $L^2[0, 1]$, với nhân $\min(x, y) - xy$ | @sec:bop-examples |
 | $S$ | phép dịch phải trên một không gian dãy | @sec:bop-examples |
-| $S^*$ | phép dịch trái trên một không gian dãy, toán tử liên hợp của phép dịch phải S | @sec:bop-examples |
-| $M_g$ | toán tử nhân f ↦ gf trên L^2[0, 1]; M là M_g với g(x) = x | @sec:bop-examples |
-| $X^*$ | đối ngẫu của một không gian định chuẩn X, không gian các phiếm hàm tuyến tính bị chặn của nó | @sec:bop-dual |
-| $\varphi_b$ | phiếm hàm x ↦ tổng của b_k x_k trên một không gian dãy | @sec:bop-dual |
-| $X \cong Y$ | X và Y đẳng cự đẳng cấu | @sec:bop-isometry |
+| $S^*$ | phép dịch trái trên một không gian dãy, toán tử liên hợp của phép dịch phải $S$ | @sec:bop-examples |
+| $M_g$ | toán tử nhân $f \mapsto gf$ trên $L^2[0, 1]$; $M$ là $M_g$ với $g(x) = x$ | @sec:bop-examples |
+| $X^*$ | đối ngẫu của một không gian định chuẩn $X$, không gian các phiếm hàm tuyến tính bị chặn của nó | @sec:bop-dual |
+| $\varphi_b$ | phiếm hàm $x \mapsto \sum_k b_k x_k$ trên một không gian dãy | @sec:bop-dual |
+| $X \cong Y$ | $X$ và $Y$ đẳng cự đẳng cấu | @sec:bop-isometry |

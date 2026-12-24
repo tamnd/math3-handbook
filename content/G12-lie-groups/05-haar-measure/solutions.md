@@ -11,7 +11,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:lhaa-existence
-1. In the two exchanges of the integrals, and where $D$ is a Borel function. Each time @thm:fub-tonelli needs σ-finite measures.
+1. In the two exchanges of the integrals, and where we show that $D$ is a Borel function. Each time @thm:fub-tonelli needs σ-finite measures.
 2. The form $a^{-1}da \wedge a^{-1}db$. Both factors are left-invariant.
 3. For $h \in H$ and a Borel set $A \subseteq H$ we have $hA \subseteq H$ and $\mu_G(hA) = \mu_G(A)$. Compact subsets of $H$ have a finite measure, and $\mu_G(H) > 0$ because $H$ is open and not empty.
 :::

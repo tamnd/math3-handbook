@@ -15,4 +15,4 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $[w^{-1}]$ | the formal residue, the coefficient of $w^{-1}$ in a formal Laurent series | @sec:lgi-formula |
-| $W(x)$ | the Lambert W function, the inverse of $w e^w$ | @sec:lgi-burmann |
+| $W(x)$ | the Lambert $W$ function, the inverse of $w e^w$ | @sec:lgi-burmann |

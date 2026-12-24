@@ -15,11 +15,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $c(\mu)$ | the norm of B (A - i mu)^(-1) | @sec:krel-relative |
-| $H_\alpha$ | the point interaction -d^2/dx^2 + alpha delta | @sec:krel-klmn |
-| $P_\Gamma$ | the Riesz projection of a circle Gamma | @sec:krel-riesz |
+| $c(\mu)$ | the norm of $B (A - i \mu)^{-1}$ | @sec:krel-relative |
+| $H_\alpha$ | the point interaction $-\frac{d^2}{dx^2} + \alpha \delta$ | @sec:krel-klmn |
+| $P_\Gamma$ | the Riesz projection of a circle $\Gamma$ | @sec:krel-riesz |
 | $T(\beta)$ | an analytic family of type (A) | @sec:krel-analytic |
-| $E_k$ | the k-th coefficient of the Rayleigh-Schrödinger series | @sec:krel-analytic |
-| $H_{osc}$ | the oscillator -d^2/dx^2 + x^2 | @sec:krel-anharmonic |
-| $H(\beta)$ | the anharmonic oscillator -d^2/dx^2 + x^2 + beta x^4 | @sec:krel-anharmonic |
-| $H_L$ | the Dirichlet Laplacian of (-L, L) plus -1 outside | @sec:krel-convergence |
+| $E_k$ | the $k$-th coefficient of the Rayleigh-Schrödinger series | @sec:krel-analytic |
+| $H_{osc}$ | the oscillator $-\frac{d^2}{dx^2} + x^2$ | @sec:krel-anharmonic |
+| $H(\beta)$ | the anharmonic oscillator $-\frac{d^2}{dx^2} + x^2 + \beta x^4$ | @sec:krel-anharmonic |
+| $H_L$ | the Dirichlet Laplacian of $(-L, L)$ plus $-1$ outside | @sec:krel-convergence |

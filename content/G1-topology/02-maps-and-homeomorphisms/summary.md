@@ -13,5 +13,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $X \cong Y$ | the spaces X and Y are homeomorphic | @sec:tmap-homeomorphisms |
-| $f^{-1}(V)$ | the preimage of V under f, the points that f maps into V | @sec:tmap-continuity |
+| $X \cong Y$ | the spaces $X$ and $Y$ are homeomorphic | @sec:tmap-homeomorphisms |
+| $f^{-1}(V)$ | the preimage of $V$ under $f$, the points that $f$ maps into $V$ | @sec:tmap-continuity |

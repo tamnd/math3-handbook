@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/13-green/summary.md
-source_hash: "4fb4272f"
+source_hash: "3aed3009"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{curl} \mathbf{F}$ | rot của một trường vectơ F; trong mặt phẳng, đó là hàm Q_x - P_y với F = (P, Q) | @sec:green-rectangle |
-| $\operatorname{div} \mathbf{F}$ | độ phân kỳ của một trường vectơ F, tổng các đạo hàm riêng của các tọa độ của nó | @sec:green-flux |
+| $\operatorname{curl} \mathbf{F}$ | rot của một trường vectơ $\mathbf{F}$; trong mặt phẳng, đó là hàm $Q_x - P_y$ với $\mathbf{F} = (P, Q)$ | @sec:green-rectangle |
+| $\operatorname{div} \mathbf{F}$ | độ phân kỳ của một trường vectơ $\mathbf{F}$, tổng các đạo hàm riêng của các tọa độ của nó | @sec:green-flux |

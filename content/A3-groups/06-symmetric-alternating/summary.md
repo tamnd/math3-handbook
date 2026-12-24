@@ -15,4 +15,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $A_n$ | the alternating group of the even permutations of n points | @sec:alt-sign |
+| $A_n$ | the alternating group of the even permutations of $n$ points | @sec:alt-sign |

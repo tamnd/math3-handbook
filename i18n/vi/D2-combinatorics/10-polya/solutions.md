@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D2-combinatorics/10-polya/solutions.md
-source_hash: "4f60b4bd"
+source_hash: "cc08a8ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -128,5 +128,5 @@ Một cây phẳng có $n$ đỉnh, khi quên thứ tự, cho một cây có g�
 :::
 
 ::: hint exr:pol-cayley-isomers
-Bỏ đi mọi lá của một cây có ít nhất 3 đỉnh làm giảm mỗi khoảng cách lớn nhất đi 1 và giữ nguyên tâm. Một cây có một đỉnh trung tâm là một đa tập các gốc có cùng chiều cao lớn nhất, có ít nhất hai gốc như vậy; một cây có một cạnh trung tâm là một cặp gốc có chiều cao bằng nhau. Có 18 đồng phân của $\mathrm{C}_8 \mathrm{H}_{18}$, và 11 cây có 8 đỉnh với bậc nhiều nhất 3, nên 7 đồng phân có một nguyên tử cacbon với 4 láng giềng cacbon.
+Bỏ đi mọi lá của một cây có ít nhất 3 đỉnh làm giảm mỗi khoảng cách lớn nhất đi 1 và giữ nguyên tâm. Một cây có một đỉnh trung tâm là một đa tập các gốc trong đó ít nhất hai gốc đạt chiều cao lớn nhất; một cây có một cạnh trung tâm là một cặp gốc có chiều cao bằng nhau. Có 18 đồng phân của $\mathrm{C}_8 \mathrm{H}_{18}$, và 11 cây có 8 đỉnh với bậc nhiều nhất 3, nên 7 đồng phân có một nguyên tử cacbon với 4 láng giềng cacbon.
 :::

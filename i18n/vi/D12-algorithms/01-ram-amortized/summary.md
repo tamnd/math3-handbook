@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D12-algorithms/01-ram-amortized/summary.md
-source_hash: "c32b3baf"
+source_hash: "1cd30470"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\Phi(D)$ | thế năng của một cấu trúc dữ liệu D, một số không âm và bằng 0 ở trạng thái ban đầu | @sec:amz-potential |
+| $\Phi(D)$ | thế năng của một cấu trúc dữ liệu $D$, một số không âm và bằng 0 ở trạng thái ban đầu | @sec:amz-potential |

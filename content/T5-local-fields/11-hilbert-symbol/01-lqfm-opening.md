@@ -12,7 +12,7 @@ It always has the solution $(0, 0, 0)$, so from now on a *zero* or a *point* is 
 
 *The prime $3$.* Let $(x, y, z)$ be a primitive zero in $\mathbb{Z}_3$. Then $x^2 + y^2 \equiv 0 \pmod 3$. The squares modulo $3$ are $0$ and $1$, so $3$ divides $x$ and $y$. Now $9$ divides $3z^2$, so $3$ divides $z$ as well. This is a contradiction, and there is no zero in $\mathbb{Q}_3$.
 
-*The prime $2$.* Let $(x, y, z)$ be a primitive zero in $\mathbb{Z}_2$. Since $-3 \equiv 1 \pmod 4$, we have $x^2 + y^2 + z^2 \equiv 0 \pmod 4$. Squares are $0$ or $1$ modulo $4$. So the sum is the number of odd coordinates, which is $1$, $2$ or $3$. This is not $0$ modulo $4$, and there is no zero in $\mathbb{Q}_2$.
+*The prime $2$.* Let $(x, y, z)$ be a primitive zero in $\mathbb{Z}_2$. Since $-3 \equiv 1 \pmod 4$, we have $x^2 + y^2 + z^2 \equiv 0 \pmod 4$. Squares are $0$ or $1$ modulo $4$. So modulo $4$ the sum is the number of odd coordinates, which is $1$, $2$ or $3$. This is not $0$ modulo $4$, and there is no zero in $\mathbb{Q}_2$.
 
 We say that $2$ and $3$ are the *bad places* of @eq:lqfm-opening. One bad place is enough to see that there is no rational zero.
 

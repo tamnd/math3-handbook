@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\tau(G)$ | số cây khung của một đồ thị G | @sec:spanning-trees |
+| $\tau(G)$ | số cây khung của một đồ thị $G$ | @sec:spanning-trees |

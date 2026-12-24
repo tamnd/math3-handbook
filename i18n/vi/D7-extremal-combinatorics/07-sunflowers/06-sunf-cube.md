@@ -1,7 +1,7 @@
 ---
 title: "Hoa hướng dương trong hình lập phương"
 source: content/D7-extremal-combinatorics/07-sunflowers/06-sunf-cube.md
-source_hash: "bcedb98d"
+source_hash: "b9a60a81"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Ta có thể thử cộng các cận $f_r(a) \le C^a$ trên mọi kích thước
 
 ## Ba cánh hoa và nhiều hơn
 
-Với ba cánh hoa, giả thuyết là một định lý. Năm 2017, E. Naslund và W. Sawin chứng minh bằng phương pháp đa thức rằng một họ như vậy có không quá $3(n+1) \sum_{k \le n/3} \binom nk$ thành viên [@naslundsawin2017]. Số này không quá $(1.89 + o(1))^n$. Chương 9 trình bày chứng minh (@thm:capm-naslund-sawin). Chứng minh đó hoàn toàn không dùng hoa hướng dương trong các họ đều, và nó không dùng được cho $r \ge 4$.
+Với ba cánh hoa, giả thuyết là một định lý. Năm 2017, E. Naslund và W. Sawin chứng minh bằng phương pháp đa thức rằng một họ như vậy có không quá $3(n+1) \sum_{k \le n/3} \binom nk$ thành viên [@naslundsawin2017]. Số này không quá $(1.89 + o(1))^n$. Chương 9 trình bày chứng minh (@thm:capm-naslund-sawin). Chứng minh đó không dùng các cận cho họ đều của chương này, và cũng không áp dụng được cho $r \ge 4$.
 
 Một bản thảo của M. Bucić, F. He và H. Lee, đề ngày 19 tháng 10 năm 2026, tuyên bố một chứng minh của giả thuyết Erdős và Szemerédi với mọi $r \ge 3$ [@bucichelee2026]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 

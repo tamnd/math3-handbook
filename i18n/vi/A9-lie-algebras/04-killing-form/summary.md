@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/04-killing-form/summary.md
-source_hash: "8a0ef001"
+source_hash: "ff55f330"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\beta_V$ | dạng vết của một môđun V của một đại số Lie, tr(x_V y_V) | @sec:kill-trace-forms |
-| $\kappa$ | dạng Killing của một đại số Lie, tr(ad x ad y) | @sec:kill-trace-forms |
-| $U^{\perp}$ | không gian trực giao của một không gian con U của một đại số Lie đối với một dạng bất biến đối xứng | @sec:kill-trace-forms |
+| $\beta_V$ | dạng vết của một môđun $V$ của một đại số Lie, $\operatorname{tr}(x_V y_V)$ | @sec:kill-trace-forms |
+| $\kappa$ | dạng Killing của một đại số Lie, $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ | @sec:kill-trace-forms |
+| $U^{\perp}$ | không gian trực giao của một không gian con $U$ của một đại số Lie đối với một dạng bất biến đối xứng | @sec:kill-trace-forms |
 | $\operatorname{rad} \kappa$ | căn của dạng Killing, các phần tử trực giao với toàn bộ đại số Lie | @sec:kill-trace-forms |

@@ -1,7 +1,7 @@
 ---
 title: "Vành định giá rời rạc đầy đủ"
 source: content/T5-local-fields/04-complete-dvrs/index.md
-source_hash: "3b1b588b"
+source_hash: "90bf5e5f"
 translator: agent
 reviewed_by: ""
 ---

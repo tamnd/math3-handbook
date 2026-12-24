@@ -1,7 +1,7 @@
 ---
 title: "Định lý Siegel và Walfisz"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/06-ansg-siegel-walfisz.md
-source_hash: "9fac2bcd"
+source_hash: "9dec7674"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $$ 2 x^{\beta_1} \le 2 x e^{-C (\log x)^{3/4}} \le 2 \exp\Big( \frac{4 \kappa^3}
 *Các hàm $\theta$ và $\pi$.* Hiệu $\psi(x; q, a) - \theta(x; q, a)$ không vượt quá tổng của $\log p$ theo các lũy thừa $p^k \le x$ với $k \ge 2$. Tổng này là $O(\sqrt x \log x)$. Với $\pi$, ta dùng phép lấy tổng từng phần, và có một khó khăn: với $t$ nhỏ, môđun $q$ có thể lớn hơn $(\log t)^A$, nên không áp dụng được phần thứ nhất. Với $t \ge \sqrt x$, ta áp dụng được nó với $A + 1$ thay cho $A$, còn các $t$ nhỏ hơn chỉ thêm $O(\sqrt x)$. @exr:ansg-pi-form hỏi các chi tiết.
 :::
 
-Đây là **định lý Siegel-Walfisz**. Trước hết $A$ được cố định, rồi $x$ mới tăng: định lý không nói gì về $q = e^{\sqrt{\log x}}$. Hằng số $\kappa$ là như nhau với mọi $A$, và ta có thể tính được nó. Mọi điều chưa biết đều nằm trong hằng số của $O_A$, vì không ai biết $C$ nhỏ đến mức nào trong @eq:ansg-bad-term-small.
+Đây là **định lý Siegel-Walfisz**. Trước hết $A$ được cố định, rồi $x$ mới tăng: định lý không nói gì về $q = e^{\sqrt{\log x}}$. Hằng số $\kappa$ là như nhau với mọi $A$, và ta có thể tính được nó. Mọi điều chưa biết đều nằm trong hằng số của $O_A$, vì chứng minh không nói $C$ nhỏ đến mức nào trong @eq:ansg-bad-term-small.
 
 *Phần hữu hiệu.* Với $A < 1$, ta có thể dùng @prop:anzr-effective thay cho @cor:ansg-zero. Khi đó $(1 - \beta_1) \log x$ ít nhất là một hằng số nhân với $\frac{(\log x)^{1 - A/2}}{(\log \log x)^3}$, và số này lớn hơn $\kappa \sqrt{\log x}$ với mọi $x$ đủ lớn. Vậy với $A < 1$, ta có thể tính được mọi hằng số. Với $1 \le A < 2$, cùng lập luận đó cho một định lý hữu hiệu với một sai số lớn hơn, chẳng hạn $x \exp( -(\log x)^\delta )$ với một $\delta < 1 - \frac A2$ cố định.
 

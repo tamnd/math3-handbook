@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $i \sim j$ | the sets B_i and B_j meet, with i ≠ j | @sec:jsn-opening |
-| $\mu$ | the sum of the probabilities of the events A_i | @sec:jsn-opening |
-| $\Delta$ | the sum of P(A_i and A_j) over the ordered pairs with i ∼ j | @sec:jsn-opening |
-| $S_r$ | the mean of the binomial coefficient of X over r | @sec:jsn-poisson |
-| $\omega(G)$ | the clique number of a graph G | @sec:jsn-clique |
-| $\alpha(G)$ | the independence number of a graph G | @sec:jsn-clique |
-| $\chi(G)$ | the chromatic number of a graph G | @sec:jsn-chromatic |
+| $i \sim j$ | the sets $B_i$ and $B_j$ meet, with $i \ne j$ | @sec:jsn-opening |
+| $\mu$ | the sum of the probabilities of the events $A_i$ | @sec:jsn-opening |
+| $\Delta$ | the sum of $\mathbb{P}(A_i \cap A_j)$ over the ordered pairs with $i \sim j$ | @sec:jsn-opening |
+| $S_r$ | the mean of the binomial coefficient of $X$ over $r$ | @sec:jsn-poisson |
+| $\omega(G)$ | the clique number of a graph $G$ | @sec:jsn-clique |
+| $\alpha(G)$ | the independence number of a graph $G$ | @sec:jsn-clique |
+| $\chi(G)$ | the chromatic number of a graph $G$ | @sec:jsn-chromatic |

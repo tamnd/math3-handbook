@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/12-lattices/solutions.md
-source_hash: "536b8cf0"
+source_hash: "43887031"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Cho $C$ là tập các $g \in SL(n, \mathbb{R})$ có các cột với độ dài
 ::: solution exr:mahl-forms
 1\. Như trong @lem:mahl-no-zero, chỉ cần chứng minh rằng $p \mid x^2 + y^2$ kéo theo $p \mid x$ và $p \mid y$. Khi đó $p^2 \mid pz^2$, nên $p \mid z$, và ta có thể chia nghiệm cho $p$. Giả sử $p$ không chia hết $y$. Khi đó $y$ có một nghịch đảo modulo $p$, và $s = xy^{-1}$ thỏa mãn $s^2 = -1$ modulo $p$. Vậy $s$ có cấp $4$ trong nhóm gồm $p - 1$ lớp khác không modulo $p$, và $4 \mid p - 1$. Điều này sai. Vậy $p \mid y$, và khi đó $p \mid x$.
 
-2\. $1^2 + 2^2 = 5 \cdot 1^2$. Với $x^2 + y^2 - 7z^2$, phần 1 cho thấy không có không điểm nào, nên các điểm nguyên là một dàn đối compact trong nhóm của dạng này. Với $x^2 + y^2 - 5z^2$, định lý không nói gì. Theo tiêu chuẩn Godement, các điểm nguyên không đối compact.
+2\. $1^2 + 2^2 = 5 \cdot 1^2$. Với $x^2 + y^2 - 7z^2$, phần 1 cho thấy không có không điểm nguyên nào ngoài $0$, nên các điểm nguyên là một dàn đối compact trong nhóm của dạng này. Với $x^2 + y^2 - 5z^2$, định lý không nói gì. Theo tiêu chuẩn Godement, các điểm nguyên không đối compact.
 :::
 
 ::: solution exr:mahl-quadratic

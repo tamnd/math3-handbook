@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P2-statistics/07-bayesian-inference/solutions.md
-source_hash: "6ba6d7cb"
+source_hash: "76562459"
 translator: agent
 reviewed_by: ""
 ---
@@ -148,6 +148,6 @@ Lấy điều kiện theo $X$: $E(\delta\theta) = E(\delta E(\theta \mid X)) = E
 :::
 
 ::: hint exr:conj-compute-hpd
-1. Trên $C \setminus D$, mật độ ít nhất bằng $c$, còn trên $D \setminus C$ nó nhỏ hơn $c$. Vì $P(D) \ge P(C)$, khối lượng xác suất của $D \setminus C$ ít nhất bằng khối lượng của $C \setminus D$, nên độ dài của nó lớn hơn.
+1. Trên $C \setminus D$, mật độ ít nhất bằng $c$, còn trên $D \setminus C$ nó nhỏ hơn $c$. Vì $P(D) \ge P(C)$, khối lượng xác suất của $D \setminus C$ ít nhất bằng khối lượng của $C \setminus D$, nên độ dài của nó ít nhất cũng bằng độ dài của $C \setminus D$.
 2. Dùng các hàm phân vị của gói `bayes`. Với $\operatorname{Beta}(3, 11)$ ở mức 95%, bạn sẽ tìm được $[0.032, 0.421]$.
 :::

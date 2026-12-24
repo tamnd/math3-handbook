@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/11-phase-plane/solutions.md
-source_hash: "13ef0219"
+source_hash: "98085492"
 translator: agent
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ và biểu thức này bằng $-d e (x - x^*)^2$.
 1. Cho $\Gamma \subset D$ là một quỹ đạo đóng. Đĩa đóng $\lVert \mathbf{x} - \mathbf{c} \rVert \le r_1$ liên thông và không gặp $\Gamma$, nên nó nằm bên trong hoặc bên ngoài $\Gamma$. Tập $\lVert \mathbf{x} - \mathbf{c} \rVert \ge r_2$ liên thông, không bị chặn và không gặp $\Gamma$, nên nó nằm bên ngoài. Nếu đĩa cũng nằm bên ngoài, thì phần bên trong của $\Gamma$ sẽ nằm trong $D$, và chứng minh của @thm:phpl-dulac trên phần bên trong của $\Gamma$ sẽ cho một mâu thuẫn. Vậy đĩa nằm bên trong $\Gamma$.
 2. Cho $\Gamma_1 \ne \Gamma_2$ là các quỹ đạo đóng trong $D$. Chúng rời nhau, và theo phần 1 cả hai đều bao quanh lỗ, nên chúng giới hạn một hình vành khăn $A \subset D$. Định lý Green trên $A$ cho
 $$ \iint_A \operatorname{div}(B\mathbf{f}) \, dx \, dy = \pm \oint_{\Gamma_1} B (f \, dy - g \, dx) \pm \oint_{\Gamma_2} B (f \, dy - g \, dx) . $$
-Dọc theo một quỹ đạo thì $dx = f \, dt$ và $dy = g \, dt$, nên $f \, dy - g \, dx = 0$ và vế phải bằng $0$. Hàm dưới dấu tích phân ở vế trái có một dấu và không triệt tiêu trên tập mở $A$, nên vế trái khác $0$, mâu thuẫn.
+Dọc theo một quỹ đạo thì $dx = f \, dt$ và $dy = g \, dt$, nên $f \, dy - g \, dx = 0$ và vế phải bằng $0$. Hàm dưới dấu tích phân ở vế trái liên tục, có một dấu và không đồng nhất bằng $0$ trên tập mở $A$, nên vế trái khác $0$, mâu thuẫn.
 3. Một quỹ đạo đóng trong $r > 1/\sqrt2$ là compact, nên nó nằm trong một hình vành khăn $1/\sqrt2 < r < r_2$. Ở đó $\operatorname{div} \mathbf{f} = 2 - 4r^2 < 0$, nên $B = 1$ là một hàm Dulac, và theo phần 2 hình vành khăn có nhiều nhất một quỹ đạo đóng. Đường tròn đơn vị là một quỹ đạo như vậy.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/solutions.md
-source_hash: "6897b4e6"
+source_hash: "628928c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ và $\exp X = (1, y)$ với $x = 0$. Theo @ex:gliea-ad-affine, $\operatorname{Ad
 :::
 
 ::: solution exr:gliea-un-quotient
-1. Các vô hướng giao hoán với các ma trận, nên $F$ là một đồng cấu. Cho $B \in U(n)$, và chọn $z$ với $z^n = \det B$. Khi đó $|z| = 1$, $\det(z^{-1}B) = 1$, và $F(z^{-1}B, z) = B$. Hạt nhân là $\{ (z^{-1}I, z) : z \in U(1), \, z^{-n} = 1 \}$. Ánh xạ $(z^{-1}I, z) \mapsto z$ đưa nó đến $n$ căn bậc $n$ của đơn vị, một nhóm cyclic.
+1. Các vô hướng giao hoán với các ma trận, nên $F$ là một đồng cấu. Cho $B \in U(n)$, và chọn $z$ với $z^n = \det B$. Khi đó $|z| = 1$, $\det(z^{-1}B) = 1$, và $F(z^{-1}B, z) = B$. Hạt nhân là $\{ (z^{-1}I, z) : z \in U(1), \, z^{-n} = 1 \}$. Ánh xạ $(z^{-1}I, z) \mapsto z$ đưa nó đến các căn bậc $n$ của đơn vị, một nhóm cyclic cấp $n$.
 2. Cho $D(w)$ là ma trận đường chéo $(w, 1, \dots, 1)$. Ánh xạ $B \mapsto \big( B \, D(\det B)^{-1}, \det B \big)$ từ $U(n)$ đến $SU(n) \times U(1)$ trơn, và $(A, w) \mapsto A \, D(w)$ là ánh xạ ngược trơn của nó. Nó không phải là một đồng cấu khi $n \ge 2$.
 3. Tâm của $SU(n) \times U(1)$ là $\{ (\zeta I, z) : \zeta^n = 1 \}$, một hợp của $n \ge 2$ đường tròn. Theo @exr:gliea-centers, tâm của $U(n)$ là một đường tròn. Một đẳng cấu sẽ cho một phép đồng phôi giữa các tâm.
 :::

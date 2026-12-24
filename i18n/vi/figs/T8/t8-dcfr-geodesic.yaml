@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dcfr-geodesic.py in Vietnamese.
+alt:
+  t8-dcfr-geodesic: "Hai hình con, mỗi hình có các điểm dàn và một đường thẳng qua gốc tọa độ. Bên trái: đường thẳng có hệ số góc 1.41, với một đường gấp khúc phía trên nó qua (0, 1) và (2, 3) và một đường gấp khúc phía dưới nó qua (1, 0), (1, 1) và (5, 7). Bên phải: đường thẳng có hệ số góc 0.63, với các đỉnh (3, 2) và (19, 12) phía trên nó và (8, 5) phía dưới nó. Các đỉnh A, B, C bên trái được đưa đến A', B', C' bên phải."

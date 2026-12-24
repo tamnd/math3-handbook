@@ -17,11 +17,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V \Subset U$ | the closure of V is compact and lies in U | @sec:esb-weak |
-| $W^{k,p}(U)$ | the Sobolev space of the functions in L^p(U) with weak derivatives up to the order k in L^p(U) | @sec:esb-spaces |
-| $H^k(U)$ | the Sobolev space W^{k,2}(U) of an open set U | @sec:esb-spaces |
-| $W_0^{k,p}(U)$ | the closure of the test functions on U in the Sobolev space W^{k,p}(U) | @sec:esb-spaces |
-| $H_0^k(U)$ | the closure of the test functions on U in the Sobolev space H^k(U) | @sec:esb-spaces |
-| $u_+$ | the positive part max(u, 0) of a function u | @sec:esb-calculus |
-| $u_-$ | the negative part max(-u, 0) of a function u | @sec:esb-calculus |
+| $V \Subset U$ | the closure of $V$ is compact and lies in $U$ | @sec:esb-weak |
+| $W^{k,p}(U)$ | the Sobolev space of the functions in $L^p(U)$ with weak derivatives up to the order $k$ in $L^p(U)$ | @sec:esb-spaces |
+| $H^k(U)$ | the Sobolev space $W^{k,2}(U)$ of an open set $U$ | @sec:esb-spaces |
+| $W_0^{k,p}(U)$ | the closure of the test functions on $U$ in the Sobolev space $W^{k,p}(U)$ | @sec:esb-spaces |
+| $H_0^k(U)$ | the closure of the test functions on $U$ in the Sobolev space $H^k(U)$ | @sec:esb-spaces |
+| $u_+$ | the positive part $\max(u, 0)$ of a function $u$ | @sec:esb-calculus |
+| $u_-$ | the negative part $\max(-u, 0)$ of a function $u$ | @sec:esb-calculus |
 | $T$ | the trace operator, which gives the boundary values of a Sobolev function | @sec:esb-traces |

@@ -17,8 +17,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{O}$ | the valuation ring of K, short for O_K | @sec:lhen-opening |
-| $\bar f$ | the reduction of a polynomial f modulo the maximal ideal | @sec:lhen-factorization |
-| $\lVert f \rVert$ | the Gauss norm of f, its largest absolute value of a coefficient | @sec:lhen-ends |
-| $\operatorname{Res}(g, h)$ | the resultant, the determinant of the multiplication by h modulo g | @sec:lhen-factorization |
-| $J(x)$ | the determinant of the matrix of derivatives of n polynomials | @sec:lhen-several |
+| $\mathcal{O}$ | the valuation ring of $K$, short for $\mathcal{O}_K$ | @sec:lhen-opening |
+| $\bar f$ | the reduction of a polynomial $f$ modulo the maximal ideal | @sec:lhen-factorization |
+| $\lVert f \rVert$ | the Gauss norm of $f$, its largest absolute value of a coefficient | @sec:lhen-ends |
+| $\operatorname{Res}(g, h)$ | the resultant, the determinant of the multiplication by $h$ modulo $g$ | @sec:lhen-factorization |
+| $J(x)$ | the determinant of the matrix of derivatives of $n$ polynomials | @sec:lhen-several |

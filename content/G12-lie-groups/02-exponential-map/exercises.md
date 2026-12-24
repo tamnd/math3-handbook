@@ -71,7 +71,7 @@ Show that each Lie group $G$ has a neighborhood $U$ of $e$ with this property: i
 :::
 
 ::: exercise exr:gexp-radius {level=2 compute=true}
-Let $X$ and $Y$ be turns about the $x$ axis and the $y$ axis by the same angle $\theta$, and let $Z_n(\theta) = \theta^n Z_n(1)$ be the parts of $X * Y$. Estimate the largest $\theta$ for which $\sum Z_n(\theta)$ converges from the numbers $|Z_n(1)|^{-1/n}$ up to $n = 60$. Then use @eq:gexp-quaternion for complex $\theta$ to find this radius exactly.
+Let $X = \theta\hat{\mathbf{e}}_1$ and $Y = \theta\hat{\mathbf{e}}_2$ in $\mathfrak{so}(3)$, so that $e^X$ and $e^Y$ are the turns about the $x$ axis and the $y$ axis by the same angle $\theta$. Let $Z_n(\theta) = \theta^n Z_n(1)$ be the parts of $X * Y$. Estimate the largest $\theta$ for which $\sum Z_n(\theta)$ converges from the numbers $|Z_n(1)|^{-1/n}$ up to $n = 60$. Then use @eq:gexp-quaternion for complex $\theta$ to find this radius exactly.
 :::
 
 ::: exercise exr:gexp-lean {level=2 lean=true}

@@ -92,5 +92,5 @@ Other estimates of Chapters 4, 6 and 7 go over in the same way. For smooth $A$, 
 1. Where does the proof of @lem:esy-caccioppoli use that $\zeta w$ has zero boundary values, in the cases (a) and (b)?
 2. Which result of Chapter 6 is not available for systems, because its proof uses the maximum principle?
 3. Why can we subtract a constant matrix from $F$ in part 2 of @lem:esy-decay?
-4. Which exponent does Step 1 lose, and why does it not matter in the end?
+4. How much of the exponent does Step 1 lose, and why does it not matter in the end?
 :::

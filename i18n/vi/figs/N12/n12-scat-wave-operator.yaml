@@ -1,0 +1,4 @@
+# The labels of figs/N12/n12-scat-wave-operator.py in Vietnamese.
+'(a)~$|e^{-itH_0} \varphi|^2$ and $|e^{-itH} \psi|^2$': '(a)~$|e^{-itH_0} \varphi|^2$ và $|e^{-itH} \psi|^2$'
+alt:
+  n12-scat-wave-operator: "Hai phần. Bên trái: với x từ -100 đến 60, tại t = -60 có một bướu nét đứt và một bướu nét liền trùng nhau ở gần x = -48, nên chỉ thấy một bướu. Tại t = 0 có một bướu tự do nét đứt với tâm tại 0 và một đường cong nét liền của chuyển động thực sự, có một đỉnh cao và hẹp ở gần gốc tọa độ và các gợn sóng ở bên trái đỉnh đó. Bên phải: theo t từ -240 đến 0, lôgarit cơ số 10 của khoảng cách giữa chuyển động thực sự và chuyển động tự do. Nó dao động nhẹ quanh -4.3 cho tới t = -180, đi lên chậm tới khoảng -3.7 tại t = -120, rồi tăng đều tới khoảng 0 tại t = 0."

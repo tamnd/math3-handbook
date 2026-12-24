@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G7-algebraic-varieties/01-affine-varieties/summary.md
-source_hash: "959c7c32"
+source_hash: "a475d33a"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{A}^n$ | không gian afin n chiều trên k | @sec:avar-topology |
-| $V(J)$ | các không điểm chung của một iđêan J | @sec:avar-topology |
-| $I(X)$, $I_X(Y)$ | iđêan của một tập, trong các đa thức và trong k[X] | @sec:avar-dictionary |
-| $k[X]$ | vành tọa độ của X | @sec:avar-dictionary |
-| $\mathfrak{m}_p$ | iđêan tối đại của điểm p | @sec:avar-dictionary |
+| $\mathbb{A}^n$ | không gian afin $n$ chiều trên $k$ | @sec:avar-topology |
+| $V(J)$ | các không điểm chung của một iđêan $J$ | @sec:avar-topology |
+| $I(X)$, $I_X(Y)$ | iđêan của một tập, trong các đa thức và trong $k[X]$ | @sec:avar-dictionary |
+| $k[X]$ | vành tọa độ của $X$ | @sec:avar-dictionary |
+| $\mathfrak{m}_p$ | iđêan tối đại của điểm $p$ | @sec:avar-dictionary |
 | $\varphi^*$ | kéo lùi theo một ánh xạ đa thức | @sec:avar-maps |
 | $X \times Y$ | tích của hai đa tạp | @sec:avar-products |
-| $D(f)$ | các điểm mà tại đó f khác 0 | @sec:avar-principal |
-| $X_f$ | tập đóng có thêm một biến, thay mặt cho D(f) | @sec:avar-principal |
-| $X(\mathbb{F}_q)$ | các điểm của X có tọa độ trong một trường hữu hạn | @sec:avar-computing |
+| $D(f)$ | các điểm mà tại đó $f$ khác 0 | @sec:avar-principal |
+| $X_f$ | tập đóng có thêm một biến, thay mặt cho $D(f)$ | @sec:avar-principal |
+| $X(\mathbb{F}_q)$ | các điểm của $X$ có tọa độ trong một trường hữu hạn | @sec:avar-computing |

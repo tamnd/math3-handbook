@@ -16,5 +16,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e(n)$ | the number of partitions of n into an even number of distinct parts | @sec:bij-partitions |
-| $o(n)$ | the number of partitions of n into an odd number of distinct parts | @sec:bij-partitions |
+| $e(n)$ | the number of partitions of $n$ into an even number of distinct parts | @sec:bij-partitions |
+| $o(n)$ | the number of partitions of $n$ into an odd number of distinct parts | @sec:bij-partitions |

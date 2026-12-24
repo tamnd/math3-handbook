@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con parabolic và phân tích Bruhat"
 source: content/G12-lie-groups/11-noncompact-groups/07-ncss-bruhat.md
-source_hash: "1e5436b8"
+source_hash: "6be94a64"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cho $\mathbb{F}$ là $\mathbb{R}$ hoặc $\mathbb{C}$, cho $G = SL(n, \mathbb{F}
 
 ::: theorem thm:ncss-bruhat (Phân tích Bruhat của $SL(n)$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. $SL(n, \mathbb{F})$ là hợp rời của các tập $BwB$ theo $n!$ hoán vị $w$.
-2. Một ma trận $g$ nằm trong $BwB$ đúng với hoán vị $w$ mà $w(j) = i$ khi và chỉ khi
+2. Cho $g \in BwB$. Khi đó $w(j) = i$ khi và chỉ khi
 $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ {#eq:ncss-corners}
 3. Mỗi $g \in BwB$ là $u\dot wb$ với đúng một $b \in B$ và đúng một $u$ trong nhóm $N_w$ gồm các ma trận tam giác trên unipotent mà phần tử $u_{ik}$ với $i < k$ là $0$ trừ khi $w^{-1}(i) > w^{-1}(k)$. Số các phần tử có thể khác không là $\ell(w)$.
 :::
@@ -49,7 +49,7 @@ $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ 
 *Tính duy nhất.* Ta có $\dot wE_{jl}\dot w^{-1} = \pm E_{w(j)w(l)}$. Vậy $N_w = N \cap \dot wN^-\dot w^{-1}$, trong đó $N^-$ là nhóm các ma trận tam giác dưới unipotent. Nói riêng, $N_w$ là một nhóm. Cho $u\dot wb = u'\dot wb'$. Khi đó $\dot w^{-1}(u'^{-1}u)\dot w = b'b^{-1}$ nằm trong $N^- \cap B = \{1\}$. Các phần tử $u_{ik}$ có thể khác không ứng với các cặp $i < k$ có $w^{-1}(i) > w^{-1}(k)$, và số các cặp này bằng số các nghịch thế của $w$.
 :::
 
-Tập $G/B$ là *đa tạp cờ*. Lớp kề $gB$ tương ứng với cờ $V_1 \subset V_2 \subset \dots \subset \mathbb{F}^n$ mà trong đó $V_j$ là không gian sinh bởi $j$ cột đầu của $g$. Theo phần 3, $G/B$ là hợp rời của $n!$ *ô* $BwB/B$. Ô của $w$ là ảnh của một ánh xạ đa thức đơn ánh $\mathbb{F}^{\ell(w)} \to G/B$, nên nó có số chiều $\ell(w)$ trên $\mathbb{F}$.
+Tập $G/B$ là *đa tạp cờ*. Lớp kề $gB$ tương ứng với cờ $V_1 \subset V_2 \subset \dots \subset \mathbb{F}^n$ mà trong đó $V_j$ là không gian sinh bởi $j$ cột đầu của $g$. Theo các phần 1 và 3, $G/B$ là hợp rời của $n!$ *ô* $BwB/B$. Ô của $w$ là ảnh của một ánh xạ đa thức đơn ánh $\mathbb{F}^{\ell(w)} \to G/B$, nên nó có số chiều $\ell(w)$ trên $\mathbb{F}$.
 
 ::: example ex:ncss-flags (Các cờ trong $\mathbb{R}^3$)
 Một cờ là một điểm $p$ của mặt phẳng xạ ảnh cùng với một đường thẳng $L$ đi qua nó. Cho $(p_0, L_0)$ là cờ của $e_1, e_2, e_3$. Sáu ô có các số chiều $0, 1, 1, 2, 2, 3$ (@fig:ncss-bruhat). Ta viết $w$ thành $w(1)w(2)w(3)$.

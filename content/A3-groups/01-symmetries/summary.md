@@ -16,14 +16,14 @@ title: Summary
 | --- | --- | --- |
 | $e$ | the identity element of a group | @sec:grp-axioms |
 | $\lvert G \rvert$ | the order of a group | @sec:grp-axioms |
-| $\mathbb{Z}/n$ | the integers modulo n under addition | @sec:grp-examples |
-| $U(n)$ | the units modulo n under multiplication, the group of units | @sec:grp-examples |
-| $\mathrm{GL}_n(F)$ | the invertible n by n matrices over a field F, the general linear group | @sec:grp-examples |
-| $\mathrm{SL}_n(F)$ | the n by n matrices of determinant 1 over a field F | @sec:grp-examples |
-| $\mathrm{O}(n)$ | the orthogonal n by n real matrices, the orthogonal group | @sec:grp-examples |
+| $\mathbb{Z}/n$ | the integers modulo $n$ under addition | @sec:grp-examples |
+| $U(n)$ | the units modulo $n$ under multiplication, the group of units | @sec:grp-examples |
+| $\mathrm{GL}_n(F)$ | the invertible $n$ by $n$ matrices over a field $F$, the general linear group | @sec:grp-examples |
+| $\mathrm{SL}_n(F)$ | the $n$ by $n$ matrices of determinant 1 over a field $F$ | @sec:grp-examples |
+| $\mathrm{O}(n)$ | the orthogonal $n$ by $n$ real matrices, the orthogonal group | @sec:grp-examples |
 | $\mathbb{T}$ | the circle group of the complex numbers of modulus 1 | @sec:grp-examples |
 | $V_4$ | the Klein four-group | @sec:grp-examples |
-| $D_n$ | the dihedral group of order 2n, the symmetries of a regular n-gon | @sec:grp-dihedral |
+| $D_n$ | the dihedral group of order $2n$, the symmetries of a regular $n$-gon | @sec:grp-dihedral |
 | $S_n$ | the symmetric group on $n$ points | @sec:grp-permutations |
 | $(a_1\ a_2\ \dots\ a_k)$ | a cycle | @sec:grp-permutations |
 | $\operatorname{ord}(g)$ | the order of an element | @sec:grp-order |

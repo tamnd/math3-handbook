@@ -49,7 +49,7 @@ so $\lVert Hf \rVert_p \le N_{p'} \lVert f \rVert_p$ by @lem:hip-converse. Hence
 :::
 
 ::: example ex:hht-constants (The constants)
-For $p = 2, 4, 8, 16$ the bounds $\cot \frac{\pi}{2p}$ are $1$, $2.4142$, $5.0273$ and $10.1532$. The step from $1$ to $2.4142$ is $1 + \sqrt2$. The bounds grow like $\frac2\pi p$. So they do not stay bounded for $p \to \infty$, in agreement with the block. The function $f = \frac{1}{1 + x^2}$ is far from this bound: $\int f^4 = \frac{5\pi}{16}$ and $\int (Hf)^4 = \frac{\pi}{16}$, so $\lVert Hf \rVert_4 = 5^{-1/4} \lVert f \rVert_4 = 0.6687 \, \lVert f \rVert_4$.
+For $p = 2, 4, 8, 16$ the bounds $\cot \frac{\pi}{2p}$ are $1$, $2.4142$, $5.0273$ and $10.1532$. The second value is $1 + \sqrt2$. The bounds grow like $\frac2\pi p$. So they do not stay bounded for $p \to \infty$, in agreement with the block. The function $f = \frac{1}{1 + x^2}$ is far from this bound: $\int f^4 = \frac{5\pi}{16}$ and $\int (Hf)^4 = \frac{\pi}{16}$, so $\lVert Hf \rVert_4 = 5^{-1/4} \lVert f \rVert_4 = 0.6687 \, \lVert f \rVert_4$.
 :::
 
 ::: remark rem:hht-best-constant (The best constants)

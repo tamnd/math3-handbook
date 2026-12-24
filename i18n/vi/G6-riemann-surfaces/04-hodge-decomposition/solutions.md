@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/solutions.md
-source_hash: "2a44ec4d"
+source_hash: "774a3d07"
 translator: agent
 reviewed_by: ""
 ---

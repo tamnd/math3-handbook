@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $a^n$ | the n-th power of a, the product of n factors each equal to a | @sec:exp-powers |
-| $a^0$ | the zero power of a nonzero number a, equal to 1 | @sec:exp-zero-negative |
-| $a^{-n}$ | the power of a nonzero number a with the negative exponent -n, equal to 1/a^n | @sec:exp-zero-negative |
-| $a \times 10^n$ | a number in scientific notation, with 1 <= a < 10 and an integer n | @sec:exp-scientific |
+| $a^n$ | the $n$-th power of $a$, the product of $n$ factors each equal to $a$ | @sec:exp-powers |
+| $a^0$ | the zero power of a nonzero number $a$, equal to 1 | @sec:exp-zero-negative |
+| $a^{-n}$ | the power of a nonzero number $a$ with the negative exponent $-n$, equal to $\frac{1}{a^n}$ | @sec:exp-zero-negative |
+| $a \times 10^n$ | a number in scientific notation, with $1 \le a < 10$ and an integer $n$ | @sec:exp-scientific |

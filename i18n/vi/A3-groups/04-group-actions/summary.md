@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A3-groups/04-group-actions/summary.md
-source_hash: "9b6c6e21"
+source_hash: "1e0e403a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $G \cdot x$ | quỹ đạo của x | @sec:act-orbits |
-| $G_x$ | nhóm con ổn định của x | @sec:act-orbits |
-| $X^g$ | các điểm được g giữ cố định | @sec:act-orbits |
-| $X^G$ | các điểm được mọi phần tử của G giữ cố định | @sec:act-orbits |
-| $\operatorname{cl}(x)$ | lớp liên hợp của x | @sec:act-class-equation |
-| $C_G(x)$ | tâm hóa tử của x | @sec:act-class-equation |
-| $N_G(H)$ | chuẩn hóa tử của nhóm con H | @sec:act-class-equation |
+| $G \cdot x$ | quỹ đạo của $x$ | @sec:act-orbits |
+| $G_x$ | nhóm con ổn định của $x$ | @sec:act-orbits |
+| $X^g$ | các điểm được $g$ giữ cố định | @sec:act-orbits |
+| $X^G$ | các điểm được mọi phần tử của $G$ giữ cố định | @sec:act-orbits |
+| $\operatorname{cl}(x)$ | lớp liên hợp của $x$ | @sec:act-class-equation |
+| $C_G(x)$ | tâm hóa tử của $x$ | @sec:act-class-equation |
+| $N_G(H)$ | chuẩn hóa tử của nhóm con $H$ | @sec:act-class-equation |

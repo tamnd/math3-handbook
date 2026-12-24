@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-fpos-dense.py in Vietnamese.
+'(a)~dense': '(a)~trù mật'
+'(b)~not dense': '(b)~không trù mật'
+alt:
+  f9-fpos-dense: "Hai bản sao của cây nhị phân với bốn tầng nằm dưới gốc, gốc ở trên cùng. Bên trái, các đỉnh có dãy chứa 0 rồi đến 1 được tô màu, và mọi đỉnh nằm dưới các đỉnh này cũng được tô màu. Mỗi đỉnh có các đỉnh được tô màu nằm dưới nó hoặc có thể đi đến một đỉnh như vậy ở xa hơn bên dưới. Bên phải, các đỉnh có 1 ở một trong hai vị trí đầu được tô màu. Đỉnh 00 có một vòng tròn, và không có đỉnh nào nằm dưới nó được tô màu."

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N13-harmonic-analysis/04-singular-integrals/summary.md
-source_hash: "7bcf07e9"
+source_hash: "0ca0ad62"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ reviewed_by: ""
 | $T_\varepsilon$, $T_{\varepsilon,R}$ | các tích phân bị cắt | @sec:hcz-main |
 | $S^{n-1}$ | mặt cầu đơn vị | @sec:hcz-homogeneous |
 | $R_j$ | các phép biến đổi Riesz | @sec:hcz-riesz |
-| $T^* f$ | tích phân bị cắt cực đại của T | @sec:hcz-truncations |
+| $T^* f$ | tích phân bị cắt cực đại của $T$ | @sec:hcz-truncations |

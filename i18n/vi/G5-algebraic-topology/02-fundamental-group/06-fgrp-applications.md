@@ -1,7 +1,7 @@
 ---
 title: "Những ứng dụng đầu tiên"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "494a8b3f"
+source_hash: "602d1585"
 translator: agent
 reviewed_by: ""
 ---

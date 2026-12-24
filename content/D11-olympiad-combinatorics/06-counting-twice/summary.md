@@ -14,4 +14,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $p_n(k)$ | the number of permutations of 1, ..., n with exactly k fixed points | @sec:dbc-weights |
+| $p_n(k)$ | the number of permutations of $1, \dots, n$ with exactly $k$ fixed points | @sec:dbc-weights |

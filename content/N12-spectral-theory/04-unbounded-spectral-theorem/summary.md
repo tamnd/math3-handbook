@@ -15,9 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $D_f$ | the domain of the integral of a Borel function f against a projection-valued measure | @sec:spub-integrals |
-| $E(\Omega)$ | the spectral projection of a self-adjoint operator for the Borel set Omega | @sec:spub-theorem |
-| $f(A)$ | the functional calculus of a self-adjoint operator A applied to a Borel function f | @sec:spub-multiplication |
-| $A_D^{+}$ | the Dirichlet operator -d^2/dx^2 on the half-line, with u(0) = 0 | @sec:spub-examples |
-| $\Delta_{\mathrm{per}}$ | the periodic Laplacian d^2/dx^2 on [0, 1] | @sec:spub-compact-resolvent |
-| $A_L$ | the operator -d^2/dx^2 on a periodic box of length L | @sec:spub-computing |
+| $D_f$ | the domain of the integral of a Borel function $f$ against a projection-valued measure | @sec:spub-integrals |
+| $E(\Omega)$ | the spectral projection of a self-adjoint operator for the Borel set $\Omega$ | @sec:spub-theorem |
+| $f(A)$ | the functional calculus of a self-adjoint operator $A$ applied to a Borel function $f$ | @sec:spub-multiplication |
+| $A_D^{+}$ | the Dirichlet operator $-\frac{d^2}{dx^2}$ on the half-line, with $u(0) = 0$ | @sec:spub-examples |
+| $\Delta_{\mathrm{per}}$ | the periodic Laplacian $\frac{d^2}{dx^2}$ on $[0, 1]$ | @sec:spub-compact-resolvent |
+| $A_L$ | the operator $-\frac{d^2}{dx^2}$ on a periodic box of length $L$ | @sec:spub-computing |

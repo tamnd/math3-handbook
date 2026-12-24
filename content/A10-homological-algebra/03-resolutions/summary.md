@@ -15,8 +15,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $P_n$ | the term of degree $-n$ of a projective resolution | @sec:resl-objects |
-| $\mathbb{Z}_U$ | the subsheaf of the constant sheaf with stalk 0 outside the open set U | @sec:resl-enough-injectives |
-| $\Omega_n(P)$ | the n-th syzygy in the resolution P | @sec:resl-length |
+| $\mathbb{Z}_U$ | the subsheaf of the constant sheaf with stalk 0 outside the open set $U$ | @sec:resl-enough-injectives |
+| $\Omega_n(P)$ | the $n$-th syzygy in the resolution $P$ | @sec:resl-length |
 | $\operatorname{pd} M$ | the projective dimension of a module | @sec:resl-length |
 | $\operatorname{id} M$ | the injective dimension of a module | @sec:resl-length |
 | $E(M)$ | the injective hull of a module | @sec:resl-hulls |

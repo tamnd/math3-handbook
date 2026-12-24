@@ -17,4 +17,4 @@ title: Summary
 | --- | --- | --- |
 | $h$ | the step size of a one-step method | @sec:osm-one-step |
 | $\Phi(t, y; h)$ | the increment function of a one-step method | @sec:osm-one-step |
-| $\tau_{n + 1}$ | the local truncation error of a one-step method at step n + 1 | @sec:osm-one-step |
+| $\tau_{n + 1}$ | the local truncation error of a one-step method at step $n + 1$ | @sec:osm-one-step |

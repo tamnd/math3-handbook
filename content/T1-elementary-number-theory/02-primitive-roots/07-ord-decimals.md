@@ -28,7 +28,7 @@ The same holds in every base $b$. The period of $1/p$ in base $b$ is $\operatorn
 
 ## Artin's conjecture
 
-Are there infinitely many full-period primes? In @fig:ord-decimal-periods they are more than a third of the primes, and among the primes below $10^5$, 10 is a primitive root for 37.7% of them, and 2 for 37.6% of them. Nobody knows whether there are infinitely many.
+Are there infinitely many full-period primes? In @fig:ord-decimal-periods they are more than a third of the primes, and among the primes below $10^5$, 10 is a primitive root for 37.7% of them, and 2 for 37.6% of them. It is a conjecture that there are infinitely many, and the end of this section says what is known.
 
 ::: remark rem:ord-artin (The statement of the conjecture)
 Let $a$ be an integer that is not $-1$ and not a square. Then $a$ is a primitive root modulo infinitely many primes.
@@ -36,7 +36,7 @@ Let $a$ be an integer that is not $-1$ and not a square. Then $a$ is a primitive
 
 The two exceptions are needed. The unit $-1$ has order at most 2. A square $a = b^2$ has $a^{(p-1)/2} = b^{p-1} \equiv 1$ for every odd prime $p \nmid b$, so its order is at most $(p - 1)/2$. Emil Artin proposed **Artin's conjecture** in 1927. He also gave a guess for the proportion of primes with $a$ as a primitive root. For $a = 2$ and for $a = 10$ his guess is about $0.3739558$, close to the counts above.
 
-What is known is less, and harder than anything in this book. In 1967 Christopher Hooley proved the conjecture, with Artin's proportion, under the generalized Riemann hypothesis, an unproved claim about the zeros of functions attached to number fields [@hooley1967]. In 1986 Roger Heath-Brown proved, with no unproved hypothesis, that at most two primes $a$ fail the conjecture [@heathbrown1986]. So at least one of 2, 3 and 5 is a primitive root modulo infinitely many primes. But for no single $a$, not even 2, is this known.
+What is known is less, and harder than anything in this book. In 1967 Christopher Hooley proved the conjecture, with Artin's proportion, under the generalized Riemann hypothesis, an unproved claim about the zeros of functions attached to number fields [@hooley1967]. In 1986 Roger Heath-Brown proved, with no unproved hypothesis, that at most two primes $a$ fail the conjecture [@heathbrown1986]. So at least one of 2, 3 and 5 is a primitive root modulo infinitely many primes. But for no single $a$, not even 2, is a refereed proof known as of December 2026. A preprint of OpenAI, dated October 4, 2026, claims that each integer $a$ other than $-1$ and the squares is a primitive root modulo infinitely many primes [@openai2026l]. It does not claim Artin's proportion, and this chapter does not use it.
 
 ::: check chk:ord-decimals
 1. Find the decimal periods of $1/21$ and $1/27$ with @prop:ord-decimal-period.

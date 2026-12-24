@@ -8,7 +8,7 @@ There are 78498 primes up to $x = 10^6$. For a modulus $q$ they share $\varphi(q
 Dots: the largest error $|\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}|$ over the classes $a$ prime to $q$, for $x = 10^6$ and each $q \le 300$. Small dashes: the marks $\frac{\sqrt x}{\varphi(q)}$ below 180.
 :::
 
-All these errors are small, and the generalized Riemann hypothesis says that they always are. Nobody can prove this for one large modulus. This chapter proves it on average over the moduli: the sum of the largest errors for all $q$ up to nearly $\sqrt x$ is smaller than $x$ by any fixed power of $\log x$. In many applications this does the work of the hypothesis.
+All these errors are small, and the generalized Riemann hypothesis says that they always are. The hypothesis is not proved, not even for a single modulus. This chapter proves that the errors are small on average over the moduli. The sum of the largest errors for all $q$ up to nearly $\sqrt x$ is smaller than $x$ by any fixed power of $\log x$. In many applications this does the work of the hypothesis.
 
 ## Goals
 
@@ -16,7 +16,7 @@ After this chapter you can:
 
 - move the error in a class to primitive characters, and say what each step costs;
 - prove the mean value theorem for $\psi(y, \chi)$ from Vaughan's identity and the large sieve;
-- prove the Bombieri-Vinogradov theorem, and name the one step whose constant cannot be computed;
+- prove the Bombieri-Vinogradov theorem, and name the one step whose proof gives no way to compute the constant;
 - find the mean square of the errors for moduli up to $x$, and the mean number of divisors of $p - 1$;
 - say what a level of distribution is, and compute the errors for all moduli up to $Q$.
 

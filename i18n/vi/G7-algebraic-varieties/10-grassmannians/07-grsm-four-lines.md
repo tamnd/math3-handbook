@@ -1,7 +1,7 @@
 ---
 title: "Bốn đường thẳng"
 source: content/G7-algebraic-varieties/10-grassmannians/07-grsm-four-lines.md
-source_hash: "c227e261"
+source_hash: "c10ded82"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cho $k$ là một trường đóng đại số có đặc số bất kỳ.
 $$ Q(sm + tn) = Q(m)s^2 + B(m, n)st + Q(n)t^2 . $$ {#eq:grsm-pencil-form}
    Ma trận của $B$ trong cơ sở $m, n$ có định thức $4Q(m)Q(n) - B(m, n)^2 \ne 0$. Vậy biệt thức của dạng @eq:grsm-pencil-form khác $0$. Dạng này khác $0$, và nó là tích của hai dạng tuyến tính (@prop:pvar-line-hypersurface). Nếu hai dạng ấy tỉ lệ với nhau thì dạng đã cho sẽ là $c(\alpha s + \beta t)^2$ với biệt thức $(2c\alpha\beta)^2 - 4c^2\alpha^2\beta^2 = 0$. Vậy có đúng hai không điểm. Lập luận này cũng đúng trong đặc số $2$.
 
-   *Một tập mở.* Đa tạp $\mathrm{Gr}(2, 4)^4$ bất khả quy theo @prop:vdim-product. Trên mỗi tích của bốn bản đồ $\Delta$ là một đa thức theo các tọa độ của các bản đồ. Vậy $\Delta \ne 0$ là một điều kiện mở. Theo phần 2, phần này không dùng phần 1, ma trận $A$ với các phần tử đường chéo $0$ và $1$ cho bốn đường thẳng có $\Delta = 1$. Vậy tập mở khác rỗng.
+   *Một tập mở.* Đa tạp $\mathrm{Gr}(2, 4)^4$ bất khả quy theo @prop:vdim-product. Trên mỗi tích của bốn bản đồ $\Delta$ là một đa thức theo các tọa độ của các bản đồ. Vậy $\Delta \ne 0$ là một điều kiện mở. Theo phần 2, phần này không dùng phần 1, ma trận đường chéo $A$ với các phần tử $0$ và $1$ cho bốn đường thẳng có $\Delta = 1$. Vậy tập mở khác rỗng.
 2. *Các tọa độ.* Cho $L_i = \mathbb{P}(U_i)$ với các mặt phẳng $U_i \subset k^4$. Vì $U_1 \cap U_2 = 0$, ta có $k^4 = U_2 \oplus U_1$, và ta viết các vectơ là $(u, v)$ với $u \in U_2$ và $v \in U_1$. Vậy $L_1$ là $u = 0$ và $L_2$ là $v = 0$. Mặt phẳng $U_3$ chỉ giao với $U_1$ và $U_2$ tại $0$, nên cả hai phép chiếu $U_3 \to U_2$ và $U_3 \to U_1$ là các đẳng cấu. Do đó $U_3$ là đồ thị của một đẳng cấu $U_1 \to U_2$. Ta chọn một cơ sở của $U_1$ và lấy ảnh của nó làm cơ sở của $U_2$. Khi đó $L_3$ là $u = v$. Mặt phẳng $U_4$ chỉ giao với $U_2$ tại $0$. Vậy nó là đồ thị của một ánh xạ tuyến tính $U_1 \to U_2$, tức là $L_4$ là $u = Av$.
 
    *Các đường cắt chung.* Theo @ex:grsm-golden, với lập luận đúng cho mọi ma trận $A$, các đường cắt chung là các đường thẳng $T_a$ với các vectơ riêng $a$ của $A$. Các vectơ tỉ lệ với nhau cho cùng một đường thẳng. Các đường thẳng riêng khác nhau cho các đường thẳng khác nhau, vì $T_a$ cắt $L_2$ tại $[a : 0]$. Một ma trận $2 \times 2$ trên $k$ có hai đường thẳng riêng nếu các trị riêng của nó khác nhau. Nếu trị riêng duy nhất là $\lambda$ thì các đường thẳng riêng là các đường thẳng của $\ker(A - \lambda)$. Hạt nhân này có số chiều $1$, hoặc nó là $k^2$ và $A = \lambda$.

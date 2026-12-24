@@ -1,7 +1,7 @@
 ---
 title: Lôgarit
 source: content/N5-complex-analysis/02-complex-power-series/06-cps-logarithm.md
-source_hash: "00c7a793"
+source_hash: "818ced77"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Các vết cắt khác cho các nhánh khác. Với $\alpha$ thực, gọi $\arg
 @fig:cps-log-branch theo dõi acgumen của $e^{it}$ một cách liên tục khi $t$ chạy từ $0$ tới $2\pi$. Nó bắt đầu tại $0$ và kết thúc tại $2\pi$, dù điểm đã quay về $1$. Một lôgarit liên tục sẽ phải quay về giá trị ban đầu của nó. Chứng minh biến hình ảnh này thành một lập luận.
 
 ::: figure fig:cps-log-branch {fig=n5-cps-log-branch width=0.65}
-Acgumen của điểm $e^{it}$ của đường tròn đơn vị, với $0 \le t \le 2\pi$. Khi được theo dõi liên tục, nó bằng $t$, và nó tăng thêm $2\pi = 6.283$ sau một vòng (màu đậm). Acgumen chính $\operatorname{Arg} e^{it}$ (màu thứ hai) trùng với nó cho tới $t = \pi$, rồi nhảy xuống một lượng $2\pi$.
+Acgumen của điểm $e^{it}$ của đường tròn đơn vị, với $0 \le t \le 2\pi$. Khi được theo dõi liên tục, nó bằng $t$, và nó tăng thêm $2\pi = 6.283$ sau một vòng (nét liền). Acgumen chính $\operatorname{Arg} e^{it}$ (nét đứt) trùng với nó cho tới $t = \pi$, rồi nhảy xuống một lượng $2\pi$.
 :::
 
 ::: proposition prop:cps-no-global-log (Không có lôgarit trên mặt phẳng thủng)

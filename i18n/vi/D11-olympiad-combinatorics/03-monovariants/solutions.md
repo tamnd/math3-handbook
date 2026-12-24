@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D11-olympiad-combinatorics/03-monovariants/solutions.md
-source_hash: "a7c808d8"
+source_hash: "1cefac05"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Số quả bóng có thể tăng: một quả bóng nhãn 3 có thể trở thà
 :::
 
 ::: solution exr:mono-conway-rows
-Với mục tiêu ở hàng $r$, ô của hàng trên cùng dưới đường thẳng ở cột của $T$ có khoảng cách $r$, và phép tính của Mục 3 cho trọng số $x^r (1 + x)/(1 - x)^2 = x^r \cdot x^{-1} \cdot x^{-4} = x^{r - 5}$. Với các hàng 4, 3, 2 và 1, giá trị này là $x^{-1} \approx 1.618$, $x^{-2} \approx 2.618$, $x^{-3} \approx 4.236$ và $x^{-4} \approx 6.854$. Mỗi giá trị đều lớn hơn 1, nên một đội quân hữu hạn đủ lớn có thể nặng ít nhất 1, và đơn biến không cho mâu thuẫn nào. Thật vậy, các đội quân gồm 2, 4, 8 và 20 người lính đạt tới các hàng này.
+Với mục tiêu ở hàng $r$, ô của hàng trên cùng dưới đường thẳng ở cột của $T$ có khoảng cách $r$, và phép tính của Mục 3 cho trọng số $x^r (1 + x)/(1 - x)^2 = x^r \cdot x^{-1} \cdot x^{-4} = x^{r - 5}$. Với các hàng 4, 3, 2 và 1, giá trị này là $x^{-1} \approx 1.618$, $x^{-2} \approx 2.618$, $x^{-3} \approx 4.236$ và $x^{-4} \approx 6.854$. Mỗi giá trị đều lớn hơn 1, nên một đội quân hữu hạn đủ lớn có thể nặng ít nhất 1, và đơn biến không cho mâu thuẫn nào. Thật vậy, các đội quân gồm 20, 8, 4 và 2 người lính đạt tới các hàng này.
 :::
 
 ::: solution exr:mono-parliament

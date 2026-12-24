@@ -72,7 +72,7 @@ For $a = \frac12$ the left side is $4 \sum_{n \in \mathbb{Z}} \frac{1}{(2n + 1)^
 
 Alternating sums use $\frac{\pi}{\sin \pi z}$ in place of $\pi \cot \pi z$. By @ex:res-cot it has the residue $(-1)^n$ at the integer $n$, and it is bounded on the squares $C_N$ in the same way. So $\sum (-1)^n f(n)$ is minus the sum of the residues of $\frac{\pi f(z)}{\sin \pi z}$ at the poles of $f$. The details are in @exr:res-mitrinovic.
 
-The same proof with the function $\frac{\pi}{\sin \pi z}$, which has the residue $(-1)^n$ at $n$, gives alternating sums (@exr:res-mitrinovic). The coefficient of $z^3$ in @eq:res-cot-series gives $\sum 1/n^4 = \pi^4/90$ (@exr:res-zeta-four). Chapter 12 returns to these values as values of the zeta function.
+The coefficient of $z^3$ in @eq:res-cot-series gives $\sum 1/n^4 = \pi^4/90$ (@exr:res-zeta-four). Chapter 12 returns to these values as values of the zeta function.
 
 ::: check chk:res-sums
 1. Compute $\operatorname{Res}\big( \frac{\pi \cot \pi z}{z^2 + 4}, 2i \big)$.

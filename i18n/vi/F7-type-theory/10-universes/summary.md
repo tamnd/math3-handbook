@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F7-type-theory/10-universes/summary.md
-source_hash: "806889c8"
+source_hash: "8b66ecd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $*$, $\square$, $\triangle$ | các loại của hệ λU⁻ của Hurkens | @sec:univ-girard-paradox |
+| $*$, $\square$, $\triangle$ | các loại của hệ $\lambda U^-$ của Hurkens | @sec:univ-girard-paradox |
 | $\mathrm{El}$ | phép giải mã của một vũ trụ kiểu Tarski | @sec:univ-hierarchy |
 | $\mathrm{imax}\,l\,m$ | cấp bằng 0 nếu $m$ bằng 0, và bằng giá trị lớn nhất của $l$ và $m$ trong trường hợp còn lại | @sec:univ-levels |
 | $[\![l]\!]_\rho$ | giá trị của một biểu thức cấp tại một phép gán $\rho$ | @sec:univ-levels |

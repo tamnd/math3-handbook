@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng phân nhánh hiền"
 source: content/T5-local-fields/06-unramified-ramified/06-lunr-tame.md
-source_hash: "f54bf6ea"
+source_hash: "f358b7de"
 translator: agent
 reviewed_by: ""
 ---

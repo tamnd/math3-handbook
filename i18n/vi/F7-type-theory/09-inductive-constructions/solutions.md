@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/09-inductive-constructions/solutions.md
-source_hash: "88ec79bb"
+source_hash: "97f72ec5"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ example : Ev 2 := EO.esucc 1 (EO.osucc 0 EO.zero)
         ∀ {a : Bool} {a_1 : Nat} (t : EO a a_1), motive a a_1 t
 ```
 
-Động cơ duy nhất nhận chỉ số Boole trước. Giá trị của nó tại `true` là `motive_1` của `Even.rec`, và giá trị tại `false` là `motive_2`. Như trong chứng minh của @prop:cic-mutual, động cơ của hàm đệ quy nguyên thủy tương hỗ được định nghĩa từ hai động cơ ấy bằng `Bool.rec` trên chỉ số thứ nhất.
+Động cơ duy nhất nhận chỉ số Boole trước. Giá trị của nó tại `true` là `motive_1` của `Even.rec`, và giá trị tại `false` là `motive_2`. Như trong chứng minh của @prop:cic-mutual, động cơ của hàm đệ quy nguyên thủy của họ kiểu `EO` được định nghĩa từ hai động cơ ấy bằng `Bool.rec` trên chỉ số thứ nhất.
 :::
 
 ::: solution exr:cic-rose-rec
