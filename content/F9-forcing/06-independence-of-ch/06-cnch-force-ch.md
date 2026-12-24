@@ -20,7 +20,7 @@ Let $(p_n)_{n \in \omega}$ be a sequence in $M$ of conditions of $\mathbb{P}$ wi
 Each $p_{n + 1}$ is a function that extends $p_n$. So $q$ is a function. It is in $M$, since the sequence is. In $M$ its domain is a countable union of countable sets, so it is countable.
 :::
 
-For finite conditions this is false. The conditions $\{(0, 0)\}$, $\{(0, 0), (1, 0)\}, \dots$ of $\operatorname{Fn}(\omega, 2)$ have no common extension.
+For finite conditions this is false. The conditions $\{(0, 0)\}$, $\{(0, 0), (1, 0)\}, \dots$ of $\operatorname{Fn}(\omega, 2)$ have no common extension. We use the lemma as in @fig:cnch-countable-conditions: one condition $q$ decides infinitely many values.
 
 ::: figure fig:cnch-countable-conditions {fig=f9-cnch-countable-conditions width=0.92}
 A decreasing sequence of countable conditions, drawn as longer and longer pieces of a table row. Each $p_{n + 1}$ decides one more value of the function $f$. The union $q$ is again a condition, and it decides all values. So the whole function $f$ is already in $M$.
