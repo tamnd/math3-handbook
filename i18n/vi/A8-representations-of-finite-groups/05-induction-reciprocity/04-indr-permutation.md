@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng hoán vị"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/04-indr-permutation.md
-source_hash: "a58e28fd"
+source_hash: "eb9b3804"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \langle \pi, \pi \rangle_G = \langle 1, \operatorname{Res}\pi \rangle_H = \fr
 Đây là số quỹ đạo của $H$ trên $X$, theo bổ đề Burnside cho $H$.
 :::
 
-::: theorem thm:indr-doubly-transitive (Các tác động bắc cầu kép)
+::: theorem thm:indr-doubly-transitive (Các tác động bắc cầu kép) {lean="none: chứng minh cần việc một đặc trưng hoán vị hạng 2 bằng 1 cộng một đặc trưng bất khả quy, điều này dựa vào phân tích thành các đặc trưng bất khả quy và được để lại cho một lượt sau"}
 Cho $G$ tác động bắc cầu lên một tập hữu hạn $X$ với $|X| \ge 2$, với đặc trưng hoán vị $\pi$. Khi đó $\pi - 1$ là một đặc trưng, và nó bất khả quy đúng khi tác động là bắc cầu kép.
 :::
 

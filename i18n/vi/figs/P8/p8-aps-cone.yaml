@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-aps-cone.py in Vietnamese.
+'(a)~a corner': '(a)~một đỉnh'
+'(b)~an edge': '(b)~một cạnh'
+alt:
+  p8-aps-cone: "Hai hình với hình vuông của chuẩn l1, có các đỉnh nằm trên các trục. (a) Một góc phần tư được tô mở sang trái từ đỉnh (1, 0), và một đường thẳng dốc chỉ chạm góc này tại đỉnh đó. (b) Nửa mặt phẳng nằm dưới cạnh qua (1/2, 1/2) được tô, và một đường thẳng qua điểm này đi vào hình vuông."

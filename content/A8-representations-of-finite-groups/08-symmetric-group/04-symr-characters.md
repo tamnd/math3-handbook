@@ -12,7 +12,7 @@ Let $\lambda$ have the blocks $R_1, \dots, R_k$ and let $\nu$ have the blocks $B
 $$ A(s)_{ij} = |s(R_i) \cap B_j| . $$
 Row $i$ of $A(s)$ has the sum $|s(R_i)| = \lambda_i$, and column $j$ has the sum $|B_j| = \nu_j$.
 
-::: lemma lem:symr-double-cosets (Double cosets of Young subgroups)
+::: lemma lem:symr-double-cosets (Double cosets of Young subgroups) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 Let $\lambda$ and $\nu$ be partitions of $n$.
 
 1. The rule $S_\nu s S_\lambda \mapsto A(s)$ is a bijection from $S_\nu \backslash S_n / S_\lambda$ onto the set of the matrices of nonnegative integers with the row sums $\lambda_1, \dots, \lambda_k$ and the column sums $\nu_1, \dots, \nu_l$.
@@ -26,7 +26,7 @@ Let $\lambda$ and $\nu$ be partitions of $n$.
 
 ## The common constituent
 
-::: theorem thm:symr-unique-common (One common constituent)
+::: theorem thm:symr-unique-common (One common constituent) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 Let $\lambda$ and $\mu$ be partitions of $n$.
 
 1. $\langle \xi^\lambda, \varepsilon\xi^{\mu'} \rangle$ is the number of matrices with entries $0$ and $1$, the row sums $\lambda_1, \lambda_2, \dots$ and the column sums $\mu'_1, \mu'_2, \dots$.
@@ -44,7 +44,7 @@ By @lem:symr-double-cosets with $\nu = \mu'$, $K_s$ permutes each set $s(R_i) \c
 
 We write $\chi^\lambda$ for the common constituent of $\xi^\lambda$ and $\varepsilon\xi^{\lambda'}$. For $\lambda = (2, 2)$ we have $\lambda' = (2, 2)$ and $\xi^{(2, 2)} = 1 + \chi_3 + \chi_2$ from @sec:symr-young-modules. The sign twist is $\operatorname{sgn} + \chi_3' + \chi_2$, so $\chi^{(2, 2)} = \chi_2$.
 
-::: theorem thm:symr-irreducibles (The irreducible characters of $S_n$)
+::: theorem thm:symr-irreducibles (The irreducible characters of $S_n$) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 The characters $\chi^\lambda$, for the partitions $\lambda$ of $n$, are distinct, and they are all the irreducible characters of $S_n$.
 :::
 
@@ -56,7 +56,7 @@ Let $\chi^\lambda = \chi^\mu$. This character is a constituent of $\xi^\lambda$ 
 
 Conjugation of partitions matches the sign twist of characters (@fig:symr-conjugate).
 
-::: proposition prop:symr-conjugate (Trivial, sign and standard characters, and conjugation)
+::: proposition prop:symr-conjugate (Trivial, sign and standard characters, and conjugation) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 Let $n \ge 2$, and let $\pi$ be the permutation character of $S_n$ on $\{1, \dots, n\}$.
 
 1. $\chi^{(n)} = 1$ and $\chi^{(1^n)} = \varepsilon$.

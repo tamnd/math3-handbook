@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/P8-high-dimensional-probability/99-back/02-p8-where-next.md
-source_hash: "4d630e3b"
+source_hash: "865d25d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Bất đẳng thức Sobolev lôgarit của Chương 5 cũng cho biết một x�
 
 Năm cuốn sách sau đề cập đến phần lớn nội dung của cuốn này, mỗi cuốn có thứ tự và phong cách riêng.
 
-- R. Vershynin, *High-Dimensional Probability*, gần với các Chương 1 đến 3 và 6 đến 11 của chúng tôi. Cuốn này có nhiều ứng dụng trong khoa học dữ liệu.
+- R. Vershynin, *High-Dimensional Probability*, gần với các Chương 1 đến 3 và 6 đến 11 của chúng tôi, và với bất đẳng thức độ lệch của ma trận trong Chương 12. Cuốn này có nhiều ứng dụng trong khoa học dữ liệu.
 - S. Boucheron, G. Lugosi và P. Massart, *Concentration Inequalities*, đi sâu hơn vào phương pháp entropy của Chương 5 và vào các bất đẳng thức của Chương 4.
 - M. Ledoux, *The Concentration of Measure Phenomenon*, trình bày cùng hiện tượng này trong hình học, trong các xích Markov và trong các không gian tích.
 - M. J. Wainwright, *High-Dimensional Statistics*, áp dụng các công cụ này vào việc ước lượng, với các tốc độ chặt.

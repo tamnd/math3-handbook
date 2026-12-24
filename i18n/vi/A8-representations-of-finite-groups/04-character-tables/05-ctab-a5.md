@@ -1,7 +1,7 @@
 ---
 title: "Bảng đặc trưng của A5"
 source: content/A8-representations-of-finite-groups/04-character-tables/05-ctab-a5.md
-source_hash: "c17f1294"
+source_hash: "98e69e54"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các bậc đến giờ cho $1 + 9 + 9 + 16 = 35$, nên bậc cuối cùng là $
 
 Bình phương đối xứng cho một cách nhìn thứ hai về $\chi_5$. Theo @prop:chor-sym-alt, $\operatorname{Sym}^2$ của $\chi_3$ có các giá trị $\frac{1}{2}(\chi_3(h)^2 + \chi_3(h^2))$. Vì $g^2 \in K'$ và $(g^2)^2 = g^4 \in K$, điều này cho $6, 2, 0, 1, 1$. Tích trong của nó với $1$ là $\frac{1}{60}(6 + 30 + 12 + 12) = 1$, và $\operatorname{Sym}^2\chi_3 - 1 = \chi_5$. Vậy $\chi_5$ là đặc trưng của biểu diễn trên các dạng toàn phương trên $\mathbb{R}^3$ có vết $0$.
 
-::: theorem thm:ctab-a5 (Bảng đặc trưng của A5)
+::: theorem thm:ctab-a5 (Bảng đặc trưng của A5) {lean="none: phát biểu là một phép tính với một bảng đặc trưng cụ thể, được để lại cho một lượt sau"}
 Bảng đặc trưng của $A_5$ như sau, với $\varphi = (1 + \sqrt{5})/2$.
 
 | | $1$ | $(1\ 2)(3\ 4)$ | $(1\ 2\ 3)$ | $(1\ 2\ 3\ 4\ 5)$ | $(1\ 3\ 5\ 2\ 4)$ |

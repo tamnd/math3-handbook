@@ -13,7 +13,7 @@ $$ \mathbb{E} \sup_{d(s, t) < \delta} \lvert X_s - X_t \rvert \le 37 K \int_0^\d
 If @eq:chn-exponential holds, then $37K$ can be replaced by $26$.
 :::
 
-For part 2 the chains start at a net of radius $\delta$. Two points with a distance below $\delta$ then have chains that end in two points of this net, and these are also close to each other.
+For part 2 each chain leads from a point to a net of radius $\delta$. If two points have a distance below $\delta$, then the ends of their chains in this net are also close to each other.
 
 ::: proof
 *A bound for finite sets.* Let $\Delta = \Delta(T)$. If $\delta \ge \Delta$, then @eq:chn-two-point is stronger than @eq:chn-modulus. So let $0 < \delta < \Delta$, and let $F \subseteq T$ be finite. Put $r_k = 2^{-k} \delta$ for $k \ge 0$. Let $U_k$ be a net with $M_k = N(T, d, r_k)$ points and balls of radius $r_k$, and give each $s \in U_k$, $k \ge 1$, a parent in $U_{k-1}$ with a distance less than $r_{k-1}$. For $t \in F$ let $t_m \in U_m$ satisfy $d(t, t_m) < r_m$, and follow the parents down to $t_0 \in U_0$. Then
@@ -66,7 +66,7 @@ The last sum is the Fourier series of a parabola. So $N([0, 2\pi], d, \varepsilo
 
 ## Moments in place of tails {#sec:chn-p4-link link=P4}
 
-P4 proves continuity from moments: if $\mathbb{E} \lvert X_s - X_t \rvert^p \le C \lvert s - t \rvert^{1+b}$ with $b > 0$, then there is a continuous version (@thm:bmc-kolmogorov-chentsov, with $\alpha = p$ and $\beta = b$). For $1 + b \le p$ this is also chaining, for the distance $\lvert s - t \rvert^{(1+b)/p}$ and with $N^{1/p}$ in place of $\sqrt{\log N}$ (@exr:chn-moments). For Brownian motion the moments give only Hölder orders below $\frac12$. P4 also has the exact constant for @eq:chn-brownian-modulus: by @thm:bpth-levy-modulus the ratio of the modulus and $\sqrt{2\delta \log(1/\delta)}$ tends to $1$ almost surely.
+P4 proves continuity from moments: if $\mathbb{E} \lvert X_s - X_t \rvert^p \le C \lvert s - t \rvert^{1+b}$ with $b > 0$, then there is a continuous version (@thm:bmc-kolmogorov-chentsov, with $\alpha = p$ and $\beta = b$). For $1 + b \le p$ this is also chaining, for the distance $\lvert s - t \rvert^{(1+b)/p}$ and with $N^{1/p}$ in place of $\sqrt{\log N}$ (@exr:chn-moments). For Brownian motion the moments give only Hölder orders below $\frac12$. P4 also has the exact constant for @eq:chn-brownian-modulus: by @thm:bpth-levy-modulus the ratio of the modulus and $\sqrt{2\delta \log(1/\delta)}$ tends to $1$ almost surely for $\delta \to 0$.
 
 ::: check chk:chn-continuity
 1. The process $(Y_t)$ of @ex:chn-bad-version has the constant $K$ as small as we like. Which version does @thm:chn-continuity give?

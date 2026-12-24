@@ -1,7 +1,7 @@
 ---
 title: "Định lý Burnside"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/05-bpq-milestone.md
-source_hash: "e0f0a70d"
+source_hash: "97db5b65"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A3 đã phát biểu định lý Burnside là @thm:solv-burnside và để phầ
 
 ## Các lớp có cỡ là lũy thừa nguyên tố
 
-::: theorem thm:bpq-prime-power-class (Các lớp có cỡ lũy thừa nguyên tố)
+::: theorem thm:bpq-prime-power-class (Các lớp có cỡ lũy thừa nguyên tố) {lean="none: Mathlib chưa có định lý Burnside về các nhóm cấp p^a q^b, và chứng minh của nó dựa vào bổ đề lớp của Burnside, phần này được để lại cho một lượt sau"}
 Cho $p$ là một số nguyên tố và $k \ge 1$. Nếu một nhóm hữu hạn $G$ có một lớp gồm $p^k$ phần tử, thì $G$ không đơn.
 :::
 
@@ -34,7 +34,7 @@ $$ 1 \cdot 1 + 1 \cdot 1 + 2 \cdot 2 + 3 \cdot (-1) + 3 \cdot (-1) = 0 . $$
 
 ## Định lý
 
-::: theorem thm:bpq-burnside (Định lý $p^a q^b$ của Burnside)
+::: theorem thm:bpq-burnside (Định lý $p^a q^b$ của Burnside) {lean="none: Mathlib chưa có định lý Burnside về các nhóm cấp p^a q^b, và chứng minh của nó dựa vào bổ đề lớp của Burnside, phần này được để lại cho một lượt sau"}
 Cho $p$ và $q$ là các số nguyên tố và $a, b \ge 0$. Mọi nhóm cấp $p^aq^b$ đều giải được.
 :::
 

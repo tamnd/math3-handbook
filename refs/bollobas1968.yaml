@@ -1,0 +1,9 @@
+key: bollobas1968
+type: inproceedings
+authors: [Béla Bollobás]
+title: Weakly k-saturated graphs
+booktitle: Beiträge zur Graphentheorie, Internationales Kolloquium Manebach 1967
+year: 1968
+pages: 25-31
+open: false
+note: Introduces weakly saturated graphs and asks for their least number of edges.

@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Clifford"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/04-mck-clifford.md
-source_hash: "d7a203ba"
+source_hash: "7d45e13e"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Với $\chi \in \operatorname{Irr}(G)$ và $\theta \in \operatorname{Irr}(N)$, t
 
 ## Định lý Clifford
 
-::: theorem thm:mck-clifford (Định lý Clifford)
+::: theorem thm:mck-clifford (Định lý Clifford) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Cho $\chi \in \operatorname{Irr}(G)$, và cho $\theta$ là một thành phần bất khả quy của $\operatorname{Res}_N\chi$. Cho $\theta_1 = \theta, \theta_2, \dots, \theta_t$ là các liên hợp phân biệt của $\theta$ dưới $G$. Khi đó
 $$ \operatorname{Res}_N\chi = e\,(\theta_1 + \theta_2 + \dots + \theta_t), $$
 trong đó $e = \langle \operatorname{Res}_N\chi, \theta \rangle$ và $t = [G : I_G(\theta)]$. Đặc biệt, $\chi(1) = et\,\theta(1)$.
@@ -53,7 +53,7 @@ Bốn đặc trưng tuyến tính của $V_4$, cùng các giá trị của chún
 
 Cho $\theta \in \operatorname{Irr}(N)$ và $I = I_G(\theta)$. Các đặc trưng của $G$ nằm trên $\theta$ đến từ các đặc trưng của nhóm nhỏ hơn $I$.
 
-::: proposition prop:mck-clifford-correspondence (Tương ứng Clifford)
+::: proposition prop:mck-clifford-correspondence (Tương ứng Clifford) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Ánh xạ $\eta \mapsto \operatorname{Ind}_I^G\eta$ là một song ánh từ $\operatorname{Irr}(I \mid \theta)$ lên $\operatorname{Irr}(G \mid \theta)$.
 :::
 
@@ -73,7 +73,7 @@ Như vậy bài toán cho $G$ trên $\theta$ trở thành bài toán cho $I$ tr�
 
 ## Nhóm con chỉ số hai
 
-::: corollary cor:mck-index-two (Thu hẹp về một nhóm con chỉ số 2)
+::: corollary cor:mck-index-two (Thu hẹp về một nhóm con chỉ số 2) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Cho $N$ có chỉ số $2$ trong $G$, cho $\varepsilon$ là đặc trưng tuyến tính của $G$ có hạt nhân $N$, và cho $\chi \in \operatorname{Irr}(G)$. Khi đó hoặc $\operatorname{Res}_N\chi$ bất khả quy, hoặc nó là tổng của hai đặc trưng bất khả quy liên hợp phân biệt có bậc $\chi(1)/2$. Trường hợp thứ hai xảy ra khi và chỉ khi $\chi = 0$ bên ngoài $N$, tức là khi $\chi\varepsilon = \chi$.
 :::
 

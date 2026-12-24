@@ -1,7 +1,7 @@
 ---
 title: "Khi p chia hết cấp của nhóm"
 source: content/A8-representations-of-finite-groups/11-modular-representations/01-modr-opening.md
-source_hash: "3d631d07"
+source_hash: "103fe9f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vậy với $p = 3$, môđun $k^3$ không là tổng của các môđun đơn, v
 
 Với $G = C_p$, sự thất bại là hoàn toàn. Hãy nhớ lại các khối Jordan của A4, @thm:canf-jordan.
 
-::: proposition prop:modr-cyclic-p (Các môđun của $C_p$ trong đặc số $p$)
+::: proposition prop:modr-cyclic-p (Các môđun của $C_p$ trong đặc số $p$) {lean="none: phát biểu cần cấu trúc của các module trên k[x]/((x - 1)^p), phần này dài và được để lại cho một lượt sau"}
 Cho $G = \langle g \rangle$ có cấp $p$, và cho $\operatorname{char} k = p$.
 
 1. $k[G] \cong k[x]/((x - 1)^p)$, với $g \mapsto x$.

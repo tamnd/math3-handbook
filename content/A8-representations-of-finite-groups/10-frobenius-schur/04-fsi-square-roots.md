@@ -6,7 +6,7 @@ title: Counting square roots
 
 For $g \in G$ let $r(g)$ be the number of $x \in G$ with $x^2 = g$. Then $r(1) - 1$ is the number of elements of order $2$. Frobenius and Schur found that the indicators give $r$ [@frobeniusschur1906].
 
-::: theorem thm:fsi-square-roots (Counting square roots)
+::: theorem thm:fsi-square-roots (Counting square roots) {lean="none: the proof rests on the theorem that the Frobenius-Schur indicator gives the type, which is left to a later pass"}
 For each $g \in G$,
 $$ r(g) = \sum_{\chi \in \operatorname{Irr}(G)} \nu(\chi)\,\chi(g). $$
 :::
@@ -52,7 +52,7 @@ For the eleven groups of the book the test finds agreement at every class. For e
 
 Section 8.6 found that $\sum_\lambda f^\lambda$ is $1, 2, 4, 10, 26$ for $n = 1, \dots, 5$, with $f^\lambda$ the number of paths to $\lambda$ in Young's lattice (@sec:symr-lattice). This section uses two facts from Chapter 9. By @cor:ytab-rational, every irreducible character of $S_n$ is the character of a representation over $\mathbb{Q}$. By @cor:ytab-dimension, $\chi^\lambda(1) = f^\lambda$.
 
-::: corollary cor:fsi-symmetric-involutions (Involutions and Young's lattice)
+::: corollary cor:fsi-symmetric-involutions (Involutions and Young's lattice) {lean="none: the proof rests on the theorem that the Frobenius-Schur indicator gives the type, which is left to a later pass"}
 The number of permutations $\sigma \in S_n$ with $\sigma^2 = 1$ is $\sum_\lambda f^\lambda$, with the sum over the partitions $\lambda$ of $n$.
 :::
 
