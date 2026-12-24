@@ -4,7 +4,7 @@ title: Irreducible characters are a basis
 
 The irreducible characters are orthonormal in $\mathcal{C}(G)$, so they are linearly independent, and there are at most $r$ of them, where $r$ is the number of classes. For $S_3$ and $S_4$ we found exactly $3$ and $5$. This section shows that this always happens.
 
-::: theorem thm:chor-basis (Irreducible characters are a basis)
+::: theorem thm:chor-basis (Irreducible characters are a basis) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 The irreducible characters of $G$ form an orthonormal basis of $\mathcal{C}(G)$.
 :::
 
@@ -18,7 +18,7 @@ The count is the only step that needs A6. @exr:chor-basis-fourier proves the the
 The class functions of $S_3$ as vectors in $\mathbb{R}^3$, with the value on each class $C$ scaled by $\sqrt{|C|/6}$. The three irreducible characters become $(0.408, 0.707, 0.577)$, $(0.408, -0.707, 0.577)$ and $(0.816, 0, -0.577)$. They are three orthonormal vectors, so they are a basis.
 :::
 
-::: corollary cor:chor-sum-squares (Counting irreducible characters)
+::: corollary cor:chor-sum-squares (Counting irreducible characters) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 The number of irreducible characters of $G$ is the number of conjugacy classes of $G$, and $|G| = \sum_{\chi \in \operatorname{Irr}(G)}\chi(1)^2$.
 :::
 
@@ -36,7 +36,7 @@ The degrees of the irreducible characters of $S_4$ as squares of the sides $1, 1
 
 Let $f: G \to \mathbb{C}$ be any function, not only a class function. For a representation $\rho$, put $\hat{f}(\rho) = \sum_{g}f(g)\rho(g)$, a matrix of the size of $\rho$. For each class of irreducible representations choose one, $\rho$, of degree $d_\rho$. For $G = C_n$ all $\rho$ have degree $1$, and $\hat f$ is the [[discrete-fourier-transform|discrete Fourier transform]].
 
-::: theorem thm:chor-fourier-inversion (Fourier inversion and Plancherel)
+::: theorem thm:chor-fourier-inversion (Fourier inversion and Plancherel) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 Let $f, h: G \to \mathbb{C}$, and put $h^{*}(g) = \overline{h(g^{-1})}$. Then
 $$ f(g) = \frac{1}{|G|}\sum_{\rho}d_\rho\operatorname{tr}\bigl(\rho(g^{-1})\hat{f}(\rho)\bigr), $$
 $$ \sum_{g \in G}f(g)\overline{h(g)} = \frac{1}{|G|}\sum_{\rho}d_\rho\operatorname{tr}\bigl(\hat{f}(\rho)\widehat{h^{*}}(\rho)\bigr), $$

@@ -1,7 +1,7 @@
 ---
 title: "Môđun đơn và môđun không phân tích được"
 source: content/A8-representations-of-finite-groups/11-modular-representations/02-modr-indecomposable.md
-source_hash: "e75d7ded"
+source_hash: "28149764"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nếu $p \mid |G|$ thì $J \ne 0$. Thật vậy, $N = \sum_{g \in G} g$ sinh m�
 
 Với một $p$-nhóm, căn lớn hết mức có thể. Cho $\varepsilon: k[G] \to k$ gửi $\sum a_gg$ tới $\sum a_g$. Hạt nhân $I$ của nó là iđêan bổ sung, với cơ sở gồm các $g - 1$ với $g \ne 1$.
 
-::: proposition prop:modr-p-group (Các nhóm có cấp là lũy thừa của $p$)
+::: proposition prop:modr-p-group (Các nhóm có cấp là lũy thừa của $p$) {lean="none: chứng minh cần một vectơ cố định của một p-nhóm trong đặc số p và căn Jacobson của k[G], phần này dài và được để lại cho một lượt sau"}
 Cho $\operatorname{char} k = p$.
 
 1. Nếu $G$ là một $p$-nhóm thì môđun tầm thường là $k[G]$-môđun đơn duy nhất.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý môđun con"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/03-ytab-submodule.md
-source_hash: "de32250d"
+source_hash: "d1d7f9f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Với một môđun con $U$, phần bù trực giao $U^\perp$ là một môđun 
 
 ## Định lý môđun con của James
 
-::: lemma lem:ytab-submodule (Định lý môđun con)
+::: lemma lem:ytab-submodule (Định lý môđun con) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $t$ là một bảng Young có hình dạng $\lambda$.
 
 1. Cho $s$ là một bảng Young có hình dạng $\mu$, một phân hoạch của $n$. Nếu hai số trong một hàng của $s$ nằm trong cùng một cột của $t$ thì $\kappa_t\{s\} = 0$. Nếu $\mu = \lambda$ và không có hai số nào trong một hàng của $s$ nằm trong cùng một cột của $t$ thì $\kappa_t\{s\} = \pm e_t$.
@@ -36,7 +36,7 @@ Bây giờ cho $\mu = \lambda$, và không có hai số nào trong một hàng c
 
 ## Các môđun Specht là các môđun bất khả quy
 
-::: theorem thm:ytab-irreducible (Các môđun Specht bất khả quy)
+::: theorem thm:ytab-irreducible (Các môđun Specht bất khả quy) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$.
 
 1. $S^\lambda$ bất khả quy.
@@ -54,7 +54,7 @@ Vậy $M^\lambda = S^\lambda \oplus (S^\lambda)^\perp$, trong đó $S^\lambda$ m
 
 ## Ma trận hữu tỉ
 
-::: corollary cor:ytab-rational (Biểu diễn hữu tỉ)
+::: corollary cor:ytab-rational (Biểu diễn hữu tỉ) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Mọi biểu diễn bất khả quy của $S_n$ trên $\mathbb{C}$ đều tương đương với một biểu diễn bằng các ma trận số hữu tỉ.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phân hoạch và các lớp"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/01-symr-opening.md
-source_hash: "aa705f5d"
+source_hash: "15f480e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một phân hoạch của $n$ là một danh sách $\lambda = (\lambda_1, \lambd
 
 ## Số các đặc trưng
 
-::: proposition prop:symr-class-count (Đếm các đặc trưng của $S_n$)
+::: proposition prop:symr-class-count (Đếm các đặc trưng của $S_n$) {lean="none: chứng minh cần việc số đặc trưng bất khả quy bằng số lớp liên hợp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Số các đặc trưng bất khả quy của $S_n$ bằng số $p(n)$ các phân hoạch của $n$.
 :::
 
