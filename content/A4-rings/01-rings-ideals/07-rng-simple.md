@@ -21,7 +21,7 @@ Conversely, suppose that $0$ and $R$ are the only ideals, and let $a \neq 0$. Th
 
 For $\mathbb{Z}/n$ with $n \geq 2$ the theorem agrees with @sec:rng-ideals. The ideals of $\mathbb{Z}/n$ match the divisors of $n$, so there are exactly two of them when $n$ is prime. So $\mathbb{Z}/n$ is a field exactly when $n$ is prime, which is also what @prop:rng-zn-unit-or-zero-divisor gives.
 
-The same proof works for a division ring $D$ that is not commutative: a nonzero left ideal, right ideal or two-sided ideal contains a unit, so it is $D$. The converse direction of the proof needs commutativity, as the next subsection shows.
+The same proof works for a division ring $D$ that is not commutative: a nonzero left ideal, right ideal or two-sided ideal contains a unit, so it is $D$. The converse direction of the proof needs commutativity, as the subsection on matrix rings below shows.
 
 ## Homomorphisms out of a field
 

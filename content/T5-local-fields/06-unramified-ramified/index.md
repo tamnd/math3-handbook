@@ -2,7 +2,7 @@
 title: Unramified and totally ramified extensions
 ---
 
-How many quadratic extensions has $\mathbb{Q}_2$? The square classes answer this question: there are eight of them (@ex:lcdv-square-classes-two), and all except the class of $1$ give a field. @fig:lunr-opening shows the seven fields. One of them is different from the others.
+How many quadratic extensions does $\mathbb{Q}_2$ have? The square classes answer this question: there are eight of them (@ex:lcdv-square-classes-two), and all except the class of $1$ give a field. @fig:lunr-opening shows the seven fields. One of them is different from the others.
 
 ::: figure fig:lunr-opening {fig=t5-lunr-opening width=0.95}
 The seven quadratic extensions $\mathbb{Q}_2(\sqrt d)$ of $\mathbb{Q}_2$. For $d = 5$ the residue field grows from $\mathbb{F}_2$ to $\mathbb{F}_4$, with $e = 1$ and $f = 2$. For the other six $d$ a new level $\frac12$ appears, with $e = 2$ and $f = 1$. The number under each field is the valuation of the discriminant of the minimal polynomial of a generator of the ring of integers.

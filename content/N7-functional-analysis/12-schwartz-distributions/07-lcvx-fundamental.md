@@ -40,7 +40,7 @@ $$ \iint_{|x| = \varepsilon} \Big( \frac{1}{4 \pi \varepsilon} \partial_r \varph
 The first part is at most $\varepsilon \sup |\nabla \varphi|$, and the second part is the mean of $\varphi$ over the sphere, which tends to $\varphi(0)$.
 :::
 
-The constants are the inverses of the length of the unit circle and the area of the unit sphere. @exr:lcvx-heat treats the heat operator.
+Up to sign, the constants are the inverses of the length of the unit circle and the area of the unit sphere. @exr:lcvx-heat treats the heat operator.
 
 ## Convolution and the solution of Lu = f
 

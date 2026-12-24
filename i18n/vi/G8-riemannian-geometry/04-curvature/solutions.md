@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/04-curvature/solutions.md
-source_hash: "e416b6cc"
+source_hash: "3deb6d9b"
 translator: agent
 reviewed_by: ""
 ---

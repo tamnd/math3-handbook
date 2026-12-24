@@ -113,6 +113,6 @@ The terms of the mass formula. Each box is a subfield $L$ of $\bar K$, and its h
 
 ::: check chk:lunr-finite
 1. Use @eq:lunr-d-formula to show that $d(L) \leq n - 1 + n\,v_K(n)$ in characteristic $0$. Which polynomials reach this value?
-2. How many quadratic extensions has $\mathbb{Q}_2(i)$?
+2. How many quadratic extensions does $\mathbb{Q}_2(i)$ have?
 3. Compute $d(L)$ for a root of $x^3 + 3x^2 + 3$ and for a root of $x^3 - 3$ over $\mathbb{Q}_3$.
 :::

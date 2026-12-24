@@ -171,7 +171,7 @@ $$ \int_Q |f| \log^+ |f| \, dx = \int_1^\infty \frac1\alpha \int_{\{|f| > \alpha
 
 *Below.* Let $N \ge 2$ and $0 < \varepsilon < \frac18$. Let $f = \frac{1}{2\varepsilon}$ on the intervals $(j - \varepsilon, j + \varepsilon)$ for $j = 0, \dots, N - 1$, and $f = 0$ elsewhere. Each block has the integral $1$, so $\lVert f \rVert_1 = N$.
 
-Let $x \in [0, N - 1]$, and let $s \le \frac12$ be the distance of $x$ from the nearest integer. The interval with center $x$ and radius $s + \varepsilon$ holds one block. The interval with the radius $1 - s + \varepsilon$ holds the two blocks next to $x$. If $x$ is an integer, it holds at least two blocks as well. So
+Let $x \in [0, N - 1]$, and let $s \le \frac12$ be the distance of $x$ from the nearest integer. The interval with center $x$ and radius $s + \varepsilon$ holds at least one block. The interval with the radius $1 - s + \varepsilon$ holds the two blocks next to $x$. If $x$ is an integer, it holds at least two blocks as well. So
 $$ Mf(x) \ge \max\Big( \frac{1}{2(s + \varepsilon)} , \; \frac{1}{1 - s + \varepsilon} \Big) . $$
 The first number falls with $s$ and the second grows. They are equal for $s = \frac{1 - \varepsilon}{3}$, with the value $\alpha_\varepsilon = \frac{3}{2(1 + 2\varepsilon)}$. So $Mf \ge \alpha_\varepsilon$ on $[0, N - 1]$. For $0 < s < \frac{1 - \varepsilon}{3}$ the first bound also holds at $x = -s$ and at $x = N - 1 + s$, and it is above $\alpha_\varepsilon$ there. So for each $\alpha < \alpha_\varepsilon$ the set $\{Mf > \alpha\}$ has a length of at least $N - 1 + \frac23 (1 - \varepsilon)$, and
 $$ C \ge \frac{\alpha}{N} \Big( N - \frac13 - \frac{2\varepsilon}{3} \Big) . $$

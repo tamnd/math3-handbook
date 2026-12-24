@@ -1,7 +1,7 @@
 ---
 title: "Chỗ các định lý dừng lại"
 source: content/A9-lie-algebras/03-nilpotent-solvable/06-nsol-limits.md
-source_hash: "c2b920e0"
+source_hash: "8b67ea29"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Chứng minh của @thm:nsol-lie hỏng ở bổ đề. Ở đây $K = [L, L] = 
 
 Hàm Go `CommonEigenvectorsMod` thử mọi đường thẳng của $\mathbb{F}_p^p$ với $p = 2, 3, 5, 7$. Nó tìm được $p$ đường thẳng riêng của $y$, một đường thẳng riêng của $x$, và không có đường thẳng chung nào.
 
-Trên $\mathbb{R}$ các trị riêng có thể không tồn tại. Các phép quay
+Trên $\mathbb{R}$ các trị riêng có thể không tồn tại. Các bội thực của phép quay một phần tư vòng $J$
 
 $$
 L = \mathbb{R} J, \qquad J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix},

@@ -2,7 +2,7 @@
 title: Ramification and the Kummer-Dedekind theorem
 ---
 
-For which primes $p$ does the congruence $x^2 \equiv -5 \pmod p$ have a solution? For $3$, $7$, $23$, $29$ and $41$ it has one, and for $11$, $13$, $17$, $19$, $31$ and $37$ it has none. In @fig:ramk-opening the primes below $100$ stand in the columns of their last residues modulo $20$. The two kinds of primes never share a column. So the prime $p$ enters the answer only by its residue modulo $20$, and a finite table replaces infinitely many questions. Why does $20$ know the answer?
+For which primes $p$ does the congruence $x^2 \equiv -5 \pmod p$ have a solution? For $3$, $7$, $23$, $29$ and $41$ it has one, and for $11$, $13$, $17$, $19$, $31$ and $37$ it has none. In @fig:ramk-opening the primes below $100$ stand in the columns of their least residues modulo $20$. The two kinds of primes never share a column. So the prime $p$ enters the answer only by its residue modulo $20$, and a finite table replaces infinitely many questions. Why does $20$ know the answer?
 
 ::: figure fig:ramk-opening {fig=t2-ramk-opening width=0.95}
 The primes below $100$ that are prime to $20$, each in the column of its residue modulo $20$. A filled point is a prime $p$ for which $x^2 \equiv -5 \pmod p$ has a solution, and a hollow point is a prime for which it has none. Every column has only one kind.

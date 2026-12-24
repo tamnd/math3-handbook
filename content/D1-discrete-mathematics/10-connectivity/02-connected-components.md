@@ -43,7 +43,7 @@ Each component is connected, and each edge of $G$ lies in exactly one component,
 A graph with ten vertices and three components, each inside a dashed frame. No edge goes from one frame to another. The vertex on the right is isolated.
 :::
 
-A component is a largest connected subgraph. If a connected subgraph $H$ of $G$ contains a vertex of the component $G[S]$, then all vertices of $H$ are in $S$, and $H$ is a subgraph of $G[S]$. The number of components is an invariant: isomorphic graphs have the same number of components, since an isomorphism maps walks to walks.
+A component is a maximal connected subgraph. If a connected subgraph $H$ of $G$ contains a vertex of the component $G[S]$, then all vertices of $H$ are in $S$, and $H$ is a subgraph of $G[S]$. The number of components is an invariant: isomorphic graphs have the same number of components, since an isomorphism maps walks to walks.
 
 ## Edges and components
 

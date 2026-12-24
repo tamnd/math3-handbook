@@ -74,7 +74,7 @@ The period of the pendulum against the energy. The curve is $4K(\kappa)$ for the
 
 ## Central fields
 
-::: proposition prop:larn-central-frequencies (Actions and frequencies of a central field)
+::: proposition prop:larn-central-frequencies (Actions and frequencies of a central field) {lean="none: it takes the action-angle variables from the theorem on them, which is not in Lean"}
 In the plane, let $M > 0$, and let $r_{\min} < r_{\max}$ be turning points with $U_{\mathrm{eff}} = E$ and $U_{\mathrm{eff}}' \ne 0$ at both, and $U_{\mathrm{eff}} < E$ between them. The states with these $E$, $M$ and $r_{\min} \le r \le r_{\max}$ form an invariant torus. Its actions are
 $$ I_\theta = M , \qquad I_r = \frac1\pi\int_{r_{\min}}^{r_{\max}}\sqrt{2m\bigl( E - U_{\mathrm{eff}}(r) \bigr)}\,dr . $$ {#eq:larn-radial-action}
 Let $T_r$ be the time from one nearest point to the next, and let $\Delta\theta$ be the growth of $\theta$ in this time. Then the frequencies are

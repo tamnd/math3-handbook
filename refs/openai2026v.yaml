@@ -1,0 +1,11 @@
+key: openai2026v
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: An algebra of infinite little finitistic dimension
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/paper.pdf
+open: true
+note: Claims an algebra of finite dimension over the complex numbers whose finite projective dimensions are not bounded, so that the finitistic dimension conjecture would be false. Not refereed.

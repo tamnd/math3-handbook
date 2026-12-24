@@ -118,7 +118,7 @@ The program gives the following numbers, with $r$ the rank of Section 12.1, $L^*
 | 389a | 2 | $+1$ | 0.7593165003 | 4.9804251217 | 0.1524601779 | 1 | 0.7593165003 |
 | 5077a | 3 | $-1$ | 1.7318499001 | 4.1516879831 | 0.4171435588 | 1 | 1.7318499001 |
 
-The regulators come from the generators of Section 12.1, with $\langle P, Q \rangle = \hat{h}(P + Q) - \hat{h}(P) - \hat{h}(Q)$. They are not 0. In every row the last two columns agree to ten digits, so @eq:bsdm-strong predicts $m = 1$.
+The regulators come from the generators of Section 12.1, with $\langle P, Q \rangle = \hat{h}(P + Q) - \hat{h}(P) - \hat{h}(Q)$. They are not 0. In every row the column $L^*$ and the last column agree to ten digits, so @eq:bsdm-strong predicts $m = 1$.
 
 @fig:bsdm-l-graph plots $L(E, s)$ near $s = 1$ with the function `Value`, which evaluates @eq:bsdm-lambda-integral.
 

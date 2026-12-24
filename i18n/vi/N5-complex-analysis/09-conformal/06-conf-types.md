@@ -1,7 +1,7 @@
 ---
 title: Điểm bất động và các kiểu
 source: content/N5-complex-analysis/09-conformal/06-conf-types.md
-source_hash: "ab763a98"
+source_hash: "63e49e5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $T$ là một ánh xạ Möbius khác ánh xạ đồng nhất, với một 
 Phần 1 là phép đếm số điểm bất động ở trên. Trong các trường hợp còn lại, theo @eq:conf-trace-multiplier, $t = k + \frac{1}{k} = \tau^2 - 2$, và $k, \frac1k$ là các nghiệm của $k^2 - t k + 1 = 0$. Nếu $t = 2\cos\alpha$ với $0 < \alpha < 2\pi$, các nghiệm là $e^{\pm i\alpha}$. Điều này bao gồm các $t$ thực trong $[-2, 2)$, tức là $\tau^2 \in [0, 4)$. Nếu $t > 2$ là số thực, các nghiệm là số dương, và chúng khác $1$. Ngược lại, nếu $|k| = 1$, thì $t = 2 \operatorname{Re} k$ nằm trong $[-2, 2]$, và nếu $k > 0$, thì $t \ge 2$. Vậy trong trường hợp còn lại, $t$ không thực hoặc $t < -2$, hệ số nhân có $|k| \ne 1$ và không phải là số dương.
 :::
 
-Một số sách gọi mọi ánh xạ có $|k| \ne 1$ là loxodromic, khi đó các ánh xạ hyperbolic là các ánh xạ loxodromic thuộc một loại đặc biệt. Với một ma trận thực, $\tau^2$ là số thực dương, nên các tự đẳng cấu của $\mathbb{H}$ không bao giờ là loxodromic.
+Một số sách gọi mọi ánh xạ có $|k| \ne 1$ là loxodromic, khi đó các ánh xạ hyperbolic là các ánh xạ loxodromic thuộc một loại đặc biệt. Với một ma trận thực, $\tau^2$ là số thực không âm, nên các tự đẳng cấu của $\mathbb{H}$ không bao giờ là loxodromic.
 
 ## Phép lặp
 

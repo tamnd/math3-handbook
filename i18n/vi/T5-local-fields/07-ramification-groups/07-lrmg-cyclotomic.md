@@ -1,7 +1,7 @@
 ---
 title: "Các trường sinh bởi căn của đơn vị"
 source: content/T5-local-fields/07-ramification-groups/07-lrmg-cyclotomic.md
-source_hash: "4d81092d"
+source_hash: "7ed3c68a"
 translator: agent
 reviewed_by: ""
 ---

@@ -30,7 +30,7 @@ Let $(e_k)_{k \ge 1}$ be an orthonormal sequence in a Hilbert space $H$, and $(c
 :::
 
 ::: proof
-Let $S_n = \sum_{k \le n} c_k e_k$. By Pythagoras, $\lVert S_n - S_m \rVert^2 = \sum_{m < k \le n} |c_k|^2$ for $m < n$. So $(S_n)$ is a Cauchy sequence if and only if $\sum |c_k|^2 < \infty$. Since $H$ is complete, a Cauchy sequence converges. The norm of the sum is the limit of $\lVert S_n \rVert^2 = \sum_{k \le n} |c_k|^2$.
+Let $S_n = \sum_{k \le n} c_k e_k$. By Pythagoras, $\lVert S_n - S_m \rVert^2 = \sum_{m < k \le n} |c_k|^2$ for $m < n$. So $(S_n)$ is a Cauchy sequence if and only if $\sum |c_k|^2 < \infty$. Since $H$ is complete, a Cauchy sequence converges. The square of the norm of the sum is the limit of $\lVert S_n \rVert^2 = \sum_{k \le n} |c_k|^2$.
 
 Let $s$ and $s'$ be the sums of the series in two orders. For each $j$, $\langle e_j, s \rangle = c_j = \langle e_j, s' \rangle$, by the continuity of the inner product. So $s - s' \perp e_j$ for each $j$. Both $s$ and $s'$ are limits of finite combinations of the $e_k$, so by continuity $\langle s - s', s \rangle = \langle s - s', s' \rangle = 0$. Thus $\lVert s - s' \rVert^2 = \langle s - s', s \rangle - \langle s - s', s' \rangle = 0$.
 :::

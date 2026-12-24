@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của nhóm chuẩn"
 source: content/T5-local-fields/07-ramification-groups/08-lrmg-norm-index.md
-source_hash: "87912f06"
+source_hash: "b3a7b219"
 translator: agent
 reviewed_by: ""
 ---

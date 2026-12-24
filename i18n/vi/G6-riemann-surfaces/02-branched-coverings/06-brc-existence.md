@@ -1,7 +1,7 @@
 ---
 title: Định lý tồn tại Riemann
 source: content/G6-riemann-surfaces/02-branched-coverings/06-brc-existence.md
-source_hash: "52fe828d"
+source_hash: "98d084ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $\rho \colon \pi_1(\mathbb{P}^1 \setminus B, y_0) \to S_n$ là một đồng
 ::: proof
 *Phép phủ.* Không gian $Y_0 = \mathbb{P}^1 \setminus B$ là một mặt mở liên thông, nên nó liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên. Cho $\pi = \pi_1(Y_0, y_0)$ tác động bên phải trên $\{ 1, \dots, n \}$ qua $\rho$, và cho $H$ là nhóm con ổn định của $1$. Tác động này bắc cầu, nên $H$ có chỉ số $n$. Theo phần 1 của @thm:covr-classification, có một phép phủ liên thông đường $p \colon (X_0, x_0) \to (Y_0, y_0)$ với $p_* \pi_1(X_0, x_0) = H$, và nó có $n$ lá. Theo @prop:covr-sheets, ánh xạ $H [\gamma] \mapsto x_0 \cdot [\gamma]$ là một song ánh từ các lớp kề phải của $H$ lên $p^{-1}(y_0)$, và nó biến phép nhân bên phải thành tác động trên thớ. Ánh xạ $H [\gamma] \mapsto 1^{\rho [\gamma]}$ là một song ánh từ các lớp kề phải lên $\{ 1, \dots, n \}$ có cùng tính chất. Đánh số $p^{-1}(y_0)$ bằng ánh xạ hợp, để đơn đạo của $p$ là $\rho$.
 
-*Các bản đồ.* Cho $V \subset Y_0$ là một đĩa được phủ đều trong một bản đồ $w$ của $\mathbb{P}^1$. Trên mỗi lá phía trên $V$, dùng $w \circ p$ làm bản đồ. Hai bản đồ như vậy sai khác nhau một ánh xạ chuyển của $\mathbb{P}^1$, nên chúng tạo thành một tập bản đồ chỉnh hình trên $X_0$, và $p$ là chỉnh hình. Không gian $X_0$ là Hausdorff, vì các điểm trong những thớ khác nhau có các nghịch ảnh rời nhau của các đĩa rời nhau, còn các điểm trong cùng một thớ nằm trong các lá rời nhau. Nó có một cơ sở đếm được, vì nó được phủ bởi $n$ lá phía trên mỗi đĩa trong một họ đếm được các đĩa.
+*Các bản đồ.* Cho $V \subset Y_0$ là một đĩa được phủ đều trong một bản đồ $w$ của $\mathbb{P}^1$. Trên mỗi lá phía trên $V$, dùng $w \circ p$ làm bản đồ. Hai bản đồ như vậy sai khác nhau một ánh xạ chuyển của $\mathbb{P}^1$, nên chúng tạo thành một tập bản đồ chỉnh hình trên $X_0$, và $p$ là chỉnh hình. Không gian $X_0$ là Hausdorff, vì các điểm trong những thớ khác nhau nằm trong các nghịch ảnh rời nhau của các đĩa rời nhau, còn các điểm trong cùng một thớ nằm trong các lá rời nhau. Nó có một cơ sở đếm được, vì nó được phủ bởi $n$ lá phía trên mỗi đĩa trong một họ đếm được các đĩa.
 
 *Lấp các lỗ thủng.* Cho $b \in B$, với một bản đồ $w$, $w(b) = 0$, và một đĩa thủng $D^\ast = \{ 0 < |w| < \delta \}$ không chứa điểm nào của $B$. Nghịch ảnh của $D^\ast$ là một phép phủ có $n$ lá. Theo sự kiện ở Mục 2.5 về các phép phủ của một đĩa thủng, mỗi thành phần của nó có một tọa độ chỉnh hình $t$ với $w = t^k$ cho $k$ nào đó. Thêm một điểm tại $t = 0$ vào mỗi thành phần, với bản đồ $t$, và làm như vậy với mỗi $b \in B$. Như trong chứng minh của @thm:brc-algebraic-function, kết quả $X$ là một mặt Riemann compact liên thông, và $p$ mở rộng thành một ánh xạ chỉnh hình $f \colon X \to \mathbb{P}^1$, có dạng $t \mapsto t^k$ tại các điểm mới. Các thớ của nó phía trên $Y_0$ có $n$ điểm với bội $1$, nên $\deg f = n$, và nó không có điểm rẽ nhánh nào ở ngoài $B$.
 

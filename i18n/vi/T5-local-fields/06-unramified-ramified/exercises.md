@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/06-unramified-ramified/exercises.md
-source_hash: "510f944c"
+source_hash: "314b48a4"
 translator: agent
 reviewed_by: ""
 ---

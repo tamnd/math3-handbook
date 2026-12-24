@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết và tính phi mâu thuẫn
 source: content/F2-logic/06-first-order-deduction/06-fnd-theories.md
-source_hash: "69b8de7a"
+source_hash: "4d8a1592"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cho $T$ là một lý thuyết, $\sigma$ là một câu và $\varphi$ là một 
 ::: lean thm:fnd-deduction
 :::
 
-Trong hệ tính toán này chứng minh dùng được cho mỗi công thức $\sigma$, không chỉ cho các câu. Một giả thiết có một biến tự do $x$ vẫn là một mệnh đề về một giá trị của $x$, vì điều kiện biến riêng chặn ${\forall}\mathrm{I}$ trên $x$ ở phía trên nó. Một số sách đọc một tiên đề có biến tự do là bao đóng phổ dụng của nó, như trong nhận xét sau @def:fol-model, và cho phép một phép suy dẫn suy ra $\forall x \, \varphi$ từ $\varphi$ trong mọi trường hợp. Các hệ Hilbert với quy tắc tổng quát hóa của @exr:fnd-hilbert thuộc loại này. Khi đó $P(x)$ “suy dẫn ra” $\forall x \, P(x)$, nhưng $P(x) \to \forall x \, P(x)$ không hằng đúng logic, và định lý suy diễn không đúng với giả thiết $P(x)$ (@exr:fnd-deduction-free). Khi các tiên đề là các câu, hai cách đọc trùng nhau, và đây là lý do các lý thuyết là các tập câu.
+Trong hệ tính toán này chứng minh dùng được cho mỗi công thức $\sigma$, không chỉ cho các câu. Một giả thiết có một biến tự do $x$ vẫn là một mệnh đề về một giá trị của $x$, vì điều kiện biến riêng chặn ${\forall}\mathrm{I}$ trên $x$ ở phía dưới nó. Một số sách đọc một tiên đề có biến tự do là bao đóng phổ dụng của nó, như trong nhận xét sau @def:fol-model, và cho phép một phép suy dẫn suy ra $\forall x \, \varphi$ từ $\varphi$ trong mọi trường hợp. Các hệ Hilbert với quy tắc tổng quát hóa của @exr:fnd-hilbert thuộc loại này. Khi đó $P(x)$ “suy dẫn ra” $\forall x \, P(x)$, nhưng $P(x) \to \forall x \, P(x)$ không hằng đúng logic, và định lý suy diễn không đúng với giả thiết $P(x)$ (@exr:fnd-deduction-free). Khi các tiên đề là các câu, hai cách đọc trùng nhau, và đây là lý do các lý thuyết là các tập câu.
 
 ::: check chk:fnd-theories
 1. Chỉ ra rằng lý thuyết $\{\forall x \, P(x), \exists x \, \neg P(x)\}$ mâu thuẫn bằng một phép suy dẫn của $\bot$.

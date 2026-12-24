@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C4-optimization/12-nonconvex/solutions.md
-source_hash: "7f4c1eaa"
+source_hash: "3322867e"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Vậy $\frac12 f'(x)^2 \ge \frac12 (x/2)^2 = x^2/8 \ge f(x)/32$, và $f_{\inf} =
 ::: solution exr:ncvx-factorization
 1. $\nabla f = 2(uv - 1)(v, u)$. Gradient triệt tiêu khi $uv = 1$, hoặc khi $u = v = 0$. Các điểm của hypebol có $f = 0$ và là các điểm cực tiểu toàn cục. Tại gốc tọa độ $f = 1$, trong khi $f(s, s) = (s^2 - 1)^2 < 1$ với $s \ne 0$ nhỏ, nên gốc tọa độ không phải điểm cực tiểu địa phương. Vậy mọi điểm cực tiểu địa phương đều là toàn cục.
 2. Các đạo hàm bậc hai là $f_{uu} = 2v^2$, $f_{vv} = 2u^2$ và $f_{uv} = 4uv - 2$. Trên $uv = 1$ ma trận Hesse có các hàng $(2v^2, 2)$ và $(2, 2u^2)$, tức là $2 (v, u)(v, u)^{\mathsf T}$, có hạng $1$. Nó suy biến vì $f$ là hằng dọc theo hypebol: đường cong $(u e^s, v e^{-s})$ có tiếp tuyến $(u, -v)$, và ma trận Hesse biến vectơ này thành $2(v, u)(vu - uv) = 0$. Tại gốc tọa độ ma trận Hesse có các hàng $(0, -2)$ và $(-2, 0)$, như trong bài.
-3. Tại $(s, -s)$, $uv - 1 = -(s^2 + 1)$ và $\nabla f = 2(s^2 + 1)(s, -s)$. Vậy bước cho $(s, -s)(1 - 2t(1 + s^2))$, vẫn nằm trên đường thẳng, với $s^+ = s (1 - 2t(1 + s^2))$. Nếu $0 < t < 1/(1 + s_0^2)$, hệ số nằm trong $(-1, 1)$ tại $s_0$. Khi đó $\lvert s_1 \rvert < \lvert s_0 \rvert$, điều kiện lại đúng tại $s_1$, và độ lớn của hệ số luôn không vượt quá $c = \max(\lvert 1 - 2t(1 + s_0^2) \rvert, \lvert 1 - 2t \rvert) < 1$. Vậy $s_k \to 0$ theo cấp số nhân. Nếu $s_0 \ne 0$ và $t = 1/(1 + s_0^2)$, hệ số bằng $-1$, và các điểm lặp luân phiên giữa $(s_0, -s_0)$ và $(-s_0, s_0)$. Nếu $t > 1/(1 + s_0^2)$, hệ số nhỏ hơn $-1$, $\lvert s \rvert$ tăng, hệ số càng rời xa $0$, và các điểm lặp phân kỳ.
+3. Tại $(s, -s)$, $uv - 1 = -(s^2 + 1)$ và $\nabla f = 2(s^2 + 1)(s, -s)$. Vậy bước cho $(s, -s)(1 - 2t(1 + s^2))$, vẫn nằm trên đường thẳng, với $s^+ = s (1 - 2t(1 + s^2))$. Nếu $0 < t < 1/(1 + s_0^2)$, hệ số nằm trong $(-1, 1)$ tại $s_0$. Khi đó $\lvert s_1 \rvert \le \lvert s_0 \rvert$, điều kiện lại đúng tại $s_1$, và độ lớn của hệ số luôn không vượt quá $c = \max(\lvert 1 - 2t(1 + s_0^2) \rvert, \lvert 1 - 2t \rvert) < 1$. Vậy $s_k \to 0$ theo cấp số nhân. Nếu $s_0 \ne 0$ và $t = 1/(1 + s_0^2)$, hệ số bằng $-1$, và các điểm lặp luân phiên giữa $(s_0, -s_0)$ và $(-s_0, s_0)$. Nếu $s_0 \ne 0$ và $t > 1/(1 + s_0^2)$, hệ số nhỏ hơn $-1$, $\lvert s \rvert$ tăng, hệ số càng rời xa $0$, và các điểm lặp phân kỳ. Nếu $s_0 = 0$, các điểm lặp ở nguyên tại gốc tọa độ với mọi $t$.
 4. $(cu)(v/c) = uv$. Với $r = 1$ ma trận $G$ là số $c$, và $V G^{-\mathsf T} = v/c$.
 :::
 

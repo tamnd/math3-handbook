@@ -8,7 +8,7 @@ E. F. Moore searched a maze by breadth-first search in 1959 [@moore1959], and E.
 
 ## Where it goes
 
-C8 reads Bellman-Ford and Floyd-Warshall as dynamic programs, and the paths in an acyclic graph are its first example. C9 finds augmenting paths in residual networks by breadth-first search on directed graphs. C11 asks whether a graph has a path through all its vertices, the question that longest paths lead to. C12 shows that 3-SAT is NP-complete, while 2-SAT has the linear algorithm of this chapter. D3 treats directed graphs, tournaments and their orders in depth.
+Chapter 8 reads Bellman-Ford and Floyd-Warshall as dynamic programs, and the paths in an acyclic graph are its first example. Chapter 9 finds augmenting paths in residual networks by breadth-first search on directed graphs. Chapter 11 asks whether a graph has a path through all its vertices, the question that longest paths lead to. Chapter 12 shows that 3-SAT is NP-complete, while 2-SAT has the linear algorithm of this chapter. D3 treats directed graphs, tournaments and their orders in depth.
 
 ## Other books
 

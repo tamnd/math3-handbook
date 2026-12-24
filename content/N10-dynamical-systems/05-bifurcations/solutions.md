@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:bif-flip
 1. $\lambda(\mu) = -(1 + \mu)$, $\lambda'(0) = -1$, $f_{xx} = 2$, $f_{xxx} = 0$, so $c = 1 > 0$. The cycle exists when $\lambda'(0)\mu/c = -\mu < 0$, that is for $\mu > 0$, and it attracts.
-2. If $f$ is increasing, $f'(p) \ge 0$, so the multiplier cannot be $-1$. Also $f^2$ can have no point of prime period $2$: if $x < f(x)$ then $f(x) < f^2(x)$, so $f^2(x) \ne x$.
+2. If $f$ is increasing, $f'(p) \ge 0$, so the multiplier cannot be $-1$. Also $f$ can have no point of prime period $2$: if $x < f(x)$ then $f(x) \le f^2(x)$, so $f^2(x) \ne x$, and the case $x > f(x)$ is the same.
 3. $4 + 2\mu - \mu^2 = 4 + 6.4 - 10.24 = 0.16$, against $1 - 4 \cdot 0.2 = 0.2$. The difference is the term $-\nu^2 = -0.04$ of the exact multiplier.
 :::
 

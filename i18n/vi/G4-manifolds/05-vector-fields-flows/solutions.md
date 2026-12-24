@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G4-manifolds/05-vector-fields-flows/solutions.md
-source_hash: "d0113739"
+source_hash: "298493e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -153,7 +153,7 @@ Vì $c(s, 0) = \psi_{-s}\psi_s(p) = p$ với mọi $s$, mọi đạo hàm $\part
 :::
 
 ::: solution exr:vff-linear-part
-1. Trong hai bản đồ, vectơ $X_q$ có các thành phần $\hat{X}(\mathbf{x})$ và $\tilde{X}(\tau(\mathbf{x}))$, trong đó $\mathbf{x}$ là tọa độ thứ nhất của $q$. Theo công thức đổi cơ sở của Chương 2, các thành phần đổi theo ma trận Jacobi $D\tau(\mathbf{x})$.
+1. Trong hai bản đồ, vectơ $X_q$ có các thành phần $\hat{X}(\mathbf{x})$ và $\tilde{X}(\tau(\mathbf{x}))$, trong đó $\mathbf{x}$ là tọa độ của $q$ trong bản đồ thứ nhất. Theo công thức đổi cơ sở của Chương 2, các thành phần đổi theo ma trận Jacobi $D\tau(\mathbf{x})$.
 2. Lấy đạo hàm mục 1 tại $\hat{p}$ theo quy tắc tích:
 $$ D\tilde{X}(\tau(\hat{p})) \, D\tau(\hat{p}) = D^2\tau(\hat{p})\big( \hat{X}(\hat{p}), \cdot \big) + D\tau(\hat{p}) \, D\hat{X}(\hat{p}) . $$
 Số hạng thứ nhất chứa $\hat{X}(\hat{p}) = \mathbf{0}$, nên nó triệt tiêu, và nhân bên phải với $D\tau(\hat{p})^{-1}$ ta được công thức. Khi $X_p \ne 0$, các đạo hàm cấp hai của $\tau$ vẫn còn trong công thức.

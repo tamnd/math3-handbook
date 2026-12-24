@@ -58,10 +58,10 @@ Let $U$ be connected, and let $L$ be as in @thm:emx-strong with $c$ of any sign.
 If $u$ is $0$ at a point of $U$, then $-u$ has the maximum $0$ there, and @thm:emx-strong gives $u = 0$. The last statement is @lem:emx-hopf for $-u$ in the ball, in case 3.
 :::
 
-::: example ex:emx-ordered (Two solutions cannot touch)
+::: example ex:emx-ordered (Two different ordered solutions cannot touch)
 Let $U$ be connected, let $f$ be of class $C^1$ on $\mathbb{R}$, and let $u \le v$ be two bounded solutions of $-\Delta u = f(u)$ of class $C^2$ on $U$. Their difference $w = v - u \ge 0$ satisfies
 $$ -\Delta w = f(v) - f(u) = -c \, w , \qquad c(x) = -\int_0^1 f' \big( u(x) + s w(x) \big) \, ds . $$ {#eq:emx-difference}
-The function $c$ is bounded, of unknown sign. By @cor:emx-positive $w > 0$ everywhere or $w = 0$ everywhere. So ordered solutions never touch.
+The function $c$ is bounded, of unknown sign. By @cor:emx-positive $w > 0$ everywhere or $w = 0$ everywhere. So two different ordered solutions never touch.
 :::
 
 ::: check chk:emx-strong

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C6-signal-processing/01-lti-systems/notes.md
-source_hash: "87950b5b"
+source_hash: "1a77bdcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ N. Wiener viết cuốn sách của ông về ngoại suy, nội suy và làm tr
 
 Bộ lọc phối hợp cũng ra đời từ công việc về radar trong những năm ấy. Bài hướng dẫn năm 1960 của G. Turin [@turin1960] định nghĩa bộ lọc này, chỉ ra nó xuất hiện ở đâu, và dẫn một báo cáo năm 1943 của D. O. North về tỉ số giữa tín hiệu và nhiễu trong radar.
 
-R. H. Barker mô tả các mã của ông tại một hội nghị chuyên đề về lý thuyết truyền thông ở London năm 1952, và bài báo ra mắt năm 1953 [@barker1953]. Năm 1961, R. Turyn và J. Storer chứng minh rằng một mã Barker có độ dài lẻ có nhiều nhất 13 dấu [@turyn1961]. Người ta chỉ biết các mã có độ dài 2, 3, 4, 5, 7, 11 và 13, không kể độ dài 1. Năm 2014, P. Borwein và M. Mossinghoff [@borwein2014] chứng tỏ rằng một mã dài hơn sẽ cần hơn $3.9 \cdot 10^{33}$ dấu. Có tồn tại một mã dài hơn hay không vẫn là một câu hỏi mở.
+R. H. Barker mô tả các mã của ông tại một hội nghị chuyên đề về lý thuyết truyền thông ở London năm 1952, và bài báo ra mắt năm 1953 [@barker1953]. Năm 1961, R. Turyn và J. Storer chứng minh rằng một mã Barker có độ dài lẻ có nhiều nhất 13 dấu [@turyn1961]. Người ta chỉ biết các mã có độ dài 2, 3, 4, 5, 7, 11 và 13, không kể độ dài 1. Năm 2014, P. Borwein và M. Mossinghoff [@borwein2014] chứng tỏ rằng một mã dài hơn sẽ cần hơn $3.9 \cdot 10^{33}$ dấu. Người ta phỏng đoán rằng không có mã nào dài hơn. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một chứng minh [@openai2026w]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 ## Đi tiếp từ đây
 

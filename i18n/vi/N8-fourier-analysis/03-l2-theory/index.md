@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết $L^2$ và đẳng thức Parseval"
 source: content/N8-fourier-analysis/03-l2-theory/index.md
-source_hash: "a62479ff"
+source_hash: "6a6cd35b"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Năng lượng của một sóng được chia cho các họa âm của nó như thế nào? Sóng tam giác $|\theta|$ có năng lượng $\frac{1}{2\pi} \int_{-\pi}^{\pi} \theta^2 \, d\theta = \frac{\pi^2}{3}$. Trung bình $\frac{\pi}{2}$ của nó mang $\frac{\pi^2}{4}$ trong số đó, các họa âm $e^{\pm i\theta}$ mang phần lớn phần còn lại, và các họa âm cao hơn mang ngày càng ít. @fig:ltwo-opening cho thấy tổng các phần bằng toàn bộ năng lượng.
 
 ::: figure fig:ltwo-opening {fig=n8-ltwo-opening width=0.95}
-(a) Các năng lượng $|\hat f(n)|^2$ của sóng tam giác với $|n| \le 7$. Cột tại $0$ là $\frac{\pi^2}{4} \approx 2.4674$, các cột tại $\pm 1$ là $\frac{4}{\pi^2} \approx 0.4053$, và các cột chẵn bằng $0$. (b) Năng lượng $\sum_{|n| \le N} |\hat f(n)|^2$ của $S_N f$ với $N = 0, \dots, 9$, và năng lượng $\frac{\pi^2}{3} \approx 3.2899$ của $f$ (nét đứt).
+(a) Các năng lượng $|\hat f(n)|^2$ của sóng tam giác với $|n| \le 7$. Cột tại $0$ là $\frac{\pi^2}{4} \approx 2.4674$, các cột tại $\pm 1$ là $\frac{4}{\pi^2} \approx 0.4053$, và các cột chẵn khác bằng $0$. (b) Năng lượng $\sum_{|n| \le N} |\hat f(n)|^2$ của $S_N f$ với $N = 0, \dots, 9$, và năng lượng $\frac{\pi^2}{3} \approx 3.2899$ của $f$ (nét đứt).
 :::
 
 Việc các năng lượng cộng lại thành toàn bộ chính là đẳng thức Parseval, mà N7 đã chứng minh cho mọi hệ trực chuẩn đầy đủ. Chương này chứng minh lại nó từ định lý Fejér. Sau đó chương đồng nhất $L^2(\mathbb{T})$ với không gian các dãy bình phương khả tổng, đọc độ trơn và sự hội tụ tuyệt đối từ các hệ số, mở rộng các hệ số cho độ đo, và tính tổng các chuỗi $\sum 1/n^{2k}$.

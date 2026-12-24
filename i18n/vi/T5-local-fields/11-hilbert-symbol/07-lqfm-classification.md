@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm và lớp"
 source: content/T5-local-fields/11-hilbert-symbol/07-lqfm-classification.md
-source_hash: "620ea63f"
+source_hash: "6b875c8d"
 translator: agent
 reviewed_by: ""
 ---

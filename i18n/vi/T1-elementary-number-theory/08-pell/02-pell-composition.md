@@ -1,7 +1,7 @@
 ---
 title: Hợp thành các nghiệm
 source: content/T1-elementary-number-theory/08-pell/02-pell-composition.md
-source_hash: "8d8a2f97"
+source_hash: "cadc5e1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Phép nhân với $3 + 2\sqrt 2$ di chuyển mỗi điểm nguyên của $x^2 - 
 
 ## Dấu và độ lớn
 
-Bốn số $\pm x \pm y\sqrt d$ là $\alpha$, $\alpha'$, $-\alpha$ và $-\alpha'$, và chúng có cùng chuẩn. Với $N(\alpha) = 1$ ta có $\alpha' = 1/\alpha$. Vậy có đúng một trong bốn số lớn hơn hoặc bằng 1. Dấu của $(x, y)$ suy ra từ độ lớn của $\alpha$.
+Bốn số $\pm x \pm y\sqrt d$ là $\alpha$, $\alpha'$, $-\alpha$ và $-\alpha'$, và chúng có cùng chuẩn. Với $N(\alpha) = 1$ ta có $\alpha' = 1/\alpha$. Vậy với $\alpha \ne \pm 1$ có đúng một trong bốn số lớn hơn hoặc bằng 1. Dấu của $(x, y)$ suy ra từ độ lớn của $\alpha$.
 
 ::: lemma lem:pell-sizes (Độ lớn và dấu)
 Cho $\alpha = x + y\sqrt d$ với $N(\alpha) = 1$. Khi đó $\alpha > 1$ khi và chỉ khi $x > 0$ và $y > 0$.

@@ -1,7 +1,7 @@
 ---
 title: Đa tập, tập và vòng
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "6f74b3fb"
+source_hash: "cc7a1d90"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log
 :::
 
 ::: proof
-Cố định $k \ge 1$, và cho phép quay $\rho$ gửi $(\beta_1, \dots, \beta_k)$ thành $(\beta_2, \dots, \beta_k, \beta_1)$. Các vòng có $k$ số hạng là các lớp dãy dưới các lũy thừa của $\rho$. Với một dãy $s$, tập các $j \in \{0, \dots, k-1\}$ với $\rho^j s = s$ đóng với phép cộng modulo $k$. Vậy nó là tập các bội của phần tử dương nhỏ nhất $d$ của nó, một ước của $k$. Khi đó $s, \rho s, \dots, \rho^{d-1} s$ khác nhau, và vòng của $s$ có $d$ dãy, mỗi dãy được giữ cố định bởi $k/d$ phép quay. Vậy mỗi vòng cho đúng $k$ cặp $(s, j)$ với $\rho^j s = s$, và số vòng có $k$ số hạng bằng $1/k$ lần số cặp này.
+Cố định $k \ge 1$, và cho phép quay $\rho$ gửi $(\beta_1, \dots, \beta_k)$ thành $(\beta_2, \dots, \beta_k, \beta_1)$. Các vòng có $k$ số hạng là các lớp dãy dưới các lũy thừa của $\rho$. Với một dãy $s$, tập các $j \in \{0, \dots, k-1\}$ với $\rho^j s = s$ đóng với phép cộng modulo $k$. Gọi $d$ là phần tử dương nhỏ nhất của tập này, hoặc $d = k$ nếu tập này là $\{0\}$. Khi đó $d$ là một ước của $k$, và tập này gồm các bội của $d$. Vậy $s, \rho s, \dots, \rho^{d-1} s$ khác nhau, và vòng của $s$ có $d$ dãy, mỗi dãy được giữ cố định bởi $k/d$ phép quay. Vậy mỗi vòng cho đúng $k$ cặp $(s, j)$ với $\rho^j s = s$, và số vòng có $k$ số hạng bằng $1/k$ lần số cặp này.
 
 Đếm các cặp theo $j$. Đặt $g = \gcd(j, k)$. Một dãy được giữ cố định bởi $\rho^j$ đúng khi $\beta_i = \beta_{i+g}$ với mọi $i$, với chỉ số lấy modulo $k$, vì các bội của $j$ modulo $k$ là các bội của $g$. Một dãy như vậy là một khối $g$ số hạng lặp lại $k/g$ lần, với chuỗi $B(x^{k/g})^g$. Các $j$ với $\gcd(j, k) = g$ là $g j'$ với $\gcd(j', k/g) = 1$, và có $\varphi(k/g)$ số như vậy. Với $d = k/g$, các vòng có $k$ số hạng có chuỗi
 $$ \frac{1}{k} \sum_{d \mid k} \varphi(d) \, B(x^d)^{k/d} . $$

@@ -1,7 +1,7 @@
 ---
 title: "Phương trình truyền nhiệt trên đường tròn"
 source: content/N8-fourier-analysis/04-series-at-work/05-fwrk-heat.md
-source_hash: "a69b33e8"
+source_hash: "d04b7c3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Phần 3 là nguyên lý cực đại: nhiệt độ không bao giờ vượt qu
 
 ## Sóng vuông
 
-Sóng vuông $w$ của Chương 2 có các hệ số $\frac{2}{\pi i n}$ với $n$ lẻ và $0$ với $n$ chẵn. Tổng của chúng là vô hạn, nên @thm:fwrk-heat không áp dụng được như đã phát biểu. Tuy vậy phần 1 vẫn áp dụng được, vì chứng minh của nó chỉ dùng một cận cho các hệ số. Vậy nhiệt độ xuất phát từ $w$ là trơn với mọi $t > 0$:
+Sóng vuông $w$ của Chương 2 có các hệ số $\frac{2}{\pi i n}$ với $n$ lẻ và $0$ với $n$ chẵn. Tổng các giá trị tuyệt đối của chúng là vô hạn, nên @thm:fwrk-heat không áp dụng được như đã phát biểu. Tuy vậy phần 1 vẫn áp dụng được, vì chứng minh của nó chỉ dùng một cận cho các hệ số. Vậy nhiệt độ xuất phát từ $w$ là trơn với mọi $t > 0$:
 $$ u(\theta, t) = \frac{4}{\pi} \sum_{k \text{ lẻ}, \, k > 0} \frac{e^{-k^2 t}}{k} \sin k\theta . $$ {#eq:fwrk-heat-square}
 @fig:fwrk-heat vẽ nó. Các bước nhảy biến mất ngay lập tức, đồ thị dẹt dần, và khi $t$ lớn chỉ còn lại sóng đầu tiên $\frac{4}{\pi} e^{-t} \sin\theta$.
 

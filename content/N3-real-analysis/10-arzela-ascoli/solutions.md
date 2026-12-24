@@ -160,7 +160,7 @@ The product rule and the fundamental theorem of calculus give $u'(x) = -\int_0^x
 ::: solution exr:asc-peano-rn
 1. Use the Euclidean norm $|\cdot|$ on $\mathbb{R}^n$. The induction of @lem:asc-euler-polygons goes through word for word: if $|y_i - y_0| \le M(t_i - a) \le Mh \le r$, then $(t_i, y_i) \in R$, so $|f(t_i, y_i)| \le M$ and $|y_{i+1} - y_0| \le M(t_{i+1} - a)$. The polygons have values in the ball and satisfy $|\varphi_m(t) - \varphi_m(s)| \le M |t - s|$.
 2. The polygons form a bounded set of $C([a, a + h], \mathbb{R}^n)$ with one Lipschitz constant. By @thm:asc-arzela-ascoli with values in $\mathbb{R}^n$, a subsequence converges uniformly to some $\varphi$. The proof of @thm:asc-peano then applies to each coordinate. The step functions $g_m$ converge uniformly to $f(s, \varphi(s))$ by the uniform continuity of $f$ on the compact set $R$, and $\varphi$ solves the integral equation. By @lem:ode-integral-equation applied to each coordinate, $\varphi$ solves the problem.
-3. Let $|f| \le M$ on $[a, b] \times \mathbb{R}^n$, and take $\alpha = b - a$ and $r = M(b - a)$, or $r = 1$ if $M = 0$. Then $h = \min(\alpha, r/M) = b - a$, and part 2 gives a solution on all of $[a, b]$.
+3. Let $|f| \le M$ on $[a, b] \times \mathbb{R}^n$, and take $\alpha = b - a$ and $r = M(b - a)$, or $r = 1$ if $M = 0$. Then $h = \min(\alpha, r/M) = b - a$ for $M > 0$ and $h = \alpha = b - a$ for $M = 0$, and part 2 gives a solution on all of $[a, b]$.
 :::
 
 ::: solution exr:asc-compact-range

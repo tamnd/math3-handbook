@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp hạch"
 source: content/C5-data-analysis/11-kernel-methods/index.md
-source_hash: "ceaa49c1"
+source_hash: "3c3ac971"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các vành mô phỏng cùng nhãn của chúng (hạt giống 20261223). (a) V�
 
 Một phương pháp tuyến tính trên các tọa độ mới là một phương pháp phi tuyến trên các tọa độ cũ. Nếu phương pháp chỉ dùng dữ liệu qua các tích trong, ta có thể thay mỗi tích trong bằng một hạch $k(x, y)$ và không bao giờ phải dựng các tọa độ mới, vốn có thể nhiều vô hạn.
 
-Lý thuyết cho ta các hạch xác định dương, các không gian Hilbert hạch tái sinh nơi các hàm được khớp cư trú, và định lý biểu diễn, định lý đưa một phép khớp về $n$ con số. Với chúng, ta khớp mức tiêu thụ nhiên liệu theo mã lực, phân loại các vành và các khối u của Chương 5, và tìm ra các vành bằng các thành phần chính hạch mà không cần nhãn của chúng. Mục cuối cùng đổi hạch chính xác lấy các đặc trưng ngẫu nhiên, vốn mở rộng được cho dữ liệu lớn.
+Lý thuyết cho ta các hạch xác định dương, các không gian Hilbert hạch tái sinh nơi các hàm được khớp cư trú, và định lý biểu diễn, định lý đưa một phép khớp về $n$ con số. Với chúng, ta khớp mức tiết kiệm nhiên liệu theo mã lực, phân loại các vành và các khối u của Chương 5, và tìm ra các vành bằng các thành phần chính hạch mà không cần nhãn của chúng. Mục cuối cùng đổi hạch chính xác lấy các đặc trưng ngẫu nhiên, vốn mở rộng được cho dữ liệu lớn.
 
 Các chương trình nằm trong `examples/C5/kernel/`.
 
