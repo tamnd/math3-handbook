@@ -51,6 +51,6 @@ def delta_system(c):
     for k, m in enumerate(RESTS):
         for p in SPOTS[m]:
             c.point(turn(p, k), r=2.0)
-        c.label(turn((2.18, 0), k), rf"A_{k + 1}", pos="center", size="footnotesize",
-                color="accent" if k == 0 else "ink")
-    c.label((2.45, 0), r"= R \cup (A_1 \setminus R)", pos="right", size="footnotesize", color="accent", gap=0)
+        if k:
+            c.label(turn((2.18, 0), k), rf"A_{k + 1}", pos="center", size="footnotesize")
+    c.label((1.95, 0), r"A_1 = R \cup (A_1 \setminus R)", pos="right", size="footnotesize", color="accent", gap=4)
