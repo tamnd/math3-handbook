@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.18pt" height="184.38pt" viewBox="0 0 235.18 184.38">
 <!-- figure g17-kazh-pair from figs/G17/g17-kazh-pair.py, function pair; fig:kazh-pair -->
-<metadata id="m3-figure">{"name": "g17-kazh-pair", "source": "figs/G17/g17-kazh-pair.py", "function": "pair", "labels": ["fig:kazh-pair"], "sha256": "7d0cef3347599a25ef419ff5a450e7f1af99d41507c1aff684bd546c032fbb09", "alt": "Five points at equal distances on a circle. A shaded disc has its centre at the point v on the right, and the two neighbours of v are on the edge of the disc. A larger dashed circle has the same centre. The other two points are outside it."}</metadata>
+<metadata id="m3-figure">{"name": "g17-kazh-pair", "source": "figs/G17/g17-kazh-pair.py", "function": "pair", "labels": ["fig:kazh-pair"], "sha256": "c71a99e44f24ff0429616e2de4c77b0b4e276e2d30e937a03db544d38b8fe358", "alt": "Five points at equal distances on a circle. A shaded disc has its centre at the point v on the right, and the two neighbours of v are on the edge of the disc. A thick line joins v to one of them. A larger dashed circle has the same centre. The other two points are outside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,13 +67,13 @@
 <use xlink:href="#glyph-0-0" x="25.603" y="137.898"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="96.624" y="160.977"/>
+<use xlink:href="#glyph-0-1" x="95.382" y="140.802"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="100.994" y="157.626"/>
+<use xlink:href="#glyph-1-2" x="99.751" y="137.451"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="104.26" y="160.977"/>
+<use xlink:href="#glyph-0-0" x="103.017" y="140.802"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="81.099" y="100.617"/>
