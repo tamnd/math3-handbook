@@ -15,8 +15,9 @@ def above(x):
 assert above("r") == G and all(above(x) <= G for x in G)
 assert not any({"r", "s"} <= above(x) for x in POS)      # r and s are incompatible
 
-ALT = ("A diagram of nine conditions. The largest element 1 is at the top, p and q are below it, and r is below both p and "
-       "q. A coloured region contains 1, p, q and r. Outside the region: s below q, a condition below p, and t below r.")
+ALT = ("A diagram of nine conditions. The largest element 1 is at the top, p and q are below it, and r is below both "
+       "p and q. A coloured region contains 1, p, q and r. Outside the region: s below q, a condition below p, one "
+       "more condition below each of these two, and t below r.")
 
 
 @figure("f9-fpos-filter", size=(FULL * 0.75, 2.1), alt=ALT)

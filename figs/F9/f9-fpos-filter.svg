@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.71pt" height="144.99pt" viewBox="0 0 270.71 144.99">
 <!-- figure f9-fpos-filter from figs/F9/f9-fpos-filter.py, function filt; fig:fpos-filter -->
-<metadata id="m3-figure">{"name": "f9-fpos-filter", "source": "figs/F9/f9-fpos-filter.py", "function": "filt", "labels": ["fig:fpos-filter"], "sha256": "dacd6249368d908988d21c832d3d845f314472bc1f532a3012e2d0f50fb33660", "alt": "A diagram of nine conditions. The largest element 1 is at the top, p and q are below it, and r is below both p and q. A coloured region contains 1, p, q and r. Outside the region: s below q, a condition below p, and t below r."}</metadata>
+<metadata id="m3-figure">{"name": "f9-fpos-filter", "source": "figs/F9/f9-fpos-filter.py", "function": "filt", "labels": ["fig:fpos-filter"], "sha256": "525c883e48362815f186b7006c674278e229113866d0837057f298e4de4e3eca", "alt": "A diagram of nine conditions. The largest element 1 is at the top, p and q are below it, and r is below both p and q. A coloured region contains 1, p, q and r. Outside the region: s below q, a condition below p, one more condition below each of these two, and t below r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
