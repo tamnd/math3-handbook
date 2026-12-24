@@ -1,7 +1,7 @@
 """D7, Chapter 11, fig:glim-samples. Samples from the graphon xy with 20, 80 and 320 points.
 
-Each sample starts the random numbers of examples/D7/limits with the seed 1. The program checks the edge densities of the
-three graphs, which are near 1/4 for the larger ones.
+Each sample starts the random numbers of examples/D7/limits with the seed 1. The program checks the edge densities of
+the three graphs, which are near 1/4 for the larger ones.
 """
 
 import os
