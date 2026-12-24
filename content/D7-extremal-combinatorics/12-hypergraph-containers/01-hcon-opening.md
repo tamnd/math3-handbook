@@ -48,7 +48,7 @@ Let $G_1 \ne G_2$ be two of these graphs. For some $i$ and $j$ the vertex $y_j$ 
 
 So the graphs on a short list must have triangles. They may have a few. By @lem:tstb-far with $D = 0$ a graph with more than $\big( \frac14 + \varepsilon \big) n^2$ edges has at least $\frac{\varepsilon}{6} n^3$ triangles. So a graph with fewer than $\frac{\varepsilon}{6} n^3$ triangles has at most $\big( \frac14 + \varepsilon \big) n^2$ edges, and @eq:hcon-short-list works for it.
 
-We can now say what we want: for each $\varepsilon > 0$ a list of $2^{o(n^2)}$ graphs on $[n]$, each with fewer than $\varepsilon n^3$ triangles, that contain all triangle-free graphs on $[n]$. @thm:hcon-containers gives it with $n^{C n^{3/2}}$ graphs, where $C$ depends only on $\varepsilon$.
+We can now say what we want. For each $\varepsilon > 0$ we look for a list of $2^{o(n^2)}$ graphs on $[n]$, each with fewer than $\varepsilon n^3$ triangles. Together they must contain all triangle-free graphs on $[n]$. @thm:hcon-containers gives it with $n^{C n^{3/2}}$ graphs, where $C$ depends only on $\varepsilon$.
 
 ## The idea
 

@@ -43,7 +43,7 @@ $$ \frac{2 e(G[A])}{\lvert A \rvert} \ge \beta \big( \lvert A \rvert - 1 \big) .
 So $v$ has at least $\beta(\lvert A \rvert - 1)$ neighbors in $A$. If $v \in I$, step 4 removes at least $1 + \beta(\lvert A \rvert - 1) \ge \beta \lvert A \rvert$ vertices. So the new set has at most $(1 - \beta)\lvert A \rvert \le e^{-\beta} \lvert A \rvert$ members. Steps with $v \notin I$ make $A$ smaller too. After $q$ answers "yes" we have $\lvert A \rvert \le n e^{-\beta q} \le R$, and the algorithm stops. So there is no further answer "yes".
 :::
 
-By part 2 we can write $f(S(I)) = S(I) \cup A(I)$. This set is determined by $S(I)$ and contains $I$. It is the container of $I$. In the situation of part 3 each independent set with $m$ elements is the union of a set $S$ with $s \le q$ elements and of $m - s$ elements of a set with at most $R$ members that depends only on $S$. So the number of independent sets of $G$ with $m$ elements is at most
+By part 2 we can write $f(S(I)) = S(I) \cup A(I)$. This set is determined by $S(I)$ and contains $I$. It is the container of $I$. In the situation of part 3 let $I$ be an independent set with $m$ elements. Then $S(I)$ has $s \le q$ elements, and the other $m - s$ elements of $I$ lie in $A(I)$. This set has at most $R$ members and depends only on $S(I)$. So the number of independent sets of $G$ with $m$ elements is at most
 $$ \sum_{s=0}^{\min(q, m)} \binom ns \binom{\lfloor R \rfloor}{m - s} . $$ {#eq:hcon-kw-count}
 
 ::: example ex:hcon-cycle (The independent sets of the 8-cycle)

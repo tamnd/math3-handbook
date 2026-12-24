@@ -1,0 +1,12 @@
+key: bernshteyn2019
+type: article
+authors: [Anton Bernshteyn, Michelle Delcourt, Henry Towsner, Anush Tserunyan]
+title: "A short nonalgorithmic proof of the containers theorem for hypergraphs"
+journal: Proceedings of the American Mathematical Society
+volume: 147
+number: 4
+year: 2019
+pages: 1739-1749
+doi: 10.1090/proc/14368
+open: false
+note: A proof of the container theorem that does not use an algorithm.

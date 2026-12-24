@@ -70,7 +70,7 @@ Each copy of $H$ that contains $T$ is the image of $H$ under an injective map $V
 ## The container theorem
 
 ::: theorem thm:hcon-containers (Containers for $H$-free graphs)
-Let $H$ be a graph that has a vertex of degree at least 2, and let $\varepsilon > 0$. There is a constant $C$, which depends only on $H$ and $\varepsilon$, such that for each $n \ge 1$ there is a function $f$ from the graphs on $[n]$ to the graphs on $[n]$ with the following properties.
+Let $H$ be a graph that has a vertex of degree at least 2, and let $\varepsilon > 0$. There is a constant $C$ that depends only on $H$ and $\varepsilon$. For each $n \ge 1$ there is a function $f$ from the graphs on $[n]$ to the graphs on $[n]$ with two properties.
 
 1. Each $H$-free graph $G$ on $[n]$ has a subgraph $S$ on $[n]$ with at most $C n^{2 - 1/m_2(H)}$ edges such that $S \subseteq G \subseteq f(S)$.
 2. For each graph $S$ on $[n]$ the graph $f(S)$ has fewer than $\varepsilon n^{v(H)}$ copies of $H$.
@@ -103,7 +103,7 @@ The containers of @cor:hcon-iterate for the nine triples $\{x, y, x + y\}$ in $[
 ## Two consequences
 
 ::: corollary cor:hcon-number (The number of containers)
-Let $H$ and $\varepsilon$ be as in @thm:hcon-containers. There is a constant $C'$ such that for each $n \ge 2$ there are at most $n^{C' n^{2 - 1/m_2(H)}}$ graphs on $[n]$, each with fewer than $\varepsilon n^{v(H)}$ copies of $H$, such that each $H$-free graph on $[n]$ is a subgraph of one of them.
+Let $H$ and $\varepsilon$ be as in @thm:hcon-containers. There is a constant $C'$ with the following property. For each $n \ge 2$ there is a list of at most $n^{C' n^{2 - 1/m_2(H)}}$ graphs on $[n]$, each with fewer than $\varepsilon n^{v(H)}$ copies of $H$. Each $H$-free graph on $[n]$ is a subgraph of a graph on the list.
 :::
 
 ::: proof
@@ -130,5 +130,5 @@ For the triangle, $k = 3$ and $c = 27$. The proof gives $C = 2^{13} \cdot 2 \cdo
 ::: check chk:hcon-main
 1. Compute $m_2$ of the graph that consists of a 4-cycle and one of its diagonals.
 2. In @cor:hcon-iterate, what are $S$ and $f(S)$ if $\mathcal{H}$ has fewer than $E$ edges?
-3. Which step of the proof of @thm:hcon-containers fails for a graph $H$ with largest degree 1?
+3. Let $H = C_4$. Which power of $n$ bounds the fingerprints in @thm:hcon-containers? Compare it with the number of edges that a graph on $[n]$ without a 4-cycle can have.
 :::

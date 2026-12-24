@@ -34,7 +34,7 @@ How does the limit $R$ change the list? The cycle $C_{20}$ has $15\,127$ indepen
 | 6 | 308 | 5 | 10 |
 | 4 | 978 | 6 | 10 |
 
-With a smaller limit there are more fingerprints, and the containers are smaller. In each row different fingerprints have different containers. For $R = 10$, 60 containers with at most 13 vertices hold all $15\,127$ sets. From $R = 6$ to $R = 4$ the number of containers becomes three times as large, and the largest container stays the same. So a very small limit is not always useful.
+With a smaller limit there are more fingerprints, and the containers are smaller. In each row different fingerprints have different containers. For $R = 10$, 60 containers with at most 13 vertices hold all $15\,127$ sets. From $R = 6$ to $R = 4$ the number of containers becomes three times as large, and the largest container stays the same. So a smaller limit is not always useful.
 
 ## Counting
 

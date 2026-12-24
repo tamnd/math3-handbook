@@ -4,7 +4,7 @@ title: Other uses
 
 ## Sum-free sets
 
-A set $A$ of positive whole numbers is *sum-free* if there are no $x, y, z \in A$ with $x + y = z$. Here $x = y$ is allowed. So $\{1, 2\}$ is not sum-free. Schur's theorem (@thm:schur) says that we cannot cover $[n]$ with few sum-free sets if $n$ is large. How many sum-free subsets does $[n]$ have?
+A set $A$ of positive whole numbers is [[sum-free-set|sum-free]] if there are no $x, y, z \in A$ with $x + y = z$ (@def:sum-free). Here $x = y$ is allowed. So $\{1, 2\}$ is not sum-free. Schur's theorem (@thm:schur) says that we cannot cover $[n]$ with few sum-free sets if $n$ is large. How many sum-free subsets does $[n]$ have?
 
 ::: example ex:hcon-sum-free-three (Subsets of $[3]$)
 The set $[3]$ has 8 subsets. The sets $\{1, 2\}$ and $\{1, 2, 3\}$ are not sum-free because of $1 + 1 = 2$. The set $\{1, 3\}$ is sum-free, since $1 + 1 = 2$, $1 + 3 = 4$ and $3 + 3 = 6$ are not members. In the same way $\{2, 3\}$ is sum-free, and so are the empty set and the three sets with one member. So there are 6 sum-free subsets.
@@ -65,7 +65,7 @@ $$ \Big( \frac{1}{(k-1)^2} + o(1) \Big) \log_k d \qquad (d \to \infty) $$
 *Progressions in random sets.* Let $k \ge 3$ and $\delta > 0$. For $p \ge C n^{-1/(k-1)}$ a random subset of $[n]$ with density $p$ has the following property with probability tending to 1: each part of it with at least $\delta p n$ members contains a progression with $k$ terms. This is due to Conlon and Gowers [@conlongowers2016] and to Schacht [@schacht2016]. It is a form of Szemerédi's theorem for sparse random sets. For $k = 3$ @exr:hcon-random-progressions proves it from @cor:rmvl-roth.
 
 ::: check chk:hcon-applications
-1. The set $\{2, 3, 7\}$ is sum-free. What is the set $f(S)$ in @fig:hcon-sum-free that contains $\{2, 3\}$, and which sums of two members of $f(S)$ lie in $f(S)$?
+1. Which container in @fig:hcon-sum-free holds the set $\{2, 3\}$? Find all sums of two members of this container that lie in it.
 2. Show that $\{\lfloor n/2 \rfloor + 1, \dots, n\}$ is sum-free. How many members does it have?
 3. Why does the hypergraph in the proof of @thm:hcon-sum-free leave out the sums $x + x = z$?
 :::
