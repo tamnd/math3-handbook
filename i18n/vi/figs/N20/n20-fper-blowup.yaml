@@ -1,0 +1,4 @@
+# The labels of figs/N20/n20-fper-blowup.py in Vietnamese.
+'half-plane': 'nửa mặt phẳng'
+alt:
+  n20-fper-blowup: "Bốn hình tròn cùng cỡ. Ba hình đầu cho thấy tập hợp ở gần một điểm với độ phóng to 1, 4 và 16. Tập này gồm phần nằm dưới một parabol và một hàng hình tròn nhỏ ở phía trên điểm đó. Sau mỗi bước, parabol phẳng hơn và các hình tròn nhỏ trở nên nhỏ hơn. Hình thứ tư cho thấy nửa dưới của hình tròn."
