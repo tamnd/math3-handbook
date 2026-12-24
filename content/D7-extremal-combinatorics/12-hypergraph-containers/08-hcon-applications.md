@@ -10,7 +10,7 @@ A set $A$ of positive whole numbers is [[sum-free-set|sum-free]] if there are no
 The set $[3]$ has 8 subsets. The sets $\{1, 2\}$ and $\{1, 2, 3\}$ are not sum-free because of $1 + 1 = 2$. The set $\{1, 3\}$ is sum-free, since $1 + 1 = 2$, $1 + 3 = 4$ and $3 + 3 = 6$ are not members. In the same way $\{2, 3\}$ is sum-free, and so are the empty set and the three sets with one member. So there are 6 sum-free subsets.
 :::
 
-A set of odd numbers is sum-free, since a sum of two odd numbers is even. There are $\lceil n/2 \rceil$ odd numbers in $[n]$. So there are at least $2^{\lceil n/2 \rceil}$ sum-free subsets. A sum-free set $A \subseteq [n]$ with largest member $z$ contains at most one of $x$ and $z - x$ for each $x$, so it has at most $\lceil n/2 \rceil$ members. We need a form of this for sets with a few sums.
+A set of odd numbers is sum-free, since a sum of two odd numbers is even. There are $\lceil n/2 \rceil$ odd numbers in $[n]$. So there are at least $2^{\lceil n/2 \rceil}$ sum-free subsets. A sum-free set $A \subseteq [n]$ with largest member $z$ contains at most one of $x$ and $z - x$ for each $x < z$, and it does not contain $z/2$. So it has at most $\lceil n/2 \rceil$ members. We need a form of this for sets with a few sums.
 
 ::: lemma lem:hcon-many-sums (Many sums)
 Let $0 < \varepsilon \le \frac12$ and $n \ge 4/\varepsilon$. Let $A \subseteq [n]$ have at least $\big( \frac12 + \varepsilon \big) n$ members. Then there are at least $\frac18 \varepsilon^2 n^2$ triples of members $x, y, z$ of $A$ with $x < y$ and $x + y = z$.

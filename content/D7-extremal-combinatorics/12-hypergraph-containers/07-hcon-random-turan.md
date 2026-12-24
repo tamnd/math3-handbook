@@ -68,7 +68,7 @@ The number $\pi(H)$ in the theorem is the right one. If $\pi(H) > 0$ and $p n^2 
 ## The power of $n$ is the best one
 
 ::: proposition prop:hcon-sharp (Below the density $n^{-1/m_2(H)}$)
-Let $H$ be a graph that has a vertex of degree at least 2, and let $0 < \varepsilon \le 1$. Let $c = \varepsilon^2/16$, and let $p = p(n)$ with $p \le c\, n^{-1/m_2(H)}$ for all $n$ and $p n^2 \to \infty$. Then for all large $n$, with probability at least $1 - \varepsilon$, the random graph $G(n, p)$ has an $H$-free subgraph with at least $(1 - \varepsilon)\, p \binom n2$ edges.
+Let $H$ be a graph that has a vertex of degree at least 2, and let $0 < \varepsilon \le 1$. Let $c = \varepsilon^2/16$, and let $p = p(n)$ with $p \le c\, n^{-1/m_2(H)}$ for all large $n$ and $p n^2 \to \infty$. Then for all large $n$, with probability at least $1 - \varepsilon$, the random graph $G(n, p)$ has an $H$-free subgraph with at least $(1 - \varepsilon)\, p \binom n2$ edges.
 :::
 
 ::: proof

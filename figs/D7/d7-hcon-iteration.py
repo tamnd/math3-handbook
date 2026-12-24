@@ -78,9 +78,10 @@ X = {"1234567": 5.4, "124567": 1.1, "12457": 0.0, "1247": 1.1, "12467": 2.2, "14
      "234567": 7.8, "134567": 9.4, "13567": 8.9, "1357": 10.0}
 assert {word(f) for f in PARENT} | {"1234567"} == set(X)
 
-ALT = ("A tree over a scale from 0 to 9. The point 1234567 is at the height 9. Seven lines go down from it, to 124567 and 134567 at the "
-       "height 5, 234567 at 4, 14567 at 3, 24567 at 2, 34567 at 1 and 4567 at 0. The two points at the height 5 are hollow. Lines go down "
-       "from 124567 to 12457 and 12467 at 2 and to 1247 at 0, and from 134567 to 13567 at 2 and to 1357 at 0.")
+ALT = ("A tree over a scale from 0 to 9. The point 1234567 is at the height 9. Seven lines go down from it, to "
+       "124567 and 134567 at the height 5, 234567 at 4, 14567 at 3, 24567 at 2, 34567 at 1 and 4567 at 0. The points "
+       "at the heights 9 and 5 are hollow, and a dashed line marks the height 5. Lines go down from 124567 to 12457 "
+       "and 12467 at 2 and to 1247 at 0, and from 134567 to 13567 at 2 and to 1357 at 0.")
 
 
 @figure("d7-hcon-iteration", size=(FULL, 3.0), aspect="auto", alt=ALT)

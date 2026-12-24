@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="209.79pt" viewBox="0 0 376.97 209.79">
 <!-- figure d7-hcon-iteration from figs/D7/d7-hcon-iteration.py, function draw; fig:hcon-iteration -->
-<metadata id="m3-figure">{"name": "d7-hcon-iteration", "source": "figs/D7/d7-hcon-iteration.py", "function": "draw", "labels": ["fig:hcon-iteration"], "sha256": "9eafd23e1c5de048e45e5a29770c792a87378f241d464772ee7553f91890044b", "alt": "A tree over a scale from 0 to 9. The point 1234567 is at the height 9. Seven lines go down from it, to 124567 and 134567 at the height 5, 234567 at 4, 14567 at 3, 24567 at 2, 34567 at 1 and 4567 at 0. The two points at the height 5 are hollow. Lines go down from 124567 to 12457 and 12467 at 2 and to 1247 at 0, and from 134567 to 13567 at 2 and to 1357 at 0."}</metadata>
+<metadata id="m3-figure">{"name": "d7-hcon-iteration", "source": "figs/D7/d7-hcon-iteration.py", "function": "draw", "labels": ["fig:hcon-iteration"], "sha256": "91d66f91406a8346b48b4b531f3801fc3b7b64b5d449dd2d7ed2b74b60dea41c", "alt": "A tree over a scale from 0 to 9. The point 1234567 is at the height 9. Seven lines go down from it, to 124567 and 134567 at the height 5, 234567 at 4, 14567 at 3, 24567 at 2, 34567 at 1 and 4567 at 0. The points at the heights 9 and 5 are hollow, and a dashed line marks the height 5. Lines go down from 124567 to 12457 and 12467 at 2 and to 1247 at 0, and from 134567 to 13567 at 2 and to 1357 at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

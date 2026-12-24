@@ -23,7 +23,7 @@ for bits.OnesCount32(a) > r {
 }
 ```
 
-The test `d > most` is strict, so the first vertex of largest degree is taken. The tests of the package check @lem:hcon-graph-container for all $32\,768$ graphs on six vertices, for the limits $R = 0, \dots, 5$ and for all independent sets. Two sets with the same fingerprint always had the same rest.
+The test `d > most` is strict, so the first vertex of largest degree is taken. The tests of the package check the first two parts of @lem:hcon-graph-container for all $32\,768$ graphs on six vertices, for the limits $R = 0, \dots, 5$ and for all independent sets. Two sets with the same fingerprint always had the same rest.
 
 How does the limit $R$ change the list? The cycle $C_{20}$ has $15\,127$ independent sets. The table counts the fingerprints for some limits.
 

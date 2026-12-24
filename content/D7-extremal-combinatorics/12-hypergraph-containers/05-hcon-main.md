@@ -97,7 +97,7 @@ This also covers the case of small $n$, since $\frac{c}{2\varepsilon}$ is smalle
 What drives the iteration? At each step the present container has at least $\varepsilon n^h$ copies of $H$, and this is all that the lemma needs. No theorem on extremal numbers was used. The number of steps is at most $N/(\delta r) \le 2^{k(k+1)} c/\varepsilon$, which does not depend on $n$. @fig:hcon-iteration shows a small example.
 
 ::: figure fig:hcon-iteration {fig=d7-hcon-iteration width=1}
-The containers of @cor:hcon-iterate for the nine triples $\{x, y, x + y\}$ in $[7]$ (@ex:hcon-link), with $b = 4$, $r = 1$ and $E = 5$, found by a program. The height of a point is the number of triples in the container. The first use of the lemma gives seven containers in place of $[7]$. Two of them still have 5 triples (hollow points), so the lemma is used once more on each. The ten last containers (filled points) have fewer than 5 triples and contain all 61 independent sets.
+The containers of @cor:hcon-iterate for the nine triples $\{x, y, x + y\}$ in $[7]$ (@ex:hcon-link), with $b = 4$, $r = 1$ and $E = 5$, found by a program. The height of a point is the number of triples in the container, and the dashed line has the height $E = 5$. The first use of the lemma gives seven containers in place of $[7]$. Two of them still have 5 triples (hollow points), so the lemma is used once more on each. The ten last containers (filled points) have fewer than 5 triples and contain all 61 independent sets.
 :::
 
 ## Two consequences

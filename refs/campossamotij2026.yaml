@@ -5,7 +5,9 @@ title: "Towards an optimal hypergraph container lemma"
 journal: Combinatorica
 volume: 46
 number: 3
+pages: "24"
 year: 2026
 doi: 10.1007/s00493-026-00214-1
-open: false
+url: https://arxiv.org/abs/2408.06617
+open: true
 note: Two container lemmas with short proofs, with a better dependence on the size of the edges.

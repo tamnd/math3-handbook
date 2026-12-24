@@ -26,7 +26,7 @@ The number $\operatorname{ex}(n, H)$ is not negative, so the upper bound follows
 For the triangle we have $\operatorname{ex}(n, K_3) = \lfloor n^2/4 \rfloor$. So both sequences in @fig:hcon-counts tend to $\frac12$. P. Erdős, P. Frankl and V. Rödl proved @thm:hcon-count in 1986 with the regularity lemma [@erdosfranklrodl1986].
 
 ::: remark rem:hcon-bipartite
-Let $H$ be bipartite. Then $\operatorname{ex}(n, H) = o(n^2)$, and the theorem says only that $F_n(H) = 2^{o(n^2)}$. The error term can be much larger than $\operatorname{ex}(n, H)$. For $H = C_4$ the bound $2^{C n^{3/2}}$ in @thm:hcon-c4-free is far better. There the bound for the number of copies must depend on the number of edges of the container [@morrissaxton2016].
+Let $H$ be bipartite. Then $\operatorname{ex}(n, H) = o(n^2)$, and the theorem says only that $F_n(H) = 2^{o(n^2)}$. The error term can be much larger than $\operatorname{ex}(n, H)$. For $H = C_4$ the bound $2^{C n^{3/2}}$ in @thm:hcon-c4-free is far better. To get such a bound from containers, one needs a bound for the number of copies that depends on the number of edges of the container [@morrissaxton2016].
 :::
 
 ## A typical triangle-free graph

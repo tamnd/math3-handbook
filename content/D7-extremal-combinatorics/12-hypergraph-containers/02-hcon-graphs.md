@@ -94,9 +94,9 @@ We shall show that $g(m) \le e^{c \sqrt m}$ with a constant $c$ for all $m \ge 1
 $$ e(G[U]) = \sum_z \binom{d_U(z)}{2} , \qquad \sum_z d_U(z) = \sum_{u \in U} d_{F_m}(u) \ge D \lvert U \rvert . $$
 Suppose that $\lvert U \rvert > R = 2m/D$. Then the average $a$ of the $m$ numbers $d_U(z)$ is at least $D \lvert U \rvert / m \ge 2$. The function $x(x-1)/2$ is convex, and it increases for $x \ge \frac12$. So
 $$ e(G[U]) \ge m \cdot \frac{a(a-1)}{2} \ge \frac{m a^2}{4} \ge \frac{D^2 \lvert U \rvert^2}{4m} \ge \frac{D^2}{2m} \binom{\lvert U \rvert}{2} . $$
-So @eq:hcon-dense holds with $\beta = D^2/(2m)$ for each $U$ with more than $R$ elements. If $R \ge m$, then $D \le 2$, which is not the case. So $U = V(F_m)$ is such a set, and $e(G[U]) \le \binom{\lvert U \rvert}2$ gives $\beta \le 1$. We choose $q = \lceil \beta^{-1} \log(m + 1) \rceil$. Then $m e^{-\beta q} < 1 < R$. The bound @eq:hcon-kw-count says that there are at most
+So @eq:hcon-dense holds with $\beta = D^2/(2m)$ for each $U$ with more than $R$ elements. If $R \ge m$, then $D \le 2$, which is not the case. So $U = V(F_m)$ is such a set, and $e(G[U]) \le \binom{\lvert U \rvert}2$ gives $\beta \le 1$. We choose $q = \lceil \beta^{-1} \log(m + 1) \rceil$. Then $m e^{-\beta q} < 1 < R$, since $D \le m - 1$. The bound @eq:hcon-kw-count says that there are at most
 $$ \sum_{s=0}^{q} \binom ms \cdot \max_{x \le d} \binom{\lfloor R \rfloor}{x} \le (m+1)^q \max_{x \le d} \binom{\lfloor R \rfloor}{x} $$
-sets $I$ with $d$ elements. We bound the two factors.
+sets $I$ with $d$ elements. The inequality holds since each set with at most $q$ members comes from $q$ choices, each from the $m$ elements and "none". We bound the two factors.
 
 First, $\beta^{-1} = 2m/D^2 \le 4m/d^2 < 4 \log^2(m+1)$. So $q \le 1 + 4 \log^3(m+1)$, and $(m+1)^q \le e^{\log(m+1) + 4\log^4(m+1)}$. The exponent is at most $c_1 \sqrt m$ with a constant $c_1$.
 

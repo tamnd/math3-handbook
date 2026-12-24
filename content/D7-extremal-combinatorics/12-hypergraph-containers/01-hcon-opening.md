@@ -16,7 +16,7 @@ A bipartite graph has no triangle, so the last row is at most the row above it. 
 
 How do the numbers grow? Each subgraph of the Turán graph $T_2(n)$ is bipartite. This graph has $\lfloor n^2/4 \rfloor$ edges, so there are at least
 $$ 2^{\lfloor n^2/4 \rfloor} $$ {#eq:hcon-lower}
-graphs on $[n]$ without a triangle. By Mantel's theorem (@thm:tur-mantel) no graph without a triangle has more than $\lfloor n^2/4 \rfloor$ edges. But this gives only a weak upper bound for their number. A set of $\binom n2$ pairs has far more than $2^{n^2/4}$ subsets with $\lfloor n^2/4 \rfloor$ members, in fact about $2^{n^2/2}$ up to a factor that is a power of $n$.
+graphs on $[n]$ without a triangle. By Mantel's theorem (@thm:tur-mantel) no graph without a triangle has more than $\lfloor n^2/4 \rfloor$ edges. But this gives only a weak upper bound for their number. A set of $\binom n2$ pairs has far more than $2^{n^2/4}$ subsets with $\lfloor n^2/4 \rfloor$ members, in fact $2^{\binom n2}$ up to a factor that is a power of $n$.
 
 @fig:hcon-counts shows the binary logarithms of the counts, divided by $\binom n2$. The bound @eq:hcon-lower says that no value is below $\frac12$. Do the values tend to $\frac12$?
 
@@ -48,7 +48,7 @@ Let $G_1 \ne G_2$ be two of these graphs. For some $i$ and $j$ the vertex $y_j$ 
 
 So the graphs on a short list must have triangles. They may have a few. By @lem:tstb-far with $D = 0$ a graph with more than $\big( \frac14 + \varepsilon \big) n^2$ edges has at least $\frac{\varepsilon}{6} n^3$ triangles. So a graph with fewer than $\frac{\varepsilon}{6} n^3$ triangles has at most $\big( \frac14 + \varepsilon \big) n^2$ edges, and @eq:hcon-short-list works for it.
 
-We can now say what we want. For each $\varepsilon > 0$ we look for a list of $2^{o(n^2)}$ graphs on $[n]$, each with fewer than $\varepsilon n^3$ triangles. Together they must contain all triangle-free graphs on $[n]$. @thm:hcon-containers gives it with $n^{C n^{3/2}}$ graphs, where $C$ depends only on $\varepsilon$.
+We can now say what we want. For each $\varepsilon > 0$ we look for a list of $2^{o(n^2)}$ graphs on $[n]$, each with fewer than $\varepsilon n^3$ triangles. Together they must contain all triangle-free graphs on $[n]$. @cor:hcon-number gives it with at most $n^{C n^{3/2}}$ graphs, where $C$ depends only on $\varepsilon$.
 
 ## The idea
 

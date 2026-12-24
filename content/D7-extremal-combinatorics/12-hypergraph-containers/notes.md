@@ -18,6 +18,6 @@ D8 Additive Combinatorics continues with sets of whole numbers without solutions
 
 ## Other books
 
-Zhao has a chapter on the container method for triangle-free graphs [@zhao2023]. It treats the counting of triangle-free graphs and Mantel's theorem in a random graph. The survey of Balogh, Morris and Samotij is short and has many applications [@baloghmorris2018].
+The lecture notes of Zhao on the probabilistic method have a chapter on containers [@zhao2024]. It treats the counting of triangle-free graphs and Mantel's theorem in a random graph. The survey of Balogh, Morris and Samotij is short and has many applications [@baloghmorris2018].
 
 Mathlib has independent sets of graphs as `SimpleGraph.IsIndepSet` [@mathlib2026]. As far as we could find, it does not have the container lemma or the theorem on containers for $H$-free graphs.

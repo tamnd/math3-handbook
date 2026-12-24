@@ -10,7 +10,7 @@ title: Summary
 - The proof has at most $k$ rounds. Each round either excludes many vertices or gives a hypergraph with smaller edges that still has many edges (@lem:hcon-round).
 - We use the lemma again and again until the container has few edges (@cor:hcon-iterate). For $H$-free graphs the fingerprints have at most $C n^{2 - 1/m_2(H)}$ edges, and the containers have fewer than $\varepsilon n^{v(H)}$ copies of $H$ (@thm:hcon-containers). By supersaturation the containers also have few edges (@cor:hcon-few-edges).
 - There are $2^{\operatorname{ex}(n, H) + o(n^2)}$ graphs on $[n]$ without a copy of $H$ (@thm:hcon-count). Almost all triangle-free graphs become bipartite if we delete at most $\varepsilon n^2$ edges (@thm:hcon-typical).
-- For $p \ge C n^{-1/m_2(H)}$ the largest $H$-free subgraph of $G(n, p)$ typically has at most $(\pi(H) + \varepsilon) p \binom n2$ edges (@thm:hcon-random-turan). For $p \le c\, n^{-1/m_2(H)}$ with small $c$ this is false (@prop:hcon-sharp).
+- For $p \ge C n^{-1/m_2(H)}$ the largest $H$-free subgraph of $G(n, p)$ typically has at most $(\pi(H) + \varepsilon) p \binom n2$ edges (@thm:hcon-random-turan). For $p = c\, n^{-1/m_2(H)}$ with small $c > 0$ this is false (@prop:hcon-sharp).
 - The set $[n]$ has $2^{n/2 + o(n)}$ sum-free subsets (@thm:hcon-sum-free).
 
 ## Symbols
