@@ -599,6 +599,8 @@ symbols:
         meaning: the constant 1/(n omega_n^(1/n)) of the Alexandrov maximum principle, as C_n
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the conjugation h \mapsto g h g^{-1} by an element g of a group, as C_g'
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the integral of x^n(x-1)^{n+1} e^x/n! over [0, 1]'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -3135,6 +3137,8 @@ symbols:
         meaning: 'the word of tower n of Chacon''s map, with 0 for a level in the first tower and 1 for a spacer'
       - scope: N16/12-amenable-groups
         meaning: 'the ball of radius n of a group with a list of generators, the products of at most n generators'
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the integral of x^{n+1}(x-1)^n e^x/n! over [0, 1]'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -4550,6 +4554,8 @@ symbols:
         meaning: the root system of rank n of sl(n + 1), the vectors e_i - e_j with i not equal to j
       - scope: G7/06-plane-curves
         meaning: the type of a double point of a plane curve that is formally equivalent to the origin on y^2 = x^(n+1)
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the integral of x^n(x-1)^n e^x/n! over [0, 1]'
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -6838,6 +6844,8 @@ symbols:
         meaning: the mean m(t) of a process at the time t
       - scope: G17/05-ends-of-groups
         meaning: the number of the narrow cuts that cross a narrow cut A, as m(A)
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -11369,6 +11377,8 @@ symbols:
     local:
       - scope: D7
         meaning: 'the Zarankiewicz function, the largest number of ones in an m by n matrix of zeros and ones without an s by t block of ones, as z(m, n; s, t)'
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the least bound of the partial quotients of a fraction with the denominator q, as z(q)'
   # A8 Representations of Finite Groups, Chapter 11
   - latex: 'J_j'
     meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j

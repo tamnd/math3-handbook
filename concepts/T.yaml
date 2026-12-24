@@ -792,7 +792,7 @@
     en: Markov triple
     vi: bộ ba Markov
   forms:
-    en: [Markov triples, Markov number, Markov numbers]
+    en: [Markov triples]
   home: T1/12-olympiad-methods/03-oly-vieta
   prerequisites: [vieta-jumping]
 - id: primitive-prime-divisor
@@ -3558,3 +3558,66 @@
     vi: [các cơ sở rút gọn LLL]
   home: T8/01-dirichlet/08-dgeo-lll
   prerequisites: [successive-minima]
+# T8 Diophantine Approximation, Chapter 2
+- id: lagrange-spectrum
+  term:
+    en: Lagrange spectrum
+    vi: phổ Lagrange
+  home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
+  prerequisites: [continued-fraction, irrational-number]
+- id: markov-spectrum
+  term:
+    en: Markov spectrum
+    vi: phổ Markov
+  home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
+  prerequisites: [lagrange-spectrum]
+- id: markov-number
+  term:
+    en: Markov number
+    vi: số Markov
+  forms:
+    en: [Markov numbers]
+  home: T8/02-continued-fractions-revisited/04-dcfr-markov
+  prerequisites: [markov-triple]
+- id: markov-theorem
+  term:
+    en: Markov's theorem on the spectrum
+    vi: định lý Markov về phổ
+  home: T8/02-continued-fractions-revisited/04-dcfr-markov
+  prerequisites: [markov-number, lagrange-spectrum]
+- id: euler-continued-fraction-e
+  term:
+    en: continued fraction of $e$
+    vi: liên phân số của $e$
+  home: T8/02-continued-fractions-revisited/05-dcfr-e
+  prerequisites: [continued-fraction]
+- id: pade-approximant
+  term:
+    en: Padé approximant
+    vi: xấp xỉ Padé
+  forms:
+    en: [Padé approximants]
+  home: T8/02-continued-fractions-revisited/05-dcfr-e
+  prerequisites: [continued-fraction]
+- id: irrationality-exponent
+  term:
+    en: irrationality exponent
+    vi: số mũ vô tỉ
+  forms:
+    en: [irrationality exponents]
+  home: T8/02-continued-fractions-revisited/06-dcfr-exponent
+  prerequisites: [cf-convergent, irrational-number]
+- id: three-distance-theorem
+  term:
+    en: three-distance theorem
+    vi: định lý ba khoảng cách
+  forms:
+    en: [three-gap theorem]
+  home: T8/02-continued-fractions-revisited/07-dcfr-three-distances
+  prerequisites: [cf-convergent]
+- id: zaremba-conjecture
+  term:
+    en: Zaremba's conjecture
+    vi: giả thuyết Zaremba
+  home: T8/02-continued-fractions-revisited/08-dcfr-small
+  prerequisites: [partial-quotient]
