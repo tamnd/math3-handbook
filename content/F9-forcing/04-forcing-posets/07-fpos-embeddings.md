@@ -69,7 +69,7 @@ Let $\mathbb{P}$ be a countable forcing poset in which each condition has two in
 This is the hardest proof of the section. You can skip it on a first reading.
 
 ::: proof
-*Step 1.* We claim: for each open dense set $D$ and each $q \in \mathbb{P}$ there is an infinite set $A \subseteq D$ of pairwise incompatible extensions of $q$ such that each extension of $q$ is compatible with some $a \in A$.
+*Step 1.* Let $D$ be an open dense set and $q \in \mathbb{P}$. We claim that there is an infinite set $A \subseteq D$ of pairwise incompatible extensions of $q$ such that each extension of $q$ is compatible with some $a \in A$.
 
 Let $r_0, s_0$ be incompatible extensions of $q$, let $r_1, s_1$ be incompatible extensions of $s_0$, and so on. Then $r_0, r_1, r_2, \dots$ are pairwise incompatible, since $r_m \perp s_m$ and $r_n \le s_m$ for $m < n$. Choose $d_n \le r_n$ with $d_n \in D$. The set $\{d_0, d_1, \dots\}$ is an infinite antichain in $D$ below $q$. Extend it to an antichain $A$ that is maximal among all antichains of elements of $D$ below $q$. If $r \le q$ were incompatible with all $a \in A$, then we could add an extension $d \le r$ with $d \in D$ to $A$. So $A$ is as we want.
 

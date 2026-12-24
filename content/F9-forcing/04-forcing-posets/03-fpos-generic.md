@@ -20,11 +20,11 @@ Let $\mathcal{D}$ be a set of dense subsets of $\mathbb{P}$. The filter $G$ is *
 Let $M$ be a transitive model of ZFC with $\mathbb{P} \in M$. A **generic filter** on $\mathbb{P}$ over $M$ is a filter $G$ on $\mathbb{P}$ with $G \cap D \ne \emptyset$ for each dense subset $D$ of $\mathbb{P}$ with $D \in M$. We also say that $G$ is $\mathbb{P}$-generic over $M$.
 :::
 
+@fig:fpos-filter shows the second and the third property. Note that the common extension $r$ must be *in* $G$. So any two members of a filter are compatible, and a filter has at most one element in common with each antichain.
+
 ::: figure fig:fpos-filter {fig=f9-fpos-filter width=0.8}
 A filter, in colour. With $p$ and $q$ it contains a common extension $r$, and with $r$ it contains everything above $r$. The conditions $s$ and $t$ are not in the filter: $s$ is incompatible with $r$, and $t$ is stronger than $r$, but nothing asks for it.
 :::
-
-@fig:fpos-filter shows the second and the third property. Note that the common extension $r$ must be *in* $G$. So any two members of a filter are compatible, and a filter has at most one element in common with each antichain.
 
 You know the word filter from F3. A [[set-filter]] on a set $S$ (@def:club-filter) is the same as a filter on the poset of the non-empty subsets of $S$, ordered by inclusion with the largest element $S$.
 
@@ -58,12 +58,16 @@ The set of the dense subsets of $\mathbb{P}$ that are elements of $M$ is a subse
 
 The list $D_0, D_1, \dots$ exists in $\mathbf{V}$, and in general not in $M$. So the proof does not say that $G$ is in $M$, and usually it is not.
 
-::: figure fig:fpos-run {fig=f9-fpos-run width=0.95}
-A decreasing sequence of conditions that enters five dense sets. The bars in the row of $D_k$ cover the conditions that are in $D_k$, and the ring marks $p_k$. The first four sets are open, so the sequence stays in them. The set $D_5$ is not open: $p_2$ is in it and $p_3$ is not.
-:::
-
 ::: example ex:fpos-run (Five demands)
-We work in $\operatorname{Fn}(\omega, 2)$ with these five dense sets $D_1, \dots, D_5$: (1) the number 3 is in the domain; (2) the value 1 occurs at a place $\ge 5$; (3) the values 1, 1, 0 occur at three places in a row; (4) the condition is not a part of the function of the set of the even numbers; (5) the value 0 occurs as often as the value 1. We write a condition as a sequence of signs, with a dot at each place without a value.
+We work in $\operatorname{Fn}(\omega, 2)$ with these five dense sets $D_1, \dots, D_5$:
+
+1. The number 3 is in the domain.
+2. The value 1 occurs at a place $\ge 5$.
+3. The values 1, 1, 0 occur at three places in a row.
+4. The condition is not a part of the function of the set of the even numbers.
+5. The value 0 occurs as often as the value 1.
+
+We write a condition as a sequence of signs, with a dot at each place without a value. The run is shown in @fig:fpos-run.
 
 | $n$ | $p_n$ | Why |
 |---|---|---|
@@ -74,7 +78,11 @@ We work in $\operatorname{Fn}(\omega, 2)$ with these five dense sets $D_1, \dots
 | 4 | $1100{\cdot}1$ | nothing to do: the value at 1 is 1, and 1 is not even |
 | 5 | $110001$ | three times 0 and three times 1 |
 
-@fig:fpos-run shows the run. The set $D_5$ is not open, so a later step can destroy the balance. This does not matter: the filter still contains $p_5$.
+The set $D_5$ is not open, so a later step can destroy the balance. This does not matter: the filter still contains $p_5$.
+:::
+
+::: figure fig:fpos-run {fig=f9-fpos-run width=0.95}
+A decreasing sequence of conditions that enters five dense sets. The bars in the row of $D_k$ cover the conditions that are in $D_k$, and the ring marks $p_k$. The first four sets are open, so the sequence stays in them. The set $D_5$ is not open: $p_2$ is in it and $p_3$ is not.
 :::
 
 ::: example ex:fpos-misses-one (Three dense sets, and a fourth one)

@@ -92,6 +92,18 @@ func (P Poset) CountAntichains() (all int, maximal []int) {
 	return all, maximal
 }
 
+// MaximalSizes gives for each size the number of the maximal antichains of that size.
+func (P Poset) MaximalSizes() map[int]int {
+	// region sizes
+	_, sizes := P.CountAntichains()
+	count := map[int]int{}
+	for _, n := range sizes {
+		count[n]++
+	}
+	// endregion
+	return count
+}
+
 // RegularOpen lists the regular open sets of the poset. They are the intersections of the sets Neg(p), and the
 // intersection of no set is the whole poset.
 func (P Poset) RegularOpen() []uint64 {

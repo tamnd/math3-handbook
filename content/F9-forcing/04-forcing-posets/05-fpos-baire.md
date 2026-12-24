@@ -6,7 +6,7 @@ The Baire category theorem says that in a complete metric space the intersection
 
 ## Nodes and branches
 
-Let $D$ be the set of all sequences in $2^{<\omega}$ that contain a 0 with a 1 directly after it. This is the dense set on the left of @fig:fpos-dense. Which infinite sequences $x \in 2^\omega$ pass through a node of $D$? All except those in which no 1 comes after a 0. These are $000\dots$, $1000\dots$, $11000\dots$ and so on, together with $1111\dots$. So the dense set of nodes gives a large set of branches, and only countably many branches avoid it.
+Let $D$ be the set of all sequences in $2^{<\omega}$ that contain a 0 with a 1 directly after it. This is the dense set on the left of @fig:fpos-dense. Which infinite sequences $x \in 2^\omega$ pass through a node of $D$? All except those in which no 1 comes after a 0. These are $000\dots$, $1000\dots$, $11000\dots$ and so on, together with $1111\dots$. So the dense set of nodes gives a large set of branches (@fig:fpos-baire), and only countably many branches avoid it.
 
 ::: figure fig:fpos-baire {fig=f9-fpos-baire width=0.95}
 A dense set of nodes in the tree $2^{<\omega}$, in colour, and the set of the branches through these nodes. At the bottom the branches are points of a line, and the coloured intervals are the sets $N_s$ for the first nodes of the set. The intervals of all nodes together form a dense open set.

@@ -36,7 +36,7 @@ The poset $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ is not separative: $\mathbb{
 
 ## Regular open sets
 
-The algebra for a given poset comes from topology. Look at the open set $U = (0, 1) \cup (1, 2)$ in $\mathbb{R}$. The point 1 is missing. The interior of the closure of $U$ fills the gap: $\operatorname{int} \overline{U} = \operatorname{int} [0, 2] = (0, 2)$.
+The algebra for a given poset comes from topology. Look at the open set $U = (0, 1) \cup (1, 2)$ in $\mathbb{R}$. The point 1 is missing (@fig:fpos-regular-open). The interior of the closure of $U$ fills the gap: $\operatorname{int} \overline{U} = \operatorname{int} [0, 2] = (0, 2)$.
 
 ::: figure fig:fpos-regular-open {fig=f9-fpos-regular-open width=0.85}
 Top: the open set $U = (0, 1) \cup (1, 2)$. Middle: its closure $[0, 2]$. Bottom: the interior $(0, 2)$ of the closure. So $U$ is not regular open.
@@ -46,7 +46,7 @@ Top: the open set $U = (0, 1) \cup (1, 2)$. Middle: its closure $[0, 2]$. Bottom
 Let $X$ be a topological space. An open set $U \subseteq X$ is a **regular open set** if $U = \operatorname{int} \overline{U}$. We write $\operatorname{RO}(X)$ for the set of all regular open sets of $X$, ordered by inclusion.
 :::
 
-@fig:fpos-regular-open shows the example. For an open set $U$ let $\neg U = \operatorname{int}(X \setminus U)$. This is the largest open set that has no common point with $U$. So for open sets $U$ and $V$ we have $U \cap V = \emptyset$ if and only if $V \subseteq \neg U$.
+For an open set $U$ let $\neg U = \operatorname{int}(X \setminus U)$. This is the largest open set that has no common point with $U$. So for open sets $U$ and $V$ we have $U \cap V = \emptyset$ if and only if $V \subseteq \neg U$.
 
 ::: lemma lem:fpos-regular-open (Rules for open sets)
 Let $U$ and $V$ be open sets in $X$.

@@ -178,10 +178,10 @@ These are countably many dense sets. So a filter $G$ meets them all, and as in t
 :::
 
 ::: solution exr:fpos-maximal-antichains
-The program of Section 4.9 lists all antichains and says which of them are maximal.
+The program of Section 4.9 lists all antichains and says which of them are maximal. Take $\mathbb{P} = \operatorname{Fn}(3, 2)$ and count the sizes.
 
-```go
-_, sizes := FnPoset(3, 2).CountAntichains()
+```go file=examples/F9/posets/posets.go region=sizes
+_, sizes := P.CountAntichains()
 count := map[int]int{}
 for _, n := range sizes {
     count[n]++

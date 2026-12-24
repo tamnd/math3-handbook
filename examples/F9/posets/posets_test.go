@@ -71,11 +71,7 @@ func TestMaximal(t *testing.T) {
 	if n != len(want) {
 		t.Errorf("%d maximal antichains, want %d", n, len(want))
 	}
-	_, sizes := FnPoset(3, 2).CountAntichains()
-	count := map[int]int{}
-	for _, s := range sizes {
-		count[s]++
-	}
+	count := FnPoset(3, 2).MaximalSizes()
 	if w := (map[int]int{1: 1, 2: 3, 3: 12, 4: 33, 5: 50, 6: 42, 7: 12, 8: 1}); !reflect.DeepEqual(count, w) {
 		t.Errorf("sizes for Fn(3, 2): %v", count)
 	}
