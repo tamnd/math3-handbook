@@ -28,7 +28,7 @@ val = sum((F(p) + F(q)) / 2 * (q - p) for p, q in zip(pts, pts[1:])) / (2j * pi)
 assert abs(val - exp(-Tt / 2) * 2) < 1e-6         # g(0) - g_T(0)
 ALT = ("A closed contour around the point 0. On the right of the imaginary axis it is the half circle of radius R from "
        "minus iR to iR. On the left it follows the circle for a short way, and then the vertical line with the real part "
-       "minus delta. The rest of the left half circle is dashed. A lighter region contains the contour and lies a "
+       "minus delta. The rest of the left half circle is dashed. A lighter region contains the contour and reaches a "
        "little to the left of the axis.")
 
 

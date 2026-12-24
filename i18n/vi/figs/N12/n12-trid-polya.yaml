@@ -1,0 +1,4 @@
+# The labels of figs/N12/n12-trid-polya.py in Vietnamese.
+'(a)~$\lambda_k$ with $4k$ and $2k$': '(a)~$\lambda_k$ với $4k$ và $2k$'
+alt:
+  n12-trid-polya: "Hai phần. Bên trái: các chấm chỉ các trị riêng lambda_k của hình tròn đơn vị với k đến 200, tăng tới khoảng 860, nằm sát phía trên đường thẳng nét liền 4k và cao hơn nhiều so với đường thẳng nét đứt 2k. Bên phải: tỉ số lambda_k/(4k), nhảy giữa 1.2 và 1.85 khi k nhỏ, rồi giảm chậm về phía 1 và luôn lớn hơn 1."

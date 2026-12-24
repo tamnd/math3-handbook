@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.35pt" height="211.99pt" viewBox="0 0 223.35 211.99">
 <!-- figure t3-anpt-contour from figs/T3/t3-anpt-contour.py, function contour; fig:anpt-contour -->
-<metadata id="m3-figure">{"name": "t3-anpt-contour", "source": "figs/T3/t3-anpt-contour.py", "function": "contour", "labels": ["fig:anpt-contour"], "sha256": "ab62fe26c4e86cb08ff862e240079615ed9d7fc6d8596ec2d83c9bbffc1cbf98", "alt": "A closed contour around the point 0. On the right of the imaginary axis it is the half circle of radius R from minus iR to iR. On the left it follows the circle for a short way, and then the vertical line with the real part minus delta. The rest of the left half circle is dashed. A lighter region contains the contour and lies a little to the left of the axis."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anpt-contour", "source": "figs/T3/t3-anpt-contour.py", "function": "contour", "labels": ["fig:anpt-contour"], "sha256": "c594da8e489bf66e0bf01b915392eeecfb22f3141d343400045d2bd9af347d67", "alt": "A closed contour around the point 0. On the right of the imaginary axis it is the half circle of radius R from minus iR to iR. On the left it follows the circle for a short way, and then the vertical line with the real part minus delta. The rest of the left half circle is dashed. A lighter region contains the contour and reaches a little to the left of the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

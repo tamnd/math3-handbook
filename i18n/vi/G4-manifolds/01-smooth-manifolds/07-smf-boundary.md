@@ -1,7 +1,7 @@
 ---
 title: Đa tạp có biên
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "c9560dd5"
+source_hash: "0e2673bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Các từ này khác với biên và phần trong của một tập con trong t�
 
 Một điểm có thể vừa là điểm trong vừa là điểm biên không? Khi đó một bản đồ sẽ đưa nó vào $x^n > 0$ và một bản đồ thứ hai đưa nó vào $\partial \mathbb{H}^n$. Ánh xạ chuyển sẽ là một phép đồng phôi từ một tập mở của $\mathbb{R}^n$ lên một lân cận trong $\mathbb{H}^n$ của một điểm thuộc $\partial \mathbb{H}^n$. Điều này không thể xảy ra. Với đa tạp trơn, Chương 2 chứng minh điều đó bằng định lý hàm ngược, và với đa tạp tôpô, G5 chứng minh nó bằng các công cụ của tính bất biến của số chiều. Ta dùng nó ngay bây giờ.
 
-::: theorem thm:smf-boundary-manifold (Biên là một đa tạp)
+::: theorem thm:smf-boundary-manifold (Biên là một đa tạp) {lean="none: Mathlib có phần trong và biên của một đa tạp, nhưng không có cấu trúc trơn của biên"}
 Cho $M$ là một $n$-đa tạp trơn có biên, $n \ge 2$. Khi đó $M = \operatorname{Int} M \cup \partial M$, một hợp rời. Phần trong $\operatorname{Int} M$ mở trong $M$, và nó là một $n$-đa tạp trơn. Biên $\partial M$ đóng trong $M$, và nó là một đa tạp trơn không có biên với số chiều $n - 1$, với các bản đồ
 $$ \big( U \cap \partial M, \ \varphi|_{U \cap \partial M} \big) $$
 với $(U, \varphi)$ chạy qua các bản đồ của $M$, trong đó ta đọc $\varphi(U \cap \partial M) \subseteq \partial \mathbb{H}^n = \mathbb{R}^{n-1}$.

@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpt-opening.py in Vietnamese.
+alt:
+  t3-anpt-opening: "Một đường bậc thang tăng thêm một tại mỗi số nguyên tố, từ 0 đến 46 tại x = 200. Một đường cong trơn nét đứt, tích phân lôgarit, chạy cao hơn các bậc một chút và kết thúc ở 49. Một đường cong chấm chấm, x chia cho log x, chạy dưới các bậc và kết thúc ở 38."

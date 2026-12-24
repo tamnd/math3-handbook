@@ -1,14 +1,14 @@
 ---
 title: Dòng
 source: content/G4-manifolds/05-vector-fields-flows/03-vff-flows.md
-source_hash: "a56f27b3"
+source_hash: "ccd7b5f4"
 translator: agent
 reviewed_by: ""
 ---
 
 Mỗi điểm $p$ có đường cong tích phân cực đại $\gamma_p$ của nó. Bây giờ ta cho cả điểm xuất phát thay đổi. Đi theo tất cả các đường cong trong cùng một khoảng thời gian $t$ sẽ dời mọi điểm của $M$ cùng một lúc, như phép quay của quả địa cầu dời mọi điểm của nó.
 
-::: definition def:vff-flow (Dòng)
+::: definition def:vff-flow (Dòng) {lean="none: Mathlib có các đường cong tích phân, nhưng không có dòng cực đại của một trường vectơ"}
 Cho $X$ là một trường vectơ trơn trên $M$, với các đường cong tích phân cực đại $\gamma_p \colon J_p \to M$. **Miền của dòng** của $X$ là tập
 $$ \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in J_p \} , $$
 và **dòng cực đại** của $X$ là ánh xạ $\theta \colon \mathcal{D} \to M$, $\theta(t, p) = \gamma_p(t)$. Ta gọi nó là **dòng của trường vectơ**, và viết $\theta_t(p) = \theta(t, p)$. Với mỗi $t$, ánh xạ $\theta_t$ xác định trên tập $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$.
@@ -22,7 +22,7 @@ Hai miền của dòng $\mathcal{D}$ trong mặt phẳng $(t, x)$. (a) Trường
 
 Trong cả hai ví dụ, $\mathcal{D}$ mở và chứa đường thẳng $t = 0$. Dòng tuân theo một luật nhóm, trong phạm vi nó xác định.
 
-::: lemma lem:vff-group-law (Luật nhóm)
+::: lemma lem:vff-group-law (Luật nhóm) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $p \in M$ và $s \in J_p$, và cho $q = \theta_s(p)$. Khi đó $J_q = J_p - s = \{ t - s : t \in J_p \}$, và $\theta_t(q) = \theta_{s + t}(p)$ với $t \in J_q$.
 :::
 
@@ -34,7 +34,7 @@ Cho $p \in M$ và $s \in J_p$, và cho $q = \theta_s(p)$. Khi đó $J_q = J_p - 
 
 Dòng trơn theo $p$ cũng như theo $t$. Điều này cần sự phụ thuộc trơn của nghiệm vào giá trị ban đầu của nó. N3 chứng minh sự phụ thuộc liên tục (@thm:cmap-dependence). Sự phụ thuộc trơn là một định lý của N4 (@cor:dep-ck), mà ta phát biểu ở đây không chứng minh; [@lee2013, Appendix D] cũng chứng minh nó.
 
-::: lemma lem:vff-smooth-dependence (Sự phụ thuộc trơn vào giá trị ban đầu)
+::: lemma lem:vff-smooth-dependence (Sự phụ thuộc trơn vào giá trị ban đầu) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F \colon W \to \mathbb{R}^n$ trơn trên một tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{x}_0 \in W$. Có một $\varepsilon > 0$, một tập mở $V \ni \mathbf{x}_0$ trong $W$ và một ánh xạ trơn $\Phi \colon (-\varepsilon, \varepsilon) \times V \to W$ sao cho với mỗi $\mathbf{x} \in V$, đường cong $t \mapsto \Phi(t, \mathbf{x})$ là nghiệm của $\mathbf{y}' = F(\mathbf{y})$, $\mathbf{y}(0) = \mathbf{x}$.
 :::
 
@@ -42,7 +42,7 @@ Tính liên tục của $\Phi$ đã suy ra từ @thm:cmap-dependence, áp dụng
 
 ## Định lý cơ bản về dòng
 
-::: theorem thm:vff-fundamental-flows (Định lý cơ bản về dòng)
+::: theorem thm:vff-fundamental-flows (Định lý cơ bản về dòng) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $X$ là một trường vectơ trơn trên $M$, với miền của dòng $\mathcal{D}$ và dòng cực đại $\theta$.
 
 1. $\mathcal{D}$ mở trong $\mathbb{R} \times M$ và chứa $\{0\} \times M$, và $\theta \colon \mathcal{D} \to M$ trơn.

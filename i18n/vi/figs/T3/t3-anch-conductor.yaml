@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anch-conductor.py in Vietnamese.
+alt:
+  t3-anch-conductor: "Tám ô xếp thành hai hàng. Hàng dưới có các ước 1, 2, 4, 8, và hàng trên có 3, 6, 12, 24. Các đoạn thẳng nối các ô cạnh nhau. Các số ở dưới các ước là 1, 0, 1, 2 trong hàng dưới và 1, 0, 1, 2 trong hàng trên."

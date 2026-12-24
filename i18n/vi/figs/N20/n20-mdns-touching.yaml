@@ -1,0 +1,4 @@
+# The labels of figs/N20/n20-mdns-touching.py in Vietnamese.
+'no points': 'không có điểm nào'
+alt:
+  n20-mdns-touching: "Hai hình con. (a) Một hình tròn tô màu quanh p với bán kính R. Một đường cong ở phía dưới hình tròn chạm hình tròn tại điểm thấp nhất y của hình tròn, và một nhánh của đường cong đi xuống từ y. (b) Hình tròn đã trở thành một nửa mặt phẳng trên tô màu. Giá gồm đường thẳng biên và một tia đi xuống từ 0."

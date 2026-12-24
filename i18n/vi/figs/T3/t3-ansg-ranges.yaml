@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ansg-ranges.py in Vietnamese.
+alt:
+  t3-ansg-ranges: "Thang lôgarit cho log x từ 10 đến một triệu và cho log q. Đường nét liền q = x và đường nét đứt ứng với căn bậc hai của x song song, nằm gần nhau và dốc. Đường ứng với e mũ căn bậc hai của log x có hệ số góc bằng một nửa. Đường cong chấm chấm ứng với bình phương của log x gần như nằm ngang, và ở bên phải nó nằm thấp nhất."

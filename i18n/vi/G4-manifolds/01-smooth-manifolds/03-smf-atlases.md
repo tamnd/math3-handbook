@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "b7f6b87d"
+source_hash: "adbffa80"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của một đa tạp tôpô là 
 
 Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$.
 
-::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi)
+::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các bản đồ chiếu nổi $\varphi_N$ và $\varphi_S$ của $S^2$ chồng lên nhau trên $S^2 \setminus \{ N, S \}$, có ảnh là $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. Ánh xạ chuyển là
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 và nó là nghịch đảo của chính nó. Định thức Jacobi của nó là $-1/\lVert \mathbf{u} \rVert^4$. Vậy hai bản đồ tương thích trơn.
@@ -67,7 +67,7 @@ Nói chung, tính tương thích không có tính bắc cầu: các bản đồ 
 Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đồ tối đại** khi nó không nằm trong một tập bản đồ trơn lớn hơn. Khi đó mỗi bản đồ tương thích trơn với mọi bản đồ của $\mathcal{A}$ đều đã nằm trong $\mathcal{A}$.
 :::
 
-::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại)
+::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\mathcal{A}$ là một tập bản đồ trơn của một đa tạp tôpô $M$.
 
 1. Họ $\overline{\mathcal{A}}$ gồm mọi bản đồ của $M$ tương thích trơn với mỗi bản đồ của $\mathcal{A}$ là một tập bản đồ trơn cực đại. Nó là tập bản đồ trơn cực đại duy nhất chứa $\mathcal{A}$.
@@ -100,7 +100,7 @@ Từ nay trở đi, một đa tạp có nghĩa là một đa tạp trơn, và m�
 
 ## Hai cấu trúc trên đường thẳng
 
-::: proposition prop:smf-cube-root (Bản đồ $t^3$)
+::: proposition prop:smf-cube-root (Bản đồ $t^3$) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các ánh xạ $\varphi(t) = t$ và $\psi(t) = t^3$ là các bản đồ của $\mathbb{R}$ với miền $\mathbb{R}$. Mỗi bản đồ tự nó là một tập bản đồ trơn, và hai bản đồ không tương thích trơn. Vậy chúng cho hai cấu trúc trơn khác nhau trên $\mathbb{R}$.
 :::
 
@@ -116,7 +116,7 @@ Các ánh xạ chuyển của các bản đồ $\varphi(t) = t$ và $\psi(t) = t
 
 Đường thẳng có hai gốc cho cùng bài học dưới một dạng khác.
 
-::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn)
+::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $L$ là đường thẳng có hai gốc, với các bản đồ $\varphi_i \colon U_i \to \mathbb{R}$ đưa $0_i$ tới $0$ và mỗi điểm $x$ khác tới $x$. Hai bản đồ này tạo thành một tập bản đồ trơn, và $L$ đếm được thứ hai và không Hausdorff.
 :::
 
@@ -130,7 +130,7 @@ Vậy các ánh xạ chuyển trơn không làm một không gian trở thành H
 
 Thường ta có một tập hợp với các ánh xạ tọa độ tự nhiên mà chưa có tôpô. Định lý tiếp theo dựng tôpô và cấu trúc trơn trong một bước. @sec:smf-projective dùng nó cho các đa tạp Grassmann.
 
-::: theorem thm:smf-chart-lemma (Bổ đề bản đồ cho đa tạp trơn)
+::: theorem thm:smf-chart-lemma (Bổ đề bản đồ cho đa tạp trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $M$ là một tập hợp, và cho $\{ U_\alpha \}$ là một họ các tập con của $M$ với các ánh xạ $\varphi_\alpha \colon U_\alpha \to \mathbb{R}^n$. Giả sử:
 
 1. mỗi $\varphi_\alpha$ là đơn ánh, và $\varphi_\alpha(U_\alpha)$ mở trong $\mathbb{R}^n$;

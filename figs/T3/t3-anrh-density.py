@@ -32,8 +32,9 @@ assert np.allclose(ingham(0.75), huxley(0.75)) and np.allclose(ingham(0.7), mayn
 assert carlson(0.75) > ingham(0.75) > maynard(0.75) > hypothesis(0.75)
 assert np.allclose([f(0.6) for f in (carlson, ingham, huxley, maynard, hypothesis)], [0.96, 0.857, 1.5, 1, 0.8], atol=6e-4)
 assert np.allclose([ingham(0.75) / 0.25, maynard(0.7) / 0.3, huxley(5 / 6) * 6], [12 / 5, 30 / 13, 2])
-ALT = ("Exponents of T for sigma between one half and 1, all falling to 0 at sigma = 1. Carlson's curve is the highest. Ingham's curve is "
-       "drawn up to 0.75 and Huxley's from there on, and they form a corner. The solid curve of Guth and Maynard passes under this corner "
+ALT = ("Exponents of T for sigma between one half and 1, all falling to 0 at sigma = 1. Carlson's curve is the highest, except near "
+       "sigma = 0.6, where the curve of Guth and Maynard starts higher. Ingham's curve is drawn up to 0.75 and "
+       "Huxley's from there on, and they form a corner. The solid curve of Guth and Maynard passes under this corner "
        "between 0.7 and 0.8. The dotted straight line of the density hypothesis is below them up to 0.83.")
 
 

@@ -1,0 +1,12 @@
+key: lionsmercier1979
+type: article
+authors: [Pierre-Louis Lions, Bertrand Mercier]
+title: "Splitting algorithms for the sum of two nonlinear operators"
+journal: "SIAM Journal on Numerical Analysis"
+volume: 16
+number: 6
+year: 1979
+pages: 964-979
+doi: 10.1137/0716071
+open: false
+note: "Proves the convergence of the method of Douglas and Rachford for two monotone operators."

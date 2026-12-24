@@ -14,3 +14,5 @@
 'one can compute it': 'ta tính được nó'
 '$C''$ contains $\delta$, $q_1$ and $\beta_1$': '$C''$ chứa $\delta$, $q_1$ và $\beta_1$'
 'nobody knows it': 'không ai biết nó'
+alt:
+  t3-ansg-two-cases: "Một cây gồm các ô. Ô trên cùng hỏi có hàm L thực nào có một không điểm giữa 1 trừ delta và 1 hay không. Nhánh trái, “không”, dẫn đến một cận dưới cho mọi đặc trưng, rồi đến một hằng số chỉ phụ thuộc vào delta. Nhánh phải, “có”, dẫn đến một đặc trưng cố định cùng với một môđun và một không điểm, rồi đến một hằng số chứa cả hai số này. Ô của hằng số đó có viền nét đứt, vì người ta không biết hai số này."

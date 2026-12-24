@@ -1,0 +1,12 @@
+key: berezin1972
+type: article
+authors: [Felix A. Berezin]
+title: Covariant and contravariant symbols of operators
+journal: Mathematics of the USSR-Izvestiya
+volume: 6
+number: 5
+year: 1972
+pages: 1117-1151
+doi: 10.1070/IM1972v006n05ABEH001913
+open: false
+note: Translated from Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya 36 (1972). Introduces covariant and contravariant symbols and proves with them a sharp bound for sums of a convex function of the eigenvalues, which for the Dirichlet Laplacian gives the bound for the sum of (λ - λ_k)_+.

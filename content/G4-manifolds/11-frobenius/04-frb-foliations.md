@@ -10,23 +10,23 @@ The foliation of $\mathbb{R}^3 \setminus \{0\}$ by spheres. (a) Three spheres ab
 
 ## Leaves
 
-::: definition def:frb-foliation (Foliation)
+::: definition def:frb-foliation (Foliation) {lean="none: this library has no foliations yet"}
 A **foliation** of dimension $k$ of $M$ is a family of disjoint, connected, nonempty immersed submanifolds of dimension $k$, the **leaves of the foliation**, whose union is $M$, with this property. Each point of $M$ has a chart $(U, (x^i))$ in which each leaf meets $U$ in a union of slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$.
 :::
 
 The tangent planes of the leaves of a foliation form a distribution. The charts of the definition are flat for it, so it is involutive by @thm:frb-frobenius. The converse needs the largest integral manifolds.
 
-::: definition def:frb-leaf (Leaf of a distribution)
+::: definition def:frb-leaf (Leaf of a distribution) {lean="none: this library has no leaves of distributions yet"}
 Let $\mathcal{D}$ be a distribution on $M$. A leaf of $\mathcal{D}$ is a connected integral manifold of $\mathcal{D}$ that contains each connected integral manifold of $\mathcal{D}$ that it meets.
 :::
 
-::: theorem thm:frb-global-frobenius (The global Frobenius theorem)
+::: theorem thm:frb-global-frobenius (The global Frobenius theorem) {lean="none: the proof needs the Frobenius theorem, which Mathlib does not have"}
 Let $\mathcal{D}$ be an involutive distribution of rank $k$ on $M$. Through each point of $M$ passes exactly one leaf of $\mathcal{D}$. The leaves are the leaves of a foliation of dimension $k$ of $M$, whose tangent planes are $\mathcal{D}$. Each leaf meets each flat chart in at most countably many slices.
 :::
 
 We state this without proof; see [@lee2013, Theorem 19.21]. The leaf through $p$ is the set of points that a piecewise smooth curve tangent to $\mathcal{D}$ joins to $p$. The work is to give this set a topology and a smooth structure, from the slices of the flat charts. A leaf is an immersed submanifold, as in @sec:sie-immersed, and it need not be embedded. The countability comes from the second countable topology of $M$.
 
-::: proposition prop:frb-spheres-foliation (The spheres)
+::: proposition prop:frb-spheres-foliation (The spheres) {lean="none: the statement uses foliations, which this library has not defined yet"}
 The leaves of the planes $\mathcal{D}_p = p^\perp$ on $\mathbb{R}^3 \setminus \{0\}$ are the spheres $S_r = \{ \lvert x \rvert = r \}$, $r > 0$. They form a foliation of dimension $2$.
 :::
 
@@ -34,7 +34,7 @@ The leaves of the planes $\mathcal{D}_p = p^\perp$ on $\mathbb{R}^3 \setminus \{
 The function $F(x) = \lvert x \rvert$ has $dF_p(v) = p \cdot v / \lvert p \rvert$, so it is a submersion with $\ker dF_p = \mathcal{D}_p$. By @thm:sie-regular-level-set each $S_r$ is an embedded submanifold with $T_pS_r = \mathcal{D}_p$, an integral manifold, and it is connected. Let $L$ be a leaf through $p \in S_r$. The derivative of $F$ along $L$ is $0$, since $dF$ vanishes on $\mathcal{D}$, and $L$ is connected, so $F$ is constant on $L$ and $L \subseteq S_r$. Since $S_r$ is a connected integral manifold that meets $L$, also $S_r \subseteq L$. By the rank theorem $F$ is the last coordinate of a chart near each point, and that chart is flat.
 :::
 
-::: proposition prop:frb-kronecker-leaves (The Kronecker foliation)
+::: proposition prop:frb-kronecker-leaves (The Kronecker foliation) {lean="none: the statement uses the leaves of a distribution, which this library has not defined yet"}
 Let $\alpha \in \mathbb{R}$, and let $\mathcal{D}$ be the distribution on $T^2$ spanned by $X = \partial/\partial u + \alpha \, \partial/\partial v$, the kernel of $dv - \alpha \, du$. Its leaves are the images of the curves @eq:vff-kronecker.
 
 1. If $\alpha$ is rational, each leaf is an embedded circle.

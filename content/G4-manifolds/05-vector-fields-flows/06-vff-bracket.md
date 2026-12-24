@@ -13,7 +13,7 @@ $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
 
 The operator $[X, Y]$ is linear, and it obeys the product rule: when we expand $X(Y(fg)) - Y(X(fg))$, the terms with one derivative on each factor cancel in pairs, as @exr:vff-bracket-derivation asks you to check. So by @prop:vff-derivation, $[X, Y]$ is a smooth vector field, the **Lie bracket of vector fields** $X$ and $Y$. At a point, $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$.
 
-::: proposition prop:vff-bracket-coordinates (The bracket in coordinates)
+::: proposition prop:vff-bracket-coordinates (The bracket in coordinates) {lean="none: this library has not stated it yet"}
 In a chart $(x^i)$ with $X = \sum_j X^j \, \partial/\partial x^j$ and $Y = \sum_j Y^j \, \partial/\partial x^j$,
 $$ [X, Y] = \sum_{i=1}^n \sum_{j=1}^n \Big( X^j \frac{\partial Y^i}{\partial x^j} - Y^j \frac{\partial X^i}{\partial x^j} \Big) \frac{\partial}{\partial x^i} . $$ {#eq:vff-bracket-coordinates}
 For fields on an open set of $\mathbb{R}^n$, written as maps into $\mathbb{R}^n$, this is $[X, Y] = DY \, X - DX \, Y$.
@@ -52,7 +52,7 @@ Item 4 says, for a diffeomorphism, $F_*[X, Y] = [F_*X, F_*Y]$. So the bracket do
 
 For $\mathbf{a} \in \mathbb{R}^3$, let $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$, the [[cross-product|cross product]] of A1. It is the velocity field of the rotation about the axis $\mathbf{a}$, and it is tangent to $S^2$, since $\mathbf{x} \cdot (\mathbf{a} \times \mathbf{x}) = 0$. The fields of @ex:vff-sphere-rotation are $L_x = V_{\mathbf{e}_1} = (0, -z, y)$, $L_y = V_{\mathbf{e}_2} = (z, 0, -x)$ and $L_z = V_{\mathbf{e}_3} = (-y, x, 0)$.
 
-::: proposition prop:vff-rotation-brackets (Brackets of rotation fields)
+::: proposition prop:vff-rotation-brackets (Brackets of rotation fields) {lean="none: this library has not stated it yet"}
 For $\mathbf{a}, \mathbf{b} \in \mathbb{R}^3$, $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ on $\mathbb{R}^3$ and on $S^2$. In particular
 $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ {#eq:vff-rotation-brackets}
 :::
@@ -71,7 +71,7 @@ Walk along $X$ for the time $t$, then along $Y$, then back along $X$, then back 
 $$ (x_0 + t, \, y_0) , \quad (x_0 + t, \, y_0 + t(x_0 + t)) , \quad (x_0, \, y_0 + t(x_0 + t)) , \quad (x_0, \, y_0 + t(x_0 + t) - tx_0) , $$
 and the last point is $(x_0, y_0 + t^2)$. The gap is $t^2 \, \partial/\partial y = t^2 [X, Y]$, as panel (a) of @fig:vff-bracket-gap shows.
 
-::: proposition prop:vff-bracket-gap (The gap of four flows)
+::: proposition prop:vff-bracket-gap (The gap of four flows) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $X$ and $Y$ be smooth fields on $M$ with the flows $\theta$ and $\psi$, and let $p \in M$. For small $|t|$ the point
 $$ c(t) = \psi_{-t} \circ \theta_{-t} \circ \psi_t \circ \theta_t(p) $$
 is defined, and in a chart at $p$,
@@ -95,7 +95,7 @@ So the bracket is the second order defect of the flows. The first order terms $t
 
 The gap gives a second view of the bracket. The flow $\theta_{-t}$ carries the vector $Y$ at $\theta_t(p)$ back to the point $p$. The derivative of the result is the bracket.
 
-::: proposition prop:vff-lie-derivative (The bracket as a derivative along a flow)
+::: proposition prop:vff-lie-derivative (The bracket as a derivative along a flow) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $X$ and $Y$ be smooth fields on $M$, let $\theta$ be the flow of $X$, and let $p \in M$. Then
 $$ [X, Y]_p = \frac{d}{dt}\Big|_{t = 0} \, d(\theta_{-t})_{\theta_t(p)} \big( Y_{\theta_t(p)} \big) . $$ {#eq:vff-lie-derivative}
 :::
@@ -108,7 +108,7 @@ The vectors on the right lie in $T_pM$, and in a chart they are smooth in $t$. W
 
 The bracket decides whether two flows commute. We state it for complete fields; @exr:vff-commuting-local removes this assumption near a point.
 
-::: theorem thm:vff-commuting-flows (Commuting flows)
+::: theorem thm:vff-commuting-flows (Commuting flows) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $X$ and $Y$ be complete smooth fields on $M$ with the flows $\theta$ and $\psi$. The following are equivalent.
 
 1. $[X, Y] = 0$.

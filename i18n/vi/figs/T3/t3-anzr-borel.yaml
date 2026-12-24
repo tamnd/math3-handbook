@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzr-borel.py in Vietnamese.
+alt:
+  t3-anzr-borel: "Hai hình con. Bên trái: đĩa đơn vị với ba đường tròn tâm 0, có bán kính 0.25 (nét liền), 0.5 (nét đứt) và 0.7 (chấm chấm). Một chấm đánh dấu điểm âm một phần hai trên đường tròn ở giữa. Bên phải: nửa mặt phẳng ở bên trái đường thẳng đứng đi qua 1 được tô màu. Ba ảnh là các đường tròn bao quanh điểm 0 nhưng không có tâm tại 0. Chúng cắt trục thực tại -0.67 và 0.4, tại -2 và 0.67, và tại -4.67 và 0.82. Chấm lúc này ở -2, là điểm xa 0 nhất của đường tròn ở giữa."

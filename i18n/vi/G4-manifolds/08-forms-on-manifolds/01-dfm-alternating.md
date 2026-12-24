@@ -1,7 +1,7 @@
 ---
 title: Tensor thay phiên
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "a65a14a9"
+source_hash: "1440aa47"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cho $e_1, \dots, e_n$ là một cơ sở của $V$, với cơ sở đối ngẫu
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 Theo @eq:dfm-wedge-det, $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ bằng $1$ khi $(j_1, \dots, j_k) = I$, và bằng $0$ với mọi bộ tăng dần $J$ khác, vì khi đó có một hàng của ma trận $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ bằng $0$.
 
-::: proposition prop:dfm-wedge-basis (Một cơ sở của các tensor thay phiên)
+::: proposition prop:dfm-wedge-basis (Một cơ sở của các tensor thay phiên) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các tensor $\varepsilon^I$, với $I$ chạy qua các bộ $k$ tăng dần của $\{1, \dots, n\}$, tạo thành một cơ sở của $\Lambda^k(V^*)$. Mỗi $\alpha \in \Lambda^k(V^*)$ có dạng
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 nên $\dim \Lambda^k(V^*) = \binom{n}{k}$. Khi $k = n$, có một phần tử cơ sở, và $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ là định thức của ma trận tọa độ của $v_1, \dots, v_n$.

@@ -6,7 +6,7 @@ A submersion $\pi \colon M \to N$ is locally a projection $(\mathbf{x}, \mathbf{
 
 ## Local sections
 
-::: theorem thm:sie-submersion-sections (Local sections)
+::: theorem thm:sie-submersion-sections (Local sections) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 A smooth map $\pi \colon M \to N$ is a submersion if and only if each point $p \in M$ lies in the image of a smooth local section of $\pi$. Such a section is a smooth map $\sigma \colon V \to M$ on an open set $V \ni \pi(p)$ with $\pi \circ \sigma = \mathrm{id}_V$ and $\sigma(\pi(p)) = p$.
 :::
 
@@ -24,7 +24,7 @@ Conversely, let $\sigma$ be a local section with $\sigma(\pi(p)) = p$. By the ch
 A local section. (a) The level curves $x + y^2/4 = c$ of the submersion $F(x, y) = x + y^2/4$, and a curve $\sigma$ through $p = (0.5, 1)$ that meets each level curve near $p$ once, with $F(\sigma(c)) = c$. (b) The domain of $\sigma$, an interval about $F(p) = 0.75$.
 :::
 
-::: proposition prop:sie-open-map (Submersions are open maps)
+::: proposition prop:sie-open-map (Submersions are open maps) {lean="none: the proof needs the theorem on local sections of a submersion, which this library has not stated yet"}
 A submersion $\pi \colon M \to N$ maps open sets to open sets. If $M$ is compact and not empty and $N$ is connected, a submersion $\pi \colon M \to N$ is onto, and $N$ is compact.
 :::
 
@@ -38,7 +38,7 @@ So there is no submersion of a nonempty compact manifold into $\mathbb{R}^n$ for
 
 A surjective submersion behaves like a quotient map, and smooth maps out of its target can be tested upstairs.
 
-::: corollary cor:sie-characteristic (Smooth maps through a submersion)
+::: corollary cor:sie-characteristic (Smooth maps through a submersion) {lean="none: the proof needs the theorem on local sections of a submersion, which this library has not stated yet"}
 Let $\pi \colon M \to N$ be a surjective submersion and $P$ a manifold.
 
 1. A map $G \colon N \to P$ is smooth if and only if $G \circ \pi$ is smooth.
@@ -59,7 +59,7 @@ Write points of $\mathbb{C}^2 = \mathbb{R}^4$ as $(z_1, z_2)$ with $z_1 = x_1 + 
 $$ H \colon S^3 \to S^2 , \qquad H(z_1, z_2) = \big( 2 z_1 \bar{z}_2, \; |z_1|^2 - |z_2|^2 \big) . $$ {#eq:sie-hopf}
 It is the restriction of a polynomial map $\mathbb{R}^4 \to \mathbb{R}^3$, so it is smooth on $S^3$.
 
-::: proposition prop:sie-hopf-map (The Hopf map)
+::: proposition prop:sie-hopf-map (The Hopf map) {lean="none: this library has not stated it yet"}
 The map $H$ takes values in $S^2$, it is a surjective submersion, and the fibre through $(z_1, z_2)$ is the circle $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 1 \}$.
 :::
 

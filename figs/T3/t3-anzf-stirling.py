@@ -27,7 +27,7 @@ assert abs(size(R, RAYS[2][0]).max() - 0.177) < 5e-4
 
 ALT = ("Left: the plane with a shaded sector that leaves out a narrow wedge around the negative real axis, and three rays "
        "from 0 in it, to the right, straight up, and to the upper left. Right: three curves for |z| from 0.4 to 6. The "
-       "solid one is flat, the dashed one falls a little, and the dotted one starts at twice the height and swings. All "
+       "solid one rises a little, the dashed one falls a little, and the dotted one starts at twice the height and swings. All "
        "three approach a thin horizontal line at one twelfth.")
 
 

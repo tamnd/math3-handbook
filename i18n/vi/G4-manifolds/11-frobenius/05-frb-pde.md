@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân toàn phần
 source: content/G4-manifolds/11-frobenius/05-frb-pde.md
-source_hash: "bfa4e582"
+source_hash: "426edba1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \theta = du - f \, dx - g \, dy . $$
 Ngược lại, một mặt tích phân của $\ker\theta$ là một đồ thị gần mỗi điểm của nó, vì $\partial/\partial u$ không nằm trong $\ker\theta$. Vậy các nghiệm chính là các mặt tích phân. Nếu $u$ là nghiệm của @eq:frb-total, thì quy tắc dây chuyền cho $u_{xy} = f_y + f_u u_y$ và $u_{yx} = g_x + g_u u_x$. Hai đại lượng này phải bằng nhau, nên
 $$ f_y + f_u \, g = g_x + g_u \, f . $$ {#eq:frb-compatibility}
 
-::: proposition prop:frb-total-equation (Phương trình toàn phần)
+::: proposition prop:frb-total-equation (Phương trình toàn phần) {lean="none: chứng minh cần định lý Frobenius, mà Mathlib không có"}
 Hệ @eq:frb-total có một nghiệm qua mỗi điểm của $W$ khi và chỉ khi @eq:frb-compatibility đúng trên $W$. Nghiệm qua một điểm là duy nhất gần điểm đó.
 :::
 

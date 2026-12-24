@@ -1,7 +1,7 @@
 ---
 title: Giá trị chính quy và tập mức
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "3552050c"
+source_hash: "4dcf004f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vậy $F$ là một phép ngập khi và chỉ khi mỗi điểm của $M$ là m
 
 ## Định lý tập mức chính quy
 
-::: theorem thm:sie-regular-level-set (Tập mức chính quy)
+::: theorem thm:sie-regular-level-set (Tập mức chính quy) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $F \colon M \to N$ là một ánh xạ trơn, với $m = \dim M$ và $n = \dim N$, và cho $c \in N$ là một giá trị chính quy của $F$ với $F^{-1}(c) \ne \varnothing$. Khi đó $S = F^{-1}(c)$ là một đa tạp con nhúng đóng của $M$ có số chiều $m - n$, và với mỗi $p \in S$
 $$ T_pS = \ker dF_p . $$ {#eq:sie-kernel}
 :::
@@ -57,7 +57,7 @@ Với $c \ne 0$, tập mức $g^{-1}(c)$ là một mặt nhúng, theo @thm:sie-r
 
 Cho $M(n, \mathbb{R})$ là không gian các ma trận thực cỡ $n \times n$, một không gian vectơ có số chiều $n^2$, và $\mathrm{Sym}(n)$ là không gian con các ma trận đối xứng, có số chiều $n(n+1)/2$. Nhóm trực giao $O(n)$ là tập các ma trận $A$ với $A^{\mathsf{T}} A = I$.
 
-::: proposition prop:sie-orthogonal-group (Nhóm trực giao)
+::: proposition prop:sie-orthogonal-group (Nhóm trực giao) {lean="none: chứng minh cần định lý tập mức chính quy, mà thư viện này chưa phát biểu"}
 Nhóm trực giao $O(n)$ là một đa tạp con nhúng compact của $M(n, \mathbb{R})$ có số chiều $n(n-1)/2$. Không gian tiếp xúc của nó tại $I$ là không gian các ma trận phản đối xứng, $T_I O(n) = \{ B : B^{\mathsf{T}} = -B \}$.
 :::
 
@@ -75,7 +75,7 @@ Nhóm trực giao $O(2)$. (a) Ảnh của nó qua $A \mapsto (a_{11}, a_{21}, \d
 
 Định thức của một ma trận trong $O(n)$ bằng $\pm 1$. Vậy nhóm trực giao đặc biệt $SO(n) = \{ A \in O(n) : \det A = 1 \}$ vừa mở vừa đóng trong $O(n)$, và nó là một đa tạp con nhúng của $M(n, \mathbb{R})$ có cùng số chiều, với cùng không gian tiếp xúc tại $I$.
 
-::: proposition prop:sie-so3 (Hai cấu trúc trên nhóm các phép quay trùng nhau)
+::: proposition prop:sie-so3 (Hai cấu trúc trên nhóm các phép quay trùng nhau) {lean="none: phát biểu dùng tập bản đồ Cayley của nhóm các phép quay, mà thư viện này chưa định nghĩa"}
 Cấu trúc trơn của $SO(3)$ cho bởi các bản đồ Cayley của @thm:smf-so3 là cấu trúc của một đa tạp con nhúng của $M(3, \mathbb{R}) = \mathbb{R}^9$. Vậy nó trùng với cấu trúc từ @prop:sie-orthogonal-group, có số chiều $3$.
 :::
 
@@ -87,7 +87,7 @@ Nhóm tuyến tính đặc biệt $SL(n, \mathbb{R}) = \{ A : \det A = 1 \}$ là
 
 Cách làm này cũng dùng được cho nhóm bảo toàn dạng $x^2 + y^2 - z^2$ của mặt nón ở trên. Cho $J = \operatorname{diag}(1, 1, -1)$ và $O(2, 1) = \{ A \in M(3, \mathbb{R}) : A^{\mathsf{T}} J A = J \}$.
 
-::: proposition prop:sie-lorentz (Một nhóm của mặt nón)
+::: proposition prop:sie-lorentz (Một nhóm của mặt nón) {lean="none: chứng minh cần định lý tập mức chính quy, mà thư viện này chưa phát biểu"}
 Nhóm $O(2, 1)$ là một đa tạp con nhúng đóng của $M(3, \mathbb{R})$ có số chiều $3$, và nó không compact. Tập $O^+(2, 1)$ gồm các ma trận của nó có $a_{33} \ge 1$ vừa mở vừa đóng trong $O(2, 1)$.
 :::
 

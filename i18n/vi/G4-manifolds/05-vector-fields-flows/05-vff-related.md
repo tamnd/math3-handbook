@@ -1,7 +1,7 @@
 ---
 title: Trường liên hệ và đẩy tiến
 source: content/G4-manifolds/05-vector-fields-flows/05-vff-related.md
-source_hash: "8e3f1982"
+source_hash: "9b298194"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$. Vi phân biến $d
 
 Phép bao hàm $\iota \colon S^2 \to \mathbb{R}^3$ cho một ví dụ thứ hai. Theo @prop:vff-restriction, trường $Z = (-y, x, 0)$ của $\mathbb{R}^3$ thu hẹp thành một trường trên $S^2$, và với $d\iota$ là phép đồng nhất của @prop:sie-tangent-subspace, hai trường này liên hệ $\iota$.
 
-::: lemma lem:vff-related-functions (Các trường liên hệ tác động lên hàm)
+::: lemma lem:vff-related-functions (Các trường liên hệ tác động lên hàm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 $X$ và $Y$ liên hệ $F$ khi và chỉ khi $X(f \circ F) = (Yf) \circ F$ với mỗi $f \in C^\infty(N)$.
 :::
 
@@ -40,7 +40,7 @@ Xem như một ánh xạ $N \to TN$, $F_*X = dF \circ X \circ F^{-1}$ là hợp 
 
 ## Các trường liên hệ có các dòng liên hệ
 
-::: proposition prop:vff-related-flows (Các dòng liên hệ)
+::: proposition prop:vff-related-flows (Các dòng liên hệ) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $F \colon M \to N$ là ánh xạ trơn, và cho $X$ trên $M$ và $Y$ trên $N$ liên hệ $F$, với các dòng $\theta$ và $\psi$.
 
 1. Nếu $\gamma$ là một đường cong tích phân của $X$ thì $F \circ \gamma$ là một đường cong tích phân của $Y$.

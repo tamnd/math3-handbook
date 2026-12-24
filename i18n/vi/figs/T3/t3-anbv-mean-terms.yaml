@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anbv-mean-terms.py in Vietnamese.
+alt:
+  t3-anbv-mean-terms: "Hai trục theo thang lôgarit, với Q từ 1 đến 1000 và các tổng từ một trăm nghìn đến một tỉ. Đường nét liền x nằm ngang. Đường nét đứt cắt đường nét liền tại Q = 10. Đường chấm chấm dốc hơn, cắt đường nét đứt tại Q = 100 và kết thúc ở một tỉ. Có bốn chấm. Với Q = 10 và 30, các chấm nằm gần đường nét liền. Với Q = 100 và 1000, các chấm nằm dưới đường cao nhất."
