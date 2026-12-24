@@ -43,7 +43,7 @@ A table for $E$ is a list of rules with increasing starts. There are two kinds o
 ::: algorithm alg:east-calculator (A calculator for powers of alephs)
 Input: a table for $E$, and indices $\alpha$ and $\beta$ of the form @eq:east-index. Output: the index $\gamma$ with $\aleph_\alpha^{\aleph_\beta} = \aleph_\gamma$ in $M[G]$, or a rule of the table that breaks a law.
 
-1. For each rule of the table: if its first value is less than an earlier value, or its cofinality is not greater than the cardinal at which it stands, then refuse the table and name the rule.
+1. Test the first value of each rule. If it is less than an earlier value, or its cofinality is not greater than the cardinal at which it stands, then refuse the table and name the rule.
 2. Find $\pi$ with $2^{\aleph_\beta} = \aleph_\pi$.
    1. If $\aleph_\beta$ is regular, then $\aleph_\pi$ is the value in the table, or the least cardinal that part 3 of @thm:east-easton allows.
    2. If $\aleph_\beta$ is singular, find $\sigma$ such that $\aleph_\sigma$ is the supremum of the $2^{\aleph_\delta}$ with $\delta < \beta$. If $\operatorname{cf}(\aleph_\sigma) > \aleph_\beta$, then $\pi = \sigma$. If not, then $\pi = \sigma + 1$.
@@ -51,7 +51,7 @@ Input: a table for $E$, and indices $\alpha$ and $\beta$ of the form @eq:east-in
 4. If $\aleph_\beta < \operatorname{cf}(\aleph_\alpha)$, answer $\alpha$. If not, answer $\alpha + 1$.
 :::
 
-Step 1 is enough for all cardinals of the domain. In a rule of the second kind the first value is a successor cardinal, and so are the later ones, so the law of cofinality holds for them too. Step 2 is @thm:east-easton for regular $\aleph_\beta$ and @prop:east-singular for singular ones. Steps 3 and 4 are the first three parts of @prop:east-powers. We may use them, because SCH is true in $M[G]$ by @prop:east-sch-models.
+Step 1 is enough for all cardinals of the domain. In a rule of the second kind the first value is a successor cardinal, and so are the later ones, so the law of cofinality holds for them too. Step 2 is @thm:east-easton for regular $\aleph_\beta$ and @prop:east-singular for singular ones. Steps 3 and 4 are the first three parts of @prop:east-powers. We may use them, because SCH is true in $M[G]$ by @prop:east-sch-models. @fig:east-calculator shows all the decisions.
 
 ::: figure fig:east-calculator {fig=f9-east-calculator width=0.95}
 The decisions of the calculator for $\aleph_\alpha^{\aleph_\beta}$. The upper questions find $\pi$ with $2^{\aleph_\beta} = \aleph_\pi$. The lower questions compare $\aleph_\alpha$ with it. The marked path is the computation of $\aleph_\omega^{\aleph_1}$ in the model with $2^{\aleph_0} = \aleph_3$ and $2^{\aleph_1} = \aleph_5$.

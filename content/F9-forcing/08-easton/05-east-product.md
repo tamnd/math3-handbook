@@ -34,7 +34,7 @@ Let $\operatorname{dom}(E)$ be the set of all regular cardinals below some large
 - $\theta = \aleph_{\alpha + 1}$. The infinite cardinals below $\theta$ are the $\aleph_\beta$ with $\beta \le \alpha$. There are $|\alpha + 1| \le \aleph_\alpha$ of them. So $|X \cap \theta| < \theta$ is true for each $X$.
 - $\theta$ is an uncountable regular limit cardinal. There are $\theta$ regular cardinals below $\theta$. Now the condition says something: $X \cap \theta$ must have size less than $\theta$. Since $\theta$ is regular, this is true if and only if $X \cap \theta$ is bounded in $\theta$.
 
-So $X = \{\aleph_n : n \in \omega\}$ is allowed, and so is the set of all $\aleph_{\alpha + 1}$ with $\alpha < \omega_1$. If there is no uncountable regular limit cardinal below $\sup \operatorname{dom}(E)$, then each condition can speak at all places. GCH makes each uncountable regular limit cardinal inaccessible, since it is then a strong limit cardinal. So under GCH the support condition speaks only about inaccessible cardinals.
+So $X = \{\aleph_n : n \in \omega\}$ is allowed, and so is the set of all $\aleph_{\alpha + 1}$ with $\alpha < \omega_1$. If there is no uncountable regular limit cardinal below $\sup \operatorname{dom}(E)$, then each condition can speak at all places. GCH makes each uncountable regular limit cardinal inaccessible, since it is then a strong limit cardinal. So under GCH the support condition speaks only about inaccessible cardinals (@fig:east-support).
 :::
 
 ::: figure fig:east-support {fig=f9-east-support width=0.92}
@@ -45,7 +45,7 @@ A condition of the Easton product. The columns are regular cardinals, and a dark
 
 Easton's lemma needs a product of two factors. For each regular $\lambda$ we cut $\mathbb{P}_E$ at $\lambda$. For $p \in \mathbb{P}_E$ let $p^{\le \lambda}$ be the restriction of $p$ to the cardinals $\kappa \le \lambda$, and let $p^{> \lambda}$ be the restriction to the cardinals $\kappa > \lambda$. Let
 $$ \mathbb{P}_E^{\le \lambda} = \{p \in \mathbb{P}_E : \operatorname{dom}(p) \subseteq \lambda \cup \{\lambda\}\}, \qquad \mathbb{P}_E^{> \lambda} = \{p \in \mathbb{P}_E : \operatorname{dom}(p) \cap (\lambda \cup \{\lambda\}) = \emptyset\} . $$
-These are the lower part and the upper part at $\lambda$. The coordinate $\lambda$ belongs to the lower part.
+These are the lower part and the upper part at $\lambda$ (@fig:east-split). The coordinate $\lambda$ belongs to the lower part.
 
 ::: lemma lem:east-split (Cutting at λ)
 Let GCH be true, let $E$ be an Easton function, and let $\lambda$ be an infinite regular cardinal.

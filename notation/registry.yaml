@@ -15559,7 +15559,6 @@ symbols:
   # F9 Forcing, Chapter 8
   - latex: '2^{<\kappa}'
     meaning: the supremum of 2^\mu for the cardinals \mu < \kappa
-    concept: continuum-function
     volume: F9
   - latex: '\mathbb{P}_E'
     meaning: the Easton product for the Easton function E
@@ -15567,9 +15566,7 @@ symbols:
     volume: F9
   - latex: '\mathbb{P}_E^{\le \lambda}'
     meaning: the lower part of \mathbb{P}_E, with the coordinates \kappa \le \lambda; \mathbb{P}_E^{> \lambda} is the upper part
-    concept: easton-support
     volume: F9
   - latex: 'G^{\le \lambda}'
     meaning: the part of the generic filter G in \mathbb{P}_E^{\le \lambda}
-    concept: generic-filter
     volume: F9

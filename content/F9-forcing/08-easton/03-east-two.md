@@ -35,7 +35,7 @@ since $\aleph_3^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} = \aleph_3$. So $|\mathbb
 
 We count the nice names again, now in $M[H]$. By Hausdorff's formula
 $$ \aleph_3^{\aleph_0} = \aleph_3 \cdot \aleph_2 \cdot \aleph_1^{\aleph_0} = \aleph_3 \cdot 2^{\aleph_0} = \aleph_3, \qquad \aleph_3^{\aleph_n} \le (2^{\aleph_n})^{\aleph_n} = \aleph_5 \text{ for } 1 \le n \le 4 . $$
-By @prop:pcar-power-bound the model $M[H][G]$ satisfies $2^{\aleph_0} \le \aleph_3$ and $2^{\aleph_n} \le \aleph_5$ for $1 \le n \le 4$. In the other direction, the $\aleph_5$ subsets of $\omega_1$ in $M[H]$ are still there, so $2^{\aleph_1} \ge \aleph_5$. The law of order gives the values for $n = 2, 3, 4$.
+By @prop:pcar-power-bound the model $M[H][G]$ satisfies $2^{\aleph_0} \le \aleph_3$ and $2^{\aleph_n} \le \aleph_5$ for $1 \le n \le 4$. In the other direction, the $\aleph_5$ subsets of $\omega_1$ in $M[H]$ are still there, so $2^{\aleph_1} \ge \aleph_5$. The law of order gives the values for $n = 2, 3, 4$. @fig:east-order compares the two orders.
 :::
 
 ::: figure fig:east-order {fig=f9-east-order width=0.95}

@@ -2,7 +2,7 @@
 title: Easton's lemma
 ---
 
-Two properties of posets have kept our cardinals. A chain condition preserves large cardinals, and closure preserves small ones. In a product $\mathbb{P} \times \mathbb{Q}$ one factor can have the first property and the other factor the second one. We force with one of them. Does the other one keep its property in the new model?
+Two properties of posets have kept our cardinals. A chain condition preserves large cardinals, and closure preserves small ones. In a product $\mathbb{P} \times \mathbb{Q}$ one factor can have the first property and the other factor the second one. We force with one of them. Does the other one keep its property in the new model? @fig:east-lemma shows the answer.
 
 For closure we saw that the answer can be no. The poset $\mathbb{P}_1$ of the last section is $\omega_1$-closed in $M$ and not in $M[G]$. But what we need from closure is only its consequence, that no short new functions appear. This consequence survives. Easton proved this lemma for his theorem [@easton1970]. We fix an infinite cardinal $\lambda$ of $M$ and write $\lambda^+$ for the next cardinal in $M$. Recall the index of closure from @def:pcar-closed: in a $\lambda^+$-closed poset each decreasing sequence of length at most $\lambda$ has a lower bound.
 

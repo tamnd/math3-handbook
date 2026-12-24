@@ -33,7 +33,7 @@ So $2^\kappa$ is again the least value that the two laws allow, given the values
 ::: example ex:east-aleph-omega (Two values at ℵ_ω)
 *First model.* Let $E(\aleph_n) = \aleph_{n + 2}$ for all $n \in \omega$. Then $\rho = 2^{<\aleph_\omega} = \sup_n \aleph_{n + 2} = \aleph_\omega$. Its cofinality is $\aleph_0$. So $2^{\aleph_\omega} = \aleph_{\omega + 1}$. GCH fails at each $\aleph_n$, and it holds at $\aleph_\omega$.
 
-*Second model.* Let $E(\aleph_n) = \aleph_{\omega + 1}$ for all $n \in \omega$. Then $\rho = \aleph_{\omega + 1}$. Its cofinality is greater than $\aleph_\omega$, so $2^{\aleph_\omega} = \aleph_{\omega + 1}$. With $E(\aleph_n) = \aleph_{\omega + 5}$ in place of $\aleph_{\omega + 1}$ we get $2^{\aleph_\omega} = \aleph_{\omega + 5}$.
+*Second model.* Let $E(\aleph_n) = \aleph_{\omega + 1}$ for all $n \in \omega$. Then $\rho = \aleph_{\omega + 1}$. Its cofinality is greater than $\aleph_\omega$, so $2^{\aleph_\omega} = \aleph_{\omega + 1}$. With $E(\aleph_n) = \aleph_{\omega + 5}$ in place of $\aleph_{\omega + 1}$ we get $2^{\aleph_\omega} = \aleph_{\omega + 5}$ (@fig:east-singular, right).
 :::
 
 ::: figure fig:east-singular {fig=f9-east-singular width=0.92}
@@ -45,7 +45,7 @@ The value at $\aleph_\omega$. Left: the values $2^{\aleph_n} = \aleph_{n + 2}$ g
 For a singular $\kappa$ we have $\kappa^{\operatorname{cf}(\kappa)} > \kappa$ by @thm:cof-power-cof, and also $\kappa^{\operatorname{cf}(\kappa)} \ge 2^{\operatorname{cf}(\kappa)}$. If the second bound is small, then $\kappa^+$ is the least possible value.
 
 ::: definition def:east-sch (Singular cardinals hypothesis)
-The **singular cardinals hypothesis**, in short **SCH**, says: if $\kappa$ is a singular cardinal with $2^{\operatorname{cf}(\kappa)} < \kappa$, then $\kappa^{\operatorname{cf}(\kappa)} = \kappa^+$.
+The **singular cardinals hypothesis**, in short SCH, says: if $\kappa$ is a singular cardinal with $2^{\operatorname{cf}(\kappa)} < \kappa$, then $\kappa^{\operatorname{cf}(\kappa)} = \kappa^+$.
 :::
 
 Some books use another form: if $\kappa$ is a singular strong limit cardinal, then $2^\kappa = \kappa^+$. SCH implies this form. If $\kappa$ is a strong limit cardinal, then $2^{\operatorname{cf}(\kappa)} < \kappa$ and $2^{<\kappa} = \kappa$. So @eq:east-singular-power gives $2^\kappa = \kappa^{\operatorname{cf}(\kappa)} = \kappa^+$. The second form speaks only about strong limit cardinals, and we do not claim that it implies the first one.
@@ -77,7 +77,7 @@ For the rest of the section we fix the following.
 - $\kappa$ is a singular cardinal with $\theta = \operatorname{cf}(\kappa) > \omega$, and $2^\mu < \kappa$ for each $\mu < \kappa$.
 - $(\kappa_\alpha)_{\alpha < \theta}$ is an increasing sequence of infinite cardinals with supremum $\kappa$. It is *continuous*: $\kappa_\alpha = \sup_{\beta < \alpha} \kappa_\beta$ for each limit $\alpha < \theta$. We get it from a cofinal sequence, if we take suprema at the limit steps. These suprema are below $\kappa$ because $\alpha < \theta = \operatorname{cf}(\kappa)$.
 
-Two functions $f$ and $g$ with domain $\theta$ are *almost disjoint* if the set $\{\alpha < \theta : f(\alpha) = g(\alpha)\}$ is bounded in $\theta$. A family is almost disjoint if any two different members are.
+Two functions $f$ and $g$ with domain $\theta$ are *almost disjoint* if the set $\{\alpha < \theta : f(\alpha) = g(\alpha)\}$ is bounded in $\theta$ (@fig:east-silver). A family is almost disjoint if any two different members are.
 
 ::: figure fig:east-silver {fig=f9-east-silver width=0.9}
 Almost disjoint functions below a singular cardinal. The horizontal axis is $\theta = \operatorname{cf}(\kappa)$, and the grey staircase has the heights $\kappa_\alpha$. The functions $f$ (dots) and $g$ (rings) agree at some places on the left and nowhere from the dashed line on. On a stationary set $f$ stays below one fixed height $\kappa_\beta$.
