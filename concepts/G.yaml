@@ -12000,6 +12000,74 @@
   home: G17/04-hyperbolic-groups/08-hypg-common
   prerequisites: [simplicial-complex, metric-space]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 7: Amenable groups.
+- id: isoperimetric-constant-group
+  term:
+    en: isoperimetric constant of a group
+    vi: hằng số đẳng chu của một nhóm
+  forms:
+    en: [isoperimetric constants of groups]
+    vi: [các hằng số đẳng chu của nhóm]
+  home: G17/07-amenability/02-amen-isoperimetric
+  prerequisites: [cayley-graph]
+  mathlib: none
+- id: amenable-finitely-generated-group
+  term:
+    en: amenable finitely generated group
+    vi: nhóm hữu hạn sinh amenable
+  forms:
+    en: [amenable finitely generated groups]
+    vi: [các nhóm hữu hạn sinh amenable]
+  home: G17/07-amenability/02-amen-isoperimetric
+  prerequisites: [isoperimetric-constant-group]
+  mathlib: none
+- id: invariant-finitely-additive-measure
+  term:
+    en: invariant finitely additive measure
+    vi: độ đo cộng tính hữu hạn bất biến
+  forms:
+    en: [invariant finitely additive measures]
+    vi: [các độ đo cộng tính hữu hạn bất biến]
+  home: G17/07-amenability/03-amen-measures
+  prerequisites: [group-action]
+  mathlib: none
+- id: paradoxical-group
+  term:
+    en: paradoxical group
+    vi: nhóm nghịch lý
+  forms:
+    en: [paradoxical groups]
+    vi: [các nhóm nghịch lý]
+  home: G17/07-amenability/04-amen-tarski
+  prerequisites: [group-action]
+  mathlib: none
+- id: elementary-amenable-group
+  term:
+    en: elementary amenable group
+    vi: nhóm amenable sơ cấp
+  forms:
+    en: [elementary amenable groups]
+    vi: [các nhóm amenable sơ cấp]
+  home: G17/07-amenability/05-amen-closure
+  prerequisites: [amenable-finitely-generated-group]
+  mathlib: none
+- id: kesten-criterion
+  term:
+    en: Kesten's criterion
+    vi: tiêu chuẩn Kesten
+  home: G17/07-amenability/06-amen-kesten
+  prerequisites: [amenable-finitely-generated-group]
+  mathlib: none
+- id: simple-random-walk-group
+  term:
+    en: simple random walk on a group
+    vi: bước ngẫu nhiên đơn giản trên một nhóm
+  forms:
+    en: [simple random walks on groups]
+    vi: [các bước ngẫu nhiên đơn giản trên nhóm]
+  home: G17/07-amenability/07-amen-walks
+  prerequisites: [cayley-graph]
+  mathlib: none
 
 # G17 Geometric Group Theory, Chapter 9: CAT(0) spaces and the groups that act on them.
 - id: cat-zero-space
@@ -12079,6 +12147,87 @@
     vi: [các nhóm CAT(0)]
   home: G17/09-cat-zero-spaces/08-catz-groups
   prerequisites: [cat-zero-space, geometric-action]
+  mathlib: none
+# G17 Geometric Group Theory, Chapter 11: Cube complexes and right-angled Artin groups.
+- id: cube-complex
+  term:
+    en: cube complex
+    vi: phức lập phương
+  forms:
+    en: [cube complexes]
+    vi: [các phức lập phương]
+  home: G17/11-cube-complexes/02-spcc-cubes
+  prerequisites: [cw-complex]
+  mathlib: none
+- id: flag-complex
+  term:
+    en: flag complex
+    vi: phức cờ
+  forms:
+    en: [flag complexes]
+    vi: [các phức cờ]
+  home: G17/11-cube-complexes/02-spcc-cubes
+  prerequisites: [simplicial-complex]
+  mathlib: none
+- id: hyperplane-cube-complex
+  term:
+    en: hyperplane of a cube complex
+    vi: siêu phẳng của một phức lập phương
+  forms:
+    en: [hyperplanes of a cube complex]
+    vi: [các siêu phẳng của một phức lập phương]
+  home: G17/11-cube-complexes/03-spcc-hyperplanes
+  prerequisites: [cube-complex]
+  mathlib: none
+- id: right-angled-artin-group
+  term:
+    en: right-angled Artin group
+    vi: nhóm Artin vuông góc
+  forms:
+    en: [right-angled Artin groups]
+    vi: [các nhóm Artin vuông góc]
+  home: G17/11-cube-complexes/04-spcc-raag
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: salvetti-complex
+  term:
+    en: Salvetti complex
+    vi: phức Salvetti
+  forms:
+    en: [Salvetti complexes]
+    vi: [các phức Salvetti]
+  home: G17/11-cube-complexes/04-spcc-raag
+  prerequisites: [cube-complex, right-angled-artin-group]
+  mathlib: none
+- id: special-cube-complex
+  term:
+    en: special cube complex
+    vi: phức lập phương đặc biệt
+  forms:
+    en: [special cube complexes]
+    vi: [các phức lập phương đặc biệt]
+  home: G17/11-cube-complexes/05-spcc-special
+  prerequisites: [hyperplane-cube-complex]
+  mathlib: none
+- id: local-isometry-cube-complex
+  term:
+    en: local isometry of cube complexes
+    vi: phép đẳng cự địa phương giữa các phức lập phương
+  forms:
+    en: [local isometries of cube complexes]
+    vi: [các phép đẳng cự địa phương giữa các phức lập phương]
+  home: G17/11-cube-complexes/05-spcc-special
+  prerequisites: [cube-complex]
+  mathlib: none
+- id: separable-subgroup
+  term:
+    en: separable subgroup
+    vi: nhóm con tách được
+  forms:
+    en: [separable subgroups]
+    vi: [các nhóm con tách được]
+  home: G17/11-cube-complexes/06-spcc-completion
+  prerequisites: [group-index]
   mathlib: none
 # G9 Differential Topology, Chapter 7: Handle decompositions.
 - id: handle-of-index

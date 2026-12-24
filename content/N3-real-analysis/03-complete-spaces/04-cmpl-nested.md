@@ -46,7 +46,7 @@ The theorem also has a converse. If each nested sequence of nonempty closed sets
 
 Here is one use of the theorem, in the style of Chapter 9. Let $X$ be a complete metric space in which no point is an isolated point of $X$. We show that no sequence $(a_n)$ lists all the points of $X$. Let $B_0$ be any closed ball of positive radius. Given a closed ball $B_{n-1} = \overline{B}(c, r)$ with $r > 0$, the open ball $B(c, r)$ contains a point other than $c$, since $c$ is not isolated. So it contains at least two points, and one of them, $c'$, differs from $a_n$. Choose a radius $r'$ with $0 < r' \le r/2$, with $r' < d(c', a_n)$ and with $r' < r - d(c, c')$. Then $B_n = \overline{B}(c', r')$ lies in $B_{n-1}$ and misses $a_n$. The balls $B_n$ are nested and closed with radii tending to $0$, so they have a common point. That point differs from each $a_n$, since it lies in $B_n$.
 
-With $X = \mathbb{R}$ this is a new proof that $\mathbb{R}$ is uncountable (@thm:reals-uncountable). It also shows that the closed subsets of $\mathbb{R}$ without isolated points, such as the Cantor set of @exr:mtop-cantor-set, are uncountable.
+With $X = \mathbb{R}$ this is a new proof that $\mathbb{R}$ is uncountable (@thm:reals-uncountable). It also shows that the nonempty closed subsets of $\mathbb{R}$ without isolated points, such as the Cantor set of @exr:mtop-cantor-set, are uncountable.
 
 ::: check chk:cmpl-nested
 1. Find nonempty closed sets $F_1 \supseteq F_2 \supseteq \cdots$ of $(0, 1)$, with its usual metric, whose diameters tend to $0$ and whose intersection is empty.

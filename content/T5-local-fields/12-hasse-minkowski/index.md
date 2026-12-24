@@ -2,7 +2,7 @@
 title: The Hasse-Minkowski theorem
 ---
 
-Has the equation $5x^2 + 7y^2 = 13z^2$ a solution in whole numbers other than zero? A search finds $(3, 1, 2)$ after a few steps. But a search that finds nothing proves nothing. For $3x^2 + 5y^2 = 7z^2$ you could search for a year. There is a better way. We ask the question in $\mathbb{R}$ and in the fields $\mathbb{Q}_p$, where Chapter 11 answers it with a few signs. The theorem of this chapter says that the answers in these fields decide the question in $\mathbb{Q}$, for each quadratic equation of this kind and any number of variables.
+Does the equation $5x^2 + 7y^2 = 13z^2$ have a solution in whole numbers other than zero? A search finds $(3, 1, 2)$ after a few steps. But a search that finds nothing proves nothing. For $3x^2 + 5y^2 = 7z^2$ you could search for a year. There is a better way. We ask the question in $\mathbb{R}$ and in the fields $\mathbb{Q}_p$, where Chapter 11 answers it with a few signs. The theorem of this chapter says that the answers in these fields decide the question in $\mathbb{Q}$, for each quadratic equation of this kind and any number of variables.
 
 ::: figure fig:lhmk-opening {fig=t5-lhmk-opening width=0.73}
 The curve $5X^2 + 7Y^2 = 13$ and its rational points $(x/z, y/z)$ with $z \leq 13$. The solution $(3, 1, 2)$ gives the point $(\frac32, \frac12)$ and its three mirror images. @sec:lhmk-opening shows how one point gives all the others.

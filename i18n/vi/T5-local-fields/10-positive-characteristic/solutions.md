@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/10-positive-characteristic/solutions.md
-source_hash: "67b9ea2c"
+source_hash: "e9f9eee8"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Vậy tích bằng $P$.
 
 ::: answer chk:lpos-terjanian
 1. Các giá trị là $-1$, $1 - 2 = -1$, $3 + 3 - 3 = 3$ và $-1 + 3 - 3 = -1$. Tất cả đều bằng $3$ modulo $4$.
-2. Trên $\mathbb{Q}_2$, dạng này không có nghiệm không tầm thường nào. Ta đã chứng tỏ rằng $f \not\equiv 0 \pmod 4$ tại mỗi điểm có một thành phần lẻ. Trong $\mathbb{R}$ thì có: $f$ nhận giá trị $-1$ và giá trị $3$ tại các điểm khác không. Ta nối chúng bằng một đường không đi qua $0$, và dùng định lý giá trị trung gian.
+2. Trên $\mathbb{Q}_2$, dạng này không có nghiệm không tầm thường nào. Ta đã chứng tỏ rằng $f \not\equiv 0 \pmod 4$ tại mỗi điểm có một thành phần lẻ. Trong $\mathbb{R}$ thì có: $f$ nhận giá trị $-1$ và giá trị $3$ tại các điểm khác không. Ta nối hai điểm này bằng một đường không đi qua $0$, và dùng định lý giá trị trung gian.
 3. Không. Dạng $x_1^2 + \dots + x_n^2$ bậc $2$ chỉ có nghiệm tầm thường với mỗi $n$.
 :::
 

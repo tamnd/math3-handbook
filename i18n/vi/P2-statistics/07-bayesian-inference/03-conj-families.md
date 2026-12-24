@@ -1,7 +1,7 @@
 ---
 title: "Các họ liên hợp"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "25445c78"
+source_hash: "f41f0333"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bortkiewicz đếm số ca tử vong do ngựa đá trong 200 quân đoàn-năm 
 :::
 
 ::: example ex:conj-bus (Chờ xe buýt)
-Lan đo các khoảng thời gian giữa 10 chuyến xe buýt tại trạm của cô. Tổng các khoảng này là $s = 85$ phút. Cô mô hình hóa chúng là các biến $\operatorname{Exp}(\lambda)$ độc lập, trong đó $\lambda$ là cường độ xe buýt mỗi phút. Tiên nghiệm của cô là $\operatorname{Gamma}(2, 20)$, với kỳ vọng $0.1$, tức một chuyến trong 10 phút, và trọng lượng 2 khoảng trong 20 phút. Phần 2 của @prop:conj-gamma-poisson cho hậu nghiệm $\operatorname{Gamma}(12, 105)$. Kỳ vọng của nó là $\frac{12}{105} = 0.114$ chuyến mỗi phút, và độ lệch chuẩn của nó là $\frac{\sqrt{12}}{105} = 0.033$. Giá trị ước lượng hợp lý cực đại là $\frac{10}{85} = 0.118$. Khoảng đuôi bằng nhau 95% cho $\lambda$ là $[0.059, 0.187]$, nên khoảng thời gian trung bình $\frac1\lambda$ nằm trong $[5.3, 16.9]$ phút với xác suất 0.95.
+Lan đo 10 khoảng thời gian giữa các chuyến xe buýt tại trạm của cô. Tổng các khoảng này là $s = 85$ phút. Cô mô hình hóa chúng là các biến $\operatorname{Exp}(\lambda)$ độc lập, trong đó $\lambda$ là cường độ xe buýt mỗi phút. Tiên nghiệm của cô là $\operatorname{Gamma}(2, 20)$, với kỳ vọng $0.1$, tức một chuyến trong 10 phút, và trọng lượng 2 khoảng trong 20 phút. Phần 2 của @prop:conj-gamma-poisson cho hậu nghiệm $\operatorname{Gamma}(12, 105)$. Kỳ vọng của nó là $\frac{12}{105} = 0.114$ chuyến mỗi phút, và độ lệch chuẩn của nó là $\frac{\sqrt{12}}{105} = 0.033$. Giá trị ước lượng hợp lý cực đại là $\frac{10}{85} = 0.118$. Khoảng đuôi bằng nhau 95% cho $\lambda$ là $[0.059, 0.187]$, nên khoảng thời gian trung bình $\frac1\lambda$ nằm trong $[5.3, 16.9]$ phút với xác suất 0.95.
 :::
 
 Ở đây vai trò của hai tham số đổi chỗ cho nhau. Với dữ liệu mũ, hình dạng đếm các quan sát và cường độ cộng dồn các thời gian chờ. Trong cả hai trường hợp, tiên nghiệm đóng vai trò dữ liệu trước đó: $a$ biến cố trong $b$ đơn vị thời gian.

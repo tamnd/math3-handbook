@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm thương"
 source: content/T5-local-fields/07-ramification-groups/04-lrmg-quotients.md
-source_hash: "01572f1e"
+source_hash: "0dcdf1cb"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S19-trigonometry/03-heights-distances/solutions.md
-source_hash: "88b24192"
+source_hash: "d81f76c2"
 translator: agent
 reviewed_by: ""
 ---

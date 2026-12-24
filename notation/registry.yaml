@@ -212,6 +212,9 @@ symbols:
     meaning: A and B are row-equivalent
     concept: row-equivalent
     volume: A1
+    local:
+      - scope: G17/11-cube-complexes
+        meaning: 'swaps of neighbouring letters that commute lead from the word w to the word w'', as w \sim w'''
   - latex: '\operatorname{rref}(.)'
     meaning: the reduced echelon form of a matrix
     concept: reduced-echelon-form
@@ -667,6 +670,8 @@ symbols:
         meaning: 'the density of the increment of a Brownian motion over the time t, as p_t(z)'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the heat kernel of the operator div(A grad u), as p_t(x, y)
+      - scope: G17/07-amenability
+        meaning: 'the chance that the random walk is at x after n steps, as p_n(x)'
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
     concept: trace
@@ -1016,6 +1021,8 @@ symbols:
     concept: singular-value
     volume: A1
     local:
+      - scope: G17/11-cube-complexes
+        meaning: 'the partial map on the vertices of a cube complex along the edges with the letter x, as \sigma_x'
       - scope: F6/10-monoidal-closed
         meaning: 'the braiding of a braided monoidal category, from $A \otimes B$ to $B \otimes A$'
       - scope: S22
@@ -4865,6 +4872,8 @@ symbols:
         meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
       - scope: C6
         meaning: the mutual coherence of a dictionary, the largest size of an inner product of two different columns
+      - scope: G17/07-amenability
+        meaning: 'an invariant finitely additive measure of a subset of a group'
       - scope: T8
         meaning: 'the irrationality exponent of a real number \xi, as \mu(\xi); in Section 11.5, a measure'
   - latex: '\omega(.)'
@@ -5475,6 +5484,8 @@ symbols:
         meaning: 'the invariant probability measure on the space X_n of lattices, as lambda_1'
       - scope: N16/09-ornstein-theorem
         meaning: 'the joining on the graph of a factor map \varphi, as \lambda_\varphi'
+      - scope: G17/07-amenability
+        meaning: 'the lower bound for \lVert A \rVert from the ball B(R), as \lambda_R'
       - scope: T8
         meaning: 'the i-th successive minimum of a convex body for a lattice, as \lambda_i'
   - latex: '\mu_{.}'
@@ -5737,6 +5748,8 @@ symbols:
         meaning: 'the pattern of difference of x and y, with the coordinates 1 where x_i \ne y_i and 0 elsewhere, as h(x, y)'
       - scope: N16/08-entropy
         meaning: 'the topological entropy of a continuous map, as h(T)'
+      - scope: G17/07-amenability
+        meaning: 'the isoperimetric constant of a group for the generators S, as h(G, S)'
       - scope: T8
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
       - scope: D7/07-sunflowers
@@ -5854,6 +5867,8 @@ symbols:
         meaning: 'the set of the points at distance at most r from a set A, as N_r(A)'
       - scope: N12/09-min-max
         meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
+      - scope: G17/07-amenability
+        meaning: 'the points at a distance of at most m from a finite set F, as N_m(F)'
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -7140,6 +7155,8 @@ symbols:
         meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
       - scope: G12/11-noncompact-groups
         meaning: 'the Killing form of a real semisimple Lie algebra'
+      - scope: G17/07-amenability
+        meaning: 'the quotient h(G, S)/\lvert S \rvert of the isoperimetric constant'
       - scope: D7/07-sunflowers
         meaning: 'the base of a bound \kappa^w for families of w-sets; a link is then (1/\kappa)-spread'
   - latex: 'd_K'
@@ -7188,6 +7205,8 @@ symbols:
     concept: translation
     volume: G2
     local:
+      - scope: G17/11-cube-complexes
+        meaning: 'the permutation of the vertices of a cube complex that closes the arrows of the letter v, as \tau_v'
       - scope: C1/10-one-step-methods
         meaning: the local truncation error of a one-step method at step n
       - scope: C1/11-multistep-methods
@@ -14248,6 +14267,9 @@ symbols:
     meaning: the area integral of f
     concept: square-function
     volume: N13
+    local:
+      - scope: G17/07-amenability
+        meaning: 'the average of f over the neighbours of a vertex of a Cayley graph'
   # N11 Elliptic Equations, Chapter 7
   - latex: 'f_Q'
     meaning: the mean of f over the cube Q
@@ -15013,6 +15035,9 @@ symbols:
     meaning: the linking number of two disjoint oriented manifolds K and L in the space of the dimension dim K + dim L + 1
     concept: linking-number
     volume: G9
+    local:
+      - scope: G17/11-cube-complexes
+        meaning: the link of a vertex x of a cube complex, as \operatorname{lk}(x)
   - latex: '\eta_S'
     meaning: a dual form of a submanifold S, a closed form near S whose integral across S is 1
     concept: poincare-dual-form
@@ -15135,6 +15160,11 @@ symbols:
     meaning: the set of the narrow cuts that the least number of narrow cuts cross
     concept: nested-cuts
     volume: G17
+  # G17 Geometric Group Theory, Chapter 7
+  - latex: '\partial F'
+    meaning: the edges of a Cayley graph with one end in the finite set F of vertices and one outside
+    concept: isoperimetric-constant-group
+    volume: G17
   # G17 Geometric Group Theory, Chapter 6
   - latex: 'G \backslash T'
     meaning: 'the quotient graph of a tree T by a group G, whose vertices and edges are the orbits'
@@ -15231,6 +15261,22 @@ symbols:
     volume: G17
   - latex: 'E^n'
     meaning: 'the space \mathbb{R}^n with the usual distance, as a metric space'
+    volume: G17
+  # G17 Geometric Group Theory, Chapter 11
+  - latex: '\bar e'
+    meaning: 'the oriented edge e of a cube complex with the other direction'
+    volume: G17
+  - latex: 'A_\Gamma'
+    meaning: 'the right-angled Artin group of a finite graph \Gamma'
+    concept: right-angled-artin-group
+    volume: G17
+  - latex: 'S_\Gamma'
+    meaning: 'the Salvetti complex of a finite graph \Gamma'
+    concept: salvetti-complex
+    volume: G17
+  - latex: 'X_\Gamma'
+    meaning: 'the universal cover of the Salvetti complex of a finite graph \Gamma'
+    concept: salvetti-complex
     volume: G17
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'

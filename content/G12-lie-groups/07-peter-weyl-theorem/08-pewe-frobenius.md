@@ -60,7 +60,7 @@ The dimensions of the irreducible parts of $L^2(\mathbb{CP}^2)$ under $SU(3)$. T
 
 ## Computing the parts
 
-For $f \in L^2(S^2)$ the projection of @thm:pewe-plancherel becomes an integral over the sphere. Let $v_0 \in V_{2l}$ be a unit vector that $SO(2)$ fixes. For $f(gh) = f(g)$ we may replace $\chi_{2l}(x^{-1}g)$ in $f * \chi_{2l}$ by its mean over $x \to xh$. The mean of $h^{-1}$ on $V_{2l}$ is the projection onto $\mathbb{C}v_0$, so this mean is $\langle v_0, x^{-1}gv_0 \rangle$. Write $x^{-1}g$ as a turn about the $z$-axis, a turn by $\beta$ about the $y$-axis and a turn about the $z$-axis (@sec:sutw-wigner). The outer turns fix $v_0$. So by @prop:sutw-middle the mean is $P_l(\cos\beta)$, where $\beta$ is the angle between $x\mathbf{e}_3$ and $g\mathbf{e}_3$ and $P_l$ is the Legendre polynomial. So the part $f_l \in \mathcal{H}_l$ of $f$ is
+For $f \in L^2(S^2)$ the projection of @thm:pewe-plancherel becomes an integral over the sphere. Let $v_0 \in V_{2l}$ be a unit vector that $SO(2)$ fixes. Since $f(gh) = f(g)$, we may replace $\chi_{2l}(x^{-1}g)$ in $f * \chi_{2l}$ by its mean over $x \to xh$. The mean of $h^{-1}$ on $V_{2l}$ is the projection onto $\mathbb{C}v_0$, so this mean is $\langle v_0, x^{-1}gv_0 \rangle$. Write $x^{-1}g$ as a turn about the $z$-axis, a turn by $\beta$ about the $y$-axis and a turn about the $z$-axis (@sec:sutw-wigner). The outer turns fix $v_0$. So by @prop:sutw-middle the mean is $P_l(\cos\beta)$, where $\beta$ is the angle between $x\mathbf{e}_3$ and $g\mathbf{e}_3$ and $P_l$ is the Legendre polynomial. So the part $f_l \in \mathcal{H}_l$ of $f$ is
 $$ f_l(p) = (2l + 1)\int_{S^2} f(q)\,P_l(\langle p, q \rangle) \, d\sigma(q) , $$ {#eq:pewe-sphere-part}
 where $\sigma$ is the area divided by $4\pi$.
 

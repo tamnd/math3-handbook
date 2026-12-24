@@ -15,7 +15,7 @@ is a **Dirichlet character** modulo $q$.
 ::: lean def:fagr-dirichlet-character
 :::
 
-A [[dirichlet-character|Dirichlet character]] has the period $q$, and $\chi(mn) = \chi(m)\chi(n)$ for all integers $m, n$: if one of them has a common factor with $q$, then so does $mn$, and both sides are $0$. By @eq:fagr-dual-size there are $\varphi(q)$ Dirichlet characters modulo $q$. The one that comes from the trivial character is $\chi_0$. It has the value $1$ at the $n$ with $\gcd(n, q) = 1$ and $0$ at the others.
+A [[dirichlet-character|Dirichlet character]] has the period $q$, and $\chi(mn) = \chi(m)\chi(n)$ for all integers $m, n$: if one of them has a common factor greater than $1$ with $q$, then so does $mn$, and both sides are $0$. By @eq:fagr-dual-size there are $\varphi(q)$ Dirichlet characters modulo $q$. The one that comes from the trivial character is $\chi_0$. It has the value $1$ at the $n$ with $\gcd(n, q) = 1$ and $0$ at the others.
 
 ::: example ex:fagr-mod-five (The characters modulo 5)
 The powers of $2$ modulo $5$ are $2^0 = 1$, $2^1 = 2$, $2^2 = 4$, $2^3 = 3$, and $2^4 = 1$ again. So $m \mapsto 2^m$ is an isomorphism from $\mathbb{Z}/4\mathbb{Z}$ to $(\mathbb{Z}/5\mathbb{Z})^\times$. By @prop:fagr-cyclic-characters the characters are given by $\chi_k(2^m) = i^{km}$ for $k = 0, 1, 2, 3$:
@@ -34,7 +34,7 @@ The character $\chi_2$ has the value $1$ at the squares $1$ and $4$, and $-1$ at
 The four Dirichlet characters modulo $5$ at $n = 0, \dots, 9$, built from the generator $2$ of $(\mathbb{Z}/5\mathbb{Z})^\times$, whose powers are all the units. Equal values have equal colors, and the values at the multiples of $5$ are $0$. The pattern repeats after five columns.
 :::
 
-::: proposition prop:fagr-progression (A residue class as a sum of characters)
+::: proposition prop:fagr-progression (A residue class as a linear combination of characters)
 Let $\gcd(a, q) = 1$. For every integer $n$
 $$ \frac{1}{\varphi(q)} \sum_{\chi} \overline{\chi(a)} \, \chi(n) = \begin{cases} 1 & \text{if } n \equiv a \pmod q , \\ 0 & \text{otherwise,} \end{cases} $$ {#eq:fagr-progression}
 where $\chi$ runs through the $\varphi(q)$ Dirichlet characters modulo $q$.

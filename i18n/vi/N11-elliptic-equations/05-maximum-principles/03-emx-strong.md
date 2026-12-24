@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Hopf và nguyên lý cực đại mạnh"
 source: content/N11-elliptic-equations/05-maximum-principles/03-emx-strong.md
-source_hash: "937cc290"
+source_hash: "a661a3c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,10 +62,10 @@ Cho $U$ liên thông, và cho $L$ như trong @thm:emx-strong với $c$ có dấu
 Nếu $u$ bằng $0$ tại một điểm của $U$, thì $-u$ đạt giá trị lớn nhất $0$ ở đó, và @thm:emx-strong cho $u = 0$. Khẳng định cuối cùng là @lem:emx-hopf cho $-u$ trong hình cầu đó, ở trường hợp 3.
 :::
 
-::: example ex:emx-ordered (Hai nghiệm không thể chạm nhau)
+::: example ex:emx-ordered (Hai nghiệm khác nhau và có thứ tự không thể chạm nhau)
 Cho $U$ liên thông, cho $f$ thuộc lớp $C^1$ trên $\mathbb{R}$, và cho $u \le v$ là hai nghiệm bị chặn của $-\Delta u = f(u)$ thuộc lớp $C^2$ trên $U$. Hiệu của chúng $w = v - u \ge 0$ thỏa mãn
 $$ -\Delta w = f(v) - f(u) = -c \, w , \qquad c(x) = -\int_0^1 f' \big( u(x) + s w(x) \big) \, ds . $$ {#eq:emx-difference}
-Hàm $c$ bị chặn, và ta không biết dấu của nó. Theo @cor:emx-positive, $w > 0$ ở mọi nơi hoặc $w = 0$ ở mọi nơi. Vậy nếu một nghiệm không vượt quá một nghiệm khác thì hai nghiệm đó không bao giờ chạm nhau.
+Hàm $c$ bị chặn, và ta không biết dấu của nó. Theo @cor:emx-positive, $w > 0$ ở mọi nơi hoặc $w = 0$ ở mọi nơi. Vậy nếu hai nghiệm khác nhau và nghiệm này không vượt quá nghiệm kia thì chúng không bao giờ chạm nhau.
 :::
 
 ::: check chk:emx-strong

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G6-riemann-surfaces/01-riemann-surfaces/solutions.md
-source_hash: "e0eda183"
+source_hash: "11913856"
 translator: agent
 reviewed_by: ""
 ---
@@ -153,7 +153,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rsurf-compute
-1. Đường đóng $|x - 1| = 1/2$ chỉ bao quanh nghiệm $1$, vì các căn bậc năm khác của đơn vị cách nó một khoảng $2 \sin(\pi/5) > 1/2$. Chương trình trả về $-y_0 = -i \sqrt{31/32}$, sai khác trong phạm vi dung sai.
+1. Đường đóng $|x - 1| = 1/2$ chỉ bao quanh nghiệm $1$, vì các căn bậc năm khác của đơn vị cách nó một khoảng ít nhất $2 \sin(\pi/5) > 1/2$. Chương trình trả về $-y_0 = -i \sqrt{31/32}$, sai khác trong phạm vi dung sai.
 2. Trên $|x| \ge 2$, ta có $y = x^{5/2} (1 - x^{-5})^{1/2}$, trong đó thừa số thứ hai có một nhánh đơn trị, vì $|x^{-5}| < 1$. Sau một vòng, $x^{5/2}$ được nhân thêm thừa số $e^{5 \pi i} = -1$. Chương trình trả về $-\sqrt{31}$.
 3. Mỗi nghiệm là một nghiệm đơn của $x^5 - 1$, nên mỗi đường đóng nhỏ đổi chỗ hai giá trị. Đường đóng lớn là tích của năm đường đóng nhỏ, tức năm phép đổi chỗ, và kết quả là một phép đổi chỗ. Nó cũng là một đường đóng nhỏ quanh $\infty$, nên $\infty$ cũng là một điểm rẽ nhánh, đó là điểm duy nhất phía trên $x = \infty$ của Mục 1.7.
 :::

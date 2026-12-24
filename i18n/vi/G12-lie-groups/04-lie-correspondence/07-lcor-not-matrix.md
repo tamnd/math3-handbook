@@ -1,12 +1,12 @@
 ---
 title: "Một nhóm không phải là nhóm ma trận"
 source: content/G12-lie-groups/04-lie-correspondence/07-lcor-not-matrix.md
-source_hash: "7b484020"
+source_hash: "16e5fe01"
 translator: agent
 reviewed_by: ""
 ---
 
-Mỗi đại số Lie là một đại số các ma trận, theo định lý Ado. Bây giờ ta chứng minh rằng một nhóm Lie liên thông không nhất thiết là một nhóm các ma trận.
+Mỗi đại số Lie hữu hạn chiều là một đại số các ma trận, theo định lý Ado. Bây giờ ta chứng minh rằng một nhóm Lie liên thông không nhất thiết là một nhóm các ma trận.
 
 Theo phân tích cực (@thm:gsub-polar), mỗi $g \in SL(2, \mathbb{R})$ là $R(\theta)e^X$ với đúng một phép quay $R(\theta)$ và đúng một ma trận đối xứng $X$ có vết $0$, và $(R(\theta), X) \mapsto R(\theta)e^X$ là một vi phôi. Các ma trận $X$ tạo thành một mặt phẳng, và mặt phẳng này vi phôi với một đĩa mở. Vậy $SL(2, \mathbb{R})$ vi phôi với $S^1 \times \mathbb{R}^2$, một xuyến đặc mở (@fig:lcor-sl2). Nhóm phủ phổ dụng của nó vi phôi với $\mathbb{R} \times \mathbb{R}^2$, và hạt nhân của phép phủ là $\mathbb{Z}$, được sinh bởi điểm cuối của phép nâng của $\theta \mapsto R(\theta)$, $0 \le \theta \le 2\pi$.
 

@@ -118,7 +118,7 @@ The tests of the package give these results.
 | $\omega_{-2}$, $9$ vertices | $-2$ | $-4\pi$ | $0$ | $2$ |
 | the square right of $0$ | $0$ | $0$ | $1$ | $1$ |
 
-The polygon of $\omega_n$ has the vertices at the angles $2\pi k n / m$. Each step is the angle $2\pi n / m$ reduced into $(-\pi, \pi)$. If $m > 2|n|$, then $|2\pi n / m| < \pi$, no reduction happens, and the sum is $2\pi n$. If $m = 2|n|$, the step is $\pm \pi$ and each edge passes through $0$; the package reports this for $\omega_2$ with $4$ vertices. If $m < 2|n|$, the step is $2\pi n / m - 2\pi j$ with $j \ne 0$, and the degree is $n - j m \ne n$. For $\omega_2$ with $3$ vertices the package finds the degree $-1$.
+The polygon of $\omega_n$ has the vertices at the angles $2\pi k n / m$. Each step is the angle $2\pi n / m$ reduced into $(-\pi, \pi]$. If $m > 2|n|$, then $|2\pi n / m| < \pi$, no reduction happens, and the sum is $2\pi n$. If $m = 2|n|$, the step is $\pi$ and each edge passes through $0$; the package reports this for $\omega_2$ with $4$ vertices. If $m < 2|n|$, the step is $2\pi n / m - 2\pi j$ with $j \ne 0$, and the degree is $n - j m \ne n$. For $\omega_2$ with $3$ vertices the package finds the degree $-1$.
 :::
 
 ::: solution exr:fgrp-homotopy-lifting

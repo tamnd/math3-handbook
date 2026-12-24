@@ -52,7 +52,7 @@ Left: the $8$ zeros of $y^2 = x^3 + x + 1$ modulo $5$. Right: the $25$ points mo
 :::
 
 ::: example ex:lhen-node (A singular point)
-The equations $y^2 = x^3 + x^2$ and $y^2 = x^3 + x^2 + 5$ agree modulo $5$. They have $4$ zeros there, the three smooth ones $(3, \pm1)$ and $(4, 0)$ and the singular one $(0, 0)$. Over $(0, 0)$ the first equation has all $25$ lifts as zeros modulo $25$, and $225$ zeros modulo $125$. The second has none, since for $x = 5s$ and $y = 5t$ the two sides differ by $5$ modulo $25$ (@fig:lhen-node). Over a singular zero the number of lifts depends on the next digits of the coefficients. A zero modulo $\pi$ gives no conclusion there.
+The equations $y^2 = x^3 + x^2$ and $y^2 = x^3 + x^2 + 5$ agree modulo $5$. They have $4$ zeros there, the three smooth ones $(3, \pm1)$ and $(4, 0)$ and the singular one $(0, 0)$. Over $(0, 0)$ the first equation has all $25$ lifts as zeros modulo $25$, and $225$ zeros modulo $125$. The second has none over $(0, 0)$, since for $x = 5s$ and $y = 5t$ the two sides differ by $5$ modulo $25$ (@fig:lhen-node). Over a singular zero the number of lifts depends on the next digits of the coefficients. A zero modulo $\pi$ gives no conclusion there.
 :::
 
 ::: figure fig:lhen-node {fig=t5-lhen-node width=0.95}

@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The places of $\mathbb{F}_q(t)$ are the monic irreducible polynomials and $\infty$. For odd $q$ a place splits, stays inert or ramifies in a quadratic extension after one rule, and there is no special prime $2$ (@prop:lpos-quadratic).
+- The places of $\mathbb{F}_q(t)$ are the monic irreducible polynomials and $\infty$. For odd $q$ a place splits, stays inert or ramifies in a quadratic extension by one rule, and there is no special prime $2$ (@prop:lpos-quadratic).
 - The field $\mathbb{F}_q((t))$ has exactly one inseparable extension of degree $p$ in a given algebraic closure (@prop:lpos-inseparable).
 - Each cyclic extension of $\mathbb{F}_q((t))$ of degree $p$ comes from an equation $y^p - y = a$ with a reduced $a$. The pole of the reduced element gives the break $m$, and the exponent of the different is $(p - 1)(m + 1)$ (@thm:lpos-artin-schreier). Each $m \geq 1$ with $p \nmid m$ is a break, so there are infinitely many such extensions (@cor:lpos-infinitely-many).
 - For odd $q$ and different monic irreducible $P$ and $Q$ the product of the two symbols is $(-1)^{\frac{q - 1}2\deg P\deg Q}$ (@thm:lpos-reciprocity). The proof writes the symbol as a power of a resultant.

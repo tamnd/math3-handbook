@@ -71,7 +71,7 @@ The links of the first levels, with $2^n < u^2$, are replaced by one link from $
 
 ## Comparison with the entropy integral
 
-::: proposition prop:gnc-dudley ($\gamma_2$ is at most the entropy integral) {lean="none: a tie would need covering numbers with open balls"}
+::: proposition prop:gnc-dudley ($\gamma_2$ is bounded by the entropy integral) {lean="none: a tie would need covering numbers with open balls"}
 For every nonempty set $T$ with a distance $d$
 $$ \gamma_2(T, d) \le 9 \int_0^\infty \sqrt{\log N(T, d, \varepsilon)} \, d\varepsilon . $$
 :::

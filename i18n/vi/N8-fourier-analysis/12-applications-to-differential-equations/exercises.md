@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/exercises.md
-source_hash: "c1a65f88"
+source_hash: "420fb8c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Chạy @alg:fpde-heat với $f(x) = e^{-\pi x^2}$ và $t = 1$ với $L = 8$, $16
 :::
 
 ::: exercise exr:fpde-lean {level=2 lean=true}
-Phát biểu trong Lean rằng toán tử Laplace của một hàm Schwartz trên $\mathbb{R}^n$ là $-(2\pi)^2$ nhân với nhân tử $|\xi|^2$. Chứng minh nó từ Mathlib.
+Phát biểu trong Lean rằng toán tử Laplace của một hàm Schwartz trên $\mathbb{R}^n$ bằng $-(2\pi)^2$ nhân với toán tử có nhân tử $|\xi|^2$, áp dụng cho hàm đó. Chứng minh nó từ Mathlib.
 :::
 
 ## Cùng trao đổi

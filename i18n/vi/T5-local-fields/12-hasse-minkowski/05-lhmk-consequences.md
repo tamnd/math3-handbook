@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả"
 source: content/T5-local-fields/12-hasse-minkowski/05-lhmk-consequences.md
-source_hash: "22424d14"
+source_hash: "a40c5f71"
 translator: agent
 reviewed_by: ""
 ---

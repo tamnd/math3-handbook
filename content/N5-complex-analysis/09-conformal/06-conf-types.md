@@ -35,7 +35,7 @@ Let $T$ be a Möbius map other than the identity, with a matrix of determinant $
 Part 1 is the count of fixed points above. Otherwise, by @eq:conf-trace-multiplier, $t = k + \frac{1}{k} = \tau^2 - 2$, and $k, \frac1k$ are the roots of $k^2 - t k + 1 = 0$. If $t = 2\cos\alpha$ with $0 < \alpha < 2\pi$, the roots are $e^{\pm i\alpha}$. This covers the real $t$ in $[-2, 2)$, that is, $\tau^2 \in [0, 4)$. If $t > 2$ is real, the roots are positive, and they differ from $1$. Conversely, if $|k| = 1$, then $t = 2 \operatorname{Re} k$ lies in $[-2, 2]$, and if $k > 0$, then $t \ge 2$. So in the remaining case, $t$ not real or $t < -2$, the multiplier has $|k| \ne 1$ and is not positive.
 :::
 
-Some books call every map with $|k| \ne 1$ loxodromic, so that the hyperbolic maps are loxodromic maps of a special kind. With a real matrix $\tau^2$ is real and positive, so the automorphisms of $\mathbb{H}$ are never loxodromic.
+Some books call every map with $|k| \ne 1$ loxodromic, so that the hyperbolic maps are loxodromic maps of a special kind. With a real matrix $\tau^2$ is real and not negative, so the automorphisms of $\mathbb{H}$ are never loxodromic.
 
 ## Iteration
 

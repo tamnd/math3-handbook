@@ -1,7 +1,7 @@
 ---
 title: "Không có nhóm con nhỏ"
 source: content/G12-lie-groups/02-exponential-map/07-gexp-small.md
-source_hash: "78bfd9d0"
+source_hash: "2e143cc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cho $G$ là một nhóm tôpô Hausdorff compact địa phương.
 
 Ta phát biểu định lý này mà không chứng minh. Chứng minh nằm trong [@tao2014, Chapter 5], và không chứng minh nào về sau của cuốn sách này dùng định lý. Phần 2 suy ra từ phần 1 và @thm:gexp-continuous-smooth. Chọn $U$ không có nhóm con nào ngoài $\{e\}$. Khi đó $K = \{e\}$, và nhóm con mở $G'$ là một nhóm Lie. Với $g \in G$, phép liên hợp bởi $g$ là một đồng cấu liên tục từ nhóm con mở $G' \cap g^{-1} G' g$ đến $G'$, nên nó trơn. Vậy các bản đồ của $G'$, đưa sang các lớp kề $gG'$, làm cho $G$ thành một nhóm Lie.
 
-Hai kết quả về sau dùng các ý tưởng như vậy, và ta mô tả chúng bằng lời. Một tập hữu hạn $A$ trong một nhóm, với $e \in A$ và $A = A^{-1}$, là một nhóm xấp xỉ nếu các tích $ab$ với $a, b \in A$ được phủ bởi một số bị chặn các tịnh tiến của $A$. Breuillard, Green và Tao chứng minh rằng các tập như vậy, sai khác một thừa số bị chặn, được dựng từ các nhóm hữu hạn và các nhóm lũy linh [@breuillardgreentao2012]. Chứng minh của họ chuyển qua một giới hạn là một nhóm compact địa phương, và ở đó nó dùng định lý Gleason và Yamabe. Thứ hai, cho một nhóm compact địa phương tác động trung thành lên một đa tạp liên thông có số chiều $3$. Pardon chứng minh rằng nhóm đó là một nhóm Lie [@pardon2013]. Trong trường hợp tổng quát, đây là giả thuyết còn mở của Hilbert và Smith.
+Hai kết quả về sau dùng các ý tưởng như vậy, và ta mô tả chúng bằng lời. Một tập hữu hạn $A$ trong một nhóm, với $e \in A$ và $A = A^{-1}$, là một nhóm xấp xỉ nếu các tích $ab$ với $a, b \in A$ được phủ bởi một số bị chặn các tịnh tiến của $A$. Breuillard, Green và Tao chứng minh rằng các tập như vậy, sai khác một thừa số bị chặn, được dựng từ các nhóm hữu hạn và các nhóm lũy linh [@breuillardgreentao2012]. Chứng minh của họ chuyển qua một giới hạn là một nhóm compact địa phương, và ở đó nó dùng định lý Gleason và Yamabe. Thứ hai, cho một nhóm compact địa phương tác động trung thành lên một đa tạp liên thông có số chiều $3$. Pardon chứng minh rằng nhóm đó là một nhóm Lie [@pardon2013]. Với số chiều bất kỳ, đây là giả thuyết của Hilbert và Smith. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một chứng minh [@openai2026ab]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 ::: check chk:gexp-small
 1. Cung đóng $|\theta| \le 120^\circ$ của $S^1$ có chứa một nhóm con nào khác $\{1\}$ không?

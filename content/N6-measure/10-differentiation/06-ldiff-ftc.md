@@ -52,7 +52,7 @@ Let $F$ be differentiable at every point of $[a, b]$, with one-sided derivatives
 :::
 
 ::: proof
-By the mean value theorem $|F(x) - F(y)| \le L |x - y|$, so $F$ is Lipschitz, and so absolutely continuous. Part 2 of @thm:ldiff-ftc gives the result. The derivative is measurable, as the limit of the continuous functions $k (F(x + \frac1k) - F(x))$, with $F = F(b)$ right of $b$.
+By the mean value theorem $|F(x) - F(y)| \le L |x - y|$, so $F$ is Lipschitz, and so absolutely continuous. Part 2 of @thm:ldiff-ftc gives the result. The derivative is measurable: on $[a, b)$ it is the limit of the continuous functions $k (F(x + \frac1k) - F(x))$, with $F = F(b)$ right of $b$, and one point does not change measurability.
 :::
 
 Call Volterra's function of @rem:riem-volterra $W$ here. It has a bounded derivative on $[0, 1]$, so $\int_0^1 W' = W(1) - W(0)$ for the Lebesgue integral, while the Riemann integral of $W'$ does not exist.

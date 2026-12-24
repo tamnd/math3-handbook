@@ -62,7 +62,7 @@ The elements of $\mathbb{Q}_p$ that are algebraic over $\mathbb{Q}$ form a field
 
 Let $f \in A[x]$ be monic with a simple root modulo $p$. By @thm:padl-hensel it lifts to a root $\xi \in \mathbb{Z}_p$. The element $\xi$ is algebraic over $K_0$, and $K_0$ is algebraic over $\mathbb{Q}$, so $\xi$ is algebraic over $\mathbb{Q}$ and lies in $A$. So $A$ is henselian.
 
-There are only countably many algebraic elements, and $\mathbb{Z}_p$ is not countable. So $A \neq \mathbb{Z}_p$. The set $A$ contains $\mathbb{Z}$, which is dense in $\mathbb{Z}_p$. A complete subset would be closed and equal to $\mathbb{Z}_p$, so $A$ is not complete.
+There are only countably many algebraic elements, and $\mathbb{Z}_p$ is not countable. So $A \neq \mathbb{Z}_p$. The set $A$ contains $\mathbb{Z}$, which is dense in $\mathbb{Z}_p$. A complete subset that contains $\mathbb{Z}$ would be closed and equal to $\mathbb{Z}_p$, so $A$ is not complete.
 :::
 
 @fig:lhen-henselian compares three rings for $p = 7$. The ring $\mathbb{Z}_{(7)}$ contains the root of $3x - 1$, and only $A$ and $\mathbb{Z}_7$ contain the roots of $x^2 - 2$. The number $\sum_n 7^{n!}$ lies in $\mathbb{Z}_7$. It is not algebraic, by the argument of Liouville (@exr:lhen-liouville). So $A$ does not contain it.

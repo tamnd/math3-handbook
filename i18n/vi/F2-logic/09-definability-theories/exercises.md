@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-logic/09-definability-theories/exercises.md
-source_hash: "bf033471"
+source_hash: "985a853e"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $\mathbb{Z} + \mathbb{Z}$ là thứ tự trên $\{0, 1\} \times \mathbb{Z}$ 
 :::
 
 ::: exercise exr:dfn-finite-structure {level=2}
-Cho $\mathcal{L}$ là một ngôn ngữ hữu hạn và $\mathfrak{A}$ là một cấu trúc hữu hạn. Tìm một câu $\sigma$ sao cho một cấu trúc $\mathfrak{B}$ thỏa $\sigma$ khi và chỉ khi $\mathfrak{B} \cong \mathfrak{A}$. Suy ra rằng $\operatorname{Th}(\mathfrak{A})$ phạm trù ở cỡ của $A$, và hai cấu trúc hữu hạn tương đương sơ cấp thì đẳng cấu với nhau.
+Cho $\mathcal{L}$ là một ngôn ngữ hữu hạn và $\mathfrak{A}$ là một cấu trúc hữu hạn. Tìm một câu $\sigma$ sao cho một cấu trúc $\mathfrak{B}$ thỏa $\sigma$ khi và chỉ khi $\mathfrak{B} \cong \mathfrak{A}$. Suy ra rằng mỗi mô hình của $\operatorname{Th}(\mathfrak{A})$ đẳng cấu với $\mathfrak{A}$, và hai cấu trúc hữu hạn tương đương sơ cấp thì đẳng cấu với nhau.
 :::
 
 ::: exercise exr:dfn-z-not-categorical {level=2}

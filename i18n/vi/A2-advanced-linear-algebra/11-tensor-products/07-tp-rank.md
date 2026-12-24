@@ -1,7 +1,7 @@
 ---
 title: Hạng tensor và phép nhân ma trận nhanh
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "1faafc65"
+source_hash: "e0c356ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,10 +86,10 @@ Vì $r \ge m^2$, điều này cho $C(k) \le (1 + sk)\, r^k = (1 + s \log_m n)\, 
 
 Điều này biến một câu hỏi về mọi cỡ $n$ thành một câu hỏi về hạng của các tensor cố định. Hạng của $\langle 2, 2, 2 \rangle$ đúng bằng 7 [@winograd1971]. Hạng của $\langle 3, 3, 3 \rangle$ chưa được biết, và một hạng bằng 21 hoặc nhỏ hơn sẽ vượt qua $\log_2 7$.
 
-Các cận cho $\omega$ sau năm 1979 dùng các tensor là giới hạn của các tensor có hạng nhỏ, như tensor $t$ của @eq:tp-w-tensor. @fig:tp-omega-bounds cho thấy kỷ lục theo năm. Cận $\omega < 2.3755$ của Coppersmith và Winograd từ năm 1990 đứng vững hai mươi năm, và cận $\omega < 2.371552$ là từ năm 2024 [@vassilevskawilliams2024]. Liệu $\omega = 2$ hay không vẫn là câu hỏi mở.
+Các cận cho $\omega$ sau năm 1979 dùng các tensor là giới hạn của các tensor có hạng nhỏ, như tensor $t$ của @eq:tp-w-tensor. @fig:tp-omega-bounds cho thấy kỷ lục theo năm. Cận $\omega < 2.3755$ của Coppersmith và Winograd từ năm 1990 đứng vững hai mươi năm, và cận $\omega < 2.371552$ là từ năm 2024 [@vassilevskawilliams2024]. Người ta phỏng đoán rằng $\omega = 2$. Hai bản thảo của OpenAI đưa ra những tuyên bố khác: $\omega \le \frac94$ trên $\mathbb{C}$, đề ngày 2 tháng 10 năm 2026 [@openai2026t], và $\omega = \frac94$ trên mọi trường, đề ngày 24 tháng 11 năm 2026 [@openai2026u]. Nếu tuyên bố thứ hai đúng thì giả thuyết sai. Vào lúc viết sách, chúng chưa được bình duyệt, và chương này không dùng đến chúng.
 
 ::: figure fig:tp-omega-bounds {fig=a2-tp-omega-bounds width=0.85}
-Các cận trên cho $\omega$ theo năm công bố, từ $\log_2 7 \approx 2.807$ của Strassen năm 1969 tới $2.371552$ năm 2024. Mỗi chấm là một cận đã công bố, và đường bậc thang là cận tốt nhất được biết ở mỗi năm. Cạnh dưới ở mức 2 là cận dưới, và đường nét đứt ở mức 3 là cách nhân phổ thông. Danh sách các bài báo nằm trong tệp dữ liệu cạnh chương trình vẽ hình.
+Các cận trên cho $\omega$ theo năm công bố, từ $\log_2 7 \approx 2.807$ của Strassen năm 1969 tới $2.371552$ năm 2024. Mỗi chấm là một cận đã công bố, và đường bậc thang là cận tốt nhất trong các cận này tính đến mỗi năm. Cạnh dưới ở mức 2 là cận dưới, và đường nét đứt ở mức 3 là cách nhân phổ thông. Danh sách các bài báo nằm trong tệp dữ liệu cạnh chương trình vẽ hình.
 :::
 
 Các hằng số ẩn trong những cận này lớn đến mức các phương pháp đó chỉ có lợi với các ma trận lớn hơn rất nhiều so với mọi máy tính có thể chứa. Phương pháp Strassen là ngoại lệ, và nó phải trả giá về độ chính xác. Sai số làm tròn của nó chỉ bị chặn theo $\|A\|\,\|B\|$, nên một phần tử nhỏ của $AB$ có thể mất hết các chữ số của nó [@higham2002, Chapter 23]. Chương 14 quay lại với sai số của số dấu phẩy động.

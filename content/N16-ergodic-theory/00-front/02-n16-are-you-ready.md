@@ -2,7 +2,7 @@
 title: Are you ready?
 ---
 
-This test checks the skills that this book uses from N6 Measure and Integration, N7 Functional Analysis, N10 Dynamical Systems and P3 Probability Theory. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:n16-answers, and each answer names the section that teaches the skill.
+This test checks the skills that this book uses from N6 Measure, N7 Functional Analysis, N10 Dynamical Systems and P3 Probability Theory. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:n16-answers, and each answer names the section that teaches the skill.
 
 If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 2, 4, 7, 10, 12 and 14 are needed from Chapter 1 on. Question 15 is needed for Chapter 2, and Questions 1, 3, 5, 6 and 13 for Chapter 3. Question 9 is needed for Chapter 4, Question 8 for Chapter 5, and Question 11 for Chapter 8.
 

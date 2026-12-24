@@ -1,7 +1,7 @@
 ---
 title: Quá trình chính tắc
 source: content/P4-stochastic-processes/01-kolmogorov-extension/05-kext-canonical.md
-source_hash: "d77dba09"
+source_hash: "afee588f"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Các quá trình $Y$ và $X$ có cùng các phân phối hữu hạn chiều, n�
 
 Tính duy nhất trong @thm:kext-extension đúng với mọi không gian đo được $E$ thay cho $S$, với cùng chứng minh. Mathlib có dạng này dưới tên `MeasureTheory.IsProjectiveLimit.unique`, cho các độ đo hữu hạn trên một tích các không gian đo được. @exr:kext-lean-unique dùng nó.
 
-Xích chính tắc của @def:mkv-canonical, là quá trình chính tắc của họ Markov với $T = \mathbb{N}$, và phân phối $\mathbb{P}_\mu$ của nó là xác suất của @thm:kext-extension cho họ này. Một mệnh đề về phân phối của một xích, chẳng hạn xác suất chạm một tập, là một mệnh đề về $\mathbb{P}_\mu$. Vậy nó đúng với mọi xích có cùng hạch và cùng phân phối ban đầu, trên một không gian xác suất bất kỳ.
+Xích chính tắc của @def:mkv-canonical là quá trình chính tắc của họ Markov với $T = \mathbb{N}$, và phân phối $\mathbb{P}_\mu$ của nó là xác suất của @thm:kext-extension cho họ này. Một mệnh đề về phân phối của một xích, chẳng hạn xác suất chạm một tập, là một mệnh đề về $\mathbb{P}_\mu$. Vậy nó đúng với mọi xích có cùng hạch và cùng phân phối ban đầu, trên một không gian xác suất bất kỳ.
 
 ::: check chk:kext-canonical
 1. Với quá trình chính tắc của các đồng xu cân đối độc lập trên $\mathbb{N}$, hãy viết $\{X_1 = X_2\}$ thành một tập quỹ đạo, và tìm xác suất của nó.

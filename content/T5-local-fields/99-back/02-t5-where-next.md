@@ -28,7 +28,7 @@ The equation of Section 12.7 is a curve of genus 1 with a point over $\mathbb{R}
 
 The weak approximation theorem of Section 1.5 finds a rational number near given ones and says nothing about its size. T8 asks how large its numerator and denominator must be, and it proves the theorem of Roth. Then it works at several places at the same time, for equations in S-units. T20 counts number fields. The mass formula of Section 6.7 says what share of them has a given form at $p$.
 
-## N6 Measure and Integration
+## N6 Measure
 
 Section 2.10 found the Haar measure of a local field. With it one can integrate on $\mathbb{Q}_p$ and on the group $\mathbb{Q}_p^\times$, and N8 Fourier Analysis gives the pattern for a Fourier transform there. Tate used this to find the functional equation of the zeta function one place at a time.
 

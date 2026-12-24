@@ -1,7 +1,7 @@
 ---
 title: "Lại là những chiếc hộp"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/01-php-boxes.md
-source_hash: "5df7c9b8"
+source_hash: "278a67e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bước cuối cùng là quan trọng. Hai tập con có tổng bằng nhau có 
 
 ## Chứng minh dưới dạng một chương trình
 
-Chứng minh là một phép tìm kiếm. Đi qua các tập con khác rỗng từng tập một, và giữ một bảng các tổng đã gặp. Vì có nhiều nhất 936 tổng, một tổng phải lặp lại trước tập con thứ 937. Chương trình examples/D11/subsetsum mã hóa mỗi tập con thành một mặt nạ: bit $i$ của mặt nạ là 1 khi số thứ $i$ nằm trong tập con.
+Chứng minh là một phép tìm kiếm. Đi qua các tập con khác rỗng từng tập một, và giữ một bảng các tổng đã gặp. Vì có nhiều nhất 936 tổng, một tổng phải lặp lại muộn nhất ở tập con thứ 937. Chương trình examples/D11/subsetsum mã hóa mỗi tập con thành một mặt nạ: bit $i$ của mặt nạ là 1 khi số thứ $i$ nằm trong tập con.
 
 ```go file=examples/D11/subsetsum/subsetsum.go region=equalsums
 seen := map[int]uint{} // a sum, and the first subset with that sum

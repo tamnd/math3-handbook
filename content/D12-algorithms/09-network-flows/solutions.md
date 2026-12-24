@@ -132,7 +132,7 @@ Let $F$ be a set of arcs, minimal under inclusion, such that $G - F$ has no path
 ::: solution exr:flw-edmonds-karp-paper
 For each cut, $c_f(S, T) = c(S, T) - f(S, T) + f(T, S) = c(S, T) - |f| \ge |f^*| - |f|$, by @lem:flw-cut-flow. Let $\delta^*$ be the largest residual capacity of an augmenting path. The arcs of $N_f$ with $c_f > \delta^*$ contain no path from $s$ to $t$. Let $S$ be the set that $s$ reaches along them. Each arc of $N_f$ from $S$ to $T$ then has $c_f \le \delta^*$, and there are at most $2m$ of them. So $|f^*| - |f| \le c_f(S, T) \le 2m \delta^*$.
 
-Each augmentation lowers the gap $|f^*| - |f|$ by a factor of at least $1 - 1/(2m)$. After $k$ augmentations the gap is at most $|f^*| e^{-k/(2m)}$, which is below 1 for $k > 2m \ln |f^*|$. The gap is an integer, so it is then 0. This gives $O(m \log |f^*|)$ augmentations. To find a path of largest residual capacity, use a variant of Dijkstra's algorithm that keeps the best bottleneck instead of the shortest length. A binary search over $\Delta$ with a search along the arcs with $c_f \ge \Delta$ also works.
+Each augmentation multiplies the gap $|f^*| - |f|$ by at most $1 - 1/(2m)$. After $k$ augmentations the gap is at most $|f^*| e^{-k/(2m)}$, which is below 1 for $k > 2m \ln |f^*|$. The gap is an integer, so it is then 0. This gives $O(m \log |f^*|)$ augmentations. To find a path of largest residual capacity, use a variant of Dijkstra's algorithm that keeps the best bottleneck instead of the shortest length. A binary search over $\Delta$ with a search along the arcs with $c_f \ge \Delta$ also works.
 :::
 
 ::: solution exr:flw-history

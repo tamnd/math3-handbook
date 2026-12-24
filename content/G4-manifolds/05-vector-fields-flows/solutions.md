@@ -149,7 +149,7 @@ Since $c(s, 0) = \psi_{-s}\psi_s(p) = p$ for all $s$, every derivative $\partial
 :::
 
 ::: solution exr:vff-linear-part
-1. In the two charts the vector $X_q$ has the components $\hat{X}(\mathbf{x})$ and $\tilde{X}(\tau(\mathbf{x}))$, where $\mathbf{x}$ is the first coordinate of $q$. By the change of basis formula of Chapter 2, the components change by the Jacobian matrix $D\tau(\mathbf{x})$.
+1. In the two charts the vector $X_q$ has the components $\hat{X}(\mathbf{x})$ and $\tilde{X}(\tau(\mathbf{x}))$, where $\mathbf{x}$ is the coordinate of $q$ in the first chart. By the change of basis formula of Chapter 2, the components change by the Jacobian matrix $D\tau(\mathbf{x})$.
 2. Differentiate item 1 at $\hat{p}$ by the product rule:
 $$ D\tilde{X}(\tau(\hat{p})) \, D\tau(\hat{p}) = D^2\tau(\hat{p})\big( \hat{X}(\hat{p}), \cdot \big) + D\tau(\hat{p}) \, D\hat{X}(\hat{p}) . $$
 The first term contains $\hat{X}(\hat{p}) = \mathbf{0}$, so it vanishes, and multiplying by $D\tau(\hat{p})^{-1}$ on the right gives the formula. When $X_p \ne 0$ the second derivatives of $\tau$ stay in the formula.

@@ -6,7 +6,7 @@ title: Summary
 - The tree of Perron slides $2^k$ thin parts of a triangle together. Its area is at most $\alpha^{2k} + 2(1 - \alpha)$ times the area of the triangle (@thm:hkk-perron), and the reflections of the parts at their vertices are disjoint (@lem:hkk-reach).
 - A needle can turn in a set of area less than $\varepsilon$ for each $\varepsilon > 0$ (@thm:hkk-needle), but not in a set of measure $0$.
 - The maximal function over rectangles in all directions is unbounded on $L^p$ for $p < \infty$ (@thm:hkk-rectangles).
-- The Kakeya maximal function in the plane has the norm $C (\log \frac1\delta)^{1/2}$ on $L^2$ (@thm:hkk-cordoba). So plane sets with a unit segment in every direction have dimension $2$ (@thm:hkk-davies).
+- The Kakeya maximal function in the plane has a norm of at most $C (\log \frac1\delta)^{1/2}$ on $L^2$ for $\delta \le \frac12$ (@thm:hkk-cordoba). So plane sets with a unit segment in every direction have dimension $2$ (@thm:hkk-davies).
 - The indicator function of a ball in $\mathbb{R}^n$, $n \ge 2$, is an $L^p$ multiplier only for $p = 2$ (@thm:hkk-fefferman). The proof goes from the ball to half-planes in all directions (@lem:hkk-meyer), and then to the tree.
 - In $\mathbb{R}^n$ the bush gives the dimension $\frac{n+1}{2}$ (@thm:hkk-bush). The conjecture is the dimension $n$ (@def:hkk-conjecture). It follows for the box-counting dimension from the restriction conjecture (@prop:hkk-restriction-kakeya).
 
