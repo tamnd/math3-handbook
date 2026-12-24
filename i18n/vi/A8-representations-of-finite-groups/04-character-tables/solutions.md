@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A8-representations-of-finite-groups/04-character-tables/solutions.md
-source_hash: "b788873d"
+source_hash: "26c0b0b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -183,7 +183,7 @@ Nhân với $\chi(1)\overline{\chi(g)}$ và lấy tổng theo $\chi$. Theo @thm:
 1. Trong cơ sở $1, r^2, r, s, rs$ của các lớp,
 $$ M_r = \begin{pmatrix} 0 & 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 & 0 \\ 2 & 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 2 \\ 0 & 0 & 0 & 2 & 0 \end{pmatrix}, \qquad M_s = \begin{pmatrix} 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 & 2 \\ 2 & 2 & 0 & 0 & 0 \\ 0 & 0 & 2 & 0 & 0 \end{pmatrix} . $$
 Chẳng hạn, hàng của $r$ trong $M_r$ nói rằng $z_rz_r = 2z_1 + 2z_{r^2}$, vì $r^2 = (r^3)^2$ và $rr^3 = r^3r = 1$.
-2. Các vectơ $w = (1, 1, 2\alpha, 2\beta, 2\alpha\beta)$ với $\alpha, \beta = \pm 1$ và $w = (1, -1, 0, 0, 0)$ thỏa mãn $M_rw = w_3w$ và $M_sw = w_4w$, như kiểm tra trực tiếp cho thấy. Chúng độc lập tuyến tính, nên chúng là mọi vectơ riêng, và $M_r$ có các trị riêng $2\alpha$, tức là $2, 2, -2, -2$, và $0$.
+2. Các vectơ $w = (1, 1, 2\alpha, 2\beta, 2\alpha\beta)$ với $\alpha, \beta = \pm 1$ và $w = (1, -1, 0, 0, 0)$ thỏa mãn $M_rw = w_3w$ và $M_sw = w_4w$, như kiểm tra trực tiếp cho thấy. Chúng độc lập tuyến tính, nên chúng lập thành một cơ sở gồm các vectơ riêng chung, và $M_r$ có các trị riêng $2\alpha$, tức là $2, 2, -2, -2$, và $0$.
 3. Trên không gian riêng của $M_r$ ứng với $2$, $M_s$ có các trị riêng $2\beta = \pm 2$, và điều tương tự đúng với $-2$. Vậy $M_r$ và $M_s$ cùng nhau cho năm đường thẳng. Quy tắc $\chi(g_k) = \chi(1)w_k/|C_k|$ với các cỡ $1, 1, 2, 2, 2$ cho bốn hàng $1, 1, \alpha, \beta, \alpha\beta$ với $\chi(1) = 1$. Vectơ cuối có $s = 1 + 1 = 2$, nên $\chi(1)^2 = 4$, và hàng đó là $2, -2, 0, 0, 0$.
 4. Trên $w^\chi$, ma trận $M_c = \sum_i c_iM_i$ có trị riêng $\sum_i c_iw^\chi_i$. Với $\chi \ne \chi'$, các vectơ $w^\chi$ và $w^{\chi'}$ khác nhau, nên $c \mapsto \sum_i c_i(w^\chi_i - w^{\chi'}_i)$ là một dạng tuyến tính khác không. Hạt nhân của nó là một siêu phẳng. Hữu hạn siêu phẳng không phủ được $\mathbb{C}^r$, nên có một $c$ không nằm trên siêu phẳng nào trong số đó. Khi đó $r$ trị riêng đôi một khác nhau.
 :::

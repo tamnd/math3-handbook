@@ -1,7 +1,7 @@
 ---
 title: "Nghịch đảo các cấu xạ"
 source: content/A10-homological-algebra/11-triangulated-categories/05-tria-fractions.md
-source_hash: "ef39e08f"
+source_hash: "1e793456"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một vành $R$ có các phân thức với mẫu số trong một tập $S$. M�
 Cho $S$ là một lớp các cấu xạ của một phạm trù $\mathcal{C}$. Một **địa phương hóa của một phạm trù** $\mathcal{C}$ tại $S$ là một hàm tử $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ gửi mỗi $s \in S$ đến một đẳng cấu, và có tính phổ dụng. Điều này nghĩa là mọi hàm tử $F$ trên $\mathcal{C}$ có tính chất này là $\bar{F}Q$ với đúng một hàm tử $\bar{F}$.
 :::
 
-Một cấu xạ của $\mathcal{C}[S^{-1}]$ là một chuỗi các cấu xạ và các nghịch đảo, chẳng hạn $f_1 s_1^{-1} f_2 s_2^{-1}$. Nói chung, khó thấy được khi nào hai chuỗi bằng nhau. Hai điều kiện làm cho một mẫu số là đủ.
+Một cấu xạ của $\mathcal{C}[S^{-1}]$ là một chuỗi các cấu xạ và các nghịch đảo, chẳng hạn $f_1 s_1^{-1} f_2 s_2^{-1}$. Nói chung, khó thấy được khi nào hai chuỗi bằng nhau. Ba điều kiện làm cho một mẫu số là đủ.
 
 ::: definition def:tria-calculus (Phép tính phân thức)
 Lớp $S$ có một **phép tính phân thức** nếu ba điều kiện sau đúng.
