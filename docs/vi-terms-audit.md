@@ -4436,6 +4436,9 @@ Terms that the plan homes, by chapter:
 | 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
 | 8 | two-distance set; Ray-Chaudhuri-Wilson theorem; Frankl-Wilson theorem | tập hai khoảng cách; định lý Ray-Chaudhuri-Wilson; định lý Frankl-Wilson |
 | 8 | Borsuk's problem; skew set-pairs theorem; weakly saturated graph | bài toán Borsuk; định lý cặp tập lệch; đồ thị bão hòa yếu |
+| 8 | town rule; incidence vector; inclusion matrix | luật của thị trấn, and điều kiện for any other condition; vectơ liên thuộc; ma trận bao hàm |
+| 8 | biclique; clique; star; piece (of a set that is cut) | biclique; clique; hình sao; mảnh |
+| 8 | half set; sign vector; skew set pairs; general position | tập nửa, a set of half the size; vectơ dấu; các cặp tập lệch; vị trí tổng quát |
 | 9 | Combinatorial Nullstellensatz; cap set | Nullstellensatz tổ hợp; tập mũ |
 | 9 | slice rank; Croot-Lev-Pach lemma | hạng lát; bổ đề Croot-Lev-Pach |
 | 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
