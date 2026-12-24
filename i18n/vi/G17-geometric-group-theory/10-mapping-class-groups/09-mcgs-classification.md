@@ -31,7 +31,7 @@ Hình vuông đơn vị và ảnh của nó dưới ba ma trận. (a) $T_aT_b$ c
 Trong trường hợp thứ ba, ánh xạ là $(x, y) \mapsto \pm(\lambda x, \lambda^{-1}y)$ trong các tọa độ dọc theo các vectơ riêng. Trên các mặt khác, ta phải cho phép một vài điểm ngoại lệ.
 
 ::: definition def:mcgs-pseudo-anosov (Lớp ánh xạ giả Anosov)
-Cho $S$ là mặt đóng. Một cấu trúc phẳng trên $S$ gồm một tập hữu hạn $Q \subset S$ và các bản đồ từ $S \setminus Q$ đến $\mathbb{R}^2$ mà các phép đổi có dạng $v \mapsto \pm v + w$. Quanh một điểm của $Q$, góc là $k\pi$ với $k \geq 3$, và tại các điểm đánh dấu, $k = 1$ hoặc $k = 2$ cũng được phép. Một **lớp ánh xạ giả Anosov** chứa một phép đồng phôi bảo toàn $Q$ và có dạng $(x, y) \mapsto \pm(\lambda x, \lambda^{-1}y) + w$ với $\lambda > 1$ trong các bản đồ của một cấu trúc phẳng. Số $\lambda$ là *hệ số giãn* của nó.
+Cho $S$ là mặt đóng. Một cấu trúc phẳng trên $S$ gồm một tập hữu hạn $Q \subset S$ và các bản đồ từ $S \setminus Q$ đến $\mathbb{R}^2$ mà các phép đổi bản đồ có dạng $v \mapsto \pm v + w$. Quanh một điểm của $Q$, góc là $k\pi$ với $k \geq 3$, và tại các điểm đánh dấu, $k = 1$ hoặc $k = 2$ cũng được phép. Một **lớp ánh xạ giả Anosov** chứa một phép đồng phôi bảo toàn $Q$ và có dạng $(x, y) \mapsto \pm(\lambda x, \lambda^{-1}y) + w$ với $\lambda > 1$ trong các bản đồ của một cấu trúc phẳng. Số $\lambda$ là *hệ số giãn* của nó.
 :::
 
 Vậy các ma trận với $|t| > 2$ là các lớp giả Anosov của mặt xuyến, với $\lambda$ của mệnh đề là hệ số giãn.

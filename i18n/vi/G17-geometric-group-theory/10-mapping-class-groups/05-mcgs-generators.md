@@ -15,7 +15,7 @@ Cho $S$ có giống $g \geq 1$. Lấy các lớp đẳng luân của những đ�
 ::: proof
 Cho $a$ và $b$ căng với nhau và có $n = i(a, b)$ giao điểm. Ta quy nạp theo $n$. Với $n = 1$ thì có một cạnh.
 
-*$n = 0$.* Ta tìm một đường cong $c$ cắt $a$ đúng một lần và cắt $b$ đúng một lần. Nếu $a$ và $b$ đẳng luân với nhau, dùng @lem:mcgs-partner. Nếu không, cắt $S$ dọc theo $a$ và $b$. Nếu kết quả liên thông, thì có hai cung rời nhau, một cung từ phía phải của $a$ đến phía trái của $b$ và một cung từ phía phải của $b$ đến phía trái của $a$. Nếu kết quả có hai mảnh, thì mỗi mảnh chứa một phía của $a$ và một phía của $b$, vì không đường cong nào trong hai đường cong tách mặt. Lấy một cung trong mỗi mảnh. Trong cả hai trường hợp, các cung tạo thành $c$.
+*$n = 0$.* Ta tìm một đường cong $c$ cắt $a$ đúng một lần và cắt $b$ đúng một lần. Nếu $a$ và $b$ đẳng luân với nhau, dùng @lem:mcgs-partner. Nếu không, cắt $S$ dọc theo $a$ và $b$. Nếu kết quả liên thông, thì có hai cung rời nhau như sau. Một cung đi từ phía phải của $a$ đến phía trái của $b$, và cung kia đi từ phía phải của $b$ đến phía trái của $a$. Nếu kết quả có hai mảnh, thì mỗi mảnh chứa một phía của $a$ và một phía của $b$, vì không đường cong nào trong hai đường cong tách mặt. Lấy một cung trong mỗi mảnh. Trong cả hai trường hợp, các cung tạo thành $c$.
 
 *$n \geq 2$.* Cho $x$ và $y$ là hai giao điểm liên tiếp dọc theo $b$, và cho $\beta$ là cung của $b$ ở giữa chúng. Cho $a$ và $b$ các hướng.
 
@@ -27,7 +27,7 @@ Nếu các dấu ngược nhau, thì $\beta$ rời $a$ và trở lại ở cùng
 Để đi từ một mặt sang một mặt khác, ta cần định lý sau của Birman [@birman1969]. Ở đây ta không có các công cụ cho chứng minh của nó.
 
 ::: theorem thm:mcgs-birman (Các dãy khớp của Birman, phát biểu mà không chứng minh) {lean="none: not in Mathlib"}
-1. Cho $S \setminus P$ có đặc trưng Euler âm, và cho $x \in S \setminus (\partial S \cup P)$. Cho $S^x$ là $S$ với điểm đánh dấu thêm vào $x$. Khi đó ánh xạ $\operatorname{PMod}(S^x) \to \operatorname{PMod}(S)$ quên $x$ là toàn ánh, và hạt nhân của nó đẳng cấu với $\pi_1(S \setminus P, x)$. Một vòng đơn $\gamma$ biến thành $T_{\gamma_1}T_{\gamma_2}^{-1}$ hoặc thành phần tử nghịch đảo của nó, với $\gamma_1, \gamma_2$ là hai đường cong biên của một hình vành khăn mỏng quanh $\gamma$.
+1. Cho $S \setminus P$ có đặc trưng Euler âm, và cho $x \in S \setminus (\partial S \cup P)$. Cho $S^x$ là $S$ có thêm điểm đánh dấu $x$. Khi đó ánh xạ $\operatorname{PMod}(S^x) \to \operatorname{PMod}(S)$ quên $x$ là toàn ánh, và hạt nhân của nó đẳng cấu với $\pi_1(S \setminus P, x)$. Một vòng đơn $\gamma$ biến thành $T_{\gamma_1}T_{\gamma_2}^{-1}$ hoặc thành phần tử nghịch đảo của nó, với $\gamma_1, \gamma_2$ là hai đường cong biên của một hình vành khăn mỏng quanh $\gamma$.
 2. Cho $d$ là một đường tròn của $\partial S$, và cho $S^\circ$ là $S$ với một đĩa có một điểm đánh dấu được dán vào $d$. Khi đó $\operatorname{PMod}(S) \to \operatorname{PMod}(S^\circ)$ là toàn ánh, và hạt nhân của nó được sinh bởi phép xoắn dọc theo một đường cong song song với $d$.
 :::
 
@@ -42,9 +42,9 @@ Với $g \geq 1$ và $n \geq 0$, nhóm $\operatorname{PMod}(S_{g,n})$ được s
 
 *Từ $n$ đến $n + 1$.* Cho khẳng định đúng với $(g, n) \neq (1, 0)$, nên đặc trưng Euler $2 - 2g - n$ âm. Ta có thể chọn các đường cong của các phần tử sinh tránh điểm mới $x$, nên các phép xoắn của chúng nâng lên được $S_{g,n+1}$. Còn lại, ta phải sinh ra hạt nhân $\pi_1(S_g \setminus P, x)$. Nhóm này được sinh bởi các vòng đơn $\alpha_1, \beta_1, \dots, \alpha_g, \beta_g$ không tách $S_g$, và bởi các vòng đơn $\delta_j$ quanh các điểm đánh dấu. Ta thay $\delta_j$ bởi một vòng đơn cho $\alpha_1\delta_j$. Trong $S_g$, vòng này có lớp của $\alpha_1$, nên nó cũng không tách. Theo @thm:mcgs-birman, mỗi vòng trong các vòng này biến thành một tích của hai phép xoắn dọc theo các đường cong có cùng lớp.
 
-*Từ $g - 1$ đến $g$, với $n = 0$ và $g \geq 2$.* Cho $a, b$ cắt nhau đúng một lần trong $S_g$. Cắt dọc theo $a$, và cho $S'$ là kết quả, có giống $g - 1$ và hai đường tròn biên. Nếu ta dán các đĩa có điểm đánh dấu vào chúng, ta được $S_{g-1,2}$. Theo giả thiết quy nạp và phần 2 của @thm:mcgs-birman, dùng hai lần, hữu hạn phép xoắn sinh ra $\operatorname{PMod}(S')$: các phép xoắn dọc theo những đường cong không tách $S'$, và các phép xoắn dọc theo hai đường tròn. Nếu ta dán lại hai đường tròn, thì hai phép xoắn sau trở thành $T_a$. Cho $G_0 \subseteq \operatorname{Mod}(S_g)$ là nhóm con được sinh bởi ảnh của mọi phép xoắn này và bởi $T_b$.
+*Từ $g - 1$ đến $g$, với $n = 0$ và $g \geq 2$.* Cho $a, b$ cắt nhau đúng một lần trong $S_g$. Cắt dọc theo $a$, và cho $S'$ là kết quả, có giống $g - 1$ và hai đường tròn biên. Nếu ta dán các đĩa có điểm đánh dấu vào chúng, ta được $S_{g-1,2}$. Theo giả thiết quy nạp và phần 2 của @thm:mcgs-birman, dùng hai lần, hữu hạn phép xoắn sinh ra $\operatorname{PMod}(S')$. Đó là các phép xoắn dọc theo những đường cong không tách $S'$, và các phép xoắn dọc theo hai đường tròn. Nếu ta dán lại hai đường tròn, thì hai phép xoắn sau trở thành $T_a$. Cho $G_0 \subseteq \operatorname{Mod}(S_g)$ là nhóm con được sinh bởi ảnh của mọi phép xoắn này và bởi $T_b$.
 
-Một lớp $f$ với $f(a) = a$ bảo toàn hướng của $a$ có thể được di chuyển để cố định mỗi điểm của $a$. Khi đó nó bảo toàn các phía của $a$ và đến từ $\operatorname{PMod}(S')$, nên $f \in G_0$. Phần tử $(T_aT_bT_a)^2 \in G_0$ đảo ngược $a$. Vậy $G_0$ chứa mỗi $f$ với $f(a) = a$.
+Một lớp $f$ thỏa mãn $f(a) = a$ và bảo toàn hướng của $a$ thì có thể được di chuyển để cố định mỗi điểm của $a$. Khi đó nó bảo toàn các phía của $a$ và đến từ $\operatorname{PMod}(S')$, nên $f \in G_0$. Phần tử $(T_aT_bT_a)^2 \in G_0$ đảo ngược $a$. Vậy $G_0$ chứa mỗi $f$ với $f(a) = a$.
 
 Bây giờ cho $f \in \operatorname{Mod}(S_g)$. Theo @lem:mcgs-connected, có các đường cong $a = v_0, v_1, \dots, v_m = f(a)$ với $i(v_{j}, v_{j+1}) = 1$. Ta chứng tỏ bằng quy nạp rằng $v_j = h_j(a)$ với một $h_j \in G_0$. Đường cong $h_j^{-1}(v_{j+1})$ cắt $a$ đúng một lần. Theo @prop:mcgs-change, có $\varphi$ với $\varphi(a) = a$ và $\varphi(b) = h_j^{-1}(v_{j+1})$, và $\varphi \in G_0$. Theo @prop:mcgs-braid-relation, $v_{j+1} = h_j\varphi(b) = h_j\varphi T_aT_b(a)$, nên lấy $h_{j+1} = h_j\varphi T_aT_b$. Cuối cùng, $h_m^{-1}f$ bảo toàn $a$, nên nó thuộc $G_0$, và $f$ cũng vậy.
 :::
@@ -52,7 +52,7 @@ Bây giờ cho $f \in \operatorname{Mod}(S_g)$. Theo @lem:mcgs-connected, có c�
 Dehn đã tìm ra một tập hữu hạn gồm các phép xoắn sinh ra nhóm này [@dehn1938], và Lickorish đã tìm ra một tập có $3g - 1$ phần tử [@lickorish1964]. Humphries đã chứng tỏ rằng $2g + 1$ phép xoắn của @fig:mcgs-chain là đủ, và rằng không có số phép xoắn nhỏ hơn nào sinh ra $\operatorname{Mod}(S_g)$ với $g \geq 2$ [@humphries1979]. Trong @exr:mcgs-humphries, bạn đi từ các phần tử sinh của Lickorish đến các phần tử sinh của Humphries.
 
 ::: figure fig:mcgs-chain {fig=g17-mcgs-chain width=1.0}
-Các đường cong của Humphries, có $2g + 1$ đường cong, ở đây với $g = 4$. Các đường cong kề nhau trong dây chuyền $b_1, a_1, c_1, a_2, c_2, a_3, c_3, a_4$ cắt nhau đúng một lần, và $b_2$ cắt $a_2$ đúng một lần. Mọi cặp khác đều rời nhau.
+Họ $2g + 1$ đường cong của Humphries, ở đây với $g = 4$. Các đường cong kề nhau trong dây chuyền $b_1, a_1, c_1, a_2, c_2, a_3, c_3, a_4$ cắt nhau đúng một lần, và $b_2$ cắt $a_2$ đúng một lần. Mọi cặp khác đều rời nhau.
 :::
 
 ::: check chk:mcgs-generators

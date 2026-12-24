@@ -76,7 +76,7 @@ Các kiểm thử kiểm tra dạng này và các hệ thức với $g = 2, 3$.
 :::
 
 ::: example ex:mcgs-torelli (Các phần tử của nhóm Torelli)
-Với $g = 1$, nhóm Torelli tầm thường theo @thm:mcgs-torus. Với $g \geq 2$, một đường cong tách cốt yếu $c$, chẳng hạn $s$ trong @fig:mcgs-curves, có lớp $0$. Vậy $T_c \in \mathcal{I}(S_g)$ theo @eq:mcgs-transvection, và $T_c$ có cấp vô hạn. Với $g \geq 3$, có hai đường cong không tách rời nhau $a, b$ không đẳng luân với nhau nhưng cùng nhau tách mặt. Với các hướng thích hợp, chúng có cùng lớp. Vậy $T_aT_b^{-1} \in \mathcal{I}(S_g)$, và phần tử này khác $1$ theo @cor:mcgs-twist-facts.
+Với $g = 1$, nhóm Torelli tầm thường theo @thm:mcgs-torus. Với $g \geq 2$, một đường cong tách cốt yếu $c$, chẳng hạn $s$ trong @fig:mcgs-curves, có lớp $0$. Vậy $T_c \in \mathcal{I}(S_g)$ theo @eq:mcgs-transvection, và $T_c$ có cấp vô hạn. Với $g \geq 3$, có hai đường cong $a, b$ rời nhau và không đẳng luân với nhau, mỗi đường cong đều không tách, nhưng cả hai cùng nhau tách mặt. Với các hướng thích hợp, chúng có cùng lớp. Vậy $T_aT_b^{-1} \in \mathcal{I}(S_g)$, và phần tử này khác $1$ theo @cor:mcgs-twist-facts.
 :::
 
 Tiếp nối công trình của Birman, Powell đã chứng tỏ rằng các phần tử này sinh ra nhóm Torelli [@powell1978]. Với $g \geq 3$, các tích $T_aT_b^{-1}$ là đủ, theo Johnson [@johnson1979].

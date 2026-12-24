@@ -36,7 +36,7 @@ Hai đường cong là hoành nếu chúng gặp nhau tại hữu hạn điểm 
 **Số giao hình học** $i(a, b)$ của hai đường cong là số giao điểm nhỏ nhất của các đường cong hoành $a'$ và $b'$ đẳng luân với $a$ và $b$.
 :::
 
-Theo phần 3 của định lý, chỉ cần di chuyển $a$. Một bản sao song song của $a$ cho thấy $i(a, a) = 0$. Một *đa giác hai đỉnh* (bigon) của $a$ và $b$ là một đĩa đóng trong $S$ không có điểm đánh dấu, có biên gồm một cung của $a$ và một cung của $b$ chỉ gặp nhau tại các đầu mút (@fig:mcgs-bigon). Ta nói $a$ và $b$ *căng* (tight) với nhau nếu chúng là hoành và không có đa giác hai đỉnh nào.
+Theo phần 3 của định lý, chỉ cần di chuyển $a$. Một bản sao song song của $a$ cho thấy $i(a, a) = 0$. Một *đa giác hai đỉnh* (bigon) của $a$ và $b$ là một đĩa đóng trong $S$ không có điểm đánh dấu. Biên của nó gồm một cung của $a$ và một cung của $b$ chỉ gặp nhau tại các đầu mút (@fig:mcgs-bigon). Ta nói $a$ và $b$ *căng* (tight) với nhau nếu chúng là hoành và không có đa giác hai đỉnh nào.
 
 ::: figure fig:mcgs-bigon {fig=g17-mcgs-bigon width=0.95}
 (a) Các đường cong $a$ và $b$ cắt nhau tại bốn điểm, và đĩa tô màu là một đa giác hai đỉnh. (b) Ở đây $a$ được đẩy qua đĩa đó, và còn lại hai giao điểm. (c) Đĩa giữa hai cung chứa một điểm đánh dấu, nên nó không phải là một đa giác hai đỉnh.
@@ -49,7 +49,7 @@ Các đường cong hoành $a$ và $b$ có $i(a, b)$ giao điểm khi và chỉ 
 Chứng minh của **tiêu chuẩn đa giác hai đỉnh** này dùng phủ phổ dụng của $S'$, là một mặt phẳng nếu $S'$ không phải là mặt cầu. Một đường cong không tầm thường có cấp vô hạn trong $\pi_1(S')$. Vậy các nâng của nó là các đường rời nhau, và mỗi đường chia mặt phẳng thành hai phía.
 
 ::: proof
-*Ý tưởng.* Có thể khử một đa giác hai đỉnh. Với chiều ngược lại, ta chứng tỏ rằng các nâng của hai đường cong căng với nhau gặp nhau nhiều nhất một lần, rồi ta đếm trong một hình vành khăn.
+*Kế hoạch.* Có thể khử một đa giác hai đỉnh. Với chiều ngược lại, ta chứng tỏ rằng các nâng của hai đường cong căng với nhau gặp nhau nhiều nhất một lần, rồi ta đếm trong một hình vành khăn.
 
 *Nếu có một đa giác hai đỉnh*, hãy chọn một đa giác $D$ không chứa đa giác nào nhỏ hơn. Một cung của $a$ hoặc $b$ ở phần trong của $D$ sẽ cắt ra một đa giác hai đỉnh nhỏ hơn. Vậy ta có thể đẩy cạnh của $D$ trên $a$ qua $D$. Việc này khử hai giao điểm và không tạo ra giao điểm mới.
 

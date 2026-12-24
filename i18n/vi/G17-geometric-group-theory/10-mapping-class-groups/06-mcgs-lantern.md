@@ -32,7 +32,7 @@ Cho $u_j$ là vòng từ $*$ dọc theo $e_j$, đi một vòng quanh $d_j$ ngư�
 
 Bây giờ ta tính. Ánh xạ $T_y$ cố định $Y$ và $u_1$, nên nó biến $Z_1 = u_1Yu_2^{-1}$ thành $u_1u_2^{-1}Y = u_1u_3$. Do đó
 $$ T_xT_yT_z(e_1) = T_x(u_3^{-1}u_1^{-1}e_1) = u_3^{-1} \cdot X^{-1}u_1^{-1}X \cdot X^{-1}e_1 = U^{-1}u_1^{-1}e_1 . $$
-Tương tự, $T_xT_yT_z(e_2) = T_x(u_3^{-1}u_2^{-1}e_2) = U^{-1}u_2^{-1}e_2$. Với cung thứ ba, $T_y$ biến $Z_3 = u_2^{-1}u_1Y$ thành $Y^{-1}u_2^{-1}Yu_1Y$, nên $T_yT_z(e_3) = Y^{-1}u_1^{-1}Y^{-1}u_2 \cdot e_3 = Y^{-1}u_1^{-1}u_3^{-1}e_3$, và $T_x$ biến phần tử này thành $u_3^{-1}X^{-1}u_2^{-1}X \cdot X^{-1}u_1^{-1}X \cdot u_3^{-1}e_3 = U^{-1}u_3^{-1}e_3$. Ở vế kia của hệ thức, $T_{d_j}(e_j) = u_j^{-1}e_j$ và $T_{d_0}(e_j) = U^{-1}e_j$, vì mỗi cung rẽ trái tại $d_0$ và tại $d_j$. Vậy vế phải cũng biến $e_j$ thành $U^{-1}u_j^{-1}e_j$.
+Tương tự, $T_xT_yT_z(e_2) = T_x(u_3^{-1}u_2^{-1}e_2) = U^{-1}u_2^{-1}e_2$. Với cung thứ ba, $T_y$ biến $Z_3 = u_2^{-1}u_1Y$ thành $Y^{-1}u_2^{-1}Yu_1Y$, nên $T_yT_z(e_3) = Y^{-1}u_1^{-1}Y^{-1}u_2 \cdot e_3 = Y^{-1}u_1^{-1}u_3^{-1}e_3$, và $T_x$ biến cung này thành $u_3^{-1}X^{-1}u_2^{-1}X \cdot X^{-1}u_1^{-1}X \cdot u_3^{-1}e_3 = U^{-1}u_3^{-1}e_3$. Ở vế kia của hệ thức, $T_{d_j}(e_j) = u_j^{-1}e_j$ và $T_{d_0}(e_j) = U^{-1}e_j$, vì mỗi cung rẽ trái tại $d_0$ và tại $d_j$. Vậy vế phải cũng biến $e_j$ thành $U^{-1}u_j^{-1}e_j$.
 
 Các ánh xạ của $L$ mở rộng lên $S$ bằng ánh xạ đồng nhất, nên hệ thức đúng trong $\operatorname{Mod}(S)$.
 :::

@@ -24,8 +24,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mcgs-twists
-1. $T_a^3(b) = 3a + b$ và $T_a^{-1}(b) = b - a$. Theo @eq:mcgs-algebraic, chúng cắt $b$ ít nhất $3$ lần và ít nhất một lần. Công thức cho $|3| \cdot 1^2 = 3$ và $|-1| \cdot 1^2 = 1$.
-2. $i(T_a^2(b), b) = 2 \cdot 3^2 = 18$.
+1. Ta có $T_a^3(b) = 3a + b$ và $T_a^{-1}(b) = b - a$. Theo @eq:mcgs-algebraic, chúng cắt $b$ ít nhất $3$ lần và ít nhất một lần. Công thức cho $|3| \cdot 1^2 = 3$ và $|-1| \cdot 1^2 = 1$.
+2. Ta có $i(T_a^2(b), b) = 2 \cdot 3^2 = 18$.
 :::
 
 ::: answer chk:mcgs-generators
@@ -111,13 +111,13 @@ Với @eq:mcgs-torus-twists, ta tính được $T_aT_b = \begin{pmatrix} 0 & 1 \
 :::
 
 ::: solution exr:mcgs-pants
-*Ý tưởng.* Ta đưa ảnh của một cung trở về cung đó bằng các phép xoắn dọc theo $d_0$ và $d_1$. Sau đó ta cắt dọc theo cung này và được một hình vành khăn.
+*Kế hoạch.* Ta đưa ảnh của một cung trở về cung đó bằng các phép xoắn dọc theo $d_0$ và $d_1$. Sau đó ta cắt dọc theo cung này và được một hình vành khăn.
 
 *Ba phép xoắn sinh ra nhóm.* Cho $f$ cố định mỗi điểm của $\partial R$, và cho $e$ là một cung từ $d_0$ đến $d_1$. Cung $f(e)$ có cùng các đầu mút. Theo gợi ý, có một phép đẳng luân từ $f(e)$ đến $e$ mà trong đó các đầu mút trượt dọc theo các đường tròn. Mở rộng nó thành một họ liên tục các phép đồng phôi $H_s$ của $R$ với $H_0 = \mathrm{id}$ và $H_1(f(e)) = e$, quay các đường tròn $d_0, d_1$ và cố định $d_2$. Cuối cùng, mỗi đường tròn đã quay một số nguyên vòng, nên $H_1$ cố định $\partial R$. Trong các hình vành khăn mỏng tại $d_0$ và $d_1$, ta có thể quay ngược các phép quay này. Vậy $H_1$ đẳng luân, với biên cố định, với một tích $T_{d_0}^pT_{d_1}^q$.
 
 Do đó $h = T_{d_0}^pT_{d_1}^qf$ biến $e$ thành một cung đẳng luân với $e$ với các đầu mút cố định. Thay đổi $h$ bằng một phép đẳng luân sao cho nó cố định mỗi điểm của $e$. Nếu ta cắt $R$ dọc theo $e$, ta được một hình vành khăn. Một trong các đường tròn biên của nó là $d_2$. Ánh xạ $h$ bảo toàn định hướng, nên nó không đổi chỗ hai phía của $e$, và nó cho một phép đồng phôi cố định biên của hình vành khăn này. Theo @prop:mcgs-annulus, phép đồng phôi này là một lũy thừa của phép xoắn, tức là $T_{d_2}^k$. Vậy $f = T_{d_0}^{-p}T_{d_1}^{-q}T_{d_2}^k$.
 
-*Chúng độc lập.* Ba phép xoắn sống trong các hình vành khăn rời nhau, nên chúng giao hoán. Cho $T_{d_0}^pT_{d_1}^qT_{d_2}^r = 1$. Dán một đĩa vào $d_2$. Khi đó $R$ trở thành một hình vành khăn. Phép xoắn $T_{d_2}$ trở thành $1$, và cả $T_{d_0}$ lẫn $T_{d_1}$ trở thành phép xoắn trái $T$ sinh ra $\operatorname{Mod}(A) \cong \mathbb{Z}$. Vậy $p + q = 0$. Tương tự, $p + r = 0$ và $q + r = 0$. Tổng của hai phương trình đầu trừ đi phương trình thứ ba là $2p = 0$, và do đó $p = q = r = 0$.
+*Chúng độc lập.* Ba phép xoắn chỉ tác động trong các hình vành khăn rời nhau, nên chúng giao hoán. Cho $T_{d_0}^pT_{d_1}^qT_{d_2}^r = 1$. Dán một đĩa vào $d_2$. Khi đó $R$ trở thành một hình vành khăn. Phép xoắn $T_{d_2}$ trở thành $1$, và cả $T_{d_0}$ lẫn $T_{d_1}$ trở thành phép xoắn trái $T$ sinh ra $\operatorname{Mod}(A) \cong \mathbb{Z}$. Vậy $p + q = 0$. Tương tự, $p + r = 0$ và $q + r = 0$. Tổng của hai phương trình đầu trừ đi phương trình thứ ba là $2p = 0$, và do đó $p = q = r = 0$.
 :::
 
 ::: solution exr:mcgs-free
@@ -129,11 +129,11 @@ Vậy $T_a^k(X_b) \subseteq X_a$. Đổi vai trò của $a$ và $b$, ta được
 :::
 
 ::: solution exr:mcgs-centre
-*Ý tưởng.* Một phần tử của tâm bảo toàn mỗi đường cong. Vậy nó bảo toàn các mảnh của một phân tích thành các chiếc quần, và nó là một tích của các phép xoắn. Các đường cong cắt ngang phân tích này chứng tỏ rằng mọi số mũ đều bằng $0$.
+*Kế hoạch.* Một phần tử của tâm bảo toàn mỗi đường cong. Vậy nó bảo toàn các mảnh của một phân tích thành các chiếc quần, và nó là một tích của các phép xoắn. Các đường cong cắt ngang phân tích này chứng tỏ rằng mọi số mũ đều bằng $0$.
 
 *Nó bảo toàn mỗi đường cong.* Cho $f$ thuộc tâm, và cho $c$ là một đường cong cốt yếu. Theo @eq:mcgs-conjugation, $T_{f(c)} = fT_cf^{-1} = T_c$. Vậy $f(c)$ đẳng luân với $c$, theo @cor:mcgs-twist-facts.
 
-*Một phân tích.* Lấy $2g - 2 \geq 4$ chiếc quần $R_0, \dots, R_{2g-3}$, với các chỉ số modulo $2g - 2$. Dán $R_j$ dọc theo một đường tròn với $R_{j+1}$, dọc theo một đường tròn với $R_{j-1}$, và dọc theo một đường tròn với $R_{j+g-1}$, sao cho kết quả có định hướng. Kết quả là mặt đóng và liên thông với đặc trưng Euler $-(2g - 2)$, nên nó là $S_g$. Cho $u_1, \dots, u_{3g-3}$ là các đường cong mà dọc theo chúng ta đã dán. Các chiếc quần khác nhau có các tập gồm ba đường cong khác nhau, vì $g \geq 3$. Không đường cong $u_j$ nào tầm thường, và không có hai đường cong nào trong chúng đẳng luân với nhau. Nếu không, một số mảnh sẽ cùng nhau tạo thành một đĩa hoặc một hình vành khăn, nhưng đặc trưng Euler của một hợp như vậy là âm.
+*Một phân tích.* Lấy $2g - 2 \geq 4$ chiếc quần $R_0, \dots, R_{2g-3}$, với các chỉ số modulo $2g - 2$. Dán $R_j$ dọc theo một đường tròn với $R_{j+1}$, dọc theo một đường tròn với $R_{j-1}$, và dọc theo một đường tròn với $R_{j+g-1}$, sao cho kết quả có định hướng. Kết quả là mặt đóng và liên thông với đặc trưng Euler $-(2g - 2)$, nên nó là $S_g$. Cho $u_1, \dots, u_{3g-3}$ là các đường cong mà dọc theo chúng ta đã dán. Hai chiếc quần khác nhau không có cùng một tập ba đường cong, vì $g \geq 3$. Không đường cong $u_j$ nào tầm thường, và không có hai đường cong nào trong chúng đẳng luân với nhau. Nếu không, một số mảnh sẽ cùng nhau tạo thành một đĩa hoặc một hình vành khăn, nhưng đặc trưng Euler của một hợp như vậy là âm.
 
 *Ta có thể di chuyển $f$ sao cho nó ánh xạ mỗi $u_j$ lên chính nó.* Ta làm điều này với lần lượt từng đường cong. Giả sử các đường cong đứng trước $u_j$ đã xong. Chúng rời với $u_j$ và với $f(u_j)$. Đẩy $f(u_j)$ qua các đa giác hai đỉnh cho đến khi nó rời với $u_j$. Một đa giác hai đỉnh không chứa đường cong $u_l$ nào khác, vì $u_l$ không tầm thường. Khi đó $f(u_j)$ và $u_j$ là biên của một hình vành khăn theo phần 2 của @thm:mcgs-homotopy-isotopy. Nó không chứa $u_l$ nào, vì $u_l$ không đẳng luân với $u_j$. Vậy ta có thể di chuyển $f(u_j)$ đến $u_j$ bên trong hình vành khăn này.
 
@@ -145,7 +145,7 @@ Do đó $k_j = 0$ với mỗi $j$, và $f = 1$.
 :::
 
 ::: solution exr:mcgs-braids
-*Ý tưởng.* Điểm cuối của một chuyển động của các điểm là một lớp ánh xạ. Ta chứng tỏ rằng ánh xạ này được định nghĩa tốt, là toàn ánh và đơn ánh.
+*Kế hoạch.* Điểm cuối của một chuyển động của các điểm là một lớp ánh xạ. Ta chứng tỏ rằng ánh xạ này được định nghĩa tốt, là toàn ánh và đơn ánh.
 
 *Ánh xạ.* Cho $\gamma$ là một vòng $P_t$ với $P_0 = P_1 = P$, và cho $h_t$ thuộc về nó như trong điều đã cho. Khi đó $h_1(P) = P$. Gọi $\Psi(\gamma)$ là lớp của $h_1$ trong $\operatorname{Mod}(D)$.
 
@@ -161,7 +161,7 @@ và $h_{t,1} = \mathrm{id}$. Họ này liên tục theo $(t, s, x)$, cả tại 
 :::
 
 ::: solution exr:mcgs-humphries
-*Ý tưởng.* Ta tính trong nhóm cơ bản của một mặt có giống $3$ và một lỗ. Nếu $h(b_i) = b_{i+2}$, thì $T_{b_{i+2}} = hT_{b_i}h^{-1}$ theo @eq:mcgs-conjugation. Vậy phép xoắn dọc theo $b_{i+2}$ là một tích của các phép xoắn dọc theo $b_i$, $b_{i+1}$ và các đường cong $a_j, c_j$. Với $i = 1, 2, \dots, g - 2$, ta được mọi phép xoắn dọc theo $b_3, \dots, b_g$.
+*Kế hoạch.* Ta tính trong nhóm cơ bản của một mặt có giống $3$ và một lỗ. Nếu $h(b_i) = b_{i+2}$, thì $T_{b_{i+2}} = hT_{b_i}h^{-1}$ theo @eq:mcgs-conjugation. Vậy phép xoắn dọc theo $b_{i+2}$ là một tích của các phép xoắn dọc theo $b_i$, $b_{i+1}$ và các đường cong $a_j, c_j$. Với $i = 1, 2, \dots, g - 2$, ta được mọi phép xoắn dọc theo $b_3, \dots, b_g$.
 
 *Mô hình.* Các đường cong $a_i, b_i, c_i, a_{i+1}, b_{i+1}, c_{i+1}, a_{i+2}, b_{i+2}$ nằm trong một phần $H \subseteq S_g$ có giống $3$ và một đường tròn biên. Ta viết $1, 2, 3$ cho các chỉ số $i, i + 1, i + 2$. Ta chọn điểm gốc trên $\partial H$, và các vòng $a_j, b_j$ là một cơ sở của nhóm tự do $\pi_1(H)$, sao cho biên là tích của các hoán tử $a_jb_ja_j^{-1}b_j^{-1}$ với $j = 1, 2, 3$. Trong từ này có đoạn $c_j = b_j^{-1}a_{j+1}b_{j+1}a_{j+1}^{-1}$. Vậy vòng $c_j$ chạy dọc theo một đoạn của biên và là vòng đơn. Cùng với $b_j$ và $b_{j+1}$, nó là biên của một chiếc quần, như trong @fig:mcgs-chain. Như trong @alg:mcgs-twist, các phép xoắn trái thay đổi các chữ cái sau đây, và mọi chữ cái khác không đổi:
 
