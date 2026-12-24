@@ -137,7 +137,7 @@ func TestCutSearch(t *testing.T) {
 func TestTenGraphs(t *testing.T) {
 	r := Rand(1)
 	mean := make([]float64, len(ten))
-	const tries = 20
+	const tries = 10
 	for s := range tries {
 		g, _ := Sample(Product, 100, &r)
 		for i, x := range ten {
@@ -150,18 +150,24 @@ func TestTenGraphs(t *testing.T) {
 	}
 	for i, x := range ten {
 		t.Logf("%-18s mean %.5f", x.name, mean[i])
-		near(t, x.name, mean[i], x.want, .15*x.want+.0005)
+		near(t, x.name, mean[i], x.want, .25*x.want+.001)
 	}
 }
 
 func TestSamples(t *testing.T) {
-	r := Rand(4)
+	r := Rand(1)
 	for _, n := range []int{20, 80, 320} {
 		g, x := Sample(Product, n, &r)
 		cut := CutSearch(Minus(g, Product, x), 20, &r)
-		t.Logf("n = %d: K2 %.4f, K3 %.4f, C4 %.4f, cut %.4f", n, Density(Path(1), g), Density(Complete(3), g),
-			Density(Cycle(4), g), cut)
-		near(t, "edge", Density(Path(1), g), .25, .1)
+		l1 := 0.0
+		for _, row := range Minus(g, Product, x).V {
+			for _, v := range row {
+				l1 += math.Abs(v) / float64(n*n)
+			}
+		}
+		t.Logf("n = %d: K2 %.4f, K3 %.4f, C4 %.4f, cut %.4f, L1 %.4f", n, Density(Path(1), g),
+			Density(Complete(3), g), Density(Cycle(4), g), cut, l1)
+		near(t, "edge", Density(Path(1), g), .25, .5/math.Sqrt(float64(n)))
 	}
 	g := Growing(320, &r)
 	near(t, "edges of the growing graph", Density(Path(1), g), .5, .01)

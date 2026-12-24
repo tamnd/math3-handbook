@@ -100,12 +100,20 @@ func (h Small) active() [][]int {
 	return act
 }
 
-// Density returns t(H, W).
+// Density returns t(H, W). The time and the memory for a step function with k blocks are about k^(a+1) and k^a, where a
+// is the largest number of vertices u < v that have a neighbor in v, v+1, ..., for some vertex v of H.
 func Density(h Small, w Step) float64 {
 	k, act := len(w.Len), h.active()
-	memo := make([]map[int]float64, len(h.N))
+	memo := make([][]float64, len(h.N)) // memo[v][key] is a sum that is known, or NaN
 	for v := range memo {
-		memo[v] = map[int]float64{}
+		size := 1
+		for range act[v] {
+			size *= k
+		}
+		memo[v] = make([]float64, size)
+		for i := range memo[v] {
+			memo[v][i] = math.NaN()
+		}
 	}
 	at := make([]int, len(h.N))
 	// region density
@@ -118,7 +126,7 @@ func Density(h Small, w Step) float64 {
 		for _, u := range act[v] {
 			key = key*k + at[u]
 		}
-		if s, ok := memo[v][key]; ok {
+		if s := memo[v][key]; !math.IsNaN(s) {
 			return s
 		}
 		s := 0.0
