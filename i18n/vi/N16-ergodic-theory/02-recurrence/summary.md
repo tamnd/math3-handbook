@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N16-ergodic-theory/02-recurrence/summary.md
-source_hash: "fb1853d7"
+source_hash: "9299269f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ reviewed_by: ""
 | --- | --- | --- |
 | $r_A$ | thời gian quay lại tập A | @sec:prc-return |
 | $T_A$ | phép biến đổi cảm sinh của T trên A | @sec:prc-return |
-| $\mu_A$ | độ đo mu trên A, chia cho mu(A) | @sec:prc-return |
+| $\mu_A$ | độ đo $\mu$ trên $A$, chia cho $\mu(A)$ | @sec:prc-return |
 | $R_A$ | tập các thời điểm mà một phần có độ đo dương của A trở lại A | @sec:prc-return-bounds |
 | $W(r, k)$ | số van der Waerden cho r màu và k số hạng | @sec:prc-vdw |

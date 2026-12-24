@@ -23,7 +23,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @thm:sgv-equivalence, @prop:sgv-sum, @prop:sgv-maximum, @prop:sgv-gaussian-maximum. Chapter 6: @def:rmn-covering, @prop:rmn-packing, @prop:rmn-volume. Chapter 8: @def:gcp-canonical-metric, @thm:gcp-sudakov, @lem:gcp-maurey. Chapter 9: @thm:vcu-symmetrization, @thm:vcu-covering. P1: @lem:lln-hoeffding-lemma. P3: @def:brown-brownian, @prop:brown-maximum, @thm:borel-cantelli-first. N3: @thm:cmpl-extension. N6: @thm:mct-monotone, @prop:lsp-riesz-subsequence.
+Chapter 1: @thm:sgv-equivalence, @prop:sgv-sum, @prop:sgv-maximum, @prop:sgv-gaussian-maximum. Chapter 6: @def:rmn-covering, @prop:rmn-packing, @prop:rmn-volume. Chapter 8: @def:gcp-canonical-metric, @thm:gcp-sudakov, @lem:gcp-maurey. Chapter 9: @thm:vcu-symmetrization, @thm:vcu-covering. P1: @lem:lln-hoeffding-lemma, @thm:borel-cantelli-first. P3: @def:brown-brownian, @prop:brown-maximum. N3: @thm:cmpl-extension. N6: @thm:mct-monotone, @prop:lsp-riesz-subsequence.
 
 In this chapter $T$ is a nonempty index set with a distance $d$, and $\Delta(T)$ is its diameter. As in Chapter 8 we allow $d(s, t) = 0$ for two different points. $N(T, d, \varepsilon)$ is a covering number, and $N$ without a bracket is the size of a sample or of a grid. Only in an integral over $\varepsilon$ we write $\sqrt{\log N}$ for $\sqrt{\log N(T, d, \varepsilon)}$. The function $\sqrt{\log N(T, d, \varepsilon)}$ is $\infty$ if the covering number is. The letters $C$ and $c$ are positive universal constants.
 

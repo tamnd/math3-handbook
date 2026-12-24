@@ -4311,6 +4311,11 @@ Terms that the plan homes, by chapter:
 | 9 | h-cobordism; h-cobordism theorem; cancellation of handles | h-cobordism; định lý h-cobordism; phép khử quai |
 | 9 | Whitney disc; Whitney trick | đĩa Whitney; thủ thuật Whitney |
 | 9 | generalized Poincaré conjecture; homotopy sphere | giả thuyết Poincaré tổng quát; mặt cầu đồng luân |
+| 9 | to trade a 1-handle for a 3-handle; to cancel (two handles) | đổi một 1-quai lấy một 3-quai; khử lẫn nhau |
+| 9 | lens (between two arcs); sheet; flow line | hình thấu kính; tờ; đường dòng |
+| 9 | homology sphere; contractible; star-shaped | mặt cầu đồng điều; co rút được; có hình sao |
+| 9 | obstruction; torsion of an h-cobordism; Whitehead group; group ring | vật cản, as in G4; độ xoắn; nhóm Whitehead; vành nhóm |
+| 9 | s-cobordism theorem; elementary matrix; change of basis | định lý s-cobordism; ma trận sơ cấp; phép đổi cơ sở |
 | 10 | exotic sphere; Milnor's sphere bundle; Milnor's invariant | mặt cầu lạ; phân thớ mặt cầu của Milnor; bất biến Milnor |
 | 10 | plumbing; group of homotopy spheres; twisted sphere | phép dán ống; nhóm các mặt cầu đồng luân; mặt cầu xoắn |
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |

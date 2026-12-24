@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng bất khả quy"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/04-symr-characters.md
-source_hash: "a47d4a1a"
+source_hash: "e60a30dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $\lambda$ có các khối $R_1, \dots, R_k$ và cho $\nu$ có các khối $B
 $$ A(s)_{ij} = |s(R_i) \cap B_j| . $$
 Hàng $i$ của $A(s)$ có tổng $|s(R_i)| = \lambda_i$, và cột $j$ có tổng $|B_j| = \nu_j$.
 
-::: lemma lem:symr-double-cosets (Lớp kép của nhóm con Young)
+::: lemma lem:symr-double-cosets (Lớp kép của nhóm con Young) {lean="none: phát biểu là một sự kiện tổ hợp về các phân hoạch và các cách điền số, chứng minh của nó dài và được để lại cho một lượt sau"}
 Cho $\lambda$ và $\nu$ là các phân hoạch của $n$.
 
 1. Quy tắc $S_\nu s S_\lambda \mapsto A(s)$ là một song ánh từ $S_\nu \backslash S_n / S_\lambda$ lên tập các ma trận số nguyên không âm có các tổng hàng $\lambda_1, \dots, \lambda_k$ và các tổng cột $\nu_1, \dots, \nu_l$.
@@ -30,7 +30,7 @@ Cho $\lambda$ và $\nu$ là các phân hoạch của $n$.
 
 ## Thành phần chung
 
-::: theorem thm:symr-unique-common (Một thành phần chung)
+::: theorem thm:symr-unique-common (Một thành phần chung) {lean="none: chứng minh cần các tích vô hướng của các đặc trưng hoán vị Young và việc dựng các đặc trưng chi^lambda, phần này dài và được để lại cho một lượt sau"}
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$.
 
 1. $\langle \xi^\lambda, \varepsilon\xi^{\mu'} \rangle$ là số các ma trận với các phần tử $0$ và $1$, các tổng hàng $\lambda_1, \lambda_2, \dots$ và các tổng cột $\mu'_1, \mu'_2, \dots$.
@@ -48,7 +48,7 @@ Theo @lem:symr-double-cosets với $\nu = \mu'$, $K_s$ hoán vị mỗi tập $s
 
 Ta viết $\chi^\lambda$ cho thành phần chung của $\xi^\lambda$ và $\varepsilon\xi^{\lambda'}$. Với $\lambda = (2, 2)$ ta có $\lambda' = (2, 2)$ và $\xi^{(2, 2)} = 1 + \chi_3 + \chi_2$ từ @sec:symr-young-modules. Phép xoắn dấu cho $\operatorname{sgn} + \chi_3' + \chi_2$, nên $\chi^{(2, 2)} = \chi_2$.
 
-::: theorem thm:symr-irreducibles (Các đặc trưng bất khả quy của $S_n$)
+::: theorem thm:symr-irreducibles (Các đặc trưng bất khả quy của $S_n$) {lean="none: chứng minh cần các tích vô hướng của các đặc trưng hoán vị Young và việc dựng các đặc trưng chi^lambda, phần này dài và được để lại cho một lượt sau"}
 Các đặc trưng $\chi^\lambda$, với $\lambda$ chạy trên các phân hoạch của $n$, đôi một phân biệt, và chúng là tất cả các đặc trưng bất khả quy của $S_n$.
 :::
 
@@ -60,7 +60,7 @@ Cho $\chi^\lambda = \chi^\mu$. Đặc trưng này là một thành phần của 
 
 Phép liên hợp phân hoạch ứng với phép xoắn dấu của đặc trưng (@fig:symr-conjugate).
 
-::: proposition prop:symr-conjugate (Đặc trưng tầm thường, đặc trưng dấu, đặc trưng chuẩn và phép liên hợp)
+::: proposition prop:symr-conjugate (Đặc trưng tầm thường, đặc trưng dấu, đặc trưng chuẩn và phép liên hợp) {lean="none: chứng minh cần các tích vô hướng của các đặc trưng hoán vị Young và việc dựng các đặc trưng chi^lambda, phần này dài và được để lại cho một lượt sau"}
 Cho $n \ge 2$, và cho $\pi$ là đặc trưng hoán vị của $S_n$ trên $\{1, \dots, n\}$.
 
 1. $\chi^{(n)} = 1$ và $\chi^{(1^n)} = \varepsilon$.

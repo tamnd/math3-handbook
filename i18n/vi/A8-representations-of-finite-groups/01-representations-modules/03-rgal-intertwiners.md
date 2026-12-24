@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ đan xen"
 source: content/A8-representations-of-finite-groups/01-representations-modules/03-rgal-intertwiners.md
-source_hash: "004fde58"
+source_hash: "f55e5780"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Một biểu diễn $V$ là một **biểu diễn bất khả quy** nếu $V \ne
 
 Mọi biểu diễn bậc $1$ đều bất khả quy. Biểu diễn hoán vị $k^n$ với $n \ge 2$ thì không, vì nó chứa đường thẳng của $(1, \dots, 1)$. Mặt phẳng của tam giác là trường hợp đầu tiên cần một lập luận.
 
-::: proposition prop:rgal-s3-irreducible (Tam giác là bất khả quy)
+::: proposition prop:rgal-s3-irreducible (Tam giác là bất khả quy) {lean="none: phát biểu là một phép tính với biểu diễn của S3 trên mặt phẳng của tam giác, được để lại cho một lượt sau"}
 Biểu diễn của $S_3$ trên mặt phẳng của tam giác là bất khả quy, trên $\mathbb{R}$ và trên $\mathbb{C}$.
 :::
 

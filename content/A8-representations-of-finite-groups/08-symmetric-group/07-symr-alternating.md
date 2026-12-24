@@ -4,7 +4,7 @@ title: The alternating groups
 
 The group $A_n$ has index $2$ in $S_n$, and the sign $\varepsilon$ is the linear character with the kernel $A_n$. So @cor:mck-index-two describes the restriction of each $\chi^\lambda$ to $A_n$. By @prop:symr-conjugate, the condition $\chi^\lambda\varepsilon = \chi^\lambda$ there means $\chi^{\lambda'} = \chi^\lambda$, that is, $\lambda' = \lambda$. A partition with $\lambda' = \lambda$ is called self-conjugate.
 
-::: proposition prop:symr-alternating-split (Characters of $A_n$)
+::: proposition prop:symr-alternating-split (Characters of $A_n$) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 Let $n \ge 2$, and let $\lambda$ be a partition of $n$.
 
 1. If $\lambda' \ne \lambda$, then $\operatorname{Res}_{A_n}\chi^\lambda = \operatorname{Res}_{A_n}\chi^{\lambda'}$ is irreducible.

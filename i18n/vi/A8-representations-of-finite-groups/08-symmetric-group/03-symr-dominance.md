@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự trội"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/03-symr-dominance.md
-source_hash: "93344fff"
+source_hash: "1021a369"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Biểu đồ Hasse của thứ tự trội trên các phân hoạch của $6$, v
 
 Thứ tự từ điển mở rộng thứ tự trội. Thật vậy, cho $\mu \triangleright \lambda$, và cho $i$ là chỉ số đầu tiên với $\mu_i \ne \lambda_i$. Các tổng riêng trùng nhau trước $i$, và $\mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i$, nên $\mu_i > \lambda_i$. Tính đối xứng của @fig:symr-dominance là kết quả tiếp theo.
 
-::: proposition prop:symr-dominance-transpose (Thứ tự trội và phép liên hợp)
+::: proposition prop:symr-dominance-transpose (Thứ tự trội và phép liên hợp) {lean="none: phát biểu là một sự kiện tổ hợp về các phân hoạch và các cách điền số, chứng minh của nó dài và được để lại cho một lượt sau"}
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$. Khi đó $\mu \trianglerighteq \lambda$ đúng khi $\lambda' \trianglerighteq \mu'$.
 :::
 
@@ -36,7 +36,7 @@ và điều tương tự đúng với $\mu$. Nếu $\mu \trianglerighteq \lambda
 
 Bổ đề dẫn dắt cả chương so sánh hai cách điền. @fig:symr-row-column vẽ trường hợp mà nó áp dụng được.
 
-::: lemma lem:symr-row-column (Hàng đối với cột)
+::: lemma lem:symr-row-column (Hàng đối với cột) {lean="none: phát biểu là một sự kiện tổ hợp về các phân hoạch và các cách điền số, chứng minh của nó dài và được để lại cho một lượt sau"}
 Cho $t$ là một cách điền của $\lambda$ và $s$ là một cách điền của $\mu$, cả hai bằng các số $1, \dots, n$. Giả sử rằng hai số cùng một hàng của $t$ không bao giờ nằm cùng một cột của $s$.
 
 1. Khi đó $\mu \trianglerighteq \lambda$.

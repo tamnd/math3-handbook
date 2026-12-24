@@ -8,7 +8,7 @@ since the sum is $6$ at $1$ and $2$ elsewhere, and $\operatorname{Ind}_1 1$ is $
 
 ## Artin's theorem
 
-::: theorem thm:indr-artin (Artin's induction theorem)
+::: theorem thm:indr-artin (Artin's induction theorem) {lean="none: Artin's induction theorem is not in Mathlib, and its proof is long and left to a later pass"}
 Let $\chi$ be a character of $G$. Then $|G|\chi$ is an integer combination of characters $\operatorname{Ind}_A^G\lambda$, where $A$ is a cyclic subgroup of $G$ and $\lambda$ is a linear character of $A$. So $\chi$ is a rational combination of such characters.
 :::
 
@@ -36,7 +36,7 @@ The proof of Artin's theorem for $\chi = \operatorname{sgn}$ of $S_3$, on the cl
 
 The denominators in Artin's theorem cannot be avoided with cyclic subgroups, as $V_4$ shows. Brauer showed that a slightly larger family of subgroups gives integer coefficients. A group $E$ is elementary if $E = C \times P$, where $P$ is a $p$-group for a prime $p$ and $C$ is cyclic of order prime to $p$.
 
-::: theorem thm:indr-brauer (Brauer's induction theorem)
+::: theorem thm:indr-brauer (Brauer's induction theorem) {lean="none: Brauer's induction theorem is not in Mathlib, and its proof is long and left to a later pass"}
 Each character of $G$ is an integer combination of characters $\operatorname{Ind}_E^G\lambda$, where $E$ is an elementary subgroup of $G$ and $\lambda$ is a linear character of $E$.
 :::
 

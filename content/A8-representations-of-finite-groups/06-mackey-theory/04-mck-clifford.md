@@ -19,7 +19,7 @@ For $\chi \in \operatorname{Irr}(G)$ and $\theta \in \operatorname{Irr}(N)$, we 
 
 ## Clifford's theorem
 
-::: theorem thm:mck-clifford (Clifford's theorem)
+::: theorem thm:mck-clifford (Clifford's theorem) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$, and let $\theta$ be an irreducible constituent of $\operatorname{Res}_N\chi$. Let $\theta_1 = \theta, \theta_2, \dots, \theta_t$ be the distinct conjugates of $\theta$ under $G$. Then
 $$ \operatorname{Res}_N\chi = e\,(\theta_1 + \theta_2 + \dots + \theta_t), $$
 where $e = \langle \operatorname{Res}_N\chi, \theta \rangle$ and $t = [G : I_G(\theta)]$. In particular, $\chi(1) = et\,\theta(1)$.
@@ -49,7 +49,7 @@ The four linear characters of $V_4$, with their values at the three double trans
 
 Let $\theta \in \operatorname{Irr}(N)$ and $I = I_G(\theta)$. The characters of $G$ over $\theta$ come from those of the smaller group $I$.
 
-::: proposition prop:mck-clifford-correspondence (The Clifford correspondence)
+::: proposition prop:mck-clifford-correspondence (The Clifford correspondence) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 The map $\eta \mapsto \operatorname{Ind}_I^G\eta$ is a bijection from $\operatorname{Irr}(I \mid \theta)$ onto $\operatorname{Irr}(G \mid \theta)$.
 :::
 
@@ -69,7 +69,7 @@ So the problem for $G$ over $\theta$ becomes the problem for $I$ over $\theta$, 
 
 ## Subgroups of index two
 
-::: corollary cor:mck-index-two (Restriction to a subgroup of index 2)
+::: corollary cor:mck-index-two (Restriction to a subgroup of index 2) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 Let $N$ have index $2$ in $G$, let $\varepsilon$ be the linear character of $G$ with kernel $N$, and let $\chi \in \operatorname{Irr}(G)$. Then either $\operatorname{Res}_N\chi$ is irreducible, or it is the sum of two distinct conjugate irreducible characters of degree $\chi(1)/2$. The second case holds exactly when $\chi = 0$ outside $N$, that is, when $\chi\varepsilon = \chi$.
 :::
 

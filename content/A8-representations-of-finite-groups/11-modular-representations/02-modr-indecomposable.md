@@ -24,7 +24,7 @@ The algebra $\mathbb{F}_2[S_3]$ as a sum of indecomposable left ideals, by layer
 
 For a $p$-group the radical is as large as it can be. Let $\varepsilon: k[G] \to k$ send $\sum a_gg$ to $\sum a_g$. Its kernel $I$ is the augmentation ideal, with the basis $g - 1$ for $g \ne 1$.
 
-::: proposition prop:modr-p-group (Groups of order a power of $p$)
+::: proposition prop:modr-p-group (Groups of order a power of $p$) {lean="none: the proof needs a fixed vector of a p-group in characteristic p and the Jacobson radical of k[G], which is long and left to a later pass"}
 Let $\operatorname{char} k = p$.
 
 1. If $G$ is a $p$-group, then the trivial module is the only simple $k[G]$-module.

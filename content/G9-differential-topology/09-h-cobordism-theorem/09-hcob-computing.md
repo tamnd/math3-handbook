@@ -118,12 +118,12 @@ func Reduce(d Matrix) (Reduction, bool) {
 Input: the matrix $D$, the final matrix $D'$, and the list.
 
 1. Start with $D'$. If the orientation was changed, change it back. Then go through the list from the end, with $-m$ in the place of $m$. Compare the result with $D$.
-2. Start with the identity and do all steps of the list in order. This gives a matrix $P$. Compare $DP$ with $D'$.
+2. Start with the identity and do all steps of the list in order. If the orientation was changed, change the sign of the last column too. This gives a matrix $P$. Compare $DP$ with $D'$.
 
 Output: yes, if both comparisons succeed.
 :::
 
-*Why it is correct.* The slide with $-m$ is the inverse of the slide with $m$. So Step 1 finds $D$ exactly if the list leads from $D$ to $D'$. The steps multiply from the right, so the product of their matrices is $P$, and $DP = D'$. This is the change of basis in @thm:hcob-basis.
+*Why it is correct.* The slide with $-m$ is the inverse of the slide with $m$. So Step 1 finds $D$ exactly if the list leads from $D$ to $D'$. The steps and the change of sign multiply from the right, so the product of their matrices is $P$, and $DP = D'$. This is the change of basis in @thm:hcob-basis.
 
 ```go file=examples/G9/hcobordism/reduce.go region=check
 // Undo starts from the reduced matrix and makes all steps backwards.
@@ -163,7 +163,7 @@ The second comparison follows from the first one. We make both, since $P$ is use
 ::: example ex:hcob-list (A list for size 3)
 For the matrix on the left the program returns the identity matrix after seven lines:
 $$ \begin{pmatrix} 7 & 5 & 3 \\ 4 & 3 & 2 \\ 5 & 3 & 2 \end{pmatrix} \longrightarrow \begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 1 & 1 & 2 \end{pmatrix} \longrightarrow \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 2 \\ 1 & -1 & -1 \end{pmatrix} \longrightarrow \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 1 & -1 & 1 \end{pmatrix} \longrightarrow \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} . $$ {#eq:hcob-list}
-First $h_1$ slides over $h_3$ twice and $h_2$ over $h_3$ once, each time with the sign $-1$. Then $h_2$ slides over $h_1$ twice and $h_3$ over $h_1$ three times. Then $h_3$ slides over $h_2$ twice. At the end $h_1$ slides over $h_3$ once with the sign $-1$, and $h_2$ over $h_3$ once with the sign $+1$. So a cobordism of dimension at least $6$ with this matrix and with trivial fundamental groups is a cylinder.
+First $h_1$ slides over $h_3$ twice and $h_2$ over $h_3$ once, each time with the sign $-1$. Then $h_2$ slides over $h_1$ twice and $h_3$ over $h_1$ three times, and $h_3$ slides over $h_2$ twice, all with the sign $-1$. At the end $h_1$ slides over $h_3$ once with the sign $-1$, and $h_2$ over $h_3$ once with the sign $+1$. So a cobordism of dimension at least $6$ with this matrix and with trivial fundamental groups is a cylinder.
 :::
 
 For the matrix $(2)$ the list is empty and the result is $(2)$, as @ex:hcob-matrix-two says it must be. For determinant $2$ the program ends with a triangular matrix that has one entry $2$ on the diagonal.

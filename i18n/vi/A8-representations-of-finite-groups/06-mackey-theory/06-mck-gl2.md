@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng của GL2 trên một trường hữu hạn"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/06-mck-gl2.md
-source_hash: "c3babb30"
+source_hash: "09ed1dd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Gọi $B$ là nhóm con gồm các ma trận tam giác trên trong $G$, có cấ
 
 Nhóm $G$ tác động lên $q + 1$ đường thẳng đi qua $0$ trong $F^2$, và tác động này bắc cầu. Nhóm con ổn định của đường thẳng $L_0 = \langle e_1 \rangle$ là $B$. Vậy các lớp kề trái $xB$ tương ứng với các đường thẳng $xL_0$, và $\operatorname{Ind}_B^G 1$ là đặc trưng hoán vị $\pi$ trên các đường thẳng (@prop:indr-induced-perm). Đặt $w = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.
 
-::: proposition prop:mck-bruhat (Hai lớp kép)
+::: proposition prop:mck-bruhat (Hai lớp kép) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 $G = B \sqcup BwB$, và $B \cap wBw^{-1} = T$.
 :::
 
@@ -55,7 +55,7 @@ Tác động lên các đường thẳng là bắc cầu kép, vì $G$ biến m�
 **Biểu diễn Steinberg** của $G$ là biểu diễn bất khả quy có đặc trưng $\mathrm{St} = \pi - 1$, trong đó $\pi = \operatorname{Ind}_B^G 1$ là đặc trưng hoán vị trên $q + 1$ đường thẳng.
 :::
 
-::: proposition prop:mck-steinberg (Các giá trị của đặc trưng Steinberg)
+::: proposition prop:mck-steinberg (Các giá trị của đặc trưng Steinberg) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Đặc trưng $\mathrm{St}$ bất khả quy, có bậc $q$. Các giá trị của nó tại các lớp vô hướng, một khối, tách và eliptic là $q$, $0$, $1$ và $-1$.
 :::
 
@@ -73,7 +73,7 @@ là một đặc trưng tuyến tính của $B$, vì đường chéo của một
 **Biểu diễn chuỗi chính** $W(\alpha, \beta)$ là $\operatorname{Ind}_B^G(\alpha \otimes \beta)$, có bậc $[G : B] = q + 1$. Ta cũng viết $W(\alpha, \beta)$ cho đặc trưng của nó.
 :::
 
-::: theorem thm:mck-principal-series (Chuỗi chính)
+::: theorem thm:mck-principal-series (Chuỗi chính) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Cho $\alpha, \beta, \alpha', \beta'$ là các đặc trưng tuyến tính của $F^{\times}$.
 
 1. $\langle W(\alpha, \beta), W(\alpha', \beta') \rangle = [\alpha = \alpha', \beta = \beta'] + [\alpha = \beta', \beta = \alpha']$, trong đó $[\,\cdot\,]$ bằng $1$ khi điều kiện đúng và bằng $0$ trong trường hợp ngược lại.
@@ -100,7 +100,7 @@ Danh sách đến lúc này có $q - 1$ đặc trưng $\alpha(\det)$ bậc $1$, 
 Một biểu diễn bất khả quy $V$ của $G$ là một **biểu diễn cusp** khi không có vectơ khác không nào của $V$ được $U$ giữ cố định.
 :::
 
-::: theorem thm:mck-gl2-degrees (Các đặc trưng bất khả quy của GL2)
+::: theorem thm:mck-gl2-degrees (Các đặc trưng bất khả quy của GL2) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Nhóm $G$ có $q^2 - 1$ đặc trưng bất khả quy sau:
 
 1. $q - 1$ đặc trưng $\alpha(\det)$, có bậc $1$;

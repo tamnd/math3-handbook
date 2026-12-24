@@ -6,7 +6,7 @@ A partition of $n$ is a list $\lambda = (\lambda_1, \lambda_2, \dots, \lambda_k)
 
 ## The number of characters
 
-::: proposition prop:symr-class-count (Counting the characters of $S_n$)
+::: proposition prop:symr-class-count (Counting the characters of $S_n$) {lean="none: the proof needs that the number of irreducible characters is the number of classes, which Mathlib does not have, and is left to a later pass"}
 The number of irreducible characters of $S_n$ is the number $p(n)$ of partitions of $n$.
 :::
 

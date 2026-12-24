@@ -1,0 +1,12 @@
+key: larmanrogers1972
+type: article
+authors: [D. G. Larman, C. A. Rogers]
+title: "The realization of distances within sets in Euclidean space"
+journal: Mathematika
+volume: 19
+number: 1
+year: 1972
+pages: 1-24
+doi: 10.1112/s0025579300004903
+open: false
+note: Contains the upper bound (3 + o(1))^n for the chromatic number of space.

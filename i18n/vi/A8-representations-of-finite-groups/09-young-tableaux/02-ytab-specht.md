@@ -1,7 +1,7 @@
 ---
 title: "Polytabloid và môđun Specht"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/02-ytab-specht.md
-source_hash: "d954f748"
+source_hash: "cd33599e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ trong đó $\{ab|c\}$ là tabloid có các hàng $\{a, b\}$ và $\{c\}$.
 Bảng $t = 12|3$ có hình dạng $(2, 1)$, nhóm cột $C_t = \{1, (1\ 3)\}$ của nó, và polytabloid $e_t$ của nó viết thành một tổng có dấu của hai tabloid. Phép chuyển vị $(1\ 3)$ đổi chỗ các số ở cột đầu và cho tabloid mang dấu $-1$.
 :::
 
-::: lemma lem:ytab-polytabloid-action (Tác động lên các polytabloid)
+::: lemma lem:ytab-polytabloid-action (Tác động lên các polytabloid) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $t$ là một bảng Young và $\sigma \in S_n$.
 
 1. $\sigma e_t = e_{\sigma t}$.

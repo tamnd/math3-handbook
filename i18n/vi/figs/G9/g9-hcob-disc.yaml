@@ -1,0 +1,3 @@
+# The alt text of figs/G9/g9-hcob-disc.py in Vietnamese.
+alt:
+  g9-hcob-disc: "Hai hình vẽ. Mỗi hình cho thấy một tờ phẳng M và một đường cong N đi lên qua M tại p, tạo thành một cái vòm và đi xuống qua M tại q. Miền nằm giữa cái vòm và một cung C trong M được tô màu và có chữ D. Trong hình thứ hai, một nhánh khác của N đi xuyên qua miền được tô màu tại một điểm được đánh dấu."
