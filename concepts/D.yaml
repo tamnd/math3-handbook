@@ -6079,6 +6079,55 @@
     vi: bổ đề Croot-Lev-Pach
   home: D7/09-polynomial-method/05-capm-cap-sets
   prerequisites: [rank-of-matrix]
+# D7 Chapter 10 Flag algebras
+- id: graph-flag
+  term:
+    en: flag of a type
+    vi: cờ của một kiểu
+  forms:
+    en: [flags of a type]
+    vi: [các cờ của một kiểu]
+  home: D7/10-flag-algebras/02-flga-flags
+  prerequisites: [induced-subgraph, graph-isomorphism]
+- id: flag-density
+  term:
+    en: flag density
+    vi: mật độ cờ
+  forms:
+    en: [flag densities]
+    vi: [các mật độ cờ]
+  home: D7/10-flag-algebras/02-flga-flags
+  prerequisites: [graph-flag]
+- id: flag-algebra
+  term:
+    en: flag algebra
+    vi: đại số cờ
+  forms:
+    en: [flag algebras]
+    vi: [các đại số cờ]
+  home: D7/10-flag-algebras/03-flga-algebra
+  prerequisites: [flag-density]
+- id: positive-homomorphism
+  term:
+    en: positive homomorphism
+    vi: đồng cấu dương
+  forms:
+    en: [positive homomorphisms]
+    vi: [các đồng cấu dương]
+  home: D7/10-flag-algebras/03-flga-algebra
+  prerequisites: [flag-algebra]
+- id: goodman-theorem
+  term:
+    en: Goodman's theorem
+    vi: định lý Goodman
+  home: D7/10-flag-algebras/04-flga-averaging
+  prerequisites: [flag-algebra]
+- id: semidefinite-method
+  term:
+    en: semidefinite method
+    vi: phương pháp nửa xác định
+  home: D7/10-flag-algebras/05-flga-semidefinite
+  prerequisites: [flag-algebra, positive-semidefinite]
 # D7 Chapter 11 Graph limits and Sidorenko's conjecture
 - id: graphon
   term:

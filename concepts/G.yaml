@@ -12508,3 +12508,74 @@
   home: G9/10-exotic-spheres/06-exot-group
   prerequisites: [homotopy-sphere]
   mathlib: none
+- id: regular-homotopy
+  term:
+    en: regular homotopy
+    vi: đồng luân chính quy
+  forms:
+    en: [regular homotopies, regularly homotopic]
+    vi: [đồng luân chính quy với nhau]
+  home: G9/11-immersions-h-principle/02-hpri-regular
+  prerequisites: [immersion, smooth-homotopy]
+- id: whitney-graustein-theorem
+  term:
+    en: Whitney-Graustein theorem
+    vi: định lý Whitney-Graustein
+  home: G9/11-immersions-h-principle/02-hpri-regular
+  prerequisites: [regular-homotopy, loop-degree]
+- id: formal-immersion
+  term:
+    en: formal immersion
+    vi: phép dìm hình thức
+  forms:
+    en: [formal immersions]
+    vi: [các phép dìm hình thức]
+  home: G9/11-immersions-h-principle/02-hpri-regular
+  prerequisites: [immersion, bundle-homomorphism]
+- id: partial-differential-relation
+  term:
+    en: partial differential relation
+    vi: quan hệ đạo hàm riêng
+  forms:
+    en: [partial differential relations]
+    vi: [các quan hệ đạo hàm riêng]
+  home: G9/11-immersions-h-principle/03-hpri-relations
+  prerequisites: [jet-of-map]
+- id: h-principle
+  term:
+    en: h-principle
+    vi: nguyên lý h
+  forms:
+    en: [h-principles]
+  home: G9/11-immersions-h-principle/03-hpri-relations
+  prerequisites: [partial-differential-relation, homotopy]
+- id: ample-relation
+  term:
+    en: ample relation
+    vi: quan hệ dồi dào
+  forms:
+    en: [ample relations]
+    vi: [các quan hệ dồi dào]
+  home: G9/11-immersions-h-principle/06-hpri-ample
+  prerequisites: [partial-differential-relation, convex-hull-rn]
+- id: convex-integration
+  term:
+    en: convex integration
+    vi: tích phân lồi
+  home: G9/11-immersions-h-principle/06-hpri-ample
+  prerequisites: [ample-relation, smooth-partition-of-unity]
+- id: smale-hirsch-theorem
+  term:
+    en: Smale-Hirsch theorem
+    vi: định lý Smale-Hirsch
+  home: G9/11-immersions-h-principle/07-hpri-immersions
+  prerequisites: [formal-immersion, regular-homotopy, ample-relation]
+- id: sphere-eversion
+  term:
+    en: sphere eversion
+    vi: phép lộn mặt cầu
+  forms:
+    en: [sphere eversions]
+    vi: [các phép lộn mặt cầu]
+  home: G9/11-immersions-h-principle/07-hpri-immersions
+  prerequisites: [regular-homotopy, smale-hirsch-theorem]
