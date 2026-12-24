@@ -73,10 +73,11 @@ ALT = ("Ten points show the first eigenvalue against the number of sides from 3 
 @figure("n20-isop-eigenvalue", size=(FULL * 0.75, 2.1), alt=ALT)
 def draw(a):
     a.aspect = "auto"
-    a.axes(2.5, 12.5, 17.5, 23.5, xlabel="k", ylabel=r"\lambda_1", xticks=list(KS), yticks=(18, 19, 20, 21, 22, 23), over=0.06)
+    a.axes(2.5, 12.5, 17.5, 23.5, xlabel="k", ylabel=r"\lambda_1", xticks=list(KS), yticks=(18, 19, 20, 21, 22, 23), origin=(2.5, 17.5),
+           over=0.2)
     a.segment((2.5, DISC), (12.5, DISC), color="ink", width=0.8, dash="dashed")
     for k, v in zip(KS, VAL):
         a.point((k, v), color="accent", r=2.4)
     a.label((3, VAL[0]), f"{VAL[0]:.2f}", pos="right", gap=6)
-    a.label((4, VAL[1]), f"{VAL[1]:.2f}", pos="right", gap=6)
+    a.label((4, VAL[1]), f"{VAL[1]:.2f}", pos="above right", gap=3)
     a.label((11.5, DISC), "18.17", pos="below", gap=4)

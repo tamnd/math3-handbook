@@ -72,9 +72,9 @@ def draw(a, b, c):
     for ax, w in ((a, 2.25), (b, 1.85)):
         ax.segment((-w, 0), (w, 0), color="muted", width=0.5, dash="dashed")
     c.aspect = "auto"
-    c.axes(-2.6, 2.6, 0, 1, yticks=list(LEVELS), xticks=(), over=0.06)
+    c.axes(-2.6, 2.6, 0, 1, yticks=list(LEVELS), xticks=(), origin=(-2.6, 0), over=0.06)
     x = np.linspace(-2.6, 2.6, 201)
     c.path(np.stack([x, u(x, 0 * x)], axis=1), color="accent", width=1.2)
     c.path(np.vstack([np.stack([-R, S], axis=1), np.stack([R, S], axis=1)[::-1]]), color="ink", width=1.0, dash="dashed")
     c.label((1.45, 0.62), "u", pos="right", gap=2)
-    c.label((-0.36, 0.72), "u^*", pos="left", gap=2)
+    c.label((-0.2, 0.84), "u^*", pos="left", gap=2)
