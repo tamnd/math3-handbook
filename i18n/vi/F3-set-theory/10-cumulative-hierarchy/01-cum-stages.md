@@ -1,7 +1,7 @@
 ---
 title: Các tầng V_α
 source: content/F3-set-theory/10-cumulative-hierarchy/01-cum-stages.md
-source_hash: "8ae0c851"
+source_hash: "110bd7ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,10 +63,10 @@ Một tập có $m$ phần tử có $2^m$ tập con, nên $|V_{n+1}| = 2^{|V_n|}
 ::: lean prop:cum-stage-sizes
 :::
 
-Lực lượng tăng như một tháp lũy thừa của $2$. @fig:cum-stage-sizes vẽ chúng trên một thang đo mà trên đó một tháp trở thành một đường thẳng. Tầng $V_6$ có $2^{65536}$ phần tử, một số có 19729 chữ số thập phân.
+Lực lượng tăng như một tháp lũy thừa của $2$. @fig:cum-stage-sizes vẽ $\log_2 \log_2 |V_n|$, vì chính các lực lượng này cách nhau quá xa để vẽ trong một hình. Tầng $V_6$ có $2^{65536}$ phần tử, một số có 19729 chữ số thập phân.
 
 ::: figure fig:cum-stage-sizes {fig=f3-cum-stage-sizes width=0.7}
-Lực lượng $|V_n|$ với $2 \le n \le 5$, vẽ dưới dạng $\log_2 \log_2 |V_n|$. Các giá trị $0, 1, 2, 4$ gấp đôi ở mỗi bước, nên trên thang đo này tháp $2, 4, 16, 65536$ tăng gấp $2$ ở mỗi bước.
+Lực lượng $|V_n|$ với $2 \le n \le 5$, vẽ dưới dạng $\log_2 \log_2 |V_n|$. Sau giá trị đầu $0$, các giá trị $1, 2, 4$ gấp đôi ở mỗi bước, nên trên thang đo này tháp $4, 16, 65536$ tăng gấp $2$ ở mỗi bước.
 :::
 
 Chứng minh của @prop:cum-stage-sizes cũng là một thuật toán. Nó liệt kê mã của các phần tử của $V_{n+1}$ từ mã của các phần tử của $V_n$: mỗi tập con của $V_n$ cho một mã.

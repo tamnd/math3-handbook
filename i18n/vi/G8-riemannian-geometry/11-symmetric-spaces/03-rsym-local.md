@@ -1,7 +1,7 @@
 ---
 title: "Độ cong song song"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/03-rsym-local.md
-source_hash: "63fbe777"
+source_hash: "a644701c"
 translator: agent
 reviewed_by: ""
 ---

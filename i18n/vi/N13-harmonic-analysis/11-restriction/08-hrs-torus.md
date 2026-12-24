@@ -1,7 +1,7 @@
 ---
 title: "Các điểm nguyên trên một đường tròn"
 source: content/N13-harmonic-analysis/11-restriction/08-hrs-torus.md
-source_hash: "0b9bb3ce"
+source_hash: "7c650b35"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,10 +46,10 @@ $$ \Big( \sum_{|k| = \rho} |\hat f(k)|^2 \Big)^{1/2} \le 3^{1/4} \, \lVert f \rV
 ## Những gì vẫn chưa được giải quyết
 
 ::: remark rem:hrs-conjectures (Ba phát biểu vượt ra ngoài chương này) {lean="none: open statements or statements without proof here"}
-1. *Giả thuyết hạn chế* cho mặt cầu đơn vị nói rằng $\lVert \hat f \rVert_{L^q(\sigma)} \le C \lVert f \rVert_p$ đúng nếu $p < \frac{2n}{n+1}$ và $\frac{n+1}{p'} \le \frac{n-1}{q}$. Đây là hai điều kiện của Mục 11.3. Với $n = 2$ đây là @thm:hrs-plane. Với $n \ge 3$ giả thuyết vẫn chưa được giải quyết. Theo @eq:hrs-dual-bounds trường hợp $q = 1$ nói rằng với mỗi $s > \frac{2n}{n-1}$ có một hằng số $C$ với
+1. *Giả thuyết hạn chế* cho mặt cầu đơn vị nói rằng $\lVert \hat f \rVert_{L^q(\sigma)} \le C \lVert f \rVert_p$ đúng nếu $p < \frac{2n}{n+1}$ và $\frac{n+1}{p'} \le \frac{n-1}{q}$. Đây là hai điều kiện của Mục 11.3. Với $n = 2$ đây là @thm:hrs-plane. Với $n \ge 3$, tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt. Theo @eq:hrs-dual-bounds trường hợp $q = 1$ nói rằng với mỗi $s > \frac{2n}{n-1}$ có một hằng số $C$ với
 $$ \lVert Eg \rVert_{L^s(\mathbb{R}^n)} \le C \, \lVert g \rVert_{L^\infty(\sigma)} \qquad (g \in L^\infty(\sigma)) . $$ {#eq:hrs-restriction-conjecture}
-Với $n = 3$ đây là miền $s > 3$. Mục 11.4 cho $s \ge 4$, và Guth chứng minh giả thuyết với $s > 3.25$ [@guth2016]. Một bản thảo của Wang và Wu chứng minh giả thuyết với $s > \frac{22}{7}$ [@wangwu2024].
-2. *Giả thuyết Bochner-Riesz* nói rằng $B_1^a$ bị chặn trên $L^p(\mathbb{R}^n)$, $n \ge 2$, nếu $a > \max(a(p), 0)$ và $1 \le p \le \infty$. Với $n = 2$ Carleson và Sjölin đã chứng minh giả thuyết này [@carlesonsjolin1972]. Với $n \ge 3$ nó vẫn chưa được giải quyết.
+Với $n = 3$ đây là miền $s > 3$. Mục 11.4 cho $s \ge 4$, và Guth chứng minh giả thuyết với $s > 3.25$ [@guth2016]. Một bản thảo của Wang và Wu chứng minh giả thuyết với $s > \frac{22}{7}$ [@wangwu2024]. Một bản thảo của OpenAI, đề ngày 24 tháng 9 năm 2026, tuyên bố giả thuyết với $n = 3$ trong trường hợp $q = p < \frac32$, và trường hợp này bao gồm cả miền $s > 3$ ở đây [@openai2026ag]. Định lý chính của bản này không phát biểu các cặp với $q > p$, và chương này không dùng đến nó.
+2. *Giả thuyết Bochner-Riesz* nói rằng $B_1^a$ bị chặn trên $L^p(\mathbb{R}^n)$, $n \ge 2$, nếu $a > \max(a(p), 0)$ và $1 \le p \le \infty$. Với $n = 2$ Carleson và Sjölin đã chứng minh giả thuyết này [@carlesonsjolin1972]. Với $n \ge 3$, tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 24 tháng 9 năm 2026, tuyên bố một chứng minh cho $n = 3$ [@openai2026ah], và chương này không dùng đến nó.
 3. *Phép tách rời* (decoupling) là một định lý của Bourgain và Demeter [@bourgaindemeter2015]. Cho $S$ là mặt cầu đơn vị, và cắt lân cận bán kính $\delta$ của nó thành các mảnh $\tau$ có đường kính vào khoảng $\delta^{1/2}$. Cho $\hat f$ có giá trong lân cận đó, và cho $f_\tau$ là phần của $f$ có biến đổi nằm trong $\tau$. Khi đó với $2 \le s \le \frac{2(n+1)}{n-1}$ và mọi $\varepsilon > 0$
 $$ \lVert f \rVert_s \le C_\varepsilon \, \delta^{-\varepsilon} \, \Big( \sum_\tau \lVert f_\tau \rVert_s^2 \Big)^{1/2} . $$ {#eq:hrs-decoupling}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Đẳng thức
 source: content/F2-logic/06-first-order-deduction/03-fnd-equality.md
-source_hash: "68c6c179"
+source_hash: "d6c7f5d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Cho $\mathcal{L}$ là một ngôn ngữ bậc nhất. Một **suy diễn bậc n
 ::: lean def:fnd-derivable
 :::
 
-@fig:fnd-quantifier-rules cho thấy sáu quy tắc mới. Quy nạp trên phép suy dẫn (@lem:pnd-induction-derivations) dùng được cho các suy diễn bậc nhất, với thêm một trường hợp cho mỗi quy tắc mới. Phép làm yếu (@prop:pnd-weakening) vẫn đúng với cùng chứng minh, vì một phép suy dẫn từ $\Gamma$ là một phép suy dẫn từ mỗi tập lớn hơn. Chứng minh của @prop:pnd-move-assumption chỉ dùng ${\to}\mathrm{I}$ và ${\to}\mathrm{E}$, hai quy tắc không có điều kiện nào, nên $\Gamma \cup \{\varphi\} \vdash \psi$ khi và chỉ khi $\Gamma \vdash \varphi \to \psi$. Phép cắt được suy ra: từ $\Gamma \vdash \varphi$ và $\Delta \cup \{\varphi\} \vdash \psi$ ta có $\Delta \vdash \varphi \to \psi$, và ${\to}\mathrm{E}$ cho $\Gamma \cup \Delta \vdash \psi$. Ghép phép suy dẫn của $\varphi$ vào các lá $\varphi$ cũng được, nhưng việc đó có thể phá một điều kiện phía trên các lá đó, và con đường này tránh được vấn đề. Các quy tắc dẫn xuất của Chương 3, như luật bài trung (@prop:pnd-excluded-middle), đúng cho mọi công thức bậc nhất.
+@fig:fnd-quantifier-rules cho thấy sáu quy tắc mới. Quy nạp trên phép suy dẫn (@lem:pnd-induction-derivations) dùng được cho các suy diễn bậc nhất, với thêm một trường hợp cho mỗi quy tắc mới. Phép làm yếu (@prop:pnd-weakening) vẫn đúng với cùng chứng minh, vì một phép suy dẫn từ $\Gamma$ là một phép suy dẫn từ mỗi tập lớn hơn. Chứng minh của @prop:pnd-move-assumption chỉ dùng ${\to}\mathrm{I}$ và ${\to}\mathrm{E}$, hai quy tắc không có điều kiện nào, nên $\Gamma \cup \{\varphi\} \vdash \psi$ khi và chỉ khi $\Gamma \vdash \varphi \to \psi$. Phép cắt được suy ra: từ $\Gamma \vdash \varphi$ và $\Delta \cup \{\varphi\} \vdash \psi$ ta có $\Delta \vdash \varphi \to \psi$, và ${\to}\mathrm{E}$ cho $\Gamma \cup \Delta \vdash \psi$. Ghép phép suy dẫn của $\varphi$ vào các lá $\varphi$ cũng được, nhưng việc đó có thể phá một điều kiện phía dưới các lá đó, và con đường này tránh được vấn đề. Các quy tắc dẫn xuất của Chương 3, như luật bài trung (@prop:pnd-excluded-middle), đúng cho mọi công thức bậc nhất.
 
 ::: figure fig:fnd-quantifier-rules {fig=f2-fnd-quantifier-rules width=0.95}
 Các quy tắc cho $\forall$, $\exists$ và $=$, theo cách trình bày của @fig:pnd-rule-chart, với điều kiện của mỗi quy tắc ở bên dưới nó. Hai điều kiện biến riêng được tô màu.

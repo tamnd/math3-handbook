@@ -1,0 +1,11 @@
+key: openai2026ab
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The Hilbert-Smith conjecture in every finite dimension
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Hilbert-Smith-conjecture-in-every-finite-dimension-September-23-2026/paper.pdf
+open: true
+note: Claims a proof of the Hilbert-Smith conjecture for each finite dimension. Not refereed.

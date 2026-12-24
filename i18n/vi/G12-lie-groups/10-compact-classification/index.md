@@ -1,7 +1,7 @@
 ---
 title: "Phân loại các nhóm Lie compact"
 source: content/G12-lie-groups/10-compact-classification/index.md
-source_hash: "3f38ae7f"
+source_hash: "1cdd6bd2"
 translator: agent
 reviewed_by: ""
 ---

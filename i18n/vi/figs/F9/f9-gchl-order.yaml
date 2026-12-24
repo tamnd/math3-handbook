@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-gchl-order.py in Vietnamese.
+'1. the stage': '1. tầng'
+'2. the formula': '2. công thức'
+'3. the parameters': '3. các tham số'
+alt:
+  f9-gchl-order: "Ba hình với các tiêu đề 1 tầng, 2 công thức, 3 các tham số. Trong hình thứ nhất, ba khung lồng nhau biểu diễn các tầng. Chấm x nằm trong khung thứ hai, còn chấm y chỉ nằm trong khung thứ ba. Trong hình thứ hai, x và y cùng mới ở một tầng. Các mũi tên dẫn từ x và y đến một danh sách công thức, và x ứng với một công thức đứng trước công thức của y. Trong hình thứ ba, x và y có cùng công thức, và các tham số là p, q, s cho x và p, r, q cho y. Các thành phần thứ hai được đóng khung, vì đó là các thành phần đầu tiên khác nhau."

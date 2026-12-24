@@ -1,0 +1,11 @@
+key: openai2026w
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The circulant Hadamard conjecture
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf
+open: true
+note: Claims that circulant Hadamard matrices exist only for the orders 1 and 4, and that Barker codes of length larger than 1 exist only for the lengths 2, 3, 4, 5, 7, 11 and 13. Not refereed.

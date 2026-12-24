@@ -60,7 +60,7 @@ title: Solutions
 
 ::: answer chk:cdiv-link-g6
 1. The genus is $3$. So the surface has $3$ handles, and there are $3$ independent holomorphic differentials.
-2. Here: the value $f(p)$ of a regular function lies in $k$, so one more point changes $l$ and $\dim \mathcal{R}(D)$ by at most $1$ or exactly $1$. The residue theorem also takes roots of series. In G6 the Laplace equation and the integrals over paths and surfaces need $\mathbb{C}$.
+2. Here: the value $f(p)$ of a regular function lies in $k$, so one more point changes $l$ by at most $1$ and $\dim \mathcal{R}(D)$ by exactly $1$. The residue theorem also takes roots of series. In G6 the Laplace equation and the integrals over paths and surfaces need $\mathbb{C}$.
 :::
 
 ## Exercises

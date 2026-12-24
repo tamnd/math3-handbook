@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:lgb-simple-regions
 1. At each corner the tangent turns to the right by a right angle, so each exterior angle is $-\pi/2$. The sides are straight, so the left side of @eq:lgb-turning is $4 \cdot (-\pi/2) = -2\pi$. A clockwise curve has the rotation index $-1$.
 2. The equator bounds the northern and the southern hemisphere. Each of them contains a pole, and the chart misses both poles. So neither hemisphere is the image of a region of the domain of the chart.
-3. $\theta_i = \pi - \iota_i$, so the exterior angles are $\frac{\pi}{2}$, $\frac{\pi}{2}$ and $\frac{2\pi}{3}$. Their sum is $\frac{5\pi}{3}$, and the sides must make up the remaining $\frac{\pi}{3}$ by their geodesic curvature and the curvature of the region.
+3. With the interior angles $\iota_i$ we have $\theta_i = \pi - \iota_i$, so the exterior angles are $\frac{\pi}{2}$, $\frac{\pi}{2}$ and $\frac{2\pi}{3}$. Their sum is $\frac{5\pi}{3}$, and the sides must make up the remaining $\frac{\pi}{3}$ by their geodesic curvature and the curvature of the region.
 :::
 
 ::: answer chk:lgb-theorem

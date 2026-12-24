@@ -13,12 +13,12 @@ chapters:
   - 04-hyperbolic-groups
   - 05-ends-of-groups
   - 06-bass-serre-theory
-  - 07-amenable-groups
+  - 07-amenability
   - 08-property-t
   - 09-cat-zero-spaces
   - 10-mapping-class-groups
   - 11-cube-complexes
 source: content/G17-geometric-group-theory/volume.yaml
-source_hash: "a411a3ee"
+source_hash: "9c68b19b"
 translator: agent
 reviewed_by: ""

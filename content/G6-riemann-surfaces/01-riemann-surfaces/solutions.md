@@ -149,7 +149,7 @@ title: Solutions
 :::
 
 ::: solution exr:rsurf-compute
-1. The loop $|x - 1| = 1/2$ encloses only the root $1$, since the other fifth roots of unity are at distance $2 \sin(\pi/5) > 1/2$ from it. The program returns $-y_0 = -i \sqrt{31/32}$, up to the tolerance.
+1. The loop $|x - 1| = 1/2$ encloses only the root $1$, since the other fifth roots of unity are at distance at least $2 \sin(\pi/5) > 1/2$ from it. The program returns $-y_0 = -i \sqrt{31/32}$, up to the tolerance.
 2. On $|x| \ge 2$, $y = x^{5/2} (1 - x^{-5})^{1/2}$, where the second factor has a single-valued branch, since $|x^{-5}| < 1$. Once around, $x^{5/2}$ gains the factor $e^{5 \pi i} = -1$. The program returns $-\sqrt{31}$.
 3. Each root is a simple root of $x^5 - 1$, so each small loop swaps the two values. The large loop is the product of the five small loops, five swaps, which is one swap. It is also a small loop around $\infty$, so $\infty$ is a branch point too, the one point over $x = \infty$ of Section 1.7.
 :::

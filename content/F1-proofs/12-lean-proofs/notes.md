@@ -14,7 +14,7 @@ Leonardo de Moura started Lean in 2013, and the design of Lean 4 was published i
 
 ## Where it goes
 
-Each later volume of this handbook has Lean statements for its theorems, and many of them have Lean proofs. The appendix "How to read Lean" of F1 collects the syntax that they use. The tactics of @sec:paper-to-lean are enough to read most of the short proofs. Longer proofs add tactics such as `linarith`, `positivity`, `field_simp` and `ext`, and each volume explains a new tactic where it first uses it.
+Each later volume of this handbook has Lean statements for its theorems, and many of them have Lean proofs. The Lean sections of F1 introduce the syntax that they use. The tactics of @sec:paper-to-lean are enough to read most of the short proofs. Longer proofs add tactics such as `linarith`, `positivity`, `field_simp` and `ext`, and each volume explains a new tactic where it first uses it.
 
 The methods of the first half of this chapter apply to every proof in every volume. The faults of @sec:common-faults come back in new forms. In N1, division by zero becomes division by a function that can vanish, and quantifiers in the wrong order become the difference between continuity and uniform continuity.
 

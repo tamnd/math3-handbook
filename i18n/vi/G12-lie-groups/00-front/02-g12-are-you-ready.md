@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/G12-lie-groups/00-front/02-g12-are-you-ready.md
-source_hash: "810daee0"
+source_hash: "1139397f"
 translator: agent
 reviewed_by: ""
 ---

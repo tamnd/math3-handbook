@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey của đồ thị hai phía thưa
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "daf07f69"
+source_hash: "2cad0e89"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Hình lập phương $Q_d$ là đồ thị hai phía có $n = 2^d$ đỉnh và b
 
 Với $Q_3$, cận là $3 \cdot 2^9 = 1536$, và với $Q_4$ nó là $4 \cdot 2^{11} = 8192$. Bổ đề cơ bản cho $r(Q_d) \le 2^{3d}$ với $t = 3d/2$ đỉnh ngẫu nhiên [@foxsudakov2011, Theorem 3.4], và đó là @exr:drch-cube-basic.
 
-Số đỉnh của $Q_d$ là $2^d$, nên $r(Q_d) \ge 2^d$. Burr và Erdős phỏng đoán rằng $r(Q_d) \le c \, 2^d$ với một hằng số $c$, và điều này vẫn còn mở. Hệ quả cho $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, nên số mũ khoảng gấp đôi số mũ trong giả thuyết.
+Số đỉnh của $Q_d$ là $2^d$, nên $r(Q_d) \ge 2^d$. Burr và Erdős phỏng đoán rằng $r(Q_d) \le c \, 2^d$ với một hằng số $c$. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một chứng minh [@openai2026z]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Hệ quả cho $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, nên số mũ khoảng gấp đôi số mũ trong giả thuyết.
 
 ::: check chk:drch-ramsey
 1. Vì sao $r(H) \ge \lvert V(H) \rvert$ đúng với mọi đồ thị $H$?

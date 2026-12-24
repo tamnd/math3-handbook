@@ -1,0 +1,4 @@
+# The labels of figs/P8/p8-gnc-deviation.py in Vietnamese.
+'(b)~$m = 2{,}000$': '(b)~$m = 2000$'
+alt:
+  p8-gnc-deviation: "Hai hình, mỗi hình có bốn đường hình sóng theo góc từ 0 đến 2 pi. Mọi đường hình sóng đều bằng 0 tại các bội của pi/2. Độ cao của các đường này khác nhau, nhưng với 2000 hàng không lớn hơn so với 20 hàng."

@@ -58,7 +58,7 @@ Over a field of characteristic $p$ the scheme $\mu_p = \operatorname{Spec} k[x]/
 Let $k$ be a field of characteristic $0$ and $G$ a group scheme that is locally of finite type over $k$. Then $G$ is smooth over $k$.
 :::
 
-For a proof see [@stacksproject2026, Tag 047N]. The idea is that the translations move $e$ to every other point, so the sheaf of differentials is free, and in characteristic $0$ a free sheaf of differentials gives smoothness. So a system of polynomial equations over $\mathbb{Q}$ whose solutions form a group in every $\mathbb{Q}$-algebra defines a smooth scheme. No derivative has to be computed.
+For a proof see [@stacksproject2026, Tag 047N]. The idea is that after a base change to an algebraic closure of $k$ the translations move $e$ to every other closed point, so the sheaf of differentials is free, and in characteristic $0$ a free sheaf of differentials gives smoothness. So a system of polynomial equations over $\mathbb{Q}$ whose solutions form a group in every $\mathbb{Q}$-algebra defines a smooth scheme. No derivative has to be computed.
 
 The tangent space $T_eG$ of a group scheme over $k$ is a vector space, and by @ex:fop-tangent-groups it consists of all matrices for $\operatorname{GL}_n$. The commutator of matrices comes from the group too, and it makes $T_eG$ a Lie algebra (A9).
 

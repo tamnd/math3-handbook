@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dcfr-markov-tree.py in Vietnamese.
+alt:
+  t8-dcfr-markov-tree: "Một cây nhị phân mọc sang phải từ (1, 2, 5). Các tầng tiếp theo là (1, 5, 13) và (2, 5, 29), rồi (1, 13, 34), (5, 13, 194), (2, 29, 169), (5, 29, 433), rồi tám và sau đó mười sáu bộ ba. Đường biên phía trên có các phần tử lớn nhất 5, 13, 34, 89, 233."

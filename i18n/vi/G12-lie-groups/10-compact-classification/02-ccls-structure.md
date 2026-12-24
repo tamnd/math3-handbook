@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc của các nhóm compact liên thông"
 source: content/G12-lie-groups/10-compact-classification/02-ccls-structure.md
-source_hash: "fcec9e8c"
+source_hash: "5842ab82"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Cho $G$ là một nhóm Lie compact liên thông mà đại số Lie của nó c
 :::
 
 ::: proof
-Cận trong @lem:ccls-center-bound đúng với mỗi nhóm có đại số $\mathfrak{g}$. Nếu $\pi_1(G)$ vô hạn thì sẽ có các nhóm như vậy với tâm lớn tùy ý.
+Cận trong @lem:ccls-center-bound đúng với mỗi nhóm compact liên thông có đại số $\mathfrak{g}$. Nếu $\pi_1(G)$ vô hạn thì sẽ có các nhóm như vậy với tâm lớn tùy ý.
 
 Cho $\Gamma \subseteq \widetilde G$ là hạt nhân của phép phủ $\widetilde G \to G$. Nó là một nhóm con rời rạc nằm trong tâm và đẳng cấu với $\pi_1(G)$ (@thm:lcor-universal-cover-group). Theo @lem:ccls-pi1-generated, nhóm abel $\Gamma$ là hữu hạn sinh. Vậy nó là một tổng hữu hạn các nhóm cyclic (@thm:snf-structure). Giả sử $\Gamma$ vô hạn. Khi đó một trong các nhóm cyclic là $\mathbb{Z}$, nên với mỗi $m \ge 1$ có một nhóm con $\Gamma_m \subseteq \Gamma$ có chỉ số $m$. Nhóm $G_m = \widetilde G/\Gamma_m$ là một nhóm Lie liên thông có đại số Lie $\mathfrak{g}$, và $G_m \to G$ là một phép phủ có $m$ lá. Một không gian có một ánh xạ phủ với hữu hạn lá đến một không gian compact thì compact. Vậy $G_m$ compact, và tâm của nó chứa $\Gamma/\Gamma_m$ gồm $m$ phần tử.
 
@@ -71,7 +71,7 @@ $$ G \cong (A \times \widetilde S)/\Gamma . $$ {#eq:ccls-structure}
 
 *Phần 2.* Đồng cấu $p$ tồn tại theo @thm:lcor-integrate. Vì $A$ nằm trong tâm, $m$ là một đồng cấu. Đạo hàm của nó là ánh xạ $(Z, X) \mapsto Z + X$ từ $\mathfrak{z} \oplus \mathfrak{s}$ đến $\mathfrak{g}$, và ánh xạ này là song ánh. Theo @lem:lcor-covering-hom, $m$ là toàn ánh và là một ánh xạ phủ với hạt nhân rời rạc nằm trong tâm. Một nhóm con đóng rời rạc của nhóm compact $A \times \widetilde S$ là hữu hạn.
 
-*Phần 3.* Đặt $K = p(\widetilde S)$. Nhóm con này compact, nên nó đóng, và đại số Lie của nó là $\mathfrak{s}$. Theo phần 2, ta có $G = AK$ với $A$ nằm trong tâm, nên $[G, G] = [K, K] \subseteq K$. Với bao hàm thức còn lại, ta chứng minh rằng $K$ được sinh bởi các hoán tử. Các ảnh $\varphi_\alpha(SU(2))$ với $\alpha \in \Phi$ (@thm:mtor-su2-root) nằm trong $K$. Các đại số Lie của chúng sinh ra không gian $\mathfrak{s}$, vì các đối nghiệm sinh ra $\mathfrak{t}_{\mathfrak{s}}$ trên $i\mathbb{R}$, và các không gian nghiệm cho phần còn lại. Cho $X_1, \dots, X_d$ là một cơ sở của $\mathfrak{s}$ lấy từ các đại số này. Ánh xạ $(t_1, \dots, t_d) \mapsto \exp(t_1X_1) \cdots \exp(t_dX_d)$ có đạo hàm song ánh tại $0$, nên ảnh của nó chứa một lân cận của $e$ trong $K$. Vì $K$ liên thông, các nhóm con $\varphi_\alpha(SU(2))$ sinh ra $K$. Mỗi phần tử của $SU(2)$ liên hợp với một $d(2t)$ nào đó. Với ma trận $J$ của @eq:mtor-j, ta có $Jd(t)^{-1}J^{-1} = d(t)$, nên $d(2t) = d(t)Jd(t)^{-1}J^{-1}$ là một hoán tử. Vậy $K \subseteq [G, G]$.
+*Phần 3.* Đặt $K = p(\widetilde S)$. Nhóm con này compact, nên nó đóng, và đại số Lie của nó là $\mathfrak{s}$. Theo phần 2, ta có $G = AK$ với $A$ nằm trong tâm, nên $[G, G] = [K, K] \subseteq K$. Với bao hàm thức còn lại, ta chứng minh rằng $K$ được sinh bởi các hoán tử. Các ảnh $\varphi_\alpha(SU(2))$ với $\alpha \in \Phi$ (@thm:mtor-su2-root) nằm trong $K$. Các đại số Lie của chúng sinh ra không gian $\mathfrak{s}$, vì các phần tử $i\alpha^\vee$ sinh ra $\mathfrak{t}_{\mathfrak{s}}$ trên $\mathbb{R}$, và các không gian nghiệm cho phần còn lại. Cho $X_1, \dots, X_d$ là một cơ sở của $\mathfrak{s}$ lấy từ các đại số này. Ánh xạ $(t_1, \dots, t_d) \mapsto \exp(t_1X_1) \cdots \exp(t_dX_d)$ có đạo hàm song ánh tại $0$, nên ảnh của nó chứa một lân cận của $e$ trong $K$. Vì $K$ liên thông, các nhóm con $\varphi_\alpha(SU(2))$ sinh ra $K$. Mỗi phần tử của $SU(2)$ liên hợp với một $d(2t)$ nào đó. Với ma trận $J$ của @eq:mtor-j, ta có $Jd(t)^{-1}J^{-1} = d(t)$, nên $d(2t) = d(t)Jd(t)^{-1}J^{-1}$ là một hoán tử. Vậy $K \subseteq [G, G]$.
 :::
 
 ::: corollary cor:ccls-semisimple (Các nhóm compact nửa đơn) {lean="none: chứng minh cần định lý Weyl về phép phủ phổ dụng, mà thư viện này chưa phát biểu"}
@@ -89,7 +89,7 @@ Với $G = U(n)$, ta có $\mathfrak{z} = i\mathbb{R}I$ và $\mathfrak{s} = \math
 :::
 
 ::: figure fig:ccls-structure {fig=g12-ccls-structure width=1.0}
-Các đối đặc trưng trong mặt phẳng $i\mathfrak{t}$ của $U(2)$. Bên trái: nhóm phủ phổ dụng $\mathbb{R} \times SU(2)$ chỉ có các bội nguyên của đối nghiệm $(1, -1)$, tức là các điểm tô đặc. Ở giữa: $U(1) \times SU(2)$. Bên phải: $U(2)$, với mọi điểm của $\mathbb{Z}^2$. Càng nhiều điểm thì nhóm phủ càng nhỏ.
+Các đối đặc trưng trong mặt phẳng $i\mathfrak{t}$ của $U(2)$. Bên trái: nhóm phủ phổ dụng $\mathbb{R} \times SU(2)$ chỉ có các bội nguyên của đối nghiệm $(1, -1)$, tức là các điểm tô đặc. Ở giữa: $U(1) \times SU(2)$. Bên phải: $U(2)$, với mọi điểm của $\mathbb{Z}^2$. Càng nhiều điểm thì nhóm càng nhỏ.
 :::
 
 ::: check chk:ccls-structure
