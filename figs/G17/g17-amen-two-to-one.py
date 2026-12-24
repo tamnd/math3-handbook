@@ -23,8 +23,9 @@ assert len(KIDS[""]) == 4 and all(len(k) == 3 for w, k in KIDS.items() if w)
 # two arrows for each vertex: the first two of its longer words that do not go on in the old direction, if there are two
 THICK = {y for w, k in KIDS.items() for y in sorted(k, key=lambda y: y[-1:] == w[-1:])[:2]}
 assert all(sum(y in THICK for y in k) == 2 for k in KIDS.values())
-ALT = ("A tree with four edges at each point. All edges are arrows towards the middle. At each point two of the arrows "
-       "that come from outside are thick, and the others are thin and grey.")
+ALT = ("A tree with four edges at each point. The edges are arrows towards the middle, and the short edges at the "
+       "rim are drawn without a head. At each point two of the arrows that come from outside are thick, and the "
+       "others are thin and grey.")
 
 
 @figure("g17-amen-two-to-one", size=(WIDE, 3.3), alt=ALT)
