@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure g17-kazh-gaps from figs/G17/g17-kazh-gaps.py, function gaps; fig:kazh-gaps -->
-<metadata id="m3-figure">{"name": "g17-kazh-gaps", "source": "figs/G17/g17-kazh-gaps.py", "function": "gaps", "labels": ["fig:kazh-gaps"], "sha256": "14d3ae6a2c429078336414226cbb4bf21f4fde27e330aff18bbd9c407a75c6be", "alt": "A diagram with the number of the vertices from 10 to the 2 to 10 to the 7 and the gap from 10 to the minus 13 to 1. Four filled dots for p = 2, 3, 5 and 7 lie near the top, a little above a dashed horizontal line. Four circles for the cycles lie on a straight line that falls from the upper left to the lower right corner."}</metadata>
+<metadata id="m3-figure">{"name": "g17-kazh-gaps", "source": "figs/G17/g17-kazh-gaps.py", "function": "gaps", "labels": ["fig:kazh-gaps"], "sha256": "cd202193fb65d464bef2a139a38f4200db1c180a7cf323b07f9d9338668a0d31", "alt": "A diagram with the number of the vertices from 10 squared to 10 to the power 7 and the gap from 10 to the minus 13 to 1. Four filled dots for p = 2, 3, 5 and 7 lie near the top, a little above a dashed horizontal line. Four circles for the cycles lie on a straight line that falls from the upper left to the lower right corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
