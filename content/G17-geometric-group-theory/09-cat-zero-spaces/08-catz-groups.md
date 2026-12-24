@@ -8,7 +8,7 @@ A group $G$ is a **CAT(0) group** if it acts geometrically on some CAT(0) space.
 
 By @lem:catz-proper and @thm:qiso-svarc-milnor such a group is finitely generated. It has only finitely many conjugacy classes of finite subgroups (@cor:catz-finite-subgroups), and for a subgroup $\mathbb{Z}^n$ the space contains a flat $E^n$ (@cor:catz-flat-planes). If $G$ acts geometrically on $X$ and $H$ on $Y$, then $G \times H$ acts geometrically on $X \times Y$. So $G \times H$ is a CAT(0) group too, and so is each subgroup of finite index in $G$.
 
-The property is not a quasi-isometry invariant. The fundamental group of the unit tangent bundle of a closed surface of genus $g \geq 2$ is quasi-isometric to $\pi_1(M_g) \times \mathbb{Z}$, which is a CAT(0) group. But it is not one itself [@bridsonhaefliger1999, Section III.$\Gamma$.4]. Is each hyperbolic group a CAT(0) group? This was an open question for a long time. A preprint of 2026 answers it with no [@openai2026f]. We have not checked the proof.
+The property is not a quasi-isometry invariant. The fundamental group of the unit tangent bundle of a closed surface of genus $g \geq 2$ is quasi-isometric to $\pi_1(M_g) \times \mathbb{Z}$, which is a CAT(0) group. But it is not one itself [@bridsonhaefliger1999, Section III.$\Gamma$.4]. Is each hyperbolic group a CAT(0) group? This question has been open for a long time. A preprint of OpenAI from September 2026 claims that the answer is no [@openai2026f]. It is not refereed, and we have not checked the proof.
 
 ## Obstacles
 

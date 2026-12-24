@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fpos-opening.py in Vietnamese.
+alt:
+  f9-fpos-opening: "Năm hàng, mỗi hàng có tám ô cho các vị trí từ 0 đến 7. Bên trái mỗi hàng là một yêu cầu: b khác tập rỗng, khác omega, khác tập các số chẵn, khác tập các số nguyên tố, khác tập các số chính phương. Hàng thứ nhất có 1 trong ô 0. Hàng thứ hai thêm 0 vào ô 1, hàng thứ ba thêm 0 vào ô 2. Hai hàng cuối không thêm gì. Một vòng tròn đánh dấu ô mà tại đó b và tập của hàng khác nhau: các ô 0, 1, 2, 0 và 1."

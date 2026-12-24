@@ -4714,6 +4714,11 @@ Words of the running text:
 | node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
 | normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
 | club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
+| open dense set of conditions; predense set; dense below $p$ | tập điều kiện mở trù mật; tập tiền trù mật; trù mật dưới $p$ |
+| incompatible conditions; stronger (condition); equal in strength; atomless | các điều kiện không tương thích; mạnh hơn; mạnh như nhau; không có nguyên tử |
+| to meet (a dense set); downward closure; greatest common extension | gặp; bao đóng xuống dưới; mở rộng chung lớn nhất |
+| complete embedding; reduction; separative quotient; join; meet | phép nhúng đầy đủ; thu gọn; thương phân tách; cận trên nhỏ nhất; cận dưới lớn nhất |
+| piece (of a set to be built); demand; to collapse a cardinal | mẩu; yêu cầu; làm sụp bản số |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 

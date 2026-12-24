@@ -12451,3 +12451,60 @@
   home: G9/09-h-cobordism-theorem/07-hcob-spheres
   prerequisites: [homotopy-sphere]
   mathlib: none
+- id: exotic-sphere
+  term:
+    en: exotic sphere
+    vi: mặt cầu lạ
+  forms:
+    en: [exotic spheres]
+    vi: [các mặt cầu lạ]
+  home: G9/10-exotic-spheres/01-exot-opening
+  prerequisites: [homotopy-sphere]
+  mathlib: none
+- id: milnor-sphere-bundle
+  term:
+    en: Milnor's sphere bundle
+    vi: phân thớ mặt cầu của Milnor
+  forms:
+    en: [Milnor's sphere bundles]
+    vi: [các phân thớ mặt cầu của Milnor]
+  home: G9/10-exotic-spheres/02-exot-bundles
+  prerequisites: [exotic-sphere, unit-quaternion-group]
+  mathlib: none
+- id: milnor-invariant-mod-7
+  term:
+    en: Milnor's invariant
+    vi: bất biến Milnor
+  home: G9/10-exotic-spheres/04-exot-invariant
+  prerequisites: [milnor-sphere-bundle]
+  mathlib: none
+- id: plumbing-of-disc-bundles
+  term:
+    en: plumbing
+    vi: phép dán ống
+  forms:
+    en: [plumbings, plumb, plumbed]
+    vi: [các phép dán ống, dán ống, được dán ống]
+  home: G9/10-exotic-spheres/05-exot-plumbing
+  prerequisites: [euler-number-of-bundle]
+  mathlib: none
+- id: group-of-homotopy-spheres
+  term:
+    en: group of homotopy spheres
+    vi: nhóm các mặt cầu đồng luân
+  forms:
+    en: [groups of homotopy spheres]
+    vi: [nhóm mặt cầu đồng luân]
+  home: G9/10-exotic-spheres/06-exot-group
+  prerequisites: [homotopy-sphere, h-cobordism]
+  mathlib: none
+- id: twisted-sphere
+  term:
+    en: twisted sphere
+    vi: mặt cầu xoắn
+  forms:
+    en: [twisted spheres]
+    vi: [các mặt cầu xoắn]
+  home: G9/10-exotic-spheres/06-exot-group
+  prerequisites: [homotopy-sphere]
+  mathlib: none
