@@ -1,0 +1,25 @@
+code: P6
+title: Giải tích ngẫu nhiên
+slug: stochastic-calculus
+level: graduate
+year: 5
+budget: 450
+prerequisites: [P4, N7]
+lean_lib: P6
+chapters:
+  - 01-quadratic-variation
+  - 02-ito-integral
+  - 03-ito-formula
+  - 04-levy-bdg
+  - 05-strong-solutions
+  - 06-weak-solutions
+  - 07-girsanov
+  - 08-martingale-representation
+  - 09-local-time
+  - 10-stochastic-control
+  - 11-black-scholes
+  - 12-feynman-kac
+source: content/P6-stochastic-calculus/volume.yaml
+source_hash: "7c65c66a"
+translator: agent
+reviewed_by: ""
