@@ -2,4 +2,4 @@ title: The polynomial method and the cap set problem
 budget: 36
 concepts: [combinatorial-nullstellensatz, cap-set, slice-rank, croot-lev-pach-lemma]
 figures: [d7-capm-opening, d7-capm-nullstellensatz, d7-capm-cube, d7-capm-regular, d7-capm-slice-rank, d7-capm-monomials, d7-capm-distribution, d7-capm-growth, d7-capm-rates]
-sources: [alon1999, alonfriedland1984, alonfuredi1993, meshulam1995, batemankatz2012, davismaclagan2003, edelferret2002, edel2004, potechin2008, crootlevpach2017, ellenberggijswijt2017, tao2016slice, naslundsawin2017, kleinberg2018, pebody2018, tyrrell2023, romeraparedes2024, zhai2025, hametnertyrrell2026, olson1969, alon2000, cliftonhuang2020, zhao2023, jukna2011, mathlib2026]
+sources: [alon1999, alonfriedland1984, alonfuredi1993, meshulam1995, batemankatz2012, davismaclagan2003, edelferret2002, edel2004, potechin2008, crootlevpach2017, ellenberggijswijt2017, tao2016slice, naslundsawin2017, kleinberg2018, pebody2018, tyrrell2023, romeraparedes2024, zhai2025, hametnertyrrell2026, lu2026, chevalley1935, dahmen2019, olson1969, alon2000, cliftonhuang2020, zhao2023, jukna2011, mathlib2026]

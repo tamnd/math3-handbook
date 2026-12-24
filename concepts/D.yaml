@@ -5996,13 +5996,13 @@
     en: [cap sets]
     vi: [các tập mũ]
   home: D7/09-polynomial-method/01-capm-opening
-  prerequisites: [prime-field]
+  prerequisites: [field]
 - id: combinatorial-nullstellensatz
   term:
     en: Combinatorial Nullstellensatz
     vi: Nullstellensatz tổ hợp
   home: D7/09-polynomial-method/02-capm-nullstellensatz
-  prerequisites: [prime-field]
+  prerequisites: [field]
 - id: slice-rank
   term:
     en: slice rank

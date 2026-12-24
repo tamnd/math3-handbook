@@ -23,9 +23,9 @@ assert list(BOUND.values()) == [3, 9, 30, 45, 153, 504, 822, 2781, 9183, 15579]
 assert [n for n in BOUND if BOUND[n] < 3**n] == list(range(4, 11))
 assert all(2**n <= v <= min(BOUND[n], 3**n) for n, v in KNOWN.items())
 
-ALT = ("Four rows of points over n from 1 to 10 on a logarithmic scale. The top row is the straight line of 3 to the n. The bound "
-       "3M(n) goes up in uneven steps and falls below the line from 4 on. The known sizes 2, 4, 9, 20, 45, 112 stand a little "
-       "above the straight line of 2 to the n.")
+ALT = ("Two straight lines and two rows of points over n from 1 to 10 on a logarithmic scale. The upper line is 3 to "
+       "the n. The bound 3M(n) goes up in uneven steps and falls below the line from 4 on. The known sizes 2, 4, 9, "
+       "20, 45, 112 start on the straight line of 2 to the n and are above it from n equal to 3 on.")
 
 
 @figure("d7-capm-growth", size=(FULL, 2.8), aspect="auto", alt=ALT)

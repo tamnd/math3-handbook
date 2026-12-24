@@ -27,6 +27,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need linear algebra over the [[prime-field|field]] $\mathbb{F}_p$ of the whole numbers modulo a prime $p$: subspaces, dimension, and [[rank-of-matrix|rank]]. You also need polynomials in several variables. @sec:capm-sunflowers uses the definition of a [[sunflower]] (@def:kkc-sunflower) and closes a gap that @sec:sunf-cube left open. Nothing from Chapter 8 is needed, although both chapters turn combinatorics into linear algebra.
+You need linear algebra over the [[field]] $\mathbb{F}_p$ of the whole numbers modulo a prime $p$ (@sec:other-fields): subspaces, dimension, and [[rank-of-matrix|rank]]. You also need polynomials in several variables. @sec:capm-sunflowers uses the definition of a [[sunflower]] (@def:kkc-sunflower) and closes a gap that @sec:sunf-cube left open. Nothing from Chapter 8 is needed, although both chapters turn combinatorics into linear algebra.
 
 The letter $p$ is a prime, and $F$ is a field. The letter $n$ is the dimension of the space $\mathbb{F}_p^n$, or the size of the ground set $[n]$. The function $\log$ is the natural logarithm.

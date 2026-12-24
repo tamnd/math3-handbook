@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.4pt" height="192.94pt" viewBox="0 0 376.4 192.94">
 <!-- figure d7-capm-growth from figs/D7/d7-capm-growth.py, function draw; fig:capm-growth -->
-<metadata id="m3-figure">{"name": "d7-capm-growth", "source": "figs/D7/d7-capm-growth.py", "function": "draw", "labels": ["fig:capm-growth"], "sha256": "c5de0298fce640d53bad93552520027d14b1c11c5cff72d3c491d9349481b8f7", "alt": "Four rows of points over n from 1 to 10 on a logarithmic scale. The top row is the straight line of 3 to the n. The bound 3M(n) goes up in uneven steps and falls below the line from 4 on. The known sizes 2, 4, 9, 20, 45, 112 stand a little above the straight line of 2 to the n."}</metadata>
+<metadata id="m3-figure">{"name": "d7-capm-growth", "source": "figs/D7/d7-capm-growth.py", "function": "draw", "labels": ["fig:capm-growth"], "sha256": "cb165e322853a83ae82ba607c844fe69f7e41c5d6a16a79e76379de3ea778ff9", "alt": "Two straight lines and two rows of points over n from 1 to 10 on a logarithmic scale. The upper line is 3 to the n. The bound 3M(n) goes up in uneven steps and falls below the line from 4 on. The known sizes 2, 4, 9, 20, 45, 112 start on the straight line of 2 to the n and are above it from n equal to 3 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

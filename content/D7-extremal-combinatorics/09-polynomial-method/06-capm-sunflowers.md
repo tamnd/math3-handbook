@@ -42,7 +42,7 @@ On all subsets of $[n]$ the function $T$ is not diagonal. Take $X = Y = \emptyse
 :::
 
 ::: example ex:capm-cube-numbers (From which $n$ on is the bound better than $2^n$?)
-For $n = 10$ the bound is $3 \cdot 11 \cdot (1 + 10 + 45 + 120) = 5808$, more than $2^{10} = 1024$. For $n = 60$ it is still $1.23 \cdot 2^{60}$. The first $n$ for which it is smaller than $2^n$ is $n = 56$. It is also smaller for $n = 59$, $61$, $62$ and for all $n \ge 64$. The program checks this for $n \le 110$. For $n \ge 102$ it follows from the closed form: $3(n+1) \big( \frac{3}{2^{5/3}} \big)^n < 1$ holds for $n = 102$, and the left side decreases from there on. For $n = 100$ the bound is $0.132 \cdot 2^{100}$, and for $n = 200$ it is less than $0.0006 \cdot 2^{200}$.
+For $n = 10$ the bound is $3 \cdot 11 \cdot (1 + 10 + 45 + 120) = 5808$, more than $2^{10} = 1024$. For $n = 60$ it is still $1.23 \cdot 2^{60}$. The first $n$ for which it is smaller than $2^n$ is $n = 56$. It is also smaller for $n = 59$, $61$, $62$ and for all $n \ge 64$. The program checks for $n \le 110$ that $n = 63$ is the last exception. For $n \ge 102$ it follows from the closed form: $3(n+1) \big( \frac{3}{2^{5/3}} \big)^n < 1$ holds for $n = 102$, and the left side decreases from there on. For $n = 100$ the bound is $0.132 \cdot 2^{100}$, and for $n = 200$ it is less than $0.0006 \cdot 2^{200}$.
 
 The bound of @cor:sunf-cube-log for $r = 3$ says nothing for $n \le 16128$. From below we have the families with about $1.442^n$ members of @ex:sunf-cube-lower. So there is a wide gap for three petals too.
 :::

@@ -33,7 +33,7 @@ So each cap in any dimension gives a lower bound for $\gamma$: its rate. The exa
 | $c(n)$ | 2 | 4 | 9 | 20 | 45 | 112 |
 | rate $c(n)^{1/n}$ | 2 | 2 | 2.0801 | 2.1147 | 2.1411 | 2.1955 |
 
-We prove the values for $n \le 4$ in this chapter (@ex:capm-plane, @prop:capm-small-caps, @exr:capm-dimension-four). The value 45 is due to Y. Edel, S. Ferret, I. Landjev and L. Storme [@edelferret2002], and 112 to A. Potechin [@potechin2008]. We do not prove that they are the largest sizes. Products of smaller caps give only $2 \cdot 20 = 40$ points in dimension 5 and $9 \cdot 9 = 81$ in dimension 6.
+We prove the values for $n \le 4$ in this chapter (@ex:capm-plane, @prop:capm-small-caps, @exr:capm-dimension-four). The value 45 is due to Y. Edel, S. Ferret, I. Landjev and L. Storme [@edelferret2002], and 112 to A. Potechin [@potechin2008]. We do not prove that they are the largest sizes. Products of smaller caps give only $2 \cdot 20 = 40$ points in dimension 5 and $2 \cdot 45 = 90$ in dimension 6.
 
 ## A cap with 112 points
 
@@ -42,7 +42,7 @@ The next construction uses the *support* of a point $x$, the set of all $i$ with
 ::: example ex:capm-dimension-six (112 points in dimension 6)
 Let $\mathcal{B}$ be the family of the ten triples
 $$ 123, \; 124, \; 135, \; 146, \; 156, \; 236, \; 245, \; 256, \; 345, \; 346 $$
-in $[6]$. It is the largest family of triples in $[6]$ without a sunflower with three petals, from @exr:sunf-six-points. A look at the list shows two facts. Every two triples meet. And each of the 15 sets of four points contains exactly two of the triples.
+in $[6]$. It is a largest family of triples in $[6]$ without a sunflower with three petals, from @exr:sunf-six-points. A look at the list shows two facts. Every two triples meet. And each of the 15 sets of four points contains exactly two of the triples.
 
 Let $A_1 \subseteq \mathbb{F}_3^6$ consist of all points whose support is a triple of $\mathcal{B}$, and of all points of weight 6 with an even number of coordinates equal to 1. These are $10 \cdot 2^3 + 2^5 = 112$ points. We show that $A_1$ is a cap. Let $x, y, z \in A_1$ with $x + y + z = 0$. In each coordinate the three values are equal, or they are $0, 1, 2$ in some order. So no coordinate has exactly one nonzero value.
 

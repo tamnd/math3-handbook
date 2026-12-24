@@ -34,7 +34,7 @@ $$ \big( 1 - (x_i - 2y_i + z_i)^{p-1} \big) \big( 1 - (y_i - 2z_i + w_i)^{p-1} \
 so the total degree is $2(p-1)n$. In four groups we have one of degree at most $\frac{(p-1)n}{2}$. But this is the mean degree of the monomials with exponents at most $p - 1$. By the symmetry $\alpha_i \mapsto p - 1 - \alpha_i$ at least half of all $p^n$ monomials have at most this degree. The bound is then at least $4 \cdot \frac{p^n}{2}$, which is more than the number of all points. It is the same problem as for sunflowers with four petals in @sec:capm-sunflowers.
 
 ::: pitfall pit:capm-method-and-truth (A limit of a method is not a lower bound)
-@rem:capm-sharp does not say that there are caps with $2.75^n$ points. It says that one kind of proof cannot give a smaller base. The known caps are much smaller, and the true limit $\gamma$ may be near $2.22$, near $2.7551$ or between them.
+@rem:capm-sharp does not say that there are caps with $2.75^n$ points. It says that one kind of proof cannot give a smaller base. The known caps are much smaller, and the true limit $\gamma$ may be near $2.23$, near $2.7551$ or between them.
 :::
 
 ## The state of the question
@@ -42,10 +42,10 @@ so the total degree is $2(p-1)n$. In four groups we have one of degree at most $
 @fig:capm-rates shows the bounds for $\gamma$ over the years. For a long time the upper bounds came from Fourier analysis. R. Meshulam proved in 1995 that $c(n) \le \frac{C \cdot 3^n}{n}$ with an absolute constant $C$ [@meshulam1995]. M. Bateman and N. Katz improved this in 2012 to $\frac{C \cdot 3^n}{n^{1 + \varepsilon}}$ with some fixed $\varepsilon > 0$ [@batemankatz2012]. Both bounds have the rate 3 in the limit, so they do not show $\gamma < 3$.
 
 ::: figure fig:capm-rates {fig=d7-capm-rates width=1}
-Bounds for the limit $\gamma$ of the rates, by the year of the journal article. (a) The upper bound falls from $3$ to $2.7552$ in 2017. The gray area lies between the two bounds. (b) The lower bounds $2.2173$ of 2004, $2.2180$ of 2023 and $2.2202$ of 2024 on a finer scale. The hollow point is the claim $2.2203$ of a preprint of 2025.
+Bounds for the limit $\gamma$ of the rates, by the year of the journal article. (a) The upper bound falls from $3$ to $2.7552$ in 2017. The gray area lies between the two bounds. (b) The lower bounds $2.2173$ of 2004, $2.2180$ of 2023 and $2.2202$ of 2024 on a finer scale. The hollow point is the claim $2.2203$ of a preprint of 2025. The claim $2.2304$ of 2026 is above the scale of (b).
 :::
 
-At the time of writing, the best lower bound in a refereed article is $2.2202$ [@romeraparedes2024]. A preprint by Y. Zhai and others of August 11, 2025 claims $2.2203$ [@zhai2025], again by a search with a language model. A preprint by P. Hametner and F. Tyrrell of June 10, 2026 claims that the rate of a single cap is never equal to $\gamma$, because some cap in a higher dimension always has a better rate [@hametnertyrrell2026]. Applied to the best known construction, this gives a little more than the claim of 2025. Both preprints are not refereed at the time of writing, and we use neither of them. The true value of $\gamma$ between $2.2202$ and $2.7552$ is not known.
+At the time of writing, the best lower bound in a refereed article is $2.2202$ [@romeraparedes2024]. A preprint by Y. Zhai and others of August 11, 2025 claims $2.2203$ [@zhai2025], again by a search with a language model. A preprint by P. Hametner and F. Tyrrell of June 10, 2026 claims that the rate of a single cap is never equal to $\gamma$ [@hametnertyrrell2026]. The reason is that some cap in a higher dimension always has a better rate. A preprint by Z. Lu of November 23, 2026 claims more, and its second version of December 16, 2026 gives $\gamma > 2.230431461$ [@lu2026]. These three preprints are not refereed at the time of writing, and we use none of them. The true value of $\gamma$ between $2.2202$ and $2.7552$ is not known.
 
 For subsets of $\{1, \dots, N\}$ without three terms in progression the situation is different. The analog of a bound $N^{1 - \delta}$ is false there, because of the sets of Behrend (@eq:rmvl-behrend). D8 Additive Combinatorics treats this question. In D23 polynomials of low degree appear again, for points and lines in the plane and in space.
 

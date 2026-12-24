@@ -32,8 +32,9 @@ SUB = min(GOOD, key=lambda s: (len(s), s))
 LEFT = [v for v in range(N) if degrees(SUB)[v] == 0]
 print("regular edge sets:", len(GOOD), "chosen:", SUB, "without:", LEFT)
 
-ALT = ("Seven points on a circle, named 0 to 6. Each is joined to the next two on both sides, and there is one more edge from 0 "
-       "to 3. Some edges are thick. They join six of the points, and each of the six points lies on exactly three thick edges.")
+ALT = ("Seven points on a circle, named 0 to 6. Each is joined to the next two on both sides, and there is one more "
+       "edge from 0 to 3. Six edges are thick. They join each two of the points 0, 1, 2 and 3, so each of these four "
+       "points lies on exactly three thick edges. The points 4, 5 and 6 are hollow.")
 
 
 @figure("d7-capm-regular", size=(FULL, 2.6), aspect="equal", alt=ALT)

@@ -130,7 +130,7 @@ The set $\{0, 1\} \subseteq \mathbb{F}_3$ is a complete cap, since $\mathbb{F}_3
 
 ::: solution exr:capm-matrix-rank
 1. Let $M$ have rank $r$, and let $g_1, \dots, g_r$ be a basis of the space of its rows, as functions on $B$. Each row is a combination of them, so $M(x, y) = \sum_i u_i(x) \, g_i(y)$ with coefficients $u_i(x)$. Conversely, let $M(x, y) = \sum_{i=1}^{r} u_i(x) \, g_i(y)$. Then each row lies in the span of $g_1, \dots, g_r$, so the rank is at most $r$.
-2. It is 1 if $M \ne 0$, and 0 if $M = 0$. Indeed $T(x, y, z) = 1 \cdot M(x, y)$ is one slice of the third form, with the constant function 1 of $z$. The rank of $M$ does not matter. This is why the proof of @lem:capm-diagonal takes a sum over one variable and does not fix it.
+2. It is 1 if $M \ne 0$, and 0 if $M = 0$. Indeed $T(x, y, z) = 1 \cdot M(x, y)$ is one slice of the third form, with the constant function 1 of $z$. The rank of $M$ does not matter.
 :::
 
 ::: solution exr:capm-diagonal-k

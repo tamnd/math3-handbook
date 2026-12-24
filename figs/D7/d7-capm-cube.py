@@ -26,9 +26,10 @@ for a in product(range(-12, 13), repeat=3):
     SIDES.add(frozenset(v for v in V if on(v, (a, 6))))
 assert not any(len(s | t) == 7 for s in SIDES for t in SIDES)
 
-ALT = ("Two drawings of a cube. In the left one three faces that meet at the top far corner are shaded. In the right one a "
-       "triangle through three corners, a second triangle through three other corners and a small triangle at the last corner "
-       "are shaded. In both the corner at the origin is hollow and lies on no shaded piece.")
+ALT = ("Two drawings of a cube. In the left one the three faces that do not contain the origin are shaded. In the "
+       "right one a triangle through three corners, a second triangle through three other corners and a small "
+       "triangle at the last corner are shaded. In both the corner at the origin is hollow and lies on no shaded "
+       "piece.")
 
 
 def at(p):
