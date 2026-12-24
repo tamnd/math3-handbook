@@ -86,7 +86,7 @@ Cho $B$ là ma trận $7 \times 7$ có phần tử $1$ khi một điểm nằm t
 $$ \lambda_1 = 1 - \frac{\sqrt2}{3} = 0.5286 > \frac12 , \qquad \varepsilon = \sqrt{2\Big( 2 - \frac{1}{\lambda_1} \Big)} = 0.4652 . $$
 Vậy $G$ có tính chất (T). Theo @ex:catz-seven, nó vô hạn. Đây là nhóm vô hạn đầu tiên của ta có tính chất này.
 
-Hệ quả @cor:kazh-abelian nói rằng abel hóa là hữu hạn. Trong $\mathbb{Z}^7$, các quan hệ sinh ra không gian hàng của một ma trận tuần hoàn có định thức $24$, và $G/[G, G] \cong (\mathbb{Z}/2)^3 \times \mathbb{Z}/3$.
+@cor:kazh-abelian nói rằng abel hóa là hữu hạn. Trong $\mathbb{Z}^7$, các quan hệ là các hàng của một ma trận tuần hoàn có định thức $24$, và $G/[G, G] \cong (\mathbb{Z}/2)^3 \times \mathbb{Z}/3$.
 :::
 
 ::: figure fig:kazh-heawood {fig=g17-kazh-heawood width=0.8}
@@ -98,7 +98,7 @@ Khoảng chênh lệch nhỏ, $0.5286$ so với $0.5$, nhưng thế là đủ. S
 ::: algorithm alg:kazh-link (Đồ thị liên kết và hằng số)
 Đầu vào: số $k$ các phần tử sinh và một danh sách các quan hệ $xyz$ với các chữ cái $\pm1, \dots, \pm k$. Đầu ra: $\lambda_1$, và $\varepsilon$ nếu $\lambda_1 > \frac12$.
 
-1. Với mỗi quan hệ, cộng $1$ vào các phần tử của một ma trận $2k \times 2k$ $W$ tại các vị trí $(-x, y)$, $(-y, z)$, $(-z, x)$, và tại các vị trí chuyển vị.
+1. Với mỗi quan hệ, cộng $1$ vào các phần tử của một ma trận $W$ cỡ $2k \times 2k$ tại các vị trí $(-x, y)$, $(-y, z)$, $(-z, x)$, và tại các vị trí chuyển vị.
 2. Cho $n(a)$ là tổng của hàng $a$ của $W$. Dừng lại nếu đồ thị không liên thông.
 3. Ma trận đối xứng có các phần tử $W_{ab}/\sqrt{n(a)n(b)}$ có cùng các trị riêng với $A$. Tính chúng bằng các phép quay Jacobi. Cho $\mu$ là trị riêng lớn thứ hai.
 4. Trả về $\lambda_1 = 1 - \mu$, và $\varepsilon = \sqrt{2(2 - 1/\lambda_1)}$ nếu $\lambda_1 > \frac12$.

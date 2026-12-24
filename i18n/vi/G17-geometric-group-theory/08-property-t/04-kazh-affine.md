@@ -80,7 +80,7 @@ Vậy $\operatorname{EXP}(x) = \big( x^{\otimes k}/\sqrt{k!} \big)_{k \geq 0}$ l
 
 *Các toán tử.* Cho $c_1, \dots, c_n$ là các số phức và $x_1, \dots, x_n \in \mathcal{H}$. Vì $\varphi$ bảo toàn khoảng cách,
 $$ \Big\| \sum_j c_j\,u(\varphi(x_j)) \Big\|^2 = \sum_{j,k} c_j\bar c_k\,e^{-\|x_j - x_k\|^2/2} = \Big\| \sum_j c_j\,u(x_j) \Big\|^2 . $$
-Vậy một tổ hợp bằng $0$ được chuyển thành $0$. Do đó $\sum c_ju(x_j) \mapsto \sum c_ju(\varphi(x_j))$ là một phép đẳng cự tuyến tính được xác định tốt trên một không gian con trù mật của $\mathcal{E}$. Ánh xạ ứng với $\varphi^{-1}$ là nghịch đảo của nó, nên nó mở rộng được thành một toán tử unita $U_\varphi$. Các giá trị trên các vectơ $u(x)$ xác định một toán tử bị chặn. Vậy chỉ có một $U_\varphi$, và $U_\varphi U_\psi = U_{\varphi\psi}$.
+Vậy một tổ hợp bằng $0$ được chuyển thành $0$. Do đó $\sum c_ju(x_j) \mapsto \sum c_ju(\varphi(x_j))$ là một phép đẳng cự tuyến tính được xác định tốt trên một không gian con trù mật của $\mathcal{E}$. Ánh xạ ứng với $\varphi^{-1}$ là nghịch đảo của nó, nên nó mở rộng được thành một toán tử unita $U_\varphi$. Một toán tử bị chặn được xác định duy nhất bởi các giá trị của nó trên các vectơ $u(x)$. Vậy chỉ có một $U_\varphi$, và $U_\varphi U_\psi = U_{\varphi\psi}$.
 :::
 
 ## Định lý Delorme và Guichardet
@@ -132,7 +132,7 @@ Nhóm $SL(2, \mathbb{Z})$ là một tích hỗn hợp của $\mathbb{Z}/4$ và $
 Điều ngược lại của hệ quả này là sai. Theo Mục 6.8, nhóm vô hạn $\langle a, b \mid a^3, b^3, (ab)^3 \rangle$ có tính chất FA. Nó có một nhóm con $\mathbb{Z}^2$ có chỉ số hữu hạn, nên nó là amenable (@cor:amen-solvable) và không có tính chất (T).
 
 ::: pitfall
-Một quỹ đạo bị chặn cho một điểm bất động trong một không gian Hilbert hoặc trong một cây, nhưng có những không gian mêtric mà điều này không đúng. Các phép quay một đường tròn theo các bội của một góc có các quỹ đạo bị chặn và không có điểm bất động nào.
+Một quỹ đạo bị chặn cho một điểm bất động trong một không gian Hilbert hoặc trong một cây, nhưng không phải trong mọi không gian mêtric. Các phép quay một đường tròn theo các bội của một góc có các quỹ đạo bị chặn và không có điểm bất động nào.
 :::
 
 ::: check chk:kazh-affine

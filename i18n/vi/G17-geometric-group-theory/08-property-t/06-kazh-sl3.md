@@ -14,7 +14,7 @@ Nhóm $SL(3, \mathbb{Z})$ chứa các bản sao của $\mathbb{Z}^2$, và một 
 Cho $N$ là một nhóm con chuẩn tắc của $G$. Cặp $(G, N)$ có **tính chất (T) tương đối** nếu có một tập hữu hạn $S \subseteq G$ và một số $\varepsilon > 0$ với tính chất sau. Mỗi biểu diễn unita của $G$ có một vectơ $(S, \varepsilon)$-bất biến đều có một vectơ $\neq 0$ mà $N$ giữ cố định. Khi đó $(S, \varepsilon)$ là một *cặp Kazhdan của $(G, N)$*.
 :::
 
-Với $N = G$, đây là tính chất (T). Bổ đề @lem:kazh-near cũng đúng ở đây, với phép chiếu $P$ lên không gian $\mathcal{H}^N$ gồm các vectơ mà $N$ giữ cố định, và với $g \in N$ trong bất đẳng thức thứ hai. Chứng minh vẫn như cũ, vì $\pi(g)\mathcal{H}^N = \mathcal{H}^{gNg^{-1}} = \mathcal{H}^N$.
+Với $N = G$, đây là tính chất (T). @lem:kazh-near cũng đúng ở đây, với phép chiếu $P$ lên không gian $\mathcal{H}^N$ gồm các vectơ mà $N$ giữ cố định, và với $g \in N$ trong bất đẳng thức thứ hai. Chứng minh vẫn như cũ, vì $\pi(g)\mathcal{H}^N = \mathcal{H}^{gNg^{-1}} = \mathcal{H}^N$.
 
 Nhóm $SL(2, \mathbb{Z})$ tác động lên các vectơ cột của $\mathbb{Z}^2$. Trong $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$, tích là $(m, g)(m', g') = (m + gm', gg')$, và $gmg^{-1} = gm$ với $m \in \mathbb{Z}^2$. Cho $e_1 = \binom10$, $e_2 = \binom01$ và
 $$ u = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \qquad l = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix} . $$
@@ -42,7 +42,7 @@ $$ \langle \pi(m)v, v \rangle = \int_{\mathbb{T}^2} e(m \cdot \theta) \, d\mu_v(
 
 Nếu $f \geq 0$, thì $f = h^2$ với một hàm thực $h$, và $\langle \pi(f)v, v \rangle = \|\pi(h)v\|^2 \geq 0$. Vậy theo @thm:rmk-riesz, có một độ đo $\mu_v$ với
 $$ \langle \pi(f)v, v \rangle = \int f \, d\mu_v \qquad \text{với mọi hàm liên tục } f \colon \mathbb{T}^2 \to \mathbb{C} . $$ {#eq:kazh-functional}
-Nó là độ đo duy nhất thỏa mãn @eq:kazh-measure, vì các tổ hợp của các hàm $e(m \cdot \theta)$ là trù mật trong $C(\mathbb{T}^2)$ (@thm:sw-complex). Hơn nữa, tích phân của các hàm liên tục xác định một độ đo Borel hữu hạn trên $\mathbb{T}^2$ (@thm:rmk-regular).
+Nó là độ đo duy nhất thỏa mãn @eq:kazh-measure, vì các tổ hợp của các hàm $e(m \cdot \theta)$ là trù mật trong $C(\mathbb{T}^2)$ (@thm:sw-complex). Hơn nữa, tích phân của các hàm liên tục xác định duy nhất một độ đo Borel hữu hạn trên $\mathbb{T}^2$ (@thm:rmk-regular).
 
 *Phần 1.* Công thức đầu tiên là trường hợp $m = 0$. Cho $f_n(\theta)$ là trung bình cộng của $e(m \cdot \theta)$ trên $n^2$ điểm $m$ của hình hộp $\{ 0, \dots, n-1 \}^2$. Theo công thức tổng của cấp số nhân, $f_n(\theta) \to 0$ với $\theta \neq 0$, và $f_n(0) = 1$. Ngoài ra $|f_n| \leq 1$. Cho $v_n = \pi(f_n)v$, trung bình cộng của các vectơ $\pi(m)v$ trên hình hộp. Theo @eq:kazh-functional và @thm:mct-dominated,
 $$ \|v_n - v_k\|^2 = \int |f_n - f_k|^2 \, d\mu_v \to 0 , \qquad \|v_n\|^2 = \int |f_n|^2 \, d\mu_v \to \mu_v(\{ 0 \}) . $$
@@ -83,7 +83,7 @@ Nhưng với $\varepsilon = \frac15$, vế phải là $0.88$.
 Trái: hai góc kép trong hình vuông $Q$. Giữa: các ảnh của $E_+$ dưới $u$ và $l$ rời nhau và vẫn nằm trong $W_+$. Phải: các ảnh của $E_-$ dưới $u^{-1}$ và $l^{-1}$ rời nhau và vẫn nằm trong $W_-$. Hình vuông nét đứt có cạnh $1$.
 :::
 
-Bài tập @exr:kazh-explicit cải thiện số $\frac15$ thành $\sin 15^\circ = 0.2588$.
+@exr:kazh-explicit cải thiện số $\frac15$ thành $\sin 15^\circ = 0.2588$.
 
 ## Ba bản sao
 
@@ -101,7 +101,7 @@ Ba bản sao của $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$ trong $SL(3, \mathbb
 Một nhóm $G$ có **tính sinh bị chặn** nếu có các nhóm con cyclic $C_1, \dots, C_k$ của $G$, không nhất thiết khác nhau, với $G = C_1C_2 \cdots C_k$.
 :::
 
-Chẳng hạn, $\mathbb{Z}^n$ có tính chất này. Nhóm tự do $F_2$ và $SL(2, \mathbb{Z})$ không có nó [@bekka2008, Section 4.1]. Với các ma trận lớn hơn, có một định lý của Carter và Keller, mà ta phát biểu không chứng minh.
+Chẳng hạn, $\mathbb{Z}^n$ có tính chất này. Nhóm tự do $F_2$ và $SL(2, \mathbb{Z})$ không có nó [@bekka2008, Section 4.1]. Với các ma trận lớn hơn, có một định lý của Carter và Keller. Ta phát biểu nó mà không chứng minh.
 
 ::: theorem thm:kazh-carter-keller (Carter và Keller, phát biểu mà không chứng minh)
 Mỗi ma trận trong $SL(3, \mathbb{Z})$ là một tích của không quá $48$ lũy thừa $e_{ij}^k$ của các ma trận sơ cấp.
@@ -123,6 +123,6 @@ Vì $\|\pi(gh)v - v\| \leq \|\pi(g)v - v\| + \|\pi(h)v - v\|$, mỗi $g \in SL(3
 
 ::: check chk:kazh-sl3
 1. Độ đo $\mu_v$ nào ứng với một vectơ $v$ mà $\mathbb{Z}^2$ giữ cố định? Và với một vectơ riêng có $\pi(m)v = e(m \cdot \theta_0)v$?
-2. Chứng minh của @thm:kazh-relative không còn đúng ở chỗ nào nếu ta bỏ $l$?
+2. Nếu ta bỏ $l$ thì ở chỗ nào chứng minh của @thm:kazh-relative không còn đúng?
 3. Viết ma trận $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ thành một tích của $u$ và $l$. Nó đưa $E_+$ vào góc kép nào?
 :::
