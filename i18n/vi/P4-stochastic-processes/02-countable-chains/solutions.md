@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/02-countable-chains/solutions.md
-source_hash: "0584b115"
+source_hash: "43f6c889"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Từ $\pi P = \pi$ ta được $\pi P^2 = \pi P = \pi$. Xích $Y$ tối giản, 
 :::
 
 ::: solution exr:cmc-all-invariant
-Phương trình @eq:cmc-invariant có dạng $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ với mỗi $y \in \mathbb{Z}$. Đây là một hệ thức truy hồi tuyến tính cấp hai, nên các nghiệm của nó lập thành một không gian hai chiều. Các nghiệm của $q t^2 - t + p = 0$ là $1$ và $p/q$, nên các nghiệm của hệ thức là $\alpha + \beta (p/q)^y$. Nếu $\alpha < 0$ và $p < q$, thì $(p/q)^y \to 0$ khi $y \to \infty$ và nghiệm âm với $y$ lớn. Trường hợp $p > q$ cũng vậy, với $y \to -\infty$. Vậy $\alpha \ge 0$, và tương tự $\beta \ge 0$. Với $p = \frac12$, hai nghiệm trùng nhau, các nghiệm của hệ thức là $\alpha + \beta y$, và chỉ các hằng số là không âm, đúng như @thm:cmc-invariant-measure khẳng định cho một xích hồi quy.
+Phương trình @eq:cmc-invariant có dạng $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ với mỗi $y \in \mathbb{Z}$. Đây là một hệ thức truy hồi tuyến tính cấp hai, nên các nghiệm của nó lập thành một không gian hai chiều. Các nghiệm của $q t^2 - t + p = 0$ là $1$ và $p/q$, nên các nghiệm của hệ thức là $\alpha + \beta (p/q)^y$. Nếu $\alpha < 0$ và $p < q$, thì $(p/q)^y \to 0$ khi $y \to \infty$ và nghiệm âm với $y$ lớn. Trường hợp $p > q$ cũng vậy, với $y \to -\infty$. Vậy $\alpha \ge 0$, và tương tự $\beta \ge 0$. Với $p = \frac12$, hai nghiệm trùng nhau, các nghiệm của hệ thức là $\alpha + \beta y$, và các nghiệm không âm chỉ là các hằng số $\alpha \ge 0$, đúng như @thm:cmc-invariant-measure khẳng định cho một xích hồi quy.
 :::
 
 ::: solution exr:cmc-lazy

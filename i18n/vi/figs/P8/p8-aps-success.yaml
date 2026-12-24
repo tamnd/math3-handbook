@@ -1,0 +1,3 @@
+# The alt text of figs/P8/p8-aps-success.py in Vietnamese.
+alt:
+  p8-aps-success: "Ba đường đi lên từ 0 đến 1. Đường nét liền cho s = 5 đi lên gần m = 25, đường nét đứt cho s = 10 gần m = 40 và đường nét chấm cho s = 20 gần m = 65. Một đoạn thẳng đứng mảnh cắt mỗi đường gần điểm giữa của đường đó."

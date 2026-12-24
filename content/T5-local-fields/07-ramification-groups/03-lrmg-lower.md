@@ -51,7 +51,7 @@ So the breaks in the lower numbering are the whole numbers $i_G(\sigma) - 1$ wit
 ::: example ex:lrmg-zeta-eight (Eighth roots of unity)
 Let $L = \mathbb{Q}_2(\zeta_8)$. In the opening we found $i_G(\sigma_3) = i_G(\sigma_7) = 2$ and $i_G(\sigma_5) = 4$. So
 $$ G = G_0 = G_1 , \qquad G_2 = G_3 = \{1, \sigma_5\} , \qquad G_4 = 1 . $$
-The breaks are $1$ and $3$. The field of $\sigma_5$ is $\mathbb{Q}_2(\zeta^2) = \mathbb{Q}_2(i)$. By part 5 the extension $L/\mathbb{Q}_2(i)$ has the only break $3$.
+The breaks are $1$ and $3$. The fixed field of $\sigma_5$ is $\mathbb{Q}_2(\zeta^2) = \mathbb{Q}_2(i)$. By part 5 the extension $L/\mathbb{Q}_2(i)$ has only the break $3$.
 :::
 
 ::: example ex:lrmg-zeta-nine (Ninth roots of unity)

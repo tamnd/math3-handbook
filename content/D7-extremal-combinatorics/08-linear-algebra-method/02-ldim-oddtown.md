@@ -46,7 +46,7 @@ The empty set has even size, so it counts in @thm:ldim-eventown. If a club must 
 
 ## The same number of common members
 
-The next rule fixes the number of common members of two clubs, and it says nothing about the sizes. Parity is now no help. We work over $\mathbb{R}$ and use that a sum of squares is positive.
+The next rule fixes the number of common members of two clubs, and it says nothing about the sizes. Parity is now no help. We work over $\mathbb{R}$ and use that a sum of squares is never negative.
 
 ::: theorem thm:ldim-fisher (Nonuniform Fisher inequality)
 Let $n \ge 1$ and $\lambda \ge 1$, and let $S_1, \dots, S_m$ be different subsets of $[n]$ with $\lvert S_i \cap S_j \rvert = \lambda$ for all $i \ne j$. Then $m \le n$.

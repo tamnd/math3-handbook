@@ -58,7 +58,7 @@ Each $\sigma \in S_4$ permutes the three pairings, and this gives a homomorphism
 A cubic in $K[x]$ with two roots in $K$ has its third root in $K$ too, since the sum of the roots lies in $K$. So the three cases cover every $R$.
 :::
 
-Case 3 needs one more test. In $C_4$ the element $(1324)^2 = (12)(34)$ is even, and the other elements of order 4 are odd.
+Case 3 needs one more test. In $C_4$ the element $(1324)^2 = (12)(34)$ is even, and the two elements of order 4 are odd.
 
 ::: proposition prop:cgal-c4-d4 (Telling C4 from D4) {lean="none: the test rests on the case analysis of the group of a quartic, which is left to a later pass"}
 In case 3 of @thm:cgal-quartic, let $t \in K$ be the root of $R$. Then $\Delta$ is not a square in $K$. Call $u \in K$ good if $u = 0$, or $u$ is a square in $K$, or $u\Delta$ is a square in $K$. Then $G = C_4$ exactly when $t^2 - 4d$ and $a^2 - 4(b - t)$ are both good. This happens exactly when $f$ factors over $K(\sqrt\Delta)$.

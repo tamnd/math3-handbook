@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/02-fagr-characters.md
-source_hash: "beeeb9e1"
+source_hash: "4a4d9bf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cho $\chi$ là một đặc trưng bất kỳ và $z = \chi(1)$. Khi đó $z^N =
 ::: lean prop:fagr-cyclic-characters
 :::
 
-Phần thực của bốn đặc trưng của $\mathbb{Z}/16\mathbb{Z}$ được vẽ trong @fig:fagr-characters. Một đặc trưng với $k$ lớn không phải là một sóng nhanh: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$, và tại các điểm $j$ phần thực của nó bằng phần thực của $\chi_3$. Sóng nhanh nhất là $\chi_8(j) = (-1)^j$.
+Phần thực của bốn đặc trưng của $\mathbb{Z}/16\mathbb{Z}$ được vẽ trong @fig:fagr-characters. Một đặc trưng với $k$ lớn không nhất thiết là một sóng nhanh: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$, và tại các điểm $j$ phần thực của nó bằng phần thực của $\chi_3$. Sóng nhanh nhất là $\chi_8(j) = (-1)^j$.
 
 ::: figure fig:fagr-characters {fig=n8-fagr-characters width=1.0}
 Các số $\operatorname{Re} \chi_k(j) = \cos \frac{2\pi jk}{16}$ với $j = 0, \dots, 15$ và $k = 1, 3, 8, 13$, cùng các đường côsin đi qua chúng. Các đường của $k = 3$ và $k = 13$ khác nhau, nhưng giá trị của chúng tại mười sáu điểm thì như nhau.

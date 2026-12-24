@@ -22,7 +22,7 @@ The covariance $4$ is positive: the points rise from left to right.
 
 For the iris data, with the features in the order sepal length, sepal width, petal length, petal width,
 $$ S = \begin{bmatrix} 0.686 & -0.042 & 1.274 & 0.516 \\ -0.042 & 0.190 & -0.330 & -0.122 \\ 1.274 & -0.330 & 3.116 & 1.296 \\ 0.516 & -0.122 & 1.296 & 0.581 \end{bmatrix} . $$ {#eq:pca-iris-covariance}
-The three lengths have positive covariances with one another. The sepal width has small negative covariances with the other three.
+The sepal length, the petal length and the petal width have positive covariances with one another. The sepal width has small negative covariances with these three.
 
 The function `Covariance` computes $S$ from $X_c$ entry by entry, as in @eq:pca-covariance-entry:
 

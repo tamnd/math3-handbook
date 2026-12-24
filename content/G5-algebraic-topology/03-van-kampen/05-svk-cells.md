@@ -43,7 +43,7 @@ Identify $P$ with $D^2$, with its vertices at the ends of the $k$ arcs. The map 
 :::
 
 ::: example ex:svk-torus-cell (The torus again)
-The square with the word $a b a^{-1} b^{-1}$ glues all four corners into one point, as C1 checked. By @lem:svk-polygon the torus is the figure eight with one disc attached along the loop of $a b a^{-1} b^{-1}$, as in @fig:svk-attach-disc. By @thm:svk-attach-cell and @ex:svk-figure-eight,
+The square with the word $a b a^{-1} b^{-1}$ glues all four corners into one point, as Chapter 1 checked. By @lem:svk-polygon the torus is the figure eight with one disc attached along the loop of $a b a^{-1} b^{-1}$, as in @fig:svk-attach-disc. By @thm:svk-attach-cell and @ex:svk-figure-eight,
 $$ \pi_1(T^2) \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle \cong \mathbb{Z}^2 , $$
 which agrees with the product formula of Chapter 2 (@prop:fgrp-product, @prop:pres-z2).
 :::

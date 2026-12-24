@@ -2,10 +2,10 @@
 title: Regular local rings
 ---
 
-The cusp $y^2 = x^3$ has a corner at the origin and none at $(1, 1)$, as @fig:rlr-opening shows over $\mathbb{R}$. Over a field such as $\mathbb{F}_5$ there is no picture and no limit, but the equation is the same. Each point still has its local ring. How can this ring tell a corner from a smooth point?
+The curve $y^2 = x^3$ has a cusp at the origin and is smooth at $(1, 1)$, as @fig:rlr-opening shows over $\mathbb{R}$. Over a field such as $\mathbb{F}_5$ there is no picture and no limit, but the equation is the same. Each point still has its local ring. How can this ring tell a cusp from a smooth point?
 
 ::: figure fig:rlr-opening {fig=a7-rlr-opening width=0.5}
-The real points of $y^2 = x^3$. At the smooth point $(1, 1)$ the curve has the tangent line $2(y - 1) = 3(x - 1)$. At the origin it has a corner, and no single linear term describes it.
+The real points of $y^2 = x^3$. At the smooth point $(1, 1)$ the curve has the tangent line $2(y - 1) = 3(x - 1)$. At the origin it has a cusp, and no single linear term describes it.
 :::
 
 The answer compares two numbers. One is the Krull dimension of the local ring. The other is the least number of generators of its maximal ideal, which can be larger. A local ring is regular when the two agree. The regular local rings are domains, and their associated graded rings are polynomial rings. Matrices of derivatives detect them.

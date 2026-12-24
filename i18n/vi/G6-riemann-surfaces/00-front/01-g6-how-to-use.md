@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G6-riemann-surfaces/00-front/01-g6-how-to-use.md
-source_hash: "0fa2f521"
+source_hash: "bc86c315"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Hãy tính trước khi đọc một định lý. Năm mặt trở lại trong m
 
 Mỗi chương tính đối tượng của nó trên năm mặt này, từ giống trong Chương 2 đến phép lát bằng thất giác trong Chương 10. Các đáp số đều ngắn. Trên $y^2 = x^5 - 1$, không gian $L(n\infty)$ có cơ sở gồm các $x^i y^j$ với $j \leq 1$ và $2i + 5j \leq n$, nên $l(3\infty) = 2$, và các cấp cực 1 và 3 tại $\infty$ bị thiếu. Trước khi đọc một định lý tổng quát, hãy kiểm tra nó trên một trong năm mặt. Rồi hãy hỏi chứng minh tổng quát phải làm gì mà ví dụ không cho thấy. Văn bản cũng làm như vậy.
 
-Hãy vẽ các lá. Phần lớn các mặt của cuốn sách này phủ mặt cầu một vài lần, với các điểm rẽ nhánh ở chỗ các lá gặp nhau. Hãy vẽ các giá trị rẽ nhánh trong mặt phẳng, các vết cắt giữa chúng và các lá trên các vết cắt. Hãy đi theo một vòng nhỏ quanh mỗi giá trị rẽ nhánh, và ghi lại cách nó hoán vị các lá. Các hoán vị này cho giống, các chu kỳ và cơ sở đồng điều chính tắc.
+Hãy vẽ các lá. Phần lớn các mặt của cuốn sách này phủ mặt cầu một vài lần, với các điểm phân nhánh ở chỗ các lá gặp nhau. Hãy vẽ các giá trị rẽ nhánh trong mặt phẳng, các vết cắt giữa chúng và các lá trên các vết cắt. Hãy đi theo một vòng nhỏ quanh mỗi giá trị rẽ nhánh, và ghi lại cách nó hoán vị các lá. Các hoán vị này cho giống, các chu kỳ và cơ sở đồng điều chính tắc.
 
 Hãy chạy chương trình của chương sau khi bạn đã làm một trường hợp nhỏ bằng tay. Chương trình của Chương 8 tìm lại hệ thức $y^2 = x^5 - 1$ từ mười đơn thức $x^i y^j$ có cấp cực nhiều nhất là 10 tại $\infty$, mười đơn thức nằm trong một không gian số chiều 9. Chương trình của Chương 10 tìm ra rằng $X_0(N)$ có giống 0 khi $N = 1$ đến 10, 12, 13, 16, 18 và 25, và giống 1 khi $N = 11$.
 

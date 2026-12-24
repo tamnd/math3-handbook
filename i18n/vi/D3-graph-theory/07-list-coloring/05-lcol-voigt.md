@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn của định lý"
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "492a81ae"
+source_hash: "dbde24f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Mọi đồ thị phẳng hai phía đều 3-chọn được.
 :::
 
 ::: proof
-Cho $G$ là đồ thị phẳng và hai phía. Theo đoạn vừa rồi, chỉ cần tìm một định hướng với $\deg^{+}_D(v) \le 2$ với mọi đỉnh. Một đồ thị con có $n'$ đỉnh có ít hơn $2n'$ cạnh. Để thấy điều này, áp dụng @prop:planar-edge-bound cho mỗi thành phần liên thông có ít nhất ba đỉnh, thành phần đó không có tam giác, và lưu ý rằng một thành phần nhỏ hơn có nhiều nhất một cạnh. Như vậy mọi tập $S$ các cạnh gặp nhiều hơn $|S|/2$ đỉnh. Bây giờ cho mỗi đỉnh hai chỗ. Theo @thm:hall, có một cặp ghép gửi mỗi cạnh tới một chỗ tại một trong hai đầu mút của nó, và ta định hướng mỗi cạnh ra xa đầu mút đó. @exr:lcol-planar-bipartite yêu cầu các chi tiết.
+Cho $G$ là đồ thị phẳng và hai phía. Theo đoạn vừa rồi, chỉ cần tìm một định hướng với $\deg^{+}_D(v) \le 2$ với mọi đỉnh. Một đồ thị con có $n'$ đỉnh có ít hơn $2n'$ cạnh. Để thấy điều này, áp dụng @prop:planar-edge-bound cho mỗi thành phần liên thông có ít nhất ba đỉnh, thành phần đó không có tam giác, và lưu ý rằng một thành phần nhỏ hơn có nhiều nhất một cạnh. Như vậy mọi tập $S$ khác rỗng các cạnh gặp nhiều hơn $|S|/2$ đỉnh. Bây giờ cho mỗi đỉnh hai chỗ. Theo @thm:hall, có một cặp ghép gửi mỗi cạnh tới một chỗ tại một trong hai đầu mút của nó, và ta định hướng mỗi cạnh ra xa đầu mút đó. @exr:lcol-planar-bipartite yêu cầu các chi tiết.
 :::
 
 ::: check chk:lcol-voigt

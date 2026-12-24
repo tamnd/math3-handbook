@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/10-positive-characteristic/summary.md
-source_hash: "ac5192a9"
+source_hash: "0fca8cd0"
 translator: agent
 reviewed_by: ""
 ---

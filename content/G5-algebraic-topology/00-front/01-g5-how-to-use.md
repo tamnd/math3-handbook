@@ -86,7 +86,7 @@ Part III, Chapters 9 to 12, is about cohomology and duality. Chapter 9 defines c
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter, and Most paths after the core lead to a group of later books. Each path holds every section that its sections use.
+You can read the book in order. The paths below are shorter, and most paths after the core lead to a group of later books. Each path holds every section that its sections use.
 
 - The core, for every reader: Chapters 1 to 4, Sections 5.1 to 5.4, and Chapters 6 to 8.
 - The path to the milestone: the core, then Sections 5.5 to 5.7 and Chapters 9 to 11.

@@ -29,7 +29,7 @@ The function $g$ is continuous on $U \times U$. For each fixed $\zeta \in U$, th
 :::
 
 ::: proof
-Off the diagonal $\zeta = z$, the function $g$ is a quotient of continuous functions. Let $z_0 \in U$ and $D(z_0, \delta) \subseteq U$. For $\zeta, z$ in this disc, the segment $[z, \zeta]$ lies in the disc, and $f'$ is a primitive there. So for $\zeta \neq z$,
+Off the diagonal $\zeta = z$, the function $g$ is a quotient of continuous functions. Let $z_0 \in U$ and $D(z_0, \delta) \subseteq U$. For $\zeta, z$ in this disc, the segment $[z, \zeta]$ lies in the disc, and $f$ is a primitive of $f'$ there. So for $\zeta \neq z$,
 $$ g(\zeta, z) = \frac{1}{\zeta - z} \int_{[z, \zeta]} f'(w) \, dw = \int_0^1 f'\big(z + t(\zeta - z)\big) \, dt , $$
 and the right side equals $f'(z)$ when $\zeta = z$ too. The function $f'$ is continuous by @cor:cif-smooth, and it is uniformly continuous on a smaller closed disc about $z_0$. So the integral tends to $f'(z_0)$ as $(\zeta, z) \to (z_0, z_0)$. For fixed $\zeta$, the function $z \mapsto g(\zeta, z)$ is holomorphic on $U \setminus \{\zeta\}$ and continuous at $\zeta$, so it is holomorphic on $U$ by Goursat's theorem with one exceptional point (@thm:cint-goursat) and @thm:cif-morera.
 :::

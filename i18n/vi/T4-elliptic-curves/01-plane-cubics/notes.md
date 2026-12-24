@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T4-elliptic-curves/01-plane-cubics/notes.md
-source_hash: "50cdb04a"
+source_hash: "8338029e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Fermat đọc ấn bản của Bachet và ghi các nhận xét của mình vào 
 
 Cuốn *Enumeratio linearum tertii ordinis* của Newton, in cùng cuốn Opticks năm 1704 [@newton1704], phân loại các đường bậc ba phẳng thực. Ông đưa mỗi đường bậc ba về một trong vài dạng, một trong số đó là $y^2 = ax^3 + bx^2 + cx + d$, và đếm được 72 loài. Ông cũng thấy rằng mọi đường bậc ba là một phép chiếu của một trong năm parabol phân kỳ. Năm hình dạng của @exr:cubc-newton là của ông.
 
-Bài báo dài năm 1901 của Poincaré về số học của các đường cong đại số [@poincare1901] biến quy tắc dây cung và tiếp tuyến thành một cấu trúc. Ông nghiên cứu các điểm hữu tỉ của một đường bậc ba như một tập đóng đối với quy tắc này, và hỏi số điểm nhỏ nhất mà từ đó sinh ra mọi điểm khác. Phần tự do của nó là hạng ở Chương 4. Năm 1922, Mordell chứng minh rằng nó hữu hạn.
+Bài báo dài năm 1901 của Poincaré về số học của các đường cong đại số [@poincare1901] biến quy tắc dây cung và tiếp tuyến thành một cấu trúc. Ông nghiên cứu các điểm hữu tỉ của một đường bậc ba như một tập đóng đối với quy tắc này, và hỏi số điểm nhỏ nhất mà từ đó sinh ra mọi điểm khác. Hạng ở Chương 4 là số phần tử sinh của phần tự do. Năm 1922, Mordell chứng minh rằng hữu hạn điểm là đủ.
 
 ## Đi tiếp từ đây
 

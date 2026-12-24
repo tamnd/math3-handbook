@@ -1,7 +1,7 @@
 ---
 title: "Frobenius và Verschiebung"
 source: content/T5-local-fields/09-witt-vectors/04-lwit-frobenius.md
-source_hash: "d3f04d96"
+source_hash: "e7eeaf6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ là một dãy giảm các iđêan có giao bằng $0$. Thương $V^nW(A)/V^{n +
 Các iđêan $V^nW(A)$ được vẽ thành các hộp lồng nhau với $n = 0, 1, 2, 3$. Mỗi bước có thương là $A$, xem như một nhóm cộng. Các dấu ngoặc cho thấy các vành $W_1(A) = A$, $W_2(A)$ và $W_3(A)$ là các vành thương của $W(A)$.
 :::
 
-Phép nhân với $x \in W(A)$ trên thương $V^nW(A)/V^{n + 1}W(A)$ không phải là phép nhân với $x_0$. Từ $x\,V^n(y) = V^n(F^n(x)y)$, ta thấy rằng đó là phép nhân với $w_n(x)$, và $w_n(x)$ là $x_0^{p^n}$ nếu $pA = 0$.
+Phép nhân với $x \in W(A)$ trên thương $V^nW(A)/V^{n + 1}W(A)$ nói chung không phải là phép nhân với $x_0$. Từ $x\,V^n(y) = V^n(F^n(x)y)$, ta thấy rằng đó là phép nhân với $w_n(x)$, và $w_n(x)$ là $x_0^{p^n}$ nếu $pA = 0$.
 
 Theo @eq:lwit-expansion, mỗi vectơ là $x = \sum_{i \geq 0} V^i[x_i]$. Tổng này là tổng vô hạn. Nó có nghĩa là với mỗi $n$, hiệu của $x$ và tổng riêng đến $i = n - 1$ là một phần tử của $V^nW(A)$.
 

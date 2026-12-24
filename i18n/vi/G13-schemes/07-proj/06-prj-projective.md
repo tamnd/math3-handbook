@@ -1,7 +1,7 @@
 ---
 title: "Các cấu xạ xạ ảnh"
 source: content/G13-schemes/07-proj/06-prj-projective.md
-source_hash: "fca97051"
+source_hash: "13a01019"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Thay cho $\mathbb{P}^n_S$, Grothendieck cho phép các phân thớ xạ ảnh c�
 
 ## Phép nhúng Segre
 
-Một tích của hai không gian xạ ảnh không phải là một không gian xạ ảnh. Nhưng nó là một lược đồ con đóng của một không gian xạ ảnh lớn hơn. Đặt $N = (m + 1)(n + 1) - 1$, và gọi $z_{ij}$ với $0 \le i \le m$ và $0 \le j \le n$ là các tọa độ trên $\mathbb{P}^N$.
+Một tích của hai không gian xạ ảnh nói chung không phải là một không gian xạ ảnh. Nhưng nó là một lược đồ con đóng của một không gian xạ ảnh lớn hơn. Đặt $N = (m + 1)(n + 1) - 1$, và gọi $z_{ij}$ với $0 \le i \le m$ và $0 \le j \le n$ là các tọa độ trên $\mathbb{P}^N$.
 
 ::: proposition prop:prj-segre (Phép nhúng Segre và các quy tắc cho cấu xạ xạ ảnh) {lean="none: phát biểu dùng các cấu xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Cho $S$ là một lược đồ.

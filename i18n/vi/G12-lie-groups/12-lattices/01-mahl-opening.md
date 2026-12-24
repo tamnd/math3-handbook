@@ -1,14 +1,14 @@
 ---
 title: "Một dàn ngẫu nhiên"
 source: content/G12-lie-groups/12-lattices/01-mahl-opening.md
-source_hash: "2e83c7d3"
+source_hash: "e314207f"
 translator: agent
 reviewed_by: ""
 ---
 
 Từ *dàn* có hai nghĩa trong chương này. Một *dàn trong* $\mathbb{R}^n$ là tập $\Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n$ gồm mọi tổ hợp nguyên của một cơ sở của $\mathbb{R}^n$. Một *dàn trong một nhóm Lie* là một nhóm con rời rạc có một tính chất mà Mục 12.2 định nghĩa. Các dàn trong $\mathbb{R}^n$ là các ví dụ đầu tiên cho nghĩa thứ hai, với nhóm $\mathbb{R}^n$.
 
-Nếu $g$ là ma trận có các cột $v_1, \dots, v_n$ thì $\Lambda = g\mathbb{Z}^n$. Hộp $\{ \sum_i x_iv_i : 0 \le x_i < 1 \}$ là một *ô* của $\Lambda$, và thể tích của nó là $|\det g|$. Số này không phụ thuộc vào cơ sở. Hai cơ sở của $\Lambda$ sai khác nhau bởi một ma trận nguyên có nghịch đảo nguyên, với định thức $\pm 1$. Ta gọi số này là *đối thể tích* của $\Lambda$. Từ giờ, đối thể tích là $1$, trừ khi ta nói khác đi.
+Nếu $g$ là ma trận có các cột $v_1, \dots, v_n$ thì $\Lambda = g\mathbb{Z}^n$. Hộp $\{ \sum_i x_iv_i : 0 \le x_i < 1 \}$ là một *ô* của $\Lambda$, và thể tích của nó là $|\det g|$. Số này không phụ thuộc vào cơ sở. Hai cơ sở của $\Lambda$ sai khác nhau bởi một ma trận nguyên có nghịch đảo nguyên, với định thức $\pm 1$. Ta gọi $|\det g|$ là *đối thể tích* của $\Lambda$. Từ giờ, đối thể tích là $1$, trừ khi ta nói khác đi.
 
 Có một trường hợp dễ của vị trí ngẫu nhiên. Giữ $\Lambda$ cố định và dời nó đi một vectơ ngẫu nhiên.
 

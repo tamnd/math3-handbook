@@ -1,7 +1,7 @@
 ---
 title: "Ràng buộc và nhân tử"
 source: content/C8-classical-mechanics/03-variational-principles/05-varp-constraints.md
-source_hash: "46b48cca"
+source_hash: "4b36fe2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Cho $G$ là độ dài, và cho giá trị của nó là khoảng cách giữa h
 
 Một đường cong đi từ $(0, 0)$ đến một điểm của trục $x$, và nó có độ dài $\ell$. Diện tích giữa đường cong và trục là $\int y \, dx$, tính có dấu. Đường cong nên kết thúc ở đâu, và nó nên có hình dạng nào?
 
-::: proposition prop:varp-semicircle (Nửa đường tròn)
+::: proposition prop:varp-semicircle (Nửa đường tròn) {lean="none: chứng minh cần độ dài cung của một đường cong chính quy làm tham số mới, mà Mathlib không có"}
 Cho $(x, y) \colon [0, \pi] \to \mathbb{R}^2$ là một đường cong $C^1$ chính quy có độ dài $\ell$ với $y(0) = y(\pi) = 0$. Khi đó
 $$ \int_0^\pi y\,x' \, dt \le \frac{\ell^2}{2\pi} . $$ {#eq:varp-semicircle}
 Đẳng thức xảy ra khi và chỉ khi đường cong là một nửa đường tròn có hai đầu trên trục, chạy theo chiều kim đồng hồ.

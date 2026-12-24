@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dcfr-exponents.py in Vietnamese.
+alt:
+  t8-dcfr-exponents: "Hai hình con vẽ số mũ của các phân số hội tụ theo lôgarit của mẫu số từ 0 đến 12. Với e, các điểm đi xuống về phía đường nét đứt ở độ cao 2, và cứ ba điểm thì có một điểm cao hơn các điểm bên cạnh. Với pi, hầu hết các điểm ở gần 2, và có hai điểm cao: 22/7 ở 3.43 và 355/113 ở 3.20."

@@ -1,7 +1,7 @@
 ---
 title: "Có bao nhiêu mở rộng?"
 source: content/T5-local-fields/06-unramified-ramified/07-lunr-finite.md
-source_hash: "11171d6c"
+source_hash: "f179e857"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Số thứ tự đếm được
 source: content/F3-set-theory/03-well-orders-ordinals/07-wo-countable.md
-source_hash: "43aa0dd3"
+source_hash: "1ba080b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Khi đó $f(a_n)$ nằm trên mỗi phần tử của $L$ và nằm dưới mỗ
 ::: lean thm:wo-countable-in-q
 :::
 
-Chứng minh chỉ dùng một tính chất của $\mathbb{Q}$: giữa hai số hữu tỉ có một số hữu tỉ thứ ba, và không có số hữu tỉ nhỏ nhất hay lớn nhất. Nó không lựa chọn gì ngoài danh sách của $A$, vì mỗi giá trị được cho bởi một công thức. Nó là một nửa của phương pháp tiến lùi của Cantor, phương pháp chỉ ra rằng mỗi thứ tự tuyến tính trù mật đếm được không có điểm đầu mút đều đẳng cấu với $\mathbb{Q}$ (@exr:wo-embed-in-q).
+Chứng minh chỉ dùng một tính chất của $\mathbb{Q}$: giữa hai số hữu tỉ có một số hữu tỉ thứ ba, và không có số hữu tỉ nhỏ nhất hay lớn nhất. Nó không lựa chọn gì ngoài danh sách của $A$, vì mỗi giá trị được cho bởi một công thức. Nó là một nửa của phương pháp tiến lùi của Cantor, phương pháp chỉ ra rằng mỗi thứ tự tuyến tính trù mật đếm được khác rỗng không có điểm đầu mút đều đẳng cấu với $\mathbb{Q}$ (@exr:wo-embed-in-q).
 
 Chiều ngược lại có sẵn: một tập con của $\mathbb{Q}$ là đếm được, vì $\mathbb{Q}$ đếm được. Vậy các số thứ tự đếm được đúng là các kiểu của các tập con được sắp tốt của $\mathbb{Q}$. Điều tương tự đúng với $\mathbb{R}$ thay cho $\mathbb{Q}$: một tập con được sắp tốt của $\mathbb{R}$ là đếm được, mặc dù $\mathbb{R}$ thì không (@exr:wo-real-countable).
 

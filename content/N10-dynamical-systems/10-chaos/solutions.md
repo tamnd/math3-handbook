@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:chao-entropy
 1. The maximum over $i < n + 1$ includes the maximum over $i < n$. So an $(n, \varepsilon)$-separated set is $(n + 1, \varepsilon)$-separated.
 2. $h(f) = 0$, since $d(f(x), f(y)) \le d(x, y)$ gives $d_n = d$ (@exr:chao-rotation-entropy).
-3. $\log 3$, and $\log(1 + \sqrt3) = 1.005$, the Perron root of the matrix with rows $(1, 1, 1)$, $(1, 1, 1)$ and $(1, 1, 0)$, whose characteristic polynomial is $-x (x^2 - 2x - 2)$.
+3. $\log 3$, and $\log(1 + \sqrt3) = 1.005$, the logarithm of the Perron root of the matrix with rows $(1, 1, 1)$, $(1, 1, 1)$ and $(1, 1, 0)$, whose characteristic polynomial is $-x (x^2 - 2x - 2)$.
 :::
 
 ::: answer chk:chao-interval-entropy

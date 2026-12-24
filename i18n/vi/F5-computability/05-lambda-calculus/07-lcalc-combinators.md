@@ -1,12 +1,12 @@
 ---
 title: "Tổ hợp tử"
 source: content/F5-computability/05-lambda-calculus/07-lcalc-combinators.md
-source_hash: "9f122601"
+source_hash: "0727cf4a"
 translator: agent
 reviewed_by: ""
 ---
 
-Năm 1924 Schönfinkel chỉ ra rằng có thể loại bỏ chúng: hai hạng thức cố định và phép áp dụng là đủ.
+Năm 1924 Schönfinkel chỉ ra rằng có thể loại bỏ các biến ràng buộc: hai hạng thức cố định và phép áp dụng là đủ.
 
 Một **tổ hợp tử** là một λ-hạng thức đóng. Ba tổ hợp tử có tên riêng:
 $$ \mathsf{I} = \lambda x.\, x, \qquad \mathsf{K} = \lambda x y.\, x, \qquad \mathsf{S} = \lambda x y z.\, x z (y z). $$ {#eq:lcalc-ski}

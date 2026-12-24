@@ -1,7 +1,7 @@
 ---
 title: Điều mà dữ kiện giải tích che giấu
 source: content/N9-partial-differential-equations/01-examples-classification/07-pcl-limits.md
-source_hash: "85e2a41f"
+source_hash: "14dc185f"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Liệu có thể có một nghiệm thứ hai với cùng dữ kiện mà chỉ 
 Cho $L$ là một toán tử tuyến tính cấp $m$ với hệ số giải tích thực trên một tập mở $U \subseteq \mathbb{R}^n$. Cho $S \subset U$ là một mặt lớp $C^\infty$ không đặc trưng tại một điểm $P$. Cho $u$ thuộc lớp $C^m$ gần $P$ với $Lu = 0$, và cho $u$ cùng mọi đạo hàm cấp nhỏ hơn $m$ của nó bằng $0$ trên $S$. Khi đó $u = 0$ gần $P$. Holmgren đã chứng minh điều này năm 1901 [@holmgren1901]. Các chứng minh có trong [@john1982, Chapter 3] và [@hormander1983, Chapter VIII].
 :::
 
-Vậy bài toán Hadamard có nhiều nhất một nghiệm lớp $C^2$. Nó có tính chất thứ hai của @def:pcl-well-posed, nhưng không có tính chất thứ nhất và thứ ba. Với phương trình truyền nhiệt, định lý Holmgren không nói gì về đường thẳng $t = 0$, vì đường này là đặc trưng. Chương 5 dựng một nghiệm trơn của phương trình truyền nhiệt trên $\mathbb{R} \times \mathbb{R}$ bằng $0$ với $t \le 0$ và khác $0$ với $t > 0$.
+Vậy bài toán Hadamard có nhiều nhất một nghiệm lớp $C^2$. Nó có tính chất thứ hai của @def:pcl-well-posed, nhưng không có tính chất thứ nhất và thứ ba. Với phương trình truyền nhiệt, định lý Holmgren không nói gì về đường thẳng $t = 0$, vì đường này là đặc trưng. Chương 5 dựng một nghiệm trơn của phương trình truyền nhiệt trên $\mathbb{R} \times \mathbb{R}$ bằng $0$ với $t \le 0$ và không đồng nhất bằng $0$ với $t > 0$.
 
 | Bài toán | Tồn tại | Duy nhất | Phụ thuộc liên tục |
 | --- | --- | --- | --- |

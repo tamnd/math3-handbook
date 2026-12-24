@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/10-compact-classification/solutions.md
-source_hash: "0ccfd83d"
+source_hash: "f85eeccd"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ccls-computing
-1. Ma trận $(2\ 0)$ có phần tử đường chéo $2$, nên $\pi_1 \cong \mathbb{Z}/2 \times \mathbb{Z}$. Ma trận $(1\ 1)$ có phần tử đường chéo $1$, nên $Z(G) \cong U(1)$. Nghiệm không phải là một bội, và đối nghiệm là hai lần $(1, 0)$. Vậy đây là $SO(3) \times U(1)$.
+1. Ma trận $(2\ 0)$ có phần tử đường chéo $2$, nên $\pi_1 \cong \mathbb{Z}/2 \times \mathbb{Z}$. Ma trận $(1\ 1)$ có phần tử đường chéo $1$, nên $Z(G) \cong U(1)$. Nghiệm không phải là $m$ lần một phần tử của dàn của nó với $m \ge 2$ nào, và đối nghiệm là hai lần $(1, 0)$. Vậy đây là $SO(3) \times U(1)$.
 2. Không có hàng nào. Vậy thuật toán trả về $\pi_1 \cong \mathbb{Z}^r$ và $Z(G) \cong U(1)^r$.
 3. Nhóm con giữ cố định $e_1$ và $e_2$ là $SU(2)$, nên số chiều là $3$.
 :::

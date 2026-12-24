@@ -119,7 +119,7 @@ The map $k \mapsto \chi_k$ carries the characters of $\hat G$ to those of $\math
 :::
 
 ::: hint exr:fagr-dirichlet-four
-1. The series is $1 - 3^{-s} + 5^{-s} - \cdots$, with terms that decrease to $0$. For $s = 1$ integrate $\frac{1}{1 + x^2} = 1 - x^2 + \dots \pm x^{2n} + r_n(x)$ over $[0, 1]$, with $|r_n(x)| \le x^{2n+2}$.
+1. The series is $1 - 3^{-s} + 5^{-s} - \cdots$, with terms whose absolute values decrease to $0$. For $s = 1$ integrate $\frac{1}{1 + x^2} = 1 - x^2 + \dots \pm x^{2n} + r_n(x)$ over $[0, 1]$, with $|r_n(x)| \le x^{2n+2}$.
 2. Expand the finite product over $p \le P$ in geometric series, and use the unique factorization of $n$. The logarithm of the product differs from $\sum_p \chi(p) p^{-s}$ by at most $\sum_p p^{-2s}$, since $|\log(1 - u) + u| \le u^2$ for $|u| \le \frac12$.
 3. Use @eq:fagr-prime-sum for $a = 1$ and $a = 3$. The term with $\chi_0$ tends to infinity.
 :::

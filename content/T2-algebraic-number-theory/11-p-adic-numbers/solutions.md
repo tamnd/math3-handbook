@@ -106,7 +106,7 @@ Let $x \neq 0$ and let $t$ be the real number with $\lvert x \rvert_1 = \lvert y
 :::
 
 ::: solution exr:padl-quadratic-extensions
-A quadratic extension of a field of characteristic $0$ is $\mathbb{Q}_p(\sqrt d)$, where $d \in \mathbb{Q}_p^\times$ is not a square. Suppose that $\mathbb{Q}_p(\sqrt d)$ contains a square root of $d'$, where $d'$ is not a square. Then $d' = (u + w\sqrt d)^2$ with $u, w \in \mathbb{Q}_p$, so $2uw = 0$. Since $d'$ is not a square, $w \neq 0$ and $u = 0$, and $d' = dw^2$. Conversely if $d' = dw^2$, the two fields are the same. So the quadratic extensions correspond to the classes of $\mathbb{Q}_p^\times$ modulo the squares other than the class of $1$. By @prop:padl-squares there are $4 - 1 = 3$ for odd $p$ and $8 - 1 = 7$ for $p = 2$.
+A quadratic extension of $\mathbb{Q}_p$ is $\mathbb{Q}_p(\sqrt d)$, where $d \in \mathbb{Q}_p^\times$ is not a square. Suppose that $\mathbb{Q}_p(\sqrt d)$ contains a square root of $d'$, where $d'$ is not a square. Then $d' = (u + w\sqrt d)^2$ with $u, w \in \mathbb{Q}_p$, so $2uw = 0$. Since $d'$ is not a square, $w \neq 0$ and $u = 0$, and $d' = dw^2$. Conversely if $d' = dw^2$, the two fields are the same. So the quadratic extensions correspond to the classes of $\mathbb{Q}_p^\times$ modulo the squares other than the class of $1$. By @prop:padl-squares there are $4 - 1 = 3$ for odd $p$ and $8 - 1 = 7$ for $p = 2$.
 :::
 
 ::: solution exr:padl-density

@@ -1,7 +1,7 @@
 ---
 title: "Khi sự hội tụ hỏng"
 source: content/A10-homological-algebra/09-double-filtered/07-dbcx-fails.md
-source_hash: "4eb9d70c"
+source_hash: "2190af27"
 translator: agent
 reviewed_by: ""
 ---

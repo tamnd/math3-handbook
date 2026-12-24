@@ -1,7 +1,7 @@
 ---
 title: "Hai tâm cố định"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/06-hjac-two-centers.md
-source_hash: "867c76ed"
+source_hash: "d061146a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Dọc theo các nghiệm Runge-Kutta, cho đến $t = 20$ và $t = 40$, các gi�
 :::
 
 ::: figure fig:hjac-two-centers {fig=c8-hjac-two-centers width=1.0}
-Hai chuyển động quanh các tâm $(\pm1, 0)$ có cường độ $0.2$ và $1$. (a) Chuyển động ở lại bên trong elip và bên phải hypebol (nét đứt). (b) Chuyển động ở lại giữa hai elip cùng tiêu điểm (nét đứt).
+Hai chuyển động quanh các tâm $(\pm1, 0)$ có cường độ $0.2$ và $1$. (a) Chuyển động ở lại bên trong elip và bên phải hypebol (đều là nét đứt). (b) Chuyển động ở lại giữa hai elip cùng tiêu điểm (nét đứt).
 :::
 
 ## Tọa độ parabolic

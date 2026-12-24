@@ -1,0 +1,3 @@
+# The alt text of figs/P8/p8-gnc-sequence.py in Vietnamese.
+alt:
+  p8-gnc-sequence: "Ba bản sao của một hình tròn có một đuôi mỏng ở bên phải, với nhiều chấm nhỏ. Trong bản thứ nhất, mọi chấm được nối với một chấm lớn. Trong bản thứ hai, mỗi chấm được nối với chấm gần nhất trong 4 chấm lớn, và trong bản thứ ba với chấm gần nhất trong 16 chấm lớn. Các đoạn thẳng ngắn dần."

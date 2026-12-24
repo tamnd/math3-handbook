@@ -1,7 +1,7 @@
 ---
 title: Ma trận xác định dương
 source: content/A1-linear-algebra/12-symmetric/04-positive-definite.md
-source_hash: "687269bc"
+source_hash: "9c9b3879"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Ma trận $K = \begin{bmatrix} 2 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 2 \end{bmat
 5. Phần tử trụ: $2$, $\tfrac32$, $\tfrac43$, chính là các thương $\tfrac21$, $\tfrac32$, $\tfrac43$ của @eq:pivot-minors.
 :::
 
-Nên dùng tiêu chuẩn nào? Với một ma trận $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ cỡ $2 \times 2$, tiêu chuẩn định thức con nhanh nhất: $a > 0$ và $ac - b^2 > 0$. Với ma trận lớn, tiêu chuẩn 5 dưới dạng phân tích Cholesky của @sec:cholesky là phương pháp mà các chương trình dùng, với chi phí khoảng $n^3/3$ phép nhân. Tiêu chuẩn 3 dành cho chứng minh: một ma trận có dạng $R^{\mathsf T}R$, chẳng hạn ma trận $A^{\mathsf T}A$ của @ex:gram, là nửa xác định dương, và xác định dương khi các cột của $R$ độc lập tuyến tính (@exr:sym-ata). Tiêu chuẩn 1 là định nghĩa, và nó hữu ích để chứng minh rằng tổng của các ma trận xác định dương là xác định dương (@exr:sym-sum-pd).
+Nên dùng tiêu chuẩn nào? Với một ma trận $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ cỡ $2 \times 2$, tiêu chuẩn định thức con nhanh nhất: $a > 0$ và $ac - b^2 > 0$. Với ma trận lớn, tiêu chuẩn 5 dưới dạng phân tích Cholesky của @sec:cholesky là phương pháp mà các chương trình dùng, với chi phí khoảng $n^3/3$ phép toán. Tiêu chuẩn 3 dành cho chứng minh: một ma trận có dạng $R^{\mathsf T}R$, chẳng hạn ma trận $A^{\mathsf T}A$ của @ex:gram, là nửa xác định dương, và xác định dương khi các cột của $R$ độc lập tuyến tính (@exr:sym-ata). Tiêu chuẩn 1 là định nghĩa, và nó hữu ích để chứng minh rằng tổng của các ma trận xác định dương là xác định dương (@exr:sym-sum-pd).
 
 Với một ma trận nửa xác định, các tiêu chuẩn 1, 2 và 3 vẫn đúng khi thay “$> 0$” bằng “$\ge 0$” và cho phép $R$ bất kỳ trong tiêu chuẩn 3, với cùng các chứng minh. Tiêu chuẩn 4 không chuyển sang được: ma trận $\begin{bmatrix} 0 & 0 \\ 0 & -1 \end{bmatrix}$ có các định thức con chính góc là 0 và 0, nhưng năng lượng $-y^2$ của nó âm. @exr:sym-sylvester-semidefinite đưa ra tiêu chuẩn đúng.
 

@@ -10,7 +10,7 @@ V. I. Levenshtein defined the distance of insertions, deletions and reversals of
 
 ## Where it goes
 
-Chapter 9 finds maximum flows, where the augmenting paths come from a search and not from a table. Chapter 10 matches strings, and its automata are tables over prefixes, as in @sec:dyp-sequences. Chapter 12 proves that subset sum, the knapsack problem and the travelling salesman problem are NP-complete or NP-hard, so that the pseudo-polynomial and exponential tables of this chapter are the expected form. C6 treats shortest paths in more depth, and D15 Randomized Algorithms, C7 Combinatorial Optimization and D25 treat approximate solutions of the knapsack problem and the travelling salesman problem. N3 studies the edit distance as one example of a metric.
+Chapter 9 finds maximum flows, where the augmenting paths come from a search and not from a table. Chapter 10 matches strings, and its automata are tables over prefixes, as in @sec:dyp-sequences. Chapter 12 proves that subset sum, the knapsack problem and the travelling salesman problem are NP-complete or NP-hard, so that the pseudo-polynomial and exponential tables of this chapter are the expected form. Chapter 6 treats shortest paths in more depth, and D15 Randomized Algorithms, C7 Combinatorial Optimization and D25 treat approximate solutions of the knapsack problem and the travelling salesman problem. N3 studies the edit distance as one example of a metric.
 
 ## Other books
 

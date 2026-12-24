@@ -792,7 +792,7 @@
     en: Markov triple
     vi: bộ ba Markov
   forms:
-    en: [Markov triples, Markov number, Markov numbers]
+    en: [Markov triples]
   home: T1/12-olympiad-methods/03-oly-vieta
   prerequisites: [vieta-jumping]
 - id: primitive-prime-divisor
@@ -3504,3 +3504,120 @@
     vi: phương trình Lind-Reichardt
   home: T5/12-hasse-minkowski/07-lhmk-failure
   prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]
+- id: badly-approximable-vector
+  term:
+    en: badly approximable vector
+    vi: vectơ xấp xỉ kém
+  forms:
+    en: [badly approximable vectors]
+    vi: [các vectơ xấp xỉ kém]
+  home: T8/01-dirichlet/03-dgeo-bad
+  prerequisites: [linear-forms-theorem, best-approximation]
+- id: successive-minima
+  term:
+    en: successive minima
+    vi: các cực tiểu liên tiếp
+  forms:
+    en: [successive minimum]
+    vi: [cực tiểu liên tiếp]
+  home: T8/01-dirichlet/04-dgeo-minima
+  prerequisites: [euclidean-lattice, minkowski-convex-body-theorem]
+- id: minkowski-second-theorem
+  term:
+    en: Minkowski's second theorem
+    vi: định lý Minkowski thứ hai
+  home: T8/01-dirichlet/05-dgeo-second
+  prerequisites: [successive-minima, lattice-covolume]
+- id: polar-convex-body
+  term:
+    en: polar body
+    vi: vật đối cực
+  forms:
+    en: [polar bodies]
+    vi: [các vật đối cực]
+  home: T8/01-dirichlet/06-dgeo-transference
+  prerequisites: [euclidean-lattice]
+- id: khinchin-transference-principle
+  term:
+    en: Khinchin's transference principle
+    vi: nguyên lý chuyển của Khinchin
+  home: T8/01-dirichlet/06-dgeo-transference
+  prerequisites: [minkowski-second-theorem, polar-convex-body]
+- id: kronecker-approximation-theorem
+  term:
+    en: Kronecker's approximation theorem
+    vi: định lý xấp xỉ Kronecker
+  home: T8/01-dirichlet/07-dgeo-kronecker
+  prerequisites: [minkowski-second-theorem, polar-convex-body]
+- id: lll-reduced-basis
+  term:
+    en: LLL-reduced basis
+    vi: cơ sở rút gọn LLL
+  forms:
+    en: [LLL-reduced bases]
+    vi: [các cơ sở rút gọn LLL]
+  home: T8/01-dirichlet/08-dgeo-lll
+  prerequisites: [successive-minima]
+# T8 Diophantine Approximation, Chapter 2
+- id: lagrange-spectrum
+  term:
+    en: Lagrange spectrum
+    vi: phổ Lagrange
+  home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
+  prerequisites: [continued-fraction, irrational-number]
+- id: markov-spectrum
+  term:
+    en: Markov spectrum
+    vi: phổ Markov
+  home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
+  prerequisites: [lagrange-spectrum]
+- id: markov-number
+  term:
+    en: Markov number
+    vi: số Markov
+  forms:
+    en: [Markov numbers]
+  home: T8/02-continued-fractions-revisited/04-dcfr-markov
+  prerequisites: [markov-triple]
+- id: markov-theorem
+  term:
+    en: Markov's theorem on the spectrum
+    vi: định lý Markov về phổ
+  home: T8/02-continued-fractions-revisited/04-dcfr-markov
+  prerequisites: [markov-number, lagrange-spectrum]
+- id: euler-continued-fraction-e
+  term:
+    en: continued fraction of $e$
+    vi: liên phân số của $e$
+  home: T8/02-continued-fractions-revisited/05-dcfr-e
+  prerequisites: [continued-fraction]
+- id: pade-approximant
+  term:
+    en: Padé approximant
+    vi: xấp xỉ Padé
+  forms:
+    en: [Padé approximants]
+  home: T8/02-continued-fractions-revisited/05-dcfr-e
+  prerequisites: [continued-fraction]
+- id: irrationality-exponent
+  term:
+    en: irrationality exponent
+    vi: số mũ vô tỉ
+  forms:
+    en: [irrationality exponents]
+  home: T8/02-continued-fractions-revisited/06-dcfr-exponent
+  prerequisites: [cf-convergent, irrational-number]
+- id: three-distance-theorem
+  term:
+    en: three-distance theorem
+    vi: định lý ba khoảng cách
+  forms:
+    en: [three-gap theorem]
+  home: T8/02-continued-fractions-revisited/07-dcfr-three-distances
+  prerequisites: [cf-convergent]
+- id: zaremba-conjecture
+  term:
+    en: Zaremba's conjecture
+    vi: giả thuyết Zaremba
+  home: T8/02-continued-fractions-revisited/08-dcfr-small
+  prerequisites: [partial-quotient]

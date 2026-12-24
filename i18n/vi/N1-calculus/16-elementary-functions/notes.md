@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N1-calculus/16-elementary-functions/notes.md
-source_hash: "812630dd"
+source_hash: "2eeea999"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Johann Heinrich Lambert chứng minh năm 1768 rằng $\pi$ là số vô tỉ. �
 
 ## Đi tiếp từ đây
 
-Chương 17 gặp lại $\exp$, $\sin$ và $\cos$ như các nghiệm của các phương trình vi phân $y' = ky$ và $y'' = -y$, và @exr:elem-exp-unique là trường hợp đầu tiên của định lý về tính duy nhất trong chương đó. Tích phân $\pi = 4\int_0^1 dt/(1 + t^2)$ là một bài kiểm tra cho các phương pháp tính gần đúng tích phân ở các chương sau, và công thức Machin (@alg:machin) tính $\pi$ đến một nghìn chữ số từ chuỗi của arctang. N2, Chương 3 định nghĩa độ dài của một đường cong và chứng minh rằng cung của đường tròn đơn vị từ $(1, 0)$ đến $(\cos t, \sin t)$ có độ dài $t$, nên $\pi$ bằng nửa độ dài của đường tròn. Hàm mũ phức, và cùng với nó $e^{ix} = \cos x + i \sin x$, xuất hiện trong tập sách về giải tích phức, nơi $\exp$, $\sin$ và $\cos$ có cùng chuỗi như ở đây.
+Chương 17 gặp lại $\exp$, $\sin$ và $\cos$ như các nghiệm của các phương trình vi phân $y' = ky$ và $y'' = -y$, và @exr:elem-exp-unique là trường hợp đầu tiên của định lý về tính duy nhất trong chương đó. Tích phân $\pi = 4\int_0^1 dt/(1 + t^2)$ là một bài kiểm tra cho các phương pháp tính gần đúng tích phân ở Chương 13, và công thức Machin (@alg:machin) tính $\pi$ đến một nghìn chữ số từ chuỗi của arctang. N2, Chương 3 định nghĩa độ dài của một đường cong và chứng minh rằng cung của đường tròn đơn vị từ $(1, 0)$ đến $(\cos t, \sin t)$ có độ dài $t$, nên $\pi$ bằng nửa độ dài của đường tròn. Hàm mũ phức, và cùng với nó $e^{ix} = \cos x + i \sin x$, xuất hiện trong tập sách về giải tích phức, nơi $\exp$, $\sin$ và $\cos$ có cùng chuỗi như ở đây.
 
 ## Sách khác
 

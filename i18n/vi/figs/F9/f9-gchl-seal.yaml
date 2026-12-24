@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-gchl-seal.py in Vietnamese.
+'the tree so far': 'cây đã dựng'
+alt:
+  f9-gchl-seal: "Một cây nằm dưới một đường ngang với nhãn T_alpha. Ba đường đi đậm đi từ gốc lên đến đường ngang này, và mỗi đường đi qua một đỉnh có vòng tròn. Các vòng tròn ở những độ cao khác nhau. Đỉnh x nằm dưới vòng tròn của đường đi qua x, đỉnh x' nằm trên vòng tròn của đường đi qua x', còn đỉnh x'' chính là một vòng tròn. Ở đầu trên của mỗi đường đi có một đỉnh mới trên đường ngang, và từ đỉnh này có các đoạn ngắn dẫn đến những đỉnh về sau."

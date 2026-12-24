@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G5-algebraic-topology/02-fundamental-group/summary.md
-source_hash: "c26c626b"
+source_hash: "e2ebc34b"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - Các đường và các đồng luân trong đường tròn nâng được một cách duy nhất lên đường thẳng. Bậc của một vòng là độ thay đổi của phép nâng của nó, và nó cho $\pi_1(S^1) \cong \mathbb{Z}$ và $\pi_1(T^2) \cong \mathbb{Z}^2$ (@prop:fgrp-path-lifting, @prop:fgrp-homotopy-lifting, @thm:fgrp-circle, @cor:fgrp-torus).
 - Hai ánh xạ $S^1 \to S^1$ đồng luân khi và chỉ khi chúng có cùng bậc, và bậc của một hợp thành là tích các bậc. Hình số tám không đơn liên và không tương đương đồng luân với đường tròn (@prop:fgrp-circle-classes, @ex:fgrp-figure-eight).
 - Đĩa không có phép co rút nào lên biên của nó, nên mỗi ánh xạ $D^2 \to D^2$ có một điểm bất động. Mỗi đa thức phức bậc dương có một nghiệm, $S^n$ đơn liên với $n \ge 2$, và $\mathbb{R}^2 \not\cong \mathbb{R}^n$ với $n \ge 3$ (@cor:fgrp-no-retraction, @thm:fgrp-brouwer, @cor:fgrp-algebra, @prop:fgrp-sphere, @cor:fgrp-plane-not-space).
-- Định lý điểm bất động đúng cho mỗi tập lồi compact trong mặt phẳng. Nó cho một vectơ riêng dương của một ma trận $3 \times 3$ có các phần tử dương, và một trường vectơ trên đĩa hướng ra ngoài trên biên thì có một không điểm (@ex:fgrp-positive-matrix, @ex:fgrp-vector-field).
+- Định lý điểm bất động đúng cho mỗi tập lồi compact khác rỗng trong mặt phẳng. Nó cho một vectơ riêng dương của một ma trận $3 \times 3$ có các phần tử dương, và một trường vectơ trên đĩa hướng ra ngoài trên biên thì có một không điểm (@ex:fgrp-positive-matrix, @ex:fgrp-vector-field).
 - Mỗi ánh xạ $S^2 \to \mathbb{R}^2$ nhận cùng một giá trị tại hai điểm xuyên tâm đối nào đó (@thm:fgrp-borsuk-ulam-two).
 - Với một vòng đa giác, bậc quanh $0$ là tổng các bước góc chia cho $2\pi$, hoặc là số đếm có dấu các lần cắt một tia (@alg:fgrp-winding, @alg:fgrp-crossing). Mục 2.7 chỉ ra rằng bậc quanh $0$ là số vòng quấn của N2.
 

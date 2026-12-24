@@ -1,14 +1,14 @@
 ---
 title: "Các công thức"
 source: content/T5-local-fields/11-hilbert-symbol/05-lqfm-formulas.md
-source_hash: "ab286569"
+source_hash: "b3aa1780"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $q$ lẻ. Với một phần tử khả nghịch $u \in U_K$, ta cho $\left(\frac u\pi\right)$ bằng $1$ nếu lớp của $u$ trong $k$ là một bình phương, và bằng $-1$ nếu không. Với $K = \mathbb{Q}_p$ và một số nguyên $u$, đây là [[legendre-symbol|ký hiệu Legendre]] $\left(\frac up\right)$. Vì $k^{\times 2}$ có chỉ số $2$ trong $k^\times$ nên ký hiệu này có tính nhân theo $u$. Ngoài ra, $\left(\frac{-1}\pi\right) = (-1)^{(q - 1)/2}$, vì $k^\times$ là nhóm cyclic cấp $q - 1$.
 
-Với một phần tử khả nghịch $u$ của $\mathbb{Z}_2$, ta gọi $e(u)$ và $o(u)$ là các lớp modulo $2$ của các số nguyên
+Với một phần tử khả nghịch $u$ của $\mathbb{Z}_2$, ta gọi $e(u)$ và $o(u)$ là các lớp modulo $2$ của các số nguyên $2$-adic
 $$ e(u) = \frac{u - 1}2 , \qquad o(u) = \frac{u^2 - 1}8 . $$ {#eq:lqfm-eo}
 Chúng chỉ phụ thuộc vào $u$ modulo $8$:
 
@@ -78,7 +78,7 @@ Bốn hàng và bốn cột đầu tiên là các lớp $1, 3, 5, 7$ của các 
 :::
 
 ::: pitfall pit:lqfm-diagonal (Ký hiệu của một số với chính nó)
-Nói chung $(a, a)$ không bằng $1$. Các quy tắc đúng là $(a, -a) = 1$ và $(a, a) = (a, -1)$. Phương trình $z^2 = ax^2 + ay^2$ có nghiệm khi và chỉ khi $a$ là một chuẩn từ $K(\sqrt{-1})$, tức là khi $a$ là tổng của hai bình phương trong $K$.
+Ký hiệu $(a, a)$ không nhất thiết bằng $1$. Các quy tắc đúng là $(a, -a) = 1$ và $(a, a) = (a, -1)$. Phương trình $z^2 = ax^2 + ay^2$ có nghiệm khi và chỉ khi $a$ là một chuẩn từ $K(\sqrt{-1})$, tức là khi $a$ là tổng của hai bình phương trong $K$.
 :::
 
 ## Một chứng minh chỉ dùng các bình phương

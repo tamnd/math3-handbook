@@ -50,7 +50,7 @@ So the product is $P$.
 
 ::: answer chk:lpos-terjanian
 1. The values are $-1$, $1 - 2 = -1$, $3 + 3 - 3 = 3$ and $-1 + 3 - 3 = -1$. All are $3$ modulo $4$.
-2. Over $\mathbb{Q}_2$ it has none. We showed that $f \not\equiv 0 \pmod 4$ at each point with an odd entry. In $\mathbb{R}$ it has one: $f$ has the value $-1$ and the value $3$ at nonzero points. We join them by a path that does not meet $0$, and use the intermediate value theorem.
+2. Over $\mathbb{Q}_2$ it has none. We showed that $f \not\equiv 0 \pmod 4$ at each point with an odd entry. In $\mathbb{R}$ it has one: $f$ has the value $-1$ and the value $3$ at nonzero points. We join the two points by a path that does not meet $0$, and use the intermediate value theorem.
 3. No. The form $x_1^2 + \dots + x_n^2$ of degree $2$ has only the trivial zero for each $n$.
 :::
 

@@ -25,7 +25,7 @@ Part 1: the inequality is the first identity of @eq:ltwo-projection with $P = \s
 
 The proof needs only that the Fejér kernels are good kernels (@def:fejr-good-kernel), which @prop:fejr-fejer-formula shows. A2 Section 8.7 drew the sums of $|c_k|^2$ for the sawtooth, which stay below $\frac{\pi^2}{12}$ (@fig:cip-bessel-bars), and left to analysis the proof that they reach it. Part 2 is that proof.
 
-@fig:ltwo-fejer compares the two errors for the square wave $f$. The error of $S_N f$ is the energy of the coefficients with $|n| > N$. The coefficients of $f - \sigma_N f$ are $\frac{|n|}{N + 1} \hat f(n)$ for $|n| \le N$ and $\hat f(n)$ for $|n| > N$, so its error is larger.
+@fig:ltwo-fejer compares the two errors for the square wave $f$. The square of the error of $S_N f$ is the energy of the coefficients with $|n| > N$. The coefficients of $f - \sigma_N f$ are $\frac{|n|}{N + 1} \hat f(n)$ for $|n| \le N$ and $\hat f(n)$ for $|n| > N$, so its error is larger.
 
 ::: figure fig:ltwo-fejer {fig=n8-ltwo-fejer width=0.95}
 (a) The errors $\lVert f - S_N f \rVert_2$ (dots) and $\lVert f - \sigma_N f \rVert_2$ (circles) for the square wave $f$ and $N = 1, \dots, 40$. At $N = 1$ they are $0.4352$ and $0.6262$. (b) The same errors times $\sqrt N$, up to $N = 400$, which tend to $\frac{2}{\pi} \approx 0.6366$ and $\frac{2\sqrt2}{\pi} \approx 0.9003$.

@@ -1,7 +1,7 @@
 ---
 title: Cặp có thứ tự như những tập hợp
 source: content/F3-set-theory/02-relations-naturals/01-zrel-pairs.md
-source_hash: "5ff04b66"
+source_hash: "26e276fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Với các tập hữu hạn di truyền, phép lập cặp là một phép tín
 3. coordinates($[s, p]$): $a$ = phần tử duy nhất của $s$, $b$ = phần tử duy nhất của $p$ không nằm trong $s$; trả về $(a, b)$
 :::
 
-Mã của cặp là $2^s + 2^p$, và khi $b$ gần 64 thì mã này có hơn $2^{63}$ chữ số. Vì vậy `KPair` trong gói examples/F3/hfset trả về mã của hai phần tử của cặp, chứ không trả về mã của cặp.
+Mã của cặp là $2^s + 2^p$, và khi $b$ gần 64 thì mã này có hơn $2^{63}$ chữ số nhị phân. Vì vậy `KPair` trong gói examples/F3/hfset trả về mã của hai phần tử của cặp, chứ không trả về mã của cặp.
 
 ```go file=examples/F3/hfset/hfset.go region=pair
 s := uint64(1) << a // the code of {a}

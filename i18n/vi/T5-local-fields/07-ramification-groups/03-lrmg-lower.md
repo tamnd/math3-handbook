@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm phân nhánh"
 source: content/T5-local-fields/07-ramification-groups/03-lrmg-lower.md
-source_hash: "d96eb2ce"
+source_hash: "b70bf450"
 translator: agent
 reviewed_by: ""
 ---
