@@ -72,8 +72,7 @@ For each map $\varphi(x) = Ux + b$ with $U$ orthogonal there is exactly one unit
 ::: proof
 *The map $u$.* By @prop:hilb-zorn and @thm:hilb-parseval we may take $\mathcal{H} = \ell^2(I)$, the space of the real families $x = (x_i)_{i \in I}$ with $\sum x_i^2 < \infty$. For $k \geq 0$ let $x^{\otimes k} \in \ell^2(I^k)$ be the family with the entry $x_{i_1}x_{i_2} \cdots x_{i_k}$ at the place $(i_1, \dots, i_k)$. For $k = 0$ it is the number $1$. We multiply out the $k$-th power of the absolutely convergent sum $\langle x, y \rangle = \sum_i x_iy_i$ and get
 $$ \langle x^{\otimes k}, y^{\otimes k} \rangle = \langle x, y \rangle^k . $$
-So $\operatorname{EXP}(x) = \big( x^{\otimes k}/\sqrt{k!} \big)_{k \geq 0}$ is a vector of the complex Hilbert space $\bigoplus_{k \geq 0} \ell^2(I^k)$, and $\langle \operatorname{EXP}(x), \operatorname{EXP}(y) \rangle = \sum_k \langle x, y \rangle^k/k! = e^{\langle x, y \rangle}$.
-Let $u(x) = e^{-\|x\|^2/2}\operatorname{EXP}(x)$. Then $\langle u(x), u(y) \rangle$ is $e$ to the power $\langle x, y \rangle - \frac12\|x\|^2 - \frac12\|y\|^2 = -\frac12\|x - y\|^2$. Let $\mathcal{E}$ be the closure of the span of all $u(x)$.
+So $\operatorname{EXP}(x) = \big( x^{\otimes k}/\sqrt{k!} \big)_{k \geq 0}$ is a vector of the complex Hilbert space $\bigoplus_{k \geq 0} \ell^2(I^k)$, and $\langle \operatorname{EXP}(x), \operatorname{EXP}(y) \rangle = \sum_k \langle x, y \rangle^k/k! = e^{\langle x, y \rangle}$. Let $u(x) = e^{-\|x\|^2/2}\operatorname{EXP}(x)$. Then $\langle u(x), u(y) \rangle$ is $e$ to the power $\langle x, y \rangle - \frac12\|x\|^2 - \frac12\|y\|^2 = -\frac12\|x - y\|^2$. Let $\mathcal{E}$ be the closure of the span of all $u(x)$.
 
 *The operators.* Let $c_1, \dots, c_n$ be complex numbers and $x_1, \dots, x_n \in \mathcal{H}$. Since $\varphi$ keeps distances,
 $$ \Big\| \sum_j c_j\,u(\varphi(x_j)) \Big\|^2 = \sum_{j,k} c_j\bar c_k\,e^{-\|x_j - x_k\|^2/2} = \Big\| \sum_j c_j\,u(x_j) \Big\|^2 . $$

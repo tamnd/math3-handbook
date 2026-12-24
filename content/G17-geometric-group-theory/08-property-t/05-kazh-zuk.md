@@ -57,7 +57,7 @@ All $n(s)$ are positive and $S$ generates $G$, so $\ker T$ is the space of the f
 
 From a presentation we do not see at once which products of generators are generators, or whether two generators are equal in the group. So we now define a graph from the relations, with formal letters.
 
-Let $X$ be a finite set, and let $R$ be a finite list of words $xyz$ of length $3$ in the letters $X \sqcup X^{-1}$ that are cyclically reduced: no two letters that follow each other in the cyclic order $x, y, z, x$ are inverse. Let $L(X, R)$ be the graph with the $2|X|$ vertices $X \sqcup X^{-1}$ in which each word $xyz$ of the list gives three edges:
+Let $X$ be a finite set, and let $R$ be a finite list of words $xyz$ of length $3$ in the letters $X \sqcup X^{-1}$. We suppose that they are cyclically reduced: no two letters that follow each other in the cyclic order $x, y, z, x$ are inverse. Let $L(X, R)$ be the graph with the $2|X|$ vertices $X \sqcup X^{-1}$ in which each word $xyz$ of the list gives three edges:
 $$ \{ x^{-1}, y \} , \qquad \{ y^{-1}, z \} , \qquad \{ z^{-1}, x \} . $$
 Two vertices can have several edges between them, and the sums over neighbours count each edge.
 
@@ -103,6 +103,20 @@ Input: the number $k$ of the generators and a list of relations $xyz$ in the let
 The program finds $1 - \frac{\sqrt2}{3}$ for the seven generators up to $10^{-10}$. This is step 1.
 
 ```go file=examples/G17/property_t/link.go region=link
+// LinkGraph returns the matrix W of the link graph: W[a][b] is the number of
+// the edges between a and b.
+func LinkGraph(k int, relations []Relation) [][]float64 {
+    w := newMatrix(2 * k)
+    for _, r := range relations {
+        for i := range r {
+            a := vertex(-r[i], k)
+            b := vertex(r[(i+1)%3], k)
+            w[a][b]++
+            w[b][a]++
+        }
+    }
+    return w
+}
 ```
 
 The criterion does not apply to $SL(3, \mathbb{Z})$: a group for which it works also fixes a point in each action on a larger class of spaces, and $SL(3, \mathbb{Z})$ does not [@bekka2008, Remark 5.6.2]. For this group we use its subgroups.

@@ -72,6 +72,28 @@ Input: a finite group with $S$, a rational $\varepsilon$ less than the least pos
 In step 3 the sum of the $b_g$ is $0$, since the coefficients of $\Delta$ and of $\xi$ have the sum $0$. In @exr:kazh-frobenius you use the algorithm for a group with $21$ elements.
 
 ```go file=examples/G17/property_t/squares.go region=squares
+// Certificate takes a floating point candidate q for the square root of
+// D^2 - eps D, where D is the Laplacian. It rounds q to an element r with
+// denominator d, and returns r and a number e such that D^2 - e D is a sum of
+// squares. All steps after the rounding are exact.
+func (g *Group) Certificate(eps *big.Rat, q []float64, d int64) (Element, *big.Rat) {
+    r, sum := g.zero(), new(big.Rat)
+    for x, y := range g.Inv {
+        r[x] = big.NewRat(int64(math.Round((q[x]+q[y])/2*float64(d))), d)
+        sum.Add(sum, r[x])
+    }
+    r[0].Sub(r[0], sum) // now the sum of the coefficients is 0
+
+    lap, minus := g.Laplacian(), big.NewRat(-1, 1)
+    c := Combine(g.Product(lap, lap), new(big.Rat).Neg(eps), lap)
+    b := Combine(c, minus, g.Product(r, r)) // the residual
+    loss := new(big.Rat)
+    for x := range b {
+        n := big.NewRat(int64(g.Len[x]*g.Len[x]), 1)
+        loss.Add(loss, n.Mul(n, new(big.Rat).Abs(b[x])))
+    }
+    return r, new(big.Rat).Sub(eps, loss)
+}
 ```
 
 ## What computers have found

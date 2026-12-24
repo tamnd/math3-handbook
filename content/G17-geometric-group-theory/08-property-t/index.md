@@ -2,7 +2,11 @@
 title: "Kazhdan's property (T)"
 ---
 
-A group can act on a Hilbert space such that some vectors move by little and no vector $\neq 0$ stays fixed. For $\mathbb{Z}$ this is easy to do. For a group with property (T) it is impossible: if a finite set of its elements moves a vector by little, then the whole group fixes a vector near it. This is a condition on all actions of the group on Hilbert spaces, and yet a finite computation can prove it. Such a group fixes a point in each action on a tree. Its finite quotients give graphs with few edges that are hard to cut into two large parts.
+A group can act on a Hilbert space such that some vectors move by little and no vector $\neq 0$ stays fixed. For $\mathbb{Z}$ this is easy to do (@fig:kazh-opening). For a group with property (T) it is impossible: if a finite set of its elements moves a vector by little, then the whole group fixes a vector near it. This is a condition on all actions of the group on Hilbert spaces, and yet a finite computation can prove it. Such a group fixes a point in each action on a tree. Its finite quotients give graphs with few edges that are hard to cut into two large parts.
+
+::: figure fig:kazh-opening {fig=g17-kazh-opening width=0.9}
+The function $f_{25}$ on $\mathbb{Z}$ with the value $\frac15$ at $0, 1, \dots, 24$ (filled dots) has length $1$. Its translate $\pi(2)f_{25}$ (circles) differs from it at four points, two at each end. So $\| \pi(2)f_{25} - f_{25} \|^2 = \frac{4}{25}$.
+:::
 
 ## Goals
 

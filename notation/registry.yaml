@@ -2405,6 +2405,8 @@ symbols:
     local:
       - scope: G4
         meaning: the vector space of the smooth sections of a vector bundle E
+      - scope: G17/08-property-t
+        meaning: 'the Cayley graph of a quotient, as \Gamma(G/N)'
       - scope: D4/05-local-lemma
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
       - scope: G6/10-fuchsian-groups

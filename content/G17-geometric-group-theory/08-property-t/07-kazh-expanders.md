@@ -33,7 +33,7 @@ since $s_0$ and $s_0^{-1}$ move $f$ by the same length.
 :::
 
 ::: example ex:kazh-sl3-gaps (The groups SL(3, Z/p))
-Reduction mod a prime $p$ sends $SL(3, \mathbb{Z})$ onto $SL(3, \mathbb{Z}/p)$, since the elementary matrices generate this group too. Its order is $p^3(p^3 - 1)(p^2 - 1)$. With the six elementary matrices each vertex has $12$ edges. For $p = 2$ each $e_{ij}$ is its own inverse, and its edges are double. The gaps come from a program, and beside them stand the gaps of the cycles with the same number of vertices.
+Reduction mod a prime $p$ sends $SL(3, \mathbb{Z})$ onto $SL(3, \mathbb{Z}/p)$, since the elementary matrices generate this group too. Its order is $p^3(p^3 - 1)(p^2 - 1)$. With the six elementary matrices each vertex has $12$ edges. For $p = 2$ each $e_{ij}$ is its own inverse, and its edges are double. The gaps come from a program, and beside them stand the gaps of the cycles with the same number of vertices (@fig:kazh-gaps).
 
 | $p$ | vertices | gap for $SL(3, \mathbb{Z}/p)$ | gap of the cycle |
 |---|---|---|---|
@@ -61,6 +61,36 @@ Input: a finite group with a list of generators that contains the inverses, and 
 All eigenvalues of $\frac12(1 + A)$ are in $[0, 1]$. On the functions with the sum $0$ the largest one is $1 - \frac12\lambda_1$, and its eigenvectors win. Always $E \geq \lambda_1$, so the output is never too small, except for rounding.
 
 ```go file=examples/G17/property_t/gap.go region=gap
+// Gap returns the least positive eigenvalue of 1 - A for a connected regular
+// graph with a symmetric list of neighbours. It iterates (1 + A)/2 on the
+// functions with sum 0.
+func Gap(next [][]int32, tolerance float64) float64 {
+    n := len(next)
+    f, h := make([]float64, n), make([]float64, n)
+    x := uint64(1)
+    for i := range f { // a start with no symmetry
+        x = x*6364136223846793005 + 1442695040888963407
+        f[i] = float64(x>>40) / (1 << 24)
+    }
+    for old := math.Inf(1); ; {
+        normalize(f)
+        energy := 0.0
+        for i, row := range next {
+            mean := 0.0
+            for _, j := range row {
+                mean += f[j]
+            }
+            mean /= float64(len(row))
+            energy += f[i] * (f[i] - mean)
+            h[i] = (f[i] + mean) / 2
+        }
+        if old-energy < tolerance {
+            return energy
+        }
+        old = energy
+        f, h = h, f
+    }
+}
 ```
 
 ::: check chk:kazh-expanders

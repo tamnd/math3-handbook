@@ -8,15 +8,11 @@ But there are functions that are almost invariant. For $n \geq 1$ let $f_n$ have
 $$ \| \pi(k)f_n - f_n \|^2 = \frac{2k}{n} . $$ {#eq:kazh-shift}
 For each finite set of translations and each $\varepsilon > 0$ we find an $n$ such that all these translations move $f_n$ by less than $\varepsilon$.
 
-::: figure fig:kazh-opening {fig=g17-kazh-opening width=0.9}
-The function $f_{25}$ (filled dots) and its translate $\pi(2)f_{25}$ (circles). They differ at four points, two at each end, and $\| \pi(2)f_{25} - f_{25} \|^2 = \frac{4}{25}$.
-:::
-
 A finite group behaves differently. Let $G$ have $m$ elements, and suppose that each $g \in G$ moves a vector $v$ of length $1$ by less than $1$. The mean $\bar v = \frac1m \sum_g \pi(g)v$ is fixed by the group. Its distance from $v$ is less than $1$, so it is not $0$. Here an almost invariant vector has an invariant vector near it.
 
 For which infinite groups does an almost invariant vector always have such a reason? The question is about all actions of the group on Hilbert spaces at the same time. So it is not evident that an infinite group can have this property. Kazhdan defined it in 1967 [@kazhdan1967].
 
-We first derive what the property implies: such a group is finitely generated, and it fixes a point whenever it acts on a Hilbert space or on a tree. Then we prove the property in three ways: from the eigenvalues of a finite graph, from the motion of measures on a torus, and from an equation in the group ring that a computer can find.
+We first derive what the property implies: such a group is finitely generated, and it fixes a point whenever it acts on a Hilbert space or on a tree. Then we prove the property in three ways. The first uses the eigenvalues of a finite graph, the second the motion of measures on a torus. The third uses an equation in the group ring that a computer can find.
 
 ::: check chk:kazh-opening
 1. For which $n$ does each of the translations by $1$, $2$ and $3$ move $f_n$ by less than $\frac{1}{10}$?

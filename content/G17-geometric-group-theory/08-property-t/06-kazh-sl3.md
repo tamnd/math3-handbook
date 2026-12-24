@@ -7,7 +7,7 @@ $SL(3, \mathbb{Z})$ contains copies of $\mathbb{Z}^2$, and a copy of $SL(2, \mat
 ## Relative property (T)
 
 ::: definition def:kazh-relative (Relative property (T))
-Let $N$ be a normal subgroup of $G$. The pair $(G, N)$ has **relative property (T)** if there are a finite set $S \subseteq G$ and an $\varepsilon > 0$ such that each unitary representation of $G$ with an $(S, \varepsilon)$-invariant vector has a vector $\neq 0$ that $N$ fixes. Then $(S, \varepsilon)$ is a *Kazhdan pair of $(G, N)$*.
+Let $N$ be a normal subgroup of $G$. The pair $(G, N)$ has **relative property (T)** if there are a finite $S \subseteq G$ and an $\varepsilon > 0$ with this condition: each unitary representation of $G$ with an $(S, \varepsilon)$-invariant vector has a vector $\neq 0$ that $N$ fixes. Then $(S, \varepsilon)$ is a *Kazhdan pair of $(G, N)$*.
 :::
 
 For $N = G$ this is property (T). @lem:kazh-near holds here too, with the projection $P$ to the space $\mathcal{H}^N$ of the vectors that $N$ fixes, and with $g \in N$ in the second inequality. The proof is the same, since $\pi(g)\mathcal{H}^N = \mathcal{H}^{gNg^{-1}} = \mathcal{H}^N$.
@@ -38,7 +38,7 @@ $$ \langle \pi(m)v, v \rangle = \int_{\mathbb{T}^2} e(m \cdot \theta) \, d\mu_v(
 
 If $f \geq 0$, then $f = h^2$ with a real $h$, and $\langle \pi(f)v, v \rangle = \|\pi(h)v\|^2 \geq 0$. So by @thm:rmk-riesz there is a measure $\mu_v$ with
 $$ \langle \pi(f)v, v \rangle = \int f \, d\mu_v \qquad \text{for all continuous } f \colon \mathbb{T}^2 \to \mathbb{C} . $$ {#eq:kazh-functional}
-It is the only one with @eq:kazh-measure, since the combinations of the functions $e(m \cdot \theta)$ are dense in $C(\mathbb{T}^2)$ (@thm:sw-complex), and a finite Borel measure on $\mathbb{T}^2$ is fixed by the integrals of the continuous functions (@thm:rmk-regular).
+It is the only one with @eq:kazh-measure, since the combinations of the functions $e(m \cdot \theta)$ are dense in $C(\mathbb{T}^2)$ (@thm:sw-complex). Moreover, the integrals of the continuous functions determine a finite Borel measure on $\mathbb{T}^2$ (@thm:rmk-regular).
 
 *Part 1.* The first formula is $m = 0$. Let $f_n(\theta)$ be the mean of $e(m \cdot \theta)$ over the $n^2$ points $m$ of the box $\{ 0, \dots, n-1 \}^2$. By the formula for a geometric sum, $f_n(\theta) \to 0$ for $\theta \neq 0$, and $f_n(0) = 1$. Also $|f_n| \leq 1$. Let $v_n = \pi(f_n)v$, the mean of the vectors $\pi(m)v$ over the box. By @eq:kazh-functional and @thm:mct-dominated
 $$ \|v_n - v_k\|^2 = \int |f_n - f_k|^2 \, d\mu_v \to 0 , \qquad \|v_n\|^2 = \int |f_n|^2 \, d\mu_v \to \mu_v(\{ 0 \}) . $$
