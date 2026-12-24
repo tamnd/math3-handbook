@@ -24,8 +24,8 @@ TOUCH = (HALF + FLAT * math.cos(T), R * math.sin(T))
 slopes = np.abs(ellipse(HALF)[:, 1] / ellipse(HALF)[:, 0])
 assert slopes.max() <= TOUCH[1] / TOUCH[0] + 1e-12 and np.isclose(slopes.max(), TOUCH[1] / TOUCH[0], atol=1e-4)
 ALT = ("Two panels, one above the other. (a) Two small circles far apart, seen from the side as narrow ellipses. Lines from the point "
-       "halfway between them touch both circles and form a double cone, which is shaded. (b) The same circles, each filled by a shaded disc, and "
-       "nothing between them.")
+       "halfway between them touch both circles and form a double cone, which is shaded. (b) The same circles, each filled by a shaded "
+       "disc, and nothing between them.")
 
 
 @figure("n20-fefl-isoperimetric", size=(FULL * 0.95, 2.1), panels=2, cols=1, share=True, alt=ALT)
