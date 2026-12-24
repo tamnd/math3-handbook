@@ -78,6 +78,35 @@ The group $\pi_1(\mathbb{T} \setminus \{ 0 \})$ is free on $a$ and $b$. Up to co
 :::
 
 ```go file=examples/G17/mapping_class/twist.go region=twist
+// The images of the letters under the twists. A capital letter is the inverse of the small one.
+var (
+    TwistA = map[byte]string{'a': "a", 'A': "A", 'b': "ba", 'B': "AB"}
+    TwistB = map[byte]string{'b': "b", 'B': "B", 'a': "aB", 'A': "bA"}
+)
+
+// Apply replaces each letter of the cyclic word w by its image and cancels.
+func Apply(image map[byte]string, w string) string {
+    out := Substitute(image, w)
+    for len(out) > 1 && out[0] == out[len(out)-1]^32 {
+        out = out[1 : len(out)-1]
+    }
+    return out
+}
+
+// Substitute does the same for a word that is not cyclic.
+func Substitute(image map[byte]string, w string) string {
+    var out []byte
+    for i := range len(w) {
+        for _, c := range []byte(image[w[i]]) {
+            if n := len(out); n > 0 && out[n-1] == c^32 {
+                out = out[:n-1]
+            } else {
+                out = append(out, c)
+            }
+        }
+    }
+    return string(out)
+}
 ```
 
 For a curve the letters $b^{\pm1}$ of the reduced cyclic word count the crossings with $a$, and the letters $a^{\pm1}$ those with $b$. The word $a$ becomes $ab$ under $T_b^{-1}$ and $aba$ under $T_aT_b^{-1}$. The next step gives $ababaaba$ with the class $5a + 3b$.

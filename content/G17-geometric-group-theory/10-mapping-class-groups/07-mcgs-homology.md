@@ -38,6 +38,31 @@ For each class $c$ among $b_1$, $b_2$, all $a_i$ and all $b_i - b_{i+1}$, and fo
 :::
 
 ```go file=examples/G17/mapping_class/symplectic.go region=symplectic
+// Dot returns the algebraic intersection number in the basis a_1, b_1, ..., a_g, b_g.
+func Dot(x, y []int) int {
+    s := 0
+    for i := 0; i < len(x); i += 2 {
+        s += x[i+1]*y[i] - x[i]*y[i+1]
+    }
+    return s
+}
+
+// Twist returns the matrix of the twist about a curve of the class c.
+func Twist(c []int) [][]int {
+    m := make([][]int, len(c))
+    for i := range m {
+        m[i] = make([]int, len(c))
+    }
+    for j := range c {
+        e := make([]int, len(c))
+        e[j] = 1
+        k := Dot(e, c)
+        for i := range c {
+            m[i][j] = e[i] + k*c[i]
+        }
+    }
+    return m
+}
 ```
 
 The tests check for $g = 2, 3$ that the matrices keep the form and satisfy the braid relation or commute, as the curves cross once or not.
