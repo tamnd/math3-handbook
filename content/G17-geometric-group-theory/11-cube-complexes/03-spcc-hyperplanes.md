@@ -26,10 +26,10 @@ Let $X$ be a simply connected nonpositively curved cube complex.
 2. An edge path has the smallest length among all edge paths with the same ends exactly if it crosses each hyperplane at most once.
 :::
 
-We state this theorem without proof. It is due to Sageev [@sageev1995, Theorems 4.10 and 4.13], and another proof is in [@farley2016, Theorem 1.1 and Proposition 5.5]. So the number of edges of a shortest path from $x$ to $y$ is the number of hyperplanes that separate $x$ from $y$ (@fig:spcc-hyperplanes). In trees and in products of two trees there is a short proof.
+We state this theorem without proof. It is due to Sageev [@sageev1995], and another proof is in [@farley2016, Theorem 1.1 and Proposition 5.5]. So the number of edges of a shortest path from $x$ to $y$ is the number of hyperplanes that separate $x$ from $y$ (@fig:spcc-hyperplanes). In trees and in products of two trees there is a short proof.
 
 ::: figure fig:spcc-hyperplanes {fig=g17-spcc-hyperplanes width=0.95}
-A simply connected square complex and its hyperplanes (coloured lines). The thick edge path from $x$ to $y$ has $7$ edges and crosses $7$ different hyperplanes, so it is as short as possible. The dashed path has $9$ edges, and it crosses one hyperplane twice.
+A simply connected cube complex of dimension $2$ and its hyperplanes (coloured lines). The thick edge path from $x$ to $y$ has $7$ edges and crosses $7$ different hyperplanes, so it is as short as possible. The dashed path has $9$ edges, and it crosses one hyperplane twice.
 :::
 
 ::: proposition prop:spcc-trees (Trees and products of two trees)

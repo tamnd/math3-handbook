@@ -15,7 +15,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{lk}(x)$ | the link of the vertex $x$ in a cube complex | @sec:spcc-cubes |
-| $\bar e$ | the oriented edge $e$ with the other direction | @sec:spcc-opening |
+| $\bar e$ | the oriented edge $e$ with the other direction | @sec:spcc-hyperplanes |
 | $A_\Gamma$ | the right-angled Artin group of the finite graph $\Gamma$ | @sec:spcc-raag |
 | $w \sim w'$ | swaps lead from the word $w$ to the word $w'$ | @sec:spcc-raag |
 | $S_\Gamma$, $X_\Gamma$ | the Salvetti complex of $\Gamma$ and its universal cover | @sec:spcc-raag |
