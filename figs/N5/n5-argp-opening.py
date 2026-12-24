@@ -25,8 +25,8 @@ TURN = sum(cmath.phase(IMG[k + 1] / IMG[k]) for k in range(1200))
 assert abs(TURN - 6 * math.pi) < 1e-9
 assert min(abs(w) for w in IMG) > 1.375 - 1e-9
 ALT = ("Two panels. On the left, a circle of radius 1.5 with three dots inside it: one on the negative real axis and "
-       "a pair of conjugate points on the right. On the right, a closed curve that loops three times around the "
-       "origin, with three lobes, never coming close to the origin.")
+       "a pair of conjugate points on the right. On the right, a closed curve that crosses itself and loops three "
+       "times around the origin, never coming close to it.")
 
 
 def halo_axes(c, *args, **kw):

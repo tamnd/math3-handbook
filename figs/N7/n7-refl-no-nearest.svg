@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="168.64pt" viewBox="0 0 302.39 168.64">
 <!-- figure n7-refl-no-nearest from figs/N7/n7-refl-no-nearest.py, function no_nearest; fig:refl-no-nearest -->
-<metadata id="m3-figure">{"name": "n7-refl-no-nearest", "source": "figs/N7/n7-refl-no-nearest.py", "function": "no_nearest", "labels": ["fig:refl-no-nearest"], "sha256": "ff708f17919651d294e4c4af4db75f7578c8fae3f8b3143b9c4204b5c8858375", "alt": "A graph over the interval from 0 to 1. A shaded band of half-width 1 surrounds the falling line x_0 from 2 to -2. Three broken lines n_2, n_4 and n_8 run from just below 1 at t = 0 to 0 at t = 1/2 and to just above -1 at t = 1, with a steep piece near the middle. Each one leaves the band near the ends and at its corners, and it comes closer to the band for larger k."}</metadata>
+<metadata id="m3-figure">{"name": "n7-refl-no-nearest", "source": "figs/N7/n7-refl-no-nearest.py", "function": "no_nearest", "labels": ["fig:refl-no-nearest"], "sha256": "f94f4c3d3c025363248f55e416019218e4c3d542c3f0312eef80370ecfe64ee7", "alt": "A graph over the interval from 0 to 1. A shaded band of half-width 1 surrounds the falling line x_0 from 2 to -2. Three broken lines n_2, n_4 and n_8 run from just below 1 at t = 0 to 0 at t = 1/2 and to just above -1 at t = 1, with a rising piece in the middle. The two outer pieces of each one run just outside the band, parallel to its edges, and they come closer to the band for larger k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

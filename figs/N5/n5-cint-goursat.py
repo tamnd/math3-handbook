@@ -47,7 +47,7 @@ for k in range(1, 5):
 assert abs(perimeter(T0) - (4 + math.sqrt(10) + math.sqrt(18))) < 1e-12 and abs(perimeter(T0) - 11.405) < 1e-3
 ALT = ("A triangle with the vertices 0, 4 and 1 + 3i, cut into four by the segments between the midpoints of its "
        "sides. One of the four parts, T_1, is shaded and cut again, and so on four times. The kept triangles T_1 to "
-       "T_4 are shaded darker and darker and shrink towards a point near the right side of T.")
+       "T_4 are shaded darker and darker and shrink towards a point in the lower right part of T.")
 
 
 @figure("n5-cint-goursat", size=(FULL * 0.62, 2.0), aspect="equal", alt=ALT)

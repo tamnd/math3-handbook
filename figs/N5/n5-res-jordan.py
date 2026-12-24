@@ -17,9 +17,9 @@ assert min(g for _, g in GAP) > -1e-12
 T, G = max(GAP, key=lambda p: p[1])
 assert abs(T - math.acos(2 / math.pi)) < 1e-3 and abs(T - 0.881) < 1e-3 and abs(G - 0.211) < 5e-4
 
-ALT = ("The graph of sin t for t from 0 to pi, and below it two straight segments, from (0, 0) to (pi/2, 1) and from "
-       "(pi/2, 1) to (pi, 0). The thin region between the graph and the segments is shaded, and a short vertical "
-       "line marks its widest point near t = 0.88.")
+ALT = ("The graph of sin theta for theta from 0 to pi, and below it two straight segments, from (0, 0) to (pi/2, 1) "
+       "and from (pi/2, 1) to (pi, 0). The thin region between the graph and the segments is shaded, and a short "
+       "vertical line marks its widest point near theta = 0.88.")
 
 
 @figure("n5-res-jordan", size=(FULL * 0.55, 1.6), aspect="auto", alt=ALT)

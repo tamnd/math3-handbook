@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141.41pt" height="147.67pt" viewBox="0 0 141.41 147.67">
 <!-- figure n5-laur-casorati from figs/N5/n5-laur-casorati.py, function casorati; fig:laur-casorati -->
-<metadata id="m3-figure">{"name": "n5-laur-casorati", "source": "figs/N5/n5-laur-casorati.py", "function": "casorati", "labels": ["fig:laur-casorati"], "sha256": "16de3c2e76de4e29030539fcf71ecee6982d83872fa65f5b9e1f17aba9c20080", "alt": "Two families of points that approach the origin from above and below: filled dots on a small circle through 0 to the right of the vertical axis, and hollow dots on the vertical axis. Two small circles about 0 of radii 0.1 and 0.05."}</metadata>
+<metadata id="m3-figure">{"name": "n5-laur-casorati", "source": "figs/N5/n5-laur-casorati.py", "function": "casorati", "labels": ["fig:laur-casorati"], "sha256": "aa4d88c8d455afcf157da931da9f1aa5355b4ee020f67926f7ba8474a486aeb0", "alt": "Two families of points that approach the origin from above and below: filled dots on an arc of a large circle through 0 to the right of the vertical axis, and hollow dots on the vertical axis. Two small circles about 0 of radii 0.1 and 0.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

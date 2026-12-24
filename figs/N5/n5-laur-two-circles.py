@@ -34,5 +34,5 @@ def two_circles(c):
     c.circle((0, 0), RHO2, color="accent", width=1.0)
     c.point((0, 0), label="a", pos="below")
     c.point(Z, label="z", pos="right")
-    c.label((RHO1 * math.cos(-2.2), RHO1 * math.sin(-2.2)), "C_1", pos="above right", size="scriptsize")
-    c.label((RHO2 * math.cos(-0.9), RHO2 * math.sin(-0.9)), "C_2", pos="below right", size="scriptsize")
+    c.label((RHO1 * math.cos(-2.2), RHO1 * math.sin(-2.2)), "C_1", pos="below left", size="scriptsize")
+    c.label((RHO2 * math.cos(-0.9), RHO2 * math.sin(-0.9)), "C_2", pos="above left", size="scriptsize")

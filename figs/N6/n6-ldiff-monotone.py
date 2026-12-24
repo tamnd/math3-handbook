@@ -29,10 +29,10 @@ assert F(0) == 0 and abs(F(1) - 1) < 2.0 ** -58
 assert abs(Q(0.6) - 0.5) < 1e-9 and abs(Q(0.7) - 0.5) < 1e-9
 assert abs(Q(0.495) - (0.5 + 0.25 / H)) < 1e-9 and abs(Q(0.33) - (0.5 + 0.125 / H)) < 1e-9
 
-ALT = ("Two panels. Left: an increasing function on [0, 1] that climbs along the line of slope one half and jumps "
-       "up at the points 1/2, 1/3, 1/4 and so on, by smaller amounts towards 0, from 0 to 1; the line x/2 runs "
-       "below it. Right: its difference quotients with step 0.01, which are one half except on short intervals to "
-       "the left of the jump points, where they shoot up off the top of the graph.")
+ALT = ("Two panels. Left: an increasing function on [0, 1] that climbs along the line of slope one half and jumps up "
+       "at the points 1/2, 1/3, 1/4 and so on, by smaller amounts towards 0, from 0 to 1; the line x/2 runs below "
+       "it. Right: its difference quotients with step 0.01, which are one half except on short intervals to the left "
+       "of the jump points, where they are larger; at 1/2, 1/3 and 1/4 they shoot up off the top of the graph.")
 
 
 @figure("n6-ldiff-monotone", size=(FULL, 1.9), panels=2, share=False, aspect="auto", alt=ALT)

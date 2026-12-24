@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.93pt" height="168.64pt" viewBox="0 0 358.93 168.64">
 <!-- figure n8-fejr-dirichlet from figs/N8/n8-fejr-dirichlet.py, function dirichlet; fig:fejr-dirichlet -->
-<metadata id="m3-figure">{"name": "n8-fejr-dirichlet", "source": "figs/N8/n8-fejr-dirichlet.py", "function": "dirichlet", "labels": ["fig:fejr-dirichlet"], "sha256": "e8c936dea7f533ba60d535e68dbac5d5655c3ffa6e54e0f371a4af673fb9d39d", "alt": "On the interval from -pi to pi, two Dirichlet kernels. D_10 has a tall peak of height 21 at 0 and D_5 a peak of height 11; away from 0 both oscillate above and below the axis. Two dashed curves, plus and minus 1/sin(t/2), enclose the oscillations and do not shrink."}</metadata>
+<metadata id="m3-figure">{"name": "n8-fejr-dirichlet", "source": "figs/N8/n8-fejr-dirichlet.py", "function": "dirichlet", "labels": ["fig:fejr-dirichlet"], "sha256": "77d878975a1a968a58237fdbb1f2966a0179c91dce3dbae021cf2732945f6e45", "alt": "On the interval from -pi to pi, two Dirichlet kernels. D_10 has a tall peak of height 21 at 0 and D_5 a peak of height 11; away from 0 both oscillate above and below the axis. Two thin dashed curves, plus and minus 1/|sin(t/2)|, enclose the oscillations of both kernels; they fall from large values near 0 to the size 1 at the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
