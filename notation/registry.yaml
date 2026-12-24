@@ -4860,6 +4860,8 @@ symbols:
         meaning: the frequency of a plane wave with the wave vector k, as omega(k)
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the oscillation of a function in the ball of radius r, its supremum minus its infimum
+      - scope: T8
+        meaning: 'the exponent of the linear form with the coefficients alpha_1, ..., alpha_n, as omega(alpha)'
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -4869,6 +4871,8 @@ symbols:
         meaning: the Newton decrement lambda(x) of f at x, the square root of \nabla f(x)^T \nabla^2 f(x)^{-1} \nabla f(x)
       - scope: P4/05-poisson-processes
         meaning: the rate function of a nonhomogeneous Poisson process
+      - scope: T8
+        meaning: 'the exponent of the approximation of the numbers alpha_1, ..., alpha_n with one common denominator, as lambda(alpha)'
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -8924,6 +8928,9 @@ symbols:
     meaning: the dual cone of a set K, the vectors y with <y, x> >= 0 for each x in K
     concept: dual-cone
     volume: C4
+    local:
+      - scope: T8/01-dirichlet
+        meaning: 'the polar body of a symmetric convex body K, the points y with |x . y| <= 1 for all x in K'
   - latex: '\operatorname{ext} .'
     meaning: the set of the extreme points of a convex set
     concept: extreme-point
@@ -14505,6 +14512,9 @@ symbols:
     meaning: the normalized absolute value of a local field K, q^{-v_K(x)} with q the number of elements of the residue field
     concept: normalized-absolute-value
     volume: T5
+    local:
+      - scope: T8/01-dirichlet
+        meaning: 'the norm of R^n with the unit ball K, for a symmetric convex body K, the least t >= 0 with x in tK'
   - latex: 'U_K'
     meaning: the group of the units of the ring of integers of a field K with a discrete valuation
     volume: T5
