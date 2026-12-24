@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="162.07pt" viewBox="0 0 359 162.07">
 <!-- figure p8-gnc-tree from figs/P8/p8-gnc-tree.py, function tree; fig:gnc-tree -->
-<metadata id="m3-figure">{"name": "p8-gnc-tree", "source": "figs/P8/p8-gnc-tree.py", "function": "tree", "labels": ["fig:gnc-tree"], "sha256": "49739ed948c7745598acb3ce1696b782882f5686c6fb2a324a4d4ba91dd0824c", "alt": "A tree with its root at the top and five levels. Each node has a number, 0 at the root. Along the lines to the right the number stays the same, along the other lines it grows by 1. A coloured path goes from the root twice to the right and then twice to the left, and ends at the point t with the number 2."}</metadata>
+<metadata id="m3-figure">{"name": "p8-gnc-tree", "source": "figs/P8/p8-gnc-tree.py", "function": "tree", "labels": ["fig:gnc-tree"], "sha256": "c5c9bffcd49a2a7940ef17e2800f59aaba86da787c212d037bd90197c6744922", "alt": "A tree with its root at the top and five levels. Each node has a number, 0 at the root. Along the last line of each node the number stays the same, along the other lines it grows by 1. A coloured path goes from the root twice to the right and then twice to the left, and ends at the point t with the number 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,7 +156,7 @@
 <use xlink:href="#glyph-0-2" x="137.384" y="79.774"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="118.585" y="47.925"/>
+<use xlink:href="#glyph-0-2" x="105.134" y="47.925"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="172.306" y="111.631"/>
@@ -171,7 +171,7 @@
 <use xlink:href="#glyph-0-2" x="191.105" y="111.623"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="185.75" y="79.774"/>
+<use xlink:href="#glyph-0-2" x="172.299" y="79.774"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="215.288" y="111.631"/>

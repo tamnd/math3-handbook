@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.13pt" height="147.67pt" viewBox="0 0 220.13 147.67">
 <!-- figure p8-gnc-cut from figs/P8/p8-gnc-cut.py, function cut; fig:gnc-cut -->
-<metadata id="m3-figure">{"name": "p8-gnc-cut", "source": "figs/P8/p8-gnc-cut.py", "function": "cut", "labels": ["fig:gnc-cut"], "sha256": "ea651340200b2c9f1c9f9e248e55fb9b0c0bb47508698f68e1ee330ffa130126", "alt": "Many dots in the plane. Three circles of the same size with the numbers 1, 2 and 3 overlap a little. The dots in the circles have three different colours by piece, and the dots outside are small."}</metadata>
+<metadata id="m3-figure">{"name": "p8-gnc-cut", "source": "figs/P8/p8-gnc-cut.py", "function": "cut", "labels": ["fig:gnc-cut"], "sha256": "9c5b51585817d8a153985120b45bf0813ed632188b403adc08d96d2798a846dd", "alt": "Many dots in the plane. Three circles of the same size with the numbers 1, 2 and 3 overlap. The dots in the circles have three different colours by piece, and the dots outside are small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
