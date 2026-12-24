@@ -255,3 +255,41 @@ func TestRefused(t *testing.T) {
 		}
 	}
 }
+
+// Every cell of the table in Section 8.9.
+func TestTable(t *testing.T) {
+	columns := []Index{Ix(0), Ix(1), Ix(3), w, w.Plus(1)}
+	for _, c := range []struct {
+		name  string
+		table Table
+		two   []Index
+	}{
+		{"GCH", gch, []Index{Ix(1), Ix(2), Ix(4), w.Plus(1), w.Plus(2)}},
+		{"3 and 5", three5, []Index{Ix(3), Ix(5), Ix(5), w.Plus(1), w.Plus(2)}},
+		{"two steps", twoUp, []Index{Ix(2), Ix(3), Ix(5), w.Plus(1), w.Plus(3)}},
+		{"flat", flat, []Index{w.Plus(1), w.Plus(1), w.Plus(1), w.Plus(1), w.Plus(2)}},
+		{"aleph_w1", one(Ix(0), w1), []Index{w1, w1.Plus(1), w1.Plus(1), w1.Plus(1), w1.Plus(1)}},
+	} {
+		for i, a := range columns {
+			want(t, c.name+": 2^aleph_"+a.String(), c.table.Two(a), c.two[i])
+		}
+	}
+}
+
+// Other values in the solutions of the exercises.
+func TestSolutions(t *testing.T) {
+	opening := Table{{Value: Ix(3)}, {From: Ix(1), Value: Ix(5)}, {From: Ix(3), Value: Ix(7)}}
+	for n := 3; n < 20; n++ {
+		want(t, "3, 5, 5, 7", opening.Two(Ix(n)), Ix(max(7, n+1)))
+	}
+	w3, w4 := Ix(0, 0, 0, 0, 1), Ix(0, 0, 0, 0, 0, 1)
+	jump := Table{{Value: Ix(2)}, {From: Ix(2), Value: w3}}
+	for n, exp := range []Index{Ix(2), Ix(2), w3, w3.Plus(1), w3.Plus(1)} {
+		want(t, "2 and aleph_w3", jump.Two(Ix(n)), exp)
+	}
+	upper := one(Ix(2), w4)
+	for n, exp := range []Index{Ix(1), Ix(2), w4, w4, w4.Plus(1), w4.Plus(1)} {
+		want(t, "aleph_w4", upper.Two(Ix(n)), exp)
+	}
+	want(t, "constant", one(Ix(0), w.Plus(3)).Two(w), w.Plus(3))
+}

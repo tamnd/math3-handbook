@@ -9238,6 +9238,8 @@ symbols:
     concept: index-set
     volume: F5
     local:
+      - scope: F9/08-easton
+        meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
       - scope: G4/12-lie-groups
         meaning: the nilpotent basis element E_12 of sl(2, R), and the nilpotent matrix of a Jordan block
       - scope: C5/01-data-as-matrices
@@ -15553,4 +15555,21 @@ symbols:
   - latex: '\operatorname{RO}(.)'
     meaning: the algebra of the regular open sets of X, as \operatorname{RO}(X)
     concept: regular-open-set
+    volume: F9
+  # F9 Forcing, Chapter 8
+  - latex: '2^{<\kappa}'
+    meaning: the supremum of 2^\mu for the cardinals \mu < \kappa
+    concept: continuum-function
+    volume: F9
+  - latex: '\mathbb{P}_E'
+    meaning: the Easton product for the Easton function E
+    concept: easton-support
+    volume: F9
+  - latex: '\mathbb{P}_E^{\le \lambda}'
+    meaning: the lower part of \mathbb{P}_E, with the coordinates \kappa \le \lambda; \mathbb{P}_E^{> \lambda} is the upper part
+    concept: easton-support
+    volume: F9
+  - latex: 'G^{\le \lambda}'
+    meaning: the part of the generic filter G in \mathbb{P}_E^{\le \lambda}
+    concept: generic-filter
     volume: F9
