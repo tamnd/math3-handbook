@@ -2,7 +2,7 @@
 title: The theorem
 ---
 
-Gromov found a proof that needs a map from the set to the ball and the divergence theorem. The map is the one that Knothe used for convex bodies in 1957 [@knothe1957].
+Gromov found a proof that needs a map from the set to the ball and the divergence theorem, see Section 5.1 of [@fusco2015]. The map is the one that Knothe used for convex bodies in 1957 [@knothe1957].
 
 Here is the idea. Let $T$ map $E$ to the unit ball such that all volumes are multiplied by the same number, $\det DT = \frac{\omega_n}{|E|}$. Suppose that $DT$ is triangular with positive entries on the diagonal. The divergence is the sum of these entries and the determinant is their product. So the inequality of the means gives $\operatorname{div} T \ge n (\det DT)^{1/n}$. Because $|T| \le 1$, the divergence theorem gives
 $$ P(E) \ge \int_{\partial^*E} T \cdot \nu_E \, d\mathcal{H}^{n-1} = \int_E \operatorname{div} T \, dx \ge n \Big( \frac{\omega_n}{|E|} \Big)^{1/n} |E| = n \omega_n^{1/n} |E|^{(n-1)/n} . $$ {#eq:isop-formal}
