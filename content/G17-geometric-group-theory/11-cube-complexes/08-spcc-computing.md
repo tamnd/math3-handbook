@@ -71,7 +71,7 @@ func (p *Partial) Close() {
 }
 ```
 
-If $X$ is one vertex, the algorithm shows that a reduced word is not $1$. The next table gives the number of sheets.
+If $X$ is one vertex, the algorithm shows that a nonempty reduced word is not $1$. The next table gives the number of sheets.
 
 | $\Gamma$ | Word | Sheets | $\Gamma$ | Word | Sheets |
 |---|---|---|---|---|---|

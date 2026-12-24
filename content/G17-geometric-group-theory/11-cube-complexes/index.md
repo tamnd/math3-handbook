@@ -5,7 +5,7 @@ title: "Cube complexes and right-angled Artin groups"
 Draw a graph with a letter at each vertex, and let two letters commute exactly if an edge joins them. This gives a group. It also gives a space: one circle for each letter, and one torus for each edge (@fig:spcc-opening).
 
 ::: figure fig:spcc-opening {fig=g17-spcc-opening width=1.0}
-(a) A graph with four vertices in a row. (b) The three squares of its complex. Sides with the same letter are glued along the arrows, so each square becomes a torus. The coloured lines join midpoints of opposite sides. (c) A scheme of the result: neighbouring tori share a circle.
+(a) A graph with four vertices in a line. (b) The three squares of its complex. Sides with the same letter are glued along the arrows, so each square becomes a torus. The coloured lines join midpoints of opposite sides. (c) A scheme of the result: neighbouring tori share a circle.
 :::
 
 The space is made of cubes, and it is nonpositively curved. Its geometry solves the word problem of the group and shows that finite quotients separate its elements. The surprise is how many other groups are subgroups of such a group. Fundamental groups of many cube complexes are. By a theorem of Agol the group of each closed hyperbolic $3$-manifold has a subgroup of finite index that is one too.

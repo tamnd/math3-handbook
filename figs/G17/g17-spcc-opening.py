@@ -36,10 +36,10 @@ for number in range(3):
         assert s[i][0] == s[j][0]
         assert all(math.isclose(s[i][2][m] - s[i][1][m], s[j][2][m] - s[j][1][m]) for m in (0, 1))
 
-ALT = ("Left: four points a, b, c, d in a row, joined by three edges. Middle: three squares with the sides a and b, b and "
-       "c, c and d. Opposite sides have the same letter and arrows in the same direction. Two coloured lines cross in the "
-       "middle of each square. Right: three tori in a row. The first two share a circle b, and the last two share a "
-       "circle c.")
+ALT = ("Left: four points a, b, c, d one above the other, joined by three edges. Middle: three squares with the "
+       "sides a and b, b and c, c and d. Opposite sides have the same letter and arrows in the same direction. Two "
+       "coloured lines cross in the middle of each square. Right: three tori in a row. The first two share a circle "
+       "b, and the last two share a circle c.")
 
 
 @figure("g17-spcc-opening", size=(FULL, 1.5), panels=3, share=True, ratios=(1.0, 5.4, 3.5), alt=ALT)
