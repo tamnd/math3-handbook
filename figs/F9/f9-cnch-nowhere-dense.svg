@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.14pt" height="136.03pt" viewBox="0 0 320.14 136.03">
 <!-- figure f9-cnch-nowhere-dense from figs/F9/f9-cnch-nowhere-dense.py, function nowhere_dense; fig:cnch-nowhere-dense -->
-<metadata id="m3-figure">{"name": "f9-cnch-nowhere-dense", "source": "figs/F9/f9-cnch-nowhere-dense.py", "function": "nowhere_dense", "labels": ["fig:cnch-nowhere-dense"], "sha256": "8ec4402b7b539c821cce26a3950b57ae880647bd186f895cddf28c2ead706811", "alt": "A binary tree with the root at the top and five steps down. Thin grey lines show all branches. Thick dark lines show a part of them, the tree T, which has gaps at each step. A coloured path from the root goes along four nodes of T and at the fourth step goes to a node outside T. The part of the tree below this node is shaded, and no thick line is in it."}</metadata>
+<metadata id="m3-figure">{"name": "f9-cnch-nowhere-dense", "source": "figs/F9/f9-cnch-nowhere-dense.py", "function": "nowhere_dense", "labels": ["fig:cnch-nowhere-dense"], "sha256": "0db766145ed2dcc07a2ebdda0d90c27e26a894a43c5b108a792637906c2b3373", "alt": "A binary tree with the root at the top and five steps down. Thin grey lines show all branches. Thick dark lines show a part of them, the tree T, which has gaps from the second step on. A coloured path from the root goes along four nodes of T and at the fourth step goes to a node outside T. The part of the tree below this node is shaded, and no thick line is in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

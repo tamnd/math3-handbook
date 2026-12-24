@@ -51,7 +51,7 @@ Let $x \in 2^\omega$ be in $M[G]$. By part 1, $x \in M$. Let $D_x$ be the set of
 So $M[G]$ has a map from $\omega_1$ onto $2^\omega$. Hence $2^{\aleph_0} \le \aleph_1$ in $M[G]$, and CH is true there.
 :::
 
-There is no hypothesis about CH in $M$. If CH is true in $M$, then the theorem gives a second proof that it stays true. If it is false, then something else must break.
+There is no hypothesis about CH in $M$. If CH is true in $M$, then it stays true. If it is false, then something else must break.
 
 ::: example ex:cnch-collapse-continuum (The price)
 Let $2^{\aleph_0} = \aleph_7$ in $M$. In $M$ there is a bijection between $\omega_7^M$ and $2^\omega \cap M$, and it is still a bijection in $M[G]$. But $M[G]$ has a map from $\omega_1$ onto $2^\omega \cap M$, so it has a map from $\omega_1$ onto $\omega_7^M$. The ordinals $\omega_2^M, \dots, \omega_7^M$ all have size $\aleph_1$ in $M[G]$. They are cardinals of $M$, and they are not cardinals of $M[G]$.
@@ -76,7 +76,7 @@ These are the two main ways to protect $\omega_1$. The first controls how many a
 
 With @thm:fnam-consistency the theorem gives: *if ZFC is consistent, then ZFC with CH is consistent.* This proof does not use $\mathbf{L}$. The proof of Chapter 3 is stronger in one point: it starts from ZF, and it also gives the axiom of choice. The proof of this section shows something else. *Each* countable transitive model of ZFC, with any value of the continuum, has an extension with the same reals in which CH is true. So the reals of $M$ do not decide CH. What decides it is whether there is a list of them.
 
-Now we can go back and forth. Start with $M$, force CH with countable conditions, then add $\aleph_2$ rows with finite conditions, then force CH again, and so on. Each step is a countable transitive model of ZFC, and the truth value of CH changes at each step.
+Now we can go back and forth. Start with an $M$ in which CH is false, force CH with countable conditions, then add $\aleph_2$ rows with finite conditions, then force CH again, and so on. Each step is a countable transitive model of ZFC, and the truth value of CH changes at each step.
 
 ::: pitfall
 "No new reals" does not mean "no new sets". The function $g: \omega_1 \to 2$ is not in $M$, and so $M[G]$ has new subsets of $\omega_1$. The part $g \restriction \beta$ is in $M$ for each $\beta < \omega_1$. The novelty is only in the whole.

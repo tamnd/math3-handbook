@@ -21,7 +21,7 @@ We count in $M$. A condition is a finite subset of $\kappa \times \omega \times 
 This list and $G$ are in $M[G]$, so the map $\xi \mapsto (\nu_\xi)_G$ is in $M[G]$. By @prop:fnam-nice-names each subset of $\omega$ in $M[G]$ is one of its values. So in $M[G]$ there is a map from $\kappa$ onto $\mathcal{P}(\omega)$, and $2^{\aleph_0} \le \kappa$.
 :::
 
-The proof has two sides. The rows give $\kappa$ reals, and the names allow no more than $\kappa^{\aleph_0}$. The hypothesis $\kappa^{\aleph_0} = \kappa$ makes the two sides equal. It cannot be left out: $(2^{\aleph_0})^{\aleph_0} = 2^{\aleph_0}$ is a theorem of ZFC. So if $2^{\aleph_0} = \kappa$ in $M[G]$, then $\kappa^{\aleph_0} = \kappa$ there.
+The proof has two sides. The rows give $\kappa$ reals, and the names allow no more than $\kappa^{\aleph_0}$. The hypothesis $\kappa^{\aleph_0} = \kappa$ makes the two sides equal. It cannot be left out: $(2^{\aleph_0})^{\aleph_0} = 2^{\aleph_0}$ is a theorem of ZFC. So if $2^{\aleph_0} = \kappa$ in $M[G]$, then $\kappa^{\aleph_0} = \kappa$ there. The functions from $\omega$ to $\kappa$ in $M$ are among those of $M[G]$, and the cardinals are the same. So $\kappa^{\aleph_0} = \kappa$ is also true in $M$.
 
 ## Climbing to $\aleph_{17}$
 

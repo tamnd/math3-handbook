@@ -18,4 +18,4 @@ The same theorem has a proof with sheaves: the conditions become the open sets o
 
 ## Other books
 
-[@kunen2011, Chapters III and IV] is the closest to this chapter, with more on the combinatorics of the countable chain condition. [@jech2003, Chapters 14 and 15] uses Boolean-valued models, and it has a section on symmetric submodels with more examples. Nik Weaver explains forcing for mathematicians from other fields, with many short applications [@weaver2014]. In Lean, Mathlib states CH as `Cardinal.continuum = Cardinal.aleph 1`. Jesse Han and Floris van Doorn proved the independence in Lean 3 [@han2020].
+[@kunen2011, Chapters III and IV] is the closest to this chapter, with more on the combinatorics of the countable chain condition. [@jech2003, Chapters 14 and 15] uses Boolean-valued models, and it has a section on symmetric submodels with more examples. Nik Weaver explains forcing for mathematicians from other fields, with many short applications [@weaver2014]. In Lean with Mathlib, CH is the equation `Cardinal.continuum = Cardinal.aleph 1` between two cardinals of the library. Jesse Han and Floris van Doorn proved the independence in Lean 3 [@han2020].

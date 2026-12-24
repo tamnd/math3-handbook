@@ -8,7 +8,7 @@ In row $0$ we know the first two entries, $1$ and $0$. In row $1$ we know the fi
 
 ## Two rows, then many
 
-Let $M$ be a countable transitive model of ZFC, and let $G$ be generic over $M$ on this poset. The poset is $\operatorname{Fn}(2 \times \omega, 2)$, and it is in $M$. The function $g = \bigcup G$ fills the whole table (@prop:fpos-generic-function). Write $g_0$ and $g_1$ for the two rows. What we did with $p$ we can do with each condition. It is finite, so some column $n$ is empty in both rows. There we put $0$ in row $0$ and $1$ in row $1$. So the set of the conditions that make the rows different is dense. It is in $M$, and $G$ meets it. Hence $g_0 \ne g_1$ in $M[G]$.
+In the whole chapter $M$ is a countable transitive model of ZFC, if nothing else is said. Let $G$ be generic over $M$ on this poset. The poset is $\operatorname{Fn}(2 \times \omega, 2)$, and it is in $M$. The function $g = \bigcup G$ fills the whole table (@prop:fpos-generic-function). Write $g_0$ and $g_1$ for the two rows. What we did with $p$ we can do with each condition. It is finite, so some column $n$ is empty in both rows. There we put $0$ in row $0$ and $1$ in row $1$. So the set of the conditions that make the rows different is dense. It is in $M$, and $G$ meets it. Hence $g_0 \ne g_1$ in $M[G]$.
 
 For a table with a million rows we need one dense set for each pair of rows. These are about $5 \cdot 10^{11}$ sets, and $G$ meets them all, since it meets each dense set in $M$. Nothing in the argument asks how many rows there are.
 

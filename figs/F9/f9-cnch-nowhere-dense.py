@@ -26,10 +26,10 @@ def place(s):
     return ((first + (span - 1) / 2) * W, -len(s) * DY)
 
 
-ALT = ("A binary tree with the root at the top and five steps down. Thin grey lines show all branches. Thick dark lines "
-       "show a part of them, the tree T, which has gaps at each step. A coloured path from the root goes along four "
-       "nodes of T and at the fourth step goes to a node outside T. The part of the tree below this node is shaded, "
-       "and no thick line is in it.")
+ALT = ("A binary tree with the root at the top and five steps down. Thin grey lines show all branches. Thick dark "
+       "lines show a part of them, the tree T, which has gaps from the second step on. A coloured path from the root "
+       "goes along four nodes of T and at the fourth step goes to a node outside T. The part of the tree below this "
+       "node is shaded, and no thick line is in it.")
 
 
 @figure("f9-cnch-nowhere-dense", size=(FULL * 0.85, 2.3), alt=ALT)

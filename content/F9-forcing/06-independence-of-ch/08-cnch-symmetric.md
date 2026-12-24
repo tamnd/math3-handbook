@@ -83,7 +83,7 @@ Let $\varphi(\bar{x})$ be a formula, and let $\bar{\tau}$ be names in $\mathrm{H
 :::
 
 ::: proof
-*Parts 1 and 2.* The class $\mathrm{HS}$ is definable in $M$. Change only clause 5 in @def:fnam-star: for $\forall x\, \varphi(x)$ ask $p \Vdash^* \varphi(\tau)$ for each $\tau \in \mathrm{HS}$. The clauses for $=$ and $\in$ use only names from the domains of the given names, and these are in $\mathrm{HS}$. So they stay as they are. The proof of @lem:fnam-star-truth goes through word for word. The step for the quantifier uses that the elements of the model are the values of the names over which clause 5 runs, and this is true for $N$ and $\mathrm{HS}$. Then the proofs of @thm:fnam-truth and @thm:fnam-definability give parts 1 and 2.
+*Parts 1 and 2.* The class $\mathrm{HS}$ is definable in $M$, by recursion on the level of a name. Change only clause 5 in @def:fnam-star: for $\forall x\, \varphi(x)$ ask $p \Vdash^* \varphi(\tau)$ for each $\tau \in \mathrm{HS}$. The clauses for $=$ and $\in$ use only names from the domains of the given names, and these are in $\mathrm{HS}$. So they stay as they are. The proof of @lem:fnam-star-truth goes through word for word. The step for the quantifier uses that the elements of the model are the values of the names over which clause 5 runs, and this is true for $N$ and $\mathrm{HS}$. Then the proofs of @thm:fnam-truth and @thm:fnam-definability give parts 1 and 2.
 
 *Part 3.* Repeat the proof of part 2 of @lem:cnch-symmetry. By part 1 of @lem:cnch-hs, $\pi$ maps $\mathrm{HS}$ onto $\mathrm{HS}$. So $\{\tau_G : \tau \in \mathrm{HS}\} = \{(\pi \tau)_{\pi[G]} : \tau \in \mathrm{HS}\}$, and the filters $G$ and $\pi[G]$ give the same model $N$.
 :::

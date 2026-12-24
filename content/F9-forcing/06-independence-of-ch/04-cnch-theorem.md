@@ -52,7 +52,7 @@ Three transitive models with the same ordinals: $\mathbf{L}$ read in $M$, the mo
 
 ## What the proof needs
 
-Here is the full chain, from the start of the book to the theorem. Read the list from the end if you want to see why a chapter is there.
+Here is the full chain, from the start of the volume to the theorem. Read the list from the end if you want to see why a chapter is there.
 
 1. A finite list of axioms has a countable transitive model (Section 1.7). So we need no model of all of ZFC.
 2. $\mathbf{L}$ is a model of ZFC and GCH (Chapters 2 and 3). This gives one half of the theorem.
@@ -78,7 +78,7 @@ The theorem is easy to misread, so we list what it does *not* say.
 
 ::: check chk:cnch-theorem
 1. In @thm:cnch-not-ch let $M$ be a model in which $2^{\aleph_0} = \aleph_7$. What does the theorem say about $M[G]$ for $\kappa = \omega_2^M$?
-2. Which sections of this book does part 1 of @thm:cnch-independence need, and which does it not need?
+2. Which sections of this volume does part 1 of @thm:cnch-independence need, and which does it not need?
 3. A student says: "$M[G]$ has only countably many reals, so $2^{\aleph_0} \ge \aleph_2$ cannot be true in it." Answer in two sentences.
 4. Is the sentence "ZFC proves CH or ZFC proves $\neg$CH" the same as "ZFC proves (CH or $\neg$CH)"? Which of the two is true?
 :::

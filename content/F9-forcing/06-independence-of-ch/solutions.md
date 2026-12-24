@@ -27,7 +27,7 @@ title: Solutions
 
 ::: answer chk:cnch-theorem
 1. $M[G]$ is a model of ZFC with the same cardinals as $M$, and $2^{\aleph_0} \ge \aleph_2$ is true in it. Even $2^{\aleph_0} \ge \aleph_7$ is true, since the $\aleph_7$ reals of $M$ are still there. So CH is false in $M[G]$, as it was in $M$.
-2. It needs countable transitive models (Section 1.7), posets and generic filters (Chapter 4), names, the forcing theorem and the step to consistency (Chapter 5), and Sections 6.1 to 6.3. It does not need Chapters 2 and 3. The model $\mathbf{L}$ is only used for the other half.
+2. It needs relativization and absoluteness (Sections 1.2 to 1.5), countable transitive models (Section 1.7), posets and generic filters (Chapter 4), names, the forcing theorem and the step to consistency (Chapter 5), and Sections 6.1 to 6.3. It does not need Chapters 2 and 3. The model $\mathbf{L}$ is only used for the other half.
 3. The reals of $M[G]$ are countable for us, because we have a list of them outside of $M[G]$. The sentence $2^{\aleph_0} \ge \aleph_2$ says that $M[G]$ itself contains no list of its reals of length $\omega_1$.
 4. They are not the same. The second one is true, since "CH or $\neg$CH" is a logical truth. The first one is false if ZF is consistent, by @thm:cnch-independence.
 :::
@@ -55,7 +55,7 @@ title: Solutions
 
 ::: answer chk:cnch-symmetric
 1. $\pi(q) = \{((1, 0), 1), ((0, 0), 0), ((2, 5), 1)\}$. The two conditions are incompatible, since they differ at the place $(0, 0)$. The proof exchanges $n$ only with a row $n'$ that is *empty* in $q$.
-2. $\{2, 7\}$ and $\{0, 1, 2\}$. For the second name: a permutation that keeps $\{0, 1, 2\}$ as a set moves the name to itself, and a permutation that sends $0$ to $3$ does not. A support $E$ must be such that each $\pi \in \operatorname{fix}(E)$ keeps the set $\{0, 1, 2\}$. If two of the three numbers are in $E$, then the third one can still move to $3$. So $E$ contains all three.
+2. $\{2, 7\}$ and $\{0, 1, 2\}$. For the second name: a permutation that keeps $\{0, 1, 2\}$ as a set moves the name to itself, and a permutation that sends $0$ to $3$ does not. A support $E$ must be such that each $\pi \in \operatorname{fix}(E)$ keeps the set $\{0, 1, 2\}$. Let $i \in \{0, 1, 2\}$ be a number that is not in $E$, and take a $k \ge 3$ that is not in $E$. The exchange of $i$ and $k$ is in $\operatorname{fix}(E)$, and it moves the name. So $E$ contains all three.
 3. The value is this set. The name has no support: for each finite $E$ there are an even and an odd number outside $E$, and their exchange moves the name.
 4. No. The names $\dot{a}_n \in \operatorname{dom}(\dot{A})$ do not have the support $\emptyset$. So $\dot{A}$ has a support, but it is not *hereditarily* symmetric.
 :::
@@ -283,7 +283,7 @@ For part 2 let $p$ force that the two names are equal, and use only the rows of 
    For $3$ and for $6$ points the largest families of pairs are one triangle and two triangles. More than $6$ pairs are not possible on any number of points, by the start of @sec:cnch-delta-system.
 2. A family on few points has fewer sets to choose from. The $20$ triples need two copies on different points: with only $6$ points there is no room for the second copy. The value $10$ for $6$ points is reached by the ten triples in @eq:cnch-ten.
 
-   For the check, `Delta(Twenty(), 3)` gives the answer "none". There are $\binom{12}{3} = 220$ triples of points, and $200$ of them are not in the family. For each of these, `Delta` finds three members in the family with the new triple. We can also see this by hand. If two points of the new triple are in the same copy, then the two members that contain both points and the new triple have these two points as their root. If not, then the new triple has exactly one point in some copy. The rests at this point form a cycle of length $5$. Two disjoint edges of this cycle give two members, and with the new triple they have this one point as their root.
+   For the check, `Delta(Twenty(), 3)` gives the answer "none". There are $\binom{12}{3} = 220$ triples of points, and $200$ of them are not in the family. For each of these, `Delta` finds three members in the family with the new triple. We can also see this by hand. The new triple has three points in two copies, so two of them are in the same copy. Each pair of points in a copy is in exactly two members. These two members and the new triple form a Δ-system, and its root is the pair.
 
    So no triple can be added. This does not show that $20$ is the largest number: a family that cannot be extended need not be a largest one. The bound is the theorem of Abbott and Gardner.
 :::

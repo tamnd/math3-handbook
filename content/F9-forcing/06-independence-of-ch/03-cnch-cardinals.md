@@ -34,7 +34,7 @@ The filter $G$ occurs only in the choice of $p$. After that everything happens i
 ::: example ex:cnch-approximation (With and without the ccc)
 For the function $f$ at the start of this section, the empty condition forces that $\dot{f}$ is a function, and it leaves $F(n) = \omega$ for each $n$. This is a countable set, as the lemma says.
 
-Now let $g$ be the map from $\omega$ onto $\omega_1^M$ that is given by $\operatorname{Fn}(\omega, \omega_1^M)$. Each condition $p$ is finite, so it leaves $g(n)$ open for almost all $n$. For these $n$ the set of the possible values is the whole of $\omega_1^M$. No countable set of $M$ is large enough, and the lemma is false for this poset. It is without the ccc, by part 2 of @prop:cnch-ccc.
+Now let $g$ be the map from $\omega$ onto $\omega_1^M$ that is given by $\operatorname{Fn}(\omega, \omega_1^M)$. Each condition $p$ is finite, so it leaves $g(n)$ open for almost all $n$. For these $n$ the set of the possible values is the whole of $\omega_1^M$. If there were an $F$ as in the lemma, then $\omega_1^M$ would be the union of the sets $F(n)$. In $M$ this is a countable union of countable sets, which is impossible. So the lemma is false for this poset. It is without the ccc, by part 2 of @prop:cnch-ccc.
 :::
 
 ## Cardinals and cofinalities stay
