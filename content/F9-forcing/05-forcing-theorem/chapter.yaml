@@ -1,0 +1,5 @@
+title: Names and the forcing theorem
+budget: 40
+concepts: [forcing-name, check-name, generic-extension, forcing-relation, forcing-theorem, maximum-principle-forcing, nice-name, boolean-value]
+figures: [f9-fnam-opening, f9-fnam-name-tree, f9-fnam-evaluation, f9-fnam-extension, f9-fnam-truth, f9-fnam-star, f9-fnam-comprehension, f9-fnam-mixing, f9-fnam-nice-name]
+sources: [kunen2011, jech2003, shoenfield1971, cohen1963, cohen1966, kanamori2008, scott1967, chow2009, moore2026, kripke1965, han2020, mathlib2026]

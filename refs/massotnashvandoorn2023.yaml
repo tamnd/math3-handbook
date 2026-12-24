@@ -1,0 +1,11 @@
+key: massotnashvandoorn2023
+type: inproceedings
+authors: [Floris van Doorn, Patrick Massot, Oliver Nash]
+title: Formalising the h-Principle and Sphere Eversion
+booktitle: Proceedings of the 12th ACM SIGPLAN International Conference on Certified Programs and Proofs
+year: 2023
+pages: 121-134
+doi: 10.1145/3573105.3575688
+url: https://arxiv.org/abs/2210.07746
+open: true
+note: Describes a proof in Lean of a local h-principle with parameters for open and ample relations of first order, and of the sphere eversion as its consequence.

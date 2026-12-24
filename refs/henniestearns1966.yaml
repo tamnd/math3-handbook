@@ -1,0 +1,12 @@
+key: henniestearns1966
+type: article
+authors: [F. C. Hennie, Richard E. Stearns]
+title: Two-tape simulation of multitape Turing machines
+venue: Journal of the ACM
+volume: "13"
+number: "4"
+pages: 533-546
+year: 1966
+doi: 10.1145/321356.321362
+open: false
+note: Shows that a Turing machine with two tapes can simulate a machine with any fixed number of tapes and time T(n) in time of the order T(n) log T(n), with zones of doubling size on both sides of the head.

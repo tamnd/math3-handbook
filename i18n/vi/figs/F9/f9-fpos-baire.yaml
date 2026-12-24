@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fpos-baire.py in Vietnamese.
+alt:
+  f9-fpos-baire: "Cây nhị phân với năm tầng nằm dưới gốc. Các đỉnh chứa 0 rồi đến 1 được tô màu. Bên dưới cây là một đường thẳng cho các nhánh. Dưới mỗi đỉnh được tô màu đầu tiên có một khoảng được tô màu trên đường thẳng, rộng bằng phần của cây nằm dưới đỉnh đó. Giữa một số khoảng và ở hai đầu còn lại những khe nhỏ."

@@ -19,3 +19,5 @@
 "To G28": "Tới G28"
 "h-principle": "Nguyên lý h"
 "One semester": "1 học kỳ"
+alt:
+  g9-front-chapter-graph: "Một bảng có mười một hàng, mỗi hàng dành cho một chương của cuốn sách, với số và tên ngắn của chương. Các dải tô bóng nối các hàng của mỗi phần trong bốn phần: Chương 1 và 2, 3 và 4, 5 đến 8, và 9 đến 11. Bên phải là năm cột với các tên Cột mốc, Mặt cầu lạ, Tới G28, Nguyên lý h và 1 học kỳ. Trong mỗi cột, một hàng có một ô vuông nhỏ cho mỗi mục của chương, từ 7 đến 9 ô, và một ô được tô đậm khi lộ trình đọc chứa mục đó. Cột mốc tô các ô 1, 2, 6 và 7 của Chương 1, 6 ô đầu của Chương 2, 2 ô đầu của Chương 3, các ô 1 đến 4 và ô 8 của Chương 4, 7 ô đầu của Chương 5, 5 ô đầu của Chương 6, 6 ô đầu của Chương 7 và 7 ô đầu của Chương 9. Lộ trình đến các mặt cầu lạ tô thêm các ô 5 đến 7 của Chương 4, các ô 7 và 8 của Chương 7, các ô 1, 2 và 6 của Chương 8 và toàn bộ Chương 10. Lộ trình đến G28 tô mọi ô, trừ các ô của Chương 11 và 5 ô cuối của Chương 3. Lộ trình của nguyên lý h tô một số ô của các Chương 1 và 2, và toàn bộ Chương 11. Khóa học một học kỳ tô phần lớn các ô của các Chương 1 đến 7."
