@@ -1,0 +1,12 @@
+key: larman1977
+type: article
+authors: [D. G. Larman, C. A. Rogers, J. J. Seidel]
+title: "On two-distance sets in Euclidean space"
+journal: Bulletin of the London Mathematical Society
+volume: 9
+number: 3
+year: 1977
+pages: 261-267
+doi: 10.1112/blms/9.3.261
+open: false
+note: The bound (n + 1)(n + 4)/2 for the points of a two-distance set in dimension n.

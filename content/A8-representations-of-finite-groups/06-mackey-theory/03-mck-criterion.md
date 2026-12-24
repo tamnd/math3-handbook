@@ -8,7 +8,7 @@ An induced character is irreducible when its norm is $1$. With $K = H$, @cor:mck
 
 For $s \in G$ put $H_s = H \cap sHs^{-1}$. Two class functions on a group are disjoint when their inner product is $0$. For characters, this means that they have no irreducible constituent in common.
 
-::: theorem thm:mck-criterion (Mackey's irreducibility criterion)
+::: theorem thm:mck-criterion (Mackey's irreducibility criterion) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 Let $\psi$ be a character of $H$. Then $\operatorname{Ind}_H^G\psi$ is irreducible exactly when both of the following hold:
 
 1. $\psi$ is irreducible;
@@ -35,7 +35,7 @@ A first example has $H$ not normal. Let $H = \{1, (1\ 2)\}$ in $S_3$, and let $\
 
 When $H$ is normal, $H_s = H$ for all $s$, and the criterion becomes a test on the conjugates ${}^s\psi$, which are characters of $H$ (Section 6.2).
 
-::: proposition prop:mck-normal-criterion (The criterion for a normal subgroup)
+::: proposition prop:mck-normal-criterion (The criterion for a normal subgroup) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 Let $H$ be a normal subgroup of $G$, and let $\psi$ be a character of $H$. Then $\operatorname{Ind}_H^G\psi$ is irreducible exactly when $\psi$ is irreducible and ${}^s\psi \ne \psi$ for each $s \in G$ with $s \notin H$.
 :::
 

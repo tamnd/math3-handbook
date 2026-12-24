@@ -18,9 +18,9 @@ for p, q in itertools.product(range(1, 6), repeat=2):
 assert not any(a * a == 1 and b * b == 1 and 2 * a * b == 0 for a in (-1, 1) for b in (-1, 1))
 
 ALT = ("Two vertical towers of three fields. Left: K at the bottom, K of B in the middle, L at the top. The lower "
-       "edge is labelled purely transcendental, degree the size of B, and the upper edge algebraic. Right: Q at the "
-       "bottom, Q of x, y in the middle, and Q of x, y and the square root of x squared plus y squared at the top. "
-       "The lower edge is labelled transcendence degree 2 and the upper edge degree 2.")
+       "edge is labelled purely transcendental and the upper edge algebraic. Right: Q at the bottom, Q of x, y in "
+       "the middle, and Q of x, y and the square root of x squared plus y squared at the top. The lower edge is "
+       "labelled transcendence degree 2 and the upper edge degree 2.")
 
 LEFT = [r"K", r"K(B)", r"L"]
 RIGHT = [r"\mathbb{Q}", r"\mathbb{Q}(x, y)", r"\mathbb{Q}(x, y, \sqrt{x^2 + y^2})"]

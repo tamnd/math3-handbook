@@ -14,7 +14,7 @@ For a submodule $U$, the orthogonal complement $U^\perp$ is a submodule, and $M^
 
 ## James's submodule theorem
 
-::: lemma lem:ytab-submodule (The submodule theorem)
+::: lemma lem:ytab-submodule (The submodule theorem) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 Let $t$ be a Young tableau of shape $\lambda$.
 
 1. Let $s$ be a Young tableau of a shape $\mu$ of $n$. If two numbers of a row of $s$ lie in one column of $t$, then $\kappa_t\{s\} = 0$. If $\mu = \lambda$ and no two numbers of a row of $s$ lie in one column of $t$, then $\kappa_t\{s\} = \pm e_t$.
@@ -32,7 +32,7 @@ Now let $\mu = \lambda$, with no two numbers of a row of $s$ in one column of $t
 
 ## The Specht modules are the irreducible modules
 
-::: theorem thm:ytab-irreducible (The Specht modules are irreducible)
+::: theorem thm:ytab-irreducible (The Specht modules are irreducible) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 Let $\lambda$ and $\mu$ be partitions of $n$.
 
 1. $S^\lambda$ is irreducible.
@@ -50,7 +50,7 @@ So $M^\lambda = S^\lambda \oplus (S^\lambda)^\perp$, where $S^\lambda$ carries $
 
 ## Rational matrices
 
-::: corollary cor:ytab-rational (Rational representations)
+::: corollary cor:ytab-rational (Rational representations) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 Every irreducible representation of $S_n$ over $\mathbb{C}$ is equivalent to a representation by matrices of rational numbers.
 :::
 

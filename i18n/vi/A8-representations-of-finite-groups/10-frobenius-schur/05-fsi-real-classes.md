@@ -1,7 +1,7 @@
 ---
 title: "Lớp thực và đặc trưng thực"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/05-fsi-real-classes.md
-source_hash: "69ba8367"
+source_hash: "734625f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Theo @sec:ctab-columns, cột của $g^{-1}$ là liên hợp của cột của $
 
 Trong $A_4$ có hai lớp thực và hai đặc trưng nhận giá trị thực, $1$ và $\psi$. Trong $C_7$ có một lớp thực và một đặc trưng nhận giá trị thực. Đây không phải là ngẫu nhiên.
 
-::: proposition prop:fsi-real-count (Đặc trưng thực và lớp thực)
+::: proposition prop:fsi-real-count (Đặc trưng thực và lớp thực) {lean="none: chứng minh cần bổ đề hoán vị của Brauer về bảng đặc trưng, bổ đề này được để lại cho một lượt sau"}
 Số đặc trưng bất khả quy nhận giá trị thực của $G$ bằng số lớp thực của $G$.
 :::
 
@@ -40,7 +40,7 @@ Phép liên hợp phức trên bảng của $A_4$ hoán đổi các hàng $\chi_
 
 ## Nhóm cấp lẻ
 
-::: corollary cor:fsi-odd-order (Nhóm cấp lẻ)
+::: corollary cor:fsi-odd-order (Nhóm cấp lẻ) {lean="none: chứng minh dựa vào việc đếm các đặc trưng bất khả quy nhận giá trị thực bằng các lớp thực, điều này được để lại cho một lượt sau"}
 Cho $|G|$ lẻ. Khi đó đặc trưng tầm thường là đặc trưng bất khả quy nhận giá trị thực duy nhất của $G$. Mọi đặc trưng bất khả quy khác có kiểu phức.
 :::
 

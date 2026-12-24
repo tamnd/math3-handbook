@@ -4237,7 +4237,17 @@ Terms that the plan homes, by chapter:
 | 9 | uniform law of large numbers | luật số lớn đều |
 | 10 | process with sub-Gaussian increments; separable process | quá trình có gia số dưới Gauss; quá trình khả li |
 | 10 | chaining; Dudley's inequality; entropy integral | phương pháp xâu chuỗi; bất đẳng thức Dudley; tích phân entropy |
+| 10 | chain; link; parent of a point; net of a level; version | chuỗi; mắt xích; điểm cha của một điểm; lưới thứ k; bản sửa đổi |
+| 10 | separable version; separating set; union bound; metric entropy | bản sửa đổi khả li; tập tách; cận hợp; entropy mêtric |
+| 10 | modulus of continuity; dyadic points; tent function; greedy net; stationary | môđun liên tục; các điểm nhị phân; hàm hình lều; lưới tham lam; dừng |
 | 11 | descent cone; statistical dimension; exact recovery | nón giảm; số chiều thống kê; khôi phục chính xác |
+| 11 | covariance matrix; sample; gap (of eigenvalues); first principal component | ma trận hiệp phương sai; mẫu; khe; thành phần chính thứ nhất |
+| 11 | coupon collector; scaled basis; support; sparse; nearly sparse | bài toán sưu tầm phiếu; cơ sở nhân với √n; giá; thưa; gần thưa |
+| 11 | convex program; linear program; basis pursuit; compressed sensing (as in C6) | quy hoạch lồi; quy hoạch tuyến tính; theo đuổi cơ sở; lấy mẫu nén |
+| 11 | restricted isometry; restricted isometry constant (as in C6) | tính đẳng cự hạn chế; hằng số đẳng cự hạn chế |
+| 11 | section; chord; codimension; translate; noise level | lát cắt; dây cung; số đối chiều; tập tịnh tiến; mức nhiễu |
+| 11 | nuclear norm; splitting method; stopping rule; threshold; power method | chuẩn hạt nhân; phương pháp tách; quy tắc dừng; ngưỡng; phương pháp lũy thừa |
+| 11 | sharp change (from failure to success) | sự chuyển đột ngột |
 | 12 | generic chaining; admissible sequence; γ₂ functional; growth condition | phương pháp xâu chuỗi tổng quát; dãy chấp nhận được; phiếm hàm γ₂; điều kiện tăng trưởng |
 | 12 | majorizing measure; majorizing measure theorem | độ đo trội; định lý độ đo trội |
 | 12 | matrix deviation inequality; Bernoulli process; selector process | bất đẳng thức độ lệch của ma trận; quá trình Bernoulli; quá trình chọn |
@@ -4311,6 +4321,11 @@ Terms that the plan homes, by chapter:
 | 9 | h-cobordism; h-cobordism theorem; cancellation of handles | h-cobordism; định lý h-cobordism; phép khử quai |
 | 9 | Whitney disc; Whitney trick | đĩa Whitney; thủ thuật Whitney |
 | 9 | generalized Poincaré conjecture; homotopy sphere | giả thuyết Poincaré tổng quát; mặt cầu đồng luân |
+| 9 | to trade a 1-handle for a 3-handle; to cancel (two handles) | đổi một 1-quai lấy một 3-quai; khử lẫn nhau |
+| 9 | lens (between two arcs); sheet; flow line | hình thấu kính; tờ; đường dòng |
+| 9 | homology sphere; contractible; star-shaped | mặt cầu đồng điều; co rút được; có hình sao |
+| 9 | obstruction; torsion of an h-cobordism; Whitehead group; group ring | vật cản, as in G4; độ xoắn; nhóm Whitehead; vành nhóm |
+| 9 | s-cobordism theorem; elementary matrix; change of basis | định lý s-cobordism; ma trận sơ cấp; phép đổi cơ sở |
 | 10 | exotic sphere; Milnor's sphere bundle; Milnor's invariant | mặt cầu lạ; phân thớ mặt cầu của Milnor; bất biến Milnor |
 | 10 | plumbing; group of homotopy spheres; twisted sphere | phép dán ống; nhóm các mặt cầu đồng luân; mặt cầu xoắn |
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
@@ -4570,6 +4585,13 @@ Words that need a choice:
 | relativization; relativized to $M$ | sự tương đối hóa; tương đối hóa về $M$ |
 | constructible (in the sense of Gödel); constructible universe | xây dựng được; vũ trụ xây dựng được. The constructible sets of G7 are another notion, and Chapter 2 says so once. Kiến thiết is the word for constructive mathematics |
 | definable; definable from ordinals | định nghĩa được; định nghĩa được từ số thứ tự |
+| definable over $A$; with parameters; without parameters | định nghĩa được trên $A$; với tham số; không có tham số |
+| a formula picks (a subset); a formula names (a set) | chọn ra; chỉ ra, or gọi tên when the name is a thing by itself (Section 2.8) |
+| order of construction | bậc xây dựng, with the English in brackets the first time |
+| hierarchy: cumulative; constructible | phân cấp tích lũy, the word of the registry; phân cấp xây dựng được. Phân tầng is not used |
+| to reflect (a formula); reflection; reflection principle | phản chiếu; sự phản chiếu; nguyên lý phản chiếu |
+| true in $M$; truth in $M$; relation of truth | đúng trong $M$; tính đúng trong $M$; quan hệ thỏa mãn |
+| almost universal (class) | hầu như phổ dụng, with the English in brackets the first time |
 | level (of $V$, of $L$, of a tree); rank; height | tầng, for all three; hạng; chiều cao |
 | tree in set theory; branch; cofinal branch | cây trong lý thuyết tập hợp; nhánh; nhánh đồng cuối. Cây alone is the tree of set theory after the definition; it is not the tree of graph theory |
 | condensation lemma | bổ đề cô đặc. Phép co stays the collapse of Mostowski |
@@ -4659,6 +4681,14 @@ Words of the running text:
 | upward closed; to extend (a condition); to decide (a formula) | đóng lên trên; mở rộng; quyết định |
 | ultrapower; Łoś's theorem | siêu lũy thừa; định lý Łoś |
 | predecessors (in a well-founded relation) | các phần tử đứng trước |
+| hereditarily finite set | tập hữu hạn di truyền |
+| arithmetical set; sentence of arithmetic; Gödel number; standard model | tập số học; câu của số học; số Gödel; mô hình chuẩn của số học |
+| code (of a formula); assignment; connective; conjunction; disjunction | mã; phép gán; phép nối; hội; tuyển |
+| witness; to obey the rules up to $n$ | nhân chứng; tuân theo các quy tắc đến $n$ |
+| axiom of dependent choice; axiom of countable choice | tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
+| class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
+| the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 

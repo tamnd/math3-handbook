@@ -3504,3 +3504,57 @@
     vi: phương trình Lind-Reichardt
   home: T5/12-hasse-minkowski/07-lhmk-failure
   prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]
+- id: badly-approximable-vector
+  term:
+    en: badly approximable vector
+    vi: vectơ xấp xỉ kém
+  forms:
+    en: [badly approximable vectors]
+    vi: [các vectơ xấp xỉ kém]
+  home: T8/01-dirichlet/03-dgeo-bad
+  prerequisites: [linear-forms-theorem, best-approximation]
+- id: successive-minima
+  term:
+    en: successive minima
+    vi: các cực tiểu liên tiếp
+  forms:
+    en: [successive minimum]
+    vi: [cực tiểu liên tiếp]
+  home: T8/01-dirichlet/04-dgeo-minima
+  prerequisites: [euclidean-lattice, minkowski-convex-body-theorem]
+- id: minkowski-second-theorem
+  term:
+    en: Minkowski's second theorem
+    vi: định lý Minkowski thứ hai
+  home: T8/01-dirichlet/05-dgeo-second
+  prerequisites: [successive-minima, lattice-covolume]
+- id: polar-convex-body
+  term:
+    en: polar body
+    vi: vật đối cực
+  forms:
+    en: [polar bodies]
+    vi: [các vật đối cực]
+  home: T8/01-dirichlet/06-dgeo-transference
+  prerequisites: [euclidean-lattice]
+- id: khinchin-transference-principle
+  term:
+    en: Khinchin's transference principle
+    vi: nguyên lý chuyển của Khinchin
+  home: T8/01-dirichlet/06-dgeo-transference
+  prerequisites: [minkowski-second-theorem, polar-convex-body]
+- id: kronecker-approximation-theorem
+  term:
+    en: Kronecker's approximation theorem
+    vi: định lý xấp xỉ Kronecker
+  home: T8/01-dirichlet/07-dgeo-kronecker
+  prerequisites: [minkowski-second-theorem, polar-convex-body]
+- id: lll-reduced-basis
+  term:
+    en: LLL-reduced basis
+    vi: cơ sở rút gọn LLL
+  forms:
+    en: [LLL-reduced bases]
+    vi: [các cơ sở rút gọn LLL]
+  home: T8/01-dirichlet/08-dgeo-lll
+  prerequisites: [successive-minima]

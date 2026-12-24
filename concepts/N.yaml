@@ -13951,3 +13951,73 @@
   home: N12/11-trace-ideals-weyl-law/08-trid-li-yau
   prerequisites: [dirichlet-eigenvalue, weyl-law, fourier-transform]
   mathlib: none
+- id: bv-function-domain
+  term:
+    en: BV function on a domain
+    vi: hàm BV trên một miền
+  forms:
+    en: [BV functions on a domain, BV function, BV functions]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [sobolev-space-domain, bounded-variation, radon-vector-measure]
+  mathlib: none
+- id: finite-perimeter-set
+  term:
+    en: set of finite perimeter
+    vi: tập có chu vi hữu hạn
+  forms:
+    en: [sets of finite perimeter]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [bv-function-domain]
+  mathlib: none
+- id: relative-isoperimetric-inequality
+  term:
+    en: relative isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tương đối
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/05-fper-poincare
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: reduced-boundary
+  term:
+    en: reduced boundary
+    vi: biên rút gọn
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/06-fper-reduced
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: de-giorgi-structure-theorem
+  term:
+    en: De Giorgi's structure theorem
+    vi: định lý cấu trúc De Giorgi
+  forms:
+    en: [structure theorem of De Giorgi]
+    vi: []
+  home: N20/06-finite-perimeter/07-fper-degiorgi
+  prerequisites: [reduced-boundary, rectifiable-set, approximate-tangent-plane, weak-star-convergence-measures]
+  mathlib: none
+- id: essential-boundary
+  term:
+    en: essential boundary
+    vi: biên cốt yếu
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [measure-density, hausdorff-measure]
+  mathlib: none
+- id: gauss-green-formula
+  term:
+    en: Gauss-Green formula
+    vi: công thức Gauss-Green
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [reduced-boundary, divergence-theorem]
+  mathlib: none

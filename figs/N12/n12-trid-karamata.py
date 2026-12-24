@@ -66,10 +66,10 @@ for t in TS:
     three = math.pi / (4 * math.pi * t) - 2 * math.pi / (8 * math.sqrt(math.pi * t)) + 1 / 6
     assert abs(Z(t) - three) < 0.01 * math.sqrt(t) / t
 
-ALT = ("Two panels. Left: a staircase N(lambda) for lambda from 0 to 400, rising to about 90, between the dashed "
-       "line lambda/4 above it and the dotted curve lambda/4 - sqrt(lambda)/2, which it follows closely. Right: for "
-       "t from 0.01 to 0.2, a decreasing curve from about 2.6 to about 1.1, with a dotted level line at pi and a "
-       "dashed curve pi - pi sqrt(pi t) just below the solid one.")
+ALT = ("Two panels. Left: a staircase N(lambda) for lambda from 0 to 400, rising to about 90, below the dashed "
+       "line lambda/4 and close to the dotted curve lambda/4 - sqrt(lambda)/2, which it crosses many times. Right: "
+       "for t from 0.01 to 0.2, a decreasing curve from about 2.6 to about 1.1, with a dotted level line at pi and a "
+       "dashed curve pi - pi sqrt(pi t), which starts at pi and stays below the solid one.")
 
 
 @figure("n12-trid-karamata", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

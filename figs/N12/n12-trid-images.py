@@ -47,9 +47,9 @@ for t in TS:
 assert math.isclose(centre(1.0), sum((-1) ** abs(j) * math.exp(-j * j) for j in range(-20, 21)), rel_tol=1e-12)
 
 ALT = ("Two panels. Left: on the line from -3 to 3, three dashed Gaussian bumps, an upward one at 0 and downward "
-       "ones at 2 and -2, and their solid sum, which is zero at x = 1 and x = -1, marked by dotted vertical lines. "
-       "Right: for t from 0.02 to 1, a solid curve that starts at 1 and falls to about 0.3, and a dashed curve "
-       "just below it, the lower bound 1 - 2 exp(-1/t).")
+       "ones at 2 and -2, and a solid curve, the sum of all the images, which is zero at x = 1 and "
+       "x = -1, marked by dotted vertical lines. Right: for t from 0.02 to 1, a solid curve that starts at 1 and falls "
+       "to about 0.3, and a dashed curve just below it, the lower bound 1 - 2 exp(-1/t).")
 
 
 @figure("n12-trid-images", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

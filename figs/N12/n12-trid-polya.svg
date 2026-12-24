@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.27pt" height="140.54pt" viewBox="0 0 375.27 140.54">
 <!-- figure n12-trid-polya from figs/N12/n12-trid-polya.py, function polya; fig:trid-polya -->
-<metadata id="m3-figure">{"name": "n12-trid-polya", "source": "figs/N12/n12-trid-polya.py", "function": "polya", "labels": ["fig:trid-polya"], "sha256": "576e1de472b972ca70db1ca0529fead205cf279f90a497d5340209e840d44537", "alt": "Two panels. Left: dots for the eigenvalues lambda_k of the unit disk for k up to 200, rising to about 900, just above the solid line 4k and well above the dashed line 2k. Right: the ratio lambda_k/(4k), which jumps between 1.4 and 1.85 for small k and then decreases slowly towards 1, always staying above 1."}</metadata>
+<metadata id="m3-figure">{"name": "n12-trid-polya", "source": "figs/N12/n12-trid-polya.py", "function": "polya", "labels": ["fig:trid-polya"], "sha256": "da8f80cb5a5b92a0fc1c3871d3008b4e40af5767ef55b8825507004f0ae06607", "alt": "Two panels. Left: dots for the eigenvalues lambda_k of the unit disk for k up to 200, rising to about 860, just above the solid line 4k and well above the dashed line 2k. Right: the ratio lambda_k/(4k), which jumps between 1.2 and 1.85 for small k and then decreases slowly towards 1, always staying above 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

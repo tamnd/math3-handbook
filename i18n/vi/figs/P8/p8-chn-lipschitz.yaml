@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-chn-lipschitz.py in Vietnamese.
+'(a)~a function and its path': '(a)~một hàm và đường đã làm tròn'
+'(b)~the possible steps': '(b)~các bước có thể có'
+alt:
+  p8-chn-lipschitz: "(a) Một lưới ô vuông có tám ô ở mỗi cạnh. Trên lưới có một đường cong trơn nét mảnh, và ở dưới đường cong là một đường gấp khúc nét đậm có các đỉnh trên lưới. (b) Cùng lưới đó. Từ mỗi điểm của lưới có các đoạn thẳng đi đến cột kế tiếp bên phải, đến mỗi điểm của cột đó cao hơn hoặc thấp hơn không quá một bước."

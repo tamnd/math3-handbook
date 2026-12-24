@@ -20,9 +20,9 @@ M = np.cumsum(Y) / np.arange(1, G + 1)
 assert M[2 ** 10 - 1] < 12 and M[-1] > 18 and M[15:].max() < 30
 IDX = np.unique(np.round(np.logspace(np.log10(16), np.log10(G), 1500)).astype(int) - 1)
 
-ALT = ("Two panels. (a) Six bars that halve in height, from 1/2 at the payoff 2 to 1/64 at the payoff 64, with a "
-       "dot at the height 1 above each. (b) The mean payoff of n games against the base 2 logarithm of n, from 4 to "
-       "16. It wanders between about 7 and 25 with sudden jumps, and it grows with n, near the grey line log2 n.")
+ALT = ("Two panels. (a) Six bars that halve in height, from 1/2 at the payoff 2 to 1/64 at the payoff 64, with a dot "
+       "at the height 1 above each. (b) The mean payoff of n games against the base 2 logarithm of n, from 4 to 16. "
+       "It wanders between about 4 and 24 with sudden jumps, and it grows with n, near the grey line log2 n.")
 
 
 @figure("p1-st-petersburg", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

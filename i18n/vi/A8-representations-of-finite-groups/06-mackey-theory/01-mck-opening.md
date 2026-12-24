@@ -1,7 +1,7 @@
 ---
 title: "Lớp kép"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/01-mck-opening.md
-source_hash: "c8fefe2c"
+source_hash: "a82f0b33"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Nhóm $H \times K$ tác động lên $G$ bởi $(h, k) \cdot g = hgk^{-1}$, và 
 
 Một lớp kép là hợp của các lớp kề trái của $K$: $HgK = \bigcup_{h \in H} hgK$. Các lớp kề trái này tạo thành quỹ đạo của $gK$ khi $H$ tác động lên $G/K$ từ bên trái. Vậy các lớp kép $H \backslash G/K$ tương ứng với các quỹ đạo của $H$ trên $G/K$, và theo cách tương tự, với các quỹ đạo của $K$ trên $H \backslash G$ theo tác động từ bên phải.
 
-::: proposition prop:mck-double-coset-size (Cỡ của một lớp kép)
+::: proposition prop:mck-double-coset-size (Cỡ của một lớp kép) {lean="none: Mathlib chưa có công thức cho số phần tử của một lớp kép, và chứng minh được để lại cho một lượt sau"}
 Với $g \in G$,
 $$ |HgK| = \frac{|H|\,|K|}{|H \cap gKg^{-1}|}. $$
 :::

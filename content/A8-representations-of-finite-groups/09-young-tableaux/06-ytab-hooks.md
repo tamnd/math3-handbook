@@ -31,7 +31,7 @@ The hook walk on $\lambda$ chooses a box of $\lambda$, each with the probability
 A hook walk on $(4, 3, 2, 1)$. It starts at $(1, 1)$, moves along the hook of $(1, 1)$ to $(1, 3)$, and then along the hook of $(1, 3)$ to the corner $(2, 3)$. Its probability is $\frac{1}{10} \cdot \frac{1}{6} \cdot \frac{1}{2}$.
 :::
 
-::: theorem thm:ytab-hook-length (The hook length formula)
+::: theorem thm:ytab-hook-length (The hook length formula) {lean="none: Mathlib does not have the hook length formula, and its proof is long and left to a later pass"}
 For every partition $\lambda$ of $n$,
 $$ f^\lambda = \frac{n!}{\prod_{(i, j) \in \lambda} h(i, j)} . $$ {#eq:ytab-hook-length}
 :::

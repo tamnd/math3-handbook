@@ -51,9 +51,9 @@ assert RATIO.argmax() == 1 and math.isclose(RATIO[0], 2.404825557695773 ** 2 / 4
 assert abs(RATIO[-1] - 1) < 0.15
 assert np.all(EIG > 2 * KS)
 
-ALT = ("Two panels. Left: dots for the eigenvalues lambda_k of the unit disk for k up to 200, rising to about 900, "
+ALT = ("Two panels. Left: dots for the eigenvalues lambda_k of the unit disk for k up to 200, rising to about 860, "
        "just above the solid line 4k and well above the dashed line 2k. Right: the ratio lambda_k/(4k), which "
-       "jumps between 1.4 and 1.85 for small k and then decreases slowly towards 1, always staying above 1.")
+       "jumps between 1.2 and 1.85 for small k and then decreases slowly towards 1, always staying above 1.")
 
 
 @figure("n12-trid-polya", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

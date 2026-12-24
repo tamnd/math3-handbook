@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-cstr-hod.py in Vietnamese.
+'$\text{if } \mathbf{V} = \mathbf{L}$': '$\text{nếu } \mathbf{V} = \mathbf{L}$'
+'$\text{some extensions } \mathbf{L}[G]$': '$\text{một số mở rộng } \mathbf{L}[G]$'
+'$\text{sets coded into } 2^\kappa$': '$\text{các tập được mã hóa vào } 2^\kappa$'
+alt:
+  f9-cstr-hod: "Bên trái, ba khung lồng nhau: L trong HOD trong V. Bên phải, một bảng với ba hàng. L = HOD = V, nếu V = L. L = HOD và HOD khác V, trong một số mở rộng L[G]. L khác HOD và HOD = V, khi mọi tập được mã hóa vào hàm 2 mũ kappa."

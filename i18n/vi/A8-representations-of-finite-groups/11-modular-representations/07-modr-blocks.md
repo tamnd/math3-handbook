@@ -1,7 +1,7 @@
 ---
 title: "Các khối"
 source: content/A8-representations-of-finite-groups/11-modular-representations/07-modr-blocks.md
-source_hash: "55f39509"
+source_hash: "ac7b9439"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Các đặc trưng bất khả quy của $S_4$, xếp thành các khối với $
 
 ## Khuyết không
 
-::: theorem thm:modr-defect-zero (Các khối có khuyết không)
+::: theorem thm:modr-defect-zero (Các khối có khuyết không) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $|G| = p^am$ với $p \nmid m$, và cho $\chi \in \operatorname{Irr}(G)$ với $p^a \mid \chi(1)$. Khi đó $\chi$ là đặc trưng bất khả quy duy nhất trong khối của nó. Rút gọn $\bar\chi$ của nó là môđun đơn và xạ ảnh, và đó là môđun đơn duy nhất của khối.
 :::
 

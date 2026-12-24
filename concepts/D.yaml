@@ -5987,6 +5987,67 @@
     vi: giả thuyết về họ đóng với phép hợp
   home: D7/07-sunflowers/08-sunf-union-closed
   prerequisites: [union-closed-family]
+# D7 Chapter 8 The linear algebra method
+- id: oddtown
+  term:
+    en: Oddtown
+    vi: thị trấn lẻ
+  home: D7/08-linear-algebra-method/02-ldim-oddtown
+  prerequisites: [prime-field, linear-independence]
+- id: nonuniform-fisher-inequality
+  term:
+    en: nonuniform Fisher inequality
+    vi: bất đẳng thức Fisher không đều
+  home: D7/08-linear-algebra-method/02-ldim-oddtown
+  prerequisites: [incidence-matrix, linear-independence]
+- id: graham-pollak-theorem
+  term:
+    en: Graham-Pollak theorem
+    vi: định lý Graham-Pollak
+  home: D7/08-linear-algebra-method/03-ldim-graham-pollak
+  prerequisites: [complete-graph, complete-bipartite-graph]
+- id: two-distance-set
+  term:
+    en: two-distance set
+    vi: tập hai khoảng cách
+  forms:
+    en: [two-distance sets]
+    vi: [các tập hai khoảng cách]
+  home: D7/08-linear-algebra-method/04-ldim-two-distance
+  prerequisites: [linear-independence]
+- id: ray-chaudhuri-wilson-theorem
+  term:
+    en: Ray-Chaudhuri-Wilson theorem
+    vi: định lý Ray-Chaudhuri-Wilson
+  home: D7/08-linear-algebra-method/05-ldim-intersections
+  prerequisites: [rank-of-matrix, intersecting-family]
+- id: frankl-wilson-theorem
+  term:
+    en: Frankl-Wilson theorem
+    vi: định lý Frankl-Wilson
+  home: D7/08-linear-algebra-method/05-ldim-intersections
+  prerequisites: [ray-chaudhuri-wilson-theorem, prime-field]
+- id: borsuk-problem
+  term:
+    en: Borsuk's problem
+    vi: bài toán Borsuk
+  home: D7/08-linear-algebra-method/07-ldim-borsuk
+  prerequisites: [set-diameter]
+- id: skew-set-pairs-theorem
+  term:
+    en: skew set-pairs theorem
+    vi: định lý cặp tập lệch
+  home: D7/08-linear-algebra-method/08-ldim-skew-pairs
+  prerequisites: [determinant]
+- id: weakly-saturated-graph
+  term:
+    en: weakly saturated graph
+    vi: đồ thị bão hòa yếu
+  forms:
+    en: [weakly saturated graphs]
+    vi: [các đồ thị bão hòa yếu]
+  home: D7/08-linear-algebra-method/08-ldim-skew-pairs
+  prerequisites: [complete-graph]
 # D7 Chapter 9 The polynomial method and the cap set problem
 - id: cap-set
   term:

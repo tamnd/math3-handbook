@@ -57,7 +57,7 @@ cell = (xs[1] - xs[0]) * (ys[1] - ys[0])
 strip = float(np.sum(dist(G) < S)) * cell
 assert math.isclose(strip, PERIM * S - math.pi * S * S, rel_tol=0.03)
 
-ALT = ("An ellipse, twice as wide as it is high. At nine points inside it there are small squares centred at the "
+ALT = ("An ellipse, twice as wide as it is high. At nine points inside it there are squares centred at the "
        "points, each inside the ellipse; the squares near the boundary are small and the one at "
        "the centre is large. A dashed curve runs inside the ellipse, close to and parallel to its boundary.")
 

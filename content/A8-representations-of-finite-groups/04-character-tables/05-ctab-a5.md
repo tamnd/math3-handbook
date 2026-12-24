@@ -34,7 +34,7 @@ The degrees so far give $1 + 9 + 9 + 16 = 35$, so the last degree is $5$. By Sec
 
 The symmetric square gives a second view of $\chi_5$. By @prop:chor-sym-alt, $\operatorname{Sym}^2$ of $\chi_3$ has the values $\frac{1}{2}(\chi_3(h)^2 + \chi_3(h^2))$. Since $g^2 \in K'$ and $(g^2)^2 = g^4 \in K$, this gives $6, 2, 0, 1, 1$. Its inner product with $1$ is $\frac{1}{60}(6 + 30 + 12 + 12) = 1$, and $\operatorname{Sym}^2\chi_3 - 1 = \chi_5$. So $\chi_5$ is the character of the representation on the quadratic forms on $\mathbb{R}^3$ with trace $0$.
 
-::: theorem thm:ctab-a5 (The table of A5)
+::: theorem thm:ctab-a5 (The table of A5) {lean="none: the statement is a computation with a concrete character table, which is left to a later pass"}
 The character table of $A_5$ is the following, with $\varphi = (1 + \sqrt{5})/2$.
 
 | | $1$ | $(1\ 2)(3\ 4)$ | $(1\ 2\ 3)$ | $(1\ 2\ 3\ 4\ 5)$ | $(1\ 3\ 5\ 2\ 4)$ |
