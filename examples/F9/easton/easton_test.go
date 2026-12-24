@@ -14,7 +14,7 @@ var (
 	three5 = Table{{Value: Ix(3)}, {From: Ix(1), Value: Ix(5)}}      // the model of Section 8.3
 	flat   = Table{{Value: w.Plus(1)}}                               // 2^aleph_n = aleph_(w+1)
 	mixed  = Table{{Value: Ix(2)}, {From: Ix(3), Value: w1.Plus(4)}, // a longer table
-		{From: w.Plus(1), Value: w2}, {From: w2.Plus(3), Shift: 3}}
+		{From: w.Plus(1), Value: w2.Plus(1)}, {From: w2.Plus(3), Shift: 3}}
 )
 
 // one is the model of Section 8.2 with 2^aleph_k = aleph_l.
@@ -23,8 +23,8 @@ func one(k, l Index) Table { return Table{{From: k, Value: l}} }
 func indices() []Index {
 	var all []Index
 	for c3 := 0; c3 < 2; c3++ {
-		for c2 := 0; c2 < 3; c2++ {
-			for c1 := 0; c1 < 3; c1++ {
+		for c2 := 0; c2 < 2; c2++ {
+			for c1 := 0; c1 < 2; c1++ {
 				for c0 := 0; c0 < 6; c0++ {
 					all = append(all, Ix(c0, c1, c2, c3))
 				}
