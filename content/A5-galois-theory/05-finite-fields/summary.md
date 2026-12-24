@@ -17,6 +17,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{F}_q$ | the finite field with q elements, for a prime power q | @sec:ffld-order |
+| $\mathbb{F}_q$ | the finite field with $q$ elements, for a prime power $q$ | @sec:ffld-order |
 | $\operatorname{ind}_g(a)$ | the index of a unit to the base of a primitive root, its discrete logarithm | @sec:ffld-cyclic |
-| $\operatorname{Fr}$ | the Frobenius map a ↦ a^p of a ring of characteristic p | @sec:ffld-frobenius |
+| $\operatorname{Fr}$ | the Frobenius map $a \mapsto a^p$ of a ring of characteristic $p$ | @sec:ffld-frobenius |

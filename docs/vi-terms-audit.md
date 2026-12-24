@@ -4444,6 +4444,10 @@ Terms that the plan homes, by chapter:
 | 8 | half set; sign vector; skew set pairs; general position | tập nửa, a set of half the size; vectơ dấu; các cặp tập lệch; vị trí tổng quát |
 | 9 | Combinatorial Nullstellensatz; cap set | Nullstellensatz tổ hợp; tập mũ |
 | 9 | slice rank; Croot-Lev-Pach lemma | hạng lát; bổ đề Croot-Lev-Pach |
+| 9 | zero, common zero, zero set (of polynomials); total degree; grid; power series | nghiệm, nghiệm chung, tập nghiệm; bậc toàn phần; lưới; chuỗi lũy thừa |
+| 9 | support; weight; layer; diagonal function; rate (of a construction) | giá; trọng số; tầng; hàm đường chéo; tốc độ |
+| 9 | complete cap; tri-colored sum-free set; parallel class; supremum | tập mũ đầy đủ; tập không chứa tổng ba màu; lớp; cận trên đúng |
+| 9 | card, deck, feature, filling (of the game); record; free point; machine word | lá bài, bộ bài, đặc điểm, kiểu tô; kỷ lục; điểm tự do; từ máy |
 | 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
 | 10 | positive homomorphism; semidefinite method; Goodman's theorem | đồng cấu dương; phương pháp nửa xác định; định lý Goodman |
 | 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
@@ -4710,6 +4714,11 @@ Words of the running text:
 | node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
 | normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
 | club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
+| open dense set of conditions; predense set; dense below $p$ | tập điều kiện mở trù mật; tập tiền trù mật; trù mật dưới $p$ |
+| incompatible conditions; stronger (condition); equal in strength; atomless | các điều kiện không tương thích; mạnh hơn; mạnh như nhau; không có nguyên tử |
+| to meet (a dense set); downward closure; greatest common extension | gặp; bao đóng xuống dưới; mở rộng chung lớn nhất |
+| complete embedding; reduction; separative quotient; join; meet | phép nhúng đầy đủ; thu gọn; thương phân tách; cận trên nhỏ nhất; cận dưới lớn nhất |
+| piece (of a set to be built); demand; to collapse a cardinal | mẩu; yêu cầu; làm sụp bản số |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 

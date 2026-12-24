@@ -1,0 +1,12 @@
+key: hirsch1961
+type: article
+authors: [Morris W. Hirsch]
+title: On imbedding differentiable manifolds in Euclidean space
+journal: Annals of Mathematics
+volume: 73
+number: 3
+year: 1961
+pages: 566-571
+doi: 10.2307/1970318
+open: true
+note: Shows that an open parallelizable manifold has an immersion in the Euclidean space of the same dimension, and treats embeddings of open manifolds.

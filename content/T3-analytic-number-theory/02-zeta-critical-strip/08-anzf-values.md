@@ -18,7 +18,7 @@ On $(0, 1)$ the zeta function is negative. For $K = 0$ and $N = 1$ the remainder
 $$ \zeta(\sigma) \le \frac{1}{\sigma - 1} + \frac12 + \frac{\sigma}{12} < -1 + \frac12 + \frac1{12} < 0 \qquad (0 < \sigma < 1) . $$ {#eq:anzf-negative}
 For example, $\zeta(\frac12) = -1.4603545\ldots$ So a nontrivial zero is never real.
 
-At the even integers $\zeta(2k)$ is a rational multiple of $\pi^{2k}$ by @eq:gz-zeta-even, and at the negative integers the values are rational (@prop:gz-zeta-bernoulli). At the odd integers $3, 5, 7, \dots$ no such formula is known. The formula @eq:anzf-zeta-em with $N = 10$ and $K = 5$ gives $\zeta(3) = 1.2020569031596$ with an error below $2 \cdot 10^{-14}$. Apéry proved that $\zeta(3)$ is irrational [@apery1979]. We state this without proof. It is not known whether $\zeta(5)$ is irrational.
+At the even integers $\zeta(2k)$ is a rational multiple of $\pi^{2k}$ by @eq:gz-zeta-even, and at the negative integers the values are rational (@prop:gz-zeta-bernoulli). At the odd integers $3, 5, 7, \dots$ no such formula is known. The formula @eq:anzf-zeta-em with $N = 10$ and $K = 5$ gives $\zeta(3) = 1.2020569031596$ with an error below $2 \cdot 10^{-14}$. Apéry proved that $\zeta(3)$ is irrational [@apery1979]. We state this without proof. As of December 2026 no refereed proof is known that $\zeta(5)$ is irrational. A preprint of OpenAI, dated December 9, 2026, claims that $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ are algebraically independent [@openai2026q], and this chapter does not use it.
 
 ## No zeros below height 14
 

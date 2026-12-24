@@ -18,8 +18,8 @@ title: Summary
 | --- | --- | --- |
 | $L$ | an elliptic operator of the second order | @sec:esc-interior |
 | $\Lambda$ | a bound for the norms of the coefficients of an operator in a Hölder space | @sec:esc-interior |
-| $C^{m,\gamma}(\bar U)$ | the functions with m derivatives, those of order m Hölder continuous | @sec:esc-spaces |
-| $[u]_\gamma$ | the Hölder seminorm of u with the exponent gamma | @sec:esc-spaces |
-| $J(g, E)$ | the integral over E of the squared distance of g to its mean, as J(g, E) | @sec:esc-campanato |
-| $J_n(g, E)$ | the least integral over E of the squared distance of g to a multiple of the last unit vector, as J_n(g, E) | @sec:esc-boundary |
-| $L_t$ | the operator (1 - t) L_0 + t L_1 between two operators | @sec:esc-continuity |
+| $C^{m,\gamma}(\bar U)$ | the functions with $m$ derivatives, those of order $m$ Hölder continuous | @sec:esc-spaces |
+| $[u]_\gamma$ | the Hölder seminorm of $u$ with the exponent $\gamma$ | @sec:esc-spaces |
+| $J(g, E)$ | the integral over $E$ of the squared distance of $g$ to its mean | @sec:esc-campanato |
+| $J_n(g, E)$ | the least integral over $E$ of the squared distance of $g$ to a multiple of the last unit vector | @sec:esc-boundary |
+| $L_t$ | the operator $(1 - t) L_0 + t L_1$ between two operators | @sec:esc-continuity |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/04-green-poisson/summary.md
-source_hash: "fba43ed9"
+source_hash: "4a8cf3d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,14 +23,14 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\Phi$ | thế của một điện tích điểm 1 tại gốc tọa độ | @sec:pgn-opening |
-| $G(x, y)$ | hàm Green của một miền, với cực x | @sec:pgn-representation |
+| $G(x, y)$ | hàm Green của một miền, với cực $x$ | @sec:pgn-representation |
 | $h_x$ | hàm điều hòa có các giá trị của thế trên biên | @sec:pgn-representation |
 | $\mathbb{R}^n_+$ | các điểm có tọa độ cuối cùng dương | @sec:pgn-half-space |
-| $x^*$ | ảnh gương của x qua mặt phẳng nơi tọa độ cuối cùng bằng 0 | @sec:pgn-half-space |
+| $x^*$ | ảnh gương của $x$ qua mặt phẳng nơi tọa độ cuối cùng bằng 0 | @sec:pgn-half-space |
 | $P(x, y)$ | nhân Poisson của nửa không gian | @sec:pgn-half-space |
-| $\tilde x$ | điểm ảnh của x qua một mặt cầu | @sec:pgn-ball |
+| $\tilde x$ | điểm ảnh của $x$ qua một mặt cầu | @sec:pgn-ball |
 | $K(x, y)$ | nhân Poisson của một hình cầu | @sec:pgn-ball |
-| $\mathcal{K}u$ | biến đổi Kelvin của u | @sec:pgn-consequences |
-| $S_g$ | các hàm điều hòa dưới không vượt quá g trên biên | @sec:pgn-perron |
-| $u_g$ | nghiệm Perron ứng với dữ kiện g | @sec:pgn-perron |
-| $\operatorname{cap}(E)$ | điện dung của một tập compact E | @sec:pgn-irregular |
+| $\mathcal{K}u$ | biến đổi Kelvin của $u$ | @sec:pgn-consequences |
+| $S_g$ | các hàm điều hòa dưới không vượt quá $g$ trên biên | @sec:pgn-perron |
+| $u_g$ | nghiệm Perron ứng với dữ kiện $g$ | @sec:pgn-perron |
+| $\operatorname{cap}(E)$ | điện dung của một tập compact $E$ | @sec:pgn-irregular |

@@ -16,18 +16,18 @@ title: Summary
 | Symbol | Meaning | Section |
 | ------ | ------ | --- |
 | $W$ | the matrix of the weights $w_{ij}$ of a similarity graph | @sec:spc-graphs |
-| $d_i$ | the degree of vertex i, the sum of the weights at i | @sec:spc-graphs |
+| $d_i$ | the degree of vertex $i$, the sum of the weights at $i$ | @sec:spc-graphs |
 | $D$ | the diagonal matrix of the degrees | @sec:spc-graphs |
-| $\operatorname{vol} A$ | the volume of a vertex set A, the sum of the degrees of its vertices | @sec:spc-graphs |
-| $w(A, B)$ | the sum of the weights $w_{ij}$ with i in A and j in B | @sec:spc-graphs |
+| $\operatorname{vol} A$ | the volume of a vertex set $A$, the sum of the degrees of its vertices | @sec:spc-graphs |
+| $w(A, B)$ | the sum of the weights $w_{ij}$ with $i$ in $A$ and $j$ in $B$ | @sec:spc-graphs |
 | $L_{\mathrm{sym}}$ | the normalized Laplacian $D^{-1/2} L D^{-1/2}$ | @sec:spc-laplacians |
 | $L_{\mathrm{rw}}$ | the random walk Laplacian $D^{-1} L$ | @sec:spc-laplacians |
 | $\lambda_j$ | the eigenvalues of a Laplacian, numbered from the least | @sec:spc-laplacians |
 | $R(g)$ | the Rayleigh quotient $g^{\mathsf T} L g / g^{\mathsf T} D g$ | @sec:spc-laplacians |
 | $\operatorname{RatioCut}(A_1, \dots, A_k)$ | the ratio cut, the sum of $w(A_j, \bar A_j) / \lvert A_j \rvert$ | @sec:spc-cuts |
 | $\operatorname{Ncut}(A_1, \dots, A_k)$ | the normalized cut, the sum of $w(A_j, \bar A_j) / \operatorname{vol} A_j$ | @sec:spc-cuts |
-| $t_i$ | the point of vertex i in the spectral embedding | @sec:spc-algorithm |
+| $t_i$ | the point of vertex $i$ in the spectral embedding | @sec:spc-algorithm |
 | $E$ | the Laplacian of the weights between the groups | @sec:spc-perturbation |
 | $\delta$ | the gap $\lambda_{k + 1}(L_0) - \lambda_k(L)$ | @sec:spc-perturbation |
-| $\varphi(S)$ | the conductance of a vertex set S | @sec:spc-cheeger |
+| $\varphi(S)$ | the conductance of a vertex set $S$ | @sec:spc-cheeger |
 | $\varphi(G)$ | the conductance of a graph, the least conductance of a set | @sec:spc-cheeger |

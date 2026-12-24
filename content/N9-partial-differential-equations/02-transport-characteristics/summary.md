@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\varphi_t$ | the flow of the field b, so that phi_t(xi) is the place at the time t of the particle that starts at xi | @sec:pfo-flow |
-| $T$ | the breaking time, the largest T such that a C^1 solution exists for 0 <= t < T | @sec:pfo-breaking |
-| $J_t$ | the Jacobian determinant det D phi_t of the flow | @sec:pfo-continuity |
-| $S(a)$ | the part of the newborn that reaches the age a | @sec:pfo-population |
+| $\varphi_t$ | the flow of the field $b$, so that $\varphi_t(\xi)$ is the place at the time $t$ of the particle that starts at $\xi$ | @sec:pfo-flow |
+| $T$ | the breaking time, the largest $T$ such that a $C^1$ solution exists for $0 \le t < T$ | @sec:pfo-breaking |
+| $J_t$ | the Jacobian determinant $\det D \varphi_t$ of the flow | @sec:pfo-continuity |
+| $S(a)$ | the part of the newborn that reaches the age $a$ | @sec:pfo-population |
 | $R_0$ | the mean number of births to one newborn over its life | @sec:pfo-population |
-| $\lambda$ | the Courant number b tau / h | @sec:pfo-upwind |
-| $U_j^k$ | the computed value at x = jh and t = k tau | @sec:pfo-upwind |
+| $\lambda$ | the Courant number $b \tau/h$ | @sec:pfo-upwind |
+| $U_j^k$ | the value that the scheme computes at $x = jh$ and $t = k \tau$ | @sec:pfo-upwind |

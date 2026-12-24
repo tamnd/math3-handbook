@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N3-real-analysis/02-open-closed/summary.md
-source_hash: "6f80fe18"
+source_hash: "cc3bb793"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $x_n \to x$ | dãy x_n hội tụ về x trong một không gian mêtric, d(x_n, x) dần tới 0 | @sec:mtop-convergence |
-| $\operatorname{int} A$ | phần trong của một tập A của một không gian mêtric, tập các tâm của các hình cầu nằm trong A | @sec:mtop-closure |
-| $\overline{A}$ | bao đóng của một tập A của một không gian mêtric, tập các điểm có khoảng cách 0 tới A | @sec:mtop-closure |
-| $\partial A$ | biên của một tập A của một không gian mêtric, bao đóng của A bỏ đi phần trong của nó | @sec:mtop-closure |
-| $B_Y(y, r)$ | hình cầu mở bán kính r quanh một điểm y của một không gian con Y, vết trên Y của hình cầu của X | @sec:mtop-subspaces |
+| $x_n \to x$ | dãy $x_n$ hội tụ về $x$ trong một không gian mêtric, $d(x_n, x)$ dần tới 0 | @sec:mtop-convergence |
+| $\operatorname{int} A$ | phần trong của một tập $A$ của một không gian mêtric, tập các tâm của các hình cầu nằm trong $A$ | @sec:mtop-closure |
+| $\overline{A}$ | bao đóng của một tập $A$ của một không gian mêtric, tập các điểm có khoảng cách 0 tới $A$ | @sec:mtop-closure |
+| $\partial A$ | biên của một tập $A$ của một không gian mêtric, bao đóng của $A$ bỏ đi phần trong của nó | @sec:mtop-closure |
+| $B_Y(y, r)$ | hình cầu mở bán kính $r$ quanh một điểm $y$ của một không gian con $Y$, vết trên $Y$ của hình cầu của $X$ | @sec:mtop-subspaces |

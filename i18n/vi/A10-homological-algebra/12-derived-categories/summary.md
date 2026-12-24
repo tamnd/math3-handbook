@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/12-derived-categories/summary.md
-source_hash: "6538bee3"
+source_hash: "cfbe4725"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\mathsf{D}(\mathcal{A})$ | phạm trù dẫn xuất của một phạm trù abel | @sec:dcat-definition |
-| $\mathsf{D}^b(\mathcal{A})$ | phần có đối đồng điều bị chặn, tương tự với + và - cho một cận | @sec:dcat-definition |
-| $\mathsf{D}(R)$ | phạm trù dẫn xuất của các môđun trái trên một vành R | @sec:dcat-definition |
+| $\mathsf{D}^b(\mathcal{A})$ | phần có đối đồng điều bị chặn, tương tự với $+$ và $-$ cho một cận | @sec:dcat-definition |
+| $\mathsf{D}(R)$ | phạm trù dẫn xuất của các môđun trái trên một vành $R$ | @sec:dcat-definition |
 | $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ | phạm trù đồng luân của các phức vật nội xạ bị chặn dưới | @sec:dcat-injectives |
-| $\mathsf{mod}_R$ | phạm trù các R-môđun trái hữu hạn sinh | @sec:dcat-injectives |
-| $e(X)$ | lớp của một phức X có hai vật đối đồng điều | @sec:dcat-hereditary |
+| $\mathsf{mod}_R$ | phạm trù các $R$-môđun trái hữu hạn sinh | @sec:dcat-injectives |
+| $e(X)$ | lớp của một phức $X$ có hai vật đối đồng điều | @sec:dcat-hereditary |
 | $\mathcal{T}^{\le 0}$ | nửa trái của một t-cấu trúc trên một phạm trù tam giác | @sec:dcat-t-structures |
 | $\mathcal{T}^{\ge 1}$ | nửa phải của một t-cấu trúc trên một phạm trù tam giác | @sec:dcat-t-structures |
-| $tG$ | nhóm con xoắn của một nhóm abel G | @sec:dcat-t-structures |
+| $tG$ | nhóm con xoắn của một nhóm abel $G$ | @sec:dcat-t-structures |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/03-l2-theory/summary.md
-source_hash: "8d26fa12"
+source_hash: "1919a4de"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{T}_N$ | các đa thức lượng giác bậc không quá N | @sec:ltwo-completeness |
-| $\ell^p$ | các dãy phức hai phía có tổng \|c_n\|^p hữu hạn, ở đây dùng với p = 2 dưới dạng $\ell^2(\mathbb{Z})$ | @sec:ltwo-riesz-fischer |
-| $H^s(\mathbb{T})$ | không gian Sobolev cấp s trên đường tròn | @sec:ltwo-sobolev |
-| $\lVert f \rVert_{H^s}$ | chuẩn của H^s, căn bậc hai của tổng các $(1 + n^2)^s \lvert \hat f(n) \rvert^2$ | @sec:ltwo-sobolev |
-| $\hat\mu(n)$ | hệ số Fourier-Stieltjes thứ n của một độ đo mu | @sec:ltwo-measures |
+| $\mathcal{T}_N$ | các đa thức lượng giác bậc không quá $N$ | @sec:ltwo-completeness |
+| $\ell^p$ | các dãy phức hai phía có tổng $\lvert c_n \rvert^p$ hữu hạn, ở đây dùng với $p = 2$ dưới dạng $\ell^2(\mathbb{Z})$ | @sec:ltwo-riesz-fischer |
+| $H^s(\mathbb{T})$ | không gian Sobolev cấp $s$ trên đường tròn | @sec:ltwo-sobolev |
+| $\lVert f \rVert_{H^s}$ | chuẩn của $H^s$, căn bậc hai của tổng các $(1 + n^2)^s \lvert \hat f(n) \rvert^2$ | @sec:ltwo-sobolev |
+| $\hat\mu(n)$ | hệ số Fourier-Stieltjes thứ $n$ của một độ đo $\mu$ | @sec:ltwo-measures |

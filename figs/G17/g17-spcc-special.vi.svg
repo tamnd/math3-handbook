@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.18pt" height="162.65pt" viewBox="0 0 361.18 162.65">
-<!-- figure g17-spcc-special from figs/G17/g17-spcc-special.py, function special; fig:spcc-special -->
-<metadata id="m3-figure">{"name": "g17-spcc-special", "source": "figs/G17/g17-spcc-special.py", "function": "special", "labels": ["fig:spcc-special"], "sha256": "4ebc27aabf2e96846286329bcf405f30a363009ebf9ea88c04fd54b550b953ff", "alt": "Left: six squares in a row of steps. Each has two horizontal sides with an odd number and two upright sides with an even number, and sides with the same number have a single or a double arrow. The pairs are 1 and 2, 3 and 2, 3 and 4, 5 and 4, 5 and 6, 1 and 6. Coloured lines join the midpoints of opposite sides. Right: a hexagon with the vertices 1 to 6 in the same colours."}</metadata>
+<!-- figure g17-spcc-special from figs/G17/g17-spcc-special.py, function special; no label -->
+<metadata id="m3-figure">{"name": "g17-spcc-special", "source": "figs/G17/g17-spcc-special.py", "function": "special", "labels": [], "sha256": "4ebc27aabf2e96846286329bcf405f30a363009ebf9ea88c04fd54b550b953ff", "alt": "Bên trái: sáu hình vuông xếp thành một dãy bậc thang. Mỗi hình vuông có hai cạnh nằm ngang mang số lẻ và hai cạnh thẳng đứng mang số chẵn, và các cạnh có cùng số có một mũi tên đơn hoặc một mũi tên đôi. Các cặp là 1 và 2, 3 và 2, 3 và 4, 5 và 4, 5 và 6, 1 và 6. Các đường tô màu nối trung điểm của các cạnh đối nhau. Bên phải: một hình sáu cạnh với các đỉnh 1 đến 6 có cùng các màu đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

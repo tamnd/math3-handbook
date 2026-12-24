@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C5-data-analysis/08-mixture-models/summary.md
-source_hash: "23e379df"
+source_hash: "3088bbff"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,15 +19,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\pi_j$ | trọng số của thành phần j của một hỗn hợp | @sec:gmm-mixtures |
+| $\pi_j$ | trọng số của thành phần $j$ của một hỗn hợp | @sec:gmm-mixtures |
 | $f(x; \mu, \Sigma)$ | mật độ chuẩn | @sec:gmm-mixtures |
 | $f(x; \theta)$ | mật độ của một hỗn hợp | @sec:gmm-mixtures |
 | $\ell(\theta)$ | hàm log hợp lý của dữ liệu quan sát được | @sec:gmm-mixtures |
-| $\gamma_{ij}$ | độ trách nhiệm của thành phần j đối với điểm i | @sec:gmm-mixtures |
-| $N_j$ | số đếm mềm của thành phần j | @sec:gmm-mixtures |
+| $\gamma_{ij}$ | độ trách nhiệm của thành phần $j$ đối với điểm $i$ | @sec:gmm-mixtures |
+| $N_j$ | số đếm mềm của thành phần $j$ | @sec:gmm-mixtures |
 | $\varepsilon$ | ngưỡng sàn của phương sai | @sec:gmm-mixtures |
 | $\ell_c(\theta; z)$ | hàm log hợp lý của dữ liệu đầy đủ | @sec:gmm-em |
 | $Q(\theta \mid \theta')$ | kỳ vọng của hàm log hợp lý của dữ liệu đầy đủ | @sec:gmm-em |
 | $F(q, \theta)$ | cận dưới của bằng chứng | @sec:gmm-em |
 | $J$ | đạo hàm của ánh xạ EM tại giới hạn của nó | @sec:gmm-convergence |
-| $\tau^2$ | phương sai có điều kiện của y khi biết x | @sec:gmm-missing |
+| $\tau^2$ | phương sai có điều kiện của $y$ khi biết $x$ | @sec:gmm-missing |

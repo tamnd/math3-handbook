@@ -17,9 +17,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mu_X$ | the distribution of the random variable X, the probability B ↦ P(X ∈ B) on the Borel sets | @sec:rv-distributions |
-| $X \sim \mu$ | the random variable X has the distribution μ | @sec:rv-distributions |
-| $F_X(x)$ | the distribution function of X, the function x ↦ P(X ≤ x) | @sec:rv-distribution-functions |
-| $p_X(x)$ | the probability mass function of X, the function x ↦ P(X = x) | @sec:rv-discrete |
-| $f_X(x)$ | a density of X | @sec:rv-densities |
-| $F_X^{-1}(u)$ | the quantile function of X, the function u ↦ inf {x : F_X(x) ≥ u} on (0, 1) | @sec:rv-quantiles |
+| $\mu_X$ | the distribution of the random variable $X$, the probability $B \mapsto \mathbb{P}(X \in B)$ on the Borel sets | @sec:rv-distributions |
+| $X \sim \mu$ | the random variable $X$ has the distribution $\mu$ | @sec:rv-distributions |
+| $F_X(x)$ | the distribution function of $X$, the function $x \mapsto \mathbb{P}(X \le x)$ | @sec:rv-distribution-functions |
+| $p_X(x)$ | the probability mass function of $X$, the function $x \mapsto \mathbb{P}(X = x)$ | @sec:rv-discrete |
+| $f_X(x)$ | a density of $X$ | @sec:rv-densities |
+| $F_X^{-1}(u)$ | the quantile function of $X$, the function $u \mapsto \inf \{ x : F_X(x) \ge u \}$ on $(0, 1)$ | @sec:rv-quantiles |

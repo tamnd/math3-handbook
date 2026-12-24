@@ -472,7 +472,7 @@ msc: [11M]
 status: planned
 ```
 
-**Why read it.** The Riemann hypothesis is open, but much is known about the zeta function: how many zeros lie on the critical line, how large $|\zeta(1/2 + it)|$ can be, and why its zeros repel like the eigenvalues of random matrices. This volume brings you to the results of the last decade, which join analytic number theory with probability.
+**Why read it.** As of December 2026 no refereed proof is known of the Riemann hypothesis, and a preprint of OpenAI of that month claims one. Much is known about the zeta function: how many zeros lie on the critical line, how large $|\zeta(1/2 + it)|$ can be, and why its zeros repel like the eigenvalues of random matrices. This volume brings you to the results of the last decade, which join analytic number theory with probability.
 
 **Milestone.** Selberg's central limit theorem: as $t$ ranges over $[T, 2T]$, the quantity $\log|\zeta(1/2 + it)| / \sqrt{\tfrac{1}{2} \log\log T}$ tends in distribution to a standard Gaussian.
 
@@ -553,7 +553,7 @@ status: planned
 
 **Chapters.** 1 Weil heights and Northcott's theorem; 2 Lehmer's problem and Dobrowolski's bound; 3 Canonical heights on abelian varieties; 4 The Manin-Mumford conjecture and Raynaud's theorem; 5 Adelic metrics and arithmetic intersection; 6 Equidistribution of small points; 7 The Bogomolov conjecture; 8 Torsion points in families: Masser and Zannier; 9 Unlikely intersections in tori; 10 Arithmetic dynamics: canonical heights and preperiodic points; 11 Uniform bounds for rational points; 12 The Zilber-Pink conjecture.
 
-**Recent research.** Uniformity in the Mordell conjecture (Dimitrov, Gao and Habegger, 2021) and Kühne's equidistribution theorem (2021), extended to uniform Mordell-Lang by Gao, Ge and Kühne; simultaneous torsion in the Legendre family and its generalizations (Masser and Zannier); unlikely intersections in arithmetic dynamics (Baker and DeMarco, 2011); uniform Manin-Mumford for a family of genus 2 curves (DeMarco, Krieger and Ye, 2020); adelic line bundles on quasi-projective varieties (Yuan and Zhang); the Zilber-Pink conjecture, open.
+**Recent research.** Uniformity in the Mordell conjecture (Dimitrov, Gao and Habegger, 2021) and Kühne's equidistribution theorem (2021), extended to uniform Mordell-Lang by Gao, Ge and Kühne; simultaneous torsion in the Legendre family and its generalizations (Masser and Zannier); unlikely intersections in arithmetic dynamics (Baker and DeMarco, 2011); uniform Manin-Mumford for a family of genus 2 curves (DeMarco, Krieger and Ye, 2020); adelic line bundles on quasi-projective varieties (Yuan and Zhang). As of December 2026 no refereed proof is known of the Zilber-Pink conjecture. Preprints of OpenAI claim it for abelian varieties (September 2026) and for complex mixed Shimura varieties (December 2026).
 
 **Sources.** Bombieri and Gubler, Heights in Diophantine Geometry (2006); Zannier, Some Problems of Unlikely Intersections in Arithmetic and Geometry (2012); Silverman, The Arithmetic of Dynamical Systems (2007).
 
@@ -572,13 +572,13 @@ msc: [11J, 11M, 14F]
 status: planned
 ```
 
-**Why read it.** Is $\zeta(5)$ irrational? Is $\pi + e$? Nobody knows. A period is an integral of an algebraic form over an algebraic domain; the conjectures of Grothendieck and of Kontsevich and Zagier say that every algebraic relation among periods comes from geometry. This volume gives the methods that prove irrationality and transcendence, and the motivic theory that predicts the answers.
+**Why read it.** Is $\zeta(5)$ irrational? Is $\pi + e$? As of December 2026 no refereed proof is known, and preprints of OpenAI of that month claim that both are. A period is an integral of an algebraic form over an algebraic domain; the conjectures of Grothendieck and of Kontsevich and Zagier say that every algebraic relation among periods comes from geometry. This volume gives the methods that prove irrationality and transcendence, and the motivic theory that predicts the answers.
 
 **Milestone.** The theorem of Ball and Rivoal (2001): infinitely many of the values $\zeta(3), \zeta(5), \zeta(7), \dots$ are irrational.
 
 **Chapters.** 1 Periods in the sense of Kontsevich and Zagier; 2 Siegel E-functions and the Siegel-Shidlovskii theorem; 3 The Schneider-Lang criterion; 4 Wüstholz's analytic subgroup theorem; 5 Transcendence of periods of elliptic curves and abelian varieties; 6 Apéry's theorem on $\zeta(3)$; 7 The Ball-Rivoal theorem; 8 Multiple zeta values and their relations; 9 Mixed Tate motives and Brown's theorem; 10 Arithmetic holonomy bounds; 11 Grothendieck's period conjecture; 12 Schanuel's conjecture and what follows from it.
 
-**Recent research.** Brown's theorem that the motivic multiple zeta values are spanned by those with arguments 2 and 3 (2012); many odd zeta values are irrational (Fischler, Sprang and Zudilin, 2019); the unbounded denominators theorem (Calegari, Dimitrov and Tang, 2021) and their proof of the linear independence of $1$, $\zeta(2)$ and $L(2, \chi_{-3})$ (2024) by arithmetic holonomy bounds; Ayoub's work on a function field form of the Kontsevich-Zagier conjecture; the theory of Nori motives and their periods (Huber and Müller-Stach, 2017); the irrationality of $\zeta(5)$, open.
+**Recent research.** Brown's theorem that the motivic multiple zeta values are spanned by those with arguments 2 and 3 (2012); many odd zeta values are irrational (Fischler, Sprang and Zudilin, 2019); the unbounded denominators theorem (Calegari, Dimitrov and Tang, 2021) and their proof of the linear independence of $1$, $\zeta(2)$ and $L(2, \chi_{-3})$ (2024) by arithmetic holonomy bounds; Ayoub's work on a function field form of the Kontsevich-Zagier conjecture; the theory of Nori motives and their periods (Huber and Müller-Stach, 2017). As of December 2026 no refereed proof is known that $\zeta(5)$ is irrational. Preprints of OpenAI of that month claim that $\pi$ and the odd zeta values are algebraically independent, and claim Schanuel's conjecture (`openai2026j`).
 
 **Sources.** Baker and Wüstholz, Logarithmic Forms and Diophantine Geometry (2007); Huber and Müller-Stach, Periods and Nori Motives (2017); Waldschmidt, Diophantine Approximation on Linear Algebraic Groups (2000).
 

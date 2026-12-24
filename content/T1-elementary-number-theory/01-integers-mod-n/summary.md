@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{Z}/n\mathbb{Z}$ | the integers modulo n, the residue classes modulo n with their sum and product | @sec:zn-residues |
-| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | the units modulo n, the classes that have an inverse | @sec:zn-units |
+| $\mathbb{Z}/n\mathbb{Z}$ | the integers modulo $n$, the residue classes modulo $n$ with their sum and product | @sec:zn-residues |
+| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | the units modulo $n$, the classes that have an inverse | @sec:zn-units |

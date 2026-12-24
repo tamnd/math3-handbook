@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e(u)$ | the strain, the symmetric part of the gradient of a displacement u, as e(u) | @eq:esy-strain |
+| $e(u)$ | the strain, the symmetric part of the gradient of a displacement $u$ | @eq:esy-strain |
 | $\sigma(u)$ | the stress of an elastic body with the displacement $u$ | @eq:esy-stress |
 | $\lambda$ | the first constant of Lamé, the factor of the divergence in the stress | @eq:esy-stress |
 | $\mu$ | the second constant of Lamé, half the factor of the strain in the stress | @eq:esy-stress |
@@ -23,7 +23,7 @@ title: Summary
 | $\xi : \eta$ | the sum of the products of the entries of two matrices of the same size | @sec:esy-opening |
 | $\operatorname{sym} \xi$ | the symmetric part of a square matrix | @sec:esy-opening |
 | $p \otimes q$ | the matrix with the entries $p^\alpha q_i$, for a vector $p \in \mathbb{R}^N$ and a vector $q \in \mathbb{R}^n$ | @sec:esy-ellipticity |
-| $\omega$ | the direction x/\|x\| of a point x | @sec:esy-counterexample |
-| $E(x, r)$ | the scaled energy r^(2-n) times the integral of \|grad u\|^2 over the ball B_r(x), as E(x, r) | @eq:esy-scaled-energy |
+| $\omega$ | the direction $x/\lvert x \rvert$ of a point $x$ | @sec:esy-counterexample |
+| $E(x, r)$ | the scaled energy $r^{2-n}$ times the integral of $\lvert \nabla u \rvert^2$ over the ball $B_r(x)$ | @eq:esy-scaled-energy |
 | $\chi$ | the modulus of continuity of the coefficients, a concave function of the square of the distance | @eq:esy-modulus |
 | $S$ | the singular set of a weak solution, the points where the scaled energy does not go to 0 | @eq:esy-singular-set |

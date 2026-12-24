@@ -16,8 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $S^{-1}A$ | the localization of a ring A at a multiplicative set S | @sec:lclz-opening |
-| $A_f$ | the localization of A at the powers of f | @sec:lclz-examples |
-| $A_{\mathfrak{p}}$ | the localization of A at the complement of a prime p | @sec:lclz-examples |
-| $\operatorname{Supp} M$ | the support of a module M, the primes p with M_p nonzero | @sec:lclz-support |
-| $k(\mathfrak{p})$ | the residue field of a prime p, A_p/pA_p | @sec:lclz-fibres |
+| $S^{-1}A$ | the localization of a ring $A$ at a multiplicative set $S$ | @sec:lclz-opening |
+| $A_f$ | the localization of $A$ at the powers of $f$ | @sec:lclz-examples |
+| $A_{\mathfrak{p}}$ | the localization of $A$ at the complement of a prime $\mathfrak{p}$ | @sec:lclz-examples |
+| $\operatorname{Supp} M$ | the support of a module $M$, the primes $\mathfrak{p}$ with $M_{\mathfrak{p}} \ne 0$ | @sec:lclz-support |
+| $k(\mathfrak{p})$ | the residue field of a prime $\mathfrak{p}$, $A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$ | @sec:lclz-fibres |

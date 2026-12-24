@@ -12,4 +12,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $d(P, \ell)$ | the distance from a point P to a line, the least distance from P to a point of the line | @sec:xtr-geometry |
+| $d(P, \ell)$ | the distance from a point $P$ to a line, the least distance from $P$ to a point of the line | @sec:xtr-geometry |

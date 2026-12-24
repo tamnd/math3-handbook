@@ -16,12 +16,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\pi_0(X)$ | the set of the path components of a space X, as pi_0(X) | @sec:fnt-functors |
+| $\pi_0(X)$ | the set of the path components of a space $X$ | @sec:fnt-functors |
 | $\mathcal{P}(X)$ | the power set of a set, the set of its subsets | @sec:fnt-functors |
 | $V^{*}$ | the dual space of a vector space | @sec:fnt-contravariant |
 | $T'$ | the dual map of a linear map | @sec:fnt-contravariant |
-| $C(X, \mathbb{R})$ | the ring of the continuous real functions on a space X, as C(X, R) | @sec:fnt-contravariant |
-| $F \Rightarrow G$ | a natural transformation from a functor F to a functor G, as F => G | @sec:fnt-natural |
-| $[\mathcal{C}, \mathcal{D}]$ | the functor category of two categories C and D, with the functors from C to D as objects | @sec:fnt-functor-categories |
+| $C(X, \mathbb{R})$ | the ring of the continuous real functions on a space $X$ | @sec:fnt-contravariant |
+| $F \Rightarrow G$ | a natural transformation from a functor $F$ to a functor $G$ | @sec:fnt-natural |
+| $[\mathcal{C}, \mathcal{D}]$ | the functor category of two categories $\mathcal{C}$ and $\mathcal{D}$, with the functors from $\mathcal{C}$ to $\mathcal{D}$ as objects | @sec:fnt-functor-categories |
 | $\beta \ast \alpha$ | the horizontal composite of two natural transformations | @sec:fnt-functor-categories |
 | $\mathsf{Cat}$ | the category of small categories and functors | @sec:fnt-cat |

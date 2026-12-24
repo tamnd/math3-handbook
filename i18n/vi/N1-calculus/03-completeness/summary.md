@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/03-completeness/summary.md
-source_hash: "af030e17"
+source_hash: "7078b185"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e$ | số Euler, giới hạn của (1 + 1/n)^n, xấp xỉ 2.71828 | @sec:cpl-number-e |
+| $e$ | số Euler, giới hạn của $(1 + 1/n)^n$, xấp xỉ 2.71828 | @sec:cpl-number-e |
 | $\limsup a_n$ | giới hạn trên của một dãy, giới hạn của các cận trên đúng của các phần đuôi | @sec:cpl-limsup |
 | $\liminf a_n$ | giới hạn dưới của một dãy, giới hạn của các cận dưới đúng của các phần đuôi | @sec:cpl-limsup |

@@ -16,7 +16,7 @@ title: Summary
 | --- | --- | --- |
 | $\bar{\pi}$ | the average of a projection over $G$ | @sec:msk-maschke |
 | $e$ | the averaging element $\frac{1}{\lvert G \rvert}\sum_g g$ of $k[G]$ | @sec:msk-averaging |
-| $\langle u, v \rangle_G$ | the averaged inner product, invariant under G | @sec:msk-unitary |
-| $m_W(V)$ | the multiplicity of an irreducible W in V | @sec:msk-isotypic |
-| $V_W$ | the isotypic component of type W | @sec:msk-isotypic |
-| $\hat{f}(\rho)$ | the Fourier transform of f at a representation | @sec:msk-group-algebra |
+| $\langle u, v \rangle_G$ | the averaged inner product, invariant under $G$ | @sec:msk-unitary |
+| $m_W(V)$ | the multiplicity of an irreducible $W$ in $V$ | @sec:msk-isotypic |
+| $V_W$ | the isotypic component of type $W$ | @sec:msk-isotypic |
+| $\hat{f}(\rho)$ | the Fourier transform of $f$ at a representation | @sec:msk-group-algebra |

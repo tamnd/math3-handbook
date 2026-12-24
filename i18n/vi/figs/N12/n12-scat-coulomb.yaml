@@ -1,0 +1,3 @@
+# The labels of figs/N12/n12-scat-coulomb.py in Vietnamese.
+alt:
+  n12-scat-coulomb: "Theo log10 t từ -2 đến 4, hai đường cong của pha, cả hai bắt đầu từ 0. Đường nét liền, có nhãn V = 1/x, tăng lên và trở thành một đường thẳng đạt tới khoảng 3.7 tại t = 10^4. Đường nét đứt, có nhãn V = e^(-x)/x, tăng tới khoảng 0.10 tại t = 1 rồi nằm ngang."

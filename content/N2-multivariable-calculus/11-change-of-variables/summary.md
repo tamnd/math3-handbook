@@ -15,4 +15,4 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\frac{\partial(x, y)}{\partial(u, v)}$ | the Jacobian determinant of the map $(u, v) \mapsto (x, y)$, the determinant of its Jacobian matrix | @sec:cov-theorem |
-| $\omega_n$ | the volume of the unit ball in R^n | @sec:cov-ball |
+| $\omega_n$ | the volume of the unit ball in $\mathbb{R}^n$ | @sec:cov-ball |

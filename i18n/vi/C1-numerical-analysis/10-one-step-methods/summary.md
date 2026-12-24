@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C1-numerical-analysis/10-one-step-methods/summary.md
-source_hash: "251e7e0f"
+source_hash: "fc66e451"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 | --- | --- | --- |
 | $h$ | cỡ bước của một phương pháp một bước | @sec:osm-one-step |
 | $\Phi(t, y; h)$ | hàm số gia của một phương pháp một bước | @sec:osm-one-step |
-| $\tau_{n + 1}$ | sai số chặt cụt địa phương của một phương pháp một bước tại bước n + 1 | @sec:osm-one-step |
+| $\tau_{n + 1}$ | sai số chặt cụt địa phương của một phương pháp một bước tại bước $n + 1$ | @sec:osm-one-step |

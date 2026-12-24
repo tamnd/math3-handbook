@@ -1,0 +1,10 @@
+key: fortnowsanthanam2011
+type: article
+authors: [Lance Fortnow, Rahul Santhanam]
+title: Robust simulations and significant separations
+venue: Automata, Languages and Programming (ICALP 2011), Lecture Notes in Computer Science 6755
+pages: 569-580
+year: 2011
+doi: 10.1007/978-3-642-22006-7_48
+open: true
+note: Studies simulations that hold at many input lengths, and gives a new proof of the nondeterministic time hierarchy theorem with a tree of words along the choices of a machine.

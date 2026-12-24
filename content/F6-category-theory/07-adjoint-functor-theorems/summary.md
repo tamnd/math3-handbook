@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $(X \downarrow G)$ | the comma category of the morphisms from X to the values of a functor G | @sec:aft-general |
-| $\operatorname{Sub}(X)$ | the subobjects of an object X | @sec:aft-special |
+| $(X \downarrow G)$ | the comma category of the morphisms from $X$ to the values of a functor $G$ | @sec:aft-general |
+| $\operatorname{Sub}(X)$ | the subobjects of an object $X$ | @sec:aft-special |

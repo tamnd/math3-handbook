@@ -1,0 +1,12 @@
+key: zak1983
+type: article
+authors: [Stanislav Žák]
+title: A Turing machine time hierarchy
+venue: Theoretical Computer Science
+volume: "26"
+number: "3"
+pages: 327-333
+year: 1983
+doi: 10.1016/0304-3975(83)90015-4
+open: true
+note: Gives a short proof of the nondeterministic time hierarchy theorem with a single long chain of padded words.

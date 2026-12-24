@@ -17,9 +17,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e_K$ | the absolute ramification index of K, the valuation of p | @sec:lcdv-modules |
-| $[a]$ | the Teichmüller representative of an element a of the residue field | @sec:lcdv-teichmuller |
-| $U_K^{(n)}$ | the n-th higher unit group, the units that are 1 modulo the n-th power of a uniformizer | @sec:lcdv-filtration |
-| $\log u$ | the p-adic logarithm of a principal unit u | @sec:lcdv-logarithm |
-| $\exp x$ | the p-adic exponential, the sum of x^n/n! for x of large valuation | @sec:lcdv-logarithm |
-| $\mu_m(K)$ | the group of the elements x of K with x^m = 1 | @sec:lcdv-powers |
+| $e_K$ | the absolute ramification index of $K$, the valuation of $p$ | @sec:lcdv-modules |
+| $[a]$ | the Teichmüller representative of an element $a$ of the residue field | @sec:lcdv-teichmuller |
+| $U_K^{(n)}$ | the $n$-th higher unit group, the units that are 1 modulo the $n$-th power of a uniformizer | @sec:lcdv-filtration |
+| $\log u$ | the $p$-adic logarithm of a principal unit $u$ | @sec:lcdv-logarithm |
+| $\exp x$ | the $p$-adic exponential, the sum of $x^n/n!$ for $x$ of large valuation | @sec:lcdv-logarithm |
+| $\mu_m(K)$ | the group of the elements $x$ of $K$ with $x^m = 1$ | @sec:lcdv-powers |

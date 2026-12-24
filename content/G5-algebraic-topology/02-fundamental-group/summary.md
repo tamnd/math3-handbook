@@ -17,16 +17,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $c_x$ | the constant path or loop at x | @sec:fgrp-examples |
-| $\omega_n$ | the loop that goes n times round $S^1$ | @sec:fgrp-examples |
-| $f \simeq_p g$ | the paths f and g are path homotopic | @sec:fgrp-path-homotopy |
-| $[f]$ | the path homotopy class of a path f | @sec:fgrp-path-homotopy |
-| $f \cdot g$ | the product of paths: first f, then g | @sec:fgrp-path-homotopy |
+| $c_x$ | the constant path or loop at $x$ | @sec:fgrp-examples |
+| $\omega_n$ | the loop that goes $n$ times round $S^1$ | @sec:fgrp-examples |
+| $f \simeq_p g$ | the paths $f$ and $g$ are path homotopic | @sec:fgrp-path-homotopy |
+| $[f]$ | the path homotopy class of a path $f$ | @sec:fgrp-path-homotopy |
+| $f \cdot g$ | the product of paths: first $f$, then $g$ | @sec:fgrp-path-homotopy |
 | $\bar{f}$ | the reverse path, $\bar{f}(s) = f(1 - s)$ | @sec:fgrp-path-homotopy |
-| $\pi_1(X, x_0)$ | the fundamental group of X at $x_0$ | @sec:fgrp-group |
-| $\beta_h$ | the change of basepoint along a path h | @sec:fgrp-group |
-| $f_*$ | the homomorphism induced by a map f | @sec:fgrp-functor |
+| $\pi_1(X, x_0)$ | the fundamental group of $X$ at $x_0$ | @sec:fgrp-group |
+| $\beta_h$ | the change of basepoint along a path $h$ | @sec:fgrp-group |
+| $f_*$ | the homomorphism induced by a map $f$ | @sec:fgrp-functor |
 | $p$ | the map $\mathbb{R} \to S^1$, $p(x) = (\cos 2\pi x, \sin 2\pi x)$ | @sec:fgrp-circle |
-| $\tilde{f}$ | a lift of f to $\mathbb{R}$ | @sec:fgrp-circle |
+| $\tilde{f}$ | a lift of $f$ to $\mathbb{R}$ | @sec:fgrp-circle |
 | $\deg(f)$ | the degree of a loop in the circle, or of a loop in the plane without the origin | @sec:fgrp-circle |
-| $\sigma(u, v)$ | the signed angle from u to v | @sec:fgrp-circle |
+| $\sigma(u, v)$ | the signed angle from $u$ to $v$ | @sec:fgrp-circle |

@@ -16,15 +16,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $W$, $W(\Phi)$ | the Weyl group of the root system Phi | @sec:wgrp-definition |
-| $s_i$ | the simple reflection of the simple root alpha_i | @sec:wgrp-simple |
-| $a_{ij}$ | the integer 2(alpha_i, alpha_j)/(alpha_j, alpha_j) of two simple roots | @sec:wgrp-simple |
-| $\ell(w)$ | the length of w, the smallest number of simple reflections with the product w | @sec:wgrp-length |
-| $\operatorname{Inv}(w)$ | the set of the positive roots that w sends to negative roots | @sec:wgrp-length |
-| $n(w)$ | the number of elements of Inv(w), equal to the length of w | @sec:wgrp-length |
+| $W$, $W(\Phi)$ | the Weyl group of the root system $\Phi$ | @sec:wgrp-definition |
+| $s_i$ | the simple reflection of the simple root $\alpha_i$ | @sec:wgrp-simple |
+| $a_{ij}$ | the integer $2(\alpha_i, \alpha_j)/(\alpha_j, \alpha_j)$ of two simple roots | @sec:wgrp-simple |
+| $\ell(w)$ | the length of $w$, the smallest number of simple reflections with the product $w$ | @sec:wgrp-length |
+| $\operatorname{Inv}(w)$ | the set of the positive roots that $w$ sends to negative roots | @sec:wgrp-length |
+| $n(w)$ | the number of elements of $\operatorname{Inv}(w)$, equal to the length of $w$ | @sec:wgrp-length |
 | $C$, $\overline{C}$ | the fundamental chamber, and the closed fundamental chamber | @sec:wgrp-chambers |
-| $w_0$ | the longest element of W | @sec:wgrp-longest |
+| $w_0$ | the longest element of $W$ | @sec:wgrp-longest |
 | $N$ | the number of positive roots | @sec:wgrp-longest |
-| $m_{ij}$ | the order of the product of the simple reflections s_i and s_j | @sec:wgrp-presentation |
+| $m_{ij}$ | the order of the product of the simple reflections $s_i$ and $s_j$ | @sec:wgrp-presentation |
 | $c$ | the product of all simple reflections in the order of their numbers | @sec:wgrp-orders |
-| $h_W$ | the Coxeter number, the order of c | @sec:wgrp-orders |
+| $h_W$ | the Coxeter number, the order of $c$ | @sec:wgrp-orders |

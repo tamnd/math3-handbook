@@ -1,0 +1,12 @@
+key: smale1959
+type: article
+authors: [Stephen Smale]
+title: A classification of immersions of the two-sphere
+journal: Transactions of the American Mathematical Society
+volume: 90
+number: 2
+year: 1959
+pages: 281-290
+doi: 10.1090/s0002-9947-1959-0104227-9
+open: true
+note: Classifies the immersions of the two-sphere in Euclidean spaces up to regular homotopy. All immersions in space are regularly homotopic, so the sphere can be turned inside out.

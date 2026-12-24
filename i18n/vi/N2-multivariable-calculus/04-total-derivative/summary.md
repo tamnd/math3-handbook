@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/04-total-derivative/summary.md
-source_hash: "98f34667"
+source_hash: "9fe7d1fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\partial_i f(\mathbf{a})$ | đạo hàm riêng của f theo biến thứ i tại một điểm | @sec:tot-partial |
-| $D_{\mathbf{u}} f(\mathbf{a})$ | đạo hàm theo hướng của f tại một điểm dọc theo một vectơ u | @sec:tot-partial |
+| $\partial_i f(\mathbf{a})$ | đạo hàm riêng của $f$ theo biến thứ $i$ tại một điểm | @sec:tot-partial |
+| $D_{\mathbf{u}} f(\mathbf{a})$ | đạo hàm theo hướng của $f$ tại một điểm dọc theo một vectơ $\mathbf{u}$ | @sec:tot-partial |
 | $D\mathbf{f}(\mathbf{a})$ | đạo hàm toàn phần của một ánh xạ tại một điểm, là một ánh xạ tuyến tính | @sec:tot-derivative |
 | $J_{\mathbf{f}}(\mathbf{a})$ | ma trận Jacobi của một ánh xạ tại một điểm, là ma trận các đạo hàm riêng của nó | @sec:tot-jacobian |
 | $\nabla f(\mathbf{a})$ | gradient của một hàm thực tại một điểm, là vectơ các đạo hàm riêng của nó | @sec:tot-gradient |

@@ -31,7 +31,7 @@ $\sum_{k \le N} \lambda_k$ (solid) against @eq:trid-li-yau (dashed): (a) $2N^2/\
 
 Since $\lambda_N$ is at least the mean of $\lambda_1, \ldots, \lambda_N$, @eq:trid-li-yau bounds $\lambda_N$ from below by $\frac{n}{n + 2}$ times its asymptotic value from Weyl's law. Pólya conjectured that the factor can be dropped:
 $$ \lambda_k \ge 4\pi^2 \Big( \frac{k}{\omega_n |U|} \Big)^{2/n} \qquad \text{for all } k \ge 1 . $$ {#eq:trid-polya}
-He proved it for domains that tile the plane [@polya1961]. It was proved for balls in 2023 [@filonovlevitinpolterovichsher2023], and in general it is open. For the unit disk it reads $\lambda_k \ge 4k$ (@fig:trid-polya).
+He proved it for domains that tile the plane [@polya1961]. It was proved for balls in 2023 [@filonovlevitinpolterovichsher2023]. In general no refereed proof is known as of December 2026. A preprint of Q. Tang and Z. Wang, dated October 9, 2026, claims it for all bounded simply connected domains in the plane [@tangwang2026]. It is not refereed at the time of writing, and this chapter does not use it. For the unit disk it reads $\lambda_k \ge 4k$ (@fig:trid-polya).
 
 ::: figure fig:trid-polya {fig=n12-trid-polya width=0.95}
 (a) The eigenvalues $\lambda_k$ of the unit disk (dots) against Pólya's bound $4k$ (solid) and the bound $2k$ from @eq:trid-li-yau (dashed). (b) The ratio $\lambda_k / (4k)$ stays above $1$.

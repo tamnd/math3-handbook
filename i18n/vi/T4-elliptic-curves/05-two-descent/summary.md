@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/05-two-descent/summary.md
-source_hash: "e86ff414"
+source_hash: "dc5326fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\delta(P)$ | ánh xạ xuống thang từ E(Q) tới các cặp lớp số hữu tỉ modulo bình phương, cho một đường cong có ba điểm hữu tỉ cấp 2 | @sec:tdsc-map |
-| $C_{d_1, d_2}$ | phủ cấp 2 C_{d_1,d_2} của một đường cong eliptic, một giao của hai mặt bậc hai trong không gian xạ ảnh 3 chiều | @sec:tdsc-candidates |
-| $S^{(2)}(E/\mathbb{Q})$ | nhóm 2-Selmer S^(2)(E/Q) của một đường cong eliptic, gồm các cặp mà phủ cấp 2 của chúng có điểm trên R và trên mọi Q_p | @sec:tdsc-selmer |
+| $\delta(P)$ | ánh xạ xuống thang từ $E(\mathbb{Q})$ tới các cặp lớp số hữu tỉ modulo bình phương, cho một đường cong có ba điểm hữu tỉ cấp 2 | @sec:tdsc-map |
+| $C_{d_1, d_2}$ | phủ cấp 2 $C_{d_1, d_2}$ của một đường cong eliptic, một giao của hai mặt bậc hai trong không gian xạ ảnh 3 chiều | @sec:tdsc-candidates |
+| $S^{(2)}(E/\mathbb{Q})$ | nhóm 2-Selmer $S^{(2)}(E/\mathbb{Q})$ của một đường cong eliptic, gồm các cặp mà phủ cấp 2 của chúng có điểm trên $\mathbb{R}$ và trên mọi $\mathbb{Q}_p$ | @sec:tdsc-selmer |

@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\delta(P)$ | the descent map from E(Q) to pairs of classes of rationals modulo squares, for a curve with three rational points of order 2 | @sec:tdsc-map |
-| $C_{d_1, d_2}$ | the 2-covering C_{d_1,d_2} of an elliptic curve, an intersection of two quadrics in projective 3-space | @sec:tdsc-candidates |
-| $S^{(2)}(E/\mathbb{Q})$ | the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p | @sec:tdsc-selmer |
+| $\delta(P)$ | the descent map from $E(\mathbb{Q})$ to pairs of classes of rationals modulo squares, for a curve with three rational points of order 2 | @sec:tdsc-map |
+| $C_{d_1, d_2}$ | the 2-covering $C_{d_1, d_2}$ of an elliptic curve, an intersection of two quadrics in projective 3-space | @sec:tdsc-candidates |
+| $S^{(2)}(E/\mathbb{Q})$ | the 2-Selmer group $S^{(2)}(E/\mathbb{Q})$ of an elliptic curve, the pairs whose 2-covering has points over $\mathbb{R}$ and every $\mathbb{Q}_p$ | @sec:tdsc-selmer |

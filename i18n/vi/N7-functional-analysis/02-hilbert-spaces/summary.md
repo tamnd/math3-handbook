@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/02-hilbert-spaces/summary.md
-source_hash: "897b07fd"
+source_hash: "a3a57abc"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $H_0^1$ | không gian các hàm liên tục tuyệt đối f trên [0, 1] với f' thuộc L^2 và f(0) = f(1) = 0, với tích trong của các đạo hàm | @sec:hilb-examples |
-| $M^\perp$ | phần bù trực giao của một không gian con M, tập các vectơ trực giao với mọi vectơ của M | @sec:hilb-projection |
-| $P_M$ | phép chiếu trực giao lên một không gian con đóng M, ánh xạ x thành điểm gần nhất của nó trong M | @sec:hilb-projection |
-| $P_n$ | đa thức Legendre bậc n, với P_n(1) = 1 | @sec:hilb-orthonormal |
-| $\psi_{j,k}$ | hàm Haar mức j và vị trí k, bằng 2^{j/2} và -2^{j/2} trên hai nửa của [k 2^{-j}, (k + 1) 2^{-j}) | @sec:hilb-fourier |
+| $H_0^1$ | không gian các hàm liên tục tuyệt đối $f$ trên $[0, 1]$ với $f' \in L^2$ và $f(0) = f(1) = 0$, với tích trong của các đạo hàm | @sec:hilb-examples |
+| $M^\perp$ | phần bù trực giao của một không gian con $M$, tập các vectơ trực giao với mọi vectơ của $M$ | @sec:hilb-projection |
+| $P_M$ | phép chiếu trực giao lên một không gian con đóng $M$, ánh xạ $x$ thành điểm gần nhất của nó trong $M$ | @sec:hilb-projection |
+| $P_n$ | đa thức Legendre bậc $n$, với $P_n(1) = 1$ | @sec:hilb-orthonormal |
+| $\psi_{j,k}$ | hàm Haar mức $j$ và vị trí $k$, bằng $2^{j/2}$ và $-2^{j/2}$ trên hai nửa của $[k 2^{-j}, (k + 1) 2^{-j})$ | @sec:hilb-fourier |

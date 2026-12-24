@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D3-graph-theory/11-strongly-regular/summary.md
-source_hash: "0b2dc272"
+source_hash: "5722c856"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $T(m)$ | đồ thị tam giác T(m), đồ thị đường của đồ thị đầy đủ K_m | @sec:srg-definition |
-| $P(p)$ | đồ thị Paley P(p) của một số nguyên tố p với p = 1 (mod 4) | @sec:srg-paley |
+| $T(m)$ | đồ thị tam giác $T(m)$, đồ thị đường của đồ thị đầy đủ $K_m$ | @sec:srg-definition |
+| $P(p)$ | đồ thị Paley $P(p)$ của một số nguyên tố $p$ với $p \equiv 1 \pmod 4$ | @sec:srg-paley |

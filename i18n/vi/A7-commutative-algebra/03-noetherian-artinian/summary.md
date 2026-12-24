@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/03-noetherian-artinian/summary.md
-source_hash: "5822774e"
+source_hash: "1a3beceb"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\ell(M)$ | độ dài của một môđun M, tức là độ dài của một dãy hợp thành | @sec:nart-akizuki |
-| $(P : a)$ | iđêan các x với xa thuộc P | @sec:nart-cohen |
-| $(A, \mathfrak{m}, k)$ | một vành địa phương A với iđêan tối đại m và trường thặng dư k | @sec:nart-local |
+| $\ell(M)$ | độ dài của một môđun $M$, tức là độ dài của một dãy hợp thành | @sec:nart-akizuki |
+| $(P : a)$ | iđêan các $x$ với $xa$ thuộc $P$ | @sec:nart-cohen |
+| $(A, \mathfrak{m}, k)$ | một vành địa phương $A$ với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $k$ | @sec:nart-local |

@@ -17,5 +17,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Gal}(.)$ | the Galois group of an extension L/K, as Gal(L/K), or of a separable polynomial f, as Gal(f) | @sec:ftgt-group |
-| $L^{H}$ | the fixed field of a group H of automorphisms of a field L | @sec:ftgt-fixed |
+| $\operatorname{Gal}(.)$ | the Galois group of an extension $L/K$, as $\operatorname{Gal}(L/K)$, or of a separable polynomial $f$, as $\operatorname{Gal}(f)$ | @sec:ftgt-group |
+| $L^{H}$ | the fixed field of a group $H$ of automorphisms of a field $L$ | @sec:ftgt-fixed |

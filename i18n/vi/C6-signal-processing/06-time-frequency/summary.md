@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/06-time-frequency/summary.md
-source_hash: "9ffd663f"
+source_hash: "a00dcb00"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $V_g f$ | biến đổi Fourier thời gian ngắn với cửa sổ g | @sec:tfrq-stft |
-| $g_{x, \xi}$ | cửa sổ g được dời đến thời điểm x và tần số xi | @sec:tfrq-stft |
-| $\Delta(g)$ | độ phân tán của một hàm trong L^2 | @sec:tfrq-stft |
-| $g_\sigma$ | cửa sổ Gauss có độ phân tán sigma | @sec:tfrq-stft |
+| $V_g f$ | biến đổi Fourier thời gian ngắn với cửa sổ $g$ | @sec:tfrq-stft |
+| $g_{x, \xi}$ | cửa sổ $g$ được dời đến thời điểm $x$ và tần số $\xi$ | @sec:tfrq-stft |
+| $\Delta(g)$ | độ phân tán của một hàm trong $L^2$ | @sec:tfrq-stft |
+| $g_\sigma$ | cửa sổ Gauss có độ phân tán $\sigma$ | @sec:tfrq-stft |
 | $X_m[k]$ | biến đổi thời gian ngắn của một bản ghi | @sec:tfrq-discrete |
 | $\Phi$ | ánh xạ phân tích, từ một vectơ đến các hệ số của nó | @sec:tfrq-frames |
 | $\Phi^+$ | giả nghịch đảo của ánh xạ phân tích | @sec:tfrq-discrete |
 | $\tilde\varphi_n$ | các vectơ của khung đối ngẫu | @sec:tfrq-frames |
-| $f_+$ | tín hiệu giải tích của một hàm thực f | @sec:tfrq-chirp |
-| $\nu_f(t)$ | tần số tức thời của f tại t | @sec:tfrq-chirp |
-| $W_f(x, \xi)$ | phân bố Wigner của f | @sec:tfrq-chirp |
+| $f_+$ | tín hiệu giải tích của một hàm thực $f$ | @sec:tfrq-chirp |
+| $\nu_f(t)$ | tần số tức thời của $f$ tại $t$ | @sec:tfrq-chirp |
+| $W_f(x, \xi)$ | phân bố Wigner của $f$ | @sec:tfrq-chirp |

@@ -10,7 +10,7 @@ The powers of 2 modulo 11. An arrow goes from each power $2^k$ to $2^{k+1}$. The
 
 Euler's theorem says that $a^{\varphi(n)} \equiv 1 \pmod n$ for each unit $a$. This chapter asks for the least exponent that gives 1, the order of $a$. A unit whose order is as large as possible, $\varphi(n)$, is a primitive root, and 2 is one modulo 11. Then every unit is a power of it, and the exponent works like a logarithm. Products of units become sums of exponents, and a congruence $x^k \equiv a$ becomes a linear congruence.
 
-The main theorem says which moduli have a primitive root: 2, 4, the powers of odd primes and their doubles. The proof for a prime uses Lagrange's bound on roots from Chapter 1. The chapter then turns to uses. Indices solve power congruences, the baby-step giant-step method computes them fast, and the Diffie-Hellman key exchange rests on the belief that they cannot be computed fast for large primes. Carmichael's function gives the best exponent for moduli with no primitive root. The period of the decimal of $1/p$ is the order of 10 modulo $p$, which leads to Artin's conjecture, still open after a century.
+The main theorem says which moduli have a primitive root: 2, 4, the powers of odd primes and their doubles. The proof for a prime uses Lagrange's bound on roots from Chapter 1. The chapter then turns to uses. Indices solve power congruences, the baby-step giant-step method computes them fast, and the Diffie-Hellman key exchange rests on the belief that they cannot be computed fast for large primes. Carmichael's function gives the best exponent for moduli with no primitive root. The period of the decimal of $1/p$ is the order of 10 modulo $p$, which leads to Artin's conjecture of 1927.
 
 ## Goals
 

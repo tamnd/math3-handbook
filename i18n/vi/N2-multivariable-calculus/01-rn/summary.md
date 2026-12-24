@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/01-rn/summary.md
-source_hash: "f54437e7"
+source_hash: "d8cfe0ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{R}^n$ | không gian các bộ n số thực | @sec:rn-points |
-| $\mathbf{e}_i$ | vectơ thứ i của cơ sở chính tắc của $\mathbb{R}^n$ | @sec:rn-points |
+| $\mathbb{R}^n$ | không gian các bộ $n$ số thực | @sec:rn-points |
+| $\mathbf{e}_i$ | vectơ thứ $i$ của cơ sở chính tắc của $\mathbb{R}^n$ | @sec:rn-points |
 | $\lVert \mathbf{x} \rVert$ | chuẩn Euclid của một vectơ, độ dài của nó | @sec:rn-norm |
-| $d(\mathbf{x}, \mathbf{y})$ | khoảng cách Euclid giữa hai điểm của R^n, chuẩn của hiệu của chúng | @sec:rn-norm |
+| $d(\mathbf{x}, \mathbf{y})$ | khoảng cách Euclid giữa hai điểm của $\mathbb{R}^n$, chuẩn của hiệu của chúng | @sec:rn-norm |
 | $\lVert \mathbf{x} \rVert_\infty$ | chuẩn max của một vectơ, giá trị tuyệt đối lớn nhất của một tọa độ | @sec:rn-other-norms |
 | $\lVert \mathbf{x} \rVert_1$ | chuẩn 1 của một vectơ, tổng các giá trị tuyệt đối của các tọa độ | @sec:rn-other-norms |
 | $\lVert T \rVert$ | chuẩn toán tử của một ánh xạ tuyến tính, hệ số kéo dãn lớn nhất của nó | @sec:rn-linear-maps |

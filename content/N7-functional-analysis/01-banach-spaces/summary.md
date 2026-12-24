@@ -17,5 +17,5 @@ title: Summary
 | $c$ | the space of the convergent real sequences, with the sup norm | @sec:bsp-examples |
 | $c_0$ | the space of the real sequences that tend to 0, with the sup norm | @sec:bsp-examples |
 | $c_{00}$ | the space of the real sequences with only finitely many terms not 0 | @sec:bsp-examples |
-| $X/M$ | the quotient of a normed space X by a closed subspace M, with the quotient norm | @sec:bsp-quotient |
-| $L_n f$ | the broken line through the points (m/2^n, f(m/2^n)), the Faber-Schauder interpolant of level n of f | @sec:bsp-bases |
+| $X/M$ | the quotient of a normed space $X$ by a closed subspace $M$, with the quotient norm | @sec:bsp-quotient |
+| $L_n f$ | the broken line through the points $(m/2^n, f(m/2^n))$, the Faber-Schauder interpolant of level $n$ of $f$ | @sec:bsp-bases |

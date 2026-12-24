@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/06-higher-derivatives/summary.md
-source_hash: "c0bae7ae"
+source_hash: "5907a158"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $H_f(\mathbf{a})$ | ma trận Hesse của một hàm f tại một điểm a | @sec:hder-hessian |
-| $\partial^\alpha$ | đạo hàm riêng theo đa chỉ số alpha | @sec:hder-multi-index |
+| $H_f(\mathbf{a})$ | ma trận Hesse của một hàm $f$ tại một điểm $\mathbf{a}$ | @sec:hder-hessian |
+| $\partial^\alpha$ | đạo hàm riêng theo đa chỉ số $\alpha$ | @sec:hder-multi-index |
 | $\Delta$ | toán tử Laplace của một hàm, vết của ma trận Hesse của nó | @sec:hder-laplacian |
