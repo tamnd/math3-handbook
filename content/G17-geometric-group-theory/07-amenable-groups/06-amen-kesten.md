@@ -6,7 +6,7 @@ The isoperimetric constant is an infimum over all finite sets. Now we find the s
 $$ (Af)(x) = \frac{1}{|S|} \sum_{s \in S} f(xs) . $$ {#eq:amen-average}
 So $A$ replaces the value at $x$ by the average over the neighbours. $A$ is self-adjoint since $S$ is symmetric, and $\|A\| \leq 1$ since $A$ is an average of unitary operators. How near to $1$ is the norm? By @prop:sptr-numerical-norm it is the supremum of $|\langle Af, f \rangle|$ over all $f$ with $\|f\| = 1$, and by continuity the $f$ with finite support are enough.
 
-For a finite set $F$ let $f = |F|^{-1/2} \, 1_F$, so $\|f\| = 1$. Then $\langle Af, f \rangle$ is $\frac{1}{|S| \, |F|}$ times the number of pairs $(x, s)$ with $x \in F$ and $xs \in F$. There are $|S| \, |F|$ pairs with $x \in F$, and by @eq:amen-count $|\partial F|$ of them have $xs \notin F$. So
+For a finite nonempty set $F$ let $f = |F|^{-1/2} \, 1_F$, so $\|f\| = 1$. Then $\langle Af, f \rangle$ is $\frac{1}{|S| \, |F|}$ times the number of pairs $(x, s)$ with $x \in F$ and $xs \in F$. There are $|S| \, |F|$ pairs with $x \in F$, and by @eq:amen-count $|\partial F|$ of them have $xs \notin F$. So
 $$ 1 - \langle Af, f \rangle = \frac{|\partial F|}{|S| \, |F|} . $$ {#eq:amen-indicator}
 This is an exact equation. Loops from $1 \in S$ and elements of order $2$ are counted correctly on both sides. It suggests the letter
 $$ \kappa = \frac{h(G, S)}{|S|} , \qquad 0 \leq \kappa \leq 1 . $$
