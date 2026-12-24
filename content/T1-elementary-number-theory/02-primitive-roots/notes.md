@@ -12,7 +12,7 @@ Robert Carmichael introduced the function $\lambda_C$ in 1910 [@carmichael1910].
 
 Whitfield Diffie and Martin Hellman published their exchange in 1976 [@diffie1976]. Their paper also proposed the idea of a public key, which RSA made real one year later. The method of baby steps and giant steps, @alg:ord-bsgs, was described by Daniel Shanks around 1971. It shows why the prime $p$ must be large: an index modulo $p$ costs about $\sqrt p$ steps with it.
 
-Emil Artin stated his conjecture in a conversation with Helmut Hasse in 1927, with a guess for the proportion of primes. Computations later showed that the guess needs a correction for some values of $a$, and the corrected form is still open. Christopher Hooley proved it in 1967 under the generalized Riemann hypothesis [@hooley1967]. Without that hypothesis, Roger Heath-Brown proved in 1986 that at most two primes fail it [@heathbrown1986], on work of Rajiv Gupta and Ram Murty. But no single integer $a$ is known to be a primitive root modulo infinitely many primes.
+Emil Artin stated his conjecture in a conversation with Helmut Hasse in 1927, with a guess for the proportion of primes. Computations later showed that the guess needs a correction for some values of $a$, and the corrected form is still a conjecture. Christopher Hooley proved it in 1967 under the generalized Riemann hypothesis [@hooley1967]. Without that hypothesis, Roger Heath-Brown proved in 1986 that at most two primes fail it [@heathbrown1986], on work of Rajiv Gupta and Ram Murty. But as of December 2026 no refereed proof shows for a single integer $a$ that it is a primitive root modulo infinitely many primes (@sec:ord-decimals).
 
 ## Where it goes
 

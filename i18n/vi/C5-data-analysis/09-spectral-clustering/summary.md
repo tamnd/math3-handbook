@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C5-data-analysis/09-spectral-clustering/summary.md
-source_hash: "ff7d714d"
+source_hash: "e311b687"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,18 +20,18 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | ------ | ------ | --- |
 | $W$ | ma trận các trọng số $w_{ij}$ của một đồ thị tương tự | @sec:spc-graphs |
-| $d_i$ | bậc của đỉnh i, tổng các trọng số tại i | @sec:spc-graphs |
+| $d_i$ | bậc của đỉnh $i$, tổng các trọng số tại $i$ | @sec:spc-graphs |
 | $D$ | ma trận đường chéo của các bậc | @sec:spc-graphs |
-| $\operatorname{vol} A$ | thể tích của một tập đỉnh A, tổng các bậc của các đỉnh của nó | @sec:spc-graphs |
-| $w(A, B)$ | tổng các trọng số $w_{ij}$ với i thuộc A và j thuộc B | @sec:spc-graphs |
+| $\operatorname{vol} A$ | thể tích của một tập đỉnh $A$, tổng các bậc của các đỉnh của nó | @sec:spc-graphs |
+| $w(A, B)$ | tổng các trọng số $w_{ij}$ với $i$ thuộc $A$ và $j$ thuộc $B$ | @sec:spc-graphs |
 | $L_{\mathrm{sym}}$ | ma trận Laplace chuẩn hóa $D^{-1/2} L D^{-1/2}$ | @sec:spc-laplacians |
 | $L_{\mathrm{rw}}$ | ma trận Laplace bước ngẫu nhiên $D^{-1} L$ | @sec:spc-laplacians |
 | $\lambda_j$ | các trị riêng của một ma trận Laplace, đánh số từ nhỏ nhất | @sec:spc-laplacians |
 | $R(g)$ | thương Rayleigh $g^{\mathsf T} L g / g^{\mathsf T} D g$ | @sec:spc-laplacians |
 | $\operatorname{RatioCut}(A_1, \dots, A_k)$ | lát cắt tỉ lệ, tổng các $w(A_j, \bar A_j) / \lvert A_j \rvert$ | @sec:spc-cuts |
 | $\operatorname{Ncut}(A_1, \dots, A_k)$ | lát cắt chuẩn hóa, tổng các $w(A_j, \bar A_j) / \operatorname{vol} A_j$ | @sec:spc-cuts |
-| $t_i$ | điểm của đỉnh i trong phép nhúng phổ | @sec:spc-algorithm |
+| $t_i$ | điểm của đỉnh $i$ trong phép nhúng phổ | @sec:spc-algorithm |
 | $E$ | ma trận Laplace của các trọng số giữa các nhóm | @sec:spc-perturbation |
 | $\delta$ | khe $\lambda_{k + 1}(L_0) - \lambda_k(L)$ | @sec:spc-perturbation |
-| $\varphi(S)$ | độ dẫn của một tập đỉnh S | @sec:spc-cheeger |
+| $\varphi(S)$ | độ dẫn của một tập đỉnh $S$ | @sec:spc-cheeger |
 | $\varphi(G)$ | độ dẫn của một đồ thị, độ dẫn nhỏ nhất của một tập | @sec:spc-cheeger |

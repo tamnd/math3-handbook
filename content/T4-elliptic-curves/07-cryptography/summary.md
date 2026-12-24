@@ -13,4 +13,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $L_x[\alpha, c]$ | the subexponential function exp((c + o(1)) (ln x)^alpha (ln ln x)^(1 - alpha)) | @sec:eccr-ecm |
+| $L_x[\alpha, c]$ | the subexponential function $\exp\bigl((c + o(1)) (\ln x)^\alpha (\ln \ln x)^{1 - \alpha}\bigr)$ | @sec:eccr-ecm |

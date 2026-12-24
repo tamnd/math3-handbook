@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/04-hahn-banach/summary.md
-source_hash: "ae56804f"
+source_hash: "12532c82"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $p_C$ | phiếm hàm Minkowski của một tập C, p_C(x) = inf của các t > 0 với x thuộc tC | @sec:hahn-minkowski |
-| $X^{**}$ | song đối ngẫu của một không gian định chuẩn X, tức đối ngẫu của đối ngẫu của nó | @sec:hahn-bidual |
-| $J$ | phép nhúng chính tắc của một không gian định chuẩn X vào song đối ngẫu của nó, (Jx)(f) = f(x) | @sec:hahn-bidual |
+| $p_C$ | phiếm hàm Minkowski của một tập $C$, $p_C(x) = \inf \{ t > 0 : x \in tC \}$ | @sec:hahn-minkowski |
+| $X^{**}$ | song đối ngẫu của một không gian định chuẩn $X$, tức đối ngẫu của đối ngẫu của nó | @sec:hahn-bidual |
+| $J$ | phép nhúng chính tắc của một không gian định chuẩn $X$ vào song đối ngẫu của nó, $(Jx)(f) = f(x)$ | @sec:hahn-bidual |

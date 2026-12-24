@@ -84,7 +84,7 @@ Với $M_\varphi$, ta dùng định lý van Kampen (@thm:svk-van-kampen), trong 
 
 Với $m = 4$, trường hợp đầu tiên là $M = S^1 \times S^3$ với đường tròn $S^1 \times w$. Phần còn lại là $S^1 \times D^3$, và cùng với $D^2 \times S^2$, nó tạo thành biên của $D^2 \times D^3$. Vậy một phẫu thuật biến $S^1 \times S^3$ thành $S^4$.
 
-Chứng minh dùng $m \geq 4$ ở hai chỗ: đường tròn phải có đối chiều ít nhất là $3$, và $S^{m-2}$ phải đơn liên. Với $m = 3$, mảnh mới $D^2 \times S^1$ có nhóm cơ bản của riêng nó, và một phẫu thuật có thể đưa vào cũng nhiều như phần nó lấy đi. Bước tiếp theo sẽ là triệt tiêu đồng điều ở số chiều 2 bằng các phẫu thuật trên các mặt cầu. Ở số chiều $2q$, một cố gắng như vậy gặp một cản trở ở số chiều giữa. Với các $4k$-đa tạp, một phần của cản trở này là ký số của Mục 8.6.
+Chứng minh dùng $m \geq 4$ ở hai chỗ: đường tròn phải có đối chiều ít nhất là $3$, và $S^{m-2}$ phải đơn liên. Với $m = 3$, mảnh mới $D^2 \times S^1$ có nhóm cơ bản của riêng nó, và một phẫu thuật có thể đưa vào cũng nhiều như phần nó lấy đi. Bước tiếp theo sẽ là triệt tiêu đồng điều ở số chiều 2 bằng các phẫu thuật trên các mặt cầu. Ở số chiều $2q$, một cố gắng như vậy gặp một vật cản ở số chiều giữa. Với các $4k$-đa tạp, một phần của vật cản này là ký số của Mục 8.6.
 
 ::: check chk:cobd-surgery
 1. Một phẫu thuật với $\lambda = 1$ trên hai điểm thuộc cùng một thành phần liên thông của một mặt có định hướng không phải là phẫu thuật có định hướng. Phẫu thuật này biến $S^2$ thành mặt nào?

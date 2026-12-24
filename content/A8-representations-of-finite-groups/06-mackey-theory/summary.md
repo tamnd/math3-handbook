@@ -14,10 +14,10 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $H \backslash G / K$ | the set of the double cosets HgK | @sec:mck-opening |
-| ${}^s\psi$ | the conjugate of psi by s, a class function on sHs^{-1} | @sec:mck-formula |
-| $K_s$ | the intersection of K and sHs^{-1} | @sec:mck-formula |
-| $I_G(\theta)$ | the inertia group of a character theta of a normal subgroup | @sec:mck-clifford |
-| $\operatorname{Irr}(G \mid \theta)$ | the irreducible characters of G over theta | @sec:mck-clifford |
-| $\operatorname{Aff}(F)$ | the affine group of the maps x to ax + b of a finite field | @sec:mck-little-group |
+| ${}^s\psi$ | the conjugate of $\psi$ by $s$, a class function on $sHs^{-1}$ | @sec:mck-formula |
+| $K_s$ | the intersection of $K$ and $sHs^{-1}$ | @sec:mck-formula |
+| $I_G(\theta)$ | the inertia group of a character $\theta$ of a normal subgroup | @sec:mck-clifford |
+| $\operatorname{Irr}(G \mid \theta)$ | the irreducible characters of $G$ over $\theta$ | @sec:mck-clifford |
+| $\operatorname{Aff}(F)$ | the affine group of the maps $x \mapsto ax + b$ of a finite field | @sec:mck-little-group |
 | $\mathrm{St}$ | the Steinberg character of GL2 over a finite field | @sec:mck-gl2 |
-| $W(\alpha, \beta)$ | the principal series character induced from B | @sec:mck-gl2 |
+| $W(\alpha, \beta)$ | the principal series character induced from $B$ | @sec:mck-gl2 |

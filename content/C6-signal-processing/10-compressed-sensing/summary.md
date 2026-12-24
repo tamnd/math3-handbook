@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $h_S$ | the vector that agrees with h on S and is 0 elsewhere | @sec:cpsr-opening |
-| $S^c$ | the set of the indices that are not in S | @sec:cpsr-opening |
-| $\delta_k$ | the restricted isometry constant of order k | @sec:cpsr-isometry |
+| $h_S$ | the vector that agrees with $h$ on $S$ and is 0 elsewhere | @sec:cpsr-opening |
+| $S^c$ | the set of the indices that are not in $S$ | @sec:cpsr-opening |
+| $\delta_k$ | the restricted isometry constant of order $k$ | @sec:cpsr-isometry |
 | $C_0$, $C_1$ | the constants in the stable recovery | @sec:cpsr-stable |
-| $\lVert w \rVert_A$ | the smallest 1-norm of a vector with the image w | @sec:cpsr-lower |
+| $\lVert w \rVert_A$ | the smallest 1-norm of a vector with the image $w$ | @sec:cpsr-lower |
 | $H_n$ | the matrix of the numbers $y_{i+j}$ in Prony's method | @sec:cpsr-lower |
-| $H_k(u)$ | the k entries of u of largest size, with 0 for the others | @sec:cpsr-algorithms |
+| $H_k(u)$ | the $k$ entries of $u$ of largest size, with 0 for the others | @sec:cpsr-algorithms |

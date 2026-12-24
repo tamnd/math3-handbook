@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-chn-opening.py in Vietnamese.
+'(a)~one path': '(a)~một quỹ đạo'
+'(b)~mean of the maximum': '(b)~kỳ vọng của giá trị lớn nhất'
+alt:
+  p8-chn-opening: "(a) Một quỹ đạo gồ ghề bắt đầu tại 0, với một chấm tại điểm cao nhất. (b) Các chấm tăng từ 0.28 khi N = 2 và nằm ngay dưới một đường nét đứt ở độ cao 0.8. Một đường cong nét liền tăng từ 1.2 đến 4.9."

@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-ldim-ramsey.py in Vietnamese.
+alt:
+  d7-ldim-ramsey: "Một trục với các số từ 0 đến 8. Các số 2 và 5 có điểm tô kín trên trục. Các số 0, 1, 3, 4, 6 và 7 có điểm rỗng. Số 8 có một hình vuông tô kín. Dưới các số là các lớp 0, 1, 2 modulo 3."

@@ -15,5 +15,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\kappa_{s}(s)$ | the signed curvature of a plane curve at the parameter s | @sec:gpc-signed |
+| $\kappa_{s}(s)$ | the signed curvature of a plane curve at the parameter $s$ | @sec:gpc-signed |
 | $\theta(s)$ | an angle function of the unit tangent of a plane curve | @sec:gpc-signed |

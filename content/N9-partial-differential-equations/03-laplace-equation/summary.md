@@ -17,12 +17,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $M_u(x, r)$ | the mean of u over the sphere of radius r with center x | @sec:plp-mean-values |
-| $\omega_n$ | the volume of the unit ball; the unit sphere has the area n times this number | @sec:plp-mean-values |
+| $M_u(x, r)$ | the mean of $u$ over the sphere of radius $r$ with center $x$ | @sec:plp-mean-values |
+| $\omega_n$ | the volume of the unit ball; the unit sphere has the area $n$ times this number | @sec:plp-mean-values |
 | $dS$ | the surface measure of a boundary | @sec:plp-mean-values |
 | $\partial_\nu u$ | the derivative in the direction of the outward unit normal | @sec:plp-hopf |
-| $C_c^\infty(U)$ | the smooth functions that vanish outside a compact subset of U | @sec:plp-weyl |
-| $r_x$ | a radius up to which v(x) is at most the mean of v | @sec:plp-subharmonic |
-| $V$ | the harmonic lift of v on a ball | @sec:plp-subharmonic |
-| $\Delta_h$ | the five-point Laplacian on a grid with the step h | @sec:plp-discrete |
+| $C_c^\infty(U)$ | the smooth functions that vanish outside a compact subset of $U$ | @sec:plp-weyl |
+| $r_x$ | a radius up to which $v(x)$ is at most the mean of $v$ | @sec:plp-subharmonic |
+| $V$ | the harmonic lift of $v$ on a ball | @sec:plp-subharmonic |
+| $\Delta_h$ | the five-point Laplacian on a grid with the step $h$ | @sec:plp-discrete |
 | $\omega$ | the factor of relaxation | @sec:plp-discrete |

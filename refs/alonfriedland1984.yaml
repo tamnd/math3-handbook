@@ -1,0 +1,12 @@
+key: alonfriedland1984
+type: article
+authors: [Noga Alon, Shmuel Friedland, Gil Kalai]
+title: "Regular subgraphs of almost regular graphs"
+journal: Journal of Combinatorial Theory, Series B
+volume: 37
+number: 1
+year: 1984
+pages: "79-91"
+doi: 10.1016/0095-8956(84)90047-9
+open: false
+note: Finds regular subgraphs in graphs with degrees slightly above a bound, with polynomials modulo a prime.

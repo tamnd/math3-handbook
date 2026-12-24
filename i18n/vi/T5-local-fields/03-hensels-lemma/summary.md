@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/03-hensels-lemma/summary.md
-source_hash: "4e4ada68"
+source_hash: "8b171cc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{O}$ | vành định giá của K, viết tắt của O_K | @sec:lhen-opening |
-| $\bar f$ | rút gọn của đa thức f modulo iđêan tối đại | @sec:lhen-factorization |
-| $\lVert f \rVert$ | chuẩn Gauss của f, giá trị tuyệt đối lớn nhất của một hệ số | @sec:lhen-ends |
-| $\operatorname{Res}(g, h)$ | kết thức, định thức của phép nhân với h modulo g | @sec:lhen-factorization |
-| $J(x)$ | định thức của ma trận các đạo hàm của n đa thức | @sec:lhen-several |
+| $\mathcal{O}$ | vành định giá của $K$, viết tắt của $\mathcal{O}_K$ | @sec:lhen-opening |
+| $\bar f$ | rút gọn của đa thức $f$ modulo iđêan tối đại | @sec:lhen-factorization |
+| $\lVert f \rVert$ | chuẩn Gauss của $f$, giá trị tuyệt đối lớn nhất của một hệ số | @sec:lhen-ends |
+| $\operatorname{Res}(g, h)$ | kết thức, định thức của phép nhân với $h$ modulo $g$ | @sec:lhen-factorization |
+| $J(x)$ | định thức của ma trận các đạo hàm của $n$ đa thức | @sec:lhen-several |

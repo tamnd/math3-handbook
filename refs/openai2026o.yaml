@@ -1,0 +1,11 @@
+key: openai2026o
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Exact Birch-Swinnerton-Dyer Formula from Low Selmer Corank
+series: Preprint of October 7, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf
+open: true
+note: Claims the formula of Birch and Swinnerton-Dyer for the elliptic curves over Q whose Selmer group for some prime has corank 0 or 1. It claims nothing for corank 2 and higher. Not refereed.

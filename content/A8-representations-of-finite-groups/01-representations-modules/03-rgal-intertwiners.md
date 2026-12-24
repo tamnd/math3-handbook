@@ -32,7 +32,7 @@ A representation $V$ is an **irreducible representation** if $V \ne 0$ and its o
 
 Every representation of degree $1$ is irreducible. The permutation representation $k^n$ for $n \ge 2$ is not, since it holds the line of $(1, \dots, 1)$. The plane of the triangle is the first case that needs an argument.
 
-::: proposition prop:rgal-s3-irreducible (The triangle is irreducible)
+::: proposition prop:rgal-s3-irreducible (The triangle is irreducible) {lean="none: the statement is a computation with the representation of S3 on the plane of the triangle, which is left to a later pass"}
 The representation of $S_3$ on the plane of the triangle is irreducible, over $\mathbb{R}$ and over $\mathbb{C}$.
 :::
 

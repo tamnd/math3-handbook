@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/10-compressed-sensing/summary.md
-source_hash: "b51d5131"
+source_hash: "c208ac0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $h_S$ | vectơ trùng với h trên S và bằng 0 ở các chỗ khác | @sec:cpsr-opening |
-| $S^c$ | tập các chỉ số không thuộc S | @sec:cpsr-opening |
-| $\delta_k$ | hằng số đẳng cự hạn chế cấp k | @sec:cpsr-isometry |
+| $h_S$ | vectơ trùng với $h$ trên $S$ và bằng 0 ở các chỗ khác | @sec:cpsr-opening |
+| $S^c$ | tập các chỉ số không thuộc $S$ | @sec:cpsr-opening |
+| $\delta_k$ | hằng số đẳng cự hạn chế cấp $k$ | @sec:cpsr-isometry |
 | $C_0$, $C_1$ | các hằng số trong khôi phục ổn định | @sec:cpsr-stable |
-| $\lVert w \rVert_A$ | chuẩn 1 nhỏ nhất của một vectơ có ảnh w | @sec:cpsr-lower |
+| $\lVert w \rVert_A$ | chuẩn 1 nhỏ nhất của một vectơ có ảnh $w$ | @sec:cpsr-lower |
 | $H_n$ | ma trận của các số $y_{i+j}$ trong phương pháp Prony | @sec:cpsr-lower |
-| $H_k(u)$ | k thành phần của u có độ lớn lớn nhất, với 0 ở các thành phần khác | @sec:cpsr-algorithms |
+| $H_k(u)$ | $k$ thành phần của $u$ có độ lớn lớn nhất, với 0 ở các thành phần khác | @sec:cpsr-algorithms |

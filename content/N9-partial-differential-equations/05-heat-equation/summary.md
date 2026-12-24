@@ -16,13 +16,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $K_t$ | the heat kernel on $\mathbb{R}^n$ at the time t | @sec:pht-opening |
-| $T_a$ | the time 1/(4a) up to which data with the growth constant a have a solution | @sec:pht-cauchy |
+| $K_t$ | the heat kernel on $\mathbb{R}^n$ at the time $t$ | @sec:pht-opening |
+| $T_a$ | the time $1/(4a)$ up to which data with the growth constant $a$ have a solution | @sec:pht-cauchy |
 | $\operatorname{erf}$ | the error function | @sec:pht-cauchy |
-| $U_T$ | the space-time cylinder U × (0, T] | @sec:pht-maximum |
+| $U_T$ | the space-time cylinder $U \times (0, T]$ | @sec:pht-maximum |
 | $\Gamma_T$ | the parabolic boundary of the cylinder | @sec:pht-maximum |
-| $\Phi_S$ | the comparison function that becomes infinite at the time S | @sec:pht-growth |
-| $\mathcal{E}_T$ | the solutions on [0, T] with a bound of the form B exp(b\|x\|²) | @sec:pht-growth |
-| $\varphi$ | the flat function exp(-1/t²) for t > 0, and 0 for t ≤ 0 | @sec:pht-tychonoff |
+| $\Phi_S$ | the comparison function that becomes infinite at the time $S$ | @sec:pht-growth |
+| $\mathcal{E}_T$ | the solutions on $[0, T]$ with a bound of the form $B e^{b \lvert x \rvert^2}$ | @sec:pht-growth |
+| $\varphi$ | the flat function $\exp(-1/t^2)$ for $t > 0$, and 0 for $t \le 0$ | @sec:pht-tychonoff |
 | $\lambda$ | the ratio of the step in time to the square of the step in space | @sec:pht-schemes |
-| $U_j^k$ | the computed value at x = jh at the time k times the step in time | @sec:pht-schemes |
+| $U_j^k$ | the value that the scheme computes at $x = jh$ at the time $k$ times the step in time | @sec:pht-schemes |

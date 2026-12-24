@@ -49,12 +49,12 @@ So the plane $P$ spanned by $x$ and $y$ is invariant under $T$, and the matrix o
 By part 3 of @prop:tp-complex-basis, $T_{\mathbb{C}} u = Tx + i\,Ty$, and $\lambda u = (ax - by) + i(bx + ay)$. By the uniqueness in part 1 the real parts and the imaginary parts agree, which is @eq:tp-real-plane. If $x$ and $y$ were dependent, then $u = (s + ir) \cdot (1 \otimes w)$ for a real vector $w \ne 0$, so $1 \otimes Tw = \lambda \cdot (1 \otimes w)$; the imaginary part gives $bw = 0$, which is false.
 :::
 
-This is the source of the invariant planes of @prop:inv-real-invariant. Write $\lambda = r(\cos\theta + i \sin\theta)$ with $r = |\lambda|$. The matrix $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ is $r$ times the rotation matrix for the angle $-\theta$. So on the plane $P$, in the coordinates of the basis $x, y$, the operator $T$ turns each vector by the angle $\theta$ and multiplies its length by $r$.
+This is the source of the invariant planes of @prop:inv-real-invariant. Write $\lambda = r(\cos\theta + i \sin\theta)$ with $r = |\lambda|$. The matrix $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ is $r$ times the rotation matrix for the angle $-\theta$. So on the plane $P$, in the coordinates of the basis $x, y$, the operator $T$ turns each vector by the angle $-\theta$ and multiplies its length by $r$.
 
 For the matrix $A$ at the start of the section, $\lambda = 0.75 + 0.5454\,i$ has $r = \sqrt{0.86} \approx 0.927$, so every orbit $p, Ap, A^2 p, \dots$ spirals in towards 0 and turns by $\theta \approx 36^\circ$ at each step. @fig:tp-spiral shows one orbit and the two vectors $x$ and $y$.
 
 ::: figure fig:tp-spiral {fig=a2-tp-spiral width=0.8}
-The orbit of $p = (1.6, 0.4)$ under $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$: the dots are $A^k p$ for $k = 0, \dots, 14$. The black arrows are the real part $x$ and the imaginary part $y$ of an eigenvector of $A$ for $\lambda = 0.75 + 0.5454\,i$. In the basis $x, y$ the matrix $A$ is $0.927$ times a rotation by about $36^\circ$, so the orbit turns and shrinks by the same factor at each step.
+The orbit of $p = (1.6, 0.4)$ under $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$: the dots are $A^k p$ for $k = 0, \dots, 14$. The black arrows are the real part $x$ and the imaginary part $y$ of an eigenvector of $A$ for $\lambda = 0.75 + 0.5454\,i$. In the basis $x, y$ the matrix $A$ is $0.927$ times a rotation by about $-36^\circ$, so the orbit turns and shrinks by the same factor at each step.
 :::
 
 ## Other fields

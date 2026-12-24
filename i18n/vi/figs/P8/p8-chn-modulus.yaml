@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-chn-modulus.py in Vietnamese.
+'(a)~one path': '(a)~một quỹ đạo'
+'(b)~largest change': '(b)~độ thay đổi lớn nhất'
+alt:
+  p8-chn-modulus: "(a) Một quỹ đạo gồ ghề. (b) Trên hai trục có thang lôgarit, các chấm tăng với hệ số góc khoảng một phần hai. Các chấm đi theo đường cong nét liền và nằm cao hơn hẳn đường nét đứt khi delta nhỏ."

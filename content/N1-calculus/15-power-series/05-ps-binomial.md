@@ -4,7 +4,7 @@ title: The binomial series
 
 For a natural number $m$ the binomial theorem gives $(1 + x)^m = \sum_{n=0}^m \binom{m}{n} x^n$ with
 $$ \binom{m}{n} = \frac{m(m - 1) \cdots (m - n + 1)}{n!} . $$
-The numerator makes sense for every real $m$. For $m = -1$ it gives $(-1)^n$, and $\sum (-1)^n x^n = (1 + x)^{-1}$ for $|x| < 1$. So the formula works for the exponent $-1$ as an infinite series. This section proves it for every rational exponent.
+The numerator makes sense for every real $m$. For $m = -1$ the quotient is $(-1)^n$, and $\sum (-1)^n x^n = (1 + x)^{-1}$ for $|x| < 1$. So the formula works for the exponent $-1$ as an infinite series. This section proves it for every rational exponent.
 
 ::: definition def:ps-binomial-series (Binomial series)
 For a real number $\alpha$ and an integer $n \ge 0$, the binomial coefficient is

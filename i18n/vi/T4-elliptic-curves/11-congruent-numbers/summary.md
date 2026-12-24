@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T4-elliptic-curves/11-congruent-numbers/summary.md
-source_hash: "0eedbfd5"
+source_hash: "77a83bc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $E_n$ | đường cong số đồng dư y^2 = x^3 - n^2 x | @sec:cnum-curve |
-| $\mathcal{T}_n$ | các bộ ba hữu tỉ (a, b, c) với a^2 + b^2 = c^2 và ab = 2n | @sec:cnum-curve |
-| $T_1, T_2, T_3$ | các điểm cấp 2 (0, 0), (n, 0), (-n, 0) trên E_n | @sec:cnum-curve |
-| $E^{(d)}$ | xoắn bậc hai của E theo d | @sec:cnum-twists |
-| $a_p(E)$ | vết p + 1 - #E(F_p) | @sec:cnum-twists |
-| $w(E)$ | số gốc của E, dấu của phương trình hàm của nó | @sec:cnum-twists |
-| $s$ | hạng 2-Selmer của E_n, với 2^(s + 2) phần tử trong nhóm 2-Selmer | @sec:cnum-twists |
-| $A(m)$ | số điểm nguyên của x^2 + 2y^2 + 8z^2 = m | @sec:cnum-tunnell |
-| $B(m)$ | số điểm nguyên của x^2 + 2y^2 + 32z^2 = m | @sec:cnum-tunnell |
-| $C(m)$ | số điểm nguyên của x^2 + 4y^2 + 8z^2 = m | @sec:cnum-tunnell |
-| $D(m)$ | số điểm nguyên của x^2 + 4y^2 + 32z^2 = m | @sec:cnum-tunnell |
+| $E_n$ | đường cong số đồng dư $y^2 = x^3 - n^2 x$ | @sec:cnum-curve |
+| $\mathcal{T}_n$ | các bộ ba hữu tỉ $(a, b, c)$ với $a^2 + b^2 = c^2$ và $ab = 2n$ | @sec:cnum-curve |
+| $T_1, T_2, T_3$ | các điểm cấp 2 $(0, 0)$, $(n, 0)$, $(-n, 0)$ trên $E_n$ | @sec:cnum-curve |
+| $E^{(d)}$ | xoắn bậc hai của $E$ theo $d$ | @sec:cnum-twists |
+| $a_p(E)$ | vết $p + 1 - \#E(\mathbb{F}_p)$ | @sec:cnum-twists |
+| $w(E)$ | số gốc của $E$, dấu của phương trình hàm của nó | @sec:cnum-twists |
+| $s$ | hạng 2-Selmer của $E_n$, với $2^{s + 2}$ phần tử trong nhóm 2-Selmer | @sec:cnum-twists |
+| $A(m)$ | số điểm nguyên của $x^2 + 2y^2 + 8z^2 = m$ | @sec:cnum-tunnell |
+| $B(m)$ | số điểm nguyên của $x^2 + 2y^2 + 32z^2 = m$ | @sec:cnum-tunnell |
+| $C(m)$ | số điểm nguyên của $x^2 + 4y^2 + 8z^2 = m$ | @sec:cnum-tunnell |
+| $D(m)$ | số điểm nguyên của $x^2 + 4y^2 + 32z^2 = m$ | @sec:cnum-tunnell |

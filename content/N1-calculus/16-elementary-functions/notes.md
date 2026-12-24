@@ -12,7 +12,7 @@ Johann Heinrich Lambert proved in 1768 that $\pi$ is irrational. He expanded the
 
 ## Where it goes
 
-Chapter 17 meets $\exp$, $\sin$ and $\cos$ again as the solutions of the differential equations $y' = ky$ and $y'' = -y$, and @exr:elem-exp-unique is the first case of its theorem on uniqueness. The integral $\pi = 4\int_0^1 dt/(1 + t^2)$ is a test case for the numerical integration of later chapters, and Machin's formula (@alg:machin) computes $\pi$ to a thousand digits from the series of the arctangent. N2, Chapter 3 defines the length of a curve and proves that the arc of the unit circle from $(1, 0)$ to $(\cos t, \sin t)$ has length $t$, so that $\pi$ is half the length of the circle. The complex exponential, and with it $e^{ix} = \cos x + i \sin x$, comes in the volume on complex analysis, where $\exp$, $\sin$ and $\cos$ have the same series as here.
+Chapter 17 meets $\exp$, $\sin$ and $\cos$ again as the solutions of the differential equations $y' = ky$ and $y'' = -y$, and @exr:elem-exp-unique is the first case of its theorem on uniqueness. The integral $\pi = 4\int_0^1 dt/(1 + t^2)$ is a test case for the numerical integration of Chapter 13, and Machin's formula (@alg:machin) computes $\pi$ to a thousand digits from the series of the arctangent. N2, Chapter 3 defines the length of a curve and proves that the arc of the unit circle from $(1, 0)$ to $(\cos t, \sin t)$ has length $t$, so that $\pi$ is half the length of the circle. The complex exponential, and with it $e^{ix} = \cos x + i \sin x$, comes in the volume on complex analysis, where $\exp$, $\sin$ and $\cos$ have the same series as here.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/10-krylov-safonov/summary.md
-source_hash: "5aa1b5b1"
+source_hash: "a906c015"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,18 +21,18 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $A : D^2 u$ | tổng các tích của các hệ số a_ij và các đạo hàm cấp hai của u | @sec:eks-opening |
+| $A : D^2 u$ | tổng các tích của các hệ số $a_{ij}$ và các đạo hàm cấp hai của $u$ | @sec:eks-opening |
 | $\Gamma^+$ | tập tiếp xúc trên của một hàm, gồm các điểm mà tại đó một mặt phẳng chạm vào đồ thị từ phía trên | @sec:eks-abp |
-| $C_n$ | hằng số 1/(n omega_n^(1/n)) của nguyên lý cực đại Alexandrov, viết là C_n | @sec:eks-abp |
-| $Q_l$ | hình lập phương đóng có tâm 0 và cạnh l, viết là Q_l | @sec:eks-measure |
-| $Q_l(x_0)$ | hình lập phương đóng có tâm x_0 và cạnh l, viết là Q_l(x_0) | @sec:eks-measure |
-| $\varphi$ | hàm chắn, một hàm ít nhất là 2 trên Q_3 và là nghiệm dưới bên ngoài Q_1 | @sec:eks-measure |
+| $C_n$ | hằng số $1/(n \omega_n^{1/n})$ của nguyên lý cực đại Alexandrov | @sec:eks-abp |
+| $Q_l$ | hình lập phương đóng có tâm 0 và cạnh $l$ | @sec:eks-measure |
+| $Q_l(x_0)$ | hình lập phương đóng có tâm $x_0$ và cạnh $l$ | @sec:eks-measure |
+| $\varphi$ | hàm chắn, một hàm ít nhất là 2 trên $Q_3$ và là nghiệm dưới bên ngoài $Q_1$ | @sec:eks-measure |
 | $M$ | giá trị lớn nhất của hàm chắn, độ cao trong ước lượng độ đo | @sec:eks-measure |
-| $\mu$ | độ đo nhỏ nhất của phần của Q_1 mà trên đó một nghiệm trên nhỏ hơn M | @sec:eks-measure |
+| $\mu$ | độ đo nhỏ nhất của phần của $Q_1$ mà trên đó một nghiệm trên nhỏ hơn $M$ | @sec:eks-measure |
 | $\varepsilon$ | số mũ trong ước lượng về sự giảm của tập mà trên đó một nghiệm trên lớn | @sec:eks-covering |
-| $\mathcal{S}$ | không gian các ma trận đối xứng n x n | @sec:eks-nonlinear |
+| $\mathcal{S}$ | không gian các ma trận đối xứng $n \times n$ | @sec:eks-nonlinear |
 | $F$ | một hàm của một ma trận đối xứng, vế trái của một phương trình phi tuyến hoàn toàn | @sec:eks-nonlinear |
-| $F_{ij}$ | đạo hàm của F theo phần tử ij của ma trận, viết là F_{ij} | @sec:eks-nonlinear |
-| $\delta_e^2 u$ | sai phân cấp hai của một hàm lưới theo hướng e | @sec:eks-computing |
-| $w_e$ | trọng số của hướng e trong một lược đồ sai phân | @sec:eks-computing |
-| $L_h$ | toán tử sai phân với bước h, viết là L_h | @sec:eks-computing |
+| $F_{ij}$ | đạo hàm của $F$ theo phần tử $ij$ của ma trận | @sec:eks-nonlinear |
+| $\delta_e^2 u$ | sai phân cấp hai của một hàm lưới theo hướng $e$ | @sec:eks-computing |
+| $w_e$ | trọng số của hướng $e$ trong một lược đồ sai phân | @sec:eks-computing |
+| $L_h$ | toán tử sai phân với bước $h$ | @sec:eks-computing |

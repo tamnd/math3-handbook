@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Laurent hình thức"
 source: content/T5-local-fields/02-completions/05-lcmp-laurent.md
-source_hash: "bff7fa79"
+source_hash: "81b46bf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Lấy $x = \frac{1}{1 - t}$ trong $k(t)$. Tại $t = 0$, nó là $1 + t + t^2 + 
 Tại chỗ của một đa thức bất khả quy $P$ có hệ số cao nhất 1 và bậc $d > 1$, các chữ số là các đa thức có bậc nhỏ hơn $d$, và chúng có số nhớ, như trong @ex:lcmp-f9. Trong ví dụ đó, ta có thể chọn các chữ số tốt hơn.
 
 ::: example ex:lcmp-better-digits (Trường $\mathbb{F}_9$ bên trong một bổ sung đầy đủ)
-Gọi $K$ là bổ sung đầy đủ của $\mathbb{F}_3(t)$ tại $P = t^2 + 1$. Quy tắc của @sec:lcmp-opening tìm được một căn bậc hai $w \in \mathbb{F}_3[[P]]$ của $1 - P$ có hạng tử tự do 1, vì 2 khả nghịch trong $\mathbb{F}_3$. Các số hạng đầu của nó là $w = 1 + P + P^2 + \cdots$ Đặt $\iota = \frac tw$. Khi đó
+Gọi $K$ là bổ sung đầy đủ của $\mathbb{F}_3(t)$ tại $P = t^2 + 1$. Quy tắc của @sec:lcmp-opening tìm được một căn bậc hai $w \in \mathbb{F}_3[[P]]$ của $1 - P$ có hạng tử tự do 1, vì 2 khả nghịch trong $\mathbb{F}_3$. Các số hạng đầu của nó là $w = 1 + P + P^2 + 2P^3 + \cdots$. Đặt $\iota = \frac tw$. Khi đó
 $$ \iota^2 = \frac{t^2}{w^2} = \frac{P - 1}{1 - P} = -1 . $$
 Vậy $K$ chứa trường $\mathbb{F}_3(\iota) = \mathbb{F}_9$. Chín phần tử $a + b\iota$ của trường này là một hệ đại diện, vì $\iota \equiv t \pmod P$. Với các chữ số này không có số nhớ, và $K = \mathbb{F}_9((P))$. Chương 4 chứng minh rằng với mỗi trường đầy đủ có đặc số $p$, định giá rời rạc và trường thặng dư hữu hạn, luôn có một cách chọn như vậy.
 :::

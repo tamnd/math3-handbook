@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/01-integers-mod-n/summary.md
-source_hash: "752faceb"
+source_hash: "a372abad"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Z}/n\mathbb{Z}$ | các số nguyên modulo n, các lớp đồng dư modulo n cùng với tổng và tích của chúng | @sec:zn-residues |
-| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | các phần tử khả nghịch modulo n, các lớp có nghịch đảo | @sec:zn-units |
+| $\mathbb{Z}/n\mathbb{Z}$ | các số nguyên modulo $n$, các lớp đồng dư modulo $n$ cùng với tổng và tích của chúng | @sec:zn-residues |
+| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | các phần tử khả nghịch modulo $n$, các lớp có nghịch đảo | @sec:zn-units |

@@ -1,7 +1,7 @@
 ---
 title: "Gần một vị trí cân bằng"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "23d86641"
+source_hash: "ac8dd247"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cho $G$ là tập các điểm của $B_r$ với $V > 0$. Nó mở. Với $s > 0
 Con lắc kép với cả hai thanh hướng lên là không ổn định theo mệnh đề này. Tại hai vị trí cân bằng còn lại của nó, ma trận Hesse có một phần tử dương và một phần tử âm, và không kết quả nào áp dụng được. Mục 4.3 trở lại với chúng.
 
 ::: pitfall pit:sosc-converse (Điều mà định lý không nói)
-Cực tiểu phải là ngặt. Với $Q = \mathbb{R}$, $L = \frac12v^2$ và $U = 0$, mọi điểm đều là cực tiểu địa phương. Nhưng các chuyển động là $q = a + bt$, và với $b \ne 0$ chúng rời mọi lân cận. Vậy không điểm nào ổn định.
+Cực tiểu phải là ngặt. Với $Q = \mathbb{R}$, $L = \frac12v^2$ và $U = 0$, mọi điểm đều là cực tiểu địa phương. Nhưng các chuyển động là $q = a + bt$, và với $b \ne 0$ chúng rời mọi lân cận bị chặn. Vậy không điểm nào ổn định.
 
 Mệnh đề đảo là sai. Cho $U(q) = e^{-1/q^2}\cos(1/q)$ với $q \ne 0$ và $U(0) = 0$. Hàm này trơn, và nó nhận các giá trị âm ở gần $0$ tùy ý, nên $0$ không là một cực tiểu địa phương. Tuy vậy $0$ vẫn ổn định. Tại các điểm $\pm a$ với $a = 1/(2\pi k)$, $k \ge 1$, thế năng có giá trị $h = e^{-1/a^2}$, và $\lvert U\rvert \le h$ ở giữa chúng. Một chuyển động xuất phát ở giữa chúng với năng lượng nhỏ hơn $h$ không bao giờ đến $\pm a$, và $\frac12v^2 = E - U(q) < 2h$. Khi $k$ tăng, cả $a$ và $h$ đều tiến đến $0$.
 :::

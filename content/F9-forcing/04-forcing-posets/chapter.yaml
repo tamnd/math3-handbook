@@ -1,0 +1,5 @@
+title: Forcing posets, dense sets and generic filters
+budget: 35
+concepts: [forcing-poset, compatible-conditions, dense-subset-of-poset, generic-filter, rasiowa-sikorski-lemma, separative-poset, regular-open-set, complete-boolean-algebra, boolean-completion, dense-embedding, weakly-homogeneous-poset]
+figures: [f9-fpos-opening, f9-fpos-fn22, f9-fpos-dense, f9-fpos-filter, f9-fpos-run, f9-fpos-baire, f9-fpos-regular-open, f9-fpos-embedding, f9-fpos-swap]
+sources: [cohen1963, cohen1964, jech2003, kanamori2008, kunen2011, mathlib2026, rasiowasikorski1950, scott1967, shoenfield1971, stone1937, weaver2014]

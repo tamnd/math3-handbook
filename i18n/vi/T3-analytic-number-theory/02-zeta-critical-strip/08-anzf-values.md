@@ -1,7 +1,7 @@
 ---
 title: "Các giá trị đặc biệt và dấu"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/08-anzf-values.md
-source_hash: "7d36b80b"
+source_hash: "815cceb4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trên $(0, 1)$ hàm zeta nhận giá trị âm. Với $K = 0$ và $N = 1$, phầ
 $$ \zeta(\sigma) \le \frac{1}{\sigma - 1} + \frac12 + \frac{\sigma}{12} < -1 + \frac12 + \frac1{12} < 0 \qquad (0 < \sigma < 1) . $$ {#eq:anzf-negative}
 Chẳng hạn, $\zeta(\frac12) = -1.4603545\ldots$ Vậy một không điểm không tầm thường không bao giờ là số thực.
 
-Tại các số nguyên chẵn dương, $\zeta(2k)$ là một bội hữu tỉ của $\pi^{2k}$ theo @eq:gz-zeta-even, và tại các số nguyên âm các giá trị là hữu tỉ (@prop:gz-zeta-bernoulli). Tại các số nguyên lẻ $3, 5, 7, \dots$ người ta chưa biết công thức nào như vậy. Công thức @eq:anzf-zeta-em với $N = 10$ và $K = 5$ cho $\zeta(3) = 1.2020569031596$ với sai số dưới $2 \cdot 10^{-14}$. Apéry chứng minh rằng $\zeta(3)$ là vô tỉ [@apery1979]. Ta nêu điều này không kèm chứng minh. Người ta chưa biết $\zeta(5)$ có vô tỉ hay không.
+Tại các số nguyên chẵn dương, $\zeta(2k)$ là một bội hữu tỉ của $\pi^{2k}$ theo @eq:gz-zeta-even, và tại các số nguyên âm các giá trị là hữu tỉ (@prop:gz-zeta-bernoulli). Tại các số nguyên lẻ $3, 5, 7, \dots$ người ta chưa biết công thức nào như vậy. Công thức @eq:anzf-zeta-em với $N = 10$ và $K = 5$ cho $\zeta(3) = 1.2020569031596$ với sai số dưới $2 \cdot 10^{-14}$. Apéry chứng minh rằng $\zeta(3)$ là vô tỉ [@apery1979]. Ta nêu điều này không kèm chứng minh. Tính đến tháng 12 năm 2026, chưa có chứng minh nào đã được bình duyệt cho thấy $\zeta(5)$ là vô tỉ. Một bản thảo của OpenAI, đề ngày 9 tháng 12 năm 2026, tuyên bố rằng $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ độc lập đại số [@openai2026q], và chương này không dùng đến nó.
 
 ## Không có không điểm nào dưới độ cao 14
 

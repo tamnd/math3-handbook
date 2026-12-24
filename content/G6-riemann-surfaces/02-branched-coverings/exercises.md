@@ -99,7 +99,7 @@ Let $G$ act on a surface of genus $g \ge 2$ with $|G| < 84 (g - 1)$. Show that $
 Hurwitz counted the branched coverings of $\mathbb{P}^1$ with given branch points by counting lists of permutations.
 
 1. Let $B$ be finite and not empty. Show that a branched covering of degree $2$ with branch locus exactly $B$ exists if and only if $|B|$ is even, and that it is unique.
-2. Let $B$ have four points. Count the lists of four transpositions in $S_3$ with product $1$ that generate a transitive group. Show that, up to isomorphism, there are $4$ coverings of degree $3$ with a simple branch point over each point of $B$.
+2. Let $B$ have four points. Count the lists of four transpositions in $S_3$ with product $1$ that generate a transitive group. Show that, up to isomorphism, there are $4$ coverings of degree $3$ with a simple ramification point over each point of $B$.
 3. Find the genus of these coverings.
 :::
 

@@ -60,7 +60,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need other tools or a book of their own. The theorem of Hasse and Arf and the theorem of Ax and Kochen are two of them. The text marks each of them and says where to find its proof, and no proof of this book uses them. Chapters 2 and 12 end with a section whose title starts with "Link". It shows where the chapter meets a book that you do not need here: N6 Measure and Integration, and T4 Elliptic Curves. No later section of this book uses a Link section.
+Some theorems are stated without proof, because their proofs need other tools or a book of their own. The theorem of Hasse and Arf and the theorem of Ax and Kochen are two of them. The text marks each of them and says where to find its proof, and no proof of this book uses them. Chapters 2 and 12 end with a section whose title starts with "Link". It shows where the chapter meets a book that you do not need here: N6 Measure, and T4 Elliptic Curves. No later section of this book uses a Link section.
 
 ## How to read
 

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/02-sobolev-embeddings/summary.md
-source_hash: "076d1e1d"
+source_hash: "a26967df"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $p^*$ | số mũ Sobolev np/(n - p) của p < n | @sec:esm-opening |
+| $p^*$ | số mũ Sobolev $np/(n - p)$ của $p < n$ | @sec:esm-opening |
 | $K_{n,p}$ | hằng số trong bất đẳng thức Sobolev của chương này | @sec:esm-sobolev |
-| $I_1 f$ | thế vị Riesz cấp 1 của f | @sec:esm-morrey |
-| $[u]_\gamma$ | nửa chuẩn Hölder của u với số mũ gamma | @sec:esm-morrey |
-| $C^{m,\gamma}(\bar U)$ | các hàm có đạo hàm tới cấp m, với các đạo hàm cấp m liên tục Hölder | @sec:esm-morrey |
-| $u_E$ | trung bình của u trên tập E | @sec:esm-morrey |
-| $S_n$ | hằng số tốt nhất trong bất đẳng thức Sobolev khi p = 2 | @sec:esm-best-constant |
+| $I_1 f$ | thế vị Riesz cấp 1 của $f$ | @sec:esm-morrey |
+| $[u]_\gamma$ | nửa chuẩn Hölder của $u$ với số mũ $\gamma$ | @sec:esm-morrey |
+| $C^{m,\gamma}(\bar U)$ | các hàm có đạo hàm tới cấp $m$, với các đạo hàm cấp $m$ liên tục Hölder | @sec:esm-morrey |
+| $u_E$ | trung bình của $u$ trên tập $E$ | @sec:esm-morrey |
+| $S_n$ | hằng số tốt nhất trong bất đẳng thức Sobolev khi $p = 2$ | @sec:esm-best-constant |

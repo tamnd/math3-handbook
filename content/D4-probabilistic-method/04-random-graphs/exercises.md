@@ -15,7 +15,7 @@ Find $\beta(2)$ to three digits from $1 - \beta = e^{-2\beta}$, by @alg:gnp-gian
 :::
 
 ::: exercise exr:gnp-union-coupling {level=2}
-Let $0 \le p \le p' \le 1$ and let $r$ satisfy $1 - p' = (1 - p)(1 - r)$. Show that the union of $G(n, p)$ and an independent $G(n, r)$ on the same vertices has the law of $G(n, p')$. Deduce part 1 of @prop:gnp-monotone-coupling from this coupling.
+Let $0 \le p \le p' \le 1$ and let $r$ satisfy $1 - p' = (1 - p)(1 - r)$. Show that the union of $G(n, p)$ and an independent $G(n, r)$ on the same vertices has the law of $G(n, p')$. Deduce part 2 of @prop:gnp-monotone-coupling from this coupling.
 :::
 
 ::: exercise exr:gnp-bt-decreasing {level=2}

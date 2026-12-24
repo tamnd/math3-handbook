@@ -12,5 +12,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\left(\frac{a}{n}\right)$ | the Jacobi symbol of a modulo an odd positive n, the product of the Legendre symbols over the prime factors of n | @sec:rcp-jacobi |
-| $\Phi_p(x)$ | the cyclotomic polynomial 1 + x + ... + x^(p-1) for a prime p, whose roots are the p-th roots of unity other than 1 | @sec:rcp-gauss-sums |
+| $\left(\frac{a}{n}\right)$ | the Jacobi symbol of $a$ modulo an odd positive $n$, the product of the Legendre symbols over the prime factors of $n$ | @sec:rcp-jacobi |
+| $\Phi_p(x)$ | the cyclotomic polynomial $1 + x + \dots + x^{p - 1}$ for a prime $p$, whose roots are the $p$-th roots of unity other than 1 | @sec:rcp-gauss-sums |

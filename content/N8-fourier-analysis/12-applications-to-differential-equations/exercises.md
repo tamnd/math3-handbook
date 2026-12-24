@@ -81,7 +81,7 @@ Run @alg:fpde-heat for $f(x) = e^{-\pi x^2}$ and $t = 1$ with $L = 8$, $16$, $24
 :::
 
 ::: exercise exr:fpde-lean {level=2 lean=true}
-State in Lean that the Laplacian of a Schwartz function on $\mathbb{R}^n$ is $-(2\pi)^2$ times the multiplier $|\xi|^2$. Prove it from Mathlib.
+State in Lean that the Laplacian of a Schwartz function on $\mathbb{R}^n$ is $-(2\pi)^2$ times the operator with the multiplier $|\xi|^2$, applied to the function. Prove it from Mathlib.
 :::
 
 ## Talk about it

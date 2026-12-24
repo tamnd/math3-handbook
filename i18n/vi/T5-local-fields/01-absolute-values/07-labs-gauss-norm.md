@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn Gauss"
 source: content/T5-local-fields/01-absolute-values/07-labs-gauss-norm.md
-source_hash: "28a450bb"
+source_hash: "24143c49"
 translator: agent
 reviewed_by: ""
 ---

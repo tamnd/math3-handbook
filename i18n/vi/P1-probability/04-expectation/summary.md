@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/04-expectation/summary.md
-source_hash: "dfad72fd"
+source_hash: "b74175ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{E}[X]$ | kỳ vọng của biến ngẫu nhiên X | @sec:exp-discrete |
-| $\operatorname{Var}(X)$ | phương sai của biến ngẫu nhiên X | @sec:exp-variance |
+| $\mathbb{E}[X]$ | kỳ vọng của biến ngẫu nhiên $X$ | @sec:exp-discrete |
+| $\operatorname{Var}(X)$ | phương sai của biến ngẫu nhiên $X$ | @sec:exp-variance |
 | $\sigma$ | độ lệch chuẩn của một biến ngẫu nhiên, căn bậc hai của phương sai | @sec:exp-variance |

@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cơ bản và H₁"
 source: content/G5-algebraic-topology/06-singular-homology/06-shom-hurewicz.md
-source_hash: "3d30e066"
+source_hash: "234dad76"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Với ý 4, ý 3 cho $f \cdot \bar{f} \sim f + \bar{f}$. Theo @prop:fgrp-path-la
 :::
 
 ::: figure fig:shom-hurewicz {fig=g5-shom-hurewicz width=0.8}
-Đơn hình kỳ dị $2$ chiều $\tau$ của @lem:shom-paths, ý 3. Bên trái là tam giác $\Delta^2$, với các đường thẳng mà trên đó $\tau$ là hằng. Mỗi đường thẳng như vậy song song với cạnh nối $e_1$ với trung điểm của cạnh đối diện. Bên phải là ảnh của nó: các cạnh là $f$, $g$ và $f \cdot g$, nên $\partial \tau = g - f \cdot g + f$.
+Đơn hình kỳ dị $2$ chiều $\tau$ của @lem:shom-paths, ý 3. Bên trái là tam giác $\Delta^2$, với các đường thẳng mà trên đó $\tau$ là hằng. Mỗi đường thẳng như vậy song song với đoạn thẳng nối $e_1$ với trung điểm của cạnh đối diện. Bên phải là ảnh của nó: các cạnh là $f$, $g$ và $f \cdot g$, nên $\partial \tau = g - f \cdot g + f$.
 :::
 
 Ánh xạ $\tau$ của ý 3 là hợp của $f \cdot g$ với một phép chiếu tam giác lên cạnh $[e_0, e_2]$ của nó, phép chiếu này gửi $e_1$ tới trung điểm. Vậy $\tau$ lấp đầy tam giác $f$, $g$, $f \cdot g$ mà không mang thông tin mới nào. Công dụng của nó là nó tồn tại.

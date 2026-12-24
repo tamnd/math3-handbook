@@ -2,7 +2,7 @@
 title: Random splits of colors
 ---
 
-In a [[list-coloring|list coloring]] each vertex $v$ has its own list $L(v)$ of allowed colors, and adjacent vertices get different colors. The [[choice-number|choice number]] $\operatorname{ch}(G)$ is the least $k$ such that $G$ has such a coloring for every assignment of lists of size $k$. A bipartite graph has chromatic number 2, but D3 showed that its choice number can be large (@thm:lcol-bipartite-not-choosable). This section finds $\operatorname{ch}(K_{n,n})$ up to a factor $1 + o(1)$.
+In a [[list-coloring|list coloring]] each vertex $v$ has its own list $L(v)$ of allowed colors, and adjacent vertices get different colors. The [[choice-number|choice number]] $\operatorname{ch}(G)$ is the least $k$ such that $G$ has such a coloring for every assignment of lists of size $k$. A bipartite graph has chromatic number at most 2, but D3 showed that its choice number can be large (@thm:lcol-bipartite-not-choosable). This section finds $\operatorname{ch}(K_{n,n})$ up to a factor $1 + o(1)$.
 
 ## The upper bound
 

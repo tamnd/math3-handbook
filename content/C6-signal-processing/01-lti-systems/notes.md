@@ -8,7 +8,7 @@ N. Wiener wrote his book on the extrapolation, interpolation and smoothing of st
 
 The matched filter also comes from the radar work of those years. G. Turin's tutorial of 1960 [@turin1960] defines the filter, shows where it arises, and refers to a report by D. O. North of 1943 on the ratio of signal to noise in radar.
 
-R. H. Barker described his codes at a symposium on communication theory in London in 1952, and the paper appeared in 1953 [@barker1953]. In 1961 R. Turyn and J. Storer proved that a Barker code of odd length has at most 13 signs [@turyn1961]. Codes are known only for the lengths 2, 3, 4, 5, 7, 11 and 13, apart from the length 1. P. Borwein and M. Mossinghoff [@borwein2014] showed in 2014 that a longer one would need more than $3.9 \cdot 10^{33}$ signs. Whether a longer one exists is an open question.
+R. H. Barker described his codes at a symposium on communication theory in London in 1952, and the paper appeared in 1953 [@barker1953]. In 1961 R. Turyn and J. Storer proved that a Barker code of odd length has at most 13 signs [@turyn1961]. Codes are known only for the lengths 2, 3, 4, 5, 7, 11 and 13, apart from the length 1. P. Borwein and M. Mossinghoff [@borwein2014] showed in 2014 that a longer one would need more than $3.9 \cdot 10^{33}$ signs. It is a conjecture that no longer one exists. A preprint of OpenAI, dated September 23, 2026, claims a proof [@openai2026w]. It is not refereed at the time of writing, and this chapter does not use it.
 
 ## Where it goes
 

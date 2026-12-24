@@ -1,7 +1,7 @@
 ---
 title: "Môđun Carlitz"
 source: content/T5-local-fields/10-positive-characteristic/06-lpos-carlitz.md
-source_hash: "348d8c05"
+source_hash: "ab383899"
 translator: agent
 reviewed_by: ""
 ---

@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\kappa(G)$ | the connectivity of a graph G, the least number of vertices whose removal disconnects G or leaves one vertex | @sec:kcon-separators |
-| $\kappa'(G)$ | the edge connectivity of a graph G, the least number of edges whose removal disconnects G | @sec:kcon-separators |
-| $G/e$ | the graph G/e that the contraction of the edge e of G gives | @sec:kcon-three-connected |
-| $\deg^{+}(v)$ | the out-degree of a vertex v of a directed graph, the number of arcs that leave v | @sec:kcon-directed |
-| $\deg^{-}(v)$ | the in-degree of a vertex v of a directed graph, the number of arcs that enter v | @sec:kcon-directed |
+| $\kappa(G)$ | the connectivity of a graph $G$, the least number of vertices whose removal disconnects $G$ or leaves one vertex | @sec:kcon-separators |
+| $\kappa'(G)$ | the edge connectivity of a graph $G$, the least number of edges whose removal disconnects $G$ | @sec:kcon-separators |
+| $G/e$ | the graph $G/e$ that the contraction of the edge $e$ of $G$ gives | @sec:kcon-three-connected |
+| $\deg^{+}(v)$ | the out-degree of a vertex $v$ of a directed graph, the number of arcs that leave $v$ | @sec:kcon-directed |
+| $\deg^{-}(v)$ | the in-degree of a vertex $v$ of a directed graph, the number of arcs that enter $v$ | @sec:kcon-directed |

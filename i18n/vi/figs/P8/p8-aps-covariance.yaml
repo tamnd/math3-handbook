@@ -1,0 +1,3 @@
+# The alt text of figs/P8/p8-aps-covariance.py in Vietnamese.
+alt:
+  p8-aps-covariance: "Ba đường đi xuống, mỗi đường cho một số chiều, với các chấm nằm trên đường hoặc thấp hơn đường một chút. Đường cho n = 160 cao nhất và đường cho n = 10 thấp nhất. Khi N lớn, các đường gần như thẳng và song song."

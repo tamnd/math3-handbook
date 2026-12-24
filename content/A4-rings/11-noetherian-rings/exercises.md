@@ -141,7 +141,7 @@ Let $I = (x^4, y^3, z^2, x^2 y^2, xyz, x^3 z, x^2 y^2 z)$ in $F[x, y, z]$.
 
 ## Talk about it
 
-- The chain condition is a finiteness condition that says nothing about the size of the ring. Talk with a friend about why $\mathbb{C}[x, y]$, with uncountably many elements, satisfies it, and $F[x_1, x_2, \dots]$ over $\mathbb{F}_2$ does not.
+- The chain condition is a finiteness condition that says nothing about the size of the ring. Talk with a friend about why $\mathbb{C}[x, y]$, with uncountably many elements, satisfies it, and $\mathbb{F}_2[x_1, x_2, \dots]$ does not.
 - The proof of the basis theorem does not tell how to find the generators. Discuss what a proof that something exists is worth when no one can compute it.
 - Dickson's lemma is a statement about sequences of vectors, with no rings in it. Find other places in mathematics or in computer science where a well-quasi-order shows that a process must stop.
 - Primary decomposition is unique in $\mathbb{Z}$ and not unique in $F[x, y]$. Explain to a friend what part of it survives, and why the variety of $(x^2, xy)$ cannot see the ideal $(x^2, y)$.

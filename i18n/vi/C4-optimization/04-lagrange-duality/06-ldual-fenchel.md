@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Fenchel"
 source: content/C4-optimization/04-lagrange-duality/06-ldual-fenchel.md
-source_hash: "2e82a680"
+source_hash: "8e295f81"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,11 +28,11 @@ Vậy $q(\nu) = -f^*(-A^{\mathsf T} \nu) - g^*(\nu)$, chính là hàm trong @eq:
 
 Cặp hai bài toán @eq:ldual-fenchel là **đối ngẫu Fenchel**. Bất đẳng thức $d^* \le p^*$ luôn đúng, còn dấu bằng cần một điều kiện. Với $f$ và $g$ có thể nhận giá trị $+\infty$, điều kiện là có một điểm $x$ trong phần trong tương đối của $\operatorname{dom} f$ với $Ax$ trong phần trong tương đối của $\operatorname{dom} g$ [@rockafellar1970, Section 31]. Vậy có thể đưa các ràng buộc vào $f$ và $g$ dưới dạng hàm chỉ (@def:cvxf-indicator).
 
-Hai đẳng thức trong chứng minh đối ngẫu yếu cho các điều kiện tối ưu. Một cặp $(x^*, y^*)$ có $f(x^*) + g(Ax^*) = -f^*(A^{\mathsf T} y^*) - g^*(-y^*)$ khi và chỉ khi cả hai bất đẳng thức Fenchel-Young là đẳng thức, tức là, theo @prop:cvxf-fenchel-young-equality,
+Các trường hợp đẳng thức trong hai bất đẳng thức của chứng minh đối ngẫu yếu cho các điều kiện tối ưu. Một cặp $(x^*, y^*)$ có $f(x^*) + g(Ax^*) = -f^*(A^{\mathsf T} y^*) - g^*(-y^*)$ khi và chỉ khi cả hai bất đẳng thức Fenchel-Young là đẳng thức, tức là, theo @prop:cvxf-fenchel-young-equality,
 $$ A^{\mathsf T} y^* \in \partial f(x^*) , \qquad -y^* \in \partial g(A x^*) . $$ {#eq:ldual-fenchel-kkt}
 Đây là các điều kiện KKT của bài toán có biến $z$.
 
-@fig:ldual-fenchel minh họa định lý với $n = m = 1$ và $A = 1$. Giá trị gốc là khoảng cách theo phương thẳng đứng nhỏ nhất từ đồ thị của $-g$ lên đồ thị của $f$. Với một hệ số góc $y$, số $-f^*(y)$ là tung độ gốc lớn nhất của một đường thẳng có hệ số góc $y$ nằm dưới $f$. Tương tự, $g^*(-y)$ là tung độ gốc nhỏ nhất của một đường thẳng có hệ số góc $y$ nằm trên $-g$. Vậy giá trị đối ngẫu tại $y$ là khoảng cách giữa hai đường thẳng song song tách hai đồ thị. Bài toán đối ngẫu tìm dải rộng nhất như vậy.
+@fig:ldual-fenchel minh họa định lý với $n = m = 1$ và $A = 1$. Giá trị gốc là khoảng cách theo phương thẳng đứng nhỏ nhất từ đồ thị của $-g$ lên đồ thị của $f$. Với một hệ số góc $y$, số $-f^*(y)$ là tung độ gốc lớn nhất của một đường thẳng có hệ số góc $y$ nằm dưới $f$. Tương tự, $g^*(-y)$ là tung độ gốc nhỏ nhất của một đường thẳng có hệ số góc $y$ nằm trên $-g$. Vậy giá trị đối ngẫu tại $y$ là khoảng cách theo phương thẳng đứng giữa hai đường thẳng song song tách hai đồ thị. Bài toán đối ngẫu tìm dải có bề rộng theo phương thẳng đứng lớn nhất.
 
 ::: figure fig:ldual-fenchel {fig=c4-ldual-fenchel width=0.75}
 Đồ thị của $f(x) = x^2$ và của $-g(x) = -\frac12 (x - 3)^2$. Khoảng cách theo phương thẳng đứng nhỏ nhất giữa chúng là $3$, tại $x = 1$. Hai đường thẳng nét đứt $t = 2x - 1$ và $t = 2x - 4$ có hệ số góc $y^* = 2$ chạm hai đồ thị tại $x = 1$ và nằm giữa chúng. Khoảng cách theo phương thẳng đứng giữa chúng cũng là $3$.

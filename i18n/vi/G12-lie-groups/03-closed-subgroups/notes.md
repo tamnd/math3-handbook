@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G12-lie-groups/03-closed-subgroups/notes.md
-source_hash: "cee824f6"
+source_hash: "16fbd363"
 translator: agent
 reviewed_by: ""
 ---

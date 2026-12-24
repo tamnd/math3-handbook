@@ -1,0 +1,11 @@
+key: openai2026m
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re s > 7/8"
+series: Preprint of September 30, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf
+open: true
+note: Claims that the zeta function and each Dirichlet L-function have no zero with real part larger than 7/8. It does not claim the Riemann hypothesis. Not refereed.

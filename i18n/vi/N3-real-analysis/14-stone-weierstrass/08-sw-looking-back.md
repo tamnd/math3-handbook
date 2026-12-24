@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại
 source: content/N3-real-analysis/14-stone-weierstrass/08-sw-looking-back.md
-source_hash: "509563ab"
+source_hash: "ac7d229f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ Các chứng minh của chương này dùng phần lớn cuốn sách. Tính com
 
 N4 Phương trình vi phân thường giải $y' = f(t, y)$ bằng nguyên lý ánh xạ co của Chương 8 và bằng định lý Peano, và nghiên cứu cách nghiệm phụ thuộc vào dữ kiện bằng các đạo hàm của Chương 11. N5 Giải tích phức làm việc trong các không gian hàm chỉnh hình với khoảng cách đều trên các tập compact. Ở đó định lý Montel là một dạng của định lý Arzelà-Ascoli, và định lý Runge thay thế định lý Weierstrass. Các đa thức theo $z$ xấp xỉ các hàm chỉnh hình trên các tập compact có phần bù liên thông, nhưng @sec:sw-complex cho thấy chúng không thể xấp xỉ mọi hàm liên tục.
 
-N6 Độ đo và tích phân xây dựng độ đo và tích phân Lebesgue mà Chương 13 đã bắt đầu. N7 Giải tích hàm nghiên cứu các không gian Banach một cách tổng quát. Tập đó dùng định lý Baire của Chương 9 cho định lý ánh xạ mở và định lý đồ thị đóng, và chỉ ra rằng các phiếm hàm tuyến tính bị chặn trên $C(K)$ là các tích phân theo các độ đo. G1 Tôpô định nghĩa các không gian compact mà không cần khoảng cách. Các chứng minh của @thm:sw-lattice và @thm:sw-stone-weierstrass dùng được nguyên văn trên một không gian Hausdorff compact, với một bổ đề của Urysohn thay cho hàm $d(\cdot, x)$. N8 Giải tích Fourier chứng minh rằng các trung bình Fejér của một chuỗi Fourier hội tụ đều, điều này cho một dạng kiến thiết của @cor:sw-trigonometric.
+N6 Độ đo xây dựng độ đo và tích phân Lebesgue mà Chương 13 đã bắt đầu. N7 Giải tích hàm nghiên cứu các không gian Banach một cách tổng quát. Tập đó dùng định lý Baire của Chương 9 cho định lý ánh xạ mở và định lý đồ thị đóng, và chỉ ra rằng các phiếm hàm tuyến tính bị chặn trên $C(K)$ là các tích phân theo các độ đo. G1 Tôpô định nghĩa các không gian compact mà không cần khoảng cách. Các chứng minh của @thm:sw-lattice và @thm:sw-stone-weierstrass dùng được nguyên văn trên một không gian Hausdorff compact, với một bổ đề của Urysohn thay cho hàm $d(\cdot, x)$. N8 Giải tích Fourier chứng minh rằng các trung bình Fejér của một chuỗi Fourier hội tụ đều, điều này cho một dạng kiến thiết của @cor:sw-trigonometric.

@@ -42,14 +42,14 @@ title: Solutions
 
 ::: answer chk:aps-noise
 1. The bound is $C w(T)/\sqrt m$. In fact $\ker A = \{0\}$ almost surely, and $\Delta_A(T) = 0$.
-2. For $m < n$ the kernel contains a unit vector, so $\Delta_A(T) = 2$. The bound is of the order $\sqrt{n/m}$. It has the right order only if $m$ is a fixed part of $n$.
+2. For $m \le n/2$ the kernel contains a unit vector, so $\Delta_A(T) = 2$. The bound is of the order $\sqrt{n/m}$. It has the right order only if $m$ is a fixed part of $n$.
 3. We know only $x \in T$. Then all points of $T$ in $x + \ker A$ agree with the data, and the term $w(T)/\sqrt m$ bounds their distances.
 :::
 
 ::: answer chk:aps-low-rank
 1. $n$, $\sqrt n$ and $1$.
 2. For $D = \{ a e_1 : a \ge 0 \}$ we have $\Pi_D g = (g_1)_+ e_1$, and the mean of the square is $\frac12$.
-3. No. The bound is $3n^2$ for $n_1 = n_2 = n$, and $n^2$ measurements determine every matrix.
+3. No. The bound is $3r^2$ for $n_1 = n_2 = r$, and $r^2$ measurements determine every matrix.
 :::
 
 ::: answer chk:aps-computing

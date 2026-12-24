@@ -1,7 +1,7 @@
 ---
 title: Các số thực và các số p-adic
 source: content/N3-real-analysis/03-complete-spaces/07-cmpl-reals-padics.md
-source_hash: "160c10ac"
+source_hash: "ba00e565"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ x.Add(x, t.Mul(t, pj))
 pj.Mul(pj, P)
 ```
 
-Các phép kiểm thử tính hai mươi chữ số đầu tiên của cả hai căn bậc hai 5-adic của $-1$. Căn bắt đầu bằng $2$ có các chữ số $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$, chữ số thấp nhất trước. Các phép kiểm thử cũng kiểm tra rằng $x_k$ và căn bắt đầu bằng $3$ có tổng bằng $5^k$, và chúng nâng các căn bậc hai của $2$ modulo các lũy thừa của $7$ và của $-1$ modulo các lũy thừa của $13$.
+Các phép kiểm thử tính hai mươi chữ số đầu tiên của cả hai căn bậc hai 5-adic của $-1$. Căn bắt đầu bằng $2$ có các chữ số $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$, chữ số thấp nhất trước. Các phép kiểm thử cũng kiểm tra rằng $x_k$ và số lập từ $k$ chữ số đầu tiên của căn bắt đầu bằng $3$ có tổng bằng $5^k$, và chúng nâng các căn bậc hai của $2$ modulo các lũy thừa của $7$ và của $-1$ modulo các lũy thừa của $13$.
 
 ::: check chk:cmpl-reals-padics
 1. Tìm khoảng cách 5-adic giữa $x_3 = 57$ và $x_4 = 182$, và giữa $57$ và căn $\xi$.

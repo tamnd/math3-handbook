@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/solutions.md
-source_hash: "1aae0687"
+source_hash: "c9b735cb"
 translator: agent
 reviewed_by: ""
 ---

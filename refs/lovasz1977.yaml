@@ -1,0 +1,9 @@
+key: lovasz1977
+type: inproceedings
+authors: [László Lovász]
+title: "Flats in matroids and geometric graphs"
+booktitle: "Combinatorial Surveys, Proceedings of the Sixth British Combinatorial Conference"
+year: 1977
+pages: 45-86
+open: false
+note: Uses exterior products for a theorem on pairs of subspaces, which gives the bound for skew pairs of sets.

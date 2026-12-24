@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/06-galois-fundamental-theorem/summary.md
-source_hash: "64090d34"
+source_hash: "18e8f3a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Gal}(.)$ | nhóm Galois của một mở rộng L/K, viết Gal(L/K), hoặc của một đa thức tách được f, viết Gal(f) | @sec:ftgt-group |
-| $L^{H}$ | trường cố định của một nhóm H các tự đẳng cấu của một trường L | @sec:ftgt-fixed |
+| $\operatorname{Gal}(.)$ | nhóm Galois của một mở rộng $L/K$, viết $\operatorname{Gal}(L/K)$, hoặc của một đa thức tách được $f$, viết $\operatorname{Gal}(f)$ | @sec:ftgt-group |
+| $L^{H}$ | trường cố định của một nhóm $H$ các tự đẳng cấu của một trường $L$ | @sec:ftgt-fixed |

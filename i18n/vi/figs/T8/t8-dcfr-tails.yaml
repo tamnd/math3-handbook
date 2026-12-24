@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dcfr-tails.py in Vietnamese.
+alt:
+  t8-dcfr-tails: "Hai hàng ô. Hàng trên, ứng với căn bậc hai của 2, gồm số 1 rồi chỉ toàn số 2. Hàng dưới, ứng với (3 + căn bậc hai của 2)/7, gồm 0, 1, 1, 1 rồi chỉ toàn số 2. Hai hàng được dịch sao cho các ô của phần chung, được tô màu, nằm thẳng cột với nhau."

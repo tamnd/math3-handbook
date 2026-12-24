@@ -48,7 +48,7 @@ Let $C$ be a random binary $[100, 50]$ code. The ball of radius 10 has $V_2(100,
 
 ## A random generator matrix
 
-It is easier to draw a matrix than a subspace: choose the $kn$ entries independently and uniformly in $\mathbb{F}_q$. The rows can be dependent, but each single message is mapped to a uniform word.
+It is easier to draw a matrix than a subspace: choose the $kn$ entries independently and uniformly in $\mathbb{F}_q$. The rows can be dependent, but each single nonzero message is mapped to a uniform word.
 
 ::: proposition prop:lcod-random-generator (A random generator matrix)
 Let $G$ be a uniformly random $k \times n$ matrix over $\mathbb{F}_q$, and let $m \in \mathbb{F}_q^k$ be nonzero. Then $mG$ is uniform on $\mathbb{F}_q^n$: we have $\mathbb{P}(mG = x) = q^{-n}$ for every $x \in \mathbb{F}_q^n$.

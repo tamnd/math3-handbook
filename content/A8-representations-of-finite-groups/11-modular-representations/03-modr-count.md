@@ -20,7 +20,7 @@ The five classes of $S_4$, with their sizes, shaded when they are $p$-regular. F
 
 ## The count
 
-::: theorem thm:modr-number-simples (Brauer's count of simple modules)
+::: theorem thm:modr-number-simples (Brauer's count of simple modules) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 Let $k$ be algebraically closed of characteristic $p$. Then the number of simple $k[G]$-modules, up to isomorphism, is the number of $p$-regular classes of $G$.
 :::
 

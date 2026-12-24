@@ -17,8 +17,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f \sim g$ | f is asymptotic to g, the quotient f(x)/g(x) tends to 1 as x tends to infinity | @sec:ands-partial-summation |
+| $f \sim g$ | $f$ is asymptotic to $g$, the quotient $f(x)/g(x)$ tends to 1 as $x$ tends to infinity | @sec:ands-partial-summation |
 | $\sigma_c$ | the abscissa of convergence of a Dirichlet series | @sec:ands-convergence |
 | $\sigma_a$ | the abscissa of absolute convergence of a Dirichlet series | @sec:ands-convergence |
-| $B$ | the constant of Mertens, the limit of the sum of 1/p over p at most x minus log log x | @sec:ands-mertens |
-| $M(x)$ | the sum of the Möbius function mu(n) over n at most x | @sec:ands-computing |
+| $B$ | the constant of Mertens, the limit of the sum of $1/p$ over $p$ at most $x$ minus $\log \log x$ | @sec:ands-mertens |
+| $M(x)$ | the sum of the Möbius function $\mu(n)$ over $n$ at most $x$ | @sec:ands-computing |

@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết"
 source: content/T4-elliptic-curves/12-bsd-modularity/03-bsdm-conjecture.md
-source_hash: "c886555b"
+source_hash: "9fd8659d"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Chương trình cho các số sau, với $r$ là hạng của Mục 12.1, $L^* =
 | 389a | 2 | $+1$ | 0.7593165003 | 4.9804251217 | 0.1524601779 | 1 | 0.7593165003 |
 | 5077a | 3 | $-1$ | 1.7318499001 | 4.1516879831 | 0.4171435588 | 1 | 1.7318499001 |
 
-Các regulator đến từ các phần tử sinh của Mục 12.1, với $\langle P, Q \rangle = \hat{h}(P + Q) - \hat{h}(P) - \hat{h}(Q)$. Chúng khác 0. Ở mọi hàng, hai cột cuối trùng nhau tới mười chữ số, nên @eq:bsdm-strong dự đoán $m = 1$.
+Các regulator đến từ các phần tử sinh của Mục 12.1, với $\langle P, Q \rangle = \hat{h}(P + Q) - \hat{h}(P) - \hat{h}(Q)$. Chúng khác 0. Ở mọi hàng, cột $L^*$ và cột cuối trùng nhau tới mười chữ số, nên @eq:bsdm-strong dự đoán $m = 1$.
 
 @fig:bsdm-l-graph vẽ $L(E, s)$ gần $s = 1$ bằng hàm `Value`, hàm này tính @eq:bsdm-lambda-integral.
 

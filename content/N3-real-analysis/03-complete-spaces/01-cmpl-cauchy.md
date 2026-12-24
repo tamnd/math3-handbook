@@ -58,7 +58,7 @@ Let $C \ge 0$ and $0 \le r < 1$, and let $d(x_n, x_{n+1}) \le C r^n$ for each $n
 
 ::: proof
 For $m > n$ the triangle inequality, applied $m - n - 1$ times, and the sum of a geometric series give
-$$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k < \frac{C r^n}{1 - r} . $$
+$$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k \le \frac{C r^n}{1 - r} . $$
 The right side tends to $0$ as $n \to \infty$, so for each $\varepsilon > 0$ some $N$ has $C r^N / (1 - r) < \varepsilon$, and then $d(x_n, x_m) < \varepsilon$ for $m > n \ge N$.
 :::
 

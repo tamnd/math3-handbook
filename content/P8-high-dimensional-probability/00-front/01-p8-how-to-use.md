@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools or a book of their own. The isoperimetric inequalities on the sphere and in Gauss space are two of them. The text marks each of them and says where to find its proof. Some chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure, such as C5, C6, D4, P2 or P4. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools or a book of their own. The isoperimetric inequalities on the sphere and in Gauss space are two of them. The text marks each of them and says where to find its proof. Chapters 1, 3, 4, 8, 9 and 11 end with a Link section. Its title names a book outside the closure, one of C5, C6, D4, P2 and P4, and the section shows where the chapter meets that book. No later section of this book uses a Link section.
 
 ## How to read
 
@@ -109,7 +109,7 @@ Part III, Chapters 6 and 7, is about random matrices. Chapter 6 replaces the sph
 
 Part IV, Chapters 8 to 10, is about suprema. Chapter 8 compares Gaussian processes with each other. Chapter 9 counts the subsets that a class of sets can cut out of a sample. Chapter 10 approximates each point by a chain of points in finer and finer nets, and proves Dudley's inequality.
 
-Part V, Chapters 11 and 12, has the uses and the milestone. Chapter 11 estimates covariance matrices and recovers sparse vectors. Chapter 12 improves the chains of Chapter 10, and proves with Talagrand that no method can do better.
+Part V, Chapters 11 and 12, has the uses and the milestone. Chapter 11 estimates covariance matrices and recovers sparse vectors. Chapter 12 improves the chains of Chapter 10, and proves with Talagrand that no method can do better by more than a constant factor.
 
 ## Reading paths
 

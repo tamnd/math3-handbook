@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D12-algorithms/03-divide-conquer/solutions.md
-source_hash: "e7a286ad"
+source_hash: "3f527cb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Bốn phép trộn các cặp đếm được 1, 1, 1 và 1. Phép trộn $3, 6$
 :::
 
 ::: solution exr:dac-closest-line
-Cho $x_i < x_l < x_j$. Khi đó $x_j - x_i > x_l - x_i$, nên một cặp không láng giềng không bao giờ là cặp gần nhất duy nhất. Sắp xếp trong $O(n \log n)$ bước và kiểm tra $n - 1$ cặp láng giềng. Trong dải, các điểm của $P_L$ nằm trong $(x_m - \delta, x_m]$, một khoảng có độ dài nhỏ hơn $\delta$, nên có nhiều nhất một trong số chúng ở đó, và điều tương tự đúng với $P_R$. Vậy dải chứa nhiều nhất hai điểm.
+Cho $x_i < x_l < x_j$. Khi đó $x_j - x_i > x_l - x_i$, nên một cặp không láng giềng không bao giờ là cặp gần nhất duy nhất. Sắp xếp trong $O(n \log n)$ bước và kiểm tra $n - 1$ cặp láng giềng. Trong dải, các điểm của $P_L$ nằm trong $(x_m - \delta, x_m]$, một khoảng nửa mở có độ dài $\delta$. Hai điểm trong đó cách nhau ít hơn $\delta$, nên có nhiều nhất một điểm của $P_L$ ở đó, và điều tương tự đúng với $P_R$. Vậy dải chứa nhiều nhất hai điểm.
 :::
 
 ::: solution exr:dac-inverse-4

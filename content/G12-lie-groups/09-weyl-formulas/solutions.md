@@ -131,7 +131,7 @@ Now let $m = \frac13(a + 2b)$ be an integer, and first let $a \ge b$. We count t
 :::
 
 ::: solution exr:wint-quotient-group
-A representation of $G/Z$ is the same as a representation of $G$ on which $Z$ acts as the identity, with the same invariant subspaces. By Schur's lemma $z \in Z$ acts on $V(\lambda)$ by a number. By @cor:mtor-center $Z \subseteq T$, and on a vector of the weight $\lambda$ the number is $e^\lambda(z)$. So the condition is $e^\lambda = 1$ on $Z$. For the center of $SU(3)$ this is the third question of the check of Section 9.3: $a - b$ is divisible by $3$. The smallest examples are the dimensions $1$, $8$, $10$, $10$ and $27$.
+A representation of $G/Z$ is the same as a representation of $G$ on which $Z$ acts as the identity, with the same invariant subspaces. By Schur's lemma $z \in Z$ acts on $V(\lambda)$ by a number. By @cor:mtor-center $Z \subseteq T$, and on a vector of the weight $\lambda$ the number is $e^\lambda(z)$. So the condition is $e^\lambda = 1$ on $Z$. For the center of $SU(3)$ this is the third question of the check of Section 9.3: $a - b$ is divisible by $3$. The smallest examples have the dimensions $1$, $8$, $10$, $10$ and $27$.
 :::
 
 ::: solution exr:wint-cartan-product

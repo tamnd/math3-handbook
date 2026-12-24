@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-gnc-comparison.py in Vietnamese.
+'(a)~the unit sphere': '(a)~mặt cầu đơn vị'
+'(b)~the coordinate vectors': '(b)~các vectơ tọa độ'
+alt:
+  p8-gnc-comparison: "(a) Một đường cong nét đứt tăng từ 1 đến 4.5, và một đường cong nét liền nằm ngay bên dưới. (b) Một đường cong nét liền tăng từ 0.6 đến 3.9. Một đường cong nét đứt tăng từ 0.5 đến 1 rồi giữ nguyên ở đó."

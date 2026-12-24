@@ -87,7 +87,7 @@ The mode maximizes it, so it minimizes @eq:rgl-lasso with $\lambda = \sigma^2/(n
 :::
 
 ::: solution exr:rgl-orthonormal-net
-With $X^{\mathsf T} X = nI$, the first term is $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$. So the elastic net is a sum over $j$ of
+With $X^{\mathsf T} X = nI$, the first term is $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$. So the elastic net is a constant plus a sum over $j$ of
 $$ \frac{1 + \lambda(1 - \alpha)}{2} b_j^2 - z_j b_j + \lambda\alpha \lvert b_j \rvert . $$
 Divide by $1 + \lambda(1 - \alpha)$. Each term is then @eq:prox-soft with the threshold $\lambda\alpha / (1 + \lambda(1 - \alpha))$ at the point $z_j / (1 + \lambda(1 - \alpha))$. The result is the formula. A coefficient is 0 exactly when $\lvert z_j \rvert \le \lambda\alpha$, as for the lasso with the weight $\lambda\alpha$. The other coefficients are soft thresholded and then divided by $1 + \lambda(1 - \alpha)$, as in ridge regression.
 :::

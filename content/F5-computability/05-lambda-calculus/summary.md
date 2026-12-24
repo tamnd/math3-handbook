@@ -16,10 +16,10 @@ title: Summary
 | $M \to_\beta N$ | one step of β-reduction | @sec:lcalc-beta |
 | $M \twoheadrightarrow_\beta N$ | β-reduction in zero or more steps | @sec:lcalc-beta |
 | $M \mathrel{=_\beta} N$ | β-conversion, the least equivalence relation that contains β-reduction | @sec:lcalc-beta |
-| $\Omega$ | the term (λx. x x)(λx. x x), which reduces only to itself | @sec:lcalc-beta |
+| $\Omega$ | the term $(\lambda x.\, x x)(\lambda x.\, x x)$, which reduces only to itself | @sec:lcalc-beta |
 | $M \Rightarrow N$ | parallel reduction of λ-terms, any set of redexes contracted at once | @sec:lcalc-church-rosser |
-| $c_n$ | the Church numeral of n, the term λf x. f^n x | @sec:lcalc-numerals |
-| $\mathsf{Y}$ | Curry's fixed point combinator λf. (λx. f (x x))(λx. f (x x)) | @sec:lcalc-fixed-points |
-| $\Theta$ | Turing's fixed point combinator A A, with A = λx f. f (x x f) | @sec:lcalc-fixed-points |
-| $\mathsf{S}$ | the combinator λx y z. x z (y z) | @sec:lcalc-combinators |
-| $\mathsf{K}$ | the combinator λx y. x | @sec:lcalc-combinators |
+| $c_n$ | the Church numeral of $n$, the term $\lambda f x.\, f^n x$ | @sec:lcalc-numerals |
+| $\mathsf{Y}$ | Curry's fixed point combinator $\lambda f.\, (\lambda x.\, f (x x))(\lambda x.\, f (x x))$ | @sec:lcalc-fixed-points |
+| $\Theta$ | Turing's fixed point combinator $A A$, with $A = \lambda x f.\, f (x x f)$ | @sec:lcalc-fixed-points |
+| $\mathsf{S}$ | the combinator $\lambda x y z.\, x z (y z)$ | @sec:lcalc-combinators |
+| $\mathsf{K}$ | the combinator $\lambda x y.\, x$ | @sec:lcalc-combinators |

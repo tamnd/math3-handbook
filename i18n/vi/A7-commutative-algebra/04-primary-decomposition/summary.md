@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/04-primary-decomposition/summary.md
-source_hash: "b00b14da"
+source_hash: "d5c3514d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 - Các iđêan nguyên tố liên kết hành xử tốt dọc theo dãy khớp và địa phương hóa (@prop:pdec-ass-exact). Các phần tử tối tiểu của $\operatorname{Ass} M$ và $\operatorname{Supp} M$ trùng nhau (@thm:pdec-ass-supp).
 - Các căn của một phân tích tối tiểu của $I$ lập thành $\operatorname{Ass}(A/I)$ (@prop:pdec-ass-decomposition). Các căn cô lập là các iđêan nguyên tố tối tiểu của $I$ (@prop:pdec-isolated-minimal).
 - Định lý duy nhất thứ hai: thành phần tại một iđêan nguyên tố cô lập $\mathfrak{p}$ là phép co của $I A_{\mathfrak{p}}$ (@thm:pdec-second-uniqueness). Các thành phần tại các iđêan nguyên tố nhúng có thể di chuyển, như với $(x^2, xy)$.
-- Mọi môđun con của một môđun Noether đều là giao của các môđun con bất khả quy, và chúng là nguyên sơ (@prop:pdec-irreducible-primary). Vậy các môđun con có phân tích nguyên sơ, với các căn là $\operatorname{Ass}(M/N)$ (@cor:pdec-modules).
+- Mọi môđun con thực sự của một môđun Noether đều là giao của các môđun con bất khả quy, và chúng là nguyên sơ (@prop:pdec-irreducible-primary). Vậy các môđun con có phân tích nguyên sơ, với các căn là $\operatorname{Ass}(M/N)$ (@cor:pdec-modules).
 - Một iđêan đơn thức tách thành $(I, uv) = (I, u) \cap (I, v)$ với các đơn thức $u$, $v$ không có biến chung (@prop:pdec-monomial), và @alg:pdec-monomial biến điều này thành một phân tích tối tiểu.
 
 ## Ký hiệu
@@ -22,5 +22,5 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $(I : x)$ | thương iđêan, gồm các $a$ với $ax \in I$ | @sec:pdec-primary |
-| $\mathfrak{p}^{(n)}$ | lũy thừa ký hiệu thứ n của một iđêan nguyên tố p | @sec:pdec-primary |
-| $\operatorname{Ass} M$ | tập các iđêan nguyên tố liên kết của một môđun M | @sec:pdec-associated |
+| $\mathfrak{p}^{(n)}$ | lũy thừa ký hiệu thứ $n$ của một iđêan nguyên tố $\mathfrak{p}$ | @sec:pdec-primary |
+| $\operatorname{Ass} M$ | tập các iđêan nguyên tố liên kết của một môđun $M$ | @sec:pdec-associated |

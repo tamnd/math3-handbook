@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính với hệ số tốt"
 source: content/N11-elliptic-equations/12-elliptic-systems/04-esy-linear.md
-source_hash: "7063ebdc"
+source_hash: "7f57626f"
 translator: agent
 reviewed_by: ""
 ---

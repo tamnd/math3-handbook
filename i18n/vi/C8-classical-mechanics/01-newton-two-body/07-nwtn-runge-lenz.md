@@ -1,7 +1,7 @@
 ---
 title: "Vectơ Runge-Lenz"
 source: content/C8-classical-mechanics/01-newton-two-body/07-nwtn-runge-lenz.md
-source_hash: "97b56769"
+source_hash: "710d6def"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Trong một trường xuyên tâm tổng quát, cho một quỹ đạo bị ch�
 
 Có hai trường làm đóng mọi quỹ đạo bị chặn với $\mathbf{M} \ne \mathbf{0}$: trường Kepler và trường của một lò xo, $U = ar^2$, có các quỹ đạo là các đường elip với tâm tại gốc tọa độ. Bertrand đã chứng minh rằng không có trường nào khác [@bertrand1873].
 
-::: theorem thm:nwtn-bertrand (Định lý Bertrand)
+::: theorem thm:nwtn-bertrand (Định lý Bertrand) {lean="none: sách phát biểu định lý mà không chứng minh, và Mathlib không có nó"}
 Cho $U$ là một hàm trơn trên $r > 0$, và giả sử trường xuyên tâm có thế năng $U$ có các quỹ đạo bị chặn với $\mathbf{M} \ne \mathbf{0}$. Nếu tất cả các quỹ đạo này đều đóng, thì, sai khác một hằng số cộng, $U = ar^2$ với $a > 0$ hoặc $U = -k/r$ với $k > 0$.
 :::
 

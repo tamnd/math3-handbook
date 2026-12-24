@@ -16,15 +16,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathsf{Open}(X)$ | the category of the open sets of a space X, with one morphism from U to V when U is contained in V | @sec:shv-presheaves |
-| $s\vert_V$ | the restriction of a section s of a presheaf to an open set V | @sec:shv-presheaves |
-| $\mathsf{PSh}(X)$ | the category of the presheaves of sets on a space X | @sec:shv-presheaves |
-| $\mathsf{Sh}(X)$ | the category of the sheaves of sets on a space X | @sec:shv-sheaves |
-| $F_x$ | the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x | @sec:shv-stalks |
-| $[s]_x$ | the germ at a point x of a section s of a presheaf | @sec:shv-stalks |
-| $\operatorname{Et}(F)$ | the étalé space of a presheaf F, the disjoint union of its stalks with the topology from its sections | @sec:shv-etale |
-| $F^{\#}$ | the sheafification of a presheaf F | @sec:shv-sheafification |
-| $\underline{A}$ | the constant sheaf with the value A, the locally constant functions to A | @sec:shv-etale |
-| $x_\ast A$ | the skyscraper sheaf at a point x with the value A | @sec:shv-sheafification |
-| $f_\ast F$ | the direct image of a sheaf F along a continuous map f, with the sections F(f^{-1}(V)) over V | @sec:shv-images |
-| $f^{-1} G$ | the inverse image of a sheaf G along a continuous map f | @sec:shv-images |
+| $\mathsf{Open}(X)$ | the category of the open sets of a space $X$, with one morphism from $U$ to $V$ when $U$ is contained in $V$ | @sec:shv-presheaves |
+| $s\vert_V$ | the restriction of a section $s$ of a presheaf to an open set $V$ | @sec:shv-presheaves |
+| $\mathsf{PSh}(X)$ | the category of the presheaves of sets on a space $X$ | @sec:shv-presheaves |
+| $\mathsf{Sh}(X)$ | the category of the sheaves of sets on a space $X$ | @sec:shv-sheaves |
+| $F_x$ | the stalk of a presheaf $F$ at a point $x$, the colimit of the sets $F(U)$ over the open sets $U$ that contain $x$ | @sec:shv-stalks |
+| $[s]_x$ | the germ at a point $x$ of a section $s$ of a presheaf | @sec:shv-stalks |
+| $\operatorname{Et}(F)$ | the étalé space of a presheaf $F$, the disjoint union of its stalks with the topology from its sections | @sec:shv-etale |
+| $F^{\#}$ | the sheafification of a presheaf $F$ | @sec:shv-sheafification |
+| $\underline{A}$ | the constant sheaf with the value $A$, the locally constant functions to $A$ | @sec:shv-etale |
+| $x_\ast A$ | the skyscraper sheaf at a point $x$ with the value $A$ | @sec:shv-sheafification |
+| $f_\ast F$ | the direct image of a sheaf $F$ along a continuous map $f$, with the sections $F(f^{-1}(V))$ over $V$ | @sec:shv-images |
+| $f^{-1} G$ | the inverse image of a sheaf $G$ along a continuous map $f$ | @sec:shv-images |

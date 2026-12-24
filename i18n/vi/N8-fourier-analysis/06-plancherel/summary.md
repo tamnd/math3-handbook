@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/06-plancherel/summary.md
-source_hash: "eb0e0897"
+source_hash: "52f7745c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{F}$ | biến đổi Fourier-Plancherel trên L^2(R^n) | @sec:plch-extension |
-| $H_n$ | đa thức Hermite thứ n | @sec:plch-hermite |
-| $h_n$ | hàm Hermite thứ n | @sec:plch-hermite |
+| $\mathcal{F}$ | biến đổi Fourier-Plancherel trên $L^2(\mathbb{R}^n)$ | @sec:plch-extension |
+| $H_n$ | đa thức Hermite thứ $n$ | @sec:plch-hermite |
+| $h_n$ | hàm Hermite thứ $n$ | @sec:plch-hermite |
 | $e_n$ | hàm Hermite chuẩn hóa | @sec:plch-hermite |
-| $A_f$ | hàm tự tương quan của f | @sec:plch-convolution |
+| $A_f$ | hàm tự tương quan của $f$ | @sec:plch-convolution |
 | $H$ | biến đổi Hilbert | @sec:plch-hilbert |
-| $p'$ | số mũ liên hợp p/(p - 1) | @sec:plch-lp |
+| $p'$ | số mũ liên hợp $p/(p - 1)$ | @sec:plch-lp |

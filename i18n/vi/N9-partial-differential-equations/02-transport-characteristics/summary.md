@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/02-transport-characteristics/summary.md
-source_hash: "3622e249"
+source_hash: "ccad57d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\varphi_t$ | dòng của trường b, tức là phi_t(xi) là vị trí vào thời điểm t của hạt xuất phát tại xi | @sec:pfo-flow |
-| $T$ | thời điểm vỡ, số T lớn nhất sao cho có một nghiệm C^1 với 0 <= t < T | @sec:pfo-breaking |
-| $J_t$ | định thức Jacobi det D phi_t của dòng | @sec:pfo-continuity |
-| $S(a)$ | tỉ lệ cá thể mới sinh sống đến tuổi a | @sec:pfo-population |
+| $\varphi_t$ | dòng của trường $b$, tức là $\varphi_t(\xi)$ là vị trí vào thời điểm $t$ của hạt xuất phát tại $\xi$ | @sec:pfo-flow |
+| $T$ | thời điểm vỡ, số $T$ lớn nhất sao cho có một nghiệm $C^1$ với $0 \le t < T$ | @sec:pfo-breaking |
+| $J_t$ | định thức Jacobi $\det D \varphi_t$ của dòng | @sec:pfo-continuity |
+| $S(a)$ | tỉ lệ cá thể mới sinh sống đến tuổi $a$ | @sec:pfo-population |
 | $R_0$ | số lượt sinh trung bình của một cá thể mới sinh trong suốt cuộc đời của nó | @sec:pfo-population |
-| $\lambda$ | số Courant b tau / h | @sec:pfo-upwind |
-| $U_j^k$ | giá trị tính được tại x = jh và t = k tau | @sec:pfo-upwind |
+| $\lambda$ | số Courant $b \tau/h$ | @sec:pfo-upwind |
+| $U_j^k$ | giá trị mà lược đồ tính được tại $x = jh$ và $t = k \tau$ | @sec:pfo-upwind |

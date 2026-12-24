@@ -1,12 +1,12 @@
 ---
 title: Không gian Hilbert và phép chiếu trực giao
 source: content/N7-functional-analysis/02-hilbert-spaces/index.md
-source_hash: "7867fdec"
+source_hash: "930bd35c"
 translator: agent
 reviewed_by: ""
 ---
 
-Đa thức bậc không quá $2$ nào gần $f(x) = |x|$ nhất trên $[-1, 1]$? Câu trả lời phụ thuộc vào cách ta đo khoảng cách. Nếu khoảng cách là giá trị lớn nhất của $|f - p|$, thì đa thức bậc hai tốt nhất là $x^2 + \frac18$, với khoảng cách $\frac18$. Nếu khoảng cách là căn trung bình bình phương $\big( \int_{-1}^{1} |f - p|^2 \, dx \big)^{1/2}$, thì đa thức bậc hai tốt nhất là $\frac{3}{16} + \frac{15}{16} x^2$, với khoảng cách $1/\sqrt{96} \approx 0.102$. Câu trả lời thứ hai đến từ một hệ phương trình tuyến tính, vì khoảng cách thứ hai đến từ một tích trong. @fig:hilb-opening cho thấy cả hai câu trả lời.
+Đa thức bậc không quá $2$ nào gần $f(x) = |x|$ nhất trên $[-1, 1]$? Câu trả lời phụ thuộc vào cách ta đo khoảng cách. Nếu khoảng cách là giá trị lớn nhất của $|f - p|$, thì đa thức bậc hai tốt nhất là $x^2 + \frac18$, với khoảng cách $\frac18$. Nếu khoảng cách là căn bậc hai của tích phân của bình phương, $\big( \int_{-1}^{1} |f - p|^2 \, dx \big)^{1/2}$, thì đa thức bậc hai tốt nhất là $\frac{3}{16} + \frac{15}{16} x^2$, với khoảng cách $1/\sqrt{96} \approx 0.102$. Câu trả lời thứ hai đến từ một hệ phương trình tuyến tính, vì khoảng cách thứ hai đến từ một tích trong. @fig:hilb-opening cho thấy cả hai câu trả lời.
 
 ::: figure fig:hilb-opening {fig=n7-hilb-opening width=0.95}
 Trái: hàm $f(x) = |x|$ trên $[-1, 1]$ (màu đen) với đa thức bậc hai tốt nhất $q(x) = x^2 + \frac18$ theo chuẩn sup và đa thức bậc hai tốt nhất $p(x) = \frac{3}{16} + \frac{15}{16} x^2$ theo chuẩn của $L^2$. Phải: các sai số $f - q$ và $f - p$. Sai số $f - q$ luân phiên nhận các giá trị $\pm \frac18$ tại năm điểm.

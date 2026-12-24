@@ -16,9 +16,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{F}_p$ | the field of the integers modulo a prime p | @sec:fld-fields |
+| $\mathbb{F}_p$ | the field of the integers modulo a prime $p$ | @sec:fld-fields |
 | $\operatorname{char} F$ | the characteristic of a field | @sec:fld-fields |
-| $F[x]$ | the polynomials in x with coefficients in a field | @sec:fld-spaces |
+| $F[x]$ | the polynomials in $x$ with coefficients in a field | @sec:fld-spaces |
 | $\dim_F V$ | the dimension of a space over a given field | @sec:fld-dimension |
 | $\operatorname{Hom}(V, W)$ | the space of linear maps from one space to another | @sec:fld-hom |
 | $\operatorname{End}(V)$ | the space of linear maps from a space to itself | @sec:fld-hom |

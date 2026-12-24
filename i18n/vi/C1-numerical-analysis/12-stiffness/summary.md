@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C1-numerical-analysis/12-stiffness/summary.md
-source_hash: "5f326338"
+source_hash: "36b9cc89"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $R(z)$ | hàm ổn định của một phương pháp, thừa số với y_1 = R(z) y_0 trên phương trình thử y' = lambda y, z = h lambda | @sec:stf-regions |
-| $\mathcal{S}$ | miền ổn định tuyệt đối của một phương pháp, tập các z trong C mà với chúng các nghiệm của y' = lambda y với h lambda = z bị chặn | @sec:stf-regions |
+| $R(z)$ | hàm ổn định của một phương pháp, thừa số với $y_1 = R(z) y_0$ trên phương trình thử $y' = \lambda y$, $z = h\lambda$ | @sec:stf-regions |
+| $\mathcal{S}$ | miền ổn định tuyệt đối của một phương pháp, tập các $z$ trong $\mathbb{C}$ mà với chúng các nghiệm của $y' = \lambda y$ với $h \lambda = z$ bị chặn | @sec:stf-regions |

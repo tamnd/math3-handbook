@@ -1,7 +1,7 @@
 ---
-title: "Ánh xạ không phải một đối một"
+title: "Ánh xạ không phải song ánh"
 source: content/D11-olympiad-combinatorics/07-bijections/05-bij-many-to-one.md
-source_hash: "5cae2827"
+source_hash: "bf2c7835"
 translator: agent
 reviewed_by: ""
 ---

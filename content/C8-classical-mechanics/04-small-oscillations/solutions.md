@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:sosc-opening
 1. Here $U = \frac14(q^2 - 1)^2$ and $U' = q(q^2 - 1)$, so the equilibria are $0$, $1$ and $-1$. We have $U'' = 3q^2 - 1$. At $\pm1$ it is $2$, so these are strict minima and stable. At $0$ it is $-1$, so $0$ is unstable by @prop:sosc-maximum-unstable.
-2. No. The potential energy is constant on the table, so the minimum is not strict. A small push gives $q = a + bt$, and the ball leaves every neighborhood. Friction would stop it, but a natural system has no friction.
+2. No. The potential energy is constant on the table, so the minimum is not strict. A small push gives $q = a + bt$, and the ball leaves every bounded neighborhood. Friction would stop it, but a natural system has no friction.
 3. Here $p = v$, so $V = qv$. The equation is $q'' = \sin q$, so $\dot{V} = v^2 + q\sin q$. This is positive for $\lvert q\rvert < \pi$ and $(q, v) \ne (0, 0)$.
 :::
 

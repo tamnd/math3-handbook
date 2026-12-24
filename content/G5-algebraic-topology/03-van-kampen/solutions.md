@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:svk-surfaces
 1. No. Number the vertices $v_0, \dots, v_6 = v_0$. The edges $a$ glue $v_0$ to $v_4$ and $v_1$ to $v_3$, the edges $b$ glue $v_1$ to $v_5$ and $v_2$ to $v_4$, and the edges $c$ glue $v_2$ to $v_0$ and $v_3$ to $v_5$. So there are two classes, $\{ v_0, v_2, v_4 \}$ and $\{ v_1, v_3, v_5 \}$. As in the warning, the glued boundary is a theta graph. Take the edge $a$ as a maximal tree. Then $b$ and $c$ give a basis of the free group of rank $2$, and the word becomes $b c b^{-1} c^{-1}$. So the group is $\langle b, c \mid b c b^{-1} c^{-1} \rangle \cong \mathbb{Z}^2$, and the abelianization is $\mathbb{Z}^2$. The hexagon is another word for the torus.
 2. $N_4$, since $h - 1 = 3$.
-3. The points of a segment of the retraction have the same angles of $z$ and $w$, so they all have the same projection. The set $W$ consists of the points whose projection is not on $K$.
+3. The points of a segment of the retraction have the same angles of $z$ and $w$, so they all have the same projection. The set $W$ consists of the points whose projection is not on $k$.
 :::
 
 ## Exercises

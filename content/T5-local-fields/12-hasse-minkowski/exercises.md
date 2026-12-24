@@ -95,7 +95,7 @@ Let $q$ be a prime with $q \equiv 1 \pmod{16}$. We look at $2y^2 = x^4 - qz^4$.
 ::: exercise exr:lhmk-rank-four-again {level=4 source=serre1973}
 Let $K$ be a field of characteristic other than $2$, let $Q$ be a nondegenerate form of rank $4$ over $K$, and let $d \in K^\times$ be a representative of its discriminant.
 
-1. Let $d$ be a square. Show that $Q$ is isotropic if and only if the restriction of $Q$ to one nondegenerate subspace of dimension $3$ is isotropic.
+1. Let $d$ be a square. Show that $Q$ is isotropic if and only if the restriction of $Q$ to a given nondegenerate subspace of dimension $3$ is isotropic.
 2. Let $d$ not be a square. Show that $Q$ is isotropic over $K$ if and only if it is isotropic over $L = K(\sqrt d)$. Hint: write a zero over $L$ as $u + \sqrt d\,w$ with $u, w \in K^4$, and look at the discriminant of the plane with the basis $(u, w)$.
 3. Suppose that @thm:lhmk-global-fields is known for rank $3$ over each field $\mathbb{Q}(\sqrt d)$ and over $\mathbb{Q}$. Derive @thm:lhmk-hasse-minkowski for rank $4$ without @thm:lhmk-given-symbols.
 :::

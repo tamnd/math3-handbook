@@ -1,0 +1,11 @@
+key: openai2026y
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The crossing number of complete graphs
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-crossing-number-of-complete-graphs-September-23-2026/paper.pdf
+open: true
+note: Claims the Harary-Hill formula for the crossing number of the complete graph on n vertices, for each n. Not refereed.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/09-witt-vectors/solutions.md
-source_hash: "e39e46f1"
+source_hash: "1c57c9b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -145,7 +145,7 @@ Thành phần thứ nhất của $F^n(x')F^m(y')$ là $x_0'^{p^n}y_0'^{p^m} \neq
 ::: solution exr:lwit-fixed-vectors
 Đặt $k = \bar{\mathbb{F}}_p$ và $\bar M = M/pM$. Ánh xạ $\Phi$ cảm sinh một song ánh cộng tính từ $\bar M$ đến chính nó thỏa mãn $\Phi(cm) = c^p\Phi(m)$.
 
-1. Cho $m \neq 0$ trong $\bar M$. Nếu $\Phi(m) = cm$ thì $c \neq 0$, và $um$ là vectơ cố định khi $u^{p - 1} = c^{-1}$. Nếu không thì $m, \Phi(m)$ là một cơ sở, và $\Phi^2(m) = \alpha m + \beta\Phi(m)$. Ở đây $\alpha \neq 0$: nếu không thì $\Phi(\Phi(m)) = \Phi(\beta^{1/p}m)$ và $\Phi(m) = \beta^{1/p}m$. Vectơ $um + v\Phi(m)$ là cố định khi và chỉ khi $u = \alpha v^p$ và $v = u^p + \beta v^p$, tức là $\alpha^pv^{p^2} + \beta v^p - v = 0$. Đa thức này có đạo hàm $-1$, nên nó có $p^2$ nghiệm khác nhau, và có một nghiệm khác $0$. Do đó có một vectơ cố định $e_1 \neq 0$. Tương tự, $\bar M/ke_1$ có một vectơ cố định khác không. Gọi $e_2$ là một phần tử nâng của nó. Khi đó $\Phi(e_2) = e_2 + ce_1$, và $e_2 + ue_1$ với $u^p - u = -c$ là một vectơ cố định.
+1. Cho $m \neq 0$ trong $\bar M$. Nếu $\Phi(m) = cm$ thì $c \neq 0$, và $um$ là vectơ cố định khi $u^{p - 1} = c^{-1}$. Nếu không thì $m, \Phi(m)$ là một cơ sở, và $\Phi^2(m) = \alpha m + \beta\Phi(m)$. Ở đây $\alpha \neq 0$: nếu không thì $\Phi(\Phi(m)) = \Phi(\beta^{1/p}m)$ và $\Phi(m) = \beta^{1/p}m$. Vectơ $um + v\Phi(m)$ là cố định khi và chỉ khi $u = \alpha v^p$ và $v = u^p + \beta v^p$, tức là $\alpha^pv^{p^2} + \beta v^p - v = 0$. Đa thức này có đạo hàm $-1$, nên nó có $p^2$ nghiệm khác nhau, và có ít nhất một nghiệm khác $0$. Do đó có một vectơ cố định $e_1 \neq 0$. Tương tự, $\bar M/ke_1$ có một vectơ cố định khác không. Gọi $e_2$ là một phần tử nâng của nó. Khi đó $\Phi(e_2) = e_2 + ce_1$, và $e_2 + ue_1$ với $u^p - u = -c$ là một vectơ cố định.
 2. Các phần tử nâng $e_1, e_2 \in M$ là một cơ sở của $M$, vì định thức của ma trận biểu diễn chúng theo một cơ sở cho trước là khả nghịch modulo $p$. Giả sử $\Phi(e_i) = e_i + p^r\delta_i$ với $r \geq 1$. Với $e_i' = e_i + p^r\eta_i$, ta có $\Phi(e_i') - e_i' = p^r(\delta_i + \Phi(\eta_i) - \eta_i)$. Trong cơ sở gồm các vectơ cố định của $\bar M$, ánh xạ $\Phi - 1$ là $u \mapsto u^p - u$ trên cả hai tọa độ, nên nó là toàn ánh. Ta chọn $\eta_i$ sao cho biểu thức trong ngoặc nằm trong $pM$. Giới hạn khi $r \to \infty$ là một cơ sở gồm các vectơ cố định.
 3. Với một cơ sở gồm các vectơ cố định, ta có $\Phi(x_1e_1 + x_2e_2) = F(x_1)e_1 + F(x_2)e_2$. Theo @exr:lwit-f-minus-one, vectơ này là cố định khi và chỉ khi $x_1, x_2 \in \mathbb{Z}_p$.
 :::

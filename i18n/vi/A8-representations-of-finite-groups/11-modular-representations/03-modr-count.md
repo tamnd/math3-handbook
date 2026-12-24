@@ -1,7 +1,7 @@
 ---
 title: "Phép đếm của Brauer"
 source: content/A8-representations-of-finite-groups/11-modular-representations/03-modr-count.md
-source_hash: "d2359852"
+source_hash: "34356e17"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Năm lớp của $S_4$, cùng với cỡ của chúng, được tô đậm khi c
 
 ## Phép đếm
 
-::: theorem thm:modr-number-simples (Phép đếm các môđun đơn của Brauer)
+::: theorem thm:modr-number-simples (Phép đếm các môđun đơn của Brauer) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $k$ là một trường đóng đại số có đặc số $p$. Khi đó số các $k[G]$-môđun đơn, sai khác đẳng cấu, bằng số lớp $p$-chính quy của $G$.
 :::
 

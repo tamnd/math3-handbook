@@ -4,7 +4,7 @@ title: The group algebra over the complex numbers
 
 A6 found the shape of $\mathbb{C}[G]$ from the theory of semisimple rings: $\mathbb{C}[G] \cong M_{n_1}(\mathbb{C}) \times \dots \times M_{n_r}(\mathbb{C})$, with $|G| = n_1^2 + \dots + n_r^2$ and $r$ the number of conjugacy classes (A6, @thm:artw-sum-of-squares). So $G$ has exactly $r$ irreducible representations over $\mathbb{C}$, of degrees $n_1, \dots, n_r$. We now see the same facts inside the regular representation, where $G$ acts on $\mathbb{C}[G]$ by left multiplication (@def:rgal-regular).
 
-::: theorem thm:msk-regular (The regular representation)
+::: theorem thm:msk-regular (The regular representation) {lean="none: the proof needs the decomposition of the regular representation into irreducible ones with their multiplicities, which is long and left to a later pass"}
 Let $W$ be an irreducible representation of $G$ over $\mathbb{C}$. Then $\operatorname{Hom}_G(\mathbb{C}[G], W) \cong W$, so $W$ occurs in $\mathbb{C}[G]$ exactly $\dim W$ times. Hence $G$ has finitely many irreducible representations $W_1, \dots, W_r$ up to equivalence, and
 $$ \mathbb{C}[G] \cong W_1^{\dim W_1} \oplus \dots \oplus W_r^{\dim W_r}, \qquad |G| = (\dim W_1)^2 + \dots + (\dim W_r)^2 . $$
 :::

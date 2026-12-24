@@ -1,0 +1,3 @@
+# The alt text of figs/P8/p8-aps-basis.py in Vietnamese.
+alt:
+  p8-aps-basis: "Một đường nét liền đi lên từ khoảng 0.8 tại n = 10 đến khoảng 2.8 tại n = 1000000. Một đường nét đứt từ n = 10 đến n = 1000 tăng một ít và luôn nằm ngay dưới một đường nằm ngang nét chấm có độ cao 1.09."

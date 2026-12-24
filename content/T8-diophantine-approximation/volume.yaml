@@ -8,7 +8,7 @@ prerequisites: [T2, N6]
 lean_lib: T8
 chapters:
   - 01-dirichlet
-  - 02-continued-fractions
+  - 02-continued-fractions-revisited
   - 03-liouville-e-pi
   - 04-lindemann-weierstrass
   - 05-gelfond-schneider

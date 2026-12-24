@@ -1,5 +1,5 @@
 ---
-title: Maps that are not one to one
+title: Maps that are not bijections
 ---
 
 A map $f \colon A \to B$ that is one to one, an injection, proves $\lvert A \rvert \le \lvert B \rvert$. If some element of $B$ is not a value of $f$, then $\lvert A \rvert < \lvert B \rvert$. A map that is $k$ to 1 proves $\lvert A \rvert = k \lvert B \rvert$, as in Section 1. Many olympiad problems ask to compare two counts, or to count a set that is a fixed fraction of a larger one, and these two kinds of maps fit them well. The map rarely has to be a bijection. It only has to lose information in a way that we can control.

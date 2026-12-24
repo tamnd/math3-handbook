@@ -1,7 +1,7 @@
 ---
 title: "Định lý Peter-Weyl"
 source: content/G12-lie-groups/07-peter-weyl-theorem/04-pewe-theorem.md
-source_hash: "d9bfeed0"
+source_hash: "cd663ec9"
 translator: agent
 reviewed_by: ""
 ---

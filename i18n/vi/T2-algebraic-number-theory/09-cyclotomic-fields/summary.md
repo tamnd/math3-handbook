@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/summary.md
-source_hash: "bec66248"
+source_hash: "4a6dae68"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ reviewed_by: ""
 | $\chi_0$ | đặc trưng tầm thường của $\mathbb{F}_p^\times$ | @sec:cyfd-jacobi |
 | $g(\chi)$ | tổng Gauss của một đặc trưng $\chi$ | @sec:cyfd-jacobi |
 | $J(\chi, \psi)$ | tổng Jacobi của $\chi$ và $\psi$ | @sec:cyfd-jacobi |
-| $C_i$ | các lớp cấp $p$ mà trên đó $\sigma_a$ là phép nhân với $a^i$ | @sec:cyfd-after |
+| $C_i$ | các lớp cấp $1$ hoặc $p$ mà trên đó $\sigma_a$ là phép nhân với $a^i$ | @sec:cyfd-after |

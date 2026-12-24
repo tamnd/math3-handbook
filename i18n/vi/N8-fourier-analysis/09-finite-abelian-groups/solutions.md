@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/solutions.md
-source_hash: "70d221d4"
+source_hash: "1f847003"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Lấy $p = 3$ trong @eq:fagr-general-step, và cho $E_k, O_k, Q_k$ là các tổ
 :::
 
 ::: hint exr:fagr-dirichlet-four
-1. Chuỗi là $1 - 3^{-s} + 5^{-s} - \cdots$, với các số hạng giảm về $0$. Với $s = 1$, lấy tích phân $\frac{1}{1 + x^2} = 1 - x^2 + \dots \pm x^{2n} + r_n(x)$ trên $[0, 1]$, với $|r_n(x)| \le x^{2n+2}$.
+1. Chuỗi là $1 - 3^{-s} + 5^{-s} - \cdots$, với các số hạng có giá trị tuyệt đối giảm về $0$. Với $s = 1$, lấy tích phân $\frac{1}{1 + x^2} = 1 - x^2 + \dots \pm x^{2n} + r_n(x)$ trên $[0, 1]$, với $|r_n(x)| \le x^{2n+2}$.
 2. Khai triển tích hữu hạn trên $p \le P$ thành các chuỗi hình học, và dùng tính duy nhất của phân tích $n$ ra thừa số nguyên tố. Lôgarit của tích khác $\sum_p \chi(p) p^{-s}$ nhiều nhất $\sum_p p^{-2s}$, vì $|\log(1 - u) + u| \le u^2$ với $|u| \le \frac12$.
 3. Dùng @eq:fagr-prime-sum với $a = 1$ và $a = 3$. Số hạng với $\chi_0$ dần tới vô cực.
 :::

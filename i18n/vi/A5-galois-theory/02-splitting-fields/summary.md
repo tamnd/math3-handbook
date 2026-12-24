@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/02-splitting-fields/summary.md
-source_hash: "43321025"
+source_hash: "75aaece0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f^\sigma$ | đa thức f với σ áp dụng cho từng hệ số | @sec:splf-extend |
-| $\operatorname{Aut}(L/K)$ | nhóm các K-tự đẳng cấu của một mở rộng trường L/K | @sec:splf-automorphisms |
-| $e_k$ | đa thức đối xứng sơ cấp thứ k theo x_1, ..., x_n | @sec:splf-symmetric |
-| $p_k$ | tổng lũy thừa x_1^k + ... + x_n^k | @sec:splf-symmetric |
-| $\operatorname{Res}(f, g)$ | kết thức của hai đa thức f và g | @sec:splf-symmetric |
-| $S(f, g)$ | ma trận Sylvester của hai đa thức f và g | @sec:splf-symmetric |
+| $f^\sigma$ | đa thức $f$ với $\sigma$ áp dụng cho từng hệ số | @sec:splf-extend |
+| $\operatorname{Aut}(L/K)$ | nhóm các K-tự đẳng cấu của một mở rộng trường $L/K$ | @sec:splf-automorphisms |
+| $e_k$ | đa thức đối xứng sơ cấp thứ $k$ theo $x_1, \dots, x_n$ | @sec:splf-symmetric |
+| $p_k$ | tổng lũy thừa $x_1^k + \dots + x_n^k$ | @sec:splf-symmetric |
+| $\operatorname{Res}(f, g)$ | kết thức của hai đa thức $f$ và $g$ | @sec:splf-symmetric |
+| $S(f, g)$ | ma trận Sylvester của hai đa thức $f$ và $g$ | @sec:splf-symmetric |

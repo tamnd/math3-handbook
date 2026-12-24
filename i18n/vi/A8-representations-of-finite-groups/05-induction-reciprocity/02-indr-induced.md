@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn cảm sinh"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/02-indr-induced.md
-source_hash: "18715028"
+source_hash: "333267a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \operatorname{Ind}_H^G \psi(g) = \frac{1}{|H|}\sum_{x \in G}\psi^{\circ}(x^{-
 Nếu $\psi$ là một đặc trưng của $H$, thì $\operatorname{Ind}_H^G\psi$ được gọi là **đặc trưng cảm sinh**.
 :::
 
-::: theorem thm:indr-induced-character (Đặc trưng của một biểu diễn cảm sinh)
+::: theorem thm:indr-induced-character (Đặc trưng của một biểu diễn cảm sinh) {lean="none: Mathlib có biểu diễn cảm sinh nhưng chưa có công thức cho đặc trưng của chúng, và chứng minh được để lại cho một lượt sau"}
 Cho $W$ là một biểu diễn của $H$ với đặc trưng $\psi$.
 
 1. Biểu diễn $\operatorname{Ind}_H^G W$ có đặc trưng $\operatorname{Ind}_H^G \psi$.
@@ -99,7 +99,7 @@ return ind
 
 ## Cảm sinh theo từng bước
 
-::: proposition prop:indr-transitivity (Cảm sinh theo từng bước)
+::: proposition prop:indr-transitivity (Cảm sinh theo từng bước) {lean="none: Mathlib có biểu diễn cảm sinh nhưng chưa có công thức cho đặc trưng của chúng, và chứng minh được để lại cho một lượt sau"}
 Cho $K \le H \le G$, và cho $\varphi$ là một hàm lớp trên $K$. Khi đó $\operatorname{Ind}_H^G\operatorname{Ind}_K^H\varphi = \operatorname{Ind}_K^G\varphi$.
 :::
 
@@ -115,7 +115,7 @@ Các môđun cũng khớp nhau: $\mathbb{C}[G] \otimes_{\mathbb{C}[H]}(\mathbb{C
 
 ## Đặc trưng tầm thường
 
-::: proposition prop:indr-induced-perm (Cảm sinh đặc trưng tầm thường)
+::: proposition prop:indr-induced-perm (Cảm sinh đặc trưng tầm thường) {lean="none: Mathlib có biểu diễn cảm sinh nhưng chưa có công thức cho đặc trưng của chúng, và chứng minh được để lại cho một lượt sau"}
 Biểu diễn $\operatorname{Ind}_H^G 1$ là biểu diễn hoán vị của $G$ trên tập $G/H$ các lớp kề trái. Đặc trưng của nó nhận tại $g$ giá trị $|\{xH : gxH = xH\}|$, số lớp kề mà $g$ giữ cố định.
 :::
 

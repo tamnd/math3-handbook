@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm spin và các nhóm có số chiều thấp"
 source: content/G12-lie-groups/04-lie-correspondence/06-lcor-spin.md
-source_hash: "8f8651d9"
+source_hash: "deb96cfe"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $A$ nằm trong hạt nhân. Khi đó $AX = XA$ với mọi $X \in V$. Với
 $$ s'_{12} = s_{34} , \; s'_{13} = -s_{24} , \; s'_{14} = s_{23} , \; s'_{23} = s_{14} , \; s'_{24} = -s_{13} , \; s'_{34} = s_{12} . $$ {#eq:lcor-dual}
 Cho $\operatorname{Pf}(S) = s_{12}s_{34} - s_{13}s_{24} + s_{14}s_{23}$ là Pfaffian của $S$. Nhân trực tiếp cho $SS' = -\operatorname{Pf}(S)I$, và $\det S = \operatorname{Pf}(S)^2$. Ta khẳng định rằng với $A \in SU(4)$
 $$ (ASA^T)' = \bar A S' A^* . $$ {#eq:lcor-dual-rule}
-Trước hết cho $\det S \ne 0$. Khi đó $\operatorname{Pf}(ASA^T)^2 = \det(ASA^T) = \det S = \operatorname{Pf}(S)^2$. Vậy hàm liên tục $A \mapsto \operatorname{Pf}(ASA^T)$ chỉ nhận hai giá trị trên nhóm liên thông $SU(4)$. Nó là hằng số, và giá trị của nó là giá trị tại $I$, tức là $\operatorname{Pf}(S)$. Bây giờ $S' = -\operatorname{Pf}(S)S^{-1}$, và
+Trước hết cho $\det S \ne 0$. Khi đó $\operatorname{Pf}(ASA^T)^2 = \det(ASA^T) = \det S = \operatorname{Pf}(S)^2$. Vậy hàm liên tục $A \mapsto \operatorname{Pf}(ASA^T)$ nhận nhiều nhất hai giá trị trên nhóm liên thông $SU(4)$. Nó là hằng số, và giá trị của nó là giá trị tại $I$, tức là $\operatorname{Pf}(S)$. Bây giờ $S' = -\operatorname{Pf}(S)S^{-1}$, và
 $$ (ASA^T)' = -\operatorname{Pf}(S)(ASA^T)^{-1} = (A^T)^{-1}S'A^{-1} = \bar AS'A^* . $$
 Cả hai vế của @eq:lcor-dual-rule tuyến tính theo $S$, và các ma trận với $\det S \ne 0$ trù mật trong $E$. Vậy quy tắc đúng với mọi $S$.
 

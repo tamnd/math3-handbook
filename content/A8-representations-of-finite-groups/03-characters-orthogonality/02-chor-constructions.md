@@ -26,7 +26,7 @@ So the characters of the representations of $G$ are closed under sums and produc
 
 The tensor square $V \otimes V$ has the swap $\tau(u \otimes v) = v \otimes u$. By A2, @prop:wedge-tensor-square, $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$, where $\mathrm{Sym}$ and $\mathrm{Alt}$ are the tensors with $\tau t = t$ and $\tau t = -t$. Also $\mathrm{Sym} \cong S^2 V$ and $\mathrm{Alt} \cong \Lambda^2 V$. The swap commutes with each $\rho(g) \otimes \rho(g)$, so both parts are subrepresentations. We call them the symmetric square $S^2 V$ and the exterior square $\Lambda^2 V$ of the representation.
 
-::: proposition prop:chor-sym-alt (Symmetric and exterior squares)
+::: proposition prop:chor-sym-alt (Symmetric and exterior squares) {lean="none: Mathlib has no symmetric or exterior square of a representation"}
 Let $\chi$ be the character of $V$. Then for all $g \in G$,
 $$ \chi_{S^2 V}(g) = \frac{\chi(g)^2 + \chi(g^2)}{2}, \qquad \chi_{\Lambda^2 V}(g) = \frac{\chi(g)^2 - \chi(g^2)}{2}. $$
 :::

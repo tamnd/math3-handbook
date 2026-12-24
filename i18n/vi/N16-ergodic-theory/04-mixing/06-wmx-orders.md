@@ -1,7 +1,7 @@
 ---
 title: "Trộn bậc cao"
 source: content/N16-ergodic-theory/04-mixing/06-wmx-orders.md
-source_hash: "4d84bb3e"
+source_hash: "f9f0101a"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Vậy nếu $\mu(A) > 0$, thì có một điểm nào đó của $A$ quay lại 
 Cho $k \ge 2$. Một hệ là **trộn bậc k** nếu $\mu(A_1 \cap T^{-n_2}A_2 \cap \dots \cap T^{-n_k}A_k) \to \mu(A_1) \cdots \mu(A_k)$ với mọi $A_1, \dots, A_k \in \mathcal{B}$ khi tất cả các khoảng hở $n_2, n_3 - n_2, \dots, n_k - n_{k-1}$ dần tới vô cực.
 :::
 
-Trộn bậc $2$ chính là trộn. Ánh xạ nhân đôi và các phép dịch Bernoulli trộn mọi bậc (@exr:wmx-doubling-orders). Chưa ai biết một hệ trộn nào mà không trộn bậc $3$.
+Trộn bậc $2$ chính là trộn. Ánh xạ nhân đôi và các phép dịch Bernoulli trộn mọi bậc (@exr:wmx-doubling-orders). Chưa ai biết một hệ trộn nào mà không trộn bậc $3$. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố rằng mỗi hệ trộn đều trộn mọi bậc [@openai2026ai]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 ::: check chk:wmx-orders
 1. Cho $H = \mathbb{C}$ và $u_n = e^{2 \pi i n^2 \alpha}$ với $\alpha$ vô tỉ. Tìm $\gamma_h$ với $h \ge 1$. Khi đó @lem:wmx-van-der-corput nói gì về $n^2 \alpha \bmod 1$?

@@ -15,7 +15,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $E(\mathbb{Q})_{\mathrm{tors}}$ | the torsion subgroup of $E(\mathbb{Q})$, its points of finite order | @sec:tors-points |
-| $E[n]$ | the n-torsion subgroup of an elliptic curve, the points $P$ with $nP = O$ | @sec:tors-points |
+| $E[n]$ | the $n$-torsion subgroup of an elliptic curve, the points $P$ with $nP = O$ | @sec:tors-points |
 | $\psi_n$ | the division polynomial $\psi_n$, zero at the points of $E[n]$ other than $O$ | @sec:tors-division |
 | $\phi_n$ | the polynomial $x\psi_n^2 - \psi_{n+1}\psi_{n-1}$, the numerator of $x(nP)$ | @sec:tors-division |
 | $\tilde{E}$ | the reduction modulo $p$ of a curve with integer coefficients, a curve over $\mathbb{F}_p$ | @sec:tors-reduction |

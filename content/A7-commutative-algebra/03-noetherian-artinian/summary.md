@@ -17,6 +17,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\ell(M)$ | the length of a module M, the length of a composition series | @sec:nart-akizuki |
-| $(P : a)$ | the ideal of the x with xa in P | @sec:nart-cohen |
-| $(A, \mathfrak{m}, k)$ | a local ring A with maximal ideal m and residue field k | @sec:nart-local |
+| $\ell(M)$ | the length of a module $M$, the length of a composition series | @sec:nart-akizuki |
+| $(P : a)$ | the ideal of the $x$ with $xa$ in $P$ | @sec:nart-cohen |
+| $(A, \mathfrak{m}, k)$ | a local ring $A$ with maximal ideal $\mathfrak{m}$ and residue field $k$ | @sec:nart-local |

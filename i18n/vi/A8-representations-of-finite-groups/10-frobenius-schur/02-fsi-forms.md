@@ -1,7 +1,7 @@
 ---
 title: "Dạng song tuyến tính bất biến"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/02-fsi-forms.md
-source_hash: "bde3e6a2"
+source_hash: "430c716a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trái: các ma trận của $D_3$ giữ nguyên elip $x^2 - xy + y^2 = 1$ và ho
 
 Một dạng bất biến khác không liên kết $V$ với đối ngẫu $V^*$ của nó (@def:rgal-dual).
 
-::: proposition prop:fsi-self-dual (Đặc trưng thực và tính tự đối ngẫu)
+::: proposition prop:fsi-self-dual (Đặc trưng thực và tính tự đối ngẫu) {lean="none: chứng minh cần việc phân tích một biểu diễn thành các biểu diễn bất khả quy và việc đặc trưng xác định biểu diễn, phần này được để lại cho một lượt sau"}
 Cho $V$ là một biểu diễn bất khả quy của $G$ trên $\mathbb{C}$ với đặc trưng $\chi$. Các điều sau là tương đương:
 
 1. $\chi$ nhận giá trị thực;
@@ -38,7 +38,7 @@ Một dạng $B$ chính là một ánh xạ tuyến tính $\beta : V \to V^*$, v
 
 Chứng minh cho ta nhiều hơn thế. Các dạng bất biến trên $V$ lập thành một không gian đẳng cấu với $\operatorname{Hom}_G(V, V^*)$.
 
-::: proposition prop:fsi-form-type (Dạng bất biến đối xứng hoặc thay phiên)
+::: proposition prop:fsi-form-type (Dạng bất biến đối xứng hoặc thay phiên) {lean="none: chứng minh cần các dạng song tuyến tính bất biến trên một biểu diễn bất khả quy và bổ đề Schur cho chúng, phần này dài và được để lại cho một lượt sau"}
 Cho $V$ là một biểu diễn bất khả quy của $G$ trên $\mathbb{C}$. Các dạng song tuyến tính bất biến trên $V$ lập thành một không gian có số chiều $0$ hoặc $1$. Một dạng bất biến khác không thì không suy biến, và nó hoặc đối xứng hoặc thay phiên.
 :::
 
@@ -54,7 +54,7 @@ Không gian này đẳng cấu với $\operatorname{Hom}_G(V, V^*)$. Theo @prop:
 
 Theo @thm:msk-invariant-inner-product, $V$ có một tích trong Hermite bất biến $\langle \cdot , \cdot \rangle$, tuyến tính theo biến thứ hai. Một ánh xạ $J : V \to V$ là *phản tuyến tính* nếu $J(u + v) = Ju + Jv$ và $J(cv) = \overline{c}\,Jv$.
 
-::: theorem thm:fsi-real-realizable (Dạng thực và cấu trúc quaternion)
+::: theorem thm:fsi-real-realizable (Dạng thực và cấu trúc quaternion) {lean="none: chứng minh cần các dạng song tuyến tính bất biến trên một biểu diễn bất khả quy và bổ đề Schur cho chúng, phần này dài và được để lại cho một lượt sau"}
 Cho $V$ là một biểu diễn bất khả quy của $G$ trên $\mathbb{C}$ có đặc trưng nhận giá trị thực, và cho $B$ là một dạng song tuyến tính bất biến khác không trên $V$.
 
 1. $V$ có kiểu thực đúng khi $B$ đối xứng.

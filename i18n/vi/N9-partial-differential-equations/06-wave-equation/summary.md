@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/06-wave-equation/summary.md
-source_hash: "201e0745"
+source_hash: "c0d94e02"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $M_u(x, r, t)$ | trung bình của u tại thời điểm t trên mặt cầu bán kính r tâm x, cả khi r không quá 0 | @sec:pwv-spherical-means |
+| $M_u(x, r, t)$ | trung bình của $u$ tại thời điểm $t$ trên mặt cầu bán kính $r$ tâm $x$, cả khi $r$ không quá 0 | @sec:pwv-spherical-means |
 | $\gamma$ | giá trị ban đầu của một sóng xuyên tâm, như một hàm chẵn của khoảng cách đến gốc tọa độ | @sec:pwv-focus |
 | $\eta$ | vận tốc ban đầu của một sóng xuyên tâm, như một hàm chẵn của khoảng cách đến gốc tọa độ | @sec:pwv-focus |
 | $\delta$ | bước không gian của một lưới trên đường thẳng | @sec:pwv-leapfrog |
-| $U_j^k$ | giá trị mà một lược đồ tính được tại x = jδ ở thời điểm bằng k lần bước thời gian | @sec:pwv-leapfrog |
+| $U_j^k$ | giá trị mà một lược đồ tính được tại $x = j\delta$ ở thời điểm bằng $k$ lần bước thời gian | @sec:pwv-leapfrog |
 | $\lambda$ | số Courant của lược đồ nhảy cóc | @sec:pwv-leapfrog |
 | $q$ | tốc độ tăng của lược đồ nhảy cóc | @sec:pwv-leapfrog |

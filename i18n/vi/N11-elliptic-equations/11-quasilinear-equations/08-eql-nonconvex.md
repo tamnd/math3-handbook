@@ -1,7 +1,7 @@
 ---
 title: "Khi không có nghiệm"
 source: content/N11-elliptic-equations/11-quasilinear-equations/08-eql-nonconvex.md
-source_hash: "fa723d4c"
+source_hash: "2162ed75"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Giả sử $U \subset \mathbb{R}^n$ bị chặn với biên thuộc lớp $C^2$.
 
 ## Một vế phải quá mạnh
 
-Miền không phải là trở ngại duy nhất có thể có. Với một chiều, mọi khoảng đều lồi, nhưng bài toán sau vẫn có thể không có nghiệm.
+Miền không phải là trở ngại duy nhất có thể có. Khi số chiều bằng $1$, mọi miền là một khoảng nên đều lồi, nhưng bài toán sau vẫn có thể không có nghiệm.
 
 ::: example ex:eql-one-dimension (Một cây cầu bị gãy)
 Xét $-u'' = 1 + (u')^2$ trên $(0, \ell)$ với $u(0) = u(\ell) = 0$. Hàm $\theta = \arctan u'$ có đạo hàm $\frac{u''}{1 + (u')^2} = -1$. Vậy $\theta(x) = a - x$ và $u(x) = \log \cos(x - a) + b$. Hai giá trị biên chỉ bằng nhau khi $a = \frac \ell2$. Góc $\theta$ phải nằm giữa $- \frac\pi2$ và $\frac\pi2$ trong $(0, \ell)$, nên ta cần $\ell \le \pi$. Với $\ell < \pi$, nghiệm là

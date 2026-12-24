@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{cf} \alpha$ | the cofinality of alpha | @sec:cof-cofinality |
+| $\operatorname{cf} \alpha$ | the cofinality of $\alpha$ | @sec:cof-cofinality |
 | $\mathsf{CH}$ | the continuum hypothesis | @sec:cof-continuum |
 | $\mathsf{GCH}$ | the generalized continuum hypothesis | @sec:cof-continuum |
