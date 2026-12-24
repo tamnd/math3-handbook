@@ -106,5 +106,5 @@ A *walk with one edge* in a finite graph is an ordered pair of adjacent vertices
 
 - Explain to a friend how a photograph with only black and white dots can look gray, and what this has to do with the limit of random graphs.
 - The cut distance ignores the names of the points. Where in this chapter would the theorems be false with $\lVert U - W \rVert_\square$ in place of $\delta_\square(U, W)$?
-- *Teach it.* Give each student a random number between 0 and 1. Let each pair with the numbers $x$ and $y$ shake hands if a third random number is smaller than $xy$. Count handshakes and triangles, and compare with $\frac{1}{4}$ and $\frac{1}{27}$ of all ordered pairs and triples.
+- *Teach it.* Give each student a random number between 0 and 1. Let each pair with the numbers $x$ and $y$ shake hands if a third random number is smaller than $xy$. Count handshakes and triangles, and compare with $\frac{1}{4}$ of the number of all pairs and $\frac{1}{27}$ of the number of all triples of students.
 - Project: Take a real network. Sort its vertices by their degrees, and draw the averages of its matrix on a grid with 10 rows. Write down a graphon that is close to the picture, take samples from it, and compare the densities of small graphs.
