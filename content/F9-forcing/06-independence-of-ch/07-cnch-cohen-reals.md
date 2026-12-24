@@ -54,11 +54,11 @@ This is a tree in $M$. It is thin: a sequence $s$ is a condition, so there is a 
 *2 and 3.* Each member of the sequence is in $M$. Conversely, take the constant sequence.
 :::
 
+In words: a Cohen real is a point that is in no meagre set with a code in $M$. This is the form of the genericity from Section 4.5 that analysts use. As @fig:cnch-nowhere-dense shows, a finite piece of $c$ is enough to leave a given thin set.
+
 ::: figure fig:cnch-nowhere-dense {fig=f9-cnch-nowhere-dense width=0.85}
 A thin tree $T$ (thick lines) inside the tree of all finite sequences. The Cohen real $c$ follows the coloured path. At some finite step the path leaves $T$. From this step on, no extension comes back, and $c$ is not in the closed set $[T]$.
 :::
-
-In words: a Cohen real is a point that is in no meagre set with a code in $M$. This is the form of the genericity from Section 4.5 that analysts use. As @fig:cnch-nowhere-dense shows, a finite piece of $c$ is enough to leave a given thin set.
 
 ::: example ex:cnch-rows-are-cohen (Each row is a Cohen real)
 Let $G$ be generic on $\operatorname{Fn}(\kappa \times \omega, 2)$ over $M$. Then each row $g_\alpha$ is a Cohen real over $M$. Let $T \in M$ be a thin tree. For a condition $p$ let $p_\alpha$ be its part in row $\alpha$. As in the proof above, we can extend $p_\alpha$ to a sequence $t \notin T$ and leave the other rows of $p$ as they are. So $G$ has a member whose row $\alpha$ contains a sequence $t \notin T$, and $g_\alpha \notin [T]$. Now use @thm:cnch-cohen-real.
@@ -118,7 +118,7 @@ The proof of part 2 uses that Cohen forcing is countable. The function $f$ looks
 :::
 
 ::: check chk:cnch-cohen-reals
-1. Which of these sets of sequences are thin trees: the sequences with at most three ones; the sequences that start with $0$, and the empty one; the sequences in which each $1$ is followed by a $0$, except at the end?
+1. Three sets of sequences are given. The first has the sequences with at most three ones. The second has the sequences that start with $0$, and the empty one. The third has the sequences in which each $1$ is followed by a $0$, except at the end. Which of them are thin trees?
 2. Let $c$ be a Cohen real over $M$. Is $c'$ with $c'(n) = c(2n)$ a Cohen real over $M$? And $c''$ with $c''(2n) = c(n)$ and $c''(2n + 1) = 0$?
 3. In the proof of @prop:cnch-ground-null, what is the measure of the set $E_5$, and how many sets $N_s$ does the proof use for it?
 4. Let $h_1, h_2 \in M[c]$ be functions $\omega \to \omega$. Show that there is one $f \in M$ such that for infinitely many $n$ both $f(n) > h_1(n)$ and $f(n) > h_2(n)$.

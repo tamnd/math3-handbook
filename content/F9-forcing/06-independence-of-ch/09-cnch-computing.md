@@ -14,14 +14,14 @@ Input: a finite list $F$ of different finite sets, and a number $k \ge 2$. Outpu
 1. For each pair $A, B$ of different members of $F$:
    1. let $R = A \cap B$;
    2. let $F_R$ be the list of the members of $F$ that contain $R$;
-   3. look for $k$ members of $F_R$ whose rests $X \setminus R$ are pairwise disjoint: pick members one after the other, skip each member whose rest meets the points that are used, and go back when no member is left;
+   3. look for $k$ members of $F_R$ whose rests $X \setminus R$ are pairwise disjoint: pick members one after the other, skip a member whose rest meets the used points, and go back when no member is left;
    4. if there are such members, give them out and stop.
 2. Give out "none".
 :::
 
 *Why it is correct.* If step 1.4 gives out $k$ sets, then all contain $R$, and their rests are pairwise disjoint. So the intersection of any two is $R$. Conversely, let $k$ members of $F$ form a Δ-system with the root $S$. When the pair $A, B$ consists of two of them, then $R = S$. All $k$ sets are in $F_R$, and their rests are disjoint. The search in step 1.3 goes through all choices, so it finds these sets or others.
 
-In the program a set of points among $0, \dots, 63$ is a number of 64 bits. The intersection is one operation `&`. Below, the first loop is step 1 and the function `petals` is step 1.3. Its argument `used` holds the root and all points of the sets that are picked.
+In the program a set of points among $0, \dots, 63$ is a word of 64 bits. The intersection is one operation `&`. Below, the first loop is step 1 and the function `petals` is step 1.3. Its argument `used` holds the root and all points of the sets that are picked.
 
 ```go file=examples/F9/cohen/cohen.go region=delta
 // Delta looks for k members of the family that form a Δ-system. The members of the family must be

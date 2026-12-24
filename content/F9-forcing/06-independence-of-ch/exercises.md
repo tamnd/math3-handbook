@@ -32,16 +32,8 @@ Let $\kappa$ be an infinite cardinal of $M$, and let $G$ be generic on $\operato
 2. Let $2^{\aleph_0} = \aleph_{\omega + 5}$ in $M$, and let $\kappa = \omega_\omega^M$. What is $2^{\aleph_0}$ in $M[G]$?
 :::
 
-::: hint exr:cnch-aleph-omega-rows
-In $M[G]$ we have $2^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} \ge \kappa^{\aleph_0}$.
-:::
-
 ::: exercise exr:cnch-perfect-set {level=2}
 Let $c$ be a Cohen real over $M$. A tree $T \subseteq 2^{< \omega}$ is *perfect* if it is not empty and each element of $T$ has two incompatible extensions in $T$. Show that $M[c]$ contains a perfect tree $T$ such that each $x \in [T]$ is a Cohen real over $M$.
-:::
-
-::: hint exr:cnch-perfect-set
-The conditions $\operatorname{Fn}(2^{< \omega}, 2^{< \omega})$ give a function $d$ that writes a finite word at each node of the tree $2^{< \omega}$. Read the words along a branch $y$, and write the digits of $y$ between them.
 :::
 
 ::: exercise exr:cnch-null-sets {level=2}
@@ -62,16 +54,8 @@ Let $\mathbb{P}$ have the ccc in $M$, and let $G$ be generic on $\mathbb{P}$ ove
 2. Let $S \in M$ be a stationary subset of $\omega_1$ in $M$. Show that $S$ is stationary in $M[G]$.
 :::
 
-::: hint exr:cnch-stationary
-Approximate the function that sends $\alpha$ to the least element of $C$ above $\alpha$.
-:::
-
 ::: exercise exr:cnch-diamond {level=2}
 Let $\mathbb{P} = \operatorname{Fn}(\omega_1, 2, \omega_1)^M$, let $G$ be generic on $\mathbb{P}$ over $M$, and let $g = \bigcup G$. For $\alpha < \omega_1$ let $A_\alpha = \{\xi < \alpha : g(\alpha + \xi) = 1\}$. Show that $(A_\alpha : \alpha < \omega_1)$ is a diamond sequence in $M[G]$. So $\Diamond$ is true in $M[G]$, and by @thm:gchl-suslin-tree there is a Suslin tree in $M[G]$.
-:::
-
-::: hint exr:cnch-diamond
-Given names for a set $A \subseteq \omega_1$ and a club $C$, build $p_0 \ge p_1 \ge \dots$ so that $q = \bigcup_n p_n$ knows $A \cap \delta$ and forces $\delta \in C$, where $\delta$ is a limit ordinal with $\operatorname{dom}(q) \subseteq \delta$. What can you still add to $q$?
 :::
 
 ::: exercise exr:cnch-no-list {level=2}
@@ -86,16 +70,8 @@ Let $N$ and $A = \{a_n : n \in \omega\}$ be as in @sec:cnch-symmetric.
 Show that in $N$ there are a point $b \in \mathbb{R}$ and a function $f: \mathbb{R} \to \mathbb{R}$ with these two properties: $f(x_n) \to f(b)$ for each sequence with $x_n \to b$, and $f$ is not continuous at $b$. Where does the usual proof that this is impossible use choice?
 :::
 
-::: hint exr:cnch-continuity
-Send $a \subseteq \omega$ to the number $\sum_{n \in a} 2 \cdot 3^{-n-1}$. The image of $A$ is an infinite bounded set of real numbers without a one-to-one sequence.
-:::
-
 ::: exercise exr:cnch-one-real {level=3}
 Let $\kappa$ be an infinite cardinal of $M$, and let $G$ be generic on $\operatorname{Fn}(\kappa \times \omega, 2)$ over $M$. Show that each $x \subseteq \omega$ in $M[G]$ is in $M[c]$ for some Cohen real $c \in M[G]$ over $M$.
-:::
-
-::: hint exr:cnch-one-real
-How many rows does a nice name for $x$ use?
 :::
 
 ::: exercise exr:cnch-aleph-omega-one {level=3}
@@ -111,13 +87,9 @@ Halpern and Lévy proved that in $N$ each Boolean algebra has a prime ideal. The
 
 1. Let $E$ be a support of all names in $\bar{\tau}$. Show that $p \Vdash_N \varphi(\bar{\tau})$ implies $p \restriction E \Vdash_N \varphi(\bar{\tau})$.
 2. Let $x \in N$ be the value of a name in $\mathrm{HS}$ with the support $E_1$, and also of one with the support $E_2$. Show that $x$ is the value of a name in $\mathrm{HS}$ with the support $E_1 \cap E_2$. So there is a least finite set $e(x)$ that supports a name of $x$.
-3. Let $X \in N$. Find an ordinal $\alpha$ and a function $K \in N$ with these properties: the arguments of $K$ are pairs $(s, \xi)$, where $s$ is a finite sequence of different elements of $A$ and $\xi < \alpha$; and for each $x \in X$ and each support $E$ of a name of $x$ there is an argument $(s, \xi)$ with $K(s, \xi) = x$ such that the terms of $s$ are the rows $a_n$ with $n \in E$.
+3. Let $X \in N$. Find an ordinal $\alpha$ and a function $K \in N$ with two properties. The arguments of $K$ are pairs $(s, \xi)$, where $s$ is a finite sequence of different elements of $A$ and $\xi < \alpha$. For each $x \in X$ and each support $E$ of a name of $x$ there is an argument $(s, \xi)$ with $K(s, \xi) = x$ such that the terms of $s$ are the rows $a_n$ with $n \in E$.
 4. Show that in $N$ there is a one-to-one function from $X$ into $A^{< \omega} \times \alpha$, where $A^{< \omega}$ is the set of the finite sequences in $A$. Conclude that $X$ has a linear order in $N$.
 5. Why does this not contradict @thm:cnch-no-choice?
-:::
-
-::: hint exr:cnch-linear-order
-For part 2 let $p$ force that the two names are equal, and use only the rows of $E_1 \cup E_2$. Suppose that $\pi, \pi' \in \operatorname{fix}(E_1 \cap E_2)$ and $\pi(p), \pi'(p) \in G$. Show that $\pi \sigma_1$ and $\pi' \sigma_1$ have the same value: move $E_2 \setminus E_1$ to fresh rows. For part 3 number the orbits of the pairs $(\sigma, t)$, where $t$ is a finite sequence of numbers whose range supports $\sigma$.
 :::
 
 ::: exercise exr:cnch-largest {level=2 compute=true}

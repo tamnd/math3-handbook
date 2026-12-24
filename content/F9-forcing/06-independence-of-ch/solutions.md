@@ -106,6 +106,10 @@ For the other direction we count nice names for subsets of $\omega_1$ in $M$. Th
 *The value of $2^{\aleph_2}$.* In the same way there are at most $\aleph_2^{\aleph_2} = \aleph_3$ nice names for subsets of $\omega_2$, by GCH in $M$. So $2^{\aleph_2} \le \aleph_3$ in $M[G]$, and by Cantor's theorem $2^{\aleph_2} = \aleph_3$.
 :::
 
+::: hint exr:cnch-aleph-omega-rows
+In $M[G]$ we have $2^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} \ge \kappa^{\aleph_0}$.
+:::
+
 ::: solution exr:cnch-aleph-omega-rows
 1. Let $\mu$ be the cardinal that $M$ calls $\kappa^{\aleph_0}$. Cardinals are the same in $M$ and $M[G]$.
 
@@ -113,6 +117,10 @@ For the other direction we count nice names for subsets of $\omega_1$ in $M$. Th
 
    *At least $\mu$.* We work in $M[G]$. By @thm:cnch-not-ch, $2^{\aleph_0} \ge \kappa$. So $2^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} \ge \kappa^{\aleph_0}$, where the last power is the one of $M[G]$. The set of all functions from $\omega$ to $\kappa$ contains the functions that are in $M$, and these are $\mu$ many. So $\kappa^{\aleph_0} \ge \mu$.
 2. By part 1 we compute $\aleph_\omega^{\aleph_0}$ in $M$. It is at least $2^{\aleph_0} = \aleph_{\omega + 5}$. It is at most $\aleph_{\omega + 5}^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} = \aleph_{\omega + 5}$. So $2^{\aleph_0} = \aleph_{\omega + 5}$ in $M[G]$: the new rows do not change the continuum.
+:::
+
+::: hint exr:cnch-perfect-set
+The conditions $\operatorname{Fn}(2^{< \omega}, 2^{< \omega})$ give a function $d$ that writes a finite word at each node of the tree $2^{< \omega}$. Read the words along a branch $y$, and write the digits of $y$ between them.
 :::
 
 ::: solution exr:cnch-perfect-set
@@ -124,7 +132,7 @@ If $s \subseteq s'$, then $w(s) \subseteq w(s')$. The words $w(s0)$ and $w(s1)$ 
 
 *The branches.* Let $x \in [T]$. For each $n$ the word $w(s)$ for one $s \in 2^n$ is an initial piece of $x$. To see this, use induction on $n$. The case $n = 0$ is true, since each long element of $T$ starts with $d(\emptyset)$. If $w(s) \subseteq x$ with $s \in 2^n$, then the next digit $i$ of $x$ gives $w(si) \subseteq x$, as each long element of $T$ that starts with $w(s)i$ starts with $w(si)$.
 
-*Each branch is a Cohen real.* Let $S \in M$ be a thin tree. Let $D$ be the set of the conditions $p \in \mathbb{Q}$ for which there is an $n$ such that $p$ decides $d$ on all sequences of length at most $n$, and such that the words $w(s)$ that $p$ gives for $s \in 2^n$ are all outside $S$. The set $D$ is in $M$. We show that it is dense. Let $p$ be a condition. Choose $n$ larger than the length of each sequence in $\operatorname{dom}(p)$. Extend $p$ with the value $\emptyset$ to all sequences of length less than $n$ where it is not defined. Now for each of the $2^n$ sequences $s \in 2^n$ the word $w(s)$ is known up to its last part $d(s)$. As $S$ is thin, we can choose $d(s)$ such that $w(s) \notin S$. The new condition is in $D$.
+*Each branch is a Cohen real.* Let $S \in M$ be a thin tree. Let $D$ be the set of the conditions $p \in \mathbb{Q}$ for which there is an $n$ with two properties. The condition $p$ decides $d$ on all sequences of length at most $n$, and the words $w(s)$ that $p$ gives for $s \in 2^n$ are all outside $S$. The set $D$ is in $M$. We show that it is dense. Let $p$ be a condition. Choose $n$ larger than the length of each sequence in $\operatorname{dom}(p)$. Extend $p$ with the value $\emptyset$ to all sequences of length less than $n$ where it is not defined. Now for each of the $2^n$ sequences $s \in 2^n$ the word $w(s)$ is known up to its last part $d(s)$. As $S$ is thin, we can choose $d(s)$ such that $w(s) \notin S$. The new condition is in $D$.
 
 So $H$ meets $D$. Let $n$ be the number for this condition. Each $x \in [T]$ starts with $w(s)$ for some $s \in 2^n$, and $w(s) \notin S$. So $x \notin [S]$. This is true for each thin $S \in M$, and by @thm:cnch-cohen-real $x$ is a Cohen real over $M$.
 :::
@@ -144,6 +152,10 @@ A bijection $\omega \times \omega \to \omega$ in $M$ gives an isomorphism betwee
 If CH is true in $M$, then $2^{\aleph_0} = \aleph_1$ in $M$ and in $M[c]$, and $\aleph_1$ is the same cardinal in both. The set $2^\omega \cap M$ has the size $\aleph_1 = 2^{\aleph_0}$ in $M[c]$, by a bijection in $M$. It has measure zero by @prop:cnch-ground-null. So the old reals are as many as all reals, and they are a set of measure zero.
 :::
 
+::: hint exr:cnch-stationary
+Approximate the function that sends $\alpha$ to the least element of $C$ above $\alpha$.
+:::
+
 ::: solution exr:cnch-stationary
 By @thm:cnch-ccc-cardinals, $\omega_1$ is the same ordinal in $M$ and in $M[G]$.
 
@@ -153,6 +165,10 @@ By @thm:cnch-ccc-cardinals, $\omega_1$ is the same ordinal in $M$ and in $M[G]$.
 
    Let $\delta \in D$. For $\alpha < \delta$ we have $\alpha < f(\alpha) < h(\alpha) < \delta$, and $f(\alpha) \in C$. So $C$ is unbounded in $\delta$, and $\delta \in C$ since $C$ is closed. Hence $D \subseteq C$.
 2. Let $C \in M[G]$ be a club in $\omega_1$. Take $D$ from part 1. As $S$ is stationary in $M$, the set $S \cap D$ is not empty. So $S \cap C$ is not empty.
+:::
+
+::: hint exr:cnch-diamond
+Given names for a set $A \subseteq \omega_1$ and a club $C$, build $p_0 \ge p_1 \ge \dots$ so that $q = \bigcup_n p_n$ knows $A \cap \delta$ and forces $\delta \in C$, where $\delta$ is a limit ordinal with $\operatorname{dom}(q) \subseteq \delta$. What can you still add to $q$?
 :::
 
 ::: solution exr:cnch-diamond
@@ -184,6 +200,10 @@ We have shown that below each $r \le p$ there is such a $q^*$. So the set of the
 3. Suppose that such a sequence is in $N$. Two different subsets $a, b$ of $\omega$ can be compared: let $a < b$ if the least number in which they differ belongs to $b$. This is a linear order of $\mathcal{P}(\omega)$ that is defined without choice. So $N$ can write the elements of the finite set $F_0$ in increasing order, then those of $F_1$, and so on. The result is a function from a subset of $\omega$ onto $A$. As $A$ is infinite, we get a function from $\omega$ with an infinite range in $A$. This contradicts part 2.
 :::
 
+::: hint exr:cnch-continuity
+Send $a \subseteq \omega$ to the number $\sum_{n \in a} 2 \cdot 3^{-n-1}$. The image of $A$ is an infinite bounded set of real numbers without a one-to-one sequence.
+:::
+
 ::: solution exr:cnch-continuity
 We work in $N$. For $a \subseteq \omega$ let $r(a) = \sum_{n \in a} 2 \cdot 3^{-n-1}$. This is a point of $[0, 1]$, and the function $r$ is one-to-one: if $n$ is the least number in which $a$ and $a'$ differ, then $r(a)$ and $r(a')$ differ by at least $2 \cdot 3^{-n-1} - \sum_{k > n} 2 \cdot 3^{-k-1} = 3^{-n-1}$. So $B = r[A]$ is an infinite subset of $[0, 1]$, and there is no one-to-one function from $\omega$ into $B$.
 
@@ -194,6 +214,10 @@ We work in $N$. For $a \subseteq \omega$ let $r(a) = \sum_{n \in a} 2 \cdot 3^{-
 *Sequences.* Let $x_n \to b$. Suppose that $x_n \in B'$ for infinitely many $n$. These $x_n$ form a sequence in $B'$ with the limit $b \notin B'$. If it had only finitely many values, then one value would occur infinitely often, and this value would be the limit. So it has infinitely many values. Without the repetitions it is a one-to-one function from $\omega$ into $B$, which does not exist. So $x_n \notin B'$ for almost all $n$, and $f(x_n) \to 0 = f(b)$.
 
 *The use of choice.* The usual proof takes a function that is not continuous at $b$. So for some $\varepsilon > 0$ and for each $n$ the set of the points $x$ with $|x - b| < 1 / (n + 1)$ and $|f(x) - f(b)| \ge \varepsilon$ is nonempty. It then *chooses* one $x_n$ from each of these sets. This is countable choice for sets of reals. In $N$ our function shows that it fails.
+:::
+
+::: hint exr:cnch-one-real
+How many rows does a nice name for $x$ use?
 :::
 
 ::: solution exr:cnch-one-real
@@ -214,6 +238,10 @@ Let $\mathbb{P} = \operatorname{Fn}(\kappa \times \omega, 2)$, and let $\nu = \b
    *At most.* We count nice names for subsets of $\omega_1$ in $M$. There are at most $\kappa^{\aleph_0} = \kappa$ antichains, and so at most $\kappa^{\aleph_1} \le \kappa^\kappa = 2^\kappa$ nice names. By GCH this is $\kappa^+ = \aleph_{\omega_1 + 1}$.
 :::
 
+::: hint exr:cnch-linear-order
+For part 2 let $p$ force that the two names are equal, and use only the rows of $E_1 \cup E_2$. Suppose that $\pi, \pi' \in \operatorname{fix}(E_1 \cap E_2)$ and $\pi(p), \pi'(p) \in G$. Show that $\pi \sigma_1$ and $\pi' \sigma_1$ have the same value: move $E_2 \setminus E_1$ to fresh rows. For part 3 number the orbits of the pairs $(\sigma, t)$, where $t$ is a finite sequence of numbers whose range supports $\sigma$.
+:::
+
 ::: solution exr:cnch-linear-order
 1. Suppose that $p \restriction E$ does not force $\varphi(\bar{\tau})$. Then there is a $q \le p \restriction E$ with $q \Vdash_N \neg \varphi(\bar{\tau})$, by part 1 of @lem:cnch-truth-n for $\neg \varphi$. Let $F$ be the finite set of the rows outside $E$ that occur in $p$. Choose as many numbers outside $E \cup F$ whose rows are empty in $q$. Let $\pi \in \operatorname{fix}(E)$ exchange $F$ with the set of these numbers. By part 3 of the lemma, $\pi(p) \Vdash_N \varphi(\bar{\tau})$. The conditions $\pi(p)$ and $q$ are compatible: in the rows of $E$ the condition $\pi(p)$ is $p \restriction E \subseteq q$, and in its other rows $q$ is empty. A common extension forces $\varphi(\bar{\tau})$ and $\neg \varphi(\bar{\tau})$, which is impossible.
 2. Let $\sigma_1, \sigma_2 \in \mathrm{HS}$ have the supports $E_1$ and $E_2$, and let both have the value $x$. Let $E = E_1 \cap E_2$, $F_1 = E_1 \setminus E$ and $F_2 = E_2 \setminus E$. Some $p \in G$ forces $\sigma_1 = \sigma_2$. By part 1 we can suppose that only rows of $E_1 \cup E_2$ occur in $p$.
@@ -227,7 +255,7 @@ Let $\mathbb{P} = \operatorname{Fn}(\kappa \times \omega, 2)$, and let $\nu = \b
    *The name.* Let $\mu$ be the set of all pairs $(\theta, r)$ for which there are $\pi \in \operatorname{fix}(E)$ and $t \in \mathbb{P}$ with $(\theta, t) \in \pi \sigma_1$, $r \le t$ and $r \le \pi(p)$. This is a name in $M$, and its domain is contained in $\mathrm{HS}$. If $\rho \in \operatorname{fix}(E)$, then $\rho \mu = \mu$, since with $\pi$ also $\rho \pi$ is in $\operatorname{fix}(E)$. So $E$ is a support of $\mu$, and $\mu \in \mathrm{HS}$. The value $\mu_G$ is the union of the sets $(\pi \sigma_1)_G$ for the $\pi \in \operatorname{fix}(E)$ with $\pi(p) \in G$. All of them are $x$, and $\pi$ can be the identity. So $\mu_G = x$.
 
    *The least support.* Let $e(x)$ be a support of a name of $x$ with the least possible number of elements. If $E'$ supports a name of $x$, then so does $e(x) \cap E'$. This set does not have fewer elements than $e(x)$. So $e(x) \subseteq E'$.
-3. Let $X = \tau_G$ with $\tau \in \mathrm{HS}$. By replacement in $M$ there is a set $S_0 \in M$ of names in $\mathrm{HS}$ with this property: if $\sigma \in \operatorname{dom}(\tau)$, $p \in \mathbb{P}$, $E \subseteq \omega$ is finite, and $p \Vdash_N \sigma = \mu$ for some $\mu \in \mathrm{HS}$ with the support $E$, then this is true for some $\mu \in S_0$ with the support $E$. Let $S = \{\pi \mu : \pi \in \mathcal{G},\ \mu \in S_0\}$. Then each $x \in X$ has for each support $E$ of a name of $x$ also a name in $S$ with the support $E$, by part 1 of @lem:cnch-truth-n.
+3. Let $X = \tau_G$ with $\tau \in \mathrm{HS}$. By replacement in $M$ there is a set $S_0 \in M$ of names in $\mathrm{HS}$ with this property. Let $\sigma \in \operatorname{dom}(\tau)$ and $p \in \mathbb{P}$, and let $E \subseteq \omega$ be finite. If $p \Vdash_N \sigma = \mu$ for some $\mu \in \mathrm{HS}$ with the support $E$, then this is true for some $\mu \in S_0$ with the support $E$. Let $S = \{\pi \mu : \pi \in \mathcal{G},\ \mu \in S_0\}$. Then each $x \in X$ has for each support $E$ of a name of $x$ also a name in $S$ with the support $E$, by part 1 of @lem:cnch-truth-n.
 
    Let $Q \in M$ be the set of the pairs $(\sigma, t)$ such that $\sigma \in S$ and $t$ is a finite sequence of different numbers whose range is a support of $\sigma$. The group $\mathcal{G}$ acts on $Q$ by $\pi(\sigma, t) = (\pi \sigma, \pi \circ t)$, by part 1 of @lem:cnch-hs. In $M$ we number the orbits by the ordinals $\xi$ below some $\alpha$. Let $O_\xi$ be the orbit with the number $\xi$.
 

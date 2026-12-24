@@ -6,7 +6,7 @@ Let CH be true in $M$, and add $\aleph_2$ rows. By the last section the continuu
 
 ## Counting names
 
-Recall from Section 5.7 that a nice name for a subset of $\omega$ is given by one antichain $C_n$ for each $n \in \omega$, and that each subset of $\omega$ in $M[G]$ is the value of a nice name in $M$ (@prop:fnam-nice-names). Now the ccc is useful a second time. An antichain is a *countable* set of conditions, so there are not many of them.
+Recall from Section 5.7 that a nice name for a subset of $\omega$ is given by one antichain $C_n$ for each $n \in \omega$. Each subset of $\omega$ in $M[G]$ is the value of a nice name in $M$ (@prop:fnam-nice-names). Now the ccc is useful a second time. An antichain is a *countable* set of conditions, so there are not many of them.
 
 ::: theorem thm:cnch-continuum (The value of the continuum)
 Let $\kappa$ be an infinite cardinal of $M$ such that $\kappa^{\aleph_0} = \kappa$ is true in $M$. Let $G$ be generic on $\operatorname{Fn}(\kappa \times \omega, 2)$ over $M$. Then $M[G]$ has the same cardinals as $M$, and

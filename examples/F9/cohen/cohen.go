@@ -22,7 +22,7 @@ func Of(points ...int) Set {
 // Size returns the number of points of the set.
 func (s Set) Size() int { return bits.OnesCount64(uint64(s)) }
 
-// region: delta
+// region delta
 
 // Delta looks for k members of the family that form a Δ-system. The members of the family must be
 // pairwise different, and k is at least 2. It returns the members and true, or nil and false.
@@ -61,14 +61,14 @@ func petals(list []Set, root, used Set, k int) ([]Set, bool) {
 	return nil, false
 }
 
-// endregion: delta
+// endregion delta
 
 // Triangles returns the six pairs that form two disjoint triangles.
 func Triangles() []Set {
 	return []Set{Of(0, 1), Of(0, 2), Of(1, 2), Of(3, 4), Of(3, 5), Of(4, 5)}
 }
 
-// region: twenty
+// region twenty
 
 // Twenty returns 20 triples on 12 points without a Δ-system of three members. The ten triples on
 // the points 0 to 5 contain each pair of these points twice, and any two of them meet.
@@ -84,7 +84,7 @@ func Twenty() []Set {
 	return family
 }
 
-// endregion: twenty
+// endregion twenty
 
 // Subsets returns all subsets with size elements of the set of the points 0, ..., points-1.
 func Subsets(points, size int) []Set {
@@ -165,7 +165,7 @@ func contains(family []Set, s Set) bool {
 	return false
 }
 
-// region: count
+// region count
 
 // Separating returns the number of the conditions of Fn(n × m, 2) that decide that the rows 0 and 1
 // are different, and the number of all conditions, for n ≥ 2.
@@ -178,7 +178,7 @@ func Separating(n, m int) (separating, all *big.Int) {
 	return separating, pow(3, n*m)
 }
 
-// endregion: count
+// endregion count
 
 // Conditions calls visit with each condition of Fn(n × m, 2). The entry [i][j] is 0 or 1, and it is
 // -1 if the condition decides nothing at the place (i, j).
