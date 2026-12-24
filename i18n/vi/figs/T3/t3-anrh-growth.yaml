@@ -1,3 +1,5 @@
 # The labels of figs/T3/t3-anrh-growth.py in Vietnamese.
 '$\text{convexity}$': '$\text{tính lồi}$'
 '$\text{Lindel\"of}$': '$\text{Lindel\"of}$'
+alt:
+  t3-anrh-growth: "Ba đường gấp khúc theo sigma từ âm một phần hai đến 1.5. Cả ba đi theo đường thẳng một phần hai trừ sigma ở bên trái 0, và bằng 0 ở bên phải 1. Ở giữa 0 và 1, đoạn nét đứt ngắn đi thẳng từ một phần hai xuống 0. Đường nét đứt dài có một góc ở độ cao một phần sáu tại sigma = một phần hai. Đường nét liền xuống đến 0 tại sigma = một phần hai rồi ở lại đó. Một chấm nằm thấp hơn góc của đường nét đứt dài một chút."

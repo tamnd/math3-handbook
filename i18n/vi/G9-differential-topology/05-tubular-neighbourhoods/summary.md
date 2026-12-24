@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G9-differential-topology/05-tubular-neighbourhoods/summary.md
-source_hash: "7696bc9f"
+source_hash: "e9caa3f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\overline{D}_c\nu_S$ | các vectơ pháp tuyến của S có độ dài không vượt quá c | @sec:tubn-tubes |
+| $\overline{D}_c\nu_S$ | các vectơ pháp tuyến của $S$ có độ dài không vượt quá $c$ | @sec:tubn-tubes |
 | $X_1 \cup_\varphi X_2$ | đa tạp thu được khi dán hai đa tạp dọc theo một phần của biên của chúng bằng một vi phôi | @sec:tubn-gluing |
-| $D(X)$ | đa tạp nhân đôi của một đa tạp X có biên | @sec:tubn-gluing |
+| $D(X)$ | đa tạp nhân đôi của một đa tạp $X$ có biên | @sec:tubn-gluing |
 | $M \# N$ | tổng liên thông của hai đa tạp liên thông có định hướng, có cùng số chiều | @sec:tubn-discs |
 | $\tau$ | tầm với của một đa tạp con của một không gian Euclid | @sec:tubn-computing |
-| $\varrho(x, y)$ | bán kính của đường tròn đi qua y và tiếp xúc với không gian tiếp xúc tại x | @sec:tubn-computing |
+| $\varrho(x, y)$ | bán kính của đường tròn đi qua $y$ và tiếp xúc với không gian tiếp xúc tại $x$ | @sec:tubn-computing |

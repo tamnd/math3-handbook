@@ -10,7 +10,7 @@ Gödel's second theorem limits every proof of consistency. For a theory $T$ with
 
 A theory $T$ is **relatively consistent** to a theory $S$, or consistent relative to $S$, when Peano arithmetic proves $\mathrm{Con}_S \to \mathrm{Con}_T$. Then a contradiction in $T$ would give, by a computation, a contradiction in $S$. The **consistency strength** of a theory orders theories by this relation. $S$ is at least as strong as $T$ when $T$ is consistent relative to $S$, and the two are equiconsistent when each is consistent relative to the other. $S$ is stronger than $T$ when $S$ proves $\mathrm{Con}_T$.
 
-::: proposition prop:tstr-second-incompleteness (A proof of consistency needs more)
+::: proposition prop:tstr-second-incompleteness (A proof of consistency needs more) {lean="none: Mathlib does not have the second incompleteness theorem"}
 Let $T$ be a consistent theory with a decidable set of axioms that interprets Peano arithmetic. If a theory $S$ proves $\mathrm{Con}_T$, then $T$ does not prove all the sentences of arithmetic that $S$ proves. In particular $T$ does not prove $\mathrm{Con}_T$.
 :::
 

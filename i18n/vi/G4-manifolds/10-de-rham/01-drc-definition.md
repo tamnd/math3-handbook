@@ -1,7 +1,7 @@
 ---
 title: Các nhóm de Rham
 source: content/G4-manifolds/10-de-rham/01-drc-definition.md
-source_hash: "2b976b7c"
+source_hash: "51353089"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên mặt phẳng thủng, dạng góc $d\theta = (x \, dy - y \, dx)/(x^2 + y
 
 Cho $M$ là một đa tạp số chiều $n$. Đạo hàm ngoài $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ là tuyến tính. Hạt nhân của nó là không gian $Z^k(M)$ các $k$-dạng đóng (@def:dfm-closed), và ảnh của nó trong bậc $k$ là không gian $B^k(M)$ các $k$-dạng khớp (@def:dfm-exact). Vì $d \circ d = 0$ (@thm:dfm-dd-zero), mỗi dạng khớp đều đóng, và $B^k(M) \subseteq Z^k(M)$. Ta đặt $\Omega^{-1}(M) = 0$, nên $B^0(M) = 0$.
 
-::: definition def:drc-de-rham-group (Nhóm de Rham)
+::: definition def:drc-de-rham-group (Nhóm de Rham) {lean="none: Mathlib không có đối đồng điều de Rham"}
 Nhóm **đối đồng điều de Rham** bậc $k$ của $M$ là không gian vectơ thương
 $$ H^k(M) = \frac{Z^k(M)}{B^k(M)} = \frac{\ker \big( d \colon \Omega^k(M) \to \Omega^{k+1}(M) \big)}{\operatorname{im} \big( d \colon \Omega^{k-1}(M) \to \Omega^k(M) \big)} . $$ {#eq:drc-de-rham-group}
 Lớp kề $[\omega] = \omega + B^k(M)$ của một dạng đóng $\omega$ là **lớp đối đồng điều** của nó. Hai dạng đóng là đối đồng điều với nhau khi chúng có cùng lớp, tức là khi hiệu của chúng là khớp.
@@ -26,7 +26,7 @@ Trên $M = \mathbb{R}$, mỗi $1$-dạng là $g(t) \, dt$, và $d$ của nó là
 
 Cùng lập luận đó trên hợp rời của hai đường thẳng cho hai hằng số, mỗi hằng số trên một đường thẳng. Trong bậc $0$, nhóm de Rham đếm các mảnh của $M$.
 
-::: proposition prop:drc-h0 (Bậc không)
+::: proposition prop:drc-h0 (Bậc không) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 $H^0(M)$ là không gian các hàm hằng địa phương trên $M$. Nếu $M$ có $m$ thành phần liên thông, với $m$ hữu hạn, thì $H^0(M) \cong \mathbb{R}^m$.
 :::
 
@@ -46,7 +46,7 @@ xác định tốt. Tổng trực tiếp $H^*(M) = \bigoplus_{k=0}^n H^k(M)$ là
 
 Cho $F \colon M \to N$ là một ánh xạ trơn. Phép kéo lùi giao hoán với $d$ (@thm:dfm-pullback-d). Vậy $F^*$ gửi dạng đóng thành dạng đóng và dạng khớp thành dạng khớp: $F^*(d\eta) = d(F^*\eta)$.
 
-::: definition def:drc-induced-map (Ánh xạ cảm sinh)
+::: definition def:drc-induced-map (Ánh xạ cảm sinh) {lean="none: định nghĩa dùng đối đồng điều de Rham, mà Mathlib không có"}
 **Ánh xạ cảm sinh** của một ánh xạ trơn $F \colon M \to N$ trong bậc $k$ là ánh xạ tuyến tính
 $$ F^* \colon H^k(N) \to H^k(M), \qquad F^*[\omega] = [F^*\omega] . $$ {#eq:drc-induced-map}
 :::
@@ -57,7 +57,7 @@ Vì $(G \circ F)^* = F^* \circ G^*$ trên các dạng, điều tương tự đú
 
 Chương 8 đã tìm mọi dạng đóng của đường tròn. Mỗi $1$-dạng $\eta$ trên $S^1$ đều bằng $c \, d\theta + df$, với $c = \frac{1}{2\pi} \int_{S^1} \eta$ (@prop:dfm-angle-form). Theo ngôn ngữ của mục này, đây là nhóm de Rham bậc dương đầu tiên mà ta tính.
 
-::: proposition prop:drc-circle (Đường tròn)
+::: proposition prop:drc-circle (Đường tròn) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Tích phân cho một đẳng cấu
 $$ H^1(S^1) \to \mathbb{R}, \qquad [\eta] \mapsto \int_{S^1} \eta , $$ {#eq:drc-circle}
 và $H^1(S^1)$ được sinh bởi $[d\theta]$. Ngoài ra $H^0(S^1) \cong \mathbb{R}$, và $H^k(S^1) = 0$ với $k \ge 2$.

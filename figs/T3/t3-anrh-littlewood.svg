@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.17pt" height="193.69pt" viewBox="0 0 262.17 193.69">
 <!-- figure t3-anrh-littlewood from figs/T3/t3-anrh-littlewood.py, function littlewood; fig:anrh-littlewood -->
-<metadata id="m3-figure">{"name": "t3-anrh-littlewood", "source": "figs/T3/t3-anrh-littlewood.py", "function": "littlewood", "labels": ["fig:anrh-littlewood"], "sha256": "4aeb0c2304d34e3e11cb18b56aa4cd45c370de3fc3d047822a6e4e9b6dba45c1", "alt": "A rectangle with the sides sigma = a, sigma = b, t = T1 and t = T2. Three dots inside are zeros. From each dot a dashed line goes left to the side sigma = a. Three thin arrows from the right side to the left show how the logarithm is continued, one of them ends at a dot and the others run over the full width. A brace under one cut marks its length beta minus a."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-littlewood", "source": "figs/T3/t3-anrh-littlewood.py", "function": "littlewood", "labels": ["fig:anrh-littlewood"], "sha256": "25ba2a4af2a8bb4a84b19484ebcf1bd417c16d5e078590b69c247e1ab890398c", "alt": "A rectangle with the sides sigma = a, sigma = b, t = T1 and t = T2. Three dots inside are zeros. From each dot a dashed line goes left to the side sigma = a. Three thin arrows from the right side to the left show how the logarithm is continued, one of them stops near a dot and the others run over the full width. A brace under one cut marks its length beta minus a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

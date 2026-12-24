@@ -1,7 +1,7 @@
 ---
 title: Lát cắt và khung
 source: content/G4-manifolds/06-vector-bundles/03-vbd-sections.md
-source_hash: "548aba3c"
+source_hash: "8c81585c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một bản đồ $(U, (x^i))$ cho khung địa phương $\partial/\partial x^1,
 Một phân thớ vectơ $E$ hạng $k$ trên $M$ là một **phân thớ tầm thường** nếu nó đẳng cấu với tích $M \times \mathbb{R}^k$, tức là nếu nó có một tầm thường hóa toàn cục. Ta viết $\varepsilon^k$ cho phân thớ tích $M \times \mathbb{R}^k$.
 :::
 
-::: theorem thm:vbd-frame-trivial (Khung và tầm thường hóa)
+::: theorem thm:vbd-frame-trivial (Khung và tầm thường hóa) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $E$ là một phân thớ vectơ hạng $k$ trên $M$, và $U \subseteq M$ là một tập mở. Với mỗi khung địa phương $s_1, \dots, s_k$ trên $U$, có đúng một tầm thường hóa địa phương $\Phi$ trên $U$ với $\Phi(s_i(p)) = (p, \mathbf{e}_i)$. Nói riêng, $E$ tầm thường khi và chỉ khi nó có một khung toàn cục.
 :::
 
@@ -44,7 +44,7 @@ Một đa tạp trơn $M$ là **khả song** nếu phân thớ tiếp xúc $TM$ 
 
 Mọi tập mở của $\mathbb{R}^n$ đều khả song, với khung $\partial/\partial x^1, \dots, \partial/\partial x^n$. Đường tròn khả song với khung $\partial_\theta$ của @sec:vbd-pictures. Trên mặt xuyến tròn xoay @eq:smf-torus, các trường góc $\partial/\partial u$ và $\partial/\partial v$ trơn trên toàn bộ $T^2$, vì hai bản đồ góc sai khác nhau một phép tịnh tiến, và chúng là một cơ sở của mỗi mặt phẳng tiếp xúc. Vậy mặt xuyến khả song (@exr:vbd-tt2). Mặt cầu $S^3$ là ví dụ tiếp theo. Viết một điểm của $\mathbb{R}^4$ dưới dạng một quaternion $q = x_1 + x_2 i + x_3 j + x_4 k$, với $i^2 = j^2 = k^2 = ijk = -1$.
 
-::: proposition prop:vbd-ts3-trivial (Mặt cầu S^3 khả song)
+::: proposition prop:vbd-ts3-trivial (Mặt cầu S^3 khả song) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $q \in S^3$, đặt $X_1(q) = iq$, $X_2(q) = jq$ và $X_3(q) = kq$, là các tích quaternion. Trong tọa độ,
 $$ X_1 = (-x_2, x_1, -x_4, x_3) , \quad X_2 = (-x_3, x_4, x_1, -x_2) , \quad X_3 = (-x_4, -x_3, x_2, x_1) . $$ {#eq:vbd-s3-frame}
 Đây là các trường vectơ trơn trên $S^3$, và tại mỗi điểm $q$ chúng là một cơ sở trực chuẩn của $T_qS^3$. Vậy $TS^3$ tầm thường.
@@ -62,7 +62,7 @@ Khung $X_1, X_2, X_3$ của @prop:vbd-ts3-trivial tại tám điểm của một
 
 Cùng cách dựng đó với các octonion cho thấy $S^7$ khả song. Một định lý năm 1958, của Bott và Milnor và của Kervaire, nói rằng $S^0$, $S^1$, $S^3$ và $S^7$ là các mặt cầu khả song duy nhất. Mặt cầu $S^2$ không khả song.
 
-::: theorem thm:vbd-ts2-nontrivial (Phân thớ tiếp xúc của S^2)
+::: theorem thm:vbd-ts2-nontrivial (Phân thớ tiếp xúc của S^2) {lean="none: chứng minh cần định lý quả cầu lông, mà Mathlib không có"}
 Phân thớ tiếp xúc $TS^2$ không tầm thường: không có hai trường vectơ trơn nào trên $S^2$ tạo thành một cơ sở của $T_pS^2$ tại mỗi điểm $p$.
 :::
 

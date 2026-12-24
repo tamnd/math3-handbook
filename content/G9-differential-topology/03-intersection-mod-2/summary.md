@@ -17,7 +17,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $I_2(f, Z)$ | the intersection number modulo 2 of a map f with a submanifold Z | @sec:mint-number |
-| $S \cdot Z$ | the same number for the inclusion of a compact submanifold S | @sec:mint-number |
+| $I_2(f, Z)$ | the intersection number modulo 2 of a map $f$ with a submanifold $Z$ | @sec:mint-number |
+| $S \cdot Z$ | the same number for the inclusion of a compact submanifold $S$ | @sec:mint-number |
 | $\deg_2 f$ | the degree modulo 2 of a continuous map | @sec:mint-degree |
-| $W_2(f, \mathbf{y})$ | the winding number modulo 2 of f around a point | @sec:mint-separation |
+| $W_2(f, \mathbf{y})$ | the winding number modulo 2 of $f$ around a point | @sec:mint-separation |

@@ -1,7 +1,7 @@
 ---
 title: "Những gì các quy tắc không quyết định"
 source: content/F7-type-theory/09-inductive-constructions/07-cic-limits.md
-source_hash: "5660680e"
+source_hash: "85decb00"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Thứ hai, tính bắc cầu. Lean làm cho hai chứng minh của một mệnh 
 $$ a = f\,F\,x\,h, \qquad b = f\,F\,x\,(\mathrm{Acc.intro}\,x\,h'), \qquad c = F\,x\,h'\,(\lambda y\,q.\,f\,F\,y\,(h'\,y\,q)), $$
 trong đó $h' = \lambda y\,q.\,\mathrm{Acc.inv}\,h\,q$ cho các chứng minh tính khả truy của các điểm nằm dưới $x$.
 
-::: proposition prop:cic-transitivity (Đẳng thức định nghĩa trong Lean không có tính bắc cầu, theo Carneiro)
+::: proposition prop:cic-transitivity (Đẳng thức định nghĩa trong Lean không có tính bắc cầu, theo Carneiro) {lean="none: phát biểu nói về các phép kiểm tra mà Lean chấp nhận, điều mà một phát biểu trong Lean không diễn đạt được"}
 Trong lý thuyết của Lean, $a \equiv b$ nhờ tính không phân biệt chứng minh và $b \equiv c$ nhờ một bước δ và một bước ι, nhưng Lean không chấp nhận $a \equiv c$. Đẳng thức định nghĩa có tính không phân biệt chứng minh, một quy tắc nằm ngoài @def:cic-judgement, là không quyết định được theo cách Lean định nghĩa nó [@carneiro2019].
 :::
 
@@ -35,7 +35,7 @@ Ba hạng thức mà ở đó đẳng thức định nghĩa của Lean không c�
 
 Thứ ba, tính chuẩn hóa. Trong @thm:cic-sn loại $*$ không có tính không phân biệt chứng minh theo định nghĩa. Lean thì có, và nó có một đẳng thức trong `Prop` mà hàm đệ quy nguyên thủy của nó tính trên mọi chứng minh $h : a = b$ ngay khi $a \equiv b$.
 
-::: proposition prop:cic-abel-coquand (Sự thất bại của tính chuẩn hóa, theo Abel và Coquand)
+::: proposition prop:cic-abel-coquand (Sự thất bại của tính chuẩn hóa, theo Abel và Coquand) {lean="none: hạng thức không có dạng chuẩn cần một phép tính có Prop phi vị từ và một đẳng thức không phân biệt chứng minh, mà Lean không định nghĩa"}
 Trong một lý thuyết kiểu có một loại phi vị từ `Prop` gồm các mệnh đề và một đẳng thức không phân biệt chứng minh, như trong Lean, tồn tại một hạng thức có kiểu mà không có dạng chuẩn tắc [@abel2020].
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.18pt" height="199.93pt" viewBox="0 0 359.18 199.93">
-<!-- figure t3-ansg-class-number from figs/T3/t3-ansg-class-number.py, function class_number; no label -->
-<metadata id="m3-figure">{"name": "t3-ansg-class-number", "source": "figs/T3/t3-ansg-class-number.py", "function": "class_number", "labels": [], "sha256": "aca3c9e14e00f9b2321d7d41d7d57633df35b44c9f2ddcd68607d5141801e1ce", "alt": "Points for the fundamental discriminants from -2000 to 0, with h(D) upward. The cloud spreads from 0 at the right to heights between 3 and 56 at the left. A dashed curve, the root of |D| divided by pi, runs through its lower part and reaches 14 at the left. Nine points at the height 1 near the right end have circles. The one farthest to the left is at -163."}</metadata>
+<!-- figure t3-ansg-class-number from figs/T3/t3-ansg-class-number.py, function class_number; fig:ansg-class-number -->
+<metadata id="m3-figure">{"name": "t3-ansg-class-number", "source": "figs/T3/t3-ansg-class-number.py", "function": "class_number", "labels": ["fig:ansg-class-number"], "sha256": "b4188c8747eb8d154996b58e52d89a707c1bdf73ef6e7a2b8b024b860f1c0ec9", "alt": "Points for the fundamental discriminants from -2000 to 0, with h(D) upward. The cloud spreads from 0 at the right to heights between 6 and 56 at the left end. A dashed curve, the root of |D| divided by pi, runs through its lower part and reaches 14 at the left. Nine points at the height 1 near the right end have circles. The one farthest to the left is at -163."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

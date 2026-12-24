@@ -38,7 +38,7 @@ Each piece is the image of a set of measure zero under a smooth transition map, 
 
 ## The image of a smaller manifold
 
-::: proposition prop:pou-mini-sard (Images of manifolds of lower dimension)
+::: proposition prop:pou-mini-sard (Images of manifolds of lower dimension) {lean="none: this library has sets of measure zero, but not this result"}
 Let $M$ be a smooth $m$-manifold and $N$ a smooth $n$-manifold with $m < n$, and let $F \colon M \to N$ be smooth. Then $F(M)$ has measure zero in $N$.
 :::
 
@@ -66,7 +66,7 @@ Let $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ be compact, and suppose tha
 Let $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ and $\varepsilon > 0$. Each slice $K_t$ is compact, so it is covered by finitely many open cubes of total volume less than $\varepsilon$; let $O_t$ be their union. The compact set $K$ does not meet the closed set $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$, so it has a positive distance from it. Hence there is an open interval $I_t \ni t$ with $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$. Finitely many $I_t$ cover $[a, b]$, and we may drop intervals until each point of $[a, b]$ lies in at most two of them. Then their total length is at most $2(b - a + 2)$ if each has length at most $1$. The boxes $I_t \times O_t$ cover $K$ with a total volume less than $2(b - a + 2)\varepsilon$.
 :::
 
-::: theorem thm:pou-sard (Sard's theorem)
+::: theorem thm:pou-sard (Sard's theorem) {lean="none: Mathlib has Sard's theorem only for maps of a vector space to itself"}
 Let $M$ and $N$ be smooth manifolds, and let $F \colon M \to N$ be smooth. Then the set of critical values of $F$ has measure zero in $N$.
 :::
 

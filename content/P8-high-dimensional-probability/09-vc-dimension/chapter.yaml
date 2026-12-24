@@ -1,0 +1,5 @@
+title: VC dimension and uniform laws
+budget: 26
+concepts: [empirical-measure, empirical-process, symmetrization-inequality, rademacher-complexity, shattered-set, vc-dimension, growth-function-class, sauer-shelah-lemma, uniform-law-of-large-numbers, rademacher-contraction]
+figures: [p8-vcu-opening, p8-vcu-symmetrization, p8-vcu-rectangles, p8-vcu-convex, p8-vcu-half-planes, p8-vcu-four-points, p8-vcu-growth, p8-vcu-contraction, p8-vcu-margin]
+sources: [vershynin2018, vandervaartwellner1996, devroyelugosi2001, vapnikchervonenkis1971, sauer1972, shelah1972, pajor1985, dudley1978, haussler1995, hausslerwelzl1987, dvoretzky1956, massart1990, koltchinskii2001, bartlettmendelson2002, ledouxtalagrand1991, cover1965, mathlib2026]

@@ -74,7 +74,7 @@ Here are some first examples. The rotations of $S^2$ are diffeomorphisms of $S^2
 
 Chapter 1 left a question about the line. The charts $\varphi(t) = t$ and $\psi(t) = t^3$ give two different maximal atlases on the set $\mathbb{R}$ (@prop:smf-cube-root). Let $\mathbb{R}_\psi$ be the line with the atlas of $\psi$, and $\mathbb{R}$ the line with the usual atlas.
 
-::: proposition prop:tgt-cube-root (The two lines are diffeomorphic)
+::: proposition prop:tgt-cube-root (The two lines are diffeomorphic) {lean="none: this library has not stated it yet"}
 The map $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$, is a diffeomorphism. So two different smooth structures on one set can give diffeomorphic manifolds.
 :::
 

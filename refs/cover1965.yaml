@@ -1,0 +1,12 @@
+key: cover1965
+type: article
+authors: [Thomas M. Cover]
+title: Geometrical and Statistical Properties of Systems of Linear Inequalities with Applications in Pattern Recognition
+journal: IEEE Transactions on Electronic Computers
+volume: EC-14
+number: 3
+year: 1965
+pages: 326-334
+doi: 10.1109/pgec.1965.264137
+open: false
+note: Counts the ways in which a hyperplane can divide N points in general position.

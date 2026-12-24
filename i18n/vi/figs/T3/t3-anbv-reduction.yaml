@@ -3,3 +3,5 @@
 '$\text{conductor } 3$': '$\text{dẫn tử } 3$'
 '$\text{conductor } 4$': '$\text{dẫn tử } 4$'
 '$\text{conductor } 12$': '$\text{dẫn tử } 12$'
+alt:
+  t3-anbv-reduction: "Bốn cặp hàng với các cột n = 1 đến 12, ứng với các dẫn tử 1, 3, 4 và 12. Hàng trên của mỗi cặp có dấu chéo ở mọi cột trừ các cột 1, 5, 7 và 11. Hàng dưới có chấm ở nhiều cột hơn: ở mọi cột với dẫn tử 1, ở tám cột với dẫn tử 3, và ở sáu cột với dẫn tử 4. Với dẫn tử 12, hai hàng giống hệt nhau. Các cột không nguyên tố cùng nhau với 12 được tô nền."

@@ -12,7 +12,7 @@ The pendulum $H(q, p) = \frac12 p^2 - \cos q$. (a) The phase plane, cut open alo
 
 The cylinder is the cotangent bundle $T^*S^1$ of @def:tgt-cotangent-bundle: a state is a point $q$ of the circle and a covector $p \, dq$ at $q$. Each cotangent bundle carries a $1$-form that needs no choice.
 
-::: definition def:dfm-tautological-form (Tautological one-form)
+::: definition def:dfm-tautological-form (Tautological one-form) {lean="none: this library has no tautological one-form yet"}
 Let $\pi \colon T^*M \to M$ be the cotangent bundle. The **tautological one-form** $\lambda$ on $T^*M$ is
 $$ \lambda_\xi(v) = \xi\big( d\pi_\xi(v) \big) , \qquad \xi \in T^*M , \quad v \in T_\xi(T^*M) . $$
 :::
@@ -23,13 +23,13 @@ On the cylinder, $\lambda = p \, dq$. The formula looks like a choice of coordin
 
 ## Symplectic forms
 
-::: definition def:dfm-symplectic-form (Symplectic form)
+::: definition def:dfm-symplectic-form (Symplectic form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 A **symplectic form** on a manifold $M$ is a closed $2$-form $\omega$ that is nondegenerate at each point: if $\omega_p(v, w) = 0$ for all $w \in T_pM$, then $v = 0$. The pair $(M, \omega)$ is a symplectic manifold.
 :::
 
 At each point, $\omega_p$ is a nondegenerate alternating form, so by @thm:form-symplectic-basis of A2 the dimension of $M$ is even. A $2$-form on a surface is nondegenerate exactly where it is not $0$, and each $2$-form on a surface is closed. So the area form $\omega$ of $S^2$ and the form $d\theta \wedge d\varphi$ of $T^2$ are symplectic. The main examples are the cotangent bundles.
 
-::: theorem thm:dfm-symplectic-canonical (The canonical symplectic form)
+::: theorem thm:dfm-symplectic-canonical (The canonical symplectic form) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 On the cotangent bundle $T^*M$ of an $n$-manifold, $\omega = -d\lambda$ is a symplectic form. In each canonical chart
 $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i , \qquad \omega^n = (-1)^{n(n-1)/2} \, n! \; dq^1 \wedge \dots \wedge dq^n \wedge dp_1 \wedge \dots \wedge dp_n . $$ {#eq:dfm-canonical}
 :::
@@ -53,7 +53,7 @@ The field $X_H$ is smooth, since the inverse of the isomorphism has smooth compo
 $$ X_H = \sum_{i=1}^n \Big( \frac{\partial H}{\partial p_i} \, \partial_{q^i} - \frac{\partial H}{\partial q^i} \, \partial_{p_i} \Big) , \qquad q^{i\prime} = \frac{\partial H}{\partial p_i} , \quad p_i' = -\frac{\partial H}{\partial q^i} . $$ {#eq:dfm-hamilton-equations}
 These are Hamilton's equations. For the pendulum, $X_H = p \, \partial_q - \sin q \, \partial_p$, the motion of the opening. On $S^2$ with the area form, take the height $H = z$. Then $i_X \omega = dz$ for the rotation field $X = -y \, \partial_x + x \, \partial_y$, by @eq:dfm-rotation-interior. So the Hamiltonian field of the height is the rotation about the vertical axis, and its orbits are the circles of latitude.
 
-::: theorem thm:dfm-hamiltonian-flow (Hamiltonian flows)
+::: theorem thm:dfm-hamiltonian-flow (Hamiltonian flows) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Let $(M, \omega)$ be a symplectic manifold of dimension $2n$, let $H$ be smooth, and let $\theta$ be the flow of $X_H$.
 
 1. $X_H H = 0$, so $H$ is constant along each integral curve.

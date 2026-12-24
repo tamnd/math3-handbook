@@ -1,7 +1,7 @@
 ---
 title: Tự đẳng cấu Frobenius
 source: content/A5-galois-theory/05-finite-fields/05-ffld-frobenius.md
-source_hash: "dc57ba7c"
+source_hash: "6777fb89"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Trong $\mathbb{F}_9 = \mathbb{F}_3[i]$, ánh xạ $\operatorname{Fr}(a + bi) = (
 
 Các liên hợp của một phần tử là các nghiệm khác của đa thức tối tiểu của nó. Trên một trường hữu hạn, chúng là các ảnh của phần tử đó qua các lũy thừa của $\operatorname{Fr}$.
 
-::: proposition prop:ffld-conjugates (Các liên hợp và ánh xạ Frobenius)
+::: proposition prop:ffld-conjugates (Các liên hợp và ánh xạ Frobenius) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $a \in \mathbb{F}_{p^n}$, và gọi $d$ là số $k \geq 1$ nhỏ nhất với $a^{p^k} = a$. Khi đó:
 
 1. các phần tử $a, a^p, a^{p^2}, \dots, a^{p^{d-1}}$ phân biệt;

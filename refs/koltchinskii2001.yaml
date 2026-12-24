@@ -1,0 +1,12 @@
+key: koltchinskii2001
+type: article
+authors: [Vladimir Koltchinskii]
+title: Rademacher penalties and structural risk minimization
+journal: IEEE Transactions on Information Theory
+volume: 47
+number: 5
+year: 2001
+pages: 1902-1914
+doi: 10.1109/18.930926
+open: false
+note: Uses the largest signed sum over a class of functions, computed from the data, as a penalty in the choice of a model.

@@ -1,7 +1,7 @@
 ---
 title: Căn bậc hai của mọi số nguyên tố
 source: content/A5-galois-theory/12-infinite-galois/06-igal-square-roots.md
-source_hash: "a14baa36"
+source_hash: "e2f8b5bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ví dụ cuối cùng cho thấy các nhóm con đóng có thể khác xa tập 
 
 Gọi $p_1 = 2, p_2 = 3, p_3 = 5, \dots$ là các số nguyên tố, đặt $L_n = \mathbb{Q}(\sqrt{p_1}, \dots, \sqrt{p_n})$, và đặt $L = \bigcup_n L_n$. Mỗi $L_n$ là trường phân rã của đa thức tách được $(x^2 - p_1)\cdots(x^2 - p_n)$, nên $L/\mathbb{Q}$ là Galois. Với một số $d = p_{i_1}\cdots p_{i_r}$ không có ước chính phương, viết $\sqrt d = \sqrt{p_{i_1}}\cdots\sqrt{p_{i_r}}$.
 
-::: proposition prop:igal-square-roots (Căn bậc hai của các số nguyên tố)
+::: proposition prop:igal-square-roots (Căn bậc hai của các số nguyên tố) {lean="none: phát biểu nói về trường sinh bởi căn bậc hai của mọi số nguyên tố, và phép tính được để lại cho một lượt sau"}
 1. $[L_n : \mathbb{Q}] = 2^n$, và $\operatorname{Gal}(L_n/\mathbb{Q}) \cong (\mathbb{Z}/2)^n$. Một tự đẳng cấu được cho bởi các dấu $\varepsilon_i = \pm 1$ với $\sqrt{p_i} \mapsto \varepsilon_i\sqrt{p_i}$, và mỗi cách chọn dấu đều xảy ra.
 2. $\operatorname{Gal}(L/\mathbb{Q})$ là nhóm mọi dãy dấu $\varepsilon = (\varepsilon_1, \varepsilon_2, \dots)$, nhân theo từng số hạng. Nó không đếm được.
 3. Các trường con bậc hai của $L$ là các trường $\mathbb{Q}(\sqrt d)$ với $d > 1$ không có ước chính phương, và có đếm được các trường như vậy. Trường $\mathbb{Q}(\sqrt d)$ là trường cố định của $H_d = \{\varepsilon : \chi_d(\varepsilon) = 1\}$, trong đó $\chi_d(\varepsilon) = \prod_{p_i \mid d} \varepsilon_i$.
@@ -38,7 +38,7 @@ Bảy trường con bậc hai $\mathbb{Q}(\sqrt d)$ của $\mathbb{Q}(\sqrt 2, \
 
 Viết nhóm $G = \operatorname{Gal}(L/\mathbb{Q})$ theo lối cộng, với $0$ thay cho $+1$ và $1$ thay cho $-1$. Khi đó $G = \mathbb{F}_2^{\mathbb{N}}$, một không gian vectơ trên $\mathbb{F}_2$. Một nhóm con chỉ số 2 là hạt nhân của một ánh xạ tuyến tính khác không $G \to \mathbb{F}_2$, và ánh xạ được xác định bởi hạt nhân của nó.
 
-::: proposition prop:igal-index-two (Các nhóm con chỉ số 2)
+::: proposition prop:igal-index-two (Các nhóm con chỉ số 2) {lean="none: phát biểu cần trường sinh bởi căn bậc hai của mọi số nguyên tố và một phép đếm các nhóm con chỉ số 2 của nó, và được để lại cho một lượt sau"}
 1. Các nhóm con đóng chỉ số 2 của $G$ là các $H_d$, và có đếm được các nhóm con như vậy.
 2. Có không đếm được nhóm con chỉ số 2. Trừ một số đếm được, tất cả chúng đều không đóng, và mỗi nhóm con như vậy trù mật, với trường cố định $\mathbb{Q}$.
 :::

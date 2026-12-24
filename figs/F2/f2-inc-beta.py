@@ -15,9 +15,9 @@ assert MODS == [7, 13, 19, 25, 31]
 assert [C % m for m in MODS] == SEQ
 assert C < prod(MODS)
 
-ALT = ("Left: a box with c = 763101 and d = 6. Five arrows lead from it to five boxes on the right, one for each "
-       "i from 0 to 4. Box i shows the division by the modulus 1 + (i + 1) d, which is 7, 13, 19, 25, 31, and the "
-       "remainder beta(c, d, i), which is 3, 1, 4, 1, 5.")
+ALT = ("Left: a box with c = 763101 and d = 6. Five arrows lead from it to five lines of text on the right, one for "
+       "each i from 0 to 4. Line i shows the division by the modulus 1 + (i + 1) d, which is 7, 13, 19, 25, 31, and "
+       "the remainder beta(c, d, i), which is 3, 1, 4, 1, 5.")
 
 H_IN = 1.75
 YS = [3.55, 2.8, 2.05, 1.3, 0.55]

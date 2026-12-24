@@ -1,14 +1,14 @@
 ---
 title: Đa thức bậc ba
 source: content/A5-galois-theory/10-computing-galois-groups/02-cgal-cubics.md
-source_hash: "b1236696"
+source_hash: "cad3c84c"
 translator: agent
 reviewed_by: ""
 ---
 
 Một đa thức bậc ba bất khả quy có nhóm tác động bắc cầu lên ba nghiệm của nó (@prop:ftgt-transitive). Cấp của một nhóm bắc cầu bậc 3 chia hết cho 3, vì quỹ đạo của một nghiệm có 3 phần tử. Các nhóm con của $S_3$ có cấp chia hết cho 3 là $A_3$ và $S_3$. Vậy @thm:cgal-discriminant-square quyết định giữa hai nhóm này.
 
-::: theorem thm:cgal-cubic (Nhóm của một đa thức bậc ba)
+::: theorem thm:cgal-cubic (Nhóm của một đa thức bậc ba) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ có đặc số 0, và cho $f \in K[x]$ là một đa thức bậc ba bất khả quy với các nghiệm $\alpha_1, \alpha_2, \alpha_3$ và biệt thức $\Delta$. Khi đó $L = K(\alpha_1, \sqrt\Delta)$ là trường phân rã của $f$, và
 $$ \operatorname{Gal}(f) = \begin{cases} A_3, & \text{nếu } \Delta \text{ là một bình phương trong } K, \text{ và khi đó } [L : K] = 3, \\ S_3, & \text{trong trường hợp còn lại, và khi đó } [L : K] = 6 . \end{cases} $$
 :::

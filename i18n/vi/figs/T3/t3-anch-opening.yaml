@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anch-opening.py in Vietnamese.
+alt:
+  t3-anch-opening: "Hai hình con. Bên trái: hai đường bậc thang với x từ 0 đến 200. Đường nét đứt, của các số nguyên tố dạng 4k + 3, nằm ở phía trên đường nét liền, của các số nguyên tố dạng 4k + 1, ở hầu hết mọi chỗ. Hai đường kết thúc ở 24 và 21. Bên phải: hiệu của hai số đó với x từ 0 đến 10000. Hiệu này lên xuống giữa 0 và 19, và kết thúc ở 10."

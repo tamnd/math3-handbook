@@ -8,7 +8,7 @@ The sphere and the torus in $\mathbb{R}^3$ have an outward unit normal, and each
 
 A hypersurface of $\mathbb{R}^n$ is an embedded submanifold $M$ of dimension $n - 1$ (@def:sie-embedded-submanifold). At each $p \in M$ the normal line $(T_pM)^\perp$ has two unit vectors. A unit vector $\nu$ normal to $T_pM$ orients $T_pM$: a basis $(v_1, \dots, v_{n-1})$ is positive if $(\nu, v_1, \dots, v_{n-1})$ is a positive basis of $\mathbb{R}^n$. The two unit normals give the two orientations of $T_pM$.
 
-::: proposition prop:stk-level-set-orientable (Normal fields and level sets)
+::: proposition prop:stk-level-set-orientable (Normal fields and level sets) {lean="none: this library has orientations and volume forms, but not this result"}
 1. A hypersurface $M \subseteq \mathbb{R}^n$ with a continuous unit normal field $N$ is orientable, and $\mu = (i_N \, dx^1 \wedge \dots \wedge dx^n)|_M$ is a positive volume form if $N$ is smooth.
 2. If $c$ is a regular value of a smooth function $f \colon U \to \mathbb{R}$ on an open set $U \subseteq \mathbb{R}^n$, then the level set $f^{-1}(c)$ is orientable, with the normal $N = \nabla f / |\nabla f|$.
 :::
@@ -30,7 +30,7 @@ The value $W(x)$ is the degree modulo $2$ of @def:pou-mod2-degree, defined since
 The count modulo $2$. (a) A compact surface in $\mathbb{R}^3$, shaped like a bean, with a point $x$ inside it and a ray from $x$ that crosses it three times, so $W(x) = 1$. (b) A plane section: a ray from an outside point crosses the curve twice, and a ray from an inside point crosses it once or three times.
 :::
 
-::: lemma lem:stk-crossing (The count changes across $M$)
+::: lemma lem:stk-crossing (The count changes across $M$) {lean="none: the proof is long and is left to a later pass"}
 Let $M \subseteq \mathbb{R}^n$ be a compact hypersurface, $n \ge 2$.
 
 1. $W$ is constant on each component of $\mathbb{R}^n \setminus M$, and $W(x) = 0$ when $|x|$ is large.
@@ -50,7 +50,7 @@ Near a point $p \in M$, rotate and translate so that $p = 0$ and $T_pM = \mathbb
 
 ## Compact hypersurfaces are orientable
 
-::: theorem thm:stk-compact-hypersurface (Compact hypersurfaces are orientable)
+::: theorem thm:stk-compact-hypersurface (Compact hypersurfaces are orientable) {lean="none: the proof is long and is left to a later pass"}
 Each compact hypersurface $M$ of $\mathbb{R}^n$ without boundary is orientable.
 :::
 
@@ -66,7 +66,7 @@ The idea of the proof, a path that leaves the hypersurface on one side and comes
 
 The count $W$ also tells the inside of $M$ from the outside. This is the **Jordan-Brouwer separation theorem**.
 
-::: theorem thm:stk-jordan-brouwer (The Jordan-Brouwer separation theorem)
+::: theorem thm:stk-jordan-brouwer (The Jordan-Brouwer separation theorem) {lean="none: Mathlib has no Jordan-Brouwer separation theorem"}
 Let $M$ be a compact connected hypersurface of $\mathbb{R}^n$ without boundary, $n \ge 2$. Then $\mathbb{R}^n \setminus M$ has exactly two components: a bounded one, the inside, where $W = 1$, and an unbounded one, the outside, where $W = 0$. The set $M$ is the boundary of each of them.
 :::
 

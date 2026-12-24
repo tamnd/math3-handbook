@@ -1,7 +1,7 @@
 ---
 title: Các siêu mặt định hướng được
 source: content/G4-manifolds/09-integration-stokes/03-stk-hypersurfaces.md
-source_hash: "d2914c7a"
+source_hash: "cbe748e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mặt cầu và mặt xuyến trong $\mathbb{R}^3$ có một pháp tuyến đơn
 
 Một siêu mặt của $\mathbb{R}^n$ là một đa tạp con nhúng $M$ có số chiều $n - 1$ (@def:sie-embedded-submanifold). Tại mỗi $p \in M$, đường pháp tuyến $(T_pM)^\perp$ có hai vectơ đơn vị. Một vectơ đơn vị $\nu$ vuông góc với $T_pM$ định hướng $T_pM$: một cơ sở $(v_1, \dots, v_{n-1})$ là dương nếu $(\nu, v_1, \dots, v_{n-1})$ là một cơ sở dương của $\mathbb{R}^n$. Hai pháp tuyến đơn vị cho hai định hướng của $T_pM$.
 
-::: proposition prop:stk-level-set-orientable (Trường pháp tuyến và tập mức)
+::: proposition prop:stk-level-set-orientable (Trường pháp tuyến và tập mức) {lean="none: thư viện này có định hướng và dạng thể tích, nhưng không có kết quả này"}
 1. Một siêu mặt $M \subseteq \mathbb{R}^n$ có một trường pháp tuyến đơn vị liên tục $N$ thì định hướng được, và $\mu = (i_N \, dx^1 \wedge \dots \wedge dx^n)|_M$ là một dạng thể tích dương nếu $N$ trơn.
 2. Nếu $c$ là một giá trị chính quy của một hàm trơn $f \colon U \to \mathbb{R}$ trên một tập mở $U \subseteq \mathbb{R}^n$, thì tập mức $f^{-1}(c)$ định hướng được, với pháp tuyến $N = \nabla f / |\nabla f|$.
 :::
@@ -34,7 +34,7 @@ Giá trị $W(x)$ là bậc modulo $2$ của @def:pou-mod2-degree, xác định 
 Phép đếm modulo $2$. (a) Một mặt compact trong $\mathbb{R}^3$, có hình hạt đậu, với một điểm $x$ ở bên trong và một tia từ $x$ cắt mặt ba lần, nên $W(x) = 1$. (b) Một lát cắt phẳng: một tia từ một điểm bên ngoài cắt đường cong hai lần, và một tia từ một điểm bên trong cắt nó một lần hoặc ba lần.
 :::
 
-::: lemma lem:stk-crossing (Phép đếm thay đổi khi đi qua $M$)
+::: lemma lem:stk-crossing (Phép đếm thay đổi khi đi qua $M$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $M \subseteq \mathbb{R}^n$ là một siêu mặt compact, $n \ge 2$.
 
 1. $W$ là hằng số trên mỗi thành phần liên thông của $\mathbb{R}^n \setminus M$, và $W(x) = 0$ khi $|x|$ lớn.
@@ -54,7 +54,7 @@ Gần một điểm $p \in M$, ta quay và tịnh tiến để $p = 0$ và $T_pM
 
 ## Các siêu mặt compact là định hướng được
 
-::: theorem thm:stk-compact-hypersurface (Các siêu mặt compact là định hướng được)
+::: theorem thm:stk-compact-hypersurface (Các siêu mặt compact là định hướng được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi siêu mặt compact không biên $M$ của $\mathbb{R}^n$ là định hướng được.
 :::
 
@@ -70,7 +70,7 @@ Chỉ cần định hướng từng thành phần liên thông, nên cho $M$ li�
 
 Phép đếm $W$ cũng phân biệt phía trong của $M$ với phía ngoài. Đây là **định lý tách Jordan-Brouwer**.
 
-::: theorem thm:stk-jordan-brouwer (Định lý tách Jordan-Brouwer)
+::: theorem thm:stk-jordan-brouwer (Định lý tách Jordan-Brouwer) {lean="none: Mathlib không có định lý tách Jordan-Brouwer"}
 Cho $M$ là một siêu mặt compact liên thông không biên của $\mathbb{R}^n$, $n \ge 2$. Khi đó $\mathbb{R}^n \setminus M$ có đúng hai thành phần liên thông: một thành phần bị chặn, phía trong, nơi $W = 1$, và một thành phần không bị chặn, phía ngoài, nơi $W = 0$. Tập $M$ là biên của mỗi thành phần đó.
 :::
 

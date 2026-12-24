@@ -8,7 +8,7 @@ For $p = 5$, $7$, $13$ and $17$ the periods of length $(p - 1)/2$ gave the squar
 
 Let $p$ be an odd prime. The group $(\mathbb{Z}/p\mathbb{Z})^\times$ is cyclic of even order $p - 1$. So it has exactly one subgroup of index 2, the set $S$ of squares, and $\mathbb{Q}(\zeta_p)$ has exactly one quadratic subfield. Define $\chi(a) = 1$ for $a \in S$ and $\chi(a) = -1$ otherwise. Then $\chi$ is a homomorphism onto $\{\pm 1\}$ with kernel $S$, and $\chi(-1) = (-1)^{(p-1)/2}$. The last fact holds since $-1 = g^{(p-1)/2}$ for a generator $g$, and an element $g^k$ lies in $S$ exactly when $k$ is even.
 
-::: proposition prop:cycl-quadratic-subfield (The quadratic subfield)
+::: proposition prop:cycl-quadratic-subfield (The quadratic subfield) {lean="none: the statement needs the square of a Gauss sum and the quadratic subfield of Q(zeta_p), which is left to a later pass"}
 Let $p$ be an odd prime, $\zeta = \zeta_p$, and $p^* = (-1)^{(p-1)/2}p$. Let $\eta_0$ and $\eta_1$ be the sums of $\zeta^a$ over the squares $a$ and over the non-squares, and $\tau = \eta_0 - \eta_1$. Then $\tau^2 = p^*$. So the quadratic subfield of $\mathbb{Q}(\zeta_p)$ is $\mathbb{Q}(\sqrt{p^*})$.
 :::
 
@@ -30,7 +30,7 @@ The twelve roots $\zeta^a$, $\zeta = e^{2\pi i/13}$. The squares $a = 1, 3, 4, 9
 $\mathbb{Q}(\zeta_7)$ contains $\sqrt{-7}$ but not $\sqrt 7$. Its only quadratic subfield is $\mathbb{Q}(\sqrt{-7})$, and $\sqrt 7 \notin \mathbb{Q}(\sqrt{-7})$. The field $\mathbb{Q}(\sqrt 7)$ lies in $\mathbb{Q}(\zeta_{28})$, since $\sqrt 7 = -i\sqrt{-7}$ up to sign and $i = \zeta_{28}^7$.
 :::
 
-::: corollary cor:cycl-quadratic-cyclotomic (Every quadratic field is cyclotomic)
+::: corollary cor:cycl-quadratic-cyclotomic (Every quadratic field is cyclotomic) {lean="none: the proof is long and is left to a later pass"}
 Let $d \neq 0, 1$ be a squarefree integer. Then $\mathbb{Q}(\sqrt d) \subseteq \mathbb{Q}(\zeta_{4\lvert d\rvert})$.
 :::
 
@@ -48,7 +48,7 @@ Every subfield $E$ of $\mathbb{Q}(\zeta_n)$ is an abelian extension of $\mathbb{
 
 The converse is much harder. Kronecker stated it in 1853, Weber published a proof in 1886 that had gaps, and Hilbert gave the first complete proof in 1896. A proof needs the arithmetic of number fields, which is beyond this volume.
 
-::: theorem thm:cycl-kronecker-weber (Kronecker-Weber theorem)
+::: theorem thm:cycl-kronecker-weber (Kronecker-Weber theorem) {lean="none: the Kronecker-Weber theorem is not in Mathlib, and its proof is beyond this volume"}
 Every finite abelian extension of $\mathbb{Q}$ is contained in a cyclotomic field $\mathbb{Q}(\zeta_n)$ for some $n$.
 :::
 

@@ -35,7 +35,7 @@ The rule for `Quot.ind` builds a proof, and proofs are equal by @prop:lkern-proo
 
 The following theorem, which we only state, is the reason that the axiom `Quot.sound` is safe.
 
-::: theorem thm:lkern-quot-sound (Soundness of Quot.sound)
+::: theorem thm:lkern-quot-sound (Soundness of Quot.sound) {lean="none: the set model of Lean is not defined in Lean"}
 Interpret each type as a set, as in the model of Lean 3 in Carneiro's thesis [@carneiro2019]. Let $\mathrm{Quot}\,r$ be the set of classes of the least equivalence relation that contains $r$, let $\mathrm{Quot.mk}\,r\,a$ be the class of $a$, and let $\mathrm{Quot.lift}\,f\,h$ send the class of $a$ to $f\,a$. Then the four constants of @def:lkern-quot have their types, the rules @eq:lkern-quot-iota hold as equations, and `Quot.sound` is true. So Lean with `Quot.sound` is consistent if Lean without it is consistent in this model.
 :::
 

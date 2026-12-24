@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm ngoài
 source: content/G4-manifolds/08-forms-on-manifolds/04-dfm-exterior-derivative.md
-source_hash: "6554f23d"
+source_hash: "bc9a61b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ d\Phi = dx \wedge dy \wedge dz + dy \wedge dz \wedge dx + dz \wedge dx \wedge
 
 Trên một đa tạp, $d$ được xác định bởi ba tính chất của nó.
 
-::: theorem thm:dfm-exterior-derivative (Sự tồn tại và tính duy nhất của d)
+::: theorem thm:dfm-exterior-derivative (Sự tồn tại và tính duy nhất của d) {lean="none: Mathlib chỉ có đạo hàm ngoài cho các dạng trên không gian định chuẩn"}
 Cho $M$ là một đa tạp trơn. Có duy nhất các ánh xạ tuyến tính $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$, với $k \ge 0$, sao cho:
 
 1. với một hàm $f$, $df$ là vi phân của $f$;
@@ -44,13 +44,13 @@ Tiếp theo, $d$ tuân theo @eq:dfm-d-coordinates trong mỗi bản đồ $(U, (
 Về sự tồn tại, trong mỗi bản đồ hãy định nghĩa $d_U$ trên $\Omega(U)$ bằng @eq:dfm-d-coordinates. Nó có ba tính chất trên $U$, theo @eq:tgt-df-coordinates, quy tắc tích của N2 (@prop:df-d-product) và tính đối xứng của các đạo hàm riêng cấp hai. Với một bản đồ thứ hai $V$, cả $d_U$ và $d_V$ đều có ba tính chất trên $U \cap V$, nên chúng trùng nhau ở đó theo tính duy nhất, áp dụng cho đa tạp $U \cap V$. Vậy $(d\omega)_p = (d_U \omega)_p$ với một bản đồ bất kỳ $U$ tại $p$ là xác định tốt. Nó trơn, và nó có ba tính chất, vì có thể kiểm tra chúng trong các bản đồ.
 :::
 
-::: definition def:dfm-exterior-derivative (Đạo hàm ngoài)
+::: definition def:dfm-exterior-derivative (Đạo hàm ngoài) {lean="none: Mathlib chỉ có đạo hàm ngoài cho các dạng trên không gian định chuẩn"}
 **Đạo hàm ngoài trên đa tạp** $M$ là họ các ánh xạ $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ của @thm:dfm-exterior-derivative.
 :::
 
 Quy tắc $d(df) = 0$ mở rộng cho mọi dạng.
 
-::: theorem thm:dfm-dd-zero (d sau d bằng không)
+::: theorem thm:dfm-dd-zero (d sau d bằng không) {lean="none: Mathlib chỉ có đạo hàm ngoài cho các dạng trên không gian định chuẩn"}
 Với mọi $k$-dạng $\omega$ trên $M$, $d(d\omega) = 0$.
 :::
 
@@ -64,7 +64,7 @@ Trên $\mathbb{R}^n$, tính chất 3 là tính đối xứng $\partial_i \partia
 
 Có một lý do thứ hai khiến công thức không phụ thuộc vào bản đồ. Một phép đổi bản đồ là một vi phôi $\tau$ giữa các tập mở của $\mathbb{R}^n$, và các thành phần trong hai bản đồ liên hệ với nhau qua kéo lùi $\tau^*$. N2 đã chứng minh rằng kéo lùi giao hoán với $d$ (@thm:pullback-commutes-d), nên công thức trong một bản đồ kéo lùi thành công thức trong bản đồ kia. Điều tương tự đúng với mọi ánh xạ trơn giữa các đa tạp.
 
-::: theorem thm:dfm-pullback-d (Kéo lùi giao hoán với d)
+::: theorem thm:dfm-pullback-d (Kéo lùi giao hoán với d) {lean="none: Mathlib chỉ có đạo hàm ngoài cho các dạng trên không gian định chuẩn"}
 Cho $F \colon M \to N$ là ánh xạ trơn và $\omega \in \Omega^k(N)$. Khi đó $F^*(d\omega) = d(F^*\omega)$.
 :::
 
@@ -82,7 +82,7 @@ Trên $\mathbb{R}^3$, một trường vectơ $\mathbf{F} = (F_1, F_2, F_3)$ cho 
 $$ \omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz , \qquad \Phi_{\mathbf{F}} = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy . $$
 Viết $\mathrm{vol} = dx \wedge dy \wedge dz$. Dạng $\Phi$ của @eq:dfm-area-form-r3 là dạng thông lượng của trường vị trí.
 
-::: proposition prop:dfm-grad-curl-div (Gradient, rot và độ phân kỳ)
+::: proposition prop:dfm-grad-curl-div (Gradient, rot và độ phân kỳ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với một hàm $f$ và một trường vectơ $\mathbf{F}$ trên một tập mở của $\mathbb{R}^3$,
 $$ df = \omega_{\nabla f} , \qquad d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}} , \qquad d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol} . $$ {#eq:dfm-grad-curl-div}
 Vậy $d \circ d = 0$ nói rằng $\operatorname{curl} \nabla f = 0$ và $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$.
@@ -98,7 +98,7 @@ Bảng của @fig:dfm-table chính là mệnh đề này. N2 đã vẽ cùng dã
 
 Giá trị của $d\omega$ trên hai trường vectơ có một công thức không chứa bản đồ nào.
 
-::: proposition prop:dfm-invariant-formula (Công thức bất biến)
+::: proposition prop:dfm-invariant-formula (Công thức bất biến) {lean="none: phát biểu dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Với một $1$-dạng $\omega$ và các trường vectơ $X$ và $Y$ trên $M$,
 $$ d\omega(X, Y) = X\big( \omega(Y) \big) - Y\big( \omega(X) \big) - \omega([X, Y]) . $$ {#eq:dfm-invariant-formula}
 :::

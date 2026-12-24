@@ -24,8 +24,8 @@ for k, (lo, hi, _) in sorted(cells.items()):
     LINE += [((k + 0.3) * STEP / 1000, pair[0]), ((k + 0.7) * STEP / 1000, pair[1])]
 TOP, LOW = max(y for _, y in LINE), min(y for _, y in LINE)
 print(TOP, LOW, starts, diff)
-ALT = ("A ragged curve over x from 0 to one million. It is above the axis nearly everywhere and reaches %d. It touches the axis at "
-       "26 861, where a mark stands, and goes below it to %d in a short range that starts at the second mark, 616 841."
+ALT = ("A ragged curve over x from 0 to one million. It is above the axis nearly everywhere and reaches %d. At "
+       "26 861, where a mark stands, it goes just below the axis. Later it goes down to %d in a short range that starts at the second mark, 616 841."
        % (TOP, LOW))
 
 

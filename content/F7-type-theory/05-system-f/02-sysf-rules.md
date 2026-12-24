@@ -105,7 +105,7 @@ By induction on the step, for all $\Gamma$ and $A$ at once. A $\beta$-step at th
 
 The test `TestArithmetic` of the package checks the theorem along each reduction it makes: every term of the reduction gets the type of the first one.
 
-::: theorem thm:sysf-church-rosser (Church and Rosser for System F)
+::: theorem thm:sysf-church-rosser (Church and Rosser for System F) {lean="none: the proof needs parallel reduction for the terms and types of System F with the lemmas on two kinds of substitution, which is long"}
 If $M \twoheadrightarrow_\beta N_1$ and $M \twoheadrightarrow_\beta N_2$, then $N_1 \twoheadrightarrow_\beta P$ and $N_2 \twoheadrightarrow_\beta P$ for some $P$.
 :::
 
@@ -121,7 +121,7 @@ In the style of Curry the terms are pure λ-terms, and the rules for $\forall$ d
 $$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash M : \forall X.A}\ (X \notin \operatorname{FTV}(\Gamma)) \qquad \dfrac{\Gamma \vdash M : \forall X.A}{\Gamma \vdash M : A[X := B]} $$
 By induction on derivations, $\Gamma \vdash M : A$ holds in the style of Curry exactly when $M = |M'|$ for a Church-style term $M'$ with $\Gamma \vdash M' : A$, where in $\Gamma$ the term variables carry the same types. The rules of Curry style are not directed by the syntax: nothing in $M$ shows where the two new rules were used, or with which $B$. For simple types, Chapter 2 found principal types by unification. For System F no such algorithm exists.
 
-::: theorem thm:sysf-wells (Wells)
+::: theorem thm:sysf-wells (Wells) {lean="none: the proof needs a reduction from the semi-unification problem, which is long"}
 For pure λ-terms $M$, it is undecidable whether there are $\Gamma$ and $A$ with $\Gamma \vdash M : A$ in Curry-style System F. It is also undecidable, for given $\Gamma$, $M$ and $A$, whether $\Gamma \vdash M : A$.
 :::
 

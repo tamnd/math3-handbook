@@ -1,0 +1,9 @@
+title: "Lý thuyết Bass-Serre"
+budget: 30
+concepts: [group-action-on-tree, hnn-extension, britton-lemma, graph-of-groups, fundamental-group-graph-of-groups, bass-serre-tree, kurosh-subgroup-theorem, virtually-free-group, stallings-ends-theorem, property-fa]
+figures: [g17-bsth-opening, g17-bsth-amalgam, g17-bsth-surface, g17-bsth-hnn, g17-bsth-britton, g17-bsth-graph, g17-bsth-modular, g17-bsth-fixed, g17-bsth-sl3]
+sources: [schreier1927, kurosh1934, higmanneumann1949, britton1963, swan1969, stallings1968, stallings1971, karrass1973, serre1980, bass1993, thomassenwoess1993, bridsonhaefliger1999, drutukapovich2018, mathlib2026]
+source: content/G17-geometric-group-theory/06-bass-serre-theory/chapter.yaml
+source_hash: "8b570af7"
+translator: agent
+reviewed_by: ""

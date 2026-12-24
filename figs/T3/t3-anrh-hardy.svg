@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="178.33pt" viewBox="0 0 376 178.33">
 <!-- figure t3-anrh-hardy from figs/T3/t3-anrh-hardy.py, function hardy_figure; fig:anrh-hardy -->
-<metadata id="m3-figure">{"name": "t3-anrh-hardy", "source": "figs/T3/t3-anrh-hardy.py", "function": "hardy_figure", "labels": ["fig:anrh-hardy"], "sha256": "ec7fb2eb101148e0dbb0289c6c07f0816af13277b46aa9fecf20ca721f65a06f", "alt": "The graph of Z(t) for t from 100 to 120 crosses the horizontal axis at every zero. The hills above the axis have a light colour, the valleys below have a grey tint. The hills are higher and wider than the valleys."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-hardy", "source": "figs/T3/t3-anrh-hardy.py", "function": "hardy_figure", "labels": ["fig:anrh-hardy"], "sha256": "9b9776b4c1f2b802254b8fe7b6662ddcff97428b73931c159ceec27133bb673b", "alt": "The graph of Z(t) for t from 100 to 120 crosses the horizontal axis at every zero. The hills above the axis have a light colour, the valleys below have a grey tint. On the whole, the hills are higher and wider than the valleys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

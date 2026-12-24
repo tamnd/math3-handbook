@@ -1,7 +1,7 @@
 ---
 title: Kiểu như không gian
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "8623cbb4"
+source_hash: "a1029302"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Tiên đề đơn trị. Bên trái là kiểu các đường từ $A$ tới $B$
 
 Tính đơn trị giải quyết câu hỏi về tính ngoại diên của hàm từ Mục 11.5.
 
-::: theorem thm:idty-ua-funext (Tính đơn trị kéo theo tính ngoại diên của hàm)
+::: theorem thm:idty-ua-funext (Tính đơn trị kéo theo tính ngoại diên của hàm) {lean="none: tiên đề đơn trị là sai trong Lean, nên phát biểu trong Lean là rỗng"}
 Trong lý thuyết kiểu Martin-Löf với các kiểu Π, các kiểu Σ, các kiểu đồng nhất và một vũ trụ $\mathrm{Type}$ thỏa mãn tiên đề đơn trị, tính ngoại diên của hàm đúng với mọi hàm $f, g : \Pi x{:}A.\,B\,x$ với $A : \mathrm{Type}$ và $B : A \to \mathrm{Type}$. Chứng minh là của Voevodsky [@hottbook2013, Section 4.9].
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Định lý Abel-Ruffini
 source: content/A5-galois-theory/09-quintic/02-quin-abel-ruffini.md
-source_hash: "594cd29b"
+source_hash: "8a47256b"
 translator: agent
 reviewed_by: ""
 ---
 
 Nhóm của đa thức tổng quát là $S_n$, và A3 đã chứng minh rằng $S_n$ giải được đúng khi $n \leq 4$. Tiêu chuẩn Galois nối hai sự kiện này lại.
 
-::: theorem thm:quin-abel-ruffini (Định lý Abel-Ruffini)
+::: theorem thm:quin-abel-ruffini (Định lý Abel-Ruffini) {lean="none: Mathlib không tính nhóm Galois của đa thức tổng quát trên trường các hàm đối xứng, và phép tính này được để lại cho một lượt sau"}
 Cho $K$ là một trường có đặc số 0 và $n \geq 5$. Khi đó đa thức tổng quát bậc $n$ trên $K$ không giải được bằng căn thức trên $K(s_1, \dots, s_n)$.
 :::
 

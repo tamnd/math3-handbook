@@ -1,7 +1,7 @@
 ---
 title: Trường phân rã của x⁴ − 2
 source: content/A5-galois-theory/06-galois-fundamental-theorem/06-ftgt-x4-minus-2.md
-source_hash: "a2aed941"
+source_hash: "e08005ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Chẳng hạn, $\sigma\tau(\delta) = \sigma(\delta) = i\delta$ và $\sigma\tau(i
 
 ## Mười trường
 
-::: proposition prop:ftgt-d4 (Các trường của Q(∜2, i))
+::: proposition prop:ftgt-d4 (Các trường của Q(∜2, i)) {lean="none: phát biểu liệt kê các trường trung gian của một mở rộng cụ thể của Q, một phép tính mà Mathlib không thực hiện"}
 Nhóm $D_4 = \langle\sigma, \tau\rangle$ có mười nhóm con, và $L = \mathbb{Q}(\delta, i)$ có mười trường trung gian. Chúng tương ứng với nhau như sau.
 
 | cấp | nhóm con $H$ | trường $L^H$ | bậc trên $\mathbb{Q}$ | chuẩn tắc |

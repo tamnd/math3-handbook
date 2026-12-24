@@ -87,7 +87,7 @@ since $g^{-1}ng \in N$. So the map $f(g) = ng$ has a bounded distance from the i
 ::: solution exr:gend-no-group
 Take the line $\mathbb{Z}$, and for each $n \neq 0$ attach a path with $|n|$ edges at the vertex $n$. Outside the finite set of all points that belong to $-n, \dots, n$ and their paths there are two components. So the graph has two ends.
 
-The vertex $n \neq 0$ of the line has the valence $3$. The free end of its path has the valence $1$, and all other vertices have the valence $2$. An automorphism keeps valences and distances. So for a vertex of valence $1$ it keeps the distance to the nearest vertex of valence $3$. For the end of the path at $n$ this distance is $|n|$. So the ends of the paths at $1, 2, 3, \dots$ lie in different orbits of each group that acts.
+The vertex $n \neq 0$ of the line has the valence $3$. The free end point of its path has the valence $1$, and all other vertices have the valence $2$. An automorphism keeps valences and distances. So for a vertex of valence $1$ it keeps the distance to the nearest vertex of valence $3$. For the end point of the path at $n$ this distance is $|n|$. So the end points of the paths at $1, 2, 3, \dots$ lie in different orbits of each group that acts.
 :::
 
 ::: solution exr:gend-torsion

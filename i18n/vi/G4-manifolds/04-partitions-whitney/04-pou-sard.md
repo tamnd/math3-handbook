@@ -1,7 +1,7 @@
 ---
 title: Độ đo không và định lý Sard
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "9a9385ed"
+source_hash: "2c827ac7"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Mỗi mảnh là ảnh của một tập có độ đo không qua một ánh x�
 
 ## Ảnh của một đa tạp có số chiều nhỏ hơn
 
-::: proposition prop:pou-mini-sard (Ảnh của đa tạp có số chiều nhỏ hơn)
+::: proposition prop:pou-mini-sard (Ảnh của đa tạp có số chiều nhỏ hơn) {lean="none: thư viện này có các tập có độ đo không, nhưng không có kết quả này"}
 Cho $M$ là một đa tạp trơn $m$ chiều và $N$ là một đa tạp trơn $n$ chiều với $m < n$, và cho $F \colon M \to N$ là ánh xạ trơn. Khi đó $F(M)$ có độ đo không trong $N$.
 :::
 
@@ -70,7 +70,7 @@ Cho $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ là tập compact, và gi�
 Cho $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ và $\varepsilon > 0$. Mỗi lát cắt $K_t$ compact, nên nó được phủ bởi hữu hạn khối lập phương mở có tổng thể tích nhỏ hơn $\varepsilon$; gọi $O_t$ là hợp của chúng. Tập compact $K$ không gặp tập đóng $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$, nên nó cách tập này một khoảng dương. Do đó có một khoảng mở $I_t \ni t$ với $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$. Hữu hạn khoảng $I_t$ phủ $[a, b]$, và ta có thể bỏ bớt các khoảng cho đến khi mỗi điểm của $[a, b]$ nằm trong nhiều nhất hai khoảng. Khi đó tổng độ dài của chúng không vượt quá $2(b - a + 2)$ nếu mỗi khoảng có độ dài không quá $1$. Các hộp $I_t \times O_t$ phủ $K$ với tổng thể tích nhỏ hơn $2(b - a + 2)\varepsilon$.
 :::
 
-::: theorem thm:pou-sard (Định lý Sard)
+::: theorem thm:pou-sard (Định lý Sard) {lean="none: Mathlib chỉ có định lý Sard cho các ánh xạ từ một không gian vectơ vào chính nó"}
 Cho $M$ và $N$ là các đa tạp trơn, và cho $F \colon M \to N$ là ánh xạ trơn. Khi đó tập các giá trị tới hạn của $F$ có độ đo không trong $N$.
 :::
 

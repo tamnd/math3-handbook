@@ -1,0 +1,12 @@
+key: smale1961
+type: article
+authors: [Stephen Smale]
+title: Generalized Poincaré's conjecture in dimensions greater than four
+journal: Annals of Mathematics
+volume: 74
+number: 2
+year: 1961
+pages: 391-406
+doi: 10.2307/1970239
+open: false
+note: Orders the critical points of a function by their indices, removes pairs of them, and proves that a closed smooth manifold of dimension at least 5 with the homotopy type of a sphere is homeomorphic to it.

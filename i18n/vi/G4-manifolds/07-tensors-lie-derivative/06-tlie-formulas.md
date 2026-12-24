@@ -1,7 +1,7 @@
 ---
 title: Các công thức cho đạo hàm Lie
 source: content/G4-manifolds/07-tensors-lie-derivative/06-tlie-formulas.md
-source_hash: "4b2470ae"
+source_hash: "38a8dab9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Quy tắc tích
 
-::: proposition prop:tlie-product-rule (Quy tắc tích)
+::: proposition prop:tlie-product-rule (Quy tắc tích) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Cho $X$ là một trường vectơ trơn trên $M$, $f$ là một hàm trơn, và $A$, $B$ là các trường tensor hiệp biến trơn, với $A$ có cấp $k$.
 
 1. $\mathcal{L}_X(fA) = (Xf) \, A + f \, \mathcal{L}_X A$.
@@ -33,7 +33,7 @@ Vế trái có đạo hàm $X_p(A(Y_1, \dots, Y_k))$ tại $t = 0$. Vế phải 
 $$ (\mathcal{L}_X A)(Y_1, \dots, Y_k) = X\big( A(Y_1, \dots, Y_k) \big) - \sum_{i=1}^k A(Y_1, \dots, [X, Y_i], \dots, Y_k) . $$
 Mỗi vectơ tại $p$ là giá trị của một trường vectơ trơn, nhờ một hàm bướu như trong @sec:tlie-tensor-bundles. Vậy công thức này xác định $(\mathcal{L}_X A)_p$, và nhiều sách lấy nó làm định nghĩa. Với một trường đối vectơ, công thức có dạng $(\mathcal{L}_X \omega)(Y) = X(\omega(Y)) - \omega([X, Y])$.
 
-::: proposition prop:tlie-lie-d (Đạo hàm Lie giao hoán với d)
+::: proposition prop:tlie-lie-d (Đạo hàm Lie giao hoán với d) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Với một hàm trơn $f$ và một trường vectơ trơn $X$, ta có $\mathcal{L}_X(df) = d(\mathcal{L}_X f) = d(Xf)$. Nói riêng, trong một bản đồ, $\mathcal{L}_X(dx^i) = dX^i$.
 :::
 
@@ -157,7 +157,7 @@ Gói `examples/G4/flow` của Chương 5 cung cấp dòng. Các phép thử ki�
 
 Đạo hàm Lie là đạo hàm của $\theta_t^*A$ tại $t = 0$. Luật nhóm của dòng cho đạo hàm tại mọi thời điểm.
 
-::: lemma lem:tlie-flow-derivative (Đạo hàm dọc theo dòng)
+::: lemma lem:tlie-flow-derivative (Đạo hàm dọc theo dòng) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Cho $A$ là một trường tensor hiệp biến trơn và $X$ là một trường vectơ trơn với dòng $\theta \colon \mathcal{D} \to M$. Với $(t, p) \in \mathcal{D}$,
 $$ \frac{d}{dt} (\theta_t^* A)_p = \big( \theta_t^* (\mathcal{L}_X A) \big)_p . $$ {#eq:tlie-flow-derivative}
 :::
@@ -170,7 +170,7 @@ $$ (\theta_{t + s}^* A)_p(v_1, \dots, v_k) = (\theta_s^* A)_q\big( d(\theta_t)_p
 
 Một trường tensor $A$ là bất biến dưới dòng của $X$ khi $\theta_t^* A = A$ trên miền xác định của $\theta_t$, với mọi $t$.
 
-::: theorem thm:tlie-invariance (Các trường tensor bất biến)
+::: theorem thm:tlie-invariance (Các trường tensor bất biến) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Cho $X$ là một trường vectơ trơn và $A$ là một trường tensor hiệp biến trơn trên $M$. Khi đó $A$ bất biến dưới dòng của $X$ khi và chỉ khi $\mathcal{L}_X A = 0$.
 :::
 

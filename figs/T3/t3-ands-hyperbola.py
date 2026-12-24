@@ -10,7 +10,7 @@ first = sum(X // a for a in range(1, Y + 1))
 second = sum(X // b for b in range(1, Z + 1))
 D = sum(tau(n) for n in range(1, X + 1))
 assert Y * Z == X and first + second - Y * Z == D == 111
-ALT = ("Lattice points (a, b) with positive coordinates under the curve ab = 30, for a and b up to 30. A light vertical "
+ALT = ("Lattice points (a, b) with positive coordinates on and under the curve ab = 30, for a and b up to 30. A light vertical "
        "strip covers the points with a at most 5, and a light horizontal strip the points with b at most 6. The "
        "rectangle where they cross is darker, and its corner (5, 6) lies on the curve. Every point is in a strip.")
 

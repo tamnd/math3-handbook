@@ -1751,7 +1751,7 @@ volumes:
     shelf: T
     level: graduate
     budget: 350
-    prerequisites: [T2]
+    prerequisites: [T2, N6]
     msc: ["11J"]
     status: planned
   - code: T9

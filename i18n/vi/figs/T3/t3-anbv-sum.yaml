@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anbv-sum.py in Vietnamese.
+alt:
+  t3-anbv-sum: "Ba đường cong đi lên với Q đến 1000. Đường cong chấm chấm, với x = 10^4, dốc nhất và ra khỏi hình ở độ cao 0.6, gần Q = 115. Đường cong nét đứt, với 10^5, ra khỏi hình ở gần Q = 472. Đường cong nét liền, với 10^6, kết thúc ở 0.35. Một đường thẳng mảnh nằm ngang ở độ cao 0.1 cắt ba đường cong này lần lượt tại Q = 10, 54 và 198."

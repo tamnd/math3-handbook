@@ -116,7 +116,7 @@ Part V, Chapters 11 and 12, has the uses and the milestone. Chapter 11 estimates
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:p8-chapter-graph checks this section by section.
 
 - The milestone: Sections 1.1 to 1.4 and 1.8, 3.1 to 3.3, 6.2, 8.1 to 8.4 and 8.7. Then read Sections 10.1 to 10.3 and 10.8, and 12.1 to 12.5.
-- The path to C12 Mathematics of Machine Learning: Chapter 1, and Sections 2.1 to 2.4, 3.1 to 3.4, 5.1 to 5.6 and 6.1 to 6.3. Then read Chapter 9 and Sections 10.1 to 10.7.
+- The path to C12 Mathematics of Machine Learning: Chapter 1, and Sections 2.1 to 2.4, 3.1 to 3.4, 5.1 to 5.6 and 6.1 to 6.3. Then read Section 8.1, Chapter 9 and Sections 10.1 to 10.7.
 - The path to P9 Random Matrices: Chapters 1 to 3, Sections 5.1 to 5.6, Chapters 6 and 7, and Sections 8.1 to 8.6.
 - The path to P15 High-Dimensional Statistics: Chapters 1 to 3, Sections 5.1 to 5.6, Chapters 6 to 8, and Chapter 11.
 - The path to C26 Randomized Numerical Linear Algebra: Chapters 1 and 2, Sections 3.1 to 3.7, and Chapters 6 and 7.
