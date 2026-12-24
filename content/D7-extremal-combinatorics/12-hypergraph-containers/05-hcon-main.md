@@ -46,7 +46,7 @@ $$ m_2(H) = \max \Big\{ \frac{e(F) - 1}{v(F) - 2} : F \text{ is a subgraph of } 
 *The 6-cycle.* It gives $\frac{6-1}{6-2} = \frac54$. A smaller subgraph with $v$ vertices has at most $v - 1$ edges and gives at most $\frac{v-2}{v-2} = 1$. So $m_2(C_6) = \frac54$.
 :::
 
-@fig:hcon-two-density shows these graphs and a fifth one. In it the maximum comes from a proper subgraph.
+@fig:hcon-two-density shows these graphs and one more, the fourth. In it the maximum comes from a proper subgraph.
 
 ::: figure fig:hcon-two-density {fig=d7-hcon-two-density width=1}
 Five graphs with their 2-densities. The thick edges form a subgraph that attains the maximum in @eq:hcon-two-density. In the fourth graph this is only the triangle. The last line gives the power $n^{-1/m_2(H)}$, which is the density of the fingerprints in @thm:hcon-containers.
