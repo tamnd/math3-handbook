@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anch-polya-vinogradov.py in Vietnamese.
+alt:
+  t3-anch-polya-vinogradov: "Hai hình con có cùng một đường cong lởm chởm với x từ 0 đến 1009. Bên trái, với độ cao từ -40 đến 40: đường cong đi lại giữa -18 và 18, bên trong hai đường thẳng nét đứt tại 31.8 và -31.8. Bên phải, với độ cao từ -240 đến 240: đường cong là một dải mảnh sát trục hoành, nằm sâu bên trong hai đường thẳng chấm chấm tại 219.7 và -219.7."

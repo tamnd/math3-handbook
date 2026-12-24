@@ -1,0 +1,12 @@
+key: lieb1976
+type: article
+authors: [Elliott H. Lieb]
+title: Bounds on the eigenvalues of the Laplace and Schroedinger operators
+journal: Bulletin of the American Mathematical Society
+volume: 82
+number: 5
+year: 1976
+pages: 751-753
+doi: 10.1090/S0002-9904-1976-14149-3
+open: true
+note: Announces the bound of the number of negative eigenvalues of -Δ + V by a constant times the integral of |V|^{n/2}, with a proof by the Birman-Schwinger principle and path integrals, and a lower bound for the Dirichlet eigenvalues of a domain.

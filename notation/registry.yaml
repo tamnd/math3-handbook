@@ -392,6 +392,8 @@ symbols:
     local:
       - scope: T3/12-riemann-hypothesis
         meaning: 'the number of zeros with a height up to T, as N(T), and of those with a real part at least sigma, as N(\sigma, T)'
+      - scope: N12/11-trace-ideals-weyl-law
+        meaning: the eigenvalue counting function N(lambda, -Laplace_U) of Chapter 9, as N(lambda)
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -3364,6 +3366,8 @@ symbols:
         meaning: 'the conjugation of a complex semisimple Lie algebra over its compact real form'
       - scope: P8/07-matrix-concentration
         meaning: 'the square root of the norm of the sum of the mean squares of random matrices'
+      - scope: F9
+        meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta > \omega'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3585,6 +3589,8 @@ symbols:
     local:
       - scope: P8/08-gaussian-comparison
         meaning: 'the canonical metric of a Gaussian process X, the L^2 norm of X_s - X_t'
+      - scope: N12/11-trace-ideals-weyl-law
+        meaning: the distance d(x) from a point x of U to the complement of U
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -3845,6 +3851,8 @@ symbols:
         meaning: 'the shape v_2/v_1 of a positively oriented basis of the plane, a point of the upper half-plane, as tau(g)'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the vector by which an isometry g translates the flat factor of a product Y x E^n'
+      - scope: G9/09-h-cobordism-theorem
+        meaning: 'the torsion of an h-cobordism W on V, an element of the Whitehead group, as \tau(W, V)'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -10377,6 +10385,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: N12/11-trace-ideals-weyl-law
+        meaning: the function |V|^{1/2} for a potential V <= 0
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
         scope: P3/08-large-deviations
       - meaning: the mean time in the system
@@ -14362,6 +14372,11 @@ symbols:
   - latex: 'Y_{\ell m}'
     meaning: an orthonormal basis of the spherical harmonics of degree l, -l <= m <= l
     volume: N12
+  # N12 Spectral Theory, Chapter 11
+  - latex: '\mathcal{S}_p'
+    meaning: the Schatten class of the compact operators with p-summable singular values, with its norm
+    concept: schatten-class
+    volume: N12
   # N16 Ergodic Theory, Chapter 1
   - latex: 'R_\alpha'
     meaning: the rotation of the circle by alpha, or the translation of the torus by the vector alpha
@@ -15254,6 +15269,9 @@ symbols:
   - latex: '\mathbf{V}'
     meaning: the class of all sets
     volume: F9
+    local:
+      - scope: F9/02-constructible-universe
+        meaning: 'in \mathbf{V} = \mathbf{L}, the axiom of constructibility: each set is constructible'
   - latex: '\mathbf{Ord}'
     meaning: the class of all ordinals
     volume: F9
@@ -15288,3 +15306,43 @@ symbols:
   - latex: '\mathcal{F}_S'
     meaning: 'the link of the set S in the family F: the sets A minus S for the members A that contain S'
     volume: D7
+  # F9 Forcing, Chapter 2
+  - latex: '\operatorname{Def}(.)'
+    meaning: the set of the subsets of a set A that are definable over (A, \in) with parameters, as \operatorname{Def}(A)
+    concept: definable-power-set
+    volume: F9
+  - latex: 'L_\alpha'
+    meaning: a stage of the constructible hierarchy, with L_{\alpha+1} = \operatorname{Def}(L_\alpha) and unions at limits
+    concept: constructible-universe
+    volume: F9
+    local:
+      - scope: A9/06-root-space-decomposition
+        meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
+  - latex: '\mathbf{L}'
+    meaning: the constructible universe, the class of all constructible sets
+    concept: constructible-universe
+    volume: F9
+  - latex: '\mathrm{Tr}'
+    meaning: the set of the Gödel numbers of the true sentences of arithmetic
+    volume: F9
+  - latex: '\mathbf{L}[.]'
+    meaning: the smallest inner model N with A \cap N \in N, built with a set A as a predicate, as \mathbf{L}[A]
+    concept: relative-constructibility
+    volume: F9
+  - latex: '\mathbf{L}(.)'
+    meaning: the smallest inner model that contains a set A as an element, as \mathbf{L}(A) or \mathbf{L}(\mathbb{R})
+    concept: relative-constructibility
+    volume: F9
+  - latex: '\mathrm{OD}'
+    meaning: the class of the ordinal definable sets
+    concept: ordinal-definable-set
+    volume: F9
+  - latex: '\mathbf{HOD}'
+    meaning: the class of the hereditarily ordinal definable sets
+    concept: hereditarily-ordinal-definable-set
+    volume: F9
+  # G9 Differential Topology, Chapter 9
+  - latex: '\operatorname{Wh}(.)'
+    meaning: 'the Whitehead group of a group \pi, the invertible matrices over the group ring \mathbb{Z}[\pi] up to elementary changes and the units \pm g, as \operatorname{Wh}(\pi)'
+    concept: h-cobordism
+    volume: G9

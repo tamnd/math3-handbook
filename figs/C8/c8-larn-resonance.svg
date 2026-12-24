@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.24pt" height="181.85pt" viewBox="0 0 368.24 181.85">
 <!-- figure c8-larn-resonance from figs/C8/c8-larn-resonance.py, function resonance; fig:larn-resonance -->
-<metadata id="m3-figure">{"name": "c8-larn-resonance", "source": "figs/C8/c8-larn-resonance.py", "function": "resonance", "labels": ["fig:larn-resonance"], "sha256": "f8fee82471cfa56066195f7f2d48f1faccef07e42bc5000759db2ff943c94a21", "alt": "Left: the plane of the actions I1 and I2 with a rectangle, crossed by about a dozen lines that would meet at a point beyond the upper right corner; a few of them are thick. Right: the plane of the frequencies with the image rectangle, crossed by the images, which are parts of lines through the origin."}</metadata>
+<metadata id="m3-figure">{"name": "c8-larn-resonance", "source": "figs/C8/c8-larn-resonance.py", "function": "resonance", "labels": ["fig:larn-resonance"], "sha256": "ebd0e56153cb89b72384bde09f0cb33a44dfc9b0b7c9fe19f3e66ecfff8f977a", "alt": "Left: the plane of the actions I1 and I2 with a rectangle, crossed by sixteen lines that would meet at a point beyond the upper right corner; a few of them are thick. Right: the plane of the frequencies with the image rectangle, crossed by the images, which are parts of lines through the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ansg-four-factors.py in Vietnamese.
+alt:
+  t3-ansg-four-factors: "Các cột đứng tại các số n đến 200, mỗi cột có một vòng tròn ở đỉnh. Phần lớn các số có giá trị 0. Các số chính phương 1, 4, 9, 16 có giá trị 1, số 25 có giá trị 2, và chín số nguyên tố chia cho 12 dư 1 có giá trị 4. Vòng tròn cao nhất nằm tại 169, với giá trị 10. Không có gì nằm dưới trục hoành."

@@ -1,0 +1,5 @@
+# The labels of figs/N12/n12-trid-birman-schwinger.py in Vietnamese.
+'(a)~eigenvalues of $K_E$ against $E$': '(a)~các trị riêng của $K_E$ theo $E$'
+'(b)~against $\log_{10} E$': '(b)~theo $\log_{10} E$'
+alt:
+  n12-trid-birman-schwinger: "Hai phần. Bên trái: ba đường cong giảm theo E từ 0 đến 12, gồm trị riêng lớn nhất với l = 0 (nét đậm, từ khoảng 4.3), trị riêng thứ hai với l = 0 (nét mảnh, từ khoảng 0.5) và trị riêng lớn nhất với l = 1 (nét đứt, từ khoảng 1.2), cùng một đường thẳng nằm ngang ở mức 1. Đường cong thứ nhất cắt đường thẳng này gần E = 6.3, đường nét đứt cắt nó gần E = 1.1. Bên phải: cùng các đường cong ấy theo log10 E từ -3 đến 1.08."

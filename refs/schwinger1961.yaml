@@ -1,0 +1,12 @@
+key: schwinger1961
+type: article
+authors: [Julian Schwinger]
+title: On the bound states of a given potential
+journal: Proceedings of the National Academy of Sciences
+volume: 47
+number: 1
+year: 1961
+pages: 122-129
+doi: 10.1073/pnas.47.1.122
+open: true
+note: Turns the Schrödinger equation for a bound state into an integral equation with a symmetric kernel and bounds the number of bound states by the square integral of the kernel.

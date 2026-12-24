@@ -22,7 +22,7 @@ assert abs(UP - 22.615) < 6e-4 and abs(DOWN - 8.924) < 6e-4
 T = np.linspace(A, B, 500)
 Z = hardy(T)
 ALT = ("The graph of Z(t) for t from 100 to 120 crosses the horizontal axis at every zero. The hills above the axis have a light colour, "
-       "the valleys below have a grey tint. The hills are higher and wider than the valleys.")
+       "the valleys below have a grey tint. On the whole, the hills are higher and wider than the valleys.")
 
 
 @figure("t3-anrh-hardy", size=(FULL, 2.6), aspect="auto", alt=ALT)

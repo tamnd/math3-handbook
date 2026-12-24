@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.59pt" height="126.07pt" viewBox="0 0 376.59 126.07">
 <!-- figure n7-fred-chains from figs/N7/n7-fred-chains.py, function chains; fig:fred-chains -->
-<metadata id="m3-figure">{"name": "n7-fred-chains", "source": "figs/N7/n7-fred-chains.py", "function": "chains", "labels": ["fig:fred-chains"], "sha256": "4e9c4e4e3f43504ab17838a102e9a38794c0ac2e949efa90ef50dcdf868fe13d", "alt": "Two step plots over k = 0 to 6. Left: the dimension of the kernel N_k of the k-th power of I - T, with the values 0, 1, 2, 3 and then 3 for all larger k. Right: the codimension of the range R_k, with the same values. Both stop growing at k = 3."}</metadata>
+<metadata id="m3-figure">{"name": "n7-fred-chains", "source": "figs/N7/n7-fred-chains.py", "function": "chains", "labels": ["fig:fred-chains"], "sha256": "85267c0500a45a90013feed7cb58efc5433b011843d949d445dc270fc43627bf", "alt": "Two plots over k = 0 to 6, with dots joined by straight lines. Left: the dimension of the kernel N_k of the k-th power of I - T, with the values 0, 1, 2, 3 and then 3 for all larger k. Right: the codimension of the range R_k, with the same values. Both stop growing at k = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

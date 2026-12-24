@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anex-divisor-error.py in Vietnamese.
+alt:
+  t3-anex-divisor-error: "Một đồ thị với x từ 0 đến 100000, gồm một dải lởm chởm dày đặc quanh trục hoành. Hai đường cong nét liền ở cộng và trừ căn bậc bốn của x đạt đến 17.8, và dải này vượt xa hai đường cong đó. Dải này lấp đầy khoảng giữa hai đường cong nét đứt ở cộng và trừ căn bậc ba của x, vốn đạt đến 46.4. Nhiều đỉnh nhọn mảnh còn vượt quá cả hai đường cong nét đứt. Các đỉnh cao nhất, gần 85, nằm ở bên phải."

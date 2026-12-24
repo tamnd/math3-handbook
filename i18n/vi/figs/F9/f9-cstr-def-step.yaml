@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-cstr-def-step.py in Vietnamese.
+'$x \in y,\ \text{with } y = 2$': '$x \in y,\ \text{với } y = 2$'
+alt:
+  f9-cstr-def-step: "Bên trái, một khung A với bốn chấm 0, 1, {1} và 2. Một vòng bao quanh 0 và 1, và chấm 2 được khoanh tròn vì là tham số y. Một mũi tên với công thức x thuộc y dẫn sang phải, đến một khung Def(A) với 16 chấm trong bốn hàng. Một trong các chấm này được khoanh tròn và có nhãn {0, 1}."
