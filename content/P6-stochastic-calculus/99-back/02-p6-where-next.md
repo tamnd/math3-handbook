@@ -22,7 +22,7 @@ Schramm (2000) found that a random curve in the plane whose law is conformally i
 
 ## The planned volume C36 Mathematics of Evolution
 
-In a population of N genes of two types, the Wright-Fisher model draws each generation from the last at random. Speed up time by N and the fraction of one type tends to the diffusion $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, an approximation that Fisher and Wright used and that Feller made precise in 1951. This is a limit of the kind that the martingale problem of Chapter 6 proves, and the coefficient $\sqrt{x(1 - x)}$ is Hölder with exponent $\frac12$, so Section 5.8 gives pathwise uniqueness. A type with a small advantage $s$ adds the drift $sX_t(1 - X_t)$, and the probability that it takes over the whole population from the fraction $x$ is $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, the formula of Kimura (1962). It solves $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ with $u(0) = 0$ and $u(1) = 1$, an exit problem of the kind of Section 12.6. The planned volume C36 Mathematics of Evolution starts from these diffusions and goes on to the genealogies of the genes, the coalescent of Kingman, and evolution in space. It needs the planned volume C23 Mathematical Biology as well.
+In a population of N genes of two types, the Wright-Fisher model draws each generation from the last at random. Speed up time by N and the fraction of one type tends to the diffusion $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, an approximation that Fisher and Wright used and that Feller made precise in 1951. This is a limit of the kind that the martingale problem of Chapter 6 proves, and the coefficient $\sqrt{x(1 - x)}$ is Hölder with exponent $\frac12$, so Section 5.8 gives pathwise uniqueness. A type with a small advantage $s/N$ per generation adds the drift $sX_t(1 - X_t)$, and the probability that it takes over the whole population from the fraction $x$ is $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, the formula of Kimura (1962). It solves $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ with $u(0) = 0$ and $u(1) = 1$, an exit problem of the kind of Section 12.6. The planned volume C36 Mathematics of Evolution starts from these diffusions and goes on to the genealogies of the genes, the coalescent of Kingman, and evolution in space. It needs the planned volume C23 Mathematical Biology as well.
 
 ## The planned volume C24 Control Theory
 
@@ -34,7 +34,7 @@ Section 12.7 states the theorem of Hille and Yosida (1948) and uses it for the s
 
 ## P8 High-Dimensional Probability
 
-Section 8.4 writes each square integrable functional of a Brownian path as a sum of multiple integrals. P8 High-Dimensional Probability proves the concentration of Gaussian measure, the logarithmic Sobolev inequality of Gross, and bounds on the tails of quadratic forms, which are chaos of order two. Its Gaussian processes indexed by sets answer the question of how large the maximum of a process can be. P8 does not need this book.
+Section 8.4 writes each square-integrable functional of a Brownian path as a sum of multiple integrals. P8 High-Dimensional Probability proves the concentration of Gaussian measure, the logarithmic Sobolev inequality of Gross, and bounds on the tails of quadratic forms, which are chaos of order two. Its Gaussian processes indexed by a general set answer the question of how large the maximum of a process can be. P8 does not need this book.
 
 ## N9 Partial Differential Equations
 
@@ -44,9 +44,9 @@ The formula of Feynman and Kac in Chapter 12 solves the heat equation with a pot
 
 Six books cover much of the ground of this one, each with its own order and taste.
 
-- I. Karatzas and S. E. Shreve, *Brownian Motion and Stochastic Calculus*, is close to our Chapters 1 to 9, with full proofs and many exercises, and it has a long chapter on local time.
+- I. Karatzas and S. E. Shreve, *Brownian Motion and Stochastic Calculus*, covers our Chapters 1 to 7 and 9, the representation theorem of Chapter 8, the formula of Feynman and Kac and the prices of options, with full proofs and many exercises, and it has a long chapter on local time.
 - D. Revuz and M. Yor, *Continuous Martingales and Brownian Motion*, goes further into local time, the theorems of Ray and Knight and excursions, and treats Bessel processes in detail.
-- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, is a short and careful course that covers our Chapters 1 to 7, 9 and 12.
+- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, is a short and careful course that covers our Chapters 1 to 5, 7 and 9, the representation theorem of Chapter 8 and the generators of Chapter 12.
 - B. Øksendal, *Stochastic Differential Equations*, starts from the applications and goes fast to filtering, optimal stopping and control.
 - W. H. Fleming and H. M. Soner, *Controlled Markov Processes and Viscosity Solutions*, continues Chapter 10, with proofs of the principle of dynamic programming and of the comparison principle that this book states.
 - D. Nualart, *The Malliavin Calculus and Related Topics*, continues Chapter 8 with the derivative on Wiener space and its use for the densities of diffusions.

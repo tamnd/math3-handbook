@@ -5010,4 +5010,4 @@ Terms that the plan homes, by chapter:
 | 12 | exit time; Feller semigroup; transition density | thời điểm thoát; nửa nhóm Feller; mật độ chuyển tiếp |
 | 12 | Langevin diffusion; time reversal of a diffusion; score-based diffusion model | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán; mô hình khuếch tán dựa trên hàm điểm |
 
-Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng.
+Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng; C36 Toán học của tiến hóa; C23 Toán sinh học.

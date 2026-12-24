@@ -8,12 +8,12 @@ The reason is in P3 and P4. The sum of the squared increments of a Brownian path
 $$ f(B_t) = f(B_0) + \int_0^t f'(B_s)\, dB_s + \frac12 \int_0^t f''(B_s)\, ds . $$
 The last term is new. With this formula you will solve equations that have noise in them, change the probability so that a drift disappears, price an option, and control a process.
 
-The milestone of the book is the formula of Feynman and Kac. Let $X$ be the solution of a stochastic differential equation, with generator $\mathcal{L}$, let $V$ be a continuous function bounded below, and let $f$ be continuous with polynomial growth. Then a solution $u$ in $C^{1,2}$ of polynomial growth of the equation $\partial_t u = \mathcal{L}u - Vu$ with $u(0, x) = f(x)$ is
+The milestone of the book is the formula of Feynman and Kac. Let $X$ be the solution of a stochastic differential equation with Lipschitz coefficients, with generator $\mathcal{L}$, let $V$ be a continuous function bounded below, and let $f$ be continuous with polynomial growth. Then every solution $u$ in $C^{1,2}$ of polynomial growth of the equation $\partial_t u = \mathcal{L}u - Vu$ with $u(0, x) = f(x)$ is given by
 $$ u(t, x) = \mathbb{E}_x\left[ \exp\left( -\int_0^t V(X_s)\, ds \right) f(X_t) \right] . $$
 A partial differential equation is solved by a mean over paths, and a mean over paths is computed by a partial differential equation. Kac used it to find the law of the time that a Brownian path spends above 0: the fraction of $[0, 1]$ that it spends there is at most $0.1$ with probability $0.2048$. The way to the milestone is shown in @fig:p6-chapter-graph.
 
 ::: figure fig:p6-chapter-graph {fig=p6-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1, 2, 3, 5 and 12 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses. For example, the proof of the milestone needs two sections of Chapter 5 and nothing from Chapter 4. Only the arrows that no other path of arrows gives are drawn.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1, 2, 3, 5 and 12 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses. For example, the proof of the milestone needs two sections of Chapter 5 and nothing from Chapters 4 and 6. Only the arrows that no other path of arrows gives are drawn.
 :::
 
 ## Why read it
@@ -25,7 +25,7 @@ The same calculus connects probability with partial differential equations. A me
 When you finish the book, you can:
 
 - compute the quadratic variation and the covariation of continuous semimartingales, and say when a local martingale is a martingale;
-- build the Itô integral of a progressive process against a continuous semimartingale, and compute its mean and variance by the isometry;
+- build the Itô integral of a progressive process against a continuous semimartingale, and, when the integrator is a Brownian motion, compute its mean and variance by the isometry;
 - apply Itô's formula in several variables, and solve the equations of geometric Brownian motion, the Ornstein-Uhlenbeck process and the Bessel processes;
 - recognize a Brownian motion by Lévy's characterization, write a continuous local martingale as a Brownian motion run with a new clock, and bound its maximum by the inequalities of Burkholder, Davis and Gundy;
 - prove that a stochastic differential equation with Lipschitz coefficients has one strong solution, and simulate it by the scheme of Euler and Maruyama with an error of order $\frac12$;
@@ -75,9 +75,9 @@ Chapters 5, 7, 10, 11 and 12 end with a section whose title starts with "Link". 
 
 Proofs are the main content of this book, and many of them have the same shape. A process is written as a martingale plus a process of finite variation. The martingale part has mean zero, or is controlled by its bracket, and the other part is computed. Itô's formula is the tool that finds the two parts. Before you read a long proof, ask which process is the martingale, and why it is a martingale and not only a local martingale.
 
-That last question comes back in every chapter. A local martingale has mean zero along a localizing sequence of stopping times. To pass to the limit, the proof needs a bound: a bounded process, a bound on the bracket, or uniform integrability. A step that says "take means" without such a bound is often wrong, and Section 7.4 shows a positive local martingale whose mean falls.
+That last question comes back in every chapter. A local martingale that starts at 0 has mean zero along a localizing sequence of stopping times. To pass to the limit, the proof needs a bound: a bounded process, a bound on the bracket, or uniform integrability. A step that says "take means" without such a bound is often wrong, and Section 7.4 shows a positive local martingale whose mean falls.
 
-Check each formula on a small case. Take $f(x) = x^2$ in Itô's formula, or a constant drift in Girsanov's theorem, or a constant potential in the formula of Feynman and Kac. Then compare with what P3 and P4 give. Run the programs in `examples/P6`: a formula that disagrees with a simulation by more than three standard errors has a mistake in it.
+Check each formula on a small case. Take $f(x) = x^2$ in Itô's formula, or a constant drift in Girsanov's theorem, or a constant potential in the formula of Feynman and Kac. Then compare with what P3 and P4 give. Run the programs in `examples/P6`: a formula that disagrees with a simulation by more than three standard errors probably has a mistake in it.
 
 Five processes come back in many chapters. Test each new theorem on them.
 
@@ -109,7 +109,7 @@ Part IV, Chapters 10 to 12, is on control, finance and the milestone. Chapter 10
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:p6-chapter-graph checks this section by section. Some sections also state a result from outside the path, or name one to compare. The statement is enough there.
+You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:p6-chapter-graph checks this section by section. Some sections also state a result from outside the path, or name one to compare. The statement is enough there. The page Where to go next also names sections beyond these paths, and planned volumes with no path here, such as C36; read those sections after the path.
 
 - The milestone: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.4, 5.2, 5.3 and 12.2 to 12.4.
 - A course of one semester: Chapters 1, 2 and 3, and Sections 4.1 to 4.5, 5.1 to 5.6, 7.1 to 7.4, 8.1 to 8.3 and 12.1 to 12.4.
