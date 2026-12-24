@@ -70,9 +70,10 @@ LENGTH = cost / 100000 / M
 LIMIT = 4 * math.sin(AL)
 assert abs(LIMIT - 2.294) < 5e-4 and abs(LENGTH - LIMIT) < 0.3, LENGTH
 C, S = math.cos(AL), math.sin(AL)
-ALT = ("In (a) a disc A with a double cone as data. Outside A the set is the double cone, and inside A it consists of the two caps "
-       "to the left and right of two vertical chords. In (b) the same with square pixels: the black pixels outside the disc are the data, "
-       "and the pixels inside are chosen by the minimum cut. The boundary has steps near the two chords.")
+ALT = ("In (a) a disc A with a double cone as data. Outside A the set is the double cone, and inside A it consists "
+       "of the two caps to the left and right of two vertical chords. In (b) the same with square pixels: the light "
+       "pixels are the data, and the darker pixels inside the disc are chosen by the minimum cut. The boundary is "
+       "two straight vertical segments near the two chords.")
 
 
 @figure("n20-fper-cut", size=(FULL * 0.95, 2.4), panels=2, share=True, alt=ALT)

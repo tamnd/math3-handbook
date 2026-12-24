@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A4-rings/11-noetherian-rings/exercises.md
-source_hash: "36e3a8d7"
+source_hash: "da358912"
 translator: agent
 reviewed_by: ""
 ---
@@ -145,7 +145,7 @@ Cho $I = (x^4, y^3, z^2, x^2 y^2, xyz, x^3 z, x^2 y^2 z)$ trong $F[x, y, z]$.
 
 ## Cùng trao đổi
 
-- Điều kiện dây chuyền là một điều kiện hữu hạn không nói gì về kích thước của vành. Trao đổi với một người bạn vì sao $\mathbb{C}[x, y]$, với không đếm được phần tử, thỏa điều kiện này, còn $F[x_1, x_2, \dots]$ trên $\mathbb{F}_2$ thì không.
+- Điều kiện dây chuyền là một điều kiện hữu hạn không nói gì về kích thước của vành. Trao đổi với một người bạn vì sao $\mathbb{C}[x, y]$, với không đếm được phần tử, thỏa điều kiện này, còn $\mathbb{F}_2[x_1, x_2, \dots]$ thì không.
 - Chứng minh của định lý cơ sở không cho biết cách tìm các phần tử sinh. Thảo luận xem một chứng minh rằng một thứ gì đó tồn tại có giá trị gì khi không ai tính được nó.
 - Bổ đề Dickson là một phát biểu về các dãy vectơ, không có vành nào trong đó. Tìm những chỗ khác trong toán học hoặc trong khoa học máy tính mà ở đó một tựa thứ tự tốt cho thấy một quá trình phải dừng.
 - Phân tích nguyên sơ là duy nhất trong $\mathbb{Z}$ và không duy nhất trong $F[x, y]$. Giải thích cho một người bạn phần nào của nó còn đứng vững, và vì sao đa tạp của $(x^2, xy)$ không thấy được iđêan $(x^2, y)$.

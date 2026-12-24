@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dgeo-flag.py in Vietnamese.
+alt:
+  t8-dgeo-flag: "Một dàn với các hàng điểm ở các độ cao -2, 0 và 2. Đĩa đơn vị được tô và chạm các điểm v1 và -v1. Một hình elip cao bao quanh đĩa cũng có chiều rộng 2, và đỉnh của nó cao hơn một chút so với hàng ở độ cao 2, giữa hai điểm dàn. Một đường tròn lớn nét đứt đi qua v2."

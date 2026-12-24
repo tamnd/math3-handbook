@@ -8,7 +8,7 @@ Young put the numbers $1, \dots, n$ into diagrams in his papers on substitutiona
 
 ## Where it goes
 
-Chapter 10 uses the rational matrices of @cor:ytab-rational to show that each $\chi^\lambda$ has the Frobenius-Schur indicator $1$, and so counts the permutations with square $1$ as $\sum_\lambda f^\lambda$. Chapter 11 studies representations over a field whose characteristic $p$ divides $|G|$, among them those of $S_3$ and $S_4$, where the proofs of @sec:ytab-submodule fail as in @exr:ytab-submodule-field. The Kostka numbers and the characters $\chi^\lambda$ return in D6 as the coefficients of Schur functions, and the representations of $\mathrm{GL}_n$ in A15 are indexed by the same diagrams.
+Chapter 10 uses the rational matrices of @cor:ytab-rational to show that each $\chi^\lambda$ has the Frobenius-Schur indicator $1$, and so counts the permutations with square $1$ as $\sum_\lambda f^\lambda$. Chapter 11 studies representations over a field whose characteristic $p$ divides $|G|$, among them those of $S_3$ and $S_4$, where the proofs of @sec:ytab-submodule fail as in @exr:ytab-submodule-field. The Kostka numbers and the characters $\chi^\lambda$ return in D6 as the coefficients of Schur functions, and the representations of $\mathrm{GL}_n$ in A11 are indexed by the same diagrams.
 
 In Mathlib [@mathlib2026], diagrams are `YoungDiagram`, with the conjugate `YoungDiagram.transpose` and the lemma `YoungDiagram.transpose_transpose` of @exr:ytab-lean-transpose. The fillings of @def:ytab-kostka are `SemistandardYoungTableau`. Standard tableaux, Specht modules, the hook length formula and the Murnaghan-Nakayama rule are not yet in Mathlib.
 

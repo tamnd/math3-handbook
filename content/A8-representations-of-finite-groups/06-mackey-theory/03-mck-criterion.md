@@ -43,7 +43,7 @@ Let $H$ be a normal subgroup of $G$, and let $\psi$ be a character of $H$. Then 
 Since $H$ is normal, $sHs^{-1} = H$, and $H_s = H$. If $\psi$ is irreducible, so is ${}^s\psi$, and two irreducible characters are disjoint exactly when they differ (@thm:chor-orthogonality). So condition 2 of @thm:mck-criterion says ${}^s\psi \ne \psi$ for $s \notin H$.
 :::
 
-The set of $s$ with ${}^s\psi = \psi$ is a subgroup that contains $H$, the inertia group of Section 6.4. The proposition says that $\operatorname{Ind}\psi$ is irreducible exactly when this subgroup is $H$. This is the claim of @exr:indr-normal-restriction.
+The set of $s$ with ${}^s\psi = \psi$ is a subgroup that contains $H$, the inertia group of Section 6.4. The proposition says that, for an irreducible $\psi$, $\operatorname{Ind}\psi$ is irreducible exactly when this subgroup is $H$. This is the claim of @exr:indr-normal-restriction.
 
 ## Three examples
 

@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng của GL2 trên một trường hữu hạn"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/06-mck-gl2.md
-source_hash: "09ed1dd0"
+source_hash: "a8169232"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Nhóm $G$ có $q^2 - 1$ đặc trưng bất khả quy sau:
 ::: proof
 Trước hết, một $V$ bất khả quy là cusp đúng khi đặc trưng của nó không nằm trong danh sách 1 đến 3. Không gian $V^U$ gồm các vectơ được $U$ giữ cố định được $B$ biến thành chính nó, vì $U$ chuẩn tắc trong $B$. Nếu $V^U \ne 0$, thì $B$ tác động lên nó thông qua nhóm abel $B/U \cong T$, nên có một đường thẳng trong $V^U$ bất biến dưới $B$. Nhóm $B$ tác động lên đường thẳng đó bởi một đặc trưng $\alpha \otimes \beta$, nên theo luật thuận nghịch $V$ là một thành phần của $W(\alpha, \beta)$, và nó nằm trong danh sách. Ngược lại, nếu $V$ là một thành phần của $W(\alpha, \beta)$, thì $\operatorname{Res}_B V$ chứa $\alpha \otimes \beta$ theo luật thuận nghịch, và đặc trưng này bằng $1$ trên $U$. Vậy $V^U \ne 0$.
 
-Vậy $q(q - 1)/2$ đặc trưng còn thiếu chính là các đặc trưng cusp. Gọi $P$ là nhóm các ma trận $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. Nó biến tập các vectơ $(x, 1)$ thành chính nó bởi $x \mapsto ax + b$, nên $P \cong \operatorname{Aff}(F)$, với $U$ là các phép tịnh tiến. Gọi $\chi$ là một đặc trưng cusp. Theo @prop:mck-affine-group, các đặc trưng bất khả quy của $P$ là $q - 1$ đặc trưng tuyến tính bằng $1$ trên $U$ và $\psi_{q-1}$. Một thành phần tuyến tính của $\operatorname{Res}_P\chi$ sẽ cho một vectơ được $U$ giữ cố định. Vậy $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ với $m \ge 1$, và $\chi(1) \ge q - 1$.
+Vậy $q(q - 1)/2$ đặc trưng còn thiếu chính là các đặc trưng cusp. Gọi $P$ là nhóm các ma trận $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. Nó biến tập các vectơ $(x, 1)$ thành chính nó bởi $x \mapsto ax + b$, nên $P \cong \operatorname{Aff}(F)$, với $U$ là các phép tịnh tiến. Gọi $\chi$ là một đặc trưng cusp. Theo @prop:mck-affine-group, các đặc trưng bất khả quy của $P$ là $q - 1$ đặc trưng tuyến tính bằng $1$ trên $U$ và $\psi_{q-1}$. Nếu một trong $q - 1$ đặc trưng tuyến tính này là một thành phần của $\operatorname{Res}_P\chi$, nó sẽ cho một vectơ khác không được $U$ giữ cố định. Vậy $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ với $m \ge 1$, và $\chi(1) \ge q - 1$.
 
 Bây giờ ta đếm. Theo @cor:chor-sum-squares, các bậc cusp thỏa mãn
 $$ \sum_{\chi \text{ cuspidal}}\chi(1)^2 = |G| - (q - 1)(1 + q^2) - \frac{(q - 1)(q - 2)}{2}(q + 1)^2 = \frac{q(q - 1)}{2}(q - 1)^2. $$
