@@ -32,8 +32,8 @@ Liouville's theorem (@thm:aclo-liouville) gives $\lvert\alpha - \frac pq\rvert >
 
 ::: remark rem:dbak-class-number-one (Nine fields)
 There are exactly nine imaginary quadratic fields with class number one (@thm:qfld-class-number-one, stated). In 1948 Gelfond and Linnik saw that a computable lower bound for a form in three logarithms would leave finitely many fields, so Baker's paper of 1966 gave a solution. Stark's proof of 1967 [@stark1967] uses a different way, and the first proof is Heegner's [@heegner1952]. In 1971 Baker used only two logarithms [@masser2021]. If $\mathbb{Q}(\sqrt{-D})$ has class number one and $D$ is large, then an analytic formula gives
-$$ \Bigl\lvert h\log\frac{5 + \sqrt{21}}2 - \frac{32}{21}\pi\sqrt D\Bigr\rvert < e^{-\pi\sqrt D/100} , $$ {#eq:dbak-class-number}
-where the integer $h$ is the class number of $\mathbb{Q}(\sqrt{-21D})$. As $\pi = -i\log(-1)$, the left side is a linear form in the logarithms of $\frac{5+\sqrt{21}}2$ and $-1$ with algebraic coefficients. It is not $0$, by the theorem of Gelfond and Schneider. A bound of the type @eq:dbak-first-bound is much larger than the right side when $D$ is large. So $D$ is bounded.
+$$ \Bigl\lvert h_D\log\frac{5 + \sqrt{21}}2 - \frac{32}{21}\pi\sqrt D\Bigr\rvert < e^{-\pi\sqrt D/100} , $$ {#eq:dbak-class-number}
+where the integer $h_D$ is the class number of $\mathbb{Q}(\sqrt{-21D})$. As $\pi = -i\log(-1)$, the left side is a linear form in the logarithms of $\frac{5+\sqrt{21}}2$ and $-1$ with algebraic coefficients. It is not $0$, by the theorem of Gelfond and Schneider. A bound of the type @eq:dbak-first-bound is much larger than the right side when $D$ is large. So $D$ is bounded.
 :::
 
 ## Catalan's equation
@@ -46,7 +46,7 @@ There is a computable number $C$ such that all integers $x, y, p, q \geq 2$ with
 
 This is from [@tijdeman1976]. Which linear form is used? It is enough to treat prime numbers $p \neq q$, and the main case is that both are odd. By a theorem of Cassels, $p$ divides $y$ and $q$ divides $x$. The numbers $x - 1$ and $\frac{x^p-1}{x-1}$ have the product $y^q$ and the greatest common divisor $p$, and $p^2$ does not divide the second one. So $x - 1 = p^{q-1}r^q$ with an integer $r$, and in the same way $y + 1 = q^{p-1}s^p$. Now $x^p$ and $y^q$ are almost equal, so $(x - 1)^p$ and $(y + 1)^q$ are near each other. Hence
 $$ \Lambda = p(q - 1)\log p - q(p - 1)\log q + pq\log\frac rs $$ {#eq:dbak-catalan}
-is small. It has three logarithms, the coefficients are less than $pq$, and only the last height is not small. Lower bounds for forms of this type bound $p$ and $q$, and for fixed $p$ and $q$ another theorem of Baker bounds $x$ and $y$. Mihăilescu proved Catalan's claim in full in 2004 with cyclotomic fields [@mihailescu2004].
+is small. It has three logarithms, the coefficients are at most $pq$, and only the last height is not small. Lower bounds for forms of this type bound $p$ and $q$, and for fixed $p$ and $q$ another theorem of Baker bounds $x$ and $y$. Mihăilescu proved Catalan's claim in full in 2004 with cyclotomic fields [@mihailescu2004].
 
 ::: check chk:dbak-uses
 1. Find all $n \leq 100$ for which $n(n + 1)$ has only the prime factors $2$ and $3$.

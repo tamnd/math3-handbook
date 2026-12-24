@@ -224,11 +224,11 @@ Let $F_n = N$. With $\sqrt5F_n = \varphi^n - \psi^n$ we get
 $$ \Gamma = \varphi^n10^{-m}\frac{99}{w\sqrt5} - 1 = 10^{-m}\Bigl(\frac{99\psi^n}{w\sqrt5} - \frac{w'}w\Bigr) . $$
 For $n \geq 8$ we have $\frac{99}{\sqrt5}\varphi^{-8} = 0.942\ldots < 1 \leq w'$, so $\Gamma \neq 0$. The quotient $\frac{w'}w$ is at most $\frac{91}{19}$, so $\lvert\Gamma\rvert < 5 \cdot 10^{-m}$. From $10^m > F_n > (\varphi^n - 1)/\sqrt5$ we get $\lvert\Gamma\rvert < 12\varphi^{-n}$ for $n \geq 20$.
 
-*First bound.* Take $K = \mathbb{Q}(\sqrt5)$, $d = 2$, the numbers $\varphi$, $10$ and $\frac{99}{w\sqrt5}$, and the exponents $n$, $-m$ and $1$, with $B = n$. As in @ex:dbak-fibonacci, $A_1 = \log\varphi$ and $A_2 = 2\log10$. The square of the third number is $\frac{9801}{5w^2}$. Here $9801 = 3^4 \cdot 11^2$, and the largest denominator is $5 \cdot 98^2 = 48020$, which is coprime to $9801$. So $2h \leq \log48020$, and $A_3 = \log48020$ is allowed by the inequality $\lvert\log\alpha\rvert \leq d\,h(\alpha)$ of @exr:dbak-constant-shape. @Thm:dbak-matveev with $n = 3$ gives the constant $C = 2.3165\ldots \cdot 10^{13}$ and
+*First bound.* Take $K = \mathbb{Q}(\sqrt5)$, $d = 2$, the numbers $\varphi$, $10$ and $\frac{99}{w\sqrt5}$, and the exponents $n$, $-m$ and $1$, with $B = n$. As in @ex:dbak-fibonacci, $A_1 = \log\varphi$ and $A_2 = 2\log10$. The square of the third number is $\frac{9801}{5w^2}$. Here $9801 = 3^4 \cdot 11^2$, and the largest denominator is $5 \cdot 98^2 = 48020$, which is coprime to $9801$. So $2h \leq \log48020$, and $A_3 = \log48020$ is allowed by the inequality $\lvert\log\alpha\rvert \leq d\,h(\alpha)$ of @exr:dbak-constant-shape. @Thm:dbak-matveev with $n = 3$ gives the constant $C = 2.3164\ldots \cdot 10^{13}$ and
 $$ n\log\varphi - \log12 < C(1 + \log n) . $$
 For $n = 2 \cdot 10^{15}$ the left side is $9.62 \cdot 10^{14}$ and the right side is $8.39 \cdot 10^{14}$. So $n < 2 \cdot 10^{15}$.
 
-*Reduction.* As $\lvert\Gamma\rvert < 0.005$, the number $\Lambda = \log(1 + \Gamma)$ satisfies $\lvert\Lambda\rvert < 12.01\varphi^{-n}$. After division by $\log10$,
+*Reduction.* As $\lvert\Gamma\rvert < 0.005$, the number $\Lambda = \log(1 + \Gamma)$ satisfies $\lvert\Lambda\rvert < 12.1\varphi^{-n}$. After division by $\log10$,
 $$ \lvert n\tau - m + \nu\rvert < 6\varphi^{-n}, \qquad \tau = \frac{\log\varphi}{\log10}, \quad \nu = \frac{\log(99/(w\sqrt5))}{\log10} . $$
 For each of the $81$ numbers $w$ the function `TwoDigits` of the package uses @lem:dbak-reduction with $M = 2 \cdot 10^{15}$, $A = 6$, $B = \varphi$ and the first convergent with $q > 6M$, and the next one if $\varepsilon \leq 0$. The largest bound is $n \leq 99$.
 
@@ -261,15 +261,15 @@ Now the maximum principle is replaced by the residue theorem. Let $\rho = N^{1 +
 $$ \frac{f(l)}{E(l)} = \frac1{2\pi i}\oint_{\lvert z\rvert = \rho}\frac{f(z)\,dz}{(z - l)E(z)} - \sum_{k=1}^S\frac1{2\pi i}\oint_{\lvert z - k\rvert = 1/2}\frac{f(z)\,dz}{(z - l)E(z)} . $$
 Near $k$ write $f = P_k + R_k$, where $P_k$ is the Taylor polynomial of degree less than $T$ at $k$. Then $R_k/((z - l)E)$ is holomorphic in the disk $\lvert z - k\rvert \leq \frac12$, so only $P_k$ contributes to the small integral. On this circle $\lvert P_k\rvert \leq Tc^T\delta$, $\lvert z - l\rvert \geq \frac12$ and $\lvert E(z)\rvert \geq 2^{-ST}$. So the small integral is at most $Tc^T2^{ST}\delta$. On the large circle $\lvert E(l)/E(z)\rvert \leq (2N^{-1/16})^{ST}$ as in @eq:dbak-ratio, and $\lvert z - l\rvert \geq \frac\rho2$. With $\lvert E(l)\rvert \leq S_{J+1}^{ST}$ we get
 $$ \lvert f(l)\rvert \leq 2\bigl(2N^{-1/16}\bigr)^{ST}\max_{\lvert z\rvert = \rho}\lvert f(z)\rvert + S_{J+1}^{ST}STc^T2^{ST}\delta . $$
-Let $X = N^{3 + J/16}$. As in @sec:dbak-extrapolation, $ST \geq X/2^{J+2}$, $L\rho \leq X$, and estimate 1 gives $\max\lvert f\rvert \leq e^{cX}$. For large $N$ the first term is less than $e^{-X}$. As $ST \leq N^8$ and $S_{J+1} \leq N^6$, the second term is at most $\exp(cN^8\log N)\delta$. So
-$$ \lvert\psi_m(l)\rvert \leq \lvert f(l)\rvert + \delta \leq e^{-X} + \exp(cN^8\log N)\delta . $$
-On the other side $Ll \leq LS_{J+1} \leq XN^{-1/16}$. So a nonzero $\psi_m(l)$ satisfies $\lvert\psi_m(l)\rvert \geq \exp(-cXN^{-1/16})$, by estimate 2. For large $N$ this is more than $2e^{-X}$. Also $\exp(cN^8\log N)\delta \leq \exp(cN^8\log N + cN^{63/8} - N^{17/2})$, and for large $N$ this is less than $e^{-N^8} \leq e^{-X}$. So $\psi_m(l) = 0$.
+Let $X = N^{3 + J/16}$. As in @sec:dbak-extrapolation, $ST \geq X/2^{J+2}$, $L\rho \leq X$, and estimate 1 gives $\max\lvert f\rvert \leq e^{cX}$. In the first term $(2N^{-1/16})^{ST} \leq \exp(-c'X\log N)$ with a constant $c' > 0$. As $ST \leq N^8$ and $S_{J+1} \leq N^6$, the second term is at most $\exp(cN^8\log N)\delta$. So
+$$ \lvert\psi_m(l)\rvert \leq \lvert f(l)\rvert + \delta \leq 2\exp(cX - c'X\log N) + \exp(cN^8\log N)\delta . $$
+On the other side $N^3 + Ll \leq N^3 + LS_{J+1} \leq 2X$. So a nonzero $\psi_m(l)$ satisfies $\lvert\psi_m(l)\rvert \geq \exp(-2cX)$, by estimate 2. For large $N$ the first term is less than half of this, because $\log N$ grows. Also $\exp(cN^8\log N)\delta \leq \exp(cN^8\log N + cN^{63/8} - N^{17/2})$, and for large $N$ this is less than $e^{-N^8}$. As $X \leq N^{127/16}$, this is less than half of $\exp(-2cX)$ for large $N$. So $\psi_m(l) = 0$.
 
 *The end.* After $J_1 = 80$ steps, $\psi_0(l) = 0$ for $1 \leq l \leq S_{80} = N^6$. The numbers $a_\lambda = \alpha_1^{\lambda_1}\alpha_2^{\lambda_2}$ are distinct, because $\alpha_1$ and $\alpha_2$ are multiplicatively independent, and they are not $0$. As $\psi_0(l) = \sum_\lambda p(\lambda)a_\lambda^l$ and $(L + 1)^2 \leq N^6$, @lem:dbak-exponential with constant polynomials gives $p(\lambda) = 0$ for all $\lambda$. This contradicts the choice of the $p(\lambda)$.
 
 *The constant.* Let $N_0$ be a computable number such that all conditions "for large $N$" above hold for $N \geq N_0$. Take $N = \max(N_0, \lceil\log B\rceil)$. Then $\lvert\Lambda_0\rvert > \exp(-N^{17/2})$. As $\log B \geq \log3 > 1$, we have $N \leq (N_0 + 2)\log B$, so
 $$ \lvert\Lambda\rvert \geq \lvert\Lambda_0\rvert > \exp\bigl(-(N_0 + 2)^{17/2}(\log B)^{17/2}\bigr) \geq e^{-C(\log B)^9} $$
-with $C = (N_0 + 2)^{17/2}$. The proof gives the exponent $\frac{17}2$, and fewer steps would give a smaller one.
+for each $C \geq (N_0 + 2)^{17/2}$. If $b_1 = 0$ or $b_2 = 0$, then $\lvert\Lambda\rvert$ is at least the smaller of the $\lvert\log\alpha_i\rvert$. So take for $C$ the largest of $(N_0 + 2)^{17/2}$ and the two numbers $\bigl\lvert\log\lvert\log\alpha_i\rvert\bigr\rvert$. The proof gives the exponent $\frac{17}2$, and fewer steps would give a smaller one.
 :::
 
 ::: solution exr:dbak-near-powers

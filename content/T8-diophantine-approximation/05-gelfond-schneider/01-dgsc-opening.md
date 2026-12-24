@@ -14,7 +14,7 @@ A power with a complex exponent has many values. Let $\alpha \neq 0$. A value of
 Let $\alpha$ and $\beta$ be algebraic numbers with $\alpha \neq 0, 1$ and $\beta \notin \mathbb{Q}$. Then each value of $\alpha^\beta$ is transcendental.
 :::
 
-This is the **Gelfond-Schneider theorem**. All conditions are necessary. For $\alpha = 0$ there is no logarithm. The value $1^\beta = e^{\beta \cdot 0} = 1$ is algebraic, and for rational $\beta = p/q$ each value $w$ of $\alpha^\beta$ satisfies $w^q = \alpha^p$. The proof takes the rest of the chapter up to @sec:dgsc-proof. It works with the logarithm $\lambda$ and not with $\alpha$, and it needs only $\lambda \neq 0$.
+This is the **Gelfond-Schneider theorem**. The exclusions are necessary. For $\alpha = 0$ there is no logarithm. The value $1^\beta = e^{\beta \cdot 0} = 1$ is algebraic, and for rational $\beta = p/q$ each value $w$ of $\alpha^\beta$ satisfies $w^q = \alpha^p$. The proof takes the rest of the chapter up to @sec:dgsc-proof. It works with the logarithm $\lambda$ and not with $\alpha$, and it needs only $\lambda \neq 0$.
 
 ::: proposition prop:dgsc-logarithms (The form with logarithms) {lean="none: a restatement of a theorem that is not in Mathlib"}
 @thm:dgsc-main is equivalent to the following statement. Let $\lambda \neq 0$ be a complex number for which $e^\lambda$ is algebraic, and let $\beta$ be an algebraic number that is not rational. Then $e^{\beta\lambda}$ is transcendental.
@@ -42,7 +42,7 @@ Can we repair the proof? Hermite's integral @eq:dliu-hermite-identity produces t
 
 The new idea is to look at two functions and not at one number. Suppose that $\gamma = 2^{\sqrt2}$ is algebraic. The functions $x$ and $2^x$ then have algebraic values at *all* points $s + t\sqrt2$ with integers $s$ and $t$, because $2^{s + t\sqrt2} = 2^s\gamma^t$. So a polynomial in $x$ and $2^x$ has algebraic values at many points. We show that this is too much. Such a function is small if it has many zeros, and an algebraic number that is not zero cannot be too small. There are two versions of this idea. Schneider uses $x$ and $\alpha^x$ at the points $s + t\beta$. We do that in @sec:dgsc-real for real numbers. Gelfond uses $\alpha^x$ and $\alpha^{\beta x}$ at the integers, with derivatives. That proof, in @sec:dgsc-gelfond and @sec:dgsc-proof, gives the whole theorem.
 
-Both proofs need two tools. The first one is a lower bound for algebraic numbers, and the second one gives small integer solutions of linear equations.
+Both proofs need a lower bound for algebraic numbers. Gelfond's proof also needs small integer solutions of linear equations.
 
 ::: check chk:dgsc-opening
 1. Which numbers are values of $1^{\sqrt2}$, and which of them are algebraic?

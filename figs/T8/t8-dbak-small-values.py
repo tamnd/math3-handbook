@@ -14,8 +14,9 @@ assert all(v > 0.5 * 3.0**-b for b, v in VAL.items())
 MARK = [b for b in VAL if VAL[b] == min(VAL[k] for k in range(1, b + 1))]
 assert MARK == [1, 2, 5, 12, 41, 53, 306, 665]
 
-ALT = ("Axes with b from 1 to 1000 and the value of the form from 1 down to one millionth, both logarithmic. A cloud of points "
-       "lies between 1 and the straight line b^-2. The curve 3^-b/2 falls steeply and leaves the picture near b = 12.")
+ALT = ("Axes with b from 1 to 1000 and the value of the form from 1 down to one millionth, both logarithmic. From b "
+       "= 3 on, a cloud of points lies between 1 and the straight line b^-2. The best pairs are larger points near "
+       "the line. The curve 3^-b/2 falls steeply and leaves the picture near b = 12.")
 
 
 @figure("t8-dbak-small-values", size=(4.9, 3.0), aspect="auto", alt=ALT)

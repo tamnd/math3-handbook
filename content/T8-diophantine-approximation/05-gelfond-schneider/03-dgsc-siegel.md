@@ -9,7 +9,7 @@ A system of $M$ linear equations in $N > M$ unknowns with integer coefficients h
 Take the equation $3x - 2y = 0$ and the $49$ pairs with $0 \leq x, y \leq 6$. The value $3x - 2y$ is an integer between $-12$ and $18$, so it takes at most $31$ values. Two pairs must have the same value. Their difference is a solution, and both coordinates of it are at most $6$ in absolute value. @fig:dgsc-siegel shows it. This is the pigeonhole principle: a map from a finite set to a smaller set is not injective.
 
 ::: figure fig:dgsc-siegel {fig=t8-dgsc-siegel width=0.9}
-Left: the $49$ pairs $(x, y)$ with $0 \leq x, y \leq 6$. Right: the $31$ integers from $-12$ to $18$ that can be values of $3x - 2y$. The pairs $(0, 0)$ and $(2, 3)$ have the same value, so $(2, 3)$ is a solution.
+Left: the $49$ pairs $(x, y)$ with $0 \leq x, y \leq 6$. Right: the $31$ integers from $-12$ to $18$ that can be values of $3x - 2y$. The open circles, $-11$ and $17$, are not values. The pairs $(0, 0)$ and $(2, 3)$ have the same value, so $(2, 3)$ is a solution.
 :::
 
 For $x \in \mathbb{R}^N$ let $\lvert x\rvert_\infty = \max_j\lvert x_j\rvert$.

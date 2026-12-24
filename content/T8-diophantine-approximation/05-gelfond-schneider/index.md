@@ -23,4 +23,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From T2 you need [[number-field|number fields]], their embeddings, the house (@def:nfld-house), the norm (@prop:nrmd-embeddings) and integral bases. From N5 you need Cauchy's integral formula (@thm:cif-integral-formula) and the maximum principle (@cor:cif-maximum-boundary). From Chapter 4 we use that $\log\alpha$ is transcendental for algebraic $\alpha \neq 0, 1$ (@cor:dlwt-functions), but only to explain why the proof divides by its powers. One exercise uses Minkowski's theorem on linear forms from Chapter 2 (@prop:geon-linear-forms).
+From T2 you need [[number-field|number fields]], their embeddings, the house (@def:nfld-house), the norm (@prop:nrmd-embeddings) and integral bases. From N5 you need Cauchy's integral formula (@thm:cif-integral-formula) and the maximum principle (@cor:cif-maximum-boundary). From Chapter 4 we use that $\log\alpha$ is transcendental for algebraic $\alpha \neq 0, 1$ (@cor:dlwt-functions), but only to explain why the proof divides by its powers. One exercise uses Minkowski's theorem on linear forms from Chapter 5 of T2 (@prop:geon-linear-forms).

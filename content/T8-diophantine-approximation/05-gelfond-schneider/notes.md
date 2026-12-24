@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Hilbert asked the question in 1900 [@hilbert1902b]. Gelfond proved in 1929 that $\alpha^\beta$ is transcendental if $\beta$ is in an imaginary quadratic field, and this contains $e^\pi$ [@gelfond1929]. Kuzmin treated real quadratic $\beta$ in 1930, and this contains $2^{\sqrt2}$ [@kuzmin1930]. In 1934 Gelfond [@gelfond1934] and Schneider [@schneider1935] proved the general theorem, independently and with different functions. @sec:dgsc-real follows Schneider's choice of functions, and @sec:dgsc-gelfond follows Gelfond's.
+Hilbert asked the question in 1900 [@hilbert1902b]. Gelfond proved in 1929 that $\alpha^\beta$ is transcendental if $\beta$ is an irrational number in an imaginary quadratic field, and this contains $e^\pi$ [@gelfond1929]. Kuzmin treated real quadratic $\beta$ in 1930, and this contains $2^{\sqrt2}$ [@kuzmin1930]. In 1934 Gelfond [@gelfond1934] and Schneider [@schneider1935] proved the general theorem, independently and with different functions. @sec:dgsc-real follows Schneider's choice of functions, and @sec:dgsc-gelfond follows Gelfond's.
 
 Siegel stated his lemma in 1929 for other functions [@siegel1929]. Laurent replaced the auxiliary function by one determinant [@laurent1994].
 

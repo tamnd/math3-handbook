@@ -8,7 +8,7 @@ For which real numbers $t$ are $2^t$, $3^t$ and $5^t$ all integers? The positive
 Let $x_1, x_2$ be complex numbers that are linearly independent over $\mathbb{Q}$, and let $y_1, y_2, y_3$ be complex numbers that are linearly independent over $\mathbb{Q}$. Then at least one of the six numbers $e^{x_iy_j}$ is transcendental.
 :::
 
-The **six exponentials theorem** was known to Siegel. Lang [@lang1966] and Ramachandra [@ramachandra1968] published proofs. We do not use it in any later proof. The method is that of @sec:dgsc-proof: an auxiliary function with many zeros, and the first point where it is not zero. The last long exercise of this chapter leads through a proof.
+The **six exponentials theorem** was known to Siegel. Lang [@lang1966] and Ramachandra [@ramachandra1968] published proofs. We do not use it in any later proof. The method is that of @sec:dgsc-proof: an auxiliary function with many zeros, and the first point where it is not zero. @Exr:dgsc-six-proof leads through a proof.
 
 ::: proposition prop:dgsc-three-primes (Three powers) {lean="none: it rests on a stated theorem"}
 By the six exponentials theorem: if $t$ is a real number and $2^t$, $3^t$, $5^t$ are integers, then $t$ is an integer.

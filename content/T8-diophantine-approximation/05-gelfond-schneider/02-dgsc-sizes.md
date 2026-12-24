@@ -48,7 +48,7 @@ Let $x = \frac{1 + \sqrt5}{3}$. The sum of $x$ and its conjugate is $\frac23$, a
 The conjugate is $\frac{1 - \sqrt5}{3} = -0.41202\ldots$, so $\operatorname{house}(x) = x = 1.07868\ldots$ For $d = 2$ @eq:dgsc-liouville gives the lower bound $1/(9 \cdot 1.07868\ldots) = 0.10300\ldots$ for both conjugates. The smaller one has absolute value $0.41202\ldots$
 :::
 
-The exponent $d$ cannot be improved in general. If $p/q$ is a fraction near a real number $\beta$ of degree $d$, then $x = \beta - \frac pq$ has a denominator of the size $q$ and a bounded house. So $\lvert x\rvert \geq cq^{-d}$, and this is the theorem of Liouville from A5 (@thm:aclo-liouville). For $d = 2$ the convergents of $\beta$ show that the order of size is right.
+What does the bound give for a difference? If $p/q$ is a fraction near a real number $\beta$ of degree $d$, then $x = \beta - \frac pq$ has a denominator of the size $q$ and a bounded house. So $\lvert x\rvert \geq cq^{-d}$, and this is the theorem of Liouville from A5 (@thm:aclo-liouville). For $d = 2$ the convergents of $\beta$ show that the exponent cannot be improved.
 
 ::: check chk:dgsc-sizes
 1. Find the house and the denominator of $\frac{\sqrt2}{6}$.

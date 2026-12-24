@@ -65,7 +65,7 @@ By @thm:dbak-matveev (stated) and @lem:dbak-reduction, the only positive integer
 *The linear form.* Let $P = \frac1{\sqrt3}(y + x\sqrt3)$ and $Q = \frac1{\sqrt8}(z + x\sqrt8)$. Both equations give $2x$, namely
 $$ P + \frac{2}{3P} = 2x = Q + \frac{7}{8Q} . $$ {#eq:dbak-two-sequences}
 The function $t + \frac2{3t}$ increases for $t \geq 1$, and $P > 1$. If $P \leq Q$, the left side is at most $Q + \frac2{3Q}$, which is too small. So $P > Q$ and $P - Q < \frac7{8Q}$. Let $m \geq 1$. Then $x \geq 3$, and $Q > 0.96P$ follows. For $\Lambda = \log\frac PQ$ we get
-$$ 0 < \Lambda < \frac PQ - 1 < \frac{7}{8Q^2} < 0.39\,(2 + \sqrt3)^{-2m} . $$
+$$ 0 < \Lambda < \frac PQ - 1 < \frac{7}{8Q^2} < 0.385\,(2 + \sqrt3)^{-2m} . $$
 Here $\Lambda = m\log(2 + \sqrt3) - k\log(3 + \sqrt8) + \log\alpha_3$ with $\alpha_3 = \frac{(1 + \sqrt3)\sqrt8}{\sqrt3(\sqrt8 \pm 1)}$, and $k \leq m$ since $Q < P$.
 
 *First bound.* All numbers are in $\mathbb{Q}(\sqrt2, \sqrt3)$, so $d = 4$. The heights of the two units give $A_1 = 2\log(2 + \sqrt3)$ and $A_2 = 2\log(3 + \sqrt8)$. The numbers $1 + \frac1{\sqrt3}$ and $1 \pm \frac1{\sqrt8}$ have the polynomials $3x^2 - 6x + 2$ and $8x^2 - 16x + 7$ with the Mahler measures $3 + \sqrt3$ and $8 + \sqrt8$, so $A_3 = 2\log(3 + \sqrt3) + 2\log(8 + \sqrt8)$ is allowed. @Thm:dbak-matveev for $\Gamma = \frac PQ - 1$ gives $2m\log(2 + \sqrt3) < 4 \cdot 10^{14}(1 + \log m)$, and so $m < 10^{16}$.

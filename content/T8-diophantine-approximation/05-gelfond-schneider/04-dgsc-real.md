@@ -57,20 +57,20 @@ If it is zero, then the rows are linearly dependent. So there are real numbers $
 ## Small
 
 ::: lemma lem:dgsc-small (An interpolation determinant is small) {lean="none: a step of the proof on paper; the maximum principle is in Mathlib"}
-Let $f_1, \dots, f_L$ be entire functions, let $\xi_1, \dots, \xi_L \in \mathbb{C}$, and let $R \geq \max_\mu\lvert\xi_\mu\rvert$. Let $\Delta = \det\bigl(f_\lambda(\xi_\mu)\bigr)$ and $E \geq 1$. Then
-$$ \lvert\Delta\rvert \leq E^{-L(L-1)/2}\,L!\,\prod_{\lambda=1}^L\max_{\lvert z\rvert \leq ER}\lvert f_\lambda(z)\rvert . $$ {#eq:dgsc-small}
+Let $f_1, \dots, f_L$ be entire functions, let $\xi_1, \dots, \xi_L \in \mathbb{C}$, and let $R \geq \max_\mu\lvert\xi_\mu\rvert$. Let $\Delta = \det\bigl(f_\nu(\xi_\mu)\bigr)$ and $E \geq 1$. Then
+$$ \lvert\Delta\rvert \leq E^{-L(L-1)/2}\,L!\,\prod_{\nu=1}^L\max_{\lvert z\rvert \leq ER}\lvert f_\nu(z)\rvert . $$ {#eq:dgsc-small}
 :::
 
 ::: proof
-Consider the entire function $\Psi(z) = \det\bigl(f_\lambda(z\xi_\mu)\bigr)$ of one variable. Then $\Psi(1) = \Delta$.
+Consider the entire function $\Psi(z) = \det\bigl(f_\nu(z\xi_\mu)\bigr)$ of one variable. Then $\Psi(1) = \Delta$.
 
-*The zero at $0$.* Let $f_\lambda(z) = \sum_na_{\lambda n}z^n$. Row $\lambda$ of the matrix is $\sum_na_{\lambda n}z^n(\xi_1^n, \dots, \xi_L^n)$. The determinant is linear in each row. So the coefficient of $z^m$ in $\Psi$ is the sum of the numbers
-$$ a_{1n_1}a_{2n_2} \cdots a_{Ln_L}\det\bigl(\xi_\mu^{n_\lambda}\bigr) \qquad (n_1 + \dots + n_L = m) . $$
-If two of the $n_\lambda$ are equal, then two rows of this determinant are equal, and it is zero. If they are distinct, then $m \geq 0 + 1 + \dots + (L-1) = L(L-1)/2$. So $\Psi$ has at $0$ a zero of order at least $L(L-1)/2$, or it is zero everywhere.
+*The zero at $0$.* Let $f_\nu(z) = \sum_na_{\nu n}z^n$. Row $\nu$ of the matrix is $\sum_na_{\nu n}z^n(\xi_1^n, \dots, \xi_L^n)$. The determinant is linear in each row. So the coefficient of $z^m$ in $\Psi$ is the sum of the numbers
+$$ a_{1n_1}a_{2n_2} \cdots a_{Ln_L}\det\bigl(\xi_\mu^{n_\nu}\bigr) \qquad (n_1 + \dots + n_L = m) . $$
+If two of the $n_\nu$ are equal, then two rows of this determinant are equal, and it is zero. If they are distinct, then $m \geq 0 + 1 + \dots + (L-1) = L(L-1)/2$. So $\Psi$ has at $0$ a zero of order at least $L(L-1)/2$, or it is zero everywhere.
 
 *The maximum principle.* We may assume $\Psi \neq 0$. By @prop:cif-factor, $\Psi(z) = z^{L(L-1)/2}G(z)$ with an entire function $G$. On the disc $\lvert z\rvert \leq E$ the largest value of $\lvert G\rvert$ is on the circle (@cor:cif-maximum-boundary). So
 $$ \lvert\Delta\rvert = \lvert G(1)\rvert \leq \max_{\lvert z\rvert = E}\lvert G(z)\rvert = E^{-L(L-1)/2}\max_{\lvert z\rvert = E}\lvert\Psi(z)\rvert . $$
-The determinant $\Psi(z)$ is a sum of $L!$ products with one factor from each row (@thm:det-formula). For $\lvert z\rvert = E$ the factor from row $\lambda$ is a value of $f_\lambda$ at a point of absolute value at most $ER$.
+The determinant $\Psi(z)$ is a sum of $L!$ products with one factor from each row (@thm:det-formula). For $\lvert z\rvert = E$ the factor from row $\nu$ is a value of $f_\nu$ at a point of absolute value at most $ER$.
 :::
 
 ::: example ex:dgsc-four-points (Four functions and four points)

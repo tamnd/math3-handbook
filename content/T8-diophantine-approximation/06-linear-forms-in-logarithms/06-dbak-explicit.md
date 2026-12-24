@@ -33,7 +33,7 @@ This is Corollary 2 of the paper [@laurentmignottenesterenko1995]. The independe
 ::: example ex:dbak-three-constants (Powers of 2 and 3 again)
 Let $\Lambda = a\log2 - b\log3$ with positive integers and $B = \max(a, b)$. Here $n = 2$ and $d = 1$. The heights are $\log2$ and $\log3$. In @eq:dbak-baker-wustholz and @eq:dbak-two-logs the first one must be replaced by $1$. We get
 $$ \begin{aligned} \log\lvert\Lambda\rvert &> -1.38 \cdot 10^9 \cdot \log B &&\text{(Baker and Wüstholz)}, \\ \log\lvert\Gamma\rvert &> -5.87 \cdot 10^8 \cdot (1 + \log B) &&\text{(Matveev)}, \\ \log\lvert\Lambda\rvert &\geq -26.8\max(\log b' + 0.14, 21)^2 &&\text{(two logarithms)} . \end{aligned} $$
-The third one is better for all $B$ that occur in practice. How far are they from the truth? For $(1054, 665)$ the third bound is $\lvert\Lambda\rvert \geq e^{-11793}$, and the value is $e^{-10.04}$. The first bound of @sec:dbak-opening is $e^{-732}$ there, so it is better. With the best $a$ for each $b$, it becomes worse from $b = 10734$ on.
+The third one is better for all $B$ that occur in practice. How far are they from the truth? For $(1054, 665)$ the third bound is $\lvert\Lambda\rvert \geq e^{-11793}$, and the value is $e^{-10.04}$. The first bound of @sec:dbak-opening is $e^{-731}$ there, so it is better. With the best $a$ for each $b$, it becomes worse from $b = 10734$ on.
 :::
 
 So the theorems say nothing useful for small numbers. They bound the solutions of an equation by an explicit huge number, and a computation must find the solutions below it. The next section does this. For the history of the constants see [@bakerwustholz2007] and [@bugeaud2018]. Yu has $p$-adic theorems of the same type [@yu2007].

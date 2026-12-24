@@ -38,7 +38,7 @@ In the triangle with the sides $3$, $4$, $5$ the smallest angle has $\theta/\pi 
 The theorem says nothing about $\log2 \cdot \log3$ or about $2^{\log3}$. In the first number the two logarithms are not a quotient. In the second one the exponent $\log3$ is transcendental. It also says nothing about sums such as $2^{\sqrt2} + 2^{\sqrt3}$, because a sum of two transcendental numbers can be algebraic.
 :::
 
-What about three logarithms? Suppose that $\log2$, $\log3$ and $\log5$ satisfy $\beta_1\log2 + \beta_2\log3 + \beta_3\log5 = 0$ with algebraic $\beta_i$. For two logarithms @cor:dgsc-quotient answers the question. For more logarithms the method of this chapter is not enough, and Chapter 6 has the theorem of Baker.
+What about three logarithms? Suppose that $\log2$, $\log3$ and $\log5$ satisfy $\beta_1\log2 + \beta_2\log3 + \beta_3\log5 = 0$ with algebraic $\beta_i$ that are not all zero. For two logarithms @cor:dgsc-quotient answers the question. For more logarithms the method of this chapter is not enough, and Chapter 6 has the theorem of Baker.
 
 ::: check chk:dgsc-consequences
 1. Is $\log_49$ transcendental? Is $\log_927$?

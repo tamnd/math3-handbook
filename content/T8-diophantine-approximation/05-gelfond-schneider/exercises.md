@@ -59,9 +59,9 @@ Find all real $t$ for which $2^t$ is an integer. Which of them are rational, whi
 :::
 
 ::: exercise exr:dgsc-derivatives {level=3}
-Let $L = nK$, let $f_1, \dots, f_L$ be entire, and let $\xi_1, \dots, \xi_n \in \mathbb{C}$. Consider the determinant $\Delta$ of the numbers $f_\lambda^{(k)}(\xi_\mu)$ with the rows $\lambda \leq L$ and the columns $(\mu, k)$ for $\mu \leq n$ and $0 \leq k < K$.
+Let $L = nK$, let $f_1, \dots, f_L$ be entire, and let $\xi_1, \dots, \xi_n \in \mathbb{C}$. Consider the determinant $\Delta$ of the numbers $f_\nu^{(k)}(\xi_\mu)$ with the rows $\nu \leq L$ and the columns $(\mu, k)$ for $\mu \leq n$ and $0 \leq k < K$.
 
-1. Show that $\Psi(z) = \det\bigl(z^kf_\lambda^{(k)}(z\xi_\mu)\bigr)$ has a zero of order at least $L(L-1)/2$ at $0$, or is zero everywhere.
+1. Show that $\Psi(z) = \det\bigl(z^kf_\nu^{(k)}(z\xi_\mu)\bigr)$ has a zero of order at least $L(L-1)/2$ at $0$, or is zero everywhere.
 2. Show that $\Delta \neq 0$ for the functions @eq:dgsc-functions and distinct real points $\xi_\mu$.
 3. For which $T_0$ can the powers of $\log\alpha$ be taken out of the columns, so that the rest is algebraic at the points of @sec:dgsc-real?
 :::
@@ -73,7 +73,7 @@ Prove @thm:dgsc-six. Suppose that all six numbers are in a number field $K$. Use
 ::: exercise exr:dgsc-lower-bound {level=4 source=laurent1994}
 Let $\beta$ be a real irrational algebraic number of degree $d$. Let its primitive minimal polynomial over $\mathbb{Z}$ have coefficients of absolute value at most $H$, where $H \geq 3$. Show that
 $$ \Bigl\lvert\beta - \frac{\log2}{\log3}\Bigr\rvert \geq \exp\bigl(-C(\log H)^4\bigr) $$
-with a constant $C$ that depends only on $d$. (Chapter 6 gives the lower bound $H^{-C}$, which is stronger.)
+with a constant $C$ that depends only on $d$. (The bound $H^{-C}$ is known, and it is stronger [@baker1975b, Chapter 3].)
 :::
 
 ::: exercise exr:dgsc-lean {level=2 lean=true}

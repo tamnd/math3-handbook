@@ -25,7 +25,7 @@ The fractions $a/b$ are convergents of $\log3/\log2 = 1.58496\ldots$ For each co
 A first lower bound uses only that $2^a - 3^b$ is an integer that is not $0$. From $\lvert2^a - 3^b\rvert \geq 1$ we get $\lvert e^\Lambda - 1\rvert \geq 3^{-b}$, and then $\lvert\Lambda\rvert > \frac12 3^{-b}$ (@exr:dbak-trivial). This is weak: in @fig:dbak-small-values the bound falls away from the points at once. A bound of the form $b^{-C}$ is a straight line there, and it follows the points.
 
 ::: figure fig:dbak-small-values {fig=t8-dbak-small-values width=0.9}
-The values $\lvert a\log2 - b\log3\rvert$ for $1 \leq b \leq 1000$, with the best $a$ for each $b$, on logarithmic axes. The curve is $\frac12 3^{-b}$, and the line is $b^{-2}$. In this range all points with $b \geq 3$ are above the line. The theorem of this chapter says that some line $b^{-C}$ does this for all $b \geq 2$.
+The values $\lvert a\log2 - b\log3\rvert$ for $1 \leq b \leq 1000$, with the best $a$ for each $b$, on logarithmic axes. The curve is $\frac12 3^{-b}$, and the line is $b^{-2}$. The larger points are the best pairs, such as $(1054, 665)$. In this range all points with $b \geq 3$ are above the line. The theorem of this chapter says that some line $b^{-C}$ does this for all $b \geq 2$.
 :::
 
 ::: definition def:dbak-linear-form (Linear form in logarithms)

@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:dgsc-sizes
 1. The conjugates are $\pm\sqrt2/6$, so the house is $\sqrt2/6 = 0.23570\ldots$ The number $m\sqrt2/6$ is a root of $x^2 - m^2/18$. So $18$ must divide $m^2$, and the least such $m$ is $6$.
-2. Here $d = 2$, the denominator is $1$ and the house is $(1 + \sqrt2)^{10} = 6725.99985\ldots$ The bound is $1/\operatorname{house}(x)$, and $x = (\sqrt2 - 1)^{10}$ is equal to it. The inequality is an equality for units of degree two.
+2. Here $d = 2$, the denominator is $1$ and the house is $(1 + \sqrt2)^{10} = 6725.99985\ldots$ The bound is $1/\operatorname{house}(x)$, and $x = (\sqrt2 - 1)^{10}$ is equal to it. The inequality is an equality for the smaller conjugate of a unit of degree two.
 3. The product is $1$, with the denominator $1$. The denominators of $\sqrt2$ and $\sqrt2/2$ are $1$ and $2$. So the product of the denominators is $2$. Only divisibility holds.
 :::
 
@@ -69,7 +69,7 @@ The numbers $A$ and $A - 1$ are coprime. From $Ax_1 = (A-1)x_2$ it follows that 
 :::
 
 ::: solution exr:dgsc-tower
-For positive bases and real exponents $(u^v)^w = u^{vw}$. So the number is $\sqrt2^{\,2} = 2$. There is no contradiction. The base $\sqrt2^{\sqrt2}$ is transcendental, so the hypothesis of the theorem is false. The computation is a second proof that a power of a transcendental number with an irrational algebraic exponent can be algebraic.
+For positive bases and real exponents $(u^v)^w = u^{vw}$. So the number is $\sqrt2^{\,2} = 2$. There is no contradiction. The base $\sqrt2^{\sqrt2}$ is transcendental, so the hypothesis of the theorem is false. The computation shows that a power of a transcendental number with an irrational algebraic exponent can be algebraic.
 :::
 
 ::: solution exr:dgsc-log-elementary
@@ -135,9 +135,9 @@ For part 1 write the row of $f(z) = \sum_na_nz^n$ in the form $\sum_na_nz^nv_n$ 
 :::
 
 ::: solution exr:dgsc-derivatives
-(1) Let $f_\lambda(z) = \sum_na_{\lambda n}z^n$. Then
-$$ z^kf_\lambda^{(k)}(z\xi_\mu) = \sum_{n \geq k}a_{\lambda n}\,n(n-1)\cdots(n-k+1)\,\xi_\mu^{n-k}z^n . $$
-So row $\lambda$ is $\sum_na_{\lambda n}z^nv_n$. The vector $v_n$ has the entries $n(n-1)\cdots(n-k+1)\xi_\mu^{n-k}$ (zero for $k > n$), and it does not depend on $\lambda$. By linearity in the rows the coefficient of $z^m$ in $\Psi$ is a sum of numbers $a_{1n_1} \cdots a_{Ln_L}\det(v_{n_1}, \dots, v_{n_L})$ with $n_1 + \dots + n_L = m$. If two of the $n_\lambda$ are equal, the determinant is zero. Otherwise $m \geq L(L-1)/2$. Also $\Psi(1) = \Delta$, so @cor:cif-maximum-boundary bounds $\Delta$ as before.
+(1) Let $f_\nu(z) = \sum_na_{\nu n}z^n$. Then
+$$ z^kf_\nu^{(k)}(z\xi_\mu) = \sum_{n \geq k}a_{\nu n}\,n(n-1)\cdots(n-k+1)\,\xi_\mu^{n-k}z^n . $$
+So row $\nu$ is $\sum_na_{\nu n}z^nv_n$. The vector $v_n$ has the entries $n(n-1)\cdots(n-k+1)\xi_\mu^{n-k}$ (zero for $k > n$), and it does not depend on $\nu$. By linearity in the rows the coefficient of $z^m$ in $\Psi$ is a sum of numbers $a_{1n_1} \cdots a_{Ln_L}\det(v_{n_1}, \dots, v_{n_L})$ with $n_1 + \dots + n_L = m$. If two of the $n_\nu$ are equal, the determinant is zero. Otherwise $m \geq L(L-1)/2$. Also $\Psi(1) = \Delta$, so @cor:cif-maximum-boundary bounds $\Delta$ as before.
 
 (2) If $\Delta = 0$, then some combination $F = \sum c_{ij}x^i\alpha^{jx}$ with coefficients that are not all zero has $F^{(k)}(\xi_\mu) = 0$ for all $\mu$ and all $k < K$. So $F$ has at least $nK = L$ real zeros with multiplicity. By @lem:dgsc-real-zeros it has at most $T_0T_1 - 1 = L - 1$.
 
@@ -200,7 +200,7 @@ $$ \lvert\Delta_\beta - \Delta_\theta\rvert \leq \varepsilon \cdot L! \cdot L \c
 $$ \lvert\Delta_\beta\rvert \geq e^{-L^2/16}, \qquad \lvert\Delta_\theta\rvert \leq e^{-L^2/2 + L/2 + L^2/16} \leq e^{-L^2/4} \leq \tfrac12e^{-L^2/16} . $$
 So $\varepsilon e^{L^2/16} \geq \lvert\Delta_\beta - \Delta_\theta\rvert \geq \frac12e^{-L^2/16}$, and $\varepsilon \geq \frac12e^{-L^2/8} \geq e^{-L^2}$. Here $L^2 = \kappa^8g^4 \leq \kappa^8(2h)^4$. So $\varepsilon \geq \exp(-16\kappa^8(\log H)^4)$.
 
-All constants can be computed, so the bound is effective. The better bound $H^{-C}$ has the exponent $1$ in place of $4$. It is a case of Baker's theorem in Chapter 6.
+All constants can be computed, so the bound is effective. The better bound $H^{-C}$ has the exponent $1$ in place of $4$. It is a case of a theorem of Baker for algebraic coefficients [@baker1975b, Chapter 3]. Chapter 6 states the theorem for integer coefficients.
 :::
 
 ::: solution exr:dgsc-lean
