@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Frobenius"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/06-bpq-frobenius.md
-source_hash: "54ddb45a"
+source_hash: "f07bf98a"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Cho $G$ là một nhóm Frobenius với phần bù $H$ và hạt nhân $N$, và 
 $$ |N| = |G| - n(|H| - 1) = n . $$
 Vậy $|N||H| = |G|$, và $N \cap H = 1$. Nhưng chưa rõ $N$ có đóng với phép nhân hay không.
 
-::: theorem thm:bpq-frobenius-kernel (Định lý Frobenius)
+::: theorem thm:bpq-frobenius-kernel (Định lý Frobenius) {lean="none: định lý Frobenius về hạt nhân không có trong Mathlib, và chứng minh bằng đặc trưng của nó dài nên được để lại cho một lượt sau"}
 Hạt nhân $N$ của một nhóm Frobenius $G$ với phần bù $H$ là một nhóm con chuẩn tắc, với $G = NH$ và $N \cap H = 1$.
 :::
 

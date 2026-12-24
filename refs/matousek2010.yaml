@@ -1,0 +1,11 @@
+key: matousek2010
+type: book
+authors: [Jiří Matoušek]
+title: "Thirty-three Miniatures: Mathematical and Algorithmic Applications of Linear Algebra"
+publisher: American Mathematical Society
+address: Providence, Rhode Island
+series: Student Mathematical Library 53
+year: 2010
+doi: 10.1090/stml/053
+open: false
+note: Short chapters, each with one use of linear algebra in combinatorics, geometry or computing. Among them are Oddtown, equiangular lines, the decomposition of complete graphs and Borsuk's problem.

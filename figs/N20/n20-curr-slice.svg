@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.74pt" height="160.88pt" viewBox="0 0 316.74 160.88">
 <!-- figure n20-curr-slice from figs/N20/n20-curr-slice.py, function draw; fig:curr-slice -->
-<metadata id="m3-figure">{"name": "n20-curr-slice", "source": "figs/N20/n20-curr-slice.py", "function": "draw", "labels": ["fig:curr-slice"], "sha256": "48fe7705d2f02d37e407461c27bc877822c5f0c4065ec385ca62938b3fa8d492"}</metadata>
+<metadata id="m3-figure">{"name": "n20-curr-slice", "source": "figs/N20/n20-curr-slice.py", "function": "draw", "labels": ["fig:curr-slice"], "sha256": "48fe7705d2f02d37e407461c27bc877822c5f0c4065ec385ca62938b3fa8d492", "alt": "Two panels. (a) A disc cut by a vertical chord. The part on the left is shaded. Its arc runs counterclockwise and the chord runs up. The rest of the circle is dashed. (b) The graph of the length of the chord over r from minus one to one, half of an ellipse with the height two. The value at one r is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -24,7 +24,7 @@ where $\{ab|c\}$ is the tabloid with the rows $\{a, b\}$ and $\{c\}$.
 The tableau $t = 12|3$ of shape $(2, 1)$, its column group $C_t = \{1, (1\ 3)\}$, and its polytabloid $e_t$ as a signed sum of two tabloids. The transposition $(1\ 3)$ swaps the numbers of the first column and gives the tabloid with the sign $-1$.
 :::
 
-::: lemma lem:ytab-polytabloid-action (The action on polytabloids)
+::: lemma lem:ytab-polytabloid-action (The action on polytabloids) {lean="none: the proof is long and is left to a later pass"}
 Let $t$ be a Young tableau and $\sigma \in S_n$.
 
 1. $\sigma e_t = e_{\sigma t}$.

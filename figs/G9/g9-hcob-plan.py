@@ -16,9 +16,9 @@ for k, step in enumerate(STEPS):
     ROWS.append(set(left))
 assert ROWS[1] == set(range(1, N)) and ROWS[2] == set(range(2, N - 1)) and ROWS[3] == {N - 3, N - 2} and not ROWS[4]
 
-ALT = ("A table of dots with nine columns, 0 to 8, and five rows. The first row has all dots, the second lacks the two outer ones, "
-       "the third lacks two on each side, the fourth has only 5 and 6, the fifth has none. Curved arrows in each row show "
-       "which index goes with which.")
+ALT = ("A table of dots with nine columns, 0 to 8, and five rows. The first row has all dots, the second lacks the "
+       "two outer ones, the third lacks two on each side, the fourth has only 5 and 6, the fifth has none. Curved "
+       "arrows in the first four rows show which index goes with which.")
 
 
 @figure("g9-hcob-plan", size=(FULL, 2.35), alt=ALT)

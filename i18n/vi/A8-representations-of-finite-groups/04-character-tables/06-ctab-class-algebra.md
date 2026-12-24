@@ -1,7 +1,7 @@
 ---
 title: "Đại số lớp"
 source: content/A8-representations-of-finite-groups/04-character-tables/06-ctab-class-algebra.md
-source_hash: "a927aeec"
+source_hash: "b454e573"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Số này không phụ thuộc vào cách chọn $g_k$ trong $C_k$. Nếu $g_k' 
 $$ z_iz_j = \sum_{k=1}^{r} a_{ijk}z_k . $$
 Đây là các hằng số $a_{CDE}$ của @prop:chor-class-sums. Frobenius bắt đầu lý thuyết của mình từ chúng vào năm 1896. Bảng đặc trưng cho ta các hằng số này.
 
-::: theorem thm:ctab-class-constants (Các hằng số lớp từ bảng)
+::: theorem thm:ctab-class-constants (Các hằng số lớp từ bảng) {lean="none: chứng minh cần việc các đặc trưng bất khả quy lập thành một cơ sở của không gian các hàm lớp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Với mọi lớp $C_i, C_j, C_k$,
 $$ a_{ijk} = \frac{|C_i|\,|C_j|}{|G|}\sum_{\chi \in \operatorname{Irr}(G)}\frac{\chi(g_i)\chi(g_j)\overline{\chi(g_k)}}{\chi(1)} . $$
 :::

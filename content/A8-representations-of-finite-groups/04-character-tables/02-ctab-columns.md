@@ -8,7 +8,7 @@ The rows of the table are orthonormal for the inner product of Chapter 3, which 
 $$ \sum_{k=1}^{r} |C_k|\,\chi_i(g_k)\overline{\chi_j(g_k)} = |G|\,\delta_{ij} . $$
 The columns satisfy a relation of the same kind with no weights at all, the **column orthogonality relation**.
 
-::: theorem thm:ctab-column-orthogonality (Column orthogonality)
+::: theorem thm:ctab-column-orthogonality (Column orthogonality) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 Let $g, h \in G$. Then
 $$ \sum_{\chi \in \operatorname{Irr}(G)} \chi(g)\overline{\chi(h)} = \begin{cases} |C_G(g)| & \text{if } h \text{ is conjugate to } g, \\ 0 & \text{otherwise.} \end{cases} $$
 :::

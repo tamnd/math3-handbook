@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.58pt" height="164.02pt" viewBox="0 0 347.58 164.02">
 <!-- figure n20-curr-codim-one from figs/N20/n20-curr-codim-one.py, function draw; fig:curr-codim-one -->
-<metadata id="m3-figure">{"name": "n20-curr-codim-one", "source": "figs/N20/n20-curr-codim-one.py", "function": "draw", "labels": ["fig:curr-codim-one"], "sha256": "1ef3840def97caf32a6bcb0b5057f0bd308cc67cc922c66865733e1ae5ead736"}</metadata>
+<metadata id="m3-figure">{"name": "n20-curr-codim-one", "source": "figs/N20/n20-curr-codim-one.py", "function": "draw", "labels": ["fig:curr-codim-one"], "sha256": "1ef3840def97caf32a6bcb0b5057f0bd308cc67cc922c66865733e1ae5ead736", "alt": "Two panels. (a) A closed curve with a small loop inside a large one, with arrows counterclockwise. The number one is written between the loops and the number two in the small loop. (b) The two loops apart: the region of the large loop, with the name E one, and the region of the small loop, with the name E two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,7 @@
+# The labels of figs/P8/p8-chn-chain.py in Vietnamese.
+'(a)~radius $0.8$': '(a)~bán kính $0.8$'
+'(b)~radius $0.4$': '(b)~bán kính $0.4$'
+'(c)~radius $0.2$': '(c)~bán kính $0.2$'
+'(d)~radius $0.1$': '(d)~bán kính $0.1$'
+alt:
+  p8-chn-chain: "Bốn hình vẽ của cùng một miền trong mặt phẳng, với một dấu chéo tại một điểm t. Từ trái sang phải, miền có ngày càng nhiều chấm, và đường tròn quanh chấm gần t nhất nhỏ dần. Một đường gấp khúc đi từ chấm này sang chấm khác về phía dấu chéo."

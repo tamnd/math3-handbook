@@ -1,0 +1,11 @@
+key: openai2026h
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The irrationality exponent of pi is 2
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf
+open: true
+note: Claims that the irrationality exponent of pi is 2. A formal proof in Lean of a more general statement is in the same repository. Not refereed.
