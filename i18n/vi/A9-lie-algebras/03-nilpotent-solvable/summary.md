@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/03-nilpotent-solvable/summary.md
-source_hash: "d3a2dc73"
+source_hash: "43e7032c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $L^{(i)}$ | số hạng thứ i của dãy dẫn xuất của đại số Lie L, với L^(0) = L và L^(i+1) = [L^(i), L^(i)] | @sec:nsol-solvable |
-| $L^{i}$ | số hạng thứ i của dãy tâm dưới của đại số Lie L, với L^0 = L và L^{i+1} = [L, L^i] | @sec:nsol-nilpotent |
-| $\operatorname{Rad} L$ | căn của một đại số Lie L hữu hạn chiều, iđêan giải được lớn nhất của nó | @sec:nsol-solvable |
+| $L^{(i)}$ | số hạng thứ $i$ của dãy dẫn xuất của đại số Lie $L$, với $L^{(0)} = L$ và $L^{(i + 1)} = [L^{(i)}, L^{(i)}]$ | @sec:nsol-solvable |
+| $L^{i}$ | số hạng thứ $i$ của dãy tâm dưới của đại số Lie $L$, với $L^0 = L$ và $L^{i+1} = [L, L^i]$ | @sec:nsol-nilpotent |
+| $\operatorname{Rad} L$ | căn của một đại số Lie $L$ hữu hạn chiều, iđêan giải được lớn nhất của nó | @sec:nsol-solvable |

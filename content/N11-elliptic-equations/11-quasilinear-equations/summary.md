@@ -16,12 +16,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $W$ | the number sqrt(1 + s^2) for a graph with the slope s, its area over a unit of area | @sec:eql-opening |
+| $W$ | the number $\sqrt{1 + s^2}$ for a graph with the slope $s$, its area over a unit of area | @sec:eql-opening |
 | $\mathcal{A}(u)$ | the area of the graph of a function $u$ | @eq:eql-area |
-| $c$ | the number of a film between two rings, its vertical pull divided by 2 pi | @eq:eql-first-integral |
-| $\operatorname{arcosh} x$ | the inverse of cosh with values >= 0, equal to log(x + sqrt(x^2 - 1)) for x >= 1 | @eq:eql-catenoid |
+| $c$ | the number of a film between two rings, its vertical pull divided by $2 \pi$ | @eq:eql-first-integral |
+| $\operatorname{arcosh} x$ | the inverse of $\cosh$ with values at least 0, equal to $\log\bigl(x + \sqrt{x^2 - 1}\bigr)$ for $x \ge 1$ | @eq:eql-catenoid |
 | $Q$ | a quasilinear elliptic operator with coefficients that depend on the gradient, as Qu | @def:eql-quasilinear |
-| $T$ | the map of the Leray-Schauder theorem, for the Dirichlet problem the solution with the coefficients a_ij(grad v), as Tv | @eq:eql-frozen-problem |
+| $T$ | the map of the Leray-Schauder theorem, for the Dirichlet problem the solution with the coefficients $a_{ij}(\nabla v)$, as $Tv$ | @eq:eql-frozen-problem |
 | $l^\pm$ | the two affine functions that enclose the boundary values at a boundary point | @eq:eql-bounded-slope |
 | $K$ | a bound for the slope of the boundary planes, and so for the gradient of a solution | @eq:eql-bounded-slope |
-| $V_g$ | the continuous functions that are linear on each triangle of a mesh and have the given boundary values, as V_g | @sec:eql-computing |
+| $V_g$ | the continuous functions that are linear on each triangle of a mesh and have the given boundary values | @sec:eql-computing |

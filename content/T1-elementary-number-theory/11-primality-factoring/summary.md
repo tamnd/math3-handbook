@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $F_n$ | the Fermat number 2^(2^n) + 1 | @sec:prt-proofs |
-| $M_p$ | the Mersenne number 2^p - 1 | @sec:prt-proofs |
+| $F_n$ | the Fermat number $2^{2^n} + 1$ | @sec:prt-proofs |
+| $M_p$ | the Mersenne number $2^p - 1$ | @sec:prt-proofs |

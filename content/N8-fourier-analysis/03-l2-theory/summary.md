@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{T}_N$ | the trigonometric polynomials of degree at most N | @sec:ltwo-completeness |
-| $\ell^p$ | the complex two-sided sequences with the sum of \|c_n\|^p finite, used here for p = 2 as $\ell^2(\mathbb{Z})$ | @sec:ltwo-riesz-fischer |
-| $H^s(\mathbb{T})$ | the Sobolev space of order s on the circle | @sec:ltwo-sobolev |
-| $\lVert f \rVert_{H^s}$ | the norm of H^s, the square root of the sum of $(1 + n^2)^s \lvert \hat f(n) \rvert^2$ | @sec:ltwo-sobolev |
-| $\hat\mu(n)$ | the n-th Fourier-Stieltjes coefficient of a measure mu | @sec:ltwo-measures |
+| $\mathcal{T}_N$ | the trigonometric polynomials of degree at most $N$ | @sec:ltwo-completeness |
+| $\ell^p$ | the complex two-sided sequences with the sum of $\lvert c_n \rvert^p$ finite, used here for $p = 2$ as $\ell^2(\mathbb{Z})$ | @sec:ltwo-riesz-fischer |
+| $H^s(\mathbb{T})$ | the Sobolev space of order $s$ on the circle | @sec:ltwo-sobolev |
+| $\lVert f \rVert_{H^s}$ | the norm of $H^s$, the square root of the sum of $(1 + n^2)^s \lvert \hat f(n) \rvert^2$ | @sec:ltwo-sobolev |
+| $\hat\mu(n)$ | the $n$-th Fourier-Stieltjes coefficient of a measure $\mu$ | @sec:ltwo-measures |

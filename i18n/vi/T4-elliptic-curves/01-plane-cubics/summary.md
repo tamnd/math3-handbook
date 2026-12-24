@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/01-plane-cubics/summary.md
-source_hash: "1f78d6da"
+source_hash: "aa790be9"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,12 +17,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{P}^2(K)$ | mặt phẳng xạ ảnh trên trường K | @sec:cubc-projective |
-| $\mathbb{P}^1(K)$ | đường thẳng xạ ảnh trên trường K | @sec:cubc-projective |
+| $\mathbb{P}^2(K)$ | mặt phẳng xạ ảnh trên trường $K$ | @sec:cubc-projective |
+| $\mathbb{P}^1(K)$ | đường thẳng xạ ảnh trên trường $K$ | @sec:cubc-projective |
 | $[x : y : z]$ | điểm của mặt phẳng xạ ảnh sinh bởi $(x, y, z)$ | @sec:cubc-projective |
-| $C(L)$ | các điểm của đường cong C có tọa độ trong trường L | @sec:cubc-projective |
+| $C(L)$ | các điểm của đường cong $C$ có tọa độ trong trường $L$ | @sec:cubc-projective |
 | $O$ | điểm $[0 : 1 : 0]$ ở vô cực của một đường bậc ba Weierstrass | @sec:cubc-projective |
-| $I_R(C, L)$ | bội giao của đường cong C và đường thẳng L tại R | @sec:cubc-intersection |
+| $I_R(C, L)$ | bội giao của đường cong $C$ và đường thẳng $L$ tại $R$ | @sec:cubc-intersection |
 | $\nabla F$ | gradient $(F_X, F_Y, F_Z)$ của một đa thức thuần nhất | @sec:cubc-intersection |
-| $P * Q$ | điểm thứ ba của đường thẳng qua P và Q trên một đường bậc ba | @sec:cubc-chord-tangent |
+| $P * Q$ | điểm thứ ba của đường thẳng qua $P$ và $Q$ trên một đường bậc ba | @sec:cubc-chord-tangent |
 | $P + Q$ | tổng $O * (P * Q)$ của hai điểm của một đường bậc ba Weierstrass | @sec:cubc-chord-tangent |

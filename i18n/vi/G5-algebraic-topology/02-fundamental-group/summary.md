@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G5-algebraic-topology/02-fundamental-group/summary.md
-source_hash: "e2ebc34b"
+source_hash: "399b710c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,16 +21,16 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $c_x$ | đường hay vòng hằng tại x | @sec:fgrp-examples |
-| $\omega_n$ | vòng đi n lần quanh $S^1$ | @sec:fgrp-examples |
-| $f \simeq_p g$ | các đường f và g đồng luân đường | @sec:fgrp-path-homotopy |
-| $[f]$ | lớp đồng luân đường của một đường f | @sec:fgrp-path-homotopy |
-| $f \cdot g$ | tích các đường: trước là f, sau là g | @sec:fgrp-path-homotopy |
+| $c_x$ | đường hay vòng hằng tại $x$ | @sec:fgrp-examples |
+| $\omega_n$ | vòng đi $n$ lần quanh $S^1$ | @sec:fgrp-examples |
+| $f \simeq_p g$ | các đường $f$ và $g$ đồng luân đường | @sec:fgrp-path-homotopy |
+| $[f]$ | lớp đồng luân đường của một đường $f$ | @sec:fgrp-path-homotopy |
+| $f \cdot g$ | tích các đường: trước là $f$, sau là $g$ | @sec:fgrp-path-homotopy |
 | $\bar{f}$ | đường đảo ngược, $\bar{f}(s) = f(1 - s)$ | @sec:fgrp-path-homotopy |
-| $\pi_1(X, x_0)$ | nhóm cơ bản của X tại $x_0$ | @sec:fgrp-group |
-| $\beta_h$ | phép đổi điểm gốc dọc một đường h | @sec:fgrp-group |
-| $f_*$ | đồng cấu cảm sinh bởi một ánh xạ f | @sec:fgrp-functor |
+| $\pi_1(X, x_0)$ | nhóm cơ bản của $X$ tại $x_0$ | @sec:fgrp-group |
+| $\beta_h$ | phép đổi điểm gốc dọc một đường $h$ | @sec:fgrp-group |
+| $f_*$ | đồng cấu cảm sinh bởi một ánh xạ $f$ | @sec:fgrp-functor |
 | $p$ | ánh xạ $\mathbb{R} \to S^1$, $p(x) = (\cos 2\pi x, \sin 2\pi x)$ | @sec:fgrp-circle |
-| $\tilde{f}$ | một phép nâng của f lên $\mathbb{R}$ | @sec:fgrp-circle |
+| $\tilde{f}$ | một phép nâng của $f$ lên $\mathbb{R}$ | @sec:fgrp-circle |
 | $\deg(f)$ | bậc của một vòng trong đường tròn, hoặc của một vòng trong mặt phẳng bỏ gốc tọa độ | @sec:fgrp-circle |
-| $\sigma(u, v)$ | góc có dấu từ u đến v | @sec:fgrp-circle |
+| $\sigma(u, v)$ | góc có dấu từ $u$ đến $v$ | @sec:fgrp-circle |

@@ -14,13 +14,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $i \sim j$ | the indices i and j may give dependent events | @sec:smm-opening |
-| $\mu$ | the sum of the probabilities of the events A_i, the mean of their count | @sec:smm-opening |
-| $\Delta$ | the sum of P(A_i and A_j) over the ordered pairs with i ∼ j | @sec:smm-opening |
-| $\Omega(n)$ | the number of prime factors of n, counted with multiplicity | @sec:smm-hardy-ramanujan |
-| $X_H$ | the number of copies of a graph H in G(n, p) | @sec:smm-k4 |
-| $a_H$ | the number of automorphisms of a graph H | @sec:smm-k4 |
-| $X_k$ | the number of cliques of size k in G(n, 1/2) | @sec:smm-clique |
-| $f(k)$ | the mean number of cliques of size k in G(n, 1/2) | @sec:smm-clique |
-| $k_0$ | the largest k with f(k) at least 1 | @sec:smm-clique |
-| $\omega(G)$ | the clique number of a graph G | @sec:smm-clique |
+| $i \sim j$ | the indices $i$ and $j$ may give dependent events | @sec:smm-opening |
+| $\mu$ | the sum of the probabilities of the events $A_i$, the mean of their count | @sec:smm-opening |
+| $\Delta$ | the sum of $\mathbb{P}(A_i \cap A_j)$ over the ordered pairs with $i \sim j$ | @sec:smm-opening |
+| $\Omega(n)$ | the number of prime factors of $n$, counted with multiplicity | @sec:smm-hardy-ramanujan |
+| $X_H$ | the number of copies of a graph $H$ in $G(n, p)$ | @sec:smm-k4 |
+| $a_H$ | the number of automorphisms of a graph $H$ | @sec:smm-k4 |
+| $X_k$ | the number of cliques of size $k$ in $G(n, 1/2)$ | @sec:smm-clique |
+| $f(k)$ | the mean number of cliques of size $k$ in $G(n, 1/2)$ | @sec:smm-clique |
+| $k_0$ | the largest $k$ with $f(k)$ at least 1 | @sec:smm-clique |
+| $\omega(G)$ | the clique number of a graph $G$ | @sec:smm-clique |

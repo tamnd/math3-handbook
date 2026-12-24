@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/04-derived-functors/summary.md
-source_hash: "a2c48bc2"
+source_hash: "d0eb3172"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $R^iF$ | hàm tử dẫn xuất phải bậc i của một hàm tử khớp trái F | @sec:drvf-derived |
-| $L_iF$ | hàm tử dẫn xuất trái bậc i của một hàm tử khớp phải F | @sec:drvf-derived |
+| $R^iF$ | hàm tử dẫn xuất phải bậc $i$ của một hàm tử khớp trái $F$ | @sec:drvf-derived |
+| $L_iF$ | hàm tử dẫn xuất trái bậc $i$ của một hàm tử khớp phải $F$ | @sec:drvf-derived |
 | $R^1\lim M_n$ | hàm tử dẫn xuất thứ nhất của giới hạn của một tháp các môđun | @sec:drvf-lim |
-| $\Gamma(X, \mathcal{F})$ | nhóm các lát cắt toàn cục của một bó trên một không gian X | @sec:drvf-sheaf |
-| $\mathcal{F}\vert_Y$ | ảnh ngược của một bó trên một không gian X theo phép nhúng của một không gian con Y | @sec:drvf-sheaf |
+| $\Gamma(X, \mathcal{F})$ | nhóm các lát cắt toàn cục của một bó trên một không gian $X$ | @sec:drvf-sheaf |
+| $\mathcal{F}\vert_Y$ | ảnh ngược của một bó trên một không gian $X$ theo phép nhúng của một không gian con $Y$ | @sec:drvf-sheaf |
 | $H^i(X, \mathcal{F})$ | đối đồng điều của một không gian với giá trị trong một bó | @sec:drvf-sheaf |

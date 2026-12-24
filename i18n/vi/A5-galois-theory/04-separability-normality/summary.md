@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/04-separability-normality/summary.md
-source_hash: "cd00b0de"
+source_hash: "3c7d718b"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,5 +23,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f'$ | đạo hàm hình thức của một đa thức f trên một trường | @sec:sepn-derivative |
-| $[L : K]_s$ | bậc tách được của một mở rộng hữu hạn L/K, số các phép K-nhúng của nó vào một trường đủ lớn | @sec:sepn-embeddings |
+| $f'$ | đạo hàm hình thức của một đa thức $f$ trên một trường | @sec:sepn-derivative |
+| $[L : K]_s$ | bậc tách được của một mở rộng hữu hạn $L/K$, số các phép K-nhúng của nó vào một trường đủ lớn | @sec:sepn-embeddings |

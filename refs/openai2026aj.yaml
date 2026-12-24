@@ -1,0 +1,11 @@
+key: openai2026aj
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Local smoothing for the Euclidean wave equation
+series: Preprint of October 25, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf
+open: true
+note: Claims Sogge's local smoothing conjecture in each dimension n at least 2, and from it the Bochner-Riesz conjecture, the restriction conjecture without the end line, and the Kakeya maximal conjecture. Not refereed.

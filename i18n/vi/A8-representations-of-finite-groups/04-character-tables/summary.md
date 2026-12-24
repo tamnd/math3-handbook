@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/04-character-tables/summary.md
-source_hash: "9d6cf253"
+source_hash: "fcbe3a3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $U_{\chi C}$ | bảng có trọng số, chi(g_C) nhân với căn bậc hai của cỡ của C chia cho cấp của G, một ma trận unita | @sec:ctab-columns |
-| $\ker\chi$ | hạt nhân của một đặc trưng chi, gồm các phần tử g với chi(g) = chi(1) | @sec:ctab-kernels |
-| $\tilde{\chi}$ | nâng của một đặc trưng psi của G/N, hợp của psi với G -> G/N | @sec:ctab-kernels |
-| $\varphi$ | tỉ số vàng (1 + sqrt 5)/2 | @sec:ctab-small |
-| $a_{ijk}$ | hằng số lớp, hệ số của z_k trong z_i z_j | @sec:ctab-class-algebra |
+| $U_{\chi C}$ | bảng có trọng số, $\chi(g_C)$ nhân với căn bậc hai của cỡ của $C$ chia cho cấp của $G$, một ma trận unita | @sec:ctab-columns |
+| $\ker\chi$ | hạt nhân của một đặc trưng $\chi$, gồm các phần tử $g$ với $\chi(g) = \chi(1)$ | @sec:ctab-kernels |
+| $\tilde{\chi}$ | nâng của một đặc trưng $\psi$ của $G/N$, hợp của $\psi$ với $G \to G/N$ | @sec:ctab-kernels |
+| $\varphi$ | tỉ số vàng $(1 + \sqrt{5})/2$ | @sec:ctab-small |
+| $a_{ijk}$ | hằng số lớp, hệ số của $z_k$ trong $z_i z_j$ | @sec:ctab-class-algebra |

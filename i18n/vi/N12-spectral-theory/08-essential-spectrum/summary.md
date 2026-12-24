@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/08-essential-spectrum/summary.md
-source_hash: "12fc63a9"
+source_hash: "eb93797d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\sigma_d(A)$ | phổ rời rạc của A | @sec:essp-parts |
-| $\sigma_{ess}(A)$ | phổ cốt yếu của A | @sec:essp-parts |
-| $L^2 + L^\infty_\varepsilon$ | các hàm V là tổng của một hàm L^2 và một hàm bị chặn bởi epsilon bất kỳ cho trước | @sec:essp-schrodinger |
-| $H(\theta)$ | ma trận p x p của một toán tử Jacobi tuần hoàn tại chuẩn động lượng theta, viết là H(theta) | @sec:essp-periodic |
-| $\Delta(E)$ | biệt thức của một toán tử Jacobi tuần hoàn, vết của ma trận đơn đạo qua một chu kỳ, viết là Delta(E) | @sec:essp-periodic |
+| $\sigma_d(A)$ | phổ rời rạc của $A$ | @sec:essp-parts |
+| $\sigma_{ess}(A)$ | phổ cốt yếu của $A$ | @sec:essp-parts |
+| $L^2 + L^\infty_\varepsilon$ | các hàm $V$ là tổng của một hàm $L^2$ và một hàm bị chặn bởi $\varepsilon$ bất kỳ cho trước | @sec:essp-schrodinger |
+| $H(\theta)$ | ma trận $p \times p$ của một toán tử Jacobi tuần hoàn tại chuẩn động lượng $\theta$ | @sec:essp-periodic |
+| $\Delta(E)$ | biệt thức của một toán tử Jacobi tuần hoàn, vết của ma trận đơn đạo qua một chu kỳ | @sec:essp-periodic |

@@ -16,10 +16,10 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{supp} x$ | the support of a vector, the set of the indices with a nonzero entry | @sec:sprs-opening |
-| $\lVert x \rVert_0$ | the number of nonzero entries of x | @sec:sprs-opening |
-| $\sigma_k(x)$ | the error of the best approximation of x with k nonzero entries; with the index 1 outside, the error in the 1-norm | @sec:sprs-opening |
-| $S_\lambda$ | soft thresholding at the level lambda | @sec:sprs-denoising |
-| $\operatorname{spark}(A)$ | the smallest number of dependent columns of A | @sec:sprs-dictionary |
-| $\mu(A)$ | the mutual coherence of A | @sec:sprs-dictionary |
-| $A_S$, $x_S$ | the columns of A and the entries of x with the indices in S | @sec:sprs-hardness |
+| $\lVert x \rVert_0$ | the number of nonzero entries of $x$ | @sec:sprs-opening |
+| $\sigma_k(x)$ | the error of the best approximation of $x$ with $k$ nonzero entries; with the index 1 outside, the error in the 1-norm | @sec:sprs-opening |
+| $S_\lambda$ | soft thresholding at the level $\lambda$ | @sec:sprs-denoising |
+| $\operatorname{spark}(A)$ | the smallest number of dependent columns of $A$ | @sec:sprs-dictionary |
+| $\mu(A)$ | the mutual coherence of $A$ | @sec:sprs-dictionary |
+| $A_S$, $x_S$ | the columns of $A$ and the entries of $x$ with the indices in $S$ | @sec:sprs-hardness |
 | $\lVert M \rVert_F$ | the Frobenius norm of a matrix | @sec:sprs-learning |

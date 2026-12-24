@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/05-z-transform/summary.md
-source_hash: "82a14597"
+source_hash: "a054a22d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 | --- | --- | --- |
 | $X(z)$ | biến đổi z của tín hiệu $x$ | @sec:ztrf-transform |
 | $H(z)$ | hàm truyền của một bộ lọc | @sec:ztrf-difference |
-| $A(z)$ | mẫu của hàm truyền H | @sec:ztrf-difference |
-| $B(z)$ | tử của hàm truyền H | @sec:ztrf-difference |
+| $A(z)$ | mẫu của hàm truyền $H$ | @sec:ztrf-difference |
+| $B(z)$ | tử của hàm truyền $H$ | @sec:ztrf-difference |
 | $P^*(z)$ | đa thức đảo ngược $z^N\, \overline{P(1/\bar z)}$ | @sec:ztrf-stability |
 | $\gamma_n$ | các số thử của Schur và Cohn | @sec:ztrf-stability |
 | $H_p(z)$ | bộ lọc toàn thông với cực điểm $p$ | @sec:ztrf-geometry |

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/11-complete-baire/summary.md
-source_hash: "ed199208"
+source_hash: "8ae29d03"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,5 +16,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{N}$ | không gian Baire của các dãy, tích của đếm được bản sao của không gian rời rạc N | @sec:cplt-polish |
-| $U[x]$ | tập các điểm y với (x, y) thuộc lân cận đều U, ký hiệu là U[x] | @sec:cplt-uniform |
+| $\mathcal{N}$ | không gian Baire của các dãy, tích của đếm được bản sao của không gian rời rạc $\mathbb{N}$ | @sec:cplt-polish |
+| $U[x]$ | tập các điểm $y$ với $(x, y)$ thuộc lân cận đều $U$ | @sec:cplt-uniform |

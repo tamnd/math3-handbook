@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D11-olympiad-combinatorics/06-counting-twice/summary.md
-source_hash: "459f2ce0"
+source_hash: "5c6980f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $p_n(k)$ | số hoán vị của 1, ..., n có đúng k điểm bất động | @sec:dbc-weights |
+| $p_n(k)$ | số hoán vị của $1, \dots, n$ có đúng $k$ điểm bất động | @sec:dbc-weights |

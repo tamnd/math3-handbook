@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/09-abelian-categories/summary.md
-source_hash: "7b1d84d5"
+source_hash: "153ee416"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $A \oplus B$ | song tích của hai vật của một phạm trù tiền cộng tính | @sec:abc-additive |
-| $\ker f$ | hạt nhân của một cấu xạ f, một cấu xạ phổ dụng k với f k = 0 | @sec:abc-kernels |
-| $\operatorname{coker} f$ | đối hạt nhân của một cấu xạ f, một cấu xạ phổ dụng c với c f = 0 | @sec:abc-kernels |
-| $\operatorname{coim} f$ | đối ảnh của một cấu xạ f, đối hạt nhân của hạt nhân của nó | @sec:abc-abelian |
-| $\operatorname{im} f$ | ảnh của một cấu xạ f, hạt nhân của đối hạt nhân của nó | @sec:abc-abelian |
+| $\ker f$ | hạt nhân của một cấu xạ $f$, một cấu xạ phổ dụng $k$ với $f k = 0$ | @sec:abc-kernels |
+| $\operatorname{coker} f$ | đối hạt nhân của một cấu xạ $f$, một cấu xạ phổ dụng $c$ với $c f = 0$ | @sec:abc-kernels |
+| $\operatorname{coim} f$ | đối ảnh của một cấu xạ $f$, đối hạt nhân của hạt nhân của nó | @sec:abc-abelian |
+| $\operatorname{im} f$ | ảnh của một cấu xạ $f$, hạt nhân của đối hạt nhân của nó | @sec:abc-abelian |

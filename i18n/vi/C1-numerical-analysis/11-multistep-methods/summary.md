@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C1-numerical-analysis/11-multistep-methods/summary.md
-source_hash: "55a6b2d4"
+source_hash: "45e4065e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\rho(\zeta)$ | đa thức đặc trưng thứ nhất của một phương pháp đa bước tuyến tính | @sec:lmm-general |
 | $\sigma(\zeta)$ | đa thức đặc trưng thứ hai của một phương pháp đa bước tuyến tính | @sec:lmm-general |
-| $C_q$ | hằng số thứ q của một phương pháp đa bước tuyến tính, hệ số của h^q y^(q)(t) trong sai số địa phương của nó | @sec:lmm-general |
-| $\tau_{n + k}$ | sai số chặt cụt địa phương của một phương pháp đa bước tuyến tính tại bước n | @sec:lmm-general |
+| $C_q$ | hằng số thứ $q$ của một phương pháp đa bước tuyến tính, hệ số của $h^q y^{(q)}(t)$ trong sai số địa phương của nó | @sec:lmm-general |
+| $\tau_{n + k}$ | sai số chặt cụt địa phương của một phương pháp đa bước tuyến tính tại bước $n$ | @sec:lmm-general |

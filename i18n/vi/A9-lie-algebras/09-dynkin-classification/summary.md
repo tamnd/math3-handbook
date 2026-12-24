@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/09-dynkin-classification/summary.md
-source_hash: "4214e206"
+source_hash: "6aa488c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $C = (c_{ij})$ | ma trận Cartan, với phép ghép cặp của alpha_i và alpha_j ở vị trí (i, j) | @sec:dynk-cartan-matrix |
-| $T_{p,q,r}$ | cây có ba nhánh gồm p, q và r đỉnh với một đỉnh chung | @sec:dynk-classification-diagrams |
-| $E_6$, $E_7$, $E_8$, $F_4$ | các hệ nghiệm ngoại lệ ngoài G_2, và các sơ đồ của chúng | @sec:dynk-construction |
+| $C = (c_{ij})$ | ma trận Cartan, với phép ghép cặp của $\alpha_i$ và $\alpha_j$ ở vị trí $(i, j)$ | @sec:dynk-cartan-matrix |
+| $T_{p,q,r}$ | cây có ba nhánh gồm $p$, $q$ và $r$ đỉnh với một đỉnh chung | @sec:dynk-classification-diagrams |
+| $E_6$, $E_7$, $E_8$, $F_4$ | các hệ nghiệm ngoại lệ ngoài $G_2$, và các sơ đồ của chúng | @sec:dynk-construction |
 | $\theta$ | nghiệm cao nhất | @sec:dynk-construction |
-| $e_i$, $f_i$, $h_i$ | các phần tử sinh ứng với nghiệm đơn alpha_i | @sec:dynk-isomorphism |
-| $L(C)$ | đại số Lie với các hệ thức Serre của C | @sec:dynk-isomorphism |
+| $e_i$, $f_i$, $h_i$ | các phần tử sinh ứng với nghiệm đơn $\alpha_i$ | @sec:dynk-isomorphism |
+| $L(C)$ | đại số Lie với các hệ thức Serre của $C$ | @sec:dynk-isomorphism |
 | $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$, $\mathfrak{g}_2$ | các đại số Lie ngoại lệ | @sec:dynk-classification |
 | $N$ | số các nghiệm dương | @sec:dynk-classification |
 | $q(d)$ | dạng toàn phương của một quiver | @sec:dynk-ade |

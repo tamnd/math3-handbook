@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/07-root-systems/summary.md
-source_hash: "d1a37028"
+source_hash: "d3cce3e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,17 +21,17 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\langle v, \alpha \rangle$ | số 2(v, alpha)/(alpha, alpha), tuyến tính theo v | @sec:rsys-axioms |
-| $s_\alpha$ | phép phản xạ qua siêu phẳng trực giao với alpha | @sec:rsys-axioms |
-| $\Phi$ | một hệ nghiệm trong không gian euclid E | @sec:rsys-axioms |
-| $\alpha^\vee$ | đối nghiệm 2 alpha/(alpha, alpha) của một nghiệm alpha | @sec:rsys-axioms |
+| $\langle v, \alpha \rangle$ | số $2(v, \alpha)/(\alpha, \alpha)$, tuyến tính theo $v$ | @sec:rsys-axioms |
+| $s_\alpha$ | phép phản xạ qua siêu phẳng trực giao với $\alpha$ | @sec:rsys-axioms |
+| $\Phi$ | một hệ nghiệm trong không gian euclid $E$ | @sec:rsys-axioms |
+| $\alpha^\vee$ | đối nghiệm $2 \alpha/(\alpha, \alpha)$ của một nghiệm $\alpha$ | @sec:rsys-axioms |
 | $\Phi^\vee$ | hệ nghiệm đối ngẫu, tập các đối nghiệm | @sec:rsys-axioms |
 | $\Delta$ | một cơ sở nghiệm của một hệ nghiệm | @sec:rsys-bases |
 | $\Phi^+$ | tập các nghiệm dương đối với một cơ sở nghiệm | @sec:rsys-bases |
 | $\Phi^-$ | tập các nghiệm âm đối với một cơ sở nghiệm | @sec:rsys-bases |
-| $P_\alpha$ | siêu phẳng trực giao với một nghiệm alpha | @sec:rsys-chambers |
+| $P_\alpha$ | siêu phẳng trực giao với một nghiệm $\alpha$ | @sec:rsys-chambers |
 | $C(\Delta)$ | buồng cơ bản của một cơ sở nghiệm | @sec:rsys-chambers |
-| $\operatorname{ht}(\beta)$ | chiều cao của một nghiệm beta, tổng các hệ số của nó | @sec:rsys-heights |
+| $\operatorname{ht}(\beta)$ | chiều cao của một nghiệm $\beta$, tổng các hệ số của nó | @sec:rsys-heights |
 | $Q$ | dàn nghiệm | @sec:rsys-heights |
 | $G_2$ | hệ nghiệm hạng 2 với 12 nghiệm | @sec:rsys-rank-two |
-| $A_n$, $B_n$, $C_n$, $D_n$ | các hệ nghiệm cổ điển hạng n | @sec:rsys-classical |
+| $A_n$, $B_n$, $C_n$, $D_n$ | các hệ nghiệm cổ điển hạng $n$ | @sec:rsys-classical |

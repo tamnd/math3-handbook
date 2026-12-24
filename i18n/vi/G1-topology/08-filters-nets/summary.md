@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/08-filters-nets/summary.md
-source_hash: "13d07328"
+source_hash: "627b2202"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{N}(x)$ | bộ lọc lân cận của một điểm x | @sec:fil-filters |
+| $\mathcal{N}(x)$ | bộ lọc lân cận của một điểm $x$ | @sec:fil-filters |

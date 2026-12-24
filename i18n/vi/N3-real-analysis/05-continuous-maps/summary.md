@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N3-real-analysis/05-continuous-maps/summary.md
-source_hash: "6c718ed5"
+source_hash: "6f1b58cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\omega_f(\delta)$ | môđun liên tục của f, cận trên đúng của d(f(x), f(y)) trên các cặp với d(x, y) ≤ δ | @sec:mcont-uniform |
+| $\omega_f(\delta)$ | môđun liên tục của $f$, cận trên đúng của $d(f(x), f(y))$ trên các cặp với $d(x, y) \le \delta$ | @sec:mcont-uniform |

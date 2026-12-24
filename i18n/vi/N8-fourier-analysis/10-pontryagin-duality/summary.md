@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/10-pontryagin-duality/summary.md
-source_hash: "b21e67c1"
+source_hash: "9e0905d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\mathbb{T}$ | nhóm đường tròn, cho bằng các góc hoặc bằng các số có môđun 1 | @sec:pont-lca |
-| $f * g$ | tích chập đối với độ đo Haar của G | @sec:pont-lca |
-| $\hat G$ | nhóm đối ngẫu của G | @sec:pont-dual |
-| $W(K, \varepsilon)$ | các đặc trưng cách 1 ít hơn $\varepsilon$ trên K | @sec:pont-dual |
-| $\hat f(\chi)$ | biến đổi Fourier trên G | @sec:pont-fourier |
-| $e_x$ | phép lấy giá trị tại x, một đặc trưng của nhóm đối ngẫu | @sec:pont-duality |
-| $H^\perp$ | linh hóa tử của nhóm con H | @sec:pont-duality |
+| $f * g$ | tích chập đối với độ đo Haar của $G$ | @sec:pont-lca |
+| $\hat G$ | nhóm đối ngẫu của $G$ | @sec:pont-dual |
+| $W(K, \varepsilon)$ | các đặc trưng cách 1 ít hơn $\varepsilon$ trên $K$ | @sec:pont-dual |
+| $\hat f(\chi)$ | biến đổi Fourier trên $G$ | @sec:pont-fourier |
+| $e_x$ | phép lấy giá trị tại $x$, một đặc trưng của nhóm đối ngẫu | @sec:pont-duality |
+| $H^\perp$ | linh hóa tử của nhóm con $H$ | @sec:pont-duality |

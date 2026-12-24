@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/F5-computability/14-time/summary.md
-source_hash: "6578fa70"
+source_hash: "caf86a08"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 | $\mathrm{TIME}(t)$ | các tập được quyết định trong thời gian $O(t(n))$ trên một băng | @sec:pnp-invariance |
 | $\mathrm{BH}$, $\mathrm{BH}_2$ | bài toán dừng bị chặn, với cận trong hệ đơn phân và trong hệ nhị phân | @sec:pnp-feasible |
 | $z_{t, x, \sigma}$ | ô $x$ chứa $\sigma$ sau $t$ bước | @sec:pnp-cook-levin |
-| $\mathrm{P}^A$, $\mathrm{NP}^A$ | P và NP với lời sấm $A$ | @sec:pnp-relativize |
+| $\mathrm{P}^A$, $\mathrm{NP}^A$ | $\mathrm{P}$ và $\mathrm{NP}$ với lời sấm $A$ | @sec:pnp-relativize |

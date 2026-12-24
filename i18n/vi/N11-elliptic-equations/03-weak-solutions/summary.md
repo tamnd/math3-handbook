@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/03-weak-solutions/summary.md
-source_hash: "b817cef5"
+source_hash: "a727b23d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,13 +22,13 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $L$ | một toán tử eliptic cấp hai | @sec:ewk-definition |
-| $a_0$, $a_1$ | cận dưới và cận trên của một ma trận eliptic đều A, viết là a_0 và a_1 | @sec:ewk-definition |
-| $a(u, v)$ | dạng song tuyến tính của một toán tử eliptic, viết là a(u, v) | @sec:ewk-definition |
+| $a_0$, $a_1$ | cận dưới và cận trên của một ma trận eliptic đều $A$ | @sec:ewk-definition |
+| $a(u, v)$ | dạng song tuyến tính của một toán tử eliptic | @sec:ewk-definition |
 | $\ell$ | một phiếm hàm tuyến tính bị chặn, vế phải của một phương trình yếu | @sec:ewk-definition |
-| $D(u, v)$ | tích phân của tích các gradient của u và v, viết là D(u, v) | @sec:ewk-definition |
-| $H^{-1}(U)$ | không gian đối ngẫu của H_0^1(U), gồm các phiếm hàm tuyến tính bị chặn trên nó | @sec:ewk-dual |
-| $\Sigma$ | tập các số thực mu sao cho Lu = mu u có một nghiệm yếu khác 0 | @sec:ewk-fredholm |
-| $J(v)$ | năng lượng của v, có cực tiểu tại nghiệm yếu, viết là J(v) | @sec:ewk-energy |
-| $D^2 u$ | ma trận các đạo hàm cấp hai của u, viết là D^2 u | @sec:ewk-plate |
+| $D(u, v)$ | tích phân của tích các gradient của $u$ và $v$ | @sec:ewk-definition |
+| $H^{-1}(U)$ | không gian đối ngẫu của $H_0^1(U)$, gồm các phiếm hàm tuyến tính bị chặn trên nó | @sec:ewk-dual |
+| $\Sigma$ | tập các số thực $\mu$ sao cho $Lu = \mu u$ có một nghiệm yếu khác 0 | @sec:ewk-fredholm |
+| $J(v)$ | năng lượng của $v$, có cực tiểu tại nghiệm yếu | @sec:ewk-energy |
+| $D^2 u$ | ma trận các đạo hàm cấp hai của $u$ | @sec:ewk-plate |
 | $\mathcal{T}$ | một phép tam giác phân của một đa giác | @sec:ewk-fem |
 | $V_\mathcal{T}$ | các hàm liên tục, tuyến tính trên mỗi tam giác của một phép tam giác phân và bằng 0 trên biên | @sec:ewk-fem |

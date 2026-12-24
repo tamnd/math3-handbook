@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/05-lambda-calculus/summary.md
-source_hash: "85405b2f"
+source_hash: "a84f4560"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 | $M \to_\beta N$ | một bước β-rút gọn | @sec:lcalc-beta |
 | $M \twoheadrightarrow_\beta N$ | phép β-rút gọn trong không hoặc nhiều bước | @sec:lcalc-beta |
 | $M \mathrel{=_\beta} N$ | phép chuyển đổi β, quan hệ tương đương nhỏ nhất chứa phép β-rút gọn | @sec:lcalc-beta |
-| $\Omega$ | hạng thức (λx. x x)(λx. x x), chỉ rút gọn về chính nó | @sec:lcalc-beta |
+| $\Omega$ | hạng thức $(\lambda x.\, x x)(\lambda x.\, x x)$, chỉ rút gọn về chính nó | @sec:lcalc-beta |
 | $M \Rightarrow N$ | phép rút gọn song song các λ-hạng thức, co một tập bất kỳ các redex cùng lúc | @sec:lcalc-church-rosser |
-| $c_n$ | số Church của n, hạng thức λf x. f^n x | @sec:lcalc-numerals |
-| $\mathsf{Y}$ | tổ hợp tử điểm bất động của Curry λf. (λx. f (x x))(λx. f (x x)) | @sec:lcalc-fixed-points |
-| $\Theta$ | tổ hợp tử điểm bất động của Turing A A, với A = λx f. f (x x f) | @sec:lcalc-fixed-points |
-| $\mathsf{S}$ | tổ hợp tử λx y z. x z (y z) | @sec:lcalc-combinators |
-| $\mathsf{K}$ | tổ hợp tử λx y. x | @sec:lcalc-combinators |
+| $c_n$ | số Church của $n$, hạng thức $\lambda f x.\, f^n x$ | @sec:lcalc-numerals |
+| $\mathsf{Y}$ | tổ hợp tử điểm bất động của Curry $\lambda f.\, (\lambda x.\, f (x x))(\lambda x.\, f (x x))$ | @sec:lcalc-fixed-points |
+| $\Theta$ | tổ hợp tử điểm bất động của Turing $A A$, với $A = \lambda x f.\, f (x x f)$ | @sec:lcalc-fixed-points |
+| $\mathsf{S}$ | tổ hợp tử $\lambda x y z.\, x z (y z)$ | @sec:lcalc-combinators |
+| $\mathsf{K}$ | tổ hợp tử $\lambda x y.\, x$ | @sec:lcalc-combinators |

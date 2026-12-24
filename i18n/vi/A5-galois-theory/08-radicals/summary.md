@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/08-radicals/summary.md
-source_hash: "10eb91b7"
+source_hash: "03d92aed"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $N_{L/K}(\beta)$ | chuẩn của mở rộng của β, định thức của phép nhân với β | @sec:kumm-hilbert90 |
+| $N_{L/K}(\beta)$ | chuẩn của mở rộng của $\beta$, định thức của phép nhân với $\beta$ | @sec:kumm-hilbert90 |

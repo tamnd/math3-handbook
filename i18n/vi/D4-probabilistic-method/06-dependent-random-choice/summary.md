@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D4-probabilistic-method/06-dependent-random-choice/summary.md
-source_hash: "49c64574"
+source_hash: "040089fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $N(S)$ | lân cận chung của một tập đỉnh S | @sec:drch-opening |
-| $r(H)$ | số Ramsey của một đồ thị H | @sec:drch-ramsey |
-| $Q_d$ | hình lập phương chiều d, có 2^d đỉnh | @sec:drch-ramsey |
+| $N(S)$ | lân cận chung của một tập đỉnh $S$ | @sec:drch-opening |
+| $r(H)$ | số Ramsey của một đồ thị $H$ | @sec:drch-ramsey |
+| $Q_d$ | hình lập phương chiều $d$, có $2^d$ đỉnh | @sec:drch-ramsey |

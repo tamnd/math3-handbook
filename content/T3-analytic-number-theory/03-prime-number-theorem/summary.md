@@ -17,5 +17,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{li}(x)$ | the logarithmic integral, the integral of 1/log t from 2 to x | @sec:anpt-opening |
-| $M(x)$ | the sum of the Möbius function mu(n) over n at most x | @sec:anpt-mobius |
+| $\operatorname{li}(x)$ | the logarithmic integral, the integral of $1/\log t$ from 2 to $x$ | @sec:anpt-opening |
+| $M(x)$ | the sum of the Möbius function $\mu(n)$ over $n$ at most $x$ | @sec:anpt-mobius |

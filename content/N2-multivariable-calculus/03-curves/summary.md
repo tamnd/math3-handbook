@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\ell(\boldsymbol{\gamma}, P)$ | the length of the polygon inscribed in a curve with corners at the points of a partition P | @sec:cur-arc-length |
+| $\ell(\boldsymbol{\gamma}, P)$ | the length of the polygon inscribed in a curve with corners at the points of a partition $P$ | @sec:cur-arc-length |
 | $L(\boldsymbol{\gamma})$ | the arc length of a curve, the supremum of the lengths of its inscribed polygons | @sec:cur-arc-length |
-| $\kappa(s)$ | the curvature of a curve at the parameter s | @sec:cur-curvature |
+| $\kappa(s)$ | the curvature of a curve at the parameter $s$ | @sec:cur-curvature |
 | $\mathbf{T}(s)$ | the unit tangent vector of a regular curve | @sec:cur-frenet |
 | $\mathbf{N}(s)$ | the principal normal vector of a curve with positive curvature | @sec:cur-frenet |
-| $\mathbf{B}(s)$ | the binormal vector of a space curve, the cross product of T and N | @sec:cur-frenet |
-| $\tau(s)$ | the torsion of a space curve at the parameter s | @sec:cur-frenet |
+| $\mathbf{B}(s)$ | the binormal vector of a space curve, the cross product of $\mathbf{T}$ and $\mathbf{N}$ | @sec:cur-frenet |
+| $\tau(s)$ | the torsion of a space curve at the parameter $s$ | @sec:cur-frenet |

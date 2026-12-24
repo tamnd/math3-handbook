@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N13-harmonic-analysis/01-maximal-function/summary.md
-source_hash: "fc1de38e"
+source_hash: "221fd701"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $Mf$ | hàm cực đại Hardy-Littlewood của f | @sec:hmx-opening |
-| $\widetilde{M}f$ | hàm cực đại không tâm của f | @sec:hmx-opening |
+| $Mf$ | hàm cực đại Hardy-Littlewood của $f$ | @sec:hmx-opening |
+| $\widetilde{M}f$ | hàm cực đại không tâm của $f$ | @sec:hmx-opening |
 | $\mathcal{D}$ | tập mọi hình lập phương nhị phân | @sec:hmx-dyadic |
-| $M_d f$, $M_d^\mu f$ | hàm cực đại nhị phân, đối với độ đo Lebesgue và đối với một độ đo mu | @sec:hmx-dyadic |
-| $d_f$ | hàm phân phối của f | @sec:hmx-weak-spaces |
-| $L^{p,\infty}$ | không gian L^p yếu | @sec:hmx-weak-spaces |
+| $M_d f$, $M_d^\mu f$ | hàm cực đại nhị phân, đối với độ đo Lebesgue và đối với một độ đo $\mu$ | @sec:hmx-dyadic |
+| $d_f$ | hàm phân phối của $f$ | @sec:hmx-weak-spaces |
+| $L^{p,\infty}$ | không gian $L^p$ yếu | @sec:hmx-weak-spaces |
 | $M_c f$ | hàm cực đại trên các hình lập phương có tâm | @sec:hmx-comparison |
 | $M_+ f$, $M_- f$ | các hàm cực đại một phía trên đường thẳng | @sec:hmx-comparison |
-| $M_\mu f$ | hàm cực đại có tâm đối với một độ đo mu | @sec:hmx-besicovitch |
+| $M_\mu f$ | hàm cực đại có tâm đối với một độ đo $\mu$ | @sec:hmx-besicovitch |
 | $M_s f$ | hàm cực đại mạnh | @sec:hmx-strong |
 | $P_t$ | nhân Poisson của nửa không gian | @sec:hmx-kernels |

@@ -14,9 +14,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\rho(g)$ | a representation of a group G on a vector space V | @sec:rgal-opening |
-| $\mathrm{GL}(V)$ | the group of the invertible linear maps of a vector space V | @sec:rgal-opening |
-| $\operatorname{Hom}_G(V, W)$ | the intertwining maps from V to W | @sec:rgal-intertwiners |
-| $V^{*}$ | the dual space of V, with the dual representation | @sec:rgal-constructions |
-| $V^G$ | the invariant vectors of a representation V of G | @sec:rgal-invariants |
-| $\chi(g)$ | a character of G; in this chapter a linear character | @sec:rgal-invariants |
+| $\rho(g)$ | a representation of a group $G$ on a vector space $V$ | @sec:rgal-opening |
+| $\mathrm{GL}(V)$ | the group of the invertible linear maps of a vector space $V$ | @sec:rgal-opening |
+| $\operatorname{Hom}_G(V, W)$ | the intertwining maps from $V$ to $W$ | @sec:rgal-intertwiners |
+| $V^{*}$ | the dual space of $V$, with the dual representation | @sec:rgal-constructions |
+| $V^G$ | the invariant vectors of a representation $V$ of $G$ | @sec:rgal-invariants |
+| $\chi(g)$ | a character of $G$; in this chapter a linear character | @sec:rgal-invariants |

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S12-geometry-and-transformations/07-squares-and-roots/summary.md
-source_hash: "53351a91"
+source_hash: "c1394631"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\sqrt{a}$ | căn bậc hai của một số a >= 0, số >= 0 có bình phương bằng a | @sec:sqr-roots |
-| $\sqrt[3]{a}$ | căn bậc ba của một số a, số có lập phương bằng a | @sec:sqr-cubes |
+| $\sqrt{a}$ | căn bậc hai của một số $a \ge 0$, số $\ge 0$ có bình phương bằng $a$ | @sec:sqr-roots |
+| $\sqrt[3]{a}$ | căn bậc ba của một số $a$, số có lập phương bằng $a$ | @sec:sqr-cubes |

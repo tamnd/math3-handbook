@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/01-representations-modules/summary.md
-source_hash: "a721cadb"
+source_hash: "823eb0d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\rho(g)$ | một biểu diễn của nhóm G trên không gian vectơ V | @sec:rgal-opening |
-| $\mathrm{GL}(V)$ | nhóm các ánh xạ tuyến tính khả nghịch của không gian vectơ V | @sec:rgal-opening |
-| $\operatorname{Hom}_G(V, W)$ | các ánh xạ đan xen từ V tới W | @sec:rgal-intertwiners |
-| $V^{*}$ | không gian đối ngẫu của V, với biểu diễn đối ngẫu | @sec:rgal-constructions |
-| $V^G$ | các vectơ bất biến của một biểu diễn V của G | @sec:rgal-invariants |
-| $\chi(g)$ | một đặc trưng của G; trong chương này là một đặc trưng tuyến tính | @sec:rgal-invariants |
+| $\rho(g)$ | một biểu diễn của nhóm $G$ trên không gian vectơ $V$ | @sec:rgal-opening |
+| $\mathrm{GL}(V)$ | nhóm các ánh xạ tuyến tính khả nghịch của không gian vectơ $V$ | @sec:rgal-opening |
+| $\operatorname{Hom}_G(V, W)$ | các ánh xạ đan xen từ $V$ tới $W$ | @sec:rgal-intertwiners |
+| $V^{*}$ | không gian đối ngẫu của $V$, với biểu diễn đối ngẫu | @sec:rgal-constructions |
+| $V^G$ | các vectơ bất biến của một biểu diễn $V$ của $G$ | @sec:rgal-invariants |
+| $\chi(g)$ | một đặc trưng của $G$; trong chương này là một đặc trưng tuyến tính | @sec:rgal-invariants |

@@ -16,16 +16,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $F \dashv G$ | F is left adjoint to G | @sec:adj-definition |
-| $\eta$ | the unit of an adjunction, a natural transformation from the identity to G F | @sec:adj-definition |
-| $\varepsilon$ | the counit of an adjunction, a natural transformation from F G to the identity | @sec:adj-definition |
-| $G^{\mathrm{ab}}$ | the abelianization of a group G, its quotient by the commutator subgroup | @sec:adj-gallery |
-| $\mathbb{Z}[G]$ | the group ring of a group G | @sec:adj-gallery |
-| $R^{\times}$ | the group of units of a ring R | @sec:adj-gallery |
+| $F \dashv G$ | $F$ is left adjoint to $G$ | @sec:adj-definition |
+| $\eta$ | the unit of an adjunction, a natural transformation from the identity to $G F$ | @sec:adj-definition |
+| $\varepsilon$ | the counit of an adjunction, a natural transformation from $F G$ to the identity | @sec:adj-definition |
+| $G^{\mathrm{ab}}$ | the abelianization of a group $G$, its quotient by the commutator subgroup | @sec:adj-gallery |
+| $\mathbb{Z}[G]$ | the group ring of a group $G$ | @sec:adj-gallery |
+| $R^{\times}$ | the group of units of a ring $R$ | @sec:adj-gallery |
 | $\Delta$ | the diagonal functor from a category to its product with itself | @sec:adj-gallery |
-| $Z^Y$ | the set of maps from Y to Z | @sec:adj-gallery |
-| $f_\ast$ | the direct image of subsets under a map f | @sec:adj-gallery |
-| $f^\ast$ | the inverse image of subsets under a map f | @sec:adj-gallery |
+| $Z^Y$ | the set of maps from $Y$ to $Z$ | @sec:adj-gallery |
+| $f_\ast$ | the direct image of subsets under a map $f$ | @sec:adj-gallery |
+| $f^\ast$ | the inverse image of subsets under a map $f$ | @sec:adj-gallery |
 | $\forall_f$ | the right adjoint of the inverse image, the set of points whose whole fibre lies in a subset | @sec:adj-gallery |
-| $\beta X$ | the Stone-Čech compactification of a space X | @sec:adj-reflective |
-| $\lfloor r \rfloor$ | the floor of a real number r, the largest integer at most r | @sec:adj-galois |
+| $\beta X$ | the Stone-Čech compactification of a space $X$ | @sec:adj-reflective |
+| $\lfloor r \rfloor$ | the floor of a real number $r$, the largest integer at most $r$ | @sec:adj-galois |

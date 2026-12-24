@@ -14,6 +14,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{ord}_n(a)$ | the order of a unit modulo n, the least k with a^k = 1 | @sec:ord-order |
+| $\operatorname{ord}_n(a)$ | the order of a unit modulo $n$, the least $k$ with $a^k = 1$ | @sec:ord-order |
 | $\operatorname{ind}_g(a)$ | the index of a unit to the base of a primitive root, its discrete logarithm | @sec:ord-indices |
-| $\lambda_C(n)$ | the Carmichael function, the largest order of a unit modulo n | @sec:ord-carmichael |
+| $\lambda_C(n)$ | the Carmichael function, the largest order of a unit modulo $n$ | @sec:ord-carmichael |

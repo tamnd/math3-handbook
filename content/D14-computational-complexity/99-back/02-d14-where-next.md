@@ -22,7 +22,7 @@ In this book each polynomial is as good as any other. D26 asks for the exponent.
 
 ## C38 Quantum Computation
 
-Chapter 8 has one kind of circuit and a few algorithms. C38 has the whole theory. It has the quantum Fourier transform, the algorithm of Shor that factors numbers, and the algorithm of Grover for a list of any length. It also has the class QMA, the quantum form of NP. A real quantum computer makes errors. The milestone of C38 is a family of codes that corrects many errors and wastes few qubits. C38 needs C14 Information Theory and D5 as well.
+Chapter 8 has one kind of circuit and a few algorithms. C38 has the whole theory. It has the quantum Fourier transform, the algorithm of Shor that factors numbers, and the algorithm of Grover for a list of any length. It also has the class QMA, the quantum form of NP. A real quantum computer makes errors. The milestone of C38 is a family of codes that corrects many errors and wastes few qubits. C38 needs C14 Quantum Mechanics and D5 as well.
 
 ## A22 Constraint Satisfaction
 
@@ -38,7 +38,7 @@ Chapter 11 uses characters to test if a function is linear. D9 builds a full the
 
 ## D15 Randomized Algorithms
 
-Section 7.9 states that the permanent of a matrix with no negative entry has an approximation scheme. D15 proves it with a Markov chain on matchings. It also has algorithms for data that are too large to store. D15 needs D4, D12 and P4 Markov Chains and Mixing Times, and not this book.
+Section 7.9 states that the permanent of a matrix with no negative entry has an approximation scheme. D15 proves it with a Markov chain on matchings. It also has algorithms for data that are too large to store. D15 needs D4, D12 and P4 Stochastic Processes, and not this book.
 
 ## C9 Cryptography and C7 Combinatorial Optimization
 

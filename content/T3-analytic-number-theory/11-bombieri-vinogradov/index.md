@@ -8,7 +8,7 @@ There are 78498 primes up to $x = 10^6$. For a modulus $q$ they share $\varphi(q
 Dots: the largest error $|\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}|$ over the classes $a$ prime to $q$, for $x = 10^6$ and each $q \le 300$. Small dashes: the marks $\frac{\sqrt x}{\varphi(q)}$ below 180.
 :::
 
-All these errors are small, and the generalized Riemann hypothesis says that they always are. The hypothesis is not proved, not even for one large modulus. This chapter proves that the errors are small on average over the moduli. The sum of the largest errors for all $q$ up to nearly $\sqrt x$ is smaller than $x$ by any fixed power of $\log x$. In many applications this does the work of the hypothesis.
+All these errors are small, and the generalized Riemann hypothesis says that they always are. The hypothesis is not proved, not even for a single modulus. This chapter proves that the errors are small on average over the moduli. The sum of the largest errors for all $q$ up to nearly $\sqrt x$ is smaller than $x$ by any fixed power of $\log x$. In many applications this does the work of the hypothesis.
 
 ## Goals
 

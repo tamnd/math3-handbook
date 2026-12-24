@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/11-algebraic-closure/summary.md
-source_hash: "220849f9"
+source_hash: "23429cb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\overline{K}$ | một bao đóng đại số của trường K | @sec:aclo-closure |
-| $\operatorname{trdeg}_K L$ | bậc siêu việt của L trên K, lực lượng của một cơ sở siêu việt | @sec:aclo-bases |
+| $\overline{K}$ | một bao đóng đại số của trường $K$ | @sec:aclo-closure |
+| $\operatorname{trdeg}_K L$ | bậc siêu việt của $L$ trên $K$, lực lượng của một cơ sở siêu việt | @sec:aclo-bases |

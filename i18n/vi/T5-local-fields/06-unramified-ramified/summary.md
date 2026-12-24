@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/06-unramified-ramified/summary.md
-source_hash: "ad05dc65"
+source_hash: "79154164"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $K_n$ | mở rộng không phân nhánh bậc n của một trường địa phương K | @sec:lunr-local |
-| $K^{ur}$ | mở rộng không phân nhánh cực đại của K | @sec:lunr-maximal |
-| $L_0$ | mở rộng không phân nhánh lớn nhất của K trong L | @sec:lunr-maximal |
-| $d(L)$ | định giá của biệt thức của đa thức Eisenstein của một phần tử đơn trị hóa của L | @sec:lunr-finite |
+| $K_n$ | mở rộng không phân nhánh bậc $n$ của một trường địa phương $K$ | @sec:lunr-local |
+| $K^{ur}$ | mở rộng không phân nhánh cực đại của $K$ | @sec:lunr-maximal |
+| $L_0$ | mở rộng không phân nhánh lớn nhất của $K$ trong $L$ | @sec:lunr-maximal |
+| $d(L)$ | định giá của biệt thức của đa thức Eisenstein của một phần tử đơn trị hóa của $L$ | @sec:lunr-finite |

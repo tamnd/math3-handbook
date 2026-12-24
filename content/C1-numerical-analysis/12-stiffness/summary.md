@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $R(z)$ | the stability function of a method, the factor with y_1 = R(z) y_0 on the test equation y' = lambda y, z = h lambda | @sec:stf-regions |
-| $\mathcal{S}$ | the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded | @sec:stf-regions |
+| $R(z)$ | the stability function of a method, the factor with $y_1 = R(z) y_0$ on the test equation $y' = \lambda y$, $z = h\lambda$ | @sec:stf-regions |
+| $\mathcal{S}$ | the region of absolute stability of a method, the set of $z$ in $\mathbb{C}$ for which its solutions of $y' = \lambda y$ with $h \lambda = z$ stay bounded | @sec:stf-regions |
