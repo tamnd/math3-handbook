@@ -42,6 +42,8 @@ $$ (n+1)^{2^{16} \sqrt n / c} \cdot 2^{(1/2 + \varepsilon) n} \le 2^{(1/2 + 2 \v
 for all large $n$. This holds for each $\varepsilon \in (0, \frac12]$.
 :::
 
+For $n = 5$ one question is enough to see two containers (@fig:hcon-sum-free).
+
 ::: figure fig:hcon-sum-free {fig=d7-hcon-sum-free width=1}
 The 16 sum-free subsets of $[5]$ under two containers. The question is "is 1 a member?" If the answer is "yes", then 2 is excluded, because $1 + 1 = 2$. So the 5 sum-free sets with 1 lie in $\{1, 3, 4, 5\}$. The other 11 lie in $\{2, 3, 4, 5\}$. Both containers have sums, such as $1 + 3 = 4$ and $2 + 3 = 5$.
 :::
