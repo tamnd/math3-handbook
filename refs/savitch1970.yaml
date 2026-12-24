@@ -1,0 +1,12 @@
+key: savitch1970
+type: article
+authors: [Walter J. Savitch]
+title: "Relationships between nondeterministic and deterministic tape complexities"
+venue: "Journal of Computer and System Sciences"
+volume: "4"
+number: "2"
+pages: 177-192
+year: 1970
+doi: 10.1016/S0022-0000(70)80006-X
+open: false
+note: Proves that a deterministic machine needs at most the square of the space of a nondeterministic one, by a recursion on the middle of a path.

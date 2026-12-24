@@ -6191,3 +6191,115 @@
     vi: phương pháp chèn thêm ký hiệu
   home: D14/01-time-hierarchy/08-tihi-padding
   prerequisites: [ntime-class, complexity-class-exp]
+# Chapter 3 Space
+- id: space-class
+  term:
+    en: space class
+    vi: lớp không gian
+  forms:
+    en: [space classes]
+    vi: [các lớp không gian]
+  home: D14/03-space/02-spcx-classes
+  prerequisites: [multitape-time-class]
+- id: space-constructible-function
+  term:
+    en: space-constructible function
+    vi: hàm dựng được theo không gian
+  forms:
+    en: [space-constructible, space-constructible functions]
+    vi: [dựng được theo không gian, các hàm dựng được theo không gian]
+  home: D14/03-space/02-spcx-classes
+  prerequisites: [space-class]
+- id: configuration-graph
+  term:
+    en: graph of configurations
+    vi: đồ thị cấu hình
+  forms:
+    en: [graphs of configurations]
+    vi: [các đồ thị cấu hình]
+  home: D14/03-space/02-spcx-classes
+  prerequisites: [space-class]
+- id: complexity-class-l
+  term:
+    en: class L
+    vi: lớp L
+  home: D14/03-space/02-spcx-classes
+  prerequisites: [space-class]
+- id: complexity-class-nl
+  term:
+    en: class NL
+    vi: lớp NL
+  home: D14/03-space/02-spcx-classes
+  prerequisites: [space-class, ntime-class]
+- id: complexity-class-pspace
+  term:
+    en: class PSPACE
+    vi: lớp PSPACE
+  home: D14/03-space/02-spcx-classes
+  prerequisites: [space-class]
+- id: log-space-reduction
+  term:
+    en: log-space reduction
+    vi: phép quy dẫn không gian lôgarit
+  forms:
+    en: [log-space reductions]
+    vi: [các phép quy dẫn không gian lôgarit]
+  home: D14/03-space/03-spcx-log-space
+  prerequisites: [complexity-class-l]
+- id: directed-path-problem
+  term:
+    en: path problem in a directed graph
+    vi: bài toán đường đi trong đồ thị có hướng
+  forms:
+    en: [path problem]
+    vi: [bài toán đường đi]
+  home: D14/03-space/03-spcx-log-space
+  prerequisites: [complexity-class-nl]
+- id: savitch-theorem
+  term:
+    en: Savitch's theorem
+    vi: định lý Savitch
+  home: D14/03-space/04-spcx-savitch
+  prerequisites: [configuration-graph]
+- id: inductive-counting
+  term:
+    en: inductive counting
+    vi: phép đếm quy nạp
+  home: D14/03-space/05-spcx-counting
+  prerequisites: [configuration-graph]
+- id: immerman-szelepcsenyi-theorem
+  term:
+    en: Immerman-Szelepcsényi theorem
+    vi: định lý Immerman-Szelepcsényi
+  home: D14/03-space/05-spcx-counting
+  prerequisites: [inductive-counting]
+- id: quantified-boolean-formula
+  term:
+    en: quantified Boolean formula
+    vi: công thức Boole có lượng từ
+  forms:
+    en: [quantified Boolean formulas]
+    vi: [các công thức Boole có lượng từ]
+  home: D14/03-space/06-spcx-tqbf
+  prerequisites: [complexity-class-pspace]
+- id: generalized-geography
+  term:
+    en: generalized geography
+    vi: trò chơi địa danh tổng quát
+  home: D14/03-space/07-spcx-games
+  prerequisites: [quantified-boolean-formula]
+- id: tree-evaluation-problem
+  term:
+    en: tree evaluation problem
+    vi: bài toán tính giá trị cây
+  home: D14/03-space/08-spcx-tree
+  prerequisites: [space-class]
+- id: catalytic-register
+  term:
+    en: catalytic register
+    vi: thanh ghi xúc tác
+  forms:
+    en: [catalytic registers]
+    vi: [các thanh ghi xúc tác]
+  home: D14/03-space/08-spcx-tree
+  prerequisites: [tree-evaluation-problem]
