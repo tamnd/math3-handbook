@@ -9877,6 +9877,8 @@ symbols:
         meaning: 'the group of the real upper triangular n x n matrices with 1 on the diagonal'
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{n}'
+      - scope: F9/06-independence-of-ch
+        meaning: 'the symmetric submodel \{\tau_G : \tau \in \mathrm{HS}\}'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -14867,6 +14869,8 @@ symbols:
     local:
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{a}'
+      - scope: F9/06-independence-of-ch
+        meaning: 'the set of all rows of the generic table'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12

@@ -261,5 +261,67 @@ Let $\mathbb{P} = \operatorname{Fn}(\kappa \times \omega, 2)$, and let $\nu = \b
 :::
 
 ::: solution exr:cnch-lean
-LEANBLOCK
+```lean
+import Mathlib.Data.Finset.Card
+
+example (F : Finset (Finset ℕ)) (h2 : ∀ A ∈ F, A.card = 2) (h7 : 7 ≤ F.card) :
+    ∃ A ∈ F, ∃ B ∈ F, ∃ C ∈ F, A ≠ B ∧ A ≠ C ∧ B ≠ C ∧
+      A ∩ B = A ∩ C ∧ A ∩ B = B ∩ C := by
+  by_cases h : ∃ x, 2 < (F.filter (x ∈ ·)).card
+  · -- three pairs with a common point
+    obtain ⟨x, hx⟩ := h
+    have key : ∀ A ∈ F, ∀ B ∈ F, x ∈ A → x ∈ B → A ≠ B → A ∩ B = {x} := by
+      intro A hA B hB hxA hxB hne
+      refine (Finset.eq_of_subset_of_card_le (by simp [hxA, hxB]) ?_).symm
+      by_contra hc
+      rw [Finset.card_singleton, not_le] at hc
+      have hAB := Finset.eq_of_subset_of_card_le
+        (Finset.inter_subset_left (s₁ := A) (s₂ := B)) (by rw [h2 A hA]; omega)
+      have hBA := Finset.eq_of_subset_of_card_le
+        (Finset.inter_subset_right (s₁ := A) (s₂ := B)) (by rw [h2 B hB]; omega)
+      exact hne (hAB.symm.trans hBA)
+    obtain ⟨A, B, C, hA, hB, hC, hAB, hAC, hBC⟩ := Finset.two_lt_card_iff.mp hx
+    rw [Finset.mem_filter] at hA hB hC
+    have e1 := key A hA.1 B hB.1 hA.2 hB.2 hAB
+    have e2 := key A hA.1 C hC.1 hA.2 hC.2 hAC
+    have e3 := key B hB.1 C hC.1 hB.2 hC.2 hBC
+    exact ⟨A, hA.1, B, hB.1, C, hC.1, hAB, hAC, hBC, e1.trans e2.symm, e1.trans e3.symm⟩
+  · -- each pair meets at most three pairs, with itself
+    simp only [not_exists, not_lt] at h
+    have meet : ∀ A ∈ F, (F.filter (fun B => ¬ Disjoint A B)).card ≤ 3 := by
+      intro A hA
+      obtain ⟨a, b, -, hab⟩ := Finset.card_eq_two.mp (h2 A hA)
+      have ha : a ∈ A := by simp [hab]
+      have hb : b ∈ A := by simp [hab]
+      have hsub : F.filter (fun B => ¬ Disjoint A B) ⊆
+          F.filter (a ∈ ·) ∪ F.filter (b ∈ ·) := by
+        intro B hB
+        simp only [hab, Finset.mem_filter, Finset.mem_union, Finset.disjoint_insert_left,
+          Finset.disjoint_singleton_left] at hB ⊢
+        tauto
+      have hboth : 0 < (F.filter (a ∈ ·) ∩ F.filter (b ∈ ·)).card :=
+        Finset.card_pos.mpr ⟨A, by simp [hA, ha, hb]⟩
+      have := Finset.card_le_card hsub
+      have := Finset.card_union_add_card_inter (F.filter (a ∈ ·)) (F.filter (b ∈ ·))
+      have := h a
+      have := h b
+      omega
+    have ne : ∀ A ∈ F, ∀ B, Disjoint A B → A ≠ B := by
+      rintro A hA B hAB rfl
+      have := h2 A hA
+      simp_all
+    obtain ⟨A, hA⟩ := Finset.card_pos.mp (show 0 < F.card by omega)
+    obtain ⟨B, hB, hB'⟩ := Finset.exists_mem_notMem_of_card_lt_card
+      ((meet A hA).trans_lt (show 3 < F.card by omega))
+    have hAB : Disjoint A B := by simpa [hB] using hB'
+    obtain ⟨C, hC, hC'⟩ := Finset.exists_mem_notMem_of_card_lt_card
+      (((Finset.card_union_le _ _).trans (Nat.add_le_add (meet A hA) (meet B hB))).trans_lt
+        (show 3 + 3 < F.card by omega))
+    have hABC : Disjoint A C ∧ Disjoint B C := by simpa [hC] using hC'
+    refine ⟨A, hA, B, hB, C, hC, ne A hA B hAB, ne A hA C hABC.1, ne B hB C hABC.2, ?_, ?_⟩
+    · rw [Finset.disjoint_iff_inter_eq_empty.mp hAB, Finset.disjoint_iff_inter_eq_empty.mp hABC.1]
+    · rw [Finset.disjoint_iff_inter_eq_empty.mp hAB, Finset.disjoint_iff_inter_eq_empty.mp hABC.2]
+```
+
+The proof has the two cases of the text. If some point $x$ is in more than two members, take three of them. By `key`, any two of them have the intersection $\{x\}$: if it had two elements, it would be equal to both sets. If each point is in at most two members, then `meet` shows that at most three members of `F` meet a member `A`, with `A` itself among them. For $A = \{a, b\}$ these members contain $a$ or $b$, and `A` is counted in both lists. So $2 + 2 - 1 = 3$. There is a `B` outside this list, since $3 < 7$. There is a `C` outside the lists of `A` and `B`, since $3 + 3 < 7$. The three sets are pairwise disjoint, and all intersections are empty.
 :::
