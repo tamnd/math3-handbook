@@ -10,7 +10,7 @@ A. Sidorenko studied his inequality for bipartite graphs in the language of inte
 
 ## Where it goes
 
-The volume P5 Random Structures studies random graphs, and P8 Concentration and High Dimensions studies exchangeable arrays. Chapter 10 of this volume treats densities as the values of a positive homomorphism on an algebra, and lets a computer find the inequalities between them. Graphs with few edges, for example with $n^{3/2}$ edges, all have the limit 0 here. They need other limits.
+The volume D18 Random Graphs follows random graphs from the first subgraphs to Hamilton cycles. Graphs with few edges, for example with $n^{3/2}$ edges, all have the limit 0 here. They need other limits.
 
 ## Other books
 

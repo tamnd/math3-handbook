@@ -48,7 +48,7 @@ By @eq:glim-cut-steps we test the sets $I, J \in \{\emptyset, \{1\}, \{2\}, \{1,
 Each block has the area $\frac{1}{4}$, so $\lVert U \rVert_\square = \frac{0.4}{4} = 0.1$. The largest sum belongs to one block and not to the whole square. For comparison, $\lVert U \rVert_1 = \frac{1.3}{4} = 0.325$, and the edge densities differ by $\frac{0.3}{4} = 0.075$.
 :::
 
-@fig:glim-cut-norm shows a larger case, where the best sets are not intervals.
+@fig:glim-cut-norm shows a larger case, where the best set $T$ is not an interval.
 
 ::: figure fig:glim-cut-norm {fig=d7-glim-cut-norm width=1}
 The cut norm of a difference. (a), (b) Two step functions $W_1$ and $W_2$ with six blocks of length $\frac{1}{6}$. (c) The difference $U = W_1 - W_2$, red for positive values and blue for negative ones, and a pair of sets $S$ (rows) and $T$ (columns) with the largest integral in absolute value, found from all $64 \cdot 64$ pairs. The cells of $S \times T$ have a dark frame.
@@ -95,7 +95,7 @@ $$ \delta_\square(U, W) = \inf_\varphi \lVert U - W^\varphi \rVert_\square , $$ 
 where $\varphi$ runs over all rearrangements of $[0, 1]$. For graphs $G$ and $G'$ with at least one vertex we write $\delta_\square(G, W) = \delta_\square(W_G, W)$ and $\delta_\square(G, G') = \delta_\square(W_G, W_{G'})$.
 :::
 
-The two graphs may have different numbers of vertices, and the names of their vertices do not matter. By part 2 of @lem:glim-rearrange, $\delta_\square(U, W^\varphi) = \delta_\square(U, W)$ for each rearrangement $\varphi$.
+The two graphs may have different numbers of vertices, and the names of their vertices do not matter. Let $\varphi$ be a rearrangement. By part 1 of @lem:glim-rearrange, $\varphi \circ \chi$ runs over all rearrangements, up to null sets, when $\chi$ does. So $\delta_\square(U, W^\varphi) = \delta_\square(U, W)$.
 
 ::: proposition prop:glim-pseudometric (The rules of a distance)
 For graphons $U$, $V$ and $W$ we have $\delta_\square(U, W) = \delta_\square(W, U)$ and $\delta_\square(U, W) \le \delta_\square(U, V) + \delta_\square(V, W)$. Moreover $\delta_\square(U, W) \le \lVert U - W \rVert_\square \le \lVert U - W \rVert_1$.

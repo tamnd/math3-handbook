@@ -52,7 +52,7 @@ We use $\log u \le u - 1$ for $u > 0$. With $\frac{1}{u}$ in place of $u$ it giv
 *Part 2.* Let $c = \int F$, which is positive. On $\{f > 0\}$ we have $f \log \frac{F}{c f} \le f \big( \frac{F}{cf} - 1 \big) = \frac{F}{c} - f$. The integral of the right side is at most $1 - 1 = 0$. So $\int_{\{f > 0\}} f \log \frac{F}{f} - \log c \le 0$.
 :::
 
-Part 1 says that a density $g$ that is not constant has, on the average for its own distribution, values above 1. Part 2 is Jensen's inequality for the logarithm.
+Part 2 is Jensen's inequality for the logarithm.
 
 Let $W$ be a graphon with $p = t(K_2, W) > 0$. The function $m(x) = \frac{d_W(x)}{p}$ is a probability density on $[0, 1]$. We choose a random edge: the pair $(x, y)$ with the density $\frac{W(x, y)}{p}$. Then $x$ and $y$ both have the density $m$, and for given $x$ the point $y$ has the density
 $$ \kappa(y \mid x) = \frac{W(x, y)}{d_W(x)} \quad \text{if } d_W(x) > 0 , \qquad \kappa(y \mid x) = 0 \quad \text{if } d_W(x) = 0 . $$ {#eq:glim-kernel}

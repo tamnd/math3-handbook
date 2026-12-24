@@ -66,6 +66,6 @@ The densities go to $\frac{1}{4}$, $\frac{1}{27}$ and $\frac{1}{81}$. The value 
 
 ::: check chk:glim-computing
 1. Number the vertices of the 6-cycle $1, 2, \dots, 6$ in their order on the cycle, or let the vertices of one side come first. How large are the sets $S_v$ in the two cases?
-2. Let $U$ be the step function with the values $1, -1, -1, 1$ in two rows. What does the local search find if it starts with $J = \{1, 2\}$? What does it find for $J = \{1\}$?
+2. Let $U$ be the step function with two blocks of length $\frac{1}{2}$ and the values $u_{11} = u_{22} = 1$ and $u_{12} = u_{21} = -1$. What does the local search find if it starts with $J = \{1, 2\}$? What does it find for $J = \{1\}$?
 3. What is the expected value of $t(K_2, \mathbb{G}(20, W))$ for $W(x, y) = xy$?
 :::

@@ -10,7 +10,7 @@ title: Summary
 - All densities converge if and only if the sequence converges in the cut distance. Two graphons with the same densities have cut distance 0 (@thm:glim-equivalence).
 - A theorem on graphs with an $\varepsilon$ and a $\delta$ can be proved on a limit of counterexamples. Examples are the removal lemma (@thm:glim-removal) and stability for triangle-free graphs (@prop:glim-stability). Quasirandom graphs are the graphs with a constant limit (@prop:glim-quasirandom).
 - A graph $H$ has the Sidorenko property if $t(H, W) \ge t(K_2, W)^{e(H)}$ for all graphons $W$ (@def:glim-sidorenko). Forests, even cycles and complete bipartite graphs have it (@prop:glim-sidorenko-basic), and so has every bipartite graph with a vertex that is adjacent to the whole other side (@thm:glim-cfs).
-- Sidorenko's conjecture says that every bipartite graph has the property. The forcing conjecture says that for a bipartite graph with a cycle equality holds only for constants (@def:glim-forcing, @prop:glim-forcing). For the 4-cycle this is true (@exr:glim-c4-equality).
+- Sidorenko's conjecture says that every bipartite graph has the property. The forcing conjecture says that for a bipartite graph with a cycle equality holds only for constants (@def:glim-forcing, @prop:glim-forcing). A preprint of September 2026, not refereed, claims that both conjectures are false (@sec:glim-status). For the 4-cycle this is true (@exr:glim-c4-equality).
 
 ## Symbols
 
