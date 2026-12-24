@@ -87,7 +87,7 @@ A sequence of graphs $G_n$ is called *convergent* if the numbers $t(H, G_n)$ con
 @fig:glim-triangle shows this for two numbers. The map $W \mapsto (t(K_2, W), t(K_3, W))$ is continuous on a compact space, so its image is a closed set in the plane. The points of graphs approach the point of their limit.
 
 ::: figure fig:glim-triangle {fig=d7-glim-triangle width=1}
-Edge density and triangle density. (a) The small gray dots are the points $(t(K_2, G), t(K_3, G))$ of all graphs with 2 to 6 vertices. The upper curve is $t^{3/2}$, a bound for all graphons. (b) The part around the edge density $\frac{1}{2}$. The black dots belong to the three sequences of @fig:glim-opening with 10, 20, 40, 80 and 160 vertices. The red rings are the limit points $(\frac{1}{2}, \frac{1}{4})$, $(\frac{1}{2}, \frac{1}{6})$ and $(\frac{1}{2}, \frac{1}{8})$, from the top to the bottom.
+Edge density and triangle density. (a) The small gray dots are the points $(t(K_2, G), t(K_3, G))$ of all graphs with 2 to 6 vertices. The upper curve is $t^{3/2}$, a bound for all graphons. (b) The part in the frame of (a), around the edge density $\frac{1}{2}$. The black dots belong to the three sequences of @fig:glim-opening with 10, 20, 40, 80 and 160 vertices. The red rings are the limit points $(\frac{1}{2}, \frac{1}{4})$, $(\frac{1}{2}, \frac{1}{6})$ and $(\frac{1}{2}, \frac{1}{8})$, from the top to the bottom.
 :::
 
 ::: check chk:glim-sampling
