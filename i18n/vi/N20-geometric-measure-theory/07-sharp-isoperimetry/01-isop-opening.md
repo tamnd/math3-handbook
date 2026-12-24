@@ -26,7 +26,7 @@ Jakob Steiner đưa ra các chứng minh hình học vào khoảng năm 1838 [@s
 
 Đây có phải là một chứng minh không? Hãy so sánh nó với lập luận sau. Nếu một số nguyên $k \ge 1$ khác $1$ thì $k^2 > k$, nên $k$ không phải là số nguyên lớn nhất. Do đó $1$ là số nguyên lớn nhất. Câu thứ nhất đúng, còn kết luận thì sai. Điều còn thiếu là một chứng minh rằng có một số lớn nhất. Cũng như vậy, lập luận của Steiner chứng tỏ rằng hình tốt nhất phải là hình tròn, nếu có một hình tốt nhất.
 
-Với các hình lồi trong mặt phẳng, các kết quả của Chương 6 lấp chỗ hổng này. Một hình lồi có biên dài $L$ thì có đường kính không quá $\frac L2$, vì biên của nó đi từ một trong hai điểm đến điểm kia rồi quay lại. Vậy sau các phép tịnh tiến, mọi hình này nằm trong một hình tròn. Lấy một dãy các hình như vậy có diện tích tiến tới cận trên đúng $A_0$ của mọi diện tích. Theo phần 3 của @thm:fper-compactness, một dãy con hội tụ đến một tập $E$ với $|E| = A_0$ và $P(E) \le L$.
+Với các hình lồi trong mặt phẳng, các kết quả của Chương 6 lấp chỗ hổng này. Một hình lồi có biên dài $L$ thì có đường kính không quá $\frac L2$, vì biên của nó đi từ một trong hai điểm đến điểm kia rồi quay lại. Vậy sau các phép tịnh tiến, mọi hình này nằm trong cùng một hình tròn. Lấy một dãy các hình như vậy có diện tích tiến tới cận trên đúng $A_0$ của mọi diện tích. Theo phần 3 của @thm:fper-compactness, một dãy con hội tụ đến một tập $E$ với $|E| = A_0$ và $P(E) \le L$.
 
 Trong $\mathbb{R}^n$ và với các tập không lồi có một vấn đề mới: các phần của các tập có thể chạy ra vô cực, và khi đó giới hạn mất thể tích. Ta đi một con đường khác. Mục 7.3 so sánh trực tiếp mỗi tập với hình cầu, nên nó không cần định lý tồn tại nào. Phép đối xứng hóa trở lại khi ta hỏi những tập nào cho dấu bằng.
 
