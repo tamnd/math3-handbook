@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/01-sobolev-spaces/summary.md
-source_hash: "83d975f1"
+source_hash: "23bc3b2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $V \Subset U$ | bao đóng của V compact và nằm trong U | @sec:esb-weak |
-| $W^{k,p}(U)$ | không gian Sobolev gồm các hàm trong L^p(U) có đạo hàm yếu tới cấp k trong L^p(U) | @sec:esb-spaces |
-| $H^k(U)$ | không gian Sobolev W^{k,2}(U) của một tập mở U | @sec:esb-spaces |
-| $W_0^{k,p}(U)$ | bao đóng của các hàm thử trên U trong không gian Sobolev W^{k,p}(U) | @sec:esb-spaces |
-| $H_0^k(U)$ | bao đóng của các hàm thử trên U trong không gian Sobolev H^k(U) | @sec:esb-spaces |
-| $u_+$ | phần dương max(u, 0) của một hàm u | @sec:esb-calculus |
-| $u_-$ | phần âm max(-u, 0) của một hàm u | @sec:esb-calculus |
+| $V \Subset U$ | bao đóng của $V$ compact và nằm trong $U$ | @sec:esb-weak |
+| $W^{k,p}(U)$ | không gian Sobolev gồm các hàm trong $L^p(U)$ có đạo hàm yếu tới cấp $k$ trong $L^p(U)$ | @sec:esb-spaces |
+| $H^k(U)$ | không gian Sobolev $W^{k,2}(U)$ của một tập mở $U$ | @sec:esb-spaces |
+| $W_0^{k,p}(U)$ | bao đóng của các hàm thử trên $U$ trong không gian Sobolev $W^{k,p}(U)$ | @sec:esb-spaces |
+| $H_0^k(U)$ | bao đóng của các hàm thử trên $U$ trong không gian Sobolev $H^k(U)$ | @sec:esb-spaces |
+| $u_+$ | phần dương $\max(u, 0)$ của một hàm $u$ | @sec:esb-calculus |
+| $u_-$ | phần âm $\max(-u, 0)$ của một hàm $u$ | @sec:esb-calculus |
 | $T$ | toán tử vết, cho các giá trị biên của một hàm Sobolev | @sec:esb-traces |

@@ -1,7 +1,7 @@
 ---
 title: "Điều gì là điển hình?"
 source: content/N16-ergodic-theory/04-mixing/08-wmx-generic.md
-source_hash: "b86ec910"
+source_hash: "efec9cfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vậy theo nghĩa này phần lớn các ánh xạ giống như phép biến đ�
 
 Hai bàn bi-a là những ví dụ như vậy. Trong bàn thứ nhất, một quả bóng chuyển động trên một xuyến phẳng có các vật cản hình tròn. Sinai nghiên cứu những bàn như thế, với cạnh cong về phía quả bóng tại mỗi điểm. Ông chứng minh rằng chúng ergodic và có một tính chất kéo theo tính trộn [@sinai1970]. Bàn thứ hai là sân vận động của @fig:apm-stadium, gồm hai nửa đường tròn nối với nhau bằng hai đoạn thẳng. Cạnh của nó cong theo chiều ngược lại. Bunimovich chứng minh rằng nó cũng ergodic và trộn [@bunimovich1979].
 
-Mỗi hệ trộn có trộn bậc $3$ hay không vẫn là một câu hỏi mở. Với các ví dụ của chương này câu trả lời là có.
+Mỗi hệ trộn có trộn bậc $3$ hay không? Tính đến tháng 12 năm 2026 chưa có câu trả lời nào đã được bình duyệt (@sec:wmx-orders). Với các ví dụ của chương này câu trả lời là có.
 
 ::: check chk:wmx-generic
 1. Cho $R_\alpha$ là một phép quay của $[0, 1)$ và $\alpha_j \to \alpha$. Có phải $R_{\alpha_j} \to R_\alpha$ trong tôpô yếu không?

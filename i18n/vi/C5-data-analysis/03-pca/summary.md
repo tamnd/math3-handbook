@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C5-data-analysis/03-pca/summary.md
-source_hash: "71e8dfeb"
+source_hash: "ccf9790f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $V_k$ | ma trận p nhân k gồm k vectơ tải đầu tiên | @sec:eym-svd |
+| $V_k$ | ma trận $p$ nhân $k$ gồm $k$ vectơ tải đầu tiên | @sec:eym-svd |
 | $A_k$ | SVD cắt cụt hạng $k$ của một ma trận $A$ | @sec:eym-svd |
-| $\Phi(x)$ | một hàm cỡ đối xứng, một chuẩn trên R^nu bất biến dưới các phép hoán vị và các phép đổi dấu | @sec:eym-milestone |
+| $\Phi(x)$ | một hàm cỡ đối xứng, một chuẩn trên $\mathbb{R}^\nu$ bất biến dưới các phép hoán vị và các phép đổi dấu | @sec:eym-milestone |
 | $\lVert A \rVert_*$ | chuẩn hạt nhân của một ma trận, tổng các giá trị kỳ dị của nó | @sec:eym-milestone |
-| $B$ | ma trận quy tâm kép -JDJ/2 của một ma trận D gồm các bình phương khoảng cách | @sec:eym-mds |
+| $B$ | ma trận quy tâm kép $-JDJ/2$ của một ma trận $D$ gồm các bình phương khoảng cách | @sec:eym-mds |

@@ -1,7 +1,7 @@
 ---
 title: "Định lý thứ ba của Lie"
 source: content/G12-lie-groups/04-lie-correspondence/05-lcor-third.md
-source_hash: "7591be39"
+source_hash: "217bb767"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $$ [(X, s), (Y, t)] = ([X, Y] + s[x, Y] - t[x, X], \, 0) . $$
 Chứng minh của trường hợp 2 cho nhiều hơn thế. Ở mỗi bước, đa tạp là $N \times \mathbb{R}$. Vậy một nhóm Lie đơn liên có đại số giải được với số chiều $d$ vi phôi với $\mathbb{R}^d$.
 
 ::: pitfall pit:lcor-ado (Điều mà định lý Ado không nói)
-Định lý Ado làm cho mỗi *đại số* thành một đại số các ma trận. Nó không làm cho *nhóm* đơn liên thành một nhóm các ma trận. Nhóm con của $GL(V)$ trong chứng minh có đúng đại số cần tìm, nhưng nhóm phủ phổ dụng của nó có thể không có biểu diễn trung thành nào. Mục 4.7 có một ví dụ.
+Định lý Ado làm cho mỗi *đại số* hữu hạn chiều thành một đại số các ma trận. Nó không làm cho *nhóm* đơn liên thành một nhóm các ma trận. Nhóm con của $GL(V)$ trong chứng minh có đúng đại số cần tìm, nhưng nhóm phủ phổ dụng của nó có thể không có biểu diễn trung thành nào. Mục 4.7 có một ví dụ.
 :::
 
 ## Mọi nhóm liên thông có cùng một đại số

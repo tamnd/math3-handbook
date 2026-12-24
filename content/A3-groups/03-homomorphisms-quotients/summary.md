@@ -18,11 +18,11 @@ title: Summary
 | --- | --- | --- |
 | $\ker \varphi$ | the kernel of a homomorphism | @sec:hom-homomorphisms |
 | $\operatorname{im} \varphi$ | the image of a homomorphism | @sec:hom-homomorphisms |
-| $\operatorname{Aut}(G)$ | the automorphisms of G | @sec:hom-automorphisms |
-| $c_g$ | conjugation by g, the map x to g x g inverse | @sec:hom-automorphisms |
-| $\operatorname{Inn}(G)$ | the inner automorphisms of G | @sec:hom-automorphisms |
-| $Z(G)$ | the center of G | @sec:hom-automorphisms |
-| $N \trianglelefteq G$ | N is a normal subgroup of G | @sec:hom-normal |
-| $G/N$ | the quotient group of G by a normal subgroup N | @sec:hom-quotients |
-| $[a, b]$ | the commutator a b a inverse b inverse | @sec:hom-abelianization |
-| $G'$ | the commutator subgroup of G | @sec:hom-abelianization |
+| $\operatorname{Aut}(G)$ | the automorphisms of $G$ | @sec:hom-automorphisms |
+| $c_g$ | conjugation by $g$, the map $x \mapsto g x g^{-1}$ | @sec:hom-automorphisms |
+| $\operatorname{Inn}(G)$ | the inner automorphisms of $G$ | @sec:hom-automorphisms |
+| $Z(G)$ | the center of $G$ | @sec:hom-automorphisms |
+| $N \trianglelefteq G$ | $N$ is a normal subgroup of $G$ | @sec:hom-normal |
+| $G/N$ | the quotient group of $G$ by a normal subgroup $N$ | @sec:hom-quotients |
+| $[a, b]$ | the commutator $a b a^{-1} b^{-1}$ | @sec:hom-abelianization |
+| $G'$ | the commutator subgroup of $G$ | @sec:hom-abelianization |

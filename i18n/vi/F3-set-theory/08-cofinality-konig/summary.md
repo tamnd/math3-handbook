@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-set-theory/08-cofinality-konig/summary.md
-source_hash: "78fc0b13"
+source_hash: "20e142d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{cf} \alpha$ | độ đồng cuối của alpha | @sec:cof-cofinality |
+| $\operatorname{cf} \alpha$ | độ đồng cuối của $\alpha$ | @sec:cof-cofinality |
 | $\mathsf{CH}$ | giả thuyết continuum | @sec:cof-continuum |
 | $\mathsf{GCH}$ | giả thuyết continuum suy rộng | @sec:cof-continuum |

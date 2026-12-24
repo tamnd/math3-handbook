@@ -15,7 +15,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\delta$ | the connecting morphism of a long exact sequence | @sec:lexh-sequence |
-| ${}_nM$ | the n-torsion of an abelian group | @sec:lexh-bockstein |
+| ${}_nM$ | the $n$-torsion of an abelian group | @sec:lexh-bockstein |
 | $\beta$ | the Bockstein homomorphism | @sec:lexh-bockstein |
 | $\operatorname{cone}(f)$ | the cone of a morphism, with the morphisms $\iota$ and $\pi$ | @sec:lexh-cone |
 | $\operatorname{cyl}(f)$ | the cylinder of a morphism | @sec:lexh-ses-cone |

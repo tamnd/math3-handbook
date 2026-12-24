@@ -15,15 +15,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $J_m$ | the Bessel function of the integer order m | @sec:psv-disc |
-| $j_{m,k}$ | the positive zero number k of the Bessel function J_m | @sec:psv-disc |
-| $\mathcal{H}_l$ | the harmonic homogeneous polynomials of degree l on R³ | @sec:psv-sphere |
-| $P_l$ | the Legendre polynomial of degree l | @sec:psv-sphere |
-| $Y_l$ | the part of degree l of a function on the sphere | @sec:psv-sphere |
-| $V(U)$ | the energy space of the open set U | @sec:psv-general |
-| $D(u, v)$ | the integral of the product of the gradients of u and v | @sec:psv-general |
-| $\lambda_k$ | the Dirichlet eigenvalue number k, in increasing order with repetition | @sec:psv-general |
-| $\varphi_k$ | the eigenfunction for the Dirichlet eigenvalue number k, with norm 1 | @sec:psv-general |
-| $e^{t\Delta}$ | the map from the start to the solution of the heat equation at the time t | @sec:psv-evolution |
-| $N(\lambda)$ | the number of the Dirichlet eigenvalues that are at most λ | @sec:psv-minmax |
-| $\lambda_1^h$ | the smallest eigenvalue of the five-point matrix with the step h | @sec:psv-computing |
+| $J_m$ | the Bessel function of the integer order $m$ | @sec:psv-disc |
+| $j_{m,k}$ | the positive zero number $k$ of the Bessel function $J_m$ | @sec:psv-disc |
+| $\mathcal{H}_l$ | the harmonic homogeneous polynomials of degree $l$ on $\mathbb{R}^3$ | @sec:psv-sphere |
+| $P_l$ | the Legendre polynomial of degree $l$ | @sec:psv-sphere |
+| $Y_l$ | the part of degree $l$ of a function on the sphere | @sec:psv-sphere |
+| $V(U)$ | the energy space of the open set $U$ | @sec:psv-general |
+| $D(u, v)$ | the integral of the product of the gradients of $u$ and $v$ | @sec:psv-general |
+| $\lambda_k$ | the Dirichlet eigenvalue number $k$, in increasing order with repetition | @sec:psv-general |
+| $\varphi_k$ | the eigenfunction for the Dirichlet eigenvalue number $k$, with norm 1 | @sec:psv-general |
+| $e^{t\Delta}$ | the map from the start to the solution of the heat equation at the time $t$ | @sec:psv-evolution |
+| $N(\lambda)$ | the number of the Dirichlet eigenvalues that are at most $\lambda$ | @sec:psv-minmax |
+| $\lambda_1^h$ | the smallest eigenvalue of the five-point matrix with the step $h$ | @sec:psv-computing |

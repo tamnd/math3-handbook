@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $*$, $\square$, $\triangle$ | the sorts of the system λU⁻ of Hurkens | @sec:univ-girard-paradox |
+| $*$, $\square$, $\triangle$ | the sorts of the system $\lambda U^-$ of Hurkens | @sec:univ-girard-paradox |
 | $\mathrm{El}$ | the decoding of a universe à la Tarski | @sec:univ-hierarchy |
 | $\mathrm{imax}\,l\,m$ | the level that is 0 if $m$ is 0, and the maximum of $l$ and $m$ otherwise | @sec:univ-levels |
 | $[\![l]\!]_\rho$ | the value of a level expression at a valuation $\rho$ | @sec:univ-levels |

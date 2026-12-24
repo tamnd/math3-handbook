@@ -1,7 +1,7 @@
 ---
 title: "Giải tích Fourier trên các nhóm abel hữu hạn và biến đổi Fourier nhanh"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/index.md
-source_hash: "4d3c4d8e"
+source_hash: "16764717"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Sau chương này, bạn có thể:
 
 - tìm mọi đặc trưng của một nhóm abel hữu hạn được cho dưới dạng tích của các nhóm cyclic;
 - khai triển một hàm trên một nhóm như vậy theo các đặc trưng của nó, và chứng minh công thức nghịch đảo, đẳng thức Plancherel và quy tắc tích chập;
-- viết hàm chỉ thị của một lớp đồng dư thành một tổng các đặc trưng Dirichlet, và nói điều này dẫn tới các số nguyên tố trong cấp số cộng như thế nào;
+- viết hàm chỉ thị của một lớp đồng dư thành một tổ hợp tuyến tính các đặc trưng Dirichlet, và nói điều này dẫn tới các số nguyên tố trong cấp số cộng như thế nào;
 - chéo hóa các ma trận tuần hoàn, tính một biến đổi Walsh-Hadamard, và chặn thời gian mà một bước ngẫu nhiên cần để trộn;
 - suy ra biến đổi Fourier nhanh cơ số 2, đếm số phép nhân của nó, và lập trình nó bằng đệ quy và tại chỗ;
 - nhân các đa thức và các số nguyên bằng ba biến đổi.

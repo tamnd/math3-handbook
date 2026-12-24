@@ -45,7 +45,7 @@ This is **Serre duality** for divisors on a compact Riemann surface. For the pro
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 If $f \in L(A)$ and $r \in \mathcal{R}(D - A)$, then $f r \in \mathcal{R}(D)$, since $-A(p) - (D(p) - A(p)) = -D(p)$. So $f \varphi$ is $0$ on $\mathcal{R}(D - A)$ and on $\mathcal{M}(X)$: it is a functional on $H^1(D - A)$. For the functional $\varphi_\omega(r) = \langle r, \omega \rangle$ of a differential, $f \varphi_\omega = \varphi_{f \omega}$.
 
-::: lemma lem:rroc-functionals (Two functionals differ by a function) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
+::: lemma lem:rroc-functionals (Two functionals differ by a factor) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
 Let $\varphi_1$ and $\varphi_2$ be nonzero functionals on $H^1(D)$. There are nonzero $f_1, f_2 \in \mathcal{M}(X)$ with $f_1 \varphi_1 = f_2 \varphi_2$.
 :::
 

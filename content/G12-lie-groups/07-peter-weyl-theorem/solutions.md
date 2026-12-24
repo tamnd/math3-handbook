@@ -126,7 +126,7 @@ The law of one step is invariant under conjugation. The mean of $\chi_{2l}$ is t
 $$ r_l = \frac1{2l + 1}\int_0^\pi \chi_{2l}(\theta)\,w(\theta) \, d\theta . $$
 For $w = \frac1\pi$ all terms $2\cos j\theta$ of $\chi_{2l}$ have the integral $0$. So $r_l = \frac1{2l + 1}$. These are the absolute values of the factors for turns by $90^\circ$. So $B_n$ and the bound are the same.
 
-Let $r_l = 0$ for all $l \ge 1$. The function $w_0 = (1 - \cos\theta)/\pi$ has this property too, because it belongs to Haar measure. So $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$ for all $l \ge 0$. The functions $\chi_0$ and $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ span all polynomials in $\cos\theta$, and by @cor:sw-trigonometric these are dense in the continuous functions on $[0, \pi]$. So $w$ and $w_0$ give each continuous function the same integral, and $w = w_0$ almost everywhere. Only for the density $(1 - \cos\theta)/\pi$ are all factors $0$. Then one step already has the law $\mu_G$.
+Let $r_l = 0$ for all $l \ge 1$. The function $w_0 = (1 - \cos\theta)/\pi$ has this property too, because it belongs to Haar measure. So $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$ for all $l \ge 0$. The functions $\chi_0$ and $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ span all polynomials in $\cos\theta$, and by @cor:sw-trigonometric these are dense in the continuous functions on $[0, \pi]$. So $w$ and $w_0$ give each continuous function the same integral, and $w = w_0$ almost everywhere. Only for the density $(1 - \cos\theta)/\pi$ are all factors with $l \ge 1$ equal to $0$. Then one step already has the law $\mu_G$.
 :::
 
 ::: solution exr:pewe-countable

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/06-group-cohomology/summary.md
-source_hash: "27b5eedc"
+source_hash: "0644094b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $I_G$ | iđêan bổ sung của vành nhóm của G | @sec:grco-definition |
-| $A^G$ | nhóm bất biến của một G-môđun A, gồm các phần tử mà G cố định | @sec:grco-definition |
-| $A_G$ | nhóm đối bất biến của một G-môđun A, tức môđun thương lớn nhất của nó mà trên đó G cố định mọi phần tử | @sec:grco-definition |
+| $I_G$ | iđêan bổ sung của vành nhóm của $G$ | @sec:grco-definition |
+| $A^G$ | nhóm bất biến của một $G$-môđun $A$, gồm các phần tử mà $G$ cố định | @sec:grco-definition |
+| $A_G$ | nhóm đối bất biến của một $G$-môđun $A$, tức môđun thương lớn nhất của nó mà trên đó $G$ cố định mọi phần tử | @sec:grco-definition |
 | $H^n(G, A)$ | đối đồng điều của một nhóm với giá trị trong một môđun | @sec:grco-definition |
 | $H_n(G, A)$ | đồng điều của một nhóm với giá trị trong một môđun | @sec:grco-definition |
-| $C^n(G, A)$ | nhóm các đối xích bậc n, tức các hàm từ G^n đến A | @sec:grco-definition |
+| $C^n(G, A)$ | nhóm các đối xích bậc $n$, tức các hàm từ $G^n$ đến $A$ | @sec:grco-definition |
 | $N$ | phần tử chuẩn của một nhóm hữu hạn, tổng các phần tử của nhóm | @sec:grco-cyclic |
 | $\operatorname{res}$ | hạn chế của một lớp của một nhóm về một nhóm con | @sec:grco-subgroups |
-| $\operatorname{Coind}_H^G B$ | môđun đối cảm sinh từ một môđun B trên một nhóm con H của G | @sec:grco-subgroups |
+| $\operatorname{Coind}_H^G B$ | môđun đối cảm sinh từ một môđun $B$ trên một nhóm con $H$ của $G$ | @sec:grco-subgroups |
 | $\operatorname{cor}$ | ánh xạ đối hạn chế từ một nhóm con có chỉ số hữu hạn đến cả nhóm | @sec:grco-subgroups |
 | $x \cup y$ | tích cup của hai đối xích hoặc hai lớp | @sec:grco-cup |
-| $\operatorname{Br}(L/k)$ | nhóm các lớp Brauer của k mà L phân rã | @sec:grco-brauer |
+| $\operatorname{Br}(L/k)$ | nhóm các lớp Brauer của $k$ mà $L$ phân rã | @sec:grco-brauer |

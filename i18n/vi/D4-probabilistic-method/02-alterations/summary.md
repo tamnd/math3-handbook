@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D4-probabilistic-method/02-alterations/summary.md
-source_hash: "cc8ce6ee"
+source_hash: "0c52d2b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\gamma(G)$ | số thống trị của một đồ thị G, kích thước nhỏ nhất của một tập thống trị | @sec:altr-dominating |
-| $\operatorname{cr}(G)$ | số giao cắt của một đồ thị G, số giao điểm nhỏ nhất trong một hình vẽ tốt của G | @sec:altr-crossing |
-| $H(n)$ | số giao điểm trong các hình vẽ của Hill cho K_n, khoảng n^4/64 | @sec:altr-crossing |
-| $I(P, L)$ | số liên thuộc giữa một tập P các điểm và một tập L các đường thẳng hoặc đường cong | @sec:altr-crossing |
-| $V(n, r)$ | số từ trong {0,1}^n có khoảng cách Hamming tới một từ cố định không vượt quá r | @sec:altr-codes |
+| $\gamma(G)$ | số thống trị của một đồ thị $G$, kích thước nhỏ nhất của một tập thống trị | @sec:altr-dominating |
+| $\operatorname{cr}(G)$ | số giao cắt của một đồ thị $G$, số giao điểm nhỏ nhất trong một hình vẽ tốt của $G$ | @sec:altr-crossing |
+| $H(n)$ | số giao điểm trong các hình vẽ của Hill cho $K_n$, khoảng $n^4/64$ | @sec:altr-crossing |
+| $I(P, L)$ | số liên thuộc giữa một tập $P$ các điểm và một tập $L$ các đường thẳng hoặc đường cong | @sec:altr-crossing |
+| $V(n, r)$ | số từ trong $\{0, 1\}^n$ có khoảng cách Hamming tới một từ cố định không vượt quá $r$ | @sec:altr-codes |

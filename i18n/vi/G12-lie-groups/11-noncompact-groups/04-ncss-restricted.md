@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm hạn chế"
 source: content/G12-lie-groups/11-noncompact-groups/04-ncss-restricted.md
-source_hash: "08b8b35b"
+source_hash: "31196d6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Cho $\mathfrak{a} \ne 0$.
 
 *Phần 2.* Nếu $\alpha \in \Phi$ không nằm trong $\Phi_0$ thì $\frac12\alpha \in \Phi$, và $\frac14\alpha \notin \Phi$ theo phần 1. Vậy $\frac12\alpha \in \Phi_0$, và nó có cùng phép phản xạ. Do đó $\Phi_0$ sinh ra $\mathfrak{a}^*$ và cho cùng nhóm $W$. Theo phần 1, nó hữu hạn, $s_\alpha$ giữ nó, và các số cần xét là số nguyên. Nếu $\alpha$ và $c\alpha$ nằm trong $\Phi_0$ thì $c = \pm1$.
 
-*Phần 3, ảnh chứa $W$.* Hạt nhân của tác động của $N_K(\mathfrak{a})$ là $Z_K(\mathfrak{a})$, và ảnh chứa mọi $s_\alpha$. Ta phải chứng minh rằng ảnh $w$ của mỗi $k \in N_K(\mathfrak{a})$ nằm trong $W$. Nó hoán vị $\Phi$, nên nó hoán vị các buồng của $\Phi_0$ trong $\mathfrak{a}$. Nhóm $W$ tác động bắc cầu trên các buồng (@thm:wgrp-regular). Vậy ta có thể nhân $k$ với các phần tử $k_\alpha$ và giả sử rằng $w$ giữ một buồng $\mathfrak{a}^+$. Ta chứng minh rằng khi đó $w = 1$. Tập $\Phi$ hữu hạn và sinh ra $\mathfrak{a}^*$, nên $w$ có cấp hữu hạn $r$. Lấy một điểm $H$ của nón lồi $\mathfrak{a}^+$. Khi đó $H_0 = \sum_{j = 1}^r w^jH$ nằm trong $\mathfrak{a}^+$ và $\operatorname{Ad}(k)H_0 = H_0$.
+*Phần 3, ảnh là $W$.* Hạt nhân của tác động của $N_K(\mathfrak{a})$ là $Z_K(\mathfrak{a})$, và ảnh chứa mọi $s_\alpha$. Ta phải chứng minh rằng ảnh $w$ của mỗi $k \in N_K(\mathfrak{a})$ nằm trong $W$. Nó hoán vị $\Phi$, nên nó hoán vị các buồng của $\Phi_0$ trong $\mathfrak{a}$. Nhóm $W$ tác động bắc cầu trên các buồng (@thm:wgrp-regular). Vậy ta có thể nhân $k$ với các phần tử $k_\alpha$ và giả sử rằng $w$ giữ một buồng $\mathfrak{a}^+$. Ta chứng minh rằng khi đó $w = 1$. Tập $\Phi$ hữu hạn và sinh ra $\mathfrak{a}^*$, nên $w$ có cấp hữu hạn $r$. Lấy một điểm $H$ của nón lồi $\mathfrak{a}^+$. Khi đó $H_0 = \sum_{j = 1}^r w^jH$ nằm trong $\mathfrak{a}^+$ và $\operatorname{Ad}(k)H_0 = H_0$.
 
 *Xuyến.* Không gian $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$ là một đại số Lie thực trong $\mathfrak{g}_{\mathbb{C}}$, và $\kappa$ xác định âm trên nó. Cho $U$ là thành phần đơn vị của $\operatorname{Aut}(\mathfrak{u})$. Nó là một nhóm con đóng của một nhóm trực giao, nên nó compact, và đại số Lie của nó là $\operatorname{ad}\mathfrak{u}$. Nhóm liên thông $\operatorname{Ad}(K)$ tác động trên $\mathfrak{g}_{\mathbb{C}}$ và giữ $\mathfrak{u}$, nên nó tác động trên $\mathfrak{u}$ bởi các phần tử của $U$. Bao đóng $S$ của nhóm $\{e^{t\operatorname{ad} iH_0}\}$ trong $U$ là một xuyến, và $\operatorname{Ad}(k)$ giao hoán với nó. Theo @thm:mtor-centralizer, tâm hóa tử $Z_U(S)$ liên thông. Đại số Lie của nó là $\operatorname{ad}$ của không gian mọi $X \in \mathfrak{u}$ có $[H_0, X] = 0$. Vì $H_0$ chính quy, không gian này là $\mathfrak{m} \oplus i\mathfrak{a}$, và nó giao hoán với $\mathfrak{a}$. Vậy mỗi phần tử của $Z_U(S)$ cố định mỗi điểm của $i\mathfrak{a}$. Nói riêng, $w = 1$.
 :::

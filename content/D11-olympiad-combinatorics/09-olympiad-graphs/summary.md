@@ -13,4 +13,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $s(v)$ | the score of a player v of a tournament, the number of players that v beats | @sec:ogr-tournaments |
+| $s(v)$ | the score of a player $v$ of a tournament, the number of players that $v$ beats | @sec:ogr-tournaments |

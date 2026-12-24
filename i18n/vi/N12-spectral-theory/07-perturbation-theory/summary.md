@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/07-perturbation-theory/summary.md
-source_hash: "b16d2c1e"
+source_hash: "c04cba04"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $c(\mu)$ | chuẩn của B (A - i mu)^(-1) | @sec:krel-relative |
-| $H_\alpha$ | tương tác điểm -d^2/dx^2 + alpha delta | @sec:krel-klmn |
-| $P_\Gamma$ | phép chiếu Riesz của một đường tròn Gamma | @sec:krel-riesz |
+| $c(\mu)$ | chuẩn của $B (A - i \mu)^{-1}$ | @sec:krel-relative |
+| $H_\alpha$ | tương tác điểm $-\frac{d^2}{dx^2} + \alpha \delta$ | @sec:krel-klmn |
+| $P_\Gamma$ | phép chiếu Riesz của một đường tròn $\Gamma$ | @sec:krel-riesz |
 | $T(\beta)$ | một họ giải tích kiểu (A) | @sec:krel-analytic |
-| $E_k$ | hệ số thứ k của chuỗi Rayleigh-Schrödinger | @sec:krel-analytic |
-| $H_{osc}$ | dao động tử -d^2/dx^2 + x^2 | @sec:krel-anharmonic |
-| $H(\beta)$ | dao động tử phi điều hòa -d^2/dx^2 + x^2 + beta x^4 | @sec:krel-anharmonic |
-| $H_L$ | toán tử Laplace Dirichlet của (-L, L) cộng với -1 ở ngoài | @sec:krel-convergence |
+| $E_k$ | hệ số thứ $k$ của chuỗi Rayleigh-Schrödinger | @sec:krel-analytic |
+| $H_{osc}$ | dao động tử $-\frac{d^2}{dx^2} + x^2$ | @sec:krel-anharmonic |
+| $H(\beta)$ | dao động tử phi điều hòa $-\frac{d^2}{dx^2} + x^2 + \beta x^4$ | @sec:krel-anharmonic |
+| $H_L$ | toán tử Laplace Dirichlet của $(-L, L)$ cộng với $-1$ ở ngoài | @sec:krel-convergence |

@@ -45,7 +45,7 @@ This is the bracket of $X + sx$ and $Y + tx$ in $\mathfrak{g}$. So $(X, s) \maps
 The proof of case 2 shows more. In each step the manifold is $N \times \mathbb{R}$. So a simply connected Lie group with a solvable algebra of dimension $d$ is diffeomorphic to $\mathbb{R}^d$.
 
 ::: pitfall pit:lcor-ado (What Ado's theorem does not say)
-Ado's theorem makes each *algebra* an algebra of matrices. It does not make the simply connected *group* a group of matrices. The subgroup of $GL(V)$ in the proof has the right algebra, but its universal covering group may have no faithful representation. Section 4.7 has an example.
+Ado's theorem makes each *algebra* of finite dimension an algebra of matrices. It does not make the simply connected *group* a group of matrices. The subgroup of $GL(V)$ in the proof has the right algebra, but its universal covering group may have no faithful representation. Section 4.7 has an example.
 :::
 
 ## All connected groups with one algebra

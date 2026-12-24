@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/07-cyclotomic/summary.md
-source_hash: "60faf689"
+source_hash: "8238e35f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\Phi_n(x)$ | đa thức chia đường tròn thứ n, tích của x - zeta trên các căn nguyên thủy bậc n của đơn vị zeta | @sec:cycl-polynomials |
-| $\varphi(n)$ | hàm phi Euler: số các k với 1 <= k <= n nguyên tố cùng nhau với n | @sec:cycl-roots |
-| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | các phần tử khả nghịch modulo n, tức các lớp có nghịch đảo | @sec:cycl-galois |
+| $\Phi_n(x)$ | đa thức chia đường tròn thứ $n$, tích của $x - \zeta$ trên các căn nguyên thủy bậc $n$ của đơn vị $\zeta$ | @sec:cycl-polynomials |
+| $\varphi(n)$ | hàm phi Euler: số các $k$ với $1 \le k \le n$ nguyên tố cùng nhau với $n$ | @sec:cycl-roots |
+| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | các phần tử khả nghịch modulo $n$, tức các lớp có nghịch đảo | @sec:cycl-galois |

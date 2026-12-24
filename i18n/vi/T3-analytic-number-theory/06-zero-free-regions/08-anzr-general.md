@@ -1,7 +1,7 @@
 ---
 title: "Từ độ tăng đến các miền lớn hơn"
 source: content/T3-analytic-number-theory/06-zero-free-regions/08-anzr-general.md
-source_hash: "a773e0c9"
+source_hash: "79cd00f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Năm 1958, Vinogradov và Korobov tìm ra một phương pháp cho các tổng m
 $$ |\zeta(\sigma + it)| \le A \, t^{B (1 - \sigma)^{3/2}} (\log t)^{2/3} \qquad \big( \tfrac12 \le \sigma \le 1 , \ t \ge 3 \big) . $$ {#eq:anzr-richert}
 Ford chứng minh cận này với $A = 76.2$ và $B = 4.45$ [@ford2002]. Chúng tôi phát biểu kết quả này nhưng không chứng minh. Với $\sigma \ge 1$, dùng @prop:anzf-near-one. Với $0 \le 1 - \sigma \le \theta(t)$, lũy thừa của $t$ không vượt quá $e^{B \log\log t}$. Vậy ta có thể lấy $\varphi(t) = (B + 1) \log\log t + C$, và @thm:anzr-general-region cho hàng cuối của bảng. Ở đây Ford cũng cho một hằng số cụ thể: $\zeta(s) \neq 0$ với
 $$ \sigma \ge 1 - \frac{1}{57.54 \, (\log|t|)^{2/3} (\log\log|t|)^{1/3}} , \qquad |t| \ge 3 $$ {#eq:anzr-vinogradov-korobov}
-[@ford2002b]. Từ năm 1958, chưa ai tìm được một dạng tốt hơn. @fig:anzr-regions so sánh ba độ rộng.
+[@ford2002b]. Tính đến tháng 12 năm 2026, chưa có dạng tốt hơn nào có chứng minh đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 30 tháng 9 năm 2026, tuyên bố rằng $\zeta(s)$ và mỗi hàm L Dirichlet không có không điểm nào với $\sigma > \frac78$ [@openai2026m]. Bản này không tuyên bố giả thuyết Riemann, và tập này không dùng đến nó. @fig:anzr-regions so sánh ba độ rộng.
 
 ::: figure fig:anzr-regions {fig=t3-anzr-regions width=0.8}
 Các độ rộng $\frac{1}{\log t}$ (nét liền), $\frac{\log\log t}{\log t}$ (nét đứt) và $\frac{1}{(\log t)^{2/3} (\log\log t)^{1/3}}$ (chấm chấm) theo $\log t$, với các thang lôgarit. Mọi hằng số bằng $1$. Đường cong nét đứt cao nhất cho tới điểm được đánh dấu tại $\log t = 5504$. Từ đó trở đi, đường cong chấm chấm cao hơn.

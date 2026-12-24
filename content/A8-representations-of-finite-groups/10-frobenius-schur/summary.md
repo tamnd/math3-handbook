@@ -13,6 +13,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\nu(\chi)$ | the Frobenius-Schur indicator of a character chi | @sec:fsi-indicator |
-| $W_{\mathbb{C}}$ | the complexification of a real representation W | @sec:fsi-real-algebra |
-| $m_F(\chi)$ | the Schur index of chi over the field F | @sec:fsi-real-algebra |
+| $\nu(\chi)$ | the Frobenius-Schur indicator of a character $\chi$ | @sec:fsi-indicator |
+| $W_{\mathbb{C}}$ | the complexification of a real representation $W$ | @sec:fsi-real-algebra |
+| $m_F(\chi)$ | the Schur index of $\chi$ over the field $F$ | @sec:fsi-real-algebra |

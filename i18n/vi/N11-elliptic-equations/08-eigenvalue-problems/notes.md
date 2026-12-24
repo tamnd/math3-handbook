@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/notes.md
-source_hash: "f175dc19"
+source_hash: "433885e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1877, Rayleigh đã biết rằng âm trầm nhất là một giá trị nh
 
 Năm 1907, Perron tìm ra vectơ riêng dương của một ma trận có các phần tử dương [@perron1907]. Năm 1948, Krein và Rutman mở rộng định lý của ông cho các toán tử compact bảo toàn một nón trong một không gian Banach [@kreinrutman1948]. Chứng minh phần 1 của @thm:eei-principal đi theo ý tưởng này, với định lý điểm bất động Schauder. Năm 1994, Berestycki, Nirenberg và Varadhan lấy @eq:eei-min-max làm định nghĩa. Bằng cách này, họ xử lý được các miền bị chặn có biên tùy ý [@berestycki1994].
 
-Pohozaev công bố đồng nhất thức của mình năm 1965 [@pohozaev1965]. Allen và Cahn dùng @eq:eei-allen-cahn năm 1979 cho các lớp chuyển tiếp trong hợp kim [@allencahn1979]. Câu hỏi của De Giorgi ra đời cùng thời gian đó [@degiorgi1979]. Đằng sau câu hỏi là một sự kiện hình học: khi ta thay đổi tỉ lệ trong phương trình, các lớp chuyển tiếp hội tụ tới các mặt cực tiểu, và một đồ thị cực tiểu trên toàn bộ $\mathbb{R}^{n-1}$ là một siêu phẳng với $n \le 8$. Chứng minh trong @sec:eei-stable gần với chứng minh của Ghoussoub và Gui [@ghoussoubgui1998]. Theo những gì chúng tôi biết vào lúc viết, trường hợp $4 \le n \le 8$ không có điều kiện bổ sung vẫn là một bài toán mở.
+Pohozaev công bố đồng nhất thức của mình năm 1965 [@pohozaev1965]. Allen và Cahn dùng @eq:eei-allen-cahn năm 1979 cho các lớp chuyển tiếp trong hợp kim [@allencahn1979]. Câu hỏi của De Giorgi ra đời cùng thời gian đó [@degiorgi1979]. Đằng sau câu hỏi là một sự kiện hình học: khi ta thay đổi tỉ lệ trong phương trình, các lớp chuyển tiếp hội tụ tới các mặt cực tiểu, và một đồ thị cực tiểu trên toàn bộ $\mathbb{R}^{n-1}$ là một siêu phẳng với $n \le 8$. Chứng minh trong @sec:eei-stable gần với chứng minh của Ghoussoub và Gui [@ghoussoubgui1998]. Với $4 \le n \le 8$, tính đến tháng 12 năm 2026 chúng tôi không biết chứng minh nào đã được bình duyệt mà không cần điều kiện bổ sung. Một bản thảo của OpenAI, đề ngày 26 tháng 9 năm 2026, tuyên bố một chứng minh cho $n = 8$ [@openai2026ad]. Điều này sẽ bao gồm cả các $n$ nhỏ hơn: một nghiệm trong $\mathbb{R}^n$ cũng là một nghiệm trong $\mathbb{R}^8$ không phụ thuộc vào các biến được thêm. Nó vẫn tăng theo cùng hướng đó, và nếu các tập mức của nó là siêu phẳng trong $\mathbb{R}^8$ thì chúng cũng là siêu phẳng trong $\mathbb{R}^n$. Chương này không dùng đến bản thảo đó.
 
 ## Đi tiếp từ đây
 

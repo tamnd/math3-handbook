@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/02-completions/summary.md
-source_hash: "4c1cb9c2"
+source_hash: "7dca480f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\hat K$ | bổ sung đầy đủ của trường K | @sec:lcmp-completion |
-| $K_v$ | bổ sung đầy đủ của K tại chỗ v | @sec:lcmp-completion |
-| $\lvert K^\times \rvert$ | nhóm giá trị của K, một nhóm các số thực dương | @sec:lcmp-completion |
+| $\hat K$ | bổ sung đầy đủ của trường $K$ | @sec:lcmp-completion |
+| $K_v$ | bổ sung đầy đủ của $K$ tại chỗ $v$ | @sec:lcmp-completion |
+| $\lvert K^\times \rvert$ | nhóm giá trị của $K$, một nhóm các số thực dương | @sec:lcmp-completion |
 | $\sum_{i \geq m} s_i\pi^i$ | khai triển theo một phần tử đơn trị hóa với các chữ số lấy từ một hệ đại diện | @sec:lcmp-expansion |
-| $k((t))$ | trường các chuỗi Laurent hình thức trên k | @sec:lcmp-laurent |
-| $\lvert x \rvert_K$ | giá trị tuyệt đối chuẩn hóa của trường địa phương K | @sec:lcmp-local-fields |
-| $U_K$ | nhóm các phần tử khả nghịch của vành các số nguyên của K | @sec:lcmp-units |
-| $U_K^{(n)}$ | nhóm các phần tử khả nghịch bằng 1 modulo lũy thừa bậc n của một phần tử đơn trị hóa | @sec:lcmp-units |
+| $k((t))$ | trường các chuỗi Laurent hình thức trên $k$ | @sec:lcmp-laurent |
+| $\lvert x \rvert_K$ | giá trị tuyệt đối chuẩn hóa của trường địa phương $K$ | @sec:lcmp-local-fields |
+| $U_K$ | nhóm các phần tử khả nghịch của vành các số nguyên của $K$ | @sec:lcmp-units |
+| $U_K^{(n)}$ | nhóm các phần tử khả nghịch bằng 1 modulo lũy thừa bậc $n$ của một phần tử đơn trị hóa | @sec:lcmp-units |

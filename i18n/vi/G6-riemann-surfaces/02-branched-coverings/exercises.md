@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G6-riemann-surfaces/02-branched-coverings/exercises.md
-source_hash: "d4fe0893"
+source_hash: "5e6f0159"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Cho $G$ tác động trên một mặt giống $g \ge 2$ với $|G| < 84 (g - 1)
 Hurwitz đã đếm các phủ rẽ nhánh của $\mathbb{P}^1$ với các điểm rẽ nhánh cho trước bằng cách đếm các danh sách hoán vị.
 
 1. Cho $B$ hữu hạn và khác rỗng. Chứng tỏ rằng một phủ rẽ nhánh bậc $2$ có tập rẽ nhánh đúng bằng $B$ tồn tại khi và chỉ khi $|B|$ chẵn, và nó là duy nhất.
-2. Cho $B$ có bốn điểm. Đếm các danh sách gồm bốn chuyển vị trong $S_3$ có tích bằng $1$ và sinh ra một nhóm bắc cầu. Chứng tỏ rằng, sai khác đẳng cấu, có $4$ phép phủ bậc $3$ với một điểm rẽ nhánh đơn phía trên mỗi điểm của $B$.
+2. Cho $B$ có bốn điểm. Đếm các danh sách gồm bốn chuyển vị trong $S_3$ có tích bằng $1$ và sinh ra một nhóm bắc cầu. Chứng tỏ rằng, sai khác đẳng cấu, có $4$ phép phủ bậc $3$ với một điểm phân nhánh đơn phía trên mỗi điểm của $B$.
 3. Tìm giống của các phép phủ này.
 :::
 

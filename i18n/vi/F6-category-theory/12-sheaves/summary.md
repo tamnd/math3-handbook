@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/12-sheaves/summary.md
-source_hash: "06f9245d"
+source_hash: "74037f80"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathsf{Open}(X)$ | phạm trù các tập mở của một không gian X, với một cấu xạ từ U đến V khi U chứa trong V | @sec:shv-presheaves |
-| $s\vert_V$ | thu hẹp của một lát cắt s của một tiền bó về một tập mở V | @sec:shv-presheaves |
-| $\mathsf{PSh}(X)$ | phạm trù các tiền bó tập hợp trên một không gian X | @sec:shv-presheaves |
-| $\mathsf{Sh}(X)$ | phạm trù các bó tập hợp trên một không gian X | @sec:shv-sheaves |
-| $F_x$ | thớ của một tiền bó F tại một điểm x, đối giới hạn của các tập F(U) trên các tập mở U chứa x | @sec:shv-stalks |
-| $[s]_x$ | mầm tại một điểm x của một lát cắt s của một tiền bó | @sec:shv-stalks |
-| $\operatorname{Et}(F)$ | không gian étalé của một tiền bó F, hợp rời của các thớ của nó với tôpô sinh bởi các lát cắt | @sec:shv-etale |
-| $F^{\#}$ | bó hóa của một tiền bó F | @sec:shv-sheafification |
-| $\underline{A}$ | bó hằng với giá trị A, gồm các hàm hằng địa phương đến A | @sec:shv-etale |
-| $x_\ast A$ | bó chọc trời tại một điểm x với giá trị A | @sec:shv-sheafification |
-| $f_\ast F$ | ảnh trực tiếp của một bó F dọc theo một ánh xạ liên tục f, với các lát cắt F(f^{-1}(V)) trên V | @sec:shv-images |
-| $f^{-1} G$ | ảnh ngược của một bó G dọc theo một ánh xạ liên tục f | @sec:shv-images |
+| $\mathsf{Open}(X)$ | phạm trù các tập mở của một không gian $X$, với một cấu xạ từ $U$ đến $V$ khi $U$ chứa trong $V$ | @sec:shv-presheaves |
+| $s\vert_V$ | thu hẹp của một lát cắt $s$ của một tiền bó về một tập mở $V$ | @sec:shv-presheaves |
+| $\mathsf{PSh}(X)$ | phạm trù các tiền bó tập hợp trên một không gian $X$ | @sec:shv-presheaves |
+| $\mathsf{Sh}(X)$ | phạm trù các bó tập hợp trên một không gian $X$ | @sec:shv-sheaves |
+| $F_x$ | thớ của một tiền bó $F$ tại một điểm $x$, đối giới hạn của các tập $F(U)$ trên các tập mở $U$ chứa $x$ | @sec:shv-stalks |
+| $[s]_x$ | mầm tại một điểm $x$ của một lát cắt $s$ của một tiền bó | @sec:shv-stalks |
+| $\operatorname{Et}(F)$ | không gian étalé của một tiền bó $F$, hợp rời của các thớ của nó với tôpô sinh bởi các lát cắt | @sec:shv-etale |
+| $F^{\#}$ | bó hóa của một tiền bó $F$ | @sec:shv-sheafification |
+| $\underline{A}$ | bó hằng với giá trị $A$, gồm các hàm hằng địa phương đến $A$ | @sec:shv-etale |
+| $x_\ast A$ | bó chọc trời tại một điểm $x$ với giá trị $A$ | @sec:shv-sheafification |
+| $f_\ast F$ | ảnh trực tiếp của một bó $F$ dọc theo một ánh xạ liên tục $f$, với các lát cắt $F(f^{-1}(V))$ trên $V$ | @sec:shv-images |
+| $f^{-1} G$ | ảnh ngược của một bó $G$ dọc theo một ánh xạ liên tục $f$ | @sec:shv-images |

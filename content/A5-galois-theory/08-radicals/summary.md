@@ -15,4 +15,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N_{L/K}(\beta)$ | the field norm of β, the determinant of multiplication by β | @sec:kumm-hilbert90 |
+| $N_{L/K}(\beta)$ | the field norm of $\beta$, the determinant of multiplication by $\beta$ | @sec:kumm-hilbert90 |

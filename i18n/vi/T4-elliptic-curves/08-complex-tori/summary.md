@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/08-complex-tori/summary.md
-source_hash: "721d6487"
+source_hash: "808b7a77"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\omega$ | vi phân bất biến dx/(2y + a_1 x + a_3) của một phương trình Weierstrass | @sec:ctor-periods |
-| $\Lambda_E$ | dàn các chu kỳ của một đường cong eliptic E trên C, các tích phân của vi phân bất biến dọc theo các vòng đóng | @sec:ctor-periods |
-| $\Omega_E$ | chu kỳ thực của một đường cong eliptic E trên R, tích phân của \|omega\| trên E(R) | @sec:ctor-periods |
+| $\omega$ | vi phân bất biến $dx/(2y + a_1 x + a_3)$ của một phương trình Weierstrass | @sec:ctor-periods |
+| $\Lambda_E$ | dàn các chu kỳ của một đường cong eliptic $E$ trên $\mathbb{C}$, các tích phân của vi phân bất biến dọc theo các vòng đóng | @sec:ctor-periods |
+| $\Omega_E$ | chu kỳ thực của một đường cong eliptic $E$ trên $\mathbb{R}$, tích phân của $\lvert \omega \rvert$ trên $E(\mathbb{R})$ | @sec:ctor-periods |

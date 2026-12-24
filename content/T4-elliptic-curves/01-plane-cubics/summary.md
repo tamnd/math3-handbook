@@ -13,12 +13,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{P}^2(K)$ | the projective plane over the field K | @sec:cubc-projective |
-| $\mathbb{P}^1(K)$ | the projective line over the field K | @sec:cubc-projective |
+| $\mathbb{P}^2(K)$ | the projective plane over the field $K$ | @sec:cubc-projective |
+| $\mathbb{P}^1(K)$ | the projective line over the field $K$ | @sec:cubc-projective |
 | $[x : y : z]$ | the point of the projective plane spanned by $(x, y, z)$ | @sec:cubc-projective |
-| $C(L)$ | the points of the curve C with coordinates in the field L | @sec:cubc-projective |
+| $C(L)$ | the points of the curve $C$ with coordinates in the field $L$ | @sec:cubc-projective |
 | $O$ | the point $[0 : 1 : 0]$ at infinity of a Weierstrass cubic | @sec:cubc-projective |
-| $I_R(C, L)$ | the intersection multiplicity of the curve C and the line L at R | @sec:cubc-intersection |
+| $I_R(C, L)$ | the intersection multiplicity of the curve $C$ and the line $L$ at $R$ | @sec:cubc-intersection |
 | $\nabla F$ | the gradient $(F_X, F_Y, F_Z)$ of a homogeneous polynomial | @sec:cubc-intersection |
-| $P * Q$ | the third point of the line through P and Q on a cubic | @sec:cubc-chord-tangent |
+| $P * Q$ | the third point of the line through $P$ and $Q$ on a cubic | @sec:cubc-chord-tangent |
 | $P + Q$ | the sum $O * (P * Q)$ of two points of a Weierstrass cubic | @sec:cubc-chord-tangent |

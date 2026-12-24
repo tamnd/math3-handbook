@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D2-combinatorics/07-symbolic-method/summary.md
-source_hash: "ceba5086"
+source_hash: "04de8fd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{SEQ}(\mathcal{B})$ | lớp SEQ(B) các dãy hữu hạn gồm các đối tượng của một lớp B | @sec:smb-sequence |
-| $\operatorname{MSET}(\mathcal{B})$ | lớp MSET(B) các đa tập hữu hạn gồm các đối tượng của một lớp B | @sec:smb-multiset |
-| $\operatorname{PSET}(\mathcal{B})$ | lớp PSET(B) các tập hữu hạn gồm các đối tượng của một lớp B | @sec:smb-multiset |
-| $\operatorname{CYC}(\mathcal{B})$ | lớp CYC(B) các dãy khác rỗng gồm các đối tượng của một lớp B, sai khác một phép quay | @sec:smb-multiset |
+| $\operatorname{SEQ}(\mathcal{B})$ | lớp $\operatorname{SEQ}(\mathcal{B})$ các dãy hữu hạn gồm các đối tượng của một lớp $\mathcal{B}$ | @sec:smb-sequence |
+| $\operatorname{MSET}(\mathcal{B})$ | lớp $\operatorname{MSET}(\mathcal{B})$ các đa tập hữu hạn gồm các đối tượng của một lớp $\mathcal{B}$ | @sec:smb-multiset |
+| $\operatorname{PSET}(\mathcal{B})$ | lớp $\operatorname{PSET}(\mathcal{B})$ các tập hữu hạn gồm các đối tượng của một lớp $\mathcal{B}$ | @sec:smb-multiset |
+| $\operatorname{CYC}(\mathcal{B})$ | lớp $\operatorname{CYC}(\mathcal{B})$ các dãy khác rỗng gồm các đối tượng của một lớp $\mathcal{B}$, sai khác một phép quay | @sec:smb-multiset |

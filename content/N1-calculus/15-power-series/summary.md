@@ -16,4 +16,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\binom{\alpha}{n}$ | the binomial coefficient of a real number alpha and an integer n >= 0 | @sec:ps-binomial |
+| $\binom{\alpha}{n}$ | the binomial coefficient of a real number $\alpha$ and an integer $n \ge 0$ | @sec:ps-binomial |

@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với các dàn phẳng"
 source: content/G12-lie-groups/12-lattices/09-mahl-computing.md
-source_hash: "3fac2bb3"
+source_hash: "34663f6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Các phép kiểm thử của gói so sánh một mẫu $100000$ dàn với các
 Nhiệm vụ thứ ba là đi theo một quỹ đạo của $g_t$. Với mỗi $t$, ta rút gọn cơ sở $g_t(1, 0)$, $g_t(\alpha, 1)$ và lấy độ dài của vectơ thứ nhất. Đây là cách @fig:mahl-dani được tạo ra. Cơ sở $e^t(1, 0)$, $(e^t\alpha, e^{-t})$ có các vectơ dài và gần song song khi $t$ lớn, và khi đó phép trừ làm mất chữ số. Sai số làm tròn của $e^t\alpha$ được nhân với một hệ số có cỡ khoảng $e^t$. Vậy với $16$ chữ số thông thường và $\alpha$ gần $1$, độ dài có sai số khoảng $e^{2t} \cdot 10^{-16}$. Với $t \le 10$, số này nhỏ hơn $10^{-7}$, nhưng với $t = 14$ nó khoảng $10^{-4}$.
 
 ::: example ex:mahl-orbit-table (Quỹ đạo của $\frac27$)
-Với $\alpha = \frac27$ và $t = 0, 1, 2, 3, 4$, chương trình cho các độ dài $1$, $0.8594$, $0.9473$, $0.3485$ và $0.1282$. Hai số cuối là $7e^{-3}$ và $7e^{-4}$. Từ đó trở đi, vectơ $(0, 7)$ của $\Lambda_\alpha$ là vectơ ngắn nhất.
+Với $\alpha = \frac27$ và $t = 0, 1, 2, 3, 4$, chương trình cho các độ dài $1$, $0.8594$, $0.9473$, $0.3485$ và $0.1282$. Ba số cuối là $7e^{-2}$, $7e^{-3}$ và $7e^{-4}$. Từ $t = 2$ trở đi, vectơ $(0, 7)$ của $\Lambda_\alpha$ là vectơ ngắn nhất.
 :::
 
 ::: check chk:mahl-computing

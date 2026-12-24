@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/01-fourier-series/summary.md
-source_hash: "5e6e00f1"
+source_hash: "f3579d62"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e_n$ | sóng e^{i n theta} trên đường tròn, với n nguyên | @sec:fser-examples |
-| $\mathbb{T}$ | đường tròn R/2 pi Z, với độ đo d theta / 2 pi có khối lượng 1 | @sec:fser-circle |
-| $\hat f(n)$ | hệ số Fourier thứ n của f, bằng (1/2 pi) nhân tích phân của f(theta) e^{-i n theta} trên [-pi, pi] | @sec:fser-coefficients |
-| $S_N f$ | tổng riêng cấp N của chuỗi Fourier của f, tổng của hat f(n) e_n trên abs(n) <= N | @sec:fser-coefficients |
-| $P_r$ | nhân Poisson, với các hệ số r^{abs(n)} cho 0 <= r < 1 | @sec:fser-coefficients |
-| $f * g$ | tích chập trên đường tròn, bằng (1/2 pi) nhân tích phân của f(theta - phi) g(phi) d phi | @sec:fser-convolution |
+| $e_n$ | sóng $e^{i n \theta}$ trên đường tròn, với $n$ nguyên | @sec:fser-examples |
+| $\mathbb{T}$ | đường tròn $\mathbb{R}/2\pi\mathbb{Z}$, với độ đo $d \theta/2 \pi$ có khối lượng 1 | @sec:fser-circle |
+| $\hat f(n)$ | hệ số Fourier thứ $n$ của $f$, bằng $\frac{1}{2\pi}$ nhân tích phân của $f(\theta) e^{-i n \theta}$ trên $[-\pi, \pi]$ | @sec:fser-coefficients |
+| $S_N f$ | tổng riêng cấp $N$ của chuỗi Fourier của $f$, tổng của $\hat f(n) e_n$ trên $\lvert n \rvert \le N$ | @sec:fser-coefficients |
+| $P_r$ | nhân Poisson, với các hệ số $r^{\lvert n \rvert}$ cho $0 \le r < 1$ | @sec:fser-coefficients |
+| $f * g$ | tích chập trên đường tròn, bằng $(1/2 \pi)$ nhân tích phân của $f(\theta - \varphi) g(\varphi) \, d\varphi$ | @sec:fser-convolution |

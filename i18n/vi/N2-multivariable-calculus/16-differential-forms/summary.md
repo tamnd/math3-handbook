@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/16-differential-forms/summary.md
-source_hash: "50b632df"
+source_hash: "607d69f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $dx_{i}$ | 1-dạng biến một vectơ thành tọa độ thứ i của nó, dx_i; với một danh sách tăng I, dx_I là tích ngoài của các dx_i với i thuộc I | @sec:df-one-forms |
+| $dx_{i}$ | 1-dạng biến một vectơ thành tọa độ thứ $i$ của nó, $dx_i$; với một danh sách tăng $I$, $dx_I$ là tích ngoài của các $dx_i$ với $i$ thuộc $I$ | @sec:df-one-forms |
 | $\alpha \wedge \beta$ | tích ngoài của hai dạng vi phân | @sec:df-k-forms |
-| $d\omega$ | đạo hàm ngoài của một dạng vi phân omega | @sec:df-exterior-derivative |
-| $\boldsymbol{\varphi}^{*} \omega$ | kéo lùi của một dạng vi phân omega bởi một ánh xạ trơn phi | @sec:df-pullback |
-| $\partial A$ | biên của một hình lập phương kỳ dị A, tức xích các mặt của nó với các dấu (-1)^(i + alpha) | @sec:df-stokes-cubes |
+| $d\omega$ | đạo hàm ngoài của một dạng vi phân $\omega$ | @sec:df-exterior-derivative |
+| $\boldsymbol{\varphi}^{*} \omega$ | kéo lùi của một dạng vi phân $\omega$ bởi một ánh xạ trơn $\boldsymbol{\varphi}$ | @sec:df-pullback |
+| $\partial A$ | biên của một hình lập phương kỳ dị $A$, tức xích các mặt của nó với các dấu $(-1)^{i + \alpha}$ | @sec:df-stokes-cubes |

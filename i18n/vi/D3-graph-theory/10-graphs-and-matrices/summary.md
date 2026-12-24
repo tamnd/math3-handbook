@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D3-graph-theory/10-graphs-and-matrices/summary.md
-source_hash: "0e2017db"
+source_hash: "c01d3607"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\lambda_i$ | trị riêng lớn thứ i của ma trận kề của một đồ thị | @sec:gmx-matrices |
-| $\mu_i$ | trị riêng nhỏ thứ i của ma trận Laplace của một đồ thị | @sec:gmx-matrices |
+| $\lambda_i$ | trị riêng lớn thứ $i$ của ma trận kề của một đồ thị | @sec:gmx-matrices |
+| $\mu_i$ | trị riêng nhỏ thứ $i$ của ma trận Laplace của một đồ thị | @sec:gmx-matrices |
 | $\tau(G)$ | số cây khung của một đồ thị | @sec:gmx-matrix-tree |
-| $\tau_r(D)$ | số cây có hướng về gốc r của D | @sec:gmx-best |
+| $\tau_r(D)$ | số cây có hướng về gốc $r$ của $D$ | @sec:gmx-best |
 | $\operatorname{ec}(D)$ | số chu trình Euler của một đồ thị có hướng | @sec:gmx-best |
-| $T(G)$ | ma trận Tutte của một đồ thị G, với biến x_ij tại (i, j) và -x_ij tại (j, i) với mỗi cạnh ij | @sec:gmx-tutte-matrix |
+| $T(G)$ | ma trận Tutte của một đồ thị $G$, với biến $x_{ij}$ tại $(i, j)$ và $-x_{ij}$ tại $(j, i)$ với mỗi cạnh $ij$ | @sec:gmx-tutte-matrix |

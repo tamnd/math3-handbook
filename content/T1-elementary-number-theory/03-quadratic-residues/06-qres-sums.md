@@ -59,7 +59,7 @@ Write $n = n_p$. Then $n > 1$. If $n = bc$ with $1 < b, c < n$, then $b$ and $c$
 Let $m$ be the least integer with $mn > p$. Then $(m - 1) n < p < mn$, so $0 < mn - p < n$. All positive numbers below $n$ are residues, so $mn - p$ is a residue, and so is $mn \equiv mn - p$. Since $n$ is a nonresidue, $m$ is a nonresidue, and $m \geq n$. Hence $p > (m - 1) n \geq (n - 1) n > (n - 1)^2$, and $n - 1 < \sqrt{p}$.
 :::
 
-The bound is weak. For $p < 200$ the largest least nonresidue is 7, first at $p = 71$, and below 1000 the largest is 13, at $p = 479$. @exr:qres-least-nonresidue-compute goes to $10^6$. Vinogradov showed in 1919 that $n_p$ is less than $p^{c}$ for each $c > 1/(2\sqrt{e}) \approx 0.303$ and all large $p$. Burgess improved the exponent to $1/(4\sqrt{e}) \approx 0.152$ in 1957 [@burgess1957], and no better exponent is known. Under the generalized Riemann hypothesis, Bach proved $n_p < 2 (\ln p)^2$ [@bach1990].
+The bound is weak. For $p < 200$ the largest least nonresidue is 7, first at $p = 71$, and below 1000 the largest is 13, at $p = 479$. @exr:qres-least-nonresidue-compute goes to $10^6$. Vinogradov showed in 1919 that $n_p$ is less than $p^{c}$ for each $c > 1/(2\sqrt{e}) \approx 0.303$ and all large $p$. Burgess improved the exponent to $1/(4\sqrt{e}) \approx 0.152$ in 1957 [@burgess1957], and no better exponent has a refereed proof as of December 2026. Under the generalized Riemann hypothesis, Bach proved $n_p < 2 (\ln p)^2$ [@bach1990].
 
 In the other direction, $n_p$ is not bounded. Let $q_1, \dots, q_r$ be the first $r$ primes. Chapter 4 shows that each $q_i$ is a residue modulo every prime $p \equiv 1 \pmod{8 q_1 \cdots q_r}$, and Chapter 10 shows that such primes exist. For them, $n_p > q_r$.
 

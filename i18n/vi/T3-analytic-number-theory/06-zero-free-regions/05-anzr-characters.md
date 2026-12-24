@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng và không điểm ngoại lệ"
 source: content/T3-analytic-number-theory/06-zero-free-regions/05-anzr-characters.md
-source_hash: "7a2ec0a5"
+source_hash: "2430f9f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ \beta_1 \ge 1 - \frac{c}{\log 2q} $$ {#eq:anzr-exceptional}
 được gọi là một **không điểm ngoại lệ**. Khi đó $\chi$ được gọi là một đặc trưng ngoại lệ và $q$ là một môđun ngoại lệ.
 :::
 
-Với mỗi $q$ có nhiều nhất một không điểm ngoại lệ (@fig:anzr-exceptional), và nhiều nhất một đặc trưng ngoại lệ. Không điểm này nhỏ hơn $1$, vì $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Các không điểm ngoại lệ còn được gọi là *không điểm Siegel*. Một không điểm có được coi là ngoại lệ hay không phụ thuộc vào $c$: với $c$ nhỏ hơn, một không điểm có thể không còn là ngoại lệ. Các Chương 7 và 8 dùng cùng số $c$ này. Người ta chưa biết không điểm ngoại lệ nào, và việc chứng minh rằng không có không điểm nào như vậy là một bài toán mở.
+Với mỗi $q$ có nhiều nhất một không điểm ngoại lệ (@fig:anzr-exceptional), và nhiều nhất một đặc trưng ngoại lệ. Không điểm này nhỏ hơn $1$, vì $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Các không điểm ngoại lệ còn được gọi là *không điểm Siegel*. Một không điểm có được coi là ngoại lệ hay không phụ thuộc vào $c$: với $c$ nhỏ hơn, một không điểm có thể không còn là ngoại lệ. Các Chương 7 và 8 dùng cùng số $c$ này. Người ta chưa biết không điểm ngoại lệ nào, và người ta phỏng đoán rằng với một $c$ thích hợp thì không có không điểm nào như vậy. Một bản thảo của OpenAI, đề ngày 1 tháng 10 năm 2026, tuyên bố một chứng minh [@openai2026n]. Vào lúc viết sách, bản này chưa được bình duyệt, và tập này không dùng đến nó.
 
 ::: figure fig:anzr-exceptional {fig=t3-anzr-exceptional width=0.7}
 Miền của @thm:anzr-characters với $q$ cố định (phần được tô). Nó không chứa không điểm nào, có thể trừ một không điểm đơn trên đoạn nét đậm của trục thực. Hình không vẽ theo đúng tỉ lệ.

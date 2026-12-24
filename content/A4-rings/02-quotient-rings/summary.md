@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $R/I$ | the quotient ring of a ring R by an ideal I | @sec:rquo-quotients |
-| $a + I$ | the class of a in R/I, the coset of the ideal I that contains a | @sec:rquo-quotients |
+| $R/I$ | the quotient ring of a ring $R$ by an ideal $I$ | @sec:rquo-quotients |
+| $a + I$ | the class of $a$ in $R/I$, the coset of the ideal $I$ that contains $a$ | @sec:rquo-quotients |

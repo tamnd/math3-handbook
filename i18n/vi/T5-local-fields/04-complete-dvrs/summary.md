@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/04-complete-dvrs/summary.md
-source_hash: "cfa0ef25"
+source_hash: "935be6b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e_K$ | chỉ số phân nhánh tuyệt đối của K, tức là định giá của p | @sec:lcdv-modules |
-| $[a]$ | đại diện Teichmüller của một phần tử a của trường thặng dư | @sec:lcdv-teichmuller |
-| $U_K^{(n)}$ | nhóm khả nghịch bậc cao thứ n, gồm các phần tử khả nghịch bằng 1 modulo lũy thừa bậc n của một phần tử đơn trị hóa | @sec:lcdv-filtration |
-| $\log u$ | lôgarit p-adic của một phần tử khả nghịch chính u | @sec:lcdv-logarithm |
-| $\exp x$ | hàm mũ p-adic, tổng của các x^n/n! với x có định giá đủ lớn | @sec:lcdv-logarithm |
-| $\mu_m(K)$ | nhóm các phần tử x của K với x^m = 1 | @sec:lcdv-powers |
+| $e_K$ | chỉ số phân nhánh tuyệt đối của $K$, tức là định giá của $p$ | @sec:lcdv-modules |
+| $[a]$ | đại diện Teichmüller của một phần tử $a$ của trường thặng dư | @sec:lcdv-teichmuller |
+| $U_K^{(n)}$ | nhóm khả nghịch bậc cao thứ $n$, gồm các phần tử khả nghịch bằng 1 modulo lũy thừa bậc $n$ của một phần tử đơn trị hóa | @sec:lcdv-filtration |
+| $\log u$ | lôgarit $p$-adic của một phần tử khả nghịch chính $u$ | @sec:lcdv-logarithm |
+| $\exp x$ | hàm mũ $p$-adic, tổng của các $x^n/n!$ với $x$ có định giá đủ lớn | @sec:lcdv-logarithm |
+| $\mu_m(K)$ | nhóm các phần tử $x$ của $K$ với $x^m = 1$ | @sec:lcdv-powers |

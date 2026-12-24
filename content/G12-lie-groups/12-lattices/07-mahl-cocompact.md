@@ -54,9 +54,9 @@ Let $o = (0, 0, 1)$, and let $V$ be the set of the vectors $\pm ho$ with $h \in 
 The disk $x^2 + y^2 < 3$ as a model of the hyperbolic plane, with the images of one triangle under the integer points of $SO(Q)$, $Q = x^2 + y^2 - 3z^2$. The mirrors are straight lines in this model. The dark triangle has the corners $(0, 0)$, $(1, 0)$ and $(1, 1)$.
 :::
 
-Compare this with $\mathcal{F}$, which has a cusp. For the form $x^2 + y^2 - z^2$ the theorem says nothing, because $3^2 + 4^2 = 5^2$. In that case the integer points are a lattice which is not cocompact, and the triples $(x, y, z)$ with $x^2 + y^2 = z^2$ are the directions of its cusps.
+Compare this with $\mathcal{F}$, which has a cusp. For the form $x^2 + y^2 - z^2$ the theorem says nothing, because $3^2 + 4^2 = 5^2$. In that case the integer points are a lattice which is not cocompact, and the nonzero integer triples $(x, y, z)$ with $x^2 + y^2 = z^2$ are the directions of its cusps.
 
-The theorem is a special case of a general result. Let $G$ be a semisimple group of matrices that is defined by polynomials with rational coefficients. Then the group $G_{\mathbb{Z}}$ of its matrices with integer entries and integer inverse is a lattice in $G_{\mathbb{R}}$ [@borelharishchandra1962]. It is cocompact if and only if all rational matrices in $G$ are semisimple, which means diagonalizable over $\mathbb{C}$. Godement conjectured this *compactness criterion*, and there are two proofs, in [@borelharishchandra1962] and [@mostowtamagawa1962]. For $SO(Q)$ the condition says that $Q$ has no rational zero, if $n \ge 3$.
+The theorem is a special case of a general result. Let $G$ be a semisimple group of matrices that is defined by polynomials with rational coefficients. Then the group $G_{\mathbb{Z}}$ of its matrices with integer entries and integer inverse is a lattice in $G_{\mathbb{R}}$ [@borelharishchandra1962]. It is cocompact if and only if all rational matrices in $G$ are semisimple, which means diagonalizable over $\mathbb{C}$. Godement conjectured this *compactness criterion*, and there are two proofs, in [@borelharishchandra1962] and [@mostowtamagawa1962]. For $SO(Q)$ the condition says that $Q$ has no rational zero except $0$, if $n \ge 3$.
 
 ::: check chk:mahl-cocompact
 1. Verify that $s_e$ has integer entries for $e = (3, 0, 1)$.

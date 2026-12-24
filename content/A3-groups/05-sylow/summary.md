@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Syl}_p(G)$ | the set of the Sylow p-subgroups of G | @sec:syl-question |
-| $n_p$ | the number of Sylow p-subgroups | @sec:syl-question |
-| $U_n(\mathbb{F})$ | the upper unitriangular n by n matrices over F | @sec:syl-matrix |
+| $\operatorname{Syl}_p(G)$ | the set of the Sylow $p$-subgroups of $G$ | @sec:syl-question |
+| $n_p$ | the number of Sylow $p$-subgroups | @sec:syl-question |
+| $U_n(\mathbb{F})$ | the upper unitriangular $n$ by $n$ matrices over $\mathbb{F}$ | @sec:syl-matrix |

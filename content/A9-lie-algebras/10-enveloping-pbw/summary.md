@@ -13,9 +13,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $U(L)$ | the universal enveloping algebra of a Lie algebra L | @sec:pbw-universal |
+| $U(L)$ | the universal enveloping algebra of a Lie algebra $L$ | @sec:pbw-universal |
 | $\iota$ | the map from a Lie algebra to its universal enveloping algebra | @sec:pbw-universal |
-| $U_p(L)$ | the span in U(L) of the products of at most p elements of L | @sec:pbw-filtrations |
-| $\operatorname{gr} A$ | the associated graded algebra of a filtered algebra A | @sec:pbw-filtrations |
-| $\mathcal{L}(X)$ | the free Lie algebra on a set X; with an index m, its part of degree m | @sec:pbw-free |
-| $\ell_m$ | the dimension of the part of degree m of the free Lie algebra on n letters | @sec:pbw-free |
+| $U_p(L)$ | the span in $U(L)$ of the products of at most $p$ elements of $L$ | @sec:pbw-filtrations |
+| $\operatorname{gr} A$ | the associated graded algebra of a filtered algebra $A$ | @sec:pbw-filtrations |
+| $\mathcal{L}(X)$ | the free Lie algebra on a set $X$; with an index $m$, its part of degree $m$ | @sec:pbw-free |
+| $\ell_m$ | the dimension of the part of degree $m$ of the free Lie algebra on $n$ letters | @sec:pbw-free |

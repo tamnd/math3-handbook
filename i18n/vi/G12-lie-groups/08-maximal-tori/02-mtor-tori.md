@@ -1,7 +1,7 @@
 ---
 title: "Các xuyến"
 source: content/G12-lie-groups/08-maximal-tori/02-mtor-tori.md
-source_hash: "e44281d7"
+source_hash: "0f3be1ce"
 translator: agent
 reviewed_by: ""
 ---

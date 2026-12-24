@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A6-modules/02-exact-sequences/summary.md
-source_hash: "ccdfd00d"
+source_hash: "9609468e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\operatorname{coker} f$ | đối hạt nhân của một đồng cấu môđun, tức là thương của môđun đích theo ảnh của đồng cấu đó | @sec:exsq-diagrams |
-| $i(f)$ | chỉ số của một ánh xạ f, bằng cấp của đối hạt nhân chia cho cấp của hạt nhân | @sec:exsq-index |
-| $H_k(C)$ | đồng điều thứ k của một phức xích C | @sec:exsq-homology |
+| $i(f)$ | chỉ số của một ánh xạ $f$, bằng cấp của đối hạt nhân chia cho cấp của hạt nhân | @sec:exsq-index |
+| $H_k(C)$ | đồng điều thứ $k$ của một phức xích $C$ | @sec:exsq-homology |

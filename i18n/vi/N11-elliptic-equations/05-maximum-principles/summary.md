@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/05-maximum-principles/summary.md
-source_hash: "5140fe4f"
+source_hash: "61498e92"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $L_0$ | toán tử L bỏ số hạng cuối cu, viết là L_0 | @sec:emx-weak |
-| $C_n$ | hằng số trong bất đẳng thức Poincaré theo thể tích, viết là C_n | @sec:emx-negative |
-| $\Sigma_\lambda$ | chỏm của một hình cầu hoặc một miền, nơi x_1 lớn hơn lambda, viết là Sigma_lambda | @sec:emx-moving-planes |
-| $x^\lambda$ | ảnh gương của x qua mặt phẳng x_1 = lambda, viết là x^lambda | @sec:emx-moving-planes |
-| $w_\lambda$ | hàm u(x^lambda) - u(x) trên chỏm, viết là w_lambda | @sec:emx-moving-planes |
+| $L_0$ | toán tử $L$ bỏ số hạng cuối $cu$ | @sec:emx-weak |
+| $C_n$ | hằng số trong bất đẳng thức Poincaré theo thể tích | @sec:emx-negative |
+| $\Sigma_\lambda$ | chỏm của một hình cầu hoặc một miền, nơi $x_1 > \lambda$ | @sec:emx-moving-planes |
+| $x^\lambda$ | ảnh gương của $x$ qua mặt phẳng $x_1 = \lambda$ | @sec:emx-moving-planes |
+| $w_\lambda$ | hàm $u(x^\lambda) - u(x)$ trên chỏm | @sec:emx-moving-planes |
 | $\underline u$ | một nghiệm dưới, nằm dưới nghiệm mà ta tìm | @sec:emx-iteration |
 | $\bar u$ | một nghiệm trên, nằm trên nghiệm mà ta tìm | @sec:emx-iteration |
-| $L_h$ | ma trận của một lược đồ sai phân với bước h, viết là L_h | @sec:emx-computing |
+| $L_h$ | ma trận của một lược đồ sai phân với bước $h$ | @sec:emx-computing |
