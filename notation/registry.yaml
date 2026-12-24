@@ -3213,6 +3213,9 @@ symbols:
     concept: taylor-polynomial
     volume: N1
     local:
+      - scope: N20/09-federer-fleming
+        meaning: 'the slice of a normal current T over the point y by a coordinate projection, a finite signed measure'
+        concept: slice-of-current
       - scope: G9/08-cobordism
         meaning: 'the Thom space T_{k,N} of the tautological bundle on the k-planes in the space of dimension N'
       - scope: C3/10-arnoldi-lanczos
@@ -15450,10 +15453,6 @@ symbols:
     concept: diamond-principle
     volume: F9
   # N20 Geometric Measure Theory, Chapter 9
-  - latex: 'T_y'
-    meaning: 'the slice of a normal current T over the point y by a coordinate projection, a finite signed measure'
-    concept: slice-of-current
-    volume: N20
   - latex: 'M\nu'
     meaning: 'the maximal function of a finite measure \nu on \mathbb{R}^m'
     volume: N20
