@@ -59,8 +59,9 @@ func TestExamples(t *testing.T) {
 	near(t, "cut norm", CutNorm(u), .1, 1e-12)
 	near(t, "edge in the difference", Density(Path(1), u), -.075, 1e-12)
 	near(t, "checkerboard", CutNorm(Equal([][]float64{{1, -1}, {-1, 1}})), .25, 1e-12)
-	c := Equal([][]float64{{.5, .25, .75, .5}, {.25, .5, .5, .75}, {.75, .5, .5, .25}, {.5, .75, .25, .5}})
+	c := Equal([][]float64{{.5, 1, 0, .5}, {1, .5, .5, 0}, {0, .5, .5, 1}, {.5, 0, 1, .5}})
 	near(t, "edge, four blocks", Density(Path(1), c), .5, 1e-12)
+	near(t, "triangle, four blocks", Density(Complete(3), c), .125, 1e-12)
 }
 
 // The density in a graph is the same as the count of all maps in a blow-up with groups of m vertices.
