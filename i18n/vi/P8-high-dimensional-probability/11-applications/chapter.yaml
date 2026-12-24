@@ -1,0 +1,9 @@
+title: "Ứng dụng: ước lượng ma trận hiệp phương sai và khôi phục vectơ thưa"
+budget: 26
+concepts: [descent-cone, statistical-dimension, exact-recovery]
+figures: [p8-aps-opening, p8-aps-covariance, p8-aps-basis, p8-aps-components, p8-aps-cone, p8-aps-success, p8-aps-isometry, p8-aps-section, p8-aps-low-rank]
+sources: [vershynin2018, wainwright2019, candesrombergtao2006, candestao2005, donoho2006, baraniuk2008, rudelsonvershynin2008, chandrasekaran2012, amelunxen2014, koltchinskiilounici2017, srivastavavershynin2013, rudelson1999, gordon1988, stojnic2009, planvershynin2013, douglasrachford1956, lionsmercier1979, mathlib2026]
+source: content/P8-high-dimensional-probability/11-applications/chapter.yaml
+source_hash: "89119591"
+translator: agent
+reviewed_by: ""
