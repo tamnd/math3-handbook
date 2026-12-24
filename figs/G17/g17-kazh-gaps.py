@@ -72,5 +72,6 @@ def gaps(c):
         x = math.log10(n)
         c.point((x, math.log10(cycle(n))), hollow=True, r=2.4)
         c.point((x, math.log10(GAP[p])), color="accent", r=2.4)
-        c.label((x, math.log10(GAP[p])), f"p = {p}", pos="above", color="accent", size="footnotesize", gap=4)
+        c.label((x, max(math.log10(GAP[p]), -0.72)), f"p = {p}", pos="right" if p == 2 else "left", color="accent",
+                size="footnotesize", gap=5)
     c.text((4.2, math.log10(cycle(10**4.2))), "cycles", pos="above right", size="footnotesize", gap=4)

@@ -48,10 +48,10 @@ for inside, f, g in ((plus, u, l), (minus, ui, li)):
     assert all(abs(t) < Fraction(1, 2) for p in first | second for t in p)
 assert all(plus(p) != minus(p) for p in GRID)
 ALT = ("Three panels, each with a dashed square of side 1 and a square Q of side one half in its middle. (a) The "
-       "first and third quadrant of Q are dark and have the label E plus, the other two quadrants are light and have "
-       "the label E minus. (b) Four parallelograms in the first and third quadrant, two for each of the matrices u "
-       "and l, that meet only along the diagonal. (c) The same picture for the inverse matrices in the second and "
-       "fourth quadrant.")
+       "first and third quadrant of Q are strongly shaded and have the label E plus, the other two quadrants are "
+       "weakly shaded and have the label E minus. (b) Four parallelograms in the first and third quadrant, two for "
+       "each of the matrices u and l, that meet only along the diagonal. (c) The same picture for the inverse "
+       "matrices in the second and fourth quadrant.")
 
 
 def middle(pts):

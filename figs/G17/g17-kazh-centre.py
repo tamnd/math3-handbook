@@ -25,9 +25,9 @@ CUT = math.degrees(math.acos(H / R))
 LENS = [(-H + R * math.cos(math.radians(t)), R * math.sin(math.radians(t)))
         for t in [-CUT + 2 * CUT * k / 40 for k in range(41)]]
 LENS += [(-x, y) for x, y in reversed(LENS)]
-ALT = ("Two panels. On the left six points lie on a dashed circle, in three pairs, and its centre is marked with z. "
-       "On the right two circles of the same radius have the centres y and z. The part inside both is shaded. A "
-       "smaller circle round the midpoint m contains it and goes through its two corners.")
+ALT = ("Two panels. On the left six points lie on a dashed circle, in three pairs, and thin lines join them to its "
+       "centre z. On the right two circles of the same radius have the centres y and z. The part inside both is "
+       "shaded. A smaller circle round the midpoint m contains it and goes through its two corners.")
 
 
 @figure("g17-kazh-centre", size=(FULL, 2.1), panels=2, alt=ALT)

@@ -25,8 +25,8 @@ for j in range(3):
                 assert all((p, q) in DARK[j] for p, q in zip(*np.nonzero(m)))
 assert {c for j in range(3) for c in DARK[j]} == {(i, j) for i in range(3) for j in range(3) if i != j}
 ALT = ("Three square tables with three rows and three columns, for j = 1, 2 and 3. In each table the column j has "
-       "two dark places with a star and a 1 on the diagonal. The four places outside the row j and the column j are "
-       "light and have a star. The other two places of the row j have a 0.")
+       "two strongly shaded places with a star and a 1 on the diagonal. The four places outside the row j and the "
+       "column j are weakly shaded and have a star. The other two places of the row j have a 0.")
 
 
 @figure("g17-kazh-matrices", size=(FULL, 1.65), panels=3, alt=ALT)

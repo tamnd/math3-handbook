@@ -7,7 +7,7 @@ $SL(3, \mathbb{Z})$ contains copies of $\mathbb{Z}^2$, and a copy of $SL(2, \mat
 ## Relative property (T)
 
 ::: definition def:kazh-relative (Relative property (T))
-Let $N$ be a normal subgroup of $G$. The pair $(G, N)$ has **relative property (T)** if there are a finite $S \subseteq G$ and an $\varepsilon > 0$ with this condition: each unitary representation of $G$ with an $(S, \varepsilon)$-invariant vector has a vector $\neq 0$ that $N$ fixes. Then $(S, \varepsilon)$ is a *Kazhdan pair of $(G, N)$*.
+Let $N$ be a normal subgroup of $G$. The pair $(G, N)$ has **relative property (T)** if a finite $S \subseteq G$ and an $\varepsilon > 0$ have this property: each unitary representation of $G$ with an $(S, \varepsilon)$-invariant vector has a vector $\neq 0$ that $N$ fixes. Then $(S, \varepsilon)$ is a *Kazhdan pair of $(G, N)$*.
 :::
 
 For $N = G$ this is property (T). @lem:kazh-near holds here too, with the projection $P$ to the space $\mathcal{H}^N$ of the vectors that $N$ fixes, and with $g \in N$ in the second inequality. The proof is the same, since $\pi(g)\mathcal{H}^N = \mathcal{H}^{gNg^{-1}} = \mathcal{H}^N$.
@@ -90,7 +90,7 @@ $$ \begin{pmatrix} g & m \\ 0 & 1 \end{pmatrix} \begin{pmatrix} g' & m' \\ 0 & 1
 So $N_3H_3 \cong \mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$, and $e_{13}, e_{23}, e_{12}, e_{21}$ correspond to $e_1, e_2, u, l$. With another order of the coordinates we get the same for the columns $1$ and $2$ (@fig:kazh-matrices). Each elementary matrix lies in one group $N_j$, and the generators of the three copies are the six elementary matrices.
 
 ::: figure fig:kazh-matrices {fig=g17-kazh-matrices width=0.95}
-The three copies of $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$ in $SL(3, \mathbb{Z})$. The dark places in the column $j$ belong to $N_j$, the light places to $H_j$.
+The three copies of $\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z})$ in $SL(3, \mathbb{Z})$. The strongly shaded places in the column $j$ belong to $N_j$, the weakly shaded places to $H_j$.
 :::
 
 ::: definition def:kazh-bounded-generation (Bounded generation)

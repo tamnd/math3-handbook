@@ -29,7 +29,7 @@ For $\mathbb{Z}/m$ the same generator gives $2 \sin\frac{\pi}{m}$, and this goes
 :::
 
 ::: figure fig:kazh-pair {fig=g17-kazh-pair width=0.62}
-The vector $v = 1$ and its images under $\mathbb{Z}/5$. The generator moves $v$ by $1.1756$, and all images $\neq v$ are outside the shaded disc with this radius. Two of them are farther from $v$ than $\sqrt2$ (dashed circle).
+The vector $v = 1$ and its images under $\mathbb{Z}/5$. The generator moves $v$ by $1.1756$, and no image $\neq v$ is inside the shaded disc with this radius. Two of them are farther from $v$ than $\sqrt2$ (dashed circle).
 :::
 
 ::: proposition prop:kazh-finite (Finite groups)
