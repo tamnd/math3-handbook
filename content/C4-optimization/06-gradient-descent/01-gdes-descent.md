@@ -48,7 +48,7 @@ One step of gradient descent with $t = 1/L$ on $f(x) = \log(1 + e^x) + \frac{1}{
 
 ## The algorithm with a fixed step
 
-::: algorithm alg:gdes-fixed (Gradient descent with a fixed step)
+::: algorithm alg:gdes-fixed (Gradient descent with a fixed step) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, a start $x_0$, a step $t > 0$ and a count of steps $n$.
 1. set $x = x_0$ and $g = \nabla f(x)$; record $f(x)$ and $\lVert g \rVert$
 2. for $k = 0, 1, \dots, n - 1$:

@@ -1,7 +1,7 @@
 ---
 title: "Thoát khỏi điểm yên ngựa"
 source: content/C4-optimization/12-nonconvex/04-ncvx-escape.md
-source_hash: "75f2ddc2"
+source_hash: "cf16ba5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên @eq:ncvx-saddle, phương pháp hạ gradient từ một điểm xuất ph
 
 J. D. Lee, M. Simchowitz, M. I. Jordan và B. Recht đã chứng minh điều này năm 2016 [@lee2016].
 
-::: theorem thm:ncvx-saddle-measure-zero (Phương pháp hạ gradient tránh được yên ngựa ngặt)
+::: theorem thm:ncvx-saddle-measure-zero (Phương pháp hạ gradient tránh được yên ngựa ngặt) {lean="none: Mathlib không có định lý đa tạp ổn định"}
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$ với gradient L-Lipschitz, và cho $0 < t < 1/L$. Cho $x^*$ là một điểm yên ngựa ngặt của $f$. Tập các điểm xuất phát $x_0$ mà từ đó phương pháp hạ gradient với bước $t$ hội tụ về $x^*$ có độ đo Lebesgue không. Nếu các điểm tới hạn của $f$ là cô lập, thì với một điểm xuất phát được chọn ngẫu nhiên theo một mật độ xác suất, các điểm lặp hội tụ về một điểm yên ngựa ngặt với xác suất $0$.
 :::
 
@@ -28,7 +28,7 @@ Kế hoạch chứng minh gồm ba bước, với ánh xạ $g(x) = x - t \nabla
 
 Một cú hích ngẫu nhiên nhỏ tại một điểm ε-dừng đẩy điểm lặp ra khỏi đa tạp ổn định một khoảng không quá nhỏ, và việc thoát ra khi đó mất một thời gian bị chặn. Nếu $f$ không giảm sau cú hích, thì điểm đó đã ở gần một điểm dừng bậc hai.
 
-::: algorithm alg:ncvx-perturbed (Hạ gradient có nhiễu loạn)
+::: algorithm alg:ncvx-perturbed (Hạ gradient có nhiễu loạn) {lean="none: thủ tục rút các nhiễu ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$, một bước $t$, một dung sai $\varepsilon$, một bán kính $r$, một mức giảm $f_{\mathrm{drop}}$ và một thời gian chờ $T$.
 1. đặt $x = x_0$, và ghi nhận rằng chưa có nhiễu loạn nào
 2. với $k = 0, 1, 2, \dots$:
@@ -71,7 +71,7 @@ Trên @eq:ncvx-saddle, lấy $t = \frac18$, $\varepsilon = 10^{-3}$, $r = 10^{-2
 
 Phân tích của C. Jin, R. Ge, P. Netrapalli, S. M. Kakade và M. I. Jordan đặt các tham số là hàm của $L$, $\rho$, $\varepsilon$, số chiều $n$ và một xác suất thất bại $\delta$ [@jin2017]. Cú hích rơi vào một lớp mỏng quanh đa tạp ổn định với xác suất nhỏ, và từ ngoài lớp mỏng đó, độ cong âm làm $f$ giảm $f_{\mathrm{drop}}$ trong vòng $T$ bước. Vì tổng cộng $f$ chỉ có thể giảm nhiều nhất $f(x_0) - f_{\inf}$, nên có ít cú hích.
 
-::: theorem thm:ncvx-perturbed (Hạ gradient có nhiễu loạn)
+::: theorem thm:ncvx-perturbed (Hạ gradient có nhiễu loạn) {lean="none: khẳng định nói về một phương pháp ngẫu nhiên, và Mathlib không có kết quả về các lần chạy của nó"}
 Cho $f$ L-trơn và bị chặn dưới, với ma trận Hesse $\rho$-Lipschitz. Với mỗi $\varepsilon \le L^2/\rho$ và $\delta \in (0, 1)$, có những cách chọn ngưỡng của dòng 4, của $r$, $f_{\mathrm{drop}}$ và $T$, với các hằng số như trong [@jin2017], có tính chất sau. Với bước $t = 1/L$, @alg:ncvx-perturbed trả về một điểm ε-dừng bậc hai với xác suất ít nhất $1 - \delta$, sau
 $$ O \Big( \frac{L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2} \log^4 \Big( \frac{n L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2 \delta} \Big) \Big) $$ {#eq:ncvx-perturbed}
 bước.
@@ -83,7 +83,7 @@ Sai khác một thừa số lôgarit, đây là số bước của @thm:ncvx-gd-
 
 Phương pháp Newton giải $\nabla f(x) = 0$, và một điểm yên ngựa nghiệm đúng phương trình này cũng như một điểm cực tiểu.
 
-::: proposition prop:ncvx-newton-saddle (Phương pháp Newton hội tụ về điểm yên ngựa)
+::: proposition prop:ncvx-newton-saddle (Phương pháp Newton hội tụ về điểm yên ngựa) {lean="none: chứng minh cần một phân tích dài về các bước lặp Newton cho hàm này"}
 Trên @eq:ncvx-saddle, phương pháp Newton $x^+ = x - \nabla^2 f(x)^{-1} \nabla f(x)$ (@def:qnwt-newton-step) hội tụ về điểm yên ngựa $(0, 0)$ từ mọi điểm xuất phát có $\lvert y_0 \rvert < 1/\sqrt5$.
 :::
 

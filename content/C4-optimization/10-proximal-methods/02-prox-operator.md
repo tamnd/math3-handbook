@@ -13,7 +13,7 @@ $$ \operatorname{prox}_{\lambda f}(v) = \operatorname*{argmin}_{x \in \mathbb{R}
 
 The point $\operatorname{prox}_{\lambda f}(v)$ balances two wishes: a small value of $f$, and a small distance from $v$. The number $\lambda$ sets the balance. As $\lambda \to 0$ the point tends to $v$, and as $\lambda$ grows it moves toward a minimizer of $f$. The name comes from J. Moreau [@moreau1965], who called the point the proximal point of $v$. The map is also called the proximal map, and we write $\operatorname{prox}_f$ for $\lambda = 1$.
 
-::: proposition prop:prox-well-defined (The proximal operator is well defined)
+::: proposition prop:prox-well-defined (The proximal operator is well defined) {lean="none: the existence of the minimizer needs an affine lower bound for a closed convex function, which Mathlib gives only when its domain is closed"}
 Let $f$ be proper, convex and closed, and let $\lambda > 0$. For each $v \in \mathbb{R}^n$ the function $h(x) = f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2$ has exactly one minimizer.
 :::
 

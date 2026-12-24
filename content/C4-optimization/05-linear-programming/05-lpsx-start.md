@@ -10,7 +10,7 @@ Multiply each row of $Ax = b$ with $b_i < 0$ by $-1$. This changes neither the p
 $$ \text{minimize } \ \sum_{i=1}^m a_i \quad \text{subject to} \quad Ax + a = b , \quad x \ge 0 , \quad a \ge 0 . $$ {#eq:lpsx-phase-one}
 The columns of $a$ form the identity matrix, so the artificial variables are a basis, with the basic feasible solution $x = 0$, $a = b$. The problem @eq:lpsx-phase-one is the phase-one problem.
 
-::: proposition prop:lpsx-phase-one (Phase one)
+::: proposition prop:lpsx-phase-one (Phase one) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 Let $b \ge 0$, and solve @eq:lpsx-phase-one by @alg:lpsx-tableau with Bland's rule, from the basis of the artificial variables. The method stops with an optimal basis, of value $w^* \ge 0$, and with multipliers $y$.
 
 1. If $w^* = 0$, the $x$ part of the final point lies in $P = \{ x : Ax = b , \ x \ge 0 \}$.
@@ -29,7 +29,7 @@ At the end of part 1, some artificial variables can still be basic, at the value
 
 ## The two-phase method
 
-::: algorithm alg:lpsx-two-phase (The two-phase method)
+::: algorithm alg:lpsx-two-phase (The two-phase method) {lean="none: Mathlib has no simplex method, and a Lean version with a proof of correctness would be long"}
 Input: $A$, $b$ and $c$ of @eq:lpsx-standard, and a pivot rule.
 1. multiply each row with $b_i < 0$ by $-1$
 2. phase one: solve @eq:lpsx-phase-one by @alg:lpsx-tableau from the basis of the artificial variables
@@ -92,7 +92,7 @@ Now add the budget of Chapter 1 to the diet problem, as the fourth row $3x_1 + 2
 $$ u = (-1, -1, 0, 1) , \qquad A^{\mathsf T} u = (0, 0, 1, 1, 0, 1) \ge 0 , \qquad \langle b, u \rangle = -4 - 3 + 6 = -1 . $$
 These are the multipliers of the certificate in @sec:cvxs-farkas, up to the signs of the rows. They say again that the first two demands force $3x_1 + 2x_2 \ge 7$, while the budget allows at most $6$. The test `TestBudgetInfeasible` checks the certificate.
 
-::: corollary cor:lpsx-three-outcomes (Every linear program is decided)
+::: corollary cor:lpsx-three-outcomes (Every linear program is decided) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 The two-phase method with Bland's rule stops after finitely many pivots on every problem @eq:lpsx-standard. It ends in exactly one of three ways: with a certificate that $P$ is empty, with a ray in $P$ along which the cost tends to $-\infty$, or with an optimal basic feasible solution.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp phạt bậc hai"
 source: content/C4-optimization/09-interior-point/01-ipm-penalty.md
-source_hash: "0b1dd82b"
+source_hash: "e01d696c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ P_\rho(x) = f(x) + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-penalty}
 **Phương pháp phạt bậc hai** cực tiểu hóa $P_\rho$ với một dãy giá trị tăng của $\rho$, mỗi lần bắt đầu từ điểm cực tiểu trước đó. Một bất đẳng thức $g_i(x) \le 0$ thêm số hạng $\frac{\rho}{2} \max(0, g_i(x))^2$.
 :::
 
-::: algorithm alg:ipm-penalty (Phương pháp phạt bậc hai)
+::: algorithm alg:ipm-penalty (Phương pháp phạt bậc hai) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và $h$ cùng các đạo hàm của chúng, một điểm xuất phát $x_0$, một tham số phạt đầu tiên $\rho_0 > 0$, một hệ số $\kappa > 1$ và một số vòng $N$.
 1. đặt $x = x_0$ và $\rho = \rho_0$
 2. với $k = 0, 1, \dots, N - 1$:
@@ -32,7 +32,7 @@ Các đường mức $P_\rho = \min P_\rho + d$ với $d = 0.02$, $0.08$ và $0.
 
 ## Sự hội tụ
 
-::: theorem thm:ipm-penalty-convergence (Sự hội tụ của phương pháp phạt)
+::: theorem thm:ipm-penalty-convergence (Sự hội tụ của phương pháp phạt) {lean="none: Mathlib không có kết quả hội tụ cho các phương pháp phạt, và chứng minh cả ba phần đều dài"}
 Cho $f$ và $h$ liên tục, và cho $x^*$ là một điểm cực tiểu toàn cục của $f$ trên tập $\{ h = 0 \}$. Cho $0 < \rho_0 < \rho_1 < \dots$ với $\rho_k \to \infty$, và cho $x_k$ là một điểm cực tiểu toàn cục của $P_{\rho_k}$.
 1. Các giá trị $P_{\rho_k}(x_k)$ và $f(x_k)$ tăng theo $k$, chúng không vượt quá $f(x^*)$, và $\lVert h(x_k) \rVert$ giảm.
 2. Mọi điểm giới hạn của $(x_k)$ là một điểm cực tiểu toàn cục của $f$ trên $\{ h = 0 \}$.
@@ -46,7 +46,7 @@ Kế hoạch chứng minh có ba bước, và @exr:ipm-penalty-convergence-proof
 
 Trong thực hành $x_k$ là một điểm dừng, không phải một điểm cực tiểu toàn cục. Khi đó ước lượng ở bước 4 của @alg:ipm-penalty cho các nhân tử.
 
-::: proposition prop:ipm-penalty-multiplier (Hàm phạt ước lượng các nhân tử)
+::: proposition prop:ipm-penalty-multiplier (Hàm phạt ước lượng các nhân tử) {lean="none: giới hạn của các nhân tử cần một lập luận dài với hạng của ma trận Jacobi"}
 Cho $f$ và $h$ thuộc lớp $C^1$, với ma trận Jacobi $J(x)$ của $h$. Cho $\rho_k \to \infty$, $\nabla P_{\rho_k}(x_k) = 0$ và $x_k \to \bar x$, trong đó $J(\bar x)$ có hạng $p$. Khi đó $\nu_k = \rho_k h(x_k)$ hội tụ tới một vectơ $\nu^*$, và
 $$ h(\bar x) = 0 , \qquad \nabla f(\bar x) + J(\bar x)^{\mathsf T} \nu^* = 0 . $$
 :::
@@ -59,7 +59,7 @@ Giới hạn của phương trình gradient là $\nabla f(\bar x) + J(\bar x)^{\
 
 Vậy $\bar x$ thỏa mãn các điều kiện @eq:kkt-conditions với nhân tử $\nu^*$, và $h(x_k)$ xấp xỉ $\nu^* / \rho_k$. Để đáp ứng ràng buộc với dung sai $\varepsilon$, phương pháp cần $\rho$ cỡ $\lVert \nu^* \rVert / \varepsilon$. Một $\rho$ lớn có cái giá của nó.
 
-::: proposition prop:ipm-penalty-conditioning (Tham số phạt lớn gây điều kiện xấu)
+::: proposition prop:ipm-penalty-conditioning (Tham số phạt lớn gây điều kiện xấu) {lean="none: các cận giá trị riêng cần lý thuyết phổ của ma trận đối xứng ở một dạng dài để dùng"}
 Cho $H$ là một ma trận đối xứng cỡ $n \times n$, cho $J$ là một ma trận cỡ $p \times n$ có hạng $p < n$ với giá trị kỳ dị nhỏ nhất $s_p > 0$, và cho $\rho > 0$. Cho $\lambda_1 \ge \dots \ge \lambda_n$ là các trị riêng của $H + \rho J^{\mathsf T} J$. Khi đó $\lambda_p \ge \rho s_p^2 - \lVert H \rVert$, và $\lambda_{p+1}, \dots, \lambda_n$ nằm trong $[-\lVert H \rVert, \lVert H \rVert]$.
 :::
 

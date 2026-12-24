@@ -13,7 +13,7 @@ $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) ,
 
 The name stands for the fast iterative shrinkage-thresholding algorithm. With $g = 0$ it is @eq:nest-agd. For the lasso, the first line is the step @eq:prox-ista taken at $y_k$. So a step of FISTA costs the same products with $A$ and $A^{\mathsf T}$ as a step of ISTA, plus $O(n)$ for the momentum.
 
-::: theorem thm:prox-fista-rate (Rate of FISTA)
+::: theorem thm:prox-fista-rate (Rate of FISTA) {lean="none: Mathlib has no convergence rates for accelerated methods"}
 Let $f$ be convex and L-smooth, let $g$ be proper, convex and closed, and let $x^*$ minimize $F = f + g$. Then the iterates of @eq:prox-fista satisfy, for $k \ge 1$,
 $$ F(x_k) - F^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:prox-fista-rate}
 :::
@@ -26,7 +26,7 @@ By the lower bound of @thm:nest-lower-convex, since $g = 0$ is in the class, no 
 
 Like Nesterov's method, FISTA is not a descent method: the values $F(x_k)$ can go up. Adaptive restart (@alg:nest-restart) drops the momentum at each step where the value rises.
 
-::: algorithm alg:prox-fista (FISTA with adaptive restart)
+::: algorithm alg:prox-fista (FISTA with adaptive restart) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the operator $\operatorname{prox}_{\lambda g}$, the constant $L$, a start $x_0$ and a count of steps $n$.
 1. set $x = y = x_0$ and $t = 1$
 2. for $k = 0, 1, \dots, n - 1$:

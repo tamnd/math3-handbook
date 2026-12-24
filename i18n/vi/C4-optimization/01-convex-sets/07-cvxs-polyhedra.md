@@ -1,7 +1,7 @@
 ---
 title: Tập đa diện và các điểm cực biên của chúng
 source: content/C4-optimization/01-convex-sets/07-cvxs-polyhedra.md
-source_hash: "224faa7b"
+source_hash: "c9fd151f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $C$ lồi. Một điểm $x \in C$ là một **điểm cực biên** của $
 
 Các điểm cực biên của một đa giác là các góc của nó, và các điểm cực biên của một hình tròn là các điểm của đường tròn biên. Một nửa mặt phẳng, một đường thẳng và một hình tròn mở không có điểm cực biên. Các điểm cực biên của một tập đa diện còn được gọi là các đỉnh của nó. Để tìm chúng, gọi ràng buộc $i$ là tích cực tại $x \in P$ khi $a_i^{\mathsf T} x = b_i$, và cho $I(x)$ là tập các ràng buộc tích cực.
 
-::: proposition prop:cvxs-extreme-active (Điểm cực biên của một tập đa diện)
+::: proposition prop:cvxs-extreme-active (Điểm cực biên của một tập đa diện) {lean="none: điều kiện hạng trên các ràng buộc tích cực cần đại số tuyến tính trên đa diện mà Mathlib không có"}
 Cho $P = \{ x \in \mathbb{R}^n : Ax \le b \}$ và $x \in P$. Khi đó $x$ là một điểm cực biên của $P$ khi và chỉ khi trong số các hàng $a_i$ với $i \in I(x)$ có $n$ hàng độc lập tuyến tính. Nói riêng $P$ có không quá $\binom{m}{n}$ điểm cực biên.
 :::
 
@@ -38,7 +38,7 @@ Về cận: một điểm cực biên là nghiệm duy nhất của $n$ phương
 
 Vậy các điểm cực biên của một tập đa diện có thể tìm được bằng cách liệt kê. Với mỗi tập $n$ hàng, giải $n$ phương trình. Nếu các hàng độc lập tuyến tính và nghiệm thỏa mãn cả $m$ bất đẳng thức, nó là một đỉnh.
 
-::: algorithm alg:cvxs-vertices (Các đỉnh của một tập đa diện bằng cách liệt kê các tập tích cực)
+::: algorithm alg:cvxs-vertices (Các đỉnh của một tập đa diện bằng cách liệt kê các tập tích cực) {lean="none: thủ tục liệt kê các đỉnh bằng các phép giải hệ tuyến tính với số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 1. $V \leftarrow$ danh sách rỗng
 2. với mỗi tập $J$ gồm $n$ hàng của $A$:
 3. | nếu các hàng $a_i$, $i \in J$, độc lập tuyến tính:
@@ -51,7 +51,7 @@ Hàm `Vertices` của gói `convex` chạy thuật toán trên dữ liệu nguy�
 
 Một tập đa diện có thể không có điểm cực biên nào. Một nửa mặt phẳng là một ví dụ, và lý do là nó chứa một đường thẳng. Đó là trở ngại duy nhất.
 
-::: proposition prop:cvxs-pointed (Tập đa diện không chứa đường thẳng có điểm cực biên)
+::: proposition prop:cvxs-pointed (Tập đa diện không chứa đường thẳng có điểm cực biên) {lean="none: mối liên hệ giữa các đường thẳng trong một đa diện và các đỉnh của nó cần lý thuyết đa diện mà Mathlib không có"}
 Cho $P = \{ x : Ax \le b \}$ khác rỗng, và giả sử $P$ không chứa đường thẳng $\{ x + t d : t \in \mathbb{R} \}$ nào với $d \ne 0$. Khi đó $P$ có một điểm cực biên.
 :::
 
@@ -63,7 +63,7 @@ Nếu các cột của $A$ độc lập tuyến tính, thì $Ad = 0$ chỉ khi $
 
 ## Định lý Minkowski
 
-::: theorem thm:cvxs-minkowski (Định lý Minkowski)
+::: theorem thm:cvxs-minkowski (Định lý Minkowski) {lean="none: Mathlib chỉ có định lý Krein Milman với một bao đóng, chứ không có dạng hữu hạn chiều chính xác"}
 Mọi tập lồi compact $K \subseteq \mathbb{R}^n$ là bao lồi của các điểm cực biên của nó.
 :::
 
@@ -77,7 +77,7 @@ Bây giờ cho $x \in \operatorname{ri} K$. Chọn một đường thẳng qua $
 
 Định lý này là của H. Minkowski [@minkowski1896]. Tính compact là cần thiết: một nửa mặt phẳng đóng không có điểm cực biên, và một hình tròn mở cũng vậy. Cùng với @thm:cvxs-caratheodory, định lý nói rằng mỗi điểm của một tập lồi compact trong $\mathbb{R}^n$ là một tổ hợp lồi của không quá $n + 1$ điểm cực biên.
 
-::: proposition prop:cvxs-minkowski-weyl-bounded (Minkowski và Weyl cho các tập bị chặn)
+::: proposition prop:cvxs-minkowski-weyl-bounded (Minkowski và Weyl cho các tập bị chặn) {lean="none: Mathlib không có chứng minh rằng một đa diện bị chặn là bao lồi của hữu hạn điểm"}
 Một tập đa diện bị chặn là một đa diện lồi, và một đa diện lồi là một tập đa diện bị chặn.
 :::
 

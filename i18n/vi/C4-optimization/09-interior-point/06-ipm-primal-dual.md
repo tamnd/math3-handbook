@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp gốc-đối ngẫu trong thực hành"
 source: content/C4-optimization/09-interior-point/06-ipm-primal-dual.md
-source_hash: "2ca1ff9f"
+source_hash: "9407e11f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ và theo cùng cách đó $r_d^+ = (1 - \alpha_d) r_d$ khi $y$ và $s$ di chuy�
 
 Tại một điểm $(x, y, s)$, bước afin là nghiệm của @eq:ipm-newton-system với $\sigma = 0$. Nó nhắm tới nghiệm của quy hoạch tuyến tính, và việc nó có thể đi xa tới đâu cho biết $\mu$ có thể giảm bao nhiêu trong bước này. Nếu nó có thể đi xa thì ta chọn mục tiêu nhỏ. Bước afin trọn cho các tích $(x_j + \Delta x_j^a)(s_j + \Delta s_j^a) = \Delta x_j^a \Delta s_j^a$, chứ không phải $0$, và bước hiệu chỉnh loại bỏ số hạng bậc hai này.
 
-::: algorithm alg:ipm-primal-dual (Phương pháp dự báo-hiệu chỉnh của Mehrotra)
+::: algorithm alg:ipm-primal-dual (Phương pháp dự báo-hiệu chỉnh của Mehrotra) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $A$, $b$, $c$, một điểm với $x > 0$ và $s > 0$, và một dung sai $\varepsilon > 0$.
 1. lặp lại:
 2. | tính $r_p$, $r_d$ và $\mu = \langle x, s \rangle / n$; dừng nếu $\mu$, $\lVert r_p \rVert$ và $\lVert r_d \rVert$ nhỏ hơn $\varepsilon$, tương đối so với $b$ và $c$

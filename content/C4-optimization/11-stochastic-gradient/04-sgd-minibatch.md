@@ -12,7 +12,7 @@ $$ g = \frac1b \sum_{l=1}^b \nabla f_{i_l}(x) . $$ {#eq:sgd-minibatch}
 Mini-batch SGD is @eq:sgd-step with $g$ in place of $\nabla f_{i_k}(x_k)$, with a new mini-batch at each step.
 :::
 
-::: algorithm alg:sgd-minibatch (Mini-batch SGD)
+::: algorithm alg:sgd-minibatch (Mini-batch SGD) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: the terms $f_1, \dots, f_n$, a start $x_0$, the steps $\alpha_k$, the size $b$, a count of steps $K$, and the choice with or without replacement.
 1. set $x = x_0$
 2. for $k = 0, 1, \dots, K - 1$:
@@ -24,7 +24,7 @@ Input: the terms $f_1, \dots, f_n$, a start $x_0$, the steps $\alpha_k$, the siz
 
 The function `Minibatch` in `examples/C4/stochastic/` draws the indices without replacement by the first $b$ steps of a random shuffle.
 
-::: proposition prop:sgd-minibatch-variance (Variance of a mini-batch)
+::: proposition prop:sgd-minibatch-variance (Variance of a mini-batch) {lean="none: the variance formulas need sums over all mini batches with and without replacement, which are long to prove in Lean"}
 The mini-batch gradient @eq:sgd-minibatch satisfies $\mathbb{E}\, g = \nabla f(x)$ in both cases. With replacement,
 $$ \mathbb{E} \lVert g - \nabla f(x) \rVert^2 = \frac{\sigma^2(x)}{b} , $$ {#eq:sgd-minibatch-variance}
 and without replacement, for $b \le n$,
@@ -66,7 +66,7 @@ and $\mathbb{E} x_k \to x^*$ for $0 < \alpha < 2/L$. The iterates move at random
 $$ \bar x_k = \frac1k \sum_{j=1}^k x_j , \qquad \text{computed as} \quad \bar x_k = \bar x_{k-1} + \frac1k (x_k - \bar x_{k-1}) . $$ {#eq:sgd-average}
 :::
 
-::: algorithm alg:sgd-average (SGD with iterate averaging)
+::: algorithm alg:sgd-average (SGD with iterate averaging) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: as in @alg:sgd-basic.
 1. set $x = x_0$ and $\bar x = 0$
 2. for $k = 1, \dots, K$:
