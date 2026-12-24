@@ -34,7 +34,7 @@ $$ F\Big( \bigcup_l H_l \Big) \ge \Big( c_2 - \frac{\pi}{r} \Big) a \sqrt{\log N
 *General sets.* Let $M < \min_l F(H_l)$. Each $H_l$ has a finite subset $H_l'$ with $F(H_l') > M$. So $F(\bigcup_l H_l) \ge c a \sqrt{\log N} + M$. Let $M$ increase to $\min_l F(H_l)$.
 :::
 
-The clusters need not be independent, because concentration makes all their maxima nearly constant at the same time. Numerically $\mathbb{E} \max_{l \le N} g_l / \sqrt{\log N}$ is least for $N = 2$, and this gives $c_2 = 0.479$ and $r \approx 13$.
+Numerically $\mathbb{E} \max_{l \le N} g_l / \sqrt{\log N}$ is least for $N = 2$, and this gives $c_2 = 0.479$ and $r \approx 13$.
 
 Section 12.4 uses only @eq:gnc-growth and not the Gaussian law, so we give the property a name. With $N = 2^{2^n}$ the root is $\sqrt{\log N} = \sqrt{\log 2} \cdot 2^{n/2}$.
 

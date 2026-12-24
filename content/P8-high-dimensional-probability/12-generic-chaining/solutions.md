@@ -135,7 +135,7 @@ $$ (1 + \sqrt2) \sum_{n \ge 0} 2^{n/2} d(t, T_n') \le (1 + \sqrt2) \big( \Delta(
 2. For $u \in T_n'$ and $v \in T_{n-1}'$ with $d(u, v) > 0$ take the variable $\theta \, 2^{-n/2} (X_u - X_v)/d(u, v)$. A variable of the level $n \ge 1$ has the $L^2$ norm $\theta 2^{-n/2}$, and it is jointly Gaussian with the process. There are at most $2^{2^n} \cdot 2^{2^{n-1}} \le 2^{2^{n+1}}$ of them. List the variables level by level. A variable of the level $n$ has an index $k \le \sum_{j \le n} 2^{2^{j+1}} \le 2^{2^{n+2}}$, so $1 + \log k \le 2^{n+2}$. Hence its norm is at most $2 \theta / \sqrt{1 + \log k}$. If the list is finite, fill it with zeros.
 3. As $X_{t_0} = 0$ and $d(t, T_n') \to 0$, in $L^2$
 $$ X_t = \sum_{n \ge 1} ( X_{\pi_n(t)} - X_{\pi_{n-1}(t)} ) = \sum_{n \ge 1} \lambda_n Y^{(n)} , \qquad \lambda_n = \frac{2^{n/2} d(\pi_n(t), \pi_{n-1}(t))}{\theta} , $$
-where $Y^{(n)}$ is a variable of the list. By part 1 $\sum_n \lambda_n \le 1$. Each partial sum is a convex combination of $0$ and variables of the list.
+where $Y^{(n)}$ is a variable of the list, or $0$ if the link has the length $0$. By part 1 $\sum_n \lambda_n \le 1$. Each partial sum is a convex combination of $0$ and variables of the list.
 :::
 
 ::: solution exr:gnc-measure

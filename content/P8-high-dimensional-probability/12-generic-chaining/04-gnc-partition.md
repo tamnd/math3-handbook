@@ -31,7 +31,7 @@ Let $t \in D$ and put $t_N = t$. Each $t_m$ was not in the balls of the points b
 @fig:gnc-cut shows such a cut. The rest can be large, and @eq:gnc-cut speaks only about small balls in it. So the gain is visible only two scales later.
 
 ::: figure fig:gnc-cut {fig=p8-gnc-cut width=0.72}
-A greedy cut of a set $A$ of $900$ points in the plane with $N = 4$. The pieces 1, 2, 3 are the points in the circles of the radius $a$ that no earlier circle holds. The points outside the circles form the rest. For the choice of the centres $F(H)$ is the number of points of $H$; the figure shows only the form of the cut.
+A greedy cut of a set $A$ of $900$ points in the plane with $N = 4$. The pieces 1, 2, 3 are the points in the circles of the radius $a$ that no earlier circle holds. The points outside the circles form the rest, and $14$ of them are outside the picture. For the choice of the centres $F(H)$ is the number of points of $H$; the figure shows only the form of the cut.
 :::
 
 ## The partitions
@@ -70,7 +70,7 @@ Solve for the sum, let $M \to \infty$ and multiply by $2 + \sqrt2$ from @eq:gnc-
 @fig:gnc-tree shows a branch. In a short run the diameters decrease faster than the weights $2^{n/2}$ increase. In a long run the weight increases at a fixed diameter, and $F$ has to pay for the last term.
 
 ::: figure fig:gnc-tree {fig=p8-gnc-tree width=0.95}
-The first five levels of a tree of partitions. At each node the line to the right leads to the rest, and the other lines lead to pieces, of which only some are shown. The branch of one point $t$ is in colour, and the number at a node is its index. This branch has the runs $0$ (levels $0$ to $2$), $1$ (level $3$) and $2$ (from level $4$).
+The first five levels of a tree of partitions. At each node with lines below it, the last line on the right leads to the rest. The other lines lead to pieces, and only some parts are shown. The branch of one point $t$ is in colour, and the number at a node is its index. This branch has the runs $0$ (levels $0$ to $2$), $1$ (level $3$) and $2$ (from level $4$).
 :::
 
 ::: check chk:gnc-partition

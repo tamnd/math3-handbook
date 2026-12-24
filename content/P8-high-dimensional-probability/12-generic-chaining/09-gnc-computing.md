@@ -12,7 +12,7 @@ An upper bound for $\gamma_2$ needs only one good sequence. The following method
 5. | set $T_m = T_{m-1}$
 6. | while $\lvert T_m \rvert < 2^{2^m}$ and some $d(t, c(t)) > 0$ do
 7. | | let $q$ be a point with $d(q, c(q)) > 0$ and with the largest value of $s(q) + 2^{m/2} d(q, c(q))$
-8. | | for each $t$ with $c(t) = c(q)$ and $d(t, q) < d(t, c(t))$, set $c(t) = q$
+8. | | let $c' = c(q)$; for each $t$ with $c(t) = c'$ and $d(t, q) < d(t, c(t))$, set $c(t) = q$
 9. | | add $q$ to $T_m$
 10. | add $2^{m/2} d(t, c(t))$ to $s(t)$ for each $t$
 11. return $Q = \max_t s(t)$
@@ -51,7 +51,7 @@ func (p *Cut) Level(size int, weight float64) {
 }
 ```
 
-For the points of Section 12.1 the method finds exactly the sets $T_m$ of @ex:gnc-first-points. The first column of the table stays below $5.8$ for all $n$. The second one has no bound, but it grows only like $\log \log n$.
+For the points of Section 12.1 the method finds exactly the sets $T_m$ of @ex:gnc-first-points. The first centre is $t_n$, and then it takes the points in the order of $k$. The first column of the table stays below $5.8$ for all $n$. The second one has no bound, but it grows only like $\log \log n$.
 
 | $n$ | $\sup_t \sum_m 2^{m/2} d(t, T_m)$ | $\sum_m \sup_t 2^{m/2} d(t, T_m)$ |
 |---|---|---|

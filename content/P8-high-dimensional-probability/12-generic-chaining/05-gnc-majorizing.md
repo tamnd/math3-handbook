@@ -2,8 +2,6 @@
 title: The theorem of Talagrand
 ---
 
-Generic chaining bounds the supremum from above, and the partitions of Section 12.4 bound it from below.
-
 ::: theorem thm:gnc-majorizing (Majorizing measure theorem) {lean="none: far from Mathlib; it needs Slepian's inequality"}
 There is a universal constant $c > 0$ such that for each centred Gaussian process $(X_t)_{t \in T}$ with the canonical metric $d$
 $$ c \, \gamma_2(T, d) \le \mathbb{E} \sup_{t \in T} X_t \le 5 \, \gamma_2(T, d) . $$ {#eq:gnc-majorizing}
@@ -19,11 +17,11 @@ The mean of the supremum follows the rule @eq:gcp-sup-finite. The name **majoriz
 $$ \gamma_2(T, d) \le \sup_{t \in T} \sum_{n=0}^\infty 2^{n/2} \Delta(A_n(t)) \le \Big( \frac{120 \, r}{c_0} + 6 \sqrt{2\pi} \Big) F(T) . $$
 :::
 
-The constant of the proof is bad. With the numerical value $c_2 = 0.479$ of Section 12.3 the number in the bracket is about $8{,}000$. In @ex:gnc-equal the ratio of $\gamma_2(T, d)$ to the mean of the supremum is only $3.2$.
+With the numerical value $c_2 = 0.479$ of Section 12.3 the number in the bracket is about $8{,}000$. In @ex:gnc-equal the ratio of $\gamma_2(T, d)$ to the mean of the supremum is only $3.2$.
 
 ## What the theorem says
 
-For a set $T \subseteq \mathbb{R}^n$ and $X_t = \langle g, t \rangle$ the metric is $\lvert s - t \rvert$, and the mean is the Gaussian width of Section 8.6. So $w(T)$ and $\gamma_2(T, \lvert \cdot \rvert)$ are the same number up to a universal factor, in each dimension. The size of a Gaussian supremum is a question about distances only.
+For a set $T \subseteq \mathbb{R}^n$ and $X_t = \langle g, t \rangle$ the metric is $\lvert s - t \rvert$, and the mean is the Gaussian width of Section 8.8. So $w(T)$ and $\gamma_2(T, \lvert \cdot \rvert)$ are the same number up to a universal factor, in each dimension.
 
 To bound $\mathbb{E} \sup X_t$ from above it is enough to give one admissible sequence. By the theorem a sequence of the right size always exists, so no other method is better by more than a constant factor.
 

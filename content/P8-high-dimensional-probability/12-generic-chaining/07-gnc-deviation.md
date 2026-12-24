@@ -7,7 +7,7 @@ $$ R_x = \lvert Ax \rvert - \sqrt m \, \lvert x \rvert \qquad (x \in \mathbb{R}^
 It is neither linear in $x$ nor centred. But its increments are sub-Gaussian, and this is all that generic chaining needs. The theorem is from [@liaw2017].
 
 ::: example ex:gnc-deviation (Two sets of $\mathbb{R}^{100}$)
-Let $m = 400$, and let $A$ have independent standard Gaussian entries. On the unit sphere a sample gives $\mathbb{E} \sup_x \lvert R_x \rvert \approx 9.9$, and $\mathbb{E} \sup_x \lvert \langle g, x \rangle \rvert = \mathbb{E} \lvert g \rvert = 9.97$. On the set $\{e_1, \ldots, e_n\}$ the two means are $1.9$ and $2.7$. For entries $\pm 1$ the mean on the sphere is $9.8$, and on the coordinate vectors it is $0$.
+Let $m = 400$, and let $A$ have independent standard Gaussian entries. On the unit sphere a sample gives $\mathbb{E} \sup_x \lvert R_x \rvert \approx 9.9$, and $\mathbb{E} \sup_x \lvert \langle g, x \rangle \rvert = \mathbb{E} \lvert g \rvert = 9.98$. On the set $\{e_1, \ldots, e_n\}$ the two means are $1.9$ and $2.7$. For entries $\pm 1$ the mean on the sphere is $9.8$, and on the coordinate vectors it is $0$.
 :::
 
 @fig:gnc-deviation shows the process on a curve, for two numbers of rows.
@@ -62,10 +62,10 @@ So @eq:gnc-upper-pairs gives the first claim with $C = 350/c$. The diameter of $
 
 The right side has the absolute value inside. It is necessary: a set with one point $x$ has $w(T) = 0$, but $R_x$ is not $0$. In general $W \le 2 w(T) + \lvert x_0 \rvert$ for each $x_0 \in T$, because $\sup_x \lvert \langle g, x - x_0 \rangle \rvert \le \sup_{x, y} \langle g, x - y \rangle$.
 
-Three sets give results of earlier chapters, up to the constants.
+With an exception of probability at most $2e^{-u^2}$, @eq:gnc-deviation-tail gives results of earlier chapters for three sets, up to the constants.
 
 - For $T = S^{n-1}$ all singular values of $A$ are $\sqrt m$ up to $CK^2(\sqrt n + u)$.
-- For $T = \{ (p - q)/\lvert p - q \rvert \}$ with $N$ points $p \ne q$ we have $W \le C\sqrt{\log N}$. This is @cor:cms-few-dimensions for sub-Gaussian matrices.
+- For $T = \{ (p - q)/\lvert p - q \rvert \}$ with $N$ points $p \ne q$ we have $W \le C\sqrt{\log N}$. This gives @cor:cms-few-dimensions for sub-Gaussian matrices.
 - If $T \subseteq S^{n-1}$ and $\sqrt m > CK^2(W + u)$, then no $x \in T$ has $Ax = 0$ (@exr:gnc-escape).
 
 ## The covariance and the effective rank
@@ -75,8 +75,8 @@ Now we can prove the bound of Section 11.4 with the effective rank $r(\Sigma) = 
 ::: theorem thm:gnc-effective-rank (Covariance with the effective rank) {lean="none: it rests on thm:gnc-deviation"}
 Let $X$ be a random vector in $\mathbb{R}^n$ with $\Sigma = \mathbb{E} XX^{\mathsf T} \ne 0$ and
 $$ \lVert \langle X, x \rangle \rVert_{\psi_2} \le K \, \langle \Sigma x, x \rangle^{1/2} \qquad (x \in \mathbb{R}^n) , $$ {#eq:gnc-relative}
-let $X_1, \ldots, X_N$ be independent copies of $X$ and $\Sigma_N = \frac1N \sum_{i \le N} X_i X_i^{\mathsf T}$. Then with $r = r(\Sigma)$
-$$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^4 \Big( \sqrt{\frac rN} + \frac rN \Big) \lVert \Sigma \rVert . $$ {#eq:gnc-effective-rank}
+let $X_1, \ldots, X_N$ be independent copies of $X$ and $\Sigma_N = \frac1N \sum_{i \le N} X_i X_i^{\mathsf T}$. Then
+$$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^4 \Big( \sqrt{\frac{r(\Sigma)}{N}} + \frac{r(\Sigma)}{N} \Big) \lVert \Sigma \rVert . $$ {#eq:gnc-effective-rank}
 :::
 
 ::: proof
@@ -85,10 +85,10 @@ $$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^4 \Big( \sqrt{\frac rN} + 
 *The set.* For a unit vector $x \in \mathbb{R}^n$ let $z = \Lambda^{1/2} U^{\mathsf T} x$. Then $\langle \Sigma_N x, x \rangle = \frac1N \lvert Az \rvert^2$ and $\langle \Sigma x, x \rangle = \lvert z \rvert^2 \le \lVert \Sigma \rVert$. Let $T$ be the set of these $z$, and let $D = \sup_{z \in T} \big\lvert \lvert Az \rvert - \sqrt N \lvert z \rvert \big\rvert$. From $\alpha^2 - \beta^2 = (\alpha - \beta)(\alpha - \beta + 2 \beta)$ with $\alpha = \lvert Az \rvert$ and $\beta = \sqrt N \lvert z \rvert$ we get
 $$ \lVert \Sigma_N - \Sigma \rVert = \sup_{\lvert x \rvert = 1} \big\lvert \langle (\Sigma_N - \Sigma) x, x \rangle \big\rvert \le \frac1N \big( D^2 + 2 \sqrt N \, \lVert \Sigma \rVert^{1/2} D \big) . $$
 
-*The width.* Let $g$ be a standard Gaussian vector in $\mathbb{R}^p$. Then $W = \mathbb{E} \lvert U \Lambda^{1/2} g \rvert \le ( \operatorname{tr} \Sigma )^{1/2} = ( r \, \lVert \Sigma \rVert )^{1/2}$. By @thm:gnc-deviation $\mathbb{E} D^2 \le CK^4 r \lVert \Sigma \rVert$ and $\mathbb{E} D \le C K^2 (r \lVert \Sigma \rVert)^{1/2}$. Put this into the bound for the norm. The two terms are at most $CK^4 \frac rN \lVert \Sigma \rVert$ and $CK^2 \sqrt{\frac rN} \, \lVert \Sigma \rVert$, and $K \ge 1$.
+*The width.* Write $r = r(\Sigma)$, and let $g$ be a standard Gaussian vector in $\mathbb{R}^p$. Then $W = \mathbb{E} \lvert U \Lambda^{1/2} g \rvert \le ( \operatorname{tr} \Sigma )^{1/2} = ( r \, \lVert \Sigma \rVert )^{1/2}$. By @thm:gnc-deviation $\mathbb{E} D^2 \le CK^4 r \lVert \Sigma \rVert$ and $\mathbb{E} D \le C K^2 (r \lVert \Sigma \rVert)^{1/2}$. Put this into the bound for the norm. The two terms are at most $CK^4 \frac rN \lVert \Sigma \rVert$ and $CK^2 \sqrt{\frac rN} \, \lVert \Sigma \rVert$, and $K \ge 1$.
 :::
 
 ::: check chk:gnc-deviation
 1. Where does the proof of @lem:gnc-increments use that $x$ and $y$ have the same length?
-2. Let $\Sigma = I$ in @thm:gnc-effective-rank. What is $r$, and how many samples give an error of at most $\frac{1}{10}$?
+2. Let $\Sigma = I$ in @thm:gnc-effective-rank. What is $r(\Sigma)$, and how many samples give an error of at most $\frac{1}{10}$?
 :::

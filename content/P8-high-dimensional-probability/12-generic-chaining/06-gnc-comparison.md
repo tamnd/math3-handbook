@@ -2,7 +2,7 @@
 title: Comparison with a Gaussian process
 ---
 
-The upper bound holds for sub-Gaussian increments, and the lower bound for Gaussian processes. Together they compare the two without any computation of $\gamma_2$.
+The upper bound holds for sub-Gaussian increments, and the lower bound for Gaussian processes. The two bounds together compare two processes without any computation of $\gamma_2$.
 
 ::: theorem thm:gnc-comparison (Comparison) {lean="none: it rests on thm:gnc-majorizing"}
 Let $(X_t)_{t \in T}$ be a centred process, let $(Y_t)_{t \in T}$ be a centred Gaussian process, and let $K \ge 0$ be a number with
@@ -16,7 +16,7 @@ If $(X_t)$ is not centred, then $\mathbb{E} \sup_{s, t \in T} \lvert X_s - X_t \
 Let $d$ be the canonical metric of $(Y_t)$. By @eq:gnc-comparison-increments $(X_t)$ has sub-Gaussian increments for $d$ with the constant $K$. So @thm:gnc-upper and the lower bound of @thm:gnc-majorizing give $\mathbb{E} \sup_t X_t \le 3.5 \, K \, \gamma_2(T, d) \le (3.5/c) \, K \, \mathbb{E} \sup_t Y_t$. For a process that is not centred use @eq:gnc-upper-pairs.
 :::
 
-For a Gaussian process $(X_t)$ the theorem of Sudakov and Fernique says the same with the constant $1$. The new point is that $(X_t)$ can be any sub-Gaussian process.
+For a Gaussian process $(X_t)$ the theorem of Sudakov and Fernique says the same with the constant $1$.
 
 ::: example ex:gnc-signs (Signs and Gaussian variables)
 Let $T \subseteq \mathbb{R}^n$ be bounded, let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, $X_t = \sum_i \varepsilon_i t_i$ and $Y_t = \sum_i g_i t_i$. By @prop:sgv-sum the increments satisfy @eq:gnc-comparison-increments with a universal $K$. So @eq:gnc-comparison holds. How large is the loss?
@@ -44,7 +44,7 @@ $$ \mathbb{E} \sup_{x \in T, \, y \in S} \langle Ax, y \rangle \le C K \big( r(S
 For the proof compare with $Y_{x,y} = r(S) \langle g, x \rangle + r(T) \langle h, y \rangle$, where $g$ and $h$ are independent standard Gaussian vectors (@exr:gnc-chevet). In contrast to @thm:gcp-chevet, no condition on the point $0$ or on spheres is necessary. For two unit spheres @eq:gnc-chevet is $\mathbb{E} \lVert A \rVert \le CK(\sqrt n + \sqrt m)$ again.
 
 ::: example ex:gnc-sparse (The norm on sparse vectors)
-Let $n = 10{,}000$ and $m = 100$, let $T$ be the set of the unit vectors in $\mathbb{R}^n$ with at most $s = 5$ entries that are not $0$, and let $S = S^{m-1}$. By @thm:lsi-herbst and @prop:sgv-maximum for the $\binom ns$ supports $w(T) \le \sqrt s + \sqrt{2 \log \binom ns} < 11.4$. So for a matrix of random signs $\mathbb{E} \sup_{x \in T} \lvert Ax \rvert \le CK (11.4 + 10)$, while $\mathbb{E} \lVert A \rVert$ has the order $\sqrt n + \sqrt m = 110$.
+Let $n = 10{,}000$ and $m = 100$, let $T$ be the set of the unit vectors in $\mathbb{R}^n$ with at most $s = 5$ entries that are not $0$, and let $S = S^{m-1}$. By @prop:gcp-width-table $w(T) \le \sqrt s + \sqrt{2 s \log(en/s)} < 11.6$. So for a matrix of random signs $\mathbb{E} \sup_{x \in T} \lvert Ax \rvert \le CK (11.6 + 10)$, while $\mathbb{E} \lVert A \rVert$ has the order $\sqrt n + \sqrt m = 110$.
 :::
 
 ## Convex hulls of small variables

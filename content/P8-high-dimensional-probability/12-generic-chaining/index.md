@@ -25,6 +25,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @prop:sgv-norm, @thm:sgv-equivalence, @prop:sgv-sum, @prop:sgv-maximum, @lem:sgv-product, @eq:sgv-bernstein-weights. Chapter 2: @thm:rvd-norm, @def:rvd-isotropic. Chapter 3: @thm:cms-gauss. Chapter 5: @thm:lsi-herbst. Chapter 6: @def:rmn-covering, @prop:rmn-volume. Chapter 8: @def:gcp-canonical-metric, @thm:gcp-sudakov-fernique, @thm:gcp-sudakov, @thm:gcp-chevet, @prop:gcp-width. Chapter 10: @def:chn-process, @prop:chn-separable, @thm:chn-dudley, @prop:chn-gap. P3: @thm:borel-cantelli-first.
+Chapter 1: @prop:sgv-norm, @thm:sgv-equivalence, @prop:sgv-sum, @prop:sgv-maximum, @lem:sgv-product, @eq:sgv-bernstein-weights. Chapter 2: @thm:rvd-norm, @def:rvd-isotropic. Chapter 3: @thm:cms-gauss. Chapter 6: @def:rmn-covering, @prop:rmn-volume. Chapter 8: @def:gcp-canonical-metric, @thm:gcp-sudakov-fernique, @thm:gcp-sudakov, @thm:gcp-chevet, @prop:gcp-width, @prop:gcp-width-table. Chapter 10: @def:chn-process, @prop:chn-separable, @thm:chn-dudley, @prop:chn-gap. P1: @thm:borel-cantelli-first.
 
 The letters $c$ and $C$ stand for positive universal constants, and their value can change from line to line. A distance $d$ on $T$ may be $0$ for two different points, as for the canonical metric of a process. All logarithms are natural, except $\log_2$. The programs are in `examples/P8/generic/`.

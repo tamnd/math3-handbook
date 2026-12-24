@@ -3,12 +3,12 @@ title: Summary
 ---
 
 - $\gamma_2(T, d)$ is the least supremum over $t$ of $\sum_n 2^{n/2} d(t, T_n)$ for increasing sets with $\lvert T_0 \rvert = 1$ and $\lvert T_n \rvert \le 2^{2^n}$ (@def:gnc-gamma).
-- A centred process with sub-Gaussian increments has $\mathbb{E} \sup_t X_t \le 3.5 K \gamma_2(T, d)$ (@thm:gnc-upper). A deviation costs only the diameter (@cor:gnc-tail).
+- A centred process with sub-Gaussian increments has $\mathbb{E} \sup_t X_t \le 3.5 K \gamma_2(T, d)$ (@thm:gnc-upper). With an exception of probability at most $2e^{-u^2}$, all differences are at most $9K(\gamma_2(T, d) + u \Delta(T))$ (@cor:gnc-tail).
 - $\gamma_2(T, d)$ is at most $9$ times the entropy integral (@prop:gnc-dudley). For the points $e_k/\sqrt{1 + \log k}$ it is bounded and the integral is not (@ex:gnc-first-points).
-- $N$ small balls with centres at distances of at least $a$ add $ca\sqrt{\log N}$ to the least supremum over one ball (@prop:gnc-growth). From this condition a greedy cut gives an admissible sequence of partitions (@thm:gnc-partition).
+- $N$ sets in balls of radius $a/r$ with centres at distances of at least $a$ add $ca\sqrt{\log N}$ to the least supremum over one of the sets (@prop:gnc-growth). From this condition a greedy cut gives an admissible sequence of partitions (@thm:gnc-partition).
 - For a centred Gaussian process $\mathbb{E} \sup_t X_t$ and $\gamma_2(T, d)$ are equal up to universal constants (@thm:gnc-majorizing).
-- A centred process with increments below $K$ times those of a Gaussian process has a mean supremum of at most $CK$ times the Gaussian one (@thm:gnc-comparison).
-- For independent isotropic sub-Gaussian rows $\big\lvert \lvert Ax \rvert - \sqrt m \lvert x \rvert \big\rvert$ is at most of the order $K^2 \, \mathbb{E} \sup_{x \in T} \lvert \langle g, x \rangle \rvert$ on all of $T$ (@thm:gnc-deviation). The bound for the sample covariance with the effective rank follows (@thm:gnc-effective-rank).
+- Let the increments of a centred process have $\psi_2$ norms of at most $K$ times the $L^2$ norms of the increments of a Gaussian process. Then its mean supremum is at most $CK$ times the Gaussian one (@thm:gnc-comparison).
+- For independent isotropic rows with $\lVert \langle A_i, x \rangle \rVert_{\psi_2} \le K \lvert x \rvert$, the mean of $\sup_{x \in T} \big\lvert \lvert Ax \rvert - \sqrt m \lvert x \rvert \big\rvert$ is at most $CK^2 \, \mathbb{E} \sup_{x \in T} \lvert \langle g, x \rangle \rvert$ (@thm:gnc-deviation). The bound for the sample covariance with the effective rank follows (@thm:gnc-effective-rank).
 - An ellipsoid has a $\gamma_2$ of the order of the root of the sum of its squared half-axes (@prop:gnc-ellipsoid).
 
 ## Symbols

@@ -2,8 +2,6 @@
 title: Measures, ellipsoids and signs
 ---
 
-The last two theorems of this section are stated without proof. They are on processes that are not Gaussian.
-
 ## One measure in place of many sets
 
 One probability measure on $T$ can hold the information of a whole admissible sequence. A point $t$ with a neighborhood of large measure is cheap, and a point in an empty region is expensive.
@@ -14,7 +12,7 @@ $$ c \, \gamma_2(T, d) \le \inf_\mu \, \sup_{t \in T} \int_0^\infty \sqrt{\log \
 where the infimum is over all probability measures $\mu$ on $T$ that are concentrated on a countable set.
 :::
 
-A measure for which the supremum in @eq:gnc-measure is finite is called a **majorizing measure**. For the points $t_1, \ldots, t_n$ of Section 12.1 give $t_k$ with $k < n$ the mass $\frac{3}{\pi^2 k^2}$ and the rest to $t_n$. Then the supremum is less than $3.2$ for every $n$. The proof is @exr:gnc-measure.
+The proof of the proposition is @exr:gnc-measure. A measure for which the supremum in @eq:gnc-measure is finite is called a **majorizing measure**. For the points $t_1, \ldots, t_n$ of Section 12.1 give $t_k$ with $k < n$ the mass $\frac{3}{\pi^2 k^2}$ and the rest to $t_n$. Then the supremum is less than $3.2$ for every $n$.
 
 ## Ellipsoids
 
@@ -57,12 +55,12 @@ $$ \sum_{S \in \mathcal{G}} p^{\lvert S \rvert} \le \frac12 . $$ {#eq:gnc-small}
 Then the union bound over $\mathcal{G}$ gives $\mathbb{P}(X_p \in \mathcal{F}) \le \frac12$. For example, let $\lvert X \rvert = N$, $L \ge 2e$ and $k = \lceil LpN \rceil \ge 1$. The family of the sets with at least $k$ points is $p$-small: take for $\mathcal{G}$ all sets with $k$ points, and use $\binom Nk p^k \le (eNp/k)^k \le (e/L)^k \le \frac12$.
 
 ::: theorem thm:gnc-selector (Park and Pham) {lean="none: the proof is not in this volume"}
-There is a universal constant $L > 0$ with the following property. For each finite set $X$, each $0 < p < 1$ and each family $\Lambda$ of weights $\lambda_i \ge 0$, the family
-$$ \Big\{ S \subseteq X : \; \sup_{\lambda \in \Lambda} \sum_{i \in S} \lambda_i \ge L \, \mathbb{E} \sup_{\lambda \in \Lambda} \sum_{i \in X_p} \lambda_i \Big\} $$ {#eq:gnc-selector}
+There is a universal constant $L > 0$ with the following property. Let $X$ be a finite set, let $0 < p < 1$, and let $\Lambda$ be a family of weights $\lambda_i \ge 0$ with $0 < M < \infty$. Then the family
+$$ \Big\{ S \subseteq X : \; \sup_{\lambda \in \Lambda} \sum_{i \in S} \lambda_i \ge L M \Big\} $$ {#eq:gnc-selector}
 is $p$-small.
 :::
 
-The proof is in [@parkpham2024b, Theorem 1.2]. By Markov's inequality the probability of @eq:gnc-selector is at most $1/L$. The theorem says more: a union bound shows that it is small.
+The proof is in [@parkpham2024b, Theorem 1.2]. By Markov's inequality the probability that $X_p$ is in this family is at most $1/L$. The theorem says more: a union bound shows that it is small.
 
 ::: check chk:gnc-measures
 1. Compute the integral in @eq:gnc-measure for $N$ points with equal distances $a$ and the uniform measure.

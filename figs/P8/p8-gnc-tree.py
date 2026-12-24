@@ -35,8 +35,8 @@ assert [node[1] for node in BRANCH] == [0, 0, 0, 1, 2]
 assert all(any(b is c for c in a[2]) for a, b in zip(BRANCH, BRANCH[1:]))
 assert BRANCH[1] is TREE[2][-1] and BRANCH[2] is BRANCH[1][2][-1] and BRANCH[3] is not RIGHT[2][-1]
 
-ALT = ("A tree with its root at the top and five levels. Each node has a number, 0 at the root. Along the lines to the "
-       "right the number stays the same, along the other lines it grows by 1. A coloured path goes from the root twice "
+ALT = ("A tree with its root at the top and five levels. Each node has a number, 0 at the root. Along the last "
+       "line of each node the number stays the same, along the other lines it grows by 1. A coloured path goes from the root twice "
        "to the right and then twice to the left, and ends at the point t with the number 2.")
 
 
@@ -53,7 +53,8 @@ def tree(c):
             draw(child, level + 1)
         on = id(node) in marked
         c.point((x, -level), color="accent" if on else "ink", r=1.9 if on else 1.2)
-        c.label((x + 0.06, -level), str(k), pos="right", size="footnotesize", color="accent" if on else "ink", gap=1.6)
+        left = x in (-3.1, -0.6)   # there the line from the node above comes from the right
+        c.label((x - 0.06 if left else x + 0.06, -level), str(k), pos="left" if left else "right", size="footnotesize", color="accent" if on else "ink", gap=1.6)
 
     draw(TREE, 0)
     c.label((LEVEL_4[0][0], -4), "t", pos="below", color="accent", size="footnotesize")

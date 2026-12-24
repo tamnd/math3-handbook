@@ -29,8 +29,10 @@ for _ in range(N - 1):
 assert all(D[s, t] >= A for i, s in enumerate(CENTRES) for t in CENTRES[:i])
 assert sum(p.sum() for p in PIECES) + rest.sum() == 900 and rest.any()
 assert BEST == sorted(BEST, reverse=True) and (((D < A / R) & rest).sum(axis=1) * rest).max() <= BEST[-1]
+INSIDE = (P[:, 0] > -2.2) & (P[:, 0] < 2.4) & (P[:, 1] > -1.6) & (P[:, 1] < 1.45)
+assert (~INSIDE).sum() == 14 and rest[~INSIDE].all()   # the caption names the points outside the picture
 
-ALT = ("Many dots in the plane. Three circles of the same size with the numbers 1, 2 and 3 overlap a little. The dots in "
+ALT = ("Many dots in the plane. Three circles of the same size with the numbers 1, 2 and 3 overlap. The dots in "
        "the circles have three different colours by piece, and the dots outside are small.")
 
 

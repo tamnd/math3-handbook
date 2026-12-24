@@ -32,7 +32,7 @@ $$ \mathbb{E} \sup_{t \in T} X_t \le 3.5 \, K \, \gamma_2(T, d) . $$ {#eq:gnc-up
 If @eq:chn-exponential holds, then $K$ can be replaced by $\sqrt2$ in both bounds.
 :::
 
-For an infinite $T$ the supremum in @eq:gnc-upper-pairs follows the rule @eq:chn-sup-finite: the left side is the supremum of the means over all finite subsets of $T$. For a separable process it is the mean of the supremum. Section 12.7 uses @eq:gnc-upper-pairs for a process that is not centred.
+For an infinite $T$ the supremum in @eq:gnc-upper-pairs follows the rule @eq:chn-sup-finite: the left side is the supremum of the means over all finite subsets of $T$. For a separable process it is the mean of the supremum.
 
 The idea: the level $n$ has at most $2^{(3/2) 2^n}$ links, and the factor $2^{n/2}$ in the threshold beats this number for all $n$ with one common factor $u$.
 
@@ -79,7 +79,7 @@ $$ \gamma_2(T, d) \le 9 \int_0^\infty \sqrt{\log N(T, d, \varepsilon)} \, d\vare
 The proof is @exr:gnc-dudley. So @thm:gnc-upper contains @thm:chn-dudley, up to the constant. By @ex:gnc-first-points the converse is false.
 
 ::: example ex:gnc-equal ($N$ points with equal distances)
-Let $T$ have $N \ge 2$ points, and let all distances between two of them be $a$. The entropy integral is $a \sqrt{\log N}$. Before the first level with $2^{2^n} \ge N$ some point has the distance $a$ from $T_n$. So $\gamma_2(T, d)$ is $a$ times the sum of $2^{n/2}$ over these levels, which has the order $a \sqrt{\log N}$ (@exr:gnc-equal). For $a = \sqrt2$ the Gaussian process with these distances is $g_1, \ldots, g_N$. For $N = 1{,}000$ the entropy integral is $3.72$, $\gamma_2(T, d) = 10.24$ and $\mathbb{E} \max_i g_i = 3.24$.
+Let $T$ have $N \ge 2$ points, and let all distances between two of them be $a$. The entropy integral is $a \sqrt{\log N}$. At the level $0$, and at each later level with $2^{2^n} < N$, some point has the distance $a$ from $T_n$. So $\gamma_2(T, d)$ is $a$ times the sum of $2^{n/2}$ over these levels, which has the order $a \sqrt{\log N}$ (@exr:gnc-equal). For $a = \sqrt2$ the Gaussian process with these distances is $g_1, \ldots, g_N$. For $N = 1{,}000$ the entropy integral is $3.72$, $\gamma_2(T, d) = 10.24$ and $\mathbb{E} \max_i g_i = 3.24$.
 :::
 
 ::: example ex:gnc-tree (A tree with leaves of different depth)
