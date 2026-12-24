@@ -33,9 +33,9 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 11. Trong $L^2[0, 1]$, hãy tìm hình chiếu trực giao của $t^2$ lên không gian sinh bởi $1$ và $t$, và bình phương khoảng cách từ $t^2$ đến không gian này.
 12. Cho $\varphi(f) = \int_0^{1/2} f(t)\,dt$ trên $L^2[0, 1]$. Hãy tìm chuẩn của $\varphi$ và hàm $g$ sao cho $\varphi(f) = \langle f, g \rangle$ với mọi $f$. Hãy nêu tên định lý.
-13. Các hàm $e_k(t) = \sqrt{2}\sin(k\pi t)$, $k = 1, 2, \ldots$, là một cơ sở trực chuẩn của $L^2[0, 1]$. Hãy tìm các hệ số của hàm hằng 1, và dùng đẳng thức Parseval để tìm $\sum_{k \text{ odd}} \frac{1}{k^2}$.
+13. Các hàm $e_k(t) = \sqrt{2}\sin(k\pi t)$, $k = 1, 2, \ldots$, là một cơ sở trực chuẩn của $L^2[0, 1]$. Hãy tìm các hệ số của hàm hằng 1, và dùng đẳng thức Parseval để tìm $\sum_{k \text{ lẻ}} \frac{1}{k^2}$.
 
 ## Độ đo
 
 14. Cho $\varphi$ là mật độ chuẩn tắc. Hãy chứng minh rằng $\frac{d}{d\theta}\int_{\mathbb{R}} e^{\theta x}\varphi(x)\,dx = \theta e^{\theta^2/2}$, và nói định lý nào cho phép bạn lấy đạo hàm dưới dấu tích phân.
-15. Cho $f_n \to f$ trong $L^2$ của một không gian xác suất. Bạn nói được gì về sự hội tụ hầu chắc chắn? Hãy đưa ra một ví dụ trong $L^2[0, 1]$ mà ở đó $f_n \to 0$ trong $L^2$ nhưng $f_n(t)$ không hội tụ tại $t$ nào.
+15. Cho $f_n \to f$ trong $L^2$ của một không gian xác suất. Bạn nói được gì về sự hội tụ hầu chắc chắn? Hãy đưa ra một ví dụ trong $L^2[0, 1]$ mà ở đó $f_n \to 0$ trong $L^2$ nhưng $f_n(t)$ không hội tụ với bất kỳ $t$ nào.

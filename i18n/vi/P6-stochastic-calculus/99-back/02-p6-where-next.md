@@ -10,7 +10,7 @@ Giờ đây bạn có thể lấy tích phân theo một chuyển động Brown 
 
 ## Quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên
 
-Cuốn sách này cho một chuyển động Brown theo thời gian dẫn động một phương trình. Quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên dẫn động một phương trình bằng một nhiễu theo không gian và thời gian, như trong phương trình truyền nhiệt ngẫu nhiên $\partial_t u = \frac12 \Delta u + \xi$ với một nhiễu trắng $\xi$. Khi không gian có một chiều, nghiệm là một hàm liên tục, và các công cụ là tích phân của Chương 2 và các cận của Chương 4. Phương trình Kardar-Parisi-Zhang (1986) cho một bề mặt đang lớn lên có bình phương của đạo hàm, và bình phương này không có nghĩa với một nghiệm gồ ghề như vậy. Trong lý thuyết quỹ đạo thô, Lyons (1998) đã tìm ra một ý nghĩa cho các phương trình được dẫn động bởi một quỹ đạo không phải là semimartingale. Hairer giải phương trình Kardar-Parisi-Zhang bằng quỹ đạo thô (2013), rồi xây dựng lý thuyết các cấu trúc chính quy (2014), áp dụng được cho nhiều phương trình cùng loại. Tích phân Stratonovich của Mục 2.7 và các luồng của Mục 5.4 là những bước đầu tiên. Quyển dự kiến này cũng cần N11 Phương trình eliptic.
+Trong cuốn sách này, phương trình được dẫn động bởi một chuyển động Brown theo thời gian. Quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên dẫn động một phương trình bằng một nhiễu theo không gian và thời gian, như trong phương trình truyền nhiệt ngẫu nhiên $\partial_t u = \frac12 \Delta u + \xi$ với một nhiễu trắng $\xi$. Khi không gian có một chiều, nghiệm là một hàm liên tục, và các công cụ là tích phân của Chương 2 và các cận của Chương 4. Phương trình Kardar-Parisi-Zhang (1986) cho một bề mặt đang lớn lên có bình phương của đạo hàm, và bình phương này không có nghĩa với một nghiệm gồ ghề như vậy. Trong lý thuyết quỹ đạo thô, Lyons (1998) đã tìm ra một ý nghĩa cho các phương trình được dẫn động bởi một quỹ đạo không phải là semimartingale. Hairer giải phương trình Kardar-Parisi-Zhang bằng quỹ đạo thô (2013), rồi xây dựng lý thuyết các cấu trúc chính quy (2014), áp dụng được cho nhiều phương trình cùng loại. Tích phân Stratonovich của Mục 2.7 và các luồng của Mục 5.4 là những bước đầu tiên. Quyển dự kiến này cũng cần N11 Phương trình eliptic.
 
 ## Quyển dự kiến C22 Toán tài chính
 
@@ -22,11 +22,11 @@ Chương 10 điều khiển một quá trình khuếch tán. Quyển dự kiến
 
 ## Quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville
 
-Schramm (2000) nhận ra rằng một đường cong ngẫu nhiên trong mặt phẳng có phân phối bất biến bảo giác và có tính Markov miền thì phải thuộc một họ đường cong, được dẫn động bởi phương trình Loewner với đầu vào $\sqrt{\kappa}\,B_t$. Quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville chứng minh các tính chất của những đường cong này và chỉ ra rằng một số đường cong của vật lý thống kê hội tụ về chúng. Các chứng minh của nó dùng công thức Itô cho các quá trình phức, như trong Mục 4.4, các quá trình Bessel của Mục 3.6, các phép đổi thời gian của Mục 4.3 và thời gian địa phương của Chương 9. Quyển này cũng cần quyển dự kiến P10 Thấm và các mô hình lưới.
+Schramm (2000) nhận ra rằng một đường cong ngẫu nhiên trong mặt phẳng có phân phối bất biến bảo giác và có tính Markov miền thì phải thuộc cùng một họ đường cong, được dẫn động bởi phương trình Loewner với đầu vào $\sqrt{\kappa}\,B_t$. Quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville chứng minh các tính chất của những đường cong này và chỉ ra rằng một số đường cong của vật lý thống kê hội tụ về chúng. Các chứng minh của nó dùng công thức Itô cho các quá trình phức, như trong Mục 4.4, các quá trình Bessel của Mục 3.6, các phép đổi thời gian của Mục 4.3 và thời gian địa phương của Chương 9. Quyển này cũng cần quyển dự kiến P10 Thấm và các mô hình lưới.
 
 ## Quyển dự kiến C36 Toán học của tiến hóa
 
-Trong một quần thể gồm N gen thuộc hai loại, mô hình Wright-Fisher rút ngẫu nhiên mỗi thế hệ từ thế hệ trước. Tăng tốc thời gian lên N lần, và tỉ lệ của một loại dần tới quá trình khuếch tán $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, một phép xấp xỉ mà Fisher và Wright đã dùng và Feller đã làm cho chính xác vào năm 1951. Đây là một giới hạn thuộc loại mà bài toán martingale của Chương 6 chứng minh, và hệ số $\sqrt{x(1 - x)}$ là Hölder với số mũ $\frac12$, nên Mục 5.8 cho tính duy nhất theo quỹ đạo. Một loại có một lợi thế nhỏ $s$ thêm vào độ trôi $sX_t(1 - X_t)$, và xác suất để nó chiếm cả quần thể khi bắt đầu từ tỉ lệ $x$ là $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, công thức của Kimura (1962). Hàm này giải $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ với $u(0) = 0$ và $u(1) = 1$, một bài toán thoát thuộc loại của Mục 12.6. Quyển dự kiến C36 Toán học của tiến hóa bắt đầu từ các quá trình khuếch tán này rồi đi tiếp tới phả hệ của các gen, quá trình hợp nhất Kingman, và sự tiến hóa trong không gian. Nó cũng cần quyển dự kiến C23 Toán sinh học.
+Trong một quần thể gồm N gen thuộc hai loại, mô hình Wright-Fisher rút ngẫu nhiên mỗi thế hệ từ thế hệ trước. Khi tăng tốc thời gian lên N lần, tỉ lệ của một loại dần tới quá trình khuếch tán $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, một phép xấp xỉ mà Fisher và Wright đã dùng và Feller đã làm cho chính xác vào năm 1951. Đây là một giới hạn thuộc loại mà bài toán martingale của Chương 6 chứng minh, và hệ số $\sqrt{x(1 - x)}$ liên tục Hölder với số mũ $\frac12$, nên Mục 5.8 cho tính duy nhất theo quỹ đạo. Nếu một loại có một lợi thế nhỏ $s$, phương trình có thêm độ trôi $sX_t(1 - X_t)$, và xác suất để nó chiếm cả quần thể khi bắt đầu từ tỉ lệ $x$ là $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, công thức của Kimura (1962). Hàm này là nghiệm của phương trình $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ với $u(0) = 0$ và $u(1) = 1$, một bài toán thoát thuộc loại của Mục 12.6. Quyển dự kiến C36 Toán học của tiến hóa bắt đầu từ các quá trình khuếch tán này rồi đi tiếp tới phả hệ của các gen, quá trình hợp nhất Kingman, và sự tiến hóa trong không gian. Nó cũng cần quyển dự kiến C23 Toán sinh học.
 
 ## Quyển dự kiến C24 Lý thuyết điều khiển
 
@@ -38,7 +38,7 @@ Mục 12.7 phát biểu định lý Hille-Yosida (1948) và dùng nó cho nửa 
 
 ## P8 Xác suất nhiều chiều
 
-Mục 8.4 viết mỗi phiếm hàm bình phương khả tích của một quỹ đạo Brown thành một tổng các tích phân bội. P8 Xác suất nhiều chiều chứng minh sự tập trung của độ đo Gauss, bất đẳng thức Sobolev lôgarit của Gross, và các cận cho đuôi của các dạng toàn phương, chính là hỗn loạn Wiener bậc hai. Các quá trình Gauss của nó, với chỉ số chạy trên các tập, trả lời câu hỏi giá trị lớn nhất của một quá trình có thể lớn đến đâu. P8 không cần cuốn sách này.
+Mục 8.4 viết mỗi phiếm hàm bình phương khả tích của một quỹ đạo Brown thành một tổng các tích phân bội. P8 Xác suất nhiều chiều chứng minh sự tập trung độ đo Gauss, bất đẳng thức Sobolev lôgarit của Gross, và các cận cho đuôi của các dạng toàn phương, vốn là các phần tử của hỗn loạn Wiener bậc hai. Các quá trình Gauss của nó, với chỉ số chạy trên một tập bất kỳ, trả lời câu hỏi giá trị lớn nhất của một quá trình có thể lớn đến đâu. P8 không cần cuốn sách này.
 
 ## N9 Phương trình đạo hàm riêng
 
@@ -48,9 +48,9 @@ Công thức Feynman-Kac trong Chương 12 giải phương trình truyền nhi�
 
 Sáu cuốn sách trình bày phần lớn nội dung của cuốn này, mỗi cuốn có thứ tự và phong cách riêng.
 
-- I. Karatzas và S. E. Shreve, *Brownian Motion and Stochastic Calculus*, gần với các Chương 1 đến 9 của chúng ta, với chứng minh đầy đủ và nhiều bài tập, và có một chương dài về thời gian địa phương.
+- I. Karatzas và S. E. Shreve, *Brownian Motion and Stochastic Calculus*, gần với các Chương 1 đến 9 của cuốn sách này, với chứng minh đầy đủ và nhiều bài tập, và có một chương dài về thời gian địa phương.
 - D. Revuz và M. Yor, *Continuous Martingales and Brownian Motion*, đi xa hơn về thời gian địa phương, các định lý Ray-Knight và các chuyến đi, và bàn chi tiết về các quá trình Bessel.
-- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, là một giáo trình ngắn và cẩn thận, bao gồm các Chương 1 đến 7, 9 và 12 của chúng ta.
+- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, là một giáo trình ngắn và cẩn thận, bao gồm các Chương 1 đến 7, 9 và 12 của cuốn sách này.
 - B. Øksendal, *Stochastic Differential Equations*, bắt đầu từ các ứng dụng và đi nhanh tới bài toán lọc, dừng tối ưu và điều khiển.
 - W. H. Fleming và H. M. Soner, *Controlled Markov Processes and Viscosity Solutions*, đi tiếp Chương 10, với chứng minh của nguyên lý quy hoạch động và của nguyên lý so sánh mà cuốn sách này chỉ phát biểu.
 - D. Nualart, *The Malliavin Calculus and Related Topics*, đi tiếp Chương 8 với đạo hàm trên không gian Wiener và cách dùng nó cho mật độ của các quá trình khuếch tán.
