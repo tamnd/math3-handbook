@@ -44,7 +44,7 @@ Let $\beta \le \alpha \le \delta$.
 
 *Part 1.* This is the construction of part 2 for $p' = i_{\beta\alpha}(r)$.
 
-*Part 3.* By @eq:itma-iteration-order the map keeps the order. If $q$ is a common extension of $i_{\beta\alpha}(p)$ and $i_{\beta\alpha}(p')$, then $q \restriction \beta$ is one of $p$ and $p'$. Let $q \in \mathbb{P}_\alpha$. Then $q \restriction \beta$ is a reduction of $q$: if $r \le q \restriction \beta$, then the condition of part 1 extends $q$ and $i_{\beta\alpha}(r)$.
+*Part 3.* By @eq:itma-iteration-order the map keeps the order. If $q$ is a common extension of $i_{\beta\alpha}(p)$ and $i_{\beta\alpha}(p')$, then $q \restriction \beta$ extends $p$ and $p'$. Let $q \in \mathbb{P}_\alpha$. Then $q \restriction \beta$ is a reduction of $q$: if $r \le q \restriction \beta$, then the condition of part 1 extends $q$ and $i_{\beta\alpha}(r)$.
 
 *Part 4.* By part 1 of @lem:fpos-dense-embedding the set $G' = \{p \in \mathbb{P}_\beta : i_{\beta\alpha}(p) \in G\}$ is generic on $\mathbb{P}_\beta$ over $M$. If $p \in G'$, then $p$ is the restriction of $i_{\beta\alpha}(p) \in G$. If $q \in G$, then $q \le i_{\beta\alpha}(q \restriction \beta)$, so $q \restriction \beta \in G'$. Hence $G' = G_\beta$. This set is in $M[G]$, and @thm:fnam-extension gives $M[G_\beta] \subseteq M[G]$.
 :::
