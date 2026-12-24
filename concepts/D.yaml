@@ -6079,3 +6079,66 @@
     vi: bổ đề Croot-Lev-Pach
   home: D7/09-polynomial-method/05-capm-cap-sets
   prerequisites: [rank-of-matrix]
+# D7 Chapter 11 Graph limits and Sidorenko's conjecture
+- id: graphon
+  term:
+    en: graphon
+    vi: graphon
+  forms:
+    en: [graphons]
+    vi: [các graphon]
+  home: D7/11-graph-limits/02-glim-graphons
+  prerequisites: [borel-measurable-function, lebesgue-integral]
+- id: homomorphism-density
+  term:
+    en: homomorphism density
+    vi: mật độ đồng cấu
+  forms:
+    en: [homomorphism densities]
+    vi: [các mật độ đồng cấu]
+  home: D7/11-graph-limits/02-glim-graphons
+  prerequisites: [graphon]
+- id: cut-norm
+  term:
+    en: cut norm
+    vi: chuẩn lát cắt
+  home: D7/11-graph-limits/03-glim-cut-distance
+  prerequisites: [graphon]
+- id: cut-distance
+  term:
+    en: cut distance
+    vi: khoảng cách lát cắt
+  forms:
+    en: [cut distances]
+  home: D7/11-graph-limits/03-glim-cut-distance
+  prerequisites: [cut-norm]
+- id: w-random-graph
+  term:
+    en: W-random graph
+    vi: đồ thị W-ngẫu nhiên
+  forms:
+    en: [W-random graphs]
+    vi: [các đồ thị W-ngẫu nhiên]
+  home: D7/11-graph-limits/05-glim-sampling
+  prerequisites: [graphon, binomial-random-graph]
+- id: sidorenko-property
+  term:
+    en: Sidorenko property
+    vi: tính chất Sidorenko
+  home: D7/11-graph-limits/07-glim-sidorenko
+  prerequisites: [homomorphism-density, bipartite-graph]
+- id: sidorenko-conjecture
+  term:
+    en: Sidorenko's conjecture
+    vi: giả thuyết Sidorenko
+  home: D7/11-graph-limits/07-glim-sidorenko
+  prerequisites: [sidorenko-property]
+- id: forcing-graph
+  term:
+    en: forcing graph
+    vi: đồ thị cưỡng bức
+  forms:
+    en: [forcing graphs]
+    vi: [các đồ thị cưỡng bức]
+  home: D7/11-graph-limits/08-glim-status
+  prerequisites: [sidorenko-property, quasirandom-graph]
