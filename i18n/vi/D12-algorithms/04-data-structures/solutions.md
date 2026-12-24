@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D12-algorithms/04-data-structures/solutions.md
-source_hash: "82fa4a7d"
+source_hash: "efa12027"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Một lá nil $x$ có $\mathrm{bh}(x) = 0$ và $0 = 2^0 - 1$ nút trong. Với m
 :::
 
 ::: solution exr:dst-ax-mod-p
-Lấy $p = 5$, $m = 3$, $x = 1$ và $y = 4$. Với $a = 1$, các giá trị là $1 \bmod 3 = 1$ và $4 \bmod 3 = 1$. Với $a = 4$, chúng là $4 \bmod 3 = 1$ và $16 \bmod 5 = 1$. Với $a = 2$ và $a = 3$, chúng khác nhau. Vậy xác suất là $2/4 = 1/2 > 1/3$. Trong trường hợp tổng quát, đặt $r = ax \bmod p$ và $s = ay \bmod p$, và $d = a(x - y) \bmod p$. Khi $a$ chạy qua $1, \dots, p - 1$, $d$ cũng vậy. Ta có $r - s$ bằng $d$ hoặc $d - p$, nên một xung đột cần $d \equiv 0$ hoặc $d \equiv p \pmod m$. Mỗi điều kiện này đúng với nhiều nhất $(p - 1)/m$ giá trị của $d$, nên xác suất nhiều nhất là $2/m$.
+Lấy $p = 5$, $m = 3$, $x = 1$ và $y = 4$. Với $a = 1$, các giá trị là $1 \bmod 3 = 1$ và $4 \bmod 3 = 1$. Với $a = 4$, chúng là $4 \bmod 3 = 1$ và $(16 \bmod 5) \bmod 3 = 1$. Với $a = 2$ và $a = 3$, chúng khác nhau. Vậy xác suất là $2/4 = 1/2 > 1/3$. Trong trường hợp tổng quát, đặt $r = ax \bmod p$ và $s = ay \bmod p$, và $d = a(x - y) \bmod p$. Khi $a$ chạy qua $1, \dots, p - 1$, $d$ cũng vậy. Ta có $r - s$ bằng $d$ hoặc $d - p$, nên một xung đột cần $d \equiv 0$ hoặc $d \equiv p \pmod m$. Mỗi điều kiện này đúng với nhiều nhất $(p - 1)/m$ giá trị của $d$, nên xác suất nhiều nhất là $2/m$.
 :::
 
 ::: solution exr:dst-longest-chain

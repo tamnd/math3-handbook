@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D4-probabilistic-method/04-random-graphs/exercises.md
-source_hash: "daca88b3"
+source_hash: "4932234f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Tìm $\beta(2)$ chính xác tới ba chữ số từ $1 - \beta = e^{-2\beta}$, 
 :::
 
 ::: exercise exr:gnp-union-coupling {level=2}
-Cho $0 \le p \le p' \le 1$ và cho $r$ thỏa $1 - p' = (1 - p)(1 - r)$. Chứng minh rằng hợp của $G(n, p)$ và một $G(n, r)$ độc lập trên cùng tập đỉnh có phân phối của $G(n, p')$. Từ phép ghép cặp này, hãy suy ra phần 1 của @prop:gnp-monotone-coupling.
+Cho $0 \le p \le p' \le 1$ và cho $r$ thỏa $1 - p' = (1 - p)(1 - r)$. Chứng minh rằng hợp của $G(n, p)$ và một $G(n, r)$ độc lập trên cùng tập đỉnh có phân phối của $G(n, p')$. Từ phép ghép cặp này, hãy suy ra phần 2 của @prop:gnp-monotone-coupling.
 :::
 
 ::: exercise exr:gnp-bt-decreasing {level=2}

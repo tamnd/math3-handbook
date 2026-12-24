@@ -1,7 +1,7 @@
 ---
 title: "Đáp án bài kiểm tra cột mốc"
 source: content/D3-graph-theory/99-back/03-d3-milestone-answers.md
-source_hash: "6ce39aea"
+source_hash: "71a0b0a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 1. Các đường đi $000, 100, 110, 111$ và $000, 010, 011, 111$ và $000, 001, 101, 111$ chỉ có chung các đầu mút. Một đường đi thứ tư sẽ rời $000$ qua một cạnh thứ tư, nhưng $000$ có bậc 3. Ba đỉnh kề $100$, $010$ và $001$ của $000$ tách nó khỏi $111$, và không có hai đỉnh nào làm được điều đó. Định lý Menger nói rằng cỡ nhỏ nhất của một tập tách bằng số lớn nhất các đường đi như vậy, ở đây là 3. (@sec:kcon-separators và @sec:kcon-menger.)
 2. Các khối là tam giác $abv$, tam giác $cdv$ và cạnh $ce$. Các đỉnh cắt là $v$ và $c$. Cây khối là một đường đi: khối $abv$, đỉnh $v$, khối $cdv$, đỉnh $c$, và khối $ce$. (@sec:kcon-blocks.)
-3. Lấy $S = \{z\}$. Khi đó $G - S$ có ba tam giác là các thành phần lẻ, nên $o(G - S) - |S| = 2$, và công thức Tutte-Berge cho nhiều nhất $(10 - 2)/2 = 4$ cạnh trong một cặp ghép. Cặp ghép $\{zx, yy'\}$ trong tam giác thứ nhất $xyy'$, cùng một cạnh trong mỗi tam giác trong hai tam giác còn lại, có 4 cạnh. Vậy cỡ lớn nhất là 4. (@sec:gmat-tutte và @sec:gmat-tutte-berge.)
+3. Lấy $S = \{z\}$. Khi đó $G - S$ có ba tam giác là các thành phần lẻ, nên $\operatorname{odd}(G - S) - |S| = 2$, và công thức Tutte-Berge cho nhiều nhất $(10 - 2)/2 = 4$ cạnh trong một cặp ghép. Cặp ghép $\{zx, yy'\}$ trong tam giác thứ nhất $xyy'$, cùng một cạnh trong mỗi tam giác trong hai tam giác còn lại, có 4 cạnh. Vậy cỡ lớn nhất là 4. (@sec:gmat-tutte và @sec:gmat-tutte-berge.)
 4. Lấy một đỉnh $v$ và ba bản sao của $K_4$ với một cạnh được chia nhỏ. Nối $v$ với đỉnh chia nhỏ của mỗi bản sao. Mọi đỉnh có bậc 3, và đồ thị có 16 đỉnh. Mỗi bản sao có 5 đỉnh, nên $G - v$ có ba thành phần lẻ, và điều kiện Tutte không đúng với $S = \{v\}$. Ba cạnh tại $v$ là các cầu, nên đồ thị không thỏa mãn giả thiết "không có cầu" của định lý Petersen. (@sec:fctr-petersen.)
 
 ## Chu trình và tô màu
