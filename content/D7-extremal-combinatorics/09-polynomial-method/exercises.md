@@ -123,7 +123,7 @@ Write a program for $M(n)$ with exact whole numbers.
 :::
 
 ::: exercise exr:capm-lean {level=2 lean=true}
-State and prove in Lean with Mathlib: each set of 5 points of the plane over the field `ZMod 3` contains three different points with the sum 0. There are $\binom 95 = 126$ sets with 5 points, so a complete check by the kernel is possible.
+State and prove in Lean with Mathlib: each set of 5 points of the plane over the field `ZMod 3` contains three different points with the sum 0. The plane has only $2^9 = 512$ subsets, and 126 of them have 5 points, so a complete check by the kernel is possible.
 :::
 
 ## Talk about it

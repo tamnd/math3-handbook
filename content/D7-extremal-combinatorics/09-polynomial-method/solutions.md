@@ -218,7 +218,37 @@ The program of @sec:capm-computing gives the coefficients of $(1 + t + t^2)^n$, 
 :::
 
 ::: solution exr:capm-lean
-The first theorem goes through all 126 sets. The kernel does this with `decide +kernel`. The second theorem changes the form of the assumption.
+A subset of the plane is a choice of nine truth values, one for each point. The first theorem goes through all $2^9 = 512$ choices with `decide +kernel`: a choice with 5 points contains one of the 12 lines. The second theorem writes the size of $s$ as a sum over the nine points and reads the line from the answer. The last theorem goes back to `ZMod 3`, which is `Fin 3` by definition.
 
-LEANCODE
+```lean
+/-- The check of the 512 subsets of the plane, with one variable for each of the 9 points. -/
+theorem five_check : ∀ a b c d e f g h i : Bool,
+    (a.toNat + b.toNat + c.toNat) + (d.toNat + e.toNat + f.toNat) +
+      (g.toNat + h.toNat + i.toNat) = 5 →
+    (a && b && c) || (d && e && f) || (g && h && i) ||
+    (a && d && g) || (b && e && h) || (c && f && i) ||
+    (a && e && i) || (b && f && g) || (c && d && h) ||
+    (a && f && h) || (b && d && i) || (c && e && g) := by
+  decide +kernel
+
+/-- Five points contain a line. Here the coordinates have the type `Fin 3`. -/
+theorem five_points_fin (s : Finset (Fin 3 × Fin 3)) (h : s.card = 5) :
+    ∃ x ∈ s, ∃ y ∈ s, ∃ z ∈ s,
+      x ≠ y ∧ y ≠ z ∧ x ≠ z ∧ x + y + z = 0 := by
+  have hs : ∑ p, (decide (p ∈ s)).toNat = 5 := by
+    have e (p : Fin 3 × Fin 3) : (decide (p ∈ s)).toNat = if p ∈ s then 1 else 0 := by
+      by_cases hp : p ∈ s <;> simp [hp]
+    simp [e, h]
+  simp only [Fintype.sum_prod_type, Fin.sum_univ_three] at hs
+  have ht := five_check _ _ _ _ _ _ _ _ _ hs
+  simp only [Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq] at ht
+  rcases ht with (((((((((((k | k) | k) | k) | k) | k) | k) | k) | k) | k) | k) | k) <;>
+    exact ⟨_, k.1.1, _, k.1.2, _, k.2, by decide⟩
+
+/-- Five points of the plane over the field with 3 elements contain a line. -/
+theorem five_points (s : Finset (ZMod 3 × ZMod 3)) (h : s.card = 5) :
+    ∃ x ∈ s, ∃ y ∈ s, ∃ z ∈ s,
+      x ≠ y ∧ y ≠ z ∧ x ≠ z ∧ x + y + z = 0 :=
+  five_points_fin s h
+```
 :::
