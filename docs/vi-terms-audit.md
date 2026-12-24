@@ -4737,6 +4737,9 @@ Words of the running text:
 | complete embedding; reduction; separative quotient; join; meet | phép nhúng đầy đủ; thu gọn; thương phân tách; cận trên nhỏ nhất; cận dưới lớn nhất |
 | piece (of a set to be built); demand; to collapse a cardinal | mẩu; yêu cầu; làm sụp bản số |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
+| sunflower; petal; root (of a Δ-system) | hoa hướng dương; cánh hoa; lõi |
+| support of a name; thin tree; random real | giá của tên; cây mảnh; số thực ngẫu nhiên |
+| to dominate (a function); meagre set | trội hơn; tập gầy |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
