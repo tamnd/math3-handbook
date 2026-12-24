@@ -2,4 +2,4 @@ title: "Mapping class groups"
 budget: 30
 concepts: [isotopy-of-curves, geometric-intersection-number, bigon-criterion, mapping-class-group, dehn-twist, lantern-relation, torelli-group, arc-graph, curve-graph, pseudo-anosov-class]
 figures: [g17-mcgs-opening, g17-mcgs-bigon, g17-mcgs-curves, g17-mcgs-torus, g17-mcgs-twist, g17-mcgs-braid, g17-mcgs-chain, g17-mcgs-lantern, g17-mcgs-unicorn, g17-mcgs-classes]
-sources: [farbmargalit2012, claymargalit2017, henselprzytyckiwebb2015, dehn1938, baer1928, alexander1923, nielsen1921, artin1925, epstein1966, lickorish1962, lickorish1964, birman1969, powell1978, humphries1979, johnson1979, harvey1981, thurston1988, masurminsky1999, grossman1974, korkmaz2002, brevidelli2026, andersen2007, yang2026, mathlib2026]
+sources: [farbmargalit2012, claymargalit2017, henselprzytyckiwebb2015, dehn1938, baer1928, alexander1923, epstein1966, lickorish1962, lickorish1964, birman1969, powell1978, humphries1979, johnson1979, harvey1981, thurston1988, masurminsky1999, grossman1974, korkmaz2002, brevidelli2026, andersen2007, yang2026, mathlib2026]
