@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm này có thường gặp không?"
 source: content/G17-geometric-group-theory/04-hyperbolic-groups/08-hypg-common.md
-source_hash: "8f3f3a94"
+source_hash: "b3877678"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Các kết quả tiếp theo được phát biểu mà không có chứng minh, 
 Các tính chất đúng với xác suất cao của một nhóm ngẫu nhiên có mật độ $d$. Mỗi thanh phủ các mật độ của một định lý. Thanh của tính chất (T) là cho các độ dài là bội của $3$.
 :::
 
-*Các thương hữu hạn.* Các nhóm tự do là hữu hạn thặng dư (Mục 1.8). Có phải mọi nhóm hyperbolic đều hữu hạn thặng dư không? Đây là một câu hỏi mở trong hơn ba mươi năm. Hai bản thảo năm 2026 trả lời là không. OpenAI dựng một nhóm hyperbolic không xoắn mà không hữu hạn thặng dư [@openai2026e]. Sandhu và Thom dựa trên kết quả đó và cho một nhóm khác với một tính chất mạnh hơn [@sandhuthom2026]. Ta chưa kiểm tra các chứng minh này.
+*Các thương hữu hạn.* Các nhóm tự do là hữu hạn thặng dư (Mục 1.8). Có phải mọi nhóm hyperbolic đều hữu hạn thặng dư không? Câu hỏi này đã mở hơn ba mươi năm. Hai bản thảo năm 2026 khẳng định câu trả lời là không. Vào tháng 9, OpenAI đưa ra một nhóm hyperbolic không xoắn mà không hữu hạn thặng dư [@openai2026e]. Vào tháng 10, Sandhu và Thom dựa trên kết quả đó và cho một nhóm khác với một tính chất mạnh hơn [@sandhuthom2026]. Các bản thảo này chưa được bình duyệt, và ta chưa kiểm tra các chứng minh.
 
 ::: check chk:hypg-common
 1. Với $G = \mathbb{Z}$ và phần tử sinh $1$, $P_1(G)$ là gì? Số chiều của $P_r(G)$ với một số nguyên $r$ là bao nhiêu?
