@@ -20,11 +20,11 @@ An adjacency matrix with 0 and 1 is never near the constant $\frac{1}{2}$, cell 
 
 *Count small graphs.* Choose three vertices of $G$ at random, with repetition, and ask for the probability that they span a triangle. For large $n$ we find in the three sequences the numbers
 $$ \text{(a) } \frac{1}{8} , \qquad \text{(b) } \frac{1}{4} , \qquad \text{(c) } \frac{1}{6} . $$ {#eq:glim-three-triangles}
-So the triangles separate the three sequences, although the edges do not. The first number is clear, and @sec:glim-graphons computes the other two as integrals. In general we can fix any small graph $H$ and look at the share of the maps from $H$ to $G$ that keep edges. A sequence of graphs could be called convergent if all these shares converge.
+So the triangles separate the three sequences, although the edges do not. In (a) the three edges are independent, and @sec:glim-graphons computes the other two as integrals. In general we can fix any small graph $H$ and look at the share of the maps from $H$ to $G$ that keep edges. A sequence of graphs could be called convergent if all these shares converge.
 
 *Look at large blocks.* Take sets $X$ and $Y$ of vertices and count the edges between them. In (a) this is $\frac{1}{2} \lvert X \rvert \lvert Y \rvert$ with an error that is small compared with $n^2$, for all $X$ and $Y$ at the same time (@ex:szrl-random-graph). A sequence could be called convergent if its graphs agree more and more on all such blocks.
 
-The two answers look very different. The first asks about patterns with three or four vertices, and the second about sets that contain a large part of all vertices. We will show that they are the same (@thm:glim-equivalence). This is the main theorem of the first half of the chapter.
+The two answers are not similar at first sight. The first asks about patterns with three or four vertices, and the second about sets that contain a large part of all vertices. We will show that they are the same (@thm:glim-equivalence). This is the main theorem of the first half of the chapter.
 
 There is one more problem. The matrix of a graph depends on the order of its vertices, and the graph does not. In a random order the picture (b) is noise, like (a). So two functions on the square must count as the same limit if one becomes the other after a change of the order of the points of $[0, 1]$. @sec:glim-cut-distance makes this precise.
 

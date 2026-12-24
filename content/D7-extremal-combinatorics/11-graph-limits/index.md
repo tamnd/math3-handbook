@@ -10,7 +10,7 @@ Three sequences of graphs as black and white matrices, with 10, 30 and 90 vertic
 
 From far away the matrices of @fig:glim-opening look like the gray pictures on the right. All three have half of the possible edges, up to a small error, and still they are different. A gray picture is a function $W(x, y)$ on the square $[0, 1]^2$. Such functions, the graphons, are the limits of graphs.
 
-The point of a limit is that analysis can work on it. The graphons form a compact space. So a function that is continuous on this space has a minimum, and a sequence of counterexamples has a limit that we can study. In this way we prove the removal lemma of Chapter 5 again, without the regularity lemma of Szemerédi. Graphons are also the natural place for a famous question on inequalities: for which graphs $H$ do random graphs have the least number of copies of $H$ among all graphs with a given number of edges?
+The point of a limit is that analysis can work on it. The graphons form a compact space. So a function that is continuous on this space has a minimum, and a sequence of counterexamples has a limit that we can study. In this way we prove the removal lemma of Chapter 5 again, without the regularity lemma of Szemerédi. Graphons are also the natural place for a famous question on inequalities. For which graphs $H$ do random graphs have the least number of copies of $H$, among all graphs with the same number of edges?
 
 ## Goals
 

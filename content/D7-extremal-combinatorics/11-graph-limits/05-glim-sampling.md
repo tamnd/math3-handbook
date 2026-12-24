@@ -13,7 +13,7 @@ Let $W$ be a graphon. Choose independent points $x_1, x_2, \dots$ with the unifo
 For the constant $W = p$ this is the [[binomial-random-graph|binomial random graph]] $G(n, p)$. The graphs $\mathbb{G}(1, W), \mathbb{G}(2, W), \dots$ grow by one vertex in each step, so they are defined on one probability space, and we can speak of almost sure convergence. We can take uniform variables $z_{ij}$ on $[0, 1)$, independent of each other and of the points, and make $ij$ an edge if $z_{ij} < W(x_i, x_j)$. Countably many independent uniform variables exist by @prop:fub-independent-sequences. @fig:glim-samples shows samples from $W(x, y) = xy$.
 
 ::: figure fig:glim-samples {fig=d7-glim-samples width=1}
-Samples from the graphon $W(x, y) = xy$ with 20, 80 and 320 points, and $W$ itself. In each sample the vertices are in the order of their points $x_i$. The picture for 320 points is drawn with 80 rows, and the gray of a cell is the share of the edges among 16 entries of the matrix.
+Samples from the graphon $W(x, y) = xy$ with 20, 80 and 320 points, and $W$ itself. In each sample the vertices are in the order of their points $x_i$. The picture for 320 points is drawn with 40 rows, and the gray of a cell is the share of the edges among 64 entries of the matrix.
 :::
 
 The expected values are right from the start. Let $F$ be a graph with the vertices $1, \dots, n$. For fixed points the probability that all edges of $F$ are present is $\prod_{ij \in E(F)} W(x_i, x_j)$. So
@@ -87,7 +87,7 @@ A sequence of graphs $G_n$ is called *convergent* if the numbers $t(H, G_n)$ con
 @fig:glim-triangle shows this for two numbers. The map $W \mapsto (t(K_2, W), t(K_3, W))$ is continuous on a compact space, so its image is a closed set in the plane. The points of graphs approach the point of their limit.
 
 ::: figure fig:glim-triangle {fig=d7-glim-triangle width=1}
-Edge density and triangle density. (a) The small gray dots are the points $(t(K_2, G), t(K_3, G))$ of all graphs with 2 to 6 vertices. The upper curve is $t^{3/2}$, a bound for all graphons. (b) The part around the edge density $\frac{1}{2}$. The black dots belong to the three sequences of @fig:glim-opening with 10, 20, 40, 80 and 160 vertices, and the red rings are the limit points $(\frac{1}{2}, \frac{1}{4})$, $(\frac{1}{2}, \frac{1}{6})$ and $(\frac{1}{2}, \frac{1}{8})$, from the top to the bottom.
+Edge density and triangle density. (a) The small gray dots are the points $(t(K_2, G), t(K_3, G))$ of all graphs with 2 to 6 vertices. The upper curve is $t^{3/2}$, a bound for all graphons. (b) The part around the edge density $\frac{1}{2}$. The black dots belong to the three sequences of @fig:glim-opening with 10, 20, 40, 80 and 160 vertices. The red rings are the limit points $(\frac{1}{2}, \frac{1}{4})$, $(\frac{1}{2}, \frac{1}{6})$ and $(\frac{1}{2}, \frac{1}{8})$, from the top to the bottom.
 :::
 
 ::: check chk:glim-sampling

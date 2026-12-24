@@ -29,7 +29,7 @@ So the metric space of the classes of equivalent graphons is compact.
 ::: proof
 Plan: approximate each $W_n$ by averages over nested partitions, with the error $\frac{1}{k}$ in step $k$. Rearrange $[0, 1]$ so that the parts become intervals. Choose a subsequence for which the averages converge for every $k$. The limits of the averages form a martingale, and its limit is $U$.
 
-*Step 1: nested partitions.* There are whole numbers $1 = m_0 \le m_1 \le m_2 \le \dots$, which do not depend on $n$, and for each $n$ partitions $\mathcal{P}_{n,0}, \mathcal{P}_{n,1}, \dots$ of $[0, 1]$ such that $\mathcal{P}_{n,0}$ has one part, $\mathcal{P}_{n,k}$ refines $\mathcal{P}_{n,k-1}$, has $m_k$ parts and satisfies
+*Step 1: nested partitions.* There are whole numbers $1 = m_0 \le m_1 \le m_2 \le \dots$, which do not depend on $n$, and for each $n$ partitions $\mathcal{P}_{n,0}, \mathcal{P}_{n,1}, \dots$ of $[0, 1]$. The partition $\mathcal{P}_{n,0}$ has one part. For $k \ge 1$ the partition $\mathcal{P}_{n,k}$ refines $\mathcal{P}_{n,k-1}$, has $m_k$ parts and satisfies
 $$ \lVert W_n - (W_n)_{\mathcal{P}_{n,k}} \rVert_\square \le \frac{1}{k} \qquad (k \ge 1) . $$ {#eq:glim-nested}
 This follows from @lem:glim-weak with $\varepsilon = \frac{1}{k}$. We allow empty parts, and add empty parts so that each part of $\mathcal{P}_{n,k-1}$ is divided into the same number $r_k$ of parts, with $m_k = r_k m_{k-1}$. We number the parts of $\mathcal{P}_{n,k}$ by $1, \dots, m_k$ so that the first $r_k$ parts lie in the part 1 of $\mathcal{P}_{n,k-1}$, the next $r_k$ in the part 2, and so on.
 

@@ -10,7 +10,7 @@ For the 4-cycle more is true than the inequality @eq:glim-four-cycle. Equality h
 A graph $H$ is a **forcing graph** if every graphon $W$ with $t(H, W) = t(K_2, W)^{e(H)}$ is constant almost everywhere.
 :::
 
-By compactness, as in the proof of @prop:glim-quasirandom, $H$ is a forcing graph if and only if for each $p \in [0, 1]$ and all graphs $G_n$ whose numbers of vertices tend to infinity, $t(K_2, G_n) \to p$ and $t(H, G_n) \to p^{e(H)}$ imply that the sequence is quasirandom with the density $p$.
+There is an equivalent form for graphs. Let $G_n$ be graphs whose numbers of vertices tend to infinity, with $t(K_2, G_n) \to p$ and $t(H, G_n) \to p^{e(H)}$. By compactness, as in the proof of @prop:glim-quasirandom, $H$ is a forcing graph if and only if each such sequence is quasirandom with the density $p$, for each $p \in [0, 1]$.
 
 ::: proposition prop:glim-forcing (Forcing graphs are special)
 Let $H$ be a forcing graph. Then $H$ has the Sidorenko property, is bipartite, and contains a cycle.
@@ -37,7 +37,7 @@ A preprint of OpenAI with the date September 23, 2026 claims that Sidorenko's co
 
 ## Exchangeable arrays
 
-Graphons have a second origin in probability theory. In an infinite W-random graph (@def:glim-random-graph) the entries $X_{ij}$ of the adjacency matrix are random variables whose joint distribution does not change when we rename the vertices. D. Aldous studied random arrays whose distribution does not change when the rows are permuted and the columns are permuted, and proved that each such array has the form $X_{ij} = F(\alpha, \xi_i, \eta_j, \lambda_{ij})$ with a function $F$ and independent uniform variables $\alpha$, $\xi_i$, $\eta_j$, $\lambda_{ij}$ [@aldous1981]. For symmetric arrays of zeros and ones there is a similar form, with the same permutation for rows and columns. P. Diaconis and S. Janson showed that this is the same theory as that of graph limits: each random infinite graph whose distribution does not depend on the names of the vertices is a mixture of the graphs $\mathbb{G}(\infty, W)$, where first $W$ is chosen at random [@diaconisjanson2008]. This generalizes de Finetti's theorem on exchangeable sequences. We state these results and do not prove them.
+Graphons have a second origin in probability theory. In an infinite W-random graph (@def:glim-random-graph) the entries $X_{ij}$ of the adjacency matrix are random variables whose joint distribution does not change when we rename the vertices. D. Aldous studied random arrays whose distribution does not change under permutations of the rows and of the columns. He proved that each such array has the form $X_{ij} = F(\alpha, \xi_i, \eta_j, \lambda_{ij})$ with a function $F$ and independent uniform variables $\alpha$, $\xi_i$, $\eta_j$, $\lambda_{ij}$ [@aldous1981]. For symmetric arrays of zeros and ones there is a similar form, with the same permutation for rows and columns. P. Diaconis and S. Janson showed that this is the same theory as that of graph limits [@diaconisjanson2008]. Take a random infinite graph whose distribution does not depend on the names of the vertices. It is a mixture of the graphs $\mathbb{G}(\infty, W)$: first $W$ is chosen at random, and then the graph. This generalizes de Finetti's theorem on exchangeable sequences. We state these results and do not prove them.
 
 A third description uses only the densities. The map $H \mapsto t(H, W)$ for a graphon $W$ is a list of numbers that satisfies all linear inequalities between densities. Chapter 10 works with such lists in place of the graphon.
 

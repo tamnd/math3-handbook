@@ -22,7 +22,7 @@ We add this over $B$. Each edge gives two ordered pairs, so the expected number 
 ## The removal lemma again
 
 ::: theorem thm:glim-removal (Graph removal lemma, by limits)
-Let $H$ be a graph with $h$ vertices and at least one edge. For each $\varepsilon > 0$ there is a $\delta > 0$ such that for all $n \ge 1$ every graph on $n$ vertices with at most $\delta n^h$ copies of $H$ can be made $H$-free by the deletion of at most $\varepsilon n^2$ edges.
+Let $H$ be a graph with $h$ vertices and at least one edge. For each $\varepsilon > 0$ there is a $\delta > 0$ with the following property. If a graph on $n \ge 1$ vertices has at most $\delta n^h$ copies of $H$, then we can delete at most $\varepsilon n^2$ edges so that the rest is $H$-free.
 :::
 
 This is @thm:rmvl-graph-removal. The new proof does not use Szemerédi's regularity lemma.

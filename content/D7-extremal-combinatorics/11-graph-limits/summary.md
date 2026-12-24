@@ -8,7 +8,7 @@ title: Summary
 - Every sequence of graphons has a subsequence that converges in the cut distance (@thm:glim-compactness). The proof uses the weak regularity lemma (@lem:glim-weak) and a martingale of step functions.
 - The W-random graphs $\mathbb{G}(n, W)$ converge to $W$ almost surely (@thm:glim-sampling). So every graphon is a limit of graphs.
 - All densities converge if and only if the sequence converges in the cut distance. Two graphons with the same densities have cut distance 0 (@thm:glim-equivalence).
-- A theorem on graphs with an $\varepsilon$ and a $\delta$ can be proved on a limit of counterexamples: the removal lemma (@thm:glim-removal), stability for triangle-free graphs (@prop:glim-stability), and quasirandom graphs as the graphs with a constant limit (@prop:glim-quasirandom).
+- A theorem on graphs with an $\varepsilon$ and a $\delta$ can be proved on a limit of counterexamples. Examples are the removal lemma (@thm:glim-removal) and stability for triangle-free graphs (@prop:glim-stability). Quasirandom graphs are the graphs with a constant limit (@prop:glim-quasirandom).
 - A graph $H$ has the Sidorenko property if $t(H, W) \ge t(K_2, W)^{e(H)}$ for all graphons $W$ (@def:glim-sidorenko). Forests, even cycles and complete bipartite graphs have it (@prop:glim-sidorenko-basic), and so has every bipartite graph with a vertex that is adjacent to the whole other side (@thm:glim-cfs).
 - Sidorenko's conjecture says that every bipartite graph has the property. The forcing conjecture says that for a bipartite graph with a cycle equality holds only for constants (@def:glim-forcing, @prop:glim-forcing). For the 4-cycle this is true (@exr:glim-c4-equality).
 
