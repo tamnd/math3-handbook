@@ -4706,6 +4706,10 @@ Words of the running text:
 | tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
 | class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
 | the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
+| guess; to catch (a set at a place); place; to escape; guessing game | phỏng đoán; bắt được (một tập tại một chỗ); chỗ; thoát; trò chơi phỏng đoán |
+| node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
+| normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
+| club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
