@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from N8 Fourier Analysis, and from N6 and N7 in its closure. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:n12-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 4, 5, 6 and 13 are needed from Chapter 1 on, and Question 2 from Chapter 2 on. Questions 1, 3, 7, 11 and 12 are needed for Chapter 3, and Question 14 for Chapter 5. Questions 8 and 9 are needed for Chapter 9, Question 15 for Chapter 10, and Question 10 for Chapter 11.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 2, 4, 5, 7 and 13 are needed from Chapter 1 on, and Questions 6 and 15 from Chapter 2 on. Questions 1, 3, 8, 11 and 12 are needed for Chapter 3, and Questions 10 and 14 for Chapter 4. Question 9 is needed for Chapter 9, the trace in Question 10 for Chapter 11, and the dispersive bound in Question 14 for Chapter 12.
 
 ## Measure and integration
 
