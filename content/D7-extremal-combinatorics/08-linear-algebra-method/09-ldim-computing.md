@@ -90,13 +90,13 @@ The rules on parity have four forms. The table gives the largest number of diffe
 | odd | odd | 1 | 1 | 2 | 2 | 4 | 4 | $2^{\lfloor (n-1)/2 \rfloor}$ |
 | even | odd | 1 | 1 | 3 | 3 | 5 | 5 | $2 \lceil n/2 \rceil - 1$ |
 
-The first two rows are @thm:ldim-oddtown and @thm:ldim-eventown. The third row is @exr:ldim-odd-odd. For the last row, add one new person to each club of an even size. This gives clubs for the odd rule with $n + 1$ people, so there are at most $n + 1$ of them. The table shows that this simple bound is not exact.
+The first two rows are @thm:ldim-oddtown and @thm:ldim-eventown. The third row is @exr:ldim-odd-odd. For the last row, add one new person to each club of an even size. This gives clubs for the odd rule with $n + 1$ people, so there are at most $n + 1$ of them. The table shows that this simple bound is not exact. We state the value in the last row without proof.
 
 ## The numbers of the chapter
 
 The graph $G_2$ of @thm:ldim-ramsey has 56 vertices, so each set of neighbors is one word. The program finds a largest clique with 7 vertices and a largest independent set with 8, in less than a second. For $p = 3$ there are $2\,220\,075$ vertices, and a search for a largest clique by this method is hopeless. The theorem gives the bound 351 without any search.
 
-The numbers of @ex:ldim-borsuk-numbers need integers with more than 64 bits for larger $p$. The package `math/big` of Go computes them exactly, so no rounding can change the comparison of 1562 and 1326.
+From $p = 19$ on, the number $\binom{4p-1}{2p-1}$ in @eq:ldim-parts has more than 64 bits. The package `math/big` of Go computes them exactly, so no rounding can change the comparison of 1562 and 1326.
 
 ```go file=examples/D7/linalg/linalg.go region=parts
 all := new(big.Int).Binomial(4*p-1, 2*p-1)

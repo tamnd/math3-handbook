@@ -104,7 +104,7 @@ Color all points of $\mathbb{R}^n$ such that two points at distance 1 always hav
 In Chapter 3 of this volume we met the unit distance graph of a finite point set. A finite set of points in $\mathbb{R}^n$ whose unit distance graph has no large independent set needs many colors. The sets of @thm:ldim-frankl-wilson give such points.
 
 ::: theorem thm:ldim-chromatic-space (The chromatic number of space)
-For each real number $c < \frac12 (1 + \sqrt 2) = 1.2071\dots$ there is a number $n_0$ that depends only on $c$, such that $\chi(\mathbb{R}^n) \ge c^n$ for all $n \ge n_0$.
+For each real number $c$ with $0 < c < \frac12 (1 + \sqrt 2) = 1.2071\dots$ there is a number $n_0$ that depends only on $c$, such that $\chi(\mathbb{R}^n) \ge c^n$ for all $n \ge n_0$.
 :::
 
 ::: proof
@@ -116,9 +116,9 @@ So the distance is $\sqrt{2p}$ exactly when $\lvert A \cap B \rvert = p - 1$. Di
 
 $$ \chi(\mathbb{R}^n) \ge \binom{n}{2p-1} \Big/ \binom{n}{p-1} . $$ {#eq:ldim-chi-prime}
 
-*The size of the quotient.* Let $h(x) = -x \log x - (1 - x) \log (1 - x)$ for $0 < x < 1$. For $0 < k < n$ the binomial expansion of $\bigl( \frac kn + \frac{n-k}{n} \bigr)^n = 1$ has $n + 1$ terms, and the largest one is $\binom{n}{k} (\frac kn)^k (\frac{n-k}{n})^{n-k} = \binom nk e^{-n h(k/n)}$. So $\frac{1}{n+1} e^{n h(k/n)} \le \binom{n}{k} \le e^{n h(k/n)}$, and $\frac1n \log \binom nk = h(k/n) + o(1)$ as $n \to \infty$.
+*The size of the quotient.* Let $h(x) = -x \log x - (1 - x) \log (1 - x)$ for $0 < x < 1$, with natural logarithms. (In Chapter 7 the function $h$ has logarithms to the base 2.) For $0 < k < n$ the binomial expansion of $\bigl( \frac kn + \frac{n-k}{n} \bigr)^n = 1$ has $n + 1$ terms, and the largest one is $\binom{n}{k} (\frac kn)^k (\frac{n-k}{n})^{n-k} = \binom nk e^{-n h(k/n)}$. So $\frac{1}{n+1} e^{n h(k/n)} \le \binom{n}{k} \le e^{n h(k/n)}$, and $\frac1n \log \binom nk = h(k/n) + o(1)$ as $n \to \infty$.
 
-*The choice of $p$.* Let $\alpha = \frac14 (2 - \sqrt 2) = 0.1464\dots$, and let $p$ be the largest prime with $p \le \alpha n$. As in the proof of @thm:tur-c4 we use that for every $\varepsilon > 0$ and all large $x$ there is a prime between $(1 - \varepsilon) x$ and $x$. So $p / n \to \alpha$ as $n \to \infty$, and $2p - 1 \le n$ for large $n$. The function $h$ is continuous, so @eq:ldim-chi-prime gives
+*The choice of $p$.* Let $\alpha = \frac14 (2 - \sqrt 2) = 0.1464\dots$, and let $p$ be the largest prime with $p \le \alpha n$. As in the proof of @thm:tur-c4 we use that for every $\varepsilon > 0$ and all large $x$ there is a prime between $(1 - \varepsilon) x$ and $x$. This follows from the prime number theorem, and we do not prove it here. So $p / n \to \alpha$ as $n \to \infty$, and $2p - 1 \le n$ for large $n$. The function $h$ is continuous, so @eq:ldim-chi-prime gives
 
 $$ \tfrac1n \log \chi(\mathbb{R}^n) \ge h(2 \alpha) - h(\alpha) + o(1) . $$
 
@@ -126,7 +126,7 @@ $$ \tfrac1n \log \chi(\mathbb{R}^n) \ge h(2 \alpha) - h(\alpha) + o(1) . $$
 
 $$ h(2 \alpha) - h(\alpha) = \log \frac{1 - \alpha}{1 - 2 \alpha} = \log \frac{(2 + \sqrt 2)/4}{\sqrt 2 / 2} = \log \frac{1 + \sqrt 2}{2} . $$
 
-So $\frac1n \log \chi(\mathbb{R}^n) \ge \log \frac{1 + \sqrt 2}{2} + o(1)$. For $c < \frac12 (1 + \sqrt 2)$ this is at least $\log c$ when $n$ is large.
+So $\frac1n \log \chi(\mathbb{R}^n) \ge \log \frac{1 + \sqrt 2}{2} + o(1)$. For $0 < c < \frac12 (1 + \sqrt 2)$ this is at least $\log c$ when $n$ is large.
 :::
 
 The equation for $\alpha$ is not a trick. It says that the derivative of $h(2x) - h(x)$ is 0 at $x = \alpha$, so this choice of $p$ is the best one for the bound @eq:ldim-chi-prime.

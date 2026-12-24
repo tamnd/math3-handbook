@@ -106,9 +106,9 @@ Let $a > b \ge 0$ and $n \ge a + b$. Let $V$ be the set of all vectors in $\{-1,
 :::
 
 ::: exercise exr:ldim-parts {level=3}
-Let the ground set be a disjoint union of finite sets $X_1, \dots, X_t$, and let $a_1, \dots, a_t$ and $b_1, \dots, b_t$ be integers that are at least 0. Let $A_i, B_i$ for $i = 1, \dots, m$ be sets such that $\lvert A_i \cap X_k \rvert = a_k$ and $\lvert B_i \cap X_k \rvert = b_k$ for all $i$ and $k$. Suppose that $A_i \cap B_i = \emptyset$ for all $i$, and $A_i \cap B_j \ne \emptyset$ for all $i < j$.
+Let the ground set be a disjoint union of finite sets $X_1, \dots, X_q$, and let $a_1, \dots, a_q$ and $b_1, \dots, b_q$ be integers that are at least 0. Let $A_i, B_i$ for $i = 1, \dots, m$ be sets such that $\lvert A_i \cap X_k \rvert = a_k$ and $\lvert B_i \cap X_k \rvert = b_k$ for all $i$ and $k$. Suppose that $A_i \cap B_i = \emptyset$ for all $i$, and $A_i \cap B_j \ne \emptyset$ for all $i < j$.
 
-1. Show that $m \le \prod_{k=1}^{t} \binom{a_k + b_k}{a_k}$. (Make one determinant for each $X_k$, and multiply them.)
+1. Show that $m \le \prod_{k=1}^{q} \binom{a_k + b_k}{a_k}$. (Make one determinant for each $X_k$, and multiply them.)
 2. Let $M$ and $N$ be the sides of $K_{\mu,\nu}$, with $\mu$ and $\nu$ vertices, and let $1 \le s \le \mu$ and $1 \le t \le \nu$. Start with a subgraph $G$ on all these vertices. A step adds a missing edge between $M$ and $N$ that completes a copy of $K_{s,t}$ with $s$ vertices in $M$ and $t$ in $N$. Suppose that such steps lead to $K_{\mu,\nu}$. Show that $G$ misses at most $(\mu - s + 1)(\nu - t + 1)$ edges, and that this is possible.
 :::
 

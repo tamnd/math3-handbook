@@ -33,8 +33,8 @@ PENTA = ring(5)
 LENGTHS = {round(dist(PENTA[a], PENTA[b]), 9) for a, b in combinations(PENTA, 2)}
 assert len(LENGTHS) == 2
 # disjoint pairs are opposite corners of the octahedron
-CORNER = {(1, 2): (0, 1.25), (3, 4): (0, -1.25), (1, 3): (-1.15, 0.12), (2, 4): (1.15, -0.12), (1, 4): (0.42, 0.34),
-          (2, 3): (-0.42, -0.34)}
+CORNER = {(1, 2): (0, 1.25), (3, 4): (0, -1.25), (1, 3): (-1.15, 0.12), (2, 4): (1.15, -0.12), (1, 4): (0.45, 0.42),
+          (2, 3): (-0.45, -0.42)}
 assert all(OCTA[a, b] == 4 for a, b in (((1, 2), (3, 4)), ((1, 3), (2, 4)), ((1, 4), (2, 3))))
 ALT = ("Left: a regular pentagon with its five sides marked and its five diagonals in gray. Middle: an octahedron with its "
        "twelve edges marked and three gray segments between opposite corners, with the pairs 12, 34, 13, 24, 14 and 23 at "
@@ -54,8 +54,8 @@ def two(a, b, c):
         hidden = back in (p, q) and d == 2
         b.segment(CORNER[p], CORNER[q], color="accent" if d == 2 else "muted", width=1.3 if d == 2 else 0.8,
                   dash="dashed" if hidden else "solid")
-    where = {(1, 2): (0, 1.52), (3, 4): (0, -1.52), (1, 3): (-1.42, 0.14), (2, 4): (1.42, -0.14), (1, 4): (0.72, 0.62),
-             (2, 3): (-0.72, -0.62)}
+    where = {(1, 2): (0, 1.52), (3, 4): (0, -1.52), (1, 3): (-1.42, 0.14), (2, 4): (1.42, -0.14), (1, 4): (0.6, 0.1),
+             (2, 3): (-0.6, -0.1)}
     for s, p in CORNER.items():
         b.point(p, r=2.1, color="ink")
         b.label(where[s], "".join(map(str, s)), pos="center", size="footnotesize")
