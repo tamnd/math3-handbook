@@ -70,6 +70,30 @@ func TestLongestWait(t *testing.T) {
 	}
 }
 
+// The sum of the waits is n^2 times n(n-1)/2. The walk along the diagonals waits longer, by the exercise on waiting.
+func TestAverageWaitAndDiagonals(t *testing.T) {
+	const n = 100
+	sum, longest, turn := 0, 0, 0
+	for t0 := 0; t0 < n*n; t0++ {
+		b, _ := Task(t0)
+		sum += t0 - b
+	}
+	if sum != n*n*n*(n-1)/2 {
+		t.Errorf("the waits have the sum %d", sum)
+	}
+	for d := 0; d <= 2*(n-1); d++ {
+		for b := 0; b <= d; b++ {
+			if b < n && d-b < n && turn-b > longest {
+				longest = turn - b
+			}
+			turn++
+		}
+	}
+	if longest != 19701 {
+		t.Errorf("the longest wait on the diagonals is %d", longest)
+	}
+}
+
 func TestBranch(t *testing.T) {
 	for _, c := range []struct{ x, want []int }{
 		{[]int{0, 0, 0, 0, 0}, []int{0, 1, 3, 7, 15, 31}},
