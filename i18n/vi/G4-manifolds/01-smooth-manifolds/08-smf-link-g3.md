@@ -1,7 +1,7 @@
 ---
 title: Mặt chính quy là đa tạp
 source: content/G4-manifolds/01-smooth-manifolds/08-smf-link-g3.md
-source_hash: "af005599"
+source_hash: "ba2cc6fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bạn đọc G3 đã gặp các mặt trơn, dưới dạng các tập con của
 
 G3 định nghĩa một [[regular-surface|mặt chính quy]] $S \subseteq \mathbb{R}^3$ bằng các tham số hóa địa phương (@def:rsf-regular-surface). Mỗi điểm $\mathbf{p} \in S$ nằm trong ảnh của một ánh xạ trơn $\mathbf{x} \colon U \to S$, xác định trên một tập mở $U$ của $\mathbb{R}^2$, là một phép đồng phôi lên một tập mở $\mathbf{x}(U)$ của $S$. Vi phân của $\mathbf{x}$ là đơn ánh tại mỗi điểm (@def:rsf-parametrization).
 
-::: proposition prop:smf-regular-surface (Mặt chính quy là đa tạp trơn)
+::: proposition prop:smf-regular-surface (Mặt chính quy là đa tạp trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $S$ là một mặt chính quy. Các cặp $\big( \mathbf{x}(U), \mathbf{x}^{-1} \big)$, với $\mathbf{x} \colon U \to S$ chạy qua các tham số hóa, tạo thành một tập bản đồ trơn của $S$. Vậy $S$ là một $2$-đa tạp trơn.
 :::
 

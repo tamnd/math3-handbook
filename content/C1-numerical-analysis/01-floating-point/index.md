@@ -8,7 +8,7 @@ A computer keeps a finite set of numbers with a fixed number of binary digits, a
 The positive numbers of a toy floating point system with base 2, three binary digits and the exponents $-1, 0, 1, 2$. The gap doubles from one interval $[2^e, 2^{e + 1})$ to the next. The hollow points below $1/2$ are the subnormal numbers. The arrows show rounding to nearest: $2.7$ goes to $2.5$, and the tie $5.5$ goes to $6$, whose last binary digit is even.
 :::
 
-Every numerical method runs on such numbers, so every result carries rounding errors. One rounding changes a number by less than one part in $10^{16}$, but some computations make the errors grow until no correct digit is left. This chapter proves one model for the error of each operation, bounds the errors of sums and polynomials, and shows how cancellation and unstable recurrences destroy accuracy. The condition number of a problem and the backward error of a method then tell which of the two is to blame.
+Every numerical method runs on such numbers, so every result carries rounding errors. One rounding changes a number by at most about one part in $10^{16}$, but some computations make the errors grow until no correct digit is left. This chapter proves one model for the error of each operation, bounds the errors of sums and polynomials, and shows how cancellation and unstable recurrences destroy accuracy. The condition number of a problem and the backward error of a method then tell which of the two is to blame.
 
 The algorithm blocks of this volume count from 1 and the Go programs from 0. The programs are in `examples/C1/`, and each figure is drawn by a program in `figs/C1/` that checks its numbers.
 

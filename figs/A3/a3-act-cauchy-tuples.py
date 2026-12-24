@@ -33,8 +33,8 @@ FIXED = [t for t in X if t[1:] + t[:1] == t]
 assert FIXED == [(E,) * 5]
 
 ALT = ("Two pentagons of five slots. The left one holds a1, a2, a3, a4, a5 in order round the pentagon, with the "
-       "product a1 a2 a3 a4 a5 = e written under it. A curved arrow labelled turn leads to the right one, which holds "
-       "a2, a3, a4, a5, a1 in the same slots, with a2 a3 a4 a5 a1 = e under it.")
+       "product a1 a2 a3 a4 a5 = e written under it. A straight arrow labelled turn leads to the right one, which "
+       "holds a2, a3, a4, a5, a1 in the same slots, with a2 a3 a4 a5 a1 = e under it.")
 
 
 def ring(c, cx, names):

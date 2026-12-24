@@ -1,7 +1,7 @@
 ---
 title: Dấu phẩy động
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/01-nla-floating-point.md
-source_hash: "4a36fb54"
+source_hash: "d8b23d8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta_i) , \quad \lvert \theta_i \rv
 Tích $x_i y_i$ được làm tròn một lần. Tổng riêng đầu tiên chứa nó bị làm tròn thêm nhiều nhất $n - 1$ lần nữa, mỗi lần ở một phép cộng sau nó. Vậy $x_i y_i$ đến được $\hat{s}$ sau khi bị nhân với nhiều nhất $n$ thừa số $1 + \delta$, và @lem:nla-gamma cho $\lvert \theta_i \rvert \le \gamma_n$. Cận cho $\lvert \hat{s} - s \rvert$ suy ra từ bất đẳng thức tam giác.
 :::
 
-Hãy đọc @eq:nla-dot theo hai cách. Như một cận tiến, nó nói rằng $\hat{s}$ gần $s$ khi các số hạng không triệt tiêu nhau, tức là khi $\sum \lvert x_i y_i \rvert$ không lớn hơn nhiều so với $\lvert s \rvert$. Nếu chúng triệt tiêu nhau thì sai số tương đối của $\hat{s}$ có thể lớn. Cách đọc thứ hai tốt hơn. Đặt $\hat{y}_i = y_i (1 + \theta_i)$. Khi đó $\hat{s} = x^{\mathsf T} \hat{y}$ một cách chính xác: giá trị tính được là tích vô hướng chính xác của $x$ với một vectơ $\hat{y}$ khác $y$ một lượng tương đối $\gamma_n$ ở mỗi phần tử. Mục tiếp theo biến cách đọc thứ hai này thành một định nghĩa.
+Hãy đọc @eq:nla-dot theo hai cách. Như một cận tiến, nó nói rằng $\hat{s}$ gần $s$ khi các số hạng không triệt tiêu nhau, tức là khi $\sum \lvert x_i y_i \rvert$ không lớn hơn nhiều so với $\lvert s \rvert$. Nếu chúng triệt tiêu nhau thì sai số tương đối của $\hat{s}$ có thể lớn. Cách đọc thứ hai tốt hơn. Đặt $\hat{y}_i = y_i (1 + \theta_i)$. Khi đó $\hat{s} = x^{\mathsf T} \hat{y}$ một cách chính xác: giá trị tính được là tích vô hướng chính xác của $x$ với một vectơ $\hat{y}$ khác $y$ một lượng tương đối không quá $\gamma_n$ ở mỗi phần tử. Mục tiếp theo biến cách đọc thứ hai này thành một định nghĩa.
 
 Các tích $Av$ và $AB$ được tạo thành từ các tích vô hướng, nên cùng cận đó đúng cho từng phần tử. Đặc biệt $\lvert \operatorname{fl}(Av) - Av \rvert \le \gamma_n \lvert A \rvert \lvert v \rvert$, trong đó $\lvert A \rvert$ là ma trận gồm độ lớn của các phần tử và bất đẳng thức đúng theo từng phần tử.
 

@@ -14,7 +14,7 @@ For a smooth function $f$, identify $T_{f(p)}\mathbb{R}$ with $\mathbb{R}$ by $c
 $$ df_p(v) = v(f) , \qquad v \in T_pM . $$ {#eq:tgt-df}
 Indeed $df_p(v)$ is the derivation $g \mapsto v(g \circ f)$, and its coefficient of $d/dt$ is its value $v(f)$ on the coordinate function $t$ of $\mathbb{R}$. So $df_p$ records the derivatives of $f$ along all tangent vectors at $p$. In $\mathbb{R}^n$, $df_{\mathbf{a}}(\mathbf{v}) = \nabla f(\mathbf{a}) \cdot \mathbf{v}$: the covector is the row of partial derivatives that acts on column vectors.
 
-::: proposition prop:tgt-dual-basis (The dual basis of a chart)
+::: proposition prop:tgt-dual-basis (The dual basis of a chart) {lean="none: this library has not stated it yet"}
 Let $(x^i)$ be the coordinates of a smooth chart at $p$. The covectors $dx^1|_p, \dots, dx^n|_p$ form the [[dual-basis|dual basis]] of the basis $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ (@def:dual-basis). For a smooth $f$ near $p$, and for each covector $\omega \in T_p^*M$,
 $$ df_p = \sum_{i=1}^n \frac{\partial f}{\partial x^i}(p) \, dx^i|_p , \qquad \omega = \sum_{i=1}^n \omega\Big( \frac{\partial}{\partial x^i}\Big|_p \Big) \, dx^i|_p . $$ {#eq:tgt-df-coordinates}
 If $(\tilde{x}^j)$ are the coordinates of a second chart, then

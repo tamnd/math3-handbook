@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.52pt" height="221.19pt" viewBox="0 0 374.52 221.19">
 <!-- figure t3-anrh-density from figs/T3/t3-anrh-density.py, function density; fig:anrh-density -->
-<metadata id="m3-figure">{"name": "t3-anrh-density", "source": "figs/T3/t3-anrh-density.py", "function": "density", "labels": ["fig:anrh-density"], "sha256": "614e08d1b62b3a012e6d6b45bc2c5483f857147b710a4456801b309a6801710d", "alt": "Exponents of T for sigma between one half and 1, all falling to 0 at sigma = 1. Carlson's curve is the highest. Ingham's curve is drawn up to 0.75 and Huxley's from there on, and they form a corner. The solid curve of Guth and Maynard passes under this corner between 0.7 and 0.8. The dotted straight line of the density hypothesis is below them up to 0.83."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-density", "source": "figs/T3/t3-anrh-density.py", "function": "density", "labels": ["fig:anrh-density"], "sha256": "2648ba8002c167fd848e40fce3575a3f06d431d214ecebaff997507226176cd7", "alt": "Exponents of T for sigma between one half and 1, all falling to 0 at sigma = 1. Carlson's curve is the highest, except near sigma = 0.6, where the curve of Guth and Maynard starts higher. Ingham's curve is drawn up to 0.75 and Huxley's from there on, and they form a corner. The solid curve of Guth and Maynard passes under this corner between 0.7 and 0.8. The dotted straight line of the density hypothesis is below them up to 0.83."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

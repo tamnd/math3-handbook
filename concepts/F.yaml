@@ -6076,7 +6076,7 @@
     vi: vũ trụ xây dựng được
   forms:
     en: [constructible hierarchy, constructible in the sense of Gödel]
-    vi: [phân tầng xây dựng được, xây dựng được theo nghĩa Gödel]
+    vi: [phân cấp xây dựng được, xây dựng được theo nghĩa Gödel]
   home: F9/02-constructible-universe/03-cstr-levels
   prerequisites: [definable-power-set, transfinite-recursion]
 - id: axiom-of-constructibility
@@ -6115,6 +6115,79 @@
     vi: [định nghĩa được di truyền từ số thứ tự]
   home: F9/02-constructible-universe/08-cstr-hod
   prerequisites: [ordinal-definable-set, inner-model]
+# F9 Chapter 3: AC and GCH in L
+- id: canonical-well-order-of-l
+  term:
+    en: canonical well-order of L
+    vi: thứ tự tốt chính tắc của L
+  forms:
+    en: ['canonical well-order of $\mathbf{L}$']
+    vi: ['thứ tự tốt chính tắc của $\mathbf{L}$']
+  home: F9/03-choice-gch-in-l/02-gchl-order
+  prerequisites: [constructible-universe, well-order]
+- id: condensation-lemma
+  term:
+    en: condensation lemma
+    vi: bổ đề cô đặc
+  forms:
+    en: [condensation]
+    vi: [sự cô đặc]
+  home: F9/03-choice-gch-in-l/03-gchl-condensation
+  prerequisites: [constructible-universe, elementary-substructure, mostowski-collapse]
+- id: diamond-principle
+  term:
+    en: diamond principle
+    vi: nguyên lý kim cương
+  forms:
+    en: [diamond sequence, diamond sequences, Jensen's principle]
+    vi: [dãy kim cương]
+  home: F9/03-choice-gch-in-l/06-gchl-diamond
+  prerequisites: [club-set, stationary-set]
+- id: suslin-line
+  term:
+    en: Suslin line
+    vi: đường thẳng Suslin
+  forms:
+    en: [Suslin lines]
+    vi: [các đường thẳng Suslin]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [total-order]
+- id: suslin-hypothesis
+  term:
+    en: Suslin's hypothesis
+    vi: giả thuyết Suslin
+  forms:
+    en: [SH]
+    vi: [SH]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [suslin-line]
+- id: set-theoretic-tree
+  term:
+    en: tree in set theory
+    vi: cây trong lý thuyết tập hợp
+  forms:
+    en: [trees in set theory]
+    vi: [các cây trong lý thuyết tập hợp]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [well-order]
+- id: aronszajn-tree
+  term:
+    en: Aronszajn tree
+    vi: cây Aronszajn
+  forms:
+    en: [Aronszajn trees]
+    vi: [các cây Aronszajn]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [set-theoretic-tree]
+- id: suslin-tree
+  term:
+    en: Suslin tree
+    vi: cây Suslin
+  forms:
+    en: [Suslin trees]
+    vi: [các cây Suslin]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [set-theoretic-tree]
 # F9 Chapter 4: forcing posets, dense sets and generic filters
 - id: forcing-poset
   term:

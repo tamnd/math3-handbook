@@ -20,9 +20,9 @@ U = np.eye(SIZE) - T
 DIMS = [SIZE - np.linalg.matrix_rank(np.linalg.matrix_power(U, k)) for k in range(KMAX + 1)]
 assert DIMS == [min(k, 3) for k in range(KMAX + 1)]
 
-ALT = ("Two step plots over k = 0 to 6. Left: the dimension of the kernel N_k of the k-th power of I - T, with "
-       "the values 0, 1, 2, 3 and then 3 for all larger k. Right: the codimension of the range R_k, with the same "
-       "values. Both stop growing at k = 3.")
+ALT = ("Two plots over k = 0 to 6, with dots joined by straight lines. Left: the dimension of the kernel N_k of the "
+       "k-th power of I - T, with the values 0, 1, 2, 3 and then 3 for all larger k. Right: the codimension of the "
+       "range R_k, with the same values. Both stop growing at k = 3.")
 
 
 def steps(c, col, ylabel, caption):

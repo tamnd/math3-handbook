@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anls-mean-square.py in Vietnamese.
+alt:
+  t3-anls-mean-square: "Hai đường cong và một đường chấm chấm đi lên từ 0 khi T tăng đến 1000. Đường cong nét đứt T log T là đường cao nhất và kết thúc ở 6908. Đường cong nét liền, là tích phân, kết thúc ở 5213, và đường cong chấm chấm luôn nằm rất gần đường cong nét liền."

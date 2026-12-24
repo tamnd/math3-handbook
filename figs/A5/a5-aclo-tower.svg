@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.81pt" height="113.34pt" viewBox="0 0 320.81 113.34">
 <!-- figure a5-aclo-tower from figs/A5/a5-aclo-tower.py, function towers; fig:aclo-tower -->
-<metadata id="m3-figure">{"name": "a5-aclo-tower", "source": "figs/A5/a5-aclo-tower.py", "function": "towers", "labels": ["fig:aclo-tower"], "sha256": "3bf07acb53ad5c5d004fd7eb0f26da2df6a594e0599f742bc169add9a04806bc", "alt": "Two vertical towers of three fields. Left: K at the bottom, K of B in the middle, L at the top. The lower edge is labelled purely transcendental, degree the size of B, and the upper edge algebraic. Right: Q at the bottom, Q of x, y in the middle, and Q of x, y and the square root of x squared plus y squared at the top. The lower edge is labelled transcendence degree 2 and the upper edge degree 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-aclo-tower", "source": "figs/A5/a5-aclo-tower.py", "function": "towers", "labels": ["fig:aclo-tower"], "sha256": "c6b8ddf5920265b5fcd389c604c23badf4b18336a90fed3452585937c67d5b74", "alt": "Two vertical towers of three fields. Left: K at the bottom, K of B in the middle, L at the top. The lower edge is labelled purely transcendental and the upper edge algebraic. Right: Q at the bottom, Q of x, y in the middle, and Q of x, y and the square root of x squared plus y squared at the top. The lower edge is labelled transcendence degree 2 and the upper edge degree 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

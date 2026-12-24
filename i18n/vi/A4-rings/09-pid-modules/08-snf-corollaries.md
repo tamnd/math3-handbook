@@ -1,7 +1,7 @@
 ---
 title: Xoắn, tự do và cyclic
 source: content/A4-rings/09-pid-modules/08-snf-corollaries.md
-source_hash: "7f10ff56"
+source_hash: "212016b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Cho $M \cong R^s \oplus R/(d_1) \oplus \dots \oplus R/(d_t)$ như trong @thm:snf
 ::: proof
 Ảnh của cơ sở chính tắc của $R^s$ và của $1$ trong mỗi $R/(d_i)$ sinh ra $M$, nên $s + t$ phần tử là đủ.
 
-Giả sử $t \geq 1$. Khi đó $d_1$ không khả nghịch, nên nó có một nhân tử bất khả quy $p$, và $p$ chia hết mọi $d_i$. Ta có $pR^s = (p)^s$, nên $R^s / pR^s \cong (R/(p))^s$. Với một hạng tử, $p(R/(d_i)) = (p)/(d_i)$ vì $(d_i) \subseteq (p)$, và do đó $(R/(d_i)) / p(R/(d_i)) \cong R/(p)$ theo định lý đẳng cấu thứ ba. Vậy $M / pM \cong (R/(p))^{s+t}$, một không gian vectơ có số chiều $s + t$ trên trường $R/(p)$. Nếu $m_1, \dots, m_k$ sinh ra $M$, các lớp của chúng sinh ra $M/pM$, nên $k \geq s + t$. Nếu $t = 0$, lấy một $p$ bất khả quy bất kỳ; cùng phép đếm cho $k \geq s$.
+Giả sử $t \geq 1$. Khi đó $d_1$ không khả nghịch, nên nó có một nhân tử bất khả quy $p$, và $p$ chia hết mọi $d_i$. Ta có $pR^s = (p)^s$, nên $R^s / pR^s \cong (R/(p))^s$. Với một hạng tử, $p(R/(d_i)) = (p)/(d_i)$ vì $(d_i) \subseteq (p)$, và do đó $(R/(d_i)) / p(R/(d_i)) \cong R/(p)$ theo định lý đẳng cấu thứ ba. Vậy $M / pM \cong (R/(p))^{s+t}$, một không gian vectơ có số chiều $s + t$ trên trường $R/(p)$. Nếu $m_1, \dots, m_k$ sinh ra $M$, các lớp của chúng sinh ra $M/pM$, nên $k \geq s + t$. Nếu $t = 0$ và $R$ không phải là trường, lấy một $p$ bất khả quy bất kỳ; cùng phép đếm cho $k \geq s$. Nếu $t = 0$ và $R$ là một trường, thì $M \cong R^s$ là một không gian vectơ có số chiều $s$, nên lại có $k \geq s$.
 :::
 
 ::: corollary cor:snf-cyclic-test (Khi nào một môđun là cyclic)

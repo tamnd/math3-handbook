@@ -4237,7 +4237,17 @@ Terms that the plan homes, by chapter:
 | 9 | uniform law of large numbers | luật số lớn đều |
 | 10 | process with sub-Gaussian increments; separable process | quá trình có gia số dưới Gauss; quá trình khả li |
 | 10 | chaining; Dudley's inequality; entropy integral | phương pháp xâu chuỗi; bất đẳng thức Dudley; tích phân entropy |
+| 10 | chain; link; parent of a point; net of a level; version | chuỗi; mắt xích; điểm cha của một điểm; lưới thứ k; bản sửa đổi |
+| 10 | separable version; separating set; union bound; metric entropy | bản sửa đổi khả li; tập tách; cận hợp; entropy mêtric |
+| 10 | modulus of continuity; dyadic points; tent function; greedy net; stationary | môđun liên tục; các điểm nhị phân; hàm hình lều; lưới tham lam; dừng |
 | 11 | descent cone; statistical dimension; exact recovery | nón giảm; số chiều thống kê; khôi phục chính xác |
+| 11 | covariance matrix; sample; gap (of eigenvalues); first principal component | ma trận hiệp phương sai; mẫu; khe; thành phần chính thứ nhất |
+| 11 | coupon collector; scaled basis; support; sparse; nearly sparse | bài toán sưu tầm phiếu; cơ sở nhân với √n; giá; thưa; gần thưa |
+| 11 | convex program; linear program; basis pursuit; compressed sensing (as in C6) | quy hoạch lồi; quy hoạch tuyến tính; theo đuổi cơ sở; lấy mẫu nén |
+| 11 | restricted isometry; restricted isometry constant (as in C6) | tính đẳng cự hạn chế; hằng số đẳng cự hạn chế |
+| 11 | section; chord; codimension; translate; noise level | lát cắt; dây cung; số đối chiều; tập tịnh tiến; mức nhiễu |
+| 11 | nuclear norm; splitting method; stopping rule; threshold; power method | chuẩn hạt nhân; phương pháp tách; quy tắc dừng; ngưỡng; phương pháp lũy thừa |
+| 11 | sharp change (from failure to success) | sự chuyển đột ngột |
 | 12 | generic chaining; admissible sequence; γ₂ functional; growth condition | phương pháp xâu chuỗi tổng quát; dãy chấp nhận được; phiếm hàm γ₂; điều kiện tăng trưởng |
 | 12 | majorizing measure; majorizing measure theorem | độ đo trội; định lý độ đo trội |
 | 12 | matrix deviation inequality; Bernoulli process; selector process | bất đẳng thức độ lệch của ma trận; quá trình Bernoulli; quá trình chọn |
@@ -4311,6 +4321,11 @@ Terms that the plan homes, by chapter:
 | 9 | h-cobordism; h-cobordism theorem; cancellation of handles | h-cobordism; định lý h-cobordism; phép khử quai |
 | 9 | Whitney disc; Whitney trick | đĩa Whitney; thủ thuật Whitney |
 | 9 | generalized Poincaré conjecture; homotopy sphere | giả thuyết Poincaré tổng quát; mặt cầu đồng luân |
+| 9 | to trade a 1-handle for a 3-handle; to cancel (two handles) | đổi một 1-quai lấy một 3-quai; khử lẫn nhau |
+| 9 | lens (between two arcs); sheet; flow line | hình thấu kính; tờ; đường dòng |
+| 9 | homology sphere; contractible; star-shaped | mặt cầu đồng điều; co rút được; có hình sao |
+| 9 | obstruction; torsion of an h-cobordism; Whitehead group; group ring | vật cản, as in G4; độ xoắn; nhóm Whitehead; vành nhóm |
+| 9 | s-cobordism theorem; elementary matrix; change of basis | định lý s-cobordism; ma trận sơ cấp; phép đổi cơ sở |
 | 10 | exotic sphere; Milnor's sphere bundle; Milnor's invariant | mặt cầu lạ; phân thớ mặt cầu của Milnor; bất biến Milnor |
 | 10 | plumbing; group of homotopy spheres; twisted sphere | phép dán ống; nhóm các mặt cầu đồng luân; mặt cầu xoắn |
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
@@ -4421,6 +4436,9 @@ Terms that the plan homes, by chapter:
 | 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
 | 8 | two-distance set; Ray-Chaudhuri-Wilson theorem; Frankl-Wilson theorem | tập hai khoảng cách; định lý Ray-Chaudhuri-Wilson; định lý Frankl-Wilson |
 | 8 | Borsuk's problem; skew set-pairs theorem; weakly saturated graph | bài toán Borsuk; định lý cặp tập lệch; đồ thị bão hòa yếu |
+| 8 | town rule; incidence vector; inclusion matrix | luật của thị trấn, and điều kiện for any other condition; vectơ liên thuộc; ma trận bao hàm |
+| 8 | biclique; clique; star; piece (of a set that is cut) | biclique; clique; hình sao; mảnh |
+| 8 | half set; sign vector; skew set pairs; general position | tập nửa, a set of half the size; vectơ dấu; các cặp tập lệch; vị trí tổng quát |
 | 9 | Combinatorial Nullstellensatz; cap set | Nullstellensatz tổ hợp; tập mũ |
 | 9 | slice rank; Croot-Lev-Pach lemma | hạng lát; bổ đề Croot-Lev-Pach |
 | 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
@@ -4449,6 +4467,8 @@ Words of the running text:
 | sum of squares; rounding (to rational numbers) | tổng bình phương; làm tròn |
 | sampling; sample | việc lấy mẫu; mẫu |
 | sum-free set; entropy; martingale | tập không chứa tổng, as in D1; entropy; martingale |
+| delta-system; block family; spread parameter | hệ delta; họ khối; tham số trải |
+| conditional entropy of $X$ given $Y$; chain rule (of entropy) | entropy có điều kiện của $X$ khi biết $Y$; quy tắc dây chuyền, as in N16 |
 
 ### 5.35 Geometric measure theory (N20)
 
@@ -4504,6 +4524,19 @@ Words that need a choice:
 | $m$-regular (set); uniformly rectifiable | $m$-chính quy; khả trường đều. The word stands next to điểm chính quy and has another meaning, so the noun is always there |
 | dyadic cube, square, interval; neighbor | hình lập phương, hình vuông, đoạn nhị phân; hình lập phương kề, đoạn kề |
 | strip; tube; shell; net | dải; ống; vỏ cầu; mạng |
+| quotient (of the mass of a ball and $(2r)^s$); ratio (of a similarity) | thương; tỉ số |
+| $s$-uniform measure; one-sided measure; natural measure | độ đo $s$-đều; độ đo một phía; độ đo tự nhiên |
+| light cone; sheet (of the cone) | nón ánh sáng; tầng, as in tầng trên, tầng dưới |
+| load, full (of a dyadic cube); capacity of a cube | tải, đầy tải; dung lượng. Dung tích stays the Hausdorff content |
+| exceptional direction | hướng ngoại lệ |
+| outer normal; outer unit normal; mean normal | pháp tuyến ngoài; pháp tuyến đơn vị ngoài; pháp tuyến trung bình, always as vectors |
+| strict convergence (of BV functions) | hội tụ ngặt |
+| set of least perimeter; density bounds; bump (of a graph) | tập có chu vi nhỏ nhất; các cận mật độ; bướu |
+| cusp; double cone; chord; interior angle; half-angle | điểm lùi; nón kép; dây cung; góc trong; nửa góc ở tâm |
+| edge of a half-plane; edge (of a square, of a pixel) | bờ của nửa mặt phẳng; cạnh |
+| pixel; neighbor of a pixel; data; admissible | điểm ảnh; điểm ảnh kề; dữ liệu; chấp nhận được |
+| minimum cut; the smallest minimum cut; maximum flow; flow (in a network) | lát cắt cực tiểu; lát cắt cực tiểu nhỏ nhất, the smallest as a set; luồng cực đại; luồng. Lát cắt của dòng is the slice of a current |
+| Caccioppoli set | tập Caccioppoli |
 
 Terms that the plan homes, by chapter:
 
@@ -4529,6 +4562,9 @@ Terms that the plan homes, by chapter:
 | 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
 | 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
 | 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
+| 8 | sheet; lid; tooth; tentacle; cone over a current; filling of a cycle | tấm; nắp; răng; xúc tu; nón trên một dòng; phần lấp của một chu trình |
+| 8 | affine homotopy; proper on; simple unit m-vector; outer normal first | đồng luân affine; riêng trên; m-vectơ đơn có độ dài đơn vị; pháp tuyến ngoài đứng trước |
+| 8 | price of a decomposition; gain of an arc; polyhedral chain; winding number | chi phí của một phân tích; lợi ích của một cung; xích đa diện; số vòng quấn |
 | 9 | deformation theorem; Federer-Fleming compactness theorem; closure theorem | định lý biến dạng; định lý compact Federer-Fleming; định lý đóng |
 | 9 | mass-minimizing current; calibration; calibrated current; Wirtinger's inequality for forms | dòng cực tiểu hóa khối lượng; dạng định cỡ; dòng được định cỡ; bất đẳng thức Wirtinger cho dạng |
 | 10 | varifold; rectifiable varifold; stationary varifold; first variation of a varifold | varifold; varifold khả trường; varifold dừng; biến phân bậc nhất của varifold |
@@ -4563,6 +4599,13 @@ Words that need a choice:
 | relativization; relativized to $M$ | sự tương đối hóa; tương đối hóa về $M$ |
 | constructible (in the sense of Gödel); constructible universe | xây dựng được; vũ trụ xây dựng được. The constructible sets of G7 are another notion, and Chapter 2 says so once. Kiến thiết is the word for constructive mathematics |
 | definable; definable from ordinals | định nghĩa được; định nghĩa được từ số thứ tự |
+| definable over $A$; with parameters; without parameters | định nghĩa được trên $A$; với tham số; không có tham số |
+| a formula picks (a subset); a formula names (a set) | chọn ra; chỉ ra, or gọi tên when the name is a thing by itself (Section 2.8) |
+| order of construction | bậc xây dựng, with the English in brackets the first time |
+| hierarchy: cumulative; constructible | phân cấp tích lũy, the word of the registry; phân cấp xây dựng được. Phân tầng is not used |
+| to reflect (a formula); reflection; reflection principle | phản chiếu; sự phản chiếu; nguyên lý phản chiếu |
+| true in $M$; truth in $M$; relation of truth | đúng trong $M$; tính đúng trong $M$; quan hệ thỏa mãn |
+| almost universal (class) | hầu như phổ dụng, with the English in brackets the first time |
 | level (of $V$, of $L$, of a tree); rank; height | tầng, for all three; hạng; chiều cao |
 | tree in set theory; branch; cofinal branch | cây trong lý thuyết tập hợp; nhánh; nhánh đồng cuối. Cây alone is the tree of set theory after the definition; it is not the tree of graph theory |
 | condensation lemma | bổ đề cô đặc. Phép co stays the collapse of Mostowski |
@@ -4652,6 +4695,14 @@ Words of the running text:
 | upward closed; to extend (a condition); to decide (a formula) | đóng lên trên; mở rộng; quyết định |
 | ultrapower; Łoś's theorem | siêu lũy thừa; định lý Łoś |
 | predecessors (in a well-founded relation) | các phần tử đứng trước |
+| hereditarily finite set | tập hữu hạn di truyền |
+| arithmetical set; sentence of arithmetic; Gödel number; standard model | tập số học; câu của số học; số Gödel; mô hình chuẩn của số học |
+| code (of a formula); assignment; connective; conjunction; disjunction | mã; phép gán; phép nối; hội; tuyển |
+| witness; to obey the rules up to $n$ | nhân chứng; tuân theo các quy tắc đến $n$ |
+| axiom of dependent choice; axiom of countable choice | tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
+| class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
+| the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
@@ -4709,6 +4760,12 @@ Words that need a choice:
 | Hermite's theorem; Lindemann's theorem; Liouville's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$; định lý Liouville về xấp xỉ. The theorems of T2 and N5 with the same names keep their full names |
 | conjecture; open problem; heuristic argument | giả thuyết; bài toán mở; lập luận kinh nghiệm |
 | milestone (of the volume); stated without proof | cột mốc; được phát biểu mà không chứng minh |
+| best denominator; common denominator; error (of a denominator) | mẫu số tốt nhất; mẫu số chung; sai số |
+| lattice point; integer relation | điểm dàn; hệ thức nguyên |
+| minimal vectors; to attain (a minimum); i-th minimum | các vectơ đạt cực tiểu; đạt; cực tiểu liên tiếp thứ $i$ |
+| exponent of approximation; target (of Kronecker's theorem); to come near | số mũ xấp xỉ; điểm đích; đến gần, never hội tụ for a set of multiples |
+| size-reduced; Lovász condition; swap, exchange (in LLL) | rút gọn độ dài; điều kiện Lovász; bước đổi chỗ |
+| stacked bases; flag; octahedron; half axis | các cơ sở xếp chồng; cờ; khối tám mặt; bán trục |
 
 Terms that the plan homes, by chapter:
 

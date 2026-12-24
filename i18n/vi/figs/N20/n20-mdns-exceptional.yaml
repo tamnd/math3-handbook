@@ -1,0 +1,3 @@
+# The alt text of figs/N20/n20-mdns-exceptional.py in Vietnamese.
+alt:
+  n20-mdns-exceptional: "Ba đồ thị theo u từ 0 đến 1. Đồ thị cao nhất là đường thẳng u của Kaufman. Đồ thị thứ hai bằng 0 cho đến 0.26, rồi tăng với hệ số góc 1. Đồ thị thứ ba, cận tốt nhất, bằng 0 cho đến 0.63, rồi tăng với hệ số góc 2. Đồ thị thứ ba gặp đồ thị thứ hai tại u = 1, ở độ cao 0.738."

@@ -1,7 +1,7 @@
 ---
 title: Dạng đóng và dạng khớp
 source: content/G4-manifolds/08-forms-on-manifolds/06-dfm-closed-exact.md
-source_hash: "0e9999e8"
+source_hash: "ece7de34"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ Dạng góc trên $\mathbb{R}^2 \setminus \{0\}$. (a) Các tia mức của góc 
 
 Hai từ này là các từ của N2 (@def:closed-form, @def:exact-form), giờ đặt trên một đa tạp.
 
-::: definition def:dfm-closed (Dạng đóng)
+::: definition def:dfm-closed (Dạng đóng) {lean="none: định nghĩa dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Một dạng $\omega \in \Omega^k(M)$ là đóng nếu $d\omega = 0$.
 :::
 
-::: definition def:dfm-exact (Dạng khớp)
+::: definition def:dfm-exact (Dạng khớp) {lean="none: định nghĩa dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Một dạng $\omega \in \Omega^k(M)$ với $k \ge 1$ là khớp nếu $\omega = d\eta$ với một $\eta \in \Omega^{k-1}(M)$ nào đó.
 :::
 
@@ -32,7 +32,7 @@ Các dạng đóng bậc $k$ tạo thành một không gian vectơ, và các d�
 
 Dạng góc $d\theta = (-y \, dx + x \, dy)/(x^2 + y^2)$ trên $\mathbb{R}^2 \setminus \{0\}$ là đóng, và nó không khớp (@prop:tlie-angle-form). Kéo lùi của nó lên đường tròn $S^1$ là $1$-dạng $d\theta$ của đường tròn. Trên $S^1$ mọi $1$-dạng đều đóng, và ta có thể liệt kê các dạng đóng.
 
-::: proposition prop:dfm-angle-form (Các dạng đóng của đường tròn)
+::: proposition prop:dfm-angle-form (Các dạng đóng của đường tròn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\eta$ là một $1$-dạng trên $S^1$, và cho $c = \frac{1}{2\pi} \int_{S^1} \eta$, tích phân đường của @def:tlie-line-integral đi một vòng theo chiều $\theta$ tăng. Khi đó có một hàm trơn $f$ trên $S^1$, duy nhất sai khác một hằng số, với
 $$ \eta = c \, d\theta + df . $$ {#eq:dfm-circle-forms}
 Vậy $\eta$ là khớp khi và chỉ khi tích phân của nó bằng $0$, và $d\theta$ không khớp.
@@ -48,7 +48,7 @@ Như vậy các $1$-dạng đóng của $S^1$ modulo các dạng khớp tạo th
 
 Dạng diện tích $\omega$ của $S^2$ là đóng. Nó là kéo lùi của một dạng đóng trên $\mathbb{R}^3 \setminus \{0\}$, là dạng thông lượng của trường $p/\lvert p \rvert^3$ của một điện tích điểm.
 
-::: proposition prop:dfm-area-form-closed (Dạng diện tích là đóng)
+::: proposition prop:dfm-area-form-closed (Dạng diện tích là đóng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $r = \lvert p \rvert$, và cho $\sigma = \Phi / r^3$ trên $\mathbb{R}^3 \setminus \{0\}$, với $\Phi$ như trong @eq:dfm-area-form-r3.
 
 1. $\sigma$ là đóng.

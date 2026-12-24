@@ -1,7 +1,7 @@
 ---
 title: Đồng luân và tính hoành
 source: content/G4-manifolds/04-partitions-whitney/06-pou-transversality.md
-source_hash: "81987044"
+source_hash: "6acb663f"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Trục $x$, tức là $Z$, và parabol $M_c$: $y = x^2 - c$. (a) Với $c = 0.6$
 
 Chương 3 đã chứng minh rằng nghịch ảnh của một giá trị chính quy là một đa tạp con (@thm:sie-regular-level-set). Theo ví dụ 1, một giá trị chính quy là một điểm mà ánh xạ hoành với nó. Định lý mở rộng từ điểm sang đa tạp con.
 
-::: proposition prop:pou-transversality (Nghịch ảnh qua ánh xạ hoành)
+::: proposition prop:pou-transversality (Nghịch ảnh qua ánh xạ hoành) {lean="none: chứng minh cần định lý tập mức chính quy, mà thư viện này chưa phát biểu"}
 Cho $F \colon M \to N$ là ánh xạ trơn và hoành với một đa tạp con nhúng $Z \subseteq N$ có đối chiều $k$. Khi đó $F^{-1}(Z)$ là một đa tạp con nhúng của $M$ có đối chiều $k$, hoặc là tập rỗng. Không gian tiếp xúc của nó tại $p$ là $dF_p^{-1}\big( T_{F(p)}Z \big)$.
 :::
 
@@ -62,7 +62,7 @@ Hai đa tạp con hoành với nhau $M, Z \subseteq N$ gặp nhau theo một đa
 
 Tính hoành chỉ bị vi phạm do tình cờ, và một thay đổi nhỏ của ánh xạ sẽ loại bỏ sự tình cờ đó. Công cụ là định lý Sard, áp dụng cho một họ ánh xạ.
 
-::: proposition prop:pou-parametric (Tính hoành trong một họ ánh xạ)
+::: proposition prop:pou-parametric (Tính hoành trong một họ ánh xạ) {lean="none: chứng minh cần định lý Sard cho đa tạp, mà Mathlib không có"}
 Cho $S$ là một đa tạp trơn, gọi là không gian tham số, và cho $F \colon M \times S \to N$ là ánh xạ trơn và hoành với một đa tạp con nhúng $Z \subseteq N$. Khi đó với mọi $s \in S$ nằm ngoài một tập có độ đo không, ánh xạ $F_s = F(\cdot, s) \colon M \to N$ hoành với $Z$.
 :::
 
@@ -80,7 +80,7 @@ Mệnh đề áp dụng được khi $F$ là một phép ngập, vì một phép
 
 Các ánh xạ liên tục và các đồng luân liên tục có thể được thay bằng các ánh xạ và đồng luân trơn. Ta phát biểu kết quả và dẫn sang sách của Lee cho phần chứng minh, trong đó các xấp xỉ địa phương được dán lại với nhau bằng một phân hoạch đơn vị.
 
-::: proposition prop:pou-approximation (Xấp xỉ Whitney)
+::: proposition prop:pou-approximation (Xấp xỉ Whitney) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $M$ và $N$ là các đa tạp trơn.
 
 1. Mỗi ánh xạ liên tục $F \colon M \to N$ đồng luân với một ánh xạ trơn.

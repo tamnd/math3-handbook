@@ -18,8 +18,9 @@ LIFTS = [(s, t) for s in range(5) for t in range(5) if f(5 * s, 1 + 5 * t) % 25 
 assert LIFTS == [(s, t) for s in range(5) for t in range(5) if (2 * t - s) % 5 == 0] and len(LIFTS) == 5
 
 ALT = ("Two square grids of 25 points. In the left one, x and y run from 0 to 4 modulo 5, and the filled points are "
-       "(0, 1), (0, 4), (2, 1), (2, 4), (3, 1), (3, 4), (4, 2) and (4, 3). In the right one, x is 0, 5, 10, 15, 20 and "
-       "y is 1, 6, 11, 16, 21, and the filled points are (0, 1), (5, 16), (10, 6), (15, 21) and (20, 11).")
+       "(0, 1), (0, 4), (2, 1), (2, 4), (3, 1), (3, 4), (4, 2) and (4, 3). The point (0, 1) has a ring, and an arrow "
+       "leads from it to the right grid. In the right one, x is 0, 5, 10, 15, 20 and y is 1, 6, 11, 16, 21, and the "
+       "filled points are (0, 1), (5, 16), (10, 6), (15, 21) and (20, 11).")
 
 
 @figure("t5-lhen-smooth", size=(FULL, 2.6), aspect="equal", alt=ALT)

@@ -12,7 +12,7 @@ A **volume form** on a manifold $M$ of dimension $n \ge 1$ is an $n$-form $\mu \
 
 In a chart, $\mu = f \, dx^1 \wedge \dots \wedge dx^n$ with $f = \mu(\partial_1, \dots, \partial_n)$ and $f \ne 0$. On $S^2$ the area form is $\sin\varphi \, d\varphi \wedge d\theta$ in spherical coordinates (@eq:dfm-area-spherical), with $\sin\varphi > 0$, and $-4(1 + u^2 + v^2)^{-2} \, du \wedge dv$ in the chart $\varphi_N$ (@eq:dfm-area-stereo). So the spherical chart $(\varphi, \theta)$ is positive for the outward orientation, and $\varphi_N$ is negative.
 
-::: theorem thm:stk-volume-form-orientable (Volume forms and orientations)
+::: theorem thm:stk-volume-form-orientable (Volume forms and orientations) {lean="none: this library has orientations and volume forms, but not this result"}
 A manifold $M$ of dimension $n \ge 1$, with or without boundary, is orientable if and only if it has a volume form. Each volume form is positive for exactly one orientation, and two volume forms are positive for the same orientation if and only if their quotient is a positive function.
 :::
 
@@ -42,7 +42,7 @@ A manifold that cannot be oriented has a cover with two sheets that can. A point
 Let $M$ be a manifold of dimension $n \ge 1$. Its **orientation double cover** is the set $\widetilde{M}$ of the pairs $(p, o)$, where $p \in M$ and $o$ is an orientation of $T_pM$, with the map $\pi(p, o) = p$. For each chart $(U, x)$ of $M$, the two sets $U^\pm = \{(p, \pm o_x(p)) : p \in U\}$, where $o_x(p)$ is the class of the coordinate basis, are the domains of the charts $x \circ \pi$ of $\widetilde{M}$.
 :::
 
-::: proposition prop:stk-double-cover (The orientation double cover)
+::: proposition prop:stk-double-cover (The orientation double cover) {lean="none: this library has the orientation double cover as a set, but not its smooth structure"}
 The charts of @def:stk-orientation-cover form a smooth atlas of a Hausdorff second countable topology on $\widetilde{M}$. The map $\pi$ is a local diffeomorphism, two to one. The tangent space at $(p, o)$ has the orientation that $d\pi$ maps to $o$, and this is an orientation of $\widetilde{M}$.
 :::
 
@@ -68,7 +68,7 @@ On the closed unit disc the boundary circle is usually run counterclockwise, wit
 
 Let $M$ have a boundary, and let $p \in \partial M$. A vector $v \in T_pM$ points outward if $dx^n(v) < 0$ in a boundary chart with values in the half-space $\mathbb{H}^n = \{x^n \ge 0\}$ (@def:smf-half-space). This does not depend on the boundary chart, since a transition maps $\partial \mathbb{H}^n$ into itself and the interior into the interior, so $\partial y^n / \partial x^n > 0$ on the boundary.
 
-::: definition def:stk-boundary-orientation (Boundary orientation)
+::: definition def:stk-boundary-orientation (Boundary orientation) {lean="none: the definition uses the smooth structure of the boundary, which Mathlib does not have"}
 Let $M$ be an oriented manifold of dimension $n \ge 1$ with boundary. The **boundary orientation** of $\partial M$ takes a basis $(v_1, \dots, v_{n-1})$ of $T_p\partial M$ to be positive if $(N, v_1, \dots, v_{n-1})$ is a positive basis of $T_pM$ for an outward vector $N$. For $n = 1$, a boundary point gets the sign $+1$ if an outward vector is a positive basis of $T_pM$, and $-1$ otherwise.
 :::
 
@@ -82,7 +82,7 @@ The boundary orientation is continuous. Let $(U, x)$ be a positive boundary char
 $$ \partial \mathbb{H}^n = \mathbb{R}^{n-1} \text{ with the sign } (-1)^n . $$ {#eq:stk-half-space-boundary}
 For $M \times [0, 1]$ with the product orientation, with $\partial_t$ last, the outward vector is $\partial_t$ at $t = 1$ and $-\partial_t$ at $t = 0$. So $\partial(M \times [0, 1]) = (-1)^{m} (M \times \{1\} - M \times \{0\})$ for $\dim M = m$, and for $[0, 1] \times M$ it is $M \times \{1\}$ minus $M \times \{0\}$ without the sign.
 
-::: proposition prop:stk-boundary-sphere (The sphere as a boundary)
+::: proposition prop:stk-boundary-sphere (The sphere as a boundary) {lean="none: the statement uses the boundary orientation, which this library has not defined yet"}
 The boundary orientation of $S^{n-1} = \partial \bar B^n$, for the standard orientation of the closed ball, is the orientation of $S^{n-1}$ by the outward normal of @sec:stk-orientation.
 :::
 

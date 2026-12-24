@@ -8,7 +8,7 @@ An induced character is irreducible when its norm is $1$. With $K = H$, @cor:mck
 
 For $s \in G$ put $H_s = H \cap sHs^{-1}$. Two class functions on a group are disjoint when their inner product is $0$. For characters, this means that they have no irreducible constituent in common.
 
-::: theorem thm:mck-criterion (Mackey's irreducibility criterion)
+::: theorem thm:mck-criterion (Mackey's irreducibility criterion) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 Let $\psi$ be a character of $H$. Then $\operatorname{Ind}_H^G\psi$ is irreducible exactly when both of the following hold:
 
 1. $\psi$ is irreducible;
@@ -35,7 +35,7 @@ A first example has $H$ not normal. Let $H = \{1, (1\ 2)\}$ in $S_3$, and let $\
 
 When $H$ is normal, $H_s = H$ for all $s$, and the criterion becomes a test on the conjugates ${}^s\psi$, which are characters of $H$ (Section 6.2).
 
-::: proposition prop:mck-normal-criterion (The criterion for a normal subgroup)
+::: proposition prop:mck-normal-criterion (The criterion for a normal subgroup) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 Let $H$ be a normal subgroup of $G$, and let $\psi$ be a character of $H$. Then $\operatorname{Ind}_H^G\psi$ is irreducible exactly when $\psi$ is irreducible and ${}^s\psi \ne \psi$ for each $s \in G$ with $s \notin H$.
 :::
 
@@ -43,7 +43,7 @@ Let $H$ be a normal subgroup of $G$, and let $\psi$ be a character of $H$. Then 
 Since $H$ is normal, $sHs^{-1} = H$, and $H_s = H$. If $\psi$ is irreducible, so is ${}^s\psi$, and two irreducible characters are disjoint exactly when they differ (@thm:chor-orthogonality). So condition 2 of @thm:mck-criterion says ${}^s\psi \ne \psi$ for $s \notin H$.
 :::
 
-The set of $s$ with ${}^s\psi = \psi$ is a subgroup that contains $H$, the inertia group of Section 6.4. The proposition says that $\operatorname{Ind}\psi$ is irreducible exactly when this subgroup is $H$. This is the claim of @exr:indr-normal-restriction.
+The set of $s$ with ${}^s\psi = \psi$ is a subgroup that contains $H$, the inertia group of Section 6.4. The proposition says that, for an irreducible $\psi$, $\operatorname{Ind}\psi$ is irreducible exactly when this subgroup is $H$. This is the claim of @exr:indr-normal-restriction.
 
 ## Three examples
 

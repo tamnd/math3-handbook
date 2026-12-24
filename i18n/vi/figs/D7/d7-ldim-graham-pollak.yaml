@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-ldim-graham-pollak.py in Vietnamese.
+alt:
+  d7-ldim-graham-pollak: "Tám hình vẽ của năm điểm trên một đường tròn, xếp thành hai hàng. Trong mỗi hình, các cạnh của một đồ thị hai phía đầy đủ được đánh dấu. Ở hàng thứ nhất, đó là các hình sao có 4, 3, 2 và 1 cạnh. Ở hàng thứ hai, chúng có 6, 1, 2 và 1 cạnh."

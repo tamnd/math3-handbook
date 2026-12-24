@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-linear-algebra/13-svd/solutions.md
-source_hash: "12e491fa"
+source_hash: "588bad4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -211,7 +211,7 @@ Lấy một vectơ riêng đơn vị $\mathbf{x}$ và tính $\lVert A\mathbf{x} 
 :::
 
 ::: hint exr:svd-randomized
-Viết bước lũy thừa qua SVD của $A$.
+Viết $q$ bước lũy thừa qua SVD của $A$.
 :::
 
 ::: hint exr:svd-interlacing

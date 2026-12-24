@@ -13800,3 +13800,304 @@
   home: N20/04-rectifiable-sets/07-rcfb-continua
   prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
   mathlib: none
+# N20 Geometric Measure Theory, Chapter 5
+- id: tangent-measure
+  term:
+    en: tangent measure
+    vi: độ đo tiếp xúc
+  forms:
+    en: [tangent measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure, weak-star-convergence-measures]
+  mathlib: none
+- id: uniform-measure-geometric
+  term:
+    en: uniformly distributed measure
+    vi: độ đo phân bố đều
+  forms:
+    en: [uniformly distributed measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure]
+  mathlib: none
+- id: marstrand-density-theorem
+  term:
+    en: Marstrand's density theorem
+    vi: định lý mật độ Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/04-mdns-marstrand
+  prerequisites: [measure-density, tangent-measure, uniform-measure-geometric]
+  mathlib: none
+- id: preiss-theorem
+  term:
+    en: Preiss's theorem
+    vi: định lý Preiss
+  forms:
+    en: [theorem of Preiss]
+    vi: []
+  home: N20/05-densities-marstrand/05-mdns-uniform
+  prerequisites: [measure-density, rectifiable-set, tangent-measure]
+  mathlib: none
+- id: riesz-energy-measure
+  term:
+    en: energy of a measure
+    vi: năng lượng của độ đo
+  forms:
+    en: [energies of measures]
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [radon-measure, hausdorff-dimension]
+  mathlib: none
+- id: frostman-lemma
+  term:
+    en: Frostman's lemma
+    vi: bổ đề Frostman
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [hausdorff-measure, mass-distribution-principle, weak-star-convergence-measures]
+  mathlib: none
+- id: marstrand-projection-theorem
+  term:
+    en: Marstrand's projection theorem
+    vi: định lý phép chiếu Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/07-mdns-projections
+  prerequisites: [hausdorff-dimension, riesz-energy-measure]
+  mathlib: none
+- id: furstenberg-set
+  term:
+    en: Furstenberg set
+    vi: tập Furstenberg
+  forms:
+    en: [Furstenberg sets]
+    vi: []
+  home: N20/05-densities-marstrand/08-mdns-furstenberg
+  prerequisites: [hausdorff-dimension]
+  mathlib: none
+- id: schatten-class
+  term:
+    en: Schatten class
+    vi: lớp Schatten
+  forms:
+    en: [Schatten classes, trace ideal, trace ideals]
+    vi: [các lớp Schatten, iđêan vết, các iđêan vết]
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, compact-operator, schatten-norm, trace-class-operator, hilbert-schmidt-operator]
+  mathlib: none
+- id: ky-fan-inequality
+  term:
+    en: Ky Fan inequality
+    vi: bất đẳng thức Ky Fan
+  forms:
+    en: [Ky Fan's inequality]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, ky-fan-norm, compact-operator]
+  mathlib: none
+- id: kato-seiler-simon-inequality
+  term:
+    en: Kato-Seiler-Simon inequality
+    vi: bất đẳng thức Kato-Seiler-Simon
+  forms:
+    en: []
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/04-trid-kss
+  prerequisites: [schatten-class, fourier-multiplier, hilbert-schmidt-operator, holder-inequality]
+  mathlib: none
+- id: birman-schwinger-principle
+  term:
+    en: Birman-Schwinger principle
+    vi: nguyên lý Birman-Schwinger
+  forms:
+    en: [Birman-Schwinger operator]
+    vi: [toán tử Birman-Schwinger]
+  home: N12/11-trace-ideals-weyl-law/05-trid-birman-schwinger
+  prerequisites: [schrodinger-operator, bound-state, hilbert-schmidt-operator, min-max-principle-semibounded]
+  mathlib: none
+- id: heat-trace
+  term:
+    en: heat trace
+    vi: vết nhiệt
+  forms:
+    en: [heat traces]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/06-trid-heat-trace
+  prerequisites: [heat-kernel, trace-class-operator, dirichlet-eigenvalue, trace]
+  mathlib: none
+- id: karamata-tauberian-theorem
+  term:
+    en: Karamata's Tauberian theorem
+    vi: định lý Tauber của Karamata
+  forms:
+    en: [Karamata's theorem]
+    vi: [định lý Karamata]
+  home: N12/11-trace-ideals-weyl-law/07-trid-weyl
+  prerequisites: [laplace-transform, eigenvalue-counting-function]
+  mathlib: none
+- id: berezin-li-yau-inequality
+  term:
+    en: Berezin-Li-Yau inequality
+    vi: bất đẳng thức Berezin-Li-Yau
+  forms:
+    en: [inequality of Berezin, Li and Yau]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/08-trid-li-yau
+  prerequisites: [dirichlet-eigenvalue, weyl-law, fourier-transform]
+  mathlib: none
+- id: bv-function-domain
+  term:
+    en: BV function on a domain
+    vi: hàm BV trên một miền
+  forms:
+    en: [BV functions on a domain, BV function, BV functions]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [sobolev-space-domain, bounded-variation, radon-vector-measure]
+  mathlib: none
+- id: finite-perimeter-set
+  term:
+    en: set of finite perimeter
+    vi: tập có chu vi hữu hạn
+  forms:
+    en: [sets of finite perimeter]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [bv-function-domain]
+  mathlib: none
+- id: relative-isoperimetric-inequality
+  term:
+    en: relative isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tương đối
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/05-fper-poincare
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: reduced-boundary
+  term:
+    en: reduced boundary
+    vi: biên rút gọn
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/06-fper-reduced
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: de-giorgi-structure-theorem
+  term:
+    en: De Giorgi's structure theorem
+    vi: định lý cấu trúc De Giorgi
+  forms:
+    en: [structure theorem of De Giorgi]
+    vi: []
+  home: N20/06-finite-perimeter/07-fper-degiorgi
+  prerequisites: [reduced-boundary, rectifiable-set, approximate-tangent-plane, weak-star-convergence-measures]
+  mathlib: none
+- id: essential-boundary
+  term:
+    en: essential boundary
+    vi: biên cốt yếu
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [measure-density, hausdorff-measure]
+  mathlib: none
+- id: gauss-green-formula
+  term:
+    en: Gauss-Green formula
+    vi: công thức Gauss-Green
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [reduced-boundary, divergence-theorem]
+  mathlib: none
+- id: comass
+  term:
+    en: comass
+    vi: đối khối lượng
+  forms:
+    en: [comass norm]
+    vi: []
+  home: N20/08-currents/02-curr-comass
+  prerequisites: [exterior-power, differential-form, dual-norm-normed]
+  mathlib: none
+- id: geometric-current
+  term:
+    en: current
+    vi: dòng
+  forms:
+    en: [currents]
+    vi: []
+  home: N20/08-currents/03-curr-currents
+  prerequisites: [differential-form, exterior-derivative, test-function-space]
+  mathlib: none
+- id: current-mass
+  term:
+    en: mass of a current
+    vi: khối lượng của dòng
+  forms:
+    en: [masses of currents]
+    vi: []
+  home: N20/08-currents/03-curr-currents
+  prerequisites: [geometric-current, comass, radon-measure]
+  mathlib: none
+- id: normal-current
+  term:
+    en: normal current
+    vi: dòng chuẩn tắc
+  forms:
+    en: [normal currents]
+    vi: []
+  home: N20/08-currents/05-curr-normal
+  prerequisites: [geometric-current, current-mass]
+  mathlib: none
+- id: constancy-theorem
+  term:
+    en: constancy theorem
+    vi: định lý hằng số
+  forms:
+    en: []
+    vi: []
+  home: N20/08-currents/05-curr-normal
+  prerequisites: [normal-current]
+  mathlib: none
+- id: integral-current
+  term:
+    en: integral current
+    vi: dòng nguyên
+  forms:
+    en: [integral currents]
+    vi: []
+  home: N20/08-currents/06-curr-integral
+  prerequisites: [normal-current, rectifiable-set]
+  mathlib: none
+- id: slice-of-current
+  term:
+    en: slice of a current
+    vi: lát cắt của dòng
+  forms:
+    en: [slices of a current, slices of currents]
+    vi: []
+  home: N20/08-currents/07-curr-slicing
+  prerequisites: [normal-current, integral-current, coarea-formula]
+  mathlib: none
+- id: flat-norm
+  term:
+    en: flat norm
+    vi: chuẩn phẳng
+  forms:
+    en: [flat norms]
+    vi: []
+  home: N20/08-currents/08-curr-flat-norm
+  prerequisites: [geometric-current, current-mass, integral-current]
+  mathlib: none

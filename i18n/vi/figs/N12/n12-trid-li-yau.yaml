@@ -1,0 +1,5 @@
+# The labels of figs/N12/n12-trid-li-yau.py in Vietnamese.
+'(a)~the square of side $\pi$': '(a)~hình vuông cạnh $\pi$'
+'(b)~the unit disk': '(b)~hình tròn đơn vị'
+alt:
+  n12-trid-li-yau: "Hai phần, mỗi phần có một đường cong tăng nét liền, là tổng của N trị riêng đầu tiên với N đến 200, và một parabol nét đứt nằm dưới nó, là cận dưới. Bên trái: hình vuông cạnh pi, với cận 2 N^2/pi. Bên phải: hình tròn đơn vị, với cận 2 N^2. Trong cả hai phần, hai đường cong ở gần nhau và đường nét liền ở trên."

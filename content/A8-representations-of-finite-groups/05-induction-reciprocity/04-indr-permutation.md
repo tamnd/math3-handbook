@@ -41,7 +41,7 @@ $$ \langle \pi, \pi \rangle_G = \langle 1, \operatorname{Res}\pi \rangle_H = \fr
 This is the number of orbits of $H$ on $X$, by Burnside's lemma for $H$.
 :::
 
-::: theorem thm:indr-doubly-transitive (Doubly transitive actions)
+::: theorem thm:indr-doubly-transitive (Doubly transitive actions) {lean="none: the proof needs that a permutation character of rank 2 is 1 plus an irreducible character, which rests on the decomposition into irreducible characters and is left to a later pass"}
 Let $G$ act transitively on a finite set $X$ with $|X| \ge 2$, with the permutation character $\pi$. Then $\pi - 1$ is a character, and it is irreducible exactly when the action is doubly transitive.
 :::
 

@@ -1,0 +1,12 @@
+key: panti2018
+type: article
+authors: [Giovanni Panti]
+title: Slow continued fractions, transducers, and the Serret theorem
+journal: Journal of Number Theory
+volume: 185
+year: 2018
+pages: 121-143
+doi: 10.1016/j.jnt.2017.08.034
+arxiv: "1706.00698"
+open: true
+note: Proves theorems of the type of Serret for a large class of algorithms. It traces the theorem to Serret's Cours d'algèbre supérieure.

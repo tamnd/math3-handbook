@@ -1,0 +1,12 @@
+key: liyau1983
+type: article
+authors: [Peter Li, Shing-Tung Yau]
+title: On the Schrödinger equation and the eigenvalue problem
+journal: Communications in Mathematical Physics
+volume: 88
+number: 3
+year: 1983
+pages: 309-318
+doi: 10.1007/BF01213210
+open: false
+note: Proves the lower bound n/(n+2) C_n (N/|U|)^{2/n} for the mean of the first N Dirichlet eigenvalues of a domain, by the Fourier transforms of the eigenfunctions, and an upper bound for the number of bound states of a Schrödinger operator.

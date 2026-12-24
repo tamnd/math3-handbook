@@ -85,7 +85,7 @@ By the theorem $\mathfrak{N}_n$ and $\Omega_n$ are homotopy groups of explicit s
 3. $\Omega_3 = 0$, and $\Omega_4 \cong \mathbb{Z}$ with the generator $[\mathbb{C}P^2]$.
 :::
 
-All three parts are in [@thom1954]. The equation $\Omega_3 = 0$ is older and comes from Rokhlin [@rohlin1951], and [@milnorstasheff1974, Sections 17 and 18] has a proof of part 2. So each closed 3-manifold bounds, with an orientation if it has one. For a connected oriented 3-manifold this 4-manifold can even be a ball with handles of index $2$, by @thm:hndl-lickorish-wallace. The first number where $\mathfrak{N}_n$ is not zero for odd $n$ is $5$. Dold gave a manifold for $x_i$ for each odd $i$ in the list [@dold1956].
+All three parts are in [@thom1954]. The equation $\Omega_3 = 0$ is older and comes from Rokhlin [@rohlin1951], and [@milnorstasheff1974, Sections 17 and 18] has a proof of part 2. So each closed 3-manifold bounds, with an orientation if it has one. For a connected oriented 3-manifold this 4-manifold can even be a ball with handles of index $2$, by @thm:hndl-lickorish-wallace. The first odd $n$ with $\mathfrak{N}_n \neq 0$ is $5$. Dold gave a manifold for $x_i$ for each odd $i$ in the list [@dold1956].
 
 ::: example ex:cobd-dim-four (Dimension 4)
 By part 1 $\mathfrak{N}_4$ has the basis $x_4 = [\mathbb{R}P^4]$ and $x_2^2 = [\mathbb{R}P^2 \times \mathbb{R}P^2]$. So it has four elements. By part 3 each closed oriented 4-manifold is oriented cobordant to a disjoint union of copies of $\mathbb{C}P^2$ or of $-\mathbb{C}P^2$. How many? The next section finds the number: it is the signature.

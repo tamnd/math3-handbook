@@ -6,7 +6,7 @@ title: The second group and extensions
 
 Let $A$ be a $G$-module. An **extension with abelian kernel** $A$ and quotient $G$ is a group $E$ with an exact sequence
 $$ 1 \to A \to E \xrightarrow{\ \pi\ } G \to 1 $$ {#eq:grco-extension}
-such that $xax^{-1} = \pi(x)a$ for all $x \in E$ and $a \in A$. So the action of $G$ on $A$ is given, and $E$ must induce it. As in @def:sdp-split we call $E$ an extension of $A$ by $G$. Two extensions $E$ and $E'$ are *equivalent* when there is an isomorphism $E \to E'$ that is the identity on $A$ and on $G$.
+such that $xax^{-1} = \pi(x)a$ for all $x \in E$ and $a \in A$. So the action of $G$ on $A$ is given, and $E$ must induce it. As in @def:sdp-split we call $E$ an extension of $A$ by $G$. This is the usual order of the words for groups. In @sec:exto-extensions and in Chapter 7 the order is the other one: there the object after the word "by" is the kernel. Two extensions $E$ and $E'$ are *equivalent* when there is an isomorphism $E \to E'$ that is the identity on $A$ and on $G$.
 
 Choose a *section*: an element $u(g) \in E$ with $\pi(u(g)) = g$ for each $g \in G$. Then $u(g)u(h)$ and $u(gh)$ have the same image in $G$. So
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}

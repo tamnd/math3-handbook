@@ -46,7 +46,7 @@ Every open subset of an orientable manifold is orientable, with the restricted c
 
 The open Möbius band $E_1$ of @ex:vbd-mobius-band is the quotient of the plane by $(t, v) \sim (t + 2\pi, -v)$. Let $q \colon \mathbb{R}^2 \to E_1$ be the quotient map, a local diffeomorphism, and let $\tau(t, v) = (t + 2\pi, -v)$. Then $q \circ \tau = q$, and $\det d\tau = -1$.
 
-::: proposition prop:stk-mobius (The Möbius band)
+::: proposition prop:stk-mobius (The Möbius band) {lean="none: this library has orientations of manifolds, but not this result"}
 The open Möbius band $E_1$ is not orientable.
 :::
 
@@ -60,7 +60,7 @@ The same argument works for each quotient by a group of diffeomorphisms that rev
 The antipodal map of $S^2$ reverses the orientation. (a) A small triangle $p_1 p_2 p_3$ near the north pole, run counterclockwise seen from outside, and its image $-p_1, -p_2, -p_3$ near the south pole, which runs clockwise seen from outside. (b) The same two triangles seen from above the north pole and from below the south pole, with their senses of turning.
 :::
 
-::: proposition prop:stk-projective (Orientability of $\mathbb{R}P^n$)
+::: proposition prop:stk-projective (Orientability of $\mathbb{R}P^n$) {lean="none: the statement uses the smooth structure of the projective space, which this library has not defined yet"}
 For $n \ge 1$, $\mathbb{R}P^n$ is orientable if and only if $n$ is odd.
 :::
 

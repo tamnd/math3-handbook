@@ -8,7 +8,7 @@ The map $z \mapsto z^3$ of the circle, in complex notation, covers the circle th
 
 The parity argument rests on one fact about curves: a compact curve has an even number of ends.
 
-::: proposition prop:pou-one-manifolds (Compact 1-manifolds)
+::: proposition prop:pou-one-manifolds (Compact 1-manifolds) {lean="none: the proof is long and is left to a later pass"}
 Each compact connected smooth $1$-manifold with boundary is diffeomorphic to the circle $S^1$ or to the interval $[0, 1]$. So the boundary of each compact smooth $1$-manifold with boundary has an even number of points.
 :::
 
@@ -26,7 +26,7 @@ The second statement follows, since a compact manifold has finitely many compone
 
 From now on $M$ and $N$ are smooth manifolds of the same dimension $n$, with $M$ compact and without boundary, and $F \colon M \to N$ is smooth.
 
-::: lemma lem:pou-stack (Stack of records)
+::: lemma lem:pou-stack (Stack of records) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 Let $y$ be a regular value of $F$. Then $F^{-1}(y)$ is finite, say $\{ p_1, \dots, p_k \}$, and $y$ has an open neighbourhood $V$ such that $F^{-1}(V)$ is a disjoint union of open sets $U_1, \dots, U_k$, each mapped by $F$ diffeomorphically onto $V$. In particular each point of $V$ is a regular value with exactly $k$ preimages.
 :::
 
@@ -36,7 +36,7 @@ At each $p \in F^{-1}(y)$ the differential $dF_p$ is onto, so it is an isomorphi
 
 So the number $\# F^{-1}(y)$ is locally constant on the regular values. It can change at a critical value. For the height $(x, y) \mapsto y$ of the circle $S^1$, the number of preimages is $2$ between the critical values $\pm 1$ and $0$ outside them. So it jumps by $2$ at each critical value. The parity does not change, and the next lemma shows why.
 
-::: lemma lem:pou-homotopy-count (Homotopy invariance of the parity)
+::: lemma lem:pou-homotopy-count (Homotopy invariance of the parity) {lean="none: the proof needs the classification of compact 1-manifolds, which this library has not stated yet"}
 Let $F, G \colon M \to N$ be smoothly homotopic, and let $y$ be a regular value of both. Then $\# F^{-1}(y) \equiv \# G^{-1}(y) \pmod 2$.
 :::
 
@@ -52,7 +52,7 @@ The proof pairs the preimages: each arc of $W$ joins two of them, two at the bot
 
 To compare two regular values of one map we move one to the other by a diffeomorphism.
 
-::: lemma lem:pou-homogeneity (Homogeneity)
+::: lemma lem:pou-homogeneity (Homogeneity) {lean="none: this library has not stated it yet"}
 Let $N$ be a connected smooth manifold and $y, z \in N$. Then there is a diffeomorphism $\phi \colon N \to N$ that is smoothly homotopic to the identity, with $\phi(y) = z$.
 :::
 
@@ -66,7 +66,7 @@ Each $\phi_s$ is injective: if $\phi_s(\mathbf{x}) = \phi_s(\mathbf{x}')$, then 
 
 ## The degree modulo 2
 
-::: theorem thm:pou-mod2-degree (The degree modulo 2 is well defined)
+::: theorem thm:pou-mod2-degree (The degree modulo 2 is well defined) {lean="none: the proof needs Sard's theorem for manifolds, which Mathlib does not have"}
 Let $M$ be a compact smooth $n$-manifold without boundary, $N$ a connected smooth $n$-manifold, and $F \colon M \to N$ smooth. Then the parity of $\# F^{-1}(y)$ is the same for all regular values $y$ of $F$. If $G$ is smoothly homotopic to $F$, then $G$ gives the same parity.
 :::
 
@@ -76,7 +76,7 @@ $$ \# F^{-1}(z) \equiv \# (\phi \circ F)^{-1}(z) = \# F^{-1}(y) \pmod 2 . $$
 For the second statement, take a value $y$ that is regular for both $F$ and $G$; it exists by @thm:pou-sard, since the union of two sets of measure zero has measure zero. Then @lem:pou-homotopy-count applies.
 :::
 
-::: definition def:pou-mod2-degree (Degree modulo 2)
+::: definition def:pou-mod2-degree (Degree modulo 2) {lean="none: this library has no degree modulo 2 yet"}
 In the situation of @thm:pou-mod2-degree, the **degree modulo 2** of $F$ is the number $\deg_2 F \in \{ 0, 1 \}$ with $\deg_2 F \equiv \# F^{-1}(y) \pmod 2$ for every regular value $y$ of $F$.
 :::
 
@@ -151,7 +151,7 @@ func Power(k int) func(float64) float64 {
 
 Let $\bar{B}^n$ be the closed unit ball of $\mathbb{R}^n$, a smooth manifold with boundary $S^{n-1}$ (@ex:smf-closed-ball). A map on $\bar{B}^n$ is smooth when it extends to a smooth map near each point, as in Chapter 1.
 
-::: proposition prop:pou-no-retraction (No retraction of the ball)
+::: proposition prop:pou-no-retraction (No retraction of the ball) {lean="none: the proof needs the theorem that the degree modulo 2 is well defined, which this library has not stated yet"}
 There is no smooth map $r \colon \bar{B}^n \to S^{n-1}$ with $r(\mathbf{x}) = \mathbf{x}$ for all $\mathbf{x} \in S^{n-1}$.
 :::
 
@@ -163,7 +163,7 @@ $$ H(\mathbf{x}, t) = r\big( h(t) \mathbf{x} \big) , \qquad \mathbf{x} \in S^{n-
 with the step $h$ of @eq:pou-step. It is smooth, since $h(t)\mathbf{x}$ lies in the ball and $r$ is smooth there. $H(\mathbf{x}, 0) = r(\mathbf{0})$ is constant, and $H(\mathbf{x}, 1) = r(\mathbf{x}) = \mathbf{x}$. So the identity of $S^{n-1}$ is smoothly homotopic to a constant map. But $\deg_2$ of the identity is $1$ and $\deg_2$ of a constant map is $0$, by @thm:pou-mod2-degree, since $S^{n-1}$ is compact, connected and of dimension $n - 1 \ge 1$.
 :::
 
-::: theorem thm:pou-brouwer (Brouwer's fixed point theorem)
+::: theorem thm:pou-brouwer (Brouwer's fixed point theorem) {lean="none: Mathlib has no Brouwer fixed point theorem"}
 Each continuous map $f \colon \bar{B}^n \to \bar{B}^n$ has a fixed point.
 :::
 
@@ -183,7 +183,7 @@ Now let $f$ be continuous with no fixed point. The function $\lVert f(\mathbf{x}
 
 The same argument with the Whitney approximation theorem (@prop:pou-approximation) gives the continuous form of @prop:pou-no-retraction, and the continuous form of examples 1 and 2.
 
-::: corollary cor:pou-sphere-identity (The identity of a sphere)
+::: corollary cor:pou-sphere-identity (The identity of a sphere) {lean="none: the proof needs the theorem that the degree modulo 2 is well defined, which this library has not stated yet"}
 For $n \ge 1$, the identity map of $S^n$ is not homotopic to a constant map.
 :::
 

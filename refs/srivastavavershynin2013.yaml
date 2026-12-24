@@ -1,0 +1,12 @@
+key: srivastavavershynin2013
+type: article
+authors: [Nikhil Srivastava, Roman Vershynin]
+title: "Covariance estimation for distributions with 2+ε moments"
+journal: "Annals of Probability"
+volume: 41
+number: 5
+year: 2013
+pages: 3081-3111
+doi: 10.1214/12-AOP760
+open: false
+note: "Shows that a sample of the order of the dimension is enough under weak conditions on the moments."

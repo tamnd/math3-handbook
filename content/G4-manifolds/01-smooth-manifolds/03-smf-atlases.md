@@ -19,7 +19,7 @@ Two charts $(U, \varphi)$ and $(V, \psi)$ of a topological manifold are **smooth
 
 Both directions are needed. The map $t \mapsto t^3$ of $\mathbb{R}$ onto $\mathbb{R}$ is smooth and a homeomorphism, but its inverse is not smooth at $0$.
 
-::: proposition prop:smf-stereographic-transition (The stereographic transition map)
+::: proposition prop:smf-stereographic-transition (The stereographic transition map) {lean="none: this library has not stated it yet"}
 The stereographic charts $\varphi_N$ and $\varphi_S$ of $S^2$ overlap in $S^2 \setminus \{ N, S \}$, whose images are $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. The transition map is
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 and it is its own inverse. Its Jacobian determinant is $-1/\lVert \mathbf{u} \rVert^4$. So the two charts are smoothly compatible.
@@ -63,7 +63,7 @@ Compatibility is not transitive in general: the charts $t \mapsto t^3$ and $t \m
 A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contained in a larger smooth atlas. Then each chart that is smoothly compatible with all the charts of $\mathcal{A}$ already lies in $\mathcal{A}$.
 :::
 
-::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas)
+::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas) {lean="none: this library has not stated it yet"}
 Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 
 1. The family $\overline{\mathcal{A}}$ of all charts of $M$ that are smoothly compatible with each chart of $\mathcal{A}$ is a maximal smooth atlas. It is the only maximal smooth atlas that contains $\mathcal{A}$.
@@ -96,7 +96,7 @@ From now on, a manifold means a smooth manifold, and a chart of a manifold means
 
 ## Two structures on the line
 
-::: proposition prop:smf-cube-root (The chart $t^3$)
+::: proposition prop:smf-cube-root (The chart $t^3$) {lean="none: this library has not stated it yet"}
 The maps $\varphi(t) = t$ and $\psi(t) = t^3$ are charts of $\mathbb{R}$ with the domain $\mathbb{R}$. Each one is a smooth atlas by itself, and the two are not smoothly compatible. So they give two different smooth structures on $\mathbb{R}$.
 :::
 
@@ -112,7 +112,7 @@ The transition maps of the charts $\varphi(t) = t$ and $\psi(t) = t^3$ of $\math
 
 The line with two origins has the same lesson in another form.
 
-::: proposition prop:smf-two-origins (The line with two origins has a smooth atlas)
+::: proposition prop:smf-two-origins (The line with two origins has a smooth atlas) {lean="none: this library has not stated it yet"}
 Let $L$ be the line with two origins, with the charts $\varphi_i \colon U_i \to \mathbb{R}$ that take $0_i$ to $0$ and each other point $x$ to $x$. The two charts form a smooth atlas, and $L$ is second countable and not Hausdorff.
 :::
 
@@ -126,7 +126,7 @@ So smooth transition maps do not make a space Hausdorff. This is why the definit
 
 Often we have a set with natural coordinate maps and no topology yet. The next theorem builds the topology and the smooth structure in one step. @sec:smf-projective uses it for the Grassmannians.
 
-::: theorem thm:smf-chart-lemma (The smooth manifold chart lemma)
+::: theorem thm:smf-chart-lemma (The smooth manifold chart lemma) {lean="none: this library has not stated it yet"}
 Let $M$ be a set, and let $\{ U_\alpha \}$ be a family of subsets of $M$ with maps $\varphi_\alpha \colon U_\alpha \to \mathbb{R}^n$. Suppose that:
 
 1. each $\varphi_\alpha$ is one to one, and $\varphi_\alpha(U_\alpha)$ is open in $\mathbb{R}^n$;

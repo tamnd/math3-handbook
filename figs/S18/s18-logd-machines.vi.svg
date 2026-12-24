@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="76.25pt" viewBox="0 0 378.1 76.25">
 <!-- figure s18-logd-machines from figs/S18/s18-logd-machines.py, function fig; fig:logd-machines -->
-<metadata id="m3-figure">{"name": "s18-logd-machines", "source": "figs/S18/s18-logd-machines.py", "function": "fig", "labels": ["fig:logd-machines"], "sha256": "4307a4e2becd9b89dfc0ec7637c8103b0f5b65ebcaaf7a962bac51c8787aeca8", "alt": "Two rows of boxes. Upper row: the number 3 goes into a box labelled 2 to the power, 8 comes out, goes into a box labelled log base 2, and 3 comes out. Lower row: 10 goes into the box log base 2, about 3.32 comes out, goes into the box 2 to the power, and 10 comes out."}</metadata>
+<metadata id="m3-figure">{"name": "s18-logd-machines", "source": "figs/S18/s18-logd-machines.py", "function": "fig", "labels": ["fig:logd-machines"], "sha256": "c1b09cb8d3b0ec1e557d2a90e513dc6d92cf41ce3f18c96e05c5a21df2974a20", "alt": "Two chains of boxes side by side. Left: the number 3 goes into a box labelled 2 to the power, 8 comes out, goes into a box labelled log base 2, and 3 comes out. Right: 10 goes into the box log base 2, about 3.32 comes out, goes into the box 2 to the power, and 10 comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

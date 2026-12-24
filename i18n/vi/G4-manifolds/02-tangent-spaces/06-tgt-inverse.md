@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ngược trên đa tạp
 source: content/G4-manifolds/02-tangent-spaces/06-tgt-inverse.md
-source_hash: "af4404d5"
+source_hash: "fa5e6b6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ N2 đã chứng minh định lý hàm ngược cho các ánh xạ giữa các t�
 
 ## Định lý
 
-::: theorem thm:tgt-inverse-function (Định lý hàm ngược cho đa tạp)
+::: theorem thm:tgt-inverse-function (Định lý hàm ngược cho đa tạp) {lean="none: Mathlib chỉ có định lý hàm ngược cho các ánh xạ giữa các không gian định chuẩn"}
 Cho $F \colon M \to N$ là một ánh xạ trơn giữa hai đa tạp có cùng số chiều $n$, và cho $p \in M$. Nếu $dF_p \colon T_pM \to T_{F(p)}N$ là một đẳng cấu thì có các tập mở $U \ni p$ và $V \ni F(p)$ sao cho $F|_U \colon U \to V$ là một vi phôi.
 :::
 
@@ -24,7 +24,7 @@ Một vi phôi địa phương không nhất thiết là đơn ánh. Ánh xạ $
 
 ## Phủ kép của mặt phẳng xạ ảnh
 
-::: proposition prop:tgt-double-cover (Mặt cầu phủ mặt phẳng xạ ảnh hai lần)
+::: proposition prop:tgt-double-cover (Mặt cầu phủ mặt phẳng xạ ảnh hai lần) {lean="none: phát biểu dùng cấu trúc trơn của mặt phẳng xạ ảnh, mà thư viện này chưa định nghĩa"}
 Ánh xạ thương $\pi \colon S^2 \to \mathbb{R}P^2$ là một vi phôi địa phương. Mỗi điểm $[\mathbf{x}]$ có đúng hai nghịch ảnh $\pm\mathbf{x}/\lVert \mathbf{x} \rVert$. Mỗi miền bản đồ afin $U_i = \{ x^i \ne 0 \}$ có nghịch ảnh $\{ x^i > 0 \} \cup \{ x^i < 0 \}$ gồm hai bán cầu mở, và $\pi$ biến mỗi bán cầu một cách vi phôi lên $U_i$.
 :::
 
@@ -48,7 +48,7 @@ Phủ kép $S^2 \to \mathbb{R}P^2$. (a) Hai đĩa nhỏ trên $S^2$ quanh hai đ
 
 Chương 1 đã dùng hai sự kiện mà nó không chứng minh. Sự kiện thứ nhất là số chiều của một đa tạp trơn được xác định tốt. Sự kiện thứ hai là không có điểm nào của một đa tạp có biên vừa là điểm trong vừa là điểm biên. Cả hai đều suy ra từ đại số tuyến tính của vi phân.
 
-::: theorem thm:tgt-invariance (Tính bất biến của số chiều và của biên)
+::: theorem thm:tgt-invariance (Tính bất biến của số chiều và của biên) {lean="none: thư viện này chưa phát biểu kết quả này"}
 1. Nếu một tập mở khác rỗng của $\mathbb{R}^m$ vi phôi với một tập mở của $\mathbb{R}^n$ thì $m = n$. Vậy một đa tạp trơn khác rỗng có một số chiều duy nhất.
 2. Cho $M$ là một đa tạp trơn có biên. Không có điểm nào của $M$ vừa là điểm trong vừa là điểm biên. Vậy $M$ là hợp rời của $\operatorname{Int} M$ và $\partial M$.
 :::

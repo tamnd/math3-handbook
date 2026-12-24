@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C5-data-analysis/01-data-as-matrices/summary.md
-source_hash: "4d32533a"
+source_hash: "5727a1d1"
 translator: agent
 reviewed_by: ""
 ---

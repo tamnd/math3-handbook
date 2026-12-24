@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng của các phép dựng"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/02-chor-constructions.md
-source_hash: "31d09eb9"
+source_hash: "f1d4211a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Vậy đặc trưng của các biểu diễn của $G$ đóng đối với phép
 
 Bình phương tensor $V \otimes V$ có phép đổi chỗ $\tau(u \otimes v) = v \otimes u$. Theo A2, @prop:wedge-tensor-square, $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$, trong đó $\mathrm{Sym}$ và $\mathrm{Alt}$ là các tensor với $\tau t = t$ và $\tau t = -t$. Ngoài ra $\mathrm{Sym} \cong S^2 V$ và $\mathrm{Alt} \cong \Lambda^2 V$. Phép đổi chỗ giao hoán với mỗi $\rho(g) \otimes \rho(g)$, nên cả hai phần đều là biểu diễn con. Ta gọi chúng là bình phương đối xứng $S^2 V$ và bình phương ngoài $\Lambda^2 V$ của biểu diễn.
 
-::: proposition prop:chor-sym-alt (Bình phương đối xứng và bình phương ngoài)
+::: proposition prop:chor-sym-alt (Bình phương đối xứng và bình phương ngoài) {lean="none: Mathlib chưa có bình phương đối xứng hay bình phương ngoài của một biểu diễn"}
 Cho $\chi$ là đặc trưng của $V$. Khi đó với mọi $g \in G$,
 $$ \chi_{S^2 V}(g) = \frac{\chi(g)^2 + \chi(g^2)}{2}, \qquad \chi_{\Lambda^2 V}(g) = \frac{\chi(g)^2 - \chi(g^2)}{2}. $$
 :::

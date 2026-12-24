@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/P8-high-dimensional-probability/00-front/01-p8-how-to-use.md
-source_hash: "ee441a95"
+source_hash: "e92a9c52"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn một phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác hoặc cần cả một cuốn sách riêng. Các bất đẳng thức đẳng chu trên mặt cầu và trong không gian Gauss là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Một số chương kết thúc bằng một mục có tiêu đề bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp một cuốn sách ngoài bao đóng, chẳng hạn C5, C6, D4, P2 hoặc P4. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác hoặc cần cả một cuốn sách riêng. Các bất đẳng thức đẳng chu trên mặt cầu và trong không gian Gauss là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Các Chương 1, 3, 4, 8, 9 và 11 kết thúc bằng một mục Liên kết. Tiêu đề của mục này nêu tên một cuốn sách ngoài bao đóng, tức là một trong các cuốn C5, C6, D4, P2 và P4, và mục này cho thấy chỗ chương gặp cuốn sách đó. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
 
 ## Cách đọc
 
@@ -113,14 +113,14 @@ Phần III, các Chương 6 và 7, nói về các ma trận ngẫu nhiên. Chư�
 
 Phần IV, các Chương 8 đến 10, nói về các cận trên đúng. Chương 8 so sánh các quá trình Gauss với nhau. Chương 9 đếm các tập con mà một lớp các tập có thể cắt ra từ một mẫu. Chương 10 xấp xỉ mỗi điểm bằng một chuỗi các điểm trong các lưới ngày càng mịn, và chứng minh bất đẳng thức Dudley.
 
-Phần V, các Chương 11 và 12, có các ứng dụng và cột mốc. Chương 11 ước lượng các ma trận hiệp phương sai và khôi phục các vectơ thưa. Chương 12 cải thiện các chuỗi xấp xỉ của Chương 10, và theo Talagrand chứng minh rằng không phương pháp nào có thể làm tốt hơn.
+Phần V, các Chương 11 và 12, có các ứng dụng và cột mốc. Chương 11 ước lượng các ma trận hiệp phương sai và khôi phục các vectơ thưa. Chương 12 cải thiện các chuỗi xấp xỉ của Chương 10, và theo Talagrand chứng minh rằng không phương pháp nào có thể làm tốt hơn quá một nhân tử hằng số.
 
 ## Các lộ trình đọc
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:p8-chapter-graph kiểm tra điều này cho từng mục.
 
 - Cột mốc: các Mục 1.1 đến 1.4 và 1.8, 3.1 đến 3.3, 6.2, 8.1 đến 8.4 và 8.7. Sau đó hãy đọc các Mục 10.1 đến 10.3 và 10.8, và 12.1 đến 12.5.
-- Lộ trình tới C12 Toán học của học máy: Chương 1, và các Mục 2.1 đến 2.4, 3.1 đến 3.4, 5.1 đến 5.6 và 6.1 đến 6.3. Sau đó hãy đọc Chương 9 và các Mục 10.1 đến 10.7.
+- Lộ trình tới C12 Toán học của học máy: Chương 1, và các Mục 2.1 đến 2.4, 3.1 đến 3.4, 5.1 đến 5.6 và 6.1 đến 6.3. Sau đó hãy đọc Mục 8.1, Chương 9 và các Mục 10.1 đến 10.7.
 - Lộ trình tới P9 Ma trận ngẫu nhiên: các Chương 1 đến 3, các Mục 5.1 đến 5.6, các Chương 6 và 7, và các Mục 8.1 đến 8.6.
 - Lộ trình tới P15 Thống kê nhiều chiều: các Chương 1 đến 3, các Mục 5.1 đến 5.6, các Chương 6 đến 8, và Chương 11.
 - Lộ trình tới C26 Đại số tuyến tính số ngẫu nhiên: các Chương 1 và 2, các Mục 3.1 đến 3.7, và các Chương 6 và 7.

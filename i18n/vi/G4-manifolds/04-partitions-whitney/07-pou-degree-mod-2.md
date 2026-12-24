@@ -1,7 +1,7 @@
 ---
 title: Bậc modulo 2 và định lý Brouwer
 source: content/G4-manifolds/04-partitions-whitney/07-pou-degree-mod-2.md
-source_hash: "ab6a0f87"
+source_hash: "3711d9d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Lập luận về tính chẵn lẻ dựa trên một sự kiện về đường cong: một đường cong compact có một số chẵn đầu mút.
 
-::: proposition prop:pou-one-manifolds (Đa tạp compact một chiều)
+::: proposition prop:pou-one-manifolds (Đa tạp compact một chiều) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi đa tạp trơn $1$ chiều compact liên thông có biên đều vi phôi với đường tròn $S^1$ hoặc với đoạn $[0, 1]$. Vậy biên của mỗi đa tạp trơn $1$ chiều compact có biên có một số chẵn điểm.
 :::
 
@@ -30,7 +30,7 @@ Khẳng định thứ hai suy ra từ đây, vì một đa tạp compact có h�
 
 Từ đây trở đi $M$ và $N$ là các đa tạp trơn có cùng số chiều $n$, với $M$ compact và không có biên, và $F \colon M \to N$ là một ánh xạ trơn.
 
-::: lemma lem:pou-stack (Chồng đĩa hát)
+::: lemma lem:pou-stack (Chồng đĩa hát) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $y$ là một giá trị chính quy của $F$. Khi đó $F^{-1}(y)$ hữu hạn, chẳng hạn $\{ p_1, \dots, p_k \}$, và $y$ có một lân cận mở $V$ sao cho $F^{-1}(V)$ là hợp rời của các tập mở $U_1, \dots, U_k$, mỗi tập được $F$ biến một cách vi phôi lên $V$. Nói riêng, mỗi điểm của $V$ là một giá trị chính quy có đúng $k$ nghịch ảnh.
 :::
 
@@ -40,7 +40,7 @@ Tại mỗi $p \in F^{-1}(y)$ vi phân $dF_p$ là toàn ánh, nên nó là một
 
 Vậy số $\# F^{-1}(y)$ là hằng địa phương trên tập các giá trị chính quy. Nó có thể thay đổi tại một giá trị tới hạn. Với hàm độ cao $(x, y) \mapsto y$ của đường tròn $S^1$, số nghịch ảnh bằng $2$ giữa các giá trị tới hạn $\pm 1$ và bằng $0$ bên ngoài chúng. Vậy nó nhảy một lượng $2$ tại mỗi giá trị tới hạn. Tính chẵn lẻ không đổi, và bổ đề tiếp theo cho thấy vì sao.
 
-::: lemma lem:pou-homotopy-count (Tính bất biến đồng luân của tính chẵn lẻ)
+::: lemma lem:pou-homotopy-count (Tính bất biến đồng luân của tính chẵn lẻ) {lean="none: chứng minh cần phân loại các đa tạp compact một chiều, mà thư viện này chưa phát biểu"}
 Cho $F, G \colon M \to N$ đồng luân trơn với nhau, và cho $y$ là một giá trị chính quy của cả hai. Khi đó $\# F^{-1}(y) \equiv \# G^{-1}(y) \pmod 2$.
 :::
 
@@ -56,7 +56,7 @@ Chứng minh ghép các nghịch ảnh thành từng cặp: mỗi cung của $W$
 
 Để so sánh hai giá trị chính quy của cùng một ánh xạ, ta dời giá trị này sang giá trị kia bằng một vi phôi.
 
-::: lemma lem:pou-homogeneity (Tính thuần nhất)
+::: lemma lem:pou-homogeneity (Tính thuần nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $N$ là một đa tạp trơn liên thông và $y, z \in N$. Khi đó có một vi phôi $\phi \colon N \to N$ đồng luân trơn với ánh xạ đồng nhất, với $\phi(y) = z$.
 :::
 
@@ -70,7 +70,7 @@ Mỗi $\phi_s$ là đơn ánh: nếu $\phi_s(\mathbf{x}) = \phi_s(\mathbf{x}')$ 
 
 ## Bậc modulo 2
 
-::: theorem thm:pou-mod2-degree (Bậc modulo 2 được xác định tốt)
+::: theorem thm:pou-mod2-degree (Bậc modulo 2 được xác định tốt) {lean="none: chứng minh cần định lý Sard cho đa tạp, mà Mathlib không có"}
 Cho $M$ là một đa tạp trơn $n$ chiều compact không có biên, $N$ là một đa tạp trơn $n$ chiều liên thông, và $F \colon M \to N$ là một ánh xạ trơn. Khi đó tính chẵn lẻ của $\# F^{-1}(y)$ là như nhau với mọi giá trị chính quy $y$ của $F$. Nếu $G$ đồng luân trơn với $F$ thì $G$ cho cùng tính chẵn lẻ đó.
 :::
 
@@ -80,7 +80,7 @@ $$ \# F^{-1}(z) \equiv \# (\phi \circ F)^{-1}(z) = \# F^{-1}(y) \pmod 2 . $$
 Với khẳng định thứ hai, lấy một giá trị $y$ chính quy với cả $F$ lẫn $G$; giá trị này tồn tại theo @thm:pou-sard, vì hợp của hai tập có độ đo không cũng có độ đo không. Khi đó ta áp dụng được @lem:pou-homotopy-count.
 :::
 
-::: definition def:pou-mod2-degree (Bậc modulo 2)
+::: definition def:pou-mod2-degree (Bậc modulo 2) {lean="none: thư viện này chưa có bậc modulo 2"}
 Trong tình huống của @thm:pou-mod2-degree, **bậc modulo 2** của $F$ là số $\deg_2 F \in \{ 0, 1 \}$ thỏa $\deg_2 F \equiv \# F^{-1}(y) \pmod 2$ với mọi giá trị chính quy $y$ của $F$.
 :::
 
@@ -155,7 +155,7 @@ func Power(k int) func(float64) float64 {
 
 Cho $\bar{B}^n$ là quả cầu đơn vị đóng của $\mathbb{R}^n$, một đa tạp trơn có biên $S^{n-1}$ (@ex:smf-closed-ball). Một ánh xạ trên $\bar{B}^n$ là trơn khi gần mỗi điểm nó mở rộng được thành một ánh xạ trơn, như trong Chương 1.
 
-::: proposition prop:pou-no-retraction (Không có phép co rút từ quả cầu)
+::: proposition prop:pou-no-retraction (Không có phép co rút từ quả cầu) {lean="none: chứng minh cần định lý rằng bậc modulo 2 được xác định tốt, mà thư viện này chưa phát biểu"}
 Không có ánh xạ trơn $r \colon \bar{B}^n \to S^{n-1}$ nào thỏa $r(\mathbf{x}) = \mathbf{x}$ với mọi $\mathbf{x} \in S^{n-1}$.
 :::
 
@@ -167,7 +167,7 @@ $$ H(\mathbf{x}, t) = r\big( h(t) \mathbf{x} \big) , \qquad \mathbf{x} \in S^{n-
 với hàm bậc thang $h$ của @eq:pou-step. Ánh xạ này trơn, vì $h(t)\mathbf{x}$ nằm trong quả cầu và $r$ trơn ở đó. Ta có $H(\mathbf{x}, 0) = r(\mathbf{0})$ là hằng, và $H(\mathbf{x}, 1) = r(\mathbf{x}) = \mathbf{x}$. Vậy ánh xạ đồng nhất của $S^{n-1}$ đồng luân trơn với một ánh xạ hằng. Nhưng $\deg_2$ của ánh xạ đồng nhất bằng $1$ và $\deg_2$ của một ánh xạ hằng bằng $0$, theo @thm:pou-mod2-degree, vì $S^{n-1}$ compact, liên thông và có số chiều $n - 1 \ge 1$.
 :::
 
-::: theorem thm:pou-brouwer (Định lý điểm bất động Brouwer)
+::: theorem thm:pou-brouwer (Định lý điểm bất động Brouwer) {lean="none: Mathlib không có định lý điểm bất động Brouwer"}
 Mỗi ánh xạ liên tục $f \colon \bar{B}^n \to \bar{B}^n$ có một điểm bất động.
 :::
 
@@ -187,7 +187,7 @@ Bây giờ cho $f$ liên tục và không có điểm bất động. Hàm $\lVer
 
 Cùng lập luận đó, kết hợp với định lý xấp xỉ Whitney (@prop:pou-approximation), cho dạng liên tục của @prop:pou-no-retraction, và dạng liên tục của các ví dụ 1 và 2.
 
-::: corollary cor:pou-sphere-identity (Ánh xạ đồng nhất của một mặt cầu)
+::: corollary cor:pou-sphere-identity (Ánh xạ đồng nhất của một mặt cầu) {lean="none: chứng minh cần định lý rằng bậc modulo 2 được xác định tốt, mà thư viện này chưa phát biểu"}
 Với $n \ge 1$, ánh xạ đồng nhất của $S^n$ không đồng luân với một ánh xạ hằng.
 :::
 

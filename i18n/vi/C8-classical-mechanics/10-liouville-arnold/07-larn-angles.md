@@ -1,7 +1,7 @@
 ---
 title: "Các biến tác dụng-góc"
 source: content/C8-classical-mechanics/10-liouville-arnold/07-larn-angles.md
-source_hash: "3cd92ee9"
+source_hash: "e67e38cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ta có các góc trên mỗi xuyến và các tác dụng cắt ngang các xuy�
 
 ## Định lý
 
-::: theorem thm:larn-action-angle (Biến tác dụng-góc)
+::: theorem thm:larn-action-angle (Biến tác dụng-góc) {lean="none: chứng minh cần một họ trơn các xuyến bất biến và các dạng đóng trên đó, mà Mathlib không có"}
 Cho $F_1, \dots, F_n$ là các tích phân đầu giao hoán Poisson của $H$ trên $(N, \omega)$, và cho $\mathcal{T}$ là một thành phần chính quy compact của $M_{f^0}$. Có một tập mở $W \supseteq \mathcal{T}$, một tập mở $D \subseteq \mathbb{R}^n$ và một vi phôi $(\varphi, I) \colon W \to T^n \times D$ sao cho
 $$ \omega = \sum_{j = 1}^nd\varphi_j \wedge dI_j , $$ {#eq:larn-canonical}
 $I$ là một hàm của $F$, và $H$ là một hàm $E(I)$ của $I$. Nếu $\omega = -d\lambda$ trên $N$, ta có thể lấy $I_j$ là các tác dụng @eq:larn-action-integral. Trong các tọa độ này các phương trình Hamilton là

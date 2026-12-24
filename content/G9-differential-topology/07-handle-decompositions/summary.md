@@ -19,15 +19,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $D^\lambda \times D^{n-\lambda}$ | a handle of index $\lambda$ in dimension n | @sec:hndl-handles |
-| $W \cup_\varphi h$ | the manifold W with a handle h along an attaching map | @sec:hndl-handles |
+| $D^\lambda \times D^{n-\lambda}$ | a handle of index $\lambda$ in dimension $n$ | @sec:hndl-handles |
+| $W \cup_\varphi h$ | the manifold $W$ with a handle $h$ along an attaching map $\varphi$ | @sec:hndl-handles |
 | $W_{(\lambda)}$ | the collar with all handles of index at most $\lambda$ | @sec:hndl-order |
 | $N_\lambda$ | the upper boundary after these handles | @sec:hndl-order |
 | $S_\beta$, $B_\alpha$ | an attaching sphere and a belt sphere | @sec:hndl-complex |
 | $D_\lambda$ | the matrix of the boundary map on the handles of index $\lambda$ | @sec:hndl-complex |
-| $Q_W$ | the intersection form of a manifold W with boundary | @sec:hndl-complex |
-| $\sigma(W)$ | the signature of W | @sec:hndl-complex |
-| $V_g$ | the handlebody of genus g | @sec:hndl-order |
-| $M_\varphi$ | the result of a surgery on M | @sec:hndl-low |
-| $W_L$ | the 4-manifold of a framed link L | @sec:hndl-low |
-| $Q_L$ | the linking matrix of a framed link L | @sec:hndl-low |
+| $Q_W$ | the intersection form of a manifold $W$ with boundary | @sec:hndl-complex |
+| $\sigma(W)$ | the signature of $W$ | @sec:hndl-complex |
+| $V_g$ | the handlebody of genus $g$ | @sec:hndl-order |
+| $M_\varphi$ | the result of a surgery on $M$ | @sec:hndl-low |
+| $W_L$ | the 4-manifold of a framed link $L$ | @sec:hndl-low |
+| $Q_L$ | the linking matrix of a framed link $L$ | @sec:hndl-low |

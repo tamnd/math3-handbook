@@ -1,7 +1,7 @@
 ---
 title: "Định lý Darboux"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "e9c3ab44"
+source_hash: "8a8402e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Trên mặt cầu đơn vị, dùng kinh độ $\varphi$ và vĩ độ $\beta$, 
 
 ## Định lý tổng quát
 
-::: theorem thm:cano-darboux (Định lý Darboux)
+::: theorem thm:cano-darboux (Định lý Darboux) {lean="none: Mathlib không có định lý Darboux, và ở đây sách chỉ cho ý tưởng của chứng minh"}
 Cho $\omega$ là một $2$-dạng đóng không suy biến trên một đa tạp $N$ có số chiều $2n$. Khi đó mỗi điểm của $N$ có một lân cận với các tọa độ chính tắc, tức là một bản đồ với $\omega = \sum_i dq^i \wedge dp_i$.
 :::
 

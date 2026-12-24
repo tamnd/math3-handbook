@@ -1,7 +1,7 @@
 ---
 title: "Định lý biểu diễn"
 source: content/C5-data-analysis/11-kernel-methods/04-krn-representer.md
-source_hash: "f2d5c003"
+source_hash: "2a493673"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Trong thực hành, ta khớp các độ lệch $y_i - \bar y$ rồi cộng lạ
 
 Hàm `Ridge` của gói `kernel` làm theo thuật toán này. Nhân tử Cholesky tốn khoảng $n^3 / 3$ phép tính và ma trận chiếm $n^2$ con số. Đây là chi phí chính của các phương pháp hạch chính xác, và @sec:krn-random-features giảm chi phí này.
 
-## Mức tiêu thụ nhiên liệu theo mã lực
+## Mức tiết kiệm nhiên liệu theo mã lực
 
 Chương 2 đã khớp số dặm trên một galông của 392 xe trong Auto MPG có ghi mã lực [@quinlan1993]. Một đường thẳng để lại tổng bình phương phần dư 9385.9, và một spline hồi quy bậc ba với các nút tại 75, 93 và 125 mã lực để lại 7096.9 (@fig:linm-spline-fit). @fig:krn-ridge khớp cùng dữ liệu đó bằng @alg:krn-ridge với hạch Gauss, mức phạt $\lambda = 1$ và ba độ rộng, tính theo đơn vị mã lực. Trung bình là $\bar y = 23.446$.
 

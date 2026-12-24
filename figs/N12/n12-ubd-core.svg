@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.22pt" height="147.63pt" viewBox="0 0 359.22 147.63">
 <!-- figure n12-ubd-core from figs/N12/n12-ubd-core.py, function core; fig:ubd-core -->
-<metadata id="m3-figure">{"name": "n12-ubd-core", "source": "figs/N12/n12-ubd-core.py", "function": "core", "labels": ["fig:ubd-core"], "sha256": "43af9510aee587bb3eed2e5b18bdaa51ca94d2a38bca5776a893f0a481ba9ee0", "alt": "Two panels. Left: on the interval from -5 to 5, the curve 1/(1 + x^2) with peak 1 at 0, and its cut-offs for R = 1 and R = 2, which agree with it on [-R, R] and fall to 0 by 2R. Right: on logarithmic scales, the graph norm distance between the cut-off and the function against R from 1 to 100. It falls along a straight line of slope -3/2, drawn dashed."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ubd-core", "source": "figs/N12/n12-ubd-core.py", "function": "core", "labels": ["fig:ubd-core"], "sha256": "f8d478e9351f8b8a5519493a88c152a6ff0eb45d7f32de68e79509f09fcacc8a", "alt": "Two panels. Left: on the interval from -5 to 5, the curve 1/(1 + x^2) with peak 1 at 0, and its cut-offs for R = 1 and R = 2, which agree with it on [-R, R] and fall to 0 by 2R. Right: on logarithmic scales, the graph norm distance between the cut-off and the function against R from 1 to 100. At R = 1 it lies well above a dashed straight line of slope -3/2, and from about R = 5 on it falls along this line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

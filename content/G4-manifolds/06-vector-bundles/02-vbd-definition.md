@@ -247,7 +247,7 @@ Let $\pi \colon E \to M$ and $\pi' \colon E' \to M'$ be vector bundles. A **bund
 
 In local trivializations over $U$, a bundle homomorphism over $M$ has the form $(p, v) \mapsto (p, A(p) v)$ for a smooth map $A$ from $U$ to the $k' \times k$ matrices.
 
-::: lemma lem:vbd-fibrewise-iso (Isomorphisms on the fibres)
+::: lemma lem:vbd-fibrewise-iso (Isomorphisms on the fibres) {lean="none: this library has not stated it yet"}
 A bundle homomorphism $F \colon E \to E'$ over $M$ that is a linear isomorphism on each fibre is a bundle isomorphism.
 :::
 
@@ -257,7 +257,7 @@ $F$ is a bijection, and its inverse is linear on each fibre. Near each point cho
 
 Two cocycles on one cover give isomorphic bundles when $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ for smooth maps $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: the maps $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ fit together into an isomorphism. A bundle $E$ with trivializations $\Phi_\alpha$ is isomorphic to the bundle that @thm:vbd-cocycle builds from its transition functions, by $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. So that bundle is unique up to isomorphism.
 
-::: proposition prop:vbd-mobius (The Möbius bundle)
+::: proposition prop:vbd-mobius (The Möbius bundle) {lean="none: this library has not stated it yet"}
 Cover $S^1$ by $U_1 = S^1 \setminus \{ (1, 0) \}$ and $U_2 = S^1 \setminus \{ (-1, 0) \}$. Their overlap is the union of the open upper half $A$ and the open lower half $B$ of the circle. Let
 $$ g_{12} = 1 \ \text{on } A , \qquad g_{12} = -1 \ \text{on } B , $$ {#eq:vbd-mobius-cocycle}
 with $g_{21} = g_{12}^{-1} = g_{12}$ and $g_{11} = g_{22} = 1$. This is a cocycle, and its bundle is the Möbius band $E_1$: the maps @eq:vbd-mobius-chart for $t_0 = 0$ and $t_0 = -\pi$ are local trivializations with this transition function. The constant cocycle $1$ gives the cylinder $E_0$. The two bundles are not isomorphic.

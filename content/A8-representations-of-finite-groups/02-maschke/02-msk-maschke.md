@@ -92,7 +92,7 @@ The regular representation is $k[G]$ as a module over itself, and it has finite 
 
 The condition on the characteristic cannot be dropped, for any group.
 
-::: proposition prop:msk-converse (The converse of Maschke's theorem)
+::: proposition prop:msk-converse (The converse of Maschke's theorem) {lean="none: the proof needs a submodule of the regular module with no complement in characteristic p, which is long and left to a later pass"}
 If $\operatorname{char} k$ divides $|G|$, then $k[G]$ is not semisimple. The element $N = \sum_{g \in G} g$ spans a subrepresentation $kN$ of the regular representation with no invariant complement, and $N^2 = 0$.
 :::
 

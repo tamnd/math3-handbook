@@ -1,7 +1,7 @@
 ---
 title: "Công thức Mackey"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/02-mck-formula.md
-source_hash: "64f4dd17"
+source_hash: "42885d98"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ một nhóm con của $K$. Liên hợp ${}^s\psi$ được xác định trên $s
 Các nhóm con trong công thức Mackey. Nhóm $K_s = K \cap sHs^{-1}$ nằm trong $K$ và trong liên hợp $sHs^{-1}$ của $H$. Đường đi của công thức đi từ $H$ tới $sHs^{-1}$ bằng phép liên hợp bởi $s$, rồi xuống $K_s$ bằng phép thu hẹp, và lên $K$ bằng phép cảm sinh.
 :::
 
-::: theorem thm:mck-formula (Công thức Mackey)
+::: theorem thm:mck-formula (Công thức Mackey) {lean="none: chứng minh cần việc phân tích một biểu diễn cảm sinh rồi hạn chế theo các lớp kép, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $W$ là một biểu diễn của $H$ với đặc trưng $\psi$. Khi đó
 $$ \operatorname{Res}^G_K\operatorname{Ind}_H^G W \cong \bigoplus_{s \in S}\operatorname{Ind}_{K_s}^K\operatorname{Res}^{sHs^{-1}}_{K_s}{}^sW. $$
 Với mỗi hàm lớp $\psi$ trên $H$,
@@ -67,7 +67,7 @@ Chứng minh thứ nhất không cần môđun. Chứng minh thứ hai cho thấ
 
 Luật thuận nghịch biến công thức này thành một công thức cho các tích trong.
 
-::: corollary cor:mck-intertwining (Số đan xen)
+::: corollary cor:mck-intertwining (Số đan xen) {lean="none: chứng minh cần việc phân tích một biểu diễn cảm sinh rồi hạn chế theo các lớp kép, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $\psi$ là một hàm lớp trên $H$ và $\varphi$ là một hàm lớp trên $K$. Khi đó
 $$ \langle \operatorname{Ind}_H^G\psi, \operatorname{Ind}_K^G\varphi \rangle_G = \sum_{s \in S}\langle \operatorname{Res}_{K_s}{}^s\psi, \operatorname{Res}_{K_s}\varphi \rangle_{K_s}. $$
 :::

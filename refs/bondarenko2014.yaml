@@ -1,0 +1,12 @@
+key: bondarenko2014
+type: article
+authors: [Andriy Bondarenko]
+title: "On Borsuk's conjecture for two-distance sets"
+journal: Discrete & Computational Geometry
+volume: 51
+number: 3
+year: 2014
+pages: 509-515
+doi: 10.1007/s00454-014-9579-4
+open: false
+note: A two-distance set of 416 points in dimension 65 that needs at least 84 parts of smaller diameter.

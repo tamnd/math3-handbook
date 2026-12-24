@@ -1,0 +1,12 @@
+key: douglasrachford1956
+type: article
+authors: [Jim Douglas, Henry H. Rachford]
+title: "On the numerical solution of heat conduction problems in two and three space variables"
+journal: "Transactions of the American Mathematical Society"
+volume: 82
+number: 2
+year: 1956
+pages: 421-439
+doi: 10.1090/S0002-9947-1956-0084194-4
+open: false
+note: "Splits a time step of the heat equation into steps for one space variable at a time."

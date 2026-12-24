@@ -51,5 +51,5 @@ Why not compute the best order? M. Yannakakis proved in 1981 that this problem i
 ::: check chk:spm-min-degree
 1. Which vertex does minimum degree take first in the $3 \times 3$ grid, and which fill edge does it make?
 2. Show that the Markowitz product $(r_i - 1)(c_j - 1)$ bounds the number of fill entries of one step of LU.
-3. Minimum degree takes vertex 2 first in @fig:spm-graph. Which fill edge would it make if it took vertex 1 first?
+3. Minimum degree takes vertex 2 first in @fig:spm-graph. Which fill edges would it make if it took vertex 1 first?
 :::

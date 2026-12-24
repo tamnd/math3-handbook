@@ -1,7 +1,7 @@
 ---
 title: Phép tam giác phân
 source: content/G4-manifolds/04-partitions-whitney/08-pou-link-g3.md
-source_hash: "a450925e"
+source_hash: "2f62df41"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Một mặt có thể được cắt thành các tam giác, và một đa tạp 
 
 Một đơn hình $k$ chiều trong $\mathbb{R}^N$ là bao lồi của $k + 1$ điểm ở vị trí tổng quát: một đoạn thẳng, một tam giác, một tứ diện, và cứ thế. Một phức đơn hình $K$ là một họ các đơn hình trong $\mathbb{R}^N$ chứa mọi mặt của các thành viên của nó, và trong đó hai thành viên bất kỳ hoặc gặp nhau theo một mặt chung, hoặc hoàn toàn không gặp nhau. Ngoài ra, mỗi điểm có một lân cận chỉ gặp hữu hạn thành viên. Hợp $\lvert K \rvert$ của nó là một tập con đóng của $\mathbb{R}^N$.
 
-::: definition def:pou-triangulation (Phép tam giác phân đa tạp)
+::: definition def:pou-triangulation (Phép tam giác phân đa tạp) {lean="none: thư viện này chưa có các phép tam giác phân của đa tạp"}
 Cho $M$ là một đa tạp trơn $n$ chiều. Một **phép tam giác phân đa tạp** cho $M$ là một phức đơn hình $K$ cùng với một đồng phôi $t \colon \lvert K \rvert \to M$. Phép tam giác phân này là trơn khi thu hẹp của $t$ lên mỗi đơn hình đóng $\sigma$ của $K$ mở rộng được thành một ánh xạ trơn trên một lân cận của $\sigma$ trong mặt phẳng chứa nó. Ánh xạ này phải có vi phân là đơn ánh tại mỗi điểm của $\sigma$.
 :::
 
 Mặt xuyến tròn xoay có một phép tam giác phân trơn với $9$ đỉnh: chia hình vuông $[0, 2\pi]^2$ của các góc thành một lưới $3 \times 3$ hình vuông và cắt mỗi hình vuông theo một đường chéo. Sau đó đưa $18$ tam giác lên mặt xuyến. Lưới cần $3$ hình vuông theo mỗi hướng. Với $2$ hình vuông, hai tam giác khác nhau sẽ có cùng ba đỉnh, điều mà một phức đơn hình không cho phép.
 
-::: theorem thm:pou-triangulation (Đa tạp trơn có phép tam giác phân)
+::: theorem thm:pou-triangulation (Đa tạp trơn có phép tam giác phân) {lean="none: Mathlib không có các phép tam giác phân của đa tạp"}
 Mọi đa tạp trơn đều có một phép tam giác phân trơn. Hai phép tam giác phân trơn của cùng một đa tạp có các phép chia nhỏ đẳng cấu với nhau như các phức đơn hình.
 :::
 

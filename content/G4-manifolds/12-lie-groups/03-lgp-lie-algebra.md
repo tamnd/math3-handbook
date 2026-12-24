@@ -49,7 +49,7 @@ The space $T_eG$ with this bracket is the **Lie algebra of a Lie group** $G$, wr
 
 For matrix groups the bracket has a formula.
 
-::: proposition prop:lgp-commutator (The bracket of a matrix group is the commutator)
+::: proposition prop:lgp-commutator (The bracket of a matrix group is the commutator) {lean="none: this library has not stated it yet"}
 The Lie algebra of $\mathrm{GL}_n(\mathbb{R})$ is $\mathfrak{gl}(n, \mathbb{R}) = M(n, \mathbb{R})$ with the bracket $[A, B] = AB - BA$. Let $H$ be a matrix Lie group. Then $\mathfrak{h} = T_I H$ is closed under the commutator, and the bracket of $\mathfrak{h}$ is the commutator.
 :::
 

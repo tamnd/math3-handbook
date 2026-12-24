@@ -1,0 +1,7 @@
+# The labels of figs/P8/p8-chn-gap.py in Vietnamese.
+'(a)~three points': '(a)~ba điểm'
+'(b)~the first $n$ points': '(b)~$n$ điểm đầu tiên'
+'entropy integral': 'tích phân entropy'
+'mean of the supremum': 'kỳ vọng của cận trên đúng'
+alt:
+  p8-chn-gap: "(a) Ba trục trong không gian, mỗi trục có một chấm. Các chấm có khoảng cách 1, 0.77 và 0.69 đến gốc tọa độ. (b) Các chấm ở trên tăng từ 1.5 đến 2.4, còn các chấm ở dưới tăng từ 1.0 đến 1.5 rồi gần như nằm ngang."

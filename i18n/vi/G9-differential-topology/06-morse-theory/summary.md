@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G9-differential-topology/06-morse-theory/summary.md
-source_hash: "3ea4b016"
+source_hash: "ce5646bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Hess}_p f$ | dạng Hesse của f tại một điểm tới hạn p | @sec:mrse-lemma |
-| $X_a$ | tập các điểm của X mà tại đó f không vượt quá a | @sec:mrse-regular |
-| $D_-(p)$, $D_+(p)$ | đĩa đi xuống và đĩa đi lên của một điểm tới hạn p | @sec:mrse-regular |
+| $\operatorname{Hess}_p f$ | dạng Hesse của $f$ tại một điểm tới hạn $p$ | @sec:mrse-lemma |
+| $X_a$ | tập các điểm của $X$ mà tại đó $f$ không vượt quá $a$ | @sec:mrse-regular |
+| $D_-(p)$, $D_+(p)$ | đĩa đi xuống và đĩa đi lên của một điểm tới hạn $p$ | @sec:mrse-regular |
 | $S_-(p)$, $S_+(p)$ | các mặt cầu biên của hai đĩa này | @sec:mrse-regular |
 | $c_\lambda$ | số điểm tới hạn chỉ số $\lambda$ | @sec:mrse-cells |
-| $L_p$ | bình phương khoảng cách đến một điểm p | @sec:mrse-affine |
+| $L_p$ | bình phương khoảng cách đến một điểm $p$ | @sec:mrse-affine |
 | $[\sigma : \tau]$ | hệ số của ô $\tau$ trong biên của $\sigma$ | @sec:mrse-computing |
 | $n(\sigma, \tau)$ | tổng các trọng số của các lộ trình từ $\sigma$ đến $\tau$ | @sec:mrse-computing |

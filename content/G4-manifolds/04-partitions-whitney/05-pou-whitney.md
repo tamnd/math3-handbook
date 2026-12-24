@@ -39,7 +39,7 @@ where $\Delta$ is the diagonal. Its domain is a manifold of dimension $2n + 1$, 
 $$ \tau \colon TM \to \mathbb{R}^N , \qquad \tau(\mathbf{x}, v) = d\iota_{\mathbf{x}}(v) , $$
 where $\iota$ is the inclusion. Its domain is the tangent bundle, of dimension $2n$ (@thm:tgt-tangent-bundle), and it is smooth in the natural charts. A vector $\mathbf{a}$ is parallel to a secant exactly when $\mathbf{a}$ is a value of $\sigma$, and $\mathbf{a}$ lies in a tangent space exactly when $\mathbf{a}$ is a value of $\tau$.
 
-::: theorem thm:pou-whitney (Whitney embedding theorem, compact form)
+::: theorem thm:pou-whitney (Whitney embedding theorem, compact form) {lean="none: Mathlib has an embedding of each compact manifold in some Euclidean space, but not in dimension 2n plus 1"}
 Let $M$ be a compact smooth $n$-manifold. Then there is a smooth embedding of $M$ in $\mathbb{R}^{2n+1}$ and an immersion of $M$ in $\mathbb{R}^{2n}$.
 :::
 
@@ -69,7 +69,7 @@ The second lowers the dimension. Whitney proved in 1944 that every smooth $n$-ma
 
 ## The projective plane in four dimensions
 
-::: proposition prop:pou-rp2-r4 (An embedding of the projective plane)
+::: proposition prop:pou-rp2-r4 (An embedding of the projective plane) {lean="none: the statement uses the smooth structure of the projective plane, which this library has not defined yet"}
 The map $G \colon S^2 \to \mathbb{R}^4$, $G(x, y, z) = (x^2 - y^2, \ xy, \ xz, \ yz)$, satisfies $G(-\mathbf{p}) = G(\mathbf{p})$. The map $F \colon \mathbb{R}P^2 \to \mathbb{R}^4$ with $F([\mathbf{p}]) = G(\mathbf{p})$ is a smooth embedding.
 :::
 

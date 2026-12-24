@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/01-modules-over-rings/exercises.md
-source_hash: "9f0a0d15"
+source_hash: "20ea6c6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Cho $C_3 = \langle g \rangle$ tác động lên $\mathbb{R}^2$ bằng phép quay
 :::
 
 ::: exercise exr:lmod-compute-pairs {level=2 compute=true}
-Một cấu trúc $k[x, y]$-môđun trên $k^2$ là một cặp $(A, B)$ gồm hai ma trận $2 \times 2$ với $AB = BA$, và hai cặp cho các môđun đẳng cấu khi $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ với một ma trận khả nghịch $P$ nào đó. Trên $\mathbb{F}_2$, hãy viết một chương trình liệt kê các cặp giao hoán và xếp chúng vào các lớp. Có bao nhiêu cặp và bao nhiêu lớp? Hãy kiểm tra số cặp bằng tay từ số chiều của các tâm hóa tử.
+Một cấu trúc $k[x, y]$-môđun trên $k^2$ là một cặp $(A_1, A_2)$ gồm hai ma trận $2 \times 2$ với $A_1A_2 = A_2A_1$, và hai cặp $(A_1, A_2)$ và $(B_1, B_2)$ cho các môđun đẳng cấu đúng khi $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ với một ma trận khả nghịch $P$ nào đó. Trên $\mathbb{F}_2$, hãy viết một chương trình liệt kê các cặp giao hoán và xếp chúng vào các lớp. Có bao nhiêu cặp và bao nhiêu lớp? Hãy kiểm tra số cặp bằng tay từ số chiều của các tâm hóa tử.
 :::
 
 ::: exercise exr:lmod-lean-units {level=2 lean=true}

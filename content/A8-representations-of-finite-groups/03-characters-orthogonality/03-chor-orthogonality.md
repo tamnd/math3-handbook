@@ -55,7 +55,7 @@ For a representation $U$ with the matrices $\tau(g)$, let $p = \frac{1}{|G|}\sum
 
 By Maschke's theorem (Chapter 2), each representation $V$ is a direct sum of irreducible representations. Let $W_1, \dots, W_k$ be irreducible and pairwise not equivalent, with the characters $\chi_1, \dots, \chi_k$, and suppose that $V \cong W_1^{a_1} \oplus \dots \oplus W_k^{a_k}$. Then $\chi_V = a_1\chi_1 + \dots + a_k\chi_k$ by @prop:chor-constructions.
 
-::: corollary cor:chor-multiplicity (Multiplicities from characters)
+::: corollary cor:chor-multiplicity (Multiplicities from characters) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 In this decomposition, $a_i = \langle \chi_V, \chi_i \rangle$. So the number of summands equivalent to an irreducible $W$ is $\langle \chi_V, \chi_W \rangle$, in every decomposition of $V$.
 :::
 
@@ -65,7 +65,7 @@ By @thm:chor-orthogonality, $\langle \chi_V, \chi_i \rangle = \sum_j a_j\langle 
 
 This number is the multiplicity of $W$ in $V$, as in A6, @prop:ssm-isotypic. Here it comes from one sum over $G$.
 
-::: corollary cor:chor-determines (The character determines the representation)
+::: corollary cor:chor-determines (The character determines the representation) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 Two representations of $G$ with the same character are equivalent.
 :::
 
