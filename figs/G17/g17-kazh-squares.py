@@ -31,7 +31,9 @@ def squares(c):
     for s in (1, -1):
         c.path([(s * Z * k / 60, f(Z * k / 60)) for k in range(61)], closed=True, color=None, fill=tint("accent", 0.7))
     c.axes(-END, END, -0.4, 2, xlabel=r"\theta", ylabel="", xticks=[-END, -Z, Z, END], yticks=[1, 2], over=0.25,
-           xticklabels=[r"$-\frac{\pi}{2}$", r"$-\frac{\pi}{3}$", r"$\frac{\pi}{3}$", r"$\frac{\pi}{2}$"],
+           xticklabels=[r"$-\frac{\pi}{2}$", "", "", r"$\frac{\pi}{2}$"],
            yticklabels=["$1$", "$2$"], zero="")
     c.path([(END * k / 100, f(END * k / 100)) for k in range(-100, 101)], color="accent", width=1.3)
+    c.label((-Z, 0), r"-\frac{\pi}{3}", pos="above right", size="footnotesize", gap=4)
+    c.label((Z, 0), r"\frac{\pi}{3}", pos="above left", size="footnotesize", gap=4)
     c.label((1.4, f(1.4)), r"\Delta^2 - \Delta", pos="left", color="accent", gap=5)

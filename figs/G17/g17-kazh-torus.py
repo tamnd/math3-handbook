@@ -77,11 +77,12 @@ def torus(a, b, d):
         for s in (1, -1):
             a.label((s * x, s * y), name, pos="center", gap=0)
     for c, pts, f, g, names in ((b, PLUS, u, l, ("uE_+", "lE_+")), (d, MINUS, ui, li, ("u^{-1}E_-", "l^{-1}E_-"))):
-        for h, k, name in ((f, 0.6, names[0]), (g, 0.9, names[1])):
-            image = [h(p) for p in pts]
-            both(c, image, k)
-            c.label(middle(image), name, pos="center", gap=0, size="footnotesize")
+        for h, k in ((f, 0.6), (g, 0.9)):
+            both(c, [h(p) for p in pts], k)
+        s = 1 if c is b else -1
+        c.label((0.38 * s, 0), names[0], pos="below", gap=4, size="footnotesize")
+        c.label((0.13 * s, 0.38), names[1], pos="left" if c is b else "right", gap=4, size="footnotesize")
         c.path([(-0.25, -0.25), (0.25, -0.25), (0.25, 0.25), (-0.25, 0.25)], closed=True, color="ink", width=0.6)
-        c.label((0.25 if c is b else -0.25, -0.25), "Q", pos="below", size="footnotesize")
+        c.label((0.25 * s, -0.25), "Q", pos="below", size="footnotesize")
         c.point((0, 0), r=1.6)
     a.point((0, 0), r=1.6)
