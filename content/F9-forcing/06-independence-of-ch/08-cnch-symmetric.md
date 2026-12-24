@@ -133,7 +133,7 @@ Let $H$ be generic with $r \in H$. In the symmetric model of $H$ the value of $\
 If the axiom of choice were true in $N$, there would be a well-order of $A$ in $N$, and an infinite well-ordered set has a one-to-one map from $\omega$ into it. A well-order of all reals of $N$ would give one of $A$, since $A \subseteq \mathcal{P}(\omega)$.
 :::
 
-A set $X$ is a **Dedekind-finite set** if there is no one-to-one function from $\omega$ into $X$. Each finite set is Dedekind-finite. In ZFC the converse is true. In ZF it can fail, and $A$ is an example. Already a choice function for each *countable* family of sets would give a list of different elements of $A$. So countable choice is false in $N$ too.
+A set $X$ is a **Dedekind-finite set** if there is no one-to-one function from $\omega$ into $X$. Each finite set is Dedekind-finite. In ZFC the converse is true. In ZF it can fail, and $A$ is an example. Suppose that each *countable* family of nonempty sets had a choice function in $N$. We could choose for each $n$ a one-to-one function from $n$ into $A$, and write these finite lists one after the other. Without the repetitions this would be a one-to-one function from $\omega$ into $A$. So even countable choice is false in $N$.
 
 ::: corollary cor:cnch-ac (Choice is independent of ZF)
 If ZF is consistent, then ZF proves neither the axiom of choice nor its negation.
@@ -151,5 +151,5 @@ In $M[G]$ the set $A$ is countable: the list $n \mapsto a_n$ is there. In $N$ it
 1. Let $\pi$ exchange $0$ and $1$, and let $q = \{((0, 0), 1), ((1, 0), 0), ((2, 5), 1)\}$. Find $\pi(q)$. Are $q$ and $\pi(q)$ compatible? Why is this no problem for the proof of @thm:cnch-no-choice?
 2. Give the smallest supports of the names $\operatorname{up}(\dot{a}_2, \dot{a}_7)$ and $\{(\dot{a}_n, \mathbb{1}) : n \ge 3\}$.
 3. Is the set $\{a_n : n \text{ is even}\}$ equal to $\tau_G$ for the name $\tau = \{(\dot{a}_n, \mathbb{1}) : n \text{ is even}\}$? Has this name a support?
-4. Which sentence in the proof of @thm:cnch-symmetric-zf would fail if we allowed only $E = \emptyset$ as a support?
+4. Suppose that we allow only the support $E = \emptyset$ in @def:cnch-symmetric. Is the name $\dot{A}$ still hereditarily symmetric?
 :::

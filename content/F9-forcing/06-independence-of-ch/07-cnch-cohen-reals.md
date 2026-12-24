@@ -88,7 +88,7 @@ Let $x \in 2^\omega \cap M$. The set of the conditions $p$ for which there is an
 Let $c$ start with $1, 0, 1, 1, 0, 0$. Then $c \restriction I_2$ has the values $1, 0, 0$ at the places $3, 4, 5$. The set $E_2$ consists of the $x$ with $x(3) = 1$ and $x(4) = x(5) = 0$. The places $0, 1, 2$ are free, so $E_2$ is a union of $8$ sets $N_s$ with $|s| = 6$. The measure is $8 / 64 = 1 / 8$. The proposition says: each old real agrees with $c$ on infinitely many of the blocks.
 :::
 
-If CH is true in $M$, the old reals are a set of size $\aleph_1$ in $M[G]$. So in Cohen's model with $\aleph_2$ rows, some set of $\aleph_1$ reals has measure zero. Must every set of $\aleph_1$ reals have this property, when CH fails? Chapter 9 comes back to such questions.
+If CH is true in $M$, then the old reals are $\aleph_1$ points, and with $\aleph_2$ rows they are a small part of the reals of $M[G]$. Must *every* set of $\aleph_1$ reals have measure zero when CH fails? Chapter 9 comes back to such questions.
 
 ## Growth
 
@@ -114,12 +114,12 @@ Let $m \in \omega$, and let $D$ be the set of the $q \le p$ that force $\dot{h}(
 The proof of part 2 uses that Cohen forcing is countable. The function $f$ looks at the first $n$ conditions when it chooses $f(n)$. So each condition has almost all places at which it can keep $\dot{h}$ under $f$.
 
 ::: pitfall
-"$c$ is a Cohen real" is a relation between $c$ and a model. Each $c \in 2^\omega$ is an element of some countable transitive model, if one exists that is large enough, and it is not a Cohen real over that model. In $\mathbf{V}$ there is no real that avoids *all* nowhere dense closed sets, since $\{x\}$ is one of them.
+"$c$ is a Cohen real" is a relation between $c$ and a model. The same $c$ is not a Cohen real over $M[c]$, since it is an element of $M[c]$. In $\mathbf{V}$ there is no real that avoids *all* nowhere dense closed sets, since $\{x\}$ is one of them.
 :::
 
 ::: check chk:cnch-cohen-reals
 1. Which of these sets of sequences are thin trees: the sequences with at most three ones; the sequences that start with $0$, and the empty one; the sequences in which each $1$ is followed by a $0$, except at the end?
 2. Let $c$ be a Cohen real over $M$. Is $c'$ with $c'(n) = c(2n)$ a Cohen real over $M$? And $c''$ with $c''(2n) = c(n)$ and $c''(2n + 1) = 0$?
 3. In the proof of @prop:cnch-ground-null, what is the measure of the set $E_5$, and how many sets $N_s$ does the proof use for it?
-4. Let $h \in M[c]$ be a function $\omega \to \omega$. Use part 2 to show that some $f \in M$ satisfies $f(n) > h(n)$ for infinitely many $n$.
+4. Let $h_1, h_2 \in M[c]$ be functions $\omega \to \omega$. Show that there is one $f \in M$ such that for infinitely many $n$ both $f(n) > h_1(n)$ and $f(n) > h_2(n)$.
 :::
