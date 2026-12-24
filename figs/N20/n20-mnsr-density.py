@@ -46,7 +46,7 @@ def draw(a, b, c):
     left, mid, right = ([(x, f(x)) for x in np.linspace(p, q, 60)] for p, q in ((-W, X0), (X0, X1), (X1, W)))
     base = [(W, -0.95), (-W, -0.95)]
     for p in (a, b):
-        p.view(-W, W, -0.95, 0.85)
+        p.view(-W, W, -0.95, 0.98)
     a.region(left + mid + right + base, color="accent", k=0.82)
     b.region(left + ARC + right + base, color="accent", k=0.82)
     for p in (a, b):
