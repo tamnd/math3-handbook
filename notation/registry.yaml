@@ -7223,8 +7223,6 @@ symbols:
     local:
       - scope: N16
         meaning: 'the sigma-algebra of the invariant sets of a system'
-      - scope: G17/10-mapping-class-groups
-        meaning: 'the Torelli group of the closed surface S_g, as \mathcal{I}(S_g)'
   # P2 Statistics, Chapter 11
   - latex: '\overline{Y}_{i\cdot}'
     meaning: the mean of the responses in group i
@@ -7694,8 +7692,6 @@ symbols:
         meaning: the σ-algebra of the coordinates on C[0, \infty)
       - scope: N13/03-hilbert-transform
         meaning: the Carleson operator, the maximal partial sum of a Fourier series
-      - scope: G17/10-mapping-class-groups
-        meaning: 'the curve graph of the closed surface S_g, as \mathcal{C}(S_g)'
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -8076,6 +8072,8 @@ symbols:
         meaning: the critical cone C(x, lambda) of a KKT point x with the multipliers lambda
       - scope: A8
         meaning: the space of the class functions on a finite group G, as C(G)
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the curve graph of the closed surface S_g, as \mathcal{C}(S_g)'
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
@@ -9549,8 +9547,6 @@ symbols:
         meaning: 'the sum of f over the first N points of the orbit of a point, as S_N f'
       - scope: G9/07-handle-decompositions
         meaning: 'the attaching sphere S_\beta of the handle \beta'
-      - scope: G17/10-mapping-class-groups
-        meaning: 'the closed oriented surface of genus g, as S_g, and with n marked points, as S_{g,n}'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -12660,6 +12656,9 @@ symbols:
     meaning: the subharmonic functions on a bounded open set that are continuous on the closure and at most g on the boundary
     concept: perron-method
     volume: N9
+    local:
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the closed oriented surface of genus g, as S_g, and with n marked points, as S_{g,n}'
   - latex: 'u_g'
     meaning: the Perron solution for the boundary function g, the supremum of the family S_g
     concept: perron-method
@@ -15188,6 +15187,10 @@ symbols:
   - latex: '\operatorname{PMod}(.)'
     meaning: 'the group of the mapping classes of S that fix each marked point, as \operatorname{PMod}(S)'
     concept: mapping-class-group
+    volume: G17
+  - latex: '\mathcal{I}(.)'
+    meaning: 'the Torelli group of the closed surface of genus g, as \mathcal{I}(S_g)'
+    concept: torelli-group
     volume: G17
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
