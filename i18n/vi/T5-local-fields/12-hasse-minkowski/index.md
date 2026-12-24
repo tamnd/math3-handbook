@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hasse-Minkowski"
 source: content/T5-local-fields/12-hasse-minkowski/index.md
-source_hash: "ff7ee01a"
+source_hash: "8f27dcca"
 translator: agent
 reviewed_by: ""
 ---

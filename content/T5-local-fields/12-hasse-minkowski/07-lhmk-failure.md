@@ -2,7 +2,7 @@
 title: Where the principle fails
 ---
 
-For quadratic forms zeros at all places give a rational zero. Is this true for other equations? One more step in the degree is too much. The first example was found by Lind in 1940 and by Reichardt in 1942.
+For quadratic forms zeros at all places give a rational zero. Is this true for other equations? For a higher degree it can fail. The first example was found by Lind in 1940 and by Reichardt in 1942.
 
 ::: theorem thm:lhmk-lind-reichardt (Lind and Reichardt) {lean="none: the proof is long and is left to a later pass"}
 The equation

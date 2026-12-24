@@ -52,7 +52,7 @@ The plan of the proof follows. @exr:ncvx-pl-linear-proof asks for the details an
 
 1. By @eq:cvxf-sufficient-decrease, $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^2$. The PL inequality bounds the last term by $-\frac{\mu}{L} (f(x_k) - f_{\inf})$. Subtract $f_{\inf}$ to get the factor $1 - \mu/L$ for one step.
 2. The length of a step is $\lVert x_{k+1} - x_k \rVert = \lVert \nabla f(x_k) \rVert / L$. By the same decrease bound it is at most $\sqrt{2(f(x_k) - f_{\inf})/L}$, which is at most a constant times $q^k$ by part 1.
-3. The lengths form a convergent geometric series, so $(x_k)$ is a Cauchy sequence. Its limit $\bar x$ has $f(\bar x) = f_{\inf}$ by continuity, and the tail of the series bounds $\lVert x_k - \bar x \rVert$.
+3. The lengths are bounded by the terms of a convergent geometric series, so $(x_k)$ is a Cauchy sequence. Its limit $\bar x$ has $f(\bar x) = f_{\inf}$ by continuity, and the tail of the series bounds $\lVert x_k - \bar x \rVert$.
 
 Step 1 is the proof of @thm:gdes-strong-rate with @eq:cvxf-pl in place of strong convexity, as Polyak observed in 1963 [@polyak1963]. Step 3 is new, since the minimizers may form a set, and the limit depends on the start.
 

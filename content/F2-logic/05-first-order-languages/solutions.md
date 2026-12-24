@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:fol-isomorphism
-1. Only the identity. An isomorphism keeps the sentence "$x$ is the least element" and its value at each element, so it maps $0$ to $0$. Then it maps $\{1, 2\}$ to itself and keeps the order, so it fixes $1$ and $2$.
+1. Only the identity. An isomorphism keeps the formula "$x$ is the least element" and its value at each element, so it maps $0$ to $0$. Then it maps $\{1, 2\}$ to itself and keeps the order, so it fixes $1$ and $2$.
 2. $\forall x \, \exists y \, (x < y)$ is true in $(\mathbb{N}, <)$ and false in the order on four elements. $\exists x \, \forall y \, \neg (x < y)$, "there is a greatest element", is the other way round.
 3. Rename the second $x$ to $y$: $\exists x \, R(x) \to \exists y \, S(y)$. Pulling out $\exists x$ first gives $\forall x \, \exists y \, (R(x) \to S(y))$. Pulling out $\exists y$ first gives $\exists y \, \forall x \, (R(x) \to S(y))$.
 :::

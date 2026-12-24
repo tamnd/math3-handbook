@@ -1,0 +1,11 @@
+key: openai2026l
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Primitive roots for every admissible integer base
+series: Preprint of October 4, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026/primitive-roots-all-integer-bases.pdf
+open: true
+note: Claims that each integer that is not -1 and not a square is a primitive root modulo infinitely many primes, with a lower bound of order x/(log x)^2 for the number of these primes between x and 2x. It does not claim the density of Artin's conjecture. Not refereed.

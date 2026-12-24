@@ -52,7 +52,7 @@ The processes $Y$ and $X$ have the same finite-dimensional distributions, so $\m
 
 The uniqueness in @thm:kext-extension holds for each measurable space $E$ in place of $S$, by the same proof. Mathlib has this form as `MeasureTheory.IsProjectiveLimit.unique`, for finite measures on a product of measurable spaces. @exr:kext-lean-unique uses it.
 
-The canonical chain of @def:mkv-canonical, is the canonical process of the Markov family for $T = \mathbb{N}$, and its law $\mathbb{P}_\mu$ is the probability of @thm:kext-extension for this family. A statement about the law of a chain, such as the probability to hit a set, is a statement about $\mathbb{P}_\mu$. So it holds for each chain with the same kernel and initial law, on any probability space.
+The canonical chain of @def:mkv-canonical is the canonical process of the Markov family for $T = \mathbb{N}$, and its law $\mathbb{P}_\mu$ is the probability of @thm:kext-extension for this family. A statement about the law of a chain, such as the probability to hit a set, is a statement about $\mathbb{P}_\mu$. So it holds for each chain with the same kernel and initial law, on any probability space.
 
 ::: check chk:kext-canonical
 1. For the canonical process of independent fair coins on $\mathbb{N}$, write $\{X_1 = X_2\}$ as a set of paths, and find its probability.

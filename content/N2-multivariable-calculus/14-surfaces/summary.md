@@ -15,5 +15,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $dS$ | the area element of a surface, the length of r_u x r_v times du dv | @sec:surf-area |
-| $d\mathbf{S}$ | the vector area element of an oriented surface, (r_u x r_v) du dv, equal to n dS | @sec:surf-flux |
+| $dS$ | the area element of a surface, the length of $\mathbf{r}_u \times \mathbf{r}_v$ times $du \, dv$ | @sec:surf-area |
+| $d\mathbf{S}$ | the vector area element of an oriented surface, $(\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$, equal to $\mathbf{n} \, dS$ | @sec:surf-flux |

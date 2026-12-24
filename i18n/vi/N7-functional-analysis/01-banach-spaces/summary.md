@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/01-banach-spaces/summary.md
-source_hash: "965e25de"
+source_hash: "239c7566"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ reviewed_by: ""
 | $c$ | không gian các dãy thực hội tụ, với chuẩn sup | @sec:bsp-examples |
 | $c_0$ | không gian các dãy thực dần về 0, với chuẩn sup | @sec:bsp-examples |
 | $c_{00}$ | không gian các dãy thực chỉ có hữu hạn số hạng khác 0 | @sec:bsp-examples |
-| $X/M$ | thương của một không gian định chuẩn X theo một không gian con đóng M, với chuẩn thương | @sec:bsp-quotient |
-| $L_n f$ | đường gấp khúc đi qua các điểm (m/2^n, f(m/2^n)), hàm nội suy Faber-Schauder ở mức n của f | @sec:bsp-bases |
+| $X/M$ | thương của một không gian định chuẩn $X$ theo một không gian con đóng $M$, với chuẩn thương | @sec:bsp-quotient |
+| $L_n f$ | đường gấp khúc đi qua các điểm $(m/2^n, f(m/2^n))$, hàm nội suy Faber-Schauder ở mức $n$ của $f$ | @sec:bsp-bases |

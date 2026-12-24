@@ -1,7 +1,7 @@
 ---
 title: "Chẩn đoán trên dữ liệu thực"
 source: content/C5-data-analysis/02-linear-models/05-linm-diagnostics.md
-source_hash: "72044965"
+source_hash: "258e04e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một độ phân tán tăng theo kỳ vọng vi phạm giả thiết phương s
 
 ## Các phép biến đổi biến đáp ứng
 
-Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi galông. Mức tiêu thụ nhiên liệu $100/y$, tính bằng galông trên 100 dặm, là nghịch đảo của nó. Vật lý gợi ý rằng mức tiêu thụ nhiên liệu xấp xỉ tuyến tính theo khối lượng, vì lực cản lăn và công để tăng tốc xe tăng theo khối lượng của nó. Lôgarit $\log y$ nằm giữa hai thang này. Bảng sau khớp mỗi biến đáp ứng theo khối lượng, theo mã lực hoặc theo cả hai.
+Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi galông. Mức tiêu thụ nhiên liệu $100/y$, tính bằng galông trên 100 dặm, bằng 100 lần nghịch đảo của nó. Vật lý gợi ý rằng mức tiêu thụ nhiên liệu xấp xỉ tuyến tính theo khối lượng, vì lực cản lăn và công để tăng tốc xe tăng theo khối lượng của nó. Lôgarit $\log y$ nằm giữa hai thang này. Bảng sau khớp mỗi biến đáp ứng theo khối lượng, theo mã lực hoặc theo cả hai.
 
 | biến đáp ứng | $R^2$ theo khối lượng | $R^2$ theo hp | $R^2$ theo cả hai |
 | --- | --- | --- | --- |

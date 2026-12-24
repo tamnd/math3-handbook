@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/summary.md
-source_hash: "b7e5f08f"
+source_hash: "0123b991"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,11 +23,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $u \wedge v$ | tích ngoài của hai vectơ, hoặc tích ngoài của một k-vectơ và một l-vectơ | @sec:wedge-powers |
+| $u \wedge v$ | tích ngoài của hai vectơ, hoặc tích ngoài của một $k$-vectơ và một $l$-vectơ | @sec:wedge-powers |
 | $\Lambda^{k} V$ | lũy thừa ngoài thứ $k$ của một không gian vectơ hoặc của một ánh xạ tuyến tính, như $\Lambda^k V$ và $\Lambda^k T$ | @sec:wedge-powers |
-| $C_{k}(A)$ | ma trận phức hợp thứ k của một ma trận, ma trận gồm các định thức con cấp k của nó | @sec:wedge-determinant |
-| $\mathbb{P}(W)$ | không gian xạ ảnh của một không gian vectơ W, tập các đường thẳng qua 0 trong W | @sec:wedge-plucker |
-| $\mathrm{Gr}(k, V)$ | Grassmannian, tập các không gian con k chiều của một không gian vectơ | @sec:wedge-plucker |
+| $C_{k}(A)$ | ma trận phức hợp thứ $k$ của một ma trận, ma trận gồm các định thức con cấp $k$ của nó | @sec:wedge-determinant |
+| $\mathbb{P}(W)$ | không gian xạ ảnh của một không gian vectơ $W$, tập các đường thẳng qua 0 trong $W$ | @sec:wedge-plucker |
+| $\mathrm{Gr}(k, V)$ | Grassmannian, tập các không gian con $k$ chiều của một không gian vectơ | @sec:wedge-plucker |
 | $\mathrm{vol}$ | phần tử thể tích của một không gian tích trong có định hướng, tích ngoài của một cơ sở trực chuẩn dương | @sec:wedge-volume |
-| $\star \alpha$ | ảnh của một k-vectơ qua toán tử sao Hodge | @sec:wedge-volume |
-| $S^{k} V$ | lũy thừa đối xứng thứ k của một không gian vectơ | @sec:wedge-symmetric |
+| $\star \alpha$ | ảnh của một $k$-vectơ qua toán tử sao Hodge | @sec:wedge-volume |
+| $S^{k} V$ | lũy thừa đối xứng thứ $k$ của một không gian vectơ | @sec:wedge-symmetric |

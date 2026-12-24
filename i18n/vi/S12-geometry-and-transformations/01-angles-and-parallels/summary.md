@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S12-geometry-and-transformations/01-angles-and-parallels/summary.md
-source_hash: "53cbea0f"
+source_hash: "79201101"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\angle ABC$ | góc có đỉnh B và các cạnh BA và BC, hoặc số đo của nó | @sec:apl-angle-pairs |
-| $l \parallel m$ | đường thẳng l song song với đường thẳng m | @sec:apl-parallel-angles |
-| $m \perp l$ | đường thẳng m vuông góc với đường thẳng l | @sec:apl-parallel-test |
+| $\angle ABC$ | góc có đỉnh $B$ và các cạnh $BA$ và $BC$, hoặc số đo của nó | @sec:apl-angle-pairs |
+| $l \parallel m$ | đường thẳng $l$ song song với đường thẳng $m$ | @sec:apl-parallel-angles |
+| $m \perp l$ | đường thẳng $m$ vuông góc với đường thẳng $l$ | @sec:apl-parallel-test |

@@ -1,0 +1,12 @@
+key: alonfuredi1993
+type: article
+authors: [Noga Alon, Zoltán Füredi]
+title: "Covering the cube by affine hyperplanes"
+journal: European Journal of Combinatorics
+volume: 14
+number: 2
+year: 1993
+pages: "79-83"
+doi: 10.1006/eujc.1993.1011
+open: false
+note: The smallest number of hyperplanes that cover all vertices of the cube but one.

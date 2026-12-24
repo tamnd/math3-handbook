@@ -1,7 +1,7 @@
 ---
 title: "Con lắc, các trường xuyên tâm và cộng hưởng"
 source: content/C8-classical-mechanics/10-liouville-arnold/08-larn-examples.md
-source_hash: "42b8a916"
+source_hash: "ea555218"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Chu kỳ của con lắc theo năng lượng. Đường cong là $4K(\kappa)$ v�
 
 ## Các trường xuyên tâm
 
-::: proposition prop:larn-central-frequencies (Các tác dụng và tần số của một trường xuyên tâm)
+::: proposition prop:larn-central-frequencies (Các tác dụng và tần số của một trường xuyên tâm) {lean="none: mệnh đề lấy các biến tác dụng-góc từ định lý về chúng, mà định lý đó chưa có trong Lean"}
 Trong mặt phẳng, cho $M > 0$, và cho $r_{\min} < r_{\max}$ là các điểm quay lại với $U_{\mathrm{eff}} = E$ và $U_{\mathrm{eff}}' \ne 0$ tại cả hai điểm, và $U_{\mathrm{eff}} < E$ ở giữa chúng. Các trạng thái với $E$, $M$ này và $r_{\min} \le r \le r_{\max}$ tạo thành một xuyến bất biến. Các tác dụng của nó là
 $$ I_\theta = M , \qquad I_r = \frac1\pi\int_{r_{\min}}^{r_{\max}}\sqrt{2m\bigl( E - U_{\mathrm{eff}}(r) \bigr)}\,dr . $$ {#eq:larn-radial-action}
 Cho $T_r$ là thời gian từ một điểm gần nhất đến điểm gần nhất tiếp theo, và cho $\Delta\theta$ là độ tăng của $\theta$ trong thời gian này. Khi đó các tần số là

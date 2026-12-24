@@ -104,7 +104,7 @@ In a general central field, let a bounded orbit have two turning points $r_{\min
 
 Two fields close every bounded orbit with $\mathbf{M} \ne \mathbf{0}$: the Kepler field and the field of a spring, $U = ar^2$, whose orbits are ellipses with the center at the origin. Bertrand proved that there are no others [@bertrand1873].
 
-::: theorem thm:nwtn-bertrand (Bertrand's theorem)
+::: theorem thm:nwtn-bertrand (Bertrand's theorem) {lean="none: the book states the theorem without a proof, and Mathlib does not have it"}
 Let $U$ be a smooth function on $r > 0$, and suppose that the central field with the potential energy $U$ has bounded orbits with $\mathbf{M} \ne \mathbf{0}$. If all of these are closed, then, up to an additive constant, $U = ar^2$ with $a > 0$ or $U = -k/r$ with $k > 0$.
 :::
 

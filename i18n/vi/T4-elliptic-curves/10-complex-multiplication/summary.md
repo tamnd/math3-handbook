@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/10-complex-multiplication/summary.md
-source_hash: "a79dd98b"
+source_hash: "ba07b458"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,15 +18,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $[i]$ | tự đẳng cấu (x, y) -> (-x, iy) của y^2 = x^3 - x | @sec:cmul-examples |
-| $[\omega]$ | tự đẳng cấu (x, y) -> (omega x, y) của y^2 = x^3 + 1 | @sec:cmul-examples |
-| $\omega$ | căn bậc ba của 1 cho bởi (-1 + sqrt(-3))/2 | @sec:cmul-examples |
-| $R(\Lambda)$ | các nhân tử c với c Lambda nằm trong Lambda | @sec:cmul-examples |
-| $\mathcal{O}_K$ | vành các số nguyên của một trường bậc hai ảo K | @sec:cmul-orders |
-| $d_K$ | biệt thức của một trường bậc hai ảo K | @sec:cmul-orders |
-| $\mathcal{O}_D$ | vành bậc hai ảo có biệt thức D | @sec:cmul-orders |
-| $[a, b, c]$ | dạng toàn phương hai biến a x^2 + b x y + c y^2 | @sec:cmul-forms |
-| $\tau_f$ | nghiệm của một dạng f trong nửa mặt phẳng trên | @sec:cmul-forms |
-| $h(D)$ | số lớp của một biệt thức D | @sec:cmul-forms |
-| $q$ | số e^(2 pi i tau) | @sec:cmul-j-values |
-| $H_D(x)$ | đa thức lớp Hilbert của D | @sec:cmul-integrality |
+| $[i]$ | tự đẳng cấu $(x, y) \mapsto (-x, iy)$ của $y^2 = x^3 - x$ | @sec:cmul-examples |
+| $[\omega]$ | tự đẳng cấu $(x, y) \mapsto (\omega x, y)$ của $y^2 = x^3 + 1$ | @sec:cmul-examples |
+| $\omega$ | căn bậc ba của 1 cho bởi $(-1 + \sqrt{-3})/2$ | @sec:cmul-examples |
+| $R(\Lambda)$ | các nhân tử $c$ với $c \Lambda$ nằm trong $\Lambda$ | @sec:cmul-examples |
+| $\mathcal{O}_K$ | vành các số nguyên của một trường bậc hai ảo $K$ | @sec:cmul-orders |
+| $d_K$ | biệt thức của một trường bậc hai ảo $K$ | @sec:cmul-orders |
+| $\mathcal{O}_D$ | vành bậc hai ảo có biệt thức $D$ | @sec:cmul-orders |
+| $[a, b, c]$ | dạng toàn phương hai biến $ax^2 + bxy + cy^2$ | @sec:cmul-forms |
+| $\tau_f$ | nghiệm của một dạng $f$ trong nửa mặt phẳng trên | @sec:cmul-forms |
+| $h(D)$ | số lớp của một biệt thức $D$ | @sec:cmul-forms |
+| $q$ | số $e^{2 \pi i \tau}$ | @sec:cmul-j-values |
+| $H_D(x)$ | đa thức lớp Hilbert của $D$ | @sec:cmul-integrality |

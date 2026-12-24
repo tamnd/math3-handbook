@@ -142,7 +142,7 @@ Bortkiewicz pooled 10 army corps over 20 years [@bortkiewicz1898]. If the corps 
 ## Talk about it
 
 - Explain to a friend why the count of horse kick deaths, a rare event with many causes, can follow a simple formula. What would have to change for the formula to fail?
-- Discuss with a partner: a lottery gives a prize for 3 right numbers with the probability about 1 in 54. Is a ticket that costs 2 euros and pays 10 euros for 3 right numbers a good bet? What else do you need to know?
+- Discuss with a partner: a lottery gives a prize for exactly 3 right numbers with the probability about 1 in 57. Is a ticket that costs 2 euros and pays 10 euros for 3 right numbers a good bet? What else do you need to know?
 - Find counts of rare events in the news: accidents, goals, earthquakes or server failures. Compare the mean and the variance of the counts, and decide whether a Poisson law could fit.
 - Explain to someone who knows no probability why the chance of the first six at the tenth roll does not depend on the nine failed rolls before, and why many players believe that it does.
 - Small project: count the misprints, or the uses of a rare word, on 50 pages of a book. Fit a Poisson law, and compare the observed counts with the predicted counts in a table.

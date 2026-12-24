@@ -1,7 +1,7 @@
 ---
 title: "Dán các ô"
 source: content/G5-algebraic-topology/03-van-kampen/05-svk-cells.md
-source_hash: "40b71bda"
+source_hash: "d4d355c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Giả sử mỗi chữ cái của $S$ xuất hiện trong $w$, và phép dán đ
 :::
 
 ::: example ex:svk-torus-cell (Lại là xuyến)
-Hình vuông với từ $a b a^{-1} b^{-1}$ dán cả bốn góc vào một điểm, như C1 đã kiểm tra. Theo @lem:svk-polygon, xuyến là hình số tám được dán một đĩa dọc theo vòng của $a b a^{-1} b^{-1}$, như trong @fig:svk-attach-disc. Theo @thm:svk-attach-cell và @ex:svk-figure-eight,
+Hình vuông với từ $a b a^{-1} b^{-1}$ dán cả bốn góc vào một điểm, như Chương 1 đã kiểm tra. Theo @lem:svk-polygon, xuyến là hình số tám được dán một đĩa dọc theo vòng của $a b a^{-1} b^{-1}$, như trong @fig:svk-attach-disc. Theo @thm:svk-attach-cell và @ex:svk-figure-eight,
 $$ \pi_1(T^2) \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle \cong \mathbb{Z}^2 , $$
 khớp với công thức tích của Chương 2 (@prop:fgrp-product, @prop:pres-z2).
 :::

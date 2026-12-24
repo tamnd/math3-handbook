@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng Brauer"
 source: content/A8-representations-of-finite-groups/11-modular-representations/04-modr-brauer.md
-source_hash: "b83cbd33"
+source_hash: "421c5af8"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một biểu diễn $\rho: G \to \mathrm{GL}_d(\mathbb{C})$ có thể cho bởi 
 Cho $\rho$ có các ma trận thuộc $\mathrm{GL}_d(R)$. Khi đó $\bar\rho = \theta \circ \rho: G \to \mathrm{GL}_d(F)$ là một **rút gọn modulo p của một biểu diễn** $\rho$. Môđun của nó là $F^d$, hoặc $k^d$ với $k \supseteq F$.
 :::
 
-::: proposition prop:modr-reduction-character (Đặc trưng Brauer của một rút gọn)
+::: proposition prop:modr-reduction-character (Đặc trưng Brauer của một rút gọn) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Với mỗi phần tử $p$-chính quy $g$, $\varphi_{\bar\rho}(g) = \chi_\rho(g)$.
 :::
 
@@ -52,7 +52,7 @@ Với mỗi phần tử $p$-chính quy $g$, $\varphi_{\bar\rho}(g) = \chi_\rho(g
 
 Một biểu diễn có nhiều $R$-dạng, và các rút gọn của chúng không nhất thiết đẳng cấu. Với $C_2$ và $p = 2$, môđun tầm thường cộng môđun dấu, và môđun hoán vị của $\mathbb{Z}^2$, là hai $R$-dạng của $1 + \operatorname{sgn}$. Các rút gọn của chúng là $k \oplus k$ và $J_2$. Các nhân tử hợp thành thì trùng nhau.
 
-::: theorem thm:modr-brauer-nesbitt (Brauer và Nesbitt)
+::: theorem thm:modr-brauer-nesbitt (Brauer và Nesbitt) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $k \supseteq F$ là đóng đại số. Các đặc trưng Brauer của các $k[G]$-môđun đơn độc lập tuyến tính trên $\mathbb{C}$. Vậy hai $k[G]$-môđun có cùng các nhân tử hợp thành đúng khi chúng có cùng đặc trưng Brauer.
 :::
 

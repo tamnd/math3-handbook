@@ -1,7 +1,7 @@
 ---
 title: "Công thức độ dài móc"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/06-ytab-hooks.md
-source_hash: "82273ecf"
+source_hash: "ac6c198d"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bước đi trên móc của $\lambda$ chọn một ô của $\lambda$, mỗi ô
 Một bước đi trên móc của $(4, 3, 2, 1)$. Nó bắt đầu tại $(1, 1)$, đi dọc móc của $(1, 1)$ tới $(1, 3)$, rồi dọc móc của $(1, 3)$ tới góc $(2, 3)$. Xác suất của nó là $\frac{1}{10} \cdot \frac{1}{6} \cdot \frac{1}{2}$.
 :::
 
-::: theorem thm:ytab-hook-length (Công thức độ dài móc)
+::: theorem thm:ytab-hook-length (Công thức độ dài móc) {lean="none: Mathlib chưa có công thức độ dài móc, và chứng minh của nó dài nên được để lại cho một lượt sau"}
 Với mọi phân hoạch $\lambda$ của $n$,
 $$ f^\lambda = \frac{n!}{\prod_{(i, j) \in \lambda} h(i, j)} . $$ {#eq:ytab-hook-length}
 :::

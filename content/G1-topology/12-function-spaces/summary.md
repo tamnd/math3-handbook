@@ -13,8 +13,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $C(X, Y)$ | the space of the continuous maps from X to Y, with the compact-open topology | @sec:fsp-compact-open |
-| $V(K, U)$ | the set of the continuous maps f with f(K) in U, a subbasic set of the compact-open topology | @sec:fsp-compact-open |
-| $B_K(f, \varepsilon)$ | the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence | @sec:fsp-uniform |
-| $\operatorname{ev}$ | the evaluation map, ev(f, x) = f(x) | @sec:fsp-evaluation |
-| $\hat{f}$ | the map of the exponential law that sends x to the map y to f(x, y) | @sec:fsp-evaluation |
+| $C(X, Y)$ | the space of the continuous maps from $X$ to $Y$, with the compact-open topology | @sec:fsp-compact-open |
+| $V(K, U)$ | the set of the continuous maps $f$ with $f(K)$ in $U$, a subbasic set of the compact-open topology | @sec:fsp-compact-open |
+| $B_K(f, \varepsilon)$ | the maps $g$ with sup over $K$ of $d(f, g)$ less than $\varepsilon$, a basic set of the topology of compact convergence | @sec:fsp-uniform |
+| $\operatorname{ev}$ | the evaluation map, $\operatorname{ev}(f, x) = f(x)$ | @sec:fsp-evaluation |
+| $\hat{f}$ | the map of the exponential law that sends $x$ to the map $y \mapsto f(x, y)$ | @sec:fsp-evaluation |

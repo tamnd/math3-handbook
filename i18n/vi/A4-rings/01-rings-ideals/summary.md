@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A4-rings/01-rings-ideals/summary.md
-source_hash: "eebcd672"
+source_hash: "a62d405b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,14 +22,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Z}/n$ | vành các số nguyên modulo n | @sec:rng-rings |
-| $M_n(R)$ | các ma trận n x n với phần tử trong một vành R | @sec:rng-examples |
-| $R[x]$ | các đa thức theo x với hệ số trong một vành giao hoán R | @sec:rng-examples |
-| $\mathbb{Z}[i]$ | các số nguyên Gauss a + bi với a và b nguyên | @sec:rng-examples |
-| $\mathbb{H}$ | các quaternion a + bi + cj + dk với a, b, c, d thực | @sec:rng-examples |
-| $R^{\times}$ | nhóm các phần tử khả nghịch của một vành R | @sec:rng-units |
-| $Z(R)$ | tâm của một vành R | @sec:rng-subrings |
+| $\mathbb{Z}/n$ | vành các số nguyên modulo $n$ | @sec:rng-rings |
+| $M_n(R)$ | các ma trận $n \times n$ với phần tử trong một vành $R$ | @sec:rng-examples |
+| $R[x]$ | các đa thức theo $x$ với hệ số trong một vành giao hoán $R$ | @sec:rng-examples |
+| $\mathbb{Z}[i]$ | các số nguyên Gauss $a + bi$ với $a$ và $b$ nguyên | @sec:rng-examples |
+| $\mathbb{H}$ | các quaternion $a + bi + cj + dk$ với $a$, $b$, $c$, $d$ thực | @sec:rng-examples |
+| $R^{\times}$ | nhóm các phần tử khả nghịch của một vành $R$ | @sec:rng-units |
+| $Z(R)$ | tâm của một vành $R$ | @sec:rng-subrings |
 | $\ker \varphi$ | hạt nhân của một đồng cấu vành | @sec:rng-homomorphisms |
 | $\operatorname{im} \varphi$ | ảnh của một đồng cấu vành | @sec:rng-homomorphisms |
-| $(a)$ | iđêan chính sinh bởi a | @sec:rng-ideals |
-| $(a_1, \dots, a_n)$ | iđêan sinh bởi a_1, ..., a_n | @sec:rng-ideals |
+| $(a)$ | iđêan chính sinh bởi $a$ | @sec:rng-ideals |
+| $(a_1, \dots, a_n)$ | iđêan sinh bởi $a_1, \dots, a_n$ | @sec:rng-ideals |

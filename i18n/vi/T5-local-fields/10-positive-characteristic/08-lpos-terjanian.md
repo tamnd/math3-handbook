@@ -1,7 +1,7 @@
 ---
 title: "Một dạng có 18 biến"
 source: content/T5-local-fields/10-positive-characteristic/08-lpos-terjanian.md
-source_hash: "a569ff48"
+source_hash: "08a9b939"
 translator: agent
 reviewed_by: ""
 ---

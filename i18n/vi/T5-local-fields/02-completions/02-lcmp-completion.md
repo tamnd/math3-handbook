@@ -1,7 +1,7 @@
 ---
 title: "Phép bổ sung đầy đủ giữ lại những gì"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "133615b8"
+source_hash: "d371e419"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Theo bổ đề Hensel, đa thức $x^2 + 1$ có hai nghiệm trong $\mathbb{Q}_
 Trong cả hai trường hợp, ảnh chứa tập trù mật $\mathbb{Q}$. Theo @cor:lcmp-recognize, bổ sung đầy đủ của $\mathbb{Q}(i)$ cả hai lần đều là $\mathbb{Q}_5$. Hai chỗ có các bổ sung đầy đủ đẳng cấu với nhau, nhưng chúng đến từ hai ánh xạ khác nhau vào cùng một trường.
 :::
 
-::: pitfall pit:lcmp-abstract (Một đẳng cấu trường là chưa đủ)
+::: pitfall pit:lcmp-abstract (Một phép nhúng trường là chưa đủ)
 @prop:lcmp-extension cần điều kiện $\lvert \sigma(x) \rvert = \lvert x \rvert$, hoặc ít nhất là $\sigma$ liên tục. Phép bao hàm $\mathbb{Q} \to \mathbb{R}$ là một đồng cấu trường, và $\mathbb{R}$ đầy đủ. Với giá trị tuyệt đối 5-adic trên $\mathbb{Q}$, nó không thác triển được thành một ánh xạ liên tục $\mathbb{Q}_5 \to \mathbb{R}$. Các số $5^n$ tiến tới 0 trong $\mathbb{Q}_5$, còn ảnh của chúng thì không.
 :::
 

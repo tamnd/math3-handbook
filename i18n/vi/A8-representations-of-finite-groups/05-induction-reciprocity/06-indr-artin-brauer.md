@@ -1,7 +1,7 @@
 ---
 title: "Các định lý của Artin và Brauer"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/06-indr-artin-brauer.md
-source_hash: "527bbe2d"
+source_hash: "cd1d17f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ vì tổng bằng $6$ tại $1$ và bằng $2$ tại các phần tử khác, cò
 
 ## Định lý của Artin
 
-::: theorem thm:indr-artin (Định lý cảm sinh Artin)
+::: theorem thm:indr-artin (Định lý cảm sinh Artin) {lean="none: định lý cảm sinh của Artin không có trong Mathlib, và chứng minh của nó dài nên được để lại cho một lượt sau"}
 Cho $\chi$ là một đặc trưng của $G$. Khi đó $|G|\chi$ là một tổ hợp nguyên của các đặc trưng $\operatorname{Ind}_A^G\lambda$, trong đó $A$ là một nhóm con cyclic của $G$ và $\lambda$ là một đặc trưng tuyến tính của $A$. Vậy $\chi$ là một tổ hợp hữu tỉ của các đặc trưng như vậy.
 :::
 
@@ -40,7 +40,7 @@ Chứng minh định lý của Artin cho $\chi = \operatorname{sgn}$ của $S_3$
 
 Với các nhóm con cyclic, không thể tránh các mẫu số trong định lý của Artin, như $V_4$ cho thấy. Brauer chỉ ra rằng một họ nhóm con lớn hơn một chút cho các hệ số nguyên. Một nhóm $E$ là sơ cấp nếu $E = C \times P$, trong đó $P$ là một $p$-nhóm với một số nguyên tố $p$ và $C$ là nhóm cyclic có cấp nguyên tố cùng nhau với $p$.
 
-::: theorem thm:indr-brauer (Định lý cảm sinh Brauer)
+::: theorem thm:indr-brauer (Định lý cảm sinh Brauer) {lean="none: định lý cảm sinh của Brauer không có trong Mathlib, và chứng minh của nó dài nên được để lại cho một lượt sau"}
 Mỗi đặc trưng của $G$ là một tổ hợp nguyên của các đặc trưng $\operatorname{Ind}_E^G\lambda$, trong đó $E$ là một nhóm con sơ cấp của $G$ và $\lambda$ là một đặc trưng tuyến tính của $E$.
 :::
 

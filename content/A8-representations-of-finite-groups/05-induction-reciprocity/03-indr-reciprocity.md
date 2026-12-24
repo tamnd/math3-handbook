@@ -38,7 +38,7 @@ The degrees agree: $\operatorname{Ind}\psi(1) = 2\psi(1)$ is $2$ in each case.
 The irreducible characters of $S_3$ (top) and of $C_3$ (bottom). An edge joins $\chi$ and $\psi$ when $m(\chi, \psi) = \langle \operatorname{Res}\chi, \psi \rangle = \langle \chi, \operatorname{Ind}\psi \rangle$ is not $0$, and here each such number is $1$. The edges below a character of $S_3$ give its restriction. The edges above a character of $C_3$ give its induced character.
 :::
 
-::: corollary cor:indr-constituent (Constituents of induced characters)
+::: corollary cor:indr-constituent (Constituents of induced characters) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$.
 
 1. There is a $\psi \in \operatorname{Irr}(H)$ with $m(\chi, \psi) \ne 0$. Each such $\psi$ is a constituent of $\operatorname{Res}\chi$, and $\chi$ is then a constituent of $\operatorname{Ind}\psi$.

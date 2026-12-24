@@ -1,7 +1,7 @@
 ---
 title: Không gian vectơ trên một trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/02-fld-spaces.md
-source_hash: "13a60967"
+source_hash: "78eddadc"
 translator: agent
 reviewed_by: ""
 ---

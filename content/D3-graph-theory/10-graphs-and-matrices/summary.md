@@ -14,9 +14,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\lambda_i$ | the i-th largest eigenvalue of the adjacency matrix of a graph | @sec:gmx-matrices |
-| $\mu_i$ | the i-th smallest eigenvalue of the Laplacian matrix of a graph | @sec:gmx-matrices |
+| $\lambda_i$ | the $i$-th largest eigenvalue of the adjacency matrix of a graph | @sec:gmx-matrices |
+| $\mu_i$ | the $i$-th smallest eigenvalue of the Laplacian matrix of a graph | @sec:gmx-matrices |
 | $\tau(G)$ | the number of spanning trees of a graph | @sec:gmx-matrix-tree |
-| $\tau_r(D)$ | the number of arborescences of D that converge to r | @sec:gmx-best |
+| $\tau_r(D)$ | the number of arborescences of $D$ that converge to $r$ | @sec:gmx-best |
 | $\operatorname{ec}(D)$ | the number of Euler circuits of a directed graph | @sec:gmx-best |
-| $T(G)$ | the Tutte matrix of a graph G, with the variable x_ij at (i, j) and -x_ij at (j, i) for each edge ij | @sec:gmx-tutte-matrix |
+| $T(G)$ | the Tutte matrix of a graph $G$, with the variable $x_{ij}$ at $(i, j)$ and $-x_{ij}$ at $(j, i)$ for each edge $ij$ | @sec:gmx-tutte-matrix |

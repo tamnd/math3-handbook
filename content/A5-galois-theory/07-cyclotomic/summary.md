@@ -17,6 +17,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\Phi_n(x)$ | the n-th cyclotomic polynomial, the product of x - zeta over the primitive n-th roots of unity zeta | @sec:cycl-polynomials |
-| $\varphi(n)$ | Euler's phi function: the number of k with 1 <= k <= n coprime to n | @sec:cycl-roots |
-| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | the units modulo n, the classes that have an inverse | @sec:cycl-galois |
+| $\Phi_n(x)$ | the $n$-th cyclotomic polynomial, the product of $x - \zeta$ over the primitive $n$-th roots of unity $\zeta$ | @sec:cycl-polynomials |
+| $\varphi(n)$ | Euler's phi function: the number of $k$ with $1 \le k \le n$ coprime to $n$ | @sec:cycl-roots |
+| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | the units modulo $n$, the classes that have an inverse | @sec:cycl-galois |

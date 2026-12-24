@@ -1,0 +1,12 @@
+key: cook1957
+type: article
+authors: [J. M. Cook]
+title: "Convergence to the Møller wave-matrix"
+journal: Journal of Mathematics and Physics
+volume: 36
+number: "1-4"
+year: 1957
+pages: 82-87
+doi: 10.1002/sapm195736182
+open: false
+note: Proves the existence of the wave operators by integrating the derivative of exp(itH)exp(-itH_0), the method now named after Cook.

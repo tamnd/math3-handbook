@@ -1,7 +1,7 @@
 ---
 title: "Định lý Maschke"
 source: content/A8-representations-of-finite-groups/02-maschke/02-msk-maschke.md
-source_hash: "7f2dd6d3"
+source_hash: "c52a18c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Biểu diễn chính quy là $k[G]$ xem như môđun trên chính nó, và nó c
 
 Điều kiện về đặc số không thể bỏ đi, với bất kỳ nhóm nào.
 
-::: proposition prop:msk-converse (Mệnh đề đảo của định lý Maschke)
+::: proposition prop:msk-converse (Mệnh đề đảo của định lý Maschke) {lean="none: chứng minh cần một module con của module chính quy không có phần bù trong đặc số p, phần này dài và được để lại cho một lượt sau"}
 Nếu $\operatorname{char} k$ chia hết $|G|$, thì $k[G]$ không nửa đơn. Phần tử $N = \sum_{g \in G} g$ sinh ra một biểu diễn con $kN$ của biểu diễn chính quy, và biểu diễn con này không có phần bù bất biến, và $N^2 = 0$.
 :::
 

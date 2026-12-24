@@ -14,13 +14,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\lambda'$ | the conjugate partition, with the column lengths of the diagram of lambda as its parts | @sec:symr-opening |
-| $z_\lambda$ | the order of the centralizer of a permutation of cycle type lambda | @sec:symr-opening |
-| $S_\lambda$ | the Young subgroup of the permutations that keep each block of lambda | @sec:symr-young-modules |
-| $\{t\}$ | the tabloid of a filling t | @sec:symr-young-modules |
-| $M^\lambda$ | the Young permutation module on the tabloids of shape lambda | @sec:symr-young-modules |
-| $\xi^\lambda$ | the character of M^lambda, the number of fixed tabloids | @sec:symr-young-modules |
-| $\mu \trianglerighteq \lambda$ | mu dominates lambda | @sec:symr-dominance |
-| $\mu \triangleright \lambda$ | strict dominance of partitions, mu dominates lambda and mu is not lambda | @sec:symr-dominance |
-| $\chi^\lambda$ | the irreducible character of S_n for the partition lambda | @sec:symr-characters |
-| $f^\lambda$ | the number of paths from the empty diagram to lambda in Young's lattice | @sec:symr-lattice |
+| $\lambda'$ | the conjugate partition, with the column lengths of the diagram of $\lambda$ as its parts | @sec:symr-opening |
+| $z_\lambda$ | the order of the centralizer of a permutation of cycle type $\lambda$ | @sec:symr-opening |
+| $S_\lambda$ | the Young subgroup of the permutations that keep each block of $\lambda$ | @sec:symr-young-modules |
+| $\{t\}$ | the tabloid of a filling $t$ | @sec:symr-young-modules |
+| $M^\lambda$ | the Young permutation module on the tabloids of shape $\lambda$ | @sec:symr-young-modules |
+| $\xi^\lambda$ | the character of $M^\lambda$, the number of fixed tabloids | @sec:symr-young-modules |
+| $\mu \trianglerighteq \lambda$ | $\mu$ dominates $\lambda$ | @sec:symr-dominance |
+| $\mu \triangleright \lambda$ | strict dominance of partitions, $\mu$ dominates $\lambda$ and $\mu$ is not $\lambda$ | @sec:symr-dominance |
+| $\chi^\lambda$ | the irreducible character of $S_n$ for the partition $\lambda$ | @sec:symr-characters |
+| $f^\lambda$ | the number of paths from the empty diagram to $\lambda$ in Young's lattice | @sec:symr-lattice |

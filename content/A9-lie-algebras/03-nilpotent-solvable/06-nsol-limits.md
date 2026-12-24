@@ -36,7 +36,7 @@ The proof of @thm:nsol-lie breaks in the lemma. Here $K = [L, L] = kx$. Since $x
 
 The Go function `CommonEigenvectorsMod` tries all lines of $\mathbb{F}_p^p$ for $p = 2, 3, 5, 7$. It finds $p$ eigenlines of $y$, one eigenline of $x$, and no common one.
 
-Over $\mathbb{R}$ the eigenvalues may fail to exist. The rotations
+Over $\mathbb{R}$ the eigenvalues may fail to exist. The real multiples of the quarter turn $J$
 
 $$
 L = \mathbb{R} J, \qquad J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix},

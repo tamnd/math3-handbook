@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $d_K$ | the distance from a point to the closed set K | @sec:phj-opening |
-| $H$ | the Hamiltonian, a function of the slope p | @sec:phj-hamilton |
-| $L$ | the Lagrangian of a Hamiltonian H, its convex conjugate | @sec:phj-duality |
-| $\theta$ | the constant of uniform convexity of the Hamiltonian H | @sec:phj-uniqueness |
+| $d_K$ | the distance from a point to the closed set $K$ | @sec:phj-opening |
+| $H$ | the Hamiltonian, a function of the slope $p$ | @sec:phj-hamilton |
+| $L$ | the Lagrangian of a Hamiltonian $H$, its convex conjugate | @sec:phj-duality |
+| $\theta$ | the constant of uniform convexity of the Hamiltonian $H$ | @sec:phj-uniqueness |

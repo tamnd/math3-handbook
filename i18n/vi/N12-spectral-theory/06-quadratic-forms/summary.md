@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/06-quadratic-forms/summary.md
-source_hash: "91e4cd73"
+source_hash: "fe7cea61"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,19 +20,19 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $Q(q)$ | miền xác định của một dạng q | @sec:qfrm-forms |
-| $q(u)$ | giá trị q(u, u) | @sec:qfrm-forms |
+| $Q(q)$ | miền xác định của một dạng $q$ | @sec:qfrm-forms |
+| $q(u)$ | giá trị $q(u, u)$ | @sec:qfrm-forms |
 | $\lVert u \rVert_q$ | chuẩn của dạng | @sec:qfrm-forms |
-| $q_S$ | dạng của một toán tử bị chặn một phía S | @sec:qfrm-forms |
-| $\bar q$ | bao đóng của một dạng đóng hóa được q | @sec:qfrm-forms |
+| $q_S$ | dạng của một toán tử bị chặn một phía $S$ | @sec:qfrm-forms |
+| $\bar q$ | bao đóng của một dạng đóng hóa được $q$ | @sec:qfrm-forms |
 | $A_F$ | mở rộng Friedrichs | @sec:qfrm-friedrichs |
-| $-\Delta_U$ | toán tử Laplace Dirichlet của U | @sec:qfrm-dirichlet |
+| $-\Delta_U$ | toán tử Laplace Dirichlet của $U$ | @sec:qfrm-dirichlet |
 | $Q_U$ | miền xác định của dạng của toán tử Laplace Dirichlet | @sec:qfrm-dirichlet |
 | $q_U$ | dạng của toán tử Laplace Dirichlet | @sec:qfrm-dirichlet |
-| $-\Delta_R^N$ | toán tử Laplace Neumann của một hình hộp R | @sec:qfrm-dirichlet |
+| $-\Delta_R^N$ | toán tử Laplace Neumann của một hình hộp $R$ | @sec:qfrm-dirichlet |
 | $q_D$ | dạng Dirichlet trên (0, 1) | @sec:qfrm-extensions |
 | $q_N$ | dạng Neumann trên (0, 1) | @sec:qfrm-extensions |
 | $q_h$ | dạng Robin trên (0, 1) | @sec:qfrm-extensions |
 | $A_K$ | mở rộng Krein | @sec:qfrm-extensions |
-| $V_\ell$ | các hàm tuyến tính từng mảnh trên một lưới có bước l | @sec:qfrm-computing |
+| $V_\ell$ | các hàm tuyến tính từng mảnh trên một lưới có bước $\ell$ | @sec:qfrm-computing |
 | $\lambda_\ell$ | trị riêng phần tử hữu hạn trên lưới đó | @sec:qfrm-computing |

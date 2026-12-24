@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/07-peter-weyl-theorem/exercises.md
-source_hash: "798c0e24"
+source_hash: "b0d21239"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cho $G$ là một nhóm Lie compact. Dùng một biểu diễn trung thành đ�
 :::
 
 ::: exercise exr:pewe-infinite-torus {level=2}
-Cho $G$ là tích của đếm được đường tròn. Tìm $\widehat G$, và chứng minh rằng $G$ không có biểu diễn trung thành nào.
+Cho $G$ là tích của vô hạn đếm được đường tròn. Tìm $\widehat G$, và chứng minh rằng $G$ không có biểu diễn trung thành nào.
 :::
 
 ::: exercise exr:pewe-even {level=2}

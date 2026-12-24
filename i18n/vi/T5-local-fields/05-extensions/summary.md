@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/05-extensions/summary.md
-source_hash: "60c500c9"
+source_hash: "9724a257"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\lVert x \rVert$ | một chuẩn trên một không gian vectơ trên một trường có giá trị tuyệt đối | @sec:lext-norms |
-| $e(L/K)$ | chỉ số phân nhánh, tức là chỉ số của nhóm giá trị của K trong nhóm giá trị của L | @sec:lext-ef |
+| $e(L/K)$ | chỉ số phân nhánh, tức là chỉ số của nhóm giá trị của $K$ trong nhóm giá trị của $L$ | @sec:lext-ef |
 | $f(L/K)$ | bậc thặng dư, tức là bậc của mở rộng các trường thặng dư | @sec:lext-ef |
-| $L_w$ | bổ sung đầy đủ của L tại chỗ w | @sec:lext-several |
-| $w \mid v$ | chỗ w của L nằm trên chỗ v của K | @sec:lext-several |
-| $D_w$ | nhóm phân rã của w, tức là nhóm ổn định của w trong nhóm Galois | @sec:lext-galois |
-| $\mathbb{C}_p$ | trường các số phức p-adic, bổ sung đầy đủ của một bao đóng đại số của Q_p | @sec:lext-complex |
+| $L_w$ | bổ sung đầy đủ của $L$ tại chỗ $w$ | @sec:lext-several |
+| $w \mid v$ | chỗ $w$ của $L$ nằm trên chỗ $v$ của $K$ | @sec:lext-several |
+| $D_w$ | nhóm phân rã của $w$, tức là nhóm ổn định của $w$ trong nhóm Galois | @sec:lext-galois |
+| $\mathbb{C}_p$ | trường các số phức $p$-adic, bổ sung đầy đủ của một bao đóng đại số của $\mathbb{Q}_p$ | @sec:lext-complex |

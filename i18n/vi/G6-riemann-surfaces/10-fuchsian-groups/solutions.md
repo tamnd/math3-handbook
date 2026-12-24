@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/solutions.md
-source_hash: "63de36fd"
+source_hash: "924c6faf"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:fuch-quotients
 1. Ta có $\mu = 14$ và $\nu_\infty = 2$. Trong $\mathbb{F}_{13}$, ta có $5^2 = -1$, và $x^2 - x + 1 = 0$ có các nghiệm $4$ và $10$. Vậy $\nu_2 = \nu_3 = 2$, và $g = 1 + \frac{7}{6} - \frac{1}{2} - \frac{2}{3} - 1 = 0$.
 2. Mỗi điểm của $\mathbb{Q} \cup \{ \infty \}$ là một ảnh của $\infty$. Bề rộng là $1$, vì $T \in \Gamma(1)$.
-3. Các phần tử $S$ và $ST$ cấp $2$ và $3$ tác động bên phải trên $\mu$ lớp kề $\Gamma M$. Nếu $S$ hoặc $ST$ cố định $\Gamma M$ thì $\Gamma$ chứa phần tử eliptic $M S M^{-1}$ hoặc $M S T M^{-1}$. Vậy mọi quỹ đạo có $2$ hoặc $3$ phần tử, và $2 \mid \mu$ và $3 \mid \mu$.
+3. Các phần tử $S$ và $ST$ cấp $2$ và $3$ tác động bên phải trên $\mu$ lớp kề $\Gamma M$. Nếu $S$ hoặc $ST$ cố định $\Gamma M$ thì $\Gamma$ chứa phần tử eliptic $M S M^{-1}$ hoặc $M S T M^{-1}$. Vậy mọi quỹ đạo của $S$ có $2$ phần tử và mọi quỹ đạo của $ST$ có $3$ phần tử, và $2 \mid \mu$ và $3 \mid \mu$.
 :::
 
 ::: answer chk:fuch-moduli

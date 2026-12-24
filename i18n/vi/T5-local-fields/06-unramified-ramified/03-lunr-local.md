@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng không phân nhánh của trường địa phương"
 source: content/T5-local-fields/06-unramified-ramified/03-lunr-local.md
-source_hash: "d07b2f48"
+source_hash: "5c76f817"
 translator: agent
 reviewed_by: ""
 ---

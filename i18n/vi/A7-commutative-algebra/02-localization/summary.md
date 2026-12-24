@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/02-localization/summary.md
-source_hash: "89d9126e"
+source_hash: "c99c75b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $S^{-1}A$ | địa phương hóa của một vành A tại một tập nhân S | @sec:lclz-opening |
-| $A_f$ | địa phương hóa của A tại các lũy thừa của f | @sec:lclz-examples |
-| $A_{\mathfrak{p}}$ | địa phương hóa của A tại phần bù của một iđêan nguyên tố p | @sec:lclz-examples |
-| $\operatorname{Supp} M$ | giá của một môđun M, các iđêan nguyên tố p với M_p khác không | @sec:lclz-support |
-| $k(\mathfrak{p})$ | trường thặng dư của một iđêan nguyên tố p, A_p/pA_p | @sec:lclz-fibres |
+| $S^{-1}A$ | địa phương hóa của một vành $A$ tại một tập nhân $S$ | @sec:lclz-opening |
+| $A_f$ | địa phương hóa của $A$ tại các lũy thừa của $f$ | @sec:lclz-examples |
+| $A_{\mathfrak{p}}$ | địa phương hóa của $A$ tại phần bù của một iđêan nguyên tố $\mathfrak{p}$ | @sec:lclz-examples |
+| $\operatorname{Supp} M$ | giá của một môđun $M$, các iđêan nguyên tố $\mathfrak{p}$ với $M_{\mathfrak{p}} \ne 0$ | @sec:lclz-support |
+| $k(\mathfrak{p})$ | trường thặng dư của một iđêan nguyên tố $\mathfrak{p}$, $A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$ | @sec:lclz-fibres |

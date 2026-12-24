@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/12-weyl-character-formula/summary.md
-source_hash: "712b3de8"
+source_hash: "a948fee9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Z}[\Lambda]$, $e^\mu$ | vành nhóm của dàn trọng, và phần tử cơ sở của nó ứng với trọng mu | @sec:wchf-characters |
-| $\operatorname{ch} V$ | đặc trưng hình thức của môđun V | @sec:wchf-characters |
-| $m_\lambda(\mu)$ | bội của trọng mu trong L(lambda) | @sec:wchf-characters |
+| $\mathbb{Z}[\Lambda]$, $e^\mu$ | vành nhóm của dàn trọng, và phần tử cơ sở của nó ứng với trọng $\mu$ | @sec:wchf-characters |
+| $\operatorname{ch} V$ | đặc trưng hình thức của môđun $V$ | @sec:wchf-characters |
+| $m_\lambda(\mu)$ | bội của trọng $\mu$ trong $L(\lambda)$ | @sec:wchf-characters |
 | $\rho$ | vectơ Weyl, một nửa tổng của các nghiệm dương | @sec:wchf-denominator |
-| $\varepsilon(w)$ | dấu của w, định thức của nó trên E | @sec:wchf-denominator |
-| $A_\nu$ | tổng đan dấu của các số hạng sign(w) e^(w nu) trên nhóm Weyl | @sec:wchf-denominator |
+| $\varepsilon(w)$ | dấu của $w$, định thức của nó trên $E$ | @sec:wchf-denominator |
+| $A_\nu$ | tổng đan dấu của các số hạng $\varepsilon(w) e^{w \nu}$ trên nhóm Weyl | @sec:wchf-denominator |
 | $D$ | mẫu thức Weyl | @sec:wchf-denominator |
-| $Z(\mathfrak{g})$ | tâm của đại số bao của g | @sec:wchf-infinitesimal |
-| $\chi_\lambda$ | đặc trưng vô cùng bé của một môđun trọng cao nhất có trọng cao nhất lambda | @sec:wchf-infinitesimal |
-| $\mathcal{E}$ | vành các tổng hình thức của e^mu với các trọng bị chặn trên | @sec:wchf-character-formula |
+| $Z(\mathfrak{g})$ | tâm của đại số bao của $\mathfrak{g}$ | @sec:wchf-infinitesimal |
+| $\chi_\lambda$ | đặc trưng vô cùng bé của một môđun trọng cao nhất có trọng cao nhất $\lambda$ | @sec:wchf-infinitesimal |
+| $\mathcal{E}$ | vành các tổng hình thức của $e^\mu$ với các trọng bị chặn trên | @sec:wchf-character-formula |

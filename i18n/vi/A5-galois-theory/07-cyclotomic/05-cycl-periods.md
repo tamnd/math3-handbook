@@ -1,7 +1,7 @@
 ---
 title: Các chu kỳ Gauss và đa giác đều 17 cạnh
 source: content/A5-galois-theory/07-cyclotomic/05-cycl-periods.md
-source_hash: "bea2583b"
+source_hash: "9d6f70c3"
 translator: agent
 reviewed_by: ""
 ---

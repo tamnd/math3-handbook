@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/09-isogenies/summary.md
-source_hash: "0649089e"
+source_hash: "1e831f88"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,14 +18,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $[n]$ | ánh xạ nhân với n | @sec:isog-isogenies |
-| $\operatorname{Hom}(E, E')$ | các đẳng giống từ E tới E' cùng với ánh xạ không | @sec:isog-isogenies |
-| $\deg(\phi)$ | bậc của một đẳng giống phi | @sec:isog-degree |
-| $c_\phi$ | hằng số r'/s của một đẳng giống phi | @sec:isog-degree |
-| $E/G$ | đường cong ảnh của đẳng giống Vélu có hạt nhân G | @sec:isog-velu |
-| $\hat{\phi}$ | đẳng giống đối ngẫu của một đẳng giống phi | @sec:isog-dual |
-| $\operatorname{End}(E)$ | vành tự đồng cấu của một đường cong eliptic E | @sec:isog-endomorphisms |
-| $e_n$ | cặp ghép Weil trên E[n] | @sec:isog-weil |
-| $\mu_n$ | nhóm các căn bậc n của 1 trong một bao đóng đại số | @sec:isog-weil |
-| $T_\ell(E)$ | môđun Tate của E tại số nguyên tố l | @sec:isog-weil |
+| $[n]$ | ánh xạ nhân với $n$ | @sec:isog-isogenies |
+| $\operatorname{Hom}(E, E')$ | các đẳng giống từ $E$ tới $E'$ cùng với ánh xạ không | @sec:isog-isogenies |
+| $\deg(\phi)$ | bậc của một đẳng giống $\phi$ | @sec:isog-degree |
+| $c_\phi$ | hằng số $r'/s$ của một đẳng giống $\phi$ | @sec:isog-degree |
+| $E/G$ | đường cong ảnh của đẳng giống Vélu có hạt nhân $G$ | @sec:isog-velu |
+| $\hat{\phi}$ | đẳng giống đối ngẫu của một đẳng giống $\phi$ | @sec:isog-dual |
+| $\operatorname{End}(E)$ | vành tự đồng cấu của một đường cong eliptic $E$ | @sec:isog-endomorphisms |
+| $e_n$ | cặp ghép Weil trên $E[n]$ | @sec:isog-weil |
+| $\mu_n$ | nhóm các căn bậc $n$ của 1 trong một bao đóng đại số | @sec:isog-weil |
+| $T_\ell(E)$ | môđun Tate của $E$ tại số nguyên tố $\ell$ | @sec:isog-weil |
 | $\rho_\ell$ | tác động Galois trên môđun Tate | @sec:isog-weil |

@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Zorn trong thực hành
 source: content/F3-set-theory/07-axiom-of-choice/05-cho-uses.md
-source_hash: "433b1e25"
+source_hash: "84330300"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ for len(out) < p.N {
 return out
 ```
 
-@fig:cho-szpilrajn cho thấy kết quả trên các ước của $12$. Cùng gói đó đếm các mở rộng tuyến tính của một poset có $n$ điểm, duyệt qua $2^n$ tập đóng xuống dưới. Các ước của $12$ có $5$ mở rộng như thế. Với các tập vô hạn, bổ đề Zorn thay cho vòng lặp.
+@fig:cho-szpilrajn cho thấy kết quả trên các ước của $12$. Cùng gói đó đếm các mở rộng tuyến tính của một poset có $n$ điểm, duyệt qua các tập đóng xuống dưới, có nhiều nhất $2^n$ tập. Các ước của $12$ có $5$ mở rộng như thế. Với các tập vô hạn, bổ đề Zorn thay cho vòng lặp.
 
 ::: figure fig:cho-szpilrajn {fig=f3-cho-szpilrajn width=0.55}
 Các ước của $12$ được sắp theo quan hệ chia hết, và mở rộng tuyến tính $1, 2, 3, 4, 6, 12$ mà @alg:cho-linear-extension cho. Thứ tự chia hết có tất cả $5$ mở rộng tuyến tính.

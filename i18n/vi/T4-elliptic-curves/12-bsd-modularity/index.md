@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết Birch và Swinnerton-Dyer và định lý modula"
 source: content/T4-elliptic-curves/12-bsd-modularity/index.md
-source_hash: "983d9f08"
+source_hash: "f04a3353"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Khoảng năm 1960, Birch và Swinnerton-Dyer đếm số điểm của các đ�
 Lôgarit của $\prod_{p \le X} N_p/p$, trên các số nguyên tố có rút gọn tốt, theo $\log\log X$ với 21 cận $X = 10^{k/4}$ từ $10$ đến $10^6$. Bốn đường cong có độ dẫn 11, 37, 389 và 5077 và hạng 0, 1, 2 và 3. Các đường nét đứt có hệ số góc 0, 1, 2 và 3 được vẽ qua điểm cuối cùng của mỗi đường cong.
 :::
 
-Về hình thức, tích này là giá trị tại $s = 1$ của hàm L của đường cong. Birch và Swinnerton-Dyer phỏng đoán rằng cấp của không điểm của $L(E, s)$ tại $s = 1$ bằng hạng, và họ dự đoán hệ số đầu. Giả thuyết này còn mở, và nó là một trong các Bài toán Thiên niên kỷ của Viện Clay.
+Về hình thức, tích này là giá trị tại $s = 1$ của hàm L của đường cong. Birch và Swinnerton-Dyer phỏng đoán rằng cấp của không điểm của $L(E, s)$ tại $s = 1$ bằng hạng, và họ dự đoán hệ số đầu. Giả thuyết này chưa được chứng minh trong trường hợp tổng quát, và nó là một trong các Bài toán Thiên niên kỷ của Viện Clay.
 
 Hàm L có nghĩa tại $s = 1$ vì các đường cong eliptic trên $\mathbb{Q}$ là modula: hàm L của chúng là hàm L của các dạng cusp trọng số 2. Wiles, Taylor, Breuil, Conrad và Diamond chứng minh điều này từ năm 1995 đến năm 2001, và trường hợp nửa ổn định của nó chứng minh định lý lớn Fermat. Chương này phát biểu cả hai kết quả, kiểm tra chúng trên các đường cong có độ dẫn 11 và 37, và phác thảo chứng minh định lý lớn Fermat.
 

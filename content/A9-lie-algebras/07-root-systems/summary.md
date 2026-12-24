@@ -17,17 +17,17 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\langle v, \alpha \rangle$ | the number 2(v, alpha)/(alpha, alpha), linear in v | @sec:rsys-axioms |
-| $s_\alpha$ | the reflection in the hyperplane orthogonal to alpha | @sec:rsys-axioms |
-| $\Phi$ | a root system in the Euclidean space E | @sec:rsys-axioms |
-| $\alpha^\vee$ | the coroot 2 alpha/(alpha, alpha) of a root alpha | @sec:rsys-axioms |
+| $\langle v, \alpha \rangle$ | the number $2(v, \alpha)/(\alpha, \alpha)$, linear in $v$ | @sec:rsys-axioms |
+| $s_\alpha$ | the reflection in the hyperplane orthogonal to $\alpha$ | @sec:rsys-axioms |
+| $\Phi$ | a root system in the Euclidean space $E$ | @sec:rsys-axioms |
+| $\alpha^\vee$ | the coroot $2 \alpha/(\alpha, \alpha)$ of a root $\alpha$ | @sec:rsys-axioms |
 | $\Phi^\vee$ | the dual root system, the set of the coroots | @sec:rsys-axioms |
 | $\Delta$ | a base of a root system | @sec:rsys-bases |
 | $\Phi^+$ | the set of the positive roots for a base | @sec:rsys-bases |
 | $\Phi^-$ | the set of the negative roots for a base | @sec:rsys-bases |
-| $P_\alpha$ | the hyperplane orthogonal to a root alpha | @sec:rsys-chambers |
+| $P_\alpha$ | the hyperplane orthogonal to a root $\alpha$ | @sec:rsys-chambers |
 | $C(\Delta)$ | the fundamental chamber of a base | @sec:rsys-chambers |
-| $\operatorname{ht}(\beta)$ | the height of a root beta, the sum of its coefficients | @sec:rsys-heights |
+| $\operatorname{ht}(\beta)$ | the height of a root $\beta$, the sum of its coefficients | @sec:rsys-heights |
 | $Q$ | the root lattice | @sec:rsys-heights |
 | $G_2$ | the root system of rank 2 with 12 roots | @sec:rsys-rank-two |
-| $A_n$, $B_n$, $C_n$, $D_n$ | the classical root systems of rank n | @sec:rsys-classical |
+| $A_n$, $B_n$, $C_n$, $D_n$ | the classical root systems of rank $n$ | @sec:rsys-classical |

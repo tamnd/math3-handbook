@@ -78,7 +78,7 @@ A. L. Toom split each number into three parts in 1963 [@knuth1997, Section 4.3.3
 A. Schönhage and V. Strassen multiplied in 1971 with $O(n \log n \log \log n)$ bit operations [@schonhage1971]. Their method uses the fast Fourier transform of @sec:dac-fft. D. Harvey and J. van der Hoeven reached $O(n \log n)$ bit operations in 2021 [@harvey2021]. @fig:dac-multiplication-history shows the exponents by year.
 
 ::: figure fig:dac-multiplication-history {fig=d12-dac-multiplication-history width=0.8}
-The exponent of the best known method to multiply two numbers of $n$ digits, by year. It is 2 for the school method, $\log_2 3$ for Karatsuba (1962) and $\log_3 5$ for Toom (1963). It is 1 with the factors $\log n \log \log n$ (1971) and $\log n$ (2021). The dashed curve shows the exponents $\log_k(2k - 1)$ of Toom's splitting into $k$ parts, which is drawn without dates.
+The exponent of the best known method to multiply two numbers of $n$ digits, by year up to 2021. It is 2 for the school method, $\log_2 3$ for Karatsuba (1962) and $\log_3 5$ for Toom (1963). It is 1 with the factors $\log n \log \log n$ (1971) and $\log n$ (2021). The dashed curve shows the exponents $\log_k(2k - 1)$ of Toom's splitting into $k$ parts, which is drawn without dates.
 :::
 
 ::: check chk:dac-karatsuba

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/01-categories/summary.md
-source_hash: "811615d5"
+source_hash: "fa446ab7"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,28 +21,28 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{ob} \mathcal{C}$ | lớp các vật của một phạm trù C | @sec:cat-definition |
-| $\mathcal{C}(X, Y)$ | tập hom của một phạm trù C, tức là tập các cấu xạ của nó từ X đến Y, viết là C(X, Y) | @sec:cat-definition |
-| $\operatorname{Hom}(X, Y)$ | tập hom của hai vật của một phạm trù, tức là tập các cấu xạ từ X đến Y | @sec:cat-definition |
+| $\operatorname{ob} \mathcal{C}$ | lớp các vật của một phạm trù $\mathcal{C}$ | @sec:cat-definition |
+| $\mathcal{C}(X, Y)$ | tập hom của một phạm trù $\mathcal{C}$, tức là tập các cấu xạ của nó từ $X$ đến $Y$ | @sec:cat-definition |
+| $\operatorname{Hom}(X, Y)$ | tập hom của hai vật của một phạm trù, tức là tập các cấu xạ từ $X$ đến $Y$ | @sec:cat-definition |
 | $g \circ f$ | hợp thành của hai cấu xạ của một phạm trù, trước là cấu xạ bên phải rồi đến cấu xạ bên trái | @sec:cat-definition |
-| $1_X$ | cấu xạ đồng nhất của một vật X, viết là 1_X | @sec:cat-definition |
+| $1_X$ | cấu xạ đồng nhất của một vật $X$ | @sec:cat-definition |
 | $\mathsf{Set}$ | phạm trù các tập và các hàm | @sec:cat-definition |
 | $\mathsf{Grp}$ | phạm trù các nhóm và các đồng cấu nhóm | @sec:cat-definition |
 | $\mathsf{Ab}$ | phạm trù các nhóm abel và các đồng cấu nhóm | @sec:cat-definition |
 | $\mathsf{Ring}$ | phạm trù các vành và các đồng cấu vành | @sec:cat-definition |
 | $\mathsf{CRing}$ | phạm trù các vành giao hoán và các đồng cấu vành | @sec:cat-definition |
-| $\mathsf{Vect}_K$ | phạm trù các không gian vectơ trên một trường K và các ánh xạ tuyến tính, viết là Vect_K | @sec:cat-definition |
-| $\mathsf{Mod}_R$ | phạm trù các môđun trên một vành R và các đồng cấu môđun, viết là Mod_R | @sec:cat-definition |
+| $\mathsf{Vect}_K$ | phạm trù các không gian vectơ trên một trường $K$ và các ánh xạ tuyến tính | @sec:cat-definition |
+| $\mathsf{Mod}_R$ | phạm trù các môđun trên một vành $R$ và các đồng cấu môđun | @sec:cat-definition |
 | $\mathsf{Top}$ | phạm trù các không gian tôpô và các ánh xạ liên tục | @sec:cat-definition |
 | $\mathsf{Pos}$ | phạm trù các tập sắp thứ tự bộ phận và các ánh xạ đơn điệu | @sec:cat-definition |
 | $\mathsf{Mon}$ | phạm trù các vị nhóm và các đồng cấu vị nhóm | @sec:cat-definition |
-| $\mathsf{B}M$ | phạm trù một vật của một vị nhóm M, viết là B M | @sec:cat-small |
-| $\mathrm{Mat}_K$ | phạm trù ma trận trên một trường K, viết là Mat_K | @sec:cat-small |
+| $\mathsf{B}M$ | phạm trù một vật của một vị nhóm $M$ | @sec:cat-small |
+| $\mathrm{Mat}_K$ | phạm trù ma trận trên một trường $K$ | @sec:cat-small |
 | $\mathsf{1}$ | phạm trù có một vật và một cấu xạ | @sec:cat-small |
 | $\mathsf{2}$ | phạm trù có hai vật 0 và 1 và, ngoài các cấu xạ đồng nhất, một cấu xạ từ 0 đến 1 | @sec:cat-small |
-| $\mathsf{3}$ | phạm trù của thứ tự 0 < 1 < 2, có sáu cấu xạ | @sec:cat-small |
+| $\mathsf{3}$ | phạm trù của thứ tự $0 < 1 < 2$, có sáu cấu xạ | @sec:cat-small |
 | $X \cong Y$ | hai vật của một phạm trù đẳng cấu với nhau | @sec:cat-isomorphisms |
 | $\mathsf{Haus}$ | phạm trù các không gian Hausdorff và các ánh xạ liên tục | @sec:cat-mono-epi |
-| $\mathcal{C}^{\mathrm{op}}$ | phạm trù đối của một phạm trù C, viết là C^op | @sec:cat-constructions |
-| $\mathcal{C}/X$ | phạm trù lát cắt của một phạm trù C trên một vật X, viết là C/X | @sec:cat-constructions |
+| $\mathcal{C}^{\mathrm{op}}$ | phạm trù đối của một phạm trù $\mathcal{C}$ | @sec:cat-constructions |
+| $\mathcal{C}/X$ | phạm trù lát cắt của một phạm trù $\mathcal{C}$ trên một vật $X$ | @sec:cat-constructions |
 | $\mathsf{FinSet}$ | phạm trù các tập hữu hạn và các hàm | @sec:cat-constructions |

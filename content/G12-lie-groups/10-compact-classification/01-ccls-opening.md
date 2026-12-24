@@ -34,7 +34,7 @@ The coroots of $G_0$ are $(\pm1, 0)$ and $(0, \pm1)$, and they do not change eit
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee , $$ {#eq:ccls-first-pi1}
 where $\mathbb{Z}\Phi^\vee$ is the lattice that the coroots generate. In Section 10.3 this becomes a theorem for all compact connected groups.
 
-The table also shows how to see that $SO(4)$ and $SO(3) \times SU(2)$ differ. In both cases $X_*(T)$ has one more class than $\mathbb{Z}\Phi^\vee$. For $SO(3) \times SU(2)$ the new class contains half a coroot. For $SO(4)$ it does not. So we need the lattice together with the position of the coroots in it.
+The table also shows how to see that $SO(4)$ and $SO(3) \times SU(2)$ differ. In both cases $X_*(T)$ consists of $\mathbb{Z}\Phi^\vee$ and one more class modulo $\mathbb{Z}\Phi^\vee$. For $SO(3) \times SU(2)$ the new class contains half a coroot. For $SO(4)$ it does not. So we need the lattice together with the position of the coroots in it.
 
 ::: pitfall pit:ccls-same-invariants (Groups with the same invariants)
 Two compact connected groups can have isomorphic Lie algebras, isomorphic centers and isomorphic fundamental groups, and still differ. An example is the pair $SO(4)$ and $SO(3) \times SU(2)$.

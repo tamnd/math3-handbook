@@ -1,0 +1,10 @@
+key: tyrrell2023
+type: article
+authors: [Fred Tyrrell]
+title: "New lower bounds for cap sets"
+journal: Discrete Analysis
+year: 2023
+pages: "20"
+arxiv: "2209.10045"
+open: true
+note: Improves the lower bound of Edel for the growth rate of cap sets. The preprint is from September 2022.

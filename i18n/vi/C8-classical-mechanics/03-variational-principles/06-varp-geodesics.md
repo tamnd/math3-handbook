@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động tự do và đường trắc địa"
 source: content/C8-classical-mechanics/03-variational-principles/06-varp-geodesics.md
-source_hash: "1dad80fd"
+source_hash: "30620c3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ (q^k)'' + \sum_{i,j} \Gamma^k_{ij}\,(q^i)'(q^j)' = 0 , \qquad \Gamma^k_{ij} =
 
 Độ dài $L_g(\gamma) = \int \lvert\gamma'\rvert_g \, dt$ của @eq:tlie-length có Lagrangian $\lvert v \rvert_g$, trơn ở những chỗ $v \ne 0$. Vậy ta có thể hỏi một đường cong chính quy có dừng đối với độ dài hay không, với các biến phân của @def:varp-action. Độ dài không phụ thuộc vào tham số, còn tác dụng thì có.
 
-::: proposition prop:varp-free-motion (Chuyển động tự do là chuyển động trắc địa)
+::: proposition prop:varp-free-motion (Chuyển động tự do là chuyển động trắc địa) {lean="none: Mathlib không có đường trắc địa của một mêtric Riemann"}
 Cho $\gamma \colon [a, b] \to Q$ là trơn.
 
 1. Nếu $\gamma$ là một chuyển động tự do, thì tốc độ $\lvert\gamma'\rvert_g$ của nó không đổi.
@@ -55,7 +55,7 @@ $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
 ::: lean def:varp-jacobi-metric
 :::
 
-::: theorem thm:varp-jacobi-metric (Các chuyển động có cùng năng lượng là đường trắc địa)
+::: theorem thm:varp-jacobi-metric (Các chuyển động có cùng năng lượng là đường trắc địa) {lean="none: Mathlib không có đường trắc địa của một mêtric Riemann"}
 Cho $\gamma \colon [a, b] \to Q_E$ là một đường cong trơn có $\frac12\lvert\gamma'(t)\rvert_g^2 + U(\gamma(t)) = E$ với mọi $t$. Khi đó $\gamma$ là một chuyển động của hệ tự nhiên khi và chỉ khi $\gamma$ là dừng đối với độ dài của mêtric Jacobi $g_E$.
 :::
 

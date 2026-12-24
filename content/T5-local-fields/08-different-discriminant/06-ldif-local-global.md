@@ -27,7 +27,7 @@ The theorem turns each result on complete fields into a result on number fields.
 To use the theorem we need the completions. If $E = \mathbb{Q}(a)$ and $h(x)$ is the minimal polynomial of $a$, they come from the factors of $h(x)$ over $\mathbb{Q}_p$. The polynomial also gives an upper bound for the exponent.
 
 ::: corollary cor:ldif-factors (Factors of the polynomial) {lean="none: the proof needs the local form of the different, which Mathlib does not have"}
-Let $a \in \mathcal{O}_E$ with $E = \mathbb{Q}(a)$, and let $h = h_1 \cdots h_g$ be the factorization of its minimal polynomial in monic irreducible polynomials over $\mathbb{Q}_p$. Let $L_j = \mathbb{Q}_p[x]/(h_j)$. Then
+Let $a \in \mathcal{O}_E$ with $E = \mathbb{Q}(a)$, and let $h = h_1 \cdots h_g$ be the factorization of its minimal polynomial into monic irreducible polynomials over $\mathbb{Q}_p$. Let $L_j = \mathbb{Q}_p[x]/(h_j)$. Then
 $$ v_p(d_E) = \sum_{j = 1}^g v_p(\mathfrak{d}_{L_j/\mathbb{Q}_p}) , \qquad v_p(\operatorname{disc}h) = \sum_{j = 1}^g v_p(\operatorname{disc}h_j) + 2\sum_{i < j} v_p(\operatorname{Res}(h_i, h_j)) . $$ {#eq:ldif-factors}
 Here $\operatorname{Res}(h_i, h_j)$ is the [[resultant]] of the two polynomials.
 :::

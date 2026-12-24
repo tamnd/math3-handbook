@@ -1,0 +1,12 @@
+key: rosenblum1957
+type: article
+authors: [Marvin Rosenblum]
+title: "Perturbation of the continuous spectrum and unitary equivalence"
+journal: Pacific Journal of Mathematics
+volume: 7
+number: 1
+year: 1957
+pages: 997-1010
+doi: 10.2140/pjm.1957.7.997
+open: true
+note: Proves that the absolutely continuous parts of two self-adjoint operators are unitarily equivalent under a perturbation of trace class, independently of Kato.

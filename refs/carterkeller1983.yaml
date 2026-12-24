@@ -1,0 +1,12 @@
+key: carterkeller1983
+type: article
+authors: [David Carter, Gordon Keller]
+title: "Bounded elementary generation of $SL_n(\\mathcal{O})$"
+journal: American Journal of Mathematics
+volume: 105
+number: 3
+year: 1983
+pages: 673-687
+doi: 10.2307/2374319
+open: false
+note: Each matrix of SL(n) over the ring of integers of a number field is a product of a bounded number of elementary matrices, for n at least 3.

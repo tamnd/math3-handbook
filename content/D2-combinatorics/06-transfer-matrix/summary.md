@@ -17,4 +17,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $c_{w}(x)$ | the correlation polynomial c_w(x) of a word w, the sum of the x^i over the shifts i at which w agrees with itself | @sec:tfm-automata |
+| $c_{w}(x)$ | the correlation polynomial $c_w(x)$ of a word $w$, the sum of the $x^i$ over the shifts $i$ at which $w$ agrees with itself | @sec:tfm-automata |

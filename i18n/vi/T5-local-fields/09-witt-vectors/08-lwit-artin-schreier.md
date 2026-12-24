@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng cyclic bậc p^n"
 source: content/T5-local-fields/09-witt-vectors/08-lwit-artin-schreier.md
-source_hash: "5a91946a"
+source_hash: "40ec4838"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/13-groebner-bases/summary.md
-source_hash: "657b6ee1"
+source_hash: "418b7251"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathrm{LT}(f)$ | hạng tử cao nhất của một đa thức khác không f, kèm hệ số của nó | @sec:grob-orders |
-| $\mathrm{LM}(f)$ | đơn thức cao nhất của một đa thức khác không f, có hệ số 1 | @sec:grob-orders |
-| $\mathrm{LC}(f)$ | hệ số cao nhất của một đa thức khác không f | @sec:grob-orders |
-| $\operatorname{in}(I)$ | iđêan khởi đầu của một iđêan I, sinh bởi các đơn thức cao nhất của các phần tử khác không của nó | @sec:grob-orders |
-| $S(f, g)$ | S-đa thức của hai đa thức khác không f và g | @sec:grob-buchberger |
-| $I_l$ | iđêan khử thứ l của I, gồm các phần tử của nó không có x_1, ..., x_l | @sec:grob-elimination |
+| $\mathrm{LT}(f)$ | hạng tử cao nhất của một đa thức khác không $f$, kèm hệ số của nó | @sec:grob-orders |
+| $\mathrm{LM}(f)$ | đơn thức cao nhất của một đa thức khác không $f$, có hệ số 1 | @sec:grob-orders |
+| $\mathrm{LC}(f)$ | hệ số cao nhất của một đa thức khác không $f$ | @sec:grob-orders |
+| $\operatorname{in}(I)$ | iđêan khởi đầu của một iđêan $I$, sinh bởi các đơn thức cao nhất của các phần tử khác không của nó | @sec:grob-orders |
+| $S(f, g)$ | S-đa thức của hai đa thức khác không $f$ và $g$ | @sec:grob-buchberger |
+| $I_l$ | iđêan khử thứ $l$ của $I$, gồm các phần tử của nó không có $x_1, \dots, x_l$ | @sec:grob-elimination |

@@ -14,6 +14,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{A}(z)$ | the signed area of a closed curve z, one half of the integral of x y' - y x' over a period | @sec:fwrk-isoperimetric |
-| $H_t$ | the heat kernel on the circle at time t, the sum of e^{-n^2 t} e^{i n theta} over all n | @sec:fwrk-heat-kernel |
-| $T_N$ | the de la Vallée Poussin kernel 2 F_{2N+1} - F_N | @sec:fwrk-nowhere |
+| $\mathcal{A}(z)$ | the signed area of a closed curve $z$, one half of the integral of $x y' - y x'$ over a period | @sec:fwrk-isoperimetric |
+| $H_t$ | the heat kernel on the circle at time $t$, the sum of $e^{-n^2 t} e^{i n \theta}$ over all $n$ | @sec:fwrk-heat-kernel |
+| $T_N$ | the de la Vallée Poussin kernel $2 F_{2N+1} - F_N$ | @sec:fwrk-nowhere |

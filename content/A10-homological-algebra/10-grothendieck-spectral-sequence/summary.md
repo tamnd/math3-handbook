@@ -18,8 +18,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{inf}$ | the inflation from a quotient group to the group | @sec:grss-normal-subgroup |
-| $[F, R]$ | the subgroup that the commutators of the elements of F and of R generate | @sec:grss-hopf |
-| $U_{i_0 \dots i_p}$ | the intersection of p + 1 sets of an open cover | @sec:grss-leray |
-| $\check{C}^p(\mathcal{U}, \mathcal{G})$ | the Čech cochains of degree p of an open cover with values in a presheaf | @sec:grss-leray |
-| $\check{H}^p(\mathcal{U}, \mathcal{G})$ | the Čech cohomology of degree p of an open cover with values in a presheaf | @sec:grss-leray |
-| $\mathcal{H}^q(\mathcal{F})$ | the presheaf of the groups H^q(V, F) of a sheaf F | @sec:grss-leray |
+| $[F, R]$ | the subgroup that the commutators of the elements of $F$ and of $R$ generate | @sec:grss-hopf |
+| $U_{i_0 \dots i_p}$ | the intersection of $p + 1$ sets of an open cover | @sec:grss-leray |
+| $\check{C}^p(\mathcal{U}, \mathcal{G})$ | the Čech cochains of degree $p$ of an open cover with values in a presheaf | @sec:grss-leray |
+| $\check{H}^p(\mathcal{U}, \mathcal{G})$ | the Čech cohomology of degree $p$ of an open cover with values in a presheaf | @sec:grss-leray |
+| $\mathcal{H}^q(\mathcal{F})$ | the presheaf of the groups $H^q(V, \mathcal{F})$ of a sheaf $\mathcal{F}$ | @sec:grss-leray |

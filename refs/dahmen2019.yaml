@@ -1,0 +1,13 @@
+key: dahmen2019
+type: inproceedings
+authors: [Sander R. Dahmen, Johannes Hölzl, Robert Y. Lewis]
+title: Formalizing the solution to the cap set problem
+booktitle: 10th International Conference on Interactive Theorem Proving (ITP 2019)
+series: LIPIcs
+volume: 141
+pages: 15:1-15:19
+publisher: Schloss Dagstuhl
+year: 2019
+doi: 10.4230/LIPIcs.ITP.2019.15
+open: true
+note: Checks the bound of Ellenberg and Gijswijt for cap sets in the proof assistant Lean.

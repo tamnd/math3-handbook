@@ -12,5 +12,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{N}$ | the Baire space of sequences, the product of countably many copies of the discrete space N | @sec:cplt-polish |
-| $U[x]$ | the set of the points y with (x, y) in the entourage U, as U[x] | @sec:cplt-uniform |
+| $\mathcal{N}$ | the Baire space of sequences, the product of countably many copies of the discrete space $\mathbb{N}$ | @sec:cplt-polish |
+| $U[x]$ | the set of the points $y$ with $(x, y)$ in the entourage $U$ | @sec:cplt-uniform |

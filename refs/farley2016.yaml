@@ -1,0 +1,13 @@
+key: farley2016
+type: chapter
+authors: [Daniel Farley]
+title: "A proof of Sageev's theorem on hyperplanes in CAT(0) cubical complexes"
+booktitle: Topology and Geometric Group Theory
+year: 2016
+series: Springer Proceedings in Mathematics & Statistics 184
+publisher: Springer
+address: Cham
+pages: 127-142
+doi: 10.1007/978-3-319-43674-6_4
+open: false
+note: A proof that the hyperplanes of a CAT(0) cube complex do not cross themselves and separate the space into two parts. arXiv 0909.0968.

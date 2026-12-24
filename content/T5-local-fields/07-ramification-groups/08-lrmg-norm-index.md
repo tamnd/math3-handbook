@@ -71,7 +71,7 @@ The norm on the levels of the units for the break $t = 2$ and $p = 2$, as for $\
 :::
 
 ::: proof of=thm:lrmg-norm-index
-It remains the case of a totally ramified extension with $r = p$.
+There remains the case of a totally ramified extension with $r = p$.
 
 *The group $U_K^{(t + 1)}$ consists of norms.* Let $u \in U_K^{(m)}$ with $m > t$. Since $N_m$ is surjective, there is a $w_m \in U_L^{(\psi(m))}$ with $u \cdot N(w_m)^{-1} \in U_K^{(m + 1)}$. We continue with this quotient. The product $w = w_mw_{m + 1} \cdots$ converges by @prop:lcdv-filtration. The norm is continuous, because it is a product of the continuous maps $\sigma$. So $N(w) = u$.
 

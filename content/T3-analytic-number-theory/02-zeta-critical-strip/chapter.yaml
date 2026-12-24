@@ -2,4 +2,4 @@ title: The Riemann zeta function in the critical strip
 budget: 33
 concepts: [critical-strip, critical-line-zeta, nontrivial-zero, trivial-zero, periodic-bernoulli-function, complex-stirling-formula, phragmen-lindelof-strip, convexity-bound, riemann-xi-function]
 figures: [t3-anzf-opening, t3-anzf-poisson, t3-anzf-bernoulli, t3-anzf-em-error, t3-anzf-stirling, t3-anzf-factor, t3-anzf-growth, t3-anzf-product, t3-anzf-hardy-z]
-sources: [apery1979, bourgain2017, davenport2000, edwards1974, gram1903, hadamard1893, lindelof1908, mathlib2026, phragmenlindelof1908, riemann1859, siegel1932, titchmarsh1986, vonmangoldt1895]
+sources: [apery1979, bourgain2017, davenport2000, edwards1974, gram1903, hadamard1893, lindelof1908, mathlib2026, openai2026q, phragmenlindelof1908, riemann1859, siegel1932, titchmarsh1986, vonmangoldt1895]

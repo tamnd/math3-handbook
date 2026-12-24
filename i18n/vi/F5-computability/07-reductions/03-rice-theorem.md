@@ -1,7 +1,7 @@
 ---
 title: Định lý Rice
 source: content/F5-computability/07-reductions/03-rice-theorem.md
-source_hash: "c32262af"
+source_hash: "a1955fdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Trong cả hai trường hợp, @prop:rice-transitive và @prop:rice-down cho th
 @fig:rice-rice vẽ hai chương trình. Chứng minh không dùng gì về $A$ ngoài một chỉ số ở bên trong và một chỉ số ở bên ngoài, nên nó giải quyết mọi câu hỏi về hàm cùng một lúc. $\varphi_e$ có toàn phần không, có là hằng không, có miền xác định hữu hạn không, có nhận giá trị $7$ không, có là một đa thức không, hay có bằng một hàm cho trước không: không câu hỏi nào trong số đó quyết định được từ $e$.
 
 ::: figure fig:rice-rice {fig=f5-rice-rice width=0.9}
-Chương trình $P_{h(x)}$ trong chứng minh định lý Rice, với $u \notin A$ và $a \in A$. Trước hết nó chạy $P_x$ trên $x$. Nếu lần chạy đó dừng, $P_{h(x)}$ tiếp tục tính $\varphi_a$, một phần tử của $A$; nếu không, nó không tính gì cả, giống như $P_u$. Một bộ quyết định cho $A$ sẽ phân biệt được hai trường hợp.
+Chương trình $P_{h(x)}$ trong chứng minh định lý Rice, với $u \notin A$ và $a \in A$. Trước hết nó chạy $P_x$ trên $x$. Nếu lần chạy đó dừng, $P_{h(x)}$ tiếp tục tính $\varphi_a$, với $a \in A$; nếu không, nó không tính gì cả, giống như $P_u$. Một bộ quyết định cho $A$ sẽ phân biệt được hai trường hợp.
 :::
 
 ## Điều định lý không nói

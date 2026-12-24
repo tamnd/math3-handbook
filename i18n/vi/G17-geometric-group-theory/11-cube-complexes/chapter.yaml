@@ -1,0 +1,9 @@
+title: "Phức lập phương và nhóm Artin vuông góc"
+budget: 26
+concepts: [cube-complex, flag-complex, hyperplane-cube-complex, right-angled-artin-group, salvetti-complex, special-cube-complex, local-isometry-cube-complex, separable-subgroup]
+figures: [g17-spcc-opening, g17-spcc-flag, g17-spcc-hyperplanes, g17-spcc-salvetti, g17-spcc-pathologies, g17-spcc-special, g17-spcc-completion, g17-spcc-chain]
+sources: [baudisch1981, salvetti1987, gromov1987, sageev1995, davisjanuszkiewicz2000, charney2007, haglund2008, haglundwise2008, kahnmarkovic2012, bergeronwise2012, agol2013, farley2016, wise2021, bridsonhaefliger1999, drutukapovich2018, mathlib2026]
+source: content/G17-geometric-group-theory/11-cube-complexes/chapter.yaml
+source_hash: "f765e0f1"
+translator: agent
+reviewed_by: ""

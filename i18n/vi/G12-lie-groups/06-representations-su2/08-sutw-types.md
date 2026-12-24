@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn thực và biểu diễn quaternion"
 source: content/G12-lie-groups/06-representations-su2/08-sutw-types.md
-source_hash: "7a768688"
+source_hash: "92a7f8a2"
 translator: agent
 reviewed_by: ""
 ---

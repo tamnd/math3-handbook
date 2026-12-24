@@ -163,7 +163,7 @@ The word `noncomputable` is necessary. Without it, Lean refuses the definition:
 error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Classical.choose', which is 'noncomputable'
 ```
 
-A proof of `∃ a, f a = b` is a proposition, and by proof irrelevance (Section 3.7) all its proofs are equal. So no program can read the witness out of it, and `Classical.choose` has no code that `#eval` could run. Mathlib has this construction as `Equiv.ofBijective`. When you can write the inverse as a formula, as for `F4.shift`, write the `Equiv` by hand: then it computes, and `#eval` works.
+The statement `∃ a, f a = b` is a proposition, and by proof irrelevance (Section 3.7) all its proofs are equal. So no program can read the witness out of it, and `Classical.choose` has no code that `#eval` could run. Mathlib has this construction as `Equiv.ofBijective`. When you can write the inverse as a formula, as for `F4.shift`, write the `Equiv` by hand: then it computes, and `#eval` works.
 
 Mathlib also has the inverse of an injective map on its range, `Function.invFun`, again by choice. For a nonempty `α` and an injective `f`, the lemma `Function.leftInverse_invFun` says `Function.invFun f (f a) = a`.
 

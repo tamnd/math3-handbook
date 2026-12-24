@@ -57,7 +57,7 @@ For $x = (1, 1)$ and $y = (2, 1)$ this is $\frac{1}{2\pi} \log \frac{\sqrt5 \cdo
 A corner of $60°$ needs five images, and an angle $\frac{\pi}{k}$ needs $2k - 1$. For most angles the images never close up, or one of them falls into the region itself. For a slab between two planes there is an infinite series of images.
 
 ::: check chk:pgn-half-space
-1. A unit charge sits at the height $a$ above a conducting plane in $\mathbb{R}^3$. Where is the charge density on the plane largest, and what is it there?
+1. A unit charge sits at the height $a$ above a conducting plane in $\mathbb{R}^3$. Where is the charge density on the plane largest in size, and what is it there?
 2. What is $\int_{|y| < x_n} P(x, y) \, dy$ for $x = (0, x_n)$ and $n = 2$?
 3. Let $g \to 0$ as $|y| \to \infty$. Show that $u(0, x_n) \to 0$ as $x_n \to \infty$.
 :::

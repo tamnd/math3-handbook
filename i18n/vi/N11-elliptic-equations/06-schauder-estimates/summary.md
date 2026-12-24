@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/06-schauder-estimates/summary.md
-source_hash: "4dbf7c29"
+source_hash: "00ef5084"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ reviewed_by: ""
 | --- | --- | --- |
 | $L$ | một toán tử eliptic cấp hai | @sec:esc-interior |
 | $\Lambda$ | một cận cho chuẩn của các hệ số của một toán tử trong một không gian Hölder | @sec:esc-interior |
-| $C^{m,\gamma}(\bar U)$ | các hàm có các đạo hàm tới cấp m, trong đó các đạo hàm cấp m liên tục Hölder | @sec:esc-spaces |
-| $[u]_\gamma$ | nửa chuẩn Hölder của u với số mũ gamma | @sec:esc-spaces |
-| $J(g, E)$ | tích phân trên E của bình phương khoảng cách từ g tới trung bình của nó, viết là J(g, E) | @sec:esc-campanato |
-| $J_n(g, E)$ | tích phân nhỏ nhất trên E của bình phương khoảng cách từ g tới một bội của vectơ đơn vị cuối cùng, viết là J_n(g, E) | @sec:esc-boundary |
-| $L_t$ | toán tử (1 - t) L_0 + t L_1 giữa hai toán tử | @sec:esc-continuity |
+| $C^{m,\gamma}(\bar U)$ | các hàm có các đạo hàm tới cấp $m$, trong đó các đạo hàm cấp $m$ liên tục Hölder | @sec:esc-spaces |
+| $[u]_\gamma$ | nửa chuẩn Hölder của $u$ với số mũ $\gamma$ | @sec:esc-spaces |
+| $J(g, E)$ | tích phân trên $E$ của bình phương khoảng cách từ $g$ tới trung bình của nó | @sec:esc-campanato |
+| $J_n(g, E)$ | tích phân nhỏ nhất trên $E$ của bình phương khoảng cách từ $g$ tới một bội của vectơ đơn vị cuối cùng | @sec:esc-boundary |
+| $L_t$ | toán tử $(1 - t) L_0 + t L_1$ giữa hai toán tử | @sec:esc-continuity |

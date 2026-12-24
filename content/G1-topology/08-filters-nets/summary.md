@@ -14,4 +14,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{N}(x)$ | the neighbourhood filter of a point x | @sec:fil-filters |
+| $\mathcal{N}(x)$ | the neighbourhood filter of a point $x$ | @sec:fil-filters |

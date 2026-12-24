@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G2-classical-geometry/11-disc-half-plane/solutions.md
-source_hash: "fb036f33"
+source_hash: "c38c3939"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $d(i, 2i) = \ln 2$. Với khoảng cách thứ hai, $\cosh d = 1 + 4/2 = 3$, nê
 :::
 
 ::: solution exr:pdh-cross-ratio-conjugate
-Viết $\iota(z) = M(\overline{z})$ với một ánh xạ Möbius $M$. Tỉ số kép là một thương của các tích của các hiệu, nên phép liên hợp $z \mapsto \overline{z}$ biến nó thành số liên hợp của nó, còn $M$ giữ nguyên nó (@prop:pdh-three-points). Nếu một điểm là $\infty$, dùng công thức của @lem:pmap-cross-ratio-coordinates với các thừa số chứa $\infty$ bị bỏ đi, và lập luận vẫn đúng.
+Viết $\iota(z) = M(\overline{z})$ với một ánh xạ Möbius $M$. Tỉ số kép là một thương của các tích của các hiệu, nên phép liên hợp $z \mapsto \overline{z}$ biến nó thành số liên hợp của nó, còn $M$ giữ nguyên nó (@thm:pmap-cross-ratio-invariant). Nếu một điểm là $\infty$, dùng công thức của @lem:pmap-cross-ratio-coordinates với các thừa số chứa $\infty$ bị bỏ đi, và lập luận vẫn đúng.
 :::
 
 ::: solution exr:pdh-half-turn

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/01-register-machines/summary.md
-source_hash: "76b3d743"
+source_hash: "c7bea6a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 | $f(a) \downarrow$ | xác định, nói về giá trị của một hàm bộ phận | @sec:rgm-computable |
 | $f(a) \uparrow$ | không xác định, nói về giá trị của một hàm bộ phận | @sec:rgm-computable |
 | $x \simeq y$ | đẳng thức Kleene, cả hai vế không xác định hoặc cả hai xác định và bằng nhau | @sec:rgm-computable |
-| $\varphi_e$ | hàm bộ phận được tính bởi chương trình có số e | @sec:rgm-counting |
+| $\varphi_e$ | hàm bộ phận được tính bởi chương trình có số $e$ | @sec:rgm-counting |

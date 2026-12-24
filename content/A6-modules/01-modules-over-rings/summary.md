@@ -14,16 +14,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| ${}_RM$ | a left R-module M | @sec:lmod-left |
-| $M_R$ | a right R-module M | @sec:lmod-right |
-| ${}_RM_S$ | an (R, S)-bimodule M | @sec:lmod-right |
-| $V_A$ | the k[x]-module of the matrix A | @sec:lmod-concrete |
-| $k[G]$ | the group algebra of a group G over k | @sec:lmod-left |
+| ${}_RM$ | a left $R$-module $M$ | @sec:lmod-left |
+| $M_R$ | a right $R$-module $M$ | @sec:lmod-right |
+| ${}_RM_S$ | an $(R, S)$-bimodule $M$ | @sec:lmod-right |
+| $V_A$ | the $k[x]$-module of the matrix $A$ | @sec:lmod-concrete |
+| $k[G]$ | the group algebra of a group $G$ over $k$ | @sec:lmod-left |
 | $\mathbb{H}$ | the quaternions | @sec:lmod-left |
-| $A_1(k)$ | the Weyl algebra over k | @sec:lmod-left |
+| $A_1(k)$ | the Weyl algebra over $k$ | @sec:lmod-left |
 | $T_2(k)$ | the upper triangular 2 by 2 matrices | @sec:lmod-left |
-| $R^{\mathrm{op}}$ | the opposite ring of R, with the product r * s = sr | @sec:lmod-right |
-| $\operatorname{End}_R(M)$ | the ring of endomorphisms of M | @sec:lmod-endomorphisms |
-| $\rho_a$ | right multiplication by a | @sec:lmod-endomorphisms |
+| $R^{\mathrm{op}}$ | the opposite ring of $R$, with the product $r * s = sr$ | @sec:lmod-right |
+| $\operatorname{End}_R(M)$ | the ring of endomorphisms of $M$ | @sec:lmod-endomorphisms |
+| $\rho_a$ | right multiplication by $a$ | @sec:lmod-endomorphisms |
 | $S'$, $S''$ | the commutant and the double commutant of a set of matrices | @sec:lmod-endomorphisms |
-| $kQ$ | the path algebra of a quiver Q over k | @sec:lmod-quivers |
+| $kQ$ | the path algebra of a quiver $Q$ over $k$ | @sec:lmod-quivers |

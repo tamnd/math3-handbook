@@ -10,7 +10,7 @@ For a real representation $W$ put $W_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{
 $$ \operatorname{Hom}_{\mathbb{C}G}(U_{\mathbb{C}}, W_{\mathbb{C}}) \cong \mathbb{C} \otimes_{\mathbb{R}} \operatorname{Hom}_{\mathbb{R}G}(U, W) , $$ {#eq:fsi-hom-complex}
 and for $U = W$ this is an isomorphism of algebras.
 
-::: theorem thm:fsi-real-wedderburn (The real group algebra)
+::: theorem thm:fsi-real-wedderburn (The real group algebra) {lean="none: Mathlib has the Wedderburn-Artin theorem but not the decomposition of the real group algebra of a finite group, and the proof is left to a later pass"}
 Let $\chi_1, \dots, \chi_a$ be the irreducible characters of $G$ of real type and $\psi_1, \dots, \psi_b$ those of quaternionic type, and let $\{\theta_1, \overline{\theta_1}\}, \dots, \{\theta_c, \overline{\theta_c}\}$ be the pairs of complex type. Then
 $$ \mathbb{R}[G] \cong \prod_{s = 1}^{a} M_{\chi_s(1)}(\mathbb{R}) \times \prod_{t = 1}^{b} M_{\psi_t(1)/2}(\mathbb{H}) \times \prod_{u = 1}^{c} M_{\theta_u(1)}(\mathbb{C}) . $$
 :::

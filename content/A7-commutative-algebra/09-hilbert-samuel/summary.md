@@ -15,16 +15,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\ell(M)$ | the length of a module M, the length of a composition series | @sec:hsam-opening |
-| $\operatorname{gr}_I(A)$ | the associated graded ring of an ideal I of A, the sum of the layers I^n/I^{n+1} | @sec:hsam-graded |
-| $S_+$ | the ideal of a graded ring S that the elements of positive degree generate, the sum of the S_n with n >= 1 | @sec:hsam-graded |
-| $\operatorname{ord}(g)$ | the order of g at the origin, the least degree of a term of its numerator | @sec:hsam-graded |
-| $\mathfrak{M}$ | the maximal ideal of the local ring of k[x_1, ..., x_r] at the origin | @sec:hsam-graded |
-| $H_M(n)$ | the Hilbert function of a graded module M, the length of the piece of degree n | @sec:hsam-hilbert |
-| $P_M$ | the Hilbert polynomial of a graded module M | @sec:hsam-hilbert |
-| $\operatorname{HS}_M(t)$ | the Hilbert series of a graded module M, the sum of the H_M(n) t^n | @sec:hsam-hilbert |
-| $\chi_{\mathfrak{q}, M}$ | the Hilbert-Samuel polynomial of M for the ideal of definition q | @sec:hsam-samuel |
-| $d(M)$ | the degree of the Hilbert-Samuel polynomial of a module M | @sec:hsam-samuel |
-| $\delta(A)$ | the least number of generators of an ideal of definition of a local ring A | @sec:hsam-three |
-| $e(\mathfrak{q}, M)$ | the multiplicity of M for the ideal of definition q | @sec:hsam-multiplicity |
-| $e(A)$ | the multiplicity of a local ring A | @sec:hsam-multiplicity |
+| $\ell(M)$ | the length of a module $M$, the length of a composition series | @sec:hsam-opening |
+| $\operatorname{gr}_I(A)$ | the associated graded ring of an ideal $I$ of $A$, the sum of the layers $I^n/I^{n+1}$ | @sec:hsam-graded |
+| $S_+$ | the ideal of a graded ring $S$ that the elements of positive degree generate, the sum of the $S_n$ with $n \ge 1$ | @sec:hsam-graded |
+| $\operatorname{ord}(g)$ | the order of $g$ at the origin, the least degree of a term of its numerator | @sec:hsam-graded |
+| $\mathfrak{M}$ | the maximal ideal of the local ring of $k[x_1, \dots, x_r]$ at the origin | @sec:hsam-graded |
+| $H_M(n)$ | the Hilbert function of a graded module $M$, the length of the piece of degree $n$ | @sec:hsam-hilbert |
+| $P_M$ | the Hilbert polynomial of a graded module $M$ | @sec:hsam-hilbert |
+| $\operatorname{HS}_M(t)$ | the Hilbert series of a graded module $M$, the sum of the $H_M(n) t^n$ | @sec:hsam-hilbert |
+| $\chi_{\mathfrak{q}, M}$ | the Hilbert-Samuel polynomial of $M$ for the ideal of definition $\mathfrak{q}$ | @sec:hsam-samuel |
+| $d(M)$ | the degree of the Hilbert-Samuel polynomial of a module $M$ | @sec:hsam-samuel |
+| $\delta(A)$ | the least number of generators of an ideal of definition of a local ring $A$ | @sec:hsam-three |
+| $e(\mathfrak{q}, M)$ | the multiplicity of $M$ for the ideal of definition $\mathfrak{q}$ | @sec:hsam-multiplicity |
+| $e(A)$ | the multiplicity of a local ring $A$ | @sec:hsam-multiplicity |

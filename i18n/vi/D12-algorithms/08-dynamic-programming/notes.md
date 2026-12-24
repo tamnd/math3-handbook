@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D12-algorithms/08-dynamic-programming/notes.md
-source_hash: "7ccd6ba9"
+source_hash: "449d6c52"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ V. I. Levenshtein định nghĩa khoảng cách của các phép chèn, phép x�
 
 ## Đi tiếp từ đây
 
-Chương 9 tìm luồng cực đại, trong đó các đường tăng đến từ một phép tìm kiếm chứ không từ một bảng. Chương 10 so khớp xâu, và các ôtômat của nó là các bảng trên các tiền tố, như trong @sec:dyp-sequences. Chương 12 chứng minh rằng bài toán tổng tập con, bài toán cái túi và bài toán người du lịch là NP-đầy đủ hoặc NP-khó, nên các bảng giả đa thức và hàm mũ của chương này là dạng được trông đợi. C6 xử lý đường đi ngắn nhất sâu hơn, và D15 Thuật toán ngẫu nhiên, C7 Tối ưu tổ hợp và D25 xử lý các nghiệm xấp xỉ của bài toán cái túi và bài toán người du lịch. N3 nghiên cứu khoảng cách chỉnh sửa như một ví dụ của một mêtric.
+Chương 9 tìm luồng cực đại, trong đó các đường tăng đến từ một phép tìm kiếm chứ không từ một bảng. Chương 10 so khớp xâu, và các ôtômat của nó là các bảng trên các tiền tố, như trong @sec:dyp-sequences. Chương 12 chứng minh rằng bài toán tổng tập con, bài toán cái túi và bài toán người du lịch là NP-đầy đủ hoặc NP-khó, nên các bảng giả đa thức và hàm mũ của chương này là dạng được trông đợi. Chương 6 xử lý đường đi ngắn nhất sâu hơn, và D15 Thuật toán ngẫu nhiên, C7 Tối ưu tổ hợp và D25 xử lý các nghiệm xấp xỉ của bài toán cái túi và bài toán người du lịch. N3 nghiên cứu khoảng cách chỉnh sửa như một ví dụ của một mêtric.
 
 ## Sách khác
 

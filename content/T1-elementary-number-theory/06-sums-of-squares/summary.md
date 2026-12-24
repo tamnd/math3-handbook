@@ -12,9 +12,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $r_2(n)$ | the number of pairs of integers (x, y) with x^2 + y^2 = n | @sec:sqs-two-all |
-| $\chi(d)$ | 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4 | @sec:sqs-two-all |
-| $\mathbb{Z}[i]$ | the ring of the Gaussian integers a + bi | @sec:sqs-gaussian |
-| $N(\alpha)$ | the norm a^2 + b^2 of a Gaussian integer a + bi | @sec:sqs-gaussian |
-| $r_4(n)$ | the number of quadruples of integers whose squares sum to n | @sec:sqs-four |
-| $g(k)$ | the least s such that every positive integer is a sum of s k-th powers | @sec:sqs-three-waring |
+| $r_2(n)$ | the number of pairs of integers $(x, y)$ with $x^2 + y^2 = n$ | @sec:sqs-two-all |
+| $\chi(d)$ | 0 for even $d$, 1 for $d \equiv 1 \pmod 4$ and $-1$ for $d \equiv 3 \pmod 4$ | @sec:sqs-two-all |
+| $\mathbb{Z}[i]$ | the ring of the Gaussian integers $a + bi$ | @sec:sqs-gaussian |
+| $N(\alpha)$ | the norm $a^2 + b^2$ of a Gaussian integer $a + bi$ | @sec:sqs-gaussian |
+| $r_4(n)$ | the number of quadruples of integers whose squares sum to $n$ | @sec:sqs-four |
+| $g(k)$ | the least $s$ such that every positive integer is a sum of $s$ powers of exponent $k$ | @sec:sqs-three-waring |

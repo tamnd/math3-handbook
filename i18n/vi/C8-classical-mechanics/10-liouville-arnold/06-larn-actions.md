@@ -1,7 +1,7 @@
 ---
 title: "Các biến tác dụng"
 source: content/C8-classical-mechanics/10-liouville-arnold/06-larn-actions.md
-source_hash: "94efa55e"
+source_hash: "a577e9ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Tích phân của $dw$ trên một đường cong kín là $0$, và ta được 
 
 Các tác dụng trở nên hữu ích khi xuyến di chuyển. Để làm được điều này, ta cần các xuyến gần $\mathcal{T}$ ghép với nhau một cách trơn.
 
-::: lemma lem:larn-neighbor-tori (Các xuyến đi thành họ)
+::: lemma lem:larn-neighbor-tori (Các xuyến đi thành họ) {lean="none: Mathlib không có các họ trơn những xuyến bất biến theo các giá trị của các tích phân đầu"}
 Cho $\mathcal{T}$ là một thành phần chính quy compact của $M_{f^0}$. Có một hình cầu mở $B$ quanh $f^0$, một tập mở $W \supseteq \mathcal{T}$ trong $N$, và các ánh xạ trơn $v_1, \dots, v_n \colon B \to \mathbb{R}^n$ và $\sigma \colon B \to W$ với các tính chất sau. Với mỗi $f \in B$ các vectơ $v_1(f), \dots, v_n(f)$ là một cơ sở của $\mathbb{R}^n$, và
 $$ \Psi(\varphi, f) = g^{\tau}(\sigma(f)) , \quad \tau = \sum_j\frac{\varphi_j}{2\pi}v_j(f) , \qquad F(\Psi(\varphi, f)) = f , $$ {#eq:larn-family}
 xác định một vi phôi $\Psi \colon T^n \times B \to W$. Vậy mỗi $W \cap M_f$ với $f \in B$ là một thành phần chính quy của $M_f$ và là một xuyến.
@@ -72,7 +72,7 @@ Chúng sinh ra $\Gamma(f)$ nếu $B$ đủ nhỏ. Nếu không, có $f^k \to f^0
 
 Các đường cong $\gamma_j(f)$, mà trên đó chỉ $\varphi_j$ thay đổi, bây giờ di chuyển trơn theo $f$. Vậy các tác dụng là các hàm trơn $I_j(f)$ trên $B$.
 
-::: lemma lem:larn-actions-independent (Các tác dụng là các tọa độ)
+::: lemma lem:larn-actions-independent (Các tác dụng là các tọa độ) {lean="none: chứng minh cần một họ trơn các xuyến bất biến, mà Mathlib không có"}
 Trong tình huống của @lem:larn-neighbor-tori cho $\omega = -d\lambda$ trên $W$. Khi đó
 $$ \frac{\partial I_j}{\partial f_i}(f) = \frac1{2\pi}v_j^i(f) , $$ {#eq:larn-action-derivative}
 trong đó $v_j^i$ là thành phần thứ $i$ của $v_j$. Nói riêng $\det(\partial I_j/\partial f_i) \ne 0$, và dòng của trường Hamilton của $I_j \circ F$ trên $W$ là $\varphi_j \mapsto \varphi_j + s$. Nó có chu kỳ $2\pi$.

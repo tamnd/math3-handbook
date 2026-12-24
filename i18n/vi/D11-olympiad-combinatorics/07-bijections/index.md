@@ -1,7 +1,7 @@
 ---
 title: "Song ánh và đẳng thức tổ hợp"
 source: content/D11-olympiad-combinatorics/07-bijections/index.md
-source_hash: "289e1188"
+source_hash: "3e786b34"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một đối tượng dưới ba dạng. Trái: một phép tam giác phân củ
 
 Một song ánh chứng minh rằng hai tập có cùng kích thước, và nó thường giải thích vì sao. Trong một bài toán Olympic, song ánh hiếm khi được cho sẵn. Bạn phải tìm ra nó, và việc tìm kiếm có vài nước đi chuẩn. Cắt một đối tượng tại một chỗ tự nhiên, chẳng hạn lần trở về đầu tiên của một đường đi. Xoay nó và chọn phép xoay tốt duy nhất. Ghép các đối tượng trái dấu thành cặp, để các cặp triệt tiêu nhau. Hoặc gửi nhiều đối tượng về một, và đếm xem có bao nhiêu đối tượng đi về mỗi cái.
 
-Mục 1 nhắc lại chứng minh song ánh và giải bài toán các ngọn đèn của IMO 2008 bằng một ánh xạ $2^{k-n}$ đối 1. Mục 2 nối trực tiếp các họ Catalan và chứng minh bổ đề vòng, bổ đề đếm các phép xoay tốt của một dãy. Mục 3 biến các tổng đan dấu thành các phép đếm bằng phép đối hợp, và đưa ra hai chứng minh về các hoán vị không điểm bất động. Mục 4 chứng minh định lý Glaisher về phân hoạch và chứng minh của Franklin cho định lý số ngũ giác của Euler. Mục 5 dùng các ánh xạ không phải một đối một: một đơn ánh cho các hoán vị của IMO 1989, và một phép dịch cho các tập con của IMO 1995.
+Mục 1 nhắc lại chứng minh song ánh và giải bài toán các ngọn đèn của IMO 2008 bằng một ánh xạ $2^{k-n}$ đối 1. Mục 2 nối trực tiếp các họ Catalan và chứng minh bổ đề vòng, bổ đề đếm các phép xoay tốt của một dãy. Mục 3 biến các tổng đan dấu thành các phép đếm bằng phép đối hợp, và đưa ra hai chứng minh về các hoán vị không điểm bất động. Mục 4 chứng minh định lý Glaisher về phân hoạch và chứng minh của Franklin cho định lý số ngũ giác của Euler. Mục 5 dùng các ánh xạ không phải song ánh: một đơn ánh cho các hoán vị của IMO 1989, và một phép dịch cho các tập con của IMO 1995.
 
 ## Mục tiêu
 

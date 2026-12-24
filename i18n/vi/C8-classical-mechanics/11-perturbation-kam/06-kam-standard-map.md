@@ -1,7 +1,7 @@
 ---
 title: "Rôto bị kích"
 source: content/C8-classical-mechanics/11-perturbation-kam/06-kam-standard-map.md
-source_hash: "ec91cf24"
+source_hash: "30d949fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Một đường tròn bất biến đi vòng quanh mặt trụ là một bức t
 
 ## Định lý của Moser
 
-::: theorem thm:kam-twist (Định lý xoắn)
+::: theorem thm:kam-twist (Định lý xoắn) {lean="none: sách trích dẫn định lý mà không chứng minh, và Mathlib không có nó"}
 Cho $\alpha \colon [a, b] \to \mathbb{R}$ trơn với $\alpha' \ne 0$, và cho
 $$ f_\varepsilon(\theta, r) = \bigl( \theta + \alpha(r) + \varepsilon F(\theta, r) , \; r + \varepsilon G(\theta, r) \bigr) $$ {#eq:kam-twist}
 với $F$ và $G$ trơn và có chu kỳ $2\pi$ theo $\theta$. Chúng cũng có thể phụ thuộc trơn vào $\varepsilon$. Giả sử mỗi đường cong kín đi vòng quanh hình vành khăn và gần một đường tròn $r = \text{const}$ gặp ảnh của nó qua $f_\varepsilon$. Cho $\beta$ nằm hẳn giữa $\alpha(a)$ và $\alpha(b)$, và cho $(\beta, 2\pi)$ là Diophantus. Khi đó với $\varepsilon > 0$ nhỏ tồn tại một đường cong kín bất biến đi vòng quanh hình vành khăn, gần $\alpha(r) = \beta$, mà trên đó $f_\varepsilon$ là một phép quay góc $\beta$ trong một góc thích hợp.

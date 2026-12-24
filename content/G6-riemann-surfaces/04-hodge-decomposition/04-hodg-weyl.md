@@ -96,5 +96,5 @@ The star maps $\xi$ to $\star \xi$, whose part in $E$ is $\star e^\star$. So $\s
 ::: check chk:hodg-weyl
 1. In Step 1, what happens to $P_\varepsilon$ and $Q_\varepsilon$ if only the first equation of @eq:hodg-weak holds?
 2. Where does Step 2 use that $\rho$ is radial?
-3. Check @lem:hodg-poisson at a point: let $\kappa$ depend only on $|z|$. Express $u(0)$ by an integral over $s$. What is the sign of $u(0)$ if $\kappa \ge 0$ has its support in $|z| < 1$ and is not $0$?
+3. Check @lem:hodg-poisson at a point: let $\kappa$ depend only on $|z|$. Express $u(0)$ by an integral over $s$. What is the sign of $u(0)$ if $\kappa \ge 0$ has its support in $|z| < 1$ and is not identically $0$?
 :::

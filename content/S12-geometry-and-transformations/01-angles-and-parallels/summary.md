@@ -16,6 +16,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\angle ABC$ | the angle with the vertex B and the arms BA and BC, or its size | @sec:apl-angle-pairs |
-| $l \parallel m$ | the line l is parallel to the line m | @sec:apl-parallel-angles |
-| $m \perp l$ | the line m is perpendicular to the line l | @sec:apl-parallel-test |
+| $\angle ABC$ | the angle with the vertex $B$ and the arms $BA$ and $BC$, or its size | @sec:apl-angle-pairs |
+| $l \parallel m$ | the line $l$ is parallel to the line $m$ | @sec:apl-parallel-angles |
+| $m \perp l$ | the line $m$ is perpendicular to the line $l$ | @sec:apl-parallel-test |

@@ -1,14 +1,14 @@
 ---
 title: Nghịch đảo và chuỗi Neumann
 source: content/N7-functional-analysis/03-bounded-operators/03-bop-inverse.md
-source_hash: "b4fa10f0"
+source_hash: "6e26033a"
 translator: agent
 reviewed_by: ""
 ---
 
 Một toán tử $T \in B(X, Y)$ là một **toán tử khả nghịch** nếu có một $R \in B(Y, X)$ với $R T = I$ trên $X$ và $T R = I$ trên $Y$. Khi đó $R$ là duy nhất, và ta viết $R = T^{-1}$. Lúc này phương trình $T x = y$ có đúng một nghiệm $x = T^{-1} y$ với mỗi $y$, và $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert y \rVert$. Vậy một thay đổi nhỏ của $y$ chỉ gây ra một thay đổi nhỏ của $x$.
 
-Với ma trận, một ánh xạ tuyến tính là đơn ánh thì cũng là toàn ánh. Với toán tử, điều này sai theo cả hai chiều.
+Với ma trận vuông, một ánh xạ tuyến tính là đơn ánh thì cũng là toàn ánh. Với toán tử, điều này sai theo cả hai chiều.
 
 - Toán tử dịch phải $S$ là đơn ánh, nhưng $e_1$ không thuộc ảnh của nó. Toán tử dịch trái $S^*$ là toàn ánh, nhưng $S^* e_1 = 0$.
 - Toán tử $M$ là đơn ánh, vì $x f(x) = 0$ hầu khắp nơi kéo theo $f = 0$ hầu khắp nơi. Nhưng $1$ không thuộc ảnh của nó, vì $1/x$ không thuộc $L^2[0, 1]$.

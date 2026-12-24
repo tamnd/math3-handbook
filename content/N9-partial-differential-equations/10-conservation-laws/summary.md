@@ -16,13 +16,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f$ | the flux of a conservation law, a function of the value u | @sec:pcs-opening |
-| $u_-$ | the limit of u from the left at a jump | @sec:pcs-integral |
-| $u_+$ | the limit of u from the right at a jump | @sec:pcs-integral |
-| $[q]$ | the jump of q across a curve, the right limit minus the left limit | @sec:pcs-integral |
-| $Q(u, k)$ | the flux of the entropy of Kruzkov with the constant k | @sec:pcs-entropy |
-| $A(y; x, t)$ | the function whose minimum over y gives the solution at (x, t) | @sec:pcs-lax-oleinik |
-| $N_t$ | the countable set of points x with more than one minimum point at the time t | @sec:pcs-lax-oleinik |
-| $u^\varepsilon$ | the solution with the viscosity ε | @sec:pcs-burgers |
-| $F(a, b)$ | the flux between two cells with the values a and b | @sec:pcs-godunov |
-| $U_j^k$ | the computed mean over the cell number j at the time k tau | @sec:pcs-godunov |
+| $f$ | the flux of a conservation law, a function of the value $u$ | @sec:pcs-opening |
+| $u_-$ | the limit of $u$ from the left at a jump | @sec:pcs-integral |
+| $u_+$ | the limit of $u$ from the right at a jump | @sec:pcs-integral |
+| $[q]$ | the jump of $q$ across a curve, the right limit minus the left limit | @sec:pcs-integral |
+| $Q(u, k)$ | the flux of the entropy of Kruzkov with the constant $k$ | @sec:pcs-entropy |
+| $A(y; x, t)$ | the function whose minimum over $y$ gives the solution at $(x, t)$ | @sec:pcs-lax-oleinik |
+| $N_t$ | the countable set of points $x$ with more than one minimum point at the time $t$ | @sec:pcs-lax-oleinik |
+| $u^\varepsilon$ | the solution with the viscosity $\varepsilon$ | @sec:pcs-burgers |
+| $F(a, b)$ | the flux between two cells with the values $a$ and $b$ | @sec:pcs-godunov |
+| $U_j^k$ | the computed mean over the cell number $j$ at the time $k \tau$ | @sec:pcs-godunov |

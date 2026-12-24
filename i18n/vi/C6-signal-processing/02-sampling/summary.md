@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/02-sampling/summary.md
-source_hash: "be59a93d"
+source_hash: "355bbae9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{B}_F$ | không gian các hàm trong L^2(R) có băng tần giới hạn trong [-F/2, F/2] | @sec:smpl-space |
-| $P_F$ | bộ lọc lý tưởng, giữ các tần số trong [-F/2, F/2] và loại bỏ các tần số khác | @sec:smpl-space |
-| $Hx$ | khâu giữ bậc không của một tín hiệu x, giữ mỗi mẫu cho đến mẫu tiếp theo | @sec:smpl-hold |
-| $Lx$ | hàm nối các mẫu của một tín hiệu x bằng các đoạn thẳng | @sec:smpl-hold |
-| $Q(x)$ | bộ lượng tử hóa đều, bội của bước Δ gần x nhất | @sec:smpl-quantization |
-| $\downarrow_M x$ | giảm mẫu, giữ các giá trị của một tín hiệu x tại các bội của M | @sec:smpl-rate |
-| $\uparrow_M x$ | tăng mẫu, đặt M - 1 số không sau mỗi giá trị của một tín hiệu x | @sec:smpl-rate |
+| $\mathcal{B}_F$ | không gian các hàm trong $L^2(\mathbb{R})$ có băng tần giới hạn trong $[-F/2, F/2]$ | @sec:smpl-space |
+| $P_F$ | bộ lọc lý tưởng, giữ các tần số trong $[-F/2, F/2]$ và loại bỏ các tần số khác | @sec:smpl-space |
+| $Hx$ | khâu giữ bậc không của một tín hiệu $x$, giữ mỗi mẫu cho đến mẫu tiếp theo | @sec:smpl-hold |
+| $Lx$ | hàm nối các mẫu của một tín hiệu $x$ bằng các đoạn thẳng | @sec:smpl-hold |
+| $Q(x)$ | bộ lượng tử hóa đều, bội của bước $\Delta$ gần $x$ nhất | @sec:smpl-quantization |
+| $\downarrow_M x$ | giảm mẫu, giữ các giá trị của một tín hiệu $x$ tại các bội của $M$ | @sec:smpl-rate |
+| $\uparrow_M x$ | tăng mẫu, đặt $M - 1$ số không sau mỗi giá trị của một tín hiệu $x$ | @sec:smpl-rate |
