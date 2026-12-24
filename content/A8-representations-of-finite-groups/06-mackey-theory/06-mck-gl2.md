@@ -29,7 +29,7 @@ Let $B$ be the subgroup of the upper triangular matrices in $G$, of order $q(q -
 
 The group $G$ acts on the $q + 1$ lines through $0$ in $F^2$, and it is transitive on them. The stabilizer of the line $L_0 = \langle e_1 \rangle$ is $B$. So the left cosets $xB$ match the lines $xL_0$, and $\operatorname{Ind}_B^G 1$ is the permutation character $\pi$ on the lines (@prop:indr-induced-perm). Let $w = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.
 
-::: proposition prop:mck-bruhat (Two double cosets)
+::: proposition prop:mck-bruhat (Two double cosets) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $G = B \sqcup BwB$, and $B \cap wBw^{-1} = T$.
 :::
 
@@ -51,7 +51,7 @@ The action on the lines is doubly transitive, since $G$ maps each pair of indepe
 The **Steinberg representation** of $G$ is the irreducible representation with the character $\mathrm{St} = \pi - 1$, where $\pi = \operatorname{Ind}_B^G 1$ is the permutation character on the $q + 1$ lines.
 :::
 
-::: proposition prop:mck-steinberg (Values of the Steinberg character)
+::: proposition prop:mck-steinberg (Values of the Steinberg character) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 The character $\mathrm{St}$ is irreducible of degree $q$. Its values at the scalar, one block, split and elliptic classes are $q$, $0$, $1$ and $-1$.
 :::
 
@@ -69,7 +69,7 @@ is a linear character of $B$, since the diagonal of a product of triangular matr
 The **principal series representation** $W(\alpha, \beta)$ is $\operatorname{Ind}_B^G(\alpha \otimes \beta)$, of degree $[G : B] = q + 1$. We write $W(\alpha, \beta)$ also for its character.
 :::
 
-::: theorem thm:mck-principal-series (The principal series)
+::: theorem thm:mck-principal-series (The principal series) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 Let $\alpha, \beta, \alpha', \beta'$ be linear characters of $F^{\times}$.
 
 1. $\langle W(\alpha, \beta), W(\alpha', \beta') \rangle = [\alpha = \alpha', \beta = \beta'] + [\alpha = \beta', \beta = \alpha']$, where $[\,\cdot\,]$ is $1$ when the condition holds and $0$ otherwise.
@@ -96,7 +96,7 @@ The list so far has $q - 1$ characters $\alpha(\det)$ of degree $1$, $q - 1$ cha
 An irreducible representation $V$ of $G$ is a **cuspidal representation** when no nonzero vector of $V$ is fixed by $U$.
 :::
 
-::: theorem thm:mck-gl2-degrees (The irreducible characters of GL2)
+::: theorem thm:mck-gl2-degrees (The irreducible characters of GL2) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 The group $G$ has the following $q^2 - 1$ irreducible characters:
 
 1. the $q - 1$ characters $\alpha(\det)$, of degree $1$;

@@ -1,14 +1,14 @@
 ---
 title: "Bảng đặc trưng từ các đặc trưng hoán vị"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/05-symr-tables.md
-source_hash: "f098747c"
+source_hash: "4d2c06c0"
 translator: agent
 reviewed_by: ""
 ---
 
 Định lý của @sec:symr-characters gọi tên các đặc trưng bất khả quy nhưng chưa tính chúng. Mục này chứng tỏ rằng $\xi^\lambda$ bằng $\chi^\lambda$ cộng với các đặc trưng của những phân hoạch cao hơn theo thứ tự trội. Sau đó quá trình Gram-Schmidt tìm ra bảng.
 
-::: proposition prop:symr-triangular (Các đặc trưng hoán vị có dạng tam giác)
+::: proposition prop:symr-triangular (Các đặc trưng hoán vị có dạng tam giác) {lean="none: chứng minh cần các tích vô hướng của các đặc trưng hoán vị Young và việc dựng các đặc trưng chi^lambda, phần này dài và được để lại cho một lượt sau"}
 Cho $\lambda$ là một phân hoạch của $n$. Khi đó
 $$ \xi^\lambda = \chi^\lambda + \sum_{\mu \triangleright \lambda} m_{\lambda\mu}\chi^\mu $$
 với các số nguyên $m_{\lambda\mu} \ge 0$.
@@ -24,7 +24,7 @@ Với $S_4$ các bội cho $\xi^{(3, 1)} = \chi^{(4)} + \chi^{(3, 1)}$, $\xi^{(2
 
 Các tích trong $\langle \xi^\lambda, \xi^\mu \rangle$ suy ra từ @lem:symr-double-cosets.
 
-::: proposition prop:symr-gram (Tích trong của các đặc trưng hoán vị)
+::: proposition prop:symr-gram (Tích trong của các đặc trưng hoán vị) {lean="none: chứng minh cần các tích vô hướng của các đặc trưng hoán vị Young và việc dựng các đặc trưng chi^lambda, phần này dài và được để lại cho một lượt sau"}
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$. Khi đó $\langle \xi^\lambda, \xi^\mu \rangle$ là số các ma trận số nguyên không âm có các tổng hàng $\lambda_1, \lambda_2, \dots$ và các tổng cột $\mu_1, \mu_2, \dots$.
 :::
 
@@ -84,7 +84,7 @@ Bảng đặc trưng của $S_5$, với một hàng cho mỗi phân hoạch và 
 
 Hàng $\chi^{(3, 1, 1)}$ thu hẹp về $A_5$ thành tổng của hai đặc trưng bậc $3$ (@cor:mck-index-two), và $\chi^{(3, 1, 1)}$ là bình phương ngoài của $\chi^{(4, 1)}$, theo công thức của @prop:chor-sym-alt.
 
-::: corollary cor:symr-rational (Các đặc trưng của $S_n$ là số nguyên)
+::: corollary cor:symr-rational (Các đặc trưng của $S_n$ là số nguyên) {lean="none: chứng minh cần tác động của một nhóm Galois lên các giá trị của đặc trưng, phần này dài và được để lại cho một lượt sau"}
 Mọi đặc trưng của $S_n$ đều nhận giá trị nguyên.
 :::
 

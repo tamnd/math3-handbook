@@ -8,7 +8,7 @@ Let $G = C_n = \langle g \rangle$ and $\zeta = e^{2\pi i/n}$. Each class has one
 
 For a product of two groups, the table is a product of tables. For characters $\chi$ of $G$ and $\psi$ of $H$, let $\chi \times \psi$ be the function $(g, h) \mapsto \chi(g)\psi(h)$ on $G \times H$.
 
-::: proposition prop:ctab-direct-product (Direct products)
+::: proposition prop:ctab-direct-product (Direct products) {lean="none: the proof needs that the products of the irreducible characters of two groups are all the irreducible characters of their direct product, which is left to a later pass"}
 The irreducible characters of $G \times H$ are the $\chi \times \psi$ with $\chi \in \operatorname{Irr}(G)$ and $\psi \in \operatorname{Irr}(H)$, and these are pairwise distinct.
 :::
 
@@ -43,7 +43,7 @@ Left: the table of $D_5$, with the classes $1$, $\{r, r^4\}$, $\{r^2, r^3\}$ and
 
 The groups $D_4$ and $Q_8$ are the two groups of order $8$ that are not abelian (@thm:cls-order-eight). Their tables are the same.
 
-::: proposition prop:ctab-d4-q8 (D4 and Q8 share a table)
+::: proposition prop:ctab-d4-q8 (D4 and Q8 share a table) {lean="none: the statement is a computation with a concrete character table, which is left to a later pass"}
 The groups $D_4$ and $Q_8$ are not isomorphic. Under the matching $1 \leftrightarrow 1$, $r^2 \leftrightarrow -1$, $r \leftrightarrow i$, $s \leftrightarrow j$, $rs \leftrightarrow k$ of class representatives, their character tables are equal.
 :::
 

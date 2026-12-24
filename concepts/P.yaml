@@ -4383,3 +4383,84 @@
     vi: []
   home: P8/11-applications/08-aps-low-rank
   prerequisites: [descent-cone, orthogonal-projection, gaussian-random-vector]
+- id: generic-chaining
+  term:
+    en: generic chaining
+    vi: phương pháp xâu chuỗi tổng quát
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/01-gnc-opening
+  prerequisites: [chaining, dudley-inequality]
+- id: admissible-sequence
+  term:
+    en: admissible sequence
+    vi: dãy chấp nhận được
+  forms:
+    en: [admissible sequences]
+    vi: []
+  home: P8/12-generic-chaining/02-gnc-gamma
+  prerequisites: [generic-chaining]
+- id: gamma-2-functional
+  term:
+    en: $\gamma_2$ functional
+    vi: phiếm hàm $\gamma_2$
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/02-gnc-gamma
+  prerequisites: [admissible-sequence, sub-gaussian-process]
+- id: growth-condition
+  term:
+    en: growth condition
+    vi: điều kiện tăng trưởng
+  forms:
+    en: [growth conditions]
+    vi: []
+  home: P8/12-generic-chaining/03-gnc-growth
+  prerequisites: [sudakov-minoration, gaussian-concentration]
+- id: majorizing-measure-theorem
+  term:
+    en: majorizing measure theorem
+    vi: định lý độ đo trội
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/05-gnc-majorizing
+  prerequisites: [gamma-2-functional, growth-condition, gaussian-process]
+- id: matrix-deviation-inequality
+  term:
+    en: matrix deviation inequality
+    vi: bất đẳng thức độ lệch của ma trận
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/07-gnc-deviation
+  prerequisites: [majorizing-measure-theorem, gaussian-width, isotropic-random-vector]
+- id: majorizing-measure
+  term:
+    en: majorizing measure
+    vi: độ đo trội
+  forms:
+    en: [majorizing measures]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [gamma-2-functional]
+- id: bernoulli-process
+  term:
+    en: Bernoulli process
+    vi: quá trình Bernoulli
+  forms:
+    en: [Bernoulli processes]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [sub-gaussian-process, gamma-2-functional]
+- id: selector-process
+  term:
+    en: selector process
+    vi: quá trình chọn
+  forms:
+    en: [selector processes]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [bernoulli-process]

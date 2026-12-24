@@ -18,7 +18,7 @@ The group $H \times K$ acts on $G$ by $(h, k) \cdot g = hgk^{-1}$, and the orbit
 
 A double coset is a union of left cosets of $K$: $HgK = \bigcup_{h \in H} hgK$. These left cosets form the orbit of $gK$ under $H$ acting on $G/K$ from the left. So the double cosets $H \backslash G/K$ match the orbits of $H$ on $G/K$, and in the same way the orbits of $K$ on $H \backslash G$ from the right.
 
-::: proposition prop:mck-double-coset-size (The size of a double coset)
+::: proposition prop:mck-double-coset-size (The size of a double coset) {lean="none: Mathlib has no formula for the size of a double coset, and the proof is left to a later pass"}
 For $g \in G$,
 $$ |HgK| = \frac{|H|\,|K|}{|H \cap gKg^{-1}|}. $$
 :::
