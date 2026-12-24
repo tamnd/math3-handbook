@@ -5,7 +5,7 @@ title: "Space: Savitch's theorem and the Immerman-Szelepcsényi theorem"
 You stand in the maze of @fig:spcx-maze and want to know if there is a way to the exit. The usual method puts a mark in each room that you have seen. It never goes twice through the same part of the maze, but it needs as many marks as there are rooms.
 
 ::: figure fig:spcx-maze {fig=d14-spcx-maze width=0.95}
-A maze with $96$ rooms. Left, a search from the room $s$ has marked $57$ rooms before it finds the exit $t$. Right, the shortest way from $s$ to $t$ has $23$ steps. The ring is the room in the middle of the way, after $12$ steps.
+A maze with $96$ rooms. Left, a search from the room $s$ has marked $60$ rooms when it finds the exit $t$. Right, the shortest way from $s$ to $t$ has $24$ steps. The ring is the room in the middle of the way, after $12$ steps.
 :::
 
 Now suppose that you have only a small sheet of paper, and no marks. You can write down the numbers of a few rooms, and you can wait as long as you like. Can you still find out if there is a way?
