@@ -162,6 +162,9 @@ symbols:
         meaning: a norm on a vector space over a valued field
       - scope: G12/12-lattices
         meaning: 'the distance of a real number from the nearest integer, and for a matrix the operator norm'
+      - scope: N20/10-varifolds-allard
+        meaning: 'the weight of a varifold V, as \lVert V \rVert, a Radon measure'
+        concept: varifold
       - scope: T8
         meaning: 'the distance from a real number x to the nearest integer, as \lVert x \rVert'
       - scope: N20/08-currents
@@ -15148,7 +15151,6 @@ symbols:
   - latex: '\lVert V \rVert'
     meaning: 'the weight of a varifold V, a Radon measure'
     volume: N20
-    concept: varifold
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
     volume: N20

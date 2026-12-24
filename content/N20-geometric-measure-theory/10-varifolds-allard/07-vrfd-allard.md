@@ -34,6 +34,8 @@ $$ \int_D h_i \, \Delta \varphi \, dz = \lim_j \int_D u_{j,i} \, \Delta \varphi 
 By @thm:plp-weyl we can change $h$ on a null set so that it is harmonic. For a matrix function $g \in C_c^\infty(D)$ we have $\int_D Dh : g = \lim_j \int_D Du_j : g \le (\int_D |g|^2)^{1/2}$, by partial integration on both sides of the limit. So $\int_D |Dh|^2 \le 1$. For large $j$ the function $h$ satisfies $\int_D |u_j - h|^2 \le \tau$, a contradiction.
 :::
 
+@fig:vrfd-harmonic compares a minimal graph with a harmonic function.
+
 ::: figure fig:vrfd-harmonic {fig=n20-vrfd-harmonic width=0.95}
 (a) The function $u = \log \frac{\cos x_2}{\cos x_1}$, whose graph is a minimal surface, along a diameter of a disc of radius $1.3$. The dashed curve is the harmonic function with the same values on the circle. (b) The difference of the two functions, for three sizes of the disc. It falls much faster than the functions themselves.
 :::

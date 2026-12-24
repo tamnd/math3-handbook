@@ -2,7 +2,7 @@
 title: Excess and Lipschitz approximation
 ---
 
-From now on $m < n$. The goal of this section and the next is the theorem of Allard. If an integral varifold with bounded mean curvature is close to a plane with multiplicity $1$ in a ball, then it is a smooth graph in a smaller ball. We need a number that measures "close to a plane". There are two good choices: the tilt of the tangent planes and the height above the plane.
+From now on $m < n$. The goal of this section and the next is the theorem of Allard. If an integral varifold with bounded mean curvature is close to a plane with multiplicity $1$ in a ball, then it is a smooth graph in a smaller ball. We need a number that measures "close to a plane". There are two good choices: the tilt of the tangent planes and the height above the plane. @fig:vrfd-excess shows that they can differ.
 
 ::: definition def:vrfd-excess (Tilt excess) {lean="none: Mathlib has no varifolds"}
 Let $V$ be a varifold in $U$, let $B(x, r) \subset U$ and $T \in \mathbf{G}(n, m)$. The **tilt excess** of $V$ in $B(x, r)$ with respect to $T$ is
