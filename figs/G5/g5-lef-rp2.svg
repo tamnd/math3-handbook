@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="183.67pt" viewBox="0 0 183.7 183.67">
 <!-- figure g5-lef-rp2 from figs/G5/g5-lef-rp2.py, function plot; fig:lef-rp2 -->
-<metadata id="m3-figure">{"name": "g5-lef-rp2", "source": "figs/G5/g5-lef-rp2.py", "function": "plot", "labels": ["fig:lef-rp2"], "sha256": "5aee06c057c54fe65861db6a649be10bc8804446a816aa2a404ca0323004096c", "alt": "A disc standing for the projective plane, with opposite boundary points identified. Arrows on three circles turn by thirty degrees and move inward; arrows on the boundary only turn. The centre is a dot, the one fixed point."}</metadata>
+<metadata id="m3-figure">{"name": "g5-lef-rp2", "source": "figs/G5/g5-lef-rp2.py", "function": "plot", "labels": ["fig:lef-rp2"], "sha256": "0496714f13e47f7a693f7082e9a53b7075414a5444dfa47f4a7dfa36fcbfaa04", "alt": "A disc standing for the projective plane, with opposite boundary points identified. Arrows that start on three circles inside the disc turn by thirty degrees and move inward. No arrow starts on the boundary. The centre is a dot, the one fixed point."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 1.98 L 181.4 1.98 L 181.4 181.36 L 2 181.36 Z M 2 1.98 "/>

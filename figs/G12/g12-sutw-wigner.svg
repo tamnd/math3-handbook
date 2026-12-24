@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.69pt" height="190.83pt" viewBox="0 0 369.69 190.83">
 <!-- figure g12-sutw-wigner from figs/G12/g12-sutw-wigner.py, function picture; fig:sutw-wigner -->
-<metadata id="m3-figure">{"name": "g12-sutw-wigner", "source": "figs/G12/g12-sutw-wigner.py", "function": "picture", "labels": ["fig:sutw-wigner"], "sha256": "f6e1f5b7eb679afaa0d81bc1c0193bd6a65edcdc56081f9b9dc9ea7fa01027ba", "alt": "Two graphs over the interval from 0 to 180 degrees. Left: a falling curve, a rising curve and three waves with one top or bottom. Right: the middle entry falls from 1 to -1/2 at 90 degrees and rises to 1, with two smaller waves."}</metadata>
+<metadata id="m3-figure">{"name": "g12-sutw-wigner", "source": "figs/G12/g12-sutw-wigner.py", "function": "picture", "labels": ["fig:sutw-wigner"], "sha256": "c6e11c1744cc13d2f9dbfcb79c36cf12fc0e83db439026b7c7f71f66c589b203", "alt": "Two graphs over the interval from 0 to 180 degrees. Left: a falling curve, a rising curve and three waves with one top or bottom. Right: the middle entry falls from 1 to -1/2 at 90 degrees and rises to 1, with two smaller waves that cross 0 at 90 degrees and one arch with its top at 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

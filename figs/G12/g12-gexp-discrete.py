@@ -17,8 +17,8 @@ ALL = [(i * V[0] + j * W[0], j * W[1]) for i in range(-9, 10) for j in range(-9,
 assert min(math.hypot(*p) for p in ALL if math.hypot(*p) > 1e-9) == 1.0
 assert W[1] >= math.sqrt(3) / 2
 X0, X1 = -2.35, 2.55
-ALT = ("Points of a lattice on four parallel lines. A circle around the point 0 passes through the end of the arrow v1, and "
-       "no point is inside it. A second arrow v2 leads from 0 to a point of the next line.")
+ALT = ("Points of a lattice on four parallel lines. A circle around the point 0 passes through the end of the arrow "
+       "v1, and no other point is inside it. A second arrow v2 leads from 0 to a point of the next line.")
 
 
 @figure("g12-gexp-discrete", size=(WIDE, 2.55), alt=ALT)

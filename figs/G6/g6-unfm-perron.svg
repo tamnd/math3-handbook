@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.38pt" height="129.38pt" viewBox="0 0 320.38 129.38">
 <!-- figure g6-unfm-perron from figs/G6/g6-unfm-perron.py, function plot; fig:unfm-perron -->
-<metadata id="m3-figure">{"name": "g6-unfm-perron", "source": "figs/G6/g6-unfm-perron.py", "function": "plot", "labels": ["fig:unfm-perron"], "sha256": "08464e4ebae68aba46b57be4c2a597356f77e6cd4a4ea16e427e2739561e5ad9", "alt": "Graphs over the interval from -1 to 1, symmetric about 0. Over the short middle interval D nothing is drawn. On both sides four curves start at height 1 at the ends of D and fall. Three dashed ones reach 0 at the distances 0.35, 0.5 and 0.7 from 0. The solid one lies above them and reaches 0 at the distance 1."}</metadata>
+<metadata id="m3-figure">{"name": "g6-unfm-perron", "source": "figs/G6/g6-unfm-perron.py", "function": "plot", "labels": ["fig:unfm-perron"], "sha256": "4610cea8c1f71296193abc5e16cd4262840eeee86b02453011bb34c0b9f064eb", "alt": "Graphs over the interval from -1 to 1, symmetric about 0. Over the short middle interval D stands a grey band of the height 1. On both sides four curves start at height 1 at the ends of D and fall. Three dashed ones reach 0 at the distances 0.35, 0.5 and 0.7 from 0. The solid one lies above them and reaches 0 at the distance 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

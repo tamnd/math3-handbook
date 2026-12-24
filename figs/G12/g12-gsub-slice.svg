@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.86pt" height="173.08pt" viewBox="0 0 368.86 173.08">
 <!-- figure g12-gsub-slice from figs/G12/g12-gsub-slice.py, function slices; fig:gsub-slice -->
-<metadata id="m3-figure">{"name": "g12-gsub-slice", "source": "figs/G12/g12-gsub-slice.py", "function": "slices", "labels": ["fig:gsub-slice"], "sha256": "ad011ef7ada8e041569c9ef5124d94ee21ce52f351fbc82bb2ba00340b97d104", "alt": "On the left a square with parallel shaded bands. A thick short segment crosses the middle band at the center. On the right a circle with a thick arc on its right side, and the points eH and gH on the arc."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gsub-slice", "source": "figs/G12/g12-gsub-slice.py", "function": "slices", "labels": ["fig:gsub-slice"], "sha256": "0c08f4e26d32e5149da4bb14de259cb849e9eeb10c6433a445567df341c3bfa0", "alt": "On the left a square with parallel shaded bands. A solid line runs along the middle of each band, and a dashed line runs beside it. A thick short segment crosses the middle band at the center. On the right a circle with a thick arc on its right side, and the points eH and gH on the arc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -56,7 +56,7 @@ def scene(ax, sign, rho, d, t0, t1):
     if sign < 0:
         ax.path([at(p, e1, e2, R(d), t) for t in np.linspace(R(t0), R(t1), 61)], color="ink", width=1.0, dash="dashed")
     else:
-        ax.point(p, "p", pos="above", r=1.6)
+        ax.point(p, "p", pos="above", r=1.6, halo=True)
     ax.point(a, r=1.8)
     ax.point(b, r=1.8)
 

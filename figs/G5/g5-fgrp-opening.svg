@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.59pt" height="91.06pt" viewBox="0 0 358.59 91.06">
 <!-- figure g5-fgrp-opening from figs/G5/g5-fgrp-opening.py, function plot; fig:fgrp-opening -->
-<metadata id="m3-figure">{"name": "g5-fgrp-opening", "source": "figs/G5/g5-fgrp-opening.py", "function": "plot", "labels": ["fig:fgrp-opening"], "sha256": "c5d349c6847010b3474c45ccaeba2600f892e24a96c9622ae0899f21dd6afa4d", "alt": "Three pictures of the same torus, a doughnut seen from above and in front. In each a point x_0 on the upper front of the surface. On the left a small loop c beside x_0. In the middle a loop a that goes once round the tube, with its back half dashed. On the right a loop b that goes once round the hole, on the upper side of the surface, where all of it is in view."}</metadata>
+<metadata id="m3-figure">{"name": "g5-fgrp-opening", "source": "figs/G5/g5-fgrp-opening.py", "function": "plot", "labels": ["fig:fgrp-opening"], "sha256": "4c9db5091c44de9a5cc5933bc6ca6c2fbbdb002974de9f15696821865822f057", "alt": "Three pictures of the same torus, a doughnut seen from above and in front. In each a point x_0 on the upper front of the surface. On the left a small loop c that starts and ends at x_0. In the middle a loop a that goes once round the tube, with its back half dashed. On the right a loop b that goes once round the hole, on the upper side of the surface, where all of it is in view."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -52,10 +52,10 @@ def dist_along(side, t):
 OUT = [(side, t) for side in "LR" for t in np.arange(0, 360, 0.5) if dist_along(side, t) >= math.pi - 1e-9]
 assert sorted(OUT) == [("L", 180.0), ("R", 0.0)]
 
-ALT = ("Two panels. In the first, a tree drawn in the plane: from a centre dot marked 1 four edges go right, up, left "
-       "and down, and from each end three edges half as long go on, four times. A thick walk goes right, up, left "
-       "and down and stops at a vertex that is not 1. In the second, a figure eight: two circles a and b that touch at "
-       "x_0, drawn thick except for two hollow dots at the far ends.")
+ALT = ("Two panels. In the first, a tree drawn in the plane: from a centre dot marked 1 four edges go right, up, "
+       "left and down, and from each end three edges half as long go on, and so on, with four levels of edges in "
+       "all. A thick walk goes right, up, left and down and stops at a vertex that is not 1. In the second, a figure "
+       "eight: two circles a and b that touch at x_0, drawn thick except for two hollow dots at the far ends.")
 
 
 @figure("g5-covr-tree", size=(FULL * 0.85, 2.3), panels=2, ratios=(1.15, 1.0), share=False, alt=ALT)
