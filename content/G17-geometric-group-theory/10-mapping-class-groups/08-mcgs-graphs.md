@@ -33,7 +33,7 @@ Let $a$ and $b$ be tight, and choose an end $\alpha$ of $a$ and an end $\beta$ o
 We order the unicorn arcs by their pieces of $a$, the longest first. If one has a longer piece of $a$ than another, its piece of $b$ is shorter. The unicorn path $\mathcal{P}(a, b)$ is the sequence $(c_0, c_1, \dots, c_n)$, where $c_0 = a$, $c_n = b$ and $c_1, \dots, c_{n-1}$ are the unicorn arcs in this order. It depends on the ends $\alpha, \beta$, which we do not write, but otherwise only on the isotopy classes. Indeed the order in which the lifts of $b$ cross a lift of $a$ does not change in an isotopy. $\mathcal{P}(b, a)$ is the reversed path (@fig:mcgs-unicorn).
 
 ::: figure fig:mcgs-unicorn {fig=g17-mcgs-unicorn width=1.0}
-A unicorn path with five vertices on a sphere with six marked points: $a$, the unicorn arcs with the corners $\pi_3$, $\pi_2$, $\pi_1$, and $b$. Consecutive arcs can be pushed off each other.
+The unicorn path $(a, c_1, c_2, c_3, b)$ on a sphere with six marked points. (a) The arcs $a$ and $b$. (b) to (d) The unicorn arcs with the corners $\pi_3$, $\pi_2$, $\pi_1$. Consecutive arcs can be pushed off each other.
 :::
 
 ::: lemma lem:mcgs-unicorn (Unicorn paths) {lean="none: not in Mathlib"}
