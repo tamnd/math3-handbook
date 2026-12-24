@@ -4,8 +4,9 @@ Each dot is a published bound omega < value; the step line is the best bound kno
 title of each paper, are in data/omega.csv: Strassen 1969 (log2 7), Pan 1978, Bini, Capovani, Lotti and Romani 1979,
 Schonhage 1981, Romani 1981, Coppersmith and Winograd 1981 and 1990, Strassen 1986, Stothers 2010, Vassilevska
 Williams 2012, Le Gall 2014, Alman and Vassilevska Williams 2021, Duan, Wu and Zhou 2023, Vassilevska Williams, Xu,
-Xu and Zhou 2024, and Alman, Duan, Vassilevska Williams, Xu, Xu and Zhou 2025. The program reads the file, checks that log2 7 = 2.8074 to four places and that the best bounds
-go down, and labels the first point, the point of 1990 and the last point.
+Xu and Zhou 2024, and Alman, Duan, Vassilevska Williams, Xu, Xu and Zhou 2025. The program reads the file,
+checks that log2 7 = 2.8074 to four places and that the best bounds go down, and labels the first point, the point of
+1990 and the last point.
 """
 
 import csv
