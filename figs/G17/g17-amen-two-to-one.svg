@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.07pt" height="234.07pt" viewBox="0 0 234.07 234.07">
 <!-- figure g17-amen-two-to-one from figs/G17/g17-amen-two-to-one.py, function two_to_one; fig:amen-two-to-one -->
-<metadata id="m3-figure">{"name": "g17-amen-two-to-one", "source": "figs/G17/g17-amen-two-to-one.py", "function": "two_to_one", "labels": ["fig:amen-two-to-one"], "sha256": "1a70ea985177c0cc7079e7fb68de3e01028793fb504f32675c33f18f8b67d1dc", "alt": "A tree with four edges at each point. All edges are arrows towards the middle. At each point two of the arrows that come from outside are thick, and the others are thin and grey."}</metadata>
+<metadata id="m3-figure">{"name": "g17-amen-two-to-one", "source": "figs/G17/g17-amen-two-to-one.py", "function": "two_to_one", "labels": ["fig:amen-two-to-one"], "sha256": "5d47a9d48cc7ae31657b55a863b0e00b18babf3d17d4b71ed8d0a3379ae6a4b1", "alt": "A tree with four edges at each point. The edges are arrows towards the middle, and the short edges at the rim are drawn without a head. At each point two of the arrows that come from outside are thick, and the others are thin and grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
