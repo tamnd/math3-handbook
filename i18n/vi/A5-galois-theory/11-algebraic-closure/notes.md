@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A5-galois-theory/11-algebraic-closure/notes.md
-source_hash: "965938c3"
+source_hash: "fd948b80"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Liouville [@liouville1844] đưa ra những số siêu việt đầu tiên trong
 
 Năm 1874, Cantor [@cantor1874] chứng minh rằng các số đại số thực đếm được còn các số thực thì không. Cách liệt kê theo độ cao của ông là @exr:aclo-cantor-1874. Lập luận đường chéo của @fig:aclo-diagonal xuất hiện muộn hơn, vào năm 1891.
 
-Năm 1873, Hermite [@hermite1873] chứng minh $e$ siêu việt, bằng các xấp xỉ hữu tỉ của $e^x, e^{2x}, \dots$ có chung mẫu số. Năm 1882, Lindemann [@lindemann1882] mở rộng phương pháp đó để chứng minh $e^\alpha$ siêu việt với mọi $\alpha \neq 0$ đại số. Điều này chỉ ra rằng $\pi$ siêu việt, và không thể cầu phương hình tròn bằng thước và compa. Năm 1996, Nesterenko chứng minh $\pi$ và $e^\pi$ độc lập đại số. Câu hỏi $e$ và $\pi$ có độc lập đại số hay không vẫn còn mở.
+Năm 1873, Hermite [@hermite1873] chứng minh $e$ siêu việt, bằng các xấp xỉ hữu tỉ của $e^x, e^{2x}, \dots$ có chung mẫu số. Năm 1882, Lindemann [@lindemann1882] mở rộng phương pháp đó để chứng minh $e^\alpha$ siêu việt với mọi $\alpha \neq 0$ đại số. Điều này chỉ ra rằng $\pi$ siêu việt, và không thể cầu phương hình tròn bằng thước và compa. Năm 1996, Nesterenko chứng minh $\pi$ và $e^\pi$ độc lập đại số. Người ta phỏng đoán rằng $e$ và $\pi$ độc lập đại số. Đây là một trường hợp đặc biệt của giả thuyết Schanuel. Một bản thảo của OpenAI, đề ngày 9 tháng 12 năm 2026, tuyên bố một chứng minh của giả thuyết Schanuel, kèm theo một chứng minh hình thức bằng Lean [@openai2026j]. Chứng minh hình thức đã qua được các phép kiểm tra độc lập, và trang liệt kê các phép kiểm tra đó nói rằng chúng không quyết định liệu mệnh đề hình thức có nói đúng điều mà bản thảo tuyên bố hay không [@sutherland2026schanuel]. Vào lúc viết sách, bản thảo này chưa được bình duyệt, và chương này không dùng đến nó.
 
 Năm 1910, Steinitz [@steinitz1910] đặt nền móng cho lý thuyết trường trừu tượng. Ông chứng minh mọi trường đều có một bao đóng đại số, duy nhất sai khác một đẳng cấu, và ông đưa vào các cơ sở siêu việt và bậc siêu việt. Ông phân loại các trường đóng đại số theo đặc số và bậc siêu việt (@prop:aclo-closed-isomorphic). Ông dùng định lý sắp thứ tự tốt. Chứng minh của @thm:aclo-existence với một biến cho mỗi đa thức là của Artin, và có trong [@lang2002, Section V.2].
 

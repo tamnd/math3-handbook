@@ -1,7 +1,7 @@
 ---
 title: "Công thức tích phân Weyl"
 source: content/G12-lie-groups/09-weyl-formulas/02-wint-integration.md
-source_hash: "ac8c7a1f"
+source_hash: "89dec368"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Vậy các góc $(\theta_1, \dots, \theta_n)$, theo một thứ tự ngẫu nhi�
 Mật độ của hai góc của một ma trận ngẫu nhiên của $U(2)$, trên hình vuông $[0, 2\pi]^2$ có các cạnh đối diện được dán với nhau. Nó bằng $0$ trên đường chéo $\theta_1 = \theta_2$ và lớn nhất khi $\theta_1 = \theta_2 \pm \pi$. Các điểm là các góc của $400$ ma trận ngẫu nhiên, mỗi ma trận với hai góc theo một thứ tự ngẫu nhiên.
 :::
 
-Cho $0 < \varepsilon < \pi$. Góc $\psi$ giữa hai trị riêng của một ma trận ngẫu nhiên của $U(2)$ có mật độ $\frac{1}{2\pi}(1 - \cos\psi)$ trên $[-\pi, \pi]$. Vậy xác suất để $|\psi| < \varepsilon$ là $\frac1\pi(\varepsilon - \sin\varepsilon)$, khoảng $\frac{\varepsilon^3}{6\pi}$ khi $\varepsilon$ nhỏ. Với hai điểm độc lập, xác suất này là $\frac\varepsilon\pi$. Người ta nói rằng các trị riêng đẩy nhau (@fig:wint-spacing).
+Cho $0 < \varepsilon < \pi$. Hiệu $\psi$ giữa hai góc của hai trị riêng của một ma trận ngẫu nhiên của $U(2)$ có mật độ $\frac{1}{2\pi}(1 - \cos\psi)$ trên $[-\pi, \pi]$. Vậy xác suất để $|\psi| < \varepsilon$ là $\frac1\pi(\varepsilon - \sin\varepsilon)$, khoảng $\frac{\varepsilon^3}{6\pi}$ khi $\varepsilon$ nhỏ. Với hai điểm độc lập, xác suất này là $\frac\varepsilon\pi$. Người ta nói rằng các trị riêng đẩy nhau (@fig:wint-spacing).
 
 ::: figure fig:wint-spacing {fig=g12-wint-spacing width=0.95}
 Trái: $20$ trị riêng của một ma trận ngẫu nhiên của $U(20)$. Phải: $20$ điểm ngẫu nhiên độc lập. Các trị riêng được trải đều hơn.

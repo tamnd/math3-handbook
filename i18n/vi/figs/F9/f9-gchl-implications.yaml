@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-gchl-implications.py in Vietnamese.
+'GCH': 'GCH'
+'CH': 'CH'
+'a Suslin tree': 'một cây Suslin'
+alt:
+  f9-gchl-implications: "Sáu khung được nối bằng các mũi tên từ trái sang phải. V = L dẫn đến GCH và đến nguyên lý kim cương, cả hai dẫn đến CH, và CH dẫn đến mệnh đề nói rằng 2 mũ aleph_0 nhỏ hơn 2 mũ aleph_1. Nguyên lý kim cương cũng dẫn đến một cây Suslin. Mỗi mũi tên có số của một mục: 3.4 từ V = L đến GCH và từ GCH đến CH, 3.7 đến cây Suslin, và 3.6 cho ba mũi tên còn lại."

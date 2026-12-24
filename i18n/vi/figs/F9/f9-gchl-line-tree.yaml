@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-gchl-line-tree.py in Vietnamese.
+alt:
+  f9-gchl-line-tree: "Bên trái, một đường thẳng nằm ngang K ở dưới cùng. Phía trên đường này có sáu thanh biểu diễn các đoạn: hai thanh ở hàng thấp nhất, ba thanh ở hàng tiếp theo, mỗi thanh nằm trong một trong hai thanh dưới, và một thanh ở hàng thứ ba, nằm trong một trong ba thanh đó. Các đường nét đứt nối mỗi thanh với thanh lớn hơn kế tiếp. Bên phải, một cây với một đỉnh x có bốn đỉnh kế tiếp, hai trong số đó mang tên y và y'. Hai đường đi đậm đi qua hai đỉnh này, lên đến các điểm b và b' của một đường nằm ngang ở trên cùng, với b ở bên trái."

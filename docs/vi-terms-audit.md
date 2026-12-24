@@ -4251,6 +4251,9 @@ Terms that the plan homes, by chapter:
 | 12 | generic chaining; admissible sequence; γ₂ functional; growth condition | phương pháp xâu chuỗi tổng quát; dãy chấp nhận được; phiếm hàm γ₂; điều kiện tăng trưởng |
 | 12 | majorizing measure; majorizing measure theorem | độ đo trội; định lý độ đo trội |
 | 12 | matrix deviation inequality; Bernoulli process; selector process | bất đẳng thức độ lệch của ma trận; quá trình Bernoulli; quá trình chọn |
+| 12 | part, piece, rest (of a partition step); greedy cut; long run, short run | phần, mảnh, phần còn lại; phép cắt tham lam; chặng dài, chặng ngắn |
+| 12 | admissible sequence of partitions; branch, cell; weights | dãy phân hoạch chấp nhận được; nhánh, ô; bộ trọng số |
+| 12 | $p$-small; cover time; convex hull | $p$-nhỏ; thời gian phủ; bao lồi |
 
 ### 5.33 Differential topology (G9)
 
@@ -4703,6 +4706,10 @@ Words of the running text:
 | tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
 | class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
 | the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
+| guess; to catch (a set at a place); place; to escape; guessing game | phỏng đoán; bắt được (một tập tại một chỗ); chỗ; thoát; trò chơi phỏng đoán |
+| node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
+| normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
+| club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
@@ -4766,6 +4773,13 @@ Words that need a choice:
 | exponent of approximation; target (of Kronecker's theorem); to come near | số mũ xấp xỉ; điểm đích; đến gần, never hội tụ for a set of multiples |
 | size-reduced; Lovász condition; swap, exchange (in LLL) | rút gọn độ dài; điều kiện Lovász; bước đổi chỗ |
 | stacked bases; flag; octahedron; half axis | các cơ sở xếp chồng; cờ; khối tám mặt; bán trục |
+| approximation constant; equivalent numbers; joining matrix | hằng số xấp xỉ; các số tương đương; ma trận nối hai số |
+| tail (of a continued fraction); from some place on; after a shift; block | phần đuôi; từ một chỗ nào đó trở đi; sau một phép dịch; khối |
+| sail; corner of a sail | cánh buồm; đỉnh |
+| neighbor (of a Markov triple); descent; uniqueness conjecture | bộ ba kề (T1 says láng giềng); phép xuống thang; giả thuyết duy nhất |
+| Hall's ray; to crowd at 3 | tia Hall; dồn về $3$ |
+| Padé approximant; type; exact order of the error | xấp xỉ Padé, with the English in brackets once; kiểu; cấp đúng của sai số |
+| three-distance theorem; almost all q; Zaremba's conjecture | định lý ba khoảng cách; hầu hết $q$; giả thuyết Zaremba |
 
 Terms that the plan homes, by chapter:
 

@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dcfr-zaremba.py in Vietnamese.
+alt:
+  t8-dcfr-zaremba: "Các vạch đứng ngắn tại các mẫu số q từ 2 đến 200, ở các độ cao 2, 3, 4 và 5. Các độ cao 2 và 3 có rất nhiều vạch. Có tám vạch ở độ cao 4, và ba vạch ở độ cao 5, với q = 6, 54 và 150."

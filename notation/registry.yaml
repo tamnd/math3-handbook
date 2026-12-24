@@ -10431,6 +10431,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: N20/07-sharp-isoperimetry
+        meaning: 'the Wulff shape of a weight f on the unit sphere'
       - scope: N12/11-trace-ideals-weyl-law
         meaning: the function |V|^{1/2} for a potential V <= 0
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
@@ -13292,6 +13294,9 @@ symbols:
     meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$
     concept: class-number-field
     volume: T2
+    local:
+      - scope: N20/07-sharp-isoperimetry
+        meaning: 'the support function of a convex set K'
   - latex: '\mathcal{O}_{K,S}'
     meaning: the ring of S-integers of $K$ for a finite set $S$ of primes
     concept: s-integers
@@ -15323,6 +15328,21 @@ symbols:
   - latex: '\lvert Du \rvert(.)'
     meaning: 'the variation of a function u in an open set V, as \lvert Du \rvert(V); the total variation of the vector measure Du'
     concept: bv-function-domain
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 7
+  - latex: 'E^s'
+    meaning: 'the Steiner symmetrization of a set E in the direction of the last coordinate'
+    concept: steiner-symmetrization
+    volume: N20
+  - latex: 'u^*'
+    meaning: 'the symmetric decreasing rearrangement of a function u'
+    concept: radial-rearrangement
+    volume: N20
+  - latex: '\operatorname{div}_E X'
+    meaning: 'the tangential divergence of a field X on the reduced boundary of a set E'
+    volume: N20
+  - latex: 'P_f(E)'
+    meaning: 'the perimeter of a set E with the weight f(\nu_E)'
     volume: N20
   # G9 Differential Topology, Chapter 8
   - latex: '\mathfrak{N}_{.}'

@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo Jacobi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/06-ajac-inversion.md
-source_hash: "784ee47c"
+source_hash: "b6492fb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Các số $s_{i1}, \dots, s_{i m_i}$ là các hàm đối xứng sơ cấp của
 ::: proof
 *Không gian.* Thương $\operatorname{Sym}^d X$ compact và liên thông, vì $X^d$ có các tính chất đó. Hai quỹ đạo khác nhau là các tập hữu hạn rời nhau trong không gian Hausdorff $X^d$. Chúng có các lân cận mở rời nhau, và giao của các ảnh của những lân cận này qua mọi hoán vị là các tập rời nhau, mở và bất biến. Vậy thương là Hausdorff.
 
-*Các bản đồ là phép đồng phôi.* Tập các điểm của $X^d$ có $m_i$ tọa độ trong $U_i$ là mở, nên $\mathcal{U}$ mở. Nó là tích của các không gian $U_i^{m_i}/S_{m_i}$. Vậy ta xét một đĩa $U = \{ |z| < 1 \}$ và một số $m$. Ánh xạ $s \colon \mathbb{C}^m \to \mathbb{C}^m$ gửi $(z_1, \dots, z_m)$ tới các hàm đối xứng sơ cấp của nó là liên tục. Nó là toàn ánh, vì mỗi đa thức monic là tích của các nhân tử tuyến tính, và các thớ của nó là các quỹ đạo của $S_m$. Các nghiệm của một đa thức bị chặn theo các hệ số của nó, nên nghịch ảnh của một tập compact là compact. Do đó $s$ là một ánh xạ đóng, và nó cho một phép đồng phôi $\mathbb{C}^m/S_m \to \mathbb{C}^m$. Tập $U^m$ mở và bất biến, nên ảnh của nó là mở, và $s$ thu hẹp thành một phép đồng phôi từ $U^m/S_m$ lên ảnh này.
+*Các bản đồ là phép đồng phôi.* Tập các điểm của $X^d$ có $m_i$ tọa độ trong $U_i$ là mở, nên $\mathcal{U}$ mở. Nó được đồng nhất với tích của các không gian $U_i^{m_i}/S_{m_i}$. Vậy ta xét một đĩa $U = \{ |z| < 1 \}$ và một số $m$. Ánh xạ $s \colon \mathbb{C}^m \to \mathbb{C}^m$ gửi $(z_1, \dots, z_m)$ tới các hàm đối xứng sơ cấp của nó là liên tục. Nó là toàn ánh, vì mỗi đa thức monic là tích của các nhân tử tuyến tính, và các thớ của nó là các quỹ đạo của $S_m$. Các nghiệm của một đa thức bị chặn theo các hệ số của nó, nên nghịch ảnh của một tập compact là compact. Do đó $s$ là một ánh xạ đóng, và nó cho một phép đồng phôi $\mathbb{C}^m/S_m \to \mathbb{C}^m$. Tập $U^m$ mở và bất biến, nên ảnh của nó là mở, và $s$ thu hẹp thành một phép đồng phôi từ $U^m/S_m$ lên ảnh này.
 
 *Các phép đổi bản đồ là chỉnh hình.* Cho $F$ là một hàm chỉnh hình trên một lân cận của một điểm $q \in U_i$. Cho $V \subset U_i$ là một đĩa nhỏ quanh $q$ mà trên bao đóng của nó $F$ chỉnh hình. Cho trước một ước $E$ không có điểm nào nằm trên đường tròn $\partial V$. Với mọi ước $E'$ gần $E$, định lý thặng dư cho
 $$ \sum_{x \in E', \, x \in V} F(x) = \frac{1}{2 \pi i} \int_{\partial V} F(z) \, \frac{P_i'(z)}{P_i(z)} \, dz , $$ {#eq:ajac-power-sum}

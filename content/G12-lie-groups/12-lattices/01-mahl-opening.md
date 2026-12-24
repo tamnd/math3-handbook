@@ -4,7 +4,7 @@ title: A random lattice
 
 The word *lattice* has two meanings in this chapter. A *lattice in* $\mathbb{R}^n$ is the set $\Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n$ of all integer combinations of a basis of $\mathbb{R}^n$. A *lattice in a Lie group* is a discrete subgroup with a property that Section 12.2 defines. The lattices in $\mathbb{R}^n$ are the first examples for the second meaning, with the group $\mathbb{R}^n$.
 
-If $g$ is the matrix with the columns $v_1, \dots, v_n$, then $\Lambda = g\mathbb{Z}^n$. The box $\{ \sum_i x_iv_i : 0 \le x_i < 1 \}$ is a *cell* of $\Lambda$, and its volume is $|\det g|$. The number does not depend on the basis. Two bases of $\Lambda$ differ by an integer matrix with an integer inverse, whose determinant is $\pm 1$. We call it the *covolume* of $\Lambda$. From now on the covolume is $1$, unless we say something else.
+If $g$ is the matrix with the columns $v_1, \dots, v_n$, then $\Lambda = g\mathbb{Z}^n$. The box $\{ \sum_i x_iv_i : 0 \le x_i < 1 \}$ is a *cell* of $\Lambda$, and its volume is $|\det g|$. The number does not depend on the basis. Two bases of $\Lambda$ differ by an integer matrix with an integer inverse, whose determinant is $\pm 1$. We call $|\det g|$ the *covolume* of $\Lambda$. From now on the covolume is $1$, unless we say something else.
 
 There is one easy case of a random position. Keep $\Lambda$ fixed and move it by a random vector.
 

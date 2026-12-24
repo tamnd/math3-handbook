@@ -1,7 +1,7 @@
 ---
 title: "Tính một phép nâng"
 source: content/G12-lie-groups/04-lie-correspondence/09-lcor-computing.md
-source_hash: "238f061a"
+source_hash: "3947f498"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho $A \colon [0, 1] \to SO(3)$ là một đường liên tục với $A(0) = I$
 :::
 
 ::: proof
-Giả sử $q_{k-1} = \tilde A(t_{k-1})$. Trên $[t_{k-1}, t_k]$, đường $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ liên tục, nó bắt đầu tại $q_{k-1}$, và $\rho$ biến nó thành $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$. Vậy nó là $\tilde A$ ở đó, vì các phép nâng là duy nhất (@prop:covr-unique-lift). Hàm $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ liên tục đều và bằng $3$ với $s = t$. Vậy mọi bước nhỏ đều được phép.
+Giả sử $q_{k-1} = \tilde A(t_{k-1})$. Trên $[t_{k-1}, t_k]$, đường $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ liên tục, nó bắt đầu tại $q_{k-1}$, và $\rho$ biến nó thành $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$. Vậy nó là $\tilde A$ ở đó, vì các phép nâng là duy nhất (@prop:covr-unique-lift). Hàm $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ liên tục đều và bằng $3$ với $s = t$. Vậy mọi bước đủ nhỏ đều được phép.
 :::
 
 ```go file=examples/G12/lifting/lifting.go region=lift

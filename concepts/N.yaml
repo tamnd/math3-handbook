@@ -14101,6 +14101,76 @@
   home: N20/08-currents/08-curr-flat-norm
   prerequisites: [geometric-current, current-mass, integral-current]
   mathlib: none
+- id: sharp-isoperimetric-inequality
+  term:
+    en: sharp isoperimetric inequality
+    vi: bất đẳng thức đẳng chu với hằng số tốt nhất
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [finite-perimeter-set, isoperimetric-inequality, steiner-symmetrization]
+  mathlib: none
+- id: knothe-map
+  term:
+    en: Knothe map
+    vi: ánh xạ Knothe
+  forms:
+    en: [Knothe maps]
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: brunn-minkowski-inequality
+  term:
+    en: Brunn-Minkowski inequality
+    vi: bất đẳng thức Brunn-Minkowski
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [lebesgue-measure, am-gm-inequality]
+  mathlib: none
+- id: prekopa-leindler-inequality
+  term:
+    en: Prékopa-Leindler inequality
+    vi: bất đẳng thức Prékopa-Leindler
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [brunn-minkowski-inequality]
+  mathlib: none
+- id: radial-rearrangement
+  term:
+    en: symmetric decreasing rearrangement
+    vi: bản sắp xếp lại giảm đối xứng
+  forms:
+    en: [symmetric decreasing rearrangements]
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [distribution-function-measurable, decreasing-rearrangement]
+  mathlib: none
+- id: polya-szego-inequality
+  term:
+    en: Pólya-Szegő inequality
+    vi: bất đẳng thức Pólya-Szegő
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [radial-rearrangement, sharp-isoperimetric-inequality]
+  mathlib: none
+- id: wulff-shape
+  term:
+    en: Wulff shape
+    vi: hình Wulff
+  forms:
+    en: [Wulff shapes]
+    vi: []
+  home: N20/07-sharp-isoperimetry/08-isop-neighbors
+  prerequisites: [convex-function, finite-perimeter-set]
+  mathlib: none
 - id: deformation-theorem
   term:
     en: deformation theorem

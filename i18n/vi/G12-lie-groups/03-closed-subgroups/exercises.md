@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/03-closed-subgroups/exercises.md
-source_hash: "e8e10a8b"
+source_hash: "cc4485ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cho $H$ là một nhóm con đóng của $G$. Chứng minh rằng $G$ liên thô
 :::
 
 ::: exercise exr:gsub-complex-structures {level=2}
-Một cấu trúc phức trên $\mathbb{R}^4$ là một ánh xạ tuyến tính $J$ với $J^2 = -I$. Ta đòi hỏi $J$ trực giao. Mỗi $J$ như vậy có một cơ sở $v, Jv, w, Jw$, và nó xác định một hướng. Chứng minh rằng không gian các $J$ có hướng của $\mathbb{R}^4$ vi phôi với $S^2$. Không gian mọi $J$ trực giao là gì? Gợi ý: xét $J \mapsto Je_1$.
+Một cấu trúc phức trên $\mathbb{R}^4$ là một ánh xạ tuyến tính $J$ với $J^2 = -I$. Ta đòi hỏi $J$ trực giao. Với mỗi $J$ như vậy có một cơ sở $v, Jv, w, Jw$ của $\mathbb{R}^4$, và nó xác định một hướng. Chứng minh rằng không gian các $J$ có hướng của $\mathbb{R}^4$ vi phôi với $S^2$. Không gian mọi $J$ trực giao là gì? Gợi ý: xét $J \mapsto Je_1$.
 :::
 
 ::: exercise exr:gsub-opq-compact {level=2}
