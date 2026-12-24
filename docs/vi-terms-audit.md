@@ -4804,6 +4804,8 @@ Terms that the plan homes, by chapter:
 | 3 | Hermite's theorem; Lindemann's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$ |
 | 4 | Lindemann-Weierstrass theorem; exponential sum with algebraic coefficients | định lý Lindemann-Weierstrass; tổng các hàm mũ với hệ số đại số |
 | 4 | E-function; Siegel-Shidlovskii theorem; Schanuel's conjecture | hàm E; định lý Siegel-Shidlovskii; giả thuyết Schanuel |
+| 4 | formal sum; value of a formal sum; complete formal sum; leading exponent | tổng hình thức; giá trị của tổng hình thức; tổng hình thức đầy đủ; số mũ cao nhất |
+| 4 | full set of conjugates; group ring; relation; arc and chord | tập liên hợp đầy đủ; vành nhóm; hệ thức; cung và dây cung |
 | 5 | Gelfond-Schneider theorem; Hilbert's seventh problem; Siegel's lemma | định lý Gelfond-Schneider; bài toán thứ bảy của Hilbert; bổ đề Siegel |
 | 5 | interpolation determinant; six exponentials theorem; Liouville's inequality | định thức nội suy; định lý sáu hàm mũ; bất đẳng thức Liouville |
 | 6 | linear form in logarithms; Baker's theorem; Baker-Wüstholz theorem; Matveev's theorem | dạng tuyến tính của các lôgarit; định lý Baker; định lý Baker-Wüstholz; định lý Matveev |

@@ -1,0 +1,8 @@
+# Labels and alt text of figs/T8/t8-dlwt-reduction.py in Vietnamese.
+'coefficients in $\mathbb{Q}(\sqrt2)$': 'hệ số trong $\mathbb{Q}(\sqrt2)$'
+'coefficients in $\mathbb{Q}$': 'hệ số trong $\mathbb{Q}$'
+'$C$ is complete': '$C$ là đầy đủ'
+'conjugate coefficients': 'hệ số liên hợp'
+'conjugate exponents': 'số mũ liên hợp'
+alt:
+  t8-dlwt-reduction: "Ba ô từ trên xuống dưới: A = 1 - căn 2 [căn 2], B = 1 - 2 [2 căn 2], C = 5 - 2 [2 căn 2] - 2 [-2 căn 2]. Mũi tên từ A đến B có thừa số 1 + căn 2 [căn 2], mũi tên từ B đến C có thừa số 1 - 2 [-2 căn 2]. Các dòng chữ bên phải: hệ số trong Q(căn 2); hệ số trong Q; C là đầy đủ."
