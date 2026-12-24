@@ -8,10 +8,10 @@ In general we want to add several squares, of several types. A positive semidefi
 
 Let $\sigma$ be a type, and let $F_1, \dots, F_N$ be the list $\mathcal{F}^\sigma_\ell$. Let $Q$ be a symmetric $N \times N$ matrix. It gives the element $\sum_{a,b} Q_{ab} F_a F_b$ of $\mathcal{A}^\sigma$. If $Q = \sum_i c_i\, v_i v_i^{\mathsf T}$ with $c_i \ge 0$ and vectors $v_i$, then this element is a sum of squares, $\sum_i c_i f_i^2$, where $f_i$ has the coefficients in $v_i$. Each positive semidefinite matrix can be written in this way, for example with its eigenvectors.
 
-The next theorem is the **semidefinite method**. Let $\mathcal{H}$ be a family of graphs, each with at least one edge. It may be empty or infinite. Let $\mathcal{G}$ be the class of the graphs that contain no member of $\mathcal{H}$ as a subgraph. The *target* $T$ is a graph in $\mathcal{G}$, and we look for an upper bound for its density. For the Turán density we take $T = K_2$.
+The next theorem is the **semidefinite method**. Let $\mathcal{H}$ be a family of graphs, each with at least one edge. It may be empty or infinite. Let $\mathcal{G}$ be the class of the graphs that contain no member of $\mathcal{H}$ as a subgraph. The *target* $T$ is a graph in $\mathcal{G}$, or a linear combination of such graphs, and we look for an upper bound for its density. For the Turán density we take $T = K_2$.
 
 ::: theorem thm:flga-certificate (Certificates)
-Let $m \ge 1$ be at least the number of vertices of the target $T$. For $j = 1, \dots, s$ let $\sigma_j$ be a type of size $k_j$, let $\ell_j > k_j$ with $2 \ell_j - k_j \le m$, and let $Q_j$ be a real positive semidefinite matrix with a row and a column for each flag in $\mathcal{F}^{\sigma_j}_{\ell_j}$. For $L \in \mathcal{F}^\emptyset_m$ put
+Let $m \ge 1$ be at least the number of vertices of each graph in the target $T$. For $j = 1, \dots, s$ let $\sigma_j$ be a type of size $k_j$, let $\ell_j > k_j$ with $2 \ell_j - k_j \le m$, and let $Q_j$ be a real positive semidefinite matrix with a row and a column for each flag in $\mathcal{F}^{\sigma_j}_{\ell_j}$. For $L \in \mathcal{F}^\emptyset_m$ put
 $$ v(L) = p(T; L) + \sum_{j=1}^{s} c_j(L) , \qquad c_j(L) = \sum_{F, F'} (Q_j)_{F F'} \, p([\![ F \cdot F' ]\!]_{\sigma_j}; L) , $$ {#eq:flga-value}
 where the products are written with flags of size $m$. Let $B$ be the largest of the numbers $v(L)$. Then every $G \in \mathcal{G}$ with $n \ge m$ vertices has
 $$ p(T; G) \le B + \sum_{j=1}^{s} \frac{(\ell_j - k_j)^2}{n - k_j} \sum_{F, F'} \lvert (Q_j)_{F F'} \rvert . $$ {#eq:flga-certificate-bound}
@@ -82,7 +82,7 @@ The limit of $K_{t,t}$ has $\rho = \frac12$. For each root the flag $e$ has the 
 :::
 
 ::: pitfall pit:flga-real-rational (Two different claims)
-@thm:flga-certificate is true for real matrices. Rational entries are not part of the statement, they are part of the check. A table of rounded decimals is not a certificate. When you read that a bound was "found by flag algebras", ask whether exact matrices exist, and who has checked them.
+@thm:flga-certificate is true for real matrices. Rational entries are not part of the statement, they are part of the check. When you read that a bound was "found by flag algebras", ask whether exact matrices exist, and who has checked them.
 :::
 
 ::: check chk:flga-semidefinite

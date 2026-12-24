@@ -81,8 +81,6 @@ $$ \varphi([\![ f^2 ]\!]) + 2t\, \varphi([\![ fg ]\!]) + t^2 \varphi([\![ g^2 ]\
 If $\varphi([\![ g^2 ]\!]) > 0$, put $t = -\varphi([\![ fg ]\!]) / \varphi([\![ g^2 ]\!])$ and multiply by $\varphi([\![ g^2 ]\!])$. If $\varphi([\![ g^2 ]\!]) = 0$, the left side is a linear function of $t$ that is never negative, so $\varphi([\![ fg ]\!]) = 0$.
 :::
 
-The theorem does not ask that $G$ contains a copy of $\sigma$. If there is none, the numbers $X$ and $Y$ are 0 for all roots.
-
 With $g = 1_\sigma$ and $\sigma = 1$ we have $[\![ 1_\sigma ]\!] = 1$. So @eq:flga-cauchy-schwarz becomes $\varphi([\![ f ]\!])^2 \le \varphi([\![ f^2 ]\!])$. The square of the mean is at most the mean of the square, as in @sec:flga-opening.
 
 ## Mantel and Goodman in one line each
@@ -113,7 +111,7 @@ For part 2 let $G$ be the graph of the edges of the first color, and let $d(v)$ 
 $$ \binom n3 - \frac12 \sum_v d(v) (n - 1 - d(v)) \ge \binom n3 - \frac{n (n-1)^2}{8} = \frac{n (n-1)(n-5)}{24} . $$ {#eq:flga-goodman-count}
 :::
 
-This is **Goodman's theorem** [@goodman1959]. Both parts say that at least about a quarter of all triangles have one color. This is best possible: in $K_{t,t}$ the three vertices must be in one part, so $D_0 + D_3$ tends to $2 \cdot \frac18 = \frac14$. Part 1 speaks only about limits, but it is a line of algebra. For small $n$ the numbers in part 2 need more care: see @exr:flga-goodman-small.
+This is **Goodman's theorem** [@goodman1959]. Both parts say that at least about a quarter of all triangles have one color. This is best possible: in $K_{t,t}$ the three vertices must be in one part, so $D_0 + D_3$ tends to $2 \cdot \frac18 = \frac14$. For small $n$ the numbers in part 2 need more care: see @exr:flga-goodman-small.
 
 ::: check chk:flga-averaging
 1. Find $q_\sigma(F)$ for the type with two adjacent vertices and the flag in which the third vertex is adjacent to the root 1 only.

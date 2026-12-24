@@ -84,8 +84,6 @@ $$ \mathbb{P}(A) - \mathbb{P}(A \mid D) = \mathbb{P}(A \cap \overline{D}) - \mat
 Both numbers on the right lie between 0 and $\mathbb{P}(\overline{D})$, so the left side has absolute value at most $\mathbb{P}(\overline D)$. Each of the $n - k$ nonroots is in $S_1$ with probability $\frac{\ell_1 - k}{n - k}$ and in $S_2$ with probability $\frac{\ell_2 - k}{n - k}$, and these events are independent. So the mean number of common elements is $(n - k) \cdot \frac{(\ell_1 - k)(\ell_2 - k)}{(n-k)^2}$. The probability of at least one common element is not larger than this mean.
 :::
 
-The constant depends only on the sizes of the flags, and not on $G$. We need only the order $\frac1n$ of the error.
-
 ::: example ex:flga-products (Products of the two smallest flags)
 Take $\sigma = 1$, $F_1, F_2 \in \{e, \bar e\}$ and $m = 3$ in the class of all graphs. We compute $p(F_1, F_2; M)$ for the six flags $M$ of @ex:flga-one-root. The two nonroots of $M$ are $S_1$ and $S_2$, in one of two orders.
 

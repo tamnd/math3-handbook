@@ -12,7 +12,7 @@ To list the flags of size $\ell$ we start with the type and add one vertex at a 
 
 ## Averages of products
 
-By @def:flga-average and @eq:flga-product the coefficient of a graph $L$ in $[\![ F_a \cdot F_b ]\!]_\sigma$ is a probability. We choose random roots and two random disjoint sets in $L$, and all these choices come from one random order of the vertices.
+By @def:flga-average and @eq:flga-product the coefficient of a graph $L$ in $[\![ F_a \cdot F_b ]\!]_\sigma$ is a probability.
 
 ::: algorithm alg:flga-products (Averages of products)
 *Input:* a type $\sigma$ of size $k$, the list $F_1, \dots, F_N$ of its flags of size $\ell$, and a graph $L$ with $m \ge 2\ell - k$ vertices.
@@ -70,7 +70,7 @@ for i := range a {
 return true
 ```
 
-*Why this is right.* If a diagonal entry $a_{ii}$ is negative, the matrix is not positive semidefinite. If $a_{ii} = 0$ and $a_{ij} \ne 0$ for some $j$, then the vector $t e_i + e_j$ gives $2 t a_{ij} + a_{jj}$, and this is negative for some $t$. If $a_{ii} > 0$, then
+*Why this is right.* If a diagonal entry $a_{ii}$ is negative, the matrix is not positive semidefinite. If $a_{ii} = 0$ and $a_{ij} \ne 0$ for some $j$, then the vector $t e_i + e_j$ gives $2 t a_{ij} + a_{jj}$, and this is negative for some $t$. If $a_{ii} = 0$ and all $a_{ij} = 0$, the row plays no role, and we go on with the other rows. If $a_{ii} > 0$, then
 $$ x^{\mathsf T} A x = a_{ii} \Bigl( x_i + \sum_{j > i} \frac{a_{ij}}{a_{ii}} x_j \Bigr)^2 + x'^{\mathsf T} A' x' , $$
 where $x'$ has the coordinates after $x_i$, and $A'$ is the matrix that one step of the elimination leaves. The first term can be made 0 for each choice of $x'$. So $A$ is positive semidefinite exactly when $A'$ is.
 

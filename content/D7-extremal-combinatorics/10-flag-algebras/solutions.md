@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:flga-pentagons
 1. The entries are $-636, -12, 0, 0, 3, 1, 1, 0$. So the sum is $-1908 - 540 + 2664 + 948 + 276 = 1440$.
-2. The ten graphs have positive densities in the limit of $C_5(t)$, and there the bound is attained. So $v(L)$ must be equal to $B$ by @prop:flga-sharp. The coefficient of $L$ in $s$ is the difference.
+2. The ten graphs have positive densities in the limit of $C_5(t)$, and there the bound is attained. So $v(L)$ must be equal to $B$ by @prop:flga-sharp. The coefficient of $L$ in $s$ is 625 times the difference, so it is 0.
 3. The density $p(C_5; G(t))$ needs at least 5 vertices, and we divide by $\binom{nt}{5}$.
 :::
 

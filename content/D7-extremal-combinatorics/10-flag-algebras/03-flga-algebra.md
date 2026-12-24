@@ -79,7 +79,7 @@ Let $F_1, F_2$ be flags of sizes $\ell_1, \ell_2$, let $k$ be the size of $\sigm
 We call $\varphi$ the *limit* of the sequence. The converse is true too: each positive homomorphism $\mathcal{A}^\sigma \to \mathbb{R}$ is the limit of a sequence of $\sigma$-flags [@razborov2007]. We state this without proof, and we do not use it.
 
 ::: example ex:flga-blowup-limit (The limit of a blow-up)
-Let $H$ be a triangle-free graph on $[h]$, and let $G_t = H(t)$ be the blow-up with parts of size $t$ (@def:esst-blowup). Choose $\ell$ random vertices of $G_t$. For $t \to \infty$ their parts become independent random elements $x_1, \dots, x_\ell$ of $[h]$, since two of the vertices are equal only with a probability that tends to 0. So all densities converge, and $\varphi(F)$ is the probability that the graph with $i \sim j$ for $x_i x_j \in E(H)$ is isomorphic to $F$.
+Let $H$ be a triangle-free graph on $[h]$, and let $G_t = H(t)$ be the blow-up with parts of size $t$ (@def:esst-blowup). Choose $\ell$ random vertices of $G_t$. For $t \to \infty$ the joint distribution of their parts tends to that of independent uniform random elements $x_1, \dots, x_\ell$ of $[h]$, since $\ell$ independent uniform random vertices are all different with a probability that tends to 1. So all densities converge, and $\varphi(F)$ is the probability that the graph with $i \sim j$ for $x_i x_j \in E(H)$ is isomorphic to $F$.
 
 Take for $H$ the pentagon $C_5$, and $F = C_5$. The sample is a pentagon only if the five elements are different. (Two vertices in the same part have the same neighbors, and in a pentagon no two vertices do.) So
 $$ \varphi(C_5) = \frac{5!}{5^5} = \frac{24}{625} = 0.0384 . $$ {#eq:flga-pentagon-density}

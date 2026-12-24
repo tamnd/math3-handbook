@@ -19,7 +19,7 @@ A subgraph isomorphic to $C_5$ in a triangle-free graph is always an induced sub
 From now on $\mathcal{G}$ is the class of the triangle-free graphs. It has 14 graphs on five vertices. We number them $L_1, \dots, L_{14}$ as in @fig:flga-pentagon. Ten of them are induced subgraphs of a blow-up of the pentagon, and four are not (@exr:flga-ten-of-fourteen).
 
 ::: figure fig:flga-pentagon {fig=d7-flga-pentagon width=1}
-Left: the blow-up of the pentagon with parts of size 3. Two parts that are joined by a band have all 9 edges between them. Right: the 14 triangle-free graphs on five vertices, with their numbers. The ten filled ones occur in blow-ups of the pentagon. The four with empty circles, $L_4$, $L_6$, $L_7$ and $L_{11}$, do not occur.
+(a) The blow-up of the pentagon with parts of size 3. Two parts that are joined by a band have all 9 edges between them. (b) The 14 triangle-free graphs on five vertices, with their numbers. The ten filled ones occur in blow-ups of the pentagon. The four with empty circles, $L_4$, $L_6$, $L_7$ and $L_{11}$, do not occur.
 :::
 
 We use three types.
@@ -96,7 +96,7 @@ $$ c \le \frac{24}{625} \cdot \frac{n^5}{120} = \frac{n^5}{5^5} . $$
 *Equality.* For $n = 5t$ the graph $C_5(t)$ is triangle-free by @prop:tur-blowup, and it has at least $t^5 = (n/5)^5$ pentagons, one for each choice of a vertex in every part. By the bound it has no others.
 :::
 
-The certificate says nothing about a graph with 7 vertices, since the error in @eq:flga-certificate-bound is far larger than 1 there. The blow-up turns a small graph into a sequence of large graphs, and the error disappears. This works because a blow-up of a triangle-free graph is triangle-free. See @exr:flga-blowup-trick for more.
+The certificate says nothing about a graph with 7 vertices, since the error in @eq:flga-certificate-bound is far larger than 1 there. The blow-up turns a small graph into a sequence of large graphs, and the error disappears. See @exr:flga-blowup-trick for more.
 
 If $n$ is not divisible by 5, the bound is not a whole number, so it is not attained. For $n = 7$ it is $5.37\dots$, and for $n = 8$ it is $10.48\dots$. The natural candidate is a blow-up of the pentagon with parts as equal as possible. For $n = 7$ it has $2 \cdot 2 = 4$ pentagons, and for $n = 8$ it has $2^3 = 8$. The cycle of length 8 with its four longest diagonals also has 8 pentagons and no triangle, and it is not a blow-up of the pentagon. A search through all triangle-free graphs with 8 vertices shows that none has more than 8. For $n$ divisible by 5 only $C_5(n/5)$ attains the bound [@hatami2013]. For every $n \ge 9$ the only graphs with the largest number of pentagons are the blow-ups of the pentagon with parts as equal as possible [@lidickypfender2018]. We state both results without proof.
 
