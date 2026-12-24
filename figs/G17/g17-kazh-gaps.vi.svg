@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
-<!-- figure g17-kazh-gaps from figs/G17/g17-kazh-gaps.py, function gaps; fig:kazh-gaps -->
-<metadata id="m3-figure">{"name": "g17-kazh-gaps", "source": "figs/G17/g17-kazh-gaps.py", "function": "gaps", "labels": ["fig:kazh-gaps"], "sha256": "cd202193fb65d464bef2a139a38f4200db1c180a7cf323b07f9d9338668a0d31", "alt": "A diagram with the number of the vertices from 10 squared to 10 to the power 7 and the gap from 10 to the minus 13 to 1. Four filled dots for p = 2, 3, 5 and 7 lie near the top, a little above a dashed horizontal line. Four circles for the cycles lie on a straight line that falls from the upper left to the lower right corner."}</metadata>
+<!-- figure g17-kazh-gaps from figs/G17/g17-kazh-gaps.py, function gaps; no label -->
+<metadata id="m3-figure">{"name": "g17-kazh-gaps", "source": "figs/G17/g17-kazh-gaps.py", "function": "gaps", "labels": ["fig:kazh-gaps"], "sha256": "cd202193fb65d464bef2a139a38f4200db1c180a7cf323b07f9d9338668a0d31", "alt": "Một đồ thị với số đỉnh từ 10 mũ 2 đến 10 mũ 7 và khe phổ từ 10 mũ trừ 13 đến 1. Bốn chấm đặc cho p = 2, 3, 5 và 7 nằm gần phía trên, cao hơn một chút so với một đường nằm ngang nét đứt. Bốn vòng tròn nhỏ cho các chu trình nằm trên một đường thẳng đi xuống từ góc trên bên trái đến góc dưới bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

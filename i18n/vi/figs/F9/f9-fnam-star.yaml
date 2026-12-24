@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-fnam-star.py in Vietnamese.
+'level': 'tầng'
+alt:
+  f9-fnam-star: "Bốn hàng ô với các mũi tên đi xuống. Hàng thứ nhất là câu hỏi sigma = tau. Hàng thứ hai có các câu hỏi pi thuộc sigma và pi thuộc tau, với pi trong hai miền xác định. Hàng thứ ba có pi = rho với rho trong miền xác định của sigma, và pi = rho với rho trong miền xác định của tau. Các mũi tên nét đứt dẫn đến hàng cuối, là câu hỏi: tên rỗng = tên rỗng. Một mũi tên dài ở bên phải cho biết rằng tầng giảm dần."

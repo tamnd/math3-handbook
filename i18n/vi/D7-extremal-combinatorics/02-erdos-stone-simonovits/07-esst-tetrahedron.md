@@ -1,7 +1,7 @@
 ---
 title: "Bốn đỉnh, mỗi lần ba đỉnh"
 source: content/D7-extremal-combinatorics/02-erdos-stone-simonovits/07-esst-tetrahedron.md
-source_hash: "bbe6f247"
+source_hash: "88be782c"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,8 @@ Razborov đã chứng minh $\pi(K_4^{(3)}) \le 0.561666$ bằng phương pháp �
 - Lidický và Volec thông báo cận $0.55753$ từ một phép tính số (arXiv 2610.33850, ngày 24 tháng 10 năm 2026) [@lidickyvolec2026].
 
 Cả hai số đều lớn hơn $\frac{5}{9} = 0.5555\dots$, nên giả thuyết Turán vẫn còn mở.
+
+Với các siêu đồ thị đầy đủ lớn hơn, giá trị được nêu trong giả thuyết là $\pi(K_s^{(3)}) = 1 - \frac{4}{(s-1)^2}$, và giá trị này bằng $\frac59$ khi $s = 4$. Một bản thảo của J. Ma và Z. Zhao, ngày 17 tháng 12 năm 2026, tuyên bố rằng $\pi(K_s^{(3)})$ lớn hơn giá trị này với mọi $s \ge 5$ [@mazhao2026]. Bản thảo này chưa được bình duyệt, và khẳng định của bản thảo không bao gồm $K_4^{(3)}$.
 
 Một vài mật độ Turán khác đã được biết. Mặt phẳng Fano là siêu đồ thị 3-đều gồm 7 đường thẳng trong @fig:fmm-fano. Chia các đỉnh thành hai nửa, và lấy mọi bộ ba giao với cả hai nửa. Siêu đồ thị này có mật độ tiến tới $1 - 2 \cdot \frac{1}{8} = \frac{3}{4}$. Nó không chứa mặt phẳng Fano, vì mỗi cách tô 7 điểm bằng hai màu có một đường thẳng chỉ có một màu (@prop:fmm-m3). De Caen và Füredi đã chứng minh rằng đây là siêu đồ thị tốt nhất: mặt phẳng Fano có mật độ Turán $\frac{3}{4}$ [@decaenfuredi2000]. Ta phát biểu điều này mà không chứng minh.
 
