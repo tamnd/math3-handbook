@@ -38,8 +38,6 @@ def draw(a, b):
         a.label((t, 1), s, pos="above", size="footnotesize")
         a.label((0, 1 - t), s, pos="left", size="footnotesize")
     wide, x = 1.9, 0.0
-    b.segment((0, 0), (wide, 0), width=style.AXIS)
-    b.segment((0, 0), (0, 1.05), width=style.AXIS)
     for h in (0.25, 0.5, 1):
         b.helper((0, h), (wide, h))
     for h, s in ((0.25, r"\frac{1}{4}"), (0.5, r"\frac{1}{2}"), (1, "1")):
@@ -53,5 +51,7 @@ def draw(a, b):
         else:
             b.label(((x + x1) / 2, float(h)), name, pos="above", size="scriptsize", halo=True)
         x = x1
+    b.segment((0, 0), (wide, 0), width=style.AXIS)
+    b.segment((0, 0), (0, 1), width=style.AXIS)
     b.label((0, 0), "0", pos="below", size="footnotesize")
     b.label((wide, 0), "1", pos="below", size="footnotesize")
