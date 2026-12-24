@@ -46,7 +46,7 @@ Một cộng hưởng hiện ra như một đỉnh của $|t|^2$, và @eq:scat-b
 
 ::: algorithm alg:scat-breit-wigner (Phép khớp Breit-Wigner)
 1. đầu vào: các năng lượng $E_1 < \cdots < E_m$ và các giá trị $T_i = |t|^2$ quanh một đỉnh
-2. lấy $T_j$ lớn nhất và các mẫu từ mẫu cuối cùng ở bên trái không vượt quá $T_j/2$ đến mẫu đầu tiên ở bên phải không vượt quá $T_j/2$
+2. lấy $T_j$ lớn nhất và các mẫu từ mẫu gần đỉnh nhất ở bên trái có giá trị không vượt quá $T_j/2$ đến mẫu gần đỉnh nhất ở bên phải có giá trị không vượt quá $T_j/2$
 3. khớp $1/T_i \approx c_0 + c_1 s_i + c_2 s_i^2$ với $s_i = E_i - E_j$ bằng bình phương tối thiểu
 4. trả về $E_r = E_j - \frac{c_1}{2c_2}$, giá trị tại đỉnh parabol $v = c_0 - \frac{c_1^2}{4c_2}$, độ cao $P = 1/v$ và độ rộng $\Gamma = 2\sqrt{v/c_2}$
 :::

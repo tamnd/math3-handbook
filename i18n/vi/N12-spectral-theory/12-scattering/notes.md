@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Møller đưa ra các toán tử sóng năm 1945 và viết ma trận tán xạ của Heisenberg qua chúng [@moller1945]. Jost đưa ra các nghiệm $f_\pm$ năm 1947 để giải thích những không điểm của ma trận tán xạ mà không phải là trạng thái liên kết [@jost1947]. Năm 1949, Levinson tìm ra hệ thức giữa pha tại $k = 0$ và số trạng thái liên kết cho các bài toán xuyên tâm [@levinson1949b]. Bài báo ngắn năm 1957 của Cook đưa ra phương pháp của @sec:scat-cook [@cook1957]. Cùng năm đó, Kato và Rosenblum chứng minh định lý về lớp vết [@kato1957; @rosenblum1957]. Các ước lượng của Agmon cho giải thức ở gần trục thực cho tính đầy đủ với một lớp rộng các thế tầm ngắn [@agmon1975], và năm 1978 Enss đưa ra một chứng minh đi theo các bó sóng theo thời gian [@enss1978].
+Møller đưa ra các toán tử sóng năm 1945 và viết ma trận tán xạ của Heisenberg qua chúng [@moller1945]. Jost đưa ra các nghiệm $f_\pm$ năm 1947 để giải thích những không điểm của ma trận tán xạ mà không phải là trạng thái liên kết [@jost1947]. Năm 1949, Levinson tìm ra hệ thức giữa pha tại $k = 0$ và số trạng thái liên kết cho các bài toán xuyên tâm [@levinson1949b]. Bài báo ngắn năm 1957 của Cook đưa ra phương pháp của @sec:scat-cook [@cook1957]. Cùng năm đó, Kato và Rosenblum chứng minh định lý về lớp vết [@kato1957; @rosenblum1957]. Các ước lượng của Agmon đối với giải thức ở gần trục thực dẫn tới tính đầy đủ với một lớp rộng các thế tầm ngắn [@agmon1975]. Năm 1978, Enss đưa ra một chứng minh theo dõi các bó sóng theo thời gian [@enss1978].
 
 ## Đi tiếp từ đây
 

@@ -19,7 +19,7 @@ khi chúng tồn tại, tức là khi $\lim \Omega(t) \varphi$ tồn tại với
 Như vậy $\Omega_- \varphi$ là trạng thái mà chuyển động của nó trong quá khứ xa là chuyển động tự do của $\varphi$, còn $\Omega_+ \varphi$ là trạng thái chuyển động như $\varphi$ trong tương lai xa. @fig:scat-wave-operator vẽ $\Omega_- \varphi$ cho giếng thế của @sec:scat-opening. Nếu $V = 0$ thì $\Omega_\pm = I$ (@exr:scat-free).
 
 ::: figure fig:scat-wave-operator {fig=n12-scat-wave-operator width=0.95}
-Giếng thế của @fig:scat-opening và bó sóng tự do $\varphi$ có số sóng trung bình $0.4$, với tâm tại $0$; trạng thái $\psi = \Omega_- \varphi$ được tính như $\Omega(-300) \varphi$. (a) Mật độ $|e^{-itH_0} \varphi|^2$ (nét đứt) và $|e^{-itH} \psi|^2$ (nét liền) tại $t = -60$ và tại $t = 0$. (b) Lôgarit cơ số 10 của $\lVert e^{-itH} \psi - e^{-itH_0} \varphi \rVert$ theo $t$: chuyển động thực sự tiến gần chuyển động tự do khi $t \to -\infty$, xuống tới khoảng $10^{-4}$, là cỡ của phần chậm của bó sóng nằm lại gần giếng. Tại $t = -300$, khoảng cách bằng $0$ theo cách dựng, và phần hình này dừng ở $t = -240$.
+Giếng thế của @fig:scat-opening và bó sóng tự do $\varphi$ có số sóng trung bình $0.4$, với tâm tại $0$; trạng thái $\psi = \Omega_- \varphi$ được tính bằng $\Omega(-300) \varphi$. (a) Mật độ $|e^{-itH_0} \varphi|^2$ (nét đứt) và $|e^{-itH} \psi|^2$ (nét liền) tại $t = -60$ và tại $t = 0$. (b) Lôgarit cơ số 10 của $\lVert e^{-itH} \psi - e^{-itH_0} \varphi \rVert$ theo $t$: chuyển động thực sự tiến gần tới chuyển động tự do khi $t \to -\infty$, xuống tới khoảng $10^{-4}$, bằng cỡ phần chậm của bó sóng, tức là phần nằm lại gần giếng. Tại $t = -300$, khoảng cách bằng $0$ theo cách dựng, và phần hình này dừng ở $t = -240$.
 :::
 
 ::: theorem thm:scat-intertwining (Tính bện)

@@ -24,11 +24,11 @@ Chứng minh so sánh $H$ và $H_0$ qua các giải thức của chúng và dùn
 Cho $V$ thực và $|V(x)| \le C (1 + |x|)^{-\beta}$ trên $\mathbb{R}^n$ với $\beta > 1$. Khi đó $\Omega_\pm(-\Delta + V, -\Delta)$ tồn tại và đầy đủ, và $-\Delta + V$ không có phổ kỳ dị liên tục.
 :::
 
-Chứng minh nghiên cứu giải thức $R_H(\lambda \pm i0)$ trên các không gian có trọng ở gần nửa trục dương [@agmon1975; @reedsimon1979]. Enss thì cho một chứng minh của tính đầy đủ dựa trên sự tiến triển theo thời gian [@enss1978]. Trong không gian pha, ông tách một trạng thái của $\mathcal{H}_c(H)$ thành một phần đi ra và một phần đi vào. Trên phần đi ra, $V$ nhỏ và chuyển động tự do gần với chuyển động thực sự, còn phần đi vào có một quá khứ tự do. Định lý RAGE (@thm:ston-rage) cung cấp các thời điểm mà trạng thái ở rất xa.
+Chứng minh này nghiên cứu giải thức $R_H(\lambda \pm i0)$ ở gần nửa trục dương, trên các không gian có trọng [@agmon1975; @reedsimon1979]. Enss thì cho một chứng minh của tính đầy đủ dựa trên sự tiến triển theo thời gian [@enss1978]. Trong không gian pha, ông tách một trạng thái của $\mathcal{H}_c(H)$ thành một phần đi ra và một phần đi vào. Trên phần đi ra, $V$ nhỏ và chuyển động tự do gần với chuyển động thực sự, còn phần đi vào có một quá khứ tự do. Định lý RAGE (@thm:ston-rage) cung cấp các thời điểm mà tại đó trạng thái ở rất xa.
 
 Cùng với định lý RAGE, tính đầy đủ có một ý nghĩa dễ hiểu. Giả sử $\Omega_\pm$ đầy đủ và $\mathcal{H}_{sc}(H) = 0$. Theo @thm:spbd-spectral-subspaces,
 $$ \mathcal{H} = \mathcal{H}_{pp}(H) \oplus \operatorname{ran} \Omega_+ = \mathcal{H}_{pp}(H) \oplus \operatorname{ran} \Omega_- . $$
-Do đó mọi trạng thái đều có dạng $\psi = \psi_b + \Omega_+ \varphi_+$, trong đó $\psi_b$ là một tổng các trạng thái liên kết, với chuyển động ở lại trong các miền bị chặn, sai khác không quá những sai số nhỏ, và
+Do đó mọi trạng thái đều có dạng $\psi = \psi_b + \Omega_+ \varphi_+$, trong đó $\psi_b$ là một tổng các trạng thái liên kết. Sai khác những sai số nhỏ, chuyển động của tổng này ở lại trong các miền bị chặn, và
 $$ \lVert e^{-itH} \psi - e^{-itH} \psi_b - e^{-itH_0} \varphi_+ \rVert \to 0 \qquad (t \to \infty) . $$
 Mọi trạng thái là tổng của một trạng thái liên kết và một trạng thái tán xạ, và không thể xảy ra điều gì khác. Với giếng $-2 \operatorname{sech}^2 x$ của @ex:ston-sech-well, đây chính là sự kiện mà ví dụ đó đã lấy từ chương này. Theo @thm:scat-agmon-kato-kuroda, $\mathcal{H}_c = \mathcal{H}_{ac} = \operatorname{ran} \Omega_\pm$, và $\mathcal{H}_{pp}$ được sinh bởi $\operatorname{sech} x$, vì $-1$ là trị riêng duy nhất và nó đơn (@prop:scat-sech-bound-state).
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giả sử $\Omega_\pm$ tồn tại. Trong quá khứ xa, một trạng thái $\psi = \Omega_- \varphi_-$ chuyển động như $e^{-itH_0} \varphi_-$. Nếu $\psi \in \operatorname{ran} \Omega_+$ nữa thì $\psi = \Omega_+ \varphi_+$ với $\varphi_+ = \Omega_+^* \psi$, vì $\Omega_+^* \Omega_+ = I$, và trong tương lai xa $\psi$ chuyển động như $e^{-itH_0} \varphi_+$. Ánh xạ $\varphi_- \mapsto \varphi_+$ là cái mà một thí nghiệm đo được: các trạng thái tự do đi vào, và các trạng thái tự do đi ra.
+Giả sử $\Omega_\pm$ tồn tại. Trong quá khứ xa, một trạng thái $\psi = \Omega_- \varphi_-$ chuyển động như $e^{-itH_0} \varphi_-$. Nếu ta cũng có $\psi \in \operatorname{ran} \Omega_+$ thì $\psi = \Omega_+ \varphi_+$ với $\varphi_+ = \Omega_+^* \psi$, vì $\Omega_+^* \Omega_+ = I$, và trong tương lai xa $\psi$ chuyển động như $e^{-itH_0} \varphi_+$. Ánh xạ $\varphi_- \mapsto \varphi_+$ là điều mà một thí nghiệm đo được: các trạng thái tự do đi vào, và các trạng thái tự do đi ra.
 
 ::: definition def:scat-scattering-operator (Toán tử tán xạ)
 **Toán tử tán xạ** của cặp $(H, H_0)$ là $S = \Omega_+^* \Omega_-$.
@@ -26,7 +26,7 @@ $$ S^* S = \Omega_-^* P_+ \Omega_- , \qquad S S^* = \Omega_+^* P_- \Omega_+ . $$
 Nếu hai ảnh bằng nhau thì $P_+ \Omega_- = \Omega_-$ và $P_- \Omega_+ = \Omega_+$, nên $S^* S = \Omega_-^* \Omega_- = I$ và $S S^* = I$.
 :::
 
-Như vậy $S$ chuyển $D(H_0)$ vào chính nó và giao hoán với mọi phép chiếu phổ của $H_0$ (@exr:scat-commutes). Trong một dạng nhân của $H_0$ (@thm:spub-multiplication-form), nó tác động lên từng mức năng lượng riêng rẽ. Với $H_0 = -\Delta$ trên $\mathbb{R}^3$, phép biến đổi Fourier viết $L^2(\mathbb{R}^3)$ thành các hàm của năng lượng $\lambda = 4\pi^2 |\xi|^2$ với giá trị trong $L^2$ của mặt cầu các hướng. Khi đó, tại mỗi $\lambda$, $S$ tác động bằng một toán tử $S(\lambda)$ trên $L^2(S^2)$, gọi là **ma trận tán xạ** [@yafaev1992]. Trong một chiều, không gian ở năng lượng $k^2$ được sinh bởi $e^{ikx}$ và $e^{-ikx}$, và $S(k)$ là một ma trận $2 \times 2$ có các phần tử là các hệ số truyền qua và phản xạ của mục sau [@teschl2014]. Tính unita của nó chứa đẳng thức $|r|^2 + |t|^2 = 1$, mà ta sẽ chứng minh trực tiếp.
+Như vậy $S$ chuyển $D(H_0)$ vào chính nó và giao hoán với mọi phép chiếu phổ của $H_0$ (@exr:scat-commutes). Trong một dạng nhân của $H_0$ (@thm:spub-multiplication-form), nó tác động lên từng mức năng lượng riêng rẽ. Với $H_0 = -\Delta$ trên $\mathbb{R}^3$, phép biến đổi Fourier viết $L^2(\mathbb{R}^3)$ thành các hàm của năng lượng $\lambda = 4\pi^2 |\xi|^2$ với giá trị trong $L^2$ của mặt cầu các hướng. Khi đó, tại mỗi $\lambda$, $S$ tác động bằng một toán tử $S(\lambda)$ trên $L^2(S^2)$, gọi là **ma trận tán xạ** [@yafaev1992]. Trong một chiều, không gian ở năng lượng $k^2$ được sinh bởi $e^{ikx}$ và $e^{-ikx}$. Khi đó $S(k)$ là một ma trận $2 \times 2$ có các phần tử là các hệ số truyền qua và phản xạ của mục sau [@teschl2014]. Tính unita của nó bao hàm đẳng thức $|r|^2 + |t|^2 = 1$, mà ta sẽ chứng minh trực tiếp.
 
 ::: check chk:scat-scattering-operator
 1. Chứng minh rằng $\lVert S \rVert \le 1$ và $S^* = \Omega_-^* \Omega_+$.

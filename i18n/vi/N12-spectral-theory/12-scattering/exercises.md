@@ -35,7 +35,7 @@ Cho $\alpha < 0$. Xét cực điểm $k = i|\alpha|/2$ của $t$ và nghiệm Jo
 :::
 
 ::: exercise exr:scat-constant {level=2}
-Cho $c \ne 0$. Chứng minh rằng $\Omega_\pm(H_0 + c, H_0)$ không tồn tại, với mọi $H_0$ tự liên hợp. Giả thiết nào của @thm:scat-cook không được thỏa mãn?
+Cho $c \ne 0$. Chứng minh rằng với mọi $H_0$ tự liên hợp, $\Omega_\pm(H_0 + c, H_0)$ không tồn tại. Giả thiết nào của @thm:scat-cook không được thỏa mãn?
 :::
 
 ::: exercise exr:scat-transport {level=2}
@@ -62,7 +62,7 @@ Cho $|V(x)| \le C (1 + |x|)^{-\beta}$ trên $\mathbb{R}^3$ với $\beta > 1$, $V
 
 ::: exercise exr:scat-step-barrier {level=3}
 Viết một nghiệm của $-u'' + Vu = k^2 u$ dưới dạng $A_j e^{i\kappa_j x} + B_j e^{-i\kappa_j x}$ trên đoạn thứ $j$, nơi $V = V_j$ và $\kappa_j = \sqrt{k^2 - V_j}$.
-1. Với một bậc tại $x_0$ từ $V_1$ đến $V_2$, cả hai đều nhỏ hơn $k^2$, tìm ma trận biến $(A_2, B_2)$ thành $(A_1, B_1)$.
+1. Với một bậc thế tại $x_0$ từ $V_1$ đến $V_2$, cả hai đều nhỏ hơn $k^2$, tìm ma trận biến $(A_2, B_2)$ thành $(A_1, B_1)$.
 2. Với bậc từ $0$ đến $V_0 < k^2$ tại $x_0 = 0$, tìm biên độ phản xạ $\frac{k - \kappa}{k + \kappa}$ và chứng minh rằng dòng truyền qua chiếm phần $\frac{4k\kappa}{(k + \kappa)^2}$ của dòng đi tới.
 3. Nhân hai bậc với nhau để được rào thế của @exr:scat-square-barrier.
 :::
@@ -74,12 +74,12 @@ Với các rào thế của @ex:scat-two-barriers, chứng minh rằng với m�
 ::: exercise exr:scat-cook1957 {level=4 source=cook1957}
 Cook [@cook1957] chứng minh sự tồn tại của các toán tử sóng với $V \in L^2(\mathbb{R}^3)$ bằng lập luận của @thm:scat-cook.
 1. Chứng minh rằng thế Yukawa $e^{-|x|}/|x|$ thuộc $L^2(\mathbb{R}^3)$ và thế Coulomb $1/|x|$ không thuộc $L^2 + L^r$ với bất kỳ $r \in [2, 3]$ nào.
-2. Cho $V \in L^r(\mathbb{R}^3)$ với $2 < r < 3$ và $p = \frac{2r}{r - 2}$. Dùng @eq:scat-dispersive, tính unita và cận $\lVert u \rVert_p \le \lVert u \rVert_\infty^{2/r} \lVert u \rVert_2^{1 - 2/r}$, suy ra từ $|u|^p \le \lVert u \rVert_\infty^{p - 2} |u|^2$. Chứng minh rằng $\lVert e^{-itH_0} \varphi \rVert_p \le (4\pi |t|)^{-3/r} \lVert \varphi \rVert_1^{2/r} \lVert \varphi \rVert_2^{1 - 2/r}$, và suy ra rằng $\Omega_\pm$ tồn tại.
+2. Cho $V \in L^r(\mathbb{R}^3)$ với $2 < r < 3$ và $p = \frac{2r}{r - 2}$. Dùng @eq:scat-dispersive, tính unita và cận $\lVert u \rVert_p \le \lVert u \rVert_\infty^{2/r} \lVert u \rVert_2^{1 - 2/r}$ (cận này suy ra từ $|u|^p \le \lVert u \rVert_\infty^{p - 2} |u|^2$), hãy chứng minh rằng $\lVert e^{-itH_0} \varphi \rVert_p \le (4\pi |t|)^{-3/r} \lVert \varphi \rVert_1^{2/r} \lVert \varphi \rVert_2^{1 - 2/r}$, và suy ra rằng $\Omega_\pm$ tồn tại.
 :::
 
 ::: exercise exr:scat-enss1978 {level=4 source=enss1978}
-Enss [@enss1978] chứng minh tính đầy đủ tiệm cận bằng cách đi theo một bó sóng theo thời gian. Hãy thực hiện lập luận của ông cho $H = H_0 + V$ trên $L^2(\mathbb{R})$ với $V$ bị chặn, thực và bằng không ở ngoài $[-1, 1]$.
-1. Cho $\psi \in \mathcal{H}_c(H)$. Dùng @thm:ston-rage, tìm các thời điểm $t_n \to \infty$ với $\lVert \chi_{[-R, R]} e^{-it_n H} \psi \rVert \to 0$ với mỗi $R$.
+Enss [@enss1978] chứng minh tính đầy đủ tiệm cận bằng cách theo dõi một bó sóng theo thời gian. Hãy thực hiện lập luận của ông cho $H = H_0 + V$ trên $L^2(\mathbb{R})$ với $V$ bị chặn, thực và bằng không ở ngoài $[-1, 1]$.
+1. Cho $\psi \in \mathcal{H}_c(H)$. Dùng @thm:ston-rage, tìm các thời điểm $t_n \to \infty$ sao cho $\lVert \chi_{[-R, R]} e^{-it_n H} \psi \rVert \to 0$ với mỗi $R$.
 2. Tách phần ở xa của $e^{-it_n H} \psi$ theo dấu của động lượng $P = -i \frac{d}{dx}$ nhân với dấu của $x$, thành một phần đi ra và một phần đi vào. Chứng minh rằng dưới chuyển động tự do, một bó sóng đi ra xuất phát từ ngoài $[-R, R]$ gặp $[-1, 1]$ với một khối lượng dần tới $0$ khi $R \to \infty$. Chứng minh điều tương tự cho một bó sóng đi vào trong quá khứ.
 3. Suy ra rằng $e^{-it_n H} \psi$ gần với $\operatorname{ran} \Omega_+$ khi $n$ lớn, và rằng $\psi \in \operatorname{ran} \Omega_+$.
 :::

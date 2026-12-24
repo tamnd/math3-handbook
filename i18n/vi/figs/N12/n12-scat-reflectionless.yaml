@@ -1,3 +1,3 @@
 # The labels of figs/N12/n12-scat-reflectionless.py in Vietnamese.
 alt:
-  n12-scat-reflectionless: "Theo k từ 0 đến 2, ba đường cong của |t|^2, tất cả đều tiến gần 1 khi k lớn. Đường nét liền ứng với a = 2 là hằng số 1. Đường nét đứt ứng với a = 1 tăng từ 0 ở gần k = 0 và bằng 0.75 tại k = 0.4. Đường nét chấm ứng với a = 2.5 tăng từ 0 dốc hơn và nằm trên 0.98 từ k = 0.7 trở đi."
+  n12-scat-reflectionless: "Theo k từ 0 đến 2, ba đường cong của |t|^2, tất cả đều tiến gần tới 1 khi k lớn. Đường nét liền ứng với a = 2 là hằng số 1. Đường nét đứt ứng với a = 1 tăng từ 0 ở gần k = 0 và bằng 0.75 tại k = 0.4. Đường nét chấm ứng với a = 2.5 tăng từ 0 dốc hơn và nằm trên 0.98 từ k = 0.7 trở đi."

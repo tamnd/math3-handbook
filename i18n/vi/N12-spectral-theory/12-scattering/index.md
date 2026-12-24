@@ -17,10 +17,10 @@ Mật độ $|\psi(x, t)|^2$ của một bó sóng có số sóng trung bình $0
 Sau chương này bạn có thể:
 
 - định nghĩa các toán tử sóng và chứng minh rằng chúng bện $H$ với $H_0$;
-- chứng minh rằng chúng tồn tại bằng phương pháp Cook, chẳng hạn với $V \in L^2(\mathbb{R}^3)$;
+- dùng phương pháp Cook để chứng minh rằng chúng tồn tại, chẳng hạn với $V \in L^2(\mathbb{R}^3)$;
 - phát biểu tính đầy đủ tiệm cận và các định lý chính về nó;
 - tính các hệ số truyền qua và phản xạ của các tương tác điểm, các giếng vuông và giếng $\operatorname{sech}^2$;
-- tìm các cộng hưởng như các cực điểm của $t(k)$, và tính các hệ số bằng các ma trận truyền.
+- tìm các cộng hưởng dưới dạng các cực điểm của $t(k)$, và tính các hệ số bằng các ma trận truyền.
 
 ## Kiến thức cần có
 
