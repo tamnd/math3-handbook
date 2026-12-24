@@ -12008,7 +12008,7 @@
   forms:
     en: [isoperimetric constants of groups]
     vi: [các hằng số đẳng chu của nhóm]
-  home: G17/07-amenable-groups/02-amen-isoperimetric
+  home: G17/07-amenability/02-amen-isoperimetric
   prerequisites: [cayley-graph]
   mathlib: none
 - id: amenable-finitely-generated-group
@@ -12018,7 +12018,7 @@
   forms:
     en: [amenable finitely generated groups]
     vi: [các nhóm hữu hạn sinh amenable]
-  home: G17/07-amenable-groups/02-amen-isoperimetric
+  home: G17/07-amenability/02-amen-isoperimetric
   prerequisites: [isoperimetric-constant-group]
   mathlib: none
 - id: invariant-finitely-additive-measure
@@ -12028,7 +12028,7 @@
   forms:
     en: [invariant finitely additive measures]
     vi: [các độ đo cộng tính hữu hạn bất biến]
-  home: G17/07-amenable-groups/03-amen-measures
+  home: G17/07-amenability/03-amen-measures
   prerequisites: [group-action]
   mathlib: none
 - id: paradoxical-group
@@ -12038,7 +12038,7 @@
   forms:
     en: [paradoxical groups]
     vi: [các nhóm nghịch lý]
-  home: G17/07-amenable-groups/04-amen-tarski
+  home: G17/07-amenability/04-amen-tarski
   prerequisites: [group-action]
   mathlib: none
 - id: elementary-amenable-group
@@ -12048,14 +12048,14 @@
   forms:
     en: [elementary amenable groups]
     vi: [các nhóm amenable sơ cấp]
-  home: G17/07-amenable-groups/05-amen-closure
+  home: G17/07-amenability/05-amen-closure
   prerequisites: [amenable-finitely-generated-group]
   mathlib: none
 - id: kesten-criterion
   term:
     en: Kesten's criterion
     vi: tiêu chuẩn Kesten
-  home: G17/07-amenable-groups/06-amen-kesten
+  home: G17/07-amenability/06-amen-kesten
   prerequisites: [amenable-finitely-generated-group]
   mathlib: none
 - id: simple-random-walk-group
@@ -12065,7 +12065,7 @@
   forms:
     en: [simple random walks on groups]
     vi: [các bước ngẫu nhiên đơn giản trên nhóm]
-  home: G17/07-amenable-groups/07-amen-walks
+  home: G17/07-amenability/07-amen-walks
   prerequisites: [cayley-graph]
   mathlib: none
 

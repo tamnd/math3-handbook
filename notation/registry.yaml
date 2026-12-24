@@ -662,7 +662,7 @@ symbols:
         meaning: 'the density of the increment of a Brownian motion over the time t, as p_t(z)'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the heat kernel of the operator div(A grad u), as p_t(x, y)
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'the chance that the random walk is at x after n steps, as p_n(x)'
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
@@ -4840,7 +4840,7 @@ symbols:
         meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
       - scope: C6
         meaning: the mutual coherence of a dictionary, the largest size of an inner product of two different columns
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'an invariant finitely additive measure of a subset of a group'
       - scope: T8
         meaning: 'the irrationality exponent of a real number \xi, as \mu(\xi); in Section 11.5, a measure'
@@ -5446,7 +5446,7 @@ symbols:
         meaning: 'the invariant probability measure on the space X_n of lattices, as lambda_1'
       - scope: N16/09-ornstein-theorem
         meaning: 'the joining on the graph of a factor map \varphi, as \lambda_\varphi'
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'the lower bound for \lVert A \rVert from the ball B(R), as \lambda_R'
       - scope: T8
         meaning: 'the i-th successive minimum of a convex body for a lattice, as \lambda_i'
@@ -5710,7 +5710,7 @@ symbols:
         meaning: 'the pattern of difference of x and y, with the coordinates 1 where x_i \ne y_i and 0 elsewhere, as h(x, y)'
       - scope: N16/08-entropy
         meaning: 'the topological entropy of a continuous map, as h(T)'
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'the isoperimetric constant of a group for the generators S, as h(G, S)'
       - scope: T8
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
@@ -5829,7 +5829,7 @@ symbols:
         meaning: 'the set of the points at distance at most r from a set A, as N_r(A)'
       - scope: N12/09-min-max
         meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'the points at a distance of at most m from a finite set F, as N_m(F)'
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
@@ -7113,7 +7113,7 @@ symbols:
         meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
       - scope: G12/11-noncompact-groups
         meaning: 'the Killing form of a real semisimple Lie algebra'
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'the quotient h(G, S)/\lvert S \rvert of the isoperimetric constant'
       - scope: D7/07-sunflowers
         meaning: 'the base of a bound \kappa^w for families of w-sets; a link is then (1/\kappa)-spread'
@@ -14207,7 +14207,7 @@ symbols:
     concept: square-function
     volume: N13
     local:
-      - scope: G17/07-amenable-groups
+      - scope: G17/07-amenability
         meaning: 'the average of f over the neighbours of a vertex of a Cayley graph'
   # N11 Elliptic Equations, Chapter 7
   - latex: 'f_Q'
