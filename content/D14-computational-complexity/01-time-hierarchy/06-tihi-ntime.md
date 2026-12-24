@@ -74,7 +74,7 @@ Since $f$ is nondecreasing, $f(n) \leq f(n + 1) = o(g(n))$. So $\mathrm{NTIME}(f
 
 1. If $x$ does not have the form @eq:tihi-lazy-word, reject. Otherwise find $i$, $m$ and $w$, the code $\alpha$ of $N_i$, the length $h$ of the root, and the number $L = i \cdot f(h)$.
 2. If $|w| < L$, run $V$ on $\langle \alpha, x0 \rangle$, and then run $V$ on $\langle \alpha, x1 \rangle$. Accept if both runs accept.
-3. If $|w| \geq L$, copy the root $y$ to a work tape, with blanks on both sides, and use this tape as the input tape of $N_i$. Guess the record of the path of $N_i$ on $y$ in which the choices are the letters of $w$. The record ends when $N_i$ halts or when $w$ is used up. Check it as in the proof of @lem:tihi-two-tape-ntime. If a check fails, reject. If the record is correct, accept if it does not end in $q_{\mathrm{acc}}$, and reject if it does.
+3. If $|w| \geq L$, copy the root $y$ to a work tape, with a marked blank on each side, and use this tape as the input tape of $N_i$. The marks stop the head as the ends of the input tape do. Guess the record of the path of $N_i$ on $y$ in which the choices are the letters of $w$. The record ends when $N_i$ halts or when $w$ is used up. Check it as in the proof of @lem:tihi-two-tape-ntime. If a check fails, reject. If the record is correct, accept if it does not end in $q_{\mathrm{acc}}$, and reject if it does.
 
 Let $B$ be the set of the words that $D$ accepts. The clock is in $D$, so $B \in \mathrm{NTIME}(g)$, whatever the machines $N_i$ do. In Step 3 exactly one record is correct for given $y$ and $w$. So exactly one path of $D$ gets through the checks, and it can give the opposite answer.
 

@@ -162,7 +162,7 @@ The proof of @lem:tihi-zones never uses that the next step of $M$ is unique. So 
 One machine can now run all machines.
 
 ::: corollary cor:tihi-universal (A universal machine with a clock) {lean="none: Mathlib has no universal machine with a time bound"}
-There is a machine $U$ with four work tapes and a constant $c$ with the following property. For each description $u$ there is a constant $c_u$ for all codes $\alpha = u10^j$ and all words $x$. If $M_\alpha$ halts on $x$ after $t$ steps, then $U$ halts on $\langle \alpha, x \rangle$ with the same answer after at most
+There is a machine $U$ with four work tapes and a constant $c$ with the following property. For each description $u$ there is a constant $c_u$ for all codes $\alpha = u10^j$ and all words $x$. If $M_\alpha$ halts on $x$ after $t$ steps, then $U$ halts on $\langle \alpha, x \rangle$ with the same answer, and with the same output if $M_\alpha$ has an output tape, after at most
 $$ c \, |\alpha| + c_u (1 + t \log t) $$ {#eq:tihi-universal-cost}
 steps. If $M_\alpha$ does not halt on $x$, then $U$ does not halt on $\langle \alpha, x \rangle$.
 
@@ -172,7 +172,7 @@ If $g$ is time-constructible, there is a machine that runs $U$ for at most $g(N)
 ::: proof
 $U$ reads $\alpha$ and copies the description $u$ to the third work tape. If $\alpha$ is not of the form $u10^j$ with a description $u$, it rejects. All this takes $O(|\alpha|)$ steps, and a constant that depends on $u$ for the test of $u$. The input head is now at the start of $x$.
 
-Now $U$ does what the machine $Z$ for $M_\alpha$ does. It writes the states and symbols of $Z$ as words. A cell of $Z$ becomes a record of $B$ cells on the first or the second work tape, where $B$ depends on $u$ only. The state of $M_\alpha$, the symbols under its heads, and the list of the full pieces of a carry step are words on the third tape, next to $u$. The fourth tape holds the word $1^B$ to measure records, and small counters. For one step of $Z$, the machine $U$ reads and writes a constant number of records, moves by one record, and walks over the third tape. The time for this depends on $u$ only. With @lem:tihi-zones we get @eq:tihi-universal-cost. The input head moves as that of $Z$, inside the word $x$.
+Now $U$ does what the machine $Z$ for $M_\alpha$ does. It writes the states and symbols of $Z$ as words. A cell of $Z$ becomes a record of $B$ cells on the first or the second work tape, where $B$ depends on $u$ only. The state of $M_\alpha$, the symbols under its heads, and the list of the full pieces of a carry step are words on the third tape, next to $u$. The fourth tape holds the word $1^B$ to measure records, and small counters. For one step of $Z$, the machine $U$ reads and writes a constant number of records, moves by one record, and walks over the third tape. The time for this depends on $u$ only. An output tape of $M_\alpha$ is one more simulated tape. When $M_\alpha$ has halted, $U$ goes once over the zones and copies the output to its own output tape, in $O(t)$ steps for fixed $u$. With @lem:tihi-zones we get @eq:tihi-universal-cost. The input head moves as that of $Z$, inside the word $x$.
 
 The last statement is @lem:tihi-clock for the machine $U$.
 :::
