@@ -49,7 +49,7 @@ def draw(a, b, c):
     b.point(O)
     for p, q in NET:
         c.segment(p, q, color="accent", width=1.4)
-    c.angle(Q, CORNERS[2], CORNERS[3], r=8)
-    c.label(Q, r"120^\circ", pos=0, gap=9, size="footnotesize")
+    c.angle(Q, CORNERS[3], P, r=7)
+    c.label(Q, r"120^\circ", pos=112, gap=9, size="footnotesize")
     c.point(P)
     c.point(Q)

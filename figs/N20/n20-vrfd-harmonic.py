@@ -55,10 +55,12 @@ ALT = ("(a) Two curves in the shape of a cup over the interval from -1.3 to 1.3,
 @figure("n20-vrfd-harmonic", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(a, b):
     a.axes(-1.3, 1.3, 0, 1.3, xlabel="x_1", ylabel="", xticks=[-1, 1], yticks=[0.5, 1], over=0.12)
-    a.path([(x, u(x, 0.0)) for x in X[1.3]], color="accent", width=1.3)
+    a.path([(x, u(x, 0.0)) for x in X[1.3]], color="series1", width=1.3)
     a.path([(x, on_axis(1.3, x)) for x in X[1.3]], color="ink", width=1.0, dash="dashed")
     low = -0.05 * math.ceil(SIZE[0] / 0.05)
-    b.axes(-1.3, 1.3, low, 0.02, xlabel="x_1", ylabel="", xticks=[-1, 1], yticks=[low, low / 2], over=0.02)
+    b.axes(-1.3, 1.3, low, 0, xlabel="x_1", ylabel="", xticks=[-1.3, 0, 0.7, 1, 1.3], yticks=[low, low / 2, 0],
+           origin=(-1.3, low), over=0.06)
+    b.segment((-1.3, 0), (1.3, 0), color="light", width=0.5)
     for k, R in enumerate(RADII):
         b.path(np.stack([X[R], DIFF[R]], axis=1), color=f"series{k + 1}", width=1.3,
                dash=("solid", "dashed", "densely dotted")[k])

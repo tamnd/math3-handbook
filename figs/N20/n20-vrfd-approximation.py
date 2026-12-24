@@ -75,6 +75,4 @@ def draw(c):
         c.tick((x, -0.42), (0, 1), length=5)
     c.label((0.02, -0.42), "D", pos="below", gap=4)
     c.label((1.12, g(1.12)), "M", pos="right", color="accent", gap=3)
-    x = S[0][1]
-    c.label((x + 0.05, 0.16), "f", pos="above right", gap=1)
-    c.segment((x + 0.055, 0.165), (FOLD[0] + 0.095, g(FOLD[0] + 0.1) + 0.012), color="muted", width=0.5)
+    c.label((SPIKE[0], g(SPIKE[0])), "f", pos="below", gap=4)

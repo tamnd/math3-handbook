@@ -54,4 +54,4 @@ def draw(a, b):
     zero = p - v * p[1] / v[1]
     a.segment(zero - 0.35 * v, zero + 0.95 * v, color="ink", width=0.8)
     a.angle(zero, (1, 0), zero + v, r=26)
-    a.label(zero + (0.42, 0.045), r"\beta", pos="right", gap=0, size="footnotesize")
+    a.label(zero + (0.36, 0), r"\beta", pos="below", gap=3)

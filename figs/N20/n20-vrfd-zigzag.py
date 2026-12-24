@@ -23,7 +23,7 @@ ALT = ("Four pictures over the same segment. The first three show a zigzag line 
        "is a small cross of two strokes at 45 degrees up and down.")
 
 
-@figure("n20-vrfd-zigzag", size=(FULL * 0.9, 2.0), panels=4, cols=2, share=True, alt=ALT)
+@figure("n20-vrfd-zigzag", size=(FULL * 0.9, 2.7), panels=4, cols=2, share=True, alt=ALT)
 def draw(*cs):
     for c, k in zip(cs, (2, 4, 8)):
         c.view(-0.03, 1.03, -0.06, 0.28)

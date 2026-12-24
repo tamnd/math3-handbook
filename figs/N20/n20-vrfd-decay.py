@@ -68,5 +68,5 @@ def draw(c):
     c.path(np.stack([L(R), L(B)], axis=1), color="series2", width=1.3, dash="dashed")
     c.path(np.stack([L(R), L(A)], axis=1), color="series1", width=1.3)
     c.text((-1.45, L(3)), "three segments", pos="below", color="series3", gap=3)
-    c.label((-1.0, L(B[20])), r"\text{graph of } |x|^{3/2}", pos="below right", color="series2", gap=5)
+    c.label((-1.5, L(B[10])), r"\text{graph of } |x|^{3/2}", pos="above", color="series2", gap=7)
     c.text((-1.0, L(A[20])), "minimal graph", pos="below right", color="series1", gap=5)
