@@ -1,7 +1,7 @@
 ---
 title: "Tích"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/04-mrat-products.md
-source_hash: "c648b568"
+source_hash: "234819c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ là đơn ánh. Ảnh của nó là đa tạp xạ ảnh $\Sigma_{n, m}$ với c
 1. Nếu ta đặt $z_{ij} = x_iy_j$ trong một dạng bậc $d$ thì ta được một đa thức song thuần nhất bậc $(d, d)$. Mọi đa thức có bậc này đều thu được như vậy, vì mỗi đơn thức của nó là tích của $d$ nhân tử $x_iy_j$. Nếu $F$ có bậc $(d, e)$ với $d < e$ thì $F$ có cùng các không điểm với các đa thức $x_0^{e - d}F, \dots, x_n^{e - d}F$ gộp lại. Chúng có bậc $(e, e)$. Trường hợp $d > e$ là tương tự.
 2. Lấy $i = j = 0$. Tập $\sigma(U_0 \times U_0)$ là phần của $\Sigma_{n, m}$ với $z_{00} \ne 0$. Với $z_{00} = 1$ các phương trình cho $z_{ij} = z_{i0}z_{0j}$. Vậy phần này là đồ thị của một ánh xạ đa thức trên không gian $\mathbb{A}^{n + m}$ với các tọa độ $z_{10}, \dots, z_{n0}, z_{01}, \dots, z_{0m}$, và nó đẳng cấu với không gian đó. Các giá trị là $z_{i0} = x_i/x_0$ và $z_{0j} = y_j/y_0$.
 3. Mọi khẳng định đều mang tính địa phương, nên chỉ cần xét các tập $U_i \times U_j$ và các nghịch ảnh của chúng. Ở đó một ánh xạ là một cấu xạ khi và chỉ khi các tọa độ của nó là chính quy (@prop:mrat-to-affine). Các tọa độ của một cặp điểm là các tọa độ của hai điểm gộp lại.
-4. Coi $\mathbb{A}^m$ là mảnh $y_0 \ne 0$ của $\mathbb{P}^m$. Một tập con đóng của $\mathbb{P}^n \times Y$ là giao với một tập con đóng của $\mathbb{P}^n \times \mathbb{P}^m$, nên phần 1 với $y_0 = 1$ cho các đa thức như vậy. Ngược lại cho $F$ thuần nhất bậc $d$ theo $x$ với các hệ số trong $k[Y]$. Hãy nâng các hệ số thành các đa thức theo $y_1, \dots, y_m$. Điều này không làm thay đổi các giá trị của $F$ tại các điểm của $\mathbb{P}^n \times Y$. Cho $e$ ít nhất bằng các bậc của các đa thức nâng. Khi đó $y_0^e\,F(x, y_1/y_0, \dots, y_m/y_0)$ là song thuần nhất bậc $(d, e)$, và nó có cùng các không điểm với $F$ ở nơi $y_0 \ne 0$. Vậy theo phần 1 các không điểm của $F$ lập thành một tập con đóng của $\mathbb{P}^n \times Y$. Nó cũng đóng trong $\mathbb{P}^n \times \mathbb{A}^m$, vì $Y$ là đóng.
+4. Coi $\mathbb{A}^m$ là mảnh $y_0 \ne 0$ của $\mathbb{P}^m$. Một tập con đóng của $\mathbb{P}^n \times Y$ là giao của $\mathbb{P}^n \times Y$ với một tập con đóng của $\mathbb{P}^n \times \mathbb{P}^m$, nên phần 1 với $y_0 = 1$ cho các đa thức như vậy. Ngược lại cho $F$ thuần nhất bậc $d$ theo $x$ với các hệ số trong $k[Y]$. Hãy nâng các hệ số thành các đa thức theo $y_1, \dots, y_m$. Điều này không làm thay đổi các giá trị của $F$ tại các điểm của $\mathbb{P}^n \times Y$. Cho $e$ ít nhất bằng các bậc của các đa thức nâng. Khi đó $y_0^e\,F(x, y_1/y_0, \dots, y_m/y_0)$ là song thuần nhất bậc $(d, e)$, và nó có cùng các không điểm với $F$ ở nơi $y_0 \ne 0$. Vậy theo phần 1 các không điểm của $F$ lập thành một tập con đóng của $\mathbb{P}^n \times Y$. Nó cũng đóng trong $\mathbb{P}^n \times \mathbb{A}^m$, vì $Y$ là đóng.
 :::
 
 Với các đa tạp tựa xạ ảnh $X \subseteq \mathbb{P}^n$ và $Y \subseteq \mathbb{P}^m$ tập $X \times Y$ là giao của một tập con mở và một tập con đóng của $\mathbb{P}^n \times \mathbb{P}^m$. Vậy nó là một đa tạp tựa xạ ảnh, và phần 3 cũng đúng cho nó. Nếu $X$ và $Y$ là xạ ảnh thì $X \times Y$ là xạ ảnh. Với $X$ và $Y$ afin ta được lại tích của @def:avar-product, theo phần 2. Như trong Chương 1, tôpô này không là tôpô tích.

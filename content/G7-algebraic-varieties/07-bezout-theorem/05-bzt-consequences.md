@@ -38,7 +38,7 @@ $$ d(d - 1) = \sum_p i_p(F, G) \ge \sum_p m_p(m_p - 1) + n = 2N + n = N + \tfrac
 Hence $N \le d(d - 1) - \frac{1}{2}(d - 1)(d + 2) = \frac{1}{2}(d - 1)(d - 2)$.
 :::
 
-The proof uses twice that $F$ is irreducible: a curve of smaller degree cannot contain a part of $F$. In general the bound is false. Three lines through three different points have $N = 3$ and $\frac{1}{2}(d - 1)(d - 2) = 1$. @exr:bzt-reducible-bound finds the right bound for such curves. For irreducible curves equality occurs, for example for a point of multiplicity $d - 1$ (@prop:pcrv-monoid). In Chapter 9 the difference of the two sides will be the genus of a curve with ordinary multiple points.
+The proof uses twice that $F$ is irreducible: a curve of smaller degree cannot contain a part of $F$. In general the bound is false. Three lines that meet in pairs at three different points have $N = 3$ and $\frac{1}{2}(d - 1)(d - 2) = 1$. @exr:bzt-reducible-bound finds the right bound for such curves. For irreducible curves equality occurs, for example for a point of multiplicity $d - 1$ (@prop:pcrv-monoid). In Chapter 9 the difference of the two sides will be the genus of a curve with ordinary multiple points.
 
 ## Counting flexes
 

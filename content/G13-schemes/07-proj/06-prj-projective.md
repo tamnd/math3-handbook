@@ -40,7 +40,7 @@ In place of $\mathbb{P}^n_S$, Grothendieck allows projective bundles of quasi-co
 
 ## The Segre embedding
 
-A product of two projective spaces is not a projective space. But it is a closed subscheme of a larger one. Let $N = (m + 1)(n + 1) - 1$, and let $z_{ij}$ with $0 \le i \le m$ and $0 \le j \le n$ be the coordinates on $\mathbb{P}^N$.
+A product of two projective spaces is in general not a projective space. But it is a closed subscheme of a larger one. Let $N = (m + 1)(n + 1) - 1$, and let $z_{ij}$ with $0 \le i \le m$ and $0 \le j \le n$ be the coordinates on $\mathbb{P}^N$.
 
 ::: proposition prop:prj-segre (Segre embedding and rules for projective morphisms) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 Let $S$ be a scheme.

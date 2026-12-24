@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:lcc-computing
 1. $\sin x + \varepsilon \cos x$ and $1/x - \varepsilon/x^2$.
-2. The error falls by about $10^4$, so it is about $3.9 \cdot 10^{-9}$.
+2. The error falls by a factor of about $10^4$, so it is about $3.9 \cdot 10^{-9}$.
 :::
 
 ## Exercises
