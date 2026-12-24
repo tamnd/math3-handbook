@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.27pt" height="151.3pt" viewBox="0 0 376.27 151.3">
 <!-- figure d14-npcr-ladner-steps from figs/D14/d14-npcr-ladner-steps.py, function ladner_steps; fig:npcr-ladner-steps -->
-<metadata id="m3-figure">{"name": "d14-npcr-ladner-steps", "source": "figs/D14/d14-npcr-ladner-steps.py", "function": "ladner_steps", "labels": ["fig:npcr-ladner-steps"], "sha256": "c1852cf8d386341e96ecf68d157707cf9b7e9f82cf0e1ae8542ea0fc1ebeb3ca", "alt": "A graph with five horizontal steps. The axis for n is logarithmic and goes from 1 to 10 to the power 6. H is 1 at the start and goes up by one at 37, 506, 6991 and 102564, so it is 5 at the right end. Dotted vertical lines join the jumps with their numbers on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "d14-npcr-ladner-steps", "source": "figs/D14/d14-npcr-ladner-steps.py", "function": "ladner_steps", "labels": ["fig:npcr-ladner-steps"], "sha256": "2ed4a569cb4a73252693febccc4aa84e57595a0b1b2e8e707acf4243ff3498d7", "alt": "A graph with five horizontal steps. The axis for n is logarithmic and goes from 1 to 10 to the power 6. H is 1 at the start and goes up by one at 37, 506, 6991 and 102564, so it is 5 at the right end. Dotted vertical lines join the jumps with their numbers on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

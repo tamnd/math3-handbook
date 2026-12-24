@@ -12,11 +12,11 @@ If $\mathrm{P} \neq \mathrm{NP}$, then there is an NP-intermediate set.
 
 This is [[ladner-theorem|**Ladner's theorem**]]. For the proof we pad each formula $\varphi$ with $n = |\varphi| \geq 1$ letters by $n^{H(n)}$ ones:
 $$ S = \{ \varphi \, 0 \, 1^{n^{H(n)}} : \varphi \in \mathrm{SAT}, \ |\varphi| = n \} . $$ {#eq:npcr-ladner-set}
-While $H(n)$ stays the same, the padding is polynomial. When $H$ grows, it exceeds each polynomial. The function $H$ watches the machines $N_1, N_2, \dots$ of @prop:tihi-clocked-list, which decide exactly the sets in $\mathrm{P}$. It grows by $1$ each time that the next machine has made a mistake on $S$.
+While $H(n)$ stays the same, the padding is polynomial. When $H$ grows, it exceeds each polynomial. The function $H$ watches the machines $P_1, P_2, \dots$ of @prop:tihi-clocked-list, which decide exactly the sets in $\mathrm{P}$. It grows by $1$ each time that the next machine has made a mistake on $S$.
 
 ## The function H
 
-Imagine one process $\Pi$ that never ends. It works in stages $i = 1, 2, 3, \dots$ In stage $i$ it goes through all words $w$, ordered by length, and compares two answers: does $N_i$ accept $w$, and is $w \in S$? If the two answers are different, stage $i$ ends, and stage $i + 1$ begins. For the second answer, $\Pi$ finds the last $0$ in $w$, takes the word $\varphi$ before it, computes $H(|\varphi|)$ from the definition below, counts the ones, and tries all assignments for $\varphi$. We define
+Imagine one process $\Pi$ that never ends. It works in stages $i = 1, 2, 3, \dots$ In stage $i$ it goes through all words $w$, ordered by length, and compares two answers: does $P_i$ accept $w$, and is $w \in S$? If the two answers are different, stage $i$ ends, and stage $i + 1$ begins. For the second answer, $\Pi$ finds the last $0$ in $w$, takes the word $\varphi$ before it, computes $H(|\varphi|)$ from the definition below, counts the ones, and tries all assignments for $\varphi$. We define
 $$ H(n) = \text{the stage in which } \Pi \text{ is after } n \text{ steps.} $$ {#eq:npcr-ladner-h}
 
 This is not a circle, although $\Pi$ computes $S$, and $S$ is defined with $H$. For $\Pi$ must first write $w$ down. In its first $n$ steps it can write only words $w$ with $|w| \leq n$, so it asks only for $H(k)$ with $k < n$. So the values $H(0), H(1), H(2), \dots$ are defined one after another.
@@ -35,7 +35,7 @@ This is not a circle, although $\Pi$ computes $S$, and $S$ is defined with $H$. 
 
 3. Given $w$, find the last $0$, the word $\varphi$ before it and the number $e$ of ones after it. Compute $h = H(|\varphi|)$ and compare $e$ with $|\varphi|^h$, where the multiplication stops as soon as the result exceeds $e$. Then guess an assignment for $\varphi$ and check it. All this takes time polynomial in $|w|$.
 
-4. If $H$ is bounded, then $\Pi$ stays forever in some stage $i$. So $N_i$ and $S$ agree on all words, and $S \in \mathrm{P}$. Conversely let $S \in \mathrm{P}$. Then some $N_i$ decides $S$. So stage $i$ never ends if $\Pi$ reaches it, and $H(n) \leq i$ for all $n$.
+4. If $H$ is bounded, then $\Pi$ stays forever in some stage $i$. So $P_i$ and $S$ agree on all words, and $S \in \mathrm{P}$. Conversely let $S \in \mathrm{P}$. Then some $P_i$ decides $S$. So stage $i$ never ends if $\Pi$ reaches it, and $H(n) \leq i$ for all $n$.
 :::
 
 ::: proof (of @thm:npcr-ladner)
@@ -53,11 +53,11 @@ So for $|\varphi| \geq n_1$ the formula $\psi$ is shorter than $\varphi$. Repeat
 If $\mathrm{P} = \mathrm{NP}$, the set $S$ still exists, but it is in $\mathrm{P}$, and $H$ stops at some value. The proof relativizes, since it only runs machines and tries assignments, or paths of a machine in the place of $\mathrm{SAT}$.
 
 ::: example ex:npcr-ladner (The first jumps of H in a small model)
-The true values are far too large to compute. So we take a model with the palindromes in the place of $\mathrm{SAT}$. The machine $N_i$ accepts the words $v \, 0 \, 1^{|v|}$ for which $v$ is a palindrome with $1 \leq |v| < i$, and no others. We let $\Pi$ take $2^l$ steps to compare the answers for a word of length $l$.
+The true values are far too large to compute. So we take a model with the palindromes in the place of $\mathrm{SAT}$. The machine $P_i$ accepts the words $v \, 0 \, 1^{|v|}$ for which $v$ is a palindrome with $1 \leq |v| < i$, and no others. We let $\Pi$ take $2^l$ steps to compare the answers for a word of length $l$.
 
-*Stage 1.* $N_1$ accepts nothing. The first word of $S$ is $001$, since $0$ is a palindrome and $1^{H(1)} = 1$. The words with at most two letters cost $1 + 4 + 16 = 21$ steps, and $000$ and $001$ cost $8$ steps each. So stage $1$ ends after $37$ steps, and $H(37) = 2$.
+*Stage 1.* $P_1$ accepts nothing. The first word of $S$ is $001$, since $0$ is a palindrome and $1^{H(1)} = 1$. The words with at most two letters cost $1 + 4 + 16 = 21$ steps, and $000$ and $001$ cost $8$ steps each. So stage $1$ ends after $37$ steps, and $H(37) = 2$.
 
-*Stage $i$.* As long as $i < 37$, the first mistake of $N_i$ is on $0^i \, 0 \, 1^i$. In front of it are all shorter words and $2^i - 1$ words of the same length $2i + 1$. So the stage takes
+*Stage $i$.* As long as $i < 37$, the first mistake of $P_i$ is on $0^i \, 0 \, 1^i$. In front of it are all shorter words and $2^i - 1$ words of the same length $2i + 1$. So the stage takes
 $$ \sum_{l=0}^{2i} 2^l \cdot 2^l + 2^i \cdot 2^{2i+1} = \frac{4^{2i+1} - 1}3 + 2^{3i+1} $$ {#eq:npcr-ladner-cost}
 steps. For $i = 1, 2, 3, 4$ these are $37$, $469$, $6485$ and $95\,573$ steps. So $H$ jumps at $n = 37$, $506$, $6991$ and $102\,564$, as in @fig:npcr-ladner-steps.
 :::
@@ -71,5 +71,5 @@ The theorem says nothing about factoring or graph isomorphism. The construction 
 ::: check chk:npcr-ladner
 1. Which formulas are in $S$ with exactly $25$ ones behind them, if $H(5) = 2$ and $H(25) = 3$?
 2. In Case 2, why is it not enough that $f(\varphi)$ is computed in polynomial time and that $H(m) \geq 1$?
-3. Let $N_1$ decide $S$ by chance. What is $H$ then?
+3. Let $P_1$ decide $S$ by chance. What is $H$ then?
 :::

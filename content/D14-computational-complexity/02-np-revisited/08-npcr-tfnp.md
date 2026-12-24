@@ -23,7 +23,7 @@ $$ c_q^{\,q^e} \equiv 1 \quad \text{and} \quad c_q^{\,q^{e-1}} \not\equiv 1 \pmo
 Let $g$ be the product of the $c_q$ for all prime divisors $q$ of $p - 1$. Then $g^{p-1} \equiv 1$. Now fix $q$. For each other prime divisor $q'$, the exponent $\frac{p-1}q$ is still a multiple of the full power of $q'$, so $c_{q'}^{(p-1)/q} \equiv 1$. So $g^{(p-1)/q} \equiv c_q^{(p-1)/q} = a^s$, where $a = c_q^{\,q^{e-1}}$ and $s = \frac{p-1}{q^e}$. If this were $1$, then $a^s \equiv 1$ and $a^q \equiv 1$. Since $q$ does not divide $s$, there are integers $i, j$ with $is + jq = 1$, and so $a \equiv (a^s)^i (a^q)^j \equiv 1$, against @eq:npcr-prime-power-order.
 :::
 
-::: proposition prop:npcr-pratt (Pratt certificates) {lean="lucas_primality"}
+::: proposition prop:npcr-pratt (Pratt certificates) {lean="none: in Mathlib as lucas_primality"}
 Let $M \geq 2$, and let $g$ be an integer with $g^{M-1} \equiv 1$ and $g^{(M-1)/q} \not\equiv 1 \pmod M$ for each prime $q$ that divides $M - 1$. Then $M$ is a prime.
 :::
 
@@ -68,7 +68,7 @@ One also checks $g^{p-1} \equiv 1$ in each row, as `examples/D14/npsets/pratt.go
 ::: definition def:npcr-tfnp (Class TFNP) {lean="none: not in Mathlib"}
 Let $R$ be a set of pairs of words that can be decided in polynomial time, and let $p$ be a polynomial. Suppose that for each $x$ there is a $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$. The [[tfnp-class|**class TFNP**]] consists of the search problems for all such $R$: given $x$, find some $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$.
 
-A *solver* for $R$ is a function that maps each $x$ to such a $y$. A search problem $R$ is *NP-hard* if there is a machine $M$ that decides $\mathrm{SAT}$ in polynomial time with the help of any solver $s$ for $R$: it may write words $x$ and gets the answer $s(x)$ in one step.
+A *solver* for $R$ is a function that maps each $x$ to such a $y$. A search problem $R$ is *NP-hard* if there is a machine $M$ that decides $\mathrm{SAT}$ in polynomial time with the help of any solver $s$ for $R$. It may write words $x$ and gets the answer $s(x)$ in one step.
 :::
 
 Factoring is in $\mathrm{TFNP}$: take the pairs of a number and its list of prime factors, with certificates. In general the promise of a solution comes from a theorem.
@@ -93,7 +93,7 @@ If $\varphi$ is not satisfiable, take any solver $s$. The list of its answers is
 So the complement of $\mathrm{SAT}$ is in $\mathrm{NP}$, and as before $\mathrm{NP} = \mathrm{coNP}$.
 :::
 
-This is due to N. Megiddo and C. H. Papadimitriou [@megiddopapadimitriou1991]. Papadimitriou's class $\mathrm{PPAD}$ [@papadimitriou1994a] contains the search problems that reduce to a version of @ex:npcr-odd-vertex with directed edges: each vertex has at most one edge in and one edge out, a start without an edge in is known, and another end is wanted.
+This is due to N. Megiddo and C. H. Papadimitriou [@megiddopapadimitriou1991]. Papadimitriou's class $\mathrm{PPAD}$ [@papadimitriou1994a] contains the search problems that reduce to a version of @ex:npcr-odd-vertex with directed edges. Each vertex has at most one edge in and one edge out, a start without an edge in is known, and another end is wanted.
 
 J. F. Nash proved that each finite game has an equilibrium: a choice of random strategies such that no player gains if only this player changes. C. Daskalakis, P. W. Goldberg and C. H. Papadimitriou [@daskalakis2009], and X. Chen, X. Deng and S.-H. Teng [@chendengteng2009] for games with two players, proved that the search for an equilibrium is complete for $\mathrm{PPAD}$. For three or more players one asks for a good approximation, since the numbers can be irrational. No proof is given here. On 24 December 2026 it is open if such problems have algorithms in polynomial time.
 

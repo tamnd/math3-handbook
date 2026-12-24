@@ -32,7 +32,9 @@ The second direction in the proof of @thm:npcr-tally shows one half of each of t
 
 ::: exercise exr:npcr-graph-padding {level=2}
 Show that $\mathrm{CLIQUE}$ and $\mathrm{HAMILTONIAN\ PATH}$ are paddable.
+
 (a) For $\mathrm{CLIQUE}$, complete the proof of @prop:npcr-sat-paddable. How do you find the letters of $y$ in the new graph?
+
 (b) For $\mathrm{HAMILTONIAN\ PATH}$, add to the graph $G$ a vertex $u$ that is joined to all vertices of $G$, and a vertex $v$ that is joined to $u$. After $v$ comes a chain of triangles or paths with three vertices, one for each letter.
 :::
 
@@ -50,9 +52,12 @@ Let $S$ be sparse, and let each set in $\mathrm{coNP}$ reduce to $S$. Show that 
 
 ::: exercise exr:npcr-slow-growth {level=2}
 For a function $h$ let $S_h$ be the set of the words $\varphi \, 0 \, 1^{n^{h(n)}}$ with $\varphi \in \mathrm{SAT}$ and $n = |\varphi| \geq 1$.
+
 (a) Let $h$ be computable from $1^n$ in polynomial time, with $h(n) \geq \frac n{\log n}$ for $n \geq 2$. Show that $S_h \in \mathrm{P}$.
+
 (b) The function $H$ of @eq:npcr-ladner-h grows only when $\Pi$ has found a mistake. At which place does the proof of @thm:npcr-ladner use this? What do we lose if we take $h(n) = \lceil \log \log n \rceil$ for $n \geq 4$ instead?
-(c) Someone defines $H(n)$ as the least $i$ such that $N_i$ decides $S$ correctly on all words with at most $n$ letters. Find two problems with this definition.
+
+(c) Someone defines $H(n)$ as the least $i$ such that $P_i$ decides $S$ correctly on all words with at most $n$ letters. Find two problems with this definition.
 :::
 
 ::: exercise exr:npcr-incomparable {level=3}
@@ -69,8 +74,11 @@ Write the formula for the machine $N_{3,5}$ of @ex:npcr-snapshots, with $4$ bits
 
 ::: exercise exr:npcr-uniform-diagonal {level=4 source=schoening1982}
 A class $\mathcal{C}$ of sets is called *recursively presentable* if it is empty or has a list $C_1, C_2, \dots$ of exactly its sets. An algorithm must decide from $i$ and $x$ if $x \in C_i$. It is *closed under finite changes* if it contains with a set $C$ each set that differs from $C$ on finitely many words.
+
 (a) Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be recursively presentable and closed under finite changes, and let $A_1 \notin \mathcal{C}_1$ and $A_2 \notin \mathcal{C}_2$ be decidable. Construct a set $A$ with $A \notin \mathcal{C}_1 \cup \mathcal{C}_2$. If $A_1 \in \mathrm{P}$, and if $A_2$ is not empty and not the set of all words, your set should satisfy $A \le_p A_2$.
+
 (b) Show that $\mathrm{P}$ is recursively presentable. Show that the class of the NP-complete sets is recursively presentable.
+
 (c) Derive @thm:npcr-ladner.
 :::
 

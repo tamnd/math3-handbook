@@ -1,7 +1,7 @@
 """D14, Chapter 2, fig:npcr-ladner-steps. The function H in the model with palindromes.
 
 The program computes the cost of each stage from the words that it compares: a word of length l costs 2^l steps, and
-stage i ends at the first word on which N_i and S give different answers.
+stage i ends at the first word on which P_i and S give different answers.
 """
 
 import math

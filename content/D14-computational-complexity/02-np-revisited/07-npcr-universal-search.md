@@ -8,7 +8,7 @@ Nobody knows the fastest algorithm that finds satisfying assignments. L. A. Levi
 There are a machine $W$ and a polynomial $q$ with the following properties.
 
 1. If $W$ halts on a formula $\varphi$, then its output is a satisfying assignment of $\varphi$.
-2. For each machine $A$ there is a constant $c_A$ such that for each satisfiable formula $\varphi$: if $A$ halts on $\varphi$ after $t \geq 2$ steps and its output is a satisfying assignment, then $W$ halts on $\varphi$ after at most
+2. For each machine $A$ there is a constant $c_A$ as follows. Let $\varphi$ be satisfiable. If $A$ halts on $\varphi$ after $t \geq 2$ steps and its output is a satisfying assignment, then $W$ halts on $\varphi$ after at most
 $$ c_A \, (t \log t + q(|\varphi|)) $$ {#eq:npcr-levin-bound}
 steps.
 3. If $\mathrm{P} = \mathrm{NP}$, then there is a polynomial $r$ such that $W$ halts on each satisfiable formula $\varphi$ after at most $r(|\varphi|)$ steps.

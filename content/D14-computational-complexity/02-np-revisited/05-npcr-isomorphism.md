@@ -27,7 +27,7 @@ $\mathrm{SAT}$, $\mathrm{3SAT}$ and $\mathrm{CLIQUE}$ are paddable sets.
 :::
 
 ::: proof
-The code of a list is longer than the codes of its parts together. So Property 2 holds if we only add something. A word $x$ that is not a code is not in the set. We replace it by a fixed kind of object that is longer than $x$ and gives the answer no.
+The code of a list is longer than the codes of its parts together. So Property 2 holds if we only add something. A word $x$ that is not a code is not in the set. We replace it by an object that is longer than $x$ and gives the answer no.
 
 *$\mathrm{SAT}$.* Let $x$ be the code of a formula $\varphi$. Take new variables $u, v_1, \dots, v_{|y|}$ whose numbers are larger than all numbers in $\varphi$. Behind $\varphi$ write the clause $(u)$ twice. This is a marker. Then, for each letter of $y$, write the clause $(v_i)$ if $y_i = 1$ and $(\neg v_i)$ if $y_i = 0$. The new clauses have no variable in common with $\varphi$ and can be satisfied. So the new formula is satisfiable exactly if $\varphi$ is. To decode, look for the last clause that is written twice, one copy directly after the other. The clauses behind the marker are all different, so this finds it, and the signs behind it are $y$. If there is no marker, let $\mathrm{dec}$ give the empty word. If $x$ is not a code, use the formula $(x_1) \wedge (\neg x_1) \wedge (x_1) \wedge \dots$ with $|x| + 2$ clauses in the place of $\varphi$.
 

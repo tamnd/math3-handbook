@@ -4,7 +4,7 @@ title: "Link: graph isomorphism and permutation groups"
 
 This section is for the readers of A3 Groups. The later chapters do not depend on it.
 
-## Symmetries decide {#sec:npcr-link-isomorphism link=A3}
+## Symmetries decide {#sec:npcr-link-permutation-groups link=A3}
 
 Two graphs on $n$ vertices are given. Is there a bijection of the vertices that maps edges to edges? The best algorithms do not try all $n!$ bijections, but compute with groups of permutations.
 
