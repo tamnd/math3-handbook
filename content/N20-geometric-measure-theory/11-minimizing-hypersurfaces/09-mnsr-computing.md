@@ -47,7 +47,7 @@ func (f *Film) stencil(i, j int, k Kind) (w [3][3]float64) {
 | $1/8$ | $0.000182$ | $3.80$ | $4$ | $11$ |
 | $1/16$ | $0.000047$ | $3.84$ | $4$ | $12$ |
 
-The error falls by nearly the factor $4$ if we halve $h$, so the order is about $2$. For $h = \frac1{16}$ the changes of the Newton steps are $4 \cdot 10^{-2}$, $9 \cdot 10^{-4}$, $4 \cdot 10^{-7}$ and less than $10^{-12}$. The frozen steps give the same function, and near the end each of them gains only a constant factor.
+The error falls by nearly the factor $4$ if we halve $h$, so the order is about $2$. For $h = \frac1{16}$ the changes of the Newton steps are $4 \cdot 10^{-2}$, $9 \cdot 10^{-4}$, $4 \cdot 10^{-7}$ and less than $10^{-12}$. The frozen steps give the same function, but each of them gains only a constant factor.
 
 For data without a formula, as in @fig:mnsr-newton, we have only the program.
 

@@ -56,7 +56,7 @@ So $\big( m^{1/n} \big)' = \frac1n m^{1/n - 1} m' \ge \frac{1}{\sqrt n}$. The fu
 *Part 3.* By part 2 and @thm:fper-relative $(c_n r^n)^{(n-1)/n} \le C(n) \, P(E; B(x, r))$.
 :::
 
-The bound in part 2 comes from the constant $\frac{1}{2\sqrt n}$ of Chapter 6. The best isoperimetric constant, which Chapter 7 finds, gives $2^{-n} \omega_n$ in place of $n^{-n/2}$. For $n = 2$ this is $0.785$ and not $0.5$. We need only that the bounds are positive and depend only on $n$.
+The best isoperimetric constant, which Chapter 7 finds, gives in part 2 the bound $2^{-n} \omega_n$ in place of $n^{-n/2}$. For $n = 2$ this is $0.785$ and not $0.5$. We need only that the bounds are positive.
 
 ::: example ex:mnsr-half-space (The constants for a half-space)
 Let $E$ be a half-space and $x \in \partial E$. Then $|E \cap B(x, r)| = \frac{\omega_n}{2} r^n$ and $P(E; B(x, r)) = \omega_{n-1} r^{n-1}$.

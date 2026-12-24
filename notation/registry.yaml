@@ -2635,6 +2635,8 @@ symbols:
     local:
       - scope: C3/06-eigenvalue-perturbation
         meaning: the diagonal matrix of the canonical angles between two subspaces, as Theta(X, Y)
+      - scope: N20/11-minimizing-hypersurfaces
+        meaning: 'the density of the boundary of a set E at a point x, as \Theta(E, x)'
   # N1 Calculus, Chapter 14
   - latex: '\lVert . \rVert_{.}'
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
@@ -15465,4 +15467,25 @@ symbols:
   - latex: '\operatorname{div}_S X'
     meaning: 'the divergence of a vector field X along the plane S, the trace of P_S DX'
     concept: varifold-first-variation
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 11
+  - latex: '\operatorname{reg}(.)'
+    meaning: 'the set of the regular boundary points of a perimeter minimizer E, near which the boundary is smooth and E is one side of it, as \operatorname{reg}(E)'
+    concept: minimizer-singular-set
+    volume: N20
+  - latex: '\operatorname{sing}(.)'
+    meaning: 'the set of the boundary points of a perimeter minimizer E that are not regular, as \operatorname{sing}(E)'
+    concept: minimizer-singular-set
+    volume: N20
+  - latex: '\mathbf{e}(.; ., ., .)'
+    meaning: 'the oriented excess of a set E in the ball B(x, r) for the unit vector \nu, as \mathbf{e}(E; x, r, \nu)'
+    concept: epsilon-regularity-theorem
+    volume: N20
+  - latex: '\Theta_\infty(.)'
+    meaning: 'the density at infinity of the boundary of a perimeter minimizer E in the whole space, as \Theta_\infty(E)'
+    concept: minimizing-cone
+    volume: N20
+  - latex: 'E_{x,r}'
+    meaning: 'the set E, magnified at the point x by the factor 1/r'
+    concept: blow-up-cone
     volume: N20

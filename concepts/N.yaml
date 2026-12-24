@@ -14181,3 +14181,73 @@
   home: N20/10-varifolds-allard/07-vrfd-allard
   prerequisites: [area-monotonicity-formula, tilt-excess, harmonic-function]
   mathlib: none
+- id: perimeter-minimizer
+  term:
+    en: perimeter minimizer
+    vi: tập cực tiểu hóa chu vi
+  forms:
+    en: [perimeter minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/02-mnsr-minimizers
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: minimizer-singular-set
+  term:
+    en: singular set of a minimizer
+    vi: tập kỳ dị của một tập cực tiểu hóa
+  forms:
+    en: [singular sets of minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/04-mnsr-epsilon
+  prerequisites: [perimeter-minimizer, reduced-boundary]
+  mathlib: none
+- id: epsilon-regularity-theorem
+  term:
+    en: epsilon-regularity theorem
+    vi: định lý chính quy epsilon
+  forms:
+    en: [epsilon-regularity theorems]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/04-mnsr-epsilon
+  prerequisites: [perimeter-minimizer, allard-regularity-theorem]
+  mathlib: none
+- id: minimizing-cone
+  term:
+    en: minimizing cone
+    vi: nón cực tiểu hóa
+  forms:
+    en: [minimizing cones]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/05-mnsr-cones
+  prerequisites: [perimeter-minimizer]
+  mathlib: none
+- id: blow-up-cone
+  term:
+    en: blow-up cone
+    vi: nón phóng to
+  forms:
+    en: [blow-up cones]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/05-mnsr-cones
+  prerequisites: [minimizing-cone, area-monotonicity-formula]
+  mathlib: none
+- id: dimension-reduction
+  term:
+    en: Federer's dimension reduction
+    vi: phép giảm số chiều Federer
+  forms:
+    en: []
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/06-mnsr-dimension-reduction
+  prerequisites: [blow-up-cone, minimizer-singular-set, hausdorff-dimension]
+  mathlib: none
+- id: almost-minimizer
+  term:
+    en: almost minimizer
+    vi: tập gần cực tiểu hóa
+  forms:
+    en: [almost minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/08-mnsr-almost
+  prerequisites: [perimeter-minimizer]
+  mathlib: none

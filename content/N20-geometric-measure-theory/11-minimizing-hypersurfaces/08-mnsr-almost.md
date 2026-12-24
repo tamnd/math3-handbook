@@ -2,7 +2,7 @@
 title: Almost minimizers and obstacles
 ---
 
-A soap bubble does not have least area among all surfaces. It has least area for its volume. A string around a disc has least length among the curves that do not enter the disc. In both cases we may not use all competitors. But in a small ball the constraint costs little.
+A soap bubble does not have least area among all surfaces. It has least area for its volume. A string around a disc has least length among the curves that do not enter the disc. In both cases not all competitors are admitted. But in a small ball the constraint costs little.
 
 ::: definition def:mnsr-almost (Almost minimizer) {lean="none: Mathlib has no sets of finite perimeter"}
 Let $\Lambda \ge 0$ and $0 < r_0 \le \infty$. A set $E$ with locally finite perimeter in $U$ is an **almost minimizer** in $U$ with the constants $\Lambda$ and $r_0$ if
