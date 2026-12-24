@@ -4850,11 +4850,12 @@ Terms that the plan homes, by chapter:
 | 5 | error reduction; promise problem; polynomial identity testing | phép giảm sai số; bài toán có hứa hẹn; kiểm tra đồng nhất thức đa thức |
 | 5 | undirected path problem; expander graph; expander mixing lemma | bài toán đường đi trong đồ thị vô hướng; đồ thị giãn nở; bổ đề trộn trên đồ thị giãn nở |
 | 5 | spectral expansion; Gabber-Galil graph | độ giãn nở phổ; đồ thị Gabber-Galil |
-| 5 | derandomization; Nisan-Wigderson generator | khử ngẫu nhiên; bộ sinh Nisan-Wigderson |
+| 5 | derandomization | khử ngẫu nhiên |
 | 6 | Boolean circuit; size of a circuit; depth of a circuit | mạch Boole; kích thước của mạch; độ sâu của mạch |
 | 6 | advice; class P/poly; circuit value problem; P-complete | lời khuyên; lớp P/poly; bài toán giá trị của mạch; P-đầy đủ |
 | 6 | Adleman's theorem; Karp-Lipton theorem; Barrington's theorem | định lý Adleman; định lý Karp-Lipton; định lý Barrington |
 | 6 | class NC; class AC⁰; branching program | lớp NC; lớp AC⁰; chương trình rẽ nhánh |
+| 6 | Nisan-Wigderson generator | bộ sinh Nisan-Wigderson |
 | 7 | class #P; parsimonious reduction; #P-complete | lớp #P; phép quy dẫn bảo toàn số nghiệm; #P-đầy đủ |
 | 7 | permanent of a matrix; Valiant's theorem on the permanent | vĩnh thức của một ma trận; định lý Valiant về vĩnh thức |
 | 7 | Valiant-Vazirani theorem; class ⊕P; Toda's theorem | định lý Valiant-Vazirani; lớp ⊕P; định lý Toda |

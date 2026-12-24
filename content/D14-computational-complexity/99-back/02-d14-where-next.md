@@ -6,7 +6,7 @@ You can now compare time, memory, coins, circuits, counts and proofs, and you ca
 
 ## D16 Pseudorandomness
 
-Section 5.9 proves that a good generator removes the coins from every algorithm in BPP, and it states that such a generator exists if some function in exponential time needs large circuits. D16 proves this theorem of Nisan and Wigderson. It also returns to expanders. It has the zig-zag product, the walk on an expander that repeats a test with few coins, and extractors, which turn a weak random source into a good one. Its milestone is the theorem of Reingold (2008): the undirected path problem of Section 5.6 is in L. D16 needs D5 Coding Theory as well.
+Section 6.3 proves that a good generator removes the coins from every algorithm in BPP. It states that such a generator exists if some function in exponential time is hard for circuits. D16 builds the generator of Nisan and Wigderson and proves that it works if the function is hard on most inputs. It also returns to expanders. It has the zig-zag product, the walk on an expander that repeats a test with few coins, and extractors, which turn a weak random source into a good one. Its milestone is the theorem of Reingold (2008): the undirected path problem of Section 5.6 is in L. D16 needs D5 Coding Theory as well.
 
 ## D25 Probabilistically Checkable Proofs
 
@@ -22,11 +22,11 @@ In this book each polynomial is as good as any other. D26 asks for the exponent.
 
 ## C38 Quantum Computation
 
-Chapter 8 has one kind of circuit and two algorithms. C38 has the whole theory. It has the quantum Fourier transform, the algorithm of Shor that factors numbers, and the algorithm of Grover for a list of any length. It also has the class QMA, the quantum form of NP. A real quantum computer makes errors. The milestone of C38 is a family of codes that corrects many errors and wastes few qubits. C38 needs C14 Information Theory and D5 as well.
+Chapter 8 has one kind of circuit and a few algorithms. C38 has the whole theory. It has the quantum Fourier transform, the algorithm of Shor that factors numbers, and the algorithm of Grover for a list of any length. It also has the class QMA, the quantum form of NP. A real quantum computer makes errors. The milestone of C38 is a family of codes that corrects many errors and wastes few qubits. C38 needs C14 Information Theory and D5 as well.
 
 ## A22 Constraint Satisfaction
 
-Chapters 11 and 12 use constraints to measure how much of a problem can be satisfied. A22 asks when all constraints can be satisfied together. Its milestone is the dichotomy theorem of Bulatov and of Zhuk (2017): for a finite list of permitted constraints the problem is in P or is NP-complete. So for these problems there is nothing between P and NP-complete, in contrast to the theorem of Ladner in Section 2.4. A22 needs A14 as well.
+Chapters 11 and 12 use constraints to measure how much of a problem can be satisfied. A22 asks when all constraints can be satisfied together. Its milestone is the dichotomy theorem of Bulatov and of Zhuk (2017): for a finite list of permitted constraints on finitely many values the problem is in P or is NP-complete. So for these problems there is nothing between P and NP-complete, in contrast to the theorem of Ladner in Section 2.4. A22 needs A14 as well.
 
 ## A28 Tensor Rank
 

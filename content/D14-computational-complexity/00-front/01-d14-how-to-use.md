@@ -11,7 +11,7 @@ This is the PCP theorem. It was proved in 1992 for all problems in NP, and Dinur
 Computational complexity asks what a machine can do with a bounded amount of a resource. The resource can be time, memory, coins, the size of a circuit, or questions to somebody who knows more. The largest questions of the subject are open. On 24 December 2026 nobody has a checked proof that P is not NP. But much is known about how the resources compare, and this book proves it. @fig:d14-chapter-graph shows the way.
 
 ::: figure fig:d14-chapter-graph {fig=d14-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 5, 11 and 12 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. A chapter often uses only a few sections of a chapter that it uses. For example, the proof of the milestone needs only one section of Chapter 1 and one section of Chapter 6.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 5, 11 and 12 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, the proof of the milestone needs only one section of Chapter 1 and one section of Chapter 6.
 :::
 
 ## Why read it
@@ -87,7 +87,7 @@ Some objects come back in many chapters. Test each new definition on them.
 - SAT, the set of satisfiable formulas. It is complete for NP, its count is complete for #P, and its version with quantifiers is complete for PSPACE.
 - The path problem: is there a path from $s$ to $t$ in a directed graph? It is complete for NL.
 - The permanent, a determinant without signs. It is hard to compute exactly, and it can be computed approximately if no entry is negative.
-- An expander, a graph with few edges in which a short random walk is almost at a uniform place. It saves coins in Chapter 5 and makes a gap grow in Chapter 11.
+- An expander, a graph with few edges in which a short random walk is almost at a uniform place. It makes a gap grow in Chapter 11 and saves coins in Chapter 12.
 - A low-degree polynomial over a finite field. Two different ones agree at few points, so one random point tells them apart.
 
 ## Notation
@@ -98,11 +98,11 @@ A class has a name in roman type, as in $\mathrm{P}$, $\mathrm{NP}$ and $\mathrm
 
 A reduction in polynomial time is $\le_p$, as in D12, and a reduction in logarithmic space is $\le_{\ell}$. The classes $\Sigma_k^p$ and $\Pi_k^p$ of the polynomial hierarchy have an upper index $p$, and the classes of the arithmetical hierarchy of F5 have none. The class $\mathrm{P}^A$ belongs to machines that may ask the oracle $A$.
 
-A graph can have loops and parallel edges from Section 5.7 on. In D3 it has none. The permanent of a matrix is $\operatorname{perm} M$. A state of a quantum computer is $\lvert \psi \rangle$, and this notation is only in Chapter 8. Probabilities are over the coins of the machine, and an expectation is $\mathbb{E}$, not the class $\mathrm{E}$ of exponential time. A reference such as "D12, Section 12.2" points to a section of D12.
+A graph can have loops and parallel edges from Section 5.6 on. In D3 it has none. The permanent of a matrix is $\operatorname{perm} M$. A state of a quantum computer is $\lvert \psi \rangle$, and this notation is only in Chapter 8. Probabilities are over the coins of the machine, and an expectation is $\mathbb{E}$, not the class $\mathrm{E}$ of exponential time. A reference such as "D12, Section 12.2" points to a section of D12.
 
 ## The four parts
 
-Part I, Chapters 1 to 4, is on time and memory. Chapter 1 proves that a machine with more time decides more sets, and it finds the exact place where the proof needs a good simulation. Chapter 2 returns to P and NP. It proves that there are problems between them if they are different, and that no sparse set is NP-complete. Chapter 3 is on memory. Its theorems are those of Savitch, of Immerman and Szelepcsényi, and of Williams, who proved in 2025 that time $t$ needs only about $\sqrt{t}$ of memory. Chapter 4 puts quantifiers in front of a problem in P, and it shows two oracles that give opposite answers to the question of P and NP.
+Part I, Chapters 1 to 4, is on time and memory. Chapter 1 proves that a machine with more time decides more sets, and it finds the exact place where the proof needs a good simulation. Chapter 2 returns to P and NP. It proves for the case P ≠ NP that there are problems between them, and that no sparse set is NP-complete. Chapter 3 is on memory. Its theorems are those of Savitch, of Immerman and Szelepcsényi, and of Williams, who proved in 2025 that time $t$ needs only about $\sqrt{t}$ of memory. Chapter 4 puts quantifiers in front of a problem in P, and it shows two oracles that give opposite answers to the question of P and NP.
 
 Part II, Chapters 5 to 8, gives the machine something more. In Chapter 5 it has coins, and the chapter builds an explicit family of expander graphs. In Chapter 6 there is a new circuit for each length of the input. In Chapter 7 the machine learns how many certificates there are, and this number is stronger than the whole polynomial hierarchy. In Chapter 8 it is a quantum computer.
 
@@ -116,10 +116,10 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone: Sections 1.2, 5.7, 5.8, 6.2, 11.2 to 11.9, 12.2 and 12.3.
 - Memory: Sections 1.2 to 1.5, 3.2 to 3.5, 3.8 and 3.9.
-- Proofs by conversation: Sections 1.2 to 1.6, 2.2, 3.2, 3.6, 5.2, 5.3, 7.2, 10.2, 10.6 and 10.7.
+- Proofs by conversation: Sections 1.2 to 1.6, 2.2, 3.2, 3.6, 3.8, 5.2, 5.3, 7.2, 10.2, 10.6 and 10.7.
 - Counting: Sections 1.2 to 1.6, 2.2, 4.2, 4.4, 5.2, 5.3 and 7.1 to 7.7.
 - Quantum computers, also the path to C38 Quantum Computation: Sections 1.2 to 1.6, 2.2, 4.2, 4.4, 5.2, 5.3 and 7.2, and Chapter 8.
 - The path to D24 Circuit and Proof Complexity: Sections 1.2 to 1.6, 2.2, 3.2, 3.3, 3.6, 4.2 to 4.4, 4.8, 5.2 and 5.3, Chapter 6, and Sections 9.4 to 9.8.
-- The path to D16 Pseudorandomness: Sections 1.2 to 1.5, 3.2, 3.3, 5.2, 5.3, 5.6 to 5.9, 6.2, 11.2 to 11.9 and 12.2 to 12.4.
+- The path to D16 Pseudorandomness: Sections 1.2 to 1.6, 2.2, 3.2, 3.3, 5.2, 5.3, 5.6 to 5.9, 6.2, 6.3, 11.2 to 11.9 and 12.2 to 12.4.
 - The path to A22 Constraint Satisfaction: Sections 1.2, 5.7, 5.8, 6.2, 11.2 to 11.9, 12.2, 12.3, 12.5, 12.8 and 12.9.
-- A course of one semester: Sections 1.2 to 1.6, 2.2, 2.4, 3.2 to 3.6, 4.2 to 4.4, 4.8 and 5.2 to 5.5. Then read Sections 6.2, 6.4, 6.5, 7.1 to 7.4, 10.2, 10.6 and 10.7.
+- A course of one semester: Sections 1.2 to 1.6, 2.2, 2.4, 3.2 to 3.6, 3.8, 4.2 to 4.4, 4.8 and 5.2 to 5.5. Then read Sections 6.2, 6.4, 6.5, 7.1 to 7.4, 10.2, 10.6 and 10.7.
