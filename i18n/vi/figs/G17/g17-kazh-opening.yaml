@@ -1,0 +1,3 @@
+# The alt text of figs/G17/g17-kazh-opening.py in Vietnamese.
+alt:
+  g17-kazh-opening: "Các chấm phía trên các số nguyên từ -3 đến 29. Các chấm đặc ở độ cao một phần năm từ 0 đến 24 và ở độ cao 0 tại các số khác. Các vòng tròn nhỏ ở độ cao một phần năm từ 2 đến 26 và ở độ cao 0 tại các số khác. Tại 0, 1, 25 và 26, một đoạn thẳng đứng nối chấm đặc với vòng tròn nhỏ; tại mọi số nguyên khác, chấm đặc nằm trong vòng tròn nhỏ."
