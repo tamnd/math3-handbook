@@ -4331,6 +4331,15 @@ Terms that the plan homes, by chapter:
 | 9 | s-cobordism theorem; elementary matrix; change of basis | định lý s-cobordism; ma trận sơ cấp; phép đổi cơ sở |
 | 10 | exotic sphere; Milnor's sphere bundle; Milnor's invariant | mặt cầu lạ; phân thớ mặt cầu của Milnor; bất biến Milnor |
 | 10 | plumbing; group of homotopy spheres; twisted sphere | phép dán ống; nhóm các mặt cầu đồng luân; mặt cầu xoắn |
+| 10 | standard sphere; homotopy 7-sphere; homology 7-sphere | mặt cầu chuẩn tắc; mặt cầu đồng luân 7 chiều; mặt cầu đồng điều 7 chiều |
+| 10 | grid of coordinates; corner (of a coordinate line) | lưới tọa độ; điểm gãy |
+| 10 | power map; imaginary quaternion; quaternionic projective plane | ánh xạ lũy thừa; quaternion thuần ảo; mặt phẳng xạ ảnh quaternion |
+| 10 | clutching map; tautological bundle | hàm dán; phân thớ tự nhiên, both as in G4 |
+| 10 | to plumb along a graph; arm (of a graph); chain | dán ống theo một đồ thị; nhánh; đồ thị đường đi |
+| 10 | leading principal minors | các định thức con chính ở góc trên bên trái |
+| 10 | to close a manifold with a disc; extension by zero | đóng đa tạp bằng một đĩa; mở rộng bằng số 0 |
+| 10 | up to h-cobordism; up to isotopy | sai khác một h-cobordism; sai khác một phép đẳng luân |
+| 10 | sectional curvature; bi-invariant metric | độ cong thiết diện; mêtric song bất biến |
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
 | 11 | formal immersion; partial differential relation; h-principle | phép dìm hình thức; quan hệ đạo hàm riêng; nguyên lý h |
 | 11 | ample relation; convex integration; sphere eversion | quan hệ dồi dào; tích phân lồi, as in G3; phép lộn mặt cầu |
