@@ -13,3 +13,4 @@ year,bound,authors,source
 2021,2.3728596,"Alman, Vassilevska Williams","A refined laser method and faster matrix multiplication, SODA 2021"
 2023,2.371866,"Duan, Wu, Zhou","Faster matrix multiplication via asymmetric hashing, FOCS 2023"
 2024,2.371552,"Vassilevska Williams, Xu, Xu, Zhou","New bounds for matrix multiplication: from alpha to omega, SODA 2024"
+2025,2.371339,"Alman, Duan, Vassilevska Williams, Xu, Xu, Zhou","More asymmetry yields faster matrix multiplication, SODA 2025"

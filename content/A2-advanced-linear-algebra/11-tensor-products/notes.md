@@ -10,7 +10,7 @@ The definition by a universal property with no coordinates came later. H. Whitne
 
 F. L. Hitchcock defined the rank of a tensor with several indices in 1927 as the least number of products in a sum that gives it [@hitchcock1927].
 
-V. Strassen's paper of 1969 has the title "Gaussian elimination is not optimal" [@strassen1969]: with fast matrix multiplication he also solved linear systems and inverted matrices in $O(n^{2.81})$ operations. S. Winograd proved in 1971 that seven products are necessary for $2 \times 2$ matrices [@winograd1971]. The search for $\omega$ that followed, from the approximate algorithms of D. Bini and others in 1979 to the bound of 2024 [@vassilevskawilliams2024], is the story of @fig:tp-omega-bounds.
+V. Strassen's paper of 1969 has the title "Gaussian elimination is not optimal" [@strassen1969]: with fast matrix multiplication he also solved linear systems and inverted matrices in $O(n^{2.81})$ operations. S. Winograd proved in 1971 that seven products are necessary for $2 \times 2$ matrices [@winograd1971]. The search for $\omega$ that followed, from the approximate algorithms of D. Bini and others in 1979 to the bounds of 2024 and 2025 [@vassilevskawilliams2024; @almanduan2025], is the story of @fig:tp-omega-bounds.
 
 ## Where it goes
 

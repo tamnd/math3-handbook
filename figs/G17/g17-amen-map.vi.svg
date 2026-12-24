@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure g17-amen-map from figs/G17/g17-amen-map.py, function classes; fig:amen-map -->
-<metadata id="m3-figure">{"name": "g17-amen-map", "source": "figs/G17/g17-amen-map.py", "function": "classes", "labels": ["fig:amen-map"], "sha256": "37199113a71ff6b6f9bb1c5634ff544ab86be9f8b38ea32c7862d608f5396580", "alt": "Five rectangles, each inside the next one: finite groups with the example Z/2, polynomial growth with Z squared, virtually solvable groups with the lamplighter group, elementary amenable groups with a lamplighter group whose lamps are in A_5, and amenable groups with the group of Grigorchuk. To the right of a thick line are two rectangles: groups that contain a free group, with the example F_2, and groups without one, with the groups of Adian."}</metadata>
+<metadata id="m3-figure">{"name": "g17-amen-map", "source": "figs/G17/g17-amen-map.py", "function": "classes", "labels": ["fig:amen-map"], "sha256": "37199113a71ff6b6f9bb1c5634ff544ab86be9f8b38ea32c7862d608f5396580", "alt": "Năm hình chữ nhật, mỗi hình nằm trong hình tiếp theo: các nhóm hữu hạn với ví dụ Z/2, tăng trưởng đa thức với Z bình phương, các nhóm giải được ảo với nhóm người thắp đèn, các nhóm amenable sơ cấp với một nhóm người thắp đèn có các đèn trong A_5, và các nhóm amenable với nhóm Grigorchuk. Bên phải một đường đậm là hai hình chữ nhật: các nhóm chứa một nhóm tự do, với ví dụ F_2, và các nhóm không chứa nhóm tự do, với các nhóm của Adian."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

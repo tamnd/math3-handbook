@@ -1,0 +1,11 @@
+key: cohen1964
+type: article
+authors: [Paul J. Cohen]
+title: The independence of the continuum hypothesis, II
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 51
+year: 1964
+pages: 105-110
+doi: 10.1073/pnas.51.1.105
+open: true
+note: The second part of the paper that introduces forcing. It completes the proof that the continuum hypothesis cannot be proved from the axioms of set theory with the axiom of choice.

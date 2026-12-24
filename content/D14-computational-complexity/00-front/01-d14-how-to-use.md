@@ -33,7 +33,7 @@ When you finish the book, you can:
 - define the class BQP of quantum computers, and prove that a quantum search among $N$ elements needs at least a constant times $\sqrt{N}$ questions;
 - say what an oracle shows about a proof method, and why most known lower bounds for circuits are natural proofs;
 - run the sum-check protocol by hand, and prove that IP = PSPACE;
-- prove the PCP theorem, and derive from it that a problem has no approximation scheme.
+- prove the PCP theorem, and derive from it that some problems have no approximation scheme if P ≠ NP.
 
 ## Who this book is for
 
@@ -104,7 +104,7 @@ A graph can have loops and parallel edges from Section 5.6 on. In D3 it has none
 
 Part I, Chapters 1 to 4, is on time and memory. Chapter 1 proves that a machine with more time decides more sets, and it finds the exact place where the proof needs a good simulation. Chapter 2 returns to P and NP. It proves for the case P ≠ NP that there are problems between them, and that no sparse set is NP-complete. Chapter 3 is on memory. Its theorems are those of Savitch, of Immerman and Szelepcsényi, and of Williams, who proved in 2025 that time $t$ needs only about $\sqrt{t}$ of memory. Chapter 4 puts quantifiers in front of a problem in P, and it shows two oracles that give opposite answers to the question of P and NP.
 
-Part II, Chapters 5 to 8, gives the machine something more. In Chapter 5 it has coins, and the chapter builds an explicit family of expander graphs. In Chapter 6 there is a new circuit for each length of the input. In Chapter 7 the machine learns how many certificates there are, and this number is stronger than the whole polynomial hierarchy. In Chapter 8 it is a quantum computer.
+Part II, Chapters 5 to 8, gives the machine something more. In Chapter 5 it has coins, and the chapter builds an explicit family of expander graphs. In Chapter 6 there is a new circuit for each length of the input. In Chapter 7 the machine learns how many certificates there are, and this number is enough to decide every set of the polynomial hierarchy. In Chapter 8 it is a quantum computer.
 
 Part III, Chapter 9, asks why nobody has proved that P is not NP. It gives three reasons, each with a proof: many methods relativize, many are natural, and many algebrize.
 

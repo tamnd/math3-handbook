@@ -740,6 +740,8 @@ symbols:
         meaning: 'the sum of h(q) over the squarefree q up to Q'
       - scope: G17/06-bass-serre-theory
         meaning: 'the matrix with the rows (1, 0) and (1, 1)'
+      - scope: T8/03-liouville-e-pi
+        meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1174,6 +1176,8 @@ symbols:
         scope: N6/09-radon-nikodym
       - scope: T5/11-hilbert-symbol
         meaning: the orthogonal sum of two quadratic forms, as Q \perp Q'
+      - scope: F9/04-forcing-posets
+        meaning: p and q are incompatible
 
   # S12 Chapter 2
 
@@ -1628,6 +1632,8 @@ symbols:
         meaning: a divisor on a smooth projective curve
       - scope: T3/04-characters-l-functions
         meaning: a fundamental discriminant, the modulus of chi_D with a sign
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the product of all the numbers D_i'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1736,6 +1742,9 @@ symbols:
     meaning: not, the negation of a statement
     concept: negation
     volume: F1
+    local:
+      - scope: F9/04-forcing-posets
+        meaning: the largest open set without a common point with U
   - latex: '. \wedge .'
     meaning: and, the conjunction of two statements
     concept: conjunction
@@ -2067,6 +2076,8 @@ symbols:
         scope: F1/10-cardinality
       - meaning: K \prec f when f is in C_c(X), 0 <= f <= 1 and f = 1 on K; f \prec U when f is in C_c(X), 0 <= f <= 1 and supp f lies in U
         scope: N6/12-riesz-representation
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'z has a smaller real part than w, or the same real part and a smaller imaginary part'
   - latex: '\forall .'
     meaning: for all, the universal quantifier
     concept: universal-quantifier
@@ -6348,6 +6359,8 @@ symbols:
     local:
       - scope: C4/11-stochastic-gradient
         meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the auxiliary polynomial that belongs to the exponent \alpha_i'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -6444,6 +6457,8 @@ symbols:
     local:
       - scope: N11/10-krylov-safonov
         meaning: the derivative of F in the entry ij of its matrix, as F_{ij}
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the sum of f_i and all its derivatives, as F_i'
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -6460,6 +6475,8 @@ symbols:
         meaning: 'the periodogram of the first N terms of a sequence, as I_N(x)'
       - meaning: 'the s-energy of a finite measure \mu, as I_s(\mu)'
         scope: N20
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'Hermite''s integral of e^(t-u) f_i(u) over the segment from 0 to t, as I_i(t)'
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -6527,6 +6544,8 @@ symbols:
         meaning: 'the information function of a partition, with a bar given a σ-algebra, as I(\xi \mid \mathcal{A})'
       - scope: G9/04-oriented-intersection
         meaning: the oriented intersection number of a map f with a submanifold Z, or of two maps f and g, as I(f, Z) and I(f, g)
+      - scope: T8/03-liouville-e-pi
+        meaning: 'Hermite''s integral of e^(t-u) f(u) over the segment from 0 to t, as I(t)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -6653,6 +6672,8 @@ symbols:
         meaning: the smallest polynomial for p vanishing moments, as B_p
       - scope: G9/07-handle-decompositions
         meaning: 'the belt sphere B_\alpha of the handle \alpha'
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the formal sum B with the automorphism \rho applied to its exponents, as B_\rho'
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -6790,6 +6811,9 @@ symbols:
     meaning: the Cook's distance of observation i
     concept: cooks-distance
     volume: P2
+    local:
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the product of the numbers l\alpha_i - l\alpha_k over the k different from i'
   - latex: '\operatorname{TSS}'
     meaning: the total sum of squares, the sum of the squared deviations of the responses from their mean
     volume: P2
@@ -6980,6 +7004,8 @@ symbols:
         meaning: the evaluation morphism of an internal hom or of an exponential object
       - scope: G5
         meaning: the evaluation H^n(C; G) -> Hom(H_n(C), G), ev[phi]([z]) = phi(z)
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the value of a formal sum A of exponentials, as \operatorname{ev}(A)'
   - latex: '\hat{f}'
     meaning: the map of the exponential law that sends x to the map y to f(x, y)
     concept: evaluation-map
@@ -7604,6 +7630,8 @@ symbols:
         meaning: the transfer operator of a map of an interval
       - scope: G13/09-line-bundles-and-divisors
         meaning: an invertible sheaf on a scheme
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the set of the Liouville numbers'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7788,6 +7816,8 @@ symbols:
         meaning: the ring of the formal sums of the e^mu with weights bounded above
       - scope: G17/05-ends-of-groups
         meaning: a nested set of cuts of a graph that contains the complement of each member
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the ring of the formal sums of exponentials with complex exponents and coefficients'
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -8273,6 +8303,9 @@ symbols:
     meaning: the down-set of an element x of a poset, the set of the y with y ≤ x
     concept: yoneda-embedding
     volume: F6
+    local:
+      - scope: F9/04-forcing-posets
+        meaning: the conditions below some element of D
   - latex: '\operatorname{el}(.)'
     meaning: the category of elements of a presheaf F, as el(F)
     concept: category-of-elements
@@ -9673,6 +9706,8 @@ symbols:
         meaning: a function of a symmetric matrix, the left side of a fully nonlinear equation
       - scope: T5/09-witt-vectors
         meaning: the Frobenius of Witt vectors, which shifts the ghost components by one place to the left
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the sum of a polynomial f and all its derivatives'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -10453,6 +10488,8 @@ symbols:
         meaning: 'the number of digits of the continued fraction of x that n decimals of x fix, as d_n(x)'
       - scope: N16/09-ornstein-theorem
         meaning: 'the least mean share of differing places over the couplings of two laws of blocks of length n, as d_n(\mu, \nu)'
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the least common multiple of 1, ..., n'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
@@ -11301,6 +11338,8 @@ symbols:
         meaning: the Koopman operator of a map T, which sends f to the composite of f and T, as U_T
       - scope: G12/08-maximal-tori
         meaning: 'the kernel of e^\alpha in a maximal torus T, as U_\alpha'
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the union of the intervals with the radius q^(-n) around the fractions p/q with q from 2 on, without their centers, as U_n'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -14065,6 +14104,9 @@ symbols:
     meaning: the norm of the Hilbert transform on the space with exponent p
     concept: m-riesz-theorem
     volume: N13
+    local:
+      - scope: F9/04-forcing-posets
+        meaning: the set of the x \in 2^\omega with p \subseteq x
   - latex: '\tilde f'
     meaning: the periodic conjugate function of f
     concept: periodic-conjugate-function
@@ -15504,6 +15546,9 @@ symbols:
     meaning: 'the weight of the element a of a finite set S in a field: the product of 1/(a - b) for b in S different from a, as w_S(a)'
     concept: combinatorial-nullstellensatz
     volume: D7
+    local:
+      - scope: T8
+        meaning: 'the exponent of Mahler for the polynomials of degree at most n at a real number \xi, as w_n(\xi)'
   - latex: 'F^A'
     meaning: 'the vector space of all functions from a finite set A to a field F'
     volume: D7
@@ -15525,4 +15570,34 @@ symbols:
   - latex: '\Diamond'
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
+    volume: F9
+  # T8 Diophantine Approximation, Chapter 4
+  - latex: 'J_i'
+    meaning: 'the sum of \beta_k I_i(\alpha_k) over k, for the exponents \alpha_k and the coefficients \beta_k of a formal sum'
+    concept: lindemann-weierstrass-theorem
+    volume: T8
+  - latex: '[\alpha]'
+    meaning: 'the formal exponential with the exponent \alpha, an element of the ring \mathcal{E} of the formal sums'
+    concept: exponential-sum-algebraic
+    volume: T8
+  - latex: 'A^\sigma'
+    meaning: 'the formal sum A of exponentials with the automorphism \sigma applied to its coefficients'
+    concept: exponential-sum-algebraic
+    volume: T8
+  # F9 Forcing, Chapter 4
+  - latex: '\mathbb{P}'
+    meaning: a forcing poset with the order \le and the largest element \mathbb{1}
+    concept: forcing-poset
+    volume: F9
+  - latex: '\operatorname{Fn}(., ., .)'
+    meaning: the functions with fewer than \kappa elements from a part of I to J, as \operatorname{Fn}(I, J, \kappa); \operatorname{Fn}(I, J) has the finite ones
+    concept: forcing-poset
+    volume: F9
+  - latex: 'B^+'
+    meaning: the nonzero elements of the Boolean algebra B
+    concept: complete-boolean-algebra
+    volume: F9
+  - latex: '\operatorname{RO}(.)'
+    meaning: the algebra of the regular open sets of X, as \operatorname{RO}(X)
+    concept: regular-open-set
     volume: F9

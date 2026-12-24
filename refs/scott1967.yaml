@@ -1,0 +1,11 @@
+key: scott1967
+type: article
+authors: [Dana Scott]
+title: A proof of the independence of the continuum hypothesis
+journal: Mathematical Systems Theory
+volume: 1
+year: 1967
+pages: 89-111
+doi: 10.1007/bf01705520
+open: false
+note: Proves the independence of the continuum hypothesis with Boolean values in place of a generic filter.
