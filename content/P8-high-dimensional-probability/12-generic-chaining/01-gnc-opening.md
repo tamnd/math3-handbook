@@ -28,7 +28,7 @@ The point near $0$ is necessary. If $T_m$ holds only the first $2^{2^m}$ points,
 
 ## The order of the two steps
 
-The union bound holds for all links of all levels together, with an exception of small probability. Outside the exception we add the links of one point $t$. Only then we take the supremum over $t$. This order is **generic chaining**.
+The union bound holds for all links of all levels together, with an exception of small probability. Outside the exception we add the links of one point $t$. Only then do we take the supremum over $t$. This order is **generic chaining**.
 
 For each set $T$ we can now ask for the sets $T_m$ with the least supremum of @eq:gnc-one-point. This value bounds $\mathbb{E} \sup_t X_t$ from above, up to a constant. Is it always the truth for a Gaussian process? Talagrand proved in 1987 that it is.
 

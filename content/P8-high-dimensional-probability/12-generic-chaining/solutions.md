@@ -173,8 +173,6 @@ Let $W = \mathbb{E} \sup_{x \in T} \lvert \langle g, x \rangle \rvert$. By the r
 :::
 
 ::: solution exr:gnc-bernoulli
-For a finite set all suprema are maxima. We may shift $T_2$ by a vector and $T_1$ by its negative.
-
 1. Let $T$ be finite. The variables $\varepsilon_i \lvert g_i \rvert$ are independent standard Gaussian variables if the signs and the $g_i$ are independent. For fixed signs the maximum is a convex function of the numbers $\lvert g_i \rvert$. Jensen's inequality for the mean over them gives
 $$ w(T) = \mathbb{E} \max_{t \in T} \sum_i \varepsilon_i \lvert g_i \rvert t_i \ge \mathbb{E} \max_{t \in T} \sum_i \varepsilon_i \, \mathbb{E} \lvert g_i \rvert \, t_i = \sqrt{2/\pi} \; b(T) . $$
 For $t = x + y$ with $x \in T_1$ and $y \in T_2$ we have $\sum_i \varepsilon_i t_i \le \sum_i \lvert x_i \rvert + \sum_i \varepsilon_i y_i$. Take the maximum and the mean, and use the first claim for $T_2$.
