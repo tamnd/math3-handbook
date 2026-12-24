@@ -12,7 +12,7 @@ For $f, g \in \omega^\omega$ we write $f \le^* g$ if $f(n) \le g(n)$ for all but
 1. A set $F \subseteq \omega^\omega$ is *bounded* if there is a $g \in \omega^\omega$ with $f \le^* g$ for all $f \in F$. The **bounding number** $\mathfrak{b}$ is the least size of a set $F \subseteq \omega^\omega$ that is not bounded.
 2. A set $F \subseteq \omega^\omega$ is *dominating* if for each $g \in \omega^\omega$ there is an $f \in F$ with $g \le^* f$. The **dominating number** $\mathfrak{d}$ is the least size of a dominating set.
 3. A family $\mathcal{F}$ of subsets of $\omega$ has the *strong finite intersection property* if each intersection of finitely many of its members is infinite. A *pseudo-intersection* of $\mathcal{F}$ is an infinite set $A \subseteq \omega$ with $A \subseteq^* B$ for each $B \in \mathcal{F}$. The *pseudo-intersection number* $\mathfrak{p}$ is the least size of a family that has the strong finite intersection property and no pseudo-intersection.
-4. A *tower* is a sequence $(A_\alpha)_{\alpha < \lambda}$ of infinite subsets of $\omega$ with $A_\beta \subseteq^* A_\alpha$ for $\alpha < \beta < \lambda$ that has no pseudo-intersection. The *tower number* $\mathfrak{t}$ is the least length $\lambda$ of a tower.
+4. A *tower* is a sequence $(A_\alpha)_{\alpha < \lambda}$ of infinite subsets of $\omega$ with $A_\beta \subseteq^* A_\alpha$ for $\alpha < \beta < \lambda$ that has no pseudo-intersection. The *tower number* $\mathfrak{t}$ is the least length $\lambda$ of a tower. It is a cardinal, since a cofinal part of a tower is a tower.
 
 A **cardinal characteristic of the continuum** is a cardinal of this kind: the least size of a family of reals, or of sets of reals, with some property that no countable family has.
 :::
@@ -26,7 +26,7 @@ $$ \aleph_1 \le \mathfrak{p} \le \mathfrak{t} \le \mathfrak{b} \le \mathfrak{d} 
 ::: proof
 *$\aleph_1 \le \mathfrak{p}$.* Let $B_0, B_1, \dots$ be a sequence of sets with the strong finite intersection property. Choose $k_0 < k_1 < \dots$ with $k_n \in B_0 \cap \dots \cap B_n$. Then $\{k_n : n \in \omega\}$ is a pseudo-intersection, since $k_n \in B_m$ for all $n \ge m$.
 
-*$\mathfrak{p} \le \mathfrak{t}$.* Let $(A_\alpha)_{\alpha < \mathfrak{t}}$ be a tower. Let $\alpha_1 < \dots < \alpha_m$. Then $A_{\alpha_m}$ is infinite, and it is contained in each $A_{\alpha_i}$ up to a finite set. So the intersection of the $A_{\alpha_i}$ is infinite. The family $\{A_\alpha : \alpha < \mathfrak{t}\}$ has the strong finite intersection property and no pseudo-intersection. (By $\mathfrak{p} \le \mathfrak{t}$ we mean that this family has at least $\mathfrak{p}$ members.)
+*$\mathfrak{p} \le \mathfrak{t}$.* Let $(A_\alpha)_{\alpha < \mathfrak{t}}$ be a tower. Let $\alpha_1 < \dots < \alpha_m$. Then $A_{\alpha_m}$ is infinite, and it is contained in each $A_{\alpha_i}$ up to a finite set. So the intersection of the $A_{\alpha_i}$ is infinite. The family $\{A_\alpha : \alpha < \mathfrak{t}\}$ has the strong finite intersection property and no pseudo-intersection. So it has at least $\mathfrak{p}$ members.
 
 *$\mathfrak{t} \le \mathfrak{b}$.* This part also shows that there is a tower. Let $\{f_\alpha : \alpha < \mathfrak{b}\}$ be a set that is not bounded. We can replace each $f_\alpha$ by a larger function, so we may assume that each $f_\alpha$ is strictly increasing. We try to choose infinite sets $A_\alpha \subseteq \omega$ for $\alpha \le \mathfrak{b}$ by recursion, with $A_\beta \subseteq^* A_\alpha$ for $\alpha < \beta$. Let $A_0 = \omega$. Given $A_\alpha$, choose an infinite $A_{\alpha + 1} \subseteq A_\alpha$ with
 $$ f_\alpha(a) < a' \quad \text{for all consecutive elements } a < a' \text{ of } A_{\alpha + 1} . $$ {#eq:itma-gaps}
@@ -41,7 +41,7 @@ So $f_\alpha \le^* g$ for all $\alpha < \mathfrak{b}$. But the set of the $f_\al
 *$\mathfrak{d} \le 2^{\aleph_0}$.* The set $\omega^\omega$ is dominating.
 :::
 
-Under CH all five signs $\le$ are equalities. Under MA they are equalities except the first.
+Under CH all five signs $\le$ are equalities. Under MA the last four are.
 
 ::: proposition prop:itma-ma-characteristics (The four cardinals under MA)
 $\mathrm{MA}(\kappa)$ implies $\kappa < \mathfrak{p}$. So under $\mathrm{MA}$ we have $\mathfrak{p} = \mathfrak{t} = \mathfrak{b} = \mathfrak{d} = 2^{\aleph_0}$.
@@ -106,11 +106,11 @@ So MM implies PFA, and PFA implies $\mathrm{MA}(\aleph_1)$. We state without pro
 - If ZFC with "there is a supercompact cardinal" is consistent, then so are ZFC with PFA (Baumgartner, using Shelah's theory of proper forcing) and ZFC with MM [@foremanmagidorshelah1988]. A supercompact cardinal is much larger than the measurable cardinals of Chapter 10.
 - MM implies $2^{\aleph_0} = \aleph_2$ [@foremanmagidorshelah1988]. Todorčević and Veličković showed that PFA is enough for this; see the survey [@moore2010].
 
-Therefore both axioms refute CH and fix the value of the continuum. Asperó and Schindler proved that a stronger form of MM, called $\mathrm{MM}^{++}$, implies the axiom $(*)$ of Woodin [@asperoschindler2021]. Both had been proposed as natural axioms with $2^{\aleph_0} = \aleph_2$, and before this theorem it was not known whether they are compatible. Whether one should accept such an axiom is a question that no proof in ZFC can settle.
+Therefore both axioms refute CH and fix the value of the continuum. Asperó and Schindler proved that a stronger form of MM, called $\mathrm{MM}^{++}$, implies the axiom $(*)$ of Woodin [@asperoschindler2021]. This answered a question of the 1990s about two axioms that both give $2^{\aleph_0} = \aleph_2$.
 
 ::: check chk:itma-characteristics
 1. Find a pseudo-intersection of the family of the sets $B_m = \{k : 2^m \text{ divides } k\}$, for $m \in \omega$.
 2. In the step $\mathfrak{t} \le \mathfrak{b}$, why do we take the second element of $A$ above $n$, and not the first?
-3. In a model with $\mathfrak{b} = \aleph_2$, can CH be true? Can there be a Suslin line for the reasons given in this section?
+3. Can CH be true in a model with $\mathfrak{b} = \aleph_2$? What are $\mathfrak{p}$ and $\mathfrak{t}$ in the Cohen model of the table?
 4. Which of the axioms $\mathrm{MA}$, PFA and MM are consistent with CH, if ZFC is consistent?
 :::
