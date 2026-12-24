@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:tihi-copy {level=1}
-A machine as in @def:tihi-machine writes the word $xx$ on its output tape. Describe such a machine, and count its steps exactly for an input of length $n$. How many steps does a machine need at least?
+A machine as in @def:tihi-machine writes the word $xx$ on its output tape. Describe one and count its steps exactly for an input of length $n$. How many steps does a machine need at least?
 :::
 
 ::: exercise exr:tihi-cube {level=1}
@@ -50,7 +50,7 @@ Let $K$ be any EXP-complete set. Show that $K \notin \mathrm{P}$. Then show more
 :::
 
 ::: exercise exr:tihi-np-fixed {level=2}
-Suppose that $\mathrm{NP} \subseteq \mathrm{DTIME}(n^{10})$. Show that $\mathrm{P} \neq \mathrm{NP}$. So a very good result for all of $\mathrm{NP}$ would separate the two classes, although it is an upper bound.
+Suppose that $\mathrm{NP} \subseteq \mathrm{DTIME}(n^{10})$. Show that $\mathrm{P} \neq \mathrm{NP}$. So an upper bound can separate the two classes.
 :::
 
 ::: exercise exr:tihi-one-tape-speedup {level=3}
@@ -70,8 +70,7 @@ Prove $\mathrm{NTIME}(n^2) \neq \mathrm{NTIME}(n^3)$ by the method of Cook, with
 :::
 
 ::: exercise exr:tihi-crossing {level=4 source=hartmanis1968}
-Prove @thm:tihi-regular. Let $M$ be a machine with one tape and $q$ states that decides $A$ in time $T(n) = o(n \log n)$. The crossing sequence at a border between two cells is the list of the states in which the head crosses the border.
-
+Prove @thm:tihi-regular. Let $M$ be a machine with one tape and $q$ states that decides $A$ in time $T(n) = o(n \log n)$. 
 1. Let $w = w_1 w_2 w_3$ with $w_1, w_2 \neq \varepsilon$, and let the crossing sequences on $w$ at the two ends of $w_2$ be equal. Show that $M$ on $w_1 w_3$ gives the same answer, and that all other borders outside $w_2$ keep their crossing sequences.
 2. Suppose that there are words with arbitrarily long crossing sequences. For each number $K$ take a shortest word $w$ on which a crossing sequence has a length of at least $K$. Show that each crossing sequence occurs at most twice at the $n$ borders to the right of the letters of $w$. Derive a contradiction to $T(n) = o(n \log n)$.
 3. So all crossing sequences have a length of at most $K$ for some $K$. For a word $u$, consider the set of all words $v$ with $uv \in A$. Show that there are only finitely many different such sets, and that $A$ is regular.
@@ -82,7 +81,7 @@ Let the head of $M$ go left or right with probability $\frac12$ each, at random 
 :::
 
 ::: exercise exr:tihi-lean {level=2 lean=true}
-Let $e(0), e(1), e(2), \dots$ be a list of decidable sets of numbers, given by one computable function of two variables. Prove in Lean that some decidable set is not in the list. This is the diagonal argument without a clock.
+Let $e(0), e(1), e(2), \dots$ be a list of decidable sets of numbers, given by one computable function of two variables. Prove in Lean, by a diagonal argument, that some decidable set is not in the list.
 
 ```lean
 import Mathlib.Computability.Partrec

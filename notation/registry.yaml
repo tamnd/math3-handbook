@@ -1329,6 +1329,8 @@ symbols:
     volume: S22
     concept: data-residual
     local:
+      - scope: D14/01-time-hierarchy
+        meaning: the excess of the zone i, in the simulation of Hennie and Stearns
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
@@ -15381,3 +15383,35 @@ symbols:
   - latex: 'x_A'
     meaning: 'the sign vector of a subset A of [4p] with 2p elements, with an entry 1 for each element of A and an entry -1 for the others'
     volume: D7
+  # D14 Computational Complexity, Chapter 1
+  - latex: '\mathrm{DTIME}(.)'
+    meaning: the sets that a machine with several tapes decides in time O(T(n)), as \mathrm{DTIME}(T)
+    concept: multitape-time-class
+    volume: D14
+  - latex: '\operatorname{bin}(.)'
+    meaning: the binary numeral of a positive integer m, as \operatorname{bin}(m)
+    volume: D14
+  - latex: '\mathrm{E}'
+    meaning: the sets that a machine decides in time 2^{O(n)}
+    concept: complexity-class-exp
+    volume: D14
+  - latex: '\mathrm{EXP}'
+    meaning: the sets that a machine decides in time 2^{p(n)} for a polynomial p
+    concept: complexity-class-exp
+    volume: D14
+  - latex: 'K_{\mathrm{EXP}}'
+    meaning: the bounded halting problem with the time in binary, which is EXP-complete
+    concept: complexity-class-exp
+    volume: D14
+  - latex: '\mathrm{NTIME}(.)'
+    meaning: the sets that a nondeterministic machine decides in time O(T(n)), as \mathrm{NTIME}(T)
+    concept: ntime-class
+    volume: D14
+  - latex: '\mathrm{NE}'
+    meaning: the sets that a nondeterministic machine decides in time 2^{O(n)}
+    concept: ntime-class
+    volume: D14
+  - latex: '\mathrm{NEXP}'
+    meaning: the sets that a nondeterministic machine decides in time 2^{p(n)} for a polynomial p
+    concept: ntime-class
+    volume: D14

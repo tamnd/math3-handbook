@@ -11,8 +11,6 @@ import "math/bits"
 // Blank is the blank symbol.
 const Blank = '_'
 
-// region tape
-
 // Tape is one simulated tape. A zone is the list of the symbols in its full blocks,
 // and the symbol nearest to cell 0 is the first.
 type Tape struct {
@@ -23,6 +21,8 @@ type Tape struct {
 	Last        []int    // Last[v] counts the rounds in which zone v is the last
 	input       []byte   // the symbols of the start that no zone holds yet
 }
+
+// region tape
 
 // Move does one round: the head moves by d, which is -1, 0 or 1, and then come the carries.
 func (z *Tape) Move(d int) {
