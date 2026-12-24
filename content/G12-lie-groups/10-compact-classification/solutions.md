@@ -57,7 +57,7 @@ title: Solutions
 :::
 
 ::: answer chk:ccls-computing
-1. The matrix $(2\ 0)$ has the diagonal entry $2$, so $\pi_1 \cong \mathbb{Z}/2 \times \mathbb{Z}$. The matrix $(1\ 1)$ has the entry $1$, so $Z(G) \cong U(1)$. The root is not a multiple, and the coroot is twice $(1, 0)$. So this is $SO(3) \times U(1)$.
+1. The matrix $(2\ 0)$ has the diagonal entry $2$, so $\pi_1 \cong \mathbb{Z}/2 \times \mathbb{Z}$. The matrix $(1\ 1)$ has the entry $1$, so $Z(G) \cong U(1)$. The root is not $m$ times an element of its lattice for any $m \ge 2$, and the coroot is twice $(1, 0)$. So this is $SO(3) \times U(1)$.
 2. There are no rows. So it returns $\pi_1 \cong \mathbb{Z}^r$ and $Z(G) \cong U(1)^r$.
 3. The subgroup that fixes $e_1$ and $e_2$ is $SU(2)$, so the dimension is $3$.
 :::

@@ -81,7 +81,7 @@ So the angles $(\theta_1, \dots, \theta_n)$, in a random order, have the density
 The density of the two angles of a random matrix of $U(2)$, on the square $[0, 2\pi]^2$ whose opposite sides are glued. It is $0$ on the diagonal $\theta_1 = \theta_2$ and largest for $\theta_1 = \theta_2 \pm \pi$. The points are the angles of $400$ random matrices, each with its two angles in a random order.
 :::
 
-Let $0 < \varepsilon < \pi$. The angle $\psi$ between the two eigenvalues of a random matrix of $U(2)$ has the density $\frac{1}{2\pi}(1 - \cos\psi)$ on $[-\pi, \pi]$. So the probability that $|\psi| < \varepsilon$ is $\frac1\pi(\varepsilon - \sin\varepsilon)$, which is about $\frac{\varepsilon^3}{6\pi}$ for a small $\varepsilon$. For two independent points it is $\frac\varepsilon\pi$. One says that the eigenvalues repel each other (@fig:wint-spacing).
+Let $0 < \varepsilon < \pi$. The difference $\psi$ of the angles of the two eigenvalues of a random matrix of $U(2)$ has the density $\frac{1}{2\pi}(1 - \cos\psi)$ on $[-\pi, \pi]$. So the probability that $|\psi| < \varepsilon$ is $\frac1\pi(\varepsilon - \sin\varepsilon)$, which is about $\frac{\varepsilon^3}{6\pi}$ for a small $\varepsilon$. For two independent points it is $\frac\varepsilon\pi$. One says that the eigenvalues repel each other (@fig:wint-spacing).
 
 ::: figure fig:wint-spacing {fig=g12-wint-spacing width=0.95}
 Left: the $20$ eigenvalues of one random matrix of $U(20)$. Right: $20$ independent random points. The eigenvalues are spread more evenly.

@@ -59,10 +59,10 @@ A set with $m$ members has $2^m$ subsets, so $|V_{n+1}| = 2^{|V_n|}$, and $|V_n|
 ::: lean prop:cum-stage-sizes
 :::
 
-The sizes grow as a tower of powers of $2$. @fig:cum-stage-sizes plots them on a scale on which a tower becomes a line. The stage $V_6$ has $2^{65536}$ members, a number with 19729 decimal digits.
+The sizes grow as a tower of powers of $2$. @fig:cum-stage-sizes plots $\log_2 \log_2 |V_n|$, because the sizes themselves are too far apart for one picture. The stage $V_6$ has $2^{65536}$ members, a number with 19729 decimal digits.
 
 ::: figure fig:cum-stage-sizes {fig=f3-cum-stage-sizes width=0.7}
-The sizes $|V_n|$ for $2 \le n \le 5$, plotted as $\log_2 \log_2 |V_n|$. The values $0, 1, 2, 4$ double at each step, so on this scale the tower $2, 4, 16, 65536$ grows by a factor of $2$ at each step.
+The sizes $|V_n|$ for $2 \le n \le 5$, plotted as $\log_2 \log_2 |V_n|$. After the first value $0$, the values $1, 2, 4$ double at each step, so on this scale the tower $4, 16, 65536$ grows by a factor of $2$ at each step.
 :::
 
 The proof of @prop:cum-stage-sizes is also an algorithm. It lists the codes of the members of $V_{n+1}$ from those of $V_n$: each subset of $V_n$ gives one code.

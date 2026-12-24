@@ -14101,6 +14101,146 @@
   home: N20/08-currents/08-curr-flat-norm
   prerequisites: [geometric-current, current-mass, integral-current]
   mathlib: none
+- id: sharp-isoperimetric-inequality
+  term:
+    en: sharp isoperimetric inequality
+    vi: bất đẳng thức đẳng chu với hằng số tốt nhất
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [finite-perimeter-set, isoperimetric-inequality, steiner-symmetrization]
+  mathlib: none
+- id: knothe-map
+  term:
+    en: Knothe map
+    vi: ánh xạ Knothe
+  forms:
+    en: [Knothe maps]
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: brunn-minkowski-inequality
+  term:
+    en: Brunn-Minkowski inequality
+    vi: bất đẳng thức Brunn-Minkowski
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [lebesgue-measure, am-gm-inequality]
+  mathlib: none
+- id: prekopa-leindler-inequality
+  term:
+    en: Prékopa-Leindler inequality
+    vi: bất đẳng thức Prékopa-Leindler
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [brunn-minkowski-inequality]
+  mathlib: none
+- id: radial-rearrangement
+  term:
+    en: symmetric decreasing rearrangement
+    vi: bản sắp xếp lại giảm đối xứng
+  forms:
+    en: [symmetric decreasing rearrangements]
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [distribution-function-measurable, decreasing-rearrangement]
+  mathlib: none
+- id: polya-szego-inequality
+  term:
+    en: Pólya-Szegő inequality
+    vi: bất đẳng thức Pólya-Szegő
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [radial-rearrangement, sharp-isoperimetric-inequality]
+  mathlib: none
+- id: wulff-shape
+  term:
+    en: Wulff shape
+    vi: hình Wulff
+  forms:
+    en: [Wulff shapes]
+    vi: []
+  home: N20/07-sharp-isoperimetry/08-isop-neighbors
+  prerequisites: [convex-function, finite-perimeter-set]
+  mathlib: none
+- id: deformation-theorem
+  term:
+    en: deformation theorem
+    vi: định lý biến dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/02-fefl-deformation
+  prerequisites: [normal-current, integral-current, flat-norm]
+  mathlib: none
+- id: closure-theorem-currents
+  term:
+    en: closure theorem
+    vi: định lý đóng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [integral-current, slice-of-current, bv-function-domain]
+  mathlib: none
+- id: federer-fleming-compactness
+  term:
+    en: Federer-Fleming compactness theorem
+    vi: định lý compact Federer-Fleming
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [closure-theorem-currents, deformation-theorem, flat-norm]
+  mathlib: none
+- id: mass-minimizing-current
+  term:
+    en: mass-minimizing current
+    vi: dòng cực tiểu hóa khối lượng
+  forms:
+    en: [mass-minimizing currents]
+    vi: []
+  home: N20/09-federer-fleming/07-fefl-plateau
+  prerequisites: [integral-current, current-mass]
+  mathlib: none
+- id: calibration
+  term:
+    en: calibration
+    vi: dạng định cỡ
+  forms:
+    en: [calibrations]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, closed-form, mass-minimizing-current]
+  mathlib: none
+- id: calibrated-current
+  term:
+    en: calibrated current
+    vi: dòng được định cỡ
+  forms:
+    en: [calibrated currents]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [calibration, current-mass]
+  mathlib: none
+- id: wirtinger-comass-inequality
+  term:
+    en: Wirtinger's inequality for forms
+    vi: bất đẳng thức Wirtinger cho dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, exterior-power, calibration]
+  mathlib: none
 - id: varifold
   term:
     en: varifold

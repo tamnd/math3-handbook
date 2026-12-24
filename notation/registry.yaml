@@ -2703,6 +2703,8 @@ symbols:
         meaning: 'the differential operator \partial/\partial z_1 \partial/\partial w_2 - \partial/\partial z_2 \partial/\partial w_1 on polynomials in z and w'
       - scope: G12/09-weyl-formulas
         meaning: 'the Casimir operator of a compact Lie group with an invariant scalar product, \Omega f = X_1(X_1 f) + ... + X_d(X_d f)'
+      - scope: N20/09-federer-fleming
+        meaning: 'the 2-form dx^1 \wedge dy^1 + ... + dx^k \wedge dy^k on \mathbb{C}^k'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -3219,6 +3221,9 @@ symbols:
     concept: taylor-polynomial
     volume: N1
     local:
+      - scope: N20/09-federer-fleming
+        meaning: 'the slice of a normal current T over the point y by a coordinate projection, a finite signed measure'
+        concept: slice-of-current
       - scope: G9/08-cobordism
         meaning: 'the Thom space T_{k,N} of the tautological bundle on the k-planes in the space of dimension N'
       - scope: C3/10-arnoldi-lanczos
@@ -10434,6 +10439,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: N20/07-sharp-isoperimetry
+        meaning: 'the Wulff shape of a weight f on the unit sphere'
       - scope: N12/11-trace-ideals-weyl-law
         meaning: the function |V|^{1/2} for a potential V <= 0
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
@@ -13295,6 +13302,9 @@ symbols:
     meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$
     concept: class-number-field
     volume: T2
+    local:
+      - scope: N20/07-sharp-isoperimetry
+        meaning: 'the support function of a convex set K'
   - latex: '\mathcal{O}_{K,S}'
     meaning: the ring of S-integers of $K$ for a finite set $S$ of primes
     concept: s-integers
@@ -15329,6 +15339,21 @@ symbols:
     meaning: 'the variation of a function u in an open set V, as \lvert Du \rvert(V); the total variation of the vector measure Du'
     concept: bv-function-domain
     volume: N20
+  # N20 Geometric Measure Theory, Chapter 7
+  - latex: 'E^s'
+    meaning: 'the Steiner symmetrization of a set E in the direction of the last coordinate'
+    concept: steiner-symmetrization
+    volume: N20
+  - latex: 'u^*'
+    meaning: 'the symmetric decreasing rearrangement of a function u'
+    concept: radial-rearrangement
+    volume: N20
+  - latex: '\operatorname{div}_E X'
+    meaning: 'the tangential divergence of a field X on the reduced boundary of a set E'
+    volume: N20
+  - latex: 'P_f(E)'
+    meaning: 'the perimeter of a set E with the weight f(\nu_E)'
+    volume: N20
   # G9 Differential Topology, Chapter 8
   - latex: '\mathfrak{N}_{.}'
     meaning: 'the group of the closed n-manifolds up to cobordism, as \mathfrak{N}_n, and the cobordism ring \mathfrak{N}_*'
@@ -15457,6 +15482,14 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
+  # N20 Geometric Measure Theory, Chapter 9
+  - latex: 'M\nu'
+    meaning: 'the maximal function of a finite measure \nu on \mathbb{R}^m'
+    volume: N20
+  - latex: '\mathcal{I}_m(., .)'
+    meaning: 'the integral currents of dimension m with support in the ball B and with the sum of the masses of T and \partial T at most K, as \mathcal{I}_m(B, K)'
+    concept: integral-current
+    volume: N20
   # N20 Geometric Measure Theory, Chapter 10
   - latex: '\mathbf{v}(M, \theta)'
     meaning: 'the varifold of a rectifiable set M with the multiplicity \theta'

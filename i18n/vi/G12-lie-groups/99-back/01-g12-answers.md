@@ -1,7 +1,7 @@
 ---
 title: "Đáp án bài kiểm tra"
 source: content/G12-lie-groups/99-back/01-g12-answers.md
-source_hash: "4c31bafa"
+source_hash: "4f6cb866"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,4 +25,4 @@ reviewed_by: ""
 13. Phép thế $x = cu$ cho $dx/x = du/u$, và $x$ chạy qua $cA$ khi $u$ chạy qua $A$. Ta được $\mu([a, b]) = \ln(b/a)$. Đó là một độ đo Haar của nhóm $(0, \infty)$ với phép nhân. (N6, các Mục 11.3 và 12.7.)
 14. Hàm dưới dấu tích phân liên tục với giá compact trong $(0, \infty)^2$, nên định lý Fubini cho phép ta chọn thứ tự. Với $y$ cố định, tích phân trong theo $x$ là $\int f(x) \, dx/x$ theo câu 13, và nó không phụ thuộc vào $y$. (N6, các Mục 7.4 và 12.7.)
 15. Nhân $k(s, t) = (1 + 2\cos(s - t))/2\pi$ bình phương khả tích trên hình vuông, nên $K$ compact. Nhân này thực và đối xứng theo $s$ và $t$, nên $K$ tự liên hợp. Vì $1 + 2\cos u = 1 + e^{iu} + e^{-iu}$, toán tử đưa $e^{int}$ đến chính nó với $n = 0, 1, -1$ và đến 0 với các $n$ khác. Vậy các trị riêng là 1, với một không gian riêng có số chiều 3, và 0. (N7, các Mục 10.2 và 10.5.)
-16. Nếu $E$ vô hạn chiều, nó chứa các vectơ trực chuẩn $e_1, e_2, \dots$. Khi đó $|Te_m - Te_n| = |\lambda|\sqrt2$ với $m \ne n$, và không phần nào của dãy $Te_n$ hội tụ, điều mà một toán tử compact $T$ không cho phép. Với $x \in E$, ta có $T(Sx) = S(Tx) = \lambda Sx$, nên $Sx \in E$. (N7, các Mục 9.2 và 9.6.)
+16. Nếu $E$ vô hạn chiều, nó chứa các vectơ trực chuẩn $e_1, e_2, \dots$. Khi đó $|Te_m - Te_n| = |\lambda|\sqrt2$ với $m \ne n$, và không dãy con nào của $Te_n$ hội tụ, điều mà một toán tử compact $T$ không cho phép. Với $x \in E$, ta có $T(Sx) = S(Tx) = \lambda Sx$, nên $Sx \in E$. (N7, các Mục 9.2 và 9.6.)

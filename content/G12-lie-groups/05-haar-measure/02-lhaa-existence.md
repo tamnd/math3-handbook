@@ -67,7 +67,7 @@ N6 states the same theorem for all locally compact groups (@thm:rmk-haar). For t
 
 Why did no sign appear? The maps $L_g$ preserve $\omega$ and the orientation that it defines. A right translation can reverse this orientation, for example the one by a reflection in $O(2)$. But $|\omega|$ contains only absolute values, so such a map changes the measure by a positive factor. Section 5.3 finds this factor.
 
-From now on $\mu_G$ is a left Haar measure on $G$. If $G$ is compact, we choose the one with $\mu_G(G) = 1$. If $G$ is discrete and infinite, we take the number of the elements. In an integral over $G$ we also write $dg$ for $d\mu_G(g)$.
+From now on $\mu_G$ is a left Haar measure on $G$. If $G$ is compact, we choose the one with $\mu_G(G) = 1$. If $G$ is discrete and infinite, we take the counting measure. In an integral over $G$ we also write $dg$ for $d\mu_G(g)$.
 
 ::: check chk:lhaa-existence
 1. Where does the proof of part 2 use that the measures are σ-finite?

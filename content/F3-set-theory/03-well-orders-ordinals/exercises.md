@@ -80,7 +80,7 @@ This exercise gives a second proof of @thm:wo-comparison, by way of the ordinals
 :::
 
 ::: exercise exr:wo-embed-in-q {level=3}
-A linear order is *dense* if between two elements there is a third, and it has *no end points* if it has no least and no greatest element. Let $A$ and $B$ be countable dense linear orders with no end points. Prove that $A \cong B$. List $A$ as $a_0, a_1, \dots$ and $B$ as $b_0, b_1, \dots$, and build an isomorphism in steps, as in the proof of @thm:wo-countable-in-q. At even steps give the first $a_i$ not yet matched a partner in $B$; at odd steps give the first $b_j$ not yet matched a partner in $A$. Conclude that $\mathbb{Q} \cong \mathbb{Q} \cap (0, 1)$.
+A linear order is *dense* if between two elements there is a third, and it has *no end points* if it has no least and no greatest element. Let $A$ and $B$ be nonempty countable dense linear orders with no end points. Prove that $A \cong B$. List $A$ as $a_0, a_1, \dots$ and $B$ as $b_0, b_1, \dots$, and build an isomorphism in steps, as in the proof of @thm:wo-countable-in-q. At even steps give the first $a_i$ not yet matched a partner in $B$; at odd steps give the first $b_j$ not yet matched a partner in $A$. Conclude that $\mathbb{Q} \cong \mathbb{Q} \cap (0, 1)$.
 :::
 
 ::: exercise exr:wo-bounded {level=3}

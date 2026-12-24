@@ -69,7 +69,7 @@ For hereditarily finite sets, the pair is a computation on codes. If $a$ and $b$
 3. coordinates($[s, p]$): $a$ = the one member of $s$, $b$ = the one member of $p$ that is not in $s$; return $(a, b)$
 :::
 
-The code of the pair is $2^s + 2^p$, which for $b$ near 64 has more than $2^{63}$ digits. So `KPair` in the package examples/F3/hfset returns the codes of the two members of the pair, and not the code of the pair.
+The code of the pair is $2^s + 2^p$, which for $b$ near 64 has more than $2^{63}$ binary digits. So `KPair` in the package examples/F3/hfset returns the codes of the two members of the pair, and not the code of the pair.
 
 ```go file=examples/F3/hfset/hfset.go region=pair
 s := uint64(1) << a // the code of {a}
