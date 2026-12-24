@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:mcp-problem
 1. The projection is $\frac12 (e_1 + e_2)(e_1 + e_2)^{\mathsf T}$, so $\lVert P_{\mathcal U} e_1 \rVert^2 = \lVert P_{\mathcal U} e_2 \rVert^2 = \frac12$ and the other two are 0. The coherence is $\frac41 \cdot \frac12 = 2$.
 2. By the union bound it is at most $100 \cdot 0.95^{100} \approx 0.59$.
-3. The matrix $x e_1^{\mathsf T}$ with $x = (1, \dots, 1)$ has a column space of coherence 1, but its row space is the span of $e_1$, with the largest coherence. All its entries lie in column 1. If no sample falls in column 1, it looks like 0, as in part 1 of @prop:mcp-unrecoverable. Transposing exchanges the two spaces, so both need the condition.
+3. The matrix $x e_1^{\mathsf T}$ with $x = (1, \dots, 1)$ has a column space of coherence 1, but its row space is the span of $e_1$, with the largest coherence. All its nonzero entries lie in column 1. If no sample falls in column 1, it looks like 0, as in part 1 of @prop:mcp-unrecoverable. Transposing exchanges the two spaces, so both need the condition.
 :::
 
 ::: answer chk:mcp-soft-impute
@@ -72,7 +72,7 @@ and the rows $u_i$ appear in separate terms. Term $i$ is a quadratic in $u_i$ wi
 :::
 
 ::: solution exr:mcp-trace-subgradient
-All singular values of $U V^{\mathsf T}$ are 1, so for each $B$ the trace inequality gives $\langle U V^{\mathsf T}, B \rangle \le \sum_i \sigma_i(B) = \lVert B \rVert_*$. Also $\langle U V^{\mathsf T}, X \rangle = \operatorname{tr}(V U^{\mathsf T} U \Sigma V^{\mathsf T}) = \operatorname{tr} \Sigma = \lVert X \rVert_*$. So $\lVert X \rVert_* + \langle U V^{\mathsf T}, B - X \rangle = \langle U V^{\mathsf T}, B \rangle \le \lVert B \rVert_*$ for all $B$.
+All nonzero singular values of $U V^{\mathsf T}$ are 1, so for each $B$ the trace inequality gives $\langle U V^{\mathsf T}, B \rangle \le \sum_i \sigma_i(B) = \lVert B \rVert_*$. Also $\langle U V^{\mathsf T}, X \rangle = \operatorname{tr}(V U^{\mathsf T} U \Sigma V^{\mathsf T}) = \operatorname{tr} \Sigma = \lVert X \rVert_*$. So $\lVert X \rVert_* + \langle U V^{\mathsf T}, B - X \rangle = \langle U V^{\mathsf T}, B \rangle \le \lVert B \rVert_*$ for all $B$.
 :::
 
 ::: solution exr:mcp-psd-trace

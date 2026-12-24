@@ -15,7 +15,7 @@ is a **Dirichlet character** modulo $q$.
 ::: lean def:fagr-dirichlet-character
 :::
 
-A [[dirichlet-character|Dirichlet character]] has the period $q$, and $\chi(mn) = \chi(m)\chi(n)$ for all integers $m, n$: if one of them has a common factor with $q$, then so does $mn$, and both sides are $0$. By @eq:fagr-dual-size there are $\varphi(q)$ Dirichlet characters modulo $q$. The one that comes from the trivial character is $\chi_0$. It has the value $1$ at the $n$ with $\gcd(n, q) = 1$ and $0$ at the others.
+A [[dirichlet-character|Dirichlet character]] has the period $q$, and $\chi(mn) = \chi(m)\chi(n)$ for all integers $m, n$: if one of them has a common factor greater than $1$ with $q$, then so does $mn$, and both sides are $0$. By @eq:fagr-dual-size there are $\varphi(q)$ Dirichlet characters modulo $q$. The one that comes from the trivial character is $\chi_0$. It has the value $1$ at the $n$ with $\gcd(n, q) = 1$ and $0$ at the others.
 
 ::: example ex:fagr-mod-five (The characters modulo 5)
 The powers of $2$ modulo $5$ are $2^0 = 1$, $2^1 = 2$, $2^2 = 4$, $2^3 = 3$, and $2^4 = 1$ again. So $m \mapsto 2^m$ is an isomorphism from $\mathbb{Z}/4\mathbb{Z}$ to $(\mathbb{Z}/5\mathbb{Z})^\times$. By @prop:fagr-cyclic-characters the characters are given by $\chi_k(2^m) = i^{km}$ for $k = 0, 1, 2, 3$:

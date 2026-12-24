@@ -79,7 +79,7 @@ One invariant circle that goes around the cylinder is a wall. Its copies under $
 
 ## The theorem of Moser
 
-::: theorem thm:kam-twist (Twist theorem)
+::: theorem thm:kam-twist (Twist theorem) {lean="none: the book quotes the theorem without a proof, and Mathlib does not have it"}
 Let $\alpha \colon [a, b] \to \mathbb{R}$ be smooth with $\alpha' \ne 0$, and let
 $$ f_\varepsilon(\theta, r) = \bigl( \theta + \alpha(r) + \varepsilon F(\theta, r) , \; r + \varepsilon G(\theta, r) \bigr) $$ {#eq:kam-twist}
 with $F$ and $G$ smooth and of period $2\pi$ in $\theta$. They may also depend smoothly on $\varepsilon$. Suppose that each closed curve around the annulus that is close to a circle $r = \text{const}$ meets its image under $f_\varepsilon$. Let $\beta$ lie strictly between $\alpha(a)$ and $\alpha(b)$, and let $(\beta, 2\pi)$ be Diophantine. Then for small $\varepsilon > 0$ there is a closed invariant curve around the annulus, close to $\alpha(r) = \beta$, on which $f_\varepsilon$ is a rotation by $\beta$ in a suitable angle.

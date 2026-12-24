@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/12-line-integrals/solutions.md
-source_hash: "e8b4f05d"
+source_hash: "e6a42de4"
 translator: agent
 reviewed_by: ""
 ---
@@ -143,7 +143,7 @@ around (-0.60, 0.00): estimate -0.000000  rounded 0
 1. Theo quy tắc dây chuyền, $\frac{d}{dt} f(\boldsymbol{\gamma}(t)) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$, và $\boldsymbol{\gamma}'(t) = \nabla f(\boldsymbol{\gamma}(t))$.
 2. Đường cong thuộc lớp $C^1$, vì $\boldsymbol{\gamma}' = \nabla f(\boldsymbol{\gamma})$ liên tục. Theo @thm:gradient-theorem và phần 1,
 $$ 0 = f(\boldsymbol{\gamma}(b)) - f(\boldsymbol{\gamma}(a)) = \int_a^b \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \, dt . $$
-Hàm dưới dấu tích phân liên tục và không âm, nên nó bằng 0 tại mỗi $t$: nếu nó dương tại một điểm, thì nó dương trên một khoảng nhỏ, và tích phân sẽ dương. Vậy $\boldsymbol{\gamma}'(t) = \mathbf{0}$ với mọi $t$, và $\boldsymbol{\gamma}$ là hằng theo định lý giá trị trung bình áp dụng cho từng tọa độ.
+Hàm dưới dấu tích phân liên tục và không âm, nên nó bằng 0 tại mỗi $t \in [a, b]$: nếu nó dương tại một điểm, thì nó dương trên một khoảng nhỏ, và tích phân sẽ dương. Vậy $\boldsymbol{\gamma}'(t) = \mathbf{0}$ với mọi $t \in [a, b]$, và $\boldsymbol{\gamma}$ là hằng trên $[a, b]$ theo định lý giá trị trung bình áp dụng cho từng tọa độ.
 3. Các đường tròn là các đường dòng đóng không phải hằng. Vậy trường quay không phải là một gradient trên bất kỳ tập mở nào chứa một đường tròn như vậy. Điều này phù hợp với @ex:li-test.
 :::
 

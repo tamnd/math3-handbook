@@ -16,7 +16,7 @@ $$ E\big(Y^0 - \hat f(x_0)\big)^2 = \sigma^2 + \big(f(x_0) - E \hat f(x_0)\big)^
 ::: proof
 Put $c = \hat f(x_0)$ and $m = f(x_0)$. For all real numbers,
 $$ (y - c)^2 = (y - m)^2 + 2(y - m)(m - c) + (m - c)^2 . $$
-With $y = Y^0$ we have $y - m = \varepsilon^0$. The mean of $(y - m)^2$ is $\sigma^2$. The factor $m - c$ depends only on the training data, so it is independent of $\varepsilon^0$, and the mean of the middle term is $2\,E\varepsilon^0\,E(m - c) = 0$. The last term is the mean squared error of $c$ as an estimator of $m$. By @thm:pest-bias-variance it is $\operatorname{Var} c + (m - E c)^2$.
+With $y = Y^0$ we have $y - m = \varepsilon^0$. The mean of $(y - m)^2$ is $\sigma^2$. The factor $m - c$ depends only on the training data, so it is independent of $\varepsilon^0$, and the mean of the middle term is $2\,E\varepsilon^0\,E(m - c) = 0$. The mean of the last term is the mean squared error of $c$ as an estimator of $m$. By @thm:pest-bias-variance it is $\operatorname{Var} c + (m - E c)^2$.
 :::
 
 ::: lean thm:msel-bias-variance

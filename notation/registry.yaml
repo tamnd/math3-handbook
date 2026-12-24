@@ -162,14 +162,14 @@ symbols:
         meaning: a norm on a vector space over a valued field
       - scope: G12/12-lattices
         meaning: 'the distance of a real number from the nearest integer, and for a matrix the operator norm'
-      - scope: N20/10-varifolds-allard
-        meaning: 'the weight of a varifold V, as \lVert V \rVert, a Radon measure'
-        concept: varifold
       - scope: T8
         meaning: 'the distance from a real number x to the nearest integer, as \lVert x \rVert'
       - scope: N20/08-currents
         meaning: 'the comass of an m-covector \varphi, as \lVert \varphi \rVert, the mass norm of an m-vector \xi, as \lVert \xi \rVert, and the mass measure of a current T, as \lVert T \rVert'
         concept: comass
+      - scope: N20/10-varifolds-allard
+        meaning: 'the weight of a varifold V, as \lVert V \rVert, a Radon measure'
+        concept: varifold
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -272,8 +272,6 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
-      - scope: N20
-        meaning: 'the orthogonal projection of R^n onto a linear subspace S, as P_S'
       - scope: P8/09-vc-dimension
         meaning: 'the empirical measure of the sample X_1, \dots, X_N, as P_N'
       - meaning: the path graph with n vertices, as P_n
@@ -314,6 +312,8 @@ symbols:
         meaning: 'the Legendre polynomial of degree l, as P_l'
       - scope: N16/07-spectral-theory
         meaning: 'the orthogonal projection onto the eigenfunctions with the eigenvalue e^{2\pi ia}, as P_a'
+      - scope: N20
+        meaning: 'the orthogonal projection of R^n onto a linear subspace S, as P_S'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -2840,6 +2840,8 @@ symbols:
         meaning: a stationary law
       - scope: N16/10-ergodic-decomposition
         meaning: 'the factor map of a system to its factor'
+      - scope: F9/03-choice-gch-in-l
+        meaning: the collapse of an elementary submodel X onto a transitive set
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -2996,9 +2998,6 @@ symbols:
     concept: graph-edge
     volume: D1
     local:
-      - scope: N20/10-varifolds-allard
-        meaning: 'the tilt excess of a varifold in the ball B(x, r) for the plane T, as E(x, r, T)'
-        concept: tilt-excess
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
@@ -3033,6 +3032,9 @@ symbols:
         meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
       - scope: G17/04-hyperbolic-groups
         meaning: 'the group of all x with xg^mx^{-1} = g^n for some integers m, n that are not 0, as E(g)'
+      - scope: N20/10-varifolds-allard
+        meaning: 'the tilt excess of a varifold in the ball B(x, r) for the plane T, as E(x, r, T)'
+        concept: tilt-excess
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -9545,6 +9547,8 @@ symbols:
     local:
       - scope: N8/07-poisson-summation
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: F9/03-choice-gch-in-l
+        meaning: the formula that defines the canonical well-order of the constructible universe
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -15442,6 +15446,17 @@ symbols:
     meaning: 'the flat norm of an integral current T with integral currents only, as \mathbf{F}_{\mathbb{Z}}(T)'
     concept: flat-norm
     volume: N20
+  # F9 Forcing, Chapter 3
+  - latex: '<_{\mathbf{L}}'
+    meaning: the canonical well-order of the constructible universe, by stage, first formula and first parameters
+    volume: F9
+  - latex: '\# .'
+    meaning: the Ackermann number of a hereditarily finite set x, as \#x
+    volume: F9
+  - latex: '\Diamond'
+    meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
+    concept: diamond-principle
+    volume: F9
   # N20 Geometric Measure Theory, Chapter 10
   - latex: '\mathbf{v}(M, \theta)'
     meaning: 'the varifold of a rectifiable set M with the multiplicity \theta'

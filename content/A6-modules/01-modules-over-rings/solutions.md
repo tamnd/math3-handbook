@@ -103,7 +103,7 @@ By @prop:lmod-iso-matrices, $R^m \cong R^n$ gives matrices over $R$ with $AB = I
 :::
 
 ::: solution exr:lmod-compute-pairs
-The function `CommutingPairClasses(2)` of the package returns $88$ pairs and $28$ classes. By hand: the two scalar matrices commute with all $16$ matrices, and each of the other $14$ matrices has a commutant of dimension $2$, with $4$ elements. So there are $2 \cdot 16 + 14 \cdot 4 = 88$ pairs. The classes can be counted by hand too. Fix $A$ up to conjugacy, among $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ and the companion matrix $C$ of $x^2 + x + 1$. For $A = 0$ and $A = I$, $B$ is any matrix up to conjugacy, which gives $6$ classes each. For the other four, the commutant has $4$ elements, and the invertible elements of the commutant fix each of them under conjugation, which gives $4$ classes each. The total is $6 + 6 + 4 \cdot 4 = 28$.
+The function `CommutingPairClasses(2)` of the package returns $88$ pairs and $28$ classes. By hand: the two scalar matrices commute with all $16$ matrices, and each of the other $14$ matrices has a commutant of dimension $2$, with $4$ elements. So there are $2 \cdot 16 + 14 \cdot 4 = 88$ pairs. The classes can be counted by hand too. Fix $A_1$ up to conjugacy, among $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ and the companion matrix $C$ of $x^2 + x + 1$. For $A_1 = 0$ and $A_1 = I$, $A_2$ is any matrix up to conjugacy, which gives $6$ classes each. For the other four, the commutant has $4$ elements, and the invertible elements of the commutant fix each of them under conjugation, which gives $4$ classes each. The total is $6 + 6 + 4 \cdot 4 = 28$.
 :::
 
 ::: solution exr:lmod-lean-units

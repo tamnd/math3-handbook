@@ -15,7 +15,7 @@ So the orbit is an ellipse with $0 < e < 1$, and its plane is not the plane $x_3
 At the ascending node $\vartheta$ decreases, so $p_\vartheta < 0$ there. Let $r_{\min}$ be the lower turning point, and let
 $$ S = M_3\varphi + \int_\vartheta^{\pi/2}\sqrt{M^2 - \frac{M_3^2}{\sin^2s}}\,ds + \int_{r_{\min}}^r\sqrt{2mE + \frac{2mk}s - \frac{M^2}{s^2}}\,ds . $$ {#eq:hjac-kepler-s}
 
-::: proposition prop:hjac-kepler (The complete integral of the Kepler problem)
+::: proposition prop:hjac-kepler (The complete integral of the Kepler problem) {lean="none: the integrals from the turning points are in Lean, but the angles of the orbit in space are not worked out there"}
 On the set where @eq:hjac-kepler-domain holds, $p_r > 0$ and $p_\vartheta < 0$, the function $S$ is a complete integral with the parameters $(E, M, M_3)$. Let $u$ be the eccentric anomaly, and let $f$ be the angle at the center from the nearest point to the body. Let $\psi$ be the angle from the ascending node to the body, and $h$ the angle from the $x_1$-axis to the node. Then
 $$ \frac{\partial S}{\partial E} = \frac T{2\pi}(u - e\sin u) , \qquad \frac{\partial S}{\partial M} = \psi - f , \qquad \frac{\partial S}{\partial M_3} = h . $$ {#eq:hjac-kepler-derivatives}
 :::
@@ -40,7 +40,7 @@ The running orbit. The curve is a Runge-Kutta solution of Newton's equation. The
 
 The derivative in $E$ grows by $T$ in each period. A better parameter than $E$ turns it into an angle, which grows by $2\pi$.
 
-::: definition def:hjac-delaunay (Delaunay variables)
+::: definition def:hjac-delaunay (Delaunay variables) {lean="none: it needs the angles of the orbit in space from the complete integral of the Kepler problem, which is not in Lean"}
 Let $\mathcal{D}$ be the set of the states $(\mathbf{x}, \mathbf{p})$ of the Kepler problem with $0 < e < 1$ and $\lvert M_3 \rvert < M$. The **Delaunay variables** of a state in $\mathcal{D}$ are the three momenta
 $$ \Lambda = \sqrt{mka} , \qquad M = \lvert\mathbf{M}\rvert , \qquad M_3 , $$ {#eq:hjac-delaunay}
 and three angles modulo $2\pi$. The mean anomaly is $\ell = 2\pi(t - t_0)/T$, where $t_0$ is a time at the nearest point. The angle $g$ goes in the plane of the orbit from the ascending node to the nearest point, and $h$ goes from the $x_1$-axis to the ascending node.
@@ -48,7 +48,7 @@ and three angles modulo $2\pi$. The mean anomaly is $\ell = 2\pi(t - t_0)/T$, wh
 
 In astronomy the momenta are written $L$, $G$ and $H$. Here $L$ is the Lagrangian and $H$ the Hamiltonian function, so we use other letters.
 
-::: proposition prop:hjac-delaunay (The Delaunay map is canonical)
+::: proposition prop:hjac-delaunay (The Delaunay map is canonical) {lean="none: it needs the complete integral of the Kepler problem, which is not in Lean"}
 The map $(\mathbf{x}, \mathbf{p}) \mapsto (\ell, g, h, \Lambda, M, M_3)$ is a canonical diffeomorphism from $\mathcal{D}$ onto $(\mathbb{R}/2\pi\mathbb{Z})^3 \times \{0 < M < \Lambda, \lvert M_3 \rvert < M\}$, with the form $d\ell \wedge d\Lambda + dg \wedge dM + dh \wedge dM_3$. In these variables
 $$ H = -\frac{mk^2}{2\Lambda^2} , \qquad \ell' = \frac{mk^2}{\Lambda^3} = \frac{2\pi}T , $$ {#eq:hjac-delaunay-h}
 and the other five variables are constant.

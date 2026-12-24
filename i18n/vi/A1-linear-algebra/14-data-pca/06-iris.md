@@ -1,7 +1,7 @@
 ---
 title: Một ví dụ và những giới hạn
 source: content/A1-linear-algebra/14-data-pca/06-iris.md
-source_hash: "d4484e1a"
+source_hash: "12b88444"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Tổng các phương sai bằng $4.573$, vết của ma trận $S$ trong @eq:pca
 Tỉ lệ trong phương sai toàn phần của bốn hướng chính của dữ liệu hoa diên vĩ, vẽ bằng các cột, cùng tổng tích lũy vẽ bằng một đường. (a) Dữ liệu gốc tính bằng cm: 92.5%, 5.3%, 1.7%, 0.5%. (b) Dữ liệu đã chuẩn hóa: 73.0%, 22.9%, 3.7%, 0.5%.
 :::
 
-Hướng thứ nhất $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ có hệ số dương ở ba độ dài, và hệ số lớn nhất ở chiều dài cánh hoa. Điểm thành phần chính của nó là một kiểu kích thước của bông hoa, chủ yếu do cánh hoa quyết định. Hướng thứ hai có các hệ số lớn nhất ở hai số đo của đài hoa. @fig:iris-pca vẽ hai điểm thành phần chính đầu tiên của mỗi bông hoa, $z_{i2}$ theo $z_{i1}$. Đây là mặt phẳng tốt nhất của @thm:best-subspace, nhìn thẳng từ phía trước, và nó giữ lại 97.8% phương sai.
+Hướng thứ nhất $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ có hệ số dương ở ba đặc trưng khác chiều rộng đài hoa, và hệ số lớn nhất ở chiều dài cánh hoa. Điểm thành phần chính của nó là một kiểu kích thước của bông hoa, chủ yếu do cánh hoa quyết định. Hướng thứ hai có các hệ số lớn nhất ở hai số đo của đài hoa. @fig:iris-pca vẽ hai điểm thành phần chính đầu tiên của mỗi bông hoa, $z_{i2}$ theo $z_{i1}$. Đây là mặt phẳng tốt nhất của @thm:best-subspace, nhìn thẳng từ phía trước, và nó giữ lại 97.8% phương sai.
 
 ::: figure fig:iris-pca {fig=a1-iris-pca width=0.85}
 150 bông hoa trong mặt phẳng của hai hướng chính đầu tiên: điểm thành phần chính thứ nhất theo chiều ngang, điểm thành phần chính thứ hai theo chiều dọc. Các hình dạng đánh dấu loài: *setosa* (hình tròn đặc), *versicolor* (hình tròn rỗng) và *virginica* (dấu chéo). PCA không dùng đến loài; chỉ riêng điểm thành phần chính thứ nhất đã tách *setosa* ra.
@@ -70,7 +70,7 @@ Cả bốn đặc trưng của hoa diên vĩ đều là độ dài tính bằng 
 
 Dữ liệu đã chuẩn hóa không có đơn vị. Ma trận hiệp phương sai của nó là ma trận các hệ số tương quan,
 $$ R = \begin{bmatrix} 1 & -0.118 & 0.872 & 0.818 \\ -0.118 & 1 & -0.428 & -0.366 \\ 0.872 & -0.428 & 1 & 0.963 \\ 0.818 & -0.366 & 0.963 & 1 \end{bmatrix} , $$
-với các trị riêng $2.918$, $0.914$, $0.147$ và $0.021$. Tổng của chúng bằng $4 = \operatorname{tr} R$. Hướng thứ nhất là $(0.521, -0.269, 0.580, 0.565)$, với các hệ số gần bằng nhau ở ba độ dài, và nó giải thích được 73.0%. Hướng thứ hai là $(0.377, 0.923, 0.024, 0.067)$, gần như chỉ có chiều rộng đài hoa, và nó giải thích được 22.9%. Hình bên phải của @fig:scree-plot cho thấy các tỉ lệ. PCA trên dữ liệu gốc và PCA trên dữ liệu đã chuẩn hóa trả lời những câu hỏi khác nhau, và nói chung không cách nào là cách đúng. @exr:pca-standardized so sánh hai cách này cho hai đặc trưng.
+với các trị riêng $2.918$, $0.914$, $0.147$ và $0.021$. Tổng của chúng bằng $4 = \operatorname{tr} R$. Hướng thứ nhất là $(0.521, -0.269, 0.580, 0.565)$, với các hệ số gần bằng nhau ở ba đặc trưng khác chiều rộng đài hoa, và nó giải thích được 73.0%. Hướng thứ hai là $(0.377, 0.923, 0.024, 0.067)$, gần như chỉ có chiều rộng đài hoa, và nó giải thích được 22.9%. Hình bên phải của @fig:scree-plot cho thấy các tỉ lệ. PCA trên dữ liệu gốc và PCA trên dữ liệu đã chuẩn hóa trả lời những câu hỏi khác nhau, và nói chung không cách nào là cách đúng. @exr:pca-standardized so sánh hai cách này cho hai đặc trưng.
 
 ## Những gì PCA không thấy được
 

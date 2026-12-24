@@ -97,7 +97,7 @@ $A = (1 - a) I + a J$, where $J$ is the matrix of ones, whose eigenvalues are 3,
 ::: solution exr:itm-jacobi-digits
 1. Jacobi: $13.8 / (1 - \cos(\pi/100)) \approx 28{,}000$ steps. Gauss-Seidel: about $14{,}000$. Optimal SOR: about $220$.
 2. $\kappa \approx 4{,}052$, so $\frac{1}{2} \sqrt{4{,}052} \ln(2 \cdot 10^{6}) \approx 462$ steps. The observed count is about three times smaller.
-3. With $n = 9{,}801$: Jacobi about $1.6 \cdot 10^{9}$ flops, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, and conjugate gradients $7 \cdot 10^{7}$ by the bound, or about $2.5 \cdot 10^{7}$ with the observed count. SOR and conjugate gradients are about 50 times cheaper than Gauss-Seidel.
+3. With $n = 9{,}801$: Jacobi about $1.6 \cdot 10^{9}$ flops, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, and conjugate gradients $7 \cdot 10^{7}$ by the bound, or about $2.5 \cdot 10^{7}$ with the observed count. SOR is about 50 times cheaper than Gauss-Seidel, and conjugate gradients are about 30 times cheaper with the observed count.
 :::
 
 ::: solution exr:itm-cg-monotone

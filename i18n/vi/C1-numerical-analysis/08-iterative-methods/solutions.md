@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C1-numerical-analysis/08-iterative-methods/solutions.md
-source_hash: "30b11525"
+source_hash: "f1219e10"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ $A = (1 - a) I + a J$, trong đó $J$ là ma trận gồm toàn số một, có 
 ::: solution exr:itm-jacobi-digits
 1. Jacobi: $13.8 / (1 - \cos(\pi/100)) \approx 28{,}000$ bước. Gauss-Seidel: khoảng $14{,}000$. SOR tối ưu: khoảng $220$.
 2. $\kappa \approx 4{,}052$, nên $\frac{1}{2} \sqrt{4{,}052} \ln(2 \cdot 10^{6}) \approx 462$ bước. Số bước quan sát được nhỏ hơn khoảng ba lần.
-3. Với $n = 9{,}801$: Jacobi khoảng $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, và phương pháp gradient liên hợp $7 \cdot 10^{7}$ theo cận, hoặc khoảng $2.5 \cdot 10^{7}$ với số bước quan sát được. SOR và phương pháp gradient liên hợp rẻ hơn Gauss-Seidel khoảng 50 lần.
+3. Với $n = 9{,}801$: Jacobi khoảng $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, và phương pháp gradient liên hợp $7 \cdot 10^{7}$ theo cận, hoặc khoảng $2.5 \cdot 10^{7}$ với số bước quan sát được. SOR rẻ hơn Gauss-Seidel khoảng 50 lần, và phương pháp gradient liên hợp rẻ hơn khoảng 30 lần với số bước quan sát được.
 :::
 
 ::: solution exr:itm-cg-monotone

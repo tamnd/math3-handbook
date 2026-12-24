@@ -30,7 +30,7 @@ In this chapter $v$ is a prime or $\infty$, and $Q$ is a quadratic form over $\m
 | --- | --- | --- | --- |
 | rank $2$ | signs differ | $2$ and all primes that divide a coefficient | $-d(Q)$ must be a square |
 | rank $3$ | signs differ | $2$ and all primes that divide a coefficient | one place is free |
-| rank $4$ | signs differ | $2$ and all primes that divide a coefficient | a zero is missing only where $d(Q)$ is a square |
+| rank $4$ | signs differ | $2$ and all primes that divide a coefficient | a zero can be missing only where $d(Q)$ is a square |
 | rank $5$ or more | signs differ | none | Meyer's theorem |
 
 ## What does "at all places" decide?

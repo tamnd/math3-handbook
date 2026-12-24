@@ -33,7 +33,7 @@ Let $G$ be the length, and let its value be the distance of the ends. Only the s
 
 A curve goes from $(0, 0)$ to a point of the $x$-axis, and it has the length $\ell$. The area between the curve and the axis is $\int y \, dx$, counted with a sign. Where should the curve end, and which shape should it have?
 
-::: proposition prop:varp-semicircle (The semicircle)
+::: proposition prop:varp-semicircle (The semicircle) {lean="none: the proof needs the arc length of a regular curve as a new parameter, which Mathlib does not have"}
 Let $(x, y) \colon [0, \pi] \to \mathbb{R}^2$ be a regular $C^1$ curve of the length $\ell$ with $y(0) = y(\pi) = 0$. Then
 $$ \int_0^\pi y\,x' \, dt \le \frac{\ell^2}{2\pi} . $$ {#eq:varp-semicircle}
 Equality holds exactly when the curve is a semicircle with its ends on the axis, run through clockwise.

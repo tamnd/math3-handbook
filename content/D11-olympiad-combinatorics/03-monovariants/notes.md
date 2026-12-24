@@ -8,7 +8,7 @@ The pentagon was Problem 3 of the 27th International Mathematical Olympiad, held
 
 J. H. Conway devised the soldiers puzzle and its proof with the golden ratio in 1961. The puzzle first appeared in print in the first edition of Winning Ways in 1982, and the second edition has it in the chapter on peg solitaire [@berlekamp2004, Chapter 23]. The weight $x^d$ is an example of what peg solitaire players call a pagoda function: a weight on the board that no jump can raise.
 
-The coin problems are recent. The Bank of Bath was Problem 5 at the 60th olympiad, in Bath in 2019 [@imo2019], and the Bank of Oslo was Problem 1 at the 63rd olympiad, in Oslo in 2022 [@imo2022]. Each host country gave its name to the bank.
+The coin problems are recent. The Bank of Bath was Problem 5 at the 60th olympiad, in Bath in 2019 [@imo2019], and the Bank of Oslo was Problem 1 at the 63rd olympiad, in Oslo in 2022 [@imo2022]. Each host city gave its name to the bank.
 
 Bulgarian solitaire first appeared in the Russian magazine Kvant in 1980. H. Eriksson gave it its name. J. Brandt found all its cycles for every number of cards, and proved that for $n = 1 + 2 + \dots + k$ the only cycle is the fixed partition $k, k - 1, \dots, 1$ [@brandt1982]. M. Gardner made the game widely known in his column in Scientific American in August 1983. He asked for the largest number of moves before the fixed partition is reached, and the answer, $k^2 - k$, was proved in the next few years.
 

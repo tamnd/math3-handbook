@@ -37,7 +37,7 @@ Let $\chi$ be any character and $z = \chi(1)$. Then $z^N = \chi(N) = \chi(0) = 1
 ::: lean prop:fagr-cyclic-characters
 :::
 
-The real parts of four characters of $\mathbb{Z}/16\mathbb{Z}$ are drawn in @fig:fagr-characters. A character with a large $k$ is not a fast wave: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$, and at the points $j$ its real part is that of $\chi_3$. The fastest wave is $\chi_8(j) = (-1)^j$.
+The real parts of four characters of $\mathbb{Z}/16\mathbb{Z}$ are drawn in @fig:fagr-characters. A character with a large $k$ need not be a fast wave: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$, and at the points $j$ its real part is that of $\chi_3$. The fastest wave is $\chi_8(j) = (-1)^j$.
 
 ::: figure fig:fagr-characters {fig=n8-fagr-characters width=1.0}
 The numbers $\operatorname{Re} \chi_k(j) = \cos \frac{2\pi jk}{16}$ for $j = 0, \dots, 15$ and $k = 1, 3, 8, 13$, with the cosine curves through them. The curves for $k = 3$ and $k = 13$ differ, but their values at the sixteen points are the same.

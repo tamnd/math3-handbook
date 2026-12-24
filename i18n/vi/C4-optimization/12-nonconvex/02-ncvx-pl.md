@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Polyak-Łojasiewicz"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "d71378d0"
+source_hash: "2208da50"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Kế hoạch chứng minh như sau. @exr:ncvx-pl-linear-proof yêu cầu các ch
 
 1. Theo @eq:cvxf-sufficient-decrease, $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^2$. Bất đẳng thức PL chặn số hạng cuối bởi $-\frac{\mu}{L} (f(x_k) - f_{\inf})$. Trừ $f_{\inf}$ để được thừa số $1 - \mu/L$ cho một bước.
 2. Độ dài của một bước là $\lVert x_{k+1} - x_k \rVert = \lVert \nabla f(x_k) \rVert / L$. Theo cùng cận giảm đó, nó không vượt quá $\sqrt{2(f(x_k) - f_{\inf})/L}$, và theo phần 1 lượng này không vượt quá một hằng số nhân với $q^k$.
-3. Các độ dài lập thành một chuỗi hình học hội tụ, nên $(x_k)$ là một dãy Cauchy. Giới hạn $\bar x$ của nó có $f(\bar x) = f_{\inf}$ theo tính liên tục, và phần đuôi của chuỗi chặn $\lVert x_k - \bar x \rVert$.
+3. Các độ dài bị chặn bởi các số hạng của một chuỗi hình học hội tụ, nên $(x_k)$ là một dãy Cauchy. Giới hạn $\bar x$ của nó có $f(\bar x) = f_{\inf}$ theo tính liên tục, và phần đuôi của chuỗi chặn $\lVert x_k - \bar x \rVert$.
 
 Bước 1 là chứng minh của @thm:gdes-strong-rate với @eq:cvxf-pl thay cho tính lồi mạnh, như Polyak đã nhận xét năm 1963 [@polyak1963]. Bước 3 là mới, vì các điểm cực tiểu có thể lập thành một tập, và giới hạn phụ thuộc vào điểm xuất phát.
 

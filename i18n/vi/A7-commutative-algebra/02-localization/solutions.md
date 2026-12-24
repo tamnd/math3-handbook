@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/02-localization/solutions.md
-source_hash: "b06a195d"
+source_hash: "177de722"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Ngược lại, với một iđêan nguyên tố $\mathfrak{q}$ của $S^{-1}A$,
 :::
 
 ::: solution exr:lclz-fitting-generators
-Giả sử $A^k \xrightarrow{P} A^n \to M \to 0$ là dãy khớp. Phép địa phương hóa là khớp (A6, @prop:injf-localization-exact), nên $P$ là ma trận trình bày của $M_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$ với $n$ phần tử sinh là các ảnh. Theo A6, @lem:talg-fitting-matrix, ta có $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = I_{n - j}(P)A_{\mathfrak{p}} = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$ với $j < n$, và cả hai đều là toàn bộ vành khi $j \ge n$. Theo @lem:lclz-ideals, $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
+Gọi $m_1, \dots, m_n$ là các phần tử sinh của $M$, và gọi $K \subseteq A^n$ là môđun các quan hệ của chúng. Phép địa phương hóa là khớp (A6, @prop:injf-localization-exact), nên các quan hệ của ảnh của các $m_i$ trong $M_{\mathfrak{p}}$ lập thành $K_{\mathfrak{p}}$. Mỗi cột trong $K_{\mathfrak{p}}$ là ảnh của một cột trong $K$ nhân với một phần tử khả nghịch $1/s$. Vậy các định thức con của các ma trận có cột trong $K_{\mathfrak{p}}$ và ảnh của các định thức con của các ma trận có cột trong $K$ sinh ra cùng một iđêan. Theo A6, @def:talg-fitting-ideal, ta có $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$ với $j < n$, và cả hai đều là toàn bộ vành khi $j \ge n$. Theo @lem:lclz-ideals, $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
 
 Vậy chỉ cần chứng minh điều sau. Với một vành địa phương $R$ có iđêan tối đại $\mathfrak{m}$ và $d = \dim M/\mathfrak{m}M$, ta có $\operatorname{Fitt}_j(M) = R$ đúng khi $j \ge d$. Theo A6, @prop:jrad-minimal-generators, $M$ có một hệ sinh $m_1, \dots, m_d$ mà các ảnh của nó lập thành một cơ sở của $M/\mathfrak{m}M$. Một quan hệ $\sum r_i m_i = 0$ rút gọn thành một quan hệ giữa các phần tử của cơ sở này, nên mọi $r_i \in \mathfrak{m}$. Khi đó mọi định thức con của một ma trận quan hệ đều nằm trong $\mathfrak{m}$, và $\operatorname{Fitt}_j(M) \subseteq \mathfrak{m}$ với $j < d$. Với $j \ge d$, ta có $\operatorname{Fitt}_j(M) = R$ theo @def:talg-fitting-ideal. Các iđêan này không phụ thuộc vào hệ sinh (A6, @thm:talg-fitting-invariant). Cuối cùng, $M$ sinh bởi $j$ phần tử đúng khi $j \ge d$, cũng theo A6, @prop:jrad-minimal-generators.
 :::

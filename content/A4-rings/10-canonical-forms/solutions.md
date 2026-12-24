@@ -162,6 +162,6 @@ So there are $q^3 + q^2 + q$ classes. For $\mathrm{GL}_3$, remove the lists with
 1. For $A$ the package gives $x - 2$ and $x^3 - 3x^2 + 4 = (x - 2)^2(x + 1)$, and
 $$ R(A) = (2) \oplus \begin{pmatrix} 0 & 0 & -4 \\ 1 & 0 & 0 \\ 0 & 1 & 3 \end{pmatrix} . $$
 The symmetric matrix $A + A^{\mathsf T}$ has the single invariant factor $x^4 - 10x^3 + 3x^2 + 92x - 32 = (x - 4)(x^3 - 6x^2 - 21x + 8)$, so its rational form is the companion matrix of this polynomial, with the last column $(32, -92, -3, 10)$.
-2. `Jordan` returns the blocks $J_3(1)$, $J_2(1)$, $J_1(-2)$ and reports that they fill $\mathbb{Q}^5$, for every $S$. The tests of the package do this for $300$ random cases.
+2. `Jordan` returns the blocks $J_3(1)$, $J_2(1)$, $J_1(-2)$ and reports that they fill $\mathbb{Q}^6$, for every $S$. The tests of the package do this for $300$ random cases.
 3. A run with $2 \times 10^4$ samples gave about $99.5\%$ cyclic matrices and about $13\%$ with a split $\chi_A$. A matrix fails to be cyclic only if $\chi_A$ has a repeated root and the matrix is special besides, so this is rare. A random cubic $\chi_A$ rarely has three rational roots.
 :::

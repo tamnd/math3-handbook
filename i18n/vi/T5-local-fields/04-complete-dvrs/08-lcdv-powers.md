@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của nhóm các lũy thừa"
 source: content/T5-local-fields/04-complete-dvrs/08-lcdv-powers.md
-source_hash: "3695d637"
+source_hash: "25941b18"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Cho $K$ là một trường địa phương và $m \geq 1$. Khi đó $K^{\times 
 :::
 
 ::: proof
-Nếu đặc số không là ước của $m$ thì $K^{\times m}$ là mở theo @prop:lhen-powers. Chỉ số hữu hạn theo định lý. Bây giờ cho $K$ có đặc số $p$ và cho $p$ là ước của $m$. Nếu $K^{\times m}$ là mở thì nó chứa một $U_K^{(n)}$ nào đó. Nhưng $1 + t^l$ với $l \geq n$ nguyên tố cùng nhau với $p$ không phải là một lũy thừa bậc $p$, vì mọi lũy thừa bậc $p$ là chuỗi theo $t^p$.
+Nếu đặc số không là ước của $m$ thì $K^{\times m}$ là mở theo @prop:lhen-powers. Chỉ số hữu hạn theo định lý. Bây giờ cho $K$ có đặc số $p$, khi đó $K \cong \mathbb{F}_q((t))$, và cho $p$ là ước của $m$. Nếu $K^{\times m}$ là mở thì nó chứa một $U_K^{(n)}$ nào đó. Nhưng $1 + t^l$ với $l \geq n$ nguyên tố cùng nhau với $p$ không phải là một lũy thừa bậc $p$, vì mọi lũy thừa bậc $p$ là chuỗi theo $t^p$.
 :::
 
 Định lý này sẽ trở lại ở hai chỗ. T6 cần chỉ số này để tính cỡ của các nhóm chuẩn. Trong Chương 11, đặc số của $K$ khác $2$. Khi đó nhóm $K^\times/K^{\times 2}$ là một không gian vectơ trên $\mathbb{F}_2$ có số chiều $2$ hoặc $d + 2$, và ký hiệu Hilbert là một dạng song tuyến tính trên không gian đó.

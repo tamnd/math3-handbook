@@ -59,7 +59,7 @@ The number of balls can rise: one ball with label 3 can become ten balls with la
 :::
 
 ::: solution exr:mono-conway-rows
-For a target in row $r$, the square of the top row below the line in the column of $T$ has distance $r$, and the computation of Section 3 gives the weight $x^r (1 + x)/(1 - x)^2 = x^r \cdot x^{-1} \cdot x^{-4} = x^{r - 5}$. For the rows 4, 3, 2 and 1 this is $x^{-1} \approx 1.618$, $x^{-2} \approx 2.618$, $x^{-3} \approx 4.236$ and $x^{-4} \approx 6.854$. Each is more than 1, so a large finite army can weigh at least 1, and the monovariant gives no contradiction. Indeed, armies of 2, 4, 8 and 20 soldiers reach these rows.
+For a target in row $r$, the square of the top row below the line in the column of $T$ has distance $r$, and the computation of Section 3 gives the weight $x^r (1 + x)/(1 - x)^2 = x^r \cdot x^{-1} \cdot x^{-4} = x^{r - 5}$. For the rows 4, 3, 2 and 1 this is $x^{-1} \approx 1.618$, $x^{-2} \approx 2.618$, $x^{-3} \approx 4.236$ and $x^{-4} \approx 6.854$. Each is more than 1, so a large finite army can weigh at least 1, and the monovariant gives no contradiction. Indeed, armies of 20, 8, 4 and 2 soldiers reach these rows.
 :::
 
 ::: solution exr:mono-parliament

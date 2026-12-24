@@ -1,7 +1,7 @@
 ---
 title: "Có bao nhiêu trường?"
 source: content/T5-local-fields/08-different-discriminant/08-ldif-finite.md
-source_hash: "1bb44680"
+source_hash: "a26f0f1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Các trường không phân nhánh bên ngoài $2$ và $3$, gồm $7$ trường 
 
 Với một trường bậc ba, phương pháp địa phương đủ ngắn để viết thành chương trình. Cho $h(x)$ là một đa thức bất khả quy bậc $3$ có hệ số nguyên, hệ số cao nhất 1 và biệt thức $D$. Theo @thm:nrmd-index, các số mũ của $p$ trong $D$ và trong $d_E$ hơn kém nhau một số chẵn. Do đó chỉ cần xét các số nguyên tố $p$ mà $p^2 \mid D$.
 
-Nếu $h(x)$ có một nghiệm $c$ trong $\mathbb{Z}_p$ thì $h(x) = (x - c)q(x)$ và $D = \operatorname{disc}(q) \cdot q(c)^2$. Do đó nhân tử bậc hai $q(x)$ ứng với đại số của $\sqrt D$, và số mũ chỉ phụ thuộc vào lớp của $D$ modulo các bình phương.
+Nếu $h(x)$ có một nghiệm $c$ trong $\mathbb{Z}_p$ thì $h(x) = (x - c)q(x)$ và $D = \operatorname{disc}(q) \cdot q(c)^2$. Do đó $\mathbb{Q}_p[x]/(q) \cong \mathbb{Q}_p[x]/(x^2 - D)$, tức là đại số của $\sqrt D$, và số mũ chỉ phụ thuộc vào lớp của $D$ modulo các bình phương.
 
 ::: algorithm alg:ldif-discriminant (Biệt thức của một trường bậc ba)
 Đầu vào: các hệ số của $h(x) = x^3 + bx^2 + cx + d$, bất khả quy trên $\mathbb{Q}$. Đầu ra: $d_E$ của trường $E$ sinh bởi một nghiệm.

@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách đến trạng thái dừng
 source: content/P4-stochastic-processes/04-mixing-first-look/02-mixt-distance.md
-source_hash: "2b20b677"
+source_hash: "eabdd797"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ func MixingTime(d []float64, eps float64) int {
 
 ## Các xích lười
 
-Bước đi trên chu trình luôn di chuyển không bao giờ đến gần phân phối đều nếu số trạng thái $n$ là chẵn. Ở các thời điểm chẵn, nó nằm trên các trạng thái chẵn, nên $d(t) \ge \frac12$ với mỗi $t$. Đây là tính tuần hoàn của Chương 2, và nó có một cách chữa đơn giản.
+Bước đi trên chu trình luôn di chuyển không bao giờ đến gần phân phối đều nếu số trạng thái $n$ là chẵn. Ở các thời điểm chẵn, nó nằm trên các trạng thái có cùng tính chẵn lẻ với điểm xuất phát, nên $d(t) \ge \frac12$ với mỗi $t$. Đây là tính tuần hoàn của Chương 2, và nó có một cách chữa đơn giản.
 
 ::: definition def:mixt-lazy (Xích lười)
 Một xích là một **xích lười** nếu $P(x, x) \ge \frac12$ với mỗi trạng thái $x$. Phiên bản lười của một ma trận chuyển $P$ là $\frac12 (P + I)$.

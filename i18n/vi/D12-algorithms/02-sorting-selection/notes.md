@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D12-algorithms/02-sorting-selection/notes.md
-source_hash: "995f0595"
+source_hash: "3814c9bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ J. W. J. Williams công bố sắp xếp vun đống năm 1964 [@williams1964]. 
 
 ## Đi tiếp từ đây
 
-C3 giải hệ thức truy hồi của trung vị của các trung vị và các hệ thức truy hồi khác có các phần không bằng nhau. C4 biến đống của chương này thành một hàng đợi ưu tiên với nhiều thao tác hơn. C8 dùng các quy hoạch động chạy trên đầu vào đã sắp xếp. C10 sắp xếp các hậu tố của một xâu bằng sắp xếp theo cơ số.
+Chương 3 giải hệ thức truy hồi của trung vị của các trung vị và các hệ thức truy hồi khác có các phần không bằng nhau. Chương 4 biến đống của chương này thành một hàng đợi ưu tiên với nhiều thao tác hơn. Chương 8 dùng các quy hoạch động chạy trên đầu vào đã sắp xếp. Chương 10 sắp xếp các hậu tố của một xâu bằng sắp xếp theo cơ số.
 
 ## Sách khác
 

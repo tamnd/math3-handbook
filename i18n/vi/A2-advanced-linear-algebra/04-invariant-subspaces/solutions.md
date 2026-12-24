@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/solutions.md
-source_hash: "a08d8a12"
+source_hash: "e0a95266"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Mỗi $\mathcal{P}_k$ bất biến theo @ex:inv-derivative. Cho $U \neq \{0\}$ b
 
 ::: solution exr:inv-projection-eigen
 1. Nếu $Pv = \lambda v$ với $v \neq 0$ thì $\lambda v = Pv = P^2 v = \lambda^2 v$, nên $\lambda^2 = \lambda$ và $\lambda$ là $0$ hoặc $1$.
-2. Theo @thm:inv-projection-correspondence, $V = \operatorname{im} P \oplus \ker P$. Mỗi vectơ của $\operatorname{im} P$ là một vectơ riêng ứng với $1$, và mỗi vectơ khác không của $\ker P$ là một vectơ riêng ứng với $0$. Một cơ sở của $\operatorname{im} P$ theo sau là một cơ sở của $\ker P$ cho ma trận $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, với $r = \operatorname{rank} P$ số một.
+2. Theo @thm:inv-projection-correspondence, $V = \operatorname{im} P \oplus \ker P$. Mỗi vectơ khác không của $\operatorname{im} P$ là một vectơ riêng ứng với $1$, và mỗi vectơ khác không của $\ker P$ là một vectơ riêng ứng với $0$. Một cơ sở của $\operatorname{im} P$ theo sau là một cơ sở của $\ker P$ cho ma trận $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, với $r = \operatorname{rank} P$ số một.
 3. Các ma trận đồng dạng có cùng vết, và vết của ma trận chéo là $r$.
 :::
 

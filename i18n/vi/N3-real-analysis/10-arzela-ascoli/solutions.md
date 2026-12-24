@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/10-arzela-ascoli/solutions.md
-source_hash: "4536d124"
+source_hash: "e268d124"
 translator: agent
 reviewed_by: ""
 ---
@@ -164,7 +164,7 @@ Quy tắc đạo hàm tích và định lý cơ bản của giải tích cho $u'
 ::: solution exr:asc-peano-rn
 1. Dùng chuẩn Euclid $|\cdot|$ trên $\mathbb{R}^n$. Phép quy nạp của @lem:asc-euler-polygons đi qua nguyên văn: nếu $|y_i - y_0| \le M(t_i - a) \le Mh \le r$, thì $(t_i, y_i) \in R$, nên $|f(t_i, y_i)| \le M$ và $|y_{i+1} - y_0| \le M(t_{i+1} - a)$. Các đa giác có giá trị trong hình cầu và thỏa mãn $|\varphi_m(t) - \varphi_m(s)| \le M |t - s|$.
 2. Các đa giác tạo thành một tập bị chặn của $C([a, a + h], \mathbb{R}^n)$ có chung một hằng số Lipschitz. Theo @thm:asc-arzela-ascoli với giá trị trong $\mathbb{R}^n$, một dãy con hội tụ đều tới một $\varphi$ nào đó. Khi đó chứng minh của @thm:asc-peano áp dụng được cho mỗi tọa độ. Các hàm bậc thang $g_m$ hội tụ đều tới $f(s, \varphi(s))$ nhờ tính liên tục đều của $f$ trên tập compact $R$, và $\varphi$ giải phương trình tích phân. Theo @lem:ode-integral-equation áp dụng cho mỗi tọa độ, $\varphi$ giải bài toán.
-3. Cho $|f| \le M$ trên $[a, b] \times \mathbb{R}^n$, và lấy $\alpha = b - a$ và $r = M(b - a)$, hoặc $r = 1$ nếu $M = 0$. Khi đó $h = \min(\alpha, r/M) = b - a$, và phần 2 cho một nghiệm trên toàn bộ $[a, b]$.
+3. Cho $|f| \le M$ trên $[a, b] \times \mathbb{R}^n$, và lấy $\alpha = b - a$ và $r = M(b - a)$, hoặc $r = 1$ nếu $M = 0$. Khi đó $h = \min(\alpha, r/M) = b - a$ nếu $M > 0$ và $h = \alpha = b - a$ nếu $M = 0$, và phần 2 cho một nghiệm trên toàn bộ $[a, b]$.
 :::
 
 ::: solution exr:asc-compact-range

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N3-real-analysis/00-front/01-n3-how-to-use.md
-source_hash: "97d82d5e"
+source_hash: "a0254115"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong N1 Giải tích. Sách cũng dành cho người lớn tự học và muốn có phần giải tích mà phần còn lại của toán học dùng đến. Đây là cuốn sách đầu tiên của năm thứ hai. N4 Phương trình vi phân thường, N5 Giải tích phức và G1 Tôpô bắt đầu từ nó, còn N6 Độ đo và tích phân và N7 Giải tích hàm dùng nó liên tục.
+Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong N1 Giải tích. Sách cũng dành cho người lớn tự học và muốn có phần giải tích mà phần còn lại của toán học dùng đến. Đây là cuốn sách đầu tiên của năm thứ hai. N4 Phương trình vi phân thường, N5 Giải tích phức và G1 Tôpô bắt đầu từ nó, còn N6 Độ đo và N7 Giải tích hàm dùng nó liên tục.
 
 Bạn cần toàn bộ N1, và các chứng minh của F1 Chứng minh: lượng từ, tập hợp và hàm số, quan hệ tương đương, và tập đếm được. Phần lớn người đọc cũng biết N2 Giải tích nhiều biến và A1 Đại số tuyến tính. Chúng có ích, nhưng cuốn sách không cần đến chúng. Một mục có tên N2 hay A1 trong tiêu đề nối hai cuốn sách với nhau, và bạn có thể bỏ qua mục đó. Ngoài các mục đó, văn bản nói bằng lời đơn giản những gì nó dùng. Ví dụ, một không gian vectơ là một tập có một phép cộng và một phép nhân với số thực tuân theo các quy tắc thông thường. Hãy làm bài kiểm tra @sec:n3-are-you-ready trước. Bài này mất khoảng 40 phút. Mỗi đáp án nêu tên mục của N1 hay F1 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -73,5 +73,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Chương 1 đến 7 là ph�
 - Tới N4 Phương trình vi phân thường: phần lõi, rồi Chương 8, 10 và 11.
 - Tới N5 Giải tích phức: phần lõi, rồi Chương 10 và 14.
 - Tới G1 Tôpô: phần lõi, rồi Chương 9, 10 và 14.
-- Tới N6 Độ đo và tích phân và N7 Giải tích hàm: phần lõi, rồi Chương 8, 9, 12 và 13.
+- Tới N6 Độ đo và N7 Giải tích hàm: phần lõi, rồi Chương 8, 9, 12 và 13.
 - Một khóa học một học kỳ: Chương 1 đến 8, 10 và 14.

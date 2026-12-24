@@ -1,7 +1,7 @@
 ---
 title: "Đa giác Newton"
 source: content/T5-local-fields/05-extensions/05-lext-newton-polygon.md
-source_hash: "8b141b27"
+source_hash: "069f9152"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Ta chứng tỏ rằng $g(x) = x^5 + 6x^2 + 12x + 36$ bất khả quy trên $\ma
 - Với $p = 2$, các điểm là $(0, 2)$, $(1, 2)$, $(2, 1)$, $(5, 0)$. Đa giác có một cạnh với hệ số góc $-\frac12$ và độ dài $2$, và một cạnh với hệ số góc $-\frac13$ và độ dài $3$. Không cạnh nào có thể bị cắt. Vậy mỗi nhân tử của $g(x)$ trên $\mathbb{Q}$ có bậc $2$, $3$ hoặc $5$.
 - Với $p = 3$, các điểm là $(0, 2)$, $(1, 1)$, $(2, 1)$, $(5, 0)$. Đa giác có một cạnh với hệ số góc $-1$ và độ dài $1$, và một cạnh với hệ số góc $-\frac14$ và độ dài $4$. Vậy mỗi nhân tử trên $\mathbb{Q}$ có bậc $1$, $4$ hoặc $5$.
 
-Chỉ có bậc $5$ là khả dĩ đối với cả hai số nguyên tố. Trên $\mathbb{Q}_2$ và trên $\mathbb{Q}_3$, đa thức này khả quy theo @cor:lext-slopes. Vậy chỉ một trong hai số nguyên tố thì không đủ để kết luận.
+Chỉ có bậc $5$ là khả dĩ đồng thời đối với cả hai số nguyên tố. Trên $\mathbb{Q}_2$ và trên $\mathbb{Q}_3$, đa thức này khả quy theo @cor:lext-slopes. Vậy chỉ một trong hai số nguyên tố thì không đủ để kết luận.
 :::
 
 ## Đa thức thặng dư

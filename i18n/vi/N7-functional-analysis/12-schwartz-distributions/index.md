@@ -1,7 +1,7 @@
 ---
 title: "Không gian lồi địa phương và phân bố"
 source: content/N7-functional-analysis/12-schwartz-distributions/index.md
-source_hash: "3f5f03ef"
+source_hash: "4a1d3320"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ cuốn sách này bạn cần các Chương 1 đến 5, trên hết là định lý Hahn-Banach cùng phép tách (@thm:hahn-complex, @lem:hahn-point-open) và định lý ánh xạ mở (@thm:omap-open-mapping). Từ N6 bạn cần sự hội tụ bị trội (@thm:mct-dominated, @thm:mct-parameter-derivative), các hàm làm trơn (@prop:lsp-mollify) và các độ đo Radon (@def:rmk-radon). Từ N2 bạn cần các đa chỉ số cùng công thức Taylor (@thm:taylor-higher-order-rn), và các định lý Green và Gauss (@thm:green-general, @thm:gauss-general). Từ N3 bạn cần định lý phạm trù Baire (@thm:baire-category), và từ G1 cần tôpô hội tụ compact (@def:fsp-compact-convergence). Mục 12.8 dùng N5.
+Từ cuốn sách này bạn cần các Chương 1 đến 5, trên hết là định lý Hahn-Banach cùng phép tách (@thm:hahn-complex, @lem:hahn-point-open) và định lý ánh xạ mở (@thm:omap-open-mapping). Một ví dụ dùng tôpô yếu và tôpô yếu-sao của Chương 7 (@def:wtop-weak, @def:wtop-weak-star), và một bài tập dùng đối ngẫu của $L^1$ của Chương 6 (@thm:refl-l1-dual). Từ N6 bạn cần sự hội tụ bị trội (@thm:mct-dominated, @thm:mct-parameter-derivative), các hàm làm trơn (@prop:lsp-mollify) và các độ đo Radon (@def:rmk-radon). Từ N2 bạn cần các đa chỉ số cùng công thức Taylor (@thm:taylor-higher-order-rn), và các định lý Green và Gauss (@thm:green-general, @thm:gauss-general). Từ N3 bạn cần định lý phạm trù Baire (@thm:baire-category), và từ G1 cần tôpô hội tụ compact (@def:fsp-compact-convergence). Mục 12.8 dùng N5.
 
 Các vô hướng là số phức. $\Omega$ là một tập con mở khác rỗng của $\mathbb{R}^n$, và $|x|$ là chuẩn Euclid. Với một đa chỉ số $\alpha = (\alpha_1, \dots, \alpha_n)$, $|\alpha| = \alpha_1 + \dots + \alpha_n$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$, $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$ và $\alpha! = \alpha_1! \cdots \alpha_n!$, như trong N2. Một phân bố được viết là $u$, một hàm thử là $\varphi$, $\chi$ hoặc $\theta$, một toán tử vi phân là $L$, và một nghiệm cơ bản là $E$.

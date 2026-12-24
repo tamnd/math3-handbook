@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C8-classical-mechanics/04-small-oscillations/solutions.md
-source_hash: "ea72f45f"
+source_hash: "3a8c234c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sosc-opening
 1. Ở đây $U = \frac14(q^2 - 1)^2$ và $U' = q(q^2 - 1)$, nên các vị trí cân bằng là $0$, $1$ và $-1$. Ta có $U'' = 3q^2 - 1$. Tại $\pm1$ nó bằng $2$, nên đây là các cực tiểu ngặt và ổn định. Tại $0$ nó bằng $-1$, nên $0$ không ổn định theo @prop:sosc-maximum-unstable.
-2. Không. Thế năng không đổi trên mặt bàn, nên cực tiểu không ngặt. Một cú đẩy nhỏ cho $q = a + bt$, và quả bóng rời mọi lân cận. Ma sát sẽ làm nó dừng lại, nhưng một hệ tự nhiên không có ma sát.
+2. Không. Thế năng không đổi trên mặt bàn, nên cực tiểu không ngặt. Một cú đẩy nhỏ cho $q = a + bt$, và quả bóng rời mọi lân cận bị chặn. Ma sát sẽ làm nó dừng lại, nhưng một hệ tự nhiên không có ma sát.
 3. Ở đây $p = v$, nên $V = qv$. Phương trình là $q'' = \sin q$, nên $\dot{V} = v^2 + q\sin q$. Biểu thức này dương với $\lvert q\rvert < \pi$ và $(q, v) \ne (0, 0)$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Các nghiệm ở đâu?
 source: content/A5-galois-theory/02-splitting-fields/01-splf-roots.md
-source_hash: "459b0f28"
+source_hash: "cb05d721"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một đa thức trên một trường $K$ có thể không có nghiệm nào tr
 2. Đa thức $x^2 - 2$ không có nghiệm trong $\mathbb{Q}$. Trong $\mathbb{Q}(\sqrt 2)$ nó phân tích thành $(x - \sqrt 2)(x + \sqrt 2)$.
 3. Đa thức $x^2 + x + 1$ không có nghiệm trong $\mathbb{F}_2$, vì nó nhận giá trị 1 tại 0 và tại 1. Trong $\mathbb{F}_4 = \mathbb{F}_2(\alpha)$ với $\alpha^2 = \alpha + 1$, nó phân tích thành $(x - \alpha)(x - \alpha - 1)$. Thật vậy $\alpha + (\alpha + 1) = 1$ và $\alpha(\alpha + 1) = \alpha^2 + \alpha = 1$, và đó là các hệ số, vì $-1 = 1$ trong $\mathbb{F}_2$.
 
-Trong mỗi trường hợp, một nghiệm là đủ. Khi trường đã chứa một nghiệm của một đa thức bậc hai, nghiệm kia bằng hệ số của $x$ đổi dấu, trừ đi nghiệm thứ nhất. Vậy trường chứa cả hai nghiệm.
+Trong mỗi trường hợp, một nghiệm là đủ. Khi trường đã chứa một nghiệm của một đa thức monic bậc hai, nghiệm kia bằng hệ số của $x$ đổi dấu, trừ đi nghiệm thứ nhất. Vậy trường chứa cả hai nghiệm.
 
 ::: definition def:splf-splits (Đa thức tách được hoàn toàn)
 Cho $L/K$ là một mở rộng và $f \in K[x]$ là một đa thức bậc $n \geq 1$. Khi đó $f$ **tách được hoàn toàn** trên $L$ khi

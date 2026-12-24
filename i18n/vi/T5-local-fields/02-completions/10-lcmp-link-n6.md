@@ -1,12 +1,12 @@
 ---
 title: "Liên kết: độ lớn của một tập"
 source: content/T5-local-fields/02-completions/10-lcmp-link-n6.md
-source_hash: "7c30d3df"
+source_hash: "1f038ed5"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này nhìn về phía trước, tới N6 Độ đo và tích phân. Không mục nào sau đó của cuốn sách phụ thuộc vào nó.
+Mục này nhìn về phía trước, tới N6 Độ đo. Không mục nào sau đó của cuốn sách phụ thuộc vào nó.
 
 ## Giá trị tuyệt đối như một hệ số của độ đo {#sec:lcmp-n6-link link=N6}
 

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/05-extensions/summary.md
-source_hash: "60c500c9"
+source_hash: "fa36c656"
 translator: agent
 reviewed_by: ""
 ---

@@ -207,7 +207,7 @@ Take a unit eigenvector $\mathbf{x}$ and compute $\lVert A\mathbf{x} \rVert$ in 
 :::
 
 ::: hint exr:svd-randomized
-Write the power step with the SVD of $A$.
+Write the $q$ power steps with the SVD of $A$.
 :::
 
 ::: hint exr:svd-interlacing

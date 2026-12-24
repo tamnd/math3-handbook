@@ -1,7 +1,7 @@
 ---
 title: Ba dạng của tính compact là một
 source: content/N3-real-analysis/04-compactness/04-cpt-equivalence.md
-source_hash: "27c8eedc"
+source_hash: "e88d48a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Theo định lý, $K$ hoàn toàn bị chặn. Với mỗi $n \ge 1$, chọn m�
 
 Vậy một không gian không khả li, chẳng hạn $\ell^\infty$ theo @thm:mtop-linf-not-separable, thì không compact. Hệ quả thứ hai là một dạng của định lý giao Cantor không cần các đường kính, được chứng minh trong @sec:cpt-products.
 
-Hệ quả thứ ba là về khoảng cách. Một tập compact $K$ có hai điểm cách nhau $\operatorname{diam} K$. Chọn $x_n, y_n \in K$ với $d(x_n, y_n) \to \operatorname{diam} K$, là một số hữu hạn vì $K$ bị chặn. Chuyển sang một dãy con dọc theo đó $x_n \to x$, rồi sang một dãy con nữa dọc theo đó $y_n \to y$. Theo bất đẳng thức tam giác, $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$, nên $d(x, y) = \operatorname{diam} K$. Tương tự, với một tập compact $K$ và một điểm $p$, có một điểm của $K$ gần $p$ nhất. Chương 5 suy ra cả hai sự kiện từ một định lý về các hàm liên tục trên các tập compact.
+Hệ quả thứ ba là về khoảng cách. Một tập compact khác rỗng $K$ có hai điểm cách nhau $\operatorname{diam} K$. Chọn $x_n, y_n \in K$ với $d(x_n, y_n) \to \operatorname{diam} K$, là một số hữu hạn vì $K$ bị chặn. Chuyển sang một dãy con dọc theo đó $x_n \to x$, rồi sang một dãy con nữa dọc theo đó $y_n \to y$. Theo bất đẳng thức tam giác, $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$, nên $d(x, y) = \operatorname{diam} K$. Tương tự, với một tập compact khác rỗng $K$ và một điểm $p$, có một điểm của $K$ gần $p$ nhất. Chương 5 suy ra cả hai sự kiện từ một định lý về các hàm liên tục trên các tập compact.
 
 ::: check chk:cpt-equivalence
 1. Bước nào của chứng minh (1) suy ra (2) không còn đúng với dãy $x_n = n$ trong $\mathbb{R}$? Tìm phủ mở mà chứng minh dựng nên.

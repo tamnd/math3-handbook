@@ -42,6 +42,6 @@ In the example the Galois group is the group of units, and the chains agree. Cla
 
 ::: check chk:lrmg-cyclotomic
 1. Give the lower and upper breaks of $\mathbb{Q}_5(\zeta_{25})$.
-2. Find $i_G(\sigma_{-1})$ for $\mathbb{Q}_2(\zeta_{2^n})$ with $n \geq 2$. Which upper break has the quotient by $\{1, \sigma_{-1}\}$ if $n = 3$?
+2. Find $i_G(\sigma_{-1})$ for $\mathbb{Q}_2(\zeta_{2^n})$ with $n \geq 2$. Which upper break does the quotient by $\{1, \sigma_{-1}\}$ have if $n = 3$?
 3. Which group is $G^{5/2}$ for $\mathbb{Q}_3(\zeta_{81})$? Give its order.
 :::

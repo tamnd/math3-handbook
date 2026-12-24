@@ -2,7 +2,7 @@
 title: "Link: the size of a set"
 ---
 
-This section looks ahead to N6 Measure and Integration. No later section of this book depends on it.
+This section looks ahead to N6 Measure. No later section of this book depends on it.
 
 ## The absolute value as a factor of measure {#sec:lcmp-n6-link link=N6}
 
