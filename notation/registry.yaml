@@ -15800,11 +15800,9 @@ symbols:
     volume: F9
   - latex: '. \le^* .'
     meaning: 'a function is at most another one at all but finitely many places, as f \le^* g'
-    concept: dominating-number
     volume: F9
   - latex: '. \subseteq^* .'
     meaning: 'a set is contained in another one up to finitely many elements, as A \subseteq^* B'
-    concept: cardinal-characteristic-of-continuum
     volume: F9
   - latex: '\mathfrak{d}'
     meaning: 'the dominating number'
