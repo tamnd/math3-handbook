@@ -20,7 +20,7 @@ This method is called [[universal-search|**universal search**]]. The factor $\lo
 *The machine $W$.* It works in stages $j = 1, 2, 3, \dots$ In stage $j$ it goes through all codes $\alpha$ of machines with $2|\alpha| \leq j$. For each of them it starts the following work from the beginning:
 
 - write $\langle \alpha, \varphi \rangle$ on a tape;
-- run the universal machine $U$ on this word;
+- run the universal machine $U$ on this word, with the output tape as one more simulated tape;
 - if $U$ halts and the output is a word with one letter for each variable of $\varphi$, check if it satisfies $\varphi$.
 
 If the check succeeds, $W$ writes the assignment and halts. A counter on a tape of its own stops the work after $2^{j - 2|\alpha|}$ steps. Then $W$ erases the other tapes. This proves 1.
