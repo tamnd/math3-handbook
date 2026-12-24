@@ -50,7 +50,7 @@ The conclusion $M = L_\beta$ is true for each limit ordinal $\delta$, with or wi
 ::: example ex:gchl-collapse-omega-two (A countable submodel of $L_{\omega_2}$)
 Assume $\mathbf{V} = \mathbf{L}$. The cardinal $\omega_2$ is regular, so $\sigma$ is true in $L_{\omega_2}$ (@prop:cstr-l-kappa). Let $X \preccurlyeq L_{\omega_2}$ be countable.
 
-*The numbers.* As in @ex:absm-submodel-elements, each element of $L_{\omega_2}$ that can be defined in $L_{\omega_2}$ from elements of $X$ is in $X$. So $\omega \subseteq X$ and $\omega \in X$.
+*The numbers.* By the test of Tarski and Vaught (@thm:lsk-tarski-vaught), each element of $L_{\omega_2}$ that can be defined in $L_{\omega_2}$ from elements of $X$ is in $X$. So $\omega \subseteq X$ and $\omega \in X$.
 
 *The countable ordinals.* Let $\gamma \in X$ be a countable ordinal, $\gamma > 0$. There is a function $f$ from $\omega$ onto $\gamma$. It is in $H(\omega_1)$, and $H(\omega_1) = L_{\omega_1}$ by @exr:cstr-h-omega-one. So $L_{\omega_2}$ satisfies "there is a function from $\omega$ onto $\gamma$". Then some such $f$ is in $X$, and all values $f(n)$ are in $X$. So $\gamma \subseteq X$.
 
