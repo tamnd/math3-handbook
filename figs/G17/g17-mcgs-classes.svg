@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="146.7pt" viewBox="0 0 378.07 146.7">
 <!-- figure g17-mcgs-classes from figs/G17/g17-mcgs-classes.py, function classes; fig:mcgs-classes -->
-<metadata id="m3-figure">{"name": "g17-mcgs-classes", "source": "figs/G17/g17-mcgs-classes.py", "function": "classes", "labels": ["fig:mcgs-classes"], "sha256": "697cbfc1ad3872a31a2228032de412163f10db9cfe021f9157c7acbdf813c483", "alt": "Three pictures with a light grid, the unit square in grey, and its image, a shaded parallelogram with the images of a and b as arrows. Left: a goes to minus b, and b goes to a plus b. Middle: a stays, and b goes to a plus b. Right: a goes to 2a plus b, and b to a plus b; a dashed line follows the long direction, and another one is at right angles to it."}</metadata>
+<metadata id="m3-figure">{"name": "g17-mcgs-classes", "source": "figs/G17/g17-mcgs-classes.py", "function": "classes", "labels": ["fig:mcgs-classes"], "sha256": "cb323584de9074d8b6f2a515d914e27829acb84b024b04bac64ae193af483cbe", "alt": "Three pictures with a light grid, the unit square in grey, and its image, a shaded parallelogram with the images of a and b as arrows. Left: a goes to minus b, and b goes to a plus b. Middle: a stays, and b goes to a plus b. Right: a goes to 2a plus b, and b to a plus b; a dashed line follows the long direction, and another one is at right angles to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,13 +91,13 @@
 <use xlink:href="#glyph-0-1" x="13.697" y="107.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="63.733" y="64.665"/>
+<use xlink:href="#glyph-0-2" x="75.473" y="71.374"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="69.107" y="64.665"/>
+<use xlink:href="#glyph-0-3" x="80.848" y="71.374"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="76.024" y="64.665"/>
+<use xlink:href="#glyph-0-1" x="87.765" y="71.374"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="43.932" y="138.908"/>
