@@ -1,12 +1,12 @@
 ---
 title: "Vành địa phương chính quy"
 source: content/A7-commutative-algebra/11-regular-local-rings/index.md
-source_hash: "03b43389"
+source_hash: "824dcd6d"
 translator: agent
 reviewed_by: ""
 ---
 
-Đường cong lùi $y^2 = x^3$ có một mũi nhọn tại gốc tọa độ và không có mũi nhọn nào tại $(1, 1)$, như @fig:rlr-opening cho thấy trên $\mathbb{R}$. Trên một trường như $\mathbb{F}_5$ không có hình vẽ và không có giới hạn, nhưng phương trình vẫn là phương trình ấy. Mỗi điểm vẫn có vành địa phương của nó. Vành này phân biệt một mũi nhọn với một điểm trơn bằng cách nào?
+Đường cong $y^2 = x^3$ có một mũi nhọn tại gốc tọa độ và trơn tại $(1, 1)$, như @fig:rlr-opening cho thấy trên $\mathbb{R}$. Trên một trường như $\mathbb{F}_5$ không có hình vẽ và không có giới hạn, nhưng phương trình vẫn là phương trình ấy. Mỗi điểm vẫn có vành địa phương của nó. Vành này phân biệt một mũi nhọn với một điểm trơn bằng cách nào?
 
 ::: figure fig:rlr-opening {fig=a7-rlr-opening width=0.5}
 Các điểm thực của $y^2 = x^3$. Tại điểm trơn $(1, 1)$ đường cong có tiếp tuyến $2(y - 1) = 3(x - 1)$. Tại gốc tọa độ nó có một mũi nhọn, và không một hạng tử tuyến tính nào mô tả được nó.

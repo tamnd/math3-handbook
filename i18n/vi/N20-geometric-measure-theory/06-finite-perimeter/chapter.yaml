@@ -1,0 +1,9 @@
+title: "Tập có chu vi hữu hạn"
+budget: 42
+concepts: [bv-function-domain, finite-perimeter-set, relative-isoperimetric-inequality, reduced-boundary, de-giorgi-structure-theorem, essential-boundary, gauss-green-formula]
+figures: [n20-fper-opening, n20-fper-field, n20-fper-coarea, n20-fper-relative, n20-fper-reduced, n20-fper-blowup, n20-fper-dense, n20-fper-union, n20-fper-cut]
+sources: [maggi2012, ambrosiofuscopallara2000, evansgariepy2015, giusti1984, federer1969, federer1959, degiorgi1954, caccioppoli1952, flemingrishel1960, rudinosherfatemi1992, boykovkolmogorov2003, ambrosiocasellesmasnoumorel2001, mathlib2026]
+source: content/N20-geometric-measure-theory/06-finite-perimeter/chapter.yaml
+source_hash: "ae4507e5"
+translator: agent
+reviewed_by: ""

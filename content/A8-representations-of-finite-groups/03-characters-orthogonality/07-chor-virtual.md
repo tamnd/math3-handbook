@@ -10,7 +10,7 @@ A **virtual character** of $G$ is a difference $\chi - \psi$ of two characters o
 
 Every character is a sum of irreducible characters, so the virtual characters are the integer combinations $\sum_{\chi}a_\chi\chi$ of the irreducible characters, with $a_\chi \in \mathbb{Z}$. These coefficients are unique by @thm:chor-basis. So $R(G)$ is a free abelian group with the basis $\operatorname{Irr}(G)$. By @prop:chor-constructions it is closed under products, so it is a ring, the ring of virtual characters. A virtual character is a character exactly when all its coefficients are at least $0$.
 
-::: proposition prop:chor-virtual-irreducible (Irreducibility of virtual characters)
+::: proposition prop:chor-virtual-irreducible (Irreducibility of virtual characters) {lean="none: the proof needs that the irreducible characters are an orthonormal basis of the virtual characters, which is left to a later pass"}
 Let $\theta \in R(G)$ with $\langle \theta, \theta \rangle = 1$ and $\theta(1) > 0$. Then $\theta$ is an irreducible character.
 :::
 

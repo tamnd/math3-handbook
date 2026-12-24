@@ -1,0 +1,11 @@
+key: talagrand1987
+type: article
+authors: [Michel Talagrand]
+title: Regularity of Gaussian processes
+journal: Acta Mathematica
+volume: 159
+year: 1987
+pages: 99-149
+doi: 10.1007/bf02392556
+open: false
+note: Proves that a Gaussian process with bounded paths has a majorizing measure.

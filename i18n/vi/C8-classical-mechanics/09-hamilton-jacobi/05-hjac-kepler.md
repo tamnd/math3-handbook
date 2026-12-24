@@ -1,7 +1,7 @@
 ---
 title: "Trở lại bài toán Kepler"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/05-hjac-kepler.md
-source_hash: "a5b71f75"
+source_hash: "b580c4a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Vậy quỹ đạo là một elip với $0 < e < 1$, và mặt phẳng của nó
 Tại điểm nút lên $\vartheta$ giảm, nên $p_\vartheta < 0$ ở đó. Cho $r_{\min}$ là điểm quay lại dưới, và cho
 $$ S = M_3\varphi + \int_\vartheta^{\pi/2}\sqrt{M^2 - \frac{M_3^2}{\sin^2s}}\,ds + \int_{r_{\min}}^r\sqrt{2mE + \frac{2mk}s - \frac{M^2}{s^2}}\,ds . $$ {#eq:hjac-kepler-s}
 
-::: proposition prop:hjac-kepler (Tích phân đầy đủ của bài toán Kepler)
+::: proposition prop:hjac-kepler (Tích phân đầy đủ của bài toán Kepler) {lean="none: các tích phân từ các điểm quay đã có trong Lean, nhưng các góc của quỹ đạo trong không gian chưa được tính ở đó"}
 Trên tập mà @eq:hjac-kepler-domain đúng, $p_r > 0$ và $p_\vartheta < 0$, hàm $S$ là một tích phân đầy đủ với các tham số $(E, M, M_3)$. Cho $u$ là dị thường tâm sai, và cho $f$ là góc tại tâm từ điểm gần nhất đến vật. Cho $\psi$ là góc từ điểm nút lên đến vật, và $h$ là góc từ trục $x_1$ đến điểm nút. Khi đó
 $$ \frac{\partial S}{\partial E} = \frac T{2\pi}(u - e\sin u) , \qquad \frac{\partial S}{\partial M} = \psi - f , \qquad \frac{\partial S}{\partial M_3} = h . $$ {#eq:hjac-kepler-derivatives}
 :::
@@ -44,7 +44,7 @@ Quỹ đạo xuyên suốt. Đường cong là một nghiệm Runge-Kutta của 
 
 Đạo hàm theo $E$ tăng $T$ trong mỗi chu kỳ. Một tham số tốt hơn $E$ biến nó thành một góc, tăng $2\pi$.
 
-::: definition def:hjac-delaunay (Các biến Delaunay)
+::: definition def:hjac-delaunay (Các biến Delaunay) {lean="none: định nghĩa cần các góc của quỹ đạo trong không gian từ tích phân đầy đủ của bài toán Kepler, mà tích phân này chưa có trong Lean"}
 Cho $\mathcal{D}$ là tập các trạng thái $(\mathbf{x}, \mathbf{p})$ của bài toán Kepler với $0 < e < 1$ và $\lvert M_3 \rvert < M$. Với một trạng thái trong $\mathcal{D}$, **các biến Delaunay** là ba động lượng
 $$ \Lambda = \sqrt{mka} , \qquad M = \lvert\mathbf{M}\rvert , \qquad M_3 , $$ {#eq:hjac-delaunay}
 và ba góc theo môđun $2\pi$. Dị thường trung bình là $\ell = 2\pi(t - t_0)/T$, trong đó $t_0$ là một thời điểm ở điểm gần nhất. Góc $g$ đi trong mặt phẳng của quỹ đạo từ điểm nút lên đến điểm gần nhất, và $h$ đi từ trục $x_1$ đến điểm nút lên.
@@ -52,7 +52,7 @@ và ba góc theo môđun $2\pi$. Dị thường trung bình là $\ell = 2\pi(t -
 
 Trong thiên văn học các động lượng được viết là $L$, $G$ và $H$. Ở đây $L$ là Lagrangian và $H$ là hàm Hamilton, nên ta dùng các chữ khác.
 
-::: proposition prop:hjac-delaunay (Ánh xạ Delaunay là chính tắc)
+::: proposition prop:hjac-delaunay (Ánh xạ Delaunay là chính tắc) {lean="none: mệnh đề cần tích phân đầy đủ của bài toán Kepler, mà tích phân này chưa có trong Lean"}
 Ánh xạ $(\mathbf{x}, \mathbf{p}) \mapsto (\ell, g, h, \Lambda, M, M_3)$ là một vi phôi chính tắc từ $\mathcal{D}$ lên $(\mathbb{R}/2\pi\mathbb{Z})^3 \times \{0 < M < \Lambda, \lvert M_3 \rvert < M\}$, với dạng $d\ell \wedge d\Lambda + dg \wedge dM + dh \wedge dM_3$. Trong các biến này
 $$ H = -\frac{mk^2}{2\Lambda^2} , \qquad \ell' = \frac{mk^2}{\Lambda^3} = \frac{2\pi}T , $$ {#eq:hjac-delaunay-h}
 và năm biến còn lại không đổi.

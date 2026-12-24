@@ -1,0 +1,5 @@
+title: "The linear algebra method"
+budget: 38
+concepts: [oddtown, nonuniform-fisher-inequality, graham-pollak-theorem, two-distance-set, ray-chaudhuri-wilson-theorem, frankl-wilson-theorem, borsuk-problem, skew-set-pairs-theorem, weakly-saturated-graph]
+figures: [d7-ldim-opening, d7-ldim-fisher, d7-ldim-graham-pollak, d7-ldim-two-distance, d7-ldim-intersections, d7-ldim-ramsey, d7-ldim-borsuk, d7-ldim-borsuk-count, d7-ldim-weak-saturation]
+sources: [jukna2011, matousek2010, aigner2018, babai1992, fisher1940, majumdar1953, berlekamp1969, grahampollak1971, tverberg1982, larman1977, blokhuis1984, lisonek1997, raychaudhuri1975, witt1938, franklwilson1981, larmanrogers1972, erdos1947, borsuk1933, kahnkalai1993, jenrich2018, nilli1994, hinrichs2003, bondarenko2014, jenrich2014, grinsztajn2026, openai2026g, raigorodskii2000, degrey2018, bollobas1965, bollobas1968, lovasz1977, frankl1982, kalai1984, alon1985a, grolmusz2000, mathlib2026]

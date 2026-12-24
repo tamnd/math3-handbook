@@ -10,13 +10,13 @@ By @prop:jrad-pim-simple, each $S_j$ is the top $P_j/JP_j$ of a principal indeco
 $$ k[G] \cong P_1^{n_1} \oplus \dots \oplus P_l^{n_l} . $$
 Each $P_j$ is a summand of $k[G]$, so it is projective. Taking dimensions, $|G| = \sum_j n_j\dim P_j$.
 
-::: definition def:modr-cartan (Cartan matrix)
+::: definition def:modr-cartan (Cartan matrix) {lean="none: the definition counts the composition factors of the projective indecomposable modules, and Mathlib has no such counts for representations, so it is left to a later pass"}
 Let $c_{ij}$ be the number of times $S_i$ is a composition factor of $P_j$. The **Cartan matrix of a group algebra** $k[G]$ is the $l \times l$ matrix $C = (c_{ij})$. Its entries are the Cartan invariants.
 :::
 
 So $\dim P_j = \sum_i c_{ij}n_i$, and $c_{jj} \ge 1$.
 
-::: theorem thm:modr-cdc (Brauer reciprocity)
+::: theorem thm:modr-cdc (Brauer reciprocity) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $C = D^{\mathsf T}D$. In particular $C$ is symmetric.
 :::
 

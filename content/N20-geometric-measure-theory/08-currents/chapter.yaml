@@ -1,0 +1,5 @@
+title: "Currents"
+budget: 36
+concepts: [comass, geometric-current, current-mass, normal-current, integral-current, constancy-theorem, slice-of-current, flat-norm]
+figures: [n20-curr-opening, n20-curr-tentacle, n20-curr-comass, n20-curr-boundary, n20-curr-multiplicity, n20-curr-homotopy, n20-curr-slice, n20-curr-flat, n20-curr-codim-one]
+sources: [federer1969, simon1983a, krantzparks2008, morgan2016, federerfleming1960, derham1955, whitney1957, ambrosiokirchheim2000a, mathlib2026]

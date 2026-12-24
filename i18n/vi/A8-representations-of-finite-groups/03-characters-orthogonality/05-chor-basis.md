@@ -1,14 +1,14 @@
 ---
 title: "Các đặc trưng bất khả quy là một cơ sở"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/05-chor-basis.md
-source_hash: "d6f4ec3c"
+source_hash: "0d3ad8d6"
 translator: agent
 reviewed_by: ""
 ---
 
 Các đặc trưng bất khả quy là trực chuẩn trong $\mathcal{C}(G)$, nên chúng độc lập tuyến tính, và có nhiều nhất $r$ đặc trưng như vậy, trong đó $r$ là số lớp. Với $S_3$ và $S_4$, ta đã tìm được đúng $3$ và $5$ đặc trưng. Mục này chỉ ra rằng điều đó luôn xảy ra.
 
-::: theorem thm:chor-basis (Các đặc trưng bất khả quy là một cơ sở)
+::: theorem thm:chor-basis (Các đặc trưng bất khả quy là một cơ sở) {lean="none: chứng minh cần việc các đặc trưng bất khả quy lập thành một cơ sở của không gian các hàm lớp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Các đặc trưng bất khả quy của $G$ tạo thành một cơ sở trực chuẩn của $\mathcal{C}(G)$.
 :::
 
@@ -22,7 +22,7 @@ Bước đếm là bước duy nhất cần đến A6. @exr:chor-basis-fourier c
 Các hàm lớp của $S_3$ như các vectơ trong $\mathbb{R}^3$, với giá trị trên mỗi lớp $C$ được nhân với $\sqrt{|C|/6}$. Ba đặc trưng bất khả quy trở thành $(0.408, 0.707, 0.577)$, $(0.408, -0.707, 0.577)$ và $(0.816, 0, -0.577)$. Chúng là ba vectơ trực chuẩn, nên chúng là một cơ sở.
 :::
 
-::: corollary cor:chor-sum-squares (Đếm các đặc trưng bất khả quy)
+::: corollary cor:chor-sum-squares (Đếm các đặc trưng bất khả quy) {lean="none: chứng minh cần việc các đặc trưng bất khả quy lập thành một cơ sở của không gian các hàm lớp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Số đặc trưng bất khả quy của $G$ bằng số lớp liên hợp của $G$, và $|G| = \sum_{\chi \in \operatorname{Irr}(G)}\chi(1)^2$.
 :::
 
@@ -40,7 +40,7 @@ Các bậc của các đặc trưng bất khả quy của $S_4$ dưới dạng c
 
 Cho $f: G \to \mathbb{C}$ là một hàm bất kỳ, không nhất thiết là hàm lớp. Với một biểu diễn $\rho$, đặt $\hat{f}(\rho) = \sum_{g}f(g)\rho(g)$, một ma trận có cùng cỡ với $\rho$. Với mỗi lớp biểu diễn bất khả quy, chọn một biểu diễn $\rho$ trong lớp đó, có bậc $d_\rho$. Với $G = C_n$, mọi $\rho$ đều có bậc $1$, và $\hat f$ là [[discrete-fourier-transform|biến đổi Fourier rời rạc]].
 
-::: theorem thm:chor-fourier-inversion (Nghịch đảo Fourier và Plancherel)
+::: theorem thm:chor-fourier-inversion (Nghịch đảo Fourier và Plancherel) {lean="none: chứng minh cần việc các đặc trưng bất khả quy lập thành một cơ sở của không gian các hàm lớp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $f, h: G \to \mathbb{C}$, và đặt $h^{*}(g) = \overline{h(g^{-1})}$. Khi đó
 $$ f(g) = \frac{1}{|G|}\sum_{\rho}d_\rho\operatorname{tr}\bigl(\rho(g^{-1})\hat{f}(\rho)\bigr), $$
 $$ \sum_{g \in G}f(g)\overline{h(g)} = \frac{1}{|G|}\sum_{\rho}d_\rho\operatorname{tr}\bigl(\hat{f}(\rho)\widehat{h^{*}}(\rho)\bigr), $$

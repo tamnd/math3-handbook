@@ -46,7 +46,7 @@ The integral of $dw$ over a closed curve is $0$, and the claim follows.
 
 The actions become useful when the torus moves. For this we need that the tori near $\mathcal{T}$ fit together smoothly.
 
-::: lemma lem:larn-neighbor-tori (Tori come in families)
+::: lemma lem:larn-neighbor-tori (Tori come in families) {lean="none: Mathlib has no smooth families of invariant tori over the values of the integrals"}
 Let $\mathcal{T}$ be a compact regular component of $M_{f^0}$. There are an open ball $B$ about $f^0$, an open set $W \supseteq \mathcal{T}$ in $N$, and smooth maps $v_1, \dots, v_n \colon B \to \mathbb{R}^n$ and $\sigma \colon B \to W$ with these properties. For each $f \in B$ the vectors $v_1(f), \dots, v_n(f)$ are a basis of $\mathbb{R}^n$, and
 $$ \Psi(\varphi, f) = g^{\tau}(\sigma(f)) , \quad \tau = \sum_j\frac{\varphi_j}{2\pi}v_j(f) , \qquad F(\Psi(\varphi, f)) = f , $$ {#eq:larn-family}
 defines a diffeomorphism $\Psi \colon T^n \times B \to W$. So each $W \cap M_f$ with $f \in B$ is a regular component of $M_f$ and a torus.
@@ -68,7 +68,7 @@ They generate $\Gamma(f)$ if $B$ is small enough. Otherwise there are $f^k \to f
 
 The curves $\gamma_j(f)$, on which only $\varphi_j$ varies, now move smoothly with $f$. So the actions are smooth functions $I_j(f)$ on $B$.
 
-::: lemma lem:larn-actions-independent (The actions are coordinates)
+::: lemma lem:larn-actions-independent (The actions are coordinates) {lean="none: the proof needs a smooth family of invariant tori, which Mathlib does not have"}
 In the situation of @lem:larn-neighbor-tori let $\omega = -d\lambda$ on $W$. Then
 $$ \frac{\partial I_j}{\partial f_i}(f) = \frac1{2\pi}v_j^i(f) , $$ {#eq:larn-action-derivative}
 where $v_j^i$ is the $i$-th component of $v_j$. In particular $\det(\partial I_j/\partial f_i) \ne 0$, and the flow of the Hamiltonian field of $I_j \circ F$ on $W$ is $\varphi_j \mapsto \varphi_j + s$. It has the period $2\pi$.

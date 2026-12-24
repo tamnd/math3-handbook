@@ -29,7 +29,7 @@ Let $B$ be the subgroup of the upper triangular matrices in $G$, of order $q(q -
 
 The group $G$ acts on the $q + 1$ lines through $0$ in $F^2$, and it is transitive on them. The stabilizer of the line $L_0 = \langle e_1 \rangle$ is $B$. So the left cosets $xB$ match the lines $xL_0$, and $\operatorname{Ind}_B^G 1$ is the permutation character $\pi$ on the lines (@prop:indr-induced-perm). Let $w = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.
 
-::: proposition prop:mck-bruhat (Two double cosets)
+::: proposition prop:mck-bruhat (Two double cosets) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $G = B \sqcup BwB$, and $B \cap wBw^{-1} = T$.
 :::
 
@@ -51,7 +51,7 @@ The action on the lines is doubly transitive, since $G$ maps each pair of indepe
 The **Steinberg representation** of $G$ is the irreducible representation with the character $\mathrm{St} = \pi - 1$, where $\pi = \operatorname{Ind}_B^G 1$ is the permutation character on the $q + 1$ lines.
 :::
 
-::: proposition prop:mck-steinberg (Values of the Steinberg character)
+::: proposition prop:mck-steinberg (Values of the Steinberg character) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 The character $\mathrm{St}$ is irreducible of degree $q$. Its values at the scalar, one block, split and elliptic classes are $q$, $0$, $1$ and $-1$.
 :::
 
@@ -69,7 +69,7 @@ is a linear character of $B$, since the diagonal of a product of triangular matr
 The **principal series representation** $W(\alpha, \beta)$ is $\operatorname{Ind}_B^G(\alpha \otimes \beta)$, of degree $[G : B] = q + 1$. We write $W(\alpha, \beta)$ also for its character.
 :::
 
-::: theorem thm:mck-principal-series (The principal series)
+::: theorem thm:mck-principal-series (The principal series) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 Let $\alpha, \beta, \alpha', \beta'$ be linear characters of $F^{\times}$.
 
 1. $\langle W(\alpha, \beta), W(\alpha', \beta') \rangle = [\alpha = \alpha', \beta = \beta'] + [\alpha = \beta', \beta = \alpha']$, where $[\,\cdot\,]$ is $1$ when the condition holds and $0$ otherwise.
@@ -96,7 +96,7 @@ The list so far has $q - 1$ characters $\alpha(\det)$ of degree $1$, $q - 1$ cha
 An irreducible representation $V$ of $G$ is a **cuspidal representation** when no nonzero vector of $V$ is fixed by $U$.
 :::
 
-::: theorem thm:mck-gl2-degrees (The irreducible characters of GL2)
+::: theorem thm:mck-gl2-degrees (The irreducible characters of GL2) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 The group $G$ has the following $q^2 - 1$ irreducible characters:
 
 1. the $q - 1$ characters $\alpha(\det)$, of degree $1$;
@@ -108,7 +108,7 @@ The group $G$ has the following $q^2 - 1$ irreducible characters:
 ::: proof
 First, an irreducible $V$ is cuspidal exactly when its character is not on the list 1 to 3. The space $V^U$ of the vectors fixed by $U$ is mapped to itself by $B$, since $U$ is normal in $B$. If $V^U \ne 0$, then $B$ acts on it through the abelian group $B/U \cong T$, so some line in $V^U$ is stable under $B$. The group $B$ acts on it by a character $\alpha \otimes \beta$, so by reciprocity $V$ is a constituent of $W(\alpha, \beta)$, and it is on the list. Conversely, if $V$ is a constituent of $W(\alpha, \beta)$, then $\operatorname{Res}_B V$ contains $\alpha \otimes \beta$ by reciprocity, which is $1$ on $U$. So $V^U \ne 0$.
 
-So the $q(q - 1)/2$ missing characters are the cuspidal ones. Let $P$ be the group of the matrices $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. It maps the set of the vectors $(x, 1)$ to itself by $x \mapsto ax + b$, so $P \cong \operatorname{Aff}(F)$, with $U$ as the translations. Let $\chi$ be cuspidal. By @prop:mck-affine-group, the irreducible characters of $P$ are $q - 1$ linear characters that are $1$ on $U$ and $\psi_{q-1}$. A linear constituent of $\operatorname{Res}_P\chi$ would give a vector fixed by $U$. So $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ with $m \ge 1$, and $\chi(1) \ge q - 1$.
+So the $q(q - 1)/2$ missing characters are the cuspidal ones. Let $P$ be the group of the matrices $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. It maps the set of the vectors $(x, 1)$ to itself by $x \mapsto ax + b$, so $P \cong \operatorname{Aff}(F)$, with $U$ as the translations. Let $\chi$ be cuspidal. By @prop:mck-affine-group, the irreducible characters of $P$ are $q - 1$ linear characters that are $1$ on $U$ and $\psi_{q-1}$. If one of these $q - 1$ linear characters were a constituent of $\operatorname{Res}_P\chi$, it would give a nonzero vector fixed by $U$. So $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ with $m \ge 1$, and $\chi(1) \ge q - 1$.
 
 Now count. By @cor:chor-sum-squares, the cuspidal degrees satisfy
 $$ \sum_{\chi \text{ cuspidal}}\chi(1)^2 = |G| - (q - 1)(1 + q^2) - \frac{(q - 1)(q - 2)}{2}(q + 1)^2 = \frac{q(q - 1)}{2}(q - 1)^2. $$

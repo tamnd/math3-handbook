@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.89pt" height="162.95pt" viewBox="0 0 324.89 162.95">
 <!-- figure p8-chn-lipschitz from figs/P8/p8-chn-lipschitz.py, function lipschitz; fig:chn-lipschitz -->
-<metadata id="m3-figure">{"name": "p8-chn-lipschitz", "source": "figs/P8/p8-chn-lipschitz.py", "function": "lipschitz", "labels": ["fig:chn-lipschitz"], "sha256": "5f7fb77c3d25e4b853b7ada34dd3afee7cefbe3869b1aafedc6181d5d73c0d3f", "alt": "(a) On a square grid with eight cells per side a thin smooth curve and below it a thick polygon with corners on the grid. (b) The same grid. From each grid point three segments go to the right: one up, one level, one down."}</metadata>
+<metadata id="m3-figure">{"name": "p8-chn-lipschitz", "source": "figs/P8/p8-chn-lipschitz.py", "function": "lipschitz", "labels": ["fig:chn-lipschitz"], "sha256": "5e9c3c5f80d5b0a9bcac9f08f62dc90089e8d902acdc9a2fec2db1ee77cde134", "alt": "(a) On a square grid with eight cells per side a thin smooth curve and below it a thick polygon with corners on the grid. (b) The same grid. From each grid point, segments go to the next column on the right, to each point there that is at most one step higher or lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

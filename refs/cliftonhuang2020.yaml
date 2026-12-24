@@ -1,0 +1,12 @@
+key: cliftonhuang2020
+type: article
+authors: [Alexander Clifton, Hao Huang]
+title: "On almost k-covers of hypercubes"
+journal: Combinatorica
+volume: 40
+number: 4
+year: 2020
+pages: "511-526"
+doi: 10.1007/s00493-019-4221-y
+open: false
+note: Covers every vertex of the cube but one at least k times.

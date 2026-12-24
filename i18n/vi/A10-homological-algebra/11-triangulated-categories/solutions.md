@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/11-triangulated-categories/solutions.md
-source_hash: "90aeec8b"
+source_hash: "cc6a7968"
 translator: agent
 reviewed_by: ""
 ---

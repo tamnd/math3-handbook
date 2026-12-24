@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-ldim-borsuk-count.py in Vietnamese.
+alt:
+  d7-ldim-borsuk-count: "Một biểu đồ có các số nguyên tố 7, 11, 13 và 17 trên trục ngang và một trục đứng theo thang lôgarit từ 10 đến 100000. Các điểm tô kín tại 68, 549, 1562 và 12660 nằm gần như trên một đường thẳng dốc. Các điểm rỗng tại 378, 946, 1326 và 2278 tăng chậm. Hai đường cong cắt nhau giữa 11 và 13."

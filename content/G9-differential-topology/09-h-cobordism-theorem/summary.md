@@ -18,8 +18,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V \sqcup V'$ | the lower and the upper boundary of a cobordism W | @sec:hcob-statement |
-| $C$, $C'$ | the two arcs from p to q that bound a Whitney disc | @sec:hcob-whitney |
+| $V \sqcup V'$ | the lower and the upper boundary of a cobordism $W$ | @sec:hcob-statement |
+| $C$, $C'$ | the two arcs from $p$ to $q$ that bound a Whitney disc | @sec:hcob-whitney |
 | $D^n \cup_\varphi D^n$ | two discs that are glued by a diffeomorphism of their boundary | @sec:hcob-spheres |
 | $\mathbb{Z}[\pi]$ | the group ring of the fundamental group | @sec:hcob-limits |
 | $\operatorname{Wh}(\pi)$ | the Whitehead group of the fundamental group | @sec:hcob-limits |

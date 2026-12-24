@@ -50,7 +50,7 @@ For a wire that is a graph $y(x)$ over $0 \le x \le a$, @eq:varp-descent-time is
 $$ L(y, y') = \sqrt{\frac{1 + y'^2}{2gy}} , \qquad y > 0 . $$ {#eq:varp-brachistochrone-l}
 At $x = 0$ the wire has $y = 0$, and there $L$ is not defined.
 
-::: proposition prop:varp-brachistochrone (The brachistochrone)
+::: proposition prop:varp-brachistochrone (The brachistochrone) {lean="none: the proof needs a change of variables for curves that are not smooth at the start, which is not done in Lean"}
 Let $a > 0$, $b > 0$ and $r > 0$.
 
 1. The graph of the cycloid $x = r(\theta - \sin\theta)$, $y = r(1 - \cos\theta)$, $0 < \theta < 2\pi$, solves the Euler-Lagrange equation of @eq:varp-brachistochrone-l on $0 < x < 2\pi r$.

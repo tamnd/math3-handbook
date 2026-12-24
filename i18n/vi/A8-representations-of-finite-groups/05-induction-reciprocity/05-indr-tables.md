@@ -1,7 +1,7 @@
 ---
 title: "Bảng đặc trưng bằng phép cảm sinh"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/05-indr-tables.md
-source_hash: "75ce7518"
+source_hash: "9a8b26d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Chuẩn của nó là $\frac{1}{24}(4 + 3 \cdot 4 + 8) = 1$, nên nó bất kh�
 
 ## Các nhóm con abel
 
-::: proposition prop:indr-abelian-subgroup (Bậc và các nhóm con abel)
+::: proposition prop:indr-abelian-subgroup (Bậc và các nhóm con abel) {lean="none: chứng minh cần tính thuận nghịch Frobenius cho biểu diễn và một thành phần tuyến tính của phép hạn chế xuống A, phần này được để lại cho một lượt sau"}
 Cho $A$ là một nhóm con abel của $G$. Khi đó $\chi(1) \le [G : A]$ với mọi $\chi \in \operatorname{Irr}(G)$.
 :::
 
