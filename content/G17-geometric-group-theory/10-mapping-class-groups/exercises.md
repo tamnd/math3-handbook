@@ -43,7 +43,7 @@ Show that the centre of $\operatorname{Mod}(S_g)$ is trivial for $g \geq 3$. Use
 :::
 
 ::: exercise exr:mcgs-braids {level=3}
-Let $D$ be the unit disc with $n$ marked points $P$ in its interior. Show that $\operatorname{Mod}(D)$ is isomorphic to the braid group $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ of @prop:covr-braids. You may use this fact: for a loop $P_t$ of $n$-point sets there are homeomorphisms $h_t$ of $D$ that fix the boundary, with $h_0 = \mathrm{id}$ and $h_t(P) = P_t$, and for a continuous family of loops they can be chosen continuously.
+Let $D$ be the unit disc with $n$ marked points $P$ in its interior. Show that $\operatorname{Mod}(D)$ is isomorphic to the braid group $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ of @prop:covr-braids. You may use this fact: for a loop $P_t$ of $n$-point sets there are homeomorphisms $h_t$ of $D$ that fix the boundary, with $h_0 = \mathrm{id}$ and $h_t(P) = P_t$. For a continuous family of loops they can be chosen continuously.
 :::
 
 ::: exercise exr:mcgs-humphries {level=4 source=humphries1979}

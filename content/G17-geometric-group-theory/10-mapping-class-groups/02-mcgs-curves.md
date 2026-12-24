@@ -32,7 +32,7 @@ Two curves are transverse if they meet in finitely many points and cross there. 
 The **geometric intersection number** $i(a, b)$ of two curves is the smallest number of crossings of transverse curves $a'$ and $b'$ that are isotopic to $a$ and $b$.
 :::
 
-By part 3 of the theorem it is enough to move $a$. A parallel copy of $a$ shows that $i(a, a) = 0$. A *bigon* of $a$ and $b$ is a closed disc in $S$ without marked points whose boundary consists of one arc of $a$ and one arc of $b$ that meet only in their two ends (@fig:mcgs-bigon). We call $a$ and $b$ *tight* if they are transverse and have no bigon.
+By part 3 of the theorem it is enough to move $a$. A parallel copy of $a$ shows that $i(a, a) = 0$. A *bigon* of $a$ and $b$ is a closed disc in $S$ without marked points, bounded by one arc of $a$ and one arc of $b$ that meet only in their ends (@fig:mcgs-bigon). We call $a$ and $b$ *tight* if they are transverse and have no bigon.
 
 ::: figure fig:mcgs-bigon {fig=g17-mcgs-bigon width=0.95}
 (a) The curves $a$ and $b$ cross in four points, and the shaded disc is a bigon. (b) Here $a$ is pushed across it, and two crossings remain. (c) The disc between the two arcs contains a marked point, so it is not a bigon.
