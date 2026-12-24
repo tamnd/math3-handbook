@@ -142,7 +142,7 @@ for small $\delta$, where $C$ depends on $U$, $\lambda_1$ and the bounds of the 
 ::: example ex:eei-barta (A lower bound in one line)
 For $-\Delta$ in the unit disc let $w = 1 - r^4$. Then $-\Delta w = 16 r^2$, and the infimum is $0$, which is useless. For $w = 1 - r^2$ it is $\inf \frac{4}{1 - r^2} = 4$. A mixture is better: $w = (1 - r^2)(3 - r^2) = 3 - 4r^2 + r^4$ has $-\Delta w = 16 (1 - r^2)$, so
 $$ \frac{-\Delta w}{w} = \frac{16}{3 - r^2} \ge \frac{16}3 = 5.333 . $$
-The true value is $5.783$. The function was not a guess: $-\Delta w$ is $16$ times the first trial function $1 - r^2$. One step with the inverse of $L$ made the bound better, and @sec:eei-computing makes this an algorithm.
+The true value is $5.783$. The function was not a guess: $-\Delta w$ is $16$ times the trial function $1 - r^2$. One step with the inverse of $L$ made the bound better, and @sec:eei-computing makes this an algorithm.
 :::
 
 ::: check chk:eei-principal

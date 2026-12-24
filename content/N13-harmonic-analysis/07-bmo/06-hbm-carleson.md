@@ -65,7 +65,7 @@ $$ |\nabla u_2(x, t)| \le C \int_{\mathbb{R}^n \setminus Q} \frac{|b(z) - b_Q|}{
 The tent lies in $B \times (0, r]$, and $\int_0^r t \, dt = \frac12 r^2$. So the integral of $|\nabla u_2|^2 t$ over the tent is at most $C |B| \, \lVert b \rVert_{\mathrm{BMO}}^2$. Now use $|\nabla u|^2 \le 2 |\nabla u_1|^2 + 2 |\nabla u_2|^2$.
 :::
 
-The converse is also true. If $f(x) (1 + |x|)^{-n-1}$ is integrable and $|\nabla u|^2 \, t \, dx \, dt$ is a Carleson measure, then $f \in \mathrm{BMO}$ [@stein1993, Chapter IV].
+The converse is also true. If $f(x) (1 + |x|)^{-n-1}$ is integrable, $u$ is the Poisson extension of $f$ and $|\nabla u|^2 \, t \, dx \, dt$ is a Carleson measure, then $f \in \mathrm{BMO}$ [@stein1993, Chapter IV].
 
 For $n = 1$ and $b = \operatorname{sgn}$ we have $u(x, t) = \frac2\pi \arctan \frac xt$ and $|\nabla u|^2 = \frac{4}{\pi^2 (x^2 + t^2)}$. In polar coordinates one finds that the integral of $|\nabla u|^2 \, t$ over the tent over $(-r, r)$ is $\frac{2r}{\pi}$. Without the factor $t$ it is infinite.
 
