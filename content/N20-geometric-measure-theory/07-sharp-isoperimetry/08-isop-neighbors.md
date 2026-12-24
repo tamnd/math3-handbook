@@ -34,6 +34,8 @@ $$ P_f = r \int_0^{2\pi} \big( |\cos \theta| + |\sin \theta| \big) \, d\theta = 
 For this weight the square is better than the disc.
 :::
 
+@fig:isop-wulff shows this weight and two others with their shapes.
+
 ::: figure fig:isop-wulff {fig=n20-isop-wulff width=0.95}
 Three weights and their Wulff shapes. The outer curve has the distance $f(\nu)$ from the center in the direction $\nu$. (a) $f = |\nu_1| + |\nu_2|$. (b) $f = \max(|\nu_1|, |\nu_2|)$. (c) $f = 1 + 0.3 \cos 4\theta$.
 :::
@@ -52,7 +54,7 @@ $$ \alpha(E)^2 \le C(n) \, \delta(E) \qquad \text{for all measurable } E \text{ 
 
 Two soap bubbles that meet share a wall. This costs less area than two separate spheres. The *standard double bubble* has three spherical pieces, or arcs in the plane. They meet at angles of $120°$, see @exr:isop-double-bubble. If $r_1 \le r_2$ are the radii of the outer pieces and $r_3$ is the radius of the wall, then
 $$ \frac{1}{r_1} = \frac{1}{r_2} + \frac{1}{r_3} , $$ {#eq:isop-bubble-radii}
-with $r_3 = \infty$ if the wall is flat.
+with $r_3 = \infty$ if the wall is flat. @fig:isop-bubble shows two of them.
 
 ::: figure fig:isop-bubble {fig=n20-isop-bubble width=0.8}
 Standard double bubbles in the plane. (a) Equal areas: the wall is a segment. (b) The left region has four times the area of the right one. The wall bends into the larger region. In both pictures all angles at the two corners are $120°$.

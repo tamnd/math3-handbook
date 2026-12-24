@@ -73,7 +73,7 @@ For a convex polygon we put a grid of width $h$ over the plane and replace $-\De
 | $h = \frac{1}{64}$ | 22.78 | 19.74 | 18.91 | 18.58 | 18.34 | 18.21 |
 | combined | 22.79 | 19.74 | 18.92 | 18.59 | 18.34 | 18.22 |
 
-The exact values are $\frac{4\pi^2}{\sqrt3} = 22.79$ for the triangle and $2\pi^2 = 19.74$ for the square. All values are larger than $18.17$, the value of the disc, as @thm:isop-faber-krahn says.
+The exact values are $\frac{4\pi^2}{\sqrt3} = 22.79$ for the triangle and $2\pi^2 = 19.74$ for the square. All values are larger than $18.17$, the value of the disc, as @thm:isop-faber-krahn says. @fig:isop-eigenvalue shows more polygons.
 
 ::: figure fig:isop-eigenvalue {fig=n20-isop-eigenvalue width=0.75}
 The first eigenvalue of the regular polygons with $k$ sides and area $1$. The dashed line is the value $18.17$ of the disc.
