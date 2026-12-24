@@ -58,7 +58,7 @@ If we fix the point $x$ of the middle vertex, the two edges are independent, and
 ::: example ex:glim-product (The graphon xy)
 Let $W(x, y) = xy$. The variable $x_a$ occurs in one factor for each edge at $a$, so the integral splits:
 $$ t(H, W) = \int \prod_{a} x_a^{d(a)} \, dx = \prod_{a \in V(H)} \frac{1}{d(a) + 1} , $$ {#eq:glim-product-density}
-where $d(a)$ is the degree of $a$ in $H$. The edge density is $t(K_2, W) = \frac{1}{4}$. The density of the 4-cycle is $\left( \frac{1}{3} \right)^4 = \frac{1}{81}$. A random graph with the edge density $\frac{1}{4}$ has only $\left( \frac{1}{4} \right)^4 = \frac{1}{256}$. By the inequality of Cauchy and Schwarz no graphon can go below this number, and @sec:glim-sidorenko asks for which graphs $H$ the same is true.
+where $d(a)$ is the degree of $a$ in $H$. The edge density is $t(K_2, W) = \frac{1}{4}$. The density of the 4-cycle is $\left( \frac{1}{3} \right)^4 = \frac{1}{81}$. A random graph with the edge density $\frac{1}{4}$ has only $\left( \frac{1}{4} \right)^4 = \frac{1}{256}$. By the inequality of Cauchy and Schwarz no graphon with this edge density can go below this number, and @sec:glim-sidorenko asks for which graphs $H$ the same is true.
 :::
 
 ::: example ex:glim-half-graph (The half graph)

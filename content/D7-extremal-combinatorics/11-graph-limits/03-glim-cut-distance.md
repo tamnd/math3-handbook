@@ -45,7 +45,7 @@ By @eq:glim-cut-steps we test the sets $I, J \in \{\emptyset, \{1\}, \{2\}, \{1,
 | $I = \{2\}$ | $-0.4$ | $0.2$ | $-0.2$ |
 | $I = \{1, 2\}$ | $-0.1$ | $-0.2$ | $-0.3$ |
 
-Each block has the area $\frac{1}{4}$, so $\lVert U \rVert_\square = \frac{0.4}{4} = 0.1$. The largest sum belongs to one block and not to the whole square. For comparison, $\lVert U \rVert_1 = \frac{1.3}{4} = 0.325$, and the edge densities differ by $\frac{0.3}{4} = 0.075$.
+Each block has the area $\frac{1}{4}$, so $\lVert U \rVert_\square = \frac{0.4}{4} = 0.1$. The largest absolute value of a sum belongs to one block and not to the whole square. For comparison, $\lVert U \rVert_1 = \frac{1.3}{4} = 0.325$, and the edge densities differ by $\frac{0.3}{4} = 0.075$.
 :::
 
 @fig:glim-cut-norm shows a larger case, where the best set $T$ is not an interval.

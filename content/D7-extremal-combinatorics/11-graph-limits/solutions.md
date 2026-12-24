@@ -61,7 +61,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:glim-two-blocks
-$t(K_2, W) = \frac{1}{4} \left( 1 + \frac{1}{2} + \frac{1}{2} + 0 \right) = \frac{1}{2}$. For the triangle there are 8 choices of the blocks. If all three points are in the first block, the product is 1. If exactly one point is in the second block, which happens in 3 ways, the product is $1 \cdot \frac{1}{2} \cdot \frac{1}{2}$. Otherwise two points are in the second block, and the product is 0. So $t(K_3, W) = \frac{1}{8} \left( 1 + \frac{3}{4} \right) = \frac{7}{32}$.
+$t(K_2, W) = \frac{1}{4} \left( 1 + \frac{1}{2} + \frac{1}{2} + 0 \right) = \frac{1}{2}$. For the triangle there are 8 choices of the blocks. If all three points are in the first block, the product is 1. If exactly one point is in the second block, which happens in 3 ways, the product is $1 \cdot \frac{1}{2} \cdot \frac{1}{2}$. Otherwise at least two points are in the second block, and the product is 0. So $t(K_3, W) = \frac{1}{8} \left( 1 + \frac{3}{4} \right) = \frac{7}{32}$.
 :::
 
 ::: solution exr:glim-constant
@@ -120,7 +120,7 @@ For each $p$ with $0 < p < 1$ take $a = p - \eta$ and $b = p + \eta$ with a smal
 ::: solution exr:glim-bipartite
 If $H$ is not bipartite, there is no homomorphism from $H$ to $K_2$. So $t(H, K_2) = 0$, and $H$ has at least one edge. But $t(K_2, K_2)^{e(H)} = 2^{-e(H)} > 0$. So $H$ does not have the property.
 
-Now let $W(x, y) = \mathbf{1}_S(x) \mathbf{1}_S(y)$ and $s = \lvert S \rvert$. Let $r$ be the number of vertices of $H$ that are not isolated. The integrand is 1 if the points of all these vertices are in $S$, so $t(H, W) = s^r$. The sum of the degrees is $2 e(H)$, so $r \le 2 e(H)$. Since $0 \le s \le 1$, we get $t(H, W) = s^r \ge s^{2 e(H)} = t(K_2, W)^{e(H)}$.
+Now let $W(x, y) = \mathbf{1}_S(x) \mathbf{1}_S(y)$ and $s = \lvert S \rvert$. Let $r$ be the number of vertices of $H$ that are not isolated. The integrand is 1 if the points of all these vertices are in $S$ and 0 otherwise, so $t(H, W) = s^r$. The sum of the degrees is $2 e(H)$, so $r \le 2 e(H)$. Since $0 \le s \le 1$, we get $t(H, W) = s^r \ge s^{2 e(H)} = t(K_2, W)^{e(H)}$.
 :::
 
 ::: solution exr:glim-c6

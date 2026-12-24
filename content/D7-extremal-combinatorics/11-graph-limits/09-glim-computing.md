@@ -16,7 +16,7 @@ Input: a graph $H$ with the vertices $1, \dots, h$, and a step function with the
 The result is $t(H, W) = \Sigma(1)$.
 :::
 
-By induction from $v = h + 1$ down to $1$, the number $\Sigma(v)$ is the sum over all $\theta(v), \dots, \theta(h)$ of the factors that contain one of these blocks. So the algorithm is correct. If all sets $S_v$ have at most $s$ elements, there are at most $k^s$ stored values for each $v$, and the time is at most a constant that depends on $H$ times $k^{s+1}$. For a cycle in its natural order $s = 2$, so a cycle in a graph with $k$ vertices needs about $k^3$ steps, for each length. This is the function `Density`:
+By induction from $v = h + 1$ down to $1$, the number $\Sigma(v)$ is the sum over all $\theta(v), \dots, \theta(h)$ of the product of the factors that contain one of these blocks. So the algorithm is correct. If all sets $S_v$ have at most $s$ elements, there are at most $k^s$ stored values for each $v$, and the time is at most a constant that depends on $H$ times $k^{s+1}$. For a cycle in its natural order $s = 2$, so a cycle in a graph with $k$ vertices needs about $k^3$ steps, for each length. This is the function `Density`:
 
 ```go file=examples/D7/limits/limits.go region=density
 var sum func(v int) float64
