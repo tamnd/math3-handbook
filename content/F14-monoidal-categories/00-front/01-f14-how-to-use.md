@@ -89,7 +89,7 @@ Some objects come back in many chapters. Test each new definition on them.
 
 ## Notation
 
-Categories are $\mathcal{C}$, $\mathcal{D}$ and $\mathcal{V}$, as in F6. The tensor product is $\otimes$ and the unit object is $I$. The associator is $\alpha \colon (A \otimes B) \otimes C \to A \otimes (B \otimes C)$, and the unit maps are $\lambda \colon I \otimes A \to A$ and $\rho \colon A \otimes I \to A$. The braiding is $\sigma_{A,B} \colon A \otimes B \to B \otimes A$. A field is $K$, and in Chapters 11 and 12 it is $k$. "Monoidal functor" means that the maps $F(A) \otimes F(B) \to F(A \otimes B)$ are isomorphisms. If they are only maps, the functor is lax.
+Categories are $\mathcal{C}$, $\mathcal{D}$ and $\mathcal{V}$, as in F6. The tensor product is $\otimes$ and the unit object is $I$. The associator is $\alpha \colon (A \otimes B) \otimes C \to A \otimes (B \otimes C)$, and the unit maps are $\lambda \colon I \otimes A \to A$ and $\rho \colon A \otimes I \to A$. The braiding is $\sigma_{A,B} \colon A \otimes B \to B \otimes A$. A field is $K$. "Monoidal functor" means that the maps $F(A) \otimes F(B) \to F(A \otimes B)$ are isomorphisms. If they are only maps, the functor is lax.
 
 A composite $g \circ f$ means first $f$ and then $g$. In a picture the box of $f$ stands above the box of $g$, so you read from top to bottom. The tensor product goes from left to right. In the picture of $\sigma_{A,B}$ the strand of $A$ goes from the upper left to the lower right, and it lies over the strand of $B$.
 
