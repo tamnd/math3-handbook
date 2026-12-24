@@ -63,12 +63,12 @@ A part of a normal tree, with the root at the bottom. Left: a node $t$, a higher
 :::
 
 ::: example ex:pcar-suslin-tree (One tree, one branch, one antichain)
-There is a second way to see part 2. Force with the first copy of $\mathbb{P}_T$ and get a branch $G$, as on the right side of @fig:pcar-suslin-square. For each $t \in G$ take an immediate successor $t'$ of $t$ that is not in $G$. The nodes $t'$ with $t \in G$ are pairwise incomparable: if $t <_T u$ are in $G$, then the immediate successor of $t$ below $u'$ is in $G$, so it is not $t'$. So in $M[G]$ the poset $\mathbb{P}_T$ has an uncountable antichain. The ccc was true in $M$, and it is false in $M[G]$.
+There is a second way to see part 2. Force with the first copy of $\mathbb{P}_T$ and get a branch $G$, as on the right side of @fig:pcar-suslin-square. For each $t \in G$ take an immediate successor $t'$ of $t$ that is not in $G$. The nodes $t'$ with $t \in G$ are pairwise incomparable: if $t <_T u$ are in $G$, then the immediate successor of $t$ below $u'$ is in $G$, so it is not $t'$. Hence $t'$ is not below $u'$. And $u'$ is not below $t'$, since it is higher. So in $M[G]$ the poset $\mathbb{P}_T$ has an uncountable antichain. The ccc was true in $M$, and it is false in $M[G]$.
 
 By @thm:pcar-product, forcing with the square means that we force with $\mathbb{P}_T$ over $M$, and then with $\mathbb{P}_T$ over $M[G]$. The second step is not a ccc forcing any more. This is the general reason: a chain condition depends on the model.
 :::
 
-If $\Diamond$ is true, then there is a Suslin tree (@thm:gchl-suslin-tree), so some product of two ccc posets does not have the ccc. In particular this is so in $\mathbf{L}$. If ZFC is consistent, then ZFC does not prove that products of ccc posets have the ccc. ZFC does not prove the opposite either. Section 9.4 shows that under Martin's axiom for $\aleph_1$ each ccc poset has the Knaster property. In such a model each product of two ccc posets has the ccc, and there is no Suslin tree.
+If $\Diamond$ is true, then there is a Suslin tree (@thm:gchl-suslin-tree), and so also a normal one (@lem:gchl-normal-tree). So some product of two ccc posets does not have the ccc. In particular this is so in $\mathbf{L}$. If ZFC is consistent, then ZFC does not prove that products of ccc posets have the ccc. ZFC does not prove the opposite either. Section 9.4 shows that under Martin's axiom for $\aleph_1$ each ccc poset has the Knaster property. In such a model each product of two ccc posets has the ccc, and there is no Suslin tree.
 
 ::: check chk:pcar-knaster
 1. Show that each countable poset has the Knaster property.

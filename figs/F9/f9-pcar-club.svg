@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.18pt" height="136.25pt" viewBox="0 0 348.18 136.25">
 <!-- figure f9-pcar-club from figs/F9/f9-pcar-club.py, function club; fig:pcar-club -->
-<metadata id="m3-figure">{"name": "f9-pcar-club", "source": "figs/F9/f9-pcar-club.py", "function": "club", "labels": ["fig:pcar-club"], "sha256": "e17f419752ad77b82e8369b376232231544c0dc856fec3556fb90f21e3337e75", "alt": "The top line goes from 0 to omega_1, and small vertical marks show the points of S. Below it four rows p_0 to p_3 show sets of points under marks of S. Each row has all points of the row above it and new points to the right of them. The last row q has the points of p_3, more points that come close to a dashed vertical line, and a larger point on this line. The line is at a mark of S with the name delta."}</metadata>
+<metadata id="m3-figure">{"name": "f9-pcar-club", "source": "figs/F9/f9-pcar-club.py", "function": "club", "labels": ["fig:pcar-club"], "sha256": "35e3c79bf523f88efe546ccefe511baf508c5de2f8e521278eb6c2b270dea30b", "alt": "The top line ends at omega_1, and small vertical marks show the points of S. Below it four rows p_0 to p_3 show sets of points under marks of S. Each row has all points of the row above it and new points to the right of them. The last row q has the points of p_3, more points that come close to a dashed vertical line, and a larger point on this line. The line is at a mark of S with the name delta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.36pt" height="108.12pt" viewBox="0 0 359.36 108.12">
 <!-- figure f9-pcar-spectrum from figs/F9/f9-pcar-spectrum.py, function spectrum; fig:pcar-spectrum -->
-<metadata id="m3-figure">{"name": "f9-pcar-spectrum", "source": "figs/F9/f9-pcar-spectrum.py", "function": "spectrum", "labels": ["fig:pcar-spectrum"], "sha256": "39b8acb29901ec561cac3a1ded118e737229f7b20ef1b7626a9d955d0717d9c3", "alt": "Two rows with the same marks omega, omega_1, kappa, kappa^+, kappa^++, kappa^+3 and kappa^+4. In both rows a bar with the name closed goes from omega to kappa. In the top row a second bar with the name theta-cc starts at kappa^+ and goes on to the right, so each mark has a bar. In the bottom row the second bar starts at kappa^+3. The marks kappa^+ and kappa^++ have no bar, and hollow points stand there."}</metadata>
+<metadata id="m3-figure">{"name": "f9-pcar-spectrum", "source": "figs/F9/f9-pcar-spectrum.py", "function": "spectrum", "labels": ["fig:pcar-spectrum"], "sha256": "d9586c99bf47ca6a5efc7106b21b83a40aa8e9c6fbaf798d0f1792d17afa6cc3", "alt": "Two rows with the same marks omega, omega_1, dots, kappa, kappa^+, kappa^++, kappa^+3 and kappa^+4. In both rows a bar with the name closed goes from omega to kappa. In the top row a second bar with the name theta-cc starts at kappa^+ and goes on to the right, so each mark has a bar. In the bottom row the second bar starts at kappa^+3. The marks kappa^+ and kappa^++ have no bar, and hollow points stand there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

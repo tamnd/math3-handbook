@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.21pt" height="105.73pt" viewBox="0 0 355.21 105.73">
 <!-- figure f9-pcar-delta-system from figs/F9/f9-pcar-delta-system.py, function delta_system; fig:pcar-delta-system -->
-<metadata id="m3-figure">{"name": "f9-pcar-delta-system", "source": "figs/F9/f9-pcar-delta-system.py", "function": "delta_system", "labels": ["fig:pcar-delta-system"], "sha256": "11a75842170672b163946de5d31a3b94f2f5089e1ef8ab21a462f5b9c2ace357", "alt": "Three rows of points on horizontal lines from 0 to theta. A shaded column on the left, below gamma, has the same three points in each row, and it has the name R. To the right of gamma each row has a tick at its own place: delta, delta' and delta''. The other points of a row are between its tick and the tick of the next row, so no two rows share a point there."}</metadata>
+<metadata id="m3-figure">{"name": "f9-pcar-delta-system", "source": "figs/F9/f9-pcar-delta-system.py", "function": "delta_system", "labels": ["fig:pcar-delta-system"], "sha256": "d1a91a3c50e22b897c7a6bcab0a592d94f4962feff9e09b70e8c226d9c6f3b32", "alt": "Three rows of points on horizontal lines that end at theta. A shaded column on the left, below gamma, has the same three points in each row, and it has the name R. To the right of gamma each row has a tick at its own place: delta, delta' and delta''. The other points of a row are on its tick or to the right of it, and left of the tick of the next row if there is one. So no two rows share a point there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

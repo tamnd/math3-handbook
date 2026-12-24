@@ -115,7 +115,7 @@ Now let $2^{\aleph_0} = \aleph_2$ in $M$, and take the same poset $\mathbb{P} = 
 
 It is lost. Let $x \in 2^\omega \cap M$. A condition $p$ is countable, so there is a limit ordinal $\gamma < \omega_1$ such that $p$ is not defined at any $(0, \gamma + n)$. We can extend $p$ such that $p(0, \gamma + n) = x(n)$ for all $n$. So in $M[G]$ each real $x$ occurs in the row $g_0$ at some limit ordinal $\gamma$, and $\gamma \mapsto (g_0(\gamma + n))_{n \in \omega}$ is a map from a subset of $\omega_1$ onto $2^\omega \cap M$. This set has $\aleph_2$ elements in $M$. So $|\omega_2^M| = \aleph_1$ in $M[G]$.
 
-By the $\omega_3$-cc nothing else is lost. The first cardinals of $M[G]$ are $\omega$, $\omega_1^M$, $\omega_3^M$, $\omega_4^M$, and CH is true in $M[G]$. Part 3 of the theorem fails too: its proof still gives $\omega_3^M$ different subsets of $\omega_1$, but now $\omega_3^M$ is only $\omega_2$. In general $\operatorname{Fn}(\kappa, 2, \kappa)$ makes $2^{<\kappa}$ an ordinal of size $\kappa$.
+By the $\omega_3$-cc nothing else is lost. The first cardinals of $M[G]$ are $\omega$, $\omega_1^M$, $\omega_3^M$, $\omega_4^M$, and CH is true in $M[G]$. So part 1 of the theorem fails. The proof of part 3 still gives $\omega_3^M$ different subsets of $\omega_1$. But $\omega_3^M$ is now only $\omega_2$, so we learn no more than $2^{\aleph_1} \ge \aleph_2$. In general, for regular $\kappa$, the poset $\operatorname{Fn}(\kappa, 2, \kappa)$ makes $2^{<\kappa}$ an ordinal of size $\kappa$.
 :::
 
 ::: check chk:pcar-closed

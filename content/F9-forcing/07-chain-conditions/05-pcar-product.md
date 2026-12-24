@@ -26,6 +26,8 @@ Let $\mathbb{P}, \mathbb{Q} \in M$ be forcing posets, and let $G \subseteq \math
 :::
 
 ::: proof
+For the step from the product to $M[G]$ we use a name for a dense set. For the way back we take the second coordinates of a dense set. Part 3 looks at a new set of least rank.
+
 *Part 1, from the product to two steps.* Let $G \times H$ be generic over $M$. Then $G$ and $H$ are filters. If $D \in M$ is dense in $\mathbb{P}$, then $D \times \mathbb{Q}$ is dense in the product and in $M$. So $G \times H$ meets it, and $G$ meets $D$. So $G$ is generic over $M$.
 
 Let $D \in M[G]$ be dense in $\mathbb{Q}$, and let $\dot{D}$ be a name for $D$. Some $p_0 \in G$ forces that $\dot{D}$ is dense in $\check{\mathbb{Q}}$. In $M$ let

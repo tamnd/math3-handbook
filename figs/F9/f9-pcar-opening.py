@@ -9,10 +9,11 @@ BITS = [0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0]
 CUT = 7                                          # the condition p decides the first CUT places
 assert max(VALUES) < TOP and VALUES[-1] == max(VALUES) and set(BITS) == {0, 1}
 
-ALT = ("Two panels. Left: the numbers 0 to 6 of omega on a horizontal line, and a vertical line that ends at omega_1. "
-       "A dot above each number shows the value g(n). The first four dots have a frame with the name p. The heights "
-       "come close to a dashed line at omega_1. Right: a horizontal line from 0 to omega_1 with a row of zeros and "
-       "ones above it. The first seven digits have a frame with the name p, and dots stand before omega_1.")
+ALT = ("Two panels. Left: the numbers 0 to 6 of omega on a horizontal line, and a vertical line that goes a little "
+       "above omega_1. A dot above each number shows the value g(n). The first four dots have a frame with the name "
+       "p. The heights come close to a dashed line at omega_1. Right: a horizontal line from 0 to omega_1 with a row "
+       "of zeros and ones above it. The first seven digits have a frame with the name p, and dots stand before "
+       "omega_1.")
 
 
 @figure("f9-pcar-opening", size=(FULL * 0.95, 2.2), panels=2, alt=ALT)

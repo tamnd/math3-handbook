@@ -17,8 +17,8 @@ assert {image(x) for x, _ in UP} == set(DOWN)
 
 ALT = ("Two horizontal lines. The upper one is M, with the points omega, omega_1, omega_2, omega_3, dots, lambda, "
        "dots, theta and theta^+. The lower one is M[G], with the points omega, omega_1, omega_2 and omega_3. Arrows "
-       "go straight down from omega, omega_1, theta and theta^+. The arrows from omega_2, omega_3 and lambda all go "
-       "to the lower omega_1. So theta stands above the lower omega_2.")
+       "go straight down from omega, omega_1, theta and theta^+. The upper points omega_2, omega_3 and lambda are "
+       "hollow, and their dashed arrows all go to the lower omega_1. So theta stands above the lower omega_2.")
 
 
 @figure("f9-pcar-levy-collapse", size=(FULL * 0.92, 1.7), alt=ALT)

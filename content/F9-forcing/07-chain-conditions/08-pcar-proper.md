@@ -33,7 +33,7 @@ Let $\theta > \theta_0$, and let $X \preccurlyeq H(\theta)$ be countable with $\
 Each subset of $\mathbb{P}$ is in $H(\theta_0)$. So $X$ and $X_0$ contain the same dense sets and the same conditions of $\mathbb{P}$. Hence they have the same master conditions.
 :::
 
-So we can choose $\theta$ as large as we like: a proof may take a $\theta$ such that $H(\theta)$ contains all sets that it needs.
+The definition speaks about all $\theta$. So a proof that uses a proper poset may take a $\theta$ such that $H(\theta)$ contains all sets that it needs. The lemma helps in the other direction: to prove that a poset is proper, it is enough to look at $\theta_0$.
 
 ## The theorem
 
@@ -44,6 +44,8 @@ So we can choose $\theta$ as large as we like: a proof may take a $\theta$ such 
 :::
 
 ::: proof
+In parts 2 and 3 a master condition for a countable $X$ forces that $G$ meets the needed dense sets inside $X$.
+
 *Part 1, the ccc.* Let $X \preccurlyeq H(\theta)$ be as in the definition, and let $D \in X$ be dense. By @lem:fpos-maximal-antichain there is a maximal antichain $A \subseteq D$ of $\mathbb{P}$. The set $A$ is in $H(\theta)$, and "$A \subseteq D$ is a maximal antichain of $\mathbb{P}$" means the same in $H(\theta)$. Since $X \preccurlyeq H(\theta)$, there is such an $A$ in $X$. It is countable, so $A \subseteq X$. Each condition is compatible with an element of $A \subseteq D \cap X$. So *each* condition is a master condition for $X$.
 
 *Part 1, closed posets.* Let $\mathbb{P}$ be $\sigma$-closed, and let $p \in \mathbb{P} \cap X$. The set $X$ is countable. Let $D_0, D_1, \dots$ be a list of all dense sets of $\mathbb{P}$ in $X$. Let $p_0 = p$. If $p_n \in X$ is given, then there is a $d \in D_n$ with $d \le p_n$. Since $X \preccurlyeq H(\theta)$, there is one in $X$, and we call it $p_{n + 1}$. Let $q$ be a lower bound of the sequence $(p_n)$. Then $q \le p$. If $r \le q$, then $r \le p_{n + 1} \in D_n \cap X$ for each $n$. So $q$ is a master condition.
@@ -67,7 +69,7 @@ Take $\theta$ large. By part 3 of @prop:absm-submodels, the set of the $\delta_X
 Let $G'$ be generic with $q \in G'$, and let $\beta < \delta$, so $\beta \in X$. The set of the $r$ with $r \perp p$ or $(r, \beta, \gamma) \in E$ for some $\gamma$ is dense, since $p$ forces that $\dot{C}$ is unbounded. It is in $X$. So as before there are $r \in G' \cap X$ and $\gamma$ with $(r, \beta, \gamma) \in E$. Since $X \preccurlyeq H(\theta)$ and $r, \beta, E \in X$, we can take $\gamma \in X$. Then $\beta < \gamma < \delta$, and $\gamma \in \dot{C}_{G'}$. So $\dot{C}_{G'} \cap \delta$ is unbounded in the limit ordinal $\delta$. Since $\dot{C}_{G'}$ is closed, $\delta \in \dot{C}_{G'}$.
 :::
 
-The proof of part 3 shows the use of $X$ well. The model $X$ believes that its own $\omega_1$ is $\delta$. The master condition makes $X$ see enough of $\dot{C}$, so that $\delta$ is a limit of it.
+The proof of part 3 shows the use of $X$ well. The Mostowski collapse of $X$ has $\delta$ as its $\omega_1$. The master condition makes $X$ see enough of $\dot{C}$, so that $\delta$ is a limit of it.
 
 ::: remark rem:pcar-beyond-omega-one (Beyond ω₁)
 A proper poset can collapse $\omega_2$, as @ex:pcar-lost shows for a $\sigma$-closed poset. So properness is about $\omega_1$ only. Its main use is in long constructions, where one forces many times in a row. Shelah proved that such iterations with countable supports preserve properness [@shelah1998]. Chapter 9 comes back to this with the proper forcing axiom.
@@ -77,7 +79,7 @@ A proper poset can collapse $\omega_2$, as @ex:pcar-lost shows for a $\sigma$-cl
 
 The part on stationary sets has a price: a proper poset cannot make a stationary set of $M$ nonstationary. Some useful posets do this. They are not proper, and they can still preserve $\omega_1$.
 
-Let $S \subseteq \omega_1$ be stationary. Can we add a club $C \subseteq S$? If $S$ contains a club in $M$, there is nothing to do. By @thm:club-ulam there are stationary sets $S$ whose complement $\omega_1 \setminus S$ is stationary too, and they contain no club. We force with small pieces of $C$. Let $\mathbb{C}_S$ be the set of all countable closed sets $c \subseteq S$ that have a largest element, together with $\emptyset$. Here closed means that each limit point of $c$ is in $c$. The order is *end extension*: $d \le c$ if $c$ is an initial part of $d$, that is, $c \subseteq d$ and all elements of $d \setminus c$ are larger than all elements of $c$.
+Let $S \subseteq \omega_1$ be stationary. Can we add a club $C \subseteq S$? If $S$ contains a club in $M$, there is nothing to do. By the text after @thm:club-ulam there are $\aleph_1$ pairwise disjoint stationary subsets of $\omega_1$. The complement of each one contains another one, so it is stationary too. Hence there are stationary sets $S$ that contain no club. We force with small pieces of $C$. Let $\mathbb{C}_S$ be the set of all countable closed sets $c \subseteq S$ that have a largest element, together with $\emptyset$. Here closed means that each limit point of $c$ is in $c$. The order is *end extension*: $d \le c$ if $c$ is an initial part of $d$, that is, $c \subseteq d$ and all elements of $d \setminus c$ are larger than all elements of $c$.
 
 ::: theorem thm:pcar-club-shooting (Baumgartner, Harrington and Kleinberg)
 Let $S \in M$ be a stationary subset of $\omega_1$ in $M$, and let $G$ be generic on $\mathbb{C}_S^M$ over $M$. Let $C = \bigcup G$.
@@ -88,7 +90,9 @@ Let $S \in M$ be a stationary subset of $\omega_1$ in $M$, and let $G$ be generi
 :::
 
 ::: proof
-For $\beta < \omega_1$ let $E_\beta = \{c \in \mathbb{C}_S : \max c > \beta\}$. It is open. It is dense, since $S$ is unbounded: for given $c$, take an $s \in S$ with $s > \beta$ and $s > \max c$. Then $c \cup \{s\}$ is a condition in $E_\beta$, and it is an end extension of $c$.
+For part 1 we build a sequence inside a countable $X$ whose $\delta_X$ is in $S$, and we close it with $\delta_X$.
+
+For $\beta < \omega_1$ let $E_\beta = \{c \in \mathbb{C}_S : \max c > \beta\}$. It is open. The condition $\emptyset$ has no maximum, and it is not in $E_\beta$. It is dense, since $S$ is unbounded: for given $c$, take an $s \in S$ with $s > \beta$ and $s > \max c$. Then $c \cup \{s\}$ is a condition in $E_\beta$, and it is an end extension of $c$.
 
 *Part 1.* We show in $M$ that $\mathbb{C}_S$ is $\omega_1$-distributive, and use @prop:pcar-distributive. Let $D_0, D_1, \dots$ be open dense sets, and let $p$ be a condition. By @prop:absm-submodels and since $S$ is stationary, there is a countable $X \preccurlyeq H(\theta)$, for a large $\theta$, with $S, \mathbb{C}_S, p, (D_n)_{n \in \omega} \in X$ and $\delta = \delta_X \in S$. Choose ordinals $\beta_0 < \beta_1 < \dots$ with the supremum $\delta$. They are in $X$.
 

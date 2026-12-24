@@ -10,10 +10,10 @@ KAPPA = 2.6
 GAP = [[x for x in X if KAPPA < x < theta] for _, theta, _ in ROWS]
 assert [len(g) for g in GAP] == [0, 2]
 
-ALT = ("Two rows with the same marks omega, omega_1, kappa, kappa^+, kappa^++, kappa^+3 and kappa^+4. In both rows a "
-       "bar with the name closed goes from omega to kappa. In the top row a second bar with the name theta-cc starts "
-       "at kappa^+ and goes on to the right, so each mark has a bar. In the bottom row the second bar starts at "
-       "kappa^+3. The marks kappa^+ and kappa^++ have no bar, and hollow points stand there.")
+ALT = ("Two rows with the same marks omega, omega_1, dots, kappa, kappa^+, kappa^++, kappa^+3 and kappa^+4. In both "
+       "rows a bar with the name closed goes from omega to kappa. In the top row a second bar with the name theta-cc "
+       "starts at kappa^+ and goes on to the right, so each mark has a bar. In the bottom row the second bar starts "
+       "at kappa^+3. The marks kappa^+ and kappa^++ have no bar, and hollow points stand there.")
 
 
 @figure("f9-pcar-spectrum", size=(FULL * 0.95, 1.75), alt=ALT)

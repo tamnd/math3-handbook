@@ -6204,7 +6204,7 @@
     vi: poset κ-đóng
   forms:
     en: [κ-closed, κ-closed posets, σ-closed poset]
-    vi: [κ-đóng, các poset κ-đóng, poset σ-đóng]
+    vi: [κ-đóng, các poset κ-đóng, poset σ-đóng, σ-đóng]
   home: F9/07-chain-conditions/04-pcar-closed
   prerequisites: [forcing-poset]
 - id: distributive-poset
@@ -6222,7 +6222,7 @@
     vi: forcing tích
   forms:
     en: [product of posets, products of posets]
-    vi: [tích của các poset]
+    vi: [tích của các poset, tích của hai poset]
   home: F9/07-chain-conditions/05-pcar-product
   prerequisites: [forcing-poset, generic-filter]
 - id: knaster-property

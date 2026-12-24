@@ -17,7 +17,7 @@ Let $\mathbb{P}$ be an atomless $\sigma$-closed poset. Show that $\mathbb{P}$ ha
 :::
 
 ::: exercise exr:pcar-powers {level=1}
-Let $M[G]$ be the extension of @ex:pcar-aleph-three, over a model $M$ of GCH. Find $2^{\aleph_1}$, $2^{\aleph_2}$ and $2^{\aleph_3}$ in $M[G]$. Which cardinals $\mu$ with $\mu \le \aleph_4$ satisfy $2^\mu = \mu^+$ in $M[G]$?
+Let $M[G]$ be the extension of @ex:pcar-aleph-three, over a model $M$ of GCH. Find $2^{\aleph_1}$, $2^{\aleph_2}$ and $2^{\aleph_3}$ in $M[G]$. Which infinite cardinals $\mu$ with $\mu \le \aleph_4$ satisfy $2^\mu = \mu^+$ in $M[G]$?
 :::
 
 ::: exercise exr:pcar-countable-product {level=1}
@@ -63,7 +63,7 @@ Let $\mathbb{P}$ be a poset, and let $s(\mathbb{P})$ be the least cardinal $\the
 
 1. Show that the stable conditions are dense. Let $W$ be a maximal antichain of stable conditions.
 2. Let $s = s(\mathbb{P})$ be singular or $\omega$. Suppose that $s(p) = s$ for some $p \in W$. Build an antichain of size $s$ below $p$.
-3. Suppose that $s(p) < s$ for all $p \in W$. Show that the supremum of these numbers is $s$, and build an antichain of size $s$ again.
+3. Suppose that $s(p) < s$ for all $p \in W$. If $s = \omega$, find a contradiction. If $s$ is singular, show that the supremum of these numbers is $s$, and build an antichain of size $s$ again.
 :::
 
 ::: exercise exr:pcar-shooting-complement {level=3}

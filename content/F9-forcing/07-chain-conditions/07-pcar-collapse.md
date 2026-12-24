@@ -68,17 +68,17 @@ The Lévy collapse for $\kappa = \omega_1$. The upper line shows cardinals of $M
 
 The proof uses two properties of $\theta$: it is regular, and $|\alpha|^{<\kappa} < \theta$ for each $\alpha < \theta$. We cannot omit the second one. If $\lambda < \theta \le \lambda^{<\kappa}$, then the rows of the table collapse $\theta$, as in @prop:pcar-collapse. The hypothesis that an inaccessible cardinal exists cannot be proved in ZFC, if ZFC is consistent (@prop:gchl-inaccessible-strength).
 
-A new subset of $\kappa$ appears already after a small part of the collapse. For $\alpha < \theta$ let $G_\alpha = G \cap \operatorname{Col}(\kappa, {<}\alpha)$.
+A new subset of $\kappa$ appears already after a small part of the collapse. For $\kappa < \alpha < \theta$ let $G_\alpha = G \cap \operatorname{Col}(\kappa, {<}\alpha)$.
 
 ::: lemma lem:pcar-levy-parts (Subsets of κ appear early)
-Let $\kappa$, $\theta$ and $G$ be as in @thm:pcar-levy-collapse, and let $A \in M[G]$ be a subset of $\kappa$. Then there is an $\alpha < \theta$ with $A \in M[G_\alpha]$. The model $M[G]$ is a generic extension of $M[G_\alpha]$ by the part of the poset with rows from $\alpha$ on.
+Let $\kappa$, $\theta$ and $G$ be as in @thm:pcar-levy-collapse, and let $A \in M[G]$ be a subset of $\kappa$. Then there is an $\alpha$ with $\kappa < \alpha < \theta$ and $A \in M[G_\alpha]$. The model $M[G]$ is a generic extension of $M[G_\alpha]$ by the part of the poset with rows from $\alpha$ on.
 :::
 
 ::: proof
-Let $\sigma = \bigcup_{\xi < \kappa} \{\check{\xi}\} \times C_\xi$ be a nice name for $A$. In $M$ each antichain $C_\xi$ has size less than $\theta$, and $\theta$ is regular. So the union of all $C_\xi$ has size less than $\theta$, and so has the set of all rows that occur in these conditions. This set of rows is bounded by some $\alpha < \theta$. Then all $C_\xi$ are subsets of $\operatorname{Col}(\kappa, {<}\alpha)^M$, and $A = \{\xi : C_\xi \cap G_\alpha \ne \emptyset\} \in M[G_\alpha]$. As in @eq:pcar-split, the poset is the product of the part with rows before $\alpha$ and the part with rows from $\alpha$ on. The second sentence is @thm:pcar-product.
+Let $\sigma = \bigcup_{\xi < \kappa} \{\check{\xi}\} \times C_\xi$ be a nice name for $A$. In $M$ each antichain $C_\xi$ has size less than $\theta$, and $\theta$ is regular. So the union of all $C_\xi$ has size less than $\theta$, and so has the set of all rows that occur in these conditions. This set of rows is bounded by some $\alpha$ with $\kappa < \alpha < \theta$. Then all $C_\xi$ are subsets of $\operatorname{Col}(\kappa, {<}\alpha)^M$, and $A = \{\xi : C_\xi \cap G_\alpha \ne \emptyset\} \in M[G_\alpha]$. As in @eq:pcar-split, the poset is the product of the part with rows before $\alpha$ and the part with rows from $\alpha$ on. The second sentence is @thm:pcar-product.
 :::
 
-The part before $\alpha$ has size less than $\theta$ in $M$. So $\theta$ is still inaccessible in $M[G_\alpha]$, and $2^\kappa < \theta$ there. Hence in $M[G]$ the set $\mathcal{P}(\kappa)$ is a union of $\theta = \kappa^+$ sets of size at most $\kappa$, and $2^\kappa = \kappa^+$. Section 11.8 uses the lemma for $\kappa = \omega$, where the subsets of $\omega$ are the reals.
+The part before $\alpha$ has size less than $\theta$ in $M$. So $\theta$ is still inaccessible in $M[G_\alpha]$ (@prop:pcar-power-bound), and $2^\kappa < \theta$ there. Hence in $M[G]$ the set $\mathcal{P}(\kappa)$ is a union of $\theta = \kappa^+$ sets of size at most $\kappa$, and $2^\kappa = \kappa^+$. Section 11.8 uses the lemma for $\kappa = \omega$, where the subsets of $\omega$ are the reals.
 
 ## Kurepa trees
 

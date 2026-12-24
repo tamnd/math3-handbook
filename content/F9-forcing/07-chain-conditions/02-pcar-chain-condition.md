@@ -90,7 +90,7 @@ We work in $M$. An antichain has at most $\kappa$ elements. So each nonempty ant
 In $M[G]$ the map $\xi \mapsto (\sigma_\xi)_G$ is defined on $\nu$. By @prop:fnam-nice-names each subset of $\kappa$ in $M[G]$ is one of its values. So $|\mathcal{P}(\kappa)| \le |\nu|$ in $M[G]$.
 :::
 
-We write $|\nu|$ and not $\nu$ since $\nu$ is a cardinal of $M$ and may fail to be one in $M[G]$. By @thm:pcar-cc it is still a cardinal if $\nu > \kappa$, and this is always true, since $\nu \ge 2^\kappa$.
+In fact $\nu$ is still a cardinal of $M[G]$. We have $\nu \ge 2^\kappa > \kappa$, and @thm:pcar-cc protects the cardinals from $\kappa^+$ on. But $\kappa$ itself is not protected. If it is no longer a cardinal in $M[G]$, then $2^\kappa$ stands for the size of $\mathcal{P}(\kappa)$.
 
 ::: check chk:pcar-chain-condition
 1. Let $|\mathbb{P}| = \aleph_5$ in $M$. Which cardinals of $M$ are certainly cardinals of $M[G]$?

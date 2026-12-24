@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.68pt" height="150.51pt" viewBox="0 0 353.68 150.51">
 <!-- figure f9-pcar-opening from figs/F9/f9-pcar-opening.py, function opening; fig:pcar-opening -->
-<metadata id="m3-figure">{"name": "f9-pcar-opening", "source": "figs/F9/f9-pcar-opening.py", "function": "opening", "labels": ["fig:pcar-opening"], "sha256": "a0eb37aa70e58e23ce673b519270c4ecec303a3ef4750d9758bdf466a2ffd5ea", "alt": "Two panels. Left: the numbers 0 to 6 of omega on a horizontal line, and a vertical line that ends at omega_1. A dot above each number shows the value g(n). The first four dots have a frame with the name p. The heights come close to a dashed line at omega_1. Right: a horizontal line from 0 to omega_1 with a row of zeros and ones above it. The first seven digits have a frame with the name p, and dots stand before omega_1."}</metadata>
+<metadata id="m3-figure">{"name": "f9-pcar-opening", "source": "figs/F9/f9-pcar-opening.py", "function": "opening", "labels": ["fig:pcar-opening"], "sha256": "9cdbeb0cd2348e549fd5adf8491054f3be7149e6f3ade01925391a1eaab56725", "alt": "Two panels. Left: the numbers 0 to 6 of omega on a horizontal line, and a vertical line that goes a little above omega_1. A dot above each number shows the value g(n). The first four dots have a frame with the name p. The heights come close to a dashed line at omega_1. Right: a horizontal line from 0 to omega_1 with a row of zeros and ones above it. The first seven digits have a frame with the name p, and dots stand before omega_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,10 +12,10 @@ assert max(ROOT) < GAMMA < DELTA[0]
 for k in range(3):
     assert min(UPPER[k]) >= DELTA[k] and (k == 2 or max(UPPER[k]) < DELTA[k + 1])
 
-ALT = ("Three rows of points on horizontal lines from 0 to theta. A shaded column on the left, below gamma, has the "
-       "same three points in each row, and it has the name R. To the right of gamma each row has a tick at its own "
-       "place: delta, delta' and delta''. The other points of a row are between its tick and the tick of the next "
-       "row, so no two rows share a point there.")
+ALT = ("Three rows of points on horizontal lines that end at theta. A shaded column on the left, below gamma, has "
+       "the same three points in each row, and it has the name R. To the right of gamma each row has a tick at its "
+       "own place: delta, delta' and delta''. The other points of a row are on its tick or to the right of it, and "
+       "left of the tick of the next row if there is one. So no two rows share a point there.")
 
 
 @figure("f9-pcar-delta-system", size=(FULL * 0.95, 1.9), alt=ALT)

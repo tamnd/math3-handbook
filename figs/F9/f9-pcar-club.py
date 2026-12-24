@@ -10,8 +10,8 @@ LIMIT = [*ROWS[-1], 5.9, 6.1]
 assert all(x in S for x in LIMIT) and DELTA in S
 assert all(max(ROWS[k]) < min(CONDITIONS[k + 1]) for k in range(3)) and max(LIMIT) < DELTA
 
-ALT = ("The top line goes from 0 to omega_1, and small vertical marks show the points of S. Below it four rows p_0 to "
-       "p_3 show sets of points under marks of S. Each row has all points of the row above it and new points to the "
+ALT = ("The top line ends at omega_1, and small vertical marks show the points of S. Below it four rows p_0 to p_3 "
+       "show sets of points under marks of S. Each row has all points of the row above it and new points to the "
        "right of them. The last row q has the points of p_3, more points that come close to a dashed vertical line, "
        "and a larger point on this line. The line is at a mark of S with the name delta.")
 

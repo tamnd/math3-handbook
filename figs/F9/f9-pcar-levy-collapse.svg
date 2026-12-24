@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.3pt" height="90.3pt" viewBox="0 0 348.3 90.3">
 <!-- figure f9-pcar-levy-collapse from figs/F9/f9-pcar-levy-collapse.py, function levy_collapse; fig:pcar-levy-collapse -->
-<metadata id="m3-figure">{"name": "f9-pcar-levy-collapse", "source": "figs/F9/f9-pcar-levy-collapse.py", "function": "levy_collapse", "labels": ["fig:pcar-levy-collapse"], "sha256": "561cb500dec832a037ea74ae4796728b19be09074a8dee611239e465e8a04824", "alt": "Two horizontal lines. The upper one is M, with the points omega, omega_1, omega_2, omega_3, dots, lambda, dots, theta and theta^+. The lower one is M[G], with the points omega, omega_1, omega_2 and omega_3. Arrows go straight down from omega, omega_1, theta and theta^+. The arrows from omega_2, omega_3 and lambda all go to the lower omega_1. So theta stands above the lower omega_2."}</metadata>
+<metadata id="m3-figure">{"name": "f9-pcar-levy-collapse", "source": "figs/F9/f9-pcar-levy-collapse.py", "function": "levy_collapse", "labels": ["fig:pcar-levy-collapse"], "sha256": "cd6e892189ce386d6b044a8d15540f6cae6498791270f872a5fb6f22db38d957", "alt": "Two horizontal lines. The upper one is M, with the points omega, omega_1, omega_2, omega_3, dots, lambda, dots, theta and theta^+. The lower one is M[G], with the points omega, omega_1, omega_2 and omega_3. Arrows go straight down from omega, omega_1, theta and theta^+. The upper points omega_2, omega_3 and lambda are hollow, and their dashed arrows all go to the lower omega_1. So theta stands above the lower omega_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
