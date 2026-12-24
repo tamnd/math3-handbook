@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/exercises.md
-source_hash: "56dc202c"
+source_hash: "f5be3266"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong các ma trận $\begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}$, $\begin{pm
 :::
 
 ::: exercise exr:mcgs-regions {level=1}
-Hai đường cong căng với nhau trên $S_2$ cắt nhau $n \geq 1$ lần, và chúng cắt mặt này thành các đĩa. Có bao nhiêu đĩa? Chứng tỏ rằng mỗi đĩa có một số chẵn cạnh, ít nhất là $4$, và $n \geq 3$. Với $n = 3$, có bao nhiêu cạnh?
+Hai đường cong căng với nhau trên $S_2$ cắt nhau $n \geq 1$ lần, và chúng cắt mặt này thành các đĩa. Có bao nhiêu đĩa? Chứng tỏ rằng mỗi đĩa có một số chẵn cạnh, ít nhất là $4$, và $n \geq 3$. Với $n = 4$, có tất cả bao nhiêu cạnh?
 :::
 
 ::: exercise exr:mcgs-conjugation {level=2}
@@ -27,7 +27,7 @@ Cho $f \colon S \to S$ là một phép đồng phôi đảo ngược định hư
 :::
 
 ::: exercise exr:mcgs-conjugate-twists {level=2}
-Cho $i(a, b) = 1$. Không dùng phân loại các mặt, chứng tỏ rằng $T_a$ và $T_b$ liên hợp với nhau. Dùng @lem:mcgs-connected để suy ra rằng mọi phép xoắn dọc theo các đường cong không tách đều liên hợp với nhau trong $\operatorname{Mod}(S_g)$ với $g \geq 1$.
+Cho $i(a, b) = 1$. Không dùng @prop:mcgs-change, hãy chứng tỏ rằng $T_a$ và $T_b$ liên hợp với nhau. Dùng @lem:mcgs-connected để suy ra rằng mọi phép xoắn dọc theo các đường cong không tách đều liên hợp với nhau trong $\operatorname{Mod}(S_g)$ với $g \geq 1$.
 :::
 
 ::: exercise exr:mcgs-orders {level=2}
@@ -47,7 +47,7 @@ Chứng tỏ rằng tâm của $\operatorname{Mod}(S_g)$ là tầm thường v�
 :::
 
 ::: exercise exr:mcgs-braids {level=3}
-Cho $D$ là đĩa đơn vị với $n$ điểm đánh dấu $P$ trong phần trong của nó. Chứng tỏ rằng $\operatorname{Mod}(D)$ đẳng cấu với nhóm bện $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ của @prop:covr-braids. Bạn có thể dùng điều sau: với một vòng $P_t$ gồm các tập $n$ điểm, có các phép đồng phôi $h_t$ của $D$ cố định biên, với $h_0 = \mathrm{id}$ và $h_t(P) = P_t$. Với một họ liên tục các vòng, có thể chọn chúng một cách liên tục.
+Cho $D$ là đĩa đơn vị với $n$ điểm đánh dấu $P$ trong phần trong của nó (một đĩa mở, nên là một mặt phẳng). Chứng tỏ rằng $\operatorname{Mod}(D)$ đẳng cấu với nhóm bện $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ của @prop:covr-braids. Bạn có thể dùng điều sau: với một vòng $P_t$ gồm các tập $n$ điểm, có các phép đồng phôi $h_t$ của $D$ cố định biên, với $h_0 = \mathrm{id}$ và $h_t(P) = P_t$. Với một họ liên tục các vòng, có thể chọn chúng một cách liên tục.
 :::
 
 ::: exercise exr:mcgs-humphries {level=4 source=humphries1979}

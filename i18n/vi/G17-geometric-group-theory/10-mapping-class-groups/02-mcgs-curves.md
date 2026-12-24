@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong trên một mặt"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/02-mcgs-curves.md
-source_hash: "f091e805"
+source_hash: "1ed2d560"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,11 +53,11 @@ Chứng minh của **tiêu chuẩn đa giác hai đỉnh** này dùng phủ ph�
 
 *Nếu có một đa giác hai đỉnh*, hãy chọn một đa giác $D$ không chứa đa giác nào nhỏ hơn. Một cung của $a$ hoặc $b$ ở phần trong của $D$ sẽ cắt ra một đa giác hai đỉnh nhỏ hơn. Vậy ta có thể đẩy cạnh của $D$ trên $a$ qua $D$. Việc này khử hai giao điểm và không tạo ra giao điểm mới.
 
-*Nếu $a$ tầm thường và căng với $b$*, thì hai đường cong rời nhau. Nếu không, các cung của $b$ cắt đĩa của $a$ thành các mảnh, và ít nhất hai mảnh có biên gồm một cung của mỗi đường cong. Một trong hai mảnh đó không có điểm đánh dấu, nên nó là một đa giác hai đỉnh.
+*Nếu $a$ hoặc $b$ tầm thường, chẳng hạn $a$, và chúng căng với nhau*, thì hai đường cong rời nhau. Nếu không, các cung của $b$ cắt đĩa của $a$ thành các mảnh, và ít nhất hai mảnh có biên gồm một cung của mỗi đường cong. Một trong hai mảnh đó không có điểm đánh dấu, nên nó là một đa giác hai đỉnh.
 
 *Các nâng của những đường cong không tầm thường, căng với nhau, gặp nhau nhiều nhất một lần.* Giả sử một nâng của $a$ và một nâng của $b$ gặp nhau hai lần. Khi đó trong mặt phẳng có một đĩa $D$ có biên gồm một cung $\alpha$ của một nâng của $a$ và một cung $\beta$ của một nâng của $b$. Chọn $D$ sao cho nó chứa ít giao điểm của các nâng nhất có thể. Như trước, không nâng nào gặp phần trong của nó hoặc cắt qua một cạnh ở giữa hai đỉnh. Ta chứng tỏ rằng ánh xạ phủ $p$ là đơn ánh trên $D$. Khi đó $p(D)$ là một đa giác hai đỉnh, mâu thuẫn.
 
-Cho $g \neq 1$ là một phép biến đổi phủ. Phần trong của $D$ và của $gD$ là các mảnh của mặt phẳng bị cắt dọc theo mọi nâng, nên chúng bằng nhau hoặc rời nhau. Nếu chúng bằng nhau, thì $g$ có một điểm bất động trong $D$ theo @thm:fgrp-brouwer, nhưng nó không có điểm nào như vậy. Vậy chúng rời nhau. Bây giờ cho $x$ và $gx$ nằm trong $\alpha$. Khi đó $g$ bảo toàn đường chứa $\alpha$ và di chuyển mọi điểm của đường này theo cùng một hướng. Vậy một đỉnh của $D$ hoặc $gD$ nằm ở bên trong $g\alpha$ hoặc $\alpha$, hoặc $g$ biến một đỉnh của $D$ thành đỉnh kia. Điều thứ nhất không thể xảy ra, vì không nâng nào cắt qua ở đó. Điều thứ hai cũng không thể xảy ra: nếu ta cho $a$ và $b$ các hướng, thì hai giao điểm tại hai đỉnh có dấu ngược nhau, và $g$ bảo toàn dấu. Điều tương tự đúng với $\beta$. Vậy $p$ là đơn ánh trên $D$.
+Cho $g \neq 1$ là một phép biến đổi phủ. Phần trong của $D$ và của $gD$ là các mảnh của mặt phẳng bị cắt dọc theo mọi nâng, nên chúng bằng nhau hoặc rời nhau. Nếu chúng bằng nhau, thì $g$ có một điểm bất động trong $D$ theo @thm:fgrp-brouwer, nhưng nó không có điểm nào như vậy. Vậy chúng rời nhau. Bây giờ cho $x$ và $gx$ nằm trong $\alpha$. Khi đó $g$ bảo toàn đường chứa $\alpha$ và di chuyển mọi điểm của đường này theo cùng một hướng. Vậy một đỉnh của $D$ hoặc $gD$ nằm ở bên trong $g\alpha$ hoặc $\alpha$, hoặc $g$ biến một đỉnh của $D$ thành đỉnh kia. Điều thứ nhất không thể xảy ra, vì không nâng nào cắt qua ở đó. Điều thứ hai cũng không thể xảy ra: nếu ta cho $a$ và $b$ các hướng, thì hai giao điểm tại hai đỉnh có dấu ngược nhau, và $g$ bảo toàn dấu. Điều tương tự đúng với $\beta$. Nếu $x \in \alpha$ và $gx \in \beta$, thì cả hai là đỉnh, và điều này đã bị loại trừ ở trên. Vậy $p$ là đơn ánh trên $D$.
 
 *Đếm.* Cho $A_a \to S'$ là phủ ứng với nhóm con của $\pi_1(S')$ sinh bởi $a$. Nó là một hình vành khăn mở, và $a$ nâng thành lõi $\hat a$ của nó. Trong mặt phẳng, nghịch ảnh của $\hat a$ là một đường $\tilde a$. Một thành phần $\hat b$ của nghịch ảnh của $b$ nâng thành một đường gặp $\tilde a$ nhiều nhất một lần. Nếu $\hat b$ đóng, thì một phép tịnh tiến bảo toàn đường này và $\tilde a$, nên một giao điểm sẽ cho vô hạn giao điểm, và vì vậy không có giao điểm nào. Nếu $\hat b$ là một đường cắt $\hat a$, thì nó cắt đúng một lần, nên nó nối hai đầu của $A_a$. Các giao điểm của $a$ và $b$ tương ứng với các giao điểm trên $\hat a$. Vậy có $|a \cap b|$ thành phần nối hai đầu. Nếu $a'$ đồng luân với $a$, thì phép đồng luân nâng lên được, và $a'$ có một nâng đóng đồng luân với $\hat a$. Nâng này gặp mỗi thành phần đó. Vậy $|a' \cap b| \geq |a \cap b|$.
 :::

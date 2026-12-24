@@ -1,12 +1,12 @@
 ---
 title: "Đồ thị cung và đồ thị đường cong"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/08-mcgs-graphs.md
-source_hash: "501df60e"
+source_hash: "8ae6db92"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhóm lớp ánh xạ tác động lên các đồ thị có đỉnh là các đường cong hoặc các cung. Với các cung, ta chứng minh rằng đồ thị là hyperbolic, với một hằng số chung cho mọi mặt, theo Hensel, Przytycki và Webb [@henselprzytyckiwebb2015].
+Nhóm lớp ánh xạ tác động lên các đồ thị đường cong và đồ thị cung. Ta chứng minh rằng đồ thị cung là hyperbolic, với một hằng số chung cho mọi mặt [@henselprzytyckiwebb2015].
 
 Cho $S$ là mặt đóng với một tập khác rỗng $P$ gồm các điểm đánh dấu. Một cung có các đầu mút trong $P$, có thể cả hai ở cùng một điểm, và phần trong của nó được nhúng trong $S \setminus P$. Nó là *cốt yếu* nếu nó không là biên của một đĩa không có điểm đánh dấu bên trong. Cho $F$ là $S$ với một lỗ nhỏ tại mỗi điểm đánh dấu. Trong $F$, một cung có các đầu mút trên $\partial F$, và các phép đẳng luân có thể trượt các đầu mút dọc theo các đường tròn.
 
@@ -25,7 +25,7 @@ Hai cung hoành có các đầu mút khác nhau là căng với nhau nếu chún
 :::
 
 ::: proof
-1. Chứng minh của @lem:mcgs-tight-family dùng được với các đa giác hai đỉnh và các nửa đa giác hai đỉnh. Một cung thứ ba đi xuyên qua một đa giác nhỏ nhất từ cạnh cung này đến cạnh cung kia hoặc đến $\partial F$. Nếu không, nó cắt ra một đa giác nhỏ hơn, hoặc nó không cốt yếu.
+1. Chứng minh của @lem:mcgs-tight-family dùng được với các đa giác hai đỉnh và các nửa đa giác hai đỉnh. Một cung thứ ba đi xuyên qua một đa giác nhỏ nhất từ cạnh cung này đến cạnh cung kia. Nếu không, nó cắt ra một đa giác nhỏ hơn, hoặc nó không cốt yếu.
 2. Các đầu mút của một nâng nằm trên hai đường khác nhau, vì cung là cốt yếu. Giả sử hai nâng gặp nhau hai lần, hoặc gặp nhau và có các đầu mút trên một đường chung. Khi đó có một đĩa $D$ trong $\tilde F$ như sau. Nó được giới hạn bởi một mảnh $\alpha$ của một nâng của $a$, một mảnh $\beta$ của một nâng của $b$, và có thể một đoạn $\epsilon$ của $\partial \tilde F$. Lấy một đĩa nhỏ nhất. Như trước đây, không nâng nào gặp phần trong của $D$, và $D$ và $gD$ có các phần trong rời nhau với mỗi phép biến đổi phủ $g \neq 1$. Không $g$ nào như vậy bảo toàn một nâng của một cung, vì một cung là compact. Nếu $\epsilon$ và $g\epsilon$ chồng lên nhau, thì một đầu mút của một cung nằm bên trong một trong hai đoạn này, hoặc một đầu mút của $a$ là một đầu mút của $b$. Cả hai điều đều bị loại trừ. Vậy $D$ được nhúng trong $F$ và là một đa giác hai đỉnh hoặc nửa đa giác hai đỉnh, mâu thuẫn.
 3. Nếu các cung căng với nhau mà cắt nhau, thì có hai nâng cắt nhau, và theo phần 2, mỗi nâng tách các đầu mút của nâng kia. Một phép đẳng luân nâng lên được và bảo toàn các đường chứa các đầu mút. Vậy các cung cắt nhau sau mọi phép đẳng luân.
 :::
@@ -46,7 +46,7 @@ Cho $a, b, d$ là các cung cốt yếu đôi một căng với nhau, với các
 1. Các cung liên tiếp của $\mathcal{P}(a, b)$ gần nhau.
 2. Với $c \in \mathcal{P}(a, b)$, có một đỉnh gần $c$ trong $\mathcal{P}(a, d)$ hoặc trong $\mathcal{P}(d, b)$.
 3. Có $c_{ab} \in \mathcal{P}(a, b)$, $c_{bd} \in \mathcal{P}(b, d)$, $c_{ad} \in \mathcal{P}(a, d)$ đôi một gần nhau.
-4. Với $0 \leq i < j \leq n$, đường đi $\mathcal{P}(c_i, c_j)$ là $(c_i, c_{i+1}, \dots, c_j)$, hoặc $j = i + 2$ và $c_i, c_j$ gần nhau.
+4. Với $0 \leq i < j \leq n$, đường đi $\mathcal{P}(c_i, c_j)$, với các đầu mút $\alpha$ của $c_i$ và $\beta$ của $c_j$, là $(c_i, c_{i+1}, \dots, c_j)$, hoặc $j = i + 2$ và $c_i, c_j$ gần nhau.
 :::
 
 ::: proof
@@ -84,10 +84,10 @@ Cho $a'', b'' \in \mathcal{G}$ là các đỉnh gần nhất với $a'$ và $b'$
 :::
 
 ::: definition def:mcgs-curve-graph (Đồ thị đường cong)
-Cho $S_g$ là mặt đóng có giống $g \geq 2$. **Đồ thị đường cong** $\mathcal{C}(S_g)$ có các đỉnh là các lớp đẳng luân của những đường cong cốt yếu. Hai lớp khác nhau được nối bằng một cạnh nếu chúng có các đại diện rời nhau.
+Cho $S_g$ là mặt đóng có giống $g \geq 2$. **Đồ thị đường cong** $\mathcal{C}(S_g)$ có các đỉnh là các lớp đẳng luân của những đường cong cốt yếu. Một cạnh nối hai lớp khác nhau có các đại diện rời nhau.
 :::
 
-Harvey đã đưa ra đồ thị này [@harvey1981]. Nó liên thông. Thật vậy, hai đường cong cắt nhau đúng một lần nằm trong một mặt xuyến có một lỗ mà biên rời với cả hai, nên @lem:mcgs-connected cho các đường đi. Một đường cong tách thì không gặp một đường cong không tách nào đó. Masur và Minsky đã chứng minh rằng $\mathcal{C}(S_g)$ là hyperbolic [@masurminsky1999]. Ta phát biểu phiên bản có hằng số [@henselprzytyckiwebb2015]. Với mọi $g \geq 2$ và với mỗi tam giác trắc địa, có một đỉnh của đồ thị cách mỗi cạnh của tam giác một khoảng nhiều nhất là $17$. Chứng minh đi từ các đường cong đến các cung, và ta không trình bày nó.
+Harvey đã đưa ra đồ thị này [@harvey1981]. Nó liên thông: hai đường cong cắt nhau đúng một lần nằm trong một mặt xuyến có một lỗ mà biên rời với cả hai, nên @lem:mcgs-connected cho các đường đi. Một đường cong tách thì không gặp một đường cong không tách nào đó. Masur và Minsky đã chứng minh rằng $\mathcal{C}(S_g)$ là hyperbolic [@masurminsky1999]. Chính xác hơn, với mọi $g \geq 2$ và với mỗi tam giác trắc địa, có một đỉnh của đồ thị cách cả ba cạnh một khoảng nhiều nhất là $17$ [@henselprzytyckiwebb2015]. Ta bỏ qua chứng minh.
 
 ::: proposition prop:mcgs-not-hyperbolic (Nhóm này không hyperbolic) {lean="none: not in Mathlib"}
 Với $g \geq 2$, nhóm $\operatorname{Mod}(S_g)$ không hyperbolic.

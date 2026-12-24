@@ -1,7 +1,7 @@
 ---
 title: "Nhóm lớp ánh xạ"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/03-mcgs-definition.md
-source_hash: "ab1bc364"
+source_hash: "b55c299f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho $e_1, \dots, e_k$ là các cung nhúng trong $S \setminus P$ có các đầu
 :::
 
 ::: proof
-Theo @thm:mcgs-homotopy-isotopy, ta có thể thay đổi $f$ bằng một phép đẳng luân sao cho $f(e_1) = e_1$. Ta cũng có thể làm cho $f$ cố định mỗi điểm của $e_1$. Cắt $S$ dọc theo $e_1$. Ta chứng tỏ rằng $f(e_j)$ và $e_j$, với $j \geq 2$, cũng đồng luân trong mặt đã cắt. Trong phủ phổ dụng của $S \setminus P$, lấy các nâng của $e_j$ và $f(e_j)$ có cùng điểm đầu. Chúng có cùng điểm cuối, và chúng không cắt qua các nâng của $e_1$. Vậy chúng nằm trong cùng một mảnh của phủ phổ dụng bị cắt dọc theo các nâng này. Mảnh này đơn liên, và nó phủ một mảnh của mặt đã cắt. Bây giờ ta lặp lại lập luận này với $e_2$, và cứ thế tiếp tục. Cuối cùng, $f$ cố định mọi cung, và @lem:mcgs-alexander áp dụng được cho mỗi đĩa.
+Theo @thm:mcgs-homotopy-isotopy, ta có thể thay đổi $f$ bằng một phép đẳng luân sao cho $f(e_1) = e_1$. Ta cũng có thể làm cho $f$ cố định mỗi điểm của $e_1$. Cắt $S$ dọc theo $e_1$. Ta chứng tỏ rằng $f(e_j)$ và $e_j$, với $j \geq 2$, cũng đồng luân trong mặt đã cắt. Trong phủ phổ dụng của $S \setminus P$, lấy các nâng của $e_j$ và $f(e_j)$ có cùng điểm đầu. Chúng có cùng điểm cuối, và chúng không cắt qua các nâng của $e_1$. Chúng xuất phát về cùng một phía, vì $f$ cố định $e_1$ và bảo toàn định hướng. Vậy chúng nằm trong cùng một mảnh của phủ phổ dụng bị cắt dọc theo các nâng này. Mảnh này đơn liên, và nó phủ một mảnh của mặt đã cắt. Bây giờ ta lặp lại lập luận này với $e_2$, và cứ thế tiếp tục. Cuối cùng, $f$ cố định mọi cung, và @lem:mcgs-alexander áp dụng được cho mỗi đĩa.
 :::
 
 ::: proposition prop:mcgs-annulus (Hình vành khăn) {lean="none: not in Mathlib"}
@@ -57,13 +57,13 @@ Tổng quát, các phép đồng phôi đồng luân của một mặt đóng th
 Mọi đường cong cùng loại trông giống nhau, nên thường chỉ cần kiểm tra một mệnh đề cho một đường cong.
 
 ::: proposition prop:mcgs-change (Đổi tọa độ) {lean="none: not in Mathlib"}
-1. Với hai đường cong không tách, có định hướng $c, c'$ bất kỳ của $S$, có $f \in \operatorname{PMod}(S)$ với $f(c) = c'$, kể cả hướng.
+1. Với hai đường cong không tách, có định hướng $c, c'$ bất kỳ của $S$, có $f \in \operatorname{PMod}(S)$ với $f(c) = c'$.
 2. Cho $a, b$ cắt nhau đúng một lần, và cho $a', b'$ cắt nhau đúng một lần. Khi đó có $f \in \operatorname{PMod}(S)$ với $f(a) = a'$ và $f(b) = b'$.
 3. Cho $c, c'$ là các đường cong tách. Giả sử các mảnh của $S$ bị cắt dọc theo $c$ và dọc theo $c'$ có cùng các giống và chứa cùng các đường tròn biên và điểm đánh dấu. Khi đó có $f \in \operatorname{PMod}(S)$ với $f(c) = c'$.
 :::
 
 ::: proof
-*Một công cụ.* Cho $X$ và $Y$ là các mặt compact, liên thông, có định hướng và có cùng giống. Khi đó mỗi phép đồng phôi $\partial X \to \partial Y$ phù hợp với các định hướng, cùng với một song ánh giữa các điểm đánh dấu, mở rộng được thành một phép đồng phôi $X \to Y$ bảo toàn định hướng. Để thấy điều này, hãy bịt mọi đường tròn bằng các đĩa. Theo @thm:cw-classification, các mặt đóng đồng phôi với nhau, và vì $S_g$ có một phép phản xạ nên ta có thể bảo toàn định hướng. Di chuyển ảnh của các đĩa và các điểm đến những đĩa và điểm đã cho. Trong một vành cổ của mỗi đường tròn, hãy sửa ánh xạ trên đường tròn đó, vì hai phép đồng phôi của một đường tròn bảo toàn hướng của nó thì đẳng luân với nhau.
+*Một công cụ.* Cho $X$ và $Y$ là các mặt compact, liên thông, có định hướng và có cùng giống. Khi đó mỗi phép đồng phôi $\partial X \to \partial Y$ phù hợp với các định hướng, cùng với một song ánh giữa các điểm đánh dấu, mở rộng được thành phép đồng phôi $X \to Y$ bảo toàn định hướng. Để thấy điều này, hãy bịt mọi đường tròn bằng các đĩa. Theo @cor:cw-distinct-surfaces, các mặt đóng đồng phôi với nhau, và vì $S_g$ có một phép phản xạ nên ta có thể bảo toàn định hướng. Di chuyển ảnh của các đĩa và các điểm đến những đĩa và điểm đã cho. Trong một vành cổ của mỗi đường tròn, hãy sửa ánh xạ trên đường tròn đó, vì hai phép đồng phôi của một đường tròn bảo toàn hướng của nó thì đẳng luân với nhau.
 
 1. Cho $S$ có giống $g$ và $r$ đường tròn biên. Cắt dọc theo $c$. Mặt đã cắt liên thông với $r + 2$ đường tròn, và đặc trưng Euler của nó vẫn là $2 - 2g - r$. Vậy giống của nó là $g - 1$, và điều tương tự đúng với $c'$. Dùng công cụ với một ánh xạ giữa các đường tròn mới phù hợp với phép dán và biến phía trái của $c$ thành phía trái của $c'$.
 2. Một lân cận mỏng của $a \cup b$ là một mặt xuyến có một lỗ. Đặc trưng Euler của nó là $-1$, nên phần còn lại của $S$ có giống $g - 1$ và một đường tròn mới. Nếu ta cắt $S$ dọc theo $a \cup b$, thì đường tròn mới là một hình vuông có các cạnh $a, b, a^{-1}, b^{-1}$. Cho $a$ và $b$ các hướng sao cho $b \cdot a = 1$, và làm tương tự với $a', b'$. Bây giờ dùng công cụ với ánh xạ giữa hai hình vuông phù hợp với các cạnh.
@@ -82,5 +82,5 @@ Mọi đường cong cùng loại trông giống nhau, nên thường chỉ cầ
 
 ::: check chk:mcgs-definition
 1. Vì sao $-1 \in \mathrm{SL}(2, \mathbb{Z})$ không phải là lớp của ánh xạ đồng nhất, mặc dù $-1$ biến mỗi đường cong của mặt xuyến thành một đường cong đẳng luân với nó?
-2. Sai khác các phép đồng phôi, $S_4$ có bao nhiêu loại đường cong tách?
+2. Sai khác các phép đồng phôi, $S_4$ có bao nhiêu loại đường cong tách cốt yếu?
 :::
