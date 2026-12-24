@@ -41,18 +41,19 @@ type Gap struct {
 // Collapse is the gap of Fn(aleph_k, lambda, aleph_k) over a model of GCH, for lambda above aleph_k. The upper end is
 // lambda^(<aleph_k). A cardinal of the form aleph_(omega*n) with n > 0 has cofinality omega, and the other ones here
 // are regular.
-//
-// region collapse
 func Collapse(k int, lambda Aleph) Gap {
+	// region collapse
 	singular := lambda.Limit > 0 && lambda.Finite == 0
 	if singular && k > 0 { // cf(lambda) = omega < aleph_k
 		return Gap{k, lambda.Next()}
 	}
 	return Gap{k, lambda}
+	// endregion
 }
 
 // Name gives the name in M[G] of a cardinal mu of M, and false if mu is not a cardinal of M[G].
 func (g Gap) Name(mu Aleph) (Aleph, bool) {
+	// region name
 	low := Aleph{0, g.Low}
 	switch {
 	case !low.Less(mu) || !low.Less(g.High):
@@ -63,6 +64,5 @@ func (g Gap) Name(mu Aleph) (Aleph, bool) {
 		return Aleph{0, g.Low + mu.Finite - g.High.Finite}, true
 	}
 	return Aleph{mu.Limit - g.High.Limit, mu.Finite}, true
+	// endregion
 }
-
-// endregion

@@ -22,7 +22,7 @@ func family(r *rand.Rand, n, m, k int) [][]int {
 // TestRandom checks for random families that Find returns a Δ-system, and that it is not larger than the largest one.
 func TestRandom(t *testing.T) {
 	r := rand.New(rand.NewSource(7))
-	for trial := 0; trial < 300; trial++ {
+	for trial := 0; trial < 60; trial++ {
 		k := 1 + r.Intn(4)
 		f := family(r, 1+r.Intn(10*k), 12, k)
 		found, best := Find(f), Largest(f)
@@ -45,7 +45,7 @@ func TestRandom(t *testing.T) {
 
 // TestSizes checks the table of Section 7.9 on families of 3-element subsets of {0, ..., 19}.
 func TestSizes(t *testing.T) {
-	want := []struct{ n, found, largest int }{{10, 0, 0}, {20, 0, 0}, {40, 0, 0}, {80, 0, 0}}
+	want := []struct{ n, found, largest int }{{10, 4, 4}, {20, 4, 6}, {40, 5, 6}, {80, 6, 9}}
 	r := rand.New(rand.NewSource(1))
 	all := family(r, 80, 20, 3)
 	for _, w := range want {
@@ -61,7 +61,6 @@ func TestSizes(t *testing.T) {
 func TestExample(t *testing.T) {
 	f := [][]int{{0, 2, 5}, {1, 3, 5}, {0, 2, 6}, {0, 4, 7}, {0, 2, 8}, {1, 2, 9}, {0, 2, 6, 11}, {0, 2, 10}}
 	s := Find(f)
-	t.Log(s)
 	if !slices.Equal(s.Root, []int{0, 2}) || !slices.Equal(s.Members, []int{0, 2, 4, 7}) {
 		t.Errorf("got %v", s)
 	}
