@@ -3026,6 +3026,8 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: P6/01-quadratic-variation
+        meaning: 'the sum of the absolute increments of x along a partition pi, as V(x, pi)'
       - scope: A4/11-noetherian-rings
         meaning: the zero set of a set S of polynomials, an affine variety, as V(S)
       - scope: G1/12-function-spaces
@@ -6335,6 +6337,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: P6/01-quadratic-variation
+        meaning: 'the rate of a Poisson process'
       - scope: A8/08-symmetric-group
         meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
@@ -6458,6 +6462,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: P6/01-quadratic-variation
+        meaning: 'the sum of the squared increments of x along a partition pi, as Q(x, pi), and Q_s(M, pi) the sum stopped at the time s'
       - scope: P4/04-mixing-first-look
         meaning: 'the flow Q(A, B) of a stationary chain from the set A to the set B in one step'
       - meaning: the quasi-component of a point x of a topological space
@@ -10512,6 +10518,8 @@ symbols:
     concept: poisson-process
     volume: P3
     local:
+      - scope: P6/01-quadratic-variation
+        meaning: 'a second continuous local martingale, and in the section on jumps a Poisson process of rate lambda'
       - meaning: the number of renewals by the time t
         scope: P3/04-strong-law
       - scope: P4/06-chains-queues
@@ -15760,9 +15768,11 @@ symbols:
   # P6 Stochastic Calculus, the letters of the whole volume
   - latex: '\langle M \rangle_t'
     meaning: 'the quadratic variation of a continuous local martingale M up to the time t'
+    concept: quadratic-variation-process
     volume: P6
   - latex: '\langle M, N \rangle_t'
     meaning: 'the covariation of two continuous local martingales M and N up to the time t'
+    concept: quadratic-covariation
     volume: P6
   - latex: '(H \cdot X)_t'
     meaning: 'the Itô integral of H against a continuous semimartingale X from 0 to t, also written \int_0^t H_s \, dX_s'

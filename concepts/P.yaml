@@ -4464,3 +4464,95 @@
     vi: []
   home: P8/12-generic-chaining/08-gnc-measures
   prerequisites: [bernoulli-process]
+
+# P6 Stochastic Calculus, Chapter 1
+- id: finite-variation-process
+  term:
+    en: process of finite variation
+    vi: quá trình có biến phân hữu hạn
+  forms:
+    en: [processes of finite variation]
+    vi: []
+  home: P6/01-quadratic-variation/02-qvs-finite-variation
+  prerequisites: [bounded-variation, adapted-process]
+- id: progressive-process
+  term:
+    en: progressive process
+    vi: quá trình đo được lũy tiến
+  forms:
+    en: [progressive processes]
+    vi: []
+  home: P6/01-quadratic-variation/02-qvs-finite-variation
+  prerequisites: [adapted-process, filtration]
+- id: local-martingale
+  term:
+    en: local martingale
+    vi: martingale địa phương
+  forms:
+    en: [local martingales]
+    vi: []
+  home: P6/01-quadratic-variation/03-qvs-local-martingales
+  prerequisites: [martingale, stopped-process]
+- id: localizing-sequence
+  term:
+    en: localizing sequence
+    vi: dãy địa phương hóa
+  forms:
+    en: [localizing sequences]
+    vi: []
+  home: P6/01-quadratic-variation/03-qvs-local-martingales
+  prerequisites: [stopping-time, stopped-process]
+- id: strict-local-martingale
+  term:
+    en: strict local martingale
+    vi: martingale địa phương ngặt
+  forms:
+    en: [strict local martingales]
+    vi: []
+  home: P6/01-quadratic-variation/03-qvs-local-martingales
+  prerequisites: [local-martingale]
+- id: quadratic-variation-process
+  term:
+    en: quadratic variation process
+    vi: quá trình biến phân bậc hai
+  forms:
+    en: [quadratic variation processes]
+    vi: []
+  home: P6/01-quadratic-variation/04-qvs-bracket
+  prerequisites: [local-martingale, quadratic-variation]
+- id: quadratic-covariation
+  term:
+    en: quadratic covariation
+    vi: biến phân bậc hai chéo
+  forms:
+    en: []
+    vi: []
+  home: P6/01-quadratic-variation/05-qvs-covariation
+  prerequisites: [quadratic-variation-process]
+- id: kunita-watanabe-inequality
+  term:
+    en: Kunita-Watanabe inequality
+    vi: bất đẳng thức Kunita-Watanabe
+  forms:
+    en: []
+    vi: []
+  home: P6/01-quadratic-variation/05-qvs-covariation
+  prerequisites: [quadratic-covariation]
+- id: square-integrable-martingale-space
+  term:
+    en: space of martingales bounded in L²
+    vi: không gian các martingale bị chặn trong L²
+  forms:
+    en: []
+    vi: []
+  home: P6/01-quadratic-variation/06-qvs-h2
+  prerequisites: [martingale, hilbert-space, quadratic-variation-process]
+- id: continuous-semimartingale
+  term:
+    en: continuous semimartingale
+    vi: semimartingale liên tục
+  forms:
+    en: [continuous semimartingales]
+    vi: []
+  home: P6/01-quadratic-variation/07-qvs-semimartingales
+  prerequisites: [local-martingale, finite-variation-process]

@@ -31,7 +31,7 @@ func TestOpening(t *testing.T) {
 // errors of sqrt(2n/pi). Each |increment| has the variance (1 - 2/pi)/n, so
 // the sum has the variance 1 - 2/pi for every n.
 func TestMeanAbsolute(t *testing.T) {
-	const paths = 2000
+	const paths = 8000
 	for _, n := range []int{10, 100, 1000} {
 		sum := 0.0
 		for seed := range uint64(paths) {
