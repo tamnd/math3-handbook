@@ -4515,6 +4515,9 @@ symbols:
     meaning: the stabilizer of a point x, the elements g with g · x = x
     concept: stabilizer
     volume: A3
+    local:
+      - scope: F9/06-independence-of-ch
+        meaning: 'the filter of the finite parts of the point x of 2^\omega'
   - latex: 'X^g'
     meaning: the points of X fixed by g
     concept: fixed-point-set
@@ -5295,6 +5298,9 @@ symbols:
     meaning: the number of points of a finite set that a permutation or a group element g fixes, as fix(g)
     concept: permutation-group
     volume: D2
+    local:
+      - scope: F9/06-independence-of-ch
+        meaning: 'the group of the permutations of \omega that move finitely many numbers and fix each element of E, as \operatorname{fix}(E)'
   - latex: 'p_{.}'
     meaning: the variable of the cycle index for the cycles of length k, as p_k; in Pólya's theorem the power sum y_1^k + ... + y_m^k
     concept: cycle-index
@@ -15446,4 +15452,30 @@ symbols:
   - latex: '\Diamond'
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
+    volume: F9
+  # F9 Forcing, Chapter 6
+  - latex: '\omega_\alpha^M'
+    meaning: 'the ordinal that the model M calls \omega_\alpha'
+    volume: F9
+  - latex: 'M[x]'
+    meaning: 'the generic extension M[G_x] for a Cohen real x over M'
+    concept: cohen-real
+    volume: F9
+  - latex: '[T]'
+    meaning: 'the closed set of the branches of a tree T of finite sequences of zeros and ones'
+    volume: F9
+  - latex: 'N_s'
+    meaning: 'the set of the points of 2^\omega that start with the finite sequence s'
+    volume: F9
+  - latex: '\pi \tau'
+    meaning: 'the name \tau moved by the automorphism \pi of the forcing poset'
+    concept: hereditarily-symmetric-name
+    volume: F9
+  - latex: '\mathrm{HS}'
+    meaning: 'the class of the hereditarily symmetric names in M'
+    concept: hereditarily-symmetric-name
+    volume: F9
+  - latex: '. \Vdash_N .'
+    meaning: 'the condition p forces that a statement is true in the symmetric submodel N'
+    concept: symmetric-submodel
     volume: F9

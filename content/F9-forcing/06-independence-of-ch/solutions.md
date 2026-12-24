@@ -135,7 +135,7 @@ So $H$ meets $D$. Let $n$ be the number for this condition. Each $x \in [T]$ sta
    $$ H = \bigcap_m \bigcup_{n \ge m} Z_n . $$
    The set $Z_n$ is a finite union of sets $N_s$, and their measures have the sum $2^{-(n + 1)}$. So $\bigcup_{n \ge m} Z_n$ is covered by sets $N_s$ with the sum $2^{-m}$, and $H$ has measure zero. The sequence whose member $m$ is a list of these finite words $s$ is in $M$, since it is defined there. This is the code. Now $c \in H$: for each $m$ the set of the conditions $p$ with $p(k) = 0$ for all $k \in I_n$, for some $n \ge m$, is dense and in $M$.
 
-   So "in no null set with a code in $M$" is false for Cohen reals. In Chapter 7 we meet reals with this other property.
+   So "in no null set with a code in $M$" is false for Cohen reals. Reals with this other property are called *random reals* over $M$. They come from another poset.
 :::
 
 ::: solution exr:cnch-ch-stays

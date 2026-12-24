@@ -1,0 +1,12 @@
+key: solovay1965
+type: chapter
+authors: [Robert M. Solovay]
+title: "$2^{\\aleph_0}$ can be anything it ought to be"
+booktitle: The Theory of Models (Proceedings of the 1963 International Symposium at Berkeley)
+editors: [J. W. Addison, Leon Henkin, Alfred Tarski]
+publisher: North-Holland
+year: 1965
+pages: "435"
+doi: 10.1016/b978-0-7204-2233-7.50051-4
+open: false
+note: An abstract of one page. It states which cardinals the continuum can be in a forcing extension.
