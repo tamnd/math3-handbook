@@ -214,3 +214,25 @@ If the root has two elements, then the other elements of the members are differe
 
 The function `WithRoot` of `examples/F9/chains` confirms the three numbers, and `Largest` gives $5$. @alg:pcar-delta finds five members as well: for $\gamma = 2$ the group of $R = \{0, 1\}$ has five sets with different upper parts.
 :::
+
+::: solution exr:pcar-lean
+```lean
+import Mathlib.SetTheory.Cardinal.Regular
+
+open Ordinal
+
+example (F : ℕ → Set Ordinal) (hF : ∀ n, (F n).Countable)
+    (h : ∀ n, ∀ β ∈ F n, β < ω_ 1) :
+    ∃ γ < ω_ 1, ∀ β ∈ ⋃ n, F n, β ≤ γ := by
+  have hU : Countable (⋃ n, F n) := (Set.countable_iUnion hF).to_subtype
+  have hlt : ∀ x : ⋃ n, F n, (x : Ordinal) < ω_ 1 := by
+    rintro ⟨β, hβ⟩
+    obtain ⟨n, hn⟩ := Set.mem_iUnion.1 hβ
+    exact h n β hn
+  refine ⟨⨆ x : ⋃ n, F n, (x : Ordinal), Ordinal.iSup_lt_omega_one hlt, ?_⟩
+  intro β hβ
+  exact Ordinal.le_iSup (fun x : ⋃ n, F n ↦ (x : Ordinal)) ⟨β, hβ⟩
+```
+
+The sets $F_n$ are the countable sets of the exercise, and the hypothesis `h` says that they are subsets of $\omega_1$. The union is countable by `Set.countable_iUnion`. The bound $\gamma$ is the supremum of its elements. The lemma `Ordinal.iSup_lt_omega_one` says that a countable supremum of countable ordinals is countable, so $\gamma < \omega_1$. This lemma is the place where the proof uses that $\omega_1$ is regular. The lemma `Ordinal.le_iSup` gives the last claim.
+:::

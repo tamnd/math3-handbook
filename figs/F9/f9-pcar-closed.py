@@ -9,8 +9,8 @@ assert all(q[0] > p[0] and q[1] < p[1] for p, q in zip([*P, OMEGA], [*P[1:], OME
 
 ALT = ("Points p_0, p_1, p_2 and p_3 go down from left to right, joined by lines. Under each step stands the value "
        "that the next condition decides: f(0), f(1) and f(2). Dots follow, and then a larger point p_omega, lower "
-       "than all of them. An arrow below the points names what it decides: all f(n). One more line goes from "
-       "p_omega down to p_(omega+1), and dots follow.")
+       "than all of them. Next to it stands what it decides: the list f(0), f(1), f(2) and so on. One more line "
+       "goes from p_omega down to p_(omega+1), and dots follow.")
 
 
 @figure("f9-pcar-closed", size=(FULL * 0.92, 1.9), alt=ALT)
