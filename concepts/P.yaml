@@ -4323,7 +4323,7 @@
 - id: separable-process
   term:
     en: separable process
-    vi: quá trình tách được
+    vi: quá trình khả li
   forms:
     en: [separable processes]
     vi: []
@@ -4332,7 +4332,7 @@
 - id: chaining
   term:
     en: chaining
-    vi: phương pháp xích
+    vi: phương pháp xâu chuỗi
   forms:
     en: []
     vi: []
@@ -4377,7 +4377,7 @@
 - id: statistical-dimension
   term:
     en: statistical dimension
-    vi: chiều thống kê
+    vi: số chiều thống kê
   forms:
     en: [statistical dimensions]
     vi: []

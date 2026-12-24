@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-chn-integral.py in Vietnamese.
+'(a)~the entropy integral': '(a)~tích phân entropy'
+'(b)~half of the sum': '(b)~một nửa của tổng'
+alt:
+  p8-chn-integral: "Hai hình vẽ của cùng một hàm bậc thang giảm. Hàm bằng 0 với epsilon lớn hơn 0.71 và tăng không giới hạn tại 0. (a) Phần diện tích ở dưới được tô bóng. (b) Các hình chữ nhật xám nằm dưới đường bậc thang, trên các khoảng có độ dài lần lượt giảm một nửa."
