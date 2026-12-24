@@ -12,7 +12,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P4 | Stochastic Processes | undergraduate | 4 | P3 | 450 |
 | P5 | Information Theory | graduate | | P1, N3 | 400 |
 | P6 | Stochastic Calculus | graduate | | P4, N7 | 450 |
-| P7 | Mathematical Statistics | graduate | | P2, P3 | 450 |
+| P7 | Mathematical Statistics | graduate | | P2, P8 | 450 |
 | P8 | High-Dimensional Probability | graduate | | P3, N7 | 400 |
 | P9 | Random Matrices | research | | P8, N5 | 400 |
 | P10 | Percolation and Lattice Models | research | | P4, N5 | 400 |
@@ -20,7 +20,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P12 | Schramm-Loewner Evolution and Liouville Quantum Gravity | research | | P6, P10 | 400 |
 | P13 | Interacting Particles and KPZ Universality | research | | P4, P9 | 400 |
 | P14 | Mixing Times | research | | P4, D3 | 350 |
-| P15 | High-Dimensional Statistics | research | | P7, P8 | 450 |
+| P15 | High-Dimensional Statistics | research | | P7 | 450 |
 | P16 | Causal Inference | research | | P7 | 400 |
 | P17 | Bayesian Nonparametrics | research | | P4, P7 | 400 |
 | P18 | Distribution-Free Inference | research | | P7 | 350 |
@@ -185,10 +185,10 @@ code: P7
 title: Mathematical Statistics
 slug: mathematical-statistics
 level: graduate
-prereqs: [P2, P3]
+prereqs: [P2, P8]
 pages: 450
 msc: [62F, 62C, 62G, 62E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Which estimator is best, and best in what sense? Mathematical statistics answers with decision theory and asymptotics: it gives lower bounds that no method can beat and shows which methods reach them. This volume is the base of every research volume on statistics in this shelf.
@@ -387,7 +387,7 @@ code: P15
 title: High-Dimensional Statistics
 slug: high-dimensional-statistics
 level: research
-prereqs: [P7, P8]
+prereqs: [P7]
 pages: 450
 msc: [62H, 62J, 62C]
 status: planned
@@ -521,7 +521,7 @@ Shelf D adds 94B at graduate level (D16) and at research level (D25), and 94C at
 - **P1 is the home of Markov chains at first-year level** (05_year_one.md, chapter 12, with the convergence theorem by coupling and Pólya's theorem). So the chapter on Markov chains of P3 leaves P3, and P4 starts from P1's chains and proves the ergodic theorem on countable spaces; P3 now ends with martingale convergence.
 - **P2 Statistics.** Gains a closing chapter on the normal linear model, which is its milestone.
 - **P4 Stochastic Processes.** Gains chapters on harmonic functions and Foster-Lyapunov criteria and on Donsker's theorem (the milestone); its chapter on mixing is now a first look, with the full theory in the new research volume P14. P4 is the home of conductance for chains, which D15 and P14 recall.
-- **P7 Mathematical Statistics.** The chapter on high-dimensional regression and the lasso moves to the new P15. P7 ends with the convolution theorem.
+- **P7 Mathematical Statistics.** The chapter on high-dimensional regression and the lasso moves to the new P15. P7 ends with the convolution theorem. The plan of P7 (docs/plan/79_p7.md) takes P8 as a prerequisite in place of P3, which P8 implies, because its chapter on empirical processes rests on symmetrization, VC classes and chaining. So P15 lists only P7.
 - **P8 High-Dimensional Probability.** Gains chapters on Talagrand's inequality and log-Sobolev inequalities; generic chaining moves to the end as the milestone.
 - **P9 Random Matrices.** The chapter on the zeros of the zeta function is dropped (it is a pointer in chapter 5); the chapters on the local law and Dyson Brownian motion grow so that the volume ends with bulk universality.
 - **P10 Percolation and Lattice Models.** The chapter on Schramm-Loewner evolution moves to the new P12; P10 ends with Cardy's formula.

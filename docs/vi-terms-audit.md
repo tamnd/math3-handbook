@@ -4942,3 +4942,120 @@ Terms that the plan homes, by chapter:
 | 12 | Håstad's three-bit theorem; Goemans-Williamson algorithm; integrality gap; unique games conjecture | định lý ba bit của Håstad; thuật toán Goemans-Williamson; khoảng cách nguyên; giả thuyết trò chơi duy nhất |
 
 Volumes named in the front and back matter: A22 Bài toán thỏa mãn ràng buộc; A28 Hạng tensor; C7 Tối ưu tổ hợp; C9 Mật mã học; C38 Tính toán lượng tử; D9 Hàm Boole; D15 Thuật toán ngẫu nhiên hóa; D16 Giả ngẫu nhiên; D24 Độ phức tạp mạch và chứng minh; D25 Chứng minh kiểm tra được theo xác suất; D26 Độ phức tạp chi tiết.
+
+### 5.41 Mathematical statistics (P7)
+
+These words were decided from the plan (docs/plan/79_p7.md) and compared with the registry and with the Vietnamese pages of P2, P3, P8 and C5. They hold for the whole volume. The words of P1, P2, P3, P8, N3, N6 and N7 stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): ancillary, nuisance parameter, umpu test, similar test, misspecified, pseudo-true parameter, contamination neighbourhood, peeling argument, bracketing number, higher criticism, false discovery proportion and rate, contiguous, superefficient, bowl-shaped, experiment and oracle inequality. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| sample; sample size; observation; data | mẫu; cỡ mẫu; quan sát; dữ liệu |
+| model; parameter; parameter set; to dominate | mô hình; tham số; tập tham số; trội. Mô hình bị trội is a model with one dominating measure |
+| estimator; estimate; to estimate | ước lượng for all three. Where a sentence needs the difference: hàm ước lượng for the rule and giá trị ước lượng for the number |
+| bias; unbiased; biased | độ chệch; không chệch; chệch |
+| sufficient; minimal sufficient; complete (of a statistic) | đủ; đủ cực tiểu; đầy đủ. Đủ and đầy đủ are two words, and the text never exchanges them |
+| exponential family; natural parameter; log-normalizer | họ mũ; tham số tự nhiên; hàm log chuẩn hóa |
+| loss; risk; Bayes risk; worst risk | tổn thất; rủi ro; rủi ro Bayes; rủi ro lớn nhất |
+| decision rule; action; admissible; to dominate a rule | quy tắc quyết định; hành động; chấp nhận được; tốt hơn hẳn. Trội stays for measures |
+| Bayes rule; Bayes's theorem | quy tắc Bayes; định lý Bayes. The two are never exchanged |
+| prior; posterior; least favorable | tiên nghiệm; hậu nghiệm; bất lợi nhất |
+| shrinkage; to shrink | sự co; co lại |
+| invariant; equivariant; maximal invariant | bất biến; đẳng biến; bất biến cực đại |
+| information; information matrix; efficient information | thông tin; ma trận thông tin; thông tin hiệu quả |
+| nuisance parameter; parameter of interest | tham số phiền nhiễu; tham số quan tâm |
+| lower bound; upper bound; to bound; sharp bound | cận dưới; cận trên; chặn; cận đạt được. Bound is never giới hạn |
+| test; size; level; power; power curve | kiểm định; cỡ của kiểm định; mức ý nghĩa; lực; đường cong lực |
+| to reject; to accept; critical value; region of rejection | bác bỏ; không bác bỏ; giá trị tới hạn; miền bác bỏ |
+| two-sided; one-sided; alternative | hai phía; một phía; giả thuyết đối, as in P2 |
+| uniformly most powerful; uniformly most powerful unbiased; most accurate | mạnh nhất đều; không chệch mạnh nhất đều; chính xác nhất đều |
+| similar test; Neyman structure | kiểm định đồng dạng; cấu trúc Neyman |
+| affinity; Hellinger distance; error exponent | độ tương hợp; khoảng cách Hellinger; số mũ của sai lầm |
+| consistent; consistency | vững; tính vững |
+| robust; breakdown point; outlier; contamination | bền vững, as in C5; điểm sụp đổ; giá trị ngoại lai; sự nhiễm bẩn. Vững and bền vững are two words |
+| misspecified; pseudo-true | đặt sai; giả đúng |
+| sandwich (covariance matrix) | ma trận kẹp, with the word sandwich in brackets once |
+| influence function; gross error sensitivity | hàm ảnh hưởng; độ nhạy với sai số thô |
+| median; trimmed mean; mode | trung vị; trung bình cắt tỉa; mốt |
+| delta method; projection; quadratic expansion | phương pháp delta; phép chiếu; khai triển bậc hai |
+| limit law; to converge in distribution; bounded in probability | phân phối giới hạn; hội tụ theo phân phối; bị chặn theo xác suất |
+| likelihood ratio; score test; degrees of freedom | tỉ số hợp lý; kiểm định theo hàm điểm; bậc tự do |
+| class of functions; envelope; bracket; subgraph | lớp hàm; hàm bao; ngoặc; phần dưới đồ thị |
+| empirical process; bridge; equicontinuous | quá trình thực nghiệm; cầu Brown; đồng liên tục |
+| peeling; rate; to attain the rate | bóc lớp; tốc độ; đạt tốc độ |
+| kernel (of a density estimate, of a U-statistic, of a conditional law) | hạch in all three, as in P2 and P3 |
+| bandwidth; curve estimate; density; regression function | độ rộng băng; ước lượng đường cong; mật độ; hàm hồi quy |
+| hypercube; word; reduction to a test | siêu lập phương; từ; quy về một kiểm định |
+| adaptive; oracle; threshold | thích nghi; oracle, kept with the words giá trị lý tưởng at its first use; ngưỡng |
+| multiple testing; discovery; false discovery; true null | kiểm định bội; phát hiện; phát hiện sai; giả thuyết H_0 đúng. The words giả thuyết không đúng are not used, since they also mean a hypothesis that is false |
+| step-up; step-down; positive dependence | bước lên; bước xuống; phụ thuộc dương |
+| contiguous; near parameter; local parameter; local alternative | liền kề; tham số gần; tham số địa phương; giả thuyết đối địa phương. Kề nhau stays for vertices |
+| experiment; limit experiment; Gaussian shift | thí nghiệm; thí nghiệm giới hạn; phép dịch chuyển Gauss |
+| differentiable in quadratic mean; log-likelihood ratio | khả vi theo trung bình bình phương; logarit của tỉ số hợp lý |
+| regular; superefficient; efficient; efficiency | chính quy; siêu hiệu quả; hiệu quả; tính hiệu quả |
+| bowl-shaped; symmetric convex set | hình bát; tập lồi đối xứng |
+| stated without proof; open; preprint, not refereed | được phát biểu mà không chứng minh; mở; bản thảo, chưa qua phản biện |
+| milestone (of the volume) | cột mốc |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | dominated model; minimal sufficient statistic; Halmos-Savage lemma | mô hình bị trội; thống kê đủ cực tiểu; bổ đề Halmos-Savage |
+| 1 | natural parameter space; log-normalizer; exponential family of full rank | không gian tham số tự nhiên; hàm log chuẩn hóa; họ mũ đủ hạng |
+| 1 | curved exponential family; mean map; boundedly complete statistic | họ mũ cong; ánh xạ trung bình; thống kê đầy đủ bị chặn |
+| 1 | Bahadur's theorem; ancillary statistic; Basu's theorem | định lý Bahadur; thống kê phụ trợ; định lý Basu |
+| 1 | Pitman-Koopman-Darmois theorem | định lý Pitman-Koopman-Darmois |
+| 2 | statistical decision problem; decision rule; risk function | bài toán quyết định thống kê; quy tắc quyết định; hàm rủi ro |
+| 2 | randomized decision rule; admissible rule; minimax rule | quy tắc quyết định ngẫu nhiên hóa; quy tắc chấp nhận được; quy tắc minimax |
+| 2 | least favorable prior; risk set; Bayes rule | tiên nghiệm bất lợi nhất; tập rủi ro; quy tắc Bayes |
+| 2 | generalized Bayes rule; complete class; Blyth's method | quy tắc Bayes suy rộng; lớp đầy đủ; phương pháp Blyth |
+| 2 | Stein's identity; James-Stein estimator; shrinkage estimator | đồng nhất thức Stein; ước lượng James-Stein; ước lượng co |
+| 2 | equivariant estimator; Pitman estimator | ước lượng đẳng biến; ước lượng Pitman |
+| 3 | unbiased estimator of zero; Fisher information matrix; nuisance parameter | ước lượng không chệch của số 0; ma trận thông tin Fisher; tham số phiền nhiễu |
+| 3 | efficient information; Hammersley-Chapman-Robbins bound; van Trees inequality | thông tin hiệu quả; cận Hammersley-Chapman-Robbins; bất đẳng thức van Trees |
+| 3 | U-statistic; kernel of a U-statistic; random effects model | thống kê U; hạch của thống kê U; mô hình hiệu ứng ngẫu nhiên |
+| 3 | variance component | thành phần phương sai |
+| 4 | generalized Neyman-Pearson lemma; unbiased test; uniformly most powerful unbiased test | bổ đề Neyman-Pearson suy rộng; kiểm định không chệch; kiểm định không chệch mạnh nhất đều |
+| 4 | similar test; Neyman structure; conditional test | kiểm định đồng dạng; cấu trúc Neyman; kiểm định có điều kiện |
+| 4 | maximal invariant; invariant test; uniformly most accurate confidence set | bất biến cực đại; kiểm định bất biến; tập tin cậy chính xác nhất đều |
+| 4 | Hellinger distance; affinity; Stein's lemma on testing | khoảng cách Hellinger; độ tương hợp; bổ đề Stein về kiểm định |
+| 5 | Z-estimator; estimating equation; pseudo-true parameter | ước lượng Z; phương trình ước lượng; tham số giả đúng |
+| 5 | misspecified model; Wald's consistency theorem; one-step estimator | mô hình đặt sai; định lý vững của Wald; ước lượng một bước |
+| 5 | influence function; gross error sensitivity; contamination neighbourhood | hàm ảnh hưởng; độ nhạy với sai số thô; lân cận nhiễm bẩn |
+| 5 | Huber's minimax theorem; median of means; Catoni's estimator | định lý minimax của Huber; trung vị của các trung bình; ước lượng Catoni |
+| 6 | multivariate delta method; second-order delta method; Bahadur representation | phương pháp delta nhiều biến; phương pháp delta bậc hai; biểu diễn Bahadur |
+| 6 | asymptotically linear estimator; Hájek projection; linear rank statistic | ước lượng tuyến tính tiệm cận; phép chiếu Hájek; thống kê hạng tuyến tính |
+| 6 | Wald test; score test; chi-bar-squared distribution | kiểm định Wald; kiểm định theo hàm điểm; phân phối khi bình phương trộn |
+| 6 | consistency of the bootstrap; Edgeworth expansion | tính vững của bootstrap; khai triển Edgeworth |
+| 7 | Glivenko-Cantelli class; Donsker class; envelope | lớp Glivenko-Cantelli; lớp Donsker; hàm bao |
+| 7 | bracketing number; uniform entropy condition; asymptotically equicontinuous process | số ngoặc; điều kiện entropy đều; quá trình đồng liên tục tiệm cận |
+| 7 | weak convergence in a space of bounded functions; P-bridge; Kolmogorov distribution | hội tụ yếu trong không gian các hàm bị chặn; cầu Brown theo P; phân phối Kolmogorov |
+| 7 | Hadamard derivative; functional delta method; quantile process | đạo hàm Hadamard; phương pháp delta phiếm hàm; quá trình phân vị |
+| 7 | peeling argument; cube-root asymptotics | phép bóc lớp; tiệm cận căn bậc ba |
+| 8 | minimax risk; minimax rate; Hölder class | rủi ro minimax; tốc độ minimax; lớp Hölder |
+| 8 | kernel of order m; local polynomial estimator; Le Cam's two-point method | hạch bậc m; ước lượng đa thức địa phương; phương pháp hai điểm của Le Cam |
+| 8 | Fano's method; Varshamov-Gilbert lemma; Assouad's lemma | phương pháp Fano; bổ đề Varshamov-Gilbert; bổ đề Assouad |
+| 8 | Sobolev ellipsoid; orthogonal series estimator; Pinsker's constant | elipxoit Sobolev; ước lượng bằng chuỗi trực giao; hằng số Pinsker |
+| 8 | oracle inequality; adaptive estimator; local differential privacy | bất đẳng thức oracle; ước lượng thích nghi; tính riêng tư vi phân địa phương |
+| 8 | randomized response | trả lời ngẫu nhiên hóa |
+| 9 | closed testing principle; Simes inequality; step-up procedure | nguyên lý kiểm định đóng; bất đẳng thức Simes; thủ tục bước lên |
+| 9 | Hochberg's procedure; false discovery proportion; false discovery rate | thủ tục Hochberg; tỉ lệ phát hiện sai; tỉ lệ phát hiện sai kỳ vọng |
+| 9 | Benjamini-Hochberg procedure; positive regression dependence; Benjamini-Yekutieli procedure | thủ tục Benjamini-Hochberg; phụ thuộc hồi quy dương; thủ tục Benjamini-Yekutieli |
+| 9 | Storey's procedure; two-groups model; local false discovery rate | thủ tục Storey; mô hình hai nhóm; tỉ lệ phát hiện sai địa phương |
+| 9 | higher criticism; false coverage rate | thống kê higher criticism; tỉ lệ phủ sai |
+| 10 | statistical experiment; contiguous; Le Cam's first lemma | thí nghiệm thống kê; liền kề; bổ đề thứ nhất của Le Cam |
+| 10 | Le Cam's third lemma; differentiable in quadratic mean; local asymptotic normality | bổ đề thứ ba của Le Cam; khả vi theo trung bình bình phương; tính chuẩn tiệm cận địa phương |
+| 10 | local alternative; asymptotic power function; Gaussian shift experiment | giả thuyết đối địa phương; hàm lực tiệm cận; thí nghiệm dịch chuyển Gauss |
+| 10 | limit experiment; asymptotic representation theorem | thí nghiệm giới hạn; định lý biểu diễn tiệm cận |
+| 11 | posterior consistency; Kullback-Leibler neighbourhood; Bernstein-von Mises theorem | tính vững của hậu nghiệm; lân cận Kullback-Leibler; định lý Bernstein-von Mises |
+| 11 | tests with exponentially small errors; Laplace approximation of the evidence | kiểm định có sai lầm nhỏ theo hàm mũ; xấp xỉ Laplace của bằng chứng |
+| 12 | superefficient estimator; Hodges's estimator; regular estimator | ước lượng siêu hiệu quả; ước lượng Hodges; ước lượng chính quy |
+| 12 | Hájek-Le Cam convolution theorem; bowl-shaped loss; Anderson's lemma | định lý tích chập Hájek-Le Cam; hàm tổn thất hình bát; bổ đề Anderson |
+| 12 | local asymptotic minimax theorem; efficient influence function; efficient score | định lý minimax tiệm cận địa phương; hàm ảnh hưởng hiệu quả; hàm điểm hiệu quả |
+| 12 | asymptotically efficient estimator | ước lượng hiệu quả tiệm cận |
+
+Volumes named in the front and back matter: Thống kê (P2), Lý thuyết xác suất (P3), Quá trình ngẫu nhiên (P4), Lý thuyết thông tin (P5), Xác suất nhiều chiều (P8), Thống kê nhiều chiều (P15), Suy luận nhân quả (P16), Bayes phi tham số (P17), Suy luận không giả định phân phối (P18).
