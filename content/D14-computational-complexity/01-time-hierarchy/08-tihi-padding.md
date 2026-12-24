@@ -49,7 +49,7 @@ The hierarchy theorems separate two classes of the same kind with different boun
 - Is $\mathrm{NP} = \mathrm{EXP}$?
 - Is $\mathrm{EXP} = \mathrm{NEXP}$?
 
-The answers are not independent. Since $\mathrm{P} \subseteq \mathrm{NP} \subseteq \mathrm{EXP}$ and $\mathrm{P} \neq \mathrm{EXP}$, at least one of the first two answers is no. Since $\mathrm{NP} \neq \mathrm{NEXP}$, the second and the third answer cannot both be yes. The class $\mathrm{E}$ gives an odd example: $\mathrm{NP} \neq \mathrm{E}$ is easy to prove, but nobody knows if one of the two classes contains the other (@exr:tihi-np-e).
+Since $\mathrm{P} \subseteq \mathrm{NP} \subseteq \mathrm{EXP}$ and $\mathrm{P} \neq \mathrm{EXP}$, at least one of the first two answers is no. Since $\mathrm{NP} \neq \mathrm{NEXP}$, the second and the third answer cannot both be yes. The class $\mathrm{E}$ gives an odd example: $\mathrm{NP} \neq \mathrm{E}$ is easy to prove, but nobody knows if one of the two classes contains the other (@exr:tihi-np-e).
 
 ::: check chk:tihi-padding
 1. A set $A$ is in $\mathrm{NTIME}(n^6)$. How many ones does the proof of Part 2 add to a word of length $10$, for $T(n) = n^6$?

@@ -70,7 +70,7 @@ The timetable for the rounds $1$ to $64$. A dot in the row $i$ means that the zo
 ::: example ex:tihi-zones (One thousand moves in one direction, and to and fro)
 We count the symbols on one track. If the zone $v$ is the last zone that changes in a round, then $2^v$ symbols go into it or out of it on the left, and as many on the right. We count $2 \cdot 2^v$ for this round.
 
-*One direction.* The head of $M$ goes right in each of $1024$ rounds. Then each excess is carried on as soon as the timetable permits, and the last zone that changes in round $t$ is the zone $\nu(t)$. For $v \leq 9$ this is the zone $v$ in $2^{9-v}$ rounds, and in round $1024$ it is the zone $10$. Each of the ten numbers $v \leq 9$ gives $2^{9-v} \cdot 2 \cdot 2^v = 1024$ symbols, and the last round gives $2048$. The sum is $12\,288 = 1.2 \cdot 1024 \cdot \log 1024$.
+*One direction.* The head of $M$ goes right in each of $1024$ rounds. Then each excess is carried on as soon as the timetable permits, and the last zone that changes in round $t$ is the zone $\nu(t)$. For $v \leq 9$ this is the zone $v$ in $2^{9-v}$ rounds: the zone $0$ in $512$ rounds, and the zone $5$ in $16$. In round $1024$ it is the zone $10$. Each of the ten numbers $v \leq 9$ gives $2^{9-v} \cdot 2 \cdot 2^v = 1024$ symbols, and the last round gives $2048$. The sum is $12\,288 = 1.2 \cdot 1024 \cdot \log 1024$.
 
 *To and fro.* The head goes right and left in turn. Then $e_0$ is $1, 0, 1, 0, \dots$ and no carry happens. Each round moves $2$ symbols, together $2048$.
 :::

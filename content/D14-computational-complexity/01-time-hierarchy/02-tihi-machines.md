@@ -28,7 +28,7 @@ The number of work tapes and the alphabet may depend on the set, but not on the 
 Finitely many exceptions cost nothing. The machine can hold a finite table of words in its states and look at it while it reads the input. So it is enough to prove a bound for all large $n$.
 
 ::: proposition prop:tihi-one-tape (One tape and several tapes) {lean="none: Mathlib has no time classes"}
-Let $T(n) \geq n + 1$. With the class $\mathrm{TIME}$ of @def:pnp-time-class for machines with one tape, $\mathrm{TIME}(T) \subseteq \mathrm{DTIME}(T) \subseteq \mathrm{TIME}(T^2)$. In particular $\mathrm{P} = \bigcup_{k \geq 1} \mathrm{DTIME}(n^k)$.
+Let $T(n) \geq n + 1$. With the class $\mathrm{TIME}$ of @def:pnp-time-class for machines with one tape, $\mathrm{TIME}(T) \subseteq \mathrm{DTIME}(T) \subseteq \mathrm{TIME}(T^2)$. In particular $\mathrm{P} = \bigcup_{k \geq 1} \mathrm{DTIME}(n^k)$ for any number of tapes.
 :::
 
 ::: proof

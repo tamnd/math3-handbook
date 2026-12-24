@@ -70,7 +70,8 @@ Prove $\mathrm{NTIME}(n^2) \neq \mathrm{NTIME}(n^3)$ by the method of Cook, with
 :::
 
 ::: exercise exr:tihi-crossing {level=4 source=hartmanis1968}
-Prove @thm:tihi-regular. Let $M$ be a machine with one tape and $q$ states that decides $A$ in time $T(n) = o(n \log n)$. 
+Prove @thm:tihi-regular. Let $M$ be a machine with one tape and $q$ states that decides $A$ in time $T(n) = o(n \log n)$.
+
 1. Let $w = w_1 w_2 w_3$ with $w_1, w_2 \neq \varepsilon$, and let the crossing sequences on $w$ at the two ends of $w_2$ be equal. Show that $M$ on $w_1 w_3$ gives the same answer, and that all other borders outside $w_2$ keep their crossing sequences.
 2. Suppose that there are words with arbitrarily long crossing sequences. For each number $K$ take a shortest word $w$ on which a crossing sequence has a length of at least $K$. Show that each crossing sequence occurs at most twice at the $n$ borders to the right of the letters of $w$. Derive a contradiction to $T(n) = o(n \log n)$.
 3. So all crossing sequences have a length of at most $K$ for some $K$. For a word $u$, consider the set of all words $v$ with $uv \in A$. Show that there are only finitely many different such sets, and that $A$ is regular.

@@ -4,7 +4,7 @@ title: Gaps
 
 Without a clock the hierarchy theorem is false. There are computable bounds $t$ such that the time $2^{t(n)}$ decides no more sets than the time $t(n)$. B. A. Trakhtenbrot found this in 1964, and A. Borodin found it again and published it in 1972 [@borodin1972].
 
-The reason is a count. For a fixed length $n$, look at the first $n$ machines on all words of length $n$. These are $n \, 2^n$ runs, and each has at most one time at which it halts. Finitely many times leave large gaps, and we put $t(n)$ at the left end of a gap.
+For a fixed length $n$, look at the first $n$ machines on all words of length $n$. These are $n \, 2^n$ runs, and each has at most one time at which it halts. Finitely many times leave large gaps, and we put $t(n)$ at the left end of a gap.
 
 ::: theorem thm:tihi-gap (Gap theorem) {lean="none: Mathlib has no list of running times"}
 Let $r \colon \mathbb{N} \to \mathbb{N}$ be computable with $r(m) \geq m$. There is a computable function $t$ with $t(n) \geq n + 1$ such that for each machine $M$ and all but finitely many words $x$: if $M$ halts on $x$ within $r(t(|x|))$ steps, then it halts on $x$ within $t(|x|)$ steps. This is the [[gap-theorem-complexity|**gap theorem of Borodin**]].

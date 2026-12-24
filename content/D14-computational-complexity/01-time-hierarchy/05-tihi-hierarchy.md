@@ -27,7 +27,7 @@ steps for all large $n$. The constant $C$ depends on $u$ and $c_0$, but not on $
 The order of the choices matters. First come the machine $M$ and the constants $c_u$ and $c_0$. After that we take a long code of the same machine. With only one code, the clock could be too short.
 
 ::: example ex:tihi-own-code (The diagonal machine on its own code)
-$D$ is a machine too, so it has codes $w = u10^j$ of its own. What does $D$ do on such a word? The machine $U$ starts to simulate $D$ on $w$. If $U$ finished within the clock with some answer, then $D$ would give the opposite answer on $w$. But $U$ gives the answer that $D$ gives on $w$. So the clock runs out for every $j$, and $D$ rejects all its own codes. This is no paradox: $D$ spends about $g(n)$ steps on running $U$, so $U$ needs more than $g(n)$ steps to simulate $D$.
+$D$ is a machine too, so it has codes $w = u10^j$ of its own. What does $D$ do on such a word? The machine $U$ starts to simulate $D$ on $w$. If $U$ finished within the clock with some answer, then $D$ would give the opposite answer on $w$. But $U$ gives the answer that $D$ gives on $w$. So the clock runs out for every $j$, and $D$ rejects all its own codes. The reason is simple: $D$ spends about $g(n)$ steps on running $U$, so $U$ needs more than $g(n)$ steps to simulate $D$.
 :::
 
 For example $\mathrm{DTIME}(n^2) \neq \mathrm{DTIME}(n^{2.01})$, if we round the last bound to a constructible one. So inside $\mathrm{P}$ there is no largest exponent (@exr:tihi-p-not-fixed).
