@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.3pt" height="142.39pt" viewBox="0 0 296.3 142.39">
 <!-- figure f9-fnam-mixing from figs/F9/f9-fnam-mixing.py, function mixing; fig:fnam-mixing -->
-<metadata id="m3-figure">{"name": "f9-fnam-mixing", "source": "figs/F9/f9-fnam-mixing.py", "function": "mixing", "labels": ["fig:fnam-mixing"], "sha256": "a8c7dc83478209367e25b1f5e91e4142f11c0f03460577dd8634dc5e463cb415", "alt": "The condition 1 at the top, with lines down to three conditions q_0, q_1 and q_2. Below each of them is a shaded triangle, and the three triangles do not meet. In the triangles are the labels pi = nu_q0, pi = nu_q1 and pi = nu_q2. A coloured path G goes from the top through q_1 down into the middle triangle."}</metadata>
+<metadata id="m3-figure">{"name": "f9-fnam-mixing", "source": "figs/F9/f9-fnam-mixing.py", "function": "mixing", "labels": ["fig:fnam-mixing"], "sha256": "07d2ee83ebf5cda67d93cd3fc6f7318f391aadaab01dc4a24f6fbe64656b69d6", "alt": "The condition 1 at the top, with lines down to three conditions q_0, q_1 and q_2. Below each of them is a shaded triangle, and the three triangles do not meet. Below them are the labels pi = nu_q0, pi = nu_q1 and pi = nu_q2. A coloured path G goes from the top through q_1 down into the middle triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
