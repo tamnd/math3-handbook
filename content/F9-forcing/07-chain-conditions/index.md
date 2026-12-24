@@ -6,6 +6,8 @@ Forcing can destroy cardinals. In an extension $M[G]$ there can be a new functio
 
 There are two methods. The first one counts antichains. If all antichains have size less than $\theta$, then the cardinals from $\theta$ on are safe. The second one takes lower bounds of decreasing sequences. If all sequences shorter than $\kappa$ have lower bounds, then the cardinals up to $\kappa$ are safe. Between $\kappa$ and $\theta$ there can be a gap, and sometimes we want one.
 
+@fig:pcar-opening shows a poset that destroys $\omega_1$, and one that keeps it.
+
 ::: figure fig:pcar-opening {fig=f9-pcar-opening width=0.95}
 Two posets and the ordinal $\omega_1^M$. Left: finite conditions from $\omega$ to $\omega_1$ give a function whose values are cofinal in $\omega_1^M$, so $\omega_1^M$ becomes countable. Right: countable conditions from $\omega_1$ to $2$ fill the line below $\omega_1^M$ with zeros and ones, and $\omega_1^M$ remains a cardinal.
 :::
