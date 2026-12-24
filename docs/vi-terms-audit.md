@@ -4237,7 +4237,17 @@ Terms that the plan homes, by chapter:
 | 9 | uniform law of large numbers | luật số lớn đều |
 | 10 | process with sub-Gaussian increments; separable process | quá trình có gia số dưới Gauss; quá trình khả li |
 | 10 | chaining; Dudley's inequality; entropy integral | phương pháp xâu chuỗi; bất đẳng thức Dudley; tích phân entropy |
+| 10 | chain; link; parent of a point; net of a level; version | chuỗi; mắt xích; điểm cha của một điểm; lưới thứ k; bản sửa đổi |
+| 10 | separable version; separating set; union bound; metric entropy | bản sửa đổi khả li; tập tách; cận hợp; entropy mêtric |
+| 10 | modulus of continuity; dyadic points; tent function; greedy net; stationary | môđun liên tục; các điểm nhị phân; hàm hình lều; lưới tham lam; dừng |
 | 11 | descent cone; statistical dimension; exact recovery | nón giảm; số chiều thống kê; khôi phục chính xác |
+| 11 | covariance matrix; sample; gap (of eigenvalues); first principal component | ma trận hiệp phương sai; mẫu; khe; thành phần chính thứ nhất |
+| 11 | coupon collector; scaled basis; support; sparse; nearly sparse | bài toán sưu tầm phiếu; cơ sở nhân với √n; giá; thưa; gần thưa |
+| 11 | convex program; linear program; basis pursuit; compressed sensing (as in C6) | quy hoạch lồi; quy hoạch tuyến tính; theo đuổi cơ sở; lấy mẫu nén |
+| 11 | restricted isometry; restricted isometry constant (as in C6) | tính đẳng cự hạn chế; hằng số đẳng cự hạn chế |
+| 11 | section; chord; codimension; translate; noise level | lát cắt; dây cung; số đối chiều; tập tịnh tiến; mức nhiễu |
+| 11 | nuclear norm; splitting method; stopping rule; threshold; power method | chuẩn hạt nhân; phương pháp tách; quy tắc dừng; ngưỡng; phương pháp lũy thừa |
+| 11 | sharp change (from failure to success) | sự chuyển đột ngột |
 | 12 | generic chaining; admissible sequence; γ₂ functional; growth condition | phương pháp xâu chuỗi tổng quát; dãy chấp nhận được; phiếm hàm γ₂; điều kiện tăng trưởng |
 | 12 | majorizing measure; majorizing measure theorem | độ đo trội; định lý độ đo trội |
 | 12 | matrix deviation inequality; Bernoulli process; selector process | bất đẳng thức độ lệch của ma trận; quá trình Bernoulli; quá trình chọn |
