@@ -4251,6 +4251,9 @@ Terms that the plan homes, by chapter:
 | 12 | generic chaining; admissible sequence; γ₂ functional; growth condition | phương pháp xâu chuỗi tổng quát; dãy chấp nhận được; phiếm hàm γ₂; điều kiện tăng trưởng |
 | 12 | majorizing measure; majorizing measure theorem | độ đo trội; định lý độ đo trội |
 | 12 | matrix deviation inequality; Bernoulli process; selector process | bất đẳng thức độ lệch của ma trận; quá trình Bernoulli; quá trình chọn |
+| 12 | part, piece, rest (of a partition step); greedy cut; long run, short run | phần, mảnh, phần còn lại; phép cắt tham lam; chặng dài, chặng ngắn |
+| 12 | admissible sequence of partitions; branch, cell; weights | dãy phân hoạch chấp nhận được; nhánh, ô; bộ trọng số |
+| 12 | $p$-small; cover time; convex hull | $p$-nhỏ; thời gian phủ; bao lồi |
 
 ### 5.33 Differential topology (G9)
 

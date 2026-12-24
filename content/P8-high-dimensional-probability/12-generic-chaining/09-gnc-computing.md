@@ -51,7 +51,7 @@ func (p *Cut) Level(size int, weight float64) {
 }
 ```
 
-For the points of Section 12.1 the method finds exactly the sets $T_m$ of @ex:gnc-first-points. The first centre is $t_n$, and then it takes the points in the order of $k$. The first column of the table stays below $5.8$ for all $n$. The second one has no bound, but it grows only like $\log \log n$.
+For the points of Section 12.1 the method finds exactly the sets $T_m$ of @ex:gnc-first-points. The first centre is $t_n$, and then it takes the points in the order of $k$. The first sum in the table stays below $5.8$ for all $n$. The second sum has no bound, but it grows only like $\log \log n$.
 
 | $n$ | $\sup_t \sum_m 2^{m/2} d(t, T_m)$ | $\sum_m \sup_t 2^{m/2} d(t, T_m)$ |
 |---|---|---|

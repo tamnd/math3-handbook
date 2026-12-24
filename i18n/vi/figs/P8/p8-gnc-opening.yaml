@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-gnc-opening.py in Vietnamese.
+'(a)~the lengths': '(a)~các độ dài'
+'(b)~the two sums': '(b)~hai tổng'
+alt:
+  p8-gnc-opening: "(a) Một đường cong giảm từ 0.77 xuống 0.1 trên trục hoành từ 0 đến 7. Các đường thẳng đứng nét đứt tại 1 đến 6 chia miền thành các dải mang số từ 1 đến 7. (b) Một đường răng cưa nét liền nằm dưới một đường nằm ngang nét đứt tại 5.8. Các chấm đi lên gần như trên một đường thẳng và vượt qua đường nét đứt giữa 4 và 5."
