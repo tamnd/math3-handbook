@@ -244,3 +244,41 @@ because $\lambda \big( 1 + \log \frac1\lambda \big) \le \frac{\varepsilon^2}{40}
 2. For even $n$ the quotient grows from 1 for $n = 0$ to $4.72$ for $n = 10$ and to $11.09$ for $n = 24$. For odd $n$ it grows from $1.41$ for $n = 1$ to $5.59$ for $n = 11$ and to $11.33$ for $n = 23$. For each odd $n$ from 13 to 23 the quotient is larger than the quotients for $n - 1$ and $n + 1$. So the two cases should be looked at separately. The table does not show that the quotient is bounded. This is the theorem of Green and Sapozhenko.
 3. The number $s(n) - s(n-1)$ counts the sum-free subsets of $[n]$ that contain $n$. Let $n$ be odd. Each set of odd numbers that contains $n$ is one of them. There are $\frac{n-1}{2} = \lfloor \frac n2 \rfloor$ smaller odd numbers, so there are $2^{\lfloor n/2 \rfloor}$ such sets.
 :::
+
+::: solution exr:hcon-lean-path
+The vertices of `SimpleGraph.pathGraph 5` are the members of `Fin 5`, and two vertices are adjacent when one follows the other. A set of vertices is independent if and only if it has no $i$ and $j$ with $i + 1 = j$. This is the second theorem. The first theorem counts the sets with this property among the $2^5 = 32$ subsets with `decide +kernel`. The last theorem joins the two.
+
+```lean
+/-- The check of the 32 subsets of the vertices. -/
+theorem path_count :
+    (Finset.univ.filter fun s : Finset (Fin 5) =>
+      ∀ i ∈ s, ∀ j ∈ s, i.val + 1 ≠ j.val).card = 13 := by
+  decide +kernel
+
+/-- Independence in the path means that no two members follow each other. -/
+theorem indep_iff (s : Finset (Fin 5)) :
+    (SimpleGraph.pathGraph 5).IsIndepSet (s : Set (Fin 5)) ↔
+      ∀ i ∈ s, ∀ j ∈ s, i.val + 1 ≠ j.val := by
+  constructor
+  · intro h i hi j hj hij
+    have hne : i ≠ j := by
+      rintro rfl
+      omega
+    exact h (Finset.mem_coe.2 hi) (Finset.mem_coe.2 hj) hne
+      (SimpleGraph.pathGraph_adj.2 (Or.inl hij))
+  · intro h i hi j hj _ hadj
+    rcases SimpleGraph.pathGraph_adj.1 hadj with hij | hij
+    · exact h i (Finset.mem_coe.1 hi) j (Finset.mem_coe.1 hj) hij
+    · exact h j (Finset.mem_coe.1 hj) i (Finset.mem_coe.1 hi) hij
+
+/-- The path with 5 vertices has exactly 13 independent sets. -/
+theorem path_independent_sets :
+    {s : Finset (Fin 5) |
+      (SimpleGraph.pathGraph 5).IsIndepSet (s : Set (Fin 5))}.ncard = 13 := by
+  simp only [indep_iff]
+  rw [← path_count, ← Set.ncard_coe_finset]
+  congr 1
+  ext s
+  simp
+```
+:::
