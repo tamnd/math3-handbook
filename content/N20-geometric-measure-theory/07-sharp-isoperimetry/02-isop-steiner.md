@@ -56,7 +56,7 @@ Let $E \subset \mathbb{R}^n$ be measurable with $|E| < \infty$. Then $|E^s| = |E
 :::
 
 ::: proof
-The volumes are equal by Tonelli's theorem. Let $P(E) < \infty$. By the decomposition of Lebesgue $Dv = p \, dz + \mu$ with $p \in L^1(\mathbb{R}^{n-1}; \mathbb{R}^{n-1})$ and a measure $\mu$ that lives on a null set. For $h \in L^1$ this gives
+The volumes are equal by Tonelli's theorem. Let $P(E) < \infty$. By the decomposition of Lebesgue (@thm:radn-lebesgue-decomposition) for each component, $Dv = p \, dz + \mu$ with $p \in L^1(\mathbb{R}^{n-1}; \mathbb{R}^{n-1})$ and a measure $\mu$ that lives on a null set. For $h \in L^1$ this gives
 $$ |(h \, dz, Dv)|(\mathbb{R}^{n-1}) = \int \sqrt{h^2 + |p|^2} \, dz + |\mu|(\mathbb{R}^{n-1}) . $$ {#eq:isop-variation-pair}
 Let $h_0 = 2 \cdot 1_{\{v > 0\}}$. We have $N \ge h_0$, because $N(z) \ge 2$ for $v(z) > 0$. So @lem:isop-sections and @eq:isop-variation-pair give
 $$ P(E) - P(E^s) \ge \int \Big( \sqrt{N^2 + |p|^2} - \sqrt{h_0^2 + |p|^2} \Big) \, dz \ge 0 . $$ {#eq:isop-steiner-gap}
