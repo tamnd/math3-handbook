@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.47pt" height="148.25pt" viewBox="0 0 374.47 148.25">
 <!-- figure n3-bder-gateaux-fail from figs/N3/n3-bder-gateaux-fail.py, function gateaux; fig:bder-gateaux-fail -->
-<metadata id="m3-figure">{"name": "n3-bder-gateaux-fail", "source": "figs/N3/n3-bder-gateaux-fail.py", "function": "gateaux", "labels": ["fig:bder-gateaux-fail"], "sha256": "e5375b0a24db5a753930b92ec00baf36fd41852d1927f50f013ed8f2fd3b2d9c", "alt": "Two panels. Left: in the plane, six cubic curves y = s x cubed through the origin, on which the function is constant, with values one half on y = x cubed and minus one half on y = minus x cubed, and a dashed line y = x. Right: the values of the function along the line y = x, a bump that tends to 0 at 0, and along the curve y = x cubed, the constant one half."}</metadata>
+<metadata id="m3-figure">{"name": "n3-bder-gateaux-fail", "source": "figs/N3/n3-bder-gateaux-fail.py", "function": "gateaux", "labels": ["fig:bder-gateaux-fail"], "sha256": "3949170a926e24e89e68b26c999646b3dc0a969af9f94e6aa0458fee4ff02a7f", "alt": "Two panels. Left: in the plane, six cubic curves y = s x cubed through the origin, on which the function is constant, with values one half on y = x cubed and minus one half on y = minus x cubed, and a dashed line y = x. Right: the values of the function along the line y = x, a curve with two humps that falls to 0 at 0 between them, and along the curve y = x cubed, the constant one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

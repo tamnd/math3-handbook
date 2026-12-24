@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.49pt" height="164.38pt" viewBox="0 0 281.49 164.38">
 <!-- figure n3-baire-difference-quotients from figs/N3/n3-baire-difference-quotients.py, function quotients; fig:baire-difference-quotients -->
-<metadata id="m3-figure">{"name": "n3-baire-difference-quotients", "source": "figs/N3/n3-baire-difference-quotients.py", "function": "quotients", "labels": ["fig:baire-difference-quotients"], "sha256": "5c17814bc435e27871496529d997af8fc1294fa672dc490d06ce2367bd4acad7", "alt": "Axes with k from 0 to 40 and log2 of the largest difference quotient from 0 to 18. The top row of dots, for Weierstrass's function, climbs from about 4 to about 17, close to a dashed line of slope 0.369. A middle row, for Takagi's function at 0, rises slowly from 0 to about 5.4 like a logarithm. The bottom row, for Takagi's function near 1/3, stays flat below 1."}</metadata>
+<metadata id="m3-figure">{"name": "n3-baire-difference-quotients", "source": "figs/N3/n3-baire-difference-quotients.py", "function": "quotients", "labels": ["fig:baire-difference-quotients"], "sha256": "e0e475eadece862d8212599ac379237c934d9f71898ab194d0e1f66314eb62d5", "alt": "Axes with k from 0 to 40 and log2 of the largest difference quotient from 0 to 18. The top row of dots, for Weierstrass's function, climbs from about 1.5 to about 17, close to a dashed line of slope 0.369. A middle row, for Takagi's function at 0, rises slowly from 0 to about 5.4 like a logarithm. The bottom row, for Takagi's function near 1/3, stays flat below 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

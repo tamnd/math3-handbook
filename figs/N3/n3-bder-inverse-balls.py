@@ -26,9 +26,9 @@ assert min(abs(w - FA) for w in IMG) > RV
 VB = [FA + RV * cmath.exp(2j * math.pi * k / 360) for k in range(361)]
 U = [cmath.sqrt(w) for w in VB]
 assert max(abs(z - A) for z in U) < R
-ALT = ("Two panels. Left: a disk around the point a = (1, 0.5) with a smaller shaded oval inside it, the points "
-       "that the map sends into the ball V. Right: the image of the disk, a rounded shape around f(a) = (0.75, 1), "
-       "with a dashed disk V inside it.")
+ALT = ("Two panels. Left: a disk around the point a = (1, 0.5) with a smaller shaded oval inside it, the points that "
+       "the map sends into the ball V. Right: the image of the disk, a rounded shape around f(a) = (0.75, 1), with a "
+       "shaded disk V inside it.")
 
 
 def pts(zs):

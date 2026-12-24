@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="114.93pt" height="171.73pt" viewBox="0 0 114.93 171.73">
 <!-- figure n2-lagrange-failure from figs/N2/n2-lagrange-failure.py, function failure; fig:lag-failure -->
-<metadata id="m3-figure">{"name": "n2-lagrange-failure", "source": "figs/N2/n2-lagrange-failure.py", "function": "failure", "labels": ["fig:lag-failure"], "sha256": "26438c2db899a9eb92d23a712a9c028bbe1caf40b8246b065d2fb9766adaefbc", "alt": "Axes x and y. A curve with a sharp point at the origin: its upper branch rises to the right through (1, 1) and its lower branch falls to the right through (1, -1). Dashed vertical lines x = 0, x = 1/2 and x = 1 are level lines of f. At the origin an arrow labelled grad f points right, and the label says grad g = 0. At (1, 1) the arrow grad f points right and a second arrow grad g points up and to the left."}</metadata>
+<metadata id="m3-figure">{"name": "n2-lagrange-failure", "source": "figs/N2/n2-lagrange-failure.py", "function": "failure", "labels": ["fig:lag-failure"], "sha256": "3864f4df0a0f6eec9ed59fd31e23096b454f41ee9d57a5195d5239709c6cefe3", "alt": "Axes x and y. A curve with a sharp point at the origin: its upper branch rises to the right through (1, 1) and its lower branch falls to the right through (1, -1). The y-axis and the dashed vertical lines x = 1/2 and x = 1 are level lines of f. At the origin an arrow labelled grad f points right, and the label says grad g = 0. At (1, 1) the arrow grad f points right and a second arrow grad g points up and to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

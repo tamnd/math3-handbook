@@ -25,9 +25,9 @@ def grad_g(x, y):
 
 assert np.allclose(grad_g(0, 0), 0) and np.allclose(grad_g(1, 1), [-3, 2])
 ALT = ("Axes x and y. A curve with a sharp point at the origin: its upper branch rises to the right through (1, 1) "
-       "and its lower branch falls to the right through (1, -1). Dashed vertical lines x = 0, x = 1/2 and x = 1 "
-       "are level lines of f. At the origin an arrow labelled grad f points right, and the label says grad g = 0. "
-       "At (1, 1) the arrow grad f points right and a second arrow grad g points up and to the left.")
+       "and its lower branch falls to the right through (1, -1). The y-axis and the dashed vertical lines x = 1/2 "
+       "and x = 1 are level lines of f. At the origin an arrow labelled grad f points right, and the label says grad "
+       "g = 0. At (1, 1) the arrow grad f points right and a second arrow grad g points up and to the left.")
 
 
 @figure("n2-lagrange-failure", size=(2.9, 2.4), alt=ALT)

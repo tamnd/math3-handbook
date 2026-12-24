@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="155.16pt" viewBox="0 0 377.64 155.16">
 <!-- figure n1-termwise-derivative from figs/N1/n1-termwise-derivative.py, function termwise; fig:ps-termwise -->
-<metadata id="m3-figure">{"name": "n1-termwise-derivative", "source": "figs/N1/n1-termwise-derivative.py", "function": "termwise", "labels": ["fig:ps-termwise"], "sha256": "ece18bfd9396bb6505d886d1e0075521d7a0eeb1ff4392d4aef9bdcbe7246801", "alt": "Two panels. On the left, the black graph of 1/(1 - x) on the interval from -1 to 0.8 and two polynomial curves that follow it closely near 0 and fall below it toward 0.8. On the right, the black graph of 1/(1 - x)^2, which rises faster, and the two derivative polynomials, which fall further below it near 0.8 and swing around it near -1."}</metadata>
+<metadata id="m3-figure">{"name": "n1-termwise-derivative", "source": "figs/N1/n1-termwise-derivative.py", "function": "termwise", "labels": ["fig:ps-termwise"], "sha256": "6e135073f81b851174a32a318ab8f3a90c6f21ab5e5365721d87a088319a93fa", "alt": "Two panels. On the left, the black graph of 1/(1 - x) on the interval from -1 to 0.8 and two polynomial curves that follow it closely near 0 and fall below it toward 0.8. On the right, the black graph of 1/(1 - x)^2, which rises faster, and the two derivative polynomials, which fall further below it near 0.8 and also fall below it near -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

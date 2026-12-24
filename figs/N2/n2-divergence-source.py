@@ -41,9 +41,10 @@ for F, d in FIELDS:
             assert abs(div(F, (x, y)) - d) < 1e-6
     assert abs(flux_out(F) - d * (B - A) ** 2) < 1e-12
 ALT = ("Three square panels of arrows, each with a small square drawn near its upper right. Left: the arrows point "
-       "away from the centre, and the arrows on the small square point out of it. Middle: the arrows point to the "
-       "centre, and the arrows on the small square point into it. Right: the arrows circle the centre; on the small "
-       "square two arrows point in and two point out.")
+       "away from the centre, and on the small square two short arrows point in and two longer ones point out. "
+       "Middle: the arrows point to the centre, and on the small square two long arrows point in and two shorter "
+       "ones point out. Right: the arrows circle the centre; on the small square two arrows point in and two point "
+       "out.")
 
 
 def panel(c, F):

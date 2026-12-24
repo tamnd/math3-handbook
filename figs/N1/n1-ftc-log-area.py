@@ -26,7 +26,7 @@ lo2, hi2 = sums(Fr(2, 5), Fr(1), 200)
 assert lo1 < math.log(2.5) < hi1 and lo2 < math.log(2.5) < hi2 and hi1 - lo1 < 0.01
 
 
-@figure("n1-ftc-log-area", size=(WIDE, 2.0), aspect="auto", alt="The hyperbola y = 1 over t. The region under it from 1 to 2.5 is shaded dark, and the region from 0.4 to 1 is shaded grey; the two regions have the same area.")
+@figure("n1-ftc-log-area", size=(WIDE, 2.0), aspect="auto", alt="The hyperbola y = 1 over t. The region under it from 1 to x, with x = 2.5 in this picture, is shaded in a light colour, and the region from 0.4 to 1 is shaded grey; the two regions have the same area.")
 def log_area(c):
     c.axes(0, 4.2, 0, 2.8, xlabel="t", ylabel="y", xticks=[Y, 1, X], xticklabels=[r"$0.4$", r"$1$", r"$x$"], yticks=[1])
     ts = [1 + (X - 1) * i / 80 for i in range(81)]

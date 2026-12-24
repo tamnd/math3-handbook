@@ -28,9 +28,9 @@ def S(r, f, t):
 FS = np.linspace(F0, F1, 12)
 TS = np.linspace(T0, T1, 12)
 ALT = ("Three axes x, y, z. A small solid lies between two spheres about the origin, between two cones about the "
-       "z-axis, and between two half planes through the z-axis. Faint lines join its corners to the origin. Its "
-       "three edges at one corner are labelled delta rho along the ray, rho delta phi along a meridian, and rho sin "
-       "phi delta theta along a circle of latitude.")
+       "z-axis, and between two half planes through the z-axis. Faint lines join its corners to the origin. Three of "
+       "its edges are labelled delta rho along the ray, rho delta phi along a meridian, and rho sin phi delta theta "
+       "along a circle of latitude.")
 
 
 @figure("n2-spherical-element", size=(3.0, 2.6), view=(30, 22), alt=ALT)

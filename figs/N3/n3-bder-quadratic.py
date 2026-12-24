@@ -63,8 +63,8 @@ assert EN[3] < 1e-15
 assert all(abs(EP[k + 1] / EP[k] - 0.1145) < 0.005 for k in range(3, 12))
 FLOOR = 1e-16
 ALT = ("Axes with the step k from 0 to 14 and the error on a log scale from 1 down to 10 to the minus 16. A row of "
-       "squares falls along a straight line, about one power of ten per step. Four dots fall faster and faster, "
-       "from 0.14 to 10 to the minus 3, then 10 to the minus 8, then the rounding level.")
+       "hollow dots falls along a straight line, about one power of ten per step. Four filled dots fall faster and "
+       "faster, from 0.14 to 10 to the minus 3, then to about 10 to the minus 7, then the rounding level.")
 
 
 @figure("n3-bder-quadratic", size=(FULL * 0.62, 2.2), aspect="auto", alt=ALT)

@@ -23,9 +23,9 @@ assert abs(SLOPE - 0.88) < 0.01, SLOPE
 assert 1 < np.max(D) < 60 and np.max(D[TS < 5]) < 1e-5 and np.min(D[TS > 20]) > 0.5
 LD = np.log10(D)
 
-ALT = ("A jagged curve that rises from minus 8 at the time 0 to about 1 at the time 20, close to a dashed "
-       "straight line, on a vertical scale of powers of 10. After the time 20 the curve stays between 0 and "
-       "about 1.7 and does not rise further.")
+ALT = ("A jagged curve that rises from minus 8 at the time 0 to about 1.6 at the time 22, close to a dashed straight "
+       "line, on a vertical scale of powers of 10. After the time 22 the curve stays between about 0.6 and 1.7 and "
+       "does not rise further.")
 H_IN = 2.3
 
 

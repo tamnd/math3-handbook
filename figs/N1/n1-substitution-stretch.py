@@ -35,7 +35,7 @@ def stretch(p, q):
     xs = [2 * i / 100 for i in range(101)]
     p.region([(0, 0)] + [(x, h(x)) for x in xs] + [(2, 0)], k=0.7)
     p.function(h, 0, 2.05)
-    q.axes(0, 2.25, 0, 1.6, xlabel="u", ylabel="y", xticks=[1, 2], yticks=[1])
+    q.axes(0, 2.25, 0, 3.0, xlabel="u", ylabel="y", xticks=[1, 2], yticks=[1, 2])
     q.region([(0, 0)] + [(u, f(u)) for u in xs] + [(2, 0)], k=0.7)
     q.function(f, 0, 2.05)
     for x in XS:

@@ -26,7 +26,7 @@ assert VDU == Fr(1393, 750) and UDV == Fr(1946, 750)
 assert VDU + UDV == u1 * V(u1) - u0 * V(u0) == Fr(4452, 1000)
 
 
-@figure("n1-parts-area", size=(WIDE, 2.4), aspect="auto", alt="A rising curve in the u v plane. The region below it, down to the u axis, is shaded dark, and the region to its left, out to the v axis, is shaded light. With a small corner rectangle they fill one large rectangle.")
+@figure("n1-parts-area", size=(WIDE, 2.4), aspect="auto", alt="A rising curve in the u v plane. The region below it, down to the u axis, is shaded dark and labelled as the integral of v du, and the region to its left, out to the v axis, is shaded light and labelled as the integral of u dv. With a small corner rectangle they fill one large rectangle.")
 def parts(c):
     V0, V1 = v(U0), v(U1)
     c.axes(0, 2.4, 0, 2.8, xlabel="u", ylabel="v", xticks=[U0, U1], xticklabels=[r"$u(a)$", r"$u(b)$"], yticks=[V0, V1], yticklabels=[r"$v(a)$", r"$v(b)$"])

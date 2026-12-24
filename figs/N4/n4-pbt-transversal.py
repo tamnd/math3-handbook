@@ -29,7 +29,7 @@ QS, ORB = crossings(F, (0, 0), (1, 0), 0.3, 0.005, 5)
 assert all(a < b for a, b in zip(QS, QS[1:]))
 assert np.allclose(QS[1:5], (0.548, 0.941, 1.409, 1.759), atol=1e-3), QS
 
-ALT = ("Two panels. Left: an accent segment slanting up to the right, with short grey arrows at seven of its points "
+ALT = ("Two panels. Left: an accent segment slanting up to the right, with short black arrows at seven of its points "
        "all pointing down and to the right across it, and seven grey curves crossing it in the same direction. "
        "Right: a grey orbit spirals out clockwise from near the origin, and accent dots mark where it crosses the "
        "positive horizontal axis, further out each time.")

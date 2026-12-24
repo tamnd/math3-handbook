@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="130.09pt" viewBox="0 0 377.1 130.09">
 <!-- figure n1-dirichlet-not-integrable from figs/N1/n1-dirichlet-not-integrable.py, function dirichlet; fig:ri-dirichlet-not-integrable -->
-<metadata id="m3-figure">{"name": "n1-dirichlet-not-integrable", "source": "figs/N1/n1-dirichlet-not-integrable.py", "function": "dirichlet", "labels": ["fig:ri-dirichlet-not-integrable"], "sha256": "dd05efd51da2d479f846e6061865e0e2a65875ea2c6385a31f0a165a7bbafc65", "alt": "Left: two dotted horizontal lines at heights 0 and 1 over the unit interval. Right: the unit square split into five tall rectangles of height 1, the upper rectangles; the lower rectangles have height 0."}</metadata>
+<metadata id="m3-figure">{"name": "n1-dirichlet-not-integrable", "source": "figs/N1/n1-dirichlet-not-integrable.py", "function": "dirichlet", "labels": ["fig:ri-dirichlet-not-integrable"], "sha256": "652608a539cbe3453b34c6dcccaf6feedb100795485c7fe86f1298675617f3c9", "alt": "Left: two dotted horizontal lines over the unit interval, one at height 1 for the rational x and one at height 0 for the irrational x. Right: the unit square split into five tall rectangles of height 1, the upper rectangles; the lower rectangles have height 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

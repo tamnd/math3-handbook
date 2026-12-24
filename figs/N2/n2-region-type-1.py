@@ -26,7 +26,7 @@ A, B, X0 = 0.3, 2.2, 1.2
 assert all(g(x) < h(x) for x in np.linspace(A, B, 1001))
 XS = np.linspace(A, B, 80)
 ALT = ("A shaded region in the plane bounded on the left by the line x = a, on the right by x = b, below by the "
-       "rising curve y = g(x) and above by the wavy curve y = h(x). A vertical segment at one x crosses the region "
+       "rising curve y = g(x) and above by the arched curve y = h(x). A vertical segment at one x crosses the region "
        "from the lower curve to the upper curve.")
 
 

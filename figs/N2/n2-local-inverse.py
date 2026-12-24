@@ -66,8 +66,8 @@ def local_inverse(a, b):
     a.label(A + np.array([0, H]), "V", pos="above", color="accent")
     a.label(-A + np.array([0, -H]), "-V", pos="below")
     a.caption = r"$V$ and $-V$"
-    b.view(-0.3, 1.9, -0.1, 2.0)
-    b.axes(-0.3, 1.9, -0.1, 2.0, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), yticklabels=("",))
+    b.view(-0.3, 1.9, -0.1, 2.2)
+    b.axes(-0.3, 1.9, -0.1, 2.2, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), yticklabels=("",))
     b.label((0, 1), "1", pos="below left", size="footnotesize", gap=2.6)
     b.region([f(p) for p in square(A)], color="accent", k=0.8, edge="accent")
     for ln in lines(A):
