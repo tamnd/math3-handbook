@@ -36,7 +36,7 @@ Both sides are continuous from the left in $s$, so this holds for all $s$. By pa
 *Part 3.* The quotient does not decrease, and it is at most $n \omega_n$ by @prop:mnsr-density. So for $x \in \partial E$ the limit exists, and the proof of part 2 works for $r_j \to \infty$ too. Let $x' \in \mathbb{R}^n$ be another point and $p_j = \frac{x' - x}{r_j}$. Then $E_{x',r_j} = E_{x,r_j} - p_j$ and $p_j \to 0$. A small translation changes the integral of $1_C$ over a compact set only a little, in the sense that $\int_K |1_C(y + p_j) - 1_C(y)| \, dy \to 0$. So both sequences have the same limit $C$. The balls $B(x', r)$ and $B(x, r \pm |x' - x|)$ are nested, so the quotients have the same limit too.
 :::
 
-For the limit $r \to \infty$ we call $C$ a *blow-down* of $E$. Do different sequences $r_j \to 0$ give the same cone? For a regular point the answer is yes, as the next corollary shows. The proof above does not say it, and we make no use of it. Simon proved it when one blow-up cone has the multiplicity $1$ and no singular point except its vertex [@simon1983b].
+For the limit $r \to \infty$ we call $C$ a *blow-down* of $E$. Do different sequences $r_j \to 0$ give the same cone? For a regular point the answer is yes, as the next corollary shows. In general the proof above does not say it. Simon proved it when one blow-up cone has the multiplicity $1$ and no singular point except its vertex [@simon1983b].
 
 ::: corollary cor:mnsr-regular-cone (Regular points and half-spaces) {lean="none: Mathlib has no sets of finite perimeter"}
 Let $E$ be a minimizer in $U$ and $x \in U \cap \partial E$. The following are equivalent.
@@ -66,13 +66,13 @@ $$ \mathbf{e}(E_j; x_j, r, \nu) \le 2^{n-1} (2r)^{1-n} \int \varphi \, |\nu_{E_j
 Then $x_j$ is a regular point of $E_j$ by @thm:mnsr-epsilon, a contradiction.
 :::
 
-In words: *singular points cannot disappear in the limit.* Regular points can become singular, for example when we look at a singular cone from farther and farther away. With $E_j = E_{x,r_j}$ and $x_j = 0$ the lemma says again that a blow-up cone at a singular point is a singular cone.
+In words: *singular points cannot disappear in the limit.* With $E_j = E_{x,r_j}$ and $x_j = 0$ the lemma says that a blow-up cone at a singular point is a singular cone.
 
 ::: example ex:mnsr-density-cone (The density of a double cone)
 Let $C = \{ x \in \mathbb{R}^3 : |x_3| > |x| \cos\beta \}$ be a double cone with the half-opening $\beta$. The two sides in $B(0, r)$ have the area $2\pi r^2 \sin\beta$ together. So the quotient at $0$ is constant, and the density there is $2\sin\beta$. For $\beta \le 30°$ it is at most $1$, and part 1 of @thm:mnsr-cones shows without any competitor that $C$ is no minimizer if $\beta < 30°$. For $\beta = 30°$ the density is $1$, and $0$ is no regular point. So $C$ is no minimizer by @cor:mnsr-regular-cone. For larger $\beta$ we need the discs of @ex:mnsr-double-cone. A constant quotient at $0$ does not imply that a cone is stationary.
 :::
 
-By @cor:mnsr-regular-cone and @lem:mnsr-singular-limits there is even a gap: the density at a singular point is at least $1 + \varepsilon$, where $\varepsilon > 0$ depends only on $n$ (@exr:mnsr-density-gap).
+There is even a gap: the density at a singular point is at least $1 + \varepsilon$, where $\varepsilon > 0$ depends only on $n$ (@exr:mnsr-density-gap).
 
 ::: check chk:mnsr-cones
 1. What does @eq:mnsr-increase say for a half-space $E$ and a point $x$ on its boundary?

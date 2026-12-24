@@ -68,7 +68,7 @@ Let $E$ be a half-space and $x \in \partial E$. Then $|E \cap B(x, r)| = \frac{\
 | $4$ | $0.06250$ | $2.46740$ | $4.18879$ | $19.73921$ |
 | $8$ | $0.00024$ | $2.02936$ | $4.72477$ | $32.46970$ |
 
-The bounds of @prop:mnsr-density are right, but they are far from the values for a half-space. In Section 11.5 we find the best lower bound for the perimeter: it is $\omega_{n-1} r^{n-1}$. The upper bound becomes better by the factor $\frac12$ in @exr:mnsr-upper-bound.
+The bounds of @prop:mnsr-density are far from these values. In Section 11.5 we find the best lower bound for the perimeter: it is $\omega_{n-1} r^{n-1}$. @exr:mnsr-upper-bound makes the upper bound better by the factor $\frac12$.
 :::
 
 ::: corollary cor:mnsr-boundary (All boundaries agree)
@@ -97,7 +97,7 @@ Suppose now that $E_j \to E$ in $L^1_{\mathrm{loc}}(U)$.
 4. If $x_j \in \partial E_j$ and $x_j \to x \in U$, then $x \in \partial E$. Each point of $U \cap \partial E$ is a limit of points $x_j \in \partial E_j$. For a compact set $K \subset U$ and $\varepsilon > 0$ we have for all large $j$: each point of $K \cap \partial E_j$ has a distance less than $\varepsilon$ from $\partial E$, and each point of $K \cap \partial E$ has a distance less than $\varepsilon$ from $\partial E_j$.
 :::
 
-The cases $U_j = U$ and $U = \mathbb{R}^n$ are the most important ones. Take for example $U_j = B(0, R_j)$ with $R_j \to \infty$.
+The most important cases are $U_j = U$, and $U = \mathbb{R}^n$ with $U_j = B(0, R_j)$ and $R_j \to \infty$.
 
 ::: proof
 *Part 1.* A compact set $K \subset U$ has a finite cover by balls $B(x, r)$ with $\overline{B}(x, r) \subset U$. By part 1 of @prop:mnsr-density the numbers $P(E_j; B(x, r))$ are bounded for large $j$. So part 2 of @thm:fper-compactness, with a diagonal sequence for growing compact sets, gives a limit $E$ of locally finite perimeter.
@@ -117,7 +117,7 @@ Hence the integrals converge for smooth $\eta \ge 0$. The masses are bounded on 
 *Part 4.* Let $x_j \in \partial E_j$ and $x_j \to x \in U$. Take $r > 0$ with $\overline{B}(x, 2r) \subset U$. For large $j$ the ball $B(x_j, r)$ lies in $B(x, 2r)$. So $|E_j \cap B(x, 2r)| \ge c_n r^n$ and $|B(x, 2r) \setminus E_j| \ge c_n r^n$ by @prop:mnsr-density. In the limit $E$ has the same bounds. This holds for all small $r$, and so $x \in \partial E$. Now let $x \in U \cap \partial E$, and suppose that a ball $B(x, r) \Subset U$ contains no point of $\partial E_j$ for infinitely many $j$. Then $P(E_j; B(x, r)) = 0$ for these $j$, and $P(E; B(x, r)) = 0$ by @prop:fper-semicontinuous. But $x$ is in the support of $|D1_E|$. The uniform statements follow, because $K \cap \partial E$ and $K$ are compact: a sequence of points that violates one of them has a limit point in $K$, and this contradicts what we proved.
 :::
 
-A limit of sets of finite perimeter can lose perimeter, as the zigzags of @ex:vrfd-zigzag do. *Minimizers in the limit lose nothing*. This is the content of part 3, and nearly every proof of this chapter uses it. The minimality enters through the coarea formula: some level of the glued function is at least as good as the average.
+A limit of sets of finite perimeter can lose perimeter, as the zigzags of @ex:vrfd-zigzag do. *Minimizers in the limit lose nothing*. Nearly every proof of this chapter uses part 3.
 
 ::: check chk:mnsr-minimizers
 1. Is a disc in the plane a minimizer in $\mathbb{R}^2$? Is it one in a small disc around one of its boundary points?

@@ -9,4 +9,4 @@ year: 1960
 pages: 1-92
 doi: 10.1007/bf02547186
 open: true
-note: Finds sets of least area with a given boundary in the sense of homology, and shows that they are smooth almost everywhere.
+note: Finds sets of least area with a given boundary in the sense of homology, and shows that near almost every point they are topological discs.

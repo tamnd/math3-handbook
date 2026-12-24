@@ -8,7 +8,7 @@ and its outer normal at $(z, u(z))$ is
 $$ \nu = \frac{(-\nabla u, 1)}{\sqrt{1 + |\nabla u|^2}} \qquad \text{for almost every } z \in D . $$ {#eq:mnsr-graph-normal}
 A function $u \in C^2(D)$ with least area for its boundary values solves the minimal surface equation of @def:eql-minimal-surface,
 $$ \operatorname{div} \frac{\nabla u}{\sqrt{1 + |\nabla u|^2}} = 0 . $$ {#eq:mnsr-equation}
-We show two theorems. The first one goes from a minimizer to the equation, and the second one goes back.
+We go from a minimizer to the equation, and back.
 
 ## A Lipschitz boundary is smooth
 
@@ -27,7 +27,7 @@ $$ \int_D \frac{\nabla u \cdot \nabla\varphi}{\sqrt{1 + |\nabla u|^2}} \, dz = 0
 *Smoothness.* The function $G(p) = \sqrt{1 + |p|^2}$ is convex, but the eigenvalues of $D^2G(p)$ tend to $0$ for $|p| \to \infty$. So @thm:edg-smooth does not apply to $G$. Let $M$ be a bound for $|\nabla u|$. In @ex:edg-area there is a function $\tilde G \in C^\infty(\mathbb{R}^{n-1})$ with $\tilde G(p) = G(p)$ for $|p| \le M$, and the eigenvalues of $D^2\tilde G$ lie between two positive constants. Then $\nabla\tilde G(\nabla u) = \nabla G(\nabla u)$ almost everywhere, and $u \in H^1(D)$ is a weak solution of $\operatorname{div} \nabla\tilde G(\nabla u) = 0$. By @thm:edg-smooth $u \in C^\infty(D)$. Now we integrate by parts in @eq:mnsr-weak-equation and get @eq:mnsr-equation at each point.
 :::
 
-The proof contains the theorem of De Giorgi, Nash and Moser (@thm:edg-holder) for the derivatives of $u$ and the estimates of Schauder (@thm:esc-higher). A minimizer needs the Lipschitz condition only near the point in question. For $n = 2$ the theorem says that $u$ is affine, because $u'' = 0$ is the equation. So a boundary in the plane consists of straight pieces wherever it is a graph.
+The proof of @thm:edg-smooth contains the theorem of De Giorgi, Nash and Moser (@thm:edg-holder) and the estimates of Schauder (@thm:esc-higher). For $n = 2$ the theorem says that $u$ is affine, because $u'' = 0$ is the equation. So a boundary in the plane consists of straight pieces wherever it is a graph.
 
 ## A solution gives a minimizer
 
@@ -61,7 +61,7 @@ So the region under the graph is a minimizer in $Q \times \mathbb{R}$. The formu
 (a) The surface of Scherk over a part of the square $Q$, cut off at the heights $\pm 2.2$. (b) The squares in which $\cos x \cos y > 0$, and the level lines of $u$ in the middle square. On its two diagonals $u = 0$.
 :::
 
-What happens for a solution on all of $\mathbb{R}^{n-1}$? By @thm:mnsr-graph-minimizes the region under it is a minimizer in $\mathbb{R}^n$. For $n = 3$ we show in Section 11.7 that it is a half-space, so $u$ is affine. Chapter 12 answers the question in all dimensions.
+Is a solution on all of $\mathbb{R}^{n-1}$ affine? For $n = 3$ we show this in Section 11.7. Chapter 12 answers the question in all dimensions.
 
 ::: check chk:mnsr-graphs
 1. Why does the proof of @thm:mnsr-graph-minimizes fail for the region under a graph if we ask for competitors in $\mathbb{R}^n$ and not in $G \times \mathbb{R}$?

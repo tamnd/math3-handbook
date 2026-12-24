@@ -59,7 +59,7 @@ $$ Z = \{ x + z + t\nu : z \in \nu^\perp, \, |z| < \tfrac r8 , \, |t| < \tfrac r
 the set $E$ is the part $\{ t < f(z) \}$ below the graph of a function $f$ of class $C^\infty$, up to a null set.
 :::
 
-This is an **epsilon-regularity theorem**: a scale-invariant number is small in *one* ball, and then the object is smooth in a smaller ball. Theorems of this form exist for many equations and variational problems.
+This is an **epsilon-regularity theorem**: a scale-invariant number is small in *one* ball, and then the object is smooth in a smaller ball.
 
 ::: proof
 Take $\alpha = \frac12$ and $m = n - 1$ in @thm:vrfd-allard, and let $\delta$ be its constant. Let $\varepsilon(n)$ be smaller than the number of @lem:mnsr-mass for this $\delta$, smaller than $2^{-n} \delta$ and smaller than $8^{1-n} \omega_{n-1}$. We check the hypotheses of @thm:vrfd-allard for $V_E$ in the ball $B(x, \frac r2)$. The varifold is integral and stationary by @lem:mnsr-varifold, so $\Lambda = 0$, and $x$ is in the support of its weight. The bound for the mass is @lem:mnsr-mass. By @eq:mnsr-tilt the tilt excess with respect to $T = \nu^\perp$ is at most
@@ -77,7 +77,7 @@ Let $E$ be a minimizer in $U$. Then $\operatorname{reg}(E) = \partial^*E$. The s
 Let $x \in \partial^*E$ and $\nu = \nu_E(x)$. By @eq:fper-excess the mean of $|\nu_E - \nu|^2$ over $\overline{B}(x, r)$ tends to $0$, and $r^{1-n} P(E; B(x, r))$ is bounded by @prop:mnsr-density. So $\mathbf{e}(E; x, r, \nu) \to 0$, and $x$ is regular by @thm:mnsr-epsilon. Conversely let $x$ be regular. Near $x$ the normal is a continuous function on a smooth hypersurface by @prop:fper-lipschitz, so the limit @eq:fper-normal-limit exists and has the length $1$. The last claim is @cor:mnsr-boundary.
 :::
 
-So the soft information that $E$ has a normal at $x$ in the sense of measure makes the boundary smooth near $x$. @fig:mnsr-blowup shows how the excess falls at a regular point.
+So a normal at $x$ in the sense of measure makes the boundary smooth near $x$. @fig:mnsr-blowup shows how the excess falls.
 
 ::: figure fig:mnsr-blowup {fig=n20-mnsr-blowup width=0.95}
 The boundary of a set at a regular point, magnified by the factors $1$, $4$ and $16$. The curve is a section of the surface of Scherk. The oriented excess of the section in the disc of radius $1$ falls by about the factor $16$ from one picture to the next.
