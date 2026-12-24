@@ -7668,6 +7668,8 @@ symbols:
         scope: F7/06-girard-normalization
       - meaning: the set that the set model gives to a type at an environment
         scope: F7/13-strength
+      - meaning: the average of a flag, or of a combination of flags, of a type sigma, as [\![F]\!]_\sigma
+        scope: D7/10-flag-algebras
   # F7 Type Theory, Chapter 6
   - latex: '\mathrm{SN}'
     meaning: the set of the strongly normalizing terms

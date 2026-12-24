@@ -1,0 +1,5 @@
+title: "Flag algebras"
+budget: 36
+concepts: [graph-flag, flag-density, flag-algebra, positive-homomorphism, goodman-theorem, semidefinite-method]
+figures: [d7-flga-opening, d7-flga-flags, d7-flga-chain, d7-flga-product, d7-flga-averaging, d7-flga-certificate, d7-flga-pentagon, d7-flga-triangle-density, d7-flga-tetrahedron]
+sources: [razborov2007, lovasz2012, hatami2013, grzesik2012, goodman1959, bollobas1976, razborov2008, razborov2010, nikiforov2011, reiher2016, babertalbot2011, falgasravry2013, kamcev2024, baber2012, chunglu1999, decaen1983, franklfuredi1984, keevash2011, lidickypfender2018, jeong2026, lidickyvolec2026, turan1941, mathlib2026]
