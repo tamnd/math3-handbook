@@ -8,7 +8,7 @@ title: Summary
 - Primitive roots exist modulo $n$ exactly when $n$ is 2, 4, $p^k$ or $2p^k$ with $p$ an odd prime (@thm:ord-which-n). A root modulo $p$ lifts to $p^2$ in all but rare cases, and then to every $p^k$ (@prop:ord-lift-prime-power). Modulo $2^k$ with $k \geq 3$, every unit is $\pm 5^j$ (@prop:ord-two-power).
 - The index $\operatorname{ind}_g(a)$ turns products into sums modulo $p - 1$ (@prop:ord-index-rules). With it, $x^k \equiv a$ is solvable exactly when $a^{(p-1)/d} \equiv 1$ with $d = \gcd(k, p - 1)$, and then it has $d$ solutions (@thm:ord-power-residue). Baby steps and giant steps find an index in about $\sqrt p$ steps (@alg:ord-bsgs), and the Diffie-Hellman exchange rests on the cost of indices.
 - The Carmichael function $\lambda_C(n)$ is the largest order of a unit, the least common multiple of the values on the prime powers of $n$ (@prop:ord-carmichael-formula). It divides $\varphi(n)$, and $a^{\lambda_C(n)} \equiv 1$ for every unit.
-- For $\gcd(n, 10) = 1$, the decimal period of $1/n$ is $\operatorname{ord}_n(10)$ (@prop:ord-decimal-period). Artin's conjecture says that every $a$ other than $-1$ and the squares is a primitive root modulo infinitely many primes; it is still open.
+- For $\gcd(n, 10) = 1$, the decimal period of $1/n$ is $\operatorname{ord}_n(10)$ (@prop:ord-decimal-period). Artin's conjecture says that every $a$ other than $-1$ and the squares is a primitive root modulo infinitely many primes; no refereed proof is known as of December 2026.
 
 ## Symbols
 

@@ -2,7 +2,7 @@
 title: What is proved
 ---
 
-The conjecture is open, but parts of it are theorems. They need the modularity theorem, or for curves with complex multiplication the older theory of Hecke characters. This section lists them without proofs.
+The conjecture is not proved in general, but parts of it are theorems. They need the modularity theorem, or for curves with complex multiplication the older theory of Hecke characters. This section lists them without proofs. A preprint of OpenAI, dated October 7, 2026, claims the strong form for each curve whose $q$-power Selmer group has corank $0$ or $1$ for some prime $q$ [@openai2026o]. If Ш$(E)$ is finite, this corank is the rank of $E(\mathbb{Q})$. The preprint claims nothing for a corank of 2 or more. It is not refereed at the time of writing, and this chapter does not use it.
 
 ## Analytic rank 0 and 1
 

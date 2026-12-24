@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-elementary-number-theory/02-primitive-roots/notes.md
-source_hash: "1fd1e206"
+source_hash: "4e46f54a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Robert Carmichael đưa ra hàm $\lambda_C$ năm 1910 [@carmichael1910]. Trong c
 
 Whitfield Diffie và Martin Hellman công bố phép trao đổi của họ năm 1976 [@diffie1976]. Bài báo của họ cũng đề xuất ý tưởng khóa công khai, mà RSA biến thành hiện thực một năm sau đó. Phương pháp bước nhỏ bước lớn, @alg:ord-bsgs, được Daniel Shanks mô tả vào khoảng năm 1971. Nó cho thấy vì sao số nguyên tố $p$ phải lớn: với phương pháp này, một chỉ số modulo $p$ tốn khoảng $\sqrt p$ bước.
 
-Emil Artin phát biểu giả thuyết của mình trong một cuộc trò chuyện với Helmut Hasse năm 1927, cùng với một dự đoán cho tỉ lệ các số nguyên tố. Các tính toán sau này cho thấy dự đoán cần được hiệu chỉnh với một số giá trị của $a$, và dạng đã hiệu chỉnh vẫn còn mở. Christopher Hooley chứng minh nó năm 1967 với giả thuyết Riemann tổng quát [@hooley1967]. Không dùng giả thiết đó, Roger Heath-Brown chứng minh năm 1986 rằng có nhiều nhất hai số nguyên tố làm nó sai [@heathbrown1986], dựa trên công trình của Rajiv Gupta và Ram Murty. Nhưng chưa biết một số nguyên $a$ cụ thể nào là căn nguyên thủy modulo vô hạn số nguyên tố.
+Emil Artin phát biểu giả thuyết của mình trong một cuộc trò chuyện với Helmut Hasse năm 1927, cùng với một dự đoán cho tỉ lệ các số nguyên tố. Các tính toán sau này cho thấy dự đoán cần được hiệu chỉnh với một số giá trị của $a$, và dạng đã hiệu chỉnh vẫn là một giả thuyết. Christopher Hooley chứng minh nó năm 1967 với giả thuyết Riemann tổng quát [@hooley1967]. Không dùng giả thiết đó, Roger Heath-Brown chứng minh năm 1986 rằng có nhiều nhất hai số nguyên tố làm nó sai [@heathbrown1986], dựa trên công trình của Rajiv Gupta và Ram Murty. Nhưng tính đến tháng 12 năm 2026, chưa có chứng minh nào đã được bình duyệt cho thấy một số nguyên $a$ cụ thể là căn nguyên thủy modulo vô hạn số nguyên tố (@sec:ord-decimals).
 
 ## Đi tiếp từ đây
 
