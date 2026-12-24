@@ -47,13 +47,14 @@ $$ \lVert R_x - R_y \rVert_{\psi_2} \le 49 K^2 \lvert x - \hat y \rvert + 5 \sqr
 ::: theorem thm:gnc-deviation (Matrix deviation inequality) {lean="none: it rests on thm:gnc-majorizing"}
 Let $A$ be a matrix as in @lem:gnc-increments, let $T \subseteq \mathbb{R}^n$ be bounded and nonempty, and let $g$ be a standard Gaussian vector in $\mathbb{R}^n$. Then
 $$ \mathbb{E} \sup_{x \in T} \big\lvert \lvert Ax \rvert - \sqrt m \, \lvert x \rvert \big\rvert \le C K^2 \, \mathbb{E} \sup_{x \in T} \lvert \langle g, x \rangle \rvert . $$ {#eq:gnc-deviation}
-Let $W$ be the mean on the right side. For each $u \ge 0$, with an exception of probability at most $2e^{-u^2}$,
+This is the **matrix deviation inequality**. Let $W$ be the mean on the right side. For each $u \ge 0$, with an exception of probability at most $2e^{-u^2}$,
 $$ \sup_{x \in T} \big\lvert \lvert Ax \rvert - \sqrt m \, \lvert x \rvert \big\rvert \le C K^2 \big( W + u \, r(T) \big) . $$ {#eq:gnc-deviation-tail}
 Moreover $\mathbb{E} \sup_{x \in T} \lvert R_x \rvert^2 \le C K^4 W^2$.
 :::
 
 ::: proof
 Let $T_* = T \cup \{0\}$, with the distance $d(x, y) = \lvert x - y \rvert$. The paths of $R$ are continuous, so the process is separable. By @lem:gnc-increments it has sub-Gaussian increments with the constant $50 K^2$. As $R_0 = 0$, $\sup_{x \in T} \lvert R_x \rvert \le \sup_{x, y \in T_*} \lvert R_x - R_y \rvert$.
+
 The numbers $\langle g, x \rangle$ form a Gaussian process with the canonical metric $\lvert x - y \rvert$. By @thm:gnc-majorizing
 $$ c \, \gamma_2(T_*, d) \le \mathbb{E} \sup_{x \in T_*} \langle g, x \rangle \le \mathbb{E} \sup_{x \in T} \lvert \langle g, x \rangle \rvert = W . $$
 So @eq:gnc-upper-pairs gives the first claim with $C = 350/c$. The diameter of $T_*$ is at most $2 r(T)$. Therefore @cor:gnc-tail gives the other two claims.

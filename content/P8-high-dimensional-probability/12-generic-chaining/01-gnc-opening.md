@@ -24,10 +24,6 @@ For $k = 1$ only the term $m = 0$ is left, and it is at most $\sqrt2$. So the bo
 
 @fig:gnc-opening shows both sums. For $k \approx 2^{2^M}$ the levels near $M$ have most of the cost. So each level has its own expensive points.
 
-::: figure fig:gnc-opening {fig=p8-gnc-opening width=1.0 panels=2}
-The points $t_k$ of Section 12.1 for a large $n$, against $\log_2 \log_2 k$. (a) The length $a_k$. The vertical dashed lines are at $k = 2^{2^m}$, and the number $m$ stands at the points that are reached at the level $m$. (b) The sum @eq:gnc-one-point for the point $t_k$ (solid), the number $5.8$ (dashed) and the partial sums of @eq:gnc-sup-inside (dots).
-:::
-
 The point near $0$ is necessary. If $T_m$ holds only the first $2^{2^m}$ points, then each of them has at least a length of about $2^{-m/2}$. So each level before $t_k$ costs at least a constant, and the sum for $t_k$ grows like $\log \log k$.
 
 ## The order of the two steps

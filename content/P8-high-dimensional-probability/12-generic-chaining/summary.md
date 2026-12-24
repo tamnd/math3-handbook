@@ -24,4 +24,3 @@ title: Summary
 | $R_x$ | the deviation $\lvert Ax \rvert - \sqrt m \lvert x \rvert$ | @sec:gnc-deviation |
 | $r(\Sigma)$ | the effective rank, $\operatorname{tr} \Sigma / \lVert \Sigma \rVert$ | @sec:gnc-deviation |
 | $b(T)$ | the mean supremum of the Bernoulli process on $T$ | @sec:gnc-measures |
-| $X_p$ | a random subset of $X$ | @sec:gnc-measures |

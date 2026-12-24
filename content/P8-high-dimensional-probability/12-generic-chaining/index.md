@@ -2,7 +2,11 @@
 title: Generic chaining and the majorizing measure theorem
 ---
 
-Take the points $t_k = e_k/\sqrt{1 + \log k}$, $k \ge 1$, on the coordinate axes of $\ell^2$. The Gaussian process $X_k = \langle g, t_k \rangle$ has a finite supremum: its mean is at most $2.1$. Dudley's inequality gives the bound $\infty$. What is lost, and can we repair it?
+Take the points $t_k = e_k/\sqrt{1 + \log k}$, $k \ge 1$, on the coordinate axes of $\ell^2$. The Gaussian process $X_k = \langle g, t_k \rangle$ has a finite supremum: its mean is at most $2.1$. Dudley's inequality gives the bound $\infty$. What is lost, and can we repair it? @fig:gnc-opening shows the answer of Section 12.1. The cost of each single point is bounded, but the levels have their largest costs at different points, and Dudley's bound adds these largest costs.
+
+::: figure fig:gnc-opening {fig=p8-gnc-opening width=1.0 panels=2}
+The first $n$ points $t_k$ for a large $n$, against $\log_2 \log_2 k$. (a) The length $a_k$ of $t_k$. The vertical dashed lines are at $k = 2^{2^m}$, and the number $m$ stands at the points that are reached at the level $m$. (b) The sum @eq:gnc-one-point for the point $t_k$ (solid), the number $5.8$ (dashed) and the partial sums of @eq:gnc-sup-inside (dots).
+:::
 
 This chapter gives each point its own chain. The number that comes out is $\gamma_2(T, d)$, and it depends only on the distances of the set $T$. The main theorem says that it is the mean of the supremum of a Gaussian process, up to universal constants.
 

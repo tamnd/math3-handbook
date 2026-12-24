@@ -26,8 +26,7 @@ By @eq:gcp-separated and the lines after it there is a universal constant $c_2 >
 
 *Finite sets.* Let all $H_l$ be finite, and let $Y_l = \max_{s \in H_l} (X_s - X_{t_l})$. Then $\mathbb{E} Y_l = F(H_l)$. For $s \in H_l$ we have $X_s = X_{t_l} + (X_s - X_{t_l})$, so
 $$ \max_{l} \max_{s \in H_l} X_s = \max_l (X_{t_l} + Y_l) \ge \max_l X_{t_l} + \min_l \mathbb{E} Y_l - \max_l \lvert Y_l - \mathbb{E} Y_l \rvert . $$ {#eq:gnc-growth-split}
-The variables $X_s - X_{t_l}$, $s \in H_l$, are linear functions of one standard Gaussian vector, and their standard deviations are less than $a/r$. So $Y_l$ is a Lipschitz function of this vector with the constant $a/r$. By @eq:cms-gauss-mgf, applied to $Y_l$ and to $-Y_l$,
-$\mathbb{E} e^{\lambda (Y_l - \mathbb{E} Y_l)} \le e^{\sigma^2 \lambda^2 / 2}$ for all $\lambda \in \mathbb{R}$, with $\sigma = \frac{\pi a}{2r}$. @prop:sgv-maximum for the $2N$ variables $\pm(Y_l - \mathbb{E} Y_l)$ gives
+The variables $X_s - X_{t_l}$, $s \in H_l$, are linear functions of one standard Gaussian vector, and their standard deviations are less than $a/r$. So $Y_l$ is a Lipschitz function of this vector with the constant $a/r$. By @eq:cms-gauss-mgf, applied to $Y_l$ and to $-Y_l$, $\mathbb{E} e^{\lambda (Y_l - \mathbb{E} Y_l)} \le e^{\sigma^2 \lambda^2 / 2}$ for all $\lambda \in \mathbb{R}$, with $\sigma = \frac{\pi a}{2r}$. @prop:sgv-maximum for the $2N$ variables $\pm(Y_l - \mathbb{E} Y_l)$ gives
 $$ \mathbb{E} \max_l \lvert Y_l - \mathbb{E} Y_l \rvert \le \sigma \sqrt{2 \log(2N)} \le 2 \sigma \sqrt{\log N} = \frac{\pi a}{r} \sqrt{\log N} , $$
 because $2N \le N^2$. Take the mean of @eq:gnc-growth-split:
 $$ F\Big( \bigcup_l H_l \Big) \ge \Big( c_2 - \frac{\pi}{r} \Big) a \sqrt{\log N} + \min_l F(H_l) = \frac{c_2}{2} \, a \sqrt{\log N} + \min_l F(H_l) . $$

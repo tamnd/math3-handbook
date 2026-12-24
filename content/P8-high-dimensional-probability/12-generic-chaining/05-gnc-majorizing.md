@@ -34,6 +34,6 @@ Let $T \subseteq \mathbb{R}^n$ be bounded with the convex hull $\operatorname{co
 In $\mathbb{R}^n$ the bounds of Dudley and Sudakov together leave a factor of the order $\log n$ open (@prop:chn-two-sided). The functional $\gamma_2$ closes this gap.
 
 ::: check chk:gnc-majorizing
-1. Let $\mathbb{E} \sup_t X_t < \infty$. Which conclusion about the covering numbers $N(T, d, \varepsilon)$ follows from @thm:gnc-majorizing alone?
+1. Let $\mathbb{E} \sup_t X_t < \infty$. What does @thm:gnc-majorizing tell about the covering numbers $N(T, d, \varepsilon)$?
 2. Let $(X_t)$ and $(Y_t)$ be centred Gaussian processes on $T$ with the metrics $d_X \le 2 d_Y$. Compare the suprema with @thm:gnc-majorizing and with @thm:gcp-sudakov-fernique.
 :::

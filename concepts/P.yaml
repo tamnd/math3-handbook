@@ -4403,8 +4403,8 @@
   prerequisites: [generic-chaining]
 - id: gamma-2-functional
   term:
-    en: γ₂ functional
-    vi: phiếm hàm γ₂
+    en: $\gamma_2$ functional
+    vi: phiếm hàm $\gamma_2$
   forms:
     en: []
     vi: []
