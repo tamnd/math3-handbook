@@ -9,7 +9,7 @@ $$ \operatorname{div}_S X(x) = \operatorname{tr}(P_S \, DX(x)) = \sum_{i=1}^m \t
 where $\tau_1, \dots, \tau_m$ is an orthonormal basis of $S$. For $m = n$ this is the ordinary divergence.
 
 ::: figure fig:vrfd-variation {fig=n20-vrfd-variation width=0.95}
-(a) An arc and its image under $\varphi_t = \mathrm{id} + tX$, with the field $X$ drawn as arrows. (b) The vector $\vec H$ of a circle points to the center. A field that points outward makes the circle longer. (c) For a segment the first variation sees only the two ends, with the outer unit vectors.
+(a) An arc and its image under $\varphi_t = \mathrm{id} + tX$, with the field $tX$ drawn as arrows. (b) The vector $\vec H$ of a circle points to the center. A field that points outward makes the circle longer. (c) For a segment the first variation sees only the two ends, with the outer unit vectors.
 :::
 
 ::: theorem thm:vrfd-first-variation (The derivative of the mass) {lean="none: Mathlib has no varifolds"}
@@ -35,7 +35,7 @@ $$ \delta V(X) = \int \operatorname{div}_S X(x) \, dV(x, S) \qquad \text{for } X
 For open $W \subset U$ let $|\delta V|(W) = \sup \{ \delta V(X) : X \in C_c^1(W; \mathbb{R}^n), \, |X| \le 1 \}$. The first variation is *locally bounded* if $|\delta V|(W) < \infty$ for every open $W \Subset U$. If $\delta V = 0$, then $V$ is a **stationary varifold**.
 :::
 
-If $\delta V$ is locally bounded, then @thm:hcov-vector-riesz represents it by a vector measure. Of most use is the case in which this measure has a density with respect to the weight.
+If $\delta V$ is locally bounded, then it extends by density to $C_c(U; \mathbb{R}^n)$, and @thm:hcov-vector-riesz represents it by a vector measure. Of most use is the case in which this measure has a density with respect to the weight.
 
 ::: definition def:vrfd-mean-curvature (Generalized mean curvature) {lean="none: Mathlib has no varifolds"}
 Let $\vec H \colon U \to \mathbb{R}^n$ be locally integrable for $\lVert V \rVert$. If

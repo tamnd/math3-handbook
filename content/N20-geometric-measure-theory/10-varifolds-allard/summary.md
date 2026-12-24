@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbf{G}(n, m)$, $P_S$ | the $m$-dimensional subspaces of $\mathbb{R}^n$, and the orthogonal projection onto $S$ | @sec:vrfd-varifolds |
+| $\mathbf{G}(n, m)$, $P_S$ | the space of the $m$-dimensional linear subspaces of $\mathbb{R}^n$, and the orthogonal projection onto $S$ | @sec:vrfd-varifolds |
 | $\lVert V \rVert$ | the weight of a varifold $V$ | @sec:vrfd-varifolds |
 | $\mathbf{v}(M, \theta)$ | the varifold of a set $M$ with the multiplicity $\theta$ | @sec:vrfd-varifolds |
 | $\operatorname{div}_S X$ | the divergence of the field $X$ along the plane $S$ | @sec:vrfd-first-variation |

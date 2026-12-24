@@ -22,6 +22,8 @@ by @eq:vrfd-energy.
 *On the rest.* On $Z \setminus G$ the integrand @eq:vrfd-vertical-field is at most $C |\nabla \zeta|$, and on $D \setminus P_T(G)$ we have $|\nabla (f \cdot e)| \le 1$. Both sets have the measure at most $C E$. So $\int_D \nabla(f \cdot e) \cdot \nabla \zeta \, dz$ and $\delta V(X)$ differ by at most $C E \sup |\nabla \zeta|$. Finally $|\delta V(X)| \le \Lambda \int |X| \, d\lVert V \rVert \le C \Lambda \sup |\zeta| \le C \Lambda \sup |\nabla \zeta|$.
 :::
 
+The next proofs use facts on harmonic functions from N9. For $m = 1$ harmonic functions are affine, and these facts are clear.
+
 ::: lemma lem:vrfd-harmonic-approximation (Harmonic approximation) {lean="none: a compactness argument in a Sobolev space of a disc, which Mathlib does not have in 2026"}
 Let $D$ be an open disc in $\mathbb{R}^m$ and $k \ge 1$. For each $\tau > 0$ there is a $\kappa > 0$ with the following property. Let $u \colon D \to \mathbb{R}^k$ be Lipschitz with $\int_D |Du|^2 \le 1$ and
 $$ \Big| \int_D \nabla u_i \cdot \nabla \zeta \, dz \Big| \le \kappa \sup |\nabla \zeta| \qquad \text{for all } \zeta \in C_c^1(D) , \ i \le k . $$ {#eq:vrfd-almost-weak}
@@ -29,7 +31,7 @@ Then there is a harmonic function $h \colon D \to \mathbb{R}^k$ with $\int_D |Dh
 :::
 
 ::: proof
-Suppose that there is no $\kappa$ for some $\tau$. Then there are functions $u_j$ with @eq:vrfd-almost-weak for $\kappa = \frac1j$ that have no such $h$. Subtract a constant from $u_j$, so that its mean over $D$ is $0$. By @cor:esm-sobolev-poincare the functions are bounded in $W^{1,2}(D)$, and by @thm:esm-rellich-kondrachov a subsequence converges in $L^2(D)$ to a function $h$. For $\varphi \in C_c^\infty(D)$
+Suppose that there is no $\kappa$ for some $\tau$. Then there are functions $u_j$ with @eq:vrfd-almost-weak for $\kappa = \frac1j$ that have no such $h$. Subtract a constant from $u_j$, so that its mean over $D$ is $0$; it is no loss, since we can add it to $h$ again. By @cor:esm-sobolev-poincare the functions are bounded in $W^{1,2}(D)$, and by @thm:esm-rellich-kondrachov a subsequence converges in $L^2(D)$ to a function $h$. For $\varphi \in C_c^\infty(D)$
 $$ \int_D h_i \, \Delta \varphi \, dz = \lim_j \int_D u_{j,i} \, \Delta \varphi \, dz = - \lim_j \int_D \nabla u_{j,i} \cdot \nabla \varphi \, dz = 0 . $$
 By @thm:plp-weyl we can change $h$ on a null set so that it is harmonic. For a matrix function $g \in C_c^\infty(D)$ we have $\int_D Dh : g = \lim_j \int_D Du_j : g \le (\int_D |g|^2)^{1/2}$, by partial integration on both sides of the limit. So $\int_D |Dh|^2 \le 1$. For large $j$ the function $h$ satisfies $\int_D |u_j - h|^2 \le \tau$, a contradiction.
 :::
@@ -117,7 +119,7 @@ The estimate at each point of $M$ near $x$, and not only at $x$, is what makes t
 
 If $V$ is stationary, then $f$ is a weak solution of the minimal surface system with a Hölder continuous gradient. The theory of linear elliptic equations then shows that $f$ is of class $C^\infty$. We do not need this.
 
-::: pitfall pit:vrfd-hypotheses (Each hypothesis is needed)
+::: pitfall pit:vrfd-hypotheses (Mass, multiplicity and curvature are needed)
 *Mass.* Two planes with a small distance have the excess $0$ and are no graph over one plane. Two planes through $0$ with a small angle have a small excess, and $0$ is a singular point. In both cases the mass is about $2 \omega_m r^m$.
 
 *Whole multiplicity.* Let $V$ be the two planes with the multiplicity $\frac12$. The mass is about $\omega_m r^m$ now, $V$ is stationary, and the conclusion fails. The proof uses the density at least $1$ on the support, in @eq:vrfd-lower-mass.
@@ -131,7 +133,7 @@ The condition on the excess can be left out. If the mass is at most $(1 + \delta
 Let $0 < \alpha < 1$. There is a $\delta > 0$ that depends only on $n, m, \alpha$ such that the following holds. Let $V$ be an integral varifold in $B(x, r)$ with mean curvature bounded by $\Lambda$, with $x$ in its support, $\Lambda r \le \delta$ and $\lVert V \rVert(B(x, r)) \le (1 + \delta) \, \omega_m r^m$. Then the support of $\lVert V \rVert$ in $B(x, \frac r2)$ is a part of the graph of a function of class $C^{1,\alpha}$ over an $m$-dimensional plane.
 :::
 
-Proofs are in [@allard1972] and, with other methods, in [@dephilippisgasparettoschulze2024]. The lecture notes [@delellis2018] are an introduction to the theorem for stationary varifolds. One way from this form to ours uses @thm:vrfd-integral-compactness. A sequence of counterexamples has a stationary integral limit whose quotient is constant $1$, and one shows that this limit is a plane.
+Proofs are in [@allard1972] and, with other methods, in [@dephilippisgasparettoschulze2024]. The lecture notes [@delellis2018] prove a form with bounded mean curvature and small excess. One way from this form to ours uses @thm:vrfd-integral-compactness. A sequence of counterexamples has a stationary integral limit whose quotient is constant $1$, and one shows that this limit is a plane.
 
 ::: check chk:vrfd-allard
 1. In the proof of @thm:vrfd-decay, why does the plane have to change from $T$ to $T'$?

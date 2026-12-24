@@ -27,7 +27,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N6: the convergence theorems (@thm:mct-fatou, @thm:mct-dominated) and the covering lemma of Vitali (@thm:ldiff-vitali-lemma). From N11: the theorem of Rellich and Kondrachov (@thm:esm-rellich-kondrachov), the inequality of Poincaré (@cor:esm-sobolev-poincare), and harmonic functions: mean values (@thm:plp-mean-value), bounds for their derivatives (@prop:plp-gradient) and the lemma of Weyl (@thm:plp-weyl).
+From N6: the convergence theorems (@thm:mct-fatou, @thm:mct-dominated) and the covering lemma of Vitali (@thm:ldiff-vitali-lemma). From N11: the theorem of Rellich and Kondrachov (@thm:esm-rellich-kondrachov) and the inequality of Poincaré (@cor:esm-sobolev-poincare). From N9: harmonic functions, with their mean values (@thm:plp-mean-value), bounds for their derivatives (@prop:plp-gradient) and the lemma of Weyl (@thm:plp-weyl).
 
 From Chapter 1: Radon measures, weak-star limits and compactness (@prop:hcov-weak-limits, @thm:hcov-weak-compactness), the representation theorem of Riesz for vector measures (@thm:hcov-vector-riesz), Lebesgue points (@cor:hcov-lebesgue-points), and densities (@def:hcov-density, @thm:hcov-density-comparison). From Chapter 2: the extension of Lipschitz maps (@thm:lipf-kirszbraun) and their derivatives (@thm:lipf-rademacher). From Chapter 3: the area formula (@thm:arco-area) and the area of a graph (@prop:arco-surfaces). From Chapter 4: rectifiable sets (@def:rcfb-rectifiable), their tangent planes (@thm:rcfb-tangent, @cor:rcfb-locality) and the area formula on them (@thm:rcfb-area).
 
