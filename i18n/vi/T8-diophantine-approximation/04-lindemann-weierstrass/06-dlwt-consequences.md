@@ -16,7 +16,7 @@ Cho $A$ là một tổng hình thức với các hệ số và các số mũ đ�
 Nếu $A = \beta[0]$, thì $\operatorname{ev}(A) = \beta$. Bây giờ giả sử $\gamma = \operatorname{ev}(A)$ là số đại số. Tổng hình thức $A - \gamma[0]$ có các hệ số và các số mũ đại số, và giá trị của nó là $0$. Theo @thm:dlwt-linear, nó bằng không, nên $A = \gamma[0]$.
 :::
 
-Để xác định một số như vậy có siêu việt hay không, ta gộp các số mũ bằng nhau rồi xem có còn số mũ nào khác không. Chẳng hạn, $e^{\sqrt2} + e^{\sqrt3}$, $e^{\sqrt2}\cos1$ và $3 + ie^{1/7}$ siêu việt. Không có gì phải tính toán.
+Để xác định một số như vậy có siêu việt hay không, ta gộp các số mũ bằng nhau rồi xem có còn số mũ nào khác $0$ hay không. Chẳng hạn, $e^{\sqrt2} + e^{\sqrt3}$, $e^{\sqrt2}\cos1$ và $3 + ie^{1/7}$ siêu việt. Không có gì phải tính toán.
 
 ## Các hàm sơ cấp
 
@@ -50,7 +50,7 @@ Số $2^{\sqrt2} = e^{\sqrt2\log2}$ là một lũy thừa với cơ số và s�
 Định lý Lindemann nói rằng một đường tròn có bán kính đại số thì có độ dài siêu việt. Một phần của đường tròn thì sao?
 
 ::: proposition prop:dlwt-arcs (Cung và dây cung) {lean="none: it rests on the theorem of this chapter"}
-Trên một đường tròn có bán kính đại số $r > 0$, lấy một cung có độ dài $s$ với $0 < s < 2\pi r$, và gọi $h$ là độ dài dây cung của nó. Khi đó $s$ và $h$ không cùng là số đại số.
+Trên một đường tròn có bán kính đại số $r > 0$, lấy một cung có độ dài $s$ với $0 < s < 2\pi r$, và gọi $h$ là độ dài dây cung của nó. Khi đó $s$ và $h$ không thể cùng là số đại số.
 :::
 
 ::: proof
@@ -75,7 +75,7 @@ Một đường thẳng hay một parabol với hệ số hữu tỉ chứa vô 
 Đồ thị của $y = e^x$ và các điểm của lưới có bước $\frac18$. Đồ thị chứa một điểm có tọa độ đại số, là điểm $(0, 1)$. Điểm $(\frac34, \frac{17}{8})$ cách đồ thị một khoảng thẳng đứng là $0.008$, và nó không nằm trên đồ thị.
 :::
 
-Mệnh đề nói về cả hai tọa độ. Có nhiều điểm với một tọa độ đại số: với mỗi $x$ đại số có một điểm ở phía trên nó, và với mỗi $y \neq 0$ đại số có các điểm tại mỗi giá trị của $\log y$.
+Mệnh đề nói về cả hai tọa độ. Có nhiều điểm với một tọa độ đại số. Với mỗi $x$ đại số có một điểm ở phía trên nó, và với mỗi $y \neq 0$ đại số có các điểm tại mỗi giá trị của $\log y$.
 
 ::: example ex:dlwt-fixed-point (Điểm bất động của cosin)
 Phương trình $\cos x = x$ có một nghiệm thực, $x = 0.73908\ldots$. Nghiệm này khác $0$. Nếu nó là số đại số, thì $\cos x$ siêu việt và khác $x$. Vậy nghiệm này siêu việt. Ta không cần công thức nào cho nó. Cùng lập luận này dùng được cho mỗi phương trình $P(x, e^x) = 0$ hoặc $P(x, e^{ix}) = 0$ với hệ số đại số, nếu mỗi $x \neq 0$ đại số để lại một đa thức khác không theo hàm mũ.

@@ -35,7 +35,7 @@ Nhân các đẳng thức này với nhau. Ta được $N = ((p-1)!)^nM$ với
 $$ M = (-1)^n\,b\,l^{np}D^p + p\,\theta , $$
 trong đó $\theta$ là một đa thức theo các số nguyên đại số $\theta_i$, $D_i$ với hệ số nguyên. Vậy $M$ và $\theta$ là số nguyên đại số. Theo @eq:dlwt-permutation, tích $N$ được $G$ cố định, nên $N$ và $M$ là số hữu tỉ. Do đó $M \in \mathbb{Z}$. Khi đó $\theta = \frac1p\bigl(M - (-1)^nb\,l^{np}D^p\bigr)$ cũng là số hữu tỉ, và cũng là một số nguyên. Đây chính là @eq:dlwt-congruence.
 
-Nếu $p$ không là ước của $l$, $b$ và $D$, thì $p$ không là ước của $M$. Nói riêng, $M \neq 0$, nên $\lvert M\rvert \geq 1$.
+Nếu $p$ không là ước của số nào trong $l$, $b$ và $D$, thì $p$ không là ước của $M$. Nói riêng, $M \neq 0$, nên $\lvert M\rvert \geq 1$.
 :::
 
 Bây giờ mọi phần đã sẵn sàng.
@@ -57,7 +57,7 @@ Với $p = 3$, các đa thức là $f_1$, $f_2$ trong @fig:dlwt-polynomials và 
 $$ J_1 = -(2F_1(0) + F_1(\sqrt2) + F_1(-\sqrt2)) = -230560, \qquad J_2, J_3 = -238592 \mp 29136\sqrt2 . $$
 Tự đẳng cấu $\sqrt2 \mapsto -\sqrt2$ cố định $J_1$ và đổi chỗ $J_2$ với $J_3$. Tích là
 $$ N = -12733443643064320 = (2!)^3 \cdot (-1591680455383040) . $$
-Thừa số cuối cùng đồng dư với $1$ modulo $3$. Đồng dư thức dự đoán $(-1)^3 \cdot 2 \cdot (-32)^3 = 65536 \equiv 1$.
+Thừa số cuối cùng đồng dư với $1$ theo môđun $3$. Đồng dư thức dự đoán $(-1)^3 \cdot 2 \cdot (-32)^3 = 65536 \equiv 1$.
 
 Các tích phân lại nói khác. Theo phép lấy tích phân số, chúng là $-1.852$, $2.840$, $-1.648$, với tích $8.67$. Với $p = 5$, hệ thức cho $N = (4!)^3 \cdot (-10565327879477146247374815625216)$, còn các tích phân có tích $5.90$. Nhưng một bội khác không của $(4!)^3 = 13824$ không thể bằng $5.90$. Vậy hệ thức là sai.
 :::

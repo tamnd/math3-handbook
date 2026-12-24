@@ -4789,6 +4789,12 @@ Words that need a choice:
 | Hall's ray; to crowd at 3 | tia Hall; dồn về $3$ |
 | Padé approximant; type; exact order of the error | xấp xỉ Padé, with the English in brackets once; kiểu; cấp đúng của sai số |
 | three-distance theorem; almost all q; Zaremba's conjecture | định lý ba khoảng cách; hầu hết $q$; giả thuyết Zaremba |
+| Hermite's identity, Hermite's integral; Beukers's integral; integrand | đồng nhất thức Hermite, tích phân Hermite; tích phân Beukers; hàm dưới dấu tích phân |
+| Hermite fractions, Beukers fractions; form $a - b\xi$ | các phân số Hermite, các phân số Beukers; dạng |
+| residual set, meagre set; Hausdorff dimension zero | tập phần dư, tập gầy; số chiều Hausdorff bằng không |
+| telescoping sum; base (of a power); critical point | tổng thu gọn; cơ số; điểm tới hạn |
+| zero of order $s$ | không điểm cấp $s$ |
+| Mahler's classes; $S$-number, $U$-number; squaring the circle | các lớp của Mahler; số $S$, số $U$; cầu phương hình tròn |
 
 Terms that the plan homes, by chapter:
 
@@ -4802,6 +4808,7 @@ Terms that the plan homes, by chapter:
 | 2 | three-distance theorem; Zaremba's conjecture | định lý ba khoảng cách; giả thuyết Zaremba |
 | 3 | measure of irrationality; measure of transcendence; auxiliary function | độ đo tính vô tỉ; độ đo tính siêu việt; hàm phụ trợ |
 | 3 | Hermite's theorem; Lindemann's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$ |
+| 3 | Liouville's constant; Hermite fractions | hằng số Liouville; các phân số Hermite |
 | 4 | Lindemann-Weierstrass theorem; exponential sum with algebraic coefficients | định lý Lindemann-Weierstrass; tổng các hàm mũ với hệ số đại số |
 | 4 | E-function; Siegel-Shidlovskii theorem; Schanuel's conjecture | hàm E; định lý Siegel-Shidlovskii; giả thuyết Schanuel |
 | 4 | formal sum; value of a formal sum; complete formal sum; leading exponent | tổng hình thức; giá trị của tổng hình thức; tổng hình thức đầy đủ; số mũ cao nhất |

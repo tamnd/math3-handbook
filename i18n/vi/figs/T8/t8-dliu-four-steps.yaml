@@ -1,0 +1,12 @@
+# The labels of figs/T8/t8-dliu-four-steps.py in Vietnamese.
+'1. relation and': '1. hệ thức và'
+'auxiliary function': 'hàm phụ trợ'
+'2. analysis:': '2. giải tích:'
+'$N$ is small': '$N$ nhỏ'
+'3. arithmetic:': '3. số học:'
+'$N$ is not zero': '$N$ khác không'
+'4. lower bound': '4. cận dưới'
+'for $N$': 'cho $N$'
+'contradiction': 'mâu thuẫn'
+alt:
+  t8-dliu-four-steps: "Bốn ô. Ô thứ nhất, hệ thức và hàm phụ trợ, có mũi tên đến ô thứ hai, giải tích: N nhỏ, và đến ô thứ ba, số học: N khác không. Ô thứ ba có một mũi tên đến ô thứ tư, cận dưới cho N. Ô thứ hai và ô thứ tư được nối với chữ mâu thuẫn."

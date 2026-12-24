@@ -10,7 +10,7 @@ Số $1 - \sqrt2\,e$ có thể bằng không hay không? Nếu có, thì $e = 1/
 $$ (1 - \sqrt2\,e)(1 + \sqrt2\,e) = 1 - 2e^2 . $$ {#eq:dlwt-first-product}
 Nếu thừa số thứ nhất bằng không, thì $1 - 2e^2 = 0$. Đây là một hệ thức của $e$ với hệ số nguyên, và @thm:dliu-e loại trừ nó. Thừa số kia không nhất thiết bằng không. Nó có mặt vì nó làm cho các hệ số trở thành hữu tỉ.
 
-Các số ở đây là $1 - \sqrt2\,e = -2.8442\ldots$ và $1 - 2e^2 = -13.7781\ldots$. Tương tự, $\beta_0 + \beta_1e + \dots + \beta_me^m \neq 0$ với mọi số đại số $\beta_0, \dots, \beta_m$ không cùng bằng không: ta nhân trên các liên hợp của các hệ số. Vậy $e$ cũng siêu việt trên $\overline{\mathbb{Q}}$. Các số mũ có thể cũng là số đại số hay không, như trong $1 + e^{\sqrt2} - 3e^{\sqrt3}$?
+Các số ở đây là $1 - \sqrt2\,e = -2.8442\ldots$ và $1 - 2e^2 = -13.7781\ldots$. Tương tự, $\beta_0 + \beta_1e + \dots + \beta_me^m \neq 0$ với mọi số đại số $\beta_0, \dots, \beta_m$ không cùng bằng không: ta nhân trên các liên hợp của các hệ số. Vậy $e$ cũng siêu việt trên $\overline{\mathbb{Q}}$. Liệu các số mũ cũng có thể là số đại số, như trong $1 + e^{\sqrt2} - 3e^{\sqrt3}$?
 
 ## Hai cách phát biểu của định lý
 
@@ -51,7 +51,7 @@ Các hệ số của $P$ là số đại số, không phải số hữu tỉ. G�
 
 ## Kế hoạch của chứng minh
 
-1. Thay hệ thức bằng một hệ thức có hệ số nguyên, với các số mũ xuất hiện theo từng tập liên hợp đầy đủ và các hệ số bằng nhau trên mỗi tập (@sec:dlwt-ring và @sec:dlwt-reduction).
+1. Thay hệ thức bằng một hệ thức có hệ số nguyên, với các số mũ xuất hiện theo từng tập liên hợp đầy đủ và hệ số bằng nhau trên mỗi tập (@sec:dlwt-ring và @sec:dlwt-reduction).
 2. Với mỗi số mũ $\alpha_i$, lấy một hàm phụ trợ $f_i$ và lập một số $J_i$ từ các tích phân Hermite. Hệ thức biến $J_i$ thành một tổng các giá trị của các đạo hàm (@sec:dlwt-integrals).
 3. Tích $N = J_1 \cdots J_n$ là một số nguyên hữu tỉ. Nó chia hết cho $((p-1)!)^n$, và nó khác không (@sec:dlwt-proof).
 4. Các tích phân cho $\lvert N\rvert \leq c^p$ với một hằng số $c$. Với một số nguyên tố $p$ lớn, số này nhỏ hơn $((p-1)!)^n$, và ta có mâu thuẫn.

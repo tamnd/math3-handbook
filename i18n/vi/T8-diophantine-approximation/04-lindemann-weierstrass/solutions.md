@@ -97,7 +97,7 @@ Cho $x \neq 0$ là một nghiệm. Nếu $x$ là số đại số, thì $\tan x$
 ::: solution exr:dlwt-order-products
 Với số thực $r > 0$, các số $\operatorname{Re}(rz) = r\operatorname{Re}z$ và $\operatorname{Im}(rz) = r\operatorname{Im}z$ bảo toàn mọi phép so sánh. Với khẳng định thứ hai, cộng $-z - w$ vào hai vế của $z \prec w$ và dùng phần 2 của @lem:dlwt-order.
 
-Đúng các số thực $u > 0$ có tính chất này. Giả sử $u$ có nó. Từ $0 \prec i$, ta được $0 \prec ui$, và từ $-ni \prec 1$ với mọi số nguyên $n$, ta được $-nui \prec u$. Viết $u = a + bi$. Khi đó $ui = -b + ai$. Điều kiện thứ nhất nói rằng $b < 0$, hoặc $b = 0$ và $a > 0$. Điều kiện thứ hai nói rằng $nb \leq a$ với mọi số nguyên $n$, nên $b = 0$. Do đó $u = a > 0$.
+Số $u$ có tính chất này khi và chỉ khi $u$ là số thực và $u > 0$. Giả sử $u$ có tính chất này. Từ $0 \prec i$, ta được $0 \prec ui$, và từ $-ni \prec 1$ với mọi số nguyên $n$, ta được $-nui \prec u$. Viết $u = a + bi$. Khi đó $ui = -b + ai$. Điều kiện thứ nhất nói rằng $b < 0$, hoặc $b = 0$ và $a > 0$. Điều kiện thứ hai nói rằng $nb \leq a$ với mọi số nguyên $n$, nên $b = 0$. Do đó $u = a > 0$.
 :::
 
 ::: solution exr:dlwt-pair-three
@@ -105,7 +105,7 @@ Với số thực $r > 0$, các số $\operatorname{Re}(rz) = r\operatorname{Re}
 $$ f_1(\sqrt2 + y) = y^2(a + y)^3 = a^3y^2 + 3a^2y^3 + 3ay^4 + y^5, \qquad f_1(-\sqrt2 + y) = y^3(y - a)^2 = a^2y^3 - 2ay^4 + y^5 . $$
 Vì $a^2 = 8$ và $a^3 = 16\sqrt2$, điều này cho
 $$ F_1(\sqrt2) = 2 \cdot 16\sqrt2 + 6 \cdot 24 + 24 \cdot 6\sqrt2 + 120 = 264 + 176\sqrt2, \qquad F_1(-\sqrt2) = 48 - 96\sqrt2 + 120 = 168 - 96\sqrt2 . $$
-Vậy $J_1 = -(432 + 80\sqrt2)$ và $J_2 = -(432 - 80\sqrt2)$. Tích là $N = 432^2 - 2 \cdot 80^2 = 173824$, và $N/(2!)^2 = 43456 = 3 \cdot 14485 + 1$. Mặt khác, $D_1 = 2\sqrt2$ và $D_2 = -2\sqrt2$, nên $D = -8$, $b = 1$, và $(-1)^2 \cdot (-8)^3 = -512 = 3 \cdot (-171) + 1$. Cả hai đều đồng dư với $1$ modulo $3$.
+Vậy $J_1 = -(432 + 80\sqrt2)$ và $J_2 = -(432 - 80\sqrt2)$. Tích là $N = 432^2 - 2 \cdot 80^2 = 173824$, và $N/(2!)^2 = 43456 = 3 \cdot 14485 + 1$. Mặt khác, $D_1 = 2\sqrt2$ và $D_2 = -2\sqrt2$, nên $D = -8$, $b = 1$, và $(-1)^2 \cdot (-8)^3 = -512 = 3 \cdot (-171) + 1$. Cả hai đều đồng dư với $1$ theo môđun $3$.
 :::
 
 ::: solution exr:dlwt-omega
@@ -141,7 +141,7 @@ Bây giờ lấy $z_1 = 1$, $z_2 = e$, $z_3 = e^e$. Một hệ thức tuyến t�
 
 *Các phân số.* Cho $p > 2$ là một số nguyên tố với $p \nmid a_0$, và gọi $Q$, $P_1$, $P_2$ là các số nguyên của @prop:dliu-hermite-fractions với $m = 2$ và $s = p$. Khi đó
 $$ Q\eta = (a_0Q + a_1P_1 + a_2P_2) + a_1(Qe - P_1) + a_2(Qe^2 - P_2) . $$
-Số trong ngoặc thứ nhất là một số nguyên. Modulo $p$, nó là $a_0Q \equiv a_02^p \not\equiv 0$. Vậy giá trị tuyệt đối của nó ít nhất là $1$. Theo phần 3 của mệnh đề, phần còn lại không quá
+Số trong ngoặc thứ nhất là một số nguyên. Theo môđun $p$, nó là $a_0Q \equiv a_02^p \not\equiv 0$. Vậy giá trị tuyệt đối của nó ít nhất là $1$. Theo phần 3 của mệnh đề, phần còn lại không quá
 $$ H(e + 2e^2)\frac{2^{3p-1}}{(p-1)!} \leq \frac{9H \cdot 8^p}{(p-1)!} , $$
 vì $e + 2e^2 < 18$. Giả sử $18H \cdot 8^p \leq (p-1)!$. Khi đó phần còn lại không quá $\frac12$, và $\lvert\eta\rvert \geq 1/(2\lvert Q\rvert)$.
 

@@ -12,7 +12,7 @@ Các số $e$ và $\pi$ có độc lập đại số hay không? Định lý c�
 **Giả thuyết Schanuel** là phát biểu sau đây. Cho $z_1, \dots, z_n$ là các số phức độc lập tuyến tính trên $\mathbb{Q}$. Khi đó ít nhất $n$ trong $2n$ số $z_1, \dots, z_n, e^{z_1}, \dots, e^{z_n}$ độc lập đại số trên $\mathbb{Q}$.
 :::
 
-Lang in giả thuyết này trong cuốn sách năm 1966 của ông [@lang1966, Chapter III]. Hai trường hợp đã được biết, và cả hai đều là kết quả của chương này. Nếu mọi $z_i$ là số đại số, thì đó là @thm:dlwt-independence. Với $n = 1$, giả thuyết nói rằng $z$ và $e^z$ không cùng là số đại số khi $z \neq 0$, và đây là @prop:dlwt-graph.
+Lang đưa giả thuyết này vào cuốn sách năm 1966 của ông [@lang1966, Chapter III]. Hai trường hợp đã được biết, và cả hai đều là kết quả của chương này. Nếu mọi $z_i$ là số đại số, thì đó là @thm:dlwt-independence. Với $n = 1$, giả thuyết nói rằng $z$ và $e^z$ không thể cùng là số đại số khi $z \neq 0$, và đây là @prop:dlwt-graph.
 
 Tình trạng vào ngày 2026-12-24 cần được nói cẩn thận. Một bản thảo đề ngày 9 tháng 12 năm 2026 tuyên bố có một chứng minh của toàn bộ giả thuyết [@openai2026j]. Bản thảo đi kèm một chứng minh trong Lean. Các kiểm tra độc lập đối với chứng minh Lean đã thành công [@sutherland2026schanuel]. Chúng cho thấy rằng phát biểu hình thức suy ra từ các tiên đề thông thường. Vào ngày đó, ta không tìm thấy bản trình bày nào của chứng minh đã qua phản biện. Vì vậy, ta xem phát biểu này là một giả thuyết, và không điều gì mà quyển sách này chứng minh phụ thuộc vào nó. Các kết quả dưới đây có nó làm giả thiết.
 

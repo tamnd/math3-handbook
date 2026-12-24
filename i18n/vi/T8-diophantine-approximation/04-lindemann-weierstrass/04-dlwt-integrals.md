@@ -68,7 +68,7 @@ Các đường lấy tích phân với các số mũ $\pm1 \pm i$, $\sqrt[3]{2}$
 :::
 
 ::: lemma lem:dlwt-small (Cận trên) {lean="none: an estimate on paper"}
-Tồn tại một hằng số $c \geq 1$ phụ thuộc vào $n$, $l$, các $\alpha_i$ và các $\beta_i$, nhưng không phụ thuộc vào $p$ và $i$, sao cho $\lvert J_i\rvert \leq c^p$ với mỗi $i$ và mỗi số nguyên tố $p$.
+Tồn tại một hằng số $c \geq 1$ phụ thuộc vào $n$, $l$, các $\alpha_i$ và $\beta_i$, nhưng không phụ thuộc vào $p$ và $i$, sao cho $\lvert J_i\rvert \leq c^p$ với mỗi $i$ và mỗi số nguyên tố $p$.
 :::
 
 ::: proof
