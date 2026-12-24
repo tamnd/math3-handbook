@@ -35,7 +35,7 @@ assert 12 < EX[0] / EX[1] < 20 and 15 < EX[1] / EX[2] < 17, EX
 assert np.abs(curve(16) @ np.array([-S, 1])).max() < 0.06
 ALT = ("Three circles of the same size with a curve through the center x. The part below the curve is shaded, and the "
        "tangent at x is dashed. In the first picture the curve bends down away from the tangent. In the second it is "
-       "close to the tangent, and in the third the two lines agree for the eye.")
+       "close to the tangent, and in the third the two lines almost agree.")
 
 
 @figure("n20-mnsr-blowup", size=(FULL * 0.95, 1.95), panels=3, share=True, alt=ALT)

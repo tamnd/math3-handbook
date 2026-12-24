@@ -1,7 +1,7 @@
 """N20, Chapter 11, fig:mnsr-reduction. A cone in space with a singular ray and its blow-up at a point p of the ray.
 
-The boundary is the graph t = f(x, y) = 0.8 |y| - 0.35 y^2 / x for x > 0. The program checks that f is homogeneous of
-degree 1 and that the magnified graphs at p = (1, 0, 0) converge to 0.8 |y|, which does not depend on x.
+The boundary is the graph t = f(x, y) = 0.6 |y| - 0.25 y^2 / x for x > 0. The program checks that f is homogeneous of
+degree 1 and that the magnified graphs at p = (1, 0, 0) converge to 0.6 |y|, which does not depend on x.
 """
 
 import math
@@ -11,7 +11,7 @@ import numpy as np
 from mhb.figlib import FULL, figure
 from mhb.figlib.tikz import FILL, tint
 
-A, B, Y = 0.8, 0.35, 0.8
+A, B, Y = 0.6, 0.25, 0.8
 
 
 def f(x, y):
@@ -29,7 +29,7 @@ ALT = ("(a) A cone with its vertex 0 on the left. It looks like a folded sheet t
        "darker: a corner with straight sides.")
 
 
-@figure("n20-mnsr-reduction", size=(FULL * 0.95, 2.3), panels=2, share=False, ratios=(1.25, 1), view=(-68, 30), alt=ALT)
+@figure("n20-mnsr-reduction", size=(FULL * 0.95, 2.5), panels=2, share=False, ratios=(1.25, 1), view=(-60, 46), alt=ALT)
 def draw(a, b):
     ys = np.linspace(-Y, Y, 17)
     xs = np.linspace(0, 1.8, 10)
@@ -60,8 +60,8 @@ def draw(a, b):
     a.segment((0, 0, 0), (1.95, 0, 0), color="accent", width=1.8)
     b.segment((-1.15, 0, 0), (1.15, 0, 0), color="accent", width=1.8)
     p = np.array([1.0, 0, 0])
-    a.path([p + 0.2 * (math.cos(t) * a.camera.right + math.sin(t) * a.camera.up) for t in np.linspace(0, 2 * math.pi, 49)],
+    a.path([p + 0.16 * (math.cos(t) * a.camera.right + math.sin(t) * a.camera.up) for t in np.linspace(0, 2 * math.pi, 49)],
            color="ink", width=0.6)
-    a.point(p, "p", pos="below", gap=11)
+    a.point(p, "p", pos="below", gap=15)
     a.point((0, 0, 0), "0", pos="left", gap=3)
     b.point((0, 0, 0), "p", pos="below", gap=5)

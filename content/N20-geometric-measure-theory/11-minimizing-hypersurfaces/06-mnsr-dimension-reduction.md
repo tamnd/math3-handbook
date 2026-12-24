@@ -46,7 +46,7 @@ If $n \ge 3$, then $C'$ is a minimizer and $\operatorname{sing}(C^*) = \operator
 :::
 
 ::: figure fig:mnsr-reduction {fig=n20-mnsr-reduction width=0.95}
-A cone with a singular ray and the blow-up at a point $p$ of the ray. In the limit the cone becomes a product with the line through $p$. The section orthogonal to the line is a singular cone in one dimension less.
+(a) A cone with a singular ray. (b) The blow-up at a point $p$ of the ray. In the limit the cone becomes a product with the line through $p$. The section orthogonal to the line is a singular cone in one dimension less.
 :::
 
 The cone in @fig:mnsr-reduction is a drawing of the mechanism. In $\mathbb{R}^3$ a minimizing cone has no singular ray, as Section 11.7 shows.

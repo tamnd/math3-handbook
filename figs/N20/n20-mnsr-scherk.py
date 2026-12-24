@@ -38,22 +38,23 @@ for i in range(20):
         for s in (1, -1):
             QUADS.append([p * (1, s, 1) for p in up])
             QUADS.append([np.array([s * p[1], p[0], -p[2]]) for p in up])
-ALT = ("(a) A saddle surface over a square that is drawn with dashed lines at the height 0. Two opposite sides of the "
-       "surface rise steeply and two fall steeply. They end in level curves. At the four corners of the square the "
-       "edge of the surface is a vertical segment. (b) Five shaded squares of a chessboard, one in the middle and four"
-       " that touch it at its corners. In the middle square two diagonals are drawn, and curved level lines in the "
-       "four triangles between them. The signs of infinity stand outside its sides, plus above and below, minus on the"
-       " left and on the right.")
+ALT = ("(a) A saddle surface over a square that is drawn with dashed lines at the height 0. Two opposite sides of "
+       "the surface rise steeply and two fall steeply. They end in level curves. At the four corners of the square "
+       "the edge of the surface is a vertical segment. (b) Five shaded squares of a chessboard, one in the middle "
+       "and four that touch it at its corners. In the middle square two diagonals are drawn, and curved level lines "
+       "in the four triangles between them, solid ones above and below, dashed ones on the left and on the right. "
+       "The signs of infinity stand outside its sides, plus above and below, minus on the left and on the right.")
 
 
-@figure("n20-mnsr-scherk", size=(FULL * 0.95, 2.7), panels=2, share=False, ratios=(1, 1), view=(-62, 20), alt=ALT)
+@figure("n20-mnsr-scherk", size=(FULL * 0.95, 2.7), panels=2, share=False, ratios=(1, 1), view=(-22, 26), alt=ALT)
 def draw(a, b):
     square = [(-Q, -Q, 0), (Q, -Q, 0), (Q, Q, 0), (-Q, Q, 0)]
     light = np.array([0.35, -0.5, 0.8]) / np.linalg.norm([0.35, -0.5, 0.8])
     for p in sorted(QUADS, key=lambda p: float(a.camera.depth(np.mean(p, axis=0)))):
         n = np.cross(p[2] - p[0], p[3] - p[1])
         n = n / max(np.linalg.norm(n), 1e-12)
-        a.path(p, closed=True, color="muted", width=0.25, layer=FILL, fill=tint("accent", 0.88 - 0.5 * abs(float(n @ light))))
+        a.path(p, closed=True, color="muted", width=0.25, layer=FILL,
+               fill=tint("accent", 0.88 - 0.5 * abs(float(n @ light))))
     a.path(square, closed=True, color="ink", width=0.5, dash="dashed")
     b.camera = None
     b.view(-3 * Q - 0.1, 3 * Q + 0.1, -3 * Q - 0.1, 3 * Q + 0.1)
@@ -62,8 +63,8 @@ def draw(a, b):
             if (i + j) % 2 == 0:
                 assert math.cos(i * math.pi) * math.cos(j * math.pi) > 0
                 x, y = i * math.pi, j * math.pi
-                b.path([(x - Q, y - Q), (x + Q, y - Q), (x + Q, y + Q), (x - Q, y + Q)], closed=True, color="muted", width=0.5,
-                       fill=tint("accent", 0.88 if i == j == 0 else 0.7), layer=FILL)
+                b.path([(x - Q, y - Q), (x + Q, y - Q), (x + Q, y + Q), (x - Q, y + Q)], closed=True, color="muted",
+                       width=0.5, fill=tint("accent", 0.88 if i == j == 0 else 0.7), layer=FILL)
     s = Q * np.sin(np.linspace(-Q, Q, 61))
     for t in (0, 0.4, 1.0, 2.0):
         for sign in (1, -1):

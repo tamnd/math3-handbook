@@ -79,10 +79,10 @@ ALT = ("(a) A saddle surface over a square that is drawn with dashed lines on th
 def draw(a, b):
     low = -1.25
     floor = [(-1, -1, low), (1, -1, low), (1, 1, low), (-1, 1, low)]
-    a.path(floor, closed=True, color="muted", width=0.5, dash="dashed")
+    a.path(floor, closed=True, color="muted", width=0.5, dash="dashed", layer=FILL)
     P = np.array([[(G[i], G[j], U[i, j]) for j in range(0, N + 1, 2)] for i in range(0, N + 1, 2)])
     for k in ((0, 0), (16, 0), (16, 16)):
-        a.segment((*P[k][:2], low), P[k], color="muted", width=0.5, dash="dashed")
+        a.segment((*P[k][:2], low), P[k], color="muted", width=0.5, dash="dashed", layer=FILL)
     light = np.array([0.4, -0.5, 0.77])
     quads = [[P[i, j], P[i + 1, j], P[i + 1, j + 1], P[i, j + 1]] for i in range(16) for j in range(16)]
     for z in sorted(quads, key=lambda z: float(a.camera.depth(np.mean(z, axis=0)))):
