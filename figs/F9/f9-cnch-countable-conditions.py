@@ -3,7 +3,7 @@
 from mhb.figlib import FULL, figure, tint
 
 LIMIT = 6.4
-ENDS = [LIMIT * (1 - 0.62 ** (n + 1)) for n in range(4)]       # the ends of p_0, ..., p_3
+ENDS = [LIMIT * (1 - 0.70 ** (n + 1)) for n in range(4)]       # the ends of p_0, ..., p_3
 assert all(a < b < LIMIT for a, b in zip(ENDS, ENDS[1:]))
 DY, H = 0.56, 0.16
 
