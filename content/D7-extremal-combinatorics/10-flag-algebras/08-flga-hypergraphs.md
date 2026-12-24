@@ -28,7 +28,7 @@ The table and @fig:flga-tetrahedron show the upper bounds for $\pi(K_4^{(3)})$ t
 | 1999 | $\frac{3 + \sqrt{17}}{12} = 0.59359\dots$ | Chung and Lu [@chunglu1999] | proof |
 | 2010 | $0.561666$ | Razborov [@razborov2010] | flag algebras, numerical computation |
 | 2012 | $0.5615$ | Baber [@baber2012] | flag algebras, preprint |
-| 2026 | $0.557789$ | Jeong and others [@jeong2026] | preprint, version 2 of October 2026, not refereed |
+| 2026 | $0.557789$ | Jeong and others [@jeong2026] | preprint, second version, October 2026, not refereed |
 
 ::: figure fig:flga-tetrahedron {fig=d7-flga-tetrahedron width=0.9}
 Upper bounds for the Turán density of $K_4^{(3)}$ by year. The horizontal line is the lower bound $\frac59 = 0.555\dots$ from Turán's construction. The filled points are proofs in refereed papers, the open circles are numerical results or preprints. The scale on the left begins at 0.55.

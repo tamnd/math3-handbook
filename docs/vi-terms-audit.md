@@ -4450,6 +4450,9 @@ Terms that the plan homes, by chapter:
 | 9 | card, deck, feature, filling (of the game); record; free point; machine word | lá bài, bộ bài, đặc điểm, kiểu tô; kỷ lục; điểm tự do; từ máy |
 | 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
 | 10 | positive homomorphism; semidefinite method; Goodman's theorem | đồng cấu dương; phương pháp nửa xác định; định lý Goodman |
+| 10 | size (of a flag, of a type); nonroot; missing edge; marked vertex | cỡ; đỉnh không phải đỉnh gốc; cạnh thiếu; đỉnh được đánh dấu |
+| 10 | average (of a flag); mean (of a random number); chain rule (for flags) | trung bình, lấy trung bình; giá trị trung bình; quy tắc dây chuyền |
+| 10 | target (of a certificate); dual problem; floating numbers; chord; arc (of a curve) | mục tiêu; bài toán đối ngẫu; số dấu phẩy động; dây cung; cung |
 | 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
 | 11 | cut norm; cut distance | chuẩn lát cắt; khoảng cách lát cắt |
 | 11 | Sidorenko property; Sidorenko's conjecture; forcing graph | tính chất Sidorenko; giả thuyết Sidorenko; đồ thị cưỡng bức |
