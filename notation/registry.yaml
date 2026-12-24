@@ -15514,6 +15514,9 @@ symbols:
     meaning: 'the weight of the element a of a finite set S in a field: the product of 1/(a - b) for b in S different from a, as w_S(a)'
     concept: combinatorial-nullstellensatz
     volume: D7
+    local:
+      - scope: T8
+        meaning: 'the exponent of Mahler for the polynomials of degree at most n at a real number \xi, as w_n(\xi)'
   - latex: 'F^A'
     meaning: 'the vector space of all functions from a finite set A to a field F'
     volume: D7
@@ -15536,7 +15539,3 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
-  # T8 Diophantine Approximation, Chapter 3
-  - latex: 'w_{.}(.)'
-    meaning: 'the exponent of Mahler for the polynomials of degree at most n at a real number \xi, as w_n(\xi)'
-    volume: T8
