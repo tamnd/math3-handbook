@@ -2,7 +2,7 @@
 title: Explicit bounds
 ---
 
-@Thm:dbak-quantitative promises a constant $C$. To solve an equation we need its value. Three theorems are in daily use. We state them without proof. The two general ones have the same shape:
+@thm:dbak-quantitative promises a constant $C$. To solve an equation we need its value. Three theorems are in daily use. We state them without proof. The two general ones have the same shape:
 $$ \log\lvert\Lambda\rvert > -C(n, d) \cdot h_1 \cdots h_n \cdot \log B . $$ {#eq:dbak-shape}
 Here $d$ is the degree of the field, $h_i$ is a modified height of $\alpha_i$, and $B$ bounds the integer coefficients. The heights come in as factors. The coefficients come in only through $\log B$, and so an unknown exponent can be bounded.
 

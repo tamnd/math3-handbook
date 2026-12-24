@@ -73,7 +73,7 @@ $$ h(\alpha) = \frac1d\log M(P) . $$ {#eq:dbak-height-mahler}
 ::: proof
 Let $\alpha_1, \dots, \alpha_d$ be the conjugates of $\alpha$, let $a$ be the leading coefficient of $P$, and let $L$ be the splitting field of $P$, with $r = [L : \mathbb{Q}]$. We compute $h(\alpha_1) + \dots + h(\alpha_d)$ in $L$.
 
-*Finite places.* Let $v$ be a finite place of $L$, over the prime number $p$. The coefficients of $P$ are integers, and $p$ does not divide all of them. So $\lvert P\rvert_v = 1$. @Lem:dbak-gauss for $P = a\prod(x - \alpha_i)$ gives $1 = \lvert a\rvert_v\prod_i\max(1, \lvert\alpha_i\rvert_v)$. Take logarithms and add over all finite $v$. By the product formula the finite places give $r\log a$ in total.
+*Finite places.* Let $v$ be a finite place of $L$, over the prime number $p$. The coefficients of $P$ are integers, and $p$ does not divide all of them. So $\lvert P\rvert_v = 1$. @lem:dbak-gauss for $P = a\prod(x - \alpha_i)$ gives $1 = \lvert a\rvert_v\prod_i\max(1, \lvert\alpha_i\rvert_v)$. Take logarithms and add over all finite $v$. By the product formula the finite places give $r\log a$ in total.
 
 *Infinite places.* By @eq:dbak-infinite-part they give the sum of $\log\max(1, \lvert\sigma(\alpha_i)\rvert)$ over the $r$ embeddings $\sigma$ of $L$ and over $i$. For a fixed $\sigma$ the numbers $\sigma(\alpha_i)$ are the roots of $P$ again, in some order. So each $\sigma$ gives $\sum_i\log\max(1, \lvert\alpha_i\rvert) = \log M(P) - \log a$.
 

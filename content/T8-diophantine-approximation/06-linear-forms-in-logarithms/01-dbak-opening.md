@@ -59,7 +59,7 @@ Let $\alpha_1, \dots, \alpha_n$ be nonzero algebraic numbers with fixed logarith
 $$ \lvert\Lambda\rvert > B^{-C} . $$ {#eq:dbak-quantitative}
 :::
 
-The bound is a power of $B$, and the first bound above was exponential in $B$. This is the best possible form, apart from the value of $C$, as the convergents in @ex:dbak-five-pairs show. For the proof see [@bakerwustholz1993]. @Rem:dbak-first-bound has a weaker bound.
+The bound is a power of $B$, and the first bound above was exponential in $B$. This is the best possible form, apart from the value of $C$, as the convergents in @ex:dbak-five-pairs show. For the proof see [@bakerwustholz1993]. @rem:dbak-first-bound has a weaker bound.
 
 ::: pitfall pit:dbak-branch (Independent numbers, dependent logarithms)
 The condition is on the logarithms, not on the numbers $\alpha_i$. Let $\alpha_1 = 2$ and $\alpha_2 = -2$, with $\log\alpha_1 = \log2$ and $\log\alpha_2 = \log2 + i\pi$. Here $\alpha_1^2 = \alpha_2^2$, but the two logarithms are linearly independent over $\mathbb{Q}$: the imaginary part of a relation gives the coefficient $0$ for $\log\alpha_2$.
