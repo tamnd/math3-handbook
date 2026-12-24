@@ -2,7 +2,7 @@
 title: Boundary against volume
 ---
 
-Let $G$ be a group with a finite generating set $S$. As in @sec:wmet-graph an edge of the Cayley graph joins $x$ to $xs$. For a finite set $F$ of vertices let $\partial F$ be the set of the edges with one end in $F$ and the other end outside. We say that these edges leave $F$, and we compare their number with the number $|F|$ of vertices.
+Let $G$ be a group with a finite generating set $S$. We use the simple Cayley graph of @sec:wmet-graph: two different vertices $x$ and $y$ are joined by one edge if $y = xs$ or $x = ys$ for some $s \in S$. For a finite set $F$ of vertices let $\partial F$ be the set of the edges with one end in $F$ and the other end outside. We say that these edges leave $F$, and we compare their number with the number $|F|$ of vertices.
 
 ::: example ex:amen-square (A square in the plane lattice)
 Let $F$ be the square of the points $(p, q) \in \mathbb{Z}^2$ with $0 \leq p, q < n$. It has $n^2$ points. An edge that leaves $F$ crosses one of the four sides, and each side is crossed by $n$ edges. So $|\partial F| = 4n$, and $|\partial F| / |F| = \frac4n$ is as small as you want.

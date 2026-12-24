@@ -13,7 +13,7 @@ The group acts from the left. If $\mu$ is invariant, then $A \mapsto \mu(A^{-1})
 ::: example ex:amen-integers (The integers)
 Let $\mu$ be an invariant measure on $\mathbb{Z}$. We show in @thm:amen-measure that there is one. The even and the odd numbers are translates of each other, so both have the measure $\frac12$. All sets with one element have the same measure $c$, and $nc \leq 1$ for each $n$, so $c = 0$. Hence each finite set has the measure $0$.
 
-The measure is not unique. Let $A$ be the union of the intervals $I_k = [4^k, 2 \cdot 4^k)$, and let $J_k = [2 \cdot 4^k, 4^{k+1})$. The proof below makes a measure as a limit of finite averages. The averages over the sets $I_k$ all give $A$ the value $1$, so there is an invariant measure with $\mu(A) = 1$. The averages over the sets $J_k$ give one with $\mu(A) = 0$.
+The measure is not unique. Let $A$ be the union of the intervals $I_k = [4^k, 2 \cdot 4^k)$, and let $J_k = [2 \cdot 4^k, 4^{k+1})$. The proof below finds an invariant measure in the intersection of closed sets $M_n$, which contain averages over long intervals. Add the condition $\mu(A) = 1$ to each $M_n$. The averages over the sets $I_k$ satisfy it, so the intersection is still not empty, and there is an invariant measure with $\mu(A) = 1$. With the sets $J_k$ we get one with $\mu(A) = 0$.
 :::
 
 ## The integral

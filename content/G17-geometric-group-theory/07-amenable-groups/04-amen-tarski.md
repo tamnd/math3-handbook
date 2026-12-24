@@ -13,7 +13,7 @@ Let all sets $N(x)$ be finite, and let $|N(K)| \geq 2|K|$ for each finite $K \su
 :::
 
 ::: figure fig:amen-marriage {fig=g17-amen-marriage width=0.8}
-The lemma for a finite set. Each of the four points above has a finite set of neighbours below. Three of them together have seven neighbours, which is at least $6$. The thick lines give two partners to each point, and no point below is used twice.
+The lemma for a finite set. Each of the four points above has a finite set of neighbours below. The points $x_1, x_2, x_3$ together have seven neighbours, which is at least $6$. The thick lines give two partners to each point, and no point below is used twice.
 :::
 
 ::: proof

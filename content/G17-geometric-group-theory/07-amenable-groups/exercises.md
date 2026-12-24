@@ -39,7 +39,7 @@ Write the elements of $BS(1, 2)$ as maps $u \mapsto 2^ku + d$ with $k \in \mathb
 :::
 
 ::: exercise exr:amen-compact {level=3}
-An amenable group $G$ acts by homeomorphisms on a nonempty compact metric space $X$. Show that there is a Borel probability measure $\nu$ on $X$ with $\nu(gE) = \nu(E)$ for all $g \in G$ and all Borel sets $E$. Show that the action of $F_2$ on the space of its infinite reduced words keeps no probability measure.
+An amenable group $G$ acts by homeomorphisms on a nonempty compact metric space $X$. Show that there is a Borel probability measure $\nu$ on $X$ with $\nu(gE) = \nu(E)$ for all $g \in G$ and all Borel sets $E$. Show that the action of $F_2$ on the space of its infinite reduced words (multiply from the left and reduce) keeps no probability measure.
 :::
 
 ::: exercise exr:amen-four-pieces {level=3}

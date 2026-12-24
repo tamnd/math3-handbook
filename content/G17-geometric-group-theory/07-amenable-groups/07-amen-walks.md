@@ -45,7 +45,7 @@ Suppose that $\|Af\| = q\|f\|$ with $q > r$. Then the first quotient $r_1(f) / r
 So for $F_2$ the chance to be at home after $2n$ steps is at most $(\frac34)^n$, and the base $\frac34$ is exact. For $\mathbb{Z}$ the chance is about $1/\sqrt{\pi n}$ (@exr:amen-return-integers). In $L_2$ the number of vertices in a ball grows exponentially, and still the return chance is not exponentially small, since $L_2$ is amenable. @fig:amen-return shows how slowly the roots tell these groups apart.
 
 ::: figure fig:amen-return {fig=g17-amen-return width=1.0}
-The roots $p_{2n}(1)^{1/2n}$ from exact counts, for the generators $\pm e_1, \pm e_2$ of $\mathbb{Z}^2$, for $x^{\pm 1}, y^{\pm 1}$ in the Heisenberg group, for $a, t^{\pm 1}$ in $L_2$ and for the basis of $F_2$. Three of the sequences go to $1$. The one for $F_2$ goes to $\frac{\sqrt3}{2}$, the dashed line.
+The roots $p_{2n}(1)^{1/2n}$ from exact counts, for the generators $\pm e_1, \pm e_2$ of $\mathbb{Z}^2$, for $x^{\pm 1}, y^{\pm 1}$ in the Heisenberg group, for $a, t^{\pm 1}$ in $L_2$ and for the basis of $F_2$. Three of the sequences go to $1$. The one for $F_2$ goes to $\frac{\sqrt3}{2}$, the horizontal dashed line.
 :::
 
 ::: check chk:amen-walks

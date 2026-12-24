@@ -179,7 +179,7 @@ This is a matrix with $R + 1$ rows. The results are
 | 9 | 0.9511 | 0.8359 |
 | 10 | 0.9604 | 0.8404 |
 
-For $R \leq 3$ both columns are equal, since the shortest relation of the Heisenberg group has the length $8$. The numbers $R^2(\|A\| - \lambda_R)$ for $R = 5$ and $R = 10$ are $3.44$ and $3.96$ for the Heisenberg group, and $1.76$ and $2.56$ for $F_2$. So the distance to $\|A\|$ decreases about like $1/R^2$ in both groups, and only the limit is different. For $F_2$ put $\phi_j = 3^{-j/2}\psi_j$. The equation for $1 \leq j < R$ becomes $\frac{\sqrt3}{4}(\psi_{j-1} + \psi_{j+1}) = \lambda\psi_j$. Its solutions with $\lambda = \frac{\sqrt3}{2}\cos\theta$ are $\psi_j = \sin(\theta(R + 1 - j))$ up to a factor. The largest $\lambda$ has $\theta$ of the size $\pi/R$, and $\frac{\sqrt3}{2}(1 - \cos\theta)$ is of the size $1/R^2$.
+For $R \leq 3$ both columns are equal, since the shortest relation of the Heisenberg group has the length $8$. The numbers $R^2(\|A\| - \lambda_R)$ for $R = 5$ and $R = 10$ are $3.44$ and $3.96$ for the Heisenberg group, and $1.76$ and $2.56$ for $F_2$. So the distance to $\|A\|$ decreases about like $1/R^2$ in both groups, by these numbers for the Heisenberg group and by the next lines for $F_2$. Only the limit is different. For $F_2$ put $\phi_j = 3^{-j/2}\psi_j$. The equation for $1 \leq j < R$ becomes $\frac{\sqrt3}{4}(\psi_{j-1} + \psi_{j+1}) = \lambda\psi_j$. Its solutions with $\lambda = \frac{\sqrt3}{2}\cos\theta$ are $\psi_j = \sin(\theta(R + 1 - j))$ up to a factor. The largest $\lambda$ has $\theta$ of the size $\pi/R$, and $\frac{\sqrt3}{2}(1 - \cos\theta)$ is of the size $1/R^2$.
 :::
 
 ::: solution exr:amen-lean-gap

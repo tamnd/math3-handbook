@@ -21,7 +21,7 @@ Tits proved this in 1972 [@tits1972]. Druţu and Kapovich give a proof for finit
 
 For all groups together the answer is no. The first examples came around 1980.
 
-- Olshanskii constructed infinite groups in which each proper subgroup is cyclic, and showed that some of them are not amenable [@olshanskii1980]. A cyclic group is not free of rank $2$.
+- Olshanskii constructed infinite groups in which each proper subgroup is cyclic, and showed that some of them are not amenable [@olshanskii1980]. A free group of rank $2$ has proper subgroups that are not cyclic, so these groups contain none.
 - Adian treated the free Burnside groups $B(m, n)$, the largest groups with $m$ generators in which $x^n = 1$ for all $x$. They are not amenable for $m \geq 2$ and odd $n \geq 665$ [@adian1983]. All elements have finite order, so there is no free subgroup.
 - Monod found examples that can be described in a few lines [@monod2013].
 
@@ -31,7 +31,7 @@ Let $H$ be the group of the homeomorphisms of $\mathbb{R}$ that consist of finit
 
 By @prop:amen-local some finitely generated subgroup of $H$ is not amenable either. By @thm:amen-tits none of these groups is a group of matrices over a field of characteristic $0$.
 
-*Thompson's group $F$.* This is the group of the increasing homeomorphisms of $[0, 1]$ with finitely many linear pieces, whose slopes are powers of $2$ and whose breaks are at fractions $m/2^k$. It is finitely generated, it is not elementary amenable, and it has no free subgroup of rank $2$. For more than forty years it was an open question whether $F$ is amenable, and there were claims in both directions that failed. A preprint of OpenAI from September 2026 claims that $F$ is not amenable [@openai2026g]. Kim and Lodha [@kimlodha2026] and Juschenko [@juschenko2026] wrote shorter versions of the argument. We have not checked the proofs.
+*Thompson's group $F$.* This is the group of the increasing homeomorphisms of $[0, 1]$ with finitely many linear pieces, whose slopes are powers of $2$ and whose breaks are at fractions $m/2^k$. It is finitely generated, it is not elementary amenable [@cannonfloydparry1996, Theorem 4.10], and it has no free subgroup of rank $2$ [@brinsquier1985]. For more than forty years it was an open question whether $F$ is amenable, and there were claims in both directions that failed. A preprint of OpenAI from September 2026 claims that $F$ is not amenable [@openai2026g]. Kim and Lodha [@kimlodha2026] and Juschenko [@juschenko2026] wrote shorter versions of the argument. We have not checked the proofs.
 
 ## A free group that moves points a little
 
