@@ -65,10 +65,10 @@ def draw(one, two):
             one.point((x, y), color="muted", r=1.1)
     one.path(CIRCLE[::50], closed=True, color="series1", width=1.5)
     one.arrow(CIRCLE[900], CIRCLE[950], color="series1", width=1.5)
-    one.label((math.sqrt(0.5), math.sqrt(0.5)), "T", pos="above right", color="series1", gap=4)
+    one.label((1, 0), "T", pos="right", color="series1", gap=5)
     for p in PARTS:
         two.region(p, color="series2", k=0.8)
     two.path(CIRCLE[::50], closed=True, color="series1", width=0.9)
     two.path(CORNERS, closed=True, color="series2", width=1.8)
-    two.arrow((1, 0.2), (1, 0.3), color="series2", width=1.8)
+    two.arrow((1, 0.15), (1, 0.33), color="series2", width=1.8)
     two.label((1, 0.25), "P", pos="right", color="series2", gap=5)
