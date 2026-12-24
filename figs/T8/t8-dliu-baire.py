@@ -23,9 +23,10 @@ PARTS = {n: union(n) for n in (3, 4, 6)}
 for n, want in ((3, 0.821), (4, 0.344), (6, 0.070)):
     assert abs(sum(hi - lo for lo, hi in PARTS[n]) - want) < 0.0006
 
-ALT = ("Three strips over the interval from 0 to 1, for n = 3, 4 and 6. The filled parts belong to intervals around fractions with "
-       "denominators up to 30. The first strip is almost full, the second one is about one third full, and in the third one only "
-       "thin lines remain, but they are spread over the whole strip.")
+ALT = ("Three strips over the interval from 0 to 1, for n = 3, 4 and 6. The filled parts belong to intervals around "
+       "fractions with denominators up to 30. The first strip is almost full, the second one is about one third "
+       "full, and in the third one only narrow blocks at 0, 1/2 and 1 and thin lines remain, but the lines are "
+       "spread over the whole strip.")
 
 
 @figure("t8-dliu-baire", size=(FULL, 1.6), aspect="auto", alt=ALT)

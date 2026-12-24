@@ -1,3 +1,3 @@
 # The alt text of figs/T8/t8-dlwt-product.py in Vietnamese.
 alt:
-  t8-dlwt-product: "Một bảng với các hàng [0], [căn 2], [-căn 2] và các cột [căn 2], -[0]. Các ô là [căn 2], -[0]; [2 căn 2], -[căn 2]; [0], -[-căn 2]. Các ô [căn 2] và -[căn 2] có một vòng tròn, các ô [0] và -[0] có một hình vuông. Các ô [2 căn 2] và -[-căn 2] được tô nền."
+  t8-dlwt-product: "Một bảng với các hàng [0], [căn 2], [-căn 2] và các cột [căn 2], -[0]. Các ô là [căn 2], -[0]; [2 căn 2], -[căn 2]; [0], -[-căn 2]. Các ô [căn 2] và -[căn 2] có một vòng tròn, các ô [0] và -[0] có một hình chữ nhật nhỏ thẳng đứng. Các ô [2 căn 2] và -[-căn 2] được tô nền."

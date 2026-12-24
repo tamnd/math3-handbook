@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure t8-dliu-constant from figs/T8/t8-dliu-constant.py, function plot; fig:dliu-constant -->
-<metadata id="m3-figure">{"name": "t8-dliu-constant", "source": "figs/T8/t8-dliu-constant.py", "function": "plot", "labels": ["fig:dliu-constant"], "sha256": "cd67f093b41e2a07dab9efcdeded625dab1e49b22da829a0691179a59c142efc", "alt": "A row of 30 boxes with the decimals of Liouville's constant. The digit 1 is in the places 1, 2, 6 and 24, and all other digits are 0. Below the row are four bars, one for each cut after a digit 1. A dark part shows the digits of the fraction, and a light part shows the zeros up to the next digit 1. The light part after the place 24 leaves the picture."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dliu-constant", "source": "figs/T8/t8-dliu-constant.py", "function": "plot", "labels": ["fig:dliu-constant"], "sha256": "b79a01a0caf0fba8c65f652708722d10fc5a795947be6811599e9866724db769", "alt": "A row of 30 boxes with the decimals of Liouville's constant. The digit 1 is in the places 1, 2, 6 and 24, and all other digits are 0. Below the row are four bars, one for each cut after a digit 1. A thick part shows the digits of the fraction, and a thin part shows the zeros up to the next digit 1. The thin part after the place 24 leaves the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

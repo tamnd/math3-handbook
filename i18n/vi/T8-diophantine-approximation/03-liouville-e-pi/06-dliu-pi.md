@@ -1,12 +1,12 @@
 ---
 title: 'Số $\pi$ siêu việt'
 source: content/T8-diophantine-approximation/03-liouville-e-pi/06-dliu-pi.md
-source_hash: "b6da145a"
+source_hash: "c917d69a"
 translator: agent
 reviewed_by: ""
 ---
 
-Với $\pi$, ta không có một dãy các lũy thừa. Ta có một phương trình, $e^{i\pi} = -1$. Nếu $\pi$ là số đại số, thì $i\pi$ cũng vậy. Lindemann đã thấy cách dùng điều này. Ta nhân $1 + e^{\alpha}$ trên mọi liên hợp $\alpha$ của $i\pi$, và khai triển tích. Tích này bằng $0$, vì một thừa số bằng $0$. Khi đó tích phân Hermite dùng được cho các số mũ mới. Chúng là các số đại số thay cho các số nguyên.
+Với $\pi$, ta không có một dãy các lũy thừa. Ta có một phương trình, $e^{i\pi} = -1$. Nếu $\pi$ là số đại số, thì $i\pi$ cũng vậy. Lindemann đã thấy cách dùng điều này. Ta nhân các thừa số $1 + e^{\alpha}$ trên mọi liên hợp $\alpha$ của $i\pi$. Thừa số ứng với $i\pi$ bằng $0$, nên tích bằng $0$. Sau đó ta khai triển tích. Khi đó tích phân Hermite dùng được cho các số mũ mới. Chúng là các số đại số thay cho các số nguyên.
 
 ::: theorem thm:dliu-pi (Định lý Lindemann về $\pi$) {lean="none: not in the pinned Mathlib, which has irrational_pi; later versions have Real.transcendental_pi"}
 Số $\pi$ siêu việt.

@@ -5,4 +5,4 @@
 'conjugate coefficients': 'hệ số liên hợp'
 'conjugate exponents': 'số mũ liên hợp'
 alt:
-  t8-dlwt-reduction: "Ba ô từ trên xuống dưới: A = 1 - căn 2 [căn 2], B = 1 - 2 [2 căn 2], C = 5 - 2 [2 căn 2] - 2 [-2 căn 2]. Mũi tên từ A đến B có thừa số 1 + căn 2 [căn 2], mũi tên từ B đến C có thừa số 1 - 2 [-2 căn 2]. Các dòng chữ bên phải: hệ số trong Q(căn 2); hệ số trong Q; C là đầy đủ."
+  t8-dlwt-reduction: "Ba ô từ trên xuống dưới: A = 1 - căn 2 [căn 2], B = 1 - 2 [2 căn 2], C = 5 - 2 [2 căn 2] - 2 [-2 căn 2]. Mũi tên từ A đến B có thừa số 1 + căn 2 [căn 2] và dòng chữ hệ số liên hợp, mũi tên từ B đến C có thừa số 1 - 2 [-2 căn 2] và dòng chữ số mũ liên hợp. Các dòng chữ bên phải các ô: hệ số trong Q(căn 2); hệ số trong Q; C là đầy đủ."
