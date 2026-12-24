@@ -1,0 +1,12 @@
+key: simons1968
+type: article
+authors: [James Simons]
+title: Minimal varieties in Riemannian manifolds
+journal: Annals of Mathematics, second series
+volume: 88
+number: 1
+year: 1968
+pages: 62-105
+doi: 10.2307/1970556
+open: false
+note: Computes the Laplacian of the second fundamental form of a minimal submanifold, and shows that stable minimal hypercones are flat in low dimensions.
