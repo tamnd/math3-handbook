@@ -1630,6 +1630,8 @@ symbols:
         meaning: a divisor on a smooth projective curve
       - scope: T3/04-characters-l-functions
         meaning: a fundamental discriminant, the modulus of chi_D with a sign
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the product of all the numbers D_i'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2069,6 +2071,8 @@ symbols:
         scope: F1/10-cardinality
       - meaning: K \prec f when f is in C_c(X), 0 <= f <= 1 and f = 1 on K; f \prec U when f is in C_c(X), 0 <= f <= 1 and supp f lies in U
         scope: N6/12-riesz-representation
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'z has a smaller real part than w, or the same real part and a smaller imaginary part'
   - latex: '\forall .'
     meaning: for all, the universal quantifier
     concept: universal-quantifier
@@ -6348,6 +6352,8 @@ symbols:
     local:
       - scope: C4/11-stochastic-gradient
         meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the auxiliary polynomial that belongs to the exponent \alpha_i'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -6444,6 +6450,8 @@ symbols:
     local:
       - scope: N11/10-krylov-safonov
         meaning: the derivative of F in the entry ij of its matrix, as F_{ij}
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the sum of f_i and all its derivatives, as F_i'
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -6460,6 +6468,8 @@ symbols:
         meaning: 'the periodogram of the first N terms of a sequence, as I_N(x)'
       - meaning: 'the s-energy of a finite measure \mu, as I_s(\mu)'
         scope: N20
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'Hermite''s integral of e^(t-u) f_i(u) over the segment from 0 to t, as I_i(t)'
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -6655,6 +6665,8 @@ symbols:
         meaning: the smallest polynomial for p vanishing moments, as B_p
       - scope: G9/07-handle-decompositions
         meaning: 'the belt sphere B_\alpha of the handle \alpha'
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the formal sum B with the automorphism \rho applied to its exponents, as B_\rho'
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -6792,6 +6804,9 @@ symbols:
     meaning: the Cook's distance of observation i
     concept: cooks-distance
     volume: P2
+    local:
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the product of the numbers l\alpha_i - l\alpha_k over the k different from i'
   - latex: '\operatorname{TSS}'
     meaning: the total sum of squares, the sum of the squared deviations of the responses from their mean
     volume: P2
@@ -6982,6 +6997,8 @@ symbols:
         meaning: the evaluation morphism of an internal hom or of an exponential object
       - scope: G5
         meaning: the evaluation H^n(C; G) -> Hom(H_n(C), G), ev[phi]([z]) = phi(z)
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the value of a formal sum A of exponentials, as \operatorname{ev}(A)'
   - latex: '\hat{f}'
     meaning: the map of the exponential law that sends x to the map y to f(x, y)
     concept: evaluation-map
@@ -7792,6 +7809,8 @@ symbols:
         meaning: the ring of the formal sums of the e^mu with weights bounded above
       - scope: G17/05-ends-of-groups
         meaning: a nested set of cuts of a graph that contains the complement of each member
+      - scope: T8/04-lindemann-weierstrass
+        meaning: 'the ring of the formal sums of exponentials with complex exponents and coefficients'
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -15539,3 +15558,16 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
+  # T8 Diophantine Approximation, Chapter 4
+  - latex: 'J_i'
+    meaning: 'the sum of \beta_k I_i(\alpha_k) over k, for the exponents \alpha_k and the coefficients \beta_k of a formal sum'
+    concept: lindemann-weierstrass-theorem
+    volume: T8
+  - latex: '[\alpha]'
+    meaning: 'the formal exponential with the exponent \alpha, an element of the ring \mathcal{E} of the formal sums'
+    concept: exponential-sum-algebraic
+    volume: T8
+  - latex: 'A^\sigma'
+    meaning: 'the formal sum A of exponentials with the automorphism \sigma applied to its coefficients'
+    concept: exponential-sum-algebraic
+    volume: T8

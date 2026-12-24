@@ -3658,3 +3658,38 @@
     en: [measures of transcendence]
   home: T8/03-liouville-e-pi/08-dliu-classes
   prerequisites: [transcendental-number, irrationality-measure]
+# T8 Diophantine Approximation, Chapter 4
+- id: lindemann-weierstrass-theorem
+  term:
+    en: Lindemann-Weierstrass theorem
+    vi: định lý Lindemann-Weierstrass
+  home: T8/04-lindemann-weierstrass/01-dlwt-opening
+  prerequisites: [algebraically-independent, transcendental-number, algebraic-number]
+- id: exponential-sum-algebraic
+  term:
+    en: exponential sum with algebraic coefficients
+    vi: tổng các hàm mũ với hệ số đại số
+  forms:
+    en: [exponential sums with algebraic coefficients]
+  home: T8/04-lindemann-weierstrass/02-dlwt-ring
+  prerequisites: [algebraic-number, complex-exponential]
+- id: siegel-e-function
+  term:
+    en: E-function
+    vi: hàm E
+  forms:
+    en: [E-functions]
+  home: T8/04-lindemann-weierstrass/07-dlwt-e-functions
+  prerequisites: [number-field]
+- id: siegel-shidlovskii-theorem
+  term:
+    en: Siegel-Shidlovskii theorem
+    vi: định lý Siegel-Shidlovskii
+  home: T8/04-lindemann-weierstrass/07-dlwt-e-functions
+  prerequisites: [siegel-e-function, algebraically-independent]
+- id: schanuel-conjecture
+  term:
+    en: Schanuel's conjecture
+    vi: giả thuyết Schanuel
+  home: T8/04-lindemann-weierstrass/08-dlwt-schanuel
+  prerequisites: [algebraically-independent, transcendence-degree, complex-exponential]
