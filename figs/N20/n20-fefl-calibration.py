@@ -1,7 +1,7 @@
 """N20, Chapter 9, fig:fefl-calibration. A flat disc and a dome from the side, with the constant vertical field.
 
-The dome is part of a sphere through the unit circle. The program checks by integration that the flux through the dome is pi, and that its area is
-larger.
+The dome is part of a sphere through the unit circle. The program checks by integration that the flux through the dome is pi, and that
+its area is larger.
 """
 
 import math

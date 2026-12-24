@@ -59,7 +59,7 @@ def draw(one, two):
         one.path(ellipse(y, 0, 7), closed=True, color="ink", width=1.2)
     one.path(SIDE, color="series1", width=1.4)
     one.path(SIDE * (-1, 1), color="series1", width=1.4)
-    one.segment((1.3, -0.5), (1.3, 0.5), color="muted", width=0.7, both=False)
+    one.segment((1.3, -0.5), (1.3, 0.5), color="muted", width=0.7)
     one.tick((1.3, -0.5), (1, 0), color="muted")
     one.tick((1.3, 0.5), (1, 0), color="muted")
     one.label((1.3, 0), "h", pos="right", gap=4)

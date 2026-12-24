@@ -44,8 +44,8 @@ assert np.abs(np.diff(G)).sum() <= np.hypot(*np.diff(CURVE, axis=0)[inside].T).s
 assert np.isclose(value(0.0), 1.0, atol=1e-9)
 ALT = ("Two panels. (a) A curve that runs to the right, turns back, and runs to the right again. Below it is a horizontal axis. Over "
        "the place y prime it has three points with the signs plus, minus and plus, and over the place y one point with the sign "
-       "plus. A shaded disc is drawn around the upper left point. (b) A graph that is zero, rises steeply to the height one at y prime, and "
-       "falls to zero again.")
+       "plus. A shaded disc is drawn around the upper left point. (b) A graph that is zero, rises steeply to the height one at y "
+       "prime, and falls to zero again.")
 
 
 @figure("n20-fefl-slices", size=(FULL * 0.95, 2.5), panels=2, share=False, ratios=[1, 1], alt=ALT)
@@ -62,7 +62,8 @@ def draw(one, two):
             p = (y, 0.8 * s)
             one.point(p, color="series2", r=2.0)
             one.label(p, "+" if sign > 0 else "-", pos="above left" if sign > 0 else "above right", color="series2", gap=4)
-    two.axes(-1.7, 1.7, 0, 1.5, xlabel="", ylabel=r"T_y(\varphi)", xticks=(0,), xticklabels=("y'",), yticks=(), over=0.25, zero="", origin=(-1.7, 0))
+    two.axes(-1.7, 1.7, 0, 1.5, xlabel="", ylabel=r"T_y(\varphi)", xticks=(0,), xticklabels=("y'",), yticks=(),
+             over=0.25, zero="", origin=(-1.7, 0))
     two.path(np.stack([Y, 1.5 * G], axis=1), color="series1", width=1.4)
     two.segment((0, 0), (0, 1.5), color="muted", width=0.6, dash="dashed")
     two.point((0, 1.5), color="series2", r=1.8)
