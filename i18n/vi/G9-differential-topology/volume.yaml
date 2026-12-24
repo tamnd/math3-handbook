@@ -2,7 +2,7 @@ code: G9
 title: "Tôpô vi phân"
 slug: differential-topology
 level: graduate
-budget: 405
+budget: 507
 prerequisites: [G4, G5]
 lean_lib: G9
 chapters:
@@ -18,6 +18,6 @@ chapters:
   - 10-exotic-spheres
   - 11-immersions-h-principle
 source: content/G9-differential-topology/volume.yaml
-source_hash: "cdcc2f28"
+source_hash: "ff80962b"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="140.47pt" viewBox="0 0 302.5 140.47">
 <!-- figure t8-dlwt-product from figs/T8/t8-dlwt-product.py, function plot; fig:dlwt-product -->
-<metadata id="m3-figure">{"name": "t8-dlwt-product", "source": "figs/T8/t8-dlwt-product.py", "function": "plot", "labels": ["fig:dlwt-product"], "sha256": "def2d5897d0d49addd9a06d05700691d670cb1fea6c00314dcbbe39cd9a6123f", "alt": "A table with the rows [0], [sqrt 2], [-sqrt 2] and the columns [sqrt 2] and -[0]. The cells are [sqrt 2], -[0]; [2 sqrt 2], -[sqrt 2]; [0], -[-sqrt 2]. The cells [sqrt 2] and -[sqrt 2] have a circle, the cells [0] and -[0] a square. The cells [2 sqrt 2] and -[-sqrt 2] are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dlwt-product", "source": "figs/T8/t8-dlwt-product.py", "function": "plot", "labels": ["fig:dlwt-product"], "sha256": "c8979433833ec461687626da1f39fc02d0cd9e0256a14fcebf7fedcdeb0c2345", "alt": "A table with the rows [0], [sqrt 2], [-sqrt 2] and the columns [sqrt 2] and -[0]. The cells are [sqrt 2], -[0]; [2 sqrt 2], -[sqrt 2]; [0], -[-sqrt 2]. The cells [sqrt 2] and -[sqrt 2] have a circle, the cells [0] and -[0] a small upright rectangle. The cells [2 sqrt 2] and -[-sqrt 2] are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

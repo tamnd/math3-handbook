@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.7pt" height="169.27pt" viewBox="0 0 363.7 169.27">
 <!-- figure t8-dlwt-reduction from figs/T8/t8-dlwt-reduction.py, function plot; fig:dlwt-reduction -->
-<metadata id="m3-figure">{"name": "t8-dlwt-reduction", "source": "figs/T8/t8-dlwt-reduction.py", "function": "plot", "labels": ["fig:dlwt-reduction"], "sha256": "0dcffdc3f2a5d253dfb117112f56592a81dfa8db112ea9df42bd7ddd833b01f9", "alt": "Three boxes from top to bottom: A = 1 - sqrt 2 [sqrt 2], B = 1 - 2 [2 sqrt 2], C = 5 - 2 [2 sqrt 2] - 2 [-2 sqrt 2]. The arrow from A to B has the factor 1 + sqrt 2 [sqrt 2], the arrow from B to C has the factor 1 - 2 [-2 sqrt 2]. Texts at the right: coefficients in Q(sqrt 2); rational coefficients; rational coefficients and complete exponents."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dlwt-reduction", "source": "figs/T8/t8-dlwt-reduction.py", "function": "plot", "labels": ["fig:dlwt-reduction"], "sha256": "f2f5be2612b02435351c73028f80b55b0d52d60449d82b941b5116dd4d38b163", "alt": "Three boxes from top to bottom: A = 1 - sqrt 2 [sqrt 2], B = 1 - 2 [2 sqrt 2], C = 5 - 2 [2 sqrt 2] - 2 [-2 sqrt 2]. The arrow from A to B has the factor 1 + sqrt 2 [sqrt 2] and the text conjugate coefficients, the arrow from B to C has the factor 1 - 2 [-2 sqrt 2] and the text conjugate exponents. Texts at the right of the boxes: coefficients in Q(sqrt 2); coefficients in Q; C is complete."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

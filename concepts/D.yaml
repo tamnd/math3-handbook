@@ -6128,3 +6128,66 @@
     vi: phương pháp nửa xác định
   home: D7/10-flag-algebras/05-flga-semidefinite
   prerequisites: [flag-algebra, positive-semidefinite]
+
+# D14 Computational Complexity
+# Chapter 1 Turing machines, time and the hierarchy theorems
+- id: multitape-time-class
+  term:
+    en: class DTIME
+    vi: lớp DTIME
+  home: D14/01-time-hierarchy/02-tihi-machines
+  prerequisites: [multitape-turing-machine, time-complexity]
+- id: linear-speedup-theorem
+  term:
+    en: linear speedup theorem
+    vi: định lý tăng tốc tuyến tính
+  home: D14/01-time-hierarchy/02-tihi-machines
+  prerequisites: [multitape-time-class]
+- id: time-constructible-function
+  term:
+    en: time-constructible function
+    vi: hàm dựng được theo thời gian
+  forms:
+    en: [time-constructible, time-constructible functions]
+    vi: [dựng được theo thời gian, các hàm dựng được theo thời gian]
+  home: D14/01-time-hierarchy/03-tihi-clocks
+  prerequisites: [multitape-time-class]
+- id: oblivious-turing-machine
+  term:
+    en: oblivious Turing machine
+    vi: máy Turing có đầu đọc không phụ thuộc đầu vào
+  forms:
+    en: [oblivious machine, oblivious machines, oblivious Turing machines]
+    vi: [máy lãng quên, các máy lãng quên]
+  home: D14/01-time-hierarchy/04-tihi-universal
+  prerequisites: [multitape-turing-machine]
+- id: time-hierarchy-theorem
+  term:
+    en: time hierarchy theorem
+    vi: định lý phân cấp thời gian
+  home: D14/01-time-hierarchy/05-tihi-hierarchy
+  prerequisites: [time-constructible-function, universal-turing-machine, diagonal-argument]
+- id: complexity-class-exp
+  term:
+    en: class EXP
+    vi: lớp EXP
+  home: D14/01-time-hierarchy/05-tihi-hierarchy
+  prerequisites: [multitape-time-class]
+- id: ntime-class
+  term:
+    en: class NTIME
+    vi: lớp NTIME
+  home: D14/01-time-hierarchy/06-tihi-ntime
+  prerequisites: [multitape-time-class, complexity-class-np]
+- id: gap-theorem-complexity
+  term:
+    en: gap theorem of Borodin
+    vi: định lý khoảng trống của Borodin
+  home: D14/01-time-hierarchy/07-tihi-gap
+  prerequisites: [multitape-time-class, computable-function]
+- id: padding-argument
+  term:
+    en: padding argument
+    vi: phương pháp chèn thêm ký hiệu
+  home: D14/01-time-hierarchy/08-tihi-padding
+  prerequisites: [ntime-class, complexity-class-exp]

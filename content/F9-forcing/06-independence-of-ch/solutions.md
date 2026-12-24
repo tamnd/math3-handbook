@@ -27,7 +27,7 @@ title: Solutions
 
 ::: answer chk:cnch-theorem
 1. $M[G]$ is a model of ZFC with the same cardinals as $M$, and $2^{\aleph_0} \ge \aleph_2$ is true in it. Even $2^{\aleph_0} \ge \aleph_7$ is true, since the $\aleph_7$ reals of $M$ are still there. So CH is false in $M[G]$, as it was in $M$.
-2. It needs relativization and absoluteness (Sections 1.2 to 1.5), countable transitive models (Section 1.7), posets and generic filters (Chapter 4), names, the forcing theorem and the step to consistency (Chapter 5), and Sections 6.1 to 6.3. It does not need Chapters 2 and 3. The model $\mathbf{L}$ is only used for the other half.
+2. It needs relativization and absoluteness (Sections 1.2 to 1.5), countable transitive models (Section 1.7), and posets and generic filters (Chapter 4). It also needs names, the forcing theorem and the step to consistency (Chapter 5), and Sections 6.1 to 6.3. It does not need Chapters 2 and 3. The model $\mathbf{L}$ is only used for the other half.
 3. The reals of $M[G]$ are countable for us, because we have a list of them outside of $M[G]$. The sentence $2^{\aleph_0} \ge \aleph_2$ says that $M[G]$ itself contains no list of its reals of length $\omega_1$.
 4. They are not the same. The second one is true, since "CH or $\neg$CH" is a logical truth. The first one is false if ZF is consistent, by @thm:cnch-independence.
 :::

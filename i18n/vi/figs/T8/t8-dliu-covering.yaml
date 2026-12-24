@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dliu-covering.py in Vietnamese.
+alt:
+  t8-dliu-covering: "Hai hình con cho n = 3 và n = 4. Mỗi hình con có một hàng cho mỗi q từ 2 đến 8, với các khoảng ngắn quanh các phân số p/q trong [0, 1], và một hàng cuối với hợp của mọi khoảng đó. Với n = 3, hợp này phủ phần lớn [0, 1]. Với n = 4, các khoảng ngắn hơn nhiều, và còn lại những chỗ trống lớn."
