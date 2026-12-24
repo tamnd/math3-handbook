@@ -12080,6 +12080,104 @@
   home: G17/09-cat-zero-spaces/08-catz-groups
   prerequisites: [cat-zero-space, geometric-action]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 10: Mapping class groups.
+- id: isotopy-of-curves
+  term:
+    en: isotopy of curves
+    vi: phép đẳng luân của các đường cong
+  forms:
+    en: [isotopies of curves, isotopic curves]
+    vi: [các phép đẳng luân của các đường cong]
+  home: G17/10-mapping-class-groups/02-mcgs-curves
+  prerequisites: [homotopy, ambient-isotopy]
+  mathlib: none
+- id: geometric-intersection-number
+  term:
+    en: geometric intersection number
+    vi: số giao hình học
+  forms:
+    en: [geometric intersection numbers]
+    vi: [các số giao hình học]
+  home: G17/10-mapping-class-groups/02-mcgs-curves
+  prerequisites: [isotopy-of-curves]
+  mathlib: none
+- id: bigon-criterion
+  term:
+    en: bigon criterion
+    vi: tiêu chuẩn đa giác hai đỉnh
+  home: G17/10-mapping-class-groups/02-mcgs-curves
+  prerequisites: [geometric-intersection-number, universal-cover]
+  mathlib: none
+- id: mapping-class-group
+  term:
+    en: mapping class group
+    vi: nhóm lớp ánh xạ
+  forms:
+    en: [mapping class groups]
+    vi: [các nhóm lớp ánh xạ]
+  home: G17/10-mapping-class-groups/03-mcgs-definition
+  prerequisites: [isotopy-of-curves, homeomorphism, genus-of-surface]
+  mathlib: none
+- id: dehn-twist
+  term:
+    en: Dehn twist
+    vi: phép xoắn Dehn
+  forms:
+    en: [Dehn twists]
+    vi: [các phép xoắn Dehn]
+  home: G17/10-mapping-class-groups/04-mcgs-twists
+  prerequisites: [mapping-class-group, geometric-intersection-number]
+  mathlib: none
+- id: lantern-relation
+  term:
+    en: lantern relation
+    vi: hệ thức đèn lồng
+  forms:
+    en: [lantern relations]
+    vi: [các hệ thức đèn lồng]
+  home: G17/10-mapping-class-groups/06-mcgs-lantern
+  prerequisites: [dehn-twist]
+  mathlib: none
+- id: torelli-group
+  term:
+    en: Torelli group
+    vi: nhóm Torelli
+  forms:
+    en: [Torelli groups]
+    vi: [các nhóm Torelli]
+  home: G17/10-mapping-class-groups/07-mcgs-homology
+  prerequisites: [mapping-class-group, singular-homology]
+  mathlib: none
+- id: arc-graph
+  term:
+    en: arc graph
+    vi: đồ thị cung
+  forms:
+    en: [arc graphs]
+    vi: [các đồ thị cung]
+  home: G17/10-mapping-class-groups/08-mcgs-graphs
+  prerequisites: [mapping-class-group, slim-triangle]
+  mathlib: none
+- id: curve-graph
+  term:
+    en: curve graph
+    vi: đồ thị đường cong
+  forms:
+    en: [curve graphs]
+    vi: [các đồ thị đường cong]
+  home: G17/10-mapping-class-groups/08-mcgs-graphs
+  prerequisites: [geometric-intersection-number, gromov-hyperbolic-space]
+  mathlib: none
+- id: pseudo-anosov-class
+  term:
+    en: pseudo-Anosov mapping class
+    vi: lớp ánh xạ giả Anosov
+  forms:
+    en: [pseudo-Anosov mapping classes, pseudo-Anosov, pseudo-Anosov class, pseudo-Anosov classes]
+    vi: [các lớp ánh xạ giả Anosov, giả Anosov]
+  home: G17/10-mapping-class-groups/09-mcgs-classification
+  prerequisites: [mapping-class-group]
+  mathlib: none
 # G9 Differential Topology, Chapter 7: Handle decompositions.
 - id: handle-of-index
   term:
