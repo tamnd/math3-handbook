@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Berezin, Li và Yau"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/08-trid-li-yau.md
-source_hash: "b8377bcb"
+source_hash: "b35d0e10"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Tổng $\sum_{k \le N} \lambda_k$ (nét liền) so với @eq:trid-li-yau (nét �
 
 Vì $\lambda_N$ ít nhất bằng trung bình cộng của $\lambda_1, \ldots, \lambda_N$ nên @eq:trid-li-yau chặn dưới $\lambda_N$ bởi $\frac{n}{n + 2}$ nhân với giá trị tiệm cận của nó theo định luật Weyl. Pólya phỏng đoán rằng có thể bỏ thừa số này:
 $$ \lambda_k \ge 4\pi^2 \Big( \frac{k}{\omega_n |U|} \Big)^{2/n} \qquad \text{với mọi } k \ge 1 . $$ {#eq:trid-polya}
-Ông chứng minh điều đó cho các miền lát được mặt phẳng [@polya1961]. Phỏng đoán được chứng minh cho các hình cầu năm 2023 [@filonovlevitinpolterovichsher2023], còn trong trường hợp tổng quát thì vẫn chưa có lời giải. Với hình tròn đơn vị, nó trở thành $\lambda_k \ge 4k$ (@fig:trid-polya).
+Ông chứng minh điều đó cho các miền lát được mặt phẳng [@polya1961]. Phỏng đoán được chứng minh cho các hình cầu năm 2023 [@filonovlevitinpolterovichsher2023]. Trong trường hợp tổng quát, tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt. Một bản thảo của Q. Tang và Z. Wang, đề ngày 9 tháng 10 năm 2026, khẳng định phỏng đoán cho mọi miền đơn liên bị chặn trong mặt phẳng [@tangwang2026]. Bản thảo này chưa được bình duyệt vào lúc viết, và chương này không dùng nó. Với hình tròn đơn vị, nó trở thành $\lambda_k \ge 4k$ (@fig:trid-polya).
 
 ::: figure fig:trid-polya {fig=n12-trid-polya width=0.95}
 (a) Các trị riêng $\lambda_k$ của hình tròn đơn vị (chấm) so với cận Pólya $4k$ (nét liền) và cận $2k$ từ @eq:trid-li-yau (nét đứt). (b) Tỉ số $\lambda_k / (4k)$ luôn lớn hơn $1$.

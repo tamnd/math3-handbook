@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure t8-dliu-baire from figs/T8/t8-dliu-baire.py, function plot; fig:dliu-baire -->
-<metadata id="m3-figure">{"name": "t8-dliu-baire", "source": "figs/T8/t8-dliu-baire.py", "function": "plot", "labels": ["fig:dliu-baire"], "sha256": "d647fb3b6ae2162f955bba64991f14770327422deadf217dbd182e71e49bb2fb", "alt": "Three strips over the interval from 0 to 1, for n = 3, 4 and 6. The filled parts belong to intervals around fractions with denominators up to 30. The first strip is almost full, the second one is about one third full, and in the third one only thin lines remain, but they are spread over the whole strip."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dliu-baire", "source": "figs/T8/t8-dliu-baire.py", "function": "plot", "labels": ["fig:dliu-baire"], "sha256": "9ac2b30bf18bd270cd572e640dacd27b9daf1bdc2ff811bb3bd93e9603468720", "alt": "Three strips over the interval from 0 to 1, for n = 3, 4 and 6. The filled parts belong to intervals around fractions with denominators up to 30. The first strip is almost full, the second one is about one third full, and in the third one only narrow blocks at 0, 1/2 and 1 and thin lines remain, but the lines are spread over the whole strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

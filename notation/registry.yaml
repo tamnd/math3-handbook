@@ -167,6 +167,8 @@ symbols:
       - scope: N20/08-currents
         meaning: 'the comass of an m-covector \varphi, as \lVert \varphi \rVert, the mass norm of an m-vector \xi, as \lVert \xi \rVert, and the mass measure of a current T, as \lVert T \rVert'
         concept: comass
+      - scope: F9/05-forcing-theorem
+        meaning: 'the Boolean value of a sentence \varphi of the forcing language, as \lVert \varphi \rVert'
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -1355,6 +1357,8 @@ symbols:
     volume: S22
     concept: data-residual
     local:
+      - scope: D14/01-time-hierarchy
+        meaning: the excess of the zone i, in the simulation of Hennie and Stearns
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
@@ -1478,6 +1482,8 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - meaning: the mean of a loop \gamma in a vector space, as \overline{\gamma}
+        scope: G9/11-immersions-h-principle
       - meaning: the complement of a graph G, as \overline{G}
         scope: D1
       - meaning: the block of digits that repeats in a repeating decimal, as 0.\overline{3}
@@ -2220,6 +2226,8 @@ symbols:
         meaning: the identity element of the Weyl group
       - scope: G12
         meaning: 'the neutral element of a Lie group'
+      - scope: D7/10-flag-algebras
+        meaning: 'the flag with one root and one more vertex, adjacent to the root'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -3176,6 +3184,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: A9
         meaning: the Kostant partition function, the number of ways to write gamma as a sum of positive roots, as p(gamma)
+      - scope: D7/10-flag-algebras
+        meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -3429,6 +3439,8 @@ symbols:
         meaning: 'the square root of the norm of the sum of the mean squares of random matrices'
       - scope: F9
         meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta > \omega'
+      - scope: D7/10-flag-algebras
+        meaning: 'a type, a graph with the vertices 1, ..., k'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -4037,6 +4049,8 @@ symbols:
         meaning: the valuation of an element x of a nonarchimedean valued field, minus the logarithm of its size
       - scope: A7/10-valuations-dedekind
         meaning: the value of a nonzero element of a field under a valuation v, with v(0) = \infty
+      - scope: D7/10-flag-algebras
+        meaning: 'the value of a graph L in a certificate, as v(L)'
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -4720,6 +4734,8 @@ symbols:
         meaning: the constant in the product of Riemann's xi function over its zeros, about -0.0231
       - scope: G12/11-noncompact-groups
         meaning: 'the smallest standard parabolic subgroup MAN'
+      - scope: D7/10-flag-algebras
+        meaning: 'the bound of a certificate, the largest value v(L)'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -6836,6 +6852,8 @@ symbols:
     local:
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the product of the numbers l\alpha_i - l\alpha_k over the k different from i'
+      - scope: D7/10-flag-algebras
+        meaning: 'the graph on three vertices with i edges'
   - latex: '\operatorname{TSS}'
     meaning: the total sum of squares, the sum of the squared deviations of the responses from their mean
     volume: P2
@@ -7358,6 +7376,8 @@ symbols:
         meaning: 'the outside rate of a station in a network'
       - scope: D5/07-reed-solomon-bch
         meaning: 'the points of a Reed-Solomon code'
+      - scope: D7/10-flag-algebras
+        meaning: 'the flags of size 3 with one root'
   - latex: '\operatorname{SST}'
     meaning: the total sum of squares about the grand mean
     concept: between-group-sum-of-squares
@@ -7736,10 +7756,16 @@ symbols:
     meaning: the world w forces the formula A in a Kripke model
     concept: kripke-model
     volume: F7
+    local:
+      - scope: F9/05-forcing-theorem
+        meaning: 'the condition p forces the sentence \varphi, which is then true in each generic extension by a filter that contains p'
   - latex: '. \nVdash .'
     meaning: the world w does not force the formula A
     concept: kripke-model
     volume: F7
+    local:
+      - scope: F9/05-forcing-theorem
+        meaning: 'the condition p does not force the sentence \varphi'
   - latex: '.^{\mathrm{N}}'
     meaning: the negative translation of a formula or of a set of formulas
     concept: negative-translation
@@ -7797,6 +7823,8 @@ symbols:
         scope: F7/06-girard-normalization
       - meaning: the set that the set model gives to a type at an environment
         scope: F7/13-strength
+      - meaning: the average of a flag, or of a combination of flags, of a type sigma, as [\![F]\!]_\sigma
+        scope: D7/10-flag-algebras
   # F7 Type Theory, Chapter 6
   - latex: '\mathrm{SN}'
     meaning: the set of the strongly normalizing terms
@@ -10671,6 +10699,8 @@ symbols:
         meaning: 'half the sum of the positive roots of a compact Lie group'
       - scope: G12/11-noncompact-groups
         meaning: 'half the sum of the positive restricted roots with their multiplicities'
+      - scope: D7/10-flag-algebras
+        meaning: 'the edge density, of a graph or of a limit'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -12502,6 +12532,8 @@ symbols:
     local:
       - scope: G7/08-divisors-riemann-roch
         meaning: the repartitions of a curve, the families (r_p) of rational functions, almost all regular at p
+      - scope: G9/11-immersions-h-principle
+        meaning: a partial differential relation of first order, a subset of the jets J^1(M, N)
   - latex: '\mathcal{R}(.)'
     meaning: the families (r_p) in R of order at least -D(p) at each point p, for a divisor D
     concept: laurent-tail-divisor
@@ -13535,6 +13567,8 @@ symbols:
     local:
       - scope: G13
         meaning: a second sheaf on a topological space or a scheme
+      - scope: D7/10-flag-algebras
+        meaning: 'the class of graphs, closed under isomorphism and induced subgraphs'
   - latex: 'C^\bullet'
     meaning: 'a cochain complex, with the objects C^i and the differentials d^i'
     volume: A10
@@ -15065,6 +15099,9 @@ symbols:
     meaning: the r-jet of a smooth map f, as a map from its domain to the manifold of jets
     concept: jet-of-map
     volume: G9
+  - latex: '\operatorname{tn}(.)'
+    meaning: the turning number of a closed regular curve in the plane, the number of turns of its tangent
+    volume: G9
   # G12 Lie Groups, Chapter 11
   - latex: '\kappa_\theta'
     meaning: 'the form -\kappa(X, \theta Y) of a Cartan involution, an inner product'
@@ -15641,3 +15678,81 @@ symbols:
     meaning: the twisted sphere \Sigma_\varphi, two discs glued by a diffeomorphism \varphi of the boundary sphere; also \Sigma_E, the boundary of the plumbing along E_8
     concept: twisted-sphere
     volume: G9
+  # D7 Extremal Combinatorics, Chapter 10
+  - latex: '\mathcal{F}^\sigma_\ell'
+    meaning: 'the flags of size \ell of the type \sigma, up to isomorphism'
+    concept: graph-flag
+    volume: D7
+  - latex: '\mathcal{A}^\sigma'
+    meaning: 'the flag algebra of the type \sigma'
+    concept: flag-algebra
+    volume: D7
+  # F9 Forcing, Chapter 5
+  - latex: 'M^{\mathbb{P}}'
+    meaning: 'the class of the \mathbb{P}-names in the model M'
+    concept: forcing-name
+    volume: F9
+  - latex: '\operatorname{level}(.)'
+    meaning: 'the number of steps of the recursion for the name \tau, an ordinal, as \operatorname{level}(\tau)'
+    concept: forcing-name
+    volume: F9
+  - latex: '\tau_G'
+    meaning: 'the value of the name \tau for the filter G'
+    concept: forcing-name
+    volume: F9
+  - latex: 'M[G]'
+    meaning: 'the generic extension of the model M by the generic filter G, the set of the values of the names in M'
+    concept: generic-extension
+    volume: F9
+  - latex: '\check{x}'
+    meaning: 'the canonical name of the set x of the ground model'
+    concept: check-name
+    volume: F9
+  - latex: '\dot{G}'
+    meaning: 'the name of the generic filter'
+    concept: forcing-name
+    volume: F9
+  - latex: '\operatorname{up}(., .)'
+    meaning: 'the name of the pair of two values, as \operatorname{up}(\sigma, \tau)'
+    concept: forcing-name
+    volume: F9
+  - latex: '\operatorname{op}(., .)'
+    meaning: 'the name of the ordered pair of two values, as \operatorname{op}(\sigma, \tau)'
+    concept: forcing-name
+    volume: F9
+  - latex: '. \Vdash^* .'
+    meaning: 'the forcing relation defined in M by recursion, with names and conditions only'
+    concept: forcing-relation
+    volume: F9
+  # D14 Computational Complexity, Chapter 1
+  - latex: '\mathrm{DTIME}(.)'
+    meaning: the sets that a machine with several tapes decides in time O(T(n)), as \mathrm{DTIME}(T)
+    concept: multitape-time-class
+    volume: D14
+  - latex: '\operatorname{bin}(.)'
+    meaning: the binary numeral of a positive integer m, as \operatorname{bin}(m)
+    volume: D14
+  - latex: '\mathrm{E}'
+    meaning: the sets that a machine decides in time 2^{O(n)}
+    concept: complexity-class-exp
+    volume: D14
+  - latex: '\mathrm{EXP}'
+    meaning: the sets that a machine decides in time 2^{p(n)} for a polynomial p
+    concept: complexity-class-exp
+    volume: D14
+  - latex: 'K_{\mathrm{EXP}}'
+    meaning: the bounded halting problem with the time in binary, which is EXP-complete
+    concept: complexity-class-exp
+    volume: D14
+  - latex: '\mathrm{NTIME}(.)'
+    meaning: the sets that a nondeterministic machine decides in time O(T(n)), as \mathrm{NTIME}(T)
+    concept: ntime-class
+    volume: D14
+  - latex: '\mathrm{NE}'
+    meaning: the sets that a nondeterministic machine decides in time 2^{O(n)}
+    concept: ntime-class
+    volume: D14
+  - latex: '\mathrm{NEXP}'
+    meaning: the sets that a nondeterministic machine decides in time 2^{p(n)} for a polynomial p
+    concept: ntime-class
+    volume: D14

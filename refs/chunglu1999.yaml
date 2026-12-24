@@ -1,0 +1,12 @@
+key: chunglu1999
+type: article
+authors: [F. Chung, L. Lu]
+title: An Upper Bound for the Turán Number t3(n, 4)
+journal: Journal of Combinatorial Theory, Series A
+volume: 87
+number: 2
+year: 1999
+pages: 381-389
+doi: 10.1006/jcta.1998.2961
+open: false
+note: The upper bound (3 + sqrt(17))/12 for the Turán density of the complete 3-uniform hypergraph on 4 vertices.

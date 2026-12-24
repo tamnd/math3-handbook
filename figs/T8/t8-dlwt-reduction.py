@@ -24,9 +24,10 @@ B2 = {-m: x for m, x in B.items()}
 C = product(B, B2)
 assert B == {0: (1, 0), 2: (-2, 0)} and C == {0: (5, 0), 2: (-2, 0), -2: (-2, 0)}
 
-ALT = ("Three boxes from top to bottom: A = 1 - sqrt 2 [sqrt 2], B = 1 - 2 [2 sqrt 2], C = 5 - 2 [2 sqrt 2] - 2 [-2 sqrt 2]. "
-       "The arrow from A to B has the factor 1 + sqrt 2 [sqrt 2], the arrow from B to C has the factor 1 - 2 [-2 sqrt 2]. "
-       "Texts at the right: coefficients in Q(sqrt 2); rational coefficients; rational coefficients and complete exponents.")
+ALT = ("Three boxes from top to bottom: A = 1 - sqrt 2 [sqrt 2], B = 1 - 2 [2 sqrt 2], C = 5 - 2 [2 sqrt 2] - 2 [-2 "
+       "sqrt 2]. The arrow from A to B has the factor 1 + sqrt 2 [sqrt 2] and the text conjugate coefficients, the "
+       "arrow from B to C has the factor 1 - 2 [-2 sqrt 2] and the text conjugate exponents. Texts at the right of "
+       "the boxes: coefficients in Q(sqrt 2); coefficients in Q; C is complete.")
 
 ROWS = [(r"A = 1 - \sqrt2\,[\sqrt2]", r"coefficients in $\mathbb{Q}(\sqrt2)$"),
         (r"B = 1 - 2\,[2\sqrt2]", r"coefficients in $\mathbb{Q}$"),

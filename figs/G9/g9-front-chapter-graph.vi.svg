@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="150.48pt" viewBox="0 0 377.37 150.48">
 <!-- figure g9-front-chapter-graph from figs/G9/g9-front-chapter-graph.py, function chapter_graph; fig:g9-chapter-graph -->
-<metadata id="m3-figure">{"name": "g9-front-chapter-graph", "source": "figs/G9/g9-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:g9-chapter-graph"], "sha256": "f7a84dc48e6cc8366508eccd5ca5440cf7ed23bdbad8c1d089bd727562ec61ef", "alt": "A table with eleven rows, one for each chapter of the book, with its number and a short title. Shaded bands join the rows of each of the four parts: Chapters 1 and 2, 3 and 4, 5 to 8, and 9 to 11. At the right are five columns with the names Milestone, Spheres, To G28, h-principle and One semester. In each column a row has one small square for each section of the chapter, from 7 to 9 squares, and a square is filled when the reading path contains the section. The milestone fills squares 1, 6 and 7 of Chapter 1, the first 6 of Chapter 2, the first 3 of Chapter 4, the first 7 of Chapter 5, the first 5 of Chapter 6, the first 6 of Chapter 7 and the first 7 of Chapter 9. The path to exotic spheres adds square 6 of Chapter 4, squares 1, 2 and 6 of Chapter 8 and all of Chapter 10. The path to G28 fills all squares except those of Chapters 3 and 11. The path of the h-principle fills squares of Chapters 1 and 2, and all of Chapter 11. The course fills most squares of Chapters 1 to 7."}</metadata>
+<metadata id="m3-figure">{"name": "g9-front-chapter-graph", "source": "figs/G9/g9-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:g9-chapter-graph"], "sha256": "75265471424efecd48b0a4e37ed7702ffdaf345cc697560729c42fcb084a3fe9", "alt": "Một bảng có mười một hàng, mỗi hàng dành cho một chương của cuốn sách, với số và tên ngắn của chương. Các dải tô bóng nối các hàng của mỗi phần trong bốn phần: Chương 1 và 2, 3 và 4, 5 đến 8, và 9 đến 11. Bên phải là năm cột với các tên Cột mốc, Mặt cầu lạ, Tới G28, Nguyên lý h và 1 học kỳ. Trong mỗi cột, một hàng có một ô vuông nhỏ cho mỗi mục của chương, từ 7 đến 9 ô, và một ô được tô đậm khi lộ trình đọc chứa mục đó. Cột mốc tô các ô 1, 2, 6 và 7 của Chương 1, 6 ô đầu của Chương 2, 2 ô đầu của Chương 3, các ô 1 đến 4 và ô 8 của Chương 4, 7 ô đầu của Chương 5, 5 ô đầu của Chương 6, 6 ô đầu của Chương 7 và 7 ô đầu của Chương 9. Lộ trình đến các mặt cầu lạ tô thêm các ô 5 đến 7 của Chương 4, các ô 7 và 8 của Chương 7, các ô 1, 2 và 6 của Chương 8 và toàn bộ Chương 10. Lộ trình đến G28 tô mọi ô, trừ các ô của Chương 11 và 5 ô cuối của Chương 3. Lộ trình của nguyên lý h tô một số ô của các Chương 1 và 2, và toàn bộ Chương 11. Khóa học một học kỳ tô phần lớn các ô của các Chương 1 đến 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -230,9 +230,11 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 375.17 -146.67 L 375.71 -146.58 L 376.22 -146.38 L 376.67 -146.04 L 377.01 -145.59 L 377.21 -145.08 L 377.3 -144.54 L 377.3 -113.67 L 377.21 -113.13 L 377.01 -112.62 L 376.67 -112.17 L 376.22 -111.83 L 375.71 -111.63 L 375.17 -111.54 L 6.44 -111.54 L 5.9 -111.63 L 5.39 -111.83 L 4.93 -112.17 L 4.59 -112.62 L 4.39 -113.13 L 4.31 -113.67 L 4.31 -144.54 L 4.39 -145.08 L 4.59 -145.59 L 4.93 -146.04 L 5.39 -146.38 L 5.9 -146.58 L 6.44 -146.67 Z" transform="matrix(0.997, 0, 0, -0.997, -1.774, 1.474)"/>
 </g>
 <g stroke-width="0.399" stroke="#6e962c" stroke-miterlimit="10" transform="matrix(0.997, 0, 0, -0.997, -1.774, 1.474)">
-<path fill="#6e962c" d="M 131.47 -21 L 135.53 -21 L 135.53 -16.95 L 131.47 -16.95 Z"/>
-<g fill="#ffffff">
+<g fill="#6e962c">
+<path d="M 131.47 -21 L 135.53 -21 L 135.53 -16.95 L 131.47 -16.95 Z"/>
 <path d="M 136.15 -21 L 140.2 -21 L 140.2 -16.95 L 136.15 -16.95 Z"/>
+</g>
+<g fill="#ffffff">
 <path d="M 140.86 -21 L 144.88 -21 L 144.88 -16.95 L 140.86 -16.95 Z"/>
 <path d="M 145.53 -21 L 149.56 -21 L 149.56 -16.95 L 145.53 -16.95 Z"/>
 <path d="M 150.21 -21 L 154.26 -21 L 154.26 -16.95 L 150.21 -16.95 Z"/>
@@ -254,8 +256,12 @@
 <path d="M 159.57 -33.22 L 163.62 -33.22 L 163.62 -29.2 L 159.57 -29.2 Z"/>
 <path d="M 164.24 -33.22 L 168.29 -33.22 L 168.29 -29.2 L 164.24 -29.2 Z"/>
 <path d="M 168.95 -33.22 L 172.97 -33.22 L 172.97 -29.2 L 168.95 -29.2 Z"/>
+</g>
+<g fill="#6e962c">
 <path d="M 131.47 -45.47 L 135.53 -45.47 L 135.53 -41.41 L 131.47 -41.41 Z"/>
 <path d="M 136.15 -45.47 L 140.2 -45.47 L 140.2 -41.41 L 136.15 -41.41 Z"/>
+</g>
+<g fill="#ffffff">
 <path d="M 140.86 -45.47 L 144.88 -45.47 L 144.88 -41.41 L 140.86 -41.41 Z"/>
 <path d="M 145.53 -45.47 L 149.56 -45.47 L 149.56 -41.41 L 145.53 -41.41 Z"/>
 <path d="M 150.21 -45.47 L 154.26 -45.47 L 154.26 -41.41 L 150.21 -41.41 Z"/>
@@ -266,15 +272,15 @@
 <path d="M 131.47 -57.71 L 135.53 -57.71 L 135.53 -53.66 L 131.47 -53.66 Z"/>
 <path d="M 136.15 -57.71 L 140.2 -57.71 L 140.2 -53.66 L 136.15 -53.66 Z"/>
 <path d="M 140.86 -57.71 L 144.88 -57.71 L 144.88 -53.66 L 140.86 -53.66 Z"/>
+<path d="M 145.53 -57.71 L 149.56 -57.71 L 149.56 -53.66 L 145.53 -53.66 Z"/>
 </g>
 <g fill="#ffffff">
-<path d="M 145.53 -57.71 L 149.56 -57.71 L 149.56 -53.66 L 145.53 -53.66 Z"/>
 <path d="M 150.21 -57.71 L 154.26 -57.71 L 154.26 -53.66 L 150.21 -53.66 Z"/>
 <path d="M 154.89 -57.71 L 158.94 -57.71 L 158.94 -53.66 L 154.89 -53.66 Z"/>
 <path d="M 159.57 -57.71 L 163.62 -57.71 L 163.62 -53.66 L 159.57 -53.66 Z"/>
-<path d="M 164.24 -57.71 L 168.29 -57.71 L 168.29 -53.66 L 164.24 -53.66 Z"/>
-<path d="M 168.95 -57.71 L 172.97 -57.71 L 172.97 -53.66 L 168.95 -53.66 Z"/>
 </g>
+<path fill="#6e962c" d="M 164.24 -57.71 L 168.29 -57.71 L 168.29 -53.66 L 164.24 -53.66 Z"/>
+<path fill="#ffffff" d="M 168.95 -57.71 L 172.97 -57.71 L 172.97 -53.66 L 168.95 -53.66 Z"/>
 <g fill="#6e962c">
 <path d="M 131.47 -69.93 L 135.53 -69.93 L 135.53 -65.91 L 131.47 -65.91 Z"/>
 <path d="M 136.15 -69.93 L 140.2 -69.93 L 140.2 -65.91 L 136.15 -65.91 Z"/>
@@ -351,9 +357,11 @@
 <path d="M 164.24 -143.38 L 168.29 -143.38 L 168.29 -139.33 L 164.24 -139.33 Z"/>
 <path d="M 168.95 -143.38 L 172.97 -143.38 L 172.97 -139.33 L 168.95 -139.33 Z"/>
 </g>
-<path fill="#6e962c" d="M 180 -21 L 184.06 -21 L 184.06 -16.95 L 180 -16.95 Z"/>
-<g fill="#ffffff">
+<g fill="#6e962c">
+<path d="M 180 -21 L 184.06 -21 L 184.06 -16.95 L 180 -16.95 Z"/>
 <path d="M 184.68 -21 L 188.73 -21 L 188.73 -16.95 L 184.68 -16.95 Z"/>
+</g>
+<g fill="#ffffff">
 <path d="M 189.36 -21 L 193.41 -21 L 193.41 -16.95 L 189.36 -16.95 Z"/>
 <path d="M 194.04 -21 L 198.09 -21 L 198.09 -16.95 L 194.04 -16.95 Z"/>
 <path d="M 198.74 -21 L 202.76 -21 L 202.76 -16.95 L 198.74 -16.95 Z"/>
@@ -375,8 +383,12 @@
 <path d="M 208.1 -33.22 L 212.15 -33.22 L 212.15 -29.2 L 208.1 -29.2 Z"/>
 <path d="M 212.77 -33.22 L 216.82 -33.22 L 216.82 -29.2 L 212.77 -29.2 Z"/>
 <path d="M 217.45 -33.22 L 221.5 -33.22 L 221.5 -29.2 L 217.45 -29.2 Z"/>
+</g>
+<g fill="#6e962c">
 <path d="M 180 -45.47 L 184.06 -45.47 L 184.06 -41.41 L 180 -41.41 Z"/>
 <path d="M 184.68 -45.47 L 188.73 -45.47 L 188.73 -41.41 L 184.68 -41.41 Z"/>
+</g>
+<g fill="#ffffff">
 <path d="M 189.36 -45.47 L 193.41 -45.47 L 193.41 -41.41 L 189.36 -41.41 Z"/>
 <path d="M 194.04 -45.47 L 198.09 -45.47 L 198.09 -41.41 L 194.04 -41.41 Z"/>
 <path d="M 198.74 -45.47 L 202.76 -45.47 L 202.76 -41.41 L 198.74 -41.41 Z"/>
@@ -387,17 +399,13 @@
 <path d="M 180 -57.71 L 184.06 -57.71 L 184.06 -53.66 L 180 -53.66 Z"/>
 <path d="M 184.68 -57.71 L 188.73 -57.71 L 188.73 -53.66 L 184.68 -53.66 Z"/>
 <path d="M 189.36 -57.71 L 193.41 -57.71 L 193.41 -53.66 L 189.36 -53.66 Z"/>
-</g>
-<g fill="#ffffff">
 <path d="M 194.04 -57.71 L 198.09 -57.71 L 198.09 -53.66 L 194.04 -53.66 Z"/>
 <path d="M 198.74 -57.71 L 202.76 -57.71 L 202.76 -53.66 L 198.74 -53.66 Z"/>
-</g>
-<path fill="#6e962c" d="M 203.42 -57.71 L 207.44 -57.71 L 207.44 -53.66 L 203.42 -53.66 Z"/>
-<g fill="#ffffff">
+<path d="M 203.42 -57.71 L 207.44 -57.71 L 207.44 -53.66 L 203.42 -53.66 Z"/>
 <path d="M 208.1 -57.71 L 212.15 -57.71 L 212.15 -53.66 L 208.1 -53.66 Z"/>
 <path d="M 212.77 -57.71 L 216.82 -57.71 L 216.82 -53.66 L 212.77 -53.66 Z"/>
-<path d="M 217.45 -57.71 L 221.5 -57.71 L 221.5 -53.66 L 217.45 -53.66 Z"/>
 </g>
+<path fill="#ffffff" d="M 217.45 -57.71 L 221.5 -57.71 L 221.5 -53.66 L 217.45 -53.66 Z"/>
 <g fill="#6e962c">
 <path d="M 180 -69.93 L 184.06 -69.93 L 184.06 -65.91 L 180 -65.91 Z"/>
 <path d="M 184.68 -69.93 L 188.73 -69.93 L 188.73 -65.91 L 184.68 -65.91 Z"/>
@@ -431,12 +439,10 @@
 <path d="M 194.04 -94.43 L 198.09 -94.43 L 198.09 -90.37 L 194.04 -90.37 Z"/>
 <path d="M 198.74 -94.43 L 202.76 -94.43 L 202.76 -90.37 L 198.74 -90.37 Z"/>
 <path d="M 203.42 -94.43 L 207.44 -94.43 L 207.44 -90.37 L 203.42 -90.37 Z"/>
-</g>
-<g fill="#ffffff">
 <path d="M 208.1 -94.43 L 212.15 -94.43 L 212.15 -90.37 L 208.1 -90.37 Z"/>
 <path d="M 212.77 -94.43 L 216.82 -94.43 L 216.82 -90.37 L 212.77 -90.37 Z"/>
-<path d="M 217.45 -94.43 L 221.5 -94.43 L 221.5 -90.37 L 217.45 -90.37 Z"/>
 </g>
+<path fill="#ffffff" d="M 217.45 -94.43 L 221.5 -94.43 L 221.5 -90.37 L 217.45 -90.37 Z"/>
 <g fill="#6e962c">
 <path d="M 180 -106.64 L 184.06 -106.64 L 184.06 -102.61 L 180 -102.61 Z"/>
 <path d="M 184.68 -106.64 L 188.73 -106.64 L 188.73 -102.61 L 184.68 -102.61 Z"/>
@@ -500,10 +506,10 @@
 <path d="M 256.62 -33.22 L 260.65 -33.22 L 260.65 -29.2 L 256.62 -29.2 Z"/>
 <path d="M 261.3 -33.22 L 265.36 -33.22 L 265.36 -29.2 L 261.3 -29.2 Z"/>
 <path d="M 265.98 -33.22 L 270.03 -33.22 L 270.03 -29.2 L 265.98 -29.2 Z"/>
-</g>
-<g fill="#ffffff">
 <path d="M 228.53 -45.47 L 232.56 -45.47 L 232.56 -41.41 L 228.53 -41.41 Z"/>
 <path d="M 233.21 -45.47 L 237.26 -45.47 L 237.26 -41.41 L 233.21 -41.41 Z"/>
+</g>
+<g fill="#ffffff">
 <path d="M 237.89 -45.47 L 241.94 -45.47 L 241.94 -41.41 L 237.89 -41.41 Z"/>
 <path d="M 242.56 -45.47 L 246.62 -45.47 L 246.62 -41.41 L 242.56 -41.41 Z"/>
 <path d="M 247.24 -45.47 L 251.3 -45.47 L 251.3 -41.41 L 247.24 -41.41 Z"/>

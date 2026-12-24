@@ -1,0 +1,12 @@
+key: bottmilnor1958
+type: article
+authors: [Raoul Bott, John Milnor]
+title: On the parallelizability of the spheres
+journal: Bulletin of the American Mathematical Society
+volume: 64
+number: 3
+year: 1958
+pages: 87-89
+doi: 10.1090/s0002-9904-1958-10166-4
+open: true
+note: Shows with the periodicity theorem of Bott that only the spheres of dimensions 1, 3 and 7 are parallelizable, up to the trivial case of dimension 0.
