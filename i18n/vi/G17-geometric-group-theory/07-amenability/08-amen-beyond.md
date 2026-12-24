@@ -1,7 +1,7 @@
 ---
 title: "Không chỉ có các nhóm con tự do"
 source: content/G17-geometric-group-theory/07-amenability/08-amen-beyond.md
-source_hash: "c4056d4b"
+source_hash: "9878eaef"
 translator: agent
 reviewed_by: ""
 ---

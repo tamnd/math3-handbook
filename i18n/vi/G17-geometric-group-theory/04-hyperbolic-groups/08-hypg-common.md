@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm này có thường gặp không?"
 source: content/G17-geometric-group-theory/04-hyperbolic-groups/08-hypg-common.md
-source_hash: "b3877678"
+source_hash: "4bd31cc9"
 translator: agent
 reviewed_by: ""
 ---
