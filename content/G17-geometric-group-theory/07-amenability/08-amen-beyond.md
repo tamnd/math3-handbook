@@ -31,7 +31,7 @@ Let $H$ be the group of the homeomorphisms of $\mathbb{R}$ that consist of finit
 
 By @prop:amen-local some finitely generated subgroup of $H$ is not amenable either. By @thm:amen-tits none of these groups is a group of matrices over a field of characteristic $0$.
 
-*Thompson's group $F$.* This is the group of the increasing homeomorphisms of $[0, 1]$ with finitely many linear pieces, whose slopes are powers of $2$ and whose breaks are at fractions $m/2^k$. It is finitely generated, it is not elementary amenable [@cannonfloydparry1996, Theorem 4.10], and it has no free subgroup of rank $2$ [@brinsquier1985]. For more than forty years it was an open question whether $F$ is amenable, and there were claims in both directions that failed. A preprint of OpenAI from September 2026 claims that $F$ is not amenable [@openai2026thompson]. Kim and Lodha [@kimlodha2026] and Juschenko [@juschenko2026] wrote shorter versions of the argument. We have not checked the proofs.
+*Thompson's group $F$.* This is the group of the increasing homeomorphisms of $[0, 1]$ with finitely many linear pieces, whose slopes are powers of $2$ and whose breaks are at fractions $m/2^k$. It is finitely generated, it is not elementary amenable [@cannonfloydparry1996, Theorem 4.10], and it has no free subgroup of rank $2$ [@brinsquier1985]. For more than forty years it was an open question whether $F$ is amenable, and there were claims in both directions that failed. A preprint of OpenAI from September 2026 claims that $F$ is not amenable [@openai2026thompson]. Kim and Lodha [@kimlodha2026] and Juschenko [@juschenko2026] wrote shorter versions of the argument. None of these texts is refereed, and we have not checked the proofs.
 
 ## A free group that moves points a little
 

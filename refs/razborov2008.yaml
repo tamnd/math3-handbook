@@ -1,0 +1,12 @@
+key: razborov2008
+type: article
+authors: [A. A. Razborov]
+title: On the Minimal Density of Triangles in Graphs
+journal: Combinatorics, Probability and Computing
+volume: 17
+number: 4
+year: 2008
+pages: 603-618
+doi: 10.1017/S0963548308009085
+open: false
+note: Finds the least density of triangles in graphs of a given edge density.
