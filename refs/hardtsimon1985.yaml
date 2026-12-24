@@ -1,0 +1,11 @@
+key: hardtsimon1985
+type: article
+authors: [Robert Hardt, Leon Simon]
+title: "Area minimizing hypersurfaces with isolated singularities"
+journal: Journal für die reine und angewandte Mathematik
+volume: 362
+year: 1985
+pages: 102-129
+doi: 10.1515/crll.1985.362.102
+open: false
+note: Constructs the smooth minimizers on both sides of a minimizing cone, and removes isolated singular points by a small change of the boundary.

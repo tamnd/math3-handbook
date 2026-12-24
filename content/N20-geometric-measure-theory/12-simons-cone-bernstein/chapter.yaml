@@ -1,0 +1,5 @@
+title: "The Simons cone and the Bernstein problem"
+budget: 40
+concepts: [area-second-variation, stable-minimal-hypersurface, simons-identity, simons-cone, sub-calibration, entire-minimal-graph, bernstein-problem]
+figures: [n20-scon-opening, n20-scon-cone, n20-scon-variation, n20-scon-test, n20-scon-powers, n20-scon-singular, n20-scon-field, n20-scon-foliation, n20-scon-blowdown]
+sources: [giusti1984, maggi2012, dephilippispaolini2009, simon1983a, coldingminicozzi2011, simons1968, bombieri1969, moser1961, bernstein1915, fleming1962, degiorgi1965, almgren1966, federer1970, lawson1972, schoensimonyau1975, hardtsimon1985, smale1993, simon1993, nabervaltorta2020, docarmopeng1979, fischercolbrieschoen1980, chodoshli2023, chodoshli2024, catinomastroliaroncoroni2024, chodoshlimintstryker2026, mazet2024, hongliwang2026, chodoshmantoulidisschulze2026, chodoshmantoulidisschulzewang2025, szekelyhidi2026, mathlib2026]
