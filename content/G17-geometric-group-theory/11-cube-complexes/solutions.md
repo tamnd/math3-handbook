@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:spcc-agol
-1. The first one. Kahn and Markovic use the geometry of $\mathbb{H}^3$. The second step uses that a surface separates $\mathbb{H}^3$, so it also needs the first one. The third and fourth step hold for all hyperbolic groups of the kind that they name.
+1. The first two. Kahn and Markovic use the geometry of $\mathbb{H}^3$, and the second step uses that a surface cuts $\mathbb{H}^3$ into two parts. The third and fourth step hold for all hyperbolic groups of the kind that they name.
 2. By @thm:spcc-agol a subgroup $F$ of finite index is the group of a compact special cube complex. By @cor:spcc-separable $F$ is residually finite. The subgroups of finite index in $F$ also have finite index in $G$, and their intersection is $1$.
 :::
 

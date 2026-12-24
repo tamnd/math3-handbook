@@ -30,10 +30,10 @@ Three squares at a corner, and the link of this corner. (a) The three squares wi
 A cube complex is nonpositively curved exactly if the link of each vertex is flag.
 :::
 
-We prove this for square complexes. For higher dimensions we state it: the source is [@gromov1987], with proofs in [@bridsonhaefliger1999, Theorem II.5.20].
+We prove this for square complexes. For higher dimensions we state it: the source is [@gromov1987], with proofs in [@bridsonhaefliger1999, Theorem II.5.20]. If a cube is glued to itself, first cut each $n$-cube into $2^n$ equal cubes, two times. Then the cubes are embedded, and the condition on the links says the same.
 
 ::: proof
-Let $X$ have dimension at most $2$. If an edge of $X$ lies in no square, attach a square along it by one side. This does not change whether $X$ is nonpositively curved or whether a link is flag, so we may use @thm:catz-link-condition. In the link of a vertex an injective loop with $k$ edges has the length $\frac{k\pi}{2}$. So $X$ is nonpositively curved exactly if no link has an injective loop with $1$, $2$ or $3$ edges.
+Let $X$ have dimension at most $2$. If an edge of $X$ lies in no square, attach a square along it by one side. This does not change whether $X$ is nonpositively curved or whether a link is flag, since the projection of the square to this side makes no path longer. So we may use @thm:catz-link-condition. In the link of a vertex an injective loop with $k$ edges has the length $\frac{k\pi}{2}$. So $X$ is nonpositively curved exactly if no link has an injective loop with $1$, $2$ or $3$ edges.
 
 A loop with one edge is an edge from a vertex to itself. A loop with two edges is a pair of edges with the same ends. A graph is a simplicial complex exactly if it has neither. A loop with three edges in such a graph consists of three vertices that are pairwise joined. The link of a square complex contains no $2$-simplex, so it is a flag complex exactly if there is no such triple.
 :::
@@ -44,11 +44,13 @@ Let $X$ be a cube complex in which each link is flag. Then its universal cover i
 
 ::: proof
 By @thm:spcc-gromov $X$ is nonpositively curved, and it is complete. So @thm:catz-cartan-hadamard applies. A CAT(0) space is contractible along its geodesics, by @prop:catz-geodesics.
+
+This rests on @thm:catz-cartan-hadamard, and in dimension at least $3$ on @thm:spcc-gromov. We stated both without proof. Parts 2 and 3 of @prop:spcc-salvetti rest on them too.
 :::
 
 ::: example ex:spcc-cubes (Four complexes)
 1. The surface of a cube has the link of @fig:spcc-flag (a) at each vertex. It is not nonpositively curved, and the solid cube is.
-2. The torus from one square with the word $[a, b]$ has one vertex. Let $a^+$ and $a^-$ be the oriented edges $a$ and $\bar a$ that start there. The link is the loop $a^+, b^+, a^-, b^-$ with four edges.
+2. The torus from one square with the word $[a, b]$ has one vertex. Let $a^+$ and $a^-$ be the oriented edges $a$ and $\bar a$ that start there (in Section 9.4 the signs are the other way). The link is the loop $a^+, b^+, a^-, b^-$ with four edges.
 3. The *Klein bottle* from one square with the word $a\,a\,b\,b$ has one vertex. At a corner between two sides $s, t$ of the word the oriented edges $\bar s$ and $t$ are joined. So the edges of the link are $a^-a^+$, $a^-b^+$, $b^-b^+$ and $b^-a^+$. They form a loop $a^+, a^-, b^+, b^-$ with four edges, and the link is flag.
 4. Let $T_1$ and $T_2$ be trees. Their product is a square complex with one square for each pair of edges. In the link of $(x, y)$ each edge of $T_1$ at $x$ is joined to each edge of $T_2$ at $y$, and there are no other edges. So all loops have even length, and the length $2$ does not occur. The link is flag.
 :::

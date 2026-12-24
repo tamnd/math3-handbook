@@ -94,7 +94,7 @@ The two edges with the number $i$ are parallel, so there are six hyperplanes $H_
 (a) The six squares of @ex:spcc-genus-two in a row of steps. The numbers name the edges, and edges with the same number and the same arrow are glued. The coloured lines are the hyperplanes. (b) The crossing graph of the hyperplanes is a cycle with six vertices.
 :::
 
-A cube complex is *virtually special* if some finite cover of it is special. Then $\pi_1(X)$ has a subgroup of finite index that is a subgroup of a right-angled Artin group.
+A compact cube complex $X$ is *virtually special* if some finite cover of it is special. Then $\pi_1(X)$ has a subgroup of finite index that is a subgroup of a right-angled Artin group.
 
 ::: check chk:spcc-special
 1. A torus is one square with the word $[a, b]$. Is it special, and what is $\Gamma$?

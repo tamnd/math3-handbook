@@ -38,9 +38,9 @@ Agol obtained more. Each closed aspherical $3$-manifold has a finite cover that 
 
 ## The hypotheses
 
-*Hyperbolic.* @thm:spcc-agol fails without this word. There are simple groups that act properly and cocompactly on a product of trees, as Agol remarks after his theorem. Such a group can be infinite. A simple infinite group has no subgroup of finite index except itself, and it is not residually finite. So by @cor:spcc-separable it is not a subgroup of any $A_\Gamma$.
+*Hyperbolic.* @thm:spcc-agol fails without this word. There are infinite simple groups that act properly and cocompactly on a product of trees, as Agol remarks after his theorem. A simple infinite group has no subgroup of finite index except itself, and it is not residually finite. So by @cor:spcc-separable it is not a subgroup of any $A_\Gamma$.
 
-*Cubes.* Not each hyperbolic group is known to be residually finite. Section 4.8 reports on two texts from 2026 that claim a counterexample, which we have not checked. By @thm:spcc-agol such a group acts properly and cocompactly on no CAT(0) cube complex. Otherwise it has a residually finite subgroup $F$ of finite index. The subgroups of finite index in $F$ also have finite index in $G$, and their intersection is $1$, so $G$ is residually finite.
+*Cubes.* Not each hyperbolic group is known to be residually finite. Section 4.8 reports on texts from 2026 that claim counterexamples, which we have not checked. By @thm:spcc-agol such a group acts properly and cocompactly on no CAT(0) cube complex. Otherwise it has a residually finite subgroup $F$ of finite index. The subgroups of finite index in $F$ also have finite index in $G$, and their intersection is $1$, so $G$ is residually finite.
 
 ::: check chk:spcc-agol
 1. Which of the four steps uses that $M$ has dimension $3$?

@@ -7,7 +7,7 @@ $$ A = \langle a, b, c, d \mid [a, b], \ [b, c], \ [c, d] \rangle $$
 by @prop:cw-presentation. The four letters and the three pairs form the graph of @fig:spcc-opening (a), a path with four vertices. So the graph determines both $S$ and $A$.
 
 ::: example ex:spcc-two-words (Two words)
-1. The word $c\,a\,b\,a^{-1}c^{-1}b^{-1}$ is $1$ in $A$. Since $a$ commutes with $b$, we may exchange $b$ and $a^{-1}$. This gives $c\,a\,a^{-1}b\,c^{-1}b^{-1}$, and after a cancellation $c\,b\,c^{-1}b^{-1}$. This word is a relation.
+1. The word $c\,a\,b\,a^{-1}c^{-1}b^{-1}$ is $1$ in $A$. Since $a$ commutes with $b$, we may exchange $b$ and $a^{-1}$. This gives $c\,a\,a^{-1}b\,c^{-1}b^{-1}$, and after a cancellation $c\,b\,c^{-1}b^{-1}$. This word is the inverse of the relation $[b, c]$.
 2. The word $a\,d\,a^{-1}d^{-1}$ is not $1$ in $A$. Let $F_2$ be the free group on $x, y$. The map $a \mapsto x$, $d \mapsto y$, $b \mapsto 1$, $c \mapsto 1$ sends the three relations to $1$, so it extends to a homomorphism $A \to F_2$ (@thm:pres-dyck). The image of the word is $[x, y] \neq 1$.
 :::
 

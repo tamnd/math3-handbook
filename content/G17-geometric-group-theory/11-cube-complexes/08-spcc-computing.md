@@ -11,7 +11,7 @@ Input: a graph $\Gamma$, an order of the letters, and a word $w$. Output: the no
 2. Look at the letters of $r$ that are joined to all letters before them. Move the first of these in the order of the letters to the output. Repeat this with the rest of $r$ until $r$ is empty.
 :::
 
-*Step 1 is correct.* The word $r$ is reduced at each time. If $rx$ is not reduced, then by @lem:spcc-cancel $r = p\,x^{-1}u$ with $x$ joined to each letter of $u$. This is what the search finds, and $rx = p\,u$ in $A_\Gamma$. Since $r \sim p\,u\,x^{-1}$, the word $p\,u$ is reduced. *Step 2 is correct.* A letter can be moved to the front by swaps exactly if it is joined to all letters before it. So we find the smallest first letter of all words that are equivalent to $r$. What remains is determined up to swaps, as in the proof of @thm:spcc-normal-form. For a word with $n$ letters both steps need at most a constant times $n^2$ comparisons.
+*Step 1 is correct.* The word $r$ is reduced at each time. If $rx$ is not reduced, then by @lem:spcc-cancel $r = p\,x^{-1}u$ with $x$ joined to each letter of $u$. This is what the search finds, and $rx = p\,u$ in $A_\Gamma$. Since $r \sim p\,u\,x^{-1}$, the word $p\,u$ is reduced. *Step 2 is correct.* A letter can be moved to the front by swaps exactly if it is joined to all letters before it. So we find the smallest first letter of all words that are equivalent to $r$. What remains is determined up to swaps, as in the proof of @thm:spcc-normal-form. For a word with $n$ letters step 1 needs at most $n^2$ comparisons, and step 2 in the simple form of the program at most a constant times $n^3$.
 
 In the program the letters are numbers: $2v$ stands for the vertex $v$, and $2v + 1$ for its inverse. So `x^1` is the inverse of `x`.
 
@@ -79,7 +79,7 @@ If $X$ is one vertex, the algorithm shows that a reduced word is not $1$. The ne
 | path $a, b, c, d$ | $adAD$ | $5$ | triangle | $abc$ | $8$ |
 | path $a, b, c, d$ | $acbd$ | $8$ | cycle $a, b, c, d, e$ | $acebd$ | $6$ |
 
-For the triangle the word $abc$ needs the whole cube. As a test the program took $1000$ random words with $8$ letters for a path with four vertices and for cycles with four and five vertices. For each word it reduced the word and completed the path of the result. In all cases the new arrows were permutations and joined letters commuted. The word acted on the start like its reduced word, and it fixed the start exactly if the reduced word was empty. The largest cover had $25$ sheets.
+For the triangle the word $abc$ needs the whole cube. As a test the program took $750$ random words with $8$ letters and $250$ longer words that are $1$ by construction, for a path with four vertices and for cycles with four and five vertices. For each word it reduced the word and completed the path of the result. In all cases the new arrows were permutations and joined letters commuted. The word acted on the start like its reduced word, and it fixed the start exactly if the reduced word was empty. The largest cover had $25$ sheets.
 
 A second program in the same folder finds the hyperplanes of a complex of squares and tests the four conditions of @def:spcc-special. It confirms the claims on the surface in @ex:spcc-genus-two, the Klein bottle and the four pictures of @fig:spcc-pathologies.
 
