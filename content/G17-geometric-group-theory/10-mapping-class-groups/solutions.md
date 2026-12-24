@@ -228,5 +228,16 @@ The number of digits grows roughly like the number of steps, with about $4$ digi
 :::
 
 ::: solution exr:mcgs-lean
-LEANCODE
+All entries are concrete integers, so Lean can decide both equations by computation. The last theorem says that no smaller power works.
+
+```lean
+def Ta : Matrix (Fin 2) (Fin 2) ℤ := !![1, 1; 0, 1]
+def Tb : Matrix (Fin 2) (Fin 2) ℤ := !![1, 0; -1, 1]
+
+theorem braid : Ta * Tb * Ta = Tb * Ta * Tb := by decide
+
+theorem order_six : (Ta * Tb) ^ 6 = 1 := by decide
+
+theorem order_six_least : ∀ k ∈ Finset.Icc 1 5, (Ta * Tb) ^ k ≠ 1 := by decide
+```
 :::
