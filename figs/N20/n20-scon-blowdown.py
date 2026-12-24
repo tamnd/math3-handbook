@@ -30,8 +30,8 @@ ALT = ("Two panels with three curves each, for r = 1, 3 and 10. (a) Waves around
 @figure("n20-scon-blowdown", size=(FULL * 0.95, 2.35), panels=2, share=False, alt=ALT)
 def draw(a, b):
     a.aspect = b.aspect = "auto"
-    a.axes(-3, 3, -2.3, 2.6, xlabel="x", ylabel="", xticks=(-3, 3), yticks=(), over=0.3, zero="")
-    b.axes(-3, 3, 0, 3.2, xlabel="x", ylabel="", xticks=(-3, 3), yticks=(1,), over=0.3)
+    a.axes(-3, 3, -2.3, 2.6, xlabel="x", ylabel="", xticks=(-3, 3), yticks=(), over=0.8, zero="")
+    b.axes(-3, 3, 0, 3.2, xlabel="x", ylabel="", xticks=(-3, 3), yticks=(), over=0.3)
     for r, color, width in ((1, "series1", 1.2), (3, "series2", 1.2), (10, "series3", 1.2)):
         x = X if r > 1 else X[::4]
         a.path(np.stack([x, one(r * x) / r], axis=1), color=color, width=width)

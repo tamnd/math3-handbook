@@ -55,14 +55,14 @@ def draw(a, b):
     mu, mv = moved(s, 1.2, 0.35)
     a.segment((0, -1.6), (0, 1.6), color="muted", width=0.5, dash="dashed")
     for sign in (1, -1):
-        a.path(np.stack([sign * u, v], axis=1), color="accent", width=1.4)
-        a.path(np.stack([sign * mu, mv], axis=1), color="series2", width=1.1, dash="dashed")
+        a.path(np.stack([sign * u, v], axis=1), color="ink", width=1.4)
+        a.path(np.stack([sign * mu, mv], axis=1), color="series3", width=1.1, dash="dashed")
     for q in (-0.6, 0.0, 0.6):
         x, y = np.cosh(q), q
         p = moved(np.array([q]), 1.2, 0.35)
         a.arrow((x, y), (float(p[0][0]), float(p[1][0])), color="ink", width=0.7)
-    a.label((-1.0, 0), "M", pos="right", color="accent", gap=4)
-    a.label((1.38, 0.0), r"F_t(M)", pos="right", color="series2", gap=4)
+    a.label((-1.0, 0), "M", pos="right", color="ink", gap=4)
+    a.label((1.38, 0.0), r"F_t(M)", pos="right", color="series3", gap=4)
     a.label((0, 1.6), r"\text{axis}", pos="right", color="muted", gap=3)
     a.caption = "a normal change"
     b.aspect = "auto"

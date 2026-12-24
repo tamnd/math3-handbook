@@ -22,6 +22,6 @@ def draw(a):
         a.point((n, n - 8), color="accent", r=2.2)
     a.arrow((11, 3.4), (11, 9.6), both=True, color="muted", width=0.6)
     a.label((11, 6.5), "7", pos="right", gap=4)
-    a.label((9, 8), r"\text{boundary: } n - 1", pos="above left", gap=4)
+    a.label((12, 11), r"\text{boundary: } n - 1", pos="above left", gap=3)
     a.label((12, 4), r"n - 8", pos="below right", color="accent", gap=3)
     a.text((4.5, 11), "singular set empty", pos="center")

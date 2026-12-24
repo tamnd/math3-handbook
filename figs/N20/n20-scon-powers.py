@@ -31,6 +31,6 @@ def draw(a):
     for n in range(2, 10):
         a.point((n, line(n)), color="ink", hollow=not 3 <= n <= 7)
     a.segment((7, -R2), (7, R2), color="muted", width=0.5, dash="dashed")
-    a.point((7, 0.6), "a", pos="right", color="series2")
-    a.point((7, -1.24), "b", pos="right", color="series2")
+    a.point((7, 0.6), "a", pos="right", color="accent")
+    a.point((7, -1.24), "b", pos="right", color="accent")
     a.label((3.5, line(3.5)), r"\tfrac{5-n}{2}", pos="above right", gap=3)
