@@ -2190,6 +2190,8 @@ symbols:
         meaning: the identity element of the Weyl group
       - scope: G12
         meaning: 'the neutral element of a Lie group'
+      - scope: D7/10-flag-algebras
+        meaning: 'the flag with one root and one more vertex, adjacent to the root'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -3132,6 +3134,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: A9
         meaning: the Kostant partition function, the number of ways to write gamma as a sum of positive roots, as p(gamma)
+      - scope: D7/10-flag-algebras
+        meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -3385,6 +3389,8 @@ symbols:
         meaning: 'the square root of the norm of the sum of the mean squares of random matrices'
       - scope: F9
         meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta > \omega'
+      - scope: D7/10-flag-algebras
+        meaning: 'a type, a graph with the vertices 1, ..., k'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3989,6 +3995,8 @@ symbols:
         meaning: the valuation of an element x of a nonarchimedean valued field, minus the logarithm of its size
       - scope: A7/10-valuations-dedekind
         meaning: the value of a nonzero element of a field under a valuation v, with v(0) = \infty
+      - scope: D7/10-flag-algebras
+        meaning: 'the value of a graph L in a certificate, as v(L)'
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -4672,6 +4680,8 @@ symbols:
         meaning: the constant in the product of Riemann's xi function over its zeros, about -0.0231
       - scope: G12/11-noncompact-groups
         meaning: 'the smallest standard parabolic subgroup MAN'
+      - scope: D7/10-flag-algebras
+        meaning: 'the bound of a certificate, the largest value v(L)'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -6757,6 +6767,9 @@ symbols:
     meaning: the Cook's distance of observation i
     concept: cooks-distance
     volume: P2
+    local:
+      - scope: D7/10-flag-algebras
+        meaning: 'the graph on three vertices with i edges'
   - latex: '\operatorname{TSS}'
     meaning: the total sum of squares, the sum of the squared deviations of the responses from their mean
     volume: P2
@@ -7271,6 +7284,8 @@ symbols:
         meaning: 'the outside rate of a station in a network'
       - scope: D5/07-reed-solomon-bch
         meaning: 'the points of a Reed-Solomon code'
+      - scope: D7/10-flag-algebras
+        meaning: 'the flags of size 3 with one root'
   - latex: '\operatorname{SST}'
     meaning: the total sum of squares about the grand mean
     concept: between-group-sum-of-squares
@@ -10571,6 +10586,8 @@ symbols:
         meaning: 'half the sum of the positive roots of a compact Lie group'
       - scope: G12/11-noncompact-groups
         meaning: 'half the sum of the positive restricted roots with their multiplicities'
+      - scope: D7/10-flag-algebras
+        meaning: 'the edge density, of a graph or of a limit'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -13429,6 +13446,8 @@ symbols:
     local:
       - scope: G13
         meaning: a second sheaf on a topological space or a scheme
+      - scope: D7/10-flag-algebras
+        meaning: 'the class of graphs, closed under isomorphism and induced subgraphs'
   - latex: 'C^\bullet'
     meaning: 'a cochain complex, with the objects C^i and the differentials d^i'
     volume: A10
@@ -15449,3 +15468,12 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
+  # D7 Extremal Combinatorics, Chapter 10
+  - latex: '\mathcal{F}^\sigma_\ell'
+    meaning: 'the flags of size \ell of the type \sigma, up to isomorphism'
+    concept: graph-flag
+    volume: D7
+  - latex: '\mathcal{A}^\sigma'
+    meaning: 'the flag algebra of the type \sigma'
+    concept: flag-algebra
+    volume: D7

@@ -19,7 +19,7 @@ title: Summary
 | $\mathcal{G}$ | the class of graphs | @sec:flga-flags |
 | $\sigma$, $1_\sigma$ | a type, and its smallest flag | @sec:flga-flags |
 | $\mathcal{F}^\sigma_\ell$ | the $\sigma$-flags of size $\ell$ | @sec:flga-flags |
-| $e, \bar e$, $\alpha_0, \dots, \alpha_5$ | the flags of size 2 and 3 with one root | @sec:flga-flags |
+| $e$, $\alpha_i$ | the flag with a root and a neighbor, the flags of size 3 with one root | @sec:flga-flags |
 | $p(F; G)$, $p(F_1, F_2; G)$ | density of a flag, and of a pair of flags | @sec:flga-flags |
 | $\mathcal{A}^\sigma$ | the flag algebra | @sec:flga-algebra |
 | $[\![ f ]\!]_\sigma$ | the average of $f$ | @sec:flga-averaging |
