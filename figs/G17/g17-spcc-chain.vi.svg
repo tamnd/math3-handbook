@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.05pt" viewBox="0 0 378.1 176.05">
-<!-- figure g17-spcc-chain from figs/G17/g17-spcc-chain.py, function chain; fig:spcc-chain -->
-<metadata id="m3-figure">{"name": "g17-spcc-chain", "source": "figs/G17/g17-spcc-chain.py", "function": "chain", "labels": ["fig:spcc-chain"], "sha256": "e23ca2c834a4475cede02ec3f4dd6f47b5f0a78e1c7f07fb578ef71740787c56", "alt": "Boxes joined by arrows. A closed hyperbolic 3-manifold M with the group G. By Kahn and Markovic, G has many surface groups near planes. By Bergeron and Wise, G acts freely and cocompactly on a CAT(0) cube complex. By Agol, a subgroup F of finite index is the group of a compact special complex Y. By Haglund and Wise there are three results: F is a subgroup of a right-angled Artin group, its quasiconvex subgroups are separable, and F maps onto the integers. The last one gives a finite cover of M with a positive first Betti number."}</metadata>
+<!-- figure g17-spcc-chain from figs/G17/g17-spcc-chain.py, function chain; no label -->
+<metadata id="m3-figure">{"name": "g17-spcc-chain", "source": "figs/G17/g17-spcc-chain.py", "function": "chain", "labels": [], "sha256": "e23ca2c834a4475cede02ec3f4dd6f47b5f0a78e1c7f07fb578ef71740787c56", "alt": "Các ô được nối bằng các mũi tên. Một đa tạp 3 chiều hyperbolic đóng M với nhóm G. Theo Kahn và Markovic, G có nhiều nhóm mặt gần các mặt phẳng. Theo Bergeron và Wise, G tác động tự do và đối compact lên một phức lập phương CAT(0). Theo Agol, một nhóm con F có chỉ số hữu hạn là nhóm của một phức đặc biệt compact Y. Theo Haglund và Wise có ba kết quả: F là một nhóm con của một nhóm Artin vuông góc, các nhóm con tựa lồi của nó tách được, và F có một toàn cấu lên các số nguyên. Kết quả cuối cùng cho một phủ hữu hạn của M với số Betti thứ nhất dương."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -434,29 +434,28 @@
 <use xlink:href="#glyph-0-32" x="350.264" y="22.667"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="295.39" y="33.2"/>
-<use xlink:href="#glyph-0-33" x="298.9" y="33.2"/>
-<use xlink:href="#glyph-0-10" x="302.396" y="33.2"/>
+<use xlink:href="#glyph-0-3" x="296.861" y="33.2"/>
+<use xlink:href="#glyph-0-33" x="300.371" y="33.2"/>
+<use xlink:href="#glyph-0-10" x="303.867" y="33.2"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="306.01" y="33.2"/>
-<use xlink:href="#glyph-0-17" x="308.979" y="33.2"/>
-<use xlink:href="#glyph-0-0" x="312.475" y="33.2"/>
-<use xlink:href="#glyph-0-6" x="317.955" y="33.2"/>
-<use xlink:href="#glyph-0-4" x="321.555" y="33.2"/>
-<use xlink:href="#glyph-0-8" x="324.725" y="33.2"/>
-<use xlink:href="#glyph-0-2" x="327.693" y="33.2"/>
+<use xlink:href="#glyph-0-8" x="307.481" y="33.2"/>
+<use xlink:href="#glyph-0-17" x="310.449" y="33.2"/>
+<use xlink:href="#glyph-0-0" x="313.945" y="33.2"/>
+<use xlink:href="#glyph-0-6" x="319.425" y="33.2"/>
+<use xlink:href="#glyph-0-4" x="323.025" y="33.2"/>
+<use xlink:href="#glyph-0-8" x="326.195" y="33.2"/>
+<use xlink:href="#glyph-0-2" x="329.164" y="33.2"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="331.619" y="33.2"/>
-<use xlink:href="#glyph-0-15" x="333.811" y="33.2"/>
-<use xlink:href="#glyph-0-34" x="336.392" y="33.2"/>
-<use xlink:href="#glyph-0-20" x="339.492" y="33.2"/>
+<use xlink:href="#glyph-0-18" x="333.09" y="33.2"/>
+<use xlink:href="#glyph-0-34" x="334.921" y="33.2"/>
+<use xlink:href="#glyph-0-20" x="338.022" y="33.2"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="344.986" y="33.2"/>
-<use xlink:href="#glyph-0-1" x="350.466" y="33.2"/>
-<use xlink:href="#glyph-0-2" x="353.962" y="33.2"/>
+<use xlink:href="#glyph-0-0" x="343.515" y="33.2"/>
+<use xlink:href="#glyph-0-1" x="348.995" y="33.2"/>
+<use xlink:href="#glyph-0-2" x="352.491" y="33.2"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="290.837" y="43.594"/>
