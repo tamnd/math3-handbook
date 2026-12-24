@@ -14189,6 +14189,9 @@ symbols:
   - latex: '\mathfrak{b}'
     meaning: 'the Lie algebra with the basis x, y and the bracket [x, y] = y'
     volume: A10
+    local:
+      - scope: F9/09-martins-axiom
+        meaning: 'the bounding number'
   - latex: '\mathfrak{h}'
     meaning: 'the Heisenberg Lie algebra with the basis x, y, z, where [x, y] = z is central'
     volume: A10
@@ -14655,6 +14658,8 @@ symbols:
         meaning: the eigenspace of the involution of a symmetric pair for the eigenvalue -1, the tangent space of G/K
       - scope: G12/11-noncompact-groups
         meaning: 'the eigenspace of a Cartan involution for the eigenvalue -1'
+      - scope: F9/09-martins-axiom
+        meaning: 'the pseudo-intersection number'
   # T3 Chapter 7 The explicit formula
   - latex: '\psi_0(.)'
     meaning: the sum of Lambda(n) over n < x with half of the term at x
@@ -14982,6 +14987,9 @@ symbols:
   - latex: '\mathfrak{t}'
     meaning: 'the Lie algebra of a maximal torus T'
     volume: G12
+    local:
+      - scope: F9/09-martins-axiom
+        meaning: 'the tower number'
   - latex: 'X_*(.)'
     meaning: 'the lattice of the cocharacters of a torus T, as X_*(T)'
     volume: G12
@@ -15750,4 +15758,45 @@ symbols:
   - latex: '. \Vdash_N .'
     meaning: 'the condition p forces that a statement is true in the symmetric submodel N'
     concept: symmetric-submodel
+    volume: F9
+  # F9 Forcing, Chapter 9
+  - latex: '\mathrm{MA}(.)'
+    meaning: 'the statement that a poset with the ccc has a filter that meets \kappa given dense sets, as \mathrm{MA}(\kappa)'
+    concept: martins-axiom
+    volume: F9
+  - latex: '\mathrm{MA}'
+    meaning: 'the axiom of Martin, \mathrm{MA}(\kappa) for each infinite \kappa below the continuum'
+    concept: martins-axiom
+    volume: F9
+  - latex: '\dot{\mathbb{Q}}'
+    meaning: 'a name for a forcing poset'
+    concept: forcing-name
+    volume: F9
+  - latex: '\mathbb{P} * \dot{\mathbb{Q}}'
+    meaning: 'the two-step iteration of a poset and a name for a poset'
+    concept: two-step-iteration
+    volume: F9
+  - latex: 'G * H'
+    meaning: 'the generic filter on a two-step iteration that consists of a filter G and a filter H over M[G]'
+    concept: two-step-iteration
+    volume: F9
+  - latex: '\operatorname{supp}(p)'
+    meaning: 'the finite set of the steps at which the condition p of an iteration is not trivial'
+    concept: finite-support-iteration
+    volume: F9
+  - latex: 'i_{\beta\alpha}'
+    meaning: 'the complete embedding of the step \beta of an iteration into the step \alpha'
+    concept: iterated-forcing
+    volume: F9
+  - latex: '. \le^* .'
+    meaning: 'a function is at most another one at all but finitely many places, as f \le^* g'
+    concept: dominating-number
+    volume: F9
+  - latex: '. \subseteq^* .'
+    meaning: 'a set is contained in another one up to finitely many elements, as A \subseteq^* B'
+    concept: cardinal-characteristic-of-continuum
+    volume: F9
+  - latex: '\mathfrak{d}'
+    meaning: 'the dominating number'
+    concept: dominating-number
     volume: F9
