@@ -1,0 +1,13 @@
+key: cohn2006
+type: article
+authors: [Henry Cohn]
+title: A Short Proof of the Simple Continued Fraction Expansion of e
+journal: The American Mathematical Monthly
+volume: 113
+number: 1
+year: 2006
+pages: 57-62
+doi: 10.1080/00029890.2006.11920278
+arxiv: math/0601660
+open: true
+note: Three families of integrals satisfy the recurrences of the convergents of e. The paper explains the integrals with Padé approximants and names Hermite as their origin.

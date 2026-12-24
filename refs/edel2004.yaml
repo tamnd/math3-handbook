@@ -1,0 +1,12 @@
+key: edel2004
+type: article
+authors: [Yves Edel]
+title: "Extensions of generalized product caps"
+journal: Designs, Codes and Cryptography
+volume: 31
+number: 1
+year: 2004
+pages: "5-14"
+doi: 10.1023/a:1027365901231
+open: false
+note: Builds large cap sets as unions of products of small ones.
