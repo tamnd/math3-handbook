@@ -92,7 +92,7 @@ Some objects come back in many chapters. Test each new definition on them.
 
 ## Notation
 
-The input is a word $x$ over $\{0, 1\}$, if the text names no other alphabet, and $n$ is its length. In Chapters 11 and 12 the letter $n$ is also a number of variables or vertices, and the text says so. A problem is a set of words. All logarithms are to the base 2. The natural logarithm is $\ln$.
+The input is a word $x$ over $\{0, 1\}$, if the text names no other alphabet, and $n$ is its length. In Chapters 11 and 12 the letter $n$ also counts variables or vertices, and the text says so. A problem is a set of words. All logarithms are to the base 2. The natural logarithm is $\ln$.
 
 A class has a name in roman type, as in $\mathrm{P}$, $\mathrm{NP}$ and $\mathrm{PSPACE}$. The class $\mathrm{DTIME}(T)$ has the sets that a machine with several tapes decides in time $O(T(n))$. In F5 the class $\mathrm{TIME}(T)$ is for machines with one tape, and Section 1.2 compares the two. The classes $\mathrm{NTIME}(T)$, $\mathrm{SPACE}(S)$ and $\mathrm{NSPACE}(S)$ are the ones for nondeterministic time and for memory. For memory the input tape is read-only and does not count. A time bound is at least $n + 1$ and a memory bound is at least $\log n$, unless the text says otherwise.
 

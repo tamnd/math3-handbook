@@ -8,7 +8,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 ## Machines and computable sets
 
-1. Describe a machine with two tapes that decides if a word of length $n$ is a palindrome, in a number of steps of the order $n$. A machine with one tape compares the first and the last symbol, erases them and goes on. About how many steps does it need on $0^n$? What does the general simulation of several tapes on one tape cost?
+1. Describe a machine with two tapes that decides if a word of length $n$ is a palindrome, in time of the order $n$. A machine with one tape compares the first and the last symbol, erases them and goes on. About how many steps does it need on $0^n$? What does the general simulation of several tapes on one tape cost?
 2. Let $K$ be the set of all $e$ such that the program with number $e$ halts on the input $e$. Prove that no program decides $K$. Is $K$ computably enumerable? Is its complement?
 3. Give a many-one reduction from $K$ to the set $Z$ of all $e$ such that the program with number $e$ halts on the input 0. What does it say about $Z$? What would a reduction from $Z$ to $K$ say?
 4. Write "the program with number $e$ halts on each input" with quantifiers in front of a decidable relation. In which class $\Sigma_n$ or $\Pi_n$ does this place the set of these $e$? Do the same for "the program with number $e$ halts on only finitely many inputs".
