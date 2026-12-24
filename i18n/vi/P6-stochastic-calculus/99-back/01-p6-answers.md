@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/P6-stochastic-calculus/99-back/01-p6-answers.md
-source_hash: "2c880247"
+source_hash: "aa72dae2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 6. $\mathbb{E}\big[(B_t - B_s)^4\big] = 3(t - s)^2$. Định lý với các số mũ $4$ và $1 + 1$ cho một bản sửa đổi liên tục Hölder với mọi cấp nhỏ hơn $\frac14$. Mômen cấp $2m$ là $c_m (t - s)^m$, cho mọi cấp nhỏ hơn $\frac{m - 1}{2m}$, và do đó mọi cấp nhỏ hơn $\frac12$. (P4, Mục 10.3.)
 7. $n$ bình phương độc lập với nhau, mỗi bình phương có trung bình $\frac1n$ và phương sai $\frac{2}{n^2}$, nên $\mathbb{E}[Q_n] = 1$ và $\operatorname{Var}(Q_n) = \frac2n$. Theo bất đẳng thức Chebyshev, $\mathbb{P}(\lvert Q_{2^j} - 1 \rvert > \varepsilon) \le \frac{2}{2^j \varepsilon^2}$, và tổng của các cận này theo $j$ là hữu hạn. Bổ đề Borel-Cantelli cho giới hạn hầu chắc chắn. (P4, Mục 11.8.)
 8. $\mathbb{P}(B_\tau = 2) = \frac13$ từ martingale $B_t$, và $\mathbb{E}[\tau] = 1 \cdot 2 = 2$ từ martingale $B_t^2 - t$. Định lý dừng tùy chọn cho các martingale liên tục áp dụng được cho $\tau \wedge n$, rồi cho $n \to \infty$ bằng hội tụ bị chặn và hội tụ đơn điệu. (P4, Mục 12.4.)
-9. $\mathbb{P}\big(\max_{0 \le s \le 1} B_s \ge 1\big) = 2\,\mathbb{P}(B_1 \ge 1) = 2\big(1 - \Phi(1)\big) = 0.3173$. (P4, Mục 12.6.)
+9. $\mathbb{P}\big(\max_{0 \le s \le 1} B_s \ge 1\big) = 2\,\mathbb{P}(B_1 \ge 1) = 2\big(1 - \Phi(1)\big) \approx 0.3173$. (P4, Mục 12.6.)
 10. Hàm $h(y) = 1/\lvert y \rvert$ điều hòa ở ngoài điểm 0 trong $\mathbb{R}^3$. Công thức Dynkin trên các vỏ cầu giữa hai bán kính 1 và $R$, với $R \to \infty$, cho xác suất $\frac{1}{\lvert x \rvert} = \frac12$. Với $f(y) = \lvert y \rvert^2$ và $\frac12 \Delta f = 3$, thời gian thoát trung bình khỏi hình cầu bán kính 3 là $\frac{9 - 4}{3} = \frac53$. (P4, Mục 12.7.)
 11. Hình chiếu là $t - \frac16$, vì $t^2 - t + \frac16$ trực giao với $1$ và với $t$. Bình phương chuẩn của hiệu này là $\frac{1}{180}$. (N7, Mục 2.3.)
 12. $g = \mathbf{1}_{[0, 1/2]}$, và chuẩn của $\varphi$ là $\lVert g \rVert = \frac{1}{\sqrt{2}}$. Đây là định lý Riesz-Fréchet. (N7, Mục 2.4.)

@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P6-stochastic-calculus/99-back/02-p6-where-next.md
-source_hash: "07b02203"
+source_hash: "aff871a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Schramm (2000) nhận ra rằng một đường cong ngẫu nhiên trong mặt p
 
 ## Quyển dự kiến C36 Toán học của tiến hóa
 
-Trong một quần thể gồm N gen thuộc hai loại, mô hình Wright-Fisher rút ngẫu nhiên mỗi thế hệ từ thế hệ trước. Khi tăng tốc thời gian lên N lần, tỉ lệ của một loại dần tới quá trình khuếch tán $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, một phép xấp xỉ mà Fisher và Wright đã dùng và Feller đã làm cho chính xác vào năm 1951. Đây là một giới hạn thuộc loại mà bài toán martingale của Chương 6 chứng minh, và hệ số $\sqrt{x(1 - x)}$ liên tục Hölder với số mũ $\frac12$, nên Mục 5.8 cho tính duy nhất theo quỹ đạo. Nếu một loại có một lợi thế nhỏ $s$, phương trình có thêm độ trôi $sX_t(1 - X_t)$, và xác suất để nó chiếm cả quần thể khi bắt đầu từ tỉ lệ $x$ là $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, công thức của Kimura (1962). Hàm này là nghiệm của phương trình $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ với $u(0) = 0$ và $u(1) = 1$, một bài toán thoát thuộc loại của Mục 12.6. Quyển dự kiến C36 Toán học của tiến hóa bắt đầu từ các quá trình khuếch tán này rồi đi tiếp tới phả hệ của các gen, quá trình hợp nhất Kingman, và sự tiến hóa trong không gian. Nó cũng cần quyển dự kiến C23 Toán sinh học.
+Trong một quần thể gồm N gen thuộc hai loại, mô hình Wright-Fisher rút ngẫu nhiên mỗi thế hệ từ thế hệ trước. Khi tăng tốc thời gian lên N lần, tỉ lệ của một loại dần tới quá trình khuếch tán $dX_t = \sqrt{X_t(1 - X_t)}\, dB_t$, một phép xấp xỉ mà Fisher và Wright đã dùng và Feller đã làm cho chính xác vào năm 1951. Đây là một giới hạn thuộc loại mà bài toán martingale của Chương 6 chứng minh, và hệ số $\sqrt{x(1 - x)}$ liên tục Hölder với số mũ $\frac12$, nên Mục 5.8 cho tính duy nhất theo quỹ đạo. Nếu một loại có một lợi thế nhỏ $s/N$ trong mỗi thế hệ, phương trình có thêm độ trôi $sX_t(1 - X_t)$, và xác suất để nó chiếm cả quần thể khi bắt đầu từ tỉ lệ $x$ là $u(x) = (1 - e^{-2sx})/(1 - e^{-2s})$, công thức của Kimura (1962). Hàm này là nghiệm của phương trình $\frac12 x(1 - x) u'' + s x(1 - x) u' = 0$ với $u(0) = 0$ và $u(1) = 1$, một bài toán thoát thuộc loại của Mục 12.6. Quyển dự kiến C36 Toán học của tiến hóa bắt đầu từ các quá trình khuếch tán này rồi đi tiếp tới phả hệ của các gen, quá trình hợp nhất Kingman, và sự tiến hóa trong không gian. Nó cũng cần quyển dự kiến C23 Toán sinh học.
 
 ## Quyển dự kiến C24 Lý thuyết điều khiển
 
@@ -48,9 +48,9 @@ Công thức Feynman-Kac trong Chương 12 giải phương trình truyền nhi�
 
 Sáu cuốn sách trình bày phần lớn nội dung của cuốn này, mỗi cuốn có thứ tự và phong cách riêng.
 
-- I. Karatzas và S. E. Shreve, *Brownian Motion and Stochastic Calculus*, gần với các Chương 1 đến 9 của cuốn sách này, với chứng minh đầy đủ và nhiều bài tập, và có một chương dài về thời gian địa phương.
+- I. Karatzas và S. E. Shreve, *Brownian Motion and Stochastic Calculus*, bao gồm các Chương 1 đến 7 và 9 của cuốn sách này, định lý biểu diễn của Chương 8, công thức Feynman-Kac và giá của các quyền chọn, với chứng minh đầy đủ và nhiều bài tập, và có một chương dài về thời gian địa phương.
 - D. Revuz và M. Yor, *Continuous Martingales and Brownian Motion*, đi xa hơn về thời gian địa phương, các định lý Ray-Knight và các chuyến đi, và bàn chi tiết về các quá trình Bessel.
-- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, là một giáo trình ngắn và cẩn thận, bao gồm các Chương 1 đến 7, 9 và 12 của cuốn sách này.
+- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, là một giáo trình ngắn và cẩn thận, bao gồm các Chương 1 đến 5, 7 và 9 của cuốn sách này, định lý biểu diễn của Chương 8 và các toán tử sinh của Chương 12.
 - B. Øksendal, *Stochastic Differential Equations*, bắt đầu từ các ứng dụng và đi nhanh tới bài toán lọc, dừng tối ưu và điều khiển.
 - W. H. Fleming và H. M. Soner, *Controlled Markov Processes and Viscosity Solutions*, đi tiếp Chương 10, với chứng minh của nguyên lý quy hoạch động và của nguyên lý so sánh mà cuốn sách này chỉ phát biểu.
 - D. Nualart, *The Malliavin Calculus and Related Topics*, đi tiếp Chương 8 với đạo hàm trên không gian Wiener và cách dùng nó cho mật độ của các quá trình khuếch tán.

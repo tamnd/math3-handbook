@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P6-stochastic-calculus/00-front/01-p6-how-to-use.md
-source_hash: "700112a5"
+source_hash: "ea80d5ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,12 @@ Lý do nằm trong P3 và P4. Tổng bình phương các số gia của một qu
 $$ f(B_t) = f(B_0) + \int_0^t f'(B_s)\, dB_s + \frac12 \int_0^t f''(B_s)\, ds . $$
 Số hạng cuối là mới. Với công thức này, bạn sẽ giải các phương trình có nhiễu, đổi xác suất để một độ trôi biến mất, định giá một quyền chọn, và điều khiển một quá trình.
 
-Cột mốc của cuốn sách là công thức Feynman-Kac. Cho $X$ là nghiệm của một phương trình vi phân ngẫu nhiên, với toán tử sinh $\mathcal{L}$, cho $V$ là một hàm liên tục bị chặn dưới, và cho $f$ liên tục với độ tăng đa thức. Khi đó mọi nghiệm $u$ thuộc $C^{1,2}$, có độ tăng đa thức, của phương trình $\partial_t u = \mathcal{L}u - Vu$ với $u(0, x) = f(x)$ đều cho bởi
+Cột mốc của cuốn sách là công thức Feynman-Kac. Cho $X$ là nghiệm của một phương trình vi phân ngẫu nhiên với các hệ số Lipschitz, có toán tử sinh $\mathcal{L}$, cho $V$ là một hàm liên tục bị chặn dưới, và cho $f$ liên tục với độ tăng đa thức. Khi đó mọi nghiệm $u$ thuộc $C^{1,2}$, có độ tăng đa thức, của phương trình $\partial_t u = \mathcal{L}u - Vu$ với $u(0, x) = f(x)$ đều cho bởi
 $$ u(t, x) = \mathbb{E}_x\left[ \exp\left( -\int_0^t V(X_s)\, ds \right) f(X_t) \right] . $$
 Một phương trình đạo hàm riêng được giải bằng một trung bình trên các quỹ đạo, và một trung bình trên các quỹ đạo được tính bằng một phương trình đạo hàm riêng. Kac đã dùng công thức này để tìm phân phối của thời gian mà một quỹ đạo Brown ở phía trên 0: tỉ lệ thời gian trong $[0, 1]$ mà quỹ đạo ở phía trên 0 không vượt quá $0.1$ với xác suất $0.2048$. Đường đi tới cột mốc được vẽ trong @fig:p6-chapter-graph.
 
 ::: figure fig:p6-chapter-graph {fig=p6-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1, 2, 3, 5 và 12, được tô nền, dẫn tới cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường mũi tên đến nó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng. Chẳng hạn, chứng minh của cột mốc cần hai mục của Chương 5 và không cần gì từ Chương 4. Hình chỉ vẽ những mũi tên không suy ra được từ một đường mũi tên khác.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1, 2, 3, 5 và 12, được tô nền, dẫn tới cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường mũi tên đến nó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng. Chẳng hạn, chứng minh của cột mốc cần hai mục của Chương 5 và không cần gì từ các Chương 4 và 6. Hình chỉ vẽ những mũi tên không suy ra được từ một đường mũi tên khác.
 :::
 
 ## Vì sao nên đọc
@@ -29,7 +29,7 @@ Cũng phép tính vi tích phân ấy nối xác suất với phương trình đ
 Khi đọc xong cuốn sách, bạn có thể:
 
 - tính biến phân bậc hai và biến phân bậc hai chéo (covariation) của các semimartingale liên tục, và nói khi nào một martingale địa phương là một martingale;
-- dựng tích phân Itô của một quá trình đo được lũy tiến (progressive) theo một semimartingale liên tục, và tính trung bình và phương sai của nó bằng phép đẳng cự;
+- dựng tích phân Itô của một quá trình đo được lũy tiến (progressive) theo một semimartingale liên tục, và khi lấy tích phân theo một chuyển động Brown thì tính trung bình và phương sai của nó bằng phép đẳng cự;
 - áp dụng công thức Itô nhiều biến, và giải các phương trình của chuyển động Brown hình học, quá trình Ornstein-Uhlenbeck và các quá trình Bessel;
 - nhận ra một chuyển động Brown bằng đặc trưng Lévy, viết một martingale địa phương liên tục thành một chuyển động Brown chạy theo một đồng hồ mới, và chặn giá trị lớn nhất của nó bằng các bất đẳng thức Burkholder-Davis-Gundy;
 - chứng minh rằng một phương trình vi phân ngẫu nhiên với các hệ số Lipschitz có đúng một nghiệm mạnh, và mô phỏng nó bằng lược đồ Euler-Maruyama với sai số cấp $\frac12$;
@@ -79,9 +79,9 @@ Các Chương 5, 7, 10, 11 và 12 kết thúc bằng một mục có tên bắt 
 
 Các chứng minh là nội dung chính của cuốn sách này, và nhiều chứng minh có cùng một khuôn mẫu. Một quá trình được viết thành một martingale cộng với một quá trình có biến phân hữu hạn. Phần martingale có trung bình 0, hoặc được kiểm soát bởi biến phân bậc hai của nó, và phần còn lại được tính ra. Công thức Itô là công cụ tìm hai phần đó. Trước khi đọc một chứng minh dài, hãy hỏi quá trình nào là martingale, và vì sao nó là một martingale chứ không chỉ là một martingale địa phương.
 
-Câu hỏi cuối này trở lại trong mọi chương. Một martingale địa phương có trung bình 0 dọc theo một dãy địa phương hóa gồm các thời điểm dừng. Để qua giới hạn, chứng minh cần một cận: một quá trình bị chặn, một cận cho biến phân bậc hai, hoặc tính khả tích đều. Một bước nói “lấy trung bình” mà không có một cận như vậy thường là sai, và Mục 7.4 đưa ra một martingale địa phương dương có trung bình giảm.
+Câu hỏi cuối này trở lại trong mọi chương. Một martingale địa phương xuất phát từ 0 có trung bình 0 dọc theo một dãy địa phương hóa gồm các thời điểm dừng. Để qua giới hạn, chứng minh cần một cận: một quá trình bị chặn, một cận cho biến phân bậc hai, hoặc tính khả tích đều. Một bước nói “lấy trung bình” mà không có một cận như vậy thường là sai, và Mục 7.4 đưa ra một martingale địa phương dương có trung bình giảm.
 
-Hãy kiểm tra mỗi công thức trên một trường hợp đơn giản. Lấy $f(x) = x^2$ trong công thức Itô, hoặc một độ trôi hằng trong định lý Girsanov, hoặc một thế hằng trong công thức Feynman-Kac. Rồi so sánh với những gì P3 và P4 cho. Hãy chạy các chương trình trong `examples/P6`: một công thức lệch với một mô phỏng quá ba lần sai số chuẩn thì có lỗi trong đó.
+Hãy kiểm tra mỗi công thức trên một trường hợp đơn giản. Lấy $f(x) = x^2$ trong công thức Itô, hoặc một độ trôi hằng trong định lý Girsanov, hoặc một thế hằng trong công thức Feynman-Kac. Rồi so sánh với những gì P3 và P4 cho. Hãy chạy các chương trình trong `examples/P6`: một công thức lệch với một mô phỏng quá ba lần sai số chuẩn thì có lẽ có lỗi trong đó.
 
 Năm quá trình trở lại trong nhiều chương. Hãy thử mỗi định lý mới trên chúng.
 
@@ -113,7 +113,7 @@ Phần IV, các Chương 10 đến 12, nói về điều khiển, tài chính v�
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong các mục của nó dùng, và chương trình của @fig:p6-chapter-graph kiểm tra điều này theo từng mục. Một số mục cũng phát biểu một kết quả từ ngoài lộ trình, hoặc nêu tên một kết quả để so sánh. Ở đó chỉ cần phát biểu là đủ.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong các mục của nó dùng, và chương trình của @fig:p6-chapter-graph kiểm tra điều này theo từng mục. Một số mục cũng phát biểu một kết quả từ ngoài lộ trình, hoặc nêu tên một kết quả để so sánh. Ở đó chỉ cần phát biểu là đủ. Trang “Đi tiếp từ đây” còn nêu các mục nằm ngoài những lộ trình này, và các quyển dự kiến không có lộ trình ở đây, chẳng hạn C36; hãy đọc các mục đó sau khi đi hết lộ trình.
 
 - Cột mốc: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.4, 5.2, 5.3 và 12.2 đến 12.4.
 - Một khóa học một học kỳ: các Chương 1, 2 và 3, và các Mục 4.1 đến 4.5, 5.1 đến 5.6, 7.1 đến 7.4, 8.1 đến 8.3 và 12.1 đến 12.4.
