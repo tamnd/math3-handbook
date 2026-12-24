@@ -30,7 +30,7 @@ $$ i(T_a^k(c), b) \geq |k|\, i(a, b)\, i(a, c) - i(b, c), \qquad i(T_a^k(b), b) 
 :::
 
 ::: proof
-*Ý tưởng.* Ta vẽ $T_a^k(c)$ và chứng tỏ trong phủ phổ dụng rằng các giao điểm của nó với $b$ ở gần $a$ không thể khử lẫn nhau.
+*Kế hoạch.* Ta vẽ $T_a^k(c)$ và chứng tỏ trong phủ phổ dụng rằng các giao điểm của nó với $b$ ở gần $a$ không thể khử lẫn nhau.
 
 *Các bước rút gọn.* Nếu ta đảo ngược định hướng của $S$, thì $T_a$ trở thành $T_a^{-1}$, nên cho $k \geq 1$. Nếu $i(a, b) = 0$, hãy đưa $b$ ra khỏi hình vành khăn của $a$. Khi đó $T_a^k(b) = b$, và cả hai khẳng định đều đúng. Nếu $i(a, c) = 0$, thì khẳng định thứ nhất đúng. Vậy cho cả ba đường cong không tầm thường, với $i(a, b), i(a, c) \geq 1$. Theo @lem:mcgs-tight-family, ta có thể giả sử rằng chúng đôi một căng với nhau. Nếu $c$ đẳng luân với $b$, ta lấy $c$ là một bản sao song song của $b$.
 
@@ -40,7 +40,7 @@ $$ i(T_a^k(c), b) \geq |k|\, i(a, b)\, i(a, c) - i(b, c), \qquad i(T_a^k(b), b) 
 
 Giả sử cả hai cùng là giao điểm trong. Một đường xoắn ốc gặp một thớ nhiều nhất một lần trong một dải, nên $x$ và $y$ nằm trong các dải khác nhau. Cho $D$ là đĩa nằm giữa cung của $\tilde e$ và cung của $\tilde b$ từ $x$ đến $y$. Một đường biên của một dải gặp $D$ thì cắt mỗi cung trong hai cung đúng một lần. Vậy các đường này cắt $D$ thành một tam giác tại $x$, một tam giác tại $y$, và các hình bốn cạnh ở giữa. Tam giác tại $x$ nằm giữa một thớ và một đường xoắn ốc. Vì $e$ rẽ trái, một người rời $x$ và đi dọc theo $\tilde e$ có $D$ ở bên phải. Tương tự, một người rời $y$ và đi về phía $x$ có $D$ ở bên phải. Nhưng người này đi theo chiều ngược lại, nên $D$ ở bên trái, mâu thuẫn.
 
-*Đếm.* Xếp hai giao điểm của $e$ và $b$ vào cùng một lớp nếu chúng nâng thành các giao điểm của cùng một cặp $\tilde e, \tilde b$. Theo khẳng định trên, số giao điểm trong của một lớp nhiều hơn số giao điểm ngoài của nó nhiều nhất là một. Nếu một phép biến đổi phủ $\neq 1$ bảo toàn cả $\tilde e$ và $\tilde b$, thì các giao điểm của cặp này lặp lại theo một chu kỳ, và khi đó số giao điểm trong của lớp không vượt quá số giao điểm ngoài. Bây giờ đẩy $e$ qua các đa giác hai đỉnh cho đến khi $e$ và $b$ căng với nhau. Mỗi lần đẩy khử hai giao điểm của cùng một lớp. Cuối cùng, mỗi lớp có nhiều nhất một giao điểm, theo chứng minh của @thm:mcgs-bigon, và một lớp có chu kỳ không có giao điểm nào. Tính chẵn lẻ trong một lớp không đổi. Vậy từ một lớp có $m$ giao điểm trong và $n$ giao điểm ngoài, còn lại ít nhất $m - n$ giao điểm. Tổng trên mọi lớp là $i(e, b) \geq N - i(b, c)$.
+*Đếm.* Xếp hai giao điểm của $e$ và $b$ vào cùng một lớp nếu chúng nâng thành các giao điểm của cùng một cặp $\tilde e, \tilde b$. Theo khẳng định trên, số giao điểm trong của một lớp nhiều hơn số giao điểm ngoài của nó nhiều nhất là một. Nếu một phép biến đổi phủ $\neq 1$ bảo toàn cả $\tilde e$ và $\tilde b$, thì các giao điểm của cặp này lặp lại theo một chu kỳ. Khi đó số giao điểm trong của lớp không vượt quá số giao điểm ngoài. Bây giờ đẩy $e$ qua các đa giác hai đỉnh cho đến khi $e$ và $b$ căng với nhau. Mỗi lần đẩy khử hai giao điểm của cùng một lớp. Cuối cùng, mỗi lớp có nhiều nhất một giao điểm, theo chứng minh của @thm:mcgs-bigon, và một lớp có chu kỳ không có giao điểm nào. Tính chẵn lẻ trong một lớp không đổi. Vậy từ một lớp có $m$ giao điểm trong và $n$ giao điểm ngoài, còn lại ít nhất $m - n$ giao điểm. Tổng trên mọi lớp là $i(e, b) \geq N - i(b, c)$.
 
 Với $c$ song song với $b$, bất đẳng thức này là $i(e, b) \geq k\, i(a, b)^2$. Hình vẽ có đúng chừng ấy giao điểm, nên có dấu bằng.
 :::

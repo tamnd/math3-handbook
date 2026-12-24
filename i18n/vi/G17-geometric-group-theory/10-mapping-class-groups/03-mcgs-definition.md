@@ -45,7 +45,7 @@ Tác động lên $H_1(\mathbb{T}) = \mathbb{Z}^2$ cho các đẳng cấu từ $
 ::: proof
 Một phép đồng phôi bảo toàn định hướng thì bảo toàn số giao đại số. Theo @eq:mcgs-algebraic, các số này là những định thức, sai khác dấu, nên ma trận $f_*$ có định thức $1$. Ngược lại, $M \in \mathrm{SL}(2, \mathbb{Z})$ là một ánh xạ tuyến tính của $\mathbb{R}^2$ với $M\mathbb{Z}^2 = \mathbb{Z}^2$. Nó cho một phép đồng phôi của $\mathbb{T}$ cố định $0$ và tác động như $M$ lên $H_1$. Vậy cả hai ánh xạ đều là toàn ánh.
 
-*Đơn ánh khi không có điểm đánh dấu.* Cho $f_* = 1$. Theo @prop:mcgs-torus-curves, đường cong $f(a)$ đẳng luân với $a$, và các hướng trùng nhau. Vậy ta có thể giả sử rằng $f$ cố định mỗi điểm của $a$. Nó bảo toàn định hướng, nên nó không đổi chỗ hai phía của $a$, và nó cho một phép đồng phôi cố định biên của hình vành khăn thu được khi cắt $\mathbb{T}$ dọc theo $a$. Theo @prop:mcgs-annulus, phép đồng phôi này đẳng luân với một lũy thừa $T^n$. Đường cong $b$ đi ngang qua hình vành khăn một lần, nên $f_*(b) = b \pm na$. Vậy $n = 0$.
+*Đơn ánh khi không có điểm đánh dấu.* Cho $f_* = 1$. Theo @prop:mcgs-torus-curves, đường cong $f(a)$ đẳng luân với $a$, và các hướng trùng nhau. Vậy ta có thể giả sử rằng $f$ cố định mỗi điểm của $a$. Nó bảo toàn định hướng, nên nó không đổi chỗ hai phía của $a$. Vậy nó cho một phép đồng phôi cố định biên của hình vành khăn thu được khi cắt $\mathbb{T}$ dọc theo $a$. Theo @prop:mcgs-annulus, phép đồng phôi này đẳng luân với một lũy thừa $T^n$. Đường cong $b$ đi ngang qua hình vành khăn một lần, nên $f_*(b) = b \pm na$. Vậy $n = 0$.
 
 *Đơn ánh khi có điểm đánh dấu.* Cho $f(0) = 0$ và $f_* = 1$. Theo trường hợp thứ nhất, có một phép đẳng luân $f_t$ của $\mathbb{T}$ từ $f$ đến $\mathrm{id}$, và phép này có thể di chuyển $0$. Khi đó $g_t(x) = f_t(x) - f_t(0)$ là một phép đẳng luân từ $f$ đến $\mathrm{id}$ với $g_t(0) = 0$.
 :::
@@ -59,7 +59,7 @@ Mọi đường cong cùng loại trông giống nhau, nên thường chỉ cầ
 ::: proposition prop:mcgs-change (Đổi tọa độ) {lean="none: not in Mathlib"}
 1. Với hai đường cong không tách, có định hướng $c, c'$ bất kỳ của $S$, có $f \in \operatorname{PMod}(S)$ với $f(c) = c'$, kể cả hướng.
 2. Cho $a, b$ cắt nhau đúng một lần, và cho $a', b'$ cắt nhau đúng một lần. Khi đó có $f \in \operatorname{PMod}(S)$ với $f(a) = a'$ và $f(b) = b'$.
-3. Cho $c, c'$ là các đường cong tách sao cho các mảnh của $S$ bị cắt dọc theo $c$ và dọc theo $c'$ có cùng các giống và chứa cùng các đường tròn biên và điểm đánh dấu. Khi đó có $f \in \operatorname{PMod}(S)$ với $f(c) = c'$.
+3. Cho $c, c'$ là các đường cong tách. Giả sử các mảnh của $S$ bị cắt dọc theo $c$ và dọc theo $c'$ có cùng các giống và chứa cùng các đường tròn biên và điểm đánh dấu. Khi đó có $f \in \operatorname{PMod}(S)$ với $f(c) = c'$.
 :::
 
 ::: proof

@@ -35,7 +35,7 @@ Chứng tỏ rằng các cấp hữu hạn của những phần tử của $\mat
 :::
 
 ::: exercise exr:mcgs-pants {level=2}
-Một chiếc quần (pair of pants) $R$ là một đĩa có hai lỗ. Chứng tỏ rằng $\operatorname{Mod}(R) \cong \mathbb{Z}^3$, được sinh bởi các phép xoắn dọc theo ba đường tròn biên $d_0, d_1, d_2$. *Gợi ý:* bạn có thể dùng điều sau: một cung nhúng trong $R$ từ $d_0$ đến $d_1$ là duy nhất, sai khác các phép đẳng luân mà trong đó các đầu mút của nó trượt dọc theo các đường tròn.
+Một chiếc quần (pair of pants) $R$ là một đĩa có hai lỗ. Chứng tỏ rằng $\operatorname{Mod}(R) \cong \mathbb{Z}^3$, được sinh bởi các phép xoắn dọc theo ba đường tròn biên $d_0, d_1, d_2$. *Gợi ý:* bạn có thể dùng điều sau. Một cung nhúng trong $R$ từ $d_0$ đến $d_1$ là duy nhất, sai khác các phép đẳng luân mà trong đó các đầu mút của nó trượt dọc theo các đường tròn.
 :::
 
 ::: exercise exr:mcgs-free {level=3}
