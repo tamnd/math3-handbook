@@ -91,7 +91,7 @@ By @thm:fnam-definability these are the rules of @lem:fnam-star-rules, clause 3 
 :::
 
 ::: example ex:fnam-rules-used (A proof without a filter)
-We show again that $\mathbb{1}$ forces "$\dot{c}$ is infinite" for the name $\dot{c}$ of @ex:fnam-cohen-name, now with the rules. By rule 4 of @lem:fnam-forces-rules, and since the numbers of $M[G]$ are those of $M$, it is enough to show this for each $m \in \omega$: $\mathbb{1}$ forces that $\dot{c}$ has an element $n \ge m$. By rule 5 of @cor:fnam-rules we need, below each condition $p$, a condition $q$ and a number $n \ge m$ with $q \Vdash \check{n} \in \dot{c}$. Let $n \ge m$ be outside the domain of $p$, and let $q = p \cup \{(n, 1)\}$. The entry $(\check{n}, \{(n, 1)\})$ of $\dot{c}$ gives $q \Vdash \check{n} \in \dot{c}$.
+We show again that $\mathbb{1}$ forces "$\dot{c}$ is infinite" for the name $\dot{c}$ of @ex:fnam-cohen-name, now with the rules. If $q \Vdash \tau \in \check{\omega}$, then by clause 2 of @def:fnam-star the conditions $r$ with $r \Vdash \tau = \check{m}$ for some $m \in \omega$ are dense below $q$. So by rule 1 of @cor:fnam-rules it is enough to show this for each $m \in \omega$: $\mathbb{1}$ forces that $\dot{c}$ has an element $n \ge m$. By rule 5 of @cor:fnam-rules we need, below each condition $p$, a condition $q$ and a number $n \ge m$ with $q \Vdash \check{n} \in \dot{c}$. Let $n \ge m$ be outside the domain of $p$, and let $q = p \cup \{(n, 1)\}$. The entry $(\check{n}, \{(n, 1)\})$ of $\dot{c}$ gives $q \Vdash \check{n} \in \dot{c}$.
 :::
 
 Such proofs happen in $M$. They speak about conditions and names only. This is how most forcing arguments go.

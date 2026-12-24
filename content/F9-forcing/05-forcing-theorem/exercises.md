@@ -88,7 +88,7 @@ Let $\tau \in M^{\mathbb{P}}$ and let $\operatorname{dom}(\tau) = \{\sigma_\xi :
 :::
 
 ::: exercise exr:fnam-maximum-choice {level=3}
-We work in ZF. Let $(X_i)_{i \in I}$ be a family of nonempty sets that are pairwise disjoint. Let $\mathbb{P}$ be the poset with the elements of $I$ and one more element $\mathbb{1}$, where $i \le \mathbb{1}$ for all $i \in I$ and there are no other relations except $p \le p$. The relation $\Vdash^*$ is that of @def:fnam-star, for the class of all sets.
+We work in ZF. Let $(X_i)_{i \in I}$ be a family of nonempty sets that are pairwise disjoint, with $I \ne \emptyset$. Let $\mathbb{P}$ be the poset with the elements of $I$ and one more element $\mathbb{1}$, where $i \le \mathbb{1}$ for all $i \in I$ and there are no other relations except $p \le p$. The relation $\Vdash^*$ is that of @def:fnam-star, for the class of all sets.
 
 1. Let $\tau = \{(\check{x}, i) : i \in I, x \in X_i\}$. Show that $\mathbb{1} \Vdash^* \exists x\, (x \in \tau)$.
 2. Suppose that there is a name $\pi$ with $\mathbb{1} \Vdash^* \pi \in \tau$. Show that for each $i \in I$ there is exactly one $x \in X_i$ with $i \Vdash^* \pi = \check{x}$.

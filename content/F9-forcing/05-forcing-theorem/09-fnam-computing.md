@@ -2,13 +2,13 @@
 title: Computing with names
 ---
 
-For the three conditions of Section 5.1 you found all values by hand. A program does the same for each finite poset and each finite name. It can also test the forcing theorem: it computes "$p$ forces $\varphi$" in two ways and compares. The programs are in `examples/F9/names`.
+For the three conditions of Section 5.1 you found all values by hand. A program does the same for each finite poset and each finite name. It can also test the forcing theorem: it computes "$p$ forces $\varphi$" in two ways and compares. The programs are in `examples/F9/names`. The function `NewPoset` builds posets that are trees. For another poset, fill the field `Below` yourself.
 
 ## Which model is this?
 
 Let $\mathbb{P}$ be a finite poset with antisymmetric order, given as a hereditarily finite set, and let $M$ be any countable transitive model of ZFC. Then $\mathbb{P} \in M$, and every subset of $\mathbb{P}$ is in $M$. So a filter is generic over $M$ if and only if it meets *all* dense subsets of $\mathbb{P}$. Such a filter $G$ is in $M$, and $M[G] = M$ by part 4 of @thm:fnam-extension.
 
-A dense set contains each minimal condition $m$, since $m$ is the only extension of $m$. And the set of the minimal conditions is dense. So the generic filters are the sets $\{p : m \le p\}$ for the minimal conditions $m$. The program lists them.
+A dense set contains each minimal condition $m$, since $m$ is the only extension of $m$. And the set of the minimal conditions is dense. So a generic filter $G$ contains a minimal condition $m$. Each $p \in G$ has a common extension with $m$, and this is $m$. So the generic filters are the sets $\{p : m \le p\}$ for the minimal conditions $m$. The program lists them.
 
 The names in the program are finite: a finite list of entries, whose names are finite again. Their values are hereditarily finite sets. The statements are bounded formulas, so they are true in $M[G]$ if and only if they are true in $\mathbf{V}$. So the program does not work with a small copy of forcing. It computes the forcing relation of this chapter, for finite posets, finite names and bounded formulas. What it cannot show is a filter that is not in $M$.
 

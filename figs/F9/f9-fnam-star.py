@@ -2,10 +2,10 @@
 
 from mhb.figlib import FULL, figure, tint
 
-ALT = ("Four rows of boxes with arrows down. The first row is the question sigma = tau. The second row has the questions "
-       "pi in sigma and pi in tau, for pi in the two domains. The third row has pi = rho with rho in the domain of "
-       "sigma, and pi = rho with rho in the domain of tau. After dots the last row is the question: empty name = empty "
-       "name. A long arrow at the right side says that the levels go down.")
+ALT = ("Four rows of boxes with arrows down. The first row is the question sigma = tau. The second row has the "
+       "questions pi in sigma and pi in tau, for pi in the two domains. The third row has pi = rho with rho in the "
+       "domain of sigma, and pi = rho with rho in the domain of tau. Dashed arrows lead to the last row, the "
+       "question: empty name = empty name. A long arrow at the right side says that the levels go down.")
 
 
 @figure("f9-fnam-star", size=(FULL * 0.85, 2.6), alt=ALT)

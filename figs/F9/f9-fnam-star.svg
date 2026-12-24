@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.54pt" height="118.42pt" viewBox="0 0 316.54 118.42">
 <!-- figure f9-fnam-star from figs/F9/f9-fnam-star.py, function star; fig:fnam-star -->
-<metadata id="m3-figure">{"name": "f9-fnam-star", "source": "figs/F9/f9-fnam-star.py", "function": "star", "labels": ["fig:fnam-star"], "sha256": "a9c21f496f10de4c168a121260a31d37f9f6f69ad3964d859d609bc1bea30deb", "alt": "Four rows of boxes with arrows down. The first row is the question sigma = tau. The second row has the questions pi in sigma and pi in tau, for pi in the two domains. The third row has pi = rho with rho in the domain of sigma, and pi = rho with rho in the domain of tau. After dots the last row is the question: empty name = empty name. A long arrow at the right side says that the levels go down."}</metadata>
+<metadata id="m3-figure">{"name": "f9-fnam-star", "source": "figs/F9/f9-fnam-star.py", "function": "star", "labels": ["fig:fnam-star"], "sha256": "cb5731daff0301643bda17c876d603fa992ca2530275f6dccc3c31f64075cfbb", "alt": "Four rows of boxes with arrows down. The first row is the question sigma = tau. The second row has the questions pi in sigma and pi in tau, for pi in the two domains. The third row has pi = rho with rho in the domain of sigma, and pi = rho with rho in the domain of tau. Dashed arrows lead to the last row, the question: empty name = empty name. A long arrow at the right side says that the levels go down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

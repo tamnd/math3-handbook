@@ -46,6 +46,8 @@ $M$ and $M[G]$ are transitive, and $M \subseteq M[G]$. So Chapter 1 tells us wha
 
 *Cardinals.* If a map in $M$ shows that $\alpha$ is not a cardinal, then the same map is in $M[G]$. So $M[G]$ has at most the cardinals of $M$.
 
+*CH.* Both answers "no" come from Chapter 6. Section 6.4 makes CH false in an extension, and Section 6.6 makes it true.
+
 ::: pitfall
 "$M[G]$ has the same ordinals as $M$" does not say that it has the same cardinals. In a forcing argument $\aleph_1$ and $2^{\aleph_0}$ must be read in a model. Write $\omega_1^M$ or $\omega_1^{M[G]}$ if there is a doubt.
 :::
@@ -80,7 +82,7 @@ Let $\varphi$ and $\psi$ be statements of the forcing language.
 
 For $\mathbb{P} = \{\mathbb{1}, a, b\}$ the algebra $\mathbb{B}$ has the four elements $\emptyset$, $\{a\}$, $\{b\}$ and $\mathbb{P}$. The name $\tau = \{(\emptyset, a)\}$ has $\lVert \tau = \check{0} \rVert = \{b\}$ and $\lVert \tau = \check{1} \rVert = \{a\}$. The join of the two is $\mathbb{P}$, although no condition except $a$ and $b$ decides which of the two equations holds.
 
-So "$\varphi$ is forced by $p$" is an inequality in an algebra, and each statement has a truth value in $\mathbb{B}$. Values between $0$ and $1$ belong to statements that $M$ cannot decide.
+So "$\varphi$ is forced by $p$" is an inequality in an algebra, and each statement has a truth value in $\mathbb{B}$. Values between $0$ and $1$ belong to statements that $\mathbb{1}$ does not decide.
 
 ## Forcing over the universe
 

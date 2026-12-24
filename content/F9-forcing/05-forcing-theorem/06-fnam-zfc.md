@@ -42,7 +42,7 @@ Now let $x \in \tau_G$, let $x = \sigma_G$ with $\sigma \in \operatorname{dom}(\
 $$ \dot{f} = \{(\operatorname{op}(\check{\xi}, \sigma_\xi), \mathbb{1}) : \xi < \alpha\} . $$ {#eq:fnam-choice}
 Its value is $f = \{(\xi, (\sigma_\xi)_G) : \xi < \alpha\}$, and each element of $\tau_G$ is some $(\sigma_\xi)_G$. Now let $A \in M[G]$ be a set of nonempty sets, and take such an $f$ for $\bigcup A$. For $x \in A$ let $h(x) = f(\xi)$ for the least $\xi$ with $f(\xi) \in x$. Then $h$ is a choice function, and $h \in M[G]$ by the axioms that we have proved.
 
-*Part 2.* Look at the proof for one axiom $\delta$ of $\Delta$. It is a finite text. It uses finitely many axioms in $M$. Some of them serve the recursions that define names, values and $\Vdash^*$ for atomic formulas. Others give the dense sets in the forcing theorem, for the finitely many formulas that occur. The rest give the sets built above. Put all these axioms for all $\delta \in \Delta$ into $\Lambda$.
+*Part 2.* Look at the proof for one axiom $\delta$ of $\Delta$. It is a finite text. It uses finitely many axioms in $M$. Some of them serve the recursions that define names, values and $\Vdash^*$ for atomic formulas. Others give the dense sets in the forcing theorem, for the finitely many formulas that occur. The rest give the sets built above. Put all these axioms for all $\delta \in \Delta$ into $\Lambda$. Names, values and $M[G]$ then make sense for each transitive model $M$ of $\Lambda$, since $\Lambda$ contains the axioms for their recursions.
 :::
 
 The proof for separation in $M[G]$ uses separation and the forcing theorem in $M$. The proof for replacement uses replacement in $M$, and only the proof for choice uses choice in $M$. So if $M$ is a model of ZF, then $M[G]$ is a model of ZF.

@@ -59,7 +59,7 @@ Let $A \in M$, let $\tau \in M^{\mathbb{P}}$ and let $p \Vdash \tau \in \check{A
 *Part 2.* A common extension would force $\check{x} = \check{y}$, but this is false in every extension.
 :::
 
-So the person in $M$ can list all *possible values* of $\tau$ below $p$: they are the $x \in A$ for which some $q \le p$ forces $\tau = \check{x}$. Different possible values belong to incompatible conditions. If all antichains of $\mathbb{P}$ are small, then there are few possible values. This remark is the start of Section 6.1.
+So the person in $M$ can list all *possible values* of $\tau$ below $p$: they are the $x \in A$ for which some $q \le p$ forces $\tau = \check{x}$. Different possible values belong to incompatible conditions. If all antichains of $\mathbb{P}$ are small, then there are few possible values. This remark is the start of Section 6.3.
 
 ::: example ex:fnam-decide (The least element of the new set)
 In $\operatorname{Fn}(\omega, 2)$ let $\dot{m}$ be a name with $\mathbb{1} \Vdash$ "$\dot{m}$ is the least element of $\dot{c}$". It exists by the maximum principle, since $\mathbb{1}$ forces $\dot{c} \ne \emptyset$. The condition $p = \{(0, 0), (2, 1)\}$ does not decide $\dot{m}$. It leaves two possible values: $p \cup \{(1, 1)\}$ forces $\dot{m} = \check{1}$, and $p \cup \{(1, 0)\}$ forces $\dot{m} = \check{2}$. Without $p$ each $n \in \omega$ is a possible value.
@@ -101,7 +101,7 @@ $$ \bigl( (2^{\aleph_0})^{\aleph_0} \bigr)^M = (2^{\aleph_0})^M $$
 nice names for subsets of $\omega$. The map from the nice names to their values is in $M[G]$, and by the proposition it is onto $\mathcal{P}(\omega) \cap M[G]$. So $M[G]$ has at most as many subsets of $\omega$ as the ordinal $(2^{\aleph_0})^M$ has elements. In particular, if CH is true in $M$, then it is true in $M[G]$: a map from $\omega_1^M$ onto $\mathcal{P}(\omega)$ shows that the continuum of $M[G]$ is at most $\aleph_1$ there.
 :::
 
-One new real does not destroy CH. Chapter 6 adds many.
+So forcing with $\operatorname{Fn}(\omega, 2)$ does not destroy CH. Chapter 6 adds many reals.
 
 ::: check chk:fnam-working
 1. Write the name that this section describes at the start, for $\operatorname{Fn}(\omega, 2)$ and the values $1$ and $2$ in place of $5$ and $7$.
