@@ -33,11 +33,7 @@ For countably many points $x$ such a filter exists by the lemma of Rasiowa and S
 
 Suppose nevertheless that a filter $G$ meets $D_x$ for each $x \in X$. Then $X \subseteq U$. Any finite number of conditions in $G$ lie in one condition of $G$. So any finite part of $U$ has length less than $\varepsilon$, and we shall see that $U$ is covered by intervals of total length at most $\varepsilon$. This is possible for each $\varepsilon$, and so $X$ has measure zero.
 
-So a set-theoretic hypothesis on *one* poset, "there is a filter that meets these $\aleph_1$ dense sets", answers question 1. Each of the other two questions leads to a poset too, a little larger. Must we add one axiom for each of them? Here the common property of all these posets helps. None of them has an uncountable antichain. Martin's axiom says that for all such posets the filter exists.
-
-::: pitfall
-In this chapter "small" means "of size less than $2^{\aleph_0}$". It does not say that ZFC treats such a set as small. That is the content of the axiom, and in a model without the axiom a set of $\aleph_1$ reals can fail to have measure zero although $\aleph_1 < 2^{\aleph_0}$.
-:::
+So a hypothesis on *one* poset, "there is a filter that meets these $\aleph_1$ dense sets", answers question 1. Each of the other two questions leads to a poset too. Must we add one axiom for each of them? Here a common property helps: none of these posets has an uncountable antichain. Martin's axiom says that for all such posets the filter exists.
 
 ::: check chk:itma-opening
 1. Let $\varepsilon = 1$ and $p = (0, \frac{1}{4}) \cup (1, \frac{3}{2})$. Give an extension of $p$ that contains the points $2$, $3$ and $4$.

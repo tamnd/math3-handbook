@@ -71,7 +71,7 @@ $$ \operatorname{supp}(p_\xi) \cap \operatorname{supp}(p_\eta) = R \quad \text{f
 Since $R$ is finite and $\alpha$ is a limit, there is a $\beta < \alpha$ with $R \subseteq \beta$. By the induction hypothesis $\mathbb{P}_\beta$ has the ccc. So there are $\xi \ne \eta$ in $J$ such that $p_\xi \restriction \beta$ and $p_\eta \restriction \beta$ are equal or compatible. By part 2 of @lem:itma-restriction the conditions $p_\xi$ and $p_\eta$ are compatible.
 :::
 
-@fig:itma-support shows the limit step. The proof is the same for each limit, of whatever cofinality. It is the place where we need finite supports.
+@fig:itma-support shows the limit step. The proof is the same for each limit, of whatever cofinality.
 
 ::: figure fig:itma-support {fig=f9-itma-support width=0.95}
 Four conditions of an iteration, one in each row, with their finite supports. The supports form a Δ-system. The root lies below $\beta$, and beyond $\beta$ no two supports meet. So two conditions are compatible as soon as their parts below $\beta$ are compatible.
@@ -79,7 +79,7 @@ Four conditions of an iteration, one in each row, with their finite supports. Th
 
 ## A real appears early
 
-At a limit step new sets can appear. The model $M[G_\omega]$ is in general larger than the union of the models $M[G_n]$. In fact finite support iterations of nontrivial posets add a new real at each limit step (@exr:itma-limit-cohen). If the length has a large cofinality, this does not harm the last step.
+At a limit step new sets can appear. The model $M[G_\omega]$ is in general larger than the union of the models $M[G_n]$. In fact $\omega$ nontrivial steps with finite support always add a new Cohen real (@exr:itma-limit-cohen). If the length has a large cofinality, this does not harm the last step.
 
 ::: lemma lem:itma-reals-last-stage (Small sets appear early)
 Let $\kappa$ be an uncountable regular cardinal in $M$. Let $\mathbb{P}_\kappa$ be a finite support iteration of length $\kappa$ that has the ccc in $M$, and let $G$ be generic on $\mathbb{P}_\kappa$ over $M$. Let $\mu < \kappa$ be an ordinal, and let $X \in M[G]$ be a subset of $\mu$. Then $X \in M[G_\alpha]$ for some $\alpha < \kappa$.
@@ -93,11 +93,7 @@ Work in $M$. Each $C_\xi$ is countable, and each condition in it has a finite su
 Let $p \in C_\xi$. The support of $p$ is contained in $\alpha$, so $p = i_{\alpha\kappa}(p \restriction \alpha)$. By part 4 of @lem:itma-restriction we have $p \in G$ if and only if $p \restriction \alpha \in G_\alpha$. So $X$ is the set of all $\xi < \mu$ such that $p \restriction \alpha \in G_\alpha$ for some $p \in C_\xi$. This set is in $M[G_\alpha]$.
 :::
 
-For $\mu = \omega$ this says that each real of the last model is in an earlier model. The same is true for codes of posets of size less than $\kappa$, and this is what the next section uses.
-
-::: pitfall
-The lemma is about *small* sets. The filter $G$ itself is a subset of $\mathbb{P}_\kappa$ and is in no $M[G_\alpha]$ if the posets are nontrivial.
-:::
+For $\mu = \omega$ this says that each real of the last model is in an earlier model. The next section uses the lemma for codes of posets of size less than $\kappa$. It is false for large sets, for example for $G$ itself.
 
 ::: check chk:itma-iteration
 1. In @ex:itma-cohen-iteration let $p$ be the condition for the partial function $\{((0, 3), 1), ((5, 0), 0), ((5, 2), 1)\}$. What are $\operatorname{supp}(p)$ and $p \restriction 5$?

@@ -88,7 +88,7 @@ So each $N_\xi$ is contained in one of the sets $\mathbb{R} \setminus U_n$. Thes
 The proof uses only that $\mathbb{R}$ has a countable base of open sets. So the theorem is true in every metric space with a countable base, for example in $2^\omega$ and $\omega^\omega$.
 
 ::: remark rem:itma-baire (A stronger category theorem)
-By @thm:baire-category the line is not meagre. So under $\mathrm{MA}(\kappa)$ the line is not the union of $\kappa$ meagre sets, and the intersection of $\kappa$ dense open sets of reals is dense. (Apply the theorem to the complements, and then look at an interval.) This cannot go on to $2^{\aleph_0}$, since the line is the union of $2^{\aleph_0}$ points. We find again that $\kappa < 2^{\aleph_0}$.
+By @thm:baire-category the line is not meagre. So under $\mathrm{MA}(\kappa)$ the line is not the union of $\kappa$ meagre sets. But it is the union of $2^{\aleph_0}$ points. We find again that $\kappa < 2^{\aleph_0}$.
 :::
 
 ::: check chk:itma-category-measure

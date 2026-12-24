@@ -8,9 +8,9 @@ A countable set of real numbers has measure zero. The whole line does not. If CH
 The sizes from $\aleph_0$ to $2^{\aleph_0}$. For countable sets and for sets of the size of the line the answers are theorems. For the sizes between them ZFC leaves the three questions open, and Martin's axiom gives the answer of the countable case.
 :::
 
-In @fig:itma-opening the left end is known from analysis. A countable set is meagre and has measure zero, and a sequence of functions on $\omega$ has a common bound at almost all places. The axiom moves these facts to the right, up to the size of the line but not to the line itself. It is a statement on posets: a filter that meets countably many dense sets always exists, and now we ask for filters that meet more.
+In @fig:itma-opening the left end is known from analysis. The axiom moves these facts to the right, up to the size of the line but not to the line itself. It is a statement on posets: a filter that meets countably many dense sets always exists, and now we ask for filters that meet more.
 
-Section 9.1 meets a question about $\aleph_1$ reals and finds the axiom in its answer. Section 9.2 states Martin's axiom, MA, and finds its limits. Section 9.3 applies it to unions of small sets of reals. Section 9.4 applies it to Suslin lines, to products of posets and to the powers of cardinals. All this is mathematics in ZFC with one more hypothesis. Then we build a model in which the hypothesis is true. Section 9.5 forces two times in a row, and Section 9.6 forces as many times as we like. Section 9.7 uses an iteration in which each small poset gets its turn, and it gives MA together with the failure of CH. So Suslin's hypothesis is independent of ZFC. Section 9.8 measures the sizes between $\aleph_0$ and the continuum with four cardinals, and it describes two stronger axioms. In Section 9.9 a program plans the turns. The last section is a link to algebra: the same two worlds, $\mathbf{V} = \mathbf{L}$ and MA, disagree about a question on abelian groups.
+Section 9.1 meets a question about $\aleph_1$ reals and finds the axiom in its answer. Section 9.2 states Martin's axiom, MA, and finds its limits. Section 9.3 applies it to unions of small sets of reals. Section 9.4 applies it to Suslin lines, to products of posets and to the powers of cardinals. All this is mathematics in ZFC with one more hypothesis. Then we build a model in which the hypothesis is true. Section 9.5 forces two times in a row, and Section 9.6 forces as many times as we like. In Section 9.7 each small poset gets its turn, and this gives MA together with the failure of CH. So Suslin's hypothesis is independent of ZFC. Section 9.8 studies four cardinals between $\aleph_0$ and the continuum and two stronger axioms. In Section 9.9 a program plans the turns. The last section is a link to algebra.
 
 ## Goals
 
@@ -23,7 +23,7 @@ After this chapter you can:
 - force with a name of a poset, and split a generic filter into its two steps;
 - define an iteration with finite support, and prove that it keeps the countable chain condition;
 - plan an iteration that treats each small poset, and prove that MA with the negation of CH is consistent if ZFC is;
-- compare the cardinals $\mathfrak{p}$, $\mathfrak{t}$, $\mathfrak{b}$ and $\mathfrak{d}$.
+- put the cardinals $\mathfrak{p}$, $\mathfrak{t}$, $\mathfrak{b}$ and $\mathfrak{d}$ in order.
 
 ## Prerequisites
 

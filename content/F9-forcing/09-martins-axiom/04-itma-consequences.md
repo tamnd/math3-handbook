@@ -2,7 +2,7 @@
 title: Trees, products and codes
 ---
 
-Three more consequences of the axiom belong to set theory itself. The first two say that $\mathrm{MA}(\aleph_1)$ removes the objects that $\mathbf{V} = \mathbf{L}$ builds. The third computes powers of cardinals.
+Three more consequences of the axiom belong to set theory itself. The first two exclude objects that exist if $\mathbf{V} = \mathbf{L}$. The third computes powers of cardinals.
 
 ## No Suslin line
 
@@ -121,10 +121,10 @@ Assume $\mathrm{MA}$. Then $2^\kappa = 2^{\aleph_0}$ for each infinite cardinal 
 The first part is the theorem. Let $\kappa = \operatorname{cf}(2^{\aleph_0})$, and suppose $\kappa < 2^{\aleph_0}$. Then $2^\kappa = 2^{\aleph_0}$, so $\operatorname{cf}(2^\kappa) = \operatorname{cf}(2^{\aleph_0}) = \kappa$. But $\operatorname{cf}(2^\kappa) > \kappa$ by @cor:cof-cof-power. This is a contradiction.
 :::
 
-So MA excludes the value $2^{\aleph_0} = \aleph_{\omega_1}$, which the method of Section 6.5 allows. And under MA and not CH we have $2^{\aleph_0} = 2^{\aleph_1}$, which contradicts GCH in a second place.
+So MA excludes the value $2^{\aleph_0} = \aleph_{\omega_1}$, which the method of Section 6.5 allows.
 
 ::: pitfall
-In the theorem the *order* of the quantifiers is important. For each subset $\mathcal{B}$ of $\mathcal{A}$ there is one poset, and one use of MA gives one code. We never ask for a filter that works for all $\mathcal{B}$ at the same time.
+For each subset $\mathcal{B}$ of $\mathcal{A}$ there is one poset, and one use of MA gives one code. We never ask for a filter that works for all $\mathcal{B}$ at the same time.
 :::
 
 ::: check chk:itma-consequences

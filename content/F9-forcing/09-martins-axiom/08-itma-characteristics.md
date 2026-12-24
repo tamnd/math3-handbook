@@ -2,7 +2,7 @@
 title: Other sizes and stronger axioms
 ---
 
-If CH fails, there are cardinals between $\aleph_0$ and $2^{\aleph_0}$. Many questions about reals ask for the least size of a set of reals with some property. The answer is an uncountable cardinal that is at most $2^{\aleph_0}$. We look at four such numbers and then at two axioms that are stronger than $\mathrm{MA}$.
+Many questions about reals ask for the least size of a set of reals with some property. The answer is an uncountable cardinal that is at most $2^{\aleph_0}$. We look at four such numbers and then at two axioms that are stronger than $\mathrm{MA}(\aleph_1)$.
 
 ## Four cardinals
 
@@ -14,10 +14,8 @@ For $f, g \in \omega^\omega$ we write $f \le^* g$ if $f(n) \le g(n)$ for all but
 3. A family $\mathcal{F}$ of subsets of $\omega$ has the *strong finite intersection property* if each intersection of finitely many of its members is infinite. A *pseudo-intersection* of $\mathcal{F}$ is an infinite set $A \subseteq \omega$ with $A \subseteq^* B$ for each $B \in \mathcal{F}$. The *pseudo-intersection number* $\mathfrak{p}$ is the least size of a family that has the strong finite intersection property and no pseudo-intersection.
 4. A *tower* is a sequence $(A_\alpha)_{\alpha < \lambda}$ of infinite subsets of $\omega$ with $A_\beta \subseteq^* A_\alpha$ for $\alpha < \beta < \lambda$ that has no pseudo-intersection. The *tower number* $\mathfrak{t}$ is the least length $\lambda$ of a tower. It is a cardinal, since a cofinal part of a tower is a tower.
 
-A **cardinal characteristic of the continuum** is a cardinal of this kind: the least size of a family of reals, or of sets of reals, with some property that no countable family has.
+A cardinal of this kind is called a **cardinal characteristic of the continuum**: the least size of a family of reals, or of sets of reals, with some property that no countable family has.
 :::
-
-The last sentence describes a use of words and is not a definition in the strict sense. The least size of a non-meagre set of reals is a further example.
 
 ::: theorem thm:itma-inequalities (The order of the four cardinals)
 $$ \aleph_1 \le \mathfrak{p} \le \mathfrak{t} \le \mathfrak{b} \le \mathfrak{d} \le 2^{\aleph_0} . $$ {#eq:itma-inequalities}
@@ -52,12 +50,12 @@ Let $\mathcal{F}$ be a family of at most $\kappa$ sets with the strong finite in
 :::
 
 ::: figure fig:itma-inequalities {fig=f9-itma-inequalities width=0.95}
-The order of the cardinals. An arrow goes from the smaller cardinal to the larger one. The first two characteristics are about subsets of $\omega$ and the last two about functions. The mark between $\mathfrak{p}$ and $\mathfrak{t}$ stands for a theorem of Malliaris and Shelah: the two are equal.
+The order of the cardinals. An arrow goes from the smaller cardinal to the larger one. The mark between $\mathfrak{p}$ and $\mathfrak{t}$ stands for a theorem of Malliaris and Shelah: the two are equal.
 :::
 
 ## Three models
 
-What do these numbers look like in the models that we know? For the Cohen model we need one more fact.
+For the Cohen model we need one more fact.
 
 ::: proposition prop:itma-suslin-stays (A Suslin tree that survives)
 Let $T \in M$ be a normal Suslin tree in $M$, and let $\mathbb{P} \in M$ have the Knaster property in $M$. If $G$ is generic on $\mathbb{P}$ over $M$, then $T$ is a Suslin tree in $M[G]$.
@@ -93,7 +91,7 @@ For more than sixty years it was not known whether $\mathfrak{p} < \mathfrak{t}$
 
 ## Two axioms that decide the continuum
 
-$\mathrm{MA}$ does not decide $2^{\aleph_0}$. If we ask for filters for more posets, but only for $\aleph_1$ dense sets, this changes. Proper posets were defined in @def:pcar-proper. A poset *preserves stationary subsets of $\omega_1$* if each stationary subset of $\omega_1$ is forced to stay stationary. Each poset with the ccc is proper, and proper posets preserve stationary subsets of $\omega_1$ (@thm:pcar-proper).
+$\mathrm{MA}$ does not decide $2^{\aleph_0}$. This changes if we ask for filters for more posets, but only for $\aleph_1$ dense sets. Proper posets were defined in @def:pcar-proper. A poset *preserves stationary subsets of $\omega_1$* if each stationary subset of $\omega_1$ is forced to stay stationary. Each poset with the ccc is proper, and proper posets preserve stationary subsets of $\omega_1$ (@thm:pcar-proper).
 
 ::: definition def:itma-pfa (Two forcing axioms)
 The **proper forcing axiom** (PFA) says: if $\mathbb{P}$ is a proper poset and $\mathcal{D}$ is a set of at most $\aleph_1$ dense subsets of $\mathbb{P}$, then there is a filter on $\mathbb{P}$ that meets each $D \in \mathcal{D}$.
@@ -106,7 +104,7 @@ So MM implies PFA, and PFA implies $\mathrm{MA}(\aleph_1)$. We state without pro
 - If ZFC with "there is a supercompact cardinal" is consistent, then so are ZFC with PFA (Baumgartner, using Shelah's theory of proper forcing) and ZFC with MM [@foremanmagidorshelah1988]. A supercompact cardinal is much larger than the measurable cardinals of Chapter 10.
 - MM implies $2^{\aleph_0} = \aleph_2$ [@foremanmagidorshelah1988]. Todorčević and Veličković showed that PFA is enough for this; see the survey [@moore2010].
 
-Therefore both axioms refute CH and fix the value of the continuum. Asperó and Schindler proved that a stronger form of MM, called $\mathrm{MM}^{++}$, implies the axiom $(*)$ of Woodin [@asperoschindler2021]. This answered a question of the 1990s about two axioms that both give $2^{\aleph_0} = \aleph_2$.
+So both axioms refute CH. Asperó and Schindler proved that a stronger form of MM, called $\mathrm{MM}^{++}$, implies the axiom $(*)$ of Woodin [@asperoschindler2021]. This answered a question of the 1990s about two axioms that both give $2^{\aleph_0} = \aleph_2$.
 
 ::: check chk:itma-characteristics
 1. Find a pseudo-intersection of the family of the sets $B_m = \{k : 2^m \text{ divides } k\}$, for $m \in \omega$.

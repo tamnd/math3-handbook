@@ -99,11 +99,11 @@ Show that $\mathfrak{p} = \aleph_1$ implies $\mathfrak{t} = \aleph_1$. Suppose t
 A task $(\beta, \gamma)$ *waits* from step $\beta$ to its turn. Look at the tasks with $\beta, \gamma < 100$.
 
 1. Compute the longest wait and the average wait for @alg:itma-bookkeeping. Guess formulas for side $n$ and prove them.
-2. Do the same for the longest wait with the walk along the diagonals $\beta + \gamma = d$, from $(0, d)$ to $(d, 0)$.
+2. Find the longest wait for the walk along the diagonals $\beta + \gamma = 0, 1, 2, \dots$, from $(0, d)$ to $(d, 0)$.
 :::
 
 ::: exercise exr:itma-lean {level=2 lean=true}
-Prove @lem:itma-branches in Lean for sequences `x : ℕ → Bool`. Let the branch of `x` be the set of the lists `(List.range n).map x`. Show that it is infinite, and that two different sequences have branches with a finite intersection.
+Prove @lem:itma-branches in Lean for sequences `x : ℕ → Bool`. The branch of `x` is the set of the lists `(List.range n).map x`.
 :::
 
 ## Talk about it

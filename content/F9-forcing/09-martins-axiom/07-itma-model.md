@@ -2,7 +2,7 @@
 title: A model of Martin's axiom
 ---
 
-Now we build an extension in which the axiom is true and CH is false. The idea is simple to say. We go through $\kappa$ steps, and in each step we take one small ccc poset and add a generic filter for it. At the end every small ccc poset has had its turn. The difficulty is that most of these posets do not exist when we begin.
+Now we build an extension in which the axiom is true and CH is false. We go through $\kappa$ steps, and in each step we take one small ccc poset and add a generic filter for it. At the end every small ccc poset has had its turn. The difficulty is that most of these posets do not exist when we begin.
 
 ## Give everybody a turn
 
@@ -60,7 +60,7 @@ By @prop:fnam-nice-names $R$ is the value of a nice $\mathbb{P}_\beta$-name. So 
 Hence $\mathrm{MA}(\lambda)$ is true in $M[G]$ for each infinite $\lambda < \kappa$. By @prop:itma-bounds $\lambda < 2^{\aleph_0}$ for all these $\lambda$, so $2^{\aleph_0} \ge \kappa$. Together $2^{\aleph_0} = \kappa$, and $\mathrm{MA}$ is true.
 :::
 
-One turn for each task was enough. At its turn the poset may have more dense sets than at the step $\beta$ at which it appeared, and the generic filter $H_\alpha$ meets them all. Dense sets that appear after the turn $\alpha$ do no harm. If we want a filter for them, we take a later $\beta$, and there the same poset has a new name and a new number.
+One turn for each task was enough. Dense sets that appear after the turn do no harm. If we want a filter for them, we take a later $\beta$, and there the same poset has a new name and a new number.
 
 ## Suslin's hypothesis
 

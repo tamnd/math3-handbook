@@ -2,7 +2,7 @@
 title: Two steps
 ---
 
-We now want a model of Martin's axiom. The plan is to add one filter after another. In each step the poset is an element of the extension that we have reached, and the first model does not know it. This section shows that two such steps are one step with a poset of the first model.
+We now want a model of Martin's axiom. The plan is to add one filter after another. In each step the poset is in the extension that we have reached, and the first model may not contain it. We show that two such steps are one step with a poset of the first model.
 
 Throughout, $M$ is a countable transitive model of ZFC, and $\mathbb{P} \in M$ is a forcing poset.
 
@@ -22,7 +22,7 @@ $$ \dot{\mathbb{Q}} = \{(\check{\mathbb{1}}, \emptyset)\} \cup \{(\check{x}, p) 
 Let $p = \{(0, 1), (2, 0)\}$. Then $p$ knows that $a_0$ is in the second poset and that $a_2$ is not in it. It does not decide the question for $a_1$. The stronger condition $p \cup \{(1, 1)\}$ knows that $a_1$ is in it.
 :::
 
-The example shows what a condition for both steps has to be. It is a pair $(p, \dot{q})$, where $p$ *knows* that $\dot{q}$ names an element of the second poset.
+So a condition for both steps is a pair $(p, \dot{q})$, where $p$ *knows* that $\dot{q}$ names an element of the second poset.
 
 ## The two-step poset
 
@@ -36,7 +36,7 @@ The order is: $(p', \dot{q}') \le (p, \dot{q})$ if $p' \le p$ and $p' \Vdash \do
 
 The names $\dot{q}$ come from the set $\operatorname{dom}(\dot{\mathbb{Q}})$. All names for elements of $\dot{\mathbb{Q}}$ together would be a proper class. The relation $\Vdash$ is definable in $M$ (@thm:fnam-definability), so the new poset is an element of $M$. The relation $\le$ is transitive: if $p'' \le p' \le p$, then $p''$ forces all that $p'$ forces.
 
-In @fig:itma-two-step a condition is a point of a column. The column is over $p$, and in it we see the elements that $p$ knows.
+In @fig:itma-two-step a condition is a point in the column over $p$.
 
 ::: figure fig:itma-two-step {fig=f9-itma-two-step width=0.95}
 Three conditions of the first poset and, over each of them, the elements $a_0, a_1, a_2$ of the second poset. Filled points are conditions $(p, \check{a}_n)$. An open circle is an open question, and a cross is an element that will never be there.
@@ -89,7 +89,7 @@ If $\mathbb{Q} \in M$, then $\mathbb{P} * \check{\mathbb{Q}}$ gives the same ext
 
 ## The chain condition
 
-A product of two ccc posets need not have the ccc. A two-step iteration behaves better, because we ask for the ccc of the second poset in $M[G]$ and not in $M$.
+A product of two ccc posets need not have the ccc. For two steps we ask for the ccc of the second poset in $M[G]$ and not in $M$, and this helps.
 
 ::: theorem thm:itma-ccc-two-step (The ccc for two steps)
 Let $\mathbb{P}$ have the ccc in $M$, and let $\mathbb{1}$ force that $\dot{\mathbb{Q}}$ has the ccc. Then $\mathbb{P} * \dot{\mathbb{Q}}$ has the ccc in $M$.
