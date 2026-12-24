@@ -94,7 +94,7 @@ For each axiom $\sigma$ of ZFC, ZFC proves: $\mathbb{1} \Vdash^* \sigma$ for eve
 Suppose that $\mathbb{1} \Vdash^* \sigma$ is false for some poset. By part 3 of @lem:fnam-star-rules there is a condition $p$ with $p \Vdash^* \neg \sigma$. So the sentence "there are $\mathbb{P}$ and $p \in \mathbb{P}$ with $p \Vdash^* \neg \sigma$" is true. By @cor:absm-ctm-parameters this sentence is true in a countable transitive model $M$ of a finite list that is as long as we want. Take such $\mathbb{P}, p \in M$ and a generic filter $G$ with $p \in G$. Then $\sigma$ is false in $M[G]$, against part 2 of @thm:fnam-zfc. The second claim has the same proof: otherwise a model $M[G]$ would satisfy $\varphi$ and $\neg \psi$.
 :::
 
-So "let $G$ be generic over $\mathbf{V}$, and work in $\mathbf{V}[G]$" can be read as a proof about $\Vdash^*$: each sentence of the proof is forced by $\mathbb{1}$, or by the condition that the text has in $G$. Section 12.4 builds the model of names with Boolean values that belongs to this reading. In this volume we go on with countable models, because there the filter is a set that you can hold.
+So "let $G$ be generic over $\mathbf{V}$, and work in $\mathbf{V}[G]$" can be read as a proof about $\Vdash^*$. Each sentence of the proof is forced by $\mathbb{1}$, or by the condition that the text has in $G$. Section 12.4 builds the model of names with Boolean values that belongs to this reading. In this volume we go on with countable models, because there the filter is a set that you can hold.
 
 ::: check chk:fnam-metatheory
 1. A student says: "Forcing shows that ZFC does not prove CH, but only under the assumption that there is a countable transitive model of ZFC." What do you answer?

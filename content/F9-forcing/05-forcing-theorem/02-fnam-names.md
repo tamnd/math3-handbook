@@ -90,11 +90,11 @@ Let $M$ be a countable transitive model of ZFC, let $\mathbb{P} \in M$ be a forc
 4. If $N$ is a transitive model of ZF with $M \subseteq N$ and $G \in N$, then $M[G] \subseteq N$.
 :::
 
+@fig:fnam-extension shows the result. The extension is wider than $M$ and not higher.
+
 ::: figure fig:fnam-extension {fig=f9-fnam-extension width=0.62}
 The model $M$ inside its generic extension $M[G]$. The new sets are in the coloured part. Both models have the same ordinals, so they have the same height. The filter $G$ is new if each condition has two incompatible extensions.
 :::
-
-@fig:fnam-extension shows the result. The extension is wider than $M$ and not higher.
 
 ::: proof
 *Part 1.* This is @lem:fnam-check.

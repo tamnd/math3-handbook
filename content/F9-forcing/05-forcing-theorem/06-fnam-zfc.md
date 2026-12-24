@@ -8,7 +8,7 @@ Let $\dot{c}$ be the name of the new set $c \subseteq \omega$, and let $\varphi(
 
 ::: theorem thm:fnam-zfc (ZFC in the generic extension)
 1. Let $M$ be a countable transitive model of ZFC, let $\mathbb{P} \in M$ be a forcing poset, and let $G$ be generic on $\mathbb{P}$ over $M$. Then $M[G]$ is a countable transitive model of ZFC.
-2. For each finite list $\Delta$ of axioms of ZFC there is a finite list $\Lambda$ of axioms of ZFC such that ZFC proves: if $M$ is a countable transitive model of $\Lambda$, $\mathbb{P} \in M$ is a forcing poset and $G$ is generic on $\mathbb{P}$ over $M$, then all sentences of $\Delta$ are true in $M[G]$.
+2. For each finite list $\Delta$ of axioms of ZFC there is a finite list $\Lambda$ of axioms of ZFC such that ZFC proves the following. Let $M$ be a countable transitive model of $\Lambda$, let $\mathbb{P} \in M$ be a forcing poset, and let $G$ be generic on $\mathbb{P}$ over $M$. Then all sentences of $\Delta$ are true in $M[G]$.
 :::
 
 *Plan of the proof.* By @thm:fnam-extension, $M[G]$ is countable and transitive. So @prop:absm-axiom-tests tells us for each axiom which set must be in $M[G]$. A set is in $M[G]$ as soon as we give a name for it in $M$. For most axioms the name is made of entries with the condition $\mathbb{1}$, and it may have a value that is too large. Separation, which we prove early, then cuts it down. @fig:fnam-comprehension shows the name for separation. The conditions at its entries are found with the forcing relation.
@@ -42,7 +42,7 @@ Now let $x \in \tau_G$, let $x = \sigma_G$ with $\sigma \in \operatorname{dom}(\
 $$ \dot{f} = \{(\operatorname{op}(\check{\xi}, \sigma_\xi), \mathbb{1}) : \xi < \alpha\} . $$ {#eq:fnam-choice}
 Its value is $f = \{(\xi, (\sigma_\xi)_G) : \xi < \alpha\}$, and each element of $\tau_G$ is some $(\sigma_\xi)_G$. Now let $A \in M[G]$ be a set of nonempty sets, and take such an $f$ for $\bigcup A$. For $x \in A$ let $h(x) = f(\xi)$ for the least $\xi$ with $f(\xi) \in x$. Then $h$ is a choice function, and $h \in M[G]$ by the axioms that we have proved.
 
-*Part 2.* Look at the proof for one axiom $\delta$ of $\Delta$. It is a finite text. It uses finitely many axioms in $M$: for the recursions that define names, values and $\Vdash^*$ for atomic formulas, for the dense sets in the forcing theorem for the finitely many formulas that occur, and for the sets built above. Put all these axioms for all $\delta \in \Delta$ into $\Lambda$.
+*Part 2.* Look at the proof for one axiom $\delta$ of $\Delta$. It is a finite text. It uses finitely many axioms in $M$. Some of them serve the recursions that define names, values and $\Vdash^*$ for atomic formulas. Others give the dense sets in the forcing theorem, for the finitely many formulas that occur. The rest give the sets built above. Put all these axioms for all $\delta \in \Delta$ into $\Lambda$.
 :::
 
 The proof for separation in $M[G]$ uses separation and the forcing theorem in $M$. The proof for replacement uses replacement in $M$, and only the proof for choice uses choice in $M$. So if $M$ is a model of ZF, then $M[G]$ is a model of ZF.

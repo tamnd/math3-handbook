@@ -38,7 +38,7 @@ for _, e := range t {
 return value
 ```
 
-For the 8 names of Section 5.1 the program gives the table there. For the name $\rho$ of @ex:fnam-level-two it gives the code $3$ for both filters, which is the set $2$. A code has 64 bits here, so the level of a name can be at most $4$: the set of all 16 sets of $V_4$ has the code $2^{16} - 1$, and one level more needs $2^{16}$ bits.
+For the 8 names of Section 5.1 the program gives the table there. For the name $\rho$ of @ex:fnam-level-two it gives the code $3$ for both filters, which is the set $2$. A code has 64 bits here, so the level of a name can be at most $4$. The set of all 16 sets of $V_4$ has the code $2^{16} - 1$, and one level more needs $2^{16}$ bits.
 
 ## The forcing relation for bounded formulas
 
