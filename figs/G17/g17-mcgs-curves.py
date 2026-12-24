@@ -60,7 +60,7 @@ def curves(c):
     for i, x in enumerate((-HOLE, HOLE)):
         c.path([(x + 0.72 * math.cos(u), 0.44 * math.sin(u)) for u in t], color="ink", width=1.1, closed=True)
         c.label((x, 0.44), f"a_{i + 1}", pos="above")
-    around(c, (-RIGHT, 0), (-HOLE - HALF, 0), 0.13, "accent", "b_1", (-RIGHT, 0), "left")
-    around(c, (HOLE + HALF, 0), (RIGHT, 0), 0.13, "accent", "b_2", (RIGHT, 0), "right")
-    around(c, (-HOLE + HALF, 0), (HOLE - HALF, 0), 0.13, "accent", "c_1", (0.42, -0.13), "below")
+    around(c, (-RIGHT, 0), (-HOLE - HALF, 0), 0.13, "series1", "b_1", (-RIGHT, 0), "left")
+    around(c, (HOLE + HALF, 0), (RIGHT, 0), 0.13, "series1", "b_2", (RIGHT, 0), "right")
+    around(c, (-HOLE + HALF, 0), (HOLE - HALF, 0), 0.13, "series1", "c_1", (0.42, -0.13), "below")
     around(c, (0, NECK), (0, -NECK), 0.14, "series2", "s", (0, NECK), "above")

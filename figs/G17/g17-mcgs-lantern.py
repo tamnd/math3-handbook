@@ -121,7 +121,7 @@ def lantern(l, m, r):
         for j, h in HOLES.items():
             c.circle(h, R, color="ink", width=0.9, fill="white")
             c.label(h, str(j), pos="center", size="footnotesize")
-    for name, color, at, pos in (("x", "accent", 165, "left"), ("y", "ink", 15, "right"), ("z", "series2", -90, "below")):
+    for name, color, at, pos in (("x", "series1", 165, "left"), ("y", "ink", 15, "right"), ("z", "series2", -90, "below")):
         c0 = CENTRES[name]
         q = 1.365
         l.circle(c0, q, color=color, width=1.2)
@@ -129,8 +129,8 @@ def lantern(l, m, r):
     for c in (m, r):
         c.point(STAR, "*", pos="above", r=1.7)
     for j, arc in ARCS.items():
-        m.path(arc, color="accent" if j == 1 else "ink", width=1.2)
-    m.label(ARCS[1][70], "e_1", pos="left", color="accent", size="footnotesize")
+        m.path(arc, color="series1" if j == 1 else "ink", width=1.2)
+    m.label(ARCS[1][70], "e_1", pos="left", color="series1", size="footnotesize")
     m.label((0, 1.75), "e_2", pos="right", size="footnotesize", gap=1.5)
     m.label(ARCS[3][100], "e_3", pos="right", size="footnotesize")
-    r.path(IMAGE, color="accent", width=1.2)
+    r.path(IMAGE, color="series1", width=1.2)
