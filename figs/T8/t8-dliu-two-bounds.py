@@ -57,9 +57,9 @@ for n in range(1, LAST + 1):
 FIRST = next(n for n, y in UPPER if y < -log(Q))
 assert FIRST == 10
 
-ALT = ("Dots for n from 1 to 24 that fall from about -3 to below -14, with jumps upward at the prime powers. A thin line above "
-       "them is their upper bound. A dashed horizontal line at -log 1000, about -6.9, is above the thin line from n = 10 on "
-       "for many n. The first such point is marked.")
+ALT = ("Dots for n from 1 to 24 that fall from about -3 to below -14, with a jump upward at each prime from 5 on. A "
+       "thin line above them is their upper bound. A dashed horizontal line at -log 1000, about -6.9, is above the "
+       "thin line from n = 10 on for many n. The first such point is marked.")
 
 
 @figure("t8-dliu-two-bounds", size=(FULL, 2.4), aspect="auto", alt=ALT)

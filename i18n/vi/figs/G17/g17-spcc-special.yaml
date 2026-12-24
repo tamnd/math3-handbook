@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-spcc-special.py in Vietnamese.
 '(a)~six squares': '(a)~sáu hình vuông'
 '(b)~the crossing graph': '(b)~đồ thị cắt nhau'
+alt:
+  g17-spcc-special: "Bên trái: sáu hình vuông xếp thành một dãy bậc thang. Mỗi hình vuông có hai cạnh nằm ngang mang số lẻ và hai cạnh thẳng đứng mang số chẵn, và các cạnh có cùng số có một mũi tên đơn hoặc một mũi tên đôi. Các cặp là 1 và 2, 3 và 2, 3 và 4, 5 và 4, 5 và 6, 1 và 6. Các đường tô màu nối trung điểm của các cạnh đối nhau. Bên phải: một hình sáu cạnh với các đỉnh 1 đến 6 có cùng các màu đó."

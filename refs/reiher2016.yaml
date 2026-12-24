@@ -1,0 +1,12 @@
+key: reiher2016
+type: article
+authors: [C. Reiher]
+title: The clique density theorem
+journal: Annals of Mathematics
+volume: 184
+number: 3
+year: 2016
+pages: 683-707
+doi: 10.4007/annals.2016.184.3.1
+open: false
+note: Proves the clique density conjecture of Lovász and Simonovits for complete graphs of every order.

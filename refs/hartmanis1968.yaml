@@ -1,0 +1,12 @@
+key: hartmanis1968
+type: article
+authors: [Juris Hartmanis]
+title: Computational complexity of one-tape Turing machine computations
+venue: Journal of the ACM
+volume: "15"
+number: "2"
+pages: 325-339
+year: 1968
+doi: 10.1145/321450.321464
+open: false
+note: Shows with crossing sequences that a one-tape Turing machine whose time is o(n log n) decides a regular language.

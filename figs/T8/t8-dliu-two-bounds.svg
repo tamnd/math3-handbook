@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure t8-dliu-two-bounds from figs/T8/t8-dliu-two-bounds.py, function plot; fig:dliu-two-bounds -->
-<metadata id="m3-figure">{"name": "t8-dliu-two-bounds", "source": "figs/T8/t8-dliu-two-bounds.py", "function": "plot", "labels": ["fig:dliu-two-bounds"], "sha256": "2c8e9c01e87964e6c28aa6c26bc8987dce21462d87669f0ad9f3f518e382fe80", "alt": "Dots for n from 1 to 24 that fall from about -3 to below -14, with jumps upward at the prime powers. A thin line above them is their upper bound. A dashed horizontal line at -log 1000, about -6.9, is above the thin line from n = 10 on for many n. The first such point is marked."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dliu-two-bounds", "source": "figs/T8/t8-dliu-two-bounds.py", "function": "plot", "labels": ["fig:dliu-two-bounds"], "sha256": "18c602fe1f52366675cd9067e3cc43f7ada66765553b2d929712122d2548cd9d", "alt": "Dots for n from 1 to 24 that fall from about -3 to below -14, with a jump upward at each prime from 5 on. A thin line above them is their upper bound. A dashed horizontal line at -log 1000, about -6.9, is above the thin line from n = 10 on for many n. The first such point is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+title: Immersions, the h-principle and the sphere eversion
+budget: 51
+concepts: [regular-homotopy, whitney-graustein-theorem, formal-immersion, partial-differential-relation, h-principle, ample-relation, convex-integration, smale-hirsch-theorem, sphere-eversion]
+figures: [g9-hpri-opening, g9-hpri-turning, g9-hpri-formal, g9-hpri-loop, g9-hpri-corrugation, g9-hpri-ample, g9-hpri-eversion, g9-hpri-torus, g9-hpri-test]
+sources: [eliashberg2002, gromov1986, gromov1973, massotnashvandoorn2023, theilliere2022, bednorz2019, smale1959, smale1959b, hirsch1959, hirsch1961, poenaru1962, hirsch1976, phillips1967, phillips1966, francismorin1980, bottmilnor1958, kervaire1958, hughes1985, sullivan1999, whitney1937, boy1903, nash1954, kuiper1955, borrelli2012, mathlib2026]

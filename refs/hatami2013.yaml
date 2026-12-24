@@ -1,0 +1,12 @@
+key: hatami2013
+type: article
+authors: [H. Hatami, J. Hladký, D. Král, S. Norine, A. Razborov]
+title: On the number of pentagons in triangle-free graphs
+journal: Journal of Combinatorial Theory, Series A
+volume: 120
+number: 3
+year: 2013
+pages: 722-732
+doi: 10.1016/j.jcta.2012.12.008
+open: false
+note: Proves the bound (n/5)^5 for the number of pentagons, and that only the balanced blow-up attains it when 5 divides n.
