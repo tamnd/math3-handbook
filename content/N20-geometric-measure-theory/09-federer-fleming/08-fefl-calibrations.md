@@ -20,12 +20,14 @@ $$ \mathbf{M}(T) = T(\phi) = T'(\phi) \le \mathbf{M}(T') , $$ {#eq:fefl-calibrat
 and the last two numbers are equal if and only if $T'$ is calibrated.
 :::
 
+In @fig:fefl-calibration a flat disc is compared with a dome over it.
+
 ::: figure fig:fefl-calibration {fig=n20-fefl-calibration width=0.95}
 A flat disc and a dome with the same boundary, seen from the side, and the constant field of a calibration. (a) The field is the unit normal of the disc, so the flux through it is the area. (b) The same flux goes through the dome, but the field is not normal to it. So the area of the dome is larger.
 :::
 
 ::: example ex:fefl-disc (Flat pieces and minimal graphs)
-Let $T = [\![D]\!]$ for the unit disc $D$ in the plane $x_3 = 0$ of $\mathbb{R}^3$. The constant form $\phi = dx^1 \wedge dx^2$ is a calibration, and $T(\phi) = \pi$. So the disc is mass-minimizing. If $T'$ is another current of least mass, then $\vec{T'} = e_1 \wedge e_2$ almost everywhere, and @fig:fefl-calibration shows why a dome fails.
+Let $T = [\![D]\!]$ for the unit disc $D$ in the plane $x_3 = 0$ of $\mathbb{R}^3$. The constant form $\phi = dx^1 \wedge dx^2$ is a calibration, and $T(\phi) = \pi$. So the disc is mass-minimizing. If $T'$ is another current of least mass, then $\vec{T'} = e_1 \wedge e_2$ almost everywhere, and a dome does not have this property.
 
 For $m = n - 1$ a form is a vector field: $\phi = \sum_i (-1)^{i-1} X_i \, dx^1 \wedge \dots \widehat{dx^i} \dots \wedge dx^n$, with $d\phi = \operatorname{div} X \, dx^1 \wedge \dots \wedge dx^n$. By part 3 of @prop:curr-comass-rules its comass is $|X|$. So a calibration of a hypersurface is a field without divergence, of length at most $1$, that is the unit normal on the surface. For the graph of a smooth function $v$ the vertical translates of the unit normal give the field
 $$ X(x, t) = \frac{(-\nabla v(x), 1)}{\sqrt{1 + |\nabla v(x)|^2}} , \qquad \operatorname{div} X = - \operatorname{div} \frac{\nabla v}{\sqrt{1 + |\nabla v|^2}} . $$
