@@ -4506,6 +4506,11 @@ Words that need a choice:
 | $m$-regular (set); uniformly rectifiable | $m$-chính quy; khả trường đều. The word stands next to điểm chính quy and has another meaning, so the noun is always there |
 | dyadic cube, square, interval; neighbor | hình lập phương, hình vuông, đoạn nhị phân; hình lập phương kề, đoạn kề |
 | strip; tube; shell; net | dải; ống; vỏ cầu; mạng |
+| quotient (of the mass of a ball and $(2r)^s$); ratio (of a similarity) | thương; tỉ số |
+| $s$-uniform measure; one-sided measure; natural measure | độ đo $s$-đều; độ đo một phía; độ đo tự nhiên |
+| light cone; sheet (of the cone) | nón ánh sáng; tầng, as in tầng trên, tầng dưới |
+| load, full (of a dyadic cube); capacity of a cube | tải, đầy tải; dung lượng. Dung tích stays the Hausdorff content |
+| exceptional direction | hướng ngoại lệ |
 
 Terms that the plan homes, by chapter:
 

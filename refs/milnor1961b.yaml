@@ -1,0 +1,12 @@
+key: milnor1961b
+type: article
+authors: [John Milnor]
+title: "Two complexes which are homeomorphic but combinatorially distinct"
+journal: Annals of Mathematics
+volume: 74
+number: 3
+year: 1961
+pages: 575-590
+doi: 10.2307/1970299
+open: false
+note: Uses torsion to show that h-cobordant manifolds with nontrivial fundamental group need not be diffeomorphic.

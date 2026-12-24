@@ -3144,8 +3144,6 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
-      - scope: D7/09-polynomial-method
-        meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
       - scope: P8/09-vc-dimension
         meaning: 'the number of subsets that half-planes cut out of N points in general position, as c(N)'
       - scope: N12/07-perturbation-theory
@@ -3158,6 +3156,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: A10/05-ext-tor
         meaning: 'the class of an extension of modules in Ext^1'
+      - scope: D7/09-polynomial-method
+        meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3372,6 +3372,8 @@ symbols:
         meaning: 'the conjugation of a complex semisimple Lie algebra over its compact real form'
       - scope: P8/07-matrix-concentration
         meaning: 'the square root of the norm of the sum of the mean squares of random matrices'
+      - scope: F9
+        meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta > \omega'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3855,6 +3857,8 @@ symbols:
         meaning: 'the shape v_2/v_1 of a positively oriented basis of the plane, a point of the upper half-plane, as tau(g)'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the vector by which an isometry g translates the flat factor of a product Y x E^n'
+      - scope: G9/09-h-cobordism-theorem
+        meaning: 'the torsion of an h-cobordism W on V, an element of the Whitehead group, as \tau(W, V)'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -4565,8 +4569,6 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
-      - scope: D7/09-polynomial-method
-        meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
       - scope: N12/07-perturbation-theory
         meaning: an analytic family of operators of type (A), as T(beta)
       - scope: G7/05-tangent-spaces-of-varieties
@@ -4587,6 +4589,8 @@ symbols:
         meaning: the structure tree of a nested set of cuts, as T(\mathcal{E})
       - scope: G17/06-bass-serre-theory
         meaning: 'the Bass-Serre tree of a graph of groups, as T(\mathcal{G})'
+      - scope: D7/09-polynomial-method
+        meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -15271,6 +15275,9 @@ symbols:
   - latex: '\mathbf{V}'
     meaning: the class of all sets
     volume: F9
+    local:
+      - scope: F9/02-constructible-universe
+        meaning: 'in \mathbf{V} = \mathbf{L}, the axiom of constructibility: each set is constructible'
   - latex: '\mathbf{Ord}'
     meaning: the class of all ordinals
     volume: F9
@@ -15305,6 +15312,46 @@ symbols:
   - latex: '\mathcal{F}_S'
     meaning: 'the link of the set S in the family F: the sets A minus S for the members A that contain S'
     volume: D7
+  # F9 Forcing, Chapter 2
+  - latex: '\operatorname{Def}(.)'
+    meaning: the set of the subsets of a set A that are definable over (A, \in) with parameters, as \operatorname{Def}(A)
+    concept: definable-power-set
+    volume: F9
+  - latex: 'L_\alpha'
+    meaning: a stage of the constructible hierarchy, with L_{\alpha+1} = \operatorname{Def}(L_\alpha) and unions at limits
+    concept: constructible-universe
+    volume: F9
+    local:
+      - scope: A9/06-root-space-decomposition
+        meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
+  - latex: '\mathbf{L}'
+    meaning: the constructible universe, the class of all constructible sets
+    concept: constructible-universe
+    volume: F9
+  - latex: '\mathrm{Tr}'
+    meaning: the set of the Gödel numbers of the true sentences of arithmetic
+    volume: F9
+  - latex: '\mathbf{L}[.]'
+    meaning: the smallest inner model N with A \cap N \in N, built with a set A as a predicate, as \mathbf{L}[A]
+    concept: relative-constructibility
+    volume: F9
+  - latex: '\mathbf{L}(.)'
+    meaning: the smallest inner model that contains a set A as an element, as \mathbf{L}(A) or \mathbf{L}(\mathbb{R})
+    concept: relative-constructibility
+    volume: F9
+  - latex: '\mathrm{OD}'
+    meaning: the class of the ordinal definable sets
+    concept: ordinal-definable-set
+    volume: F9
+  - latex: '\mathbf{HOD}'
+    meaning: the class of the hereditarily ordinal definable sets
+    concept: hereditarily-ordinal-definable-set
+    volume: F9
+  # G9 Differential Topology, Chapter 9
+  - latex: '\operatorname{Wh}(.)'
+    meaning: 'the Whitehead group of a group \pi, the invertible matrices over the group ring \mathbb{Z}[\pi] up to elementary changes and the units \pm g, as \operatorname{Wh}(\pi)'
+    concept: h-cobordism
+    volume: G9
   # D7 Extremal Combinatorics, Chapter 9
   - latex: 'w_{.}(.)'
     meaning: 'the weight of the element a of a finite set S in a field: the product of 1/(a - b) for b in S different from a, as w_S(a)'

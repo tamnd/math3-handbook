@@ -12240,3 +12240,65 @@
     vi: [ký số của các đa tạp]
   home: G9/08-cobordism/06-cobd-numbers
   prerequisites: [signature, intersection-form]
+# G9 Differential Topology, Chapter 9: The h-cobordism theorem.
+- id: h-cobordism
+  term:
+    en: h-cobordism
+    vi: h-cobordism
+  forms:
+    en: [h-cobordisms, h-cobordant]
+    vi: [các h-cobordism, h-cobordant]
+  home: G9/09-h-cobordism-theorem/02-hcob-statement
+  prerequisites: [cobordism, homotopy-equivalence]
+  mathlib: none
+- id: h-cobordism-theorem
+  term:
+    en: h-cobordism theorem
+    vi: định lý h-cobordism
+  home: G9/09-h-cobordism-theorem/02-hcob-statement
+  prerequisites: [h-cobordism, simply-connected-space]
+  mathlib: none
+- id: cancellation-of-handles
+  term:
+    en: cancellation of handles
+    vi: phép khử quai
+  forms:
+    en: [cancellations of handles]
+    vi: [các phép khử quai]
+  home: G9/09-h-cobordism-theorem/03-hcob-first
+  prerequisites: [handle-decomposition, attaching-sphere, belt-sphere, ambient-isotopy]
+  mathlib: none
+- id: whitney-disc
+  term:
+    en: Whitney disc
+    vi: đĩa Whitney
+  forms:
+    en: [Whitney discs]
+    vi: [các đĩa Whitney]
+  home: G9/09-h-cobordism-theorem/04-hcob-whitney
+  prerequisites: [oriented-intersection-number]
+  mathlib: none
+- id: whitney-trick
+  term:
+    en: Whitney trick
+    vi: thủ thuật Whitney
+  home: G9/09-h-cobordism-theorem/04-hcob-whitney
+  prerequisites: [whitney-disc, ambient-isotopy]
+  mathlib: none
+- id: homotopy-sphere
+  term:
+    en: homotopy sphere
+    vi: mặt cầu đồng luân
+  forms:
+    en: [homotopy spheres]
+    vi: [các mặt cầu đồng luân]
+  home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-equivalence, simply-connected-space]
+  mathlib: none
+- id: generalized-poincare-conjecture
+  term:
+    en: generalized Poincaré conjecture
+    vi: giả thuyết Poincaré tổng quát
+  home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-sphere]
+  mathlib: none

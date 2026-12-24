@@ -1,0 +1,11 @@
+key: godel1940
+type: book
+authors: [Kurt Gödel]
+title: The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory
+series: Annals of Mathematics Studies
+volume: 3
+publisher: Princeton University Press
+year: 1940
+doi: 10.1515/9781400881635
+open: false
+note: The book with the full proofs, for a theory of sets and classes with finitely many axioms. The constructible sets are built with finitely many operations.
