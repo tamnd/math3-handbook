@@ -1,7 +1,7 @@
 ---
 title: "Thời gian dài: Wiener và RAGE"
 source: content/N12-spectral-theory/05-stone-theorem/06-ston-rage.md
-source_hash: "f0ce1bfa"
+source_hash: "4696d05c"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Theo @thm:ston-wiener, mỗi số hạng có trung bình theo thời gian dần 
 Với $H = -d^2/dx^2$, $\chi_R (1 + H)^{-1}$ có nhân $\frac12 \chi_R(x) e^{-|x - y|}$, có bình phương với tích phân $\frac R2$, nên nó compact (@prop:cst-hs-compact).
 
 ::: example ex:ston-sech-well (Một giếng thế có một trạng thái liên kết)
-Cho $H_V = H + V$ trên $L^2(\mathbb{R})$, với $H = -\frac{d^2}{dx^2}$ và $V = -2 \operatorname{sech}^2 x$. Thế này bị chặn và thực, nên $H_V$ tự liên hợp trên $H^2(\mathbb{R})$: theo phần 3 của @prop:sadj-sum-product, $(H + V)^* = H^* + V = H + V$. Vì $\operatorname{sech}'' = \operatorname{sech} - 2 \operatorname{sech}^3$, hàm $\psi = \operatorname{sech}(x)/\sqrt2$, có chuẩn $1$, thỏa mãn $H_V \psi = -\psi$. Ta lấy hai sự kiện từ Chương 12: $\mathcal{H}_{pp}$ được sinh bởi $\psi$ (@prop:scat-sech-bound-state), và $\mathcal{H}_c = \mathcal{H}_{ac}$ (@thm:scat-agmon-kato-kuroda).
+Cho $H_V = H + V$ trên $L^2(\mathbb{R})$, với $H = -\frac{d^2}{dx^2}$ và $V = -2 \operatorname{sech}^2 x$. Thế này bị chặn và thực, nên $H_V$ tự liên hợp trên $H^2(\mathbb{R})$: theo phần 3 của @prop:sadj-sum-product, $(H + V)^* = H^* + V = H + V$. Vì $\operatorname{sech}'' = \operatorname{sech} - 2 \operatorname{sech}^3$, hàm $\psi = \operatorname{sech}(x)/\sqrt2$, có chuẩn $1$, thỏa mãn $H_V \psi = -\psi$. Ta lấy hai sự kiện từ Chương 12, ở đó $H$ được gọi là $H_0$ và $H_V$ được gọi là $H$: $\mathcal{H}_{pp}$ được sinh bởi $\psi$ (@prop:scat-sech-bound-state), và $\mathcal{H}_c = \mathcal{H}_{ac}$ (@thm:scat-agmon-kato-kuroda).
 
 Quỹ đạo $e^{it} \psi$ giữ khối lượng $\tanh R$ trong $[-R, R]$. Với $x \in \mathcal{H}_c$, khối lượng $\lVert \chi_R e^{-itH_V} x \rVert^2$ dần tới $0$ theo nghĩa trung bình theo thời gian: $\chi_R (H_V + 3)^{-1} = \chi_R (H + 3)^{-1} (I - V (H_V + 3)^{-1})$ compact như trên, và với $x \in D(H_V) \cap \mathcal{H}_c$, một tập trù mật, $\chi_R e^{-itH_V} x = \chi_R (H_V + 3)^{-1} e^{-itH_V} (H_V + 3) x$, nên @thm:ston-rage áp dụng được. Vì $\lVert \chi_R e^{-itH_V} (x - x') \rVert \le \lVert x - x' \rVert$, xấp xỉ đều chuyển giới hạn sang mọi $x \in \mathcal{H}_c$. @fig:ston-rage cho thấy cả hai loại trạng thái.
 :::

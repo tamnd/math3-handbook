@@ -1,7 +1,7 @@
 ---
 title: "Một chiều"
 source: content/N12-spectral-theory/12-scattering/06-scat-one-dimension.md
-source_hash: "49aa997e"
+source_hash: "42640d97"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Cho $H = -\frac{d^2}{dx^2} - 2 \operatorname{sech}^2 x$ trên $H^2(\mathbb{R})$.
 :::
 
 ::: proof
-Đặt $A = \frac{d}{dx} + \tanh x$, nên $A^* = -\frac{d}{dx} + \tanh x$. Vì $(\tanh x)' = \operatorname{sech}^2 x = 1 - \tanh^2 x$, một phép tính trực tiếp cho $A^* A = H + 1$ và $A A^* = H_0 + 1$. Do $(\operatorname{sech} x)' = -\operatorname{sech} x \tanh x$, ta có $A \operatorname{sech} x = 0$, nên $H \operatorname{sech} x = -\operatorname{sech} x$, và $\operatorname{sech} x \in H^2$. Bây giờ cho $Hu = Eu$ với $u \in H^2$. Khi đó $A A^* (Au) = A (H + 1) u = (E + 1) Au$, nên $-(Au)'' = E \, Au$. Vì vậy $Au \in H^2$ và $H_0 (Au) = E \, Au$. Phổ của $H_0$ thuần túy liên tục tuyệt đối (@prop:spub-laplacian), nên $H_0$ không có trị riêng và $Au = 0$. Khi đó $u' = -u \tanh x$, nên $u \in \mathbb{C} \operatorname{sech} x$ và $E = -1$.
+Đặt $A = \frac{d}{dx} + \tanh x$, nên $A^* = -\frac{d}{dx} + \tanh x$. Vì $(\tanh x)' = \operatorname{sech}^2 x = 1 - \tanh^2 x$, một phép tính trực tiếp cho $A^* A = H + 1$ và $A A^* = H_0 + 1$ (với đạo hàm yếu, cho $u \in H^2$ và trên $H^2 = \{ v \in H^1 : A^* v \in H^1 \}$, vì $\tanh x$ trơn và có các đạo hàm bị chặn). Do $(\operatorname{sech} x)' = -\operatorname{sech} x \tanh x$, ta có $A \operatorname{sech} x = 0$, nên $H \operatorname{sech} x = -\operatorname{sech} x$, và $\operatorname{sech} x \in H^2$. Bây giờ cho $Hu = Eu$ với $u \in H^2$. Khi đó $Au \in H^1$ và $A^* (Au) = (H + 1) u = (E + 1) u \in H^1$, nên $(Au)' = \tanh x \, Au - (E + 1) u \in H^1$ và $Au \in H^2$. Bây giờ $A A^* (Au) = (E + 1) Au$ cho $H_0 (Au) = E \, Au$. Phổ của $H_0$ thuần túy liên tục tuyệt đối (@prop:spub-laplacian), nên $H_0$ không có trị riêng và $Au = 0$. Khi đó $(u \cosh x)' = \cosh x \, Au = 0$, nên $u \in \mathbb{C} \operatorname{sech} x$, và $E = -1$ vì $u \ne 0$.
 :::
 
 Pha của $t$ còn đếm số trạng thái liên kết. Levinson tìm ra cách đếm này cho các bài toán xuyên tâm [@levinson1949b]; trên đường thẳng, nó được phát biểu như sau.

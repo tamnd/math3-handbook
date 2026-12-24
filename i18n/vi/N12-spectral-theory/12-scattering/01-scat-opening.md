@@ -1,7 +1,7 @@
 ---
 title: "Một bó sóng va vào một giếng thế"
 source: content/N12-spectral-theory/12-scattering/01-scat-opening.md
-source_hash: "9ee6b579"
+source_hash: "98416619"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ Trong một chiều, chuyển động tự do ở năng lượng $k^2$ là một
 
 ::: check chk:scat-opening
 1. Kiểm tra rằng $\operatorname{sech}^\lambda x$ là nghiệm của $-u'' - \operatorname{sech}^2 x \, u = -\lambda^2 u$ khi $\lambda(\lambda + 1) = 1$.
-2. Tại $t = 120$, khối lượng bên phải giếng là $0.736$, trong khi @ex:scat-packet dự đoán $0.7376$. Vì sao hai giá trị này khác nhau?
+2. Tại $t = 120$, khối lượng bên phải giếng là $0.7365$, trong khi @ex:scat-packet dự đoán $0.7376$. Vì sao hai giá trị này khác nhau?
 :::
