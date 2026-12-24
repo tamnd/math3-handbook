@@ -14,7 +14,7 @@ Chapters 8 and 10 took some statements on trust: the Pontryagin classes, the sig
 
 ## G18 Low-Dimensional Topology
 
-The trick of Whitney needs dimension 5, so the methods of Chapter 9 say little in dimensions 3 and 4. G18 is about these two dimensions. It starts from the Heegaard splittings and the framed links of Section 7.8, and from the linking numbers of Section 4.8. Its milestone is the rigidity theorem of Mostow for closed hyperbolic 3-manifolds. In dimension 4 the main question of Chapter 10 is open: in 2026 nobody knows whether $S^4$ has a second smooth structure. G18 needs G17 Geometric Group Theory as well.
+The trick of Whitney needs dimension 5, so the methods of Chapter 9 say little in dimensions 3 and 4. G18 is about these two dimensions. It starts from the Heegaard splittings and the framed links of Section 7.8, and from the linking numbers of Section 4.8. Its milestone is the rigidity theorem of Mostow for closed hyperbolic 3-manifolds. In dimension 4 the main question of Chapter 10 is open: no refereed proof is known that decides whether $S^4$ has a second smooth structure. The notes of Chapter 10 name a new claim. G18 needs G17 Geometric Group Theory as well.
 
 ## G28 Surgery Theory
 
