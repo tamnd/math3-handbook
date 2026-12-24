@@ -77,10 +77,10 @@ func Sums(b []float64, n int) (left, mid, right float64, err error) {
 	// region sums
 	for k := 0; k < n; k++ {
 		lo, hi := b[k*m], b[(k+1)*m]
-		d := hi - lo         // the increment B(t_{k+1}) - B(t_k)
-		left += lo * d       // read at the left end t_k
+		d := hi - lo          // the increment B(t_{k+1}) - B(t_k)
+		left += lo * d        // read at the left end t_k
 		mid += b[k*m+m/2] * d // read at the time midpoint
-		right += hi * d      // read at the right end t_{k+1}
+		right += hi * d       // read at the right end t_{k+1}
 	}
 	// endregion
 	return left, mid, right, nil

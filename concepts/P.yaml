@@ -4464,3 +4464,51 @@
     vi: []
   home: P8/12-generic-chaining/08-gnc-measures
   prerequisites: [bernoulli-process]
+- id: elementary-process
+  term:
+    en: elementary process
+    vi: quá trình sơ cấp
+  forms:
+    en: [elementary processes]
+    vi: []
+  home: P6/02-ito-integral/02-itoi-elementary
+  prerequisites: [continuous-time-martingale]
+- id: ito-integral
+  term:
+    en: Itô integral
+    vi: tích phân Itô
+  forms:
+    en: [Itô integrals]
+    vi: []
+  home: P6/02-ito-integral/03-itoi-l2
+  prerequisites: [elementary-process, hilbert-space, brownian-motion]
+- id: ito-isometry
+  term:
+    en: Itô isometry
+    vi: phép đẳng cự Itô
+  home: P6/02-ito-integral/03-itoi-l2
+  prerequisites: [ito-integral]
+- id: wiener-integral
+  term:
+    en: Wiener integral
+    vi: tích phân Wiener
+  forms:
+    en: [Wiener integrals]
+    vi: []
+  home: P6/02-ito-integral/06-itoi-wiener
+  prerequisites: [ito-integral, gaussian-process]
+- id: stratonovich-integral
+  term:
+    en: Stratonovich integral
+    vi: tích phân Stratonovich
+  forms:
+    en: [Stratonovich integrals]
+    vi: []
+  home: P6/02-ito-integral/07-itoi-stratonovich
+  prerequisites: [ito-integral, riemann-stieltjes-integral]
+- id: wong-zakai-theorem
+  term:
+    en: Wong-Zakai theorem
+    vi: định lý Wong-Zakai
+  home: P6/02-ito-integral/07-itoi-stratonovich
+  prerequisites: [stratonovich-integral]

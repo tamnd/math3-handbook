@@ -15766,9 +15766,11 @@ symbols:
     volume: P6
   - latex: '(H \cdot X)_t'
     meaning: 'the Itô integral of H against a continuous semimartingale X from 0 to t, also written \int_0^t H_s \, dX_s'
+    concept: ito-integral
     volume: P6
   - latex: 'X \circ dY'
     meaning: 'the Stratonovich differential of X against Y, as \int_0^t X_s \circ dY_s'
+    concept: stratonovich-integral
     volume: P6
   - latex: 'L^a_t'
     meaning: 'the local time at the level a up to the time t of a continuous semimartingale'

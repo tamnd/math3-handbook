@@ -103,3 +103,32 @@ func TestWienerPair(t *testing.T) {
 	near(t, "Var int B ds", b2/paths, 1.0/3, tol)
 	near(t, "covariance", ab/paths, 1.0/6, tol)
 }
+
+// The numbers of exr:itoi-three-sums-mc: 1000 paths on 2000 steps.
+func TestThreeSumsSpread(t *testing.T) {
+	s := NewSource(19)
+	ns := []int{10, 100, 1000}
+	const paths = 1000
+	var sum, sum2 [3][3]float64
+	for i := 0; i < paths; i++ {
+		b := s.Path(2000, 1)
+		for j, n := range ns {
+			l, m, r, _ := Sums(b, n)
+			for k, v := range []float64{l, m, r} {
+				sum[j][k] += v
+				sum2[j][k] += v * v
+			}
+		}
+	}
+	for j, n := range ns {
+		nf := float64(n)
+		want := [3]float64{(nf - 1) / (2 * nf), (2*nf + 1) / (4 * nf), (nf + 3) / (2 * nf)}
+		for k, mean0 := range []float64{0, 0.5, 1} {
+			mean := sum[j][k] / paths
+			sd := math.Sqrt((sum2[j][k]/paths - mean*mean) * paths / (paths - 1))
+			t.Logf("n = %4d, sum %d: mean %.4f, sd %.4f (exact %.4f)", n, k, mean, sd, math.Sqrt(want[k]))
+			near(t, "mean", mean, mean0, 4*math.Sqrt(want[k]/paths))
+			near(t, "sd", sd, math.Sqrt(want[k]), 0.15*math.Sqrt(want[k]))
+		}
+	}
+}

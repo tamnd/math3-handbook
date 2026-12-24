@@ -1,0 +1,11 @@
+key: kunitawatanabe1967
+type: article
+authors: [Hiroshi Kunita, Shinzo Watanabe]
+title: On square integrable martingales
+journal: Nagoya Mathematical Journal
+volume: 30
+year: 1967
+pages: 209-245
+doi: 10.1017/S0027763000012484
+open: false
+note: Builds the stochastic integral against square integrable martingales through the covariation, and proves the inequality now named after the authors.
