@@ -2,7 +2,7 @@
 title: Upper bounds and least upper bounds
 ---
 
-Which number is the largest element of the interval $[0, 1)$? There is none: for each $x < 1$ the number $\frac{x + 1}{2}$ is larger and still less than 1. But the number 1 is the best bound from above, although it does not lie in the set. This section gives names to these ideas in any partial order. The volume on calculus starts from them: it describes the real numbers by the property that each bounded set has a least upper bound. In this section $(A, \preceq)$ is a partially ordered set.
+Which number is the largest element of the interval $[0, 1)$? There is none: for each $x < 1$ the number $\frac{x + 1}{2}$ is larger and still less than 1. But the number 1 is the best bound from above, although it does not lie in the set. This section gives names to these ideas in any partial order. The volume on calculus starts from them: it describes the real numbers by the property that each nonempty set that is bounded above has a least upper bound. In this section $(A, \preceq)$ is a partially ordered set.
 
 ## Greatest and maximal elements
 

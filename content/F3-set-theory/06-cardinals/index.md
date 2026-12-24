@@ -17,7 +17,7 @@ After this chapter you can:
 - tell which ordinals are cardinals, and find the cardinal of a well-ordered set;
 - prove Hartogs' theorem, and define the alephs $\aleph_\alpha$ and the initial ordinals $\omega_\alpha$;
 - add, multiply and raise cardinals to powers, and use the laws of these operations;
-- prove that $\kappa \cdot \kappa = \kappa$ for each infinite cardinal, and that $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ when one of them is infinite;
+- prove that $\kappa \cdot \kappa = \kappa$ for each infinite cardinal, and that $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ when one of them is infinite and both are nonzero;
 - compute Cantor's pairing function and the canonical order of $\omega \times \omega$, with @alg:crd-cantor-pairing and @alg:crd-canonical-order;
 - bound the size of a union of sets, and say where the axiom of choice enters;
 - find the sizes of $\mathbb{R}$, $\mathbb{R}^n$, $C(\mathbb{R})$ and $\mathbb{R}^{\mathbb{R}}$ as beth numbers;
