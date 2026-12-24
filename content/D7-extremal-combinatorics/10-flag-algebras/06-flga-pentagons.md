@@ -10,13 +10,13 @@ A bipartite graph has no triangle and no pentagon. So the number of pentagons in
 Let $n \ge 1$. Every triangle-free graph with $n$ vertices has at most $(n/5)^5$ pentagons. If $n$ is divisible by 5, then this number is attained by the blow-up $C_5(n/5)$.
 :::
 
-The two proofs of 2012 and 2013 are independent [@grzesik2012; @hatami2013]. Both use flags with $m = 5$. The certificate below is a different one. We made it for this book with the plan of @sec:flga-semidefinite, so that it has few squares and small integers.
+The two proofs of 2012 and 2013 are independent [@grzesik2012; @hatami2013]. Both use flags with $m = 5$. The certificate below is a different one, made for this book with the plan of @sec:flga-semidefinite.
 
-A subgraph isomorphic to $C_5$ in a triangle-free graph is always an induced subgraph, because a chord of a pentagon makes a triangle. So the number of pentagons in $G$ is $p(C_5; G) \binom n5$. By @eq:flga-pentagon-density the blow-ups have the limit density $\frac{24}{625}$, and our first aim is the upper bound $\frac{24}{625}$ for limits. After that we remove the error term.
+A subgraph isomorphic to $C_5$ in a triangle-free graph is always an induced subgraph, because a chord of a pentagon makes a triangle. So the number of pentagons in $G$ is $p(C_5; G) \binom n5$. By @eq:flga-pentagon-density the blow-ups have the limit density $\frac{24}{625}$, and our first aim is this upper bound for all limits.
 
 ## The list and the flags
 
-From now on $\mathcal{G}$ is the class of the triangle-free graphs. There are 14 triangle-free graphs on five vertices. We number them $L_1, \dots, L_{14}$ as in @fig:flga-pentagon. Ten of them are induced subgraphs of a blow-up of the pentagon, and four are not (@exr:flga-ten-of-fourteen).
+From now on $\mathcal{G}$ is the class of the triangle-free graphs. It has 14 graphs on five vertices. We number them $L_1, \dots, L_{14}$ as in @fig:flga-pentagon. Ten of them are induced subgraphs of a blow-up of the pentagon, and four are not (@exr:flga-ten-of-fourteen).
 
 ::: figure fig:flga-pentagon {fig=d7-flga-pentagon width=1}
 Left: the blow-up of the pentagon with parts of size 3. Two parts that are joined by a band have all 9 edges between them. Right: the 14 triangle-free graphs on five vertices, with their numbers. The ten filled ones occur in blow-ups of the pentagon. The four with empty circles, $L_4$, $L_6$, $L_7$ and $L_{11}$, do not occur.
@@ -32,7 +32,7 @@ In all three cases $2 \ell - k = 5$. The seven combinations are
 
 $$ \begin{aligned} f_1 &= 5 \alpha_4 - 7 \alpha_1 - 20 \alpha_2 + 4 \alpha_0 , \\ f_2 &= \alpha_4 - 3 \alpha_1 + 2 \alpha_2 , \\ f_3 &= \alpha_1 - 2 \alpha_2 , \\ g &= E_1 + E_2 + E_3 - E_{12} - E_{13} - E_{23} , \\ h_1 &= A_1 - A_2 + 3 A_{13} - 3 A_{23} , \\ h_2 &= A_{13} - A_{23} , \\ h_3 &= A_{13} + A_{23} - 2 A_\emptyset + 4 A_3 . \end{aligned} $$ {#eq:flga-seven}
 
-These combinations come from the equations of @prop:flga-sharp. Take a root in a blow-up of $C_5$, in the limit. Two random vertices fall into two random parts, and a count of the 25 pairs of parts gives the values $\frac{7}{25}, \frac{4}{25}, \frac{2}{25}, \frac{4}{25}, \frac{8}{25}$ for $\alpha_0, \dots, \alpha_4$. The value of $f_1$ is $\frac{1}{25}(40 - 28 - 40 + 28) = 0$. In the same way $f_2$ gives $8 - 12 + 4 = 0$ and $f_3$ gives $4 - 4 = 0$. Of course the proof does not need this. It needs only the next lemma.
+These combinations come from the equations of @prop:flga-sharp. Take a root in a blow-up of $C_5$, in the limit. Two random vertices fall into two random parts, and a count of the 25 pairs of parts gives the values $\frac{7}{25}, \frac{4}{25}, \frac{2}{25}, \frac{4}{25}, \frac{8}{25}$ for $\alpha_0, \dots, \alpha_4$. The value of $f_1$ is $\frac{1}{25}(40 - 28 - 40 + 28) = 0$. In the same way $f_2$ gives $8 - 12 + 4 = 0$ and $f_3$ gives $4 - 4 = 0$. The proof does not need this. It needs only the next lemma.
 
 ::: lemma lem:flga-pentagon-certificate (The certificate)
 In the flag algebra $\mathcal{A}^\emptyset$ of the triangle-free graphs
@@ -96,15 +96,9 @@ $$ c \le \frac{24}{625} \cdot \frac{n^5}{120} = \frac{n^5}{5^5} . $$
 *Equality.* For $n = 5t$ the graph $C_5(t)$ is triangle-free by @prop:tur-blowup, and it has at least $t^5 = (n/5)^5$ pentagons, one for each choice of a vertex in every part. By the bound it has no others.
 :::
 
-Step 2 is short, but it does much. The certificate says nothing about a graph with 7 vertices, since the error in @eq:flga-certificate-bound is far larger than 1 there. The blow-up turns a small graph into a sequence of large graphs with the same structure, and the error disappears. This works because a blow-up of a triangle-free graph is triangle-free. @exr:flga-blowup-trick shows when it works and when it does not.
+The certificate says nothing about a graph with 7 vertices, since the error in @eq:flga-certificate-bound is far larger than 1 there. The blow-up turns a small graph into a sequence of large graphs, and the error disappears. This works because a blow-up of a triangle-free graph is triangle-free. See @exr:flga-blowup-trick for more.
 
-If $n$ is not divisible by 5, the bound is not a whole number, so it is not attained. For $n = 7$ it is $5.37\dots$, and for $n = 8$ it is $10.48\dots$. The natural candidate is a blow-up of the pentagon with parts as equal as possible. For $n = 7$ it has $2 \cdot 2 = 4$ pentagons, and for $n = 8$ it has $2^3 = 8$. The cycle of length 8 with its four longest diagonals also has 8 pentagons and no triangle. A search through all triangle-free graphs with 8 vertices shows that none has more. So the best graph need not be a blow-up of the pentagon.
-
-::: example ex:flga-moebius (The second graph with 8 vertices)
-Let $W$ have the vertices $0, \dots, 7$, with edges between $i$ and $i + 1$ and between $i$ and $i + 4$, modulo 8. A pentagon cannot use only edges $i, i + 1$, and it cannot use two diagonals next to each other. If it uses one diagonal $i, i + 4$, the other four edges form a path of steps $\pm 1$ from $i + 4$ to $i$. All steps have the same sign, so there are 2 such pentagons for each of the 4 diagonals. If it uses two diagonals, they contribute 0 modulo 8, and three steps $\pm 1$ never add up to 0 modulo 8. So $W$ has exactly 8 pentagons. The three neighbors $i - 1, i + 1, i + 4$ of $i$ are pairwise not adjacent, so $W$ has no triangle. All its degrees are 3. In a blow-up of the pentagon with part sizes $s_1, \dots, s_5$ and all degrees 3 we would have $s_{i-1} + s_{i+1} = 3$ for each $i$, modulo 5. The sum over $i$ is $2(s_1 + \dots + s_5) = 16$, and not 15. So $W$ is not such a blow-up.
-:::
-
-For $n$ divisible by 5 only $C_5(n/5)$ attains the bound [@hatami2013]. For every $n \ge 9$ the only graphs with the largest number of pentagons are the blow-ups of the pentagon with parts as equal as possible [@lidickypfender2018]. We state both results without proof.
+If $n$ is not divisible by 5, the bound is not a whole number, so it is not attained. For $n = 7$ it is $5.37\dots$, and for $n = 8$ it is $10.48\dots$. The natural candidate is a blow-up of the pentagon with parts as equal as possible. For $n = 7$ it has $2 \cdot 2 = 4$ pentagons, and for $n = 8$ it has $2^3 = 8$. The cycle of length 8 with its four longest diagonals also has 8 pentagons and no triangle, and it is not a blow-up of the pentagon. A search through all triangle-free graphs with 8 vertices shows that none has more than 8. For $n$ divisible by 5 only $C_5(n/5)$ attains the bound [@hatami2013]. For every $n \ge 9$ the only graphs with the largest number of pentagons are the blow-ups of the pentagon with parts as equal as possible [@lidickypfender2018]. We state both results without proof.
 
 ::: check chk:flga-pentagons
 1. Check the row $L_{12}$ of the table with @eq:flga-row.

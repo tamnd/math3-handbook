@@ -10,9 +10,9 @@ The four graphs on three vertices. Under each graph is the part of the three pai
 
 The samples give the edge density of the whole graph. They also obey a second rule, which comes from a square: the average of a square is never negative. The two rules together already prove Mantel's theorem, that at most half of all pairs are edges, up to an error that goes to 0.
 
-This is a small case of a machine. We look at samples of $m$ vertices, for a fixed small $m$. We use rules that come from squares, and we look for the best combination of them. In 2007 A. A. Razborov gave the machine its algebra [@razborov2007]. Since then a computer can search for the squares, and it has found proofs that nobody had found by hand.
+This is a small case of a machine. We look at samples of $m$ vertices, for a fixed small $m$, and we look for the best combination of rules that come from squares. In 2007 A. A. Razborov gave the machine its algebra [@razborov2007]. Since then a computer can search for the squares, and it has found proofs that nobody had found by hand.
 
-One of them is the aim of this chapter. A graph with no triangle can still have many cycles of length five. In 1984 Erdős asked for the largest number, and he expected $(n/5)^5$ for $n$ vertices. The answer came after 28 years, and it came from this machine. You will see a complete proof, with a certificate of seven squares that you can check with a pencil or with a short program.
+One of them is the aim of this chapter. A graph with no triangle can still have many cycles of length five. In 1984 Erdős asked for the largest number, and he expected $(n/5)^5$ for $n$ vertices. The answer came after 28 years, and it came from this machine. You will see a complete proof with seven squares, and you can check it with a pencil or with a short program.
 
 ## Goals
 
@@ -25,7 +25,7 @@ After this chapter you can:
 - prove Mantel's theorem and Goodman's theorem in a few lines of algebra;
 - write and check a certificate for an upper bound, with exact rational numbers;
 - prove that a triangle-free graph with $n$ vertices has at most $(n/5)^5$ pentagons;
-- say what is proved, and what is only computed, about $K_4^{(3)}$ and about the densities of triangles and edges.
+- say what is proved, and what is only computed, about $K_4^{(3)}$.
 
 ## Prerequisites
 
