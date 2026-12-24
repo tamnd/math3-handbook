@@ -62,6 +62,17 @@ func TestTriangle(t *testing.T) {
 	}
 }
 
+func TestParallelogram(t *testing.T) {
+	p := []Point{{0, 0}, {1, 0}, {2, 1}, {1, 1}}
+	near(t, "before", Perimeter(p), 4.828, 5e-4)
+	q := Steiner(p)
+	near(t, "after", Perimeter(q), 2*math.Sqrt(5), 1e-12)
+	near(t, "after", Perimeter(q), 4.472, 5e-4)
+	if len(q) != 4 {
+		t.Errorf("corners %v", q)
+	}
+}
+
 func TestEigenvalues(t *testing.T) {
 	disc := math.Pi * 2.404825557695773 * 2.404825557695773
 	near(t, "disc", disc, 18.17, 5e-3)

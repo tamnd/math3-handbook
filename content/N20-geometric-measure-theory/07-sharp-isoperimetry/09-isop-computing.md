@@ -80,7 +80,7 @@ The first eigenvalue of the regular polygons with $k$ sides and area $1$. The da
 :::
 
 ::: check chk:isop-computing
-1. What does @alg:isop-steiner return for the triangle with the corners $(0, 0), (1, 0), (0, 1)$? Compare the perimeters.
+1. What does @alg:isop-steiner return for the parallelogram with the corners $(0, 0), (1, 0), (2, 1), (1, 1)$? Compare the perimeters.
 2. In the first table no number is larger than the one before it. Which theorem says this?
 3. Use the second table to find the first eigenvalue of a regular hexagon of area $4$.
 :::

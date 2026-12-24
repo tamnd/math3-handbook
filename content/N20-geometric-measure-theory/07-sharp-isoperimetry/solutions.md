@@ -53,7 +53,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:isop-computing
-1. The section over $x$ has the length $1 - x$. So we get the triangle with the corners $(0, -\frac12), (1, 0), (0, \frac12)$. The perimeter falls from $2 + \sqrt2 = 3.414$ to $1 + \sqrt5 = 3.236$.
+1. The sections have the length $x$ for $0 \le x \le 1$ and $2 - x$ for $1 \le x \le 2$. So we get the rhombus with the corners $(0, 0), (1, -\frac12), (2, 0), (1, \frac12)$. The perimeter falls from $2 + 2\sqrt2 = 4.828$ to $2\sqrt5 = 4.472$.
 2. @thm:isop-steiner says that the perimeter does not increase. The turns do not change it.
 3. The polygon is scaled by $2$, so the eigenvalue is divided by $4$. This gives $\frac{18.59}{4} = 4.65$.
 :::
