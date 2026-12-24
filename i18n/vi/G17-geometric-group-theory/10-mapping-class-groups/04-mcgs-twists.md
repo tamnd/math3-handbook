@@ -1,7 +1,7 @@
 ---
 title: "Phép xoắn Dehn"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/04-mcgs-twists.md
-source_hash: "1fc8d820"
+source_hash: "675d2636"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ i(T_a^k(c), b) \geq |k|\, i(a, b)\, i(a, c) - i(b, c), \qquad i(T_a^k(b), b) 
 ::: proof
 *Kế hoạch.* Ta vẽ $T_a^k(c)$ và chứng tỏ trong phủ phổ dụng rằng các giao điểm của nó với $b$ ở gần $a$ không thể khử lẫn nhau.
 
-*Các bước rút gọn.* Nếu ta đảo ngược định hướng của $S$, thì $T_a$ trở thành $T_a^{-1}$, nên cho $k \geq 1$. Nếu $i(a, b) = 0$, hãy đưa $b$ ra khỏi hình vành khăn của $a$. Khi đó $T_a^k(b) = b$, và cả hai khẳng định đều đúng. Nếu $i(a, c) = 0$, thì khẳng định thứ nhất đúng. Vậy cho cả ba đường cong không tầm thường, với $i(a, b), i(a, c) \geq 1$. Theo @lem:mcgs-tight-family, ta có thể giả sử rằng chúng đôi một căng với nhau. Nếu $c$ đẳng luân với $b$, ta lấy $c$ là một bản sao song song của $b$.
+*Các bước rút gọn.* Nếu ta đảo ngược định hướng của $S$, thì $T_a$ trở thành $T_a^{-1}$, nên cho $k \geq 1$ (trường hợp $k = 0$ là rõ ràng). Nếu $i(a, b) = 0$, hãy đưa $b$ ra khỏi hình vành khăn của $a$. Khi đó $T_a^k(b) = b$, và cả hai khẳng định đều đúng. Nếu $i(a, c) = 0$, thì khẳng định thứ nhất đúng. Vậy cho cả ba đường cong không tầm thường, với $i(a, b), i(a, c) \geq 1$. Theo @lem:mcgs-tight-family, ta có thể giả sử rằng chúng đôi một căng với nhau. Nếu $c$ đẳng luân với $b$, ta lấy $c$ là một bản sao song song của $b$.
 
 *Hình vẽ.* Chọn hình vành khăn của $a$ mỏng đến mức $b$ và $c$ đi ngang qua nó theo các thớ $\{ \theta \} \times [0, 1]$, và $b \cap c$ nằm ở bên ngoài. Đặt $e = T_a^k(c)$. Trong hình vành khăn, mỗi thớ của $c$ trở thành một đường xoắn ốc, gặp mỗi thớ của $b$ tại $k$ điểm. Vậy $e$ và $b$ có $N = k\, i(a, b)\, i(a, c)$ giao điểm trong, và có $i(b, c)$ giao điểm của $c$ và $b$ làm các giao điểm ngoài. Vì $T_a^k(a) = a$, các đường cong $e$ và $a$ căng với nhau.
 

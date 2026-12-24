@@ -1,7 +1,7 @@
 ---
 title: "Nhóm lớp ánh xạ"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/index.md
-source_hash: "581a1f45"
+source_hash: "a9be1aa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1, bạn cần các nhóm ma trận nguyên (@prop:wmet-integer-matrices). Từ Chương 4, bạn cần các không gian hyperbolic (@def:hypg-hyperbolic), bổ đề bóng bàn (@lem:hypg-ping-pong) và @cor:hypg-no-plane. Từ Chương 6, bạn cần cấu trúc của $\mathrm{SL}(2, \mathbb{Z})$ (@thm:bsth-sl2). Từ G5, ta dùng các không gian phủ (@thm:covr-lifting-criterion, @thm:covr-universal), phân loại các mặt compact (@thm:cw-classification) và đồng điều bậc nhất (@thm:shom-hurewicz).
+Từ Chương 1, bạn cần các nhóm ma trận nguyên (@prop:wmet-integer-matrices). Từ Chương 4, bạn cần các không gian hyperbolic (@def:hypg-hyperbolic), bổ đề bóng bàn (@lem:hypg-ping-pong) và @cor:hypg-no-plane. Từ Chương 6, bạn cần cấu trúc của $\mathrm{SL}(2, \mathbb{Z})$ (@thm:bsth-sl2). Từ G5, ta dùng các không gian phủ (@thm:covr-lifting-criterion, @thm:covr-universal), phân loại các mặt đóng (@cor:cw-distinct-surfaces) và đồng điều bậc nhất (@thm:shom-hurewicz).
 
 Tích của các ánh xạ được đọc từ phải sang trái: $fg$ nghĩa là trước hết $g$, sau đó $f$. Mọi mặt đều có định hướng, và trong các hình vẽ, định hướng là định hướng của trang giấy. Các đường cong đều thuần (tame): gần mỗi điểm của nó, một đường cong trông như một đường thẳng, và gần một giao điểm, hai đường cong trông như hai đường thẳng.

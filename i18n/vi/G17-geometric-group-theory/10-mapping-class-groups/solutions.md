@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/solutions.md
-source_hash: "a7944aa9"
+source_hash: "ace5aa01"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Các giao điểm và các cung giữa chúng tạo thành một đồ thị tr�
 
 Tại mỗi góc của một miền, một cạnh trên $a$ gặp một cạnh trên $b$. Vậy các cạnh xen kẽ nhau, và số cạnh là chẵn. Một miền có hai cạnh sẽ là một đa giác hai đỉnh, nhưng các đường cong căng với nhau. Vậy mỗi đĩa có ít nhất $4$ cạnh.
 
-Vì $F \geq 1$, ta có $n \geq 3$. Mỗi cạnh của đồ thị là cạnh của một miền hai lần, nên mọi đĩa cùng nhau có $4n$ cạnh. Với $n = 3$, có một đĩa, và nó có $12$ cạnh. Tổng quát, tổng của các số cạnh trừ $4$ là $4n - 4(n - 2) = 8$.
+Vì $F \geq 1$, ta có $n \geq 3$. Mỗi cạnh của đồ thị là cạnh của một miền hai lần, nên mọi đĩa cùng nhau có $4n$ cạnh. Với $n = 4$, có hai đĩa, và chúng có tất cả $16$ cạnh. (Thực ra $n = 3$ không xảy ra.) Tổng quát, tổng của các số cạnh trừ $4$ là $4n - 4(n - 2) = 8$.
 :::
 
 ::: solution exr:mcgs-conjugation
@@ -93,7 +93,7 @@ $$ fT_af^{-1} = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 1 &
 ::: solution exr:mcgs-conjugate-twists
 Hệ thức bện @eq:mcgs-braid-relation cho $(T_aT_b)T_a = T_bT_aT_b = T_b(T_aT_b)$. Vậy $T_b = (T_aT_b)T_a(T_aT_b)^{-1}$.
 
-Cho $a$ và $a'$ là hai đường cong không tách bất kỳ trên $S_g$. Theo @lem:mcgs-connected, có các đường cong $a = v_0, v_1, \dots, v_m = a'$ với $i(v_j, v_{j+1}) = 1$. Các phép xoắn dọc theo hai đường cong kề nhau liên hợp với nhau, nên $T_a$ và $T_{a'}$ liên hợp với nhau. Chứng minh của bổ đề cắt các mặt và nối các điểm bằng các cung, nhưng nó không dùng phân loại các mặt.
+Cho $a$ và $a'$ là hai đường cong không tách bất kỳ trên $S_g$. Theo @lem:mcgs-connected, có các đường cong $a = v_0, v_1, \dots, v_m = a'$ với $i(v_j, v_{j+1}) = 1$. Các phép xoắn dọc theo hai đường cong kề nhau liên hợp với nhau, nên $T_a$ và $T_{a'}$ liên hợp với nhau. Chứng minh của bổ đề cắt các mặt và nối các điểm bằng các cung, nhưng nó không dùng @prop:mcgs-change.
 :::
 
 ::: solution exr:mcgs-orders

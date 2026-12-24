@@ -1,7 +1,7 @@
 ---
 title: "Phần tử sinh"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/05-mcgs-generators.md
-source_hash: "5743eb45"
+source_hash: "776c1b7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Nếu các dấu tại $x$ và $y$ bằng nhau, cho $c$ gồm $\beta$ và một 
 Nếu các dấu ngược nhau, thì $\beta$ rời $a$ và trở lại ở cùng một phía. Các điểm $x, y$ chia $a$ thành hai cung $\alpha_1, \alpha_2$. Cho $c_j$ gồm $\beta$ và $\alpha_j$, được đẩy về phía này của $a$. Khi đó $c_j$ rời với $a$, và nó cắt $b$ nhiều nhất $n - 2$ lần. Với các hướng thích hợp, các lớp của $c_1$ và $c_2$ trong đồng điều của mặt đóng $S_g$ có tổng là $a \neq 0$. Vậy một trong hai lớp khác $0$, và $c_j$ này không tách. Theo trường hợp $n = 0$, nó được nối với $a$, và theo giả thiết quy nạp, nó được nối với $b$.
 :::
 
-Để đi từ một mặt sang một mặt khác, ta cần định lý sau của Birman [@birman1969]. Ở đây ta không có các công cụ cho chứng minh của nó.
+Để đi từ một mặt sang một mặt khác, ta cần một định lý mà ta không chứng minh [@farbmargalit2012]. Phần 1 là của Birman [@birman1969].
 
 ::: theorem thm:mcgs-birman (Các dãy khớp của Birman, phát biểu mà không chứng minh) {lean="none: not in Mathlib"}
 1. Cho $S \setminus P$ có đặc trưng Euler âm, và cho $x \in S \setminus (\partial S \cup P)$. Cho $S^x$ là $S$ có thêm điểm đánh dấu $x$. Khi đó ánh xạ $\operatorname{PMod}(S^x) \to \operatorname{PMod}(S)$ quên $x$ là toàn ánh, và hạt nhân của nó đẳng cấu với $\pi_1(S \setminus P, x)$. Một vòng đơn $\gamma$ biến thành $T_{\gamma_1}T_{\gamma_2}^{-1}$ hoặc thành phần tử nghịch đảo của nó, với $\gamma_1, \gamma_2$ là hai đường cong biên của một hình vành khăn mỏng quanh $\gamma$.

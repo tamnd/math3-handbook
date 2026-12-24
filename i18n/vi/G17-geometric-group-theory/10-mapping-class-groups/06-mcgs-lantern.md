@@ -1,7 +1,7 @@
 ---
 title: "Hệ thức đèn lồng"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/06-mcgs-lantern.md
-source_hash: "de417ba8"
+source_hash: "06b68e1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Trong $\operatorname{Mod}(L)$, và trong $\operatorname{Mod}(S)$ với mỗi m�
 $$ T_xT_yT_z = T_{d_0}T_{d_1}T_{d_2}T_{d_3} . $$ {#eq:mcgs-lantern}
 :::
 
-Đây là **hệ thức đèn lồng**. Thứ tự là quan trọng: $x, y, z$ nối tiếp nhau cùng chiều kim đồng hồ, và $T_z$ được áp dụng trước tiên.
+Đây là **hệ thức đèn lồng**. Thứ tự là quan trọng: $T_z$ được áp dụng trước tiên.
 
 ::: proof
 Chọn các cung $e_j$ từ một điểm $*$ trên $d_0$ đến $d_j$ như trong hình. Chúng cắt $L$ thành một đĩa. Theo @lem:mcgs-arcs, chỉ cần so sánh các ảnh của $e_j$, sai khác đồng luân với các đầu mút cố định.
@@ -37,7 +37,7 @@ Tương tự, $T_xT_yT_z(e_2) = T_x(u_3^{-1}u_2^{-1}e_2) = U^{-1}u_2^{-1}e_2$. V
 Các ánh xạ của $L$ mở rộng lên $S$ bằng ánh xạ đồng nhất, nên hệ thức đúng trong $\operatorname{Mod}(S)$.
 :::
 
-Dehn đã biết hệ thức này, và Johnson đã tìm lại nó và đặt tên cho nó [@johnson1979]. Nó có ba phép xoắn ở một vế và bốn phép xoắn ở vế kia, với một hệ quả mạnh.
+Dehn đã biết hệ thức này, và Johnson đã tìm lại nó [@johnson1979]. Nó có ba phép xoắn ở một vế và bốn phép xoắn ở vế kia, với một hệ quả mạnh.
 
 ::: theorem thm:mcgs-perfect (Abel hóa) {lean="none: not in Mathlib"}
 1. Với $g \geq 3$, mỗi đồng cấu từ $\operatorname{Mod}(S_g)$ đến một nhóm abel là tầm thường.

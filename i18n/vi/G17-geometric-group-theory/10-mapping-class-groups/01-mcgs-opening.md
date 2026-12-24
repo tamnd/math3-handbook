@@ -1,7 +1,7 @@
 ---
 title: "Một phép xoắn"
 source: content/G17-geometric-group-theory/10-mapping-class-groups/01-mcgs-opening.md
-source_hash: "8f1150db"
+source_hash: "04bcb31c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Giả sử có một họ liên tục các ánh xạ $f_s \colon A \to A$ dẫn 
 Nếu các điểm của đường tròn ngoài được phép di chuyển, thì họ $f_s(\theta, t) = (\theta + st, t)$ gỡ được phép xoắn.
 :::
 
-Tương tự, $T^k$ có số nguyên $k$. Trong Mục 10.3, ta chứng tỏ rằng số nguyên này quyết định mọi thứ trên hình vành khăn. Một mặt đóng không có biên để giữ cố định. Ở đó, ta nhận ra một phép xoắn qua tác động của nó lên các đường cong, nên trước hết ta so sánh các đường cong.
+Tương tự, $T^k$ có số nguyên $k$. Trong Mục 10.3, ta chứng tỏ rằng số nguyên này quyết định mọi thứ trên hình vành khăn. Trên một mặt đóng, ta nhận ra một phép xoắn qua tác động của nó lên các đường cong, nên trước hết ta so sánh các đường cong.
 
 ::: check chk:mcgs-opening
 1. Ánh xạ $T^{-1}$ làm gì với một đoạn đi vào từ đường tròn ngoài?
