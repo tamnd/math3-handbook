@@ -19,7 +19,7 @@ bits, and a few more to know which half we are in.
 
 The price is time. Each question asks up to $2 \cdot 10^6$ questions of the next level, so in the worst case there are more than $10^{126}$ questions at the lowest level. A search with marks needs a few million steps. We cannot use Savitch's method for a real maze with a million rooms, but it shows that a small memory is enough.
 
-This chapter has three parts. @sec:spcx-classes to @sec:spcx-counting treat paths in directed graphs, because the computation of a machine is such a path. @sec:spcx-tqbf and @sec:spcx-games find the problems that are as hard as all problems with a polynomial amount of memory: formulas with quantifiers, and games. @sec:spcx-tree and @sec:spcx-williams turn to two theorems of 2024 and 2025. They show that a memory that is full of other data is still useful, and that a machine with time $T$ never needs much more than $\sqrt T$ cells.
+First we treat paths in directed graphs (@sec:spcx-classes to @sec:spcx-counting), because the computation of a machine is such a path. Then come the hardest problems for a polynomial amount of memory, formulas with quantifiers and games (@sec:spcx-tqbf, @sec:spcx-games). The last two sections prove theorems of 2024 and 2025. A memory that is full of other data is still useful, and time $T$ never needs much more than $\sqrt T$ cells.
 
 ::: check chk:spcx-opening
 1. How many bits does the method need for a maze with $1000$ rooms?

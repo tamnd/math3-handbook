@@ -10,7 +10,7 @@ A maze with $96$ rooms. Left, a search from the room $s$ has marked $57$ rooms b
 
 Now suppose that you have only a small sheet of paper, and no marks. You can write down the numbers of a few rooms, and you can wait as long as you like. Can you still find out if there is a way?
 
-Memory is different from time, because it can be used again. This chapter shows how far that goes. A machine with a small memory can search a large maze, evaluate a long formula, find the winner of a game, and repeat a long computation of another machine.
+Memory is different from time, because it can be used again. This chapter shows how far that goes.
 
 ## Goals
 
@@ -18,9 +18,9 @@ After this chapter you can:
 
 - define the classes $\mathrm{SPACE}(S)$ and $\mathrm{NSPACE}(S)$, and compare them with classes of time by the graph of configurations;
 - prove the space hierarchy theorem;
-- compose two functions in logarithmic space, and prove that the path problem is NL-complete;
+- compose two functions in logarithmic space;
 - prove Savitch's theorem and the Immerman-Szelepcsényi theorem;
-- prove that quantified formulas and generalized geography are PSPACE-complete;
+- prove that a problem is NL-complete or PSPACE-complete;
 - evaluate a tree with registers that are already in use;
 - prove the theorem of Williams, by which time $T$ needs space of the order of $\sqrt{T \log T}$ only.
 

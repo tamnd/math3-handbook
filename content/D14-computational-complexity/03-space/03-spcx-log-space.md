@@ -32,15 +32,15 @@ Let $F$ compute $f$ and let $G$ compute $g$. A new machine $H$ has the input $x$
 If $f$ and $g$ are reductions, then so is the composition, and $\le_{\ell}$ is transitive. For the last statement let $G$ be a machine for $B$ in place of $g$. It may be nondeterministic, while $F$ is always deterministic. Each path of $H$ then follows one path of $G$ on $f(x)$.
 :::
 
-The machine $H$ computes $f(x)$ again for each step of $G$. This is slow, but the time does not matter here. It is the first example of a trade that occurs in this whole chapter: compute a value again and do not store it.
+The machine $H$ computes $f(x)$ again for each step of $G$. This trade occurs in the whole chapter: compute a value again and do not store it.
 
 ::: pitfall pit:spcx-output (The output is not a memory)
-The cells of the output tape do not count, but the machine cannot use them. It writes from left to right and cannot read what it has written. If it could read its output, a machine with logarithmic space could copy its input and use the copy as a tape with $n$ cells.
+The cells of the output tape do not count, but the machine cannot use them. It writes from left to right and cannot read what it has written.
 :::
 
 ## Certificates that are read once
 
-For $\mathrm{NP}$ we have certificates. A set in $\mathrm{NL}$ has them too, but the verifier must read them in a special way.
+A set in $\mathrm{NL}$ has certificates, as in $\mathrm{NP}$, but the verifier must read them in a special way.
 
 ::: proposition prop:spcx-read-once (Certificates for NL) {lean="none: Mathlib has no space classes"}
 Let $A \subseteq \{0, 1\}^*$. The set $A$ is in $\mathrm{NL}$ exactly if there are a polynomial $p$ and a deterministic machine $V$ as follows. $V$ has one more tape, which holds a word $y$ and which $V$ can only read, with a head that never moves to the left. For all $x$ and $y$ with $|y| \leq p(|x|)$, the machine $V$ uses space $O(\log |x|)$ and halts, and
@@ -55,7 +55,7 @@ Conversely let $V$ be given. A nondeterministic machine $N$ simulates $V$. It gu
 
 The condition that the head never goes back is necessary. Suppose that $V$ may move the head on $y$ in both directions. Then the certificates give exactly $\mathrm{NP}$. Such a $V$ still runs in polynomial time, so the sets are in $\mathrm{NP}$. Conversely let $N$ decide $A$ in polynomial time. Let $y$ be the list of the configurations of an accepting path, all written with the same length. A machine with a few counters goes to and fro between neighboring configurations and compares them cell by cell. So it checks the list in logarithmic space.
 
-But a fixed number of passes from left to right adds nothing. For two passes, $N$ guesses the configuration $C$ of $V$ at the end of the first pass. Then it guesses the letters of $y$ once and runs both passes on them at the same time, the second one from $C$. At the end it checks that the first pass has arrived at $C$.
+But a fixed number of passes from left to right adds nothing: $N$ can guess the configurations of $V$ between the passes, run all passes at the same time, and check its guesses at the end.
 
 ## The path problem
 
@@ -75,12 +75,12 @@ A machine writes $\langle G_x, s, t \rangle$ in logarithmic space. First it mark
 :::
 
 ::: example ex:spcx-reduction-size (The size of the graph)
-Take the machine $R'$ of @ex:spcx-two-blocks, and inputs with $n = 1000$ letters. The position of the input head is a number up to $1001$ and needs $10$ digits. The counter has at most $10$ digits, and with the blanks $R'$ uses $12$ cells. If a cell with one of three symbols and the place of the head takes $3$ digits, the work tape needs $36$ digits. For the state $3$ digits are enough. So $L \leq 49$, and the graph has $2^{49} \approx 5.6 \cdot 10^{14}$ vertices, nearly all without an edge. The reduction writes this graph with about $50$ cells for each counter.
+Take the machine $R'$ of @ex:spcx-two-blocks, and inputs with $n = 1000$ letters. The position of the input head is a number up to $1001$ and needs $10$ digits. The counter has at most $10$ digits, and with the blanks $R'$ uses $12$ cells. If a cell with one of three symbols and the place of the head takes $3$ digits, the work tape needs $36$ digits. For the state $3$ digits are enough. So $L \leq 49$, and the graph has $2^{49} \approx 5.6 \cdot 10^{14}$ vertices, nearly all without an edge.
 :::
 
 So $\mathrm{L} = \mathrm{NL}$ exactly if $\mathrm{PATH} \in \mathrm{L}$, by @prop:spcx-log-composition. Savitch's method for the maze is the best known way to solve $\mathrm{PATH}$ in little space, up to constant factors. For undirected graphs logarithmic space is enough. This is a theorem of O. Reingold [@reingold2008], and Chapter 5 comes back to it.
 
-The proofs of this section use machines as boxes. But with an oracle and logarithmic space one must be careful, because a question can be much longer than the memory. We use oracles only with polynomial space or more.
+With an oracle and logarithmic space one must be careful, because a question can be much longer than the memory. We use oracles only with polynomial space or more.
 
 ::: check chk:spcx-log-space
 1. The machine $G$ makes $10^4$ steps on $f(x)$. How often does the machine $H$ of @prop:spcx-log-composition start $F$?

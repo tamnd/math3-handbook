@@ -15746,3 +15746,60 @@ symbols:
     meaning: the sets that a nondeterministic machine decides in time 2^{p(n)} for a polynomial p
     concept: ntime-class
     volume: D14
+  # D14 Computational Complexity, Chapter 3
+  - latex: '\mathrm{SPACE}(.)'
+    meaning: the sets that a machine decides in space O(S(n)), as \mathrm{SPACE}(S)
+    concept: space-class
+    volume: D14
+  - latex: '\mathrm{NSPACE}(.)'
+    meaning: the sets that a nondeterministic machine decides in space O(S(n)), as \mathrm{NSPACE}(S)
+    concept: space-class
+    volume: D14
+  - latex: '\mathrm{coNSPACE}(.)'
+    meaning: the complements of the sets in \mathrm{NSPACE}(S), as \mathrm{coNSPACE}(S)
+    concept: immerman-szelepcsenyi-theorem
+    volume: D14
+  - latex: '\mathrm{L}'
+    meaning: the sets that a machine decides in logarithmic space
+    concept: complexity-class-l
+    volume: D14
+  - latex: '\mathrm{NL}'
+    meaning: the sets that a nondeterministic machine decides in logarithmic space
+    concept: complexity-class-nl
+    volume: D14
+  - latex: '\mathrm{coNL}'
+    meaning: the complements of the sets in \mathrm{NL}
+    concept: immerman-szelepcsenyi-theorem
+    volume: D14
+  - latex: '\mathrm{PSPACE}'
+    meaning: the sets that a machine decides in polynomial space
+    concept: complexity-class-pspace
+    volume: D14
+  - latex: '\mathrm{NPSPACE}'
+    meaning: the sets that a nondeterministic machine decides in polynomial space
+    concept: complexity-class-pspace
+    volume: D14
+  - latex: '\mathrm{PATH}'
+    meaning: the path problem in a directed graph, which is NL-complete
+    concept: directed-path-problem
+    volume: D14
+  - latex: '\mathrm{TQBF}'
+    meaning: the true quantified Boolean formulas
+    concept: quantified-boolean-formula
+    volume: D14
+  - latex: 'v_u'
+    meaning: the value of the vertex u of a tree
+    concept: tree-evaluation-problem
+    volume: D14
+  - latex: 'f_u'
+    meaning: the function of the vertex u of a tree, which gives its value from the values of the children
+    concept: tree-evaluation-problem
+    volume: D14
+  - latex: 'q_j(i)'
+    meaning: the block in which the head of the tape j is at the start of the interval i, in the proof of the theorem of Williams
+    concept: tree-evaluation-problem
+    volume: D14
+  - latex: 'g_j(i)'
+    meaning: the move of the head of the tape j between blocks in the interval i, in the proof of the theorem of Williams
+    concept: tree-evaluation-problem
+    volume: D14

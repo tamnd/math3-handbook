@@ -2,13 +2,13 @@
 title: Time against space
 ---
 
-In $T$ steps a machine with $k$ work tapes visits at most $k(T + 1)$ cells. So $\mathrm{DTIME}(T) \subseteq \mathrm{SPACE}(T)$. Is there a way to do long computations with much less memory? The first answer is from 1977.
+In $T$ steps a machine with $k$ work tapes visits at most $k(T + 1)$ cells. So $\mathrm{DTIME}(T) \subseteq \mathrm{SPACE}(T)$. In 1977 a first saving was found.
 
 ::: theorem thm:spcx-hpv (Hopcroft, Paul and Valiant, stated) {lean="none: Mathlib has no space classes"}
 If $T(n) \geq n$ is space-constructible, then $\mathrm{DTIME}(T) \subseteq \mathrm{SPACE}(T / \log T)$ [@hopcroftpaulvaliant1977].
 :::
 
-For almost fifty years nobody could save more than a logarithm. In 2025 R. Williams showed that a square root is possible, up to a logarithm.
+In 2025 R. Williams showed that a square root is possible, up to a logarithm.
 
 ::: theorem thm:spcx-williams (Williams) {lean="none: Mathlib has no space classes"}
 Let $T(n) \geq n$, and let a machine compute $\operatorname{bin}(T(n))$ from each input of length $n$ in space $O(\sqrt{T(n) \log T(n)})$. Then
@@ -21,7 +21,7 @@ The proof is from [@williams2025]. We cut the time into intervals and the tapes 
 
 Let $M$ decide $A$ in at most $t = c \, T(n)$ steps, for a constant $c \geq 1$, with $k \geq 1$ work tapes. After it halts, we let its configuration stay the same. Let $b$ be a whole number, which we choose later. We cut the time into $B = \lceil t / b \rceil$ *intervals* of $b$ steps. We cut each work tape into *blocks* of $b$ cells: the block $q$ has the cells $qb, qb + 1, \dots, qb + b - 1$, and every head starts at the cell $0$. The input tape is not cut.
 
-A head can go over the border of a block at any moment, in the middle of an interval too, as often as it likes. But in $b$ steps it moves by at most $b$ cells. So if the head of the tape $j$ is in the block $q_j(i)$ at the start of the interval $i$, then during the whole interval it is in one of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$. At the end of the interval its block is $q_j(i + 1) = q_j(i) + g_j(i)$ with $g_j(i) \in \{-1, 0, 1\}$.
+A head can go over the border of a block at any moment, also in the middle of an interval. But in $b$ steps it moves by at most $b$ cells. So if the head of the tape $j$ is in the block $q_j(i)$ at the start of the interval $i$, then during the whole interval it is in one of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$. At the end of the interval its block is $q_j(i + 1) = q_j(i) + g_j(i)$ with $g_j(i) \in \{-1, 0, 1\}$.
 
 ::: figure fig:spcx-blocks {fig=d14-spcx-blocks width=0.95}
 The way of one head over a tape that is cut into blocks of $b = 4$ cells. Time goes downward, with seven intervals of $4$ steps. The shaded blocks are the three blocks around the block in which the head starts the interval. The head never leaves them during the interval.
@@ -70,7 +70,7 @@ $$ O(b + B \log b + \sigma) = O\Bigl( b + \Bigl( \frac tb + 1 \Bigr) \log b \Big
 *The choice of $b$.* Let $b$ be the least whole number with $b^2 \geq t \, \ell(t)$. Then $b \leq \sqrt{t \, \ell(t)} + 1$ and $t / b \leq \sqrt{t / \ell(t)}$, and $\log b = O(\log t)$. So both terms are $O(\sqrt{t \log t}) = O(\sqrt{T \log T})$, since $t = c \, T(n)$. The machine computes $\operatorname{bin}(T(n))$ in the allowed space, by the hypothesis, and then $t$, $b$ and $B$ with numbers of $O(\log t)$ digits. The position of the input head needs $\ell(n + 1) = O(\log t)$ cells, because $T(n) \geq n$.
 :::
 
-For $T = 10^{12}$ steps, $\sqrt{T \log T}$ is about $6.3 \cdot 10^6$. There are about $1.6 \cdot 10^5$ intervals. So up to a constant factor, a memory of a few million cells is enough for a computation that could fill $10^{12}$ cells. The time gets enormous, since the machine tries all tables.
+For $T = 10^{12}$ steps, $\sqrt{T \log T}$ is about $6.3 \cdot 10^6$. There are about $1.6 \cdot 10^5$ intervals. So up to a constant factor, a few million cells are enough.
 
 One can do without the hypothesis on $T$. The machine tries $t = 1, 2, 4, 8, \dots$, and each time it looks if the state at the root is a state in which $M$ halts. The last $t$ is less than $2c \, T(n)$.
 
@@ -88,9 +88,9 @@ $$ \sqrt{T \log T} = O\bigl( n^{1 - \varepsilon/2} \sqrt{\log n} \bigr) = O\Bigl
 So $A \in \mathrm{SPACE}(f)$, a contradiction.
 :::
 
-With @thm:spcx-hpv in place of @thm:spcx-williams one gets only times below $n \log n$. The set $A$ is the same for all $\varepsilon$. It comes from a diagonal proof. But then each set that is complete for $\mathrm{SPACE}(n)$ under reductions in linear time has the same property.
+With @thm:spcx-hpv in place of @thm:spcx-williams one gets only times below $n \log n$. Each set that is complete for $\mathrm{SPACE}(n)$ under reductions in linear time has the same property.
 
-How far could this go? Suppose that somebody proves $\mathrm{DTIME}(n^c) \subseteq \mathrm{SPACE}(n^{\delta c})$ for all $c \geq 1$ and all $\delta > 0$. Then $\mathrm{P} \neq \mathrm{PSPACE}$. If the two classes were equal, a set that is complete for $\mathrm{SPACE}(n)$ under reductions in linear time would be in $\mathrm{DTIME}(n^c)$ for some $c$, and with it all of $\mathrm{SPACE}(n)$. For $\delta < \frac1c$ this is against @thm:spcx-hierarchy. The theorem of Williams is the case $\delta = \frac12$, up to a logarithm. On 24 December 2026 no better exponent than $\frac12$ was known for machines with several tapes.
+If one could replace the exponent $\frac12$ by every $\delta > 0$, then $\mathrm{P} \neq \mathrm{PSPACE}$ would follow by a similar argument. On 24 December 2026 no better exponent than $\frac12$ was known for machines with several tapes.
 
 This proof does not relativize as it stands. With an oracle, a single step can depend on a question that lies on many blocks of its tape.
 

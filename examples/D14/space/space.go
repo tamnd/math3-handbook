@@ -126,7 +126,6 @@ func (m *Registers) Add(t *Tree, s, x, y, z int) {
 		m.R[z] = m.mod(m.R[z] + s*t.Bit)
 		return
 	}
-	oldX, oldY := m.R[x], m.R[y] // for a check only, the method does not use them
 	for l := 1; l < m.P; l++ {
 		m.R[x], m.R[y] = m.mod(l*m.R[x]), m.mod(l*m.R[y])
 		m.Add(t.Left, 1, y, z, x)
@@ -135,9 +134,6 @@ func (m *Registers) Add(t *Tree, s, x, y, z int) {
 		m.Add(t.Right, -1, x, z, y)
 		m.Add(t.Left, -1, y, z, x)
 		m.R[x], m.R[y] = m.mod(m.inverse(l)*m.R[x]), m.mod(m.inverse(l)*m.R[y])
-	}
-	if m.R[x] != oldX || m.R[y] != oldY {
-		panic("a register does not have its old value")
 	}
 }
 

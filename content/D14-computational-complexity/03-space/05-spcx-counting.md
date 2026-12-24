@@ -2,7 +2,7 @@
 title: Counting without a mark
 ---
 
-A nondeterministic machine can confirm that a path exists, because it can guess the path. How can it confirm that there is no path? It could try to see all vertices that $s$ reaches and find that $t$ is not one of them. But it has no memory for marks. So how does it know that it has seen them all?
+A nondeterministic machine can confirm that a path exists, because it can guess the path. How can it confirm that there is no path? It could try to see all vertices that $s$ reaches. But it has no memory for marks. So how does it know that it has seen them all?
 
 N. Immerman and R. Szelepcsényi found the answer in 1987, independently of each other [@immerman1988; @szelepcsenyi1988]. It is enough to know the *number* of the vertices that $s$ reaches. If the machine has confirmed that many different vertices, there are no others.
 
@@ -31,7 +31,7 @@ Input: a graph, the vertex $s$, the numbers $i$ and $r_i$. Each path treats exac
 6. if $c \neq r_i$: give up
 :::
 
-The machine counts a vertex $u$ only after it has seen a path to it. So at the end $c$ is the number of some different members of $R_i$. If $c = r_i$, these are all members. A path of the machine that wrongly guesses "no" for a member has $c < r_i$ at the end, and it gives up in the last line.
+The machine counts a vertex $u$ only after it has seen a path to it. So at the end $c$ is the number of some different members of $R_i$. If $c = r_i$, these are all members.
 
 ::: algorithm alg:spcx-next (The number of the next layer)
 Input: a graph, the vertex $s$, the numbers $i$ and $r_i$. Output: $r_{i+1}$.
@@ -71,40 +71,11 @@ A path that guesses "no" for the vertex $2$ and "no" for the vertex $3$ would fi
 At the end $r_5 = 5$. The machine confirms the five vertices $1, 2, 3, 4, 5$. The vertex $6$ is not among them, so there is no path from $1$ to $6$.
 :::
 
-The package of this chapter has @alg:spcx-next as a function. The call `guess(u, i)` gives a guessed path from $s$ to $u$, or `nil` for the guess that $u \notin R_i$. The method `goodPath` checks the path. A test gives many wrong guesses to the function, and each time it returns the right number or gives up.
-
-```go file=examples/D14/space/space.go region=count
-// Next computes the number of vertices at distance at most i+1 from s, if r is
-// this number for i. It returns false if it gives up.
-func (g Graph) Next(s, i, r int, guess Guess) (int, bool) {
-    next := 0
-    for v := range g {
-        seen, found := 0, false
-        for u := range g {
-            p := guess(u, i)
-            if p == nil {
-                continue
-            }
-            if !g.goodPath(p, s, u, i) {
-                return 0, false
-            }
-            seen++
-            found = found || u == v || g[u][v]
-        }
-        if seen != r {
-            return 0, false
-        }
-        if found {
-            next++
-        }
-    }
-    return next, true
-}
-```
+The function `Next` in `examples/D14/space` is @alg:spcx-next, with the guesses as an argument. A test gives it many wrong guesses, and each time it returns the right number or gives up.
 
 ## What does not carry over
 
-The machine $N'$ uses no property of $N$ except its graph, so the theorem relativizes. But for time the argument breaks down. A machine with polynomial time can guess the path to one configuration, but it cannot go through all $2^m$ of them. So we learn nothing about $\mathrm{NP}$ and $\mathrm{coNP}$.
+The machine $N'$ uses no property of $N$ except its graph, so the theorem relativizes. But for time the argument breaks down. A machine with polynomial time cannot go through all $2^m$ configurations. So we learn nothing about $\mathrm{NP}$ and $\mathrm{coNP}$.
 
 The theorem makes $\mathrm{NL}$ easier to use. To show that a set is in $\mathrm{NL}$, we may also give certificates for the words outside the set. @exr:spcx-two-sat does this for the satisfiable formulas with two literals in each clause.
 

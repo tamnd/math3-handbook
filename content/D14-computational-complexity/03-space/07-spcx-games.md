@@ -4,11 +4,11 @@ title: Games
 
 A quantified formula is a game. Two players, E and A, give values to the variables, in the order $x_1, x_2, \dots, x_n$. The player E chooses the value of each variable with $\exists$, and A chooses the value of each variable with $\forall$. At the end E wins if $\varphi$ is true, and A wins if $\varphi$ is false.
 
-A player *has a winning plan* if the player can win for all moves of the other one. E has a winning plan exactly if the formula is true. For $n = 0$ this is the rule of the game. For $\exists x_1$, E can win exactly if some value of $x_1$ leaves a game that E can win. For $\forall x_1$, both values must leave such a game. So the claim follows by induction on $n$. In the same way, A has a winning plan exactly if the formula is false.
+A player *has a winning plan* if the player can win for all moves of the other one. E has a winning plan exactly if the formula is true. For $n = 0$ this is the rule of the game. For $\exists x_1$, E can win exactly if some value of $x_1$ leaves a game that E can win. For $\forall x_1$, both values must leave such a game. So the claim follows by induction on $n$. In all other cases A has one.
 
 In $\forall x \, \exists y \, (x \neq y)$ the player A moves first, and E answers with the other value and wins. In $\exists y \, \forall x \, (x \neq y)$ the player E must move first, and then A wins with $x = y$.
 
-So the question who can win such a game is PSPACE-complete, by @thm:spcx-tqbf. Many games of a different kind are as hard as this one.
+So the question who can win such a game is PSPACE-complete, by @thm:spcx-tqbf.
 
 ## Geography
 
@@ -22,14 +22,14 @@ Let $G$ be a finite directed graph and $s$ a vertex. A token stands on $s$, and 
 Generalized geography is PSPACE-complete.
 :::
 
-The proof changes a formula into a graph. For each variable there is a diamond, and the choice of a side is the choice of a value. Look at @fig:spcx-geography first.
+The proof changes a formula into a graph, as in @fig:spcx-geography. For each variable there is a diamond, and the choice of a side is the choice of a value.
 
 ::: figure fig:spcx-geography {fig=d14-spcx-geography width=1}
 The graph for $\exists z \, \forall x \, \exists y \, (x \vee y) \wedge (\neg x \vee \neg y)$. In each diamond, the upper way gives the value $1$ and the lower way the value $0$. At a white vertex I moves, and at a gray vertex II moves. From each literal an edge leads back to the vertex for its truth. The dark edges are a game in which II takes $x = 1$ and I answers $y = 0$.
 :::
 
 ::: proof
-*It is in $\mathrm{PSPACE}$.* A machine finds by recursion if the player whose turn it is has a winning plan. It tries each vertex to which the token can move. For each one it asks the same question for the other player. The answer is yes if the other player has no winning plan after some move. A game has at most as many moves as $G$ has vertices. So the machine keeps the list of the vertices of the present game, and this list is no longer than the input, up to a constant factor. The same cells are used for one move after the other.
+*It is in $\mathrm{PSPACE}$.* A machine finds by recursion if the player whose turn it is has a winning plan. It tries each vertex to which the token can move. For each one it asks the same question for the other player. The answer is yes if the other player has no winning plan after some move. A game has at most as many moves as $G$ has vertices. So the machine keeps the list of the vertices of the present game, and this list is no longer than the input, up to a constant factor.
 
 *The graph of a formula.* By @cor:spcx-tqbf-cnf we start from $\exists x_1 \, \forall x_2 \dots \exists x_n \, \varphi$ with $n$ odd and clauses $K_1, \dots, K_r$ of one to three literals. The graph has these vertices and edges.
 
@@ -57,9 +57,9 @@ To give $\forall x \, \exists y \, (x \neq y)$ the right shape, we put $\exists 
 Suppose that II chooses $x = 1$. Then I chooses $y = 0$. At $c$ II can take the clause $x \vee y$. I takes the literal $x$, its edge goes to the vertex $t$ of $x$, which is visited, and II loses. If II takes $\neg x \vee \neg y$, then I takes $\neg y$. A program that searches all games confirms that I has a winning plan. For the formula $\exists y \, \forall x \, \exists z \, (x \neq y)$ the same program finds that II has one.
 :::
 
-For board games on a board of fixed size there are only finitely many positions, and complexity theory has nothing to say. So one looks at boards with $n \times n$ fields and asks who can win from a given position. D. Lichtenstein and M. Sipser proved that this problem is PSPACE-hard for the game of Go [@lichtensteinsipser1980]. For chess on large boards a game can be exponentially long. A. S. Fraenkel and D. Lichtenstein proved that the problem is EXP-complete [@fraenkellichtenstein1981]. So by @cor:tihi-p-exp no algorithm solves it in polynomial time. We do not prove these two results.
+For board games one looks at boards with $n \times n$ fields and asks who can win from a given position. D. Lichtenstein and M. Sipser proved that this problem is PSPACE-hard for the game of Go [@lichtensteinsipser1980]. For chess on large boards a game can be exponentially long. A. S. Fraenkel and D. Lichtenstein proved that the problem is EXP-complete [@fraenkellichtenstein1981]. So by @cor:tihi-p-exp no algorithm solves it in polynomial time. We do not prove these two results.
 
-Why do games lead to $\mathrm{PSPACE}$ and formulas like those of SAT to $\mathrm{NP}$? A solution of a puzzle is one list of moves. A winning plan must have an answer to each move of the other player, so it is a tree, and a tree can be exponentially large. Chapter 4 studies what lies between: games with a fixed number of moves.
+A solution of a puzzle is one list of moves. But a winning plan must have an answer to each move of the other player, so it can be exponentially large. Chapter 4 studies games with a fixed number of moves.
 
 ::: check chk:spcx-games
 1. A graph has only the edges $s \to u$, $u \to v$ and $s \to v$. Who wins?
