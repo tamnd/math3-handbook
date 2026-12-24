@@ -1,7 +1,7 @@
 ---
 title: "Nhiều chiều hơn"
 source: content/N13-harmonic-analysis/12-kakeya/08-hkk-higher.md
-source_hash: "d0023d46"
+source_hash: "f24a610c"
 translator: agent
 reviewed_by: ""
 ---
