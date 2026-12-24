@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fpos-run.py in Vietnamese.
+alt:
+  f9-fpos-run: "Sáu điều kiện trong một hàng: rỗng, chấm chấm chấm 0, chấm chấm chấm 0 chấm 1, 1100 chấm 1 hai lần, và 110001. Bên dưới là năm hàng cho các tập trù mật. Thanh của D1 phủ từ p1 đến p5, thanh của D2 phủ từ p2 đến p5, thanh của D3 phủ từ p3 đến p5, thanh của D4 phủ từ p2 đến p5. Hàng của D5 có ba thanh rời nhau tại p0, p2 và p5. Một vòng tròn đánh dấu p1 trong D1, p2 trong D2, và cứ thế tiếp tục."

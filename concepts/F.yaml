@@ -6288,3 +6288,70 @@
     vi: [các poset thuần nhất yếu, thuần nhất yếu]
   home: F9/04-forcing-posets/08-fpos-homogeneous
   prerequisites: [forcing-poset, compatible-conditions]
+# F9 Chapter 5: names and the forcing theorem
+- id: forcing-name
+  term:
+    en: name in forcing
+    vi: tên trong forcing
+  forms:
+    en: [names in forcing]
+    vi: [các tên trong forcing]
+  home: F9/05-forcing-theorem/02-fnam-names
+  prerequisites: [forcing-poset, countable-transitive-model]
+- id: check-name
+  term:
+    en: canonical name
+    vi: tên chính tắc
+  forms:
+    en: [canonical names]
+    vi: [các tên chính tắc]
+  home: F9/05-forcing-theorem/02-fnam-names
+  prerequisites: [forcing-name]
+- id: generic-extension
+  term:
+    en: generic extension
+    vi: mở rộng generic
+  forms:
+    en: [generic extensions]
+    vi: [các mở rộng generic]
+  home: F9/05-forcing-theorem/02-fnam-names
+  prerequisites: [forcing-name, generic-filter]
+- id: forcing-relation
+  term:
+    en: forcing relation
+    vi: quan hệ cưỡng bức
+  forms:
+    en: [forcing relations]
+    vi: [các quan hệ cưỡng bức]
+  home: F9/05-forcing-theorem/03-fnam-forcing
+  prerequisites: [generic-extension]
+- id: forcing-theorem
+  term:
+    en: forcing theorem
+    vi: định lý forcing
+  home: F9/05-forcing-theorem/05-fnam-theorem
+  prerequisites: [forcing-relation]
+- id: maximum-principle-forcing
+  term:
+    en: maximum principle of forcing
+    vi: nguyên lý cực đại của forcing
+  home: F9/05-forcing-theorem/07-fnam-working
+  prerequisites: [forcing-theorem]
+- id: nice-name
+  term:
+    en: nice name
+    vi: tên đẹp
+  forms:
+    en: [nice names]
+    vi: [các tên đẹp]
+  home: F9/05-forcing-theorem/07-fnam-working
+  prerequisites: [forcing-theorem]
+- id: boolean-value
+  term:
+    en: Boolean value
+    vi: giá trị Boole
+  forms:
+    en: [Boolean values]
+    vi: [các giá trị Boole]
+  home: F9/05-forcing-theorem/08-fnam-metatheory
+  prerequisites: [forcing-theorem, boolean-completion]

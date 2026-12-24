@@ -1,0 +1,12 @@
+key: borodin1972
+type: article
+authors: [Allan Borodin]
+title: Computational complexity and the existence of complexity gaps
+venue: Journal of the ACM
+volume: "19"
+number: "1"
+pages: 158-174
+year: 1972
+doi: 10.1145/321679.321691
+open: false
+note: Proves the gap theorem, by which there are computable bounds such that a computably larger amount of the resource decides no new sets.

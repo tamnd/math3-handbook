@@ -1,0 +1,3 @@
+# The labels of figs/N12/n12-scat-resonance.py in Vietnamese.
+alt:
+  n12-scat-resonance: "Theo k từ 0 đến 10, đường cong |t|^2 gần 0, trừ ba đỉnh có độ cao 1 ở gần k = 2.86, 5.76 và 8.71, có nhãn Re k_1, Re k_2 và Re k_3. Đỉnh thứ nhất rất hẹp, có độ rộng khoảng 0.07 ở nửa độ cao, đỉnh thứ hai rộng hơn, khoảng 0.27, và đỉnh thứ ba còn rộng hơn nữa, khoảng 0.55. Mức thấp giữa các đỉnh tăng chậm theo k, tới khoảng 0.04 giữa đỉnh thứ hai và đỉnh thứ ba, và tới 0.12 tại k = 10."

@@ -1,0 +1,3 @@
+# The labels of figs/N12/n12-scat-poles.py in Vietnamese.
+alt:
+  n12-scat-poles: "Nửa dưới của mặt phẳng k, với Re k từ 0 đến 10 và Im k từ -2 đến 0; trục thực được vẽ bằng nét đứt và được đánh dấu tại pi, 2 pi và 3 pi. Ba đường cong, mỗi đường cho một cực điểm, bắt đầu ở phía dưới bên trái tại các độ cao khoảng -0.4, -1.2 và -1.7. Chúng đi lên về bên phải tới gần trục thực khi alpha tăng đến 60, và kết thúc hơi lệch sang trái và ở phía dưới pi, 2 pi và 3 pi. Bốn chấm trên mỗi đường cong đánh dấu alpha = 5, 10, 20 và 40."

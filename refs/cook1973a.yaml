@@ -1,0 +1,12 @@
+key: cook1973a
+type: article
+authors: [Stephen A. Cook]
+title: A hierarchy for nondeterministic time complexity
+venue: Journal of Computer and System Sciences
+volume: "7"
+number: "4"
+pages: 343-353
+year: 1973
+doi: 10.1016/S0022-0000(73)80028-5
+open: true
+note: Gives the first hierarchy theorem for nondeterministic time, for polynomial bounds with different exponents, by padding and a delayed diagonal argument.
