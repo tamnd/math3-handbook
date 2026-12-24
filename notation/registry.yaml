@@ -15458,6 +15458,9 @@ symbols:
     concept: diamond-principle
     volume: F9
   # F9 Forcing, Chapter 6
+  - latex: 'g_\alpha'
+    meaning: 'the row \alpha of the generic table, a new real'
+    volume: F9
   - latex: '\omega_\alpha^M'
     meaning: 'the ordinal that the model M calls \omega_\alpha'
     volume: F9
