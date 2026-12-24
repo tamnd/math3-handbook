@@ -740,6 +740,8 @@ symbols:
         meaning: 'the sum of h(q) over the squarefree q up to Q'
       - scope: G17/06-bass-serre-theory
         meaning: 'the matrix with the rows (1, 0) and (1, 1)'
+      - scope: T8/03-liouville-e-pi
+        meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -6525,6 +6527,8 @@ symbols:
         meaning: 'the information function of a partition, with a bar given a σ-algebra, as I(\xi \mid \mathcal{A})'
       - scope: G9/04-oriented-intersection
         meaning: the oriented intersection number of a map f with a submanifold Z, or of two maps f and g, as I(f, Z) and I(f, g)
+      - scope: T8/03-liouville-e-pi
+        meaning: 'Hermite''s integral of e^(t-u) f(u) over the segment from 0 to t, as I(t)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -7602,6 +7606,8 @@ symbols:
         meaning: the transfer operator of a map of an interval
       - scope: G13/09-line-bundles-and-divisors
         meaning: an invertible sheaf on a scheme
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the set of the Liouville numbers'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -9671,6 +9677,8 @@ symbols:
         meaning: a function of a symmetric matrix, the left side of a fully nonlinear equation
       - scope: T5/09-witt-vectors
         meaning: the Frobenius of Witt vectors, which shifts the ghost components by one place to the left
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the sum of a polynomial f and all its derivatives'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -10451,6 +10459,8 @@ symbols:
         meaning: 'the number of digits of the continued fraction of x that n decimals of x fix, as d_n(x)'
       - scope: N16/09-ornstein-theorem
         meaning: 'the least mean share of differing places over the couplings of two laws of blocks of length n, as d_n(\mu, \nu)'
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the least common multiple of 1, ..., n'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
@@ -11299,6 +11309,8 @@ symbols:
         meaning: the Koopman operator of a map T, which sends f to the composite of f and T, as U_T
       - scope: G12/08-maximal-tori
         meaning: 'the kernel of e^\alpha in a maximal torus T, as U_\alpha'
+      - scope: T8/03-liouville-e-pi
+        meaning: 'the union of the intervals with the radius q^(-n) around the fractions p/q with q from 2 on, without their centers, as U_n'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -15524,3 +15536,7 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
+  # T8 Diophantine Approximation, Chapter 3
+  - latex: 'w_{.}(.)'
+    meaning: 'the exponent of Mahler for the polynomials of degree at most n at a real number \xi, as w_n(\xi)'
+    volume: T8
