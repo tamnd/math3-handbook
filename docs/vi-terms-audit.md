@@ -4583,6 +4583,8 @@ Terms that the plan homes, by chapter:
 | 7 | sharp isoperimetric inequality; Knothe map; Wulff shape | bất đẳng thức đẳng chu với hằng số tốt nhất; ánh xạ Knothe; hình Wulff |
 | 7 | Brunn-Minkowski inequality; Prékopa-Leindler inequality; Pólya-Szegő inequality | bất đẳng thức Brunn-Minkowski; bất đẳng thức Prékopa-Leindler; bất đẳng thức Pólya-Szegő |
 | 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
+| 7 | Steiner symmetrization; layer-cake formula; triangular map; support function | phép đối xứng hóa Steiner; công thức bánh nhiều tầng; ánh xạ tam giác; hàm tựa |
+| 7 | log-concave; case of equality; standard double bubble; honeycomb conjecture | log-lõm (log-concave); trường hợp dấu bằng; bong bóng kép chuẩn; giả thuyết tổ ong |
 | 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
 | 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
 | 8 | sheet; lid; tooth; tentacle; cone over a current; filling of a cycle | tấm; nắp; răng; xúc tu; nón trên một dòng; phần lấp của một chu trình |
