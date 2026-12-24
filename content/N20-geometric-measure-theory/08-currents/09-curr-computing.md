@@ -51,13 +51,13 @@ func Improve(a []Arc, nodes int) (p []int, found bool) {
 }
 ```
 
-For $N = 8$ and two unit segments of @ex:curr-parallel at the distance $h$ the program finds these values.
+For $N = 8$ and two unit segments of @ex:curr-parallel at the distance $d$ the program finds these values.
 
-| $h$ | $\frac18$ | $\frac14$ | $\frac38$ | $\frac12$ | $\frac58$ | $\frac34$ | $\frac78$ |
+| $d$ | $\frac18$ | $\frac14$ | $\frac38$ | $\frac12$ | $\frac58$ | $\frac34$ | $\frac78$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | minimum on the grid | $\frac38$ | $\frac34$ | $\frac98$ | $\frac32$ | $\frac{15}8$ | $2$ | $2$ |
 
-These are the numbers $\min(3h, 2)$. The grid does not find the arcs. In @exr:curr-grid-loops you prove such a value by hand.
+These are the numbers $\min(3d, 2)$. The grid does not find the arcs. In @exr:curr-grid-loops you prove such a value by hand.
 
 ::: check chk:curr-computing
 1. A grid has $N = 1$. Compute the smallest price for the boundary of one square, and give the form $w$ that proves it.

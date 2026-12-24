@@ -27,7 +27,7 @@ Let $J$ be an open interval with $[0, 1] \subset J$. A form on $J \times U$ is $
 $$ ([\![0, 1]\!] \times T)(\omega) = \int_0^1 T(\beta_t) \, dt \qquad \text{for } \omega \in \mathcal{D}^{m+1}(J \times U) . $$ {#eq:curr-product}
 The function $T(\beta_t)$ is continuous in $t$. For an oriented surface $M$ this is $[\![ [0, 1] \times M ]\!]$ with the direction $\partial_t$ first. Let $\omega$ have the degree $m$. Then $d\omega = d_x \alpha_t + dt \wedge ( \partial_t \alpha_t - d_x \beta_t )$, where $d_x$ is the derivative in $U$. So
 $$ ([\![0, 1]\!] \times T)(d\omega) = \int_0^1 \frac{d}{dt} T(\alpha_t) \, dt - \int_0^1 \partial T(\beta_t) \, dt , $$
-and with the points $[\![0]\!]$, $[\![1]\!]$ of $J$ this is
+and with $([\![s]\!] \times T)(\omega) = T(\alpha_s)$ this is
 $$ \partial( [\![0, 1]\!] \times T ) = [\![1]\!] \times T - [\![0]\!] \times T - [\![0, 1]\!] \times \partial T . $$ {#eq:curr-product-boundary}
 
 ::: theorem thm:curr-homotopy (Homotopy formula) {lean="none: Mathlib has no currents"}
@@ -48,7 +48,7 @@ Let $h(t, x) = x + t e_2$ on $\mathbb{R}^2$. For $T = [\![0, e_1]\!]$ the curren
 :::
 
 ::: figure fig:curr-homotopy {fig=n20-curr-homotopy width=0.95}
-(a) A curve $T$ moves to $g_\# T$. It sweeps out $Q = h_\#([\![0, 1]\!] \times T)$, and its end points sweep out the two sides. The arrows show $\partial Q$, a clockwise curve. (b) The cone over a closed curve $T$ with the vertex $a$.
+(a) A curve $T$ moves to $g_\# T$. It sweeps out $Q = h_\#([\![0, 1]\!] \times T)$, and its end points sweep out the two sides. The arrows show $\partial Q$, a clockwise curve, so on the lower curve they are opposite to $T$. (b) The cone over a closed curve $T$ with the vertex $a$.
 :::
 
 In the *affine homotopy* $h(t, x) = (1 - t) f(x) + t g(x)$ let $f$ and $g$ have derivatives of norm at most $L$ on $\operatorname{supp} T$. Then $\lVert D_x h \rVert \le L$ there, and
@@ -62,7 +62,7 @@ Let $m \ge 1$ and let $T \in \mathcal{D}_m(\mathbb{R}^n)$ have compact support i
 Here $f$ is constant, so $f^*\omega = 0$ for each form of degree $m \ge 1$ and $f_\# T = 0$. The map $g$ is the identity. The formula follows from @eq:curr-homotopy. In @eq:curr-homotopy-mass we have $|\partial_t h| = |x - a| \le R$ and $\lVert D_x h \rVert = t$, and $\int_0^1 t^m \, dt = \frac{1}{m + 1}$.
 :::
 
-For $m = 0$ the same computation gives $T - T(1) [\![a]\!] = \partial h_\#([\![0, 1]\!] \times T)$. A $0$-current of compact support is a boundary if and only if $T(1) = 0$.
+For $m = 0$ the same computation gives $T - T(1) [\![a]\!] = \partial h_\#([\![0, 1]\!] \times T)$. So a $0$-current of compact support is the boundary of a current of compact support if and only if $T(1) = 0$. Without the second condition on supports this is false: on $\mathbb{R}$ the point $[\![0]\!]$ is the boundary of $[\![(-\infty, 0]]\!]$.
 
 ## Lipschitz maps
 

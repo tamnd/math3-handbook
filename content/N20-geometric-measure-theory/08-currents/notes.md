@@ -12,6 +12,6 @@ Chapter 9 proves the two theorems that make integral currents useful: the bounda
 
 ## Other books
 
-[@federer1969] is the complete reference. [@simon1983a] has lecture notes with full proofs and allows general integer multiplicities from the start. [@krantzparks2008] goes slowly through currents, slicing and the deformation theorem. [@morgan2016] explains the ideas with many pictures.
+[@federer1969] is the complete reference. [@simon1983a] has lecture notes with full proofs, and treats currents with integer multiplicity. [@krantzparks2008] goes slowly through currents, slicing and the deformation theorem. [@morgan2016] explains the ideas with many pictures.
 
 Mathlib [@mathlib2026] has the exterior derivative `extDeriv`, which @exr:curr-lean uses, but it has no currents.

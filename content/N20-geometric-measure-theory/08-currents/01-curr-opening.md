@@ -14,7 +14,7 @@ Other limits do not agree. If the circles are spread evenly, their union converg
 
 ## Thin tentacles
 
-The second example is in the problem of least area itself. The surface of least area with the unit circle in $\mathbb{R}^3$ as boundary is the flat disc $D$. Take $k$ points of $D$. At each point cut out a disc of radius $k^{-2}$, and put a thin closed cylinder of height $1$ on the hole, with a lid. Call this surface with $k$ tentacles $S_k$ (@fig:curr-tentacle).
+The second example is in the problem of least area itself. The surface of least area with the unit circle in $\mathbb{R}^3$ as boundary is the flat disc $D$. Take $k \ge 2$ points of $D$ so that the discs of radius $k^{-2}$ around them are disjoint and lie in $D$. Cut out these discs, and put a thin cylinder of height $1$ with a lid on each hole. Call this surface with $k$ tentacles $S_k$ (@fig:curr-tentacle).
 
 ::: figure fig:curr-tentacle {fig=n20-curr-tentacle width=0.95}
 The surface $S_k$ seen from the side, with the radius of the tentacles enlarged. (a) A few tentacles. (b) More and thinner ones. They reach up to the height $1$ over a denser and denser set of points.
@@ -22,7 +22,7 @@ The surface $S_k$ seen from the side, with the radius of the tentacles enlarged.
 
 The lids replace the holes, so only the sides add area:
 $$ \operatorname{area}(S_k) = \pi + k \cdot 2\pi k^{-2} \cdot 1 = \pi + \frac{2\pi}{k} . $$
-So $S_1, S_2, \dots$ is a sequence with the right boundary, and its area goes to the least value. If the points become dense in $D$, the surfaces converge as sets to the solid cylinder $D \times [0, 1]$.
+So the $S_k$ have the right boundary, and their area goes to the least value. If the points become dense in $D$, the surfaces converge as sets to the solid cylinder $D \times [0, 1]$.
 
 For a smooth $2$-form $\omega$ on $\mathbb{R}^3$ the difference is small. The part of $S_k$ that is not in $D$, together with the $k$ small discs, is the boundary of the solid tentacles. Their volume is $k \cdot \pi k^{-4} = \pi/k^3$. By Stokes's theorem
 $$ \Big| \int_{S_k} \omega - \int_D \omega \Big| \le \frac{\pi}{k^3} \max |d\omega| \to 0 . $$
