@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D11-olympiad-combinatorics/03-monovariants/notes.md
-source_hash: "e7ac5ae3"
+source_hash: "4834964b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trò chơi ngũ giác là Bài 3 của kỳ thi Olympic Toán học Quốc tế 
 
 J. H. Conway nghĩ ra câu đố những người lính và chứng minh của nó bằng tỉ số vàng năm 1961. Câu đố lần đầu xuất hiện trên giấy in trong ấn bản thứ nhất của Winning Ways năm 1982, và ấn bản thứ hai đặt nó trong chương về trò chơi nhảy quân một người [@berlekamp2004, Chapter 23]. Trọng số $x^d$ là một ví dụ về thứ mà những người chơi trò nhảy quân gọi là hàm chùa (pagoda function): một trọng số trên bàn cờ mà không cú nhảy nào làm tăng được.
 
-Các bài toán đồng xu còn mới. Ngân hàng Bath là Bài 5 tại kỳ thi Olympic lần thứ 60, ở Bath năm 2019 [@imo2019], và Ngân hàng Oslo là Bài 1 tại kỳ thi Olympic lần thứ 63, ở Oslo năm 2022 [@imo2022]. Mỗi nước chủ nhà đặt tên mình cho ngân hàng.
+Các bài toán đồng xu còn mới. Ngân hàng Bath là Bài 5 tại kỳ thi Olympic lần thứ 60, ở Bath năm 2019 [@imo2019], và Ngân hàng Oslo là Bài 1 tại kỳ thi Olympic lần thứ 63, ở Oslo năm 2022 [@imo2022]. Mỗi thành phố chủ nhà đặt tên mình cho ngân hàng.
 
 Trò xếp bài Bulgaria (Bulgarian solitaire) lần đầu xuất hiện trên tạp chí Nga Kvant năm 1980. H. Eriksson đặt tên cho nó. J. Brandt tìm ra mọi chu trình của nó với mọi số lá bài, và chứng minh rằng với $n = 1 + 2 + \dots + k$, chu trình duy nhất là phân hoạch cố định $k, k - 1, \dots, 1$ [@brandt1982]. M. Gardner làm trò chơi này được biết đến rộng rãi trong chuyên mục của ông trên Scientific American tháng Tám năm 1983. Ông hỏi số nước đi lớn nhất trước khi đạt tới phân hoạch cố định, và đáp số, $k^2 - k$, được chứng minh trong vài năm sau đó.
 

@@ -8,7 +8,7 @@ Hilbert introduced the inertia group and the chain of the ramification groups fo
 
 Hasse studied the breaks of abelian extensions in 1930 to describe the conductor in class field theory, and found that the upper breaks are whole numbers [@hasse1930]. Arf removed the hypothesis of a finite residue field in his thesis, published in 1940 [@arf1940].
 
-If the residue extension is not separable, then one generator can be missing, and the lower numbering breaks down. Abbes and Saito defined an upper numbering in this case in 2002, with methods from geometry [@abbessaito2002].
+If the residue extension is not separable, then there need not be a single generator, and the lower numbering breaks down. Abbes and Saito defined an upper numbering in this case in 2002, with methods from geometry [@abbessaito2002].
 
 ## Where it goes
 

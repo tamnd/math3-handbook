@@ -1,7 +1,7 @@
 ---
 title: "Các hệ thức trực giao"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/03-chor-orthogonality.md
-source_hash: "1ccf8801"
+source_hash: "e2f3d45e"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Với một biểu diễn $U$ có các ma trận $\tau(g)$, đặt $p = \frac{1}
 
 Theo định lý Maschke (Chương 2), mỗi biểu diễn $V$ là tổng trực tiếp của các biểu diễn bất khả quy. Cho $W_1, \dots, W_k$ là các biểu diễn bất khả quy đôi một không tương đương, với các đặc trưng $\chi_1, \dots, \chi_k$, và giả sử $V \cong W_1^{a_1} \oplus \dots \oplus W_k^{a_k}$. Khi đó $\chi_V = a_1\chi_1 + \dots + a_k\chi_k$ theo @prop:chor-constructions.
 
-::: corollary cor:chor-multiplicity (Bội từ đặc trưng)
+::: corollary cor:chor-multiplicity (Bội từ đặc trưng) {lean="none: chứng minh cần việc phân tích một biểu diễn thành các biểu diễn bất khả quy và việc đặc trưng xác định biểu diễn, phần này được để lại cho một lượt sau"}
 Trong phân tích này, $a_i = \langle \chi_V, \chi_i \rangle$. Vậy số các hạng tử tương đương với một biểu diễn bất khả quy $W$ là $\langle \chi_V, \chi_W \rangle$, trong mọi phân tích của $V$.
 :::
 
@@ -69,7 +69,7 @@ Theo @thm:chor-orthogonality, $\langle \chi_V, \chi_i \rangle = \sum_j a_j\langl
 
 Số này là bội của $W$ trong $V$, như trong A6, @prop:ssm-isotypic. Ở đây nó đến từ một tổng duy nhất trên $G$.
 
-::: corollary cor:chor-determines (Đặc trưng xác định biểu diễn)
+::: corollary cor:chor-determines (Đặc trưng xác định biểu diễn) {lean="none: chứng minh cần việc phân tích một biểu diễn thành các biểu diễn bất khả quy và việc đặc trưng xác định biểu diễn, phần này được để lại cho một lượt sau"}
 Hai biểu diễn của $G$ có cùng đặc trưng thì tương đương.
 :::
 

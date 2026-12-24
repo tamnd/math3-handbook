@@ -1,7 +1,7 @@
 ---
 title: "Bảy mở rộng bậc hai"
 source: content/T5-local-fields/06-unramified-ramified/01-lunr-opening.md
-source_hash: "85d814c4"
+source_hash: "925864fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Trong sáu trường cuối, iđêan sinh bởi $2$ là một bình phương: n�
 
 Bảng này gợi ra ba câu hỏi, và chương này trả lời chúng.
 
-1. Có đúng một trường với $f = 2$. Có phải mỗi mở rộng của trường thặng dư luôn ứng với đúng một mở rộng không (@sec:lunr-unramified)?
+1. Có đúng một trường với $f = 2$. Có phải mỗi mở rộng tách được của trường thặng dư luôn ứng với đúng một mở rộng không phân nhánh không (@sec:lunr-unramified)?
 2. Sáu đa thức của các trường với $e = 2$ có một dạng chung: mọi hệ số trừ hệ số đầu tiên đều chẵn, và hệ số cuối cùng không chia hết cho $4$. Đây có phải là một quy tắc không (@sec:lunr-eisenstein)?
 3. Chỉ có hữu hạn trường. Điều này có đúng với mỗi bậc không, và có công thức nào cho số các trường không (@sec:lunr-finite)?
 

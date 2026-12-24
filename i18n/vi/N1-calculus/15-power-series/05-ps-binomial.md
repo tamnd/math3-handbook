@@ -1,14 +1,14 @@
 ---
 title: Chuỗi nhị thức
 source: content/N1-calculus/15-power-series/05-ps-binomial.md
-source_hash: "91805f4a"
+source_hash: "72c92956"
 translator: agent
 reviewed_by: ""
 ---
 
 Với số tự nhiên $m$, định lý nhị thức cho $(1 + x)^m = \sum_{n=0}^m \binom{m}{n} x^n$ với
 $$ \binom{m}{n} = \frac{m(m - 1) \cdots (m - n + 1)}{n!} . $$
-Tử số có nghĩa với mọi số thực $m$. Với $m = -1$ nó cho $(-1)^n$, và $\sum (-1)^n x^n = (1 + x)^{-1}$ với $|x| < 1$. Vậy công thức đúng với số mũ $-1$ dưới dạng một chuỗi vô hạn. Mục này chứng minh điều đó cho mọi số mũ hữu tỉ.
+Tử số có nghĩa với mọi số thực $m$. Với $m = -1$ thương bằng $(-1)^n$, và $\sum (-1)^n x^n = (1 + x)^{-1}$ với $|x| < 1$. Vậy công thức đúng với số mũ $-1$ dưới dạng một chuỗi vô hạn. Mục này chứng minh điều đó cho mọi số mũ hữu tỉ.
 
 ::: definition def:ps-binomial-series (Chuỗi nhị thức)
 Với số thực $\alpha$ và số nguyên $n \ge 0$, hệ số nhị thức là

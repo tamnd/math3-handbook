@@ -1,7 +1,7 @@
 ---
 title: Iđêan và trường
 source: content/A4-rings/01-rings-ideals/07-rng-simple.md
-source_hash: "690cc485"
+source_hash: "be8caba0"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Ngược lại, giả sử $0$ và $R$ là các iđêan duy nhất, và cho $a \
 
 Với $\mathbb{Z}/n$ và $n \geq 2$, định lý khớp với @sec:rng-ideals. Các iđêan của $\mathbb{Z}/n$ tương ứng với các ước của $n$, nên có đúng hai iđêan khi $n$ nguyên tố. Vậy $\mathbb{Z}/n$ là một trường đúng khi $n$ nguyên tố, cũng là điều mà @prop:rng-zn-unit-or-zero-divisor cho.
 
-Cùng chứng minh đó dùng được cho một vành chia $D$ không giao hoán: một iđêan trái, iđêan phải hay iđêan hai phía khác không chứa một phần tử khả nghịch, nên nó là $D$. Chiều ngược lại của chứng minh cần tính giao hoán, như tiểu mục sau cho thấy.
+Cùng chứng minh đó dùng được cho một vành chia $D$ không giao hoán: một iđêan trái, iđêan phải hay iđêan hai phía khác không chứa một phần tử khả nghịch, nên nó là $D$. Chiều ngược lại của chứng minh cần tính giao hoán, như tiểu mục về vành ma trận ở dưới cho thấy.
 
 ## Đồng cấu đi ra từ một trường
 

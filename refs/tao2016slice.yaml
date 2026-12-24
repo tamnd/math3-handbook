@@ -1,0 +1,10 @@
+key: tao2016slice
+type: web
+authors: [Terence Tao]
+title: "A symmetric formulation of the Croot-Lev-Pach-Ellenberg-Gijswijt capset bound"
+publisher: What's new (blog of the author)
+year: 2016
+url: https://terrytao.wordpress.com/2016/05/18/a-symmetric-formulation-of-the-croot-lev-pach-ellenberg-gijswijt-capset-bound/
+accessed: 2026-12-24
+open: true
+note: Post of 18 May 2016. It puts the bound for cap sets into a form with three equal roles of the variables, which is now called slice rank.

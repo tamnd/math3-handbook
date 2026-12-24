@@ -16,7 +16,7 @@ Lickorish và Wallace chứng tỏ rằng phẫu thuật trên các vòng móc t
 
 ## Đi tiếp từ đây
 
-Chương 8 dùng phẫu thuật và vết của nó. Hai đa tạp cobordant với nhau khi và chỉ khi có các phẫu thuật nối chúng, và nếu xét cả định hướng thì ký số là một chướng ngại. Chương 9 hỏi khi nào các ma trận của @sec:hndl-complex là đủ để bỏ đi các quai. Cho $W$ là một cobordism đơn liên có số chiều $n \geq 6$ với hai đầu đơn liên, và cho $2 \leq \lambda \leq n - 4$. Khi đó ta có thể bỏ đi một $\lambda$-quai và một $(\lambda+1)$-quai có phần tử ma trận bằng $\pm 1$, chứ không chỉ cặp chuẩn của @prop:hndl-standard-pair. Trong số chiều $8$, Chương 10 xây một đa tạp giống như đa tạp của @ex:hndl-e8. Biên của nó là một mặt cầu với một cấu trúc trơn khác.
+Chương 8 dùng phẫu thuật và vết của nó. Hai đa tạp cobordant với nhau khi và chỉ khi có các phẫu thuật nối chúng, và nếu xét cả định hướng thì ký số là một vật cản. Chương 9 hỏi khi nào các ma trận của @sec:hndl-complex là đủ để bỏ đi các quai. Cho $W$ là một cobordism đơn liên có số chiều $n \geq 6$ với hai đầu đơn liên, và cho $2 \leq \lambda \leq n - 4$. Khi đó ta có thể bỏ đi một $\lambda$-quai và một $(\lambda+1)$-quai có phần tử ma trận bằng $\pm 1$, chứ không chỉ cặp chuẩn của @prop:hndl-standard-pair. Trong số chiều $8$, Chương 10 xây một đa tạp giống như đa tạp của @ex:hndl-e8. Biên của nó là một mặt cầu với một cấu trúc trơn khác.
 
 Mathlib [@mathlib2026] có định thức và dạng chuẩn Smith trên một vành chính. Mathlib có ma trận Cartan của $E_8$ cùng với định thức của nó. Mathlib không có phép dán các đa tạp dọc theo biên, nên trong Mathlib không thể viết một phát biểu nào về các quai. Lời giải của @exr:hndl-lean-matrices chứng minh hai điều về ma trận trong chương này.
 

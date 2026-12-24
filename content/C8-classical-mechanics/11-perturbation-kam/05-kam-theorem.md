@@ -15,7 +15,7 @@ $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{for all } I \in 
 
 The matrix is the derivative of the frequency map $\nu = \partial H_0/\partial I$. So by @thm:inverse-function the map is a local diffeomorphism, and near each frequency vector there are Diophantine ones that belong to some torus.
 
-::: theorem thm:kam-kam (KAM theorem)
+::: theorem thm:kam-kam (KAM theorem) {lean="none: the book quotes the theorem without a proof, and Mathlib does not have it"}
 Let $D \subseteq \mathbb{R}^n$ be open, let $H_0$ be real analytic on $D$ and $H_1$ real analytic on $T^n \times D$, and let $H_0$ satisfy the condition @eq:kam-nondegenerate. Let $D_0 \subset D$ be compact, $\tau > n - 1$ and $\gamma > 0$. Then there is an $\varepsilon_0 > 0$ such that for $0 < \varepsilon < \varepsilon_0$ the following holds for $H = H_0 + \varepsilon H_1$.
 
 1. Let $I_* \in D_0$ have a frequency vector $\nu_* = \nu(I_*)$ that satisfies @eq:kam-diophantine with $\gamma$ and $\tau$. Then $H$ has an invariant torus that is an analytic image of $T^n$. In suitable angles $\theta$ on it, the motion is $\theta' = \nu_*$. As $\varepsilon \to 0$ this torus tends to $T^n \times \{I_*\}$.

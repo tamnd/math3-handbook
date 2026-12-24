@@ -18,7 +18,7 @@ Let $T \colon U \to (U + W)/W$ send $u$ to $u + W$. It is linear, since it is th
 ::: lean thm:quo-second-isomorphism
 :::
 
-The theorem says that adding $W$ to $U$ adds as much as $U$ has outside $W$. In finite dimension, @thm:quo-dimension turns @eq:quo-second-iso into
+The theorem says that adding $U$ to $W$ adds as much as $U$ has outside $W$. In finite dimension, @thm:quo-dimension turns @eq:quo-second-iso into
 $$ \dim U - \dim (U \cap W) = \dim (U + W) - \dim W , $$
 which is the dimension formula for sums of A1 (@thm:dimension-of-sum). @fig:quo-diamond draws the four spaces with the two quotients that the theorem matches.
 

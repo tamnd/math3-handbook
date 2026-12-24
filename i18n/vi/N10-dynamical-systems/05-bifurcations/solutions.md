@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/05-bifurcations/solutions.md
-source_hash: "8e39c6f1"
+source_hash: "4c1bab67"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:bif-flip
 1. $\lambda(\mu) = -(1 + \mu)$, $\lambda'(0) = -1$, $f_{xx} = 2$, $f_{xxx} = 0$, nên $c = 1 > 0$. Chu trình tồn tại khi $\lambda'(0)\mu/c = -\mu < 0$, tức là với $\mu > 0$, và nó hút.
-2. Nếu $f$ tăng thì $f'(p) \ge 0$, nên nhân tử không thể bằng $-1$. Hơn nữa $f^2$ không thể có điểm có chu kỳ nguyên tố $2$: nếu $x < f(x)$ thì $f(x) < f^2(x)$, nên $f^2(x) \ne x$.
+2. Nếu $f$ tăng thì $f'(p) \ge 0$, nên nhân tử không thể bằng $-1$. Hơn nữa $f$ không thể có điểm có chu kỳ nguyên tố $2$: nếu $x < f(x)$ thì $f(x) \le f^2(x)$, nên $f^2(x) \ne x$, và trường hợp $x > f(x)$ cũng vậy.
 3. $4 + 2\mu - \mu^2 = 4 + 6.4 - 10.24 = 0.16$, so với $1 - 4 \cdot 0.2 = 0.2$. Hiệu số là số hạng $-\nu^2 = -0.04$ của nhân tử chính xác.
 :::
 

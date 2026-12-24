@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/exercises.md
-source_hash: "e5690486"
+source_hash: "7e8e8ccd"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Tìm mọi đặc trưng của $(\mathbb{Z}/2\mathbb{Z})^3$. Có bao nhiêu đ�
 :::
 
 ::: exercise exr:fagr-mod-eight {level=2}
-Chứng tỏ rằng mỗi phần tử của $(\mathbb{Z}/8\mathbb{Z})^\times$ có bình phương bằng $1$. Tìm các đặc trưng Dirichlet modulo $8$, và viết hàm chỉ thị của lớp $3$ thành một tổng của chúng.
+Chứng tỏ rằng mỗi phần tử của $(\mathbb{Z}/8\mathbb{Z})^\times$ có bình phương bằng $1$. Tìm các đặc trưng Dirichlet modulo $8$, và viết hàm chỉ thị của lớp $3$ thành một tổ hợp tuyến tính của chúng.
 :::
 
 ::: exercise exr:fagr-circulant-row {level=2}

@@ -37,7 +37,7 @@ Its norm is $\frac{1}{24}(4 + 3 \cdot 4 + 8) = 1$, so it is irreducible. In the 
 
 ## Abelian subgroups
 
-::: proposition prop:indr-abelian-subgroup (Degrees and abelian subgroups)
+::: proposition prop:indr-abelian-subgroup (Degrees and abelian subgroups) {lean="none: the proof needs Frobenius reciprocity for representations and a linear constituent of the restriction to A, which is left to a later pass"}
 Let $A$ be an abelian subgroup of $G$. Then $\chi(1) \le [G : A]$ for each $\chi \in \operatorname{Irr}(G)$.
 :::
 

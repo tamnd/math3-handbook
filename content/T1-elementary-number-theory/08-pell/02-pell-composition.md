@@ -36,7 +36,7 @@ Multiplication by $3 + 2\sqrt 2$ moves each lattice point of $x^2 - 2y^2 = 1$ to
 
 ## Signs and sizes
 
-The four numbers $\pm x \pm y\sqrt d$ are $\alpha$, $\alpha'$, $-\alpha$ and $-\alpha'$, and all have the same norm. For $N(\alpha) = 1$ we have $\alpha' = 1/\alpha$. So exactly one of the four is at least 1. The sign pattern of $(x, y)$ follows from the size of $\alpha$.
+The four numbers $\pm x \pm y\sqrt d$ are $\alpha$, $\alpha'$, $-\alpha$ and $-\alpha'$, and all have the same norm. For $N(\alpha) = 1$ we have $\alpha' = 1/\alpha$. So for $\alpha \ne \pm 1$ exactly one of the four is at least 1. The sign pattern of $(x, y)$ follows from the size of $\alpha$.
 
 ::: lemma lem:pell-sizes (Size and sign)
 Let $\alpha = x + y\sqrt d$ with $N(\alpha) = 1$. Then $\alpha > 1$ if and only if $x > 0$ and $y > 0$.

@@ -14,7 +14,7 @@ The number does not depend on the choice of $g_k$ in $C_k$. If $g_k' = hg_kh^{-1
 $$ z_iz_j = \sum_{k=1}^{r} a_{ijk}z_k . $$
 These are the constants $a_{CDE}$ of @prop:chor-class-sums. Frobenius started his theory from them in 1896. The table gives them.
 
-::: theorem thm:ctab-class-constants (Class constants from the table)
+::: theorem thm:ctab-class-constants (Class constants from the table) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 For all classes $C_i, C_j, C_k$,
 $$ a_{ijk} = \frac{|C_i|\,|C_j|}{|G|}\sum_{\chi \in \operatorname{Irr}(G)}\frac{\chi(g_i)\chi(g_j)\overline{\chi(g_k)}}{\chi(1)} . $$
 :::

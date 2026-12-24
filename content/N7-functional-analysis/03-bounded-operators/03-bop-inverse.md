@@ -4,7 +4,7 @@ title: Inverses and the Neumann series
 
 An operator $T \in B(X, Y)$ is an **invertible operator** if there is an $R \in B(Y, X)$ with $R T = I$ on $X$ and $T R = I$ on $Y$. Then $R$ is unique, and we write $R = T^{-1}$. The equation $T x = y$ then has exactly one solution $x = T^{-1} y$ for each $y$, and $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert y \rVert$. So a small change in $y$ makes a small change in $x$.
 
-For a matrix, a linear map that is one to one is also onto. For operators this fails in both directions.
+For a square matrix, a linear map that is one to one is also onto. For operators this fails in both directions.
 
 - The right shift $S$ is one to one, but $e_1$ is not in its range. The left shift $S^*$ is onto, but $S^* e_1 = 0$.
 - The operator $M$ is one to one, since $x f(x) = 0$ almost everywhere forces $f = 0$ almost everywhere. But $1$ is not in its range, since $1/x$ is not in $L^2[0, 1]$.

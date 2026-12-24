@@ -11,7 +11,7 @@ $$ (q^k)'' + \sum_{i,j} \Gamma^k_{ij}\,(q^i)'(q^j)' = 0 , \qquad \Gamma^k_{ij} =
 
 The length $L_g(\gamma) = \int \lvert\gamma'\rvert_g \, dt$ of @eq:tlie-length has the Lagrangian $\lvert v \rvert_g$, smooth where $v \ne 0$. So we can ask whether a regular curve is stationary for the length, with the variations of @def:varp-action. The length does not depend on the parameter, and the action does.
 
-::: proposition prop:varp-free-motion (Free motion is geodesic motion)
+::: proposition prop:varp-free-motion (Free motion is geodesic motion) {lean="none: Mathlib has no geodesics of a Riemannian metric"}
 Let $\gamma \colon [a, b] \to Q$ be smooth.
 
 1. If $\gamma$ is a free motion, then its speed $\lvert\gamma'\rvert_g$ is constant.
@@ -51,7 +51,7 @@ $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
 ::: lean def:varp-jacobi-metric
 :::
 
-::: theorem thm:varp-jacobi-metric (Motions of one energy are geodesics)
+::: theorem thm:varp-jacobi-metric (Motions of one energy are geodesics) {lean="none: Mathlib has no geodesics of a Riemannian metric"}
 Let $\gamma \colon [a, b] \to Q_E$ be a smooth curve with $\frac12\lvert\gamma'(t)\rvert_g^2 + U(\gamma(t)) = E$ for all $t$. Then $\gamma$ is a motion of the natural system if and only if $\gamma$ is stationary for the length of the Jacobi metric $g_E$.
 :::
 

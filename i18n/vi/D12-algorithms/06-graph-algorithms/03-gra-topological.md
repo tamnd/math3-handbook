@@ -1,7 +1,7 @@
 ---
 title: "Sắp xếp tôpô"
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "158fade7"
+source_hash: "12c73abd"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Hàng đợi có thể được thay bằng một ngăn xếp hoặc một đố
 
 ## Đường đi trong đồ thị không chu trình
 
-Nhiều câu hỏi về đường đi là dễ trên một đồ thị không chu trình, vì một thứ tự tôpô cho phép một chương trình xử lý mỗi đỉnh sau mọi láng giềng vào của nó. Đây là một quy hoạch động, và C8 phát triển phương pháp này một cách tổng quát.
+Nhiều câu hỏi về đường đi là dễ trên một đồ thị không chu trình, vì một thứ tự tôpô cho phép một chương trình xử lý mỗi đỉnh sau mọi láng giềng vào của nó. Đây là một quy hoạch động, và Chương 8 phát triển phương pháp này một cách tổng quát.
 
 ::: algorithm alg:gra-dag-paths (Đường đi từ s trong một đồ thị không chu trình)
 Đầu vào: một đồ thị không chu trình với các trọng số $w(u, v)$, một thứ tự tôpô, và một đỉnh $s$.

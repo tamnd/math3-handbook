@@ -30,7 +30,7 @@ Let $r \geq 1$, let $\varepsilon_1, \dots, \varepsilon_r$ be units of $K$, and l
 ::: lean prop:unth-regulator
 :::
 
-The proof is @exr:unth-regulator. Part 1 uses only that the rows add to $0$. @fig:unth-regulator shows part 2.
+The proof is @exr:unth-regulator. Part 1 uses only that the entries of each row add up to $0$. @fig:unth-regulator shows part 2.
 
 ::: definition def:unth-regulator (Regulator)
 The **regulator of a number field** $K$, written $R_K$, is the number of part 2 of @prop:unth-regulator for a system of fundamental units. For $r = 0$ we put $R_K = 1$.

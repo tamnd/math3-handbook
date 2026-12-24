@@ -1,7 +1,7 @@
 ---
 title: "Đếm các mã tuyến tính"
 source: content/D5-coding-theory/02-linear-codes/06-lcod-counting.md
-source_hash: "6271caa1"
+source_hash: "26bd96c6"
 translator: agent
 reviewed_by: ""
 ---

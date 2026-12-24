@@ -1,7 +1,7 @@
 ---
 title: Đồ thị liên thông và thành phần liên thông
 source: content/D1-discrete-mathematics/10-connectivity/02-connected-components.md
-source_hash: "66b471d0"
+source_hash: "eae66c47"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Mỗi thành phần đều liên thông, và mỗi cạnh của $G$ nằm trong 
 Một đồ thị có mười đỉnh và ba thành phần, mỗi thành phần nằm trong một khung nét đứt. Không có cạnh nào đi từ khung này sang khung khác. Đỉnh ở bên phải là đỉnh cô lập.
 :::
 
-Một thành phần là một đồ thị con liên thông lớn nhất. Nếu một đồ thị con liên thông $H$ của $G$ chứa một đỉnh của thành phần $G[S]$, thì mọi đỉnh của $H$ đều thuộc $S$, và $H$ là một đồ thị con của $G[S]$. Số thành phần là một bất biến: các đồ thị đẳng cấu có cùng số thành phần, vì một phép đẳng cấu biến hành trình thành hành trình.
+Một thành phần là một đồ thị con liên thông cực đại. Nếu một đồ thị con liên thông $H$ của $G$ chứa một đỉnh của thành phần $G[S]$, thì mọi đỉnh của $H$ đều thuộc $S$, và $H$ là một đồ thị con của $G[S]$. Số thành phần là một bất biến: các đồ thị đẳng cấu có cùng số thành phần, vì một phép đẳng cấu biến hành trình thành hành trình.
 
 ## Cạnh và thành phần
 

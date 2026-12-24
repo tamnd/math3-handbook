@@ -6048,6 +6048,37 @@
     vi: [các đồ thị bão hòa yếu]
   home: D7/08-linear-algebra-method/08-ldim-skew-pairs
   prerequisites: [complete-graph]
+# D7 Chapter 9 The polynomial method and the cap set problem
+- id: cap-set
+  term:
+    en: cap set
+    vi: tập mũ
+  forms:
+    en: [cap sets]
+    vi: [các tập mũ]
+  home: D7/09-polynomial-method/01-capm-opening
+  prerequisites: [field]
+- id: combinatorial-nullstellensatz
+  term:
+    en: Combinatorial Nullstellensatz
+    vi: Nullstellensatz tổ hợp
+  home: D7/09-polynomial-method/02-capm-nullstellensatz
+  prerequisites: [field]
+- id: slice-rank
+  term:
+    en: slice rank
+    vi: hạng lát
+  forms:
+    en: [slice ranks]
+    vi: [các hạng lát]
+  home: D7/09-polynomial-method/04-capm-slice-rank
+  prerequisites: [rank-of-matrix]
+- id: croot-lev-pach-lemma
+  term:
+    en: Croot-Lev-Pach lemma
+    vi: bổ đề Croot-Lev-Pach
+  home: D7/09-polynomial-method/05-capm-cap-sets
+  prerequisites: [rank-of-matrix]
 # D7 Chapter 10 Flag algebras
 - id: graph-flag
   term:

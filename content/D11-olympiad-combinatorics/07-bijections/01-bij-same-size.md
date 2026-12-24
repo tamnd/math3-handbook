@@ -12,7 +12,7 @@ A composition of a positive integer $n$ is a sequence $(a_1, \dots, a_k)$ of pos
 Write $n$ dots in a row. There are $n - 1$ gaps between neighbouring dots. A composition $(a_1, \dots, a_k)$ puts a bar after the first $a_1$ dots, a bar after the next $a_2$ dots, and so on, with no bar after the last part. So it gives a set of $k - 1$ gaps, the gaps at the places $a_1$, $a_1 + a_2$, ..., $a_1 + \dots + a_{k-1}$. Conversely, a set of gaps cuts the row into blocks, and the sizes of the blocks from left to right form a composition. The two maps are inverse to each other. So the compositions of $n$ into $k$ parts number $\binom{n-1}{k-1}$, and the compositions of $n$ number $2^{n-1}$, the number of subsets of the gaps. For $n = 3$ the four subsets of the two gaps give the four compositions above.
 :::
 
-The same picture with $k - 1$ bars and $n - k$ dots that may be empty gives the stars and bars of D1 Chapter 2 (@thm:stars-and-bars). Compositions with restricted parts lead to other counts, such as the Fibonacci numbers of @exr:bij-ones-twos.
+The same picture with $k - 1$ bars and $n - k$ dots, where the parts may be empty, gives the stars and bars of D1 Chapter 2 (@thm:stars-and-bars). Compositions with restricted parts lead to other counts, such as the Fibonacci numbers of @exr:bij-ones-twos.
 
 ## Maps that are $k$ to 1
 

@@ -4,7 +4,7 @@ title: The decomposition matrix
 
 From now on $k \supseteq F$ is algebraically closed, and $S_1, \dots, S_l$ are the simple $k[G]$-modules, with the Brauer characters $\varphi_1, \dots, \varphi_l$. By @thm:modr-number-simples, $l$ is the number of $p$-regular classes.
 
-::: theorem thm:modr-brauer-basis (Brauer characters are a basis)
+::: theorem thm:modr-brauer-basis (Brauer characters are a basis) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 The functions $\varphi_1, \dots, \varphi_l$ are a basis of the space of complex class functions on the $p$-regular elements of $G$.
 :::
 
@@ -16,7 +16,7 @@ The proof rests on @thm:modr-brauer-nesbitt, which we did not prove.
 
 ## The matrix D
 
-::: definition def:modr-decomposition (Decomposition matrix)
+::: definition def:modr-decomposition (Decomposition matrix) {lean="none: the definition counts the composition factors of a reduction modulo p, and Mathlib has no such counts for representations, so it is left to a later pass"}
 For $\chi \in \operatorname{Irr}(G)$, let $d_{\chi j}$ be the number of times $S_j$ is a composition factor of a reduction of $\chi$ modulo $p$. The **decomposition matrix** of $G$ at $p$ is $D = (d_{\chi j})$, with a row for each $\chi$ and a column for each $S_j$.
 :::
 
@@ -60,7 +60,7 @@ for d := 1; d <= m; d++ {
 
 The program refuses a class when some $\Phi_d$ is reducible modulo $p$, as $\Phi_7$ is modulo $2$. For the groups below this does not occur.
 
-::: proposition prop:modr-small (Small decomposition matrices)
+::: proposition prop:modr-small (Small decomposition matrices) {lean="none: the statement is a computation with a concrete character table, which is left to a later pass"}
 With the characters ordered as $1, \operatorname{sgn}, \chi_2$ for $S_3$ and $1, \operatorname{sgn}, \chi_2, \chi_3, \chi_3'$ for $S_4$, as in Chapter 4, the matrices are
 $$ D_{S_3, 2} = \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad D_{S_3, 3} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{pmatrix}, \quad D_{S_4, 2} = \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \\ 1 & 1 \\ 1 & 1 \end{pmatrix}, $$
 and $D_{S_4, 3}$ has the rows $(1, 0, 0, 0)$, $(0, 1, 0, 0)$, $(1, 1, 0, 0)$, $(0, 0, 1, 0)$ and $(0, 0, 0, 1)$.
@@ -76,14 +76,14 @@ The tests of the package find these matrices, and those of $S_5$ in @exr:modr-sp
 The decomposition matrices of $S_4$ at $p = 2$ and $p = 3$ as grids. A row is a character, a column is a simple module, and a filled cell is an entry $1$.
 :::
 
-::: corollary cor:modr-coprime (The coprime case)
+::: corollary cor:modr-coprime (The coprime case) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 If $p \nmid |G|$, the reduction of each $\chi \in \operatorname{Irr}(G)$ is simple, and $\chi \mapsto \bar\chi$ is a bijection onto the simple modules. So $D$ is the identity, for a suitable order of the columns.
 :::
 
 ::: proof
 Here $k[G]$ is semisimple by @thm:msk-maschke, so $k[G] \cong \bigoplus_j S_j^{n_j}$ with $n_j = \dim S_j$ and $\sum_j n_j^2 = |G|$ (@cor:artw-closed). Also $k[G]$ is the reduction of the lattice $R[G]$ of the regular representation, whose character is $\sum_\chi \chi(1)\chi$. Comparing Brauer characters, $n_j = \sum_\chi d_{\chi j}\chi(1)$. Each row of $D$ has a nonzero entry. So
 $$ |G| = \sum_j n_j^2 \ge \sum_j\sum_\chi d_{\chi j}^2\chi(1)^2 \ge \sum_\chi \chi(1)^2 = |G| . $$
-Equality forces each row to have exactly one entry, equal to $1$, and each column to have at most one nonzero entry. Since every class is $p$-regular, $D$ is square, so it is a permutation matrix.
+Equality forces each row to have exactly one nonzero entry, equal to $1$, and each column to have at most one nonzero entry. Since every class is $p$-regular, $D$ is square, so it is a permutation matrix.
 :::
 
 ::: check chk:modr-decomposition

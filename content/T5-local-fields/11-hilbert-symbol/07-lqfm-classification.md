@@ -79,7 +79,7 @@ The case $n = 1$ is clear, and $n = 2$ is the lemma. For $n \geq 3$ we use @cor:
 So a form of rank $3$ represents all classes, or all classes except one. If it has no zero, the missing class is $-d$. For example $x^2 + y^2 + z^2$ over $\mathbb{Q}_2$ represents each number that is not $-1$ times a square. These missing numbers are $4^m(8t + 7)$ with $m \in \mathbb{Z}$ and $t \in \mathbb{Z}_2$. The theorem on three squares in $\mathbb{Z}$, which Chapter 12 proves, has the same exceptions.
 
 ::: example ex:lqfm-ternary-places (The forms $\langle 1, 1, -a \rangle$)
-For which $a$ has $x^2 + y^2 = az^2$ a zero? The condition is $(a, -1) = 1$. @fig:lqfm-ternary shows the classes $a$ with this property at five places. For $p = 5$ all four classes are good, since $-1$ is a square. For $p = 3$ and $p = 7$ the classes with even valuation are good. For $p = 2$ they are $1$, $5$, $2$ and $10$. For $a = 3$ the bad places are $2$ and $3$, as we know. For $a = 105$ they are $3$ and $7$. The place $5$ is good, and $2$ is good because $105 \equiv 1 \pmod 8$.
+For which $a$ does $x^2 + y^2 = az^2$ have a zero? The condition is $(a, -1) = 1$. @fig:lqfm-ternary shows the classes $a$ with this property at five places. For $p = 5$ all four classes are good, since $-1$ is a square. For $p = 3$ and $p = 7$ the classes with even valuation are good. For $p = 2$ they are $1$, $5$, $2$ and $10$. For $a = 3$ the bad places are $2$ and $3$, as we know. For $a = 105$ they are $3$ and $7$. The place $5$ is good, and $2$ is good because $105 \equiv 1 \pmod 8$.
 :::
 
 ::: figure fig:lqfm-ternary {fig=t5-lqfm-ternary width=0.95}

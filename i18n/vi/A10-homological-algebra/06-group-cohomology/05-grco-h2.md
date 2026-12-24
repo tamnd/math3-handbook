@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thứ hai và các mở rộng"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "118bdd10"
+source_hash: "0c503dcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $A$ là một $G$-môđun. Một **mở rộng với hạt nhân abel** $A$ và nhóm thương $G$ là một nhóm $E$ với một dãy khớp
 $$ 1 \to A \to E \xrightarrow{\ \pi\ } G \to 1 $$ {#eq:grco-extension}
-sao cho $xax^{-1} = \pi(x)a$ với mọi $x \in E$ và $a \in A$. Vậy tác động của $G$ lên $A$ được cho trước, và $E$ phải cảm sinh nó. Như trong @def:sdp-split, ta gọi $E$ là một mở rộng của $A$ bởi $G$. Hai mở rộng $E$ và $E'$ là *tương đương* khi có một đẳng cấu $E \to E'$ là ánh xạ đồng nhất trên $A$ và trên $G$.
+sao cho $xax^{-1} = \pi(x)a$ với mọi $x \in E$ và $a \in A$. Vậy tác động của $G$ lên $A$ được cho trước, và $E$ phải cảm sinh nó. Như trong @def:sdp-split, ta gọi $E$ là một mở rộng của $A$ bởi $G$. Đây là thứ tự thường dùng của các từ này với nhóm. Trong @sec:exto-extensions và trong Chương 7, thứ tự là ngược lại: ở đó đối tượng đứng sau từ "bởi" là hạt nhân. Hai mở rộng $E$ và $E'$ là *tương đương* khi có một đẳng cấu $E \to E'$ là ánh xạ đồng nhất trên $A$ và trên $G$.
 
 Chọn một *lát cắt*: một phần tử $u(g) \in E$ với $\pi(u(g)) = g$ cho mỗi $g \in G$. Khi đó $u(g)u(h)$ và $u(gh)$ có cùng ảnh trong $G$. Vậy
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}

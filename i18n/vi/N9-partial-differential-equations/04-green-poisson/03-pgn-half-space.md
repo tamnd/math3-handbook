@@ -1,7 +1,7 @@
 ---
 title: "Nửa không gian"
 source: content/N9-partial-differential-equations/04-green-poisson/03-pgn-half-space.md
-source_hash: "35970db0"
+source_hash: "f1ae449b"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Với $x = (1, 1)$ và $y = (2, 1)$, giá trị này bằng $\frac{1}{2\pi} \log
 Một góc $60°$ cần năm ảnh, và một góc $\frac{\pi}{k}$ cần $2k - 1$ ảnh. Với hầu hết các góc, các ảnh không bao giờ khép kín, hoặc một trong số chúng rơi vào chính miền đó. Với một lớp nằm giữa hai mặt phẳng song song, ta có một dãy vô hạn các ảnh.
 
 ::: check chk:pgn-half-space
-1. Một điện tích đơn vị nằm ở độ cao $a$ phía trên một mặt phẳng dẫn điện trong $\mathbb{R}^3$. Mật độ điện tích trên mặt phẳng lớn nhất ở đâu, và ở đó nó bằng bao nhiêu?
+1. Một điện tích đơn vị nằm ở độ cao $a$ phía trên một mặt phẳng dẫn điện trong $\mathbb{R}^3$. Mật độ điện tích trên mặt phẳng có độ lớn lớn nhất ở đâu, và ở đó nó bằng bao nhiêu?
 2. Tính $\int_{|y| < x_n} P(x, y) \, dy$ với $x = (0, x_n)$ và $n = 2$.
 3. Cho $g \to 0$ khi $|y| \to \infty$. Chứng tỏ rằng $u(0, x_n) \to 0$ khi $x_n \to \infty$.
 :::

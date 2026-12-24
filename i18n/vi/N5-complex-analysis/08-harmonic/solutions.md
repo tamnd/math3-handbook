@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N5-complex-analysis/08-harmonic/solutions.md
-source_hash: "00f1d608"
+source_hash: "fc1097e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ Ta đưa ra các bước của chứng minh. Mỗi bước chỉ dùng các côn
 
 1. Cho $v$ đạt giá trị lớn nhất $M$ trên $U$ tại một điểm. Tập $\{v = M\}$ đóng trong $U$. Tại một điểm $b$ của nó, trung bình của $v$ trên các đường tròn nhỏ ít nhất bằng $M$, và $v \le M$, nên $v = M$ trên các đường tròn này. Vậy tập này cũng mở, và nó bằng $U$. Tương tự, một hàm điều hòa dưới $v$ với $\limsup v \le 0$ tại mỗi điểm biên thỏa mãn $v \le 0$ trên $U$. Với $w = \max(v_1, v_2)$ và $w(a) = v_1(a)$, trung bình của $v_1$ ít nhất bằng $v_1(a)$, và trung bình của $w$ ít nhất bằng trung bình của $v_1$.
 2. Gọi hàm mới là $V$. Nó liên tục theo @thm:harm-dirichlet-disc. Trên $D(a, r)$ hàm $v - V$ điều hòa dưới với giá trị biên $0$, nên $v \le V$ theo phần 1. Tại các điểm của $D(a, r)$, tính chất giá trị trung bình của $V$ đúng với dấu bằng. Gần các điểm bên ngoài $\bar D(a, r)$, $V = v$. Tại một điểm $b$ của đường tròn, $V(b) = v(b)$ không quá trung bình của $v$, và trung bình này không quá trung bình của $V$.
-3. Hằng số $\min g$ thuộc $\mathcal{P}$, và phần 1 cho $v \le \max g$ với mỗi $v \in \mathcal{P}$. Vậy $u$ hữu hạn. Cố định $\bar D(a, r) \subseteq U$ và $b \in D(a, r)$. Lấy $v_n \in \mathcal{P}$ với $v_n(b) \to u(b)$. Thay $v_n$ bởi $\max(v_1, \dots, v_n)$ rồi bởi hàm trong phần 2. Điều này cho một dãy tăng trong $\mathcal{P}$ gồm các hàm điều hòa trên $D(a, r)$ và bị chặn trên. @thm:harm-harnack-principle cho một giới hạn điều hòa $W \le u$ trên $D(a, r)$ với $W(b) = u(b)$. Với một điểm thứ hai $c$, làm tương tự với một dãy cũng nhận các giá trị $\max(v_n, w_n)$, trong đó $w_n(c) \to u(c)$. Giới hạn mới $W'$ thỏa mãn $W \le W' \le u$ và $W'(b) = W(b)$. Vậy $W' - W \le 0$ đạt giá trị lớn nhất $0$ tại $b$, và phần 1 của @thm:harm-maximum cho $W' = W$. Vậy $u(c) = W(c)$, và $u = W$ điều hòa trên $D(a, r)$.
+3. Hằng số $\min g$ thuộc $\mathcal{P}$, và phần 1 cho $v \le \max g$ với mỗi $v \in \mathcal{P}$. Vậy $u$ hữu hạn. Cố định $\bar D(a, r) \subseteq U$ và $b \in D(a, r)$. Lấy $v_n \in \mathcal{P}$ với $v_n(b) \to u(b)$. Thay $v_n$ bởi $\max(v_1, \dots, v_n)$ rồi bởi hàm trong phần 2. Điều này cho một dãy tăng trong $\mathcal{P}$ gồm các hàm điều hòa trên $D(a, r)$ và bị chặn trên. @thm:harm-harnack-principle cho một giới hạn điều hòa $W \le u$ trên $D(a, r)$ với $W(b) = u(b)$. Với một điểm thứ hai $c$, làm tương tự với một dãy cũng nhận các giá trị $\max(v_n, w_n)$, trong đó $w_n(c) \to u(c)$. Giới hạn mới $W'$ thỏa mãn $W \le W' \le u$ và $W'(b) = W(b)$. Vậy $W - W' \le 0$ đạt giá trị lớn nhất $0$ tại $b$, và phần 1 của @thm:harm-maximum cho $W' = W$. Vậy $u(c) = W(c)$, và $u = W$ điều hòa trên $D(a, r)$.
 4. Cho $v \in \mathcal{P}$ và $\varepsilon > 0$. Hàm $v + \varepsilon \log |z|$ điều hòa dưới trên $D'(0, 1)$. Giới hạn trên của nó không quá $0$ tại đường tròn và bằng $-\infty$ tại $0$, vì $v$ bị chặn trên gần $0$. Theo phần 1 nó không quá $0$, nên $v \le -\varepsilon \log |z|$. Cho $\varepsilon \to 0$. Khi đó $v \le 0$, và vì $0 \in \mathcal{P}$ ta được $u = 0$. Một nghiệm của bài toán Dirichlet sẽ thuộc $\mathcal{P}$, nên nó không quá $0$ và không thể tiến tới $1$ tại $0$.
 :::
 

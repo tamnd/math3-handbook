@@ -6,7 +6,7 @@ We have angles on each torus and actions across the tori. We shift the angles on
 
 ## The theorem
 
-::: theorem thm:larn-action-angle (Action-angle variables)
+::: theorem thm:larn-action-angle (Action-angle variables) {lean="none: the proof needs a smooth family of invariant tori and closed forms on it, which Mathlib does not have"}
 Let $F_1, \dots, F_n$ be integrals in involution of $H$ on $(N, \omega)$, and let $\mathcal{T}$ be a compact regular component of $M_{f^0}$. There are an open set $W \supseteq \mathcal{T}$, an open set $D \subseteq \mathbb{R}^n$ and a diffeomorphism $(\varphi, I) \colon W \to T^n \times D$ such that
 $$ \omega = \sum_{j = 1}^nd\varphi_j \wedge dI_j , $$ {#eq:larn-canonical}
 $I$ is a function of $F$, and $H$ is a function $E(I)$ of $I$. If $\omega = -d\lambda$ on $N$, one can take for $I_j$ the actions @eq:larn-action-integral. In these coordinates Hamilton's equations are

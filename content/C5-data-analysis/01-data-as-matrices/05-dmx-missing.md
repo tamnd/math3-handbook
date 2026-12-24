@@ -30,7 +30,8 @@ A second choice fills each hole of a column with the mean of the observed values
 
 ::: proposition prop:dmx-mean-imputation (Mean imputation shrinks the variance)
 Let $x_1, \ldots, x_m$ be the observed values of a column, with mean $\bar{x}_m$ and sample variance $s_m^2$, and let the other $n - m$ entries be missing, with $2 \le m < n$. Fill each missing entry with $\bar{x}_m$. The filled column has mean $\bar{x}_m$ and sample variance
-$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 < s_m^2 . $$
+$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 . $$
+If $s_m^2 > 0$, then $s_n^2 < s_m^2$.
 :::
 
 ::: proof

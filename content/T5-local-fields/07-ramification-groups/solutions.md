@@ -138,7 +138,7 @@ For $\mathbb{Q}_p(\zeta_{p^n})$ the breaks $\geq 1$ are numbers $p^m - 1$ with $
 
 ::: solution exr:lrmg-quaternion
 1. The orders of $G_0, \dots, G_4$ are $8, 8, 2, 2, 1$. So the upper breaks are $\varphi(1) = 1$ and $\varphi(3) = \frac{8 + 2 + 2}8 = \frac32$. The quaternion group is not abelian, so the theorem does not apply.
-2. All subgroups of the quaternion group are normal. The three subgroups of order $4$ give three quadratic extensions of $K$, and $\{\pm1\}$ gives their composite, with the group $\mathbb{Z}/2 \times \mathbb{Z}/2$. For $v \leq 1$ the image of $G^v = G$ is the whole quotient. For $v > 1$ it is trivial, because $G^v \subseteq \{\pm1\}$. So each of these four fields has the only break $1$ in the upper numbering, and also in the lower one. For $L$ the lower breaks are $1$ and $3$.
+2. All subgroups of the quaternion group are normal. The three subgroups of order $4$ give three quadratic extensions of $K$, and $\{\pm1\}$ gives their composite, with the group $\mathbb{Z}/2 \times \mathbb{Z}/2$. For $v \leq 1$ the image of $G^v = G$ is the whole quotient. For $v > 1$ it is trivial, because $G^v \subseteq \{\pm1\}$. So each of these four fields has only the break $1$ in the upper numbering, and also in the lower one. For $L$ the lower breaks are $1$ and $3$.
 3. $G_1/G_2$ has $4$ elements and is isomorphic to a subgroup of $\ell$. Since $L/K$ is totally ramified, $\ell = k$. So $K = \mathbb{Q}_2$ is not possible.
 :::
 

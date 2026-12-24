@@ -69,7 +69,7 @@ because $C_b(x)$ has its coefficients in $F$. So $\sigma \mapsto b$ is a homomor
 *Part 3.* We saw that $F_P(\lambda)/F_P$ is totally ramified of degree $q^d - 1$. So there is one place over $P$, and $e = q^d - 1$. Let $Q \neq P$. Modulo $Q$ the derivative of $C_P(x)$ is the class of $P$, and this is not $0$. So $C_P(x)$ modulo $Q$ has $q^d$ different zeros in a finite extension $\ell$ of $A/(Q)$. Let $L$ be the unramified extension of $F_Q$ with the residue field $\ell$ (@thm:lunr-unramified). By Hensel's lemma each of these zeros lifts to a zero of $C_P(x)$ in $L$. So $L$ contains $q^d$ zeros, and these are all. Hence the completions of $F(\lambda)$ over $Q$ are contained in $L$ up to isomorphism, and they are unramified.
 :::
 
-The theorem and its proof are close to the cyclotomic field. Here are both side by side.
+The theorem and its proof are close to those for the cyclotomic field. Here are both side by side.
 
 | Property | The field $\mathbb{Q}(\zeta_p)$ | The field $F(\Lambda_P)$ |
 | --- | --- | --- |

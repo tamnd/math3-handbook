@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A6-modules/01-modules-over-rings/solutions.md
-source_hash: "9f0125e2"
+source_hash: "0d1cc487"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Theo @prop:lmod-iso-matrices, $R^m \cong R^n$ cho các ma trận trên $R$ với
 :::
 
 ::: solution exr:lmod-compute-pairs
-Hàm `CommutingPairClasses(2)` của gói chương trình trả về $88$ cặp và $28$ lớp. Bằng tay: hai ma trận vô hướng giao hoán với cả $16$ ma trận, và mỗi ma trận trong $14$ ma trận còn lại có tâm hóa tử số chiều $2$, gồm $4$ phần tử. Vậy có $2 \cdot 16 + 14 \cdot 4 = 88$ cặp. Ta cũng có thể đếm các lớp bằng tay. Cố định $A$ sai khác một phép liên hợp, trong số $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ và ma trận đồng hành $C$ của $x^2 + x + 1$. Với $A = 0$ và $A = I$, $B$ là một ma trận bất kỳ sai khác một phép liên hợp, nên mỗi trường hợp cho $6$ lớp. Với bốn ma trận còn lại, tâm hóa tử có $4$ phần tử, và các phần tử khả nghịch của tâm hóa tử giữ cố định từng phần tử đó qua phép liên hợp, nên mỗi trường hợp cho $4$ lớp. Tổng cộng có $6 + 6 + 4 \cdot 4 = 28$ lớp.
+Hàm `CommutingPairClasses(2)` của gói chương trình trả về $88$ cặp và $28$ lớp. Bằng tay: hai ma trận vô hướng giao hoán với cả $16$ ma trận, và mỗi ma trận trong $14$ ma trận còn lại có tâm hóa tử số chiều $2$, gồm $4$ phần tử. Vậy có $2 \cdot 16 + 14 \cdot 4 = 88$ cặp. Ta cũng có thể đếm các lớp bằng tay. Cố định $A_1$ sai khác một phép liên hợp, trong số $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ và ma trận đồng hành $C$ của $x^2 + x + 1$. Với $A_1 = 0$ và $A_1 = I$, $A_2$ là một ma trận bất kỳ sai khác một phép liên hợp, nên mỗi trường hợp cho $6$ lớp. Với bốn ma trận còn lại, tâm hóa tử có $4$ phần tử, và các phần tử khả nghịch của tâm hóa tử giữ cố định từng phần tử đó qua phép liên hợp, nên mỗi trường hợp cho $4$ lớp. Tổng cộng có $6 + 6 + 4 \cdot 4 = 28$ lớp.
 :::
 
 ::: solution exr:lmod-lean-units

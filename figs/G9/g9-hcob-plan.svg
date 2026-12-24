@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.54pt" height="165.67pt" viewBox="0 0 308.54 165.67">
 <!-- figure g9-hcob-plan from figs/G9/g9-hcob-plan.py, function plan; fig:hcob-plan -->
-<metadata id="m3-figure">{"name": "g9-hcob-plan", "source": "figs/G9/g9-hcob-plan.py", "function": "plan", "labels": ["fig:hcob-plan"], "sha256": "30e49a0c6168f967ea91ab573d2dd818f4026b8e2916465c67452a4935ab23c5", "alt": "A table of dots with nine columns, 0 to 8, and five rows. The first row has all dots, the second lacks the two outer ones, the third lacks two on each side, the fourth has only 5 and 6, the fifth has none. Curved arrows in each row show which index goes with which."}</metadata>
+<metadata id="m3-figure">{"name": "g9-hcob-plan", "source": "figs/G9/g9-hcob-plan.py", "function": "plan", "labels": ["fig:hcob-plan"], "sha256": "3a1e4e3c473e189b6a78e8616ad94b94899ebad5bf36b4dc0d76c32240eee3a8", "alt": "A table of dots with nine columns, 0 to 8, and five rows. The first row has all dots, the second lacks the two outer ones, the third lacks two on each side, the fourth has only 5 and 6, the fifth has none. Curved arrows in the first four rows show which index goes with which."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
