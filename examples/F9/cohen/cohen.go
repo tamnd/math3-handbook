@@ -130,27 +130,30 @@ func fits(family []Set, s Set) bool {
 }
 
 // FreePairFamilies returns the number of families of n different pairs without a Δ-system of three
-// members that the search meets. A pair may use the points that occur already and the next new points,
-// so each family of n pairs on any set of points has a copy among those that the search can reach.
+// members that the search meets. The pairs (a, b) with a < b come in increasing order, first by a and
+// then by b, and a pair may use the points that occur already and the next new points. Number the points
+// of a graph by a breadth-first search, one component after the other. Then its edges come in this way.
+// So each family of n pairs, on any set of points, has a copy among those that the search can reach.
 func FreePairFamilies(n int) int {
-	var grow func(family []Set, points int) int
-	grow = func(family []Set, points int) int {
+	var grow func(family []Set, points, lastA, lastB int) int
+	grow = func(family []Set, points, lastA, lastB int) int {
 		if len(family) == n {
 			return 1
 		}
 		total := 0
-		for a := 0; a <= points; a++ {
+		for a := lastA; a <= points; a++ {
 			for b := a + 1; b <= max(points, a+1); b++ {
-				s := Of(a, b)
-				if contains(family, s) || !fits(family, s) {
+				if a == lastA && b <= lastB {
 					continue
 				}
-				total += grow(append(family, s), max(points, b+1))
+				if s := Of(a, b); fits(family, s) {
+					total += grow(append(family, s), max(points, b+1), a, b)
+				}
 			}
 		}
 		return total
 	}
-	return grow(nil, 0)
+	return grow(nil, 0, 0, 0)
 }
 
 func contains(family []Set, s Set) bool {
