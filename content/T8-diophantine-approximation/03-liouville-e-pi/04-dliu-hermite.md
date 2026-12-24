@@ -103,7 +103,7 @@ Hermite's proof has a form that comes back in Chapters 4 to 9. Each proof of tra
 The four steps for a number $N$. The bounds in steps 2 and 4 contradict each other.
 :::
 
-Here the auxiliary function is $f$ in @eq:dliu-hermite-function, and it is written down. In later chapters nobody can write it down. There the pigeonhole principle or a determinant shows that it exists, and step 3 becomes the hardest step.
+Here the auxiliary function is $f$ in @eq:dliu-hermite-function, and it is written down. In Chapters 5 to 9 nobody can write it down. There the pigeonhole principle or a determinant shows that it exists, and step 3 becomes the hardest step.
 
 ::: check chk:dliu-hermite
 1. Compute $F$ and $I(t)$ for $f(x) = x^2$.

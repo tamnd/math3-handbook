@@ -10,14 +10,14 @@ The numbers are $1 - \sqrt2\,e = -2.8442\ldots$ and $1 - 2e^2 = -13.7781\ldots$ 
 
 ## Two forms of the theorem
 
-::: theorem thm:dlwt-linear (Lindemann-Weierstrass theorem, linear form) {lean="none: Mathlib has only the analytic part, in LindemannWeierstrass.exp_polynomial_approx"}
+::: theorem thm:dlwt-linear (Lindemann-Weierstrass theorem, linear form) {lean="none: the pinned Mathlib has only LindemannWeierstrass.exp_polynomial_approx; later versions have linearIndependent_exp"}
 Let $\alpha_1, \dots, \alpha_n$ be distinct algebraic numbers, and let $\beta_1, \dots, \beta_n$ be algebraic numbers that are not all zero. Then
 $$ \beta_1e^{\alpha_1} + \dots + \beta_ne^{\alpha_n} \neq 0 . $$
 :::
 
 In other words, the numbers $e^\alpha$ with $\alpha \in \overline{\mathbb{Q}}$ are linearly independent over $\overline{\mathbb{Q}}$. The **Lindemann-Weierstrass theorem** is this statement, or the following one.
 
-::: theorem thm:dlwt-independence (Lindemann-Weierstrass theorem, independent form) {lean="none: not in Mathlib, which has the analytic part only"}
+::: theorem thm:dlwt-independence (Lindemann-Weierstrass theorem, independent form) {lean="none: not in the pinned Mathlib; later versions have algebraicIndependent_exp"}
 Let $\alpha_1, \dots, \alpha_n$ be algebraic numbers that are linearly independent over $\mathbb{Q}$. Then $e^{\alpha_1}, \dots, e^{\alpha_n}$ are algebraically independent over $\mathbb{Q}$.
 :::
 

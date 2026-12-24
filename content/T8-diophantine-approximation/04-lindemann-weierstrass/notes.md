@@ -14,7 +14,7 @@ Schanuel's conjecture became known through Lang's book [@lang1966]. The page of 
 
 Chapter 5 proves that $2^{\sqrt2}$ and $e^\pi$ are transcendental, with a new type of auxiliary function. Chapter 6 treats linear forms in logarithms and gives lower bounds in place of "not zero". T22 proves the theorem of Siegel and Shidlovskii.
 
-In Mathlib [@mathlib2026] the analytic part of the proof is in the file `NumberTheory/Transcendental/Lindemann/AnalyticalPart.lean`. The main statement there is `LindemannWeierstrass.exp_polynomial_approx`. The ring of formal sums is `AddMonoidAlgebra`.
+In Mathlib [@mathlib2026] the analytic part of the proof is in the file `NumberTheory/Transcendental/Lindemann/AnalyticalPart.lean`. The main statement there is `LindemannWeierstrass.exp_polynomial_approx`. The ring of formal sums is `AddMonoidAlgebra`. The version of December 24, 2026 also has the full theorem, as `linearIndependent_exp` and `algebraicIndependent_exp`. The version that this book uses does not have it.
 
 ## Other books
 

@@ -4,7 +4,7 @@ title: $\pi$ is transcendental
 
 For $\pi$ we do not have a sequence of powers. We have one equation, $e^{i\pi} = -1$. If $\pi$ is algebraic, then so is $i\pi$. Lindemann saw how to use this. Multiply $1 + e^{\alpha} = 0$ over all conjugates $\alpha$ of $i\pi$, and expand the product. Hermite's integral then works for the new exponents, which are algebraic numbers in place of integers.
 
-::: theorem thm:dliu-pi (Lindemann's theorem) {lean="none: not in Mathlib, which has irrational_pi"}
+::: theorem thm:dliu-pi (Lindemann's theorem) {lean="none: not in the pinned Mathlib, which has irrational_pi; later versions have Real.transcendental_pi"}
 The number $\pi$ is transcendental.
 :::
 
@@ -53,7 +53,7 @@ The new point is that no single $F(\beta_j)$ is an integer. Only the sum over al
 ::: example ex:dliu-root-ten (Is $\pi$ equal to the square root of ten?)
 The number $\sqrt{10} = 3.162\ldots$ is close to $\pi$. Let us follow the proof for the assumption $\pi = \sqrt{10}$. The conjugates of $i\sqrt{10}$ are $\pm i\sqrt{10}$, so $d = 2$. The four sums are $0$, $i\sqrt{10}$, $-i\sqrt{10}$ and $0$. Two of them are $0$, so $A = 2$ and $n = 2$, and
 $$ h(x) = g(x) = x^2 + 10, \qquad l = 1, \qquad f(x) = x^{p-1}(x^2+10)^p . $$
-The assumption would give $2 + 2\cos\sqrt{10} = 0$. For $p = 3$ the integer $-\bigl(2F(0) + F(i\sqrt{10}) + F(-i\sqrt{10})\bigr)/2!$ is $1360$. It is $1$ modulo $3$, as the congruence with $-2 \cdot 10^3$ says. For the contradiction we need $p > 10$, and then a large $p$. The true value of $2 + 2\cos\sqrt{10}$ is $0.00042\ldots$
+The assumption would give $2 + 2\cos\sqrt{10} = 0$. For $p = 3$ the integer $-\bigl(2F(0) + F(i\sqrt{10}) + F(-i\sqrt{10})\bigr)/2!$ is $1360$. It is $1$ modulo $3$, as the congruence with $-2 \cdot 10^3$ says. The proof takes $p > 10$, and then a large $p$. The true value of $2 + 2\cos\sqrt{10}$ is $0.00042\ldots$
 :::
 
 ## The circle and the square

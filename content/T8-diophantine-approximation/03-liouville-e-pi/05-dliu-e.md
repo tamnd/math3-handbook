@@ -4,7 +4,7 @@ title: $e$ is transcendental
 
 All parts are ready. The integers $Q, P_1, \dots, P_m$ of @prop:dliu-hermite-fractions approximate the powers of $e$, and we may choose the order $s$ of the zeros. The proof takes a prime $s = p$.
 
-::: theorem thm:dliu-e (Hermite's theorem) {lean="none: Mathlib has the analytic part LindemannWeierstrass.exp_polynomial_approx, but not the theorem"}
+::: theorem thm:dliu-e (Hermite's theorem) {lean="none: not in the pinned Mathlib, which has LindemannWeierstrass.exp_polynomial_approx; later versions have transcendental_e"}
 The number $e$ is transcendental.
 :::
 
@@ -42,7 +42,7 @@ $$ (2e + 2e^2)\,\frac{2^{3p-1}}{(p-1)!} = 20.21\ldots \cdot \frac{2^{3p-1}}{(p-1
 It is about $5.3$ for $p = 23$ and $0.0051$ for $p = 29$. So $p = 29$ is the least prime for which this bound works. With the true maximum of $\lvert f\rvert$ much smaller primes are enough (@exr:dliu-degree-two).
 :::
 
-The proof does more than exclude $0$. Suppose that $a_0 + a_1e + \dots + a_me^m = \eta$ for integers $a_k$ with $a_0 \neq 0$. Then $N = Q\eta + \sum a_k(P_k - Qe^k)$. If $p$ is so large that the sum is at most $\frac12$ in absolute value, then
+The proof does more than exclude $0$. Suppose that $a_0 + a_1e + \dots + a_me^m = \eta$ for integers $a_k$ with $a_0 \neq 0$. Then $N = Q\eta + \sum a_k(P_k - Qe^k)$. Take a prime $p$ with $p > m$ and $p > \lvert a_0\rvert$, so that $N \neq 0$. If $p$ is also so large that the sum is at most $\frac12$ in absolute value, then
 $$ \lvert\eta\rvert \geq \frac{1}{2\lvert Q\rvert} . $$ {#eq:dliu-eta}
 This is a lower bound for the value of a polynomial at $e$. It is explicit, because $p$ and $Q$ can be computed from $m$ and the $a_k$. @sec:dliu-classes gives such bounds a name.
 
