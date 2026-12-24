@@ -102,10 +102,17 @@ def spiral(centre, a0, a1, r0, r1, n=160):
     return np.stack([centre[0] + r * np.cos(a), centre[1] + r * np.sin(a)], axis=1)
 
 
-BIG = spiral((0, 0), 90, -235, OUT, 1.95)
-SMALL = spiral(HOLES[1], 80, 100 - 360, 0.62, R)
-LINK = smooth([BIG[-8], BIG[-1], (-1.42, 0.75), (-1.12, 0.25), SMALL[0], SMALL[8]])
-IMAGE = np.vstack([BIG[:-1], LINK[60:-60], SMALL])
+def link(p, q, s, t, n=60):
+    """The cubic curve from the end of p to the start of q with the same tangents there."""
+    a, d = p[-1], q[0]
+    b, c = a + s * (p[-1] - p[-2]) / math.dist(p[-1], p[-2]), d - t * (q[1] - q[0]) / math.dist(q[1], q[0])
+    x = np.linspace(0, 1, n)[1:-1, None]
+    return (1 - x) ** 3 * a + 3 * x * (1 - x) ** 2 * b + 3 * x * x * (1 - x) * c + x**3 * d
+
+
+BIG = spiral((0, 0), 90, -242, OUT, 1.95)
+SMALL = spiral(HOLES[1], 20, 50 - 360, 0.62, R)
+IMAGE = np.vstack([BIG, link(BIG, SMALL, 0.6, 1.1), SMALL])
 assert word(refine(IMAGE, 20001)) == word(apply("xyz", refine(ARCS[1], 400001)))
 
 ALT = ("Three pictures of a disc with three holes, 1 at the lower left, 2 at the top and 3 at the lower right. Left: three circles x, y and "
@@ -121,7 +128,7 @@ def lantern(l, m, r):
         for j, h in HOLES.items():
             c.circle(h, R, color="ink", width=0.9, fill="white")
             c.label(h, str(j), pos="center", size="footnotesize")
-    for name, color, at, pos in (("x", "series1", 165, "left"), ("y", "ink", 15, "right"), ("z", "series2", -90, "below")):
+    for name, color, at, pos in (("x", "series1", 165, "right"), ("y", "ink", 15, "left"), ("z", "series2", -90, "above")):
         c0 = CENTRES[name]
         q = 1.365
         l.circle(c0, q, color=color, width=1.2)

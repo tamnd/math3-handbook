@@ -20,8 +20,9 @@ def page(x, phi):
 
 
 def turn(x):
-    """The left twist in the band |x| <= BAND: how far phi grows."""
-    return 2 * math.pi * min(1.0, max(0.0, (x + BAND) / (2 * BAND)))
+    """The left twist in the band |x| <= BAND: how far phi grows, with no corner at the ends of the band."""
+    t = min(1.0, max(0.0, (x + BAND) / (2 * BAND)))
+    return 2 * math.pi * t * t * (3 - 2 * t)
 
 
 def draw(c, f, color, width, n=600):

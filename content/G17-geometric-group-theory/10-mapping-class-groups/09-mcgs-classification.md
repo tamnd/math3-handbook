@@ -21,7 +21,7 @@ By the theorem of Cayley and Hamilton $M^2 = tM - 1$.
 :::
 
 ::: figure fig:mcgs-classes {fig=g17-mcgs-classes width=1.0}
-The unit square and its image under three matrices. (a) $T_aT_b$ with trace $1$ and order $6$. (b) $T_a$ with trace $2$, which keeps the slope $\frac10$. (c) $T_aT_b^{-1}$ with trace $3$. It stretches one direction by $2.618$ and shrinks the direction at right angles by the same factor.
+The unit square and its image under three matrices. (a) $T_aT_b$ with trace $1$ and order $6$. (b) $T_a$ with trace $2$, which keeps the slope $\frac10$. (c) $T_aT_b^{-1}$ with trace $3$. It stretches one dashed direction by $2.618$ and shrinks the other one by the same factor.
 :::
 
 In the third case the map is $(x, y) \mapsto \pm(\lambda x, \lambda^{-1}y)$ in coordinates along the eigenvectors. On other surfaces we must allow a few exceptional points.

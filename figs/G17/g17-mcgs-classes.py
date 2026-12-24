@@ -19,7 +19,7 @@ assert abs(VALUES[1] - 2.618) < 1e-3 and abs(VECTORS[:, 0] @ VECTORS[:, 1]) < 1e
 
 NAMES = ["$T_aT_b$", "$T_a$", "$T_aT_b^{-1}$"]
 LABELS = [(("-b", "below"), ("a + b", "above")), (("a", "above"), ("a + b", "above")),
-          (("2a + b", "right"), ("a + b", "right"))]
+          (("2a + b", "left"), ("a + b", "right"))]
 
 ALT = ("Three pictures with a light grid, the unit square in grey, and its image, a shaded parallelogram with the images of a and b as arrows. "
        "Left: a goes to minus b, and b goes to a plus b. Middle: a stays, and b goes to a plus b. Right: a goes to 2a plus b, and b to a "
