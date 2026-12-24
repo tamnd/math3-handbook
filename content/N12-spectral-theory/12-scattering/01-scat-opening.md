@@ -14,5 +14,5 @@ In one dimension the free motion at the energy $k^2$ is a pair of plane waves $e
 
 ::: check chk:scat-opening
 1. Check that $\operatorname{sech}^\lambda x$ solves $-u'' - \operatorname{sech}^2 x \, u = -\lambda^2 u$ when $\lambda(\lambda + 1) = 1$.
-2. At $t = 120$ the mass right of the well is $0.736$, while @ex:scat-packet predicts $0.7376$. Why do they differ?
+2. At $t = 120$ the mass right of the well is $0.7365$, while @ex:scat-packet predicts $0.7376$. Why do they differ?
 :::
