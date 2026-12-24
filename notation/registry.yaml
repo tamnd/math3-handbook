@@ -164,6 +164,8 @@ symbols:
         meaning: 'the distance of a real number from the nearest integer, and for a matrix the operator norm'
       - scope: T8
         meaning: 'the distance from a real number x to the nearest integer, as \lVert x \rVert'
+      - scope: F9/05-forcing-theorem
+        meaning: 'the Boolean value of a sentence \varphi of the forcing language, as \lVert \varphi \rVert'
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -7607,10 +7609,16 @@ symbols:
     meaning: the world w forces the formula A in a Kripke model
     concept: kripke-model
     volume: F7
+    local:
+      - scope: F9/05-forcing-theorem
+        meaning: 'the condition p forces the sentence \varphi, which is then true in each generic extension by a filter that contains p'
   - latex: '. \nVdash .'
     meaning: the world w does not force the formula A
     concept: kripke-model
     volume: F7
+    local:
+      - scope: F9/05-forcing-theorem
+        meaning: 'the condition p does not force the sentence \varphi'
   - latex: '.^{\mathrm{N}}'
     meaning: the negative translation of a formula or of a set of formulas
     concept: negative-translation
@@ -15348,3 +15356,40 @@ symbols:
     meaning: 'the Whitehead group of a group \pi, the invertible matrices over the group ring \mathbb{Z}[\pi] up to elementary changes and the units \pm g, as \operatorname{Wh}(\pi)'
     concept: h-cobordism
     volume: G9
+  # F9 Forcing, Chapter 5
+  - latex: 'M^{\mathbb{P}}'
+    meaning: 'the class of the \mathbb{P}-names in the model M'
+    concept: forcing-name
+    volume: F9
+  - latex: '\operatorname{level}(.)'
+    meaning: 'the number of steps of the recursion for the name \tau, an ordinal, as \operatorname{level}(\tau)'
+    concept: forcing-name
+    volume: F9
+  - latex: '\tau_G'
+    meaning: 'the value of the name \tau for the filter G'
+    concept: forcing-name
+    volume: F9
+  - latex: 'M[G]'
+    meaning: 'the generic extension of the model M by the generic filter G, the set of the values of the names in M'
+    concept: generic-extension
+    volume: F9
+  - latex: '\check{x}'
+    meaning: 'the canonical name of the set x of the ground model'
+    concept: check-name
+    volume: F9
+  - latex: '\dot{G}'
+    meaning: 'the name of the generic filter'
+    concept: forcing-name
+    volume: F9
+  - latex: '\operatorname{up}(., .)'
+    meaning: 'the name of the pair of two values, as \operatorname{up}(\sigma, \tau)'
+    concept: forcing-name
+    volume: F9
+  - latex: '\operatorname{op}(., .)'
+    meaning: 'the name of the ordered pair of two values, as \operatorname{op}(\sigma, \tau)'
+    concept: forcing-name
+    volume: F9
+  - latex: '. \Vdash^* .'
+    meaning: 'the forcing relation defined in M by recursion, with names and conditions only'
+    concept: forcing-relation
+    volume: F9
