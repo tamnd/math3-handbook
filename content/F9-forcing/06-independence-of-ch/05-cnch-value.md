@@ -50,7 +50,7 @@ Suppose that ZF is consistent.
 By @thm:gchl-consistency, ZFC with GCH is consistent. We use the form of @thm:fnam-consistency for the base theory ZFC with GCH, as in the text after its proof. So let $M$ be a countable transitive model of a finite list of axioms of ZFC with GCH that is long enough. Let $\kappa$ be $\omega_n^M$ or $\omega_{\omega + 1}^M$. It is regular in $M$, since it is a successor cardinal of $M$, so $\operatorname{cf} \kappa > \omega$. For $n = 1$ this is the case $\kappa = \omega_1^M$. So $\kappa^{\aleph_0} = \kappa$ in $M$, and $2^{\aleph_0} = \kappa$ in $M[G]$. The place of $\kappa$ in the list of the cardinals is the same in $M[G]$, by @thm:cnch-ccc-cardinals.
 :::
 
-## The one value that never occurs
+## A value that never occurs
 
 Look at @fig:cnch-values. Between $\aleph_n$ and $\aleph_{\omega + 1}$ there is $\aleph_\omega$, and it is not in the list. No forcing can give it: ZFC proves $2^{\aleph_0} \ne \aleph_\omega$ (@cor:cof-continuum-not-aleph-omega). The reason was König's theorem: the cofinality of $2^{\aleph_0}$ is uncountable (@cor:cof-cof-power), and $\aleph_\omega$ is the supremum of the countable set of the $\aleph_n$.
 
