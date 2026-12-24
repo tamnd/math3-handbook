@@ -3271,6 +3271,8 @@ symbols:
         meaning: the regular tree in which each vertex has the valence k, as T_k
       - scope: N16/12-amenable-groups
         meaning: 'the map of the group element g in an action, as T_g'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the order N^2/2^J of the zeros after J steps of the extrapolation, as T_J'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3722,6 +3724,8 @@ symbols:
         meaning: 'the matrix coefficient g to <v, gw> of a representation, as varphi_{v,w}'
       - scope: N16/12-amenable-groups
         meaning: 'the sum modulo 2 of the bits x_u with u in S, as \varphi_S'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the derivative of the auxiliary function of order m on the diagonal, with the powers of the logarithms divided out, as \varphi_m'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5616,6 +5620,9 @@ symbols:
         meaning: 'the set of the sets with hereditary cardinality less than \kappa, as H(\kappa)'
       - scope: D7/07-sunflowers
         meaning: 'the entropy of a random variable with finitely many values, to the base 2, as H(X); H(X \mid Y) is the conditional entropy'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the absolute Weil height e^{h(\alpha)} of an algebraic number \alpha, as H(\alpha), and in one exercise the largest absolute value of a coefficient of a polynomial P, as H(P)'
+        concept: absolute-weil-height
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -9656,6 +9663,8 @@ symbols:
         meaning: 'the sum of f over the first N points of the orbit of a point, as S_N f'
       - scope: G9/07-handle-decompositions
         meaning: 'the attaching sphere S_\beta of the handle \beta'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the range N^{1 + J/(8n)} of the points after J steps of the extrapolation, as S_J'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -12309,6 +12318,8 @@ symbols:
         meaning: 'a countable group that acts on a probability space'
       - scope: N12/12-scattering
         meaning: the width of a resonance, minus twice the imaginary part of the pole in the energy
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the number \alpha_1^{b_1} \cdots \alpha_n^{b_n} - 1 for algebraic numbers \alpha_i and integers b_i'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus

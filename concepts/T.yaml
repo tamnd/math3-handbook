@@ -3736,3 +3736,68 @@
     vi: định lý sáu hàm mũ
   home: T8/05-gelfond-schneider/08-dgsc-six
   prerequisites: [gelfond-schneider-theorem, transcendental-number]
+# T8 Diophantine Approximation, Chapter 6
+- id: linear-form-in-logarithms
+  term:
+    en: linear form in logarithms
+    vi: dạng tuyến tính của các lôgarit
+  forms:
+    en: [linear forms in logarithms]
+  home: T8/06-linear-forms-in-logarithms/01-dbak-opening
+  prerequisites: [algebraic-number, logarithm, linear-independence]
+- id: baker-theorem-logarithms
+  term:
+    en: Baker's theorem
+    vi: định lý Baker
+  home: T8/06-linear-forms-in-logarithms/01-dbak-opening
+  prerequisites: [linear-form-in-logarithms, transcendental-number, linear-independence]
+- id: absolute-weil-height
+  term:
+    en: absolute Weil height
+    vi: độ cao Weil tuyệt đối
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [logarithmic-weil-height]
+- id: logarithmic-weil-height
+  term:
+    en: logarithmic Weil height
+    vi: độ cao Weil lôgarit
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [algebraic-number, place-of-number-field, product-formula]
+- id: mahler-measure
+  term:
+    en: Mahler measure
+    vi: độ đo Mahler
+  forms:
+    en: [Mahler measures]
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [polynomial, jensen-formula]
+- id: northcott-theorem
+  term:
+    en: Northcott's theorem
+    vi: định lý Northcott
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [logarithmic-weil-height, mahler-measure]
+- id: lehmer-problem
+  term:
+    en: Lehmer's problem
+    vi: bài toán Lehmer
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [mahler-measure, root-of-unity]
+- id: baker-wustholz-theorem
+  term:
+    en: Baker-Wüstholz theorem
+    vi: định lý Baker-Wüstholz
+  home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
+  prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
+- id: matveev-theorem
+  term:
+    en: Matveev's theorem
+    vi: định lý Matveev
+  home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
+  prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
+- id: baker-davenport-reduction
+  term:
+    en: Baker-Davenport reduction
+    vi: phép rút gọn Baker-Davenport
+  home: T8/06-linear-forms-in-logarithms/07-dbak-reduction
+  prerequisites: [linear-form-in-logarithms, continued-fraction]
