@@ -33,7 +33,7 @@ Let $\mathbb{P} \in M$ be $\sigma$-closed in $M$, let $T \in M$ be a tree of hei
 :::
 
 ::: exercise exr:pcar-sigma-stationary {level=2}
-Let $\mathbb{P}$ be $\sigma$-closed in $M$, and let $S \in M$ be a stationary subset of $\omega_1$ in $M$. Show without elementary submodels that $S$ is stationary in $M[G]$. For this let $p$ force that $\dot{C}$ is a club in $\check{\omega}_1$. Build a decreasing sequence $(p_\alpha)_{\alpha < \omega_1}$ below $p$ and an increasing continuous sequence $(\gamma_\alpha)_{\alpha < \omega_1}$ of ordinals. They have $p_\alpha \Vdash \check{\gamma}_\alpha \in \dot{C}$ for each limit $\alpha > 0$.
+Let $\mathbb{P}$ be $\sigma$-closed in $M$, and let $S \in M$ be a stationary subset of $\omega_1$ in $M$. Show without elementary submodels that $S$ is stationary in $M[G]$. For this let $p$ force that $\dot{C}$ is a club in $\check{\omega}_1$. Build a decreasing sequence $(p_\alpha)_{\alpha < \omega_1}$ below $p$ and an increasing continuous sequence $(\gamma_\alpha)_{\alpha < \omega_1}$ of ordinals, such that $p_\alpha \Vdash \check{\gamma}_\alpha \in \dot{C}$ for each limit $\alpha > 0$.
 :::
 
 ::: exercise exr:pcar-chain-union {level=2}
