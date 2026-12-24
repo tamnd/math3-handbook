@@ -2,7 +2,7 @@
 title: "Hilbert spaces and orthogonal projection"
 ---
 
-Which polynomial of degree at most $2$ is closest to $f(x) = |x|$ on $[-1, 1]$? The answer depends on the way we measure the gap. If the gap is the largest value of $|f - p|$, the best quadratic is $x^2 + \frac18$, with the gap $\frac18$. If the gap is the root mean square $\big( \int_{-1}^{1} |f - p|^2 \, dx \big)^{1/2}$, the best quadratic is $\frac{3}{16} + \frac{15}{16} x^2$, with the gap $1/\sqrt{96} \approx 0.102$. The second answer comes from a linear system, because the second gap comes from an inner product. @fig:hilb-opening shows both answers.
+Which polynomial of degree at most $2$ is closest to $f(x) = |x|$ on $[-1, 1]$? The answer depends on the way we measure the gap. If the gap is the largest value of $|f - p|$, the best quadratic is $x^2 + \frac18$, with the gap $\frac18$. If the gap is the square root of the integral of the square, $\big( \int_{-1}^{1} |f - p|^2 \, dx \big)^{1/2}$, the best quadratic is $\frac{3}{16} + \frac{15}{16} x^2$, with the gap $1/\sqrt{96} \approx 0.102$. The second answer comes from a linear system, because the second gap comes from an inner product. @fig:hilb-opening shows both answers.
 
 ::: figure fig:hilb-opening {fig=n7-hilb-opening width=0.95}
 Left: the function $f(x) = |x|$ on $[-1, 1]$ (black) with its best quadratic $q(x) = x^2 + \frac18$ in the sup norm and its best quadratic $p(x) = \frac{3}{16} + \frac{15}{16} x^2$ in the norm of $L^2$. Right: the errors $f - q$ and $f - p$. The error $f - q$ takes the values $\pm \frac18$ by turns at five points.

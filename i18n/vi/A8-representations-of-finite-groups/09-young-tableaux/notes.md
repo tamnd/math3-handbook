@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/notes.md
-source_hash: "3f3c41eb"
+source_hash: "9d333b66"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Young đặt các số $1, \dots, n$ vào các biểu đồ trong loạt bài b�
 
 ## Đi tiếp từ đây
 
-Chương 10 dùng các ma trận hữu tỉ của @cor:ytab-rational để chứng tỏ rằng mỗi $\chi^\lambda$ có chỉ số Frobenius-Schur bằng $1$, và từ đó đếm được các hoán vị có bình phương bằng $1$ là $\sum_\lambda f^\lambda$. Chương 11 nghiên cứu các biểu diễn trên một trường có đặc số $p$ chia hết $|G|$, trong đó có các biểu diễn của $S_3$ và $S_4$, nơi các chứng minh của @sec:ytab-submodule không còn đúng như trong @exr:ytab-submodule-field. Các số Kostka và các đặc trưng $\chi^\lambda$ trở lại trong D6 như các hệ số của hàm Schur, và các biểu diễn của $\mathrm{GL}_n$ trong A15 được đánh chỉ số bởi cùng các biểu đồ đó.
+Chương 10 dùng các ma trận hữu tỉ của @cor:ytab-rational để chứng tỏ rằng mỗi $\chi^\lambda$ có chỉ số Frobenius-Schur bằng $1$, và từ đó đếm được các hoán vị có bình phương bằng $1$ là $\sum_\lambda f^\lambda$. Chương 11 nghiên cứu các biểu diễn trên một trường có đặc số $p$ chia hết $|G|$, trong đó có các biểu diễn của $S_3$ và $S_4$, nơi các chứng minh của @sec:ytab-submodule không còn đúng như trong @exr:ytab-submodule-field. Các số Kostka và các đặc trưng $\chi^\lambda$ trở lại trong D6 như các hệ số của hàm Schur, và các biểu diễn của $\mathrm{GL}_n$ trong A11 được đánh chỉ số bởi cùng các biểu đồ đó.
 
 Trong Mathlib [@mathlib2026], các biểu đồ là `YoungDiagram`, với biểu đồ liên hợp `YoungDiagram.transpose` và bổ đề `YoungDiagram.transpose_transpose` của @exr:ytab-lean-transpose. Các cách điền của @def:ytab-kostka là `SemistandardYoungTableau`. Các bảng chuẩn, các môđun Specht, công thức độ dài móc và quy tắc Murnaghan-Nakayama chưa có trong Mathlib.
 

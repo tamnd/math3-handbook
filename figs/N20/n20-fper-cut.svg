@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.21pt" height="169.33pt" viewBox="0 0 358.21 169.33">
 <!-- figure n20-fper-cut from figs/N20/n20-fper-cut.py, function draw; fig:fper-cut -->
-<metadata id="m3-figure">{"name": "n20-fper-cut", "source": "figs/N20/n20-fper-cut.py", "function": "draw", "labels": ["fig:fper-cut"], "sha256": "adf887613a60779d0ef48fce5aa4e2e5a3d56dd8aeb4d7606dcff10f951acbea", "alt": "In (a) a disc A with a double cone as data. Outside A the set is the double cone, and inside A it consists of the two caps to the left and right of two vertical chords. In (b) the same with square pixels: the black pixels outside the disc are the data, and the pixels inside are chosen by the minimum cut. The boundary has steps near the two chords."}</metadata>
+<metadata id="m3-figure">{"name": "n20-fper-cut", "source": "figs/N20/n20-fper-cut.py", "function": "draw", "labels": ["fig:fper-cut"], "sha256": "aa5862ea64060f30595da81166524534fc3960979013fff602e1c11b5b328f27", "alt": "In (a) a disc A with a double cone as data. Outside A the set is the double cone, and inside A it consists of the two caps to the left and right of two vertical chords. In (b) the same with square pixels: the light pixels are the data, and the darker pixels inside the disc are chosen by the minimum cut. The boundary is two straight vertical segments near the two chords."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

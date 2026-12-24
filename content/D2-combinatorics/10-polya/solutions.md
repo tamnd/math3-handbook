@@ -124,5 +124,5 @@ A plane tree with $n$ vertices forgets its order and gives a rooted tree, and ea
 :::
 
 ::: hint exr:pol-cayley-isomers
-Removing all the leaves of a tree with at least 3 vertices lowers each largest distance by 1 and keeps the centre. A tree with a central vertex is a multiset of radicals of the same largest height, at least two of them; a tree with a central edge is a pair of radicals of equal height. There are 18 isomers of $\mathrm{C}_8 \mathrm{H}_{18}$, and 11 trees with 8 vertices of degree at most 3, so 7 have a carbon atom with 4 carbon neighbours.
+Removing all the leaves of a tree with at least 3 vertices lowers each largest distance by 1 and keeps the centre. A tree with a central vertex is a multiset of radicals in which at least two reach the largest height; a tree with a central edge is a pair of radicals of equal height. There are 18 isomers of $\mathrm{C}_8 \mathrm{H}_{18}$, and 11 trees with 8 vertices of degree at most 3, so 7 have a carbon atom with 4 carbon neighbours.
 :::

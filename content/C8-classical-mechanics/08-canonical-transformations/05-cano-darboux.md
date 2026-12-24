@@ -34,7 +34,7 @@ On the unit sphere use the longitude $\varphi$ and the latitude $\beta$, with $\
 
 ## The general theorem
 
-::: theorem thm:cano-darboux (Darboux's theorem)
+::: theorem thm:cano-darboux (Darboux's theorem) {lean="none: Mathlib does not have the theorem of Darboux, and the book gives only the idea of the proof here"}
 Let $\omega$ be a closed nondegenerate $2$-form on a manifold $N$ of dimension $2n$. Then each point of $N$ has a neighborhood with canonical coordinates, that is, a chart with $\omega = \sum_i dq^i \wedge dp_i$.
 :::
 

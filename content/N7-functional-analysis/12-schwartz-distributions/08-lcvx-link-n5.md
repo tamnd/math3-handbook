@@ -2,7 +2,7 @@
 title: "Link: holomorphic functions as a Fréchet space"
 ---
 
-This section uses N5. N5 Chapter 10 gave the holomorphic functions on an open set a metric and proved Montel's theorem. Here that space becomes a Fréchet space with no norm. The later chapters do not depend on this section.
+This section uses N5. N5 Chapter 10 gave the holomorphic functions on an open set a metric and proved Montel's theorem. Here that space becomes a Fréchet space with no norm. Nothing else in this book depends on this section.
 
 ## The seminorms of compact convergence {#sec:lcvx-holomorphic link=N5}
 

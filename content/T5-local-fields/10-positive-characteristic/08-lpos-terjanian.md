@@ -78,6 +78,6 @@ The theorem is from 1979 [@fontainewintenberger1979]. $E_\infty$ is a purely ins
 
 ::: check chk:lpos-terjanian
 1. Compute $h(1, 0, 0)$, $h(1, 1, 0)$, $h(1, 1, 1)$ and $h(1, 1, -1)$.
-2. Has the form $f$ in nine variables a nontrivial zero in $\mathbb{Q}_2$? Has it one in $\mathbb{R}$?
+2. Does the form $f$ in nine variables have a nontrivial zero in $\mathbb{Q}_2$? Does it have one in $\mathbb{R}$?
 3. Is $\mathbb{R}$ a $C_r$ field for some $r$?
 :::

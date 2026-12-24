@@ -94,7 +94,7 @@ Suppose not, and let $r$ be the least index with $w(g_r) < w(b_r)$. Apply the ex
 Now let the independence system fail the exchange axiom. There are independent sets $I$ and $J$ with $|I| < |J|$ such that $I \cup \{e\}$ is dependent for each $e \in J \setminus I$. Let $k = |I|$, so that $k \ge 1$, since a set $\{e\} \subseteq J$ is independent by property 2. Set $w(e) = k + 2$ on $I$, $w(e) = k + 1$ on $J \setminus I$, and $w(e) = 0$ elsewhere. The algorithm first tries the elements of $I$ and adds them all. Then it tries the elements of $J \setminus I$ and rejects them all. Its output weighs $k(k + 2) = k^2 + 2k$. But $J$ weighs at least $(k + 1)^2 = k^2 + 2k + 1$. So greedy is not optimal for these weights.
 :::
 
-For the matchings of the path $a, b, c, d$, the proof with $I = \{bc\}$, $J = \{ab, cd\}$ and $k = 1$ gives the weights $w(bc) = 3$ and $w(ab) = w(cd) = 2$. Greedy keeps only $bc$, with the weight 3, while $\{ab, cd\}$ weighs 4. Matchings of largest weight need other methods, which C9 and D13 touch.
+For the matchings of the path $a, b, c, d$, the proof with $I = \{bc\}$, $J = \{ab, cd\}$ and $k = 1$ gives the weights $w(bc) = 3$ and $w(ab) = w(cd) = 2$. Greedy keeps only $bc$, with the weight 3, while $\{ab, cd\}$ weighs 4. Matchings of largest weight need other methods, which Chapter 9 and D13 touch.
 
 ::: check chk:grd-matroids
 1. Is the family of all subsets of $E$ a matroid? What are its bases?

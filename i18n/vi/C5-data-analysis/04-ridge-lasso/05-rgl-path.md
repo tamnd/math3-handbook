@@ -1,7 +1,7 @@
 ---
 title: "Đường đi lasso"
 source: content/C5-data-analysis/04-ridge-lasso/05-rgl-path.md
-source_hash: "a6f5d6dc"
+source_hash: "5f0c5928"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Trên một đoạn với tập hoạt động $A$ và các dấu $s$, @eq:rgl-p
 
 ## Hồi quy góc nhỏ nhất
 
-Chứng minh cho biết cách đi theo đường đi. Bắt đầu tại $\lambda_{\max}$ với $b = 0$ và tập hoạt động gồm cột có hiệp phương sai lớn nhất. Đi dọc theo đoạn hiện tại cho tới sự kiện kế tiếp, cập nhật $A$ và $s$, rồi lặp lại. Đây là **hồi quy góc nhỏ nhất** (LARS) với phần sửa đổi cho lasso của B. Efron, T. Hastie, I. Johnstone và R. Tibshirani [@efron2004]. Dọc theo mỗi đoạn, mọi hiệp phương sai hoạt động đều giữ nguyên giá trị $\pm\lambda$, nên mô hình khớp di chuyển theo các góc bằng nhau với các cột hoạt động.
+Chứng minh cho biết cách đi theo đường đi. Bắt đầu tại $\lambda_{\max}$ với $b = 0$ và tập hoạt động gồm cột có hiệp phương sai lớn nhất theo giá trị tuyệt đối. Đi dọc theo đoạn hiện tại cho tới sự kiện kế tiếp, cập nhật $A$ và $s$, rồi lặp lại. Đây là **hồi quy góc nhỏ nhất** (LARS) với phần sửa đổi cho lasso của B. Efron, T. Hastie, I. Johnstone và R. Tibshirani [@efron2004]. Dọc theo mỗi đoạn, mọi hiệp phương sai hoạt động đều giữ nguyên giá trị $\pm\lambda$, nên mô hình khớp di chuyển theo các góc bằng nhau với các cột hoạt động.
 
 ::: algorithm alg:rgl-lars (Hồi quy góc nhỏ nhất cho lasso)
 Đầu vào: $X$ với $n \ge p$ và hạng $p$, biến đáp ứng $y$.

@@ -82,7 +82,7 @@ It is $x^2 + 3y^2 + 3z^2$. Its discriminant is $9$, and its invariants are $(3, 
 :::
 
 ::: check chk:lhmk-consequences
-1. For which whole numbers $c \geq 1$ has $x^2 + y^2 + z^2 + w^2 - cu^2$ a zero over $\mathbb{Q}$?
+1. For which whole numbers $c \geq 1$ does $x^2 + y^2 + z^2 + w^2 - cu^2$ have a zero over $\mathbb{Q}$?
 2. Are $x^2 + 6y^2$ and $2x^2 + 3y^2$ equivalent over $\mathbb{Q}$?
 3. Is there a positive definite form of rank $4$ over $\mathbb{Q}$ with $d = 1$ that has a zero in $\mathbb{Q}_p$ for all primes $p$?
 :::

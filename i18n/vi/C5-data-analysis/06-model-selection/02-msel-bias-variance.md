@@ -1,7 +1,7 @@
 ---
 title: "Độ chệch và phương sai"
 source: content/C5-data-analysis/06-model-selection/02-msel-bias-variance.md
-source_hash: "bfbe4f1b"
+source_hash: "8a57257a"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ E\big(Y^0 - \hat f(x_0)\big)^2 = \sigma^2 + \big(f(x_0) - E \hat f(x_0)\big)^
 ::: proof
 Đặt $c = \hat f(x_0)$ và $m = f(x_0)$. Với mọi số thực,
 $$ (y - c)^2 = (y - m)^2 + 2(y - m)(m - c) + (m - c)^2 . $$
-Với $y = Y^0$ ta có $y - m = \varepsilon^0$. Trung bình của $(y - m)^2$ là $\sigma^2$. Thừa số $m - c$ chỉ phụ thuộc vào dữ liệu huấn luyện, nên nó độc lập với $\varepsilon^0$, và trung bình của số hạng giữa là $2\,E\varepsilon^0\,E(m - c) = 0$. Số hạng cuối là sai số bình phương trung bình của $c$ như một bộ ước lượng của $m$. Theo @thm:pest-bias-variance nó bằng $\operatorname{Var} c + (m - E c)^2$.
+Với $y = Y^0$ ta có $y - m = \varepsilon^0$. Trung bình của $(y - m)^2$ là $\sigma^2$. Thừa số $m - c$ chỉ phụ thuộc vào dữ liệu huấn luyện, nên nó độc lập với $\varepsilon^0$, và trung bình của số hạng giữa là $2\,E\varepsilon^0\,E(m - c) = 0$. Trung bình của số hạng cuối là sai số bình phương trung bình của $c$ như một bộ ước lượng của $m$. Theo @thm:pest-bias-variance nó bằng $\operatorname{Var} c + (m - E c)^2$.
 :::
 
 ::: lean thm:msel-bias-variance

@@ -1,0 +1,5 @@
+title: "Gödel: AC and GCH hold in L"
+budget: 38
+concepts: [canonical-well-order-of-l, condensation-lemma, diamond-principle, suslin-line, suslin-hypothesis, set-theoretic-tree, aronszajn-tree, suslin-tree]
+figures: [f9-gchl-opening, f9-gchl-order, f9-gchl-condensation, f9-gchl-real, f9-gchl-diamond, f9-gchl-implications, f9-gchl-tree, f9-gchl-line-tree, f9-gchl-seal]
+sources: [kunen2011, jech2003, devlin1984, godel1938, godel1940, jensen1972, suslin1920, kurepa1935, tennenbaum1968, jech1967, solovaytennenbaum1971, devlinjohnsbraten1974, mathlib2026]

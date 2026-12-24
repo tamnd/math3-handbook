@@ -1,7 +1,7 @@
 ---
 title: Định lý phạm trù Baire và các hàm không đâu khả vi
 source: content/N3-real-analysis/09-baire/index.md
-source_hash: "5a48f9a5"
+source_hash: "2e8750d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Năm 1872, Weierstrass trình bày trước Viện Hàn lâm Berlin một hàm l
 Hàm Weierstrass $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ gần giá trị lớn nhất $W(0) = 2$. (a) Khung $|x| \le \tfrac13$. (b) Hộp nét đứt của (a), rộng bằng một phần ba và cao bằng một nửa. (c) Hộp nét đứt của (b). Vì $W(x) = \cos \pi x + \tfrac12 W(3x)$, mỗi khung chứa một bản sao nhỏ hơn của khung trước, và đồ thị có góc ở mọi tỉ lệ.
 :::
 
-Chữ “nhỏ” cần có một nghĩa. Một tập là không đâu trù mật khi mỗi hình cầu chứa một hình cầu nhỏ hơn không giao với nó, và là tập gầy khi nó là hợp đếm được của các tập không đâu trù mật. Định lý Baire nói rằng một không gian mêtric đầy đủ không phải là tập gầy: giao đếm được của các tập mở trù mật là trù mật. Chứng minh dùng các hình cầu đóng lồng nhau của Chương 3.
+Chữ “nhỏ” cần có một nghĩa. Một tập là không đâu trù mật khi mỗi hình cầu chứa một hình cầu nhỏ hơn không giao với nó, và là tập gầy khi nó là hợp đếm được của các tập không đâu trù mật. Định lý Baire nói rằng một không gian mêtric đầy đủ khác rỗng không phải là tập gầy: giao đếm được của các tập mở trù mật là trù mật. Chứng minh dùng các hình cầu đóng lồng nhau của Chương 3.
 
-Định lý có nhiều ứng dụng, và chương này đưa ra những ứng dụng đầu tiên. Một không gian đầy đủ không có điểm cô lập thì không đếm được. Tập các số hữu tỉ không phải là giao đếm được của các tập mở, nên không có hàm nào liên tục đúng tại các số hữu tỉ. Chứng minh của Weierstrass cho hàm của ông, và một lập luận răng cưa của Banach cho hàm điển hình, cho thấy các hàm không đâu khả vi tồn tại và trù mật. Một giới hạn từng điểm của các hàm liên tục, chẳng hạn một đạo hàm, thì liên tục tại hầu hết các điểm. Mục cuối chứng minh nguyên lý bị chặn đều của Banach và Steinhaus, và dùng nó để tìm một hàm liên tục có chuỗi Fourier phân kỳ tại một điểm.
+Định lý có nhiều ứng dụng, và chương này đưa ra những ứng dụng đầu tiên. Một không gian đầy đủ khác rỗng không có điểm cô lập thì không đếm được. Tập các số hữu tỉ không phải là giao đếm được của các tập mở, nên không có hàm nào liên tục đúng tại các số hữu tỉ. Chứng minh của Weierstrass cho hàm của ông, và một lập luận răng cưa của Banach cho hàm điển hình, cho thấy các hàm không đâu khả vi tồn tại và trù mật. Một giới hạn từng điểm của các hàm liên tục, chẳng hạn một đạo hàm, thì liên tục tại hầu hết các điểm. Mục cuối chứng minh nguyên lý bị chặn đều của Banach và Steinhaus, và dùng nó để tìm một hàm liên tục có chuỗi Fourier phân kỳ tại một điểm.
 
 ## Mục tiêu
 
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 
 - xác định một tập có là không đâu trù mật, gầy hay phần dư hay không, và viết các tập dưới dạng tập $G_\delta$ hoặc $F_\sigma$;
 - chứng minh định lý phạm trù Baire bằng các hình cầu lồng nhau, và dùng các dạng của nó với các tập mở trù mật và với các phủ đóng;
-- chỉ ra rằng một không gian đầy đủ không có điểm cô lập thì không đếm được, và rằng tập các số hữu tỉ không phải là một tập $G_\delta$;
+- chỉ ra rằng một không gian đầy đủ khác rỗng không có điểm cô lập thì không đếm được, và rằng tập các số hữu tỉ không phải là một tập $G_\delta$;
 - chứng minh rằng các điểm liên tục của một hàm tạo thành một tập $G_\delta$, và rằng một giới hạn từng điểm của các hàm liên tục thì liên tục trên một tập phần dư;
 - chứng minh rằng hàm Weierstrass không có đạo hàm, và rằng các hàm không đâu khả vi tạo thành một tập phần dư của $C[0, 1]$;
 - tính các tỉ sai phân của hàm Weierstrass và hàm Takagi ở nhiều tỉ lệ bằng một chương trình;

@@ -1,0 +1,5 @@
+title: Continued fractions revisited
+budget: 28
+concepts: [lagrange-spectrum, markov-spectrum, markov-number, markov-theorem, euler-continued-fraction-e, pade-approximant, irrationality-exponent, three-distance-theorem, zaremba-conjecture]
+figures: [t8-dcfr-tails, t8-dcfr-geodesic, t8-dcfr-constant, t8-dcfr-spectrum, t8-dcfr-markov-tree, t8-dcfr-e-integrals, t8-dcfr-exponents, t8-dcfr-three-distances, t8-dcfr-zaremba]
+sources: [euler1744, markov1879, markov1880, hurwitz1891, pade1892, hall1947, cassels1957, sos1958, suranyi1958, swierczkowski1958, zaremba1972, cusickflahive1989, bugeaud2004, cohn2006, langtan2007, zhang2007, aigner2013, bourgainkontorovich2014, huang2015, panti2018, shkredov2026, mathlib2026]

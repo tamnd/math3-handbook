@@ -63,7 +63,7 @@ Input: the Gram matrix $K$, the responses $y$, the penalty $\lambda > 0$.
 
 The function `Ridge` of the package `kernel` follows the algorithm. The factor costs about $n^3 / 3$ operations and the matrix $n^2$ numbers. This is the main cost of exact kernel methods, and @sec:krn-random-features reduces it.
 
-## Fuel use against horsepower
+## Fuel economy against horsepower
 
 Chapter 2 fitted the miles per gallon of the 392 cars of Auto MPG that have a horsepower [@quinlan1993]. A line left the residual sum of squares 9385.9, and a cubic regression spline with knots at 75, 93 and 125 horsepower left 7096.9 (@fig:linm-spline-fit). @fig:krn-ridge fits the same data by @alg:krn-ridge with the Gaussian kernel, the penalty $\lambda = 1$ and three widths, in units of horsepower. The mean is $\bar y = 23.446$.
 

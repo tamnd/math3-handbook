@@ -1,7 +1,7 @@
 ---
 title: Độ dẫn và bất đẳng thức Cheeger
 source: content/P4-stochastic-processes/04-mixing-first-look/07-mixt-conductance.md
-source_hash: "1e5b0879"
+source_hash: "0a6ca78a"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ $$ t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil \frac{2}{\Phi_*^2} \log \frac{1}
 Mỗi vế của bất đẳng thức có bậc đúng đối với một số xích.
 
 - Bước đi lười trên $\{0, 1\}^n$ có $\gamma = \frac1n$. Một nửa hình lập phương, tập $x_1 = 0$, có $\Phi(A) = \frac{1}{2n}$, và định lý nói rằng $\Phi_* \ge \frac \gamma2 = \frac{1}{2n}$. Vậy $\gamma = 2 \Phi_*$.
-- Bước đi lười trên chu trình có số trạng thái $n$ chẵn có $\Phi_* = \frac1n$. Có ít nhất hai cạnh rời khỏi mỗi tập con thực sự, mỗi cạnh với luồng $\frac{1}{4n}$, và một nửa chu trình có đúng hai cạnh như vậy. Khe không vượt quá $\frac{\pi^2}{n^2}$, có bậc của $\Phi_*^2$ chứ không phải của $\Phi_*$.
+- Bước đi lười trên chu trình có số trạng thái $n$ chẵn có $\Phi_* = \frac1n$. Có ít nhất hai cạnh rời khỏi mỗi tập con thực sự khác rỗng, mỗi cạnh với luồng $\frac{1}{4n}$, và một nửa chu trình có đúng hai cạnh như vậy. Khe không vượt quá $\frac{\pi^2}{n^2}$, có bậc của $\Phi_*^2$ chứ không phải của $\Phi_*$.
 - Hai clique của @ex:mixt-dumbbell có $\gamma \approx 0.0144$, nằm giữa $\frac12 \Phi_*^2 \approx 3.85 \cdot 10^{-5}$ và $2 \Phi_* \approx 0.0175$.
 
 ## Một bộ lấy mẫu bị mắc kẹt

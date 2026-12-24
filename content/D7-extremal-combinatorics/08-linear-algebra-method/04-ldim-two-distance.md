@@ -66,7 +66,7 @@ For $n = 1$ the bound is 3. The points $0, 1, 2$ on a line have the distances 1 
 Independence of the $f_x$ is the easy half. The bound is the dimension of a space that contains them. All polynomials of degree at most 4 in $n$ variables form a space of dimension $\binom{n+4}{4}$, and this gives only a bound of the order $n^4$. The gain comes from @eq:ldim-expand: the terms of degree 4 and 3 are always $q^2$ and $q y_i$.
 :::
 
-If all points of the set lie on a sphere with center 0, then $q$ is a constant on the set. The polynomials get simpler, and the bound becomes $\frac12 n(n+3)$, see @exr:ldim-sphere. The set of @ex:ldim-pairs lies on a sphere, so for a sphere the bound is at most $n$ larger than the example.
+If all points of the set lie on a sphere with center 0, then $q$ is a constant on the set. The polynomials get simpler, and the bound becomes $\frac12 n(n+3)$, see @exr:ldim-sphere. The set of @ex:ldim-pairs lies on a sphere, so for a sphere the bound is exactly $n$ larger than the example.
 
 ::: check chk:ldim-two-distance
 1. What is the bound of @thm:ldim-two-distance for $n = 3$, and how many points has the example?

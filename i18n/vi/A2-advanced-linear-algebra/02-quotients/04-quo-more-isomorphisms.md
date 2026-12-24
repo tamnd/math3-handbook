@@ -1,7 +1,7 @@
 ---
 title: Thêm các định lý đẳng cấu
 source: content/A2-advanced-linear-algebra/02-quotients/04-quo-more-isomorphisms.md
-source_hash: "af3956dc"
+source_hash: "3ad30608"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $T \colon U \to (U + W)/W$ biến $u$ thành $u + W$. Nó là tuyến tính,
 ::: lean thm:quo-second-isomorphism
 :::
 
-Định lý nói rằng thêm $W$ vào $U$ thì thêm được đúng bằng phần mà $U$ có bên ngoài $W$. Trong trường hợp hữu hạn chiều, @thm:quo-dimension biến @eq:quo-second-iso thành
+Định lý nói rằng thêm $U$ vào $W$ thì thêm được đúng bằng phần mà $U$ có bên ngoài $W$. Trong trường hợp hữu hạn chiều, @thm:quo-dimension biến @eq:quo-second-iso thành
 $$ \dim U - \dim (U \cap W) = \dim (U + W) - \dim W , $$
 đó là công thức số chiều cho tổng của A1 (@thm:dimension-of-sum). @fig:quo-diamond vẽ bốn không gian cùng hai không gian thương mà định lý cho tương ứng với nhau.
 

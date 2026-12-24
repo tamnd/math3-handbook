@@ -40,7 +40,7 @@ So the group has $1 + 3 + 3 + 3 = 10$ parameters, and @exr:nwtn-galilean-dimensi
 
 A frame is a choice of the coordinates $(t, \mathbf{x})$. Galileo described the cabin of a ship in calm water: inside it, no experiment shows whether the ship moves.
 
-::: definition def:nwtn-inertial-frame (Inertial frame)
+::: definition def:nwtn-inertial-frame (Inertial frame) {lean="none: it is a principle about nature and not a definition inside mathematics"}
 Galileo's principle of relativity says that there are frames, the **inertial frames**, such that every Galilean transformation of an inertial frame is inertial. The laws of motion of a closed system have the same form in every inertial frame. A closed system is a system of points that nothing outside it acts on.
 :::
 

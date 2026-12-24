@@ -28,7 +28,7 @@ A metric space is **separable** when it has a countable dense subset.
 :::
 
 ::: figure fig:mtop-dense-rationals {fig=n3-mtop-dense-rationals width=0.75}
-Left: the rational numbers with denominators up to 8 on the interval $[0, 1]$, drawn as ticks. Each interval, however short, contains some. Right: the points with rational coordinates and denominators up to 6 in the unit square, and a small disc that contains several of them.
+Left: the rational numbers with denominators up to 8 on the interval $[0, 1]$, drawn as ticks. Each interval, however short, contains some rational number. Right: the points with rational coordinates and denominators up to 6 in the unit square, and a small disc that contains several of them.
 :::
 
 Not every metric space is separable, and the space $\ell^\infty$ of the bounded sequences is the first example of this kind.

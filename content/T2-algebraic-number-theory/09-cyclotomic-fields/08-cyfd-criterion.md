@@ -103,6 +103,6 @@ This is stated without proof [@washington1997]. One proof studies the extension 
 
 ::: check chk:cyfd-criterion
 1. Use @eq:cyfd-bernoulli modulo $7$ to compute the classes of $B_2$ and $B_4$ in $\mathbb{F}_7$. Is $7$ regular?
-2. The numerator of $B_{16}$ is $-3617$, a prime. What does this say about the prime $3617$?
+2. The numerator of $B_{16}$ is $-3617$, and $3617$ is a prime. What does this say about the prime $3617$?
 3. Show from the values above that $11$ and $13$ are regular. Which $B_k$ do you need for each of them?
 :::

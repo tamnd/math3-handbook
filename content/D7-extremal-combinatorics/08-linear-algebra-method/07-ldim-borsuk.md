@@ -112,7 +112,7 @@ For each real number $c$ with $0 < c < \frac12 (1 + \sqrt 2) = 1.2071\dots$ ther
 
 $$ \lvert v_A - v_B \rvert^2 = 2 (2p - 1 - \lvert A \cap B \rvert) . $$
 
-So the distance is $\sqrt{2p}$ exactly when $\lvert A \cap B \rvert = p - 1$. Divide all vectors by $\sqrt{2p}$, and color space with $\chi(\mathbb{R}^n)$ colors as above. Then two sets $A \ne B$ of one color have $\lvert A \cap B \rvert \ne p - 1$. The size of the intersection is at most $2p - 2$, so it is not congruent to $-1$ modulo $p$. The size $2p - 1$ is congruent to $-1$. As in @lem:ldim-half-sets, @thm:ldim-frankl-wilson with $s = p - 1$ shows that one color occurs at most $\binom{n}{p-1}$ times. So
+So the distance is $\sqrt{2p}$ exactly when $\lvert A \cap B \rvert = p - 1$. Divide all vectors by $\sqrt{2p}$, and color space with $\chi(\mathbb{R}^n)$ colors as above. Then two sets $A \ne B$ of one color have $\lvert A \cap B \rvert \ne p - 1$. The size of the intersection is at most $2p - 2$, so it is not congruent to $-1$ modulo $p$. The size $2p - 1$ is congruent to $-1$. As in @lem:ldim-half-sets, @thm:ldim-frankl-wilson with $s = p - 1$ shows that each color occurs at most $\binom{n}{p-1}$ times. So
 
 $$ \chi(\mathbb{R}^n) \ge \binom{n}{2p-1} \Big/ \binom{n}{p-1} . $$ {#eq:ldim-chi-prime}
 

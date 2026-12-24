@@ -31,7 +31,7 @@ $$ \tfrac12 |E \cap B|^{1/q} \le \Big( \int_B |1_E - m|^q \, dx \Big)^{1/q} \le 
 So @eq:fper-relative holds with $C(n) = 2C$.
 :::
 
-The word *relative* says that we count only the boundary inside $B$. The constant does not depend on the radius or on the center. For $n = 1$ the power on the left would be $0$. In place of the theorem we have for an interval $B$: if $E \cap B$ and $B \setminus E$ both have positive measure, then $P(E; B) \ge 1$. This follows from @prop:fper-line.
+The word *relative* says that we count only the boundary inside $B$, as in @fig:fper-relative (a). The constant does not depend on the radius or on the center. For $n = 1$ the power on the left would be $0$. In place of the theorem we have for an interval $B$: if $E \cap B$ and $B \setminus E$ both have positive measure, then $P(E; B) \ge 1$. This follows from @prop:fper-line.
 
 ::: figure fig:fper-relative {fig=n20-fper-relative width=0.95}
 (a) A chord with the half-angle $\alpha = 60°$ cuts the disc in two unequal parts. Only the chord counts in $P(E; B)$. (b) The quotient @eq:fper-chord as a function of $\alpha$.

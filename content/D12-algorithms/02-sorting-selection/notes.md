@@ -8,7 +8,7 @@ J. W. J. Williams published heapsort in 1964 [@williams1964]. In the same year R
 
 ## Where it goes
 
-C3 solves the recurrence of the median of medians and other recurrences with unequal parts. C4 makes the heap of this chapter a priority queue with more operations. C8 uses dynamic programs that run on sorted input. C10 sorts the suffixes of a string with radix sort.
+Chapter 3 solves the recurrence of the median of medians and other recurrences with unequal parts. Chapter 4 makes the heap of this chapter a priority queue with more operations. Chapter 8 uses dynamic programs that run on sorted input. Chapter 10 sorts the suffixes of a string with radix sort.
 
 ## Other books
 

@@ -24,11 +24,11 @@ So $q(\nu) = -f^*(-A^{\mathsf T} \nu) - g^*(\nu)$, which is the function in @eq:
 
 The pairing of the two problems @eq:ldual-fenchel is **Fenchel duality**. The inequality $d^* \le p^*$ always holds, and equality needs a condition. For $f$ and $g$ with values $+\infty$ the condition is a point $x$ in the relative interior of $\operatorname{dom} f$ with $Ax$ in the relative interior of $\operatorname{dom} g$ [@rockafellar1970, Section 31]. So constraints can be put into $f$ and $g$ as indicator functions (@def:cvxf-indicator).
 
-The two equalities in the weak duality proof give the optimality conditions. A pair $(x^*, y^*)$ has $f(x^*) + g(Ax^*) = -f^*(A^{\mathsf T} y^*) - g^*(-y^*)$ exactly when both Fenchel-Young inequalities are equalities, that is, by @prop:cvxf-fenchel-young-equality,
+The cases of equality in the two inequalities of the weak duality proof give the optimality conditions. A pair $(x^*, y^*)$ has $f(x^*) + g(Ax^*) = -f^*(A^{\mathsf T} y^*) - g^*(-y^*)$ exactly when both Fenchel-Young inequalities are equalities, that is, by @prop:cvxf-fenchel-young-equality,
 $$ A^{\mathsf T} y^* \in \partial f(x^*) , \qquad -y^* \in \partial g(A x^*) . $$ {#eq:ldual-fenchel-kkt}
 These are the KKT conditions of the problem with the variable $z$.
 
-@fig:ldual-fenchel shows the theorem for $n = m = 1$ and $A = 1$. The primal value is the least vertical distance from the graph of $-g$ up to the graph of $f$. For a slope $y$, the number $-f^*(y)$ is the largest intercept of a line of slope $y$ below $f$, and $g^*(-y)$ is the least intercept of a line of slope $y$ above $-g$. So the dual value at $y$ is the distance between two parallel lines that separate the graphs. The dual asks for the widest such strip.
+@fig:ldual-fenchel shows the theorem for $n = m = 1$ and $A = 1$. The primal value is the least vertical distance from the graph of $-g$ up to the graph of $f$. For a slope $y$, the number $-f^*(y)$ is the largest intercept of a line of slope $y$ below $f$, and $g^*(-y)$ is the least intercept of a line of slope $y$ above $-g$. So the dual value at $y$ is the vertical distance between two parallel lines that separate the graphs. The dual asks for the strip with the greatest vertical width.
 
 ::: figure fig:ldual-fenchel {fig=c4-ldual-fenchel width=0.75}
 The graphs of $f(x) = x^2$ and of $-g(x) = -\frac12 (x - 3)^2$. The least vertical distance between them is $3$, at $x = 1$. The two dashed lines $t = 2x - 1$ and $t = 2x - 4$ of slope $y^* = 2$ touch the graphs at $x = 1$ and lie between them. Their vertical distance is also $3$.

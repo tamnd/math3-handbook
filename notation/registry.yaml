@@ -164,6 +164,9 @@ symbols:
         meaning: 'the distance of a real number from the nearest integer, and for a matrix the operator norm'
       - scope: T8
         meaning: 'the distance from a real number x to the nearest integer, as \lVert x \rVert'
+      - scope: N20/08-currents
+        meaning: 'the comass of an m-covector \varphi, as \lVert \varphi \rVert, the mass norm of an m-vector \xi, as \lVert \xi \rVert, and the mass measure of a current T, as \lVert T \rVert'
+        concept: comass
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -599,6 +602,8 @@ symbols:
         meaning: the constant 1/(n omega_n^(1/n)) of the Alexandrov maximum principle, as C_n
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the conjugation h \mapsto g h g^{-1} by an element g of a group, as C_g'
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the integral of x^n(x-1)^{n+1} e^x/n! over [0, 1]'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -2394,6 +2399,8 @@ symbols:
         meaning: 'the least distance of an eigenvalue from the others'
       - scope: P8/11-applications
         meaning: 'the gap between the first two eigenvalues of \Sigma'
+      - scope: D7/09-polynomial-method
+        meaning: 'the limit of the rates c(n)^{1/n} for the largest cap sets in \mathbb{F}_3^n'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2486,6 +2493,8 @@ symbols:
         meaning: the degree of a divisor on a curve, the sum of its coefficients times the degrees of the residue fields
       - scope: G9/04-oriented-intersection
         meaning: the degree of a continuous map from a compact oriented manifold to a connected oriented manifold, the number of preimages of a point with signs
+      - scope: D7/09-polynomial-method
+        meaning: 'the total degree of a polynomial in several variables; the zero polynomial has degree 0 in the theorem of Chevalley'
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -2706,6 +2715,8 @@ symbols:
         meaning: 'the modular domain |tau| >= 1, |Re tau| <= 1/2 in the upper half-plane'
       - scope: D7/06-set-systems
         meaning: a family of finite sets, often of subsets of [n]
+      - scope: D7/09-polynomial-method
+        meaning: 'a family of subsets of [n]; \mathcal{F}_a is the family of its members with a points'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -2824,6 +2835,8 @@ symbols:
         meaning: a stationary law
       - scope: N16/10-ergodic-decomposition
         meaning: 'the factor map of a system to its factor'
+      - scope: F9/03-choice-gch-in-l
+        meaning: the collapse of an elementary submodel X onto a transitive set
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3135,6 +3148,8 @@ symbols:
         meaning: 'the word of tower n of Chacon''s map, with 0 for a level in the first tower and 1 for a spacer'
       - scope: N16/12-amenable-groups
         meaning: 'the ball of radius n of a group with a list of generators, the products of at most n generators'
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the integral of x^{n+1}(x-1)^n e^x/n! over [0, 1]'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -3152,6 +3167,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: A10/05-ext-tor
         meaning: 'the class of an extension of modules in Ext^1'
+      - scope: D7/09-polynomial-method
+        meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -4219,6 +4236,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the slice of a current T by a Lipschitz function f at the value r, as \langle T, f, r \rangle'
+        concept: slice-of-current
   # A2 Advanced Linear Algebra, Chapter 2
   - latex: 'V/W'
     meaning: the quotient of a vector space by a subspace
@@ -4550,6 +4568,8 @@ symbols:
         meaning: the root system of rank n of sl(n + 1), the vectors e_i - e_j with i not equal to j
       - scope: G7/06-plane-curves
         meaning: the type of a double point of a plane curve that is formally equivalent to the origin on y^2 = x^(n+1)
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the integral of x^n(x-1)^n e^x/n! over [0, 1]'
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -4585,6 +4605,8 @@ symbols:
         meaning: the structure tree of a nested set of cuts, as T(\mathcal{E})
       - scope: G17/06-bass-serre-theory
         meaning: 'the Bass-Serre tree of a graph of groups, as T(\mathcal{G})'
+      - scope: D7/09-polynomial-method
+        meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -5385,6 +5407,8 @@ symbols:
         meaning: 'the set M(X, T) of the Borel probability measures on X that T keeps'
       - scope: T8
         meaning: 'the Mahler measure of a polynomial P, as M(P)'
+      - scope: D7/09-polynomial-method
+        meaning: 'the number of monomials in n variables with exponents at most 2 and total degree at most 2n/3, as M(n)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -6138,6 +6162,8 @@ symbols:
         meaning: 'the number 2 \zeta(3) - \zeta(2) = 0.7592, the factor in the Gauss-Kuzmin theorem'
       - scope: G12/11-noncompact-groups
         meaning: 'a Cartan involution of a real semisimple Lie algebra'
+      - scope: D7/09-polynomial-method
+        meaning: 'the smallest value 2.75510... of u^{-2/3}(1 + u + u^2) for 0 < u \le 1'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -6838,6 +6864,8 @@ symbols:
         meaning: the mean m(t) of a process at the time t
       - scope: G17/05-ends-of-groups
         meaning: the number of the narrow cuts that cross a narrow cut A, as m(A)
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -9511,6 +9539,8 @@ symbols:
     local:
       - scope: N8/07-poisson-summation
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: F9/03-choice-gch-in-l
+        meaning: the formula that defines the canonical well-order of the constructible universe
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -11079,6 +11109,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the boundary of a current T, the current \omega -> T(d\omega), as \partial T'
+        concept: geometric-current
       - scope: D7/06-set-systems
         meaning: the shadow of a family F of k-sets, the sets that arise from a member by removing one element
         concept: shadow-set-family
@@ -11369,6 +11400,8 @@ symbols:
     local:
       - scope: D7
         meaning: 'the Zarankiewicz function, the largest number of ones in an m by n matrix of zeros and ones without an s by t block of ones, as z(m, n; s, t)'
+      - scope: T8/02-continued-fractions-revisited
+        meaning: 'the least bound of the partial quotients of a fraction with the denominator q, as z(q)'
   # A8 Representations of Finite Groups, Chapter 11
   - latex: 'J_j'
     meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j
@@ -11435,6 +11468,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the space of the currents of dimension m on an open set U, as \mathcal{D}_m(U)'
+        concept: geometric-current
   # C5 Data Analysis, Chapter 4
   - latex: '\operatorname{df}(.)'
     meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
@@ -12257,6 +12291,8 @@ symbols:
     local:
       - scope: A10
         meaning: 'an abelian category'
+      - scope: D7/09-polynomial-method
+        meaning: 'the ten triples in [6] without a sunflower with three petals'
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
@@ -15111,7 +15147,7 @@ symbols:
     volume: N20
     concept: spherical-measure
   - latex: '. \llcorner .'
-    meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
+    meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B); also the product of a current T with a function or a form h, as T \llcorner h'
     volume: N20
   - latex: '\Theta^{.}(., .)'
     meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
@@ -15150,12 +15186,15 @@ symbols:
   - latex: '\mathbf{M}(.)'
     meaning: 'the mass of a current T, as \mathbf{M}(T)'
     volume: N20
+    concept: current-mass
   - latex: '\mathbf{F}(.)'
     meaning: 'the flat norm of a current T, as \mathbf{F}(T)'
     volume: N20
+    concept: flat-norm
   - latex: '[\![.]\!]'
     meaning: 'the current of integration over an oriented surface or a set E, as [\![E]\!]'
     volume: N20
+    concept: geometric-current
   - latex: '\mathbf{G}(., .)'
     meaning: 'the space of the m-dimensional linear subspaces of R^n, as \mathbf{G}(n, m)'
     volume: N20
@@ -15381,3 +15420,30 @@ symbols:
   - latex: 'x_A'
     meaning: 'the sign vector of a subset A of [4p] with 2p elements, with an entry 1 for each element of A and an entry -1 for the others'
     volume: D7
+  # D7 Extremal Combinatorics, Chapter 9
+  - latex: 'w_{.}(.)'
+    meaning: 'the weight of the element a of a finite set S in a field: the product of 1/(a - b) for b in S different from a, as w_S(a)'
+    concept: combinatorial-nullstellensatz
+    volume: D7
+  - latex: 'F^A'
+    meaning: 'the vector space of all functions from a finite set A to a field F'
+    volume: D7
+  # N20 Geometric Measure Theory, Chapter 8
+  - latex: 'f_\# T'
+    meaning: 'the image of a current T under a smooth or Lipschitz map f'
+    volume: N20
+  - latex: '\mathbf{F}_{\mathbb{Z}}(.)'
+    meaning: 'the flat norm of an integral current T with integral currents only, as \mathbf{F}_{\mathbb{Z}}(T)'
+    concept: flat-norm
+    volume: N20
+  # F9 Forcing, Chapter 3
+  - latex: '<_{\mathbf{L}}'
+    meaning: the canonical well-order of the constructible universe, by stage, first formula and first parameters
+    volume: F9
+  - latex: '\# .'
+    meaning: the Ackermann number of a hereditarily finite set x, as \#x
+    volume: F9
+  - latex: '\Diamond'
+    meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
+    concept: diamond-principle
+    volume: F9

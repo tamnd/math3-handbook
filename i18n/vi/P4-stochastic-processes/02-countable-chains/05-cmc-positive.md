@@ -1,7 +1,7 @@
 ---
 title: Hồi quy dương và hồi quy không
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "906c7866"
+source_hash: "ba173554"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ và các hệ số bằng nhau: $t_n = u_n$.
 Công thức Stirling cho $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). Vậy sau $2n$ bước, bước ngẫu nhiên vẫn còn ở xa $0$ với xác suất khoảng $1/\sqrt{\pi n}$. Một nửa số chuyến đi đã quay lại trước thời điểm $2$, nhưng khoảng một trong $56$ chuyến đi vẫn chưa quay lại sau $2000$ bước.
 
 ::: figure fig:cmc-return-tail {fig=p4-cmc-return-tail width=1.0}
-Đuôi $\mathbb{P}_0(\tau_0^+ > 2n)$ của thời điểm quay lại của bước ngẫu nhiên đơn giản, trên thang lôgarit ở cả hai trục. Đường liền là giá trị chính xác $\binom{2n}{n} 4^{-n}$, song song với $1/\sqrt{\pi n}$ với hệ số góc $-\frac12$. Các chấm là tỉ lệ của $10^5$ chuyến đi từ hạt giống numpy $6$ kéo dài hơn $2n$.
+Đuôi $\mathbb{P}_0(\tau_0^+ > 2n)$ của thời điểm quay lại của bước ngẫu nhiên đơn giản, trên thang lôgarit ở cả hai trục. Đường liền là giá trị chính xác $\binom{2n}{n} 4^{-n}$, với $n$ lớn nó tiến gần tới $1/\sqrt{\pi n}$, một đường thẳng có hệ số góc $-\frac12$. Các chấm là tỉ lệ của $10^5$ chuyến đi từ hạt giống numpy $6$ kéo dài hơn $2n$.
 :::
 
 ## Xích sinh tử

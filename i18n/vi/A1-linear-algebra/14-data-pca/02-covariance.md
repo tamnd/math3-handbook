@@ -1,7 +1,7 @@
 ---
 title: Ma trận hiệp phương sai
 source: content/A1-linear-algebra/14-data-pca/02-covariance.md
-source_hash: "101b2dae"
+source_hash: "5f90a175"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hiệp phương sai $4$ dương: các điểm đi lên từ trái sang phải.
 
 Với dữ liệu hoa diên vĩ, khi các đặc trưng xếp theo thứ tự chiều dài đài hoa, chiều rộng đài hoa, chiều dài cánh hoa, chiều rộng cánh hoa,
 $$ S = \begin{bmatrix} 0.686 & -0.042 & 1.274 & 0.516 \\ -0.042 & 0.190 & -0.330 & -0.122 \\ 1.274 & -0.330 & 3.116 & 1.296 \\ 0.516 & -0.122 & 1.296 & 0.581 \end{bmatrix} . $$ {#eq:pca-iris-covariance}
-Ba độ dài có hiệp phương sai dương với nhau. Chiều rộng đài hoa có hiệp phương sai âm và nhỏ với ba đặc trưng còn lại.
+Chiều dài đài hoa, chiều dài cánh hoa và chiều rộng cánh hoa có hiệp phương sai dương với nhau. Chiều rộng đài hoa có hiệp phương sai âm và nhỏ với ba đặc trưng còn lại.
 
 Hàm `Covariance` tính $S$ từ $X_c$ theo từng phần tử, như trong @eq:pca-covariance-entry:
 

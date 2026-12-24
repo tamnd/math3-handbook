@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán"
 source: content/C5-data-analysis/09-spectral-clustering/05-spc-algorithm.md
-source_hash: "cbbf4a80"
+source_hash: "c3df5600"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Trên câu lạc bộ karate, từ một vectơ khởi đầu ngẫu nhiên có 
 Đồ thị chữ số viết tay của @sec:spc-graphs có 1797 đỉnh. Hai trăm bước Lanczos cho mười trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ với phần dư dưới $10^{-12}$. Chúng là 0, $0.0028$, $0.0061$, $0.0080$, $0.0092$, $0.0121$, $0.0127$, $0.0184$, $0.0208$ và $0.0337$, và trị riêng thứ mười một là $0.0373$ (@fig:spc-digits, trái). Bước nhảy sau trị riêng thứ mười là $0.0035$, nhỏ hơn bước nhảy $0.0130$ trước nó. Vậy quy tắc khe trị riêng không gợi ý 10 nhóm, và ta lấy $k = 10$ từ mười chữ số.
 
 ::: figure fig:spc-digits {fig=c5-spc-digits width=0.95}
-Trái: mười hai trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ với đồ thị 10 láng giềng gần nhất của 1797 chữ số viết tay [@alpaydin1998], không có bước nhảy rõ ràng sau trị riêng thứ mười. Bước nhảy lớn nhất trong số đó là sau trị riêng thứ mười một, lên $0.0548$. Phải: số lượng của mỗi chữ số (cột) trong mỗi cụm của mười cụm của @alg:spc-njw (hàng). Chỉ số Rand hiệu chỉnh là 0.8192 và 202 ảnh bị xếp sai. Các chữ số một rơi vào ba cụm, gồm 98, 57 và 27 ảnh, chung với các chữ số tám, chín và ba.
+Trái: mười hai trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ với đồ thị 10 láng giềng gần nhất của 1797 chữ số viết tay [@alpaydin1998], không có bước nhảy rõ ràng sau trị riêng thứ mười. Bước nhảy lớn nhất trong số đó là sau trị riêng thứ mười một, lên $0.0548$. Phải: số lượng của mỗi chữ số (cột) trong mỗi cụm của mười cụm của @alg:spc-njw (hàng). Chỉ số Rand hiệu chỉnh là 0.8192 và 202 ảnh bị xếp sai. Các chữ số một rơi vào ba cụm, lần lượt 98, 57 và 27 chữ số, chung với các chữ số tám, chín và ba.
 :::
 
 Phân cụm phổ với 20 lần chạy k-means (hạt giống 1) xếp sai 202 trong 1797 ảnh, với chỉ số Rand hiệu chỉnh 0.8192. k-means thông thường trên các mức xám thô, với cùng hạt giống và số lần chạy, xếp sai 367 ảnh với chỉ số 0.6717. Bảy cụm gần như chỉ gồm một chữ số. Các chữ số một là khó nhất: ảnh của chúng khác nhau về độ nghiêng và độ dày nét, và đồ thị nối nhiều ảnh trong số đó với các chữ số tám, chín và ba.

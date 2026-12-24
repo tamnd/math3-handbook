@@ -1,7 +1,7 @@
 ---
 title: "Các nguyên lý Maupertuis và Fermat"
 source: content/C8-classical-mechanics/03-variational-principles/07-varp-maupertuis.md
-source_hash: "c161b5c4"
+source_hash: "689b9c50"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ với $p_i$ lấy tại $(\gamma, \gamma')$.
 
 Số $\sum_i p_i v^i$ là đạo hàm của $L$ tại $v$ theo hướng $v$ của thớ, nên nó không phụ thuộc vào bản đồ. Với hàm năng lượng (@def:lagm-energy-function), ở đây viết là $H_L = \sum_i p_i v^i - L$, nó là $L + H_L$. Với một hệ tự nhiên nó là $\lvert v \rvert_g^2$, gấp đôi động năng.
 
-::: theorem thm:varp-maupertuis (Nguyên lý Maupertuis)
+::: theorem thm:varp-maupertuis (Nguyên lý Maupertuis) {lean="none: chứng minh thay đổi khoảng thời gian cùng với đường cong trên một đa tạp, điều chưa được làm trong Lean"}
 Cho $\gamma \colon [a, b] \to Q$ là một chuyển động có năng lượng $E$. Cho $\gamma_s \colon [a_s, b_s] \to Q$, với $\lvert s \rvert < \varepsilon$, là các đường cong có $\gamma_0 = \gamma$, tất cả bắt đầu tại $\gamma(a)$, kết thúc tại $\gamma(b)$ và có năng lượng $E$ tại mỗi thời điểm. Cho $a_s$ và $b_s$ trơn theo $s$, với $a_s < b_s$, và cho $\gamma_s(a_s + u(b_s - a_s))$ trơn theo $(s, u)$ với $0 \le u \le 1$. Khi đó $S_0(\gamma_s)$ có đạo hàm $0$ tại $s = 0$.
 :::
 
@@ -35,7 +35,7 @@ Vậy $\partial_\theta A = -E$ tại $\theta = b - a$. Đạo hàm của $S_0(\g
 
 Đây là **nguyên lý Maupertuis**. Tên của nó có trước phát biểu đúng của nó, như phần ghi chú kể lại. Jacobi đòi hỏi rằng định luật năng lượng được dùng để loại thời gian khỏi tích phân [@jacobi1866, Lecture 6], và hệ quả sau làm điều này.
 
-::: corollary cor:varp-maupertuis-jacobi (Tác dụng rút gọn là một độ dài)
+::: corollary cor:varp-maupertuis-jacobi (Tác dụng rút gọn là một độ dài) {lean="none: hệ quả này suy ra từ nguyên lý Maupertuis, mà nguyên lý đó chưa có trong Lean"}
 Cho $\gamma$ là một đường cong trơn trong $Q_E$ có năng lượng $E$ trong một hệ tự nhiên. Khi đó $S_0(\gamma)$ là độ dài của $\gamma$ theo mêtric Jacobi $g_E$. Đường cong $\gamma$ là một chuyển động khi và chỉ khi $S_0(\gamma_s)$ có đạo hàm $0$ tại $s = 0$ với mọi họ của @thm:varp-maupertuis.
 :::
 

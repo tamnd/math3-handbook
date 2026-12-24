@@ -47,7 +47,7 @@ The $7$ quadratic and the $9$ cubic fields that are unramified outside $2$ and $
 
 For a cubic field the local method is short enough for a program. Let $h(x)$ be a monic irreducible polynomial of degree $3$ with whole coefficients and the discriminant $D$. By @thm:nrmd-index the exponents of $p$ in $D$ and in $d_E$ differ by an even number. So only the primes with $p^2 \mid D$ are interesting.
 
-If $h(x)$ has a root $c$ in $\mathbb{Z}_p$, then $h(x) = (x - c)q(x)$ and $D = \operatorname{disc}(q) \cdot q(c)^2$. So the quadratic factor $q(x)$ belongs to the algebra of $\sqrt D$, and the exponent depends only on the class of $D$ modulo squares.
+If $h(x)$ has a root $c$ in $\mathbb{Z}_p$, then $h(x) = (x - c)q(x)$ and $D = \operatorname{disc}(q) \cdot q(c)^2$. So $\mathbb{Q}_p[x]/(q) \cong \mathbb{Q}_p[x]/(x^2 - D)$, the algebra of $\sqrt D$, and the exponent depends only on the class of $D$ modulo squares.
 
 ::: algorithm alg:ldif-discriminant (The discriminant of a cubic field)
 Input: the coefficients of $h(x) = x^3 + bx^2 + cx + d$, irreducible over $\mathbb{Q}$. Output: $d_E$ for the field $E$ of a root.

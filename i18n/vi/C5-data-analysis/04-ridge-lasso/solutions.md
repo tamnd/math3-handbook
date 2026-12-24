@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C5-data-analysis/04-ridge-lasso/solutions.md
-source_hash: "035b8622"
+source_hash: "71629b06"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Mốt cực đại hóa biểu thức này, nên nó cực tiểu hóa @eq:rgl-l
 :::
 
 ::: solution exr:rgl-orthonormal-net
-Với $X^{\mathsf T} X = nI$, số hạng thứ nhất là $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$. Vậy lưới đàn hồi là một tổng theo $j$ của
+Với $X^{\mathsf T} X = nI$, số hạng thứ nhất là $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$. Vậy lưới đàn hồi là một hằng số cộng với một tổng theo $j$ của
 $$ \frac{1 + \lambda(1 - \alpha)}{2} b_j^2 - z_j b_j + \lambda\alpha \lvert b_j \rvert . $$
 Chia cho $1 + \lambda(1 - \alpha)$. Khi đó mỗi số hạng là @eq:prox-soft với ngưỡng $\lambda\alpha / (1 + \lambda(1 - \alpha))$ tại điểm $z_j / (1 + \lambda(1 - \alpha))$. Kết quả là công thức cần tìm. Một hệ số bằng 0 đúng khi $\lvert z_j \rvert \le \lambda\alpha$, như với lasso có trọng số $\lambda\alpha$. Các hệ số còn lại được lấy ngưỡng mềm rồi chia cho $1 + \lambda(1 - \alpha)$, như trong hồi quy ridge.
 :::

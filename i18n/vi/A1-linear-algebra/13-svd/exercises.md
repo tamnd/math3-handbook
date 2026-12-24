@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-linear-algebra/13-svd/exercises.md
-source_hash: "84146330"
+source_hash: "6ba8e09e"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ Cho $A$ là ma trận vuông có một trị riêng thực $\lambda$.
 Hàm `Randomized(a, k, p, q, rng)` của gói Go ước lượng $k$ giá trị kỳ dị lớn nhất. Nó nhân $A$ với một ma trận $\Omega$ cỡ $n \times (k + p)$ gồm các số ngẫu nhiên, trực chuẩn hóa các cột của $Y = A\Omega$, và trả về các giá trị kỳ dị của ma trận nhỏ $Q^{\mathsf T}A$.
 
 1. Chạy hàm trên bức ảnh thử nghiệm với $k = 20$, $p = 10$ và $q = 0, 1, 2$ bước lũy thừa, và so sánh với `SVD`. Phép kiểm thử `TestRandomized` in ra sai số tương đối lớn nhất.
-2. Một bước lũy thừa thay $A$ bằng $(AA^{\mathsf T})^qA$. Các giá trị kỳ dị của ma trận này là gì? Dùng chúng để giải thích vì sao sai số giảm khi $q$ tăng.
+2. $q$ bước lũy thừa thay $A$ bằng $(AA^{\mathsf T})^qA$. Các giá trị kỳ dị của ma trận này là gì? Dùng chúng để giải thích vì sao sai số giảm khi $q$ tăng.
 3. Đếm số phép nhân của một lần chạy và so với số phép nhân của một vòng quét của @alg:svd-jacobi với một ma trận cỡ $m \times n$.
 :::
 

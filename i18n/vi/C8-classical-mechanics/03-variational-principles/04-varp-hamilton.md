@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Hamilton"
 source: content/C8-classical-mechanics/03-variational-principles/04-varp-hamilton.md
-source_hash: "5fda990b"
+source_hash: "d65566ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ là tác dụng của nó. Một biến phân của $\gamma$ với hai đầu c�
 
 Với một hệ tự nhiên, $L = T - U$. Tác dụng là tích phân của động năng trừ thế năng, không phải của năng lượng toàn phần. Hai đầu và các thời điểm $a$, $b$ được giữ cố định, và các đường cong được biến đổi không cần có năng lượng của $\gamma$.
 
-::: theorem thm:varp-hamilton-principle (Nguyên lý Hamilton)
+::: theorem thm:varp-hamilton-principle (Nguyên lý Hamilton) {lean="none: chứng minh ghép các biến phân trong nhiều bản đồ dọc theo một đường cong trên một đa tạp, điều chưa được làm trong Lean"}
 Một đường cong trơn $\gamma \colon [a, b] \to Q$ là một chuyển động của $(Q, L)$ khi và chỉ khi nó là dừng đối với tác dụng.
 :::
 

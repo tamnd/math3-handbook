@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Carleson"
 source: content/N13-harmonic-analysis/07-bmo/06-hbm-carleson.md
-source_hash: "9a597e0e"
+source_hash: "907f77c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $$ |\nabla u_2(x, t)| \le C \int_{\mathbb{R}^n \setminus Q} \frac{|b(z) - b_Q|}{
 Lều nằm trong $B \times (0, r]$, và $\int_0^r t \, dt = \frac12 r^2$. Vậy tích phân của $|\nabla u_2|^2 t$ trên lều không quá $C |B| \, \lVert b \rVert_{\mathrm{BMO}}^2$. Bây giờ dùng $|\nabla u|^2 \le 2 |\nabla u_1|^2 + 2 |\nabla u_2|^2$.
 :::
 
-Chiều đảo cũng đúng. Nếu $f(x) (1 + |x|)^{-n-1}$ khả tích và $|\nabla u|^2 \, t \, dx \, dt$ là một độ đo Carleson, thì $f \in \mathrm{BMO}$ [@stein1993, Chapter IV].
+Chiều đảo cũng đúng. Nếu $f(x) (1 + |x|)^{-n-1}$ khả tích, $u$ là mở rộng Poisson của $f$ và $|\nabla u|^2 \, t \, dx \, dt$ là một độ đo Carleson, thì $f \in \mathrm{BMO}$ [@stein1993, Chapter IV].
 
 Với $n = 1$ và $b = \operatorname{sgn}$ ta có $u(x, t) = \frac2\pi \arctan \frac xt$ và $|\nabla u|^2 = \frac{4}{\pi^2 (x^2 + t^2)}$. Trong tọa độ cực ta tìm được rằng tích phân của $|\nabla u|^2 \, t$ trên lều trên khoảng $(-r, r)$ là $\frac{2r}{\pi}$. Nếu không có thừa số $t$ thì nó bằng vô hạn.
 
