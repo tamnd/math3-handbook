@@ -65,7 +65,7 @@ Ta lấy đa giác hình chữ L có các đỉnh $(0, 0), (3, 0), (3, 1), (1, 1
 | Hạt giống 1 | 12.000 | 11.184 | 9.584 | 8.569 | 8.091 | 7.989 | 7.949 |
 | Hạt giống 3 | 12.000 | 9.675 | 8.717 | 8.006 | 7.947 | 7.930 | 7.928 |
 
-Theo @thm:isop-inequality, không giá trị nào có thể nhỏ hơn $2\sqrt{5\pi} = 7.927$. Bảng gợi ý rằng các chu vi tiến đến số này, nhưng nó không phải là một chứng minh.
+Theo @thm:isop-inequality, không giá trị nào có thể nhỏ hơn $2\sqrt{5\pi} = 7.927$. Bảng gợi ý rằng các chu vi tiến tới số này, nhưng nó không phải là một chứng minh.
 
 ## Trị riêng của các đa giác
 

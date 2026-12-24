@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:isop-opening
 1. Chúng bằng nhau. Nếu các độ dài được nhân với $s$ thì $A$ và $L^2$ đều được nhân với $s^2$.
 2. Nó chứng minh rằng không hình nào khác hình tròn là tốt nhất. Nó còn cần thêm rằng có một hình tốt nhất.
-3. Một hình trụ mảnh có chiều dài $\ell$ và bán kính $\varepsilon$ có chu vi $2\pi\varepsilon\ell + 2\pi\varepsilon^2$. Với $\ell = \frac{1}{\varepsilon}$, số này gần $2\pi$, còn đường kính tiến đến $\infty$.
+3. Một hình trụ mảnh có chiều dài $\ell$ và bán kính $\varepsilon$ có chu vi $2\pi\varepsilon\ell + 2\pi\varepsilon^2$. Với $\ell = \frac{1}{\varepsilon}$, số này gần $2\pi$, còn đường kính tiến tới $\infty$.
 :::
 
 ::: answer chk:isop-steiner
@@ -65,7 +65,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:isop-rectangle
-Với $A = ab$ và $L = 2(a + b)$, số đó là $\frac{\pi ab}{(a + b)^2}$. Khi $b \to 0$, nó tiến đến $0$. Với $a = b$, nó là $\frac\pi4 = 0.785$.
+Với $A = ab$ và $L = 2(a + b)$, số đó là $\frac{\pi ab}{(a + b)^2}$. Khi $b \to 0$, nó tiến tới $0$. Với $a = b$, nó là $\frac\pi4 = 0.785$.
 :::
 
 ::: solution exr:isop-best-rectangle
@@ -91,7 +91,7 @@ Khi có dấu bằng, cả hai tích phân bằng $0$. Theo trường hợp dấ
 :::
 
 ::: solution exr:isop-constants
-Với $n = 2$, tỉ số là $\frac{2\sqrt\pi}{2\sqrt2} = \sqrt{\pi/2} = 1.2533$. Với $n = 3$, ta có $\kappa_3 = 3 \big( \frac{4\pi}{3} \big)^{1/3} = 4.8360$, và tỉ số là $\frac{4.8360}{3.4641} = 1.3960$. Nói chung, $\omega_n = \frac{\pi^{n/2}}{\Gamma(\frac n2 + 1)}$. Theo công thức Stirling, $\Gamma \big( \frac n2 + 1 \big)^{1/n}$ chia cho $\sqrt{\frac{n}{2e}}$ tiến đến $1$. Vậy
+Với $n = 2$, tỉ số là $\frac{2\sqrt\pi}{2\sqrt2} = \sqrt{\pi/2} = 1.2533$. Với $n = 3$, ta có $\kappa_3 = 3 \big( \frac{4\pi}{3} \big)^{1/3} = 4.8360$, và tỉ số là $\frac{4.8360}{3.4641} = 1.3960$. Nói chung, $\omega_n = \frac{\pi^{n/2}}{\Gamma(\frac n2 + 1)}$. Theo công thức Stirling, $\Gamma \big( \frac n2 + 1 \big)^{1/n}$ chia cho $\sqrt{\frac{n}{2e}}$ tiến tới $1$. Vậy
 $$ \frac{\kappa_n}{2\sqrt n} = \frac{\sqrt n}{2} \, \omega_n^{1/n} \to \frac{\sqrt n}{2} \cdot \sqrt{\frac{2\pi e}{n}} = \frac{\sqrt{2\pi e}}{2} = 2.0664 . $$
 Vậy chứng minh đơn giản của N11 làm mất nhiều nhất một thừa số bị chặn trong mọi số chiều.
 :::
@@ -152,7 +152,7 @@ Gọi $R$ là phép đối xứng qua $\partial H$, và đặt $F = E \cup R(E)$
 
 Với $\varepsilon > 0$, đặt $\eta_\varepsilon(x) = \min \big( (\frac{x_n}{\varepsilon} - 1)^+, 1 \big)$. Trường $\eta_\varepsilon Y$ trên $H$ là Lipschitz với giá compact trong $H$, và độ dài của nó không quá $2$. Vậy
 $$ 2 P(E; H) \ge \int_E \operatorname{div}(\eta_\varepsilon Y) \, dx = \int_E \eta_\varepsilon \operatorname{div} Y \, dx + \frac1\varepsilon \int_{E \cap \{\varepsilon < x_n < 2\varepsilon\}} Y_n \, dx . $$
-Trong tích phân cuối cùng, $\frac1\varepsilon |Y_n| \le 2C$, và $Y$ có giá bị chặn, nên nó tiến đến $0$ cùng với $\varepsilon$. Tích phân trước nó tiến đến $\int_E \operatorname{div} Y = \int_F \operatorname{div} X$. Cận trên đúng trên các $X$ cho $P(F) \le 2 P(E; H)$. Dùng @thm:isop-inequality, ta được
+Trong tích phân cuối cùng, $\frac1\varepsilon |Y_n| \le 2C$, và $Y$ có giá bị chặn, nên nó tiến tới $0$ cùng với $\varepsilon$. Tích phân trước nó tiến tới $\int_E \operatorname{div} Y = \int_F \operatorname{div} X$. Cận trên đúng trên các $X$ cho $P(F) \le 2 P(E; H)$. Dùng @thm:isop-inequality, ta được
 $$ P(E; H) \ge \tfrac12 \kappa_n (2|E|)^{(n-1)/n} = 2^{-1/n} \kappa_n |E|^{(n-1)/n} . $$
 Với nửa hình cầu $E = B(0, r) \cap H$, tập $F$ là một hình cầu, sai khác một tập có độ đo không, và $P(E; H) = \frac12 P(F)$. Vậy có dấu bằng.
 :::
