@@ -1,2 +1,5 @@
 # The labels of figs/G17/g17-kazh-gaps.py in Vietnamese.
 'cycles': 'các chu trình'
+# The alt text of figs/G17/g17-kazh-gaps.py in Vietnamese.
+alt:
+  g17-kazh-gaps: "Một đồ thị với số đỉnh từ 10 đến 2 nhân 10 mũ 7 và khe phổ từ 10 mũ trừ 13 đến 1. Bốn chấm đặc cho p = 2, 3, 5 và 7 nằm gần phía trên, cao hơn một chút so với một đường nằm ngang nét đứt. Bốn vòng tròn nhỏ cho các chu trình nằm trên một đường thẳng đi xuống từ góc trên bên trái đến góc dưới bên phải."
