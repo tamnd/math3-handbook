@@ -53,7 +53,7 @@ The next results are stated without proof, and we do not use them.
 Properties of a random group of density $d$ that hold with high probability. Each bar covers the densities of one theorem. The bar for property (T) is for lengths that are multiples of $3$.
 :::
 
-*Finite quotients.* Free groups are residually finite (Section 1.8). Is each hyperbolic group residually finite? This was an open question for more than thirty years. Two preprints of 2026 answer it with no. OpenAI constructs a hyperbolic group without torsion that is not residually finite [@openai2026e]. Sandhu and Thom build on it and give another one with a stronger property [@sandhuthom2026]. We have not checked the proofs.
+*Finite quotients.* Free groups are residually finite (Section 1.8). Is each hyperbolic group residually finite? This was an open question for more than thirty years. Three preprints of 2026 answer it with no. OpenAI constructs a hyperbolic group without torsion that is not residually finite [@openai2026e]. Sandhu and Thom build on it and give another one with a stronger property [@sandhuthom2026]. Lee and Miasnikov find hyperbolic groups that are not residually finite with a new model of random groups [@leemiasnikov2026]. We have not checked the proofs.
 
 ::: check chk:hypg-common
 1. For $G = \mathbb{Z}$ with the generator $1$, what is $P_1(G)$? What is the dimension of $P_r(G)$ for an integer $r$?
