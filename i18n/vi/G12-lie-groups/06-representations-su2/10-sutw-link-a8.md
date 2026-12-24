@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm quay hữu hạn"
 source: content/G12-lie-groups/06-representations-su2/10-sutw-link-a8.md
-source_hash: "4180d33e"
+source_hash: "33ed62c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,11 +30,11 @@ $$ x^4 + y^4 + z^4 - \tfrac35(x^2 + y^2 + z^2)^2 , $$ {#eq:sutw-cube}
 Đa thức điều hòa @eq:sutw-cube trên mặt cầu. Nó dương trên phần tô đậm, quanh sáu hướng của các mặt của hình lập phương. Phải: mặt có khoảng cách đến tâm bằng $1$ cộng với một bội của giá trị đó.
 :::
 
-$21$ hệ số của định luật đàn hồi là $V_8 \oplus 2V_4 \oplus 2V_0$ (@exr:sutw-elastic-law). Các vectơ được giữ cố định có số chiều $1 + 0 + 2 = 3$. Vậy một tinh thể có tính đối xứng của một hình lập phương cần ba số, và một vật liệu không có hướng ưu tiên cần hai số.
+$21$ hệ số của định luật đàn hồi là $V_8 \oplus 2V_4 \oplus 2V_0$ (@exr:sutw-elastic-law). Không gian các vectơ được giữ cố định có số chiều $1 + 0 + 2 = 3$. Vậy một tinh thể có tính đối xứng của một hình lập phương cần ba số, và một vật liệu không có hướng ưu tiên cần hai số.
 
 ## Hình hai mươi mặt {#sec:sutw-link-a8-icosahedron link=A8}
 
-Các phép quay của một hình hai mươi mặt tạo thành một nhóm có $60$ phần tử: phép đồng nhất, $12$ phép xoay góc $72^\circ$, $12$ phép góc $144^\circ$, $20$ phép góc $120^\circ$ và $15$ phép góc $180^\circ$. Trung bình của $\chi_{2l}$ cho số chiều của các vectơ được giữ cố định trong $V_{2l}$. Với $l \ge 1$, nó bằng $0$ đến hết $l = 5$, và các không gian đầu tiên có một vectơ được giữ cố định là $V_{12}$, $V_{20}$, $V_{24}$, $V_{30}$, $V_{32}$ và $V_{36}$.
+Các phép quay của một hình hai mươi mặt tạo thành một nhóm có $60$ phần tử: phép đồng nhất, $12$ phép xoay góc $72^\circ$, $12$ phép góc $144^\circ$, $20$ phép góc $120^\circ$ và $15$ phép góc $180^\circ$. Trung bình của $\chi_{2l}$ cho số chiều của không gian các vectơ được giữ cố định trong $V_{2l}$. Với $l \ge 1$, nó bằng $0$ đến hết $l = 5$, và các không gian đầu tiên có một vectơ được giữ cố định là $V_{12}$, $V_{20}$, $V_{24}$, $V_{30}$, $V_{32}$ và $V_{36}$.
 
 Các $V_m$ lẻ cần các nhóm con của $SU(2)$. Nghịch ảnh trong $SU(2)$ của nhóm của hình lập phương có $48$ phần tử. Nó chứa $-1$, phần tử này tác động lên $V_m$ bởi $(-1)^m$. Vậy với $m$ lẻ, nó không giữ cố định vectơ $v \ne 0$ nào trong $V_m$.
 

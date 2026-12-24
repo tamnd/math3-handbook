@@ -1,0 +1,11 @@
+key: openai2026s
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Deterministic Polynomial Factorization over Prime Fields
+series: Preprint of October 4, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Deterministic-Polynomial-Factorization-over-Prime-Fields-October-4-2026/Deterministic-Polynomial-Factorization-over-Prime-Fields.pdf
+open: true
+note: Claims a deterministic algorithm that factors a polynomial f over the field of p elements in a time that is polynomial in (deg f + 1) log p. Not refereed.

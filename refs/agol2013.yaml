@@ -1,0 +1,11 @@
+key: agol2013
+type: article
+authors: [Ian Agol]
+title: "The virtual Haken conjecture"
+journal: Documenta Mathematica
+volume: 18
+year: 2013
+pages: 1045-1087
+doi: 10.4171/dm/421
+open: true
+note: Proves that a hyperbolic group that acts properly and cocompactly on a CAT(0) cube complex has a subgroup of finite index whose quotient complex is special. The appendix is by Agol, Daniel Groves and Jason Manning. arXiv 1204.2810.

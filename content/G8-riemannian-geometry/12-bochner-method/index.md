@@ -17,7 +17,7 @@ After this chapter you can:
 - compute $\delta\omega$ and $\Delta_H\omega$, and decide whether a form is harmonic;
 - prove that a class of closed forms has at most one harmonic form, and that it is the shortest one;
 - derive the formula of Weitzenböck and the formula of Bochner;
-- bound $b_1$ for $\operatorname{Ric} \ge 0$, and exclude metrics with it;
+- bound $b_1$ for $\operatorname{Ric} \ge 0$, and use the bound to exclude such metrics;
 - show that the isometry group of a compact manifold with $\operatorname{Ric} < 0$ is finite;
 - prove the estimate of Lichnerowicz and the case of equality;
 - compute first eigenvalues and harmonic forms with a program.

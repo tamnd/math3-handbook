@@ -29,8 +29,9 @@ assert [q for q in Z if Z[q] == 5] == [6, 54, 150]
 FOUR = [q for q in Z if Z[q] == 4]
 assert FOUR == [20, 28, 38, 42, 90, 96, 156, 164]
 
-ALT = ("Dots over the denominators q from 2 to 200 at the heights 2, 3, 4 and 5. The heights 2 and 3 are full of dots. There are "
-       "eight dots at the height 4, and three at the height 5, for q = 6, 54 and 150.")
+ALT = ("Short vertical strokes over the denominators q from 2 to 200 at the heights 2, 3, 4 and 5. The heights 2 and "
+       "3 are full of strokes. There are eight strokes at the height 4, and three at the height 5, for q = 6, 54 and "
+       "150.")
 
 
 @figure("t8-dcfr-zaremba", size=(FULL, 1.7), aspect="auto", alt=ALT)

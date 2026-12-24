@@ -30,7 +30,7 @@ For part 4, part 3 gives $f \cdot \bar{f} \sim f + \bar{f}$. By @prop:fgrp-path-
 :::
 
 ::: figure fig:shom-hurewicz {fig=g5-shom-hurewicz width=0.8}
-The singular $2$-simplex $\tau$ of @lem:shom-paths, part 3. On the left the triangle $\Delta^2$, with the lines on which $\tau$ is constant. Each such line is parallel to the edge from $e_1$ to the midpoint of the opposite edge. On the right its image: the edges are $f$, $g$ and $f \cdot g$, so $\partial \tau = g - f \cdot g + f$.
+The singular $2$-simplex $\tau$ of @lem:shom-paths, part 3. On the left the triangle $\Delta^2$, with the lines on which $\tau$ is constant. Each such line is parallel to the segment from $e_1$ to the midpoint of the opposite edge. On the right its image: the edges are $f$, $g$ and $f \cdot g$, so $\partial \tau = g - f \cdot g + f$.
 :::
 
 The map $\tau$ of part 3 is the composite of $f \cdot g$ with a projection of the triangle onto its edge $[e_0, e_2]$, which sends $e_1$ to the midpoint. So $\tau$ fills the triangle $f$, $g$, $f \cdot g$ with no new information. Its use is that it exists.

@@ -80,7 +80,7 @@ and $\exp X = (1, y)$ for $x = 0$. By @ex:gliea-ad-affine, $\operatorname{Ad}(a,
 :::
 
 ::: solution exr:gliea-un-quotient
-1. Scalars commute with matrices, so $F$ is a homomorphism. Let $B \in U(n)$, and choose $z$ with $z^n = \det B$. Then $|z| = 1$, $\det(z^{-1}B) = 1$, and $F(z^{-1}B, z) = B$. The kernel is $\{ (z^{-1}I, z) : z \in U(1), \, z^{-n} = 1 \}$. The map $(z^{-1}I, z) \mapsto z$ takes it to the $n$ roots of unity of order $n$, a cyclic group.
+1. Scalars commute with matrices, so $F$ is a homomorphism. Let $B \in U(n)$, and choose $z$ with $z^n = \det B$. Then $|z| = 1$, $\det(z^{-1}B) = 1$, and $F(z^{-1}B, z) = B$. The kernel is $\{ (z^{-1}I, z) : z \in U(1), \, z^{-n} = 1 \}$. The map $(z^{-1}I, z) \mapsto z$ takes it to the $n$-th roots of unity, a cyclic group of order $n$.
 2. Let $D(w)$ be the diagonal matrix $(w, 1, \dots, 1)$. The map $B \mapsto \big( B \, D(\det B)^{-1}, \det B \big)$ from $U(n)$ to $SU(n) \times U(1)$ is smooth, and $(A, w) \mapsto A \, D(w)$ is its smooth inverse. It is not a homomorphism for $n \ge 2$.
 3. The center of $SU(n) \times U(1)$ is $\{ (\zeta I, z) : \zeta^n = 1 \}$, a union of $n \ge 2$ circles. By @exr:gliea-centers the center of $U(n)$ is one circle. An isomorphism would give a homeomorphism of the centers.
 :::

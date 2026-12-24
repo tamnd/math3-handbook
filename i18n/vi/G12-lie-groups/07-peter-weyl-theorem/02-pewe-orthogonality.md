@@ -1,7 +1,7 @@
 ---
 title: "Hệ số ma trận"
 source: content/G12-lie-groups/07-peter-weyl-theorem/02-pewe-orthogonality.md
-source_hash: "733ee2e5"
+source_hash: "9fef2232"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong chương này, một nhóm compact là một [[metric-space|không gian me
 
 - Một nhóm Lie compact là một nhóm compact, vì theo định lý Whitney, nó là một đa tạp con của một $\mathbb{R}^N$ nào đó và lấy khoảng cách từ đó (@prop:pou-compact-embedding).
 - Một nhóm con đóng của một nhóm compact là một nhóm compact.
-- Tích của đếm được đường tròn, với metric $\sum_i 2^{-i}|z_i - w_i|$, và các số nguyên $p$-adic $\mathbb{Z}_p$ là các nhóm compact, và chúng không phải là các nhóm Lie (@ex:gexp-small-subgroups).
+- Tích của vô hạn đếm được đường tròn, với metric $\sum_i 2^{-i}|z_i - w_i|$, và các số nguyên $p$-adic $\mathbb{Z}_p$ là các nhóm compact, và chúng không phải là các nhóm Lie (@ex:gexp-small-subgroups).
 
 Một nhóm như vậy có một độ đo Haar trái. Với một nhóm Lie, đó là @thm:lhaa-haar. Với các nhóm compact khác, ta lấy sự tồn tại và tính duy nhất từ @thm:rmk-haar, mà N6 phát biểu không kèm chứng minh. Ta chuẩn hóa độ đo để tổng khối lượng là $1$, gọi nó là $\mu_G$, và viết $dg$ cho nó. Vậy $\int_G f \, dg$ là trung bình của $f$. Hữu hạn tịnh tiến của một tập mở khác rỗng phủ $G$, nên một tập như vậy có độ đo dương.
 

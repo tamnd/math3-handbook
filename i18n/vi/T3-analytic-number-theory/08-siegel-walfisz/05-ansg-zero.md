@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách của không điểm"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/05-ansg-zero.md
-source_hash: "d056015b"
+source_hash: "6e19fcbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $\beta_1$ là một không điểm ngoại lệ modulo $q$. Số hạng xấ
 |---|---|---|
 | Mục 6.7 | $355 \sqrt q \log^3 q$ | hữu hiệu |
 | Siegel | $\frac{1}{C(\varepsilon)} q^\varepsilon$, mọi $\varepsilon > 0$ | không hữu hiệu với $\varepsilon < \frac12$ |
-| không có không điểm ngoại lệ | $\frac1c \log 2q$ | hữu hiệu, chưa chứng minh được cho mọi $q$ |
+| không có không điểm ngoại lệ | $\frac1c \log 2q$ | hữu hiệu, là giả thuyết cho mọi $q$ |
 
 Với $q = 10^6$, dòng đầu tiên là $9.4 \cdot 10^8$, tức là phải xét những số $x$ có $4 \cdot 10^8$ chữ số.
 

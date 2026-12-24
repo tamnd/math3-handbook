@@ -8,7 +8,7 @@ By @thm:gsub-pi1-classical the group $\pi_1(SO(n))$ has two elements for $n \ge 
 Let $n \ge 3$. The **spin group** $\mathrm{Spin}(n)$ is the universal covering group of $SO(n)$.
 :::
 
-It is compact, since it is covered by two copies of each compact evenly covered set and finitely many such sets cover $SO(n)$. Its dimension is $n(n - 1)/2$, and it is unique up to isomorphism over $SO(n)$. The kernel of $\mathrm{Spin}(n) \to SO(n)$ is a central subgroup with two elements. For $n \le 6$ the spin group is a classical group of Chapter 1, or for $n = 4$ a product of two.
+It is compact, since $SO(n)$ is a union of finitely many compact evenly covered sets, and the preimage of each of them consists of two copies of it. Its dimension is $n(n - 1)/2$, and it is unique up to isomorphism over $SO(n)$. The kernel of $\mathrm{Spin}(n) \to SO(n)$ is a central subgroup with two elements. For $n \le 6$ the spin group is a classical group of Chapter 1, or for $n = 4$ a product of two.
 
 ::: theorem thm:lcor-low-rank (Coverings in low dimension) {lean="none: the proof is long and is left to a later pass"}
 The following maps are homomorphisms of Lie groups onto the group on the right, and each kernel has two elements.
@@ -44,7 +44,7 @@ Let $A$ be in the kernel. Then $AX = XA$ for all $X \in V$. For $t = 1$ and $u =
 $$ s'_{12} = s_{34} , \; s'_{13} = -s_{24} , \; s'_{14} = s_{23} , \; s'_{23} = s_{14} , \; s'_{24} = -s_{13} , \; s'_{34} = s_{12} . $$ {#eq:lcor-dual}
 Let $\operatorname{Pf}(S) = s_{12}s_{34} - s_{13}s_{24} + s_{14}s_{23}$ be the Pfaffian of $S$. A direct multiplication gives $SS' = -\operatorname{Pf}(S)I$, and $\det S = \operatorname{Pf}(S)^2$. We claim that for $A \in SU(4)$
 $$ (ASA^T)' = \bar A S' A^* . $$ {#eq:lcor-dual-rule}
-Let $\det S \ne 0$ first. Then $\operatorname{Pf}(ASA^T)^2 = \det(ASA^T) = \det S = \operatorname{Pf}(S)^2$. So the continuous function $A \mapsto \operatorname{Pf}(ASA^T)$ takes only two values on the connected group $SU(4)$. It is constant, and its value is the one at $I$, which is $\operatorname{Pf}(S)$. Now $S' = -\operatorname{Pf}(S)S^{-1}$, and
+Let $\det S \ne 0$ first. Then $\operatorname{Pf}(ASA^T)^2 = \det(ASA^T) = \det S = \operatorname{Pf}(S)^2$. So the continuous function $A \mapsto \operatorname{Pf}(ASA^T)$ takes at most two values on the connected group $SU(4)$. It is constant, and its value is the one at $I$, which is $\operatorname{Pf}(S)$. Now $S' = -\operatorname{Pf}(S)S^{-1}$, and
 $$ (ASA^T)' = -\operatorname{Pf}(S)(ASA^T)^{-1} = (A^T)^{-1}S'A^{-1} = \bar AS'A^* . $$
 Both sides of @eq:lcor-dual-rule are linear in $S$, and the matrices with $\det S \ne 0$ are dense in $E$. So the rule holds for all $S$.
 

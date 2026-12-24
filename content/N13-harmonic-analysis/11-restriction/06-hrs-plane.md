@@ -36,7 +36,7 @@ $$ rb = \frac{2r}{3 - r} = \frac{p'}{p' - 3} = q' . $$
 Altogether $\lVert Eg \rVert_{p'}^2 \le C \lVert g \rVert_{q'}^2$, which is @eq:hrs-plane-dual.
 :::
 
-Where does the curvature enter? It bounds the Jacobian from below by the distance of the two points. For a line $J = 0$, and all sums lie on one line. In $\mathbb{R}^3$ the pairs of points of a surface have four parameters, and each sum comes from a whole curve of pairs. The square then says less, and the problem is open there.
+Where does the curvature enter? It bounds the Jacobian from below by the distance of the two points. For a line $J = 0$, and all sums lie on one line. In $\mathbb{R}^3$ the pairs of points of a surface have four parameters, and each sum comes from a whole curve of pairs. The square then says less, and this proof does not solve the problem there.
 
 ::: check chk:hrs-plane
 1. What is the largest $q$ in @thm:hrs-plane for $p = \frac54$?

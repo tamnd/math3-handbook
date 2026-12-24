@@ -63,7 +63,7 @@ We do not prove this. Part 1 is a computation with the functional equation [@kob
 
 The table of Chapter 5 checks part 2 for $n \leq 50$. The 17 squarefree $n \leq 50$ with $n \equiv 5, 6, 7 \pmod 8$ all have $s = 1$. The other 14 have $s = 0$, except $n = 17$, 34 and 41 with $s = 2$. The test `TestTunnellDescent` checks, with the package `examples/T4/descent`, the parity of $s$ and that $s = 0$ makes Tunnell's criterion fail.
 
-So, granting the finiteness of Ш, every squarefree $n \equiv 5, 6, 7 \pmod 8$ is congruent. Without that hypothesis the conclusion is open for most $n$, and @sec:cnum-known lists what is proved. For $n \equiv 1, 2, 3 \pmod 8$, parity predicts an even rank, which may be 0 or 2 or more: $n = 41$ is congruent, while $n = 1$ is not.
+So, granting the finiteness of Ш, every squarefree $n \equiv 5, 6, 7 \pmod 8$ is congruent. Without that hypothesis no refereed proof is known for most $n$ as of December 2026, and @sec:cnum-known lists what is proved. For $n \equiv 1, 2, 3 \pmod 8$, parity predicts an even rank, which may be 0 or 2 or more: $n = 41$ is congruent, while $n = 1$ is not.
 
 ::: check chk:cnum-twists
 1. Write $E_{10}$ as a twist of $E_1$, and say over which field the two curves become isomorphic.
