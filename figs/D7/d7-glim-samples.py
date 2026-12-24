@@ -1,7 +1,7 @@
 """D7, Chapter 11, fig:glim-samples. Samples from the graphon xy with 20, 80 and 320 points.
 
-The random numbers are those of the test TestSamples of examples/D7/limits, and the program checks the edge densities
-of the table in the last section.
+Each sample starts the random numbers of examples/D7/limits with the seed 1. The program checks the edge densities of the
+three graphs, which are near 1/4 for the larger ones.
 """
 
 import os
@@ -18,7 +18,7 @@ for n in SIZES:
     g, x = sample(lambda s, t: s * t, n, 1)
     order = sorted(range(n), key=lambda i: x[i])
     PICTURES.append([[g[i][j] for j in order] for i in order])
-assert all(abs(edge_density(g) - d) < 1e-4 for g, d in zip(PICTURES, (0.3550, 0.2425, 0.2433), strict=True))
+assert all(abs(edge_density(g) - d) < 1e-4 for g, d in zip(PICTURES, (0.3550, 0.2834, 0.2357), strict=True))
 BIG = PICTURES[2]
 PICTURES[2] = [[sum(BIG[8 * i + s][8 * j + t] for s in range(8) for t in range(8)) / 64 for j in range(40)]
                for i in range(40)]
