@@ -24,7 +24,7 @@ The irreducible characters of $S_4$, grouped into blocks for $p = 2$ and for $p 
 
 ## Defect zero
 
-::: theorem thm:modr-defect-zero (Blocks of defect zero)
+::: theorem thm:modr-defect-zero (Blocks of defect zero) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 Let $|G| = p^am$ with $p \nmid m$, and let $\chi \in \operatorname{Irr}(G)$ with $p^a \mid \chi(1)$. Then $\chi$ is the only irreducible character in its block. Its reduction $\bar\chi$ is simple and projective, and it is the only simple module of the block.
 :::
 

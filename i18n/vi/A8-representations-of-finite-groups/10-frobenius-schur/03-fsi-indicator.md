@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số Frobenius-Schur"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/03-fsi-indicator.md
-source_hash: "d64c871c"
+source_hash: "3e97589c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \nu(\chi) = \frac{1}{|G|}\sum_{g \in G}\chi(g^2). $$
 
 Với các lớp $C_1, \dots, C_r$ và $g_t \in C_t$, ta có $\nu(\chi) = \frac{1}{|G|}\sum_t |C_t|\,\chi(g_t^2)$, và $\chi(g_t^2)$ là phần tử nằm ở cột của lớp chứa $g_t^2$.
 
-::: theorem thm:fsi-indicator (Chỉ số cho biết kiểu)
+::: theorem thm:fsi-indicator (Chỉ số cho biết kiểu) {lean="none: chứng minh cần các dạng song tuyến tính bất biến trên một biểu diễn bất khả quy và bổ đề Schur cho chúng, phần này dài và được để lại cho một lượt sau"}
 Cho $\chi$ là một đặc trưng bất khả quy của $G$. Khi đó
 $$ \nu(\chi) = \begin{cases} 1 & \text{nếu } \chi \text{ có kiểu thực,} \\ 0 & \text{nếu } \chi \text{ có kiểu phức,} \\ -1 & \text{nếu } \chi \text{ có kiểu quaternion.} \end{cases} $$
 :::

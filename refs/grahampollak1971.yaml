@@ -1,0 +1,12 @@
+key: grahampollak1971
+type: article
+authors: [R. L. Graham, H. O. Pollak]
+title: "On the addressing problem for loop switching"
+journal: Bell System Technical Journal
+volume: 50
+number: 8
+year: 1971
+pages: 2495-2519
+doi: 10.1002/j.1538-7305.1971.tb02618.x
+open: false
+note: Addresses the vertices of a graph by words with the letters 0, 1 and a third sign, and proves that the complete graph with n vertices needs n - 1 complete bipartite graphs.

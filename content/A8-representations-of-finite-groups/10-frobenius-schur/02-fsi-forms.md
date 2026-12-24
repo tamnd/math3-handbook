@@ -18,7 +18,7 @@ Left: the matrices of $D_3$ keep the ellipse $x^2 - xy + y^2 = 1$ and permute th
 
 A nonzero invariant form links $V$ with its dual $V^*$ (@def:rgal-dual).
 
-::: proposition prop:fsi-self-dual (Real characters and self-duality)
+::: proposition prop:fsi-self-dual (Real characters and self-duality) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 Let $V$ be an irreducible representation of $G$ over $\mathbb{C}$ with the character $\chi$. The following are equivalent:
 
 1. $\chi$ is real valued;
@@ -34,7 +34,7 @@ A form $B$ is the same as a linear map $\beta : V \to V^*$, with $\beta(v)(w) = 
 
 The proof gives more. The invariant forms on $V$ make up a space isomorphic to $\operatorname{Hom}_G(V, V^*)$.
 
-::: proposition prop:fsi-form-type (The invariant form is symmetric or alternating)
+::: proposition prop:fsi-form-type (The invariant form is symmetric or alternating) {lean="none: the proof needs the invariant bilinear forms on an irreducible representation and Schur's lemma for them, which is long and left to a later pass"}
 Let $V$ be an irreducible representation of $G$ over $\mathbb{C}$. The invariant bilinear forms on $V$ make up a space of dimension $0$ or $1$. A nonzero invariant form is nondegenerate, and it is either symmetric or alternating.
 :::
 
@@ -50,7 +50,7 @@ The next theorem shows that the sign of the form decides the type.
 
 By @thm:msk-invariant-inner-product, $V$ has an invariant Hermitian inner product $\langle \cdot , \cdot \rangle$, linear in the second slot. A map $J : V \to V$ is *antilinear* if $J(u + v) = Ju + Jv$ and $J(cv) = \overline{c}\,Jv$.
 
-::: theorem thm:fsi-real-realizable (Real forms and quaternionic structures)
+::: theorem thm:fsi-real-realizable (Real forms and quaternionic structures) {lean="none: the proof needs the invariant bilinear forms on an irreducible representation and Schur's lemma for them, which is long and left to a later pass"}
 Let $V$ be an irreducible representation of $G$ over $\mathbb{C}$ with a real valued character, and let $B$ be a nonzero invariant bilinear form on $V$.
 
 1. $V$ has real type exactly when $B$ is symmetric.

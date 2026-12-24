@@ -34,8 +34,8 @@ for _ in range(M):
 assert sum(count) == 40503
 
 ALT = ("(a) On a square grid with eight cells per side a thin smooth curve and below it a thick polygon with corners "
-       "on the grid. (b) The same grid. From each grid point three segments go to the right: one up, one level, one "
-       "down.")
+       "on the grid. (b) The same grid. From each grid point, segments go to the next column on the right, to each "
+       "point there that is at most one step higher or lower.")
 
 
 @figure("p8-chn-lipschitz", size=(0.9 * FULL, 2.3), panels=2, alt=ALT)

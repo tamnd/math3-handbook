@@ -1,7 +1,7 @@
 ---
 title: "Cơ sở chuẩn"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/04-ytab-basis.md
-source_hash: "ffb0f971"
+source_hash: "0514811d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với một tabloid $\{t\}$ có hình dạng $\lambda$ và $k = 1, \dots, n$, ch
 Thứ tự trội trên sáu tabloid có hình dạng $(2, 2)$, các tabloid lớn hơn nằm cao hơn và mỗi quan hệ phủ có một cạnh. Tabloid $\{12|34\}$ lớn nhất và $\{34|12\}$ nhỏ nhất. Hai tabloid $\{14|23\}$ và $\{23|14\}$ không so sánh được.
 :::
 
-::: lemma lem:ytab-dominance-tabloids (Thứ tự trội cho các tabloid)
+::: lemma lem:ytab-dominance-tabloids (Thứ tự trội cho các tabloid) {lean="none: phát biểu là một sự kiện tổ hợp về các phân hoạch và các cách điền số, chứng minh của nó dài và được để lại cho một lượt sau"}
 Cho $t$ là một bảng Young có hình dạng $\lambda$.
 
 1. Nếu $k < l$ và $k$ nằm trong $\{t\}$ ở một hàng thấp hơn hàng của $l$ thì $(k\ l)\{t\} \triangleright \{t\}$.
@@ -34,7 +34,7 @@ Vậy với $t$ chuẩn, tabloid $\{t\}$ xuất hiện trong $e_t$ với hệ s�
 
 Với một tập $A$ các số, cho $S_A$ là nhóm các hoán vị của $A$ giữ cố định mọi số khác.
 
-::: proposition prop:ytab-garnir (Hệ thức Garnir)
+::: proposition prop:ytab-garnir (Hệ thức Garnir) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $t$ là một bảng Young có hình dạng $\lambda$. Cho $A$ là một tập các số ở cột $j$ của $t$ và $B$ là một tập các số ở cột $j + 1$, với $|A| + |B| > \lambda'_j$. Cho $\pi$ chạy khắp một hệ đại diện của các lớp kề trái của $S_A \times S_B$ trong $S_{A \cup B}$. Khi đó
 $$ \sum_\pi \varepsilon(\pi)\, e_{\pi t} = 0 . $$ {#eq:ytab-garnir}
 :::
@@ -54,7 +54,7 @@ Một bước duỗi thẳng với hình dạng $(2, 2)$. Bảng $12|43$ có ch�
 
 ## Cơ sở
 
-::: theorem thm:ytab-standard-basis (Cơ sở chuẩn)
+::: theorem thm:ytab-standard-basis (Cơ sở chuẩn) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Các polytabloid $e_t$ của các bảng chuẩn $t$ có hình dạng $\lambda$ lập thành một cơ sở của $S^\lambda$. Mọi polytabloid là một tổ hợp của chúng với hệ số nguyên.
 :::
 
@@ -64,7 +64,7 @@ Tính độc lập. Một bảng chuẩn có các hàng tăng, nên nó được
 Tính sinh. Theo @lem:ytab-polytabloid-action, $e_{qt} = \pm e_t$ với $q \in C_t$. Vậy mọi polytabloid là $\pm e_t$ với một bảng $t$ có các cột tăng. Với một $t$ như vậy và với $k \le n$, cho $c_{jk}(t)$ là số các phần tử $\le k$ trong $j$ cột đầu. Ta viết $[s] \triangleright [t]$ nếu $c_{jk}(s) \ge c_{jk}(t)$ với mọi $j, k$, và có ít nhất một bất đẳng thức ngặt. Giả sử một $e_t$ nào đó không là tổ hợp nguyên của các polytabloid chuẩn, và ta chọn một $t$ như vậy với $[t]$ cực đại. Khi đó $t$ không chuẩn, nên một hàng có một chỗ giảm. Áp dụng hệ thức Garnir ở trên: $e_t = -\sum_{\pi \ne 1}\varepsilon(\pi)e_{\pi t}$, và $e_{\pi t} = \pm e_s$, trong đó $s$ là bảng nhận được khi sắp xếp các cột của $\pi t$. Bảng $\pi t$ đổi chỗ $A' \subseteq A$ ở cột $j$ với $B' \subseteq B$ ở cột $j + 1$, trong đó $|A'| = |B'| \ge 1$ và mọi số của $B'$ đều nhỏ hơn mọi số của $A'$. Với mỗi $k$, cột $j$ nhận được ít nhất bằng số phần tử $\le k$ mà nó mất đi, và nhận được nhiều hơn khi $k = \max B'$. Hai cột $j$ và $j + 1$ gộp lại vẫn giữ tập của chúng, và các cột khác cũng giữ tập của mình. Vậy $c_{jk}(s) \ge c_{jk}(t)$ với mọi $k$, với bất đẳng thức ngặt khi $k = \max B'$, các $c_{ik}$ khác không đổi, và $[s] \triangleright [t]$. Theo cách chọn $t$, mỗi $e_s$ là một tổ hợp nguyên của các polytabloid chuẩn, và khi đó $e_t$ cũng vậy, mâu thuẫn.
 :::
 
-::: corollary cor:ytab-dimension (Bậc của $\chi^\lambda$)
+::: corollary cor:ytab-dimension (Bậc của $\chi^\lambda$) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 $\dim S^\lambda = \chi^\lambda(1) = f^\lambda$, số các bảng chuẩn có hình dạng $\lambda$. Trong cơ sở các polytabloid chuẩn, mọi $\sigma \in S_n$ tác động lên $S^\lambda$ bằng một ma trận số nguyên.
 :::
 

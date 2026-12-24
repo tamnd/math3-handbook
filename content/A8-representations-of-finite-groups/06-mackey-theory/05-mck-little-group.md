@@ -8,7 +8,7 @@ Many groups of this book are semidirect products $G = A \rtimes H$ with $A$ abel
 
 Let $A$ be an abelian normal subgroup of $G$, and $H$ a subgroup with $A \cap H = 1$ and $AH = G$. By A3, @thm:sdp-internal-semidirect, $G \cong A \rtimes H$, and each $g \in G$ is $ah$ for exactly one pair $a \in A$, $h \in H$. Let $\hat A = \operatorname{Irr}(A)$, a set of $|A|$ linear characters (@thm:rgal-abelian-degree-one, @thm:chor-basis). The group $H$ acts on $\hat A$ by ${}^h\lambda(a) = \lambda(h^{-1}ah)$, and each element of $A$ fixes each $\lambda$, since $A$ is abelian. So $I_G(\lambda) = AH_\lambda$, where $H_\lambda$ is the stabilizer of $\lambda$ in $H$.
 
-::: theorem thm:mck-little-group (The little group method)
+::: theorem thm:mck-little-group (The little group method) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 Let $G = A \rtimes H$ with $A$ abelian. Let $\lambda_1, \dots, \lambda_r$ be representatives of the orbits of $H$ on $\hat A$. Let $H_i$ be the stabilizer of $\lambda_i$ in $H$, and let $G_i = AH_i$.
 
 1. The function $\tilde\lambda_i(ah) = \lambda_i(a)$, for $a \in A$ and $h \in H_i$, is a linear character of $G_i$.
@@ -48,7 +48,7 @@ The five characters $\theta_c$ of $T \cong C_5$, placed at the values $\theta_c(
 
 Let $F$ be a finite field with $q$ elements. The affine group $\operatorname{Aff}(F)$ is the group of the maps $x \mapsto ax + b$ of $F$, with $a \ne 0$, of order $q(q - 1)$. The translations form an abelian normal subgroup $A \cong (F, +)$, and the maps $x \mapsto ax$ form a complement $H \cong F^{\times}$.
 
-::: proposition prop:mck-affine-group (The affine group)
+::: proposition prop:mck-affine-group (The affine group) {lean="none: the statement lists the irreducible characters of the affine group of a finite field, which needs the little group method and is left to a later pass"}
 Let $q \ge 3$. The group $\operatorname{Aff}(F)$ has $q - 1$ linear characters, which are $1$ on the translations, and one more irreducible character $\psi_{q-1}$, of degree $q - 1$. Its value is $q - 1$ at $1$, $-1$ at each translation $x \mapsto x + b$ with $b \ne 0$, and $0$ at each map with $a \ne 1$.
 :::
 

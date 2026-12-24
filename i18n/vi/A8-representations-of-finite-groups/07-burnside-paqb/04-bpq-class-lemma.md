@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề lớp của Burnside"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/04-bpq-class-lemma.md
-source_hash: "25fd74c3"
+source_hash: "89acba75"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giá trị $\chi(g)$ là tổng của $\chi(1)$ căn của đơn vị, nên $|\c
 
 Cố định $n \ge 1$ và đặt $\zeta = e^{2\pi i/n}$. Các căn bậc $n$ của đơn vị là $\zeta^j$ với $1 \le j \le n$. Căn $\zeta^j$ là [[primitive-root-of-unity|nguyên thủy]] khi $j$ nguyên tố cùng nhau với $n$. Khi đó các lũy thừa của nó cho mọi căn bậc $n$ của đơn vị. Gọi $s$ là số các $j$ như vậy, khi đó $s$ là giá trị của [[euler-phi|hàm phi Euler]] tại $n$.
 
-::: proposition prop:bpq-primitive-sums (Tổng trên các căn nguyên thủy)
+::: proposition prop:bpq-primitive-sums (Tổng trên các căn nguyên thủy) {lean="none: chứng minh cần việc một tổng các căn của đơn vị được nhóm Galois của Q(zeta) cố định là số hữu tỉ, phần này dài và được để lại cho một lượt sau"}
 Với mỗi số nguyên $k$, tổng $r_n(k) = \sum_j \zeta^{jk}$ trên các $j$ với $1 \le j \le n$ nguyên tố cùng nhau với $n$ là một số nguyên.
 :::
 
@@ -24,7 +24,7 @@ Mỗi $r_d(k)$ với $d < n$ là một số nguyên theo giả thiết quy nạp
 
 Với $n = 4$ các căn nguyên thủy là $\pm i$, và $r_4(k) = i^k + (-i)^k$ nhận các giá trị $2, 0, -2, 0$. Với một số nguyên tố $n = p$, tổng là $r_p(k) = -1$ khi $p \nmid k$, và $r_p(k) = p - 1$ trong trường hợp còn lại.
 
-::: lemma lem:bpq-galois-average (Giá trị bất biến là hữu tỉ)
+::: lemma lem:bpq-galois-average (Giá trị bất biến là hữu tỉ) {lean="none: chứng minh cần tác động của một nhóm Galois lên các giá trị của đặc trưng, phần này dài và được để lại cho một lượt sau"}
 Cho $c(x)$ là một đa thức với hệ số hữu tỉ. Nếu $c(\zeta^j) = c(\zeta)$ với mỗi $j$ nguyên tố cùng nhau với $n$, thì $c(\zeta)$ là số hữu tỉ.
 :::
 
@@ -40,7 +40,7 @@ Cho $\varepsilon_1, \dots, \varepsilon_d$ là các căn bậc $n$ của đơn v�
 $$ \alpha_j = \frac{\varepsilon_1^j + \dots + \varepsilon_d^j}{d} $$
 là một số đồng hành của $\alpha$. Vậy $\alpha_1 = \alpha$, và mỗi số đồng hành lại là trung bình của $d$ căn của đơn vị.
 
-::: lemma lem:bpq-average (Trung bình của các căn của đơn vị)
+::: lemma lem:bpq-average (Trung bình của các căn của đơn vị) {lean="none: chứng minh cần tác động của một nhóm Galois lên các giá trị của đặc trưng, phần này dài và được để lại cho một lượt sau"}
 Cho $\alpha$ là trung bình của $d$ căn bậc $n$ của đơn vị. Nếu mọi số đồng hành $\alpha_j$ của $\alpha$ đều là số nguyên đại số, thì $\alpha = 0$ hoặc $|\alpha| = 1$.
 :::
 
@@ -64,7 +64,7 @@ Bên trái: các căn bậc năm của đơn vị trên đường tròn đơn v�
 
 ## Bổ đề lớp
 
-::: theorem thm:bpq-class-lemma (Bổ đề lớp của Burnside)
+::: theorem thm:bpq-class-lemma (Bổ đề lớp của Burnside) {lean="none: chứng minh cần tác động của một nhóm Galois lên các giá trị của đặc trưng, phần này dài và được để lại cho một lượt sau"}
 Cho $\chi \in \operatorname{Irr}(G)$, và cho $C$ là một lớp của $G$ với $\gcd(|C|, \chi(1)) = 1$. Khi đó với $g \in C$, hoặc $\chi(g) = 0$ hoặc $|\chi(g)| = \chi(1)$.
 :::
 

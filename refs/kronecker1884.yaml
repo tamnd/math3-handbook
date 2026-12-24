@@ -1,0 +1,9 @@
+key: kronecker1884
+type: article
+authors: [Leopold Kronecker]
+title: Näherungsweise ganzzahlige Auflösung linearer Gleichungen
+journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin
+year: 1884
+pages: 1179-1193, 1271-1299
+open: true
+note: In German. Decides when a system of linear equations has solutions in integers with an error as small as we like, and describes the relations that the right side must satisfy.
