@@ -1,7 +1,7 @@
 ---
 title: Các phân thớ tensor
 source: content/G4-manifolds/07-tensors-lie-derivative/02-tlie-tensor-bundles.md
-source_hash: "baeaa613"
+source_hash: "d8a968ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Cho $M$ là một $n$-đa tạp trơn. Áp dụng phép dựng trên cho mỗi k
 $$ T^k T^*M = \bigsqcup_{p \in M} T^k(T_p^*M) , $$
 với phép chiếu gửi một tensor trên $T_pM$ về $p$. Một bản đồ $(U, (x^i))$ cho cơ sở $\partial/\partial x^i|_p$ của $T_pM$, và do đó cho các thành phần của mỗi tensor tại $p$. Bản đồ tự nhiên của nó gửi một tensor $A$ tại $p$ tới $(x^1(p), \dots, x^n(p))$ và $n^k$ thành phần $A_{i_1 \dots i_k}$. Mệnh đề sau là @eq:tlie-tensor-change cho các cơ sở của hai bản đồ.
 
-::: proposition prop:tlie-change-of-components (Đổi thành phần)
+::: proposition prop:tlie-change-of-components (Đổi thành phần) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $(U, (x^i))$ và $(\tilde{U}, (\tilde{x}^j))$ là các bản đồ của $M$, và cho $A$ là một $k$-tensor hiệp biến tại $p \in U \cap \tilde{U}$. Các thành phần của nó trong hai bản đồ liên hệ với nhau bởi
 $$ \tilde{A}_{j_1 \dots j_k} = \sum_{i_1, \dots, i_k} A_{i_1 \dots i_k} \, \frac{\partial x^{i_1}}{\partial \tilde{x}^{j_1}}(p) \cdots \frac{\partial x^{i_k}}{\partial \tilde{x}^{j_k}}(p) . $$ {#eq:tlie-change-of-components}
 Với $k = 2$, công thức này có dạng $\tilde{A} = J^{\mathsf T} A J$, trong đó $J$ là ma trận có các phần tử $J^i_j = \partial x^i/\partial \tilde{x}^j(p)$.

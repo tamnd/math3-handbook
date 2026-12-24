@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa yếu
 source: content/F7-type-theory/02-simple-types/05-stlc-weak.md
-source_hash: "22890ff3"
+source_hash: "d4ea2e71"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Vậy $\delta(o \to o) = 2$ và $\delta((o \to o) \to o \to o) = 3$, và mọi r
 
 Chứng minh cần biết các redex của một hạng thức đến từ đâu sau một bước. Cho $M \to_\beta M'$ co redex $R = (\lambda x{:}A.P) Q$, trong đó $P$ có kiểu $B$. Một redex của $M'$ là một phần dư của một redex $R'$ của $M$ nếu nó là cái mà $R'$ trở thành, và có năm trường hợp. Bản thân redex $R$ không có phần dư. Nếu $R'$ nằm ngoài $R$, nó có một phần dư, ở cùng chỗ. Nếu $R'$ chứa $R$, nó có một phần dư, ở cùng chỗ, với contractum của $R$ thay cho $R$. Nếu $R'$ nằm trong $P$, nó có một phần dư trong $P[x := Q]$, với $Q$ đặt vào chỗ $x$ trong nó. Nếu $R'$ nằm trong $Q$, nó có một phần dư trong mỗi bản sao của $Q$, một cho mỗi lần xuất hiện tự do của $x$ trong $P$, nên có thể không có và có thể có nhiều. Một phần dư có cùng bậc với redex mà nó đến từ đó. Lý do là phép thế một hạng thức kiểu $A$ cho một biến kiểu $A$ không thay đổi kiểu của một hạng thức con (@prop:stlc-substitution).
 
-::: lemma lem:stlc-created (Các redex được tạo ra)
+::: lemma lem:stlc-created (Các redex được tạo ra) {lean="none: chứng minh cần các phần dư của redex, mà Lean chưa định nghĩa"}
 Cho $M \to_\beta M'$ co redex $R = (\lambda x{:}A.P) Q$ có bậc $\delta(A \to B)$. Mọi redex của $M'$ không phải là phần dư của một redex của $M$ có bậc $\delta(A)$ hoặc $\delta(B)$, nên bậc của nó nhỏ hơn bậc của $R$.
 :::
 
@@ -56,7 +56,7 @@ Vậy cặp giảm theo thứ tự từ điển ở mỗi bước. Không có d�
 
 Việc chọn redex là quan trọng. Một redex bậc $d$ bên trong $Q$ sẽ bị bước rút gọn sao chép, một lần cho mỗi lần xuất hiện của $x$ trong $P$, và số đếm $n$ có thể tăng lên. Chọn redex phải nhất có bậc lớn nhất tránh được điều này, và chứng minh chỉ ra rằng một bước của chiến lược này bỏ đi một redex có bậc lớn nhất và không tạo ra redex nào có bậc đó. Chứng minh cho một thuật toán.
 
-::: algorithm alg:stlc-normalize (Chuẩn hóa theo bậc)
+::: algorithm alg:stlc-normalize (Chuẩn hóa theo bậc) {lean="none: thuật toán cần bậc của mỗi redex và vết của các cặp, mà Lean chưa định nghĩa"}
 Đầu vào: một hạng thức $M$ với mũi tên là phép dựng kiểu duy nhất, được định kiểu trong một ngữ cảnh $\Gamma$. Đầu ra: dạng chuẩn tắc của $M$, với một vết của các cặp $(d, n)$.
 
 1. Liệt kê các redex của $M$ từ trái sang phải, theo vị trí ký hiệu đầu tiên của chúng, mỗi redex với bậc của nó, được tính từ kiểu của hàm của nó.

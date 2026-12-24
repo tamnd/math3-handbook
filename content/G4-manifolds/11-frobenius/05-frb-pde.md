@@ -13,7 +13,7 @@ $$ \theta = du - f \, dx - g \, dy . $$
 Conversely, an integral surface of $\ker\theta$ is a graph near each of its points, since $\partial/\partial u$ does not lie in $\ker\theta$. So solutions are integral surfaces. If $u$ solves @eq:frb-total, then the chain rule gives $u_{xy} = f_y + f_u u_y$ and $u_{yx} = g_x + g_u u_x$. These must agree, so
 $$ f_y + f_u \, g = g_x + g_u \, f . $$ {#eq:frb-compatibility}
 
-::: proposition prop:frb-total-equation (Total equations)
+::: proposition prop:frb-total-equation (Total equations) {lean="none: the proof needs the Frobenius theorem, which Mathlib does not have"}
 The system @eq:frb-total has a solution through each point of $W$ if and only if @eq:frb-compatibility holds on $W$. The solution through a point is unique near the point.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.52pt" height="112.87pt" viewBox="0 0 375.52 112.87">
 <!-- figure t3-anrh-opening from figs/T3/t3-anrh-opening.py, function opening; fig:anrh-opening -->
-<metadata id="m3-figure">{"name": "t3-anrh-opening", "source": "figs/T3/t3-anrh-opening.py", "function": "opening", "labels": ["fig:anrh-opening"], "sha256": "cdaefcdbf21544c3708b829637daf18c8d1d61bef89a2f3757d00cd58e2296d0", "alt": "A long horizontal strip between the lines sigma = 0 and sigma = 1. On the dashed middle line sigma = one half are 30 dots on the right of the point t = 0 and 30 on the left, closer together at the ends. Four hollow squares, two above and two below the middle line at the heights plus and minus 45, are an example of four symmetric points."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-opening", "source": "figs/T3/t3-anrh-opening.py", "function": "opening", "labels": ["fig:anrh-opening"], "sha256": "cd8185e7ddabd961a55b5f03d2531e32fca861958a176c319f70b50bc4b00098", "alt": "A long horizontal strip between the lines sigma = 0 and sigma = 1. On the dashed middle line sigma = one half are 30 dots on the right of the point t = 0 and 30 on the left, closer together at the ends. Four hollow squares, two above and two below the middle line at t = plus and minus 45, are an example of four symmetric points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

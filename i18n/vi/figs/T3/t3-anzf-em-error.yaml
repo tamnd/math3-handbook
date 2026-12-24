@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzf-em-error.py in Vietnamese.
+alt:
+  t3-anzf-em-error: "Ba đường cong với N từ 2 đến 100, trục tung theo thang lôgarit từ 10 mũ -12 đến 10 mũ 4. Ở bên trái một đường thẳng đứng mảnh tại N = 15.9, các đường cong của K = 5 và K = 10 nằm cao hơn nhiều so với đường cong của K = 1. Ở bên phải đường thẳng này, cả ba đường cong đều giảm. Tại N = 40, các đường cong lần lượt ở gần 0.004, 2 nhân 10 mũ -6 và 3 nhân 10 mũ -10."

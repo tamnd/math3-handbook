@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm Lie
 source: content/G4-manifolds/07-tensors-lie-derivative/05-tlie-lie-derivative.md
-source_hash: "d944b39f"
+source_hash: "82bbee19"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $X$ là một trường vectơ trơn trên $M$ với dòng $\theta \colon \m
 
 Trong mỗi trường hợp, $(\theta_t^* \cdot)_p$ nằm trong cùng một không gian vectơ với mọi $t$: $\mathbb{R}$, $T_pM$ hoặc $T^k(T_p^*M)$. Vậy ta có thể lấy đạo hàm của nó theo $t$.
 
-::: definition def:tlie-lie-derivative (Đạo hàm Lie)
+::: definition def:tlie-lie-derivative (Đạo hàm Lie) {lean="none: Mathlib có móc Lie của các trường vectơ, nhưng không có đạo hàm Lie của các trường tensor"}
 Cho $X$ là một trường vectơ trơn trên $M$ với dòng $\theta$. **Đạo hàm Lie** dọc theo $X$ của một hàm trơn $f$, một trường vectơ trơn $Y$ hoặc một trường tensor hiệp biến trơn $A$ là
 $$ (\mathcal{L}_X f)(p) = \frac{d}{dt}\Big|_{t = 0} f(\theta_t(p)) , \qquad (\mathcal{L}_X Y)_p = \frac{d}{dt}\Big|_{t = 0} (\theta_t^* Y)_p , \qquad (\mathcal{L}_X A)_p = \frac{d}{dt}\Big|_{t = 0} (\theta_t^* A)_p . $$ {#eq:tlie-lie-derivative}
 :::
@@ -34,7 +34,7 @@ $$ \mathcal{L}_X f = Xf . $$ {#eq:tlie-lie-function}
 
 Trên một trường vectơ, đạo hàm Lie là móc Lie của Chương 5. @prop:vff-lie-derivative đã chứng minh điều này trong tọa độ. Sau đây là một chứng minh không dùng tọa độ, bằng cách kiểm tra hai vế trên các hàm.
 
-::: theorem thm:tlie-lie-bracket (Đạo hàm Lie của một trường vectơ)
+::: theorem thm:tlie-lie-bracket (Đạo hàm Lie của một trường vectơ) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Với các trường vectơ trơn $X$ và $Y$ trên $M$, $\mathcal{L}_X Y = [X, Y]$.
 :::
 

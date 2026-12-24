@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools or a book of their own. The isoperimetric inequalities on the sphere and in Gauss space are two of them. The text marks each of them and says where to find its proof. Some chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure, such as C5, C6, D4, P2 or P4. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools or a book of their own. The isoperimetric inequalities on the sphere and in Gauss space are two of them. The text marks each of them and says where to find its proof. Chapters 1, 3, 4, 8, 9 and 11 end with a Link section. Its title names a book outside the closure, one of C5, C6, D4, P2 and P4, and the section shows where the chapter meets that book. No later section of this book uses a Link section.
 
 ## How to read
 
@@ -109,14 +109,14 @@ Part III, Chapters 6 and 7, is about random matrices. Chapter 6 replaces the sph
 
 Part IV, Chapters 8 to 10, is about suprema. Chapter 8 compares Gaussian processes with each other. Chapter 9 counts the subsets that a class of sets can cut out of a sample. Chapter 10 approximates each point by a chain of points in finer and finer nets, and proves Dudley's inequality.
 
-Part V, Chapters 11 and 12, has the uses and the milestone. Chapter 11 estimates covariance matrices and recovers sparse vectors. Chapter 12 improves the chains of Chapter 10, and proves with Talagrand that no method can do better.
+Part V, Chapters 11 and 12, has the uses and the milestone. Chapter 11 estimates covariance matrices and recovers sparse vectors. Chapter 12 improves the chains of Chapter 10, and proves with Talagrand that no method can do better by more than a constant factor.
 
 ## Reading paths
 
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:p8-chapter-graph checks this section by section.
 
 - The milestone: Sections 1.1 to 1.4 and 1.8, 3.1 to 3.3, 6.2, 8.1 to 8.4 and 8.7. Then read Sections 10.1 to 10.3 and 10.8, and 12.1 to 12.5.
-- The path to C12 Mathematics of Machine Learning: Chapter 1, and Sections 2.1 to 2.4, 3.1 to 3.4, 5.1 to 5.6 and 6.1 to 6.3. Then read Chapter 9 and Sections 10.1 to 10.7.
+- The path to C12 Mathematics of Machine Learning: Chapter 1, and Sections 2.1 to 2.4, 3.1 to 3.4, 5.1 to 5.6 and 6.1 to 6.3. Then read Section 8.1, Chapter 9 and Sections 10.1 to 10.7.
 - The path to P9 Random Matrices: Chapters 1 to 3, Sections 5.1 to 5.6, Chapters 6 and 7, and Sections 8.1 to 8.6.
 - The path to P15 High-Dimensional Statistics: Chapters 1 to 3, Sections 5.1 to 5.6, Chapters 6 to 8, and Chapter 11.
 - The path to C26 Randomized Numerical Linear Algebra: Chapters 1 and 2, Sections 3.1 to 3.7, and Chapters 6 and 7.

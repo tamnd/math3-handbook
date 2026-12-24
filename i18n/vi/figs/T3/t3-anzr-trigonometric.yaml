@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anzr-trigonometric.py in Vietnamese.
+alt:
+  t3-anzr-trigonometric: "Bốn đồ thị trên một chu kỳ từ 0 đến 2 pi. Đồ thị nét liền là tổng. Tổng này giảm từ 8 xuống 0 tại pi, nơi đồ thị chạm vào trục hoành, rồi lại tăng lên 8. Hằng số 3 là đường chấm chấm. Đồ thị nét đứt của 4 cos theta đi từ 4 xuống -4 tại pi rồi trở lại. Đồ thị gạch chấm của cos 2 theta đi lại giữa 1 và -1, và bằng 1 tại 0, tại pi và tại 2 pi."

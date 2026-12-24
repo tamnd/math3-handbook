@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của khử cắt
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "61ef445b"
+source_hash: "6f8b2270"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Chứng minh chỉ nhìn vào quy tắc cuối cùng. Hãy so sánh với @prop:
 
 Tính chất công thức con giới hạn các công thức, nhưng không giới hạn số bản sao của một công thức ở bên trái, và quy tắc $\mathrm{L}{\to}$ giữ công thức chính của nó trong tiền đề trái. Vì vậy phép tìm kiếm của @sec:cutel-sequents có thể chạy mãi mãi, và @sec:cutel-g4ip chỉ ra một dãy suy diễn mà trên đó điều này xảy ra. Các quy tắc cấu trúc của @sec:cutel-structural cho một cận trên của chiều cao mà ta cần tìm kiếm.
 
-::: proposition prop:cutel-decidable (LJ quyết định được)
+::: proposition prop:cutel-decidable (LJ quyết định được) {lean="none: chứng minh cần sự tương đương của G4ip và LJ hoặc định lý Hauptsatz, mà Lean chưa có"}
 Có một thuật toán quyết định, với mỗi dãy suy diễn, nó có suy dẫn được trong LJ hay không.
 :::
 
@@ -62,7 +62,7 @@ Vậy $S$ suy dẫn được khi và chỉ khi nó có một phép suy dẫn có
 
 Nếu $A \to B$ là một hằng đúng của logic cổ điển và $A$ và $B$ có chung một số nguyên tử thì có một công thức $I$ theo các nguyên tử chung sao cho $A \to I$ và $I \to B$ là các hằng đúng. Lấy $I$ là công thức nói rằng “một phép gán nào đó cho các nguyên tử của $A$ nằm ngoài $B$ làm $A$ đúng”, viết bằng $\vee$ trên hữu hạn lựa chọn. Craig đã chứng minh định lý cho logic vị từ bằng một phép tính không có cắt [@craig1957]. Với logic trực giác, ta không có bảng chân trị, nhưng phép suy dẫn không có cắt cho ta công thức đó.
 
-::: theorem thm:cutel-interpolation (Nội suy Craig)
+::: theorem thm:cutel-interpolation (Nội suy Craig) {lean="none: chứng minh cần định lý Hauptsatz, mà Lean chưa có"}
 Cho $\Gamma_1, \Gamma_2 \Rightarrow C$ suy dẫn được trong LJ. Khi đó có một công thức $I$ sao cho $\Gamma_1 \Rightarrow I$ và $\Gamma_2, I \Rightarrow C$ suy dẫn được trong LJ, và mọi nguyên tử của $I$ xuất hiện cả trong $\Gamma_1$ lẫn trong $\Gamma_2, C$. Đặc biệt, nếu $A \Rightarrow B$ suy dẫn được thì có một công thức $I$ với $A \Rightarrow I$ và $I \Rightarrow B$ suy dẫn được, mà các nguyên tử của nó xuất hiện trong cả $A$ lẫn $B$.
 :::
 

@@ -28,7 +28,7 @@ A **good cover** of a manifold $M$ of dimension $n$ is an open cover $\{U_\alpha
 
 Each manifold has a good cover. Choose a Riemannian metric, and cover $M$ by small geodesically convex balls. An intersection of such balls is again geodesically convex, and a geodesically convex open set is diffeomorphic to $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. A compact manifold has a finite good cover. The circle has the good cover by three arcs, but not by two, since two arcs meet in two pieces.
 
-::: theorem thm:drc-de-rham (De Rham's theorem)
+::: theorem thm:drc-de-rham (De Rham's theorem) {lean="none: Mathlib has no de Rham cohomology"}
 For each manifold $M$ and each $k$, the de Rham map @eq:drc-de-rham-map is an isomorphism. It maps the wedge product @eq:drc-wedge to the cup product of singular cohomology.
 :::
 
@@ -40,7 +40,7 @@ The same induction with Mayer-Vietoris proves a part of the theorem. If $M$ has 
 
 The Betti numbers in @fig:drc-betti-table are symmetric for the orientable manifolds: $1, 0, 1$ for $S^2$, $1, 2, 1$ for $T^2$, and $1, 0, 0, 1$ for $SO(3)$. The wedge product explains this.
 
-::: proposition prop:drc-poincare-duality (Poincaré duality)
+::: proposition prop:drc-poincare-duality (Poincaré duality) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $M$ be a compact connected oriented manifold of dimension $n$ without boundary. Then the pairing
 $$ H^k(M) \times H^{n-k}(M) \to \mathbb{R}, \qquad \big( [\omega], [\eta] \big) \mapsto \int_M \omega \wedge \eta $$ {#eq:drc-poincare-pairing}
 is well defined and nondegenerate. So $b_k(M) = b_{n-k}(M)$ for each $k$.

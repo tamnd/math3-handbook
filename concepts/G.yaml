@@ -11725,6 +11725,89 @@
   home: G17/05-ends-of-groups/08-gend-computing
   prerequisites: [ends-of-group]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 6: Bass-Serre theory.
+- id: group-action-on-tree
+  term:
+    en: action on a tree
+    vi: tác động lên một cây
+  forms:
+    en: [actions on a tree, act on a tree, acts on a tree]
+  home: G17/06-bass-serre-theory/01-bsth-opening
+  prerequisites: [group-action, topological-graph]
+  mathlib: none
+- id: hnn-extension
+  term:
+    en: HNN extension
+    vi: mở rộng HNN
+  forms:
+    en: [HNN extensions]
+  home: G17/06-bass-serre-theory/03-bsth-hnn
+  prerequisites: [amalgamated-free-product, group-presentation]
+  mathlib: HNNExtension
+- id: britton-lemma
+  term:
+    en: Britton's lemma
+    vi: bổ đề Britton
+  home: G17/06-bass-serre-theory/03-bsth-hnn
+  prerequisites: [hnn-extension]
+  mathlib: HNNExtension.ReducedWord
+- id: graph-of-groups
+  term:
+    en: graph of groups
+    vi: đồ thị các nhóm
+  forms:
+    en: [graphs of groups]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [topological-graph, group-homomorphism]
+  mathlib: none
+- id: fundamental-group-graph-of-groups
+  term:
+    en: fundamental group of a graph of groups
+    vi: nhóm cơ bản của một đồ thị các nhóm
+  forms:
+    en: [fundamental groups of graphs of groups]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [graph-of-groups, maximal-tree-of-graph, hnn-extension]
+  mathlib: none
+- id: bass-serre-tree
+  term:
+    en: Bass-Serre tree
+    vi: cây Bass-Serre
+  forms:
+    en: [Bass-Serre trees]
+  home: G17/06-bass-serre-theory/04-bsth-graphs
+  prerequisites: [fundamental-group-graph-of-groups, group-action-on-tree]
+  mathlib: none
+- id: kurosh-subgroup-theorem
+  term:
+    en: Kurosh subgroup theorem
+    vi: định lý Kurosh về nhóm con
+  home: G17/06-bass-serre-theory/05-bsth-structure
+  prerequisites: [bass-serre-tree, free-product-of-groups]
+  mathlib: none
+- id: virtually-free-group
+  term:
+    en: virtually free group
+    vi: nhóm tự do ảo
+  forms:
+    en: [virtually free groups]
+  home: G17/06-bass-serre-theory/06-bsth-modular
+  prerequisites: [virtual-property, free-group]
+  mathlib: none
+- id: stallings-ends-theorem
+  term:
+    en: Stallings' theorem on ends
+    vi: định lý Stallings về các đầu
+  home: G17/06-bass-serre-theory/07-bsth-stallings
+  prerequisites: [ends-of-group, structure-tree, hnn-extension]
+  mathlib: none
+- id: property-fa
+  term:
+    en: property FA
+    vi: tính chất FA
+  home: G17/06-bass-serre-theory/08-bsth-fa
+  prerequisites: [group-action-on-tree]
+  mathlib: none
 # G9 Differential Topology, Chapter 6: Morse theory.
 - id: nondegenerate-critical-point
   term:
@@ -12077,4 +12160,226 @@
     vi: [các nhóm con tách được]
   home: G17/11-cube-complexes/06-spcc-completion
   prerequisites: [group-index]
+  mathlib: none
+# G9 Differential Topology, Chapter 7: Handle decompositions.
+- id: handle-of-index
+  term:
+    en: handle of index $\lambda$
+    vi: quai chỉ số $\lambda$
+  forms:
+    en: [handles of index $\lambda$]
+    vi: [các quai chỉ số $\lambda$]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [manifold-with-boundary, index-of-critical-point]
+- id: attaching-sphere
+  term:
+    en: attaching sphere
+    vi: mặt cầu dán
+  forms:
+    en: [attaching spheres]
+    vi: [các mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: belt-sphere
+  term:
+    en: belt sphere
+    vi: mặt cầu đai
+  forms:
+    en: [belt spheres]
+    vi: [các mặt cầu đai]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: framing-of-attaching-sphere
+  term:
+    en: framing of an attaching sphere
+    vi: khung pháp của mặt cầu dán
+  forms:
+    en: [framings of an attaching sphere]
+    vi: [các khung pháp của mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [attaching-sphere, normal-bundle, tubular-neighbourhood]
+- id: handle-decomposition
+  term:
+    en: handle decomposition
+    vi: phân tích quai
+  forms:
+    en: [handle decompositions]
+    vi: [các phân tích quai]
+  home: G9/07-handle-decompositions/03-hndl-morse
+  prerequisites: [handle-of-index, gradient-like-vector-field, morse-lemma]
+- id: handle-chain-complex
+  term:
+    en: handle chain complex
+    vi: phức xích quai
+  forms:
+    en: [handle chain complexes]
+    vi: [các phức xích quai]
+  home: G9/07-handle-decompositions/05-hndl-complex
+  prerequisites: [handle-decomposition, relative-homology, oriented-intersection-number, belt-sphere]
+- id: handle-slide
+  term:
+    en: handle slide
+    vi: phép trượt quai
+  forms:
+    en: [handle slides]
+    vi: [các phép trượt quai]
+  home: G9/07-handle-decompositions/06-hndl-slides
+  prerequisites: [handle-chain-complex, isotopy-of-embeddings]
+- id: heegaard-splitting
+  term:
+    en: Heegaard splitting
+    vi: phép tách Heegaard
+  forms:
+    en: [Heegaard splittings]
+    vi: [các phép tách Heegaard]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [handle-decomposition, surface-classification-theorem]
+- id: surgery-on-sphere
+  term:
+    en: surgery on a sphere
+    vi: phẫu thuật trên một mặt cầu
+  forms:
+    en: [surgeries on spheres]
+    vi: [các phẫu thuật trên mặt cầu]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [framing-of-attaching-sphere, handle-of-index]
+- id: trace-of-surgery
+  term:
+    en: trace of a surgery
+    vi: vết của phẫu thuật
+  forms:
+    en: [traces of surgeries]
+    vi: [vết của các phẫu thuật]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [surgery-on-sphere]
+- id: cobordism
+  term:
+    en: cobordism
+    vi: cobordism
+  forms:
+    en: [cobordisms]
+    vi: [các cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [manifold-with-boundary, boundary-orientation]
+- id: cobordism-group
+  term:
+    en: cobordism group
+    vi: nhóm cobordism
+  forms:
+    en: [cobordism groups]
+    vi: [các nhóm cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism, abelian-group]
+- id: cobordism-ring
+  term:
+    en: cobordism ring
+    vi: vành cobordism
+  forms:
+    en: [cobordism rings]
+    vi: [các vành cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism-group, graded-ring]
+- id: framed-submanifold
+  term:
+    en: framed submanifold
+    vi: đa tạp con có khung pháp
+  forms:
+    en: [framed submanifolds]
+    vi: [các đa tạp con có khung pháp]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [embedded-submanifold, normal-bundle]
+- id: framed-cobordism
+  term:
+    en: framed cobordism
+    vi: cobordism có khung pháp
+  forms:
+    en: [framed cobordisms]
+    vi: [các cobordism có khung pháp]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [framed-submanifold, cobordism]
+- id: thom-space
+  term:
+    en: Thom space
+    vi: không gian Thom
+  forms:
+    en: [Thom spaces]
+    vi: [các không gian Thom]
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [vector-bundle, one-point-compactification]
+- id: pontryagin-thom-construction
+  term:
+    en: Pontryagin-Thom construction
+    vi: phép dựng Pontryagin-Thom
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [thom-space, tubular-neighbourhood, tautological-bundle]
+- id: signature-of-manifold
+  term:
+    en: signature of a manifold
+    vi: ký số của đa tạp
+  forms:
+    en: [signatures of manifolds]
+    vi: [ký số của các đa tạp]
+  home: G9/08-cobordism/06-cobd-numbers
+  prerequisites: [signature, intersection-form]
+# G9 Differential Topology, Chapter 9: The h-cobordism theorem.
+- id: h-cobordism
+  term:
+    en: h-cobordism
+    vi: h-cobordism
+  forms:
+    en: [h-cobordisms, h-cobordant]
+    vi: [các h-cobordism, h-cobordant]
+  home: G9/09-h-cobordism-theorem/02-hcob-statement
+  prerequisites: [cobordism, homotopy-equivalence]
+  mathlib: none
+- id: h-cobordism-theorem
+  term:
+    en: h-cobordism theorem
+    vi: định lý h-cobordism
+  home: G9/09-h-cobordism-theorem/02-hcob-statement
+  prerequisites: [h-cobordism, simply-connected-space]
+  mathlib: none
+- id: cancellation-of-handles
+  term:
+    en: cancellation of handles
+    vi: phép khử quai
+  forms:
+    en: [cancellations of handles]
+    vi: [các phép khử quai]
+  home: G9/09-h-cobordism-theorem/03-hcob-first
+  prerequisites: [handle-decomposition, attaching-sphere, belt-sphere, ambient-isotopy]
+  mathlib: none
+- id: whitney-disc
+  term:
+    en: Whitney disc
+    vi: đĩa Whitney
+  forms:
+    en: [Whitney discs]
+    vi: [các đĩa Whitney]
+  home: G9/09-h-cobordism-theorem/04-hcob-whitney
+  prerequisites: [oriented-intersection-number]
+  mathlib: none
+- id: whitney-trick
+  term:
+    en: Whitney trick
+    vi: thủ thuật Whitney
+  home: G9/09-h-cobordism-theorem/04-hcob-whitney
+  prerequisites: [whitney-disc, ambient-isotopy]
+  mathlib: none
+- id: homotopy-sphere
+  term:
+    en: homotopy sphere
+    vi: mặt cầu đồng luân
+  forms:
+    en: [homotopy spheres]
+    vi: [các mặt cầu đồng luân]
+  home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-equivalence, simply-connected-space]
+  mathlib: none
+- id: generalized-poincare-conjecture
+  term:
+    en: generalized Poincaré conjecture
+    vi: giả thuyết Poincaré tổng quát
+  home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-sphere]
   mathlib: none

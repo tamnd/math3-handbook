@@ -12,7 +12,7 @@ Each skew-symmetric $3 \times 3$ matrix is $\hat{\mathbf{w}}$ for exactly one $\
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 This is the formula of Rodrigues. Let us check that $R(\mathbf{n}, \theta)$ turns space by $\theta$ about $\mathbf{n}$. Since $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$, it fixes $\mathbf{n}$. For a unit vector $\mathbf{a} \perp \mathbf{n}$ let $\mathbf{b} = \mathbf{n} \times \mathbf{a}$. Then $K\mathbf{a} = \mathbf{b}$ and $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$, so $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$. In the same way $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$. In the orthonormal basis $\mathbf{a}, \mathbf{b}, \mathbf{n}$ the matrix is the rotation by $\theta$ in the plane of $\mathbf{a}$ and $\mathbf{b}$, with the third axis fixed. So $R(\mathbf{n}, \theta) \in SO(3)$, and its trace is $1 + 2\cos\theta$.
 
-::: lemma lem:smf-axis (Each rotation has an axis)
+::: lemma lem:smf-axis (Each rotation has an axis) {lean="none: this library has not stated it yet"}
 Each $A \in SO(3)$ equals $R(\mathbf{n}, \theta)$ for a unit vector $\mathbf{n}$ and an angle $\theta \in [0, \pi]$. The angle is determined by $\operatorname{tr} A = 1 + 2\cos\theta$. For $0 < \theta < \pi$ the axis $\mathbf{n}$ is determined by $A - A^{\mathsf T} = 2\sin\theta \, \hat{\mathbf{n}}$. For $\theta = \pi$ it is determined up to its sign by $A = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I$, and for $\theta = 0$, $A = I$ for every $\mathbf{n}$.
 :::
 
@@ -26,7 +26,7 @@ The trace gives $\cos\theta$, and so $\theta \in [0, \pi]$. From @eq:smf-rodrigu
 
 ## The ball of radius $\pi$
 
-::: proposition prop:smf-so3-ball (The rotation group as a ball)
+::: proposition prop:smf-so3-ball (The rotation group as a ball) {lean="none: this library has not stated it yet"}
 Let $\bar B$ be the closed ball of radius $\pi$ in $\mathbb{R}^3$, and define $F \colon \bar B \to SO(3)$ by $F(\mathbf{v}) = R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert)$ and $F(\mathbf{0}) = I$.
 
 1. $F$ is continuous and onto, and $F(\mathbf{v}) = F(\mathbf{w})$ with $\mathbf{v} \ne \mathbf{w}$ exactly when $\lVert \mathbf{v} \rVert = \pi$ and $\mathbf{w} = -\mathbf{v}$.
@@ -54,7 +54,7 @@ The rotation group as the closed ball of radius $\pi$. The centre is the identit
 
 A rotation $A$ has the angle $\pi$ exactly when $-1$ is an eigenvalue, that is, when $\det(I + A) = 0$. Let $V = \{ A \in SO(3) : \det(I + A) \ne 0 \}$, the open set of the rotations of angle less than $\pi$.
 
-::: proposition prop:smf-cayley (The Cayley chart)
+::: proposition prop:smf-cayley (The Cayley chart) {lean="none: this library has not stated it yet"}
 The map $c(A) = \mathbf{w}$, where $\hat{\mathbf{w}} = (I - A)(I + A)^{-1}$, is a homeomorphism of $V$ onto $\mathbb{R}^3$, with the inverse $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$. For the rotation by $\theta < \pi$ about $\mathbf{n}$,
 $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:smf-cayley}
 :::
@@ -75,7 +75,7 @@ The chart stretches the open ball of radius $\pi$ onto all of $\mathbb{R}^3$. Al
 
 To cover all of $SO(3)$, we move the chart by the group. For $B \in SO(3)$ let $V_B = \{ A : B^{\mathsf T} A \in V \}$ and $c_B(A) = c(B^{\mathsf T} A)$.
 
-::: theorem thm:smf-so3 (The rotation group is a smooth manifold)
+::: theorem thm:smf-so3 (The rotation group is a smooth manifold) {lean="none: Mathlib has no smooth manifold structure on the rotation group"}
 The Cayley charts $(V_B, c_B)$, for $B \in SO(3)$, form a smooth atlas of $SO(3)$. The four charts with $B = I$ and $B = R(\mathbf{e}_i, \pi)$, $i = 1, 2, 3$, already cover $SO(3)$. So $SO(3)$ is a compact smooth manifold of dimension $3$.
 :::
 

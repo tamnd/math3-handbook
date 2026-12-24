@@ -1,0 +1,5 @@
+title: Chaining and Dudley's inequality
+budget: 26
+concepts: [sub-gaussian-process, separable-process, chaining, entropy-integral, dudley-inequality]
+figures: [p8-chn-opening, p8-chn-chain, p8-chn-integral, p8-chn-levels, p8-chn-modulus, p8-chn-lipschitz, p8-chn-rates, p8-chn-gap, p8-chn-ellipsoid]
+sources: [vershynin2018, talagrand2021, dudley1967, dudley2016, sudakov1969, kolmogorovtikhomirov1959, fernique1975, pollard1990, ajtai1984, levy1937, levy1948, ledouxtalagrand1991, mathlib2026]

@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ands-sector.py in Vietnamese.
+alt:
+  t3-ands-sector: "(a) Một điểm s_0 và một góc được tô màu mở về bên phải, đối xứng qua đường thẳng nằm ngang đi qua s_0. Từ s_0, một đoạn thẳng có độ dài |w| đi tới một điểm s trong góc. Phần nằm ngang của đoạn này có độ dài delta. Một đường thẳng đứng nét đứt đi qua s_0. (b) Đồ thị của 1 chia cho cosin, với các góc từ -90 đến 90 độ. Giá trị là 1 tại 0 độ và 2 tại 60 độ, và tăng không bị chặn ở gần 90 độ."

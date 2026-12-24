@@ -1,7 +1,7 @@
 ---
 title: Đa giác đều
 source: content/A5-galois-theory/03-ruler-compass/06-rcc-polygons.md
-source_hash: "1093ed97"
+source_hash: "99e62c51"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Một **số nguyên tố Fermat** là một số nguyên tố có dạng $2^{2^
 
 Với $k = 0, 1, 2, 3, 4$, các số $2^{2^k} + 1$ là 3, 5, 17, 257 và 65537, tất cả đều nguyên tố. Fermat đoán rằng mọi số như vậy đều nguyên tố. Euler tìm ra rằng $2^{32} + 1 = 641 \cdot 6700417$. Không có số nguyên tố Fermat nào khác được biết.
 
-::: theorem thm:rcc-polygon-necessary (Những đa giác đều nào dựng được: điều kiện cần)
+::: theorem thm:rcc-polygon-necessary (Những đa giác đều nào dựng được: điều kiện cần) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Nếu $n$-giác đều là dựng được, thì
 $$ n = 2^k p_1 p_2 \cdots p_r $$
 với $k \geq 0$ và $p_1, \dots, p_r$ là các số nguyên tố Fermat phân biệt.

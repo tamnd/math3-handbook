@@ -1,7 +1,7 @@
 ---
 title: Các lý thuyết kiểu yếu hơn
 source: content/F7-type-theory/13-strength/05-tstr-weak.md
-source_hash: "338f566e"
+source_hash: "7f42b58a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ V = \mathrm{W}_{A : U}\,A , \qquad \mathrm{sup}\,A\,f : V \quad \text{với }
 Các tập hợp như các cây bị chặn dưới tốt trong phép diễn giải của Aczel. Tập rỗng là $\mathrm{sup}\,\bot\,f$, một gốc không có nhánh nào. Tập $\{\emptyset\}$ có một nhánh, được đánh chỉ số bởi kiểu đơn vị, đi tới tập rỗng. Tập $\{\emptyset, \{\emptyset\}\}$ có hai nhánh, được đánh chỉ số bởi `Bool`. Thứ tự của các nhánh không quan trọng, và một nhánh lặp lại cho ra một tập hợp bằng tập ban đầu.
 :::
 
-::: theorem thm:tstr-aczel (Phép diễn giải của Aczel)
+::: theorem thm:tstr-aczel (Phép diễn giải của Aczel) {lean="none: Lean không định nghĩa lý thuyết tập hợp kiến thiết CZF và cách diễn giải nó trong lý thuyết kiểu"}
 Với đẳng thức và quan hệ thuộc ở trên, mọi tiên đề của lý thuyết tập hợp kiến thiết CZF đều đúng trong $V$. Vậy CZF phi mâu thuẫn tương đối với lý thuyết kiểu Martin-Löf có một vũ trụ và các kiểu W.
 :::
 

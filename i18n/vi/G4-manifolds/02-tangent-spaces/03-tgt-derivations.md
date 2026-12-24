@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm tại một điểm
 source: content/G4-manifolds/02-tangent-spaces/03-tgt-derivations.md
-source_hash: "54239e39"
+source_hash: "0418dfc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ trơn trên $\mathbb{R}^n$, bằng $1$ khi $\lVert \mathbf{x} \rVert \le r$ và 
 
 Đây là chỗ điều kiện Hausdorff của đa tạp có ý nghĩa cho giải tích. Trên đường thẳng có hai gốc, một hàm bướu tại một gốc không thể triệt tiêu gần gốc kia, và chứng minh không còn đúng.
 
-::: proposition prop:tgt-local (Đạo hàm tại một điểm có tính địa phương)
+::: proposition prop:tgt-local (Đạo hàm tại một điểm có tính địa phương) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $v \in T_pM$, và cho $f, g \in C^\infty(M)$ trùng nhau trên một lân cận của $p$. Khi đó $v(f) = v(g)$.
 :::
 
@@ -75,7 +75,7 @@ Cho $v \in T_pM$, và cho $f, g \in C^\infty(M)$ trùng nhau trên một lân c�
 
 Tính địa phương cho phép ta so sánh không gian tiếp xúc của $M$ và của một tập mở $U \ni p$. Tập mở $U$ là một đa tạp với các bản đồ của $M$ nằm trong $U$ (@prop:smf-open-subset).
 
-::: proposition prop:tgt-open-subset (Không gian tiếp xúc của một tập con mở)
+::: proposition prop:tgt-open-subset (Không gian tiếp xúc của một tập con mở) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $U$ là một tập con mở của $M$ và $p \in U$. Ánh xạ $T_pU \to T_pM$ biến $v$ thành đạo hàm tại một điểm $f \mapsto v(f|_U)$ là một đẳng cấu không gian vectơ.
 :::
 
@@ -93,7 +93,7 @@ Từ đây ta đồng nhất $T_pU$ với $T_pM$ qua ánh xạ này. Một vect�
 
 Với $\mathbb{R}^n$ ta có thể tìm mọi đạo hàm tại một điểm. Công cụ là một công thức của Hadamard, viết một hàm thành giá trị của nó tại $\mathbf{a}$ cộng với một tổng các tọa độ $x^i - a^i$ nhân với các hàm trơn.
 
-::: proposition prop:tgt-hadamard (Bổ đề Hadamard)
+::: proposition prop:tgt-hadamard (Bổ đề Hadamard) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $U \subseteq \mathbb{R}^n$ là một hình cầu mở tâm $\mathbf{a}$, hoặc $\mathbb{R}^n$, và cho $f \in C^\infty(U)$. Tồn tại $g_1, \dots, g_n \in C^\infty(U)$ sao cho
 $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \quad \text{với } \mathbf{x} \in U , \qquad g_i(\mathbf{a}) = \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$ {#eq:tgt-hadamard}
 :::
@@ -106,7 +106,7 @@ $$ f(\mathbf{x}) - f(\mathbf{a}) = \int_0^1 \frac{d}{dt} f\big( \mathbf{a} + t(\
 
 Với $n = 1$ và $a = 0$, bổ đề nói rằng $f(x) = f(0) + x \, g(x)$ với $g(x) = \int_0^1 f'(tx) \, dt$, tức là $(f(x) - f(0))/x$ khi $x \ne 0$ và $f'(0)$ khi $x = 0$. Với $f = \cos$ ta được $g(x) = (\cos x - 1)/x$. Bổ đề Hadamard nói rằng thương này, khi được bổ sung giá trị tại $0$, là một hàm trơn.
 
-::: theorem thm:tgt-basis (Không gian tiếp xúc của không gian Euclid)
+::: theorem thm:tgt-basis (Không gian tiếp xúc của không gian Euclid) {lean="none: chứng minh cần bổ đề Hadamard, mà thư viện này chưa phát biểu"}
 Cho $\mathbf{a} \in \mathbb{R}^n$. Các đạo hàm $\partial/\partial x^1|_{\mathbf{a}}, \dots, \partial/\partial x^n|_{\mathbf{a}}$ tạo thành một cơ sở của $T_{\mathbf{a}}\mathbb{R}^n$. Mỗi $v \in T_{\mathbf{a}}\mathbb{R}^n$ là đạo hàm theo hướng $D_{\mathbf{v}}|_{\mathbf{a}}$ theo vectơ $\mathbf{v} = \big( v(x^1), \dots, v(x^n) \big)$:
 $$ v = \sum_{i=1}^n v(x^i) \, \frac{\partial}{\partial x^i}\Big|_{\mathbf{a}} . $$ {#eq:tgt-basis}
 Vậy $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ là một đẳng cấu $\mathbb{R}^n \to T_{\mathbf{a}}\mathbb{R}^n$, và $\dim T_{\mathbf{a}}\mathbb{R}^n = n$. Điều tương tự đúng cho $T_{\mathbf{a}}U$, với mỗi tập mở $U \ni \mathbf{a}$.

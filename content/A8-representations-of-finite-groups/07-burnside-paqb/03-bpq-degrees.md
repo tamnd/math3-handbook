@@ -9,7 +9,7 @@ The degrees of $S_4$ are $1, 1, 2, 3, 3$, and each divides $24$. The degrees of 
 Let $\chi \in \operatorname{Irr}(G)$, and let $C$ be a class with the class sum $z_C$ (@prop:chor-class-sums). By @def:chor-central-character, $z_C$ acts on the representation of $\chi$ as the scalar $\omega_\chi(z_C)$. We write $\omega_\chi(C)$ for this scalar. For $g \in C$,
 $$ \omega_\chi(C) = \frac{|C|\,\chi(g)}{\chi(1)} . $$
 
-::: proposition prop:bpq-central-integral (Central characters are integral)
+::: proposition prop:bpq-central-integral (Central characters are integral) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$. For each class $C$ of $G$, $\omega_\chi(C)$ is an algebraic integer.
 :::
 
@@ -27,7 +27,7 @@ Left: the table of $S_4$, with the class sizes $1, 6, 3, 8, 6$ above the columns
 
 ## The theorem
 
-::: theorem thm:bpq-degree-divides (Degrees divide the order)
+::: theorem thm:bpq-degree-divides (Degrees divide the order) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 For each $\chi \in \operatorname{Irr}(G)$, the degree $\chi(1)$ divides $|G|$.
 :::
 
@@ -41,7 +41,7 @@ Each $\omega_\chi(C_k)$ is an algebraic integer by @prop:bpq-central-integral. E
 
 The check @alg:ctab-check of Chapter 4 tests this divisibility for each table it builds. A sharper bound replaces $|G|$ by the index of the center.
 
-::: corollary cor:bpq-center-degree (Degrees divide the index of the center)
+::: corollary cor:bpq-center-degree (Degrees divide the index of the center) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 For each $\chi \in \operatorname{Irr}(G)$, the degree $\chi(1)$ divides $[G : Z(G)]$.
 :::
 

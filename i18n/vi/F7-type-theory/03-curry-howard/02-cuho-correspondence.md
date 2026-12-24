@@ -1,7 +1,7 @@
 ---
 title: Công thức là kiểu
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "cb989c87"
+source_hash: "f48ea155"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Ngữ cảnh $\Gamma$ là một danh sách các biến khác nhau với các cô
 
 Ánh xạ từ các phép suy dẫn tới các hạng thức đọc phép suy dẫn từ kết luận đi lên. Mỗi giả thiết có nhãn $n$ trở thành biến $x_n$; một giả thiết mà không quy tắc nào rút bỏ giữ biến của nó trong ngữ cảnh.
 
-::: algorithm alg:cuho-extract (Hạng thức chứng minh của các phép suy dẫn)
+::: algorithm alg:cuho-extract (Hạng thức chứng minh của các phép suy dẫn) {lean="none: đầu vào là một suy diễn theo định dạng của một tập khác, mà Lean không định nghĩa"}
 Đầu vào: một phép suy dẫn trực giác $D$ theo định dạng của @alg:pnd-check. Đầu ra: một hạng thức chứng minh $M$ và một ngữ cảnh $\Delta$ của các giả thiết mở với $\Delta \vdash M : A$, trong đó $A$ là kết luận của $D$.
 
 1. Nếu $D$ là một giả thiết của $B$ có nhãn $n$, thì $M = x_n$. Nếu không quy tắc nào ở dưới rút bỏ nhãn $n$, thêm $x_n : B$ vào $\Delta$, trừ khi nó đã có ở đó. Nếu $n = 0$, hoặc nếu $x_n$ nằm trong $\Delta$ với một công thức khác, dùng một biến mới $u_k$ cho $B$ thay cho $x_n$, mỗi công thức một biến.

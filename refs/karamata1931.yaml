@@ -1,0 +1,11 @@
+key: karamata1931
+type: article
+authors: [Jovan Karamata]
+title: Neuer Beweis und Verallgemeinerung der Tauberschen Sätze, welche die Laplacesche und Stieltjessche Transformation betreffen
+journal: Journal für die reine und angewandte Mathematik
+volume: 164
+year: 1931
+pages: 27-39
+doi: 10.1515/crll.1931.164.27
+open: false
+note: In German. Proves the Tauberian theorem for the Laplace-Stieltjes transform of a nondecreasing function by approximating the indicator function of an interval with polynomials in e^{-x}.

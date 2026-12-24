@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpt-contour.py in Vietnamese.
+alt:
+  t3-anpt-contour: "Một chu tuyến kín quanh điểm 0. Ở bên phải trục ảo, chu tuyến là nửa đường tròn bán kính R từ trừ iR đến iR. Ở bên trái, chu tuyến đi theo đường tròn một đoạn ngắn, rồi theo đường thẳng đứng có phần thực bằng trừ delta. Phần còn lại của nửa đường tròn bên trái là nét đứt. Một miền màu nhạt hơn chứa chu tuyến và lấn sang bên trái trục ảo một chút."

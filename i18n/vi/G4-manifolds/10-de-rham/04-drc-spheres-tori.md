@@ -1,7 +1,7 @@
 ---
 title: Mặt cầu, mặt xuyến và số Betti
 source: content/G4-manifolds/10-de-rham/04-drc-spheres-tori.md
-source_hash: "e04686e7"
+source_hash: "a6079f24"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 9 đã chỉ ra rằng dạng diện tích của $S^2$ là đóng và k
 
 ## Các mặt cầu
 
-::: theorem thm:drc-spheres (Đối đồng điều của các mặt cầu)
+::: theorem thm:drc-spheres (Đối đồng điều của các mặt cầu) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $n \ge 1$. Khi đó $H^k(S^n) \cong \mathbb{R}$ với $k = 0$ và $k = n$, và $H^k(S^n) = 0$ với mọi $k$ khác. Lớp của dạng thể tích của $S^n$ sinh ra $H^n(S^n)$.
 :::
 
@@ -27,7 +27,7 @@ Trường hợp $n = 1$ là @prop:drc-circle. Cho $n \ge 2$, và giả sử kế
 
 Mặt xuyến $T^2 = S^1 \times S^1$ có các tọa độ góc $\theta$ và $\varphi$, xác định sai khác bội của $2\pi$. Các dạng $d\theta$ và $d\varphi$ là các $1$-dạng đóng trên $T^2$, và $d\theta \wedge d\varphi$ là một $2$-dạng. Cho $a$ là vòng kín $t \mapsto (t, 0)$ và $b$ là vòng kín $t \mapsto (0, t)$ với $t \in [0, 2\pi]$, hai vòng kín của @fig:drc-opening.
 
-::: proposition prop:drc-torus (Mặt xuyến)
+::: proposition prop:drc-torus (Mặt xuyến) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 $H^0(T^2) \cong \mathbb{R}$. $H^1(T^2) \cong \mathbb{R}^2$, với cơ sở $[d\theta], [d\varphi]$, và lớp của một $1$-dạng đóng $\omega$ là $\frac{1}{2\pi} \big( \int_a \omega \big) [d\theta] + \frac{1}{2\pi} \big( \int_b \omega \big) [d\varphi]$. $H^2(T^2) \cong \mathbb{R}$, sinh bởi $[d\theta \wedge d\varphi]$.
 :::
 
@@ -46,7 +46,7 @@ $$ H^k(M \times N) \cong \bigoplus_{i + j = k} H^i(M) \otimes H^j(N) $$ {#eq:drc
 
 ## Số Betti
 
-::: definition def:drc-betti-number (Số Betti)
+::: definition def:drc-betti-number (Số Betti) {lean="none: định nghĩa dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $M$ là một đa tạp. Nếu $H^k(M)$ hữu hạn chiều, thì **số Betti** là $b_k(M) = \dim H^k(M)$. Nếu mọi số Betti đều hữu hạn, thì **đặc trưng Euler của đa tạp** $M$ có số chiều $n$ là
 $$ \chi(M) = \sum_{k=0}^n (-1)^k b_k(M) . $$ {#eq:drc-euler-characteristic}
 :::

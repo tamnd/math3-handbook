@@ -10,7 +10,7 @@ Let $M = U \cup V$ with $U$ and $V$ open. Restriction gives the linear maps
 $$ 0 \to \Omega^k(M) \xrightarrow{\ \alpha\ } \Omega^k(U) \oplus \Omega^k(V) \xrightarrow{\ \beta\ } \Omega^k(U \cap V) \to 0 , $$ {#eq:drc-short-exact}
 $$ \alpha(\omega) = (\omega|_U, \ \omega|_V), \qquad \beta(\mu, \nu) = \nu|_{U \cap V} - \mu|_{U \cap V} . $$
 
-::: lemma lem:drc-short-exact (Exactness)
+::: lemma lem:drc-short-exact (Exactness) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 The sequence @eq:drc-short-exact is exact, and $\alpha$ and $\beta$ commute with $d$.
 :::
 
@@ -28,7 +28,7 @@ Let $\sigma$ be a closed $k$-form on $U \cap V$. Lift it as in the proof: $\beta
 $$ \omega = \begin{cases} d\rho_U \wedge \sigma & \text{on } U \cap V , \\ 0 & \text{outside } U \cap V . \end{cases} $$ {#eq:drc-connecting}
 Indeed $d(\rho_U\sigma) = d\rho_U \wedge \sigma$, and $d\rho_U$ is $0$ outside $\operatorname{supp}\rho_U \cap \operatorname{supp}\rho_V \subseteq U \cap V$. The form $\omega$ is closed, since $\alpha(d\omega) = 0$.
 
-::: definition def:drc-connecting-map (Connecting map)
+::: definition def:drc-connecting-map (Connecting map) {lean="none: the definition uses de Rham cohomology, which Mathlib does not have"}
 The connecting map of the cover $\{U, V\}$ is the linear map $\delta \colon H^k(U \cap V) \to H^{k+1}(M)$ given by $\delta[\sigma] = [\omega]$, with $\omega$ the form @eq:drc-connecting.
 :::
 
@@ -36,7 +36,7 @@ It is a case of the connecting homomorphism of homological algebra (@thm:exsq-lo
 
 ## The long exact sequence
 
-::: theorem thm:drc-mayer-vietoris (Mayer-Vietoris sequence)
+::: theorem thm:drc-mayer-vietoris (Mayer-Vietoris sequence) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $M = U \cup V$ with $U$ and $V$ open. The sequence
 $$ \cdots \to H^k(M) \xrightarrow{\ \alpha^*\ } H^k(U) \oplus H^k(V) \xrightarrow{\ \beta^*\ } H^k(U \cap V) \xrightarrow{\ \delta\ } H^{k+1}(M) \xrightarrow{\ \alpha^*\ } \cdots $$ {#eq:drc-mayer-vietoris}
 is exact. It starts with $0 \to H^0(M)$, and $\alpha^*$, $\beta^*$ are the maps induced by $\alpha$ and $\beta$.

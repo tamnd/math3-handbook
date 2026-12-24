@@ -8,7 +8,7 @@ Take the upper hemisphere $H$ of $S^2$ with the outward normal, and the field $\
 
 On an open set of $\mathbb{R}^3$, Chapter 8 matched a vector field $\mathbf{F}$ with the $1$-form $\omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz$ and the $2$-form $\Phi_{\mathbf{F}} = i_{\mathbf{F}} \, \mathrm{vol}$, and a function $g$ with the $3$-form $g \, \mathrm{vol}$. Then $d$ is the gradient, the curl and the divergence (@prop:dfm-grad-curl-div). The integrals of these forms are the integrals of vector calculus.
 
-::: lemma lem:stk-dictionary (Line integrals and fluxes)
+::: lemma lem:stk-dictionary (Line integrals and fluxes) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 1. For an oriented compact curve $C$ with the unit tangent $\mathbf{T}$, $\int_C \omega_{\mathbf{F}} = \int_C \mathbf{F} \cdot \mathbf{T} \, ds$.
 2. For an oriented compact surface $S$ with the unit normal $\mathbf{N}$ of its orientation, $\iota^*\Phi_{\mathbf{F}} = (\mathbf{F} \cdot \mathbf{N}) \, dA$, where $dA = \iota^*(i_{\mathbf{N}} \mathrm{vol})$ is the area form. So $\int_S \Phi_{\mathbf{F}} = \iint_S \mathbf{F} \cdot \mathbf{N} \, dA$, the flux.
 :::
@@ -26,7 +26,7 @@ A compact domain with smooth boundary in $\mathbb{R}^n$ is a compact set $D$ tha
 One theorem in three dimensions. (a) A curve from $a$ to $b$, with $\int_C df = f(b) - f(a)$. (b) A plane region with a hole, with the outer boundary counterclockwise and the inner boundary clockwise, for Green's theorem. (c) A solid region with the outward normal on its boundary, for the divergence theorem. In each panel the boundary carries the orientation of @def:stk-boundary-orientation.
 :::
 
-::: proposition prop:stk-green (Green's theorem)
+::: proposition prop:stk-green (Green's theorem) {lean="none: Mathlib has the divergence theorem only for rectangles and boxes"}
 Let $D \subseteq \mathbb{R}^2$ be a compact domain with smooth boundary, and let $P$ and $Q$ be smooth near $D$. Then
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dx \, dy , $$
 where $\partial D$ has the boundary orientation: each boundary curve runs with $D$ on its left.
@@ -38,7 +38,7 @@ Apply @thm:stk-stokes to $\omega = P \, dx + Q \, dy$, with $d\omega = (Q_x - P_
 
 This is @thm:green-general of N2 for boundaries that are smooth: the outer curve runs counterclockwise and the inner curves clockwise, as in @fig:stk-boundary.
 
-::: proposition prop:stk-gauss (The divergence theorem of Gauss)
+::: proposition prop:stk-gauss (The divergence theorem of Gauss) {lean="none: Mathlib has the divergence theorem only for rectangles and boxes"}
 Let $D \subseteq \mathbb{R}^3$ be a compact domain with smooth boundary, with the outward unit normal $\mathbf{N}$, and let $\mathbf{F}$ be a smooth vector field near $D$. Then
 $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} \cdot \mathbf{N} \, dA . $$ {#eq:stk-gauss}
 :::
@@ -49,7 +49,7 @@ Apply @thm:stk-stokes to $\Phi_{\mathbf{F}}$, with $d\Phi_{\mathbf{F}} = (\opera
 
 This recovers @thm:gauss-general of N2 for smooth boundaries. Domains with edges, such as the cube, are manifolds with corners, as in @sec:stk-stokes.
 
-::: proposition prop:stk-classical-stokes (Stokes's theorem for surfaces)
+::: proposition prop:stk-classical-stokes (Stokes's theorem for surfaces) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 Let $S \subseteq \mathbb{R}^3$ be a compact oriented surface with boundary, with the unit normal $\mathbf{N}$ of its orientation, and let $\mathbf{F}$ be a smooth vector field near $S$. Then
 $$ \iint_S (\operatorname{curl} \mathbf{F}) \cdot \mathbf{N} \, dA = \int_{\partial S} \mathbf{F} \cdot \mathbf{T} \, ds , $$
 where $\mathbf{T}$ is the unit tangent of the boundary orientation: $\mathbf{N} \times \mathbf{T}$ points into $S$.

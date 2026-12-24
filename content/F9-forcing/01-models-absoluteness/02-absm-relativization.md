@@ -1,0 +1,101 @@
+---
+title: Truth in a class
+---
+
+A sentence is true in a class $M$ if it is true when each quantifier speaks only about the elements of $M$. This section makes that reading a formal operation on formulas. Then it shows how a class in which some axioms are true gives a proof of consistency.
+
+## The quantifiers of a class
+
+All formulas are formulas of set theory (@def:zfc-formula): the only symbols besides the logical ones are $\in$ and $=$. A class $M$ is given by a formula $\mu(x)$, perhaps with some fixed sets as parameters, and $x \in M$ stands for $\mu(x)$ (@def:zfc-class). We write $\mathbf{V}$ for the class of all sets and $\mathbf{Ord}$ for the class of all ordinals.
+
+::: definition def:absm-relativization (Relativization)
+Let $M$ be a class and let $\varphi$ be a formula. The **relativization** $\varphi^M$ of $\varphi$ to $M$ is defined by recursion on $\varphi$.
+
+1. $(x \in y)^M$ is $x \in y$, and $(x = y)^M$ is $x = y$.
+2. $(\neg \varphi)^M$ is $\neg \varphi^M$, and $(\varphi \wedge \psi)^M$ is $\varphi^M \wedge \psi^M$. The other connectives follow the same rule.
+3. $(\exists x\, \varphi)^M$ is $\exists x\, (x \in M \wedge \varphi^M)$, and $(\forall x\, \varphi)^M$ is $\forall x\, (x \in M \to \varphi^M)$.
+
+For $a_1, \dots, a_n \in M$ we say that $\varphi(a_1, \dots, a_n)$ is *true in* $M$, or *holds in* $M$, if $\varphi^M(a_1, \dots, a_n)$ is true.
+:::
+
+The variables that are bound in $\varphi$ must differ from the variables in the formula $\mu$ of $M$. We rename them first if they do not. We write $\exists x \in M$ and $\forall x \in M$ for the two quantifiers in part 3. @fig:absm-relativization shows the operation on the tree of a formula.
+
+::: figure fig:absm-relativization {fig=f9-absm-relativization width=0.95}
+Left: the formula $\forall x\, \exists y\, (x \in y)$ as a tree. Right: its relativization to $M$. Each quantifier gets one new node, in colour, that keeps its variable inside $M$. The atomic formula at the leaf stays as it is.
+:::
+
+An abbreviation must be written out before we relativize it. For example, $x \subseteq y$ stands for $\forall z\, (z \in x \to z \in y)$. So $(x \subseteq y)^M$ says that each element of $x$ *that is in $M$* is an element of $y$. A set that looks like a subset from inside $M$ can fail to be one. The same can happen to equality of sets.
+
+::: example ex:absm-look-equal (Two sets that look equal)
+Let $M = \{0, 1, \{0, 2\}\}$, where $0 = \emptyset$, $1 = \{0\}$ and $2 = \{0, 1\}$. The set $M$ has three elements. We compute the elements of each of them that are in $M$.
+
+- $0$ has no element.
+- $1$ has the element $0$, which is in $M$.
+- $\{0, 2\}$ has the elements $0$ and $2$. Only $0$ is in $M$.
+
+So the two sets $1$ and $\{0, 2\}$ are different, but they have the same elements in $M$. The axiom of extensionality is false in $M$. Also $(\{0, 2\} \subseteq 1)^M$ is true, while $\{0, 2\} \subseteq 1$ is false. The cause is that $M$ is not transitive: $2 \in \{0, 2\} \in M$, but $2 \notin M$. If we add $2$, we get the transitive set $\{0, 1, 2, \{0, 2\}\}$. In it the four elements differ also from inside, and extensionality is true.
+:::
+
+## Two meanings of "model"
+
+We say that $M$ is a *model* of a list of axioms if each of them is true in $M$. For an infinite list, as the axioms of ZFC, this needs care, since "true" is used in two ways.
+
+*For a class $M$.* The statement "$M$ is a model of ZFC" is not one sentence of set theory. It is a schema: for each axiom $\sigma$ of ZFC we have the sentence $\sigma^M$, and we claim a proof of each of them. In general no formula collects all these sentences into one. For $M = \mathbf{V}$ this is the theorem of Tarski on truth, with set theory in place of arithmetic (@thm:inc-tarski).
+
+*For a set $M$.* Now $(M, \in)$ is a structure in the sense of @def:fol-structure, and it is an element of $\mathbf{V}$. Formulas can be coded by hereditarily finite sets. Satisfaction (@def:fol-satisfaction) is then defined by one recursion on the codes, and "$(M, \in) \models \varphi$" is one formula with the two variables $M$ and $\varphi$. So "$(M, \in)$ is a model of ZFC" is a single sentence of set theory, about all the axioms at the same time.
+
+::: lemma lem:absm-two-readings (The two readings agree)
+Let $\varphi(x_1, \dots, x_n)$ be a formula, and let $\ulcorner \varphi \urcorner$ be its code. ZF proves: for each nonempty set $M$ and all $a_1, \dots, a_n \in M$,
+$$ \varphi^M(a_1, \dots, a_n) \iff (M, \in) \models \ulcorner \varphi \urcorner [a_1, \dots, a_n] . $$
+:::
+
+::: proof
+We use induction on the length of $\varphi$. For an atomic formula both sides say $a_i \in a_j$ or $a_i = a_j$. The steps for the connectives use the clauses of satisfaction for the connectives. For $\varphi = \exists x\, \psi$, the left side says that some $a \in M$ has $\psi^M(a, a_1, \dots, a_n)$. The right side says that some $a \in M$ has $(M, \in) \models \ulcorner \psi \urcorner [a, a_1, \dots, a_n]$. These agree by the hypothesis for $\psi$.
+:::
+
+This lemma is a schema too, one theorem for each $\varphi$. So for a set $M$ and one given formula, "true in $M$" has one meaning. For all axioms together the two meanings differ, and this comes back in Section 1.7.
+
+## Consistency from a class
+
+A theory is a set of sentences, and it is consistent if no contradiction can be derived from it (@def:fnd-consistent-theory). We want to show that a theory $S$ is consistent. We compare it with a theory $T$ that we trust already.
+
+::: theorem thm:absm-relative-consistency (Relative consistency)
+Let $S$ and $T$ be theories in the language of set theory, and let $N$ be a class given by a formula $\nu(x)$ without parameters. Suppose that $T$ proves $\exists x\, (x \in N)$, and that $T$ proves $\sigma^N$ for each axiom $\sigma$ of $S$. If $S$ is inconsistent, then $T$ is inconsistent.
+:::
+
+This is not a theorem about sets. Its proof is a rule that turns one finite proof into another. Arithmetic is enough to carry it out. The proof is hard at a first reading. You can take the claim for granted and come back to it before Chapter 2.
+
+::: proof
+We use natural deduction as in F2, Chapter 6. The language has no function symbols, so each term is a variable. For a finite set $W$ of variables, let $\nu(W)$ be the set of the assumptions $\nu(w)$ with $w \in W$, and let $\Gamma^N$ be the set of the relativizations of the formulas of $\Gamma$.
+
+*Claim.* If there is a derivation of $\varphi$ from $\Gamma$, then there is a finite set $W$ of variables and a derivation of $\varphi^N$ from $\Gamma^N \cup \nu(W)$.
+
+We use induction on the derivation and look at its last rule. If $\varphi \in \Gamma$, there is nothing to do. Relativization does not touch the connectives and the atomic formulas. So the rules for the connectives and for equality stay rules after it. We take the union of the sets $W$ of the premises. Four rules are left.
+
+- *From $\forall x\, \varphi$ infer $\varphi[y/x]$.* We have a derivation of $\forall x\, (\nu(x) \to \varphi^N)$. It gives $\nu(y) \to \varphi^N[y/x]$, and then $\varphi^N[y/x]$ when we add $y$ to $W$.
+- *From $\varphi$ infer $\forall x\, \varphi$*, where $x$ is not free in $\Gamma$. We have a derivation of $\varphi^N$ from $\Gamma^N \cup \nu(W)$. We discharge $\nu(x)$ and get $\nu(x) \to \varphi^N$ from $\Gamma^N \cup \nu(W \setminus \{x\})$. The variable $x$ is not free in these assumptions, so we may infer $\forall x\, (\nu(x) \to \varphi^N)$.
+- *From $\varphi[y/x]$ infer $\exists x\, \varphi$.* We add $y$ to $W$ and infer $\exists x\, (\nu(x) \wedge \varphi^N)$.
+- *From $\exists x\, \varphi$ and a derivation of $\psi$ from $\varphi$ and $\Gamma$, infer $\psi$*, where $x$ is not free in $\psi$ and $\Gamma$. The derivation of $\psi^N$ uses $\varphi^N$, $\nu(W)$ and $\Gamma^N$. Both $\varphi^N$ and, if $x \in W$, also $\nu(x)$ follow from the one assumption $\nu(x) \wedge \varphi^N$. So the same rule applies to $\exists x\, (\nu(x) \wedge \varphi^N)$, and $x$ leaves $W$.
+
+This proves the claim. Now let $S$ be inconsistent. A derivation of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of $S$. The claim gives a derivation of the same contradiction $\bot$ from $\sigma_1^N, \dots, \sigma_k^N$ and $\nu(w_1), \dots, \nu(w_m)$. The formulas $\sigma_i^N$ are sentences, so $w_1$ is free only in $\nu(w_1)$. From $\exists x\, \nu(x)$ we get $\bot$ without the assumption $\nu(w_1)$, by the last rule above. We repeat this for $w_2, \dots, w_m$. So $\bot$ has a derivation from $\sigma_1^N, \dots, \sigma_k^N$ and $\exists x\, \nu(x)$. All of these are theorems of $T$, so $T$ is inconsistent.
+:::
+
+The theorem is mostly used in the other direction: if $T$ is consistent, then $S$ is consistent. This also follows from the model existence theorem (@thm:henk-model-existence): in a model of $T$, the elements that satisfy $\nu$ form a model of $S$. The proof above gives more: it computes a contradiction in $T$ from one in $S$.
+
+::: example ex:absm-infinity-independent (The axiom of infinity cannot be proved)
+Let $T$ be ZFC, and let $S$ be ZFC with the axiom of infinity replaced by its negation. Let $N = V_\omega$. ZFC proves that $V_\omega$ is not empty, and it proves $\sigma^{V_\omega}$ for each axiom $\sigma$ of $S$ (@thm:zfc-hf-model). So if ZFC is consistent, then $S$ is consistent. Thus the other axioms of ZFC do not prove the axiom of infinity, unless ZFC is inconsistent.
+:::
+
+In Chapter 2, $N$ is the constructible universe $\mathbf{L}$. That class is of the following kind.
+
+::: definition def:absm-inner-model (Inner model)
+An **inner model** is a transitive class $N$ with $\mathbf{Ord} \subseteq N$ such that each axiom of ZF is true in $N$.
+:::
+
+"Each axiom of ZF is true in $N$" is a schema here. The smallest inner model is $\mathbf{L}$, as Section 2.5 proves, and the largest one is $\mathbf{V}$. Inner models cannot be used for the negation of CH. If $\mathbf{V} = \mathbf{L}$, then $\mathbf{V}$ is the only inner model, and CH is true in it. For the negation of CH we shall extend a countable set.
+
+::: check chk:absm-relativization
+1. Write out $\varphi^M$ for the formula $\varphi$: $\exists y\, \forall z\, (z \in y \leftrightarrow z \subseteq x)$. Write out the sign $\subseteq$ first.
+2. Is "there is an empty set" true in the set $M = \{1, \{1\}\}$?
+3. Which hypothesis of @thm:absm-relative-consistency fails for the class $N = \emptyset$? Which of the relativized axioms are true for this $N$?
+:::

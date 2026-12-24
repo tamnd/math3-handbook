@@ -1,7 +1,7 @@
 ---
 title: "Bảng đặc trưng của các nhóm nhỏ"
 source: content/A8-representations-of-finite-groups/04-character-tables/04-ctab-small.md
-source_hash: "8fa73faa"
+source_hash: "14a62535"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $G = C_n = \langle g \rangle$ và $\zeta = e^{2\pi i/n}$. Mỗi lớp có m�
 
 Với tích của hai nhóm, bảng là tích của các bảng. Với các đặc trưng $\chi$ của $G$ và $\psi$ của $H$, gọi $\chi \times \psi$ là hàm $(g, h) \mapsto \chi(g)\psi(h)$ trên $G \times H$.
 
-::: proposition prop:ctab-direct-product (Tích trực tiếp)
+::: proposition prop:ctab-direct-product (Tích trực tiếp) {lean="none: chứng minh cần việc các tích của các đặc trưng bất khả quy của hai nhóm là tất cả các đặc trưng bất khả quy của tích trực tiếp, điều này được để lại cho một lượt sau"}
 Các đặc trưng bất khả quy của $G \times H$ là các $\chi \times \psi$ với $\chi \in \operatorname{Irr}(G)$ và $\psi \in \operatorname{Irr}(H)$, và chúng đôi một phân biệt.
 :::
 
@@ -47,7 +47,7 @@ Bên trái: bảng của $D_5$, với các lớp $1$, $\{r, r^4\}$, $\{r^2, r^3\
 
 Các nhóm $D_4$ và $Q_8$ là hai nhóm cấp $8$ không abel (@thm:cls-order-eight). Bảng của chúng giống nhau.
 
-::: proposition prop:ctab-d4-q8 (D4 và Q8 có chung một bảng)
+::: proposition prop:ctab-d4-q8 (D4 và Q8 có chung một bảng) {lean="none: phát biểu là một phép tính với một bảng đặc trưng cụ thể, được để lại cho một lượt sau"}
 Các nhóm $D_4$ và $Q_8$ không đẳng cấu. Với phép tương ứng $1 \leftrightarrow 1$, $r^2 \leftrightarrow -1$, $r \leftrightarrow i$, $s \leftrightarrow j$, $rs \leftrightarrow k$ giữa các đại diện lớp, bảng đặc trưng của chúng bằng nhau.
 :::
 

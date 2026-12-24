@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ands-mertens.py in Vietnamese.
+alt:
+  t3-ands-mertens: "Một đường cong lởm chởm trên một trục lôgarit từ 2 đến một triệu. Đường cong bắt đầu ở độ cao 0.87 tại x = 2, nhảy lên tại mỗi số nguyên tố và giảm giữa các số nguyên tố. Từ x = 100 trở đi, đường cong ở gần đường thẳng nằm ngang nét đứt tại độ cao 0.26149, và luôn ở phía trên đường thẳng này."

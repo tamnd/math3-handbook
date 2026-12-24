@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-ands-opening.py in Vietnamese.
+alt:
+  t3-ands-opening: "Các chấm cho số ước của n, với n từ 1 đến 200. Nhiều chấm nằm ở độ cao 2, đó là các số nguyên tố. Các chấm khác nhảy lên cao, tới 18 tại n = 180. Một đường nét liền là trung bình của 41 giá trị cạnh nhau. Đường này tăng chậm từ khoảng 4 đến khoảng 6.7. Một đường cong nét đứt, log x cộng hai lần hằng số Euler, chạy sát đường nét liền."

@@ -16,7 +16,7 @@ In issue 14576, a proof of `False` with no axioms was found while a claimed proo
 
 The attribute `implemented_by` tells the compiler to run one function in place of another. The kernel sees the definition, and the compiled code runs the other function, which the kernel never compares with it. This matters for a proof only when it runs compiled code, as `native_decide` does.
 
-::: proposition prop:lkern-native-decide (`native_decide` adds an axiom)
+::: proposition prop:lkern-native-decide (`native_decide` adds an axiom) {lean="none: the statement is about the axioms that a tactic adds, which a statement in Lean cannot express"}
 In Lean 4.36.0, let `c` be a theorem whose statement $p$ has a `Decidable` instance and is proved by `native_decide`. The tactic compiles `decide p`, runs it, and if the result is `true`, adds the axiom `c._native.native_decide.ax_1_1 : decide p = true` and proves $p$ by `of_decide_eq_true` applied to it. So `#print axioms c` lists this axiom.
 :::
 
@@ -42,7 +42,7 @@ The layers of trust in a proof checked by Lean, from the hardware at the bottom 
 
 Last, the rules may be wrong: a kernel with no bug could still accept a proof of `False` if the type theory proves it. Carneiro set out the type theory of Lean 3 in full and proved the following [@carneiro2019].
 
-::: theorem thm:lkern-carneiro (The type theory of Lean, after Carneiro)
+::: theorem thm:lkern-carneiro (The type theory of Lean, after Carneiro) {lean="none: the statement needs the set model of Lean and the undecidability of its definitional equality, which are long"}
 For the type theory of Lean 3, with the three axioms:
 
 1. Lean is consistent if ZFC with $n$ inaccessible cardinals is consistent for each $n$ (Corollary 6.8);

@@ -1,7 +1,7 @@
 ---
 title: "Hạt nhân và nhóm con chuẩn tắc"
 source: content/A8-representations-of-finite-groups/04-character-tables/03-ctab-kernels.md
-source_hash: "59974a23"
+source_hash: "e230b76b"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $N$ là một nhóm con chuẩn tắc của $G$, và cho $\pi: G \to G/N$ l�
 **Nâng của đặc trưng** $\psi$ của $G/N$ lên $G$ là đặc trưng $\tilde{\chi} = \psi \circ \pi$, với $\tilde{\chi}(g) = \psi(gN)$.
 :::
 
-::: proposition prop:ctab-lift (Phép nâng là một song ánh)
+::: proposition prop:ctab-lift (Phép nâng là một song ánh) {lean="none: chứng minh cần việc một biểu diễn của G/N là bất khả quy đúng khi phép nâng của nó lên G là bất khả quy, điều này được để lại cho một lượt sau"}
 Ánh xạ $\psi \mapsto \psi \circ \pi$ là một song ánh từ $\operatorname{Irr}(G/N)$ lên tập các $\chi \in \operatorname{Irr}(G)$ với $N \subseteq \ker\chi$. Nó giữ nguyên các bậc.
 :::
 
@@ -50,7 +50,7 @@ Vậy bảng của $G/N$ nằm bên trong bảng của $G$. Các hàng của nó
 
 ## Nhóm con chuẩn tắc từ bảng
 
-::: theorem thm:ctab-normal-subgroups (Nhóm con chuẩn tắc từ bảng)
+::: theorem thm:ctab-normal-subgroups (Nhóm con chuẩn tắc từ bảng) {lean="none: chứng minh cần việc giao các hạt nhân của các đặc trưng bất khả quy là nhóm con tầm thường, điều này dựa vào phân tích biểu diễn chính quy và được để lại cho một lượt sau"}
 Các nhóm con chuẩn tắc của $G$ đúng là các giao $\bigcap_{\chi \in S}\ker\chi$ với các tập con $S \subseteq \operatorname{Irr}(G)$, trong đó giao rỗng được quy ước bằng $G$.
 :::
 
@@ -64,7 +64,7 @@ Bảng cho mỗi hạt nhân dưới dạng một hợp của các lớp, nên n
 Các nhóm con chuẩn tắc của $S_4$ từ bảng. Mỗi đặc trưng chỉ tới hạt nhân của nó: $1$ tới $S_4$, $\operatorname{sgn}$ tới $A_4$, $\chi_2$ tới $V_4$, và các đặc trưng trung thành $\chi_3$ và $\chi_3'$ tới $1$. Các giao không cho gì mới, nên $1 \subset V_4 \subset A_4 \subset S_4$ là tất cả các nhóm con chuẩn tắc, với các cấp $1, 4, 12, 24$.
 :::
 
-::: corollary cor:ctab-simple (Tính đơn từ bảng)
+::: corollary cor:ctab-simple (Tính đơn từ bảng) {lean="none: chứng minh cần việc giao các hạt nhân của các đặc trưng bất khả quy là nhóm con tầm thường, điều này dựa vào phân tích biểu diễn chính quy và được để lại cho một lượt sau"}
 Một nhóm $G \ne 1$ là đơn đúng khi mọi đặc trưng bất khả quy khác $1$ đều trung thành, tức là khi $\chi(g) \ne \chi(1)$ với mọi $\chi \ne 1$ và mọi $g \ne 1$.
 :::
 
@@ -76,7 +76,7 @@ Nếu mọi $\chi \ne 1$ đều trung thành, thì mọi giao của các hạt n
 
 Còn hai nhóm con nữa được đọc từ bảng. Nhóm con thứ nhất dùng các cột.
 
-::: proposition prop:ctab-centre (Tâm từ bảng)
+::: proposition prop:ctab-centre (Tâm từ bảng) {lean="none: chứng minh cần việc giao các hạt nhân của các đặc trưng bất khả quy là nhóm con tầm thường, điều này dựa vào phân tích biểu diễn chính quy và được để lại cho một lượt sau"}
 Một phần tử $g$ thuộc $Z(G)$ đúng khi $|\chi(g)| = \chi(1)$ với mọi $\chi \in \operatorname{Irr}(G)$.
 :::
 
@@ -88,7 +88,7 @@ Dấu bằng xảy ra đúng khi $|\chi(g)| = \chi(1)$ với mọi $\chi$. Nó c
 
 Tâm cũng là hợp của các lớp có cỡ $1$, và cỡ các lớp đến từ các cột. Mệnh đề nói nhiều hơn thế: nếu $g$ nằm trong tâm, thì $\rho(g)$ là một vô hướng với mọi biểu diễn bất khả quy $\rho$, đó là @cor:rgal-center-scalar.
 
-::: proposition prop:ctab-derived (Nhóm con dẫn xuất từ bảng)
+::: proposition prop:ctab-derived (Nhóm con dẫn xuất từ bảng) {lean="none: chứng minh cần việc giao các hạt nhân của các đặc trưng bất khả quy là nhóm con tầm thường, điều này dựa vào phân tích biểu diễn chính quy và được để lại cho một lượt sau"}
 Nhóm con dẫn xuất là $G' = \bigcap_{\chi(1) = 1}\ker\chi$, giao lấy trên các đặc trưng tuyến tính. Chỉ số $|G : G'|$ là số các đặc trưng tuyến tính.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Đặc trưng Euler và Gauss-Bonnet
 source: content/G4-manifolds/10-de-rham/08-drc-link-g3.md
-source_hash: "c1d1758c"
+source_hash: "912fe1a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ G3 đã định nghĩa đặc trưng Euler của một mặt compact là $V - E 
 
 ## Hai đặc trưng Euler {#sec:drc-link-g3-euler link=G3}
 
-::: proposition prop:drc-euler (Hai đặc trưng Euler trùng nhau)
+::: proposition prop:drc-euler (Hai đặc trưng Euler trùng nhau) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $S$ là một mặt compact với một phép tam giác phân $\mathcal{T}$ có $V$ đỉnh, $E$ cạnh và $F$ mặt. Khi đó
 $$ V - E + F = b_0(S) - b_1(S) + b_2(S) = \chi(S) . $$ {#eq:drc-euler}
 :::

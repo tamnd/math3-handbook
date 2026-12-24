@@ -1,7 +1,7 @@
 ---
 title: "Tính không phân biệt chứng minh và phép khử đơn tử"
 source: content/F7-type-theory/10-universes/06-univ-irrelevance.md
-source_hash: "9396c9f3"
+source_hash: "dff75969"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Vậy `False` (không có hàm tạo), `True`, `And` (hai chứng minh), `Eq` (k
 Những mệnh đề quy nạp nào khử vào `Type`. Mỗi hàng cho một mệnh đề, số hàm tạo của nó, các đối số của hàm tạo là dữ liệu chứ không phải chỉ số, và kết luận. Năm hàng đầu, màu xanh lam, khử vào mọi loại. Bốn hàng cuối, màu cam, chỉ khử vào `Prop`.
 :::
 
-::: theorem thm:univ-subsingleton (Phép khử đơn tử là an toàn)
+::: theorem thm:univ-subsingleton (Phép khử đơn tử là an toàn) {lean="none: các hạng thức và đẳng thức định nghĩa của các mệnh đề quy nạp không được định nghĩa trong Lean"}
 Cho một mệnh đề quy nạp $T$ cho phép phép khử đơn tử, với một hàm tạo $c$. Nếu $c\,\vec{a}$ và $c\,\vec{b}$ có cùng kiểu $T\,\vec{p}\,\vec{\imath}$ thì $a_k \equiv b_k$ với mỗi $k$. Vậy các kết quả rút gọn ι của $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ và của $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ bằng nhau theo định nghĩa.
 :::
 

@@ -36,7 +36,7 @@ $$ \operatorname{Ind}_H^G \psi(g) = \frac{1}{|H|}\sum_{x \in G}\psi^{\circ}(x^{-
 If $\psi$ is a character of $H$, then $\operatorname{Ind}_H^G\psi$ is called the **induced character**.
 :::
 
-::: theorem thm:indr-induced-character (The character of an induced representation)
+::: theorem thm:indr-induced-character (The character of an induced representation) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 Let $W$ be a representation of $H$ with the character $\psi$.
 
 1. The representation $\operatorname{Ind}_H^G W$ has the character $\operatorname{Ind}_H^G \psi$.
@@ -95,7 +95,7 @@ Here `in[x]` is the index in $H$ of $x \in G$, or $-1$ when $x \notin H$. The co
 
 ## Induction in steps
 
-::: proposition prop:indr-transitivity (Induction in steps)
+::: proposition prop:indr-transitivity (Induction in steps) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 Let $K \le H \le G$, and let $\varphi$ be a class function on $K$. Then $\operatorname{Ind}_H^G\operatorname{Ind}_K^H\varphi = \operatorname{Ind}_K^G\varphi$.
 :::
 
@@ -111,7 +111,7 @@ The modules agree too: $\mathbb{C}[G] \otimes_{\mathbb{C}[H]}(\mathbb{C}[H] \oti
 
 ## The trivial character
 
-::: proposition prop:indr-induced-perm (Inducing the trivial character)
+::: proposition prop:indr-induced-perm (Inducing the trivial character) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 The representation $\operatorname{Ind}_H^G 1$ is the permutation representation of $G$ on the set $G/H$ of the left cosets. Its character takes at $g$ the value $|\{xH : gxH = xH\}|$, the number of cosets that $g$ fixes.
 :::
 

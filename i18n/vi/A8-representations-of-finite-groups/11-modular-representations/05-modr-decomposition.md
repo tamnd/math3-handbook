@@ -1,14 +1,14 @@
 ---
 title: "Ma trận phân tích"
 source: content/A8-representations-of-finite-groups/11-modular-representations/05-modr-decomposition.md
-source_hash: "db1d2d8b"
+source_hash: "042cf04d"
 translator: agent
 reviewed_by: ""
 ---
 
 Từ đây trở đi, $k \supseteq F$ là đóng đại số, và $S_1, \dots, S_l$ là các $k[G]$-môđun đơn, với các đặc trưng Brauer $\varphi_1, \dots, \varphi_l$. Theo @thm:modr-number-simples, $l$ là số lớp $p$-chính quy.
 
-::: theorem thm:modr-brauer-basis (Các đặc trưng Brauer là một cơ sở)
+::: theorem thm:modr-brauer-basis (Các đặc trưng Brauer là một cơ sở) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Các hàm $\varphi_1, \dots, \varphi_l$ là một cơ sở của không gian các hàm lớp phức trên các phần tử $p$-chính quy của $G$.
 :::
 
@@ -20,7 +20,7 @@ Chứng minh dựa trên @thm:modr-brauer-nesbitt, mà ta chưa chứng minh.
 
 ## Ma trận D
 
-::: definition def:modr-decomposition (Ma trận phân tích)
+::: definition def:modr-decomposition (Ma trận phân tích) {lean="none: định nghĩa đếm các nhân tử hợp thành của một phép rút gọn modulo p, mà Mathlib chưa có các số đếm như vậy cho biểu diễn, nên định nghĩa được để lại cho một lượt sau"}
 Với $\chi \in \operatorname{Irr}(G)$, cho $d_{\chi j}$ là số lần $S_j$ là một nhân tử hợp thành của một rút gọn của $\chi$ modulo $p$. Khi đó **ma trận phân tích** của $G$ tại $p$ là $D = (d_{\chi j})$, với một hàng cho mỗi $\chi$ và một cột cho mỗi $S_j$.
 :::
 
@@ -64,7 +64,7 @@ for d := 1; d <= m; d++ {
 
 Chương trình từ chối một lớp khi một $\Phi_d$ nào đó khả quy modulo $p$, như $\Phi_7$ modulo $2$. Với các nhóm dưới đây, điều này không xảy ra.
 
-::: proposition prop:modr-small (Các ma trận phân tích nhỏ)
+::: proposition prop:modr-small (Các ma trận phân tích nhỏ) {lean="none: phát biểu là một phép tính với một bảng đặc trưng cụ thể, được để lại cho một lượt sau"}
 Với các đặc trưng xếp theo thứ tự $1, \operatorname{sgn}, \chi_2$ cho $S_3$ và $1, \operatorname{sgn}, \chi_2, \chi_3, \chi_3'$ cho $S_4$, như ở Chương 4, các ma trận là
 $$ D_{S_3, 2} = \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad D_{S_3, 3} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{pmatrix}, \quad D_{S_4, 2} = \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \\ 1 & 1 \\ 1 & 1 \end{pmatrix}, $$
 và $D_{S_4, 3}$ có các hàng $(1, 0, 0, 0)$, $(0, 1, 0, 0)$, $(1, 1, 0, 0)$, $(0, 0, 1, 0)$ và $(0, 0, 0, 1)$.
@@ -80,7 +80,7 @@ Các phép kiểm thử của gói tìm ra các ma trận này, và các ma tr�
 Các ma trận phân tích của $S_4$ tại $p = 2$ và $p = 3$, vẽ thành lưới ô. Một hàng là một đặc trưng, một cột là một môđun đơn, và một ô được tô là một phần tử bằng $1$.
 :::
 
-::: corollary cor:modr-coprime (Trường hợp nguyên tố cùng nhau)
+::: corollary cor:modr-coprime (Trường hợp nguyên tố cùng nhau) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Nếu $p \nmid |G|$ thì rút gọn của mỗi $\chi \in \operatorname{Irr}(G)$ là đơn, và $\chi \mapsto \bar\chi$ là một song ánh lên tập các môđun đơn. Vậy $D$ là ma trận đơn vị, với một thứ tự thích hợp của các cột.
 :::
 

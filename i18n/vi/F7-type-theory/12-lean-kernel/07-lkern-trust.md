@@ -1,7 +1,7 @@
 ---
 title: Những gì vẫn có thể sai
 source: content/F7-type-theory/12-lean-kernel/07-lkern-trust.md
-source_hash: "00c6b884"
+source_hash: "1f3f0a5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Trong issue 14576, một chứng minh của `False` không dùng tiên đề nà
 
 Thuộc tính `implemented_by` bảo trình biên dịch chạy một hàm thay cho một hàm khác. Nhân kiểm tra thấy định nghĩa, còn mã đã biên dịch chạy hàm kia, mà nhân kiểm tra không bao giờ so sánh với nó. Điều này chỉ quan trọng với một chứng minh khi chứng minh đó chạy mã đã biên dịch, như `native_decide` làm.
 
-::: proposition prop:lkern-native-decide (`native_decide` thêm một tiên đề)
+::: proposition prop:lkern-native-decide (`native_decide` thêm một tiên đề) {lean="none: phát biểu nói về các tiên đề mà một tactic thêm vào, điều mà một phát biểu trong Lean không diễn đạt được"}
 Trong Lean 4.36.0, cho `c` là một định lý mà phát biểu $p$ của nó có một thể hiện `Decidable` và được chứng minh bằng `native_decide`. Chiến thuật này biên dịch `decide p`, chạy nó, và nếu kết quả là `true`, thêm tiên đề `c._native.native_decide.ax_1_1 : decide p = true` và chứng minh $p$ bằng `of_decide_eq_true` áp dụng vào tiên đề đó. Vậy `#print axioms c` liệt kê tiên đề này.
 :::
 
@@ -46,7 +46,7 @@ Các tầng tin cậy trong một chứng minh được Lean kiểm tra, từ ph
 
 Cuối cùng, các quy tắc có thể sai: một nhân kiểm tra không có lỗi nào vẫn có thể chấp nhận một chứng minh của `False` nếu lý thuyết kiểu chứng minh được nó. Carneiro đã trình bày đầy đủ lý thuyết kiểu của Lean 3 và chứng minh điều sau [@carneiro2019].
 
-::: theorem thm:lkern-carneiro (Lý thuyết kiểu của Lean, theo Carneiro)
+::: theorem thm:lkern-carneiro (Lý thuyết kiểu của Lean, theo Carneiro) {lean="none: phát biểu cần mô hình tập hợp của Lean và tính không quyết định được của đẳng thức định nghĩa, những việc dài"}
 Với lý thuyết kiểu của Lean 3, cùng với ba tiên đề:
 
 1. Lean là phi mâu thuẫn nếu ZFC với $n$ bản số không đạt tới được là phi mâu thuẫn với mỗi $n$ (Hệ quả 6.8);

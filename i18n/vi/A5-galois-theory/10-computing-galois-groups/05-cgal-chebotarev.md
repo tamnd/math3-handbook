@@ -1,14 +1,14 @@
 ---
 title: Đếm các số nguyên tố
 source: content/A5-galois-theory/10-computing-galois-groups/05-cgal-chebotarev.md
-source_hash: "8d5ed23a"
+source_hash: "e8030d64"
 translator: agent
 reviewed_by: ""
 ---
 
 Định lý Dedekind cho biết những kiểu chu trình nào có thể xuất hiện làm mẫu. Định lý tiếp theo, **định lý mật độ Chebotarev**, cho biết mỗi kiểu xuất hiện thường xuyên đến mức nào. Với một tập $S$ các số nguyên tố, *mật độ* của nó là giới hạn, nếu tồn tại, của tỉ lệ các số nguyên tố $p \leq X$ nằm trong $S$, khi $X \to \infty$.
 
-::: theorem thm:cgal-chebotarev (Định lý mật độ Chebotarev)
+::: theorem thm:cgal-chebotarev (Định lý mật độ Chebotarev) {lean="none: định lý mật độ Chebotarev không có trong Mathlib, và chứng minh của nó vượt ra ngoài tập này"}
 Cho $f \in \mathbb{Z}[x]$ monic và tách được, với nhóm $G$ trên $\mathbb{Q}$, và cho $C$ là một lớp liên hợp của $G$. Khi đó các số nguyên tố $p \nmid \Delta(f)$ có lớp Frobenius là $C$ có mật độ $\lvert C\rvert / \lvert G\rvert$.
 :::
 
@@ -16,7 +16,7 @@ Ta không chứng minh định lý này. Chứng minh của nó dùng giải tí
 
 Một mẫu chỉ thấy kiểu chu trình của lớp Frobenius, và một kiểu chu trình có thể chứa nhiều lớp của $G$. Cộng trên các lớp đó, ta được một dạng thô hơn. Dạng này đã suy ra từ định lý mà Frobenius chứng minh năm 1896 [@frobenius1896].
 
-::: corollary cor:cgal-frobenius-density (Mật độ của một mẫu)
+::: corollary cor:cgal-frobenius-density (Mật độ của một mẫu) {lean="none: phát biểu dựa vào định lý mật độ Chebotarev, mà Mathlib không có"}
 Trong bối cảnh của @thm:cgal-chebotarev, cho $\lambda$ là một kiểu chu trình. Các số nguyên tố $p \nmid \Delta(f)$ có mẫu $\lambda$ có mật độ bằng tỉ lệ các phần tử của $G$ có kiểu chu trình $\lambda$. Đặc biệt, mọi kiểu chu trình xuất hiện trong $G$ đều xuất hiện làm mẫu với vô hạn số nguyên tố, và $f$ tách thành các nhân tử tuyến tính modulo một tập các số nguyên tố có mật độ $1/\lvert G\rvert$.
 :::
 

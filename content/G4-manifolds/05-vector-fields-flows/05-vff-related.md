@@ -15,7 +15,7 @@ Let $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$. The differential s
 
 The inclusion $\iota \colon S^2 \to \mathbb{R}^3$ gives a second example. By @prop:vff-restriction, the field $Z = (-y, x, 0)$ of $\mathbb{R}^3$ restricts to a field on $S^2$, and with $d\iota$ as the identification of @prop:sie-tangent-subspace, the two are $\iota$-related.
 
-::: lemma lem:vff-related-functions (Related fields on functions)
+::: lemma lem:vff-related-functions (Related fields on functions) {lean="none: this library has not stated it yet"}
 $X$ and $Y$ are $F$-related exactly when $X(f \circ F) = (Yf) \circ F$ for each $f \in C^\infty(N)$.
 :::
 
@@ -36,7 +36,7 @@ As a map $N \to TN$, $F_*X = dF \circ X \circ F^{-1}$, a composite of smooth map
 
 ## Related fields have related flows
 
-::: proposition prop:vff-related-flows (Related flows)
+::: proposition prop:vff-related-flows (Related flows) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $F \colon M \to N$ be smooth, and let $X$ on $M$ and $Y$ on $N$ be $F$-related, with the flows $\theta$ and $\psi$.
 
 1. If $\gamma$ is an integral curve of $X$, then $F \circ \gamma$ is an integral curve of $Y$.

@@ -48,7 +48,7 @@ So with $X = \emptyset$, the → fragment with a base type $o$ has no closed ter
 
 ## The axioms in the set model
 
-::: proposition prop:tstr-axioms-sound (The axioms of Lean hold in the set model)
+::: proposition prop:tstr-axioms-sound (The axioms of Lean hold in the set model) {lean="none: the set model of Lean is not defined in Lean"}
 In the set model of Lean, the types of `propext`, `Classical.choice` and `Quot.sound` have members. So Lean with the three axioms is consistent if the set model exists.
 :::
 
@@ -68,7 +68,7 @@ With a finite set $X$, the model of the simply typed calculus is finite, and a p
 The model over $X = \{0, 1\}$. Left, the four members of $o \to o$: the two constants, the identity and the swap, each drawn as arrows from $X$ to $X$. Right, the values of the numerals $0$ to $5$ at each of the four functions. The rows of $1$, $3$ and $5$ are equal and have one shade, and the rows of $2$ and $4$ are equal and have another.
 :::
 
-::: algorithm alg:tstr-finite-model (The finite set model)
+::: algorithm alg:tstr-finite-model (The finite set model) {lean="none: the algorithm needs a normalizer for the terms of the arrow fragment and a test of equal values, which are not yet in Lean"}
 Input: a number $k \ge 1$, a context $\Gamma$ and a term $\Gamma \vdash M : A$ of the → fragment. Output: the normal form of $M$, and a check that $M$ and its normal form have the same value.
 
 1. List the members of each type: $X = \{0, \ldots, k - 1\}$ for $o$, and for $A \to B$ every table of values from the list of $A$ to the list of $B$.

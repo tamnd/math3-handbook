@@ -1,7 +1,7 @@
 ---
 title: "Đếm căn bậc hai"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/04-fsi-square-roots.md
-source_hash: "9860dc8b"
+source_hash: "6ed04136"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Với $g \in G$, gọi $r(g)$ là số các $x \in G$ với $x^2 = g$. Khi đó $r(1) - 1$ là số phần tử cấp $2$. Frobenius và Schur phát hiện rằng các chỉ số cho ta $r$ [@frobeniusschur1906].
 
-::: theorem thm:fsi-square-roots (Đếm căn bậc hai)
+::: theorem thm:fsi-square-roots (Đếm căn bậc hai) {lean="none: chứng minh dựa vào định lý chỉ số Frobenius-Schur cho biết kiểu của đặc trưng, định lý này được để lại cho một lượt sau"}
 Với mỗi $g \in G$,
 $$ r(g) = \sum_{\chi \in \operatorname{Irr}(G)} \nu(\chi)\,\chi(g). $$
 :::
@@ -56,7 +56,7 @@ Với mười một nhóm của cuốn sách, phép kiểm thử thấy hai vế
 
 Mục 8.6 đã thấy rằng $\sum_\lambda f^\lambda$ bằng $1, 2, 4, 10, 26$ với $n = 1, \dots, 5$, trong đó $f^\lambda$ là số đường đi tới $\lambda$ trong dàn Young (@sec:symr-lattice). Mục này dùng hai sự kiện từ Chương 9. Theo @cor:ytab-rational, mọi đặc trưng bất khả quy của $S_n$ là đặc trưng của một biểu diễn trên $\mathbb{Q}$. Theo @cor:ytab-dimension, $\chi^\lambda(1) = f^\lambda$.
 
-::: corollary cor:fsi-symmetric-involutions (Phép đối hợp và dàn Young)
+::: corollary cor:fsi-symmetric-involutions (Phép đối hợp và dàn Young) {lean="none: chứng minh dựa vào định lý chỉ số Frobenius-Schur cho biết kiểu của đặc trưng, định lý này được để lại cho một lượt sau"}
 Số hoán vị $\sigma \in S_n$ với $\sigma^2 = 1$ là $\sum_\lambda f^\lambda$, với tổng lấy trên các phân hoạch $\lambda$ của $n$.
 :::
 

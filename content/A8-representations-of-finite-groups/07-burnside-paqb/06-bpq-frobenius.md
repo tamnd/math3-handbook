@@ -34,7 +34,7 @@ Let $G$ be a Frobenius group with the complement $H$ and the kernel $N$, and let
 $$ |N| = |G| - n(|H| - 1) = n . $$
 So $|N||H| = |G|$, and $N \cap H = 1$. But it is not clear that $N$ is closed under products.
 
-::: theorem thm:bpq-frobenius-kernel (Frobenius's theorem)
+::: theorem thm:bpq-frobenius-kernel (Frobenius's theorem) {lean="none: Frobenius's theorem on the kernel is not in Mathlib, and its proof by characters is long and left to a later pass"}
 The kernel $N$ of a Frobenius group $G$ with complement $H$ is a normal subgroup, with $G = NH$ and $N \cap H = 1$.
 :::
 

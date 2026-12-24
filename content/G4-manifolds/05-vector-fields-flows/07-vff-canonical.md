@@ -4,7 +4,7 @@ title: Canonical form near a regular point
 
 A point $p$ with $X_p \ne 0$ is a regular point of the field $X$, and a point with $X_p = 0$ is a singular point. Near a regular point every field looks the same: after a change of chart it is the constant field $\partial/\partial x^1$. The integral curves become the parallel lines $x^2, \dots, x^n$ constant, as in @fig:vff-flow-box.
 
-::: theorem thm:vff-flow-box (The flow box theorem)
+::: theorem thm:vff-flow-box (The flow box theorem) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 Let $X$ be a smooth vector field on $M$ and $p \in M$ with $X_p \ne 0$. There is a smooth chart $(U, (x^i))$ at $p$ in which $X = \partial/\partial x^1$ on $U$.
 :::
 

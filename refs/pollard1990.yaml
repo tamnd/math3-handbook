@@ -1,0 +1,10 @@
+key: pollard1990
+type: book
+authors: [David Pollard]
+title: "Empirical Processes: Theory and Applications"
+publisher: Institute of Mathematical Statistics and American Statistical Association
+year: 1990
+doi: 10.1214/cbms/1462061091
+isbn: 978-0-940600-16-4
+open: false
+note: Volume 2 of the NSF-CBMS Regional Conference Series in Probability and Statistics. Uses chaining with random entropy numbers of the class on a sample.

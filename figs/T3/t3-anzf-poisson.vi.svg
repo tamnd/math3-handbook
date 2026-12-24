@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="126.33pt" viewBox="0 0 374.29 126.33">
-<!-- figure t3-anzf-poisson from figs/T3/t3-anzf-poisson.py, function poisson; no label -->
-<metadata id="m3-figure">{"name": "t3-anzf-poisson", "source": "figs/T3/t3-anzf-poisson.py", "function": "poisson", "labels": [], "sha256": "a9d46039d279ccab5f2083464a0ff3e9570de0219a8836d1b2dcafe7ae937b89", "alt": "Two plots for x from -1 to 2. Left: narrow bells with height 1 at the integers and a thick curve through their tops, their sum. Right: the same thick curve, a horizontal dotted line at height one half, a dashed cosine wave that is a little below the curve at the integers, and a thin curve that lies on the thick one."}</metadata>
+<!-- figure t3-anzf-poisson from figs/T3/t3-anzf-poisson.py, function poisson; fig:anzf-poisson -->
+<metadata id="m3-figure">{"name": "t3-anzf-poisson", "source": "figs/T3/t3-anzf-poisson.py", "function": "poisson", "labels": ["fig:anzf-poisson"], "sha256": "a9d46039d279ccab5f2083464a0ff3e9570de0219a8836d1b2dcafe7ae937b89", "alt": "Hai đồ thị với x từ -1 đến 2. Bên trái: các đường hình chuông hẹp có độ cao 1 tại các số nguyên, và một đường cong đậm đi qua các đỉnh của chúng, đó là tổng của các đường hình chuông. Bên phải: cũng đường cong đậm đó, một đường thẳng nằm ngang chấm chấm ở độ cao một phần hai, một sóng cosin nét đứt nằm thấp hơn đường cong đậm một chút tại các số nguyên, và một đường cong mảnh nằm trùng lên đường cong đậm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

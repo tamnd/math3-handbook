@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.97pt" height="169.29pt" viewBox="0 0 343.97 169.29">
 <!-- figure t3-anrh-short from figs/T3/t3-anrh-short.py, function short; fig:anrh-short -->
-<metadata id="m3-figure">{"name": "t3-anrh-short", "source": "figs/T3/t3-anrh-short.py", "function": "short", "labels": ["fig:anrh-short"], "sha256": "6467e514104409f66e6de5bfa8dcca23d4dbcf5bbd195a4bbb69f6f24967c992", "alt": "A falling staircase over the years from 1930 to 2030. The steps are at 0.75 in 1936, 0.625 in 1937, 0.583 in 1972 and 0.567 in 2026, each with a dot and a name. A dashed line at one half lies below all of them."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-short", "source": "figs/T3/t3-anrh-short.py", "function": "short", "labels": ["fig:anrh-short"], "sha256": "6467e514104409f66e6de5bfa8dcca23d4dbcf5bbd195a4bbb69f6f24967c992", "alt": "Một đường bậc thang đi xuống theo các năm từ 1930 đến 2030. Các bậc nằm ở 0.75 vào năm 1936, 0.625 vào năm 1937, 0.583 vào năm 1972 và 0.567 vào năm 2026, mỗi bậc có một chấm và một tên. Một đường thẳng nét đứt ở một phần hai nằm dưới tất cả các bậc này."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

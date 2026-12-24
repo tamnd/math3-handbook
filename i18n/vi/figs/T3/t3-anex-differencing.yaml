@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anex-differencing.py in Vietnamese.
+alt:
+  t3-anex-differencing: "Một hình vuông gồm 9 nhân 9 điểm với các tọa độ n và n + h. Các đường thẳng mảnh song song nối các điểm của từng đường chéo. Sáu điểm của đường chéo h = 3, từ (1, 4) đến (6, 9), có màu đen và lớn hơn. Các điểm khác có màu xám."

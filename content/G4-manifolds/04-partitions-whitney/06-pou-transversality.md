@@ -40,7 +40,7 @@ The $x$-axis $Z$ and the parabola $M_c$: $y = x^2 - c$. (a) For $c = 0.6$ the tw
 
 Chapter 3 proved that the preimage of a regular value is a submanifold (@thm:sie-regular-level-set). By example 1, a regular value is a point to which the map is transverse. The theorem extends from points to submanifolds.
 
-::: proposition prop:pou-transversality (Preimages under transverse maps)
+::: proposition prop:pou-transversality (Preimages under transverse maps) {lean="none: the proof needs the theorem on regular level sets, which this library has not stated yet"}
 Let $F \colon M \to N$ be smooth and transverse to an embedded submanifold $Z \subseteq N$ of codimension $k$. Then $F^{-1}(Z)$ is an embedded submanifold of $M$ of codimension $k$, or empty. Its tangent space at $p$ is $dF_p^{-1}\big( T_{F(p)}Z \big)$.
 :::
 
@@ -58,7 +58,7 @@ Two transverse submanifolds $M, Z \subseteq N$ meet in a submanifold of dimensio
 
 Transversality fails only by accident, and a small change of the map removes the accident. The tool is Sard's theorem, applied to a family of maps.
 
-::: proposition prop:pou-parametric (Transversality in families)
+::: proposition prop:pou-parametric (Transversality in families) {lean="none: the proof needs Sard's theorem for manifolds, which Mathlib does not have"}
 Let $S$ be a smooth manifold, the space of parameters, and let $F \colon M \times S \to N$ be smooth and transverse to an embedded submanifold $Z \subseteq N$. Then for all $s \in S$ outside a set of measure zero, the map $F_s = F(\cdot, s) \colon M \to N$ is transverse to $Z$.
 :::
 
@@ -76,7 +76,7 @@ The proposition applies when $F$ is a submersion, since a submersion is transver
 
 Continuous maps and continuous homotopies can be replaced by smooth ones. We state the result and refer to Lee for the proof, which glues local approximations with a partition of unity.
 
-::: proposition prop:pou-approximation (Whitney approximation)
+::: proposition prop:pou-approximation (Whitney approximation) {lean="none: the proof is long and is left to a later pass"}
 Let $M$ and $N$ be smooth manifolds.
 
 1. Each continuous map $F \colon M \to N$ is homotopic to a smooth map.

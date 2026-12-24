@@ -1,7 +1,7 @@
 ---
 title: Phân thớ mới từ phân thớ cũ
 source: content/G4-manifolds/06-vector-bundles/04-vbd-constructions.md
-source_hash: "49966683"
+source_hash: "abebb3a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Cho $\nu$ là phân thớ đường con $\{ (p, cp) : p \in S^2, c \in \mathbb{R
 
 Một phân thớ không tầm thường có thể trở thành tầm thường khi ta cộng thêm vào nó một phân thớ tầm thường.
 
-::: proposition prop:vbd-ts2-sum (Phân thớ tiếp xúc của S^2 cộng một đường thẳng)
+::: proposition prop:vbd-ts2-sum (Phân thớ tiếp xúc của S^2 cộng một đường thẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ
 $$ TS^2 \oplus \varepsilon^1 \to S^2 \times \mathbb{R}^3 , \qquad (p, v, c) \mapsto (p, \, v + cp) $$ {#eq:vbd-ts2-sum}
 là một đẳng cấu của các phân thớ vectơ. Vậy $TS^2 \oplus \varepsilon^1$ tầm thường, nhưng $TS^2$ thì không.

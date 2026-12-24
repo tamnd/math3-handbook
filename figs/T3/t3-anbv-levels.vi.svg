@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure t3-anbv-levels from figs/T3/t3-anbv-levels.py, function levels; fig:anbv-levels -->
-<metadata id="m3-figure">{"name": "t3-anbv-levels", "source": "figs/T3/t3-anbv-levels.py", "function": "levels", "labels": ["fig:anbv-levels"], "sha256": "cb077c6d68234737ad8a4fddc37e5e33dfd2e86fa233a9692bb7238b3300eec2", "alt": "A line from 0 to 1. The part up to 1/2 is thick, the part from 1/2 to 4/7 is thick in another colour, and the rest is thin and ends at 1. A short line below enlarges the part near 1/2, with the two points 1/2 and 1/2 + 1/584."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anbv-levels", "source": "figs/T3/t3-anbv-levels.py", "function": "levels", "labels": ["fig:anbv-levels"], "sha256": "cb077c6d68234737ad8a4fddc37e5e33dfd2e86fa233a9692bb7238b3300eec2", "alt": "Một đường thẳng từ 0 đến 1. Phần đến 1/2 là nét đậm, phần từ 1/2 đến 4/7 là nét đậm màu khác, và phần còn lại là nét mảnh, kết thúc tại 1. Một đường ngắn ở bên dưới phóng to phần gần 1/2, với hai điểm 1/2 và 1/2 + 1/584."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

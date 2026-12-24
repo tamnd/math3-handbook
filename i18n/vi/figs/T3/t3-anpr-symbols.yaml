@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpr-symbols.py in Vietnamese.
+alt:
+  t3-anpr-symbols: "Một bảng gồm các ô vuông nhỏ, có 16 cột cho các lớp khả nghịch modulo 60 và ba hàng cho các ký hiệu của -1, 3 và 5. Ô vuông tô đặc nghĩa là ký hiệu bằng 1. Hàng -1 được tô đặc tại 1, 13, 17, 29, 37, 41, 49, 53. Hàng 3 được tô đặc tại 1, 11, 13, 23, 37, 47, 49, 59. Hàng 5 được tô đặc tại 1, 11, 19, 29, 31, 41, 49, 59. Các ô vuông khác đều rỗng."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="86.47pt" viewBox="0 0 378.1 86.47">
 <!-- figure t3-anbv-ranges from figs/T3/t3-anbv-ranges.py, function ranges; fig:anbv-ranges -->
-<metadata id="m3-figure">{"name": "t3-anbv-ranges", "source": "figs/T3/t3-anbv-ranges.py", "function": "ranges", "labels": ["fig:anbv-ranges"], "sha256": "e04ac02914865b00c8dc3bd1b38cc465e67299dc92e4d50987360f77d0f75f0d", "alt": "A line with marks at 1, a power of log x, x to the 1/3 and the root of x. Over the first part stands Siegel and Walfisz, over the second and the third part the mean value, with the lengths U = x to the 1/3 and U = x to the 2/3 over r. The thin line beyond the root of x has the words no gain."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anbv-ranges", "source": "figs/T3/t3-anbv-ranges.py", "function": "ranges", "labels": ["fig:anbv-ranges"], "sha256": "e04ac02914865b00c8dc3bd1b38cc465e67299dc92e4d50987360f77d0f75f0d", "alt": "Một đường thẳng với các mốc tại 1, một lũy thừa của log x, x mũ 1/3 và căn bậc hai của x. Phía trên phần thứ nhất ghi Siegel và Walfisz. Phía trên phần thứ hai và phần thứ ba ghi giá trị trung bình, với các độ dài U = x mũ 1/3 và U = x mũ 2/3 chia cho r. Đường mảnh ở bên kia căn bậc hai của x có dòng chữ “không có lợi”."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

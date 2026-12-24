@@ -1,0 +1,12 @@
+key: blokhuis1984
+type: incollection
+authors: [Aart Blokhuis]
+title: A new upper bound for the cardinality of 2-distance sets in Euclidean space
+booktitle: Convexity and Graph Theory
+series: North-Holland Mathematics Studies
+publisher: North-Holland
+year: 1984
+pages: 65-66
+doi: 10.1016/s0304-0208(08)72809-3
+open: false
+note: The bound (n + 1)(n + 2)/2 for the points of a two-distance set in dimension n.

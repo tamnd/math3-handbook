@@ -1,7 +1,7 @@
 ---
 title: Cầu phương hình tròn
 source: content/A5-galois-theory/03-ruler-compass/05-rcc-circle.md
-source_hash: "9fa0b80f"
+source_hash: "7570d5bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một hình tròn bán kính 1 có diện tích $\pi$. Một hình vuông có c�
 
 Nếu $\sqrt\pi$ dựng được, thì bình phương $\pi$ của nó cũng dựng được, theo @prop:rcc-field. Khi đó, theo @thm:rcc-wantzel, $\pi$ sẽ đại số trên $\mathbb{Q}$. Năm 1882, Ferdinand von Lindemann chứng minh rằng điều đó không đúng [@lindemann1882].
 
-::: proposition prop:rcc-squaring (Không thể cầu phương hình tròn)
+::: proposition prop:rcc-squaring (Không thể cầu phương hình tròn) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Số $\pi$ là siêu việt trên $\mathbb{Q}$ (Lindemann, @thm:cns-lindemann). Vậy $\sqrt\pi$ không dựng được, và không thể cầu phương hình tròn bằng thước và compa.
 :::
 

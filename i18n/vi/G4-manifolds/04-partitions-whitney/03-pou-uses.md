@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng của phân hoạch đơn vị
 source: content/G4-manifolds/04-partitions-whitney/03-pou-uses.md
-source_hash: "42ca4de9"
+source_hash: "99a5ce79"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các tập mở $U$ và $M \setminus A$ phủ $M$. Lấy một phân hoạch đ�
 
 Một hàm trên một tập đóng $A \subseteq M$ là trơn trên $A$ khi mỗi điểm $p \in A$ có một lân cận mở $W_p$ trong $M$ và một hàm trơn trên $W_p$ trùng với $f$ trên $A \cap W_p$. Với một đa tạp con đóng, điều này giống như tính trơn của $f$ như một ánh xạ giữa các đa tạp, nhờ các bản đồ lát cắt của Chương 3.
 
-::: proposition prop:pou-extension (Mở rộng các hàm trơn)
+::: proposition prop:pou-extension (Mở rộng các hàm trơn) {lean="none: thư viện này có các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
 Cho $A \subseteq M$ đóng, $f \colon A \to \mathbb{R}^k$ trơn trên $A$, và $U \supseteq A$ mở. Khi đó có một ánh xạ trơn $F \colon M \to \mathbb{R}^k$ với $F = f$ trên $A$ và $\operatorname{supp} F \subseteq U$.
 :::
 
@@ -46,7 +46,7 @@ Trên một đa tạp compact, mọi hàm liên tục đều là hàm vét cạn
 
 Một hàm vét cạn là một ánh xạ riêng theo nghĩa của G1 (@def:tcpt-proper). Một tập compact $K \subseteq \mathbb{R}$ nằm trong một $(-\infty, c]$ nào đó, nên $f^{-1}(K)$ là một tập con đóng của tập compact $f^{-1}\big( (-\infty, c] \big)$, và nó compact. Chiều ngược lại cần một cận dưới: một hàm riêng bị chặn dưới là một hàm vét cạn. Hàm $x \mapsto x$ trên $\mathbb{R}$ là riêng nhưng không phải là hàm vét cạn, vì $(-\infty, 0]$ không compact. Hàm $x \mapsto e^x$ không riêng, vì nghịch ảnh của $[0, 1]$ là $(-\infty, 0]$.
 
-::: proposition prop:pou-exhaustion (Sự tồn tại của hàm vét cạn)
+::: proposition prop:pou-exhaustion (Sự tồn tại của hàm vét cạn) {lean="none: thư viện này có các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
 Mỗi đa tạp trơn $M$ có một hàm vét cạn trơn $f \colon M \to [1, \infty)$.
 :::
 

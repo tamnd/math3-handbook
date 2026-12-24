@@ -6005,3 +6005,113 @@
     vi: [dừng bị chặn]
   home: F5/14-time/03-pnp-feasible
   prerequisites: [halting-problem, time-complexity]
+# F9 Chapter 1: models of ZFC and absoluteness
+- id: relativization
+  term:
+    en: relativization
+    vi: sự tương đối hóa
+  forms:
+    en: [relativizations, relativized, relativize]
+    vi: [tương đối hóa]
+  home: F9/01-models-absoluteness/02-absm-relativization
+  prerequisites: [zfc]
+- id: inner-model
+  term:
+    en: inner model
+    vi: mô hình trong
+  forms:
+    en: [inner models]
+    vi: [các mô hình trong]
+  home: F9/01-models-absoluteness/02-absm-relativization
+  prerequisites: [relativization, transitive-set]
+- id: hereditary-cardinality
+  term:
+    en: hereditary cardinality
+    vi: bản số di truyền
+  forms:
+    en: [hereditarily countable]
+    vi: [đếm được di truyền]
+  home: F9/01-models-absoluteness/03-absm-axioms
+  prerequisites: [transitive-closure]
+- id: absolute-formula
+  term:
+    en: absolute formula
+    vi: công thức tuyệt đối
+  forms:
+    en: [absolute formulas, absoluteness, upward absolute, downward absolute]
+    vi: [tính tuyệt đối, tuyệt đối đi lên, tuyệt đối đi xuống]
+  home: F9/01-models-absoluteness/04-absm-delta-zero
+  prerequisites: [relativization]
+- id: set-theory-delta-zero-formula
+  term:
+    en: Δ₀ formula of set theory
+    vi: công thức Δ₀ của lý thuyết tập hợp
+  forms:
+    en: [$\Delta_0$ formulas of set theory, $\Delta_0$ formula of set theory, Δ₀ formulas of set theory]
+    vi: [công thức $\Delta_0$ của lý thuyết tập hợp]
+  home: F9/01-models-absoluteness/04-absm-delta-zero
+  prerequisites: [zfc, transitive-set]
+- id: countable-transitive-model
+  term:
+    en: countable transitive model
+    vi: mô hình bắc cầu đếm được
+  forms:
+    en: [countable transitive models]
+    vi: [các mô hình bắc cầu đếm được]
+  home: F9/01-models-absoluteness/07-absm-ctm
+  prerequisites: [relativization, transitive-set, elementary-substructure, mostowski-collapse, zf-reflection-principle]
+# F9 Chapter 2: the constructible universe
+- id: definable-power-set
+  term:
+    en: definable power set
+    vi: tập lũy thừa định nghĩa được
+  forms:
+    en: [definable power sets]
+    vi: [các tập lũy thừa định nghĩa được]
+  home: F9/02-constructible-universe/02-cstr-definable
+  prerequisites: [definable-set, zfc]
+- id: constructible-universe
+  term:
+    en: constructible universe
+    vi: vũ trụ xây dựng được
+  forms:
+    en: [constructible hierarchy, constructible in the sense of Gödel]
+    vi: [phân cấp xây dựng được, xây dựng được theo nghĩa Gödel]
+  home: F9/02-constructible-universe/03-cstr-levels
+  prerequisites: [definable-power-set, transfinite-recursion]
+- id: axiom-of-constructibility
+  term:
+    en: axiom of constructibility
+    vi: tiên đề về tính xây dựng được
+  forms:
+    en: ['$\mathbf{V} = \mathbf{L}$']
+    vi: ['$\mathbf{V} = \mathbf{L}$']
+  home: F9/02-constructible-universe/05-cstr-minimal
+  prerequisites: [constructible-universe, inner-model]
+- id: relative-constructibility
+  term:
+    en: relative constructibility
+    vi: tính xây dựng được tương đối
+  forms:
+    en: [constructible relative to a set]
+    vi: [xây dựng được tương đối với một tập]
+  home: F9/02-constructible-universe/07-cstr-relative
+  prerequisites: [constructible-universe]
+- id: ordinal-definable-set
+  term:
+    en: ordinal definable set
+    vi: tập định nghĩa được từ số thứ tự
+  forms:
+    en: [ordinal definable, ordinal definable sets, definable from ordinals]
+    vi: [định nghĩa được từ số thứ tự, các tập định nghĩa được từ số thứ tự]
+  home: F9/02-constructible-universe/08-cstr-hod
+  prerequisites: [definable-set, zf-reflection-principle]
+- id: hereditarily-ordinal-definable-set
+  term:
+    en: hereditarily ordinal definable set
+    vi: tập định nghĩa được di truyền từ số thứ tự
+  forms:
+    en: [hereditarily ordinal definable, hereditarily ordinal definable sets]
+    vi: [định nghĩa được di truyền từ số thứ tự]
+  home: F9/02-constructible-universe/08-cstr-hod
+  prerequisites: [ordinal-definable-set, inner-model]

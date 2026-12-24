@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.29pt" height="198.07pt" viewBox="0 0 300.29 198.07">
 <!-- figure t3-ands-hyperbola from figs/T3/t3-ands-hyperbola.py, function hyperbola; fig:ands-hyperbola -->
-<metadata id="m3-figure">{"name": "t3-ands-hyperbola", "source": "figs/T3/t3-ands-hyperbola.py", "function": "hyperbola", "labels": ["fig:ands-hyperbola"], "sha256": "857d3cf61aaecd160d6b6a1e0ee863ed3b64ab013e34eae14d9463efb904131d", "alt": "Lattice points (a, b) with positive coordinates under the curve ab = 30, for a and b up to 30. A light vertical strip covers the points with a at most 5, and a light horizontal strip the points with b at most 6. The rectangle where they cross is darker, and its corner (5, 6) lies on the curve. Every point is in a strip."}</metadata>
+<metadata id="m3-figure">{"name": "t3-ands-hyperbola", "source": "figs/T3/t3-ands-hyperbola.py", "function": "hyperbola", "labels": ["fig:ands-hyperbola"], "sha256": "d64b23e5ce2012b2191a116e2e4a7b6929d66a4568cd9c86b6c73e88632ceaee", "alt": "Lattice points (a, b) with positive coordinates on and under the curve ab = 30, for a and b up to 30. A light vertical strip covers the points with a at most 5, and a light horizontal strip the points with b at most 6. The rectangle where they cross is darker, and its corner (5, 6) lies on the curve. Every point is in a strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

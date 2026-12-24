@@ -26,7 +26,7 @@ This is step 3 of @alg:dfm-d.
 
 A second operator with the same three rules is built from $d$ and the interior product.
 
-::: theorem thm:dfm-cartan (Cartan's formula)
+::: theorem thm:dfm-cartan (Cartan's formula) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 For a vector field $X$ and a form $\omega$ on $M$,
 $$ \mathcal{L}_X \omega = d(i_X \omega) + i_X(d\omega) . $$ {#eq:dfm-cartan}
 :::
@@ -63,7 +63,7 @@ For the last step, $dx \wedge dy(v, w) = e_3 \cdot (v \times w)$, and $v \times 
 On $\mathbb{R}^n$ let $\mathrm{vol} = dx^1 \wedge \dots \wedge dx^n$. For a vector field $X$, @eq:dfm-interior-covectors gives
 $$ i_X \mathrm{vol} = \sum_{i=1}^n (-1)^{i-1} X^i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n . $$
 
-::: proposition prop:dfm-divergence-free (Divergence and volume)
+::: proposition prop:dfm-divergence-free (Divergence and volume) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 For a vector field $X$ on an open set of $\mathbb{R}^n$, $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$. So the flow of $X$ keeps the volume form if and only if $\operatorname{div} X = 0$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Mô hình tập hợp
 source: content/F7-type-theory/13-strength/03-tstr-set-model.md
-source_hash: "19c4ec30"
+source_hash: "b0232217"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Vậy với $X = \emptyset$, mảnh → với một kiểu cơ sở $o$ không c
 
 ## Các tiên đề trong mô hình tập hợp
 
-::: proposition prop:tstr-axioms-sound (Các tiên đề của Lean đúng trong mô hình tập hợp)
+::: proposition prop:tstr-axioms-sound (Các tiên đề của Lean đúng trong mô hình tập hợp) {lean="none: Lean không định nghĩa mô hình tập hợp của Lean"}
 Trong mô hình tập hợp của Lean, các kiểu của `propext`, `Classical.choice` và `Quot.sound` có phần tử. Vậy Lean với ba tiên đề này là phi mâu thuẫn nếu mô hình tập hợp tồn tại.
 :::
 
@@ -72,7 +72,7 @@ Với một tập hữu hạn $X$, mô hình của phép tính có kiểu đơn 
 Mô hình trên $X = \{0, 1\}$. Trái, bốn phần tử của $o \to o$: hai hàm hằng, hàm đồng nhất và hàm đổi chỗ, mỗi hàm được vẽ thành các mũi tên từ $X$ tới $X$. Phải, giá trị của các chữ số $0$ tới $5$ tại mỗi hàm trong bốn hàm. Các hàng của $1$, $3$ và $5$ bằng nhau và có cùng một màu tô, còn các hàng của $2$ và $4$ bằng nhau và có một màu tô khác.
 :::
 
-::: algorithm alg:tstr-finite-model (Mô hình tập hợp hữu hạn)
+::: algorithm alg:tstr-finite-model (Mô hình tập hợp hữu hạn) {lean="none: thuật toán cần một bộ chuẩn hóa cho các hạng thức của mảnh mũi tên và một phép thử giá trị bằng nhau, mà Lean chưa có"}
 Đầu vào: một số $k \ge 1$, một ngữ cảnh $\Gamma$ và một hạng thức $\Gamma \vdash M : A$ của mảnh →. Đầu ra: dạng chuẩn tắc của $M$, và một phép kiểm tra rằng $M$ và dạng chuẩn tắc của nó có cùng giá trị.
 
 1. Liệt kê các phần tử của mỗi kiểu: $X = \{0, \ldots, k - 1\}$ cho $o$, và với $A \to B$, mọi bảng giá trị từ danh sách của $A$ vào danh sách của $B$.

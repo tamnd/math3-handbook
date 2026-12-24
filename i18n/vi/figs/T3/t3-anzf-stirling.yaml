@@ -1,3 +1,5 @@
 # The labels of figs/T3/t3-anzf-stirling.py in Vietnamese.
 '(a)~the sector': '(a)~hình quạt'
 '(b)~$|z| \cdot |R(z)|$ on the rays': '(b)~$|z| \cdot |R(z)|$ trên các tia'
+alt:
+  t3-anzf-stirling: "Bên trái: mặt phẳng với một hình quạt được tô màu, chừa ra một góc hẹp quanh nửa trục thực âm, và ba tia đi từ điểm 0 trong hình quạt: sang phải, thẳng lên trên, và lên phía trên bên trái. Bên phải: ba đường cong với |z| từ 0.4 đến 6. Đường nét liền tăng một chút, đường nét đứt giảm một chút, còn đường chấm chấm bắt đầu ở độ cao gấp đôi rồi dao động. Cả ba tiến tới một đường thẳng nằm ngang mảnh ở độ cao một phần mười hai."
