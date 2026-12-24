@@ -1,0 +1,11 @@
+key: isaksenwangxu2023
+type: article
+authors: [Daniel C. Isaksen, Guozhen Wang, Zhouli Xu]
+title: "Stable homotopy groups of spheres: from dimension 0 to 90"
+journal: "Publications mathématiques de l'IHÉS"
+volume: 137
+year: 2023
+pages: 107-243
+doi: 10.1007/s10240-023-00139-1
+open: false
+note: Computes the stable homotopy groups of spheres up to dimension 90 and gives a table of the groups of homotopy spheres.
