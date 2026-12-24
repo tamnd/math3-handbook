@@ -596,7 +596,7 @@ volumes:
     shelf: A
     level: graduate
     budget: 450
-    prerequisites: [A9, A10, G7]
+    prerequisites: [A9, A10, G7, F14]
     msc: ["20G", "14L"]
     status: planned
   - code: A12
