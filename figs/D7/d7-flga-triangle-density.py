@@ -38,7 +38,7 @@ ALT = ("A diagram with the edge density from 0 to 1 on the horizontal axis and t
 def region(c):
     c.polygon(UPPER + LOWER[::-1], fill="accent!12", color="accent!12", width=0.1)
     c.axes(0, 1.04, 0, 1.04, xlabel=r"\rho", ylabel=r"\tau", xticks=[0.5, 2 / 3, 0.75, 1], yticks=[2 / 9, 0.375, 1],
-           xticklabels=[r"\tfrac12", r"\tfrac23", r"\tfrac34", "1"], yticklabels=[r"\tfrac29", r"\tfrac38", "1"])
+           xticklabels=[r"\tfrac12", r"\tfrac23", r"\tfrac34", "1"], yticklabels=[r"\tfrac29", r"\tfrac38", "1"], over=0.04)
     c.curve(UPPER, color="ink", width=1.1)
     c.curve([(0.5 + i / 200, parabola(0.5 + i / 200)) for i in range(101)], color="ink", width=0.8, dash="dashed")
     c.curve(LOWER, color="accent", width=1.4)

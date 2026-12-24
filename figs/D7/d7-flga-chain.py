@@ -16,7 +16,7 @@ T, S, INNER, OUTER = "abcd", "ab", 1.3, 3.0
 assert all((hypot(*p) < INNER - 0.2) == (v in T or v == "r") for v, p in POS.items())
 assert all(hypot(*p) < OUTER - 0.2 for p in POS.values())
 ALT = ("A large circle G with fourteen vertices and some edges. A smaller dashed circle in the middle contains the root r, "
-       "drawn as a square, and four other vertices. Two of these four are filled and labeled S.")
+       "drawn as a square, and four other vertices. The smaller circle has the label T. Two of these four are filled and labeled S.")
 
 
 @figure("d7-flga-chain", size=(4.2, 2.6), aspect="equal", alt=ALT)

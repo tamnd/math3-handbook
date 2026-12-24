@@ -22,7 +22,7 @@ ALT = ("A diagram with the years 1980 to 2030 on the horizontal axis and densiti
 def tetrahedron(c):
     c.axes(1978, 2031, 0.55, 0.68, xlabel="", ylabel="", xticks=[1980, 1990, 2000, 2010, 2020, 2030],
            yticks=[0.55, 0.58, 0.61, 0.64, 0.67], yticklabels=["0.55", "0.58", "0.61", "0.64", "0.67"],
-           origin=(1978, 0.55), zero="")
+           origin=(1978, 0.55), zero="", over=0.006)
     c.segment((1978, LOW), (2031, LOW), color="accent", width=1.1)
     c.label((1983, LOW + 0.008), r"\tfrac59", pos="center", color="accent", size="footnotesize")
     for x, y in PROVED:
