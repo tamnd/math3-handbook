@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ mũ
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "a0b0ce96"
+source_hash: "0b5098da"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **nhóm con một tham số** của một nhóm Lie $G$ là một ánh x�
 
 Tên gọi này có từ truyền thống: nhóm con là ánh xạ, không phải ảnh của nó. Trên $S^1$ các ánh xạ $t \mapsto e^{ict}$ là các nhóm con một tham số, và trên $T^2$ là các ánh xạ $t \mapsto (e^{iat}, e^{ibt})$. Với $b/a$ vô tỉ, ảnh của ánh xạ thứ hai trù mật trong $T^2$ (@prop:sie-dense-line).
 
-::: theorem thm:lgp-exponential (Các nhóm con một tham số)
+::: theorem thm:lgp-exponential (Các nhóm con một tham số) {lean="none: phát biểu dùng đường cong tích phân cực đại, mà thư viện này chưa định nghĩa"}
 Cho $G$ là một nhóm Lie, cho $v \in \mathfrak{g}$, và cho $\gamma_v$ là đường cong tích phân cực đại của $v^L$ với $\gamma_v(0) = e$.
 
 1. Trường $v^L$ là đầy đủ, và dòng của nó là $\theta_t(g) = g \gamma_v(t)$, phép tịnh tiến phải bởi $\gamma_v(t)$.
@@ -28,13 +28,13 @@ Cho $G$ là một nhóm Lie, cho $v \in \mathfrak{g}$, và cho $\gamma_v$ là đ
 
 Dòng của một trường bất biến trái là một phép tịnh tiến phải. Đây không phải là tình cờ: các phép tịnh tiến phải giao hoán với các phép tịnh tiến trái, và các phép tịnh tiến trái là những ánh xạ mà trường không nhận ra.
 
-::: definition def:lgp-exponential (Ánh xạ mũ)
+::: definition def:lgp-exponential (Ánh xạ mũ) {lean="none: Mathlib không có ánh xạ mũ của một nhóm Lie"}
 **Ánh xạ mũ của một nhóm Lie** $G$ là ánh xạ $\exp \colon \mathfrak{g} \to G$, $\exp(v) = \gamma_v(1)$.
 :::
 
 Với $s \in \mathbb{R}$, đường cong $t \mapsto \gamma_v(st)$ là một nhóm con một tham số với vận tốc $sv$ tại $0$. Vậy theo định lý, $\gamma_{sv}(t) = \gamma_v(st)$, và $\exp(tv) = \gamma_v(t)$: các nhóm con một tham số là các đường cong $t \mapsto \exp(tv)$.
 
-::: proposition prop:lgp-exp-local (Các tính chất của ánh xạ mũ)
+::: proposition prop:lgp-exp-local (Các tính chất của ánh xạ mũ) {lean="none: phát biểu dùng ánh xạ mũ của một nhóm Lie, mà thư viện này chưa định nghĩa"}
 1. Ánh xạ $\exp$ trơn, và $d\exp_0 \colon \mathfrak{g} \to T_eG$ là ánh xạ đồng nhất. Vậy $\exp$ biến một lân cận của $0$ trong $\mathfrak{g}$ một cách vi phôi lên một lân cận của $e$.
 2. Nếu $H$ là một nhóm Lie ma trận và $A \in \mathfrak{h}$, thì $\exp(A) = e^A$. Nói riêng, $e^{tA} \in H$ với mọi $t$.
 :::
@@ -50,7 +50,7 @@ Ta viết $\log$ cho nghịch đảo của $\exp$ gần $e$, xác định trên 
 
 Trong $SO(3)$, ánh xạ mũ có một công thức tường minh.
 
-::: proposition prop:lgp-rodrigues (Công thức Rodrigues)
+::: proposition prop:lgp-rodrigues (Công thức Rodrigues) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với một vectơ đơn vị $\mathbf{n}$ và $t \in \mathbb{R}$, với $K = \hat{\mathbf{n}}$,
 $$ \exp(tK) = e^{tK} = I + \sin t \, K + (1 - \cos t) \, K^2 = R(\mathbf{n}, t) . $$ {#eq:lgp-rodrigues}
 Vậy $\exp \colon \mathfrak{so}(3) \to SO(3)$ là toàn ánh, và các nhóm con một tham số của $SO(3)$ là các phép quay $t \mapsto R(\mathbf{n}, ct)$ quanh một trục cố định với tốc độ không đổi $c$.
@@ -74,7 +74,7 @@ Các nhóm con một tham số của $SO(3)$ trong quả cầu bán kính $\pi$ 
 
 Với các nhóm không compact, $\exp$ có thể bỏ sót các phần tử, ngay cả trong một nhóm liên thông.
 
-::: proposition prop:lgp-sl2-not-onto (Ánh xạ mũ của SL(2, R) không là toàn ánh)
+::: proposition prop:lgp-sl2-not-onto (Ánh xạ mũ của SL(2, R) không là toàn ánh) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với mỗi $X \in \mathfrak{sl}(2, \mathbb{R})$, $\operatorname{tr} e^X \ge -2$, và dấu bằng chỉ xảy ra khi $e^X = -I$. Vậy ma trận
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -1/2 \end{pmatrix} \in SL(2, \mathbb{R}) $$
 không là $\exp(X)$ với bất kỳ $X \in \mathfrak{sl}(2, \mathbb{R})$ nào.

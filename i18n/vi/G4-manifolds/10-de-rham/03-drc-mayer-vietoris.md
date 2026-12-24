@@ -1,7 +1,7 @@
 ---
 title: Dãy Mayer-Vietoris
 source: content/G4-manifolds/10-de-rham/03-drc-mayer-vietoris.md
-source_hash: "a3e45b5c"
+source_hash: "0768ef3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $M = U \cup V$ với $U$ và $V$ mở. Phép thu hẹp cho các ánh xạ tu
 $$ 0 \to \Omega^k(M) \xrightarrow{\ \alpha\ } \Omega^k(U) \oplus \Omega^k(V) \xrightarrow{\ \beta\ } \Omega^k(U \cap V) \to 0 , $$ {#eq:drc-short-exact}
 $$ \alpha(\omega) = (\omega|_U, \ \omega|_V), \qquad \beta(\mu, \nu) = \nu|_{U \cap V} - \mu|_{U \cap V} . $$
 
-::: lemma lem:drc-short-exact (Tính khớp)
+::: lemma lem:drc-short-exact (Tính khớp) {lean="none: phát biểu dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Dãy @eq:drc-short-exact là khớp, và $\alpha$ và $\beta$ giao hoán với $d$.
 :::
 
@@ -32,7 +32,7 @@ Cho $\sigma$ là một $k$-dạng đóng trên $U \cap V$. Nâng nó như trong 
 $$ \omega = \begin{cases} d\rho_U \wedge \sigma & \text{trên } U \cap V , \\ 0 & \text{ngoài } U \cap V . \end{cases} $$ {#eq:drc-connecting}
 Thật vậy $d(\rho_U\sigma) = d\rho_U \wedge \sigma$, và $d\rho_U$ bằng $0$ bên ngoài $\operatorname{supp}\rho_U \cap \operatorname{supp}\rho_V \subseteq U \cap V$. Dạng $\omega$ là đóng, vì $\alpha(d\omega) = 0$.
 
-::: definition def:drc-connecting-map (Đồng cấu nối)
+::: definition def:drc-connecting-map (Đồng cấu nối) {lean="none: định nghĩa dùng đối đồng điều de Rham, mà Mathlib không có"}
 Đồng cấu nối của phủ $\{U, V\}$ là ánh xạ tuyến tính $\delta \colon H^k(U \cap V) \to H^{k+1}(M)$ cho bởi $\delta[\sigma] = [\omega]$, với $\omega$ là dạng @eq:drc-connecting.
 :::
 
@@ -40,7 +40,7 @@ Nó là một trường hợp của đồng cấu nối trong đại số đồn
 
 ## Dãy khớp dài
 
-::: theorem thm:drc-mayer-vietoris (Dãy Mayer-Vietoris)
+::: theorem thm:drc-mayer-vietoris (Dãy Mayer-Vietoris) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $M = U \cup V$ với $U$ và $V$ mở. Dãy
 $$ \cdots \to H^k(M) \xrightarrow{\ \alpha^*\ } H^k(U) \oplus H^k(V) \xrightarrow{\ \beta^*\ } H^k(U \cap V) \xrightarrow{\ \delta\ } H^{k+1}(M) \xrightarrow{\ \alpha^*\ } \cdots $$ {#eq:drc-mayer-vietoris}
 là khớp. Nó bắt đầu bằng $0 \to H^0(M)$, và $\alpha^*$, $\beta^*$ là các ánh xạ cảm sinh bởi $\alpha$ và $\beta$.

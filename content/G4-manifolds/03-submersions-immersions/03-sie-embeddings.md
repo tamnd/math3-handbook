@@ -14,7 +14,7 @@ The two conditions are independent. The cusp $t \mapsto (t^2, t^3)$ of @sec:sie-
 
 The figure eight $\beta(t) = (\sin 2t, \sin t)$ of @ex:sie-figure-eight, on the interval $(-\pi, \pi)$, is an injective immersion. Its image $E$ is the full curve, with the origin $\beta(0) = (0, 0)$ as the crossing point. As $t \to \pm\pi$ the point $\beta(t)$ comes back to the origin, along the other branch.
 
-::: proposition prop:sie-figure-eight (The figure eight is not an embedding)
+::: proposition prop:sie-figure-eight (The figure eight is not an embedding) {lean="none: this library has not stated it yet"}
 The injective immersion $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (\sin 2t, \sin t)$, is not a smooth embedding.
 :::
 
@@ -34,7 +34,7 @@ In the figure, each disc about the origin pulls back to three pieces of $(-\pi, 
 
 The torus $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ is a manifold of dimension $2$. A line of irrational slope winds around it and never closes, as @fig:sie-dense-line shows.
 
-::: proposition prop:sie-dense-line (The dense line)
+::: proposition prop:sie-dense-line (The dense line) {lean="none: this library has not stated it yet"}
 Let $\alpha$ be an irrational number and let $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$. Then $\gamma$ is an injective immersion, its image is dense in $T^2$, and $\gamma$ is not a smooth embedding.
 :::
 

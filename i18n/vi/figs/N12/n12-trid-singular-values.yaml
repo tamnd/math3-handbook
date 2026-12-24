@@ -1,0 +1,5 @@
+# The labels of figs/N12/n12-trid-singular-values.py in Vietnamese.
+'(a)~$J$, slope $-1$': '(a)~$J$, hệ số góc $-1$'
+'(b)~$\min(x, y) - xy$, slope $-2$': '(b)~$\min(x, y) - xy$, hệ số góc $-2$'
+alt:
+  n12-trid-singular-values: "Hai phần với cả hai trục theo thang lôgarit, vẽ các giá trị kỳ dị theo k từ 1 đến 100. Bên trái: toán tử Volterra, một đường cong giảm từ khoảng 0.64 xuống khoảng 0.003, có hệ số góc sớm gần bằng -1, với các chấm nằm trên đó. Bên phải: nhân min(x, y) - xy, một đường thẳng có hệ số góc -2 từ khoảng 0.1 xuống khoảng 0.00001, với các chấm nằm trên đó."

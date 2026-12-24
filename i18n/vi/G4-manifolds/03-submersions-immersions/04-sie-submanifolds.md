@@ -1,7 +1,7 @@
 ---
 title: Đa tạp con nhúng
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "cfa58ebe"
+source_hash: "a916e61c"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Các sách khác gọi chúng là đa tạp con chính quy. Tôpô con là một
 
 ## Định lý bản đồ lát cắt
 
-::: theorem thm:sie-slice-chart (Bản đồ lát cắt)
+::: theorem thm:sie-slice-chart (Bản đồ lát cắt) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $M$ là một đa tạp có số chiều $m$, cho $S \subseteq M$, và cho $0 \le k \le m$.
 
 1. Nếu $S$ là một đa tạp con nhúng có số chiều $k$ thì mỗi điểm của $S$ nằm trong miền của một bản đồ lát cắt cho $S$ có số chiều $k$.
@@ -54,7 +54,7 @@ Vậy “đa tạp con nhúng” là một tính chất của tập con, không 
 
 Ảnh của các phép nhúng là các ví dụ cơ bản. Cho $F \colon P \to M$ là một phép nhúng trơn. Khi đó $F(P)$ là một đa tạp con nhúng của $M$, có cùng số chiều với $P$, và $F$ là một vi phôi từ $P$ lên $F(P)$. Để thấy điều này, ta chuyển cấu trúc của $P$ sang $F(P)$ qua phép đồng phôi $F$. Trong cấu trúc này, $F \colon P \to F(P)$ là một vi phôi, và phép bao hàm của $F(P)$ là $F$ hợp với vi phôi ngược, nên nó là một phép dìm và một phép đồng phôi lên ảnh của nó. Theo @thm:sie-proper-embedding, mặt xuyến $X(S^1 \times S^1) \subseteq \mathbb{R}^3$ của @sec:sie-embeddings là một đa tạp con nhúng.
 
-::: proposition prop:sie-graph (Đồ thị là đa tạp con nhúng)
+::: proposition prop:sie-graph (Đồ thị là đa tạp con nhúng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $U \subseteq \mathbb{R}^m$ mở và $f \colon U \to \mathbb{R}^n$ trơn. Đồ thị $\Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \}$ là một đa tạp con nhúng của $\mathbb{R}^{m+n}$ có số chiều $m$.
 :::
 
@@ -70,7 +70,7 @@ Các tập con mở là các đa tạp con nhúng có đối chiều $0$, với 
 
 Cho $S \subseteq M$ là một đa tạp con nhúng và $p \in S$. Vi phân $d\iota_p \colon T_pS \to T_pM$ là đơn ánh, và ta đồng nhất $T_pS$ với ảnh của nó, một không gian con có số chiều $k$ của $T_pM$.
 
-::: proposition prop:sie-tangent-subspace (Không gian tiếp xúc của một đa tạp con)
+::: proposition prop:sie-tangent-subspace (Không gian tiếp xúc của một đa tạp con) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $S \subseteq M$ là một đa tạp con nhúng có số chiều $k$ và $p \in S$.
 
 1. Trong một bản đồ lát cắt $(U, \varphi) = (U, x^1, \dots, x^m)$ tại $p$, không gian con $T_pS$ được sinh bởi $\partial/\partial x^1|_p, \dots, \partial/\partial x^k|_p$.

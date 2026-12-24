@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.03pt" height="152.53pt" viewBox="0 0 317.03 152.53">
-<!-- figure t3-anpt-li from figs/T3/t3-anpt-li.py, function expansion; no label -->
-<metadata id="m3-figure">{"name": "t3-anpt-li", "source": "figs/T3/t3-anpt-li.py", "function": "expansion", "labels": [], "sha256": "d0bbe0dd514564d1c50bb98da0857490246bafe76c75c13c2d5c04ab6b90d4a1", "alt": "Three curves against x on a logarithmic axis from one hundred to ten to the twelfth: the sum of one, two and three terms, divided by li of x. All rise toward the height 1. The curve of one term goes from 0.75 to 0.96, the dashed one of two terms from 0.91 to 0.997, and the dotted one of three terms is the nearest to 1."}</metadata>
+<!-- figure t3-anpt-li from figs/T3/t3-anpt-li.py, function expansion; fig:anpt-li -->
+<metadata id="m3-figure">{"name": "t3-anpt-li", "source": "figs/T3/t3-anpt-li.py", "function": "expansion", "labels": ["fig:anpt-li"], "sha256": "d428c27f6e227f485f5eeae48165f8c8366ea6244b199df20508d62fa52be4d0", "alt": "Ba đường cong theo x trên một trục lôgarit từ một trăm đến 10 mũ 12: tổng của một, hai và ba số hạng, chia cho li của x. Cả ba đường cong đều tiến về độ cao 1 ở bên phải. Đường cong nét liền của một số hạng tăng từ 0.75 đến 0.96, và đường nét đứt của hai số hạng tăng từ 0.91 đến 0.997. Đường chấm chấm của ba số hạng lúc đầu giảm một chút rồi mới tăng, và là đường gần độ cao 1 nhất."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

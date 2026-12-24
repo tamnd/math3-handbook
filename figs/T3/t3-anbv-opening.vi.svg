@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.57pt" height="193.97pt" viewBox="0 0 375.57 193.97">
 <!-- figure t3-anbv-opening from figs/T3/t3-anbv-opening.py, function opening; fig:anbv-opening -->
-<metadata id="m3-figure">{"name": "t3-anbv-opening", "source": "figs/T3/t3-anbv-opening.py", "function": "opening", "labels": ["fig:anbv-opening"], "sha256": "9561dbdef8c0c90c47d826e67830879c80b21e698c37debcd866f0af0db0a806", "alt": "Dots for q from 1 to 300. They lie between 33 and 138 at the left and fall to between 21 and 38 at the right, with a wide spread. Small dashes fall much faster, from above the picture to between 3 and 16, and for q above 90 they all lie below the dots."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anbv-opening", "source": "figs/T3/t3-anbv-opening.py", "function": "opening", "labels": ["fig:anbv-opening"], "sha256": "9561dbdef8c0c90c47d826e67830879c80b21e698c37debcd866f0af0db0a806", "alt": "Các chấm với q từ 1 đến 300. Ở bên trái, các chấm nằm giữa 33 và 138. Các chấm thấp dần và nằm giữa 21 và 38 ở bên phải, với độ phân tán rộng. Các vạch nhỏ đi xuống nhanh hơn nhiều, từ phía trên hình xuống đến giữa 3 và 16. Với q lớn hơn 90, mọi vạch nhỏ đều nằm dưới các chấm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ This quotient does not depend on the choice of $\mathbf{x}$, and it is never $0$
 
 The space $\mathbb{R}P^1$ is a circle. The map $h(\cos t, \sin t) = [\cos\tfrac{t}{2} : \sin\tfrac{t}{2}]$ is a diffeomorphism $S^1 \to \mathbb{R}P^1$: a change of $t$ by $2\pi$ changes the vector $(\cos\tfrac{t}{2}, \sin\tfrac{t}{2})$ to its negative, which is the same line. As the point goes once round $S^1$, the line turns through half a revolution. The fibre of $\gamma^1_1$ turns with it, so it comes back flipped, as in the Möbius band.
 
-::: proposition prop:vbd-tautological-mobius (The tautological bundle over the projective line)
+::: proposition prop:vbd-tautological-mobius (The tautological bundle over the projective line) {lean="none: the statement uses the smooth structure of the projective line, which this library has not defined yet"}
 The map
 $$ [t, v] \mapsto \Big( \big[ \cos\tfrac{t}{2} : \sin\tfrac{t}{2} \big], \ v \big( \cos\tfrac{t}{2}, \sin\tfrac{t}{2} \big) \Big) $$ {#eq:vbd-tautological-mobius}
 is a bundle isomorphism from the Möbius band $E_1$ to $\gamma^1_1$ over the diffeomorphism $h$. So $\gamma^1_1$ is a Möbius band.
@@ -38,7 +38,7 @@ The map is well defined: the other name $[t + 2\pi, -v]$ of the point goes to th
 
 ## No section without a zero
 
-::: proposition prop:vbd-tautological-nontrivial (The tautological bundle is not trivial)
+::: proposition prop:vbd-tautological-nontrivial (The tautological bundle is not trivial) {lean="none: this library has not stated it yet"}
 For $n \ge 1$, each continuous section of $\gamma^1_n$ has a zero. So $\gamma^1_n$ is not trivial.
 :::
 

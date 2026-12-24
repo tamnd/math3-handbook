@@ -1,7 +1,7 @@
 ---
 title: Tích phân trên đa tạp Riemann
 source: content/G4-manifolds/09-integration-stokes/07-stk-riemannian.md
-source_hash: "c1be3911"
+source_hash: "2add344c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mặt cầu bán kính $r$ trong bản đồ tọa độ cầu có mêtric cảm
 
 ## Dạng thể tích Riemann
 
-::: definition def:stk-riemannian-volume (Dạng thể tích Riemann)
+::: definition def:stk-riemannian-volume (Dạng thể tích Riemann) {lean="none: thư viện này có định hướng và dạng thể tích, nhưng không có dạng thể tích Riemann"}
 Cho $(M, g)$ là một đa tạp Riemann định hướng có số chiều $n \ge 1$ (@def:tlie-riemannian-metric). **Dạng thể tích Riemann** $dV_g$ của nó là $n$-dạng với $dV_g(e_1, \dots, e_n) = 1$ với mỗi cơ sở trực chuẩn dương của mỗi không gian tiếp xúc. Thể tích của $M$ là $\operatorname{Vol}(M) = \int_M dV_g$, và một hàm $f$ có giá compact có tích phân $\int_M f \, dV_g$.
 :::
 
@@ -30,7 +30,7 @@ Với mêtric $\frac{1}{2} \operatorname{tr}(A^{\mathsf T} B)$, mà với nó $\
 
 Trên $\mathbb{R}^n$, độ phân kỳ đo cách một dòng làm thay đổi thể tích: $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$ (@prop:dfm-divergence-free). Trên một đa tạp Riemann, ta lấy điều này làm định nghĩa.
 
-::: definition def:stk-divergence (Độ phân kỳ và toán tử Laplace-Beltrami)
+::: definition def:stk-divergence (Độ phân kỳ và toán tử Laplace-Beltrami) {lean="none: định nghĩa dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Cho $(M, g)$ là một đa tạp Riemann định hướng, và cho $X$ là một trường vectơ trên $M$. **Độ phân kỳ trên đa tạp Riemann** của $X$ là hàm $\operatorname{div} X$ với
 $$ \mathcal{L}_X dV_g = (\operatorname{div} X) \, dV_g . $$ {#eq:stk-divergence}
 **Toán tử Laplace-Beltrami** biến một hàm $f$ thành $\Delta f = \operatorname{div}(\operatorname{grad} f)$.
@@ -40,7 +40,7 @@ Theo công thức Cartan (@thm:dfm-cartan), $\mathcal{L}_X dV_g = d(i_X dV_g) + 
 $$ \operatorname{div} X = \frac{1}{\sqrt{g}} \sum_{i} \frac{\partial (\sqrt{g} X^i)}{\partial x^i} , \qquad \Delta f = \frac{1}{\sqrt{g}} \sum_{i, j} \frac{\partial}{\partial x^i} \Big( \sqrt{g} \, g^{ij} \frac{\partial f}{\partial x^j} \Big) . $$ {#eq:stk-divergence-chart}
 Trên $\mathbb{R}^n$, đây là độ phân kỳ và [[laplacian|toán tử Laplace]] của N2. Các công thức này không dùng định hướng, nên độ phân kỳ và $\Delta$ được định nghĩa trên mọi đa tạp Riemann.
 
-::: theorem thm:stk-divergence (Định lý divergence trên đa tạp Riemann)
+::: theorem thm:stk-divergence (Định lý divergence trên đa tạp Riemann) {lean="none: chứng minh cần định lý Stokes trên đa tạp, mà Mathlib không có"}
 Cho $(M, g)$ là một đa tạp Riemann định hướng compact có biên. Cho $\partial M$ có mêtric cảm sinh, định hướng biên và pháp tuyến đơn vị hướng ra ngoài $N$. Với mỗi trường vectơ $X$ trên $M$,
 $$ \int_M (\operatorname{div} X) \, dV_g = \int_{\partial M} \langle X, N \rangle \, dV_{\partial M} . $$ {#eq:stk-divergence-theorem}
 :::
@@ -63,7 +63,7 @@ Trường chảy vào chỏm cầu qua bờ của nó và bị nén lại ở đ
 
 ## Các công thức Green
 
-::: proposition prop:stk-green-identities (Các công thức Green)
+::: proposition prop:stk-green-identities (Các công thức Green) {lean="none: chứng minh cần định lý Stokes trên đa tạp, mà Mathlib không có"}
 Cho $(M, g)$ là một đa tạp Riemann định hướng compact có biên, với pháp tuyến đơn vị hướng ra ngoài $N$ trên $\partial M$, và cho $f$ và $h$ là các hàm trơn. Khi đó
 $$ \int_M \big( f \, \Delta h + \langle \operatorname{grad} f, \operatorname{grad} h \rangle \big) \, dV_g = \int_{\partial M} f \, \langle \operatorname{grad} h, N \rangle \, dV_{\partial M} , $$ {#eq:stk-green-first}
 $$ \int_M (f \, \Delta h - h \, \Delta f) \, dV_g = \int_{\partial M} \big( f \, \langle \operatorname{grad} h, N \rangle - h \, \langle \operatorname{grad} f, N \rangle \big) \, dV_{\partial M} . $$

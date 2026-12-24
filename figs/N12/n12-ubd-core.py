@@ -63,10 +63,10 @@ assert abs(d100 * 100 ** 1.5 / (d50 * 50 ** 1.5) - 1) < 0.01
 assert abs(d100 / l100 - 1) < 1e-4   # the L^2 part carries the distance
 K = d100 * 100 ** 1.5
 
-ALT = ("Two panels. Left: on the interval from -5 to 5, the curve 1/(1 + x^2) with peak 1 at 0, and its cut-offs "
-       "for R = 1 and R = 2, which agree with it on [-R, R] and fall to 0 by 2R. Right: on logarithmic scales, the "
-       "graph norm distance between the cut-off and the function against R from 1 to 100. It falls along a "
-       "straight line of slope -3/2, drawn dashed.")
+ALT = ("Two panels. Left: on the interval from -5 to 5, the curve 1/(1 + x^2) with peak 1 at 0, and its cut-offs for "
+       "R = 1 and R = 2, which agree with it on [-R, R] and fall to 0 by 2R. Right: on logarithmic scales, the graph "
+       "norm distance between the cut-off and the function against R from 1 to 100. At R = 1 it lies well above a "
+       "dashed straight line of slope -3/2, and from about R = 5 on it falls along this line.")
 
 
 @figure("n12-ubd-core", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

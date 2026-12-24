@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.87pt" height="142.78pt" viewBox="0 0 359.87 142.78">
 <!-- figure n20-mdns-opening from figs/N20/n20-mdns-opening.py, function draw; fig:mdns-opening -->
-<metadata id="m3-figure">{"name": "n20-mdns-opening", "source": "figs/N20/n20-mdns-opening.py", "function": "draw", "labels": ["fig:mdns-opening"], "sha256": "9d73702b3b3b1b7838fe6d5468611c556f4b48175b0fd6c3653613f54f3230dc", "alt": "A curve over the axis log to the base 3 of r, from -4 to 0. In each interval of length 1 it falls smoothly from the upper level 0.6458 to the lower level 0.4170, and then rises again with many small steps. Two dashed lines show the levels."}</metadata>
+<metadata id="m3-figure">{"name": "n20-mdns-opening", "source": "figs/N20/n20-mdns-opening.py", "function": "draw", "labels": ["fig:mdns-opening"], "sha256": "f09669a33aa9e81cec6581fd28d907a7be6f3678e4dfafd7d07b26f106752cde", "alt": "A curve over the axis log to the base 3 of r, from -4 to 0. In each interval of length 1 it falls smoothly from the upper level 0.6458 to the lower level 0.4170, and then rises again in a zigzag, with many small falls in between. Two dashed lines show the levels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

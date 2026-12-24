@@ -20,7 +20,7 @@ This is the smooth form of Urysohn's lemma of G1. In Mathlib it is `exists_contM
 
 A function on a closed set $A \subseteq M$ is smooth on $A$ when each point $p \in A$ has an open neighbourhood $W_p$ in $M$ and a smooth function on $W_p$ that agrees with $f$ on $A \cap W_p$. For a closed submanifold this is the same as smoothness of $f$ as a map of manifolds, by the slice charts of Chapter 3.
 
-::: proposition prop:pou-extension (Extension of smooth functions)
+::: proposition prop:pou-extension (Extension of smooth functions) {lean="none: this library has smooth partitions of unity, but not this result"}
 Let $A \subseteq M$ be closed, let $f \colon A \to \mathbb{R}^k$ be smooth on $A$, and let $U \supseteq A$ be open. Then there is a smooth $F \colon M \to \mathbb{R}^k$ with $F = f$ on $A$ and $\operatorname{supp} F \subseteq U$.
 :::
 
@@ -42,7 +42,7 @@ On a compact manifold every continuous function is an exhaustion function. On $\
 
 An exhaustion function is a proper map in the sense of G1 (@def:tcpt-proper). A compact set $K \subseteq \mathbb{R}$ lies in some $(-\infty, c]$, so $f^{-1}(K)$ is a closed subset of the compact set $f^{-1}\big( (-\infty, c] \big)$, and it is compact. The converse needs a lower bound: a proper function that is bounded below is an exhaustion function. The function $x \mapsto x$ on $\mathbb{R}$ is proper but not an exhaustion function, since $(-\infty, 0]$ is not compact. The function $x \mapsto e^x$ is not proper, since the preimage of $[0, 1]$ is $(-\infty, 0]$.
 
-::: proposition prop:pou-exhaustion (Exhaustion functions exist)
+::: proposition prop:pou-exhaustion (Exhaustion functions exist) {lean="none: this library has smooth partitions of unity, but not this result"}
 Each smooth manifold $M$ has a smooth exhaustion function $f \colon M \to [1, \infty)$.
 :::
 

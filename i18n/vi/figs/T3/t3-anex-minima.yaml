@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anex-minima.py in Vietnamese.
+alt:
+  t3-anex-minima: "Đoạn thẳng từ 0 đến 1 với một vạch chia tại mỗi bội của 1/13. Mười ba điểm nằm trên đoạn thẳng này, cách nhau gần đều. Phía trên mỗi điểm là số n của điểm đó. Từ trái sang phải, các số là 13, 5, 10, 2, 7, 12, 4, 9, 1, 6, 11, 3, 8."

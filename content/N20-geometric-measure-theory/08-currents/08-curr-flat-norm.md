@@ -42,7 +42,7 @@ $$ T = \sum_{j \in \mathbb{Z}} \partial [\![E_j]\!] , \qquad \lVert T \rVert = \
 
 *The layers.* At each point $u = \sum_{j \ge 1} \mathbf{1}_{E_j} - \sum_{j \le 0} (1 - \mathbf{1}_{E_j})$, and the sums converge in $L^1$ because $u \in L^1(\mathbb{R}^n)$. The boundary of $[\![\mathbb{R}^n]\!]$ is $0$, so $-\partial([\![\mathbb{R}^n]\!] \llcorner (1 - \mathbf{1}_{E_j})) = \partial [\![E_j]\!]$. This gives the first formula in @eq:curr-layers.
 
-*The mass.* By @thm:curr-top-dimension, $\lVert T \rVert = |Du|$. For $j - 1 \le t < j$ we have $\{u > t\} = E_j$. So the coarea formula [[thm:fper-coarea]] says for each Borel set $B$
+*The mass.* By @thm:curr-top-dimension, $\lVert T \rVert = |Du|$. For $j - 1 \le t < j$ we have $\{u > t\} = E_j$. So the coarea formula @thm:fper-coarea says for each Borel set $B$
 $$ |Du|(B) = \int_{-\infty}^\infty |D\mathbf{1}_{\{u > t\}}|(B) \, dt = \sum_{j \in \mathbb{Z}} |D\mathbf{1}_{E_j}|(B) . $$
 With $B = \mathbb{R}^n$ this is the formula for the mass. The sum is finite, so each $E_j$ has finite perimeter.
 :::

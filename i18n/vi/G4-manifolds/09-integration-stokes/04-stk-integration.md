@@ -1,7 +1,7 @@
 ---
 title: Tích phân của các dạng
 source: content/G4-manifolds/09-integration-stokes/04-stk-integration.md
-source_hash: "8dcdff90"
+source_hash: "92d88150"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ với dấu $+$ nếu $\det dG > 0$ trên $U'$ và dấu $-$ nếu $\det dG < 0$
 
 ## Trên một đa tạp
 
-::: definition def:stk-integral (Tích phân của một dạng)
+::: definition def:stk-integral (Tích phân của một dạng) {lean="none: Mathlib không có tích phân của một dạng vi phân trên một đa tạp"}
 Cho $M$ là một đa tạp định hướng có số chiều $n$, có biên hoặc không có biên, và cho $\omega$ là một $n$-dạng trên $M$ có giá compact.
 
 1. Nếu $\operatorname{supp} \omega$ nằm trong miền xác định $U$ của một bản đồ $x$ dương hoặc âm, với dấu $\epsilon = \pm 1$, thì $\int_M \omega = \epsilon \int_{x(U)} (x^{-1})^*\omega$.
@@ -28,7 +28,7 @@ Số này là **tích phân của dạng vi phân** $\omega$ trên $M$. Khi $n =
 
 Tổng trong @eq:stk-integral-sum là hữu hạn: tập compact $\operatorname{supp} \omega$ chỉ gặp hữu hạn giá của các $\rho_\alpha$, vì các giá này tạo thành một họ hữu hạn địa phương. Theo phần 1, mỗi số hạng là một tích phân trong một bản đồ. @fig:stk-partition-integral vẽ tổng này cho dạng diện tích của $S^2$ và hai bản đồ chiếu nổi.
 
-::: theorem thm:stk-integral-well-defined (Tích phân xác định tốt)
+::: theorem thm:stk-integral-well-defined (Tích phân xác định tốt) {lean="none: phát biểu dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 Tích phân của @def:stk-integral không phụ thuộc vào cách chọn các bản đồ và phân hoạch đơn vị. Nó tuyến tính theo $\omega$, và $\int_{-M} \omega = -\int_M \omega$. Nếu $F \colon N \to M$ là một vi phôi bảo toàn định hướng, thì $\int_N F^*\omega = \int_M \omega$. Nếu $\omega$ là một bội không âm của một dạng thể tích dương, thì $\int_M \omega \ge 0$, và $\int_M \omega > 0$ nếu bội số đó dương tại một điểm nào đó.
 :::
 
@@ -44,7 +44,7 @@ Tính tuyến tính suy ra từ tính tuyến tính trong mỗi bản đồ. M�
 
 Tọa độ cầu phủ mặt cầu trừ một nửa đường tròn đóng. Một bản đồ không cần phủ toàn bộ, miễn là phần nó bỏ sót đủ mỏng. Một tập đóng $K \subseteq M$ có độ đo không nếu $x(K \cap U)$ có độ đo không trong mỗi bản đồ $(U, x)$, chẳng hạn một mảnh compact của một đa tạp con có số chiều thấp hơn.
 
-::: lemma lem:stk-null-sets (Các bản đồ bỏ sót một tập có độ đo không)
+::: lemma lem:stk-null-sets (Các bản đồ bỏ sót một tập có độ đo không) {lean="none: phát biểu dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 Cho $(U, x)$ là một bản đồ dương của một đa tạp định hướng $M$ sao cho $K = M \setminus U$ có độ đo không. Khi đó $\int_M \omega = \int_{x(U)} (x^{-1})^*\omega$ với mỗi $n$-dạng $\omega$ có giá compact, trong đó vế phải có thể là một tích phân suy rộng hội tụ tuyệt đối.
 :::
 
@@ -52,7 +52,7 @@ Cho $(U, x)$ là một bản đồ dương của một đa tạp định hướn
 Lấy tổng @eq:stk-integral-sum. Trong mỗi bản đồ $x_\alpha$, tập $x_\alpha(K \cap U_\alpha)$ có độ đo không, nên số hạng $\int_M \rho_\alpha \omega$ là tích phân trên ảnh của $U_\alpha \setminus K = U_\alpha \cap U$. Trên $U_\alpha \cap U$, ta đổi sang bản đồ $x$ theo @eq:stk-change-sign. Khi đó tổng các số hạng là tích phân trên $x(U)$ của $(x^{-1})^*(\sum_\alpha \rho_\alpha \omega) = (x^{-1})^*\omega$.
 :::
 
-::: proposition prop:stk-sphere-area (Diện tích mặt cầu)
+::: proposition prop:stk-sphere-area (Diện tích mặt cầu) {lean="none: phát biểu dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 Dạng diện tích $\omega$ của $S^2$ (@eq:dfm-area-form) có $\int_{S^2} \omega = 4\pi$ với định hướng hướng ra ngoài.
 :::
 
@@ -67,7 +67,7 @@ Bản đồ $\varphi_N$ cho cùng số đó nhưng tốn công hơn. Nó chỉ b
 Tích phân dưới dạng tổng trên các bản đồ. (a) Mặt cầu với hàm $\rho_N$ của phân hoạch đơn vị, bằng $1$ bên dưới $z = -1/2$ và bằng $0$ bên trên $z = 1/2$, được vẽ bằng độ đậm của màu tô. (b) Độ lớn của hàm dưới dấu tích phân của $\rho_N \omega$ trong bản đồ $\varphi_N$, được vẽ bằng độ đậm của màu tô, có giá nằm trong đĩa $u^2 + v^2 \le 3$. (c) Cùng hàm dưới dấu tích phân đó nhân với $r$, theo $r = \sqrt{u^2 + v^2}$. Diện tích dưới đường cong bằng $1$, nên phần của $\rho_N \omega$ bằng $2\pi$. Phần của $\rho_S \omega$ trong $\varphi_S$ cũng bằng như vậy nhờ phép đối xứng $z \mapsto -z$, và tổng bằng $4\pi$.
 :::
 
-::: proposition prop:stk-torus-area (Diện tích mặt xuyến)
+::: proposition prop:stk-torus-area (Diện tích mặt xuyến) {lean="none: phát biểu dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 Cho $T$ là mặt xuyến tròn xoay với các bán kính $R > r > 0$, ảnh của $\psi(u, v) = \big((R + r\cos v)\cos u, \ (R + r\cos v)\sin u, \ r\sin v\big)$, với pháp tuyến hướng ra ngoài $N$. Dạng diện tích của nó $\mu = (i_N \, dx \wedge dy \wedge dz)|_T$ có $\int_T \mu = 4\pi^2 R r$.
 :::
 

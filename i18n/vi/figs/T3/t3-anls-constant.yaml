@@ -1,2 +1,4 @@
 # The labels of figs/T3/t3-anls-constant.py in Vietnamese.
 '$\text{best constant}$': '$\text{hằng số tốt nhất}$'
+alt:
+  t3-anls-constant: "Bốn đường đi lên với N từ 1 đến 200. Đường cong nét liền của hằng số tốt nhất bắt đầu ở 32 và kết thúc ở 229. Hai đường thẳng song song, một nét đứt và một chấm chấm, nằm phía trên đường cong này, từ 90 đến 289 và từ 101 đến 300. Đường thứ tư, nét gạch chấm, dốc hơn và ra khỏi hình ở độ cao 400, gần N = 99."

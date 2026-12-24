@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.56pt" height="157.97pt" viewBox="0 0 356.56 157.97">
 <!-- figure t3-anpr-race from figs/T3/t3-anpr-race.py, function race; fig:anpr-race -->
-<metadata id="m3-figure">{"name": "t3-anpr-race", "source": "figs/T3/t3-anpr-race.py", "function": "race", "labels": ["fig:anpr-race"], "sha256": "2a1d14f4f7d0e1bfa28f0a3c014fa9a9af674a694e7b87e52058a75afa02ba1b", "alt": "A ragged curve over x from 0 to one million. It is above the axis nearly everywhere and reaches 157. It touches the axis at 26 861, where a mark stands, and goes below it to -8 in a short range that starts at the second mark, 616 841."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anpr-race", "source": "figs/T3/t3-anpr-race.py", "function": "race", "labels": ["fig:anpr-race"], "sha256": "134fa1070ee1b88ad2f84387a91d9ab742223c7934e29dce894f7f0db999137d", "alt": "A ragged curve over x from 0 to one million. It is above the axis nearly everywhere and reaches 157. At 26 861, where a mark stands, it goes just below the axis. Later it goes down to -8 in a short range that starts at the second mark, 616 841."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

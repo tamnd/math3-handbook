@@ -33,7 +33,8 @@ for pts in (LEFT, RIGHT):
     assert all(min(math.hypot(x, y), math.hypot(x - H, y)) <= 1 + 1e-9 for x, y in pts)
 ALT = ("Two panels. (a) Two rays start at a point 0 on a horizontal line and go up. A circle of radius r is drawn around 0. An arrow "
        "from 0 to the center of mass b(r) points into the upper half. (b) Two large circles of the same size around 0 and y. The two "
-       "crescents between them are shaded. Two smaller dashed circles around 0 and y do not meet the crescents.")
+       "crescents between them are shaded. Two smaller dashed circles around 0 and y lie outside the "
+       "crescents, and each touches one of them at one point.")
 
 
 @figure("n20-mdns-center", size=(FULL * 0.9, 2.25), panels=2, share=False, ratios=[1, 1], alt=ALT)

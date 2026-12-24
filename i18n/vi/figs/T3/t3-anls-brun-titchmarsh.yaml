@@ -1,2 +1,4 @@
 # The labels of figs/T3/t3-anls-brun-titchmarsh.py in Vietnamese.
 '$\text{near } 10^6$': '$\text{gần } 10^6$'
+alt:
+  t3-anls-brun-titchmarsh: "Ba đường cong đi lên từ gần 0, với các độ dài đến 2000. Đường cong nét liền 2y/log y là đường cao nhất và kết thúc ở 526. Đường cong chấm chấm, là số các số nguyên tố không vượt quá y, kết thúc ở 303. Đường cong nét đứt, là số lớn nhất các số nguyên tố trong một khoảng ở gần một triệu, là đường thấp nhất và kết thúc ở 166."

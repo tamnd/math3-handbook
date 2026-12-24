@@ -8,7 +8,7 @@ For pure quaternions $v$ and $w$ the product rules @eq:lgp-hamilton give
 $$ vw = -\, v \cdot w + v \times w , $$ {#eq:lgp-pure-product}
 where the dot and the cross are those of $\mathbb{R}^3$. In particular $v^2 = -\lVert v \rVert^2$, and $vw = -wv$ when $v \perp w$. A quaternion $p$ is pure exactly when $\bar{p} = -p$, and $\overline{pq} = \bar{q} \, \bar{p}$.
 
-::: theorem thm:lgp-su2-so3 (The double cover of SO(3))
+::: theorem thm:lgp-su2-so3 (The double cover of SO(3)) {lean="none: the proof is long and is left to a later pass"}
 For a unit quaternion $q \in S^3$ let $\rho(q)(v) = q v \bar{q}$ for pure $v$.
 
 1. $\rho(q) \in SO(3)$, and $q \mapsto \rho(q)$ is a Lie group homomorphism $\rho \colon S^3 \to SO(3)$.
@@ -93,7 +93,7 @@ the rotations $g \, R(\mathbf{n}, \theta)$ with $|\theta| < \pi$. On $V_I$ we wr
 $$ a = \tfrac{1}{2}\sqrt{1 + \operatorname{tr} A} , \qquad (b, c, d) = \frac{(A_{32} - A_{23}, \; A_{13} - A_{31}, \; A_{21} - A_{12})}{4a} . $$ {#eq:lgp-section}
 Since $\operatorname{tr} A > -1$ on $V_I$, $a > 0$ there, and $s$ is continuous. For $q = a + bi + cj + dk$ in $S^3$, @eq:lgp-rotation-matrix gives $\operatorname{tr} \rho(q) = 3a^2 - b^2 - c^2 - d^2 = 4a^2 - 1$. Its entries also give $\rho(q)_{32} - \rho(q)_{23} = 4ab$, $\rho(q)_{13} - \rho(q)_{31} = 4ac$ and $\rho(q)_{21} - \rho(q)_{12} = 4ad$. So if $\rho(q) = A \in V_I$, then $a \ne 0$, and $s(A)$ is $q$ if $a > 0$ and $-q$ if $a < 0$. As $\rho$ is onto, $\rho \circ s$ is the identity of $V_I$, and $\rho^{-1}(V_I)$ is the disjoint union of $s(V_I)$, where $a > 0$, and $-s(V_I)$, where $a < 0$. Since $\rho(q_g q) = g \rho(q)$, the preimage $\rho^{-1}(V_g)$ is $q_g \rho^{-1}(V_I)$, the disjoint union of the open sets $\pm q_g \, s(V_I)$. On each of them $\rho$ is a continuous bijection onto $V_g$ with the continuous inverse $A \mapsto \pm q_g \, s(g^{-1}A)$.
 
-::: lemma lem:lgp-lifting (Lifting through the double cover)
+::: lemma lem:lgp-lifting (Lifting through the double cover) {lean="none: this library has not stated it yet"}
 Let $K$ be $[a, b]$ or a rectangle $[a, b] \times [c, d]$, let $f \colon K \to SO(3)$ be continuous, let $k_0$ be a corner of $K$, and let $\rho(q_0) = f(k_0)$. Then there is exactly one continuous $\tilde{f} \colon K \to S^3$ with $\rho \circ \tilde{f} = f$ and $\tilde{f}(k_0) = q_0$.
 :::
 
@@ -101,7 +101,7 @@ Let $K$ be $[a, b]$ or a rectangle $[a, b] \times [c, d]$, let $f \colon K \to S
 Uniqueness: if $\tilde{f}_1$ and $\tilde{f}_2$ are two such lifts, then $\tilde{f}_2(k) = \pm \tilde{f}_1(k)$ at each $k$ by part 3 of @thm:lgp-su2-so3. The sets where $\tilde{f}_2 = \tilde{f}_1$ and where $\tilde{f}_2 = -\tilde{f}_1$ are closed, disjoint and cover $K$. As $K$ is connected and the first contains $k_0$, it is all of $K$. Existence: the sets $f^{-1}(V_g)$ form an open cover of the compact $K$. It has a Lebesgue number $\lambda > 0$: each ball in $K$ of radius $\lambda$ lies in one member. If not, there are $k_m \in K$ for which the ball of radius $1/m$ about $k_m$ lies in no member. A subsequence converges to some $k$, which lies in a member $f^{-1}(V_g)$ with a ball of radius $r$, and this ball contains the ball about $k_m$ once $1/m < r/2$ and $|k_m - k| < r/2$. Now cut $K$ into small intervals or squares of diameter less than $\lambda$, and take them in order, row by row from the corner $k_0$. Each piece $Q$ has $f(Q) \subseteq V_g$ for some $g$, and meets the union of the earlier pieces in a connected set, or only in $k_0$ for the first piece. On $Q$ let $\tilde{f} = \pm q_g \, s(g^{-1} f)$, with the sign that agrees with the earlier lift at one point of the meeting set. By uniqueness on that connected set it agrees on all of it, and the pieces fit into a continuous lift.
 :::
 
-::: proposition prop:lgp-loop (The loop of rotations by $2\pi$)
+::: proposition prop:lgp-loop (The loop of rotations by $2\pi$) {lean="none: the proof needs the lemma on lifting through the double cover, which this library has not stated yet"}
 1. The loop $\gamma$ is not homotopic to the constant loop at $I$ relative to its endpoints.
 2. The loop $\gamma^2$ is homotopic to the constant loop at $I$ relative to its endpoints.
 :::

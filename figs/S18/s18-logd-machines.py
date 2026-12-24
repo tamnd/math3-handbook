@@ -26,7 +26,7 @@ def chain(c, values, boxes):
     c.view(-0.8, 12.8, -0.5, 0.5)
 
 
-@figure("s18-logd-machines", size=(FULL, 1.1), panels=2, share=False, aspect="auto", alt="Two rows of boxes. Upper row: the number 3 goes into a box labelled 2 to the power, 8 comes out, goes into a box labelled log base 2, and 3 comes out. Lower row: 10 goes into the box log base 2, about 3.32 comes out, goes into the box 2 to the power, and 10 comes out.")
+@figure("s18-logd-machines", size=(FULL, 1.1), panels=2, share=False, aspect="auto", alt="Two chains of boxes side by side. Left: the number 3 goes into a box labelled 2 to the power, 8 comes out, goes into a box labelled log base 2, and 3 comes out. Right: 10 goes into the box log base 2, about 3.32 comes out, goes into the box 2 to the power, and 10 comes out.")
 def fig(a, b):
     chain(a, ["3", "8", "3"], [r"2^{(\cdot)}", r"\log_2"])
     a.caption = "power first"

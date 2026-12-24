@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anls-hilbert.py in Vietnamese.
+alt:
+  t3-anls-hilbert: "Một lưới vuông gồm 12 nhân 12 hình vuông. Các hình vuông ở phía dưới đường chéo được tô đặc, và các hình vuông ở phía trên đường chéo thì rỗng. Đường chéo có các chấm nhỏ. Các hình vuông lớn nhất nằm cạnh đường chéo, và kích thước giảm dần khi ra xa đường chéo. Kích thước giảm nhanh hơn ở chỗ hai điểm liền nhau cách xa nhau, giữa điểm thứ bảy và điểm thứ tám."

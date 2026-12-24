@@ -8,7 +8,7 @@ The sphere $S^2$ is two discs glued along the equator. A bundle over each disc i
 
 Use the stereographic charts $\varphi_N$ on $S^2 \setminus \{ N \}$ and $\varphi_S$ on $S^2 \setminus \{ S \}$ of @eq:smf-stereographic. Their overlap $S^2 \setminus \{ N, S \}$ is a copy of $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ in the coordinate $\mathbf{u} = \varphi_N(p)$, and the equator is the circle $\lVert \mathbf{u} \rVert = 1$, on which $\varphi_S = \varphi_N$ by @eq:smf-inversion. We write points of $S^1$ as $\mathbf{u} = (\cos\theta, \sin\theta)$.
 
-::: definition def:vbd-clutching (Clutching function)
+::: definition def:vbd-clutching (Clutching function) {lean="none: this library has no clutching functions yet"}
 A **clutching function** is a smooth map $c \colon S^1 \to \mathrm{GL}(k, \mathbb{R})$. The bundle $E_c$ over $S^2$ is the bundle of @thm:vbd-cocycle for the cover $S^2 \setminus \{ N \}$, $S^2 \setminus \{ S \}$ and the transition function
 $$ g_{SN}(p) = c\Big( \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert} \Big) , \qquad \mathbf{u} = \varphi_N(p) \ne \mathbf{0} . $$ {#eq:vbd-clutching}
 Conversely, if $E$ is a bundle of rank $k$ over $S^2$ with local trivializations over $S^2 \setminus \{ N \}$ and $S^2 \setminus \{ S \}$, the clutching function of $E$ is its transition function $g_{SN}$ on the equator.
@@ -28,7 +28,7 @@ For a loop $A \colon [0, 2\pi] \to \mathrm{GL}(2, \mathbb{R})$ with $A(0) = A(2\
 3. A constant loop has the winding number $0$.
 :::
 
-::: lemma lem:vbd-winding-homotopy (Deformations keep the winding number)
+::: lemma lem:vbd-winding-homotopy (Deformations keep the winding number) {lean="none: this library has not stated it yet"}
 Let $A_s(\theta)$, for $0 \le s \le 1$ and $0 \le \theta \le 2\pi$, be invertible $2 \times 2$ matrices with $A_s(0) = A_s(2\pi)$, such that $A_s(\theta)$ and $\partial_\theta A_s(\theta)$ are continuous in $(s, \theta)$. Then $w(A_s)$ does not depend on $s$.
 :::
 
@@ -38,7 +38,7 @@ $$ w(A_s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{x \, \partial_\theta y - y \, \pa
 The integrand is continuous on the compact rectangle $[0, 1] \times [0, 2\pi]$, since the denominator is never $0$. So it is uniformly continuous, and the integral is a continuous function of $s$. By @thm:winding-integer this function takes integer values. A continuous function from $[0, 1]$ to $\mathbb{Z}$ is constant, by the intermediate value theorem.
 :::
 
-::: proposition prop:vbd-clutching-degree (The clutching function of TS^2 turns twice)
+::: proposition prop:vbd-clutching-degree (The clutching function of TS^2 turns twice) {lean="none: this library has not stated it yet"}
 The clutching function @eq:vbd-ts2-clutching of $TS^2$ has the winding number $2$ and the determinant $-1$. On each circle $\lVert \mathbf{u} \rVert = r$ the transition function $g_{SN}$ has the winding number $2$ too.
 :::
 
@@ -132,7 +132,7 @@ The same argument shows more. If a bundle over $S^2$ with trivializations over t
 
 The circle is two arcs glued at two places, and a line bundle over it is fixed by two signs.
 
-::: theorem thm:vbd-line-bundles-circle (Line bundles over the circle)
+::: theorem thm:vbd-line-bundles-circle (Line bundles over the circle) {lean="none: the proof is long and is left to a later pass"}
 Each smooth line bundle over $S^1$ is isomorphic to the cylinder $E_0$ or to the Möbius band $E_1$, and not to both.
 :::
 

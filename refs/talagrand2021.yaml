@@ -1,0 +1,11 @@
+key: talagrand2021
+type: book
+authors: [Michel Talagrand]
+title: "Upper and Lower Bounds for Stochastic Processes: Decomposition Theorems"
+publisher: Springer
+edition: 2
+year: 2021
+doi: 10.1007/978-3-030-82595-9
+isbn: 978-3-030-82594-2
+open: false
+note: Chapter 2 treats chaining, the entropy bound of Dudley and the functional of admissible sequences. Chapter 4 treats matching theorems.

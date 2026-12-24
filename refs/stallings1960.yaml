@@ -1,0 +1,12 @@
+key: stallings1960
+type: article
+authors: [John R. Stallings]
+title: "Polyhedral homotopy-spheres"
+journal: Bulletin of the American Mathematical Society
+volume: 66
+number: 6
+year: 1960
+pages: 485-488
+doi: 10.1090/S0002-9904-1960-10511-3
+open: true
+note: Proves that a triangulated homotopy sphere of dimension at least 7 becomes a Euclidean space when one point is removed.

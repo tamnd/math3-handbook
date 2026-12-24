@@ -1,7 +1,7 @@
 ---
 title: Phép dán
 source: content/G4-manifolds/06-vector-bundles/07-vbd-clutching.md
-source_hash: "58065c68"
+source_hash: "43ab70b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mặt cầu $S^2$ là hai đĩa dán với nhau dọc theo xích đạo. Một p
 
 Dùng các bản đồ chiếu nổi $\varphi_N$ trên $S^2 \setminus \{ N \}$ và $\varphi_S$ trên $S^2 \setminus \{ S \}$ của @eq:smf-stereographic. Phần giao $S^2 \setminus \{ N, S \}$ của chúng là một bản sao của $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ trong tọa độ $\mathbf{u} = \varphi_N(p)$, và xích đạo là đường tròn $\lVert \mathbf{u} \rVert = 1$, trên đó $\varphi_S = \varphi_N$ theo @eq:smf-inversion. Ta viết các điểm của $S^1$ dưới dạng $\mathbf{u} = (\cos\theta, \sin\theta)$.
 
-::: definition def:vbd-clutching (Hàm dán)
+::: definition def:vbd-clutching (Hàm dán) {lean="none: thư viện này chưa có các hàm dán"}
 Một **hàm dán** là một ánh xạ trơn $c \colon S^1 \to \mathrm{GL}(k, \mathbb{R})$. Phân thớ $E_c$ trên $S^2$ là phân thớ của @thm:vbd-cocycle ứng với phủ $S^2 \setminus \{ N \}$, $S^2 \setminus \{ S \}$ và hàm chuyển
 $$ g_{SN}(p) = c\Big( \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert} \Big) , \qquad \mathbf{u} = \varphi_N(p) \ne \mathbf{0} . $$ {#eq:vbd-clutching}
 Ngược lại, nếu $E$ là một phân thớ hạng $k$ trên $S^2$ với các tầm thường hóa địa phương trên $S^2 \setminus \{ N \}$ và $S^2 \setminus \{ S \}$, thì hàm dán của $E$ là hàm chuyển $g_{SN}$ của nó trên xích đạo.
@@ -32,7 +32,7 @@ Với một vòng $A \colon [0, 2\pi] \to \mathrm{GL}(2, \mathbb{R})$ có $A(0) 
 3. Một vòng hằng có số vòng quấn $0$.
 :::
 
-::: lemma lem:vbd-winding-homotopy (Biến dạng giữ nguyên số vòng quấn)
+::: lemma lem:vbd-winding-homotopy (Biến dạng giữ nguyên số vòng quấn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A_s(\theta)$, với $0 \le s \le 1$ và $0 \le \theta \le 2\pi$, là các ma trận $2 \times 2$ khả nghịch với $A_s(0) = A_s(2\pi)$, sao cho $A_s(\theta)$ và $\partial_\theta A_s(\theta)$ liên tục theo $(s, \theta)$. Khi đó $w(A_s)$ không phụ thuộc vào $s$.
 :::
 
@@ -42,7 +42,7 @@ $$ w(A_s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{x \, \partial_\theta y - y \, \pa
 Hàm dưới dấu tích phân liên tục trên hình chữ nhật compact $[0, 1] \times [0, 2\pi]$, vì mẫu số không bao giờ bằng $0$. Do đó nó liên tục đều, và tích phân là một hàm liên tục theo $s$. Theo @thm:winding-integer, hàm này nhận giá trị nguyên. Một hàm liên tục từ $[0, 1]$ vào $\mathbb{Z}$ là hằng, theo định lý giá trị trung gian.
 :::
 
-::: proposition prop:vbd-clutching-degree (Hàm dán của TS^2 quay hai vòng)
+::: proposition prop:vbd-clutching-degree (Hàm dán của TS^2 quay hai vòng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Hàm dán @eq:vbd-ts2-clutching của $TS^2$ có số vòng quấn $2$ và định thức $-1$. Trên mỗi đường tròn $\lVert \mathbf{u} \rVert = r$, hàm chuyển $g_{SN}$ cũng có số vòng quấn $2$.
 :::
 
@@ -136,7 +136,7 @@ Lập luận này còn cho thấy nhiều hơn. Nếu một phân thớ trên $S
 
 Đường tròn là hai cung dán với nhau tại hai chỗ, và một phân thớ đường trên nó được xác định bởi hai dấu.
 
-::: theorem thm:vbd-line-bundles-circle (Phân thớ đường trên đường tròn)
+::: theorem thm:vbd-line-bundles-circle (Phân thớ đường trên đường tròn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phân thớ đường trơn trên $S^1$ đẳng cấu với mặt trụ $E_0$ hoặc với dải Möbius $E_1$, và không đẳng cấu với cả hai.
 :::
 
