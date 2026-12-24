@@ -19,7 +19,7 @@ Find all characters of $(\mathbb{Z}/2\mathbb{Z})^3$. How many of them have the v
 :::
 
 ::: exercise exr:fagr-mod-eight {level=2}
-Show that every element of $(\mathbb{Z}/8\mathbb{Z})^\times$ has the square $1$. Find the Dirichlet characters modulo $8$, and write the indicator of the class $3$ as a sum of them.
+Show that every element of $(\mathbb{Z}/8\mathbb{Z})^\times$ has the square $1$. Find the Dirichlet characters modulo $8$, and write the indicator of the class $3$ as a linear combination of them.
 :::
 
 ::: exercise exr:fagr-circulant-row {level=2}

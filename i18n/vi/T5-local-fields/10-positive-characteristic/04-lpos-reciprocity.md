@@ -1,7 +1,7 @@
 ---
 title: "Luật thuận nghịch cho đa thức"
 source: content/T5-local-fields/10-positive-characteristic/04-lpos-reciprocity.md
-source_hash: "1c35801e"
+source_hash: "1bdb7afe"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Theo @prop:lpos-quadratic, dáng điệu của $P$ trong $F(\sqrt g)$ phụ thu�
 ## Ký hiệu bậc hai
 
 ::: definition def:lpos-symbol (Ký hiệu bậc hai cho đa thức)
-Cho $a \in A$, và cho $P$ là một đa thức bất khả quy monic. Ta đặt $\left(\frac aP\right) = 0$ nếu $P \mid a$. Nếu không, ký hiệu này bằng $1$ khi $a$ là một bình phương modulo $P$, và bằng $-1$ khi $a$ không phải là bình phương. Với một đa thức monic $b = P_1 \cdots P_r$ có các nhân tử bất khả quy, trong đó các nhân tử có thể bằng nhau, ta đặt
+Cho $a \in A$, và cho $P$ là một đa thức bất khả quy monic. Ta đặt $\left(\frac aP\right) = 0$ nếu $P \mid a$. Nếu không, ký hiệu này bằng $1$ khi $a$ là một bình phương modulo $P$, và bằng $-1$ khi $a$ không phải là bình phương. Với một đa thức monic $b = P_1 \cdots P_r$ có các nhân tử bất khả quy monic, trong đó các nhân tử có thể bằng nhau, ta đặt
 $$ \left(\frac ab\right) = \prod_{i = 1}^r \left(\frac a{P_i}\right) , \qquad \left(\frac a1\right) = 1 . $$ {#eq:lpos-jacobi}
 :::
 

@@ -39,7 +39,7 @@ Let $pA = 0$.
 
 1. Show that $V^iW(A) \cdot V^jW(A) \subseteq V^{i + j}W(A)$.
 2. Show that $x \in W(A)$ is a unit if and only if $x_0$ is a unit of $A$.
-3. How many units has $W_n(\mathbb{F}_q)$?
+3. How many units does $W_n(\mathbb{F}_q)$ have?
 :::
 
 ::: exercise exr:lwit-v-additive {level=2}

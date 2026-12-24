@@ -1,7 +1,7 @@
 ---
 title: "Tính các trị riêng"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/09-psv-computing.md
-source_hash: "9601764c"
+source_hash: "056300b7"
 translator: agent
 reviewed_by: ""
 ---

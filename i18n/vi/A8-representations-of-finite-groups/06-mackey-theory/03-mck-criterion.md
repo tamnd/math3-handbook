@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn bất khả quy Mackey"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/03-mck-criterion.md
-source_hash: "aa0227b6"
+source_hash: "e7f6eae6"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cho $H$ là một nhóm con chuẩn tắc của $G$, và cho $\psi$ là một đ
 Vì $H$ chuẩn tắc, $sHs^{-1} = H$, và $H_s = H$. Nếu $\psi$ bất khả quy thì ${}^s\psi$ cũng vậy, và hai đặc trưng bất khả quy là rời nhau khi và chỉ khi chúng khác nhau (@thm:chor-orthogonality). Vậy điều kiện 2 của @thm:mck-criterion nói rằng ${}^s\psi \ne \psi$ với $s \notin H$.
 :::
 
-Tập các $s$ với ${}^s\psi = \psi$ là một nhóm con chứa $H$, đó là nhóm quán tính của Mục 6.4. Mệnh đề nói rằng $\operatorname{Ind}\psi$ bất khả quy khi và chỉ khi nhóm con này bằng $H$. Đây là khẳng định của @exr:indr-normal-restriction.
+Tập các $s$ với ${}^s\psi = \psi$ là một nhóm con chứa $H$, đó là nhóm quán tính của Mục 6.4. Mệnh đề nói rằng, với $\psi$ bất khả quy, $\operatorname{Ind}\psi$ bất khả quy khi và chỉ khi nhóm con này bằng $H$. Đây là khẳng định của @exr:indr-normal-restriction.
 
 ## Ba ví dụ
 

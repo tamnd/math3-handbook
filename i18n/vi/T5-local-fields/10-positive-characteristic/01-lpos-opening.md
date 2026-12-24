@@ -1,7 +1,7 @@
 ---
 title: "Hai cột"
 source: content/T5-local-fields/10-positive-characteristic/01-lpos-opening.md
-source_hash: "b93b9c54"
+source_hash: "7dbe85ae"
 translator: agent
 reviewed_by: ""
 ---

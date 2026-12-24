@@ -24,7 +24,7 @@ A spread that grows with the mean breaks the assumption of equal variance. The e
 
 ## Transformations of the response
 
-The fuel economy $y$ is a distance per gallon. The fuel use $100/y$, in gallons per 100 miles, is the reciprocal. Physics suggests that the fuel use is roughly linear in the weight, since the rolling resistance and the work to speed the car up grow with its mass. The logarithm $\log y$ lies between the two scales. The table fits each response on the weight, the horsepower or both.
+The fuel economy $y$ is a distance per gallon. The fuel use $100/y$, in gallons per 100 miles, is 100 times the reciprocal. Physics suggests that the fuel use is roughly linear in the weight, since the rolling resistance and the work to speed the car up grow with its mass. The logarithm $\log y$ lies between the two scales. The table fits each response on the weight, the horsepower or both.
 
 | response | $R^2$ on weight | $R^2$ on hp | $R^2$ on both |
 | --- | --- | --- | --- |

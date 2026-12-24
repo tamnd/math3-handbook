@@ -135,7 +135,7 @@ Let $0 \to M' \to M \to M'' \to 0$ be exact, and read it as a complex $C$. It is
 This is a sketch of what to expect.
 
 1. The cohomology is $\mathbb{Z}$ in degree $0$ and a free group of rank $\binom{n}{k+1}$ in degree $-k$, for $1 \leq k < n$. Compare the output with this. The matrices have $\binom{n+1}{j}$ rows and only $j + 1$ nonzero entries in a column.
-2. The rank modulo $p$ is at most the rank over $\mathbb{Q}$, with equality exactly when $p$ divides no diagonal entry of the Smith normal form. So the largest rank that you find is a lower bound for the true rank. The rank over $\mathbb{Q}$ minus the rank modulo $p$ is the number of nonzero diagonal entries that $p$ divides. It does not tell which power of $p$ divides them. It says nothing about the primes that you did not try.
+2. The rank modulo $p$ is at most the rank over $\mathbb{Q}$, with equality exactly when $p$ divides no nonzero diagonal entry of the Smith normal form. So the largest rank that you find is a lower bound for the true rank. The rank over $\mathbb{Q}$ minus the rank modulo $p$ is the number of nonzero diagonal entries that $p$ divides. It does not tell which power of $p$ divides them. It says nothing about the primes that you did not try.
 3. Compare the methods for matrices with few nonzero entries, and the way in which the paper finds the primes that can occur.
 :::
 

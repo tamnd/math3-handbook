@@ -1,0 +1,12 @@
+key: tennenbaum1968
+type: article
+authors: [S. Tennenbaum]
+title: Souslin's problem
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 59
+number: 1
+year: 1968
+pages: 60-63
+doi: 10.1073/pnas.59.1.60
+open: true
+note: Uses forcing to get a model of ZFC with a Suslin tree.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S23-vectors-and-complex-numbers/10-roots-of-unity/notes.md
-source_hash: "cbd2187c"
+source_hash: "aefae405"
 translator: agent
 reviewed_by: ""
 ---

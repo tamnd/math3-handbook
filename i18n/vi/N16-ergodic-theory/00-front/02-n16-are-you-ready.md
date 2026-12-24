@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/N16-ergodic-theory/00-front/02-n16-are-you-ready.md
-source_hash: "aedc3050"
+source_hash: "97f4c61a"
 translator: agent
 reviewed_by: ""
 ---

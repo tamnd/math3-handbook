@@ -75,7 +75,7 @@ Here $p = 1$ and $\int_1^x u \ln u / u^2 \, du = \frac12 (\ln x)^2$, so $T(x) = 
 :::
 
 ::: solution exr:dac-closest-line
-Let $x_i < x_l < x_j$. Then $x_j - x_i > x_l - x_i$, so a pair that is not neighbouring is never the only closest pair. Sort in $O(n \log n)$ steps and test the $n - 1$ neighbours. In the strip, the points of $P_L$ lie in $(x_m - \delta, x_m]$, an interval of length less than $\delta$, so at most one of them is there, and the same holds for $P_R$. So the strip holds at most two points.
+Let $x_i < x_l < x_j$. Then $x_j - x_i > x_l - x_i$, so a pair that is not neighbouring is never the only closest pair. Sort in $O(n \log n)$ steps and test the $n - 1$ neighbours. In the strip, the points of $P_L$ lie in $(x_m - \delta, x_m]$, a half-open interval of length $\delta$. Two points in it are less than $\delta$ apart, so at most one point of $P_L$ is there, and the same holds for $P_R$. So the strip holds at most two points.
 :::
 
 ::: solution exr:dac-inverse-4

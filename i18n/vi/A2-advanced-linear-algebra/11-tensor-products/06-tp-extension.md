@@ -1,7 +1,7 @@
 ---
 title: Mở rộng vô hướng
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "0fd3f574"
+source_hash: "ad7ae974"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,12 +53,12 @@ Vậy mặt phẳng $P$ sinh bởi $x$ và $y$ bất biến dưới $T$, và ma 
 Theo phần 3 của @prop:tp-complex-basis, $T_{\mathbb{C}} u = Tx + i\,Ty$, và $\lambda u = (ax - by) + i(bx + ay)$. Theo tính duy nhất trong phần 1, các phần thực và các phần ảo bằng nhau, đó là @eq:tp-real-plane. Nếu $x$ và $y$ phụ thuộc thì $u = (s + ir) \cdot (1 \otimes w)$ với một vectơ thực $w \ne 0$, nên $1 \otimes Tw = \lambda \cdot (1 \otimes w)$; phần ảo cho $bw = 0$, điều này sai.
 :::
 
-Đây là nguồn gốc của các mặt phẳng bất biến của @prop:inv-real-invariant. Viết $\lambda = r(\cos\theta + i \sin\theta)$ với $r = |\lambda|$. Ma trận $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ bằng $r$ nhân với ma trận quay góc $-\theta$. Vậy trên mặt phẳng $P$, trong các tọa độ của cơ sở $x, y$, toán tử $T$ quay mỗi vectơ một góc $\theta$ và nhân độ dài của nó với $r$.
+Đây là nguồn gốc của các mặt phẳng bất biến của @prop:inv-real-invariant. Viết $\lambda = r(\cos\theta + i \sin\theta)$ với $r = |\lambda|$. Ma trận $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ bằng $r$ nhân với ma trận quay góc $-\theta$. Vậy trên mặt phẳng $P$, trong các tọa độ của cơ sở $x, y$, toán tử $T$ quay mỗi vectơ một góc $-\theta$ và nhân độ dài của nó với $r$.
 
 Với ma trận $A$ ở đầu mục, $\lambda = 0.75 + 0.5454\,i$ có $r = \sqrt{0.86} \approx 0.927$, nên mọi quỹ đạo $p, Ap, A^2 p, \dots$ xoắn ốc vào phía 0 và quay một góc $\theta \approx 36^\circ$ ở mỗi bước. @fig:tp-spiral cho thấy một quỹ đạo và hai vectơ $x$ và $y$.
 
 ::: figure fig:tp-spiral {fig=a2-tp-spiral width=0.8}
-Quỹ đạo của $p = (1.6, 0.4)$ dưới $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$: các chấm là $A^k p$ với $k = 0, \dots, 14$. Các mũi tên đen là phần thực $x$ và phần ảo $y$ của một vectơ riêng của $A$ ứng với $\lambda = 0.75 + 0.5454\,i$. Trong cơ sở $x, y$, ma trận $A$ bằng $0.927$ nhân với một phép quay khoảng $36^\circ$, nên quỹ đạo quay và co lại theo cùng một hệ số ở mỗi bước.
+Quỹ đạo của $p = (1.6, 0.4)$ dưới $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$: các chấm là $A^k p$ với $k = 0, \dots, 14$. Các mũi tên đen là phần thực $x$ và phần ảo $y$ của một vectơ riêng của $A$ ứng với $\lambda = 0.75 + 0.5454\,i$. Trong cơ sở $x, y$, ma trận $A$ bằng $0.927$ nhân với một phép quay khoảng $-36^\circ$, nên quỹ đạo quay và co lại theo cùng một hệ số ở mỗi bước.
 :::
 
 ## Các trường khác

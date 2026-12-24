@@ -43,7 +43,7 @@ The last step matters. Two subsets with equal sums may overlap, and the problem 
 
 ## The proof as a program
 
-The proof is a search. Go through the nonempty subsets one at a time, and keep a table of the sums seen so far. Since there are at most 936 sums, a sum must repeat before the 937th subset. The program examples/D11/subsetsum codes each subset as a mask: bit $i$ of the mask is 1 when the $i$-th number is in the subset.
+The proof is a search. Go through the nonempty subsets one at a time, and keep a table of the sums seen so far. Since there are at most 936 sums, a sum must repeat by the 937th subset at the latest. The program examples/D11/subsetsum codes each subset as a mask: bit $i$ of the mask is 1 when the $i$-th number is in the subset.
 
 ```go file=examples/D11/subsetsum/subsetsum.go region=equalsums
 seen := map[int]uint{} // a sum, and the first subset with that sum

@@ -4,7 +4,7 @@ title: Formulas
 
 Let $q$ be odd. For a unit $u \in U_K$ let $\left(\frac u\pi\right)$ be $1$ if the class of $u$ in $k$ is a square, and $-1$ if not. For $K = \mathbb{Q}_p$ and a whole number $u$ this is the [[legendre-symbol|Legendre symbol]] $\left(\frac up\right)$. As $k^{\times 2}$ has index $2$ in $k^\times$, the symbol is multiplicative in $u$. Also $\left(\frac{-1}\pi\right) = (-1)^{(q - 1)/2}$, since $k^\times$ is cyclic of order $q - 1$.
 
-For a unit $u$ of $\mathbb{Z}_2$ let $e(u)$ and $o(u)$ be the classes modulo $2$ of the whole numbers
+For a unit $u$ of $\mathbb{Z}_2$ let $e(u)$ and $o(u)$ be the classes modulo $2$ of the $2$-adic integers
 $$ e(u) = \frac{u - 1}2 , \qquad o(u) = \frac{u^2 - 1}8 . $$ {#eq:lqfm-eo}
 They depend only on $u$ modulo $8$:
 
@@ -74,7 +74,7 @@ The diagonal is not empty. We have $(a, a) = (a, -1)$, and this is $-1$ for $a =
 :::
 
 ::: pitfall pit:lqfm-diagonal (The symbol of a number with itself)
-In general $(a, a)$ is not $1$. The correct rules are $(a, -a) = 1$ and $(a, a) = (a, -1)$. The equation $z^2 = ax^2 + ay^2$ has a zero exactly if $a$ is a norm from $K(\sqrt{-1})$, that is, if $a$ is a sum of two squares in $K$.
+The symbol $(a, a)$ need not be $1$. The correct rules are $(a, -a) = 1$ and $(a, a) = (a, -1)$. The equation $z^2 = ax^2 + ay^2$ has a zero exactly if $a$ is a norm from $K(\sqrt{-1})$, that is, if $a$ is a sum of two squares in $K$.
 :::
 
 ## A proof from squares only

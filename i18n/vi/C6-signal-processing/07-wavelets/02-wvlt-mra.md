@@ -1,7 +1,7 @@
 ---
 title: "Các không gian chi tiết"
 source: content/C6-signal-processing/07-wavelets/02-wvlt-mra.md
-source_hash: "5b6392a5"
+source_hash: "0dc21825"
 translator: agent
 reviewed_by: ""
 ---

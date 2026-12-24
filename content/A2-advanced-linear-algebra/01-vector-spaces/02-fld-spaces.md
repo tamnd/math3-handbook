@@ -72,7 +72,7 @@ The rank of a matrix depends on the field. A matrix of integers is a matrix over
 ::: example ex:fld-rank-depends (A rank that depends on the field)
 The Vandermonde matrix on the numbers 1, 2 and 6 is
 $$ A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 4 \\ 1 & 6 & 36 \end{bmatrix} , \qquad \det A = (2 - 1)(6 - 1)(6 - 2) = 20 . $$
-Over $\mathbb{Q}$ its rank is 3. Over $\mathbb{F}_5$ the number 6 becomes 1 and 36 becomes 1, so rows 1 and 3 are equal, and the rank is 2. Over $\mathbb{F}_2$ the rows are $(1, 1, 1)$, $(1, 0, 0)$, $(1, 0, 0)$, and the rank is again 2. Over $\mathbb{F}_3$ and $\mathbb{F}_7$, which do not divide 20, the rank is 3. In general, let $r$ be the rank over $\mathbb{Q}$. The rank over $\mathbb{F}_p$ is at most $r$, and it is smaller only for the primes $p$ that divide every $r \times r$ minor, here only 2 and 5.
+Over $\mathbb{Q}$ its rank is 3. Over $\mathbb{F}_5$ the number 6 becomes 1 and 36 becomes 1, so rows 1 and 3 are equal, and the rank is 2. Over $\mathbb{F}_2$ the rows are $(1, 1, 1)$, $(1, 0, 0)$, $(1, 0, 0)$, and the rank is again 2. Over $\mathbb{F}_3$ and $\mathbb{F}_7$ the rank is 3, since 3 and 7 do not divide 20. In general, let $r$ be the rank over $\mathbb{Q}$. The rank over $\mathbb{F}_p$ is at most $r$, and it is smaller only for the primes $p$ that divide every $r \times r$ minor, here only 2 and 5.
 :::
 
 ## The plane over a finite field

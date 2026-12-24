@@ -2,7 +2,7 @@
 title: Heaps and heapsort
 ---
 
-Selection sort finds the largest key, puts it at the end, and repeats on the rest. Each search for the largest key costs $n - 1$ comparisons, so the method makes $\Theta(n^2)$ comparisons. Heapsort repeats the same steps, but it keeps the keys in a tree in which the largest key sits at the root. Then each step costs only $O(\log n)$ comparisons. The tree needs no pointers: it is stored in the array itself.
+Selection sort finds the largest key, puts it at the end, and repeats on the rest. Each search for the largest key costs at most $n - 1$ comparisons, so the method makes $\Theta(n^2)$ comparisons. Heapsort repeats the same steps, but it keeps the keys in a tree in which the largest key sits at the root. Then each step costs only $O(\log n)$ comparisons. The tree needs no pointers: it is stored in the array itself.
 
 ## The heap
 

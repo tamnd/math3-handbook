@@ -1,7 +1,7 @@
 ---
 title: Số học dấu phẩy động và sai số làm tròn
 source: content/C1-numerical-analysis/01-floating-point/index.md
-source_hash: "86ed6256"
+source_hash: "6c267e0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một máy tính giữ một tập hữu hạn các số với một số cố �
 Các số dương của một hệ dấu phẩy động đồ chơi với cơ số 2, ba chữ số nhị phân và các số mũ $-1, 0, 1, 2$. Khoảng cách gấp đôi từ một khoảng $[2^e, 2^{e + 1})$ sang khoảng kế tiếp. Các điểm rỗng dưới $1/2$ là các số dưới chuẩn. Các mũi tên chỉ phép làm tròn đến số gần nhất: $2.7$ đi đến $2.5$, và trường hợp hòa $5.5$ đi đến $6$, số có chữ số nhị phân cuối là chẵn.
 :::
 
-Mọi phương pháp số đều chạy trên các số như vậy, nên mọi kết quả đều mang sai số làm tròn. Một lần làm tròn thay đổi một số ít hơn một phần $10^{16}$, nhưng một số phép tính làm các sai số tăng lên đến khi không còn chữ số đúng nào. Chương này chứng minh một mô hình cho sai số của mỗi phép toán, chặn sai số của tổng và của đa thức, và chỉ ra cách triệt tiêu và các hệ thức truy hồi không ổn định phá hủy độ chính xác. Sau đó số điều kiện của một bài toán và sai số ngược của một phương pháp cho biết lỗi nằm ở bên nào trong hai bên.
+Mọi phương pháp số đều chạy trên các số như vậy, nên mọi kết quả đều mang sai số làm tròn. Một lần làm tròn thay đổi một số nhiều nhất khoảng một phần $10^{16}$, nhưng một số phép tính làm các sai số tăng lên đến khi không còn chữ số đúng nào. Chương này chứng minh một mô hình cho sai số của mỗi phép toán, chặn sai số của tổng và của đa thức, và chỉ ra cách triệt tiêu và các hệ thức truy hồi không ổn định phá hủy độ chính xác. Sau đó số điều kiện của một bài toán và sai số ngược của một phương pháp cho biết lỗi nằm ở bên nào trong hai bên.
 
 Các khối thuật toán của tập sách này đếm từ 1, còn các chương trình Go đếm từ 0. Các chương trình nằm trong `examples/C1/`, và mỗi hình được vẽ bởi một chương trình trong `figs/C1/` có kiểm tra các con số của nó.
 

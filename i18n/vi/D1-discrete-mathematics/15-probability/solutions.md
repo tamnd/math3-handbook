@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/15-probability/solutions.md
-source_hash: "64cb66e1"
+source_hash: "3b0aff5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Một lần chạy với hạt giống 1 cho các số sau; các số của bạ
 
 1. Với $n = 10, 20, 23, 30, 40, 50$, các ước lượng là $0.1168$, $0.4117$, $0.5078$, $0.7058$, $0.8909$ và $0.9700$. Các giá trị chính xác từ @eq:dp-birthday là $0.1169$, $0.4114$, $0.5073$, $0.7063$, $0.8912$ và $0.9704$.
 2. Với 10000 lần chạy cho mỗi trường hợp, các trung bình là $29.37$, $224.61$ và $518.04$, so với $n H_n = 29.29$, $224.96$ và $518.74$.
-3. Ước lượng có phương sai $p(1 - p)/T \le 1/(4T)$, nên độ lệch chuẩn của nó không quá $0.0016$ với $T = 100\,000$. Bất đẳng thức Chebyshev nói rằng một sai số từ $0.007$ trở lên có xác suất không quá $0.05$. Mọi sai số trong phần 1 đều dưới $0.001$.
+3. Ước lượng có phương sai $p(1 - p)/T \le 1/(4T)$, nên độ lệch chuẩn của nó không quá $0.0016$ với $T = 100\,000$. Bất đẳng thức Chebyshev nói rằng một sai số từ $0.007$ trở lên có xác suất không quá $0.052$. Mọi sai số trong phần 1 đều dưới $0.001$.
 :::
 
 ::: solution exr:dp-lean-linearity

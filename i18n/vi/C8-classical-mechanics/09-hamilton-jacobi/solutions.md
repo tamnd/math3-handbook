@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/solutions.md
-source_hash: "11ff9ecd"
+source_hash: "0f4aef31"
 translator: agent
 reviewed_by: ""
 ---
@@ -202,5 +202,5 @@ $$ \begin{gathered} \frac{\partial x}{\partial\mu_1} \cdot \frac{\partial x}{\pa
 Lấy đạo hàm của công thức thứ nhất trong phần 1 tại các không điểm của nó: $\phi'(\mu_1) = -\mu_1(\mu_1 - \mu_2)/\prod_i(\mu_1 - a_i) = -\mu_1(\mu_2 - \mu_1)/\prod_i(a_i - \mu_1)$. Vậy $\lvert\partial x/\partial\mu_1\rvert^2 = (\mu_2 - \mu_1)/A(\mu_1)$. Theo cách đó $\lvert\partial x/\partial\mu_2\rvert^2 = -(\mu_2 - \mu_1)/A(\mu_2)$. Cả hai đều dương, vì $A(\mu_1) > 0 > A(\mu_2)$. Các tọa độ là trực giao, nên $H$ là một nửa tổng của các $p_k^2$ chia cho các bình phương này, và đó là công thức đã cho.
 3. Đây là trường hợp 2 của @prop:hjac-separation với $B_1 = -\mu_1$ và $B_2 = \mu_2$. Cả hai phần cho cùng phương trình $\frac12A(\mu)p^2 + E\mu = \beta$, cho $(\mu_1, p_1)$ và cho $(\mu_2, p_2)$. Vậy
 $$ S = \sum_{k = 1}^2\int\sqrt{\frac{2(\beta - E\mu_k)}{A(\mu_k)}}\,d\mu_k = \sum_{k = 1}^2\int\sqrt{\frac{\mu_k(E\mu_k - \beta)}{2\prod_i(a_i - \mu_k)}}\,d\mu_k , $$
-với một dấu cho mỗi căn. Các đường trắc địa là $\partial S/\partial\beta = \text{const}$, và $\partial S/\partial E = t + \text{const}$ cho thời gian. Các tích phân chứa căn của một đa thức bậc $5$ theo $\mu$.
+với một dấu cho mỗi căn. Các đường trắc địa là $\partial S/\partial\beta = \text{const}$, và $\partial S/\partial E = t + \text{const}$ cho thời gian. Các tích phân chứa căn bậc hai của một đa thức bậc $5$ theo $\mu$.
 :::

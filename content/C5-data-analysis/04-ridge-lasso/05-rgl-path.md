@@ -67,7 +67,7 @@ On a piece with the active set $A$ and the signs $s$, @eq:rgl-piece shows that t
 
 ## Least angle regression
 
-The proof says how to follow the path. Start at $\lambda_{\max}$ with $b = 0$ and the active set of the column with the largest covariance. Move along the current piece until the next event, update $A$ and $s$, and repeat. This is **least angle regression** (LARS) with the lasso modification of B. Efron, T. Hastie, I. Johnstone and R. Tibshirani [@efron2004]. Along each piece all the active covariances stay equal to $\pm\lambda$, so the fit moves at equal angles to the active columns.
+The proof says how to follow the path. Start at $\lambda_{\max}$ with $b = 0$ and the active set of the column with the largest covariance in absolute value. Move along the current piece until the next event, update $A$ and $s$, and repeat. This is **least angle regression** (LARS) with the lasso modification of B. Efron, T. Hastie, I. Johnstone and R. Tibshirani [@efron2004]. Along each piece all the active covariances stay equal to $\pm\lambda$, so the fit moves at equal angles to the active columns.
 
 ::: algorithm alg:rgl-lars (Least angle regression for the lasso)
 Input: $X$ with $n \ge p$ and rank $p$, the response $y$.

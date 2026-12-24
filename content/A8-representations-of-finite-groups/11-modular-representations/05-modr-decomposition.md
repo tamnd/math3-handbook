@@ -83,7 +83,7 @@ If $p \nmid |G|$, the reduction of each $\chi \in \operatorname{Irr}(G)$ is simp
 ::: proof
 Here $k[G]$ is semisimple by @thm:msk-maschke, so $k[G] \cong \bigoplus_j S_j^{n_j}$ with $n_j = \dim S_j$ and $\sum_j n_j^2 = |G|$ (@cor:artw-closed). Also $k[G]$ is the reduction of the lattice $R[G]$ of the regular representation, whose character is $\sum_\chi \chi(1)\chi$. Comparing Brauer characters, $n_j = \sum_\chi d_{\chi j}\chi(1)$. Each row of $D$ has a nonzero entry. So
 $$ |G| = \sum_j n_j^2 \ge \sum_j\sum_\chi d_{\chi j}^2\chi(1)^2 \ge \sum_\chi \chi(1)^2 = |G| . $$
-Equality forces each row to have exactly one entry, equal to $1$, and each column to have at most one nonzero entry. Since every class is $p$-regular, $D$ is square, so it is a permutation matrix.
+Equality forces each row to have exactly one nonzero entry, equal to $1$, and each column to have at most one nonzero entry. Since every class is $p$-regular, $D$ is square, so it is a permutation matrix.
 :::
 
 ::: check chk:modr-decomposition

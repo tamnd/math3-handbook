@@ -36,7 +36,7 @@ The second sequence has ${}^{II}E_1 = 0$, and it does not converge to $H(\operat
 ::: example ex:dbcx-not-complete (All layers are acyclic)
 Let $C$ be $\mathbb{Z} \xrightarrow{3} \mathbb{Z}$ in the degrees $0$ and $1$. Let $F^pC = 2^pC$ for $p \geq 0$ and $F^pC = C$ for $p < 0$. Each layer $p \geq 0$ is $\mathbb{Z}/2 \xrightarrow{3} \mathbb{Z}/2$, and this is an isomorphism. So $E_1 = 0$. But $H^1(C) = \mathbb{Z}/3$.
 
-The filtration is exhaustive, and $\bigcap_p F^pC = 0$. It is not bounded below. The sum $F^pH^1(C)$ is all of $\mathbb{Z}/3$ for each $p$, because $2^p$ is invertible modulo $3$. The layers see a number only through its last binary digits, and with these digits $3$ is invertible: the series $3^{-1} = 1 - 2 + 4 - 8 + \cdots$ converges in the $2$-adic integers. If we replace $\mathbb{Z}$ by its completion, then the complex is acyclic, and page and limit agree again.
+The filtration is exhaustive, and $\bigcap_p F^pC = 0$. It is not bounded below. The group $F^pH^1(C)$ is all of $\mathbb{Z}/3$ for each $p$, because $2^p$ is invertible modulo $3$. The layers see a number only through its last binary digits, and with these digits $3$ is invertible: the series $3^{-1} = 1 - 2 + 4 - 8 + \cdots$ converges in the $2$-adic integers. If we replace $\mathbb{Z}$ by its completion, then the complex is acyclic, and page and limit agree again.
 :::
 
 So before using a page, check that its filtration reaches all elements and is $0$ far out in each degree. There are theorems for complete filtrations as well [@weibel1994, Section 5.5], but we do not need them.

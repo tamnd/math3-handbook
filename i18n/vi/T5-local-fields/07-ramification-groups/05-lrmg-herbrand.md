@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thương và hàm Herbrand"
 source: content/T5-local-fields/07-ramification-groups/05-lrmg-herbrand.md
-source_hash: "d85eca82"
+source_hash: "9d05d5d0"
 translator: agent
 reviewed_by: ""
 ---

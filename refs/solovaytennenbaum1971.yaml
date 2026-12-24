@@ -1,0 +1,12 @@
+key: solovaytennenbaum1971
+type: article
+authors: [R. M. Solovay, S. Tennenbaum]
+title: Iterated Cohen extensions and Souslin's problem
+journal: Annals of Mathematics
+volume: 94
+number: 2
+year: 1971
+pages: 201-245
+doi: 10.2307/1970860
+open: false
+note: The first iteration of forcing. It gives a model of ZFC in which there is no Suslin tree.

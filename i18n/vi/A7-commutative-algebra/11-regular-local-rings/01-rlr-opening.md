@@ -2,7 +2,7 @@
 title: "Điểm trơn và điểm kỳ dị"
 label: sec:rlr-opening
 source: content/A7-commutative-algebra/11-regular-local-rings/01-rlr-opening.md
-source_hash: "d3f32c84"
+source_hash: "f7268e36"
 translator: agent
 reviewed_by: ""
 ---
