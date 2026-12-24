@@ -41,7 +41,7 @@ $$ D_{\alpha, \beta} = \{p : p(\alpha, n) \ne p(\beta, n) \text{ for some } n \t
 This set is in $M$. It is dense: a condition $p$ is finite, so there is a column $n$ in which $p$ decides nothing. We add the values $p(\alpha, n) = 0$ and $p(\beta, n) = 1$. So $G$ meets $D_{\alpha, \beta}$, and $g_\alpha \ne g_\beta$. The map $\alpha \mapsto g_\alpha$ from $\omega_2^M$ to the reals is one-to-one.
 
 ::: pitfall
-This does not show yet that the [[continuum-hypothesis]] fails in a larger model. The set $\omega_2^M$ is a countable ordinal in $\mathbf{V}$. In the larger model it has at least $\omega_2^M$ many reals, but is $\omega_2^M$ still the second uncountable cardinal there? The example before shows that a generic filter can destroy cardinals. Chapter 6 answers the question for $\operatorname{Fn}(\lambda \times \omega, 2)$.
+This does not show yet that the [[continuum-hypothesis]] fails in a larger model. The set $\omega_2^M$ is a countable ordinal in $\mathbf{V}$. In the larger model it has at least $\omega_2^M$ many reals, but is $\omega_2^M$ still the second uncountable cardinal there? The example $\operatorname{Fn}(\omega, \lambda)$ above shows that a generic filter can destroy cardinals. Chapter 6 answers the question for $\operatorname{Fn}(\lambda \times \omega, 2)$.
 :::
 
 ## Four forms of the definition

@@ -164,7 +164,7 @@ So $B_{\neg c} \cong \operatorname{RO}(\mathbb{Q})$. We show that $\mathbb{Q}$ i
 ::: solution exr:fpos-two-colors
 Let $\mathbb{P}$ be the set of all finite strictly increasing functions $p$ from a part of $A$ to $B$ such that $a$ and $p(a)$ have the same colour for each $a \in \operatorname{dom}(p)$. The order is $\supseteq$.
 
-The sets $D_a = \{p : a \in \operatorname{dom}(p)\}$ are dense. Let $p = \{(a_1, b_1), \dots, (a_n, b_n)\}$ with $a_1 < \dots < a_n$, and let $a \notin \operatorname{dom}(p)$. If $a_i < a < a_{i + 1}$, then between $b_i$ and $b_{i + 1}$ there is an element $b$ with the colour of $a$. If $a < a_1$, then take $b' < b_1$, which exists since $B$ has no end points. Between $b'$ and $b_1$ there is an element $b$ with the colour of $a$. The case $a > a_n$ is similar. If $n = 0$, then take $b$ between any two elements of $B$. In all cases $p \cup \{(a, b)\} \in D_a$. With $A$ and $B$ exchanged, the sets $E_b = \{p : b \in \operatorname{ran}(p)\}$ are dense.
+The sets $D_a = \{p : a \in \operatorname{dom}(p)\}$ are dense. Let $p = \{(a_1, b_1), \dots, (a_n, b_n)\}$ with $a_1 < \dots < a_n$, and let $a \notin \operatorname{dom}(p)$. If $a_i < a < a_{i + 1}$, then between $b_i$ and $b_{i + 1}$ there is an element $b$ with the colour of $a$. If $a < a_1$, then take $b' < b_1$, which exists since $B$ has no end points. Between $b'$ and $b_1$ there is an element $b$ with the colour of $a$. The case $a > a_n$ is similar. If $n = 0$, then take any $b \in B$ with the colour of $a$. In all cases $p \cup \{(a, b)\} \in D_a$. With $A$ and $B$ exchanged, the sets $E_b = \{p : b \in \operatorname{ran}(p)\}$ are dense.
 
 These are countably many dense sets. So a filter $G$ meets them all, and as in the proof of @thm:fpos-back-and-forth the function $\bigcup G$ is an isomorphism from $A$ to $B$. It keeps the colours, since each of its pairs is in some $p \in G$.
 :::
@@ -194,7 +194,7 @@ There are 154 maximal antichains:
 |---|---|---|---|---|---|---|---|---|
 | Number | 1 | 3 | 12 | 33 | 50 | 42 | 12 | 1 |
 
-The largest one has 8 elements. It consists of the functions from 3 to 2 with all three values. No antichain is larger: each condition is a part of at least one of these 8 functions, and two incompatible conditions are never parts of the same function.
+The largest one has 8 elements. It consists of the functions from 3 to 2 with a value at each of the three places. No antichain is larger: each condition is a part of at least one of these 8 functions, and two incompatible conditions are never parts of the same function.
 :::
 
 ::: solution exr:fpos-lean
