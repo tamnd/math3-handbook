@@ -391,7 +391,7 @@ volumes:
     budget: 400
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
-    status: planned
+    status: writing
   - code: F15
     title: History of Modern Mathematics
     slug: history-of-modern-mathematics
