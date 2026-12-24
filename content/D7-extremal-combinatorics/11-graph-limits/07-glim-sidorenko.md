@@ -85,7 +85,7 @@ Let $H$ be a bipartite graph with the sides $A$ and $B$, and let a vertex $a_0 \
 @fig:glim-dominating-vertex shows such a graph.
 
 ::: figure fig:glim-dominating-vertex {fig=d7-glim-dominating-vertex width=1}
-The choice of the points in the proof of @thm:glim-cfs, for $A = \{a_0, a_1, a_2\}$ and $B = \{b_1, b_2, b_3, b_4\}$, where $a_1$ is adjacent to $b_1, b_2, b_3$ and $a_2$ to $b_3, b_4$. (a) Choose $x_{a_0}$. (b) For given $x_{a_0}$ choose the points of $B$, independently. (c) For each other vertex $a$ choose $x_a$ for given points of its neighbors $N(a)$, as a new copy of $x_{a_0}$. The new edges are red.
+The choice of the points in the proof of @thm:glim-cfs, for $A = \{a_0, a_1, a_2\}$ and $B = \{b_1, b_2, b_3, b_4\}$, where $a_1$ is adjacent to $b_1, b_2, b_3$ and $a_2$ to $b_3, b_4$. (a) Choose $x_{a_0}$. (b) For given $x_{a_0}$ choose the points of $B$, independently. (c) For each other vertex $a$ choose $x_a$ for given points of its neighbors $N(a)$, as a new copy of $x_{a_0}$. The new edges are red, and the points that are not yet chosen are gray rings.
 :::
 
 ::: proof
