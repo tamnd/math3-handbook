@@ -14101,3 +14101,83 @@
   home: N20/08-currents/08-curr-flat-norm
   prerequisites: [geometric-current, current-mass, integral-current]
   mathlib: none
+- id: varifold
+  term:
+    en: varifold
+    vi: varifold
+  forms:
+    en: [varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/02-vrfd-varifolds
+  prerequisites: [radon-measure]
+  mathlib: none
+- id: rectifiable-varifold
+  term:
+    en: rectifiable varifold
+    vi: varifold khả trường
+  forms:
+    en: [rectifiable varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/02-vrfd-varifolds
+  prerequisites: [varifold, rectifiable-set, approximate-tangent-plane]
+  mathlib: none
+- id: varifold-first-variation
+  term:
+    en: first variation of a varifold
+    vi: biến phân bậc nhất của varifold
+  forms:
+    en: [first variations of varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/03-vrfd-first-variation
+  prerequisites: [varifold, lipschitz-jacobian]
+  mathlib: none
+- id: stationary-varifold
+  term:
+    en: stationary varifold
+    vi: varifold dừng
+  forms:
+    en: [stationary varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/03-vrfd-first-variation
+  prerequisites: [varifold-first-variation]
+  mathlib: none
+- id: generalized-mean-curvature
+  term:
+    en: generalized mean curvature
+    vi: độ cong trung bình suy rộng
+  forms:
+    en: []
+    vi: []
+  home: N20/10-varifolds-allard/03-vrfd-first-variation
+  prerequisites: [varifold-first-variation, mean-curvature]
+  mathlib: none
+- id: area-monotonicity-formula
+  term:
+    en: monotonicity formula for area
+    vi: công thức đơn điệu cho diện tích
+  forms:
+    en: [monotonicity formulas for area]
+    vi: []
+  home: N20/10-varifolds-allard/04-vrfd-monotonicity
+  prerequisites: [stationary-varifold, generalized-mean-curvature, measure-density]
+  mathlib: none
+- id: tilt-excess
+  term:
+    en: tilt excess
+    vi: độ dôi nghiêng
+  forms:
+    en: []
+    vi: []
+  home: N20/10-varifolds-allard/06-vrfd-excess
+  prerequisites: [rectifiable-varifold]
+  mathlib: none
+- id: allard-regularity-theorem
+  term:
+    en: Allard's regularity theorem
+    vi: định lý chính quy Allard
+  forms:
+    en: []
+    vi: []
+  home: N20/10-varifolds-allard/07-vrfd-allard
+  prerequisites: [area-monotonicity-formula, tilt-excess, harmonic-function]
+  mathlib: none

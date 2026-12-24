@@ -19,5 +19,5 @@ title: Summary
 | $\mathbf{v}(M, \theta)$ | the varifold of a set $M$ with the multiplicity $\theta$ | @sec:vrfd-varifolds |
 | $\operatorname{div}_S X$ | the divergence of the field $X$ along the plane $S$ | @sec:vrfd-first-variation |
 | $\delta V$ | the first variation of $V$ | @sec:vrfd-first-variation |
-| $\vec H$ | the generalized mean curvature | @sec:vrfd-first-variation |
+| $\vec{H}$ | the generalized mean curvature | @sec:vrfd-first-variation |
 | $E(x, r, T)$ | the tilt excess in $B(x, r)$ for the plane $T$ | @sec:vrfd-excess |

@@ -269,6 +269,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: N20
+        meaning: 'the orthogonal projection of R^n onto a linear subspace S, as P_S'
       - scope: P8/09-vc-dimension
         meaning: 'the empirical measure of the sample X_1, \dots, X_N, as P_N'
       - meaning: the path graph with n vertices, as P_n
@@ -2983,6 +2985,9 @@ symbols:
     concept: graph-edge
     volume: D1
     local:
+      - scope: N20/10-varifolds-allard
+        meaning: 'the tilt excess of a varifold in the ball B(x, r) for the plane T, as E(x, r, T)'
+        concept: tilt-excess
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
@@ -13565,6 +13570,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the generalized mean curvature vector of a varifold, the density of its first variation with the sign changed'
+        concept: generalized-mean-curvature
   # G8 Riemannian Geometry, Chapter 5
   - latex: 'R_\gamma'
     meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
@@ -15142,9 +15148,11 @@ symbols:
   - latex: '\lVert V \rVert'
     meaning: 'the weight of a varifold V, a Radon measure'
     volume: N20
+    concept: varifold
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
     volume: N20
+    concept: varifold-first-variation
   # G17 Geometric Group Theory, Chapter 4
   - latex: '(. \mid .)_.'
     meaning: the Gromov product of the points y and z of a metric space at the point o, as (y \mid z)_o
@@ -15368,4 +15376,13 @@ symbols:
   - latex: '\mathbf{F}_{\mathbb{Z}}(.)'
     meaning: 'the flat norm of an integral current T with integral currents only, as \mathbf{F}_{\mathbb{Z}}(T)'
     concept: flat-norm
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 10
+  - latex: '\mathbf{v}(M, \theta)'
+    meaning: 'the varifold of a rectifiable set M with the multiplicity \theta'
+    concept: rectifiable-varifold
+    volume: N20
+  - latex: '\operatorname{div}_S X'
+    meaning: 'the divergence of a vector field X along the plane S, the trace of P_S DX'
+    concept: varifold-first-variation
     volume: N20
