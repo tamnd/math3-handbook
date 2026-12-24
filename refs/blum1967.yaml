@@ -1,0 +1,12 @@
+key: blum1967
+type: article
+authors: [Manuel Blum]
+title: A machine-independent theory of the complexity of recursive functions
+venue: Journal of the ACM
+volume: "14"
+number: "2"
+pages: 322-336
+year: 1967
+doi: 10.1145/321386.321395
+open: false
+note: Defines measures of complexity by two axioms and proves the speedup theorem, by which some computable functions have no fastest program.

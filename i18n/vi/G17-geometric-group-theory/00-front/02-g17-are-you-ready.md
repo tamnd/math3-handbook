@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/G17-geometric-group-theory/00-front/02-g17-are-you-ready.md
-source_hash: "d6f8f602"
+source_hash: "d2eb4e39"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,5 +34,5 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 12. Cho $U$ là một toán tử unita trên một không gian Hilbert $\mathcal{H}$, và cho $V$ là tập mọi $v$ với $Uv = v$. Chứng minh rằng $V$ là một không gian con đóng, và rằng $U$ biến phần bù trực giao của $V$ vào chính phần bù đó.
 13. Trên $\ell^2(\mathbb{Z})$ đặt $(Af)(n) = \tfrac{1}{2}(f(n - 1) + f(n + 1))$. Chứng minh rằng $A$ tự liên hợp và có chuẩn bằng 1. Có hàm $f \ne 0$ nào trong $\ell^2(\mathbb{Z})$ với $Af = f$ không?
-14. Cho $e_1, e_2, \dots$ là một dãy trực chuẩn trong một không gian Hilbert. Chứng minh rằng dãy này hội tụ yếu đến 0, và rằng nó không hội tụ theo chuẩn. Tìm các tổ hợp lồi của các $e_k$ hội tụ đến 0 theo chuẩn.
+14. Cho $C$ là một tập con lồi đóng khác rỗng của một không gian Hilbert. Chứng minh rằng có đúng một điểm của $C$ có chuẩn nhỏ nhất. Cho $U$ là một toán tử unita đưa $C$ vào chính nó. Chứng minh rằng $U$ giữ cố định điểm này.
 15. Cho $T$ là một toán tử tự liên hợp bị chặn trên một không gian Hilbert, thỏa mãn $\langle Tx, x \rangle \ge 0$ với mỗi $x$, và cho $R$ là căn bậc hai dương của nó. Chứng minh rằng $Rx = 0$ khi và chỉ khi $Tx = 0$. Chứng minh rằng $\lVert Rx \rVert^2 = \langle Tx, x \rangle$.

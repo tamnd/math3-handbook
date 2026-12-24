@@ -4331,6 +4331,15 @@ Terms that the plan homes, by chapter:
 | 9 | s-cobordism theorem; elementary matrix; change of basis | định lý s-cobordism; ma trận sơ cấp; phép đổi cơ sở |
 | 10 | exotic sphere; Milnor's sphere bundle; Milnor's invariant | mặt cầu lạ; phân thớ mặt cầu của Milnor; bất biến Milnor |
 | 10 | plumbing; group of homotopy spheres; twisted sphere | phép dán ống; nhóm các mặt cầu đồng luân; mặt cầu xoắn |
+| 10 | standard sphere; homotopy 7-sphere; homology 7-sphere | mặt cầu chuẩn tắc; mặt cầu đồng luân 7 chiều; mặt cầu đồng điều 7 chiều |
+| 10 | grid of coordinates; corner (of a coordinate line) | lưới tọa độ; điểm gãy |
+| 10 | power map; imaginary quaternion; quaternionic projective plane | ánh xạ lũy thừa; quaternion thuần ảo; mặt phẳng xạ ảnh quaternion |
+| 10 | clutching map; tautological bundle | hàm dán; phân thớ tự nhiên, both as in G4 |
+| 10 | to plumb along a graph; arm (of a graph); chain | dán ống theo một đồ thị; nhánh; đồ thị đường đi |
+| 10 | leading principal minors | các định thức con chính ở góc trên bên trái |
+| 10 | to close a manifold with a disc; extension by zero | đóng đa tạp bằng một đĩa; mở rộng bằng số 0 |
+| 10 | up to h-cobordism; up to isotopy | sai khác một h-cobordism; sai khác một phép đẳng luân |
+| 10 | sectional curvature; bi-invariant metric | độ cong thiết diện; mêtric song bất biến |
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
 | 11 | formal immersion; partial differential relation; h-principle | phép dìm hình thức; quan hệ đạo hàm riêng; nguyên lý h |
 | 11 | ample relation; convex integration; sphere eversion | quan hệ dồi dào; tích phân lồi, as in G3; phép lộn mặt cầu |
@@ -4450,6 +4459,9 @@ Terms that the plan homes, by chapter:
 | 9 | card, deck, feature, filling (of the game); record; free point; machine word | lá bài, bộ bài, đặc điểm, kiểu tô; kỷ lục; điểm tự do; từ máy |
 | 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
 | 10 | positive homomorphism; semidefinite method; Goodman's theorem | đồng cấu dương; phương pháp nửa xác định; định lý Goodman |
+| 10 | size (of a flag, of a type); nonroot; missing edge; marked vertex | cỡ; đỉnh không phải đỉnh gốc; cạnh thiếu; đỉnh được đánh dấu |
+| 10 | average (of a flag); mean (of a random number); chain rule (for flags) | trung bình, lấy trung bình; giá trị trung bình; quy tắc dây chuyền |
+| 10 | target (of a certificate); dual problem; floating numbers; chord; arc (of a curve) | mục tiêu; bài toán đối ngẫu; số dấu phẩy động; dây cung; cung |
 | 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
 | 11 | cut norm; cut distance | chuẩn lát cắt; khoảng cách lát cắt |
 | 11 | Sidorenko property; Sidorenko's conjecture; forcing graph | tính chất Sidorenko; giả thuyết Sidorenko; đồ thị cưỡng bức |
@@ -4714,6 +4726,16 @@ Words of the running text:
 | node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
 | normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
 | club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
+| entry (of a name); an entry counts; clause (of a definition) | mục, in small letters, because Mục with a number is a section; mục đó được tính; điều khoản, because Mệnh đề is a proposition |
+| to force; $p$ decides $\varphi$; statement about names; forcing table | cưỡng bức; $p$ quyết định $\varphi$; phát biểu về các tên; bảng cưỡng bức |
+| domain of a name; level of a name; to glue names | miền xác định của tên; tầng của tên; dán các tên |
+| generic over $M$; generic for $\mathbb{P}$ over $M$ | generic trên $M$; generic trên $\mathbb{P}$ đối với $M$ |
+| forcing argument; metatheory; base theory; normal form | lập luận forcing; siêu lý thuyết; lý thuyết cơ sở; dạng chuẩn |
+| open dense set of conditions; predense set; dense below $p$ | tập điều kiện mở trù mật; tập tiền trù mật; trù mật dưới $p$ |
+| incompatible conditions; stronger (condition); equal in strength; atomless | các điều kiện không tương thích; mạnh hơn; mạnh như nhau; không có nguyên tử |
+| to meet (a dense set); downward closure; greatest common extension | gặp; bao đóng xuống dưới; mở rộng chung lớn nhất |
+| complete embedding; reduction; separative quotient; join; meet | phép nhúng đầy đủ; thu gọn; thương phân tách; cận trên nhỏ nhất; cận dưới lớn nhất |
+| piece (of a set to be built); demand; to collapse a cardinal | mẩu; yêu cầu; làm sụp bản số |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
@@ -4784,6 +4806,12 @@ Words that need a choice:
 | Hall's ray; to crowd at 3 | tia Hall; dồn về $3$ |
 | Padé approximant; type; exact order of the error | xấp xỉ Padé, with the English in brackets once; kiểu; cấp đúng của sai số |
 | three-distance theorem; almost all q; Zaremba's conjecture | định lý ba khoảng cách; hầu hết $q$; giả thuyết Zaremba |
+| Hermite's identity, Hermite's integral; Beukers's integral; integrand | đồng nhất thức Hermite, tích phân Hermite; tích phân Beukers; hàm dưới dấu tích phân |
+| Hermite fractions, Beukers fractions; form $a - b\xi$ | các phân số Hermite, các phân số Beukers; dạng |
+| residual set, meagre set; Hausdorff dimension zero | tập phần dư, tập gầy; số chiều Hausdorff bằng không |
+| telescoping sum; base (of a power); critical point | tổng thu gọn; cơ số; điểm tới hạn |
+| zero of order $s$ | không điểm cấp $s$ |
+| Mahler's classes; $S$-number, $U$-number; squaring the circle | các lớp của Mahler; số $S$, số $U$; cầu phương hình tròn |
 
 Terms that the plan homes, by chapter:
 
@@ -4797,8 +4825,11 @@ Terms that the plan homes, by chapter:
 | 2 | three-distance theorem; Zaremba's conjecture | định lý ba khoảng cách; giả thuyết Zaremba |
 | 3 | measure of irrationality; measure of transcendence; auxiliary function | độ đo tính vô tỉ; độ đo tính siêu việt; hàm phụ trợ |
 | 3 | Hermite's theorem; Lindemann's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$ |
+| 3 | Liouville's constant; Hermite fractions | hằng số Liouville; các phân số Hermite |
 | 4 | Lindemann-Weierstrass theorem; exponential sum with algebraic coefficients | định lý Lindemann-Weierstrass; tổng các hàm mũ với hệ số đại số |
 | 4 | E-function; Siegel-Shidlovskii theorem; Schanuel's conjecture | hàm E; định lý Siegel-Shidlovskii; giả thuyết Schanuel |
+| 4 | formal sum; value of a formal sum; complete formal sum; leading exponent | tổng hình thức; giá trị của tổng hình thức; tổng hình thức đầy đủ; số mũ cao nhất |
+| 4 | full set of conjugates; group ring; relation; arc and chord | tập liên hợp đầy đủ; vành nhóm; hệ thức; cung và dây cung |
 | 5 | Gelfond-Schneider theorem; Hilbert's seventh problem; Siegel's lemma | định lý Gelfond-Schneider; bài toán thứ bảy của Hilbert; bổ đề Siegel |
 | 5 | interpolation determinant; six exponentials theorem; Liouville's inequality | định thức nội suy; định lý sáu hàm mũ; bất đẳng thức Liouville |
 | 6 | linear form in logarithms; Baker's theorem; Baker-Wüstholz theorem; Matveev's theorem | dạng tuyến tính của các lôgarit; định lý Baker; định lý Baker-Wüstholz; định lý Matveev |

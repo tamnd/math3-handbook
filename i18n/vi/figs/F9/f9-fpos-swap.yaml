@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fpos-swap.py in Vietnamese.
+alt:
+  f9-fpos-swap: "Chín điều kiện của Fn(2, 2) trong ba hàng, với thứ tự của chúng. Ô 1 chấm được ghi p, ô 01 được ghi q, và ô 0 chấm được ghi i của p. Các mũi tên cong có hai đầu nhọn nối 1 chấm với 0 chấm, 00 với 10, 01 với 11. Ô 01 nằm dưới ô 0 chấm."

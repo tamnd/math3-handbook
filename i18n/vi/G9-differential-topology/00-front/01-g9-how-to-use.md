@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G9-differential-topology/00-front/01-g9-how-to-use.md
-source_hash: "4b4d3a68"
+source_hash: "32c7be6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,9 +64,9 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo và sách kinh điển. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách về các công cụ khác. Định lý ký số trong Chương 10 là một định lý như vậy, và sự phân loại của Kervaire và Milnor là một định lý khác. Sách đánh dấu từng định lý đó và cho biết có thể tìm chứng minh ở đâu. Tên của mỗi định lý cho biết nó đúng trong những số chiều nào.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách về các công cụ khác. Định lý ký số, mà các Chương 8 và 10 dùng, là một định lý như vậy. Sự phân loại của Kervaire và Milnor trong Chương 10 là một định lý khác. Sách đánh dấu từng định lý đó và cho biết có thể tìm chứng minh ở đâu. Tên của mỗi định lý cho biết nó đúng trong những số chiều nào.
 
-Bốn chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục này cho thấy chỗ chương đó gặp một cuốn sách về sau. Không mục nào khác dùng nó, và @fig:g9-chapter-graph không vẽ nó.
+Năm chương (2, 6, 7, 9 và 10) kết thúc bằng một mục ngắn cho thấy chỗ chương đó gặp một cuốn sách về sau. Không mục nào khác dùng mục này, và @fig:g9-chapter-graph không vẽ nó.
 
 ## Cách đọc
 
@@ -112,15 +112,15 @@ Phần IV, các Chương 9 đến 11, là về các mặt cầu. Chương 9 ch�
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:g9-chapter-graph kiểm tra điều này theo từng mục.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục cần cho các định nghĩa, định lý và chứng minh trong các mục của lộ trình đó. Chương trình của @fig:g9-chapter-graph kiểm tra điều này theo từng mục. Một ví dụ hay một nhận xét có thể dẫn đến một mục nằm ngoài lộ trình. Bạn có thể bỏ qua ví dụ hay nhận xét đó, hoặc đọc sau.
 
-- Cột mốc: các Mục 1.1, 1.6, 1.7, 2.1 đến 2.6 và 4.1 đến 4.3. Sau đó là các Mục 5.1 đến 5.7, 6.1 đến 6.5, 7.1 đến 7.6 và 9.1 đến 9.7.
-- Lộ trình đến các mặt cầu lạ: cột mốc, rồi các Mục 4.6, 8.1, 8.2 và 8.6, và Chương 10.
-- Lộ trình đến G18 Tôpô chiều thấp: các Mục 1.1, 1.6 và 1.7, Chương 2, các Mục 4.1 đến 4.4 và 4.8, và các Chương 5 đến 7.
-- Lộ trình đến G28 Lý thuyết phẫu thuật: các Chương 1 và 2, và các Chương 4 đến 10.
-- Lộ trình đến G29 Kỳ dị: các Chương 1 và 2, các Mục 5.1 đến 5.8, và Chương 6.
-- Lộ trình đến G36 Lý thuyết Floer: các Chương 1 và 2, các Mục 4.1 đến 4.7 và 5.1 đến 5.7, Chương 6, và các Mục 7.1 đến 7.6.
+- Cột mốc: các Mục 1.1, 1.2, 1.6, 1.7, 2.1 đến 2.6, 3.1, 3.2, 4.1 đến 4.4 và 4.8. Sau đó là các Mục 5.1 đến 5.7, 6.1 đến 6.5, 7.1 đến 7.6 và 9.1 đến 9.7.
+- Lộ trình đến các mặt cầu lạ: các mục của cột mốc, thêm các Mục 4.5 đến 4.7, 7.7, 7.8, 8.1, 8.2 và 8.6, mỗi mục ở đúng vị trí theo thứ tự của sách, và Chương 10.
+- Lộ trình đến G18 Tôpô chiều thấp: các Mục 1.1, 1.2, 1.6 và 1.7, Chương 2, các Mục 3.1, 3.2, 4.1 đến 4.4, 4.6 và 4.8. Sau đó là các Chương 5 đến 7.
+- Lộ trình đến G28 Lý thuyết phẫu thuật: các Chương 1 và 2, các Mục 3.1 và 3.2, và các Chương 4 đến 10.
+- Lộ trình đến G29 Kỳ dị: các Chương 1 và 2, các Mục 5.1 đến 5.5 và 5.8, và Chương 6.
+- Lộ trình đến G36 Lý thuyết Floer: các Chương 1 và 2, các Mục 3.1, 3.2, 4.1 đến 4.8 và 5.1 đến 5.7, Chương 6, và các Mục 7.1 đến 7.6.
 - Nguyên lý h: các Mục 1.1, 1.6, 1.7, 2.1 đến 2.4, 2.6 và 2.7, và Chương 11.
 - Một khóa học một học kỳ: các Mục 1.1 đến 1.4, 1.6, 1.7, 2.1 đến 2.6, 3.1 đến 3.6 và 4.1 đến 4.8. Sau đó là các Mục 5.1 đến 5.7, 6.1 đến 6.7 và 7.1 đến 7.7.
 
-Một lộ trình bắt đầu với Mục 1.6 dùng định lý Sard cho các ánh xạ trơn, mà G4, Mục 4.4 chứng minh. Các Mục 1.2 đến 1.5 dành cho các ánh xạ có ít đạo hàm hơn.
+Một lộ trình không có Mục 1.4 dùng định lý Sard cho các ánh xạ trơn, mà G4, Mục 4.4 chứng minh. Các Mục 1.3 đến 1.5 dành cho các ánh xạ có ít đạo hàm hơn.

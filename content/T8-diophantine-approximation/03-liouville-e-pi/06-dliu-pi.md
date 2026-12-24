@@ -2,7 +2,7 @@
 title: $\pi$ is transcendental
 ---
 
-For $\pi$ we do not have a sequence of powers. We have one equation, $e^{i\pi} = -1$. If $\pi$ is algebraic, then so is $i\pi$. Lindemann saw how to use this. Multiply $1 + e^{\alpha} = 0$ over all conjugates $\alpha$ of $i\pi$, and expand the product. Hermite's integral then works for the new exponents, which are algebraic numbers in place of integers.
+For $\pi$ we do not have a sequence of powers. We have one equation, $e^{i\pi} = -1$. If $\pi$ is algebraic, then so is $i\pi$. Lindemann saw how to use this. Multiply the factors $1 + e^{\alpha}$ over all conjugates $\alpha$ of $i\pi$. The factor of $i\pi$ is $0$, so the product is $0$. Then expand the product. Hermite's integral then works for the new exponents, which are algebraic numbers in place of integers.
 
 ::: theorem thm:dliu-pi (Lindemann's theorem) {lean="none: not in the pinned Mathlib, which has irrational_pi; later versions have Real.transcendental_pi"}
 The number $\pi$ is transcendental.

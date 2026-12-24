@@ -1,0 +1,13 @@
+key: humphries1979
+type: incollection
+authors: [Stephen P. Humphries]
+title: "Generators for the mapping class group"
+booktitle: Topology of Low-Dimensional Manifolds
+series: Lecture Notes in Mathematics 722
+publisher: Springer
+address: Berlin
+year: 1979
+pages: 44-47
+doi: 10.1007/BFb0063188
+open: false
+note: Shows that 2g + 1 twists generate the mapping class group of a closed surface of genus g, and that fewer twists do not for g at least 2.
