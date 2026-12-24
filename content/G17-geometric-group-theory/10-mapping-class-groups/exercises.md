@@ -15,7 +15,7 @@ Which of the matrices $\begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}$, $\begin{p
 :::
 
 ::: exercise exr:mcgs-regions {level=1}
-Two tight curves on $S_2$ cross $n \geq 1$ times, and they cut the surface into discs. How many discs are there? Show that each disc has an even number of sides, at least $4$, and that $n \geq 3$. For $n = 3$, how many sides are there?
+Two tight curves on $S_2$ cross $n \geq 1$ times, and they cut the surface into discs. How many discs are there? Show that each disc has an even number of sides, at least $4$, and that $n \geq 3$. For $n = 4$, how many sides are there together?
 :::
 
 ::: exercise exr:mcgs-conjugation {level=2}
@@ -23,7 +23,7 @@ Let $f \colon S \to S$ be a homeomorphism that reverses the orientation. Show th
 :::
 
 ::: exercise exr:mcgs-conjugate-twists {level=2}
-Let $i(a, b) = 1$. Show without the classification of surfaces that $T_a$ and $T_b$ are conjugate. Deduce with @lem:mcgs-connected that all twists about nonseparating curves are conjugate in $\operatorname{Mod}(S_g)$ for $g \geq 1$.
+Let $i(a, b) = 1$. Show without @prop:mcgs-change that $T_a$ and $T_b$ are conjugate. Deduce with @lem:mcgs-connected that all twists about nonseparating curves are conjugate in $\operatorname{Mod}(S_g)$ for $g \geq 1$.
 :::
 
 ::: exercise exr:mcgs-orders {level=2}
@@ -43,7 +43,7 @@ Show that the centre of $\operatorname{Mod}(S_g)$ is trivial for $g \geq 3$. Use
 :::
 
 ::: exercise exr:mcgs-braids {level=3}
-Let $D$ be the unit disc with $n$ marked points $P$ in its interior. Show that $\operatorname{Mod}(D)$ is isomorphic to the braid group $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ of @prop:covr-braids. You may use this fact: for a loop $P_t$ of $n$-point sets there are homeomorphisms $h_t$ of $D$ that fix the boundary, with $h_0 = \mathrm{id}$ and $h_t(P) = P_t$. For a continuous family of loops they can be chosen continuously.
+Let $D$ be the unit disc with $n$ marked points $P$ in its interior (an open disc, so a plane). Show that $\operatorname{Mod}(D)$ is isomorphic to the braid group $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ of @prop:covr-braids. You may use this fact: for a loop $P_t$ of $n$-point sets there are homeomorphisms $h_t$ of $D$ that fix the boundary, with $h_0 = \mathrm{id}$ and $h_t(P) = P_t$. For a continuous family of loops they can be chosen continuously.
 :::
 
 ::: exercise exr:mcgs-humphries {level=4 source=humphries1979}

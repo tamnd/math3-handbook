@@ -12,7 +12,7 @@ Suppose that a continuous family of maps $f_s \colon A \to A$ leads from $f_0 = 
 If the points of the outer circle may move, the family $f_s(\theta, t) = (\theta + st, t)$ undoes the twist.
 :::
 
-In the same way $T^k$ has the integer $k$. In Section 10.3 we show that this integer decides everything on the annulus. A closed surface has no boundary to hold fixed. There we see a twist by what it does to curves, so we first compare curves.
+In the same way $T^k$ has the integer $k$. In Section 10.3 we show that this integer decides everything on the annulus. On a closed surface we see a twist by what it does to curves, so we first compare curves.
 
 ::: check chk:mcgs-opening
 1. What does $T^{-1}$ do to a segment that comes from the outer circle?

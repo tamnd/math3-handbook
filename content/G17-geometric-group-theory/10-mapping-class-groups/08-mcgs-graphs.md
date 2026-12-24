@@ -2,7 +2,7 @@
 title: Graphs of arcs and curves
 ---
 
-The mapping class group acts on graphs whose vertices are curves or arcs. For arcs we prove that the graph is hyperbolic, with one constant for all surfaces, after Hensel, Przytycki and Webb [@henselprzytyckiwebb2015].
+The mapping class group acts on graphs of curves and of arcs. We prove that the graph of arcs is hyperbolic, with one constant for all surfaces [@henselprzytyckiwebb2015].
 
 Let $S$ be closed with a nonempty set $P$ of marked points. An arc has its ends in $P$, perhaps both at the same point, and its interior is embedded in $S \setminus P$. It is *essential* if it does not bound a disc without marked points inside. Let $F$ be $S$ with a small hole at each marked point. In $F$ an arc has its ends on $\partial F$, and isotopies may slide the ends along the circles.
 
@@ -21,7 +21,7 @@ Two transverse arcs with different ends are tight if they have no bigon and no *
 :::
 
 ::: proof
-1. The proof of @lem:mcgs-tight-family works with bigons and half-bigons. A third arc runs through a smallest one from one arc side to the other or to $\partial F$. Otherwise it cuts off a smaller one, or it is not essential.
+1. The proof of @lem:mcgs-tight-family works with bigons and half-bigons. A third arc runs through a smallest one from one arc side to the other. Otherwise it cuts off a smaller one, or it is not essential.
 2. The ends of one lift lie on two different lines, because the arc is essential. Suppose that two lifts meet twice, or meet and have ends on a common line. Then there is a disc $D$ in $\tilde F$ bounded by a piece $\alpha$ of a lift of $a$, a piece $\beta$ of a lift of $b$, and perhaps a segment $\epsilon$ of $\partial \tilde F$. Take a smallest one. As before, no lift meets the interior of $D$, and $D$ and $gD$ have disjoint interiors for a deck transformation $g \neq 1$. No such $g$ keeps a lift of an arc, since an arc is compact. If $\epsilon$ and $g\epsilon$ overlap, an end of an arc lies inside one of them, or an end of $a$ is an end of $b$, and both are excluded. So $D$ is embedded in $F$ and is a bigon or half-bigon, a contradiction.
 3. If tight arcs cross, two lifts cross, and by part 2 each separates the ends of the other. An isotopy lifts and keeps the lines on which the ends lie. So the arcs cross after each isotopy.
 :::
@@ -42,7 +42,7 @@ Let $a, b, d$ be pairwise tight essential arcs with chosen ends $\alpha, \beta, 
 1. Consecutive arcs of $\mathcal{P}(a, b)$ are close.
 2. For $c \in \mathcal{P}(a, b)$ there is a close vertex in $\mathcal{P}(a, d)$ or in $\mathcal{P}(d, b)$.
 3. There are $c_{ab} \in \mathcal{P}(a, b)$, $c_{bd} \in \mathcal{P}(b, d)$, $c_{ad} \in \mathcal{P}(a, d)$ that are pairwise close.
-4. For $0 \leq i < j \leq n$ the path $\mathcal{P}(c_i, c_j)$ is $(c_i, c_{i+1}, \dots, c_j)$, or $j = i + 2$ and $c_i, c_j$ are close.
+4. For $0 \leq i < j \leq n$ the path $\mathcal{P}(c_i, c_j)$, with the ends $\alpha$ of $c_i$ and $\beta$ of $c_j$, is $(c_i, c_{i+1}, \dots, c_j)$, or $j = i + 2$ and $c_i, c_j$ are close.
 :::
 
 ::: proof
@@ -76,14 +76,14 @@ Let $a'', b'' \in \mathcal{G}$ be nearest to $a'$ and $b'$, so $d(a', a'') \leq 
 
 *Step 3.* Let $a, b, d$ be the corners of a triangle. Make them tight and choose ends. Take $c_{ab}, c_{bd}, c_{ad}$ from part 3 of the lemma. By step 2 each has a distance of at most $6$ from its side. So $c_{ab}$ has a distance of at most $7$ from each side.
 
-*Step 4.* Let $x$ be a vertex on the side $\mathcal{G}$ from $a$ to $b$. For each vertex of $\mathcal{P}(a, b)$ mark a point of $\mathcal{G}$ at a distance of at most $6$. The marks of neighbours differ by at most $13$, so $x$ has a distance of at most $6$ from some mark, and of at most $12$ from a vertex $c$ of the path. By part 2 of the lemma and step 2, $c$ has a distance of at most $7$ from the other two sides, and $x$ of at most $19$. For points inside edges we get $20$. If the corners of a triangle lie inside edges, cut off the ends of its sides that are shorter than $1$. The rest and three short sides form a hexagon with corners in vertices. Four triangles fill it, so each side lies in the $80$-neighbourhood of the others. For the triangle this gives less than $100$.
+*Step 4.* Let $x$ be a vertex on the side $\mathcal{G}$ from $a$ to $b$. For each vertex of $\mathcal{P}(a, b)$ mark a point of $\mathcal{G}$ at a distance of at most $6$. The marks of neighbours differ by at most $13$, so $x$ has a distance of at most $6$ from some mark, and of at most $12$ from a vertex $c$ of the path. By part 2 of the lemma and step 2, $c$ has a distance of at most $7$ from the union of the other two sides, and $x$ of at most $19$. For points inside edges we get $20$. If the corners of a triangle lie inside edges, cut off the ends of its sides that are shorter than $1$. The rest and three short sides form a hexagon with corners in vertices. Four triangles fill it, so each side lies in the $80$-neighbourhood of the others. For the triangle this gives less than $100$.
 :::
 
 ::: definition def:mcgs-curve-graph (Curve graph)
-Let $S_g$ be the closed surface of genus $g \geq 2$. The **curve graph** $\mathcal{C}(S_g)$ has the isotopy classes of essential curves as vertices. Two different classes are joined by an edge if they have disjoint representatives.
+Let $S_g$ be the closed surface of genus $g \geq 2$. The **curve graph** $\mathcal{C}(S_g)$ has the isotopy classes of essential curves as vertices. An edge joins two different classes with disjoint representatives.
 :::
 
-Harvey introduced it [@harvey1981]. It is connected. Indeed two curves that cross once lie in a torus with one hole, whose boundary is disjoint from both, so @lem:mcgs-connected gives paths. A separating curve misses some curve that does not separate. Masur and Minsky proved that $\mathcal{C}(S_g)$ is hyperbolic [@masurminsky1999]. We state the version with a constant [@henselprzytyckiwebb2015]: for all $g \geq 2$ each geodesic triangle has a vertex at a distance of at most $17$ from its three sides. The proof goes from curves to arcs, and we do not give it.
+Harvey introduced it [@harvey1981]. It is connected: two curves that cross once lie in a torus with one hole, whose boundary misses both, so @lem:mcgs-connected gives paths. A separating curve misses some curve that does not separate. Masur and Minsky proved that $\mathcal{C}(S_g)$ is hyperbolic [@masurminsky1999]. More precisely, for all $g \geq 2$ and each geodesic triangle some vertex of the graph has a distance of at most $17$ from all three sides [@henselprzytyckiwebb2015]. We omit the proof.
 
 ::: proposition prop:mcgs-not-hyperbolic (The group is not hyperbolic) {lean="none: not in Mathlib"}
 For $g \geq 2$ the group $\operatorname{Mod}(S_g)$ is not hyperbolic.

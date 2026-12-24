@@ -13,7 +13,7 @@ In $\operatorname{Mod}(L)$, and in $\operatorname{Mod}(S)$ for each surface $S$ 
 $$ T_xT_yT_z = T_{d_0}T_{d_1}T_{d_2}T_{d_3} . $$ {#eq:mcgs-lantern}
 :::
 
-This is the **lantern relation**. The order matters: $x, y, z$ follow each other clockwise, and $T_z$ comes first.
+This is the **lantern relation**. The order matters: $T_z$ comes first.
 
 ::: proof
 Choose arcs $e_j$ from a point $*$ on $d_0$ to $d_j$ as in the figure. They cut $L$ into a disc. By @lem:mcgs-arcs it is enough to compare the images of the $e_j$ up to homotopy with fixed ends.
@@ -33,7 +33,7 @@ In the same way $T_xT_yT_z(e_2) = T_x(u_3^{-1}u_2^{-1}e_2) = U^{-1}u_2^{-1}e_2$.
 Maps of $L$ extend to $S$ by the identity, so the relation holds in $\operatorname{Mod}(S)$.
 :::
 
-Dehn knew this relation, and Johnson found it again and gave it its name [@johnson1979]. It has three twists on one side and four on the other, with a strong consequence.
+Dehn knew this relation, and Johnson rediscovered it [@johnson1979]. It has three twists on one side and four on the other, with a strong consequence.
 
 ::: theorem thm:mcgs-perfect (The abelianization) {lean="none: not in Mathlib"}
 1. For $g \geq 3$ each homomorphism from $\operatorname{Mod}(S_g)$ to an abelian group is trivial.

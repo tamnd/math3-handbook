@@ -72,7 +72,7 @@ The crossings and the arcs between them form a graph on $S_2$. It has $n$ vertic
 
 At each corner of a region a side on $a$ meets a side on $b$. So the sides alternate, and their number is even. A region with two sides would be a bigon, but the curves are tight. So each disc has at least $4$ sides.
 
-Since $F \geq 1$, we have $n \geq 3$. Each edge is a side twice, so all discs together have $4n$ sides. For $n = 3$ there is one disc, and it has $12$ sides. In general the numbers of sides minus $4$ have the sum $4n - 4(n - 2) = 8$.
+Since $F \geq 1$, we have $n \geq 3$. Each edge is a side twice, so all discs together have $4n$ sides. For $n = 4$ there are two discs with $16$ sides together. (In fact $n = 3$ does not occur.) In general the numbers of sides minus $4$ have the sum $4n - 4(n - 2) = 8$.
 :::
 
 ::: solution exr:mcgs-conjugation
@@ -89,7 +89,7 @@ $$ fT_af^{-1} = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 1 &
 ::: solution exr:mcgs-conjugate-twists
 The braid relation @eq:mcgs-braid-relation gives $(T_aT_b)T_a = T_bT_aT_b = T_b(T_aT_b)$. So $T_b = (T_aT_b)T_a(T_aT_b)^{-1}$.
 
-Let $a$ and $a'$ be any two nonseparating curves on $S_g$. By @lem:mcgs-connected there are curves $a = v_0, v_1, \dots, v_m = a'$ with $i(v_j, v_{j+1}) = 1$. The twists about two neighbours are conjugate, so $T_a$ and $T_{a'}$ are conjugate. The proof of the lemma cuts surfaces and connects points by arcs, but it does not use the classification.
+Let $a$ and $a'$ be any two nonseparating curves on $S_g$. By @lem:mcgs-connected there are curves $a = v_0, v_1, \dots, v_m = a'$ with $i(v_j, v_{j+1}) = 1$. The twists about two neighbours are conjugate, so $T_a$ and $T_{a'}$ are conjugate. The proof of the lemma cuts surfaces and connects points by arcs, but it does not use @prop:mcgs-change.
 :::
 
 ::: solution exr:mcgs-orders

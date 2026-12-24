@@ -22,6 +22,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need groups of integer matrices (@prop:wmet-integer-matrices), from Chapter 4 hyperbolic spaces (@def:hypg-hyperbolic), the ping-pong lemma (@lem:hypg-ping-pong) and @cor:hypg-no-plane, and from Chapter 6 the structure of $\mathrm{SL}(2, \mathbb{Z})$ (@thm:bsth-sl2). From G5 we use covering spaces (@thm:covr-lifting-criterion, @thm:covr-universal), the classification of compact surfaces (@thm:cw-classification) and first homology (@thm:shom-hurewicz).
+From Chapter 1 you need groups of integer matrices (@prop:wmet-integer-matrices), from Chapter 4 hyperbolic spaces (@def:hypg-hyperbolic), the ping-pong lemma (@lem:hypg-ping-pong) and @cor:hypg-no-plane, and from Chapter 6 the structure of $\mathrm{SL}(2, \mathbb{Z})$ (@thm:bsth-sl2). From G5 we use covering spaces (@thm:covr-lifting-criterion, @thm:covr-universal), the classification of closed surfaces (@cor:cw-distinct-surfaces) and first homology (@thm:shom-hurewicz).
 
 Products of maps are read from right to left: $fg$ means first $g$, then $f$. All surfaces are oriented, and in the pictures the orientation is that of the page. Curves are tame: near each of its points a curve looks like a line, and near a crossing two curves look like two lines.

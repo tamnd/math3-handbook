@@ -23,7 +23,7 @@ Let $e_1, \dots, e_k$ be embedded arcs in $S \setminus P$ with their ends in $\p
 :::
 
 ::: proof
-By @thm:mcgs-homotopy-isotopy we can change $f$ by an isotopy so that $f(e_1) = e_1$. We can also reach that $f$ fixes each point of $e_1$. Cut $S$ along $e_1$. We show that $f(e_j)$ and $e_j$, for $j \geq 2$, are also homotopic in the cut surface. In the universal cover of $S \setminus P$ take the lifts of $e_j$ and $f(e_j)$ with the same first point. They have the same last point, and they do not cross the lifts of $e_1$. So they lie in one piece of the universal cover cut along these lifts. This piece is simply connected, and it covers a piece of the cut surface. Now we repeat the argument with $e_2$, and so on. At the end $f$ fixes all the arcs, and @lem:mcgs-alexander applies to each of the discs.
+By @thm:mcgs-homotopy-isotopy we can change $f$ by an isotopy so that $f(e_1) = e_1$. We can also reach that $f$ fixes each point of $e_1$. Cut $S$ along $e_1$. We show that $f(e_j)$ and $e_j$, for $j \geq 2$, are also homotopic in the cut surface. In the universal cover of $S \setminus P$ take the lifts of $e_j$ and $f(e_j)$ with the same first point. They have the same last point, and they do not cross the lifts of $e_1$. They start on the same side, because $f$ fixes $e_1$ and keeps the orientation. So they lie in one piece of the universal cover cut along these lifts. This piece is simply connected, and it covers a piece of the cut surface. Now we repeat the argument with $e_2$, and so on. At the end $f$ fixes all the arcs, and @lem:mcgs-alexander applies to each of the discs.
 :::
 
 ::: proposition prop:mcgs-annulus (The annulus) {lean="none: not in Mathlib"}
@@ -53,13 +53,13 @@ In general, homotopic homeomorphisms of a closed surface are isotopic, by theore
 All curves of the same kind look alike, so it is often enough to check a statement for one curve.
 
 ::: proposition prop:mcgs-change (Change of coordinates) {lean="none: not in Mathlib"}
-1. For any two oriented nonseparating curves $c, c'$ of $S$ there is $f \in \operatorname{PMod}(S)$ with $f(c) = c'$, also with directions.
+1. For any two oriented nonseparating curves $c, c'$ of $S$ there is $f \in \operatorname{PMod}(S)$ with $f(c) = c'$.
 2. Let $a, b$ cross once, and let $a', b'$ cross once. Then some $f \in \operatorname{PMod}(S)$ has $f(a) = a'$ and $f(b) = b'$.
 3. Let $c, c'$ be separating curves such that the pieces of $S$ cut along $c$ and along $c'$ have the same genera and contain the same boundary circles and marked points. Then some $f \in \operatorname{PMod}(S)$ has $f(c) = c'$.
 :::
 
 ::: proof
-*A tool.* Let $X$ and $Y$ be compact connected oriented surfaces of the same genus. Then each homeomorphism $\partial X \to \partial Y$ that fits the orientations, together with a bijection of the marked points, extends to a homeomorphism $X \to Y$ that keeps the orientation. To see this, close all circles with discs. By @thm:cw-classification the closed surfaces are homeomorphic, and since $S_g$ has a reflection we can keep the orientation. Move the image discs and points to the given ones. In a collar of each circle correct the map on the circle, since two homeomorphisms of a circle that keep its direction are isotopic.
+*A tool.* Let $X$ and $Y$ be compact connected oriented surfaces of the same genus. Then each homeomorphism $\partial X \to \partial Y$ that fits the orientations, together with a bijection of the marked points, extends to a homeomorphism $X \to Y$ that keeps the orientation. To see this, close all circles with discs. By @cor:cw-distinct-surfaces the closed surfaces are homeomorphic, and since $S_g$ has a reflection we can keep the orientation. Move the image discs and points to the given ones. In a collar of each circle correct the map on the circle, since two homeomorphisms of a circle that keep its direction are isotopic.
 
 1. Let $S$ have genus $g$ and $r$ boundary circles. Cut along $c$. The cut surface is connected with $r + 2$ circles, and its Euler characteristic is still $2 - 2g - r$. So its genus is $g - 1$, and the same holds for $c'$. Use the tool with a map of the new circles that fits the gluing and sends the left side of $c$ to the left side of $c'$.
 2. A thin neighbourhood of $a \cup b$ is a torus with one hole. Its Euler characteristic is $-1$, so the rest of $S$ has genus $g - 1$ and one new circle. If we cut $S$ along $a \cup b$, the new circle is a square with the sides $a, b, a^{-1}, b^{-1}$. Give $a$ and $b$ directions with $b \cdot a = 1$, and the same for $a', b'$. Now use the tool with the map of the two squares that fits the sides.
@@ -78,5 +78,5 @@ All curves of the same kind look alike, so it is often enough to check a stateme
 
 ::: check chk:mcgs-definition
 1. Why is $-1 \in \mathrm{SL}(2, \mathbb{Z})$ not the class of the identity, although $-1$ maps each curve of the torus to an isotopic one?
-2. How many kinds of separating curves has $S_4$, up to homeomorphisms?
+2. How many kinds of essential separating curves has $S_4$, up to homeomorphisms?
 :::

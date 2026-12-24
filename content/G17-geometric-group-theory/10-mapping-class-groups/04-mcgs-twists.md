@@ -28,7 +28,7 @@ $$ i(T_a^k(c), b) \geq |k|\, i(a, b)\, i(a, c) - i(b, c), \qquad i(T_a^k(b), b) 
 ::: proof
 *Plan.* We draw $T_a^k(c)$ and show in the universal cover that its crossings with $b$ near $a$ cannot cancel each other.
 
-*Reductions.* If we reverse the orientation of $S$, then $T_a$ becomes $T_a^{-1}$, so let $k \geq 1$. If $i(a, b) = 0$, move $b$ off the annulus of $a$. Then $T_a^k(b) = b$, and both claims hold. If $i(a, c) = 0$, the first claim holds. So let all three curves be nontrivial with $i(a, b), i(a, c) \geq 1$. By @lem:mcgs-tight-family we can assume that they are pairwise tight. If $c$ is isotopic to $b$, we take for $c$ a parallel copy of $b$.
+*Reductions.* If we reverse the orientation of $S$, then $T_a$ becomes $T_a^{-1}$, so let $k \geq 1$ (the case $k = 0$ is clear). If $i(a, b) = 0$, move $b$ off the annulus of $a$. Then $T_a^k(b) = b$, and both claims hold. If $i(a, c) = 0$, the first claim holds. So let all three curves be nontrivial with $i(a, b), i(a, c) \geq 1$. By @lem:mcgs-tight-family we can assume that they are pairwise tight. If $c$ is isotopic to $b$, we take for $c$ a parallel copy of $b$.
 
 *The picture.* Choose the annulus of $a$ so thin that $b$ and $c$ cross it in fibres $\{ \theta \} \times [0, 1]$, and that $b \cap c$ lies outside. Let $e = T_a^k(c)$. In the annulus each fibre of $c$ becomes a spiral, which meets each fibre of $b$ in $k$ points. So $e$ and $b$ have $N = k\, i(a, b)\, i(a, c)$ inner crossings, and the $i(b, c)$ crossings of $c$ and $b$ as outer crossings. Since $T_a^k(a) = a$, the curves $e$ and $a$ are tight.
 

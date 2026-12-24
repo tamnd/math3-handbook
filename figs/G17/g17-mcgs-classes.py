@@ -18,7 +18,7 @@ VALUES, VECTORS = np.linalg.eigh(MATRICES[2])           # the matrix is symmetri
 assert abs(VALUES[1] - 2.618) < 1e-3 and abs(VECTORS[:, 0] @ VECTORS[:, 1]) < 1e-12
 
 NAMES = ["$T_aT_b$", "$T_a$", "$T_aT_b^{-1}$"]
-LABELS = [(("-b", "below"), ("a + b", "above")), (("a", "above"), ("a + b", "above")),
+LABELS = [(("-b", "below"), ("a + b", "right")), (("a", "above"), ("a + b", "above")),
           (("2a + b", "left"), ("a + b", "right"))]
 
 ALT = ("Three pictures with a light grid, the unit square in grey, and its image, a shaded parallelogram with the images of a and b as arrows. "

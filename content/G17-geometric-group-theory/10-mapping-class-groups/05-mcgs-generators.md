@@ -20,7 +20,7 @@ If the signs at $x$ and $y$ are equal, let $c$ consist of $\beta$ and an arc of 
 If the signs are opposite, $\beta$ leaves $a$ and comes back on the same side. The points $x, y$ divide $a$ into two arcs $\alpha_1, \alpha_2$. Let $c_j$ consist of $\beta$ and $\alpha_j$, pushed to this side of $a$. Then $c_j$ is disjoint from $a$, and it crosses $b$ at most $n - 2$ times. With suitable directions the classes of $c_1$ and $c_2$ in the homology of the closed surface $S_g$ have the sum $a \neq 0$. So one of them is not $0$, and this $c_j$ does not separate. By the case $n = 0$ it is connected to $a$, and by induction to $b$.
 :::
 
-To go from one surface to another we need the following theorem of Birman [@birman1969]. We do not have the tools for its proof here.
+To go from one surface to another we need a theorem that we do not prove [@farbmargalit2012]. Part 1 is due to Birman [@birman1969].
 
 ::: theorem thm:mcgs-birman (Birman's exact sequences, stated) {lean="none: not in Mathlib"}
 1. Let $S \setminus P$ have negative Euler characteristic, and let $x \in S \setminus (\partial S \cup P)$. Let $S^x$ be $S$ with the additional marked point $x$. Then the map $\operatorname{PMod}(S^x) \to \operatorname{PMod}(S)$ that forgets $x$ is onto, and its kernel is isomorphic to $\pi_1(S \setminus P, x)$. A simple loop $\gamma$ goes to $T_{\gamma_1}T_{\gamma_2}^{-1}$ or to its inverse, where $\gamma_1, \gamma_2$ are the two boundary curves of a thin annulus around $\gamma$.
