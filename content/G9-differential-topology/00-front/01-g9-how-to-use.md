@@ -60,9 +60,9 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic papers and books. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need a whole book of other tools. The signature theorem in Chapter 10 is one of them, and the classification of Kervaire and Milnor is another. The text marks each of them and says where to find its proof. Theorem titles say in which dimensions the theorem holds.
+Some theorems are stated without proof, because their proofs need a whole book of other tools. The signature theorem, which Chapters 8 and 10 use, is one of them. The classification of Kervaire and Milnor in Chapter 10 is another. The text marks each of them and says where to find its proof. Theorem titles say in which dimensions the theorem holds.
 
-Four chapters end with a section whose title starts with "Link". It shows where the chapter meets a later book. No other section uses it, and @fig:g9-chapter-graph leaves it out.
+Five chapters end with a section whose title starts with "Link". It shows where the chapter meets a later book. No other section uses it, and @fig:g9-chapter-graph leaves it out.
 
 ## How to read
 
@@ -108,15 +108,15 @@ Part IV, Chapters 9 to 11, is about spheres. Chapter 9 proves the h-cobordism th
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:g9-chapter-graph checks this section by section.
+You can read the book in order. The paths below are shorter. Each path holds every section that the definitions, the theorems and the proofs of its sections need. The program of @fig:g9-chapter-graph checks this section by section. An example or a remark can point to a section outside the path. Leave it out, or read it later.
 
-- The milestone: Sections 1.1, 1.6, 1.7, 2.1 to 2.6 and 4.1 to 4.3. Then Sections 5.1 to 5.7, 6.1 to 6.5, 7.1 to 7.6 and 9.1 to 9.7.
-- The path to the exotic spheres: the milestone, and then Sections 4.6, 8.1, 8.2 and 8.6, and Chapter 10.
-- The path to G18 Low-Dimensional Topology: Sections 1.1, 1.6 and 1.7, Chapter 2, Sections 4.1 to 4.4 and 4.8, and Chapters 5 to 7.
-- The path to G28 Surgery Theory: Chapters 1 and 2, and Chapters 4 to 10.
-- The path to G29 Singularities: Chapters 1 and 2, Sections 5.1 to 5.8, and Chapter 6.
-- The path to G36 Floer Theory: Chapters 1 and 2, Sections 4.1 to 4.7 and 5.1 to 5.7, Chapter 6, and Sections 7.1 to 7.6.
+- The milestone: Sections 1.1, 1.2, 1.6, 1.7, 2.1 to 2.6, 3.1, 3.2, 4.1 to 4.4 and 4.8. Then Sections 5.1 to 5.7, 6.1 to 6.5, 7.1 to 7.6 and 9.1 to 9.7.
+- The path to the exotic spheres: the sections of the milestone with Sections 4.5 to 4.7, 7.7, 7.8, 8.1, 8.2 and 8.6 in their places, and Chapter 10.
+- The path to G18 Low-Dimensional Topology: Sections 1.1, 1.2, 1.6 and 1.7, Chapter 2, Sections 3.1, 3.2, 4.1 to 4.4, 4.6 and 4.8, and Chapters 5 to 7.
+- The path to G28 Surgery Theory: Chapters 1 and 2, Sections 3.1 and 3.2, and Chapters 4 to 10.
+- The path to G29 Singularities: Chapters 1 and 2, Sections 5.1 to 5.5 and 5.8, and Chapter 6.
+- The path to G36 Floer Theory: Chapters 1 and 2, Sections 3.1, 3.2, 4.1 to 4.8 and 5.1 to 5.7, Chapter 6, and Sections 7.1 to 7.6.
 - The h-principle: Sections 1.1, 1.6, 1.7, 2.1 to 2.4, 2.6 and 2.7, and Chapter 11.
 - A course of one semester: Sections 1.1 to 1.4, 1.6, 1.7, 2.1 to 2.6, 3.1 to 3.6 and 4.1 to 4.8. Then Sections 5.1 to 5.7, 6.1 to 6.7 and 7.1 to 7.7.
 
-A path that starts with Section 1.6 uses Sard's theorem for smooth maps, which G4, Section 4.4 proves. Sections 1.2 to 1.5 are for maps with fewer derivatives.
+A path without Section 1.4 uses Sard's theorem for smooth maps, which G4, Section 4.4 proves. Sections 1.3 to 1.5 are for maps with fewer derivatives.
