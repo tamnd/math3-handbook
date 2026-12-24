@@ -3,8 +3,8 @@
 Each dot is a published bound omega < value; the step line is the best bound known in each year. The data, with the
 title of each paper, are in data/omega.csv: Strassen 1969 (log2 7), Pan 1978, Bini, Capovani, Lotti and Romani 1979,
 Schonhage 1981, Romani 1981, Coppersmith and Winograd 1981 and 1990, Strassen 1986, Stothers 2010, Vassilevska
-Williams 2012, Le Gall 2014, Alman and Vassilevska Williams 2021, Duan, Wu and Zhou 2023, and Vassilevska Williams,
-Xu, Xu and Zhou 2024. The program reads the file, checks that log2 7 = 2.8074 to four places and that the best bounds
+Williams 2012, Le Gall 2014, Alman and Vassilevska Williams 2021, Duan, Wu and Zhou 2023, Vassilevska Williams, Xu,
+Xu and Zhou 2024, and Alman, Duan, Vassilevska Williams, Xu, Xu and Zhou 2025. The program reads the file, checks that log2 7 = 2.8074 to four places and that the best bounds
 go down, and labels the first point, the point of 1990 and the last point.
 """
 
@@ -27,7 +27,7 @@ def load():
 
 
 DATA = load()
-assert len(DATA) == 14 and DATA[-1][:2] == (2024, 2.371552)
+assert len(DATA) == 15 and DATA[-1][:2] == (2025, 2.371339)
 assert abs(math.log2(7) - DATA[0][1]) < 5e-5
 BEST = []
 for y, v, _ in DATA:
@@ -36,7 +36,7 @@ assert all(b[1] < a[1] for a, b in zip(BEST, BEST[1:], strict=False))
 
 ALT = ("A plot with the year from 1965 to 2026 across and the bound on omega from 2 to 3 up. A dot at 1969 sits at "
        "2.807, the bound of Strassen. The dots fall fast to about 2.5 by 1981 and to 2.376 in 1990, and after that they "
-       "stay at about 2.37, coming down by small steps to 2.3716 in 2024. The bottom edge at 2 is the lower bound, "
+       "stay at about 2.37, coming down by small steps to 2.3713 in 2025. The bottom edge at 2 is the lower bound, "
        "and a dashed line at 3 marks the school method.")
 
 
@@ -56,5 +56,5 @@ def omega_bounds(c):
     for y, v, name in DATA:
         c.point((y, v), color="accent", r=1.6)
         if name:
-            c.text((y, v), f"{name}, {v:.4f}" if name != "2024" else f"{v:.6f}", pos="above right",
+            c.text((y, v), f"{name}, {v:.4f}" if name != "2025" else f"{v:.6f}", pos="above right",
                    size="footnotesize")
