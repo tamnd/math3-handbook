@@ -13,7 +13,7 @@ The theorem of Bernstein speaks of graphs, and graphs are stable (@exr:scon-grap
 - For $n = 5$ it is yes by Chodosh, Li, Minter and Stryker, published in 2026 [@chodoshlimintstryker2026].
 - For $n = 6$ a preprint of Mazet of May 2024 claims the answer yes [@mazet2024]. We found no journal reference for it.
 - For $n = 7$ a preprint of Hong, Li and Wang of September 2026, with a third version of December 17, 2026, claims the answer yes [@hongliwang2026].
-- For $n \ge 8$ the answer is no. The solution of @rem:scon-nonaffine gives a counterexample for $n = 9$, and the smooth surfaces of @fig:scon-foliation give one for $n = 8$. They are boundaries of perimeter minimizers [@hardtsimon1985], so they are stable. Products with lines give one for each larger $n$.
+- For $n \ge 8$ the answer is no. The solution of @rem:scon-nonaffine gives a counterexample for $n = 9$, and the smooth surfaces of @fig:scon-foliation give one for $n = 8$. They are boundaries of perimeter minimizers [@bombieri1969; @hardtsimon1985], so they are stable. Products with lines give one for each larger $n$.
 
 The difficulty is the area. If the part of $M$ in a ball of radius $R$ has an area of at most $C R^{n-1}$ for all $R$, then curvature estimates of Schoen, Simon and Yau give the answer for $n \le 6$ [@schoensimonyau1975]. @exr:scon-ssy treats a simple case. A minimizer has such a bound for the area by comparison with the ball. A complete stable hypersurface comes without one.
 

@@ -30,6 +30,6 @@ From G4: flows of vector fields and the theorem of Stokes on manifolds (@thm:stk
 
 From Chapter 3: the area formula (@thm:arco-area). From Chapter 6: perimeter (@def:fper-perimeter), the formula of Gauss and Green (@eq:fper-normal), and the perimeter of a set with a smooth boundary (@prop:fper-lipschitz).
 
-From Chapter 11: perimeter minimizers and their singular sets (@def:mnsr-minimizer, @cor:mnsr-reduced-regular), cones as limits (@thm:mnsr-cones, @cor:mnsr-regular-cone), products with lines (@lem:mnsr-product), dimension reduction (@thm:mnsr-dimension-reduction), cones in low dimensions (@prop:mnsr-cones-low), and graphs (@thm:mnsr-graph-minimizes).
+From Chapter 11: perimeter minimizers and their singular sets (@def:mnsr-minimizer, @cor:mnsr-reduced-regular), cones as limits (@thm:mnsr-cones, @cor:mnsr-regular-cone), products with lines (@lem:mnsr-product), dimension reduction (@thm:mnsr-dimension-reduction), cones in low dimensions (@prop:mnsr-cones-low), and graphs (@thm:mnsr-graph-minimizes). Section 12.5 also names @thm:mnsr-epsilon, and two exercises use @prop:mnsr-density and @thm:mnsr-lipschitz-smooth.
 
 "Section 12.3" and the like refer to this chapter. Always $n$ is the dimension of the space, so a hypersurface has the dimension $n - 1$. The mean curvature $H$ is the *sum* of the principal curvatures. The volume of the unit ball of $\mathbb{R}^n$ is $\omega_n$, and $S^k$ is the unit sphere of $\mathbb{R}^{k+1}$. The perimeter of $E$ in an open set $W$ is $P(E; W)$.

@@ -86,4 +86,4 @@ Let $M \subset \mathbb{R}^n$ be a stable minimal hypersurface, $n \ge 3$.
 2. The proof of @thm:scon-simons needs one field, and the proof of @thm:scon-regularity needs a long chain of theorems. Why is it easier to show that a surface has least area than that all such surfaces are smooth?
 3. A computer finds that no curve of a large class beats the diagonal. What would you need to turn this into a proof?
 
-Project: make a table of the cones over $S^p \times S^q$ for $2 \le p + q \le 8$. Compute the cost of the straight ray and the least cost with the weight $u^p v^q$, and mark which cones pass the stability test.
+Project: make a table of the cones over $S^p \times S^q$ for $2 \le p + q \le 7$. Compute the cost of the straight ray and the least cost with the weight $u^p v^q$, and mark which cones pass the stability test.

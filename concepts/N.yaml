@@ -14181,3 +14181,73 @@
   home: N20/10-varifolds-allard/07-vrfd-allard
   prerequisites: [area-monotonicity-formula, tilt-excess, harmonic-function]
   mathlib: none
+- id: area-second-variation
+  term:
+    en: second variation of area
+    vi: biến phân bậc hai của diện tích
+  forms:
+    en: []
+    vi: []
+  home: N20/12-simons-cone-bernstein/02-scon-second-variation
+  prerequisites: [surface-area]
+  mathlib: none
+- id: stable-minimal-hypersurface
+  term:
+    en: stable minimal hypersurface
+    vi: siêu mặt cực tiểu ổn định
+  forms:
+    en: [stable minimal hypersurfaces]
+    vi: []
+  home: N20/12-simons-cone-bernstein/02-scon-second-variation
+  prerequisites: [area-second-variation]
+  mathlib: none
+- id: simons-identity
+  term:
+    en: Simons' identity
+    vi: đồng nhất thức Simons
+  forms:
+    en: []
+    vi: []
+  home: N20/12-simons-cone-bernstein/03-scon-simons-identity
+  prerequisites: [area-second-variation]
+  mathlib: none
+- id: simons-cone
+  term:
+    en: Simons cone
+    vi: nón Simons
+  forms:
+    en: [Simons cones]
+    vi: []
+  home: N20/12-simons-cone-bernstein/06-scon-simons-cone
+  prerequisites: [stable-minimal-hypersurface]
+  mathlib: none
+- id: sub-calibration
+  term:
+    en: sub-calibration
+    vi: định cỡ dưới
+  forms:
+    en: [sub-calibrations]
+    vi: []
+  home: N20/12-simons-cone-bernstein/06-scon-simons-cone
+  prerequisites: [divergence-theorem]
+  mathlib: none
+- id: entire-minimal-graph
+  term:
+    en: entire minimal graph
+    vi: đồ thị cực tiểu toàn cục
+  forms:
+    en: [entire minimal graphs]
+    vi: []
+  home: N20/12-simons-cone-bernstein/07-scon-bernstein
+  prerequisites: [area-second-variation]
+  mathlib: none
+- id: bernstein-problem
+  term:
+    en: Bernstein problem
+    vi: bài toán Bernstein
+  forms:
+    en: []
+    vi: []
+  home: N20/12-simons-cone-bernstein/07-scon-bernstein
+  prerequisites: [entire-minimal-graph]
+  mathlib: none

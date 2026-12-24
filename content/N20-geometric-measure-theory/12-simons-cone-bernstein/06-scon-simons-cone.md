@@ -16,7 +16,7 @@ A **sub-calibration** of an open set $E$ is a unit vector field $\xi$ that is eq
 
 $$ f(x, y) = \frac{\lvert x \rvert^4 - \lvert y \rvert^4}{4}, \qquad \nabla f = \bigl( \lvert x \rvert^2 x, \, - \lvert y \rvert^2 y \bigr), \qquad \xi = \frac{\nabla f}{\lvert \nabla f \rvert} . $$ {#eq:scon-field}
 
-::: lemma lem:scon-subcalibration (Divergence of the field) {lean="none: Mathlib has no divergence of a vector field on a Euclidean space with these lemmas"}
+::: lemma lem:scon-subcalibration (Divergence of the field) {lean="none: no tie is planned for this computation"}
 Let $k \ge 1$. The field $\xi$ is of class $C^\infty$ on $\mathbb{R}^{2k+2} \setminus \{0\}$. With $u = \lvert x \rvert$, $v = \lvert y \rvert$, $s = u^2 + v^2$ and $p = u^2 v^2$
 
 $$ \lvert \nabla f \rvert^3 \operatorname{div} \xi = (u^2 - v^2) \, s \, \bigl( k s^2 - 3 (k+1) p \bigr) . $$ {#eq:scon-divergence-field}
@@ -92,7 +92,7 @@ So claims 2 and 3 of @thm:scon-regularity cannot be improved. For $n = 8$ the si
 
 The field also proves what the table in Section 12.1 suggests. A direct proof in the plane uses the theorem of Gauss only.
 
-::: proposition prop:scon-curves (No curve beats the diagonal) {lean="none: a statement about all polygons that Mathlib has no area theorem for"}
+::: proposition prop:scon-curves (No curve beats the diagonal) {lean="none: Mathlib has no weighted length of curves"}
 Let $k \ge 3$. Each piecewise $C^1$ curve in the closed quarter plane from $(1, 1)$ to a point of one of the axes has $\int_\gamma (uv)^k \, ds \ge \frac{\sqrt2}{2k+1}$.
 :::
 
@@ -104,13 +104,13 @@ The polygon, the segment from $(a, 0)$ to $0$ and the diagonal bound a region $D
 
 ## Minimal surfaces on both sides
 
-Bombieri, De Giorgi and Giusti used exact solutions of the equation of minimal surfaces. By @eq:scon-profile a minimal hypersurface with the symmetry of the cone belongs to a curve with $\theta' = k ( \frac{\cos \theta}{v} - \frac{\sin \theta}{u} )$. We start at the point $(1, 0)$ of the axis in the direction $\theta = \frac{\pi}{2}$, and scale the solution. @fig:scon-foliation shows the result for $k = 3$. The curves do not meet the diagonal, they come near to it at infinity, and they fill the two sides without crossing. The unit normals of all these surfaces form a field with divergence $0$, a calibration.
+Bombieri, De Giorgi and Giusti used exact solutions of the equation of minimal surfaces. By @eq:scon-profile a minimal hypersurface with the symmetry of the cone belongs to a curve with $\theta' = k ( \frac{\cos \theta}{v} - \frac{\sin \theta}{u} )$. We start at the point $(1, 0)$ of the axis in the direction $\theta = \frac{\pi}{2}$, and scale the solution. @fig:scon-foliation shows the result for $k = 3$. In the computation the curves do not meet the diagonal, they come near to it at infinity, and they fill the two sides without crossing. Then the unit normals of all these surfaces form a field with divergence $0$, a calibration.
 
 ::: figure fig:scon-foliation {fig=n20-scon-foliation width=0.75}
 Curves of minimal hypersurfaces in $\mathbb{R}^8$ on both sides of the Simons cone, for $k = 3$. All curves on one side are scaled copies of one curve. A numerical solution of @eq:scon-profile.
 :::
 
-Hardt and Simon proved that such smooth surfaces exist on both sides of each minimizing cone with an isolated singular point [@hardtsimon1985]. This is the reason why a singular point in $\mathbb{R}^8$ disappears after a small change of the data (Section 12.8). For $k = 1$ and $k = 2$ the same curve crosses the diagonal again and again, and its first part gives the cheaper curves in the table of Section 12.1.
+Hardt and Simon proved that such smooth surfaces exist on both sides of each minimizing cone with an isolated singular point [@hardtsimon1985]. With these surfaces they showed that a small change of the data removes the singular points in $\mathbb{R}^8$ (Section 12.8). For $k = 1$ and $k = 2$ the same curve crosses the diagonal again and again, and its first part gives the cheaper curves in the table of Section 12.1.
 
 ::: check chk:scon-simons-cone
 1. Which part of the proof of @thm:scon-simons fails for $k = 2$?

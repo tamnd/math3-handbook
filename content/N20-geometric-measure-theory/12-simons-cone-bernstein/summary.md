@@ -19,7 +19,6 @@ title: Summary
 | $A$, $\lvert A \rvert$ | the second fundamental form of a hypersurface, and the root of the sum of the squares of the principal curvatures | @sec:scon-second-variation |
 | $H$ | the mean curvature, the sum of the principal curvatures | @sec:scon-second-variation |
 | $Q(\varphi)$ | the second variation of area in the direction $\varphi$ | @sec:scon-second-variation |
-| $\operatorname{reg} E$, $\operatorname{sing} E$ | the regular and the singular points of the boundary of a perimeter minimizer $E$ | @sec:scon-second-variation |
 | $\delta_i f$ | the component $i$ of the gradient of $f$ along a hypersurface | @sec:scon-simons-identity |
 | $\lvert \nabla A \rvert$ | the length of the derivative of the second fundamental form | @sec:scon-simons-identity |
 | $\xi$ | the field $\nabla f / \lvert \nabla f \rvert$ of the Simons cone | @sec:scon-simons-cone |

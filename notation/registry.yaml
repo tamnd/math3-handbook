@@ -572,6 +572,8 @@ symbols:
         meaning: 'the largest of the sums S_0 f, ..., S_N f, as M_N'
       - scope: G9/07-handle-decompositions
         meaning: 'the result M_\varphi of a surgery on M along the framed sphere \varphi'
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the hypersurface over a curve \gamma in the quarter plane, as M_\gamma'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -1012,6 +1014,8 @@ symbols:
         meaning: the hyperbolic form xy, the nondegenerate quadratic form of rank 2 with a zero
       - scope: G12/12-lattices
         meaning: 'the subgroup of SL(n, R) that preserves a quadratic form Q'
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the mean curvature of a hypersurface, the sum of the principal curvatures'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1523,6 +1527,8 @@ symbols:
         meaning: 'the word length of an element g of a group for the generators S, as |g| or |g|_S'
       - scope: N20/01-hausdorff-coverings
         meaning: 'the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length'
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the length of the second fundamental form of a hypersurface, the root of the sum of the squares of the principal curvatures, as \lvert A \rvert, and the length of its derivative, as \lvert \nabla A \rvert; for a vector the Euclidean length'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -6368,6 +6374,8 @@ symbols:
         meaning: the flux of the entropy of Kruzkov with the constant k
       - scope: N12/06-quadratic-forms
         meaning: the form domain of a sesquilinear form q, as Q(q)
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the second variation of area at a minimal hypersurface in the direction \varphi, as Q(\varphi)'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -7237,6 +7245,8 @@ symbols:
         meaning: the restricted isometry constant of order k of a matrix, as \delta_k
       - scope: C6/04-filters
         meaning: 'the largest error delta_p in the passband and delta_s in the stopband of a specification'
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the component i of the gradient of a function f along a hypersurface, as \delta_i f'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -12219,6 +12229,8 @@ symbols:
         meaning: 'a finite or countable partition'
       - scope: T8
         meaning: 'a real number without a hypothesis, to approximate by fractions'
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the unit field \nabla f / \lvert \nabla f \rvert of the Simons cone'
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -14262,6 +14274,9 @@ symbols:
     meaning: the principal eigenvalue of an elliptic operator L, as \lambda_1(L)
     concept: principal-eigenvalue
     volume: N11
+    local:
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the first eigenvalue of the second variation on the ring 1 < r < R of a cone, as \lambda_1(R)'
   - latex: '2^*'
     meaning: the Sobolev exponent 2n/(n - 2) of the exponent 2, infinite for n at most 2
     volume: N11
@@ -14870,6 +14885,8 @@ symbols:
     local:
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{a}'
+      - scope: N20/12-simons-cone-bernstein
+        meaning: 'the second fundamental form of a hypersurface, as A(\sigma, \tau) for tangent vectors and as A_{ij} in the coordinates of the space'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12

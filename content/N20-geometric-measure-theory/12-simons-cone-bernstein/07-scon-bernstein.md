@@ -54,7 +54,7 @@ Let $2 \le m \le 7$ and $n = m + 1$, so that $3 \le n \le 8$. We may subtract a 
 By @thm:scon-regularity $\operatorname{sing} C$ is empty for $n \le 7$. For $n = 8$ it has no limit point, and it is a cone, so it is contained in $\{0\}$. Now @lem:scon-degiorgi-step says that $C$ is a half-space. By @cor:mnsr-regular-cone $E$ is a half-space, too. It is the region under the graph of a function with finite values, so its boundary hyperplane is not vertical. Hence $u$ is affine.
 :::
 
-The proof loses no dimension: a graph over $\mathbb{R}^7$ lives in $\mathbb{R}^8$, where a singular cone exists, but no such cone can be moved down. The lemma is a form of a step of De Giorgi. In 1965 he showed that a solution on $\mathbb{R}^m$ that is not affine gives a singular minimizing cone in $\mathbb{R}^m$, one dimension less than the space of the graph [@degiorgi1965]. We need the lemma only for cones with an isolated singular point.
+The proof loses no dimension: a graph over $\mathbb{R}^7$ lives in $\mathbb{R}^8$, where a singular cone exists, but no cone with one singular point can be moved down. The lemma is a form of a step of De Giorgi. In 1965 he showed that a solution on $\mathbb{R}^m$ that is not affine gives a singular minimizing cone in $\mathbb{R}^m$, one dimension less than the space of the graph [@degiorgi1965]. We need the lemma only for cones with an isolated singular point.
 
 Moser found a proof for all dimensions under one more hypothesis.
 

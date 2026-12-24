@@ -39,7 +39,7 @@ Let $\varphi \in C_c^1(M)$. We move each point $x$ of $M$ along the normal line 
 $$ a(t) = \int_{M'} J F_t . $$
 
 ::: figure fig:scon-variation {fig=n20-scon-variation width=0.95}
-(a) A piece of a catenoid in profile and a small normal change of it. (b) The area as a function of the size $t$ of the change, for a narrow bump and for a wide one. Both parabolas have the slope $0$ at $t = 0$.
+(a) A piece of a catenoid in profile and a small normal change of it. (b) The change of the area up to order two, $\frac{t^2}{2} Q(\varphi)$, for a narrow bump and for a wide one. Both parabolas have the slope $0$ at $t = 0$.
 :::
 
 ::: theorem thm:scon-second-variation (First and second variation) {lean="none: Mathlib has no second fundamental form of a hypersurface"}
