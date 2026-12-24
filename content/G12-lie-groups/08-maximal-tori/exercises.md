@@ -62,7 +62,7 @@ Let $\mathfrak{t}$ and $\mathfrak{t}'$ be maximal abelian subalgebras of the Lie
 Let $G$ be compact and connected, and let $f_x(gT) = xgT$ for $x \in G$.
 
 1. Show that a topological generator $t$ of $T$ has exactly $|W|$ fixed points on $G/T$, and that $1 - df_t$ is invertible with a positive determinant at each one.
-2. How many fixed points has $f_x$ for a regular $x$, and for a singular $x$?
+2. How many fixed points does $f_x$ have for a regular $x$, and for a singular $x$?
 :::
 
 ::: exercise exr:mtor-commutator {level=4 source=goto1949}

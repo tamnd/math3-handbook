@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương và các thương compact"
 source: content/G12-lie-groups/12-lattices/07-mahl-cocompact.md
-source_hash: "2992a21e"
+source_hash: "0ae37d91"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,9 +58,9 @@ Cho $o = (0, 0, 1)$, và cho $V$ là tập các vectơ $\pm ho$ với $h \in H_{
 Hình tròn $x^2 + y^2 < 3$ như một mô hình của mặt phẳng hyperbolic, với các ảnh của một tam giác dưới các điểm nguyên của $SO(Q)$, $Q = x^2 + y^2 - 3z^2$. Trong mô hình này, các gương là các đường thẳng. Tam giác đậm có các đỉnh $(0, 0)$, $(1, 0)$ và $(1, 1)$.
 :::
 
-Hãy so sánh điều này với $\mathcal{F}$, miền có một điểm nhọn. Với dạng $x^2 + y^2 - z^2$, định lý không nói gì, vì $3^2 + 4^2 = 5^2$. Trong trường hợp đó, các điểm nguyên là một dàn không đối compact, và các bộ ba $(x, y, z)$ với $x^2 + y^2 = z^2$ là các hướng của các điểm nhọn của nó.
+Hãy so sánh điều này với $\mathcal{F}$, miền có một điểm nhọn. Với dạng $x^2 + y^2 - z^2$, định lý không nói gì, vì $3^2 + 4^2 = 5^2$. Trong trường hợp đó, các điểm nguyên là một dàn không đối compact, và các bộ ba số nguyên $(x, y, z) \ne (0, 0, 0)$ với $x^2 + y^2 = z^2$ là các hướng của các điểm nhọn của nó.
 
-Định lý là một trường hợp riêng của một kết quả tổng quát. Cho $G$ là một nhóm nửa đơn gồm các ma trận, được định nghĩa bởi các đa thức có hệ số hữu tỉ. Khi đó nhóm $G_{\mathbb{Z}}$ gồm các ma trận của nó có phần tử nguyên và nghịch đảo nguyên là một dàn trong $G_{\mathbb{R}}$ [@borelharishchandra1962]. Nó đối compact khi và chỉ khi mọi ma trận hữu tỉ trong $G$ là nửa đơn, tức là chéo hóa được trên $\mathbb{C}$. Godement đã phỏng đoán *tiêu chuẩn compact* này, và có hai chứng minh, trong [@borelharishchandra1962] và [@mostowtamagawa1962]. Với $SO(Q)$, điều kiện nói rằng $Q$ không có không điểm hữu tỉ, nếu $n \ge 3$.
+Định lý là một trường hợp riêng của một kết quả tổng quát. Cho $G$ là một nhóm nửa đơn gồm các ma trận, được định nghĩa bởi các đa thức có hệ số hữu tỉ. Khi đó nhóm $G_{\mathbb{Z}}$ gồm các ma trận của nó có phần tử nguyên và nghịch đảo nguyên là một dàn trong $G_{\mathbb{R}}$ [@borelharishchandra1962]. Nó đối compact khi và chỉ khi mọi ma trận hữu tỉ trong $G$ là nửa đơn, tức là chéo hóa được trên $\mathbb{C}$. Godement đã phỏng đoán *tiêu chuẩn compact* này, và có hai chứng minh, trong [@borelharishchandra1962] và [@mostowtamagawa1962]. Với $SO(Q)$, điều kiện nói rằng $Q$ không có không điểm hữu tỉ nào ngoài $0$, nếu $n \ge 3$.
 
 ::: check chk:mahl-cocompact
 1. Kiểm tra rằng $s_e$ có các phần tử nguyên với $e = (3, 0, 1)$.

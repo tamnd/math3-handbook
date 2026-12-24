@@ -70,7 +70,7 @@ The function $p \mapsto \operatorname{tr}(Sp^{-1})$ on the positive matrices of 
 :::
 
 ::: remark rem:ncss-stay-in-p (Why the function lives on $P$)
-On the space of all positive definite $m \times m$ matrices of determinant $1$ the function $\operatorname{tr}(Sp^{-1})$ has the minimum $S/(\det S)^{1/m}$. This matrix can lie outside $P$, and then it tells us nothing about $G$.
+On the space of all positive definite $m \times m$ matrices of determinant $1$ the function $\operatorname{tr}(Sp^{-1})$ takes its minimum at $S/(\det S)^{1/m}$. This matrix can lie outside $P$, and then it tells us nothing about $G$.
 :::
 
 ::: check chk:ncss-cartan

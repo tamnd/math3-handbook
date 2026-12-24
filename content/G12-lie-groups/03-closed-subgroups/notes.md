@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Von Neumann proved in 1929 that a closed group of invertible matrices is an analytic manifold [@vonneumann1929]. Cartan's survey of 1930 has the theorem for closed subgroups of any Lie group [@cartan1930]. Chevalley's book of 1946 treats Lie groups as manifolds as a whole [@chevalley1946].
+Von Neumann proved in 1929 that a closed group of invertible matrices is an analytic manifold [@vonneumann1929]. Cartan's survey of 1930 has the theorem for closed subgroups of any Lie group [@cartan1930]. Chevalley's book of 1946 treats Lie groups globally, as manifolds [@chevalley1946].
 
 Stiefel studied systems of direction fields on manifolds in 1935 [@stiefel1935], and the manifolds of frames have his name. Hurewicz studied the homotopy groups of all dimensions in the same year [@hurewicz1935]. The sequence of @thm:gsub-exact-sequence is the end of a longer one for these groups. Steenrod wrote the first book on fiber bundles [@steenrod1951].
 
