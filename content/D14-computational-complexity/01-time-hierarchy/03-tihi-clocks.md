@@ -5,7 +5,7 @@ title: Clocks
 To stop after $T(n)$ steps, a machine must first find out how large $T(n)$ is, in no more than about $T(n)$ steps. Write $\operatorname{bin}(m)$ for the binary numeral of $m \geq 1$ and $\ell(m) = \lfloor \log m \rfloor + 1$ for its length.
 
 ::: definition def:tihi-constructible (Time-constructible function) {lean="none: Mathlib has no such bounds"}
-A function $T \colon \mathbb{N} \to \mathbb{N}$ with $T(n) \geq n + 1$ is a [[time-constructible-function|**time-constructible function**]] if there are a machine and a constant $c$ such that the machine, on each input $x$, writes $\operatorname{bin}(T(|x|))$ on its output tape and halts within $c \, T(|x|)$ steps.
+A function $T \colon \mathbb{N} \to \mathbb{N}$ with $T(n) \geq n + 1$ is a [[time-constructible-function|**time-constructible function**]] if some machine computes it in its own time. This means that on each input $x$ the machine writes $\operatorname{bin}(T(|x|))$ on its output tape and halts within $c \, T(|x|)$ steps, for a constant $c$.
 :::
 
 The usual bounds are of this kind, because sums and products keep the property.
@@ -41,7 +41,7 @@ A subtraction can change many digits. But counting down from $T(n)$ to $0$ chang
 So each set in $\mathrm{DTIME}(T)$ has a machine that halts in time $O(T(n))$ by its construction. This gives a list of all sets in $\mathrm{P}$.
 
 ::: proposition prop:tihi-clocked-list (A list of clocked machines for P) {lean="none: Mathlib has no machine with a clock"}
-There are machines $N_1, N_2, \dots$ and polynomials $p_1, p_2, \dots$ such that an algorithm computes a code of $N_j$ and the polynomial $p_j$ from $j$, the machine $N_j$ runs in time $p_j$ for each $j$, and $\mathrm{P}$ is the class of the sets that some $N_j$ decides.
+There are machines $N_1, N_2, \dots$ and polynomials $p_1, p_2, \dots$ such that $N_j$ runs in time $p_j$ for each $j$, and $\mathrm{P}$ is the class of the sets that some $N_j$ decides. An algorithm computes a code of $N_j$ and the polynomial $p_j$ from $j$.
 :::
 
 ::: proof

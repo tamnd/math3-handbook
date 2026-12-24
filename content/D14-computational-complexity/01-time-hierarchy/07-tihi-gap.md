@@ -7,7 +7,7 @@ Without a clock the hierarchy theorem is false. There are computable bounds $t$ 
 For a fixed length $n$, look at the first $n$ machines on all words of length $n$. These are $n \, 2^n$ runs, and each has at most one time at which it halts. Finitely many times leave large gaps, and we put $t(n)$ at the left end of a gap.
 
 ::: theorem thm:tihi-gap (Gap theorem) {lean="none: Mathlib has no list of running times"}
-Let $r \colon \mathbb{N} \to \mathbb{N}$ be computable with $r(m) \geq m$. There is a computable function $t$ with $t(n) \geq n + 1$ such that for each machine $M$ and all but finitely many words $x$: if $M$ halts on $x$ within $r(t(|x|))$ steps, then it halts on $x$ within $t(|x|)$ steps. This is the [[gap-theorem-complexity|**gap theorem of Borodin**]].
+Let $r \colon \mathbb{N} \to \mathbb{N}$ be computable with $r(m) \geq m$. There is a computable function $t$ with $t(n) \geq n + 1$ and the following property for each machine $M$ and all but finitely many words $x$. If $M$ halts on $x$ within $r(t(|x|))$ steps, then it halts on $x$ within $t(|x|)$ steps. This is the [[gap-theorem-complexity|**gap theorem of Borodin**]].
 :::
 
 ::: proof
@@ -32,7 +32,7 @@ Let $t$ be the function that the theorem gives for $r(m) = m \, 2^m$. If a machi
 $$ \mathrm{DTIME}(t) = \mathrm{DTIME}(2^t) . $$ {#eq:tihi-gap-classes}
 But $t(n) \log t(n) = o(2^{t(n)})$. So if $2^t$ were time-constructible, @thm:tihi-time-hierarchy would say that the two classes are different. Therefore $2^t$ is not time-constructible, and the hierarchy theorem needs this condition.
 
-M. Blum found in 1967 that a set need not have a best machine, even up to any fixed computable function [@blum1967]. We state *Blum's speedup theorem* without proof. For each nondecreasing computable function $r$ there is a decidable set $A$ such that for each machine $M$ that decides $A$ there is a machine $M'$ that also decides $A$, with $r(t'(x)) \leq t(x)$ for all but finitely many $x$. Here $t(x)$ and $t'(x)$ are the numbers of steps of $M$ and $M'$ on $x$. So one cannot always speak of "the time" that a set needs, but we can always ask if the set is in a given class.
+M. Blum found in 1967 that a set need not have a best machine, even up to any fixed computable function [@blum1967]. We state *Blum's speedup theorem* without proof. For each nondecreasing computable function $r$ there is a decidable set $A$ without a best machine. For each machine $M$ that decides $A$, another machine $M'$ decides $A$ with $r(t'(x)) \leq t(x)$ for all but finitely many $x$. Here $t(x)$ and $t'(x)$ are the numbers of steps of $M$ and $M'$ on $x$. So one cannot always speak of "the time" that a set needs, but we can always ask if the set is in a given class.
 
 ::: check chk:tihi-gap
 1. Which intervals $I_0, I_1, I_2$ do we get for $n = 2$ and $r(m) = m^2$?

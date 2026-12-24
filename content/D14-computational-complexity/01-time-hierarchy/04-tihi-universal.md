@@ -37,14 +37,14 @@ The simulation goes in rounds $t = 1, 2, 3, \dots$, one for each step of $M$. Le
 
 ::: algorithm alg:tihi-zones (Round $t$ of the simulation with zones)
 1. *Step.* Read the $K$ symbols in the cell $0$, find in the table of $M$ what $M$ does, and write the new symbols there.
-2. *Move.* On each track whose head goes right, put the symbol of the cell $0$ in front of the left zone $0$, and take the first symbol of the right zone $0$ into the cell $0$. So $e_0$ grows by $1$. If the head goes left, do the mirror image, and $e_0$ falls by $1$.
+2. *Move.* On each track whose head goes right, put the symbol of the cell $0$ in front of the left zone $0$. Then take the first symbol of the right zone $0$ into the cell $0$. So $e_0$ grows by $1$. If the head goes left, do the mirror image, and $e_0$ falls by $1$.
 3. *Carry.* For $i = 0, 1, \dots, \nu(t) - 1$ do this on each track. If $e_i \geq 2$, take the two outer full blocks of the left zone $i$ and make them the inner block of the left zone $i + 1$. Take the inner block of the right zone $i + 1$ and make it the two outer full blocks of the right zone $i$. So $e_i$ falls by $2$ and $e_{i+1}$ grows by $1$. If $e_i \leq -2$, do the mirror image. Otherwise change nothing.
 :::
 
 When $M$ has halted, the rounds go on without steps and moves. The two outer blocks of the zone $i$ hold as many symbols as one block of the zone $i + 1$, and they come next to each other on the tape of $M$. So Property 2 stays true. @fig:tihi-zones shows a round with two carries.
 
 ::: figure fig:tihi-zones {fig=d14-tihi-zones width=1.0}
-One track in a run in which the head of $M$ goes right in each step. Full blocks are shaded. Above, after round $3$: the left zones $0$ and $1$ have four full blocks each. Below, after round $4$: the two marked blocks of the left zone $1$ have become one block of the zone $2$, and on the right a block of the zone $2$ has become two blocks of the zone $1$.
+One track in a run in which the head of $M$ goes right in each step. Full blocks are shaded. Above, after round $3$: the left zones $0$ and $1$ have four full blocks each. Below, after round $4$: the two marked blocks of the left zone $1$ have become one block of the zone $2$. On the right a block of the zone $2$ has become two blocks of the zone $1$.
 :::
 
 Why is there always room for the new blocks? The zone $i$ changes only in rounds that $2^i$ divides, and it can get rid of an excess in every second one of these.
@@ -158,7 +158,7 @@ The proof of @lem:tihi-zones never uses that the next step of $M$ is unique. So 
 One machine can now run all machines.
 
 ::: corollary cor:tihi-universal (A universal machine with a clock) {lean="none: Mathlib has no universal machine with a time bound"}
-There is a machine $U$ with four work tapes and a constant $c$ with the following property. For each description $u$ there is a constant $c_u$ such that for each code $\alpha = u10^j$ and each word $x$: if $M_\alpha$ halts on $x$ after $t$ steps, then $U$ halts on $\langle \alpha, x \rangle$ with the same answer after at most
+There is a machine $U$ with four work tapes and a constant $c$ with the following property. For each description $u$ there is a constant $c_u$ for all codes $\alpha = u10^j$ and all words $x$. If $M_\alpha$ halts on $x$ after $t$ steps, then $U$ halts on $\langle \alpha, x \rangle$ with the same answer after at most
 $$ c \, |\alpha| + c_u (1 + t \log t) $$ {#eq:tihi-universal-cost}
 steps. If $M_\alpha$ does not halt on $x$, then $U$ does not halt on $\langle \alpha, x \rangle$.
 

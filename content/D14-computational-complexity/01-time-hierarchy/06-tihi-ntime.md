@@ -28,13 +28,13 @@ For deterministic machines, two tapes cost a factor $\log T$. A machine that gue
 
 ::: lemma lem:tihi-two-tape-ntime (Two tapes are enough for guessing) {lean="none: Mathlib has no such machines"}
 1. For each nondeterministic machine $N$ there are a constant $c$ and a nondeterministic machine $N'$ with two work tapes that accepts exactly the words that $N$ accepts. If $N$ accepts $x$ on a path of $t$ steps, then $N'$ does so on a path of at most $c \, t$ steps.
-2. There is a nondeterministic machine $V$ with a fixed number of work tapes that accepts $\langle \alpha, x \rangle$ exactly if $\alpha$ is a code of a nondeterministic machine $N_\alpha$ that accepts $x$. For each description $u$ there is a constant $c_u$ such that for each code $\alpha = u10^j$: if $N_\alpha$ accepts $x$ on a path of $t$ steps, then $V$ accepts $\langle \alpha, x \rangle$ on a path of at most $c \, |\alpha| + c_u t$ steps, with a constant $c$ that does not depend on $u$.
+2. There is a nondeterministic machine $V$ with a fixed number of work tapes that accepts $\langle \alpha, x \rangle$ exactly if $\alpha$ is a code of a nondeterministic machine $N_\alpha$ that accepts $x$. There is a constant $c$, and for each description $u$ there is a constant $c_u$ for all codes $\alpha = u10^j$, as follows. If $N_\alpha$ accepts $x$ on a path of $t$ steps, then $V$ accepts $\langle \alpha, x \rangle$ on a path of at most $c \, |\alpha| + c_u t$ steps.
 :::
 
 ::: proof
 1. Let $N$ have $k$ work tapes. For one step of $N$, an *entry* consists of the state, the $k + 1$ symbols under the heads, and the choice $0$ or $1$.
 
-*Guess.* $N'$ guesses a finite sequence of entries and writes them on its first tape, one in each cell. It checks with its state that the first entry has the start state, that $\delta_0$ or $\delta_1$ leads from each entry to the state of the next one, and that the last entry leads to $q_{\mathrm{acc}}$.
+*Guess.* $N'$ guesses a finite sequence of entries and writes them on its first tape, one in each cell. It checks with its state that $\delta_0$ or $\delta_1$ leads from each entry to the state of the next one. The first entry must have the start state, and the last must lead to $q_{\mathrm{acc}}$.
 
 *Check the work tapes.* For each $j = 1, \dots, k$ the machine goes through the record from the start. The second tape plays the $j$-th work tape of $N$, on a track of its own that is still blank. For each entry, $N'$ compares the symbol under its second head with the guessed symbol for the tape $j$. If they are different, this path rejects. Otherwise it writes and moves as the entry says.
 
@@ -51,7 +51,7 @@ The machines $N'$ and $V$ have paths on which the guess goes on forever. A clock
 
 Let $V$ take the place of $U$ in the proof of @thm:tihi-time-hierarchy. The diagonal machine must accept $w$ if no path of $N_w$ accepts $w$. A guess can confirm that some path accepts, but not that none does. If the machine exchanges the two answers on each path, it accepts whenever some path rejects, and this is a different set. The deterministic way is to try all paths, and this takes time $2^{O(f(n))}$, far more than $g(n)$.
 
-S. A. Cook found the first way around this in 1973 [@cook1973a]. The proof below is due to L. Fortnow and R. Santhanam [@fortnowsanthanam2011]. It delays the opposite answer. The diagonal machine copies the behavior of $N_i$ from longer words to shorter ones. Only on very long words it does the opposite. There it has enough time, because the word itself contains the choices of one path.
+S. A. Cook found the first way around this in 1973 [@cook1973a]. The proof below is due to L. Fortnow and R. Santhanam [@fortnowsanthanam2011]. It delays the opposite answer. The diagonal machine copies the behavior of $N_i$ from longer words to shorter ones. Only on the longest words it does the opposite. There it has enough time, because the word itself contains the choices of one path.
 
 ::: theorem thm:tihi-ntime-hierarchy (Hierarchy for nondeterministic time) {lean="none: Mathlib has no nondeterministic time"}
 Let $f$ and $g$ be time-constructible, let $f$ be nondecreasing, and let $f(n + 1) = o(g(n))$. Then $\mathrm{NTIME}(f) \subsetneq \mathrm{NTIME}(g)$.
@@ -76,7 +76,7 @@ Since $f$ is nondecreasing, $f(n) \leq f(n + 1) = o(g(n))$. So $\mathrm{NTIME}(f
 
 Let $B$ be the set of the words that $D$ accepts. The clock is in $D$, so $B \in \mathrm{NTIME}(g)$, whatever the machines $N_i$ do. In Step 3 exactly one record is correct for given $y$ and $w$. So exactly one path of $D$ gets through the checks, and it can give the opposite answer.
 
-*Is there enough time?* Fix $i$, and let $c$ be a constant. We claim that there is an $m_0$ such that for each $m \geq m_0$ and each $w$ with $|w| \leq L$ the clock is long enough for Steps 1 and 3, and also for Step 2 if $N_i$ accepts each of $x0$ and $x1$ on a path of at most $c \, f(n + 1)$ steps.
+*Is there enough time?* Fix $i$, and let $c$ be a constant. We claim that the clock is long enough for all $m$ from some $m_0$ on and all $w$ with $|w| \leq L$. For Step 2 we claim this only if $N_i$ accepts each of $x0$ and $x1$ on a path of at most $c \, f(n + 1)$ steps.
 
 - *Step 1.* The numbers $i$, $m$ and $|w|$ are counted in $O(n)$ steps. The value $f(h)$ takes $O(f(h))$ steps, and $f(h) \leq f(n + 1)$ because $h \leq n$ and $f$ is nondecreasing. The product with $i$ and the comparison with $|w|$ are short. All this is $O(n + f(n + 1))$.
 - *Step 2.* The words $x0$ and $x1$ have the length $n + 1$. By @lem:tihi-two-tape-ntime the two accepting paths of $V$ take $O(f(n + 1))$ steps, since $i$ is fixed.

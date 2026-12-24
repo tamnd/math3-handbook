@@ -123,11 +123,11 @@ Suppose that also $\mathrm{P} = \mathrm{NP}$. Then $\mathrm{P} \subseteq \mathrm
 :::
 
 ::: solution exr:tihi-one-tape-speedup
-Fix an integer $m \geq \max(2, \frac 6\varepsilon)$. As in @thm:tihi-speedup, one cell shall hold a block of $m$ cells. But there is no second tape, so the machine must collect the blocks in place. For $b = 1, 2, 3, \dots$ it goes to the first letter that is still there, reads $m$ letters into its state, erases them, looks if another letter follows, goes back to the cell $b$, and writes the block there as one symbol. For the block $b$ the head walks at most $2(bm + 1)$ steps. There are $\lceil \frac nm \rceil$ blocks, so the sum is at most
+Fix an integer $m \geq \max(2, \frac 6\varepsilon)$. As in @thm:tihi-speedup, one cell shall hold a block of $m$ cells. But there is no second tape, so the machine must collect the blocks in place. For $b = 1, 2, 3, \dots$ it goes to the first letter that is still there, reads $m$ letters into its state, erases them, and looks if another letter follows. Then it goes back to the cell $b$ and writes the block there as one symbol. For the block $b$ the head walks at most $2(bm + 1)$ steps. There are $\lceil \frac nm \rceil$ blocks, so the sum is at most
 $$ \sum_{b=1}^{\lceil n/m \rceil} 2(bm + 1) \leq \frac{n^2}m + O(n) . $$
 Then the head goes back to the first block, in $O(n)$ steps. Now the machine works in stages of six steps for $m$ steps of $M$, as in the proof of the theorem, with one tape instead of $k + 1$. This takes at most $\frac{6 T(n)}m + 6$ steps. At the end it writes the answer under its head. The total is at most $\varepsilon \, T(n) + \varepsilon \, n^2 + O(n)$.
 
-The term $n^2$ is the price for moving the letters together: a letter in the middle of the word must be carried over a distance of about $\frac n2$, and only $m$ letters go in one trip. In @thm:tihi-speedup the head of the input tape reads while another head writes, so no letter is carried. If $T(n) \geq n^2$, the term $\varepsilon \, n^2$ is at most $\varepsilon \, T(n)$, and it does no harm.
+The term $n^2$ is the price for moving the letters together. A letter in the middle of the word must be carried over a distance of about $\frac n2$, and only $m$ letters go in one trip. In @thm:tihi-speedup the head of the input tape reads while another head writes, so no letter is carried. If $T(n) \geq n^2$, the term $\varepsilon \, n^2$ is at most $\varepsilon \, T(n)$, and it does no harm.
 :::
 
 ::: solution exr:tihi-not-constructible
