@@ -33,7 +33,7 @@ We write $\mathbb{P}$ for the triple. Three points need attention.
 ::: example ex:fpos-fn22 (All antichains among nine conditions)
 Let us count the antichains in the poset of @fig:fpos-fn22, with the empty set and the sets of one element included. There is 1 empty antichain, and there are 9 with one element. Now the pairs. Two conditions are incompatible if and only if they have different values at a common place. The pairs of this kind are $\{0{\cdot}, 1{\cdot}\}$ and $\{{\cdot}0, {\cdot}1\}$, 8 pairs of a condition with one value and a condition with two values, and the 6 pairs of conditions with two values. This makes 16. An antichain with three elements is one of four sets such as $\{0{\cdot}, 10, 11\}$, or it is one of the four sets of three conditions with two values. This makes 8. The four conditions with two values form the last antichain. The total is $1 + 9 + 16 + 8 + 1 = 35$.
 
-An antichain is *maximal* if no larger set is an antichain. Eight of the 35 are maximal:
+An antichain is *maximal* if no other antichain contains it. Eight of the 35 are maximal:
 $$ \{\mathbb{1}\}, \quad \{0{\cdot}, 1{\cdot}\}, \quad \{{\cdot}0, {\cdot}1\}, \quad \{0{\cdot}, 10, 11\}, \quad \{1{\cdot}, 00, 01\}, \quad \{{\cdot}0, 01, 11\}, \quad \{{\cdot}1, 00, 10\}, \quad \{00, 01, 10, 11\} . $$
 Their sizes are 1, 2, 2, 3, 3, 3, 3 and 4.
 :::
@@ -53,7 +53,7 @@ If $|I| \ge \kappa$ and $J$ has at least two elements, then $\operatorname{Fn}(I
 ::: example ex:fpos-tree (A tree turned upside down)
 Let $2^{<\omega}$ be the set of all finite sequences of zeros and ones. For $s, t \in 2^{<\omega}$ let $s \le t$ if $t$ is an initial part of $s$. The empty sequence is the largest element. We draw the tree with its root at the top, and it grows down, as @fig:fpos-dense shows.
 
-A finite sequence of length $n$ is a function from $n = \{0, \dots, n - 1\}$ to $2$. So the conditions of $2^{<\omega}$ are those conditions of $\operatorname{Fn}(\omega, 2)$ that decide the numbers in their order, without gaps. In the tree, two sequences are compatible if and only if one of them is an initial part of the other. In the same way each set $T$ of finite sequences that contains all initial parts of its members is a forcing poset. For example, $\omega^{<\omega}$ is the poset of all finite sequences of natural numbers.
+A finite sequence of length $n$ is a function from $n = \{0, \dots, n - 1\}$ to $2$. So the conditions of $2^{<\omega}$ are those conditions of $\operatorname{Fn}(\omega, 2)$ that decide the numbers in their order, without gaps. In the tree, two sequences are compatible if and only if one of them is an initial part of the other. In the same way each nonempty set $T$ of finite sequences that contains all initial parts of its members is a forcing poset. For example, $\omega^{<\omega}$ is the poset of all finite sequences of natural numbers.
 :::
 
 ::: example ex:fpos-infinite-sets (Infinite sets of natural numbers)

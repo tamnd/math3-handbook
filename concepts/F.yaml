@@ -6124,7 +6124,7 @@
     en: [forcing posets]
     vi: [các poset forcing]
   home: F9/04-forcing-posets/02-fpos-posets
-  prerequisites: [preorder]
+  prerequisites: [partial-order]
 - id: compatible-conditions
   term:
     en: compatible conditions

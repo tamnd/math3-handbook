@@ -44,11 +44,11 @@ Let $M$ be a countable transitive model of ZFC. The set of all $x \in 2^\omega$ 
 By part 3 this set is the intersection of the sets $U_D$ for all dense $D \in M$. They are countable in number, and each of them is dense and open. So the intersection is residual (@prop:baire-residual-dense-open).
 :::
 
-"Most" has the sense of category here. In Section 4.1 we saw that a generic real is not like the result of coin tosses. In the sense of probability almost no real is generic.
+"Most" has the sense of category here. In Section 4.1 we saw that a generic real is not like the result of coin tosses. In the sense of probability almost no real is generic. Indeed, let $p_0, p_1, \dots$ be a list of the conditions in $M$, and let $k \in \omega$. In $M$ choose $q_n \le p_n$ with at least $n + k + 1$ elements. The set $\{q_0, q_1, \dots\}$ is dense and in $M$, so each generic real lies in some $N_{q_n}$. A sequence of coin tosses lies in one of these sets with probability at most $\sum_n 2^{-(n + k + 1)} = 2^{-k}$, for each $k$.
 
 ## Cantor's theorem with a poset
 
-Other constructions in steps can be read in the same way. A [[dense-linear-order]] has a third element between any two, and it has no end points if there is no first and no last element. Cantor proved that two such orders are isomorphic if they are countable. In F3 this is @exr:wo-embed-in-q.
+Other constructions in steps can be read in the same way. A [[dense-linear-order]] has a third element between any two, and it has no end points if there is no first and no last element. Cantor proved that two such orders are isomorphic if they are countable and not empty. In F3 this is @exr:wo-embed-in-q.
 
 The orders $\mathbb{Q}$ and $\mathbb{Q} \setminus \{0\}$ are an example. Suppose that we have sent $1$ to $5$ and $2$ to $6$. Where can $3/2$ go? Any number between 5 and 6 is possible. And which number can go to $-7$? Any number below 1. Each finite piece can be extended.
 

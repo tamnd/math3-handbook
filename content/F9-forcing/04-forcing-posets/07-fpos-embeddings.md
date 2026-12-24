@@ -24,12 +24,12 @@ Let $\mathbb{P}$ and $\mathbb{Q}$ be forcing posets. A map $i: \mathbb{P} \to \m
 The map $i$ is a **dense embedding** if it has the properties 1 and 2, and for each $q \in \mathbb{Q}$ there is an $r \in \mathbb{P}$ with $i(r) \le q$.
 :::
 
-Property 1 gives also the converse of property 2: if $r$ is a common extension of $p$ and $p'$, then $i(r)$ is one of $i(p)$ and $i(p')$. We do not ask that $i$ is one-to-one, or that $i(p) \le i(p')$ gives $p \le p'$. A dense embedding is complete: if $i(r) \le q$, then $i(r') \le i(r) \le q$ for all $r' \le r$. The map $e: \mathbb{P} \to \operatorname{RO}(\mathbb{P})^+$ of @thm:fpos-completion is a dense embedding.
+Property 1 gives also the converse of property 2: if $r$ is a common extension of $p$ and $p'$, then $i(r)$ is a common extension of $i(p)$ and $i(p')$. We do not ask that $i$ is one-to-one, or that $i(p) \le i(p')$ gives $p \le p'$. A dense embedding is complete: if $i(r) \le q$, then $i(r') \le i(r) \le q$ for all $r' \le r$. The map $e: \mathbb{P} \to \operatorname{RO}(\mathbb{P})^+$ of @thm:fpos-completion is a dense embedding.
 
 ::: example ex:fpos-embeddings (Dense, complete, or neither)
 *Dense.* The inclusion of $2^{<\omega}$ in $\operatorname{Fn}(\omega, 2)$. A finite partial function can be extended until its domain is a number $n$. Two sequences that are incompatible in the tree have different values at a common place, so they are incompatible in $\operatorname{Fn}(\omega, 2)$ too.
 
-*Complete but not dense.* The inclusion of $\operatorname{Fn}(E, 2)$ in $\operatorname{Fn}(\omega, 2)$, where $E$ is the set of the even numbers. No condition with an even domain is below $\{(1, 0)\}$. But each $q \in \operatorname{Fn}(\omega, 2)$ has the reduction $r = q \restriction E$. If $r' \in \operatorname{Fn}(E, 2)$ and $r' \supseteq r$, then $r' \cup q$ is a condition.
+*Complete but not dense.* The inclusion of $\operatorname{Fn}(E, 2)$ in $\operatorname{Fn}(\omega, 2)$, where $E$ is the set of the even numbers. No condition whose domain has only even numbers is below $\{(1, 0)\}$. But each $q \in \operatorname{Fn}(\omega, 2)$ has the reduction $r = q \restriction E$. If $r' \in \operatorname{Fn}(E, 2)$ and $r' \supseteq r$, then $r' \cup q$ is a condition.
 
 *Not complete.* Let $p = \{(0, 0)\}$, and take the inclusion of $\{\mathbb{1}, p\}$ in $\operatorname{Fn}(\omega, 2)$. The condition $q = \{(0, 1)\}$ has no reduction: $p$ is an extension of $\mathbb{1}$ and of $p$, and $p \perp q$.
 :::
@@ -77,7 +77,7 @@ Let $r_0, s_0$ be incompatible extensions of $q$, let $r_1, s_1$ be incompatible
 
 *Step 3.* The map $j$ is a dense embedding. If $t$ extends $s$, then $j(t) \le j(s)$ by construction. If $s$ and $t$ are incompatible, then there are a sequence $u$ and numbers $k \ne l$ such that $s$ extends $u^\frown k$ and $t$ extends $u^\frown l$. Since $j(u^\frown k) \perp j(u^\frown l)$, also $j(s) \perp j(t)$.
 
-For the last property we show by induction on $n$ that each $p \in \mathbb{P}$ is compatible with $j(s)$ for some $s$ of length $n$. This is clear for $n = 0$. If $r$ is a common extension of $p$ and $j(s)$, then $r$ is compatible with some element of $A_s$, so $p$ is compatible with some $j(s^\frown k)$. Now let $p = p_n$, and take $s$ of length $n + 1$ such that $j(s)$ is compatible with $p_n$. Since $j(s) \in D_n$, we get $j(s) \le p_n$.
+For the last property we show by induction on $n$ that each $p \in \mathbb{P}$ is compatible with $j(s)$ for some $s$ of length $n$. For $n = 0$ this holds, since $j(\emptyset) = \mathbb{1}$. If $r$ is a common extension of $p$ and $j(s)$, then $r$ is compatible with some element of $A_s$, so $p$ is compatible with some $j(s^\frown k)$. Now let $p = p_n$, and take $s$ of length $n + 1$ such that $j(s)$ is compatible with $p_n$. Since $j(s) \in D_n$, we get $j(s) \le p_n$.
 :::
 
 If $\mathbb{P} \in M$ is countable in $M$, then the theorem is true in $M$, and $M$ has such a map $j$. With @lem:fpos-dense-embedding we see that every such poset gives the same extensions as $\omega^{<\omega}$. So a generic function on $\operatorname{Fn}(\omega, 2)$ gives one on $\operatorname{Fn}(\omega, \omega)$, and the other way round.

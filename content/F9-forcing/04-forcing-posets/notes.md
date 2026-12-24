@@ -6,7 +6,7 @@ title: Notes
 
 Paul Cohen found forcing in 1963 [@cohen1963; @cohen1964]. He started with a countable model and built a sequence of stronger and stronger finite conditions that decides each statement on the new set. Robert Solovay saw in the same year that the method works for any partial order with incompatible elements and dense sets. Later he used generic filters, an idea that is credited to Azriel Lévy [@kanamori2008]. Joseph Shoenfield presented forcing in this form at a conference in Los Angeles in 1967 [@shoenfield1971], and most books follow him.
 
-The lemma of Helena Rasiowa and Roman Sikorski is older. It comes from their proof of the completeness theorem of logic in 1950 [@rasiowasikorski1950]. In 1965 Solovay thought of using the elements of a complete Boolean algebra as the values of statements. Dana Scott pointed out that it is the algebra of the regular open sets, and both developed the method [@kanamori2008; @scott1967]. Petr Vopěnka had a similar idea independently.
+The lemma of Helena Rasiowa and Roman Sikorski is older. It comes from their proof of the completeness theorem of logic in 1950 [@rasiowasikorski1950]. In 1965 Solovay thought of using the elements of a complete Boolean algebra as the values of statements. Dana Scott pointed out that it is the algebra of the regular open sets, and both developed the method [@kanamori2008; @scott1967]. Petr Vopěnka and his seminar in Prague developed a similar approach [@kanamori2008].
 
 ## Where it goes
 

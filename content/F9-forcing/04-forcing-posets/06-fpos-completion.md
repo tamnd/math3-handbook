@@ -84,9 +84,9 @@ The other law follows from this one: $(U \vee V) \wedge (U \vee W) = \bigl( (U \
 
 ## The theorem
 
-Now let $\mathbb{P}$ be a forcing poset. The sets that are closed downward, which we called open in @def:fpos-dense, are the open sets of a topology on $\mathbb{P}$: unions and intersections of such sets are again closed downward. From now on $\mathbb{P}$ carries this topology, and $\operatorname{RO}(\mathbb{P})$ is the algebra of its regular open sets. For open $U$ the sets $\neg U$ and $\neg \neg U$ are easy to read:
+Now let $\mathbb{P}$ be a forcing poset. The sets that are closed downward, which we called open in @def:fpos-dense, are the open sets of a topology on $\mathbb{P}$: unions and intersections of such sets are again closed downward. From now on $\mathbb{P}$ carries this topology, and $\operatorname{RO}(\mathbb{P})$ is the algebra of its regular open sets. For open $U$ the sets $\neg U$ and $\neg \neg U$ are these:
 $$ \neg U = \{q : q \perp u \text{ for all } u \in U\}, \qquad \neg \neg U = \{q : U \text{ is dense below } q\} . $$
-Indeed, $q \in \neg U$ if and only if the smallest open set $\mathord{\downarrow} q = \{r : r \le q\}$ that contains $q$ has no common element with $U$. We define
+Indeed, $q \in \neg U$ if and only if the smallest open set $\mathord{\downarrow} q = \{r : r \le q\}$ that contains $q$ has no common element with $U$. So $q \in \neg \neg U$ if and only if each $r \le q$ is compatible with some $u \in U$. Since $U$ is open, this says that each $r \le q$ has an extension in $U$. We define
 $$ e(p) = \operatorname{int} \overline{\mathord{\downarrow} p} = \neg \neg \mathord{\downarrow} p = \{q : \text{each } r \le q \text{ is compatible with } p\} . $$
 
 ::: theorem thm:fpos-completion (Completion of a poset)
@@ -103,7 +103,7 @@ Let $\mathbb{P}$ be a forcing poset, and let $B = \operatorname{RO}(\mathbb{P})$
 The pair $(B, e)$ is the **Boolean completion** of $\mathbb{P}$. Part 3 says that it is unique up to a unique isomorphism. The proof of part 3 is long. On a first reading you can stop after part 2.
 
 ::: proof
-*Part 1.* $B$ is a complete Boolean algebra by @prop:fpos-regular-open-algebra. Since $p \in e(p)$, the set $e(p)$ is not empty. The first property is clear from the definition of $e$ and part 1 of @lem:fpos-regular-open. If $p \perp q$, then $\mathord{\downarrow} p \cap \mathord{\downarrow} q = \emptyset$, so $e(p) \cap e(q) = \neg \neg \emptyset = \emptyset$ by part 3 of the lemma. For the third property take any $r \in b$. Then $\mathord{\downarrow} r \subseteq b$, and $e(r) \subseteq \neg \neg b = b$.
+*Part 1.* $B$ is a complete Boolean algebra by @prop:fpos-regular-open-algebra. Since $p \in e(p)$, the set $e(p)$ is not empty. The first property follows from the definition of $e$ and part 1 of @lem:fpos-regular-open. If $p \perp q$, then $\mathord{\downarrow} p \cap \mathord{\downarrow} q = \emptyset$, so $e(p) \cap e(q) = \neg \neg \emptyset = \emptyset$ by part 3 of the lemma. For the third property take any $r \in b$. Then $\mathord{\downarrow} r \subseteq b$, and $e(r) \subseteq \neg \neg b = b$.
 
 *Part 2.* If $e(p) \subseteq e(q)$, then $p \in e(q)$. If $p \in e(q)$, then $\mathord{\downarrow} p \subseteq e(q)$ and $e(p) \subseteq \neg \neg e(q) = e(q)$. So $e(p) \le e(q)$ is the same as $p \in e(q)$, and this is the statement on the extensions of $p$. If $\mathbb{P}$ is separative and $p \not\le q$, then some $r \le p$ is incompatible with $q$, so $e(p) \not\le e(q)$.
 
