@@ -12964,6 +12964,9 @@ symbols:
     meaning: the support of the codeword c
     concept: codeword-support
     volume: D5
+    local:
+      - scope: F9/09-martins-axiom
+        meaning: 'the support of a condition p of an iteration, the finite set of the steps at which p is not trivial'
   - latex: 't\text{-}(v, k, \lambda)'
     meaning: the parameters of a design
     concept: t-design
@@ -15761,28 +15764,35 @@ symbols:
     volume: F9
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'
-    meaning: 'the statement that a poset with the ccc has a filter that meets \kappa given dense sets, as \mathrm{MA}(\kappa)'
+    meaning: 'Martin''s axiom for \kappa dense sets, as \mathrm{MA}(\kappa)'
     concept: martins-axiom
     volume: F9
   - latex: '\mathrm{MA}'
-    meaning: 'the axiom of Martin, \mathrm{MA}(\kappa) for each infinite \kappa below the continuum'
+    meaning: 'Martin''s axiom for all \kappa below the continuum'
     concept: martins-axiom
     volume: F9
   - latex: '\dot{\mathbb{Q}}'
     meaning: 'a name for a forcing poset'
-    concept: forcing-name
+    concept: two-step-iteration
     volume: F9
   - latex: '\mathbb{P} * \dot{\mathbb{Q}}'
     meaning: 'the two-step iteration of a poset and a name for a poset'
     concept: two-step-iteration
     volume: F9
+  - latex: '\mathbb{A}_\varepsilon'
+    meaning: 'the poset of the open sets of measure less than \varepsilon'
+    volume: F9
+  - latex: 'A_x'
+    meaning: 'the branch of the binary tree that a sequence x of zeros and ones makes'
+    concept: almost-disjoint-family
+    volume: F9
   - latex: 'G * H'
     meaning: 'the generic filter on a two-step iteration that consists of a filter G and a filter H over M[G]'
     concept: two-step-iteration
     volume: F9
-  - latex: '\operatorname{supp}(p)'
-    meaning: 'the finite set of the steps at which the condition p of an iteration is not trivial'
-    concept: finite-support-iteration
+  - latex: 'G_\beta'
+    meaning: 'the restriction of the generic filter G to the first \beta steps of an iteration'
+    concept: iterated-forcing
     volume: F9
   - latex: 'i_{\beta\alpha}'
     meaning: 'the complete embedding of the step \beta of an iteration into the step \alpha'
