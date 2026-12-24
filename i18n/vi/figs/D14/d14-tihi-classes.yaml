@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-tihi-classes.py in Vietnamese.
+alt:
+  d14-tihi-classes: "Bảy lớp xếp thành hai cột, nối với nhau bằng các đoạn thẳng đi lên từ một lớp tới một lớp lớn hơn. Cột bên trái, từ dưới lên, có DTIME(n), DTIME(n bình phương), P và EXP. Cột bên phải có NTIME(n), NP và NEXP. Các đoạn đậm đi từ DTIME(n) tới NTIME(n) và tới DTIME(n bình phương), từ DTIME(n bình phương) tới P, và từ NTIME(n) tới NP. Các đoạn mảnh đi từ P tới NP, từ NP tới EXP và từ EXP tới NEXP. Một cung nét đứt ở bên trái đi từ P tới EXP, và một cung nét đứt ở bên phải đi từ NP tới NEXP."

@@ -4892,6 +4892,11 @@ Words that need a choice:
 | circuit of constant depth; polynomial size | mạch có độ sâu hằng số; kích thước đa thức |
 | stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
 | milestone (of the volume); oracle world | cột mốc; thế giới có lời sấm |
+| the clock runs out; description (of a machine) | đồng hồ hết giờ; mô tả |
+| track (of a tape); round; stage; schedule | rãnh; vòng; giai đoạn; thời gian biểu |
+| zone; block; full, empty, free; excess; carry | vùng; khối; đầy, rỗng, còn trống; độ dư; phép nhớ |
+| path (of a nondeterministic run); tree of runs; choice word | nhánh; cây các lần chạy; từ lựa chọn |
+| crossing sequence; border (between two cells) | dãy vượt qua; ranh giới |
 
 Terms that the plan homes, by chapter:
 

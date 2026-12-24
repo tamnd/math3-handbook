@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-tihi-zone-times.py in Vietnamese.
+'round': 'vòng'
+'zone': 'vùng'
+alt:
+  d14-tihi-zone-times: "Bảy hàng điểm trên các vòng từ 1 đến 64, với số của vùng từ 0 đến 6 ở bên trái, số 0 ở dưới cùng. Hàng thấp nhất có một điểm nhỏ ở mỗi vòng. Mỗi hàng cao hơn có số điểm bằng một nửa, các điểm cách nhau xa gấp đôi, và diện tích của mỗi điểm lớn gấp đôi. Hàng 6 chỉ có một điểm lớn, ở vòng 64."
