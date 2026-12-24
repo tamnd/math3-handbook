@@ -23,7 +23,7 @@ ALT = ("Three squares with a quarter circle cut off at each corner. First: a ver
 
 def square(c):
     pts = []
-    for cx, cy, a0 in ((0, 0, 90), (0, 1, 0), (1, 1, -90), (1, 0, 180)):
+    for cx, cy, a0 in ((0, 0, 90), (1, 0, 180), (1, 1, 270), (0, 1, 0)):
         pts += [(cx + R * math.cos(math.radians(a0 - 90 * i / 20)), cy + R * math.sin(math.radians(a0 - 90 * i / 20)))
                 for i in range(21)]
     c.path(pts, color=None, closed=True, fill=tint("ink", 0.93))
