@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - We count sets that contain no forbidden pattern. The patterns are the edges of a hypergraph, and the sets are its independent sets (@def:hcon-independent).
-- A list of triangle-free graphs that contain all triangle-free graphs on $[n]$ is very long (@prop:hcon-many-maximal). A list of graphs with few triangles can be short.
+- A list of triangle-free graphs that contain all triangle-free graphs on $[n]$ needs at least $2^{n^2/8}$ members (@prop:hcon-many-maximal). A list of graphs with few triangles can be short.
 - The algorithm of Kleitman and Winston finds a small part $S$ of an independent set $I$ in a graph (@alg:hcon-graph-container). The container of $I$ depends only on $S$ (@lem:hcon-graph-container).
 - There are at most $2^{C n^{3/2}}$ graphs on $[n]$ without a 4-cycle (@thm:hcon-c4-free).
 - The container lemma needs a hypergraph in which the edges are spread out: the bounds @eq:hcon-condition for the maximum codegrees. Then each independent set has a fingerprint with at most $(k-1) b$ elements and a container that misses at least $\delta r$ vertices (@lem:hcon-container).
