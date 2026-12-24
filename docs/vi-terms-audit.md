@@ -4766,6 +4766,13 @@ Words that need a choice:
 | exponent of approximation; target (of Kronecker's theorem); to come near | số mũ xấp xỉ; điểm đích; đến gần, never hội tụ for a set of multiples |
 | size-reduced; Lovász condition; swap, exchange (in LLL) | rút gọn độ dài; điều kiện Lovász; bước đổi chỗ |
 | stacked bases; flag; octahedron; half axis | các cơ sở xếp chồng; cờ; khối tám mặt; bán trục |
+| approximation constant; equivalent numbers; joining matrix | hằng số xấp xỉ; các số tương đương; ma trận nối hai số |
+| tail (of a continued fraction); from some place on; after a shift; block | phần đuôi; từ một chỗ nào đó trở đi; sau một phép dịch; khối |
+| sail; corner of a sail | cánh buồm; đỉnh |
+| neighbor (of a Markov triple); descent; uniqueness conjecture | bộ ba kề (T1 says láng giềng); phép xuống thang; giả thuyết duy nhất |
+| Hall's ray; to crowd at 3 | tia Hall; dồn về $3$ |
+| Padé approximant; type; exact order of the error | xấp xỉ Padé, with the English in brackets once; kiểu; cấp đúng của sai số |
+| three-distance theorem; almost all q; Zaremba's conjecture | định lý ba khoảng cách; hầu hết $q$; giả thuyết Zaremba |
 
 Terms that the plan homes, by chapter:
 
