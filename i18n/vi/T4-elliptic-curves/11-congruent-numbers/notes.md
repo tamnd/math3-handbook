@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T4-elliptic-curves/11-congruent-numbers/notes.md
-source_hash: "dc8a7811"
+source_hash: "0126a0dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Lịch sử của Dickson tập hợp các công trình ban đầu [@dickson1920, Chapter XVI]. Các học giả Ả Rập thế kỷ thứ mười đã hỏi những số nào là diện tích của các tam giác vuông hữu tỉ. Fibonacci tìm ra các số chính phương lập thành cấp số cộng với công sai 5 trong cuốn *Liber quadratorum* năm 1225 của ông. Ghi chú của Fermat về Diophantus VI.26 chứng minh, bằng phép xuống thang vô hạn, rằng không tam giác nào như vậy có diện tích là số chính phương. Con trai ông in ghi chú đó cùng ấn bản Diophantus năm 1670 [@fermat1670].
 
-Bài báo năm 1952 của Heegner dùng các hàm modula để chứng tỏ rằng nhiều số nguyên tố trong các lớp 5 và 7 là số đồng dư [@heegner1952]. Cùng bài báo đó giải bài toán số lớp bằng một của Chương 10, và ban đầu nó không được chấp nhận. Birch và Stephens kiểm tra và mở rộng phương pháp, và Monsky hoàn tất chứng minh cho các số nguyên tố và các số gấp đôi của chúng. Bài báo năm 1983 của Tunnell nối bài toán với các dạng modula có trọng số $3/2$ [@tunnell1983]. Heath-Brown tìm ra phân phối của hạng Selmer [@heathbrown1993; @heathbrown1994], và Tian chứng minh định lý về số có nhiều ước nguyên tố [@tian2014]. Năm 2026, Burungale và Tian chứng minh rằng các số $n$ không có ước chính phương thuộc các lớp 1, 2 và 3 không là số đồng dư, trừ một tập có mật độ 0 [@burungaletian2026].
+Bài báo năm 1952 của Heegner dùng các hàm modula để chứng tỏ rằng nhiều số nguyên tố trong các lớp 5 và 7 là số đồng dư [@heegner1952]. Cùng bài báo đó giải bài toán số lớp bằng một của Chương 10, và ban đầu nó không được chấp nhận. Birch và Stephens kiểm tra và mở rộng phương pháp, và Monsky hoàn tất chứng minh cho các số nguyên tố và các số gấp đôi của chúng. Bài báo năm 1983 của Tunnell nối bài toán với các dạng modula có trọng số $3/2$ [@tunnell1983]. Heath-Brown tìm ra phân phối của hạng Selmer [@heathbrown1993; @heathbrown1994], và Tian chứng minh định lý về số có nhiều ước nguyên tố [@tian2014]. Smith chứng minh rằng các số $n$ không có ước chính phương thuộc các lớp 1, 2 và 3 không là số đồng dư, trừ một tập có mật độ 0 [@smith2026; @smith2026b]. Năm 2026, Burungale và Tian chứng minh rằng $L(E_n, 1) \neq 0$ ngoài một tập như vậy [@burungaletian2026].
 
 ## Sách khác
 
