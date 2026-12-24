@@ -110,6 +110,9 @@ the product of the comma category $(x \downarrow G)$, since the equalizer step d
 6. check that $x \le G(y)$ exactly when $F(x) \le y$, for all $x$ and $y$
 :::
 
+::: lean alg:aft-poset
+:::
+
 When $G$ preserves greatest lower bounds, $G(m)$ is the greatest lower bound of $G(T_x)$, so $x \le G(m)$ and step 4 does not stop. Then $m$ is the least element of $T_x$, so @alg:aft-poset returns the same map as @alg:adj-galois. Step 2 takes $O(|Q|)$ comparisons for each $x$. In step 3, `Meet` tests each element of $Q$ against all of $T_x$, which takes $O(|Q|^2)$ comparisons. Step 6 takes $O(|P| \, |Q|)$, so the whole algorithm takes $O(|P| \, |Q|^2)$ time. Here is the loop.
 
 ```go file=examples/F6/aft/aft.go region=poset

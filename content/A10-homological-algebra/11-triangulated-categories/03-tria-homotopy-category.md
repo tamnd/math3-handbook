@@ -36,6 +36,9 @@ So $\psi$ is a homotopy equivalence. Finally $\psi\iota = g$ and $\pi\sigma = h$
 A cone of bounded complexes is bounded on the same side, so the proof holds for the three subcategories.
 :::
 
+::: lean thm:tria-homotopy-category
+:::
+
 The octahedron holds for complexes with strict equations. Only the last step needs a homotopy.
 
 ## Two examples

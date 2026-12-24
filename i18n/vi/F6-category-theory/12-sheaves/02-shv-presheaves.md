@@ -1,7 +1,7 @@
 ---
 title: Tiền bó trên một không gian
 source: content/F6-category-theory/12-sheaves/02-shv-presheaves.md
-source_hash: "9a31db70"
+source_hash: "0a349f9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Gói `sheaf` lưu một không gian hữu hạn bằng các tập $U_x$, dưới
 3. với mỗi cặp tập mở $V \subseteq U$
 4. | lưu ánh xạ thu hẹp $F(U) \to F(V)$ dưới dạng danh sách $n_U$ giá trị của nó
 5. kiểm tra rằng mỗi ánh xạ từ $U$ đến $U$ là ánh xạ đồng nhất, và rằng thu hẹp từ $U$ về $V$ rồi về $W$ cũng là thu hẹp từ $U$ về $W$
+:::
+
+::: lean alg:shv-presheaf
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=presheaf

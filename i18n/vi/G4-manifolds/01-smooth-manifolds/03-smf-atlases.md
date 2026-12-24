@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "adbffa80"
+source_hash: "2d06fb54"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,10 +15,16 @@ Cho $(U, \varphi)$ và $(V, \psi)$ là các bản đồ của một $n$-đa tạ
 $$ \psi \circ \varphi^{-1} \colon \varphi(U \cap V) \to \psi(U \cap V) . $$
 :::
 
+::: lean def:smf-transition
+:::
+
 Các tập $\varphi(U \cap V)$ và $\psi(U \cap V)$ mở trong $\mathbb{R}^n$, vì $U \cap V$ mở trong $U$ và trong $V$, và $\varphi$ và $\psi$ là các phép đồng phôi. Ánh xạ chuyển là một phép đồng phôi giữa hai tập đó, với nghịch đảo $\varphi \circ \psi^{-1}$. Nó là một ánh xạ giữa các tập mở của $\mathbb{R}^n$, nên N2 cho ta biết thế nào là nó trơn.
 
 ::: definition def:smf-compatible (Các bản đồ tương thích trơn)
 Hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của một đa tạp tôpô là **tương thích trơn** khi $U \cap V = \emptyset$, hoặc cả hai ánh xạ chuyển $\psi \circ \varphi^{-1}$ và $\varphi \circ \psi^{-1}$ đều trơn. Khi đó mỗi ánh xạ chuyển là một [[diffeomorphism|vi phôi]] giữa các tập mở của $\mathbb{R}^n$.
+:::
+
+::: lean def:smf-compatible
 :::
 
 Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$.
@@ -49,6 +55,9 @@ với định thức $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)
 Một **tập bản đồ trơn** của một $n$-đa tạp tôpô $M$ là một họ $\mathcal{A} = \{ (U_\alpha, \varphi_\alpha) \}$ gồm các bản đồ có miền phủ $M$ và tương thích trơn từng đôi một.
 :::
 
+::: lean def:smf-atlas
+:::
+
 Hai bản đồ chiếu nổi tạo thành một tập bản đồ trơn của $S^2$, theo @prop:smf-stereographic-transition. Một không gian có nhiều tập bản đồ. Sáu bản đồ đồ thị của @sec:smf-four-examples tạo thành một tập bản đồ trơn thứ hai của $S^2$, và @sec:smf-examples chứng minh rằng nó cho cùng một phép tính vi tích phân như tập thứ nhất. Để nói “cùng” nghĩa là gì, ta gom mọi bản đồ tương thích với một tập bản đồ.
 
 ::: lemma lem:smf-compatible-pair (Hai bản đồ tương thích với một tập bản đồ)
@@ -61,10 +70,16 @@ $$ \psi \circ \varphi^{-1} = (\psi \circ \theta^{-1}) \circ (\theta \circ \varph
 Cả hai nhân tử đều trơn, theo giả thiết. Vậy $\psi \circ \varphi^{-1}$ trơn gần mỗi điểm của miền của nó, và tính trơn là một tính chất địa phương. Cùng lập luận đó với $\varphi$ và $\psi$ đổi chỗ cho thấy $\varphi \circ \psi^{-1}$ trơn.
 :::
 
+::: lean lem:smf-compatible-pair
+:::
+
 Nói chung, tính tương thích không có tính bắc cầu: các bản đồ $t \mapsto t^3$ và $t \mapsto t$ của $\mathbb{R}$ đều tương thích với bản đồ $t \mapsto t^3$ của tập mở $(1, 2)$, nhưng chúng không tương thích với nhau. Bổ đề cần miền của các bản đồ ở giữa phủ $M$.
 
 ::: definition def:smf-maximal-atlas (Tập bản đồ tối đại)
 Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đồ tối đại** khi nó không nằm trong một tập bản đồ trơn lớn hơn. Khi đó mỗi bản đồ tương thích trơn với mọi bản đồ của $\mathcal{A}$ đều đã nằm trong $\mathcal{A}$.
+:::
+
+::: lean def:smf-maximal-atlas
 :::
 
 ::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại) {lean="none: thư viện này chưa phát biểu kết quả này"}
@@ -86,12 +101,21 @@ Nó là cực đại. Cho $(U, \varphi)$ là một bản đồ tương thích v�
 Một **cấu trúc trơn** trên một đa tạp tôpô $M$ là một tập bản đồ trơn cực đại của $M$.
 :::
 
+::: lean def:smf-smooth-structure
+:::
+
 ::: definition def:smf-smooth-manifold (Đa tạp trơn)
 Một **đa tạp trơn** có số chiều $n$ là một $n$-đa tạp tôpô $M$ cùng với một cấu trúc trơn trên $M$.
 :::
 
+::: lean def:smf-smooth-manifold
+:::
+
 ::: definition def:smf-chart (Bản đồ trơn)
 Cho $M$ là một đa tạp trơn. Một **bản đồ trơn** của $M$ là một bản đồ nằm trong cấu trúc trơn của nó. Một **quả cầu tọa độ trơn** là miền $U$ của một bản đồ trơn $(U, \varphi)$ với $\varphi(U)$ là một quả cầu mở của $\mathbb{R}^n$.
+:::
+
+::: lean def:smf-chart
 :::
 
 Trong thực hành, ta không bao giờ viết ra một tập bản đồ tối đại. Nó quá lớn: chẳng hạn, nó chứa thu hẹp của mỗi bản đồ trơn trên mỗi tập con mở của miền của nó. Ta cho một tập bản đồ trơn, và @thm:smf-maximal-atlas biến nó thành một cấu trúc trơn. Vậy $S^2$ với hai bản đồ chiếu nổi là một đa tạp trơn. Khi nói “một bản đồ trơn của $S^2$”, ta muốn nói một bản đồ bất kỳ tương thích với hai bản đồ này. Mỗi điểm của một đa tạp trơn nằm trong một quả cầu tọa độ trơn, vì ta có thể thu hẹp một bản đồ trơn trên một quả cầu quanh $\varphi(p)$ trong $\varphi(U)$.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/05-extensions/exercises.md
-source_hash: "a6fc710e"
+source_hash: "f53ee5d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ Xét các đa thức $g(x) = x^4 + ax + b$ với $1 \leq a, b \leq 10$. Bỏ qua
 
 ::: exercise exr:lext-lean-spectral {level=2 lean=true}
 Trong Lean với Mathlib, cho `K` là một trường định chuẩn phi Archimedes và `L` là một mở rộng đại số. Nếu `K` đầy đủ thì hàm `spectralNorm K L` là giá trị tuyệt đối trong @thm:lext-extension. Hãy chứng minh rằng nó nhận các giá trị đã cho trên `K`, và rằng một phần tử `a : L` với `a ^ 2 = algebraMap K L c` có độ lớn `‖c‖ ^ (1 / 2 : ℝ)`.
+:::
+
+::: lean exr:lext-lean-spectral
 :::
 
 ## Thảo luận

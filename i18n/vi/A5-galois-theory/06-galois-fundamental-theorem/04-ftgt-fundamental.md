@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản
 source: content/A5-galois-theory/06-galois-fundamental-theorem/04-ftgt-fundamental.md
-source_hash: "92fd010e"
+source_hash: "168b1dde"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \operatorname{Gal}(L/\sigma(E)) = \sigma\operatorname{Gal}(L/E)\sigma^{-1}, \
 
 ::: proof
 Cho $\tau \in G$. Khi đó $\tau$ giữ cố định mọi $\sigma(a)$ với $a \in E$ đúng khi $\sigma^{-1}\tau\sigma$ giữ cố định mọi $a \in E$, tức là khi $\sigma^{-1}\tau\sigma \in \operatorname{Gal}(L/E)$, tức là khi $\tau \in \sigma\operatorname{Gal}(L/E)\sigma^{-1}$. Với phương trình thứ hai, $\sigma h\sigma^{-1}$ giữ cố định $b \in L$ đúng khi $h$ giữ cố định $\sigma^{-1}(b)$. Vậy $b$ được mọi phần tử của $\sigma H\sigma^{-1}$ giữ cố định đúng khi $\sigma^{-1}(b) \in L^H$, tức là khi $b \in \sigma(L^H)$.
+:::
+
+::: lean prop:ftgt-conjugate-fields
 :::
 
 Vậy các nhóm con liên hợp với $\operatorname{Gal}(L/E)$ (A3, @def:hom-conjugation) ứng với các trường $\sigma(E)$, các trường liên hợp của $E$. Đây là định lý.
@@ -43,6 +46,9 @@ $$ [E : K] = \frac{[L : K]}{[L : E]} = \frac{\lvert G\rvert}{\lvert\operatorname
 Ngược lại, giả sử $H$ chuẩn tắc, và cho $\sigma \in G$. Theo @prop:ftgt-conjugate-fields, $\sigma(E) = \sigma(L^H) = L^{\sigma H\sigma^{-1}} = L^H = E$. Cho $a \in E$. Theo @prop:ftgt-orbit-minpoly, $m_a$ là tích của các $x - \sigma(a)$ trên các $\sigma(a)$ phân biệt, và chúng đều nằm trong $E$. Vậy $m_a$ phân rã trên $E$ với các nghiệm phân biệt. Do đó $E/K$ chuẩn tắc và tách được.
 
 Trong cả hai trường hợp, $\sigma(E) = E$ với mọi $\sigma \in G$, nên thu hẹp $\sigma|_E$ nằm trong $\operatorname{Gal}(E/K)$. Phép thu hẹp bảo toàn phép hợp thành, nên nó là một đồng cấu $G \to \operatorname{Gal}(E/K)$. Hạt nhân của nó là tập các $\sigma$ giữ cố định $E$, tức là $H$. Theo định lý đẳng cấu thứ nhất (A3, @thm:hom-first-isomorphism), ảnh có cấp $\lvert G\rvert/\lvert H\rvert = [E : K]$. Vì $E/K$ là Galois, cũng có $\lvert\operatorname{Gal}(E/K)\rvert = [E : K]$, nên phép thu hẹp là toàn ánh, và $\operatorname{Gal}(E/K) \cong G/H$.
+:::
+
+::: lean thm:ftgt-fundamental
 :::
 
 Định lý biến dàn các trường trung gian thành [[subgroup-lattice|dàn các nhóm con]] của $G$ (A3, @def:cos-subgroup-lattice), lộn ngược. Nhóm tầm thường đi tới $L$ và $G$ đi tới $K$. Một trường bậc $d$ trên $K$ đi tới một nhóm con chỉ số $d$. Một bước bậc $d$ trong một dây chuyền các trường trở thành một bước chỉ số $d$ trong dây chuyền các nhóm con.

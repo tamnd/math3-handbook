@@ -9,6 +9,9 @@ Let $\mu$ be a measure on $X$, and let $f$ be a measurable function on $X$ with 
 $$ d_f(\alpha) = \mu\{x \in X : |f(x)| > \alpha\} , \qquad \alpha > 0 . $$ {#eq:hmx-distribution}
 :::
 
+::: lean def:hmx-distribution
+:::
+
 The function $d_f$ has values in $[0, \infty]$. It decreases, and it is continuous from the right, since the sets $\{|f| > \alpha + \frac1i\}$ grow to $\{|f| > \alpha\}$. In terms of $d_f$, the formula @eq:hmx-layer-cake for a σ-finite measure is
 $$ \int |f|^p \, d\mu = p \int_0^\infty \alpha^{p-1} d_f(\alpha) \, d\alpha \qquad (0 < p < \infty) . $$ {#eq:hmx-power}
 So $d_f$ determines every norm $\lVert f \rVert_p$. For $p = 1$ it says that the area below the graph of $|f|$ is the area below the graph of $d_f$. @fig:hmx-distribution shows this for a step function.
@@ -25,6 +28,9 @@ By [[markov-inequality-measure|Markov's inequality]], $d_f(\alpha) \le \alpha^{-
 Let $0 < p < \infty$. The **weak $L^p$ space** $L^{p,\infty}(\mu)$ is the set of the measurable functions $f$, up to equality almost everywhere, with
 $$ \lVert f \rVert_{p,\infty} = \sup_{\alpha > 0} \alpha \, d_f(\alpha)^{1/p} < \infty . $$ {#eq:hmx-weak-norm}
 We put $L^{\infty,\infty} = L^\infty$.
+:::
+
+::: lean def:hmx-weak-lp
 :::
 
 So $\lVert f \rVert_{p,\infty} \le \lVert f \rVert_p$, and $L^p$ is a subspace of weak $L^p$. The inequality of Hardy and Littlewood says that $\lVert Mf \rVert_{1,\infty} \le 3^n \lVert f \rVert_1$.

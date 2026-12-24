@@ -91,6 +91,9 @@ example {k G V : Type*} [Field k] [Group G] [AddCommGroup V] [Module k V]
 ```
 :::
 
+::: lean exr:chor-lean-char-one
+:::
+
 ::: exercise exr:chor-orthogonality-proof {level=3}
 Prove @thm:chor-orthogonality through invariants.
 

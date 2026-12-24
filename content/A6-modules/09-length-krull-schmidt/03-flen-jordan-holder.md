@@ -12,6 +12,9 @@ $$ M = M_0 \supset M_1 \supset \dots \supset M_n = 0 $$
 in which each factor $M_{i-1}/M_i$ is simple. The number $n$ is its length, and the factors are the [[composition-factor|composition factors]]. Two composition series are [[equivalent-series|equivalent]] when they have the same length and there is a bijection between their factors that matches each factor with an isomorphic one.
 :::
 
+::: lean def:flen-composition-series
+:::
+
 This is @def:jh-composition-series with submodules in place of subgroups. For $\mathbb{Z}$-modules, the two definitions agree, since each subgroup of an abelian group is normal. A composition series cannot be made longer, since no submodule fits between $M_i$ and $M_{i-1}$. The zero module has the series $0$ of length $0$.
 
 ::: example ex:flen-z60 (Two composition series of $\mathbb{Z}/60$)
@@ -54,10 +57,16 @@ So the chain of the $M_{i,j}$, a refinement of the $M_i$, and the chain of the $
 Since $M_i/M_{i+1}$ is simple, the chain $M_i = M_{i,0} \supseteq \dots \supseteq M_{i,r} = M_{i+1}$ has exactly one step with a nonzero factor, and that factor is $M_i/M_{i+1}$. So the first refinement has exactly $n$ nonzero factors, the composition factors. By @eq:flen-match, the second refinement has exactly $n$ nonzero factors too, and they are the same up to isomorphism. Each step $L_j \supset L_{j+1}$ gives at least one of them, so $r \leq n$. Remove the repeated terms from the chain of the $L_{j,i}$. We get a chain through all the $L_j$ with $n$ steps, whose factors are isomorphic to the $M_i/M_{i+1}$, so they are simple. This is part 2. If the $L_j$ already form a composition series, nothing is added, so $r = n$ and the factors match. This is part 1.
 :::
 
+::: lean thm:flen-jordan-holder
+:::
+
 ## Length
 
 ::: definition def:flen-length (Length of a module)
 A module $M$ has **finite length** when it has a composition series. Then the **length of a module** $M$, written $\ell(M)$, is the length of a composition series. If $M$ has no composition series, put $\ell(M) = \infty$.
+:::
+
+::: lean def:flen-length
 :::
 
 The length is well defined by @thm:flen-jordan-holder, and so are the composition factors, with their multiplicities. For example $\ell(\mathbb{Z}/60) = 4$. A module is simple exactly when its length is $1$.
@@ -70,6 +79,9 @@ A module has finite length exactly when it is Noetherian and Artinian.
 If $\ell(M) = n$, each strict chain has at most $n$ steps by part 2 of @thm:flen-jordan-holder. So each chain stops, in both directions.
 
 Now let $M$ be Noetherian and Artinian, and $M \neq 0$. The set of the submodules other than $M$ contains $0$, so it has a maximal element $M_1$, and $M/M_1$ is simple. If $M_1 \neq 0$, then $M_1$ is Noetherian by @prop:flen-extension, and it has a maximal submodule $M_2$ in the same way. We get a chain $M \supset M_1 \supset M_2 \supset \cdots$ with simple factors. Since $M$ is Artinian, the chain stops, and it can stop only at $M_n = 0$. This is a composition series.
+:::
+
+::: lean thm:flen-finite-length
 :::
 
 So $\mathbb{Z}$, which is not Artinian, has infinite length, and this gives @prop:jh-z-no-series again. The group $\mathbb{Z}(p^\infty)$, which is not Noetherian, has infinite length too.

@@ -1,7 +1,7 @@
 ---
 title: Đa thức bậc bốn
 source: content/A5-galois-theory/10-computing-galois-groups/03-cgal-quartics.md
-source_hash: "e8ae4cf0"
+source_hash: "b4ea0cd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Ba cách ghép cặp các nghiệm cho ba phần tử của trường phân rã.
 Cho $f = x^4 + ax^3 + bx^2 + cx + d \in K[x]$ có các nghiệm $\alpha_1, \dots, \alpha_4$. Đặt
 $$ \theta_1 = \alpha_1\alpha_2 + \alpha_3\alpha_4, \qquad \theta_2 = \alpha_1\alpha_3 + \alpha_2\alpha_4, \qquad \theta_3 = \alpha_1\alpha_4 + \alpha_2\alpha_3 . $$
 **Giải thức bậc ba** của $f$ là $R = (x - \theta_1)(x - \theta_2)(x - \theta_3)$.
+:::
+
+::: lean def:cgal-resolvent-cubic
 :::
 
 Một hoán vị các nghiệm hoán vị ba cách ghép cặp, nên nó hoán vị các $\theta_i$. Vậy các hệ số của $R$ đối xứng theo các nghiệm, và theo @cor:splf-symmetric-roots, chúng nằm trong $K$. Khai triển chúng theo các đa thức đối xứng sơ cấp, ta được

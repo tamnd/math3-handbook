@@ -1,7 +1,7 @@
 ---
 title: "Quán tính"
 source: content/C8-classical-mechanics/06-rigid-bodies/03-rigb-inertia.md
-source_hash: "46c02ec6"
+source_hash: "178a42c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Với vật này, **tensor quán tính** đối với $\mathbf{0}$ là ma trận
 $$ \mathbb{I} = \sum_i m_i\bigl(\lvert\mathbf{b}_i\rvert^2\,I - \mathbf{b}_i\mathbf{b}_i^{\mathsf T}\bigr) . $$ {#eq:rigb-inertia}
 :::
 
+::: lean def:rigb-inertia-tensor
+:::
+
 Vậy động năng là
 $$ T = \tfrac12\sum_i m_i\lvert\boldsymbol{\Omega} \times \mathbf{b}_i\rvert^2 = \tfrac12\,\mathbb{I}\boldsymbol{\Omega} \cdot \boldsymbol{\Omega} . $$ {#eq:rigb-kinetic}
 Với một vectơ đơn vị $\mathbf{n}$, số $\mathbb{I}\mathbf{n} \cdot \mathbf{n} = \sum_i m_i\lvert\mathbf{n} \times \mathbf{b}_i\rvert^2$ là tổng của các khối lượng nhân với bình phương khoảng cách từ chúng đến đường thẳng của $\mathbf{n}$. Đây là mômen quán tính đối với trục này (@def:moment-of-inertia). Ma trận $\mathbb{I}$ không đổi, vì các $\mathbf{b}_i$ không đổi. Trong hệ quy chiếu không gian ma trận sẽ là $R\,\mathbb{I}R^{\mathsf T}$, thay đổi cùng với vật.
@@ -27,6 +30,9 @@ Vectơ $\mathbf{M}$ là mômen động lượng trong hệ quy chiếu gắn v�
 
 ::: definition def:rigb-principal-moments (Mômen quán tính chính)
 Các trị riêng $I_1, I_2, I_3$ của $\mathbb{I}$ là các **mômen quán tính chính** của vật đối với $\mathbf{0}$. Các đường thẳng của một cơ sở trực chuẩn gồm các vectơ riêng là các trục chính của nó.
+:::
+
+::: lean def:rigb-principal-moments
 :::
 
 Theo @cor:principal-axes một cơ sở như vậy tồn tại. Ta quay các tọa độ của vật để các trục này là các trục tọa độ. Khi đó $\mathbb{I} = \operatorname{diag}(I_1, I_2, I_3)$ và $2T = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2$.
@@ -57,10 +63,16 @@ $$ \mathbb{I}_P\mathbf{w} \cdot \mathbf{w} = \sum_i m_i\lvert\mathbf{w} \times \
 Số hạng hỗn hợp là $2(\mathbf{w} \times \mathbf{a}) \cdot (\mathbf{w} \times \sum_i m_i\mathbf{b}_i) = 0$. Hai ma trận đối xứng có cùng dạng toàn phương thì bằng nhau.
 :::
 
+::: lean prop:rigb-parallel-axis
+:::
+
 Vậy với mỗi hướng, mômen đối với trục qua khối tâm là nhỏ nhất, và một trục ở khoảng cách $d$ thêm vào $md^2$.
 
 ::: proposition prop:rigb-triangle (Những mômen nào có thể có)
 Các mômen quán tính chính thỏa mãn $I_1 + I_2 \ge I_3$, $I_2 + I_3 \ge I_1$ và $I_3 + I_1 \ge I_2$. Đẳng thức $I_1 + I_2 = I_3$ đúng khi và chỉ khi toàn bộ khối lượng nằm trong mặt phẳng $b_3 = 0$.
+:::
+
+::: lean prop:rigb-triangle
 :::
 
 Chứng minh là @exr:rigb-triangle. Vậy không vật nào có các mômen $1, 1, 3$. Các mômen $1, 2, 3$ là trường hợp biên của một vật phẳng.

@@ -96,6 +96,9 @@ Use @alg:fpr-fibre for $f = x^3 - x - 1$ and all prime numbers $p < 1000$ other 
 State and prove @lem:fpr-affine in Lean. Mathlib knows that the tensor product is a pushout of commutative rings.
 :::
 
+::: lean exr:fpr-lean
+:::
+
 ## Talk about it
 
 1. Explain to a friend why a product of two lines has points that are not pairs. Use a pair of transcendental numbers.

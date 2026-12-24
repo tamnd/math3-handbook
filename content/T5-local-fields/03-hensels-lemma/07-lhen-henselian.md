@@ -8,6 +8,9 @@ Completeness was used in this chapter for one purpose, to make sequences converg
 Let $A$ be a commutative local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. It is a **henselian ring** if for every monic $f \in A[x]$ each simple root of $\bar f$ in $k$ is the reduction of a root of $f$ in $A$. A nonarchimedean absolute value on a field $K$ is henselian if its valuation ring $\mathcal{O}_K$ is a henselian ring.
 :::
 
+::: lean def:lhen-henselian
+:::
+
 The lifted root is unique in every local ring. If $b$ and $b + h$ are roots with $h \in \mathfrak{m}$ and $f'(b)$ is a unit, then $0 = f(b + h) = h(f'(b) + gh)$ with $g \in A$, and the second factor is a unit.
 
 Every complete local ring is henselian by @prop:acmp-hensel of A7. The valuation ring of a complete field is henselian by @prop:lhen-newton, for a dense value group too. The ring $\mathbb{Z}_{(p)}$ is not henselian. The polynomial $x^2 + x + p$ has the simple roots $0$ and $-1$ modulo $p$. It has no rational root, because its discriminant $1 - 4p$ is negative.

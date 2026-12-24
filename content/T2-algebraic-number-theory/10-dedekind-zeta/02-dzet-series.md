@@ -34,7 +34,7 @@ So @eq:dzet-gauss-coefficients says that $\sum a_mm^{-s}$ is the product of $\ze
 
 ## From a count to a pole
 
-::: theorem thm:dzet-tauberian-easy (The mean of the coefficients is the residue)
+::: theorem thm:dzet-tauberian-easy (The mean of the coefficients is the residue) {lean="none: Mathlib has the limit only along the real axis, but not the holomorphic continuation"}
 Let $\sum a_mm^{-s}$ be a Dirichlet series and $A(m) = a_1 + \dots + a_m$. Suppose that there are a complex number $c$ and real numbers $C$ and $b$ with $0 \leq b < 1$ and
 $$ \lvert A(m) - cm \rvert \leq Cm^b \qquad \text{for all } m \geq 1 . $$
 Then the series converges for $\operatorname{Re} s > 1$ to a holomorphic function $f$, and
@@ -46,9 +46,6 @@ extends to a holomorphic function on the half plane $\operatorname{Re} s > b$. S
 We have $\lvert A(m) \rvert \leq (\lvert c \rvert + C)m$ for $m \geq 1$, because $m^b \leq m$. So the series converges for $\operatorname{Re} s > 1$ by part 1 of @prop:dzet-half-plane. In this half plane the series of $\zeta(s)$ converges too, and
 $$ f(s) = c\,\zeta(s) + \sum_{m=1}^{\infty}\frac{a_m - c}{m^s} . $$ {#eq:dzet-split}
 The first $m$ coefficients of the last series have the sum $A(m) - cm$. By part 1 of @prop:dzet-half-plane this series converges for $\operatorname{Re} s > b$, and its sum is holomorphic there. The function $\zeta(s) - \frac{1}{s-1}$ extends to a holomorphic function on $\operatorname{Re} s > 0$ (N5, @thm:gz-zeta-continuation). Since $b \geq 0$, it is holomorphic on $\operatorname{Re} s > b$. By @eq:dzet-split the function $f(s) - \frac{c}{s-1}$ is $c$ times this extension plus the last series.
-:::
-
-::: lean thm:dzet-tauberian-easy
 :::
 
 The bound must hold with an exponent $b$ below $1$. From $A(m)/m \to c$ we do not get a half plane larger than $\operatorname{Re} s > 1$. The way back, from a pole to the sums $A(m)$, is harder. Theorems of that kind are called *Tauberian*.

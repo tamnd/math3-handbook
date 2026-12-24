@@ -24,6 +24,9 @@ Let $f, g \in A$. The following are equivalent.
 The equivalence of 1 and 2 is @exr:prsp-basic-open. If $f^n = bg$, then $g \cdot b/f^n = 1$ in $A_f$. Conversely, let $g \cdot b/f^m = 1$ in $A_f$. Then $f^r(gb - f^m) = 0$ in $A$ for some $r \ge 0$, so $f^{r + m} = f^r b \cdot g$. Multiply by $f$ if $r + m = 0$. This is condition 2.
 :::
 
+::: lean lem:aff-basic-inclusion
+:::
+
 So a function has a reciprocal on $D(f)$ exactly when it has no zero there. This suggests a definition that does not use the letter $f$ at all. For a basic open set $U$ let
 $$ S(U) = \{ g \in A : U \subseteq D(g) \} $$
 be the set of the elements without a zero on $U$. It contains $1$, and it is closed under products, because $D(gh) = D(g) \cap D(h)$. For $U' \subseteq U$ we have $S(U) \subseteq S(U')$. For an $A$-module $M$ we put
@@ -89,7 +92,7 @@ The proof uses three times that there are finitely many $f_i$. The exponent $N$ 
 
 ## The sheaf
 
-::: theorem thm:aff-structure-sheaf (The structure sheaf of a spectrum)
+::: theorem thm:aff-structure-sheaf (The structure sheaf of a spectrum) {lean="none: this library has not stated the sections over the basic open sets yet"}
 Let $A$ be a ring and $X = \operatorname{Spec} A$.
 
 1. There is a sheaf of rings $\mathcal{O}_X$ on $X$ with $\mathcal{O}_X(D(f)) = A_f$ for all $f \in A$ and with the restriction maps between these rings that respect the homomorphisms from $A$. It is unique up to a unique isomorphism. In particular $\Gamma(X, \mathcal{O}_X) = A$.
@@ -114,6 +117,9 @@ The same proof works for a module. With $M(U)$ in place of $\mathcal{O}(U)$ it g
 The sheaf $\mathcal{O}_X$ of @thm:aff-structure-sheaf is the **structure sheaf of a spectrum** $X = \operatorname{Spec} A$. From now on $\operatorname{Spec} A$ means the locally ringed space $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. An **affine scheme** is a locally ringed space that is isomorphic to $\operatorname{Spec} A$ for some ring $A$. A *morphism of affine schemes* is a morphism of locally ringed spaces.
 :::
 
+::: lean def:aff-affine-scheme
+:::
+
 The zero ring gives the empty space with the zero ring as its only ring of functions. So the empty space with this ring is an affine scheme, $\operatorname{Spec} 0 = \varnothing$. A field $k$ gives one point with the ring $k$. Isomorphic fields give isomorphic schemes, but $\operatorname{Spec}\mathbb{Q}$ and $\operatorname{Spec}\mathbb{R}$ are different, although each is one point.
 
 ::: proposition prop:aff-basic-affine (Basic open sets are affine)
@@ -124,6 +130,9 @@ Let $X = \operatorname{Spec} A$ and $f \in A$. The open subspace $(D(f), \mathca
 Contraction along $A \to A_f$ is a bijection from $\operatorname{Spec} A_f$ to the set of the primes that do not contain $f$ (@thm:lclz-prime-correspondence), which is $D(f)$. It is continuous (@prop:prsp-functorial). The basic open set of $a/f^n$ in $\operatorname{Spec} A_f$ is the basic open set of $a/1$, since $f$ is a unit, and its image is $D(a) \cap D(f) = D(af)$, an open set. So the bijection is a homeomorphism.
 
 The sets $D(g)$ with $D(g) \subseteq D(f)$ form a basis of $D(f)$ that is closed under intersections. The two sheaves have on it the values $\mathcal{O}_X(D(g)) = A_g$ and $(A_f)_g = A_{fg}$. Since $D(fg) = D(g)$, these are canonically isomorphic by @lem:aff-canonical, and the isomorphisms respect restrictions. By @thm:lrs-basis the sheaves are isomorphic.
+:::
+
+::: lean prop:aff-basic-affine
 :::
 
 ::: pitfall pit:aff-section-formula (A function on an open set need not be a fraction)

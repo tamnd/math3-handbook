@@ -1,7 +1,7 @@
 ---
 title: Tensor thay phiên
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "1440aa47"
+source_hash: "80838d58"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $V$ là một không gian vectơ thực có số chiều $n$. Chương 7 đ�
 Một $k$-tensor hiệp biến $\alpha$ trên $V$ là một **tensor thay phiên** khi nó đổi dấu mỗi lần hai đối số của nó đổi chỗ cho nhau:
 $$ \alpha(v_1, \dots, v_i, \dots, v_j, \dots, v_k) = -\alpha(v_1, \dots, v_j, \dots, v_i, \dots, v_k) . $$
 Các $k$-tensor thay phiên tạo thành một không gian con $\Lambda^k(V^*)$ của $T^k(V^*)$. Ta đặt $\Lambda^0(V^*) = \mathbb{R}$, và $\Lambda^1(V^*) = V^*$, vì điều kiện là rỗng khi $k = 1$.
+:::
+
+::: lean def:dfm-alternating-tensor
 :::
 
 Một tensor thay phiên là một ánh xạ thay phiên theo nghĩa của A2 (@def:wedge-alternating): nó bằng $0$ khi hai đối số bằng nhau. Thật vậy, nếu $v_i = v_j$ thì phép đổi chỗ cho $\alpha = -\alpha$. Ngược lại, khai triển $\alpha(\dots, v + w, \dots, v + w, \dots) = 0$ để được quy tắc dấu. Với một hoán vị $\sigma$ của $\{1, \dots, k\}$, một tích các phép đổi chỗ cho
@@ -87,6 +90,9 @@ Một vectơ $v$ biến một $k$-tensor thành một $(k - 1)$-tensor: đặt $
 Với $v \in V$ và $\alpha \in \Lambda^k(V^*)$ với $k \ge 1$, **phép nhân trong** của $v$ và $\alpha$ là $(k - 1)$-tensor thay phiên
 $$ (i_v \alpha)(v_1, \dots, v_{k-1}) = \alpha(v, v_1, \dots, v_{k-1}) . $$
 Khi $k = 0$, ta đặt $i_v \alpha = 0$.
+:::
+
+::: lean def:dfm-interior-product
 :::
 
 Với các đối vectơ, khai triển định thức @eq:dfm-wedge-det theo cột đầu tiên:

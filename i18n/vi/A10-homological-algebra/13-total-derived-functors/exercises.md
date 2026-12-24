@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/13-total-derived-functors/exercises.md
-source_hash: "ecf8fe16"
+source_hash: "04887d88"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ Dùng @alg:tdrf-quiver để tìm các số chiều của $\operatorname{Ext}^i(
 
 ::: exercise exr:tdrf-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean với Mathlib rằng hai hàm tử dẫn xuất toàn phần phải của $F$ đẳng cấu với nhau. Dùng lớp `Functor.IsRightDerivedFunctor`.
+:::
+
+::: lean exr:tdrf-lean
 :::

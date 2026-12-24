@@ -1,7 +1,7 @@
 ---
 title: Những hệ quả đầu tiên
 source: content/A5-galois-theory/06-galois-fundamental-theorem/07-ftgt-consequences.md
-source_hash: "c19adb4a"
+source_hash: "d0f93be6"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Theo công thức tháp, $E/\mathbb{R}$ hữu hạn, và nó tách được vì 
 Theo định lý Sylow thứ nhất (A3, @thm:syl-first), $G$ có một nhóm con $P$ cấp $2^k$. Theo @thm:ftgt-fundamental, trường cố định $L^P$ của nó có bậc $[G : P] = m$ trên $\mathbb{R}$. Bậc này lẻ, nên $m = 1$, và $G$ là một 2-nhóm.
 
 Bây giờ cho $H = \operatorname{Gal}(L/\mathbb{C})$, một nhóm con của $G$ có cấp $2^{k-1}$, vì $[\mathbb{C} : \mathbb{R}] = 2$. Giả sử $k \geq 2$. Theo @prop:jh-p-group-series, $H$ có một nhóm con $H_1$ chỉ số 2. Trường cố định $L^{H_1}$ của nó có bậc $[H : H_1] = 2$ trên $\mathbb{C}$, điều này không thể xảy ra. Vậy $k = 1$ và $L = \mathbb{C}$. Vì $E \subseteq L$ nên $E = \mathbb{C}$.
+:::
+
+::: lean thm:ftgt-fta
 :::
 
 @fig:ftgt-fta vẽ hai nửa của chứng minh. Giải tích chỉ xuất hiện trong hai sự kiện. Định lý Sylow đẩy phần lẻ của bậc xuống $\mathbb{R}$, nơi nó phải biến mất, và 2-nhóm còn lại sẽ cần một mở rộng bậc hai của $\mathbb{C}$.

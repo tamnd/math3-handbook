@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn trên một không gian vectơ"
 source: content/T5-local-fields/05-extensions/02-lext-norms.md
-source_hash: "4b02e9dd"
+source_hash: "3b740d9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \lVert e_i + w \rVert \geq \rho \quad \text{với mọi } w \in W_i \text{ v�
 Bây giờ xét $x = \sum x_ie_i \neq 0$, và gọi $x_j$ là một tọa độ có giá trị tuyệt đối lớn nhất. Khi đó $x_j^{-1}x \in e_j + W_j$. Vậy $\lVert x \rVert \geq \rho\lvert x_j \rvert = \rho\lVert x \rVert_{\max}$.
 
 Như vậy, mỗi chuẩn đều tương đương với chuẩn cực đại, và $V$ đầy đủ đối với chuẩn đó.
+:::
+
+::: lean thm:lext-norms
 :::
 
 Nếu $K = \mathbb{R}$ thì có một chứng minh ngắn hơn dùng mặt cầu đơn vị compact (@prop:nsp-norms-equivalent). Trường $K$ ở đây không nhất thiết compact địa phương, và chứng minh chỉ dùng tính đầy đủ của $K$.

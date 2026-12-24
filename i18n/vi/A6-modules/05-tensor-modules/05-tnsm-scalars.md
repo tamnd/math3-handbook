@@ -1,7 +1,7 @@
 ---
 title: Mở rộng vô hướng
 source: content/A6-modules/05-tensor-modules/05-tnsm-scalars.md
-source_hash: "d949de67"
+source_hash: "9a99423d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\varphi : R \to S$ là một đồng cấu giữa các vành giao hoán. Kh
 ::: definition def:tnsm-extension-of-scalars (Mở rộng vô hướng)
 Cho $\varphi : R \to S$ là một đồng cấu giữa các vành giao hoán, và cho $M$ là một $R$-môđun. $S$-môđun $S \otimes_R M$, với $s'(s \otimes m) = s's \otimes m$, là **mở rộng vô hướng** của $M$ dọc theo $\varphi$. Nó cũng được gọi là **đổi vành cơ sở** của $M$ sang $S$. Với một ánh xạ $R$-tuyến tính $f : M \to N$, phép đổi vành cơ sở của $f$ là ánh xạ
 $$ \mathrm{id}_S \otimes f : S \otimes_R M \to S \otimes_R N, \qquad s \otimes m \mapsto s \otimes f(m) . $$
+:::
+
+::: lean def:tnsm-extension-of-scalars
 :::
 
 Ánh xạ $\mathrm{id}_S \otimes f$ là $S$-tuyến tính, vì nó biến $s's \otimes m$ thành $s's \otimes f(m)$. Ánh xạ $m \mapsto 1 \otimes m$ không nhất thiết là đơn ánh: với một nhóm abel hữu hạn $M$, @prop:tnsm-q-torsion cho $\mathbb{Q} \otimes_{\mathbb{Z}} M = 0$.

@@ -59,7 +59,7 @@ The null event in the corollary depends on $s$. The three sizes of an increment 
 
 The double logarithm grows so slowly that an ordinary simulation covers a tiny range of it. At $t = 10^6$ the bound is $\psi(t) = 2.29 \sqrt t$, and $B_t$ exceeds it with the probability $0.011$. At $t = 10^{100}$ we have $\psi(t) = 3.30 \sqrt t$. To go further, @alg:bpth-lil simulates $B_t / \sqrt t$ at the times $t = e^{kd}$. The steps have the exact Gaussian law.
 
-::: algorithm alg:bpth-lil (The quotient of the law on a logarithmic clock)
+::: algorithm alg:bpth-lil (The quotient of the law on a logarithmic clock) {lean="none: this library has only one identity, not the law of the path and the program"}
 ```go file=examples/P4/bmpaths/bmpaths.go region=lil
 // LogPath returns B(t)/sqrt(t) at the times t = e^(kd) for k = 0, ..., n.
 // From t to t' the value is multiplied by sqrt(t/t'), and the increment
@@ -89,9 +89,6 @@ func Peaks(x []float64, d float64) []float64 {
     return out
 }
 ```
-:::
-
-::: lean alg:bpth-lil
 :::
 
 With $d = \frac1{16}$ and $2^{21}$ steps the clock reaches $\log t = 2^{17}$. The largest quotients $B_t / \psi(t)$ over the blocks $2^j \le \log t < 2^{j+1}$ are, from the Go seed $1$, for $j = 4, 8, 12$ and $16$:

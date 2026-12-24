@@ -96,3 +96,6 @@ example {C : Type*} [Category C] [Abelian C] {X : C}
   sorry
 ```
 :::
+
+::: lean exr:resl-lean
+:::

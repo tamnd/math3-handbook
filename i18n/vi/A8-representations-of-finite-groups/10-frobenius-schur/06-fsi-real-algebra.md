@@ -1,7 +1,7 @@
 ---
 title: "Đại số nhóm thực và chỉ số Schur"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/06-fsi-real-algebra.md
-source_hash: "89b00249"
+source_hash: "e1463c0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Trên một trường con $F$ của $\mathbb{C}$, một biểu diễn có thể 
 
 ::: definition def:fsi-schur-index (Chỉ số Schur)
 Cho $\chi$ là một đặc trưng bất khả quy của $G$, và cho $F \subseteq \mathbb{C}$ là một trường chứa mọi giá trị của $\chi$. Khi đó **chỉ số Schur** $m_F(\chi)$ là số $m \ge 1$ nhỏ nhất sao cho $m\chi$ là đặc trưng của một biểu diễn trên $F$.
+:::
+
+::: lean def:fsi-schur-index
 :::
 
 Một số $m$ như vậy tồn tại, và $m_F(\chi) \le \chi(1)$. Thật vậy, $\chi(g^{-1}) = \overline{\chi(g)} \in F$, nên $e_\chi \in F[G]$. Iđêan trái $F[G]e_\chi$ là một biểu diễn trên $F$. Trên $\mathbb{C}$ nó trở thành $\mathbb{C}[G]e_\chi$, và iđêan này chứa $\chi(1)$ bản sao của $V$ theo @thm:chor-central-idempotents và @thm:msk-regular. Schur đã chứng minh rằng $m_F(\chi)$ chia hết $\chi(1)$ [@schur1906].

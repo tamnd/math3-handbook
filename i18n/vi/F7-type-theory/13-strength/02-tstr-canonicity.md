@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa và tính chính tắc
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "f96a2935"
+source_hash: "5087dc13"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Thuật toán tiếp theo đọc ra chữ số của một hạng thức đóng 
 3. Nếu kết quả là $\mathrm{Nat.zero}$, xuất $\underline{k}$.
 4. Nếu kết quả là $\mathrm{Nat.succ}\,a$, đặt $k := k + 1$ và $t := a$, rồi quay lại bước 2.
 5. Ngược lại, xuất $k$ và kết quả. Nếu đầu của kết quả là một hàm đệ quy nguyên thủy, thì hằng chặn nó là đầu của tiền đề chính của nó.
+:::
+
+::: lean alg:tstr-canonical
 :::
 
 ```go file=examples/F7/tstr/canonical.go region=tstr-canonical

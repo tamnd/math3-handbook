@@ -11,6 +11,9 @@ Let $\chi$ be a character of $G$. Its **Frobenius-Schur indicator** is
 $$ \nu(\chi) = \frac{1}{|G|}\sum_{g \in G}\chi(g^2). $$
 :::
 
+::: lean def:fsi-indicator
+:::
+
 With the classes $C_1, \dots, C_r$ and $g_t \in C_t$, $\nu(\chi) = \frac{1}{|G|}\sum_t |C_t|\,\chi(g_t^2)$, and $\chi(g_t^2)$ is the entry in the column of the class of $g_t^2$.
 
 ::: theorem thm:fsi-indicator (The indicator gives the type) {lean="none: the proof needs the invariant bilinear forms on an irreducible representation and Schur's lemma for them, which is long and left to a later pass"}

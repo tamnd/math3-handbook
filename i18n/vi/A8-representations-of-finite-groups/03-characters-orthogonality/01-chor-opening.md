@@ -1,7 +1,7 @@
 ---
 title: "Vết còn nhớ"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/01-chor-opening.md
-source_hash: "85198de6"
+source_hash: "26bcd2c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Vậy các biểu diễn tương đương có cùng các vết. Chiều ngược
 
 ::: definition def:chor-character (Đặc trưng)
 **Đặc trưng của biểu diễn** $\rho: G \to \mathrm{GL}(V)$ là hàm $\chi_\rho: G \to \mathbb{C}$ với $\chi_\rho(g) = \operatorname{tr}\rho(g)$. Ta cũng viết $\chi_V$. Bậc của $\chi_\rho$ là bậc của $\rho$. Đặc trưng của một biểu diễn bất khả quy là một **đặc trưng bất khả quy**, và $\operatorname{Irr}(G)$ là tập các đặc trưng bất khả quy của $G$.
+:::
+
+::: lean def:chor-character
 :::
 
 Nếu $f: V \to W$ là một tương đương từ $\rho$ tới $\sigma$, thì $\sigma(g) = f\rho(g)f^{-1}$, và phép tính ở trên cho $\chi_\sigma = \chi_\rho$. Nói chung một đặc trưng không phải là một đồng cấu, vì vết của một tích không phải là tích các vết.
@@ -55,6 +58,9 @@ Cho $\chi$ là đặc trưng của một biểu diễn $\rho: G \to \mathrm{GL}(
 2. $\rho(g)^m = \rho(g^m) = I$, nên đa thức tối tiểu của $\rho(g)$ chia hết $x^m - 1$. Đa thức này có $m$ nghiệm phân biệt $e^{2\pi ik/m}$, nên $\rho(g)$ chéo hóa được theo A2, @thm:minp-diagonalizable, và mỗi trị riêng là một nghiệm của $x^m - 1$. Vết là tổng các trị riêng.
 3. Trong một cơ sở gồm các vectơ riêng, $\rho(g^{-1}) = \rho(g)^{-1}$ là ma trận chéo với các hệ số $\lambda_i^{-1}$. Vì $|\lambda_i| = 1$, ta có $\lambda_i^{-1} = \overline{\lambda_i}$, và tổng là $\overline{\chi(g)}$.
 4. Bất đẳng thức tam giác cho $|\chi(g)| \le \sum |\lambda_i| = n$. Ngoài ra $|\chi(g)|^2 = \sum_{i,j} \lambda_i\overline{\lambda_j}$, và mỗi số hạng trong $n^2$ số hạng có phần thực không quá $1$, với dấu bằng chỉ khi $\lambda_i = \lambda_j$. Vậy $|\chi(g)| = n$ đúng khi mọi $\lambda_i$ bằng cùng một $\lambda$. Khi đó ánh xạ chéo hóa được $\rho(g)$ có một trị riêng duy nhất $\lambda$, nên nó bằng $\lambda I$. Ngược lại, $\rho(g) = cI$ với $c^m = 1$ cho $|\chi(g)| = n|c| = n$.
+:::
+
+::: lean prop:chor-basic
 :::
 
 Vậy một đặc trưng là một hàm trên các lớp liên hợp, và các giá trị của nó là tổng các căn của đơn vị. @fig:chor-eigenvalues minh họa phần 2 cho biểu diễn chuẩn của $S_4$. Một chu trình độ dài $\ell$ tác động lên $\ell$ tọa độ của nó với các trị riêng $1, \zeta, \dots, \zeta^{\ell - 1}$, trong đó $\zeta = e^{2\pi i/\ell}$. Vậy trên $\mathbb{C}^4$, một hoán vị có các căn của đơn vị của mọi chu trình của nó, và trên $V_0$ nó có cùng danh sách ấy sau khi bỏ đi một trị riêng $1$. Với $(1\ 2\ 3\ 4)$, danh sách còn lại là $i, -1, -i$, với tổng $-1$.

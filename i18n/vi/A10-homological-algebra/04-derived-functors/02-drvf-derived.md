@@ -1,7 +1,7 @@
 ---
 title: "Hàm tử dẫn xuất"
 source: content/A10-homological-algebra/04-derived-functors/02-drvf-derived.md
-source_hash: "4af9f025"
+source_hash: "c78d71e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ R^iF(A) = H^i(F(I)) , $$ {#eq:drvf-right}
 và nó gửi $a\colon A \to A'$ đến $H^i(F(\tilde a))$, trong đó $\tilde a\colon I \to I'$ là một cấu xạ nâng của $a$ lên các giải thức đã chọn.
 :::
 
+::: lean def:drvf-right
+:::
+
 Vậy bước đầu tiên là quên $A$ và giữ $I^0 \to I^1 \to I^2 \to \cdots$. @fig:drvf-recipe cho thấy ba bước.
 
 ::: figure fig:drvf-recipe {fig=a10-drvf-recipe width=0.95}
@@ -26,9 +29,12 @@ Cách làm với $F(M) = \{m \in M : 2m = 0\}$ và $M = \mathbb{Z}$. Trên: gi�
 Cho $\mathcal{A}$ có đủ vật xạ ảnh. **Hàm tử dẫn xuất trái** bậc $i$ của $F$ có giá trị $L_iF(A) = H_i(F(P))$, trong đó $P \to A$ là một giải thức xạ ảnh đã chọn, và nó gửi $a$ đến $H_i(F(\tilde a))$ với một cấu xạ nâng $\tilde a\colon P \to P'$.
 :::
 
+::: lean def:drvf-left
+:::
+
 Đây là định nghĩa thứ nhất trong các phạm trù đối, nên mỗi định lý dưới đây có một định lý đối ngẫu. Một hàm tử phản biến trên $\mathcal{A}$ là một hàm tử trên $\mathcal{A}^{\mathrm{op}}$. Một giải thức nội xạ trong $\mathcal{A}^{\mathrm{op}}$ là một giải thức xạ ảnh trong $\mathcal{A}$. Vậy các hàm tử dẫn xuất phải của một hàm tử phản biến khớp trái, như $\operatorname{Hom}(-, N)$, được tìm bằng các giải thức xạ ảnh.
 
-::: proposition prop:drvf-independent (Tính độc lập với giải thức)
+::: proposition prop:drvf-independent (Tính độc lập với giải thức) {lean="none: thư viện này chưa phát biểu rằng các hàm tử dẫn xuất không phụ thuộc vào phép giải"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ là cộng tính, và cho $\mathcal{A}$ có đủ vật nội xạ.
 
 1. $R^iF$ là một hàm tử cộng tính được định nghĩa tốt. Một cách chọn khác của các giải thức cho một hàm tử đẳng cấu, qua các đẳng cấu đến từ các cấu xạ nâng của các cấu xạ đồng nhất $1_A$.

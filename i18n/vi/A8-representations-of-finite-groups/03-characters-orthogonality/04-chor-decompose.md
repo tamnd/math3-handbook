@@ -1,7 +1,7 @@
 ---
 title: "Phân tích các biểu diễn"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/04-chor-decompose.md
-source_hash: "5618e8ef"
+source_hash: "db15e522"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Gọi $\chi_{\mathrm{reg}}$ là đặc trưng của biểu diễn chính quy. V�
 
 ::: proof
 **Đặc trưng chính quy** bằng $|G|$ tại $1$ và bằng $0$ ở mọi chỗ khác (Mục 3.1). Vậy $\langle \chi_{\mathrm{reg}}, \chi \rangle = \frac{1}{|G|}|G|\overline{\chi(1)} = \chi(1)$. Theo @cor:chor-multiplicity, mỗi biểu diễn bất khả quy xuất hiện trong biểu diễn chính quy $\chi(1) \ge 1$ lần. Một biểu diễn bậc $|G|$ có nhiều nhất $|G|$ hạng tử bất khả quy, nên chỉ có hữu hạn đặc trưng bất khả quy. Phép phân tích cho $\chi_{\mathrm{reg}} = \sum_\chi \chi(1)\chi$, và giá trị của nó tại $1$ cho $|G| = \sum_\chi \chi(1)^2$.
+:::
+
+::: lean cor:chor-regular
 :::
 
 Với $S_4$, $1 + 1 + 4 + 9 + 9 = 24$. Vậy năm đặc trưng của bảng là toàn bộ $\operatorname{Irr}(S_4)$: một đặc trưng thứ sáu sẽ cộng thêm ít nhất $1$ vào tổng. A6, @thm:artw-sum-of-squares, đã cho cùng tổng này từ cấu trúc của $\mathbb{C}[G]$. Ở đây nó đến từ một tích trong duy nhất.

@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn Gauss"
 source: content/T5-local-fields/01-absolute-values/07-labs-gauss-norm.md
-source_hash: "24143c49"
+source_hash: "9257e51b"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $K$ là một trường có giá trị tuyệt đối phi Archimedes và $r 
 3. Với $r = 1$, trường thặng dư của $K(x)$ là $k(\bar x)$, trong đó $k$ là trường thặng dư của $K$, và $\bar x$ siêu việt trên $k$.
 :::
 
+::: lean thm:labs-gauss-norm
+:::
+
 Giá trị tuyệt đối này là **chuẩn Gauss** với bán kính $r$. Chỉ quy tắc cho tích cần một ý tưởng. Các tích trong một hệ số của $gh$ có thể triệt tiêu lẫn nhau. Vậy ta tìm một hệ số mà trong đó một tích lớn hơn mọi tích khác.
 
 ::: proof
@@ -64,6 +67,9 @@ Cho $K$ là một trường có giá trị tuyệt đối phi Archimedes, cho $g
 
 ::: proof
 Một đa thức có hệ số cao nhất 1 có một hệ số bằng $1$, nên $\lVert g_1 \rVert \geq 1$ và $\lVert g_2 \rVert \geq 1$. Tích của hai chuẩn là $\lVert g \rVert = 1$. Vậy cả hai chuẩn đều bằng $1$.
+:::
+
+::: lean cor:labs-monic-factors
 :::
 
 ::: pitfall pit:labs-max-points (Chuẩn không phải là giá trị lớn nhất)

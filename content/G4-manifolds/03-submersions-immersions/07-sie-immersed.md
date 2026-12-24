@@ -10,6 +10,9 @@ The figure eight and the dense line are not embedded submanifolds, but they are 
 An **immersed submanifold** of $M$ is a subset $S \subseteq M$ with a topology and a smooth structure, not necessarily the subspace topology, for which the inclusion $\iota \colon S \to M$ is a smooth immersion.
 :::
 
+::: lean def:sie-immersed-submanifold
+:::
+
 Each embedded submanifold is an immersed submanifold. If $F \colon P \to M$ is an injective immersion, its image $F(P)$ is an immersed submanifold: give $F(P)$ the topology and the smooth structure that make the bijection $F \colon P \to F(P)$ a diffeomorphism. Then the inclusion of $F(P)$ is $F \circ F^{-1}$, an immersion. Conversely, each immersed submanifold is the image of the injective immersion $\iota$. So the immersed submanifolds are the images of injective immersions, with the structure carried over.
 
 The structure is not determined by the subset. Let $E$ be the figure eight, the image of $\beta(t) = (\sin 2t, \sin t)$ on $(-\pi, \pi)$. The map $\tilde\beta(t) = \beta(t + \pi) = (\sin 2t, -\sin t)$ on $(-\pi, \pi)$ is also an injective immersion with the image $E$. It passes through the origin at $t = 0$, as $\beta$ does, but along the other branch:

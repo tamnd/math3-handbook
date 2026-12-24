@@ -108,6 +108,9 @@ Consider the forms $\langle a, b, c \rangle$ with whole numbers $a, b, c \neq 0$
 Prove in Lean that $x^2 + y^2 = 3z^2$ has no solution in integers other than $0$. Use residues modulo $3$ and induction on $\lvert z \rvert$. Why is there then no rational solution either?
 :::
 
+::: lean exr:lhmk-lean
+:::
+
 ## Talk about it
 
 1. *What does a local answer cost?* For an equation in many variables, compare the work of a search for a rational zero with the work of the local conditions. Which part of @alg:lhmk-decide is slow for large numbers, and what happens to this part from rank $5$ on?

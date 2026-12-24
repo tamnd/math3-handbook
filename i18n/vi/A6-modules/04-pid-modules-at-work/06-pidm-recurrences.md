@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phương trình vi phân
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "a5a1fbfb"
+source_hash: "b3dd8fd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,9 +23,12 @@ $$ M = M_1 \oplus \dots \oplus M_s, \qquad M_i = \{ m \in M : f_i m = 0 \} . $$
 Đây là chứng minh của @thm:minp-primary-decomposition, phần 1, một chứng minh chỉ dùng việc $f$ triệt tiêu môđun. Đặt $q_i = f / f_i$. Không có đa thức bất khả quy nào chia hết mọi $q_i$, nên có các $s_i$ với $s_1q_1 + \dots + s_sq_s = 1$. Đặt $e_i = s_iq_i$. Mỗi $m \in M$ bằng $m = \sum e_i m$, và $f_i e_i m = s_i f m = 0$, nên $e_i m \in M_i$. Nếu $m_1 + \dots + m_s = 0$ với $m_i \in M_i$, ta nhân với $e_j$: với $i \neq j$, $f_i$ chia hết $q_j$, nên $e_j m_i = 0$, và $e_j m_j = m_j - \sum_{i \neq j} e_i m_j = m_j$. Vậy $m_j = 0$, và tổng là trực tiếp.
 :::
 
+::: lean lem:pidm-primary
+:::
+
 ## Nghiệm của một hệ thức truy hồi tuyến tính
 
-::: theorem thm:pidm-recurrence (Hệ thức truy hồi tuyến tính)
+::: theorem thm:pidm-recurrence (Hệ thức truy hồi tuyến tính) {lean="none: thư viện này chưa phát biểu dạng của các nghiệm và cơ sở của chúng"}
 Cho $k$ là một trường có đặc số $0$, và cho $f = (x - \lambda_1)^{m_1} \cdots (x - \lambda_s)^{m_s}$ với các $\lambda_i \in k$ khác không và đôi một phân biệt.
 
 1. $S_f = S_{(x - \lambda_1)^{m_1}} \oplus \dots \oplus S_{(x - \lambda_s)^{m_s}}$.

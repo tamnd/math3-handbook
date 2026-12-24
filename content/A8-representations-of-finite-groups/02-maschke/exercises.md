@@ -73,6 +73,9 @@ example {k G V : Type*} [Field k] [Group G] [Finite G] [NeZero (Nat.card G : k)]
 ```
 :::
 
+::: lean exr:msk-lean
+:::
+
 ::: exercise exr:msk-regular-wedderburn {level=3}
 Give a second proof of @thm:msk-regular from A6, @thm:artw-sum-of-squares. Show that $M_n(\mathbb{C})$, as a left module over itself, is the sum of $n$ copies of the column space $\mathbb{C}^n$. Show that the column spaces of the $r$ factors are irreducible, pairwise inequivalent, and that every irreducible representation is one of them.
 :::

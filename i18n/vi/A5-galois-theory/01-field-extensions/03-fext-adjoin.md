@@ -1,7 +1,7 @@
 ---
 title: Ghép thêm phần tử
 source: content/A5-galois-theory/01-field-extensions/03-fext-adjoin.md
-source_hash: "44a8cd96"
+source_hash: "85a910e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ký hiệu $\mathbb{Q}(\sqrt 2, \sqrt 3)$ của @sec:fext-examples gọi tên m�
 
 ::: definition def:fext-adjoin (Ghép thêm phần tử)
 Cho $L/K$ là một mở rộng và cho $S \subseteq L$. Trường $K(S)$ là giao của mọi trường con của $L$ chứa $K$ và $S$. Với $S = \{\alpha_1, \dots, \alpha_n\}$ ta viết $K(\alpha_1, \dots, \alpha_n)$, và ta nói rằng $K(S)$ nhận được bằng cách ghép thêm $S$ vào $K$. Một mở rộng $L/K$ là một **mở rộng đơn** khi $L = K(\alpha)$ với một phần tử $\alpha$ nào đó.
+:::
+
+::: lean def:fext-adjoin
 :::
 
 Theo @sec:fext-extensions, một giao của các trường con là một trường con. Vậy $K(S)$ là trường con nhỏ nhất của $L$ chứa $K$ và $S$: nó là một trong các trường của giao đó, và nó nằm trong mỗi trường đó. Trường này chỉ phụ thuộc vào $L$ qua các phần tử của $S$: nếu $L \subseteq L'$, thì $K(S)$ là như nhau trong $L$ và trong $L'$, theo @prop:fext-adjoin-quotients dưới đây.
@@ -32,6 +35,9 @@ Cho $L/K$ là một mở rộng và $\alpha_1, \dots, \alpha_n \in L$.
 3. Mỗi $K(T)$ nằm trong $K(S)$. Hợp $U$ của các $K(T)$ là một trường con, vì hai phần tử bất kỳ của $U$ cùng nằm trong một $K(T \cup T')$. Nó chứa $K$ và $S$, nên $U = K(S)$.
 :::
 
+::: lean prop:fext-adjoin-quotients
+:::
+
 Phần 2 nói rằng ta có thể ghép thêm các phần tử lần lượt từng phần tử một, theo thứ tự bất kỳ. Vậy $\mathbb{Q}(\sqrt 2, \sqrt 3) = \mathbb{Q}(\sqrt 2)(\sqrt 3)$ là trường của @sec:fext-examples: một trường gồm các số dạng $u + v\sqrt 3$ với $u, v \in \mathbb{Q}(\sqrt 2)$, chứa $\mathbb{Q}(\sqrt 2)$ và $\sqrt 3$, và nằm trong mọi trường con chứa chúng. Theo cùng cách đó, $\mathbb{Q}(\sqrt[3]{2})$ là trường các số $a + b\sqrt[3]{2} + c\sqrt[3]{4}$, và $\mathbb{F}_2(\alpha) = \mathbb{F}_4$.
 
 ## Một trường với hai phần tử sinh và với một
@@ -46,6 +52,9 @@ $$ \theta^3 = 2\sqrt 2 + 3 \cdot 2 \cdot \sqrt 3 + 3 \cdot \sqrt 2 \cdot 3 + 3\s
 Vậy $\theta^3 - 9\theta = 2\sqrt 2$ và $11\theta - \theta^3 = 2\sqrt 3$, tức là
 $$ \sqrt 2 = \frac{\theta^3 - 9\theta}{2}, \qquad \sqrt 3 = \frac{11\theta - \theta^3}{2} . $$ {#eq:fext-sqrt2-from-theta}
 Cả hai đều nằm trong $\mathbb{Q}(\theta)$, nên $\mathbb{Q}(\sqrt 2, \sqrt 3) \subseteq \mathbb{Q}(\theta)$.
+:::
+
+::: lean prop:fext-sqrt2-sqrt3
 :::
 
 Ý tưởng của chứng minh dùng được trong nhiều trường hợp. Các lũy thừa của $\theta$ là các vectơ trong không gian $\mathbb{Q}(\sqrt 2, \sqrt 3)$ có số chiều 4. Khi $1, \theta, \theta^2, \theta^3$ độc lập tuyến tính, chúng sinh ra không gian đó, và mọi phần tử đều là một đa thức theo $\theta$. @sec:fext-finite-algebraic biến điều này thành một chương trình. Chương 4 chứng minh định lý phần tử nguyên thủy: trong đặc số 0, mọi mở rộng hữu hạn đều là mở rộng đơn. Ví dụ, chương trình của @sec:fext-finite-algebraic chỉ ra rằng $\mathbb{Q}(\sqrt[3]{2}, \omega) = \mathbb{Q}(\sqrt[3]{2} + \omega)$.

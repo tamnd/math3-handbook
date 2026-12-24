@@ -45,6 +45,9 @@ For a real $2n \times 2n$ matrix $P$ the following are equivalent:
 In this case $P^{-1} = -JP^{\mathsf T}J$ and $\det P = 1$. For $n = 1$ the condition $\det P = 1$ is also sufficient.
 :::
 
+::: lean prop:cano-linear
+:::
+
 You prove this in @exr:cano-linear. For $n \ge 2$ the determinant does not decide: $\operatorname{diag}(2, \frac12, 1, 1)$ in the order $(q^1, q^2, p_1, p_2)$ has determinant $1$, but it changes $dq^1 \wedge dp_1$ to $2\,dq^1 \wedge dp_1$. In Lean's Mathlib the matrix `Matrix.J` is $-J$. The conditions 2 and 3 for $-J$ and for $J$ are the same.
 
 @fig:cano-linear shows three linear canonical maps of the plane.

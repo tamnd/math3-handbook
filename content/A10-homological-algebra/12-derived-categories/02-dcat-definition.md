@@ -12,6 +12,9 @@ $$ \mathsf{D}(\mathcal{A}) = \mathsf{K}(\mathcal{A})/\mathcal{N} , \qquad Q\colo
 The full subcategories $\mathsf{D}^+(\mathcal{A})$, $\mathsf{D}^-(\mathcal{A})$ and $\mathsf{D}^b(\mathcal{A})$ consist of the complexes whose cohomology is bounded below, bounded above, and bounded. For a ring $R$ we write $\mathsf{D}(R)$ for $\mathsf{D}(\mathsf{Mod}_R)$, with left modules.
 :::
 
+::: lean def:dcat-derived-category
+:::
+
 A pair $A \xleftarrow{s} W \xrightarrow{f} B$ with a quasi-isomorphism $s$ is a **roof** from $A$ to $B$, and it stands for the morphism $Q(f)Q(s)^{-1}$. To compose two roofs one completes the middle to a square, as in @fig:dcat-roof.
 
 ::: figure fig:dcat-roof {fig=a10-dcat-roof width=0.95}
@@ -32,6 +35,9 @@ The composite of two roofs. The colored arrows are quasi-isomorphisms. The upper
 *Part 3.* $H^i$ sends quasi-isomorphisms to isomorphisms, so it factors through $Q$. If all $H^i(Q(f)Q(s)^{-1})$ are isomorphisms, then all $H^i(f)$ are, so $Q(f)$ is an isomorphism. The last statement is @prop:tria-verdier-kernel for the thick subcategory $\mathcal{N}$.
 :::
 
+::: lean prop:dcat-roofs
+:::
+
 Part 3 needs a morphism. Two complexes with isomorphic cohomology need not be isomorphic, because there may be no morphism that induces the isomorphisms.
 
 ## Triangles
@@ -46,6 +52,9 @@ is a distinguished triangle, natural in the sequence. On cohomology $H^i(h) = -\
 The first sentence is @thm:tria-verdier-quotient, with the triangulated category $\mathsf{K}(\mathcal{A})$ of @thm:tria-homotopy-category.
 
 The triangle $A \xrightarrow{f} B \xrightarrow{\iota} \operatorname{cone}(f) \xrightarrow{\pi} A[1]$ is distinguished in $\mathsf{K}(\mathcal{A})$, so its image is distinguished. By @prop:lexh-ses-cone, $\varphi$ is a quasi-isomorphism, and $\varphi\iota = g$. So $(1, 1, Q(\varphi))$ is an isomorphism from this image to @eq:dcat-triangle. A morphism of short exact sequences gives a morphism of the cones that commutes with $\varphi$ and $\pi$, so $h$ is natural. By @eq:lexh-sign, $H^i(h) = H^i(\pi)H^i(\varphi)^{-1} = -\delta$.
+:::
+
+::: lean thm:dcat-triangulated
 :::
 
 In $\mathsf{K}(\mathcal{A})$ a short exact sequence gives a triangle if it is split in each degree, but not in general. Now every short exact sequence does. For one complex $X$, @prop:chcx-truncation gives the *truncation triangle*
@@ -74,6 +83,9 @@ is bijective. In the same way, if $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(
 
 ::: proof
 Let $s\colon W \to P$ be a quasi-isomorphism with the cone $N$. The map $P \to N$ is $0$, so $1_P$ lifts to a $u\colon P \to W$ with $su = 1$ in $\mathsf{K}(\mathcal{A})$ (@prop:tria-long-exact). A roof $(s, f)$ from $P$ to $X$ is then $Q(f)Q(s)^{-1} = Q(f)Q(u) = Q(fu)$, so $Q$ is onto. If $Q(f) = 0$, then $fs = 0$ for some such $s$, and $f = fsu = 0$. The second statement is the first one for $\mathcal{A}^{\mathrm{op}}$.
+:::
+
+::: lean prop:dcat-hom
 :::
 
 ::: check chk:dcat-definition

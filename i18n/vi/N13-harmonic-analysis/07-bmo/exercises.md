@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/07-bmo/exercises.md
-source_hash: "b31db2f5"
+source_hash: "fa7c5604"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ Cho mỗi khoảng trong $64$ khoảng bằng nhau của $[0, 1)$ một giá tr�
 
 ::: exercise exr:hbm-lean {level=2 lean=true}
 Cho $\mu$ là một độ đo hữu hạn, $f$ là một hàm thực khả tích với trung bình $m$, và $c$ là một số thực. Chứng minh trong Lean rằng $\int |f - m| \, d\mu \le 2 \int |f - c| \, d\mu$. Có cần $\mu \ne 0$ không?
+:::
+
+::: lean exr:hbm-lean
 :::
 
 ## Cùng trao đổi

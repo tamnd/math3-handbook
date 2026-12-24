@@ -1,7 +1,7 @@
 ---
 title: "Định lý Maschke"
 source: content/A8-representations-of-finite-groups/02-maschke/02-msk-maschke.md
-source_hash: "c52a18c4"
+source_hash: "f58fa3ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \rho(h)\,\bar{\pi}\,\rho(h)^{-1} = \frac{1}{|G|} \sum_{g \in G} \rho(hg)\,\pi
 vì $hg$ chạy khắp $G$ khi $g$ chạy khắp nhóm. Vậy $\bar{\pi}$ là một ánh xạ đan xen, và $U = \ker\bar{\pi}$ là một biểu diễn con theo @prop:rgal-kernel-image. Mỗi $v \in V$ bằng $\bar{\pi}v + (v - \bar{\pi}v)$, với phần thứ nhất trong $W$ và phần thứ hai trong $U$, và $W \cap U = 0$ vì $\bar{\pi}$ là ánh xạ đồng nhất trên $W$. Vậy $V = W \oplus U$.
 
 Với khẳng định cuối, ta quy nạp theo $\dim V$. Nếu $V = 0$, nó là tổng rỗng. Ngược lại, gọi $W$ là một biểu diễn con khác không có số chiều nhỏ nhất, và nó bất khả quy. Khi đó $V = W \oplus U$ với $\dim U < \dim V$, và theo giả thiết quy nạp $U$ là tổng trực tiếp của các biểu diễn con bất khả quy.
+:::
+
+::: lean thm:msk-maschke
 :::
 
 Trong ngôn ngữ môđun, đây là bước mà A6, @exr:ssm-maschke1899, đưa ra: lấy trung bình một phép chiếu làm cho nó $k[G]$-tuyến tính. Định lý này giữ lời hứa của A6 rằng cuốn sách này sẽ chứng minh định lý Maschke.
@@ -92,6 +95,9 @@ Nếu $\operatorname{char} k$ không chia hết $|G|$, thì $k[G]$ là một và
 
 ::: proof
 Biểu diễn chính quy là $k[G]$ xem như môđun trên chính nó, và nó có số chiều hữu hạn $|G|$. Theo @thm:msk-maschke, nó là tổng trực tiếp của các môđun con đơn, nên $k[G]$ là một vành nửa đơn (A6, @def:ssm-semisimple-ring). Phần còn lại là A6, @thm:ssm-ring-modules.
+:::
+
+::: lean cor:msk-semisimple
 :::
 
 Điều kiện về đặc số không thể bỏ đi, với bất kỳ nhóm nào.

@@ -19,6 +19,9 @@ Let $f : X \to S$ be a morphism of schemes.
 2. $f$ is a **proper morphism** if it is separated, of finite type and universally closed. Then we call $X$ *proper over* $S$.
 :::
 
+::: lean def:vlc-proper
+:::
+
 In topology a continuous map is [[proper-map|proper]] if the preimages of compact sets are compact (@def:tcpt-proper). A proper map to a locally compact Hausdorff space is closed (@prop:tcpt-proper-closed), and this remains so after a base change. The definition for schemes keeps this consequence and makes it the condition. The definition of a [[complete-variety|complete variety]] in G7 asks that the projections $X \times Y \to Y$ are closed. There @def:mrat-complete treats quasi-projective varieties, and @sec:vspc-complete treats all varieties. This is the case $S = \operatorname{Spec} k$, with varieties as base changes. In @exr:vlc-g7 you show that a variety is complete if its scheme is proper over $k$.
 
 ::: proposition prop:vlc-finite-proper (Finite morphisms and the affine line)
@@ -31,6 +34,9 @@ In topology a continuous map is [[proper-map|proper]] if the preimages of compac
 2. Let $s \in S$ and $k = \kappa(s)$. If $\mathbb{A}^n_S \to S$ is proper, then its base change along $\operatorname{Spec} k[y] \to \operatorname{Spec} k \to S$ is closed. This is the projection $\operatorname{Spec} k[x_1, \dots, x_n, y] \to \operatorname{Spec} k[y]$. The image of $V(x_1y - 1)$ is $D(y)$, which is not closed.
 :::
 
+::: lean prop:vlc-finite-proper
+:::
+
 A finite morphism has finite fibres, and $\mathbb{P}^1_k \to \operatorname{Spec} k$ has an infinite fibre. We shall see in @sec:vlc-valuative-proper that it is proper. On the other side, a proper morphism with affine source and target is finite [@stacksproject2026, Tag 01WN]. In @exr:vlc-proper-affine you prove this over a field. So over a field an affine scheme of finite type and positive dimension always has missing points at infinity.
 
 ::: proposition prop:vlc-proper-rules (Rules for proper morphisms)
@@ -41,6 +47,9 @@ A finite morphism has finite fibres, and $\mathbb{P}^1_k \to \operatorname{Spec}
 ::: proof
 1. Part 1 holds for separated morphisms and for morphisms of finite type (@prop:vlc-separated-rules, @prop:mph-finite-type-permanence). For an open cover of $S$, a subset of $S$ is closed if its part in each member is closed there. So "universally closed" is local on the target. A base change of a base change is a base change of the first morphism. A composite of closed morphisms is closed. The base change of $g \circ f$ is the composite of base changes of $f$ and of $g$.
 2. By @prop:vlc-graph the morphism $u$ is a closed immersion followed by a base change of $X \to S$. Both are proper.
+:::
+
+::: lean prop:vlc-proper-rules
 :::
 
 ::: proposition prop:vlc-image (Images of proper schemes) {lean="none: the proof is long and is left to a later pass"}

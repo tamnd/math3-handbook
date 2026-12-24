@@ -1,7 +1,7 @@
 ---
 title: "Các điểm"
 source: content/G13-schemes/03-schemes-and-gluing/03-schm-points.md
-source_hash: "85561527"
+source_hash: "24e6605c"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cho $X$ là một lược đồ và $Z \subseteq X$ là một tập con đóng b
 Cho $U$ là một tập mở afin có giao khác rỗng với $Z$. Tập $Z \cap U$ là một tập con mở khác rỗng của $Z$, nên nó trù mật trong $Z$, và nó bất khả quy. Theo @thm:prsp-irreducible, nó có đúng một điểm tổng quát $\eta$ trong $U$. Bao đóng của $\{\eta\}$ trong $X$ chứa $Z \cap U$, nên nó là $Z$. Bây giờ cho $\eta'$ là một điểm bất kỳ với $\overline{\{\eta'\}} = Z$. Nếu $\eta' \notin U$ thì $\{\eta'\}$ nằm trong tập đóng $Z \setminus U$, một tập nhỏ hơn $Z$. Điều này không thể xảy ra. Vậy $\eta' \in U$, nó là một điểm tổng quát của $Z \cap U$, và $\eta' = \eta$.
 :::
 
+::: lean prop:schm-generic
+:::
+
 Vậy $x \mapsto \overline{\{x\}}$ là một song ánh từ các điểm của một lược đồ đến các tập con đóng bất khả quy của nó. Nói riêng, hai điểm khác nhau có các bao đóng khác nhau. Trên mặt $\operatorname{Spec}\mathbb{Z}[t]$, các tập con đóng bất khả quy là cả mặt, các đường cong bất khả quy và các điểm đóng.
 
 ## Các điểm với giá trị trong một vành
@@ -56,6 +59,9 @@ Một phương trình như $x^2 + y^2 = 1$ có các nghiệm trong mọi vành. 
 
 ::: definition def:schm-valued-point (Các điểm với giá trị trong một vành)
 Cho $X$ là một lược đồ và $A$ là một vành. Một **điểm với giá trị trong A** của $X$ là một cấu xạ $\operatorname{Spec} A \to X$. Ta viết $X(A)$ cho tập tất cả các điểm đó. Tổng quát hơn, $X(T)$ là tập các cấu xạ $T \to X$ với một lược đồ $T$.
+:::
+
+::: lean def:schm-valued-point
 :::
 
 Cho $k$ là một trường. Một *$k$-lược đồ* là một lược đồ $Y$ cùng với một cấu xạ $Y \to \operatorname{Spec} k$, và một *$k$-cấu xạ* là một cấu xạ tương thích với các cấu xạ đến $\operatorname{Spec} k$ này. Với một $k$-lược đồ $Y$, ta dùng $Y(k)$ để chỉ riêng tập các $k$-cấu xạ $\operatorname{Spec} k \to Y$.

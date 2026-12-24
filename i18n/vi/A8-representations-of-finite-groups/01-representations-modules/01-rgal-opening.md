@@ -1,7 +1,7 @@
 ---
 title: "Tam giác"
 source: content/A8-representations-of-finite-groups/01-representations-modules/01-rgal-opening.md
-source_hash: "e7e33218"
+source_hash: "2d6b1a11"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cũng nhóm này hoán vị ba đỉnh. Gọi $P(g)$ là ma trận $3 \times 3$ 
 
 ::: definition def:rgal-representation (Biểu diễn)
 Cho $G$ là một nhóm và $k$ là một trường. Một **biểu diễn** của $G$ trên $k$ là một không gian vectơ $V$ trên $k$ cùng một đồng cấu $\rho: G \to \mathrm{GL}(V)$ vào nhóm các ánh xạ tuyến tính khả nghịch của $V$. **Bậc của biểu diễn** là $\dim V$.
+:::
+
+::: lean def:rgal-representation
 :::
 
 Ta nói $V$ là một biểu diễn khi $\rho$ đã rõ, và ta viết $gv$ thay cho $\rho(g)v$. Một đồng cấu cho $\rho(1) = I$ và $\rho(g^{-1}) = \rho(g)^{-1}$ (@exr:rgal-lean-inverse). Trong cuốn sách này $G$ hữu hạn và $V$ có số chiều hữu hạn, trừ khi ta nói khác. Một cơ sở $e_1, \dots, e_n$ của $V$ biến mỗi $\rho(g)$ thành một ma trận, và do đó cho một đồng cấu $G \to \mathrm{GL}_n(k)$, một biểu diễn ma trận bậc $n$. Tam giác cho một biểu diễn của $S_3$ bậc $2$, và các đỉnh cho một biểu diễn bậc $3$.

@@ -68,6 +68,9 @@ Input: an environment and a closed term $t : \mathrm{Nat}$. Output: a numeral $\
 5. Otherwise output $k$ and the result. If its head is a recursor, the constant that blocks it is the head of its major premise.
 :::
 
+::: lean alg:tstr-canonical
+:::
+
 ```go file=examples/F7/tstr/canonical.go region=tstr-canonical
 // Canonical evaluates a closed term of type Nat in the kernel k: it puts
 // the term in weak head normal form, counts a Nat.succ and goes on with its

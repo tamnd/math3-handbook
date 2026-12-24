@@ -48,6 +48,9 @@ Input: a proof term $M$ with $\Gamma \vdash M : A$, and a limit on the number of
 3. Repeat until there is no detour, or until the limit is reached.
 :::
 
+::: lean alg:cuho-normalize
+:::
+
 ```go file=examples/F7/cuho/normalize.go region=cuho-detour
 // contract gives the reduct of m if m is a detour, with the kind of the detour: an introduction followed by the
 // elimination of the same connective (→, ∧, ∨), an elimination of the conclusion of ⊥E (⊥), or an elimination of
@@ -209,10 +212,16 @@ where the arguments $N$ in the spines are normal too.
 By induction on the normal term $M$. If $M$ is a variable or an introduction, it has one of the forms, and its parts are normal. If $M$ is an elimination, its major part $P$ is normal. It is not an introduction, since then $M$ would be a detour of the first kind (a typed term cannot eliminate an introduction of another connective). It is not an abort or a case, since then $M$ would be a detour of the second or third kind. So by the induction hypothesis $P$ is a spine, and $M$ is a longer spine, or $\operatorname{abort}_A P$, or a case on $P$.
 :::
 
+::: lean lem:cuho-normal-shape
+:::
+
 ## The subformula property
 
 ::: theorem thm:cuho-subformula (Subformula property)
 Let $\Gamma \vdash N : A$ with $N$ normal. Then the type of each subterm of $N$, in the context in which it occurs, is a subformula of $A$ or of a formula of $\Gamma$. In particular each formula in a normal derivation of $A$ is a subformula of $A$ or of an open assumption.
+:::
+
+::: lean thm:cuho-subformula
 :::
 
 So normal terms have the **subformula property**: a normal derivation uses no formula that is not a part of its conclusion or of its open assumptions. The [[subformula|subformulas]] are those of F2: the set $\operatorname{Sub}(A)$ contains $A$ and, if $A$ is $B \wedge C$, $B \vee C$ or $B \to C$, the sets $\operatorname{Sub}(B)$ and $\operatorname{Sub}(C)$.
@@ -244,6 +253,9 @@ If $\vdash_{\mathrm{i}} A \vee B$, then $\vdash_{\mathrm{i}} A$ or $\vdash_{\mat
 
 ::: proof
 Take a closed term of $A \vee B$ and its normal form $N$. As in the last proof, $N$ is not a spine, an abort or a case, since these have a free variable. So $N$ is an introduction of the type $A \vee B$, that is, $\operatorname{inl}_B N_1$ with $\vdash N_1 : A$ or $\operatorname{inr}_A N_2$ with $\vdash N_2 : B$. By @thm:cuho-curry-howard, $\vdash_{\mathrm{i}} A$ in the first case and $\vdash_{\mathrm{i}} B$ in the second.
+:::
+
+::: lean prop:cuho-disjunction
 :::
 
 The **disjunction property** is the BHK reading of $\vee$ come true: a proof of $A \vee B$ tells which side holds, and the normal form of the proof shows which. Classical logic does not have it: $\vdash p \vee \neg p$ classically, but neither $p$ nor $\neg p$ is derivable, since each is false under one valuation.

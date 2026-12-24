@@ -96,6 +96,9 @@ Let $X$ be the line with two origins over a field $k$. Show that the group of th
 Let $U$ be an affine open set of a scheme $X$ with $U = X$ as sets. Show in Lean that $X$ is an affine scheme.
 :::
 
+::: lean exr:schm-lean
+:::
+
 ## Talk about it
 
 1. A manifold is glued from open sets of $\mathbb{R}^n$, and all its charts look the same. What replaces the dimension of a chart for a scheme? Which facts about charts are no longer true?

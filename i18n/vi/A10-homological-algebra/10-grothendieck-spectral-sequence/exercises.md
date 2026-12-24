@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/exercises.md
-source_hash: "d41be02c"
+source_hash: "1f702bd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,4 +116,7 @@ example {k G : Type u} [CommRing k] [Group G] (A : Rep k G)
     (h : IsZero (H1InfRes A S).X₁) : Mono (H1InfRes A S).g := by
   sorry
 ```
+:::
+
+::: lean exr:grss-lean-restriction
 :::

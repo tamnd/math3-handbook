@@ -54,6 +54,9 @@ The package `monoidal` computes the tensor product of two matrices by the follow
 4. return $C$
 :::
 
+::: lean alg:mcc-kronecker
+:::
+
 The algorithm uses $n m p q$ multiplications. Let $e_i$ and $f_k$ be the bases of the targets of $A$ and $B$, and $e'_j$ and $f'_l$ the bases of their sources. Row $i p + k$ of $C$ belongs to $e_i \otimes f_k$ and column $j q + l$ to $e'_j \otimes f'_l$, so $C$ is the matrix of $A \otimes B$ in the Kronecker order.
 
 ```go file=examples/F6/monoidal/monoidal.go region=kronecker

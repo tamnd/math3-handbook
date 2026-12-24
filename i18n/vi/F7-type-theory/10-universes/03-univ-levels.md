@@ -1,7 +1,7 @@
 ---
 title: "Các biểu thức cấp"
 source: content/F7-type-theory/10-universes/03-univ-levels.md
-source_hash: "dc09eda5"
+source_hash: "b694d8d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Khi Lean kiểm tra một khai báo, nó gặp các ràng buộc giữa các c�
 4. Trả về có nếu bước 3 thành công trong mọi trường hợp.
 :::
 
+::: lean alg:univ-levels
+:::
+
 ::: theorem thm:univ-level-decidable (Các ràng buộc cấp quyết định được)
 @alg:univ-levels quyết định $l \le m$. Vậy các quan hệ $l \le m$ và $l \equiv m$ giữa các biểu thức cấp là quyết định được.
 :::
@@ -72,6 +75,9 @@ Khi Lean kiểm tra một khai báo, nó gặp các ràng buộc giữa các c�
 Trong một trường hợp $Z$, mỗi phép gán $\rho$ của trường hợp đó cho một dạng ở bước 2 cùng giá trị với biểu thức, bằng quy nạp trên biểu thức. Với $\mathrm{imax}\,l\,m$, dạng của $m$ là $0$, hoặc nó có một phần $u + k$ hay một hằng $c \ge 1$. Trong trường hợp đầu, giá trị của $m$ là 0, và trong các trường hợp còn lại, nó ít nhất là 1, vì $u \ge 1$ trong trường hợp đó. Vậy quy tắc ở bước 2 khớp với @def:univ-imax. Việc bỏ $c$ giữ nguyên giá trị, vì $u + k \ge k + 1 \ge c$.
 
 Nếu bước 3 thành công thì mỗi phần của dạng thứ nhất không lớn hơn một phần của dạng thứ hai với mỗi $\rho$ của trường hợp, nên $l \le m$ ở đó. Giả sử bước 3 thất bại. Nếu một phần $u + k$ không có phần $u + k'$ nào với $k' \ge k$, đặt $u = N$ và các biến khác ngoài $Z$ bằng 1. Dạng thứ nhất ít nhất là $N + k$, còn dạng thứ hai nhiều nhất là số lớn hơn giữa một hằng và $N + k - 1$, hoặc là một hằng nếu thiếu $u$. Với $N$ đủ lớn, điều này cho $[\![l]\!]_\rho > [\![m]\!]_\rho$. Nếu $c$ thất bại, đặt mọi biến ngoài $Z$ bằng 1: dạng thứ nhất ít nhất là $c$, còn dạng thứ hai là $\max(d, 1 + k'_1, \dots) < c$. Vậy $l \le m$ đúng khi và chỉ khi bước 3 thành công trong mỗi trường hợp của $2^n$ trường hợp.
+:::
+
+::: lean thm:univ-level-decidable
 :::
 
 Phép kiểm tra ở bước 3 là `leq` trong `examples/F7/univ`:

@@ -1,7 +1,7 @@
 ---
 title: Nhóm Galois vô hạn và tôpô Krull
 source: content/A5-galois-theory/12-infinite-galois/03-igal-krull.md
-source_hash: "4e8abbe7"
+source_hash: "84fe6468"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $L/K$ là Galois, và gọi $\mathcal{E}$ là tập các trường trung gia
 3. Viết $E$ như một trường phân rã của $f \in K[x]$. Khi đó $\sigma$ hoán vị các nghiệm của $f$ trong $L$, nên $\sigma(E) \subseteq E$. Một ánh xạ $K$-tuyến tính đơn ánh từ không gian hữu hạn chiều $E$ vào chính nó là toàn ánh.
 :::
 
+::: lean prop:igal-finite-pieces
+:::
+
 Theo phần 3, phép thu hẹp cho một đồng cấu $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ với mỗi $E \in \mathcal{E}$. Sắp $\mathcal{E}$ theo quan hệ bao hàm. Theo phần 2, nó là một tập định hướng, và với $E \subseteq E'$, phép thu hẹp cho các ánh xạ $\operatorname{Gal}(E'/K) \to \operatorname{Gal}(E/K)$.
 
 ::: theorem thm:igal-galois-limit (Nhóm Galois như một giới hạn ngược)
@@ -40,6 +43,9 @@ Vậy $\operatorname{Gal}(L/K)$ là một nhóm profinite.
 Các thu hẹp $\sigma|_E$ tương thích, và phép thu hẹp bảo toàn tích. Nếu mọi $\sigma|_E$ là ánh xạ đồng nhất thì $\sigma$ cố định $L$ theo phần 1 của @prop:igal-finite-pieces.
 
 Cho $(\sigma_E)$ là một họ tương thích. Với $\alpha \in L$, chọn $E \ni \alpha$ và đặt $\sigma(\alpha) = \sigma_E(\alpha)$. Nếu cũng có $\alpha \in E'$ thì thu hẹp của $\sigma_{EE'}$ là $\sigma_E$ và cũng là $\sigma_{E'}$, nên hai lựa chọn cho cùng giá trị. Hai phần tử bất kỳ nằm trong một $E$ chung, trên đó $\sigma_E$ là một tự đẳng cấu trường. Vậy $\sigma$ là một đồng cấu cố định $K$, và họ $(\sigma_E^{-1})$ cho nghịch đảo của nó.
+:::
+
+::: lean thm:igal-galois-limit
 :::
 
 Với $\overline{\mathbb{F}}_p$, các trường trong $\mathcal{E}$ là các $\mathbb{F}_{p^n}$, và định lý này là @thm:igal-galois-fp.
@@ -60,6 +66,9 @@ Ta mở rộng $\rho$ lên $FM_1$, rồi lên $FM_2$, và cứ thế, mỗi bư�
 Hợp của các ánh xạ này là một đồng cấu $\sigma \colon L \to L$ cố định $K$. Nó ánh xạ mỗi $M_n$ vào $M_n$, như trong phần 3 của @prop:igal-finite-pieces, và do đó lên $M_n$. Vậy $\sigma$ là toàn ánh lên $L$.
 :::
 
+::: lean prop:igal-extend
+:::
+
 Với $L$ không đếm được, cùng chứng minh đó chạy được với bổ đề Zorn (@thm:fld-zorn) thay cho phép quy nạp. Phần 1 của @thm:aclo-uniqueness cho lập luận đó. Với $F = E \in \mathcal{E}$, mệnh đề nói rằng phép thu hẹp $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ là toàn ánh.
 
 ## Tôpô Krull
@@ -68,6 +77,9 @@ Với $L$ không đếm được, cùng chứng minh đó chạy được với 
 
 ::: definition def:igal-krull (Tôpô Krull)
 Cho $L/K$ là Galois với nhóm $G$. Một tập con $U \subseteq G$ là mở trong **tôpô Krull** khi với mỗi $\sigma \in U$ có $E \in \mathcal{E}$ với $\sigma N_E \subseteq U$. Một tập con là đóng khi phần bù của nó mở. Bao đóng $\overline{A}$ của $A \subseteq G$ là tập các $\sigma$ sao cho mọi $\sigma N_E$ đều giao với $A$.
+:::
+
+::: lean def:igal-krull
 :::
 
 Các tập $\sigma N_E$ gồm các phần tử trùng với $\sigma$ trên $E$. Vậy $\sigma$ nằm trong bao đóng của $A$ khi, trên mỗi mảnh hữu hạn $E$, có một phần tử của $A$ trùng với $\sigma$. Với một nhóm con $H$, điều này được viết thành
@@ -91,6 +103,9 @@ Cho $L/K$ là Galois với nhóm $G$, và cho $H$ là một nhóm con.
 3. Một nhóm con mở $H$ chứa $1$, nên nó chứa một $N_E$ nào đó. Ngược lại, nếu $N_E \subseteq H$ thì $\sigma N_E \subseteq H$ với mỗi $\sigma \in H$. Chỉ số của $H$ không vượt quá chỉ số của $N_E$, mà chỉ số này không vượt quá $\lvert\operatorname{Gal}(E/K)\rvert$. Nếu $\sigma \in \overline{H}$ thì có $h \in H$ trùng với $\sigma$ trên $E$, nên $\sigma \in hN_E \subseteq H$.
 
 4. Gọi $\sigma_1 H, \dots, \sigma_r H$ là các lớp kề khác $H$, và cho $\tau \in H$. Khi đó $\sigma_i^{-1}\tau \notin H = \overline{H}$. Vậy có một $\sigma_i^{-1}\tau N_{E_i}$ không giao với $H$, tức là $\tau N_{E_i}$ không giao với $\sigma_i H$. Với $E = E_1\cdots E_r$, tập $\tau N_E$ không giao với mọi $\sigma_i H$, nên $\tau N_E \subseteq H$.
+:::
+
+::: lean prop:igal-closed-open
 :::
 
 ## Các nhóm con mở của các số nguyên profinite

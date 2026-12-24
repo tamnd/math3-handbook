@@ -1,7 +1,7 @@
 ---
 title: "Các xuyến"
 source: content/G12-lie-groups/08-maximal-tori/02-mtor-tori.md
-source_hash: "0f3be1ce"
+source_hash: "9c42fcf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $T$ là nhóm các ma trận đường chéo trong $U(n)$. Khi đó $i\mathf
 
 ::: definition def:mtor-generator (Phần tử sinh tôpô)
 Một phần tử $t$ của một xuyến $T$ là một **phần tử sinh tôpô** của $T$ nếu tập các lũy thừa $t^n$, $n \in \mathbb{Z}$, của nó trù mật trong $T$.
+:::
+
+::: lean def:mtor-generator
 :::
 
 ::: theorem thm:mtor-kronecker (Định lý Kronecker) {lean="none: Mathlib không có định lý Kronecker cho các xuyến"}
@@ -59,6 +62,9 @@ Cho $G$ là một nhóm Lie compact. Một xuyến trong $G$ là một nhóm con
 
 ::: definition def:mtor-maximal-torus (Xuyến tối đại)
 Một **xuyến tối đại của nhóm compact** $G$ là một xuyến $T \subseteq G$ sao cho không xuyến nào trong $G$ chứa $T$, trừ chính $T$.
+:::
+
+::: lean def:mtor-maximal-torus
 :::
 
 ::: proposition prop:mtor-maximal (Các xuyến tối đại và các đại số con abel tối đại) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}

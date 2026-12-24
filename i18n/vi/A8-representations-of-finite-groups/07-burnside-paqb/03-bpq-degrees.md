@@ -1,7 +1,7 @@
 ---
 title: "Bậc chia hết cấp"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/03-bpq-degrees.md
-source_hash: "9d8fad2d"
+source_hash: "b818191a"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ Cho $|G| = p^n$ với $n \le 3$. Mỗi bậc chia hết $p^n$ theo @thm:bpq-degr
 
 1. Với $n = 2$ mỗi bậc là $1$ hoặc $p$. Một đặc trưng bậc $p$ cùng đặc trưng tầm thường sẽ cho $1 + p^2 > |G|$ trong @cor:chor-sum-squares. Vậy mọi bậc đều là $1$, $\ell = |G|$, và $G' = 1$.
 2. Với $n = 3$ mỗi bậc là $1$ hoặc $p$, vì $p^4 > p^3$. Giả sử có $k$ đặc trưng bậc $p$, khi đó $p^3 = \ell + kp^2$. Vì $G$ không abel, $G' \ne 1$ và $\ell < p^3$. Vậy $k \ge 1$, và $\ell = p^3 - kp^2$ là một bội của $p^2$ nhỏ hơn $p^3$. Vậy $\ell = p^2$ và $k = p - 1$.
+:::
+
+::: lean cor:bpq-order-p2
 :::
 
 A3 đã chứng minh phần 1 bằng tâm (A3, @cor:act-order-p-squared). Với $p = 2$, phần 2 cho các bậc $1, 1, 1, 1, 2$ của $D_4$ và của $Q_8$.

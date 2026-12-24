@@ -1,7 +1,7 @@
 ---
 title: "Hai dãy khớp"
 source: content/G13-schemes/10-smooth-morphisms/03-smo-sequences.md
-source_hash: "28106aab"
+source_hash: "8ffbf4b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một dãy các vành $A \to B \to C$ cho ba môđun các vi phân. Chúng liên hệ với nhau như thế nào? Dãy thứ nhất dưới đây là quy tắc đạo hàm của hàm hợp. Dãy thứ hai mô tả một lược đồ con đóng.
 
-::: theorem thm:smo-sequences (Hai dãy khớp)
+::: theorem thm:smo-sequences (Hai dãy khớp) {lean="none: thư viện này chỉ có dãy khớp thứ nhất"}
 Cho $A \to B \to C$ là các đồng cấu vành.
 
 1. Dãy các $C$-môđun
@@ -45,7 +45,7 @@ Tuy vậy, $\omega \neq 0$. Nếu không, $(3y, -2x) = c\,(-3x^2, 2y)$ với m�
 
 ## Địa phương hóa và đổi cơ sở
 
-::: proposition prop:smo-base-change (Địa phương hóa và đổi cơ sở)
+::: proposition prop:smo-base-change (Địa phương hóa và đổi cơ sở) {lean="none: thư viện này có đổi cơ sở trong phần 3, nhưng chưa có các địa phương hóa trong phần 1 và 2"}
 Cho $A \to B$ là một đồng cấu vành.
 
 1. Cho $T$ là một tập con nhân của $B$. Khi đó $T^{-1}\Omega_{B/A} \to \Omega_{T^{-1}B/A}$ là một đẳng cấu.

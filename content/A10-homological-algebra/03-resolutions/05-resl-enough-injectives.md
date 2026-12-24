@@ -60,10 +60,16 @@ Modules and sheaves have enough injectives for a common reason. A *generator* of
 A **Grothendieck category** is an abelian category that has all coproducts, in which filtered colimits are exact, and that has a generator.
 :::
 
+::: lean def:resl-grothendieck-category
+:::
+
 For modules over a ring $R$, the module $R$ is a generator. For sheaves on $X$, the direct sum of the sheaves $\mathbb{Z}_U$ over all open $U$ is a generator, because $\operatorname{Hom}(\mathbb{Z}_U, \mathcal{F}) \cong \mathcal{F}(U)$. This holds for every open $U$ of every space: a morphism is given by the image of the section $1$ over $U$, as in the solution of @exr:resl-finite-space. Filtered colimits of sheaves are exact, since they commute with stalks and are exact for abelian groups.
 
 ::: theorem thm:resl-grothendieck (Grothendieck, stated)
 Every Grothendieck category has enough injectives [@grothendieck1957].
+:::
+
+::: lean thm:resl-grothendieck
 :::
 
 ::: check chk:resl-enough-injectives

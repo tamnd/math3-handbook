@@ -63,6 +63,9 @@ Let $|G| = p^n$ with $n \le 3$. Each degree divides $p^n$ by @thm:bpq-degree-div
 2. For $n = 3$ each degree is $1$ or $p$, since $p^4 > p^3$. Let $k$ characters have the degree $p$, so that $p^3 = \ell + kp^2$. Since $G$ is not abelian, $G' \ne 1$ and $\ell < p^3$. So $k \ge 1$, and $\ell = p^3 - kp^2$ is a multiple of $p^2$ below $p^3$. So $\ell = p^2$ and $k = p - 1$.
 :::
 
+::: lean cor:bpq-order-p2
+:::
+
 A3 proved part 1 with the center (A3, @cor:act-order-p-squared). For $p = 2$, part 2 gives the degrees $1, 1, 1, 1, 2$ of $D_4$ and of $Q_8$.
 
 For $p = 3$, part 2 gives $9$ linear characters and $2$ characters of degree $3$, and $9 + 2 \cdot 9 = 27$. An example is the group of the upper triangular $3 \times 3$ matrices over $\mathbb{F}_3$ with $1$ on the diagonal. Its center consists of the matrices that differ from $I$ only in the corner entry, so it has order $3$ and index $9$. The degree $3$ divides $9$, as @cor:bpq-center-degree requires. Let $\chi$ have degree $3$. By @cor:rgal-center-scalar, each $z$ in the center acts as a scalar, so $|\chi(z)|^2 = 9$. The three elements of the center give $3 \cdot 9 = 27 = |G|$ in $|G|\langle \chi, \chi \rangle = \sum_g |\chi(g)|^2$. So $\chi$ is $0$ off the center.

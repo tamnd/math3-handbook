@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số Frobenius-Schur"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/03-fsi-indicator.md
-source_hash: "7314c4c6"
+source_hash: "174bcba3"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Mục 4.8 đã chỉ ra rằng bảng bỏ sót ánh xạ lũy thừa, tức án
 ::: definition def:fsi-indicator (Chỉ số Frobenius-Schur)
 Cho $\chi$ là một đặc trưng của $G$. Nó có **chỉ số Frobenius-Schur** là
 $$ \nu(\chi) = \frac{1}{|G|}\sum_{g \in G}\chi(g^2). $$
+:::
+
+::: lean def:fsi-indicator
 :::
 
 Với các lớp $C_1, \dots, C_r$ và $g_t \in C_t$, ta có $\nu(\chi) = \frac{1}{|G|}\sum_t |C_t|\,\chi(g_t^2)$, và $\chi(g_t^2)$ là phần tử nằm ở cột của lớp chứa $g_t^2$.

@@ -1,7 +1,7 @@
 ---
 title: "Các số octonion và nhóm G2"
 source: content/G12-lie-groups/10-compact-classification/08-ccls-g2.md
-source_hash: "3e68d9a6"
+source_hash: "d9a7ddab"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nhóm ngoại lệ nhỏ nhất có số chiều $14$. Ta có thể xây dựng 
 **Các số octonion** là không gian vectơ thực $\mathbb{O} = \mathbb{H} \times \mathbb{H}$ với tích
 $$ (a, b)(c, d) = (ac - \bar db, \; da + b\bar c) . $$ {#eq:ccls-octonion-product}
 Liên hợp của $x = (a, b)$ là $\bar x = (\bar a, -b)$, và chuẩn của nó là $N(x) = |a|^2 + |b|^2$.
+:::
+
+::: lean def:ccls-octonions
 :::
 
 Ta viết $a$ thay cho $(a, 0)$, và đặt $\ell = (0, 1)$. Khi đó $(a, b) = a + b\ell$, và @eq:ccls-octonion-product nói rằng với $a, b \in \mathbb{H}$ ta có
@@ -28,7 +31,7 @@ Từ hình vẽ, $(e_1e_2)e_4 = e_3e_4 = e_7$, nhưng $e_1(e_2e_4) = e_1e_6 = -e
 
 Một quy tắc yếu hơn vẫn còn đúng. Cho $\langle\ , \ \rangle$ là tích vô hướng thông thường trên $\mathbb{O} = \mathbb{R}^8$, nên $N(x) = \langle x, x\rangle$. Một số octonion là ảo nếu nó trực giao với $1$, tức là nếu $\bar x = -x$.
 
-::: lemma lem:ccls-octonion-rules (Các quy tắc cho các số octonion)
+::: lemma lem:ccls-octonion-rules (Các quy tắc cho các số octonion) {lean="none: thư viện này mới chỉ phát biểu phần 1, về chuẩn và liên hợp của một tích"}
 Với mọi $x, y, z \in \mathbb{O}$:
 
 1. ta có $N(xy) = N(x)N(y)$ và $\overline{xy} = \bar y\bar x$;

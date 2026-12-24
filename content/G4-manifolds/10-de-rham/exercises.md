@@ -113,3 +113,6 @@ example (f : ℝ → ℝ) (s : Set ℝ) (hs : IsOpen s) (hc : IsPreconnected s)
   sorry
 ```
 :::
+
+::: lean exr:drc-lean
+:::

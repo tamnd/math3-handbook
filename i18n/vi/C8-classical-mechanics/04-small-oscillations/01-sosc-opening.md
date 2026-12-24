@@ -1,7 +1,7 @@
 ---
 title: "Gần một vị trí cân bằng"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "ac8dd247"
+source_hash: "03134963"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,6 @@ Cho $(Q, L)$ là một hệ cơ học tự nhiên với $L = T - U$. Ma trận $
 Điểm $p \in Q$ là một vị trí cân bằng của $L = T - U$ khi và chỉ khi $p$ là một điểm tới hạn của $U$, tức là $dU(p) = 0$. Các không điểm của trường $Z$ là các điểm $(p, 0)$ với $dU(p) = 0$.
 :::
 
-::: lean prop:sosc-equilibria
-:::
-
 Bạn chứng minh điều này trong @exr:sosc-equilibria. Con lắc kép của @ex:lagm-double-pendulum có $U = -2\cos\theta_1 - \cos\theta_2$. Các điểm tới hạn có $\sin\theta_1 = \sin\theta_2 = 0$. Vậy có bốn vị trí cân bằng trên hình xuyến, với mỗi thanh hướng xuống hoặc hướng lên.
 
 ## Một cực tiểu là ổn định
@@ -27,9 +24,6 @@ Tính ổn định là một tính chất của trạng thái, nên nó nói v�
 
 ::: theorem thm:sosc-lagrange-dirichlet (Lagrange và Dirichlet)
 Nếu thế năng $U$ của một hệ cơ học tự nhiên có một cực tiểu địa phương ngặt tại $p$, thì $p$ là một vị trí cân bằng ổn định.
-:::
-
-::: lean thm:sosc-lagrange-dirichlet
 :::
 
 Đây là **định lý Lagrange-Dirichlet**. Ý tưởng là năng lượng là một [[lyapunov-function|hàm Lyapunov]] (@def:lyap-function). Lấy
@@ -56,9 +50,6 @@ $$ \dot{V} = \sum_i v^i p_i + \sum_i q^i\frac{\partial L}{\partial q^i} = 2T(q, 
 Gần $0$ có các hằng số $c, C > 0$ với $2T \ge c\lVert v\rVert^2$, và số hạng thứ hai ít nhất bằng $-C\lVert q\rVert\lVert v\rVert^2$. Số hạng thứ ba là $-q \cdot U_0q$ cộng với một sai số là $o(\lVert q\rVert^2)$. Vì $-U_0$ xác định dương, nó ít nhất bằng $c'\lVert q\rVert^2$ gần $0$ với một $c' > 0$ nào đó. Vậy có một hình cầu $B_r$ quanh $(0, 0)$, với bao đóng nằm trong miền xác định của bản đồ, sao cho $\dot{V} > 0$ trên $B_r$ trừ tại tâm.
 
 Cho $G$ là tập các điểm của $B_r$ với $V > 0$. Nó mở. Với $s > 0$ nhỏ và $x \ne 0$ bất kỳ, điểm $(sx, sx)$ nằm trong $G$, vì $V(sx, sx) = s^2\sum g_{ij}(sx)x^i x^j > 0$. Vậy mỗi hình cầu quanh $(0, 0)$ đều cắt $G$. Trên $G$ cả $V$ và $\dot{V}$ đều dương, và tại các điểm biên của $G$ trong $B_r$ ta có $V = 0$ do tính liên tục. Vậy $(0, 0)$ không ổn định.
-:::
-
-::: lean prop:sosc-maximum-unstable
 :::
 
 Con lắc kép với cả hai thanh hướng lên là không ổn định theo mệnh đề này. Tại hai vị trí cân bằng còn lại của nó, ma trận Hesse có một phần tử dương và một phần tử âm, và không kết quả nào áp dụng được. Mục 4.3 trở lại với chúng.

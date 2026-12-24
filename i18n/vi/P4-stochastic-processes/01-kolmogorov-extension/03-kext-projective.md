@@ -1,7 +1,7 @@
 ---
 title: Họ xạ ảnh
 source: content/P4-stochastic-processes/01-kolmogorov-extension/03-kext-projective.md
-source_hash: "19727540"
+source_hash: "338f69fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Hai phân phối biên của họ Gauss với hiệp phương sai $\min(s, t)$ k
 
 Để lấy mẫu $\mathcal{N}(0, K_J)$, ta phân tích $K_J = L L^{\mathsf T}$ với một ma trận tam giác dưới $L$, và lấy $LZ$ với các $Z_i$ chuẩn tắc độc lập. Đây là phần 1 của @prop:lind-gaussian-linear.
 
-::: algorithm alg:kext-gaussian-sample (Lấy mẫu một họ Gauss tại hữu hạn thời điểm)
+::: algorithm alg:kext-gaussian-sample (Lấy mẫu một họ Gauss tại hữu hạn thời điểm) {lean="none: thư viện này chưa phát biểu nhân tử Cholesky và tính đúng đắn của nó"}
 ```go file=examples/P4/projective/projective.go region=gaussian
 // CovMatrix returns the matrix K with K[i][j] = k(t[i], t[j]).
 func CovMatrix(t []float64, k func(s, u float64) float64) [][]float64 {
@@ -114,9 +114,6 @@ func GaussianSample(rng *rand.Rand, L [][]float64) []float64 {
 }
 
 ```
-:::
-
-::: lean alg:kext-gaussian-sample
 :::
 
 Với $\min(s, t)$ tại các thời điểm $1, 2, 3$, nhân tử $L$ có các hàng $(1)$, $(1, 1)$ và $(1, 1, 1)$. Vậy $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$ là bước ngẫu nhiên Gauss của phần mở đầu.

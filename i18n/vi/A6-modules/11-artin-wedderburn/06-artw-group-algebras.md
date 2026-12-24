@@ -1,7 +1,7 @@
 ---
 title: Tính đại số nhóm bằng tay
 source: content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md
-source_hash: "08890f35"
+source_hash: "57c0ea08"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Các tổng lớp $z_C = \sum_{g \in C} g$, mỗi tổng ứng với một lớp
 
 ::: proof
 Theo định lý Maschke, $\mathbb{C}[G]$ là một $\mathbb{C}$-đại số nửa đơn. Theo @cor:artw-closed, nó là $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$ với một $r$ nào đó, và $|G| = \sum n_i^2$. Tâm của $M_n(\mathbb{C})$ là $\mathbb{C} I$ (@prop:rng-matrix-center), nên tâm của tích có số chiều $r$. Đặt $x = \sum_g a_g g$. Với $h \in G$, $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. Vì $G$ sinh $\mathbb{C}[G]$, $x$ nằm trong tâm khi và chỉ khi nó giao hoán với mọi $h \in G$. Vì $G$ là một cơ sở, điều này đúng khi và chỉ khi $a_{hgh^{-1}} = a_g$ với mọi $g$ và $h$, tức là khi $g \mapsto a_g$ là hằng trên mỗi lớp liên hợp (@def:act-conjugacy-class). Các tổng lớp là một cơ sở của tập các $x$ này, nên $r$ là số lớp.
+:::
+
+::: lean thm:artw-sum-of-squares
 :::
 
 Môđun tầm thường cho một $n_i = 1$. Với $S_3$, có $3$ lớp, $6 = 1 + n_2^2 + n_3^2$ buộc phải là $1 + 1 + 4$. Các nhóm $D_4$ và $Q_8$ đều có $5$ lớp, với cỡ $1, 1, 2, 2, 2$. Khi đó $8 = 1 + n_2^2 + \dots + n_5^2$ buộc $8 = 1 + 1 + 1 + 1 + 4$, nên

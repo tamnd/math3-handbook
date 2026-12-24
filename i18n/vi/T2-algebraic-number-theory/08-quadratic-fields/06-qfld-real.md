@@ -1,7 +1,7 @@
 ---
 title: "Trường bậc hai thực"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/06-qfld-real.md
-source_hash: "e249213c"
+source_hash: "0b10741a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với $d > 0$ có vô hạn phần tử khả nghịch, và các dạng nhận g
 
 ## Các phần tử khả nghịch
 
-::: proposition prop:qfld-units (Các phần tử khả nghịch của một trường bậc hai thực)
+::: proposition prop:qfld-units (Các phần tử khả nghịch của một trường bậc hai thực) {lean="none: thư viện này chỉ có các nghiệm của phương trình Pell, không có các đơn vị của vành các số nguyên"}
 Cho $d > 0$ là một biệt thức cơ bản. Có một phần tử khả nghịch nhỏ nhất $\varepsilon > 1$ trong $\mathcal{O}_K$, và mọi phần tử khả nghịch là $\pm\varepsilon^k$ với đúng một $k \in \mathbb{Z}$. Ta có $\varepsilon = (x + y\sqrt d)/2$, trong đó $y$ là số nguyên dương nhỏ nhất mà $dy^2 - 4$ hoặc $dy^2 + 4$ là một bình phương $x^2$. Nếu cả hai đều là bình phương, điều chỉ xảy ra với $d = 5$, thì $x^2 = dy^2 - 4$.
 :::
 
@@ -20,9 +20,6 @@ Theo @thm:pell-existence có các số nguyên dương với $x^2 - dy^2 = 1$, n
 Cho $\eta > 0$ là một phần tử khả nghịch, và cho $\varepsilon^k \leq \eta < \varepsilon^{k + 1}$. Khi đó $\eta\varepsilon^{-k}$ là một phần tử khả nghịch trong khoảng $[1, \varepsilon)$, nên nó bằng $1$. Với $\eta < 0$ ta lấy $-\eta$.
 
 Theo @eq:qfld-integers, các phần tử khả nghịch $> 1$ là các số $(x + y\sqrt d)/2$ với $x, y \geq 1$ và $x^2 - dy^2 = \pm 4$. Điều kiện chẵn lẻ được thỏa mãn, vì $x^2 \equiv dy^2 \pmod 4$. Cho $\varepsilon^k = (x_k + y_k\sqrt d)/2$. Khi đó $y_{k+1} = (x_1y_k + y_1x_k)/2$. Với $x_1 \geq 2$ điều này cho $y_{k+1} > y_k$, nên $\varepsilon$ có $y$ nhỏ nhất. Nếu $x_1 = 1$ thì $dy_1^2 = 5$, nên $d = 5$ và $\varepsilon = (1 + \sqrt 5)/2$. Nếu $dy^2 + 4$ và $dy^2 - 4$ đều là bình phương thì chúng hơn kém nhau $8$, nên chúng là $9$ và $1$, và lại được $d = 5$.
-:::
-
-::: lean prop:qfld-units
 :::
 
 Kết quả này nhiều hơn @thm:pell-all-solutions, vốn chỉ xét chuẩn $1$ và chỉ xét $\mathbb{Z}[\sqrt d]$. Ta gọi $\varepsilon$ là *phần tử khả nghịch cơ bản* của $K$. Với $d = 5, 8, 12, 13$ nó là

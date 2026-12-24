@@ -10,6 +10,9 @@ On an affine scheme $\operatorname{Spec} A$ the functions on $D(f)$ are the frac
 A scheme $X$ is *quasi-compact* if every open cover of $X$ has a finite subcover. It is a **quasi-separated scheme** if the intersection of any two quasi-compact open subsets of $X$ is quasi-compact.
 :::
 
+::: lean def:schm-qcqs
+:::
+
 A scheme is quasi-compact exactly when it is a finite union of affine open sets (@exr:schm-quasi-compact). An affine scheme is quasi-separated: a quasi-compact open set of $\operatorname{Spec} A$ is a finite union of basic open sets $D(f)$, and $D(f) \cap D(g) = D(fg)$. For other schemes one finite cover is enough for a test.
 
 ::: lemma lem:schm-qs-test (A test on one cover) {lean="none: the proof is long and is left to a later pass"}
@@ -46,6 +49,9 @@ Let $X = U_1 \cup \dots \cup U_r$ with affine open sets $U_i$. The set $U_i \cap
 In @eq:schm-qcqs the injectivity is part 1: if $a|_{X_f}f^{-n} = 0$, then $f^ra = 0$ for some $r$, and $a/f^n = 0$. The surjectivity is part 2.
 :::
 
+::: lean lem:schm-qcqs
+:::
+
 Quasi-compactness cannot be dropped (@exr:schm-no-qc).
 
 ## When is a scheme affine?
@@ -64,6 +70,9 @@ Conversely, let such $f_i$ be given. *They give a cover.* Write $1 = \sum_i c_if
 *The scheme $X$ is quasi-compact and quasi-separated.* The set $X_{f_i} \cap X_{f_j}$ is the basic open set of $f_j|_{X_{f_i}}$ in the affine scheme $X_{f_i}$. So it is affine, and it is quasi-compact. Now use @lem:schm-qs-test.
 
 *The canonical map is an isomorphism.* By @eq:aff-preimage we have $u_X^{-1}(D(f_i)) = X_{f_i}$. The restriction $X_{f_i} \to D(f_i) = \operatorname{Spec} A_{f_i}$ is a morphism of affine schemes, and it belongs to the homomorphism $A_{f_i} \to \mathcal{O}_X(X_{f_i})$. By @lem:schm-qcqs this is an isomorphism of rings, so $X_{f_i} \to D(f_i)$ is an isomorphism (@cor:aff-duality). The sets $D(f_i)$ cover $\operatorname{Spec} A$, since the $f_i$ generate $A$. So $u_X$ is an isomorphism.
+:::
+
+::: lean thm:schm-affine-criterion
 :::
 
 The condition that the $f_i$ generate $A$ is needed. In the punctured plane $U$ the functions $x$ and $y$ have affine sets $U_x$ and $U_y$ that cover $U$. But $x$ and $y$ do not generate $k[x, y]$, and $U$ is not affine.

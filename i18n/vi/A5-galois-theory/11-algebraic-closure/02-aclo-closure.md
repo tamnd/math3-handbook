@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất của bao đóng đại số
 source: content/A5-galois-theory/11-algebraic-closure/02-aclo-closure.md
-source_hash: "724ce950"
+source_hash: "d1ae02dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một trường như $\mathbb{F}_p$ hay $\mathbb{F}_p(t)$ không nằm trong m�
 
 ::: definition def:aclo-closure (Bao đóng đại số)
 Cho $K$ là một trường. Một **bao đóng đại số** của $K$ là một mở rộng $L/K$ sao cho $L$ đại số trên $K$ và $L$ đóng đại số. Ta viết $\overline{K}$ cho một bao đóng đại số của $K$.
+:::
+
+::: lean def:aclo-closure
 :::
 
 Theo @prop:aclo-qbar-closed, $\overline{\mathbb{Q}}$ là một bao đóng đại số của $\mathbb{Q}$. Trường $\mathbb{C}$ là một bao đóng đại số của $\mathbb{R}$, vì $[\mathbb{C} : \mathbb{R}] = 2$, nhưng không phải của $\mathbb{Q}$, vì $\pi$ không đại số trên $\mathbb{Q}$.
@@ -36,6 +39,9 @@ Theo @prop:rquo-maximal-exists, $I$ nằm trong một iđêan tối đại $\mat
 **Bước 2: lặp lại.** Áp dụng bước 1 cho $E_1$ để được $E_2$, rồi cho $E_2$ để được $E_3$, và cứ thế. Điều này cho một xích $K \subseteq E_1 \subseteq E_2 \subseteq \cdots$ trong đó mọi đa thức bậc ít nhất 1 trên $E_n$ đều có một nghiệm trong $E_{n+1}$. Cho $E$ là hợp của xích. Nó là một trường, vì hai phần tử bất kỳ cùng nằm trong một $E_n$.
 
 **Bước 3: $E$ là một bao đóng đại số.** Mỗi $E_{n+1}$ đại số trên $E_n$, nên mỗi $E_n$ đại số trên $K$, theo @thm:fext-algebraic-tower và quy nạp. Vậy $E$ đại số trên $K$. Cho $f \in E[x]$ có bậc ít nhất 1. Hữu hạn hệ số của nó nằm trong một $E_n$ nào đó, nên $f$ có một nghiệm trong $E_{n+1} \subseteq E$. Vậy $E$ đóng đại số.
+:::
+
+::: lean thm:aclo-existence
 :::
 
 @fig:aclo-artin cho thấy bước 1 với $K = \mathbb{Q}$.
@@ -73,6 +79,9 @@ Giả sử $M \neq L$, và cho $\alpha \in L \setminus M$. Nó đại số trên
 Với khẳng định cuối, lấy $C = L'$ và cho $\sigma$ là phép bao hàm $K \to L'$. Trường $L'$ đại số trên $K$, nên phần 2 áp dụng được.
 :::
 
+::: lean thm:aclo-uniqueness
+:::
+
 Đẳng cấu trong định lý không duy nhất. Với $K = \mathbb{R}$ và $L = L' = \mathbb{C}$, cả ánh xạ đồng nhất lẫn phép liên hợp phức đều là các đẳng cấu trên $\mathbb{R}$, và $\overline{\mathbb{Q}}$ có không đếm được tự đẳng cấu trên $\mathbb{Q}$ (@exr:aclo-galois-qbar). Vì vậy $\overline{K}$ chỉ gọi tên một bao đóng đại số sai khác một đẳng cấu mà ta không cố định.
 
 Theo phần 1, mọi mở rộng đại số của $K$ đều nhúng được vào $\overline{K}$ trên $K$, nên ta có thể xem tất cả chúng là các trường con của một trường duy nhất.
@@ -93,6 +102,9 @@ Cho $\Omega$ là một bao đóng đại số của $\mathbb{F}_p$.
 1. Đa thức $x^{p^m} - x$ phân rã trên $\Omega$ và có đạo hàm $-1$, nên nó có $p^m$ nghiệm phân biệt. Chúng tạo thành một trường theo @thm:ffld-existence. Mọi trường con $F$ có $p^m$ phần tử đều thỏa mãn $a^{p^m} = a$ với mọi $a \in F$, vì $F^\times$ có cấp $p^m - 1$. Vậy $F$ chứa trong tập các nghiệm, và hai tập có cùng số phần tử.
 2. Đây là @thm:ffld-subfields áp dụng cho $\mathbb{F}_{p^n}$, vì cả hai trường đều nằm trong $\Omega$ và mỗi trường là trường con duy nhất có cỡ của nó.
 3. Theo phần 2, các trường tạo thành một xích, vì $n! \mid (n + 1)!$. Cho $\alpha \in \Omega$. Nó đại số trên $\mathbb{F}_p$ với một bậc $m$ nào đó, nên $\mathbb{F}_p(\alpha)$ có $p^m$ phần tử và bằng $\mathbb{F}_{p^m}$ theo phần 1. Vì $m \mid m!$, phần 2 cho $\alpha \in \mathbb{F}_{p^{m!}}$.
+:::
+
+::: lean prop:aclo-fpbar
 :::
 
 @fig:aclo-fpbar cho thấy xích của phần 3 và các trường con $\mathbb{F}_{p^m}$ với $m \mid 12$.

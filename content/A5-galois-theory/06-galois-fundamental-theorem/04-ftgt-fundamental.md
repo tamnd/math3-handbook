@@ -17,6 +17,9 @@ $$ \operatorname{Gal}(L/\sigma(E)) = \sigma\operatorname{Gal}(L/E)\sigma^{-1}, \
 Let $\tau \in G$. Then $\tau$ fixes every $\sigma(a)$ with $a \in E$ exactly when $\sigma^{-1}\tau\sigma$ fixes every $a \in E$, that is when $\sigma^{-1}\tau\sigma \in \operatorname{Gal}(L/E)$, that is when $\tau \in \sigma\operatorname{Gal}(L/E)\sigma^{-1}$. For the second equation, $\sigma h\sigma^{-1}$ fixes $b \in L$ exactly when $h$ fixes $\sigma^{-1}(b)$. So $b$ is fixed by all of $\sigma H\sigma^{-1}$ exactly when $\sigma^{-1}(b) \in L^H$, that is when $b \in \sigma(L^H)$.
 :::
 
+::: lean prop:ftgt-conjugate-fields
+:::
+
 So the subgroups conjugate to $\operatorname{Gal}(L/E)$ (A3, @def:hom-conjugation) belong to the fields $\sigma(E)$, the conjugate fields of $E$. Here is the theorem.
 
 ::: theorem thm:ftgt-fundamental (Fundamental theorem of Galois theory)
@@ -39,6 +42,9 @@ $$ [E : K] = \frac{[L : K]}{[L : E]} = \frac{\lvert G\rvert}{\lvert\operatorname
 Conversely, suppose $H$ is normal, and let $\sigma \in G$. By @prop:ftgt-conjugate-fields, $\sigma(E) = \sigma(L^H) = L^{\sigma H\sigma^{-1}} = L^H = E$. Let $a \in E$. By @prop:ftgt-orbit-minpoly, $m_a$ is the product of $x - \sigma(a)$ over the distinct $\sigma(a)$, and these all lie in $E$. So $m_a$ splits over $E$ with distinct roots. Hence $E/K$ is normal and separable.
 
 In either case $\sigma(E) = E$ for every $\sigma \in G$, so the restriction $\sigma|_E$ lies in $\operatorname{Gal}(E/K)$. Restriction respects composition, so it is a homomorphism $G \to \operatorname{Gal}(E/K)$. Its kernel is the set of $\sigma$ that fix $E$, which is $H$. By the first isomorphism theorem (A3, @thm:hom-first-isomorphism), the image has order $\lvert G\rvert/\lvert H\rvert = [E : K]$. Since $E/K$ is Galois, $\lvert\operatorname{Gal}(E/K)\rvert = [E : K]$ too, so restriction is onto, and $\operatorname{Gal}(E/K) \cong G/H$.
+:::
+
+::: lean thm:ftgt-fundamental
 :::
 
 The theorem turns the lattice of intermediate fields into the [[subgroup-lattice|lattice of subgroups]] of $G$ (A3, @def:cos-subgroup-lattice), turned upside down. The trivial group goes to $L$ and $G$ goes to $K$. A field of degree $d$ over $K$ goes to a subgroup of index $d$. A step of degree $d$ in a chain of fields becomes a step of index $d$ in the chain of subgroups.

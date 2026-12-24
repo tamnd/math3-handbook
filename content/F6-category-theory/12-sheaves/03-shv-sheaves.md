@@ -128,6 +128,9 @@ On a finite space a program can test every cover. The function `Covers` lists th
 6. report that $F$ is a sheaf
 :::
 
+::: lean alg:shv-check
+:::
+
 ```go file=examples/F6/sheaf/sheaf.go region=check
 seen := map[string]bool{}
 for x := 0; x < p.Size[p.Index(u)]; x++ {

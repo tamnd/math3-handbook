@@ -1,7 +1,7 @@
 ---
 title: Tính tới hạn
 source: content/P4-stochastic-processes/08-branching-processes/02-brp-criticality.md
-source_hash: "62b478c9"
+source_hash: "5e30d7cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Ta gọi một quá trình phân nhánh là **quá trình phân nhánh dưới t
 ::: lean def:brp-criticality
 :::
 
-::: theorem thm:brp-criticality (Tuyệt chủng hoặc tăng ra vô cùng)
+::: theorem thm:brp-criticality (Tuyệt chủng hoặc tăng ra vô cùng) {lean="none: thư viện này chỉ có điểm bất động nhỏ nhất, chưa có quá trình và sự tuyệt chủng của nó"}
 Cho $p_1 < 1$. Hầu chắc chắn, hoặc $Z_n = 0$ với mọi $n$ đủ lớn, hoặc $Z_n \to \infty$. Trường hợp thứ nhất có xác suất $q$. Trong trường hợp dưới tới hạn và trường hợp tới hạn, $q = 1$. Trong trường hợp trên tới hạn, $q < 1$.
 :::
 
@@ -35,9 +35,6 @@ Cho $p_1 < 1$. Hầu chắc chắn, hoặc $Z_n = 0$ với mọi $n$ đủ lớn
 Ta chứng tỏ rằng mỗi trạng thái $k \ge 1$ của xích là tạm thời. Nếu $p_0 > 0$, xích đi từ $k$ đến $0$ trong một bước với xác suất $p_0^k > 0$, và sau đó nó không bao giờ quay lại $k$. Nếu $p_0 = 0$ thì mỗi cá thể có ít nhất một con, nên các kích thước không bao giờ giảm. Xích rời $k$ trong một bước với xác suất $1 - p_1^k > 0$, và sau đó nó luôn ở trên $k$.
 
 Một trạng thái tạm thời chỉ được thăm hữu hạn lần, hầu chắc chắn (@prop:markov-returns-geometric). Lấy hợp của các biến cố ngoại lệ theo $k = 1, 2, \ldots$. Hầu chắc chắn, với mỗi $K$, xích chỉ ở trong $\{1, \ldots, K\}$ hữu hạn lần. Nếu nó không bao giờ bằng $0$ thì với mỗi $K$ ta có $Z_n > K$ với mọi $n$ đủ lớn, tức là $Z_n \to \infty$. Các khẳng định còn lại là @thm:extinction-probability của P1.
-:::
-
-::: lean thm:brp-criticality
 :::
 
 Vậy với mọi trung bình, không dòng nào sống mãi ở một kích thước vừa phải. Trong trường hợp tới hạn, kích thước trung bình bằng 1 ở mỗi thế hệ, thế mà dòng vẫn tuyệt chủng: một vài dòng lớn giữ cho trung bình bằng 1.

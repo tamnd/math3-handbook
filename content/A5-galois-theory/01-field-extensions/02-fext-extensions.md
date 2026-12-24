@@ -10,6 +10,9 @@ In each field of @sec:fext-examples a smaller field sits inside a larger one, an
 A **subfield** of a field $L$ is a subset $K$ that contains $0$ and $1$ and is closed under sums, negatives, products and inverses of nonzero elements. A **field extension** $L/K$ is a field $L$ together with a subfield $K$. We read $L/K$ as "$L$ over $K$", and we call $L$ an extension of $K$.
 :::
 
+::: lean def:fext-extension
+:::
+
 The slash is not a quotient. A subfield is a field with the operations of $L$, and every subfield of $L$ contains the prime field of $L$, a copy of $\mathbb{Q}$ or of $\mathbb{F}_p$ (A2, @sec:fld-fields). So every field is an extension of its prime field.
 
 ::: example ex:fext-extension-examples (Extensions)
@@ -30,6 +33,9 @@ Let $K$ and $L$ be fields. Every ring homomorphism $\sigma \colon K \to L$ is on
 The kernel of $\sigma$ is an ideal of $K$. A field has only the ideals $(0)$ and $K$ (A4, @sec:rng-ideals). The kernel is not $K$, since $\sigma(1) = 1 \neq 0$. So it is $(0)$, and $\sigma$ is one to one. The image is closed under sums, products and negatives. It is closed under inverses because $\sigma(a)\sigma(a^{-1}) = \sigma(1) = 1$.
 :::
 
+::: lean prop:fext-hom-injective
+:::
+
 So a homomorphism $K \to L$ makes $L$ an extension of a copy of $K$, and we treat it as an extension of $K$. The construction of A4, @thm:rquo-adjoin-root, is the main example: for an irreducible $f \in K[x]$, the field $K[x]/(f)$ is an extension of $K$ in which $f$ has a root.
 
 ## The degree
@@ -38,6 +44,9 @@ An extension $L/K$ makes $L$ a vector space over $K$: add elements of $L$, and m
 
 ::: definition def:fext-finite (Finite extension)
 An extension $L/K$ is a **finite extension** when $[L : K]$ is finite. Otherwise we write $[L : K] = \infty$, and the extension is infinite.
+:::
+
+::: lean def:fext-finite
 :::
 
 The word "finite" refers to the dimension, not to the number of elements: $\mathbb{Q}(\sqrt 2)/\mathbb{Q}$ is a finite extension of infinite fields.
@@ -58,12 +67,18 @@ $[L : K] = 1$ exactly when $L = K$.
 If $L = K$, then $\{1\}$ is a basis. If $[L : K] = 1$, then $\{1\}$ is a basis, since $1 \neq 0$ and the dimension is 1. So every element of $L$ is $c \cdot 1 = c$ with $c \in K$.
 :::
 
+::: lean prop:fext-degree-one
+:::
+
 A2 used the degree to count elements: a finite field $F$ of characteristic $p$ has $p^n$ elements, where $n = [F : \mathbb{F}_p]$ (A2, @prop:fld-finite-field-size). Chapter 5 shows that a field with $p^n$ elements exists for each prime $p$ and each $n \geq 1$.
 
 ## Intermediate fields
 
 ::: definition def:fext-intermediate (Intermediate field)
 Let $L/K$ be an extension. An **intermediate field** of $L/K$ is a subfield $E$ of $L$ with $K \subseteq E \subseteq L$. The intermediate fields, ordered by inclusion, form the **lattice of intermediate fields** of $L/K$.
+:::
+
+::: lean def:fext-intermediate
 :::
 
 The two ends $K$ and $L$ are intermediate fields. The intersection of any set of intermediate fields is again one, since each condition of @def:fext-intermediate holds in each of them. So two intermediate fields $E$ and $F$ have a largest intermediate field below both, $E \cap F$. They also have a smallest one above both, the intersection of all subfields that contain $E$ and $F$. @sec:fext-tower calls it the compositum $EF$. These two operations make the set of intermediate fields a lattice, in the sense of the [[subgroup-lattice|lattice of subgroups]] of A3 (A3, @sec:cos-lattice).

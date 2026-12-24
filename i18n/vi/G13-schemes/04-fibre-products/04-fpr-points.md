@@ -1,7 +1,7 @@
 ---
 title: "Các điểm của một tích thớ"
 source: content/G13-schemes/04-fibre-products/04-fpr-points.md
-source_hash: "42ab38b8"
+source_hash: "a2877408"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Một cấu xạ từ phổ của một trường giải thích trường hợp 
 ::: definition def:fpr-fibre (Thớ của một cấu xạ)
 Cho $f : X \to S$ là một cấu xạ và $s \in S$. **Thớ của một cấu xạ** $f$ trên $s$ là $\kappa(s)$-lược đồ
 $$ X_s = X \times_S \operatorname{Spec}\kappa(s) . $$ {#eq:fpr-fibre}
+:::
+
+::: lean def:fpr-fibre
 :::
 
 Theo @prop:fpr-points, áp dụng cho điểm duy nhất của $\operatorname{Spec}\kappa(s)$, các điểm của $X_s$ là các điểm $x \in X$ với $f(x) = s$, mỗi $x$ cho một điểm, với cùng các trường thặng dư. Phép chiếu $X_s \to X$ là một phép đồng phôi lên $f^{-1}(s)$. Để kiểm tra điều này cho tôpô, ta lấy các tập mở afin $\operatorname{Spec} R \ni s$ và $\operatorname{Spec} B \subseteq f^{-1}(\operatorname{Spec} R)$. Mảnh mở của $X_s$ trên $\operatorname{Spec} B$ là $\operatorname{Spec}(B \otimes_R \kappa(s))$, và @prop:aff-fibre áp dụng được cho nó. Vậy thớ mới chính là thớ của @sec:aff-fibres trên các mảnh afin. Nói riêng, $X_s = \varnothing$ khi và chỉ khi $s$ không nằm trong ảnh của $f$.

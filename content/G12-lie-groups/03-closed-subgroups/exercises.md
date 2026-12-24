@@ -85,3 +85,6 @@ example {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
   sorry
 ```
 :::
+
+::: lean exr:gsub-lean
+:::

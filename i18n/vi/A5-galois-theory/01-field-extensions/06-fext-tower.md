@@ -1,7 +1,7 @@
 ---
 title: Tháp và trường hợp thành
 source: content/A5-galois-theory/01-field-extensions/06-fext-tower.md
-source_hash: "49d5788b"
+source_hash: "4c245b34"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $L/K$ là một mở rộng hữu hạn.
 
 ::: proof
 1 là công thức tháp. Với 2, lấy $E = K(\alpha)$, mà bậc trên $K$ là $\deg m_{\alpha, K}$ theo @thm:fext-degree-minpoly.
+:::
+
+::: lean cor:fext-degree-divides
 :::
 
 Vậy một phần tử của một trường bậc 4 có bậc 1, 2 hoặc 4 trên $\mathbb{Q}$, không bao giờ là 3. Một trường trung gian $E$ của $\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q}$ có bậc 1, 2 hoặc 4. Bậc 1 nghĩa là $E = \mathbb{Q}$, và bậc 4 nghĩa là $E = \mathbb{Q}(\sqrt 2, \sqrt 3)$ theo công thức tháp, nên mọi trường còn lại có bậc 2, như @sec:fext-extensions đã hứa. Và một trường có bậc nguyên tố không có trường trung gian nào khác ngoài hai đầu (@exr:fext-prime-degree).
@@ -68,6 +71,9 @@ Trong cả hai ví dụ, trường ở đỉnh là trường nhỏ nhất chứa
 Cho $E$ và $F$ là các trường con của một trường $L$. **Trường hợp thành** $EF$ là trường con nhỏ nhất của $L$ chứa $E$ và $F$, tức là giao của mọi trường con như vậy.
 :::
 
+::: lean def:fext-compositum
+:::
+
 Nếu $E = K(\alpha_1, \dots, \alpha_r)$ và $F = K(\beta_1, \dots, \beta_s)$, thì $EF = K(\alpha_1, \dots, \alpha_r, \beta_1, \dots, \beta_s)$. Vậy $\mathbb{Q}(\sqrt 2)\mathbb{Q}(\sqrt 3) = \mathbb{Q}(\sqrt 2, \sqrt 3)$. Trường hợp thành phụ thuộc vào $L$: $E$ và $F$ phải nằm trong cùng một trường thì ta mới ghép chúng được. Để chặn bậc của nó, ta cần một bổ đề về miền nguyên.
 
 ::: lemma lem:fext-domain-field (Một miền nguyên hữu hạn chiều là một trường)
@@ -76,6 +82,9 @@ Cho $K$ là một trường và $R$ là một [[integral-domain|miền nguyên]]
 
 ::: proof
 Cho $r \in R$ khác không. Ánh xạ $\mu_r \colon R \to R$, $x \mapsto rx$, là $K$-tuyến tính. Nó là đơn ánh, vì trong một miền nguyên $rx = 0$ buộc $x = 0$. Một ánh xạ tuyến tính đơn ánh từ một không gian hữu hạn chiều vào chính nó là toàn ánh, nên $rx = 1$ với một $x$ nào đó.
+:::
+
+::: lean lem:fext-domain-field
 :::
 
 ::: proposition prop:fext-compositum-degree (Bậc của một trường hợp thành)
@@ -88,6 +97,9 @@ Cho $E$ và $F$ là các trường trung gian của $L/K$, với $E/K$ hữu h�
 ::: proof
 1. Cho $e_1, \dots, e_n$ là một cơ sở của $E$ trên $K$, và cho $R$ là tập các tổng $\sum_i f_ie_i$ với $f_i \in F$. Nó đóng với phép nhân, vì mỗi $e_ie_j$ nằm trong $E$ và là một tổ hợp với hệ số trong $K$ của các $e_k$. Vậy $R$ là một vành con của $L$ chứa $E$ và $F$. Nó là một miền nguyên, vì là một vành con của một trường, và nó có số chiều không quá $n$ trên $F$. Theo @lem:fext-domain-field, nó là một trường, nên $EF \subseteq R$. Bao hàm ngược lại đúng vì $EF$ là một trường chứa các $f_i$ và các $e_i$. Vậy $EF = R$ và $[EF : F] \le n$. Công thức tháp trên $F$ cho cận thứ hai.
 2. Theo 1, $[EF : K]$ hữu hạn. Theo @cor:fext-degree-divides, $[E : K]$ và $[F : K]$ chia hết $[EF : K]$. Chúng nguyên tố cùng nhau, nên tích của chúng chia hết nó, và 1 chặn nó bởi tích đó.
+:::
+
+::: lean prop:fext-compositum-degree
 :::
 
 Phần 2 lại cho bậc 6 của @ex:fext-sqrt2-cbrt3, với $E = \mathbb{Q}(\sqrt 2)$ và $F = \mathbb{Q}(\sqrt[3]{3})$. Khi các bậc không nguyên tố cùng nhau, cận có thể là ngặt.

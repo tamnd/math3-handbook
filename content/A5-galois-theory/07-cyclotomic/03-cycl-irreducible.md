@@ -8,6 +8,9 @@ A4 proved that $\Phi_p$ is irreducible for a prime $p$, by Eisenstein's criterio
 For every $n \geq 1$ the polynomial $\Phi_n$ is irreducible over $\mathbb{Q}$. So $\Phi_n$ is the minimal polynomial of each primitive $n$-th root of unity, and $[\mathbb{Q}(\zeta_n) : \mathbb{Q}] = \varphi(n)$.
 :::
 
+::: lean thm:cycl-irreducible
+:::
+
 The proof has three steps. Let $\zeta$ be a primitive $n$-th root of unity and $f$ its minimal polynomial over $\mathbb{Q}$. The first step puts $f$ in $\mathbb{Z}[x]$. The second shows that $\zeta^p$ is a root of $f$ for every prime $p \nmid n$. The third reaches every primitive root by a chain of such $p$-th powers.
 
 ::: proof

@@ -12,6 +12,9 @@ $$ R \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r) $$ {#eq:artw-product}
 for division rings $D_1, \dots, D_r$ and integers $n_i \geq 1$. Here $r$ is the number of simple left $R$-modules up to isomorphism, and the pairs $(n_i, D_i)$ are unique up to order and isomorphism of the $D_i$. Conversely, each such product is a semisimple ring.
 :::
 
+::: lean thm:artw-artin-wedderburn
+:::
+
 This is the **Artin-Wedderburn theorem**. In the picture of @fig:artw-blocks, an element of $R$ is a block diagonal matrix, and the $i$-th block has entries in $D_i$.
 
 ::: figure fig:artw-blocks {fig=a6-artw-blocks width=0.75}
@@ -47,6 +50,9 @@ Let $k$ be algebraically closed, and let $R$ be a semisimple $k$-algebra. Then $
 
 ::: proof
 Let $D$ be a division algebra of finite dimension over $k$, with $k$ in the center of $D$. For $d \in D$, the ring $k[d]$ is commutative, it has no zero divisors, and it has finite dimension over $k$. So it is a field of finite degree over $k$, and it equals $k$. Thus $d \in k$ and $D = k$. Apply this to each $D_i$ and use @eq:artw-dimension.
+:::
+
+::: lean cor:artw-closed
 :::
 
 Over $\mathbb{R}$ there is more room. The division algebras of finite dimension over $\mathbb{R}$ are $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, by a theorem of Frobenius [@frobenius1878]. So a semisimple $\mathbb{R}$-algebra is a product of rings $M_n(\mathbb{R})$, $M_n(\mathbb{C})$ and $M_n(\mathbb{H})$. @sec:artw-group-algebras shows that all three kinds occur in group algebras.

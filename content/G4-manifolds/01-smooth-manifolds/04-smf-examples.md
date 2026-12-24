@@ -16,6 +16,9 @@ Let $M$ be a smooth $n$-manifold and $W \subseteq M$ an open set. The charts $(U
 $W$ is Hausdorff and second countable as a subspace of $M$. The set $U \cap W$ is open in $U$, so $\varphi(U \cap W)$ is open in $\mathbb{R}^n$, and $\varphi$ restricts to a homeomorphism of $U \cap W$ onto it. These domains cover $W$. The transition map of two restricted charts is the restriction of a transition map of $M$ to an open set, so it is smooth.
 :::
 
+::: lean prop:smf-open-subset
+:::
+
 So each open set of $\mathbb{R}^n$ is a smooth manifold, and so is each open set of $S^2$, such as $S^2$ without its poles.
 
 A real vector space $V$ of dimension $n$ has no preferred coordinates. Each basis $\mathbf{b}_1, \dots, \mathbf{b}_n$ gives the linear isomorphism $E \colon \mathbb{R}^n \to V$, $E(\mathbf{x}) = x^1 \mathbf{b}_1 + \dots + x^n \mathbf{b}_n$. We give $V$ the topology that makes $E$ a homeomorphism, and the chart $(V, E^{-1})$. Two bases give charts whose transition map $E'^{-1} \circ E$ is linear and invertible, so smooth with a smooth inverse. So the topology and the smooth structure of $V$ do not depend on the basis. This is the standard smooth structure of $V$. An example is the space $M(m \times n, \mathbb{R})$ of real $m \times n$ matrices, a manifold of dimension $mn$ with the entries as coordinates.
@@ -54,6 +57,9 @@ for smooth charts $(U_i, \varphi_i)$ of $M_i$, form a smooth atlas of $M_1 \time
 A finite product of Hausdorff spaces is Hausdorff, and a finite product of second countable spaces is second countable: the products of the sets of countable bases form a countable basis. The product of the homeomorphisms $\varphi_i \colon U_i \to \varphi_i(U_i)$ is a homeomorphism of the open set $U_1 \times \dots \times U_k$ onto the open set $\varphi_1(U_1) \times \dots \times \varphi_k(U_k)$ of $\mathbb{R}^{n_1 + \dots + n_k}$. These domains cover the product. The transition map of two product charts is
 $$ (\psi_1 \times \dots \times \psi_k) \circ (\varphi_1 \times \dots \times \varphi_k)^{-1} = (\psi_1 \circ \varphi_1^{-1}) \times \dots \times (\psi_k \circ \varphi_k^{-1}) , $$
 and a map whose components are smooth functions of separate groups of variables is smooth.
+:::
+
+::: lean prop:smf-product
 :::
 
 The circle $S^1$ has the two stereographic charts of @sec:smf-charts, with $n = 1$. It also has angle charts. The map $\theta \mapsto (\cos\theta, \sin\theta)$ is a homeomorphism from $(0, 2\pi)$ onto $S^1 \setminus \{ (1, 0) \}$ and from $(-\pi, \pi)$ onto $S^1 \setminus \{ (-1, 0) \}$. Their inverses $\alpha_0$ and $\alpha_\pi$ are charts. On the upper half circle the transition map $\alpha_\pi \circ \alpha_0^{-1}$ is $\theta \mapsto \theta$, and on the lower half circle it is $\theta \mapsto \theta - 2\pi$. So it is smooth, and in the same way its inverse is smooth. @exr:smf-circle-charts shows that the angle charts are compatible with the stereographic charts. So all four lie in one smooth structure on $S^1$.

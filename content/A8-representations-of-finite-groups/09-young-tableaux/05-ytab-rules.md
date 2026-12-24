@@ -51,6 +51,9 @@ Let $\mu = (\mu_1, \dots, \mu_l)$ be a partition of $n$. A filling of $\lambda$ 
 Let $\lambda$ and $\mu$ be partitions of $n$. The **Kostka number** $K_{\lambda\mu}$ is the number of fillings of $\lambda$ with content $\mu$ whose rows increase weakly from left to right and whose columns increase strictly from top to bottom.
 :::
 
+::: lean def:ytab-kostka
+:::
+
 A filling with content $(1^n)$ is a filling with $1, \dots, n$, so $K_{\lambda(1^n)} = f^\lambda$. For $\lambda = (3, 1)$ and $\mu = (2, 1, 1)$, the two $1$s fill the first two boxes of the top row, and the fillings are $112|3$ and $113|2$. So $K_{(3, 1)(2, 1, 1)} = 2$.
 
 In such a filling, the entries of column $c$ increase strictly, so the entry in row $r$ is at least $r$. So the entries $\le k$ lie in the first $k$ rows, and $\mu_1 + \dots + \mu_k \le \lambda_1 + \dots + \lambda_k$. Hence $K_{\lambda\mu} \ne 0$ implies $\lambda \trianglerighteq \mu$. If $\lambda = \mu$, the entries $\le k$ fill the first $k$ rows for every $k$, so row $i$ holds only $i$, and $K_{\lambda\lambda} = 1$. The matrix of the Kostka numbers is unitriangular in the dominance order.

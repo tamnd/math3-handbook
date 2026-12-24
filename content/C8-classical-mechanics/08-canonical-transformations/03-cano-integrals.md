@@ -40,6 +40,9 @@ $$ \{M_i, q^j\} = \sum_k \varepsilon_{ijk}\,q^k , \qquad \{M_i, p_j\} = \sum_k \
 If $f$ is a smooth function of $\lvert\mathbf{q}\rvert^2$, $\lvert\mathbf{p}\rvert^2$ and $\mathbf{q} \cdot \mathbf{p}$, then $\{M_i, f\} = 0$ for $i = 1, 2, 3$. In particular $\{M_i, \lvert\mathbf{M}\rvert^2\} = 0$.
 :::
 
+::: lean prop:cano-angular-brackets
+:::
+
 You prove this in @exr:cano-angular. Written out, $\{M_1, M_2\} = M_3$, $\{M_2, M_3\} = M_1$ and $\{M_3, M_1\} = M_2$.
 
 ::: example ex:cano-angular-point (The brackets at a point)
@@ -69,6 +72,9 @@ $$ \{M_i, A_j\} = \sum_k \varepsilon_{ijk}A_k , \qquad \{A_i, A_j\} = -\frac{2H}
 On $N_-$ the six functions $M_i$, $D_i$ are integrals, they are linearly independent, and
 $$ \{M_i, M_j\} = \sum_k \varepsilon_{ijk}M_k , \quad \{M_i, D_j\} = \sum_k \varepsilon_{ijk}D_k , \quad \{D_i, D_j\} = \sum_k \varepsilon_{ijk}M_k . $$ {#eq:cano-so4}
 Their span is a Lie algebra under the bracket, and it is isomorphic to the Lie algebra $\mathfrak{so}(4)$ of the skew $4 \times 4$ matrices, the Lie algebra of $SO(4)$.
+:::
+
+::: lean prop:cano-kepler-algebra
 :::
 
 You prove this in @exr:cano-kepler-algebra. The rotations of space explain only $\mathbf{M}$. The other three integrals have no such simple source (@prop:symn-not-from-space), and so one speaks of a hidden symmetry. The combinations $\mathbf{B}^\pm = \frac12(\mathbf{M} \pm \mathbf{D})$ separate the algebra: by @eq:cano-so4

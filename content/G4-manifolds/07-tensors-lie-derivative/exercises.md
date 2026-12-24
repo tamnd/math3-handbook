@@ -123,3 +123,6 @@ example {B : Type*} [TopologicalSpace B] {F : Type*} [NormedAddCommGroup F] [Nor
   sorry
 ```
 :::
+
+::: lean exr:tlie-lean
+:::

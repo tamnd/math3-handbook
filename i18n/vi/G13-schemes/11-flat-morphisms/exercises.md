@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/11-flat-morphisms/exercises.md
-source_hash: "8ec17a6e"
+source_hash: "d00cdc6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,6 +117,9 @@ example (A B C M : Type*) [CommRing A] [CommRing B] [CommRing C] [Algebra A B] [
     [AddCommGroup M] [Module A M] [Module.Flat A M] : Module.Flat C (C ⊗[B] (B ⊗[A] M)) := by
   sorry
 ```
+:::
+
+::: lean exr:flm-lean
 :::
 
 ## Cùng trao đổi

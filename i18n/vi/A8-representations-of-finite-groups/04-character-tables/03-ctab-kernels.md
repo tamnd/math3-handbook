@@ -1,7 +1,7 @@
 ---
 title: "Hạt nhân và nhóm con chuẩn tắc"
 source: content/A8-representations-of-finite-groups/04-character-tables/03-ctab-kernels.md
-source_hash: "e230b76b"
+source_hash: "52eb4f73"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một biểu diễn $\rho$ có một hạt nhân $\ker\rho$, là một nhóm con
 
 ::: definition def:ctab-kernel (Hạt nhân của đặc trưng)
 **Hạt nhân của đặc trưng** $\chi$ của $G$ là $\ker\chi = \{g \in G : \chi(g) = \chi(1)\}$. Một đặc trưng là trung thành nếu hạt nhân của nó là $\{1\}$.
+:::
+
+::: lean def:ctab-kernel
 :::
 
 ::: proposition prop:ctab-kernel (Hạt nhân được đọc từ hàng)
@@ -26,6 +29,9 @@ Cho $\chi$ là đặc trưng của một biểu diễn $\rho$.
 2. Theo định lý Maschke, $\rho$ tương đương với tổng trực tiếp của $a_i$ bản sao của một biểu diễn $\rho_i$ có đặc trưng $\chi_i$, với mỗi $i$. Một ma trận chéo khối bằng $I$ đúng khi mỗi khối bằng $I$. Vậy $\ker\rho = \bigcap_i \ker\rho_i$, và phần 1 biến điều này thành khẳng định.
 :::
 
+::: lean prop:ctab-kernel
+:::
+
 Hàng của $\chi$ trong bảng cho thấy các lớp mà tại đó $\chi$ nhận giá trị $\chi(1)$. Hợp của các lớp này là $\ker\chi$, và tổng cỡ của chúng là $|\ker\chi|$. Với $S_4$, hàng $\chi_2 = 2, 0, 2, -1, 0$ nhận giá trị $2$ tại các lớp của $1$ và của $(1\ 2)(3\ 4)$. Vậy $\ker\chi_2$ có $1 + 3 = 4$ phần tử. Đó là nhóm Klein $V_4$.
 
 ## Đặc trưng được nâng
@@ -34,6 +40,9 @@ Cho $N$ là một nhóm con chuẩn tắc của $G$, và cho $\pi: G \to G/N$ l�
 
 ::: definition def:ctab-lift (Nâng của đặc trưng)
 **Nâng của đặc trưng** $\psi$ của $G/N$ lên $G$ là đặc trưng $\tilde{\chi} = \psi \circ \pi$, với $\tilde{\chi}(g) = \psi(gN)$.
+:::
+
+::: lean def:ctab-lift
 :::
 
 ::: proposition prop:ctab-lift (Phép nâng là một song ánh) {lean="none: chứng minh cần việc một biểu diễn của G/N là bất khả quy đúng khi phép nâng của nó lên G là bất khả quy, điều này được để lại cho một lượt sau"}

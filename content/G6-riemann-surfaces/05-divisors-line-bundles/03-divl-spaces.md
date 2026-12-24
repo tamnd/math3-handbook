@@ -131,7 +131,7 @@ func Basis(g, n int) []Monomial {
 
 For a function $f = a(x) + b(x) \, y \neq 0$ the norm $N = f \cdot (f \circ \sigma) = a^2 - b^2 h$ is a polynomial in $x$. It locates the zeros of $f$. Suppose that $a$ and $b$ have no common root, and let $r$ be a root of $N$ of multiplicity $k$. If $b(r) = 0$, then $a(r)^2 = N(r) = 0$, which is excluded. So $b(r) \neq 0$, and $f$ vanishes over $x = r$ at the point $P = (r, - a(r)/b(r))$ and nowhere else. If $h(r) \neq 0$, then $f(\sigma(P)) \neq 0$ and $x - r$ has order $1$ at $P$, so $\operatorname{ord}_P f = \operatorname{ord}_P N(x) = k$. If $h(r) = 0$, then $\sigma(P) = P$ and $x - r$ has order $2$ at $P$, so $2 \operatorname{ord}_P f = 2k$ and again $\operatorname{ord}_P f = k$. In both cases $P$ is a zero of order $k$.
 
-::: algorithm alg:divl-divisor (The divisor of a function)
+::: algorithm alg:divl-divisor (The divisor of a function) {lean="none: this library has only the orders of functions of x, not the case a + b y"}
 Input: a rational function $p/q$ on $\mathbb{P}^1$ with nonzero polynomials $p$ and $q$, or a function $a(x) + b(x) \, y \neq 0$ on $y^2 = h(x)$, where $\deg h = 2g + 1$ and $h$ has distinct roots. All coefficients are rational.
 
 Output: the divisor, as a list of points with orders.
@@ -141,9 +141,6 @@ Output: the divisor, as a list of points with orders.
 3. For each root $r$ of $G$ of multiplicity $m$: if $h(r) \neq 0$, add $m$ to the orders at both points $(r, \pm \sqrt{h(r)})$. If $h(r) = 0$, add $2m$ to the order at $(r, 0)$.
 4. For each root $r$ of $N_1 = a_1^2 - b_1^2 h$ of multiplicity $k$: add $k$ to the order at $(r, - a_1(r)/b_1(r))$.
 5. Output the points of steps 3 and 4 with their orders, and $\infty$ with the order $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$, where a zero polynomial is left out of the maximum.
-:::
-
-::: lean alg:divl-divisor
 :::
 
 The program computes the greatest common divisors and the multiplicities exactly, and only the roots numerically. For example, $f = x - 1 + y$ on $y^2 = x^5 - 1$ has the norm

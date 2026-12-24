@@ -12,6 +12,9 @@ $$ \mathbf{x}_i = R\,\mathbf{b}_i \qquad \text{for all } i, \text{ with one rota
 The vector $\mathbf{b}_i$ does not depend on the time.
 :::
 
+::: lean def:rigb-rigid-body
+:::
+
 A body with a continuous density $\rho$ on a region $D$ is treated in the same way. The sums $\sum_i m_i(\dots)$ become integrals $\int_D (\dots)\,\rho\,d\mathbf{b}$, and we write sums for both.
 
 By part 4 of @ex:lagm-spaces the configuration space is $Q = SO(3)$. The condition on the line is needed there. If all $\mathbf{b}_i$ lie on one line, a turn about this line moves no point, and different $R$ give the same position. In the other case two of the vectors $\mathbf{b}_i$ are independent, and their images determine $R$. Moreover $R \mapsto (R\mathbf{b}_i)_i$ is an embedding of the compact manifold $SO(3)$ of @thm:smf-so3. Its differential is injective, since $\mathbf{w} \times \mathbf{b}_i = \mathbf{0}$ for all $i$ needs $\mathbf{w} = \mathbf{0}$. So $Q$ has dimension $3$.
@@ -22,6 +25,9 @@ A book in the air has no fixed point. Its center of mass moves like a point of m
 
 ::: definition def:rigb-frames (Body frame and space frame)
 The **space frame** is the fixed orthonormal basis $\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ of $\mathbb{R}^3$. The **body frame** at the position $R$ is the basis $R\mathbf{e}_1, R\mathbf{e}_2, R\mathbf{e}_3$, which turns with the body. If a vector has the components $\mathbf{v}$ in the space frame, then its components in the body frame are $R^{\mathsf T}\mathbf{v}$.
+:::
+
+::: lean def:rigb-frames
 :::
 
 So a point of the body has the constant components $\mathbf{b}$ in the body frame and the moving components $\mathbf{x} = R\mathbf{b}$ in the space frame, as in @fig:rigb-frames. The matrix $R$ takes body components to space components. In this chapter a vector with the index $s$ holds space components, and $\boldsymbol{\Omega}$, $\mathbf{M}$ and $\boldsymbol{\gamma}$ hold body components.
@@ -37,6 +43,9 @@ Three angles are a common way to write down $R$.
 ::: definition def:rigb-euler-angles (Euler angles)
 The **Euler angles** $\varphi, \theta, \psi$ of a rotation are numbers with $0 \le \theta \le \pi$ and
 $$ R = R(\mathbf{e}_3, \varphi)\,R(\mathbf{e}_1, \theta)\,R(\mathbf{e}_3, \psi) . $$ {#eq:rigb-euler-angles}
+:::
+
+::: lean def:rigb-euler-angles
 :::
 
 Read from the right: turn by $\psi$ about the third axis, tilt by $\theta$ about the first axis, and turn by $\varphi$ about the third axis, always with the axes of the space frame. @fig:rigb-euler-angles shows the result. Other books use other triples of axes, so look for the formula before you use a table. The third axis of the body points in the direction
@@ -55,6 +64,9 @@ Let $C_+$ and $C_-$ be the sets of all $R \in SO(3)$ with $R\mathbf{e}_3 = \math
 A rotation that fixes $\mathbf{e}_3$ is $R(\mathbf{e}_3, \alpha)$ with one $\alpha$ modulo $2\pi$. So $C_+$ is a circle, and $C_- = R(\mathbf{e}_1, \pi)\,C_+$ is one too.
 
 Let $R \notin C_+ \cup C_-$. By @eq:rigb-axis the vector $R\mathbf{e}_3 \ne \pm\mathbf{e}_3$ determines $\theta \in (0, \pi)$, and then $\varphi$ modulo $2\pi$. The rotation $R(\mathbf{e}_1, \theta)^{\mathsf T}R(\mathbf{e}_3, \varphi)^{\mathsf T}R$ fixes $\mathbf{e}_3$, so it is $R(\mathbf{e}_3, \psi)$ with one $\psi$ modulo $2\pi$. So the smooth map is a bijection. Its differential is invertible by @eq:rigb-euler-omega below: the three columns of the coefficients of $\varphi', \theta', \psi'$ have the determinant $-\sin\theta \ne 0$. By the inverse function theorem the inverse map is smooth too.
+:::
+
+::: lean prop:rigb-euler-chart
 :::
 
 At $\theta = 0$ the rotation is $R(\mathbf{e}_3, \varphi + \psi)$, and only the sum of two angles is determined. At $\theta = \pi$ only $\varphi - \psi$ is. A body whose third axis passes near the vertical has a smooth motion with angles $\varphi$ and $\psi$ that change fast. This is a failure of the coordinates and not of the body.

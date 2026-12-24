@@ -1,7 +1,7 @@
 ---
 title: "Giá trị tuyệt đối trên một trường bất kỳ"
 source: content/T5-local-fields/01-absolute-values/02-labs-definition.md
-source_hash: "a5584144"
+source_hash: "ff1e3cab"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ta dùng các giá trị tuyệt đối của @def:padl-absolute-value: $\lvert 
 
 ::: definition def:labs-valued-field (Trường có giá trị tuyệt đối)
 Một **trường có giá trị tuyệt đối** là một trường $K$ cùng với một giá trị tuyệt đối $\lvert x \rvert$ trên $K$. Nó được gọi là phi Archimedes, Archimedes, tầm thường hoặc đầy đủ nếu giá trị tuyệt đối của nó có tính chất tương ứng. Ở đây *đầy đủ* có nghĩa là $K$ đầy đủ đối với khoảng cách $\lvert x - y \rvert$.
+:::
+
+::: lean def:labs-valued-field
 :::
 
 Một trường con của một trường có giá trị tuyệt đối là một trường có giá trị tuyệt đối với cùng giá trị tuyệt đối đó. Ngược lại, cho $\sigma \colon F \to K$ là một đồng cấu trường. Khi đó $\lvert \sigma(x) \rvert$ là một giá trị tuyệt đối trên $F$, vì $\sigma$ là đơn ánh.
@@ -39,12 +42,18 @@ Các trường $\mathbb{Q}_p$ và $\mathbb{F}_q((t))$ sẽ trở lại trong su�
 3. Theo phần 1, đặc số là $0$, nên $\mathbb{Q} \subseteq K$. Phép thử trên các số nguyên chỉ phụ thuộc vào $\mathbb{Q}$, nên hạn chế lên $\mathbb{Q}$ cũng là Archimedes, và nói riêng là không tầm thường. Theo @thm:padl-ostrowski, hạn chế này là $\lvert x \rvert_\infty^s$ với $0 < s \leq 1$. Số $s$ được xác định bởi $\lvert 2 \rvert = 2^s$.
 :::
 
+::: lean prop:labs-characteristic-p
+:::
+
 ## Các chỗ
 
 Hai giá trị tuyệt đối trên $K$ là tương đương nếu giá trị này là một lũy thừa của giá trị kia, $\lvert x \rvert_1 = \lvert x \rvert_2^s$ với một số $s > 0$ (@def:padl-place). Trong định nghĩa này không có gì cần đến một trường số.
 
 ::: definition def:labs-place (Chỗ)
 Một **chỗ của một trường** $K$ là một lớp các giá trị tuyệt đối không tầm thường tương đương với nhau trên $K$. Với một chỗ $v$, ta viết $\lvert x \rvert_v$ cho một giá trị tuyệt đối trong lớp. Khi việc chọn giá trị nào trong vô số giá trị đó là quan trọng, ta sẽ nói rõ giá trị được chọn.
+:::
+
+::: lean def:labs-place
 :::
 
 Với một trường số, đây là [[place-of-number-field|các chỗ của một trường số]]. Lớp của giá trị tuyệt đối tầm thường có một phần tử và không phải là một chỗ. Phép thử trên các số nguyên cho cùng một câu trả lời với $\lvert x \rvert$ và với $\lvert x \rvert^s$, nên có thể gọi một chỗ là phi Archimedes hoặc Archimedes.

@@ -1,7 +1,7 @@
 ---
 title: "Độ đo bất kỳ"
 source: content/N13-harmonic-analysis/01-maximal-function/05-hmx-besicovitch.md
-source_hash: "8258a983"
+source_hash: "a565f1a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ M_\mu f(x) = \sup_{r} \frac{1}{\mu(B_r(x))} \int_{B_r(x)} |f| \, d\mu , $$ {#
 
 ::: theorem thm:hmx-besicovitch (Định lý phủ Besicovitch)
 Đặt $N_n = 50^n$. Cho $A \subseteq \mathbb{R}^n$ bị chặn, và với mỗi $x \in A$ cho $\bar{B}(x)$ là một hình cầu đóng có tâm $x$ và bán kính $r(x) > 0$. Khi đó có $N_n$ họ con đếm được $\mathcal{G}_1, \dots, \mathcal{G}_{N_n}$ của các hình cầu này sao cho các hình cầu của mỗi $\mathcal{G}_i$ rời nhau, và các hình cầu của mọi $\mathcal{G}_i$ cùng nhau phủ $A$.
+:::
+
+::: lean thm:hmx-besicovitch
 :::
 
 Đây là **định lý phủ Besicovitch**. Ta chọn lần lượt từng hình cầu, mỗi lần chọn một hình gần như lớn nhất mà tâm chưa được phủ. Các hình cầu được chọn phủ $A$. Mỗi hình trong số đó gặp ít hơn $N_n$ hình cầu được chọn trước nó, nên ta có thể tô các hình cầu bằng $N_n$ màu sao cho các hình cùng màu rời nhau. Để đếm, một hình cầu có cỡ gần bằng hình cầu chọn sau được xét bằng thể tích, còn một hình lớn hơn nhiều được xét bằng góc.
@@ -95,6 +98,9 @@ Các điểm $x$ mà $\mu(B_r(x)) = 0$ với một $r > 0$ nào đó nằm trong
 *Phần 2.* Hàm $f$ thuộc $L^1_{\mathrm{loc}}(\mu)$, vì $\nu$ hữu hạn trên các tập bị chặn. Theo phần 1, chỉ cần chứng minh $\nu_s(B_r(x)) / \mu(B_r(x)) \to 0$ với $\mu$-hầu khắp $x$. Cho $Z$ là một tập Borel với $\mu(Z) = 0$ và $\nu_s(\mathbb{R}^n \setminus Z) = 0$. Cố định $\alpha, \rho > 0$, và cho $D$ là tập các $x \in B_\rho(0) \setminus Z$ mà mọi hình cầu quanh $x$ có độ đo dương và giới hạn trên của thương lớn hơn $\alpha$.
 
 Cho $\varepsilon > 0$. Độ đo $\nu_s$ hữu hạn trên các tập compact, nên nó là một độ đo Radon (@thm:rmk-regular). Vì $\nu_s(B_\rho(0) \setminus Z) = 0$, có một tập mở $U \supseteq B_\rho(0) \setminus Z$ với $\nu_s(U) < \varepsilon$. Với mỗi $x \in D$ có một hình cầu $B_r(x) \subseteq U$ với $\nu_s(B_r(x)) > \alpha \, \mu(B_r(x))$. Như trong chứng minh của @thm:hmx-radon, khi đó có một hình cầu đóng trong $U$ có tâm $x$ và cùng tính chất. @thm:hmx-besicovitch phủ $D$ bằng $N_n$ họ hình cầu rời nhau loại này. Vậy $D$ nằm trong một tập Borel có $\mu$-độ đo không quá $\frac{N_n}{\alpha} \nu_s(U) < \frac{N_n \varepsilon}{\alpha}$. Điều này đúng với mỗi $\varepsilon$, nên $D$ là một tập con của một tập có độ đo không. Cuối cùng lấy đếm được các $\alpha \to 0$ và $\rho \to \infty$.
+:::
+
+::: lean cor:hmx-differentiation
 :::
 
 ::: check chk:hmx-besicovitch

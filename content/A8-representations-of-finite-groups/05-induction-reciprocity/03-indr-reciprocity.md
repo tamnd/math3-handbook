@@ -11,6 +11,9 @@ Let $\psi$ be a class function on $H$ and $\varphi$ a class function on $G$. The
 $$ \langle \operatorname{Ind}_H^G\psi, \varphi \rangle_G = \langle \psi, \operatorname{Res}^G_H\varphi \rangle_H. $$
 :::
 
+::: lean thm:indr-frobenius-reciprocity
+:::
+
 We call this identity **Frobenius reciprocity**. It says that $\operatorname{Ind}$ and $\operatorname{Res}$ are adjoint for the inner products of class functions.
 
 ::: proof
@@ -62,6 +65,9 @@ In particular, $\operatorname{Ind}\operatorname{Res}\varphi = \varphi \cdot \ope
 
 ::: proof
 For $x, g \in G$, if $x^{-1}gx \in H$, then $\varphi(x^{-1}gx) = \varphi(g)$. So $(\psi \cdot \operatorname{Res}\varphi)^{\circ}(x^{-1}gx) = \psi^{\circ}(x^{-1}gx)\varphi(g)$ for all $x$, and this holds also when $x^{-1}gx \notin H$, since then both sides are $0$. Sum over $x$ and divide by $|H|$. The second claim is the case $\psi = 1$.
+:::
+
+::: lean prop:indr-push-pull
 :::
 
 The module form is $\operatorname{Ind}(W \otimes \operatorname{Res}V) \cong \operatorname{Ind}W \otimes V$ (@exr:indr-push-pull-modules). For example, let $H = C_2 = \{1, (1\ 2)\}$ in $S_3$, so that $\operatorname{Ind}1 = 3, 1, 0$. Then

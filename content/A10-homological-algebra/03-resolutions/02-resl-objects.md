@@ -10,10 +10,16 @@ Projective and injective modules have a definition with arrows only (@def:proj-p
 Let $\mathcal{A}$ be an abelian category. An object $P$ is a **projective object** when for each epi $g\colon B \to C$ and each $x\colon P \to C$ there is a $y\colon P \to B$ with $gy = x$. An object $I$ is an **injective object** when for each mono $f\colon A \to B$ and each $x\colon A \to I$ there is a $y\colon B \to I$ with $yf = x$.
 :::
 
+::: lean def:resl-projective-injective
+:::
+
 An injective object of $\mathcal{A}$ is a projective object of the abelian category $\mathcal{A}^{\mathrm{op}}$. So each statement on projective objects has a dual. The object $P$ is projective exactly when the left exact functor $\operatorname{Hom}(P, -)$ is exact, and $I$ is injective exactly when $\operatorname{Hom}(-, I)$ sends short exact sequences to short exact sequences (@thm:abc-hom-left-exact). A direct sum of projective objects is projective, and so is a direct summand of one. A product of injective objects is injective (@exr:resl-product). A mono $I \to B$ from an injective object splits, since $1_I$ extends to $B$, and an epi onto a projective object splits.
 
 ::: definition def:resl-enough (Enough projectives, enough injectives)
 The category $\mathcal{A}$ has **enough projectives** when every object $A$ has an epi $P \to A$ from a projective object. It has **enough injectives** when every object $A$ has a mono $A \to I$ into an injective object.
+:::
+
+::: lean def:resl-enough
 :::
 
 Modules over a ring have both: every module is a quotient of a free one, and it embeds in an injective one (@thm:injf-enough-injectives). In the category of finite abelian groups only $0$ is projective (@exr:resl-finite-groups), and by the duality $\operatorname{Hom}(-, \mathbb{Q}/\mathbb{Z})$ only $0$ is injective. @sec:resl-enough-injectives finds a category with enough injectives and too few projectives.
@@ -27,6 +33,9 @@ Let $M$ be an object of $\mathcal{A}$, read as a complex with $M$ in degree $0$.
 2. An **injective resolution** of $M$ is a complex $I$ of injective objects with $I^i = 0$ for $i < 0$, and a quasi-isomorphism $\eta\colon M \to I$.
 
 A resolution has *length* at most $n$ when its terms $P^{-i}$, or $I^i$, are $0$ for $i > n$.
+:::
+
+::: lean def:resl-resolution
 :::
 
 We write $P_n = P^{-n}$ for the terms of a projective resolution, as A6 does, and $d_n\colon P_n \to P_{n-1}$ for its maps. The morphism $\varepsilon$ is a quasi-isomorphism exactly when the sequence
@@ -52,6 +61,9 @@ Let $F\colon \mathcal{A} \to \mathcal{B}$ and $G\colon \mathcal{B} \to \mathcal{
 
 ::: proof
 Let $F$ be exact, let $J$ be injective in $\mathcal{B}$, let $f\colon A \to A'$ be mono and $x\colon A \to G(J)$. By the adjunction $x$ belongs to a morphism $x'\colon F(A) \to J$. The morphism $F(f)$ is mono, so $x' = y'F(f)$ for some $y'\colon F(A') \to J$. Let $y\colon A' \to G(J)$ belong to $y'$. The adjunction is natural in $A$, so $yf$ belongs to $y'F(f) = x'$. Hence $yf = x$. Part 2 is the dual statement.
+:::
+
+::: lean prop:resl-adjoint
 :::
 
 ::: example ex:resl-adjoints (Three uses)

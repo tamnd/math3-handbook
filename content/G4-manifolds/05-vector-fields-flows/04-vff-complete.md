@@ -8,6 +8,9 @@ The rotation of the sphere goes on for all time, while the curves of $x^2 \, \pa
 A smooth vector field $X$ on $M$ is a **complete vector field** when each of its maximal integral curves is defined on all of $\mathbb{R}$, that is, when $\mathcal{D} = \mathbb{R} \times M$.
 :::
 
+::: lean def:vff-complete
+:::
+
 The fields of $S^1$, $S^2$, $T^2$ and $S^3$ in @sec:vff-fields are complete, since we found their curves on $\mathbb{R}$. The field $x^2 \, \partial/\partial x$ on $\mathbb{R}$ is not complete. Neither is $\partial/\partial x$ on $(0, 1)$, while the same formula on $\mathbb{R}$ gives a complete field. So completeness depends on the manifold as well as on the formula.
 
 ## Fields with compact support

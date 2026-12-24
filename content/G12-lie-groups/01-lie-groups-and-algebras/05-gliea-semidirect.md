@@ -6,7 +6,7 @@ A3 built the [[semidirect-product|semidirect product]] of two abstract groups. N
 
 A motion of the plane is $x \mapsto Rx + b$ with $R \in O(2)$ and $b \in \mathbb{R}^2$. First $x \mapsto R'x + b'$ and then $x \mapsto Rx + b$ gives $x \mapsto RR'x + (b + Rb')$. The rotations act on the translations (@fig:gliea-semidirect).
 
-::: definition def:gliea-semidirect (Semidirect product of Lie groups)
+::: definition def:gliea-semidirect (Semidirect product of Lie groups) {lean="none: Mathlib has the semidirect product of groups, but not of Lie groups"}
 Let $N$ and $H$ be Lie groups. For each $h \in H$ let $\alpha_h$ be an automorphism of $N$, with $\alpha_{hh'} = \alpha_h \circ \alpha_{h'}$, such that $(h, n) \mapsto \alpha_h(n)$ is smooth. The **semidirect product of Lie groups** $N \rtimes H$ is the manifold $N \times H$ with the product
 $$ (n, h)(n', h') = \big( n \, \alpha_h(n'), \, hh' \big) . $$ {#eq:gliea-semidirect}
 :::

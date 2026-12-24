@@ -1,7 +1,7 @@
 ---
 title: Các hạng thức có kiểu tính được gì
 source: content/F7-type-theory/02-simple-types/07-stlc-expressive.md
-source_hash: "b8ae35be"
+source_hash: "4c06b93a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Các hạng thức phong cách Church chuẩn tắc đóng kiểu $N = (o \to o)
 
 ::: proof
 Một hạng thức chuẩn tắc không phải là một phép trừu tượng hóa là một phép áp dụng $y\,M_1 \cdots M_m$ với một biến $y$ ở đầu, vì một $\lambda$ ở đầu sẽ tạo ra một redex. Một hạng thức đóng không có biến tự do, nên một hạng thức chuẩn tắc đóng là một phép trừu tượng hóa, và theo @prop:stlc-generation nó là $\lambda f{:}o \to o.P$ với $f : o \to o \vdash P : o \to o$ và $P$ chuẩn tắc. Nếu $P$ không phải là một phép trừu tượng hóa, thì $P = y\,P_1 \cdots P_m$ với $y = f$, biến duy nhất trong ngữ cảnh; vì $f$ có kiểu $o \to o$ và $P$ có cùng kiểu, $m = 0$ và $P = f$. Nếu $P = \lambda x{:}o.Q$, thì $Q$ chuẩn tắc kiểu $o$ trong ngữ cảnh $f : o \to o, x : o$, và $Q$ không phải là một phép trừu tượng hóa vì $o$ không phải là một kiểu mũi tên. Vậy $Q = y\,Q_1 \cdots Q_m$. Nếu $y = x$, thì $m = 0$, vì $x$ có kiểu $o$. Nếu $y = f$, thì $m = 1$ và $Q = f\,Q_1$, với $Q_1$ cùng loại với $Q$. Bằng quy nạp theo kích thước của $Q$, $Q = f^n x$ với một $n$ nào đó, và $\lambda f{:}o \to o.\lambda x{:}o.f^n x = \overline{n}$.
+:::
+
+::: lean lem:stlc-closed-normal
 :::
 
 Hạng thức $\lambda f{:}o \to o.f$ là dạng ngắn η của $\overline{1}$, và nó không phải là một số Church. Nó đóng một vai trò ở dưới.
@@ -117,6 +120,9 @@ với mọi hạng thức đóng $M$ kiểu $N \to N$ và mọi $n \in \mathbb{N
 Cho $E$ là một hạng thức như vậy. Cho $\mathit{succ} = \lambda n{:}N.\lambda f{:}o \to o.\lambda x{:}o.f(n\,f\,x)$, hàm kế tiếp, và cho $D = \lambda n{:}N.\mathit{succ}\,(E\,n\,n)$. Khi đó $D$ đóng và $\vdash D : N \to N$. Cho $d = \ulcorner D \urcorner$. Giả thiết cho
 $$ E\,\overline{d}\,\overline{d} =_\beta D\,\overline{d} =_\beta \mathit{succ}\,(E\,\overline{d}\,\overline{d}). $$
 Hạng thức $E\,\overline{d}\,\overline{d}$ có kiểu $N$, nên theo @thm:stlc-strong-normalization và @thm:stlc-subject-reduction nó có một dạng chuẩn tắc $P$, đóng và có kiểu $N$. Theo @lem:stlc-closed-normal, $P$ là $\overline{k}$ với một $k$ nào đó hoặc $\lambda f{:}o \to o.f$. Trong trường hợp thứ nhất $\mathit{succ}\,\overline{k}$ rút gọn về $\overline{k + 1}$, và trong trường hợp thứ hai $\mathit{succ}\,(\lambda f{:}o \to o.f)$ rút gọn về $\lambda f{:}o \to o.\lambda x{:}o.f(f x) = \overline{2}$. Trong cả hai trường hợp, $P$ chuyển đổi β được thành một hạng thức chuẩn tắc khác, $\overline{k + 1}$ hoặc $\overline{2}$. Điều này mâu thuẫn với tính duy nhất của dạng chuẩn tắc, hệ quả của định lý Church-Rosser (@prop:ulc-unique-normal-form).
+:::
+
+::: lean prop:stlc-no-interpreter
 :::
 
 Trong phép tính không định kiểu một hạng thức $E$ như vậy tồn tại với một cách mã hóa tính được, vì phép tính đó tính được mọi hàm tính được. Ở đó lập luận sụp đổ. Hạng thức $E\,\overline{d}\,\overline{d}$ không nhất thiết có dạng chuẩn tắc, và phương trình $X =_\beta \mathit{succ}\,X$ có nghiệm $X = Y\,\mathit{succ}$, hạng thức không có dạng chuẩn tắc. Vậy một phép tính trong đó mọi hạng thức đều chuẩn hóa không thể thông dịch chính nó, và một phép tính thông dịch được chính nó có những hạng thức không chuẩn hóa. Lean là toàn phần theo nghĩa này, vì các định nghĩa đã kiểm tra của nó, trừ các định nghĩa `partial` và `unsafe`, phải dừng, và nhân kiểm tra của nó được viết bên ngoài Lean.

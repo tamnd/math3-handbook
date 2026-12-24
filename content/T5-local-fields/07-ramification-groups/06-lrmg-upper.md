@@ -10,6 +10,9 @@ $$ G^v = G_{\psi_{L/K}(v)} \quad (v \geq -1) , \qquad \text{so} \quad G^{\varphi
 A number $v$ is a break in the upper numbering if $G^v \neq G^{v + \varepsilon}$ for all $\varepsilon > 0$.
 :::
 
+::: lean def:lrmg-upper
+:::
+
 It is the same chain of groups with other labels. We have $G^{-1} = G$ and $G^0 = G_0$. The breaks in the upper numbering are the numbers $\varphi_{L/K}(t)$ for the breaks $t$ in the lower numbering. For $\mathbb{Q}_2(\zeta_8)$ they are $1$ and $2$, and for $\mathbb{Q}_3(\zeta_9)$ they are $0$ and $\frac{3 + 3}6 = 1$.
 
 ::: theorem thm:lrmg-upper (The upper numbering passes to quotients) {lean="none: the proof needs Herbrand's theorem, which this library has not stated yet"}

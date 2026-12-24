@@ -11,9 +11,12 @@ with $i_G(1) = \infty$. For a real number $u \geq -1$ the **ramification group**
 $$ G_u = \{\sigma \in G : i_G(\sigma) \geq u + 1\} . $$ {#eq:lrmg-group}
 :::
 
+::: lean def:lrmg-group
+:::
+
 If $i \geq -1$ is a whole number, then $G_i$ consists of the $\sigma$ with $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ for all $y \in \mathcal{O}_L$. These are the automorphisms that act as the identity on $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$. The numbers $i_G(\sigma)$ are whole, so $G_u = G_i$ for $i - 1 < u \leq i$. The real numbers $u$ give no new groups, but they are useful from @sec:lrmg-herbrand on.
 
-::: proposition prop:lrmg-lower (First properties)
+::: proposition prop:lrmg-lower (First properties) {lean="none: this library has only the chain of the ramification groups"}
 1. If $\mathcal{O}_L = \mathcal{O}_K[x]$, then $i_G(\sigma) = v_L(\sigma(x) - x)$ for each $\sigma \in G$.
 2. For $\sigma, \tau \in G$ we have $i_G(\sigma\tau) \geq \min(i_G(\sigma), i_G(\tau))$ and $i_G(\tau\sigma\tau^{-1}) = i_G(\sigma)$.
 3. The $G_i$ are normal subgroups of $G$ with $G = G_{-1} \supseteq G_0 \supseteq G_1 \supseteq \cdots$, and $G_i = 1$ for all large $i$.
@@ -42,6 +45,9 @@ The group $G_0$ is the *inertia group* of $L/K$. For number fields T2 defined th
 
 ::: definition def:lrmg-wild (Wild inertia group and breaks)
 The group $G_1$ is the **wild inertia group** of $L/K$. A real number $t \geq -1$ is a **ramification break** of $L/K$ in the lower numbering if $G_t \neq G_{t + \varepsilon}$ for all $\varepsilon > 0$.
+:::
+
+::: lean def:lrmg-wild
 :::
 
 So the breaks in the lower numbering are the whole numbers $i_G(\sigma) - 1$ with $\sigma \neq 1$. A break is the last place at which a group of the chain still has its elements. The word *jump* is also in use.

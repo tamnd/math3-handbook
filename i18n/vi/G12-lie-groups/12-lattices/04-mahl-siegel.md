@@ -1,7 +1,7 @@
 ---
 title: "Tập Siegel"
 source: content/G12-lie-groups/12-lattices/04-mahl-siegel.md
-source_hash: "6a803c1c"
+source_hash: "0f79b6b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Với $n = 2$, ta biết một tập gặp hầu mọi quỹ đạo một lần,
 ::: definition def:mahl-siegel-set (Tập Siegel)
 [[siegel-set|**Tập Siegel**]] của $SL(n, \mathbb{R})$ là tập $\mathfrak{S}$ gồm các tích $g = kan$ với $k \in K$, $a \in A$, $n \in N$ và
 $$ \frac{a_i}{a_{i + 1}} \le \frac{2}{\sqrt3} \quad (1 \le i < n) , \qquad |n_{ij}| \le \frac12 \quad (i < j) . $$ {#eq:mahl-siegel-set}
+:::
+
+::: lean def:mahl-siegel-set
 :::
 
 Các điều kiện này độc lập với nhau. Điều đó làm cho việc lấy tích phân trên $\mathfrak{S}$ trở nên dễ dàng. Xét theo cơ sở $v_1, \dots, v_n$ gồm các cột của $g$, số $a_i$ là khoảng cách từ $v_i$ đến không gian sinh bởi $v_1, \dots, v_{i - 1}$. Điều kiện thứ nhất nói rằng các khoảng cách này không giảm quá nhanh.

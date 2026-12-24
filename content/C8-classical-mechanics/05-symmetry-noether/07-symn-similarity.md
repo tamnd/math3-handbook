@@ -20,6 +20,9 @@ is a solution too. Its velocities are $c^{k/2}$ times the old ones, its energy i
 Differentiate @eq:symn-homogeneous in $\mathbf{x}_i$. This gives $c\,\partial_iU(c\mathbf{x}) = c^k\,\partial_iU(\mathbf{x})$, so $\partial_iU(\mathbf{y}(t)) = c^{k-1}\,\partial_iU(\mathbf{x}(t/\lambda))$. On the other side, $\mathbf{y}_i'' = c\lambda^{-2}\mathbf{x}_i''(t/\lambda)$, and $c\lambda^{-2} = c^{k-1}$. So $m_i\mathbf{y}_i'' = -\partial_iU(\mathbf{y})$. The velocity has the factor $c/\lambda = c^{k/2}$. The other factors follow.
 :::
 
+::: lean prop:symn-similarity
+:::
+
 This is **mechanical similarity**. If one motion is periodic with the period $T$, the similar one has the period $c^{1 - k/2}T$.
 
 | $k$ | Example | Time factor $c^{1 - k/2}$ |
@@ -49,6 +52,9 @@ Let $U$ be smooth on $Q$ and homogeneous of degree $k$. Let $\mathbf{x}(t)$ be a
 $$ 2\langle T\rangle_\tau - k\langle U\rangle_\tau \to 0 \qquad (\tau \to \infty) , $$ {#eq:symn-virial}
 and the difference is at most $C/\tau$ for a constant $C$. If $k \ne -2$, both averages have limits, and
 $$ 2\langle T\rangle = k\langle U\rangle , \qquad \langle T\rangle = \frac{k}{k + 2}E , \qquad \langle U\rangle = \frac{2}{k + 2}E . $$ {#eq:symn-virial-energy}
+:::
+
+::: lean prop:symn-virial
 :::
 
 This is the **virial theorem**. The proof is @exr:symn-virial. It looks at $G = \sum_i m_i\mathbf{x}_i \cdot \mathbf{x}_i'$, whose derivative is $2T - kU$. The average of a derivative is small when the function is bounded.

@@ -1,7 +1,7 @@
 ---
 title: Phạm trù monoidal
 source: content/F6-category-theory/10-monoidal-closed/02-mcc-monoidal.md
-source_hash: "ec6aa0b6"
+source_hash: "b7e897a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Gói `monoidal` tính tích tensor của hai ma trận bằng thuật toán sau.
 2. với $0 \le i < n$, $0 \le j < m$, $0 \le k < p$ và $0 \le l < q$
 3. | đặt $c_{i p + k, j q + l} = a_{ij} b_{kl}$
 4. trả về $C$
+:::
+
+::: lean alg:mcc-kronecker
 :::
 
 Thuật toán dùng $n m p q$ phép nhân. Gọi $e_i$ và $f_k$ là các cơ sở của đích của $A$ và $B$, còn $e'_j$ và $f'_l$ là các cơ sở của nguồn của chúng. Hàng $i p + k$ của $C$ ứng với $e_i \otimes f_k$ và cột $j q + l$ ứng với $e'_j \otimes f'_l$, nên $C$ là ma trận của $A \otimes B$ theo thứ tự Kronecker.

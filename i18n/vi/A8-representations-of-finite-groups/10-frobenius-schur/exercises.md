@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/exercises.md
-source_hash: "73aaba41"
+source_hash: "afd56f87"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ example (i : ZMod (2 * 2)) :
     orderOf (xa (n := 2) i) = 4 ∧ xa (n := 2) i ^ 2 = a 2 := by
   sorry
 ```
+:::
+
+::: lean exr:fsi-lean-quaternion
 :::
 
 ::: exercise exr:fsi-indicator-trace {level=3}
