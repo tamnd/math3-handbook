@@ -2668,6 +2668,8 @@ symbols:
     concept: sample-space
     volume: P1
     local:
+      - scope: N20/09-federer-fleming
+        meaning: 'the 2-form dx^1 \wedge dy^1 + ... + dx^k \wedge dy^k on \mathbb{C}^k'
       - meaning: the term (λx. x x)(λx. x x), which reduces only to itself
         scope: F5/05-lambda-calculus
       - scope: F5/12-kolmogorov-complexity
@@ -15368,4 +15370,16 @@ symbols:
   - latex: '\mathbf{F}_{\mathbb{Z}}(.)'
     meaning: 'the flat norm of an integral current T with integral currents only, as \mathbf{F}_{\mathbb{Z}}(T)'
     concept: flat-norm
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 9
+  - latex: 'T_y'
+    meaning: 'the slice of a normal current T over the point y by a coordinate projection, a finite signed measure'
+    concept: slice-of-current
+    volume: N20
+  - latex: 'M\nu'
+    meaning: 'the maximal function of a finite measure \nu on \mathbb{R}^m'
+    volume: N20
+  - latex: '\mathcal{I}_m(., .)'
+    meaning: 'the integral currents of dimension m with support in the ball B and with the sum of the masses of T and \partial T at most K, as \mathcal{I}_m(B, K)'
+    concept: integral-current
     volume: N20

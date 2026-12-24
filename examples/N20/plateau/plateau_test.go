@@ -250,3 +250,35 @@ func TestTwoSmallCircles(t *testing.T) {
 	near(t, "cone", 2*math.Pi*0.3*math.Hypot(0.3, 2), 3.81, 5e-3)
 	near(t, "discs", 2*math.Pi*0.09, 0.57, 5e-3)
 }
+
+// Three faces of the cube of side 2 at one corner have least mass.
+func TestThreeFaces(t *testing.T) {
+	k := 2
+	d, facet := Box(k, k, k)
+	c := make([]int, len(d))
+	inner := func(row int) int { // the sign in the boundary of the cube
+		s := 0
+		for _, z := range d[row] {
+			s += z
+		}
+		return s
+	}
+	for x := range k {
+		for y := range k {
+			for _, row := range []int{facet(0, 0, x, y), facet(1, x, 0, y), facet(2, x, y, 0)} {
+				c[row] = inner(row)
+			}
+		}
+	}
+	r := Least(d, c)
+	check(t, d, c, r)
+	if !whole(r) || r.Mass.Cmp(big.NewRat(12, 1)) != 0 {
+		t.Fatalf("mass %v", r.Mass)
+	}
+}
+
+// The hexagon in the unit circle: the area between them and both lengths.
+func TestHexagon(t *testing.T) {
+	near(t, "area", math.Pi-3*math.Sin(math.Pi/3), 0.544, 5e-4)
+	near(t, "mass", 2*math.Pi+6*2*math.Sin(math.Pi/6), 12.28, 5e-3)
+}

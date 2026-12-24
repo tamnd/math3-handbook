@@ -14101,3 +14101,73 @@
   home: N20/08-currents/08-curr-flat-norm
   prerequisites: [geometric-current, current-mass, integral-current]
   mathlib: none
+- id: deformation-theorem
+  term:
+    en: deformation theorem
+    vi: định lý biến dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/02-fefl-deformation
+  prerequisites: [normal-current, integral-current, flat-norm]
+  mathlib: none
+- id: closure-theorem-currents
+  term:
+    en: closure theorem
+    vi: định lý đóng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [integral-current, slice-of-current, bv-function-domain]
+  mathlib: none
+- id: federer-fleming-compactness
+  term:
+    en: Federer-Fleming compactness theorem
+    vi: định lý compact Federer-Fleming
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [closure-theorem-currents, deformation-theorem, flat-norm]
+  mathlib: none
+- id: mass-minimizing-current
+  term:
+    en: mass-minimizing current
+    vi: dòng cực tiểu hóa khối lượng
+  forms:
+    en: [mass-minimizing currents]
+    vi: []
+  home: N20/09-federer-fleming/07-fefl-plateau
+  prerequisites: [integral-current, current-mass]
+  mathlib: none
+- id: calibration
+  term:
+    en: calibration
+    vi: dạng định cỡ
+  forms:
+    en: [calibrations]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, closed-form, mass-minimizing-current]
+  mathlib: none
+- id: calibrated-current
+  term:
+    en: calibrated current
+    vi: dòng được định cỡ
+  forms:
+    en: [calibrated currents]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [calibration, current-mass]
+  mathlib: none
+- id: wirtinger-comass-inequality
+  term:
+    en: Wirtinger's inequality for forms
+    vi: bất đẳng thức Wirtinger cho dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, exterior-power, calibration]
+  mathlib: none

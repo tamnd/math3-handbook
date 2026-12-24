@@ -2,7 +2,7 @@
 title: Rectifiability from slices
 ---
 
-By @prop:fefl-slices-whole the slices of a rectifiable current are finite sums of points with whole multiplicities. This section proves the converse, and the converse is the engine of the chapter. It turns a statement about sets of dimension $m$ into one about points.
+By @prop:fefl-slices-whole the slices of a rectifiable current are finite sums of points with whole multiplicities. This section proves the converse. It turns a statement about sets of dimension $m$ into one about points.
 
 ::: theorem thm:fefl-rectifiable-slices (Rectifiability from slices) {lean="none: Mathlib has no currents and no rectifiable sets"}
 Let $T$ be a normal current of dimension $m \ge 1$ on $\mathbb{R}^n$ with compact support. Suppose that for each coordinate projection $\pi$ to $m$ coordinates and almost every $y \in \mathbb{R}^m$ the slice $T_y$ is a finite sum of points with whole multiplicities. Then $T$ is rectifiable.

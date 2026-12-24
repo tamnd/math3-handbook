@@ -4,7 +4,7 @@ title: Computing
 
 A computer can look for the least mass on a grid. In codimension $1$ the problem is a linear program, and its solutions have whole multiplicities. Its dual is a calibration.
 
-Take a box in $\mathbb{R}^{m+1}$ that is cut into unit cubes $s$ with facets $e$. A chain is a number for each facet. Let $D$ be the matrix with one row for each facet and one column for each cube, with $D_{es} = \pm 1$ if $e$ belongs to the boundary of $s$, with the sign of the orientation, and $0$ otherwise. Let $c$ be a chain with whole numbers. The chains with the same boundary in the box are $c + Dy$ with a vector $y$ on the cubes.
+Take a box in $\mathbb{R}^{m+1}$ that is cut into unit cubes $s$ with facets $e$. A chain is a number for each facet. Let $D$ be the matrix with one row for each facet and one column for each cube. We put $D_{es} = \pm 1$ if $e$ belongs to the boundary of $s$, with the sign of the orientation, and $0$ otherwise. Let $c$ be a chain with whole numbers. The chains with the same boundary in the box are $c + Dy$ with a vector $y$ on the cubes.
 
 ::: proposition prop:fefl-grid (Least mass on a grid) {lean="none: a statement about our grid chains, and the Go tests check it"}
 1. If $w$ is a chain with $|w_e| \le 1$ and $D^{\mathsf T} w = 0$, then $\sum_e |(c + Dy)_e| \ge \sum_e w_e c_e$ for each real $y$.
