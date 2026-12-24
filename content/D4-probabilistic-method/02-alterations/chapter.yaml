@@ -2,4 +2,4 @@ title: Alterations and deletion
 budget: 28
 concepts: [deletion-method, dominating-set, crossing-number]
 figures: [d4-altr-opening, d4-altr-ramsey-bound, d4-altr-independent, d4-altr-girth, d4-altr-dominating, d4-altr-dominating-greedy, d4-altr-crossing, d4-altr-crossing-random, d4-altr-incidences, d4-altr-codes]
-sources: [erdos1947, erdos1959, erdoshajnal1966, spencer1977, lovasz1975b, alon1990, ajtai1982, szekely1997, szemereditrotter1983, gilbert1952, bohman2009, alon2016, molloy2002, west2001, diestel2017]
+sources: [erdos1947, erdos1959, erdoshajnal1966, spencer1977, lovasz1975b, alon1990, ajtai1982, szekely1997, szemereditrotter1983, gilbert1952, bohman2009, alon2016, molloy2002, west2001, diestel2017, openai2026y]
