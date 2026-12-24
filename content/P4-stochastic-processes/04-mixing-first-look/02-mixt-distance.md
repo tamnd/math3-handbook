@@ -118,7 +118,7 @@ func MixingTime(d []float64, eps float64) int {
 
 ## Lazy chains
 
-The walk on the cycle that always moves never comes close to the uniform law if the number $n$ of states is even. At even times it is on the even states, so $d(t) \ge \frac12$ for each $t$. This is the periodicity of Chapter 2, and it has a simple cure.
+The walk on the cycle that always moves never comes close to the uniform law if the number $n$ of states is even. At even times it is on the states with the parity of its start, so $d(t) \ge \frac12$ for each $t$. This is the periodicity of Chapter 2, and it has a simple cure.
 
 ::: definition def:mixt-lazy (Lazy chain)
 A chain is a **lazy chain** if $P(x, x) \ge \frac12$ for each state $x$. The lazy version of a transition matrix $P$ is $\frac12 (P + I)$.
