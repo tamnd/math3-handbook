@@ -116,7 +116,7 @@ Two names over $\{\mathbb{1}, a, b\}$ behave in the same way if they have the sa
 :::
 
 ::: exercise exr:fnam-lean {level=2 lean=true}
-Define in Lean an inductive type `Name P` of the names over a type `P` of conditions, and the value of a name for a set `G` of conditions as an element of `ZFSet`. Prove that a name with entries $(\emptyset, p)$ for $p \in s$ has the value $\{\emptyset\}$ if $s$ meets $G$, and the value $\emptyset$ if it does not. Then check three rows of the table in Section 5.1.
+Define in Lean an inductive type `Name P` of the names over a type `P` of conditions. Define also the value of a name for a set `G` of conditions as an element of `ZFSet`. Prove that a name with entries $(\emptyset, p)$ for $p \in s$ has the value $\{\emptyset\}$ if $s$ meets $G$, and the value $\emptyset$ if it does not. Then check three rows of the table in Section 5.1.
 :::
 
 ## Talk about it
