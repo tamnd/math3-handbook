@@ -47,9 +47,9 @@ Let $T$ be a normal Suslin tree.
 ::: proof
 *Part 2.* Each $t \in T$ has two different immediate successors $t_0$ and $t_1$. They are on the same level, so they are incomparable. We show that the pairs $(t_0, t_1)$ with $t \in T$ are pairwise incompatible, as in @fig:pcar-suslin-square. Let $t \ne u$, and suppose that $(t_0, t_1)$ and $(u_0, u_1)$ are compatible. Then $t_0$ and $u_0$ are comparable, and $t_1$ and $u_1$ are comparable.
 
-*Case 1: $t$ and $u$ are incomparable.* One of $t_0, u_0$ is above the other. It is above both $t$ and $u$. So $t$ and $u$ are comparable, a contradiction.
+*Case 1: $t$ and $u$ are incomparable.* One of $t_0, u_0$ is above or equal to the other. It is above both $t$ and $u$. So $t$ and $u$ are comparable, a contradiction.
 
-*Case 2: $t <_T u$.* The nodes $t_0$ and $t_1$ are incomparable, so $u$ cannot be above or equal to both. Let $i \in \{0, 1\}$ be such that $t_i \not\le_T u$. The nodes $t_i$ and $u_i$ are comparable, and the larger one, $r$, is above $t_i$ and above $u$. So $t_i$ and $u$ are comparable, and hence $u <_T t_i$. Then $t <_T u <_T t_i$. But $t_i$ is an immediate successor of $t$, a contradiction. The case $u <_T t$ is the same with the names exchanged.
+*Case 2: $t <_T u$.* The nodes $t_0$ and $t_1$ are incomparable, so $u$ cannot be above or equal to both. Let $i \in \{0, 1\}$ be such that $t_i \not\le_T u$. The nodes $t_i$ and $u_i$ are comparable, and the larger one, $r$, is above or equal to $t_i$, and it is above $u$. So $t_i$ and $u$ are comparable, and hence $u <_T t_i$. Then $t <_T u <_T t_i$. But $t_i$ is an immediate successor of $t$, a contradiction. The case $u <_T t$ is the same with the names exchanged.
 
 So the pairs are different and form an antichain. There are $\aleph_1$ of them, since $T$ is uncountable.
 

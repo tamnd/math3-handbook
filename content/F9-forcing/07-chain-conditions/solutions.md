@@ -128,7 +128,7 @@ Each $M_n$ is a countable transitive model of ZFC with the ordinals of $M$. So t
 :::
 
 ::: solution exr:pcar-no-amalgam
-Let $D_0, D_1, \dots$ be a list of all open dense subsets of $\operatorname{Fn}(\omega, 2)$ in $M$. The list exists, since $M$ is countable. We define $c$ and $d$ on longer and longer finite sets. Let $k_0 = 0$. Suppose that $c$ and $d$ are defined below $k = k_n$.
+Let $D_0, D_1, \dots$ be a list of all open dense subsets of $\operatorname{Fn}(\omega, 2)$ in $M$. The list exists, since $M$ is countable. We define $c$ and $d$ on larger and larger finite sets. Let $k_0 = 0$. Suppose that $c$ and $d$ are defined below $k = k_n$.
 
 - Extend $c \restriction k$ to a condition in $D_n$ whose domain is an ordinal $l \ge k$. This defines $c$ below $l$. Let $d(i) = 0$ for $k \le i < l$, let $d(l) = 1$, and let $c(l) = z(n)$, where $z$ is read as a function to $2$.
 - Extend $d \restriction (l + 1)$ to a condition in $D_n$ whose domain is an ordinal $m \ge l + 1$. This defines $d$ below $m$. Let $c(i) = 0$ for $l + 1 \le i < m$, let $c(m) = 1$ and $d(m) = 0$. Let $k_{n + 1} = m + 1$.
