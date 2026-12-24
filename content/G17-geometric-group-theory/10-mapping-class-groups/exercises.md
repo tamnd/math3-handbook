@@ -47,7 +47,7 @@ Let $D$ be the unit disc with $n$ marked points $P$ in its interior. Show that $
 :::
 
 ::: exercise exr:mcgs-humphries {level=4 source=humphries1979}
-Let $g \geq 3$. Take for granted Lickorish's theorem: the twists about $a_1, \dots, a_g$, $b_1, \dots, b_g$, $c_1, \dots, c_{g-1}$ generate $\operatorname{Mod}(S_g)$, as in @fig:mcgs-chain. Here $a_i$ crosses $b_i$ once, $c_i$ crosses $a_i$ and $a_{i+1}$ once, the other pairs are disjoint, and $b_i, c_i, b_{i+1}$ together bound a pair of pants. Show that the twists about all $a_i$, all $c_i$, $b_1$ and $b_2$ are enough. *Hint:* find a product $h$ of twists about $a_i, c_i, a_{i+1}, b_{i+1}, c_{i+1}, a_{i+2}$ with $h(b_i) = b_{i+2}$.
+Let $g \geq 3$. Take for granted Lickorish's theorem: the twists about $a_1, \dots, a_g$, $b_1, \dots, b_g$, $c_1, \dots, c_{g-1}$ generate $\operatorname{Mod}(S_g)$, with $a_i, b_i$ as in @fig:mcgs-curves and $c_i$ as in @fig:mcgs-chain. The curves $b_i, c_i, b_{i+1}$ together bound a pair of pants. Show that the twists about all $a_i$, all $c_i$, $b_1$ and $b_2$ are enough. *Hint:* find a product $h$ of twists about $a_i, c_i, a_{i+1}, b_{i+1}, c_{i+1}, a_{i+2}$ with $h(b_i) = b_{i+2}$.
 :::
 
 ::: exercise exr:mcgs-growth {level=2 compute=true}

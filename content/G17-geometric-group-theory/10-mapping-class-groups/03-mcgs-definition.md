@@ -6,7 +6,7 @@ title: The mapping class group
 The **mapping class group** $\operatorname{Mod}(S)$ is the group of isotopy classes of homeomorphisms $f \colon S \to S$ that keep the orientation, fix each point of $\partial S$ and send $P$ to $P$. The isotopies run through maps of this kind. $\operatorname{PMod}(S)$ is the subgroup of the classes that fix each marked point.
 :::
 
-A map may exchange marked points, but it fixes the boundary. We write $f$ also for the class of $f$. An isotopy from $f$ to $f'$ moves $f(a)$ to $f'(a)$, so the group acts on the isotopy classes of curves, and $i(f(a), f(b)) = i(a, b)$.
+We write $f$ also for the class of $f$. An isotopy from $f$ to $f'$ moves $f(a)$ to $f'(a)$, so the group acts on the isotopy classes of curves, and $i(f(a), f(b)) = i(a, b)$.
 
 ::: lemma lem:mcgs-alexander (Alexander's trick) {lean="none: not in Mathlib"}
 Let $D$ be the unit disc in the plane, without marked points or with the marked point $0$. Then $\operatorname{Mod}(D) = 1$.
@@ -16,7 +16,7 @@ Let $D$ be the unit disc in the plane, without marked points or with the marked 
 Let $f$ fix the boundary, and in the second case also $0$. For $0 \leq s < 1$ let $f_s(x) = (1 - s) f(\frac{x}{1 - s})$ if $|x| \leq 1 - s$, and $f_s(x) = x$ if $|x| \geq 1 - s$. Let $f_1 = \mathrm{id}$. Each $f_s$ is a homeomorphism of the same kind. The family is continuous at $s = 1$, since $|f_s(x) - x| \leq 2(1 - s)$.
 :::
 
-The trick of Alexander [@alexander1923] shrinks all motion into a small disc. It also lets us recognize a class on other surfaces by its images of arcs.
+The trick of Alexander [@alexander1923] shrinks all motion into a small disc. With it we recognize classes on other surfaces by images of arcs.
 
 ::: lemma lem:mcgs-arcs (Arcs decide) {lean="none: not in Mathlib"}
 Let $e_1, \dots, e_k$ be embedded arcs in $S \setminus P$ with their ends in $\partial S$. They may have ends in common, but nothing else. Suppose that they cut $S$ into discs with at most one marked point each. Let $f$ be a homeomorphism as in @def:mcgs-group. If each $f(e_j)$ is homotopic to $e_j$ in $S \setminus P$ with fixed ends, then $f$ is isotopic to the identity.
@@ -46,7 +46,7 @@ A homeomorphism that keeps the orientation keeps algebraic intersection numbers.
 *Injective with the marked point.* Let $f(0) = 0$ and $f_* = 1$. By the first case there is an isotopy $f_t$ of $\mathbb{T}$ from $f$ to $\mathrm{id}$, which may move $0$. Then $g_t(x) = f_t(x) - f_t(0)$ is an isotopy from $f$ to $\mathrm{id}$ with $g_t(0) = 0$.
 :::
 
-In general, homotopic homeomorphisms of a closed surface are isotopic, by theorems of Baer and Epstein [@epstein1966]. For the disc without fixed boundary this fails, because a reflection is homotopic to the identity.
+In general, homotopic homeomorphisms of a closed surface are isotopic, by theorems of Baer and Epstein [@epstein1966].
 
 ## Change of coordinates
 

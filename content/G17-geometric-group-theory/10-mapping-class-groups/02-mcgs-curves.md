@@ -14,7 +14,7 @@ Curves on the surface of genus $2$. The curve $s$ separates, with a torus with o
 An **isotopy of curves** from $a$ to $a'$ is a continuous family of curves $a_s$, $0 \leq s \leq 1$, in $S'$ with $a_0 = a$ and $a_1 = a'$. If there is one, $a$ and $a'$ are isotopic. An isotopy of the surface is a continuous family of homeomorphisms $f_s \colon S \to S$ that fix each point of $\partial S$ and $P$.
 :::
 
-A homotopy may let a curve cross itself on the way. On surfaces this makes no difference. The proofs are long, and we do not give them.
+A homotopy may let a curve cross itself on the way. On surfaces this makes no difference, but we do not give the long proofs.
 
 ::: theorem thm:mcgs-homotopy-isotopy (Homotopy and isotopy, stated) {lean="none: not in Mathlib"}
 1. Two nontrivial curves that are homotopic in $S'$ are isotopic. The same holds for two embedded arcs with the same ends in $\partial S$ and with the interior in $S'$, if the ends stay fixed.
@@ -32,7 +32,7 @@ Two curves are transverse if they meet in finitely many points and cross there. 
 The **geometric intersection number** $i(a, b)$ of two curves is the smallest number of crossings of transverse curves $a'$ and $b'$ that are isotopic to $a$ and $b$.
 :::
 
-By part 3 of the theorem it is enough to move $a$. A parallel copy of $a$ shows that $i(a, a) = 0$. How do we recognize the smallest number? A *bigon* of $a$ and $b$ is a closed disc in $S$ without marked points whose boundary consists of one arc of $a$ and one arc of $b$ that meet only in their two ends (@fig:mcgs-bigon). We call $a$ and $b$ *tight* if they are transverse and have no bigon.
+By part 3 of the theorem it is enough to move $a$. A parallel copy of $a$ shows that $i(a, a) = 0$. A *bigon* of $a$ and $b$ is a closed disc in $S$ without marked points whose boundary consists of one arc of $a$ and one arc of $b$ that meet only in their two ends (@fig:mcgs-bigon). We call $a$ and $b$ *tight* if they are transverse and have no bigon.
 
 ::: figure fig:mcgs-bigon {fig=g17-mcgs-bigon width=0.95}
 Left: the curves $a$ and $b$ cross in four points, and the shaded disc is a bigon. Middle: $a$ is pushed across it, and two crossings remain. Right: the disc between the two arcs contains a marked point, so it is not a bigon.
@@ -70,7 +70,7 @@ Let $X$ be a piece of $S$ cut along a nontrivial curve $c$. Two curves that are 
 
 ## Curves on the torus
 
-Let $\mathbb{T} = \mathbb{R}^2/\mathbb{Z}^2$. We write points as columns $\binom uv$, and we draw $u$ upwards and $v$ to the right. Let $a$ be the oriented curve that goes up, and $b$ the one that goes to the right. In $H_1(\mathbb{T}) = \mathbb{Z}^2$ we have $a = \binom10$ and $b = \binom01$. For $\gcd(p, q) = 1$ a line with the direction $\binom pq$ gives a curve in $\mathbb{T}$ of slope $\frac pq$: it rises by $p$ while it runs to the right by $q$. So $a$ has slope $\frac10$ and $b$ has slope $\frac01$.
+Let $\mathbb{T} = \mathbb{R}^2/\mathbb{Z}^2$. We write points as columns $\binom uv$ and draw $u$ upwards and $v$ to the right. Let $a$ be the oriented curve that goes up, and $b$ the one that goes to the right. In $H_1(\mathbb{T}) = \mathbb{Z}^2$ we have $a = \binom10$ and $b = \binom01$. For $\gcd(p, q) = 1$ a line with the direction $\binom pq$ gives a curve in $\mathbb{T}$ of slope $\frac pq$: it rises by $p$ while it runs to the right by $q$. So $a$ has slope $\frac10$ and $b$ has slope $\frac01$.
 
 The algebraic intersection number $x \cdot y$ of two oriented transverse curves counts each crossing with $+1$ if $y$ crosses $x$ from right to left, and with $-1$ otherwise. It depends only on the homology classes, and it is bilinear with $y \cdot x = -x \cdot y$. So $b \cdot a = 1$ and
 $$ \binom pq \cdot \binom rs = qr - ps . $$ {#eq:mcgs-algebraic}

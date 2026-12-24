@@ -20,7 +20,7 @@ If the signs at $x$ and $y$ are equal, let $c$ consist of $\beta$ and an arc of 
 If the signs are opposite, $\beta$ leaves $a$ and comes back on the same side. The points $x, y$ divide $a$ into two arcs $\alpha_1, \alpha_2$. Let $c_j$ consist of $\beta$ and $\alpha_j$, pushed to this side of $a$. Then $c_j$ is disjoint from $a$, and it crosses $b$ at most $n - 2$ times. With suitable directions the classes of $c_1$ and $c_2$ in the homology of the closed surface $S_g$ have the sum $a \neq 0$. So one of them is not $0$, and this $c_j$ does not separate. By the case $n = 0$ it is connected to $a$, and by induction to $b$.
 :::
 
-To go from one surface to another we need the following theorem of Birman [@birman1969]. Its proof uses fibre sequences of groups of homeomorphisms, which we do not have here.
+To go from one surface to another we need the following theorem of Birman [@birman1969]. We do not have the tools for its proof here.
 
 ::: theorem thm:mcgs-birman (Birman's exact sequences, stated) {lean="none: not in Mathlib"}
 1. Let $S \setminus P$ have negative Euler characteristic, and let $x \in S \setminus (\partial S \cup P)$. Let $S^x$ be $S$ with the additional marked point $x$. Then the map $\operatorname{PMod}(S^x) \to \operatorname{PMod}(S)$ that forgets $x$ is onto, and its kernel is isomorphic to $\pi_1(S \setminus P, x)$. A simple loop $\gamma$ goes to $T_{\gamma_1}T_{\gamma_2}^{-1}$ or to its inverse, where $\gamma_1, \gamma_2$ are the two boundary curves of a thin annulus around $\gamma$.
@@ -45,7 +45,7 @@ A class $f$ with $f(a) = a$ that keeps the direction of $a$ can be moved to fix 
 Now let $f \in \operatorname{Mod}(S_g)$. By @lem:mcgs-connected there are curves $a = v_0, v_1, \dots, v_m = f(a)$ with $i(v_{j}, v_{j+1}) = 1$. We show by induction that $v_j = h_j(a)$ for some $h_j \in G_0$. The curve $h_j^{-1}(v_{j+1})$ crosses $a$ once. By @prop:mcgs-change there is $\varphi$ with $\varphi(a) = a$ and $\varphi(b) = h_j^{-1}(v_{j+1})$, and $\varphi \in G_0$. By @prop:mcgs-braid-relation $v_{j+1} = h_j\varphi(b) = h_j\varphi T_aT_b(a)$, so take $h_{j+1} = h_j\varphi T_aT_b$. At the end $h_m^{-1}f$ keeps $a$, so it is in $G_0$, and so is $f$.
 :::
 
-Dehn found a finite set of twists that generates the group [@dehn1938], and Lickorish, who did not know this, found one with $3g - 1$ elements [@lickorish1964]. Humphries showed that the $2g + 1$ twists of @fig:mcgs-chain are enough, and that no smaller number of twists generates $\operatorname{Mod}(S_g)$ for $g \geq 2$ [@humphries1979]. In @exr:mcgs-humphries you go from the generators of Lickorish to those of Humphries.
+Dehn found a finite set of twists that generates the group [@dehn1938], and Lickorish found one with $3g - 1$ elements [@lickorish1964]. Humphries showed that the $2g + 1$ twists of @fig:mcgs-chain are enough, and that no smaller number of twists generates $\operatorname{Mod}(S_g)$ for $g \geq 2$ [@humphries1979]. In @exr:mcgs-humphries you go from the generators of Lickorish to those of Humphries.
 
 ::: figure fig:mcgs-chain {fig=g17-mcgs-chain width=1.0}
 The $2g + 1$ curves of Humphries, here for $g = 4$. Neighbours in the chain $b_1, a_1, c_1, a_2, c_2, a_3, c_3, a_4$ cross once, and $b_2$ crosses $a_2$ once. All other pairs are disjoint.

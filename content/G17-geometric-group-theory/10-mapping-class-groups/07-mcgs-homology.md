@@ -65,7 +65,7 @@ func Twist(c []int) [][]int {
 }
 ```
 
-The tests check for $g = 2, 3$ that the matrices keep the form and satisfy the braid relation or commute, as the curves cross once or not.
+The tests check the form and the relations for $g = 2, 3$.
 
 ::: definition def:mcgs-torelli (Torelli group)
 The **Torelli group** $\mathcal{I}(S_g)$ is the kernel of $\operatorname{Mod}(S_g) \to \mathrm{Sp}(2g, \mathbb{Z})$.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Dehn studied the action of the mapping class group on curves in the 1920s and published it in 1938 [@dehn1938]. Lickorish came to twists from 3-manifolds: he needed homeomorphisms of surfaces to glue such spaces from simple pieces [@lickorish1962]. Birman's sequence comes from her study of braid groups [@birman1969].
+Dehn published his study of the mapping class group in 1938 [@dehn1938]. Lickorish came to twists from 3-manifolds: he needed homeomorphisms of surfaces to glue such spaces from simple pieces [@lickorish1962]. Birman's sequence comes from her study of braid groups [@birman1969].
 
 ## Where it goes
 
