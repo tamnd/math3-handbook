@@ -50,7 +50,7 @@ Cận @eq:kazh-margulis với $\varepsilon = \frac{1}{480}$ chỉ là $3.6 \cdot
 :::
 
 ::: figure fig:kazh-gaps {fig=g17-kazh-gaps width=0.85}
-Khe phổ theo số đỉnh, cả hai theo thang lôgarit. Khe phổ của các chu trình giảm với hệ số góc $-2$. Khe phổ của các nhóm $SL(3, \mathbb{Z}/p)$ với $p = 2, 3, 5, 7$ vẫn nằm trên đường nét đứt ở độ cao $0.0450$.
+Khe phổ theo số đỉnh, cả hai theo thang lôgarit. Khe phổ của các chu trình giảm với hệ số góc $-2$. Khe phổ của các nhóm $SL(3, \mathbb{Z}/p)$ với $p = 2, 3, 5, 7$ vẫn nằm phía trên đường nét đứt ở độ cao $0.0450$.
 :::
 
 ::: algorithm alg:kazh-gap (Khe phổ của một đồ thị Cayley)
@@ -58,7 +58,7 @@ Khe phổ theo số đỉnh, cả hai theo thang lôgarit. Khe phổ của các 
 
 1. Tìm mọi phần tử, bắt đầu từ $1$, bằng cách nhân với các phần tử sinh, và lưu danh sách các đỉnh kề của mỗi phần tử.
 2. Bắt đầu với một hàm $f$ có các giá trị ngẫu nhiên. Trừ đi trung bình cộng của nó và chia nó cho chuẩn của nó.
-3. Tính $Af$ và năng lượng $E = \langle f, (1 - A)f \rangle$. Nếu $E$ đã giảm ít hơn $\tau$ ở bước cuối cùng, trả về $E$.
+3. Tính $Af$ và năng lượng $E = \langle f, (1 - A)f \rangle$. Nếu ở bước vừa rồi $E$ giảm ít hơn $\tau$, trả về $E$.
 4. Thay $f$ bằng $\frac12(f + Af)$, chuẩn hóa nó như ở bước 2, và đi đến bước 3.
 :::
 
@@ -100,5 +100,5 @@ func Gap(next [][]int32, tolerance float64) float64 {
 ::: check chk:kazh-expanders
 1. Với những $n$ nào thì khe phổ của chu trình có $n$ đỉnh nhỏ hơn $\frac{1}{100}$?
 2. Một đồ thị có $4$ cạnh tại mỗi đỉnh có $1000$ đỉnh và khe phổ $0.1$. Có ít nhất bao nhiêu cạnh đi ra khỏi một tập gồm $500$ đỉnh?
-3. Nhóm $\mathbb{Z}$ có các thương hữu hạn $\mathbb{Z}/n$. Chứng minh của @thm:kazh-margulis không còn đúng ở chỗ nào với chúng?
+3. Nhóm $\mathbb{Z}$ có các thương hữu hạn $\mathbb{Z}/n$. Với chúng, ở chỗ nào chứng minh của @thm:kazh-margulis không còn đúng?
 :::

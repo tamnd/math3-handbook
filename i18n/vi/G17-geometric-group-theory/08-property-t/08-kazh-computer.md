@@ -104,7 +104,7 @@ func (g *Group) Certificate(eps *big.Rat, q []float64, d int64) (Element, *big.R
 
 Netzer và Thom là những người đầu tiên dùng phương pháp này. Họ tìm ra một phương trình cho $SL(3, \mathbb{Z})$ với $\varepsilon = \frac16$ cho $12$ ma trận gồm các ma trận sơ cấp và các nghịch đảo của chúng [@netzerthom2015]. Kaluba và Nowak cải thiện nó thành $\varepsilon = 0.5405$ [@kalubanowak2018].
 
-Sau đó đến lượt các nhóm mà với chúng chưa ai biết một chứng minh nào khác, các nhóm $\operatorname{Aut}(F_n)$ gồm các tự đẳng cấu của các nhóm tự do.
+Sau đó đến lượt những nhóm mà khi ấy người ta chưa biết chứng minh nào khác, đó là các nhóm $\operatorname{Aut}(F_n)$ gồm các tự đẳng cấu của các nhóm tự do.
 
 - Với $n = 5$, Kaluba, Nowak và Ozawa chứng minh bằng máy tính rằng $\operatorname{Aut}(F_5)$ có tính chất (T) [@kalubanowakozawa2019].
 - Với $n \geq 6$, Kaluba, Kielak và Nowak chứng minh điều này [@kalubakielaknowak2021]. Một phương trình, do máy tính tìm ra, cho các phương trình với mọi $n$ này.

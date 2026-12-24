@@ -66,7 +66,7 @@ $$ \varepsilon\|w\| \leq \|\pi(s)w - w\| = \|\pi(s)v - v\| \leq \delta\varepsilo
 
 Vậy nếu các phần tử của $S$ dịch chuyển $v$ ít, thì *mọi* phần tử của nhóm đều dịch chuyển $v$ ít. Trong $\mathbb{Z}$, điều này sai: $1$ dịch chuyển $f_n$ một khoảng $\sqrt{2/n}$, còn $n$ dịch chuyển nó một khoảng $\sqrt2$.
 
-Tính chất (T) cũng có thể được phát biểu mà không dùng cặp nào: mỗi biểu diễn của $G$ có các vectơ hầu bất biến đều có một vectơ bất động $\neq 0$. Điều này suy ra từ một cặp Kazhdan. Nếu không có cặp nào như vậy, thì với mỗi cặp $(S, \frac1n)$ có một biểu diễn không thỏa mãn điều kiện. Tổng trực giao của tất cả các biểu diễn này có các vectơ hầu bất biến và không có vectơ bất động $\neq 0$ nào.
+Tính chất (T) cũng có thể được phát biểu mà không dùng cặp nào: mỗi biểu diễn của $G$ có các vectơ hầu bất biến đều có một vectơ bất động $\neq 0$. Điều này suy ra từ một cặp Kazhdan. Nếu không có cặp nào như vậy, thì mỗi cặp $(S, \frac1n)$ không dùng được với một biểu diễn nào đó. Biểu diễn này có một vectơ $(S, \frac1n)$-bất biến nhưng không có vectơ bất động $\neq 0$ nào. Tổng trực giao của tất cả các biểu diễn này có các vectơ hầu bất biến và không có vectơ bất động $\neq 0$ nào.
 
 ::: check chk:kazh-pairs
 1. Với những $\varepsilon$ nào thì $(\{ 1 \}, \varepsilon)$ là một cặp Kazhdan của nhóm $\mathbb{Z}/2$? So sánh với @prop:kazh-finite.

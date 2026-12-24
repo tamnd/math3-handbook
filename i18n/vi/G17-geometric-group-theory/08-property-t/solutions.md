@@ -118,7 +118,7 @@ $$ \lambda_1 \sum_x \|\varphi(x) - m\|^2 \leq \frac1d \sum_{\{x,y\}} \|\varphi(x
 với tổng ở vế phải lấy trên các cạnh. Có $\frac{dn}{2}$ cạnh, và mỗi cạnh có độ dài không quá $b$ trong $\mathcal{H}$. Vậy vế phải không quá $\frac{nb^2}{2}$. Do đó trung bình cộng trên mọi cặp $(x, y) \in V \times V$ là
 $$ \frac{1}{n^2} \sum_{x,y} \|\varphi(x) - \varphi(y)\|^2 = \frac2n \sum_x \|\varphi(x) - m\|^2 \leq \frac{b^2}{\lambda_1} . $$
 
-Ở khoảng cách không quá $r$ từ một đỉnh, có không quá $1 + d + \dots + d^r < d^{r+1} \leq \frac n2$ đỉnh. Vậy với ít nhất một nửa mọi cặp, $d(x, y) > r$, và với các cặp này $\|\varphi(x) - \varphi(y)\| \geq ar$. Trung bình cộng ít nhất là $\frac12a^2r^2$. Do đó $\frac12a^2r^2 \leq b^2/\lambda_1$, và đây là bất đẳng thức $\frac ba \geq r\sqrt{\lambda_1/2}$.
+Ở khoảng cách không quá $r$ từ một đỉnh, có không quá $1 + d + \dots + d^r < d^{r+1} \leq \frac n2$ đỉnh. Vậy với ít nhất một nửa số cặp, $d(x, y) > r$, và với các cặp này $\|\varphi(x) - \varphi(y)\| \geq ar$. Trung bình cộng ít nhất là $\frac12a^2r^2$. Do đó $\frac12a^2r^2 \leq b^2/\lambda_1$, và đây là bất đẳng thức $\frac ba \geq r\sqrt{\lambda_1/2}$.
 
 Trong một họ đồ thị giãn nở, $\lambda_1 \geq c$ và $d$ cố định. Số $r$ lớn nhất vào khoảng $\log n/\log d$, nên tỉ số $\frac ba$ tăng ít nhất như một hằng số nhân với $\log n$. Không có số nào đủ lớn cho mọi đồ thị của họ này.
 :::
@@ -139,7 +139,7 @@ $$ E(B)\pi(g) = \pi(g)E(g^{\mathsf T}B) , \qquad \text{nên} \qquad \|E(B)\pi(g)
 
 *Bất đẳng thức.* Cho $v$ là một vectơ đơn vị mà $e_1, e_2, u, l$ dịch chuyển một khoảng không quá $\varepsilon < \frac12$, và giả sử $\mathbb{Z}^2$ không giữ cố định vectơ $\neq 0$ nào. Ta dùng $Q$ và $E_\pm = W_\pm \cap Q$ như trong bài. Cho $p_\pm = \|E(E_\pm)v\|$. Phần bù của $Q$ có độ đo không quá $\varepsilon^2$, nên
 $$ p_+^2 + p_-^2 \geq 1 - \varepsilon^2 . $$
-Cho $w = \pi(l)v - v$, nên $\|w\| \leq \varepsilon$. Vì $l^{\mathsf T} = u$, công thức trên với $B = E_+$ và với $B = u^{-1}E_-$ cho
+Đặt $w = \pi(l)v - v$. Khi đó $\|w\| \leq \varepsilon$. Vì $l^{\mathsf T} = u$, công thức trên với $B = E_+$ và với $B = u^{-1}E_-$ cho
 $$ \begin{aligned} \|E(uE_+)v\| &= \|E(E_+)(v + w)\| \geq p_+ - \|E(E_+)w\| , \\ p_- = \|E(E_-)v\| &= \|E(u^{-1}E_-)(v + w)\| \leq \|E(u^{-1}E_-)v\| + \|E(u^{-1}E_-)w\| . \end{aligned} $$
 Các tập $E_+ \subseteq W_+$ và $u^{-1}E_- \subseteq W_-$ rời nhau, nên các phần của $w$ trong chúng trực giao với nhau, và tổng các bình phương của độ dài của chúng không quá $\varepsilon^2$. Theo bất đẳng thức tam giác trong $\mathbb{R}^2$,
 $$ \big( \|E(uE_+)v\|^2 + \|E(u^{-1}E_-)v\|^2 \big)^{1/2} \geq (p_+^2 + p_-^2)^{1/2} - \varepsilon \geq \sqrt{1 - \varepsilon^2} - \varepsilon > 0 . $$
@@ -148,7 +148,7 @@ $$ 1 \geq 2\big( \sqrt{1 - \varepsilon^2} - \varepsilon \big)^2 . $$
 
 *Góc.* Cho $\varepsilon = \sin\varphi$ với $0 \leq \varphi < 30^\circ$. Khi đó $\sqrt{1 - \varepsilon^2} - \varepsilon = \cos\varphi - \sin\varphi = \sqrt2\cos(\varphi + 45^\circ)$. Bất đẳng thức nói rằng $\cos(\varphi + 45^\circ) \leq \frac12$, nên $\varphi \geq 15^\circ$.
 
-Bây giờ cho $v$ là một vectơ đơn vị $(S, \sin 15^\circ)$-bất biến. Hữu hạn phần tử của $S$ dịch chuyển nó một khoảng không quá một số $\varepsilon < \sin 15^\circ$. Vậy $\mathbb{Z}^2$ giữ cố định một vectơ $\neq 0$. Số trong [@shalom1999] là $\frac{1}{10}$.
+Bây giờ cho $v$ là một vectơ đơn vị $(S, \sin 15^\circ)$-bất biến. Vì $S$ hữu hạn, có một số $\varepsilon < \sin 15^\circ$ sao cho mỗi phần tử của $S$ dịch chuyển nó một khoảng không quá $\varepsilon$. Vậy $\mathbb{Z}^2$ giữ cố định một vectơ $\neq 0$. Số trong [@shalom1999] là $\frac{1}{10}$.
 :::
 
 ::: solution exr:kazh-frobenius
