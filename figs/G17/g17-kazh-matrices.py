@@ -36,7 +36,7 @@ def matrices(*panels):
         for a in range(3):
             for b in range(3):
                 x, y = b, 2 - a
-                shade = 0.5 if (a, b) in DARK[j] else 0.87
+                shade = 0.5 if (a, b) in DARK[j] else 0.78
                 c.path([(x, y), (x + 1, y), (x + 1, y + 1), (x, y + 1)], closed=True, color="muted", width=0.5,
                        fill=tint("accent", shade) if (a, b) in DARK[j] + LIGHT[j] else None)
                 name = "*" if (a, b) in DARK[j] + LIGHT[j] else "1" if a == b else "0"

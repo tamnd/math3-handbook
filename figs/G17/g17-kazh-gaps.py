@@ -54,7 +54,7 @@ assert abs(10**LINE - 0.0450) < 5e-5 and all(math.log10(g) > LINE for g in GAP.v
 X0, X1, Y0 = 2, 7, -13
 SLOPE = (math.log10(cycle(1e7)) - math.log10(cycle(1e2))) / 5
 assert abs(SLOPE + 2) < 1e-3
-ALT = ("A diagram with the number of the vertices from 10 to the 2 to 10 to the 7 and the gap from 10 to the minus "
+ALT = ("A diagram with the number of the vertices from 10 squared to 10 to the power 7 and the gap from 10 to the minus "
        "13 to 1. Four filled dots for p = 2, 3, 5 and 7 lie near the top, a little above a dashed horizontal line. "
        "Four circles for the cycles lie on a straight line that falls from the upper left to the lower right corner.")
 

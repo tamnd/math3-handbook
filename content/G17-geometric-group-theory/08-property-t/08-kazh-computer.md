@@ -58,7 +58,7 @@ $$ b = \frac12 \sum_g b_g(g + g^{-1} - 2) = -\frac12 \sum_g b_g(1 - g)^*(1 - g) 
 We add $\frac12\sum_g |b_g|(1 - g)^*(1 - g)$ and get a sum of squares. By the first step $R\Delta$ minus this last sum is a sum of squares too. The second statement follows at once.
 :::
 
-So a computer proof has two parts. The search may be inexact, and nobody has to trust it. The check is a finite computation with fractions: round the $\xi_i$, and compute $b$ and $R$ exactly. If $\varepsilon - R > 0$, then the group has property (T). For a finite group no semidefinite program is needed, since there $\Delta^2 - \varepsilon\Delta$ has a square root in the group ring.
+So a computer proof has two parts. The search may be inexact, and nobody has to trust it. The check is a finite computation with fractions: round the $\xi_i$, and compute $b$ and $R$ exactly. If $\varepsilon - R > 0$, then the group has property (T). For a finite group no semidefinite program is needed, since there $\Delta^2 - \varepsilon\Delta$ has a square root in the group ring if $\varepsilon$ is at most the least positive eigenvalue of $\Delta$.
 
 ::: algorithm alg:kazh-squares (A sum of squares with rounding)
 Input: a finite group with $S$, a rational $\varepsilon$ less than the least positive eigenvalue of $\Delta$, a denominator $D$. Output: an element $\xi = \xi^*$ with rational coefficients and a number $\varepsilon'$ such that $\Delta^2 - \varepsilon'\Delta$ is $\xi^*\xi$ plus a sum of squares.

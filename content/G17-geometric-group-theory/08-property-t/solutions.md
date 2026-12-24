@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:kazh-sl3
 1. If $\mathbb{Z}^2$ fixes $v$, then $\mu_v$ has the mass $\|v\|^2$ at the point $0$ and nothing elsewhere. For the eigenvector the mass is at $\theta_0$.
-2. Then only $\mu(lE_+) = \mu_{\pi(u)v}(E_+)$ is compared with $\mu(E_+)$, and there is no second disjoint image. No proof can exist: the matrices $u^k$ and $\mathbb{Z}^2$ form an infinite solvable group $G$. By the proof of @thm:kazh-amenable $\ell^2(G)$ has almost invariant vectors, but $\mathbb{Z}^2$ is infinite and fixes no function $\neq 0$ in it.
+2. Then only $\mu(lE_+) = \mu_{\pi(u)v}(E_+)$ is compared with $\mu(E_+)$, and there is no second disjoint image. No proof can exist: the matrices $u^k$ and $\mathbb{Z}^2$ form an infinite solvable group $G$. By the proof of @thm:kazh-amenable $\ell^2(G)$ has almost invariant vectors. Extended by $0$ they are almost invariant for the same elements in $\ell^2(\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z}))$. But $\mathbb{Z}^2$ is infinite and fixes no function $\neq 0$ there.
 3. The matrix is $ul$. It sends $E_+$ into $W_+$, since $l$ and $u$ map $W_+$ into itself.
 :::
 
@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:kazh-computer
 1. $\Delta = 1 - s$ and $\Delta^2 = 1 - 2s + s^2 = 2\Delta$. So $\Delta^2 - \varepsilon\Delta = (2 - \varepsilon)\Delta = \frac{2 - \varepsilon}{2}\Delta^*\Delta$. This is a sum of squares for $\varepsilon \leq 2$. For $\varepsilon > 2$ it is negative in the representation with $s \mapsto -1$.
-2. In the representation in which each $g$ acts as $1$ the element $b + R\Delta$ is the sum of the $b_g$. If the sum is negative, $b + R\Delta$ is no sum of squares. If it is positive, the formula for $b$ in the proof is false. In a correct equation all $\xi_i$ have the coefficient sum $0$.
+2. In the representation in which each $g$ acts as $1$ the element $b + R\Delta$ is the sum of the $b_g$. If the sum is negative, $b + R\Delta$ is no sum of squares. It is never positive, since it is minus the sum of the squares of the coefficient sums of the $\xi_i$. So it is $0$ only if each $\xi_i$ has the coefficient sum $0$.
 3. $R \leq 10^{-6} \cdot 4^2 \cdot 10^4 = 0.16$.
 :::
 
@@ -130,7 +130,11 @@ For $\varepsilon = \frac15$ the right side is $0.96$, a contradiction.
 :::
 
 ::: solution exr:kazh-explicit
-*Projections for Borel sets.* The real and imaginary parts of $\pi(e_1)$ and $\pi(e_2)$ are four bounded self-adjoint operators that commute. Their joint projection-valued measure on $\mathbb{R}^4$ (@thm:spub-joint) is carried by the points $(x_1, y_1, x_2, y_2)$ with $x_j^2 + y_j^2 = 1$, since $\pi(e_j)$ is unitary. These points form the torus. So there is a projection-valued measure $E$ on $\mathbb{T}^2$ with $\pi(m) = \int e(m \cdot \theta) \, dE(\theta)$. It is the only one, since $\langle E(\cdot)v, v \rangle = \mu_v$ for each $v$ by the uniqueness in @lem:kazh-measure. By @eq:kazh-transpose
+*Projections for Borel sets.* By polarization @lem:kazh-measure gives complex measures $\mu_{v,w}$ on $\mathbb{T}^2$ with $\langle \pi(m)v, w \rangle = \int e(m \cdot \theta) \, d\mu_{v,w}(\theta)$. They are the only ones, so $\mu_{v,w}$ is linear in $v$ and conjugate linear in $w$, and $\mu_{v,v} = \mu_v$ has the total mass $\|v\|^2$. Hence each bounded Borel function $f$ on $\mathbb{T}^2$ gives a bounded operator $E(f)$ with $\langle E(f)v, w \rangle = \int f \, d\mu_{v,w}$, and $E(\bar f) = E(f)^*$.
+
+We have $E(fh) = E(f)E(h)$ if $f$ and $h$ are combinations of the functions $e(m \cdot \theta)$. For fixed $h$ this says that the measures $h\mu_{v,w}$ and $\mu_{E(h)v,w}$ have the same integrals of these functions $f$. So they are equal, and the formula holds for all Borel functions $f$. Now fix such an $f$. The formula says that $f\mu_{v,w}$ and $\mu_{v,E(f)^*w}$ agree on the combinations $h$, so they are equal too, and the formula holds for all $f$ and $h$.
+
+For a Borel set $B$ let $E(B)$ be the operator of its indicator function. Then $E(B)^2 = E(B) = E(B)^*$, so $E(B)$ is an orthogonal projection, and $\|E(B)v\|^2 = \mu_v(B)$. For disjoint sets the product of the projections is $0$, so the parts of a vector in them are orthogonal. By @eq:kazh-transpose
 $$ E(B)\pi(g) = \pi(g)E(g^{\mathsf T}B) , \qquad \text{so} \qquad \|E(B)\pi(g)v\| = \|E(g^{\mathsf T}B)v\| . $$
 
 *The inequality.* Let $v$ be a unit vector that $e_1, e_2, u, l$ move by at most $\varepsilon < \frac12$, and suppose that $\mathbb{Z}^2$ fixes no vector $\neq 0$. We use $Q$ and $E_\pm = W_\pm \cap Q$ as in the text. Let $p_\pm = \|E(E_\pm)v\|$. The complement of $Q$ has at most the measure $\varepsilon^2$, so

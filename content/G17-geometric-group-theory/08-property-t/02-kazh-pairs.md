@@ -25,7 +25,7 @@ We do not ask that $S$ generates $G$. This will follow.
 ::: example ex:kazh-cyclic (A cyclic group of order $5$)
 Let $1 \in \mathbb{Z}/5$ act on $\mathbb{C}$ as the multiplication by $\zeta = e^{2\pi i/5}$. It moves each unit vector by $|\zeta - 1| = 2 \sin\frac\pi5 = 1.1756$ (@fig:kazh-pair). An arbitrary representation $\pi$ of $\mathbb{Z}/5$ is an orthogonal sum of eigenspaces of the operator $\pi(1)$, for the eigenvalues $\zeta^j$. If no vector $\neq 0$ is fixed, then the eigenvalue $1$ does not occur, and $\|\pi(1)v - v\|^2 = \sum_j |\zeta^j - 1|^2 \|v_j\|^2$ for the parts $v_j$ of $v$. So $(\{ 1 \}, 2\sin\frac\pi5)$ is a Kazhdan pair, and no larger number is possible for this set.
 
-For $\mathbb{Z}/m$ the same generator gives $2 \sin\frac{\pi}{m}$, and this goes to $0$ as $m$ grows. If we use all elements of the group, a larger number is possible.
+For $\mathbb{Z}/m$ the same generator gives $2 \sin\frac{\pi}{m}$, and this goes to $0$ as $m$ grows. For $m \geq 4$ a larger number is possible if we use all elements of the group.
 :::
 
 ::: figure fig:kazh-pair {fig=g17-kazh-pair width=0.62}

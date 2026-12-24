@@ -17,7 +17,7 @@ Let $S$ be a finite symmetric set that generates $G$, with $1 \notin S$. Suppose
 $$ \varepsilon = \sqrt{2\Big( 2 - \frac{1}{\lambda_1} \Big)} . $$ {#eq:kazh-zuk-constant}
 :::
 
-This is **Żuk's criterion**. With the number $\frac{2}{\sqrt3}(2 - \frac{1}{\lambda_1})$, which is smaller, it is in [@zuk2003]. The form with @eq:kazh-zuk-constant is in [@bekka2008, Theorem 5.6.1]. The proof needs a lemma that we use again in Section 8.8.
+This is **Żuk's criterion**. With the number $\frac{2}{\sqrt3}(2 - \frac{1}{\lambda_1})$, which is not larger, it is in [@zuk2003]. The form with @eq:kazh-zuk-constant is in [@bekka2008, Theorem 5.6.1]. The proof needs a lemma that we use again in Section 8.8.
 
 ::: lemma lem:kazh-gap (From an inequality to a gap)
 Let $T$ be a bounded self-adjoint operator on $\mathcal{H}$ with $\langle Tv, v \rangle \geq 0$ for all $v$, and let $c > 0$. If $\|Tv\|^2 \geq c\,\langle Tv, v \rangle$ for all $v$, then
@@ -80,9 +80,9 @@ So $x_j^{-1}$ is joined to $x_{j+1}$, $x_{j+2}$ and $x_{j+4}$, once each (@fig:k
 
 Let $B$ be the $7 \times 7$ matrix with the entry $1$ for a point on a line and $0$ elsewhere. Then $BB^{\mathsf T}$ has the entries $3$ on the diagonal and $1$ elsewhere. Its eigenvalues are $9$, once, and $2$, six times. Now $A$ is $\frac13$ of the matrix with the blocks $B$ and $B^{\mathsf T}$ beside the diagonal. Its eigenvalues are the square roots of the eigenvalues of $\frac19BB^{\mathsf T}$, with both signs: $\pm 1$ and $\pm\frac{\sqrt2}{3}$. The graph is connected, and
 $$ \lambda_1 = 1 - \frac{\sqrt2}{3} = 0.5286 > \frac12 , \qquad \varepsilon = \sqrt{2\Big( 2 - \frac{1}{\lambda_1} \Big)} = 0.4652 . $$
-So $G$ has property (T). By @ex:catz-seven it is infinite. This is our first infinite group with the property.
+So $G$ has property (T). By @ex:catz-seven in Chapter 9 it is infinite. This is our first infinite group with the property.
 
-@cor:kazh-abelian says that the abelianization is finite. In $\mathbb{Z}^7$ the relations span the rows of a circulant matrix with the determinant $24$, and $G/[G, G] \cong (\mathbb{Z}/2)^3 \times \mathbb{Z}/3$.
+@cor:kazh-abelian says that the abelianization is finite. In $\mathbb{Z}^7$ the relations are the rows of a circulant matrix with the determinant $24$, and $G/[G, G] \cong (\mathbb{Z}/2)^3 \times \mathbb{Z}/3$.
 :::
 
 ::: figure fig:kazh-heawood {fig=g17-kazh-heawood width=0.8}

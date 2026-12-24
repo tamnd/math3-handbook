@@ -8,7 +8,7 @@ Kazhdan defined the property in 1967 and used it to show that many lattices are 
 
 Carter and Keller proved bounded generation for $SL(n, \mathbb{Z})$ with $n \geq 3$ [@carterkeller1983]. Burger found explicit constants for the pair of $SL(2, \mathbb{Z})$ and the lattice $\mathbb{Z}^2$ [@burger1991], and Shalom joined the two results to a direct proof for $SL(n, \mathbb{Z})$ [@shalom1999]. The criterion with the link graph is in Żuk's paper [@zuk2003].
 
-Ozawa's equation appeared online in 2014 [@ozawa2016], and soon Netzer and Thom solved it for $SL(3, \mathbb{Z})$ by computer [@netzerthom2015]. Section 8.8 tells the rest of the story up to 2026.
+Ozawa's equation appeared as a preprint in December 2013 [@ozawa2016], and soon Netzer and Thom solved it for $SL(3, \mathbb{Z})$ by computer [@netzerthom2015]. Section 8.8 tells the rest of the story up to 2026.
 
 ## Where it goes
 

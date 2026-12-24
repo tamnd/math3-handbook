@@ -21,7 +21,7 @@ Let $V$ be the set of the vertices and $f = 1_F - \frac{|F|}{|V|}$. This functio
 Now let $G$ be a group with the finite set $S$ of generators, and let $N$ be a normal subgroup of finite index. Let $\Gamma(G/N)$ be the graph with the vertex set $G/N$ in which each $s \in S$ gives an edge from $x$ to $xs$ for each $x$. So each vertex has $2|S|$ edges, also if some generators become equal in $G/N$.
 
 ::: theorem thm:kazh-margulis (Margulis)
-Let $(S, \varepsilon)$ be a Kazhdan pair of $G$. For each normal subgroup $N$ of finite index
+Let $(S, \varepsilon)$ be a Kazhdan pair of $G$. For each normal subgroup $N \neq G$ of finite index
 $$ \lambda_1(\Gamma(G/N)) \geq \frac{\varepsilon^2}{2|S|} . $$ {#eq:kazh-margulis}
 So if $G$ has normal subgroups $N_1, N_2, \dots$ of finite index and the index goes to infinity, then the graphs $\Gamma(G/N_i)$ form an expander family.
 :::
