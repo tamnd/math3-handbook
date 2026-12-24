@@ -18,7 +18,7 @@ The elements of the new set can depend on the choice too. So the first part of a
 
 ## All names over the empty name
 
-How many sets can we describe with the empty name alone? The possible entries are $(\emptyset, \mathbb{1})$, $(\emptyset, a)$ and $(\emptyset, b)$. So there are $2^3 = 8$ names. The value of each of them is $\emptyset$ or $\{\emptyset\}$. It is $\{\emptyset\}$ if at least one entry counts. Write $0 = \emptyset$ and $1 = \{\emptyset\}$.
+How many names have only the empty name in their entries? The possible entries are $(\emptyset, \mathbb{1})$, $(\emptyset, a)$ and $(\emptyset, b)$. So there are $2^3 = 8$ names. The value of each of them is $\emptyset$ or $\{\emptyset\}$. It is $\{\emptyset\}$ if at least one entry counts. Write $0 = \emptyset$ and $1 = \{\emptyset\}$.
 
 | name | value for $G_a$ | value for $G_b$ |
 |---|---|---|
