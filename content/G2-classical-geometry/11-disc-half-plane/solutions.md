@@ -60,7 +60,7 @@ $d(i, 2i) = \ln 2$. For the second, $\cosh d = 1 + 4/2 = 3$, so $d = \ln(3 + 2\s
 :::
 
 ::: solution exr:pdh-cross-ratio-conjugate
-Write $\iota(z) = M(\overline{z})$ with a Möbius map $M$. The cross ratio is a quotient of products of differences, so the conjugation $z \mapsto \overline{z}$ changes it into its conjugate, and $M$ keeps it (@prop:pdh-three-points). If one point is $\infty$, use the formula of @lem:pmap-cross-ratio-coordinates with the factors of $\infty$ left out, and the same argument holds.
+Write $\iota(z) = M(\overline{z})$ with a Möbius map $M$. The cross ratio is a quotient of products of differences, so the conjugation $z \mapsto \overline{z}$ changes it into its conjugate, and $M$ keeps it (@thm:pmap-cross-ratio-invariant). If one point is $\infty$, use the formula of @lem:pmap-cross-ratio-coordinates with the factors of $\infty$ left out, and the same argument holds.
 :::
 
 ::: solution exr:pdh-half-turn

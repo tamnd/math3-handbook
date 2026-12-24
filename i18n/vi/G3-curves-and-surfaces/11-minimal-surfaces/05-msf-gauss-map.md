@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ Gauss của một mặt cực tiểu"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/05-msf-gauss-map.md
-source_hash: "a3860a3f"
+source_hash: "37cd43e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ $$ \iint_{D_R} K \, dA = -\int_0^{2\pi} \!\! \int_0^R \frac{4 r}{(1 + r^2)^2} \,
 Theo @eq:msf-normal, $N$ ánh xạ đường tròn $r = R$ lên đường tròn ở độ cao $(R^2 - 1)/(R^2 + 1)$ trên mặt cầu, và đĩa $D_R$ lên chỏm cầu bên dưới nó. Theo @ex:ffm-cap chỏm cầu này có diện tích $2\pi \big( 1 + (R^2 - 1)/(R^2 + 1) \big) = 4\pi R^2/(1 + R^2)$.
 :::
 
-Vậy độ cong toàn phần của đĩa bằng âm diện tích ảnh Gauss của nó, như @thm:gcv-area-ratio dự đoán cho một ánh xạ Gauss đảo ngược định hướng. Một mảnh của mặt và ảnh của nó được vẽ trong @fig:msf-gauss-map. Toàn bộ mặt Enneper có độ cong toàn phần $-4\pi$, bằng diện tích của mặt cầu. Năm 1964 Osserman chứng minh rằng một mặt cực tiểu đầy đủ có độ cong toàn phần hữu hạn thì có độ cong toàn phần $-4\pi m$ với một số nguyên $m \ge 0$. Ông cũng chứng minh rằng ánh xạ Gauss của nó, đọc trong một bản đồ chiếu nổi, là một hàm hữu tỉ bậc $m$ [@osserman1964].
+Vậy độ cong toàn phần của đĩa bằng âm diện tích ảnh Gauss của nó, như @thm:gcv-area-ratio dự đoán cho một ánh xạ Gauss đảo ngược định hướng. Một mảnh của mặt và ảnh của nó được vẽ trong @fig:msf-gauss-map. Toàn bộ mặt Enneper có độ cong toàn phần $-4\pi$, bằng âm diện tích của mặt cầu. Năm 1964 Osserman chứng minh rằng một mặt cực tiểu đầy đủ có độ cong toàn phần hữu hạn thì có độ cong toàn phần $-4\pi m$ với một số nguyên $m \ge 0$. Ông cũng chứng minh rằng ánh xạ Gauss của nó, đọc trong một bản đồ chiếu nổi, là một hàm hữu tỉ bậc $m$ [@osserman1964].
 
 ::: figure fig:msf-gauss-map {fig=g3-msf-gauss-map width=1.0}
 Trái: mặt Enneper với $r \le 1.2$ trong bản đồ của @ex:msf-enneper-data, cùng các đường tròn $r = 0.4$, $0.8$, $1.2$ và sáu tia. Phải: ảnh qua ánh xạ Gauss, một chỏm của mặt cầu. Các đường tròn và các tia đi tới các vĩ tuyến và các kinh tuyến, và chúng vẫn cắt nhau theo góc vuông.
