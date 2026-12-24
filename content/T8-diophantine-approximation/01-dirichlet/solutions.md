@@ -60,7 +60,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:dgeo-sqrt2-sqrt5
-The errors for $q = 1, 3, 5, 12, 17$ are $0.4142\ldots$, $0.2917\ldots$, $0.1803\ldots$, $0.1671\ldots$ and $0.0416\ldots$. Each other $q \leq 50$ has an error that is not smaller than all errors before it. So these five are the best denominators. For $q = 17$ we have $17\sqrt2 = 24.041\ldots$ and $17\sqrt5 = 38.013\ldots$, and the fractions are $\frac{24}{17}$ and $\frac{38}{17}$.
+The errors for $q = 1, 3, 5, 12, 17$ are $0.4142\ldots$, $0.2917\ldots$, $0.1803\ldots$, $0.1671\ldots$ and $0.0416\ldots$. For each other $q \leq 50$ some error before it is at most as large. So these five are the best denominators. For $q = 17$ we have $17\sqrt2 = 24.041\ldots$ and $17\sqrt5 = 38.013\ldots$, and the fractions are $\frac{24}{17}$ and $\frac{38}{17}$.
 :::
 
 ::: solution exr:dgeo-ellipse

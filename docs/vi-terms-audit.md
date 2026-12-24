@@ -4757,6 +4757,12 @@ Words that need a choice:
 | Hermite's theorem; Lindemann's theorem; Liouville's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$; định lý Liouville về xấp xỉ. The theorems of T2 and N5 with the same names keep their full names |
 | conjecture; open problem; heuristic argument | giả thuyết; bài toán mở; lập luận kinh nghiệm |
 | milestone (of the volume); stated without proof | cột mốc; được phát biểu mà không chứng minh |
+| best denominator; common denominator; error (of a denominator) | mẫu số tốt nhất; mẫu số chung; sai số |
+| lattice point; integer relation | điểm dàn; hệ thức nguyên |
+| minimal vectors; to attain (a minimum); i-th minimum | các vectơ đạt cực tiểu; đạt; cực tiểu liên tiếp thứ $i$ |
+| exponent of approximation; target (of Kronecker's theorem); to come near | số mũ xấp xỉ; điểm đích; đến gần, never hội tụ for a set of multiples |
+| size-reduced; Lovász condition; swap, exchange (in LLL) | rút gọn độ dài; điều kiện Lovász; bước đổi chỗ |
+| stacked bases; flag; octahedron; half axis | các cơ sở xếp chồng; cờ; khối tám mặt; bán trục |
 
 Terms that the plan homes, by chapter:
 
