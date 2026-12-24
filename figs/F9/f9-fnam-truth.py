@@ -22,7 +22,7 @@ assert forces(P) and PATH.startswith(P) and not forces(P[:-1])
 
 ALT = ("The binary tree of the sequences of 0 and 1 down to length 5, with the condition 1 at the top. Three subtrees are "
        "shaded. A thick coloured path G goes from the top to the bottom. It enters the middle shaded subtree at its top "
-       "node p and stays in it. The shaded subtree of p has the label: p forces phi.")
+       "node p and stays in it. Below each shaded subtree are the words: forces phi.")
 
 
 def place(s):
@@ -34,9 +34,11 @@ def place(s):
 def truth(c):
     for r in ROOTS:
         x, y = place(r)
-        l, b = place(r + "0" * (DEPTH - len(r)))
-        c.polygon([(x, y + 0.2), (2 * x - l + 0.14, b - 0.2), (l - 0.14, b - 0.2)], color="accent", width=0.5,
+        left = [place(r + "0" * k) for k in range(DEPTH - len(r) + 1)]
+        side = [(u - 0.06, v + 0.1) for u, v in left] + [(left[-1][0] - 0.06, left[-1][1] - 0.14)]
+        c.polygon(side + [(2 * x - u, v) for u, v in reversed(side)], color="accent", width=0.5,
                   fill=tint("accent", 0.85))
+        c.label((x, side[-1][1]), r"\text{forces } \varphi", pos="below", size="footnotesize", gap=4)
     for s in NODES[1:]:
         on = PATH.startswith(s)
         c.segment(place(s[:-1]), place(s), color="accent" if on else "muted", width=1.8 if on else 0.5)
@@ -47,6 +49,4 @@ def truth(c):
     x, y = place(P)
     c.point((x, y), r=2.8, color="accent")
     c.label((x, y), "p", pos="right", size="footnotesize", gap=6)
-    c.label(place(PATH), "G", pos="below", size="footnotesize", color="accent", gap=9)
-    x, y = place("10")
-    c.label((x + 0.25, y + 0.1), r"\text{forces } \varphi", pos="above right", size="footnotesize", gap=3)
+    c.label((-1.0, -0.31), "G", pos="above left", size="footnotesize", color="accent", gap=5)

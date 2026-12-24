@@ -14,7 +14,7 @@ Let $\dot{c}$ be the name of the new set $c \subseteq \omega$, and let $\varphi(
 *Plan of the proof.* By @thm:fnam-extension, $M[G]$ is countable and transitive. So @prop:absm-axiom-tests tells us for each axiom which set must be in $M[G]$. A set is in $M[G]$ as soon as we give a name for it in $M$. For most axioms the name is made of entries with the condition $\mathbb{1}$, and it may have a value that is too large. Separation, which we prove early, then cuts it down. @fig:fnam-comprehension shows the name for separation. The conditions at its entries are found with the forcing relation.
 
 ::: figure fig:fnam-comprehension {fig=f9-fnam-comprehension width=0.8}
-The name for the subset that a formula $\varphi$ picks from $\{\sigma_G, \rho_G, \pi_G\}$. Each row is a name from the domain. The coloured part of a row is the set of the conditions that force "the value of this name is in $\tau_G$ and has the property $\varphi$". The entries of the new name are the pairs of a row and a condition in its coloured part. The generic filter meets the coloured parts of the first and the third row, so the subset has the elements $\sigma_G$ and $\pi_G$.
+The name for the subset $B$ that a formula $\varphi$ picks from $\{\sigma_G, \rho_G, \pi_G\}$. Each row is a name from the domain. The coloured part of a row is the set of the conditions that force "the value of this name is in $\tau_G$ and has the property $\varphi$". The entries of the new name are the pairs of a row and a condition in its coloured part. The generic filter meets the coloured parts of the first and the third row, so $B$ has the elements $\sigma_G$ and $\pi_G$.
 :::
 
 ::: proof

@@ -26,4 +26,4 @@ def extension(c):
     c.point(NEW, r=2.2, color="accent")
     c.label(NEW, "G", pos="above", size="footnotesize", color="accent", gap=4)
     c.arrow((1.7, 0.7), (0.06, 0.95), color="muted", width=0.6)
-    c.text((2.35, 0.65), "ordinals", size="scriptsize")
+    c.text((2.12, 0.65), "ordinals", size="scriptsize")

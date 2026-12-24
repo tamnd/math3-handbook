@@ -7,7 +7,7 @@ HALF, HEIGHT = 1.0, 1.5
 assert all(b - a > 2 * HALF for a, b in zip(X, X[1:]))           # the three parts have nothing in common
 
 ALT = ("The condition 1 at the top, with lines down to three conditions q_0, q_1 and q_2. Below each of them is a shaded "
-       "triangle, and the three triangles do not meet. In the triangles are the labels pi = nu_q0, pi = nu_q1 and "
+       "triangle, and the three triangles do not meet. Below them are the labels pi = nu_q0, pi = nu_q1 and "
        "pi = nu_q2. A coloured path G goes from the top through q_1 down into the middle triangle.")
 
 
