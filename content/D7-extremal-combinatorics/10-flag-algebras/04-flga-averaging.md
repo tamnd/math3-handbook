@@ -113,7 +113,7 @@ For part 2 let $G$ be the graph of the edges of the first color, and let $d(v)$ 
 $$ \binom n3 - \frac12 \sum_v d(v) (n - 1 - d(v)) \ge \binom n3 - \frac{n (n-1)^2}{8} = \frac{n (n-1)(n-5)}{24} . $$ {#eq:flga-goodman-count}
 :::
 
-This is **Goodman's theorem** [@goodman1959]. Both parts say that about a quarter of all triangles have one color, and no coloring does better: in $K_{t,t}$ the three vertices must be in one part, so $D_0 + D_3$ tends to $2 \cdot \frac18 = \frac14$. Part 1 speaks only about limits, but it is a line of algebra. For small $n$ the numbers in part 2 need more care: see @exr:flga-goodman-small.
+This is **Goodman's theorem** [@goodman1959]. Both parts say that at least about a quarter of all triangles have one color. This is best possible: in $K_{t,t}$ the three vertices must be in one part, so $D_0 + D_3$ tends to $2 \cdot \frac18 = \frac14$. Part 1 speaks only about limits, but it is a line of algebra. For small $n$ the numbers in part 2 need more care: see @exr:flga-goodman-small.
 
 ::: check chk:flga-averaging
 1. Find $q_\sigma(F)$ for the type with two adjacent vertices and the flag in which the third vertex is adjacent to the root 1 only.

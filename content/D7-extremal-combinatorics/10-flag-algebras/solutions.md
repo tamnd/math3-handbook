@@ -247,5 +247,5 @@ theorem goodman_six (x : Fin 6 → Fin 6 → ℤ)
     sq 1 4, sq 1 5, sq 2 3, sq 2 4, sq 2 5, sq 3 4, sq 3 5, sq 4 5]
 ```
 
-The code was checked with Lean VERSION and Mathlib.
+The code was checked with Lean 4.36.0 and Mathlib.
 :::
