@@ -102,7 +102,7 @@ A second proof of the second claim of @thm:cps-exp-periodic. Let $P = \{ w \in \
 We build a power series with the radius $1$ that converges on the unit circle, but not uniformly. Put $L_n(w) = \sum_{k=1}^{n} w^k / k$ and $V_n(w) = (1 - w^n) L_n(w)$, a polynomial of degree $2n$.
 
 1. Show that $\left| \sum_{k=1}^{p} w^k/k \right| \le 2/|1 - w|$ for $|w| = 1$, $w \ne 1$, and all $p$. Use @ex:cps-boundary.
-2. Write $V_n(w) = \sum_{m=1}^{2n} v_m w^m$. Show that for $|w| = 1$, $w \ne 1$, each partial sum $\sum_{m \le p} v_m w^m$ is at most $\min(2 H_n, 4/|1 - w|)$, with $H_n = \sum_{k \le n} 1/k$.
+2. Write $V_n(w) = \sum_{m=1}^{2n} v_m w^m$. Show that for $|w| = 1$, $w \ne 1$, each partial sum $\sum_{m \le p} v_m w^m$ has a modulus of at most $\min(2 H_n, 4/|1 - w|)$, with $H_n = \sum_{k \le n} 1/k$.
 3. Put $\varepsilon_j = 1/j^2$, $n_j = \lceil e^{j^2} \rceil$ and $\alpha_j = j^{-1/2}$. Let $m_1 = 0$, $m_{j+1} = m_j + 2n_j$, and let $\sum c_m z^m$ be the sum of the $\varepsilon_j z^{m_j} V_{n_j}(z e^{-i \alpha_j})$, with disjoint ranges of degrees. Show that the series has the radius $1$ and converges at each point of the circle.
 4. Show that the convergence is not uniform on the circle, by evaluating a partial sum at $z = e^{i \alpha_j}$.
 :::

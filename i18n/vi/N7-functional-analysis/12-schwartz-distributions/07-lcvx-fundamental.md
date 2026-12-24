@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm cơ bản"
 source: content/N7-functional-analysis/12-schwartz-distributions/07-lcvx-fundamental.md
-source_hash: "69df3c45"
+source_hash: "2a0bf820"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ \iint_{|x| = \varepsilon} \Big( \frac{1}{4 \pi \varepsilon} \partial_r \varph
 Phần đầu không vượt quá $\varepsilon \sup |\nabla \varphi|$, và phần sau là trung bình của $\varphi$ trên mặt cầu, nó tiến tới $\varphi(0)$.
 :::
 
-Các hằng số là nghịch đảo của độ dài đường tròn đơn vị và của diện tích mặt cầu đơn vị. @exr:lcvx-heat xét toán tử nhiệt.
+Không kể dấu, các hằng số là nghịch đảo của độ dài đường tròn đơn vị và của diện tích mặt cầu đơn vị. @exr:lcvx-heat xét toán tử nhiệt.
 
 ## Tích chập và nghiệm của Lu = f
 

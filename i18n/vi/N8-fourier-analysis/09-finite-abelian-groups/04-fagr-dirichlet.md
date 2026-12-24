@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng Dirichlet"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/04-fagr-dirichlet.md
-source_hash: "226d9a04"
+source_hash: "d70913db"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ là một **đặc trưng Dirichlet** modulo $q$.
 ::: lean def:fagr-dirichlet-character
 :::
 
-Một [[dirichlet-character|đặc trưng Dirichlet]] có chu kỳ $q$, và $\chi(mn) = \chi(m)\chi(n)$ với mọi số nguyên $m, n$: nếu một trong hai số có ước chung với $q$ thì $mn$ cũng vậy, và cả hai vế bằng $0$. Theo @eq:fagr-dual-size, có $\varphi(q)$ đặc trưng Dirichlet modulo $q$. Đặc trưng đến từ đặc trưng tầm thường là $\chi_0$. Nó có giá trị $1$ tại các $n$ với $\gcd(n, q) = 1$ và $0$ tại các số còn lại.
+Một [[dirichlet-character|đặc trưng Dirichlet]] có chu kỳ $q$, và $\chi(mn) = \chi(m)\chi(n)$ với mọi số nguyên $m, n$: nếu một trong hai số có ước chung lớn hơn $1$ với $q$ thì $mn$ cũng vậy, và cả hai vế bằng $0$. Theo @eq:fagr-dual-size, có $\varphi(q)$ đặc trưng Dirichlet modulo $q$. Đặc trưng đến từ đặc trưng tầm thường là $\chi_0$. Nó có giá trị $1$ tại các $n$ với $\gcd(n, q) = 1$ và $0$ tại các số còn lại.
 
 ::: example ex:fagr-mod-five (Các đặc trưng modulo 5)
 Các lũy thừa của $2$ modulo $5$ là $2^0 = 1$, $2^1 = 2$, $2^2 = 4$, $2^3 = 3$, rồi lại là $2^4 = 1$. Vậy $m \mapsto 2^m$ là một đẳng cấu từ $\mathbb{Z}/4\mathbb{Z}$ tới $(\mathbb{Z}/5\mathbb{Z})^\times$. Theo @prop:fagr-cyclic-characters, các đặc trưng được cho bởi $\chi_k(2^m) = i^{km}$ với $k = 0, 1, 2, 3$:

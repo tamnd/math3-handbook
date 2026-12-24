@@ -31,7 +31,7 @@ Let $f$ be entire with $|f(z)| \le 1 + |z|^{3/2}$ for all $z$. Show that $f(z) =
 Decide whether there is a function $f$ holomorphic on $\mathbb{D}$ with the given property, and find all such functions.
 
 1. $f(1/n) = 1/n^2$ for all $n \ge 2$.
-2. $f(1/(2n)) = f(1/(2n - 1)) = 1/n$ for all $n \ge 1$.
+2. $f(1/(2n)) = f(1/(2n - 1)) = 1/n$ for all $n \ge 2$.
 3. $|f(1/n)| \le e^{-n}$ for all $n \ge 2$.
 :::
 
