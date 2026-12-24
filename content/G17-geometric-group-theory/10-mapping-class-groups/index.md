@@ -5,10 +5,10 @@ title: "Mapping class groups"
 Cut a belt along its middle line, turn one of the two halves once around, and glue again. Each point of the two edges is back at its old place. But a line drawn across the belt now runs once around it (@fig:mcgs-opening). Can you undo this by sliding the points of the belt, while the edges stay fixed?
 
 ::: figure fig:mcgs-opening {fig=g17-mcgs-opening width=1.0}
-An annulus with three segments from the inner to the outer circle, and their images under a twist. Whoever walks along a segment turns left when he meets the coloured middle circle, goes once around, and then goes on. The boundary points stay fixed.
+An annulus with three segments from the inner to the outer circle, and their images under a twist. Whoever walks along a segment turns left at the coloured middle circle, goes once around, and goes on. The boundary points stay fixed.
 :::
 
-The answer is no, and the obstruction is an integer. If we ask the same question for a closed surface, the answer is a group: the homeomorphisms of the surface, where two of them count as equal if one can be moved into the other. This is the mapping class group. For the torus it is the group $\mathrm{SL}(2, \mathbb{Z})$. For larger genus it is not a group of integer matrices that we could write down, but its elements still can be studied by what they do to curves.
+The answer is no, and an integer shows it. For any surface the homeomorphisms form a group if two of them count as equal when one can be moved into the other. This is the mapping class group. For the torus it is $\mathrm{SL}(2, \mathbb{Z})$. For larger genus we know no such list of matrices, but we can study the elements by what they do to curves.
 
 ## Goals
 

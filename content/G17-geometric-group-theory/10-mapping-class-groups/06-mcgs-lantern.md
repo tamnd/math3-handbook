@@ -8,7 +8,7 @@ Let $L$ be a disc with three holes. Its boundary consists of the outer circle $d
 Left: the disc with three holes and the curves $x, y, z$, each around two holes. Middle: the arcs $e_1, e_2, e_3$ from the point $*$ to the holes. Right: the image of $e_1$ under $T_xT_yT_z$. It goes once around all holes and once around the hole $1$.
 :::
 
-::: proposition prop:mcgs-lantern (The lantern relation) {lean="none: Dehn twists are not in Mathlib"}
+::: proposition prop:mcgs-lantern (The lantern relation) {lean="none: not in Mathlib"}
 In $\operatorname{Mod}(L)$, and in $\operatorname{Mod}(S)$ for each surface $S$ that contains $L$,
 $$ T_xT_yT_z = T_{d_0}T_{d_1}T_{d_2}T_{d_3} . $$ {#eq:mcgs-lantern}
 :::
@@ -16,11 +16,9 @@ $$ T_xT_yT_z = T_{d_0}T_{d_1}T_{d_2}T_{d_3} . $$ {#eq:mcgs-lantern}
 This is the **lantern relation**. The order matters: $x, y, z$ follow each other clockwise, and $T_z$ comes first.
 
 ::: proof
-Choose a point $*$ on $d_0$ near the hole $2$, and arcs $e_j$ from $*$ to $d_j$ that start at $*$ in the order $1, 2, 3$ from left to right, as in the figure. They cut $L$ into a disc. By @lem:mcgs-arcs it is enough to compare the images of the $e_j$ up to homotopy with fixed ends.
+Choose arcs $e_j$ from a point $*$ on $d_0$ to $d_j$ as in the figure. They cut $L$ into a disc. By @lem:mcgs-arcs it is enough to compare the images of the $e_j$ up to homotopy with fixed ends.
 
-Let $u_j$ be the loop from $*$ along $e_j$, once around $d_j$ counterclockwise, and back. The loop $u_1u_2u_3$ runs counterclockwise once around all holes. Put
-$$ X = u_1u_2, \quad Y = u_2u_3, \quad U = u_1u_2u_3, \quad Z_1 = U u_2^{-1}, \quad Z_3 = u_2^{-1}U . $$
-The curve $x$ is the loop $X$, without its base point, and $y$ is $Y$. The curve $z$ passes below the hole $2$. If you go to $z$ along $e_1$ and then once around, you get $Z_1$, and along $e_3$ you get $Z_3$. An arc that enters one of the curves turns left, so it first goes around clockwise. This gives the table. All arcs that are not named stay fixed, and each $u_j$ changes with its arc.
+Let $u_j$ be the loop from $*$ along $e_j$, once around $d_j$ counterclockwise, and back. Let $X = u_1u_2$, $Y = u_2u_3$ and $U = u_1u_2u_3$, which runs once around all holes. The curve $x$ is the loop $X$ without its base point, and $y$ is $Y$. The curve $z$ passes below the hole $2$. If you go to $z$ along $e_1$ and then once around, you get $Z_1 = Uu_2^{-1}$, and along $e_3$ you get $Z_3 = u_2^{-1}U$. An arc that enters one of the curves turns left, so it first goes around clockwise. This gives the table. Arcs that are not named stay fixed.
 
 | Map | Images of arcs | Images of loops |
 | --- | --- | --- |
@@ -37,9 +35,9 @@ and $T_x$ sends this to $u_3^{-1}X^{-1}u_2^{-1}X \cdot X^{-1}u_1^{-1}X \cdot u_3
 The inclusion of $L$ into $S$ extends maps by the identity, so the relation holds in $\operatorname{Mod}(S)$.
 :::
 
-Dehn knew this relation. Johnson found it again and gave it its name [@johnson1979]. It has three twists on one side and four on the other. This has a strong consequence.
+Dehn knew this relation, and Johnson found it again and gave it its name [@johnson1979]. It has three twists on one side and four on the other. This has a strong consequence.
 
-::: theorem thm:mcgs-perfect (The abelianization) {lean="none: mapping class groups are not in Mathlib"}
+::: theorem thm:mcgs-perfect (The abelianization) {lean="none: not in Mathlib"}
 1. For $g \geq 3$ each homomorphism from $\operatorname{Mod}(S_g)$ to an abelian group is trivial.
 2. The abelianization of $\operatorname{Mod}(S_1) = \mathrm{SL}(2, \mathbb{Z})$ is $\mathbb{Z}/12$.
 :::
@@ -49,7 +47,7 @@ Dehn knew this relation. Johnson found it again and gave it its name [@johnson19
 2. Let $h$ be a homomorphism to an abelian group. By the braid relation $h(T_a) = h(T_b) = t$, and $t$ generates the image. From $(T_aT_b)^6 = 1$ we get $12t = 0$. So the abelianization is cyclic, and its order divides $12$. By @thm:bsth-sl2 there is a homomorphism to $\mathbb{Z}/12$ with $S \mapsto 3$ and $U \mapsto 2$, since $4 \cdot 3 = 6 \cdot 2 = 0$ and $2 \cdot 3 = 3 \cdot 2$. It is onto, because $3 - 2 = 1$.
 :::
 
-For $g = 2$ the abelianization is $\mathbb{Z}/10$. This follows from a presentation of the group, which we do not have; the proof is in the survey of Korkmaz [@korkmaz2002]. Powell proved part 1 for $g \geq 3$ with a longer relation [@powell1978], and the short proof with the lantern is due to Harer [@farbmargalit2012].
+For $g = 2$ the abelianization is $\mathbb{Z}/10$. This follows from a presentation of the group, which we do not have [@korkmaz2002]. Powell was the first to prove part 1 [@powell1978], and the short proof with the lantern is due to Harer [@farbmargalit2012].
 
 ::: check chk:mcgs-lantern
 1. Why does the proof of part 1 fail for $g = 2$?

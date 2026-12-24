@@ -14,7 +14,7 @@ The sphere with one marked point has no essential arc. The sphere with two marke
 
 Two transverse arcs with different ends are tight if they have no bigon and no *half-bigon*: a disc in $F$ bounded by one piece of each arc and one segment of $\partial F$, where the two pieces meet only in one corner.
 
-::: lemma lem:mcgs-arcs-tight (Tight arcs) {lean="none: arcs on surfaces are not in Mathlib"}
+::: lemma lem:mcgs-arcs-tight (Tight arcs) {lean="none: not in Mathlib"}
 1. Finitely many essential arcs can be made pairwise tight by isotopies.
 2. Let $a, b$ be tight essential arcs. A lift of $a$ and a lift of $b$ meet at most once. If they meet, their four ends lie on four different lines of $\partial \tilde F$.
 3. Tight arcs that are isotopic to disjoint arcs are disjoint.
@@ -42,7 +42,7 @@ In @fig:mcgs-unicorn the arcs $a$ and $b$ on a sphere with six marked points cro
 Top left: two tight arcs with three crossings and the chosen ends $\alpha$ and $\beta$. The dots are marked points. The other pictures show the three unicorn arcs with the corners $\pi_3$, $\pi_2$ and $\pi_1$. Each two consecutive arcs of the path can be pushed off each other.
 :::
 
-::: lemma lem:mcgs-unicorn (Unicorn paths) {lean="none: arcs on surfaces are not in Mathlib"}
+::: lemma lem:mcgs-unicorn (Unicorn paths) {lean="none: not in Mathlib"}
 Let $a, b, d$ be pairwise tight essential arcs with chosen ends $\alpha, \beta, \delta$. We call two vertices close if they are equal or adjacent.
 
 1. Consecutive arcs of $\mathcal{P}(a, b)$ are close.
@@ -69,7 +69,7 @@ If $\pi'$ is not the corner of a unicorn arc for $a$ and $b$, we are done as bef
 
 ## The arc graph is hyperbolic
 
-::: theorem thm:mcgs-arc-graph (Hensel, Przytycki, Webb) {lean="none: arc graphs are not in Mathlib"}
+::: theorem thm:mcgs-arc-graph (Hensel, Przytycki, Webb) {lean="none: not in Mathlib"}
 Let $S$ be closed with $n \geq 1$ marked points, and not the sphere with one marked point. Then $\mathcal{A}(S)$ is connected. For each triangle with geodesic sides and with corners in vertices there is a vertex whose distance from each side is at most $7$. The graph is $100$-hyperbolic in the sense of @def:hypg-hyperbolic.
 :::
 
@@ -97,7 +97,7 @@ Harvey introduced it as part of a complex [@harvey1981]. It is connected for $g 
 
 The group itself is different from its graphs.
 
-::: proposition prop:mcgs-not-hyperbolic (The group is not hyperbolic) {lean="none: mapping class groups are not in Mathlib"}
+::: proposition prop:mcgs-not-hyperbolic (The group is not hyperbolic) {lean="none: not in Mathlib"}
 For $g \geq 2$ the group $\operatorname{Mod}(S_g)$ is not hyperbolic.
 :::
 
