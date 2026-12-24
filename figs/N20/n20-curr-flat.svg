@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.1pt" height="109.56pt" viewBox="0 0 351.1 109.56">
 <!-- figure n20-curr-flat from figs/N20/n20-curr-flat.py, function draw; fig:curr-flat -->
-<metadata id="m3-figure">{"name": "n20-curr-flat", "source": "figs/N20/n20-curr-flat.py", "function": "draw", "labels": ["fig:curr-flat"], "sha256": "ecd75aa1c7d69476bd24dffb48b65c6888000778f618f4218f87f44b6ab5e1ec"}</metadata>
+<metadata id="m3-figure">{"name": "n20-curr-flat", "source": "figs/N20/n20-curr-flat.py", "function": "draw", "labels": ["fig:curr-flat"], "sha256": "ecd75aa1c7d69476bd24dffb48b65c6888000778f618f4218f87f44b6ab5e1ec", "alt": "Two panels. (a) A horizontal segment that runs to the right and a segment above it that runs to the left. The rectangle between them is shaded and its short sides are thick. (b) The same segments. Two arcs that bend inward join their ends, and the region between the arcs is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -165,7 +165,7 @@ symbols:
       - scope: T8
         meaning: 'the distance from a real number x to the nearest integer, as \lVert x \rVert'
       - scope: N20/08-currents
-        meaning: 'the comass of an m-covector \varphi, as \lVert \varphi \rVert, and the mass norm of an m-vector \xi, as \lVert \xi \rVert'
+        meaning: 'the comass of an m-covector \varphi, as \lVert \varphi \rVert, the mass norm of an m-vector \xi, as \lVert \xi \rVert, and the mass measure of a current T, as \lVert T \rVert'
         concept: comass
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
@@ -15358,10 +15358,6 @@ symbols:
     concept: h-cobordism
     volume: G9
   # N20 Geometric Measure Theory, Chapter 8
-  - latex: '\lVert T \rVert'
-    meaning: 'the mass measure of a current T of finite mass, a Radon measure'
-    concept: current-mass
-    volume: N20
   - latex: 'f_\# T'
     meaning: 'the image of a current T under a smooth or Lipschitz map f'
     volume: N20

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.02pt" height="88.64pt" viewBox="0 0 357.02 88.64">
 <!-- figure n20-curr-tentacle from figs/N20/n20-curr-tentacle.py, function draw; fig:curr-tentacle -->
-<metadata id="m3-figure">{"name": "n20-curr-tentacle", "source": "figs/N20/n20-curr-tentacle.py", "function": "draw", "labels": ["fig:curr-tentacle"], "sha256": "ebf5e9f20b586d2da137c9356114dea6fc6091a57fe0b73174ed96f4bd3ae071"}</metadata>
+<metadata id="m3-figure">{"name": "n20-curr-tentacle", "source": "figs/N20/n20-curr-tentacle.py", "function": "draw", "labels": ["fig:curr-tentacle"], "sha256": "ebf5e9f20b586d2da137c9356114dea6fc6091a57fe0b73174ed96f4bd3ae071", "alt": "Two panels. (a) A horizontal segment, the disc from the side, with three thin fingers of height one that stand on it. (b) The same segment with nine thinner fingers of the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
