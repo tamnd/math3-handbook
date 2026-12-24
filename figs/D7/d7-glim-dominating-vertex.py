@@ -10,9 +10,9 @@ NEW = {1: (1, 2, 3), 2: (3, 4)}
 assert all(set(n) <= set(B) for n in NEW.values()) and len(B) + sum(map(len, NEW.values())) == 9
 
 ALT = ("Three pictures of the same seven dots: a0 at the top, b1 to b4 in a row below it, and a1 and a2 in a third "
-       "row. Left: only a0 is black, the others are gray rings, and there are no lines. Middle: b1 to b4 are black too "
-       "and joined to a0 by red lines. Right: all dots are black. a1 is joined to b1, b2 and b3, and a2 to b3 and b4 by "
-       "red lines, and the lines from a0 are gray.")
+       "row. Left: only a0 is black, the others are gray rings, and there are no lines. Middle: b1 to b4 are black "
+       "too and joined to a0 by red lines. Right: all dots are black. a1 is joined to b1, b2 and b3, and a2 to b3 "
+       "and b4 by red lines, and the lines from a0 are gray.")
 
 
 @figure("d7-glim-dominating-vertex", size=(FULL, 2.0), panels=3, alt=ALT)
