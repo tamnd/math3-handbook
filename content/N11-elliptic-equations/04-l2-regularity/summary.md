@@ -17,9 +17,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $D_k^h u$ | the difference quotient of a function in the direction k with the step h, as D_k^h u | @sec:edq-quotients |
+| $D_k^h u$ | the difference quotient of a function in the direction $k$ with the step $h$ | @sec:edq-quotients |
 | $\Phi$ | the map that flattens the boundary near one of its points | @sec:edq-boundary |
-| $S_\omega$ | the sector with the angle omega and the radius 1, as S_omega | @sec:edq-corners |
-| $s$ | the corner function r^alpha sin(alpha theta) of a sector | @sec:edq-corners |
-| $\alpha$ | the exponent pi/omega of the corner function in a sector with the angle omega | @sec:edq-corners |
+| $S_\omega$ | the sector with the angle $\omega$ and the radius 1, as $S_{\omega}$ | @sec:edq-corners |
+| $s$ | the corner function $r^\alpha \sin(\alpha\theta)$ of a sector | @sec:edq-corners |
+| $\alpha$ | the exponent $\pi/\omega$ of the corner function in a sector with the angle $\omega$ | @sec:edq-corners |
 | $H$ | the sum of the curvatures of the boundary at one of its points | @sec:edq-corners |

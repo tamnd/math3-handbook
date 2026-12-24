@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $K_n$ | the unramified extension of degree n of a local field K | @sec:lunr-local |
-| $K^{ur}$ | the maximal unramified extension of K | @sec:lunr-maximal |
-| $L_0$ | the largest unramified extension of K in L | @sec:lunr-maximal |
-| $d(L)$ | the valuation of the discriminant of an Eisenstein polynomial of a uniformizer of L | @sec:lunr-finite |
+| $K_n$ | the unramified extension of degree $n$ of a local field $K$ | @sec:lunr-local |
+| $K^{ur}$ | the maximal unramified extension of $K$ | @sec:lunr-maximal |
+| $L_0$ | the largest unramified extension of $K$ in $L$ | @sec:lunr-maximal |
+| $d(L)$ | the valuation of the discriminant of an Eisenstein polynomial of a uniformizer of $L$ | @sec:lunr-finite |

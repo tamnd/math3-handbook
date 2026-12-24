@@ -17,15 +17,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $m_p(v, E)$ | the mean of order p of a function v over the set E, as m_p(v, E) | @eq:edg-mean |
-| $\delta$ | the number 1 - n/q, where q is the exponent of the data | @sec:edg-bounded |
-| $N_R$ | the size of the right side f - div F on the ball of radius R, free of scale | @sec:edg-bounded |
-| $\omega(r)$ | the oscillation of a function in the ball of radius r, its supremum minus its infimum | @sec:edg-oscillation |
-| $\chi$ | the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2 | @sec:edg-harnack |
-| $\Phi_A$ | the fundamental solution of -div(A grad u) for a constant symmetric matrix A | @sec:edg-green |
-| $G_A(x, y)$ | the Green's function of the operator -div(A grad u), as G_A(x, y) | @sec:edg-green |
-| $\operatorname{cap}_A(E)$ | the capacity of the compact set E for the matrix A, the least energy of a function that is at least 1 on E | @sec:edg-green |
-| $p_t(x, y)$ | the heat kernel of the operator div(A grad u), as p_t(x, y) | @sec:edg-green |
-| $H_{\mathrm{per}}^1$ | the functions with period 1 in each variable that are in H^1 of each ball | @sec:edg-homogenization |
+| $m_p(v, E)$ | the mean of order $p$ of a function $v$ over the set $E$ | @eq:edg-mean |
+| $\delta$ | the number $1 - n/q$, where $q$ is the exponent of the data | @sec:edg-bounded |
+| $N_R$ | the size of the right side $f - \operatorname{div} F$ on the ball of radius $R$, free of scale | @sec:edg-bounded |
+| $\omega(r)$ | the oscillation of a function in the ball of radius $r$, its supremum minus its infimum | @sec:edg-oscillation |
+| $\chi$ | the factor $n/(n - 2)$ between two powers in Moser's iteration, any number above 1 for $n = 2$ | @sec:edg-harnack |
+| $\Phi_A$ | the fundamental solution of $-\operatorname{div}(A \nabla u)$ for a constant symmetric matrix $A$ | @sec:edg-green |
+| $G_A(x, y)$ | the Green's function of the operator $-\operatorname{div}(A \nabla u)$ | @sec:edg-green |
+| $\operatorname{cap}_A(E)$ | the capacity of the compact set $E$ for the matrix $A$, the least energy of a function that is at least 1 on $E$ | @sec:edg-green |
+| $p_t(x, y)$ | the heat kernel of the operator $\operatorname{div}(A \nabla u)$ | @sec:edg-green |
+| $H_{\mathrm{per}}^1$ | the functions with period 1 in each variable that are in $H^1$ of each ball | @sec:edg-homogenization |
 | $\chi_e$ | the periodic correction of the linear function $e \cdot y$ in a cell of a mixture | @sec:edg-homogenization |
-| $\bar A$ | the homogenized coefficient of a periodic matrix A | @sec:edg-homogenization |
+| $\bar A$ | the homogenized coefficient of a periodic matrix $A$ | @sec:edg-homogenization |

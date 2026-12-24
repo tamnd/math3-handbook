@@ -1,0 +1,12 @@
+key: liaw2017
+type: incollection
+authors: [Christopher Liaw, Abbas Mehrabian, Yaniv Plan, Roman Vershynin]
+title: A simple tool for bounding the deviation of random matrices on geometric sets
+booktitle: Geometric Aspects of Functional Analysis
+publisher: Springer
+year: 2017
+pages: 277-299
+doi: 10.1007/978-3-319-45282-1_18
+url: https://arxiv.org/abs/1603.00897
+open: true
+note: Lecture Notes in Mathematics 2169. Shows that the length of Ax, for a matrix with independent isotropic sub-Gaussian rows, has sub-Gaussian increments in x.

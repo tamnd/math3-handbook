@@ -38,7 +38,7 @@ A representation $\rho: G \to \mathrm{GL}_d(\mathbb{C})$ can be given by matrice
 Let $\rho$ have its matrices in $\mathrm{GL}_d(R)$. Then $\bar\rho = \theta \circ \rho: G \to \mathrm{GL}_d(F)$ is a **reduction modulo p of a representation** $\rho$. Its module is $F^d$, or $k^d$ for $k \supseteq F$.
 :::
 
-::: proposition prop:modr-reduction-character (The Brauer character of a reduction)
+::: proposition prop:modr-reduction-character (The Brauer character of a reduction) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 For each $p$-regular $g$, $\varphi_{\bar\rho}(g) = \chi_\rho(g)$.
 :::
 
@@ -48,7 +48,7 @@ The characteristic polynomial of $\rho(g)$ is $c(x) = \prod_i(x - \varepsilon_i)
 
 A representation has many $R$-forms, and their reductions need not be isomorphic. For $C_2$ and $p = 2$, the trivial module plus the sign module and the permutation module of $\mathbb{Z}^2$ are two $R$-forms of $1 + \operatorname{sgn}$. Their reductions are $k \oplus k$ and $J_2$. The composition factors agree.
 
-::: theorem thm:modr-brauer-nesbitt (Brauer and Nesbitt)
+::: theorem thm:modr-brauer-nesbitt (Brauer and Nesbitt) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 Let $k \supseteq F$ be algebraically closed. The Brauer characters of the simple $k[G]$-modules are linearly independent over $\mathbb{C}$. So two $k[G]$-modules have the same composition factors exactly when they have the same Brauer character.
 :::
 

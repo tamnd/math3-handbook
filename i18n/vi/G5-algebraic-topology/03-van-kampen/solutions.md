@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G5-algebraic-topology/03-van-kampen/solutions.md
-source_hash: "3fb20645"
+source_hash: "4c1dbc66"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:svk-surfaces
 1. Không. Đánh số các đỉnh $v_0, \dots, v_6 = v_0$. Các cạnh $a$ dán $v_0$ với $v_4$ và $v_1$ với $v_3$, các cạnh $b$ dán $v_1$ với $v_5$ và $v_2$ với $v_4$, còn các cạnh $c$ dán $v_2$ với $v_0$ và $v_3$ với $v_5$. Vậy có hai lớp, $\{ v_0, v_2, v_4 \}$ và $\{ v_1, v_3, v_5 \}$. Như trong lời cảnh báo, biên sau khi dán là một đồ thị theta. Lấy cạnh $a$ làm một cây tối đại. Khi đó $b$ và $c$ cho một cơ sở của nhóm tự do hạng $2$, và từ trở thành $b c b^{-1} c^{-1}$. Vậy nhóm là $\langle b, c \mid b c b^{-1} c^{-1} \rangle \cong \mathbb{Z}^2$, và abel hóa là $\mathbb{Z}^2$. Hình lục giác là một từ khác cho xuyến.
 2. $N_4$, vì $h - 1 = 3$.
-3. Các điểm của một đoạn của phép co rút có cùng góc của $z$ và của $w$, nên chúng có cùng hình chiếu. Tập $W$ gồm các điểm có hình chiếu không nằm trên $K$.
+3. Các điểm của một đoạn của phép co rút có cùng góc của $z$ và của $w$, nên chúng có cùng hình chiếu. Tập $W$ gồm các điểm có hình chiếu không nằm trên $k$.
 :::
 
 ## Bài tập

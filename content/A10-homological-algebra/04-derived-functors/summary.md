@@ -16,9 +16,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $R^iF$ | the right derived functor of degree i of a left exact functor F | @sec:drvf-derived |
-| $L_iF$ | the left derived functor of degree i of a right exact functor F | @sec:drvf-derived |
+| $R^iF$ | the right derived functor of degree $i$ of a left exact functor $F$ | @sec:drvf-derived |
+| $L_iF$ | the left derived functor of degree $i$ of a right exact functor $F$ | @sec:drvf-derived |
 | $R^1\lim M_n$ | the first derived functor of the limit of a tower of modules | @sec:drvf-lim |
-| $\Gamma(X, \mathcal{F})$ | the group of the global sections of a sheaf on a space X | @sec:drvf-sheaf |
-| $\mathcal{F}\vert_Y$ | the inverse image of a sheaf on a space X along the inclusion of a subspace Y | @sec:drvf-sheaf |
+| $\Gamma(X, \mathcal{F})$ | the group of the global sections of a sheaf on a space $X$ | @sec:drvf-sheaf |
+| $\mathcal{F}\vert_Y$ | the inverse image of a sheaf on a space $X$ along the inclusion of a subspace $Y$ | @sec:drvf-sheaf |
 | $H^i(X, \mathcal{F})$ | the cohomology of a space with values in a sheaf | @sec:drvf-sheaf |

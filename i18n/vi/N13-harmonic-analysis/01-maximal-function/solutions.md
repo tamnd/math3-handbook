@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N13-harmonic-analysis/01-maximal-function/solutions.md
-source_hash: "3908622a"
+source_hash: "dc1542de"
 translator: agent
 reviewed_by: ""
 ---
@@ -175,7 +175,7 @@ $$ \int_Q |f| \log^+ |f| \, dx = \int_1^\infty \frac1\alpha \int_{\{|f| > \alpha
 
 *Cận dưới.* Cho $N \ge 2$ và $0 < \varepsilon < \frac18$. Cho $f = \frac{1}{2\varepsilon}$ trên các khoảng $(j - \varepsilon, j + \varepsilon)$ với $j = 0, \dots, N - 1$, và $f = 0$ ở chỗ khác. Mỗi khối có tích phân $1$, nên $\lVert f \rVert_1 = N$.
 
-Cho $x \in [0, N - 1]$, và cho $s \le \frac12$ là khoảng cách từ $x$ đến số nguyên gần nhất. Khoảng có tâm $x$ và bán kính $s + \varepsilon$ chứa một khối. Khoảng có bán kính $1 - s + \varepsilon$ chứa hai khối ở cạnh $x$. Nếu $x$ là số nguyên, nó cũng chứa ít nhất hai khối. Vậy
+Cho $x \in [0, N - 1]$, và cho $s \le \frac12$ là khoảng cách từ $x$ đến số nguyên gần nhất. Khoảng có tâm $x$ và bán kính $s + \varepsilon$ chứa ít nhất một khối. Khoảng có bán kính $1 - s + \varepsilon$ chứa hai khối ở cạnh $x$. Nếu $x$ là số nguyên, nó cũng chứa ít nhất hai khối. Vậy
 $$ Mf(x) \ge \max\Big( \frac{1}{2(s + \varepsilon)} , \; \frac{1}{1 - s + \varepsilon} \Big) . $$
 Số thứ nhất giảm theo $s$ và số thứ hai tăng. Chúng bằng nhau khi $s = \frac{1 - \varepsilon}{3}$, với giá trị $\alpha_\varepsilon = \frac{3}{2(1 + 2\varepsilon)}$. Vậy $Mf \ge \alpha_\varepsilon$ trên $[0, N - 1]$. Với $0 < s < \frac{1 - \varepsilon}{3}$ cận thứ nhất cũng đúng tại $x = -s$ và tại $x = N - 1 + s$, và ở đó nó lớn hơn $\alpha_\varepsilon$. Vậy với mỗi $\alpha < \alpha_\varepsilon$ tập $\{Mf > \alpha\}$ có độ dài ít nhất $N - 1 + \frac23 (1 - \varepsilon)$, và
 $$ C \ge \frac{\alpha}{N} \Big( N - \frac13 - \frac{2\varepsilon}{3} \Big) . $$

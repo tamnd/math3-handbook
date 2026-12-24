@@ -1,7 +1,7 @@
 ---
 title: "Từ địa phương đến toàn cục"
 source: content/T5-local-fields/08-different-discriminant/06-ldif-local-global.md
-source_hash: "e055fe67"
+source_hash: "9d2e9b34"
 translator: agent
 reviewed_by: ""
 ---

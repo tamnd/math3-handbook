@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/02-exponential-map/exercises.md
-source_hash: "69348e6f"
+source_hash: "9d3d88b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Chứng minh rằng mỗi nhóm Lie $G$ có một lân cận $U$ của $e$ với
 :::
 
 ::: exercise exr:gexp-radius {level=2 compute=true}
-Cho $X$ và $Y$ là các phép xoay quanh trục $x$ và trục $y$ với cùng một góc $\theta$, và cho $Z_n(\theta) = \theta^n Z_n(1)$ là các phần của $X * Y$. Ước lượng $\theta$ lớn nhất mà $\sum Z_n(\theta)$ hội tụ từ các số $|Z_n(1)|^{-1/n}$ đến $n = 60$. Rồi dùng @eq:gexp-quaternion cho $\theta$ phức để tìm bán kính này một cách chính xác.
+Cho $X = \theta\hat{\mathbf{e}}_1$ và $Y = \theta\hat{\mathbf{e}}_2$ trong $\mathfrak{so}(3)$, sao cho $e^X$ và $e^Y$ là các phép xoay quanh trục $x$ và trục $y$ với cùng một góc $\theta$. Cho $Z_n(\theta) = \theta^n Z_n(1)$ là các phần của $X * Y$. Ước lượng $\theta$ lớn nhất mà $\sum Z_n(\theta)$ hội tụ từ các số $|Z_n(1)|^{-1/n}$ đến $n = 60$. Rồi dùng @eq:gexp-quaternion cho $\theta$ phức để tìm bán kính này một cách chính xác.
 :::
 
 ::: exercise exr:gexp-lean {level=2 lean=true}

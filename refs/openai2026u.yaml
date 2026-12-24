@@ -1,0 +1,11 @@
+key: openai2026u
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The matrix multiplication exponent is nine fourths
+series: Preprint of November 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf
+open: true
+note: Claims that the exponent of matrix multiplication is equal to 9/4 over each field. Not refereed.

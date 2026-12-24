@@ -1,0 +1,13 @@
+key: smith2026
+type: article
+authors: [Alexander Smith]
+title: "The distribution of l^infinity-Selmer groups in degree l twist families I"
+journal: Journal of the American Mathematical Society
+volume: 39
+number: 1
+year: 2026
+pages: 1-72
+doi: 10.1090/jams/1062
+url: https://arxiv.org/abs/2207.05674
+open: true
+note: "The first of two papers on the distribution of Selmer groups in families of twists. For the congruent number curve it gives corank 0 for the powers of 2 for almost all squarefree n = 1, 2, 3 modulo 8."

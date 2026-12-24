@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/12-techniques/summary.md
-source_hash: "1d274b50"
+source_hash: "f975f466"
 translator: agent
 reviewed_by: ""
 ---
 
-- Mỗi dòng của bảng nguyên hàm có một lý do, là một đạo hàm từ Chương 8 hoặc Chương 16 (@prop:tech-table). Quy tắc tuyến tính, quy tắc cho $g'/g$ và quy tắc cho $g^r g'$ mở rộng bảng. Cùng một tích phân có thể có các nguyên hàm trông khác nhau nhưng sai khác nhau một hằng số.
+- Mỗi dòng của bảng nguyên hàm có một lý do, là một đạo hàm từ Chương 7 hoặc Chương 16 (@prop:tech-table). Quy tắc tuyến tính, quy tắc cho $g'/g$ và quy tắc cho $g^r g'$ mở rộng bảng. Cùng một tích phân có thể có các nguyên hàm trông khác nhau nhưng sai khác nhau một hằng số.
 - Mỗi hàm hữu tỉ là một đa thức cộng với tổng của các phân thức đơn giản $\frac{A}{(x - a)^k}$ và $\frac{Bx + C}{(x^2 + px + q)^k}$ (@thm:partial-fractions). Vậy nó có một nguyên hàm được xây dựng từ các hàm hữu tỉ, $\ln$ và $\arctan$ (@cor:tech-rational-antiderivative). Hãy chia trước khi bậc của tử số không nhỏ hơn bậc của mẫu số.
 - Các công thức hạ bậc cho phép tích phân các lũy thừa của $\sin$ và $\cos$. Phép đổi biến $x = \sin \theta$ khử $\sqrt{1 - x^2}$, và $x = \tan \theta$ khử $1 + x^2$. Hãy kiểm tra dấu của căn bậc hai.
 - Tích phân suy rộng là giới hạn của các tích phân trên $[a, b]$ khi $b \to \infty$, hoặc khi một đầu mút dần tới một điểm mà tại đó $f$ không bị chặn (@def:improper-integral). Khi có hai đầu suy rộng, hãy tách ra và lấy hai giới hạn độc lập. $\int_1^\infty x^{-p}$ hội tụ khi $p > 1$, và $\int_0^1 x^{-p}$ hội tụ khi $p < 1$.
@@ -20,6 +20,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\int_{a}^{\infty} f$ | tích phân suy rộng của f trên [a, ∞), giới hạn của các tích phân trên [a, b] khi b → ∞ | @sec:tech-improper |
-| $\gamma$ | hằng số Euler, giới hạn của H_n - ln n, khoảng 0.5772 | @sec:tech-integral-test |
-| $\Gamma(x)$ | hàm gamma, tích phân của t^(x-1) e^(-t) trên (0, ∞), với Γ(n + 1) = n! | @sec:tech-gamma-stirling |
+| $\int_{a}^{\infty} f$ | tích phân suy rộng của $f$ trên $[a, \infty)$, giới hạn của các tích phân trên $[a, b]$ khi $b \to \infty$ | @sec:tech-improper |
+| $\gamma$ | hằng số Euler, giới hạn của $H_n - \ln n$, khoảng 0.5772 | @sec:tech-integral-test |
+| $\Gamma(x)$ | hàm gamma, tích phân của $t^{x - 1} e^{-t}$ trên $(0, \infty)$, với $\Gamma(n + 1) = n!$ | @sec:tech-gamma-stirling |

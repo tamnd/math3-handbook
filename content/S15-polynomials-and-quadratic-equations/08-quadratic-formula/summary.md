@@ -18,5 +18,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $D$ | the discriminant b^2 - 4ac of the quadratic polynomial ax^2 + bx + c | @sec:qf-discriminant |
-| $D'$ | the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c | @sec:qf-even |
+| $D$ | the discriminant $b^2 - 4ac$ of the quadratic polynomial $ax^2 + bx + c$ | @sec:qf-discriminant |
+| $D'$ | the reduced discriminant $b'^2 - ac$ of $ax^2 + 2b'x + c$ | @sec:qf-even |

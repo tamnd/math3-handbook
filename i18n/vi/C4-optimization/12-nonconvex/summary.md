@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C4-optimization/12-nonconvex/summary.md
-source_hash: "b648d718"
+source_hash: "11393ee9"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\varepsilon$ | một dung sai epsilon > 0, cho chuẩn của gradient hoặc cho giá trị của f | @sec:ncvx-stationary |
-| $L$ | một hằng số Lipschitz, của gradient của f, hoặc của chính f đối với một phương pháp toàn cục | @sec:ncvx-stationary |
-| $\mu$ | hằng số mu > 0 của bất đẳng thức Polyak-Łojasiewicz | @sec:ncvx-pl |
-| $\theta$ | số mũ theta trong [1/2, 1) của bất đẳng thức Łojasiewicz | @sec:ncvx-pl |
+| $\varepsilon$ | một dung sai $\varepsilon > 0$, cho chuẩn của gradient hoặc cho giá trị của $f$ | @sec:ncvx-stationary |
+| $L$ | một hằng số Lipschitz, của gradient của $f$, hoặc của chính $f$ đối với một phương pháp toàn cục | @sec:ncvx-stationary |
+| $\mu$ | hằng số $\mu > 0$ của bất đẳng thức Polyak-Łojasiewicz | @sec:ncvx-pl |
+| $\theta$ | số mũ $\theta$ trong $[1/2, 1)$ của bất đẳng thức Łojasiewicz | @sec:ncvx-pl |
 | $\lambda_{\min}(\cdot)$ | trị riêng nhỏ nhất của một ma trận đối xứng | @sec:ncvx-saddles |
-| $\rho$ | hằng số Lipschitz rho của ma trận Hesse của f | @sec:ncvx-escape |
-| $\ell_k$ | cận dưới răng cưa ell_k của thuật toán Piyavskii sau k lần tính giá trị | @sec:ncvx-hard |
-| $\lambda_i$ | trị riêng lớn thứ i của một ma trận đối xứng, ký hiệu là lambda_i | @sec:ncvx-benign |
+| $\rho$ | hằng số Lipschitz $\rho$ của ma trận Hesse của $f$ | @sec:ncvx-escape |
+| $\ell_k$ | cận dưới răng cưa $\ell_k$ của thuật toán Piyavskii sau $k$ lần tính giá trị | @sec:ncvx-hard |
+| $\lambda_i$ | trị riêng lớn thứ $i$ của một ma trận đối xứng | @sec:ncvx-benign |

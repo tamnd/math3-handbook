@@ -2,4 +2,4 @@ title: 'Quadratic residues and the Legendre symbol'
 budget: 24
 concepts: [quadratic-residue, quadratic-nonresidue, legendre-symbol, euler-criterion, gauss-lemma-residues, tonelli-shanks]
 figures: [t1-qres-opening, t1-qres-pattern, t1-qres-euler, t1-qres-gauss-lemma, t1-qres-two, t1-qres-tonelli, t1-qres-mod-2k, t1-qres-circle-points, t1-qres-runs]
-sources: [gauss1801, euler1761, legendre1798, tonelli1891, shanks1973, burgess1957, bach1990, irelandrosen1990, nivenzuckerman1991]
+sources: [gauss1801, euler1761, legendre1798, tonelli1891, shanks1973, burgess1957, bach1990, irelandrosen1990, nivenzuckerman1991, openai2026s]

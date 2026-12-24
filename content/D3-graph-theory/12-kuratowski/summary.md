@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $G^{*}$ | the dual of a plane graph G, with a vertex in each face of G and an edge across each edge of G | @sec:kur-plane-graphs |
-| $G/e$ | the graph G/e that the contraction of the edge e of G gives | @sec:kur-kuratowski |
-| $\gamma(G)$ | the genus of a connected graph G, the least genus of a rotation system of G, as gamma(G) | @sec:kur-heawood |
-| $H(g)$ | the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g) | @sec:kur-heawood |
+| $G^{*}$ | the dual of a plane graph $G$, with a vertex in each face of $G$ and an edge across each edge of $G$ | @sec:kur-plane-graphs |
+| $G/e$ | the graph $G/e$ that the contraction of the edge $e$ of $G$ gives | @sec:kur-kuratowski |
+| $\gamma(G)$ | the genus of a connected graph $G$, the least genus of a rotation system of $G$ | @sec:kur-heawood |
+| $H(g)$ | the Heawood number of the genus $g$, the floor of $(7 + \sqrt{1 + 48g})/2$ | @sec:kur-heawood |

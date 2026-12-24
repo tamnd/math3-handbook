@@ -14,17 +14,17 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V(G)$ | the vertex set of a graph G | @sec:simple-graphs |
-| $E(G)$ | the edge set of a graph G | @sec:simple-graphs |
-| $N(v)$ | the neighbourhood of a vertex v, the set of its neighbours | @sec:simple-graphs |
+| $V(G)$ | the vertex set of a graph $G$ | @sec:simple-graphs |
+| $E(G)$ | the edge set of a graph $G$ | @sec:simple-graphs |
+| $N(v)$ | the neighbourhood of a vertex $v$, the set of its neighbours | @sec:simple-graphs |
 | $\deg(v)$ | the degree of a vertex, the number of edges that contain it | @sec:simple-graphs |
-| $\delta(G)$ | the smallest degree of a vertex of a graph G | @sec:simple-graphs |
-| $\Delta(G)$ | the largest degree of a vertex of a graph G | @sec:simple-graphs |
-| $K_n$ | the complete graph on n vertices | @sec:special-graphs |
-| $P_n$ | the path graph with n vertices | @sec:special-graphs |
-| $C_n$ | the cycle graph with n vertices | @sec:special-graphs |
-| $K_{p,q}$ | the complete bipartite graph with sides of p and q vertices | @sec:special-graphs |
-| $Q_d$ | the hypercube of dimension d, the graph on the binary words of length d | @sec:special-graphs |
-| $G[S]$ | the subgraph of G induced by a set S of vertices | @sec:subgraphs-complements |
-| $\overline{G}$ | the complement of a graph G | @sec:subgraphs-complements |
+| $\delta(G)$ | the smallest degree of a vertex of a graph $G$ | @sec:simple-graphs |
+| $\Delta(G)$ | the largest degree of a vertex of a graph $G$ | @sec:simple-graphs |
+| $K_n$ | the complete graph on $n$ vertices | @sec:special-graphs |
+| $P_n$ | the path graph with $n$ vertices | @sec:special-graphs |
+| $C_n$ | the cycle graph with $n$ vertices | @sec:special-graphs |
+| $K_{p,q}$ | the complete bipartite graph with sides of $p$ and $q$ vertices | @sec:special-graphs |
+| $Q_d$ | the hypercube of dimension $d$, the graph on the binary words of length $d$ | @sec:special-graphs |
+| $G[S]$ | the subgraph of $G$ induced by a set $S$ of vertices | @sec:subgraphs-complements |
+| $\overline{G}$ | the complement of a graph $G$ | @sec:subgraphs-complements |
 | $G \cong H$ | two graphs are isomorphic | @sec:isomorphism |

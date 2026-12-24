@@ -1,7 +1,7 @@
 ---
 title: "Định lý của M. Riesz"
 source: content/N13-harmonic-analysis/03-hilbert-transform/02-hht-riesz.md
-source_hash: "ab457eb8"
+source_hash: "b01d345c"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ nên $\lVert Hf \rVert_p \le N_{p'} \lVert f \rVert_p$ theo @lem:hip-converse. D
 :::
 
 ::: example ex:hht-constants (Các hằng số)
-Với $p = 2, 4, 8, 16$ các cận $\cot \frac{\pi}{2p}$ là $1$, $2.4142$, $5.0273$ và $10.1532$. Bước đi từ $1$ tới $2.4142$ là $1 + \sqrt2$. Các cận tăng như $\frac2\pi p$. Vậy chúng không bị chặn khi $p \to \infty$, phù hợp với khối. Hàm $f = \frac{1}{1 + x^2}$ còn xa cận này: $\int f^4 = \frac{5\pi}{16}$ và $\int (Hf)^4 = \frac{\pi}{16}$, nên $\lVert Hf \rVert_4 = 5^{-1/4} \lVert f \rVert_4 = 0.6687 \, \lVert f \rVert_4$.
+Với $p = 2, 4, 8, 16$ các cận $\cot \frac{\pi}{2p}$ là $1$, $2.4142$, $5.0273$ và $10.1532$. Giá trị thứ hai là $1 + \sqrt2$. Các cận tăng như $\frac2\pi p$. Vậy chúng không bị chặn khi $p \to \infty$, phù hợp với khối. Hàm $f = \frac{1}{1 + x^2}$ còn xa cận này: $\int f^4 = \frac{5\pi}{16}$ và $\int (Hf)^4 = \frac{\pi}{16}$, nên $\lVert Hf \rVert_4 = 5^{-1/4} \lVert f \rVert_4 = 0.6687 \, \lVert f \rVert_4$.
 :::
 
 ::: remark rem:hht-best-constant (Các hằng số tốt nhất)

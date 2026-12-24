@@ -1,12 +1,12 @@
 ---
 title: "Những gì đã được chứng minh"
 source: content/T4-elliptic-curves/12-bsd-modularity/06-bsdm-known.md
-source_hash: "ea9537ff"
+source_hash: "02149837"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả thuyết còn mở, nhưng một số phần của nó đã là định lý. Chúng cần định lý modula, hoặc với các đường cong có phép nhân phức thì cần lý thuyết cũ hơn về các đặc trưng Hecke. Mục này liệt kê chúng mà không chứng minh.
+Giả thuyết chưa được chứng minh trong trường hợp tổng quát, nhưng một số phần của nó đã là định lý. Chúng cần định lý modula, hoặc với các đường cong có phép nhân phức thì cần lý thuyết cũ hơn về các đặc trưng Hecke. Mục này liệt kê chúng mà không chứng minh. Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố dạng mạnh cho mỗi đường cong mà nhóm Selmer lũy thừa $q$ có đối hạng $0$ hoặc $1$ với một số nguyên tố $q$ nào đó [@openai2026o]. Nếu Ш$(E)$ hữu hạn, đối hạng này bằng hạng của $E(\mathbb{Q})$. Bản thảo không tuyên bố gì khi đối hạng ít nhất là 2. Vào lúc viết sách, nó chưa được bình duyệt, và chương này không dùng đến nó.
 
 ## Hạng giải tích 0 và 1
 

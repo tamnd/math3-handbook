@@ -13,7 +13,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{C} \cong \mathcal{D}$ | two categories C and D are isomorphic | @sec:eqv-isomorphism |
-| $\mathcal{C} \simeq \mathcal{D}$ | two categories C and D are equivalent, as C ≃ D | @sec:eqv-equivalence |
-| $\mathsf{FinVect}_K$ | the category of the vector spaces of finite dimension over a field K and linear maps, as FinVect_K | @sec:eqv-opening |
+| $\mathcal{C} \cong \mathcal{D}$ | two categories $\mathcal{C}$ and $\mathcal{D}$ are isomorphic | @sec:eqv-isomorphism |
+| $\mathcal{C} \simeq \mathcal{D}$ | two categories $\mathcal{C}$ and $\mathcal{D}$ are equivalent | @sec:eqv-equivalence |
+| $\mathsf{FinVect}_K$ | the category of the vector spaces of finite dimension over a field $K$ and linear maps | @sec:eqv-opening |
 | $\mathsf{FinBool}$ | the category of finite Boolean algebras and their homomorphisms | @sec:eqv-duality |

@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $T_m$ | the operator with the symbol m | @sec:hml-opening |
-| $\mathcal{M}_p$ | the space of the multipliers on L^p, with their norm | @sec:hml-rules |
-| $V(m)$ | the variation of m over the line | @sec:hml-half-spaces |
-| $J_s$ | the operator with the symbol (1 + abs(xi)^2)^{s/2} | @sec:hml-derivatives |
-| $H^{s,p}$ | the Bessel potential space of the u with J_s u in L^p | @sec:hml-derivatives |
-| $W^{k,p}$ | the functions with derivatives up to the order k in L^p | @sec:hml-derivatives |
-| $\tilde T_m$ | the operator on the torus with the multipliers m(k) | @sec:hml-transference |
+| $T_m$ | the operator with the symbol $m$ | @sec:hml-opening |
+| $\mathcal{M}_p$ | the space of the multipliers on $L^p$, with their norm | @sec:hml-rules |
+| $V(m)$ | the variation of $m$ over the line | @sec:hml-half-spaces |
+| $J_s$ | the operator with the symbol $(1 + \lvert \xi \rvert^2)^{s/2}$ | @sec:hml-derivatives |
+| $H^{s,p}$ | the Bessel potential space of the $u$ with $J_s u \in L^p$ | @sec:hml-derivatives |
+| $W^{k,p}$ | the functions with derivatives up to the order $k$ in $L^p$ | @sec:hml-derivatives |
+| $\tilde T_m$ | the operator on the torus with the multipliers $m(k)$ | @sec:hml-transference |

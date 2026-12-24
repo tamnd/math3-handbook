@@ -37,7 +37,7 @@ So $D$ is an $A$-derivation $B \to J/J^2$ with $D(b) = b$ for $b \in J$. It give
 
 The kernel of the first kind is visible on the cusp itself. In $\Omega_{B/k}$ consider
 $$ \omega = 3y\,dx - 2x\,dy, \qquad y\,\omega = 3x^3dx - x(2y\,dy) = 3x^3dx - 3x^3dx = 0 . $$ {#eq:smo-torsion}
-Still, $\omega \neq 0$. Otherwise $(3y, -2x) = c\,(-3x^2, 2y)$ for some $c \in B$. In $k[t]$ this gives $c = -1/t$, from the second entry if $2 \neq 0$ in $k$ and from the first if $2 = 0$. But $-1/t \notin B$. So $\Omega_{B/k}$ has a torsion element, although $B$ is a domain. The map to $k(t) \otimes \Omega_{B/k}$ kills it.
+Still, $\omega \neq 0$. Otherwise $(3y, -2x) = c\,(-3x^2, 2y)$ for some $c \in B$. In $k(t)$ this gives $c = -1/t$, from the second entry if $2 \neq 0$ in $k$ and from the first if $2 = 0$. But $-1/t \notin B$. So $\Omega_{B/k}$ has a torsion element, although $B$ is a domain. The map to $k(t) \otimes \Omega_{B/k}$ kills it.
 
 ## Localization and base change
 

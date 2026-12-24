@@ -1,0 +1,6 @@
+# The labels of figs/G17/g17-spcc-flag.py in Vietnamese.
+'(a)~three squares': '(a)~ba hình vuông'
+'(b)~a solid cube': '(b)~khối lập phương đặc'
+'(c)~four squares': '(c)~bốn hình vuông'
+alt:
+  g17-spcc-flag: "Ba hình con, mỗi hình có một phức liên kết ở bên dưới. Hình con thứ nhất: ba hình vuông tại một góc của một khối lập phương, để hở ở phía trước. Quanh góc này có một tam giác nhỏ, và phức liên kết là một tam giác không có phần trong. Hình con thứ hai: khối lập phương đặc, và phức liên kết là một tam giác được lấp đầy. Hình con thứ ba: bốn hình vuông quanh một đỉnh trong mặt phẳng, và phức liên kết là một vòng gồm bốn cạnh."

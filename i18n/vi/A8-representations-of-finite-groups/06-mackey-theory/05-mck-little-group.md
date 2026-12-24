@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp nhóm nhỏ"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/05-mck-little-group.md
-source_hash: "ffdac101"
+source_hash: "e5b63d86"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Nhiều nhóm trong cuốn sách này là tích nửa trực tiếp $G = A \rtim
 
 Cho $A$ là một nhóm con chuẩn tắc abel của $G$, và $H$ là một nhóm con với $A \cap H = 1$ và $AH = G$. Theo A3, @thm:sdp-internal-semidirect, $G \cong A \rtimes H$, và mỗi $g \in G$ viết được thành $ah$ với đúng một cặp $a \in A$, $h \in H$. Đặt $\hat A = \operatorname{Irr}(A)$, một tập gồm $|A|$ đặc trưng tuyến tính (@thm:rgal-abelian-degree-one, @thm:chor-basis). Nhóm $H$ tác động lên $\hat A$ bởi ${}^h\lambda(a) = \lambda(h^{-1}ah)$, và mỗi phần tử của $A$ giữ cố định mỗi $\lambda$, vì $A$ abel. Vậy $I_G(\lambda) = AH_\lambda$, trong đó $H_\lambda$ là nhóm con ổn định của $\lambda$ trong $H$.
 
-::: theorem thm:mck-little-group (Phương pháp nhóm nhỏ)
+::: theorem thm:mck-little-group (Phương pháp nhóm nhỏ) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Cho $G = A \rtimes H$ với $A$ abel. Gọi $\lambda_1, \dots, \lambda_r$ là các đại diện của các quỹ đạo của $H$ trên $\hat A$. Gọi $H_i$ là nhóm con ổn định của $\lambda_i$ trong $H$, và đặt $G_i = AH_i$.
 
 1. Hàm $\tilde\lambda_i(ah) = \lambda_i(a)$, với $a \in A$ và $h \in H_i$, là một đặc trưng tuyến tính của $G_i$.
@@ -52,7 +52,7 @@ Năm đặc trưng $\theta_c$ của $T \cong C_5$, đặt tại các giá trị 
 
 Cho $F$ là một trường hữu hạn có $q$ phần tử. Nhóm afin $\operatorname{Aff}(F)$ là nhóm các ánh xạ $x \mapsto ax + b$ của $F$, với $a \ne 0$, có cấp $q(q - 1)$. Các phép tịnh tiến lập thành một nhóm con chuẩn tắc abel $A \cong (F, +)$, và các ánh xạ $x \mapsto ax$ lập thành một phần bù $H \cong F^{\times}$.
 
-::: proposition prop:mck-affine-group (Nhóm afin)
+::: proposition prop:mck-affine-group (Nhóm afin) {lean="none: phát biểu liệt kê các đặc trưng bất khả quy của nhóm affine trên một trường hữu hạn, điều này cần phương pháp nhóm nhỏ và được để lại cho một lượt sau"}
 Cho $q \ge 3$. Nhóm $\operatorname{Aff}(F)$ có $q - 1$ đặc trưng tuyến tính, nhận giá trị $1$ trên các phép tịnh tiến, và thêm một đặc trưng bất khả quy $\psi_{q-1}$, có bậc $q - 1$. Giá trị của nó là $q - 1$ tại $1$, $-1$ tại mỗi phép tịnh tiến $x \mapsto x + b$ với $b \ne 0$, và $0$ tại mỗi ánh xạ với $a \ne 1$.
 :::
 

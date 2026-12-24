@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/summary.md
-source_hash: "15998b6e"
+source_hash: "901af860"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Res}^G_H$ | phép thu hẹp từ G về một nhóm con H, của một biểu diễn hay của một hàm lớp | @sec:indr-opening |
-| $\operatorname{Ind}_H^G$ | phép cảm sinh từ một nhóm con H lên G, của một biểu diễn hay của một hàm lớp | @sec:indr-induced |
-| $\psi^{\circ}$ | hàm psi trên H được mở rộng lên G bằng 0 bên ngoài H | @sec:indr-induced |
-| $\pi$ | đặc trưng hoán vị của một tác động của G trên một tập hữu hạn, pi(g) là số điểm mà g giữ cố định | @sec:indr-permutation |
+| $\operatorname{Res}^G_H$ | phép thu hẹp từ $G$ về một nhóm con $H$, của một biểu diễn hay của một hàm lớp | @sec:indr-opening |
+| $\operatorname{Ind}_H^G$ | phép cảm sinh từ một nhóm con $H$ lên $G$, của một biểu diễn hay của một hàm lớp | @sec:indr-induced |
+| $\psi^{\circ}$ | hàm $\psi$ trên $H$ được mở rộng lên $G$ bằng 0 bên ngoài $H$ | @sec:indr-induced |
+| $\pi$ | đặc trưng hoán vị của một tác động của $G$ trên một tập hữu hạn, $\pi(g)$ là số điểm mà $g$ giữ cố định | @sec:indr-permutation |

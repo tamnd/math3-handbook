@@ -26,7 +26,7 @@ The polhodes of the body $I = (1, 2, 3)$ on the sphere $\lvert\mathbf{M}\rvert =
 A solution of Euler's equations is constant exactly when $\boldsymbol{\Omega} = \mathbf{0}$ or $\boldsymbol{\Omega}$ lies on a principal axis. Then $R(t) = R(0)e^{t\hat{\boldsymbol{\Omega}}}$: the body turns with a constant rate about an axis that is fixed in space and in the body.
 :::
 
-The proof is @exr:rigb-stationary. If $I_1 < I_2 < I_3$, there are three axes. If two moments are equal, each vector in their plane is an eigenvector of $\mathbb{I}$, so each axis in the plane is a principal axis. The polhodes in @fig:rigb-polhodes suggest which axes are stable.
+The proof is @exr:rigb-stationary. If $I_1 < I_2 < I_3$, there are three axes. If two moments are equal, each nonzero vector in their plane is an eigenvector of $\mathbb{I}$, so each axis in the plane is a principal axis. The polhodes in @fig:rigb-polhodes suggest which axes are stable.
 
 ::: theorem thm:rigb-stability (Stable and unstable axes)
 Let $I_1 < I_2 < I_3$ and $c \ne 0$. As equilibria of Euler's equations, $(c, 0, 0)$ and $(0, 0, c)$ are stable, and $(0, c, 0)$ is unstable.

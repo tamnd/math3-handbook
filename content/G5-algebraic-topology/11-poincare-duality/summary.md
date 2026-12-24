@@ -15,9 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $[M]$ | the fundamental class of a closed oriented manifold M | @sec:pdual-fundamental-class |
+| $[M]$ | the fundamental class of a closed oriented manifold $M$ | @sec:pdual-fundamental-class |
 | $\varphi \frown \sigma$, $a \frown x$ | the cap product of a cochain and a chain, or of a cohomology class and a homology class | @sec:pdual-cap |
 | $\varinjlim$ | the direct limit of a directed system of abelian groups | @sec:pdual-duality |
-| $H^k_c(M; R)$ | the cohomology with compact supports H^k_c(M; R) of a manifold M | @sec:pdual-duality |
-| $D_M$ | the Poincaré duality map from H^k_c(M; R) to H_(n-k)(M; R) of an oriented manifold M | @sec:pdual-duality |
-| $Q_M$ | the intersection form of a closed oriented manifold M of even dimension | @sec:pdual-consequences |
+| $H^k_c(M; R)$ | the cohomology with compact supports $H^k_c(M; R)$ of a manifold $M$ | @sec:pdual-duality |
+| $D_M$ | the Poincaré duality map from $H^k_c(M; R)$ to $H_{n-k}(M; R)$ of an oriented manifold $M$ | @sec:pdual-duality |
+| $Q_M$ | the intersection form of a closed oriented manifold $M$ of even dimension | @sec:pdual-consequences |

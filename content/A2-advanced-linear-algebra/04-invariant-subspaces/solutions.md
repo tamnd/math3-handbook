@@ -76,7 +76,7 @@ Each $\mathcal{P}_k$ is invariant by @ex:inv-derivative. Let $U \neq \{0\}$ be i
 
 ::: solution exr:inv-projection-eigen
 1. If $Pv = \lambda v$ with $v \neq 0$, then $\lambda v = Pv = P^2 v = \lambda^2 v$, so $\lambda^2 = \lambda$ and $\lambda$ is $0$ or $1$.
-2. By @thm:inv-projection-correspondence, $V = \operatorname{im} P \oplus \ker P$. Each vector of $\operatorname{im} P$ is an eigenvector for $1$, and each nonzero vector of $\ker P$ is an eigenvector for $0$. A basis of $\operatorname{im} P$ followed by a basis of $\ker P$ gives the matrix $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, with $r = \operatorname{rank} P$ ones.
+2. By @thm:inv-projection-correspondence, $V = \operatorname{im} P \oplus \ker P$. Each nonzero vector of $\operatorname{im} P$ is an eigenvector for $1$, and each nonzero vector of $\ker P$ is an eigenvector for $0$. A basis of $\operatorname{im} P$ followed by a basis of $\ker P$ gives the matrix $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, with $r = \operatorname{rank} P$ ones.
 3. Similar matrices have the same trace, and the trace of the diagonal matrix is $r$.
 :::
 

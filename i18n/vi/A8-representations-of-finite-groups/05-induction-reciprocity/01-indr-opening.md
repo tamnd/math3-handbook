@@ -1,7 +1,7 @@
 ---
 title: "Từ một nhóm con lên cả nhóm"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/01-indr-opening.md
-source_hash: "976a1309"
+source_hash: "e9971088"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Thu hẹp $V$ về $C_3 = \langle r \rangle$ với $r = (1\ 2\ 3)$. Phép quay $
 
 Thay vào đó, thu hẹp $V$ về $C_2 = \langle (1\ 2) \rangle$. Phép phản xạ $(1\ 2)$ có các trị riêng $1$ và $-1$. Vậy $\operatorname{Res}\chi = 1 + \varepsilon$, trong đó $\varepsilon$ là đặc trưng không tầm thường của $C_2$.
 
-Trong cả hai trường hợp, bậc $2$ của $\chi$ được chia ra cho các đặc trưng bậc $1$. Một nhóm abel chỉ có các đặc trưng bậc $1$ (@thm:rgal-abelian-degree-one), nên thu hẹp của mọi biểu diễn về một nhóm con abel là một tổng các đường thẳng. Mục 5.5 đảo ngược điều này: các thu hẹp về một nhóm con chặn bậc của các đặc trưng bất khả quy của $G$.
+Trong cả hai trường hợp, bậc $2$ của $\chi$ được chia ra cho các đặc trưng bậc $1$. Các đặc trưng bất khả quy của một nhóm abel đều có bậc $1$ (@thm:rgal-abelian-degree-one), nên thu hẹp của mọi biểu diễn về một nhóm con abel là một tổng các đường thẳng. Mục 5.5 đảo ngược điều này: các thu hẹp về một nhóm con chặn bậc của các đặc trưng bất khả quy của $G$.
 
 ## Tích trong trên hai nhóm
 

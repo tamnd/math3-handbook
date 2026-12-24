@@ -16,15 +16,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $w_n$ | the n-th Witt polynomial, and the n-th ghost component of a Witt vector | @sec:lwit-polynomials |
-| $S_n$ | the polynomial for the n-th component of a sum | @sec:lwit-polynomials |
-| $P_n$ | the polynomial for the n-th component of a product | @sec:lwit-polynomials |
-| $I_n$ | the polynomial for the n-th component of the negative | @sec:lwit-polynomials |
-| $W(A)$ | the ring of Witt vectors over the ring A | @sec:lwit-ring |
-| $W_n(A)$ | the ring of truncated Witt vectors of length n | @sec:lwit-ring |
+| $w_n$ | the $n$-th Witt polynomial, and the $n$-th ghost component of a Witt vector | @sec:lwit-polynomials |
+| $S_n$ | the polynomial for the $n$-th component of a sum | @sec:lwit-polynomials |
+| $P_n$ | the polynomial for the $n$-th component of a product | @sec:lwit-polynomials |
+| $I_n$ | the polynomial for the $n$-th component of the negative | @sec:lwit-polynomials |
+| $W(A)$ | the ring of Witt vectors over the ring $A$ | @sec:lwit-ring |
+| $W_n(A)$ | the ring of truncated Witt vectors of length $n$ | @sec:lwit-ring |
 | $V$ | the Verschiebung, the shift of the components to the right | @sec:lwit-frobenius |
 | $F$ | the Frobenius of the ring of Witt vectors | @sec:lwit-frobenius |
-| $[a]$ | the Witt vector with the components a, 0, 0 and so on | @sec:lwit-frobenius |
-| $\wp$ | the map that takes y to F(y) - y | @sec:lwit-artin-schreier |
-| $\theta$ | the map of Fontaine from W(R) to the valuation ring of the p-adic complex numbers | @sec:lwit-view |
-| $K^\flat$ | the tilt of a perfectoid field K | @sec:lwit-view |
+| $[a]$ | the Witt vector with the components $a$, 0, 0 and so on | @sec:lwit-frobenius |
+| $\wp$ | the map $y \mapsto F(y) - y$ on the Witt vectors | @sec:lwit-artin-schreier |
+| $\theta$ | Fontaine's map from $W(R)$ to the valuation ring of $\mathbb{C}_p$ | @sec:lwit-view |
+| $K^\flat$ | the tilt of a perfectoid field $K$ | @sec:lwit-view |

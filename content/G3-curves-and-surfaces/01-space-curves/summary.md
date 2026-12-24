@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\kappa(s)$ | the curvature of a curve at the parameter s | @sec:scv-any-parameter |
-| $\tau(s)$ | the torsion of a space curve at the parameter s | @sec:scv-any-parameter |
+| $\kappa(s)$ | the curvature of a curve at the parameter $s$ | @sec:scv-any-parameter |
+| $\tau(s)$ | the torsion of a space curve at the parameter $s$ | @sec:scv-any-parameter |
 | $\mathbf{T}(s)$ | the unit tangent vector of a regular curve | @sec:scv-any-parameter |
 | $\mathbf{N}(s)$ | the principal normal vector of a curve with positive curvature | @sec:scv-any-parameter |
-| $\mathbf{B}(s)$ | the binormal vector of a space curve, the cross product of T and N | @sec:scv-any-parameter |
+| $\mathbf{B}(s)$ | the binormal vector of a space curve, the cross product of $\mathbf{T}$ and $\mathbf{N}$ | @sec:scv-any-parameter |

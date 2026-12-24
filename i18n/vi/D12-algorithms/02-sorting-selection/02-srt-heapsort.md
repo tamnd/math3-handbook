@@ -1,12 +1,12 @@
 ---
 title: "Đống và sắp xếp vun đống"
 source: content/D12-algorithms/02-sorting-selection/02-srt-heapsort.md
-source_hash: "a52f2585"
+source_hash: "c894e800"
 translator: agent
 reviewed_by: ""
 ---
 
-Sắp xếp chọn tìm khóa lớn nhất, đặt nó ở cuối, và lặp lại trên phần còn lại. Mỗi lần tìm khóa lớn nhất tốn $n - 1$ phép so sánh, nên phương pháp này thực hiện $\Theta(n^2)$ phép so sánh. Sắp xếp vun đống lặp lại cùng các bước đó, nhưng nó giữ các khóa trong một cây có khóa lớn nhất nằm ở gốc. Khi đó mỗi bước chỉ tốn $O(\log n)$ phép so sánh. Cây không cần con trỏ: nó được lưu ngay trong mảng.
+Sắp xếp chọn tìm khóa lớn nhất, đặt nó ở cuối, và lặp lại trên phần còn lại. Mỗi lần tìm khóa lớn nhất tốn nhiều nhất $n - 1$ phép so sánh, nên phương pháp này thực hiện $\Theta(n^2)$ phép so sánh. Sắp xếp vun đống lặp lại cùng các bước đó, nhưng nó giữ các khóa trong một cây có khóa lớn nhất nằm ở gốc. Khi đó mỗi bước chỉ tốn $O(\log n)$ phép so sánh. Cây không cần con trỏ: nó được lưu ngay trong mảng.
 
 ## Đống
 

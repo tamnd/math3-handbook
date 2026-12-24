@@ -8,7 +8,7 @@ Around 1960 Birch and Swinnerton-Dyer counted the points of elliptic curves modu
 The logarithm of $\prod_{p \le X} N_p/p$, over the primes of good reduction, against $\log\log X$ for 21 bounds $X = 10^{k/4}$ from $10$ to $10^6$. The four curves have conductors 11, 37, 389 and 5077 and ranks 0, 1, 2 and 3. Dashed lines of slopes 0, 1, 2 and 3 are drawn through the last point of each.
 :::
 
-The product is formally the value at $s = 1$ of the L-function of the curve. Birch and Swinnerton-Dyer conjectured that the order of the zero of $L(E, s)$ at $s = 1$ is the rank, and they predicted the leading coefficient. The conjecture is open, and it is one of the Millennium Problems of the Clay Institute.
+The product is formally the value at $s = 1$ of the L-function of the curve. Birch and Swinnerton-Dyer conjectured that the order of the zero of $L(E, s)$ at $s = 1$ is the rank, and they predicted the leading coefficient. The conjecture is not proved in general, and it is one of the Millennium Problems of the Clay Institute.
 
 The L-function makes sense at $s = 1$ because elliptic curves over $\mathbb{Q}$ are modular: their L-functions are those of cusp forms of weight 2. Wiles, Taylor, Breuil, Conrad and Diamond proved this between 1995 and 2001, and its semistable case proved Fermat's last theorem. This chapter states both results, checks them on the curves of conductors 11 and 37, and outlines the proof of Fermat's last theorem.
 

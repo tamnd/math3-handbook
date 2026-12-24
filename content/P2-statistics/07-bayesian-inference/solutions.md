@@ -144,6 +144,6 @@ Conditioning on $X$: $E(\delta\theta) = E(\delta E(\theta \mid X)) = E\delta^2$.
 :::
 
 ::: hint exr:conj-compute-hpd
-1. On $C \setminus D$ the density is at least $c$, and on $D \setminus C$ it is below $c$. Since $P(D) \ge P(C)$, the mass of $D \setminus C$ is at least that of $C \setminus D$, so its length is larger.
+1. On $C \setminus D$ the density is at least $c$, and on $D \setminus C$ it is below $c$. Since $P(D) \ge P(C)$, the mass of $D \setminus C$ is at least that of $C \setminus D$, so its length is at least as large.
 2. Use the quantile functions of the package `bayes`. For $\operatorname{Beta}(3, 11)$ at 95% you should find $[0.032, 0.421]$.
 :::

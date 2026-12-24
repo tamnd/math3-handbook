@@ -1,0 +1,11 @@
+key: openai2026t
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: An Upper Bound of 9/4 for the Matrix Multiplication Exponent
+series: Preprint of October 2, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf
+open: true
+note: Claims that the exponent of matrix multiplication over the complex numbers is at most 9/4. Not refereed.

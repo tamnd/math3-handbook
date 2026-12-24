@@ -26,4 +26,4 @@ title: Summary
 | $\chi_0$ | the trivial character of $\mathbb{F}_p^\times$ | @sec:cyfd-jacobi |
 | $g(\chi)$ | the Gauss sum of a character $\chi$ | @sec:cyfd-jacobi |
 | $J(\chi, \psi)$ | the Jacobi sum of $\chi$ and $\psi$ | @sec:cyfd-jacobi |
-| $C_i$ | the classes of order $p$ on which $\sigma_a$ is multiplication by $a^i$ | @sec:cyfd-after |
+| $C_i$ | the classes of order $1$ or $p$ on which $\sigma_a$ is multiplication by $a^i$ | @sec:cyfd-after |

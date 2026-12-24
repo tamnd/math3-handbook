@@ -1,7 +1,7 @@
 ---
 title: "Định lý cơ bản của giải tích"
 source: content/N6-measure/10-differentiation/06-ldiff-ftc.md
-source_hash: "ae639c5c"
+source_hash: "197dfa63"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cho $F$ khả vi tại mọi điểm của $[a, b]$, với các đạo hàm mộ
 :::
 
 ::: proof
-Theo định lý giá trị trung bình $|F(x) - F(y)| \le L |x - y|$, nên $F$ là hàm Lipschitz, do đó liên tục tuyệt đối. Phần 2 của @thm:ldiff-ftc cho kết quả. Đạo hàm đo được, vì nó là giới hạn của các hàm liên tục $k (F(x + \frac1k) - F(x))$, với $F = F(b)$ bên phải $b$.
+Theo định lý giá trị trung bình $|F(x) - F(y)| \le L |x - y|$, nên $F$ là hàm Lipschitz, do đó liên tục tuyệt đối. Phần 2 của @thm:ldiff-ftc cho kết quả. Đạo hàm đo được: trên $[a, b)$ nó là giới hạn của các hàm liên tục $k (F(x + \frac1k) - F(x))$, với $F = F(b)$ bên phải $b$, và một điểm không làm thay đổi tính đo được.
 :::
 
 Ở đây gọi hàm Volterra của @rem:riem-volterra là $W$. Nó có đạo hàm bị chặn trên $[0, 1]$, nên $\int_0^1 W' = W(1) - W(0)$ với tích phân Lebesgue, trong khi tích phân Riemann của $W'$ không tồn tại.

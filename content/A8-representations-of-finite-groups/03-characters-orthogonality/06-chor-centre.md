@@ -4,7 +4,7 @@ title: The center of the group algebra
 
 The class functions on $G$ have a twin inside the group algebra: the elements $\sum_g a_g g$ whose coefficients are constant on classes. This section shows that they form the center of $\mathbb{C}[G]$, and that the irreducible characters give a basis of the center made of idempotents.
 
-::: proposition prop:chor-class-sums (Class sums)
+::: proposition prop:chor-class-sums (Class sums) {lean="none: the proof needs the centre of the group algebra and its basis of class sums, which Mathlib does not describe, and is left to a later pass"}
 For a class $C$ of $G$, the **class sum** is $z_C = \sum_{g \in C}g \in \mathbb{C}[G]$. The class sums form a basis of the center $Z(\mathbb{C}[G])$. A product $z_Cz_D$ is a sum $\sum_E a_{CDE}z_E$ with integers $a_{CDE} \ge 0$.
 :::
 
@@ -16,7 +16,7 @@ So $Z(\mathbb{C}[G])$ has the dimension $r$, the number of classes, as $\mathcal
 
 ## Central idempotents
 
-::: theorem thm:chor-central-idempotents (Central idempotents)
+::: theorem thm:chor-central-idempotents (Central idempotents) {lean="none: the proof needs the centre of the group algebra and its basis of class sums, which Mathlib does not describe, and is left to a later pass"}
 For $\chi \in \operatorname{Irr}(G)$ put
 $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
 1. $e_\chi$ is central in $\mathbb{C}[G]$.

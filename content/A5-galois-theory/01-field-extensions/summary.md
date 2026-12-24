@@ -15,12 +15,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $L/K$ | a field extension: a field L with a subfield K | @sec:fext-extensions |
-| $[L : K]$ | the degree of L over K, the dimension of L as a space over K | @sec:fext-extensions |
-| $K(S)$, $K(\alpha)$ | the smallest subfield of L that contains K and S, or K and α | @sec:fext-adjoin |
-| $m_\alpha$, $m_{\alpha, K}$ | the minimal polynomial of an element α over K | @sec:fext-algebraic |
-| $\mu_\beta$ | the linear map x ↦ βx of L over K | @sec:fext-compute |
-| $N_{L/K}(\beta)$ | the field norm of β, the determinant of multiplication by β | @sec:fext-compute |
-| $\operatorname{Tr}_{L/K}(\beta)$ | the field trace of β, the trace of multiplication by β | @sec:fext-compute |
-| $EF$ | the compositum of two subfields E and F of a field | @sec:fext-tower |
+| $L/K$ | a field extension: a field $L$ with a subfield $K$ | @sec:fext-extensions |
+| $[L : K]$ | the degree of $L$ over $K$, the dimension of $L$ as a space over $K$ | @sec:fext-extensions |
+| $K(S)$, $K(\alpha)$ | the smallest subfield of $L$ that contains $K$ and $S$, or $K$ and $\alpha$ | @sec:fext-adjoin |
+| $m_\alpha$, $m_{\alpha, K}$ | the minimal polynomial of an element $\alpha$ over $K$ | @sec:fext-algebraic |
+| $\mu_\beta$ | the linear map $x \mapsto \beta x$ of $L$ over $K$ | @sec:fext-compute |
+| $N_{L/K}(\beta)$ | the field norm of $\beta$, the determinant of multiplication by $\beta$ | @sec:fext-compute |
+| $\operatorname{Tr}_{L/K}(\beta)$ | the field trace of $\beta$, the trace of multiplication by $\beta$ | @sec:fext-compute |
+| $EF$ | the compositum of two subfields $E$ and $F$ of a field | @sec:fext-tower |
 | $\overline{\mathbb{Q}}$ | the field of algebraic numbers in ℂ | @sec:fext-finite-algebraic |

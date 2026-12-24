@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D3-graph-theory/12-kuratowski/summary.md
-source_hash: "c85f7bf5"
+source_hash: "ef293ab8"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $G^{*}$ | đồ thị đối ngẫu của một đồ thị phẳng đã vẽ G, với một đỉnh trong mỗi mặt của G và một cạnh đi ngang qua mỗi cạnh của G | @sec:kur-plane-graphs |
-| $G/e$ | đồ thị G/e mà phép co cạnh e của G cho ra | @sec:kur-kuratowski |
-| $\gamma(G)$ | giống của một đồ thị liên thông G, giống nhỏ nhất của một hệ quay của G, viết là gamma(G) | @sec:kur-heawood |
-| $H(g)$ | số Heawood của giống g, phần nguyên của (7 + sqrt(1 + 48g))/2, viết là H(g) | @sec:kur-heawood |
+| $G^{*}$ | đồ thị đối ngẫu của một đồ thị phẳng đã vẽ $G$, với một đỉnh trong mỗi mặt của $G$ và một cạnh đi ngang qua mỗi cạnh của $G$ | @sec:kur-plane-graphs |
+| $G/e$ | đồ thị $G/e$ mà phép co cạnh $e$ của $G$ cho ra | @sec:kur-kuratowski |
+| $\gamma(G)$ | giống của một đồ thị liên thông $G$, giống nhỏ nhất của một hệ quay của $G$ | @sec:kur-heawood |
+| $H(g)$ | số Heawood của giống $g$, phần nguyên của $(7 + \sqrt{1 + 48g})/2$ | @sec:kur-heawood |

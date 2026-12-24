@@ -24,7 +24,7 @@ Restrict $V$ to $C_3 = \langle r \rangle$ with $r = (1\ 2\ 3)$. The rotation $r$
 
 Restrict $V$ to $C_2 = \langle (1\ 2) \rangle$ instead. The reflection $(1\ 2)$ has the eigenvalues $1$ and $-1$. So $\operatorname{Res}\chi = 1 + \varepsilon$, where $\varepsilon$ is the nontrivial character of $C_2$.
 
-In both cases the degree $2$ of $\chi$ is split among characters of degree $1$. A group that is abelian has only characters of degree $1$ (@thm:rgal-abelian-degree-one), so the restriction of any representation to an abelian subgroup is a sum of lines. Section 5.5 turns this around: the restrictions to a subgroup bound the degrees of the irreducible characters of $G$.
+In both cases the degree $2$ of $\chi$ is split among characters of degree $1$. The irreducible characters of an abelian group all have degree $1$ (@thm:rgal-abelian-degree-one), so the restriction of any representation to an abelian subgroup is a sum of lines. Section 5.5 turns this around: the restrictions to a subgroup bound the degrees of the irreducible characters of $G$.
 
 ## Inner products on two groups
 

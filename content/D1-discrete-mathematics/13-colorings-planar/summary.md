@@ -17,6 +17,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\chi(G)$ | the chromatic number of a graph G, the least k for which G has a proper coloring with k colors | @sec:vertex-colorings |
-| $\alpha(G)$ | the independence number of a graph G, the largest size of an independent set of vertices | @sec:vertex-colorings |
-| $\chi'(G)$ | the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors | @sec:edge-colorings |
+| $\chi(G)$ | the chromatic number of a graph $G$, the least $k$ for which $G$ has a proper coloring with $k$ colors | @sec:vertex-colorings |
+| $\alpha(G)$ | the independence number of a graph $G$, the largest size of an independent set of vertices | @sec:vertex-colorings |
+| $\chi'(G)$ | the chromatic index of a graph $G$, the least $k$ for which $G$ has a proper edge coloring with $k$ colors | @sec:edge-colorings |

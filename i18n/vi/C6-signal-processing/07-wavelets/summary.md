@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/07-wavelets/summary.md
-source_hash: "135cdaae"
+source_hash: "4b425cb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,18 +20,18 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f_{j, k}$ | hàm f ở tỉ lệ j, dời đi k | @sec:wvlt-mra |
+| $f_{j, k}$ | hàm $f$ ở tỉ lệ $j$, dời đi $k$ | @sec:wvlt-mra |
 | $\varphi$ | hàm tỉ lệ | @sec:wvlt-mra |
 | $\psi$ | sóng con | @sec:wvlt-basis |
-| $V_j$ | không gian của tỉ lệ j | @sec:wvlt-mra |
-| $W_j$ | các chi tiết giữa V_j và V_{j+1} | @sec:wvlt-basis |
-| $P_j$ | phép chiếu trực giao lên V_j | @sec:wvlt-mra |
+| $V_j$ | không gian của tỉ lệ $j$ | @sec:wvlt-mra |
+| $W_j$ | các chi tiết giữa $V_j$ và $V_{j+1}$ | @sec:wvlt-basis |
+| $P_j$ | phép chiếu trực giao lên $V_j$ | @sec:wvlt-mra |
 | $h$ | bộ lọc thông thấp của hàm tỉ lệ | @sec:wvlt-mra |
 | $g$ | bộ lọc thông cao của sóng con | @sec:wvlt-basis |
-| $m_0$, $m_1$ | các biến đổi của h và g, chia cho căn bậc hai của 2 | @sec:wvlt-basis |
-| $a_j[k]$ | các trung bình ở tỉ lệ j | @sec:wvlt-fast |
-| $d_j[k]$ | các chi tiết ở tỉ lệ j | @sec:wvlt-fast |
+| $m_0$, $m_1$ | các biến đổi của $h$ và $g$, chia cho căn bậc hai của 2 | @sec:wvlt-basis |
+| $a_j[k]$ | các trung bình ở tỉ lệ $j$ | @sec:wvlt-fast |
+| $d_j[k]$ | các chi tiết ở tỉ lệ $j$ | @sec:wvlt-fast |
 | $\Phi$ | tích vô hạn, biến đổi của hàm tỉ lệ | @sec:wvlt-cascade |
-| $B_p$ | đa thức nhỏ nhất cho p mômen triệt tiêu | @sec:wvlt-daubechies |
+| $B_p$ | đa thức nhỏ nhất cho $p$ mômen triệt tiêu | @sec:wvlt-daubechies |
 | $\tilde h$ | bộ lọc thông thấp của phần phân tích trong một cặp bộ lọc song trực giao | @sec:wvlt-lifting |
 | $\tilde\psi$ | sóng con của phần phân tích trong một cặp song trực giao | @sec:wvlt-lifting |

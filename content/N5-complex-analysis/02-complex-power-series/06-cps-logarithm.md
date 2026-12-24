@@ -59,7 +59,7 @@ Other cuts give other branches. For a real $\alpha$, let $\arg_\alpha z$ be the 
 @fig:cps-log-branch follows the argument of $e^{it}$ continuously as $t$ runs from $0$ to $2\pi$. It starts at $0$ and ends at $2\pi$, although the point has come back to $1$. A continuous logarithm would have to come back to its first value. The proof turns this picture into an argument.
 
 ::: figure fig:cps-log-branch {fig=n5-cps-log-branch width=0.65}
-The argument of the point $e^{it}$ of the unit circle, for $0 \le t \le 2\pi$. Followed continuously, it is $t$, and it gains $2\pi = 6.283$ after one turn (ink). The principal argument $\operatorname{Arg} e^{it}$ (series1) agrees with it up to $t = \pi$, and then jumps down by $2\pi$.
+The argument of the point $e^{it}$ of the unit circle, for $0 \le t \le 2\pi$. Followed continuously, it is $t$, and it gains $2\pi = 6.283$ after one turn (solid). The principal argument $\operatorname{Arg} e^{it}$ (dashed) agrees with it up to $t = \pi$, and then jumps down by $2\pi$.
 :::
 
 ::: proposition prop:cps-no-global-log (No logarithm on the punctured plane)

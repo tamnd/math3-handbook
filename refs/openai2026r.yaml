@@ -1,0 +1,11 @@
+key: openai2026r
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The conjectures of Leopoldt and Gross-Kuz'min
+series: Preprint of December 8, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf
+open: true
+note: Claims both conjectures for each number field and each prime. Not refereed.

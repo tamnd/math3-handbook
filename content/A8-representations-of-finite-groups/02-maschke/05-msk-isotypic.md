@@ -6,7 +6,7 @@ By Maschke's theorem a representation $V$ over $\mathbb{C}$ is a direct sum of i
 
 For an irreducible $W$, the isotypic component $V_W$ is the sum of all subrepresentations of $V$ equivalent to $W$ (A6, @def:ssm-isotypic). If $V = \bigoplus_i W_i$ with irreducible $W_i$, then $V_W$ is the sum of the $W_i$ equivalent to $W$, and $V$ is the direct sum of its isotypic components (A6, @prop:ssm-isotypic). The number $m_W(V)$ of $W_i$ equivalent to $W$ does not depend on the splitting (A6, @prop:ssm-multiplicity). It is the multiplicity of $W$ in $V$.
 
-::: proposition prop:msk-multiplicity-hom (Multiplicity by intertwiners)
+::: proposition prop:msk-multiplicity-hom (Multiplicity by intertwiners) {lean="none: the proof needs the decomposition of a representation into isotypic components, which is long and left to a later pass"}
 Let $V$ be a representation of $G$ over $\mathbb{C}$ and $W$ an irreducible one. Then
 $$ m_W(V) = \dim \operatorname{Hom}_G(W, V) = \dim \operatorname{Hom}_G(V, W) . $$
 :::

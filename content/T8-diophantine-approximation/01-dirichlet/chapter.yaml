@@ -1,0 +1,5 @@
+title: Dirichlet's approximation theorem
+budget: 29
+concepts: [successive-minima, minkowski-second-theorem, polar-convex-body, khinchin-transference-principle, kronecker-approximation-theorem, badly-approximable-vector, lll-reduced-basis]
+figures: [t8-dgeo-two-numbers, t8-dgeo-box, t8-dgeo-error-plot, t8-dgeo-minima, t8-dgeo-octahedron, t8-dgeo-flag, t8-dgeo-polar, t8-dgeo-kronecker, t8-dgeo-lll]
+sources: [dirichlet1842, kronecker1884, minkowski1896, perron1921, khinchin1926b, jarnik1936, mahler1939, cassels1957, cassels1997, schmidt1980, hardy2008, lenstralenstralovasz1982, dani1985, miccianciogoldwasser2002, mathlib2026]

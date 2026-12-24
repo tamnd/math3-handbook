@@ -13,6 +13,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{Z}[\sqrt d]$ | the ring of the numbers x + y sqrt(d) with integers x and y | @sec:pell-composition |
-| $N(x + y\sqrt d)$ | the norm x^2 - d y^2 of x + y sqrt(d) | @sec:pell-composition |
-| $x_1 + y_1\sqrt d$ | the fundamental solution of x^2 - d y^2 = 1, also written ε | @sec:pell-all |
+| $\mathbb{Z}[\sqrt d]$ | the ring of the numbers $x + y \sqrt{d}$ with integers $x$ and $y$ | @sec:pell-composition |
+| $N(x + y\sqrt d)$ | the norm $x^2 - d y^2$ of $x + y\sqrt{d}$ | @sec:pell-composition |
+| $x_1 + y_1\sqrt d$ | the fundamental solution of $x^2 - d y^2 = 1$, also written $\varepsilon$ | @sec:pell-all |

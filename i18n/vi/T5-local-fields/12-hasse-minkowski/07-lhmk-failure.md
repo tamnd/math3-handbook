@@ -1,12 +1,12 @@
 ---
 title: "Khi nguyên lý không còn đúng"
 source: content/T5-local-fields/12-hasse-minkowski/07-lhmk-failure.md
-source_hash: "edf43f49"
+source_hash: "88b331a6"
 translator: agent
 reviewed_by: ""
 ---
 
-Với các dạng toàn phương, nếu có nghiệm tại mọi chỗ thì có nghiệm hữu tỉ. Điều này có đúng với các phương trình khác không? Chỉ cần tăng bậc thêm một chút là đã quá nhiều. Lind năm 1940 và Reichardt năm 1942 đã tìm ra ví dụ đầu tiên.
+Với các dạng toàn phương, nếu có nghiệm tại mọi chỗ thì có nghiệm hữu tỉ. Điều này có đúng với các phương trình khác không? Với bậc cao hơn, điều này có thể sai. Lind năm 1940 và Reichardt năm 1942 đã tìm ra ví dụ đầu tiên.
 
 ::: theorem thm:lhmk-lind-reichardt (Lind và Reichardt) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Phương trình

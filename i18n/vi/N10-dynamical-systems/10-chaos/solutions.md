@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/10-chaos/solutions.md
-source_hash: "7e233be3"
+source_hash: "aa98668a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:chao-entropy
 1. Cực đại theo $i < n + 1$ bao gồm cực đại theo $i < n$. Vậy một tập $(n, \varepsilon)$-tách cũng là $(n + 1, \varepsilon)$-tách.
 2. $h(f) = 0$, vì $d(f(x), f(y)) \le d(x, y)$ cho $d_n = d$ (@exr:chao-rotation-entropy).
-3. $\log 3$, và $\log(1 + \sqrt3) = 1.005$, nghiệm Perron của ma trận có các hàng $(1, 1, 1)$, $(1, 1, 1)$ và $(1, 1, 0)$, với đa thức đặc trưng $-x (x^2 - 2x - 2)$.
+3. $\log 3$, và $\log(1 + \sqrt3) = 1.005$, lôgarit của nghiệm Perron của ma trận có các hàng $(1, 1, 1)$, $(1, 1, 1)$ và $(1, 1, 0)$, với đa thức đặc trưng $-x (x^2 - 2x - 2)$.
 :::
 
 ::: answer chk:chao-interval-entropy

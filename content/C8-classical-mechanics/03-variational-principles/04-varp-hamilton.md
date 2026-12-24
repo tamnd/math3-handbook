@@ -17,7 +17,7 @@ its action. A variation of $\gamma$ with fixed ends is a smooth map $(-\varepsil
 
 For a natural system $L = T - U$. The action is the integral of the kinetic energy minus the potential energy, not of the total energy. The ends and the times $a$, $b$ stay fixed, and the varied curves need not have the energy of $\gamma$.
 
-::: theorem thm:varp-hamilton-principle (Hamilton's principle)
+::: theorem thm:varp-hamilton-principle (Hamilton's principle) {lean="none: the proof joins variations in several charts along one curve on a manifold, which is not done in Lean"}
 A smooth curve $\gamma \colon [a, b] \to Q$ is a motion of $(Q, L)$ if and only if it is stationary for the action.
 :::
 

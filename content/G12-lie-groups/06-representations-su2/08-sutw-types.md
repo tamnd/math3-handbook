@@ -66,7 +66,7 @@ The three types with their invariant form, the map $J$, the value of the integra
 :::
 
 ::: check chk:sutw-types
-1. Which type has the representation of $SU(2)$ of dimension $4$? Which one of dimension $5$?
+1. Which type does the representation of $SU(2)$ of dimension $4$ have, and which the one of dimension $5$?
 2. Let $V$ have the quaternionic type. Does $V \oplus V$ have a basis in which all $g$ are real matrices?
 3. Find the type of the representation $e^{it} \mapsto e^{ikt}$ of $U(1)$ for each $k \in \mathbb{Z}$.
 :::

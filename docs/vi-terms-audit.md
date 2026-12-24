@@ -4237,10 +4237,23 @@ Terms that the plan homes, by chapter:
 | 9 | uniform law of large numbers | luật số lớn đều |
 | 10 | process with sub-Gaussian increments; separable process | quá trình có gia số dưới Gauss; quá trình khả li |
 | 10 | chaining; Dudley's inequality; entropy integral | phương pháp xâu chuỗi; bất đẳng thức Dudley; tích phân entropy |
+| 10 | chain; link; parent of a point; net of a level; version | chuỗi; mắt xích; điểm cha của một điểm; lưới thứ k; bản sửa đổi |
+| 10 | separable version; separating set; union bound; metric entropy | bản sửa đổi khả li; tập tách; cận hợp; entropy mêtric |
+| 10 | modulus of continuity; dyadic points; tent function; greedy net; stationary | môđun liên tục; các điểm nhị phân; hàm hình lều; lưới tham lam; dừng |
 | 11 | descent cone; statistical dimension; exact recovery | nón giảm; số chiều thống kê; khôi phục chính xác |
+| 11 | covariance matrix; sample; gap (of eigenvalues); first principal component | ma trận hiệp phương sai; mẫu; khe; thành phần chính thứ nhất |
+| 11 | coupon collector; scaled basis; support; sparse; nearly sparse | bài toán sưu tầm phiếu; cơ sở nhân với √n; giá; thưa; gần thưa |
+| 11 | convex program; linear program; basis pursuit; compressed sensing (as in C6) | quy hoạch lồi; quy hoạch tuyến tính; theo đuổi cơ sở; lấy mẫu nén |
+| 11 | restricted isometry; restricted isometry constant (as in C6) | tính đẳng cự hạn chế; hằng số đẳng cự hạn chế |
+| 11 | section; chord; codimension; translate; noise level | lát cắt; dây cung; số đối chiều; tập tịnh tiến; mức nhiễu |
+| 11 | nuclear norm; splitting method; stopping rule; threshold; power method | chuẩn hạt nhân; phương pháp tách; quy tắc dừng; ngưỡng; phương pháp lũy thừa |
+| 11 | sharp change (from failure to success) | sự chuyển đột ngột |
 | 12 | generic chaining; admissible sequence; γ₂ functional; growth condition | phương pháp xâu chuỗi tổng quát; dãy chấp nhận được; phiếm hàm γ₂; điều kiện tăng trưởng |
 | 12 | majorizing measure; majorizing measure theorem | độ đo trội; định lý độ đo trội |
 | 12 | matrix deviation inequality; Bernoulli process; selector process | bất đẳng thức độ lệch của ma trận; quá trình Bernoulli; quá trình chọn |
+| 12 | part, piece, rest (of a partition step); greedy cut; long run, short run | phần, mảnh, phần còn lại; phép cắt tham lam; chặng dài, chặng ngắn |
+| 12 | admissible sequence of partitions; branch, cell; weights | dãy phân hoạch chấp nhận được; nhánh, ô; bộ trọng số |
+| 12 | $p$-small; cover time; convex hull | $p$-nhỏ; thời gian phủ; bao lồi |
 
 ### 5.33 Differential topology (G9)
 
@@ -4311,6 +4324,11 @@ Terms that the plan homes, by chapter:
 | 9 | h-cobordism; h-cobordism theorem; cancellation of handles | h-cobordism; định lý h-cobordism; phép khử quai |
 | 9 | Whitney disc; Whitney trick | đĩa Whitney; thủ thuật Whitney |
 | 9 | generalized Poincaré conjecture; homotopy sphere | giả thuyết Poincaré tổng quát; mặt cầu đồng luân |
+| 9 | to trade a 1-handle for a 3-handle; to cancel (two handles) | đổi một 1-quai lấy một 3-quai; khử lẫn nhau |
+| 9 | lens (between two arcs); sheet; flow line | hình thấu kính; tờ; đường dòng |
+| 9 | homology sphere; contractible; star-shaped | mặt cầu đồng điều; co rút được; có hình sao |
+| 9 | obstruction; torsion of an h-cobordism; Whitehead group; group ring | vật cản, as in G4; độ xoắn; nhóm Whitehead; vành nhóm |
+| 9 | s-cobordism theorem; elementary matrix; change of basis | định lý s-cobordism; ma trận sơ cấp; phép đổi cơ sở |
 | 10 | exotic sphere; Milnor's sphere bundle; Milnor's invariant | mặt cầu lạ; phân thớ mặt cầu của Milnor; bất biến Milnor |
 | 10 | plumbing; group of homotopy spheres; twisted sphere | phép dán ống; nhóm các mặt cầu đồng luân; mặt cầu xoắn |
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
@@ -4421,8 +4439,15 @@ Terms that the plan homes, by chapter:
 | 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
 | 8 | two-distance set; Ray-Chaudhuri-Wilson theorem; Frankl-Wilson theorem | tập hai khoảng cách; định lý Ray-Chaudhuri-Wilson; định lý Frankl-Wilson |
 | 8 | Borsuk's problem; skew set-pairs theorem; weakly saturated graph | bài toán Borsuk; định lý cặp tập lệch; đồ thị bão hòa yếu |
+| 8 | town rule; incidence vector; inclusion matrix | luật của thị trấn, and điều kiện for any other condition; vectơ liên thuộc; ma trận bao hàm |
+| 8 | biclique; clique; star; piece (of a set that is cut) | biclique; clique; hình sao; mảnh |
+| 8 | half set; sign vector; skew set pairs; general position | tập nửa, a set of half the size; vectơ dấu; các cặp tập lệch; vị trí tổng quát |
 | 9 | Combinatorial Nullstellensatz; cap set | Nullstellensatz tổ hợp; tập mũ |
 | 9 | slice rank; Croot-Lev-Pach lemma | hạng lát; bổ đề Croot-Lev-Pach |
+| 9 | zero, common zero, zero set (of polynomials); total degree; grid; power series | nghiệm, nghiệm chung, tập nghiệm; bậc toàn phần; lưới; chuỗi lũy thừa |
+| 9 | support; weight; layer; diagonal function; rate (of a construction) | giá; trọng số; tầng; hàm đường chéo; tốc độ |
+| 9 | complete cap; tri-colored sum-free set; parallel class; supremum | tập mũ đầy đủ; tập không chứa tổng ba màu; lớp; cận trên đúng |
+| 9 | card, deck, feature, filling (of the game); record; free point; machine word | lá bài, bộ bài, đặc điểm, kiểu tô; kỷ lục; điểm tự do; từ máy |
 | 10 | flag algebra; flag of a type; flag density | đại số cờ; cờ của một kiểu; mật độ cờ |
 | 10 | positive homomorphism; semidefinite method; Goodman's theorem | đồng cấu dương; phương pháp nửa xác định; định lý Goodman |
 | 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
@@ -4511,6 +4536,14 @@ Words that need a choice:
 | light cone; sheet (of the cone) | nón ánh sáng; tầng, as in tầng trên, tầng dưới |
 | load, full (of a dyadic cube); capacity of a cube | tải, đầy tải; dung lượng. Dung tích stays the Hausdorff content |
 | exceptional direction | hướng ngoại lệ |
+| outer normal; outer unit normal; mean normal | pháp tuyến ngoài; pháp tuyến đơn vị ngoài; pháp tuyến trung bình, always as vectors |
+| strict convergence (of BV functions) | hội tụ ngặt |
+| set of least perimeter; density bounds; bump (of a graph) | tập có chu vi nhỏ nhất; các cận mật độ; bướu |
+| cusp; double cone; chord; interior angle; half-angle | điểm lùi; nón kép; dây cung; góc trong; nửa góc ở tâm |
+| edge of a half-plane; edge (of a square, of a pixel) | bờ của nửa mặt phẳng; cạnh |
+| pixel; neighbor of a pixel; data; admissible | điểm ảnh; điểm ảnh kề; dữ liệu; chấp nhận được |
+| minimum cut; the smallest minimum cut; maximum flow; flow (in a network) | lát cắt cực tiểu; lát cắt cực tiểu nhỏ nhất, the smallest as a set; luồng cực đại; luồng. Lát cắt của dòng is the slice of a current |
+| Caccioppoli set | tập Caccioppoli |
 
 Terms that the plan homes, by chapter:
 
@@ -4536,6 +4569,9 @@ Terms that the plan homes, by chapter:
 | 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
 | 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
 | 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
+| 8 | sheet; lid; tooth; tentacle; cone over a current; filling of a cycle | tấm; nắp; răng; xúc tu; nón trên một dòng; phần lấp của một chu trình |
+| 8 | affine homotopy; proper on; simple unit m-vector; outer normal first | đồng luân affine; riêng trên; m-vectơ đơn có độ dài đơn vị; pháp tuyến ngoài đứng trước |
+| 8 | price of a decomposition; gain of an arc; polyhedral chain; winding number | chi phí của một phân tích; lợi ích của một cung; xích đa diện; số vòng quấn |
 | 9 | deformation theorem; Federer-Fleming compactness theorem; closure theorem | định lý biến dạng; định lý compact Federer-Fleming; định lý đóng |
 | 9 | mass-minimizing current; calibration; calibrated current; Wirtinger's inequality for forms | dòng cực tiểu hóa khối lượng; dạng định cỡ; dòng được định cỡ; bất đẳng thức Wirtinger cho dạng |
 | 10 | varifold; rectifiable varifold; stationary varifold; first variation of a varifold | varifold; varifold khả trường; varifold dừng; biến phân bậc nhất của varifold |
@@ -4674,6 +4710,10 @@ Words of the running text:
 | tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
 | class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
 | the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
+| guess; to catch (a set at a place); place; to escape; guessing game | phỏng đoán; bắt được (một tập tại một chỗ); chỗ; thoát; trò chơi phỏng đoán |
+| node; root; level; immediate successor; branch; ladder (of a tree) | đỉnh; gốc; tầng; đỉnh kế tiếp trực tiếp; nhánh; thang |
+| normal tree; ramified set; rigid tree; to seal an antichain | cây chuẩn tắc; tập phân nhánh; cây cứng; niêm phong một phản xích |
+| club filter; closure points (of a function); birthday (of a set in L) | bộ lọc club; điểm đóng; ngày sinh |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
@@ -4731,6 +4771,19 @@ Words that need a choice:
 | Hermite's theorem; Lindemann's theorem; Liouville's theorem | định lý Hermite về $e$; định lý Lindemann về $\pi$; định lý Liouville về xấp xỉ. The theorems of T2 and N5 with the same names keep their full names |
 | conjecture; open problem; heuristic argument | giả thuyết; bài toán mở; lập luận kinh nghiệm |
 | milestone (of the volume); stated without proof | cột mốc; được phát biểu mà không chứng minh |
+| best denominator; common denominator; error (of a denominator) | mẫu số tốt nhất; mẫu số chung; sai số |
+| lattice point; integer relation | điểm dàn; hệ thức nguyên |
+| minimal vectors; to attain (a minimum); i-th minimum | các vectơ đạt cực tiểu; đạt; cực tiểu liên tiếp thứ $i$ |
+| exponent of approximation; target (of Kronecker's theorem); to come near | số mũ xấp xỉ; điểm đích; đến gần, never hội tụ for a set of multiples |
+| size-reduced; Lovász condition; swap, exchange (in LLL) | rút gọn độ dài; điều kiện Lovász; bước đổi chỗ |
+| stacked bases; flag; octahedron; half axis | các cơ sở xếp chồng; cờ; khối tám mặt; bán trục |
+| approximation constant; equivalent numbers; joining matrix | hằng số xấp xỉ; các số tương đương; ma trận nối hai số |
+| tail (of a continued fraction); from some place on; after a shift; block | phần đuôi; từ một chỗ nào đó trở đi; sau một phép dịch; khối |
+| sail; corner of a sail | cánh buồm; đỉnh |
+| neighbor (of a Markov triple); descent; uniqueness conjecture | bộ ba kề (T1 says láng giềng); phép xuống thang; giả thuyết duy nhất |
+| Hall's ray; to crowd at 3 | tia Hall; dồn về $3$ |
+| Padé approximant; type; exact order of the error | xấp xỉ Padé, with the English in brackets once; kiểu; cấp đúng của sai số |
+| three-distance theorem; almost all q; Zaremba's conjecture | định lý ba khoảng cách; hầu hết $q$; giả thuyết Zaremba |
 
 Terms that the plan homes, by chapter:
 
@@ -4763,3 +4816,106 @@ Terms that the plan homes, by chapter:
 | 11 | Schmidt's game; winning set; Khinchin-Groshev theorem; Littlewood's conjecture | trò chơi Schmidt; tập thắng; định lý Khinchin-Groshev; giả thuyết Littlewood |
 
 Volumes named in the front and back matter: T3 Lý thuyết số giải tích; T5 Trường địa phương; T13 Điểm hữu tỉ; T21 Độ cao và giao bất thường; T22 Siêu việt và chu kỳ; N16 Lý thuyết ergodic.
+
+### 5.38 Computational complexity (D14)
+
+These words were decided from the plan (docs/plan/76_d14.md) and compared with the registry and with the Vietnamese pages of F5, D12, D4, D5 and C9. They hold for the whole volume. The words of F2, F5, D1, D3, D4, D5, D12, A2, P1 and P4 stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): time-constructible, oblivious machine, catalytic register, tally set, paddable set, advice, promise problem, parsimonious, permanent, forrelation, algebrization, gap problem, assignment tester and label cover. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| time, memory, space (of a machine); logarithmic space | thời gian; bộ nhớ; không gian; không gian lôgarit. Không gian is the word in the names of classes and theorems, and bộ nhớ is the everyday word |
+| class (of problems); problem; language | lớp; bài toán; ngôn ngữ, only once. A problem is a set of words, as in D12. The names P, NP, EXP, BPP and so on stay in roman type and are never translated |
+| to decide; to accept; to reject; to halt | quyết định; chấp nhận; bác bỏ; dừng |
+| complete, hard (for a class) | đầy đủ, khó, with the class in front and a hyphen: NP-đầy đủ, PSPACE-đầy đủ, NP-khó, as in D12 |
+| reduction; to reduce A to B | phép quy dẫn; quy dẫn A về B, as in F5 and D12. Phép rút gọn is not used for it |
+| collapse (of the hierarchy) | sụp đổ; hệ phân cấp đa thức sụp đổ xuống mức thứ hai |
+| hierarchy; level | hệ phân cấp; mức. Định lý phân cấp is the name of the theorems of Chapters 1 and 3 |
+| nondeterministic; deterministic; to guess | không tất định; tất định; đoán |
+| certificate; witness; verifier; prover | chứng chỉ, as in D12; chứng cứ; bộ kiểm chứng, as in D12; bên chứng minh. In Chapter 10 the pair is bộ kiểm chứng and bên chứng minh |
+| interactive proof; round; message; transcript | chứng minh tương tác; vòng; thông điệp; bản ghi cuộc trao đổi |
+| completeness; soundness (of a verifier) | tính đầy đủ; tính đúng đắn, as in F2. At the first use the text says which error each word bounds |
+| coin; to toss a coin; random bit | đồng xu; tung đồng xu; bit ngẫu nhiên |
+| padding; to pad | việc chèn thêm ký hiệu; chèn thêm ký hiệu. Đệm is the pad of a cipher in C9 |
+| clock; machine with a clock | đồng hồ; máy có đồng hồ |
+| head, tape, work tape; read-only input tape | đầu đọc, băng, băng làm việc; băng đầu vào chỉ đọc, as in F5 |
+| oblivious (machine) | có đầu đọc không phụ thuộc đầu vào. The short form in a proof is máy lãng quên, with the English word in brackets once |
+| oracle; query, question; relative to an oracle | lời sấm, as in F5; câu hỏi; đối với một lời sấm |
+| to relativize; barrier | tương đối hóa; rào cản |
+| quantifier block; alternation | khối lượng từ; sự luân phiên |
+| gate; input gate; fan-in; circuit; uniform family | cổng; cổng đầu vào; số đầu vào của cổng; mạch; họ mạch đều. Chu trình stays for a cycle or circuit of a graph |
+| literal; clause; satisfiable; assignment | literal; mệnh đề tuyển, as in D12; thỏa được; phép gán |
+| gadget; junction | khối ghép, as in D12; khối nối |
+| matching; perfect matching; cycle cover | cặp ghép; cặp ghép hoàn hảo; phủ bằng chu trình |
+| permanent; determinant | vĩnh thức; định thức |
+| vertex, edge, loop, parallel edges; walk; random walk | đỉnh, cạnh, khuyên, cạnh song song; hành trình; bước ngẫu nhiên |
+| expander; expansion; second eigenvalue; spectral gap | đồ thị giãn nở; độ giãn nở; trị riêng thứ hai; khe phổ |
+| gap (Borodin; gap problem; integrality gap) | khoảng trống for the theorem of Borodin; khoảng cách for the other two. The gap of eigenvalues is khe phổ |
+| constraint; alphabet; to satisfy | ràng buộc; bảng chữ cái; thỏa mãn |
+| approximation; ratio; scheme; hardness of approximation | phép xấp xỉ; tỉ số; sơ đồ; tính khó xấp xỉ |
+| relaxation; rounding | bài toán nới lỏng; phép làm tròn |
+| amplitude; superposition; interference | biên độ; sự chồng chất; sự giao thoa. Biên độ has no link with the amplitude of a wave in C6, and Chapter 8 says so once |
+| unitary; tensor product | unita; tích tensor, as in A2 |
+| hybrid argument | lập luận lai |
+| tradeoff; lower bound; to bound | đánh đổi; cận dưới; chặn. Bound is never giới hạn |
+| circuit of constant depth; polynomial size | mạch có độ sâu hằng số; kích thước đa thức |
+| stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
+| milestone (of the volume); oracle world | cột mốc; thế giới có lời sấm |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | class DTIME; linear speedup theorem; time-constructible function | lớp DTIME; định lý tăng tốc tuyến tính; hàm dựng được theo thời gian |
+| 1 | oblivious Turing machine; time hierarchy theorem; gap theorem of Borodin | máy Turing có đầu đọc không phụ thuộc đầu vào; định lý phân cấp thời gian; định lý khoảng trống của Borodin |
+| 1 | class EXP; class NTIME; padding argument | lớp EXP; lớp NTIME; phương pháp chèn thêm ký hiệu |
+| 2 | tally set; sparse set; paddable set | tập đơn ký hiệu; tập thưa; tập chèn được |
+| 2 | Ladner's theorem; NP-intermediate set; Mahaney's theorem | định lý Ladner; tập NP-trung gian; định lý Mahaney |
+| 2 | isomorphic in polynomial time; isomorphism conjecture of Berman and Hartmanis | đẳng cấu trong thời gian đa thức; giả thuyết đẳng cấu của Berman và Hartmanis |
+| 2 | left set of a problem; universal search; class TFNP | tập trái của một bài toán; tìm kiếm phổ dụng; lớp TFNP |
+| 3 | space class; graph of configurations; space-constructible function | lớp không gian; đồ thị cấu hình; hàm dựng được theo không gian |
+| 3 | class L; class NL; class PSPACE; log-space reduction | lớp L; lớp NL; lớp PSPACE; phép quy dẫn không gian lôgarit |
+| 3 | path problem in a directed graph; Savitch's theorem; Immerman-Szelepcsényi theorem; inductive counting | bài toán đường đi trong đồ thị có hướng; định lý Savitch; định lý Immerman-Szelepcsényi; phép đếm quy nạp |
+| 3 | quantified Boolean formula; generalized geography | công thức Boole có lượng từ; trò chơi địa danh tổng quát |
+| 3 | tree evaluation problem; catalytic register | bài toán tính giá trị cây; thanh ghi xúc tác |
+| 4 | polynomial hierarchy; satisfiability with k blocks of quantifiers | hệ phân cấp đa thức; bài toán thỏa được với k khối lượng từ |
+| 4 | class with an oracle; polynomial-time Turing reduction; class DP | lớp có lời sấm; phép quy dẫn Turing thời gian đa thức; lớp DP |
+| 4 | alternating Turing machine; time-space tradeoff for satisfiability | máy Turing luân phiên; đánh đổi thời gian và không gian cho bài toán thỏa được |
+| 5 | probabilistic Turing machine; class BPP; class RP; class ZPP; class PP | máy Turing xác suất; lớp BPP; lớp RP; lớp ZPP; lớp PP |
+| 5 | error reduction; promise problem; polynomial identity testing | phép giảm sai số; bài toán có hứa hẹn; kiểm tra đồng nhất thức đa thức |
+| 5 | undirected path problem; expander graph; expander mixing lemma | bài toán đường đi trong đồ thị vô hướng; đồ thị giãn nở; bổ đề trộn trên đồ thị giãn nở |
+| 5 | spectral expansion; Gabber-Galil graph | độ giãn nở phổ; đồ thị Gabber-Galil |
+| 5 | derandomization | khử ngẫu nhiên |
+| 6 | Boolean circuit; size of a circuit; depth of a circuit | mạch Boole; kích thước của mạch; độ sâu của mạch |
+| 6 | advice; class P/poly; circuit value problem; P-complete | lời khuyên; lớp P/poly; bài toán giá trị của mạch; P-đầy đủ |
+| 6 | Adleman's theorem; Karp-Lipton theorem; Barrington's theorem | định lý Adleman; định lý Karp-Lipton; định lý Barrington |
+| 6 | class NC; class AC⁰; branching program | lớp NC; lớp AC⁰; chương trình rẽ nhánh |
+| 6 | Nisan-Wigderson generator | bộ sinh Nisan-Wigderson |
+| 7 | class #P; parsimonious reduction; #P-complete | lớp #P; phép quy dẫn bảo toàn số nghiệm; #P-đầy đủ |
+| 7 | permanent of a matrix; Valiant's theorem on the permanent | vĩnh thức của một ma trận; định lý Valiant về vĩnh thức |
+| 7 | Valiant-Vazirani theorem; class ⊕P; Toda's theorem | định lý Valiant-Vazirani; lớp ⊕P; định lý Toda |
+| 7 | fully polynomial randomized approximation scheme; downward self-reducible | sơ đồ xấp xỉ ngẫu nhiên hóa hoàn toàn đa thức; tự quy dẫn xuống dưới |
+| 8 | qubit; quantum state; quantum measurement; entangled state | qubit; trạng thái lượng tử; phép đo lượng tử; trạng thái vướng víu |
+| 8 | no-cloning theorem; quantum gate; quantum circuit; class BQP | định lý không sao chép; cổng lượng tử; mạch lượng tử; lớp BQP |
+| 8 | Simon's problem; quantum query; hybrid lower bound for quantum search; forrelation | bài toán Simon; câu hỏi lượng tử; cận dưới lai cho tìm kiếm lượng tử; tương quan Fourier (forrelation) |
+| 9 | proof that relativizes; relativization barrier; random oracle | chứng minh tương đối hóa được; rào cản tương đối hóa; lời sấm ngẫu nhiên |
+| 9 | natural proof; pseudorandom function family against circuits; minimum circuit size problem | chứng minh tự nhiên; họ hàm giả ngẫu nhiên đối với các mạch; bài toán kích thước mạch nhỏ nhất |
+| 9 | algebrization; low-degree extension | đại số hóa lời sấm; mở rộng bậc thấp |
+| 10 | interactive protocol; class IP; graph non-isomorphism problem | giao thức tương tác; lớp IP; bài toán đồ thị không đẳng cấu |
+| 10 | class AM; class MA; protocol with public coins; set lower bound protocol | lớp AM; lớp MA; giao thức với đồng xu công khai; giao thức cận dưới cho lực lượng của tập |
+| 10 | sum-check protocol; arithmetization; linearization operator | giao thức kiểm tra tổng; số học hóa; toán tử tuyến tính hóa |
+| 10 | Shamir's theorem; multi-prover interactive proof | định lý Shamir về IP; chứng minh tương tác với nhiều bên chứng minh |
+| 11 | PCP verifier; PCP theorem; gap problem | bộ kiểm chứng PCP; định lý PCP; bài toán có khoảng cách |
+| 11 | constraint satisfaction problem; constraint graph; unsat value | bài toán thỏa mãn ràng buộc; đồ thị ràng buộc; giá trị không thỏa |
+| 11 | gap amplification; powering of a constraint graph | khuếch đại khoảng cách; phép lũy thừa đồ thị ràng buộc |
+| 11 | linearity test; Blum-Luby-Rubinfeld theorem | phép thử tính tuyến tính; định lý Blum-Luby-Rubinfeld |
+| 11 | assignment tester; alphabet reduction | bộ thử phép gán; phép thu nhỏ bảng chữ cái |
+| 12 | NP optimization problem; approximation algorithm; approximation ratio | bài toán tối ưu NP; thuật toán xấp xỉ; tỉ số xấp xỉ |
+| 12 | polynomial-time approximation scheme; MAX-3SAT; APX-hard | sơ đồ xấp xỉ thời gian đa thức; MAX-3SAT; APX-khó |
+| 12 | gap-preserving reduction; label cover problem; parallel repetition theorem | phép quy dẫn giữ khoảng cách; bài toán phủ nhãn; định lý lặp song song |
+| 12 | Håstad's three-bit theorem; Goemans-Williamson algorithm; integrality gap; unique games conjecture | định lý ba bit của Håstad; thuật toán Goemans-Williamson; khoảng cách nguyên; giả thuyết trò chơi duy nhất |
+
+Volumes named in the front and back matter: A22 Bài toán thỏa mãn ràng buộc; A28 Hạng tensor; C7 Tối ưu tổ hợp; C9 Mật mã học; C38 Tính toán lượng tử; D9 Hàm Boole; D15 Thuật toán ngẫu nhiên hóa; D16 Giả ngẫu nhiên; D24 Độ phức tạp mạch và chứng minh; D25 Chứng minh kiểm tra được theo xác suất; D26 Độ phức tạp chi tiết.

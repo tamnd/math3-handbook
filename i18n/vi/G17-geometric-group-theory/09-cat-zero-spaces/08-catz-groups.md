@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm CAT(0)"
 source: content/G17-geometric-group-theory/09-cat-zero-spaces/08-catz-groups.md
-source_hash: "5103e557"
+source_hash: "b04d6c2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một nhóm $G$ là một **nhóm CAT(0)** nếu nó tác động một cách h�
 
 Theo @lem:catz-proper và @thm:qiso-svarc-milnor, một nhóm như vậy là hữu hạn sinh. Nó chỉ có hữu hạn lớp liên hợp các nhóm con hữu hạn (@cor:catz-finite-subgroups), và với một nhóm con $\mathbb{Z}^n$, không gian chứa một $E^n$ phẳng (@cor:catz-flat-planes). Nếu $G$ tác động một cách hình học lên $X$ và $H$ lên $Y$, thì $G \times H$ tác động một cách hình học lên $X \times Y$. Vậy $G \times H$ cũng là một nhóm CAT(0), và mỗi nhóm con chỉ số hữu hạn của $G$ cũng vậy.
 
-Tính chất này không phải là một bất biến tựa đẳng cự. Nhóm cơ bản của phân thớ tiếp xúc đơn vị của một mặt đóng có giống $g \geq 2$ tựa đẳng cự với $\pi_1(M_g) \times \mathbb{Z}$, và nhóm sau là một nhóm CAT(0). Nhưng bản thân nhóm trước thì không phải [@bridsonhaefliger1999, Section III.$\Gamma$.4]. Có phải mỗi nhóm hyperbolic đều là một nhóm CAT(0) không? Đây là một câu hỏi mở trong một thời gian dài. Một bản thảo năm 2026 trả lời là không [@openai2026f]. Ta chưa kiểm tra chứng minh đó.
+Tính chất này không phải là một bất biến tựa đẳng cự. Nhóm cơ bản của phân thớ tiếp xúc đơn vị của một mặt đóng có giống $g \geq 2$ tựa đẳng cự với $\pi_1(M_g) \times \mathbb{Z}$, và nhóm sau là một nhóm CAT(0). Nhưng bản thân nhóm trước thì không phải [@bridsonhaefliger1999, Section III.$\Gamma$.4]. Có phải mỗi nhóm hyperbolic đều là một nhóm CAT(0) không? Câu hỏi này đã mở trong một thời gian dài. Một bản thảo của OpenAI tháng 9 năm 2026 khẳng định câu trả lời là không [@openai2026f]. Bản thảo này chưa được bình duyệt, và ta chưa kiểm tra chứng minh.
 
 ## Các trở ngại
 

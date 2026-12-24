@@ -1,7 +1,7 @@
 ---
 title: Bậc nhỏ nhất
 source: content/C3-numerical-linear-algebra/08-sparse-direct/06-spm-min-degree.md
-source_hash: "18e4bacf"
+source_hash: "90ef28e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,5 +55,5 @@ Vì sao không tính thứ tự tốt nhất? M. Yannakakis đã chứng minh n�
 ::: check chk:spm-min-degree
 1. Bậc nhỏ nhất lấy đỉnh nào đầu tiên trong lưới $3 \times 3$, và nó tạo ra cạnh lấp đầy nào?
 2. Chứng minh rằng tích Markowitz $(r_i - 1)(c_j - 1)$ chặn số phần tử lấp đầy của một bước của LU.
-3. Bậc nhỏ nhất lấy đỉnh 2 đầu tiên trong @fig:spm-graph. Nó sẽ tạo ra cạnh lấp đầy nào nếu nó lấy đỉnh 1 đầu tiên?
+3. Bậc nhỏ nhất lấy đỉnh 2 đầu tiên trong @fig:spm-graph. Nó sẽ tạo ra những cạnh lấp đầy nào nếu nó lấy đỉnh 1 đầu tiên?
 :::

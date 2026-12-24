@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T2-algebraic-number-theory/04-ramification/solutions.md
-source_hash: "e074cefd"
+source_hash: "6a446e98"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:ramk-efg
 1. Mọi $e_i$ là $1$, nên các $f_i$ có tổng là $4$. Các danh sách là $4$; $1, 3$; $2, 2$; $1, 1, 2$ và $1, 1, 1, 1$.
-2. $e_1 + e_2 = 5$, nên các cặp là $(1, 4)$, $(2, 3)$, $(3, 2)$ và $(4, 1)$. Trong mỗi cặp có một số lớn hơn $1$, nên $\mathfrak{p}$ phân nhánh.
+2. $e_1 + e_2 = 5$, nên các cặp là $(1, 4)$, $(2, 3)$, $(3, 2)$ và $(4, 1)$. Trong mỗi cặp có ít nhất một số lớn hơn $1$, nên $\mathfrak{p}$ phân nhánh.
 3. Cho $\mathfrak{p}$ là một nguyên tố của $K$ trên $p$, và $\mathfrak{P}$ là một nguyên tố của $L$ trên $\mathfrak{p}$. Các số $e$ và $f$ của $\mathfrak{P}$ trên $p$ là $1$, và chúng là bội của các số của $\mathfrak{p}$. Vậy mọi nguyên tố của $K$ trên $p$ có $e = f = 1$.
 :::
 

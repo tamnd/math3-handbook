@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D2-combinatorics/12-lagrange-inversion/summary.md
-source_hash: "54f8692a"
+source_hash: "f9a40d46"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $[w^{-1}]$ | thặng dư hình thức, hệ số của $w^{-1}$ trong một chuỗi Laurent hình thức | @sec:lgi-formula |
-| $W(x)$ | hàm W Lambert, nghịch đảo của $w e^w$ | @sec:lgi-burmann |
+| $W(x)$ | hàm $W$ Lambert, nghịch đảo của $w e^w$ | @sec:lgi-burmann |

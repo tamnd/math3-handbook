@@ -12008,7 +12008,7 @@
   forms:
     en: [isoperimetric constants of groups]
     vi: [các hằng số đẳng chu của nhóm]
-  home: G17/07-amenable-groups/02-amen-isoperimetric
+  home: G17/07-amenability/02-amen-isoperimetric
   prerequisites: [cayley-graph]
   mathlib: none
 - id: amenable-finitely-generated-group
@@ -12018,7 +12018,7 @@
   forms:
     en: [amenable finitely generated groups]
     vi: [các nhóm hữu hạn sinh amenable]
-  home: G17/07-amenable-groups/02-amen-isoperimetric
+  home: G17/07-amenability/02-amen-isoperimetric
   prerequisites: [isoperimetric-constant-group]
   mathlib: none
 - id: invariant-finitely-additive-measure
@@ -12028,7 +12028,7 @@
   forms:
     en: [invariant finitely additive measures]
     vi: [các độ đo cộng tính hữu hạn bất biến]
-  home: G17/07-amenable-groups/03-amen-measures
+  home: G17/07-amenability/03-amen-measures
   prerequisites: [group-action]
   mathlib: none
 - id: paradoxical-group
@@ -12038,7 +12038,7 @@
   forms:
     en: [paradoxical groups]
     vi: [các nhóm nghịch lý]
-  home: G17/07-amenable-groups/04-amen-tarski
+  home: G17/07-amenability/04-amen-tarski
   prerequisites: [group-action]
   mathlib: none
 - id: elementary-amenable-group
@@ -12048,14 +12048,14 @@
   forms:
     en: [elementary amenable groups]
     vi: [các nhóm amenable sơ cấp]
-  home: G17/07-amenable-groups/05-amen-closure
+  home: G17/07-amenability/05-amen-closure
   prerequisites: [amenable-finitely-generated-group]
   mathlib: none
 - id: kesten-criterion
   term:
     en: Kesten's criterion
     vi: tiêu chuẩn Kesten
-  home: G17/07-amenable-groups/06-amen-kesten
+  home: G17/07-amenability/06-amen-kesten
   prerequisites: [amenable-finitely-generated-group]
   mathlib: none
 - id: simple-random-walk-group
@@ -12065,7 +12065,7 @@
   forms:
     en: [simple random walks on groups]
     vi: [các bước ngẫu nhiên đơn giản trên nhóm]
-  home: G17/07-amenable-groups/07-amen-walks
+  home: G17/07-amenability/07-amen-walks
   prerequisites: [cayley-graph]
   mathlib: none
 
@@ -12227,6 +12227,87 @@
     vi: [các nhóm CAT(0)]
   home: G17/09-cat-zero-spaces/08-catz-groups
   prerequisites: [cat-zero-space, geometric-action]
+  mathlib: none
+# G17 Geometric Group Theory, Chapter 11: Cube complexes and right-angled Artin groups.
+- id: cube-complex
+  term:
+    en: cube complex
+    vi: phức lập phương
+  forms:
+    en: [cube complexes]
+    vi: [các phức lập phương]
+  home: G17/11-cube-complexes/02-spcc-cubes
+  prerequisites: [cw-complex]
+  mathlib: none
+- id: flag-complex
+  term:
+    en: flag complex
+    vi: phức cờ
+  forms:
+    en: [flag complexes]
+    vi: [các phức cờ]
+  home: G17/11-cube-complexes/02-spcc-cubes
+  prerequisites: [simplicial-complex]
+  mathlib: none
+- id: hyperplane-cube-complex
+  term:
+    en: hyperplane of a cube complex
+    vi: siêu phẳng của một phức lập phương
+  forms:
+    en: [hyperplanes of a cube complex]
+    vi: [các siêu phẳng của một phức lập phương]
+  home: G17/11-cube-complexes/03-spcc-hyperplanes
+  prerequisites: [cube-complex]
+  mathlib: none
+- id: right-angled-artin-group
+  term:
+    en: right-angled Artin group
+    vi: nhóm Artin vuông góc
+  forms:
+    en: [right-angled Artin groups]
+    vi: [các nhóm Artin vuông góc]
+  home: G17/11-cube-complexes/04-spcc-raag
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: salvetti-complex
+  term:
+    en: Salvetti complex
+    vi: phức Salvetti
+  forms:
+    en: [Salvetti complexes]
+    vi: [các phức Salvetti]
+  home: G17/11-cube-complexes/04-spcc-raag
+  prerequisites: [cube-complex, right-angled-artin-group]
+  mathlib: none
+- id: special-cube-complex
+  term:
+    en: special cube complex
+    vi: phức lập phương đặc biệt
+  forms:
+    en: [special cube complexes]
+    vi: [các phức lập phương đặc biệt]
+  home: G17/11-cube-complexes/05-spcc-special
+  prerequisites: [hyperplane-cube-complex]
+  mathlib: none
+- id: local-isometry-cube-complex
+  term:
+    en: local isometry of cube complexes
+    vi: phép đẳng cự địa phương giữa các phức lập phương
+  forms:
+    en: [local isometries of cube complexes]
+    vi: [các phép đẳng cự địa phương giữa các phức lập phương]
+  home: G17/11-cube-complexes/05-spcc-special
+  prerequisites: [cube-complex]
+  mathlib: none
+- id: separable-subgroup
+  term:
+    en: separable subgroup
+    vi: nhóm con tách được
+  forms:
+    en: [separable subgroups]
+    vi: [các nhóm con tách được]
+  home: G17/11-cube-complexes/06-spcc-completion
+  prerequisites: [group-index]
   mathlib: none
 # G9 Differential Topology, Chapter 7: Handle decompositions.
 - id: handle-of-index
@@ -12448,5 +12529,62 @@
     en: generalized Poincaré conjecture
     vi: giả thuyết Poincaré tổng quát
   home: G9/09-h-cobordism-theorem/07-hcob-spheres
+  prerequisites: [homotopy-sphere]
+  mathlib: none
+- id: exotic-sphere
+  term:
+    en: exotic sphere
+    vi: mặt cầu lạ
+  forms:
+    en: [exotic spheres]
+    vi: [các mặt cầu lạ]
+  home: G9/10-exotic-spheres/01-exot-opening
+  prerequisites: [homotopy-sphere]
+  mathlib: none
+- id: milnor-sphere-bundle
+  term:
+    en: Milnor's sphere bundle
+    vi: phân thớ mặt cầu của Milnor
+  forms:
+    en: [Milnor's sphere bundles]
+    vi: [các phân thớ mặt cầu của Milnor]
+  home: G9/10-exotic-spheres/02-exot-bundles
+  prerequisites: [exotic-sphere, unit-quaternion-group]
+  mathlib: none
+- id: milnor-invariant-mod-7
+  term:
+    en: Milnor's invariant
+    vi: bất biến Milnor
+  home: G9/10-exotic-spheres/04-exot-invariant
+  prerequisites: [milnor-sphere-bundle]
+  mathlib: none
+- id: plumbing-of-disc-bundles
+  term:
+    en: plumbing
+    vi: phép dán ống
+  forms:
+    en: [plumbings, plumb, plumbed]
+    vi: [các phép dán ống, dán ống, được dán ống]
+  home: G9/10-exotic-spheres/05-exot-plumbing
+  prerequisites: [euler-number-of-bundle]
+  mathlib: none
+- id: group-of-homotopy-spheres
+  term:
+    en: group of homotopy spheres
+    vi: nhóm các mặt cầu đồng luân
+  forms:
+    en: [groups of homotopy spheres]
+    vi: [nhóm mặt cầu đồng luân]
+  home: G9/10-exotic-spheres/06-exot-group
+  prerequisites: [homotopy-sphere, h-cobordism]
+  mathlib: none
+- id: twisted-sphere
+  term:
+    en: twisted sphere
+    vi: mặt cầu xoắn
+  forms:
+    en: [twisted spheres]
+    vi: [các mặt cầu xoắn]
+  home: G9/10-exotic-spheres/06-exot-group
   prerequisites: [homotopy-sphere]
   mathlib: none

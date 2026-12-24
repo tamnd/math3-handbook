@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{SEQ}(\mathcal{B})$ | the class SEQ(B) of the finite sequences of objects of a class B | @sec:smb-sequence |
-| $\operatorname{MSET}(\mathcal{B})$ | the class MSET(B) of the finite multisets of objects of a class B | @sec:smb-multiset |
-| $\operatorname{PSET}(\mathcal{B})$ | the class PSET(B) of the finite sets of objects of a class B | @sec:smb-multiset |
-| $\operatorname{CYC}(\mathcal{B})$ | the class CYC(B) of the nonempty sequences of objects of a class B up to rotation | @sec:smb-multiset |
+| $\operatorname{SEQ}(\mathcal{B})$ | the class $\operatorname{SEQ}(\mathcal{B})$ of the finite sequences of objects of a class $\mathcal{B}$ | @sec:smb-sequence |
+| $\operatorname{MSET}(\mathcal{B})$ | the class $\operatorname{MSET}(\mathcal{B})$ of the finite multisets of objects of a class $\mathcal{B}$ | @sec:smb-multiset |
+| $\operatorname{PSET}(\mathcal{B})$ | the class $\operatorname{PSET}(\mathcal{B})$ of the finite sets of objects of a class $\mathcal{B}$ | @sec:smb-multiset |
+| $\operatorname{CYC}(\mathcal{B})$ | the class $\operatorname{CYC}(\mathcal{B})$ of the nonempty sequences of objects of a class $\mathcal{B}$ up to rotation | @sec:smb-multiset |

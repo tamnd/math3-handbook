@@ -13,6 +13,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $H_f(\mathbf{a})$ | the Hessian matrix of a function f at a point a | @sec:hder-hessian |
-| $\partial^\alpha$ | the partial derivative of the multi-index alpha | @sec:hder-multi-index |
+| $H_f(\mathbf{a})$ | the Hessian matrix of a function $f$ at a point $\mathbf{a}$ | @sec:hder-hessian |
+| $\partial^\alpha$ | the partial derivative of the multi-index $\alpha$ | @sec:hder-multi-index |
 | $\Delta$ | the Laplacian of a function, the trace of its Hessian matrix | @sec:hder-laplacian |

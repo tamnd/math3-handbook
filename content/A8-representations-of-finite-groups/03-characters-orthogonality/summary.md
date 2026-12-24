@@ -15,14 +15,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\chi_V$ | the character of a representation V or rho, as chi_V(g) = tr rho(g) | @sec:chor-opening |
-| $\operatorname{Irr}(G)$ | the set of the irreducible characters of G | @sec:chor-opening |
-| $\mathcal{C}(G)$ | the space of the class functions on G | @sec:chor-constructions |
+| $\chi_V$ | the character of a representation $V$ or $\rho$, as $\chi_V(g) = \operatorname{tr} \rho(g)$ | @sec:chor-opening |
+| $\operatorname{Irr}(G)$ | the set of the irreducible characters of $G$ | @sec:chor-opening |
+| $\mathcal{C}(G)$ | the space of the class functions on $G$ | @sec:chor-constructions |
 | $\langle \varphi, \psi \rangle$ | the inner product of class functions, linear in the first slot | @sec:chor-orthogonality |
 | $\chi_{\mathrm{reg}}$ | the character of the regular representation | @sec:chor-decompose |
-| $\hat{f}$ | the Fourier coefficient of f at rho, as hat f(rho), the sum of f(g) rho(g) | @sec:chor-basis |
-| $z_C$ | the class sum of a class C in the group algebra | @sec:chor-centre |
+| $\hat{f}$ | the Fourier coefficient of $f$ at $\rho$, as $\hat f(\rho)$, the sum of $f(g) \rho(g)$ | @sec:chor-basis |
+| $z_C$ | the class sum of a class $C$ in the group algebra | @sec:chor-centre |
 | $Z(\mathbb{C}[G])$ | the center of the group algebra | @sec:chor-centre |
-| $e_\chi$ | the central idempotent of an irreducible character chi | @sec:chor-centre |
-| $\omega_\chi$ | the central character of an irreducible character chi | @sec:chor-centre |
-| $R(G)$ | the ring of the virtual characters of G | @sec:chor-virtual |
+| $e_\chi$ | the central idempotent of an irreducible character $\chi$ | @sec:chor-centre |
+| $\omega_\chi$ | the central character of an irreducible character $\chi$ | @sec:chor-centre |
+| $R(G)$ | the ring of the virtual characters of $G$ | @sec:chor-virtual |

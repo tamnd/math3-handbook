@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-logic/07-first-order-completeness/solutions.md
-source_hash: "f0d14da8"
+source_hash: "71870826"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Với mỗi biến $x$ tự do trong $\Gamma$ hoặc $\varphi$, lấy một hằ
 :::
 
 ::: solution exr:henk-henkin
-Mỗi bước thêm nhiều nhất hai câu, nên $T_n$ dùng hữu hạn hằng trong các $d_k$. Công thức $\varphi$ cũng hữu hạn, nên có một $d_k$ chưa dùng. Nếu $T_n \cup \{\exists x \, \varphi\}$ phi mâu thuẫn thì theo @lem:henk-one-witness, $T_n \cup \{\exists x \, \varphi, \exists x \, \varphi \to \varphi[d/x]\}$ cũng vậy, và tập này suy dẫn ra $\varphi[d/x]$. Vậy $T_{n + 1}$ phi mâu thuẫn. Hợp phi mâu thuẫn và tối đại như trong @thm:psc-lindenbaum. Nó là một lý thuyết Henkin: một câu $\exists x \, \varphi$ là một $\sigma_n$ nào đó. Nếu câu đó đã được thêm vào, thì $\varphi[d/x]$ được thêm cùng với nó. Nếu không, $\neg \exists x \, \varphi \in T^{*}$, và khi đó $T^{*} \vdash \exists x \, \varphi \to \varphi[d_0/x]$. Trong biến thể này, các nhân chứng không gắn trước với các câu, và ngôn ngữ được cố định trước khi việc xây dựng bắt đầu.
+Mỗi bước thêm nhiều nhất hai câu, nên $T_n$ dùng hữu hạn hằng trong các $d_k$. Công thức $\varphi$ cũng hữu hạn, nên có một $d_k$ chưa dùng. Nếu $T_n \cup \{\exists x \, \varphi\}$ phi mâu thuẫn thì theo @lem:henk-one-witness, $T_n \cup \{\exists x \, \varphi, \exists x \, \varphi \to \varphi[d_k/x]\}$ cũng vậy, và tập này suy dẫn ra $\varphi[d_k/x]$. Vậy $T_{n + 1}$ phi mâu thuẫn. Hợp phi mâu thuẫn và tối đại như trong @thm:psc-lindenbaum. Nó là một lý thuyết Henkin: một câu $\exists x \, \varphi$ là một $\sigma_n$ nào đó. Nếu câu đó đã được thêm vào, thì $\varphi[d_k/x]$ với một $d_k$ nào đó được thêm cùng với nó. Nếu không, $\neg \exists x \, \varphi \in T^{*}$, và khi đó $T^{*} \vdash \exists x \, \varphi \to \varphi[d_0/x]$. Trong biến thể này, các nhân chứng không gắn trước với các câu, và ngôn ngữ được cố định trước khi việc xây dựng bắt đầu.
 :::
 
 ::: solution exr:henk-godel

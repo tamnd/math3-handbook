@@ -1,7 +1,7 @@
 ---
 title: "Trị riêng chính"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/04-eei-principal.md
-source_hash: "555dbe6e"
+source_hash: "58bc76f3"
 translator: agent
 reviewed_by: ""
 ---

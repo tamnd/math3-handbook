@@ -10,7 +10,7 @@ The simulated rings with their labels (seed 20261223). (a) The inner ring as fil
 
 A linear method on new coordinates is a nonlinear method on the old ones. If the method uses the data only through inner products, we can replace each inner product by a kernel $k(x, y)$ and never build the new coordinates, which can be infinitely many.
 
-The theory gives the positive definite kernels, the reproducing kernel Hilbert spaces in which the fitted functions live, and the representer theorem, which reduces a fit to $n$ numbers. With them we fit fuel use against horsepower, classify the rings and the tumours of Chapter 5, and find the rings by kernel principal components without their labels. The last section trades the exact kernel for random features, which scale to large data.
+The theory gives the positive definite kernels, the reproducing kernel Hilbert spaces in which the fitted functions live, and the representer theorem, which reduces a fit to $n$ numbers. With them we fit fuel economy against horsepower, classify the rings and the tumours of Chapter 5, and find the rings by kernel principal components without their labels. The last section trades the exact kernel for random features, which scale to large data.
 
 The programs are in `examples/C5/kernel/`.
 

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/09-witt-vectors/summary.md
-source_hash: "bbf858fe"
+source_hash: "f61e0ebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $w_n$ | đa thức Witt thứ n, và thành phần ma thứ n của một vectơ Witt | @sec:lwit-polynomials |
-| $S_n$ | đa thức cho thành phần thứ n của một tổng | @sec:lwit-polynomials |
-| $P_n$ | đa thức cho thành phần thứ n của một tích | @sec:lwit-polynomials |
-| $I_n$ | đa thức cho thành phần thứ n của phần tử đối | @sec:lwit-polynomials |
-| $W(A)$ | vành các vectơ Witt trên vành A | @sec:lwit-ring |
-| $W_n(A)$ | vành các vectơ Witt cắt cụt có độ dài n | @sec:lwit-ring |
+| $w_n$ | đa thức Witt thứ $n$, và thành phần ma thứ $n$ của một vectơ Witt | @sec:lwit-polynomials |
+| $S_n$ | đa thức cho thành phần thứ $n$ của một tổng | @sec:lwit-polynomials |
+| $P_n$ | đa thức cho thành phần thứ $n$ của một tích | @sec:lwit-polynomials |
+| $I_n$ | đa thức cho thành phần thứ $n$ của phần tử đối | @sec:lwit-polynomials |
+| $W(A)$ | vành các vectơ Witt trên vành $A$ | @sec:lwit-ring |
+| $W_n(A)$ | vành các vectơ Witt cắt cụt có độ dài $n$ | @sec:lwit-ring |
 | $V$ | toán tử Verschiebung, phép dịch các thành phần sang phải | @sec:lwit-frobenius |
 | $F$ | Frobenius của vành các vectơ Witt | @sec:lwit-frobenius |
-| $[a]$ | vectơ Witt có thành phần đầu tiên là a và mọi thành phần khác là 0 | @sec:lwit-frobenius |
-| $\wp$ | ánh xạ biến y thành F(y) - y | @sec:lwit-artin-schreier |
-| $\theta$ | ánh xạ của Fontaine từ W(R) đến vành định giá của trường các số phức p-adic | @sec:lwit-view |
-| $K^\flat$ | bản nghiêng của một trường perfectoid K | @sec:lwit-view |
+| $[a]$ | vectơ Witt có thành phần đầu tiên là $a$ và mọi thành phần khác là 0 | @sec:lwit-frobenius |
+| $\wp$ | ánh xạ $y \mapsto F(y) - y$ trên các vectơ Witt | @sec:lwit-artin-schreier |
+| $\theta$ | ánh xạ của Fontaine từ $W(R)$ đến vành định giá của $\mathbb{C}_p$ | @sec:lwit-view |
+| $K^\flat$ | bản nghiêng của một trường perfectoid $K$ | @sec:lwit-view |

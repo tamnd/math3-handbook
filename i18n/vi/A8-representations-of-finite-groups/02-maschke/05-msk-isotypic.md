@@ -1,7 +1,7 @@
 ---
 title: "Thành phần đẳng hình"
 source: content/A8-representations-of-finite-groups/02-maschke/05-msk-isotypic.md
-source_hash: "d185b248"
+source_hash: "f676c08d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Theo định lý Maschke, một biểu diễn $V$ trên $\mathbb{C}$ là tổng 
 
 Với một $W$ bất khả quy, thành phần đẳng hình $V_W$ là tổng của mọi biểu diễn con của $V$ tương đương với $W$ (A6, @def:ssm-isotypic). Nếu $V = \bigoplus_i W_i$ với các $W_i$ bất khả quy, thì $V_W$ là tổng của các $W_i$ tương đương với $W$, và $V$ là tổng trực tiếp của các thành phần đẳng hình của nó (A6, @prop:ssm-isotypic). Số $m_W(V)$ các $W_i$ tương đương với $W$ không phụ thuộc vào cách tách (A6, @prop:ssm-multiplicity). Đó là bội của $W$ trong $V$.
 
-::: proposition prop:msk-multiplicity-hom (Bội qua các ánh xạ đan xen)
+::: proposition prop:msk-multiplicity-hom (Bội qua các ánh xạ đan xen) {lean="none: chứng minh cần việc phân tích một biểu diễn thành các thành phần đẳng loại, phần này dài và được để lại cho một lượt sau"}
 Cho $V$ là một biểu diễn của $G$ trên $\mathbb{C}$ và $W$ là một biểu diễn bất khả quy. Khi đó
 $$ m_W(V) = \dim \operatorname{Hom}_G(W, V) = \dim \operatorname{Hom}_G(V, W) . $$
 :::

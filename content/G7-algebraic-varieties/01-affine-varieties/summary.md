@@ -16,13 +16,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{A}^n$ | affine n-space over k | @sec:avar-topology |
-| $V(J)$ | the common zeros of an ideal J | @sec:avar-topology |
-| $I(X)$, $I_X(Y)$ | the ideal of a set, among polynomials and in k[X] | @sec:avar-dictionary |
-| $k[X]$ | the coordinate ring of X | @sec:avar-dictionary |
-| $\mathfrak{m}_p$ | the maximal ideal of the point p | @sec:avar-dictionary |
+| $\mathbb{A}^n$ | affine $n$-space over $k$ | @sec:avar-topology |
+| $V(J)$ | the common zeros of an ideal $J$ | @sec:avar-topology |
+| $I(X)$, $I_X(Y)$ | the ideal of a set, among polynomials and in $k[X]$ | @sec:avar-dictionary |
+| $k[X]$ | the coordinate ring of $X$ | @sec:avar-dictionary |
+| $\mathfrak{m}_p$ | the maximal ideal of the point $p$ | @sec:avar-dictionary |
 | $\varphi^*$ | the pullback along a polynomial map | @sec:avar-maps |
 | $X \times Y$ | the product of two varieties | @sec:avar-products |
-| $D(f)$ | the points where f is not 0 | @sec:avar-principal |
-| $X_f$ | the closed set in one more variable that stands for D(f) | @sec:avar-principal |
-| $X(\mathbb{F}_q)$ | the points of X with coordinates in a finite field | @sec:avar-computing |
+| $D(f)$ | the points where $f$ is not 0 | @sec:avar-principal |
+| $X_f$ | the closed set in one more variable that stands for $D(f)$ | @sec:avar-principal |
+| $X(\mathbb{F}_q)$ | the points of $X$ with coordinates in a finite field | @sec:avar-computing |

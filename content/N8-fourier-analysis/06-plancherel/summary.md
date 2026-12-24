@@ -14,10 +14,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{F}$ | the Fourier-Plancherel transform on L^2(R^n) | @sec:plch-extension |
-| $H_n$ | the n-th Hermite polynomial | @sec:plch-hermite |
-| $h_n$ | the n-th Hermite function | @sec:plch-hermite |
+| $\mathcal{F}$ | the Fourier-Plancherel transform on $L^2(\mathbb{R}^n)$ | @sec:plch-extension |
+| $H_n$ | the $n$-th Hermite polynomial | @sec:plch-hermite |
+| $h_n$ | the $n$-th Hermite function | @sec:plch-hermite |
 | $e_n$ | the normalized Hermite function | @sec:plch-hermite |
-| $A_f$ | the autocorrelation of f | @sec:plch-convolution |
+| $A_f$ | the autocorrelation of $f$ | @sec:plch-convolution |
 | $H$ | the Hilbert transform | @sec:plch-hilbert |
-| $p'$ | the conjugate exponent p/(p - 1) | @sec:plch-lp |
+| $p'$ | the conjugate exponent $p/(p - 1)$ | @sec:plch-lp |

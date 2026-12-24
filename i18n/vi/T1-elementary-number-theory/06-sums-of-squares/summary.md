@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/06-sums-of-squares/summary.md
-source_hash: "a1338f1c"
+source_hash: "8ea9e35c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $r_2(n)$ | số các cặp số nguyên (x, y) với x^2 + y^2 = n | @sec:sqs-two-all |
-| $\chi(d)$ | 0 khi d chẵn, 1 khi d = 1 mod 4 và -1 khi d = 3 mod 4 | @sec:sqs-two-all |
-| $\mathbb{Z}[i]$ | vành các số nguyên Gauss a + bi | @sec:sqs-gaussian |
-| $N(\alpha)$ | chuẩn a^2 + b^2 của một số nguyên Gauss a + bi | @sec:sqs-gaussian |
-| $r_4(n)$ | số các bộ bốn số nguyên có tổng các bình phương bằng n | @sec:sqs-four |
-| $g(k)$ | số s nhỏ nhất sao cho mọi số nguyên dương là tổng của s lũy thừa bậc k | @sec:sqs-three-waring |
+| $r_2(n)$ | số các cặp số nguyên $(x, y)$ với $x^2 + y^2 = n$ | @sec:sqs-two-all |
+| $\chi(d)$ | 0 khi $d$ chẵn, 1 khi $d \equiv 1 \pmod 4$ và $-1$ khi $d \equiv 3 \pmod 4$ | @sec:sqs-two-all |
+| $\mathbb{Z}[i]$ | vành các số nguyên Gauss $a + bi$ | @sec:sqs-gaussian |
+| $N(\alpha)$ | chuẩn $a^2 + b^2$ của một số nguyên Gauss $a + bi$ | @sec:sqs-gaussian |
+| $r_4(n)$ | số các bộ bốn số nguyên có tổng các bình phương bằng $n$ | @sec:sqs-four |
+| $g(k)$ | số $s$ nhỏ nhất sao cho mọi số nguyên dương là tổng của $s$ lũy thừa bậc $k$ | @sec:sqs-three-waring |

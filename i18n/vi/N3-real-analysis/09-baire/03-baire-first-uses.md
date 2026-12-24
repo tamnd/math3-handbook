@@ -1,7 +1,7 @@
 ---
 title: Những ứng dụng đầu tiên
 source: content/N3-real-analysis/09-baire/03-baire-first-uses.md
-source_hash: "bbd7e496"
+source_hash: "fe0f561e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $$ \bigcap_n U_n \cap \bigcap_{q \in \mathbb{Q}} V_q = \mathbb{Q} \setminus \mat
 ::: lean prop:baire-rationals
 :::
 
-Cùng chứng minh đó cho thấy một tập con đếm được trù mật của một không gian đầy đủ không có điểm cô lập không bao giờ là một tập $G_\delta$. Tập số hữu tỉ là một tập $F_\sigma$ gầy, còn tập số vô tỉ là một tập $G_\delta$ phần dư. Hai lớp tập trong @sec:baire-meagre hành xử khác nhau ở hai phía.
+Cùng chứng minh đó cho thấy một tập con đếm được trù mật của một không gian đầy đủ khác rỗng không có điểm cô lập không bao giờ là một tập $G_\delta$. Tập số hữu tỉ là một tập $F_\sigma$ gầy, còn tập số vô tỉ là một tập $G_\delta$ phần dư. Hai lớp tập trong @sec:baire-meagre hành xử khác nhau ở hai phía.
 
 ## Các điểm liên tục
 

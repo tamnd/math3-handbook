@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{R}^n$ | the space of the lists of n real numbers | @sec:rn-points |
-| $\mathbf{e}_i$ | the i-th standard basis vector of $\mathbb{R}^n$ | @sec:rn-points |
+| $\mathbb{R}^n$ | the space of the lists of $n$ real numbers | @sec:rn-points |
+| $\mathbf{e}_i$ | the $i$-th standard basis vector of $\mathbb{R}^n$ | @sec:rn-points |
 | $\lVert \mathbf{x} \rVert$ | the Euclidean norm of a vector, its length | @sec:rn-norm |
-| $d(\mathbf{x}, \mathbf{y})$ | the Euclidean distance between two points of R^n, the norm of their difference | @sec:rn-norm |
+| $d(\mathbf{x}, \mathbf{y})$ | the Euclidean distance between two points of $\mathbb{R}^n$, the norm of their difference | @sec:rn-norm |
 | $\lVert \mathbf{x} \rVert_\infty$ | the max norm of a vector, the largest absolute value of a coordinate | @sec:rn-other-norms |
 | $\lVert \mathbf{x} \rVert_1$ | the 1-norm of a vector, the sum of the absolute values of the coordinates | @sec:rn-other-norms |
 | $\lVert T \rVert$ | the operator norm of a linear map, its largest stretch | @sec:rn-linear-maps |

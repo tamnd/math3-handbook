@@ -34,7 +34,7 @@ The conductors $r$ on a logarithmic scale, and the tool for each range: Siegel a
 
 ## What can be computed
 
-The constants in Steps 1 and 3 depend at most on $A$, and they can be computed from the proofs. In Step 2 we used @thm:ansg-siegel-walfisz for moduli up to a power of the logarithm larger than 5. There the constant comes from Siegel's theorem, and nobody can compute it. So for a given $x$ and $Q$ the theorem gives no number.
+The constants in Steps 1 and 3 depend at most on $A$, and they can be computed from the proofs. In Step 2 we used @thm:ansg-siegel-walfisz for moduli up to a power of the logarithm larger than 5. There the constant comes from Siegel's theorem, and its proof gives no way to compute it. So for a given $x$ and $Q$ the theorem gives no number.
 
 ::: remark rem:anbv-effective (An effective form)
 The obstacle is one modulus at most. By @thm:anzr-page there is at most one primitive character $\chi_1$ with a modulus $r_1 \le R_1$ and a real zero $\beta_1 > 1 - \frac{c}{2 \log R_1}$. If we leave out all $q$ that are multiples of $r_1$, then neither $\chi_1$ nor any modulus with $\chi_1$ occurs in Step 2. For the other $r \le R_1$ we use @thm:ansg-exceptional. An exceptional zero there satisfies $\beta \le 1 - \frac{c}{2 \log R_1}$, and its term is at most $\frac{x^\beta}{\beta} = O\big( x \exp(-\frac{cL}{2 \log R_1}) \big)$. This is $O_{A,N}(x L^{-N})$ for every $N$, with a constant that can be computed. So the theorem without the multiples of $r_1$ is effective.

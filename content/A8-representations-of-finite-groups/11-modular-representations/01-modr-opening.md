@@ -18,7 +18,7 @@ So for $p = 3$ the module $k^3$ is not a sum of simple modules, and it is not si
 
 For $G = C_p$ the failure is complete. Recall the Jordan blocks of A4, @thm:canf-jordan.
 
-::: proposition prop:modr-cyclic-p (The modules of $C_p$ in characteristic $p$)
+::: proposition prop:modr-cyclic-p (The modules of $C_p$ in characteristic $p$) {lean="none: the statement needs the structure of the modules over k[x]/((x - 1)^p), which is long and left to a later pass"}
 Let $G = \langle g \rangle$ have order $p$, and let $\operatorname{char} k = p$.
 
 1. $k[G] \cong k[x]/((x - 1)^p)$, with $g \mapsto x$.

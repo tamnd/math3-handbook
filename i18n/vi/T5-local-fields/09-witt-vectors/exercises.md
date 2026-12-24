@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/09-witt-vectors/exercises.md
-source_hash: "e1224f7a"
+source_hash: "38e58059"
 translator: agent
 reviewed_by: ""
 ---

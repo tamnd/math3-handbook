@@ -48,7 +48,7 @@ Along the Runge-Kutta solutions, up to $t = 20$ and $t = 40$, the computed value
 :::
 
 ::: figure fig:hjac-two-centers {fig=c8-hjac-two-centers width=1.0}
-Two motions around the centers $(\pm1, 0)$ with the strengths $0.2$ and $1$. (a) The motion stays inside the ellipse and to the right of the hyperbola (dashed). (b) The motion stays between two confocal ellipses (dashed).
+Two motions around the centers $(\pm1, 0)$ with the strengths $0.2$ and $1$. (a) The motion stays inside the ellipse and to the right of the hyperbola (both dashed). (b) The motion stays between two confocal ellipses (dashed).
 :::
 
 ## Parabolic coordinates

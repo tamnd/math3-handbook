@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/04-reciprocity/summary.md
-source_hash: "b2ae3f9f"
+source_hash: "31ad5a27"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,5 +16,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\left(\frac{a}{n}\right)$ | ký hiệu Jacobi của a modulo một số dương lẻ n, tích các ký hiệu Legendre trên các thừa số nguyên tố của n | @sec:rcp-jacobi |
-| $\Phi_p(x)$ | đa thức chia đường tròn 1 + x + ... + x^(p-1) với p nguyên tố, có các nghiệm là các căn bậc p của đơn vị khác 1 | @sec:rcp-gauss-sums |
+| $\left(\frac{a}{n}\right)$ | ký hiệu Jacobi của $a$ modulo một số dương lẻ $n$, tích các ký hiệu Legendre trên các thừa số nguyên tố của $n$ | @sec:rcp-jacobi |
+| $\Phi_p(x)$ | đa thức chia đường tròn $1 + x + \dots + x^{p - 1}$ với $p$ nguyên tố, có các nghiệm là các căn bậc $p$ của đơn vị khác 1 | @sec:rcp-gauss-sums |

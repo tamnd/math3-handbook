@@ -1,7 +1,7 @@
 ---
 title: "Vật tự do"
 source: content/C8-classical-mechanics/06-rigid-bodies/05-rigb-euler-poinsot.md
-source_hash: "3d6a46ca"
+source_hash: "fc837fed"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các đường polhode của vật $I = (1, 2, 3)$ trên mặt cầu $\lvert\mat
 Một nghiệm của các phương trình Euler là hằng số khi và chỉ khi $\boldsymbol{\Omega} = \mathbf{0}$ hoặc $\boldsymbol{\Omega}$ nằm trên một trục chính. Khi đó $R(t) = R(0)e^{t\hat{\boldsymbol{\Omega}}}$: vật quay với tốc độ không đổi quanh một trục cố định trong không gian và trong vật.
 :::
 
-Chứng minh là @exr:rigb-stationary. Nếu $I_1 < I_2 < I_3$, thì có ba trục. Nếu hai mômen bằng nhau, thì mỗi vectơ trong mặt phẳng của chúng là một vectơ riêng của $\mathbb{I}$, nên mỗi trục trong mặt phẳng này là một trục chính. Các đường polhode trong @fig:rigb-polhodes gợi ý những trục nào là ổn định.
+Chứng minh là @exr:rigb-stationary. Nếu $I_1 < I_2 < I_3$, thì có ba trục. Nếu hai mômen bằng nhau, thì mỗi vectơ khác không trong mặt phẳng của chúng là một vectơ riêng của $\mathbb{I}$, nên mỗi trục trong mặt phẳng này là một trục chính. Các đường polhode trong @fig:rigb-polhodes gợi ý những trục nào là ổn định.
 
 ::: theorem thm:rigb-stability (Các trục ổn định và không ổn định)
 Cho $I_1 < I_2 < I_3$ và $c \ne 0$. Là các điểm cân bằng của các phương trình Euler, $(c, 0, 0)$ và $(0, 0, c)$ là ổn định, và $(0, c, 0)$ là không ổn định.

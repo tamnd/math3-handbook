@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/summary.md
-source_hash: "9d12f873"
+source_hash: "94e47b5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Z}[\alpha]$ | vành các số f(alpha) với f là một đa thức có hệ số nguyên | @sec:bpq-integers |
-| $\omega_\chi(C)$ | vô hướng mà theo đó tổng lớp của C tác động trong biểu diễn của chi, bằng cỡ của C nhân chi(g) / chi(1) | @sec:bpq-degrees |
-| $r_n(k)$ | tổng các lũy thừa bậc k của các căn nguyên thủy bậc n của đơn vị | @sec:bpq-class-lemma |
-| $\alpha_j$ | một số đồng hành của một trung bình alpha của các căn của đơn vị, với mỗi căn được nâng lên lũy thừa j | @sec:bpq-class-lemma |
-| $\theta_\psi$ | đặc trưng bất khả quy của một nhóm Frobenius mở rộng đặc trưng psi của phần bù | @sec:bpq-frobenius |
+| $\mathbb{Z}[\alpha]$ | vành các số $f(\alpha)$ với $f$ là một đa thức có hệ số nguyên | @sec:bpq-integers |
+| $\omega_\chi(C)$ | vô hướng mà theo đó tổng lớp của $C$ tác động trong biểu diễn của $\chi$, bằng cỡ của $C$ nhân $\chi(g)/\chi(1)$ | @sec:bpq-degrees |
+| $r_n(k)$ | tổng các lũy thừa bậc $k$ của các căn nguyên thủy bậc $n$ của đơn vị | @sec:bpq-class-lemma |
+| $\alpha_j$ | một số đồng hành của một trung bình $\alpha$ của các căn của đơn vị, với mỗi căn được nâng lên lũy thừa $j$ | @sec:bpq-class-lemma |
+| $\theta_\psi$ | đặc trưng bất khả quy của một nhóm Frobenius mở rộng đặc trưng $\psi$ của phần bù | @sec:bpq-frobenius |

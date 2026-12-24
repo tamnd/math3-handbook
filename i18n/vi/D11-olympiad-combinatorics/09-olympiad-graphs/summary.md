@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/summary.md
-source_hash: "42a1370c"
+source_hash: "4cc74a36"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,4 +17,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $s(v)$ | điểm số của một người chơi v trong một giải đấu, số người chơi mà v thắng | @sec:ogr-tournaments |
+| $s(v)$ | điểm số của một người chơi $v$ trong một giải đấu, số người chơi mà $v$ thắng | @sec:ogr-tournaments |

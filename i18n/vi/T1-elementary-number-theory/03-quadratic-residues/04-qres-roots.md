@@ -1,7 +1,7 @@
 ---
 title: Tìm căn bậc hai modulo p
 source: content/T1-elementary-number-theory/03-quadratic-residues/04-qres-roots.md
-source_hash: "2ec8a05a"
+source_hash: "e160a210"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ Gói `qres` cài đặt thuật toán, với lối tắt của @prop:qres-root-3
 
 ## Phi thặng dư
 
-Thuật toán cần một phi thặng dư $z$. Một nửa số phần tử khả nghịch là phi thặng dư, nên một $z$ ngẫu nhiên là phi thặng dư với xác suất $1/2$, và tiêu chuẩn Euler kiểm tra được điều đó. Trung bình hai lần thử là đủ. Nhưng chưa ai biết một phương pháp tìm phi thặng dư trong thời gian đa thức theo $\log p$ với mọi số nguyên tố mà không dùng may rủi. Phép tìm $z = 2, 3, \dots$ dừng trước $\sqrt p + 1$ theo @prop:qres-least-nonresidue, quá chậm khi $p$ lớn. Nếu giả thuyết Riemann tổng quát đúng, phi thặng dư nhỏ nhất nhỏ hơn $2 (\ln p)^2$ [@bach1990], và phép tìm là nhanh. Với $p \equiv 3$ hoặc $5 \pmod 8$, $z = 2$ dùng được, theo @thm:qres-supplements.
+Thuật toán cần một phi thặng dư $z$. Một nửa số phần tử khả nghịch là phi thặng dư, nên một $z$ ngẫu nhiên là phi thặng dư với xác suất $1/2$, và tiêu chuẩn Euler kiểm tra được điều đó. Trung bình hai lần thử là đủ. Nhưng tính đến tháng 12 năm 2026, chưa có chứng minh nào đã được bình duyệt cho một phương pháp tìm phi thặng dư trong thời gian đa thức theo $\log p$ với mọi số nguyên tố mà không dùng may rủi. Một bản thảo của OpenAI, đề ngày 4 tháng 10 năm 2026, tuyên bố một phương pháp như vậy để tìm các nhân tử của đa thức modulo $p$ [@openai2026s]. Nó cũng sẽ cho một phi thặng dư: lấy một căn bậc hai của $-1$, rồi một căn bậc hai của căn đó, và cứ thế, cho đến khi không còn căn nào. Chương này không dùng đến bản thảo đó. Phép tìm $z = 2, 3, \dots$ dừng trước $\sqrt p + 1$ theo @prop:qres-least-nonresidue, quá chậm khi $p$ lớn. Nếu giả thuyết Riemann tổng quát đúng, phi thặng dư nhỏ nhất nhỏ hơn $2 (\ln p)^2$ [@bach1990], và phép tìm là nhanh. Với $p \equiv 3$ hoặc $5 \pmod 8$, $z = 2$ dùng được, theo @thm:qres-supplements.
 
 Michele Cipolla đưa ra một phương pháp khác năm 1903. Chọn $t$ sao cho $t^2 - a$ là một phi thặng dư, và tính toán với các cặp $u + v\omega$, trong đó $\omega^2 = t^2 - a$, giống như với số phức. Khi đó $(t + \omega)^{(p+1)/2} \equiv x$ là một căn của $a$. Chi phí của nó không tăng theo $s$, nhưng nó cũng cần một phi thặng dư.
 

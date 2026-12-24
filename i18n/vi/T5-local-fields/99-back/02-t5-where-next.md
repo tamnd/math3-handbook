@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/T5-local-fields/99-back/02-t5-where-next.md
-source_hash: "69684860"
+source_hash: "50f8d771"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Phương trình của Mục 12.7 là một đường cong giống 1 có một đ
 
 Định lý xấp xỉ yếu của Mục 1.5 tìm một số hữu tỉ ở gần các số đã cho và không nói gì về độ lớn của nó. T8 hỏi tử số và mẫu số của nó phải lớn đến đâu, và chứng minh định lý Roth. Sau đó sách làm việc tại nhiều chỗ cùng một lúc, cho các phương trình có ẩn là các S-phần tử khả nghịch. T20 đếm các trường số. Công thức khối lượng của Mục 6.7 cho biết tỉ lệ các trường số có một dạng cho trước tại $p$.
 
-## N6 Độ đo và tích phân
+## N6 Độ đo
 
 Mục 2.10 đã tìm độ đo Haar của một trường địa phương. Với độ đo này, ta có thể lấy tích phân trên $\mathbb{Q}_p$ và trên nhóm $\mathbb{Q}_p^\times$, và N8 Giải tích Fourier cho khuôn mẫu của một biến đổi Fourier ở đó. Tate đã dùng điều này để tìm phương trình hàm của hàm zeta, mỗi lần tại một chỗ.
 

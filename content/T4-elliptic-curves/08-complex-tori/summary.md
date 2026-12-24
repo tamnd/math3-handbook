@@ -14,6 +14,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\omega$ | the invariant differential dx/(2y + a_1 x + a_3) of a Weierstrass equation | @sec:ctor-periods |
-| $\Lambda_E$ | the lattice of periods of an elliptic curve E over C, the integrals of the invariant differential over closed loops | @sec:ctor-periods |
-| $\Omega_E$ | the real period of an elliptic curve E over R, the integral of \|omega\| over E(R) | @sec:ctor-periods |
+| $\omega$ | the invariant differential $dx/(2y + a_1 x + a_3)$ of a Weierstrass equation | @sec:ctor-periods |
+| $\Lambda_E$ | the lattice of periods of an elliptic curve $E$ over $\mathbb{C}$, the integrals of the invariant differential over closed loops | @sec:ctor-periods |
+| $\Omega_E$ | the real period of an elliptic curve $E$ over $\mathbb{R}$, the integral of $\lvert \omega \rvert$ over $E(\mathbb{R})$ | @sec:ctor-periods |
