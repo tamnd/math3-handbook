@@ -1,7 +1,7 @@
 ---
 title: "Tính cứng là gì"
 source: content/C1-numerical-analysis/12-stiffness/01-stf-stiffness.md
-source_hash: "22cb12fd"
+source_hash: "830d820e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,10 +32,10 @@ return []float64{
 }
 ```
 
-Các hằng số tốc độ trải rộng qua chín bậc độ lớn. Chất $B$ được tạo ra chậm và bị phân hủy nhanh, nên $y_2$ tăng đến một giá trị nhỏ, $3.65 \cdot 10^{-5}$, mà nó đạt được trước $t = 10^{-2}$ và giữ đến $t = 0.1$. Sau đó phản ứng chậm đẩy $A$ thành $C$, và $y_1$ suy giảm trong một khoảng thời gian cỡ $10^{5}$. @fig:stf-robertson (a) cho thấy ba đường cong trên một trục thời gian lôgarit. Tại $t = 40$, các trị riêng của ma trận Jacobi là $-3393$, $-0.0214$ và $0$; trị riêng không đến từ tổng được bảo toàn. Nghiệm thay đổi trên thang thời gian $1/0.0214 \approx 47$, nhưng trị riêng $-3393$ giới hạn một phương pháp hiện ở các bước cỡ $3.3/3393 \approx 10^{-3}$, như @sec:stf-regions chỉ ra. Hình (b) cho thấy hệ quả: trên $[0, 40]$, cặp Dormand-Prince với dung sai $10^{-6}$ cần 36134 bước, tất cả đều gần giới hạn này, còn phương pháp Radau IIA của @sec:stf-implicit-rk cần 23 bước.
+Các hằng số tốc độ trải rộng qua chín bậc độ lớn. Chất $B$ được tạo ra chậm và bị phân hủy nhanh, nên $y_2$ tăng đến một giá trị nhỏ, $3.65 \cdot 10^{-5}$, mà nó đạt được trước $t = 10^{-2}$ và giữ đến $t = 0.1$. Sau đó phản ứng chậm đẩy $A$ thành $C$, và $y_1$ suy giảm trong một khoảng thời gian cỡ $10^{5}$. @fig:stf-robertson (a) cho thấy ba đường cong trên một trục thời gian lôgarit. Tại $t = 40$, các trị riêng của ma trận Jacobi là $-3393$, $-0.0214$ và $0$; trị riêng không đến từ tổng được bảo toàn. Nghiệm thay đổi trên thang thời gian $1/0.0214 \approx 47$, nhưng trị riêng $-3393$ giới hạn một phương pháp hiện ở các bước cỡ $3.3/3393 \approx 10^{-3}$, như @sec:stf-regions chỉ ra. Hình (b) cho thấy hệ quả: trên $[0, 40]$, cặp Dormand-Prince với dung sai $10^{-6}$ cần khoảng $36{,}100$ bước, tất cả đều gần giới hạn này, còn phương pháp Radau IIA của @sec:stf-implicit-rk cần 23 bước.
 
 ::: figure fig:stf-robertson {fig=c1-stf-robertson width=0.95}
-Bài toán Robertson @eq:stf-robertson. (a) Các nồng độ $y_1$, $10^{4} y_2$ và $y_3$ với $10^{-5} \le t \le 10^{5}$, trục thời gian lôgarit. (b) Các bước được chấp nhận trên $[0, 40]$ với dung sai tương đối $10^{-6}$: 23 bước của Radau IIA (các chấm) và 36134 bước của Dormand-Prince, có bước nằm giữa $10^{-3}$ và $2 \cdot 10^{-3}$.
+Bài toán Robertson @eq:stf-robertson. (a) Các nồng độ $y_1$, $10^{4} y_2$ và $y_3$ với $10^{-5} \le t \le 10^{5}$, trục thời gian lôgarit. (b) Các bước được chấp nhận trên $[0, 40]$ với dung sai tương đối $10^{-6}$: 23 bước của Radau IIA (các chấm) và khoảng $36{,}100$ bước của Dormand-Prince, có bước nằm giữa $10^{-3}$ và $2 \cdot 10^{-3}$.
 :::
 
 ## Bước do tính ổn định quyết định

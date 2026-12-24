@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/01-chain-complexes/solutions.md
-source_hash: "1afaadb6"
+source_hash: "37f35ad7"
 translator: agent
 reviewed_by: ""
 ---
@@ -139,7 +139,7 @@ Cho $0 \to M' \to M \to M'' \to 0$ là khớp, và đọc nó như một phức 
 Đây là một phác thảo về những gì có thể chờ đợi.
 
 1. Đối đồng điều là $\mathbb{Z}$ ở bậc $0$ và là một nhóm tự do hạng $\binom{n}{k+1}$ ở bậc $-k$, với $1 \leq k < n$. Hãy so sánh đầu ra với điều này. Các ma trận có $\binom{n+1}{j}$ hàng và chỉ $j + 1$ phần tử khác không trong một cột.
-2. Hạng modulo $p$ không vượt quá hạng trên $\mathbb{Q}$, và bằng nhau đúng khi $p$ không chia hết phần tử nào trên đường chéo của dạng chuẩn Smith. Vậy hạng lớn nhất mà bạn tìm được là một chặn dưới của hạng thật. Hạng trên $\mathbb{Q}$ trừ hạng modulo $p$ là số các phần tử khác không trên đường chéo mà $p$ chia hết. Nó không cho biết lũy thừa nào của $p$ chia hết chúng. Nó không nói gì về các số nguyên tố mà bạn chưa thử.
+2. Hạng modulo $p$ không vượt quá hạng trên $\mathbb{Q}$, và bằng nhau đúng khi $p$ không chia hết phần tử khác không nào trên đường chéo của dạng chuẩn Smith. Vậy hạng lớn nhất mà bạn tìm được là một chặn dưới của hạng thật. Hạng trên $\mathbb{Q}$ trừ hạng modulo $p$ là số các phần tử khác không trên đường chéo mà $p$ chia hết. Nó không cho biết lũy thừa nào của $p$ chia hết chúng. Nó không nói gì về các số nguyên tố mà bạn chưa thử.
 3. So sánh các phương pháp cho ma trận có ít phần tử khác không, và cách mà bài báo tìm các số nguyên tố có thể xuất hiện.
 :::
 

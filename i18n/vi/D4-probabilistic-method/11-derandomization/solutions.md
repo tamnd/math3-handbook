@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D4-probabilistic-method/11-derandomization/solutions.md
-source_hash: "981675f9"
+source_hash: "cfb7bc98"
 translator: agent
 reviewed_by: ""
 ---
@@ -150,7 +150,7 @@ Với mỗi $j$, chọn một giá trị $v_j$ có xác suất dương. Theo tí
 :::
 
 ::: hint exr:drnd-lattice
-Cho $q_j = 1$ với xác suất $p_j$, một cách độc lập, và đặt $D_i = \sum_j a_{ij} (q_j - p_j)$. Mỗi số hạng có trung bình 0 và các giá trị trong một khoảng độ dài $a_{ij} \le 1$, nên $\mathbb{E} e^{\pm \lambda a_{ij} (q_j - p_j)} \le e^{\lambda^2/8}$. Dùng $Z = \sum_i e^{-\lambda t} (e^{\lambda D_i} + e^{-\lambda D_i})$. Trung bình có điều kiện của nó là một tích của các thừa số chính xác $p e^{\lambda a (1-p)} + (1-p) e^{-\lambda a p}$, nên nó tính được. Với $t = \sqrt{n \ln(4m)/2}$ và $\lambda = 4t/n$, ta có $U_0 \le 2m \, e^{-\lambda t + \lambda^2 n/8} = 2m \, e^{-2t^2/n} = 1/2$. Khi đó @prop:drnd-estimator cho $q$.
+Cho $q_j = 1$ với xác suất $p_j$, một cách độc lập, và đặt $D_i = \sum_j a_{ij} (q_j - p_j)$. Mỗi số hạng có trung bình 0 và các giá trị trong một khoảng độ dài $a_{ij} \le 1$, nên $\mathbb{E} e^{\pm \lambda a_{ij} (q_j - p_j)} \le e^{\lambda^2/8}$. Dùng $Z = \sum_i e^{-\lambda t} (e^{\lambda D_i} + e^{-\lambda D_i})$. Trung bình có điều kiện của nó là một tổng của các tích của các thừa số chính xác $p e^{\lambda a (1-p)} + (1-p) e^{-\lambda a p}$, nên nó tính được. Với $t = \sqrt{n \ln(4m)/2}$ và $\lambda = 4t/n$, ta có $U_0 \le 2m \, e^{-\lambda t + \lambda^2 n/8} = 2m \, e^{-2t^2/n} = 1/2$. Khi đó @prop:drnd-estimator cho $q$.
 :::
 
 ::: hint exr:drnd-cube-lines

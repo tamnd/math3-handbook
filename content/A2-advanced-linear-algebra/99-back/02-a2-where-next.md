@@ -22,7 +22,7 @@ N7 does linear algebra in spaces of infinite dimension, such as spaces of functi
 
 ## G2 Classical Geometry, G3 Curves and Surfaces and G4 Manifolds
 
-G2 needs A3 and G24 Euclidean Geometry as well as this book, G3 needs N2, and G4 needs N2 and G1 Topology.
+G2 needs A3 and G24 Olympiad Geometry as well as this book, G3 needs N2, and G4 needs N2 and G1 Topology.
 
 G2 studies a geometry through its group of motions. It uses Sylvester's law of inertia of Section 10.4 to classify conics and quadrics, and to build the hyperbolic plane from a quadratic form of signature $(2, 1)$. Its projective planes over a finite field use Chapter 1. From this book G2 uses Chapters 1, 3 and 10.
 

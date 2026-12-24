@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/03-hensels-lemma/exercises.md
-source_hash: "a28a03e0"
+source_hash: "1a2b137a"
 translator: agent
 reviewed_by: ""
 ---

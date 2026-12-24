@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Euler-Lagrange"
 source: content/C8-classical-mechanics/03-variational-principles/03-varp-euler-lagrange.md
-source_hash: "7b4f9baf"
+source_hash: "6dbeb77a"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Với một sợi dây là một đồ thị $y(x)$ trên $0 \le x \le a$, @eq:v
 $$ L(y, y') = \sqrt{\frac{1 + y'^2}{2gy}} , \qquad y > 0 . $$ {#eq:varp-brachistochrone-l}
 Tại $x = 0$ sợi dây có $y = 0$, và ở đó $L$ không xác định.
 
-::: proposition prop:varp-brachistochrone (Đường đoản thời)
+::: proposition prop:varp-brachistochrone (Đường đoản thời) {lean="none: chứng minh cần một phép đổi biến cho các đường cong không trơn tại điểm đầu, điều chưa được làm trong Lean"}
 Cho $a > 0$, $b > 0$ và $r > 0$.
 
 1. Đồ thị của đường xicloit $x = r(\theta - \sin\theta)$, $y = r(1 - \cos\theta)$, $0 < \theta < 2\pi$, là nghiệm của phương trình Euler-Lagrange của @eq:varp-brachistochrone-l trên $0 < x < 2\pi r$.

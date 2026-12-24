@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/12-hasse-minkowski/exercises.md
-source_hash: "ed91668e"
+source_hash: "e46bbfa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Cho $q$ là một số nguyên tố với $q \equiv 1 \pmod{16}$. Ta xét $2y^2 
 ::: exercise exr:lhmk-rank-four-again {level=4 source=serre1973}
 Cho $K$ là một trường có đặc số khác $2$, cho $Q$ là một dạng không suy biến hạng $4$ trên $K$, và cho $d \in K^\times$ là một đại diện của biệt thức của $Q$.
 
-1. Giả sử $d$ là bình phương. Hãy chứng tỏ rằng $Q$ đẳng hướng khi và chỉ khi thu hẹp của $Q$ trên một không gian con không suy biến có số chiều $3$ là đẳng hướng.
+1. Giả sử $d$ là bình phương. Hãy chứng tỏ rằng $Q$ đẳng hướng khi và chỉ khi thu hẹp của $Q$ trên một không gian con không suy biến cho trước có số chiều $3$ là đẳng hướng.
 2. Giả sử $d$ không là bình phương. Hãy chứng tỏ rằng $Q$ đẳng hướng trên $K$ khi và chỉ khi nó đẳng hướng trên $L = K(\sqrt d)$. Gợi ý: viết một nghiệm trên $L$ thành $u + \sqrt d\,w$ với $u, w \in K^4$, và xét biệt thức của mặt phẳng có cơ sở $(u, w)$.
 3. Giả sử đã biết @thm:lhmk-global-fields cho hạng $3$ trên mỗi trường $\mathbb{Q}(\sqrt d)$ và trên $\mathbb{Q}$. Hãy suy ra @thm:lhmk-hasse-minkowski cho hạng $4$ mà không dùng @thm:lhmk-given-symbols.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N5-complex-analysis/07-argument-principle/solutions.md
-source_hash: "5f8a7556"
+source_hash: "005badaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Cho $f(z) = 3z^n$ và $g(z) = 3z^n - e^z$. Trên $|z| = 1$, $|f - g| = |e^z| = e
 ::: solution exr:argp-stable-cubic
 Với $z^3 + 4z^2 + 5z + 2$, $\Delta_1 = 4$, $\Delta_2 = 20 - 2 = 18$ và $\Delta_3 = 2 \cdot 18 = 36$. Nó ổn định. Thật ra nó bằng $(z + 1)^2 (z + 2)$.
 
-Với $z^3 + z^2 + 4z + 30$, $\Delta_2 = 4 - 30 < 0$, nên nó không ổn định. Thật ra $-3$ là một không điểm, và đa thức bằng $(z + 3)(z^2 - 2z + 10)$, với các không điểm $1 \pm 3i$. Vậy $L = 1$ và $R = 2$. Trên trục, $p(iy) = (30 - y^2) + i y (4 - y^2)$. Khi $y \to -\infty$ điểm này đi ra $\infty$ theo hướng $i$, và khi $y \to \infty$ theo hướng $-i$. Ở giữa nó cắt trục ảo dương tại $y = -\sqrt{30}$, chạm trục thực dương ba lần tại $y = -2, 0, 2$ mà không đi vòng quanh $0$, và cắt trục ảo âm tại $y = \sqrt{30}$. Acgumen đi từ $\pi/2$ đến $-\pi/2$, một độ biến thiên $-\pi = \pi (L - R)$.
+Với $z^3 + z^2 + 4z + 30$, $\Delta_2 = 4 - 30 < 0$, nên nó không ổn định. Thật ra $-3$ là một không điểm, và đa thức bằng $(z + 3)(z^2 - 2z + 10)$, với các không điểm $1 \pm 3i$. Vậy $L = 1$ và $R = 2$. Trên trục, $p(iy) = (30 - y^2) + i y (4 - y^2)$. Khi $y \to -\infty$ điểm này đi ra $\infty$ theo hướng $i$, và khi $y \to \infty$ theo hướng $-i$. Ở giữa nó cắt trục ảo dương tại $y = -\sqrt{30}$, cắt trục thực dương ba lần tại $y = -2, 0, 2$ mà không đi vòng quanh $0$, và cắt trục ảo âm tại $y = \sqrt{30}$. Acgumen đi từ $\pi/2$ đến $-\pi/2$, một độ biến thiên $-\pi = \pi (L - R)$.
 
 Với $z^4 + 2z^3 + 3z^2 + 2z + 1$, ma trận Hurwitz có các hàng $(2, 2, 0, 0)$, $(1, 3, 1, 0)$, $(0, 2, 2, 0)$ và $(0, 1, 3, 1)$. Các định thức con là $\Delta_1 = 2$, $\Delta_2 = 4$, $\Delta_3 = 4$ và $\Delta_4 = 4$, nên nó ổn định. Thật ra nó bằng $(z^2 + z + 1)^2$.
 :::

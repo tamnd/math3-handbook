@@ -7,7 +7,7 @@ By @prop:lpos-quadratic the behavior of $P$ in $F(\sqrt g)$ depends on one quest
 ## The symbol
 
 ::: definition def:lpos-symbol (Quadratic symbol for polynomials)
-Let $a \in A$ and let $P$ be monic and irreducible. We set $\left(\frac aP\right) = 0$ if $P \mid a$. Otherwise it is $1$ if $a$ is a square modulo $P$, and $-1$ if not. For a monic polynomial $b = P_1 \cdots P_r$ with irreducible factors, which may be equal, we set
+Let $a \in A$ and let $P$ be monic and irreducible. We set $\left(\frac aP\right) = 0$ if $P \mid a$. Otherwise it is $1$ if $a$ is a square modulo $P$, and $-1$ if not. For a monic polynomial $b = P_1 \cdots P_r$ with monic irreducible factors, which may be equal, we set
 $$ \left(\frac ab\right) = \prod_{i = 1}^r \left(\frac a{P_i}\right) , \qquad \left(\frac a1\right) = 1 . $$ {#eq:lpos-jacobi}
 :::
 

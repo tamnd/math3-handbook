@@ -1,7 +1,7 @@
 ---
 title: Thuật toán chứng minh sự tồn tại
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "1e3d6337"
+source_hash: "950839df"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Tổng $n + z$ nằm trong $X + Z$, và $n + z = (n + 1) + (z - 1)$. Nếu $z - 
 
 *Không có cách nào khác.* Lấy một cách đặt tốt. Các hộp không rỗng, nên có một chỗ chuyển. Có hai trường hợp.
 
-Trường hợp 1: có một chỗ chuyển $n, n + 1$ mà hộp thứ ba của nó có một lá bài $z$ với $2 \le z \le 99$. Đặt tên các hộp sao cho $n$ thuộc $X$, $n + 1$ thuộc $Y$ và $z$ thuộc $Z$. Theo @lem:cons-change, $z - 1$ thuộc $Y$ và $z + 1$ thuộc $X$. Vậy các lá bài $z - 1, z$ là một chỗ chuyển từ $Y$ sang $Z$, và lá bài $z + 1$ của $X$ nằm trong khoảng từ 2 đến 99. Ngoài ra các lá bài $z, z + 1$ là một chỗ chuyển từ $Z$ sang $X$, và lá bài $z - 1$ của $Y$ nằm trong khoảng đó. Ta áp dụng bổ đề cho cả ba chỗ chuyển, $X$ sang $Y$, $Y$ sang $Z$ và $Z$ sang $X$. Điều này cho một quy tắc với mỗi lá bài $t$ với $2 \le t \le 99$: hộp của $t + 1$ đứng sau hộp của $t$ trong chu trình $X \to Y \to Z \to X$, và hộp của $t - 1$ đứng trước nó. Phần đầu của quy tắc với $t = 2, \dots, 99$ xác định các hộp của $3, \dots, 100$ từ hộp của 2. Phần thứ hai với $t = 2$ xác định hộp của 1. Vậy các hộp của $1, 2, \dots, 100$ đi theo chu trình, và cách đặt là một trong sáu cách theo số dư.
+Trường hợp 1: có một chỗ chuyển $n, n + 1$ mà hộp thứ ba của nó có một lá bài $z$ với $2 \le z \le 99$. Đặt tên các hộp sao cho $n$ thuộc $X$, $n + 1$ thuộc $Y$ và $z$ thuộc $Z$. Theo @lem:cons-change, $z - 1$ thuộc $Y$ và $z + 1$ thuộc $X$. Vậy các lá bài $z - 1, z$ là một chỗ chuyển từ $Y$ sang $Z$, và các lá bài $z, z + 1$ là một chỗ chuyển từ $Z$ sang $X$. Ta áp dụng bổ đề cho cả ba chỗ chuyển, $X$ sang $Y$, $Y$ sang $Z$ và $Z$ sang $X$. Điều này cho một quy tắc với mỗi lá bài $t$ với $2 \le t \le 99$: hộp của $t + 1$ đứng sau hộp của $t$ trong chu trình $X \to Y \to Z \to X$, và hộp của $t - 1$ đứng trước nó. Phần đầu của quy tắc với $t = 2, \dots, 99$ xác định các hộp của $3, \dots, 100$ từ hộp của 2. Phần thứ hai với $t = 2$ xác định hộp của 1. Vậy các hộp của $1, 2, \dots, 100$ đi theo chu trình, và cách đặt là một trong sáu cách theo số dư.
 
 Trường hợp 2: với mọi chỗ chuyển, hộp thứ ba không chứa lá bài nào từ 2 đến 99. Giả sử có hai lá bài từ 2 đến 99 nằm ở hai hộp khác nhau. Khi đó có một chỗ chuyển $t, t + 1$ với $2 \le t < t + 1 \le 99$, chẳng hạn từ $X$ sang $Y$, và hộp thứ ba $Z$ là tập con của $\{1, 100\}$. Nếu 1 thuộc $Z$, các lá bài 1 và 2 tạo thành một chỗ chuyển, và hộp thứ ba của nó chứa $t$ hoặc $t + 1$, một lá bài từ 2 đến 99. Nếu 100 thuộc $Z$, các lá bài 99 và 100 tạo thành một chỗ chuyển với cùng vấn đề. Cả hai đều mâu thuẫn với Trường hợp 2. Vậy các lá bài từ 2 đến 99 nằm trong cùng một hộp. Hai hộp còn lại không rỗng và chỉ dùng các lá bài 1 và 100, nên một hộp chứa 1 và hộp kia chứa 100. Đây là một trong sáu cách đặt của họ thứ hai.
 :::

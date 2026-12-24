@@ -89,7 +89,7 @@ Let $\varphi(x) = \max(0, 1 - |x - 1|)$, a hat on $[0, 2]$. A drawing shows that
 $$ \varphi(x) = \tfrac12 \varphi(2x) + \varphi(2x - 1) + \tfrac12 \varphi(2x - 2) , \qquad h = \tfrac{1}{2\sqrt2} \, (1, 2, 1) . $$
 So $\varphi$ satisfies a refinement equation, with $m_0(\omega) = \big( \frac{1 + e^{-i\omega}}{2} \big)^2$. But
 $$ |m_0(\omega)|^2 + |m_0(\omega + \pi)|^2 = \cos^4 \tfrac\omega2 + \sin^4 \tfrac\omega2 = 1 - \tfrac12 \sin^2 \omega , $$
-so the translates are not orthonormal. Indeed $\lVert \varphi \rVert^2 = \frac23$ and $\int \varphi(x) \varphi(x - 1) \, dx = \frac16$. The sum $F(\xi) = \frac23 + \frac13 \cos 2\pi\xi$ lies between $\frac13$ and $1$. The function with the transform $\hat\varphi/\sqrt F$ has orthonormal translates by part 1, but it is not $0$ outside a bounded interval.
+so the translates are not orthonormal. Indeed $\lVert \varphi \rVert^2 = \frac23$ and $\int \varphi(x) \varphi(x - 1) \, dx = \frac16$. The sum $F(\xi) = \frac23 + \frac13 \cos 2\pi\xi$ lies between $\frac13$ and $1$. The function with the transform $\hat\varphi/\sqrt F$ has orthonormal translates by part 1, but there is no bounded interval outside which it is $0$.
 :::
 
 ::: check chk:wvlt-mra

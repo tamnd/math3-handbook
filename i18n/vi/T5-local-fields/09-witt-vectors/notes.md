@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T5-local-fields/09-witt-vectors/notes.md
-source_hash: "cf92a920"
+source_hash: "07fd6ede"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 2021, Commelin và Lewis mô tả việc họ hình thức hóa lý thuyế
 
 ## Đi tiếp từ đây
 
-Chương 10 mô tả các mở rộng abel của các trường địa phương, và trong đặc số $p$, các mở rộng trong @thm:lwit-artin-schreier thuộc số đó. T14 trình bày lý thuyết của @sec:lwit-view: bản nghiêng, vành $W(R)$ và ánh xạ $\theta$ của nó. Cũng có các vectơ Witt dùng được cho mọi số nguyên tố cùng một lúc. Các thành phần ma của chúng ứng với mọi số tự nhiên thay cho các lũy thừa của $p$, và [@hazewinkel2009] trình bày chúng.
+T6 mô tả các mở rộng abel của các trường địa phương, và trong đặc số $p$, các mở rộng trong @thm:lwit-artin-schreier thuộc số đó. T14 trình bày lý thuyết của @sec:lwit-view: bản nghiêng, vành $W(R)$ và ánh xạ $\theta$ của nó. Cũng có các vectơ Witt dùng được cho mọi số nguyên tố cùng một lúc. Các thành phần ma của chúng ứng với mọi số tự nhiên thay cho các lũy thừa của $p$, và [@hazewinkel2009] trình bày chúng.
 
 ## Sách khác
 

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/notes.md
-source_hash: "69c6905d"
+source_hash: "ce7604b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ T. Gallai chứng minh @thm:ogr-gallai-even, và định lý đến với đông
 
 D. Kőnig chứng minh năm 1916 rằng một đồ thị hai phía chính quy chia được thành các cặp ghép hoàn hảo [@konig1916]. Dạng thời khóa biểu của @prop:ogr-timetable là một trong những ứng dụng lâu đời nhất của lý thuyết cặp ghép. Trò ảo thuật năm lá bài là của W. Fitch Cheney, một nhà toán học đồng thời là một nhà ảo thuật. M. Kleber viết về lịch sử của nó và chứng minh bằng định lý Hall rằng bộ 124 lá là lớn nhất có thể [@kleber2002].
 
-Ba trong số các bài toán có tên đến từ kỳ thi Olympic Toán học Quốc tế. Mười bảy nhà khoa học của @prop:ogr-scientists là Bài 4 của kỳ thi lần thứ 6, tổ chức tại Moskva năm 1964 [@imo1964]. Các nhãn của @prop:ogr-imo1991 là Bài 4 của kỳ thi lần thứ 32, tổ chức tại Sigtuna năm 1991 [@imo1991]. Chín điểm của @prop:ogr-imo1992 là Bài 3 của kỳ thi lần thứ 33, tổ chức tại Moskva năm 1992 [@imo1992]. Hai căn phòng của @exr:ogr-two-rooms là Bài 3 của kỳ thi lần thứ 48, tổ chức tại Hà Nội năm 2007 [@imo2007].
+Bốn trong số các bài toán có tên đến từ kỳ thi Olympic Toán học Quốc tế. Mười bảy nhà khoa học của @prop:ogr-scientists là Bài 4 của kỳ thi lần thứ 6, tổ chức tại Moskva năm 1964 [@imo1964]. Các nhãn của @prop:ogr-imo1991 là Bài 4 của kỳ thi lần thứ 32, tổ chức tại Sigtuna năm 1991 [@imo1991]. Chín điểm của @prop:ogr-imo1992 là Bài 3 của kỳ thi lần thứ 33, tổ chức tại Moskva năm 1992 [@imo1992]. Hai căn phòng của @exr:ogr-two-rooms là Bài 3 của kỳ thi lần thứ 48, tổ chức tại Hà Nội năm 2007 [@imo2007].
 
 R. E. Greenwood và A. M. Gleason tính các số Ramsey đầu tiên năm 1955, trong đó có $R(3, 3, 3) = 17$, cho thấy số 17 trong bài toán năm 1964 là tốt nhất có thể [@greenwood1955]. A. W. Goodman đếm các tam giác đơn sắc năm 1959, trong một bài báo có tiêu đề “On sets of acquaintances and strangers at any party” [@goodman1959]. Định lý tình bạn của @exr:ogr-friendship là Định lý 6 trong một bài báo của P. Erdős, A. Rényi và V. T. Sós năm 1966 [@erdos1966].
 

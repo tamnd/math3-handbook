@@ -44,7 +44,7 @@ Let $\mathbb{Z} + \mathbb{Z}$ be the order on $\{0, 1\} \times \mathbb{Z}$ in wh
 :::
 
 ::: exercise exr:dfn-finite-structure {level=2}
-Let $\mathcal{L}$ be a finite language and $\mathfrak{A}$ a finite structure. Find a sentence $\sigma$ such that a structure $\mathfrak{B}$ satisfies $\sigma$ if and only if $\mathfrak{B} \cong \mathfrak{A}$. Deduce that $\operatorname{Th}(\mathfrak{A})$ is categorical in the size of $A$, and that two finite structures that are elementarily equivalent are isomorphic.
+Let $\mathcal{L}$ be a finite language and $\mathfrak{A}$ a finite structure. Find a sentence $\sigma$ such that a structure $\mathfrak{B}$ satisfies $\sigma$ if and only if $\mathfrak{B} \cong \mathfrak{A}$. Deduce that each model of $\operatorname{Th}(\mathfrak{A})$ is isomorphic to $\mathfrak{A}$, and that two finite structures that are elementarily equivalent are isomorphic.
 :::
 
 ::: exercise exr:dfn-z-not-categorical {level=2}

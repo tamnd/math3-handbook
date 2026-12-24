@@ -79,7 +79,7 @@ Every planar bipartite graph is 3-choosable.
 :::
 
 ::: proof
-Let $G$ be planar and bipartite. By the last paragraph it is enough to find an orientation with $\deg^{+}_D(v) \le 2$ for every vertex. A subgraph with $n'$ vertices has fewer than $2n'$ edges. To see this, apply @prop:planar-edge-bound to each component with at least three vertices, which has no triangle, and note that a smaller component has at most one edge. Thus every set $S$ of edges meets more than $|S|/2$ vertices. Now give each vertex two places. By @thm:hall there is a matching that sends each edge to a place at one of its ends, and we orient each edge away from that end. @exr:lcol-planar-bipartite asks for the details.
+Let $G$ be planar and bipartite. By the last paragraph it is enough to find an orientation with $\deg^{+}_D(v) \le 2$ for every vertex. A subgraph with $n'$ vertices has fewer than $2n'$ edges. To see this, apply @prop:planar-edge-bound to each component with at least three vertices, which has no triangle, and note that a smaller component has at most one edge. Thus every nonempty set $S$ of edges meets more than $|S|/2$ vertices. Now give each vertex two places. By @thm:hall there is a matching that sends each edge to a place at one of its ends, and we orient each edge away from that end. @exr:lcol-planar-bipartite asks for the details.
 :::
 
 ::: check chk:lcol-voigt

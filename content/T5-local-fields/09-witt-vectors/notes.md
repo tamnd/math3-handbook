@@ -10,7 +10,7 @@ In 2021 Commelin and Lewis described their formal theory of Witt vectors in Lean
 
 ## Where it goes
 
-Chapter 10 describes abelian extensions of local fields, and in characteristic $p$ the extensions of @thm:lwit-artin-schreier are among them. T14 has the theory of @sec:lwit-view: tilting, the ring $W(R)$ and its map $\theta$. There are also Witt vectors that serve all primes at once. Their ghost components belong to all natural numbers in place of the powers of $p$, and [@hazewinkel2009] treats them.
+T6 describes the abelian extensions of local fields, and in characteristic $p$ the extensions of @thm:lwit-artin-schreier are among them. T14 has the theory of @sec:lwit-view: tilting, the ring $W(R)$ and its map $\theta$. There are also Witt vectors that serve all primes at once. Their ghost components belong to all natural numbers in place of the powers of $p$, and [@hazewinkel2009] treats them.
 
 ## Other books
 

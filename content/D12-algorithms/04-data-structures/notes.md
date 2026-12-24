@@ -8,7 +8,7 @@ W. W. Peterson studied open addressing with linear probing in 1957 [@peterson195
 
 ## Where it goes
 
-C5 builds the union-find structure, a dictionary of disjoint sets with an amortized bound. C6 runs Dijkstra's algorithm with the heaps of this chapter, and Prim's algorithm uses them in the same way. C8 builds search trees that are optimal for given frequencies of the keys. P1, Chapter 4, treats the expectations and the birthday problem behind hashing.
+Chapter 5 builds the union-find structure, a dictionary of disjoint sets with an amortized bound. Chapter 6 runs Dijkstra's algorithm with the heaps of this chapter, and Prim's algorithm uses them in the same way. Chapter 8 builds search trees that are optimal for given frequencies of the keys. P1, Chapter 4, treats the expectations and the birthday problem behind hashing.
 
 ## Other books
 

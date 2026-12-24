@@ -101,7 +101,7 @@ A run with the seed 1 gave the following numbers; yours will differ a little.
 
 1. For $n = 10, 20, 23, 30, 40, 50$ the estimates were $0.1168$, $0.4117$, $0.5078$, $0.7058$, $0.8909$ and $0.9700$. The exact values from @eq:dp-birthday are $0.1169$, $0.4114$, $0.5073$, $0.7063$, $0.8912$ and $0.9704$.
 2. With 10000 runs each, the means were $29.37$, $224.61$ and $518.04$, against $n H_n = 29.29$, $224.96$ and $518.74$.
-3. The estimate has the variance $p(1 - p)/T \le 1/(4T)$, so its standard deviation is at most $0.0016$ for $T = 100\,000$. Chebyshev's inequality says that an error of $0.007$ or more has the probability at most $0.05$. All the errors in part 1 are below $0.001$.
+3. The estimate has the variance $p(1 - p)/T \le 1/(4T)$, so its standard deviation is at most $0.0016$ for $T = 100\,000$. Chebyshev's inequality says that an error of $0.007$ or more has the probability at most $0.052$. All the errors in part 1 are below $0.001$.
 :::
 
 ::: solution exr:dp-lean-linearity

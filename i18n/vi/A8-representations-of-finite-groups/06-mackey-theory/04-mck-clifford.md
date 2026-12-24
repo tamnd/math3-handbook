@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Clifford"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/04-mck-clifford.md
-source_hash: "7d45e13e"
+source_hash: "0fb24c7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ vì các lớp kề $sI$ cho mỗi liên hợp của $\theta$ đúng một lần
 
 Cho $\chi$ là một thành phần bất khả quy của $\operatorname{Ind}\eta$. Theo luật thuận nghịch, $\eta$ là một thành phần của $\operatorname{Res}_I\chi$, nên $\operatorname{Res}_N\chi$ chứa $f\theta$. Theo @thm:mck-clifford, $\operatorname{Res}_N\chi = e(\theta_1 + \dots + \theta_t)$ với $e \ge f$. Nhưng $\chi$ là một phần của $\operatorname{Ind}\eta$, nên $e \le f$. Do đó $\operatorname{Res}_N\chi = \operatorname{Res}_N\operatorname{Ind}\eta$, và $\chi(1) = \operatorname{Ind}\eta(1)$. Vậy $\operatorname{Ind}\eta = \chi$ là bất khả quy, và nó nằm trên $\theta$.
 
-Về tính đơn ánh, viết $\operatorname{Res}_I\chi = \eta + \beta$ với $\beta$ là một đặc trưng. Khi đó $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$ không chứa $\theta$. Vậy $\eta$ là thành phần duy nhất của $\operatorname{Res}_I\chi$ nằm trên $\theta$. Nếu $\operatorname{Ind}\eta' = \chi$ với một $\eta' \in \operatorname{Irr}(I \mid \theta)$ nào đó, thì theo luật thuận nghịch $\eta'$ là một thành phần như vậy, và $\eta' = \eta$.
+Về tính đơn ánh, viết $\operatorname{Res}_I\chi = \eta + \beta$ với $\beta$ là một đặc trưng hoặc bằng $0$. Khi đó $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$ không chứa $\theta$. Vậy $\eta$ là thành phần duy nhất của $\operatorname{Res}_I\chi$ nằm trên $\theta$. Nếu $\operatorname{Ind}\eta' = \chi$ với một $\eta' \in \operatorname{Irr}(I \mid \theta)$ nào đó, thì theo luật thuận nghịch $\eta'$ là một thành phần như vậy, và $\eta' = \eta$.
 
 Về tính toàn ánh, cho $\chi \in \operatorname{Irr}(G \mid \theta)$. Có một thành phần bất khả quy $\eta$ của $\operatorname{Res}_I\chi$ mà thu hẹp của nó về $N$ chứa $\theta$, nên $\eta \in \operatorname{Irr}(I \mid \theta)$. Theo luật thuận nghịch, $\chi$ là một thành phần của $\operatorname{Ind}\eta$, và đặc trưng này bất khả quy. Vậy $\chi = \operatorname{Ind}\eta$.
 :::

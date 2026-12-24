@@ -11,7 +11,7 @@ Which of the numbers $2, 6, 7, 8$ are cubes in $\mathbb{Q}_7$?
 :::
 
 ::: exercise exr:lhen-factor-three {level=1}
-Factor $x^3 - x + 6$ modulo $3$, and find the factors of the lift to $\mathbb{Z}_3[x]$ modulo $27$.
+Factor $x^3 - x + 6$ modulo $3$, and find the factors of the lifted factorization in $\mathbb{Z}_3[x]$ modulo $27$.
 :::
 
 ::: exercise exr:lhen-no-simple-root {level=1}

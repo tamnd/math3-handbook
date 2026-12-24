@@ -89,7 +89,7 @@ From $\pi P = \pi$ we get $\pi P^2 = \pi P = \pi$. The chain $Y$ is irreducible,
 :::
 
 ::: solution exr:cmc-all-invariant
-The equation @eq:cmc-invariant reads $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ for each $y \in \mathbb{Z}$. It is a linear recurrence of order two, so its solutions form a space of dimension two. The roots of $q t^2 - t + p = 0$ are $1$ and $p/q$, so the solutions are $\alpha + \beta (p/q)^y$. If $\alpha < 0$ and $p < q$, then $(p/q)^y \to 0$ as $y \to \infty$ and the solution is negative for large $y$; the case $p > q$ is the same with $y \to -\infty$. So $\alpha \ge 0$, and in the same way $\beta \ge 0$. For $p = \frac12$ the roots coincide, the solutions are $\alpha + \beta y$, and only the constants are nonnegative, as @thm:cmc-invariant-measure says for a recurrent chain.
+The equation @eq:cmc-invariant reads $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ for each $y \in \mathbb{Z}$. It is a linear recurrence of order two, so its solutions form a space of dimension two. The roots of $q t^2 - t + p = 0$ are $1$ and $p/q$, so the solutions are $\alpha + \beta (p/q)^y$. If $\alpha < 0$ and $p < q$, then $(p/q)^y \to 0$ as $y \to \infty$ and the solution is negative for large $y$; the case $p > q$ is the same with $y \to -\infty$. So $\alpha \ge 0$, and in the same way $\beta \ge 0$. For $p = \frac12$ the roots coincide, the solutions are $\alpha + \beta y$, and the only nonnegative ones are the constants $\alpha \ge 0$, as @thm:cmc-invariant-measure says for a recurrent chain.
 :::
 
 ::: solution exr:cmc-lazy

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/02-localization/summary.md
-source_hash: "89d9126e"
+source_hash: "1a8ec77a"
 translator: agent
 reviewed_by: ""
 ---

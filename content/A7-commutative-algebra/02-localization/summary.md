@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The localization $S^{-1}A$ of any ring has the fractions $a/s$, with $a/s = b/t$ when $u(at - bs) = 0$ for some $u \in S$ (@def:lclz-localization). Its kernel is the set of the elements killed by some $s \in S$, and it is the universal ring in which $S$ becomes units (@thm:lclz-universal).
+- The localization $S^{-1}A$ of any ring has the fractions $a/s$, with $a/s = b/t$ when $u(at - bs) = 0$ for some $u \in S$ (@def:lclz-localization). The kernel of the map $A \to S^{-1}A$ is the set of the elements killed by some $s \in S$, and $S^{-1}A$ is the universal ring in which the elements of $S$ become units (@thm:lclz-universal).
 - The main cases are $A_f$, with $A_f \cong A[x]/(fx - 1)$ (@prop:lclz-away-quotient), and $A_{\mathfrak{p}}$ for a prime $\mathfrak{p}$. For example $(\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e$ (@prop:lclz-z12).
 - Every ideal of $S^{-1}A$ is extended, and the primes of $S^{-1}A$ match the primes of $A$ that miss $S$ (@thm:lclz-prime-correspondence). So $\operatorname{Spec} A_f$ is $D(f)$, and $\operatorname{Spec} A_{\mathfrak{p}}$ is the set of the primes inside $\mathfrak{p}$.
 - The ring $A_{\mathfrak{p}}$ is local with maximal ideal $\mathfrak{p}A_{\mathfrak{p}}$ (@prop:lclz-local), and $\operatorname{ht}\mathfrak{p} = \dim A_{\mathfrak{p}}$ (@prop:lclz-height).

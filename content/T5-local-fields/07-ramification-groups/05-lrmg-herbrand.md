@@ -88,7 +88,7 @@ By Herbrand's theorem $(G/H)_w \cong G_u/(G_u \cap H) = G_u/H_u$. So the product
 :::
 
 ::: check chk:lrmg-herbrand
-1. Compute $\varphi_{L/M}$ for $L = \mathbb{Q}_2(\zeta_8)$ and $M = \mathbb{Q}_2(i)$. Which number has the image of $G_1$ in $\operatorname{Gal}(M/\mathbb{Q}_2)$?
+1. Compute $\varphi_{L/M}$ for $L = \mathbb{Q}_2(\zeta_8)$ and $M = \mathbb{Q}_2(i)$. Which number does the image of $G_1$ in $\operatorname{Gal}(M/\mathbb{Q}_2)$ have?
 2. Let $L/M$ be tame with $e(L/M) = e'$. What is $\varphi_{L/M}(u)$ for $u \geq 0$?
 3. Check @eq:lrmg-quotient-sum for $L = \mathbb{Q}_3(\zeta_9)$, $M = \mathbb{Q}_3(\zeta_3)$ and the nontrivial $s$.
 :::

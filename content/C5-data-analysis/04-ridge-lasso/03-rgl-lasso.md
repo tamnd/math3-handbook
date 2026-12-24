@@ -28,7 +28,7 @@ By @eq:cvxf-l1-subdifferential, $\partial \lVert \cdot \rVert_1(\hat b)$ is the 
 ::: lean thm:rgl-lasso-kkt
 :::
 
-The number $x_j^{\mathsf T} r / n$ is the covariance of the column $j$ with the residual. At a solution, every column in the model has the covariance $\pm\lambda$ with the residual, with the sign of its coefficient. No column outside the model has a larger covariance. Least squares makes all these covariances 0. The lasso stops each coefficient at the point where the gain in fit no longer pays the price $\lambda$ per unit of 1-norm.
+The number $x_j^{\mathsf T} r / n$ is the covariance of the column $j$ with the residual. At a solution, every column in the model has the covariance $\pm\lambda$ with the residual, with the sign of its coefficient. No column outside the model has a larger covariance in absolute value. Least squares makes all these covariances 0. The lasso stops each coefficient at the point where the gain in fit no longer pays the price $\lambda$ per unit of 1-norm.
 
 ## Corners of the ball
 

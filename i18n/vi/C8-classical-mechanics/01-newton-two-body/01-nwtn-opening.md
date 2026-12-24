@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động như một đường cong"
 source: content/C8-classical-mechanics/01-newton-two-body/01-nwtn-opening.md
-source_hash: "92678138"
+source_hash: "91b5af6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Vậy nhóm có $1 + 3 + 3 + 3 = 10$ tham số, và @exr:nwtn-galilean-dimension
 
 Một hệ quy chiếu là một cách chọn các tọa độ $(t, \mathbf{x})$. Galileo đã mô tả khoang của một con tàu trên mặt nước lặng: ở bên trong, không thí nghiệm nào cho thấy con tàu có chuyển động hay không.
 
-::: definition def:nwtn-inertial-frame (Hệ quy chiếu quán tính)
+::: definition def:nwtn-inertial-frame (Hệ quy chiếu quán tính) {lean="none: đây là một nguyên lý về tự nhiên, không phải một định nghĩa trong toán học"}
 Nguyên lý tương đối của Galileo nói rằng có những hệ quy chiếu, gọi là các **hệ quy chiếu quán tính**, sao cho mọi phép biến đổi Galileo của một hệ quy chiếu quán tính đều là quán tính. Các định luật chuyển động của một hệ kín có cùng một dạng trong mọi hệ quy chiếu quán tính. Một hệ kín là một hệ điểm mà không gì ở ngoài tác động lên nó.
 :::
 

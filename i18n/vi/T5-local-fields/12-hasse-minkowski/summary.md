@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/12-hasse-minkowski/summary.md
-source_hash: "9849ec7d"
+source_hash: "5103a1e5"
 translator: agent
 reviewed_by: ""
 ---

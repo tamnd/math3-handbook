@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/07-ramification-groups/solutions.md
-source_hash: "431c94bf"
+source_hash: "9d7a1670"
 translator: agent
 reviewed_by: ""
 ---

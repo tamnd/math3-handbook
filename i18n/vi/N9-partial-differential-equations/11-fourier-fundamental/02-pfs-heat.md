@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/02-pfs-heat.md
-source_hash: "b7f7e217"
+source_hash: "2971c3cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Ta tìm $E$ từ phép chia, với các biến đối ngẫu $(\xi, \tau)$ của
 Cho $L$ là một toán tử vi phân với hệ số hằng trên $\mathbb{R}^n \times \mathbb{R}$. Một **nghiệm cơ bản tiến** của $L$ là một phân bố $E$ với $LE = \delta$ và với giá nằm trong nửa không gian $\{ (x, t) : t \ge 0 \}$.
 :::
 
-Với toán tử nhiệt, điều này không xác định $E$. Hàm của Tychonoff (@thm:pht-tychonoff) là nghiệm của $u_t = u_{xx}$, trơn trên $\mathbb{R}^2$, bằng $0$ khi $t \le 0$ và khác $0$ khi $t > 0$. Vậy $E + u$ là một nghiệm cơ bản tiến khác khi $n = 1$, và $E + u(x_1, t)$ là một nghiệm như vậy khi $n > 1$. Nghiệm này không ôn hòa: $E$ là nghiệm cơ bản tiến ôn hòa duy nhất (@exr:pfs-difference). Phương trình sóng thì tốt hơn.
+Với toán tử nhiệt, điều này không xác định $E$. Hàm của Tychonoff (@thm:pht-tychonoff) là nghiệm của $u_t = u_{xx}$, trơn trên $\mathbb{R}^2$, bằng $0$ khi $t \le 0$ và không đồng nhất bằng $0$ khi $t > 0$. Vậy $E + u$ là một nghiệm cơ bản tiến khác khi $n = 1$, và $E + u(x_1, t)$ là một nghiệm như vậy khi $n > 1$. Nghiệm này không ôn hòa: $E$ là nghiệm cơ bản tiến ôn hòa duy nhất (@exr:pfs-difference). Phương trình sóng thì tốt hơn.
 
 ::: check chk:pfs-heat
 1. Hàm $E$ nào ứng với toán tử $\partial_t - \kappa\Delta$ với $\kappa > 0$?

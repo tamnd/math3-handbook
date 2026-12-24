@@ -71,7 +71,7 @@ Let $C_3 = \langle g \rangle$ act on $\mathbb{R}^2$ by the rotation $T$ through 
 :::
 
 ::: exercise exr:lmod-compute-pairs {level=2 compute=true}
-A $k[x, y]$-module structure on $k^2$ is a pair $(A, B)$ of $2 \times 2$ matrices with $AB = BA$, and two pairs give isomorphic modules when $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ for an invertible $P$. Over $\mathbb{F}_2$, write a program that lists the commuting pairs and sorts them into classes. How many pairs and how many classes are there? Check the count of pairs by hand from the dimensions of the commutants.
+A $k[x, y]$-module structure on $k^2$ is a pair $(A_1, A_2)$ of $2 \times 2$ matrices with $A_1A_2 = A_2A_1$, and two pairs $(A_1, A_2)$ and $(B_1, B_2)$ give isomorphic modules exactly when $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ for an invertible $P$. Over $\mathbb{F}_2$, write a program that lists the commuting pairs and sorts them into classes. How many pairs and how many classes are there? Check the count of pairs by hand from the dimensions of the commutants.
 :::
 
 ::: exercise exr:lmod-lean-units {level=2 lean=true}

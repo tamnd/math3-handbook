@@ -1,7 +1,7 @@
 ---
 title: "Nhìn xa hơn: đặc số p từ các số p-adic"
 source: content/T5-local-fields/09-witt-vectors/09-lwit-view.md
-source_hash: "81cf3842"
+source_hash: "4ad33a71"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bây giờ hai con đường gặp nhau. Vành $R$ là hoàn chỉnh, nên ta c�
 $$ \theta: W(R) \to \mathcal{O} , \qquad \theta\Big( \sum_{i \geq 0} [x_i]\,p^i \Big) = \sum_{i \geq 0} x_i^{(0)}p^i . $$ {#eq:lwit-theta}
 Đây là *ánh xạ $\theta$ của Fontaine*. Nó là toàn ánh, vì $h$ là toàn ánh và ta có thể hiệu chỉnh lần lượt theo từng lũy thừa của $p$. Phần tử $[p^\flat] - p$ nằm trong hạt nhân. Nó sinh ra hạt nhân [@fontaine1982; @farguesfontaine2018]. Chúng tôi không chứng minh điều này. Trong $W(R)$, phần tử $p$ và biến $[p^\flat]$ là khác nhau, và $\theta$ làm cho chúng bằng nhau.
 
-Phép dựng này không cần đến toàn bộ $\mathbb{C}_p$. Cho $K$ là một trường có đặc số $0$, đầy đủ với một giá trị tuyệt đối phi Archimedes có $\lvert p \rvert < 1$. Trường này là một *trường perfectoid* nếu giá trị tuyệt đối không rời rạc và phép nâng lên lũy thừa bậc $p$ là toàn ánh trên $\mathcal{O}_K/p\mathcal{O}_K$. Các dãy như trên, nhưng với các số hạng trong $K$, cho một trường hoàn chỉnh và đầy đủ $K^\flat$ có đặc số $p$, gọi là *bản nghiêng* (tilt) của $K$. Hai kết quả sau cho thấy ích lợi của nó, và chúng tôi phát biểu chúng mà không chứng minh [@scholze2012]. Các mở rộng hữu hạn của $K$ và của $K^\flat$ tương ứng với nhau, với cùng bậc. Nói riêng, trường $\mathbb{Q}_p(p, p^{1/p}, p^{1/p^2}, \ldots)$ và trường $\mathbb{F}_p((t))$ có các nhóm Galois tuyệt đối đẳng cấu với nhau. Kết quả thứ hai là một định lý của Fontaine và Wintenberger. Không có mở rộng hữu hạn nào của $\mathbb{Q}_p$ là trường perfectoid, vì giá trị tuyệt đối của nó là rời rạc. Trong $\mathbb{Z}_p$, các số hạng đầu tiên của các dãy @eq:lwit-tilt chỉ là các đại diện Teichmüller, nên các dãy này chỉ lập thành trường nhỏ $\mathbb{F}_p$. Lý thuyết về các trường và vành này nằm trong T14.
+Phép dựng này không cần đến toàn bộ $\mathbb{C}_p$. Cho $K$ là một trường có đặc số $0$, đầy đủ với một giá trị tuyệt đối phi Archimedes có $\lvert p \rvert < 1$. Trường này là một *trường perfectoid* nếu giá trị tuyệt đối không rời rạc và phép nâng lên lũy thừa bậc $p$ là toàn ánh trên $\mathcal{O}_K/p\mathcal{O}_K$. Các dãy như trên, nhưng với các số hạng trong $K$, cho một trường hoàn chỉnh và đầy đủ $K^\flat$ có đặc số $p$, gọi là *bản nghiêng* (tilt) của $K$. Hai kết quả sau cho thấy ích lợi của nó, và chúng tôi phát biểu chúng mà không chứng minh [@scholze2012]. Các mở rộng hữu hạn của $K$ và của $K^\flat$ tương ứng với nhau, với cùng bậc. Nói riêng, trường $\mathbb{Q}_p(p^{1/p}, p^{1/p^2}, \ldots)$ và trường $\mathbb{F}_p((t))$ có các nhóm Galois tuyệt đối đẳng cấu với nhau. Kết quả thứ hai là một định lý của Fontaine và Wintenberger. Không có mở rộng hữu hạn nào của $\mathbb{Q}_p$ là trường perfectoid, vì giá trị tuyệt đối của nó là rời rạc. Trong $\mathbb{Z}_p$, các số hạng đầu tiên của các dãy @eq:lwit-tilt chỉ là các đại diện Teichmüller, nên các dãy này chỉ lập thành trường nhỏ $\mathbb{F}_p$. Lý thuyết về các trường và vành này nằm trong T14.
 
 ::: check chk:lwit-view
 1. Hãy tính $(1 + 1)^{(0)}$ trong $R$. Ánh xạ $x \mapsto x^{(0)}$ có cộng tính không?

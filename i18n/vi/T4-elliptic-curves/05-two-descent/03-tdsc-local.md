@@ -1,7 +1,7 @@
 ---
 title: Các phép thử địa phương
 source: content/T4-elliptic-curves/05-two-descent/03-tdsc-local.md
-source_hash: "99a70b86"
+source_hash: "ecd45e31"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các chứng minh của @thm:tdsc-descent-hom và @prop:tdsc-covering-point ch�
 
 Trên $\mathbb{R}$ một lớp là một dấu, nên phép thử thực đòi một điểm thực $x$ với dấu của $x - e_1$ và $x - e_2$ cho bởi $d_1$ và $d_2$. Lấy đường cong $E_n : y^2 = x^3 - n^2x$ với $n > 0$, $e_1 = 0$, $e_2 = n$ và $e_3 = -n$. Các điểm thực của nó có $x \geq n$, trên nhánh, hoặc $-n \leq x \leq 0$, trên hình bầu dục, vì $f(x) = x(x - n)(x + n) \geq 0$ đúng ở đó. Trên nhánh $x > 0$ và $x - n \geq 0$, nên các dấu là $(+, +)$, và $\delta(T_2) = (n, 2n^2)$ cũng dương. Trên hình bầu dục $x \leq 0$ và $x - n < 0$, nên các dấu là $(-, -)$, như tại $T_1$ và $T_3$.
 
-Vậy $C_{d_1, d_2}$ có một điểm thực đúng khi $d_1d_2 > 0$. Điều này loại ngay một nửa số ứng viên của $E_n$. @fig:tdsc-real-test cho thấy vì sao nửa kia thất bại. Với các dấu $(+, -)$ hoặc $(-, +)$, ba điều kiện trên $x - e_1$, $x - e_2$ và $x - e_3$ đòi $x$ nằm trong một tập rỗng.
+Vậy $C_{d_1, d_2}$ có một điểm thực đúng khi $d_1d_2 > 0$. Điều này loại ngay một nửa số ứng viên của $E_n$. @fig:tdsc-real-test cho thấy vì sao nửa này thất bại. Với các dấu $(+, -)$ hoặc $(-, +)$, ba điều kiện trên $x - e_1$, $x - e_2$ và $x - e_3$ đòi $x$ nằm trong một tập rỗng.
 
 ::: figure fig:tdsc-real-test {fig=t4-tdsc-real-test width=0.95}
 Phép thử thực trên $y^2 = x^3 - 36x$. Phía trên: hình bầu dục trên $[-6, 0]$ và nhánh trên $[6, \infty)$. Phía dưới: với mỗi cặp dấu $(d_1, d_2)$, tập các số thực $x$ mà tại đó $x$, $x - 6$ và $x + 6$ có dấu của $d_1$, $d_2$ và $d_1d_2$. Cặp $(+, +)$ cho $x > 6$, dưới nhánh, và $(-, -)$ cho $-6 < x < 0$, dưới hình bầu dục. Các cặp $(+, -)$ và $(-, +)$ cho tập rỗng, nên các phủ của chúng không có điểm thực.
