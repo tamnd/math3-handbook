@@ -140,4 +140,7 @@ func ExampleAllDiffer() {
 	}
 	// Output:
 	// 1 0
+	// 2 48
+	// 3 3264
+	// 4 147936
 }
