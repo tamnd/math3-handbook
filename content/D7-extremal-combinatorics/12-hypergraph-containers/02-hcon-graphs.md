@@ -63,8 +63,8 @@ In the first step all degrees are 2, so we ask about 1. If $1 \in I$, then $1, 2
 For example, the sets with the fingerprint $\{3\}$ are $\{3\}$ together with an independent subset of the path $5, 6, 7, 8$, and there are 8 such subsets. The sum is 47, the number of all independent sets of $C_8$. So 47 sets lie in six containers, and each container has at most 5 elements.
 :::
 
-::: pitfall pit:hcon-order (The order of the vertices must not depend on $I$)
-In step 3 the choice between vertices of the same degree must follow a rule that does not know $I$. If we prefer a vertex that lies in $I$, we get more answers "yes". But then part 2 fails, since the set $S$ no longer tells us which vertex was asked, and we cannot repeat the run.
+::: pitfall pit:hcon-order (The choice of the vertex must be known from $S$)
+Suppose that in step 3 we prefer vertices of largest degree that are *not* in $I$, in order to keep $S$ small. Then part 2 fails. Let $G$ have the two vertices 1 and 2 and no edge, and let $R = 1$. For $I = \{1\}$ we ask about 2, for $I = \{2\}$ we ask about 1, and both answers are "no". Both sets have the fingerprint $\emptyset$, but the open vertex is 1 in the first case and 2 in the second.
 :::
 
 ## Graphs without a 4-cycle
