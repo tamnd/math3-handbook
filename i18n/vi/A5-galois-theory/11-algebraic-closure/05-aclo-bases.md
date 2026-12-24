@@ -1,7 +1,7 @@
 ---
 title: Cơ sở siêu việt và bậc siêu việt
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: "5807e2f1"
+source_hash: "2af9a740"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Phần 1 là tương tự của @thm:fld-basis-exists cho các không gian vect�
 2. $L/K$ đại số đúng khi $\operatorname{trdeg}_K L = 0$, với cơ sở rỗng. Vậy $\operatorname{trdeg}_{\mathbb{Q}} \overline{\mathbb{Q}} = 0$ và $\operatorname{trdeg}_{\mathbb{F}_p} \overline{\mathbb{F}}_p = 0$.
 3. Cho $L = \mathbb{Q}(x, y, z)$ với $z = \sqrt{x^2 + y^2}$. Khi đó $\{x, y\}$ là một cơ sở siêu việt, vì $z$ là một nghiệm của $Z^2 - x^2 - y^2$ trên $\mathbb{Q}(x, y)$. Vậy $\operatorname{trdeg}_{\mathbb{Q}} L = 2$. Tập $\{x, z\}$ là một cơ sở khác, vì $y$ là một nghiệm của $Y^2 - (z^2 - x^2)$, và $\{y, z\}$ cũng vậy.
 4. $\mathbb{Q}(e, e^2) = \mathbb{Q}(e)$ có bậc siêu việt 1, vì $e$ siêu việt theo @prop:aclo-hermite-lindemann.
-5. $\mathbb{Q}(e, \pi)$ có bậc siêu việt 1 hoặc 2, và không ai biết là bậc nào.
+5. $\mathbb{Q}(e, \pi)$ có bậc siêu việt 1 hoặc 2. Người ta phỏng đoán rằng bậc này bằng 2 (xem phần ghi chú).
 6. Trường hàm của đường tròn (@prop:aclo-circle) là $\mathbb{Q}(x, y)$ với $x$ siêu việt và $y^2 = 1 - x^2$. Bậc siêu việt của nó là 1, với cơ sở $\{x\}$.
 :::
 
