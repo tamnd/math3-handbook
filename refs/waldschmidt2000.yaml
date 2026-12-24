@@ -1,0 +1,11 @@
+key: waldschmidt2000
+type: book
+authors: [Michel Waldschmidt]
+title: Diophantine Approximation on Linear Algebraic Groups
+series: Grundlehren der mathematischen Wissenschaften
+volume: 326
+publisher: Springer
+year: 2000
+doi: 10.1007/978-3-662-11569-5
+open: false
+note: Chapter 2 treats transcendence proofs in one variable.

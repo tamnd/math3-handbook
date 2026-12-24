@@ -3693,3 +3693,46 @@
     vi: giả thuyết Schanuel
   home: T8/04-lindemann-weierstrass/08-dlwt-schanuel
   prerequisites: [algebraically-independent, transcendence-degree, complex-exponential]
+# T8 Diophantine Approximation, Chapter 5
+- id: hilbert-seventh-problem
+  term:
+    en: Hilbert's seventh problem
+    vi: bài toán thứ bảy của Hilbert
+  home: T8/05-gelfond-schneider/01-dgsc-opening
+  prerequisites: [transcendental-number, algebraic-number]
+- id: gelfond-schneider-theorem
+  term:
+    en: Gelfond-Schneider theorem
+    vi: định lý Gelfond-Schneider
+  home: T8/05-gelfond-schneider/01-dgsc-opening
+  prerequisites: [transcendental-number, algebraic-number, complex-exponential]
+- id: liouville-inequality
+  term:
+    en: Liouville's inequality
+    vi: bất đẳng thức Liouville
+  forms:
+    en: [Liouville inequality]
+  home: T8/05-gelfond-schneider/02-dgsc-sizes
+  prerequisites: [number-field, house-of-integer]
+- id: siegel-lemma
+  term:
+    en: Siegel's lemma
+    vi: bổ đề Siegel
+  forms:
+    en: [Siegel lemma]
+  home: T8/05-gelfond-schneider/03-dgsc-siegel
+  prerequisites: [pigeonhole-principle, number-field]
+- id: interpolation-determinant
+  term:
+    en: interpolation determinant
+    vi: định thức nội suy
+  forms:
+    en: [interpolation determinants]
+  home: T8/05-gelfond-schneider/04-dgsc-real
+  prerequisites: [determinant, entire-function]
+- id: six-exponentials-theorem
+  term:
+    en: six exponentials theorem
+    vi: định lý sáu hàm mũ
+  home: T8/05-gelfond-schneider/08-dgsc-six
+  prerequisites: [gelfond-schneider-theorem, transcendental-number]
