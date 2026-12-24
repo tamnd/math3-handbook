@@ -34,9 +34,9 @@ assert sorted(s for c in CHAINS for s in c) == sorted(SETS) and len(CHAINS) == 6
 assert sorted(len(c) for c in CHAINS) == [1, 1, 3, 3, 3, 5]
 # the levels are aligned on the left, so that the chains are columns
 AT = {s: (i * 1.25, k * 1.0) for k, r in enumerate(ORDER) for i, s in enumerate(r)}
-ALT = ("The 16 subsets of the numbers 1 to 4 in five rows, aligned on the left. Six thick vertical lines are the "
-       "chains: empty set, 1, 12, 123, 1234; then 4, 14, 124; then 3, 13, 134; then 2, 23, 234; and the single sets "
-       "24 and 34. Thin lines show the other inclusions.")
+ALT = ("The 16 subsets of the numbers 1 to 4 in five rows, aligned on the left. Four thick vertical lines and two "
+       "single sets are the six chains: empty set, 1, 12, 123, 1234; then 4, 14, 124; then 3, 13, 134; then 2, 23, "
+       "234; and the single sets 24 and 34. Thin lines show the other inclusions.")
 
 
 @figure("d7-sset-chains", size=(FULL, 2.7), alt=ALT)

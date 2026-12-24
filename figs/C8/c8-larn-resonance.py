@@ -38,7 +38,7 @@ for i in range(1, 7):
         LINES.append((i, j, p, q, w))
 assert (2, 1) in [ln[:2] for ln in LINES] and (3, 2) in [ln[:2] for ln in LINES]
 
-ALT = ("Left: the plane of the actions I1 and I2 with a rectangle, crossed by about a dozen lines that would meet at a "
+ALT = ("Left: the plane of the actions I1 and I2 with a rectangle, crossed by sixteen lines that would meet at a "
        "point beyond the upper right corner; a few of them are thick. Right: the plane of the frequencies with the "
        "image rectangle, crossed by the images, which are parts of lines through the origin.")
 

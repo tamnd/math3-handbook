@@ -15115,12 +15115,15 @@ symbols:
   - latex: '\partial^* .'
     meaning: 'the reduced boundary of a set E of locally finite perimeter, as \partial^* E'
     volume: N20
+    concept: reduced-boundary
   - latex: '\partial^e .'
     meaning: 'the essential boundary of a set E, the points where E has neither the density 0 nor the density 1, as \partial^e E'
     volume: N20
+    concept: essential-boundary
   - latex: '\nu_E'
     meaning: 'the outer unit normal of a set E of locally finite perimeter'
     volume: N20
+    concept: reduced-boundary
   - latex: '\mathcal{D}^{.}(.)'
     meaning: 'the smooth m-forms with compact support in an open set U, as \mathcal{D}^m(U)'
     volume: N20
@@ -15247,6 +15250,15 @@ symbols:
   - latex: '\beta_E(Q)'
     meaning: 'the beta number of a set E in a dyadic cube Q'
     concept: beta-number
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 6
+  - latex: 'Du'
+    meaning: 'the derivative of a function u of bounded variation on an open set, a vector measure'
+    concept: bv-function-domain
+    volume: N20
+  - latex: '\lvert Du \rvert(.)'
+    meaning: 'the variation of a function u in an open set V, as \lvert Du \rvert(V); the total variation of the vector measure Du'
+    concept: bv-function-domain
     volume: N20
   # G9 Differential Topology, Chapter 8
   - latex: '\mathfrak{N}_{.}'

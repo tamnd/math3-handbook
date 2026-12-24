@@ -11,7 +11,7 @@ for k in range(1, 5):
     assert dark == k * (k + 1) // 2 and light == (k - 1) * k // 2
 
 
-@figure("s20-sqc-split-layers", size=(FULL * 0.75, 1.6), alt="Four squares of balls: 1, 2 by 2, 3 by 3 and 4 by 4. In each square a staircase of dark balls, on and below the diagonal, holds 1, 3, 6 and 10 balls. The light balls above the diagonal number 0, 1, 3 and 6.")
+@figure("s20-sqc-split-layers", size=(FULL * 0.75, 1.6), alt="Four squares of balls: 1, 2 by 2, 3 by 3 and 4 by 4. In each square a staircase of dark balls, on and above the diagonal from the bottom left to the top right, holds 1, 3, 6 and 10 balls. The light balls below the diagonal number 0, 1, 3 and 6.")
 def split_layers(c):
     x0 = 0.0
     for k in range(1, 5):
