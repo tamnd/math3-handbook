@@ -27,7 +27,7 @@ Let $H$ be a closed subgroup of $G$. Show that $G$ is connected if $H$ and $G/H$
 :::
 
 ::: exercise exr:gsub-complex-structures {level=2}
-A complex structure on $\mathbb{R}^4$ is a linear map $J$ with $J^2 = -I$. We ask that $J$ is orthogonal. Each such $J$ has a basis $v, Jv, w, Jw$, and it fixes an orientation. Show that the space of the $J$ with the orientation of $\mathbb{R}^4$ is diffeomorphic to $S^2$. What is the space of all orthogonal $J$? Hint: consider $J \mapsto Je_1$.
+A complex structure on $\mathbb{R}^4$ is a linear map $J$ with $J^2 = -I$. We ask that $J$ is orthogonal. For each such $J$ there is a basis $v, Jv, w, Jw$ of $\mathbb{R}^4$, and it fixes an orientation. Show that the space of the $J$ with the orientation of $\mathbb{R}^4$ is diffeomorphic to $S^2$. What is the space of all orthogonal $J$? Hint: consider $J \mapsto Je_1$.
 :::
 
 ::: exercise exr:gsub-opq-compact {level=2}

@@ -66,7 +66,7 @@ The polynomial $x^2 + 1$ has two roots in $\mathbb{Q}_5$, by Hensel's lemma. One
 For both of them the image contains the dense set $\mathbb{Q}$. By @cor:lcmp-recognize the completion of $\mathbb{Q}(i)$ is $\mathbb{Q}_5$ both times. The two places have isomorphic completions, but they come from two different maps into the same field.
 :::
 
-::: pitfall pit:lcmp-abstract (An isomorphism of fields is not enough)
+::: pitfall pit:lcmp-abstract (An embedding of fields is not enough)
 @prop:lcmp-extension needs $\lvert \sigma(x) \rvert = \lvert x \rvert$, or at least that $\sigma$ is continuous. The inclusion $\mathbb{Q} \to \mathbb{R}$ is a homomorphism of fields, and $\mathbb{R}$ is complete. With the 5-adic absolute value on $\mathbb{Q}$ it does not extend to a continuous map $\mathbb{Q}_5 \to \mathbb{R}$. The numbers $5^n$ go to 0 in $\mathbb{Q}_5$, and their images do not.
 :::
 

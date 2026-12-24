@@ -23,7 +23,7 @@ Let $A \colon [0, 1] \to SO(3)$ be a continuous path with $A(0) = I$, and let $\
 :::
 
 ::: proof
-Suppose that $q_{k-1} = \tilde A(t_{k-1})$. On $[t_{k-1}, t_k]$ the path $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ is continuous, it starts at $q_{k-1}$, and $\rho$ maps it to $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$. So it is $\tilde A$ there, because lifts are unique (@prop:covr-unique-lift). The function $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ is uniformly continuous and is $3$ for $s = t$. So all small steps are allowed.
+Suppose that $q_{k-1} = \tilde A(t_{k-1})$. On $[t_{k-1}, t_k]$ the path $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ is continuous, it starts at $q_{k-1}$, and $\rho$ maps it to $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$. So it is $\tilde A$ there, because lifts are unique (@prop:covr-unique-lift). The function $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ is uniformly continuous and is $3$ for $s = t$. So all sufficiently small steps are allowed.
 :::
 
 ```go file=examples/G12/lifting/lifting.go region=lift

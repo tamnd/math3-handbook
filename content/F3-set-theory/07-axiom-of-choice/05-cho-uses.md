@@ -35,7 +35,7 @@ for len(out) < p.N {
 return out
 ```
 
-@fig:cho-szpilrajn shows the result on the divisors of $12$. The same package counts the linear extensions of a poset with $n$ points, over the $2^n$ sets that are closed downward. The divisors of $12$ have $5$ of them. For infinite sets, Zorn's lemma replaces the loop.
+@fig:cho-szpilrajn shows the result on the divisors of $12$. The same package counts the linear extensions of a poset with $n$ points, over the sets that are closed downward, at most $2^n$ in number. The divisors of $12$ have $5$ of them. For infinite sets, Zorn's lemma replaces the loop.
 
 ::: figure fig:cho-szpilrajn {fig=f3-cho-szpilrajn width=0.55}
 The divisors of $12$ ordered by divisibility, and the linear extension $1, 2, 3, 4, 6, 12$ that @alg:cho-linear-extension gives. The divisibility order has $5$ linear extensions in all.

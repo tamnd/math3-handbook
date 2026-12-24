@@ -66,7 +66,7 @@ Let $E$ be the set of all triples $(x, \bar{x}, I)$ with $x \in M$, $\bar{x} \in
 For the last statement take $\bar{M} = M$, $\bar{p} = p$ and $L = -1$.
 :::
 
-So the universal cover of a complete locally symmetric space is a symmetric space. In a simply connected symmetric space the isometries that fix $p$ are the linear isometries of $T_pM$ that keep $R_p$.
+So the universal cover of a complete locally symmetric space is a symmetric space. In a simply connected symmetric space the isometries that fix $p$ correspond to the linear isometries of $T_pM$ that keep $R_p$.
 
 ::: example ex:rsym-lens (A space that is only locally symmetric)
 Let $p \ge 3$, $\omega = e^{2\pi i/p}$, and let $L(p, 1)$ be the quotient of $S^3 \subset \mathbb{C}^2$ by $x \mapsto \omega x$. It has $K = 1$, so it is locally symmetric. The group $\mathrm{U}(2)$ commutes with $\omega$ and is transitive on $S^3$, so $L(p, 1)$ is homogeneous.

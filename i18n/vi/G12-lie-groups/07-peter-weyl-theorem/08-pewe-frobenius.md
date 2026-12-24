@@ -1,7 +1,7 @@
 ---
 title: "Các hàm trên $G/H$"
 source: content/G12-lie-groups/07-peter-weyl-theorem/08-pewe-frobenius.md
-source_hash: "2a792da0"
+source_hash: "0a53843b"
 translator: agent
 reviewed_by: ""
 ---

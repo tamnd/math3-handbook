@@ -1,7 +1,7 @@
 ---
 title: "Mặt và nút"
 source: content/G5-algebraic-topology/03-van-kampen/06-svk-surfaces.md
-source_hash: "feac5414"
+source_hash: "7d72667f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Các đa giác sau dán mọi đỉnh của chúng vào một điểm, và các 
 ::: proof
 Theo @lem:svk-polygon và @thm:svk-attach-cell, với nhóm $F(S)$ của bó đường tròn (@prop:svk-wedge), chỉ cần kiểm tra rằng các đỉnh tạo thành một lớp. Đánh số các đỉnh $v_0, v_1, \dots$ theo thứ tự đọc. Một cạnh mang chữ cái $x$ chạy từ $v_{i-1}$ đến $v_i$, và một cạnh mang $x^{-1}$ có mũi tên từ $v_i$ đến $v_{i-1}$. Dán hai cạnh có cùng chữ cái sẽ dán hai điểm đầu của chúng với nhau và hai điểm cuối của chúng với nhau.
 
-Với một khối $a b a^{-1} b^{-1}$ trên các đỉnh $v_0, \dots, v_4$, các cạnh $a$ dán $v_0$ với $v_3$ và $v_1$ với $v_2$, còn các cạnh $b$ dán $v_1$ với $v_4$ và $v_2$ với $v_3$. Vậy cả năm đỉnh nằm trong một lớp. Các khối của $M_g$ chung nhau các đỉnh đầu mút, nên mọi đỉnh của $M_g$ nằm trong một lớp, và $M_1 = T^2$ là trường hợp 1. Với một khối $a a$ trên $v_0, v_1, v_2$, hai cạnh dán $v_0$ với $v_1$ và $v_1$ với $v_2$, điều này giải quyết trường hợp 5. Trường hợp 2 là $N_1$, đĩa với hai cạnh $a a$. Ở đây cạnh thứ hai là ảnh của cạnh thứ nhất qua $z \mapsto -z$, nên mỗi điểm $z$ của biên được dán vào $-z$, và đây là mặt phẳng xạ ảnh của G1 và C1. Với $a b a b^{-1}$ trên $v_0, \dots, v_4 = v_0$, các cạnh $a$ dán $v_0$ với $v_2$ và $v_1$ với $v_3$, còn các cạnh $b$ dán $v_1$ với $v_4 = v_0$ và $v_2$ với $v_3$. Vậy cả bốn góc nằm trong một lớp. Nhóm $\mathbb{Z}^2$ trong trường hợp 1 là @ex:svk-torus-cell.
+Với một khối $a b a^{-1} b^{-1}$ trên các đỉnh $v_0, \dots, v_4$, các cạnh $a$ dán $v_0$ với $v_3$ và $v_1$ với $v_2$, còn các cạnh $b$ dán $v_1$ với $v_4$ và $v_2$ với $v_3$. Vậy cả năm đỉnh nằm trong một lớp. Các khối của $M_g$ chung nhau các đỉnh đầu mút, nên mọi đỉnh của $M_g$ nằm trong một lớp, và $M_1 = T^2$ là trường hợp 1. Với một khối $a a$ trên $v_0, v_1, v_2$, hai cạnh dán $v_0$ với $v_1$ và $v_1$ với $v_2$, điều này giải quyết trường hợp 5. Trường hợp 2 là $N_1$, đĩa với hai cạnh $a a$. Ở đây cạnh thứ hai là ảnh của cạnh thứ nhất qua $z \mapsto -z$, nên mỗi điểm $z$ của biên được dán vào $-z$, và đây là mặt phẳng xạ ảnh của G1 và Chương 1. Với $a b a b^{-1}$ trên $v_0, \dots, v_4 = v_0$, các cạnh $a$ dán $v_0$ với $v_2$ và $v_1$ với $v_3$, còn các cạnh $b$ dán $v_1$ với $v_4 = v_0$ và $v_2$ với $v_3$. Vậy cả bốn góc nằm trong một lớp. Nhóm $\mathbb{Z}^2$ trong trường hợp 1 là @ex:svk-torus-cell.
 :::
 
 Từ $a b a b^{-1}$ là từ $a b a^{-1} b$ của G1 đọc từ một góc khác, với hai tên $a$ và $b$ đổi chỗ cho nhau, nên cả hai đều cho chai Klein. Trường hợp 2 giải quyết câu hỏi của G2: mặt phẳng xạ ảnh có nhóm $\mathbb{Z}/2$. Một vòng đi một lần dọc theo một đường thẳng của $\mathbb{R}P^2$ không thể co về một điểm, nhưng vòng đi hai lần dọc theo nó thì có thể. Các mặt $N_h$ cũng bao gồm chai Klein: @exr:svk-klein-mobius chỉ ra rằng $N_2$, với từ $a a b b$, có cùng nhóm với $K$, và Chương 5 chỉ ra rằng $N_2$ đồng phôi với $K$. Chương ấy cũng chứng minh rằng mỗi mặt đóng là một trong các mặt $S^2$, $M_g$ hoặc $N_h$.
@@ -38,7 +38,7 @@ Mặt cầu là đĩa với từ $a a^{-1}$. Hai đỉnh của nó không đư�
 
 ## Một cảnh báo về hình vuông của mặt phẳng xạ ảnh
 
-G1 và C1 cũng cho $\mathbb{R}P^2$ dưới dạng hình vuông với từ $a b a b$. Ta dễ bị cám dỗ đọc ra $\langle a, b \mid a b a b \rangle$, nhưng nhóm đó sai. Đặt $c = a b$. Khi đó nhóm là $\langle a, c \mid c^2 \rangle \cong \mathbb{Z} \ast \mathbb{Z}/2$, một nhóm vô hạn. Sai lầm nằm ở chỗ @lem:svk-polygon cần mọi đỉnh nằm trong một lớp, còn hình vuông với $a b a b$ có hai lớp, như C1 đã nhận ra. Các cạnh $a$ dán góc dưới trái $v_0$ với góc trên phải $v_2$, còn các cạnh $b$ dán $v_1$ với $v_3$.
+G1 và Chương 1 cũng cho $\mathbb{R}P^2$ dưới dạng hình vuông với từ $a b a b$. Ta dễ bị cám dỗ đọc ra $\langle a, b \mid a b a b \rangle$, nhưng nhóm đó sai. Đặt $c = a b$. Khi đó nhóm là $\langle a, c \mid c^2 \rangle \cong \mathbb{Z} \ast \mathbb{Z}/2$, một nhóm vô hạn. Sai lầm nằm ở chỗ @lem:svk-polygon cần mọi đỉnh nằm trong một lớp, còn hình vuông với $a b a b$ có hai lớp, như Chương 1 đã nhận ra. Các cạnh $a$ dán góc dưới trái $v_0$ với góc trên phải $v_2$, còn các cạnh $b$ dán $v_1$ với $v_3$.
 
 Chứng minh của @lem:svk-polygon vẫn đúng khi thay bó đường tròn bằng biên đã dán. Ở đây biên đã dán là một đồ thị với hai đỉnh $[v_0] = \{ v_0, v_2 \}$ và $[v_1] = \{ v_1, v_3 \}$, một cạnh $a$ từ $[v_0]$ đến $[v_1]$ và một cạnh $b$ từ $[v_1]$ đến $[v_0]$. Nó là một đường tròn. Lấy cạnh $a$ làm cây tối đại. Theo @thm:svk-graph-free, nhóm của nó là $\mathbb{Z}$, sinh bởi $c = [a \cdot b]$. Đĩa được dán dọc theo vòng của $a b a b$, tức là $c^2$. Vậy @thm:svk-attach-cell cho $\langle c \mid c^2 \rangle \cong \mathbb{Z}/2$, đúng như phải thế. Tổng quát, hãy co một cây tối đại của biên đã dán trước khi đọc từ.
 

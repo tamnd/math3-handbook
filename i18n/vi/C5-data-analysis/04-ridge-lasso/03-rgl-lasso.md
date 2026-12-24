@@ -1,7 +1,7 @@
 ---
 title: "Lasso"
 source: content/C5-data-analysis/04-ridge-lasso/03-rgl-lasso.md
-source_hash: "b4154718"
+source_hash: "944d519c"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Theo @eq:cvxf-l1-subdifferential, $\partial \lVert \cdot \rVert_1(\hat b)$ là t
 ::: lean thm:rgl-lasso-kkt
 :::
 
-Số $x_j^{\mathsf T} r / n$ là hiệp phương sai của cột $j$ với phần dư. Tại một nghiệm, mọi cột trong mô hình có hiệp phương sai $\pm\lambda$ với phần dư, cùng dấu với hệ số của nó. Không cột nào ngoài mô hình có hiệp phương sai lớn hơn. Bình phương tối thiểu làm mọi hiệp phương sai này bằng 0. Lasso dừng mỗi hệ số tại điểm mà phần lợi về độ khớp không còn bù được cái giá $\lambda$ cho mỗi đơn vị chuẩn 1.
+Số $x_j^{\mathsf T} r / n$ là hiệp phương sai của cột $j$ với phần dư. Tại một nghiệm, mọi cột trong mô hình có hiệp phương sai $\pm\lambda$ với phần dư, cùng dấu với hệ số của nó. Không cột nào ngoài mô hình có hiệp phương sai lớn hơn theo giá trị tuyệt đối. Bình phương tối thiểu làm mọi hiệp phương sai này bằng 0. Lasso dừng mỗi hệ số tại điểm mà phần lợi về độ khớp không còn bù được cái giá $\lambda$ cho mỗi đơn vị chuẩn 1.
 
 ## Các góc của quả cầu
 

@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:jsn-clique
-1. The extended form, $e^{-\mu^2/(2\Delta)}$, since it is smaller than $e^{-\mu + \Delta/2}$ when $\Delta \ge \mu$.
+1. The extended form, $e^{-\mu^2/(2\Delta)}$, since it is at most as large as $e^{-\mu + \Delta/2}$ when $\Delta \ge \mu$.
 2. The complement holds a pair exactly when $G(n, 1/2)$ does not. So it holds each pair with probability $1/2$, independently, and this is the law of $G(n, 1/2)$.
 3. By @eq:smm-clique-ratio the mean $f$ grows by a factor more than $n/(32 \log_2 n)$ at each step down from $k_0$. So $\mu = f(k_0 - 3)$ is more than $n^3/(32 \log_2 n)^3$, while $f(k_0)$ can be close to $1$. Both $\mu$ and $\mu^2/\Delta$ enter the exponent.
 :::
@@ -57,7 +57,7 @@ $\mu = 1140 \cdot 0.001 = 1.14$ and $\Delta = 3 \cdot 17 \cdot 0.01 \cdot 1.14 =
 :::
 
 ::: solution exr:jsn-k0-1000
-$f(15) \approx 16.96$ and $f(16) \approx 0.0319$, so $k_0 = 15$, as in Chapter 3. Here $2 \log_2 1000 + 1 \approx 20.93$ and $20.93^8 \approx 3.68 \cdot 10^{10}$, so the exponent is $10^6 / (2.21 \cdot 10^{11}) \approx 4.5 \cdot 10^{-6}$. The bound is about $0.999995$ and says nothing at $n = 1000$. The theorem is a statement for large $n$. The exact sums of @fig:jsn-tail give much better bounds at these sizes.
+$f(15) \approx 16.96$ and $f(16) \approx 0.0319$, so $k_0 = 15$, as in Chapter 3. Here $2 \log_2 1000 + 1 \approx 20.93$ and $20.93^8 \approx 3.68 \cdot 10^{10}$, so the exponent is $-10^6 / (2.21 \cdot 10^{11}) \approx -4.5 \cdot 10^{-6}$. The bound is about $0.999995$ and says nothing at $n = 1000$. The theorem is a statement for large $n$. The exact sums of @fig:jsn-tail give much better bounds at these sizes.
 :::
 
 ::: solution exr:jsn-k4-pairs

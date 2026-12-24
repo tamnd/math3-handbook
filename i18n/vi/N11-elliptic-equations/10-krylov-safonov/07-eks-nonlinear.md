@@ -1,7 +1,7 @@
 ---
 title: "Phương trình phi tuyến hoàn toàn"
 source: content/N11-elliptic-equations/10-krylov-safonov/07-eks-nonlinear.md
-source_hash: "bc24d1b4"
+source_hash: "414fc2af"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,6 @@ Một hàm $u$ như vậy không thuộc lớp $C^2$, thế thì nói nó là m�
 
 ::: check chk:eks-nonlinear
 1. Hàm nào sau đây là eliptic đều trên toàn bộ $\mathcal{S}$: $F(N) = \operatorname{tr} N$, $F(N) = \operatorname{tr} N + \frac12 \sin(\operatorname{tr} N)$, $F(N) = \det N$?
-2. Tính toán tử Pucci tại ma trận có đường chéo $(3, -1)$ với $a_0 = 1$ và $a_1 = 5$.
+2. Tính toán tử Pucci tại ma trận đường chéo có các phần tử $3$ và $-1$ với $a_0 = 1$ và $a_1 = 5$.
 3. Giả sử $F$ thỏa mãn @eq:eks-f-elliptic, và $u, v \in C^2(U) \cap C(\bar U)$ thỏa mãn $F(D^2 u) = F(D^2 v)$ trong một tập $U$ bị chặn, với $u = v$ trên $\partial U$. Chứng tỏ rằng $u = v$.
 :::

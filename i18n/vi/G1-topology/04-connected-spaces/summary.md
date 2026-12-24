@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/04-connected-spaces/summary.md
-source_hash: "bc0337c7"
+source_hash: "59be003c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Các thành phần liên thông là các tập liên thông lớn nhất (@def:tcon-component). Chúng đóng và tạo thành một phân hoạch của không gian (@prop:tcon-components-partition). Các tựa thành phần là các giao của các tập vừa mở vừa đóng (@def:tcon-quasi-component), và mỗi thành phần liên thông nằm trong một tựa thành phần, đôi khi là một tập con thực sự (@prop:tcon-quasi).
 - Một không gian liên thông đường là liên thông (@def:tcon-path-connected, @thm:tcon-paths). Các thành phần liên thông đường là các lớp của quan hệ “một đường đi nối $x$ với $y$” (@def:tcon-path-component). Không gian cái lược là liên thông đường, còn không gian cái lược bị xóa là liên thông nhưng không liên thông đường (@prop:tcon-comb).
 - Tính liên thông địa phương và tính liên thông đường địa phương đòi hỏi có các tập mở liên thông nhỏ quanh mỗi điểm (@def:tcon-locally-connected, @def:tcon-locally-path-connected). Trong một không gian như vậy, các thành phần liên thông của các tập mở là mở, và trong một không gian liên thông đường địa phương chúng trùng với các thành phần liên thông đường (@thm:tcon-open-path-connected).
-- Các điểm cắt và các thành phần liên thông còn lại sau khi ta bỏ đi các điểm giúp phân biệt các không gian. Không có tập mở nào của $\mathbb{R}$ đồng phôi với một tập mở của $\mathbb{R}^n$ với $n \ge 2$ (@prop:tcon-r-r2).
+- Các điểm cắt và các thành phần liên thông còn lại sau khi ta bỏ đi các điểm giúp phân biệt các không gian. Không có tập mở khác rỗng nào của $\mathbb{R}$ đồng phôi với một tập mở của $\mathbb{R}^n$ với $n \ge 2$ (@prop:tcon-r-r2).
 
 ## Ký hiệu
 

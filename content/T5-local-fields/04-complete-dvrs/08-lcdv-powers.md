@@ -59,7 +59,7 @@ Let $K$ be a local field and $m \geq 1$. Then $K^{\times m}$ is open in $K^\time
 :::
 
 ::: proof
-If the characteristic does not divide $m$, then $K^{\times m}$ is open by @prop:lhen-powers. The index is finite by the theorem. Now let $K$ have characteristic $p$ and let $p$ divide $m$. If $K^{\times m}$ were open, then it would contain some $U_K^{(n)}$. But $1 + t^l$ with $l \geq n$ prime to $p$ is not a $p$-th power, since all $p$-th powers are series in $t^p$.
+If the characteristic does not divide $m$, then $K^{\times m}$ is open by @prop:lhen-powers. The index is finite by the theorem. Now let $K$ have characteristic $p$, so that $K \cong \mathbb{F}_q((t))$, and let $p$ divide $m$. If $K^{\times m}$ were open, then it would contain some $U_K^{(n)}$. But $1 + t^l$ with $l \geq n$ prime to $p$ is not a $p$-th power, since all $p$-th powers are series in $t^p$.
 :::
 
 The theorem will come back in two places. T6 needs the index to compute the size of norm groups. In Chapter 11 the characteristic of $K$ is not $2$. Then the group $K^\times/K^{\times 2}$ is a vector space over $\mathbb{F}_2$ of dimension $2$ or $d + 2$, and the Hilbert symbol is a bilinear form on it.

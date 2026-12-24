@@ -90,7 +90,7 @@ title: Solutions
 :::
 
 ::: solution exr:bder-mean-value-bound
-1. Let $c = \cos(x + y)$ and $s = \sin(x - y)$. Then $Df(x, y) h = \frac12 \big( c (h_1 + h_2), \, s (h_1 - h_2) \big)$, and
+1. Let $c = \cos(x + y)$ and $s = \sin(x - y)$. Then $Df(x, y) h = \frac12 \big( c (h_1 + h_2), \, -s (h_1 - h_2) \big)$, and
 $$ |Df(x, y) h|^2 = \tfrac14 \big( c^2 (h_1 + h_2)^2 + s^2 (h_1 - h_2)^2 \big) \le \tfrac14 \big( (h_1 + h_2)^2 + (h_1 - h_2)^2 \big) = \tfrac12 |h|^2 . $$
 So $\lVert Df \rVert \le 1/\sqrt2$. The plane is convex, so @thm:bder-mean-value gives $|f(p) - f(q)| \le |p - q|/\sqrt2$.
 2. We have $f(1) - f(0) = (1, 1)$ and $f'(\xi) = (2\xi, 3\xi^2)$. The first coordinate forces $\xi = \frac12$, and then $3\xi^2 = \frac34 \ne 1$. The inequality holds: $|(1, 1)| = \sqrt2 \le \max_{[0, 1]} |f'| = \sqrt{13}$.

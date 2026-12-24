@@ -146,7 +146,7 @@ Pick for each $j$ a value $v_j$ of positive probability. By independence $\mathb
 :::
 
 ::: hint exr:drnd-lattice
-Let $q_j = 1$ with probability $p_j$, independently, and $D_i = \sum_j a_{ij} (q_j - p_j)$. Each term has mean 0 and values in an interval of length $a_{ij} \le 1$, so $\mathbb{E} e^{\pm \lambda a_{ij} (q_j - p_j)} \le e^{\lambda^2/8}$. Use $Z = \sum_i e^{-\lambda t} (e^{\lambda D_i} + e^{-\lambda D_i})$. Its conditional mean is a product of exact factors $p e^{\lambda a (1-p)} + (1-p) e^{-\lambda a p}$, so it can be computed. With $t = \sqrt{n \ln(4m)/2}$ and $\lambda = 4t/n$, $U_0 \le 2m \, e^{-\lambda t + \lambda^2 n/8} = 2m \, e^{-2t^2/n} = 1/2$. Then @prop:drnd-estimator gives $q$.
+Let $q_j = 1$ with probability $p_j$, independently, and $D_i = \sum_j a_{ij} (q_j - p_j)$. Each term has mean 0 and values in an interval of length $a_{ij} \le 1$, so $\mathbb{E} e^{\pm \lambda a_{ij} (q_j - p_j)} \le e^{\lambda^2/8}$. Use $Z = \sum_i e^{-\lambda t} (e^{\lambda D_i} + e^{-\lambda D_i})$. Its conditional mean is a sum of products of exact factors $p e^{\lambda a (1-p)} + (1-p) e^{-\lambda a p}$, so it can be computed. With $t = \sqrt{n \ln(4m)/2}$ and $\lambda = 4t/n$, $U_0 \le 2m \, e^{-\lambda t + \lambda^2 n/8} = 2m \, e^{-2t^2/n} = 1/2$. Then @prop:drnd-estimator gives $q$.
 :::
 
 ::: hint exr:drnd-cube-lines

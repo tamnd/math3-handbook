@@ -38,7 +38,7 @@ So $S_N f$ converges absolutely and uniformly to a continuous function $g$, with
 :::
 
 ::: proof
-Write $|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ and apply the Cauchy-Schwarz inequality for sequences. The constant is finite since $(1 + n^2)^{-s} \le |n|^{-2s}$ and $2s > 1$. The rest is @thm:fser-absolute-convergence, and $|g(\theta)| \le \sum |\hat f(n)|$.
+Write $|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ and apply the Cauchy-Schwarz inequality for sequences. The constant is finite since $(1 + n^2)^{-s} \le |n|^{-2s}$ for $n \ne 0$ and $2s > 1$. The rest is @thm:fser-absolute-convergence, and $|g(\theta)| \le \sum |\hat f(n)|$.
 :::
 
 For $s = 1$, the constant is $C_1^2 = \sum_n \frac{1}{1 + n^2}$. Chapter 7 computes this sum.

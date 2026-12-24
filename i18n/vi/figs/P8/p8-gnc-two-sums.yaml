@@ -1,0 +1,5 @@
+# The labels of figs/P8/p8-gnc-two-sums.py in Vietnamese.
+'sum': 'tổng'
+'max': 'lớn nhất'
+alt:
+  p8-gnc-two-sums: "Một bảng có bốn hàng k = 0 đến 3 và bốn cột n = 0 đến 3. Trên đường chéo là số 1, các số nhỏ dần về bên trái đường chéo, và bên phải đường chéo là các số 0. Các tổng hàng là 1, 1.71, 2.21 và 2.56. Bên dưới mỗi cột là giá trị lớn nhất 1, và tổng của các giá trị lớn nhất này là 4."

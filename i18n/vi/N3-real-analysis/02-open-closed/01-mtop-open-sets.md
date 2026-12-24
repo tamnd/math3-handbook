@@ -1,7 +1,7 @@
 ---
 title: Tập mở
 source: content/N3-real-analysis/02-open-closed/01-mtop-open-sets.md
-source_hash: "6e2f7341"
+source_hash: "591b2819"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Với phần 1, tập rỗng không có điểm nào, và mỗi hình cầu củ
 Chữ “hữu hạn” là quan trọng, vì giá trị nhỏ nhất của vô hạn bán kính có thể bằng 0. Trong $\mathbb{R}$, các khoảng mở $(-1/n, 1/n)$ có giao là $\{0\}$, không phải tập mở. Theo phần 2, mỗi hợp các hình cầu mở là mở. Ngược lại, mỗi tập mở $U$ là một hợp các hình cầu: với mỗi $x \in U$ chọn một hình cầu $B(x, r_x) \subseteq U$, và $U$ là hợp của các hình cầu này.
 
 ::: example ex:mtop-open-sets (Tập mở trong một vài mêtric)
-1. Trong $\mathbb{R}^n$ với $d_2$, nửa mặt phẳng $\{ x \in \mathbb{R}^2 : x_1 > 0 \}$ là mở: hình cầu quanh $x$ bán kính $x_1$ nằm trong nó. Điều tương tự đúng với $d_1$ và $d_\infty$, vì các hình cầu bán kính $x_1$ quanh $x$ của chúng cũng nằm trong nửa mặt phẳng.
+1. Trong $\mathbb{R}^2$ với $d_2$, nửa mặt phẳng $\{ x \in \mathbb{R}^2 : x_1 > 0 \}$ là mở: hình cầu quanh $x$ bán kính $x_1$ nằm trong nó. Điều tương tự đúng với $d_1$ và $d_\infty$, vì các hình cầu bán kính $x_1$ quanh $x$ của chúng cũng nằm trong nửa mặt phẳng.
 2. Trong mêtric rời rạc, $B(x, 1) = \{x\}$. Vậy mỗi tập có một điểm là mở, và mỗi tập là mở vì nó là hợp các điểm của nó.
 3. Với khoảng cách 3-adic trên $\mathbb{Z}$, các bội của 3 tạo thành hình cầu $B(0, 1)$ của @ex:ms-ball-gallery. Vậy chúng tạo thành một tập mở. Tương tự, mỗi lớp $a + 3^k\mathbb{Z}$ là mở.
 4. Trong $\ell^\infty$, cho $U$ là tập các dãy với $|x_k| < 1$ với mỗi $k$. Mỗi điều kiện riêng lẻ $|x_k| < 1$ cho một tập mở, nhưng $U$ không mở. Dãy $x$ với $x_k = 1 - 1/k$ thuộc $U$. Với mỗi $r > 0$, dãy $y = x + \tfrac{r}{2} (1, 1, 1, \dots)$ thuộc $B(x, r)$, và $y_k > 1$ với mọi $k$ đủ lớn, nên $y \notin U$. Tập $U$ là giao của vô hạn tập mở.

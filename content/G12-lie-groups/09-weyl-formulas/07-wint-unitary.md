@@ -51,7 +51,7 @@ Both sides are continuous, so this holds on the whole torus of $U(n - 1)$. A cha
 For all $z \in U(1)^n$ the second part of @prop:wint-schur, with $c = z_n$, then gives
 $$ \chi_\lambda(z_1, \dots, z_n) = \sum_\mu z_n^{|\lambda| - |\mu|}\,\chi_\mu(z_1, \dots, z_{n-1}) . $$ {#eq:wint-branch-weight}
 
-We restrict again, to $U(n - 2)$ and so on down to $U(1)$, where all representations are lines.
+We restrict again, to $U(n - 2)$ and so on down to $U(1)$, where all irreducible representations are lines.
 
 ::: definition def:wint-gelfand-tsetlin (Pattern)
 A **Gelfand-Tsetlin pattern** with the top row $\lambda = (\lambda_1, \dots, \lambda_n)$ is a triangle of integers with rows of the lengths $n, n - 1, \dots, 1$ and with $\lambda$ as the first row, in which any two neighboring rows satisfy @eq:wint-interlace.

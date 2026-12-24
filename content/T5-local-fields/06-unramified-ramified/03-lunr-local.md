@@ -46,7 +46,7 @@ This polynomial has two roots in $\mathbb{Z}_2$, one in each class modulo $2$. W
 
 The three products $\zeta^{1 + 2}$, $\zeta^{1 + 4}$, $\zeta^{2 + 4}$ have the sum $\eta'$, and $\zeta^{1 + 2 + 4} = 1$. So the minimal polynomial of $\zeta$ over $\mathbb{Q}_2$ is
 $$ x^3 - \eta x^2 - (1 + \eta)x - 1 , $$
-and its reduction is $x^3 + x + 1$. The polynomial $x^3 + x + 1$ itself has roots that generate the same field, but they are not roots of unity. By part 2 of @thm:lunr-unramified both roots give the ring $\mathcal{O}_{K_3}$.
+and its reduction is $x^3 + x + 1$. The polynomial $x^3 + x + 1$ itself has roots that generate the same field, but they are not roots of unity. By part 2 of @thm:lunr-unramified a root of either polynomial gives the ring $\mathcal{O}_{K_3}$.
 :::
 
 ## Norms of units

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.25pt" height="114.17pt" viewBox="0 0 377.25 114.17">
 <!-- figure t8-dcfr-zaremba from figs/T8/t8-dcfr-zaremba.py, function plot; fig:dcfr-zaremba -->
-<metadata id="m3-figure">{"name": "t8-dcfr-zaremba", "source": "figs/T8/t8-dcfr-zaremba.py", "function": "plot", "labels": ["fig:dcfr-zaremba"], "sha256": "091907b665dfe97bfbca10b29a4584514c357352dc7cd80d34c0da4d73fafb74", "alt": "Dots over the denominators q from 2 to 200 at the heights 2, 3, 4 and 5. The heights 2 and 3 are full of dots. There are eight dots at the height 4, and three at the height 5, for q = 6, 54 and 150."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dcfr-zaremba", "source": "figs/T8/t8-dcfr-zaremba.py", "function": "plot", "labels": ["fig:dcfr-zaremba"], "sha256": "59904aed685efb36d40f0875daa15d11cd83daee42f780d8ab26abe6c8b15b4f", "alt": "Short vertical strokes over the denominators q from 2 to 200 at the heights 2, 3, 4 and 5. The heights 2 and 3 are full of strokes. There are eight strokes at the height 4, and three at the height 5, for q = 6, 54 and 150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

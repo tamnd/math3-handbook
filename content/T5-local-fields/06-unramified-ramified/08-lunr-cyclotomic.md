@@ -17,7 +17,7 @@ The number $\zeta$ is a root of
 $$ \Phi_{p^n}(x) = \frac{x^{p^n} - 1}{x^{p^{n - 1}} - 1} = \sum_{j = 0}^{p - 1} x^{jp^{n - 1}} . $$
 Let $g(x) = \Phi_{p^n}(x + 1)$. It is monic of degree $p^{n - 1}(p - 1)$. Modulo $p$ we have $(x + 1)^{p^n} - 1 = x^{p^n}$ and $(x + 1)^{p^{n - 1}} - 1 = x^{p^{n - 1}}$. So $g(x)$ reduces to $x^{p^{n - 1}(p - 1)}$. The constant term is $g(0) = \Phi_{p^n}(1) = p$. Hence $g(x)$ is an Eisenstein polynomial with the root $\zeta - 1$. By @thm:lunr-eisenstein part 1 holds, $\zeta - 1$ is a uniformizer, and $\mathcal{O}_L = \mathbb{Z}_p[\zeta - 1] = \mathbb{Z}_p[\zeta]$.
 
-The conjugates of $\zeta$ are all roots of $\Phi_{p^n}(x)$, so the norm of $1 - \zeta$ is $\Phi_{p^n}(1) = p$.
+The conjugates of $\zeta$ are all the roots of $\Phi_{p^n}(x)$, so the norm of $1 - \zeta$ is $\Phi_{p^n}(1) = p$.
 
 $L$ contains all powers of $\zeta$, so it is Galois. The map $\sigma \mapsto a$ is an injective homomorphism to a group of order $\varphi(p^n) = [L : \mathbb{Q}_p]$. So it is an isomorphism.
 :::

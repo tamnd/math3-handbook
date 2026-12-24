@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-logic/02-boolean-algebras-sat/solutions.md
-source_hash: "dd03b27f"
+source_hash: "dcb9a6b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Cho $[\varphi] \neq 0$, tức có một $v$ thỏa $\varphi$, và cho $p$ là m�
 ::: solution exr:bool-2sat
 1. Một cạnh $\overline{\ell_1} \to \ell_2$ đến từ mệnh đề tuyển $\ell_1 \vee \ell_2$: một phép gán thỏa mệnh đề tuyển này và làm $\overline{\ell_1}$ đúng thì làm $\ell_2$ đúng. Đi theo đường đi từng cạnh một.
 2. Một phép gán thỏa 2-CNF làm $p$ hoặc $\neg p$ đúng, và theo phần 1 khi đó cũng làm literal kia đúng, điều này không thể.
-3. Đồ thị có một tính đối xứng: một cạnh $\ell \to m$ đi kèm với cạnh $\overline{m} \to \overline{\ell}$, nên một đường đi từ $\ell$ đến $m$ cho một đường đi từ $\overline{m}$ đến $\overline{\ell}$. Nếu với mỗi $p$ không có cả $p \leadsto \neg p$ lẫn $\neg p \leadsto p$, hãy chọn một literal $\ell$ không có đường đi đến $\overline{\ell}$. Tập $R$ các literal đến được từ $\ell$ không chứa cặp $m, \overline{m}$ nào: các đường đi $\ell \leadsto m$ và $\ell \leadsto \overline{m}$ cho $m \leadsto \overline{\ell}$ theo tính đối xứng, nên $\ell \leadsto \overline{\ell}$. Làm đúng các literal của $R$. Một mệnh đề tuyển $m_1 \vee m_2$ với $m_1$ bị làm sai có $\overline{m_1} \in R$ và cạnh $\overline{m_1} \to m_2$, nên $m_2 \in R$ đúng. Xóa các mệnh đề tuyển đã được thỏa và các biến đã gán; đồ thị còn lại là một đồ thị con có cùng tính chất, và ta lặp lại.
+3. Đồ thị có một tính đối xứng: một cạnh $\ell \to m$ đi kèm với cạnh $\overline{m} \to \overline{\ell}$, nên một đường đi từ $\ell$ đến $m$ cho một đường đi từ $\overline{m}$ đến $\overline{\ell}$. Nếu với mỗi $p$ ít nhất một trong hai đường đi $p \leadsto \neg p$ và $\neg p \leadsto p$ không tồn tại, hãy chọn một literal $\ell$ không có đường đi đến $\overline{\ell}$. Tập $R$ các literal đến được từ $\ell$ không chứa cặp $m, \overline{m}$ nào: các đường đi $\ell \leadsto m$ và $\ell \leadsto \overline{m}$ cho $m \leadsto \overline{\ell}$ theo tính đối xứng, nên $\ell \leadsto \overline{\ell}$. Làm đúng các literal của $R$. Một mệnh đề tuyển $m_1 \vee m_2$ với $m_1$ bị làm sai có $\overline{m_1} \in R$ và cạnh $\overline{m_1} \to m_2$, nên $m_2 \in R$ đúng. Xóa các mệnh đề tuyển đã được thỏa và các biến đã gán; đồ thị còn lại là một đồ thị con có cùng tính chất, và ta lặp lại.
 4. Các cạnh gồm $\neg p \to q$, $q \to p$ (từ $p \vee \neg q$), $p \to \neg q$ (từ $\neg p \vee \neg q$) và $\neg q \to \neg p$ (từ $\neg p \vee q$). Vậy $p \to \neg q \to \neg p$ và $\neg p \to q \to p$: không thỏa được.
 :::
 

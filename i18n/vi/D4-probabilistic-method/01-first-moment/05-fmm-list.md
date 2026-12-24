@@ -1,12 +1,12 @@
 ---
 title: Chia màu ngẫu nhiên
 source: content/D4-probabilistic-method/01-first-moment/05-fmm-list.md
-source_hash: "9d3363db"
+source_hash: "29f9a466"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong một phép [[list-coloring|tô màu theo danh sách]], mỗi đỉnh $v$ có danh sách $L(v)$ các màu được phép của riêng nó, và các đỉnh kề nhau nhận các màu khác nhau. [[choice-number|Số chọn]] $\operatorname{ch}(G)$ là số $k$ nhỏ nhất sao cho $G$ có một cách tô như vậy với mọi phép gán các danh sách kích thước $k$. Một đồ thị hai phía có sắc số 2, nhưng D3 đã chỉ ra rằng số chọn của nó có thể lớn (@thm:lcol-bipartite-not-choosable). Mục này tìm $\operatorname{ch}(K_{n,n})$ sai khác một thừa số $1 + o(1)$.
+Trong một phép [[list-coloring|tô màu theo danh sách]], mỗi đỉnh $v$ có danh sách $L(v)$ các màu được phép của riêng nó, và các đỉnh kề nhau nhận các màu khác nhau. [[choice-number|Số chọn]] $\operatorname{ch}(G)$ là số $k$ nhỏ nhất sao cho $G$ có một cách tô như vậy với mọi phép gán các danh sách kích thước $k$. Một đồ thị hai phía có sắc số không quá 2, nhưng D3 đã chỉ ra rằng số chọn của nó có thể lớn (@thm:lcol-bipartite-not-choosable). Mục này tìm $\operatorname{ch}(K_{n,n})$ sai khác một thừa số $1 + o(1)$.
 
 ## Cận trên
 

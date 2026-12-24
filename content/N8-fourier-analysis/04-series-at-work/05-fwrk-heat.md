@@ -37,7 +37,7 @@ Part 3 is the maximum principle: the temperature never rises above the hottest i
 
 ## The square wave
 
-The square wave $w$ of Chapter 2 has the coefficients $\frac{2}{\pi i n}$ for odd $n$ and $0$ for even $n$. Their sum is infinite, so @thm:fwrk-heat does not apply as stated. Part 1 does apply, since its proof used only a bound on the coefficients. So the temperature that starts as $w$ is smooth for every $t > 0$:
+The square wave $w$ of Chapter 2 has the coefficients $\frac{2}{\pi i n}$ for odd $n$ and $0$ for even $n$. The sum of their absolute values is infinite, so @thm:fwrk-heat does not apply as stated. Part 1 does apply, since its proof used only a bound on the coefficients. So the temperature that starts as $w$ is smooth for every $t > 0$:
 $$ u(\theta, t) = \frac{4}{\pi} \sum_{k \text{ odd}, \, k > 0} \frac{e^{-k^2 t}}{k} \sin k\theta . $$ {#eq:fwrk-heat-square}
 @fig:fwrk-heat draws it. The jumps are gone at once, the profile flattens, and for large $t$ only the first wave $\frac{4}{\pi} e^{-t} \sin\theta$ is left.
 

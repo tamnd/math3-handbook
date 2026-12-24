@@ -50,7 +50,7 @@ For $G = U(1)$ the representative functions are the trigonometric polynomials (@
 :::
 
 ::: example ex:pewe-p-adic (The $p$-adic integers)
-For $a \in \mathbb{Z}$ and $n \ge 0$ the map $x \mapsto e^{2\pi iax/p^n}$ is a homomorphism $\mathbb{Z}_p \to U(1)$, where $x$ counts modulo $p^n$. These functions span the functions that are constant on the cosets of the subgroups $p^n\mathbb{Z}_p$. They are all irreducible representations, because an additional one would be orthogonal to a dense subspace. Each representation of $\mathbb{Z}_p$ is trivial on some $p^n\mathbb{Z}_p$.
+For $a \in \mathbb{Z}$ and $n \ge 0$ the map $x \mapsto e^{2\pi iax/p^n}$ is a homomorphism $\mathbb{Z}_p \to U(1)$, where $x$ counts modulo $p^n$. These functions span the functions that are constant on the cosets of the subgroups $p^n\mathbb{Z}_p$. These are all the irreducible representations, because an additional one would be orthogonal to a dense subspace. Each representation of $\mathbb{Z}_p$ is trivial on some $p^n\mathbb{Z}_p$.
 :::
 
 ::: remark rem:pewe-matrix-groups (Groups of matrices)

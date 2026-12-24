@@ -1,7 +1,7 @@
 ---
 title: "Một điện tích điểm"
 source: content/N9-partial-differential-equations/04-green-poisson/01-pgn-opening.md
-source_hash: "a96c6cbd"
+source_hash: "ba957fb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ \Phi(z) \, \partial_i f(x - z) = \partial_i \Phi(z) \, f(x - z) - \frac{\part
 $$ \int_{A_\varepsilon} \Phi(z) \, \partial_i f(x - z) \, dz = \int_{A_\varepsilon} \partial_i \Phi(z) \, f(x - z) \, dz + \int_{|z| = \varepsilon} \Phi(z) f(x - z) \, \frac{z_i}{\varepsilon} \, dS(z) . $$
 Tích phân cuối có giá trị tuyệt đối không vượt quá $M \cdot |\Phi(\varepsilon e_1)| \cdot n\omega_n \varepsilon^{n-1}$. Số này bằng $M \varepsilon |\log \varepsilon|$ khi $n = 2$ và bằng $\frac{M \varepsilon}{n - 2}$ khi $n \ge 3$, và nó dần tới $0$ cùng với $\varepsilon$. Hai tích phân còn lại dần tới các tích phân trên $\mathbb{R}^n$, theo định lý hội tụ bị trội, vì $\Phi$ và $\partial_i \Phi$ khả tích trên $|z| < R'$. Đây là công thức thứ nhất của @eq:pgn-derivatives.
 
-*Bước 3.* Trong công thức này, $x$ chỉ xuất hiện trong $f$. Như ở bước 1, đạo hàm của hàm dưới dấu tích phân theo $x_j$ không vượt quá $M |\nabla \Phi(z)|$ khi $|z| < R'$ và bằng $0$ với các $z$ khác. Cận này khả tích, và ta được công thức thứ hai. Hàm $\partial_j f$ liên tục, và cùng cận đó cho phép dùng định lý hội tụ bị trội khi $x_k \to x$. Vậy các đạo hàm cấp hai của $u$ liên tục. Các đạo hàm cấp một và chính $u$ cũng vậy.
+*Bước 3.* Trong công thức này, $x$ chỉ xuất hiện trong $f$. Như ở bước 1, đạo hàm của hàm dưới dấu tích phân theo $x_j$ có giá trị tuyệt đối không vượt quá $M |\nabla \Phi(z)|$ khi $|z| < R'$ và bằng $0$ với các $z$ khác. Cận này khả tích, và ta được công thức thứ hai. Hàm $\partial_j f$ liên tục, và cùng cận đó cho phép dùng định lý hội tụ bị trội khi $x_k \to x$. Vậy các đạo hàm cấp hai của $u$ liên tục. Các đạo hàm cấp một và chính $u$ cũng vậy.
 
 *Bước 4.* Lấy $j = i$ trong @eq:pgn-derivatives rồi cộng lại:
 $$ \Delta u(x) = \int \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz = \lim_{\varepsilon \to 0} \int_{A_\varepsilon} \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz . $$

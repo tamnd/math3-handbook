@@ -1,0 +1,8 @@
+# The labels of figs/P8/p8-gnc-tree.py in Vietnamese.
+'level $0$': 'mức $0$'
+'level $1$': 'mức $1$'
+'level $2$': 'mức $2$'
+'level $3$': 'mức $3$'
+'level $4$': 'mức $4$'
+alt:
+  p8-gnc-tree: "Một cây có gốc ở trên cùng và có năm mức. Mỗi nút có một số, và số ở gốc là 0. Dọc theo đường cuối cùng của mỗi nút, số này giữ nguyên, còn dọc theo các đường khác, số này tăng thêm 1. Một đường đi được tô màu đi từ gốc hai lần sang phải rồi hai lần sang trái, và kết thúc tại điểm t mang số 2."

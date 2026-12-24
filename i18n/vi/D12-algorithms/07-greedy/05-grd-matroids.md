@@ -1,7 +1,7 @@
 ---
 title: "Matroid"
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "43a9b703"
+source_hash: "0f2acf2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ Giả sử không phải vậy, và cho $r$ là chỉ số nhỏ nhất với $w
 Bây giờ giả sử hệ độc lập không thỏa mãn tiên đề trao đổi. Có các tập độc lập $I$ và $J$ với $|I| < |J|$ sao cho $I \cup \{e\}$ phụ thuộc với mỗi $e \in J \setminus I$. Cho $k = |I|$, khi đó $k \ge 1$, vì một tập $\{e\} \subseteq J$ độc lập theo tính chất 2. Đặt $w(e) = k + 2$ trên $I$, $w(e) = k + 1$ trên $J \setminus I$, và $w(e) = 0$ ở những chỗ khác. Thuật toán trước hết thử các phần tử của $I$ và thêm tất cả chúng. Sau đó nó thử các phần tử của $J \setminus I$ và loại tất cả chúng. Đầu ra của nó nặng $k(k + 2) = k^2 + 2k$. Nhưng $J$ nặng ít nhất $(k + 1)^2 = k^2 + 2k + 1$. Vậy tham lam không tối ưu với các trọng số này.
 :::
 
-Với các cặp ghép của đường đi $a, b, c, d$, chứng minh với $I = \{bc\}$, $J = \{ab, cd\}$ và $k = 1$ cho các trọng số $w(bc) = 3$ và $w(ab) = w(cd) = 2$. Tham lam chỉ giữ $bc$, với trọng số 3, trong khi $\{ab, cd\}$ nặng 4. Các cặp ghép có trọng số lớn nhất cần các phương pháp khác, mà C9 và D13 có đề cập.
+Với các cặp ghép của đường đi $a, b, c, d$, chứng minh với $I = \{bc\}$, $J = \{ab, cd\}$ và $k = 1$ cho các trọng số $w(bc) = 3$ và $w(ab) = w(cd) = 2$. Tham lam chỉ giữ $bc$, với trọng số 3, trong khi $\{ab, cd\}$ nặng 4. Các cặp ghép có trọng số lớn nhất cần các phương pháp khác, mà Chương 9 và D13 có đề cập.
 
 ::: check chk:grd-matroids
 1. Họ mọi tập con của $E$ có phải là một matroid không? Các cơ sở của nó là gì?

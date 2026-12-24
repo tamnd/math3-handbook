@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/08-spectrum/summary.md
-source_hash: "3dab7e87"
+source_hash: "a7b97d13"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Nhờ đẳng thức giải thức và các phương trình Cauchy-Riemann, các giá trị trung bình của $f(R(z) x)$ trên các đường tròn không phụ thuộc vào bán kính (@lem:sptr-cauchy-riemann). Vậy phổ của một toán tử trên một không gian Banach phức $X \ne \{0\}$ khác rỗng (@thm:sptr-nonempty).
 - Bán kính phổ là $r(T) = \lim_n \lVert T^n \rVert^{1/n}$ (@thm:sptr-gelfand), và $\sigma(p(T)) = p(\sigma(T))$ với các đa thức $p$ (@prop:sptr-polynomial-mapping). Toán tử Volterra có $\sigma(V) = \{ 0 \}$ (@prop:sptr-volterra).
 - Phổ của một toán tử tự liên hợp nằm giữa cận dưới đúng và cận trên đúng của $\langle x, T x \rangle$ trên các vectơ đơn vị, và chứa cả hai số này (@thm:sptr-self-adjoint). Với $T$ tự liên hợp, cận trên đúng của $|\langle x, T x \rangle|$ trên các vectơ đơn vị là $\lVert T \rVert$ (@prop:sptr-numerical-norm). Một toán tử chuẩn tắc không có phổ dư, và $r(T) = \lVert T \rVert$ (@thm:sptr-normal-radius).
-- Trên không gian Hardy $H^2$, phép dịch là phép nhân với $z$, và các vectơ riêng của phép dịch trái là $1/(1 - w z)$. Một hàm chỉnh hình bị chặn trên đĩa là tích của một tích Blaschke với một hàm bị chặn không có không điểm (@prop:sptr-blaschke-factorization).
+- Trên không gian Hardy $H^2$, phép dịch là phép nhân với $z$, và các vectơ riêng của phép dịch trái là $1/(1 - w z)$. Một hàm chỉnh hình bị chặn trên đĩa và không đồng nhất bằng $0$ là tích của một tích Blaschke với một hàm bị chặn không có không điểm (@prop:sptr-blaschke-factorization).
 
 ## Ký hiệu
 

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D12-algorithms/04-data-structures/notes.md
-source_hash: "4aad4988"
+source_hash: "1aa6a8d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ W. W. Peterson nghiên cứu địa chỉ mở với dò tuyến tính năm 1957
 
 ## Đi tiếp từ đây
 
-C5 dựng cấu trúc union-find, một từ điển của các tập rời nhau với một cận khấu hao. C6 chạy thuật toán Dijkstra với các đống của chương này, và thuật toán Prim dùng chúng theo cùng cách. C8 dựng các cây tìm kiếm tối ưu với các tần suất cho trước của các khóa. P1, Chương 4, trình bày các kỳ vọng và bài toán ngày sinh đứng sau băm.
+Chương 5 dựng cấu trúc union-find, một từ điển của các tập rời nhau với một cận khấu hao. Chương 6 chạy thuật toán Dijkstra với các đống của chương này, và thuật toán Prim dùng chúng theo cùng cách. Chương 8 dựng các cây tìm kiếm tối ưu với các tần suất cho trước của các khóa. P1, Chương 4, trình bày các kỳ vọng và bài toán ngày sinh đứng sau băm.
 
 ## Sách khác
 

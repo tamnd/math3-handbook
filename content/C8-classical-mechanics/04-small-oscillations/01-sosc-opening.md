@@ -60,7 +60,7 @@ Let $G$ be the set of the points of $B_r$ with $V > 0$. It is open. For small $s
 The double pendulum with both rods up is unstable by this proposition. At its other two equilibria the Hessian has one positive and one negative entry, and neither result applies. Section 4.3 comes back to them.
 
 ::: pitfall pit:sosc-converse (What the theorem does not say)
-The minimum must be strict. For $Q = \mathbb{R}$, $L = \frac12v^2$ and $U = 0$, every point is a local minimum. But the motions are $q = a + bt$, and with $b \ne 0$ they leave every neighborhood. So no point is stable.
+The minimum must be strict. For $Q = \mathbb{R}$, $L = \frac12v^2$ and $U = 0$, every point is a local minimum. But the motions are $q = a + bt$, and with $b \ne 0$ they leave every bounded neighborhood. So no point is stable.
 
 The converse is false. Let $U(q) = e^{-1/q^2}\cos(1/q)$ for $q \ne 0$ and $U(0) = 0$. This function is smooth, and it takes negative values as near to $0$ as you like, so $0$ is not a local minimum. Still $0$ is stable. At the points $\pm a$ with $a = 1/(2\pi k)$, $k \ge 1$, the potential has the value $h = e^{-1/a^2}$, and $\lvert U\rvert \le h$ between them. A motion that starts between them with an energy less than $h$ never reaches $\pm a$, and $\frac12v^2 = E - U(q) < 2h$. As $k$ grows, both $a$ and $h$ tend to $0$.
 :::

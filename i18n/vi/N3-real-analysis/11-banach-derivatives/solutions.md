@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/11-banach-derivatives/solutions.md
-source_hash: "4239fd12"
+source_hash: "78097674"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bder-mean-value-bound
-1. Cho $c = \cos(x + y)$ và $s = \sin(x - y)$. Khi đó $Df(x, y) h = \frac12 \big( c (h_1 + h_2), \, s (h_1 - h_2) \big)$, và
+1. Cho $c = \cos(x + y)$ và $s = \sin(x - y)$. Khi đó $Df(x, y) h = \frac12 \big( c (h_1 + h_2), \, -s (h_1 - h_2) \big)$, và
 $$ |Df(x, y) h|^2 = \tfrac14 \big( c^2 (h_1 + h_2)^2 + s^2 (h_1 - h_2)^2 \big) \le \tfrac14 \big( (h_1 + h_2)^2 + (h_1 - h_2)^2 \big) = \tfrac12 |h|^2 . $$
 Vậy $\lVert Df \rVert \le 1/\sqrt2$. Mặt phẳng là lồi, nên @thm:bder-mean-value cho $|f(p) - f(q)| \le |p - q|/\sqrt2$.
 2. Ta có $f(1) - f(0) = (1, 1)$ và $f'(\xi) = (2\xi, 3\xi^2)$. Tọa độ thứ nhất buộc $\xi = \frac12$, và khi đó $3\xi^2 = \frac34 \ne 1$. Bất đẳng thức đúng: $|(1, 1)| = \sqrt2 \le \max_{[0, 1]} |f'| = \sqrt{13}$.

@@ -33,7 +33,7 @@ Let $x = \frac{1}{1 - t}$ in $k(t)$. At $t = 0$ it is $1 + t + t^2 + \cdots$ At 
 At a place of a monic irreducible polynomial $P$ of degree $d > 1$ the digits are the polynomials of degree less than $d$, and they do have carries, as in @ex:lcmp-f9. In that example one can choose better digits.
 
 ::: example ex:lcmp-better-digits (The field $\mathbb{F}_9$ inside a completion)
-Let $K$ be the completion of $\mathbb{F}_3(t)$ at $P = t^2 + 1$. The rule of @sec:lcmp-opening finds a square root $w \in \mathbb{F}_3[[P]]$ of $1 - P$ with constant term 1, because 2 is invertible in $\mathbb{F}_3$. Its first terms are $w = 1 + P + P^2 + \cdots$ Put $\iota = \frac tw$. Then
+Let $K$ be the completion of $\mathbb{F}_3(t)$ at $P = t^2 + 1$. The rule of @sec:lcmp-opening finds a square root $w \in \mathbb{F}_3[[P]]$ of $1 - P$ with constant term 1, because 2 is invertible in $\mathbb{F}_3$. Its first terms are $w = 1 + P + P^2 + 2P^3 + \cdots$. Put $\iota = \frac tw$. Then
 $$ \iota^2 = \frac{t^2}{w^2} = \frac{P - 1}{1 - P} = -1 . $$
 So $K$ contains the field $\mathbb{F}_3(\iota) = \mathbb{F}_9$. Its nine elements $a + b\iota$ are a set of representatives, since $\iota \equiv t \pmod P$. With these digits there are no carries, and $K = \mathbb{F}_9((P))$. Chapter 4 proves that such a choice exists for each complete field of characteristic $p$ with a discrete valuation and a finite residue field.
 :::

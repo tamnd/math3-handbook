@@ -31,7 +31,7 @@ Which one? For $\xi \ne 0$ the reciprocal is $\int_0^\infty e^{-4\pi^2 t|\xi|^2}
 Let $L$ be a differential operator with constant coefficients on $\mathbb{R}^n \times \mathbb{R}$. A **forward fundamental solution** of $L$ is a distribution $E$ with $LE = \delta$ and with support in the half-space $\{ (x, t) : t \ge 0 \}$.
 :::
 
-For the heat operator this does not determine $E$. Tychonoff's function (@thm:pht-tychonoff) solves $u_t = u_{xx}$, is smooth on $\mathbb{R}^2$, is $0$ for $t \le 0$ and is not $0$ for $t > 0$. So $E + u$ is another forward fundamental solution for $n = 1$, and $E + u(x_1, t)$ is one for $n > 1$. It is not tempered: $E$ is the only tempered forward one (@exr:pfs-difference). The wave equation is better.
+For the heat operator this does not determine $E$. Tychonoff's function (@thm:pht-tychonoff) solves $u_t = u_{xx}$, is smooth on $\mathbb{R}^2$, is $0$ for $t \le 0$ and is not identically $0$ for $t > 0$. So $E + u$ is another forward fundamental solution for $n = 1$, and $E + u(x_1, t)$ is one for $n > 1$. It is not tempered: $E$ is the only tempered forward one (@exr:pfs-difference). The wave equation is better.
 
 ::: check chk:pfs-heat
 1. Which $E$ belongs to the operator $\partial_t - \kappa\Delta$ with $\kappa > 0$?

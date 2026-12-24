@@ -1,7 +1,7 @@
 ---
 title: Bản số và lực lượng của tích và hợp
 source: content/F3-set-theory/06-cardinals/index.md
-source_hash: "47d1a146"
+source_hash: "79175909"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Sau chương này bạn có thể:
 - nhận ra số thứ tự nào là bản số, và tìm bản số của một tập được sắp thứ tự tốt;
 - chứng minh định lý Hartogs, và định nghĩa các aleph $\aleph_\alpha$ và các số thứ tự đầu $\omega_\alpha$;
 - cộng, nhân và lấy lũy thừa các bản số, và dùng các luật của các phép toán này;
-- chứng minh rằng $\kappa \cdot \kappa = \kappa$ với mỗi bản số vô hạn, và rằng $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ khi một trong hai là vô hạn;
+- chứng minh rằng $\kappa \cdot \kappa = \kappa$ với mỗi bản số vô hạn, và rằng $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ khi một trong hai là vô hạn và cả hai khác $0$;
 - tính hàm ghép cặp của Cantor và thứ tự chính tắc của $\omega \times \omega$, bằng @alg:crd-cantor-pairing và @alg:crd-canonical-order;
 - chặn lực lượng của một hợp các tập, và nói tiên đề chọn tham gia ở đâu;
 - tìm lực lượng của $\mathbb{R}$, $\mathbb{R}^n$, $C(\mathbb{R})$ và $\mathbb{R}^{\mathbb{R}}$ dưới dạng các số beth;

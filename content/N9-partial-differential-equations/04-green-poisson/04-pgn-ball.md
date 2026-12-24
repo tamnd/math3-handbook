@@ -18,7 +18,7 @@ The image point $\tilde x$ of $x$ in a circle of radius $r$, with $|x| \, |\tild
 
 So for $|y| = r$ the value $\Phi(y - x)$ equals $\Phi\big( \frac{|x|}{r} (y - \tilde x) \big)$, and as a function of $y$ this is harmonic except at $\tilde x$, outside the ball. The factor $\frac{|x|}{r}$ does not disturb this, by @prop:plp-rotation. For $x = 0$ the value on the sphere is the constant $\Phi(r e_1)$. So the ball has the Green's function
 $$ G(x, y) = \Phi(y - x) - \Phi\Big( \frac{|x|}{r} (y - \tilde x) \Big) \quad (x \ne 0) , \qquad G(0, y) = \Phi(y) - \Phi(r e_1) . $$ {#eq:pgn-ball-green}
-For $n = 3$ the second term is the potential of the charge $-\frac{r}{|x|}$ at $\tilde x$. The image charge is larger than $1$. The computation above, now for all $y$, gives
+For $n = 3$ the second term is the potential of the charge $-\frac{r}{|x|}$ at $\tilde x$. The image charge is larger than $1$ in absolute value. The computation above, now for all $y$, gives
 $$ \frac{|x|^2}{r^2} |y - \tilde x|^2 = \frac{|x|^2 |y|^2}{r^2} - 2 x \cdot y + r^2 . $$ {#eq:pgn-symmetric-form}
 This is symmetric in $x$ and $y$, as @prop:pgn-symmetry demands, and it covers $x = 0$ too.
 

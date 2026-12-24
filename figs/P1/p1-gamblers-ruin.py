@@ -32,7 +32,7 @@ def length(i, p):
 
 
 def first_step(p):
-    """Solve r_i = p r_{i+1} + q r_{i-1} and m_i = 1 + p m_{i+1} + q m_{i-1} for 0 < i < N."""
+    """Solve r_i = p r_{i+1} + q r_{i-1} and k_i = 1 + p k_{i+1} + q k_{i-1} for 0 < i < N."""
     A = np.eye(N - 1)
     for k in range(N - 1):
         if k + 1 < N - 1:
@@ -73,4 +73,4 @@ def gamblers_ruin(a, b):
     a.label((4.0, 0.94), r"0.4", pos="above", color="series3", size="footnotesize")
     a.caption = r"ruin probability $r_i$"
     b.label((5, 25), r"p = 1/2", pos="above", color="series1", size="footnotesize")
-    b.caption = r"mean length $m_i$"
+    b.caption = r"mean length $k_i$"

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-logic/05-first-order-languages/solutions.md
-source_hash: "2555eef7"
+source_hash: "73cf35da"
 translator: agent
 reviewed_by: ""
 ---
