@@ -36,7 +36,7 @@ The logarithmic Sobolev inequality of Chapter 5 also says how fast a Markov chai
 
 Five books cover much of the ground of this one, each with its own order and taste.
 
-- R. Vershynin, *High-Dimensional Probability*, is close to our Chapters 1 to 3 and 6 to 11. It has many uses in data science.
+- R. Vershynin, *High-Dimensional Probability*, is close to our Chapters 1 to 3 and 6 to 11, and to the matrix deviation inequality of Chapter 12. It has many uses in data science.
 - S. Boucheron, G. Lugosi and P. Massart, *Concentration Inequalities*, goes deeper into the entropy method of Chapter 5 and into the inequalities of Chapter 4.
 - M. Ledoux, *The Concentration of Measure Phenomenon*, shows the same fact in geometry, in Markov chains and in product spaces.
 - M. J. Wainwright, *High-Dimensional Statistics*, applies the tools to estimation, with sharp rates.
