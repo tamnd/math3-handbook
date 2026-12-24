@@ -42,7 +42,7 @@ The book is for students in the first year of a graduate program who have finish
 You do not need measure theory, algebra beyond a finite sum, or any knowledge of codes. The letters of a source are a finite set, so a probability is almost always a finite sum. You need these parts of earlier books.
 
 - From P1: Chapters 1 to 4 on probability, random variables and expectation, with the inequalities of Sections 4.6 and 4.7. Also Sections 7.1 to 7.4 on joint laws, Sections 8.1 and 8.3 on conditional laws, and Chapter 10 on the laws of large numbers.
-- Also from P1: Sections 11.5 and 11.7 on the central limit theorem, Sections 12.1 to 12.3 and 12.6 to 12.8 on Markov chains, and Section 6.3 on the normal law. The last one is needed only from Chapter 10 on.
+- Also from P1: Sections 11.5 and 11.7 on the central limit theorem, and Sections 12.1 to 12.3 and 12.6 to 12.8 on Markov chains. Section 6.3 on the normal law is needed only from Chapter 10 on.
 - From N3: Sections 4.2 and 4.5 on compact sets, and Sections 5.4 and 5.5 on continuous functions on them.
 - From N1: Section 8.7 on convex functions, Chapter 4 on series, Section 12.4 on improper integrals, and Chapter 9 on Taylor's theorem.
 - From D1: Section 2.4 on multinomial coefficients. For Chapter 3 you also need Chapter 9 on graphs, and Sections 12.1 and 13.1 on matchings and independent sets.
@@ -110,7 +110,7 @@ Part IV, Chapters 10 to 12, leaves the finite world and the single line. In Chap
 
 You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:p5-chapter-graph checks this section by section. Some sections also state a result from outside the path, or name one to compare. The statement is enough there. The first section of each chapter is its opening question, and it is short, so read it as well.
 
-- The milestone: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 4.2, 4.3, 4.6, 7.2 to 7.4, 7.7, 8.2 to 8.4, 9.2, 9.3 and 9.8.
+- The milestone: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 4.2, 4.3 and 4.6. Then read Sections 7.2 to 7.4, 7.7, 8.2 to 8.4, 9.2, 9.3 and 9.8.
 - Compression: Sections 1.2 to 1.5, 2.2, 4.2, 4.6 to 4.8, 5.2 to 5.8, 6.2, 6.3, 6.5 and 6.6.
 - Counting with entropy: Sections 1.2 to 1.5 and 3.2 to 3.8.
 - Statistics: Sections 1.2 to 1.5, 2.2 to 2.5, 2.7 to 2.9, 7.2 to 7.4, 7.8, 8.2 and 8.7.
@@ -119,4 +119,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Networks: Sections 1.2 to 1.5, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.5, 8.2, 8.3, 8.6, 9.2 and 9.4. Then read Sections 10.2 to 10.6, 10.8 and 12.2 to 12.9.
 - The path to modern coding theory: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.5 and 7.7. Then read Sections 8.2 to 8.4, 8.6, 9.2 to 9.7 and 10.2 to 10.6.
 - The path to additive combinatorics: Sections 1.2 to 1.5, 2.2, 2.3, 2.5, 3.2, 3.4, 3.8 and 3.9.
-- A course of one semester: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 2.7, 3.4, 4.2, 4.3, 4.6, 4.7, 5.2 to 5.7, 6.2 and 6.3. Then read Sections 7.2 to 7.7, 8.2 to 8.4, 9.2, 9.3, 9.8 and 10.2 to 10.4.
+- A course of one semester: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 2.7, 3.4, 4.2, 4.3, 4.6 and 4.7. Then read Sections 5.2 to 5.7, 6.2, 6.3, 7.2 to 7.7, 8.2 to 8.4, 9.2, 9.3, 9.8 and 10.2 to 10.4.
