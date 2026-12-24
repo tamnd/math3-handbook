@@ -20,8 +20,8 @@ Let SCH be true, and let $\kappa$ and $\lambda$ be infinite cardinals.
 
 Now let $\kappa$ be a limit cardinal. For each cardinal $\nu < \kappa$ we have $\nu^\lambda < \kappa$, by part 1 or by induction. If $\lambda < \operatorname{cf}(\kappa)$, then each function from $\lambda$ to $\kappa$ is bounded. So $\kappa^\lambda$ is at most the sum of $|\alpha|^\lambda$ over all $\alpha < \kappa$, and this is at most $\kappa \cdot \kappa = \kappa$.
 
-Let $\theta = \operatorname{cf}(\kappa) \le \lambda$. Then $\kappa$ is singular. Let $\kappa$ be the supremum of cardinals $\kappa_i$ with $2 \le \kappa_i < \kappa$ for $i < \theta$. By @thm:cof-konig we have $\kappa \le \prod_{i < \theta} \kappa_i$. So
-$$ \kappa^\lambda \le \Bigl( \prod_{i < \theta} \kappa_i \Bigr)^\lambda = \prod_{i < \theta} \kappa_i^\lambda \le \kappa^\theta \le \kappa^\lambda . $$
+Let $\theta = \operatorname{cf}(\kappa) \le \lambda$. Then $\kappa$ is singular. Let $\kappa$ be the supremum of infinite cardinals $\kappa_i < \kappa$ for $i < \theta$. By König's theorem (@thm:cof-konig) we have $\kappa = \sum_{i < \theta} \kappa_i < \prod_{i < \theta} \kappa_i^+$. The cardinals $\nu_i = \kappa_i^+$ are below $\kappa$, and so are the powers $\nu_i^\lambda$. So
+$$ \kappa^\lambda \le \Bigl( \prod_{i < \theta} \nu_i \Bigr)^\lambda = \prod_{i < \theta} \nu_i^\lambda \le \kappa^\theta \le \kappa^\lambda . $$
 Hence $\kappa^\lambda = \kappa^\theta$. We have $2^\theta \le 2^\lambda < \kappa$, and SCH gives $\kappa^\theta = \kappa^+$.
 
 *Part 4.* Let $\theta = \operatorname{cf}(\kappa)$. By @eq:east-singular-power we have $2^\kappa = \rho^\theta$. In the first case take $\mu < \kappa$ with $\mu \ge \theta$ and $2^\mu = \rho$. Then $\rho^\theta = 2^{\mu \cdot \theta} = \rho$. In the second case $\operatorname{cf}(\rho) = \theta$ and $2^\theta < \rho$. Part 3 for $\rho$ gives $\rho^\theta = \rho^+$.
