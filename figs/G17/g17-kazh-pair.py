@@ -15,8 +15,8 @@ assert abs(D[1] - 1.1756) < 5e-5 and abs(D[2] - 1.9021) < 5e-5
 assert D[1] < math.sqrt(2) < D[2]
 assert sum(d > math.sqrt(2) for d in D) == 2
 ALT = ("Five points at equal distances on a circle. A shaded disc has its centre at the point v on the right, and "
-       "the two neighbours of v are on the edge of the disc. A larger dashed circle has the same centre. The other "
-       "two points are outside it.")
+       "the two neighbours of v are on the edge of the disc. A thick line joins v to one of them. A larger dashed "
+       "circle has the same centre. The other two points are outside it.")
 
 
 @figure("g17-kazh-pair", size=(WIDE * 0.78, 2.7), alt=ALT)
@@ -29,6 +29,6 @@ def pair(c):
     for k, z in enumerate(Z):
         c.point((z.real, z.imag), r=2.4)
         name = "v" if k == 0 else r"\zeta v" if k == 1 else rf"\zeta^{k} v"
-        c.label((z.real, z.imag), name, pos=0 if k == 0 else 72 * k, gap=4)
+        c.label((z.real, z.imag), name, pos=(0, 72, 144, 216, 90)[k], gap=4)
     c.point((0, 0), color="muted", r=1.4)
     c.label((0, 0), "0", pos="below", size="footnotesize")
