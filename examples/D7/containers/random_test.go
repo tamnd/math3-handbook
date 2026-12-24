@@ -1,6 +1,7 @@
 package containers
 
 import (
+	"flag"
 	"math/rand/v2"
 	"testing"
 )
@@ -29,26 +30,31 @@ func TestTriangleCover(t *testing.T) {
 	})
 }
 
-// The data of the figure d7-hcon-random-turan: 200 random graphs on 12 vertices for each p.
+var slow = flag.Bool("slow", false, "test the data of the figure for all p, which takes some minutes")
+
+// The data of the figure d7-hcon-random-turan: 200 random graphs on 12 vertices for each p, and the complete graph.
 func TestRandomPart(t *testing.T) {
-	if testing.Short() {
-		t.Skip()
-	}
-	const n = 12
-	for i := 1; i <= 10; i++ {
-		rnd := rand.New(rand.NewPCG(2026, uint64(i)))
-		p := float64(i) / 10
-		edges, kept := 0, 0
+	want := [10][2]int{{1275, 1236}, {2588, 2358}, {3925, 3293}, {5237, 4091}, {6687, 4876}, {7894, 5479}, {9144, 6073},
+		{10522, 6652}, {11867, 7098}, {66, 36}}
+	for i, w := range want {
 		reps := 200
-		if i == 10 {
+		if i == 9 {
 			reps = 1
 		}
+		if i > 1 && !*slow {
+			break
+		}
+		rnd := rand.New(rand.NewPCG(2026, uint64(i+1)))
+		p := float64(i+1) / 10
+		edges, kept := 0, 0
 		for range reps {
-			g := RandomGraph(n, p, rnd)
+			g := RandomGraph(12, p, rnd)
 			m := g.Size()
 			edges += m
 			kept += m - g.TriangleCover()
 		}
-		t.Logf("p = %.1f edges %d kept %d part %.4f", p, edges, kept, float64(kept)/float64(edges))
+		if got := [2]int{edges, kept}; got != w {
+			t.Error(p, got, w)
+		}
 	}
 }

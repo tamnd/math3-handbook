@@ -31,39 +31,61 @@ func TestSplit(t *testing.T) {
 	})
 }
 
+// set returns the word for a set of vertices with the names 1, 2, ... of the text.
+func set(vertices ...int) uint32 {
+	w := uint32(0)
+	for _, v := range vertices {
+		w |= 1 << (v - 1)
+	}
+	return w
+}
+
+// groups counts the independent sets for each fingerprint with the limit r.
+func groups(g Graph, r int) map[uint32]int {
+	count := map[uint32]int{}
+	for _, in := range g.IndependentSets() {
+		s, _ := g.Split(in, r)
+		count[s]++
+	}
+	return count
+}
+
+// The numbers in the text and in the exercises for the 8-cycle, the path with 7 vertices and the 20-cycle.
 func TestCycle(t *testing.T) {
-	g := Cycle(8)
-	sets := g.IndependentSets()
-	if len(sets) != 47 {
-		t.Error(len(sets))
+	if n := len(Cycle(8).IndependentSets()); n != 47 {
+		t.Error(n)
 	}
-	groups, rest := map[uint32]int{}, map[uint32]uint32{}
-	for _, in := range sets {
-		s, a := g.Split(in, 4)
-		groups[s]++
-		rest[s] = a
+	want := map[uint32]int{0: 16, set(1): 10, set(3): 8, set(5): 6, set(7): 4, set(1, 4): 3}
+	if got := groups(Cycle(8), 4); !maps.Equal(got, want) {
+		t.Error(got)
 	}
-	for s := uint32(0); s < 256; s++ {
-		if groups[s] > 0 {
-			t.Logf("%08b rest %08b sets %d", s, rest[s], groups[s])
-		}
+	if s, a := Cycle(8).Split(set(1, 4, 7), 4); s != set(1, 4) || a != set(6, 7) {
+		t.Error(s, a)
 	}
-	s, a := g.Split(0b00101010, 4)
-	t.Logf("%08b %08b", s, a)
-	p := Path(7)
-	groups, rest = map[uint32]int{}, map[uint32]uint32{}
-	for _, in := range p.IndependentSets() {
-		s, a := p.Split(in, 3)
-		groups[s]++
-		rest[s] = a
-	}
-	for s := uint32(0); s < 128; s++ {
-		if groups[s] > 0 {
-			t.Logf("path %07b rest %07b sets %d", s, rest[s], groups[s])
-		}
+	want = map[uint32]int{0: 8, set(1): 8, set(2): 6, set(4): 6, set(6): 4, set(2, 5): 2}
+	if got := groups(Path(7), 3); !maps.Equal(got, want) {
+		t.Error(got)
 	}
 	if n := len(Path(5).IndependentSets()); n != 13 {
 		t.Error("path with 5 vertices", n)
+	}
+	g := Cycle(20)
+	sets := g.IndependentSets()
+	if len(sets) != 15127 {
+		t.Error(len(sets))
+	}
+	for _, row := range [][4]int{{14, 13, 2, 16}, {10, 60, 4, 13}, {6, 308, 5, 10}, {4, 978, 6, 10}} {
+		prints, boxes := map[uint32]bool{}, map[uint32]bool{}
+		most, size := 0, 0
+		for _, in := range sets {
+			s, a := g.Split(in, row[0])
+			prints[s], boxes[s|a] = true, true
+			most = max(most, bits.OnesCount32(s))
+			size = max(size, bits.OnesCount32(s|a))
+		}
+		if got := [4]int{row[0], len(prints), most, size}; got != row || len(boxes) != len(prints) {
+			t.Error(got, len(boxes))
+		}
 	}
 }
 
@@ -84,11 +106,12 @@ func TestCounts(t *testing.T) {
 }
 
 func TestSumFree(t *testing.T) {
-	for n := 0; n <= 24; n++ {
-		t.Log(n, SumFree(n))
-	}
-	if SumFree(3) != 6 || SumFree(4) != 9 {
-		t.Error("small cases")
+	want := []int{1, 2, 3, 6, 9, 16, 24, 42, 61, 108, 151, 253, 369, 607, 847, 1400, 1954, 3139, 4398, 6976, 9583, 15456,
+		20982, 32816, 45417}
+	for n, w := range want {
+		if got := SumFree(n); got != w {
+			t.Error(n, got, w)
+		}
 	}
 }
 
@@ -164,8 +187,7 @@ func TestContainerLemma(t *testing.T) {
 			}
 		}
 	}
-	t.Log("runs", runs)
-	if runs < 100 {
-		t.Error("too few runs", runs)
+	if runs != 527 {
+		t.Error("the text says 527 runs", runs)
 	}
 }
