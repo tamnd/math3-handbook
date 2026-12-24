@@ -15455,7 +15455,7 @@ symbols:
     volume: F9
   # D7 Extremal Combinatorics, Chapter 11
   - latex: 'W_G'
-    meaning: 'the step function of a graph G with n vertices, 1 on the blocks of side 1/n that belong to edges and 0 elsewhere'
+    meaning: 'the graphon of a graph G with n vertices, 1 on the blocks of side 1/n that belong to edges and 0 elsewhere'
     concept: graphon
     volume: D7
   - latex: 'd_W(.)'
