@@ -1478,6 +1478,8 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - meaning: the mean of a loop \gamma in a vector space, as \overline{\gamma}
+        scope: G9/11-immersions-h-principle
       - meaning: the complement of a graph G, as \overline{G}
         scope: D1
       - meaning: the block of digits that repeats in a repeating decimal, as 0.\overline{3}
@@ -12494,6 +12496,8 @@ symbols:
     local:
       - scope: G7/08-divisors-riemann-roch
         meaning: the repartitions of a curve, the families (r_p) of rational functions, almost all regular at p
+      - scope: G9/11-immersions-h-principle
+        meaning: a partial differential relation of first order, a subset of the jets J^1(M, N)
   - latex: '\mathcal{R}(.)'
     meaning: the families (r_p) in R of order at least -D(p) at each point p, for a divisor D
     concept: laurent-tail-divisor
@@ -15054,6 +15058,9 @@ symbols:
   - latex: 'j^r f'
     meaning: the r-jet of a smooth map f, as a map from its domain to the manifold of jets
     concept: jet-of-map
+    volume: G9
+  - latex: '\operatorname{tn}(.)'
+    meaning: the turning number of a closed regular curve in the plane, the number of turns of its tangent
     volume: G9
   # G12 Lie Groups, Chapter 11
   - latex: '\kappa_\theta'
