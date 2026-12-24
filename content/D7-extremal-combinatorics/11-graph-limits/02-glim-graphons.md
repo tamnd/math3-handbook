@@ -58,7 +58,7 @@ If we fix the point $x$ of the middle vertex, the two edges are independent, and
 ::: example ex:glim-product (The graphon xy)
 Let $W(x, y) = xy$. The variable $x_a$ occurs in one factor for each edge at $a$, so the integral splits:
 $$ t(H, W) = \int \prod_{a} x_a^{d(a)} \, dx = \prod_{a \in V(H)} \frac{1}{d(a) + 1} , $$ {#eq:glim-product-density}
-where $d(a)$ is the degree of $a$ in $H$. The edge density is $t(K_2, W) = \frac{1}{4}$. The density of the 4-cycle is $\left( \frac{1}{3} \right)^4 = \frac{1}{81}$. A random graph with the edge density $\frac{1}{4}$ has only $\left( \frac{1}{4} \right)^4 = \frac{1}{256}$. By the inequality of Cauchy and Schwarz no graphon can go below this number, and @sec:glim-sidorenko asks for which graphs $H$ the same is true.
+where $d(a)$ is the degree of $a$ in $H$. The edge density is $t(K_2, W) = \frac{1}{4}$. The density of the 4-cycle is $\left( \frac{1}{3} \right)^4 = \frac{1}{81}$. A random graph with the edge density $\frac{1}{4}$ has only $\left( \frac{1}{4} \right)^4 = \frac{1}{256}$. By the inequality of Cauchy and Schwarz no graphon with this edge density can go below this number, and @sec:glim-sidorenko asks for which graphs $H$ the same is true.
 :::
 
 ::: example ex:glim-half-graph (The half graph)
@@ -73,7 +73,7 @@ The half graph $H_n$ of @sec:szrl-bounds has the vertices $a_1, \dots, a_n, b_1,
 ::: example ex:glim-growing (The growing graph)
 The chance of an edge between the vertices $i < j$ of the growing graph is $\frac{i}{j}$. If $\frac{i}{n}$ is near $x$ and $\frac{j}{n}$ is near $y$, then this chance is near $\frac{x}{y}$. So we expect the limit
 $$ W(x, y) = \frac{\min(x, y)}{\max(x, y)} , $$ {#eq:glim-growing}
-with $W(0, 0) = 0$. @exr:glim-growing proves this, for the distance of the next section. Here are three densities of $W$. For the edge we use the symmetry and take $x < y$:
+with $W(0, 0) = 0$. @exr:glim-growing proves this, for the distance of the next section. Here are two densities and the degree function of $W$. For the edge we use the symmetry and take $x < y$:
 $$ t(K_2, W) = 2 \int_0^1 \int_0^y \frac{x}{y} \, dx \, dy = 2 \int_0^1 \frac{y}{2} \, dy = \frac{1}{2} . $$
 For the triangle there are 6 orders of the three points, and for $x < y < z$ the product is $\frac{x}{y} \cdot \frac{x}{z} \cdot \frac{y}{z} = \frac{x^2}{z^2}$. So
 $$ t(K_3, W) = 6 \int_0^1 \frac{1}{z^2} \int_0^z \int_0^y x^2 \, dx \, dy \, dz = 6 \int_0^1 \frac{1}{z^2} \cdot \frac{z^4}{12} \, dz = \frac{1}{6} . $$

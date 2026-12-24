@@ -28,7 +28,7 @@ Let $H$ be a graph with $h$ vertices and at least one edge. For each $\varepsilo
 This is @thm:rmvl-graph-removal. The new proof does not use Szemerédi's regularity lemma.
 
 ::: proof
-Plan: a limit $W$ of counterexamples has $t(H, W) = 0$. We cut $[0, 1]$ into small intervals and delete the edges in all blocks where $W$ is not positive almost everywhere.
+Plan: a limit $W$ of counterexamples has $t(H, W) = 0$. We cut $[0, 1]$ into small intervals and delete the edges in all blocks that the set $W > 0$ does not almost fill.
 
 *The limit.* Suppose that the theorem is false for $H$ and $\varepsilon$. Then for each $k \ge 1$ there is a graph $G_k$ with $n_k$ vertices and at most $\frac{1}{k} n_k^h$ copies of $H$ that does not become $H$-free by the deletion of $\varepsilon n_k^2$ edges or fewer. $G_k$ has at least one copy, so $n_k^h \ge k$, and $n_k \to \infty$. Each copy comes from at most $h!$ injective maps, and at most $\binom{h}{2} n_k^{h-1}$ maps are not injective. So $t(H, G_k) \le \frac{h!}{k} + \binom{h}{2} \frac{1}{n_k} \to 0$. By @thm:glim-compactness we may suppose that $\delta_\square(G_k, W) \to 0$ for a graphon $W$. By @thm:glim-counting $t(H, W) = 0$.
 
