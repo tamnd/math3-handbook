@@ -1,0 +1,12 @@
+key: lovaszszegedy2006
+type: article
+authors: [László Lovász, Balázs Szegedy]
+title: Limits of dense graph sequences
+journal: Journal of Combinatorial Theory, Series B
+volume: 96
+number: 6
+year: 2006
+pages: 933-957
+doi: 10.1016/j.jctb.2006.05.002
+open: false
+note: Shows that every sequence of graphs with convergent densities has a symmetric measurable function as its limit, and that each such function is the limit of a sequence of graphs.
