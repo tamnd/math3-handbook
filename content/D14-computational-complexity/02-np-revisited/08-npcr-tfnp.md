@@ -6,7 +6,7 @@ Every $N \geq 2$ is a product of primes, so the search for the factors always ha
 
 ## A certificate for a prime
 
-By Fermat's little theorem $b^{p-1} \equiv 1 \pmod p$ for each prime $p$ and each $b$ that $p$ does not divide (@thm:fermat-little). V. R. Pratt found in 1975 that a single $g$ and the prime factors of $p - 1$ prove that $p$ is prime [@pratt1975]. A count of roots shows that a suitable $g$ always exists.
+By Fermat's little theorem $b^{p-1} \equiv 1 \pmod p$ for each prime $p$ and each $b$ that $p$ does not divide (@thm:fermat-little). É. Lucas knew in the nineteenth century that a single $g$ and the prime factors of $p - 1$ prove that $p$ is prime. V. R. Pratt noticed in 1975 that such a proof stays short if each prime factor gets a proof of the same kind [@pratt1975]. A count of roots shows that a suitable $g$ always exists.
 
 ::: lemma lem:npcr-generator (A generator modulo a prime) {lean="none: reverse_lucas_primality is Part 2"}
 Let $p$ be a prime.
@@ -68,13 +68,13 @@ One also checks $g^{p-1} \equiv 1$ in each row, as `examples/D14/npsets/pratt.go
 ::: definition def:npcr-tfnp (Class TFNP) {lean="none: not in Mathlib"}
 Let $R$ be a set of pairs of words that can be decided in polynomial time, and let $p$ be a polynomial. Suppose that for each $x$ there is a $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$. The [[tfnp-class|**class TFNP**]] consists of the search problems for all such $R$: given $x$, find some $y$ with $|y| \leq p(|x|)$ and $(x, y) \in R$.
 
-A *solver* for $R$ is a function that maps each $x$ to such a $y$. A search problem $R$ is *NP-hard* if there is a machine $M$ that decides $\mathrm{SAT}$ in polynomial time with the help of any solver $s$ for $R$. It may write words $x$ and gets the answer $s(x)$ in one step.
+A *solver* for $R$ is a function that maps each $x$ to such a $y$. A search problem $R$ is *NP-hard* if there is a machine $M$ that decides $\mathrm{SAT}$ with the help of any solver $s$ for $R$, in polynomial time with one bound for all solvers. It may write words $x$ and gets the answer $s(x)$ in one step.
 :::
 
 Factoring is in $\mathrm{TFNP}$: take the pairs of a number and its list of prime factors, with certificates. In general the promise of a solution comes from a theorem.
 
 ::: example ex:npcr-odd-vertex (Another odd vertex)
-In a finite graph the number of vertices of odd degree is even. So if we know one odd vertex, there is another one. Let the vertices be the words with $n$ letters. The input contains a small machine that computes the list of the neighbors of a vertex, and a time bound in strokes. The list has at most two words, and an edge counts only if each of its ends names the other. Then the graph consists of paths and cycles, and an odd vertex is the end of a path. We can walk from the known end to the other end, as in @fig:npcr-tfnp. But the path can have almost $2^n$ vertices, and no method in polynomial time is known.
+In a finite graph the number of vertices of odd degree is even. So if we know one odd vertex, there is another one. Let the vertices be the words with $n$ letters. The input contains a small machine that computes the list of the neighbors of a vertex, and a time bound in strokes. Only the first two words of the list count, and an edge counts only if each of its ends names the other. Then the graph consists of paths and cycles, and an odd vertex is the end of a path. We can walk from the known end to the other end, as in @fig:npcr-tfnp. But the path can have almost $2^n$ vertices, and no method in polynomial time is known. If an input does not have this form, or if the given vertex is not odd, then each word counts as a solution. So the problem is in $\mathrm{TFNP}$.
 :::
 
 ::: figure fig:npcr-tfnp {fig=d14-npcr-tfnp width=0.8}
@@ -93,7 +93,9 @@ If $\varphi$ is not satisfiable, take any solver $s$. The list of its answers is
 So the complement of $\mathrm{SAT}$ is in $\mathrm{NP}$, and as before $\mathrm{NP} = \mathrm{coNP}$.
 :::
 
-This is due to N. Megiddo and C. H. Papadimitriou [@megiddopapadimitriou1991]. Papadimitriou's class $\mathrm{PPAD}$ [@papadimitriou1994a] contains the search problems that reduce to a version of @ex:npcr-odd-vertex with directed edges. Each vertex has at most one edge in and one edge out, a start without an edge in is known, and another end is wanted.
+This proposition and the class $\mathrm{TFNP}$ are due to N. Megiddo and C. H. Papadimitriou [@megiddopapadimitriou1991].
+
+A *reduction* between search problems maps an input to an input and a solution back to a solution, both in polynomial time. Papadimitriou's class $\mathrm{PPAD}$ [@papadimitriou1994a] contains the search problems that reduce to a version of @ex:npcr-odd-vertex with directed edges. Each vertex has at most one edge in and one edge out, a start without an edge in is known, and another end is wanted.
 
 J. F. Nash proved that each finite game has an equilibrium: a choice of random strategies such that no player gains if only this player changes. C. Daskalakis, P. W. Goldberg and C. H. Papadimitriou [@daskalakis2009], and X. Chen, X. Deng and S.-H. Teng [@chendengteng2009] for games with two players, proved that the search for an equilibrium is complete for $\mathrm{PPAD}$. For three or more players one asks for a good approximation, since the numbers can be irrational. No proof is given here. On 24 December 2026 it is open if such problems have algorithms in polynomial time.
 

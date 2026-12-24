@@ -144,6 +144,30 @@ func TestTreeClauses(t *testing.T) {
 	}
 }
 
+// A condition that is always true needs no clause, and one that is never true gives a formula
+// without a satisfying assignment, with and without shared nodes.
+func TestConstantCondition(t *testing.T) {
+	for m := 1; m <= 4; m++ {
+		for _, merge := range []bool{false, true} {
+			for _, value := range []bool{false, true} {
+				f := CNF{Vars: m}
+				vars := make([]int, m)
+				for i := range vars {
+					vars[i] = i + 1
+				}
+				f.Condition(vars, func([]bool) bool { return value }, merge)
+				want := 0
+				if value {
+					want = 1 << m
+				}
+				if got := f.Count(nil); got != want {
+					t.Fatal(m, merge, value, got, want)
+				}
+			}
+		}
+	}
+}
+
 func TestPad(t *testing.T) {
 	r := rand.New(rand.NewPCG(2, 14))
 	for range 200 {
@@ -237,6 +261,9 @@ func TestPruned(t *testing.T) {
 // exr:npcr-compute-pruning: the number of labels that the search computes.
 func TestCompute(t *testing.T) {
 	r := rand.New(rand.NewPCG(20, 26))
+	// The table in the solution: ten times the mean, and the maximum.
+	want := map[[2]int][2]int{{8, 4}: {509, 54}, {8, 8}: {849, 94}, {12, 4}: {831, 86},
+		{12, 8}: {1492, 158}, {16, 4}: {1154, 118}, {16, 8}: {2107, 220}}
 	for _, m := range []int{8, 12, 16} {
 		for _, bound := range []int{4, 8} {
 			sum, most := 0, 0
@@ -248,6 +275,9 @@ func TestCompute(t *testing.T) {
 					steps += len(l.Before)
 				}
 				sum, most = sum+steps, max(most, steps)
+			}
+			if w := want[[2]int{m, bound}]; (sum+2)/5 != w[0] || most != w[1] {
+				t.Errorf("m = %d, bound %d: ten times the mean is %d / 5, and the most is %d", m, bound, sum, most)
 			}
 			t.Logf("m = %d, bound %d: mean %.1f, most %d, of at most %d; the tree has %d nodes",
 				m, bound, float64(sum)/50, most, 2*bound*m, 1<<(m+1)-2)

@@ -40,7 +40,7 @@ The code of a list is longer than the codes of its parts together. So Property 2
 For $\varphi = (x_1 \vee \neg x_2) \wedge (x_2)$ and $y = 101$ the new formula is $\varphi \wedge (x_3) \wedge (x_3) \wedge (x_4) \wedge (\neg x_5) \wedge (x_6)$. The last clause that is written twice is $(x_3)$, and behind it we read the signs $1, 0, 1$. If $\varphi$ itself ends with a clause that is written twice, nothing goes wrong, since the marker comes later.
 :::
 
-In the program, a negative number is a negated variable.
+In the program, a negative number is a negated variable. The function `Unpad` decodes: it looks for the marker from the end and reads the signs behind it.
 
 ```go file=examples/D14/npsets/pad.go region=pad
 // Pad appends the word y to the formula f. The marker is a clause with one new variable, written
@@ -54,24 +54,6 @@ func Pad(f CNF, y []int) CNF {
         g.clause((2*a - 1) * (mark + 1 + i))
     }
     return g
-}
-
-// Unpad finds the last clause that is written twice, one after the other, and reads y behind it.
-func Unpad(g CNF) []int {
-    for i := len(g.Clauses) - 1; i > 0; i-- {
-        if slices.Equal(g.Clauses[i], g.Clauses[i-1]) {
-            var y []int
-            for _, c := range g.Clauses[i+1:] {
-                if len(c) > 0 && c[0] > 0 {
-                    y = append(y, 1)
-                } else {
-                    y = append(y, 0)
-                }
-            }
-            return y
-        }
-    }
-    return nil
 }
 ```
 
@@ -103,7 +85,7 @@ So $\mathrm{SAT}$, $\mathrm{3SAT}$ and $\mathrm{CLIQUE}$ are one set with three 
 The [[berman-hartmanis-conjecture|**isomorphism conjecture of Berman and Hartmanis**]] says that all NP-complete sets are isomorphic to each other in polynomial time. It is open on 24 December 2026. It implies $\mathrm{P} \neq \mathrm{NP}$. For if $\mathrm{P} = \mathrm{NP}$, then the finite set $\{1\}$ is NP-complete, and it is not isomorphic to the infinite set $\mathrm{SAT}$.
 :::
 
-Many researchers doubt the conjecture. If $f$ is an injective function that is easy to compute and hard to invert, then $f(\mathrm{SAT})$ is NP-complete, but it is not clear how to pad this set. The conjecture implies that no sparse set is NP-complete. For $\mathrm{SAT}$ has exponentially many words of length at most $n$, and $h$ makes words at most polynomially longer. This consequence is a theorem, if $\mathrm{P} \neq \mathrm{NP}$, and we prove it next.
+Many researchers doubt the conjecture. Let $f$ be an injective function that is easy to compute and hard to invert, and that makes no word more than polynomially shorter. Then $f(\mathrm{SAT})$ is NP-complete, but it is not clear how to pad this set. The conjecture implies that no sparse set is NP-complete. For $\mathrm{SAT}$ has exponentially many words of length at most $n$, and $h$ makes words at most polynomially longer. This consequence is a theorem, if $\mathrm{P} \neq \mathrm{NP}$, and we prove it next.
 
 ::: check chk:npcr-isomorphism
 1. Decode $(x_1 \vee x_2) \wedge (x_1 \vee x_2) \wedge (x_5) \wedge (x_5) \wedge (\neg x_6) \wedge (x_7)$.

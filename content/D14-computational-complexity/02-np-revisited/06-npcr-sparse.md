@@ -56,8 +56,6 @@ We use induction on $l$. After the split, $u^*$ is in the list. The right end of
 Run @alg:npcr-pruning. It computes at most $2B$ labels in each round and at the end tests at most $B$ assignments. The number $B$ is polynomial in the length of $\varphi$, and so is the time for one label. If $\varphi$ is satisfiable, the last list contains $a^*$ by the lemma, and the answer is yes. If $\varphi$ is not satisfiable, no test succeeds, and the answer is no. (If $\varphi$ has no variables, test it directly.) So $\mathrm{SAT} \in \mathrm{P}$, and $\mathrm{P} = \mathrm{NP}$.
 :::
 
-Why does the algorithm keep the *left* word among equal labels, but the *right* words if there are too many? The right ends of two words with the same label lie on the same side of the border. On the yes side only the left word can contain $a^*$, and on the no side neither does. Among more than $B$ different labels some are not in $S$, and these belong to the words at the left.
-
 ::: example ex:npcr-pruning (Five variables and three labels)
 Let $\varphi = (x_1 \vee x_2) \wedge (x_1 \vee x_3) \wedge (x_1 \vee x_4 \vee x_5) \wedge (\neg x_1 \vee \neg x_3) \wedge (\neg x_4 \vee \neg x_5)$. It has eight satisfying assignments, and the leftmost is $a^* = 01101$. We invent the labels and read $a$ as a number. If $a \geq a^*$, its label is $s_j$ with $j = a \bmod 3$, and these three words are in $S$. If $a < a^*$, its label is $t_j$ with $j = a \bmod 5$, and these words are not in $S$. So $B = 3$.
 

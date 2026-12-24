@@ -15547,6 +15547,6 @@ symbols:
     concept: tfnp-class
     volume: D14
   - latex: '\mathrm{PPAD}'
-    meaning: the search problems that reduce to the other end of a directed path
+    meaning: "the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end"
     concept: tfnp-class
     volume: D14

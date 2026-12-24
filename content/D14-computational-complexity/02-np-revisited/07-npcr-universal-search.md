@@ -17,17 +17,17 @@ steps.
 This method is called [[universal-search|**universal search**]]. The factor $\log t$ is the price of the universal machine, which has a fixed number of tapes (@cor:tihi-universal).
 
 ::: proof
-*The machine $W$.* It works in stages $j = 1, 2, 3, \dots$ In stage $j$ it goes through all codes $\alpha$ of machines with $2|\alpha| \leq j$. For each of them it starts the following work from the beginning:
+*The machine $W$.* It works in stages $j = 1, 2, 3, \dots$ In stage $j$ it goes through all codes $\alpha$ of machines with $1 \leq |\alpha| \leq j / 2$. For each of them it starts the following work from the beginning:
 
 - write $\langle \alpha, \varphi \rangle$ on a tape;
-- run the universal machine $U$ on this word, with the output tape as one more simulated tape;
+- run the universal machine $U$ of @cor:tihi-universal on this word, which has the same output as the machine with the code $\alpha$;
 - if $U$ halts and the output is a word with one letter for each variable of $\varphi$, check if it satisfies $\varphi$.
 
 If the check succeeds, $W$ writes the assignment and halts. A counter on a tape of its own stops the work after $2^{j - 2|\alpha|}$ steps. Then $W$ erases the other tapes. This proves 1.
 
 *The cost of a stage.* There are $2^i$ words of length $i$. So the work in stage $j$ takes at most
 $$ \sum_{1 \leq i \leq j/2} 2^i \cdot 2^{j - 2i} = 2^j \sum_{1 \leq i \leq j/2} 2^{-i} < 2^j $$ {#eq:npcr-levin-stage}
-steps. The counter and the erasing cost a constant factor. To list the codes costs $O(j \, 2^{j/2}) = O(2^j)$ steps. So stage $j$ takes at most $C \, 2^j$ steps, and the stages $1, \dots, j$ take at most $2C \, 2^j$ steps. The constant $C$ does not depend on $\varphi$.
+steps. The counter and the erasing cost a constant factor. To list the codes and to set the counter for each of them costs $O(j \, 2^{j/2}) = O(2^j)$ steps. So stage $j$ takes at most $C \, 2^j$ steps, and the stages $1, \dots, j$ take at most $2C \, 2^j$ steps. The constant $C$ does not depend on $\varphi$.
 
 *The stage in which $A$ succeeds.* Let $\alpha$ be a code of $A$, and let $\varphi$ and $t$ be as in Part 2. The work for $\alpha$ consists of $O(|\alpha| + |\varphi|)$ steps for the input, at most $c |\alpha| + c_u (1 + t \log t)$ steps of $U$, and at most $q(|\varphi|)$ steps for the check. Together these are at most $\tau = c'_A \, (t \log t + q(|\varphi|))$ steps, if we choose $q$ with $q(n) \geq n + 1$. Let $j \geq 2 |\alpha|$ be the least number with $2^{j - 2|\alpha|} \geq \tau$. Then $2^{j - 2 |\alpha|} < 2 \tau$, and $W$ halts in stage $j$ or before. So $W$ takes at most $2C \cdot 2^j \leq 4C \cdot 4^{|\alpha|} \cdot \tau$ steps. This proves 2 with $c_A = 4C \cdot 4^{|\alpha|} \cdot c'_A$.
 
@@ -47,7 +47,7 @@ The steps that the four programs of @ex:npcr-levin get in the stages $2$ to $13$
 So if $\mathrm{P} = \mathrm{NP}$, we already have a program that solves all satisfiable formulas in polynomial time, but we do not know its polynomial $r$. On the formulas that are not satisfiable, $W$ never halts. A clock would need $r$.
 
 ::: pitfall pit:npcr-levin-constant (The constant is not small)
-The bound @eq:npcr-levin-bound hides a factor $4^{|\alpha|}$. If the best program for the usual formulas has a code of $1000$ letters, then $W$ is slower by a factor of $4^{1000} > 10^{600}$.
+The bound @eq:npcr-levin-bound hides a factor $4^{|\alpha|}$. If the best program for the usual formulas has a code of $1000$ letters, then the bound allows $W$ to be slower by a factor of $4^{1000} > 10^{600}$.
 :::
 
 The same works for each problem in $\mathrm{NP}$, with its verifier in the place of the check. The proof relativizes, if $W$ and the machines $A$ use the same oracle and we search certificates for an NP-complete set for this oracle.

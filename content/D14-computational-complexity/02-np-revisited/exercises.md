@@ -69,7 +69,7 @@ Let $A$ and $B$ be decidable sets with $A \le_p B$ and $B \not\le_p A$, where $A
 :::
 
 ::: exercise exr:npcr-clause-count {level=3}
-Write the formula for the machine $N_{3,5}$ of @ex:npcr-snapshots, with $4$ bits for the $12$ states, $2$ bits for each of the two symbols and $1$ bit for the choice. Use complete decision trees as in @lem:npcr-determined for the six kinds of conditions, and one more clause for each letter of $x$. Show that there are exactly $58\,405 n + 29\,253$ clauses. Find the number for $n = 3$.
+Write the formula for the machine $N_{3,5}$ of @ex:npcr-snapshots, with $4$ bits for the $12$ states, $2$ bits for each of the two symbols and $1$ bit for the choice. The states are: guess, the factor $3$ with the carries $0$ to $2$, the factor $5$ with the carries $0$ to $4$, wrong, yes and no. Use complete decision trees as in @lem:npcr-determined for the six kinds of conditions, and one more clause for each letter of $x$. Show that there are exactly $58\,405 n + 29\,253$ clauses. Find the number for $n = 3$.
 :::
 
 ::: exercise exr:npcr-uniform-diagonal {level=4 source=schoening1982}

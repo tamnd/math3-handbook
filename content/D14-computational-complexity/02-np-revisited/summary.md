@@ -2,12 +2,12 @@
 title: Summary
 ---
 
-- Let $T$ be time-constructible and let $N$ decide $A$ in nondeterministic time $c \, T$. For each $x$ of length $n$ there is a formula $\varphi_x$ with $O(T(n) \log T(n))$ clauses of at most three literals (@thm:npcr-short-cook-levin). Its satisfying assignments correspond one to one to the accepting paths of $N$ on $x$. If $\operatorname{bin}(T(n))$ can be computed from $\operatorname{bin}(n)$ in time polynomial in $\log T(n)$, then so can each other clause from its number.
+- Let $T$ be time-constructible and let $N$ decide $A$ in nondeterministic time $c \, T$. For each $x$ of length $n$ there is a formula $\varphi_x$ in conjunctive normal form with $O(T(n) \log T(n))$ clauses of at most three literals (@thm:npcr-short-cook-levin). Its satisfying assignments correspond one to one to the accepting paths of $N$ on $x$. It consists of a formula $\Phi_n$, which depends only on $n$, and of $n$ clauses with one literal that fix $x$. If $\operatorname{bin}(T(n))$ can be computed from $\operatorname{bin}(n)$ in time polynomial in $\log T(n)$, then the $j$-th clause of $\Phi_n$ can be computed from $\operatorname{bin}(n)$ and $\operatorname{bin}(j)$ in such a time.
 - $\mathrm{E} = \mathrm{NE}$ if and only if each tally set in $\mathrm{NP}$ is in $\mathrm{P}$ (@thm:npcr-tally).
 - If $\mathrm{P} \neq \mathrm{NP}$, some set in $\mathrm{NP}$ is neither in $\mathrm{P}$ nor NP-complete (@thm:npcr-ladner).
 - Two paddable sets that reduce to each other are isomorphic in polynomial time (@thm:npcr-berman-hartmanis). $\mathrm{SAT}$, $\mathrm{3SAT}$ and $\mathrm{CLIQUE}$ are paddable (@prop:npcr-sat-paddable).
 - If $\mathrm{P} \neq \mathrm{NP}$, no sparse set is NP-hard (@thm:npcr-mahaney).
-- One machine finds a satisfying assignment of each satisfiable $\varphi$ in at most $c_A (t \log t + q(|\varphi|))$ steps, if a machine $A$ finds one in $t \geq 2$ steps (@thm:npcr-levin-search).
+- One machine finds a satisfying assignment of each satisfiable $\varphi$ in at most $c_A (t \log t + q(|\varphi|))$ steps, if a machine $A$ finds one in $t \geq 2$ steps (@thm:npcr-levin-search). Here $q$ is a fixed polynomial, and the constant $c_A$ depends only on $A$.
 - $\mathrm{FACTOR} \in \mathrm{NP} \cap \mathrm{coNP}$ (@prop:npcr-factoring). If a problem in $\mathrm{TFNP}$ is NP-hard, then $\mathrm{NP} = \mathrm{coNP}$ (@prop:npcr-tfnp).
 
 ## Symbols
@@ -22,4 +22,4 @@ title: Summary
 | $\mathrm{Left}$, $a^*$ | the left set of $\mathrm{SAT}$, and the leftmost satisfying assignment | @sec:npcr-sparse |
 | $\mathrm{FACTOR}$ | the pairs $\langle N, d \rangle$ for which $N$ has a divisor $e$ with $1 < e \leq d$ | @sec:npcr-tfnp |
 | $\mathrm{TFNP}$ | the search problems that always have a solution of polynomial length, which can be checked in polynomial time | @sec:npcr-tfnp |
-| $\mathrm{PPAD}$ | the search problems that reduce to the other end of a directed path | @sec:npcr-tfnp |
+| $\mathrm{PPAD}$ | the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end | @sec:npcr-tfnp |

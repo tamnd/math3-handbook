@@ -51,7 +51,11 @@ func (f *CNF) Condition(vars []int, g func([]bool) bool, merge bool) {
 		f.choose(-vars[i], u, b)
 		return u
 	}
-	if root := node(0); root != yes {
+	switch root := node(0); root {
+	case yes:
+	case no:
+		f.clause() // the empty clause: g is never true
+	default:
 		f.clause(root)
 	}
 }

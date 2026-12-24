@@ -14,8 +14,8 @@ These problems are NP-complete.
 | 3-SAT: the same with three different variables in each clause | @thm:ckl-three-sat |
 | INDEPENDENT-SET, CLIQUE, VERTEX-COVER | @prop:ckl-independent-set, @cor:ckl-clique-cover |
 | Coloring with three colors | @thm:ckl-colouring |
-| Hamiltonian cycle and path, which D3 left open | @thm:ckl-hamiltonian |
-| SUBSET-SUM, KNAPSACK | @thm:ckl-subset-sum |
+| Hamiltonian cycle and path, which D3 left open | @thm:ckl-hamiltonian, @prop:ckl-undirected, @exr:ckl-ham-path |
+| SUBSET-SUM, KNAPSACK | @thm:ckl-subset-sum, @cor:ckl-knapsack-partition |
 
 The first proof writes the run of a verifier as a formula. The others are reductions from one problem to the next.
 

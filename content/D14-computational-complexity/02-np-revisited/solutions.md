@@ -136,7 +136,7 @@ The lists have at most $2(B + 1)$ words after a split, and at the end at most $B
 
 (b) Case 1 uses it. If $S \in \mathrm{P}$, then $H$ is constant from some point on, and so the map from $\varphi$ to the padded word takes polynomial time. With $h(n) = \lceil \log \log n \rceil$ the padded word has about $n^{\log \log n}$ letters. If $S_h \in \mathrm{P}$, we only get that $\mathrm{SAT}$ can be decided in time $n^{O(\log \log n)}$. This does not contradict $\mathrm{P} \neq \mathrm{NP}$, so we cannot show $S_h \notin \mathrm{P}$. Case 2 works for $h$ too, since $h$ goes to infinity.
 
-(c) First, there are $2^{n+1} - 1$ words with at most $n$ letters, and for many of them one must decide if a formula of length almost $n$ is satisfiable. So this $H$ is not computed in time polynomial in $n$, and we do not know that $S \in \mathrm{NP}$. Second, the machines $P_1, P_2, \dots$ have different polynomial time bounds, and no polynomial bounds all of them. So even one run of each $P_i$ with $i \leq H(n)$ on a word of length $n$ may take too long. The process $\Pi$ avoids both problems, because it is stopped after $n$ steps, wherever it is.
+(c) First, there are $2^{n+1} - 1$ words with at most $n$ letters, and for many of them one must decide if a formula of length almost $n$ is satisfiable. So we see no way to compute this $H$ in time polynomial in $n$, and we do not know that $S \in \mathrm{NP}$. Second, the machines $P_1, P_2, \dots$ have different polynomial time bounds, and no polynomial bounds all of them. So even one run of each $P_i$ with $i \leq H(n)$ on a word of length $n$ may take too long. The process $\Pi$ avoids both problems, because it is stopped after $n$ steps, wherever it is.
 :::
 
 ::: solution exr:npcr-incomparable

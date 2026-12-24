@@ -2,7 +2,7 @@
 title: P, NP and NP-completeness revisited
 ---
 
-Is there a number $d$ with $1 < d \leq 100$ that divides $10\,403$? You can try all of them. But a short proof of the answer no exists: $10\,403 = 101 \cdot 103$, and both factors are primes. For a number with $600$ digits, such a proof still fits on one page, although nobody knows a fast way to find it. So this question has short proofs for both answers. For the satisfiability of formulas, short proofs are known only for the answer yes. @fig:npcr-between shows where such questions lie.
+Is there a number $d$ with $1 < d \leq 100$ that divides $10\,403$? You can try all of them. But a short proof of the answer no exists: $10\,403 = 101 \cdot 103$, and both factors are primes. For a number with $600$ digits and a bound $d$ with $290$ digits, such a proof is still short, although nobody knows a fast way to find it. So this question has short proofs for both answers. For the satisfiability of formulas, short proofs are known only for the answer yes. @fig:npcr-between shows where such questions lie.
 
 ::: figure fig:npcr-between {fig=d14-npcr-between width=0.8}
 The class $\mathrm{NP}$, drawn under the assumption $\mathrm{NP} \neq \mathrm{coNP}$. Factoring and graph isomorphism are not known to be in $\mathrm{P}$ or NP-complete, and for graph isomorphism no short proofs of the answer no are known.

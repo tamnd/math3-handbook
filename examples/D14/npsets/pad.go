@@ -17,6 +17,8 @@ func Pad(f CNF, y []int) CNF {
 	return g
 }
 
+// endregion pad
+
 // Unpad finds the last clause that is written twice, one after the other, and reads y behind it.
 func Unpad(g CNF) []int {
 	for i := len(g.Clauses) - 1; i > 0; i-- {
@@ -34,8 +36,6 @@ func Unpad(g CNF) []int {
 	}
 	return nil
 }
-
-// endregion pad
 
 // Pad3 does the same for formulas in which each clause has three literals on different variables.
 func Pad3(f CNF, y []int) CNF {
