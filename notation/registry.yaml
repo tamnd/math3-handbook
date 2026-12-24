@@ -7229,8 +7229,6 @@ symbols:
         meaning: the restricted isometry constant of order k of a matrix, as \delta_k
       - scope: C6/04-filters
         meaning: 'the largest error delta_p in the passband and delta_s in the stopband of a specification'
-      - scope: F9/07-chain-conditions
-        meaning: 'the ordinal $X \cap \omega_1$ of a countable elementary submodel X, as \delta_X'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -15458,7 +15456,6 @@ symbols:
     volume: F9
   - latex: '\operatorname{Col}(\kappa, {<}\theta)'
     meaning: the Lévy collapse of all ordinals below \theta to \kappa, as \operatorname{Col}(\kappa, {<}\theta)
-    concept: levy-collapse
     volume: F9
   - latex: '\mathbb{C}_S'
     meaning: the poset of the countable closed subsets of S with a maximum, which adds a club inside S
