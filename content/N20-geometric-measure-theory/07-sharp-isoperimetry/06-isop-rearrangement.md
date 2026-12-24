@@ -2,15 +2,15 @@
 title: Rearrangement
 ---
 
-Symmetrization changes a set into a ball. For a function we do this with every superlevel set. We get a function with the same distribution of values whose graph is a round hill. The integral of $|\nabla u|^p$ becomes smaller, and this proves an old claim about drums.
+Symmetrization changes a set into a ball. For a function we do this with every superlevel set. We get a function with the same distribution of values whose graph is a round hill. The integral of $|\nabla u|^p$ does not become larger, and this proves an old claim about drums.
 
 ::: definition def:isop-rearrangement (Symmetric decreasing rearrangement)
 Let $u \colon \mathbb{R}^n \to \mathbb{R}$ be measurable with $|\{|u| > t\}| < \infty$ for all $t > 0$. The **symmetric decreasing rearrangement** of $u$ is
 $$ u^*(x) = \sup \big\{ t > 0 : |\{|u| > t\}| > \omega_n |x|^n \big\} , $$ {#eq:isop-rearrangement}
-where the supremum of the empty set is $0$.
+where the supremum of the empty set is $0$. The value $u^*(0) = \infty$ is possible.
 :::
 
-For $t \ge 0$ let $\mu(t) = |\{|u| > t\}|$, and let $r(t)$ be the radius with $\omega_n r(t)^n = \mu(t)$. The function $\mu$ decreases and is continuous from the right. So $u^*(x) > t$ holds if and only if $\mu(t) > \omega_n |x|^n$. In other words
+For $t \ge 0$ let $\mu(t) = |\{|u| > t\}|$, and let $r(t)$ be the radius with $\omega_n r(t)^n = \mu(t)$. If $\mu(0) = \infty$, then $r(0) = \infty$ and $B(0, \infty) = \mathbb{R}^n$. The function $\mu$ decreases and is continuous from the right. So $u^*(x) > t$ holds if and only if $\mu(t) > \omega_n |x|^n$. In other words
 $$ \{u^* > t\} = B(0, r(t)) \quad \text{for } t \ge 0 , \qquad |\{u^* > t\}| = |\{|u| > t\}| . $$ {#eq:isop-balls}
 By the layer-cake formula $\int u^{*p} = \int |u|^p$ for $1 \le p < \infty$. We have $\lVert u^* - w^* \rVert_p \le \lVert u - w \rVert_p$ too, by @exr:isop-lp. @fig:isop-rearrangement shows an example.
 

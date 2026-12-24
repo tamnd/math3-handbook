@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.56pt" height="122.58pt" viewBox="0 0 352.56 122.58">
 <!-- figure n20-isop-wulff from figs/N20/n20-isop-wulff.py, function draw; fig:isop-wulff -->
-<metadata id="m3-figure">{"name": "n20-isop-wulff", "source": "figs/N20/n20-isop-wulff.py", "function": "draw", "labels": ["fig:isop-wulff"], "sha256": "4f6a64ed254ad764060fa6ad5dc5b27e8634ba3311fdce2ca8105878b0d62579"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-wulff", "source": "figs/N20/n20-isop-wulff.py", "function": "draw", "labels": ["fig:isop-wulff"], "sha256": "e32e7bf50c5333eb32c3e12e7720dc27b9941a6a458614a1ffeb39dc44298e90", "alt": "Three pictures with an outer curve and a shaded shape inside. In (a) the outer curve consists of four arcs that meet at the middle of each side of the shape and pass through its corners. The shape is a square with horizontal and vertical sides. In (b) the outer curve has four lobes on the axes, and the shape is a square on its corner. In (c) the outer curve has four long lobes on the axes. The shape is like a square on its corner with slightly bent sides, and its corners end inside the lobes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

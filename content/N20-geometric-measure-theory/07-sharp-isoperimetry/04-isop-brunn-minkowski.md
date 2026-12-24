@@ -58,7 +58,7 @@ where $0 \cdot \infty = 0$. Then
 $$ \int h \, dx \ge \Big( \int f \, dx \Big)^{1 - \lambda} \Big( \int g \, dx \Big)^\lambda . $$ {#eq:isop-prekopa-leindler}
 :::
 
-This is the **Prékopa-Leindler inequality**. The functions $1_A$, $1_B$ and $1_C$ give back the inequality for sets.
+This is the **Prékopa-Leindler inequality**. The functions $1_A$, $1_B$ and $1_C$ give back $|C| \ge |A|^{1 - \lambda} |B|^\lambda$.
 
 ::: proof
 *Dimension 1.* If $f = 0$ or $g = 0$ everywhere, then the right side is $0$. Otherwise replace $f$ and $g$ by $\min(f, m)$ and $\min(g, m)$. The condition still holds, and by monotone convergence it is enough to treat these functions. Now divide $f$ and $g$ by their suprema $\alpha$ and $\beta$, and $h$ by $\alpha^{1 - \lambda} \beta^\lambda$. The condition and the claim do not change. So let $\sup f = \sup g = 1$. For $0 < t < 1$ the sets $\{f > t\}$ and $\{g > t\}$ are not empty, and by @eq:isop-pl-condition

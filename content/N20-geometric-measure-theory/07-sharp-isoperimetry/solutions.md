@@ -69,7 +69,7 @@ We have $\sqrt{ab} \le \frac{a + b}{2} = \frac L4$, so $A = ab \le \frac{L^2}{16
 :::
 
 ::: solution exr:isop-parallelogram
-The section at the height $y \in (0, h)$ is an interval of length $b$. So the new set is the rectangle $\{ |x| < \frac b2, \ 0 < y < h \}$, up to a null set. The perimeter falls from $2b + 2h\sqrt{1 + s^2}$ to $2b + 2h$. The sections were intervals already, so the last condition in @thm:isop-steiner is not enough for equality.
+The section at the height $y \in (0, h)$ is an interval of length $b$. So the new set is the rectangle $\{ |x| < \frac b2, \ 0 < y < h \}$, up to a null set. If $s \ne 0$, then the perimeter falls from $2b + 2h\sqrt{1 + s^2}$ to $2b + 2h$. The sections were intervals already. So the last condition in @thm:isop-steiner is not enough for equality.
 :::
 
 ::: solution exr:isop-segments
@@ -162,7 +162,7 @@ Let $I_i = \int_{\Gamma_i} X \cdot N_i \, ds$. By @eq:isop-volume-variation the 
 
 *The corners.* Now the integrals on both sides are equal for every $X$. What remains is $X(q) \cdot \sum_i \tau_i(q) - X(p) \cdot \sum_i \tau_i(p) = 0$ for all $X$. So $\sum_i \tau_i(p) = 0$ and $\sum_i \tau_i(q) = 0$. From $|\tau_1 + \tau_2|^2 = |\tau_3|^2 = 1$ we get $\tau_1 \cdot \tau_2 = -\frac12$, and the same for the other pairs. So all angles are $120°$.
 
-*The radii.* The radii are $r_i = \frac{1}{|k_i|}$. Three numbers with the sum $0$ have one whose absolute value is the sum of the other two. In a double bubble with $r_1 \le r_2$ the outer arcs bend to opposite sides, so $k_1$ and $k_2$ have opposite signs. Hence $|k_3| = |k_1| - |k_2|$. This is @eq:isop-bubble-radii.
+*The radii.* The radii are $r_i = \frac{1}{|k_i|}$. Three numbers with the sum $0$ have one whose absolute value is the sum of the other two. At $p$ let the wall make the angle $\theta$ with the segment from $p$ to $q$. The outer arcs make the angles $\theta + 120°$ and $\theta - 120°$. All three are between $-180°$ and $180°$, so $|\theta| < 60°$, and the outer angles have opposite signs. An arc of a circle that starts to the left of the segment bends to the right, and the other way round. So $k_1$ and $k_2$ have opposite signs. Let $r_1 \le r_2$. Then $|k_3| = |k_1| - |k_2|$. This is @eq:isop-bubble-radii.
 :::
 
 ::: solution exr:isop-lean

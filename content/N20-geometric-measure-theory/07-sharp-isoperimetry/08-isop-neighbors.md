@@ -48,7 +48,7 @@ Let $0 < |E| < \infty$. Suppose that $P(E)$ is only a little larger than the per
 $$ \delta(E) = \frac{P(E)}{P(B)} - 1 , \qquad \alpha(E) = \inf_{x \in \mathbb{R}^n} \frac{|E \Delta (x + B)|}{|B|} . $$ {#eq:isop-deficit}
 Fusco, Maggi and Pratelli proved that there is a constant $C(n)$ with
 $$ \alpha(E)^2 \le C(n) \, \delta(E) \qquad \text{for all measurable } E \text{ with } 0 < |E| < \infty $$ {#eq:isop-quantitative}
-[@fuscomaggipratelli2008]. A second proof uses the maps of Section 7.3 in the form of optimal transport, and it works for $P_f$ too [@figallimaggipratelli2010]. The exponent $2$ is the best one. Ellipses with the semiaxes $e^s$ and $e^{-s}$ show why: $\delta \approx \frac34 s^2$ for small $s$, and the difference to the unit disc has the area $\approx 4s$. @exr:isop-fuglede proves an estimate of this form for plane sets near the disc, after Fuglede [@fuglede1989].
+[@fuscomaggipratelli2008]. A second proof replaces the Knothe map by the Brenier map of optimal transport, and it works for $P_f$ too [@figallimaggipratelli2010]. The exponent $2$ is the best one. Ellipses with the semiaxes $e^s$ and $e^{-s}$ show why: $\delta \approx \frac34 s^2$ for small $s$, and the difference to the unit disc has the area $\approx 4s$. @exr:isop-fuglede proves an estimate of this form for plane sets near the disc, after Fuglede [@fuglede1989].
 
 ## Several regions
 

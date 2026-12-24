@@ -2,7 +2,7 @@
 title: The theorem
 ---
 
-Gromov found a proof that needs a map from the set to the ball and the divergence theorem, see Section 5.1 of [@fusco2015]. The map is the one that Knothe used for convex bodies in 1957 [@knothe1957].
+Gromov found a proof that needs a map from the set to the ball and the divergence theorem. The map is the one that Knothe used for convex bodies in 1957 [@knothe1957]. Section 5.1 of [@fusco2015] gives a variant with another map.
 
 Here is the idea. Let $T$ map $E$ to the unit ball such that all volumes are multiplied by the same number, $\det DT = \frac{\omega_n}{|E|}$. Suppose that $DT$ is triangular with positive entries on the diagonal. The divergence is the sum of these entries and the determinant is their product. So the inequality of the means gives $\operatorname{div} T \ge n (\det DT)^{1/n}$. Because $|T| \le 1$, the divergence theorem gives
 $$ P(E) \ge \int_{\partial^*E} T \cdot \nu_E \, d\mathcal{H}^{n-1} = \int_E \operatorname{div} T \, dx \ge n \Big( \frac{\omega_n}{|E|} \Big)^{1/n} |E| = n \omega_n^{1/n} |E|^{(n-1)/n} . $$ {#eq:isop-formal}
@@ -13,7 +13,7 @@ The middle step is a gap: the triangular map of a set need not be continuous. We
 ::: definition def:isop-knothe (Knothe map)
 Let $f$ be a probability density on $\mathbb{R}^n$, and let $f_k(x_1, \dots, x_k)$ be its integral over the variables $x_{k+1}, \dots, x_n$. So $f_n = f$, and we set $f_0 = 1$. Where $f_{k-1} > 0$ let
 $$ S_k(x) = \frac{1}{f_{k-1}(x_1, \dots, x_{k-1})} \int_{-\infty}^{x_k} f_k(x_1, \dots, x_{k-1}, s) \, ds , \qquad S_f = (S_1, \dots, S_n) . $$ {#eq:isop-knothe}
-If $g$ is a second density, then the **Knothe map** from $f$ to $g$ is the map $T$ with $S_g \circ T = S_f$, if there is exactly one.
+If $g$ is a second density, then the **Knothe map** from $f$ to $g$ is the map $T$ on $\{f > 0\}$ with $S_g \circ T = S_f$, if there is exactly one.
 :::
 
 The number $S_k$ depends only on $x_1, \dots, x_k$. It is the part of the mass to the left of $x_k$ on the line on which $x_1, \dots, x_{k-1}$ are fixed.
@@ -108,7 +108,7 @@ A convex set of positive measure is not contained in a hyperplane, so it has int
 $$ K = \{ (z, t) : z \in D, \ a(z) < t < b(z) \} , $$ {#eq:isop-two-functions}
 where $a$ is convex and $b$ is concave. They are bounded. A convex function with $|a| \le m$ has at most the slope $\frac{2m}{r}$ at points whose distance from $\partial D$ is more than $r$, since we can extend a chord by the length $r$. So $a$ and $b$ are locally Lipschitz. Let $v = b - a$ on $D$ and $v = 0$ elsewhere.
 
-By @exr:fper-graph for the two graphs, $P(K; D \times \mathbb{R}) = \int_D \big( \sqrt{1 + |\nabla a|^2} + \sqrt{1 + |\nabla b|^2} \big) \, dz$. By @lem:isop-sections $P(K; W \times \mathbb{R}) \ge |Dv|(\partial D)$ for each open $W \supset \partial D$. If these sets $W$ decrease to $\partial D$, then we get $P(K; \partial D \times \mathbb{R}) \ge |Dv|(\partial D)$. Part 2 of the lemma gives a bound for $K^s$. The boundary $\partial D$ is a null set, and on $D$ the measure $Dv$ has the density $\nabla v$. So
+Let $D'$ be an open convex set with compact closure in $D$. There $a$ and $b$ are Lipschitz, and we can use @exr:fper-graph near each of the two graphs. Now let $D'$ increase to $D$. We get $P(K; D \times \mathbb{R}) = \int_D \big( \sqrt{1 + |\nabla a|^2} + \sqrt{1 + |\nabla b|^2} \big) \, dz$. By @lem:isop-sections $P(K; W \times \mathbb{R}) \ge |Dv|(\partial D)$ for each open $W \supset \partial D$. If these sets $W$ decrease to $\partial D$, then we get $P(K; \partial D \times \mathbb{R}) \ge |Dv|(\partial D)$. Part 2 of the lemma gives a bound for $K^s$. The boundary $\partial D$ is a null set, and on $D$ the measure $Dv$ has the density $\nabla v$. So
 $$ P(K^s) \le \int_D \sqrt{4 + |\nabla v|^2} \, dz + |Dv|(\partial D) . $$
 Since $P(K^s) = P(K)$, we find
 $$ \int_D \Big( \sqrt{1 + |\nabla a|^2} + \sqrt{1 + |\nabla b|^2} - \sqrt{4 + |\nabla b - \nabla a|^2} \Big) \, dz \le 0 . $$ {#eq:isop-strict}

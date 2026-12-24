@@ -22,7 +22,7 @@ $$ |D|u||(\mathbb{R}^n) \le \int_0^\infty P(\{u > t\}) \, dt + \int_0^\infty P(\
 So @eq:isop-sobolev for $|u|$ gives it for $u$. The case $u = 1_B$ is the case of equality in @thm:isop-inequality.
 :::
 
-The two inequalities are equivalent. We proved the one for functions from the one for sets. If we put $u = 1_E$ into @eq:isop-sobolev, then we get the one for sets back. The proof of Section 7.3 made the same step in the other direction: @prop:isop-functions is @eq:isop-sobolev for functions in $C_c^1(\mathbb{R}^n)$.
+The two inequalities are equivalent. We proved the one for functions from the one for sets. If we put $u = 1_E$ into @eq:isop-sobolev, then we get the one for sets back. The proof of Section 7.3 made the same step in the other direction: @prop:isop-functions is @eq:isop-sobolev for nonnegative functions in $C_c^1(\mathbb{R}^n)$.
 
 | $n$ | $2$ | $3$ | $4$ |
 | --- | --- | --- | --- |
