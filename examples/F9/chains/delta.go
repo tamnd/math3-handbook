@@ -119,33 +119,44 @@ func Largest(family [][]int) System {
 			root := Meet(family[i], family[j])
 			if key := fmt.Sprint(root); !seen[key] {
 				seen[key] = true
-				extend(family, System{Root: root}, 0, &best)
+				if s := WithRoot(family, root); len(s.Members) > len(best.Members) {
+					best = s
+				}
 			}
 		}
 	}
 	return best
 }
 
-// extend adds the sets from number k on to s in all possible ways, and keeps the largest system in best.
-func extend(family [][]int, s System, k int, best *System) {
-	if len(s.Members) > len(best.Members) {
-		*best = System{Members: slices.Clone(s.Members), Root: s.Root}
-	}
-	for i := k; i < len(family) && len(s.Members)+len(family)-i > len(best.Members); i++ {
-		if len(Meet(family[i], s.Root)) < len(s.Root) {
-			continue
+// WithRoot finds a largest Δ-system with the given root.
+func WithRoot(family [][]int, root []int) System {
+	best := System{Root: root}
+	var grow func(members, free []int)
+	grow = func(members, free []int) { // free has the sets that meet each member in the root
+		if len(members) > len(best.Members) {
+			best.Members = slices.Clone(members)
 		}
-		fits := true
-		for _, j := range s.Members {
-			if len(Meet(family[i], family[j])) != len(s.Root) {
-				fits = false
-				break
+		for k, i := range free {
+			if len(members)+len(free)-k <= len(best.Members) {
+				return
 			}
-		}
-		if fits {
-			extend(family, System{Members: append(slices.Clone(s.Members), i), Root: s.Root}, i+1, best)
+			var rest []int
+			for _, j := range free[k+1:] {
+				if slices.Equal(Meet(family[i], family[j]), root) {
+					rest = append(rest, j)
+				}
+			}
+			grow(append(members, i), rest)
 		}
 	}
+	var free []int
+	for i, a := range family {
+		if slices.Equal(Meet(a, root), root) {
+			free = append(free, i)
+		}
+	}
+	grow(nil, free)
+	return best
 }
 
 // Subsets lists the subsets of {0, ..., n-1} with k elements, in the order of their elements.

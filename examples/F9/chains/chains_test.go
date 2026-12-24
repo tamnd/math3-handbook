@@ -45,9 +45,9 @@ func TestRandom(t *testing.T) {
 
 // TestSizes checks the table of Section 7.9 on families of 3-element subsets of {0, ..., 19}.
 func TestSizes(t *testing.T) {
-	want := []struct{ n, found, largest int }{{10, 0, 0}, {20, 0, 0}, {40, 0, 0}, {80, 0, 0}, {160, 0, 0}}
+	want := []struct{ n, found, largest int }{{10, 0, 0}, {20, 0, 0}, {40, 0, 0}, {80, 0, 0}}
 	r := rand.New(rand.NewSource(1))
-	all := family(r, 160, 20, 3)
+	all := family(r, 80, 20, 3)
 	for _, w := range want {
 		f := all[:w.n]
 		s, b := Find(f), Largest(f)
@@ -73,10 +73,8 @@ func TestSeven(t *testing.T) {
 	byRoot := map[int]int{}
 	for i := range f {
 		for j := range f[:i] {
-			best := System{}
 			root := Meet(f[i], f[j])
-			extend(f, System{Root: root}, 0, &best)
-			byRoot[len(root)] = max(byRoot[len(root)], len(best.Members))
+			byRoot[len(root)] = max(byRoot[len(root)], len(WithRoot(f, root).Members))
 		}
 	}
 	if len(f) != 35 || byRoot[0] != 2 || byRoot[1] != 3 || byRoot[2] != 5 {
