@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D4-probabilistic-method/09-janson/summary.md
-source_hash: "64e1d869"
+source_hash: "c812647d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $i \sim j$ | hai tập B_i và B_j giao nhau, với i ≠ j | @sec:jsn-opening |
-| $\mu$ | tổng các xác suất của các biến cố A_i | @sec:jsn-opening |
-| $\Delta$ | tổng của P(A_i và A_j) trên các cặp có thứ tự với i ∼ j | @sec:jsn-opening |
-| $S_r$ | trung bình của hệ số nhị thức X chọn r | @sec:jsn-poisson |
-| $\omega(G)$ | số clique của một đồ thị G | @sec:jsn-clique |
-| $\alpha(G)$ | số độc lập của một đồ thị G | @sec:jsn-clique |
-| $\chi(G)$ | sắc số của một đồ thị G | @sec:jsn-chromatic |
+| $i \sim j$ | hai tập $B_i$ và $B_j$ giao nhau, với $i \ne j$ | @sec:jsn-opening |
+| $\mu$ | tổng các xác suất của các biến cố $A_i$ | @sec:jsn-opening |
+| $\Delta$ | tổng của $\mathbb{P}(A_i \cap A_j)$ trên các cặp có thứ tự với $i \sim j$ | @sec:jsn-opening |
+| $S_r$ | trung bình của hệ số nhị thức $X$ chọn $r$ | @sec:jsn-poisson |
+| $\omega(G)$ | số clique của một đồ thị $G$ | @sec:jsn-clique |
+| $\alpha(G)$ | số độc lập của một đồ thị $G$ | @sec:jsn-clique |
+| $\chi(G)$ | sắc số của một đồ thị $G$ | @sec:jsn-chromatic |

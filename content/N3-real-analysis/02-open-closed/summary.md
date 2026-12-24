@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $x_n \to x$ | the sequence x_n converges to x in a metric space, d(x_n, x) tends to 0 | @sec:mtop-convergence |
-| $\operatorname{int} A$ | the interior of a set A of a metric space, the set of the centres of balls inside A | @sec:mtop-closure |
-| $\overline{A}$ | the closure of a set A of a metric space, the set of the points at distance 0 from A | @sec:mtop-closure |
-| $\partial A$ | the boundary of a set A of a metric space, the closure of A without its interior | @sec:mtop-closure |
-| $B_Y(y, r)$ | the open ball of radius r about a point y of a subspace Y, the trace on Y of the ball of X | @sec:mtop-subspaces |
+| $x_n \to x$ | the sequence $x_n$ converges to $x$ in a metric space, $d(x_n, x)$ tends to 0 | @sec:mtop-convergence |
+| $\operatorname{int} A$ | the interior of a set $A$ of a metric space, the set of the centres of balls inside $A$ | @sec:mtop-closure |
+| $\overline{A}$ | the closure of a set $A$ of a metric space, the set of the points at distance 0 from $A$ | @sec:mtop-closure |
+| $\partial A$ | the boundary of a set $A$ of a metric space, the closure of $A$ without its interior | @sec:mtop-closure |
+| $B_Y(y, r)$ | the open ball of radius $r$ about a point $y$ of a subspace $Y$, the trace on $Y$ of the ball of $X$ | @sec:mtop-subspaces |

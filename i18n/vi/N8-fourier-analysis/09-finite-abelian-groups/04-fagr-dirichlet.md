@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng Dirichlet"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/04-fagr-dirichlet.md
-source_hash: "d70913db"
+source_hash: "2d5b1686"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các lũy thừa của $2$ modulo $5$ là $2^0 = 1$, $2^1 = 2$, $2^2 = 4$, $2^3 
 Bốn đặc trưng Dirichlet modulo $5$ tại $n = 0, \dots, 9$, được dựng từ phần tử sinh $2$ của $(\mathbb{Z}/5\mathbb{Z})^\times$, mà các lũy thừa của nó là mọi phần tử khả nghịch. Các giá trị bằng nhau có cùng màu, và các giá trị tại các bội của $5$ bằng $0$. Mẫu này lặp lại sau năm cột.
 :::
 
-::: proposition prop:fagr-progression (Một lớp đồng dư là một tổng các đặc trưng)
+::: proposition prop:fagr-progression (Một lớp đồng dư là một tổ hợp tuyến tính các đặc trưng)
 Cho $\gcd(a, q) = 1$. Với mỗi số nguyên $n$
 $$ \frac{1}{\varphi(q)} \sum_{\chi} \overline{\chi(a)} \, \chi(n) = \begin{cases} 1 & \text{nếu } n \equiv a \pmod q , \\ 0 & \text{nếu không,} \end{cases} $$ {#eq:fagr-progression}
 trong đó $\chi$ chạy qua $\varphi(q)$ đặc trưng Dirichlet modulo $q$.

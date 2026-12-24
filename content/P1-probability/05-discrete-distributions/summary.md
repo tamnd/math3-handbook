@@ -15,9 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Ber}(p)$ | the Bernoulli distribution with the success probability p | @sec:dl-binomial |
-| $\operatorname{Bin}(n, p)$ | the binomial distribution of the number of successes in n independent trials | @sec:dl-binomial |
+| $\operatorname{Ber}(p)$ | the Bernoulli distribution with the success probability $p$ | @sec:dl-binomial |
+| $\operatorname{Bin}(n, p)$ | the binomial distribution of the number of successes in $n$ independent trials | @sec:dl-binomial |
 | $\operatorname{Geom}(p)$ | the geometric distribution of the trial of the first success | @sec:dl-geometric |
-| $\operatorname{NegBin}(r, p)$ | the negative binomial distribution of the trial of the r-th success | @sec:dl-geometric |
-| $\operatorname{Hyp}(N, K, n)$ | the hypergeometric distribution of the number of red balls in n draws without replacement | @sec:dl-hypergeometric |
-| $\operatorname{Poisson}(\lambda)$ | the Poisson distribution with the mean lambda | @sec:dl-poisson |
+| $\operatorname{NegBin}(r, p)$ | the negative binomial distribution of the trial of the $r$-th success | @sec:dl-geometric |
+| $\operatorname{Hyp}(N, K, n)$ | the hypergeometric distribution of the number of red balls in $n$ draws without replacement | @sec:dl-hypergeometric |
+| $\operatorname{Poisson}(\lambda)$ | the Poisson distribution with the mean $\lambda$ | @sec:dl-poisson |

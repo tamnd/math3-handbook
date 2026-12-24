@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $H_0^1$ | the space of the absolutely continuous functions f on [0, 1] with f' in L^2 and f(0) = f(1) = 0, with the inner product of the derivatives | @sec:hilb-examples |
-| $M^\perp$ | the orthogonal complement of a subspace M, the set of the vectors orthogonal to each vector of M | @sec:hilb-projection |
-| $P_M$ | the orthogonal projection onto a closed subspace M, which maps x to its nearest point in M | @sec:hilb-projection |
-| $P_n$ | the Legendre polynomial of degree n, with P_n(1) = 1 | @sec:hilb-orthonormal |
-| $\psi_{j,k}$ | the Haar function of level j and position k, equal to 2^{j/2} and -2^{j/2} on the two halves of [k 2^{-j}, (k + 1) 2^{-j}) | @sec:hilb-fourier |
+| $H_0^1$ | the space of the absolutely continuous functions $f$ on $[0, 1]$ with $f' \in L^2$ and $f(0) = f(1) = 0$, with the inner product of the derivatives | @sec:hilb-examples |
+| $M^\perp$ | the orthogonal complement of a subspace $M$, the set of the vectors orthogonal to each vector of $M$ | @sec:hilb-projection |
+| $P_M$ | the orthogonal projection onto a closed subspace $M$, which maps $x$ to its nearest point in $M$ | @sec:hilb-projection |
+| $P_n$ | the Legendre polynomial of degree $n$, with $P_n(1) = 1$ | @sec:hilb-orthonormal |
+| $\psi_{j,k}$ | the Haar function of level $j$ and position $k$, equal to $2^{j/2}$ and $-2^{j/2}$ on the two halves of $[k 2^{-j}, (k + 1) 2^{-j})$ | @sec:hilb-fourier |

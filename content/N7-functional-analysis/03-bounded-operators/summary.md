@@ -14,13 +14,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $B(X, Y)$ | the space of the bounded linear maps from X to Y, with the operator norm; B(X) = B(X, X) | @sec:bop-examples |
-| $T_k$ | the integral operator with the kernel k | @sec:bop-examples |
-| $V$ | the Volterra operator, Vf(x) = the integral of f from 0 to x | @sec:bop-examples |
-| $K$ | the operator of the string on L^2[0, 1], with the kernel min(x, y) - xy | @sec:bop-examples |
+| $B(X, Y)$ | the space of the bounded linear maps from $X$ to $Y$, with the operator norm; $B(X) = B(X, X)$ | @sec:bop-examples |
+| $T_k$ | the integral operator with the kernel $k$ | @sec:bop-examples |
+| $V$ | the Volterra operator, $V f(x)$ is the integral of $f$ from 0 to $x$ | @sec:bop-examples |
+| $K$ | the operator of the string on $L^2[0, 1]$, with the kernel $\min(x, y) - xy$ | @sec:bop-examples |
 | $S$ | the right shift on a sequence space | @sec:bop-examples |
-| $S^*$ | the left shift on a sequence space, the adjoint of the right shift S | @sec:bop-examples |
-| $M_g$ | the multiplication operator f ↦ gf on L^2[0, 1]; M is M_g for g(x) = x | @sec:bop-examples |
-| $X^*$ | the dual of a normed space X, the space of its bounded linear functionals | @sec:bop-dual |
-| $\varphi_b$ | the functional x ↦ the sum of b_k x_k on a sequence space | @sec:bop-dual |
-| $X \cong Y$ | X and Y are isometrically isomorphic | @sec:bop-isometry |
+| $S^*$ | the left shift on a sequence space, the adjoint of the right shift $S$ | @sec:bop-examples |
+| $M_g$ | the multiplication operator $f \mapsto gf$ on $L^2[0, 1]$; $M$ is $M_g$ for $g(x) = x$ | @sec:bop-examples |
+| $X^*$ | the dual of a normed space $X$, the space of its bounded linear functionals | @sec:bop-dual |
+| $\varphi_b$ | the functional $x \mapsto \sum_k b_k x_k$ on a sequence space | @sec:bop-dual |
+| $X \cong Y$ | $X$ and $Y$ are isometrically isomorphic | @sec:bop-isometry |

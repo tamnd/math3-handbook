@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/05-haar-measure/solutions.md
-source_hash: "0186e7c5"
+source_hash: "ef843769"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lhaa-existence
-1. Trong hai lần đổi thứ tự các tích phân, và ở chỗ $D$ là một hàm Borel. Mỗi lần, @thm:fub-tonelli cần các độ đo σ-hữu hạn.
+1. Trong hai lần đổi thứ tự các tích phân, và ở chỗ ta chứng minh rằng $D$ là một hàm Borel. Mỗi lần, @thm:fub-tonelli cần các độ đo σ-hữu hạn.
 2. Dạng $a^{-1}da \wedge a^{-1}db$. Cả hai nhân tử bất biến trái.
 3. Với $h \in H$ và một tập Borel $A \subseteq H$, ta có $hA \subseteq H$ và $\mu_G(hA) = \mu_G(A)$. Các tập con compact của $H$ có độ đo hữu hạn, và $\mu_G(H) > 0$ vì $H$ mở và khác rỗng.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/solutions.md
-source_hash: "d391d190"
+source_hash: "3546034c"
 translator: agent
 reviewed_by: ""
 ---

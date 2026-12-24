@@ -15,9 +15,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\prod_i X_i$ | the product of the spaces $X_i$ | @sec:spq-products |
-| $X/{\sim}$ | the quotient of X by the relation $\sim$ | @sec:spq-quotients |
-| $X/A$ | X with the subset A collapsed to a point | @sec:spq-quotients |
-| $X \vee Y$ | the wedge sum of X and Y | @sec:spq-gluing |
-| $X \sqcup Y$ | the disjoint union of X and Y | @sec:spq-gluing |
-| $X/G$ | the orbit space of a group G acting on X | @sec:spq-groups |
-| $\mathbb{R}P^n$ | the real projective space of dimension n | @sec:spq-groups |
+| $X/{\sim}$ | the quotient of $X$ by the relation $\sim$ | @sec:spq-quotients |
+| $X/A$ | $X$ with the subset $A$ collapsed to a point | @sec:spq-quotients |
+| $X \vee Y$ | the wedge sum of $X$ and $Y$ | @sec:spq-gluing |
+| $X \sqcup Y$ | the disjoint union of $X$ and $Y$ | @sec:spq-gluing |
+| $X/G$ | the orbit space of a group $G$ acting on $X$ | @sec:spq-groups |
+| $\mathbb{R}P^n$ | the real projective space of dimension $n$ | @sec:spq-groups |

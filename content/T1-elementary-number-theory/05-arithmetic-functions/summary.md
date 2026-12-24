@@ -12,12 +12,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\tau(n)$ | the number of the positive divisors of n | @sec:arf-functions |
-| $\sigma(n)$ | the sum of the positive divisors of n | @sec:arf-functions |
-| $\sigma_k(n)$ | the sum of the k-th powers of the positive divisors of n | @sec:arf-functions |
-| $\omega(n)$ | the number of the distinct prime factors of n | @sec:arf-functions |
-| $\Omega(n)$ | the number of the prime factors of n, counted with their multiplicity | @sec:arf-functions |
-| $\mu(n)$ | the Möbius function, 0 when a square greater than 1 divides n and (-1)^k when n is a product of k distinct primes | @sec:arf-functions |
-| $\lambda(n)$ | the Liouville function (-1)^Omega(n) | @sec:arf-functions |
-| $\Lambda(n)$ | the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise | @sec:arf-functions |
-| $f * g$ | the Dirichlet convolution of two arithmetic functions, the sum of f(d) g(n/d) over the divisors d of n | @sec:arf-convolution |
+| $\tau(n)$ | the number of the positive divisors of $n$ | @sec:arf-functions |
+| $\sigma(n)$ | the sum of the positive divisors of $n$ | @sec:arf-functions |
+| $\sigma_k(n)$ | the sum of the $k$-th powers of the positive divisors of $n$ | @sec:arf-functions |
+| $\omega(n)$ | the number of the distinct prime factors of $n$ | @sec:arf-functions |
+| $\Omega(n)$ | the number of the prime factors of $n$, counted with their multiplicity | @sec:arf-functions |
+| $\mu(n)$ | the Möbius function, 0 when a square greater than 1 divides $n$ and $(-1)^k$ when $n$ is a product of $k$ distinct primes | @sec:arf-functions |
+| $\lambda(n)$ | the Liouville function $(-1)^{\Omega(n)}$ | @sec:arf-functions |
+| $\Lambda(n)$ | the von Mangoldt function, $\log p$ when $n$ is a power of a prime $p$ and 0 otherwise | @sec:arf-functions |
+| $f * g$ | the Dirichlet convolution of two arithmetic functions, the sum of $f(d) g(n/d)$ over the divisors $d$ of $n$ | @sec:arf-convolution |

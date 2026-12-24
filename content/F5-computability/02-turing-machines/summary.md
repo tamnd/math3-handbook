@@ -12,5 +12,5 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\sqcup$ | the blank symbol of a tape | @sec:turm-machine |
-| $\Sigma(n)$ | the most ones that a machine with n states leaves on halting | @sec:turm-busy-beaver |
-| $S(n)$ | the most steps that a machine with n states takes before halting | @sec:turm-busy-beaver |
+| $\Sigma(n)$ | the most ones that a machine with $n$ states leaves on halting | @sec:turm-busy-beaver |
+| $S(n)$ | the most steps that a machine with $n$ states takes before halting | @sec:turm-busy-beaver |

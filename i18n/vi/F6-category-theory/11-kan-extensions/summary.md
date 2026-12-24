@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/11-kan-extensions/summary.md
-source_hash: "4d43adc8"
+source_hash: "fa2934b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,12 +19,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $G \times_H X$ | G-tập cảm sinh của một H-tập X, các cặp (g, x) lấy thương theo (g h, x) ~ (g, h x) | @sec:kan-induced |
-| $\operatorname{Hom}_H(G, X)$ | G-tập đối cảm sinh của một H-tập X, các ánh xạ phi từ G tới X với phi(h g) = h phi(g) | @sec:kan-induced |
-| $\operatorname{Lan}_{K} F$ | mở rộng Kan trái của một hàm tử F dọc theo một hàm tử K | @sec:kan-definition |
-| $\operatorname{Ran}_{K} F$ | mở rộng Kan phải của một hàm tử F dọc theo một hàm tử K | @sec:kan-definition |
-| $K^\ast$ | phép thu hẹp dọc theo một hàm tử K, tức hàm tử gửi S tới S K giữa các phạm trù hàm tử | @sec:kan-definition |
-| $(K \downarrow d)$ | phạm trù dấu phẩy của các cặp (c, a) với a là một cấu xạ từ K(c) tới d | @sec:kan-pointwise |
-| $(d \downarrow K)$ | phạm trù dấu phẩy của các cặp (c, a) với a là một cấu xạ từ d tới K(c) | @sec:kan-pointwise |
-| $\int^{c} H(c, c)$ | đối mút của một hàm tử H trên tích của phạm trù đối của C với C | @sec:kan-coends |
-| $\int_{c} H(c, c)$ | mút của một hàm tử H trên tích của phạm trù đối của C với C | @sec:kan-coends |
+| $G \times_H X$ | $G$-tập cảm sinh của một $H$-tập $X$, các cặp $(g, x)$ lấy thương theo $(g h, x) \sim (g, h x)$ | @sec:kan-induced |
+| $\operatorname{Hom}_H(G, X)$ | $G$-tập đối cảm sinh của một $H$-tập $X$, các ánh xạ $\varphi$ từ $G$ tới $X$ với $\varphi(h g) = h \varphi(g)$ | @sec:kan-induced |
+| $\operatorname{Lan}_{K} F$ | mở rộng Kan trái của một hàm tử $F$ dọc theo một hàm tử $K$ | @sec:kan-definition |
+| $\operatorname{Ran}_{K} F$ | mở rộng Kan phải của một hàm tử $F$ dọc theo một hàm tử $K$ | @sec:kan-definition |
+| $K^\ast$ | phép thu hẹp dọc theo một hàm tử $K$, tức hàm tử $S \mapsto S K$ giữa các phạm trù hàm tử | @sec:kan-definition |
+| $(K \downarrow d)$ | phạm trù dấu phẩy của các cặp $(c, a)$ với $a$ là một cấu xạ từ $K(c)$ tới $d$ | @sec:kan-pointwise |
+| $(d \downarrow K)$ | phạm trù dấu phẩy của các cặp $(c, a)$ với $a$ là một cấu xạ từ $d$ tới $K(c)$ | @sec:kan-pointwise |
+| $\int^{c} H(c, c)$ | đối mút của một hàm tử $H$ trên tích của phạm trù đối của $\mathcal{C}$ với $\mathcal{C}$ | @sec:kan-coends |
+| $\int_{c} H(c, c)$ | mút của một hàm tử $H$ trên tích của phạm trù đối của $\mathcal{C}$ với $\mathcal{C}$ | @sec:kan-coends |

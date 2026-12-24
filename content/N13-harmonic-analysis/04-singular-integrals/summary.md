@@ -19,4 +19,4 @@ title: Summary
 | $T_\varepsilon$, $T_{\varepsilon,R}$ | the truncated integrals | @sec:hcz-main |
 | $S^{n-1}$ | the unit sphere | @sec:hcz-homogeneous |
 | $R_j$ | the Riesz transforms | @sec:hcz-riesz |
-| $T^* f$ | the maximal truncation of T | @sec:hcz-truncations |
+| $T^* f$ | the maximal truncation of $T$ | @sec:hcz-truncations |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/summary.md
-source_hash: "13ffcb70"
+source_hash: "e169b43f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,15 +19,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $J_m$ | hàm Bessel cấp nguyên m | @sec:psv-disc |
-| $j_{m,k}$ | không điểm dương thứ k của hàm Bessel J_m | @sec:psv-disc |
-| $\mathcal{H}_l$ | các đa thức thuần nhất điều hòa bậc l trên R³ | @sec:psv-sphere |
-| $P_l$ | đa thức Legendre bậc l | @sec:psv-sphere |
-| $Y_l$ | phần bậc l của một hàm trên mặt cầu | @sec:psv-sphere |
-| $V(U)$ | không gian năng lượng của tập mở U | @sec:psv-general |
-| $D(u, v)$ | tích phân của tích các gradient của u và v | @sec:psv-general |
-| $\lambda_k$ | trị riêng Dirichlet thứ k, theo thứ tự tăng dần, kể cả bội | @sec:psv-general |
-| $\varphi_k$ | hàm riêng ứng với trị riêng Dirichlet thứ k, có chuẩn 1 | @sec:psv-general |
-| $e^{t\Delta}$ | ánh xạ từ giá trị ban đầu đến nghiệm của phương trình truyền nhiệt tại thời điểm t | @sec:psv-evolution |
-| $N(\lambda)$ | số các trị riêng Dirichlet không vượt quá λ | @sec:psv-minmax |
-| $\lambda_1^h$ | trị riêng nhỏ nhất của ma trận năm điểm với bước lưới h | @sec:psv-computing |
+| $J_m$ | hàm Bessel cấp nguyên $m$ | @sec:psv-disc |
+| $j_{m,k}$ | không điểm dương thứ $k$ của hàm Bessel $J_m$ | @sec:psv-disc |
+| $\mathcal{H}_l$ | các đa thức thuần nhất điều hòa bậc $l$ trên $\mathbb{R}^3$ | @sec:psv-sphere |
+| $P_l$ | đa thức Legendre bậc $l$ | @sec:psv-sphere |
+| $Y_l$ | phần bậc $l$ của một hàm trên mặt cầu | @sec:psv-sphere |
+| $V(U)$ | không gian năng lượng của tập mở $U$ | @sec:psv-general |
+| $D(u, v)$ | tích phân của tích các gradient của $u$ và $v$ | @sec:psv-general |
+| $\lambda_k$ | trị riêng Dirichlet thứ $k$, theo thứ tự tăng dần, kể cả bội | @sec:psv-general |
+| $\varphi_k$ | hàm riêng ứng với trị riêng Dirichlet thứ $k$, có chuẩn 1 | @sec:psv-general |
+| $e^{t\Delta}$ | ánh xạ từ giá trị ban đầu đến nghiệm của phương trình truyền nhiệt tại thời điểm $t$ | @sec:psv-evolution |
+| $N(\lambda)$ | số các trị riêng Dirichlet không vượt quá $\lambda$ | @sec:psv-minmax |
+| $\lambda_1^h$ | trị riêng nhỏ nhất của ma trận năm điểm với bước lưới $h$ | @sec:psv-computing |

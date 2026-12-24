@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/summary.md
-source_hash: "7c84da9d"
+source_hash: "caf8eca5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\operatorname{inf}$ | ánh xạ nâng từ một nhóm thương lên nhóm | @sec:grss-normal-subgroup |
-| $[F, R]$ | nhóm con sinh bởi các hoán tử của các phần tử của F và của R | @sec:grss-hopf |
-| $U_{i_0 \dots i_p}$ | giao của p + 1 tập của một phủ mở | @sec:grss-leray |
-| $\check{C}^p(\mathcal{U}, \mathcal{G})$ | các đối xích Čech bậc p của một phủ mở với giá trị trong một tiền bó | @sec:grss-leray |
-| $\check{H}^p(\mathcal{U}, \mathcal{G})$ | đối đồng điều Čech bậc p của một phủ mở với giá trị trong một tiền bó | @sec:grss-leray |
-| $\mathcal{H}^q(\mathcal{F})$ | tiền bó các nhóm H^q(V, F) của một bó F | @sec:grss-leray |
+| $[F, R]$ | nhóm con sinh bởi các hoán tử của các phần tử của $F$ và của $R$ | @sec:grss-hopf |
+| $U_{i_0 \dots i_p}$ | giao của $p + 1$ tập của một phủ mở | @sec:grss-leray |
+| $\check{C}^p(\mathcal{U}, \mathcal{G})$ | các đối xích Čech bậc $p$ của một phủ mở với giá trị trong một tiền bó | @sec:grss-leray |
+| $\check{H}^p(\mathcal{U}, \mathcal{G})$ | đối đồng điều Čech bậc $p$ của một phủ mở với giá trị trong một tiền bó | @sec:grss-leray |
+| $\mathcal{H}^q(\mathcal{F})$ | tiền bó các nhóm $H^q(V, \mathcal{F})$ của một bó $\mathcal{F}$ | @sec:grss-leray |

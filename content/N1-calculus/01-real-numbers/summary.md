@@ -20,7 +20,7 @@ title: Summary
 | $\lvert x \rvert$ | the absolute value of a real number | @sec:ordered-field |
 | $\sup A$ | the supremum of a set, its least upper bound | @sec:completeness-axiom |
 | $\inf A$ | the infimum of a set, its greatest lower bound | @sec:completeness-axiom |
-| $\lfloor x \rfloor$ | the integer part of a real number, the largest integer at most x | @sec:archimedean |
-| $\sqrt[n]{x}$ | the positive n-th root of a positive real number | @sec:real-roots |
-| $[a, b]$ | the closed interval from a to b | @sec:nested-intervals |
-| $(a, b)$ | the open interval from a to b | @sec:nested-intervals |
+| $\lfloor x \rfloor$ | the integer part of a real number, the largest integer at most $x$ | @sec:archimedean |
+| $\sqrt[n]{x}$ | the positive $n$-th root of a positive real number | @sec:real-roots |
+| $[a, b]$ | the closed interval from $a$ to $b$ | @sec:nested-intervals |
+| $(a, b)$ | the open interval from $a$ to $b$ | @sec:nested-intervals |

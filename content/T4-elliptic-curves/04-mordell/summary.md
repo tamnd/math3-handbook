@@ -13,12 +13,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $r$ | the rank of the group E(Q) of an elliptic curve over Q | @sec:mord-statement |
-| $H(x)$ | the height max(\|p\|, \|q\|) of a rational number p/q in lowest terms | @sec:mord-heights |
-| $h(x)$ | the logarithmic height log H(x) of a rational number, and the naive height h(x(P)) of a point | @sec:mord-heights |
-| $T$ | the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx | @sec:mord-weak |
-| $\bar{E}$ | the curve y^2 = x^3 - 2ax^2 + (a^2 - 4b)x paired with y^2 = x^3 + ax^2 + bx by the 2-isogeny | @sec:mord-weak |
-| $\phi$ | the 2-isogeny from y^2 = x^3 + ax^2 + bx to y^2 = x^3 - 2ax^2 + (a^2 - 4b)x | @sec:mord-weak |
-| $\psi$ | the 2-isogeny back from y^2 = x^3 - 2ax^2 + (a^2 - 4b)x to y^2 = x^3 + ax^2 + bx | @sec:mord-weak |
-| $\alpha(P)$ | the map from E(Q) to Q^x/Q^x2 that sends a point to the class of its x-coordinate | @sec:mord-weak |
-| $\hat{h}(P)$ | the canonical height of a point P, the limit of h(2^n P)/4^n | @sec:mord-canonical |
+| $r$ | the rank of the group $E(\mathbb{Q})$ of an elliptic curve over $\mathbb{Q}$ | @sec:mord-statement |
+| $H(x)$ | the height $\max(\lvert p \rvert, \lvert q \rvert)$ of a rational number $p/q$ in lowest terms | @sec:mord-heights |
+| $h(x)$ | the logarithmic height $\log H(x)$ of a rational number, and the naive height $h(x(P))$ of a point | @sec:mord-heights |
+| $T$ | the point $(0, 0)$ of order 2 on $y^2 = x^3 + ax^2 + bx$ | @sec:mord-weak |
+| $\bar{E}$ | the curve $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ paired with $y^2 = x^3 + ax^2 + bx$ by the 2-isogeny | @sec:mord-weak |
+| $\phi$ | the 2-isogeny from $y^2 = x^3 + ax^2 + bx$ to $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ | @sec:mord-weak |
+| $\psi$ | the 2-isogeny back from $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ to $y^2 = x^3 + ax^2 + bx$ | @sec:mord-weak |
+| $\alpha(P)$ | the map from $E(\mathbb{Q})$ to $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$ that sends a point to the class of its $x$-coordinate | @sec:mord-weak |
+| $\hat{h}(P)$ | the canonical height of a point $P$, the limit of $h(2^n P)/4^n$ | @sec:mord-canonical |

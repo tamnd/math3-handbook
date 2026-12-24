@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/summary.md
-source_hash: "4d0ad4c2"
+source_hash: "41a03ff5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\pi(x; q, a)$, $\theta(x; q, a)$, $\psi(x; q, a)$ | các hàm đếm số nguyên tố trong lớp a modulo q | @sec:anpr-opening |
-| $r(n)$ | tổng của một đặc trưng thực theo các ước của n | @sec:anpr-real |
-| $B(q, a)$ | hằng số trong tổng của 1/p trên một lớp | @sec:anpr-dirichlet |
-| $\Pi(x; q, a)$ | các lũy thừa nguyên tố trong một lớp, với các trọng số 1/k | @sec:anpr-races |
-| $N_q(a)$ | số các căn bậc hai của a modulo q | @sec:anpr-races |
+| $\pi(x; q, a)$, $\theta(x; q, a)$, $\psi(x; q, a)$ | các hàm đếm số nguyên tố trong lớp $a$ modulo $q$ | @sec:anpr-opening |
+| $r(n)$ | tổng của một đặc trưng thực theo các ước của $n$ | @sec:anpr-real |
+| $B(q, a)$ | hằng số trong tổng của $1/p$ trên một lớp | @sec:anpr-dirichlet |
+| $\Pi(x; q, a)$ | các lũy thừa nguyên tố trong một lớp, với các trọng số $1/k$ | @sec:anpr-races |
+| $N_q(a)$ | số các căn bậc hai của $a$ modulo $q$ | @sec:anpr-races |

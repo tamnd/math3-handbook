@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/08-conditional-expectation/summary.md
-source_hash: "2233e0e5"
+source_hash: "f426c85d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $p_{Y \mid X}(y \mid x)$ | hàm khối xác suất có điều kiện của Y khi biết X = x | @sec:ce-discrete |
-| $f_{Y \mid X}(y \mid x)$ | mật độ có điều kiện của Y khi biết X = x | @sec:ce-densities |
-| $\mathbb{E}[Y \mid X]$ | kỳ vọng có điều kiện của Y khi biết X | @sec:ce-tower |
-| $\operatorname{Var}(Y \mid X)$ | phương sai có điều kiện của Y khi biết X | @sec:ce-variance |
+| $p_{Y \mid X}(y \mid x)$ | hàm khối xác suất có điều kiện của $Y$ khi biết $X = x$ | @sec:ce-discrete |
+| $f_{Y \mid X}(y \mid x)$ | mật độ có điều kiện của $Y$ khi biết $X = x$ | @sec:ce-densities |
+| $\mathbb{E}[Y \mid X]$ | kỳ vọng có điều kiện của $Y$ khi biết $X$ | @sec:ce-tower |
+| $\operatorname{Var}(Y \mid X)$ | phương sai có điều kiện của $Y$ khi biết $X$ | @sec:ce-variance |

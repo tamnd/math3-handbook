@@ -15,9 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e_n$ | the wave e^{i n theta} on the circle, for an integer n | @sec:fser-examples |
-| $\mathbb{T}$ | the circle R/2 pi Z, with the measure d theta / 2 pi of mass 1 | @sec:fser-circle |
-| $\hat f(n)$ | the n-th Fourier coefficient of f, (1/2 pi) times the integral of f(theta) e^{-i n theta} over [-pi, pi] | @sec:fser-coefficients |
-| $S_N f$ | the partial sum of order N of the Fourier series of f, the sum of hat f(n) e_n over abs(n) <= N | @sec:fser-coefficients |
-| $P_r$ | the Poisson kernel, with the coefficients r^{abs(n)} for 0 <= r < 1 | @sec:fser-coefficients |
-| $f * g$ | the convolution on the circle, (1/2 pi) times the integral of f(theta - phi) g(phi) d phi | @sec:fser-convolution |
+| $e_n$ | the wave $e^{i n \theta}$ on the circle, for an integer $n$ | @sec:fser-examples |
+| $\mathbb{T}$ | the circle $\mathbb{R}/2\pi\mathbb{Z}$, with the measure $d \theta/2 \pi$ of mass 1 | @sec:fser-circle |
+| $\hat f(n)$ | the $n$-th Fourier coefficient of $f$, $\frac{1}{2\pi}$ times the integral of $f(\theta) e^{-i n \theta}$ over $[-\pi, \pi]$ | @sec:fser-coefficients |
+| $S_N f$ | the partial sum of order $N$ of the Fourier series of $f$, the sum of $\hat f(n) e_n$ over $\lvert n \rvert \le N$ | @sec:fser-coefficients |
+| $P_r$ | the Poisson kernel, with the coefficients $r^{\lvert n \rvert}$ for $0 \le r < 1$ | @sec:fser-coefficients |
+| $f * g$ | the convolution on the circle, $(1/2 \pi)$ times the integral of $f(\theta - \varphi) g(\varphi) \, d\varphi$ | @sec:fser-convolution |

@@ -17,13 +17,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\exp x$ | the exponential function, the sum of the series of x^n/n! | @sec:elem-exp |
+| $\exp x$ | the exponential function, the sum of the series of $x^n/n!$ | @sec:elem-exp |
 | $\ln x$ | the natural logarithm, the inverse of exp | @sec:elem-log |
-| $a^x$ | the real power exp(x ln a), for a > 0 and real x | @sec:elem-powers |
+| $a^x$ | the real power $\exp(x \ln a)$, for $a > 0$ and real $x$ | @sec:elem-powers |
 | $\sin x$ | the sine, the sum of its power series | @sec:elem-sin-cos |
 | $\cos x$ | the cosine, the sum of its power series | @sec:elem-sin-cos |
-| $\pi$ | the number pi, twice the least positive zero of cos, about 3.14159 | @sec:elem-pi |
-| $\tan x$ | the tangent, sin x / cos x | @sec:elem-tan-arctan |
-| $\arctan x$ | the arctangent, the inverse of tan on (-pi/2, pi/2) | @sec:elem-tan-arctan |
-| $\sinh x$ | the hyperbolic sine, (e^x - e^-x)/2 | @sec:elem-hyperbolic |
-| $\cosh x$ | the hyperbolic cosine, (e^x + e^-x)/2 | @sec:elem-hyperbolic |
+| $\pi$ | the number $\pi$, twice the least positive zero of $\cos$, about 3.14159 | @sec:elem-pi |
+| $\tan x$ | the tangent, $\sin x/\cos x$ | @sec:elem-tan-arctan |
+| $\arctan x$ | the arctangent, the inverse of $\tan$ on $(-\pi/2, \pi/2)$ | @sec:elem-tan-arctan |
+| $\sinh x$ | the hyperbolic sine, $(e^x - e^{-x})/2$ | @sec:elem-hyperbolic |
+| $\cosh x$ | the hyperbolic cosine, $(e^x + e^{-x})/2$ | @sec:elem-hyperbolic |

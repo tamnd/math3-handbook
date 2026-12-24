@@ -16,9 +16,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f^\sigma$ | the polynomial f with σ applied to each coefficient | @sec:splf-extend |
-| $\operatorname{Aut}(L/K)$ | the group of K-automorphisms of a field extension L/K | @sec:splf-automorphisms |
-| $e_k$ | the k-th elementary symmetric polynomial in x_1, ..., x_n | @sec:splf-symmetric |
-| $p_k$ | the power sum x_1^k + ... + x_n^k | @sec:splf-symmetric |
-| $\operatorname{Res}(f, g)$ | the resultant of two polynomials f and g | @sec:splf-symmetric |
-| $S(f, g)$ | the Sylvester matrix of two polynomials f and g | @sec:splf-symmetric |
+| $f^\sigma$ | the polynomial $f$ with $\sigma$ applied to each coefficient | @sec:splf-extend |
+| $\operatorname{Aut}(L/K)$ | the group of K-automorphisms of a field extension $L/K$ | @sec:splf-automorphisms |
+| $e_k$ | the $k$-th elementary symmetric polynomial in $x_1, \dots, x_n$ | @sec:splf-symmetric |
+| $p_k$ | the power sum $x_1^k + \dots + x_n^k$ | @sec:splf-symmetric |
+| $\operatorname{Res}(f, g)$ | the resultant of two polynomials $f$ and $g$ | @sec:splf-symmetric |
+| $S(f, g)$ | the Sylvester matrix of two polynomials $f$ and $g$ | @sec:splf-symmetric |

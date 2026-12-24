@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{B}_F$ | the space of the functions in L^2(R) that are band-limited to [-F/2, F/2] | @sec:smpl-space |
-| $P_F$ | the ideal filter, which keeps the frequencies in [-F/2, F/2] and removes the others | @sec:smpl-space |
-| $Hx$ | the zero-order hold of a signal x, which keeps each sample until the next one | @sec:smpl-hold |
-| $Lx$ | the function that joins the samples of a signal x by lines | @sec:smpl-hold |
-| $Q(x)$ | the uniform quantizer, the nearest multiple of the step Δ to x | @sec:smpl-quantization |
-| $\downarrow_M x$ | downsampling, which keeps the values of a signal x at the multiples of M | @sec:smpl-rate |
-| $\uparrow_M x$ | upsampling, which puts M - 1 zeros after each value of a signal x | @sec:smpl-rate |
+| $\mathcal{B}_F$ | the space of the functions in $L^2(\mathbb{R})$ that are band-limited to $[-F/2, F/2]$ | @sec:smpl-space |
+| $P_F$ | the ideal filter, which keeps the frequencies in $[-F/2, F/2]$ and removes the others | @sec:smpl-space |
+| $Hx$ | the zero-order hold of a signal $x$, which keeps each sample until the next one | @sec:smpl-hold |
+| $Lx$ | the function that joins the samples of a signal $x$ by lines | @sec:smpl-hold |
+| $Q(x)$ | the uniform quantizer, the nearest multiple of the step $\Delta$ to $x$ | @sec:smpl-quantization |
+| $\downarrow_M x$ | downsampling, which keeps the values of a signal $x$ at the multiples of $M$ | @sec:smpl-rate |
+| $\uparrow_M x$ | upsampling, which puts $M - 1$ zeros after each value of a signal $x$ | @sec:smpl-rate |

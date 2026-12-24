@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Bochner: dạng điều hòa và trường Killing"
 source: content/G8-riemannian-geometry/12-bochner-method/index.md
-source_hash: "f3d6ce6a"
+source_hash: "690e6d68"
 translator: agent
 reviewed_by: ""
 ---

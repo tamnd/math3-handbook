@@ -1,7 +1,7 @@
 ---
 title: "Các dạng xoắn"
 source: content/T4-elliptic-curves/11-congruent-numbers/04-cnum-twists.md
-source_hash: "26ff3537"
+source_hash: "447e1eec"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Ta không chứng minh định lý này. Phần 1 là một phép tính với ph
 
 Bảng của Chương 5 kiểm chứng phần 2 với $n \leq 50$. Cả 17 số $n \leq 50$ không có ước chính phương với $n \equiv 5, 6, 7 \pmod 8$ đều có $s = 1$. 14 số còn lại có $s = 0$, trừ $n = 17$, 34 và 41 có $s = 2$. Phép kiểm thử `TestTunnellDescent` kiểm tra, bằng gói `examples/T4/descent`, tính chẵn lẻ của $s$ và việc $s = 0$ khiến tiêu chuẩn của Tunnell không thỏa.
 
-Vậy, nếu thừa nhận Ш hữu hạn, mọi số $n \equiv 5, 6, 7 \pmod 8$ không có ước chính phương đều là số đồng dư. Không có giả thiết đó, kết luận còn mở với phần lớn các $n$, và @sec:cnum-known liệt kê những gì đã được chứng minh. Với $n \equiv 1, 2, 3 \pmod 8$, tính chẵn lẻ dự đoán một hạng chẵn, có thể là 0 hoặc từ 2 trở lên: $n = 41$ là số đồng dư, còn $n = 1$ thì không.
+Vậy, nếu thừa nhận Ш hữu hạn, mọi số $n \equiv 5, 6, 7 \pmod 8$ không có ước chính phương đều là số đồng dư. Không có giả thiết đó, tính đến tháng 12 năm 2026, với phần lớn các $n$ này chưa có chứng minh nào đã được bình duyệt rằng $n$ là số đồng dư, và @sec:cnum-known liệt kê những gì đã được chứng minh. Với $n \equiv 1, 2, 3 \pmod 8$, tính chẵn lẻ dự đoán một hạng chẵn, có thể là 0 hoặc từ 2 trở lên: $n = 41$ là số đồng dư, còn $n = 1$ thì không.
 
 ::: check chk:cnum-twists
 1. Hãy viết $E_{10}$ thành một xoắn của $E_1$, và cho biết trên trường nào hai đường cong trở nên đẳng cấu.

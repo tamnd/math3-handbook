@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/09-de-giorgi-nash-moser/summary.md
-source_hash: "90ca7cd7"
+source_hash: "387c3bef"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,15 +21,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $m_p(v, E)$ | trung bình cấp p của một hàm v trên tập E, viết là m_p(v, E) | @eq:edg-mean |
-| $\delta$ | số 1 - n/q, trong đó q là số mũ của dữ liệu | @sec:edg-bounded |
-| $N_R$ | độ lớn của vế phải f - div F trên hình cầu bán kính R, không phụ thuộc vào tỉ lệ | @sec:edg-bounded |
-| $\omega(r)$ | dao độ của một hàm trong hình cầu bán kính r, tức là cận trên đúng trừ đi cận dưới đúng của nó | @sec:edg-oscillation |
-| $\chi$ | thừa số n/(n - 2) giữa hai số mũ trong phép lặp Moser, là một số bất kỳ lớn hơn 1 khi n = 2 | @sec:edg-harnack |
-| $\Phi_A$ | nghiệm cơ bản của -div(A grad u) với một ma trận hằng đối xứng A | @sec:edg-green |
-| $G_A(x, y)$ | hàm Green của toán tử -div(A grad u), viết là G_A(x, y) | @sec:edg-green |
-| $\operatorname{cap}_A(E)$ | điện dung của tập compact E ứng với ma trận A, năng lượng nhỏ nhất của một hàm không nhỏ hơn 1 trên E | @sec:edg-green |
-| $p_t(x, y)$ | nhân nhiệt của toán tử div(A grad u), viết là p_t(x, y) | @sec:edg-green |
-| $H_{\mathrm{per}}^1$ | các hàm có chu kỳ 1 theo mỗi biến và thuộc H^1 của mỗi hình cầu | @sec:edg-homogenization |
+| $m_p(v, E)$ | trung bình cấp $p$ của một hàm $v$ trên tập $E$ | @eq:edg-mean |
+| $\delta$ | số $1 - n/q$, trong đó $q$ là số mũ của dữ liệu | @sec:edg-bounded |
+| $N_R$ | độ lớn của vế phải $f - \operatorname{div} F$ trên hình cầu bán kính $R$, không phụ thuộc vào tỉ lệ | @sec:edg-bounded |
+| $\omega(r)$ | dao độ của một hàm trong hình cầu bán kính $r$, tức là cận trên đúng trừ đi cận dưới đúng của nó | @sec:edg-oscillation |
+| $\chi$ | thừa số $n/(n - 2)$ giữa hai số mũ trong phép lặp Moser, là một số bất kỳ lớn hơn 1 khi $n = 2$ | @sec:edg-harnack |
+| $\Phi_A$ | nghiệm cơ bản của $-\operatorname{div}(A \nabla u)$ với một ma trận hằng đối xứng $A$ | @sec:edg-green |
+| $G_A(x, y)$ | hàm Green của toán tử $-\operatorname{div}(A \nabla u)$ | @sec:edg-green |
+| $\operatorname{cap}_A(E)$ | điện dung của tập compact $E$ ứng với ma trận $A$, năng lượng nhỏ nhất của một hàm không nhỏ hơn 1 trên $E$ | @sec:edg-green |
+| $p_t(x, y)$ | nhân nhiệt của toán tử $\operatorname{div}(A \nabla u)$ | @sec:edg-green |
+| $H_{\mathrm{per}}^1$ | các hàm có chu kỳ 1 theo mỗi biến và thuộc $H^1$ của mỗi hình cầu | @sec:edg-homogenization |
 | $\chi_e$ | phần hiệu chỉnh tuần hoàn của hàm tuyến tính $e \cdot y$ trong một ô của một hỗn hợp | @sec:edg-homogenization |
-| $\bar A$ | hệ số thuần nhất hóa của một ma trận tuần hoàn A | @sec:edg-homogenization |
+| $\bar A$ | hệ số thuần nhất hóa của một ma trận tuần hoàn $A$ | @sec:edg-homogenization |

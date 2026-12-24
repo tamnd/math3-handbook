@@ -98,7 +98,7 @@ $$
 \begin{array}{c|ccccccccccccc} p & 3 & 5 & 7 & 11 & 13 & 17 & 19 & 23 & 29 & 31 & 37 & 41 & 43 \\ g & 2 & 2 & 3 & 2 & 2 & 3 & 2 & 5 & 2 & 3 & 2 & 6 & 3 \\ \hline p & 47 & 53 & 59 & 61 & 67 & 71 & 73 & 79 & 83 & 89 & 97 & & \\ g & 5 & 2 & 2 & 2 & 2 & 7 & 5 & 3 & 2 & 3 & 5 & & \end{array}
 $$
 
-@fig:ord-least-root plots the least primitive root of every prime below 1000. It is usually small, and the largest value in this range is 21, for $p = 409$. No formula for it is known, and nobody has proved that it is less than a fixed power of $\log p$ for all $p$.
+@fig:ord-least-root plots the least primitive root of every prime below 1000. It is usually small, and the largest value in this range is 21, for $p = 409$. No formula for it is known, and no refereed proof is known as of December 2026 that it is less than a fixed power of $\log p$ for all odd $p$.
 
 ::: figure fig:ord-least-root {fig=t1-ord-least-root width=0.95}
 The least primitive root $g(p)$ of each prime $p < 1000$. Most values are 2, 3, 5 or 6. The largest is $g(409) = 21$ (orange).

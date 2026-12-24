@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/03-random-variables/summary.md
-source_hash: "e4dd9896"
+source_hash: "9f59d4b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mu_X$ | phân phối của biến ngẫu nhiên X, xác suất B ↦ P(X ∈ B) trên các tập Borel | @sec:rv-distributions |
-| $X \sim \mu$ | biến ngẫu nhiên X có phân phối μ | @sec:rv-distributions |
-| $F_X(x)$ | hàm phân phối của X, hàm x ↦ P(X ≤ x) | @sec:rv-distribution-functions |
-| $p_X(x)$ | hàm khối xác suất của X, hàm x ↦ P(X = x) | @sec:rv-discrete |
-| $f_X(x)$ | một mật độ của X | @sec:rv-densities |
-| $F_X^{-1}(u)$ | hàm phân vị của X, hàm u ↦ inf {x : F_X(x) ≥ u} trên (0, 1) | @sec:rv-quantiles |
+| $\mu_X$ | phân phối của biến ngẫu nhiên $X$, xác suất $B \mapsto \mathbb{P}(X \in B)$ trên các tập Borel | @sec:rv-distributions |
+| $X \sim \mu$ | biến ngẫu nhiên $X$ có phân phối $\mu$ | @sec:rv-distributions |
+| $F_X(x)$ | hàm phân phối của $X$, hàm $x \mapsto \mathbb{P}(X \le x)$ | @sec:rv-distribution-functions |
+| $p_X(x)$ | hàm khối xác suất của $X$, hàm $x \mapsto \mathbb{P}(X = x)$ | @sec:rv-discrete |
+| $f_X(x)$ | một mật độ của $X$ | @sec:rv-densities |
+| $F_X^{-1}(u)$ | hàm phân vị của $X$, hàm $u \mapsto \inf \{ x : F_X(x) \ge u \}$ trên $(0, 1)$ | @sec:rv-quantiles |

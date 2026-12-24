@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/06-singular-homology/solutions.md
-source_hash: "3407a65e"
+source_hash: "5f358d07"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,7 +132,7 @@ Một chứng minh không dùng `decide` xử lý từng phần tử một: `ext
 ::: solution exr:shom-compute-snf
 1. Chương trình in ra $\mathbb{Z}$, $\mathbb{Z}^2$, $\mathbb{Z}$ cho mặt xuyến, $\mathbb{Z}$, $\mathbb{Z}/2$, $0$ cho mặt phẳng xạ ảnh, và $\mathbb{Z}$, $0$, $0$, $\mathbb{Z}$ cho biên của đơn hình $4$ chiều. Phép kiểm thử `TestTriangulations` trong `homology_test.go` kiểm tra các giá trị này.
 2. Với mặt xuyến, $D_1$ có sáu nhân tử bất biến bằng $1$ và $D_2$ có mười ba. Với mặt phẳng xạ ảnh, $D_1$ có năm nhân tử bằng $1$, và $D_2$ có chín nhân tử bằng $1$ và một nhân tử bằng $2$. Với biên của đơn hình $4$ chiều, $c = (5, 10, 10, 5)$, và các hạng là $4$, $6$, $4$, với mọi nhân tử bằng $1$. Đặc trưng Euler của mặt xuyến là $7 - 21 + 14 = 0 = 1 - 2 + 1$. Với mặt phẳng xạ ảnh, nó là $6 - 15 + 10 = 1 = 1 - 0 + 0$. Với biên của đơn hình $4$ chiều, nó là $5 - 10 + 10 - 5 = 0 = 1 - 0 + 0 - 1$.
-3. Các số đếm trở thành $c = (7, 21, 13)$, vì mỗi cạnh nằm trong một tam giác thứ hai. Các chu trình $2$ chiều duy nhất của mặt xuyến là các bội của tổng có dấu của cả $14$ tam giác, và không bội nào tránh được tam giác đã bỏ. Do đó $Z_2 = 0$, $b_2 = 0$ và $r_2 = 13$. Hạng $r_1 = 6$ không đổi, nên $b_1 = 21 - 6 - 13 = 2$ vẫn giữ nguyên. Mặt xuyến bỏ đi một tam giác mở tương đương đồng luân với tổng nêm của hai đường tròn, và $\chi = 7 - 21 + 13 = -1 = 1 - 2$.
+3. Các số đếm trở thành $c = (7, 21, 13)$, vì mỗi cạnh nằm trong một tam giác thứ hai. Các chu trình $2$ chiều duy nhất của mặt xuyến là các bội của tổng có dấu của cả $14$ tam giác, và không bội khác không nào tránh được tam giác đã bỏ. Do đó $Z_2 = 0$, $b_2 = 0$ và $r_2 = 13$. Hạng $r_1 = 6$ không đổi, nên $b_1 = 21 - 6 - 13 = 2$ vẫn giữ nguyên. Mặt xuyến bỏ đi một tam giác mở tương đương đồng luân với tổng nêm của hai đường tròn, và $\chi = 7 - 21 + 13 = -1 = 1 - 2$.
 :::
 
 ::: solution exr:shom-prism-proof

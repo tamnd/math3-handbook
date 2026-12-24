@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{Z}[\sqrt d]$ | the ring of the numbers a + b sqrt(d) with integers a and b | @sec:idom-quadratic |
-| $N(x)$ | the norm a^2 - d b^2 of a + b sqrt(d) | @sec:idom-quadratic |
-| $\operatorname{char} R$ | the characteristic of a ring R | @sec:idom-characteristic |
-| $\operatorname{Fr}$ | the Frobenius map a ↦ a^p of a ring of characteristic p | @sec:idom-frobenius |
-| $\operatorname{Frac} R$ | the field of fractions of an integral domain R | @sec:idom-fractions |
-| $S^{-1}R$ | the ring of fractions of R with denominators in S | @sec:idom-localization |
-| $\mathbb{Z}_{(p)}$ | the ring of the fractions a/b with b prime to p | @sec:idom-localization |
+| $\mathbb{Z}[\sqrt d]$ | the ring of the numbers $a + b \sqrt{d}$ with integers $a$ and $b$ | @sec:idom-quadratic |
+| $N(x)$ | the norm $a^2 - d b^2$ of $a + b\sqrt{d}$ | @sec:idom-quadratic |
+| $\operatorname{char} R$ | the characteristic of a ring $R$ | @sec:idom-characteristic |
+| $\operatorname{Fr}$ | the Frobenius map $a \mapsto a^p$ of a ring of characteristic $p$ | @sec:idom-frobenius |
+| $\operatorname{Frac} R$ | the field of fractions of an integral domain $R$ | @sec:idom-fractions |
+| $S^{-1}R$ | the ring of fractions of $R$ with denominators in $S$ | @sec:idom-localization |
+| $\mathbb{Z}_{(p)}$ | the ring of the fractions $a/b$ with $b$ prime to $p$ | @sec:idom-localization |

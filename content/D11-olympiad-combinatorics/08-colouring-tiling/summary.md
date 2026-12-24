@@ -14,4 +14,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $T(m, n)$ | the number of domino tilings of the board of m rows and n columns | @sec:tile-counting |
+| $T(m, n)$ | the number of domino tilings of the board of $m$ rows and $n$ columns | @sec:tile-counting |

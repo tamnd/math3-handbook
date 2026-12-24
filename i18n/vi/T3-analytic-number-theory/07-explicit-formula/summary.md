@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/07-explicit-formula/summary.md
-source_hash: "b0effeef"
+source_hash: "c1eedea1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\rho = \beta_\rho + i\gamma_\rho$ | một không điểm không tầm thường | @sec:anxf-opening |
-| $A_0(x)$, $\psi_0(x)$ | tổng với một nửa số hạng tại x | @sec:anxf-perron |
+| $A_0(x)$, $\psi_0(x)$ | tổng với một nửa số hạng tại $x$ | @sec:anxf-perron |
 | $\langle x \rangle$ | khoảng cách tới lũy thừa nguyên tố khác gần nhất | @sec:anxf-perron |
-| $W(s)$ | biến đổi Mellin của trọng số w | @sec:anxf-perron |
-| $N(T)$, $N(T, \chi)$ | số các không điểm tới độ cao T; với một đặc trưng, tính ở cả hai phía | @sec:anxf-counting |
+| $W(s)$ | biến đổi Mellin của trọng số $w$ | @sec:anxf-perron |
+| $N(T)$, $N(T, \chi)$ | số các không điểm tới độ cao $T$; với một đặc trưng, tính ở cả hai phía | @sec:anxf-counting |
 | $S(T)$ | hàm acgumen | @sec:anxf-counting |
 | $M(x)$ | tổng của hàm Möbius | @sec:anxf-error |

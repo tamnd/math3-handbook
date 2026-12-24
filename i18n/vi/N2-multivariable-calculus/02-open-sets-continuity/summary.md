@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/02-open-sets-continuity/summary.md
-source_hash: "d348bd0f"
+source_hash: "da20fc1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $B(\mathbf{a}, r)$ | hình cầu mở bán kính r quanh một điểm a của R^n | @sec:top-open-sets |
-| $\overline{B}(\mathbf{a}, r)$ | hình cầu đóng bán kính r quanh một điểm a của R^n | @sec:top-open-sets |
-| $\operatorname{int} A$ | phần trong của một tập A của R^n | @sec:top-open-sets |
-| $\overline{A}$ | bao đóng của một tập A của R^n | @sec:top-open-sets |
-| $\partial A$ | biên của một tập A của R^n | @sec:top-open-sets |
+| $B(\mathbf{a}, r)$ | hình cầu mở bán kính $r$ quanh một điểm $\mathbf{a}$ của $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\overline{B}(\mathbf{a}, r)$ | hình cầu đóng bán kính $r$ quanh một điểm $\mathbf{a}$ của $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\operatorname{int} A$ | phần trong của một tập $A$ của $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\overline{A}$ | bao đóng của một tập $A$ của $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\partial A$ | biên của một tập $A$ của $\mathbb{R}^n$ | @sec:top-open-sets |

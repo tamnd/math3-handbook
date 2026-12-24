@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S22-statistics/08-sampling-distributions/summary.md
-source_hash: "d83f829b"
+source_hash: "98623b2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 |---|---|---|
 | $\hat{p}$ | tỉ lệ mẫu, tỉ lệ các phần tử của một mẫu có một tính chất | @sec:sdi-parameter |
-| $\operatorname{SE}(T)$ | sai số chuẩn của một thống kê T, độ lệch chuẩn của phân phối mẫu của nó | @sec:sdi-proportion |
+| $\operatorname{SE}(T)$ | sai số chuẩn của một thống kê $T$, độ lệch chuẩn của phân phối mẫu của nó | @sec:sdi-proportion |

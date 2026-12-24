@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/04-yoneda/summary.md
-source_hash: "77e12e59"
+source_hash: "273bbe9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Nat}(F, G)$ | tập các phép biến đổi tự nhiên từ một hàm tử F đến một hàm tử G, viết là Nat(F, G) | @sec:yon-representable |
-| $\mathsf{y}$ | phép nhúng Yoneda của một phạm trù C vào các tiền bó trên C | @sec:yon-embedding |
-| $\mathord{\downarrow} x$ | tập dưới của một phần tử x của một tập sắp thứ tự bộ phận, tức là tập các y với y ≤ x | @sec:yon-cayley |
-| $\operatorname{el}(F)$ | phạm trù các phần tử của một tiền bó F, viết là el(F) | @sec:yon-elements |
+| $\operatorname{Nat}(F, G)$ | tập các phép biến đổi tự nhiên từ một hàm tử $F$ đến một hàm tử $G$ | @sec:yon-representable |
+| $\mathsf{y}$ | phép nhúng Yoneda của một phạm trù $\mathcal{C}$ vào các tiền bó trên $\mathcal{C}$ | @sec:yon-embedding |
+| $\mathord{\downarrow} x$ | tập dưới của một phần tử $x$ của một tập sắp thứ tự bộ phận, tức là tập các $y$ với $y \le x$ | @sec:yon-cayley |
+| $\operatorname{el}(F)$ | phạm trù các phần tử của một tiền bó $F$ | @sec:yon-elements |

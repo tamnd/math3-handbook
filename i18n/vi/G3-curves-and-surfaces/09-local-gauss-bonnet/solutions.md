@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/solutions.md
-source_hash: "4e7dd155"
+source_hash: "f68c3459"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:lgb-simple-regions
 1. Tại mỗi góc tiếp tuyến rẽ phải một góc vuông, nên mỗi góc ngoài bằng $-\pi/2$. Các cạnh thẳng, nên vế trái của @eq:lgb-turning là $4 \cdot (-\pi/2) = -2\pi$. Một đường cong chạy theo chiều kim đồng hồ có chỉ số quay $-1$.
 2. Xích đạo bao bán cầu bắc và bán cầu nam. Mỗi bán cầu chứa một cực, và bản đồ bỏ sót cả hai cực. Vậy không bán cầu nào là ảnh của một miền trong miền xác định của bản đồ.
-3. $\theta_i = \pi - \iota_i$, nên các góc ngoài là $\frac{\pi}{2}$, $\frac{\pi}{2}$ và $\frac{2\pi}{3}$. Tổng của chúng là $\frac{5\pi}{3}$, và các cạnh phải bù phần $\frac{\pi}{3}$ còn lại bằng độ cong trắc địa của chúng và độ cong của miền.
+3. Với các góc trong $\iota_i$, ta có $\theta_i = \pi - \iota_i$, nên các góc ngoài là $\frac{\pi}{2}$, $\frac{\pi}{2}$ và $\frac{2\pi}{3}$. Tổng của chúng là $\frac{5\pi}{3}$, và các cạnh phải bù phần $\frac{\pi}{3}$ còn lại bằng độ cong trắc địa của chúng và độ cong của miền.
 :::
 
 ::: answer chk:lgb-theorem

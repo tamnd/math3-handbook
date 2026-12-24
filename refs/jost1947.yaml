@@ -1,0 +1,11 @@
+key: jost1947
+type: article
+authors: [Res Jost]
+title: "Über die falschen Nullstellen der Eigenwerte der S-Matrix"
+journal: Helvetica Physica Acta
+volume: 20
+pages: 256-266
+year: 1947
+doi: 10.5169/seals-111803
+open: true
+note: Introduces the solutions of the radial equation with prescribed behaviour at infinity, now called Jost solutions, to explain the zeros of the scattering matrix that are not bound states.

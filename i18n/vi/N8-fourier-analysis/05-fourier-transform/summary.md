@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/05-fourier-transform/summary.md
-source_hash: "ae1e0422"
+source_hash: "441f6b12"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\hat f(\xi)$ | biến đổi Fourier của f trong L^1(R^n), tích phân của f(x) e^{-2 pi i x.xi} dx | @sec:ftr-examples |
-| $\mathcal{S}(\mathbb{R}^n)$ | không gian Schwartz của các hàm trơn giảm nhanh trên R^n | @sec:ftr-schwartz |
-| $\check{f}$ | biến đổi Fourier ngược của f, tích phân của f(xi) e^{2 pi i x.xi} d xi | @sec:ftr-inversion |
+| $\hat f(\xi)$ | biến đổi Fourier của $f$ trong $L^1(\mathbb{R}^n)$, tích phân của $f(x) e^{-2\pi i x \cdot \xi} \, dx$ | @sec:ftr-examples |
+| $\mathcal{S}(\mathbb{R}^n)$ | không gian Schwartz của các hàm trơn giảm nhanh trên $\mathbb{R}^n$ | @sec:ftr-schwartz |
+| $\check{f}$ | biến đổi Fourier ngược của $f$, tích phân của $f(\xi) e^{2\pi i x \cdot \xi} \, d\xi$ | @sec:ftr-inversion |

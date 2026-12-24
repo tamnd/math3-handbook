@@ -16,14 +16,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mu_x$ | the spectral measure of the vector x | @sec:spbd-borel |
-| $\mu_{x, y}$ | the complex spectral measure of x and y, by polarization | @sec:spbd-borel |
-| $B_b(K)$ | the bounded Borel functions on K | @sec:spbd-borel |
-| $f(A)$ | the Borel functional calculus of A | @sec:spbd-borel |
-| $\chi_\Omega$ | the indicator function of the set Omega | @sec:spbd-borel |
-| $E(\Omega)$ | the spectral projection of the Borel set Omega | @sec:spbd-pvm |
-| $\int f \, dE$ | the integral of f against a projection-valued measure | @sec:spbd-pvm |
-| $\mathcal{H}_x$ | the cyclic subspace of x | @sec:spbd-multiplication |
+| $\mu_x$ | the spectral measure of the vector $x$ | @sec:spbd-borel |
+| $\mu_{x, y}$ | the complex spectral measure of $x$ and $y$, by polarization | @sec:spbd-borel |
+| $B_b(K)$ | the bounded Borel functions on $K$ | @sec:spbd-borel |
+| $f(A)$ | the Borel functional calculus of $A$ | @sec:spbd-borel |
+| $\chi_\Omega$ | the indicator function of the set $\Omega$ | @sec:spbd-borel |
+| $E(\Omega)$ | the spectral projection of the Borel set $\Omega$ | @sec:spbd-pvm |
+| $\int f \, dE$ | the integral of $f$ against a projection-valued measure | @sec:spbd-pvm |
+| $\mathcal{H}_x$ | the cyclic subspace of $x$ | @sec:spbd-multiplication |
 | $\mathcal{H}_{pp}, \mathcal{H}_{ac}, \mathcal{H}_{sc}$ | the pure point, absolutely continuous and singular continuous subspaces | @sec:spbd-types |
 | $\sigma_{pp}, \sigma_{ac}, \sigma_{sc}$ | the pure point, absolutely continuous and singular continuous spectra | @sec:spbd-types |
-| $J_N$ | the Jacobi matrix of N Lanczos steps | @sec:spbd-computing |
+| $J_N$ | the Jacobi matrix of $N$ Lanczos steps | @sec:spbd-computing |

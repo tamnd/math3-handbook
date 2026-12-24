@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/08-tempered-distributions/summary.md
-source_hash: "6922093b"
+source_hash: "9fff5f54"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\mathcal{S}'(\mathbb{R}^n)$ | không gian các phân bố ôn hòa | @sec:tdis-definition |
-| $q_N$ | tổng của các nửa chuẩn Schwartz đến N | @sec:tdis-definition |
+| $q_N$ | tổng của các nửa chuẩn Schwartz đến $N$ | @sec:tdis-definition |
 | $T * \varphi$ | tích chập với một hàm Schwartz | @sec:tdis-operations |
-| $\hat T$ | biến đổi Fourier của T | @sec:tdis-fourier |
-| $\delta_L$ | lược Dirac của dàn L | @sec:tdis-comb |
+| $\hat T$ | biến đổi Fourier của $T$ | @sec:tdis-fourier |
+| $\delta_L$ | lược Dirac của dàn $L$ | @sec:tdis-comb |
 | $c_n(T)$ | hệ số Fourier của một phân bố tuần hoàn | @sec:tdis-comb |
-| $H^s(\mathbb{R}^n)$ | không gian Sobolev cấp s | @sec:tdis-sobolev |
+| $H^s(\mathbb{R}^n)$ | không gian Sobolev cấp $s$ | @sec:tdis-sobolev |

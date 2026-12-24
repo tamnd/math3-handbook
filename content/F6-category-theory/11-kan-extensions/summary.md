@@ -15,12 +15,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $G \times_H X$ | the induced G-set of an H-set X, the pairs (g, x) up to (g h, x) ~ (g, h x) | @sec:kan-induced |
-| $\operatorname{Hom}_H(G, X)$ | the coinduced G-set of an H-set X, the maps phi from G to X with phi(h g) = h phi(g) | @sec:kan-induced |
-| $\operatorname{Lan}_{K} F$ | the left Kan extension of a functor F along a functor K | @sec:kan-definition |
-| $\operatorname{Ran}_{K} F$ | the right Kan extension of a functor F along a functor K | @sec:kan-definition |
-| $K^\ast$ | the restriction along a functor K, the functor S to S K between functor categories | @sec:kan-definition |
-| $(K \downarrow d)$ | the comma category of the pairs (c, a) with a a morphism from K(c) to d | @sec:kan-pointwise |
-| $(d \downarrow K)$ | the comma category of the pairs (c, a) with a a morphism from d to K(c) | @sec:kan-pointwise |
-| $\int^{c} H(c, c)$ | the coend of a functor H on the product of the opposite of C and C | @sec:kan-coends |
-| $\int_{c} H(c, c)$ | the end of a functor H on the product of the opposite of C and C | @sec:kan-coends |
+| $G \times_H X$ | the induced $G$-set of an $H$-set $X$, the pairs $(g, x)$ up to $(g h, x) \sim (g, h x)$ | @sec:kan-induced |
+| $\operatorname{Hom}_H(G, X)$ | the coinduced $G$-set of an $H$-set $X$, the maps $\varphi$ from $G$ to $X$ with $\varphi(h g) = h \varphi(g)$ | @sec:kan-induced |
+| $\operatorname{Lan}_{K} F$ | the left Kan extension of a functor $F$ along a functor $K$ | @sec:kan-definition |
+| $\operatorname{Ran}_{K} F$ | the right Kan extension of a functor $F$ along a functor $K$ | @sec:kan-definition |
+| $K^\ast$ | the restriction along a functor $K$, the functor $S \mapsto S K$ between functor categories | @sec:kan-definition |
+| $(K \downarrow d)$ | the comma category of the pairs $(c, a)$ with $a$ a morphism from $K(c)$ to $d$ | @sec:kan-pointwise |
+| $(d \downarrow K)$ | the comma category of the pairs $(c, a)$ with $a$ a morphism from $d$ to $K(c)$ | @sec:kan-pointwise |
+| $\int^{c} H(c, c)$ | the coend of a functor $H$ on the product of the opposite of $\mathcal{C}$ and $\mathcal{C}$ | @sec:kan-coends |
+| $\int_{c} H(c, c)$ | the end of a functor $H$ on the product of the opposite of $\mathcal{C}$ and $\mathcal{C}$ | @sec:kan-coends |

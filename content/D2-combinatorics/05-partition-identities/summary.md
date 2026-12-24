@@ -17,4 +17,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $(a;q)_n$ | the q-Pochhammer symbol (a;q)_n, the product of the n factors 1 - a q^i for 0 <= i < n | @sec:ptid-generating-functions |
+| $(a;q)_n$ | the $q$-Pochhammer symbol $(a;q)_n$, the product of the $n$ factors $1 - a q^i$ for $0 \le i < n$ | @sec:ptid-generating-functions |

@@ -15,9 +15,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathbb{T}$ | the circle group, by angles or by numbers of modulus 1 | @sec:pont-lca |
-| $f * g$ | the convolution for the Haar measure of G | @sec:pont-lca |
-| $\hat G$ | the dual group of G | @sec:pont-dual |
-| $W(K, \varepsilon)$ | the characters within $\varepsilon$ of 1 on K | @sec:pont-dual |
-| $\hat f(\chi)$ | the Fourier transform on G | @sec:pont-fourier |
-| $e_x$ | evaluation at x, a character of the dual group | @sec:pont-duality |
-| $H^\perp$ | the annihilator of the subgroup H | @sec:pont-duality |
+| $f * g$ | the convolution for the Haar measure of $G$ | @sec:pont-lca |
+| $\hat G$ | the dual group of $G$ | @sec:pont-dual |
+| $W(K, \varepsilon)$ | the characters within $\varepsilon$ of 1 on $K$ | @sec:pont-dual |
+| $\hat f(\chi)$ | the Fourier transform on $G$ | @sec:pont-fourier |
+| $e_x$ | evaluation at $x$, a character of the dual group | @sec:pont-duality |
+| $H^\perp$ | the annihilator of the subgroup $H$ | @sec:pont-duality |

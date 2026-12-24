@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/09-generating-functions-and-transforms/summary.md
-source_hash: "003ea276"
+source_hash: "84cbaed9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $G_X(s)$ | hàm sinh xác suất của một số đếm X | @sec:gf-pgf |
-| $M_X(t)$ | hàm sinh mômen của X | @sec:gf-mgf |
+| $G_X(s)$ | hàm sinh xác suất của một số đếm $X$ | @sec:gf-pgf |
+| $M_X(t)$ | hàm sinh mômen của $X$ | @sec:gf-mgf |

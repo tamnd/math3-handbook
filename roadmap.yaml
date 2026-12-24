@@ -2012,7 +2012,7 @@ volumes:
     budget: 450
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
-    status: planned
+    status: writing
   - code: D15
     title: Randomized Algorithms
     slug: randomized-algorithms

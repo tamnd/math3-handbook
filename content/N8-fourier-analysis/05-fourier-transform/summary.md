@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\hat f(\xi)$ | the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx | @sec:ftr-examples |
-| $\mathcal{S}(\mathbb{R}^n)$ | the Schwartz space of rapidly decreasing smooth functions on R^n | @sec:ftr-schwartz |
-| $\check{f}$ | the inverse Fourier transform of f, the integral of f(xi) e^{2 pi i x.xi} d xi | @sec:ftr-inversion |
+| $\hat f(\xi)$ | the Fourier transform of $f$ in $L^1(\mathbb{R}^n)$, the integral of $f(x) e^{-2\pi i x \cdot \xi} \, dx$ | @sec:ftr-examples |
+| $\mathcal{S}(\mathbb{R}^n)$ | the Schwartz space of rapidly decreasing smooth functions on $\mathbb{R}^n$ | @sec:ftr-schwartz |
+| $\check{f}$ | the inverse Fourier transform of $f$, the integral of $f(\xi) e^{2\pi i x \cdot \xi} \, d\xi$ | @sec:ftr-inversion |

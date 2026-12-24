@@ -2,4 +2,4 @@ title: Complete discrete valuation rings
 budget: 37
 concepts: [teichmuller-representative, equal-characteristic, mixed-characteristic, higher-unit-group, p-adic-logarithm, p-adic-exponential]
 figures: [t5-lcdv-opening, t5-lcdv-teichmuller, t5-lcdv-equal, t5-lcdv-filtration, t5-lcdv-p-power, t5-lcdv-logarithm, t5-lcdv-units, t5-lcdv-powers, t5-lcdv-precision]
-sources: [serre1979, neukirch1999, gouvea1997, robert2000, hensel1908, hensel1916, hasseschmidt1934, teichmuller1936, cohen1946, washington1997, mathlib2026]
+sources: [serre1979, neukirch1999, gouvea1997, robert2000, hensel1908, hensel1916, hasseschmidt1934, teichmuller1936, cohen1946, washington1997, mathlib2026, openai2026r]

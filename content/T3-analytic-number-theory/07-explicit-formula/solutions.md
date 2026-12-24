@@ -167,7 +167,7 @@ So the left side is $O_x(\log T)$. Going from $T_1$ back to $T$ costs $O(\log T)
 ::: solution exr:anxf-half-plane
 1. If $\psi(x) - x = O(x^\theta)$, then the integral in @eq:anxf-difference-integral converges absolutely and uniformly on $\sigma \ge \theta + \varepsilon$ for each $\varepsilon > 0$. So its value is holomorphic for $\sigma > \theta$. The left side has a pole at each zero of $\zeta(s)$. Hence there is no zero with $\sigma > \theta$, and $\Theta \le \theta$.
 2. Take $T = x$ and $\eta = 1 - \Theta$ in part 1 of @prop:anxf-region-to-error. The error is $O\big( (x^\Theta + 1) \log^2 x \big)$.
-3. By part 1 only $\theta \ge \Theta$ are possible, and by part 2 every $\theta > \Theta$ is possible. We know that $\frac12 \le \Theta \le 1$. But nobody has proved $\Theta < 1$. So no number $\theta < 1$ is known to be possible.
+3. By part 1 only $\theta \ge \Theta$ are possible, and by part 2 every $\theta > \Theta$ is possible. We know that $\frac12 \le \Theta \le 1$. But no refereed proof of $\Theta < 1$ is known as of December 2026. So no number $\theta < 1$ is proved to be possible. (@sec:anzr-general names a preprint that claims $\Theta \le \frac78$. This answer does not use it.)
 :::
 
 ::: solution exr:anxf-region-from-error

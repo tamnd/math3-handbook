@@ -18,11 +18,11 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathsf{D}(\mathcal{A})$ | the derived category of an abelian category | @sec:dcat-definition |
-| $\mathsf{D}^b(\mathcal{A})$ | the part with bounded cohomology, in the same way with + and - for one bound | @sec:dcat-definition |
-| $\mathsf{D}(R)$ | the derived category of the left modules over a ring R | @sec:dcat-definition |
+| $\mathsf{D}^b(\mathcal{A})$ | the part with bounded cohomology, in the same way with $+$ and $-$ for one bound | @sec:dcat-definition |
+| $\mathsf{D}(R)$ | the derived category of the left modules over a ring $R$ | @sec:dcat-definition |
 | $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ | the homotopy category of the complexes of injective objects that are bounded below | @sec:dcat-injectives |
-| $\mathsf{mod}_R$ | the category of the finitely generated left R-modules | @sec:dcat-injectives |
-| $e(X)$ | the class of a complex X with two cohomology objects | @sec:dcat-hereditary |
+| $\mathsf{mod}_R$ | the category of the finitely generated left $R$-modules | @sec:dcat-injectives |
+| $e(X)$ | the class of a complex $X$ with two cohomology objects | @sec:dcat-hereditary |
 | $\mathcal{T}^{\le 0}$ | the left half of a t-structure on a triangulated category | @sec:dcat-t-structures |
 | $\mathcal{T}^{\ge 1}$ | the right half of a t-structure on a triangulated category | @sec:dcat-t-structures |
-| $tG$ | the torsion subgroup of an abelian group G | @sec:dcat-t-structures |
+| $tG$ | the torsion subgroup of an abelian group $G$ | @sec:dcat-t-structures |

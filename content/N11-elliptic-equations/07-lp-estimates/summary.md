@@ -16,11 +16,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $T$ | the operator that takes f to a second derivative of the solution u of -Laplace u = f | @sec:ecz-weak-bound |
-| $K$ | the kernel of T, a second derivative of the fundamental solution | @sec:ecz-weak-bound |
-| $m$ | the multiplier of T, a function of the direction of the frequency | @sec:ecz-weak-bound |
-| $f_Q$ | the mean of f over the cube Q | @sec:ecz-cubes |
-| $\mathbb{R}^n_+$ | the open half-space of the points of R^n whose last coordinate is positive | @sec:ecz-inequality |
+| $T$ | the operator that takes $f$ to a second derivative of the solution $u$ of $-\Delta u = f$ | @sec:ecz-weak-bound |
+| $K$ | the kernel of $T$, a second derivative of the fundamental solution | @sec:ecz-weak-bound |
+| $m$ | the multiplier of $T$, a function of the direction of the frequency | @sec:ecz-weak-bound |
+| $f_Q$ | the mean of $f$ over the cube $Q$ | @sec:ecz-cubes |
+| $\mathbb{R}^n_+$ | the open half-space of the points of $\mathbb{R}^n$ whose last coordinate is positive | @sec:ecz-inequality |
 | $\omega$ | the modulus of continuity of the leading coefficients | @sec:ecz-variable |
 | $\Lambda$ | a bound for the coefficients of lower order of an operator | @sec:ecz-variable |
 | $M$ | a bound for a mean oscillation or the constant of a reverse Hölder inequality | @sec:ecz-oscillation |
