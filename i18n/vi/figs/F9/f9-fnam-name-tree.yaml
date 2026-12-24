@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-fnam-name-tree.py in Vietnamese.
+'level 0': 'tầng 0'
+'level 1': 'tầng 1'
+'level 2': 'tầng 2'
+alt:
+  f9-fnam-name-tree: "Một cây với tên rho ở trên cùng, tại tầng 2. Ba cạnh đi xuống từ rho: cạnh với điều kiện 1 đến sigma ở tầng 1, cạnh với điều kiện a đến tên rỗng ở tầng 0, và cạnh với điều kiện b đến nu ở tầng 1. Từ sigma có một cạnh với điều kiện a đi đến tên rỗng, và từ nu có một cạnh với điều kiện 1 đi đến tên rỗng."

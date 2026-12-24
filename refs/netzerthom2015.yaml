@@ -1,0 +1,13 @@
+key: netzerthom2015
+type: article
+authors: [Tim Netzer, Andreas Thom]
+title: "Kazhdan's property (T) via semidefinite optimization"
+journal: Experimental Mathematics
+volume: 24
+number: 3
+year: 2015
+pages: 371-374
+doi: 10.1080/10586458.2014.999149
+arxiv: "1411.2488"
+open: true
+note: A sum of squares for SL(3, Z), found by a semidefinite program and rounded to a proof.

@@ -22,9 +22,9 @@ def tex(m, s):
     return ("-" if s < 0 else "") + f"[{e}]"
 
 
-ALT = ("A table with the rows [0], [sqrt 2], [-sqrt 2] and the columns [sqrt 2] and -[0]. The cells are [sqrt 2], -[0]; "
-       "[2 sqrt 2], -[sqrt 2]; [0], -[-sqrt 2]. The cells [sqrt 2] and -[sqrt 2] have a circle, the cells [0] and -[0] "
-       "a square. The cells [2 sqrt 2] and -[-sqrt 2] are shaded.")
+ALT = ("A table with the rows [0], [sqrt 2], [-sqrt 2] and the columns [sqrt 2] and -[0]. The cells are [sqrt 2], "
+       "-[0]; [2 sqrt 2], -[sqrt 2]; [0], -[-sqrt 2]. The cells [sqrt 2] and -[sqrt 2] have a circle, the cells [0] "
+       "and -[0] a small upright rectangle. The cells [2 sqrt 2] and -[-sqrt 2] are shaded.")
 
 
 @figure("t8-dlwt-product", size=(4.25, 2.0), aspect="auto", alt=ALT)

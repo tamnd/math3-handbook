@@ -20,9 +20,10 @@ for k, n in enumerate(CUTS):
     err = LONG - Fraction(p, 10**n)
     assert Fraction(1, 10 ** ONES[k + 1]) <= err < Fraction(2, 10 ** ONES[k + 1])
 
-ALT = ("A row of 30 boxes with the decimals of Liouville's constant. The digit 1 is in the places 1, 2, 6 and 24, and all other "
-       "digits are 0. Below the row are four bars, one for each cut after a digit 1. A dark part shows the digits of the "
-       "fraction, and a light part shows the zeros up to the next digit 1. The light part after the place 24 leaves the picture.")
+ALT = ("A row of 30 boxes with the decimals of Liouville's constant. The digit 1 is in the places 1, 2, 6 and 24, "
+       "and all other digits are 0. Below the row are four bars, one for each cut after a digit 1. A thick part "
+       "shows the digits of the fraction, and a thin part shows the zeros up to the next digit 1. The thin part "
+       "after the place 24 leaves the picture.")
 
 
 @figure("t8-dliu-constant", size=(FULL, 1.75), aspect="auto", alt=ALT)

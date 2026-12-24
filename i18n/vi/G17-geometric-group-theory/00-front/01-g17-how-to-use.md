@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G17-geometric-group-theory/00-front/01-g17-how-to-use.md
-source_hash: "c0ee5906"
+source_hash: "54f1cd86"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,11 +44,11 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã biết nhóm,
 
 Bạn không cần biết đa tạp nào ngoài các mặt, và không cần nhóm Lie hay xác suất. Bạn cần các phần sau của những cuốn trước.
 
-- Từ A3 Nhóm: các Chương 2 đến 4, 7, 10 và 11. Nhóm tự do và phép trình bày trong Chương 11 được dùng ở mọi chương, và nhóm lũy linh trong Chương 10 được dùng cho cột mốc.
+- Từ A3 Nhóm: các Chương 2 đến 4, 7, 8, 10 và 11. Nhóm tự do và phép trình bày trong Chương 11 được dùng ở mọi chương, và nhóm lũy linh trong Chương 10 được dùng cho cột mốc.
 - Từ G5 Tôpô đại số: các Chương 1 đến 5 cho nhóm cơ bản, các không gian phủ, tích tự do và danh sách các mặt compact. Các Chương 6 và 11 cho đồng điều và dạng giao, mà chỉ Chương 10 của cuốn sách này dùng nhiều.
 - Từ G3 Đường cong và mặt: Mục 12.3 về mặt phẳng hyperbolic, và các Mục 9.4 và 10.3 về diện tích của tam giác và đa giác.
-- Từ N7 Giải tích hàm: Chương 2 về không gian Hilbert và Chương 8 về phổ. Bạn cũng cần các Mục 4.6 và 7.2 đến 7.6 về các định lý tách và giới hạn yếu. Bạn cần thêm các Mục 11.5 và 11.6 về các đại số toán tử và các hàm của một toán tử. Các Chương 3, 7 và 8 của cuốn sách này dùng các mục đó, còn các chương khác chỉ cần rất ít từ N7.
-- Từ N6 Độ đo: Mục 1.6 về các tập nghịch lý, và Mục 12.4 về các độ đo dựng từ phiếm hàm.
+- Từ N7 Giải tích hàm: Chương 2 về không gian Hilbert và Chương 8 về phổ. Bạn cũng cần các Mục 3.2, 3.4 và 4.6 về chuẩn, không gian đối ngẫu và việc tách các tập lồi. Các Mục 11.3, 11.5 và 11.6 cho các đại số toán tử và các hàm của một toán tử. Các Chương 3, 7 và 8 của cuốn sách này dùng các mục đó, còn các chương khác chỉ cần rất ít từ N7.
+- Từ N6 Độ đo: Mục 1.6 về các tập nghịch lý, và các Mục 12.4 và 12.5 về các độ đo dựng từ phiếm hàm.
 - Từ F3 Lý thuyết tập hợp: siêu lọc trong Mục 9.2, cho một mục của Chương 2.
 
 Bao đóng của cuốn sách này cũng chứa A1, A2, A4, F1, G1, N1, N2 và N3, và các tập phổ thông. Hãy làm bài kiểm tra @sec:g17-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
@@ -111,7 +111,7 @@ Phần IV, các Chương 9 đến 11, là về độ cong không dương và cá
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:g17-chapter-graph kiểm tra điều này theo từng mục.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa các mục mà các định nghĩa và chứng minh của nó dùng, và chương trình của @fig:g17-chapter-graph kiểm tra điều này theo từng mục. Một vài ví dụ và nhận xét trích dẫn các mục khác, và bạn có thể bỏ qua chúng.
 
 - Cột mốc: các Mục 1.1 đến 1.4, 1.6, 1.7, 2.1, 2.2 và 3.1 đến 3.8.
 - Lộ trình đến A25 Nhóm hyperbolic và nhóm lập phương hóa: các Chương 1, 2, 4, 5, 6, 9 và 11.

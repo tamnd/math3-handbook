@@ -30,5 +30,5 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 12. Let $U$ be a unitary operator on a Hilbert space $\mathcal{H}$, and let $V$ be the set of all $v$ with $Uv = v$. Show that $V$ is a closed subspace, and that $U$ maps the orthogonal complement of $V$ into itself.
 13. On $\ell^2(\mathbb{Z})$ let $(Af)(n) = \tfrac{1}{2}(f(n - 1) + f(n + 1))$. Show that $A$ is self-adjoint and that its norm is 1. Is there a function $f \ne 0$ in $\ell^2(\mathbb{Z})$ with $Af = f$?
-14. Let $e_1, e_2, \dots$ be an orthonormal sequence in a Hilbert space. Show that it converges weakly to 0, and that it does not converge in norm. Find convex combinations of the $e_k$ that converge to 0 in norm.
+14. Let $C$ be a nonempty closed convex subset of a Hilbert space. Show that exactly one point of $C$ has the least norm. Let $U$ be a unitary operator that maps $C$ into itself. Show that $U$ fixes this point.
 15. Let $T$ be a bounded self-adjoint operator on a Hilbert space with $\langle Tx, x \rangle \ge 0$ for each $x$, and let $R$ be its positive square root. Show that $Rx = 0$ exactly if $Tx = 0$. Show that $\lVert Rx \rVert^2 = \langle Tx, x \rangle$.

@@ -1361,6 +1361,8 @@ symbols:
     volume: S22
     concept: data-residual
     local:
+      - scope: D14/01-time-hierarchy
+        meaning: the excess of the zone i, in the simulation of Hennie and Stearns
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
@@ -1484,6 +1486,8 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - meaning: the mean of a loop \gamma in a vector space, as \overline{\gamma}
+        scope: G9/11-immersions-h-principle
       - meaning: the complement of a graph G, as \overline{G}
         scope: D1
       - meaning: the block of digits that repeats in a repeating decimal, as 0.\overline{3}
@@ -1516,8 +1520,6 @@ symbols:
         meaning: the projective closure of an affine variety X, as \overline{X}
       - scope: N12
         meaning: the closure of a closable operator A
-      - meaning: the mean of a loop \gamma in a vector space, as \overline{\gamma}
-        scope: G9/11-immersions-h-principle
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -1750,6 +1752,8 @@ symbols:
     local:
       - scope: N16/09-ornstein-theorem
         meaning: 'the Pinsker algebra of a system, as \mathcal{P}(T)'
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the unicorn path between two arcs, as \mathcal{P}(a, b)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -2332,6 +2336,8 @@ symbols:
         meaning: the logistic function 1/(1 + e^(-x))
       - scope: T8
         meaning: 'the length of a polynomial P, the sum of the absolute values of its coefficients, as L(P)'
+      - scope: G17/08-property-t
+        meaning: 'the link graph of a finite set S of generators, as L(S)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2454,6 +2460,8 @@ symbols:
     local:
       - scope: G4
         meaning: the vector space of the smooth sections of a vector bundle E
+      - scope: G17/08-property-t
+        meaning: 'the Cayley graph of a quotient, as \Gamma(G/N)'
       - scope: D4/05-local-lemma
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
       - scope: G6/10-fuchsian-groups
@@ -2621,6 +2629,8 @@ symbols:
         meaning: 'the weights that certify the value f(x), as \alpha(x)'
       - scope: P8/03-concentration
         meaning: 'the concentration function of a metric space with a probability measure'
+      - scope: G17/08-property-t
+        meaning: 'an affine isometric action of a group on a Hilbert space, as \alpha(g)'
   # D1 Discrete Mathematics, Chapter 15
   - latex: 'H_{.}'
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
@@ -3293,6 +3303,8 @@ symbols:
         meaning: the regular tree in which each vertex has the valence k, as T_k
       - scope: N16/12-amenable-groups
         meaning: 'the map of the group element g in an action, as T_g'
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the left Dehn twist about a curve a, as T_a'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4006,6 +4018,8 @@ symbols:
         meaning: 'a constant in the large sieve inequality, the best one or a bound for it'
       - scope: G17/03-growth
         meaning: 'the operator 1 - A for the mean A of the right translations by the generators of a group'
+      - scope: G17/08-property-t
+        meaning: 'the element |S| - \sum_{s \in S} s of the group ring for a finite set S of generators'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4473,6 +4487,8 @@ symbols:
     local:
       - scope: N8
         meaning: the circle R/2piZ with the measure dtheta/2pi
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the torus \mathbb{R}^2/\mathbb{Z}^2'
   - latex: 'V_4'
     meaning: the Klein four-group
     concept: klein-four-group
@@ -8237,6 +8253,8 @@ symbols:
         meaning: the critical cone C(x, lambda) of a KKT point x with the multipliers lambda
       - scope: A8
         meaning: the space of the class functions on a finite group G, as C(G)
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the curve graph of the closed surface S_g, as \mathcal{C}(S_g)'
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
@@ -8593,6 +8611,8 @@ symbols:
         meaning: the index of a geodesic \gamma, as i(\gamma)
       - scope: G7/08-divisors-riemann-roch
         meaning: the index of speciality i(D) of a divisor D on a curve
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the geometric intersection number of two curves, as i(a, b)'
   # F5 Computability, Chapter 2
   - latex: '\sqcup'
     meaning: the blank symbol of a tape
@@ -9595,6 +9615,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: N11/11-quasilinear-equations
         meaning: the area of the graph of a function u, as \mathcal{A}(u)
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the arc graph of a surface with marked points, as \mathcal{A}(S)'
   - latex: '\mathcal{L}(.)'
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
@@ -10317,6 +10339,8 @@ symbols:
         meaning: the intersection number modulo 2 of two submanifolds, as S . Z
       - scope: G9/04-oriented-intersection
         meaning: the oriented intersection number of two submanifolds, as S . T
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the algebraic intersection number of two oriented curves or homology classes, as x \cdot y'
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -12845,6 +12869,9 @@ symbols:
     meaning: the subharmonic functions on a bounded open set that are continuous on the closure and at most g on the boundary
     concept: perron-method
     volume: N9
+    local:
+      - scope: G17/10-mapping-class-groups
+        meaning: 'the closed oriented surface of genus g, as S_g, and with n marked points, as S_{g,n}'
   - latex: 'u_g'
     meaning: the Perron solution for the boundary function g, the supremum of the family S_g
     concept: perron-method
@@ -14785,6 +14812,8 @@ symbols:
         meaning: 'the number of elements of the ball B(n) of a group'
       - scope: P8/12-generic-chaining
         meaning: 'the mean supremum of the Bernoulli process on a set T, as b(T)'
+      - scope: G17/08-property-t
+        meaning: 'the cocycle of an affine isometric action, the image of 0 under \alpha(g), as b(g)'
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
@@ -15109,6 +15138,9 @@ symbols:
     meaning: the r-jet of a smooth map f, as a map from its domain to the manifold of jets
     concept: jet-of-map
     volume: G9
+  - latex: '\operatorname{tn}(.)'
+    meaning: the turning number of a closed regular curve in the plane, the number of turns of its tangent
+    volume: G9
   # G12 Lie Groups, Chapter 11
   - latex: '\kappa_\theta'
     meaning: 'the form -\kappa(X, \theta Y) of a Cartan involution, an inner product'
@@ -15414,6 +15446,19 @@ symbols:
     meaning: 'the universal cover of the Salvetti complex of a finite graph \Gamma'
     concept: salvetti-complex
     volume: G17
+  # G17 Geometric Group Theory, Chapter 10
+  - latex: '\operatorname{Mod}(.)'
+    meaning: 'the mapping class group of a surface S, as \operatorname{Mod}(S)'
+    concept: mapping-class-group
+    volume: G17
+  - latex: '\operatorname{PMod}(.)'
+    meaning: 'the group of the mapping classes of S that fix each marked point, as \operatorname{PMod}(S)'
+    concept: mapping-class-group
+    volume: G17
+  - latex: '\mathcal{I}(.)'
+    meaning: 'the Torelli group of the closed surface of genus g, as \mathcal{I}(S_g)'
+    concept: torelli-group
+    volume: G17
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
@@ -15685,14 +15730,6 @@ symbols:
     meaning: the twisted sphere \Sigma_\varphi, two discs glued by a diffeomorphism \varphi of the boundary sphere; also \Sigma_E, the boundary of the plumbing along E_8
     concept: twisted-sphere
     volume: G9
-  # D7 Extremal Combinatorics, Chapter 12
-  - latex: 'd_{\mathcal{H}}(.)'
-    meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
-    concept: maximum-codegree
-    volume: D7
-  - latex: '\operatorname{tn}(.)'
-    meaning: the turning number of a closed regular curve in the plane, the number of turns of its tangent
-    volume: G9
   # D7 Extremal Combinatorics, Chapter 10
   - latex: '\mathcal{F}^\sigma_\ell'
     meaning: 'the flags of size \ell of the type \sigma, up to isomorphism'
@@ -15739,6 +15776,43 @@ symbols:
     meaning: 'the forcing relation defined in M by recursion, with names and conditions only'
     concept: forcing-relation
     volume: F9
+  # D14 Computational Complexity, Chapter 1
+  - latex: '\mathrm{DTIME}(.)'
+    meaning: the sets that a machine with several tapes decides in time O(T(n)), as \mathrm{DTIME}(T)
+    concept: multitape-time-class
+    volume: D14
+  - latex: '\operatorname{bin}(.)'
+    meaning: the binary numeral of a positive integer m, as \operatorname{bin}(m)
+    volume: D14
+  - latex: '\mathrm{E}'
+    meaning: the sets that a machine decides in time 2^{O(n)}
+    concept: complexity-class-exp
+    volume: D14
+  - latex: '\mathrm{EXP}'
+    meaning: the sets that a machine decides in time 2^{p(n)} for a polynomial p
+    concept: complexity-class-exp
+    volume: D14
+  - latex: 'K_{\mathrm{EXP}}'
+    meaning: the bounded halting problem with the time in binary, which is EXP-complete
+    concept: complexity-class-exp
+    volume: D14
+  - latex: '\mathrm{NTIME}(.)'
+    meaning: the sets that a nondeterministic machine decides in time O(T(n)), as \mathrm{NTIME}(T)
+    concept: ntime-class
+    volume: D14
+  - latex: '\mathrm{NE}'
+    meaning: the sets that a nondeterministic machine decides in time 2^{O(n)}
+    concept: ntime-class
+    volume: D14
+  - latex: '\mathrm{NEXP}'
+    meaning: the sets that a nondeterministic machine decides in time 2^{p(n)} for a polynomial p
+    concept: ntime-class
+    volume: D14
+  # D7 Extremal Combinatorics, Chapter 12
+  - latex: 'd_{\mathcal{H}}(.)'
+    meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
+    concept: maximum-codegree
+    volume: D7
   # D7 Extremal Combinatorics, Chapter 11
   - latex: 'W_G'
     meaning: 'the graphon of a graph G with n vertices, 1 on the blocks of side 1/n that belong to edges and 0 elsewhere'
