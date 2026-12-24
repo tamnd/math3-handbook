@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dgeo-error-plot.py in Vietnamese.
+alt:
+  t8-dgeo-error-plot: "Một đồ thị với q từ 1 đến 5000 trên một trục lôgarit và tích của căn bậc hai của q với sai số trên trục đứng, lên đến 2. Khoảng một trăm chấm rải khắp đồ thị. Mười chấm lớn là các mẫu số tốt nhất. Tất cả chúng nằm dưới một đường thẳng nằm ngang ở độ cao 1, và chấm cuối cùng ở gần 0.2."
