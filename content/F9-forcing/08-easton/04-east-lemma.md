@@ -17,6 +17,8 @@ Let $\lambda$ be an infinite cardinal of $M$. Let $\mathbb{P}, \mathbb{Q} \in M$
 What each factor keeps after the other one. From $M$ to $M[H]$ the poset $\mathbb{Q}$ is $\lambda^+$-closed, and $\mathbb{P}$ keeps its chain condition. From $M$ to $M[G]$ the poset $\mathbb{P}$ has the $\lambda^+$-cc. After it $\mathbb{Q}$ can lose its closure, but it adds no new function on $\lambda$.
 :::
 
+The proof of part 2 is the hardest one of this chapter. On a first reading you can skip it, since later we use only the statement.
+
 ::: proof
 *Part 1.* The ordinal $\lambda^+$ of $M$ is still a cardinal in $M[H]$, by @thm:pcar-closed. Suppose that in $M[H]$ there is an antichain of $\mathbb{P}$ of this size. Then there is an injective function $a : \lambda^+ \to \mathbb{P}$ in $M[H]$ with pairwise incompatible values. Let $\dot a$ be a name for $a$. Some $q_0 \in H$ forces that $\dot a$ is such a function.
 

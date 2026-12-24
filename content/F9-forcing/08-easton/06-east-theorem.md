@@ -2,7 +2,7 @@
 title: Easton's theorem
 ---
 
-All tools are ready. We force with the Easton product over a model of GCH. At each regular $\lambda$ we cut it into two parts and apply Easton's lemma. First we write down what the last two sections give together.
+We force with the Easton product over a model of GCH. At each regular $\lambda$ we cut it into two parts and apply Easton's lemma. First we write down what the last two sections give together.
 
 ::: corollary cor:east-low (Functions on λ come from the lower part)
 Let GCH be true in $M$, let $E \in M$ be an Easton function in $M$, and let $G$ be generic on $\mathbb{P} = \mathbb{P}_E^M$ over $M$. Let $\lambda$ be an infinite regular cardinal of $M$, and let $G^{\le \lambda} = G \cap \mathbb{P}^{\le \lambda}$. Then each function from $\lambda$ to the ordinals that is in $M[G]$ is in $M[G^{\le \lambda}]$.

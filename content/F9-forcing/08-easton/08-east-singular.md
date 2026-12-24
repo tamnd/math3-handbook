@@ -33,7 +33,7 @@ So $2^\kappa$ is again the least value that the two laws allow, given the values
 ::: example ex:east-aleph-omega (Two values at ℵ_ω)
 *First model.* Let $E(\aleph_n) = \aleph_{n + 2}$ for all $n \in \omega$. Then $\rho = 2^{<\aleph_\omega} = \sup_n \aleph_{n + 2} = \aleph_\omega$. Its cofinality is $\aleph_0$. So $2^{\aleph_\omega} = \aleph_{\omega + 1}$. GCH fails at each $\aleph_n$, and it holds at $\aleph_\omega$.
 
-*Second model.* Let $E(\aleph_n) = \aleph_{\omega + 1}$ for all $n \in \omega$. Then $\rho = \aleph_{\omega + 1}$. Its cofinality is greater than $\aleph_\omega$, so $2^{\aleph_\omega} = \aleph_{\omega + 1}$. The result is the same, but for another reason. With $E(\aleph_n) = \aleph_{\omega + 5}$ in place of $\aleph_{\omega + 1}$ we get $2^{\aleph_\omega} = \aleph_{\omega + 5}$.
+*Second model.* Let $E(\aleph_n) = \aleph_{\omega + 1}$ for all $n \in \omega$. Then $\rho = \aleph_{\omega + 1}$. Its cofinality is greater than $\aleph_\omega$, so $2^{\aleph_\omega} = \aleph_{\omega + 1}$. With $E(\aleph_n) = \aleph_{\omega + 5}$ in place of $\aleph_{\omega + 1}$ we get $2^{\aleph_\omega} = \aleph_{\omega + 5}$.
 :::
 
 ::: figure fig:east-singular {fig=f9-east-singular width=0.92}
@@ -70,7 +70,7 @@ Let $\kappa$ be a singular cardinal of uncountable cofinality. If $2^\mu = \mu^+
 
 So a singular cardinal of uncountable cofinality is never the first place where GCH fails. For example, if $2^{\aleph_\alpha} = \aleph_{\alpha + 1}$ for all $\alpha < \omega_1$, then $2^{\aleph_{\omega_1}} = \aleph_{\omega_1 + 1}$.
 
-The first proof of Silver used a generic ultrapower [@silver1975]. We give the proof of Baumgartner and Prikry, which uses only stationary sets [@baumgartnerprikry1976]. The idea is this. A subset $X \subseteq \kappa$ is described by its initial parts $X \cap \kappa_\alpha$. By GCH below $\kappa$ there are only $\kappa_\alpha^+$ possible parts at $\alpha$. So $X$ becomes a function on $\operatorname{cf}(\kappa)$ with small values. Two different sets give two functions that differ from some place on. How many functions with this property can there be?
+The first proof of Silver used a generic ultrapower [@silver1975]. We give the proof of Baumgartner and Prikry, which uses only stationary sets [@baumgartnerprikry1976]. The idea is this. A subset $X \subseteq \kappa$ is described by its initial parts $X \cap \kappa_\alpha$. By GCH below $\kappa$ there are only $\kappa_\alpha^+$ possible parts at $\alpha$. So $X$ becomes a function on $\operatorname{cf}(\kappa)$ with small values. Two different sets give two functions that differ from some place on. How many functions with this property can there be? Two lemmas give the answer, and you can skip their proofs on a first reading.
 
 For the rest of the section we fix the following.
 

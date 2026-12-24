@@ -29,7 +29,7 @@ In words: from $\kappa$ on, $2^\mu$ is the least cardinal that the two laws allo
 The hypothesis $\operatorname{cf}(\lambda) > \kappa$ cannot be weakened, since the law of cofinality for $2^\kappa = \lambda$ is this hypothesis.
 
 ::: example ex:east-values (Three choices for the power of ℵ₁)
-Let $\kappa = \aleph_1$. We take three values for $\lambda$. For each of them the theorem gives the powers in the table. The program of Section 8.9 gives the same rows.
+Let $\kappa = \aleph_1$. We take three values for $\lambda$. For each of them the theorem gives the powers in the table.
 
 | $\lambda$ | $2^{\aleph_0}$ | $2^{\aleph_1}$ | $2^{\aleph_2}$ | $2^{\aleph_3}$ | $2^{\aleph_4}$ | $2^{\aleph_\omega}$ |
 |---|---|---|---|---|---|---|

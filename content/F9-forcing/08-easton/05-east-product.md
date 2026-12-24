@@ -72,7 +72,7 @@ We show that $|\hat p| < \lambda$. The part at the coordinate $\lambda$ is $p(\l
 If $\hat p \cup \hat q$ is a function, then $p$ and $q$ are compatible: the condition $r$ with $r(\kappa) = p(\kappa) \cup q(\kappa)$ is below both. (Where one of the two is not defined we take the other one.) So if $p$ and $q$ are incompatible, then $\hat p$ and $\hat q$ are incompatible in $\operatorname{Fn}(I, 2, \lambda)$. An antichain in the lower part gives an antichain of the same size in $\operatorname{Fn}(I, 2, \lambda)$. By @cor:pcar-fn this size is at most $2^{<\lambda}$, and $2^{<\lambda} = \lambda$ by GCH.
 :::
 
-For an inaccessible $\lambda$ the support condition is what makes $\hat p$ small in part 3. Behind @cor:pcar-fn stands the Δ-system lemma, and it needs $\lambda^{<\lambda} = \lambda$. This is the place where GCH in the ground model is used.
+Part 3 has three kinds of $\lambda$. For $\lambda = \omega$ there is at most one coordinate, and for a successor cardinal the support condition gives no work. For an inaccessible $\lambda$ this condition makes $\hat p$ small. Behind @cor:pcar-fn stands the Δ-system lemma, and it needs $\lambda^{<\lambda} = \lambda$. This is the place where GCH in the ground model is used.
 
 ::: figure fig:east-split {fig=f9-east-split width=0.92}
 The product $\mathbb{P}_E$ cut at $\lambda$. The lower part has the coordinates $\kappa \le \lambda$, and its conditions have size less than $\lambda$. It has the $\lambda^+$-cc. The upper part has the coordinates $\kappa > \lambda$, and it is $\lambda^+$-closed. All subsets of $\lambda$ in $M[G]$ come from the lower part.

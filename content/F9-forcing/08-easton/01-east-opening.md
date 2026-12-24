@@ -2,7 +2,7 @@
 title: What can the powers be?
 ---
 
-For each infinite cardinal $\kappa$ there is a cardinal $2^\kappa$, the size of $\mathcal{P}(\kappa)$. The class function that sends each infinite cardinal $\kappa$ to $2^\kappa$ is the **continuum function**. GCH (@def:cof-gch) says that it sends each cardinal to its successor. Without GCH we know less. What do we know?
+For each infinite cardinal $\kappa$ there is a cardinal $2^\kappa$, the size of $\mathcal{P}(\kappa)$. The class function that sends each infinite cardinal $\kappa$ to $2^\kappa$ is the **continuum function**. GCH (@def:cof-gch) says that it sends each cardinal to its successor. What do we know without GCH?
 
 ## A game with four values
 
