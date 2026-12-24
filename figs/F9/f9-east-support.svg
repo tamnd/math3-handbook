@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.84pt" height="127.36pt" viewBox="0 0 346.84 127.36">
 <!-- figure f9-east-support from figs/F9/f9-east-support.py, function support; fig:east-support -->
-<metadata id="m3-figure">{"name": "f9-east-support", "source": "figs/F9/f9-east-support.py", "function": "support", "labels": ["fig:east-support"], "sha256": "e9b29444de07073e7314ba860544dd819d1d60c7c2f1f972e7f6e8277304d790", "alt": "Twenty-one columns side by side, whose heights increase from left to right. They stand for regular cardinals, and five have the names aleph_0, aleph_1, aleph_2, theta_0 and theta_1. In some columns the lower part is dark. The first group ends before theta_0: its last three columns are empty. The column theta_0 has a dark part again. The second group ends before theta_1 with three empty columns, and theta_1 has a dark part again. Braces under the empty columns say no support."}</metadata>
+<metadata id="m3-figure">{"name": "f9-east-support", "source": "figs/F9/f9-east-support.py", "function": "support", "labels": ["fig:east-support"], "sha256": "d9deb04513563a9b76042b8284271c4a7c0651f48fc6b47c6e35d4f09b2e7a19", "alt": "Twenty-one columns side by side, whose heights increase from left to right. They stand for regular cardinals, and five have the names aleph_0, aleph_1, aleph_2, theta_0 and theta_1. In some columns the lower part is dark. The first group ends before theta_0: its last three columns are empty. The column theta_0 has a dark part again. The second group ends before theta_1 with three empty columns, and theta_1 has a dark part again. Braces under the empty columns have the label empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
