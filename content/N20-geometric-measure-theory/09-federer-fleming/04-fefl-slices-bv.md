@@ -8,7 +8,7 @@ Let $I = (i_1 < \dots < i_m)$, let $\pi(x) = (x_{i_1}, \dots, x_{i_m})$ be the c
 
 ::: example ex:fefl-circle-slices (Slices of a circle)
 Let $T$ be the unit circle, run counterclockwise, and $\pi(x_1, x_2) = x_1$. For $|y| < 1$ let $s = \sqrt{1 - y^2}$. The lower half of the circle runs to the right and the upper half to the left, so
-$$ T(\psi(x_1) \, \varphi \, dx_1) = \int_{-1}^1 \psi(y) \, \big( \varphi(y, -s) - \varphi(y, s) \big) \, dy . $$
+$$ T(\psi(x_1) \, \varphi \, dx^1) = \int_{-1}^1 \psi(y) \, \big( \varphi(y, -s) - \varphi(y, s) \big) \, dy . $$
 The slice at $y$ is $[\![(y, -s)]\!] - [\![(y, s)]\!]$. For $y$ near $0$ the two points move slowly with $y$. Near $y = 1$ they move fast, with the speed $\frac{|y|}{s}$. There the projection of the length measure has the large density $\frac2s$. In @fig:fefl-slices a curve has one point over some positions and three over others.
 :::
 
@@ -32,7 +32,7 @@ Let $T$ be a normal current of dimension $m \ge 1$ on $\mathbb{R}^n$ with compac
 $$ |T_y(\varphi) - T_{y'}(\varphi)| \le c \, |y - y'| \, \big( M\nu(y) + M\nu(y') \big) . $$ {#eq:fefl-slices-lipschitz}
 :::
 
-We write $T_y = \langle T, \pi, y \rangle$ and call it the *slice* of $T$ over $y$. For $m = 1$ and $\pi(x) = x_i$ this is the slice $\langle T, x_i, y \rangle$ of @def:curr-slice for almost every $y$. In both cases the integral of $\psi(y)$ times the slice at $\varphi$ is $T(\psi(x_i) \, \varphi \, dx_i)$, and the $T_y$ are unique. Part 3 says that the slices are a Lipschitz function of $y$ on each set $\{M\nu \le \lambda\}$, if we measure their distance with test functions $\varphi$ as in the flat norm. The next lemma shows that such sets are large.
+We write $T_y = \langle T, \pi, y \rangle$ and call it the *slice* of $T$ over $y$. For $m = 1$ and $\pi(x) = x_i$ this is the slice $\langle T, x_i, y \rangle$ of @def:curr-slice for almost every $y$. In both cases the integral of $\psi(y)$ times the slice at $\varphi$ is $T(\psi(x_i) \, \varphi \, dx^i)$, and the $T_y$ are unique. Part 3 says that the slices are a Lipschitz function of $y$ on each set $\{M\nu \le \lambda\}$, if we measure their distance with test functions $\varphi$ as in the flat norm. The next lemma shows that such sets are large.
 
 ::: lemma lem:fefl-maximal (Maximal function) {lean="none: Mathlib has no functions of bounded variation of several variables"}
 
