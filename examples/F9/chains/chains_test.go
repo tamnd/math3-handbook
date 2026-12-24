@@ -23,7 +23,8 @@ func family(r *rand.Rand, n, m, k int) [][]int {
 func TestRandom(t *testing.T) {
 	r := rand.New(rand.NewSource(7))
 	for trial := 0; trial < 300; trial++ {
-		f := family(r, 1+r.Intn(30), 12, 1+r.Intn(4))
+		k := 1 + r.Intn(4)
+		f := family(r, 1+r.Intn(10*k), 12, k)
 		found, best := Find(f), Largest(f)
 		if !IsDeltaSystem(f, found) || !IsDeltaSystem(f, best) {
 			t.Fatalf("no Δ-system: %v or %v in %v", found, best, f)
