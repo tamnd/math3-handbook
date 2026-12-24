@@ -366,7 +366,7 @@ level: graduate
 prereqs: [F6, A8]
 pages: 400
 msc: [18M, 18D, 16T]
-status: planned
+status: writing
 ```
 
 **Why read it.** Tensor products of vector spaces, products of sets and composition of functors all follow the same rules, and string diagrams let you compute with them by drawing. You learn to recover a group or a Hopf algebra from its category of representations, an idea that runs through representation theory, quantum topology and physics.
