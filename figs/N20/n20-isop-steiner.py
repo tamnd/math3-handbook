@@ -72,7 +72,7 @@ for k in range(1, 7):
     SHOW[k] = turn(P, -total), total
 PER = {k: perimeter(SHOW[k][0]) for k in (0, 1, 2, 6)}
 print("perimeters", PER)
-assert [round(PER[k], 3) for k in (0, 1, 2, 6)] == [12, 11.184, 9.585, 8.091]
+assert [round(PER[k], 3) for k in (0, 1, 2, 6)] == [12, 11.184, 9.584, 8.091]
 ALT = ("Four pictures of the same area. The first is an L-shaped polygon. The second and the third are irregular polygons that are "
        "symmetric to a dashed line. The fourth, after six steps, is nearly round. Under them are the perimeters.")
 

@@ -58,7 +58,7 @@ We take the L-shaped polygon with the corners $(0, 0), (3, 0), (3, 1), (1, 1), (
 
 | Rounds | 0 | 1 | 2 | 4 | 6 | 8 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Seed 1 | 12.000 | 11.184 | 9.585 | 8.569 | 8.091 | 7.989 | 7.949 |
+| Seed 1 | 12.000 | 11.184 | 9.584 | 8.569 | 8.091 | 7.989 | 7.949 |
 | Seed 3 | 12.000 | 9.675 | 8.717 | 8.006 | 7.947 | 7.930 | 7.928 |
 
 By @thm:isop-inequality no value can be less than $2\sqrt{5\pi} = 7.927$. The table suggests that the perimeters tend to this number, but it is not a proof.
