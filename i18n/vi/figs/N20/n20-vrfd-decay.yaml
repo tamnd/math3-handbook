@@ -1,0 +1,6 @@
+# The labels of figs/N20/n20-vrfd-decay.py in Vietnamese.
+'three segments': 'ba đoạn thẳng'
+'$\text{graph of } |x|^{3/2}$': '$\text{đồ thị của } |x|^{3/2}$'
+'minimal graph': 'đồ thị cực tiểu'
+alt:
+  n20-vrfd-decay: "Một biểu đồ với các thang logarit. Bán kính đi từ 0.01 tới 1 và độ dôi từ 0.0001 tới 10. Đường của ba đoạn thẳng nằm ngang ở độ cao 3. Đường của đồ thị lũy thừa ba phần hai tăng chưa tới hai bậc lũy thừa của mười. Đường của đồ thị cực tiểu bắt đầu thấp nhất và tăng gần bốn bậc lũy thừa của mười."
