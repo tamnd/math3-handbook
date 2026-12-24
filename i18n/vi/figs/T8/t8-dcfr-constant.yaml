@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dcfr-constant.py in Vietnamese.
+alt:
+  t8-dcfr-constant: "Hai hình con gồm các chấm theo q từ 1 đến 100, đến độ cao 3. Phần lớn các chấm nằm rải rác. Bên trái, các chấm của các số Fibonacci nằm gần đường nét đứt ở 0.447. Bên phải, các chấm của 1, 2, 5, 12, 29 và 70 nằm gần đường nét đứt ở 0.354. Không chấm nào khác nằm thấp như vậy."

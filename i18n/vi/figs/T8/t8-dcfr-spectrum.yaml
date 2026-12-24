@@ -1,0 +1,4 @@
+# The labels of figs/T8/t8-dcfr-spectrum.py in Vietnamese.
+"Hall's ray": 'tia Hall'
+alt:
+  t8-dcfr-spectrum: "Hai trục số. Trục trên đi từ 2.2 đến 3.05 và có các chấm ở 2.236, 2.828, 2.973 và 2.996, và thêm các chấm gần 3. Giữa 2.236 và 2.828 không có chấm nào. Trục dưới đi từ 2 đến 7. Nó có các chấm nhỏ hơn 3, một chấm ở 3, một ở 3.46, một ở 3.61, và một tia đậm từ 6 trở đi."

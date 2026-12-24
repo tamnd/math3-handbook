@@ -56,7 +56,7 @@ A contractible space is homotopy equivalent to a point $P$ (@def:htpy-contractib
 
 ## Examples
 
-Each convex subset of $\mathbb{R}^n$ is contractible by @prop:htpy-convex. So $\mathbb{R}^n$, the disc $D^n$ and the simplex $\Delta^n$ have the homology of a point. So does each cone $C X$ (@prop:htpy-cone-contractible), and so does the infinite sphere $S^\infty$ (@prop:cw-s-infinity), though it contains all spheres $S^n$.
+Each nonempty convex subset of $\mathbb{R}^n$ is contractible by @prop:htpy-convex. So $\mathbb{R}^n$, the disc $D^n$ and the simplex $\Delta^n$ have the homology of a point. So does each cone $C X$ (@prop:htpy-cone-contractible), and so does the infinite sphere $S^\infty$ (@prop:cw-s-infinity), though it contains all spheres $S^n$.
 
 A deformation retraction is a homotopy equivalence (@lem:htpy-deformation-equivalence). The punctured space $\mathbb{R}^n \setminus \{ 0 \}$ retracts onto $S^{n-1}$ (@prop:htpy-punctured-space), so $H_k(\mathbb{R}^n \setminus \{ 0 \}) \cong H_k(S^{n-1})$ for each $k$. The Möbius band retracts onto its middle circle (@ex:htpy-mobius), so it has the homology of $S^1$. The theta graph and the figure eight have the same homotopy type (@prop:htpy-theta), so they have the same homology, which @sec:shom-examples found for the theta graph. The mapping cylinder of a map $f \colon X \to Y$ retracts onto $Y$ (@thm:htpy-mapping-cylinder), so it has the homology of $Y$.
 

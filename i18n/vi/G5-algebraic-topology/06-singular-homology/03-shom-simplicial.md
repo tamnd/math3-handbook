@@ -1,7 +1,7 @@
 ---
 title: "Phức đơn hình và phức Delta"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "669aceb1"
+source_hash: "603a615a"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$.
 Một **phức đơn hình** $\mathcal{K}$ trên một tập $V$ là một tập các tập con hữu hạn khác rỗng của $V$, gọi là các đơn hình. Mỗi tập một điểm $\{ v \}$ phải là một đơn hình, và mỗi tập con khác rỗng của một đơn hình phải là một đơn hình. Một đơn hình có $n + 1$ phần tử có số chiều $n$. Phức được gọi là có thứ tự nếu $V$ có một thứ tự toàn phần.
 :::
 
-Với một tập hữu hạn $V = \{ 0, 1, \ldots, m \}$, không gian của $\mathcal{K}$ là hợp $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ của các bao lồi của các tập $\{ e_v : v \in s \}$ với $s \in \mathcal{K}$. Chẳng hạn, các tập con của $\{ 0, 1, 2, 3 \}$ có nhiều nhất ba phần tử tạo thành một phức đơn hình, và không gian của nó là biên của tứ diện $\Delta^3$, một mặt cầu. $14$ tam giác $\{ i, i+1, i+3 \}$ và $\{ i, i+2, i+3 \}$ theo modulo $7$ của @fig:cw-triangulation, cùng với mọi tập con của chúng, tạo thành một phức đơn hình có không gian là mặt xuyến. Một phức đơn hình có không gian đồng phôi với $X$ là một phép tam giác phân của $X$.
+Với một tập hữu hạn $V = \{ 0, 1, \ldots, m \}$, không gian của $\mathcal{K}$ là hợp $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ của các bao lồi của các tập $\{ e_v : v \in s \}$ với $s \in \mathcal{K}$. Chẳng hạn, các tập con khác rỗng của $\{ 0, 1, 2, 3 \}$ có nhiều nhất ba phần tử tạo thành một phức đơn hình, và không gian của nó là biên của tứ diện $\Delta^3$, một mặt cầu. $14$ tam giác $\{ i, i+1, i+3 \}$ và $\{ i, i+2, i+3 \}$ theo modulo $7$ của @fig:cw-triangulation, cùng với mọi tập con khác rỗng của chúng, tạo thành một phức đơn hình có không gian là mặt xuyến. Một phức đơn hình có không gian đồng phôi với $X$ là một phép tam giác phân của $X$.
 
 Một phức đơn hình là cứng nhắc. Hai cạnh phân biệt có các cặp đầu mút phân biệt, nên một phức có $V$ đỉnh có nhiều nhất $V(V-1)/2$ cạnh. Trong một phép tam giác phân của mặt xuyến, mỗi cạnh nằm trong hai tam giác, nên $2E = 3F$. Cùng với $V - E + F = 0$ (@prop:shom-euler), điều này cho $E = 3V$, và khi đó $3V \le V(V-1)/2$ cho $V \ge 7$. Khái niệm tiếp theo cho phép dán một đơn hình vào chính nó, và nó cho mặt xuyến với một đỉnh.
 
@@ -83,7 +83,7 @@ Như vậy các nhóm $C^\Delta_n(X)$ cùng với biên @eq:shom-boundary tạo 
 Nếu $X$ hữu hạn thì $C^\Delta_n(X) \cong \mathbb{Z}^{c_n}$, với $c_n$ là số đơn hình $n$ chiều, và @thm:shom-snf-homology tính được $H^\Delta_n(X)$. Thoạt nhìn, các nhóm này phụ thuộc vào phức Delta, không chỉ vào không gian của nó. Mục 6.7 phát biểu rằng chúng chỉ phụ thuộc vào không gian.
 
 ::: example ex:shom-tetrahedron (Biên của một tứ diện)
-Cho $X$ là phức đơn hình có thứ tự gồm các tập con thực sự của $\{ 0, 1, 2, 3 \}$. Nó có $4$ đỉnh, $6$ cạnh và $4$ tam giác, và không gian của nó là mặt cầu $S^2$. Mỗi cặp đỉnh được nối bởi một cạnh, nên mỗi đỉnh $j$ đồng điều với đỉnh $0$, và $H^\Delta_0(X) \cong \mathbb{Z}$.
+Cho $X$ là phức đơn hình có thứ tự gồm các tập con thực sự khác rỗng của $\{ 0, 1, 2, 3 \}$. Nó có $4$ đỉnh, $6$ cạnh và $4$ tam giác, và không gian của nó là mặt cầu $S^2$. Mỗi cặp đỉnh được nối bởi một cạnh, nên mỗi đỉnh $j$ đồng điều với đỉnh $0$, và $H^\Delta_0(X) \cong \mathbb{Z}$.
 
 Cho $z$ là một chu trình $1$ chiều. Với $1 \le i < j \le 3$, tam giác $[0, i, j]$ có biên $[i, j] - [0, j] + [0, i]$. Vậy ta có thể trừ khỏi $z$ các bội của các biên này cho tới khi không còn cạnh $[i, j]$ nào với $1 \le i < j$. Phần còn lại là một chu trình $\sum_i m_i [0, i]$, với biên $\sum_i m_i \, i - (\sum_i m_i) \, 0$. Biên này bằng $0$ chỉ khi mọi $m_i = 0$. Vậy mỗi chu trình là một biên, và $H^\Delta_1(X) = 0$.
 
