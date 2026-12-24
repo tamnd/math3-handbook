@@ -1,7 +1,7 @@
 ---
 title: "Cặp Kazhdan"
 source: content/G17-geometric-group-theory/08-property-t/02-kazh-pairs.md
-source_hash: "69abb5d0"
+source_hash: "b45ed552"
 translator: agent
 reviewed_by: ""
 ---

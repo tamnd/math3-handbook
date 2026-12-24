@@ -1,7 +1,7 @@
 ---
 title: "Các đồ thị giãn nở"
 source: content/G17-geometric-group-theory/08-property-t/07-kazh-expanders.md
-source_hash: "4246990d"
+source_hash: "678f2d22"
 translator: agent
 reviewed_by: ""
 ---

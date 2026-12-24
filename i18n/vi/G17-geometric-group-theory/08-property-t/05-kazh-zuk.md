@@ -1,7 +1,7 @@
 ---
 title: "Một tiêu chuẩn với một đồ thị hữu hạn"
 source: content/G17-geometric-group-theory/08-property-t/05-kazh-zuk.md
-source_hash: "2a7d5ba7"
+source_hash: "e1f89683"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả đầu tiên"
 source: content/G17-geometric-group-theory/08-property-t/03-kazh-first.md
-source_hash: "5987bf8b"
+source_hash: "17271e5b"
 translator: agent
 reviewed_by: ""
 ---

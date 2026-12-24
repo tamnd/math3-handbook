@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G17-geometric-group-theory/08-property-t/notes.md
-source_hash: "3faf07fb"
+source_hash: "83580c1e"
 translator: agent
 reviewed_by: ""
 ---

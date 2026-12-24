@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G17-geometric-group-theory/08-property-t/solutions.md
-source_hash: "cfeaaad7"
+source_hash: "bdd96611"
 translator: agent
 reviewed_by: ""
 ---
