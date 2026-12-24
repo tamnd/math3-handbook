@@ -17,7 +17,7 @@ def bessel(m, x):
     """J_m(x) by the power series; x is at most 12 here."""
     term = np.exp(m * np.log(x / 2) - math.lgamma(m + 1))
     out = term.copy()
-    for i in range(1, 60):
+    for i in range(1, 40):
         term = -term * (x / 2) ** 2 / (i * (i + m))
         out += term
     return out
@@ -43,16 +43,18 @@ def defect(k, s, terms=9):
 
 
 def first(k):
-    s = np.sqrt(np.linspace(18, 23.2, 53))
-    d = [defect(k, x) for x in s]
-    i = int(np.argmin(d))
-    a, b = s[max(i - 1, 0)], s[min(i + 1, len(s) - 1)]
-    for _ in range(60):
-        u, v = a + 0.382 * (b - a), b - 0.382 * (b - a)
-        if defect(k, u) < defect(k, v):
-            b = v
+    s = np.sqrt(np.linspace(18, 23.2, 27))
+    i = int(np.argmin([defect(k, x) for x in s]))
+    a, b, g = s[max(i - 1, 0)], s[min(i + 1, len(s) - 1)], (math.sqrt(5) - 1) / 2
+    u, v = b - g * (b - a), a + g * (b - a)
+    du, dv = defect(k, u), defect(k, v)
+    for _ in range(20):
+        if du < dv:
+            b, v, dv, u = v, u, du, v - g * (v - a)
+            du = defect(k, u)
         else:
-            a = u
+            a, u, du, v = u, v, dv, u + g * (b - u)
+            dv = defect(k, v)
     return ((a + b) / 2) ** 2
 
 
