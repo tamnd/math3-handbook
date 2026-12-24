@@ -1,4 +1,4 @@
 # The labels of figs/N20/n20-fper-cut.py in Vietnamese.
-'cost of the cut 2.354': 'chi phí của lát cắt 2.354'
+'(b)~cost of the cut 2.354': '(b)~chi phí của lát cắt 2.354'
 alt:
   n20-fper-cut: "Trong (a) là một hình tròn A với một nón kép làm dữ liệu. Bên ngoài A, tập hợp là nón kép. Bên trong A, nó gồm hai hình viên phân ở bên trái và bên phải của hai dây cung thẳng đứng. Trong (b) là cùng bài toán với các điểm ảnh vuông. Các điểm ảnh tô nhạt là dữ liệu, còn các điểm ảnh tô đậm hơn bên trong hình tròn do lát cắt cực tiểu chọn. Biên gồm hai đoạn thẳng đứng ở gần hai dây cung."

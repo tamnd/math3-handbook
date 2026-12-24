@@ -1,6 +1,6 @@
 # The labels of figs/N20/n20-fper-opening.py in Vietnamese.
-'length $2\pi$': 'độ dài $2\pi$'
-'$h = \tfrac14$, length $8$': '$h = \tfrac14$, độ dài $8$'
-'$h = \tfrac18$, length $8$': '$h = \tfrac18$, độ dài $8$'
+'(a)~length $2\pi$': '(a)~độ dài $2\pi$'
+'(b)~$h = \tfrac14$, length $8$': '(b)~$h = \tfrac14$, độ dài $8$'
+'(c)~$h = \tfrac18$, length $8$': '(c)~$h = \tfrac18$, độ dài $8$'
 alt:
   n20-fper-opening: "Ba hình con. Trong (a) là một hình tròn bán kính 1. Trong (b), hợp của 52 điểm ảnh hình vuông cạnh 1/4 phủ gần đúng hình tròn đó và có biên dạng bậc thang. Trong (c), 208 điểm ảnh có cạnh 1/8, và các bậc nhỏ hơn."

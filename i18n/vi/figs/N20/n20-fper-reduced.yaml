@@ -1,6 +1,6 @@
 # The labels of figs/N20/n20-fper-reduced.py in Vietnamese.
-'length 0.950': 'độ dài 0.950'
-'length 0.707': 'độ dài 0.707'
-'length 0.455': 'độ dài 0.455'
+'(a)~length 0.950': '(a)~độ dài 0.950'
+'(b)~length 0.707': '(b)~độ dài 0.707'
+'(c)~length 0.455': '(c)~độ dài 0.455'
 alt:
   n20-fper-reduced: "Ba hình con, mỗi hình có một tập và một hình tròn quanh một điểm biên. Trong (a), biên trơn, và mũi tên của pháp tuyến trung bình dài gần bằng một pháp tuyến đơn vị. Trong (b), tập có một đỉnh với góc 90 độ, và mũi tên chia đôi góc ngoài và ngắn hơn. Trong (c), tập là một mũi nhọn mỏng có điểm lùi, mở về bên phải, còn mũi tên ngắn và hướng sang trái."
