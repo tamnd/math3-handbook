@@ -52,6 +52,11 @@ title: Solutions
 3. We would have to turn a word $x$ of a set in $\mathrm{NP}$ into a much shorter word, such that a machine with exponential time on the short word is polynomial in $|x|$. There are far fewer short words than long ones, so different $x$ would get the same short word.
 :::
 
+::: answer chk:tihi-link-one-tape
+1. It is not $o(n \log n)$. So there is a constant $a > 0$ with $T(n) \geq a \, n \log n$ for infinitely many $n$.
+2. The numbers of zeros that remain are $5, 2, 1, 0$, so there are three sweeps. The numbers of ones are the same.
+:::
+
 ## Exercises
 
 ::: solution exr:tihi-copy
@@ -122,7 +127,7 @@ Fix an integer $m \geq \max(2, \frac 6\varepsilon)$. As in @thm:tihi-speedup, on
 $$ \sum_{b=1}^{\lceil n/m \rceil} 2(bm + 1) \leq \frac{n^2}m + O(n) . $$
 Then the head goes back to the first block, in $O(n)$ steps. Now the machine works in stages of six steps for $m$ steps of $M$, as in the proof of the theorem, with one tape instead of $k + 1$. This takes at most $\frac{6 T(n)}m + 6$ steps. At the end it writes the answer under its head. The total is at most $\varepsilon \, T(n) + \varepsilon \, n^2 + O(n)$.
 
-The term $n^2$ is the price for moving the letters together: a letter in the middle of the word must be carried over a distance of about $\frac n2$, and only $m$ letters go in one trip. In @thm:tihi-speedup the head of the input tape reads while another head writes, so no letter is carried. If $T(n)$ grows faster than $n^2$ or like $n^2$, the term $\varepsilon n^2$ is at most a constant times $\varepsilon \, T(n)$.
+The term $n^2$ is the price for moving the letters together: a letter in the middle of the word must be carried over a distance of about $\frac n2$, and only $m$ letters go in one trip. In @thm:tihi-speedup the head of the input tape reads while another head writes, so no letter is carried. If $T(n) \geq n^2$, the term $\varepsilon \, n^2$ is at most $\varepsilon \, T(n)$, and it does no harm.
 :::
 
 ::: solution exr:tihi-not-constructible

@@ -4,7 +4,7 @@ title: Padding, and what is not known
 
 ## Longer words
 
-A machine that runs in time $2^n$ becomes a fast machine if its input is longer. This is not a trick with the machine but with the measure: the time is counted against the length of the input. The [[padding-argument|**padding argument**]] uses this. Write many extra symbols after each word of a set, so many that a slow machine for the set is fast in the new length. In this way a statement on small time bounds gives a statement on large ones.
+A machine that runs in time $2^n$ becomes a fast machine if its input is longer. The machine is the same as before, but its time is now counted against a larger length. The [[padding-argument|**padding argument**]] uses this. Write many extra symbols after each word of a set, so many that a slow machine for the set is fast in the new length. In this way a statement on small time bounds gives a statement on large ones.
 
 ::: proposition prop:tihi-padding (Equalities go up) {lean="none: Mathlib has no time classes"}
 1. If $\mathrm{P} = \mathrm{NP}$, then $\mathrm{EXP} = \mathrm{NEXP}$.
