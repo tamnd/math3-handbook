@@ -1,7 +1,7 @@
 ---
 title: Các tập đóng lồng nhau
 source: content/N3-real-analysis/03-complete-spaces/04-cmpl-nested.md
-source_hash: "9d474471"
+source_hash: "d568e59e"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Các tập đóng $F_n = [n, \infty)$ của đường thẳng, vẽ thành các 
 
 Đây là một ứng dụng của định lý, theo phong cách của Chương 9. Cho $X$ là một không gian mêtric đầy đủ trong đó không điểm nào là điểm cô lập của $X$. Ta chứng minh rằng không dãy $(a_n)$ nào liệt kê hết các điểm của $X$. Cho $B_0$ là một hình cầu đóng bất kỳ có bán kính dương. Cho một hình cầu đóng $B_{n-1} = \overline{B}(c, r)$ với $r > 0$, hình cầu mở $B(c, r)$ chứa một điểm khác $c$, vì $c$ không cô lập. Vậy nó chứa ít nhất hai điểm, và một trong hai điểm đó, $c'$, khác $a_n$. Chọn một bán kính $r'$ với $0 < r' \le r/2$, với $r' < d(c', a_n)$ và với $r' < r - d(c, c')$. Khi đó $B_n = \overline{B}(c', r')$ nằm trong $B_{n-1}$ và không chứa $a_n$. Các hình cầu $B_n$ lồng nhau và đóng với bán kính dần tới $0$, nên chúng có một điểm chung. Điểm đó khác mỗi $a_n$, vì nó nằm trong $B_n$.
 
-Với $X = \mathbb{R}$, đây là một chứng minh mới rằng $\mathbb{R}$ không đếm được (@thm:reals-uncountable). Nó cũng cho thấy các tập con đóng của $\mathbb{R}$ không có điểm cô lập, chẳng hạn tập Cantor của @exr:mtop-cantor-set, là không đếm được.
+Với $X = \mathbb{R}$, đây là một chứng minh mới rằng $\mathbb{R}$ không đếm được (@thm:reals-uncountable). Nó cũng cho thấy các tập con đóng khác rỗng của $\mathbb{R}$ không có điểm cô lập, chẳng hạn tập Cantor của @exr:mtop-cantor-set, là không đếm được.
 
 ::: check chk:cmpl-nested
 1. Tìm các tập đóng khác rỗng $F_1 \supseteq F_2 \supseteq \cdots$ của $(0, 1)$, với mêtric thông thường của nó, có đường kính dần tới $0$ và có giao rỗng.

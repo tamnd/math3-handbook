@@ -82,7 +82,7 @@ x.Add(x, t.Mul(t, pj))
 pj.Mul(pj, P)
 ```
 
-The tests compute the first twenty digits of both 5-adic square roots of $-1$. The root that starts with $2$ has the digits $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$, lowest first. The tests also check that $x_k$ and the root that starts with $3$ add up to $5^k$, and they lift square roots of $2$ modulo powers of $7$ and of $-1$ modulo powers of $13$.
+The tests compute the first twenty digits of both 5-adic square roots of $-1$. The root that starts with $2$ has the digits $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$, lowest first. The tests also check that $x_k$ and the number with the first $k$ digits of the root that starts with $3$ add up to $5^k$. They also lift square roots of $2$ modulo powers of $7$ and of $-1$ modulo powers of $13$.
 
 ::: check chk:cmpl-reals-padics
 1. Find the 5-adic distance between $x_3 = 57$ and $x_4 = 182$, and between $57$ and the root $\xi$.
