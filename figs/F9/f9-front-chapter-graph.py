@@ -17,7 +17,7 @@ TITLES = {1: "Models of ZFC", 2: "The universe L", 3: "AC and GCH in L", 4: "For
 PARTS = {"I": [1, 2, 3], "II": [4, 5, 6], "III": [7, 8, 9], "IV": [10, 11, 12]}
 MILESTONE = {6}   # the chapter that has the milestone
 # The chapters that each chapter uses, from the section plans of docs/plan/74_f9.md, Sections 3 and 4.
-USES = {2: [1], 3: [1, 2], 4: [1], 5: [1, 4], 6: [3, 4, 5], 7: [1, 3, 5, 6], 8: [3, 6, 7], 9: [3, 4, 5, 6, 7],
+USES = {2: [1], 3: [1, 2], 4: [1], 5: [1, 4], 6: [1, 3, 4, 5], 7: [1, 3, 5, 6], 8: [3, 6, 7], 9: [3, 4, 5, 6, 7],
         10: [1, 2, 3, 5, 6], 11: [1, 2, 3, 5, 10], 12: [4, 5, 6]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
