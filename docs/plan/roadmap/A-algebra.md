@@ -16,7 +16,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 | A8 | Representations of Finite Groups | undergraduate | 3 | A6 | 350 |
 | A9 | Lie Algebras | undergraduate | 4 | A6 | 450 |
 | A10 | Homological Algebra | graduate | | A6, F6 | 450 |
-| A11 | Algebraic Groups | graduate | | A9, A10, G7 | 450 |
+| A11 | Algebraic Groups | graduate | | A9, A10, G7, F14 | 450 |
 | A12 | Geometric Representation Theory | research | | A11, G14 | 450 |
 | A13 | Algebraic K-Theory | graduate | | A7, G10 | 450 |
 | A14 | Lattices and Universal Algebra | graduate | | A4, F2, G1 | 400 |
@@ -294,7 +294,7 @@ code: A11
 title: Algebraic Groups
 slug: algebraic-groups
 level: graduate
-prereqs: [A9, A10, G7]
+prereqs: [A9, A10, G7, F14]
 pages: 450
 msc: [20G, 14L]
 status: planned
@@ -892,3 +892,4 @@ Weak spots. Class 17 beyond Lie algebras (Jordan, alternative and other nonassoc
 7. **Choices of field.** Tensor categories are not on this shelf: shelf F has a research volume on them, so A31 treats quantum groups as algebra and recalls the tensor categories. Algebraic cycles and motivic cohomology stay on X9 (Motives). Geometric group theory at graduate level stays on G17; A25 starts where G17 ends. Additive combinatorics stays on D8, which A24 takes as a prerequisite. Combinatorial order (posets, Dilworth, Sperner) stays on shelf D; A14 covers the algebraic side of class 06.
 8. **No merge, split or drop.** Every code of the first roadmap (A1 to A13) is kept with its title.
 9. **Edges that break the old Rule G1** (shelf order F, A, N, G, T, D, P, C, X at the same level). This file checks levels and acyclicity instead. These edges go from A to a later shelf at the same level: A2 needs N1 (both undergraduate year 1); A13 needs G10 (both graduate, since A13 moves down from research); A21 needs T5 (both graduate); A26 needs G19, A27 needs T14 and A33 needs X1 (all research).
+10. **A new prerequisite (2026-12-24).** A11 takes F14 Monoidal Categories. F14 is the home of `hopf-algebra` and `affine-group-scheme`, which Chapter 1 of A11 needs, and it proves the reconstruction of an affine group scheme from its representations. The edge puts A8 and F14, 750 pages, before A11. A31 has F14 through A11 and does not list it.
