@@ -32,5 +32,6 @@ def classes(c):
     for (a, b), side in zip(ARCS, (1, -1)):
         x0, x1 = name[AT[a]], name[AT[b]]
         pts = [(x0 + (x1 - x0) * s / 40, side * (0.24 + 1.65 * 4 * (s / 40) * (1 - s / 40))) for s in range(41)]
-        c.path(pts, width=1.2, dash="dashed")
-        c.label(((x0 + x1) / 2, side * 1.89), r"\neq", pos="center", size="normalsize", halo=True)
+        for part in (pts[:19], pts[22:]):
+            c.path(part, width=1.2, dash="dashed")
+        c.label(((x0 + x1) / 2, side * 1.89), r"\neq", pos="center", size="normalsize")

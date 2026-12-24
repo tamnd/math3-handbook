@@ -24,7 +24,8 @@ assert [len(r) for r in sizes(4)] == [1, 2, 3, 3, 3, 3]
 
 AT = {1: (0, 0), 2: (1.7, 0.95), 3: (1.7, -0.95), 4: (3.4, 0), 5: (5.1, 0), 6: (6.9, 0)}
 RIGHT = [0.5, 2.3, 4.0, 5.7]
-HIGH = [0.5, 1.55, 1.85, 2.15]
+TOP = [0.5, 1.4, 1.55, 1.7]
+LOW = [-0.5, -1.4, -1.9, -2.4]
 assert all((AT[v][0] < x) == (v in r) for x, r in zip(RIGHT, SETS) for v in AT)
 
 ALT = ("Six circles with the numbers 1 to 6. The vertex 1 is at the left, 2 and 3 stand one above the other, then 4, 5 and "
@@ -37,11 +38,11 @@ ALT = ("Six circles with the numbers 1 to 6. The vertex 1 is at the left, 2 and 
 def layers(c):
     rad = 0.3
     for i in range(3, -1, -1):
-        c.rounded_rect(-0.5 - 0.17 * i, -HIGH[i], RIGHT[i], HIGH[i], 0.3, width=0.8, dash="dashed", color="muted",
+        c.rounded_rect(-0.5 - 0.17 * i, LOW[i], RIGHT[i], TOP[i], 0.3, width=0.8, dash="dashed", color="muted",
                        fill=tint("accent", 0.74 + 0.07 * i))
     for i in range(4):
         x = 0.0 if i == 0 else (RIGHT[i] + RIGHT[i - 1]) / 2 - 0.05
-        y = -0.78 if i == 0 else -HIGH[i] - 0.3
+        y = LOW[i] - 0.26
         c.label((x, y), f"r_{i} = {len(SETS[i])}", pos="center", size="footnotesize")
     for u, v in EDGES:
         if (u, v) == (5, 2):
