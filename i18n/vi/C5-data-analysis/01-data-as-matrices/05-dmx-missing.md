@@ -1,7 +1,7 @@
 ---
 title: "Giá trị bị thiếu"
 source: content/C5-data-analysis/01-data-as-matrices/05-dmx-missing.md
-source_hash: "094caea4"
+source_hash: "67ddf9af"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,8 @@ Lựa chọn thứ hai điền mỗi lỗ hổng của một cột bằng trung 
 
 ::: proposition prop:dmx-mean-imputation (Điền khuyết bằng trung bình làm co phương sai)
 Cho $x_1, \ldots, x_m$ là các giá trị quan sát được của một cột, với trung bình $\bar{x}_m$ và phương sai mẫu $s_m^2$, và cho $n - m$ phần tử còn lại bị thiếu, với $2 \le m < n$. Điền mỗi phần tử bị thiếu bằng $\bar{x}_m$. Cột đã điền có trung bình $\bar{x}_m$ và phương sai mẫu
-$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 < s_m^2 . $$
+$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 . $$
+Nếu $s_m^2 > 0$ thì $s_n^2 < s_m^2$.
 :::
 
 ::: proof

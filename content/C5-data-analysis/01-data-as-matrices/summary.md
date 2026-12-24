@@ -7,7 +7,7 @@ title: Summary
 - Standardized data $Z = X_c D_s^{-1}$ has the correlation matrix $R = D_s^{-1} S D_s^{-1}$ as its covariance, and $R$ does not change with the units (@prop:dmx-correlation-scaling). Principal components do change: the raw penguin mass takes 99.99 percent of the variance, the standardized first component 68.84 percent.
 - The Mahalanobis distance uses $S^{-1}$ and is invariant under invertible affine maps (@thm:dmx-mahalanobis-invariance). Whitening by the Cholesky factor of $S$ turns it into the Euclidean distance (@prop:dmx-whitening).
 - The squared distances follow from the Gram matrix, $D = g \mathbf{1}^{\mathsf T} + \mathbf{1} g^{\mathsf T} - 2G$ (@thm:dmx-gram-distance). Some dissimilarity matrices, as the path lengths of a star, come from no points.
-- Values can be missing completely at random, at random or not at random (@def:dmx-missing-mechanisms). Mean imputation shrinks the variance by $(m - 1)/(n - 1)$ (@prop:dmx-mean-imputation).
+- Values can be missing completely at random, at random or not at random (@def:dmx-missing-mechanisms). Mean imputation shrinks the variance by the factor $(m - 1)/(n - 1)$ (@prop:dmx-mean-imputation).
 - The ball fills a vanishing fraction of the cube (@prop:dmx-ball-volume), and for independent coordinates all distances from a point become nearly equal as $d$ grows (@thm:dmx-distance-concentration). Real data such as the digits concentrate far less.
 - Scatterplot matrices, parallel coordinates and heat maps of $R$ show more than two columns, and each plot is a projection that can hide structure.
 
