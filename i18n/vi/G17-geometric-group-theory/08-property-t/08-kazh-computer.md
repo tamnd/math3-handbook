@@ -62,7 +62,7 @@ $$ b = \frac12 \sum_g b_g(g + g^{-1} - 2) = -\frac12 \sum_g b_g(1 - g)^*(1 - g) 
 Ta cộng $\frac12\sum_g |b_g|(1 - g)^*(1 - g)$ và được một tổng các bình phương. Theo bước thứ nhất, $R\Delta$ trừ đi tổng vừa cộng này cũng là một tổng các bình phương. Khẳng định thứ hai suy ra ngay.
 :::
 
-Vậy một chứng minh bằng máy tính có hai phần. Việc tìm kiếm có thể không chính xác, và không ai phải tin vào nó. Việc kiểm tra là một phép tính hữu hạn với các phân số: làm tròn các $\xi_i$, rồi tính $b$ và $R$ một cách chính xác. Nếu $\varepsilon - R > 0$, thì nhóm có tính chất (T). Với một nhóm hữu hạn thì không cần bài toán quy hoạch nửa xác định nào, vì khi đó $\Delta^2 - \varepsilon\Delta$ có một căn bậc hai trong vành nhóm.
+Vậy một chứng minh bằng máy tính có hai phần. Việc tìm kiếm có thể không chính xác, và không ai phải tin vào nó. Việc kiểm tra là một phép tính hữu hạn với các phân số: làm tròn các $\xi_i$, rồi tính $b$ và $R$ một cách chính xác. Nếu $\varepsilon - R > 0$, thì nhóm có tính chất (T). Với một nhóm hữu hạn thì không cần bài toán quy hoạch nửa xác định nào, vì khi đó $\Delta^2 - \varepsilon\Delta$ có một căn bậc hai trong vành nhóm nếu $\varepsilon$ không vượt quá giá trị riêng dương nhỏ nhất của $\Delta$.
 
 ::: algorithm alg:kazh-squares (Một tổng các bình phương với phép làm tròn)
 Đầu vào: một nhóm hữu hạn với $S$, một số hữu tỉ $\varepsilon$ nhỏ hơn trị riêng dương nhỏ nhất của $\Delta$, một mẫu số $D$. Đầu ra: một phần tử $\xi = \xi^*$ với hệ số hữu tỉ và một số $\varepsilon'$ sao cho $\Delta^2 - \varepsilon'\Delta$ bằng $\xi^*\xi$ cộng với một tổng các bình phương.

@@ -29,7 +29,7 @@ Ta không đòi hỏi $S$ sinh ra $G$. Điều này sẽ được suy ra.
 ::: example ex:kazh-cyclic (Một nhóm cyclic cấp $5$)
 Cho $1 \in \mathbb{Z}/5$ tác động lên $\mathbb{C}$ như phép nhân với $\zeta = e^{2\pi i/5}$. Nó dịch chuyển mỗi vectơ đơn vị một khoảng $|\zeta - 1| = 2 \sin\frac\pi5 = 1.1756$ (@fig:kazh-pair). Một biểu diễn bất kỳ $\pi$ của $\mathbb{Z}/5$ là tổng trực giao của các không gian riêng của toán tử $\pi(1)$, ứng với các trị riêng $\zeta^j$. Nếu không vectơ $\neq 0$ nào bất động, thì trị riêng $1$ không xuất hiện, và $\|\pi(1)v - v\|^2 = \sum_j |\zeta^j - 1|^2 \|v_j\|^2$ với các thành phần $v_j$ của $v$. Vậy $(\{ 1 \}, 2\sin\frac\pi5)$ là một cặp Kazhdan, và với tập này không thể có số nào lớn hơn.
 
-Với $\mathbb{Z}/m$, cũng phần tử sinh ấy cho $2 \sin\frac{\pi}{m}$, và số này tiến đến $0$ khi $m$ tăng. Nếu ta dùng mọi phần tử của nhóm, thì có thể có một số lớn hơn.
+Với $\mathbb{Z}/m$, cũng phần tử sinh ấy cho $2 \sin\frac{\pi}{m}$, và số này tiến đến $0$ khi $m$ tăng. Với $m \geq 4$, có thể có một số lớn hơn nếu ta dùng mọi phần tử của nhóm.
 :::
 
 ::: figure fig:kazh-pair {fig=g17-kazh-pair width=0.62}

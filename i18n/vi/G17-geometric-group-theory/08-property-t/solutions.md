@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:kazh-sl3
 1. Nếu $\mathbb{Z}^2$ giữ cố định $v$, thì $\mu_v$ có khối lượng $\|v\|^2$ tại điểm $0$ và không có gì ở nơi khác. Với vectơ riêng, khối lượng nằm tại $\theta_0$.
-2. Khi đó chỉ có $\mu(lE_+) = \mu_{\pi(u)v}(E_+)$ được so sánh với $\mu(E_+)$, và không có ảnh thứ hai nào rời với nó. Không thể có chứng minh nào: các ma trận $u^k$ và $\mathbb{Z}^2$ tạo thành một nhóm giải được vô hạn $G$. Theo chứng minh của @thm:kazh-amenable, $\ell^2(G)$ có các vectơ hầu bất biến, nhưng $\mathbb{Z}^2$ vô hạn và không giữ cố định hàm $\neq 0$ nào trong đó.
+2. Khi đó chỉ có $\mu(lE_+) = \mu_{\pi(u)v}(E_+)$ được so sánh với $\mu(E_+)$, và không có ảnh thứ hai nào rời với nó. Không thể có chứng minh nào: các ma trận $u^k$ và $\mathbb{Z}^2$ tạo thành một nhóm giải được vô hạn $G$. Theo chứng minh của @thm:kazh-amenable, $\ell^2(G)$ có các vectơ hầu bất biến. Được mở rộng bằng $0$, chúng cũng hầu bất biến đối với cùng các phần tử ấy trong $\ell^2(\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z}))$. Nhưng $\mathbb{Z}^2$ vô hạn và không giữ cố định hàm $\neq 0$ nào ở đó.
 3. Ma trận này là $ul$. Nó đưa $E_+$ vào $W_+$, vì $l$ và $u$ biến $W_+$ vào chính nó.
 :::
 
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:kazh-computer
 1. Ta có $\Delta = 1 - s$ và $\Delta^2 = 1 - 2s + s^2 = 2\Delta$. Vậy $\Delta^2 - \varepsilon\Delta = (2 - \varepsilon)\Delta = \frac{2 - \varepsilon}{2}\Delta^*\Delta$. Đây là một tổng các bình phương với $\varepsilon \leq 2$. Với $\varepsilon > 2$, nó âm trong biểu diễn với $s \mapsto -1$.
-2. Trong biểu diễn mà mỗi $g$ tác động như $1$, phần tử $b + R\Delta$ là tổng của các $b_g$. Nếu tổng này âm, $b + R\Delta$ không phải là một tổng các bình phương. Nếu nó dương, công thức cho $b$ trong chứng minh là sai. Trong một phương trình đúng, mọi $\xi_i$ có tổng các hệ số bằng $0$.
+2. Trong biểu diễn mà mỗi $g$ tác động như $1$, phần tử $b + R\Delta$ là tổng của các $b_g$. Nếu tổng này âm, $b + R\Delta$ không phải là một tổng các bình phương. Nó không bao giờ dương, vì nó bằng trừ tổng các bình phương của các tổng hệ số của các $\xi_i$. Vậy nó chỉ bằng $0$ nếu mỗi $\xi_i$ có tổng các hệ số bằng $0$.
 3. Ta có $R \leq 10^{-6} \cdot 4^2 \cdot 10^4 = 0.16$.
 :::
 
@@ -134,7 +134,11 @@ Với $\varepsilon = \frac15$, vế phải là $0.96$, và ta gặp mâu thuẫn
 :::
 
 ::: solution exr:kazh-explicit
-*Các phép chiếu cho các tập Borel.* Các phần thực và phần ảo của $\pi(e_1)$ và $\pi(e_2)$ là bốn toán tử tự liên hợp bị chặn giao hoán với nhau. Độ đo giá trị phép chiếu đồng thời của chúng trên $\mathbb{R}^4$ (@thm:spub-joint) tập trung trên các điểm $(x_1, y_1, x_2, y_2)$ với $x_j^2 + y_j^2 = 1$, vì $\pi(e_j)$ là unita. Các điểm này tạo thành xuyến. Vậy có một độ đo giá trị phép chiếu $E$ trên $\mathbb{T}^2$ với $\pi(m) = \int e(m \cdot \theta) \, dE(\theta)$. Nó là duy nhất, vì $\langle E(\cdot)v, v \rangle = \mu_v$ với mỗi $v$ theo tính duy nhất trong @lem:kazh-measure. Theo @eq:kazh-transpose,
+*Các phép chiếu cho các tập Borel.* Nhờ đẳng thức phân cực, @lem:kazh-measure cho các độ đo phức $\mu_{v,w}$ trên $\mathbb{T}^2$ với $\langle \pi(m)v, w \rangle = \int e(m \cdot \theta) \, d\mu_{v,w}(\theta)$. Chúng được xác định duy nhất, nên $\mu_{v,w}$ tuyến tính theo $v$ và tuyến tính liên hợp theo $w$, và $\mu_{v,v} = \mu_v$ có tổng khối lượng $\|v\|^2$. Do đó mỗi hàm Borel bị chặn $f$ trên $\mathbb{T}^2$ cho một toán tử bị chặn $E(f)$ với $\langle E(f)v, w \rangle = \int f \, d\mu_{v,w}$, và $E(\bar f) = E(f)^*$.
+
+Ta có $E(fh) = E(f)E(h)$ nếu $f$ và $h$ là các tổ hợp tuyến tính của các hàm $e(m \cdot \theta)$. Với $h$ cố định, điều này nói rằng các độ đo $h\mu_{v,w}$ và $\mu_{E(h)v,w}$ cho cùng các tích phân của những hàm $f$ này. Vậy chúng bằng nhau, và công thức đúng với mọi hàm Borel bị chặn $f$. Bây giờ cố định một hàm $f$ như vậy. Công thức nói rằng $f\mu_{v,w}$ và $\mu_{v,E(f)^*w}$ trùng nhau trên các tổ hợp $h$. Vậy hai độ đo này cũng bằng nhau, và công thức đúng với mọi $f$ và $h$.
+
+Với một tập Borel $B$, cho $E(B)$ là toán tử của hàm chỉ thị của nó. Khi đó $E(B)^2 = E(B) = E(B)^*$, nên $E(B)$ là một phép chiếu trực giao, và $\|E(B)v\|^2 = \mu_v(B)$. Với các tập rời nhau, tích của các phép chiếu là $0$, nên các phần của một vectơ trong chúng trực giao với nhau. Theo @eq:kazh-transpose,
 $$ E(B)\pi(g) = \pi(g)E(g^{\mathsf T}B) , \qquad \text{nên} \qquad \|E(B)\pi(g)v\| = \|E(g^{\mathsf T}B)v\| . $$
 
 *Bất đẳng thức.* Cho $v$ là một vectơ đơn vị mà $e_1, e_2, u, l$ dịch chuyển một khoảng không quá $\varepsilon < \frac12$, và giả sử $\mathbb{Z}^2$ không giữ cố định vectơ $\neq 0$ nào. Ta dùng $Q$ và $E_\pm = W_\pm \cap Q$ như trong bài. Cho $p_\pm = \|E(E_\pm)v\|$. Phần bù của $Q$ có độ đo không quá $\varepsilon^2$, nên

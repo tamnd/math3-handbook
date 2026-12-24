@@ -25,7 +25,7 @@ Cho $V$ là tập đỉnh và $f = 1_F - \frac{|F|}{|V|}$. Hàm này có tổng 
 Bây giờ cho $G$ là một nhóm với tập phần tử sinh hữu hạn $S$, và cho $N$ là một nhóm con chuẩn tắc có chỉ số hữu hạn. Cho $\Gamma(G/N)$ là đồ thị với tập đỉnh $G/N$, trong đó mỗi $s \in S$ cho một cạnh từ $x$ đến $xs$ với mỗi $x$. Vậy mỗi đỉnh có $2|S|$ cạnh, kể cả khi một số phần tử sinh trở nên bằng nhau trong $G/N$.
 
 ::: theorem thm:kazh-margulis (Margulis)
-Cho $(S, \varepsilon)$ là một cặp Kazhdan của $G$. Với mỗi nhóm con chuẩn tắc $N$ có chỉ số hữu hạn,
+Cho $(S, \varepsilon)$ là một cặp Kazhdan của $G$. Với mỗi nhóm con chuẩn tắc $N \neq G$ có chỉ số hữu hạn,
 $$ \lambda_1(\Gamma(G/N)) \geq \frac{\varepsilon^2}{2|S|} . $$ {#eq:kazh-margulis}
 Vậy giả sử $G$ có các nhóm con chuẩn tắc $N_1, N_2, \dots$ có chỉ số hữu hạn và chỉ số này tiến ra vô cùng. Khi đó các đồ thị $\Gamma(G/N_i)$ tạo thành một họ đồ thị giãn nở.
 :::

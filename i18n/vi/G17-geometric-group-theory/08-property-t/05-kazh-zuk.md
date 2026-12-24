@@ -21,7 +21,7 @@ Cho $S$ là một tập hữu hạn đối xứng sinh ra $G$, với $1 \notin S
 $$ \varepsilon = \sqrt{2\Big( 2 - \frac{1}{\lambda_1} \Big)} . $$ {#eq:kazh-zuk-constant}
 :::
 
-Đây là **tiêu chuẩn Żuk**. Với số $\frac{2}{\sqrt3}(2 - \frac{1}{\lambda_1})$, vốn nhỏ hơn, nó nằm trong [@zuk2003]. Dạng với @eq:kazh-zuk-constant nằm trong [@bekka2008, Theorem 5.6.1]. Chứng minh cần một bổ đề mà ta sẽ dùng lại trong Mục 8.8.
+Đây là **tiêu chuẩn Żuk**. Với số $\frac{2}{\sqrt3}(2 - \frac{1}{\lambda_1})$, vốn không lớn hơn, nó nằm trong [@zuk2003]. Dạng với @eq:kazh-zuk-constant nằm trong [@bekka2008, Theorem 5.6.1]. Chứng minh cần một bổ đề mà ta sẽ dùng lại trong Mục 8.8.
 
 ::: lemma lem:kazh-gap (Từ một bất đẳng thức đến một khe phổ)
 Cho $T$ là một toán tử tự liên hợp bị chặn trên $\mathcal{H}$ với $\langle Tv, v \rangle \geq 0$ với mọi $v$, và cho $c > 0$. Nếu $\|Tv\|^2 \geq c\,\langle Tv, v \rangle$ với mọi $v$, thì
@@ -84,7 +84,7 @@ Vậy $x_j^{-1}$ được nối với $x_{j+1}$, $x_{j+2}$ và $x_{j+4}$, mỗi 
 
 Cho $B$ là ma trận $7 \times 7$ có phần tử $1$ khi một điểm nằm trên một đường thẳng và $0$ ở các vị trí khác. Khi đó $BB^{\mathsf T}$ có các phần tử $3$ trên đường chéo và $1$ ở các vị trí khác. Các trị riêng của nó là $9$, một lần, và $2$, sáu lần. Bây giờ $A$ là $\frac13$ của ma trận có các khối $B$ và $B^{\mathsf T}$ bên cạnh đường chéo. Các trị riêng của nó là các căn bậc hai của các trị riêng của $\frac19BB^{\mathsf T}$, với cả hai dấu: $\pm 1$ và $\pm\frac{\sqrt2}{3}$. Đồ thị này liên thông, và
 $$ \lambda_1 = 1 - \frac{\sqrt2}{3} = 0.5286 > \frac12 , \qquad \varepsilon = \sqrt{2\Big( 2 - \frac{1}{\lambda_1} \Big)} = 0.4652 . $$
-Vậy $G$ có tính chất (T). Theo @ex:catz-seven, nó vô hạn. Đây là nhóm vô hạn đầu tiên của ta có tính chất này.
+Vậy $G$ có tính chất (T). Theo @ex:catz-seven trong Chương 9, nó vô hạn. Đây là nhóm vô hạn đầu tiên của ta có tính chất này.
 
 @cor:kazh-abelian nói rằng abel hóa là hữu hạn. Trong $\mathbb{Z}^7$, các quan hệ là các hàng của một ma trận tuần hoàn có định thức $24$, và $G/[G, G] \cong (\mathbb{Z}/2)^3 \times \mathbb{Z}/3$.
 :::

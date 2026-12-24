@@ -12,7 +12,7 @@ Kazhdan định nghĩa tính chất này năm 1967 và dùng nó để chứng t
 
 Carter và Keller chứng minh tính sinh bị chặn cho $SL(n, \mathbb{Z})$ với $n \geq 3$ [@carterkeller1983]. Burger tìm ra các hằng số tường minh cho cặp gồm $SL(2, \mathbb{Z})$ và dàn $\mathbb{Z}^2$ [@burger1991], và Shalom kết hợp hai kết quả này thành một chứng minh trực tiếp cho $SL(n, \mathbb{Z})$ [@shalom1999]. Tiêu chuẩn với đồ thị liên kết nằm trong bài báo của Żuk [@zuk2003].
 
-Phương trình của Ozawa xuất hiện trên mạng năm 2014 [@ozawa2016], và chẳng bao lâu sau Netzer và Thom giải nó cho $SL(3, \mathbb{Z})$ bằng máy tính [@netzerthom2015]. Mục 8.8 kể phần còn lại của câu chuyện cho đến năm 2026.
+Phương trình của Ozawa xuất hiện dưới dạng bản thảo vào tháng 12 năm 2013 [@ozawa2016], và chẳng bao lâu sau Netzer và Thom giải nó cho $SL(3, \mathbb{Z})$ bằng máy tính [@netzerthom2015]. Mục 8.8 kể phần còn lại của câu chuyện cho đến năm 2026.
 
 ## Đi tiếp từ đây
 

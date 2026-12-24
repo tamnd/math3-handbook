@@ -36,7 +36,7 @@ Nếu $G$ có tính chất (T), thì $G / [G, G]$ là hữu hạn. Nói riêng, 
 Nhóm $\mathbb{Z}$ không có tính chất (T). Theo @eq:kazh-shift, biểu diễn của nó trên $\ell^2(\mathbb{Z})$ có các vectơ hầu bất biến, và biểu diễn này không có vectơ bất động $\neq 0$ nào. Vậy $\mathbb{Z}$ không phải là một thương của $G$. Nhóm $G/[G, G]$ là abel, và nó hữu hạn sinh theo @thm:kazh-generated. Nếu nó vô hạn, thì nó có $\mathbb{Z}$ làm một nhân tử trực tiếp (@thm:fab-structure), và $\mathbb{Z}$ sẽ là một thương của $G$.
 :::
 
-Điều này loại trừ các nhóm tự do và các nhóm cơ bản của các mặt đóng định hướng được có giống ít nhất là $1$. Nó không loại trừ $SL(2, \mathbb{Z})$, vì abel hóa của nhóm này có $12$ phần tử (@cor:bsth-sl2-free). Ta trở lại với nhóm này trong mục sau.
+Điều này loại trừ các nhóm tự do không tầm thường và các nhóm cơ bản của các mặt đóng định hướng được có giống ít nhất là $1$. Nó không loại trừ $SL(2, \mathbb{Z})$, vì abel hóa của nhóm này có $12$ phần tử (@cor:bsth-sl2-free). Ta trở lại với nhóm này trong mục sau.
 
 Sai khác một thừa số, các hàm $f_n$ trên $\mathbb{Z}$ là các hàm chỉ thị của những tập có biên nhỏ. Các nhóm có những tập như vậy là các nhóm amenable của Chương 7.
 
