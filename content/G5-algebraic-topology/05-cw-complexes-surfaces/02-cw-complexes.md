@@ -26,7 +26,7 @@ Let $X$ be a CW complex, and let $\alpha \in J_n$. The **characteristic map** $\
 
 By @lem:cw-attach, the map $\Phi_\alpha$ sends $\operatorname{int} D^n$ homeomorphically onto $e_\alpha$, and $e_\alpha$ is open in $X^n$. But $e_\alpha$ need not be open in $X$, since cells of higher dimension attach to it. For example, the $1$-cell $a$ of the torus is not open in $T^2$, since each disc around a point of $a$ meets the $2$-cell. The closed cell is the image of a compact set, so it is compact (@thm:tcpt-image). By continuity it lies in the closure of $e_\alpha$.
 
-::: lemma lem:cw-topology (The topology of a CW complex)
+::: lemma lem:cw-topology (The topology of a CW complex) {lean="none: this library has parts 2 and 3 in another form, but not part 1"}
 Let $X$ be a CW complex.
 
 1. Each skeleton $X^n$ is a closed subset of $X$, and the topology of $X^n$ is its subspace topology.

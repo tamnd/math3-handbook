@@ -1,7 +1,7 @@
 ---
 title: Phức CW
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/02-cw-complexes.md
-source_hash: "b616c8a4"
+source_hash: "03a2d20f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $X$ là một phức CW, và cho $\alpha \in J_n$. **Ánh xạ đặc trưng
 
 Theo @lem:cw-attach, ánh xạ $\Phi_\alpha$ gửi $\operatorname{int} D^n$ đồng phôi lên $e_\alpha$, và $e_\alpha$ mở trong $X^n$. Nhưng $e_\alpha$ không nhất thiết mở trong $X$, vì các ô có số chiều cao hơn được dán vào nó. Chẳng hạn, ô $1$ chiều $a$ của mặt xuyến không mở trong $T^2$, vì mỗi đĩa quanh một điểm của $a$ đều gặp ô $2$ chiều. Ô đóng là ảnh của một tập compact, nên nó compact (@thm:tcpt-image). Theo tính liên tục, nó nằm trong bao đóng của $e_\alpha$.
 
-::: lemma lem:cw-topology (Tôpô của một phức CW)
+::: lemma lem:cw-topology (Tôpô của một phức CW) {lean="none: thư viện này có phần 2 và phần 3 ở một dạng khác, nhưng không có phần 1"}
 Cho $X$ là một phức CW.
 
 1. Mỗi khung $X^n$ là một tập con đóng của $X$, và tôpô của $X^n$ là tôpô con của nó.
