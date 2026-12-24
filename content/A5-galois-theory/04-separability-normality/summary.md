@@ -19,5 +19,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f'$ | the formal derivative of a polynomial f over a field | @sec:sepn-derivative |
-| $[L : K]_s$ | the separable degree of a finite extension L/K, the number of its K-embeddings into a large field | @sec:sepn-embeddings |
+| $f'$ | the formal derivative of a polynomial $f$ over a field | @sec:sepn-derivative |
+| $[L : K]_s$ | the separable degree of a finite extension $L/K$, the number of its K-embeddings into a large field | @sec:sepn-embeddings |

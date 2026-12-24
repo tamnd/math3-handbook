@@ -14,4 +14,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\omega_f(\delta)$ | the modulus of continuity of f, the supremum of d(f(x), f(y)) over d(x, y) ≤ δ | @sec:mcont-uniform |
+| $\omega_f(\delta)$ | the modulus of continuity of $f$, the supremum of $d(f(x), f(y))$ over $d(x, y) \le \delta$ | @sec:mcont-uniform |

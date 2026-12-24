@@ -17,10 +17,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\lvert A \rvert$ | the cardinal of a set A, the least ordinal equinumerous to A | @sec:crd-cardinals |
-| $\omega_\alpha$ | the initial ordinal with index alpha, the alpha-th infinite cardinal as an ordinal | @sec:crd-hartogs |
-| $\aleph_\alpha$ | aleph alpha, the infinite cardinal with index alpha | @sec:crd-hartogs |
-| $h(A)$ | the Hartogs number of A, the least ordinal that does not inject into A | @sec:crd-hartogs |
-| $\kappa^{+}$ | the successor cardinal of kappa, the least cardinal larger than kappa | @sec:crd-hartogs |
+| $\lvert A \rvert$ | the cardinal of a set $A$, the least ordinal equinumerous to $A$ | @sec:crd-cardinals |
+| $\omega_\alpha$ | the initial ordinal with index $\alpha$, the $\alpha$-th infinite cardinal as an ordinal | @sec:crd-hartogs |
+| $\aleph_\alpha$ | aleph $\alpha$, the infinite cardinal with index $\alpha$ | @sec:crd-hartogs |
+| $h(A)$ | the Hartogs number of $A$, the least ordinal that does not inject into $A$ | @sec:crd-hartogs |
+| $\kappa^{+}$ | the successor cardinal of $\kappa$, the least cardinal larger than $\kappa$ | @sec:crd-hartogs |
 | $\mathfrak{c}$ | the cardinal of the continuum, 2 to the aleph zero | @sec:crd-exponentiation |
-| $\beth_\alpha$ | beth alpha, the beth number with index alpha | @sec:crd-beth |
+| $\beth_\alpha$ | beth $\alpha$, the beth number with index $\alpha$ | @sec:crd-beth |

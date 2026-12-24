@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/10-enveloping-pbw/summary.md
-source_hash: "4e290b60"
+source_hash: "744f7cf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $U(L)$ | đại số bao phổ dụng của một đại số Lie L | @sec:pbw-universal |
+| $U(L)$ | đại số bao phổ dụng của một đại số Lie $L$ | @sec:pbw-universal |
 | $\iota$ | ánh xạ từ một đại số Lie đến đại số bao phổ dụng của nó | @sec:pbw-universal |
-| $U_p(L)$ | không gian con của U(L) sinh bởi các tích của không quá p phần tử của L | @sec:pbw-filtrations |
-| $\operatorname{gr} A$ | đại số phân bậc liên kết của một đại số lọc A | @sec:pbw-filtrations |
-| $\mathcal{L}(X)$ | đại số Lie tự do trên một tập hợp X; với một chỉ số m, phần bậc m của nó | @sec:pbw-free |
-| $\ell_m$ | số chiều của phần bậc m của đại số Lie tự do trên n chữ cái | @sec:pbw-free |
+| $U_p(L)$ | không gian con của $U(L)$ sinh bởi các tích của không quá $p$ phần tử của $L$ | @sec:pbw-filtrations |
+| $\operatorname{gr} A$ | đại số phân bậc liên kết của một đại số lọc $A$ | @sec:pbw-filtrations |
+| $\mathcal{L}(X)$ | đại số Lie tự do trên một tập hợp $X$; với một chỉ số $m$, phần bậc $m$ của nó | @sec:pbw-free |
+| $\ell_m$ | số chiều của phần bậc $m$ của đại số Lie tự do trên $n$ chữ cái | @sec:pbw-free |

@@ -1176,6 +1176,8 @@ symbols:
         scope: N6/09-radon-nikodym
       - scope: T5/11-hilbert-symbol
         meaning: the orthogonal sum of two quadratic forms, as Q \perp Q'
+      - scope: F9/04-forcing-posets
+        meaning: p and q are incompatible
 
   # S12 Chapter 2
 
@@ -1740,6 +1742,9 @@ symbols:
     meaning: not, the negation of a statement
     concept: negation
     volume: F1
+    local:
+      - scope: F9/04-forcing-posets
+        meaning: the largest open set without a common point with U
   - latex: '. \wedge .'
     meaning: and, the conjunction of two statements
     concept: conjunction
@@ -2848,6 +2853,8 @@ symbols:
     concept: pi
     volume: N1
     local:
+      - scope: S7/08-around-a-circle
+        meaning: the number pi, the circumference of a circle divided by its diameter, about 3.14
       - scope: P1/12-markov
         meaning: a stationary distribution of a Markov chain, a law on the states with sum_i pi(i) P(i, j) = pi(j)
       - scope: F3/04-transfinite-recursion
@@ -8296,6 +8303,9 @@ symbols:
     meaning: the down-set of an element x of a poset, the set of the y with y ≤ x
     concept: yoneda-embedding
     volume: F6
+    local:
+      - scope: F9/04-forcing-posets
+        meaning: the conditions below some element of D
   - latex: '\operatorname{el}(.)'
     meaning: the category of elements of a presheaf F, as el(F)
     concept: category-of-elements
@@ -14094,6 +14104,9 @@ symbols:
     meaning: the norm of the Hilbert transform on the space with exponent p
     concept: m-riesz-theorem
     volume: N13
+    local:
+      - scope: F9/04-forcing-posets
+        meaning: the set of the x \in 2^\omega with p \subseteq x
   - latex: '\tilde f'
     meaning: the periodic conjugate function of f
     concept: periodic-conjugate-function
@@ -15571,3 +15584,20 @@ symbols:
     meaning: 'the formal sum A of exponentials with the automorphism \sigma applied to its coefficients'
     concept: exponential-sum-algebraic
     volume: T8
+  # F9 Forcing, Chapter 4
+  - latex: '\mathbb{P}'
+    meaning: a forcing poset with the order \le and the largest element \mathbb{1}
+    concept: forcing-poset
+    volume: F9
+  - latex: '\operatorname{Fn}(., ., .)'
+    meaning: the functions with fewer than \kappa elements from a part of I to J, as \operatorname{Fn}(I, J, \kappa); \operatorname{Fn}(I, J) has the finite ones
+    concept: forcing-poset
+    volume: F9
+  - latex: 'B^+'
+    meaning: the nonzero elements of the Boolean algebra B
+    concept: complete-boolean-algebra
+    volume: F9
+  - latex: '\operatorname{RO}(.)'
+    meaning: the algebra of the regular open sets of X, as \operatorname{RO}(X)
+    concept: regular-open-set
+    volume: F9

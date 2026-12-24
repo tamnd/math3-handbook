@@ -15,4 +15,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $R_r(3)$ | the least n such that every colouring of the edges of K_n with r colours has a triangle with three edges of one colour | @sec:php-schur |
+| $R_r(3)$ | the least $n$ such that every colouring of the edges of $K_n$ with $r$ colours has a triangle with three edges of one colour | @sec:php-schur |

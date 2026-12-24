@@ -16,8 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\pi(x; q, a)$, $\theta(x; q, a)$, $\psi(x; q, a)$ | the counts of the primes in the class a modulo q | @sec:anpr-opening |
-| $r(n)$ | the sum of a real character over the divisors of n | @sec:anpr-real |
-| $B(q, a)$ | the constant in the sum of 1/p over a class | @sec:anpr-dirichlet |
-| $\Pi(x; q, a)$ | the prime powers in a class, with the weights 1/k | @sec:anpr-races |
-| $N_q(a)$ | the number of square roots of a modulo q | @sec:anpr-races |
+| $\pi(x; q, a)$, $\theta(x; q, a)$, $\psi(x; q, a)$ | the counts of the primes in the class $a$ modulo $q$ | @sec:anpr-opening |
+| $r(n)$ | the sum of a real character over the divisors of $n$ | @sec:anpr-real |
+| $B(q, a)$ | the constant in the sum of $1/p$ over a class | @sec:anpr-dirichlet |
+| $\Pi(x; q, a)$ | the prime powers in a class, with the weights $1/k$ | @sec:anpr-races |
+| $N_q(a)$ | the number of square roots of $a$ modulo $q$ | @sec:anpr-races |

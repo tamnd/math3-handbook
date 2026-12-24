@@ -18,13 +18,13 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $L$ | an elliptic operator of the second order | @sec:ewk-definition |
-| $a_0$, $a_1$ | the lower and the upper bound of a uniformly elliptic matrix A, as a_0 and a_1 | @sec:ewk-definition |
-| $a(u, v)$ | the bilinear form of an elliptic operator, as a(u, v) | @sec:ewk-definition |
+| $a_0$, $a_1$ | the lower and the upper bound of a uniformly elliptic matrix $A$ | @sec:ewk-definition |
+| $a(u, v)$ | the bilinear form of an elliptic operator | @sec:ewk-definition |
 | $\ell$ | a bounded linear functional, the right side of a weak equation | @sec:ewk-definition |
-| $D(u, v)$ | the integral of the product of the gradients of u and v, as D(u, v) | @sec:ewk-definition |
-| $H^{-1}(U)$ | the dual space of H_0^1(U), the bounded linear functionals on it | @sec:ewk-dual |
-| $\Sigma$ | the set of the real numbers mu for which Lu = mu u has a weak solution other than 0 | @sec:ewk-fredholm |
-| $J(v)$ | the energy of v, whose minimum is the weak solution, as J(v) | @sec:ewk-energy |
-| $D^2 u$ | the matrix of the second derivatives of u, as D^2 u | @sec:ewk-plate |
+| $D(u, v)$ | the integral of the product of the gradients of $u$ and $v$ | @sec:ewk-definition |
+| $H^{-1}(U)$ | the dual space of $H_0^1(U)$, the bounded linear functionals on it | @sec:ewk-dual |
+| $\Sigma$ | the set of the real numbers $\mu$ for which $Lu = \mu u$ has a weak solution other than 0 | @sec:ewk-fredholm |
+| $J(v)$ | the energy of $v$, whose minimum is the weak solution | @sec:ewk-energy |
+| $D^2 u$ | the matrix of the second derivatives of $u$ | @sec:ewk-plate |
 | $\mathcal{T}$ | a triangulation of a polygon | @sec:ewk-fem |
 | $V_\mathcal{T}$ | the continuous functions that are linear on each triangle of a triangulation and 0 on the boundary | @sec:ewk-fem |

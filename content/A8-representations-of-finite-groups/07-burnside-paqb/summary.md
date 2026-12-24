@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{Z}[\alpha]$ | the ring of the numbers f(alpha) with f a polynomial with integer coefficients | @sec:bpq-integers |
-| $\omega_\chi(C)$ | the scalar by which the class sum of C acts in the representation of chi, the size of C times chi(g) / chi(1) | @sec:bpq-degrees |
-| $r_n(k)$ | the sum of the k-th powers of the primitive n-th roots of unity | @sec:bpq-class-lemma |
-| $\alpha_j$ | a companion of an average alpha of roots of unity, with each root raised to the power j | @sec:bpq-class-lemma |
-| $\theta_\psi$ | the irreducible character of a Frobenius group that extends the character psi of the complement | @sec:bpq-frobenius |
+| $\mathbb{Z}[\alpha]$ | the ring of the numbers $f(\alpha)$ with $f$ a polynomial with integer coefficients | @sec:bpq-integers |
+| $\omega_\chi(C)$ | the scalar by which the class sum of $C$ acts in the representation of $\chi$, the size of $C$ times $\chi(g)/\chi(1)$ | @sec:bpq-degrees |
+| $r_n(k)$ | the sum of the $k$-th powers of the primitive $n$-th roots of unity | @sec:bpq-class-lemma |
+| $\alpha_j$ | a companion of an average $\alpha$ of roots of unity, with each root raised to the power $j$ | @sec:bpq-class-lemma |
+| $\theta_\psi$ | the irreducible character of a Frobenius group that extends the character $\psi$ of the complement | @sec:bpq-frobenius |

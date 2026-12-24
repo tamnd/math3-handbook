@@ -19,11 +19,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $u \wedge v$ | the wedge of two vectors, or the wedge product of a k-vector and an l-vector | @sec:wedge-powers |
+| $u \wedge v$ | the wedge of two vectors, or the wedge product of a $k$-vector and an $l$-vector | @sec:wedge-powers |
 | $\Lambda^{k} V$ | the $k$-th exterior power of a vector space or of a linear map, as $\Lambda^k V$ and $\Lambda^k T$ | @sec:wedge-powers |
-| $C_{k}(A)$ | the k-th compound matrix of a matrix, the matrix of its minors of size k | @sec:wedge-determinant |
-| $\mathbb{P}(W)$ | the projective space of a vector space W, the set of the lines through 0 in W | @sec:wedge-plucker |
-| $\mathrm{Gr}(k, V)$ | the Grassmannian, the set of the k-dimensional subspaces of a vector space | @sec:wedge-plucker |
+| $C_{k}(A)$ | the $k$-th compound matrix of a matrix, the matrix of its minors of size $k$ | @sec:wedge-determinant |
+| $\mathbb{P}(W)$ | the projective space of a vector space $W$, the set of the lines through 0 in $W$ | @sec:wedge-plucker |
+| $\mathrm{Gr}(k, V)$ | the Grassmannian, the set of the $k$-dimensional subspaces of a vector space | @sec:wedge-plucker |
 | $\mathrm{vol}$ | the volume element of an oriented inner product space, the wedge of a positive orthonormal basis | @sec:wedge-volume |
-| $\star \alpha$ | the Hodge star of a k-vector | @sec:wedge-volume |
-| $S^{k} V$ | the k-th symmetric power of a vector space | @sec:wedge-symmetric |
+| $\star \alpha$ | the Hodge star of a $k$-vector | @sec:wedge-volume |
+| $S^{k} V$ | the $k$-th symmetric power of a vector space | @sec:wedge-symmetric |

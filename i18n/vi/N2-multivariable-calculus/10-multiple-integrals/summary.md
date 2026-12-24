@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/10-multiple-integrals/summary.md
-source_hash: "d5cd9656"
+source_hash: "97cb3d64"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $v(Q)$ | thể tích của một hộp Q, tích các độ dài cạnh của nó; với một tập đo được Jordan D, thể tích của nó | @sec:mult-boxes |
-| $\int_Q f$ | tích phân của f trên một hộp hoặc một tập đo được Jordan Q của R^n | @sec:mult-boxes |
-| $\iint_D f \, dA$ | tích phân kép của f trên một tập D của mặt phẳng | @sec:mult-boxes |
-| $\iiint_D f \, dV$ | tích phân bội ba của f trên một tập D của không gian | @sec:mult-boxes |
+| $v(Q)$ | thể tích của một hộp $Q$, tích các độ dài cạnh của nó; với một tập đo được Jordan $D$, thể tích của nó | @sec:mult-boxes |
+| $\int_Q f$ | tích phân của $f$ trên một hộp hoặc một tập đo được Jordan $Q$ của $\mathbb{R}^n$ | @sec:mult-boxes |
+| $\iint_D f \, dA$ | tích phân kép của $f$ trên một tập $D$ của mặt phẳng | @sec:mult-boxes |
+| $\iiint_D f \, dV$ | tích phân bội ba của $f$ trên một tập $D$ của không gian | @sec:mult-boxes |
 | $\bar{\mathbf{x}}$ | khối tâm của một vật | @sec:mult-mass |
 | $I$ | mômen quán tính của một vật đối với một trục | @sec:mult-mass |

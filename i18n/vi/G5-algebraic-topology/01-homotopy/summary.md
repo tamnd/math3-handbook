@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G5-algebraic-topology/01-homotopy/summary.md
-source_hash: "3a28b135"
+source_hash: "f8ed7111"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,16 +20,16 @@ reviewed_by: ""
 | --- | --- | --- |
 | $I$ | đoạn đơn vị $[0, 1]$ | @sec:htpy-examples |
 | $H_t$ | ánh xạ $x \mapsto H(x, t)$ của một đồng luân $H$ | @sec:htpy-examples |
-| $f \simeq g$ | các ánh xạ f và g đồng luân với nhau | @sec:htpy-classes |
-| $[X, Y]$ | tập các lớp đồng luân của các ánh xạ từ X vào Y | @sec:htpy-classes |
-| $X \simeq Y$ | các không gian X và Y có cùng kiểu đồng luân | @sec:htpy-equivalence |
+| $f \simeq g$ | các ánh xạ $f$ và $g$ đồng luân với nhau | @sec:htpy-classes |
+| $[X, Y]$ | tập các lớp đồng luân của các ánh xạ từ $X$ vào $Y$ | @sec:htpy-classes |
+| $X \simeq Y$ | các không gian $X$ và $Y$ có cùng kiểu đồng luân | @sec:htpy-equivalence |
 | $\Theta$ | đồ thị theta | @sec:htpy-retraction |
-| $M_f$ | trụ ánh xạ của một ánh xạ f | @sec:htpy-cylinder |
+| $M_f$ | trụ ánh xạ của một ánh xạ $f$ | @sec:htpy-cylinder |
 | $[x, s]$ | điểm của $M_f$ đến từ $(x, s)$ | @sec:htpy-cylinder |
-| $C X$ | nón trên X | @sec:htpy-cylinder |
-| $S X$ | phép treo của X | @sec:htpy-cylinder |
-| $U_x$ | tập mở nhỏ nhất chứa một điểm x của một không gian hữu hạn | @sec:htpy-finite |
+| $C X$ | nón trên $X$ | @sec:htpy-cylinder |
+| $S X$ | phép treo của $X$ | @sec:htpy-cylinder |
+| $U_x$ | tập mở nhỏ nhất chứa một điểm $x$ của một không gian hữu hạn | @sec:htpy-finite |
 | $x \le y$ | thứ tự của một không gian hữu hạn: $x \in U_y$ | @sec:htpy-finite |
-| $\hat{U}_x$ | các điểm dưới x trong một không gian hữu hạn | @sec:htpy-finite |
-| $\hat{F}_x$ | các điểm trên x trong một không gian hữu hạn | @sec:htpy-finite |
-| $\mathcal{X}(K)$ | không gian mặt của một phức đơn hình K | @sec:htpy-finite |
+| $\hat{U}_x$ | các điểm dưới $x$ trong một không gian hữu hạn | @sec:htpy-finite |
+| $\hat{F}_x$ | các điểm trên $x$ trong một không gian hữu hạn | @sec:htpy-finite |
+| $\mathcal{X}(K)$ | không gian mặt của một phức đơn hình $K$ | @sec:htpy-finite |

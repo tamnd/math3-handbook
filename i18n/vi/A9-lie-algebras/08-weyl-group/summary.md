@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/08-weyl-group/summary.md
-source_hash: "90a243d8"
+source_hash: "70e7e7f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $W$, $W(\Phi)$ | nhóm Weyl của hệ nghiệm Phi | @sec:wgrp-definition |
-| $s_i$ | phép phản xạ đơn của nghiệm đơn alpha_i | @sec:wgrp-simple |
-| $a_{ij}$ | số nguyên 2(alpha_i, alpha_j)/(alpha_j, alpha_j) của hai nghiệm đơn | @sec:wgrp-simple |
-| $\ell(w)$ | độ dài của w, số nhỏ nhất các phép phản xạ đơn có tích w | @sec:wgrp-length |
-| $\operatorname{Inv}(w)$ | tập các nghiệm dương mà w gửi đến các nghiệm âm | @sec:wgrp-length |
-| $n(w)$ | số phần tử của Inv(w), bằng độ dài của w | @sec:wgrp-length |
+| $W$, $W(\Phi)$ | nhóm Weyl của hệ nghiệm $\Phi$ | @sec:wgrp-definition |
+| $s_i$ | phép phản xạ đơn của nghiệm đơn $\alpha_i$ | @sec:wgrp-simple |
+| $a_{ij}$ | số nguyên $2(\alpha_i, \alpha_j)/(\alpha_j, \alpha_j)$ của hai nghiệm đơn | @sec:wgrp-simple |
+| $\ell(w)$ | độ dài của $w$, số nhỏ nhất các phép phản xạ đơn có tích $w$ | @sec:wgrp-length |
+| $\operatorname{Inv}(w)$ | tập các nghiệm dương mà $w$ gửi đến các nghiệm âm | @sec:wgrp-length |
+| $n(w)$ | số phần tử của $\operatorname{Inv}(w)$, bằng độ dài của $w$ | @sec:wgrp-length |
 | $C$, $\overline{C}$ | buồng cơ bản, và buồng cơ bản đóng | @sec:wgrp-chambers |
-| $w_0$ | phần tử dài nhất của W | @sec:wgrp-longest |
+| $w_0$ | phần tử dài nhất của $W$ | @sec:wgrp-longest |
 | $N$ | số các nghiệm dương | @sec:wgrp-longest |
-| $m_{ij}$ | cấp của tích các phép phản xạ đơn s_i và s_j | @sec:wgrp-presentation |
+| $m_{ij}$ | cấp của tích các phép phản xạ đơn $s_i$ và $s_j$ | @sec:wgrp-presentation |
 | $c$ | tích của mọi phép phản xạ đơn theo thứ tự các số của chúng | @sec:wgrp-orders |
-| $h_W$ | số Coxeter, tức là cấp của c | @sec:wgrp-orders |
+| $h_W$ | số Coxeter, tức là cấp của $c$ | @sec:wgrp-orders |

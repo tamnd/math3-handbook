@@ -14,9 +14,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mu(f)$ | the mean of the density of a function in L^2 | @sec:uncp-heisenberg |
-| $\Delta(f)$ | the spread of a function in L^2 | @sec:uncp-heisenberg |
-| $C$ | the creation operator x - (1/2 pi) d/dx | @sec:uncp-oscillator |
-| $D$ | the annihilation operator x + (1/2 pi) d/dx | @sec:uncp-oscillator |
-| $\operatorname{supp} f$ | the points where f is not 0 | @sec:uncp-finite |
-| $V_g f$ | the short-time Fourier transform with the window g | @sec:uncp-gabor |
+| $\mu(f)$ | the mean of the density of a function in $L^2$ | @sec:uncp-heisenberg |
+| $\Delta(f)$ | the spread of a function in $L^2$ | @sec:uncp-heisenberg |
+| $C$ | the creation operator $x - \frac{1}{2\pi} \frac{d}{dx}$ | @sec:uncp-oscillator |
+| $D$ | the annihilation operator $x + \frac{1}{2\pi} \frac{d}{dx}$ | @sec:uncp-oscillator |
+| $\operatorname{supp} f$ | the points where $f$ is not 0 | @sec:uncp-finite |
+| $V_g f$ | the short-time Fourier transform with the window $g$ | @sec:uncp-gabor |

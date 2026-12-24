@@ -18,5 +18,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\overline{K}$ | an algebraic closure of the field K | @sec:aclo-closure |
-| $\operatorname{trdeg}_K L$ | the transcendence degree of L over K, the size of a transcendence basis | @sec:aclo-bases |
+| $\overline{K}$ | an algebraic closure of the field $K$ | @sec:aclo-closure |
+| $\operatorname{trdeg}_K L$ | the transcendence degree of $L$ over $K$, the size of a transcendence basis | @sec:aclo-bases |

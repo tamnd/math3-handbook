@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\beta_V$ | the trace form of a module V of a Lie algebra, tr(x_V y_V) | @sec:kill-trace-forms |
-| $\kappa$ | the Killing form of a Lie algebra, tr(ad x ad y) | @sec:kill-trace-forms |
-| $U^{\perp}$ | the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form | @sec:kill-trace-forms |
+| $\beta_V$ | the trace form of a module $V$ of a Lie algebra, $\operatorname{tr}(x_V y_V)$ | @sec:kill-trace-forms |
+| $\kappa$ | the Killing form of a Lie algebra, $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ | @sec:kill-trace-forms |
+| $U^{\perp}$ | the orthogonal space of a subspace $U$ of a Lie algebra under a symmetric invariant form | @sec:kill-trace-forms |
 | $\operatorname{rad} \kappa$ | the radical of the Killing form, the elements orthogonal to the whole Lie algebra | @sec:kill-trace-forms |

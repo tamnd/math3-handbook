@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $G_s$ | the Gaussian of width s in the plane, with the integral 1 | @sec:imgp-gaussian |
+| $G_s$ | the Gaussian of width $s$ in the plane, with the integral 1 | @sec:imgp-gaussian |
 | $\nabla f[i,j]$ | the pair of the central differences at a pixel | @sec:imgp-edges |
 | $\hat f$ | the Fourier transform in the plane, and in @sec:imgp-deblurring the DFT of an image | @sec:imgp-deblurring |
 | $S_f$ | the power spectrum of a random image | @sec:imgp-deblurring |
@@ -23,4 +23,4 @@ title: Summary
 | $\operatorname{TV}(u)$ | the discrete total variation of an image | @sec:imgp-total-variation |
 | $c_k$ | the vectors of the cosine transform of type II | @sec:imgp-jpeg |
 | $Rf$ | the Radon transform, the integrals over all lines | @sec:imgp-radon |
-| $\theta^\perp$ | the direction of the lines at the angle phi | @sec:imgp-radon |
+| $\theta^\perp$ | the direction of the lines at the angle $\varphi$ | @sec:imgp-radon |

@@ -16,8 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $B(\mathbf{a}, r)$ | the open ball of radius r around a point a of R^n | @sec:top-open-sets |
-| $\overline{B}(\mathbf{a}, r)$ | the closed ball of radius r around a point a of R^n | @sec:top-open-sets |
-| $\operatorname{int} A$ | the interior of a set A of R^n | @sec:top-open-sets |
-| $\overline{A}$ | the closure of a set A of R^n | @sec:top-open-sets |
-| $\partial A$ | the boundary of a set A of R^n | @sec:top-open-sets |
+| $B(\mathbf{a}, r)$ | the open ball of radius $r$ around a point $\mathbf{a}$ of $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\overline{B}(\mathbf{a}, r)$ | the closed ball of radius $r$ around a point $\mathbf{a}$ of $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\operatorname{int} A$ | the interior of a set $A$ of $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\overline{A}$ | the closure of a set $A$ of $\mathbb{R}^n$ | @sec:top-open-sets |
+| $\partial A$ | the boundary of a set $A$ of $\mathbb{R}^n$ | @sec:top-open-sets |

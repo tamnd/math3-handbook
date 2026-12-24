@@ -17,8 +17,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $U_{\chi C}$ | the weighted table, chi(g_C) times the square root of the size of C over the order of G, a unitary matrix | @sec:ctab-columns |
-| $\ker\chi$ | the kernel of a character chi, the elements g with chi(g) = chi(1) | @sec:ctab-kernels |
-| $\tilde{\chi}$ | the lift psi composed with G -> G/N of a character psi of G/N | @sec:ctab-kernels |
-| $\varphi$ | the golden ratio (1 + sqrt 5)/2 | @sec:ctab-small |
-| $a_{ijk}$ | the class constant, the coefficient of z_k in z_i z_j | @sec:ctab-class-algebra |
+| $U_{\chi C}$ | the weighted table, $\chi(g_C)$ times the square root of the size of $C$ over the order of $G$, a unitary matrix | @sec:ctab-columns |
+| $\ker\chi$ | the kernel of a character $\chi$, the elements $g$ with $\chi(g) = \chi(1)$ | @sec:ctab-kernels |
+| $\tilde{\chi}$ | the lift $\psi$ composed with $G \to G/N$ of a character $\psi$ of $G/N$ | @sec:ctab-kernels |
+| $\varphi$ | the golden ratio $(1 + \sqrt{5})/2$ | @sec:ctab-small |
+| $a_{ijk}$ | the class constant, the coefficient of $z_k$ in $z_i z_j$ | @sec:ctab-class-algebra |

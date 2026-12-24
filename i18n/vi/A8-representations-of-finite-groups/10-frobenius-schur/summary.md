@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/summary.md
-source_hash: "8c5a77c9"
+source_hash: "916f1c0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\nu(\chi)$ | chỉ số Frobenius-Schur của một đặc trưng chi | @sec:fsi-indicator |
-| $W_{\mathbb{C}}$ | phức hóa của một biểu diễn thực W | @sec:fsi-real-algebra |
-| $m_F(\chi)$ | chỉ số Schur của chi trên trường F | @sec:fsi-real-algebra |
+| $\nu(\chi)$ | chỉ số Frobenius-Schur của một đặc trưng $\chi$ | @sec:fsi-indicator |
+| $W_{\mathbb{C}}$ | phức hóa của một biểu diễn thực $W$ | @sec:fsi-real-algebra |
+| $m_F(\chi)$ | chỉ số Schur của $\chi$ trên trường $F$ | @sec:fsi-real-algebra |

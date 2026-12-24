@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D1-discrete-mathematics/15-probability/summary.md
-source_hash: "0e11bc62"
+source_hash: "96272313"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,6 @@ reviewed_by: ""
 | $\Omega$ | không gian mẫu, tập mọi kết cục | @sec:finite-spaces |
 | $\mathbb{P}(A)$ | xác suất của biến cố $A$, tổng các trọng số của các kết cục của nó; với một vạch đứng, $\mathbb{P}(A \mid B)$ là xác suất có điều kiện của $A$ khi biết $B$ | @sec:finite-spaces |
 | $\chi_{A}$ | hàm chỉ thị của một tập con, nhận giá trị 1 trên tập con đó và 0 ngoài nó | @sec:expectation-finite |
-| $\mathbb{E}[X]$ | kỳ vọng của biến ngẫu nhiên X | @sec:expectation-finite |
-| $\operatorname{Var}(X)$ | phương sai của biến ngẫu nhiên X | @sec:variance-chebyshev |
-| $H_{n}$ | số điều hòa thứ n, 1 + 1/2 + ... + 1/n | @sec:birthdays-coupons |
+| $\mathbb{E}[X]$ | kỳ vọng của biến ngẫu nhiên $X$ | @sec:expectation-finite |
+| $\operatorname{Var}(X)$ | phương sai của biến ngẫu nhiên $X$ | @sec:variance-chebyshev |
+| $H_{n}$ | số điều hòa thứ $n$, $1 + 1/2 + \dots + 1/n$ | @sec:birthdays-coupons |

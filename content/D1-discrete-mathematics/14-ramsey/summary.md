@@ -17,4 +17,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $R(s, t)$ | the Ramsey number R(s, t), the least n such that every coloring of the edges of K_n in red and blue has a red K_s or a blue K_t | @sec:ramsey-numbers |
+| $R(s, t)$ | the Ramsey number $R(s, t)$, the least $n$ such that every coloring of the edges of $K_n$ in red and blue has a red $K_s$ or a blue $K_t$ | @sec:ramsey-numbers |

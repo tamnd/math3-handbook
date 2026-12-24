@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $P(i, j)$ | the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j | @sec:markov-property |
-| $P^n(i, j)$ | the n-step transition probability P^n(i, j), the probability to be at j after n steps from i | @sec:markov-n-step |
-| $\pi$ | a stationary distribution of a Markov chain, a law on the states with sum_i pi(i) P(i, j) = pi(j) | @sec:markov-stationary |
+| $P(i, j)$ | the transition probability $P(i, j)$ of a Markov chain, the probability of a step from state $i$ to state $j$ | @sec:markov-property |
+| $P^n(i, j)$ | the $n$-step transition probability $P^n(i, j)$, the probability to be at $j$ after $n$ steps from $i$ | @sec:markov-n-step |
+| $\pi$ | a stationary distribution of a Markov chain, a law on the states with $\sum_i \pi(i) P(i, j) = \pi(j)$ | @sec:markov-stationary |
 | $d_{TV}(\mu, \nu)$ | the total variation distance between two laws, the largest difference of the probabilities of an event | @sec:markov-convergence |

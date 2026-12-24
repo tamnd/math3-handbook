@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D1-discrete-mathematics/09-graphs/summary.md
-source_hash: "1786f035"
+source_hash: "e6925a03"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,17 +18,17 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $V(G)$ | tập đỉnh của một đồ thị G | @sec:simple-graphs |
-| $E(G)$ | tập cạnh của một đồ thị G | @sec:simple-graphs |
-| $N(v)$ | lân cận của một đỉnh v, tập các đỉnh kề của nó | @sec:simple-graphs |
+| $V(G)$ | tập đỉnh của một đồ thị $G$ | @sec:simple-graphs |
+| $E(G)$ | tập cạnh của một đồ thị $G$ | @sec:simple-graphs |
+| $N(v)$ | lân cận của một đỉnh $v$, tập các đỉnh kề của nó | @sec:simple-graphs |
 | $\deg(v)$ | bậc của một đỉnh, số cạnh chứa đỉnh đó | @sec:simple-graphs |
-| $\delta(G)$ | bậc nhỏ nhất của một đỉnh trong đồ thị G | @sec:simple-graphs |
-| $\Delta(G)$ | bậc lớn nhất của một đỉnh trong đồ thị G | @sec:simple-graphs |
-| $K_n$ | đồ thị đầy đủ trên n đỉnh | @sec:special-graphs |
-| $P_n$ | đồ thị đường đi có n đỉnh | @sec:special-graphs |
-| $C_n$ | đồ thị chu trình có n đỉnh | @sec:special-graphs |
-| $K_{p,q}$ | đồ thị hai phía đầy đủ với hai phía có p và q đỉnh | @sec:special-graphs |
-| $Q_d$ | đồ thị siêu lập phương chiều d, đồ thị trên các từ nhị phân độ dài d | @sec:special-graphs |
-| $G[S]$ | đồ thị con của G cảm sinh bởi một tập đỉnh S | @sec:subgraphs-complements |
-| $\overline{G}$ | đồ thị bù của một đồ thị G | @sec:subgraphs-complements |
+| $\delta(G)$ | bậc nhỏ nhất của một đỉnh trong đồ thị $G$ | @sec:simple-graphs |
+| $\Delta(G)$ | bậc lớn nhất của một đỉnh trong đồ thị $G$ | @sec:simple-graphs |
+| $K_n$ | đồ thị đầy đủ trên $n$ đỉnh | @sec:special-graphs |
+| $P_n$ | đồ thị đường đi có $n$ đỉnh | @sec:special-graphs |
+| $C_n$ | đồ thị chu trình có $n$ đỉnh | @sec:special-graphs |
+| $K_{p,q}$ | đồ thị hai phía đầy đủ với hai phía có $p$ và $q$ đỉnh | @sec:special-graphs |
+| $Q_d$ | đồ thị siêu lập phương chiều $d$, đồ thị trên các từ nhị phân độ dài $d$ | @sec:special-graphs |
+| $G[S]$ | đồ thị con của $G$ cảm sinh bởi một tập đỉnh $S$ | @sec:subgraphs-complements |
+| $\overline{G}$ | đồ thị bù của một đồ thị $G$ | @sec:subgraphs-complements |
 | $G \cong H$ | hai đồ thị đẳng cấu | @sec:isomorphism |

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/11-fundamental-theorem-calculus/summary.md
-source_hash: "6dbf4141"
+source_hash: "06f726c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $[G]_{a}^{b}$ | độ thay đổi G(b) - G(a) của một hàm G, thường là một nguyên hàm, từ a đến b | @sec:ftc-second |
+| $[G]_{a}^{b}$ | độ thay đổi $G(b) - G(a)$ của một hàm $G$, thường là một nguyên hàm, từ $a$ đến $b$ | @sec:ftc-second |

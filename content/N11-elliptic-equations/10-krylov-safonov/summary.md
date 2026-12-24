@@ -17,18 +17,18 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $A : D^2 u$ | the sum of the products of the coefficients a_ij and the second derivatives of u | @sec:eks-opening |
+| $A : D^2 u$ | the sum of the products of the coefficients $a_{ij}$ and the second derivatives of $u$ | @sec:eks-opening |
 | $\Gamma^+$ | the upper contact set of a function, the points where a plane touches the graph from above | @sec:eks-abp |
-| $C_n$ | the constant 1/(n omega_n^(1/n)) of the Alexandrov maximum principle, as C_n | @sec:eks-abp |
-| $Q_l$ | the closed cube with center 0 and side l, as Q_l | @sec:eks-measure |
-| $Q_l(x_0)$ | the closed cube with center x_0 and side l, as Q_l(x_0) | @sec:eks-measure |
-| $\varphi$ | the barrier, a function that is at least 2 on Q_3 and a subsolution outside Q_1 | @sec:eks-measure |
+| $C_n$ | the constant $1/(n \omega_n^{1/n})$ of the Alexandrov maximum principle | @sec:eks-abp |
+| $Q_l$ | the closed cube with center 0 and side $l$ | @sec:eks-measure |
+| $Q_l(x_0)$ | the closed cube with center $x_0$ and side $l$ | @sec:eks-measure |
+| $\varphi$ | the barrier, a function that is at least 2 on $Q_3$ and a subsolution outside $Q_1$ | @sec:eks-measure |
 | $M$ | the largest value of the barrier, the height in the measure estimate | @sec:eks-measure |
-| $\mu$ | the least measure of the part of Q_1 where a supersolution is below M | @sec:eks-measure |
+| $\mu$ | the least measure of the part of $Q_1$ where a supersolution is below $M$ | @sec:eks-measure |
 | $\varepsilon$ | the exponent in the decay of the set where a supersolution is large | @sec:eks-covering |
-| $\mathcal{S}$ | the space of the symmetric n x n matrices | @sec:eks-nonlinear |
+| $\mathcal{S}$ | the space of the symmetric $n \times n$ matrices | @sec:eks-nonlinear |
 | $F$ | a function of a symmetric matrix, the left side of a fully nonlinear equation | @sec:eks-nonlinear |
-| $F_{ij}$ | the derivative of F in the entry ij of its matrix, as F_{ij} | @sec:eks-nonlinear |
-| $\delta_e^2 u$ | the second difference of a grid function in the direction e | @sec:eks-computing |
-| $w_e$ | the weight of the direction e in a difference scheme | @sec:eks-computing |
-| $L_h$ | the difference operator with the step h, as L_h | @sec:eks-computing |
+| $F_{ij}$ | the derivative of $F$ in the entry $ij$ of its matrix | @sec:eks-nonlinear |
+| $\delta_e^2 u$ | the second difference of a grid function in the direction $e$ | @sec:eks-computing |
+| $w_e$ | the weight of the direction $e$ in a difference scheme | @sec:eks-computing |
+| $L_h$ | the difference operator with the step $h$ | @sec:eks-computing |

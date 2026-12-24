@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/11-change-of-variables/summary.md
-source_hash: "56f4e76d"
+source_hash: "436dfb4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\frac{\partial(x, y)}{\partial(u, v)}$ | định thức Jacobi của ánh xạ $(u, v) \mapsto (x, y)$, định thức của ma trận Jacobi của nó | @sec:cov-theorem |
-| $\omega_n$ | thể tích của quả cầu đơn vị trong R^n | @sec:cov-ball |
+| $\omega_n$ | thể tích của quả cầu đơn vị trong $\mathbb{R}^n$ | @sec:cov-ball |

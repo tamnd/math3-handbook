@@ -16,4 +16,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\Phi(D)$ | the potential of a data structure D, a number that is at least 0 and is 0 for the start state | @sec:amz-potential |
+| $\Phi(D)$ | the potential of a data structure $D$, a number that is at least 0 and is 0 for the start state | @sec:amz-potential |

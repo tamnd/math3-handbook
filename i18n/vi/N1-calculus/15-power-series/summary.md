@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/15-power-series/summary.md
-source_hash: "7bc622f9"
+source_hash: "7ca13101"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\binom{\alpha}{n}$ | hệ số nhị thức của một số thực alpha và một số nguyên n >= 0 | @sec:ps-binomial |
+| $\binom{\alpha}{n}$ | hệ số nhị thức của một số thực $\alpha$ và một số nguyên $n \ge 0$ | @sec:ps-binomial |

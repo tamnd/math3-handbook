@@ -19,14 +19,14 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\Phi$ | the potential of a point charge 1 at the origin | @sec:pgn-opening |
-| $G(x, y)$ | the Green's function of a region, with the pole x | @sec:pgn-representation |
+| $G(x, y)$ | the Green's function of a region, with the pole $x$ | @sec:pgn-representation |
 | $h_x$ | the harmonic function with the values of the potential on the boundary | @sec:pgn-representation |
 | $\mathbb{R}^n_+$ | the points whose last coordinate is positive | @sec:pgn-half-space |
-| $x^*$ | the mirror image of x in the plane where the last coordinate is 0 | @sec:pgn-half-space |
+| $x^*$ | the mirror image of $x$ in the plane where the last coordinate is 0 | @sec:pgn-half-space |
 | $P(x, y)$ | the Poisson kernel of the half-space | @sec:pgn-half-space |
-| $\tilde x$ | the image point of x in a sphere | @sec:pgn-ball |
+| $\tilde x$ | the image point of $x$ in a sphere | @sec:pgn-ball |
 | $K(x, y)$ | the Poisson kernel of a ball | @sec:pgn-ball |
-| $\mathcal{K}u$ | the Kelvin transform of u | @sec:pgn-consequences |
-| $S_g$ | the subharmonic functions that are at most g on the boundary | @sec:pgn-perron |
-| $u_g$ | the Perron solution for the data g | @sec:pgn-perron |
-| $\operatorname{cap}(E)$ | the capacity of a compact set E | @sec:pgn-irregular |
+| $\mathcal{K}u$ | the Kelvin transform of $u$ | @sec:pgn-consequences |
+| $S_g$ | the subharmonic functions that are at most $g$ on the boundary | @sec:pgn-perron |
+| $u_g$ | the Perron solution for the data $g$ | @sec:pgn-perron |
+| $\operatorname{cap}(E)$ | the capacity of a compact set $E$ | @sec:pgn-irregular |

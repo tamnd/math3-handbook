@@ -16,6 +16,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\int_{a}^{\infty} f$ | the improper integral of f over [a, ∞), the limit of the integrals over [a, b] as b → ∞ | @sec:tech-improper |
-| $\gamma$ | Euler's constant, the limit of H_n - ln n, about 0.5772 | @sec:tech-integral-test |
-| $\Gamma(x)$ | the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n! | @sec:tech-gamma-stirling |
+| $\int_{a}^{\infty} f$ | the improper integral of $f$ over $[a, \infty)$, the limit of the integrals over $[a, b]$ as $b \to \infty$ | @sec:tech-improper |
+| $\gamma$ | Euler's constant, the limit of $H_n - \ln n$, about 0.5772 | @sec:tech-integral-test |
+| $\Gamma(x)$ | the gamma function, the integral of $t^{x - 1} e^{-t}$ over $(0, \infty)$, with $\Gamma(n + 1) = n!$ | @sec:tech-gamma-stirling |

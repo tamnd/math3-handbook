@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/12-function-spaces/summary.md
-source_hash: "af216338"
+source_hash: "0a2d3650"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,8 +17,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $C(X, Y)$ | không gian các ánh xạ liên tục từ X vào Y, với tôpô compact-mở | @sec:fsp-compact-open |
-| $V(K, U)$ | tập các ánh xạ liên tục f với f(K) nằm trong U, một tập tiền cơ sở của tôpô compact-mở | @sec:fsp-compact-open |
-| $B_K(f, \varepsilon)$ | các ánh xạ g có sup trên K của d(f, g) nhỏ hơn ε, một tập cơ sở của tôpô hội tụ compact | @sec:fsp-uniform |
-| $\operatorname{ev}$ | ánh xạ lấy giá trị, ev(f, x) = f(x) | @sec:fsp-evaluation |
-| $\hat{f}$ | ánh xạ của luật mũ, gửi x thành ánh xạ y ↦ f(x, y) | @sec:fsp-evaluation |
+| $C(X, Y)$ | không gian các ánh xạ liên tục từ $X$ vào $Y$, với tôpô compact-mở | @sec:fsp-compact-open |
+| $V(K, U)$ | tập các ánh xạ liên tục $f$ với $f(K)$ nằm trong $U$, một tập tiền cơ sở của tôpô compact-mở | @sec:fsp-compact-open |
+| $B_K(f, \varepsilon)$ | các ánh xạ $g$ có sup trên $K$ của $d(f, g)$ nhỏ hơn $\varepsilon$, một tập cơ sở của tôpô hội tụ compact | @sec:fsp-uniform |
+| $\operatorname{ev}$ | ánh xạ lấy giá trị, $\operatorname{ev}(f, x) = f(x)$ | @sec:fsp-evaluation |
+| $\hat{f}$ | ánh xạ của luật mũ, gửi $x$ thành ánh xạ $y \mapsto f(x, y)$ | @sec:fsp-evaluation |

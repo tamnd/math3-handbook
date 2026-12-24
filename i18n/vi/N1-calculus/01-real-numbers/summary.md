@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/01-real-numbers/summary.md
-source_hash: "8c055a11"
+source_hash: "d89c1a04"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 | $\lvert x \rvert$ | giá trị tuyệt đối của một số thực | @sec:ordered-field |
 | $\sup A$ | cận trên đúng của một tập, cận trên nhỏ nhất của nó | @sec:completeness-axiom |
 | $\inf A$ | cận dưới đúng của một tập, cận dưới lớn nhất của nó | @sec:completeness-axiom |
-| $\lfloor x \rfloor$ | phần nguyên của một số thực, số nguyên lớn nhất không vượt quá x | @sec:archimedean |
-| $\sqrt[n]{x}$ | căn bậc n dương của một số thực dương | @sec:real-roots |
-| $[a, b]$ | khoảng đóng từ a đến b | @sec:nested-intervals |
-| $(a, b)$ | khoảng mở từ a đến b | @sec:nested-intervals |
+| $\lfloor x \rfloor$ | phần nguyên của một số thực, số nguyên lớn nhất không vượt quá $x$ | @sec:archimedean |
+| $\sqrt[n]{x}$ | căn bậc $n$ dương của một số thực dương | @sec:real-roots |
+| $[a, b]$ | khoảng đóng từ $a$ đến $b$ | @sec:nested-intervals |
+| $(a, b)$ | khoảng mở từ $a$ đến $b$ | @sec:nested-intervals |

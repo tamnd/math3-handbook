@@ -14,7 +14,7 @@ title: Summary
 - The contraction $\alpha \otimes v \mapsto \alpha(v)$ gives the trace with no basis (@def:tp-contraction, @prop:tp-trace-contraction), and composition of maps is a contraction too.
 - The complexification $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$ is a complex space with the same dimension as $V$, and $T_{\mathbb{C}} = \mathrm{id} \otimes T$ has the same matrix as $T$ (@def:tp-complexification, @prop:tp-complex-basis). An eigenvector $x + iy$ for a non-real eigenvalue $a + ib$ gives a real plane on which $T$ acts by $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ (@prop:tp-real-plane).
 - A bilinear map is a tensor in $U^{*} \otimes V^{*} \otimes W$, and its rank is the least number of products that a bilinear algorithm needs (@eq:tp-bilinear-algorithm). Strassen's seven products show that the tensor $\langle 2, 2, 2 \rangle$ of $2 \times 2$ matrix multiplication has rank at most 7 (@prop:tp-strassen); Winograd proved it is exactly 7.
-- Applied to blocks, Strassen's identity multiplies $n \times n$ matrices with $O(n^{\log_2 7})$ operations (@alg:tp-strassen). Every bound on the rank of $\langle m, m, m \rangle$ bounds the exponent $\omega$ (@def:tp-omega, @thm:tp-rank-omega). The best bounds in @fig:tp-omega-bounds are $2 \le \omega < 2.3716$.
+- Applied to blocks, Strassen's identity multiplies $n \times n$ matrices with $O(n^{\log_2 7})$ operations (@alg:tp-strassen). Every bound on the rank of $\langle m, m, m \rangle$ bounds the exponent $\omega$ (@def:tp-omega, @thm:tp-rank-omega). The best bounds in @fig:tp-omega-bounds are $2 \le \omega < 2.3714$.
 
 ## Symbols
 

@@ -16,5 +16,5 @@ title: Summary
 | --- | --- | --- |
 | $\rho(\zeta)$ | the first characteristic polynomial of a linear multistep method | @sec:lmm-general |
 | $\sigma(\zeta)$ | the second characteristic polynomial of a linear multistep method | @sec:lmm-general |
-| $C_q$ | the q-th constant of a linear multistep method, the coefficient of h^q y^(q)(t) in its local error | @sec:lmm-general |
-| $\tau_{n + k}$ | the local truncation error of a linear multistep method at step n | @sec:lmm-general |
+| $C_q$ | the $q$-th constant of a linear multistep method, the coefficient of $h^q y^{(q)}(t)$ in its local error | @sec:lmm-general |
+| $\tau_{n + k}$ | the local truncation error of a linear multistep method at step $n$ | @sec:lmm-general |

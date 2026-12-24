@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/01-field-extensions/summary.md
-source_hash: "0273a4f9"
+source_hash: "bffd43b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,12 +19,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $L/K$ | một mở rộng trường: một trường L với một trường con K | @sec:fext-extensions |
-| $[L : K]$ | bậc của L trên K, số chiều của L như một không gian trên K | @sec:fext-extensions |
-| $K(S)$, $K(\alpha)$ | trường con nhỏ nhất của L chứa K và S, hoặc K và α | @sec:fext-adjoin |
-| $m_\alpha$, $m_{\alpha, K}$ | đa thức tối tiểu của một phần tử α trên K | @sec:fext-algebraic |
-| $\mu_\beta$ | ánh xạ tuyến tính x ↦ βx của L trên K | @sec:fext-compute |
-| $N_{L/K}(\beta)$ | chuẩn của mở rộng tại β, định thức của phép nhân với β | @sec:fext-compute |
-| $\operatorname{Tr}_{L/K}(\beta)$ | vết của mở rộng tại β, vết của phép nhân với β | @sec:fext-compute |
-| $EF$ | trường hợp thành của hai trường con E và F của một trường | @sec:fext-tower |
+| $L/K$ | một mở rộng trường: một trường $L$ với một trường con $K$ | @sec:fext-extensions |
+| $[L : K]$ | bậc của $L$ trên $K$, số chiều của $L$ như một không gian trên $K$ | @sec:fext-extensions |
+| $K(S)$, $K(\alpha)$ | trường con nhỏ nhất của $L$ chứa $K$ và $S$, hoặc $K$ và $\alpha$ | @sec:fext-adjoin |
+| $m_\alpha$, $m_{\alpha, K}$ | đa thức tối tiểu của một phần tử $\alpha$ trên $K$ | @sec:fext-algebraic |
+| $\mu_\beta$ | ánh xạ tuyến tính $x \mapsto \beta x$ của $L$ trên $K$ | @sec:fext-compute |
+| $N_{L/K}(\beta)$ | chuẩn của mở rộng tại $\beta$, định thức của phép nhân với $\beta$ | @sec:fext-compute |
+| $\operatorname{Tr}_{L/K}(\beta)$ | vết của mở rộng tại $\beta$, vết của phép nhân với $\beta$ | @sec:fext-compute |
+| $EF$ | trường hợp thành của hai trường con $E$ và $F$ của một trường | @sec:fext-tower |
 | $\overline{\mathbb{Q}}$ | trường các số đại số trong ℂ | @sec:fext-finite-algebraic |

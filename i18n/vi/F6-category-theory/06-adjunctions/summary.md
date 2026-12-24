@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/06-adjunctions/summary.md
-source_hash: "d4a86dd5"
+source_hash: "9122e3a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,16 +20,16 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $F \dashv G$ | F là liên hợp trái của G | @sec:adj-definition |
-| $\eta$ | đơn vị của một phép liên hợp, một phép biến đổi tự nhiên từ hàm tử đồng nhất đến G F | @sec:adj-definition |
-| $\varepsilon$ | đối đơn vị của một phép liên hợp, một phép biến đổi tự nhiên từ F G đến hàm tử đồng nhất | @sec:adj-definition |
-| $G^{\mathrm{ab}}$ | abel hóa của một nhóm G, thương của nó theo nhóm con hoán tử | @sec:adj-gallery |
-| $\mathbb{Z}[G]$ | vành nhóm của một nhóm G | @sec:adj-gallery |
-| $R^{\times}$ | nhóm các phần tử khả nghịch của một vành R | @sec:adj-gallery |
+| $F \dashv G$ | $F$ là liên hợp trái của $G$ | @sec:adj-definition |
+| $\eta$ | đơn vị của một phép liên hợp, một phép biến đổi tự nhiên từ hàm tử đồng nhất đến $G F$ | @sec:adj-definition |
+| $\varepsilon$ | đối đơn vị của một phép liên hợp, một phép biến đổi tự nhiên từ $F G$ đến hàm tử đồng nhất | @sec:adj-definition |
+| $G^{\mathrm{ab}}$ | abel hóa của một nhóm $G$, thương của nó theo nhóm con hoán tử | @sec:adj-gallery |
+| $\mathbb{Z}[G]$ | vành nhóm của một nhóm $G$ | @sec:adj-gallery |
+| $R^{\times}$ | nhóm các phần tử khả nghịch của một vành $R$ | @sec:adj-gallery |
 | $\Delta$ | hàm tử đường chéo từ một phạm trù đến tích của nó với chính nó | @sec:adj-gallery |
-| $Z^Y$ | tập các ánh xạ từ Y đến Z | @sec:adj-gallery |
-| $f_\ast$ | ảnh trực tiếp của các tập con qua một ánh xạ f | @sec:adj-gallery |
-| $f^\ast$ | nghịch ảnh của các tập con qua một ánh xạ f | @sec:adj-gallery |
+| $Z^Y$ | tập các ánh xạ từ $Y$ đến $Z$ | @sec:adj-gallery |
+| $f_\ast$ | ảnh trực tiếp của các tập con qua một ánh xạ $f$ | @sec:adj-gallery |
+| $f^\ast$ | nghịch ảnh của các tập con qua một ánh xạ $f$ | @sec:adj-gallery |
 | $\forall_f$ | liên hợp phải của nghịch ảnh, tập các điểm có cả thớ nằm trong một tập con | @sec:adj-gallery |
-| $\beta X$ | compact hóa Stone-Čech của một không gian X | @sec:adj-reflective |
-| $\lfloor r \rfloor$ | phần nguyên của một số thực r, số nguyên lớn nhất không vượt quá r | @sec:adj-galois |
+| $\beta X$ | compact hóa Stone-Čech của một không gian $X$ | @sec:adj-reflective |
+| $\lfloor r \rfloor$ | phần nguyên của một số thực $r$, số nguyên lớn nhất không vượt quá $r$ | @sec:adj-galois |
