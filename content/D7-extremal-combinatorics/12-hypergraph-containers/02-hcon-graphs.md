@@ -64,7 +64,7 @@ For example, the sets with the fingerprint $\{3\}$ are $\{3\}$ together with an 
 :::
 
 ::: pitfall pit:hcon-order (The choice of the vertex must be known from $S$)
-Suppose that in step 3 we prefer vertices of largest degree that are *not* in $I$, in order to keep $S$ small. Then part 2 fails. Let $G$ have the two vertices 1 and 2 and no edge, and let $R = 1$. For $I = \{1\}$ we ask about 2, for $I = \{2\}$ we ask about 1, and both answers are "no". Both sets have the fingerprint $\emptyset$, but the open vertex is 1 in the first case and 2 in the second.
+Suppose that in step 3 we prefer vertices of largest degree that are *not* in $I$, to keep $S$ small. Then part 2 fails. Let $G$ have the two vertices 1 and 2 and no edge, and let $R = 1$. For $I = \{1\}$ we ask about 2, for $I = \{2\}$ we ask about 1, and both answers are "no". Both sets have the fingerprint $\emptyset$, but the open vertex is 1 in the first case and 2 in the second.
 :::
 
 ## Graphs without a 4-cycle

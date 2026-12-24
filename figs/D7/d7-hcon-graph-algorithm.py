@@ -54,7 +54,7 @@ def edges(c, on):
 def names(c):
     for v in V:
         x, y = AT[v]
-        c.label((1.32 * x, 1.32 * y), str(v), pos="center", size="footnotesize")
+        c.label((1.4 * x, 1.4 * y), str(v), pos="center", size="footnotesize")
 
 
 @figure("d7-hcon-graph-algorithm", size=(FULL, 1.95), panels=3, aspect="equal", alt=ALT)

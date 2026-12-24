@@ -15,7 +15,7 @@ AT = {1: (4.5, 1.9)} | {v: (float(v), 0.0) for v in range(2, 8)}
 
 ALT = ("Two panels. On the left the point 1 is above a row of the points 2 to 7, and five shaded triangles join it to 2 and 3, to 3 "
        "and 4, to 4 and 5, to 5 and 6, and to 6 and 7. On the right the points 2 to 7 are in a row, and five lines join each point "
-       "to the next.")
+       "to the next. Above that row a hollow point has the label 1 in I.")
 
 
 @figure("d7-hcon-link", size=(FULL, 1.75), panels=2, aspect="equal", alt=ALT)
