@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/05-semisimple-weyl/summary.md
-source_hash: "3078138f"
+source_hash: "3c4b6799"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $x_s$ | phần nửa đơn của một phần tử x của một đại số Lie nửa đơn | @sec:ssla-jordan |
-| $x_n$ | phần lũy linh của một phần tử x của một đại số Lie nửa đơn | @sec:ssla-jordan |
-| $c_\beta$ | phần tử Casimir của một dạng bất biến, đối xứng và không suy biến beta trên một đại số Lie, tức tổng các x_i y_i trên các cơ sở đối ngẫu | @sec:ssla-casimir |
-| $c_V$ | phần tử Casimir của dạng vết của một môđun trung thành V | @sec:ssla-casimir |
+| $x_s$ | phần nửa đơn của một phần tử $x$ của một đại số Lie nửa đơn | @sec:ssla-jordan |
+| $x_n$ | phần lũy linh của một phần tử $x$ của một đại số Lie nửa đơn | @sec:ssla-jordan |
+| $c_\beta$ | phần tử Casimir của một dạng bất biến, đối xứng và không suy biến $\beta$ trên một đại số Lie, tức tổng các $x_i y_i$ trên các cơ sở đối ngẫu | @sec:ssla-casimir |
+| $c_V$ | phần tử Casimir của dạng vết của một môđun trung thành $V$ | @sec:ssla-casimir |

@@ -15,8 +15,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $D_n$ | the Dirichlet kernel of order n, the sum of e^{ikt} over \|k\| <= n | @sec:fejr-dirichlet |
-| $L_n$ | the Lebesgue constant L_n of order n, the mean of \|D_n\| over the circle | @sec:fejr-dirichlet |
-| $F_n$ | the Fejér kernel of order n, the mean of D_0, ..., D_n | @sec:fejr-fejer |
-| $\sigma_N f$ | the N-th Fejér mean of f, the mean of the partial sums S_0 f, ..., S_N f | @sec:fejr-fejer |
-| $\operatorname{Si}$ | the sine integral, Si(x) the integral of sin(t)/t from 0 to x | @sec:fejr-gibbs |
+| $D_n$ | the Dirichlet kernel of order $n$, the sum of $e^{ikt}$ over $\lvert k \rvert \le n$ | @sec:fejr-dirichlet |
+| $L_n$ | the Lebesgue constant $L_n$ of order $n$, the mean of $\lvert D_n \rvert$ over the circle | @sec:fejr-dirichlet |
+| $F_n$ | the Fejér kernel of order $n$, the mean of $D_0, \dots, D_n$ | @sec:fejr-fejer |
+| $\sigma_N f$ | the $N$-th Fejér mean of $f$, the mean of the partial sums $S_0 f, \dots, S_N f$ | @sec:fejr-fejer |
+| $\operatorname{Si}$ | the sine integral, $\operatorname{Si}(x)$ the integral of $\sin(t)/t$ from 0 to $x$ | @sec:fejr-gibbs |

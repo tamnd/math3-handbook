@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/01-probability-spaces/summary.md
-source_hash: "b02c34f1"
+source_hash: "2dbf662d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,6 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\Omega$ | không gian mẫu, tập mọi kết cục | @sec:ps-outcomes-events |
 | $\mathcal{F}$ | một σ-đại số trên không gian mẫu, họ các biến cố | @sec:ps-axioms |
-| $\mathbb{P}(A)$ | xác suất của biến cố A | @sec:ps-axioms |
+| $\mathbb{P}(A)$ | xác suất của biến cố $A$ | @sec:ps-axioms |
 | $\sigma(\mathcal{C})$ | σ-đại số sinh bởi một họ tập | @sec:ps-axioms |
 | $\mathcal{B}(\mathbb{R})$ | σ-đại số các tập Borel, sinh bởi các khoảng | @sec:ps-axioms |

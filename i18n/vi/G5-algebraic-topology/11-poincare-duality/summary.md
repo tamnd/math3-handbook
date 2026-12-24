@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G5-algebraic-topology/11-poincare-duality/summary.md
-source_hash: "6f10353d"
+source_hash: "6b5ecb8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $[M]$ | lớp cơ bản của một đa tạp đóng đã định hướng M | @sec:pdual-fundamental-class |
+| $[M]$ | lớp cơ bản của một đa tạp đóng đã định hướng $M$ | @sec:pdual-fundamental-class |
 | $\varphi \frown \sigma$, $a \frown x$ | tích cap của một đối xích và một xích, hoặc của một lớp đối đồng điều và một lớp đồng điều | @sec:pdual-cap |
 | $\varinjlim$ | giới hạn thuận của một hệ thuận các nhóm abel | @sec:pdual-duality |
-| $H^k_c(M; R)$ | đối đồng điều với giá compact H^k_c(M; R) của một đa tạp M | @sec:pdual-duality |
-| $D_M$ | ánh xạ đối ngẫu Poincaré từ H^k_c(M; R) tới H_(n-k)(M; R) của một đa tạp đã định hướng M | @sec:pdual-duality |
-| $Q_M$ | dạng giao của một đa tạp đóng đã định hướng M có số chiều chẵn | @sec:pdual-consequences |
+| $H^k_c(M; R)$ | đối đồng điều với giá compact $H^k_c(M; R)$ của một đa tạp $M$ | @sec:pdual-duality |
+| $D_M$ | ánh xạ đối ngẫu Poincaré từ $H^k_c(M; R)$ tới $H_{n-k}(M; R)$ của một đa tạp đã định hướng $M$ | @sec:pdual-duality |
+| $Q_M$ | dạng giao của một đa tạp đóng đã định hướng $M$ có số chiều chẵn | @sec:pdual-consequences |

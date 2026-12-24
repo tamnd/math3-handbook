@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $D(v)$ | the Dirichlet integral of v | @sec:pne-laplace |
-| $D(u, v)$ | the integral of the product of the gradients of u and v | @sec:pne-counterexample |
-| $J(v)$ | the energy of v with the source f | @sec:pne-counterexample |
-| $E(t)$ | the energy of a wave at the time t | @sec:pne-waves |
-| $e(t)$ | the energy in the slice of a cone at the time t | @sec:pne-cone |
+| $D(v)$ | the Dirichlet integral of $v$ | @sec:pne-laplace |
+| $D(u, v)$ | the integral of the product of the gradients of $u$ and $v$ | @sec:pne-counterexample |
+| $J(v)$ | the energy of $v$ with the source $f$ | @sec:pne-counterexample |
+| $E(t)$ | the energy of a wave at the time $t$ | @sec:pne-waves |
+| $e(t)$ | the energy in the slice of a cone at the time $t$ | @sec:pne-cone |
 | $\langle V, W \rangle$ | the discrete inner product of two rows | @sec:pne-schemes |
-| $E^{k+1/2}$ | the discrete energy of the leapfrog rows k and k + 1 | @sec:pne-schemes |
+| $E^{k+1/2}$ | the discrete energy of the leapfrog rows $k$ and $k + 1$ | @sec:pne-schemes |

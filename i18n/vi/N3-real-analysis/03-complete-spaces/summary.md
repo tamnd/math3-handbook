@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N3-real-analysis/03-complete-spaces/summary.md
-source_hash: "8480cf1f"
+source_hash: "91376b41"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\widehat{X}$ | bổ sung đầy đủ của một không gian mêtric X, một không gian đầy đủ trong đó X nằm trù mật | @sec:cmpl-completion |
-| $[x_n]$ | lớp của một dãy Cauchy x_n, gồm các dãy có khoảng cách tới nó dần tới 0 | @sec:cmpl-completion |
-| $\mathbb{Q}_p$ | trường các số p-adic, bổ sung đầy đủ của Q đối với khoảng cách p-adic | @sec:cmpl-reals-padics |
-| $\mathbb{Z}_p$ | vành các số nguyên p-adic, hình cầu đóng đơn vị của Q_p | @sec:cmpl-reals-padics |
+| $\widehat{X}$ | bổ sung đầy đủ của một không gian mêtric $X$, một không gian đầy đủ trong đó $X$ nằm trù mật | @sec:cmpl-completion |
+| $[x_n]$ | lớp của một dãy Cauchy $(x_n)$, gồm các dãy có khoảng cách tới nó dần tới 0 | @sec:cmpl-completion |
+| $\mathbb{Q}_p$ | trường các số $p$-adic, bổ sung đầy đủ của $\mathbb{Q}$ đối với khoảng cách $p$-adic | @sec:cmpl-reals-padics |
+| $\mathbb{Z}_p$ | vành các số nguyên $p$-adic, hình cầu đóng đơn vị của $\mathbb{Q}_p$ | @sec:cmpl-reals-padics |

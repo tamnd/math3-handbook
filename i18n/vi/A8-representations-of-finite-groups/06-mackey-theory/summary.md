@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/summary.md
-source_hash: "998a5a73"
+source_hash: "1d34b75d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,10 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $H \backslash G / K$ | tập các lớp kép HgK | @sec:mck-opening |
-| ${}^s\psi$ | liên hợp của psi bởi s, một hàm lớp trên sHs^{-1} | @sec:mck-formula |
-| $K_s$ | giao của K và sHs^{-1} | @sec:mck-formula |
-| $I_G(\theta)$ | nhóm quán tính của một đặc trưng theta của một nhóm con chuẩn tắc | @sec:mck-clifford |
-| $\operatorname{Irr}(G \mid \theta)$ | các đặc trưng bất khả quy của G nằm trên theta | @sec:mck-clifford |
-| $\operatorname{Aff}(F)$ | nhóm afin gồm các ánh xạ x thành ax + b của một trường hữu hạn | @sec:mck-little-group |
+| ${}^s\psi$ | liên hợp của $\psi$ bởi $s$, một hàm lớp trên $sHs^{-1}$ | @sec:mck-formula |
+| $K_s$ | giao của $K$ và $sHs^{-1}$ | @sec:mck-formula |
+| $I_G(\theta)$ | nhóm quán tính của một đặc trưng $\theta$ của một nhóm con chuẩn tắc | @sec:mck-clifford |
+| $\operatorname{Irr}(G \mid \theta)$ | các đặc trưng bất khả quy của $G$ nằm trên $\theta$ | @sec:mck-clifford |
+| $\operatorname{Aff}(F)$ | nhóm afin gồm các ánh xạ $x \mapsto ax + b$ của một trường hữu hạn | @sec:mck-little-group |
 | $\mathrm{St}$ | đặc trưng Steinberg của GL2 trên một trường hữu hạn | @sec:mck-gl2 |
-| $W(\alpha, \beta)$ | đặc trưng chuỗi chính cảm sinh từ B | @sec:mck-gl2 |
+| $W(\alpha, \beta)$ | đặc trưng chuỗi chính cảm sinh từ $B$ | @sec:mck-gl2 |

@@ -15,5 +15,5 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{coker} f$ | the cokernel of a module homomorphism, the quotient of its target by its image | @sec:exsq-diagrams |
-| $i(f)$ | the index of a map f, the order of its cokernel over the order of its kernel | @sec:exsq-index |
-| $H_k(C)$ | the k-th homology of a chain complex C | @sec:exsq-homology |
+| $i(f)$ | the index of a map $f$, the order of its cokernel over the order of its kernel | @sec:exsq-index |
+| $H_k(C)$ | the $k$-th homology of a chain complex $C$ | @sec:exsq-homology |

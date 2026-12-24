@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/14-surfaces/summary.md
-source_hash: "bca66f84"
+source_hash: "96a4b311"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $dS$ | phần tử diện tích của một mặt, độ dài của r_u x r_v nhân với du dv | @sec:surf-area |
-| $d\mathbf{S}$ | phần tử diện tích vectơ của một mặt định hướng, (r_u x r_v) du dv, bằng n dS | @sec:surf-flux |
+| $dS$ | phần tử diện tích của một mặt, độ dài của $\mathbf{r}_u \times \mathbf{r}_v$ nhân với $du \, dv$ | @sec:surf-area |
+| $d\mathbf{S}$ | phần tử diện tích vectơ của một mặt định hướng, $(\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$, bằng $\mathbf{n} \, dS$ | @sec:surf-flux |

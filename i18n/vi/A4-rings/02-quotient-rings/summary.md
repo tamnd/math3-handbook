@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A4-rings/02-quotient-rings/summary.md
-source_hash: "d8d6496b"
+source_hash: "bfd084d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $R/I$ | vành thương của một vành R theo một iđêan I | @sec:rquo-quotients |
-| $a + I$ | lớp của a trong R/I, lớp kề của iđêan I chứa a | @sec:rquo-quotients |
+| $R/I$ | vành thương của một vành $R$ theo một iđêan $I$ | @sec:rquo-quotients |
+| $a + I$ | lớp của $a$ trong $R/I$, lớp kề của iđêan $I$ chứa $a$ | @sec:rquo-quotients |

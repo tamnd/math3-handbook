@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/05-stone-theorem/summary.md
-source_hash: "952d421f"
+source_hash: "91d70eac"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e^{itA}$ | nhóm unita của một toán tử tự liên hợp A, tức là hàm e^(it lambda) của A | @sec:ston-groups |
-| $e^{-tA}$ | nửa nhóm nhiệt của một toán tử tự liên hợp dương A | @sec:ston-calculus |
-| $\mathcal{H}_c$ | không gian con liên tục của một toán tử tự liên hợp, tức là phần bù trực giao của H_pp | @sec:ston-rage |
+| $e^{itA}$ | nhóm unita của một toán tử tự liên hợp $A$, tức là hàm $e^{it \lambda}$ của $A$ | @sec:ston-groups |
+| $e^{-tA}$ | nửa nhóm nhiệt của một toán tử tự liên hợp dương $A$ | @sec:ston-calculus |
+| $\mathcal{H}_c$ | không gian con liên tục của một toán tử tự liên hợp, tức là phần bù trực giao của $\mathcal{H}_{pp}$ | @sec:ston-rage |

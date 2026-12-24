@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/03-resolutions/summary.md
-source_hash: "28e846ac"
+source_hash: "142f6a59"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $P_n$ | số hạng bậc $-n$ của một giải thức xạ ảnh | @sec:resl-objects |
-| $\mathbb{Z}_U$ | bó con của bó hằng có thớ 0 ở ngoài tập mở U | @sec:resl-enough-injectives |
-| $\Omega_n(P)$ | syzygy thứ n trong giải thức P | @sec:resl-length |
+| $\mathbb{Z}_U$ | bó con của bó hằng có thớ 0 ở ngoài tập mở $U$ | @sec:resl-enough-injectives |
+| $\Omega_n(P)$ | syzygy thứ $n$ trong giải thức $P$ | @sec:resl-length |
 | $\operatorname{pd} M$ | chiều xạ ảnh của một môđun | @sec:resl-length |
 | $\operatorname{id} M$ | chiều nội xạ của một môđun | @sec:resl-length |
 | $E(M)$ | bao nội xạ của một môđun | @sec:resl-hulls |

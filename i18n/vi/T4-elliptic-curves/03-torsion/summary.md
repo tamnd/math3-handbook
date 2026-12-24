@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/03-torsion/summary.md
-source_hash: "78b3a998"
+source_hash: "1dfccad4"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $E(\mathbb{Q})_{\mathrm{tors}}$ | nhóm con xoắn của $E(\mathbb{Q})$, gồm các điểm có cấp hữu hạn của nó | @sec:tors-points |
-| $E[n]$ | nhóm con xoắn cấp n của một đường cong eliptic, gồm các điểm $P$ với $nP = O$ | @sec:tors-points |
+| $E[n]$ | nhóm con xoắn cấp $n$ của một đường cong eliptic, gồm các điểm $P$ với $nP = O$ | @sec:tors-points |
 | $\psi_n$ | đa thức chia $\psi_n$, bằng không tại các điểm của $E[n]$ khác $O$ | @sec:tors-division |
 | $\phi_n$ | đa thức $x\psi_n^2 - \psi_{n+1}\psi_{n-1}$, tử số của $x(nP)$ | @sec:tors-division |
 | $\tilde{E}$ | rút gọn modulo $p$ của một đường cong có hệ số nguyên, một đường cong trên $\mathbb{F}_p$ | @sec:tors-reduction |

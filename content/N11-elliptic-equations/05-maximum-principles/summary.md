@@ -16,11 +16,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $L_0$ | the operator L without its last term cu, as L_0 | @sec:emx-weak |
-| $C_n$ | the constant of Poincaré's inequality with the volume, as C_n | @sec:emx-negative |
-| $\Sigma_\lambda$ | the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda | @sec:emx-moving-planes |
-| $x^\lambda$ | the mirror image of x in the plane x_1 = lambda, as x^lambda | @sec:emx-moving-planes |
-| $w_\lambda$ | the function u(x^lambda) - u(x) on the cap, as w_lambda | @sec:emx-moving-planes |
+| $L_0$ | the operator $L$ without its last term $cu$ | @sec:emx-weak |
+| $C_n$ | the constant of Poincaré's inequality with the volume | @sec:emx-negative |
+| $\Sigma_\lambda$ | the cap of a ball or a domain where $x_1 > \lambda$ | @sec:emx-moving-planes |
+| $x^\lambda$ | the mirror image of $x$ in the plane $x_1 = \lambda$ | @sec:emx-moving-planes |
+| $w_\lambda$ | the function $u(x^\lambda) - u(x)$ on the cap | @sec:emx-moving-planes |
 | $\underline u$ | a subsolution, below the solution that we look for | @sec:emx-iteration |
 | $\bar u$ | a supersolution, above the solution that we look for | @sec:emx-iteration |
-| $L_h$ | the matrix of a difference scheme with the step h, as L_h | @sec:emx-computing |
+| $L_h$ | the matrix of a difference scheme with the step $h$ | @sec:emx-computing |

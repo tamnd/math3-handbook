@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/T4-elliptic-curves/11-congruent-numbers/06-cnum-known.md
-source_hash: "c02a8793"
+source_hash: "48fe320e"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,9 +63,11 @@ Với mọi số nguyên $k \geq 0$ và mỗi lớp thặng dư 5, 6 và 7 theo 
 
 ## Các số không là số đồng dư
 
-Với $n \equiv 1, 2, 3 \pmod 8$, số gốc bằng $+1$, và hạng chẵn nếu Ш hữu hạn. Khi đó $n$ là số đồng dư đúng khi hạng ít nhất là 2. Giả thuyết Birch và Swinnerton-Dyer, cùng với @thm:cnum-tunnell, dự đoán rằng phần lớn các $n$ này không là số đồng dư. Những gì đã được chứng minh thì yếu hơn. Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố rằng với mọi đường cong eliptic trên $\mathbb{Q}$, trong các dạng xoắn bậc hai của nó, hạng giải tích 0 và 1 đều có mật độ $\frac12$ [@openai2026p]. Điều này sẽ cho dự đoán trên. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
+Với $n \equiv 1, 2, 3 \pmod 8$, số gốc bằng $+1$, và hạng chẵn nếu Ш hữu hạn. Khi đó $n$ là số đồng dư đúng khi hạng ít nhất là 2. Giả thuyết Goldfeld dự đoán rằng $L(E_n, 1) \neq 0$ với một tập có mật độ 1 trong các số $n \equiv 1, 2, 3 \pmod 8$ không có ước chính phương. Khi đó hạng bằng 0 theo định lý của Coates và Wiles, nên các $n$ này không là số đồng dư. Smith chứng minh trực tiếp khẳng định về số đồng dư. Với một tập có mật độ 1, các nhóm Selmer ứng với các lũy thừa của 2 buộc hạng bằng 0 [@smith2026, Theorem 1.2; @burungaletian2026, Theorem 3.3]. Chứng minh của ông được hoàn tất trong một bài báo thứ hai [@smith2026b]. Từ định lý của Smith, năm 2026 Burungale và Tian chứng minh rằng $L(E_n, 1) \neq 0$ với một tập có mật độ 1 [@burungaletian2026, Theorem 1.2]. Một tập có mật độ 1 vẫn có thể bỏ sót vô số $n$, nên các định lý này không quyết định được một $n$ cho trước.
 
-Heath-Brown nghiên cứu hạng Selmer $s$ của Chương 5 theo trung bình trên các $n$ không có ước chính phương [@heathbrown1993; @heathbrown1994]. Ông chứng minh rằng trung bình của $2^s$ trên các $n \leq X$ không có ước chính phương với $n \equiv 1 \pmod 8$ dần tới 3 khi $X$ tăng, và điều tương tự với $n \equiv 3 \pmod 8$. Ta trích dẫn kết quả này.
+Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố rằng với mọi đường cong eliptic trên $\mathbb{Q}$, trong các dạng xoắn bậc hai của nó, hạng giải tích 0 và 1 đều có mật độ $\frac12$ [@openai2026p]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
+
+Một kết quả cũ hơn và yếu hơn có chứng minh ngắn từ một giá trị trung bình. Heath-Brown nghiên cứu hạng Selmer $s$ của Chương 5 theo trung bình trên các $n$ không có ước chính phương [@heathbrown1993; @heathbrown1994]. Ông chứng minh rằng trung bình của $2^s$ trên các $n \leq X$ không có ước chính phương với $n \equiv 1 \pmod 8$ dần tới 3 khi $X$ tăng, và điều tương tự với $n \equiv 3 \pmod 8$. Ta trích dẫn kết quả này.
 
 ::: proposition prop:cnum-third (Một phần ba không là số đồng dư)
 Cho $\varepsilon > 0$. Với mọi $X$ đủ lớn, ít nhất một tỉ lệ $1/3 - \varepsilon$ các số lẻ $n \leq X$ không có ước chính phương với $n \equiv 1 \pmod 8$ không là số đồng dư. Điều tương tự đúng với $n \equiv 3 \pmod 8$.
@@ -79,7 +81,7 @@ Dữ liệu dưới 1000 còn đi xa hơn. Trong 199 số lẻ $n < 1000$ không
 
 | $n \bmod 8$ | Số gốc | Đã chứng minh | Dự đoán |
 | --- | --- | --- | --- |
-| 1, 2, 3 | $+1$ | không là số đồng dư khi tiêu chuẩn Tunnell không thỏa (@thm:cnum-tunnell); là số đồng dư khi tìm được một điểm | là số đồng dư đúng khi tiêu chuẩn thỏa |
+| 1, 2, 3 | $+1$ | không là số đồng dư với một tập các $n$ có mật độ 1; không là số đồng dư khi tiêu chuẩn Tunnell không thỏa (@thm:cnum-tunnell); là số đồng dư khi tìm được một điểm | là số đồng dư đúng khi tiêu chuẩn thỏa |
 | 5, 6, 7 | $-1$ | là số đồng dư với $p$ và $2p$ (@prop:cnum-heegner) và với các họ của Tian (@prop:cnum-tian); là số đồng dư khi tìm được một điểm | luôn là số đồng dư |
 
 @fig:cnum-history sắp xếp các kết quả của chương này theo thứ tự thời gian.

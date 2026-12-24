@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/03-discrete-fourier-transform/summary.md
-source_hash: "a0a8efdd"
+source_hash: "5d66068b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $X[k]$ | phần tử k của biến đổi Fourier rời rạc của một bản ghi x, không có thừa số | @sec:fftp-opening |
-| $\hat r$ | biến đổi của cửa sổ chữ nhật độ dài N | @sec:fftp-windows |
-| $\hat w$ | biến đổi của một hàm cửa sổ w | @sec:fftp-windows |
-| $T_N$ | ma trận Toeplitz N x N có các phần tử t[j - k] | @sec:fftp-toeplitz |
-| $C_N$ | ma trận tuần hoàn của Strang ứng với T_N | @sec:fftp-toeplitz |
-| $I[k]$ | tung độ k của chu kỳ đồ | @sec:fftp-periodogram |
+| $X[k]$ | phần tử $k$ của biến đổi Fourier rời rạc của một bản ghi $x$, không có thừa số | @sec:fftp-opening |
+| $\hat r$ | biến đổi của cửa sổ chữ nhật độ dài $N$ | @sec:fftp-windows |
+| $\hat w$ | biến đổi của một hàm cửa sổ $w$ | @sec:fftp-windows |
+| $T_N$ | ma trận Toeplitz $N \times N$ có các phần tử $t[j - k]$ | @sec:fftp-toeplitz |
+| $C_N$ | ma trận tuần hoàn của Strang ứng với $T_N$ | @sec:fftp-toeplitz |
+| $I[k]$ | tung độ $k$ của chu kỳ đồ | @sec:fftp-periodogram |

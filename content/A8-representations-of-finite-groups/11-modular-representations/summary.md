@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $J_j$ | the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j | @sec:modr-opening |
-| $[A, A]$ | the span of the commutators ab - ba in an algebra A | @sec:modr-count |
-| $\varphi_V$ | the Brauer character of a k[G]-module V | @sec:modr-brauer |
-| $D$ | the decomposition matrix of G at p | @sec:modr-decomposition |
-| $C$ | the Cartan matrix of k[G] | @sec:modr-cartan |
+| $J_j$ | the module $k[x]/((x - 1)^j)$ of $C_p$, a Jordan block of size $j$ | @sec:modr-opening |
+| $[A, A]$ | the span of the commutators $ab - ba$ in an algebra $A$ | @sec:modr-count |
+| $\varphi_V$ | the Brauer character of a $k[G]$-module $V$ | @sec:modr-brauer |
+| $D$ | the decomposition matrix of $G$ at $p$ | @sec:modr-decomposition |
+| $C$ | the Cartan matrix of $k[G]$ | @sec:modr-cartan |

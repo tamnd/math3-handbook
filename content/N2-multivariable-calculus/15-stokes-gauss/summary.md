@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{curl} \mathbf{F}$ | the curl of a vector field in space, (R_y - Q_z, P_z - R_x, Q_x - P_y) | @sec:sg-curl-div |
-| $\nabla \times \mathbf{F}$ | the curl of a vector field F in space, written with the operator nabla | @sec:sg-curl-div |
-| $\nabla \cdot \mathbf{F}$ | the divergence of a vector field F, written with the operator nabla | @sec:sg-curl-div |
+| $\operatorname{curl} \mathbf{F}$ | the curl of a vector field in space, $(R_y - Q_z, P_z - R_x, Q_x - P_y)$ | @sec:sg-curl-div |
+| $\nabla \times \mathbf{F}$ | the curl of a vector field $\mathbf{F}$ in space, written with the operator nabla | @sec:sg-curl-div |
+| $\nabla \cdot \mathbf{F}$ | the divergence of a vector field $\mathbf{F}$, written with the operator nabla | @sec:sg-curl-div |

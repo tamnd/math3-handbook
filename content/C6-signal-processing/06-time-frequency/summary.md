@@ -16,14 +16,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V_g f$ | the short-time Fourier transform with the window g | @sec:tfrq-stft |
-| $g_{x, \xi}$ | the window g moved to the time x and the frequency xi | @sec:tfrq-stft |
-| $\Delta(g)$ | the spread of a function in L^2 | @sec:tfrq-stft |
-| $g_\sigma$ | the Gaussian window with the spread sigma | @sec:tfrq-stft |
+| $V_g f$ | the short-time Fourier transform with the window $g$ | @sec:tfrq-stft |
+| $g_{x, \xi}$ | the window $g$ moved to the time $x$ and the frequency $\xi$ | @sec:tfrq-stft |
+| $\Delta(g)$ | the spread of a function in $L^2$ | @sec:tfrq-stft |
+| $g_\sigma$ | the Gaussian window with the spread $\sigma$ | @sec:tfrq-stft |
 | $X_m[k]$ | the short-time transform of a record | @sec:tfrq-discrete |
 | $\Phi$ | the analysis map, from a vector to its coefficients | @sec:tfrq-frames |
 | $\Phi^+$ | the pseudoinverse of the analysis map | @sec:tfrq-discrete |
 | $\tilde\varphi_n$ | the vectors of the dual frame | @sec:tfrq-frames |
-| $f_+$ | the analytic signal of a real function f | @sec:tfrq-chirp |
-| $\nu_f(t)$ | the instantaneous frequency of f at t | @sec:tfrq-chirp |
-| $W_f(x, \xi)$ | the Wigner distribution of f | @sec:tfrq-chirp |
+| $f_+$ | the analytic signal of a real function $f$ | @sec:tfrq-chirp |
+| $\nu_f(t)$ | the instantaneous frequency of $f$ at $t$ | @sec:tfrq-chirp |
+| $W_f(x, \xi)$ | the Wigner distribution of $f$ | @sec:tfrq-chirp |

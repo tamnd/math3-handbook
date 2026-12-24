@@ -1,0 +1,12 @@
+key: kato1957
+type: article
+authors: [Tosio Kato]
+title: "Perturbation of continuous spectra by trace class operators"
+journal: Proceedings of the Japan Academy
+volume: 33
+number: 5
+year: 1957
+pages: 260-264
+doi: 10.3792/pja/1195525063
+open: true
+note: Proves that the wave operators exist and are complete when the perturbation is of trace class; with Rosenblum's paper of the same year this is the Kato-Rosenblum theorem.

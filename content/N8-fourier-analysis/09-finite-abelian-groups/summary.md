@@ -15,9 +15,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\chi(x)$ | the value of a character of a finite abelian group, or of a Dirichlet character | @sec:fagr-characters |
-| $\chi_k$ | the character e^{2 pi i jk/N} of Z/NZ; the trivial character is the one with index 0 | @sec:fagr-characters |
-| $\hat G$ | the dual group of G, the characters under multiplication | @sec:fagr-fourier |
-| $\hat f(\chi)$ | the Fourier transform of f on G, the mean of f times the conjugate of the character | @sec:fagr-fourier |
-| $f * g$ | the convolution on G, the mean of f(x - y) g(y) over y | @sec:fagr-fourier |
-| $W_n$ | the Walsh-Hadamard matrix of order 2^n | @sec:fagr-uses |
-| $\omega_N$ | the root of unity e^{2 pi i/N} | @sec:fagr-fft |
+| $\chi_k$ | the character $e^{2\pi i jk/N}$ of $\mathbb{Z}/N\mathbb{Z}$; the trivial character is the one with index 0 | @sec:fagr-characters |
+| $\hat G$ | the dual group of $G$, the characters under multiplication | @sec:fagr-fourier |
+| $\hat f(\chi)$ | the Fourier transform of $f$ on $G$, the mean of $f$ times the conjugate of the character | @sec:fagr-fourier |
+| $f * g$ | the convolution on $G$, the mean of $f(x - y) g(y)$ over $y$ | @sec:fagr-fourier |
+| $W_n$ | the Walsh-Hadamard matrix of order $2^n$ | @sec:fagr-uses |
+| $\omega_N$ | the root of unity $e^{2\pi i/N}$ | @sec:fagr-fft |

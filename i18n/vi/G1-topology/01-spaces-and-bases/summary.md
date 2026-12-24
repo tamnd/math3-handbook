@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/01-spaces-and-bases/summary.md
-source_hash: "ba023535"
+source_hash: "d910d490"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{T}$ | một tôpô trên một tập X, họ các tập mở của nó | @sec:tsp-axioms |
-| $\overline{A}$ | bao đóng của một tập A của một không gian tôpô | @sec:tsp-closed |
-| $\operatorname{int} A$ | phần trong của một tập A của một không gian tôpô | @sec:tsp-closed |
-| $\partial A$ | biên của một tập A của một không gian tôpô | @sec:tsp-closed |
-| $\mathbb{R}_{\ell}$ | đường thẳng Sorgenfrey, đường thẳng thực với các khoảng nửa mở [a, b) làm một cơ sở | @sec:tsp-bases |
+| $\mathcal{T}$ | một tôpô trên một tập $X$, họ các tập mở của nó | @sec:tsp-axioms |
+| $\overline{A}$ | bao đóng của một tập $A$ của một không gian tôpô | @sec:tsp-closed |
+| $\operatorname{int} A$ | phần trong của một tập $A$ của một không gian tôpô | @sec:tsp-closed |
+| $\partial A$ | biên của một tập $A$ của một không gian tôpô | @sec:tsp-closed |
+| $\mathbb{R}_{\ell}$ | đường thẳng Sorgenfrey, đường thẳng thực với các khoảng nửa mở $[a, b)$ làm một cơ sở | @sec:tsp-bases |

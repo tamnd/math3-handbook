@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A3-groups/02-subgroups-cosets/summary.md
-source_hash: "f4145056"
+source_hash: "535edf77"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\langle S \rangle$ | nhóm con sinh bởi một tập S | @sec:cos-cyclic |
-| $n\mathbb{Z}$ | các bội của n, một nhóm con của nhóm các số nguyên | @sec:cos-cyclic |
+| $\langle S \rangle$ | nhóm con sinh bởi một tập $S$ | @sec:cos-cyclic |
+| $n\mathbb{Z}$ | các bội của $n$, một nhóm con của nhóm các số nguyên | @sec:cos-cyclic |
 | $Q_8$ | nhóm quaternion cấp 8 | @sec:cos-cayley-graphs |
-| $gH$ | lớp kề trái của H qua g | @sec:cos-cosets |
-| $Hg$ | lớp kề phải của H qua g | @sec:cos-cosets |
-| $[G : H]$ | chỉ số của một nhóm con H trong G | @sec:cos-cosets |
+| $gH$ | lớp kề trái của $H$ qua $g$ | @sec:cos-cosets |
+| $Hg$ | lớp kề phải của $H$ qua $g$ | @sec:cos-cosets |
+| $[G : H]$ | chỉ số của một nhóm con $H$ trong $G$ | @sec:cos-cosets |
 | $A_4$ | mười hai phép quay của một tứ diện đều, xem như các hoán vị của các đỉnh | @sec:cos-converse |
 | $HK$ | tập các tích hk của hai nhóm con | @sec:cos-lattice |

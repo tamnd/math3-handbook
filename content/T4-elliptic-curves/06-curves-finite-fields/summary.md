@@ -13,9 +13,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $E(\mathbb{F}_q)$ | the group of points of E with coordinates in F_q, together with O | @sec:ecff-counting |
-| $a_p$ | the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p | @sec:ecff-counting |
-| $\varphi$ | the Frobenius endomorphism (x, y) -> (x^q, y^q) of an elliptic curve over F_q | @sec:ecff-frobenius |
-| $\deg(\psi)$ | the degree of an endomorphism psi, with #ker(psi) = deg(psi) when psi is separable | @sec:ecff-hasse |
-| $\alpha$ | a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q | @sec:ecff-zeta |
-| $Z(E/\mathbb{F}_q, T)$ | the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n}) | @sec:ecff-zeta |
+| $E(\mathbb{F}_q)$ | the group of points of $E$ with coordinates in $\mathbb{F}_q$, together with $O$ | @sec:ecff-counting |
+| $a_p$ | the trace of Frobenius $p + 1 - \#E(\mathbb{F}_p)$ of an elliptic curve over $\mathbb{F}_p$ | @sec:ecff-counting |
+| $\varphi$ | the Frobenius endomorphism $(x, y) \mapsto (x^q, y^q)$ of an elliptic curve over $\mathbb{F}_q$ | @sec:ecff-frobenius |
+| $\deg(\psi)$ | the degree of an endomorphism $\psi$, with $\#\ker(\psi) = \deg(\psi)$ when $\psi$ is separable | @sec:ecff-hasse |
+| $\alpha$ | a root of $T^2 - aT + q$, the polynomial of the Frobenius endomorphism of a curve over $\mathbb{F}_q$ | @sec:ecff-zeta |
+| $Z(E/\mathbb{F}_q, T)$ | the zeta function $\exp\bigl(\sum_{n \ge 1} N_n T^n/n\bigr)$ of $E$ over $\mathbb{F}_q$, with $N_n = \#E(\mathbb{F}_{q^n})$ | @sec:ecff-zeta |

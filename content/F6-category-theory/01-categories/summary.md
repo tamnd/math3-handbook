@@ -17,28 +17,28 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{ob} \mathcal{C}$ | the class of the objects of a category C | @sec:cat-definition |
-| $\mathcal{C}(X, Y)$ | the hom-set of a category C, the set of its morphisms from X to Y, as C(X, Y) | @sec:cat-definition |
-| $\operatorname{Hom}(X, Y)$ | the hom-set of two objects of a category, the set of the morphisms from X to Y | @sec:cat-definition |
+| $\operatorname{ob} \mathcal{C}$ | the class of the objects of a category $\mathcal{C}$ | @sec:cat-definition |
+| $\mathcal{C}(X, Y)$ | the hom-set of a category $\mathcal{C}$, the set of its morphisms from $X$ to $Y$ | @sec:cat-definition |
+| $\operatorname{Hom}(X, Y)$ | the hom-set of two objects of a category, the set of the morphisms from $X$ to $Y$ | @sec:cat-definition |
 | $g \circ f$ | the composite of two morphisms of a category, first the right one and then the left one | @sec:cat-definition |
-| $1_X$ | the identity morphism of an object X, as 1_X | @sec:cat-definition |
+| $1_X$ | the identity morphism of an object $X$ | @sec:cat-definition |
 | $\mathsf{Set}$ | the category of sets and functions | @sec:cat-definition |
 | $\mathsf{Grp}$ | the category of groups and group homomorphisms | @sec:cat-definition |
 | $\mathsf{Ab}$ | the category of abelian groups and group homomorphisms | @sec:cat-definition |
 | $\mathsf{Ring}$ | the category of rings and ring homomorphisms | @sec:cat-definition |
 | $\mathsf{CRing}$ | the category of commutative rings and ring homomorphisms | @sec:cat-definition |
-| $\mathsf{Vect}_K$ | the category of vector spaces over a field K and linear maps, as Vect_K | @sec:cat-definition |
-| $\mathsf{Mod}_R$ | the category of modules over a ring R and module homomorphisms, as Mod_R | @sec:cat-definition |
+| $\mathsf{Vect}_K$ | the category of vector spaces over a field $K$ and linear maps | @sec:cat-definition |
+| $\mathsf{Mod}_R$ | the category of modules over a ring $R$ and module homomorphisms | @sec:cat-definition |
 | $\mathsf{Top}$ | the category of topological spaces and continuous maps | @sec:cat-definition |
 | $\mathsf{Pos}$ | the category of partially ordered sets and monotone maps | @sec:cat-definition |
 | $\mathsf{Mon}$ | the category of monoids and monoid homomorphisms | @sec:cat-definition |
-| $\mathsf{B}M$ | the category with one object of a monoid M, as B M | @sec:cat-small |
-| $\mathrm{Mat}_K$ | the category of matrices over a field K, as Mat_K | @sec:cat-small |
+| $\mathsf{B}M$ | the category with one object of a monoid $M$ | @sec:cat-small |
+| $\mathrm{Mat}_K$ | the category of matrices over a field $K$ | @sec:cat-small |
 | $\mathsf{1}$ | the category with one object and one morphism | @sec:cat-small |
 | $\mathsf{2}$ | the category with two objects 0 and 1 and one morphism from 0 to 1 besides the identities | @sec:cat-small |
-| $\mathsf{3}$ | the category of the order 0 < 1 < 2, with six morphisms | @sec:cat-small |
+| $\mathsf{3}$ | the category of the order $0 < 1 < 2$, with six morphisms | @sec:cat-small |
 | $X \cong Y$ | two objects of a category are isomorphic | @sec:cat-isomorphisms |
 | $\mathsf{Haus}$ | the category of Hausdorff spaces and continuous maps | @sec:cat-mono-epi |
-| $\mathcal{C}^{\mathrm{op}}$ | the opposite category of a category C, as C^op | @sec:cat-constructions |
-| $\mathcal{C}/X$ | the slice category of a category C over an object X, as C/X | @sec:cat-constructions |
+| $\mathcal{C}^{\mathrm{op}}$ | the opposite category of a category $\mathcal{C}$ | @sec:cat-constructions |
+| $\mathcal{C}/X$ | the slice category of a category $\mathcal{C}$ over an object $X$ | @sec:cat-constructions |
 | $\mathsf{FinSet}$ | the category of finite sets and functions | @sec:cat-constructions |

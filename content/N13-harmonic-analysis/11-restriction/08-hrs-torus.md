@@ -50,6 +50,8 @@ For $n = 3$ this is the range $s > 3$. Section 11.4 gives $s \ge 4$, and Guth pr
 $$ \lVert f \rVert_s \le C_\varepsilon \, \delta^{-\varepsilon} \, \Big( \sum_\tau \lVert f_\tau \rVert_s^2 \Big)^{1/2} . $$ {#eq:hrs-decoupling}
 :::
 
+A preprint of OpenAI, dated October 25, 2026, claims a proof of the Bochner-Riesz conjecture for every $n \ge 2$ [@openai2026aj]. It also claims a proof of the restriction conjecture for every $n \ge 2$, except for the pairs with $\frac{n+1}{p'} = \frac{n-1}{q}$. This includes @eq:hrs-restriction-conjecture. The preprint is not refereed at the time of writing, and this chapter does not use it.
+
 The upper limit of $s$ in @eq:hrs-decoupling is the exponent of Stein and Tomas. Both the restriction conjecture and the Bochner-Riesz conjecture have consequences for thin sets that contain a line segment in each direction. Chapter 12 explains this.
 
 ::: check chk:hrs-torus

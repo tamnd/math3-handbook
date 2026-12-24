@@ -16,14 +16,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $Mf$ | the Hardy-Littlewood maximal function of f | @sec:hmx-opening |
-| $\widetilde{M}f$ | the uncentred maximal function of f | @sec:hmx-opening |
+| $Mf$ | the Hardy-Littlewood maximal function of $f$ | @sec:hmx-opening |
+| $\widetilde{M}f$ | the uncentred maximal function of $f$ | @sec:hmx-opening |
 | $\mathcal{D}$ | the set of all dyadic cubes | @sec:hmx-dyadic |
-| $M_d f$, $M_d^\mu f$ | the dyadic maximal function, for Lebesgue measure and for a measure mu | @sec:hmx-dyadic |
-| $d_f$ | the distribution function of f | @sec:hmx-weak-spaces |
-| $L^{p,\infty}$ | the weak L^p space | @sec:hmx-weak-spaces |
+| $M_d f$, $M_d^\mu f$ | the dyadic maximal function, for Lebesgue measure and for a measure $\mu$ | @sec:hmx-dyadic |
+| $d_f$ | the distribution function of $f$ | @sec:hmx-weak-spaces |
+| $L^{p,\infty}$ | the weak $L^p$ space | @sec:hmx-weak-spaces |
 | $M_c f$ | the maximal function on centred cubes | @sec:hmx-comparison |
 | $M_+ f$, $M_- f$ | the one-sided maximal functions on the line | @sec:hmx-comparison |
-| $M_\mu f$ | the centred maximal function for a measure mu | @sec:hmx-besicovitch |
+| $M_\mu f$ | the centred maximal function for a measure $\mu$ | @sec:hmx-besicovitch |
 | $M_s f$ | the strong maximal function | @sec:hmx-strong |
 | $P_t$ | the Poisson kernel of the half-space | @sec:hmx-kernels |

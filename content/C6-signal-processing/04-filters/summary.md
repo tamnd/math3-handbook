@@ -23,6 +23,6 @@ title: Summary
 | $A(\omega)$ | the amplitude of a linear-phase filter, a real function whose size is the gain | @sec:fltr-linear-phase |
 | $W$ | the weight of an error in the design of a filter | @sec:fltr-least-squares |
 | $E$ | the smallest largest error on a compact set | @sec:fltr-equiripple |
-| $c_x[k]$ | the autocovariance of a wide-sense stationary sequence x | @sec:fltr-wiener |
-| $S_x(\omega)$ | the power spectral density of a wide-sense stationary sequence x | @sec:fltr-wiener |
-| $h_n$ | the taps of the learning filter before the sample n | @sec:fltr-lms |
+| $c_x[k]$ | the autocovariance of a wide-sense stationary sequence $x$ | @sec:fltr-wiener |
+| $S_x(\omega)$ | the power spectral density of a wide-sense stationary sequence $x$ | @sec:fltr-wiener |
+| $h_n$ | the taps of the learning filter before the sample $n$ | @sec:fltr-lms |

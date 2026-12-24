@@ -16,15 +16,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V_\mu$ | the weight space of mu in the module V | @sec:hwm-highest |
+| $V_\mu$ | the weight space of $\mu$ in the module $V$ | @sec:hwm-highest |
 | $\mathfrak{n}^+$, $\mathfrak{n}^-$ | the sum of the root spaces of the positive roots, and of the negative roots | @sec:hwm-highest |
-| $\mu \leq \lambda$ | lambda - mu is a sum of simple roots | @sec:hwm-highest |
+| $\mu \leq \lambda$ | $\lambda - \mu$ is a sum of simple roots | @sec:hwm-highest |
 | $\Lambda$ | the weight lattice | @sec:hwm-weights |
-| $\omega_i$ | the fundamental weight with value 1 on the coroot of alpha_i and 0 on those of the other simple roots | @sec:hwm-weights |
+| $\omega_i$ | the fundamental weight with value 1 on the coroot of $\alpha_i$ and 0 on those of the other simple roots | @sec:hwm-weights |
 | $\Lambda^+$ | the set of the dominant weights | @sec:hwm-weights |
-| $M(\lambda)$, $v_\lambda$ | the Verma module of lambda and its generator | @sec:hwm-verma |
+| $M(\lambda)$, $v_\lambda$ | the Verma module of $\lambda$ and its generator | @sec:hwm-verma |
 | $p(\gamma)$ | the Kostant partition function | @sec:hwm-verma |
-| $N(\lambda)$, $L(\lambda)$ | the largest proper submodule of M(lambda), and the irreducible quotient | @sec:hwm-verma |
-| $L(a, b)$ | the module L(lambda) for the weight a omega_1 + b omega_2 in rank two | @sec:hwm-examples |
+| $N(\lambda)$, $L(\lambda)$ | the largest proper submodule of $M(\lambda)$, and the irreducible quotient | @sec:hwm-verma |
+| $L(a, b)$ | the module $L(\lambda)$ for the weight $a \omega_1 + b \omega_2$ in rank two | @sec:hwm-examples |
 | $\rho$ | half the sum of the positive roots | @sec:hwm-limits |
-| $\mu \preceq \lambda$ | a chain of steps leads from lambda down to mu | @sec:hwm-limits |
+| $\mu \preceq \lambda$ | a chain of steps leads from $\lambda$ down to $\mu$ | @sec:hwm-limits |

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/08-pell/summary.md
-source_hash: "36b9bd48"
+source_hash: "7d0ea268"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Z}[\sqrt d]$ | vành các số x + y sqrt(d) với x và y nguyên | @sec:pell-composition |
-| $N(x + y\sqrt d)$ | chuẩn x^2 - d y^2 của x + y sqrt(d) | @sec:pell-composition |
-| $x_1 + y_1\sqrt d$ | nghiệm cơ bản của x^2 - d y^2 = 1, cũng viết là ε | @sec:pell-all |
+| $\mathbb{Z}[\sqrt d]$ | vành các số $x + y \sqrt{d}$ với $x$ và $y$ nguyên | @sec:pell-composition |
+| $N(x + y\sqrt d)$ | chuẩn $x^2 - d y^2$ của $x + y\sqrt{d}$ | @sec:pell-composition |
+| $x_1 + y_1\sqrt d$ | nghiệm cơ bản của $x^2 - d y^2 = 1$, cũng viết là $\varepsilon$ | @sec:pell-all |

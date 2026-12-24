@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/summary.md
-source_hash: "f2a779b8"
+source_hash: "c2767909"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $D_f$ | miền xác định của tích phân của một hàm Borel f theo một độ đo giá trị phép chiếu | @sec:spub-integrals |
-| $E(\Omega)$ | phép chiếu phổ của một toán tử tự liên hợp cho tập Borel Omega | @sec:spub-theorem |
-| $f(A)$ | phép tính hàm của một toán tử tự liên hợp A áp dụng cho một hàm Borel f | @sec:spub-multiplication |
-| $A_D^{+}$ | toán tử Dirichlet -d^2/dx^2 trên nửa đường thẳng, với u(0) = 0 | @sec:spub-examples |
-| $\Delta_{\mathrm{per}}$ | toán tử Laplace tuần hoàn d^2/dx^2 trên [0, 1] | @sec:spub-compact-resolvent |
-| $A_L$ | toán tử -d^2/dx^2 trên một hộp tuần hoàn có độ dài L | @sec:spub-computing |
+| $D_f$ | miền xác định của tích phân của một hàm Borel $f$ theo một độ đo giá trị phép chiếu | @sec:spub-integrals |
+| $E(\Omega)$ | phép chiếu phổ của một toán tử tự liên hợp cho tập Borel $\Omega$ | @sec:spub-theorem |
+| $f(A)$ | phép tính hàm của một toán tử tự liên hợp $A$ áp dụng cho một hàm Borel $f$ | @sec:spub-multiplication |
+| $A_D^{+}$ | toán tử Dirichlet $-\frac{d^2}{dx^2}$ trên nửa đường thẳng, với $u(0) = 0$ | @sec:spub-examples |
+| $\Delta_{\mathrm{per}}$ | toán tử Laplace tuần hoàn $\frac{d^2}{dx^2}$ trên $[0, 1]$ | @sec:spub-compact-resolvent |
+| $A_L$ | toán tử $-\frac{d^2}{dx^2}$ trên một hộp tuần hoàn có độ dài $L$ | @sec:spub-computing |

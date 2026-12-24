@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N3-real-analysis/01-metric-spaces/summary.md
-source_hash: "2e9a1c93"
+source_hash: "7a0f4c59"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $d(x, y)$ | khoảng cách giữa hai điểm của một không gian mêtric, giá trị của mêtric của nó; d(x, A) là khoảng cách từ một điểm x đến một tập A, cận dưới đúng của các khoảng cách d(x, a) với a thuộc A | @sec:ms-metric-spaces |
+| $d(x, y)$ | khoảng cách giữa hai điểm của một không gian mêtric, giá trị của mêtric của nó; $d(x, A)$ là khoảng cách từ một điểm $x$ đến một tập $A$, cận dưới đúng của các khoảng cách $d(x, a)$ với $a$ thuộc $A$ | @sec:ms-metric-spaces |
 | $\ell^p$ | không gian các dãy thực $x$ với $\sum_k \lvert x_k \rvert^p$ hữu hạn, với chuẩn $p$; $\ell^\infty$ là không gian các dãy bị chặn | @sec:ms-function-spaces |
 | $d_H(u, v)$ | khoảng cách Hamming của hai từ cùng độ dài, số vị trí mà chúng khác nhau | @sec:ms-hamming |
 | $d_E(s, t)$ | khoảng cách chỉnh sửa của hai xâu, số nhỏ nhất các phép chèn, xóa và thay biến xâu này thành xâu kia | @sec:ms-hamming |
-| $v_p(x)$ | định giá p-adic của một số hữu tỉ khác không x, số mũ của số nguyên tố p trong x | @sec:ms-p-adic |
+| $v_p(x)$ | định giá $p$-adic của một số hữu tỉ khác không $x$, số mũ của số nguyên tố $p$ trong $x$ | @sec:ms-p-adic |
 | $\lvert x\rvert_p$ | giá trị tuyệt đối $p$-adic của một số hữu tỉ $x$, bằng $p^{-v_p(x)}$ khi $x \ne 0$ và bằng 0 khi $x = 0$ | @sec:ms-p-adic |
-| $B(x, r)$ | hình cầu mở bán kính r quanh một điểm x của một không gian mêtric; B(X) là không gian các hàm thực bị chặn trên một tập X, với khoảng cách đều | @sec:ms-balls |
-| $\overline{B}(x, r)$ | hình cầu đóng bán kính r quanh một điểm x của một không gian mêtric | @sec:ms-balls |
-| $\operatorname{diam} A$ | đường kính của một tập A của một không gian mêtric, cận trên đúng của các khoảng cách giữa hai điểm của nó | @sec:ms-balls |
+| $B(x, r)$ | hình cầu mở bán kính $r$ quanh một điểm $x$ của một không gian mêtric; $B(X)$ là không gian các hàm thực bị chặn trên một tập $X$, với khoảng cách đều | @sec:ms-balls |
+| $\overline{B}(x, r)$ | hình cầu đóng bán kính $r$ quanh một điểm $x$ của một không gian mêtric | @sec:ms-balls |
+| $\operatorname{diam} A$ | đường kính của một tập $A$ của một không gian mêtric, cận trên đúng của các khoảng cách giữa hai điểm của nó | @sec:ms-balls |

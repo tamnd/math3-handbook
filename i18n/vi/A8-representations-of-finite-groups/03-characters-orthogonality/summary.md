@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/summary.md
-source_hash: "0b8c7c7b"
+source_hash: "3951a23d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\chi_V$ | đặc trưng của một biểu diễn V hay rho, với chi_V(g) = tr rho(g) | @sec:chor-opening |
-| $\operatorname{Irr}(G)$ | tập các đặc trưng bất khả quy của G | @sec:chor-opening |
-| $\mathcal{C}(G)$ | không gian các hàm lớp trên G | @sec:chor-constructions |
+| $\chi_V$ | đặc trưng của một biểu diễn $V$ hay $\rho$, với $\chi_V(g) = \operatorname{tr} \rho(g)$ | @sec:chor-opening |
+| $\operatorname{Irr}(G)$ | tập các đặc trưng bất khả quy của $G$ | @sec:chor-opening |
+| $\mathcal{C}(G)$ | không gian các hàm lớp trên $G$ | @sec:chor-constructions |
 | $\langle \varphi, \psi \rangle$ | tích trong của các hàm lớp, tuyến tính theo biến thứ nhất | @sec:chor-orthogonality |
 | $\chi_{\mathrm{reg}}$ | đặc trưng của biểu diễn chính quy | @sec:chor-decompose |
-| $\hat{f}$ | hệ số Fourier của f tại rho, ký hiệu hat f(rho), tổng của các f(g) rho(g) | @sec:chor-basis |
-| $z_C$ | tổng lớp của một lớp C trong đại số nhóm | @sec:chor-centre |
+| $\hat{f}$ | hệ số Fourier của $f$ tại $\rho$, ký hiệu $\hat f(\rho)$, tổng của các $f(g) \rho(g)$ | @sec:chor-basis |
+| $z_C$ | tổng lớp của một lớp $C$ trong đại số nhóm | @sec:chor-centre |
 | $Z(\mathbb{C}[G])$ | tâm của đại số nhóm | @sec:chor-centre |
-| $e_\chi$ | phần tử lũy đẳng tâm của một đặc trưng bất khả quy chi | @sec:chor-centre |
-| $\omega_\chi$ | đặc trưng trung tâm của một đặc trưng bất khả quy chi | @sec:chor-centre |
-| $R(G)$ | vành các đặc trưng ảo của G | @sec:chor-virtual |
+| $e_\chi$ | phần tử lũy đẳng tâm của một đặc trưng bất khả quy $\chi$ | @sec:chor-centre |
+| $\omega_\chi$ | đặc trưng trung tâm của một đặc trưng bất khả quy $\chi$ | @sec:chor-centre |
+| $R(G)$ | vành các đặc trưng ảo của $G$ | @sec:chor-virtual |

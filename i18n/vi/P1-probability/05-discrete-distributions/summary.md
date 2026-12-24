@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P1-probability/05-discrete-distributions/summary.md
-source_hash: "f2c8d743"
+source_hash: "8c66fe46"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Ber}(p)$ | phân phối Bernoulli với xác suất thành công p | @sec:dl-binomial |
-| $\operatorname{Bin}(n, p)$ | phân phối nhị thức của số lần thành công trong n phép thử độc lập | @sec:dl-binomial |
+| $\operatorname{Ber}(p)$ | phân phối Bernoulli với xác suất thành công $p$ | @sec:dl-binomial |
+| $\operatorname{Bin}(n, p)$ | phân phối nhị thức của số lần thành công trong $n$ phép thử độc lập | @sec:dl-binomial |
 | $\operatorname{Geom}(p)$ | phân phối hình học của số thứ tự phép thử có lần thành công đầu tiên | @sec:dl-geometric |
-| $\operatorname{NegBin}(r, p)$ | phân phối nhị thức âm của số thứ tự phép thử có lần thành công thứ r | @sec:dl-geometric |
-| $\operatorname{Hyp}(N, K, n)$ | phân phối siêu bội của số quả đỏ trong n lần rút không hoàn lại | @sec:dl-hypergeometric |
-| $\operatorname{Poisson}(\lambda)$ | phân phối Poisson với kỳ vọng lambda | @sec:dl-poisson |
+| $\operatorname{NegBin}(r, p)$ | phân phối nhị thức âm của số thứ tự phép thử có lần thành công thứ $r$ | @sec:dl-geometric |
+| $\operatorname{Hyp}(N, K, n)$ | phân phối siêu bội của số quả đỏ trong $n$ lần rút không hoàn lại | @sec:dl-hypergeometric |
+| $\operatorname{Poisson}(\lambda)$ | phân phối Poisson với kỳ vọng $\lambda$ | @sec:dl-poisson |

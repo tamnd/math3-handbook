@@ -18,8 +18,8 @@ title: Summary
 | $\mathsf{Ch}(\mathcal{A})$ | the category of the complexes in an abelian category | @sec:chcx-complexes |
 | $\mathsf{K}(\mathcal{A})$ | the homotopy category of the complexes in an abelian category | @sec:chcx-homotopy |
 | $Z^i(C)$, $B^i(C)$, $H^i(C)$ | cocycles, coboundaries, cohomology | @sec:chcx-complexes |
-| $C[n]$ | the shift by n | @sec:chcx-shift |
-| $\tau^{\le n}C$, $\tau^{\ge n}C$ | the truncations at n | @sec:chcx-shift |
+| $C[n]$ | the shift by $n$ | @sec:chcx-shift |
+| $\tau^{\le n}C$, $\tau^{\ge n}C$ | the truncations at $n$ | @sec:chcx-shift |
 | $\sigma^{\le n}C$, $\sigma^{\ge n}C$ | the brutal truncations | @sec:chcx-shift |
 | $\operatorname{Hom}^\bullet(A, B)$ | the Hom complex | @sec:chcx-hom-tensor |
 | $\operatorname{Tot}(C)$, $\operatorname{Tot}^{\oplus}(C)$, $\operatorname{Tot}^{\Pi}(C)$ | the total complex, with sums and with products | @sec:chcx-double |

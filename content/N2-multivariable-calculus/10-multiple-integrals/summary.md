@@ -16,9 +16,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $v(Q)$ | the volume of a box Q, the product of its side lengths; for a Jordan measurable set D, its volume | @sec:mult-boxes |
-| $\int_Q f$ | the integral of f over a box or a Jordan measurable set Q of R^n | @sec:mult-boxes |
-| $\iint_D f \, dA$ | the double integral of f over a set D of the plane | @sec:mult-boxes |
-| $\iiint_D f \, dV$ | the triple integral of f over a set D of space | @sec:mult-boxes |
+| $v(Q)$ | the volume of a box $Q$, the product of its side lengths; for a Jordan measurable set $D$, its volume | @sec:mult-boxes |
+| $\int_Q f$ | the integral of $f$ over a box or a Jordan measurable set $Q$ of $\mathbb{R}^n$ | @sec:mult-boxes |
+| $\iint_D f \, dA$ | the double integral of $f$ over a set $D$ of the plane | @sec:mult-boxes |
+| $\iiint_D f \, dV$ | the triple integral of $f$ over a set $D$ of space | @sec:mult-boxes |
 | $\bar{\mathbf{x}}$ | the centre of mass of a body | @sec:mult-mass |
 | $I$ | the moment of inertia of a body about an axis | @sec:mult-mass |

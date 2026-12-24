@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/02-primitive-roots/summary.md
-source_hash: "34c6b7f1"
+source_hash: "612cc7a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{ord}_n(a)$ | cấp của một phần tử khả nghịch modulo n, số k nhỏ nhất với a^k = 1 | @sec:ord-order |
+| $\operatorname{ord}_n(a)$ | cấp của một phần tử khả nghịch modulo $n$, số $k$ nhỏ nhất với $a^k = 1$ | @sec:ord-order |
 | $\operatorname{ind}_g(a)$ | chỉ số của một phần tử khả nghịch theo cơ sở là một căn nguyên thủy, tức lôgarit rời rạc của nó | @sec:ord-indices |
-| $\lambda_C(n)$ | hàm Carmichael, cấp lớn nhất của một phần tử khả nghịch modulo n | @sec:ord-carmichael |
+| $\lambda_C(n)$ | hàm Carmichael, cấp lớn nhất của một phần tử khả nghịch modulo $n$ | @sec:ord-carmichael |

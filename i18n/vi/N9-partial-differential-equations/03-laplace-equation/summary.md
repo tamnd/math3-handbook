@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/03-laplace-equation/summary.md
-source_hash: "3c0cf4b5"
+source_hash: "e6735815"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,12 +21,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $M_u(x, r)$ | trung bình của u trên mặt cầu bán kính r tâm x | @sec:plp-mean-values |
-| $\omega_n$ | thể tích của hình cầu đơn vị; mặt cầu đơn vị có diện tích bằng n lần số này | @sec:plp-mean-values |
+| $M_u(x, r)$ | trung bình của $u$ trên mặt cầu bán kính $r$ tâm $x$ | @sec:plp-mean-values |
+| $\omega_n$ | thể tích của hình cầu đơn vị; mặt cầu đơn vị có diện tích bằng $n$ lần số này | @sec:plp-mean-values |
 | $dS$ | độ đo mặt của một biên | @sec:plp-mean-values |
 | $\partial_\nu u$ | đạo hàm theo hướng pháp tuyến đơn vị hướng ra ngoài | @sec:plp-hopf |
-| $C_c^\infty(U)$ | các hàm trơn triệt tiêu ở ngoài một tập con compact của U | @sec:plp-weyl |
-| $r_x$ | một bán kính mà với mọi bán kính không vượt quá nó, v(x) không vượt quá trung bình của v | @sec:plp-subharmonic |
-| $V$ | nâng điều hòa của v trên một hình cầu | @sec:plp-subharmonic |
-| $\Delta_h$ | toán tử Laplace năm điểm trên một lưới có bước h | @sec:plp-discrete |
+| $C_c^\infty(U)$ | các hàm trơn triệt tiêu ở ngoài một tập con compact của $U$ | @sec:plp-weyl |
+| $r_x$ | một bán kính mà với mọi bán kính không vượt quá nó, $v(x)$ không vượt quá trung bình của $v$ | @sec:plp-subharmonic |
+| $V$ | nâng điều hòa của $v$ trên một hình cầu | @sec:plp-subharmonic |
+| $\Delta_h$ | toán tử Laplace năm điểm trên một lưới có bước $h$ | @sec:plp-discrete |
 | $\omega$ | thừa số của phương pháp giảm dư | @sec:plp-discrete |

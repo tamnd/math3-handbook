@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A3-groups/05-sylow/summary.md
-source_hash: "d9868a02"
+source_hash: "6b834332"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Syl}_p(G)$ | tập các p-nhóm con Sylow của G | @sec:syl-question |
-| $n_p$ | số p-nhóm con Sylow | @sec:syl-question |
-| $U_n(\mathbb{F})$ | các ma trận tam giác đơn vị trên cỡ n nhân n trên F | @sec:syl-matrix |
+| $\operatorname{Syl}_p(G)$ | tập các $p$-nhóm con Sylow của $G$ | @sec:syl-question |
+| $n_p$ | số $p$-nhóm con Sylow | @sec:syl-question |
+| $U_n(\mathbb{F})$ | các ma trận tam giác đơn vị trên cỡ $n$ nhân $n$ trên $\mathbb{F}$ | @sec:syl-matrix |

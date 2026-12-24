@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-set-theory/06-cardinals/summary.md
-source_hash: "dad137f1"
+source_hash: "ec8fc2d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,10 +21,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\lvert A \rvert$ | bản số của một tập A, số thứ tự nhỏ nhất cùng lực lượng với A | @sec:crd-cardinals |
-| $\omega_\alpha$ | số thứ tự đầu có chỉ số alpha, bản số vô hạn thứ alpha xem như một số thứ tự | @sec:crd-hartogs |
-| $\aleph_\alpha$ | aleph alpha, bản số vô hạn có chỉ số alpha | @sec:crd-hartogs |
-| $h(A)$ | số Hartogs của A, số thứ tự nhỏ nhất không đơn ánh vào A | @sec:crd-hartogs |
-| $\kappa^{+}$ | bản số kế tiếp của kappa, bản số nhỏ nhất lớn hơn kappa | @sec:crd-hartogs |
+| $\lvert A \rvert$ | bản số của một tập $A$, số thứ tự nhỏ nhất cùng lực lượng với $A$ | @sec:crd-cardinals |
+| $\omega_\alpha$ | số thứ tự đầu có chỉ số $\alpha$, bản số vô hạn thứ $\alpha$ xem như một số thứ tự | @sec:crd-hartogs |
+| $\aleph_\alpha$ | aleph $\alpha$, bản số vô hạn có chỉ số $\alpha$ | @sec:crd-hartogs |
+| $h(A)$ | số Hartogs của $A$, số thứ tự nhỏ nhất không đơn ánh vào $A$ | @sec:crd-hartogs |
+| $\kappa^{+}$ | bản số kế tiếp của $\kappa$, bản số nhỏ nhất lớn hơn $\kappa$ | @sec:crd-hartogs |
 | $\mathfrak{c}$ | bản số của continuum, 2 mũ aleph không | @sec:crd-exponentiation |
-| $\beth_\alpha$ | beth alpha, số beth có chỉ số alpha | @sec:crd-beth |
+| $\beth_\alpha$ | beth $\alpha$, số beth có chỉ số $\alpha$ | @sec:crd-beth |

@@ -14,6 +14,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $L^{(i)}$ | the i-th term of the derived series of a Lie algebra L, with L^(0) = L and L^(i+1) = [L^(i), L^(i)] | @sec:nsol-solvable |
-| $L^{i}$ | the i-th term of the lower central series of a Lie algebra L, with L^0 = L and L^{i+1} = [L, L^i] | @sec:nsol-nilpotent |
-| $\operatorname{Rad} L$ | the radical of a Lie algebra L of finite dimension, its largest solvable ideal | @sec:nsol-solvable |
+| $L^{(i)}$ | the $i$-th term of the derived series of a Lie algebra $L$, with $L^{(0)} = L$ and $L^{(i + 1)} = [L^{(i)}, L^{(i)}]$ | @sec:nsol-solvable |
+| $L^{i}$ | the $i$-th term of the lower central series of a Lie algebra $L$, with $L^0 = L$ and $L^{i+1} = [L, L^i]$ | @sec:nsol-nilpotent |
+| $\operatorname{Rad} L$ | the radical of a Lie algebra $L$ of finite dimension, its largest solvable ideal | @sec:nsol-solvable |
