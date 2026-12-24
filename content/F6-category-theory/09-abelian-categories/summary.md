@@ -17,7 +17,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $A \oplus B$ | the biproduct of two objects of a preadditive category | @sec:abc-additive |
-| $\ker f$ | the kernel of a morphism f, a universal morphism k with f k = 0 | @sec:abc-kernels |
-| $\operatorname{coker} f$ | the cokernel of a morphism f, a universal morphism c with c f = 0 | @sec:abc-kernels |
-| $\operatorname{coim} f$ | the coimage of a morphism f, the cokernel of its kernel | @sec:abc-abelian |
-| $\operatorname{im} f$ | the image of a morphism f, the kernel of its cokernel | @sec:abc-abelian |
+| $\ker f$ | the kernel of a morphism $f$, a universal morphism $k$ with $f k = 0$ | @sec:abc-kernels |
+| $\operatorname{coker} f$ | the cokernel of a morphism $f$, a universal morphism $c$ with $c f = 0$ | @sec:abc-kernels |
+| $\operatorname{coim} f$ | the coimage of a morphism $f$, the cokernel of its kernel | @sec:abc-abelian |
+| $\operatorname{im} f$ | the image of a morphism $f$, the kernel of its cokernel | @sec:abc-abelian |

@@ -16,4 +16,4 @@ title: Summary
 | $\mathrm{TIME}(t)$ | the sets decided in time $O(t(n))$ on one tape | @sec:pnp-invariance |
 | $\mathrm{BH}$, $\mathrm{BH}_2$ | bounded halting, the bound in unary and in binary | @sec:pnp-feasible |
 | $z_{t, x, \sigma}$ | cell $x$ holds $\sigma$ after $t$ steps | @sec:pnp-cook-levin |
-| $\mathrm{P}^A$, $\mathrm{NP}^A$ | P and NP with the oracle $A$ | @sec:pnp-relativize |
+| $\mathrm{P}^A$, $\mathrm{NP}^A$ | $\mathrm{P}$ and $\mathrm{NP}$ with the oracle $A$ | @sec:pnp-relativize |

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/summary.md
-source_hash: "14d59581"
+source_hash: "aa47c4a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $T(m, n)$ | số cách lát bằng domino của bảng m hàng và n cột | @sec:tile-counting |
+| $T(m, n)$ | số cách lát bằng domino của bảng $m$ hàng và $n$ cột | @sec:tile-counting |

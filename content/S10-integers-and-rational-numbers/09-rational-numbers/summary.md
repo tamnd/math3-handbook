@@ -14,4 +14,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{Q}$ | the set of the rational numbers, the numbers a/b with integers a and b and b not 0 | @sec:the-rational-numbers |
+| $\mathbb{Q}$ | the set of the rational numbers, the numbers $a/b$ with integers $a$ and $b$ and $b$ not 0 | @sec:the-rational-numbers |

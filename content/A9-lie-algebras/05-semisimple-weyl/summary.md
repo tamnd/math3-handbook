@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $x_s$ | the semisimple part of an element x of a semisimple Lie algebra | @sec:ssla-jordan |
-| $x_n$ | the nilpotent part of an element x of a semisimple Lie algebra | @sec:ssla-jordan |
-| $c_\beta$ | the Casimir element of a nondegenerate symmetric invariant form beta on a Lie algebra, the sum of x_i y_i over dual bases | @sec:ssla-casimir |
-| $c_V$ | the Casimir element of the trace form of a faithful module V | @sec:ssla-casimir |
+| $x_s$ | the semisimple part of an element $x$ of a semisimple Lie algebra | @sec:ssla-jordan |
+| $x_n$ | the nilpotent part of an element $x$ of a semisimple Lie algebra | @sec:ssla-jordan |
+| $c_\beta$ | the Casimir element of a nondegenerate symmetric invariant form $\beta$ on a Lie algebra, the sum of $x_i y_i$ over dual bases | @sec:ssla-casimir |
+| $c_V$ | the Casimir element of the trace form of a faithful module $V$ | @sec:ssla-casimir |

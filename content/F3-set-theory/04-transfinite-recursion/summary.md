@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{pred}_{R}(x)$ | the set of the predecessors of x under a relation R | @sec:tfr-well-founded |
-| $\operatorname{rk}_{R}(x)$ | the rank of x in a well-founded relation R | @sec:tfr-well-founded |
+| $\operatorname{pred}_{R}(x)$ | the set of the predecessors of $x$ under a relation $R$ | @sec:tfr-well-founded |
+| $\operatorname{rk}_{R}(x)$ | the rank of $x$ in a well-founded relation $R$ | @sec:tfr-well-founded |
 | $\pi$ | the Mostowski collapse of a well-founded extensional relation | @sec:tfr-mostowski |

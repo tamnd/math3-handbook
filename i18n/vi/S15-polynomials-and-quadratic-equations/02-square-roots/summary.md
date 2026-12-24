@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S15-polynomials-and-quadratic-equations/02-square-roots/summary.md
-source_hash: "d7e4a8b4"
+source_hash: "62c97754"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\sqrt{a}$ | căn bậc hai của một số a >= 0, số >= 0 có bình phương bằng a | @sec:surd-roots |
-| $\pm$ | cộng hoặc trừ, chỉ hai số, một số với + và một số với - | @sec:surd-equations |
+| $\sqrt{a}$ | căn bậc hai của một số $a \ge 0$, số $\ge 0$ có bình phương bằng $a$ | @sec:surd-roots |
+| $\pm$ | cộng hoặc trừ, chỉ hai số, một số với $+$ và một số với $-$ | @sec:surd-equations |

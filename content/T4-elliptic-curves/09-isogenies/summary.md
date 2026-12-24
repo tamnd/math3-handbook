@@ -14,14 +14,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $[n]$ | the multiplication-by-n map | @sec:isog-isogenies |
-| $\operatorname{Hom}(E, E')$ | the isogenies from E to E' and the zero map | @sec:isog-isogenies |
-| $\deg(\phi)$ | the degree of an isogeny phi | @sec:isog-degree |
-| $c_\phi$ | the constant r'/s of an isogeny phi | @sec:isog-degree |
-| $E/G$ | the image curve of Vélu's isogeny with kernel G | @sec:isog-velu |
-| $\hat{\phi}$ | the dual of an isogeny phi | @sec:isog-dual |
-| $\operatorname{End}(E)$ | the endomorphism ring of an elliptic curve E | @sec:isog-endomorphisms |
-| $e_n$ | the Weil pairing on E[n] | @sec:isog-weil |
-| $\mu_n$ | the group of n-th roots of 1 in an algebraic closure | @sec:isog-weil |
-| $T_\ell(E)$ | the Tate module of E at the prime l | @sec:isog-weil |
+| $[n]$ | the multiplication-by-$n$ map | @sec:isog-isogenies |
+| $\operatorname{Hom}(E, E')$ | the isogenies from $E$ to $E'$ and the zero map | @sec:isog-isogenies |
+| $\deg(\phi)$ | the degree of an isogeny $\phi$ | @sec:isog-degree |
+| $c_\phi$ | the constant $r'/s$ of an isogeny $\phi$ | @sec:isog-degree |
+| $E/G$ | the image curve of Vélu's isogeny with kernel $G$ | @sec:isog-velu |
+| $\hat{\phi}$ | the dual of an isogeny $\phi$ | @sec:isog-dual |
+| $\operatorname{End}(E)$ | the endomorphism ring of an elliptic curve $E$ | @sec:isog-endomorphisms |
+| $e_n$ | the Weil pairing on $E[n]$ | @sec:isog-weil |
+| $\mu_n$ | the group of $n$-th roots of 1 in an algebraic closure | @sec:isog-weil |
+| $T_\ell(E)$ | the Tate module of $E$ at the prime $\ell$ | @sec:isog-weil |
 | $\rho_\ell$ | the Galois action on the Tate module | @sec:isog-weil |

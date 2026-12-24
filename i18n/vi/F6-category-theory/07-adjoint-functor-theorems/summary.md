@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/07-adjoint-functor-theorems/summary.md
-source_hash: "a31d6fac"
+source_hash: "6b8dc006"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $(X \downarrow G)$ | phạm trù dấu phẩy của các cấu xạ từ X đến các giá trị của một hàm tử G | @sec:aft-general |
-| $\operatorname{Sub}(X)$ | các vật con của một vật X | @sec:aft-special |
+| $(X \downarrow G)$ | phạm trù dấu phẩy của các cấu xạ từ $X$ đến các giá trị của một hàm tử $G$ | @sec:aft-general |
+| $\operatorname{Sub}(X)$ | các vật con của một vật $X$ | @sec:aft-special |

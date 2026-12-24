@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/01-dirichlet-series/summary.md
-source_hash: "72871d30"
+source_hash: "d0c86db2"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f \sim g$ | f tiệm cận với g, thương f(x)/g(x) tiến tới 1 khi x tiến ra vô hạn | @sec:ands-partial-summation |
+| $f \sim g$ | $f$ tiệm cận với $g$, thương $f(x)/g(x)$ tiến tới 1 khi $x$ tiến ra vô hạn | @sec:ands-partial-summation |
 | $\sigma_c$ | hoành độ hội tụ của một chuỗi Dirichlet | @sec:ands-convergence |
 | $\sigma_a$ | hoành độ hội tụ tuyệt đối của một chuỗi Dirichlet | @sec:ands-convergence |
-| $B$ | hằng số Mertens, giới hạn của hiệu giữa tổng của 1/p theo p không vượt quá x và log log x | @sec:ands-mertens |
-| $M(x)$ | tổng của hàm Möbius mu(n) theo n không vượt quá x | @sec:ands-computing |
+| $B$ | hằng số Mertens, giới hạn của hiệu giữa tổng của $1/p$ theo $p$ không vượt quá $x$ và $\log \log x$ | @sec:ands-mertens |
+| $M(x)$ | tổng của hàm Möbius $\mu(n)$ theo $n$ không vượt quá $x$ | @sec:ands-computing |

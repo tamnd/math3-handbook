@@ -18,15 +18,15 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\rho$ | the density of a membrane, a function between two positive bounds | @sec:eei-opening |
-| $a(u, v)$ | the bilinear form of an elliptic operator, as a(u, v) | @sec:eei-symmetric |
-| $\langle u, v \rangle_\rho$ | the integral of the product of two functions with the density rho | @sec:eei-symmetric |
+| $a(u, v)$ | the bilinear form of an elliptic operator | @sec:eei-symmetric |
+| $\langle u, v \rangle_\rho$ | the integral of the product of two functions with the density $\rho$ | @sec:eei-symmetric |
 | $\lambda_k$ | the eigenvalue number $k$ of a symmetric elliptic operator, in increasing order with repetition | @sec:eei-symmetric |
 | $\varphi_k$ | an eigenfunction for the eigenvalue number $k$ | @sec:eei-symmetric |
 | $\mu_k$ | the Neumann eigenvalue number $k$, in increasing order with repetition | @sec:eei-neumann |
 | $\psi_k$ | an eigenfunction for the Neumann eigenvalue number $k$ | @sec:eei-neumann |
 | $\lambda_1(L)$ | the principal eigenvalue of an elliptic operator $L$ | @sec:eei-principal |
-| $\Phi_t$ | the map that moves each point x to x + tV(x) | @sec:eei-shape |
-| $U_t$ | the image of the domain U under the map that moves each point x to x + tV(x) | @sec:eei-shape |
-| $2^*$ | the Sobolev exponent 2n/(n - 2) of the exponent 2, infinite for n at most 2 | @sec:eei-ground-state |
-| $J(w)$ | the energy whose critical points are the solutions of the equation with the power p - 1, as J(w) | @sec:eei-ground-state |
-| $E(u)$ | the energy of the Allen-Cahn equation, as E(u) | @sec:eei-stable |
+| $\Phi_t$ | the map that moves each point $x$ to $x + t V(x)$ | @sec:eei-shape |
+| $U_t$ | the image of the domain $U$ under the map that moves each point $x$ to $x + t V(x)$ | @sec:eei-shape |
+| $2^*$ | the Sobolev exponent $2n/(n - 2)$ of the exponent 2, infinite for $n$ at most 2 | @sec:eei-ground-state |
+| $J(w)$ | the energy whose critical points are the solutions of the equation with the power $p - 1$ | @sec:eei-ground-state |
+| $E(u)$ | the energy of the Allen-Cahn equation | @sec:eei-stable |

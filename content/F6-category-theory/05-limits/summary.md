@@ -16,9 +16,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\langle f, g \rangle$ | the morphism into a product with the components f and g | @sec:lim-products |
-| $[f, g]$ | the morphism out of a coproduct with the components f and g | @sec:lim-products |
-| $X \times_Z Y$ | the fibre product of two maps f from X to Z and g from Y to Z, the apex of a pullback square | @sec:lim-pullbacks |
-| $B \sqcup_A C$ | the pushout of two maps f from A to B and g from A to C, the gluing of B and C along A | @sec:lim-pullbacks |
-| $\lim D$ | the limit of a diagram D, as lim D | @sec:lim-general |
-| $\operatorname{colim} D$ | the colimit of a diagram D, as colim D | @sec:lim-general |
+| $\langle f, g \rangle$ | the morphism into a product with the components $f$ and $g$ | @sec:lim-products |
+| $[f, g]$ | the morphism out of a coproduct with the components $f$ and $g$ | @sec:lim-products |
+| $X \times_Z Y$ | the fibre product of two maps $f$ from $X$ to $Z$ and $g$ from $Y$ to $Z$, the apex of a pullback square | @sec:lim-pullbacks |
+| $B \sqcup_A C$ | the pushout of two maps $f$ from $A$ to $B$ and $g$ from $A$ to $C$, the gluing of $B$ and $C$ along $A$ | @sec:lim-pullbacks |
+| $\lim D$ | the limit of a diagram $D$ | @sec:lim-general |
+| $\operatorname{colim} D$ | the colimit of a diagram $D$ | @sec:lim-general |

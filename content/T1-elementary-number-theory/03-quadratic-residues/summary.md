@@ -13,4 +13,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\left(\frac{a}{p}\right)$ | the Legendre symbol of a modulo an odd prime p, 1 for a residue, -1 for a nonresidue, 0 when p divides a | @sec:qres-euler |
+| $\left(\frac{a}{p}\right)$ | the Legendre symbol of $a$ modulo an odd prime $p$, 1 for a residue, $-1$ for a nonresidue, 0 when $p$ divides $a$ | @sec:qres-euler |

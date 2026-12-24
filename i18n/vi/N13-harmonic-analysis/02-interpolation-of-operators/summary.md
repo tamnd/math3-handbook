@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/summary.md
-source_hash: "dec50cc3"
+source_hash: "fb862c75"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $S$ | dải đóng mà trên đó Re z nằm giữa 0 và 1 | @sec:hip-three-lines |
+| $S$ | dải đóng mà trên đó $\operatorname{Re} z$ nằm giữa 0 và 1 | @sec:hip-three-lines |
 | $M_0, M_1$ | các cận tại hai đầu mút | @sec:hip-riesz-thorin |
-| $f^*$ | bản sắp xếp lại giảm của f | @sec:hip-lorentz |
+| $f^*$ | bản sắp xếp lại giảm của $f$ | @sec:hip-lorentz |
 | $L^{p,q}(\mu)$ | không gian Lorentz | @sec:hip-lorentz |
-| $T_a$ | tích chập với lũy thừa a - n của độ dài của x | @sec:hip-fractional |
+| $T_a$ | tích chập với lũy thừa $a - n$ của độ dài của $x$ | @sec:hip-fractional |
 | $T_z$ | một họ giải tích các toán tử | @sec:hip-stein |

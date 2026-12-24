@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N7-functional-analysis/11-banach-algebras/summary.md
-source_hash: "035c0fb2"
+source_hash: "a1448e4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,6 @@ reviewed_by: ""
 | $\Delta(A)$ | không gian đặc trưng của một đại số Banach giao hoán $A$ | @sec:gelf-characters |
 | $\hat{a}$ | biến đổi Gelfand của $a$ | @sec:gelf-transform |
 | $a^*$ | phép đối hợp của một đại số Banach có phép đối hợp áp dụng cho $a$ | @sec:gelf-c-star |
-| $C^*(T)$ | C*-đại số sinh bởi $T$ | @sec:gelf-c-star |
+| $C^*(T)$ | $C^*$-đại số sinh bởi $T$ | @sec:gelf-c-star |
 | $f(T)$ | phép tính hàm liên tục của một toán tử chuẩn tắc $T$ | @sec:gelf-functional-calculus |
 | $\sqrt{T}$ | căn bậc hai dương của một toán tử dương $T$ | @sec:gelf-functional-calculus |

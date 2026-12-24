@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/summary.md
-source_hash: "4f012495"
+source_hash: "9312aeb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\chi(x)$ | giá trị của một đặc trưng của một nhóm abel hữu hạn, hoặc của một đặc trưng Dirichlet | @sec:fagr-characters |
-| $\chi_k$ | đặc trưng e^{2 pi i jk/N} của Z/NZ; đặc trưng tầm thường là đặc trưng có chỉ số 0 | @sec:fagr-characters |
-| $\hat G$ | nhóm đối ngẫu của G, các đặc trưng với phép nhân | @sec:fagr-fourier |
-| $\hat f(\chi)$ | biến đổi Fourier của f trên G, trung bình của f nhân với liên hợp của đặc trưng | @sec:fagr-fourier |
-| $f * g$ | tích chập trên G, trung bình của f(x - y) g(y) theo y | @sec:fagr-fourier |
-| $W_n$ | ma trận Walsh-Hadamard cấp 2^n | @sec:fagr-uses |
-| $\omega_N$ | căn của đơn vị e^{2 pi i/N} | @sec:fagr-fft |
+| $\chi_k$ | đặc trưng $e^{2\pi i jk/N}$ của $\mathbb{Z}/N\mathbb{Z}$; đặc trưng tầm thường là đặc trưng có chỉ số 0 | @sec:fagr-characters |
+| $\hat G$ | nhóm đối ngẫu của $G$, các đặc trưng với phép nhân | @sec:fagr-fourier |
+| $\hat f(\chi)$ | biến đổi Fourier của $f$ trên $G$, trung bình của $f$ nhân với liên hợp của đặc trưng | @sec:fagr-fourier |
+| $f * g$ | tích chập trên $G$, trung bình của $f(x - y) g(y)$ theo $y$ | @sec:fagr-fourier |
+| $W_n$ | ma trận Walsh-Hadamard cấp $2^n$ | @sec:fagr-uses |
+| $\omega_N$ | căn của đơn vị $e^{2\pi i/N}$ | @sec:fagr-fft |

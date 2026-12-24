@@ -16,5 +16,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $-a$ | the opposite of a number a, the number at the same distance from 0 on the other side, as -5 for 5 and -(-5) = 5 | @sec:opposites |
-| $\lvert a \rvert$ | the absolute value of a number, its distance from 0 on the number line, as \|-5\| = 5 | @sec:absolute-value |
+| $-a$ | the opposite of a number $a$, the number at the same distance from 0 on the other side, as $-5$ for 5 and $-(-5) = 5$ | @sec:opposites |
+| $\lvert a \rvert$ | the absolute value of a number, its distance from 0 on the number line, as $\lvert -5 \rvert = 5$ | @sec:absolute-value |

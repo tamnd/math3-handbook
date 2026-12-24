@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e$ | Euler's number, the limit of (1 + 1/n)^n, about 2.71828 | @sec:cpl-number-e |
+| $e$ | Euler's number, the limit of $(1 + 1/n)^n$, about 2.71828 | @sec:cpl-number-e |
 | $\limsup a_n$ | the limit superior of a sequence, the limit of the suprema of its tails | @sec:cpl-limsup |
 | $\liminf a_n$ | the limit inferior of a sequence, the limit of the infima of its tails | @sec:cpl-limsup |

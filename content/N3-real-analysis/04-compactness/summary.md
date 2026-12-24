@@ -14,6 +14,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N(A, \varepsilon)$ | the covering number, the least size of an ε-net of A with points of A | @sec:cpt-totally-bounded |
-| $H$ | the Hilbert cube, the sequences x with 0 ≤ x_n ≤ 1/n, with the metric of ℓ^2 | @sec:cpt-heine-borel |
+| $N(A, \varepsilon)$ | the covering number, the least size of an $\varepsilon$-net of $A$ with points of $A$ | @sec:cpt-totally-bounded |
+| $H$ | the Hilbert cube, the sequences $x$ with $0 \le x_n \le 1/n$, with the metric of $\ell^2$ | @sec:cpt-heine-borel |
 | $C$ | the Cantor set, the points of [0, 1] with ternary digits 0 and 2 | @sec:cpt-cantor-set |

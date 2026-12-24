@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/09-diophantine/summary.md
-source_hash: "fa344db5"
+source_hash: "da705ba4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $C(\mathbb{Q})$ | tập các điểm hữu tỉ của đường cong C | @sec:dio-conics |
-| $\mathbb{Z}[\sqrt{-2}]$ | vành các số a + b sqrt(-2) với a và b nguyên | @sec:dio-cubic |
+| $C(\mathbb{Q})$ | tập các điểm hữu tỉ của đường cong $C$ | @sec:dio-conics |
+| $\mathbb{Z}[\sqrt{-2}]$ | vành các số $a + b \sqrt{-2}$ với $a$ và $b$ nguyên | @sec:dio-cubic |

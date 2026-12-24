@@ -15,9 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $S(n, k)$ | the Stirling number of the second kind, the number of partitions of an n-set into k blocks, as S(n, k) | @sec:set-partitions |
-| $B_n$ | the Bell number, the number of partitions of an n-set | @sec:bell-numbers |
-| $c(n, k)$ | the number of permutations of [n] with k cycles, as c(n, k) | @sec:permutation-cycles |
-| $x^{\overline{n}}$ | the rising factorial, the product of the n factors x, x + 1, up to x + n - 1 | @sec:permutation-cycles |
-| $p_k(n)$ | the number of partitions of n into exactly k parts | @sec:partitions-by-parts |
+| $S(n, k)$ | the Stirling number of the second kind, the number of partitions of an $n$-set into $k$ blocks | @sec:set-partitions |
+| $B_n$ | the Bell number, the number of partitions of an $n$-set | @sec:bell-numbers |
+| $c(n, k)$ | the number of permutations of $[n]$ with $k$ cycles | @sec:permutation-cycles |
+| $x^{\overline{n}}$ | the rising factorial, the product of the $n$ factors $x$, $x + 1$, up to $x + n - 1$ | @sec:permutation-cycles |
+| $p_k(n)$ | the number of partitions of $n$ into exactly $k$ parts | @sec:partitions-by-parts |
 | $\lambda'$ | the conjugate of the partition $\lambda$ | @sec:partitions-by-parts |

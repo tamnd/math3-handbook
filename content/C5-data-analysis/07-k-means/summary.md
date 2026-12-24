@@ -15,11 +15,11 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $W(\mathcal{C})$ | the within-cluster sum of squares of a partition or of one cluster | @sec:kmc-problem |
-| $W_k$ | the least within-cluster sum of squares over the partitions into at most k clusters | @sec:kmc-problem |
-| $V_j$ | the Voronoi cell of the centre m_j, the points with no nearer centre | @sec:kmc-problem |
-| $\varphi(M)$ | the k-means cost of centres M, the sum of the squared distances of the points to their nearest centres | @sec:kmc-problem |
-| $D(x)$ | the distance of a point x to the nearest centre chosen so far | @sec:kmc-plusplus |
-| $d(A, B)$ | the linkage dissimilarity of two disjoint clusters A and B | @sec:kmc-hierarchical |
-| $s(i)$ | the silhouette of the point x_i in a partition | @sec:kmc-validity |
-| $\operatorname{Gap}(k)$ | the gap statistic, the mean log W_k of uniform reference sets minus the log W_k of the data | @sec:kmc-validity |
+| $W_k$ | the least within-cluster sum of squares over the partitions into at most $k$ clusters | @sec:kmc-problem |
+| $V_j$ | the Voronoi cell of the centre $m_j$, the points with no nearer centre | @sec:kmc-problem |
+| $\varphi(M)$ | the k-means cost of centres $M$, the sum of the squared distances of the points to their nearest centres | @sec:kmc-problem |
+| $D(x)$ | the distance of a point $x$ to the nearest centre chosen so far | @sec:kmc-plusplus |
+| $d(A, B)$ | the linkage dissimilarity of two disjoint clusters $A$ and $B$ | @sec:kmc-hierarchical |
+| $s(i)$ | the silhouette of the point $x_i$ in a partition | @sec:kmc-validity |
+| $\operatorname{Gap}(k)$ | the gap statistic, the mean $\log W_k$ of uniform reference sets minus the $\log W_k$ of the data | @sec:kmc-validity |
 | $\operatorname{ARI}(\mathcal{U}, \mathcal{V})$ | the adjusted Rand index of two partitions of the same points | @sec:kmc-validity |

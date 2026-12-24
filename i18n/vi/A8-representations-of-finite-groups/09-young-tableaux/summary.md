@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/summary.md
-source_hash: "f8c12d60"
+source_hash: "42d1c794"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $t(i, j)$ | số nằm trong ô (i, j) của một bảng t | @sec:ytab-opening |
-| $R_t$, $C_t$ | nhóm hàng và nhóm cột của một bảng t | @sec:ytab-opening |
-| $\kappa_t$ | tổng có dấu của nhóm cột của t trong đại số nhóm | @sec:ytab-specht |
-| $e_t$ | polytabloid của một bảng t | @sec:ytab-specht |
-| $S^\lambda$ | môđun Specht của phân hoạch lambda | @sec:ytab-specht |
+| $t(i, j)$ | số nằm trong ô $(i, j)$ của một bảng $t$ | @sec:ytab-opening |
+| $R_t$, $C_t$ | nhóm hàng và nhóm cột của một bảng $t$ | @sec:ytab-opening |
+| $\kappa_t$ | tổng có dấu của nhóm cột của $t$ trong đại số nhóm | @sec:ytab-specht |
+| $e_t$ | polytabloid của một bảng $t$ | @sec:ytab-specht |
+| $S^\lambda$ | môđun Specht của phân hoạch $\lambda$ | @sec:ytab-specht |
 | $K_{\lambda\mu}$ | số Kostka | @sec:ytab-rules |
-| $h(i, j)$ | độ dài móc của ô (i, j) | @sec:ytab-hooks |
+| $h(i, j)$ | độ dài móc của ô $(i, j)$ | @sec:ytab-hooks |
 | $\operatorname{ht}(\gamma)$ | độ cao của một dải biên, bằng số hàng của nó trừ một | @sec:ytab-mn |

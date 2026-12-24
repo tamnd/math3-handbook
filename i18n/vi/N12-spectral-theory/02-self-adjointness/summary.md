@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/02-self-adjointness/summary.md
-source_hash: "cb0afe05"
+source_hash: "0f72df04"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $J$ | ánh xạ (x, y) thành (-y, x) trên tổng của hai bản sao của H | @sec:sadj-adjoint |
-| $K_+$, $K_-$ | các không gian con khuyết ker(A* - i) và ker(A* + i) | @sec:sadj-deficiency |
-| $n_+$, $n_-$ | các chỉ số khuyết, số chiều của K_+ và K_- | @sec:sadj-deficiency |
+| $J$ | ánh xạ $(x, y) \mapsto (-y, x)$ trên tổng của hai bản sao của $\mathcal{H}$ | @sec:sadj-adjoint |
+| $K_+$, $K_-$ | các không gian con khuyết $\ker(A^* - i)$ và $\ker(A^* + i)$ | @sec:sadj-deficiency |
+| $n_+$, $n_-$ | các chỉ số khuyết, số chiều của $K_+$ và $K_-$ | @sec:sadj-deficiency |
 | $V$ | phép biến đổi Cayley của một toán tử đối xứng | @sec:sadj-deficiency |
 | $C$ | một phép liên hợp phức | @sec:sadj-conjugation |
-| $\tau$ | biểu thức -u'' + q u | @sec:sadj-weyl |
+| $\tau$ | biểu thức $-u'' + q u$ | @sec:sadj-weyl |

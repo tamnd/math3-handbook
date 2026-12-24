@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/08-energy-methods/summary.md
-source_hash: "8ea79e63"
+source_hash: "ee96369e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $D(v)$ | tích phân Dirichlet của v | @sec:pne-laplace |
-| $D(u, v)$ | tích phân của tích các gradient của u và v | @sec:pne-counterexample |
-| $J(v)$ | năng lượng của v với nguồn f | @sec:pne-counterexample |
-| $E(t)$ | năng lượng của một sóng tại thời điểm t | @sec:pne-waves |
-| $e(t)$ | năng lượng trên lát cắt của một nón tại thời điểm t | @sec:pne-cone |
+| $D(v)$ | tích phân Dirichlet của $v$ | @sec:pne-laplace |
+| $D(u, v)$ | tích phân của tích các gradient của $u$ và $v$ | @sec:pne-counterexample |
+| $J(v)$ | năng lượng của $v$ với nguồn $f$ | @sec:pne-counterexample |
+| $E(t)$ | năng lượng của một sóng tại thời điểm $t$ | @sec:pne-waves |
+| $e(t)$ | năng lượng trên lát cắt của một nón tại thời điểm $t$ | @sec:pne-cone |
 | $\langle V, W \rangle$ | tích trong rời rạc của hai hàng | @sec:pne-schemes |
-| $E^{k+1/2}$ | năng lượng rời rạc của các hàng k và k + 1 của lược đồ nhảy cóc | @sec:pne-schemes |
+| $E^{k+1/2}$ | năng lượng rời rạc của các hàng $k$ và $k + 1$ của lược đồ nhảy cóc | @sec:pne-schemes |

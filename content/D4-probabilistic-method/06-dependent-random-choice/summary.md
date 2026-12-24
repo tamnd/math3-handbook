@@ -14,6 +14,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N(S)$ | the common neighborhood of a set S of vertices | @sec:drch-opening |
-| $r(H)$ | the Ramsey number of a graph H | @sec:drch-ramsey |
-| $Q_d$ | the cube of dimension d, with 2^d vertices | @sec:drch-ramsey |
+| $N(S)$ | the common neighborhood of a set $S$ of vertices | @sec:drch-opening |
+| $r(H)$ | the Ramsey number of a graph $H$ | @sec:drch-ramsey |
+| $Q_d$ | the cube of dimension $d$, with $2^d$ vertices | @sec:drch-ramsey |

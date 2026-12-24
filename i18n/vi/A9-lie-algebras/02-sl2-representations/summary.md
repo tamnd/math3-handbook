@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/02-sl2-representations/summary.md
-source_hash: "3e296aa2"
+source_hash: "922c1aa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $V_{\lambda}$ | không gian riêng của h ứng với trị riêng lambda trong một môđun V của sl_2, tức không gian trọng của lambda | @sec:sltw-weights |
-| $V(m)$ | môđun bất khả quy của sl_2 có số chiều m + 1 | @sec:sltw-irreducible |
-| $c$ | toán tử ef + fe + h^2/2 trên một môđun của sl_2, giao hoán với e, h và f | @sec:sltw-casimir |
+| $V_{\lambda}$ | không gian riêng của $h$ ứng với trị riêng $\lambda$ trong một môđun $V$ của $\mathfrak{sl}_2$, tức không gian trọng của $\lambda$ | @sec:sltw-weights |
+| $V(m)$ | môđun bất khả quy của $\mathfrak{sl}_2$ có số chiều $m + 1$ | @sec:sltw-irreducible |
+| $c$ | toán tử $ef + fe + h^2/2$ trên một môđun của $\mathfrak{sl}_2$, giao hoán với $e$, $h$ và $f$ | @sec:sltw-casimir |

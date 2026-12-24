@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/06-root-space-decomposition/summary.md
-source_hash: "3170759f"
+source_hash: "338b8d25"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\varepsilon_i$ | hàm cho phần tử thứ i của một ma trận đường chéo, một trọng của các ma trận đường chéo | @sec:rtsp-weights |
-| $V_\mu$ | không gian trọng của mu trong một môđun V, đối với một đại số con xuyến H | @sec:rtsp-weights |
-| $L_\alpha$ | không gian trọng của alpha trong môđun phụ hợp, là không gian nghiệm khi alpha là một nghiệm | @sec:rtsp-weights |
-| $C_L(K)$ | tâm hóa tử của một tập con K của một đại số Lie L | @sec:rtsp-cartan |
-| $N_L(K)$ | chuẩn hóa tử của một đại số con K của một đại số Lie L | @sec:rtsp-cartan |
-| $t_\lambda$ | phần tử của H biểu diễn một hàm tuyến tính lambda trên H qua dạng Killing | @sec:rtsp-cartan |
-| $\Phi$ | tập các nghiệm của một đại số Lie nửa đơn đối với H | @sec:rtsp-decomposition |
-| $h_\alpha$ | đối nghiệm của một nghiệm alpha, bội của t_alpha có alpha(h_alpha) = 2 | @sec:rtsp-sl2 |
-| $S_\alpha$ | bản sao của sl_2 thuộc về một nghiệm alpha | @sec:rtsp-sl2 |
-| $\langle \beta, \alpha \rangle$ | số nguyên beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) cho hai nghiệm | @sec:rtsp-euclidean |
+| $\varepsilon_i$ | hàm cho phần tử thứ $i$ của một ma trận đường chéo, một trọng của các ma trận đường chéo | @sec:rtsp-weights |
+| $V_\mu$ | không gian trọng của $\mu$ trong một môđun $V$, đối với một đại số con xuyến $H$ | @sec:rtsp-weights |
+| $L_\alpha$ | không gian trọng của $\alpha$ trong môđun phụ hợp, là không gian nghiệm khi $\alpha$ là một nghiệm | @sec:rtsp-weights |
+| $C_L(K)$ | tâm hóa tử của một tập con $K$ của một đại số Lie $L$ | @sec:rtsp-cartan |
+| $N_L(K)$ | chuẩn hóa tử của một đại số con $K$ của một đại số Lie $L$ | @sec:rtsp-cartan |
+| $t_\lambda$ | phần tử của $H$ biểu diễn một hàm tuyến tính $\lambda$ trên $H$ qua dạng Killing | @sec:rtsp-cartan |
+| $\Phi$ | tập các nghiệm của một đại số Lie nửa đơn đối với $H$ | @sec:rtsp-decomposition |
+| $h_\alpha$ | đối nghiệm của một nghiệm $\alpha$, bội của $t_{\alpha}$ có $\alpha(h_{\alpha}) = 2$ | @sec:rtsp-sl2 |
+| $S_\alpha$ | bản sao của $\mathfrak{sl}_2$ thuộc về một nghiệm $\alpha$ | @sec:rtsp-sl2 |
+| $\langle \beta, \alpha \rangle$ | số nguyên $\beta(h_{\alpha}) = 2(\beta, \alpha)/(\alpha, \alpha)$ cho hai nghiệm | @sec:rtsp-euclidean |
 | $E$ | không gian sinh thực của các nghiệm, với tích trong từ dạng Killing | @sec:rtsp-euclidean |

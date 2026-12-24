@@ -16,19 +16,19 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $Q(q)$ | the form domain of a form q | @sec:qfrm-forms |
-| $q(u)$ | the value q(u, u) | @sec:qfrm-forms |
+| $Q(q)$ | the form domain of a form $q$ | @sec:qfrm-forms |
+| $q(u)$ | the value $q(u, u)$ | @sec:qfrm-forms |
 | $\lVert u \rVert_q$ | the form norm | @sec:qfrm-forms |
-| $q_S$ | the form of a semibounded operator S | @sec:qfrm-forms |
-| $\bar q$ | the closure of a closable form q | @sec:qfrm-forms |
+| $q_S$ | the form of a semibounded operator $S$ | @sec:qfrm-forms |
+| $\bar q$ | the closure of a closable form $q$ | @sec:qfrm-forms |
 | $A_F$ | the Friedrichs extension | @sec:qfrm-friedrichs |
-| $-\Delta_U$ | the Dirichlet Laplacian of U | @sec:qfrm-dirichlet |
+| $-\Delta_U$ | the Dirichlet Laplacian of $U$ | @sec:qfrm-dirichlet |
 | $Q_U$ | the form domain of the Dirichlet Laplacian | @sec:qfrm-dirichlet |
 | $q_U$ | the form of the Dirichlet Laplacian | @sec:qfrm-dirichlet |
-| $-\Delta_R^N$ | the Neumann Laplacian of a box R | @sec:qfrm-dirichlet |
+| $-\Delta_R^N$ | the Neumann Laplacian of a box $R$ | @sec:qfrm-dirichlet |
 | $q_D$ | the Dirichlet form on (0, 1) | @sec:qfrm-extensions |
 | $q_N$ | the Neumann form on (0, 1) | @sec:qfrm-extensions |
 | $q_h$ | the Robin form on (0, 1) | @sec:qfrm-extensions |
 | $A_K$ | the Krein extension | @sec:qfrm-extensions |
-| $V_\ell$ | the piecewise linear functions on a mesh of width l | @sec:qfrm-computing |
+| $V_\ell$ | the piecewise linear functions on a mesh of width $\ell$ | @sec:qfrm-computing |
 | $\lambda_\ell$ | the finite element eigenvalue on that mesh | @sec:qfrm-computing |

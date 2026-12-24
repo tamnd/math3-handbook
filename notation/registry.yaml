@@ -2842,6 +2842,8 @@ symbols:
     concept: pi
     volume: N1
     local:
+      - scope: S7/08-around-a-circle
+        meaning: the number pi, the circumference of a circle divided by its diameter, about 3.14
       - scope: P1/12-markov
         meaning: a stationary distribution of a Markov chain, a law on the states with sum_i pi(i) P(i, j) = pi(j)
       - scope: F3/04-transfinite-recursion

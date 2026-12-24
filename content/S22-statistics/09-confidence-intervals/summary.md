@@ -18,5 +18,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 |---|---|---|
-| $z^{*}$ | the critical value for the level C, with the area C between its negative and itself under the standard normal curve | @sec:cfi-meaning |
-| $t^{*}$ | the critical value of the t distribution for the level C | @sec:cfi-mean |
+| $z^{*}$ | the critical value for the level $C$, with the area $C$ between its negative and itself under the standard normal curve | @sec:cfi-meaning |
+| $t^{*}$ | the critical value of the $t$ distribution for the level $C$ | @sec:cfi-mean |

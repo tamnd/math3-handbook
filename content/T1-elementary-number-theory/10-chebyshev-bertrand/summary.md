@@ -14,11 +14,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\pi(x)$ | the number of primes p with p at most x | @sec:cheb-counting |
-| $\theta(x)$ | Chebyshev's function, the sum of log p over the primes p at most x | @sec:cheb-counting |
-| $\psi(x)$ | Chebyshev's function, the sum of Lambda(n) over n at most x | @sec:cheb-counting |
-| $v_p(n)$ | the p-adic valuation of a nonzero integer n, the largest k with p^k dividing n | @sec:cheb-legendre-formula |
-| $s_p(n)$ | the sum of the digits of n in base p | @sec:cheb-legendre-formula |
-| $n\#$ | the primorial, the product of the primes p at most n | @sec:cheb-bounds |
-| $\Phi_n(x)$ | the n-th cyclotomic polynomial, the product of x - zeta over the primitive n-th roots of unity zeta | @sec:cheb-progressions |
-| $\operatorname{li}(x)$ | the logarithmic integral, the integral of 1/log t from 2 to x | @sec:cheb-bounds |
+| $\pi(x)$ | the number of primes $p$ with $p$ at most $x$ | @sec:cheb-counting |
+| $\theta(x)$ | Chebyshev's function, the sum of $\log p$ over the primes $p$ at most $x$ | @sec:cheb-counting |
+| $\psi(x)$ | Chebyshev's function, the sum of $\Lambda(n)$ over $n$ at most $x$ | @sec:cheb-counting |
+| $v_p(n)$ | the $p$-adic valuation of a nonzero integer $n$, the largest $k$ with $p^k$ dividing $n$ | @sec:cheb-legendre-formula |
+| $s_p(n)$ | the sum of the digits of $n$ in base $p$ | @sec:cheb-legendre-formula |
+| $n\#$ | the primorial, the product of the primes $p$ at most $n$ | @sec:cheb-bounds |
+| $\Phi_n(x)$ | the $n$-th cyclotomic polynomial, the product of $x - \zeta$ over the primitive $n$-th roots of unity $\zeta$ | @sec:cheb-progressions |
+| $\operatorname{li}(x)$ | the logarithmic integral, the integral of $1/\log t$ from 2 to $x$ | @sec:cheb-bounds |

@@ -16,8 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V_k$ | the p by k matrix of the first k loadings | @sec:eym-svd |
+| $V_k$ | the $p$ by $k$ matrix of the first $k$ loadings | @sec:eym-svd |
 | $A_k$ | the truncated SVD of rank $k$ of a matrix $A$ | @sec:eym-svd |
-| $\Phi(x)$ | a symmetric gauge function, a norm on R^nu that is invariant under permutations and changes of sign | @sec:eym-milestone |
+| $\Phi(x)$ | a symmetric gauge function, a norm on $\mathbb{R}^\nu$ that is invariant under permutations and changes of sign | @sec:eym-milestone |
 | $\lVert A \rVert_*$ | the nuclear norm of a matrix, the sum of its singular values | @sec:eym-milestone |
-| $B$ | the double centred matrix -JDJ/2 of a matrix D of squared distances | @sec:eym-mds |
+| $B$ | the double centred matrix $-JDJ/2$ of a matrix $D$ of squared distances | @sec:eym-mds |
