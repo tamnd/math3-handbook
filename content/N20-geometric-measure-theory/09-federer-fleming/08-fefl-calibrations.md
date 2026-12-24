@@ -23,7 +23,7 @@ and the last two numbers are equal if and only if $T'$ is calibrated.
 In @fig:fefl-calibration a flat disc is compared with a dome over it.
 
 ::: figure fig:fefl-calibration {fig=n20-fefl-calibration width=0.95}
-A flat disc and a dome with the same boundary, seen from the side, and the constant field of a calibration. (a) The field is the unit normal of the disc, so the flux through it is the area. (b) The same flux goes through the dome, but the field is not normal to it. So the area of the dome is larger.
+A flat disc and a dome with the same boundary, seen from the side, and the constant field of a calibration. (a) The field is the unit normal of the disc, so the flux through it is the area. (b) The same flux goes through the dome, but the field is not normal to it everywhere. So the area of the dome is larger.
 :::
 
 ::: example ex:fefl-disc (Flat pieces and minimal graphs)
@@ -62,7 +62,7 @@ If the value is $1$, then the sign is $+$ and each $\lambda_j = 1$. Equality in 
 Let $T$ be an integral current of dimension $2p$ in $\mathbb{C}^k$ with compact support. Suppose that at $\lVert T \rVert$-almost every point $\vec{T}$ is the natural orientation of a complex subspace. Then $T$ is mass-minimizing.
 :::
 
-This applies to every bounded piece of a complex submanifold with finite boundary mass. Singular points do no harm if they form a null set.
+This applies to every bounded piece of a complex submanifold with finite boundary mass. Singular points do no harm if they form a null set and $T$ is still an integral current with the same boundary.
 
 ::: example ex:fefl-cusp (A singular surface of least area)
 Let $f(t) = (t^2, t^3)$ for $t \in \mathbb{C}$, and let $T = f_\# [\![ \{|t| \le \sigma\} ]\!]$ in $\mathbb{C}^2$. The image lies on the curve $w^2 = z^3$, see @fig:fefl-cusp. The map is injective, because $t = \frac wz$ for $z \ne 0$. For $t \ne 0$ its differential is complex linear with the image $\mathbb{C} \cdot (2t, 3t^2)$. So $T$ is integral with multiplicity $1$, and by @cor:fefl-complex it is mass-minimizing.
@@ -76,7 +76,7 @@ Since $|f(t)|^2 = |t|^4 + |t|^6$, the part in the ball of radius $r$ belongs to 
 The surface $w^2 = z^3$ near $0$. (a) The two real parts of $w$ over the circle $|z| = r$, against the angle of $z$. One curve closes only after two turns. (b) The area in the ball of radius $r$, divided by $\pi r^2$. For $r \to 0$ it tends to $2$.
 :::
 
-How bad can the singular points be? Let $T$ be mass-minimizing of dimension $m$ in $\mathbb{R}^n$ with $n - m \ge 2$. Almgren proved that the points of $\operatorname{supp} T \setminus \operatorname{supp} \partial T$ near which the support is no smooth surface form a set of dimension at most $m - 2$ [@almgren2000]. De Lellis and Spadaro gave a shorter proof [@delellisspadaro2014; @delellisspadaro2016; @delellisspadaro2016a]. We only state this theorem. @ex:fefl-cusp shows that the number $m - 2$ cannot be improved for $m = 2$.
+How bad can the singular points be? Let $T$ be mass-minimizing of dimension $m \ge 2$ in $\mathbb{R}^n$ with $n - m \ge 2$. Almgren proved that the points of $\operatorname{supp} T \setminus \operatorname{supp} \partial T$ near which the support is no smooth surface form a set of dimension at most $m - 2$ [@almgren2000]. De Lellis and Spadaro gave a shorter proof [@delellisspadaro2014; @delellisspadaro2016; @delellisspadaro2016a]. We only state this theorem. @ex:fefl-cusp shows that the number $m - 2$ cannot be improved for $m = 2$.
 
 ::: check chk:fefl-calibrations
 1. Is $\phi = 2 \, dx^1 \wedge dx^2$ a calibration on $\mathbb{R}^3$? Is $\phi = \cos(x_1) \, dx^1 \wedge dx^2$ one?

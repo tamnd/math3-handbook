@@ -9,7 +9,7 @@ title: Summary
 - Weak limits of integral currents with bounded masses are integral (@thm:fefl-closure). A rectifiable current whose boundary has finite mass is integral (@thm:fefl-boundary-rectifiability).
 - Bounded sequences of integral currents in a ball have convergent subsequences (@thm:fefl-compactness). So each integral cycle has a filling of least mass (@thm:fefl-plateau).
 - A closed form with comass at most $1$ that is equal to the area on $T$ proves that $T$ has least mass (@prop:fefl-calibration). Complex surfaces are calibrated by $\frac{1}{p!} \Omega^p$ (@thm:fefl-wirtinger).
-- On a grid in codimension $1$ the least mass is a linear program with whole solutions (@prop:fefl-grid, @alg:fefl-lp).
+- On a grid in codimension $1$ the least mass is a linear program that has a whole solution (@prop:fefl-grid, @alg:fefl-lp).
 
 ## Symbols
 

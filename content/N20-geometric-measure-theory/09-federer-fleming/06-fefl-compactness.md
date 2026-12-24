@@ -59,10 +59,10 @@ By @prop:hcov-polar and @cor:hcov-lebesgue-points, for $|\mu|$-almost every $x$
 $$ \lim_{r \to 0} \Big| \frac{\mu( \overline{B}(x, r) )}{|\mu|( \overline{B}(x, r) )} \Big| = 1 . $$ {#eq:fefl-polar-limit}
 Let $x$ be such a point, and suppose that $\mu(\{x\}) = 0$. Then $\mu(\overline{B}(x, r)) \to 0$ for $r \to 0$. A whole number of absolute value less than $1$ is $0$, so $\mu(\overline{B}(x, r)) = 0$ for small $r$. This contradicts @eq:fefl-polar-limit. So $|\mu|$-almost every point has $|\mu(\{x\})| \ge 1$. There are at most $|\mu|(\mathbb{R}^n)$ such points, and $\mu$ is a finite sum of points with whole multiplicities.
 
-*Dimension $m \ge 2$.* The current $\partial T$ is normal, of dimension $m - 1 \ge 1$. Let $\pi$ be the projection to the coordinates of a multi-index $J$ with $m - 1$ entries. By @lem:fefl-iterated, for almost every $y$ there is a normal rectifiable current $S_y$ of dimension $1$ with $\partial S_y = \pm (\partial T)_y$. By the first case $(\partial T)_y$ is a finite sum of points with whole multiplicities. This holds for each $J$, and @thm:fefl-rectifiable-slices shows that $\partial T$ is rectifiable.
+*Dimension $m \ge 2$.* The current $\partial T$ is normal, of dimension $m - 1 \ge 1$. Let $\pi$ be the projection to the coordinates of a multi-index $J$ with $m - 1$ entries. By @lem:fefl-iterated, for almost every $y_1$, then for almost every $y_2$, and so on, there is a normal rectifiable current $S_y$ of dimension $1$ with $\partial S_y = \pm (\partial T)_y$. By the first case $(\partial T)_y$ is a finite sum of points with whole multiplicities. Let $B$ be a closed ball that contains $\operatorname{supp} T$. By @lem:fefl-point-sums the sums of this kind on $B$ with mass at most $N$ form a weakly closed set. So the set of the $y$ for which $(\partial T)_y$ is such a sum for some $N$ is Borel up to a null set. By Fubini's theorem it contains almost every $y$. This holds for each $J$, and @thm:fefl-rectifiable-slices shows that $\partial T$ is rectifiable.
 :::
 
-For example, a bounded set $E \subset \mathbb{R}^n$ of finite perimeter gives the rectifiable current $[\![E]\!]$ with $\mathbf{M}(\partial [\![E]\!]) = P(E) < \infty$. So its boundary is rectifiable. De Giorgi proved this first, in codimension $0$.
+For example, a bounded set $E \subset \mathbb{R}^n$ of finite perimeter gives the rectifiable current $[\![E]\!]$ with $\mathbf{M}(\partial [\![E]\!]) = P(E) < \infty$. So its boundary is rectifiable. De Giorgi proved this first, for sets of finite perimeter.
 
 ## The compactness theorem
 

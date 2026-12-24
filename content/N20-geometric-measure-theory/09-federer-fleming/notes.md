@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Plateau described his experiments with soap films in a book of 1873 [@plateau1873]. Radó and Douglas solved the problem for images of a disc around 1930 [@rado1930; @douglas1931]. In 1960 two answers appeared for all dimensions and all topological types: Reifenberg used sets [@reifenberg1960], and Federer and Fleming used integral currents [@federerfleming1960]. Their first proof of compactness needed the structure theorem for sets of finite Hausdorff measure. White removed it in 1989 [@white1989]. Later he found that a flat chain of finite mass is rectifiable for exactly those groups of multiplicities that contain no path of finite length [@white1999]. Ambrosio and Kirchheim proved closure and compactness in metric spaces [@ambrosiokirchheim2000a].
+Plateau described his experiments with soap films in a book of 1873 [@plateau1873]. Radó and Douglas solved the problem for images of a disc around 1930 [@rado1930; @douglas1931]. In 1960 two answers appeared for all dimensions and all topological types: Reifenberg used sets [@reifenberg1960], and Federer and Fleming used integral currents [@federerfleming1960]. Their first proof of compactness needed the structure theorem for sets of finite Hausdorff measure. White removed it in 1989 [@white1989]. Later he found that a flat chain of finite mass is rectifiable for exactly those groups of multiplicities that contain no nonconstant path of finite length [@white1999]. Ambrosio and Kirchheim proved closure and compactness in metric spaces [@ambrosiokirchheim2000a].
 
-Federer used the inequality of Wirtinger for complex surfaces [@federer1965]. Harvey and Lawson made calibrations a subject of its own in 1982 [@harveylawson1982].
+Federer proved in 1965 that complex surfaces have least mass, also in Kähler manifolds [@federer1965]. Harvey and Lawson made calibrations a subject of its own in 1982 [@harveylawson1982].
 
 ## Where it goes
 
