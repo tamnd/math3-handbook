@@ -26,7 +26,7 @@ $$ a - b = \frac{1}{|G|}\sum_{g \in G}\bigl(\chi_{S^2 V}(g) - \chi_{\Lambda^2 V}
 By @prop:fsi-form-type, the pair $(a, b)$ is $(0, 0)$, $(1, 0)$ or $(0, 1)$. By @prop:fsi-self-dual it is $(0, 0)$ exactly when $\chi$ has complex type. By @thm:fsi-real-realizable it is $(1, 0)$ for real type and $(0, 1)$ for quaternionic type.
 :::
 
-@fig:fsi-types puts the three cases side by side. A representation of quaternionic type is a module over $\mathbb{H}$, so its degree is even (@exr:fsi-quaternionic-even). So a real valued character of odd degree has real type.
+@fig:fsi-types puts the three cases side by side. A representation of quaternionic type is a module over $\mathbb{H}$, so its degree is even (@exr:fsi-quaternionic-even). So a real valued irreducible character of odd degree has real type.
 
 ::: figure fig:fsi-types {fig=a8-fsi-types width=0.95}
 The three types, with examples from $D_4$, $C_3$ and $Q_8$. Real: $\nu = 1$ and a symmetric form. Complex: $\nu = 0$ and no form. Quaternionic: $\nu = -1$, an alternating form and an action of $\mathbb{H}$.
@@ -58,9 +58,9 @@ The values are exact numbers of $\mathbb{Q}(\zeta_e)$, as in @alg:ctab-dixon. Th
 
 For $S_3$ the classes of $1$, $(1\ 2)$ and $(1\ 2\ 3)$ have the sizes $1$, $3$, $2$, and the squares lie in the classes of $1$, $1$ and $(1\ 2\ 3)$. So
 $$ \nu(\chi) = \tfrac{1}{6}\bigl(4\chi(1) + 2\chi((1\ 2\ 3))\bigr) , $$
-which is $1$ for each of the three characters. For $D_4$ the squares of $1$, $r^2$, $r$, $s$, $rs$ are $1$, $1$, $r^2$, $1$, $1$. So $\nu(\chi) = \frac{1}{8}(6\chi(1) + 2\chi(r^2))$, and every character of $D_4$ has $\nu = 1$. For $Q_8$ the squares of $1$, $-1$, $i$, $j$, $k$ are $1$, $1$, $-1$, $-1$, $-1$. So $\nu(\chi) = \frac{1}{8}(2\chi(1) + 6\chi(-1))$. This is $1$ for the four linear characters and $\frac{1}{8}(4 - 12) = -1$ for $\psi$.
+which is $1$ for each of the three irreducible characters. For $D_4$ the squares of $1$, $r^2$, $r$, $s$, $rs$ are $1$, $1$, $r^2$, $1$, $1$. So $\nu(\chi) = \frac{1}{8}(6\chi(1) + 2\chi(r^2))$, and every irreducible character of $D_4$ has $\nu = 1$. For $Q_8$ the squares of $1$, $-1$, $i$, $j$, $k$ are $1$, $1$, $-1$, $-1$, $-1$. So $\nu(\chi) = \frac{1}{8}(2\chi(1) + 6\chi(-1))$. This is $1$ for the four linear characters and $\frac{1}{8}(4 - 12) = -1$ for $\psi$.
 
-For $A_4$ (@sec:ctab-small), $(1\ 2)(3\ 4)$ has the square $1$, and $(1\ 2\ 3)$ has the square $(1\ 3\ 2)$. So $\nu(\chi) = \frac{1}{12}(4\chi(1) + 4\chi((1\ 2\ 3)) + 4\chi((1\ 3\ 2)))$. This gives $1$, $0$, $0$, $1$ for the characters $1$, $\chi_2$, $\chi_3$ and $\psi$, since $1 + \omega + \omega^2 = 0$. For $A_5$ every character has $\nu = 1$ (@exr:fsi-a5). @fig:fsi-indicator-tables shows the five tables with the column $\nu$.
+For $A_4$ (@sec:ctab-small), $(1\ 2)(3\ 4)$ has the square $1$, and $(1\ 2\ 3)$ has the square $(1\ 3\ 2)$. So $\nu(\chi) = \frac{1}{12}(4\chi(1) + 4\chi((1\ 2\ 3)) + 4\chi((1\ 3\ 2)))$. This gives $1$, $0$, $0$, $1$ for the characters $1$, $\chi_2$, $\chi_3$ and $\psi$, since $1 + \omega + \omega^2 = 0$. For $A_5$ every irreducible character has $\nu = 1$ (@exr:fsi-a5). @fig:fsi-indicator-tables shows the five tables with the column $\nu$.
 
 ::: figure fig:fsi-indicator-tables {fig=a8-fsi-indicator-tables width=0.95}
 The tables of $S_3$, $D_4$, $Q_8$, $A_4$ and $A_5$, with the squaring map under the classes and $\nu$ on the right. Here $\varphi = (1 + \sqrt 5)/2$ and $\varphi' = 1 - \varphi$.

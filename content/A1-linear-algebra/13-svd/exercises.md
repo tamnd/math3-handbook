@@ -121,7 +121,7 @@ Let $A$ be square with a real eigenvalue $\lambda$.
 The function `Randomized(a, k, p, q, rng)` of the Go package estimates the $k$ largest singular values. It multiplies $A$ by an $n \times (k + p)$ matrix $\Omega$ of random numbers, makes the columns of $Y = A\Omega$ orthonormal, and returns the singular values of the small matrix $Q^{\mathsf T}A$.
 
 1. Run it on the test picture with $k = 20$, $p = 10$ and $q = 0, 1, 2$ power steps, and compare with `SVD`. The test `TestRandomized` prints the worst relative error.
-2. A power step replaces $A$ by $(AA^{\mathsf T})^qA$. What are the singular values of this matrix? Explain with them why the error falls with $q$.
+2. The $q$ power steps replace $A$ by $(AA^{\mathsf T})^qA$. What are the singular values of this matrix? Explain with them why the error falls with $q$.
 3. Count the multiplications of one run against those of one sweep of @alg:svd-jacobi for an $m \times n$ matrix.
 :::
 

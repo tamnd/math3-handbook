@@ -10,7 +10,7 @@ One object in three forms. Left: a triangulation of a hexagon with the corners 0
 
 A bijection proves that two sets have the same size, and it often explains why. In an olympiad problem the bijection is rarely given. You have to find it, and the search has a few standard moves. Cut an object at a natural place, as the first return of a path. Rotate it and pick the one good rotation. Pair objects of opposite sign, so that the pairs cancel. Or send many objects to one, and count how many go to each.
 
-Section 1 recalls the bijective proof and solves the lamps of IMO 2008 with a map that is $2^{k-n}$ to 1. Section 2 links the Catalan families directly and proves the cycle lemma, which counts the good rotations of a sequence. Section 3 turns alternating sums into counts with involutions, and gives two proofs about derangements. Section 4 proves Glaisher's theorem on partitions and Franklin's proof of Euler's pentagonal theorem. Section 5 uses maps that are not one to one: an injection for the permutations of IMO 1989, and a shift for the subsets of IMO 1995.
+Section 1 recalls the bijective proof and solves the lamps of IMO 2008 with a map that is $2^{k-n}$ to 1. Section 2 links the Catalan families directly and proves the cycle lemma, which counts the good rotations of a sequence. Section 3 turns alternating sums into counts with involutions, and gives two proofs about derangements. Section 4 proves Glaisher's theorem on partitions and Franklin's proof of Euler's pentagonal theorem. Section 5 uses maps that are not bijections: an injection for the permutations of IMO 1989, and a shift for the subsets of IMO 1995.
 
 ## Goals
 

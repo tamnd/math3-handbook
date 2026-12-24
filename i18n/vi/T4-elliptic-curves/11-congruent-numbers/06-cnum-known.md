@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/T4-elliptic-curves/11-congruent-numbers/06-cnum-known.md
-source_hash: "e306512b"
+source_hash: "c02a8793"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Với mọi số nguyên $k \geq 0$ và mỗi lớp thặng dư 5, 6 và 7 theo 
 
 ## Các số không là số đồng dư
 
-Với $n \equiv 1, 2, 3 \pmod 8$, số gốc bằng $+1$, và hạng chẵn nếu Ш hữu hạn. Khi đó $n$ là số đồng dư đúng khi hạng ít nhất là 2. Giả thuyết Birch và Swinnerton-Dyer, cùng với @thm:cnum-tunnell, dự đoán rằng phần lớn các $n$ này không là số đồng dư. Những gì đã được chứng minh thì yếu hơn.
+Với $n \equiv 1, 2, 3 \pmod 8$, số gốc bằng $+1$, và hạng chẵn nếu Ш hữu hạn. Khi đó $n$ là số đồng dư đúng khi hạng ít nhất là 2. Giả thuyết Birch và Swinnerton-Dyer, cùng với @thm:cnum-tunnell, dự đoán rằng phần lớn các $n$ này không là số đồng dư. Những gì đã được chứng minh thì yếu hơn. Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố rằng với mọi đường cong eliptic trên $\mathbb{Q}$, trong các dạng xoắn bậc hai của nó, hạng giải tích 0 và 1 đều có mật độ $\frac12$ [@openai2026p]. Điều này sẽ cho dự đoán trên. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 Heath-Brown nghiên cứu hạng Selmer $s$ của Chương 5 theo trung bình trên các $n$ không có ước chính phương [@heathbrown1993; @heathbrown1994]. Ông chứng minh rằng trung bình của $2^s$ trên các $n \leq X$ không có ước chính phương với $n \equiv 1 \pmod 8$ dần tới 3 khi $X$ tăng, và điều tương tự với $n \equiv 3 \pmod 8$. Ta trích dẫn kết quả này.
 

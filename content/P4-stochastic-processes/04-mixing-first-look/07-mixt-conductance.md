@@ -115,7 +115,7 @@ $$ t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil \frac{2}{\Phi_*^2} \log \frac{1}
 Each side of the inequality is of the right order for some chains.
 
 - The lazy walk on $\{0, 1\}^n$ has $\gamma = \frac1n$. Half of the cube, the set $x_1 = 0$, has $\Phi(A) = \frac{1}{2n}$, and the theorem says $\Phi_* \ge \frac \gamma2 = \frac{1}{2n}$. So $\gamma = 2 \Phi_*$.
-- The lazy walk on the cycle with an even number $n$ of states has $\Phi_* = \frac1n$. At least two edges leave each proper subset, each with the flow $\frac{1}{4n}$, and half of the cycle has exactly two. The gap is at most $\frac{\pi^2}{n^2}$, of the order of $\Phi_*^2$ and not of $\Phi_*$.
+- The lazy walk on the cycle with an even number $n$ of states has $\Phi_* = \frac1n$. At least two edges leave each nonempty proper subset, each with the flow $\frac{1}{4n}$, and half of the cycle has exactly two. The gap is at most $\frac{\pi^2}{n^2}$, of the order of $\Phi_*^2$ and not of $\Phi_*$.
 - The two cliques of @ex:mixt-dumbbell have $\gamma \approx 0.0144$, between $\frac12 \Phi_*^2 \approx 3.85 \cdot 10^{-5}$ and $2 \Phi_* \approx 0.0175$.
 
 ## A sampler that gets stuck

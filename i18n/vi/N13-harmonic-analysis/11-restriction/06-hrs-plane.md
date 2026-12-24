@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp mặt phẳng"
 source: content/N13-harmonic-analysis/11-restriction/06-hrs-plane.md
-source_hash: "e02fd093"
+source_hash: "08264ad1"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ rb = \frac{2r}{3 - r} = \frac{p'}{p' - 3} = q' . $$
 Tóm lại $\lVert Eg \rVert_{p'}^2 \le C \lVert g \rVert_{q'}^2$, và đây chính là @eq:hrs-plane-dual.
 :::
 
-Độ cong xuất hiện ở đâu? Nhờ độ cong, định thức Jacobi không nhỏ hơn một bội dương của khoảng cách giữa hai điểm. Với một đường thẳng $J = 0$, và mọi tổng nằm trên một đường thẳng. Trong $\mathbb{R}^3$ các cặp điểm của một mặt có bốn tham số, và mỗi tổng ứng với cả một đường cong gồm các cặp. Khi đó bình phương cho ít thông tin hơn, và bài toán ở đó vẫn chưa được giải quyết.
+Độ cong xuất hiện ở đâu? Nhờ độ cong, định thức Jacobi không nhỏ hơn một bội dương của khoảng cách giữa hai điểm. Với một đường thẳng $J = 0$, và mọi tổng nằm trên một đường thẳng. Trong $\mathbb{R}^3$ các cặp điểm của một mặt có bốn tham số, và mỗi tổng ứng với cả một đường cong gồm các cặp. Khi đó bình phương cho ít thông tin hơn, và chứng minh này không giải được bài toán ở đó.
 
 ::: check chk:hrs-plane
 1. Giá trị $q$ lớn nhất trong @thm:hrs-plane với $p = \frac54$ là bao nhiêu?

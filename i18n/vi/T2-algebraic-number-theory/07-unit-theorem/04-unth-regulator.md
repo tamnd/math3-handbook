@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử khả nghịch cơ bản và số điều chỉnh"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "62b608d1"
+source_hash: "10ab5157"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cho $r \geq 1$, cho $\varepsilon_1, \dots, \varepsilon_r$ là các phần tử k
 ::: lean prop:unth-regulator
 :::
 
-Chứng minh là @exr:unth-regulator. Phần 1 chỉ dùng việc các hàng có tổng bằng $0$. @fig:unth-regulator cho thấy phần 2.
+Chứng minh là @exr:unth-regulator. Phần 1 chỉ dùng việc các phần tử của mỗi hàng có tổng bằng $0$. @fig:unth-regulator cho thấy phần 2.
 
 ::: definition def:unth-regulator (Số điều chỉnh)
 Ta gọi **số điều chỉnh của một trường số** $K$, viết là $R_K$, là số của phần 2 của @prop:unth-regulator đối với một hệ phần tử khả nghịch cơ bản. Với $r = 0$ ta đặt $R_K = 1$.

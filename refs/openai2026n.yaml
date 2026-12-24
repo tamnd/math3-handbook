@@ -1,0 +1,11 @@
+key: openai2026n
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Uniform exclusion of Landau-Siegel zeros
+series: Preprint of October 1, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf
+open: true
+note: Claims an absolute constant c > 0 such that each real zero beta of a real primitive character modulo q satisfies (1 - beta) log q >= c. Not refereed.

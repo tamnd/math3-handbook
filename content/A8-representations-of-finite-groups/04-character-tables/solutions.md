@@ -121,7 +121,7 @@ For $C_2 \times S_3$ the degrees are $1, 1, 2$ twice, that is $1, 1, 1, 1, 2, 2$
 :::
 
 ::: solution exr:ctab-gl2f3-compute
-The test file builds the group from `groups.Book()`, and `characters.ClassesOf` computes its classes. Order the classes as $1$; $8$ of order $3$; $12$ of order $2$; $6$ of order $8$; $6$ of order $4$; $6$ more of order $8$; $8$ of order $6$; and $-I$. `Table` returns these rows, here reordered to put the five lifts first,, and `Check` passes.
+The test file builds the group from `groups.Book()`, and `characters.ClassesOf` computes its classes. Order the classes as $1$; $8$ of order $3$; $12$ of order $2$; $6$ of order $8$; $6$ of order $4$; $6$ more of order $8$; $8$ of order $6$; and $-I$. `Table` returns these rows, here reordered to put the five lifts first, and `Check` passes.
 
 | | $1$ | $3$ | $2$ | $8$ | $4$ | $8'$ | $6$ | $-I$ |
 |---|---|---|---|---|---|---|---|---|
@@ -179,7 +179,7 @@ Multiply by $\chi(1)\overline{\chi(g)}$ and sum over $\chi$. By @thm:ctab-column
 1. In the basis $1, r^2, r, s, rs$ of the classes,
 $$ M_r = \begin{pmatrix} 0 & 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 & 0 \\ 2 & 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 2 \\ 0 & 0 & 0 & 2 & 0 \end{pmatrix}, \qquad M_s = \begin{pmatrix} 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 & 2 \\ 2 & 2 & 0 & 0 & 0 \\ 0 & 0 & 2 & 0 & 0 \end{pmatrix} . $$
 For example, the row of $r$ in $M_r$ says $z_rz_r = 2z_1 + 2z_{r^2}$, since $r^2 = (r^3)^2$ and $rr^3 = r^3r = 1$.
-2. The vectors $w = (1, 1, 2\alpha, 2\beta, 2\alpha\beta)$ with $\alpha, \beta = \pm 1$ and $w = (1, -1, 0, 0, 0)$ satisfy $M_rw = w_3w$ and $M_sw = w_4w$, as a direct check shows. They are independent, so they are all the eigenvectors, and $M_r$ has the eigenvalues $2\alpha$, which are $2, 2, -2, -2$, and $0$.
+2. The vectors $w = (1, 1, 2\alpha, 2\beta, 2\alpha\beta)$ with $\alpha, \beta = \pm 1$ and $w = (1, -1, 0, 0, 0)$ satisfy $M_rw = w_3w$ and $M_sw = w_4w$, as a direct check shows. They are independent, so they form a basis of common eigenvectors, and $M_r$ has the eigenvalues $2\alpha$, which are $2, 2, -2, -2$, and $0$.
 3. On the eigenspace of $M_r$ for $2$, $M_s$ has the eigenvalues $2\beta = \pm 2$, and the same holds for $-2$. So $M_r$ and $M_s$ together give five lines. The rule $\chi(g_k) = \chi(1)w_k/|C_k|$ with sizes $1, 1, 2, 2, 2$ gives the four rows $1, 1, \alpha, \beta, \alpha\beta$ with $\chi(1) = 1$. The last vector has $s = 1 + 1 = 2$, so $\chi(1)^2 = 4$, and the row is $2, -2, 0, 0, 0$.
 4. On $w^\chi$ the matrix $M_c = \sum_i c_iM_i$ has the eigenvalue $\sum_i c_iw^\chi_i$. For $\chi \ne \chi'$ the vectors $w^\chi$ and $w^{\chi'}$ differ, so $c \mapsto \sum_i c_i(w^\chi_i - w^{\chi'}_i)$ is a nonzero linear form. Its kernel is a hyperplane. Finitely many hyperplanes do not cover $\mathbb{C}^r$, so some $c$ lies in none of them. Then the $r$ eigenvalues differ.
 :::

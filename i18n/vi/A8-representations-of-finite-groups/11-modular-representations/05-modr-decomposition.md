@@ -1,7 +1,7 @@
 ---
 title: "Ma trận phân tích"
 source: content/A8-representations-of-finite-groups/11-modular-representations/05-modr-decomposition.md
-source_hash: "042cf04d"
+source_hash: "511ac526"
 translator: agent
 reviewed_by: ""
 ---

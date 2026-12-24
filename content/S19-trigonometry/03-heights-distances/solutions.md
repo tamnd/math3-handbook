@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:hgt-two-angles
 1. By @eq:hgt-two-angles, $h = \frac{50 \tan 20^\circ \tan 35^\circ}{\tan 35^\circ - \tan 20^\circ} \approx 37.90$ m.
-2. In the triangle $AFT$, $AF = \frac{h}{\tan \alpha}$. With @eq:hgt-two-angles this is $AF = \frac{d \tan \beta}{\tan \beta - \tan \alpha}$.
+2. In the triangle $AFP$, $AF = \frac{h}{\tan \alpha}$. With @eq:hgt-two-angles this is $AF = \frac{d \tan \beta}{\tan \beta - \tan \alpha}$.
 3. Let $x$ be the distance and $c$ the height of the column. Then $c = x \tan 45^\circ = x$ and $c + 3 = x \tan 50^\circ$. Subtract: $3 = x(\tan 50^\circ - \tan 45^\circ)$, so $x = \frac{3}{\tan 50^\circ - 1} \approx 15.65$ m.
 :::
 

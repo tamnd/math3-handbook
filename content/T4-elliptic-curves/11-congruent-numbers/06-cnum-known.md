@@ -59,7 +59,7 @@ This is [@tian2014, Theorem 1.1]. The case $k = 0$ is @prop:cnum-heegner, and th
 
 ## Numbers that are not congruent
 
-For $n \equiv 1, 2, 3 \pmod 8$ the root number is $+1$, and the rank is even if Ш is finite. Then $n$ is congruent exactly when the rank is at least 2. The conjecture of Birch and Swinnerton-Dyer, with @thm:cnum-tunnell, predicts that most of these $n$ are not congruent. What is proved is weaker.
+For $n \equiv 1, 2, 3 \pmod 8$ the root number is $+1$, and the rank is even if Ш is finite. Then $n$ is congruent exactly when the rank is at least 2. The conjecture of Birch and Swinnerton-Dyer, with @thm:cnum-tunnell, predicts that most of these $n$ are not congruent. What is proved is weaker. A preprint of OpenAI, dated October 7, 2026, claims that for every elliptic curve over $\mathbb{Q}$ the analytic ranks 0 and 1 each have density $\frac12$ among its quadratic twists [@openai2026p]. This would give the prediction. The preprint is not refereed at the time of writing, and this chapter does not use it.
 
 Heath-Brown studied the Selmer rank $s$ of Chapter 5 on average over squarefree $n$ [@heathbrown1993; @heathbrown1994]. He proved that the average of $2^s$ over the squarefree $n \leq X$ with $n \equiv 1 \pmod 8$ tends to 3 as $X$ grows, and the same for $n \equiv 3 \pmod 8$. We cite this.
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/02-primitive-roots/summary.md
-source_hash: "3d32619b"
+source_hash: "34c6b7f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Căn nguyên thủy modulo $n$ tồn tại khi và chỉ khi $n$ là 2, 4, $p^k$ hoặc $2p^k$ với $p$ là một số nguyên tố lẻ (@thm:ord-which-n). Một căn modulo $p$ nâng lên được modulo $p^2$ trừ những trường hợp hiếm, và sau đó lên mọi $p^k$ (@prop:ord-lift-prime-power). Modulo $2^k$ với $k \geq 3$, mọi phần tử khả nghịch đều có dạng $\pm 5^j$ (@prop:ord-two-power).
 - Chỉ số $\operatorname{ind}_g(a)$ biến tích thành tổng modulo $p - 1$ (@prop:ord-index-rules). Nhờ nó, $x^k \equiv a$ giải được khi và chỉ khi $a^{(p-1)/d} \equiv 1$ với $d = \gcd(k, p - 1)$, và khi đó có $d$ nghiệm (@thm:ord-power-residue). Phương pháp bước nhỏ bước lớn tìm một chỉ số trong khoảng $\sqrt p$ bước (@alg:ord-bsgs), và phép trao đổi khóa Diffie-Hellman dựa vào chi phí tính chỉ số.
 - Hàm Carmichael $\lambda_C(n)$ là cấp lớn nhất của một phần tử khả nghịch, bằng bội chung nhỏ nhất của các giá trị trên các lũy thừa nguyên tố của $n$ (@prop:ord-carmichael-formula). Nó chia hết $\varphi(n)$, và $a^{\lambda_C(n)} \equiv 1$ với mọi phần tử khả nghịch.
-- Với $\gcd(n, 10) = 1$, chu kỳ thập phân của $1/n$ là $\operatorname{ord}_n(10)$ (@prop:ord-decimal-period). Giả thuyết Artin nói rằng mọi $a$ khác $-1$ và khác các số chính phương là căn nguyên thủy modulo vô hạn số nguyên tố; giả thuyết này vẫn còn mở.
+- Với $\gcd(n, 10) = 1$, chu kỳ thập phân của $1/n$ là $\operatorname{ord}_n(10)$ (@prop:ord-decimal-period). Giả thuyết Artin nói rằng mọi $a$ khác $-1$ và khác các số chính phương là căn nguyên thủy modulo vô hạn số nguyên tố; tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt.
 
 ## Ký hiệu
 

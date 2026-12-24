@@ -58,7 +58,7 @@ For the bounds write $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Since $(2k - 1)(
 Stirling's formula gives $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). So the walk is still away from $0$ after $2n$ steps with the probability about $1/\sqrt{\pi n}$. Half of the excursions are back by the time $2$, but about one in $56$ is still away after $2000$ steps.
 
 ::: figure fig:cmc-return-tail {fig=p4-cmc-return-tail width=1.0}
-The tail $\mathbb{P}_0(\tau_0^+ > 2n)$ of the return time of the simple random walk, on log scales. The line is the exact value $\binom{2n}{n} 4^{-n}$, which runs parallel to $1/\sqrt{\pi n}$ with the slope $-\frac12$. The dots are the fractions of $10^5$ excursions from numpy seed $6$ that last longer than $2n$.
+The tail $\mathbb{P}_0(\tau_0^+ > 2n)$ of the return time of the simple random walk, on log scales. The line is the exact value $\binom{2n}{n} 4^{-n}$, which for large $n$ approaches $1/\sqrt{\pi n}$, a line with the slope $-\frac12$. The dots are the fractions of $10^5$ excursions from numpy seed $6$ that last longer than $2n$.
 :::
 
 ## Birth and death chains

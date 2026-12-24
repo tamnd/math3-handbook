@@ -6,7 +6,7 @@ In this chapter a compact group is a compact [[metric-space|metric space]] $G$ w
 
 - A compact Lie group is a compact group, because by Whitney's theorem it is a submanifold of some $\mathbb{R}^N$ and takes its distance from there (@prop:pou-compact-embedding).
 - A closed subgroup of a compact group is a compact group.
-- The product of countably many circles, with the metric $\sum_i 2^{-i}|z_i - w_i|$, and the $p$-adic integers $\mathbb{Z}_p$ are compact groups, and they are not Lie groups (@ex:gexp-small-subgroups).
+- The product of countably infinitely many circles, with the metric $\sum_i 2^{-i}|z_i - w_i|$, and the $p$-adic integers $\mathbb{Z}_p$ are compact groups, and they are not Lie groups (@ex:gexp-small-subgroups).
 
 Such a group has a left Haar measure. For a Lie group this is @thm:lhaa-haar. For the other compact groups we take existence and uniqueness from @thm:rmk-haar, which N6 states without proof. We scale the measure to the total mass $1$, call it $\mu_G$, and write $dg$ for it. So $\int_G f \, dg$ is the mean of $f$. Finitely many translates of a nonempty open set cover $G$, so such a set has a positive measure.
 
@@ -14,7 +14,7 @@ This measure does not change under $g \mapsto ga$ or $g \mapsto g^{-1}$. For $a 
 
 A representation of $G$ on $V$ is a continuous homomorphism $\rho \colon G \to GL(V)$, as in @def:sutw-representation. Here $V$ is a complex vector space of finite dimension $d_V > 0$. We write $gv$ for $\rho(g)v$. A linear map $S \colon V \to V'$ between two representations is a $G$-map if $S(gv) = gS(v)$, and $V \cong V'$ means that there is a bijective $G$-map. The mean of a scalar product over $G$ is an invariant scalar product, by the proof of @thm:lhaa-averaging, which uses only $\mu_G$. So we always choose an invariant [[inner-product|scalar product]] on $V$, linear in the second place. As in @cor:lhaa-complete-reducibility, $V$ is an orthogonal sum of irreducible representations.
 
-We need [[schur-lemma|Schur's lemma]], with the proof of @prop:sutw-schur. Let $V$ and $V'$ be irreducible, and let $S \colon V \to V'$ be a $G$-map. Kernel and image of $S$ are invariant, so $S = 0$ or $S$ is bijective. If $V = V'$, then $S$ has an eigenvalue $c$. The map $S - cI$ is a $G$-map with a kernel, so $S = cI$.
+We need [[schur-lemma|Schur's lemma]], with the proof of @prop:sutw-schur. Let $V$ and $V'$ be irreducible, and let $S \colon V \to V'$ be a $G$-map. Kernel and image of $S$ are invariant, so $S = 0$ or $S$ is bijective. If $V = V'$, then $S$ has an eigenvalue $c$. The map $S - cI$ is a $G$-map with a kernel $\ne \{0\}$, so $S = cI$.
 
 ## Entries as functions
 

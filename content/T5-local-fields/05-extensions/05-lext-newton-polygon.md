@@ -62,7 +62,7 @@ We show that $g(x) = x^5 + 6x^2 + 12x + 36$ is irreducible over $\mathbb{Q}$.
 - For $p = 2$ the points are $(0, 2)$, $(1, 2)$, $(2, 1)$, $(5, 0)$. The polygon has sides of slope $-\frac12$ and length $2$, and of slope $-\frac13$ and length $3$. Neither side can be cut. So each factor of $g(x)$ over $\mathbb{Q}$ has the degree $2$, $3$ or $5$.
 - For $p = 3$ the points are $(0, 2)$, $(1, 1)$, $(2, 1)$, $(5, 0)$. The polygon has sides of slope $-1$ and length $1$, and of slope $-\frac14$ and length $4$. So each factor over $\mathbb{Q}$ has the degree $1$, $4$ or $5$.
 
-Only the degree $5$ is possible for both primes. Over $\mathbb{Q}_2$ and over $\mathbb{Q}_3$ the polynomial is reducible, by @cor:lext-slopes. So neither prime decides without the other.
+Only the degree $5$ is possible for both primes at once. Over $\mathbb{Q}_2$ and over $\mathbb{Q}_3$ the polynomial is reducible, by @cor:lext-slopes. So neither prime decides without the other.
 :::
 
 ## The residual polynomial

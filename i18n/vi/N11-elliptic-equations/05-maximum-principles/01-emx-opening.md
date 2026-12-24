@@ -1,7 +1,7 @@
 ---
 title: "Khi giá trị lớn nhất nằm trên biên"
 source: content/N11-elliptic-equations/05-maximum-principles/01-emx-opening.md
-source_hash: "cf4b1cf8"
+source_hash: "6ff8bb7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Nếu $c \ge 0$ và $M \ge 0$, thì vế phải không âm. Vậy một toán t�
 ::: example ex:emx-sine (Nhiệt sinh ra nhiệt)
 Trên $U = (0, \pi)$ xét phương trình $-u'' - u = 0$. Hàm $u = \sin x$ là một nghiệm, với $u = 0$ tại hai đầu và giá trị lớn nhất $1$ ở chính giữa. Vậy với $c = -1$, các giá trị biên không chặn được nghiệm. Chúng thậm chí không xác định nghiệm: $s \sin x$ là một nghiệm với mỗi $s \in \mathbb{R}$.
 
-Với $c = +1$, các nghiệm của $-u'' + u = 0$ là các tổ hợp của $e^x$ và $e^{-x}$. Một hàm như vậy với $u'(x_0) = 0$ và $u(x_0) = M > 0$ là $M \cosh(x - x_0)$, và $x_0$ là điểm cực tiểu của nó.
+Với $c = +1$, các nghiệm của $-u'' + u = 0$ là các tổ hợp tuyến tính của $e^x$ và $e^{-x}$. Một hàm như vậy với $u'(x_0) = 0$ và $u(x_0) = M > 0$ là $M \cosh(x - x_0)$, và $x_0$ là điểm cực tiểu của nó.
 :::
 
 Các dấu có ý nghĩa gì? Nhiệt độ ở trạng thái dừng thỏa mãn $-\Delta u + cu = f$. Với $c > 0$, vật thể mất nhiệt ra bên ngoài theo tỉ lệ với $u$: một tấm mỏng trong không khí lạnh. Với $c < 0$, nó sinh nhiệt theo tỉ lệ với $u$: một đống phân ủ, hay một phản ứng hóa học diễn ra nhanh hơn khi ấm. Khi đó sự khuếch tán tới các bức tường phải mang nhiệt đi. Trong một vật thể mỏng, nó làm được, còn trong một vật thể dày thì không. Với $-u'' - \mu u$ trên $(0, 1)$, ngưỡng là $\mu = \pi^2$ (@ex:emx-threshold), và điều này giải thích @fig:emx-opening.

@@ -1,7 +1,7 @@
 ---
 title: Căn nguyên thủy modulo một số nguyên tố
 source: content/T1-elementary-number-theory/02-primitive-roots/03-ord-primitive-p.md
-source_hash: "e52b280d"
+source_hash: "b248c5ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $$
 \begin{array}{c|ccccccccccccc} p & 3 & 5 & 7 & 11 & 13 & 17 & 19 & 23 & 29 & 31 & 37 & 41 & 43 \\ g & 2 & 2 & 3 & 2 & 2 & 3 & 2 & 5 & 2 & 3 & 2 & 6 & 3 \\ \hline p & 47 & 53 & 59 & 61 & 67 & 71 & 73 & 79 & 83 & 89 & 97 & & \\ g & 5 & 2 & 2 & 2 & 2 & 7 & 5 & 3 & 2 & 3 & 5 & & \end{array}
 $$
 
-@fig:ord-least-root vẽ căn nguyên thủy nhỏ nhất của mọi số nguyên tố nhỏ hơn 1000. Nó thường nhỏ, và giá trị lớn nhất trong khoảng này là 21, với $p = 409$. Chưa biết công thức nào cho nó, và chưa ai chứng minh được rằng nó nhỏ hơn một lũy thừa cố định của $\log p$ với mọi $p$.
+@fig:ord-least-root vẽ căn nguyên thủy nhỏ nhất của mọi số nguyên tố nhỏ hơn 1000. Nó thường nhỏ, và giá trị lớn nhất trong khoảng này là 21, với $p = 409$. Chưa biết công thức nào cho nó, và tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt rằng nó nhỏ hơn một lũy thừa cố định của $\log p$ với mọi $p$.
 
 ::: figure fig:ord-least-root {fig=t1-ord-least-root width=0.95}
 Căn nguyên thủy nhỏ nhất $g(p)$ của mỗi số nguyên tố $p < 1000$. Phần lớn các giá trị là 2, 3, 5 hoặc 6. Giá trị lớn nhất là $g(409) = 21$ (màu cam).

@@ -47,6 +47,6 @@ Such a $u$ is not of class $C^2$, so what does it mean that it is a solution? Th
 
 ::: check chk:eks-nonlinear
 1. Which of these are uniformly elliptic on all of $\mathcal{S}$: $F(N) = \operatorname{tr} N$, $F(N) = \operatorname{tr} N + \frac12 \sin(\operatorname{tr} N)$, $F(N) = \det N$?
-2. Compute Pucci's operator for the matrix with the diagonal $(3, -1)$ with $a_0 = 1$ and $a_1 = 5$.
+2. Compute Pucci's operator for the diagonal matrix with the entries $3$ and $-1$ with $a_0 = 1$ and $a_1 = 5$.
 3. Let $F$ satisfy @eq:eks-f-elliptic, and let $u, v \in C^2(U) \cap C(\bar U)$ solve $F(D^2 u) = F(D^2 v)$ in a bounded $U$, with $u = v$ on $\partial U$. Show that $u = v$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/04-complete-dvrs/summary.md
-source_hash: "ea75b250"
+source_hash: "cfa0ef25"
 translator: agent
 reviewed_by: ""
 ---

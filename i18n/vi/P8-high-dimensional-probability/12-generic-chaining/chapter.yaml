@@ -1,0 +1,9 @@
+title: "Phương pháp xâu chuỗi tổng quát và định lý độ đo trội"
+budget: 29
+concepts: [generic-chaining, admissible-sequence, gamma-2-functional, growth-condition, majorizing-measure, majorizing-measure-theorem, matrix-deviation-inequality, bernoulli-process, selector-process]
+figures: [p8-gnc-opening, p8-gnc-sequence, p8-gnc-two-sums, p8-gnc-growth, p8-gnc-cut, p8-gnc-tree, p8-gnc-comparison, p8-gnc-deviation, p8-gnc-ellipsoid]
+sources: [talagrand2021, vershynin2018, fernique1975, talagrand1987, talagrand1996b, talagrand2001, bednorzlatala2014, parkpham2024b, liaw2017, dingleeperes2012, mathlib2026]
+source: content/P8-high-dimensional-probability/12-generic-chaining/chapter.yaml
+source_hash: "d81cd821"
+translator: agent
+reviewed_by: ""

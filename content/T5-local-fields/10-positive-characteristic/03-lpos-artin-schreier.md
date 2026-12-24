@@ -81,7 +81,7 @@ For $K = \mathbb{Q}_p$ and odd $p$ only $m = 1$ is left, and for $K = \mathbb{Q}
 The breaks of the totally ramified cyclic extensions of degree $p$, for $p = 2$, $3$ and $5$. The filled squares are the breaks over $\mathbb{Q}_p$, and the open circles the breaks over $\mathbb{F}_p((t))$. The circles go on without end and leave out the multiples of $p$. The break $2$ for $\mathbb{Q}_2$ is a multiple of $p$.
 :::
 
-The same equations over the global field $F = \mathbb{F}_q(t)$ also behave in a new way. The extension of $F$ by $y^p - y = t$ is unramified at each $P$, because modulo $P$ the polynomial $x^p - x - t$ has the derivative $-1$ and no double root. At $\infty$ the element $t = (1/t)^{-1}$ is reduced, and the break is $1$. So one place is enough for a ramified extension, and with $y^p - y = t^m$ there are infinitely many extensions of degree $p$ that are ramified only at $\infty$. For number fields @thm:ldif-finite excludes this.
+The same equations over the global field $F = \mathbb{F}_q(t)$ also behave in a new way. The extension of $F$ by $y^p - y = t$ is unramified at each $P$, because modulo $P$ the polynomial $x^p - x - t$ has the derivative $-1$ and no double root. At $\infty$ the element $t = (1/t)^{-1}$ is reduced, and the break is $1$. So one place is enough for a ramified extension, and with $y^p - y = t^m$ and $p \nmid m$ there are infinitely many extensions of degree $p$ that are ramified only at $\infty$. For number fields @thm:ldif-finite excludes this.
 
 ::: check chk:lpos-artin-schreier
 1. Bring $t^{-9} + t^{-3} + 2$ over $\mathbb{F}_3((t))$ into its reduced form. What are the break and the exponent of the different?

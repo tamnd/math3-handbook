@@ -1,7 +1,7 @@
 ---
 title: "Không gian Sobolev trên đường tròn"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "de08e7de"
+source_hash: "c36d6562"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Vậy $S_N f$ hội tụ tuyệt đối và đều tới một hàm liên tục 
 :::
 
 ::: proof
-Viết $|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ và áp dụng bất đẳng thức Cauchy-Schwarz cho dãy. Hằng số hữu hạn vì $(1 + n^2)^{-s} \le |n|^{-2s}$ và $2s > 1$. Phần còn lại là @thm:fser-absolute-convergence, và $|g(\theta)| \le \sum |\hat f(n)|$.
+Viết $|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ và áp dụng bất đẳng thức Cauchy-Schwarz cho dãy. Hằng số hữu hạn vì $(1 + n^2)^{-s} \le |n|^{-2s}$ với $n \ne 0$ và $2s > 1$. Phần còn lại là @thm:fser-absolute-convergence, và $|g(\theta)| \le \sum |\hat f(n)|$.
 :::
 
 Với $s = 1$, hằng số là $C_1^2 = \sum_n \frac{1}{1 + n^2}$. Chương 7 tính tổng này.

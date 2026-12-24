@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/solutions.md
-source_hash: "d927d733"
+source_hash: "ea5fcbd3"
 translator: agent
 reviewed_by: ""
 ---

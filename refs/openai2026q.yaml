@@ -1,0 +1,11 @@
+key: openai2026q
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Algebraic independence of odd zeta values
+series: Preprint of December 9, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf
+open: true
+note: Claims that pi, zeta(3), zeta(5), zeta(7) and so on are algebraically independent over Q. Not refereed.

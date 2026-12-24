@@ -44,7 +44,7 @@ Could there be a second solution with the same data that is only smooth? For a n
 Let $L$ be a linear operator of order $m$ with real analytic coefficients on an open set $U \subseteq \mathbb{R}^n$. Let $S \subset U$ be a surface of class $C^\infty$ that is not characteristic at a point $P$. Let $u$ be of class $C^m$ near $P$ with $Lu = 0$, and let $u$ and all its derivatives of order less than $m$ be $0$ on $S$. Then $u = 0$ near $P$. Holmgren proved this in 1901 [@holmgren1901]. Proofs are in [@john1982, Chapter 3] and [@hormander1983, Chapter VIII].
 :::
 
-So Hadamard's problem has at most one solution of class $C^2$. It has the second property of @def:pcl-well-posed, and not the first and the third. For the heat equation Holmgren's theorem says nothing about the line $t = 0$, which is characteristic. Chapter 5 constructs a smooth solution of the heat equation on $\mathbb{R} \times \mathbb{R}$ that is $0$ for $t \le 0$ and is not $0$ for $t > 0$.
+So Hadamard's problem has at most one solution of class $C^2$. It has the second property of @def:pcl-well-posed, and not the first and the third. For the heat equation Holmgren's theorem says nothing about the line $t = 0$, which is characteristic. Chapter 5 constructs a smooth solution of the heat equation on $\mathbb{R} \times \mathbb{R}$ that is $0$ for $t \le 0$ and is not identically $0$ for $t > 0$.
 
 | Problem | Existence | Uniqueness | Continuous dependence |
 | --- | --- | --- | --- |

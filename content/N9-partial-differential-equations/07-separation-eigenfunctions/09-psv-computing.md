@@ -14,7 +14,7 @@ This is $19.577$ for $h = \frac{1}{10}$ and $19.699$ for $h = \frac{1}{20}$, aga
 
 ## Inverse iteration
 
-For the smallest eigenvalue, apply $A^{-1}$ many times. In the coordinates of the eigenvectors each step multiplies the number $k$ by $\frac{1}{\lambda_k^h}$, so the first coordinate wins, as in the heat equation for large $t$.
+For the smallest eigenvalue, apply $A^{-1}$ many times. In the coordinates of the eigenvectors each step multiplies the coordinate number $k$ by $\frac{1}{\lambda_k^h}$, so the first coordinate wins, as in the heat equation for large $t$.
 
 ::: algorithm alg:psv-inverse-iteration (Inverse iteration for the first eigenvalue)
 Input: the grid and the count of steps. Output: approximations of $\lambda_1^h$ and of its eigenvector $u$, with $|u| = 1$.

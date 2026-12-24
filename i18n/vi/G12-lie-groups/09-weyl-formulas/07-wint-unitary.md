@@ -1,7 +1,7 @@
 ---
 title: "Nhóm unita"
 source: content/G12-lie-groups/09-weyl-formulas/07-wint-unitary.md
-source_hash: "9f8f97d0"
+source_hash: "8c84b023"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Cả hai vế liên tục, nên điều này đúng trên cả xuyến của $U(
 Với mọi $z \in U(1)^n$, phần thứ hai của @prop:wint-schur, với $c = z_n$, khi đó cho
 $$ \chi_\lambda(z_1, \dots, z_n) = \sum_\mu z_n^{|\lambda| - |\mu|}\,\chi_\mu(z_1, \dots, z_{n-1}) . $$ {#eq:wint-branch-weight}
 
-Ta lại thu hẹp lên $U(n - 2)$ và cứ thế cho đến $U(1)$, nơi mọi biểu diễn là các đường thẳng.
+Ta lại thu hẹp lên $U(n - 2)$ và cứ thế cho đến $U(1)$, nơi mọi biểu diễn bất khả quy là các đường thẳng.
 
 ::: definition def:wint-gelfand-tsetlin (Mẫu)
 Một **mẫu Gelfand-Tsetlin** có hàng trên cùng $\lambda = (\lambda_1, \dots, \lambda_n)$ là một tam giác các số nguyên có các hàng với độ dài $n, n - 1, \dots, 1$ và có $\lambda$ là hàng thứ nhất, trong đó hai hàng kề nhau bất kỳ thỏa mãn @eq:wint-interlace.

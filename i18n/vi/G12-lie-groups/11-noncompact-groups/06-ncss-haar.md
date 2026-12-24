@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Haar"
 source: content/G12-lie-groups/11-noncompact-groups/06-ncss-haar.md
-source_hash: "64d3f9f7"
+source_hash: "6e7ac846"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \int_G f \, d\mu_G = c\int_K \int_{\mathfrak{a}^+} \int_K f(k_1\exp(H)k_2) \p
 Với $SL(n, \mathbb{R})$, hàm $e^{2\rho(\log a)}$ là tích của các số $a_i/a_j$ với $i < j$. Đây là mật độ của @eq:mahl-kan, ở đó nó được gọi là $\rho(a)$.
 
 ::: proof
-*Phần 1.* Cho $\omega$ là một dạng bất biến trái có bậc cao nhất trên $G$. Theo @eq:lhaa-velocities, mật độ của $|\omega|$ trong các tọa độ nào đó là định thức của các vận tốc trái. Theo @eq:ncss-moved, các vận tốc trái tại $kan$ là $\operatorname{Ad}(an)^{-1}(U + H + \operatorname{Ad}(a)X)$, trong đó $U$ và $H$ là các vận tốc trái trong $K$ và $A$, còn $X$ là một vận tốc phải trong $N$. Vì $G$ đơn modula, $|\det\operatorname{Ad}(an)^{-1}| = 1$ (@prop:lhaa-modular). Ánh xạ $(U, H, X) \mapsto U + H + \operatorname{Ad}(a)X$ cho một thừa số hằng nhân với định thức của $\operatorname{Ad}(a) = e^{\operatorname{ad}\log a}$ trên $\mathfrak{n}$. Định thức này là $e^{2\rho(\log a)}$. Ánh xạ $(k, a, n) \mapsto kan$ là một vi phôi, nên không mất tập nào.
+*Phần 1.* Cho $\omega$ là một dạng bất biến trái có bậc cao nhất trên $G$. Theo @eq:lhaa-velocities, mật độ của $|\omega|$ trong các tọa độ nào đó là định thức của các vận tốc trái. Theo @eq:ncss-moved, các vận tốc trái tại $kan$ là $\operatorname{Ad}(an)^{-1}(U + H + \operatorname{Ad}(a)X)$, trong đó $U$ và $H$ là các vận tốc trái trong $K$ và $A$, còn $X$ là một vận tốc phải trong $N$. Vì $G$ đơn modula, $|\det\operatorname{Ad}(an)^{-1}| = 1$ (@prop:lhaa-modular). Ánh xạ $(U, H, X) \mapsto U + H + \operatorname{Ad}(a)X$ có định thức bằng một hằng số nhân với định thức của $\operatorname{Ad}(a) = e^{\operatorname{ad}\log a}$ trên $\mathfrak{n}$. Định thức này là $e^{2\rho(\log a)}$. Ánh xạ $(k, a, n) \mapsto kan$ là một vi phôi, nên không mất tập nào.
 
 *Phần 2, ánh xạ.* Bây giờ $K$ compact. Cho $M = Z_K(\mathfrak{a})$, một nhóm con đóng có đại số Lie $\mathfrak{m}$. Xét ánh xạ $F \colon K/M \times \mathfrak{a}^+ \times K \to G$ với $F(k_1M, H, k) = k_1\exp(H)k_1^{-1}k$. Cho $g = F(k_1M, H, k)$. Theo phân tích Cartan, $g$ xác định $\operatorname{Ad}(k_1)H$ và $k$, và theo @cor:ncss-kak nó xác định $H$. Nếu $\operatorname{Ad}(k_1')H = \operatorname{Ad}(k_1)H$ thì $l = k_1^{-1}k_1'$ cố định $H$. Vì $H$ chính quy, $\operatorname{Ad}(l)$ giữ tập $\mathfrak{a}$ gồm các phần tử của $\mathfrak{p}$ giao hoán với $H$. Vậy nó tác động trên $\mathfrak{a}$ bởi một phần tử của $W$ cố định một điểm của một buồng. Phần tử này là $1$, và $l \in M$. Do đó $F$ là đơn ánh.
 

@@ -1,7 +1,7 @@
 ---
 title: "Tính bất biến đồng luân"
 source: content/G5-algebraic-topology/06-singular-homology/05-shom-invariance.md
-source_hash: "6c8f65a3"
+source_hash: "7696508a"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Một không gian co rút được thì tương đương đồng luân với m�
 
 ## Các ví dụ
 
-Mỗi tập con lồi của $\mathbb{R}^n$ là co rút được theo @prop:htpy-convex. Vậy $\mathbb{R}^n$, đĩa $D^n$ và đơn hình $\Delta^n$ có đồng điều của một điểm. Mỗi nón $C X$ (@prop:htpy-cone-contractible) cũng vậy, và mặt cầu vô hạn chiều $S^\infty$ (@prop:cw-s-infinity) cũng vậy, dù nó chứa mọi mặt cầu $S^n$.
+Mỗi tập con lồi khác rỗng của $\mathbb{R}^n$ là co rút được theo @prop:htpy-convex. Vậy $\mathbb{R}^n$, đĩa $D^n$ và đơn hình $\Delta^n$ có đồng điều của một điểm. Mỗi nón $C X$ (@prop:htpy-cone-contractible) cũng vậy, và mặt cầu vô hạn chiều $S^\infty$ (@prop:cw-s-infinity) cũng vậy, dù nó chứa mọi mặt cầu $S^n$.
 
 Một phép co rút biến dạng là một tương đương đồng luân (@lem:htpy-deformation-equivalence). Không gian bị thủng $\mathbb{R}^n \setminus \{ 0 \}$ co rút biến dạng lên $S^{n-1}$ (@prop:htpy-punctured-space), nên $H_k(\mathbb{R}^n \setminus \{ 0 \}) \cong H_k(S^{n-1})$ với mọi $k$. Dải Möbius co rút biến dạng lên đường tròn giữa của nó (@ex:htpy-mobius), nên nó có đồng điều của $S^1$. Đồ thị theta và hình số tám có cùng kiểu đồng luân (@prop:htpy-theta), nên chúng có cùng đồng điều, và @sec:shom-examples đã tìm ra đồng điều đó cho đồ thị theta. Trụ ánh xạ của một ánh xạ $f \colon X \to Y$ co rút biến dạng lên $Y$ (@thm:htpy-mapping-cylinder), nên nó có đồng điều của $Y$.
 

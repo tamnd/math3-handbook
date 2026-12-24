@@ -52,7 +52,7 @@ The variances add up to $4.573$, the trace of the matrix $S$ of @eq:pca-iris-cov
 The shares of the total variance of the four principal directions of the iris data, as bars, with the running total as a line. (a) The raw data in cm: 92.5%, 5.3%, 1.7%, 0.5%. (b) The standardized data: 73.0%, 22.9%, 3.7%, 0.5%.
 :::
 
-The first direction $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ has positive weights on the three lengths, and the largest weight on the petal length. Its score is a kind of size of the flower, led by the petal. The second direction gives most weight to the two sepal measures. @fig:iris-pca plots the first two scores of each flower, $z_{i2}$ against $z_{i1}$. This is the best plane of @thm:best-subspace, seen face on, and it keeps 97.8% of the variance.
+The first direction $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ has positive weights on the three features other than the sepal width, and the largest weight on the petal length. Its score is a kind of size of the flower, led by the petal. The second direction gives most weight to the two sepal measures. @fig:iris-pca plots the first two scores of each flower, $z_{i2}$ against $z_{i1}$. This is the best plane of @thm:best-subspace, seen face on, and it keeps 97.8% of the variance.
 
 ::: figure fig:iris-pca {fig=a1-iris-pca width=0.85}
 The 150 flowers in the plane of the first two principal directions: the first score across, the second score up. The shapes mark the species: *setosa* (filled circles), *versicolor* (hollow circles) and *virginica* (crosses). PCA did not use the species; the first score on its own puts *setosa* apart.
@@ -66,7 +66,7 @@ All four iris features are lengths in cm, so the raw data are a fair choice. But
 
 The standardized data remove the units. Their covariance matrix is the matrix of the correlations,
 $$ R = \begin{bmatrix} 1 & -0.118 & 0.872 & 0.818 \\ -0.118 & 1 & -0.428 & -0.366 \\ 0.872 & -0.428 & 1 & 0.963 \\ 0.818 & -0.366 & 0.963 & 1 \end{bmatrix} , $$
-with the eigenvalues $2.918$, $0.914$, $0.147$ and $0.021$. They add up to $4 = \operatorname{tr} R$. The first direction is $(0.521, -0.269, 0.580, 0.565)$, with almost equal weights on the three lengths, and it explains 73.0%. The second is $(0.377, 0.923, 0.024, 0.067)$, nearly only the sepal width, and it explains 22.9%. The right panel of @fig:scree-plot shows the shares. Raw and standardized PCA answer different questions, and neither is the correct one in general. @exr:pca-standardized compares the two for two features.
+with the eigenvalues $2.918$, $0.914$, $0.147$ and $0.021$. They add up to $4 = \operatorname{tr} R$. The first direction is $(0.521, -0.269, 0.580, 0.565)$, with almost equal weights on the three features other than the sepal width, and it explains 73.0%. The second is $(0.377, 0.923, 0.024, 0.067)$, nearly only the sepal width, and it explains 22.9%. The right panel of @fig:scree-plot shows the shares. Raw and standardized PCA answer different questions, and neither is the correct one in general. @exr:pca-standardized compares the two for two features.
 
 ## What PCA cannot see
 

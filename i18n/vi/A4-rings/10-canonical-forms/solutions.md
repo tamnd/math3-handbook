@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A4-rings/10-canonical-forms/solutions.md
-source_hash: "ce7bea7e"
+source_hash: "fc1fabd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -166,6 +166,6 @@ Vậy có $q^3 + q^2 + q$ lớp. Với $\mathrm{GL}_3$, loại các danh sách c
 1. Với $A$, gói cho $x - 2$ và $x^3 - 3x^2 + 4 = (x - 2)^2(x + 1)$, và
 $$ R(A) = (2) \oplus \begin{pmatrix} 0 & 0 & -4 \\ 1 & 0 & 0 \\ 0 & 1 & 3 \end{pmatrix} . $$
 Ma trận đối xứng $A + A^{\mathsf T}$ có một nhân tử bất biến duy nhất $x^4 - 10x^3 + 3x^2 + 92x - 32 = (x - 4)(x^3 - 6x^2 - 21x + 8)$, nên dạng hữu tỉ của nó là ma trận đồng hành của đa thức này, với cột cuối $(32, -92, -3, 10)$.
-2. `Jordan` trả về các khối $J_3(1)$, $J_2(1)$, $J_1(-2)$ và báo rằng chúng lấp đầy $\mathbb{Q}^5$, với mọi $S$. Các bài kiểm thử của gói làm điều này cho $300$ trường hợp ngẫu nhiên.
+2. `Jordan` trả về các khối $J_3(1)$, $J_2(1)$, $J_1(-2)$ và báo rằng chúng lấp đầy $\mathbb{Q}^6$, với mọi $S$. Các bài kiểm thử của gói làm điều này cho $300$ trường hợp ngẫu nhiên.
 3. Một lần chạy với $2 \times 10^4$ mẫu cho khoảng $99.5\%$ ma trận cyclic và khoảng $13\%$ có $\chi_A$ tách. Một ma trận không cyclic chỉ khi $\chi_A$ có nghiệm bội và ma trận còn đặc biệt thêm nữa, nên điều này hiếm. Một đa thức bậc ba ngẫu nhiên $\chi_A$ hiếm khi có ba nghiệm hữu tỉ.
 :::

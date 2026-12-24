@@ -1,12 +1,12 @@
 ---
 title: "Sự phân nhánh và định lý Kummer-Dedekind"
 source: content/T2-algebraic-number-theory/04-ramification/index.md
-source_hash: "ca0a9871"
+source_hash: "e05ac845"
 translator: agent
 reviewed_by: ""
 ---
 
-Với những số nguyên tố $p$ nào thì phương trình đồng dư $x^2 \equiv -5 \pmod p$ có nghiệm? Với $3$, $7$, $23$, $29$ và $41$ nó có nghiệm, còn với $11$, $13$, $17$, $19$, $31$ và $37$ nó vô nghiệm. Trong @fig:ramk-opening các số nguyên tố dưới $100$ đứng trong các cột ứng với thặng dư cuối cùng của chúng modulo $20$. Hai loại số nguyên tố không bao giờ chung một cột. Vậy số nguyên tố $p$ đi vào câu trả lời chỉ qua thặng dư của nó modulo $20$, và một bảng hữu hạn thay cho vô hạn câu hỏi. Vì sao số $20$ biết câu trả lời?
+Với những số nguyên tố $p$ nào thì phương trình đồng dư $x^2 \equiv -5 \pmod p$ có nghiệm? Với $3$, $7$, $23$, $29$ và $41$ nó có nghiệm, còn với $11$, $13$, $17$, $19$, $31$ và $37$ nó vô nghiệm. Trong @fig:ramk-opening các số nguyên tố dưới $100$ đứng trong các cột ứng với thặng dư nhỏ nhất của chúng modulo $20$. Hai loại số nguyên tố không bao giờ chung một cột. Vậy số nguyên tố $p$ đi vào câu trả lời chỉ qua thặng dư của nó modulo $20$, và một bảng hữu hạn thay cho vô hạn câu hỏi. Vì sao số $20$ biết câu trả lời?
 
 ::: figure fig:ramk-opening {fig=t2-ramk-opening width=0.95}
 Các số nguyên tố dưới $100$ và nguyên tố cùng nhau với $20$, mỗi số trong cột ứng với thặng dư của nó modulo $20$. Một điểm đặc là một số nguyên tố $p$ mà $x^2 \equiv -5 \pmod p$ có nghiệm, còn một điểm rỗng là một số nguyên tố mà phương trình vô nghiệm. Mỗi cột chỉ có một loại.

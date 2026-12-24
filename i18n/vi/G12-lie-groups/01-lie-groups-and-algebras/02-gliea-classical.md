@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/02-gliea-classical.md
-source_hash: "52f16a22"
+source_hash: "ff1ecc9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,10 +77,10 @@ Ma trận thứ nhất, trong một tọa độ dương và một tọa độ â
 $SU(3)$ có số chiều $9 - 1 = 8$, $Sp(2)$ có $2 \cdot 5 = 10$, $SO(5)$ có $5 \cdot 4/2 = 10$, và $SO(1, 3)$ có $4 \cdot 3/2 = 6$. Hai số chiều $10$ không phải là ngẫu nhiên: Chương 4 cho thấy $Sp(2)$ và $SO(5)$ có các đại số Lie đẳng cấu với nhau.
 :::
 
-@fig:gliea-classical xếp các nhóm theo trường và theo dạng.
+@fig:gliea-classical xếp các nhóm theo các vô hướng và theo dạng.
 
 ::: figure fig:gliea-classical {fig=g12-gliea-classical width=1.0}
-Các nhóm của một dạng, với số chiều thực của chúng. Mỗi hàng là một trường và mỗi cột là một loại dạng, và $m = p + q$. Các nhóm compact được tô nền. Các nhóm $O(p, q)$ và $U(p, q)$ được vẽ cho $pq > 0$, khi chúng không compact. Trên $\mathbb{H}$ chỉ có cột Hermite được điền, vì ở đó văn bản không dùng dạng nào khác.
+Các nhóm của một dạng, với số chiều thực của chúng. Mỗi hàng ứng với một trong $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ và mỗi cột là một loại dạng, và $m = p + q$. Các nhóm compact được tô nền. Các nhóm $O(p, q)$ và $U(p, q)$ được vẽ cho $pq > 0$, khi chúng không compact. Trên $\mathbb{H}$ chỉ có cột Hermite được điền, vì ở đó văn bản không dùng dạng nào khác.
 :::
 
 ::: check chk:gliea-classical

@@ -1,7 +1,7 @@
 ---
 title: "Các căn của đơn vị"
 source: content/T5-local-fields/06-unramified-ramified/08-lunr-cyclotomic.md
-source_hash: "28e6fa3a"
+source_hash: "c66f184b"
 translator: agent
 reviewed_by: ""
 ---

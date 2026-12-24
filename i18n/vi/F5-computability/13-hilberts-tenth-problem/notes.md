@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/F5-computability/13-hilberts-tenth-problem/notes.md
-source_hash: "811f3184"
+source_hash: "76d504cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hilbert đặt bài toán ở vị trí thứ mười trong danh sách năm 1900
 
 ## Đi tiếp từ đây
 
-Chương 14 hỏi một phép tính kéo dài bao lâu. Bài toán trên $\mathbb{Q}$ còn mở, còn trên các vành số nguyên thì nó đã được giải quyết năm 2024.
+Chương 14 hỏi một phép tính kéo dài bao lâu. Với bài toán trên $\mathbb{Q}$, tính đến tháng 12 năm 2026 chưa có câu trả lời nào đã được bình duyệt (@sec:mrdp-link-t1), còn trên các vành số nguyên thì nó đã được giải quyết năm 2024.
 
 ## Sách khác
 

@@ -102,7 +102,7 @@ By @eq:tria-homological, if $H$ is $0$ on all shifts of $X$ and $Y$, it is $0$ o
 ::: solution exr:tria-semisimple
 Let $0 \to A \xrightarrow{i} B \to C \to 0$ be exact in $\mathcal{T}$. Then $i$ is mono. By @prop:tria-mono-splits there is an $r$ with $ri = 1$, so the sequence splits.
 
-Let $f$ be a morphism in $\mathcal{T}$. It is $f = ip$ with $p$ epi and $i$ mono. By the first part there are $r$ and $s$ with $ri = 1$ and $ps = 1$. So $f(sr)f = i(ps)(ri)p = f$. In $\mathsf{K}(\mathsf{Ab})$ take $f = 2\colon \mathbb{Z} \to \mathbb{Z}$. All its endomorphisms $h$ are integers, and $2h2 = 2$ has no solution. So $\mathsf{K}(\mathsf{Ab})$ is not abelian.
+Let $f$ be a morphism in $\mathcal{T}$. It is $f = ip$ with $p$ epi and $i$ mono. By the first part there are $r$ and $s$ with $ri = 1$ and $ps = 1$. So $f(sr)f = i(ps)(ri)p = f$. In $\mathsf{K}(\mathsf{Ab})$ take $f = 2\colon \mathbb{Z} \to \mathbb{Z}$. All endomorphisms $h$ of $\mathbb{Z}$ are integers, and $2h2 = 2$ has no solution. So $\mathsf{K}(\mathsf{Ab})$ is not abelian.
 :::
 
 ::: solution exr:tria-cone-not-functor

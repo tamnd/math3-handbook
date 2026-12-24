@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D12-algorithms/06-graph-algorithms/notes.md
-source_hash: "41c18325"
+source_hash: "b9017669"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ E. F. Moore tìm đường trong một mê cung bằng tìm kiếm theo chiều 
 
 ## Đi tiếp từ đây
 
-C8 đọc Bellman-Ford và Floyd-Warshall như các quy hoạch động, và các đường đi trong một đồ thị không chu trình là ví dụ đầu tiên của nó. C9 tìm các đường tăng trong các mạng thặng dư bằng tìm kiếm theo chiều rộng trên các đồ thị có hướng. C11 hỏi một đồ thị có đường đi qua mọi đỉnh của nó không, câu hỏi mà các đường đi dài nhất dẫn tới. C12 chứng minh rằng 3-SAT là NP-đầy đủ, trong khi 2-SAT có thuật toán tuyến tính của chương này. D3 xử lý sâu các đồ thị có hướng, các giải đấu và các thứ tự của chúng.
+Chương 8 đọc Bellman-Ford và Floyd-Warshall như các quy hoạch động, và các đường đi trong một đồ thị không chu trình là ví dụ đầu tiên của nó. Chương 9 tìm các đường tăng trong các mạng thặng dư bằng tìm kiếm theo chiều rộng trên các đồ thị có hướng. Chương 11 hỏi một đồ thị có đường đi qua mọi đỉnh của nó không, câu hỏi mà các đường đi dài nhất dẫn tới. Chương 12 chứng minh rằng 3-SAT là NP-đầy đủ, trong khi 2-SAT có thuật toán tuyến tính của chương này. D3 xử lý sâu các đồ thị có hướng, các giải đấu và các thứ tự của chúng.
 
 ## Sách khác
 

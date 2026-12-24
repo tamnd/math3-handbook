@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/T5-local-fields/00-front/02-t5-are-you-ready.md
-source_hash: "6f9f6ef3"
+source_hash: "a1b2531d"
 translator: agent
 reviewed_by: ""
 ---

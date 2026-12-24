@@ -14,7 +14,7 @@ and there are two completions, $\mathbb{Q}_3$ and $\mathbb{Q}_3(\zeta_3)$. The q
 
 But the polynomial has the exponent $3$. Where are the other two factors $3$? The value of the quadratic factor at $c$ is $3c^2$. The discriminant of a product $h_1h_2$ is $\operatorname{disc}(h_1)\operatorname{disc}(h_2)$ times the square of the product of all differences between a root of $h_1(x)$ and a root of $h_2(x)$. This square is $(3c^2)^2 = 9c^4$. So
 $$ -2700 = 1 \cdot (-3c^2) \cdot 9c^4 . $$
-The factor $9$ does not belong to one of the two fields. It says that the roots of the two factors are near to each other, that is, that $x^3 - 10$ is a bad polynomial for the prime $3$.
+The factor $9$ belongs to neither of the two fields. It says that the roots of the two factors are near to each other, that is, that $x^3 - 10$ is a bad polynomial for the prime $3$.
 
 *The other primes.* For $p \neq 2, 3, 5$ the discriminant $-2700$ is a unit in $\mathbb{Z}_p$, and the exponent is $0$.
 

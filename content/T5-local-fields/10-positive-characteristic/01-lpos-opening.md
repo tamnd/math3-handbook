@@ -38,7 +38,7 @@ give quadratic extensions with the exponents $2, 4, 6, \dots$ by @ex:ldif-charac
 :::
 
 ::: check chk:lpos-opening
-1. How many elements has $A/(t^3 + t)$ for $q = 3$? How many of them are units?
+1. How many elements does $A/(t^3 + t)$ have for $q = 3$? How many of them are units?
 2. Find all $f \in \mathbb{F}_5(t)^\times$ that have the absolute value $1$ at all places except possibly at $t$ and $\infty$. What is the analog for $\mathbb{Q}$ with the places $5$ and $\infty$?
 3. Give a polynomial $a \in \mathbb{F}_p[t]$ with the derivative $0$ that is not constant. Which polynomials in $\mathbb{F}_p[t]$ have the derivative $0$?
 :::

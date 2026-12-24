@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/04-anbv-theorem.md
-source_hash: "d9f67be4"
+source_hash: "964b814a"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các dẫn tử $r$ trên thang lôgarit, và công cụ cho mỗi miền: Siege
 
 ## Những gì tính được
 
-Các hằng số trong Bước 1 và Bước 3 không phụ thuộc vào gì khác ngoài $A$, và ta có thể tính chúng từ các chứng minh. Trong Bước 2, ta đã dùng @thm:ansg-siegel-walfisz cho các môđun tới một lũy thừa của lôgarit có số mũ lớn hơn 5. Ở đó hằng số đến từ định lý Siegel, và không ai tính được nó. Vậy với $x$ và $Q$ cho trước, định lý không cho con số nào.
+Các hằng số trong Bước 1 và Bước 3 không phụ thuộc vào gì khác ngoài $A$, và ta có thể tính chúng từ các chứng minh. Trong Bước 2, ta đã dùng @thm:ansg-siegel-walfisz cho các môđun tới một lũy thừa của lôgarit có số mũ lớn hơn 5. Ở đó hằng số đến từ định lý Siegel, và chứng minh của định lý này không cho cách nào để tính nó. Vậy với $x$ và $Q$ cho trước, định lý không cho con số nào.
 
 ::: remark rem:anbv-effective (Một dạng hữu hiệu)
 Trở ngại là nhiều nhất một môđun. Theo @thm:anzr-page, có nhiều nhất một đặc trưng nguyên thủy $\chi_1$ có môđun $r_1 \le R_1$ và có một không điểm thực $\beta_1 > 1 - \frac{c}{2 \log R_1}$. Nếu ta bỏ đi mọi $q$ là bội của $r_1$, thì trong Bước 2 không xuất hiện $\chi_1$, cũng không xuất hiện môđun nào có $\chi_1$. Với các $r \le R_1$ khác, ta dùng @thm:ansg-exceptional. Một không điểm ngoại lệ ở đó thỏa mãn $\beta \le 1 - \frac{c}{2 \log R_1}$, và số hạng của nó không vượt quá $\frac{x^\beta}{\beta} = O\big( x \exp(-\frac{cL}{2 \log R_1}) \big)$. Số hạng này là $O_{A,N}(x L^{-N})$ với mọi $N$, với một hằng số tính được. Vậy định lý, khi bỏ các bội của $r_1$, là hữu hiệu.

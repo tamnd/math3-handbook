@@ -98,7 +98,7 @@ Is $x = 3.146264$ near a root of a polynomial of degree $4$ with small coefficie
 :::
 
 ::: pitfall pit:dgeo-lll-guess (A short vector proves nothing about the numbers)
-The algorithm gives an answer for every input, also for numbers with no relation. By Minkowski's theorem some vector has a size of about $10^{s/n}$. A relation is believable only if the vector is much shorter, and then it still needs a proof.
+The algorithm gives an answer for every input, also for numbers with no relation. By Minkowski's theorem some vector has a size of about $(10^s|x|)^{1/n}$ with $x = (x_1, \dots, x_n)$. In @ex:dgeo-lll-polynomial this is about $40$, and the vector found has the length $23.3\ldots$, so six decimals say little. A relation is believable only if the vector is much shorter, and then it still needs a proof.
 :::
 
 ::: check chk:dgeo-lll

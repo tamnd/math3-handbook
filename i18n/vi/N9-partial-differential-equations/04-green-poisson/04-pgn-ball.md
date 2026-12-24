@@ -1,7 +1,7 @@
 ---
 title: "Hình cầu"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "5251eb7a"
+source_hash: "e24b981c"
 translator: agent
 reviewed_by: ""
 ---

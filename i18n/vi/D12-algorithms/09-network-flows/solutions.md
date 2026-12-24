@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D12-algorithms/09-network-flows/solutions.md
-source_hash: "6fc48392"
+source_hash: "756bf929"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,7 +136,7 @@ Cho $F$ là một tập cung, tối tiểu theo quan hệ bao hàm, sao cho $G -
 ::: solution exr:flw-edmonds-karp-paper
 Với mỗi lát cắt, $c_f(S, T) = c(S, T) - f(S, T) + f(T, S) = c(S, T) - |f| \ge |f^*| - |f|$, theo @lem:flw-cut-flow. Cho $\delta^*$ là khả năng thông qua thặng dư lớn nhất của một đường tăng. Các cung của $N_f$ với $c_f > \delta^*$ không chứa đường đi nào từ $s$ tới $t$. Cho $S$ là tập mà $s$ tới được dọc theo chúng. Khi đó mỗi cung của $N_f$ từ $S$ tới $T$ có $c_f \le \delta^*$, và có nhiều nhất $2m$ cung như vậy. Vậy $|f^*| - |f| \le c_f(S, T) \le 2m \delta^*$.
 
-Mỗi lần tăng luồng làm hiệu $|f^*| - |f|$ giảm theo một hệ số ít nhất là $1 - 1/(2m)$. Sau $k$ lần tăng luồng, hiệu này nhiều nhất là $|f^*| e^{-k/(2m)}$, giá trị này nhỏ hơn 1 khi $k > 2m \ln |f^*|$. Hiệu này là một số nguyên, nên khi đó nó bằng 0. Điều này cho $O(m \log |f^*|)$ lần tăng luồng. Để tìm một đường đi có khả năng thông qua thặng dư lớn nhất, dùng một biến thể của thuật toán Dijkstra giữ nút cổ chai tốt nhất thay cho độ dài ngắn nhất. Một phép tìm kiếm nhị phân trên $\Delta$ cùng với một phép tìm kiếm dọc theo các cung có $c_f \ge \Delta$ cũng dùng được.
+Mỗi lần tăng luồng nhân hiệu $|f^*| - |f|$ với một hệ số nhiều nhất là $1 - 1/(2m)$. Sau $k$ lần tăng luồng, hiệu này nhiều nhất là $|f^*| e^{-k/(2m)}$, giá trị này nhỏ hơn 1 khi $k > 2m \ln |f^*|$. Hiệu này là một số nguyên, nên khi đó nó bằng 0. Điều này cho $O(m \log |f^*|)$ lần tăng luồng. Để tìm một đường đi có khả năng thông qua thặng dư lớn nhất, dùng một biến thể của thuật toán Dijkstra giữ nút cổ chai tốt nhất thay cho độ dài ngắn nhất. Một phép tìm kiếm nhị phân trên $\Delta$ cùng với một phép tìm kiếm dọc theo các cung có $c_f \ge \Delta$ cũng dùng được.
 :::
 
 ::: solution exr:flw-history

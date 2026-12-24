@@ -39,7 +39,7 @@ Let $U \subset \mathbb{R}^n$ be bounded with a boundary of class $C^2$. The *mea
 
 ## A right side that is too strong
 
-The domain is not the only possible obstacle. On an interval every domain is convex, and still the following problem can fail.
+The domain is not the only possible obstacle. In dimension $1$ every domain is an interval, so it is convex, and still the following problem can fail.
 
 ::: example ex:eql-one-dimension (A bridge that breaks)
 Consider $-u'' = 1 + (u')^2$ on $(0, \ell)$ with $u(0) = u(\ell) = 0$. The function $\theta = \arctan u'$ has the derivative $\frac{u''}{1 + (u')^2} = -1$. So $\theta(x) = a - x$ and $u(x) = \log \cos(x - a) + b$. The two boundary values are equal only for $a = \frac \ell2$. The angle $\theta$ must stay between $- \frac\pi2$ and $\frac\pi2$ in $(0, \ell)$, so we need $\ell \le \pi$. For $\ell < \pi$ the solution is

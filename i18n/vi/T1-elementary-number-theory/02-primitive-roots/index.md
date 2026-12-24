@@ -1,7 +1,7 @@
 ---
 title: Cấp và căn nguyên thủy
 source: content/T1-elementary-number-theory/02-primitive-roots/index.md
-source_hash: "ab8abc61"
+source_hash: "f88f9190"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các lũy thừa của 2 modulo 11. Một mũi tên đi từ mỗi lũy thừa $
 
 Định lý Euler nói rằng $a^{\varphi(n)} \equiv 1 \pmod n$ với mỗi phần tử khả nghịch $a$. Chương này hỏi về số mũ nhỏ nhất cho 1, cấp của $a$. Một phần tử khả nghịch có cấp lớn nhất có thể, $\varphi(n)$, là một căn nguyên thủy, và 2 là một căn nguyên thủy modulo 11. Khi đó mọi phần tử khả nghịch là một lũy thừa của nó, và số mũ hoạt động như một lôgarit. Tích của các phần tử khả nghịch trở thành tổng của các số mũ, và một phương trình đồng dư $x^k \equiv a$ trở thành một phương trình đồng dư bậc nhất.
 
-Định lý chính cho biết những môđun nào có căn nguyên thủy: 2, 4, các lũy thừa của số nguyên tố lẻ và hai lần các lũy thừa đó. Chứng minh cho một số nguyên tố dùng cận của Lagrange cho số nghiệm từ Chương 1. Sau đó chương chuyển sang các ứng dụng. Chỉ số giải các phương trình đồng dư lũy thừa, phương pháp bước nhỏ bước lớn tính chúng nhanh, và trao đổi khóa Diffie-Hellman dựa trên niềm tin rằng không thể tính chúng nhanh với các số nguyên tố lớn. Hàm Carmichael cho số mũ tốt nhất với các môđun không có căn nguyên thủy. Chu kỳ của số thập phân $1/p$ là cấp của 10 modulo $p$, điều này dẫn tới giả thuyết Artin, vẫn còn mở sau một thế kỷ.
+Định lý chính cho biết những môđun nào có căn nguyên thủy: 2, 4, các lũy thừa của số nguyên tố lẻ và hai lần các lũy thừa đó. Chứng minh cho một số nguyên tố dùng cận của Lagrange cho số nghiệm từ Chương 1. Sau đó chương chuyển sang các ứng dụng. Chỉ số giải các phương trình đồng dư lũy thừa, phương pháp bước nhỏ bước lớn tính chúng nhanh, và trao đổi khóa Diffie-Hellman dựa trên niềm tin rằng không thể tính chúng nhanh với các số nguyên tố lớn. Hàm Carmichael cho số mũ tốt nhất với các môđun không có căn nguyên thủy. Chu kỳ của số thập phân $1/p$ là cấp của 10 modulo $p$, điều này dẫn tới giả thuyết Artin năm 1927.
 
 ## Mục tiêu
 

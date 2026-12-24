@@ -36,7 +36,7 @@ A. George introduced the method in 1973 [@george1973]. Our rule cuts a rectangle
 @fig:spm-nd-grid shows the first three levels on the $15 \times 15$ grid.
 
 ::: figure fig:spm-nd-grid {fig=c3-spm-nd-grid width=0.8}
-The separators of nested dissection on the $15 \times 15$ grid at the first three levels. Level 1 (series 1) is the middle column of 15 points, numbered last. Level 2 is the middle rows of the two halves, of 7 points each. Level 3 is the middle columns of the four squares of side 7, again of 7 points each. These $15 + 14 + 28 = 57$ points leave 8 rectangles of 7 rows and 3 columns, with no edge between two of them; the next levels cut them further.
+The separators of nested dissection on the $15 \times 15$ grid at the first three levels. Level 1 is the middle column of 15 points, numbered last. Level 2 is the middle rows of the two halves, of 7 points each. Level 3 is the middle columns of the four squares of side 7, again of 7 points each. These $15 + 14 + 28 = 57$ points leave 8 rectangles of 7 rows and 3 columns, with no edge between two of them; the next levels cut them further.
 :::
 
 Let $k = 2^{p} - 1$. The rule cuts a square of side $m$ into two rectangles of $m$ rows and $w = (m - 1)/2$ columns, and these into squares of side $w$. So at the level $\ell = 0, \dots, p - 1$ there are $4^{\ell}$ squares of side $2^{p-\ell} - 1$.

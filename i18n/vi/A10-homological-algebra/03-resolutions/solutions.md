@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/03-resolutions/solutions.md
-source_hash: "e6c34d90"
+source_hash: "a719c0c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Hàm tử $\mathcal{F} \mapsto \mathcal{F}(U_x) = \mathcal{F}_x$ là khớp, nê
 ::: solution exr:resl-finitistic
 1. Cho $M$ là hữu hạn sinh với $\operatorname{pd} M < \infty$, và lấy một giải thức $P$ bằng các môđun tự do có hạng hữu hạn. Một syzygy $\Omega_n$ nào đó với $n \geq 1$ là xạ ảnh, và nó hữu hạn sinh, nên nó tự do (@prop:jrad-local-free). Theo @exr:resl-truncated-hull các môđun tự do có hạng hữu hạn là nội xạ. Vậy $0 \to \Omega_n \to P_{n-1} \to \Omega_{n-1} \to 0$ chẻ ra, và $\Omega_{n-1}$ là xạ ảnh. Bằng quy nạp giảm dần, $M = \Omega_0$ là xạ ảnh.
 2. Các cột của $R$ là các môđun xạ ảnh $P_1 = Re_{11}$ có số chiều $1$ và $P_2 = Re_{22}$ có số chiều $2$. Khi đó $P_1$ là đơn, $\operatorname{rad} P_2 \cong P_1$, và $S = P_2/\operatorname{rad} P_2$ là môđun đơn thứ hai. Cho $M$ là hữu hạn sinh. Khi đó $M/\operatorname{rad} M$ là một tổng các bản sao của $P_1$ và $S$. Nâng nó thành $f\colon P \to M$ với $P$ là một tổng các bản sao của $P_1$ và $P_2$. Nó là toàn ánh theo bổ đề Nakayama (@thm:jrad-nakayama), và hạt nhân của nó nằm trong $\operatorname{rad} P$. Đây là một tổng các bản sao của môđun đơn $P_1$, nên hạt nhân cũng vậy, và nó là xạ ảnh. Do đó $\operatorname{pd} M \leq 1$. Môđun $S$ không xạ ảnh: nếu không thì $P_2 \cong S \oplus P_1$, và $\operatorname{rad} P_2 = 0$. Vậy $\operatorname{pd} S = 1$.
-3. Chứng minh của phần 1 dùng được cho mọi $R$ nội xạ trên chính nó, và chứng minh của phần 2 dùng được cho mọi $R$ có một cận chung cho mọi $\operatorname{pd} M$. Bạn cũng sẽ tìm thấy các đại số giao hoán, các đại số với $(\operatorname{rad} R)^3 = 0$ và các đại số đơn thức. Cummings liệt kê các lớp này, và nói rằng câu hỏi còn mở nói chung [@cummings2024].
+3. Chứng minh của phần 1 dùng được cho mọi $R$ nội xạ trên chính nó, và chứng minh của phần 2 dùng được cho mọi $R$ có một cận chung cho mọi $\operatorname{pd} M$. Bạn cũng sẽ tìm thấy các đại số giao hoán, các đại số với $(\operatorname{rad} R)^3 = 0$ và các đại số đơn thức. Cummings liệt kê các lớp này, và nói rằng câu hỏi còn mở nói chung [@cummings2024]. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một đại số trên $\mathbb{C}$ mà câu trả lời là không [@openai2026v]. Vào lúc viết sách, bản này chưa được bình duyệt, và lời giải này không dùng đến nó.
 :::
 
 ::: solution exr:resl-perfect

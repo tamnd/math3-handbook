@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-set-theory/03-well-orders-ordinals/exercises.md
-source_hash: "aa7f273e"
+source_hash: "762b63b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Bài tập này cho một chứng minh thứ hai của @thm:wo-comparison, thôn
 :::
 
 ::: exercise exr:wo-embed-in-q {level=3}
-Một thứ tự tuyến tính là *trù mật* nếu giữa hai phần tử có một phần tử thứ ba, và nó *không có điểm đầu mút* nếu nó không có phần tử nhỏ nhất và không có phần tử lớn nhất. Cho $A$ và $B$ là các thứ tự tuyến tính trù mật đếm được không có điểm đầu mút. Hãy chứng minh rằng $A \cong B$. Liệt kê $A$ thành $a_0, a_1, \dots$ và $B$ thành $b_0, b_1, \dots$, và dựng một đẳng cấu theo từng bước, như trong chứng minh của @thm:wo-countable-in-q. Ở các bước chẵn, hãy cho $a_i$ đầu tiên chưa được ghép một bạn ghép trong $B$; ở các bước lẻ, hãy cho $b_j$ đầu tiên chưa được ghép một bạn ghép trong $A$. Kết luận rằng $\mathbb{Q} \cong \mathbb{Q} \cap (0, 1)$.
+Một thứ tự tuyến tính là *trù mật* nếu giữa hai phần tử có một phần tử thứ ba, và nó *không có điểm đầu mút* nếu nó không có phần tử nhỏ nhất và không có phần tử lớn nhất. Cho $A$ và $B$ là các thứ tự tuyến tính trù mật đếm được khác rỗng không có điểm đầu mút. Hãy chứng minh rằng $A \cong B$. Liệt kê $A$ thành $a_0, a_1, \dots$ và $B$ thành $b_0, b_1, \dots$, và dựng một đẳng cấu theo từng bước, như trong chứng minh của @thm:wo-countable-in-q. Ở các bước chẵn, hãy cho $a_i$ đầu tiên chưa được ghép một bạn ghép trong $B$; ở các bước lẻ, hãy cho $b_j$ đầu tiên chưa được ghép một bạn ghép trong $A$. Kết luận rằng $\mathbb{Q} \cong \mathbb{Q} \cap (0, 1)$.
 :::
 
 ::: exercise exr:wo-bounded {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/08-maximal-tori/solutions.md
-source_hash: "debb11f5"
+source_hash: "2d4f2d34"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $T$ gồm các $R(\theta_1, \theta_2)$. Theo @prop:mtor-classical, $W$ có $4$ p
 :::
 
 ::: solution exr:mtor-diag-i
-$A = d(\frac\pi2)$ và $A^{-1} = d(-\frac\pi2)$. Theo @eq:mtor-j, có thể lấy $g = J$. Các lời giải khác là các phần tử của $JT$, vì $T$ là tâm hóa tử của $A$ trong $SU(2)$.
+$A = d(\frac\pi2)$ và $A^{-1} = d(-\frac\pi2)$. Theo @eq:mtor-j, có thể lấy $g = J$. Tất cả các lời giải là các phần tử của $JT$, vì $T$ là tâm hóa tử của $A$ trong $SU(2)$.
 :::
 
 ::: solution exr:mtor-product-rank

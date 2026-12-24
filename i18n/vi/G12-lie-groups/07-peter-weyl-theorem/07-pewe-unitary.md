@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn unita"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "d89bbacd"
+source_hash: "e1bd2ab2"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Cho $H$ là một biểu diễn unita của một nhóm compact $G$ trên một 
 
 $H$ khả li, nên có một dãy $s_1, s_2, \dots$ trong $S$ trù mật trong $H$. Mỗi $s_n$ nằm trong một không gian con bất biến hữu hạn chiều $F_n$. Cho $E_0 = \{0\}$ và $E_n = F_1 + \dots + F_n$. Phần bù trực giao của $E_{n-1}$ trong $E_n$ là một không gian con bất biến có số chiều hữu hạn, nên nó là một tổng trực giao của các không gian con bất khả quy (@sec:pewe-orthogonality). Tất cả các không gian con này với $n = 1, 2, \dots$ đôi một trực giao, và các tổng hữu hạn của chúng chứa mỗi $s_n$.
 
-2\. Cho $H_1, H_2, \dots$ là các không gian con ấy, và cho $S \colon V \to H$ là một $G$-ánh xạ. Hợp thành của nó với phép chiếu lên $H_j$ là một $G$-ánh xạ. Theo bổ đề Schur, hợp thành này là $0$ nếu $H_j \not\cong V$, và là tích $c_jS_j$ của một số và một phép đẳng cự cố định $S_j \colon V \to H_j$ nếu $H_j \cong V$. Vậy $\lVert Sv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Nếu có hữu hạn $j$ như vậy thì các số $c_j$ là tùy ý, và số chiều là số các chỉ số đó. Nếu có vô hạn thì các $S_j$ độc lập tuyến tính, và số chiều là vô hạn.
+2\. Cho $H_1, H_2, \dots$ là các không gian con ấy, và cho $T \colon V \to H$ là một $G$-ánh xạ. Hợp thành của nó với phép chiếu lên $H_j$ là một $G$-ánh xạ. Theo bổ đề Schur, hợp thành này là $0$ nếu $H_j \not\cong V$, và là tích $c_jS_j$ của một số và một phép đẳng cự cố định $S_j \colon V \to H_j$ nếu $H_j \cong V$. Vậy $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Nếu có hữu hạn $j$ như vậy thì các số $c_j$ là tùy ý, và số chiều là số các chỉ số đó. Nếu có vô hạn thì các $S_j$ độc lập tuyến tính, và số chiều là vô hạn.
 :::
 
 Ta gọi số này là bội của $V$ trong $H$.

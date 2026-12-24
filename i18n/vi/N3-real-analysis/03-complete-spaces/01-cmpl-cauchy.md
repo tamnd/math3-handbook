@@ -1,7 +1,7 @@
 ---
 title: Dãy Cauchy trong một không gian mêtric
 source: content/N3-real-analysis/03-complete-spaces/01-cmpl-cauchy.md
-source_hash: "880f85d2"
+source_hash: "654e3dd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Cho $C \ge 0$ và $0 \le r < 1$, và cho $d(x_n, x_{n+1}) \le C r^n$ với mỗi
 
 ::: proof
 Với $m > n$, bất đẳng thức tam giác, áp dụng $m - n - 1$ lần, và tổng của một chuỗi cấp số nhân cho
-$$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k < \frac{C r^n}{1 - r} . $$
+$$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k \le \frac{C r^n}{1 - r} . $$
 Vế phải dần tới $0$ khi $n \to \infty$, nên với mỗi $\varepsilon > 0$ có một $N$ với $C r^N / (1 - r) < \varepsilon$, và khi đó $d(x_n, x_m) < \varepsilon$ với $m > n \ge N$.
 :::
 

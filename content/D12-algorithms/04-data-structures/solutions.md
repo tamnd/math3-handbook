@@ -91,7 +91,7 @@ A nil leaf $x$ has $\mathrm{bh}(x) = 0$ and $0 = 2^0 - 1$ inner nodes. For an in
 :::
 
 ::: solution exr:dst-ax-mod-p
-Take $p = 5$, $m = 3$, $x = 1$ and $y = 4$. For $a = 1$ the values are $1 \bmod 3 = 1$ and $4 \bmod 3 = 1$. For $a = 4$ they are $4 \bmod 3 = 1$ and $16 \bmod 5 = 1$. For $a = 2$ and $a = 3$ they differ. So the probability is $2/4 = 1/2 > 1/3$. In general, let $r = ax \bmod p$ and $s = ay \bmod p$, and $d = a(x - y) \bmod p$. As $a$ runs over $1, \dots, p - 1$, so does $d$. Now $r - s$ is $d$ or $d - p$, so a collision needs $d \equiv 0$ or $d \equiv p \pmod m$. Each of these holds for at most $(p - 1)/m$ values of $d$, so the probability is at most $2/m$.
+Take $p = 5$, $m = 3$, $x = 1$ and $y = 4$. For $a = 1$ the values are $1 \bmod 3 = 1$ and $4 \bmod 3 = 1$. For $a = 4$ they are $4 \bmod 3 = 1$ and $(16 \bmod 5) \bmod 3 = 1$. For $a = 2$ and $a = 3$ they differ. So the probability is $2/4 = 1/2 > 1/3$. In general, let $r = ax \bmod p$ and $s = ay \bmod p$, and $d = a(x - y) \bmod p$. As $a$ runs over $1, \dots, p - 1$, so does $d$. Now $r - s$ is $d$ or $d - p$, so a collision needs $d \equiv 0$ or $d \equiv p \pmod m$. Each of these holds for at most $(p - 1)/m$ values of $d$, so the probability is at most $2/m$.
 :::
 
 ::: solution exr:dst-longest-chain

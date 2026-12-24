@@ -33,7 +33,7 @@ In either case @prop:rice-transitive and @prop:rice-down show that $A$ is not de
 @fig:rice-rice draws the two programs. The proof uses nothing about $A$ but one index inside and one outside, so it settles every question about the function at once. Whether $\varphi_e$ is total, is constant, has a finite domain, takes the value $7$, is a polynomial, or equals one given function: none of these can be decided from $e$.
 
 ::: figure fig:rice-rice {fig=f5-rice-rice width=0.9}
-The program $P_{h(x)}$ in the proof of Rice's theorem, with $u \notin A$ and $a \in A$. It first runs $P_x$ on $x$. If that run halts, $P_{h(x)}$ goes on to compute $\varphi_a$, an element of $A$; if not, it computes nothing, as $P_u$ does. A decider for $A$ would tell the two cases apart.
+The program $P_{h(x)}$ in the proof of Rice's theorem, with $u \notin A$ and $a \in A$. It first runs $P_x$ on $x$. If that run halts, $P_{h(x)}$ goes on to compute $\varphi_a$, where $a \in A$; if not, it computes nothing, as $P_u$ does. A decider for $A$ would tell the two cases apart.
 :::
 
 ## What the theorem does not say

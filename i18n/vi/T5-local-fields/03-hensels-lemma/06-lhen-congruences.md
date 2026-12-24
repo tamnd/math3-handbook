@@ -1,7 +1,7 @@
 ---
 title: "Đồng dư thức và nghiệm"
 source: content/T5-local-fields/03-hensels-lemma/06-lhen-congruences.md
-source_hash: "de66b526"
+source_hash: "64ac0550"
 translator: agent
 reviewed_by: ""
 ---

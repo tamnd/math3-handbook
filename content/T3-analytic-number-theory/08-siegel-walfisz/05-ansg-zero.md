@@ -32,7 +32,7 @@ Let $\beta_1$ be an exceptional zero modulo $q$. The bad term of @thm:ansg-excep
 |---|---|---|
 | Section 6.7 | $355 \sqrt q \log^3 q$ | effective |
 | Siegel | $\frac{1}{C(\varepsilon)} q^\varepsilon$, every $\varepsilon > 0$ | not effective for $\varepsilon < \frac12$ |
-| no exceptional zero | $\frac1c \log 2q$ | effective, not proved for all $q$ |
+| no exceptional zero | $\frac1c \log 2q$ | effective, a conjecture for all $q$ |
 
 For $q = 10^6$ the first row is $9.4 \cdot 10^8$, which means numbers $x$ with $4 \cdot 10^8$ digits.
 
