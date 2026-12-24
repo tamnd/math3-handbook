@@ -6188,3 +6188,85 @@
     vi: [các cây Suslin]
   home: F9/03-choice-gch-in-l/07-gchl-suslin
   prerequisites: [set-theoretic-tree]
+# F9 Chapter 7: chain conditions and the preservation of cardinals
+- id: chain-condition
+  term:
+    en: κ-chain condition
+    vi: điều kiện κ-xích
+  forms:
+    en: [θ-chain condition, chain condition, chain conditions]
+    vi: [điều kiện θ-xích, điều kiện xích, các điều kiện xích]
+  home: F9/07-chain-conditions/02-pcar-chain-condition
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: closed-poset
+  term:
+    en: κ-closed poset
+    vi: poset κ-đóng
+  forms:
+    en: [κ-closed, κ-closed posets, σ-closed poset]
+    vi: [κ-đóng, các poset κ-đóng, poset σ-đóng]
+  home: F9/07-chain-conditions/04-pcar-closed
+  prerequisites: [forcing-poset]
+- id: distributive-poset
+  term:
+    en: κ-distributive poset
+    vi: poset κ-phân phối
+  forms:
+    en: [κ-distributive, κ-distributive posets]
+    vi: [κ-phân phối, các poset κ-phân phối]
+  home: F9/07-chain-conditions/04-pcar-closed
+  prerequisites: [forcing-poset, dense-subset-of-poset]
+- id: product-forcing
+  term:
+    en: product forcing
+    vi: forcing tích
+  forms:
+    en: [product of posets, products of posets]
+    vi: [tích của các poset]
+  home: F9/07-chain-conditions/05-pcar-product
+  prerequisites: [forcing-poset, generic-filter]
+- id: knaster-property
+  term:
+    en: Knaster property
+    vi: tính chất Knaster
+  forms:
+    en: [property of Knaster]
+    vi: [tính chất của Knaster]
+  home: F9/07-chain-conditions/06-pcar-knaster
+  prerequisites: [chain-condition]
+- id: collapsing-poset
+  term:
+    en: collapsing poset
+    vi: poset làm sụp bản số
+  forms:
+    en: [collapsing posets]
+    vi: [các poset làm sụp bản số]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [forcing-poset, closed-poset]
+- id: levy-collapse
+  term:
+    en: Lévy collapse
+    vi: phép sụp Lévy
+  forms:
+    en: [collapse of Lévy]
+    vi: [phép sụp của Lévy]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [collapsing-poset, inaccessible-cardinal]
+- id: kurepa-tree
+  term:
+    en: Kurepa tree
+    vi: cây Kurepa
+  forms:
+    en: [Kurepa trees]
+    vi: [các cây Kurepa]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [set-theoretic-tree]
+- id: proper-forcing
+  term:
+    en: proper forcing
+    vi: forcing thích đáng
+  forms:
+    en: [proper poset, proper posets]
+    vi: [poset thích đáng, các poset thích đáng]
+  home: F9/07-chain-conditions/08-pcar-proper
+  prerequisites: [forcing-poset, dense-subset-of-poset, elementary-substructure, stationary-set]

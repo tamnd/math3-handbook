@@ -14,7 +14,7 @@ Let $\kappa$ be an infinite cardinal, and let $\theta > \kappa$ be a regular car
 
 For $\kappa = \omega$ the condition says $|\alpha|^{<\omega} < \theta$, and this is true for each uncountable regular $\theta$. So @lem:cnch-delta-system is the case $\kappa = \omega$, $\theta = \omega_1$.
 
-The idea of the proof is to move everything onto the line $\theta$. Then each set $A_\delta$ has a part below $\delta$ and a part from $\delta$ on, as in @fig:pcar-delta-system. Fodor's lemma keeps the lower parts below one fixed ordinal $\gamma$. There are few small subsets of $\gamma$, so many lower parts are equal. The upper parts we separate one after the other.
+The idea of the proof is to move everything onto the line $\theta$. Then each set $A_\delta$ has a part below $\delta$ and a part from $\delta$ on, as in @fig:pcar-delta-system. Fodor's lemma keeps the lower parts below one fixed ordinal $\gamma$. There are few small subsets of $\gamma$, so many lower parts are equal. The upper parts we separate one after the other. On a first reading you can skip the proof and go on with @cor:pcar-fn.
 
 ::: figure fig:pcar-delta-system {fig=f9-pcar-delta-system width=0.95}
 The proof on the line $\theta$. Each row is a set $A_\delta$ for a point $\delta$ of the stationary set $S$. The part of $A_\delta$ below $\delta$ lies below $\gamma$, and it is the same set $R$ in each row. The next $\delta'$ is taken above all elements of $A_\delta$. So the upper parts have no common points.

@@ -13,7 +13,7 @@ Let $\mathbb{P}$ be the poset of all sequences of zeros and ones of length at mo
 :::
 
 ::: exercise exr:pcar-closed-antichain {level=1}
-Let $\mathbb{P}$ be an atomless $\sigma$-closed poset. Show that $\mathbb{P}$ has an antichain of size $2^{\aleph_0}$. (Build conditions $p_s$ for the finite sequences $s$ of zeros and ones.) Note that $2^{<\omega_1} = 2^{\aleph_0}$. Conclude that no atomless $\sigma$-closed poset has the ccc.
+Let $\mathbb{P}$ be an atomless $\sigma$-closed poset. Show that $\mathbb{P}$ has an antichain of size $2^{\aleph_0}$. (Build conditions $p_s$ for the finite sequences $s$ of zeros and ones.) Conclude that no atomless $\sigma$-closed poset has the ccc.
 :::
 
 ::: exercise exr:pcar-powers {level=1}
@@ -84,7 +84,7 @@ This exercise gives a poset that destroys no stationary subset of $\omega_1$ and
 1. Show that $\{c : \max c > \beta\}$ is dense for each $\beta < \omega_2$.
 2. Let $\theta$ be large. Show that there is an $N \preccurlyeq H(\theta)$ of size $\aleph_1$ with $T, \mathbb{P} \in N$, $\omega_1 \subseteq N$ and $\delta = N \cap \omega_2 \in T'$. Take a countable $X \preccurlyeq N$ with $T, \mathbb{P} \in X$ and $\sup(X \cap \omega_2) = \delta$. Show that $X$ has no master condition.
 3. Let $S \subseteq \omega_1$ be stationary, and let $p$ force that $\dot{C}$ is a club in $\check{\omega}_1$. Take $N$ as in part 2, but with $\delta \in T$ and with $p$ and enough of $\dot{C}$ in $N$. Write $N$ as the union of a continuous increasing chain of countable $X_\xi \preccurlyeq N$ with $\xi < \omega_1$ and $\sup(X_0 \cap \omega_2) = \delta$. Find a $\xi \in S$ with $X_\xi \cap \omega_1 = \xi$, and build a master condition for this $X_\xi$.
-4. Finish the proof. Which posets of this kind does [@fengjech1998] study?
+4. Conclude that $\mathbb{P}$ preserves $\omega_1$ and all stationary subsets of $\omega_1$, and that it is not proper.
 :::
 
 ::: exercise exr:pcar-seven {level=2 compute=true}
