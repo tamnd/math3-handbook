@@ -2,7 +2,7 @@
 title: The action on homology
 ---
 
-For $g \geq 2$ the action on $H_1$ still gives integer matrices, but something is lost. We first compute the matrices of twists.
+For $g \geq 2$ the action on $H_1$ still gives integer matrices, but something is lost.
 
 ::: lemma lem:mcgs-transvection (Twists on homology) {lean="none: not in Mathlib"}
 Let $a$ be an oriented curve in a closed surface $S_g$ and $k \in \mathbb{Z}$. For each $x \in H_1(S_g)$
@@ -13,7 +13,7 @@ $$ (T_a^k)_*(x) = x + k\, (x \cdot a)\, a . $$ {#eq:mcgs-transvection}
 Let an oriented closed curve represent $x$. At each crossing with $a$ the twist inserts $k$ turns along $a$. If $a$ crosses $x$ from right to left, this crossing counts $+1$ in $x \cdot a$. A left turn then follows the direction of $a$, so each turn adds $a$. At the other crossings it subtracts $a$.
 :::
 
-The right side does not change if we replace $a$ by $-a$. On the torus $b \cdot a = 1$ gives $T_a(b) = a + b$, and $a \cdot b = -1$ gives $T_b(a) = a - b$, as in @eq:mcgs-torus-twists.
+The right side does not change if we replace $a$ by $-a$. On the torus it gives @eq:mcgs-torus-twists again.
 
 Let $a_1, b_1, \dots, a_g, b_g$ be oriented curves on $S_g$ as in @fig:mcgs-curves with $b_i \cdot a_i = 1$, and with all other pairs disjoint. Their classes are a basis of $H_1(S_g) = \mathbb{Z}^{2g}$. A homeomorphism that keeps the orientation keeps the form $x \cdot y$. So its matrix lies in the symplectic group $\mathrm{Sp}(2g, \mathbb{Z})$, the group of integer matrices that keep this form. For $g = 1$ this is $\mathrm{SL}(2, \mathbb{Z})$.
 
@@ -31,34 +31,30 @@ So $\tau_u = \gamma^{-1}\tau_{a_1}\gamma \in \Gamma$ for all these vectors $u$.
 *Step 2: each $M$ in the symplectic group lies in $\Gamma$.* By step 1 we can assume that $M(a_1) = a_1$. Let $y = M(b_1)$. Then $y \cdot a_1 = 1$, so $y = b_1 + pa_1 + dv$, where $v$ is a combination of the other basis vectors whose entries have no common divisor. The vector $u = a_1 + v$ has $a_1 \cdot u = 0$ and $y \cdot u = 1$. So $\tau_u^{-d}$ keeps $a_1$ and sends $y$ to $y - d(a_1 + v) = b_1 + (p - d)a_1$, and $\tau_{a_1}^{d - p}$ sends this to $b_1$. Hence we can assume that $M$ fixes $a_1$ and $b_1$. Then $M$ keeps the span of the other basis vectors, on which it is symplectic. We repeat the argument there. After $g$ rounds nothing is left.
 :::
 
-The proof is an algorithm that writes a symplectic matrix as a product of twists.
-
 ::: algorithm alg:mcgs-symplectic (Matrices of twists)
 **Input:** the genus $g$. **Output:** the matrices of the $2g + 1$ twists of Humphries in the basis $a_1, b_1, \dots, a_g, b_g$.
 
-1. Write down the classes $b_1$, $b_2$, all $a_i$, and $b_i - b_{i+1}$ for $i < g$.
-2. For each class $c$ and each basis vector $x$ compute the column $x + (x \cdot c)c$.
+For each class $c$ among $b_1$, $b_2$, all $a_i$ and all $b_i - b_{i+1}$, and for each basis vector $x$, compute the column $x + (x \cdot c)c$.
 :::
 
 ```go file=examples/G17/mapping_class/symplectic.go region=symplectic
 ```
 
-The tests of the program check for $g = 2$ and $g = 3$ that the matrices keep the form, and that they satisfy the braid relation if the curves cross once and commute if they are disjoint.
+The tests check for $g = 2, 3$ that the matrices keep the form and satisfy the braid relation or commute, as the curves cross once or not.
 
 ::: definition def:mcgs-torelli (Torelli group)
 The **Torelli group** $\mathcal{I}(S_g)$ is the kernel of $\operatorname{Mod}(S_g) \to \mathrm{Sp}(2g, \mathbb{Z})$.
 :::
 
 ::: example ex:mcgs-torelli (Elements of the Torelli group)
-For $g = 1$ the Torelli group is trivial by @thm:mcgs-torus. For $g \geq 2$ let $c$ be an essential separating curve, such as $s$ in @fig:mcgs-curves. Its homology class is $0$, so $T_c \in \mathcal{I}(S_g)$ by @eq:mcgs-transvection, and $T_c$ has infinite order. For $g \geq 3$ there are two disjoint nonseparating curves $a, b$ that are not isotopic but separate the surface together. With suitable directions they have the same class. So $T_aT_b^{-1} \in \mathcal{I}(S_g)$, and it is not $1$ by @cor:mcgs-twist-facts.
+For $g = 1$ the Torelli group is trivial by @thm:mcgs-torus. For $g \geq 2$ an essential separating curve $c$, such as $s$ in @fig:mcgs-curves, has the class $0$. So $T_c \in \mathcal{I}(S_g)$ by @eq:mcgs-transvection, and $T_c$ has infinite order. For $g \geq 3$ there are two disjoint nonseparating curves $a, b$ that are not isotopic but separate the surface together. With suitable directions they have the same class. So $T_aT_b^{-1} \in \mathcal{I}(S_g)$, and it is not $1$ by @cor:mcgs-twist-facts.
 :::
 
 Powell, after work of Birman, showed that these elements generate the Torelli group [@powell1978]. For $g \geq 3$ the products $T_aT_b^{-1}$ are enough, by Johnson [@johnson1979].
 
-The group $\mathrm{Sp}(2g, \mathbb{Z})$ is residually finite by @prop:wmet-integer-matrices. So we can detect in a finite group each mapping class outside the Torelli group. Grossman proved that this works for all classes: $\operatorname{Mod}(S_g)$ is residually finite [@grossman1974]. We only state this, since the proof needs a finer study of conjugacy in $\pi_1(S_g)$. With @thm:wmet-malcev it follows that $\operatorname{Mod}(S_g)$ is Hopfian.
+The group $\mathrm{Sp}(2g, \mathbb{Z})$ is residually finite by @prop:wmet-integer-matrices. So we can detect in a finite group each mapping class outside the Torelli group. Grossman proved that this works for all classes: $\operatorname{Mod}(S_g)$ is residually finite [@grossman1974]. The proof needs a finer study of conjugacy in $\pi_1(S_g)$. With @thm:wmet-malcev it follows that $\operatorname{Mod}(S_g)$ is Hopfian.
 
 ::: check chk:mcgs-homology
 1. Write down the matrix of $T_{c_1}$ for $g = 2$.
 2. Let $a$ and $b$ be disjoint with the same class. Show that $T_a$ and $T_b$ act in the same way on homology. Are they equal?
-3. Is a power $T_a^k$, $k \neq 0$, of a nonseparating twist ever in the Torelli group?
 :::

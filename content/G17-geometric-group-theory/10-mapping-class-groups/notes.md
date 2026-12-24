@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Dehn studied the action of the mapping class group on curves in the 1920s and published it in 1938 [@dehn1938]. There you find finitely many twists that generate the group. Baer showed that homotopic curves on a surface are isotopic [@baer1928]. The trick for the disc is in a note of Alexander of one page [@alexander1923]. Lickorish came to twists from 3-manifolds: he needed homeomorphisms of surfaces to glue such spaces from simple pieces [@lickorish1962] [@lickorish1964]. Birman's sequence comes from her study of braid groups [@birman1969].
+Dehn studied the action of the mapping class group on curves in the 1920s and published it in 1938 [@dehn1938]. Lickorish came to twists from 3-manifolds: he needed homeomorphisms of surfaces to glue such spaces from simple pieces [@lickorish1962]. Birman's sequence comes from her study of braid groups [@birman1969].
 
 ## Where it goes
 
@@ -14,4 +14,4 @@ Dehn studied the action of the mapping class group on curves in the 1920s and pu
 
 ## Other books
 
-Farb and Margalit [@farbmargalit2012] is the standard book. It proves the facts that we state on isotopies, on Birman's sequence and on the three kinds of classes. Clay and Margalit [@claymargalit2017] is a first book on geometric group theory with chapters on braids and on mapping class groups. The survey of Korkmaz [@korkmaz2002] collects the homology of the groups. Mathlib has $\mathrm{SL}(2, \mathbb{Z})$ and its generators, but in December 2026 it has no mapping class groups [@mathlib2026].
+Farb and Margalit [@farbmargalit2012] is the standard book. It proves what we state on isotopies, on Birman's sequence and on the three kinds of classes. Clay and Margalit [@claymargalit2017] is a first book on geometric group theory with chapters on braids and on mapping class groups. The survey of Korkmaz [@korkmaz2002] collects the homology of the groups. Mathlib has $\mathrm{SL}(2, \mathbb{Z})$ and its generators, but in December 2026 it has no mapping class groups [@mathlib2026].

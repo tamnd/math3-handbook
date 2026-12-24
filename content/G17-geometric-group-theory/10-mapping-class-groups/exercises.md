@@ -11,8 +11,7 @@ Let $c$ be the curve of slope $\frac11$ on the torus. Compute the matrix of $T_c
 :::
 
 ::: exercise exr:mcgs-finite-order {level=1}
-Which of these matrices have finite order, and which order?
-$$ \begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}, \qquad \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}, \qquad \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix} $$
+Which of the matrices $\begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}$, $\begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix}$ and $\begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix}$ have finite order, and which order?
 :::
 
 ::: exercise exr:mcgs-regions {level=1}
@@ -44,7 +43,7 @@ Show that the centre of $\operatorname{Mod}(S_g)$ is trivial for $g \geq 3$. Use
 :::
 
 ::: exercise exr:mcgs-braids {level=3}
-Let $D$ be the unit disc with $n$ marked points $P$ in its interior. Show that $\operatorname{Mod}(D)$ is isomorphic to the braid group $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ of @prop:covr-braids. You may use this fact: a loop $P_t$ in the space of $n$-point sets in the interior of $D$ comes from a family of homeomorphisms $h_t$ of $D$ that fix the boundary, with $h_0 = \mathrm{id}$ and $h_t(P) = P_t$, and for a continuous family of loops the $h_t$ can be chosen continuously.
+Let $D$ be the unit disc with $n$ marked points $P$ in its interior. Show that $\operatorname{Mod}(D)$ is isomorphic to the braid group $B_n = \pi_1(\operatorname{UConf}_n(\operatorname{int} D), P)$ of @prop:covr-braids. You may use this fact: for a loop $P_t$ of $n$-point sets there are homeomorphisms $h_t$ of $D$ that fix the boundary, with $h_0 = \mathrm{id}$ and $h_t(P) = P_t$, and for a continuous family of loops they can be chosen continuously.
 :::
 
 ::: exercise exr:mcgs-humphries {level=4 source=humphries1979}
@@ -52,7 +51,7 @@ Let $g \geq 3$. Take for granted Lickorish's theorem: the twists about $a_1, \do
 :::
 
 ::: exercise exr:mcgs-growth {level=2 compute=true}
-Start with the curve $a$ on the torus with one marked point. Apply $1000$ times one of the maps $T_a, T_a^{-1}, T_b, T_b^{-1}$, chosen at random. Follow the class of the curve in $\mathbb{Z}^2$, and print the number of digits of $i(\cdot, a)$ after each $100$ steps. Is the growth exponential? Check for the first steps with @alg:mcgs-twist that the letters of the words count the crossings.
+Start with the curve $a$ on the torus with one marked point. Apply $1000$ times one of the maps $T_a, T_a^{-1}, T_b, T_b^{-1}$, chosen at random. Follow the class of the curve in $\mathbb{Z}^2$, and print the number of digits of $i(\cdot, a)$ after each $100$ steps. Is the growth exponential?
 :::
 
 ::: exercise exr:mcgs-lean {level=2 lean=true}

@@ -6,7 +6,7 @@ title: Dehn twists
 Let $a$ be a curve in $S$. Choose a homeomorphism $\varphi$ from the annulus $A$ to a neighbourhood of $a$ that keeps the orientation and sends $S^1 \times \{ \frac12 \}$ to $a$. The **Dehn twist** $T_a$ is the class of the map that is $\varphi T \varphi^{-1}$ on this neighbourhood and the identity outside, with $T$ from @eq:mcgs-model-twist.
 :::
 
-You need no direction of $a$: whoever comes to $a$ turns left, goes once around, and goes on (@fig:mcgs-twist). In formulas, $(\theta, t) \mapsto (-\theta, 1 - t)$ keeps the orientation and commutes with $T$. Isotopic curves have the same twist, because an isotopy of the surface carries one neighbourhood to the other. If $a$ bounds a disc with at most one marked point, then $T_a = 1$ by @lem:mcgs-alexander.
+You need no direction of $a$: whoever comes to $a$ turns left, goes once around, and goes on (@fig:mcgs-twist). In formulas, $(\theta, t) \mapsto (-\theta, 1 - t)$ keeps the orientation and commutes with $T$. Isotopic curves have the same twist. If $a$ bounds a disc with at most one marked point, then $T_a = 1$ by @lem:mcgs-alexander.
 
 ::: figure fig:mcgs-twist {fig=g17-mcgs-twist width=0.9}
 Left: two strands of a curve $c$ cross $a$. Right: the strands of $T_a(c)$. Both turn left at $a$ and run once around the annulus.
@@ -16,7 +16,7 @@ For $f \in \operatorname{Mod}(S)$ the map $f\varphi$ describes a neighbourhood o
 $$ T_{f(a)} = f\, T_a\, f^{-1} . $$ {#eq:mcgs-conjugation}
 
 ::: example ex:mcgs-torus-twists (The torus)
-On $\mathbb{T}$ the curve $b$ goes to the right and meets $a$ once. It turns left, so it goes up along $a$. Hence $T_a(b) = a + b$. The curve $a$ goes up and meets $b$. It turns left, against the direction of $b$, and $T_b(a) = a - b$. So by @thm:mcgs-torus
+On $\mathbb{T}$ the curve $b$ goes to the right and meets $a$. It turns left, so it goes up along $a$, and $T_a(b) = a + b$. The curve $a$ goes up and turns left at $b$, against the direction of $b$, so $T_b(a) = a - b$. So by @thm:mcgs-torus
 $$ T_a = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}, \qquad T_b = \begin{pmatrix} 1 & 0 \\ -1 & 1 \end{pmatrix} . $$ {#eq:mcgs-torus-twists}
 :::
 
@@ -48,7 +48,7 @@ For $c$ parallel to $b$ this is $i(e, b) \geq k\, i(a, b)^2$. The picture has ex
 :::
 
 ::: proof
-1. If $a$ is essential, take $b$ with $i(a, b) \geq 1$ from @lem:mcgs-partner. For $k \neq 0$ we have $i(T_a^k(b), b) \neq 0 = i(b, b)$, so $T_a^k \neq 1$. If $a$ is peripheral, no curve crosses it. Then glue a torus with one hole to each boundary circle of $S$. Each map of $S$ extends by the identity, so we get a homomorphism from $\operatorname{Mod}(S)$ to the group of the larger surface. It sends $T_a$ to the twist about $a$, and there $a$ is essential.
+1. If $a$ is essential, take $b$ with $i(a, b) \geq 1$ from @lem:mcgs-partner. For $k \neq 0$ we have $i(T_a^k(b), b) \neq 0 = i(b, b)$, so $T_a^k \neq 1$. If $a$ is peripheral, no curve crosses it. Then glue a torus with one hole to each boundary circle of $S$. Maps of $S$ extend by the identity to the larger surface, and there $a$ is essential.
 2. Let $a, b$ be not isotopic. If $i(a, b) \geq 1$, then $T_a(b) \neq b = T_b(b)$. If $i(a, b) = 0$, take $c$ from part 2 of @lem:mcgs-partner. Then $T_a(c) \neq c = T_b(c)$.
 3. If $i(a, b) = 0$, the twists live in disjoint annuli, so they commute. Conversely let them commute and $i(a, b) \geq 1$, so that both curves are essential. By @eq:mcgs-conjugation the twist about $T_a(b)$ is $T_aT_bT_a^{-1} = T_b$, so $T_a(b)$ is isotopic to $b$ by part 2. But $i(T_a(b), b) = i(a, b)^2 \neq 0$.
 :::
@@ -66,14 +66,14 @@ Let $a$ and $b$ cross once, with $b \cdot a = 1$. A neighbourhood $N$ of $a \cup
 A torus with one hole, drawn as a square with a hole at the corners. From left to right: the curves $a$ and $b$, the image $T_b(a)$ of slope $-1$, and $T_aT_b(a)$, which is $b$ with the other direction.
 :::
 
-On the torus both sides of @eq:mcgs-braid-relation are the matrix $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ with the square $-1$. So on each surface $(T_aT_bT_a)^2$ maps $a$ to $a$ and reverses its direction. In $\operatorname{Mod}(\mathbb{T})$ we also get $(T_aT_b)^6 = (T_aT_bT_a)^4 = 1$. In a torus $N$ with one hole $(T_aT_b)^6$ is the twist about $\partial N$, but we do not need this [@farbmargalit2012].
+On the torus both sides are the matrix $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ with the square $-1$. So on each surface $(T_aT_bT_a)^2$ maps $a$ to $a$ and reverses its direction. In $\operatorname{Mod}(\mathbb{T})$ we also get $(T_aT_b)^6 = (T_aT_bT_a)^4 = 1$.
 
-The group $\pi_1(\mathbb{T} \setminus \{ 0 \})$ is free on $a$ and $b$. Up to conjugation a curve is a cyclic word, and the twists replace letters (a capital letter means the inverse).
+The group $\pi_1(\mathbb{T} \setminus \{ 0 \})$ is free on $a$ and $b$. Up to conjugation a curve is a cyclic word, and the twists replace letters. In the program a capital letter means the inverse.
 
 ::: algorithm alg:mcgs-twist (Twists on words)
-**Input:** a cyclic word $w$ in $a, b$ and their inverses that describes a curve in $\mathbb{T} \setminus \{ 0 \}$. **Output:** the words of $T_a(w)$ and $T_b(w)$.
+**Input:** the cyclic word $w$ of a curve in $\mathbb{T} \setminus \{ 0 \}$. **Output:** the words of $T_a(w)$ and $T_b(w)$.
 
-1. For $T_a$ replace $b$ by $ba$ and $b^{-1}$ by $a^{-1}b^{-1}$. For $T_b$ replace $a$ by $ab^{-1}$ and $a^{-1}$ by $ba^{-1}$.
+1. For $T_a$ replace $b$ by $ba$, and for $T_b$ replace $a$ by $ab^{-1}$, with the inverse words for the inverse letters.
 2. Cancel neighbours that are inverse to each other, also the last letter with the first one.
 :::
 
@@ -85,5 +85,4 @@ For a curve the letters $b^{\pm1}$ of the reduced cyclic word count the crossing
 ::: check chk:mcgs-twists
 1. Compute $T_a^3(b)$ and $T_a^{-1}(b)$ on the torus, and check @eq:mcgs-twist-formula.
 2. Let $i(a, b) = 3$. How many crossings have $T_a^2(b)$ and $b$ at least?
-3. Why does @eq:mcgs-braid-relation imply that $T_a$ and $T_b$ are conjugate?
 :::

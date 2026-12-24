@@ -28,14 +28,12 @@ Let $u_j$ be the loop from $*$ along $e_j$, once around $d_j$ counterclockwise, 
 
 Now we compute. $T_y$ fixes $Y$ and $u_1$, so it sends $Z_1 = u_1Yu_2^{-1}$ to $u_1u_2^{-1}Y = u_1u_3$. Hence
 $$ T_xT_yT_z(e_1) = T_x(u_3^{-1}u_1^{-1}e_1) = u_3^{-1} \cdot X^{-1}u_1^{-1}X \cdot X^{-1}e_1 = U^{-1}u_1^{-1}e_1 . $$
-For the second arc $T_xT_yT_z(e_2) = T_x(u_3^{-1}u_2^{-1}e_2) = U^{-1}u_2^{-1}e_2$ in the same way. For the third arc $T_y$ sends $Z_3 = u_2^{-1}u_1Y$ to $Y^{-1}u_2^{-1}Yu_1Y$, so
-$$ T_yT_z(e_3) = Y^{-1}u_1^{-1}Y^{-1}u_2 \cdot e_3 = Y^{-1}u_1^{-1}u_3^{-1}e_3 , $$
-and $T_x$ sends this to $u_3^{-1}X^{-1}u_2^{-1}X \cdot X^{-1}u_1^{-1}X \cdot u_3^{-1}e_3 = U^{-1}u_3^{-1}e_3$. On the other side of the relation $T_{d_j}(e_j) = u_j^{-1}e_j$ and $T_{d_0}(e_j) = U^{-1}e_j$, since each arc turns left at $d_0$ and at $d_j$. So the right side also sends $e_j$ to $U^{-1}u_j^{-1}e_j$.
+In the same way $T_xT_yT_z(e_2) = T_x(u_3^{-1}u_2^{-1}e_2) = U^{-1}u_2^{-1}e_2$. For the third arc $T_y$ sends $Z_3 = u_2^{-1}u_1Y$ to $Y^{-1}u_2^{-1}Yu_1Y$, so $T_yT_z(e_3) = Y^{-1}u_1^{-1}Y^{-1}u_2 \cdot e_3 = Y^{-1}u_1^{-1}u_3^{-1}e_3$, and $T_x$ sends this to $u_3^{-1}X^{-1}u_2^{-1}X \cdot X^{-1}u_1^{-1}X \cdot u_3^{-1}e_3 = U^{-1}u_3^{-1}e_3$. On the other side of the relation $T_{d_j}(e_j) = u_j^{-1}e_j$ and $T_{d_0}(e_j) = U^{-1}e_j$, since each arc turns left at $d_0$ and at $d_j$. So the right side also sends $e_j$ to $U^{-1}u_j^{-1}e_j$.
 
-The inclusion of $L$ into $S$ extends maps by the identity, so the relation holds in $\operatorname{Mod}(S)$.
+Maps of $L$ extend to $S$ by the identity, so the relation holds in $\operatorname{Mod}(S)$.
 :::
 
-Dehn knew this relation, and Johnson found it again and gave it its name [@johnson1979]. It has three twists on one side and four on the other. This has a strong consequence.
+Dehn knew this relation, and Johnson found it again and gave it its name [@johnson1979]. It has three twists on one side and four on the other, with a strong consequence.
 
 ::: theorem thm:mcgs-perfect (The abelianization) {lean="none: not in Mathlib"}
 1. For $g \geq 3$ each homomorphism from $\operatorname{Mod}(S_g)$ to an abelian group is trivial.
@@ -43,7 +41,7 @@ Dehn knew this relation, and Johnson found it again and gave it its name [@johns
 :::
 
 ::: proof
-1. Let $C$ be a connected surface of genus $g - 3$ with four boundary circles. Glue $L$ and $C$ along their circles. The result is closed, with the genus $(g - 3) + 3 = g$, so it is $S_g$. None of the seven curves in @eq:mcgs-lantern separates it. For $d_j$ this holds because $C$ and $L$ are still connected by three circles. The curve $x$ cuts $L$ into two pieces, and both touch $C$, one at $d_1$ and the other one at $d_3$. The same argument works for $y$ and $z$. By @prop:mcgs-change and @eq:mcgs-conjugation all twists about nonseparating curves are conjugate. So they have the same image $t$ in an abelian group, written with addition. The lantern relation gives $3t = 4t$, so $t = 0$. By @thm:mcgs-dehn-lickorish these twists generate $\operatorname{Mod}(S_g)$.
+1. Let $C$ be a connected surface of genus $g - 3$ with four boundary circles. Glue $L$ and $C$ along their circles. The result is closed, with the genus $(g - 3) + 3 = g$, so it is $S_g$. None of the seven curves in @eq:mcgs-lantern separates it. For $d_j$ this holds because three circles still connect $C$ and $L$. The curves $x$, $y$ and $z$ cut $L$ into two pieces, and both touch $C$. By @prop:mcgs-change and @eq:mcgs-conjugation all twists about nonseparating curves are conjugate. So they have the same image $t$ in an abelian group, written with addition. The lantern relation gives $3t = 4t$, so $t = 0$. By @thm:mcgs-dehn-lickorish these twists generate $\operatorname{Mod}(S_g)$.
 2. Let $h$ be a homomorphism to an abelian group. By the braid relation $h(T_a) = h(T_b) = t$, and $t$ generates the image. From $(T_aT_b)^6 = 1$ we get $12t = 0$. So the abelianization is cyclic, and its order divides $12$. By @thm:bsth-sl2 there is a homomorphism to $\mathbb{Z}/12$ with $S \mapsto 3$ and $U \mapsto 2$, since $4 \cdot 3 = 6 \cdot 2 = 0$ and $2 \cdot 3 = 3 \cdot 2$. It is onto, because $3 - 2 = 1$.
 :::
 
@@ -51,6 +49,5 @@ For $g = 2$ the abelianization is $\mathbb{Z}/10$. This follows from a presentat
 
 ::: check chk:mcgs-lantern
 1. Why does the proof of part 1 fail for $g = 2$?
-2. Glue a disc without marked points to $d_3$. What does @eq:mcgs-lantern say then?
-3. Let $g \geq 3$. Show that $\operatorname{Mod}(S_g)$ has no subgroup of index $2$.
+2. Let $g \geq 3$. Show that $\operatorname{Mod}(S_g)$ has no subgroup of index $2$.
 :::
