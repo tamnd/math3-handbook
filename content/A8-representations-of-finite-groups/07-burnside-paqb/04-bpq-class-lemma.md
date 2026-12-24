@@ -8,7 +8,7 @@ The value $\chi(g)$ is a sum of $\chi(1)$ roots of unity, so $|\chi(g)| \le \chi
 
 Fix $n \ge 1$ and let $\zeta = e^{2\pi i/n}$. The $n$th roots of unity are $\zeta^j$ for $1 \le j \le n$. The root $\zeta^j$ is [[primitive-root-of-unity|primitive]] when $j$ is prime to $n$. Then its powers give all $n$th roots of unity. Let $s$ be the number of these $j$, so that $s$ is the value of [[euler-phi|Euler's function]] at $n$.
 
-::: proposition prop:bpq-primitive-sums (Sums over primitive roots)
+::: proposition prop:bpq-primitive-sums (Sums over primitive roots) {lean="none: the proof needs that a sum of roots of unity fixed by the Galois group of Q(zeta) is rational, which is long and left to a later pass"}
 For each integer $k$, the sum $r_n(k) = \sum_j \zeta^{jk}$ over the $j$ with $1 \le j \le n$ prime to $n$ is an integer.
 :::
 
@@ -20,7 +20,7 @@ Each $r_d(k)$ with $d < n$ is an integer by induction. So $r_n(k)$ is an integer
 
 For $n = 4$ the primitive roots are $\pm i$, and $r_4(k) = i^k + (-i)^k$ takes the values $2, 0, -2, 0$. For a prime $n = p$, the sum is $r_p(k) = -1$ when $p \nmid k$, and $r_p(k) = p - 1$ otherwise.
 
-::: lemma lem:bpq-galois-average (Invariant values are rational)
+::: lemma lem:bpq-galois-average (Invariant values are rational) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 Let $c(x)$ be a polynomial with rational coefficients. If $c(\zeta^j) = c(\zeta)$ for each $j$ prime to $n$, then $c(\zeta)$ is rational.
 :::
 
@@ -36,7 +36,7 @@ Let $\varepsilon_1, \dots, \varepsilon_d$ be $n$th roots of unity, and let $\alp
 $$ \alpha_j = \frac{\varepsilon_1^j + \dots + \varepsilon_d^j}{d} $$
 a companion of $\alpha$. So $\alpha_1 = \alpha$, and each companion is again an average of $d$ roots of unity.
 
-::: lemma lem:bpq-average (Averages of roots of unity)
+::: lemma lem:bpq-average (Averages of roots of unity) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 Let $\alpha$ be the average of $d$ $n$th roots of unity. If all the companions $\alpha_j$ of $\alpha$ are algebraic integers, then $\alpha = 0$ or $|\alpha| = 1$.
 :::
 
@@ -60,7 +60,7 @@ Left: the fifth roots of unity on the unit circle, and the average $\alpha = (1 
 
 ## The class lemma
 
-::: theorem thm:bpq-class-lemma (Burnside's class lemma)
+::: theorem thm:bpq-class-lemma (Burnside's class lemma) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$, and let $C$ be a class of $G$ with $\gcd(|C|, \chi(1)) = 1$. Then for $g \in C$, either $\chi(g) = 0$ or $|\chi(g)| = \chi(1)$.
 :::
 

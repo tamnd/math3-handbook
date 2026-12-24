@@ -1,7 +1,7 @@
 ---
 title: "Trực giao theo cột"
 source: content/A8-representations-of-finite-groups/04-character-tables/02-ctab-columns.md
-source_hash: "2d071335"
+source_hash: "54992695"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các hàng của bảng là trực chuẩn đối với tích trong của Chươ
 $$ \sum_{k=1}^{r} |C_k|\,\chi_i(g_k)\overline{\chi_j(g_k)} = |G|\,\delta_{ij} . $$
 Các cột thỏa một hệ thức cùng loại mà không có trọng số nào, đó là **hệ thức trực giao cột**.
 
-::: theorem thm:ctab-column-orthogonality (Trực giao theo cột)
+::: theorem thm:ctab-column-orthogonality (Trực giao theo cột) {lean="none: chứng minh cần việc các đặc trưng bất khả quy lập thành một cơ sở của không gian các hàm lớp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $g, h \in G$. Khi đó
 $$ \sum_{\chi \in \operatorname{Irr}(G)} \chi(g)\overline{\chi(h)} = \begin{cases} |C_G(g)| & \text{if } h \text{ is conjugate to } g, \\ 0 & \text{otherwise.} \end{cases} $$
 :::

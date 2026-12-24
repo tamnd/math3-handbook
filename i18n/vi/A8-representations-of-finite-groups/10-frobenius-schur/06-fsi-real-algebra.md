@@ -1,7 +1,7 @@
 ---
 title: "Đại số nhóm thực và chỉ số Schur"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/06-fsi-real-algebra.md
-source_hash: "15acce96"
+source_hash: "89b00249"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với một biểu diễn thực $W$, đặt $W_{\mathbb{C}} = \mathbb{C} \otime
 $$ \operatorname{Hom}_{\mathbb{C}G}(U_{\mathbb{C}}, W_{\mathbb{C}}) \cong \mathbb{C} \otimes_{\mathbb{R}} \operatorname{Hom}_{\mathbb{R}G}(U, W) , $$ {#eq:fsi-hom-complex}
 và với $U = W$ đây là một đẳng cấu đại số.
 
-::: theorem thm:fsi-real-wedderburn (Đại số nhóm thực)
+::: theorem thm:fsi-real-wedderburn (Đại số nhóm thực) {lean="none: Mathlib có định lý Wedderburn-Artin nhưng chưa có phân tích đại số nhóm thực của một nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $\chi_1, \dots, \chi_a$ là các đặc trưng bất khả quy kiểu thực của $G$ và $\psi_1, \dots, \psi_b$ là các đặc trưng bất khả quy kiểu quaternion, và cho $\{\theta_1, \overline{\theta_1}\}, \dots, \{\theta_c, \overline{\theta_c}\}$ là các cặp kiểu phức. Khi đó
 $$ \mathbb{R}[G] \cong \prod_{s = 1}^{a} M_{\chi_s(1)}(\mathbb{R}) \times \prod_{t = 1}^{b} M_{\psi_t(1)/2}(\mathbb{H}) \times \prod_{u = 1}^{c} M_{\theta_u(1)}(\mathbb{C}) . $$
 :::

@@ -1,0 +1,12 @@
+key: mahler1939
+type: article
+authors: [Kurt Mahler]
+title: Ein Übertragungsprinzip für konvexe Körper
+journal: Časopis pro pěstování matematiky a fysiky
+volume: 68
+number: 3
+year: 1939
+pages: 93-102
+doi: 10.21136/CPMF.1939.109441
+open: true
+note: In German. Proves that the product of a successive minimum of a convex body and the matching minimum of the polar body lies between 1 and the square of n!, and deduces Khinchin's transference principle.

@@ -4,7 +4,7 @@ title: Tables from permutation characters
 
 The theorem of @sec:symr-characters names the irreducible characters but does not yet compute them. This section shows that $\xi^\lambda$ is $\chi^\lambda$ plus characters of partitions higher in the dominance order. Then the Gram-Schmidt process finds the table.
 
-::: proposition prop:symr-triangular (The permutation characters are triangular)
+::: proposition prop:symr-triangular (The permutation characters are triangular) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 Let $\lambda$ be a partition of $n$. Then
 $$ \xi^\lambda = \chi^\lambda + \sum_{\mu \triangleright \lambda} m_{\lambda\mu}\chi^\mu $$
 with integers $m_{\lambda\mu} \ge 0$.
@@ -20,7 +20,7 @@ For $S_4$ the multiplicities give $\xi^{(3, 1)} = \chi^{(4)} + \chi^{(3, 1)}$, $
 
 The inner products $\langle \xi^\lambda, \xi^\mu \rangle$ follow from @lem:symr-double-cosets.
 
-::: proposition prop:symr-gram (The inner products of the permutation characters)
+::: proposition prop:symr-gram (The inner products of the permutation characters) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 Let $\lambda$ and $\mu$ be partitions of $n$. Then $\langle \xi^\lambda, \xi^\mu \rangle$ is the number of matrices of nonnegative integers with the row sums $\lambda_1, \lambda_2, \dots$ and the column sums $\mu_1, \mu_2, \dots$.
 :::
 
@@ -80,7 +80,7 @@ The character table of $S_5$, with one row for each partition and one column for
 
 The row $\chi^{(3, 1, 1)}$ restricts to $A_5$ as the sum of the two characters of degree $3$ (@cor:mck-index-two), and $\chi^{(3, 1, 1)}$ is the exterior square of $\chi^{(4, 1)}$, by the formula of @prop:chor-sym-alt.
 
-::: corollary cor:symr-rational (The characters of $S_n$ are integers)
+::: corollary cor:symr-rational (The characters of $S_n$ are integers) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 Every character of $S_n$ takes integer values.
 :::
 

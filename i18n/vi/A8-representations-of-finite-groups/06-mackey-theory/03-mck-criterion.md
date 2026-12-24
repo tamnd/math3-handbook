@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn bất khả quy Mackey"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/03-mck-criterion.md
-source_hash: "da50b73a"
+source_hash: "aa0227b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một đặc trưng cảm sinh là bất khả quy khi chuẩn của nó bằng 
 
 Với $s \in G$, đặt $H_s = H \cap sHs^{-1}$. Hai hàm lớp trên một nhóm là rời nhau khi tích trong của chúng bằng $0$. Với các đặc trưng, điều này có nghĩa là chúng không có thành phần bất khả quy chung nào.
 
-::: theorem thm:mck-criterion (Tiêu chuẩn bất khả quy Mackey)
+::: theorem thm:mck-criterion (Tiêu chuẩn bất khả quy Mackey) {lean="none: chứng minh cần việc phân tích một biểu diễn cảm sinh rồi hạn chế theo các lớp kép, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $\psi$ là một đặc trưng của $H$. Khi đó $\operatorname{Ind}_H^G\psi$ bất khả quy khi và chỉ khi cả hai điều sau đều đúng:
 
 1. $\psi$ bất khả quy;
@@ -39,7 +39,7 @@ Ví dụ đầu tiên có $H$ không chuẩn tắc. Cho $H = \{1, (1\ 2)\}$ tron
 
 Khi $H$ chuẩn tắc, $H_s = H$ với mọi $s$, và tiêu chuẩn trở thành một phép thử trên các liên hợp ${}^s\psi$, là các đặc trưng của $H$ (Mục 6.2).
 
-::: proposition prop:mck-normal-criterion (Tiêu chuẩn cho một nhóm con chuẩn tắc)
+::: proposition prop:mck-normal-criterion (Tiêu chuẩn cho một nhóm con chuẩn tắc) {lean="none: chứng minh cần việc phân tích một biểu diễn cảm sinh rồi hạn chế theo các lớp kép, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $H$ là một nhóm con chuẩn tắc của $G$, và cho $\psi$ là một đặc trưng của $H$. Khi đó $\operatorname{Ind}_H^G\psi$ bất khả quy khi và chỉ khi $\psi$ bất khả quy và ${}^s\psi \ne \psi$ với mỗi $s \in G$ mà $s \notin H$.
 :::
 

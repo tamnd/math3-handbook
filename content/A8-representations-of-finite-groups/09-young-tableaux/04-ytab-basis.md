@@ -12,7 +12,7 @@ For a tabloid $\{t\}$ of shape $\lambda$ and $k = 1, \dots, n$, let $m_{ik}(t)$ 
 The dominance order on the six tabloids of shape $(2, 2)$, with the larger tabloids higher and an edge for each cover. The tabloid $\{12|34\}$ is the largest and $\{34|12\}$ the smallest. The tabloids $\{14|23\}$ and $\{23|14\}$ are not comparable.
 :::
 
-::: lemma lem:ytab-dominance-tabloids (Dominance for tabloids)
+::: lemma lem:ytab-dominance-tabloids (Dominance for tabloids) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 Let $t$ be a Young tableau of shape $\lambda$.
 
 1. If $k < l$ and $k$ lies in a lower row of $\{t\}$ than $l$, then $(k\ l)\{t\} \triangleright \{t\}$.
@@ -30,7 +30,7 @@ So for a standard $t$, the tabloid $\{t\}$ occurs in $e_t$ with the coefficient 
 
 For a set $A$ of numbers, let $S_A$ be the group of the permutations of $A$ that fix all other numbers.
 
-::: proposition prop:ytab-garnir (Garnir relations)
+::: proposition prop:ytab-garnir (Garnir relations) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 Let $t$ be a Young tableau of shape $\lambda$. Let $A$ be a set of numbers in column $j$ of $t$ and $B$ a set of numbers in column $j + 1$, with $|A| + |B| > \lambda'_j$. Let $\pi$ run over a set of representatives of the left cosets of $S_A \times S_B$ in $S_{A \cup B}$. Then
 $$ \sum_\pi \varepsilon(\pi)\, e_{\pi t} = 0 . $$ {#eq:ytab-garnir}
 :::
@@ -50,7 +50,7 @@ One step of straightening for shape $(2, 2)$. The tableau $12|43$ has the descen
 
 ## The basis
 
-::: theorem thm:ytab-standard-basis (The standard basis)
+::: theorem thm:ytab-standard-basis (The standard basis) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 The polytabloids $e_t$ of the standard tableaux $t$ of shape $\lambda$ form a basis of $S^\lambda$. Every polytabloid is a combination of them with integer coefficients.
 :::
 
@@ -60,7 +60,7 @@ Independence. A standard tableau has increasing rows, so it is fixed by its tabl
 Spanning. By @lem:ytab-polytabloid-action, $e_{qt} = \pm e_t$ for $q \in C_t$. So every polytabloid is $\pm e_t$ for a tableau $t$ whose columns increase. For such $t$ and for $k \le n$, let $c_{jk}(t)$ be the number of entries $\le k$ in the first $j$ columns. Write $[s] \triangleright [t]$ if $c_{jk}(s) \ge c_{jk}(t)$ for all $j, k$, with some inequality strict. Suppose that some $e_t$ is not an integer combination of standard polytabloids, and choose such a $t$ with $[t]$ maximal. Then $t$ is not standard, so a row has a descent. Apply the Garnir relation above: $e_t = -\sum_{\pi \ne 1}\varepsilon(\pi)e_{\pi t}$, and $e_{\pi t} = \pm e_s$, where $s$ sorts the columns of $\pi t$. The tableau $\pi t$ swaps $A' \subseteq A$ in column $j$ with $B' \subseteq B$ in column $j + 1$, where $|A'| = |B'| \ge 1$ and every number of $B'$ is less than every number of $A'$. For each $k$, column $j$ gains at least as many entries $\le k$ as it loses, and it gains more for $k = \max B'$. The columns $j$ and $j + 1$ together keep their set, and the other columns keep theirs. So $c_{jk}(s) \ge c_{jk}(t)$ for all $k$, with a strict inequality for $k = \max B'$, the other $c_{ik}$ do not change, and $[s] \triangleright [t]$. By the choice of $t$, each $e_s$ is an integer combination of standard polytabloids, and then so is $e_t$, a contradiction.
 :::
 
-::: corollary cor:ytab-dimension (The degree of $\chi^\lambda$)
+::: corollary cor:ytab-dimension (The degree of $\chi^\lambda$) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $\dim S^\lambda = \chi^\lambda(1) = f^\lambda$, the number of standard tableaux of shape $\lambda$. In the basis of the standard polytabloids, every $\sigma \in S_n$ acts on $S^\lambda$ by a matrix of integers.
 :::
 

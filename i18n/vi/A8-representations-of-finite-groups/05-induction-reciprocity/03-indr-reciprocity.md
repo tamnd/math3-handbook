@@ -1,7 +1,7 @@
 ---
 title: "Luật thuận nghịch Frobenius"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/03-indr-reciprocity.md
-source_hash: "387bedd0"
+source_hash: "29e9334b"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Các bậc khớp nhau: $\operatorname{Ind}\psi(1) = 2\psi(1)$ bằng $2$ trong 
 Các đặc trưng bất khả quy của $S_3$ (phía trên) và của $C_3$ (phía dưới). Một cạnh nối $\chi$ với $\psi$ khi $m(\chi, \psi) = \langle \operatorname{Res}\chi, \psi \rangle = \langle \chi, \operatorname{Ind}\psi \rangle$ khác $0$, và ở đây mỗi số như vậy đều bằng $1$. Các cạnh bên dưới một đặc trưng của $S_3$ cho thu hẹp của nó. Các cạnh bên trên một đặc trưng của $C_3$ cho đặc trưng cảm sinh của nó.
 :::
 
-::: corollary cor:indr-constituent (Các thành phần của đặc trưng cảm sinh)
+::: corollary cor:indr-constituent (Các thành phần của đặc trưng cảm sinh) {lean="none: Mathlib có biểu diễn cảm sinh nhưng chưa có công thức cho đặc trưng của chúng, và chứng minh được để lại cho một lượt sau"}
 Cho $\chi \in \operatorname{Irr}(G)$.
 
 1. Có một $\psi \in \operatorname{Irr}(H)$ với $m(\chi, \psi) \ne 0$. Mỗi $\psi$ như vậy là một thành phần của $\operatorname{Res}\chi$, và khi đó $\chi$ là một thành phần của $\operatorname{Ind}\psi$.
