@@ -60,6 +60,8 @@ For the $\theta$-cc let $(p_i)_{i < \theta}$ be a family of conditions. The card
 *Part 2.* By part 1, @thm:pcar-closed and @thm:pcar-cc, the cardinals of $M$ up to $\kappa$ and from $\theta$ on are cardinals of $M[G]$. Let $\kappa < \alpha < \theta$, and let $g = \bigcup G$. For $\eta < \alpha$ let $D_\eta$ be the set of the conditions $p$ with $p(\alpha, \xi) = \eta$ for some $\xi < \kappa$. It is in $M$, and it is dense, since each condition has fewer than $\kappa$ entries in row $\alpha$. So $\xi \mapsto g(\alpha, \xi)$ takes each value $\eta < \alpha$. Hence $|\alpha| \le \kappa$ in $M[G]$, and $\alpha$ is not a cardinal there.
 :::
 
+@fig:pcar-levy-collapse shows what happens to the cardinals.
+
 ::: figure fig:pcar-levy-collapse {fig=f9-pcar-levy-collapse width=0.92}
 The Lévy collapse for $\kappa = \omega_1$. The upper line shows cardinals of $M$, the lower line cardinals of $M[G]$. All cardinals strictly between $\omega_1$ and the inaccessible $\theta$ fall onto $\omega_1$: they become ordinals of size $\aleph_1$. The cardinal $\theta$ is the new $\omega_2$.
 :::

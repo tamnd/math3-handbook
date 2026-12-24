@@ -101,6 +101,8 @@ This is a countable subset of $S$, since $\delta \in S$. Its largest element is 
 *Part 3.* In $M[G]$ the set $\omega_1 \setminus S$ does not meet the club $C$. So it is not stationary. If $\mathbb{C}_S$ were proper in $M$, this would contradict part 3 of @thm:pcar-proper.
 :::
 
+@fig:pcar-club shows the sequence of part 1.
+
 ::: figure fig:pcar-club {fig=f9-pcar-club width=0.92}
 Conditions of $\mathbb{C}_S$ on the line $\omega_1$. The marks on the top line show $S$. Each condition is a closed countable set of points of $S$, and the next one adds points at its end only. The union of the sequence has the supremum $\delta$. It can be closed by adding $\delta$, because $\delta$ is in $S$.
 :::

@@ -6,6 +6,10 @@ Forcing can destroy cardinals. In an extension $M[G]$ there can be a new functio
 
 There are two methods. The first one counts antichains. If all antichains have size less than $\theta$, then the cardinals from $\theta$ on are safe. The second one takes lower bounds of decreasing sequences. If all sequences shorter than $\kappa$ have lower bounds, then the cardinals up to $\kappa$ are safe. Between $\kappa$ and $\theta$ there can be a gap, and sometimes we want one.
 
+::: figure fig:pcar-opening {fig=f9-pcar-opening width=0.95}
+Two posets and the ordinal $\omega_1^M$. Left: finite conditions from $\omega$ to $\omega_1$ give a function whose values are cofinal in $\omega_1^M$, so $\omega_1^M$ becomes countable. Right: countable conditions from $\omega_1$ to $2$ fill the line below $\omega_1^M$ with zeros and ones, and $\omega_1^M$ remains a cardinal.
+:::
+
 Section 7.1 compares two posets that treat $\omega_1$ in different ways. Section 7.2 has the $\theta$-chain condition, and Section 7.3 proves it for posets of partial functions with a general Δ-system lemma. Section 7.4 has closed and distributive posets, and it adds many subsets to one cardinal. Section 7.5 forces with two posets at the same time. Section 7.6 shows with a Suslin tree that a product can lose the countable chain condition. Section 7.7 removes cardinals on purpose, with the Lévy collapse as the main example. Section 7.8 gives one reason why $\omega_1$ survives in all these cases: the poset is proper. In Section 7.9 a program finds Δ-systems and makes a table of lost cardinals.
 
 ## Goals

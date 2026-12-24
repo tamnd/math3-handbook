@@ -49,6 +49,8 @@ We claim that $p$ decides $\check{a} \in \sigma$ for each $a \in A$. If not, the
 So $x = \{a \in A : p \Vdash \check{a} \in \sigma\}$. By @thm:fnam-definability this set is in $M$, a contradiction.
 :::
 
+@fig:pcar-product shows the models of the theorem.
+
 ::: figure fig:pcar-product {fig=f9-pcar-product width=0.7}
 Four models. Each arrow is a generic extension, with the filter next to it. Both ways from $M$ to the top give the same model, and the two models in the middle have only the sets of $M$ in common.
 :::
@@ -74,7 +76,7 @@ Each half of the product is isomorphic to $\operatorname{Fn}(\omega, 2)$. By @th
 Now read this from the other side. If you add a Cohen real, and then a second one over the new model, then one Cohen real has done the work of both. After $M[c_0]$ there is always one more real to come: $M \subsetneq M[c_0] \subsetneq M[c]$.
 :::
 
-In the same way $\operatorname{Fn}(\omega_2 \times \omega, 2)$ splits at each $\alpha < \omega_2$ into the rows before $\alpha$ and the rest. So $M[G]$ is an extension of $M[G_\alpha]$, where $G_\alpha$ knows the first $\alpha$ rows, and the row $g_\alpha$ is a Cohen real over $M[G_\alpha]$. Chapters 8 and 11 use this again and again: a set in $M[G]$ is often already in the model of a small part, and the rest of the poset is a poset of the same kind.
+In the same way $\operatorname{Fn}(\omega_2 \times \omega, 2)$ splits at each $\alpha < \omega_2$ into the rows before $\alpha$ and the rest. So $M[G]$ is an extension of $M[G_\alpha]$, where $G_\alpha$ knows the first $\alpha$ rows, and the row $g_\alpha$ is a Cohen real over $M[G_\alpha]$. Chapters 8 and 11 use this again and again. A set in $M[G]$ is often already in the model of a small part, and the rest of the poset is a poset of the same kind.
 
 ::: check chk:pcar-product
 1. Let $\mathbb{Q}$ have only the element $\mathbb{1}$. What does @thm:pcar-product say?

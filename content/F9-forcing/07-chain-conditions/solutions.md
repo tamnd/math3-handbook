@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:pcar-chain-condition
-1. The poset has the $\aleph_6$-cc by @prop:pcar-small. So $\omega$ and all cardinals from $\omega_6^M$ on are safe. For $\omega_1^M, \dots, \omega_5^M$ the size alone says nothing.
+1. The poset has the $\aleph_6$-cc by @prop:pcar-small. So $\omega$ and all cardinals from $\omega_6^M$ on are safe. For $\omega_1^M, \dots, \omega_5^M$ the size says nothing.
 2. Only in part 3. If $\theta$ is singular, then $\theta$ is a supremum of smaller cardinals, and nothing protects them. All regular cardinals $\mu \ge \theta$ are larger than $\theta$ then, and the proof for them does not change.
 3. They are $\omega$, $\omega_3^M$ and $\omega_4^M$. The poset has size $\aleph_2$ in $M$, so it has the $\omega_3$-cc, and it makes $\omega_2^M$ countable.
 4. The poset is countable, so it has the ccc, and the cardinals are the same in both models. By @prop:pcar-power-bound with $\kappa = \omega_3$ we have $2^{\aleph_3} \le \aleph_0^{\aleph_3} = \aleph_4$ in $M[G]$. So $2^{\aleph_3} = \aleph_4$.

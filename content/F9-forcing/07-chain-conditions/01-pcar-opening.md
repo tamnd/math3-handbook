@@ -8,17 +8,13 @@ Let $M$ be a countable transitive model of ZFC. An ordinal of $M$ that is a card
 
 *A new subset of $\omega_1$.* Let $\mathbb{Q} = \operatorname{Fn}(\omega_1, 2, \omega_1)^M$. A condition is a countable partial function from $\omega_1^M$ to $2$. Again $g = \bigcup G$ is new, and the set $\{\alpha : g(\alpha) = 1\}$ is a new subset of $\omega_1^M$. But by @thm:cnch-force-ch there is no new function from $\omega$ into a set of $M$. So $M[G]$ has no new real, and $\omega_1^M$ is still uncountable.
 
-::: figure fig:pcar-opening {fig=f9-pcar-opening width=0.95}
-Two posets and the ordinal $\omega_1^M$. Left: finite conditions from $\omega$ to $\omega_1$ give a function whose values are cofinal in $\omega_1^M$, so $\omega_1^M$ becomes countable. Right: countable conditions from $\omega_1$ to $2$ fill the line below $\omega_1^M$ with zeros and ones, and $\omega_1^M$ remains a cardinal.
-:::
-
 The two posets of @fig:pcar-opening differ in two sizes.
 
 *The size of antichains.* An antichain is a set of pairwise incompatible conditions. It is a list of possible answers to one question. In $\mathbb{P}$ the question "What is $g(0)$?" has $\aleph_1$ possible answers, and the conditions $\{(0, \alpha)\}$ with $\alpha < \omega_1$ form an antichain. If each question had only countably many possible answers, then $M$ could guess a countable set that contains $g(0)$, one that contains $g(1)$, and so on. Then $g$ would not be onto $\omega_1^M$. This is how the countable chain condition works in Chapter 6.
 
 *The length of decreasing sequences with a lower bound.* In $\mathbb{Q}$ each sequence $p_0 \ge p_1 \ge p_2 \ge \dots$ in $M$ has the lower bound $\bigcup_n p_n$. So one condition can answer countably many questions. In $\mathbb{P}$ this is false: the union of infinitely many conditions can be infinite.
 
-Neither size alone tells everything. $\mathbb{Q}$ protects $\omega_1$ by its lower bounds, and it has antichains of size $2^{\aleph_0}$. Does it protect $\omega_2$? This depends on the value of $2^{\aleph_0}$ in $M$, and Section 7.4 gives the answer.
+One size does not tell everything. $\mathbb{Q}$ protects $\omega_1$ by its lower bounds, and it has antichains of size $2^{\aleph_0}$. Does it protect $\omega_2$? This depends on the value of $2^{\aleph_0}$ in $M$, and Section 7.4 gives the answer.
 
 | | $\operatorname{Fn}(\omega, \omega_1)$ | $\operatorname{Fn}(\omega_1, 2, \omega_1)$ |
 | --- | --- | --- |

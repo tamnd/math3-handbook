@@ -33,7 +33,7 @@ Let $\mathbb{P} \in M$ be $\sigma$-closed in $M$, let $T \in M$ be a tree of hei
 :::
 
 ::: exercise exr:pcar-sigma-stationary {level=2}
-Let $\mathbb{P}$ be $\sigma$-closed in $M$, and let $S \in M$ be a stationary subset of $\omega_1$ in $M$. Show without elementary submodels that $S$ is stationary in $M[G]$: given $p \Vdash$ "$\dot{C}$ is a club in $\check{\omega}_1$", build a decreasing sequence $(p_\alpha)_{\alpha < \omega_1}$ below $p$ and an increasing continuous sequence $(\gamma_\alpha)_{\alpha < \omega_1}$ of ordinals such that $p_\alpha \Vdash \check{\gamma}_\alpha \in \dot{C}$ for each limit $\alpha > 0$.
+Let $\mathbb{P}$ be $\sigma$-closed in $M$, and let $S \in M$ be a stationary subset of $\omega_1$ in $M$. Show without elementary submodels that $S$ is stationary in $M[G]$. For this let $p$ force that $\dot{C}$ is a club in $\check{\omega}_1$. Build a decreasing sequence $(p_\alpha)_{\alpha < \omega_1}$ below $p$ and an increasing continuous sequence $(\gamma_\alpha)_{\alpha < \omega_1}$ of ordinals. They have $p_\alpha \Vdash \check{\gamma}_\alpha \in \dot{C}$ for each limit $\alpha > 0$.
 :::
 
 ::: exercise exr:pcar-chain-union {level=2}
@@ -97,7 +97,7 @@ For $\theta = \omega_1$ and a countable ordinal $\alpha$, the set $U$ in the pro
 
 ## Talk about it
 
-- Two friends disagree. One says that $\omega_2^M$ is "really" $\omega_1$ after the collapse. The other says that $\omega_1^M$ was never uncountable, since $M$ is countable. What would you tell them?
+- Two friends disagree. One says: "After the collapse $\omega_2^M$ is the true $\omega_1$." The other says that $\omega_1^M$ was never uncountable, since $M$ is countable. What would you tell them?
 - *Teach it.* Explain with the two rows of @fig:pcar-spectrum why chain conditions protect large cardinals and closure protects small ones.
 - Why is a chain condition a statement about the pair of a model and a poset, and not about the poset only?
 - Project: choose three posets of partial functions, and draw for each of them the row of the cardinals of $M$, the gap, and the names in $M[G]$, first under GCH and then for $2^{\aleph_0} = \aleph_5$.
