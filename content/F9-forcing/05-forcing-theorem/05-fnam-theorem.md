@@ -106,7 +106,7 @@ For *atomic* formulas there is one definition by recursion. This is also true fo
 
 ::: check chk:fnam-theorem
 1. In the step for negation, where exactly do we use that $G$ meets a dense set, and which one?
-2. Let $\{\mathbb{1}\}$ be the only member of a filter on $\{\mathbb{1}, a, b\}$. This filter is not generic. Find a statement with the name $\{(\emptyset, a)\}$ that is true for the values and that $\mathbb{1}$ does not force.
+2. Let $\mathbb{1}$ be the only member of a filter on $\{\mathbb{1}, a, b\}$. This filter is not generic. Find a statement with the name $\{(\emptyset, a)\}$ that is true for the values and that $\mathbb{1}$ does not force.
 3. Which part of the proof of @thm:fnam-definability needs that $M$ is countable?
 4. Let $p \Vdash \varphi \to \psi$ and let $q \Vdash \varphi$ with $q$ compatible with $p$. Is there a condition that forces $\psi$?
 :::
