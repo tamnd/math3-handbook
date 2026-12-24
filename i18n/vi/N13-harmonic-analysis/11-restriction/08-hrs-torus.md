@@ -1,7 +1,7 @@
 ---
 title: "Các điểm nguyên trên một đường tròn"
 source: content/N13-harmonic-analysis/11-restriction/08-hrs-torus.md
-source_hash: "7c650b35"
+source_hash: "1ee08cf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,8 @@ Với $n = 3$ đây là miền $s > 3$. Mục 11.4 cho $s \ge 4$, và Guth chứ
 3. *Phép tách rời* (decoupling) là một định lý của Bourgain và Demeter [@bourgaindemeter2015]. Cho $S$ là mặt cầu đơn vị, và cắt lân cận bán kính $\delta$ của nó thành các mảnh $\tau$ có đường kính vào khoảng $\delta^{1/2}$. Cho $\hat f$ có giá trong lân cận đó, và cho $f_\tau$ là phần của $f$ có biến đổi nằm trong $\tau$. Khi đó với $2 \le s \le \frac{2(n+1)}{n-1}$ và mọi $\varepsilon > 0$
 $$ \lVert f \rVert_s \le C_\varepsilon \, \delta^{-\varepsilon} \, \Big( \sum_\tau \lVert f_\tau \rVert_s^2 \Big)^{1/2} . $$ {#eq:hrs-decoupling}
 :::
+
+Một bản thảo của OpenAI, đề ngày 25 tháng 10 năm 2026, tuyên bố một chứng minh của giả thuyết Bochner-Riesz với mọi $n \ge 2$ [@openai2026aj]. Bản này cũng tuyên bố một chứng minh của giả thuyết hạn chế với mọi $n \ge 2$, trừ các cặp có $\frac{n+1}{p'} = \frac{n-1}{q}$. Điều này bao gồm cả @eq:hrs-restriction-conjecture. Vào lúc viết sách, bản thảo này chưa được bình duyệt, và chương này không dùng đến nó.
 
 Giới hạn trên của $s$ trong @eq:hrs-decoupling là số mũ của Stein và Tomas. Cả giả thuyết hạn chế lẫn giả thuyết Bochner-Riesz đều có hệ quả cho các tập mỏng chứa một đoạn thẳng theo mỗi hướng. Chương 12 giải thích điều này.
 
