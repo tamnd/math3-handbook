@@ -31,7 +31,7 @@ $$ \mathcal{P}(\omega) \subseteq \bigcup_{\alpha, \beta < \omega_1} L_\beta[A \c
 There are $\aleph_1 \cdot \aleph_1 = \aleph_1$ pairs $(\alpha, \beta)$ (@thm:crd-hessenberg), and each of the sets on the right is countable. So the union has at most $\aleph_1$ elements (@thm:crd-union-bound), and $2^{\aleph_0} = \aleph_1$.
 :::
 
-What about a larger set $A$? For $A \subseteq \omega_2$ the proof gives $2^\kappa = \kappa^+$ for $\kappa \ge \omega_2$. For $\kappa = \omega$ the pairs are now collapsed subsets of countable ordinals, and there may be too many of them. In fact CH can fail in $\mathbf{L}[A]$ for a set $A \subseteq \omega_2$: each model of ZFC with $\mathfrak{c} = \aleph_2$ has such a set $A$ that lists $\aleph_2$ reals.
+What about a larger set $A$? For $A \subseteq \omega_2$ the proof gives $2^\kappa = \kappa^+$ for $\kappa \ge \omega_2$. For $\kappa = \omega$ the pairs now contain subsets of countable ordinals, the images of $A$ under the collapse, and there may be too many of them. In fact CH can fail in $\mathbf{L}[A]$ for a set $A \subseteq \omega_2$: each model of ZFC with $\mathfrak{c} = \aleph_2$ has such a set $A$ that lists $\aleph_2$ reals.
 
 ## The ω₁ of L[a]
 

@@ -66,6 +66,8 @@ title: Solutions
 4. For each $n \ge 1$. At the place $k = 1$ there are only two subsets, $\emptyset$ and $\{0\}$. If we guess both, each set is caught there.
 :::
 
+## Exercises
+
 ::: solution exr:gchl-order-v3
 $L_1 = \{0\}$ and $L_2 = \{0, 1\}$, so $0$ comes first and $1$ second. The sets $\{1\}$ and $2$ are new in $L_3$, so we need the first codes over $L_2$.
 
