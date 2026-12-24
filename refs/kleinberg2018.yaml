@@ -1,0 +1,10 @@
+key: kleinberg2018
+type: article
+authors: [Robert Kleinberg, Will Sawin, David E. Speyer]
+title: "The growth rate of tri-colored sum-free sets"
+journal: Discrete Analysis
+year: 2018
+pages: "12"
+doi: 10.19086/da.3734
+open: true
+note: Together with a paper of Pebody it shows that the bound for the version with three sets has the right base.
