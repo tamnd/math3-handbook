@@ -14,11 +14,11 @@ Nothing more, as J. Hartmanis proved in 1968 [@hartmanis1968]. @exr:tihi-crossin
 If a machine with one tape, on which the input is written, decides $A$ in time $o(n \log n)$, then $A$ is a regular language.
 :::
 
-The *crossing sequence* at a border between two cells is the list of the states in which the head crosses it, in the order of time. F5 used these lists for its lower bound for the palindromes. They contain all that one side of the tape learns about the other. If the crossing sequences at two borders of a word are equal, we can cut out the part between them, and the machine does not notice it.
+The *crossing sequence* at a border between two cells is the list of the states in which the head crosses it, in the order of time. F5 used these lists for its lower bound for the palindromes. If the crossing sequences at two borders of a word are equal, we can cut out the part between them, and the machine does not notice it.
 
-The time is the sum of the lengths of all crossing sequences. If the time is $o(n \log n)$, then on average a sequence is shorter than any fixed multiple of $\log n$. There are fewer than $n$ different sequences that are so short, so some of them occur again and again. One can then shorten each word without losing its longest crossing sequence. It follows that all crossing sequences have a bounded length. A finite automaton can then guess them from left to right and check that neighbors fit together.
+The time is the sum of the lengths of all crossing sequences. If it is $o(n \log n)$, many of them are so short that some sequence occurs again and again. Such cuts then show that all crossing sequences have a bounded length, and a finite automaton can decide $A$.
 
-The bound is sharp. The set $\{ 0^k 1^k : k \geq 0 \}$ is not regular, but a machine with one tape decides it in time $O(n \log n)$. It checks that no $0$ comes after a $1$, and then it sweeps over the word again and again. In each sweep it compares the parities of the numbers of remaining zeros and ones, and it erases every second $0$ and every second $1$. After about $\log n$ sweeps nothing remains, and the two numbers were equal exactly if all parities agreed.
+The bound is sharp. The set $\{ 0^k 1^k : k \geq 0 \}$ is not regular, but a machine with one tape decides it in time $O(n \log n)$. It checks that no $0$ comes after a $1$, and then it sweeps over the word again and again. In each sweep it compares the parities of the numbers of remaining zeros and ones, and it erases every second $0$ and every second $1$. After about $\log n$ sweeps nothing remains. The two numbers were equal exactly if all parities agreed.
 
 With a second tape this is false. The machine Pal2 of @sec:tihi-opening decides the palindromes in $3n + 4$ steps, and they are not a regular language.
 

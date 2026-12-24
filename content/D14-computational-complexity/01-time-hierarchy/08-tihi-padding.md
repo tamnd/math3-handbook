@@ -31,9 +31,9 @@ Part 2 uses twice that $T$ is constructible: for the test of a padded word and f
 Let a machine $N$ decide $A$ in time $2^n$, for $n \geq 2$. For a word $x$ with $10$ letters, the padded word is $x \, 0 \, 1^{1024}$ with $1035$ letters. $N$ takes at most $1024$ steps on $x$, so its time is linear in the padded length. A deterministic machine for $A'$ that takes $m^3$ steps gives one for $A$ that takes about $1035^3 \approx 1.1 \cdot 10^9$ steps on $x$, and in general about $8^n$ steps.
 :::
 
-So if $\mathrm{EXP} \neq \mathrm{NEXP}$, then $\mathrm{P} \neq \mathrm{NP}$: differences go down. If $\mathrm{EXP} = \mathrm{NEXP}$, it is still possible that $\mathrm{P} \neq \mathrm{NP}$, because a word cannot be made shorter. Chapter 2 finds what an equality for large bounds says about the sets in $\mathrm{NP}$ with few words.
+So if $\mathrm{EXP} \neq \mathrm{NEXP}$, then $\mathrm{P} \neq \mathrm{NP}$: differences go down. The proof does not work in the other direction, because a word cannot be made shorter. Chapter 2 finds what an equality for large bounds says about the sets in $\mathrm{NP}$ with few words.
 
-Part 2 starts from the exponent $2$ and not from $1$, because $\mathrm{DTIME}(n) = \mathrm{NTIME}(n)$ is false for the machines of this chapter. W. J. Paul, N. Pippenger, E. Szemerédi and W. T. Trotter proved this in 1983 [@paul1983]. We state their theorem without proof. Its method does not carry over to $n^2$.
+Part 2 starts from the exponent $2$ and not from $1$, because $\mathrm{DTIME}(n) \neq \mathrm{NTIME}(n)$ for the machines of this chapter. W. J. Paul, N. Pippenger, E. Szemerédi and W. T. Trotter proved this in 1983 [@paul1983]. We do not prove it here. Their method does not carry over to $n^2$.
 
 ## The classes so far
 
@@ -43,13 +43,13 @@ Part 2 starts from the exponent $2$ and not from $1$, because $\mathrm{DTIME}(n)
 The classes of this chapter. A line from one class up to another means that the lower class is contained in the upper one. Thick lines are inclusions that are known to be strict. For the thin lines we do not know this. The dashed arcs also show strict inclusions, over two steps each.
 :::
 
-The hierarchy theorems separate two classes of the same kind with different bounds: $\mathrm{DTIME}(n) \subsetneq \mathrm{DTIME}(n^2) \subsetneq \mathrm{P} \subsetneq \mathrm{EXP}$ and $\mathrm{NP} \subsetneq \mathrm{NEXP}$. The theorem of 1983 separates two kinds of machines at one bound. For the bound $n^2$ we have no such proof. On 24 December 2026 all of the following were open:
+The hierarchy theorems separate classes of the same kind with different bounds. The theorem of 1983 separates two kinds of machines at one bound. On 24 December 2026 all of the following were open:
 
 - Is $\mathrm{P} = \mathrm{NP}$?
 - Is $\mathrm{NP} = \mathrm{EXP}$?
 - Is $\mathrm{EXP} = \mathrm{NEXP}$?
 
-Since $\mathrm{P} \subseteq \mathrm{NP} \subseteq \mathrm{EXP}$ and $\mathrm{P} \neq \mathrm{EXP}$, at least one of the first two answers is no. Since $\mathrm{NP} \neq \mathrm{NEXP}$, the second and the third answer cannot both be yes. The class $\mathrm{E}$ gives an odd example: $\mathrm{NP} \neq \mathrm{E}$ is easy to prove, but nobody knows if one of the two classes contains the other (@exr:tihi-np-e).
+Since $\mathrm{P} \subseteq \mathrm{NP} \subseteq \mathrm{EXP}$ and $\mathrm{P} \neq \mathrm{EXP}$, at least one of the first two answers is no. Since $\mathrm{NP} \neq \mathrm{NEXP}$, the second and the third answer cannot both be yes. The inequality $\mathrm{NP} \neq \mathrm{E}$ is easy to prove, but on 24 December 2026 it was open if one of the two classes contains the other (@exr:tihi-np-e).
 
 ::: check chk:tihi-padding
 1. A set $A$ is in $\mathrm{NTIME}(n^6)$. How many ones does the proof of Part 2 add to a word of length $10$, for $T(n) = n^6$?

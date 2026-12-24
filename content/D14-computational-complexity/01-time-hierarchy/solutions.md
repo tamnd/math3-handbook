@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:tihi-opening
 1. Pal takes $\frac{101 \cdot 102}2 + 1 = 5152$ steps, and Pal2 takes $304$.
 2. From $n = 5$ on, with $19$ steps against $22$. The inequality $3n + 4 < \frac{(n+1)(n+2)}2 + 1$ says $(n - 4)(n + 1) > 0$. For $n = 4$ both take $16$ steps.
-3. Another machine for the same set can be faster. A lower bound must speak about all machines.
+3. Another machine for the same set can be faster.
 :::
 
 ::: answer chk:tihi-machines
@@ -19,42 +19,42 @@ title: Solutions
 ::: answer chk:tihi-clocks
 1. We have $T(n) = n + \ell(n + 1)$. The machine counts the input in $O(n)$ steps, adds $1$, counts the digits of the numeral, and adds. Also $T(n) \geq n + 1$.
 2. As many as from $0$ up to $1024$, so $2 \cdot 1024 - 1 = 2047$.
-3. No. A set has many machines. We need that each set of $\mathrm{P}$ occurs, not that it occurs once.
+3. No. We need that each set of $\mathrm{P}$ occurs, not that it occurs once.
 :::
 
 ::: answer chk:tihi-universal
 1. After round $5$ they are $1, 0, 1$. After round $6$ they are $0, 1, 1$, after round $7$ they are $1, 1, 1$, and after round $8$ they are $0, 0, 0$. In round $8$ there are three carries, and $e_3$ becomes $1$.
 2. On each side $6(1 + 2 + 4 + 8 + 16) = 186$, together $372$.
-3. Stage 1 fails, because the machine does not know when to stop. The machine $Z$ still simulates $M$ with zones, its heads move in the same way for all inputs of one length, and after $s$ rounds it has spent $O(s \log s)$ steps. If it stops when $M$ halts, the number of steps can depend on $x$.
+3. Stage 1 fails, because the machine does not know when to stop. The machine $Z$ still simulates $M$ with zones, and its heads move in the same way for all inputs of one length. If it stops when $M$ halts, the number of steps can depend on $x$.
 :::
 
 ::: answer chk:tihi-hierarchy
 1. For $(n^2, n^2 \log n)$ no, because $f \log f$ is of the same order as $g$. For $(n^2, n^2 \log^2 n)$ yes. For $(2^n, 2^{n+5})$ no, and the two classes are equal, since the bounds differ by a constant factor.
-2. It must give some answer, and any answer will do. In the proof the clock does not run out for the word $w$ that gives the contradiction. If $D$ accepted when the clock runs out, the proof would work in the same way.
+2. Any answer will do. In the proof the clock does not run out for the word $w$ that gives the contradiction, so the proof also works if $D$ accepts when the clock runs out.
 3. The proof of @prop:tihi-exp-complete decides $K_{\mathrm{EXP}}$ in time $O(2^{3m})$, so it is in $\mathrm{E}$. A set $A \in \mathrm{EXP}$ reduces to it, but the image of $x$ can be much longer than $x$, about $n^k$ letters. So the reduction gives time $2^{O(n^k)}$ for $A$ and not $2^{O(n)}$.
 :::
 
 ::: answer chk:tihi-ntime
 1. There are $2^n$ paths, one for each word $y$, and one of them accepts.
-2. The machine $D$ must compute $L = i \cdot f(h)$ to know whether $|w| < L$, and it has only $o(g(n))$ steps for this. In the deterministic theorem $D$ never computes $f$.
+2. The machine $D$ must compute $L = i \cdot f(h)$ to know whether $|w| < L$, and the clock leaves at most $g(n)$ steps for this. In the deterministic theorem $D$ never computes $f$.
 3. The root $110\,10$ has $h = 5$, and $L = 2 \cdot 25 = 50$. The leaves have the length $55$.
 :::
 
 ::: answer chk:tihi-gap
 1. $a_0 = 3$ and $r(3) = 9$, then $a_1 = 10$ and $r(10) = 100$, then $a_2 = 101$ and $r(101) = 10\,201$. So $I_0 = \{4, \dots, 9\}$, $I_1 = \{11, \dots, 100\}$ and $I_2 = \{102, \dots, 10\,201\}$.
 2. $I_0 = \{5, \dots, 16\}$ contains none of the three times, because $4$ is not in it. So $t(3) = 4$.
-3. The number $t(n)$ takes care of the machines $M_1, \dots, M_n$ only. A machine $M_i$ is not looked at for the lengths $n < i$.
+3. The number $t(n)$ takes care of $M_1, \dots, M_n$ only, so $M_i$ is not looked at for the lengths $n < i$.
 :::
 
 ::: answer chk:tihi-padding
 1. $\sqrt{10^6} = 1000$ ones.
 2. If $\mathrm{NP}$ were $\mathrm{EXP}$ too, then $\mathrm{P} = \mathrm{EXP}$, against @cor:tihi-p-exp.
-3. We would have to turn a word $x$ of a set in $\mathrm{NP}$ into a much shorter word, such that a machine with exponential time on the short word is polynomial in $|x|$. There are far fewer short words than long ones, so different $x$ would get the same short word.
+3. We would have to turn each word $x$ into a much shorter one. There are far fewer short words than long ones, so different $x$ would get the same short word.
 :::
 
 ::: answer chk:tihi-link-one-tape
 1. It is not $o(n \log n)$. So there is a constant $a > 0$ with $T(n) \geq a \, n \log n$ for infinitely many $n$.
-2. The numbers of zeros that remain are $5, 2, 1, 0$, so there are three sweeps. The numbers of ones are the same.
+2. Three. The numbers of zeros that remain are $5, 2, 1, 0$, and those of ones are the same.
 :::
 
 ## Exercises
@@ -93,7 +93,7 @@ against the hypothesis. So only the zones $0, \dots, q$ change. The zone $v$ is 
 ::: solution exr:tihi-p-not-fixed
 Let $f(n) = \max(n^k, n + 1)$ and $g(n) = \max(n^{k+1}, n + 1)$ with $k \geq 2$. Then $g$ is time-constructible, and $f(n) \log f(n) = O(n^k \log n) = o(n^{k+1})$. So there is a set in $\mathrm{DTIME}(n^{k+1}) \subseteq \mathrm{P}$ that is not in $\mathrm{DTIME}(n^k)$. For $k = 1$ use $\mathrm{DTIME}(n) \subseteq \mathrm{DTIME}(n^2)$.
 
-This separates classes of deterministic machines from each other. About $\mathrm{NP}$ it says only that $\mathrm{NP} \not\subseteq \mathrm{DTIME}(n^k)$ for each $k$, since $\mathrm{P} \subseteq \mathrm{NP}$. All these sets could still be in $\mathrm{P}$.
+About $\mathrm{NP}$ this says only that $\mathrm{NP} \not\subseteq \mathrm{DTIME}(n^k)$ for each $k$, since $\mathrm{P} \subseteq \mathrm{NP}$. All these sets could still be in $\mathrm{P}$.
 :::
 
 ::: solution exr:tihi-e-exp
@@ -107,7 +107,7 @@ On an input of length $m$, find the last $0$, check the number of the ones, and 
 :::
 
 ::: solution exr:tihi-np-e
-$\mathrm{NP}$ is closed under $\le_p$ by @prop:npc-p-closed, and $\mathrm{E}$ is not, by @exr:tihi-e-not-closed. So the classes are different. The proof does not name a set in one class that is outside the other. It says only this: if $\mathrm{E} \subseteq \mathrm{NP}$, then the set $A$ of the last solution is in $\mathrm{NP}$ and not in $\mathrm{E}$. If $\mathrm{E} \not\subseteq \mathrm{NP}$, some set is in $\mathrm{E}$ and not in $\mathrm{NP}$. We do not know which case holds.
+$\mathrm{NP}$ is closed under $\le_p$ by @prop:npc-p-closed, and $\mathrm{E}$ is not, by @exr:tihi-e-not-closed. So the classes are different. The proof does not say which class contains a set that is not in the other. If $\mathrm{E} \subseteq \mathrm{NP}$, then the set $A$ of the last solution is in $\mathrm{NP}$ and not in $\mathrm{E}$. Otherwise some set is in $\mathrm{E}$ and not in $\mathrm{NP}$. On 24 December 2026 it was open which case holds.
 :::
 
 ::: solution exr:tihi-exp-hard
@@ -123,11 +123,11 @@ Suppose that also $\mathrm{P} = \mathrm{NP}$. Then $\mathrm{P} \subseteq \mathrm
 :::
 
 ::: solution exr:tihi-one-tape-speedup
-Fix an integer $m \geq \max(2, \frac 6\varepsilon)$. As in @thm:tihi-speedup, one cell shall hold a block of $m$ cells. But there is no second tape, so the machine must collect the blocks in place. For $b = 1, 2, 3, \dots$ it goes to the first letter that is still there, reads $m$ letters into its state, erases them, and looks if another letter follows. Then it goes back to the cell $b$ and writes the block there as one symbol. For the block $b$ the head walks at most $2(bm + 1)$ steps. There are $\lceil \frac nm \rceil$ blocks, so the sum is at most
+Fix an integer $m \geq \max(2, \frac 7\varepsilon)$. As in @thm:tihi-speedup, one cell shall hold a block of $m$ cells. But there is no second tape, so the machine must collect the blocks in place. For $b = 1, 2, 3, \dots$ it goes to the first letter that is still there, reads $m$ letters into its state, erases them, and looks if another letter follows. Then it goes back to the cell $b$ and writes the block there as one symbol. For the block $b$ the head walks at most $2(bm + 1)$ steps. There are $\lceil \frac nm \rceil$ blocks, so the sum is at most
 $$ \sum_{b=1}^{\lceil n/m \rceil} 2(bm + 1) \leq \frac{n^2}m + O(n) . $$
-Then the head goes back to the first block, in $O(n)$ steps. Now the machine works in stages of six steps for $m$ steps of $M$, as in the proof of the theorem, with one tape instead of $k + 1$. This takes at most $\frac{6 T(n)}m + 6$ steps. At the end it writes the answer under its head. The total is at most $\varepsilon \, T(n) + \varepsilon \, n^2 + O(n)$.
+Then the head goes back to the first block, in $O(n)$ steps. Now the machine works in stages of at most seven steps for $m$ steps of $M$, as in the proof of the theorem. The seventh step is needed because a head of F5 cannot stay on a cell: after it has written a neighbor block, it must leave this block and come back. This takes at most $\frac{7 T(n)}m + 7$ steps. At the end it writes the answer under its head. The total is at most $\varepsilon \, T(n) + \varepsilon \, n^2 + O(n)$.
 
-The term $n^2$ is the price for moving the letters together. A letter in the middle of the word must be carried over a distance of about $\frac n2$, and only $m$ letters go in one trip. In @thm:tihi-speedup the head of the input tape reads while another head writes, so no letter is carried. If $T(n) \geq n^2$, the term $\varepsilon \, n^2$ is at most $\varepsilon \, T(n)$, and it does no harm.
+The term $n^2$ is the price for moving the letters together. A letter in the middle of the word must be carried over about $\frac n2$ cells, and only $m$ letters go in one trip. In @thm:tihi-speedup one head reads while another head writes, so no letter is carried.
 :::
 
 ::: solution exr:tihi-not-constructible
@@ -172,7 +172,7 @@ The test `TestRandomWalk` makes three runs for each number of rounds. The moved 
 | $2^{16}$ | $3.054$ | $3.074$ | $3.049$ | $18$ |
 | $2^{19}$ | $3.059$ | $3.069$ | $3.075$ | $21$ |
 
-For a carry into the zone $v$, the head must move by about $2^v$ cells in one direction. A random walk needs about $(2^v)^2 = 4^v$ rounds for this. So the zone $v$ is the last zone in about $T / 4^v$ of $T$ rounds, up to a constant factor. Each of these rounds moves $2 \cdot 2^v$ symbols, and the sum over $v$ is at most a constant times $\sum_v \frac{T}{4^v} \cdot 2 \cdot 2^v \leq 4T$. So the average stays bounded. This is a heuristic count, not a proof, and the runs agree with it. The oblivious machine of @lem:tihi-zones gains nothing from it, because its heads visit the zones at the times of the timetable, whether symbols move or not.
+For a carry into the zone $v$, the head must move by about $2^v$ cells in one direction, and a random walk needs about $4^v$ rounds for this. So the zone $v$ is the last zone in about $T / 4^v$ of $T$ rounds, and each of these moves $2 \cdot 2^v$ symbols. The sum over $v$ is at most a constant times $T$. This is a heuristic count, not a proof, and the runs agree with it. The oblivious machine of @lem:tihi-zones gains nothing, because its heads visit the zones whether symbols move or not.
 :::
 
 ::: solution exr:tihi-lean

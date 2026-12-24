@@ -131,6 +131,3 @@ func (z *Tape) Word() string {
 	}
 	return string(w)
 }
-
-// Timetable gives the largest zone that round t visits, the exponent of 2 in t.
-func Timetable(t int) int { return bits.TrailingZeros(uint(t)) }

@@ -41,13 +41,13 @@ A subtraction can change many digits. But counting down from $T(n)$ to $0$ chang
 So each set in $\mathrm{DTIME}(T)$ has a machine that halts in time $O(T(n))$ by its construction. This gives a list of all sets in $\mathrm{P}$.
 
 ::: proposition prop:tihi-clocked-list (A list of clocked machines for P) {lean="none: Mathlib has no machine with a clock"}
-There are machines $N_1, N_2, \dots$ and polynomials $p_1, p_2, \dots$ such that $N_j$ runs in time $p_j$ for each $j$, and $\mathrm{P}$ is the class of the sets that some $N_j$ decides. An algorithm computes a code of $N_j$ and the polynomial $p_j$ from $j$.
+There are machines $P_1, P_2, \dots$ and polynomials $p_1, p_2, \dots$ such that $P_j$ runs in time $p_j$ for each $j$, and $\mathrm{P}$ is the class of the sets that some $P_j$ decides. An algorithm computes a code of $P_j$ and the polynomial $p_j$ from $j$.
 :::
 
 ::: proof
-For $k \geq 1$ let $T_k(n) = n^k + k$, so $T_k(n) \geq n + 1$. This function is constructible by the proof of @prop:tihi-constructible, which also gives the machine that computes it. Number the pairs $(i, k)$ of positive integers by $j = 1, 2, \dots$. If $j$ is the number of $(i, k)$, let $N_j$ be the machine $M_i^{T_k}$ of @lem:tihi-clock. The proof of the lemma is a construction, so an algorithm writes the table of $N_j$. It also gives an explicit constant $c_k$ such that $N_j$ runs in time $p_j(n) = c_k (n^k + k)$.
+For $k \geq 1$ let $T_k(n) = n^k + k$, so $T_k(n) \geq n + 1$. This function is constructible by the proof of @prop:tihi-constructible, which also gives the machine that computes it. Number the pairs $(i, k)$ of positive integers by $j = 1, 2, \dots$. If $j$ is the number of $(i, k)$, let $P_j$ be the machine $M_i^{T_k}$ of @lem:tihi-clock. The proof of the lemma is a construction, so an algorithm writes the table of $P_j$. It also gives an explicit constant $c_k$ such that $P_j$ runs in time $p_j(n) = c_k (n^k + k)$.
 
-So each $N_j$ decides a set in $\mathrm{P}$. Conversely let a machine $M = M_i$ decide $A$ in time $c \max(n^a, n + 1)$ with integers $a, c \geq 1$. Take $k = a + 1 + 2c$. For $n \leq 1$ the time is at most $2c \leq T_k(n)$. For $n \geq 2$ we have $\max(n^a, n + 1) \leq n^{a + 1}$ and $n^{2c} \geq c$, so the time is at most $n^k \leq T_k(n)$. So the machine $N_j$ for the pair $(i, k)$ decides $A$.
+So each $P_j$ decides a set in $\mathrm{P}$. Conversely let a machine $M = M_i$ decide $A$ in time $c \max(n^a, n + 1)$ with integers $a, c \geq 1$. Take $k = a + 1 + 2c$. For $n \leq 1$ the time is at most $2c \leq T_k(n)$. For $n \geq 2$ we have $\max(n^a, n + 1) \leq n^{a + 1}$ and $n^{2c} \geq c$, so the time is at most $n^k \leq T_k(n)$. So the machine $P_j$ for the pair $(i, k)$ decides $A$.
 :::
 
 The list does not say which of the original machines $M_i$ are fast. It cuts off each slow one. We cannot do better.

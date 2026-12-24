@@ -39,15 +39,15 @@ assert SIM[-1][0] == B + 2 * B * 4 * B == 657
 assert sum(x == B for _, x in SIM) == 2 * B == 18
 
 ALT = ("Two graphs of the position of a head against the time, with the cells -9, 0 and 9 marked. "
-       "Left, two paths over nine steps that start at cell 0. The solid one goes up to cell 2 and then to and fro "
-       "between 0 and 2. The dashed one goes down to cell -3 and comes back to 0. Right, one regular zigzag line "
+       "Left, two paths over nine steps that start at cell 0. The solid one goes up to cell 2, back to 0, and "
+       "then twice up to cell 1 and back. The dashed one goes down to cell -3 and comes back to 0. Right, one regular zigzag line "
        "over 657 steps that goes eighteen times from cell -9 to cell 9 and back.")
 
 
 @figure("d14-tihi-oblivious", size=(FULL, 2.1), panels=2, aspect="auto", ratios=(1.0, 1.6), alt=ALT)
 def oblivious(a, b):
     for c, last, ticks in ((a, B, [0, 3, 6, 9]), (b, SIM[-1][0], [0, 200, 400, 657])):
-        c.axes(0, last, -11, 10, xlabel="", ylabel="", xticks=ticks, yticks=[-9, 0, 9], origin=(0, -11), zero="",
+        c.axes(0, last, -11, 11.5 - last / 40, xlabel="", ylabel="", xticks=ticks, yticks=[-9, 0, 9], origin=(0, -11), zero="",
                over=last / 40)
         c.segment((0, 0), (last, 0), color="light", width=0.5)
         c.text((last / 2, -16.5), "steps", size="footnotesize")

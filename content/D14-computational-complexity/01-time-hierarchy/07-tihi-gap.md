@@ -2,7 +2,7 @@
 title: Gaps
 ---
 
-Without a clock the hierarchy theorem is false. There are computable bounds $t$ such that the time $2^{t(n)}$ decides no more sets than the time $t(n)$. B. A. Trakhtenbrot found this in 1964, and A. Borodin found it again and published it in 1972 [@borodin1972].
+Without a clock the hierarchy theorem is false. There are computable bounds $t$ such that the time $2^{t(n)}$ decides no more sets than the time $t(n)$. This is credited to B. A. Trakhtenbrot [@trakhtenbrot1964] and to A. Borodin [@borodin1972], who found it independently in 1964 and 1972.
 
 For a fixed length $n$, look at the first $n$ machines on all words of length $n$. These are $n \, 2^n$ runs, and each has at most one time at which it halts. Finitely many times leave large gaps, and we put $t(n)$ at the left end of a gap.
 
@@ -21,11 +21,11 @@ Fix $n$ and define the numbers $a_0 = n + 1$ and $a_{j+1} = r(a_j) + 1$. They in
 @fig:tihi-gap shows the choice of $t(n)$ for one $n$.
 
 ::: figure fig:tihi-gap {fig=d14-tihi-gap width=0.95}
-The first three intervals for $n = 3$ and $r(m) = 2^m$. The axis shows the logarithm of the logarithm of the number of steps. The dots are the times at which the first three machines halt on words of length $3$, in the example of the text. The third interval contains no dot, so $t(3)$ is its left end.
+The first three intervals for $n = 3$ and $r(m) = 2^m$. The axis shows the logarithm of the logarithm of the number of steps. The dots are the times at which the three machines of @ex:tihi-gap halt on words of length $3$. The third interval contains no dot, so $t(3)$ is its left end.
 :::
 
 ::: example ex:tihi-gap (A gap for $r(m) = 2^m$)
-Let $n = 3$. Suppose that the first three machines of the list, on the eight words of length $3$, either never halt or halt after $4$, $13$ or $64$ steps. The first interval goes from $5$ to $2^4 = 16$ and contains $13$, so it is not free. The next one starts after $a_1 = 17$ and ends at $2^{17} = 131\,072$, and it contains $64$. The third starts after $a_2 = 131\,073$ and ends at $2^{131073}$. All halting times are smaller, so it is free, and $t(3) = 131\,073$.
+Let $n = 3$. The first three machines of our own list reject at once, so take three others in their place. On the eight words of length $3$ let them never halt or halt after $4$, $13$ or $64$ steps. The first interval goes from $5$ to $2^4 = 16$ and contains $13$, so it is not free. The next one starts after $a_1 = 17$ and ends at $2^{17} = 131\,072$, and it contains $64$. The third starts after $a_2 = 131\,073$ and ends at $2^{131073}$. All halting times are smaller, so it is free, and $t(3) = 131\,073$.
 :::
 
 Let $t$ be the function that the theorem gives for $r(m) = m \, 2^m$. If a machine decides $A$ in time $c \, 2^{t(n)}$, then this is at most $r(t(n))$ for $n \geq c$. So the machine needs at most $t(n)$ steps outside a finite set, and with a table for this set we get

@@ -8,13 +8,13 @@ J. Hartmanis and R. E. Stearns founded the subject with a paper of 1965 [@hartma
 
 M. Blum treated all measures of cost at once, with two axioms, and he proved the speedup theorem in this setting [@blum1967].
 
-The hierarchy for nondeterministic time has three proofs. S. A. Cook proved $\mathrm{NTIME}(n^a) \neq \mathrm{NTIME}(n^b)$ for $1 \leq a < b$ by padding [@cook1973a]. J. I. Seiferas, M. J. Fischer and A. R. Meyer found the general theorem [@seiferas1978], and S. Žák gave a short proof of it with a delayed diagonal [@zak1983]. The proof in this chapter, with a tree of choices, is from the paper of L. Fortnow and R. Santhanam of 2011 [@fortnowsanthanam2011].
+The hierarchy for nondeterministic time has several proofs. S. A. Cook proved $\mathrm{NTIME}(n^a) \neq \mathrm{NTIME}(n^b)$ for $1 \leq a < b$ by padding [@cook1973a]. J. I. Seiferas, M. J. Fischer and A. R. Meyer found the general theorem [@seiferas1978], and S. Žák gave a short proof of it with a delayed diagonal [@zak1983]. The proof in this chapter, with a tree of choices, is from the paper of L. Fortnow and R. Santhanam of 2011 [@fortnowsanthanam2011].
 
 ## Where it goes
 
-Chapter 2 writes the run of an oblivious machine as a short formula. Chapter 3 proves a hierarchy theorem for memory. Chapter 6 turns oblivious machines into circuits. Chapter 9 shows that all proofs of this chapter stay true with an oracle. Chapter 11 uses the hierarchy for nondeterministic time to prove lower bounds for circuits.
+Chapters 2 and 6 use oblivious machines, Chapter 3 proves a hierarchy theorem for memory, and Chapter 9 adds oracles. Chapter 11 uses the hierarchy for nondeterministic time to prove lower bounds for circuits.
 
-It is not known if the logarithm in @thm:tihi-hennie-stearns is necessary. A universal machine that loses only a constant factor would give a finer hierarchy theorem.
+On 24 December 2026 it was open if the logarithm in @thm:tihi-hennie-stearns is necessary. A universal machine that loses only a constant factor would give a finer hierarchy theorem.
 
 ## Other books
 

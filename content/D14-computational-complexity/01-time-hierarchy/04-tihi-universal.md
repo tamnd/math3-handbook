@@ -12,13 +12,13 @@ So we know in advance which step reads what an earlier step has written. Chapter
 
 ## The simple way
 
-Let $T$ be time-constructible, and let $M$ decide $A$ in at most $b = c \, T(n)$ steps. An oblivious machine puts all tapes of $M$ on one work tape with several *tracks*: one cell holds one symbol for each tape of $M$, and marks for the heads that are there. For each step of $M$, the head sweeps over the cells $-b, \dots, b$ and back, and collects the symbols at the marks. A second sweep to and fro writes the new symbols and moves the marks. After $M$ has halted, the sweeps go on until $b$ steps are done. All this costs $O(T(n)^2)$ steps. To know $T(n)$, the machine first computes it from the word $1^n$: it moves over $x$ but treats each letter as $1$. @fig:tihi-oblivious shows the result.
+Let $T$ be time-constructible, and let $M$ decide $A$ in at most $b = c \, T(n)$ steps. An oblivious machine puts all tapes of $M$ on one work tape with several *tracks*: one cell holds one symbol for each tape of $M$, and marks for the heads that are there. For each step of $M$, one sweep over the cells $-b, \dots, b$ and back collects the symbols at the marks. A second one writes the new symbols and moves the marks. The sweeps go on until $b$ steps are done, also when $M$ halts earlier. All this costs $O(T(n)^2)$ steps. The machine computes $T(n)$ first, and for this it reads each letter of $x$ as $1$. @fig:tihi-oblivious shows the result.
 
 ::: figure fig:tihi-oblivious {fig=d14-tihi-oblivious width=0.95}
-The head of a work tape against the time. Left, a machine that goes right for each $0$ and left for each $1$ of the input, on the two inputs $00110101$ and $11100010$. Its two paths are different. Right, the simple oblivious simulation of its nine steps, with the bound $b = 9$. The path is the same for each input of length $8$.
+The head of a work tape against the time. Left, a machine that goes right for each $0$ and left for each $1$ of the input, on $00110101$ and $11100010$. Right, the simple oblivious simulation of its nine steps, with $b = 9$. Its path is the same for each input of length $8$.
 :::
 
-Most of the walk is wasted: a step of $M$ changes one cell of each tape, and the simulation visits all of them.
+Most of the walk is wasted, because a step of $M$ changes only one cell of each tape.
 
 ## Zones
 
@@ -59,6 +59,8 @@ The number $e_0$ changes by at most $1$ in a move. For $i \geq 1$, the number $e
 Fix $i$ and suppose that $|e_i| \leq 1$ after a round $s$ that $2^{i+1}$ divides. This holds for $s = 0$. In round $s + 2^i$ the excess changes by at most $1$, so then $|e_i| \leq 2$. In round $s + 2^{i+1}$ it changes by at most $1$ again, so $|e_i| \leq 3$ for a moment. But the carry step for $i$ follows at once, and it turns $\pm 2$ into $0$ and $\pm 3$ into $\pm 1$. In no other round up to $s + 2^{i+1}$ does $e_i$ change. By induction the two bounds hold for all rounds.
 
 By symmetry, look at a carry step for $i$ with $e_i \geq 2$. We have $l_i \geq 5$ and $r_i \leq 1$. So the left zone $i$ has two outer full blocks, and the right zone $i$ has room for two more. Before the step, $|e_{i+1}| \leq 2$, since the zone $i + 1$ has not changed in this round. So the left zone $i + 1$ has room for one block, and the right one has a full block.
+
+The move has room too. Before it $|e_0| \leq 2$, so each of the two zones $0$ has at least one full and one empty block.
 :::
 
 So the zone $i$ changes at most once in $2^i$ rounds, and this costs $O(2^i)$ steps, because the zones $0, \dots, i$ fill $O(2^i)$ cells. In each row of the timetable in @fig:tihi-zone-times the work per round is bounded, and $s$ rounds have about $\log s$ rows.
@@ -114,9 +116,11 @@ There is a constant $c$ such that for each machine $M$ there is a machine $Z$ wi
 :::
 
 ::: proof
-*What is on the tapes.* The first work tape has the $K$ tracks with the zones. The second has the same number of tracks, for copies. Both tapes have marks at the first cell of each zone, of each block, and of the second half of each block. One more track of the first tape holds the binary digits of the number of rounds: the digit $i$ is in the first cell of the right zone $i$.
+*What is on the tapes.* The first work tape has the $K$ tracks with the zones. The second has the same number of tracks, for copies. Both tapes have marks at the cell $0$ and at the first cell of each zone, of each block, and of the second half of each block. One more track of the first tape holds the binary digits of the number of rounds: the digit $i$ is in the first cell of the right zone $i$.
 
 *The timetable.* To count the round, $Z$ looks at the digits $0, 1, 2, \dots$ in this order. As long as the digit $i$ is $1$, it writes $0$, does the carry step for $i$, and goes on to $i + 1$. When it finds $0$, it writes $1$, and the round ends. The digits before round $t$ are those of $t - 1$, which end with a zero and $\nu(t)$ ones. So the carry steps are exactly those for $i < \nu(t)$.
+
+*To the left zone and back.* When $Z$ has read the digit $i$, both heads are on the first cell of the right zone $i$. To find the left zone $i$, the second head goes back to the cell $0$. Then the first head walks to the cell $0$ while the second walks to the left. Where the second head stops, it sets a mark, and this is the first cell of the left zone $i$. It returns to the cell $0$, and both heads walk together to the mark and erase it. The way back is the same with the sides exchanged. So at the end of the carry step both heads are again on the first cell of the right zone $i$, and they walk on to the zone $i + 1$. This takes $O(2^i)$ steps, and the movement depends on $i$ only.
 
 *A carry step.* Cut the blocks of the zone $i + 1$ into halves. Then the zones $i$ and $i + 1$ have $6 + 12 = 18$ pieces of $2^i$ cells on each side. The machine runs once over these pieces, copies them to the same cells of the second tape, and stores in its state which pieces are full on which track. Then it goes through all pairs $(a, b)$ of pieces on the same side, in a fixed order. The second head runs through the piece $a$ while the first head runs through the piece $b$. On the tracks where the new content of $b$ is the old content of $a$, the machine copies. Where $b$ becomes empty, it writes the empty mark. The heads make the same runs, whatever the tracks need. There are $2 \cdot 18^2$ pairs, and all pieces are within $24 \cdot 2^i$ cells of the cell $0$. So a carry step for $i$ takes at most $c' \, 2^i$ steps, and its movement depends on $i$ only.
 
@@ -148,7 +152,7 @@ For the machine $Z$ of @lem:tihi-zones, an algorithm computes the positions of a
 :::
 
 ::: proof
-A round $t$ consists of a constant number of runs for each $i \leq \nu(t)$. Each run goes from one end of a piece to another, and all ends are numbers $a \, 2^i + b$ with $a$ and $b$ from a finite list. So the length of round $t$ is an explicit number that depends on $\nu(t)$ and on the question whether $t$ is a power of $2$. Among the first $t$ rounds there are $\lfloor t / 2^i \rfloor - \lfloor t / 2^{i+1} \rfloor$ rounds with $\nu = i$. So the total length of the first $t$ rounds is an explicit sum with $O(\log t)$ terms. Find the round that contains the step $s$ by halving an interval, then the run in this round, and then the positions. The position of the input head is explicit in the same way.
+A round $t$ consists of a constant number of runs for each $i \leq \nu(t)$. Each run goes from one end of a piece to another, and all ends are numbers $a \, 2^i + b$ with $a$ and $b$ from a finite list. In Stage 2, each round $t = 2^v$ has also a constant number of runs for the mark on the word $1^{\ell + a}$, and their lengths are explicit in $v$. So the length of round $t$ is an explicit number that depends on $\nu(t)$ and on the question whether $t$ is a power of $2$. Among the first $t$ rounds there are $\lfloor t / 2^i \rfloor - \lfloor t / 2^{i+1} \rfloor$ rounds with $\nu = i$. So the total length of the first $t$ rounds is an explicit sum with $O(\log t)$ terms. Find the round that contains the step $s$ by halving an interval, then the run in this round, and then the positions. The position of the input head is explicit in the same way.
 :::
 
 The proof of @lem:tihi-zones never uses that the next step of $M$ is unique. So $Z$ can also simulate a machine with two transition functions, with the same choice as $M$ in each round. Chapter 2 uses this.

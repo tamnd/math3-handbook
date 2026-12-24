@@ -95,7 +95,8 @@ def zones(c):
                 x = sign * (6 * (2**i - 1) + 0.5)
                 c.segment((x, y - 0.25), (x, y + 1.75), width=1.0)
         c.text((-42.5, y + 1.85), name, pos="above right", size="footnotesize")
-        c.label((0, y - 0.35), "0", pos="below", size="footnotesize")
+        if y > 0:   # below the lower row are the names of the zones
+            c.label((0, y - 0.35), "0", pos="below", size="footnotesize")
     for sign in (-1, 1):
         for i in range(ZONES):
             x = sign * (span(i, 0)[0] + span(i, 5)[1]) / 2

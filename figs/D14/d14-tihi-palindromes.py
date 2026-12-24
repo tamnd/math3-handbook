@@ -64,8 +64,8 @@ assert STEPS2 == 3 * N + 4 == 34
 ALT = ("Two graphs of the position of a head against the number of steps. Left, one solid zigzag line for the machine "
        "with one tape: it goes from cell 0 to cell 10, back to the left, to the right again, and so on, and each "
        "swing is shorter than the one before. It ends after 67 steps. Right, the machine with two tapes, on the same "
-       "time scale. Both heads go up together to cell 10. The solid line of the first head goes back to cell 0 and "
-       "up again, and the dashed line of the second head waits and then goes down, so that the two lines cross. "
+       "time scale. Both heads go up together to cell 10. The solid line of the first head goes back to cell -1 and "
+       "up again to cell 10, and the dashed line of the second head waits and then goes down, so that the two lines cross. "
        "They end after 34 steps.")
 
 
@@ -78,5 +78,6 @@ def palindromes(a, b):
             c.path(list(enumerate(path)), color=color, width=1.0, dash=dash)
         c.text((last / 2, -5.2), "steps", size="footnotesize")
     a.text((0, 12.6), "head on cell", pos="above", size="footnotesize")
+    b.text((0, 12.6), "heads on cells", pos="above", size="footnotesize")   # so both panels have one height
     a.text((STEPS1 / 2 + 6, 11.6), "one tape", pos="above", size="footnotesize")
     b.text((STEPS2 / 2 + 3, 11.6), "two tapes", pos="above", size="footnotesize")

@@ -2,13 +2,13 @@
 title: The time hierarchy theorem
 ---
 
-Take a table with a row for each machine $M_i$ and a column for each word. The entry says if the machine accepts the word. @fig:tihi-diagonal shows a corner. If we change each entry of the diagonal, we get the set $\{ w : M_w \text{ does not accept } w \}$, which is different from each row in at least one place.
+Take a table with a row for each machine $M_i$ and a column for each word, as in @fig:tihi-diagonal. The entry says if the machine accepts the word. If we change each entry of the diagonal, we get the set $\{ w : M_w \text{ does not accept } w \}$, which is different from each row.
 
 ::: figure fig:tihi-diagonal {fig=d14-tihi-diagonal width=0.8}
-Rows for five machines and columns for the words that are their codes, as an example. A filled square means "accepts", and an empty square means "does not accept". The frames mark the diagonal. The row below has the opposite of each entry on the diagonal, so it is not equal to any row above.
+A corner of the table for five machines and their codes, as an example. A filled square means "accepts", and an empty square means "does not accept". The frames mark the diagonal, and the row below has the opposite entries.
 :::
 
-This set is not decidable at all. For a theorem on time, the diagonal machine runs each machine with a clock, and it gives the opposite answer only when the answer comes in time. So its set can be decided in a little more time than the clock allows, and no fast machine decides it.
+This set is not decidable at all. For a theorem on time, the diagonal machine runs each machine with a clock, and it gives the opposite answer only when the answer comes in time.
 
 ::: theorem thm:tihi-time-hierarchy (Time hierarchy) {lean="none: Mathlib has no time classes"}
 Let $f, g \colon \mathbb{N} \to \mathbb{N}$ with $f(n) \geq n + 1$. Let $g$ be time-constructible and let $f(n) \log f(n) = o(g(n))$. Then $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$. This is the [[time-hierarchy-theorem|**time hierarchy theorem**]].
@@ -39,7 +39,7 @@ $$ \mathrm{E} = \bigcup_{c \geq 1} \mathrm{DTIME}(2^{cn}) , \qquad \mathrm{EXP} 
 The [[complexity-class-exp|**class EXP**]] is the class of the sets that a machine decides in time $2^{p(n)}$ for a polynomial $p$.
 :::
 
-The class $\mathrm{E}$ is smaller than $\mathrm{EXP}$ (@exr:tihi-e-exp). $\mathrm{EXP}$ is closed under reductions in polynomial time, and $\mathrm{E}$ is not (@exr:tihi-e-not-closed).
+The class $\mathrm{E}$ is smaller than $\mathrm{EXP}$ (@exr:tihi-e-exp). $\mathrm{EXP}$ is closed under reductions in polynomial time, because $2^{q(p(n))}$ is again a bound of this form for polynomials $p$ and $q$. But $\mathrm{E}$ is not (@exr:tihi-e-not-closed).
 
 ::: corollary cor:tihi-p-exp (P is not EXP) {lean="none: Mathlib has no time classes"}
 $\mathrm{P} \subsetneq \mathrm{EXP}$.
@@ -65,20 +65,20 @@ is EXP-complete, and it is not in $\mathrm{P}$.
 *It is not in $\mathrm{P}$.* If it were in $\mathrm{P}$, then each set of $\mathrm{EXP}$ would be in $\mathrm{P}$ by @prop:npc-p-closed. This is false by @cor:tihi-p-exp.
 :::
 
-In the bounded halting problem of F5 (@prop:pnp-bounded-halting-decidable) the time is written in unary, as the word $1^t$, and the set is in $\mathrm{P}$. In binary the input is exponentially shorter. No assumption such as $\mathrm{P} \neq \mathrm{NP}$ stands in @prop:tihi-exp-complete: we do not know that the NP-complete problems of D12 are hard, but for $K_{\mathrm{EXP}}$ we know it.
+In the bounded halting problem of F5 (@prop:pnp-bounded-halting-decidable) the time is written in unary, as the word $1^t$, and the set is in $\mathrm{P}$. In binary the input is exponentially shorter. We do not know that the NP-complete problems of D12 are hard, but for $K_{\mathrm{EXP}}$ we know it.
 
 ## What the diagonal needs
 
 The proof of @thm:tihi-time-hierarchy uses four facts on machines.
 
 1. There is a list of all machines, and each machine is in it with codes of every large length.
-2. One machine $U$ simulates all of them, in time $C \, t \log t$ for $t$ steps, and $C$ depends on the simulated machine only.
+2. One machine $U$ simulates all of them within the bound @eq:tihi-universal-cost, and its constant $c_u$ is the same for all codes of one machine.
 3. The bound $g$ can be computed within its own time, so there is a clock.
 4. The answer of a machine can be changed into its opposite: exchange $q_{\mathrm{acc}}$ and $q_{\mathrm{rej}}$.
 
-The distance between $f$ and $g$ comes from the second fact. If simulation cost a constant factor, as it does for memory in Chapter 3, then $f = o(g)$ would be enough. The third fact cannot be left out, by @sec:tihi-gap. The fourth is false for machines that guess.
+The distance between $f$ and $g$ comes from the second fact. For memory a simulation costs only a constant factor, and in Chapter 3 the condition $f = o(g)$ is enough. The third fact cannot be left out, by @sec:tihi-gap, and the fourth is false for machines that guess.
 
-The proof runs the machine $M$ and does not look inside it. So it stays true if all machines get the same oracle. Chapter 9 calls such a proof relativizing, and it shows that no proof of this kind can decide if $\mathrm{P} = \mathrm{NP}$.
+The proof runs the machine $M$ and does not look inside it. So it stays true if all machines get the same oracle, and Chapter 9 shows that no proof of this kind can decide if $\mathrm{P} = \mathrm{NP}$.
 
 ::: check chk:tihi-hierarchy
 1. For which of the pairs $(n^2, n^2 \log n)$, $(n^2, n^2 \log^2 n)$, $(2^n, 2^{n+5})$ of bounds does @thm:tihi-time-hierarchy show that the classes are different? Take the rounded values as constructible.
