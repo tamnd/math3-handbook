@@ -1,7 +1,7 @@
 ---
 title: "Dãy Mayer-Vietoris"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/05-exc-mayer-vietoris.md
-source_hash: "7672becb"
+source_hash: "c4da20f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục 7.1 đã tách một chu trình của $S^2$ thành hai mảnh, mỗi mản
 
 ## Dãy
 
-::: theorem thm:exc-mayer-vietoris (Dãy Mayer-Vietoris)
+::: theorem thm:exc-mayer-vietoris (Dãy Mayer-Vietoris) {lean="none: chứng minh cần phép chia trọng tâm, mà Mathlib không có"}
 1. Cho $A, B \subseteq X$ là các không gian con có phần trong phủ $X$. Gọi $i \colon A \cap B \to A$, $j \colon A \cap B \to B$, $k \colon A \to X$ và $l \colon B \to X$ là các phép nhúng. Tồn tại các đồng cấu $\partial \colon H_n(X) \to H_{n-1}(A \cap B)$ sao cho dãy
 $$ \cdots \to H_n(A \cap B) \xrightarrow{\Phi} H_n(A) \oplus H_n(B) \xrightarrow{\Psi} H_n(X) \xrightarrow{\partial} H_{n-1}(A \cap B) \to \cdots \to H_0(X) \to 0 $$
 là khớp, với $\Phi(x) = (i_* x, -j_* x)$ và $\Psi(y, z) = k_* y + l_* z$. Nếu $A \cap B$ khác rỗng, điều tương tự đúng với đồng điều rút gọn.

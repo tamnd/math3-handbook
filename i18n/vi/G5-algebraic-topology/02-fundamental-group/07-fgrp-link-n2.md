@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: số vòng quấn"
 source: content/G5-algebraic-topology/02-fundamental-group/07-fgrp-link-n2.md
-source_hash: "388fcfef"
+source_hash: "b62d95a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ N2 đếm số lần một đường cong đóng đi vòng quanh một điểm b
 
 N2 định nghĩa số vòng quấn $w(\boldsymbol{\gamma}, \mathbf{p})$ của một đường cong đóng trơn từng khúc $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ quanh một điểm $\mathbf{p}$ nằm ngoài vết của nó là $1/2\pi$ lần tích phân đường của trường góc (@def:winding-number, @eq:li-winding). Đặt $\hat{\gamma}(s) = \boldsymbol{\gamma}(a + s(b - a)) - \mathbf{p}$, một vòng trong $\mathbb{R}^2 \setminus \{ 0 \}$.
 
-::: proposition prop:fgrp-winding-degree (Số vòng quấn và bậc)
+::: proposition prop:fgrp-winding-degree (Số vòng quấn và bậc) {lean="none: phát biểu dùng số vòng quấn của một vòng trong mặt phẳng quanh một điểm, mà Mathlib không có"}
 $w(\boldsymbol{\gamma}, \mathbf{p}) = \deg \hat{\gamma}$, bậc của $\hat{\gamma}$ quanh $0$.
 :::
 

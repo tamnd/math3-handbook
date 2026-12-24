@@ -6,7 +6,7 @@ Section 7.1 split a cycle of $S^2$ into two pieces, one in each cap. The Mayer-V
 
 ## The sequence
 
-::: theorem thm:exc-mayer-vietoris (The Mayer-Vietoris sequence)
+::: theorem thm:exc-mayer-vietoris (The Mayer-Vietoris sequence) {lean="none: the proof needs barycentric subdivision, which Mathlib does not have"}
 1. Let $A, B \subseteq X$ be subspaces whose interiors cover $X$. Let $i \colon A \cap B \to A$, $j \colon A \cap B \to B$, $k \colon A \to X$ and $l \colon B \to X$ be the inclusions. There are homomorphisms $\partial \colon H_n(X) \to H_{n-1}(A \cap B)$ such that the sequence
 $$ \cdots \to H_n(A \cap B) \xrightarrow{\Phi} H_n(A) \oplus H_n(B) \xrightarrow{\Psi} H_n(X) \xrightarrow{\partial} H_{n-1}(A \cap B) \to \cdots \to H_0(X) \to 0 $$
 is exact, with $\Phi(x) = (i_* x, -j_* x)$ and $\Psi(y, z) = k_* y + l_* z$. If $A \cap B$ is nonempty, the same holds for reduced homology.

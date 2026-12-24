@@ -27,7 +27,7 @@ The covering space $\tilde{X}$ is a **normal covering space** of $X$ when $\oper
 
 Some books say regular covering. Since deck transformations map lifts of paths to lifts of paths, it is enough that the deck group acts transitively on one fiber. Recall from A3 the normalizer $N(H) = \{ g : g H g^{-1} = H \}$ of a subgroup $H$ (@def:act-centralizer). It is the largest subgroup of $\pi_1(X, x_0)$ in which $H$ is normal.
 
-::: theorem thm:covr-deck-group (The deck group)
+::: theorem thm:covr-deck-group (The deck group) {lean="none: Mathlib has the deck group, but not its description by the normalizer"}
 Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be as above, with $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$, and let $N(H)$ be the normalizer of $H$ in $\pi_1(X, x_0)$.
 
 1. The covering space is normal if and only if $H$ is a normal subgroup of $\pi_1(X, x_0)$.
@@ -59,7 +59,7 @@ Let a group $G$ act on a space $Y$ by homeomorphisms. The action is a **covering
 
 Since $g V \cap h V = g (V \cap g^{-1} h V)$, it is enough that $V \cap g V$ is empty for each $g \ne 1$. A covering space action is free: $g y = y$ forces $g = 1$. Some books say properly discontinuous action, but this name has other meanings.
 
-::: lemma lem:covr-finite-free (Free actions of finite groups)
+::: lemma lem:covr-finite-free (Free actions of finite groups) {lean="none: this library has not stated it yet"}
 A free action of a finite group $G$ on a Hausdorff space $Y$ is a covering space action.
 :::
 
@@ -87,7 +87,7 @@ Each $g \in G$ is a homeomorphism of $Y$ with $q \circ g = q$, so a deck transfo
 
 The isomorphism of part 3 sends the class of a loop $f$ at $q(y_0)$ to the element $g$ with $g y_0 = \tilde{f}(1)$, where $\tilde{f}$ is the lift of $f$ from $y_0$.
 
-::: corollary cor:covr-rpn (The group of projective space)
+::: corollary cor:covr-rpn (The group of projective space) {lean="none: the proof needs that the spheres are simply connected, which this library has not stated yet"}
 For $n \ge 2$, $\pi_1(\mathbb{R}P^n) \cong \mathbb{Z}/2$. The generator is the class of the image of a path in $S^n$ from a point to its antipode.
 :::
 
@@ -113,7 +113,7 @@ Let $m \ge 2$ and let $r$ be an integer prime to $m$. Put $\zeta = e^{2 \pi i / 
 $$ k \cdot (z_1, z_2) = (\zeta^k z_1, \zeta^{k r} z_2) . $$ {#eq:covr-lens-action}
 The orbit space $L(m, r) = S^3 / (\mathbb{Z}/m)$ is the **lens space**. For $m = 2$ and $r = 1$ the action is $x \mapsto -x$, and $L(2, 1) = \mathbb{R}P^3$.
 
-::: proposition prop:covr-lens (The group of a lens space)
+::: proposition prop:covr-lens (The group of a lens space) {lean="none: the proof needs that the spheres are simply connected, which this library has not stated yet"}
 The action @eq:covr-lens-action is a covering space action, and $\pi_1(L(m, r)) \cong \mathbb{Z}/m$.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Bậc của một ánh xạ giữa các mặt cầu"
 source: content/G5-algebraic-topology/08-cellular-homology/02-cell-degree.md
-source_hash: "878843b2"
+source_hash: "e07d60f9"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @thm:exc-spheres, $H_n(S^n) \cong \mathbb{Z}$ với $n \ge 1$. Một đồng cấu $\mathbb{Z} \to \mathbb{Z}$ là phép nhân với một số nguyên, và số nguyên này không phụ thuộc vào việc chọn phần tử sinh, vì $-1$ nhân với một phần tử sinh là phần tử sinh duy nhất còn lại. Vậy mỗi ánh xạ $S^n \to S^n$ đi kèm một số nguyên.
 
-::: definition def:cell-degree (Bậc)
+::: definition def:cell-degree (Bậc) {lean="none: định nghĩa dùng đồng điều của các mặt cầu, mà Mathlib không có"}
 1. Cho $n \ge 1$, và cho $f \colon S^n \to S^n$ là một ánh xạ. Ta gọi **bậc của một ánh xạ giữa các mặt cầu** $f$ là số nguyên $\deg f$ với $f_*(\alpha) = (\deg f) \, \alpha$ với mọi $\alpha \in H_n(S^n)$.
 2. Cho $X$ và $Y$ là các không gian với $H_n(X) \cong H_n(Y) \cong \mathbb{Z}$, và chọn các phần tử sinh $[X]$ của $H_n(X)$ và $[Y]$ của $H_n(Y)$. Bậc của một ánh xạ $f \colon X \to Y$ là số nguyên $\deg f$ với $f_*[X] = (\deg f) [Y]$.
 :::
@@ -21,7 +21,7 @@ Với $n = 1$, bậc chính là bậc của một vòng ở Chương 2. Cho $f(1
 
 *Phép treo* của một ánh xạ $f \colon S^n \to S^n$ là ánh xạ $S f$ của $S(S^n) \cong S^{n+1}$ gửi điểm $(x, t)$ tới $(f(x), t)$. Trên mặt cầu, nó giữ nguyên tọa độ cuối và áp dụng $f$ cho mỗi lát cắt nằm ngang, sau khi co giãn lát cắt thành một mặt cầu đơn vị.
 
-::: theorem thm:cell-degree-properties (Các tính chất của bậc)
+::: theorem thm:cell-degree-properties (Các tính chất của bậc) {lean="none: phát biểu dùng bậc của một ánh xạ giữa các mặt cầu, mà thư viện này chưa định nghĩa"}
 Cho $n \ge 1$, và cho $f, g \colon S^n \to S^n$ là các ánh xạ.
 
 1. $\deg \mathrm{id} = 1$ và $\deg (g \circ f) = \deg g \cdot \deg f$.
@@ -48,7 +48,7 @@ Phép đối xứng $r$ của $S^2$ qua mặt phẳng thẳng đứng đi qua t�
 
 Ánh xạ xuyên tâm đối $a(x) = -x$ là hợp của $n + 1$ phép đối xứng qua các siêu phẳng tọa độ. Điều này cho ta bậc của nó, và khi đó bậc kiểm soát mọi ánh xạ không có điểm bất động.
 
-::: proposition prop:cell-antipodal (Ánh xạ xuyên tâm đối)
+::: proposition prop:cell-antipodal (Ánh xạ xuyên tâm đối) {lean="none: phát biểu dùng bậc của một ánh xạ giữa các mặt cầu, mà thư viện này chưa định nghĩa"}
 Cho $n \ge 1$, và cho $a \colon S^n \to S^n$ là ánh xạ xuyên tâm đối.
 
 1. $\deg a = (-1)^{n+1}$.
@@ -64,7 +64,7 @@ là một đồng luân từ $f$ tới $a$. Phần 3 là cùng lập luận vớ
 
 Với $n$ chẵn, $a$ có bậc $-1$, nên $a$ không đồng luân với ánh xạ đồng nhất. Với $n$ lẻ thì có: trong tọa độ phức trên $S^{2k-1} \subseteq \mathbb{C}^k$, các ánh xạ $x \mapsto e^{i \pi t} x$ với $0 \le t \le 1$ tạo thành một đồng luân từ ánh xạ đồng nhất tới $a$. Cũng các tọa độ đó cho một trường tiếp xúc trên mỗi mặt cầu có số chiều lẻ.
 
-::: proposition prop:cell-hairy-ball (Trường tiếp xúc trên các mặt cầu)
+::: proposition prop:cell-hairy-ball (Trường tiếp xúc trên các mặt cầu) {lean="none: chứng minh cần bậc của ánh xạ xuyên tâm đối, mà thư viện này chưa phát biểu"}
 Cho $n \ge 1$. Mặt cầu $S^n$ có một trường vectơ tiếp xúc liên tục không có không điểm, tức là một ánh xạ $v \colon S^n \to \mathbb{R}^{n+1}$ với $v(x) \perp x$ và $v(x) \neq 0$ với mọi $x$, đúng khi $n$ lẻ.
 :::
 
@@ -90,13 +90,13 @@ Với mỗi điểm $x$ của một tập mở $U$ của $S^n$, các ánh xạ
 $$ H_n(S^n) \xrightarrow{j} H_n(S^n, S^n \setminus x) \xleftarrow{k} H_n(U, U \setminus x) $$ {#eq:cell-local-groups}
 là các đẳng cấu. Ánh xạ $j$ là đẳng cấu theo dãy của cặp (@prop:exc-pair-sequence), vì $S^n \setminus x \cong \mathbb{R}^n$ co rút được. Ánh xạ $k$ là đẳng cấu theo định lý cắt bỏ (@thm:exc-excision), với tập đóng $S^n \setminus U$ bị cắt bỏ khỏi tập mở $S^n \setminus x$. Vậy phần tử sinh đã chọn của $H_n(S^n)$ cho một phần tử sinh của mỗi nhóm địa phương $H_n(U, U \setminus x)$.
 
-::: definition def:cell-local-degree (Bậc địa phương)
+::: definition def:cell-local-degree (Bậc địa phương) {lean="none: định nghĩa dùng đồng điều tương đối, mà Mathlib không có"}
 Trong tình huống này, **bậc địa phương** $\deg f |_{x_i}$ của $f$ tại $x_i$ là số nguyên $d$ với $f_*(\alpha_i) = d \, \beta$, trong đó $\alpha_i$ và $\beta$ là các phần tử sinh của $H_n(U_i, U_i \setminus x_i)$ và $H_n(V, V \setminus y)$ cho bởi @eq:cell-local-groups.
 :::
 
 Các tập $U_i$ và $V$ nhỏ hơn cho cùng một số nguyên, vì các phép nhúng của các cặp nhỏ hơn giao hoán với các ánh xạ của @eq:cell-local-groups. Vậy bậc địa phương chỉ phụ thuộc vào dáng điệu của $f$ gần $x_i$. Nếu $f$ trùng ở gần $x_i$ với một phép đồng phôi $h$ của $S^n$ thì $\deg f |_{x_i}$ là bậc địa phương của $h$ tại $x_i$. Theo bổ đề tiếp theo, bậc đó là $\deg h = \pm 1$, vì $h$ phủ mỗi điểm đúng một lần.
 
-::: lemma lem:cell-local-sum (Bậc là tổng các bậc địa phương)
+::: lemma lem:cell-local-sum (Bậc là tổng các bậc địa phương) {lean="none: phát biểu dùng bậc địa phương, mà thư viện này chưa định nghĩa"}
 Trong tình huống này, $\deg f = \sum_{i=1}^{m} \deg f |_{x_i}$.
 :::
 

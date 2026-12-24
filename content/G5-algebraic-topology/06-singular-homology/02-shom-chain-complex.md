@@ -67,7 +67,7 @@ For example, let $C$ have $C_1 = C_0 = \mathbb{Z}$ with $\partial_1 = 1$. The ze
 
 Let $C$ be a complex with $C_n = \mathbb{Z}^{c_n}$, with $c_n = 0$ for $n < 0$ and for $n > N$. Then each $\partial_n$ is multiplication by an integer matrix $D_n$ with $c_{n-1}$ rows and $c_n$ columns. Its rank $r_n$ is the rank over $\mathbb{Q}$. By @thm:fab-smith there are unimodular matrices $U$ and $V$ such that $U D_n V$ is in Smith form, with the diagonal entries $d_1 \mid d_2 \mid \cdots \mid d_{r_n}$ that are positive, and zeros after them. These $d_i$ are the invariant factors of $D_n$, and $U D_n V$ has the same rank $r_n$ as $D_n$. A4 proves the same form for matrices over each principal ideal domain (@thm:snf-smith). This was the promise of A4: the Smith normal form computes homology.
 
-::: theorem thm:shom-snf-homology (Homology by the Smith normal form)
+::: theorem thm:shom-snf-homology (Homology by the Smith normal form) {lean="none: Mathlib has the Smith normal form, but not the homology of a chain complex of free groups by it"}
 Let $C$ be a chain complex with $C_n = \mathbb{Z}^{c_n}$, and let $\partial_n$ have the rank $r_n$. Let $d_1, \ldots, d_{r_{n+1}}$ be the positive invariant factors of $\partial_{n+1}$. Then
 $$ H_n(C) \cong \mathbb{Z}^{c_n - r_n - r_{n+1}} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_{r_{n+1}} . $$ {#eq:shom-snf-homology}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi phủ và tác động nhóm"
 source: content/G5-algebraic-topology/04-covering-spaces/04-covr-deck.md
-source_hash: "7bfaf06f"
+source_hash: "dfe76a1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Không gian phủ $\tilde{X}$ là một **không gian phủ chuẩn tắc** củ
 
 Một số sách gọi là phủ chính quy. Vì các phép biến đổi phủ ánh xạ các phép nâng của đường thành các phép nâng của đường, chỉ cần nhóm biến đổi phủ tác động bắc cầu lên một thớ. Nhắc lại từ A3 chuẩn hóa tử $N(H) = \{ g : g H g^{-1} = H \}$ của một nhóm con $H$ (@def:act-centralizer). Đó là nhóm con lớn nhất của $\pi_1(X, x_0)$ trong đó $H$ chuẩn tắc.
 
-::: theorem thm:covr-deck-group (Nhóm biến đổi phủ)
+::: theorem thm:covr-deck-group (Nhóm biến đổi phủ) {lean="none: Mathlib có nhóm biến đổi phủ, nhưng không có mô tả của nó qua chuẩn hóa tử"}
 Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ như trên, với $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$, và cho $N(H)$ là chuẩn hóa tử của $H$ trong $\pi_1(X, x_0)$.
 
 1. Không gian phủ là chuẩn tắc khi và chỉ khi $H$ là một nhóm con chuẩn tắc của $\pi_1(X, x_0)$.
@@ -63,7 +63,7 @@ Cho một nhóm $G$ tác động lên một không gian $Y$ bằng các phép đ
 
 Vì $g V \cap h V = g (V \cap g^{-1} h V)$, chỉ cần $V \cap g V$ rỗng với mỗi $g \ne 1$. Một tác động phủ là tự do: $g y = y$ buộc $g = 1$. Một số sách gọi là tác động gián đoạn chặt chẽ, nhưng tên này còn có những nghĩa khác.
 
-::: lemma lem:covr-finite-free (Tác động tự do của các nhóm hữu hạn)
+::: lemma lem:covr-finite-free (Tác động tự do của các nhóm hữu hạn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một tác động tự do của một nhóm hữu hạn $G$ lên một không gian Hausdorff $Y$ là một tác động phủ.
 :::
 
@@ -91,7 +91,7 @@ Mỗi $g \in G$ là một phép đồng phôi của $Y$ với $q \circ g = q$, n
 
 Đẳng cấu của phần 3 gửi lớp của một vòng $f$ tại $q(y_0)$ tới phần tử $g$ với $g y_0 = \tilde{f}(1)$, trong đó $\tilde{f}$ là phép nâng của $f$ từ $y_0$.
 
-::: corollary cor:covr-rpn (Nhóm của không gian xạ ảnh)
+::: corollary cor:covr-rpn (Nhóm của không gian xạ ảnh) {lean="none: chứng minh cần tính đơn liên của các mặt cầu, mà thư viện này chưa phát biểu"}
 Với $n \ge 2$, $\pi_1(\mathbb{R}P^n) \cong \mathbb{Z}/2$. Phần tử sinh là lớp của ảnh của một đường trong $S^n$ đi từ một điểm tới điểm xuyên tâm đối của nó.
 :::
 
@@ -117,7 +117,7 @@ Cho $m \ge 2$ và cho $r$ là một số nguyên nguyên tố cùng nhau với $
 $$ k \cdot (z_1, z_2) = (\zeta^k z_1, \zeta^{k r} z_2) . $$ {#eq:covr-lens-action}
 Không gian quỹ đạo $L(m, r) = S^3 / (\mathbb{Z}/m)$ là **không gian thấu kính**. Với $m = 2$ và $r = 1$, tác động là $x \mapsto -x$, và $L(2, 1) = \mathbb{R}P^3$.
 
-::: proposition prop:covr-lens (Nhóm của một không gian thấu kính)
+::: proposition prop:covr-lens (Nhóm của một không gian thấu kính) {lean="none: chứng minh cần tính đơn liên của các mặt cầu, mà thư viện này chưa phát biểu"}
 Tác động @eq:covr-lens-action là một tác động phủ, và $\pi_1(L(m, r)) \cong \mathbb{Z}/m$.
 :::
 
