@@ -12,7 +12,7 @@ Với $\pi$, ta không có một dãy các lũy thừa. Ta có một phương tr
 Số $\pi$ siêu việt.
 :::
 
-Định lý nói rằng $\pi$ siêu việt là **định lý Lindemann về $\pi$**. Kế hoạch của chứng minh:
+Định lý nói rằng $\pi$ siêu việt là **định lý Lindemann** về $\pi$. Kế hoạch của chứng minh:
 
 1. Nếu $i\pi$ là số đại số, thì ta có một hệ thức $A + e^{\beta_1} + \dots + e^{\beta_n} = 0$ với một số nguyên $A \geq 1$ và các $\beta_j$ khác không. Hàm phụ trợ có không điểm cấp $p$ tại mọi $\beta_j$ và cấp $p - 1$ tại $0$.
 2. Tổng của các tích phân $I(\beta_j)$, chia cho $(p-1)!$, là nhỏ.

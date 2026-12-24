@@ -12,7 +12,7 @@ Mọi thành phần đã sẵn sàng. Các số nguyên $Q, P_1, \dots, P_m$ c�
 Số $e$ siêu việt.
 :::
 
-Định lý nói rằng $e$ siêu việt là **định lý Hermite về $e$**. Kế hoạch của chứng minh, với bốn bước:
+Định lý nói rằng $e$ siêu việt là **định lý Hermite** về $e$. Kế hoạch của chứng minh, với bốn bước:
 
 1. Hệ thức là một đa thức bậc $m$ có nghiệm $e$. Hàm phụ trợ là $f$ trong @eq:dliu-hermite-function với $s = p$.
 2. Số $N = a_0Q + a_1P_1 + \dots + a_mP_m$ nhỏ, vì mọi $Qe^k - P_k$ đều nhỏ.

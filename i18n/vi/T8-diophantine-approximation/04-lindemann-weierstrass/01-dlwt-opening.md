@@ -30,7 +30,7 @@ Cách phát biểu thứ hai cho thấy rõ nhất điều mới ở đây. Ch�
 Với $\alpha_1 = 0$ và $\alpha_2 = \alpha \neq 0$, cách phát biểu thứ nhất nói rằng $e^\alpha$ siêu việt. Đây là phát biểu mà A5 đưa ra không kèm chứng minh (@prop:aclo-hermite-lindemann). Với $\alpha = i\pi$, nó lại cho @thm:dliu-pi.
 
 ::: proposition prop:dlwt-equivalent (Hai cách phát biểu tương đương) {lean="none: a step of the proof on paper"}
-Mỗi định lý trong hai định lý @thm:dlwt-linear và @thm:dlwt-independence đều suy ra định lý kia. Cách phát biểu tuyến tính còn suy ra rằng các số $e^{\alpha_i}$ của cách phát biểu thứ hai độc lập đại số trên $\overline{\mathbb{Q}}$.
+@thm:dlwt-linear và @thm:dlwt-independence suy ra lẫn nhau. Cách phát biểu tuyến tính còn suy ra rằng các số $e^{\alpha_i}$ của cách phát biểu thứ hai độc lập đại số trên $\overline{\mathbb{Q}}$.
 :::
 
 Chiều thứ nhất cần một nhận xét về các số mũ. Với chiều thứ hai, ta viết các số mũ theo một cơ sở và dùng một mẫu số chung.
