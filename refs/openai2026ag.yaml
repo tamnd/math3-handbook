@@ -1,0 +1,11 @@
+key: openai2026ag
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Diagonal Fourier extension for positively curved surfaces in three dimensions
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026.pdf
+open: true
+note: Claims the extension estimate from L^p to L^p for each p > 3 for surfaces of positive curvature in dimension 3. Not refereed.

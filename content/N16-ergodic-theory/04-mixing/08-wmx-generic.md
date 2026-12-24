@@ -14,7 +14,7 @@ So in this sense most maps are like Chacon's map: weakly mixing and not mixing. 
 
 Two billiards are such examples. In the first a ball moves on a flat torus with round obstacles. Sinai studied such tables, whose edge bends towards the ball at each point. He proved that they are ergodic and have a property that implies mixing [@sinai1970]. The second is the stadium of @fig:apm-stadium, two half circles joined by two segments. Its edge bends the other way. Bunimovich proved that it is ergodic and mixing too [@bunimovich1979].
 
-It is an open question if each mixing system is mixing of order $3$. For the examples of this chapter the answer is yes.
+Is each mixing system mixing of order $3$? No refereed answer is known as of December 2026 (@sec:wmx-orders). For the examples of this chapter the answer is yes.
 
 ::: check chk:wmx-generic
 1. Let $R_\alpha$ be a rotation of $[0, 1)$ and $\alpha_j \to \alpha$. Does $R_{\alpha_j} \to R_\alpha$ in the weak topology?
