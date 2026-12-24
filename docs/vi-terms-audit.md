@@ -4343,6 +4343,10 @@ Terms that the plan homes, by chapter:
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
 | 11 | formal immersion; partial differential relation; h-principle | phép dìm hình thức; quan hệ đạo hàm riêng; nguyên lý h |
 | 11 | ample relation; convex integration; sphere eversion | quan hệ dồi dào; tích phân lồi, as in G3; phép lộn mặt cầu |
+| 11 | formal solution; holonomic; base map; short map, strictly short map | nghiệm hình thức; holonomic; ánh xạ nền; ánh xạ rút ngắn, ánh xạ rút ngắn ngặt |
+| 11 | weak homotopy equivalence; convex hull; density of a loop | tương đương đồng luân yếu; bao lồi; mật độ của vòng |
+| 11 | closed polygon; base point; quadruple point; singular value | đường gấp khúc đóng; điểm gốc; điểm bội bốn; giá trị kỳ dị |
+| 11 | Boy's surface; surface of revolution; stage; unwinding | mặt Boy; mặt tròn xoay; giai đoạn; tháo xoắn |
 
 Words of the running text:
 
