@@ -35,7 +35,7 @@ The **geometric intersection number** $i(a, b)$ of two curves is the smallest nu
 By part 3 of the theorem it is enough to move $a$. A parallel copy of $a$ shows that $i(a, a) = 0$. A *bigon* of $a$ and $b$ is a closed disc in $S$ without marked points whose boundary consists of one arc of $a$ and one arc of $b$ that meet only in their two ends (@fig:mcgs-bigon). We call $a$ and $b$ *tight* if they are transverse and have no bigon.
 
 ::: figure fig:mcgs-bigon {fig=g17-mcgs-bigon width=0.95}
-Left: the curves $a$ and $b$ cross in four points, and the shaded disc is a bigon. Middle: $a$ is pushed across it, and two crossings remain. Right: the disc between the two arcs contains a marked point, so it is not a bigon.
+(a) The curves $a$ and $b$ cross in four points, and the shaded disc is a bigon. (b) Here $a$ is pushed across it, and two crossings remain. (c) The disc between the two arcs contains a marked point, so it is not a bigon.
 :::
 
 ::: theorem thm:mcgs-bigon (The bigon criterion) {lean="none: not in Mathlib"}
@@ -93,7 +93,7 @@ The slopes $\frac10$ and $\frac21$ give $i = 1$. For $\frac10$ and $\frac35$ we 
 :::
 
 ::: figure fig:mcgs-torus {fig=g17-mcgs-torus width=0.9}
-The torus as a square with opposite sides glued. Left: the curves $a$ and $b$. Right: the curves of slope $\frac21$ and $\frac35$ with their $7$ crossings, all with the same sign.
+The torus as a square with opposite sides glued. (a) The curves $a$ and $b$. (b) The curves of slope $\frac21$ and $\frac35$ with their $7$ crossings, all with the same sign.
 :::
 
 ::: check chk:mcgs-curves

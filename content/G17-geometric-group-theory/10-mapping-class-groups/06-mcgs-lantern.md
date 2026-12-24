@@ -5,7 +5,7 @@ title: The lantern relation
 Let $L$ be a disc with three holes. Its boundary consists of the outer circle $d_0$ and the circles $d_1, d_2, d_3$ of the holes. We write $T_{d_j}$ for the twist about a curve parallel to $d_j$. The holes lie at the corners of a triangle, clockwise in the order $1, 2, 3$. Let $x$ be a round curve around the holes $1$ and $2$, let $y$ go around $2$ and $3$, and $z$ around $3$ and $1$ (@fig:mcgs-lantern).
 
 ::: figure fig:mcgs-lantern {fig=g17-mcgs-lantern width=1.0}
-Left: the disc with three holes and the curves $x, y, z$, each around two holes. Middle: the arcs $e_1, e_2, e_3$ from the point $*$ to the holes. Right: the image of $e_1$ under $T_xT_yT_z$. It goes once around all holes and once around the hole $1$.
+(a) The disc with three holes and the curves $x, y, z$, each around two holes. (b) The arcs $e_1, e_2, e_3$ from the point $*$ to the holes. (c) The image of $e_1$ under $T_xT_yT_z$. It goes once around all holes and once around the hole $1$.
 :::
 
 ::: proposition prop:mcgs-lantern (The lantern relation) {lean="none: not in Mathlib"}

@@ -9,7 +9,7 @@ Let $a$ be a curve in $S$. Choose a homeomorphism $\varphi$ from the annulus $A$
 You need no direction of $a$: whoever comes to $a$ turns left, goes once around, and goes on (@fig:mcgs-twist). In formulas, $(\theta, t) \mapsto (-\theta, 1 - t)$ keeps the orientation and commutes with $T$. Isotopic curves have the same twist. If $a$ bounds a disc with at most one marked point, then $T_a = 1$ by @lem:mcgs-alexander.
 
 ::: figure fig:mcgs-twist {fig=g17-mcgs-twist width=0.9}
-Left: two strands of a curve $c$ cross $a$. Right: the strands of $T_a(c)$. Both turn left at $a$ and run once around the annulus.
+(a) Two strands of a curve $c$ cross $a$. (b) The strands of $T_a(c)$. Both turn left at $a$ and run once around the annulus.
 :::
 
 For $f \in \operatorname{Mod}(S)$ the map $f\varphi$ describes a neighbourhood of $f(a)$, so $(f\varphi) T (f\varphi)^{-1} = f(\varphi T \varphi^{-1})f^{-1}$ gives
@@ -63,7 +63,7 @@ Let $a$ and $b$ cross once, with $b \cdot a = 1$. A neighbourhood $N$ of $a \cup
 :::
 
 ::: figure fig:mcgs-braid {fig=g17-mcgs-braid width=1.0}
-A torus with one hole, drawn as a square with a hole at the corners. From left to right: the curves $a$ and $b$, the image $T_b(a)$ of slope $-1$, and $T_aT_b(a)$, which is $b$ with the other direction.
+A torus with one hole, drawn as a square with a hole at the corners. (a) The curves $a$ and $b$. (b) The image $T_b(a)$ of slope $-1$. (c) The curve $T_aT_b(a)$, which is $b$ with the other direction.
 :::
 
 On the torus both sides are the matrix $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ with the square $-1$. So on each surface $(T_aT_bT_a)^2$ maps $a$ to $a$ and reverses its direction. In $\operatorname{Mod}(\mathbb{T})$ we also get $(T_aT_b)^6 = (T_aT_bT_a)^4 = 1$.
