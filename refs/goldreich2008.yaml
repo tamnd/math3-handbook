@@ -1,0 +1,10 @@
+key: goldreich2008
+type: book
+authors: [Oded Goldreich]
+title: "Computational Complexity: A Conceptual Perspective"
+publisher: Cambridge University Press
+year: 2008
+isbn: 978-0-521-88473-0
+doi: 10.1017/CBO9780511804106
+open: false
+note: A graduate textbook on complexity theory. Chapter 2 treats P, NP, search problems and the optimal search of Levin, and Chapter 4 treats the hierarchy theorems and sets between P and NP-complete.
