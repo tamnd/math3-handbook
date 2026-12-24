@@ -681,6 +681,8 @@ symbols:
     concept: eigenspace
     volume: A1
     local:
+      - scope: N12/12-scattering
+        meaning: the energy E_r of a resonance, the real part of the pole
       - scope: C4/10-proximal-methods
         meaning: the energy E_k of Nesterov's method from Chapter 7
       - meaning: the congruent number curve y^2 = x^3 - n^2 x, as E_n
@@ -972,6 +974,8 @@ symbols:
     concept: householder-reflection
     volume: A1
     local:
+      - scope: N12/12-scattering
+        meaning: the operator H_0 + V, the free operator -\Delta plus a potential V
       - meaning: the Hilbert cube, the sequences x with 0 ≤ x_n ≤ 1/n, with the metric of ℓ^2
         scope: N3
       - scope: P2/02-sampling-laws
@@ -1108,6 +1112,8 @@ symbols:
     local:
       - scope: P8/10-chaining
         meaning: 'the largest value of e times the square root of log N(T, e) over all e > 0'
+      - scope: N12/12-scattering
+        meaning: the scattering operator \Omega_+^* \Omega_-
       - scope: D5/03-hamming-golay
         meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
@@ -1376,6 +1382,8 @@ symbols:
     concept: null-hypothesis-school
     volume: S22
     local:
+      - scope: N12/12-scattering
+        meaning: the free operator -\Delta on H^2(R^n)
       - meaning: the null hypothesis of a test, the statement that the parameter lies in the set Theta_0
         scope: P2/06-hypothesis-tests
       - scope: C8/11-perturbation-kam
@@ -2335,6 +2343,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: N12/12-scattering
+        meaning: the scattering matrix at the energy \lambda, as S(\lambda)
       - scope: G13/02-spectrum-of-a-ring
         meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
@@ -2618,6 +2628,8 @@ symbols:
     concept: big-omega-notation
     volume: D1
     local:
+      - scope: N12/12-scattering
+        meaning: the operator e^{itH} e^{-itH_0}, as \Omega(t)
       - scope: T1
         meaning: the number of the prime factors of n, counted with their multiplicity
       - scope: D4/03-second-moment
@@ -5333,6 +5345,8 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
+      - scope: N12/12-scattering
+        meaning: the Wronskian f g' - f' g of two solutions, as W(f, g)
       - scope: N7
         meaning: the numerical range of a bounded operator T on a Hilbert space, the set of <x, Tx> over the unit vectors x
       - scope: C3
@@ -5378,6 +5392,8 @@ symbols:
     concept: graph-toughness
     volume: D3
     local:
+      - scope: N12/12-scattering
+        meaning: the transmission coefficient t(k) of a potential on the line
       - scope: D12
         meaning: the tower function, t(0) = 1 and t(j) = 2^t(j-1)
       - scope: P2
@@ -6888,6 +6904,8 @@ symbols:
     local:
       - scope: P8/09-vc-dimension
         meaning: 'the Rademacher average of the set T, with the factor 1/N, as r(T)'
+      - scope: N12/12-scattering
+        meaning: the reflection coefficient r(k) of a potential on the line
       - scope: N7
         meaning: the spectral radius of a bounded operator T, the largest |z| over the z in its spectrum, as r(T)
       - scope: D4/06-dependent-random-choice
@@ -9347,6 +9365,8 @@ symbols:
     local:
       - scope: G9/08-cobordism
         meaning: 'the group \Omega_n of the closed oriented n-manifolds up to oriented cobordism, and the oriented cobordism ring \Omega_*'
+      - scope: N12/12-scattering
+        meaning: the wave operators \Omega_\pm of (H, H_0), the strong limits of e^{itH} e^{-itH_0} as t \to \pm\infty
       - scope: C6/05-z-transform
         meaning: 'the edge Omega_c of a filter in continuous time'
       - scope: G13/10-smooth-morphisms
@@ -12242,6 +12262,8 @@ symbols:
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
       - scope: N16/12-amenable-groups
         meaning: 'a countable group that acts on a probability space'
+      - scope: N12/12-scattering
+        meaning: the width of a resonance, minus twice the imaginary part of the pole in the energy
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -14450,6 +14472,15 @@ symbols:
   - latex: '\mathcal{S}_p'
     meaning: the Schatten class of the compact operators with p-summable singular values, with its norm
     concept: schatten-class
+    volume: N12
+  # N12 Spectral Theory, Chapter 12
+  - latex: '\Omega^D_\pm'
+    meaning: Dollard's modified wave operators for the Coulomb potential, with a phase correction of the free evolution
+    concept: wave-operator
+    volume: N12
+  - latex: 'f_\pm(x, k)'
+    meaning: the Jost solutions of -u'' + V u = k^2 u, asymptotic to e^{\pm ikx} as x \to \pm\infty
+    concept: jost-solution
     volume: N12
   # N16 Ergodic Theory, Chapter 1
   - latex: 'R_\alpha'
