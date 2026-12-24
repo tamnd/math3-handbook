@@ -86,15 +86,55 @@ def runs(row):
         j = k
 
 
+def outlines(m):
+    """The closed outlines of the cells with the value 1 in a matrix of 0 and 1, each as (signed area, corners (i, j)).
+
+    Cells that meet only in a corner belong to different outlines. The area is negative for the outline of a hole.
+    """
+    n = len(m)
+    black = {(i, j) for i in range(n) for j in range(n) if m[i][j]}
+    out = {}                        # start of an edge -> [(end, cell)], with the cell on the right of the edge
+    for i, j in sorted(black):
+        for side, p, q in (((i - 1, j), (i, j), (i, j + 1)), ((i, j + 1), (i, j + 1), (i + 1, j + 1)),
+                           ((i + 1, j), (i + 1, j + 1), (i + 1, j)), ((i, j - 1), (i + 1, j), (i, j))):
+            if side not in black:
+                out.setdefault(p, []).append((q, (i, j)))
+    loops = []
+    while out:
+        p = start = next(iter(out))
+        cell, loop = None, []
+        while p in out and (p != start or not loop or cell in [c for _, c in out[p]]):
+            edges = out[p]
+            e = next((e for e in edges if e[1] == cell), edges[0])
+            edges.remove(e)
+            if not edges:
+                del out[p]
+            loop.append(p)
+            p, cell = e
+        assert p == start
+        area = sum(a[1] * b[0] - b[1] * a[0] for a, b in zip(loop, loop[1:] + loop[:1], strict=True)) / 2
+        turns = [b for a, b, d in zip(loop[-1:] + loop[:-1], loop, loop[1:] + loop[:1], strict=True)
+                 if (b[0] - a[0], b[1] - a[1]) != (d[0] - b[0], d[1] - b[1])]
+        loops.append((area, turns))
+    assert sum(a for a, _ in loops) == len(black)
+    return loops
+
+
 def shade(c, m, x0, y1, side):
     """The matrix m of values in [0, 1] as a square with the upper left corner (x0, y1): 0 is white and 1 is black.
 
-    Each cell reaches a little under the cells to its right and below, which are drawn later, so no light seam is left.
+    A matrix of 0 and 1 is drawn by its outlines, large ones first and holes in white, so there is no light seam
+    between two black cells. In other matrices each run of equal values in a row is a rectangle,
+    which reaches a little under the row below.
     """
     n = len(m)
     h = side / n
-    for i, row in enumerate(m):
-        for j, k, v in runs(row):
-            low = min(n, i + 1.2) if i + 1 < n and all(m[i + 1][l] for l in range(j, k)) else i + 1
-            c.region(rect(x0 + j * h, x0 + k * h, y1 - low * h, y1 - i * h), color="ink", k=1 - v)
+    if all(v in (0, 1) for row in m for v in row):
+        for area, turns in sorted(outlines(m), key=lambda s: -abs(s[0])):
+            c.region([(x0 + j * h, y1 - i * h) for i, j in turns], color="ink", k=0.0 if area > 0 else 1.0)
+    else:
+        for i, row in enumerate(m):
+            for j, k, v in runs(row):
+                low = i + 1.2 if i + 1 < n and all(m[i + 1][j:k]) else i + 1
+                c.region(rect(x0 + j * h, x0 + k * h, y1 - low * h, y1 - i * h), color="ink", k=1 - v)
     frame(c, x0, x0 + side, y1 - side, y1)
