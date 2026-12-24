@@ -232,7 +232,7 @@ theorem same_set {A B : Set (List Bool)} {f g : List Bool → List Bool}
   obtain ⟨h, hb, hR⟩ := Embedding.schroeder_bernstein_of_rel hf hg
     (fun x y => (x ∈ A ↔ y ∈ B) ∧ y.length ≤ max (f x).length x.length)
     (fun x => ⟨hA x, le_max_left _ _⟩)
-    (fun y => ⟨(hB y).symm, le_max_of_le_right (hlen y).le⟩)
+    (fun y => ⟨(hB y).symm, (hlen y).le.trans (le_max_right _ _)⟩)
   exact ⟨h, hb, fun x => (hR x).1, fun x => (hR x).2⟩
 ```
 

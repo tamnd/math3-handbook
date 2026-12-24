@@ -19,7 +19,7 @@ Suppose that $\mathrm{FACTOR} \in \mathrm{P}$. Show that a machine finds the pri
 :::
 
 ::: exercise exr:npcr-count-sets {level=2}
-How many tally sets are there, and how many sparse sets? Then keep of each set only the words of length at most $n$. How many different sets do you get from the tally sets? What bound do you get for the sparse sets with a given polynomial $p$? Compare with the number of all sets of words of length at most $n$.
+How many tally sets are there, and how many sparse sets? Then keep of each set only the words of length at most $n$. How many different sets do the tally sets give? Find a bound for the sparse sets with a given polynomial $p$, and compare with the number of all sets.
 :::
 
 ::: exercise exr:npcr-exp-nexp {level=2}
@@ -27,11 +27,11 @@ Show that $\mathrm{E} = \mathrm{NE}$ implies $\mathrm{EXP} = \mathrm{NEXP}$. Why
 :::
 
 ::: exercise exr:npcr-tally-converse {level=2}
-The second direction in the proof of @thm:npcr-tally uses two facts on the set $U_A$ of @eq:npcr-tally-set: if $A \in \mathrm{NE}$, then $U_A \in \mathrm{NP}$, and if $U_A \in \mathrm{P}$, then $A \in \mathrm{E}$. Prove the converses. So $A \in \mathrm{NE}$ exactly if $U_A \in \mathrm{NP}$, and $A \in \mathrm{E}$ exactly if $U_A \in \mathrm{P}$.
+The second direction in the proof of @thm:npcr-tally shows one half of each of the following statements on the set $U_A$ of @eq:npcr-tally-set. Prove the other halves: $A \in \mathrm{NE}$ exactly if $U_A \in \mathrm{NP}$, and $A \in \mathrm{E}$ exactly if $U_A \in \mathrm{P}$.
 :::
 
 ::: exercise exr:npcr-graph-padding {level=2}
-Show that $\mathrm{CLIQUE}$ and $\mathrm{HAMILTONIAN\ PATH}$ are paddable. A graph is given by the number of its vertices and its matrix.
+Show that $\mathrm{CLIQUE}$ and $\mathrm{HAMILTONIAN\ PATH}$ are paddable.
 (a) For $\mathrm{CLIQUE}$, complete the proof of @prop:npcr-sat-paddable. How do you find the letters of $y$ in the new graph?
 (b) For $\mathrm{HAMILTONIAN\ PATH}$, add to the graph $G$ a vertex $u$ that is joined to all vertices of $G$, and a vertex $v$ that is joined to $u$. After $v$ comes a chain of triangles or paths with three vertices, one for each letter.
 :::
@@ -45,7 +45,7 @@ Let $\mathrm{NP} = \mathrm{coNP}$. Show that some problem in $\mathrm{TFNP}$ is 
 :::
 
 ::: exercise exr:npcr-sparse-conp {level=2}
-Let $S$ be sparse, and let each set in $\mathrm{coNP}$ reduce to $S$. Show that $\mathrm{P} = \mathrm{NP}$. Change the pruning in @alg:npcr-pruning: now the labels of the $a < a^*$ are the words in $S$.
+Let $S$ be sparse, and let each set in $\mathrm{coNP}$ reduce to $S$. Show that $\mathrm{P} = \mathrm{NP}$. Change the pruning in @alg:npcr-pruning.
 :::
 
 ::: exercise exr:npcr-slow-growth {level=2}
@@ -68,14 +68,14 @@ Write the formula for the machine $N_{3,5}$ of @ex:npcr-snapshots, with $4$ bits
 :::
 
 ::: exercise exr:npcr-uniform-diagonal {level=4 source=schoening1982}
-A class $\mathcal{C}$ of sets is called *recursively presentable* if it is empty, or if there is a list $C_1, C_2, \dots$ of exactly the sets in $\mathcal{C}$ and an algorithm that computes from $i$ and $x$ if $x \in C_i$. It is *closed under finite changes* if it contains with a set $C$ each set that differs from $C$ on finitely many words.
+A class $\mathcal{C}$ of sets is called *recursively presentable* if it is empty or has a list $C_1, C_2, \dots$ of exactly its sets. An algorithm must decide from $i$ and $x$ if $x \in C_i$. It is *closed under finite changes* if it contains with a set $C$ each set that differs from $C$ on finitely many words.
 (a) Let $\mathcal{C}_1$ and $\mathcal{C}_2$ be recursively presentable and closed under finite changes, and let $A_1 \notin \mathcal{C}_1$ and $A_2 \notin \mathcal{C}_2$ be decidable. Construct a set $A$ with $A \notin \mathcal{C}_1 \cup \mathcal{C}_2$. If $A_1 \in \mathrm{P}$, and if $A_2$ is not empty and not the set of all words, your set should satisfy $A \le_p A_2$.
 (b) Show that $\mathrm{P}$ is recursively presentable. Show that the class of the NP-complete sets is recursively presentable.
 (c) Derive @thm:npcr-ladner.
 :::
 
 ::: exercise exr:npcr-compute-pruning {level=2 compute=true}
-Use `Pruned`, `Labels` and `Random3` of the package `examples/D14/npsets` for random formulas with $m = 8, 12, 16$ variables, $\lfloor 4.3 m \rfloor$ clauses with three literals and $B = 4$ or $8$ labels in $S$. Outside $S$ let there be $9$ labels. Count the labels that the search computes, take the mean and the maximum over $50$ formulas, and compare with $2Bm$ and with the number of nodes of the tree.
+Use `Pruned`, `Labels` and `Random3` of the package `examples/D14/npsets` for random formulas with $m = 8, 12, 16$ variables, $\lfloor 4.3 m \rfloor$ clauses with three literals and $B = 4$ or $8$ labels in $S$. Let there be $9$ labels outside $S$. Give the mean and the maximum of the number of computed labels over $50$ formulas, and compare with $2Bm$ and with the size of the tree.
 :::
 
 ::: exercise exr:npcr-lean {level=2 lean=true}
