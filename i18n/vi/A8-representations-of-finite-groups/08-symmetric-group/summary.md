@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/summary.md
-source_hash: "2e920beb"
+source_hash: "878c8901"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\lambda'$ | phân hoạch liên hợp, có các phần là độ dài các cột của biểu đồ của lambda | @sec:symr-opening |
-| $z_\lambda$ | cấp của tâm hóa tử của một hoán vị có kiểu chu trình lambda | @sec:symr-opening |
-| $S_\lambda$ | nhóm con Young gồm các hoán vị giữ mỗi khối của lambda | @sec:symr-young-modules |
-| $\{t\}$ | tabloid của một cách điền t | @sec:symr-young-modules |
-| $M^\lambda$ | môđun hoán vị Young trên các tabloid có dạng lambda | @sec:symr-young-modules |
-| $\xi^\lambda$ | đặc trưng của M^lambda, số tabloid bất động | @sec:symr-young-modules |
-| $\mu \trianglerighteq \lambda$ | mu trội hơn lambda | @sec:symr-dominance |
-| $\mu \triangleright \lambda$ | quan hệ trội ngặt giữa các phân hoạch, mu trội hơn lambda và mu khác lambda | @sec:symr-dominance |
-| $\chi^\lambda$ | đặc trưng bất khả quy của S_n ứng với phân hoạch lambda | @sec:symr-characters |
-| $f^\lambda$ | số đường đi từ biểu đồ rỗng đến lambda trong dàn Young | @sec:symr-lattice |
+| $\lambda'$ | phân hoạch liên hợp, có các phần là độ dài các cột của biểu đồ của $\lambda$ | @sec:symr-opening |
+| $z_\lambda$ | cấp của tâm hóa tử của một hoán vị có kiểu chu trình $\lambda$ | @sec:symr-opening |
+| $S_\lambda$ | nhóm con Young gồm các hoán vị giữ mỗi khối của $\lambda$ | @sec:symr-young-modules |
+| $\{t\}$ | tabloid của một cách điền $t$ | @sec:symr-young-modules |
+| $M^\lambda$ | môđun hoán vị Young trên các tabloid có dạng $\lambda$ | @sec:symr-young-modules |
+| $\xi^\lambda$ | đặc trưng của $M^\lambda$, số tabloid bất động | @sec:symr-young-modules |
+| $\mu \trianglerighteq \lambda$ | $\mu$ trội hơn $\lambda$ | @sec:symr-dominance |
+| $\mu \triangleright \lambda$ | quan hệ trội ngặt giữa các phân hoạch, $\mu$ trội hơn $\lambda$ và $\mu$ khác $\lambda$ | @sec:symr-dominance |
+| $\chi^\lambda$ | đặc trưng bất khả quy của $S_n$ ứng với phân hoạch $\lambda$ | @sec:symr-characters |
+| $f^\lambda$ | số đường đi từ biểu đồ rỗng đến $\lambda$ trong dàn Young | @sec:symr-lattice |

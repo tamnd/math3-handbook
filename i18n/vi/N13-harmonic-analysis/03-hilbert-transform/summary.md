@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N13-harmonic-analysis/03-hilbert-transform/summary.md
-source_hash: "0bf0898e"
+source_hash: "277ebc11"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $N_p$ | chuẩn của H trên không gian với số mũ p | @sec:hht-riesz |
+| $N_p$ | chuẩn của $H$ trên không gian với số mũ $p$ | @sec:hht-riesz |
 | $H_\varepsilon f$ | biến đổi bị cắt | @sec:hht-truncations |
 | $H^* f$ | biến đổi Hilbert cực đại | @sec:hht-truncations |
 | $\tilde f$ | hàm liên hợp tuần hoàn | @sec:hht-fourier |

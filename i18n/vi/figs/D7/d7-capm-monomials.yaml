@@ -1,0 +1,4 @@
+# The labels of figs/D7/d7-capm-monomials.py in Vietnamese.
+'$\mathrm{degree}$': 'bậc'
+alt:
+  d7-capm-monomials: "Một bảng có ba hàng x, y, z và sáu cột. Các hàng là 2 0 1 1 0 1 với tổng 5, 0 0 1 0 2 0 với tổng 3, và 0 2 0 1 0 1 với tổng 4. Hàng của y được tô."

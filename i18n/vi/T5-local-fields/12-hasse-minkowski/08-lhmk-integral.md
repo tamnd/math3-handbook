@@ -1,7 +1,7 @@
 ---
 title: "Dạng trên các số nguyên"
 source: content/T5-local-fields/12-hasse-minkowski/08-lhmk-integral.md
-source_hash: "8b476bba"
+source_hash: "63e3437c"
 translator: agent
 reviewed_by: ""
 ---

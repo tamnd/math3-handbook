@@ -10,7 +10,7 @@ The levels $v = 0, 1, 2, 3$ of $\mathbb{Q}_2$ and the levels $v = 0, \frac12, 1,
 
 This chapter extends an absolute value from a field $K$ to a finite extension $L$. If $K$ is complete, there is exactly one way to do it, and a formula gives the answer: $\lvert a \rvert = \lvert N_{L/K}(a) \rvert^{1/n}$. Two numbers then describe the extension. The first counts the new levels, and the second counts the new residue classes. For a discrete valuation their product is the degree.
 
-If $K$ is not complete, there can be several extensions. Each of them is an extension of the completion of $K$. So the local theory answers a global question: which places of $L$ lie over a place of $K$?
+If $K$ is not complete, there can be several extensions. Each of them gives a completion of $L$, which is an extension of the completion of $K$. So the local theory answers a global question: which places of $L$ lie over a place of $K$?
 
 At the end we go to the algebraic closure of $\mathbb{Q}_p$. It is not complete. Its completion $\mathbb{C}_p$ is algebraically closed, and it is the $p$-adic counterpart of $\mathbb{C}$.
 

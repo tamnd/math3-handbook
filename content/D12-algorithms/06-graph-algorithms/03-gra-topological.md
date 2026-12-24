@@ -86,7 +86,7 @@ The queue may be replaced by a stack or by a heap. Each choice gives some topolo
 
 ## Paths in acyclic graphs
 
-Many questions about paths are easy on an acyclic graph, because a topological order lets a program treat each vertex after all its in-neighbours. This is a dynamic program, and C8 develops the method in general.
+Many questions about paths are easy on an acyclic graph, because a topological order lets a program treat each vertex after all its in-neighbours. This is a dynamic program, and Chapter 8 develops the method in general.
 
 ::: algorithm alg:gra-dag-paths (Paths from s in an acyclic graph)
 Input: an acyclic graph with weights $w(u, v)$, a topological order, and a vertex $s$.

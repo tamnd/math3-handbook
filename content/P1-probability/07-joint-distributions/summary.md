@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $F_{X,Y}(x, y)$ | the joint distribution function of the pair (X, Y) | @sec:jd-random-vectors |
-| $\mu_{X,Y}$ | the joint distribution of the pair (X, Y) | @sec:jd-random-vectors |
+| $F_{X,Y}(x, y)$ | the joint distribution function of the pair $(X, Y)$ | @sec:jd-random-vectors |
+| $\mu_{X,Y}$ | the joint distribution of the pair $(X, Y)$ | @sec:jd-random-vectors |
 | $p_{X,Y}(x, y)$ | the joint probability mass function of a discrete pair | @sec:jd-joint-densities |
 | $f_{X,Y}(x, y)$ | the joint density of a pair | @sec:jd-joint-densities |
 | $p * q$, $f * g$ | the convolution of two pmfs or of two densities | @sec:jd-sums |
-| $\operatorname{Cov}(X, Y)$ | the covariance of X and Y | @sec:jd-covariance |
-| $\rho(X, Y)$ | the correlation coefficient of X and Y | @sec:jd-covariance |
+| $\operatorname{Cov}(X, Y)$ | the covariance of $X$ and $Y$ | @sec:jd-covariance |
+| $\rho(X, Y)$ | the correlation coefficient of $X$ and $Y$ | @sec:jd-covariance |

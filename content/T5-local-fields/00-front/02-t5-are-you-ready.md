@@ -22,7 +22,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 ## Fields and their symmetries
 
-9. Which subfields has the field $\mathbb{F}_{64}$ with 64 elements? Which automorphism generates its Galois group over $\mathbb{F}_2$, and which power of it fixes $\mathbb{F}_8$?
+9. Which subfields does the field $\mathbb{F}_{64}$ with 64 elements have? Which automorphism generates its Galois group over $\mathbb{F}_2$, and which power of it fixes $\mathbb{F}_8$?
 10. Let $M$ be the splitting field of $x^3 - 2$ over $\mathbb{Q}$. What is its Galois group? Which subfield belongs to the subgroup of order 3, and is it normal over $\mathbb{Q}$?
 11. Describe the Galois group of the algebraic closure of $\mathbb{F}_p$ over $\mathbb{F}_p$ as an inverse limit. Which closed subgroup fixes the field with $p^6$ elements?
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/summary.md
-source_hash: "e7f3b628"
+source_hash: "d921e737"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\pi(x)$ | số các số nguyên tố p với p không vượt quá x | @sec:cheb-counting |
-| $\theta(x)$ | hàm Chebyshev, tổng các log p trên các số nguyên tố p không vượt quá x | @sec:cheb-counting |
-| $\psi(x)$ | hàm Chebyshev, tổng các Lambda(n) trên các n không vượt quá x | @sec:cheb-counting |
-| $v_p(n)$ | định giá p-adic của một số nguyên khác không n, số k lớn nhất mà p^k chia hết n | @sec:cheb-legendre-formula |
-| $s_p(n)$ | tổng các chữ số của n trong cơ số p | @sec:cheb-legendre-formula |
-| $n\#$ | giai thừa nguyên tố, tích các số nguyên tố p không vượt quá n | @sec:cheb-bounds |
-| $\Phi_n(x)$ | đa thức chia đường tròn thứ n, tích các x - zeta trên các căn nguyên thủy bậc n của đơn vị zeta | @sec:cheb-progressions |
-| $\operatorname{li}(x)$ | tích phân lôgarit, tích phân của 1/log t từ 2 đến x | @sec:cheb-bounds |
+| $\pi(x)$ | số các số nguyên tố $p$ với $p$ không vượt quá $x$ | @sec:cheb-counting |
+| $\theta(x)$ | hàm Chebyshev, tổng các $\log p$ trên các số nguyên tố $p$ không vượt quá $x$ | @sec:cheb-counting |
+| $\psi(x)$ | hàm Chebyshev, tổng các $\Lambda(n)$ trên các $n$ không vượt quá $x$ | @sec:cheb-counting |
+| $v_p(n)$ | định giá $p$-adic của một số nguyên khác không $n$, số $k$ lớn nhất mà $p^k$ chia hết $n$ | @sec:cheb-legendre-formula |
+| $s_p(n)$ | tổng các chữ số của $n$ trong cơ số $p$ | @sec:cheb-legendre-formula |
+| $n\#$ | giai thừa nguyên tố, tích các số nguyên tố $p$ không vượt quá $n$ | @sec:cheb-bounds |
+| $\Phi_n(x)$ | đa thức chia đường tròn thứ $n$, tích các $x - \zeta$ trên các căn nguyên thủy bậc $n$ của đơn vị $\zeta$ | @sec:cheb-progressions |
+| $\operatorname{li}(x)$ | tích phân lôgarit, tích phân của $1/\log t$ từ 2 đến $x$ | @sec:cheb-bounds |

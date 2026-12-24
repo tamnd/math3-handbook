@@ -1,0 +1,11 @@
+key: lidickypfender2018
+type: article
+authors: [B. Lidický, F. Pfender]
+title: Pentagons in triangle-free graphs
+journal: European Journal of Combinatorics
+volume: 74
+year: 2018
+pages: 85-89
+doi: 10.1016/j.ejc.2018.07.008
+open: false
+note: Finds the triangle-free graphs with the largest number of pentagons for every number of vertices.

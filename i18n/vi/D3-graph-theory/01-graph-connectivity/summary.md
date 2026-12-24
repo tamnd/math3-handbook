@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D3-graph-theory/01-graph-connectivity/summary.md
-source_hash: "950b11a4"
+source_hash: "86ab7abf"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\kappa(G)$ | độ liên thông của một đồ thị G, số đỉnh ít nhất mà bỏ đi thì G mất liên thông hoặc chỉ còn một đỉnh | @sec:kcon-separators |
-| $\kappa'(G)$ | độ liên thông cạnh của một đồ thị G, số cạnh ít nhất mà bỏ đi thì G mất liên thông | @sec:kcon-separators |
-| $G/e$ | đồ thị G/e mà phép co cạnh e của G cho | @sec:kcon-three-connected |
-| $\deg^{+}(v)$ | bậc ra của một đỉnh v của một đồ thị có hướng, số cung rời v | @sec:kcon-directed |
-| $\deg^{-}(v)$ | bậc vào của một đỉnh v của một đồ thị có hướng, số cung đi vào v | @sec:kcon-directed |
+| $\kappa(G)$ | độ liên thông của một đồ thị $G$, số đỉnh ít nhất mà bỏ đi thì $G$ mất liên thông hoặc chỉ còn một đỉnh | @sec:kcon-separators |
+| $\kappa'(G)$ | độ liên thông cạnh của một đồ thị $G$, số cạnh ít nhất mà bỏ đi thì $G$ mất liên thông | @sec:kcon-separators |
+| $G/e$ | đồ thị $G/e$ mà phép co cạnh $e$ của $G$ cho | @sec:kcon-three-connected |
+| $\deg^{+}(v)$ | bậc ra của một đỉnh $v$ của một đồ thị có hướng, số cung rời $v$ | @sec:kcon-directed |
+| $\deg^{-}(v)$ | bậc vào của một đỉnh $v$ của một đồ thị có hướng, số cung đi vào $v$ | @sec:kcon-directed |

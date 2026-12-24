@@ -1,7 +1,7 @@
 ---
 title: Cơ sở trực chuẩn
 source: content/N7-functional-analysis/02-hilbert-spaces/05-hilb-orthonormal.md
-source_hash: "4ad3919e"
+source_hash: "ccddbdc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cho $(e_k)_{k \ge 1}$ là một dãy trực chuẩn trong một không gian Hilb
 :::
 
 ::: proof
-Đặt $S_n = \sum_{k \le n} c_k e_k$. Theo định lý Pythagoras, $\lVert S_n - S_m \rVert^2 = \sum_{m < k \le n} |c_k|^2$ với $m < n$. Vậy $(S_n)$ là một dãy Cauchy khi và chỉ khi $\sum |c_k|^2 < \infty$. Vì $H$ đầy đủ, một dãy Cauchy thì hội tụ. Chuẩn của tổng là giới hạn của $\lVert S_n \rVert^2 = \sum_{k \le n} |c_k|^2$.
+Đặt $S_n = \sum_{k \le n} c_k e_k$. Theo định lý Pythagoras, $\lVert S_n - S_m \rVert^2 = \sum_{m < k \le n} |c_k|^2$ với $m < n$. Vậy $(S_n)$ là một dãy Cauchy khi và chỉ khi $\sum |c_k|^2 < \infty$. Vì $H$ đầy đủ, một dãy Cauchy thì hội tụ. Bình phương chuẩn của tổng là giới hạn của $\lVert S_n \rVert^2 = \sum_{k \le n} |c_k|^2$.
 
 Cho $s$ và $s'$ là tổng của chuỗi theo hai thứ tự. Với mỗi $j$, $\langle e_j, s \rangle = c_j = \langle e_j, s' \rangle$, do tính liên tục của tích trong. Vậy $s - s' \perp e_j$ với mọi $j$. Cả $s$ và $s'$ đều là giới hạn của các tổ hợp hữu hạn của các $e_k$, nên do tính liên tục $\langle s - s', s \rangle = \langle s - s', s' \rangle = 0$. Do đó $\lVert s - s' \rVert^2 = \langle s - s', s \rangle - \langle s - s', s' \rangle = 0$.
 :::

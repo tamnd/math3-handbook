@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/summary.md
-source_hash: "7bf044e5"
+source_hash: "401bb9f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $P(\partial)$ | toán tử vi phân có các hệ số hằng của đa thức P | @sec:pfs-opening |
-| $\Box$ | toán tử sóng với tốc độ 1, đạo hàm cấp hai theo t trừ toán tử Laplace theo x | @sec:pfs-wave |
-| $S_t(\xi)$ | sin(2 pi t\|xi\|)/(2 pi\|xi\|), biến đổi của nhân sóng, viết là S_t(xi) | @sec:pfs-wave |
-| $W_t$ | nhân sóng tại thời điểm t, một độ đo dương trên R^n, viết là W_t | @sec:pfs-wave |
+| $P(\partial)$ | toán tử vi phân có các hệ số hằng của đa thức $P$ | @sec:pfs-opening |
+| $\Box$ | toán tử sóng với tốc độ 1, đạo hàm cấp hai theo $t$ trừ toán tử Laplace theo $x$ | @sec:pfs-wave |
+| $S_t(\xi)$ | $\sin(2\pi t \lvert \xi \rvert)/(2\pi \lvert \xi \rvert)$, biến đổi của nhân sóng | @sec:pfs-wave |
+| $W_t$ | nhân sóng tại thời điểm $t$, một độ đo dương trên $\mathbb{R}^n$ | @sec:pfs-wave |
 | $W$ | nghiệm cơ bản tiến của toán tử sóng | @sec:pfs-wave |
-| $E_k$ | nghiệm đi ra exp(ik\|x\|)/(4 pi\|x\|) của phương trình Helmholtz với một nguồn điểm, viết là E_k | @sec:pfs-helmholtz |
-| $P_m$ | phần bậc m của một đa thức P bậc m, viết là P_m | @sec:pfs-malgrange |
-| $\omega(k)$ | tần số của một sóng phẳng có vectơ sóng k, viết là omega(k) | @sec:pfs-dispersion |
+| $E_k$ | nghiệm đi ra $e^{ik \lvert x \rvert}/(4\pi \lvert x \rvert)$ của phương trình Helmholtz với một nguồn điểm | @sec:pfs-helmholtz |
+| $P_m$ | phần bậc $m$ của một đa thức $P$ bậc $m$ | @sec:pfs-malgrange |
+| $\omega(k)$ | tần số của một sóng phẳng có vectơ sóng $k$ | @sec:pfs-dispersion |

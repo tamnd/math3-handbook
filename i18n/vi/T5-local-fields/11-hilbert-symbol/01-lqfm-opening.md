@@ -1,7 +1,7 @@
 ---
 title: "Đường cônic có điểm ở đâu?"
 source: content/T5-local-fields/11-hilbert-symbol/01-lqfm-opening.md
-source_hash: "47065c1f"
+source_hash: "543ec9fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Phương trình này luôn có nghiệm $(0, 0, 0)$. Vì thế từ nay, khi nó
 
 *Số nguyên tố $3$.* Cho $(x, y, z)$ là một nghiệm nguyên thủy trong $\mathbb{Z}_3$. Khi đó $x^2 + y^2 \equiv 0 \pmod 3$. Các bình phương modulo $3$ là $0$ và $1$, nên $x$ và $y$ chia hết cho $3$. Bây giờ $3z^2$ chia hết cho $9$, nên $z$ cũng chia hết cho $3$. Điều này mâu thuẫn, và phương trình không có nghiệm trong $\mathbb{Q}_3$.
 
-*Số nguyên tố $2$.* Cho $(x, y, z)$ là một nghiệm nguyên thủy trong $\mathbb{Z}_2$. Vì $-3 \equiv 1 \pmod 4$, ta có $x^2 + y^2 + z^2 \equiv 0 \pmod 4$. Các bình phương bằng $0$ hoặc $1$ modulo $4$. Vậy tổng này bằng số tọa độ lẻ, tức là $1$, $2$ hoặc $3$. Số đó khác $0$ modulo $4$, và phương trình không có nghiệm trong $\mathbb{Q}_2$.
+*Số nguyên tố $2$.* Cho $(x, y, z)$ là một nghiệm nguyên thủy trong $\mathbb{Z}_2$. Vì $-3 \equiv 1 \pmod 4$, ta có $x^2 + y^2 + z^2 \equiv 0 \pmod 4$. Các bình phương bằng $0$ hoặc $1$ modulo $4$. Vậy modulo $4$ tổng này bằng số tọa độ lẻ, tức là $1$, $2$ hoặc $3$. Số đó khác $0$ modulo $4$, và phương trình không có nghiệm trong $\mathbb{Q}_2$.
 
 Ta nói rằng $2$ và $3$ là các *chỗ xấu* của @eq:lqfm-opening. Chỉ cần một chỗ xấu là đủ để thấy rằng không có nghiệm hữu tỉ.
 

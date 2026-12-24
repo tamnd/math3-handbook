@@ -30,7 +30,7 @@ Let $\mathbb{F}$ be $\mathbb{R}$ or $\mathbb{C}$, let $G = SL(n, \mathbb{F})$, a
 
 ::: theorem thm:ncss-bruhat (Bruhat decomposition of $SL(n)$) {lean="none: the proof is long and is left to a later pass"}
 1. $SL(n, \mathbb{F})$ is the disjoint union of the sets $BwB$ over the $n!$ permutations $w$.
-2. A matrix $g$ lies in $BwB$ exactly for the $w$ with $w(j) = i$ if and only if
+2. Let $g \in BwB$. Then $w(j) = i$ if and only if
 $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ {#eq:ncss-corners}
 3. Each $g \in BwB$ is $u\dot wb$ for exactly one $b \in B$ and one $u$ in the group $N_w$ of the unipotent upper triangular matrices whose entry $u_{ik}$ with $i < k$ is $0$ unless $w^{-1}(i) > w^{-1}(k)$. The entries that may be nonzero are $\ell(w)$ in number.
 :::
@@ -45,7 +45,7 @@ This is the **Bruhat decomposition of a real group**, here of $SL(n, \mathbb{F})
 *Uniqueness.* We have $\dot wE_{jl}\dot w^{-1} = \pm E_{w(j)w(l)}$. So $N_w = N \cap \dot wN^-\dot w^{-1}$, where $N^-$ is the group of the unipotent lower triangular matrices. In particular $N_w$ is a group. Let $u\dot wb = u'\dot wb'$. Then $\dot w^{-1}(u'^{-1}u)\dot w = b'b^{-1}$ lies in $N^- \cap B = \{1\}$. The entries $u_{ik}$ that may be nonzero belong to the pairs $i < k$ with $w^{-1}(i) > w^{-1}(k)$, and these are as many as the inversions of $w$.
 :::
 
-The set $G/B$ is the *flag manifold*. The coset $gB$ corresponds to the flag $V_1 \subset V_2 \subset \dots \subset \mathbb{F}^n$ in which $V_j$ is the span of the first $j$ columns of $g$. By part 3 it is the disjoint union of $n!$ *cells* $BwB/B$. The cell of $w$ is the image of an injective polynomial map $\mathbb{F}^{\ell(w)} \to G/B$, so it has the dimension $\ell(w)$ over $\mathbb{F}$.
+The set $G/B$ is the *flag manifold*. The coset $gB$ corresponds to the flag $V_1 \subset V_2 \subset \dots \subset \mathbb{F}^n$ in which $V_j$ is the span of the first $j$ columns of $g$. By parts 1 and 3 it is the disjoint union of $n!$ *cells* $BwB/B$. The cell of $w$ is the image of an injective polynomial map $\mathbb{F}^{\ell(w)} \to G/B$, so it has the dimension $\ell(w)$ over $\mathbb{F}$.
 
 ::: example ex:ncss-flags (Flags in $\mathbb{R}^3$)
 A flag is a point $p$ of the projective plane with a line $L$ through it. Let $(p_0, L_0)$ be the flag of $e_1, e_2, e_3$. The six cells have the dimensions $0, 1, 1, 2, 2, 3$ (@fig:ncss-bruhat). We write $w$ as $w(1)w(2)w(3)$.

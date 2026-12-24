@@ -15,11 +15,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $t(i, j)$ | the number in the box (i, j) of a tableau t | @sec:ytab-opening |
-| $R_t$, $C_t$ | the row group and the column group of a tableau t | @sec:ytab-opening |
-| $\kappa_t$ | the signed sum of the column group of t in the group algebra | @sec:ytab-specht |
-| $e_t$ | the polytabloid of a tableau t | @sec:ytab-specht |
-| $S^\lambda$ | the Specht module of the partition lambda | @sec:ytab-specht |
+| $t(i, j)$ | the number in the box $(i, j)$ of a tableau $t$ | @sec:ytab-opening |
+| $R_t$, $C_t$ | the row group and the column group of a tableau $t$ | @sec:ytab-opening |
+| $\kappa_t$ | the signed sum of the column group of $t$ in the group algebra | @sec:ytab-specht |
+| $e_t$ | the polytabloid of a tableau $t$ | @sec:ytab-specht |
+| $S^\lambda$ | the Specht module of the partition $\lambda$ | @sec:ytab-specht |
 | $K_{\lambda\mu}$ | the Kostka number | @sec:ytab-rules |
-| $h(i, j)$ | the hook length of the box (i, j) | @sec:ytab-hooks |
+| $h(i, j)$ | the hook length of the box $(i, j)$ | @sec:ytab-hooks |
 | $\operatorname{ht}(\gamma)$ | the height of a border strip, its number of rows minus one | @sec:ytab-mn |

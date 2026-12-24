@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/05-limits/summary.md
-source_hash: "c7c76434"
+source_hash: "257c57a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\langle f, g \rangle$ | cấu xạ vào một tích có các thành phần f và g | @sec:lim-products |
-| $[f, g]$ | cấu xạ ra từ một đối tích có các thành phần f và g | @sec:lim-products |
-| $X \times_Z Y$ | tích thớ của hai ánh xạ f từ X đến Z và g từ Y đến Z, đỉnh của một hình vuông tích thớ | @sec:lim-pullbacks |
-| $B \sqcup_A C$ | đối tích thớ của hai ánh xạ f từ A đến B và g từ A đến C, phép dán B và C dọc theo A | @sec:lim-pullbacks |
-| $\lim D$ | giới hạn của một biểu đồ D, đọc là lim D | @sec:lim-general |
-| $\operatorname{colim} D$ | đối giới hạn của một biểu đồ D, đọc là colim D | @sec:lim-general |
+| $\langle f, g \rangle$ | cấu xạ vào một tích có các thành phần $f$ và $g$ | @sec:lim-products |
+| $[f, g]$ | cấu xạ ra từ một đối tích có các thành phần $f$ và $g$ | @sec:lim-products |
+| $X \times_Z Y$ | tích thớ của hai ánh xạ $f$ từ $X$ đến $Z$ và $g$ từ $Y$ đến $Z$, đỉnh của một hình vuông tích thớ | @sec:lim-pullbacks |
+| $B \sqcup_A C$ | đối tích thớ của hai ánh xạ $f$ từ $A$ đến $B$ và $g$ từ $A$ đến $C$, phép dán $B$ và $C$ dọc theo $A$ | @sec:lim-pullbacks |
+| $\lim D$ | giới hạn của một biểu đồ $D$ | @sec:lim-general |
+| $\operatorname{colim} D$ | đối giới hạn của một biểu đồ $D$ | @sec:lim-general |

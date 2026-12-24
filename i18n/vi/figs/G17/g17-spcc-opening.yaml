@@ -1,0 +1,6 @@
+# The labels of figs/G17/g17-spcc-opening.py in Vietnamese.
+'(a)~the graph': '(a)~đồ thị'
+'(b)~three squares': '(b)~ba hình vuông'
+'(c)~three tori': '(c)~ba mặt xuyến'
+alt:
+  g17-spcc-opening: "Hình con bên trái: bốn điểm a, b, c, d nằm trên một đường thẳng đứng, được nối bởi ba cạnh. Hình con ở giữa: ba hình vuông với các cạnh a và b, b và c, c và d. Các cạnh đối nhau có cùng chữ cái và có các mũi tên cùng hướng. Hai đường tô màu cắt nhau tại tâm của mỗi hình vuông. Hình con bên phải: ba mặt xuyến xếp thành một hàng. Hai mặt xuyến đầu có chung một đường tròn b, và hai mặt xuyến cuối có chung một đường tròn c."

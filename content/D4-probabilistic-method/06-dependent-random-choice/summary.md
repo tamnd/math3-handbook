@@ -8,12 +8,12 @@ title: Summary
 - Such a bipartite graph $H$ with $h$ vertices has $\operatorname{ex}(n, H) < h \, n^{2 - 1/r}$. For $K_{s,t}$ the lemma gives the bound of Kővári, Sós and Turán up to a constant factor of about 2.
 - Each bipartite graph $H$ with $n$ vertices and maximum degree $\Delta$ has $r(H) \le \Delta \, 2^{\Delta + 3} n$. The proof keeps the bad sets and steers the embedding around them. For cubes, $r(Q_d) \le d \, 2^{2d+3}$.
 - A graph with $n$ vertices and $\varepsilon n^2$ edges contains the 1-subdivision of $K_k$ for each $k \le \varepsilon^{3/2} \sqrt{n}$. Alon, Krivelevich and Sudakov reached the order $\varepsilon \sqrt{n}$.
-- For $r = 2$ the lemma gives nothing for graphs with fewer than $n^{3/2}/2$ edges. The conjecture of Erdős on degenerate graphs and the bound $r(Q_d) = O(2^d)$ are open.
+- For $r = 2$ the lemma gives nothing for graphs with fewer than $n^{3/2}/2$ edges. The bound of Erdős for degenerate graphs and the bound $r(Q_d) = O(2^d)$ are conjectures.
 
 ## Symbols
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N(S)$ | the common neighborhood of a set S of vertices | @sec:drch-opening |
-| $r(H)$ | the Ramsey number of a graph H | @sec:drch-ramsey |
-| $Q_d$ | the cube of dimension d, with 2^d vertices | @sec:drch-ramsey |
+| $N(S)$ | the common neighborhood of a set $S$ of vertices | @sec:drch-opening |
+| $r(H)$ | the Ramsey number of a graph $H$ | @sec:drch-ramsey |
+| $Q_d$ | the cube of dimension $d$, with $2^d$ vertices | @sec:drch-ramsey |

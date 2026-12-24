@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G5-algebraic-topology/02-fundamental-group/solutions.md
-source_hash: "40cc7a79"
+source_hash: "91e5da38"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Các phép thử của gói cho các kết quả sau.
 | $\omega_{-2}$, $9$ đỉnh | $-2$ | $-4\pi$ | $0$ | $2$ |
 | hình vuông bên phải $0$ | $0$ | $0$ | $1$ | $1$ |
 
-Đa giác của $\omega_n$ có các đỉnh tại các góc $2\pi k n / m$. Mỗi bước là góc $2\pi n / m$ quy về $(-\pi, \pi)$. Nếu $m > 2|n|$, thì $|2\pi n / m| < \pi$, không có phép quy nào xảy ra, và tổng là $2\pi n$. Nếu $m = 2|n|$, bước là $\pm \pi$ và mỗi cạnh đi qua $0$; gói báo điều này với $\omega_2$ có $4$ đỉnh. Nếu $m < 2|n|$, bước là $2\pi n / m - 2\pi j$ với $j \ne 0$, và bậc là $n - j m \ne n$. Với $\omega_2$ có $3$ đỉnh gói tìm được bậc $-1$.
+Đa giác của $\omega_n$ có các đỉnh tại các góc $2\pi k n / m$. Mỗi bước là góc $2\pi n / m$ quy về $(-\pi, \pi]$. Nếu $m > 2|n|$, thì $|2\pi n / m| < \pi$, không có phép quy nào xảy ra, và tổng là $2\pi n$. Nếu $m = 2|n|$, bước là $\pi$ và mỗi cạnh đi qua $0$; gói báo điều này với $\omega_2$ có $4$ đỉnh. Nếu $m < 2|n|$, bước là $2\pi n / m - 2\pi j$ với $j \ne 0$, và bậc là $n - j m \ne n$. Với $\omega_2$ có $3$ đỉnh gói tìm được bậc $-1$.
 :::
 
 ::: solution exr:fgrp-homotopy-lifting

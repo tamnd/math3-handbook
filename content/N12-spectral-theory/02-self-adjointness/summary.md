@@ -15,9 +15,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $J$ | the map (x, y) to (-y, x) on the sum of two copies of H | @sec:sadj-adjoint |
-| $K_+$, $K_-$ | the deficiency subspaces ker(A* - i) and ker(A* + i) | @sec:sadj-deficiency |
-| $n_+$, $n_-$ | the deficiency indices, the dimensions of K_+ and K_- | @sec:sadj-deficiency |
+| $J$ | the map $(x, y) \mapsto (-y, x)$ on the sum of two copies of $\mathcal{H}$ | @sec:sadj-adjoint |
+| $K_+$, $K_-$ | the deficiency subspaces $\ker(A^* - i)$ and $\ker(A^* + i)$ | @sec:sadj-deficiency |
+| $n_+$, $n_-$ | the deficiency indices, the dimensions of $K_+$ and $K_-$ | @sec:sadj-deficiency |
 | $V$ | the Cayley transform of a symmetric operator | @sec:sadj-deficiency |
 | $C$ | a conjugation | @sec:sadj-conjugation |
-| $\tau$ | the expression -u'' + q u | @sec:sadj-weyl |
+| $\tau$ | the expression $-u'' + q u$ | @sec:sadj-weyl |

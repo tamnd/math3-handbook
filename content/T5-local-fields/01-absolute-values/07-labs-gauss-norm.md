@@ -13,7 +13,7 @@ For $r = 1$ we write $\lVert g \rVert$, the largest size of a coefficient.
 ::: example ex:labs-gauss-two (The norms of $2x^2 + x + 2$)
 Let $K = \mathbb{Q}_2$ and $g = 2x^2 + x + 2$. The three terms have the sizes $\frac12$, $r$ and $\frac{r^2}{2}$. So
 $$ \lVert g \rVert_r = \begin{cases} \frac12 & \text{if } r \leq \frac12 , \\ r & \text{if } \frac12 \leq r \leq 2 , \\ \frac{r^2}{2} & \text{if } r \geq 2 . \end{cases} $$
-At $r = \frac12$ the terms $2$ and $x$ are equally large, and at $r = 2$ the terms $x$ and $2x^2$ are. For all other $r$ exactly one term is the largest. On a logarithmic scale the norm is a chain of three straight lines with the slopes $0$, $1$, $2$ (@fig:labs-gauss-norm).
+At $r = \frac12$ the terms $2$ and $x$ are equally large, and at $r = 2$ the terms $x$ and $2x^2$ are. For all other $r$ exactly one term is the largest. On a logarithmic scale the norm is a chain of three straight pieces with the slopes $0$, $1$, $2$ (@fig:labs-gauss-norm).
 :::
 
 ::: figure fig:labs-gauss-norm {fig=t5-labs-gauss-norm width=0.8}

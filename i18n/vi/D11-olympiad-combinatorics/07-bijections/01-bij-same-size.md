@@ -1,7 +1,7 @@
 ---
 title: "Hai tập cùng kích thước"
 source: content/D11-olympiad-combinatorics/07-bijections/01-bij-same-size.md
-source_hash: "9d6dbddd"
+source_hash: "2a64b2ac"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/05-finite-fields/summary.md
-source_hash: "5cfe01c7"
+source_hash: "13607df4"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{F}_q$ | trường hữu hạn có q phần tử, với q là một lũy thừa của số nguyên tố | @sec:ffld-order |
+| $\mathbb{F}_q$ | trường hữu hạn có $q$ phần tử, với $q$ là một lũy thừa của số nguyên tố | @sec:ffld-order |
 | $\operatorname{ind}_g(a)$ | chỉ số của một phần tử khả nghịch theo cơ sở là một căn nguyên thủy, tức lôgarit rời rạc của nó | @sec:ffld-cyclic |
-| $\operatorname{Fr}$ | ánh xạ Frobenius a ↦ a^p của một vành có đặc số p | @sec:ffld-frobenius |
+| $\operatorname{Fr}$ | ánh xạ Frobenius $a \mapsto a^p$ của một vành có đặc số $p$ | @sec:ffld-frobenius |

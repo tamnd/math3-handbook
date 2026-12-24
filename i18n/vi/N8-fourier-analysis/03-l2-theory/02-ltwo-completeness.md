@@ -1,7 +1,7 @@
 ---
 title: "Một chứng minh thứ hai cho tính đầy đủ"
 source: content/N8-fourier-analysis/03-l2-theory/02-ltwo-completeness.md
-source_hash: "67c7d2c1"
+source_hash: "854be698"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Phần 1: bất đẳng thức là đẳng thức thứ nhất của @eq:ltwo-pr
 
 Chứng minh chỉ cần các nhân Fejér là nhân tốt (@def:fejr-good-kernel), điều mà @prop:fejr-fejer-formula chứng tỏ. Mục 8.7 của A2 đã vẽ các tổng của $|c_k|^2$ cho sóng răng cưa, luôn nằm dưới $\frac{\pi^2}{12}$ (@fig:cip-bessel-bars), và để lại cho giải tích việc chứng minh rằng chúng đạt tới giá trị đó. Phần 2 chính là chứng minh ấy.
 
-@fig:ltwo-fejer so sánh hai sai số với sóng vuông $f$. Sai số của $S_N f$ là năng lượng của các hệ số với $|n| > N$. Các hệ số của $f - \sigma_N f$ là $\frac{|n|}{N + 1} \hat f(n)$ với $|n| \le N$ và $\hat f(n)$ với $|n| > N$, nên sai số của nó lớn hơn.
+@fig:ltwo-fejer so sánh hai sai số với sóng vuông $f$. Bình phương sai số của $S_N f$ là năng lượng của các hệ số với $|n| > N$. Các hệ số của $f - \sigma_N f$ là $\frac{|n|}{N + 1} \hat f(n)$ với $|n| \le N$ và $\hat f(n)$ với $|n| > N$, nên sai số của nó lớn hơn.
 
 ::: figure fig:ltwo-fejer {fig=n8-ltwo-fejer width=0.95}
 (a) Các sai số $\lVert f - S_N f \rVert_2$ (chấm) và $\lVert f - \sigma_N f \rVert_2$ (vòng tròn) với sóng vuông $f$ và $N = 1, \dots, 40$. Tại $N = 1$ chúng bằng $0.4352$ và $0.6262$. (b) Cũng các sai số đó nhân với $\sqrt N$, tới $N = 400$, dần tới $\frac{2}{\pi} \approx 0.6366$ và $\frac{2\sqrt2}{\pi} \approx 0.9003$.

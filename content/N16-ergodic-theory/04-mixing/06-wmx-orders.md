@@ -45,7 +45,7 @@ So if $\mu(A) > 0$, then some point of $A$ comes back to $A$ after $n, 2n, \dots
 Let $k \ge 2$. A system is **mixing of order k** if $\mu(A_1 \cap T^{-n_2}A_2 \cap \dots \cap T^{-n_k}A_k) \to \mu(A_1) \cdots \mu(A_k)$ for all $A_1, \dots, A_k \in \mathcal{B}$ as all the gaps $n_2, n_3 - n_2, \dots, n_k - n_{k-1}$ tend to infinity.
 :::
 
-Order $2$ is mixing. The doubling map and the Bernoulli shifts are mixing of each order (@exr:wmx-doubling-orders). Nobody knows a mixing system that is not mixing of order $3$.
+Order $2$ is mixing. The doubling map and the Bernoulli shifts are mixing of each order (@exr:wmx-doubling-orders). Nobody knows a mixing system that is not mixing of order $3$. A preprint of OpenAI, dated September 23, 2026, claims that each mixing system is mixing of every order [@openai2026ai]. It is not refereed at the time of writing, and this chapter does not use it.
 
 ::: check chk:wmx-orders
 1. Let $H = \mathbb{C}$ and $u_n = e^{2 \pi i n^2 \alpha}$ with irrational $\alpha$. Find $\gamma_h$ for $h \ge 1$. What does @lem:wmx-van-der-corput say about $n^2 \alpha \bmod 1$?

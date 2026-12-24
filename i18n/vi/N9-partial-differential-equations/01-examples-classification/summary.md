@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N9-partial-differential-equations/01-examples-classification/summary.md
-source_hash: "8d79ad32"
+source_hash: "d04962a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,12 +19,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $D^\alpha u$ | đạo hàm riêng của u theo đa chỉ số alpha | @sec:pcl-opening |
+| $D^\alpha u$ | đạo hàm riêng của $u$ theo đa chỉ số $\alpha$ | @sec:pcl-opening |
 | $\nu$ | pháp tuyến đơn vị hướng ra ngoài của một biên, hoặc pháp tuyến đơn vị của một mặt | @sec:pcl-models |
-| $Q$ | dạng toàn phương a p^2 + 2b pq + c q^2 của các số hạng cấp 2 | @sec:pcl-two-variables |
+| $Q$ | dạng toàn phương $a p^2 + 2b\, pq + c q^2$ của các số hạng cấp 2 | @sec:pcl-two-variables |
 | $\sigma(x, \xi)$ | ký hiệu chính của một toán tử tuyến tính | @sec:pcl-principal-symbol |
 | $n_+$ | số trị riêng dương, tính cả bội, của ma trận của một ký hiệu chính cấp 2 | @sec:pcl-principal-symbol |
 | $n_-$ | số trị riêng âm, tính cả bội, của ma trận của một ký hiệu chính cấp 2 | @sec:pcl-principal-symbol |
 | $n_0$ | bội của trị riêng 0 của ma trận của một ký hiệu chính cấp 2 | @sec:pcl-principal-symbol |
-| $P_r$ | đa đĩa bán kính r tâm 0 | @sec:pcl-kovalevskaya |
-| $\lVert v \rVert_r$ | độ lớn lớn nhất của các thành phần của v trên P_r | @sec:pcl-kovalevskaya |
+| $P_r$ | đa đĩa bán kính $r$ tâm 0 | @sec:pcl-kovalevskaya |
+| $\lVert v \rVert_r$ | độ lớn lớn nhất của các thành phần của $v$ trên $P_r$ | @sec:pcl-kovalevskaya |

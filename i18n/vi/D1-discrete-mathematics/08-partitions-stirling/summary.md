@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D1-discrete-mathematics/08-partitions-stirling/summary.md
-source_hash: "e4ca51a3"
+source_hash: "926121be"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $S(n, k)$ | số Stirling loại hai, số phân hoạch của một tập n phần tử thành k khối, ký hiệu S(n, k) | @sec:set-partitions |
-| $B_n$ | số Bell, số phân hoạch của một tập n phần tử | @sec:bell-numbers |
-| $c(n, k)$ | số hoán vị của [n] có k chu trình, ký hiệu c(n, k) | @sec:permutation-cycles |
-| $x^{\overline{n}}$ | giai thừa tăng, tích của n thừa số x, x + 1, cho đến x + n - 1 | @sec:permutation-cycles |
-| $p_k(n)$ | số phân hoạch của n thành đúng k phần | @sec:partitions-by-parts |
+| $S(n, k)$ | số Stirling loại hai, số phân hoạch của một tập $n$ phần tử thành $k$ khối | @sec:set-partitions |
+| $B_n$ | số Bell, số phân hoạch của một tập $n$ phần tử | @sec:bell-numbers |
+| $c(n, k)$ | số hoán vị của $[n]$ có $k$ chu trình | @sec:permutation-cycles |
+| $x^{\overline{n}}$ | giai thừa tăng, tích của $n$ thừa số $x$, $x + 1$, cho đến $x + n - 1$ | @sec:permutation-cycles |
+| $p_k(n)$ | số phân hoạch của $n$ thành đúng $k$ phần | @sec:partitions-by-parts |
 | $\lambda'$ | phân hoạch liên hợp của phân hoạch $\lambda$ | @sec:partitions-by-parts |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/12-elliptic-systems/summary.md
-source_hash: "a235f34c"
+source_hash: "4ab4db4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e(u)$ | biến dạng, phần đối xứng của gradient của một độ dời u, viết là e(u) | @eq:esy-strain |
+| $e(u)$ | biến dạng, phần đối xứng của gradient của một độ dời $u$ | @eq:esy-strain |
 | $\sigma(u)$ | ứng suất của một vật đàn hồi có độ dời $u$ | @eq:esy-stress |
 | $\lambda$ | hằng số Lamé thứ nhất, hệ số của divergence trong ứng suất | @eq:esy-stress |
 | $\mu$ | hằng số Lamé thứ hai, một nửa hệ số của biến dạng trong ứng suất | @eq:esy-stress |
@@ -27,7 +27,7 @@ reviewed_by: ""
 | $\xi : \eta$ | tổng các tích của các phần tử tương ứng của hai ma trận cùng kích thước | @sec:esy-opening |
 | $\operatorname{sym} \xi$ | phần đối xứng của một ma trận vuông | @sec:esy-opening |
 | $p \otimes q$ | ma trận có các phần tử $p^\alpha q_i$, với một vectơ $p \in \mathbb{R}^N$ và một vectơ $q \in \mathbb{R}^n$ | @sec:esy-ellipticity |
-| $\omega$ | hướng x/\|x\| của một điểm x | @sec:esy-counterexample |
-| $E(x, r)$ | năng lượng chuẩn hóa, bằng r^(2-n) nhân với tích phân của \|grad u\|^2 trên hình cầu B_r(x), viết là E(x, r) | @eq:esy-scaled-energy |
+| $\omega$ | hướng $x/\lvert x \rvert$ của một điểm $x$ | @sec:esy-counterexample |
+| $E(x, r)$ | năng lượng chuẩn hóa, bằng $r^{2-n}$ nhân với tích phân của $\lvert \nabla u \rvert^2$ trên hình cầu $B_r(x)$ | @eq:esy-scaled-energy |
 | $\chi$ | môđun liên tục của các hệ số, một hàm lõm của bình phương khoảng cách | @eq:esy-modulus |
 | $S$ | tập kỳ dị của một nghiệm yếu, gồm các điểm mà tại đó năng lượng chuẩn hóa không tiến tới 0 | @eq:esy-singular-set |

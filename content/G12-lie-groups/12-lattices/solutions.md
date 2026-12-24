@@ -113,7 +113,7 @@ Conversely, let the closure $L$ of $M$ be compact. The images in $X_n$ of the op
 ::: solution exr:mahl-forms
 1\. As in @lem:mahl-no-zero it is enough to show that $p \mid x^2 + y^2$ implies $p \mid x$ and $p \mid y$. Then $p^2 \mid pz^2$, so $p \mid z$, and we can divide the solution by $p$. Suppose that $p$ does not divide $y$. Then $y$ has an inverse modulo $p$, and $s = xy^{-1}$ satisfies $s^2 = -1$ modulo $p$. So $s$ has the order $4$ in the group of the $p - 1$ nonzero classes modulo $p$, and $4 \mid p - 1$. This is false. So $p \mid y$, and then $p \mid x$.
 
-2\. $1^2 + 2^2 = 5 \cdot 1^2$. For $x^2 + y^2 - 7z^2$ part 1 shows that there is no zero, so the integer points are a cocompact lattice in the group of this form. For $x^2 + y^2 - 5z^2$ the theorem says nothing. By the criterion of Godement the integer points are not cocompact.
+2\. $1^2 + 2^2 = 5 \cdot 1^2$. For $x^2 + y^2 - 7z^2$ part 1 shows that there is no integer zero except $0$, so the integer points are a cocompact lattice in the group of this form. For $x^2 + y^2 - 5z^2$ the theorem says nothing. By the criterion of Godement the integer points are not cocompact.
 :::
 
 ::: solution exr:mahl-quadratic

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/solutions.md
-source_hash: "3a6cd1aa"
+source_hash: "831481bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,7 +110,7 @@ Cho $x \neq 0$ và cho $t$ là số thực với $\lvert x \rvert_1 = \lvert y \
 :::
 
 ::: solution exr:padl-quadratic-extensions
-Một mở rộng bậc hai của một trường có đặc số $0$ là $\mathbb{Q}_p(\sqrt d)$, trong đó $d \in \mathbb{Q}_p^\times$ không phải một bình phương. Giả sử $\mathbb{Q}_p(\sqrt d)$ chứa một căn bậc hai của $d'$, trong đó $d'$ không phải một bình phương. Khi đó $d' = (u + w\sqrt d)^2$ với $u, w \in \mathbb{Q}_p$, nên $2uw = 0$. Vì $d'$ không phải một bình phương, $w \neq 0$ và $u = 0$, và $d' = dw^2$. Ngược lại, nếu $d' = dw^2$ thì hai trường là một. Vậy các mở rộng bậc hai tương ứng với các lớp của $\mathbb{Q}_p^\times$ modulo các bình phương, trừ lớp của $1$. Theo @prop:padl-squares, có $4 - 1 = 3$ mở rộng với $p$ lẻ và $8 - 1 = 7$ mở rộng với $p = 2$.
+Một mở rộng bậc hai của $\mathbb{Q}_p$ là $\mathbb{Q}_p(\sqrt d)$, trong đó $d \in \mathbb{Q}_p^\times$ không phải một bình phương. Giả sử $\mathbb{Q}_p(\sqrt d)$ chứa một căn bậc hai của $d'$, trong đó $d'$ không phải một bình phương. Khi đó $d' = (u + w\sqrt d)^2$ với $u, w \in \mathbb{Q}_p$, nên $2uw = 0$. Vì $d'$ không phải một bình phương, $w \neq 0$ và $u = 0$, và $d' = dw^2$. Ngược lại, nếu $d' = dw^2$ thì hai trường là một. Vậy các mở rộng bậc hai tương ứng với các lớp của $\mathbb{Q}_p^\times$ modulo các bình phương, trừ lớp của $1$. Theo @prop:padl-squares, có $4 - 1 = 3$ mở rộng với $p$ lẻ và $8 - 1 = 7$ mở rộng với $p = 2$.
 :::
 
 ::: solution exr:padl-density

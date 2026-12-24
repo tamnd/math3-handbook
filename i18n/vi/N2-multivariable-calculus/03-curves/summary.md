@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/03-curves/summary.md
-source_hash: "66049974"
+source_hash: "e2d0e29c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\ell(\boldsymbol{\gamma}, P)$ | độ dài của đường gấp khúc nội tiếp một đường cong có các đỉnh tại các điểm của một phân hoạch P | @sec:cur-arc-length |
+| $\ell(\boldsymbol{\gamma}, P)$ | độ dài của đường gấp khúc nội tiếp một đường cong có các đỉnh tại các điểm của một phân hoạch $P$ | @sec:cur-arc-length |
 | $L(\boldsymbol{\gamma})$ | độ dài cung của một đường cong, cận trên đúng của độ dài các đường gấp khúc nội tiếp nó | @sec:cur-arc-length |
-| $\kappa(s)$ | độ cong của một đường cong tại tham số s | @sec:cur-curvature |
+| $\kappa(s)$ | độ cong của một đường cong tại tham số $s$ | @sec:cur-curvature |
 | $\mathbf{T}(s)$ | vectơ tiếp tuyến đơn vị của một đường cong chính quy | @sec:cur-frenet |
 | $\mathbf{N}(s)$ | vectơ pháp tuyến chính của một đường cong có độ cong dương | @sec:cur-frenet |
-| $\mathbf{B}(s)$ | vectơ trùng pháp tuyến của một đường cong trong không gian, tích có hướng của T và N | @sec:cur-frenet |
-| $\tau(s)$ | độ xoắn của một đường cong trong không gian tại tham số s | @sec:cur-frenet |
+| $\mathbf{B}(s)$ | vectơ trùng pháp tuyến của một đường cong trong không gian, tích có hướng của $\mathbf{T}$ và $\mathbf{N}$ | @sec:cur-frenet |
+| $\tau(s)$ | độ xoắn của một đường cong trong không gian tại tham số $s$ | @sec:cur-frenet |

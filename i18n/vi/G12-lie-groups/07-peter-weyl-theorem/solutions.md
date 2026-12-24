@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/07-peter-weyl-theorem/solutions.md
-source_hash: "e819e38e"
+source_hash: "ed21c7be"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Phân phối của một bước bất biến dưới phép liên hợp. Trung b
 $$ r_l = \frac1{2l + 1}\int_0^\pi \chi_{2l}(\theta)\,w(\theta) \, d\theta . $$
 Với $w = \frac1\pi$, mọi số hạng $2\cos j\theta$ của $\chi_{2l}$ có tích phân $0$. Vậy $r_l = \frac1{2l + 1}$. Đây là các giá trị tuyệt đối của các nhân tử với các phép xoay góc $90^\circ$. Vậy $B_n$ và cận trên là như nhau.
 
-Cho $r_l = 0$ với mọi $l \ge 1$. Hàm $w_0 = (1 - \cos\theta)/\pi$ cũng có tính chất này, vì nó ứng với độ đo Haar. Vậy $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$ với mọi $l \ge 0$. Các hàm $\chi_0$ và $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ sinh ra mọi đa thức của $\cos\theta$, và theo @cor:sw-trigonometric, các đa thức này trù mật trong các hàm liên tục trên $[0, \pi]$. Vậy $w$ và $w_0$ cho mỗi hàm liên tục cùng một tích phân, và $w = w_0$ hầu khắp nơi. Chỉ với mật độ $(1 - \cos\theta)/\pi$ thì mọi nhân tử đều là $0$. Khi đó một bước đã có phân phối $\mu_G$.
+Cho $r_l = 0$ với mọi $l \ge 1$. Hàm $w_0 = (1 - \cos\theta)/\pi$ cũng có tính chất này, vì nó ứng với độ đo Haar. Vậy $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$ với mọi $l \ge 0$. Các hàm $\chi_0$ và $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ sinh ra mọi đa thức của $\cos\theta$, và theo @cor:sw-trigonometric, các đa thức này trù mật trong các hàm liên tục trên $[0, \pi]$. Vậy $w$ và $w_0$ cho mỗi hàm liên tục cùng một tích phân, và $w = w_0$ hầu khắp nơi. Chỉ với mật độ $(1 - \cos\theta)/\pi$ thì mọi nhân tử với $l \ge 1$ đều là $0$. Khi đó một bước đã có phân phối $\mu_G$.
 :::
 
 ::: solution exr:pewe-countable

@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn tích phân và các tổng điều hòa
 source: content/N1-calculus/12-techniques/05-tech-integral-test.md
-source_hash: "c07f79d5"
+source_hash: "c1ca6ebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Một dãy giảm bị chặn dưới thì hội tụ (@thm:monotone-convergence
 
 ::: example ex:tech-p-series-real (Chuỗi các lũy thừa và chuỗi các lôgarit)
 1. Với $p > 0$ thực, hàm $x^{-p}$ giảm trên $[1, \infty)$. Theo @ex:tech-power-integrals và định lý, $\sum_{k=1}^\infty k^{-p}$ hội tụ khi và chỉ khi $p > 1$. Với $p \le 0$ các số hạng không dần tới 0. Đây là @prop:p-series cho mọi $p$ thực.
-2. Hàm $f(x) = \frac{1}{x \ln x}$ giảm trên $[2, \infty)$. Phép đổi biến $u = \ln x$ cho $\int_2^b \frac{dx}{x \ln x} = \ln \ln b - \ln \ln 2$, dần tới $\infty$. Vậy $\sum_{k \ge 2} \frac{1}{k \ln k}$ phân kỳ, mặc dù các số hạng của nó nhỏ hơn các số hạng của chuỗi điều hòa một thừa số $\ln k$ tăng dần.
+2. Hàm $f(x) = \frac{1}{x \ln x}$ giảm trên $[2, \infty)$. Phép đổi biến $u = \ln x$ cho $\int_2^b \frac{dx}{x \ln x} = \ln \ln b - \ln \ln 2$, dần tới $\infty$. Vậy $\sum_{k \ge 2} \frac{1}{k \ln k}$ phân kỳ, mặc dù với $k \ge 3$ các số hạng của nó nhỏ hơn các số hạng của chuỗi điều hòa một thừa số $\ln k$ tăng dần.
 3. Với $f(x) = \frac{1}{x (\ln x)^2}$, cùng phép đổi biến đó cho $\int_2^b f = \frac{1}{\ln 2} - \frac{1}{\ln b} \to \frac{1}{\ln 2}$. Vậy $\sum_{k \ge 2} \frac{1}{k (\ln k)^2}$ hội tụ.
 :::
 

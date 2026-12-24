@@ -50,7 +50,7 @@ For part 1, the empty set has no points, and each ball of $X$ lies in $X$. For p
 The word "finitely" matters, since the minimum of infinitely many radii can be 0. In $\mathbb{R}$ the open intervals $(-1/n, 1/n)$ have the intersection $\{0\}$, which is not open. By part 2 each union of open balls is open. Conversely, each open set $U$ is a union of balls: for each $x \in U$ choose a ball $B(x, r_x) \subseteq U$, and $U$ is the union of these balls.
 
 ::: example ex:mtop-open-sets (Open sets in several metrics)
-1. In $\mathbb{R}^n$ with $d_2$, the half plane $\{ x \in \mathbb{R}^2 : x_1 > 0 \}$ is open: the ball about $x$ of radius $x_1$ lies in it. The same holds with $d_1$ and $d_\infty$, since their balls of radius $x_1$ about $x$ also lie in the half plane.
+1. In $\mathbb{R}^2$ with $d_2$, the half plane $\{ x \in \mathbb{R}^2 : x_1 > 0 \}$ is open: the ball about $x$ of radius $x_1$ lies in it. The same holds with $d_1$ and $d_\infty$, since their balls of radius $x_1$ about $x$ also lie in the half plane.
 2. In the discrete metric, $B(x, 1) = \{x\}$. So each set with one point is open, and each set is open as the union of its points.
 3. In the 3-adic distance on $\mathbb{Z}$, the multiples of 3 form the ball $B(0, 1)$ of @ex:ms-ball-gallery. So they form an open set. In the same way each class $a + 3^k\mathbb{Z}$ is open.
 4. In $\ell^\infty$ let $U$ be the set of the sequences with $|x_k| < 1$ for each $k$. Each single condition $|x_k| < 1$ gives an open set, but $U$ is not open. The sequence $x$ with $x_k = 1 - 1/k$ lies in $U$. For each $r > 0$ the sequence $y = x + \tfrac{r}{2} (1, 1, 1, \dots)$ lies in $B(x, r)$, and $y_k > 1$ for all large $k$, so $y \notin U$. The set $U$ is the intersection of infinitely many open sets.

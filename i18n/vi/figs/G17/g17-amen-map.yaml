@@ -1,0 +1,11 @@
+# The labels of figs/G17/g17-amen-map.py in Vietnamese.
+"finite": "hữu hạn"
+"polynomial growth": "tăng trưởng đa thức"
+"virtually solvable": "giải được ảo"
+"elementary amenable": "amenable sơ cấp"
+"amenable": "amenable"
+"no free subgroup": "không chứa nhóm tự do"
+"free subgroup": "chứa nhóm tự do"
+# The alt text of figs/G17/g17-amen-map.py in Vietnamese.
+alt:
+  g17-amen-map: "Năm hình chữ nhật, mỗi hình nằm trong hình tiếp theo: các nhóm hữu hạn với ví dụ Z/2, tăng trưởng đa thức với Z bình phương, các nhóm giải được ảo với nhóm người thắp đèn, các nhóm amenable sơ cấp với một nhóm người thắp đèn có các đèn trong A_5, và các nhóm amenable với nhóm Grigorchuk. Bên phải một đường đậm là hai hình chữ nhật: các nhóm chứa một nhóm tự do, với ví dụ F_2, và các nhóm không chứa nhóm tự do, với các nhóm của Adian."

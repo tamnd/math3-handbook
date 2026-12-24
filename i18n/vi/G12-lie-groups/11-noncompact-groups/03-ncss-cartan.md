@@ -1,7 +1,7 @@
 ---
 title: "Phân tích Cartan"
 source: content/G12-lie-groups/11-noncompact-groups/03-ncss-cartan.md
-source_hash: "d57c0631"
+source_hash: "3a615432"
 translator: agent
 reviewed_by: ""
 ---

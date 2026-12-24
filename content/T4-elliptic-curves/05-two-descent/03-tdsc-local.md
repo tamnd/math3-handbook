@@ -16,7 +16,7 @@ The proofs of @thm:tdsc-descent-hom and @prop:tdsc-covering-point use only the f
 
 Over $\mathbb{R}$ a class is a sign, so the real test asks for a real point $x$ with the signs of $x - e_1$ and $x - e_2$ given by $d_1$ and $d_2$. Take the curve $E_n : y^2 = x^3 - n^2x$ with $n > 0$, $e_1 = 0$, $e_2 = n$ and $e_3 = -n$. Its real points have $x \geq n$, on the branch, or $-n \leq x \leq 0$, on the oval, since $f(x) = x(x - n)(x + n) \geq 0$ exactly there. On the branch $x > 0$ and $x - n \geq 0$, so the signs are $(+, +)$, and $\delta(T_2) = (n, 2n^2)$ is positive too. On the oval $x \leq 0$ and $x - n < 0$, so the signs are $(-, -)$, as at $T_1$ and $T_3$.
 
-So $C_{d_1, d_2}$ has a real point exactly when $d_1d_2 > 0$. This rules out half of the candidates of $E_n$ at once. @fig:tdsc-real-test shows why the other half fail. For signs $(+, -)$ or $(-, +)$ the three conditions on $x - e_1$, $x - e_2$ and $x - e_3$ ask for $x$ in an empty set.
+So $C_{d_1, d_2}$ has a real point exactly when $d_1d_2 > 0$. This rules out half of the candidates of $E_n$ at once. @fig:tdsc-real-test shows why this half fails. For signs $(+, -)$ or $(-, +)$ the three conditions on $x - e_1$, $x - e_2$ and $x - e_3$ ask for $x$ in an empty set.
 
 ::: figure fig:tdsc-real-test {fig=t4-tdsc-real-test width=0.95}
 The real test on $y^2 = x^3 - 36x$. Top: the oval over $[-6, 0]$ and the branch over $[6, \infty)$. Below: for each sign pair $(d_1, d_2)$, the set of real $x$ where $x$, $x - 6$ and $x + 6$ have the signs of $d_1$, $d_2$ and $d_1d_2$. The pair $(+, +)$ gives $x > 6$, under the branch, and $(-, -)$ gives $-6 < x < 0$, under the oval. The pairs $(+, -)$ and $(-, +)$ give the empty set, so their coverings have no real point.

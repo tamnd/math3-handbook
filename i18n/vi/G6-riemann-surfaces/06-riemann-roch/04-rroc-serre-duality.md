@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Serre và định lý"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "c0e21089"
+source_hash: "43c529d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 Nếu $f \in L(A)$ và $r \in \mathcal{R}(D - A)$ thì $f r \in \mathcal{R}(D)$, vì $-A(p) - (D(p) - A(p)) = -D(p)$. Vậy $f \varphi$ bằng $0$ trên $\mathcal{R}(D - A)$ và trên $\mathcal{M}(X)$: nó là một phiếm hàm trên $H^1(D - A)$. Với phiếm hàm $\varphi_\omega(r) = \langle r, \omega \rangle$ của một vi phân, ta có $f \varphi_\omega = \varphi_{f \omega}$.
 
-::: lemma lem:rroc-functionals (Hai phiếm hàm sai khác một hàm) {lean="none: chứng minh dùng dạng thứ nhất của định lý Riemann-Roch, mà Mathlib không có"}
+::: lemma lem:rroc-functionals (Hai phiếm hàm sai khác một nhân tử) {lean="none: chứng minh dùng dạng thứ nhất của định lý Riemann-Roch, mà Mathlib không có"}
 Cho $\varphi_1$ và $\varphi_2$ là các phiếm hàm khác không trên $H^1(D)$. Có các hàm khác không $f_1, f_2 \in \mathcal{M}(X)$ với $f_1 \varphi_1 = f_2 \varphi_2$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/07-continued-fractions/summary.md
-source_hash: "ce9efd66"
+source_hash: "9c120630"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,8 +17,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $[a_0; a_1, \dots, a_n]$ | liên phân số a_0 + 1/(a_1 + 1/(... + 1/a_n)) | @sec:cfr-finite |
-| $x_k$ | thương đầy đủ thứ k của x, với x = [a_0; ..., a_{k-1}, x_k] | @sec:cfr-finite |
-| $p_n/q_n$ | phân số hội tụ thứ n của một liên phân số, ở dạng tối giản | @sec:cfr-convergents |
-| $x'$ | số liên hợp (P - sqrt d)/Q của số vô tỉ bậc hai x = (P + sqrt d)/Q | @sec:cfr-periodic |
+| $[a_0; a_1, \dots, a_n]$ | liên phân số $a_0 + 1/(a_1 + 1/(\dots + 1/a_n))$ | @sec:cfr-finite |
+| $x_k$ | thương đầy đủ thứ $k$ của $x$, với $x = [a_0; a_1, \dots, a_{k-1}, x_k]$ | @sec:cfr-finite |
+| $p_n/q_n$ | phân số hội tụ thứ $n$ của một liên phân số, ở dạng tối giản | @sec:cfr-convergents |
+| $x'$ | số liên hợp $(P - \sqrt d)/Q$ của số vô tỉ bậc hai $x = (P + \sqrt d)/Q$ | @sec:cfr-periodic |
 | $\overline{a_m, \dots, a_{m+k-1}}$ | chu kỳ của một liên phân số tuần hoàn | @sec:cfr-periodic |

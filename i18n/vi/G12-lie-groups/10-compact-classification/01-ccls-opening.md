@@ -1,7 +1,7 @@
 ---
 title: "Bốn nhóm có cùng một đại số Lie"
 source: content/G12-lie-groups/10-compact-classification/01-ccls-opening.md
-source_hash: "b9cb95df"
+source_hash: "8d45435e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các đối nghiệm của $G_0$ là $(\pm1, 0)$ và $(0, \pm1)$, và chúng cũ
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee , $$ {#eq:ccls-first-pi1}
 trong đó $\mathbb{Z}\Phi^\vee$ là dàn mà các đối nghiệm sinh ra. Trong Mục 10.3, điều này trở thành một định lý cho mọi nhóm compact liên thông.
 
-Bảng cũng cho thấy cách nhận ra rằng $SO(4)$ và $SO(3) \times SU(2)$ khác nhau. Trong cả hai trường hợp, $X_*(T)$ có thêm một lớp so với $\mathbb{Z}\Phi^\vee$. Với $SO(3) \times SU(2)$, lớp mới chứa một nửa của một đối nghiệm. Với $SO(4)$ thì không. Vậy ta cần dàn cùng với vị trí của các đối nghiệm trong dàn.
+Bảng cũng cho thấy cách nhận ra rằng $SO(4)$ và $SO(3) \times SU(2)$ khác nhau. Trong cả hai trường hợp, $X_*(T)$ gồm $\mathbb{Z}\Phi^\vee$ và thêm một lớp nữa theo môđun $\mathbb{Z}\Phi^\vee$. Với $SO(3) \times SU(2)$, lớp mới chứa một nửa của một đối nghiệm. Với $SO(4)$ thì không. Vậy ta cần dàn cùng với vị trí của các đối nghiệm trong dàn.
 
 ::: pitfall pit:ccls-same-invariants (Các nhóm có cùng các bất biến)
 Hai nhóm compact liên thông có thể có các đại số Lie đẳng cấu, các tâm đẳng cấu và các nhóm cơ bản đẳng cấu, mà vẫn khác nhau. Một ví dụ là cặp $SO(4)$ và $SO(3) \times SU(2)$.

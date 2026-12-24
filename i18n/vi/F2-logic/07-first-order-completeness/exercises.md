@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-logic/07-first-order-completeness/exercises.md
-source_hash: "0390e5c4"
+source_hash: "ce3c83e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Với một tập công thức $\Gamma$, $\Gamma \models \varphi$ nghĩa là m�
 :::
 
 ::: exercise exr:henk-henkin {level=4 source=henkin1949}
-Hãy đọc chứng minh của [@henkin1949] và so sánh cách dựng các nhân chứng của nó với @def:henk-witness. Sau đó chứng minh biến thể sau. Thêm vào $\mathcal{L}$ một danh sách $d_0, d_1, d_2, \dots$ các hằng mới, và liệt kê các câu $\sigma_0, \sigma_1, \dots$ của ngôn ngữ lớn hơn. Dựng $T_{n + 1}$ từ $T_n$ như trong @thm:henk-lindenbaum. Ngoài ra, khi $\sigma_n = \exists x \, \varphi$ được thêm vào, thêm cả $\varphi[d/x]$ với $d_k$ đầu tiên không xuất hiện trong $T_n$ lẫn trong $\varphi$. Chứng minh rằng một $d_k$ như vậy tồn tại khi $T_0$ nằm trong $\mathcal{L}$, rằng mỗi $T_n$ đều phi mâu thuẫn, và rằng hợp của chúng là một lý thuyết Henkin phi mâu thuẫn tối đại.
+Hãy đọc chứng minh của [@henkin1949] và so sánh cách dựng các nhân chứng của nó với @def:henk-witness. Sau đó chứng minh biến thể sau. Thêm vào $\mathcal{L}$ một danh sách $d_0, d_1, d_2, \dots$ các hằng mới, và liệt kê các câu $\sigma_0, \sigma_1, \dots$ của ngôn ngữ lớn hơn. Dựng $T_{n + 1}$ từ $T_n$ như trong @thm:henk-lindenbaum. Ngoài ra, khi $\sigma_n = \exists x \, \varphi$ được thêm vào, thêm cả $\varphi[d_k/x]$ với $d_k$ đầu tiên không xuất hiện trong $T_n$ lẫn trong $\varphi$. Chứng minh rằng một $d_k$ như vậy tồn tại khi $T_0$ nằm trong $\mathcal{L}$, rằng mỗi $T_n$ đều phi mâu thuẫn, và rằng hợp của chúng là một lý thuyết Henkin phi mâu thuẫn tối đại.
 :::
 
 ::: exercise exr:henk-godel {level=4 source=godel1930}

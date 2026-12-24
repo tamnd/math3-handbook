@@ -65,7 +65,7 @@ The cyclic extension of degree $4$ of $K = \mathbb{F}_2((t))$ in @ex:lwit-degree
 An arbitrary quadratic extension of $K(y_0)$ is in general not even Galois over $K$. The polynomial $S_1$ selects the equations of the upper step that make the whole extension cyclic.
 
 ::: check chk:lwit-artin-schreier
-1. Let $K = \mathbb{F}_p$. For which $a \in W_n(\mathbb{F}_p)$ has $K(y)$ the degree $p^n$, and which field is it?
+1. Let $K = \mathbb{F}_p$. For which $a \in W_n(\mathbb{F}_p)$ does $K(y)$ have the degree $p^n$, and which field is it?
 2. Let $K = \mathbb{F}_2((t))$ and $a = (0, t^{-1})$. Find $K(y)$ and its degree.
 3. Which fields lie between $K$ and $L$ in @ex:lwit-degree-four?
 :::

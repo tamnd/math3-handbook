@@ -95,7 +95,7 @@ a quadratic in $u$ with the minimum at $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$
 ::: lean prop:pest-s2-mse
 :::
 
-With $n = 5$ and $\sigma^2 = 4$, the sample variance has the mean squared error $\frac{2 \cdot 16}{4} = 8$, and $\hat\sigma_5^2$ has $\frac{9 \cdot 16}{25} = 5.76$. The biased estimator is better by about 28 percent. It gives up a little bias, and in return its variance falls by the factor $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse shows the three errors for $n$ from 2 to 20.
+With $n = 5$ and $\sigma^2 = 4$, the sample variance has the mean squared error $\frac{2 \cdot 16}{4} = 8$, and $\hat\sigma_5^2$ has $\frac{9 \cdot 16}{25} = 5.76$. The biased estimator is better by about 28 percent. It accepts a little bias, and in return its variance falls by the factor $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse shows the three errors for $n$ from 2 to 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
 The mean squared errors of $W/(n-1)$, $W/n$ and $W/(n+1)$ as estimators of $\sigma^2 = 1$ for normal samples of size $n = 2, \dots, 20$. The divisor $n + 1$ is the best of the three for each $n$, and the unbiased divisor $n - 1$ is the worst.

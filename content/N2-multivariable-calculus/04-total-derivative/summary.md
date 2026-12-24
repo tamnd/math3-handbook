@@ -15,8 +15,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\partial_i f(\mathbf{a})$ | the partial derivative of f with respect to the i-th variable at a point | @sec:tot-partial |
-| $D_{\mathbf{u}} f(\mathbf{a})$ | the directional derivative of f at a point along a vector u | @sec:tot-partial |
+| $\partial_i f(\mathbf{a})$ | the partial derivative of $f$ with respect to the $i$-th variable at a point | @sec:tot-partial |
+| $D_{\mathbf{u}} f(\mathbf{a})$ | the directional derivative of $f$ at a point along a vector $\mathbf{u}$ | @sec:tot-partial |
 | $D\mathbf{f}(\mathbf{a})$ | the total derivative of a map at a point, a linear map | @sec:tot-derivative |
 | $J_{\mathbf{f}}(\mathbf{a})$ | the Jacobian matrix of a map at a point, the matrix of its partial derivatives | @sec:tot-jacobian |
 | $\nabla f(\mathbf{a})$ | the gradient of a real function at a point, the vector of its partial derivatives | @sec:tot-gradient |

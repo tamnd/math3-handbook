@@ -20,7 +20,7 @@ By @eq:sutw-basis $W$ is the map $p \mapsto \frac{1}{\sqrt m}\big( w_1\frac{\par
 Input: $m \ge 0$ and $g$ with the entries $a$, $b$ as in @eq:sutw-element. Output: $D^m(g)$.
 
 1. Let $D$ be the $1 \times 1$ matrix $(1)$.
-2. For $n = 1, \dots, m$ let $D'$ be the $(n+1) \times (n+1)$ matrix $0$. For each entry $x = D_{jk}/n$ add
+2. For $n = 1, \dots, m$ let $D'$ be the $(n+1) \times (n+1)$ matrix $0$. For each entry $D_{jk}$ put $x = D_{jk}/n$ and add
 $$ \begin{aligned} & \sqrt{(n-j)(n-k)}\,ax \text{ to } D'_{j,k} , & & \sqrt{(n-j)(k+1)}\,bx \text{ to } D'_{j,k+1} , \\ & -\sqrt{(j+1)(n-k)}\,\bar bx \text{ to } D'_{j+1,k} , & & \sqrt{(j+1)(k+1)}\,\bar ax \text{ to } D'_{j+1,k+1} . \end{aligned} $$
 Then replace $D$ by $D'$.
 3. Return $D$.

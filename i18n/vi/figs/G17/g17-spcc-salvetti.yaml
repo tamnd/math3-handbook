@@ -1,0 +1,3 @@
+# The alt text of figs/G17/g17-spcc-salvetti.py in Vietnamese.
+alt:
+  g17-spcc-salvetti: "Một đồ thị với tám đỉnh, được đặt tên là a, b, c, d với một dấu cộng hoặc dấu trừ ở phía trên. Hai đỉnh của a được nối với hai đỉnh của b, hai đỉnh của b với hai đỉnh của c, và hai đỉnh của c với hai đỉnh của d. Mỗi cặp trong ba cặp này cho một vòng gồm bốn cạnh có màu riêng. Đồ thị không chứa tam giác nào."

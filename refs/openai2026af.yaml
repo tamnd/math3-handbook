@@ -1,0 +1,11 @@
+key: openai2026af
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Every four-dimensional Kakeya set has full Hausdorff dimension
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/paper.pdf
+open: true
+note: Claims that each Kakeya set in dimension 4 has Hausdorff dimension 4. Not refereed.

@@ -70,6 +70,6 @@ The quotients $G_i/G_{i + 1}$ are abelian, but $G_1$ can be a nonabelian $p$-gro
 
 ::: check chk:lrmg-quotients
 1. Compute $\theta_2(\sigma_4)$ for $\mathbb{Q}_3(\zeta_9)$ and $\Pi = \zeta - 1$, as an element of $\mathbb{F}_3$.
-2. Let $L/\mathbb{Q}_5$ be a totally ramified Galois extension of degree $20$. Which orders have $G_0$ and $G_1$?
+2. Let $L/\mathbb{Q}_5$ be a totally ramified Galois extension of degree $20$. What are the orders of $G_0$ and $G_1$?
 3. Show that a Galois extension of $\mathbb{Q}_2$ with a group of odd order is tame.
 :::

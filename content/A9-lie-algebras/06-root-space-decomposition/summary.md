@@ -15,14 +15,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\varepsilon_i$ | the function that gives the i-th entry of a diagonal matrix, a weight of the diagonal matrices | @sec:rtsp-weights |
-| $V_\mu$ | the weight space of mu in a module V, for a toral subalgebra H | @sec:rtsp-weights |
-| $L_\alpha$ | the weight space of alpha in the adjoint module, the root space when alpha is a root | @sec:rtsp-weights |
-| $C_L(K)$ | the centralizer of a subset K of a Lie algebra L | @sec:rtsp-cartan |
-| $N_L(K)$ | the normalizer of a subalgebra K of a Lie algebra L | @sec:rtsp-cartan |
-| $t_\lambda$ | the element of H that represents a linear function lambda on H under the Killing form | @sec:rtsp-cartan |
-| $\Phi$ | the set of the roots of a semisimple Lie algebra with respect to H | @sec:rtsp-decomposition |
-| $h_\alpha$ | the coroot of a root alpha, the multiple of t_alpha with alpha(h_alpha) = 2 | @sec:rtsp-sl2 |
-| $S_\alpha$ | the copy of sl_2 that belongs to a root alpha | @sec:rtsp-sl2 |
-| $\langle \beta, \alpha \rangle$ | the integer beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) for two roots | @sec:rtsp-euclidean |
+| $\varepsilon_i$ | the function that gives the $i$-th entry of a diagonal matrix, a weight of the diagonal matrices | @sec:rtsp-weights |
+| $V_\mu$ | the weight space of $\mu$ in a module $V$, for a toral subalgebra $H$ | @sec:rtsp-weights |
+| $L_\alpha$ | the weight space of $\alpha$ in the adjoint module, the root space when $\alpha$ is a root | @sec:rtsp-weights |
+| $C_L(K)$ | the centralizer of a subset $K$ of a Lie algebra $L$ | @sec:rtsp-cartan |
+| $N_L(K)$ | the normalizer of a subalgebra $K$ of a Lie algebra $L$ | @sec:rtsp-cartan |
+| $t_\lambda$ | the element of $H$ that represents a linear function $\lambda$ on $H$ under the Killing form | @sec:rtsp-cartan |
+| $\Phi$ | the set of the roots of a semisimple Lie algebra with respect to $H$ | @sec:rtsp-decomposition |
+| $h_\alpha$ | the coroot of a root $\alpha$, the multiple of $t_{\alpha}$ with $\alpha(h_{\alpha}) = 2$ | @sec:rtsp-sl2 |
+| $S_\alpha$ | the copy of $\mathfrak{sl}_2$ that belongs to a root $\alpha$ | @sec:rtsp-sl2 |
+| $\langle \beta, \alpha \rangle$ | the integer $\beta(h_{\alpha}) = 2(\beta, \alpha)/(\alpha, \alpha)$ for two roots | @sec:rtsp-euclidean |
 | $E$ | the real span of the roots, with the inner product from the Killing form | @sec:rtsp-euclidean |

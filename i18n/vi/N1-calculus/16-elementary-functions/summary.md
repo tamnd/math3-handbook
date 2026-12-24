@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/16-elementary-functions/summary.md
-source_hash: "b52119f8"
+source_hash: "c3e34e59"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,13 +21,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\exp x$ | hàm mũ, tổng của chuỗi các x^n/n! | @sec:elem-exp |
+| $\exp x$ | hàm mũ, tổng của chuỗi các $x^n/n!$ | @sec:elem-exp |
 | $\ln x$ | lôgarit tự nhiên, hàm ngược của exp | @sec:elem-log |
-| $a^x$ | lũy thừa với số mũ thực exp(x ln a), với a > 0 và x thực | @sec:elem-powers |
+| $a^x$ | lũy thừa với số mũ thực $\exp(x \ln a)$, với $a > 0$ và $x$ thực | @sec:elem-powers |
 | $\sin x$ | hàm sin, tổng của chuỗi lũy thừa của nó | @sec:elem-sin-cos |
 | $\cos x$ | hàm côsin, tổng của chuỗi lũy thừa của nó | @sec:elem-sin-cos |
-| $\pi$ | số pi, hai lần không điểm dương nhỏ nhất của cos, xấp xỉ 3.14159 | @sec:elem-pi |
-| $\tan x$ | hàm tang, sin x / cos x | @sec:elem-tan-arctan |
-| $\arctan x$ | hàm arctang, hàm ngược của tan trên (-pi/2, pi/2) | @sec:elem-tan-arctan |
-| $\sinh x$ | hàm sin hyperbolic, (e^x - e^-x)/2 | @sec:elem-hyperbolic |
-| $\cosh x$ | hàm côsin hyperbolic, (e^x + e^-x)/2 | @sec:elem-hyperbolic |
+| $\pi$ | số $\pi$, hai lần không điểm dương nhỏ nhất của $\cos$, xấp xỉ 3.14159 | @sec:elem-pi |
+| $\tan x$ | hàm tang, $\sin x/\cos x$ | @sec:elem-tan-arctan |
+| $\arctan x$ | hàm arctang, hàm ngược của $\tan$ trên $(-\pi/2, \pi/2)$ | @sec:elem-tan-arctan |
+| $\sinh x$ | hàm sin hyperbolic, $(e^x - e^{-x})/2$ | @sec:elem-hyperbolic |
+| $\cosh x$ | hàm côsin hyperbolic, $(e^x + e^{-x})/2$ | @sec:elem-hyperbolic |

@@ -139,7 +139,7 @@ around (-0.60, 0.00): estimate -0.000000  rounded 0
 1. By the chain rule, $\frac{d}{dt} f(\boldsymbol{\gamma}(t)) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$, and $\boldsymbol{\gamma}'(t) = \nabla f(\boldsymbol{\gamma}(t))$.
 2. The curve is of class $C^1$, since $\boldsymbol{\gamma}' = \nabla f(\boldsymbol{\gamma})$ is continuous. By @thm:gradient-theorem and part 1,
 $$ 0 = f(\boldsymbol{\gamma}(b)) - f(\boldsymbol{\gamma}(a)) = \int_a^b \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \, dt . $$
-The integrand is continuous and not negative, so it is 0 at each $t$: if it were positive at one point, it would be positive on a small interval, and the integral would be positive. So $\boldsymbol{\gamma}'(t) = \mathbf{0}$ for all $t$, and $\boldsymbol{\gamma}$ is constant by the mean value theorem on each coordinate.
+The integrand is continuous and not negative, so it is 0 at each $t \in [a, b]$: if it were positive at one point, it would be positive on a small interval, and the integral would be positive. So $\boldsymbol{\gamma}'(t) = \mathbf{0}$ for all $t \in [a, b]$, and $\boldsymbol{\gamma}$ is constant on $[a, b]$ by the mean value theorem on each coordinate.
 3. The circles are closed flow lines that are not constant. So the rotation field is not a gradient on any open set that contains such a circle. This agrees with @ex:li-test.
 :::
 

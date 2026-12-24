@@ -16,8 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $dx_{i}$ | the 1-form that takes a vector to its i-th coordinate, as dx_i; for an increasing list I, dx_I is the wedge product of the dx_i with i in I | @sec:df-one-forms |
+| $dx_{i}$ | the 1-form that takes a vector to its $i$-th coordinate, as $dx_i$; for an increasing list $I$, $dx_I$ is the wedge product of the $dx_i$ with $i$ in $I$ | @sec:df-one-forms |
 | $\alpha \wedge \beta$ | the wedge product of two differential forms | @sec:df-k-forms |
-| $d\omega$ | the exterior derivative of a differential form omega | @sec:df-exterior-derivative |
-| $\boldsymbol{\varphi}^{*} \omega$ | the pullback of a differential form omega by a smooth map phi | @sec:df-pullback |
-| $\partial A$ | the boundary of a singular cube A, the chain of its faces with the signs (-1)^(i + alpha) | @sec:df-stokes-cubes |
+| $d\omega$ | the exterior derivative of a differential form $\omega$ | @sec:df-exterior-derivative |
+| $\boldsymbol{\varphi}^{*} \omega$ | the pullback of a differential form $\omega$ by a smooth map $\boldsymbol{\varphi}$ | @sec:df-pullback |
+| $\partial A$ | the boundary of a singular cube $A$, the chain of its faces with the signs $(-1)^{i + \alpha}$ | @sec:df-stokes-cubes |

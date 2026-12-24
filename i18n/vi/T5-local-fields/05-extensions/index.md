@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng của các trường địa phương"
 source: content/T5-local-fields/05-extensions/index.md
-source_hash: "49588713"
+source_hash: "0bb200e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các mức $v = 0, 1, 2, 3$ của $\mathbb{Q}_2$ và các mức $v = 0, \frac12,
 
 Trong chương này, ta thác triển một giá trị tuyệt đối từ một trường $K$ lên một mở rộng hữu hạn $L$. Nếu $K$ đầy đủ thì có đúng một cách làm điều đó, và một công thức cho ta kết quả: $\lvert a \rvert = \lvert N_{L/K}(a) \rvert^{1/n}$. Khi đó hai con số mô tả mở rộng. Số thứ nhất đếm các mức mới, và số thứ hai đếm các lớp thặng dư mới. Đối với một định giá rời rạc, tích của chúng bằng bậc của mở rộng.
 
-Nếu $K$ không đầy đủ thì có thể có nhiều cách thác triển. Mỗi cách ứng với một mở rộng của bổ sung đầy đủ của $K$. Vì thế lý thuyết địa phương trả lời một câu hỏi toàn cục: những chỗ nào của $L$ nằm trên một chỗ của $K$?
+Nếu $K$ không đầy đủ thì có thể có nhiều cách thác triển. Mỗi cách cho một bổ sung đầy đủ của $L$, và đó là một mở rộng của bổ sung đầy đủ của $K$. Vì thế lý thuyết địa phương trả lời một câu hỏi toàn cục: những chỗ nào của $L$ nằm trên một chỗ của $K$?
 
 Ở cuối chương, ta chuyển sang bao đóng đại số của $\mathbb{Q}_p$. Trường này không đầy đủ. Bổ sung đầy đủ $\mathbb{C}_p$ của nó là một trường đóng đại số, và đây là trường $p$-adic tương ứng với $\mathbb{C}$.
 

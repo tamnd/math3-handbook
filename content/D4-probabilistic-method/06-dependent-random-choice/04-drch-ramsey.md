@@ -86,7 +86,7 @@ The cube $Q_d$ is bipartite with $n = 2^d$ vertices and maximum degree $d$. By @
 
 For $Q_3$ the bound is $3 \cdot 2^9 = 1536$, and for $Q_4$ it is $4 \cdot 2^{11} = 8192$. The basic lemma gives $r(Q_d) \le 2^{3d}$ with $t = 3d/2$ random vertices [@foxsudakov2011, Theorem 3.4], and this is @exr:drch-cube-basic.
 
-The number of vertices of $Q_d$ is $2^d$, so $r(Q_d) \ge 2^d$. Burr and Erdős conjectured that $r(Q_d) \le c \, 2^d$ for a constant $c$, and this is open. The corollary gives $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, so the exponent is about twice the conjectured one.
+The number of vertices of $Q_d$ is $2^d$, so $r(Q_d) \ge 2^d$. Burr and Erdős conjectured that $r(Q_d) \le c \, 2^d$ for a constant $c$. A preprint of OpenAI, dated September 23, 2026, claims a proof [@openai2026z]. It is not refereed at the time of writing, and this chapter does not use it. The corollary gives $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, so the exponent is about twice the conjectured one.
 
 ::: check chk:drch-ramsey
 1. Why does $r(H) \ge \lvert V(H) \rvert$ hold for every graph $H$?

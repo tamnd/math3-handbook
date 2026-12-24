@@ -13,7 +13,7 @@ If $c \ge 0$ and $M \ge 0$, the right side is not negative. So an operator with 
 ::: example ex:emx-sine (Heat that makes heat)
 On $U = (0, \pi)$ let $-u'' - u = 0$. The function $u = \sin x$ is a solution, with $u = 0$ at both ends and the maximum $1$ in the middle. So with $c = -1$ the boundary values do not bound the solution. They do not even determine it: $s \sin x$ is a solution for each $s \in \mathbb{R}$.
 
-For $c = +1$ the solutions of $-u'' + u = 0$ are sums of $e^x$ and $e^{-x}$. Such a function with $u'(x_0) = 0$ and $u(x_0) = M > 0$ is $M \cosh(x - x_0)$, and $x_0$ is its minimum.
+For $c = +1$ the solutions of $-u'' + u = 0$ are linear combinations of $e^x$ and $e^{-x}$. Such a function with $u'(x_0) = 0$ and $u(x_0) = M > 0$ is $M \cosh(x - x_0)$, and $x_0$ is its minimum.
 :::
 
 What do the signs mean? The temperature in a steady state satisfies $-\Delta u + cu = f$. With $c > 0$ the body loses heat to the outside in proportion to $u$: a thin plate in cold air. With $c < 0$ it produces heat in proportion to $u$: a compost heap, or a chemical reaction that runs faster when it is warm. Then the diffusion to the walls must carry the heat away. In a thin body it can, and in a thick body it cannot. For $-u'' - \mu u$ on $(0, 1)$ the limit is $\mu = \pi^2$ (@ex:emx-threshold), and this explains @fig:emx-opening.

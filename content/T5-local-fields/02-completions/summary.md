@@ -15,11 +15,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\hat K$ | the completion of the field K | @sec:lcmp-completion |
-| $K_v$ | the completion of K at the place v | @sec:lcmp-completion |
-| $\lvert K^\times \rvert$ | the value group of K, a group of positive real numbers | @sec:lcmp-completion |
+| $\hat K$ | the completion of the field $K$ | @sec:lcmp-completion |
+| $K_v$ | the completion of $K$ at the place $v$ | @sec:lcmp-completion |
+| $\lvert K^\times \rvert$ | the value group of $K$, a group of positive real numbers | @sec:lcmp-completion |
 | $\sum_{i \geq m} s_i\pi^i$ | the expansion in a uniformizer with digits from a set of representatives | @sec:lcmp-expansion |
-| $k((t))$ | the field of formal Laurent series over k | @sec:lcmp-laurent |
-| $\lvert x \rvert_K$ | the normalized absolute value of the local field K | @sec:lcmp-local-fields |
-| $U_K$ | the group of units of the ring of integers of K | @sec:lcmp-units |
-| $U_K^{(n)}$ | the group of the units that are 1 modulo the n-th power of a uniformizer | @sec:lcmp-units |
+| $k((t))$ | the field of formal Laurent series over $k$ | @sec:lcmp-laurent |
+| $\lvert x \rvert_K$ | the normalized absolute value of the local field $K$ | @sec:lcmp-local-fields |
+| $U_K$ | the group of units of the ring of integers of $K$ | @sec:lcmp-units |
+| $U_K^{(n)}$ | the group of the units that are 1 modulo the $n$-th power of a uniformizer | @sec:lcmp-units |

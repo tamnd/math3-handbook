@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:fuch-quotients
 1. $\mu = 14$ and $\nu_\infty = 2$. In $\mathbb{F}_{13}$ we have $5^2 = -1$, and $x^2 - x + 1 = 0$ has the solutions $4$ and $10$. So $\nu_2 = \nu_3 = 2$, and $g = 1 + \frac{7}{6} - \frac{1}{2} - \frac{2}{3} - 1 = 0$.
 2. Each point of $\mathbb{Q} \cup \{ \infty \}$ is an image of $\infty$. The width is $1$, since $T \in \Gamma(1)$.
-3. The elements $S$ and $ST$ of order $2$ and $3$ act on the $\mu$ cosets $\Gamma M$ from the right. If $S$ or $ST$ fixes $\Gamma M$, then $\Gamma$ contains the elliptic element $M S M^{-1}$ or $M S T M^{-1}$. So all orbits have $2$ or $3$ elements, and $2 \mid \mu$ and $3 \mid \mu$.
+3. The elements $S$ and $ST$ of order $2$ and $3$ act on the $\mu$ cosets $\Gamma M$ from the right. If $S$ or $ST$ fixes $\Gamma M$, then $\Gamma$ contains the elliptic element $M S M^{-1}$ or $M S T M^{-1}$. So all orbits of $S$ have $2$ elements and all orbits of $ST$ have $3$, and $2 \mid \mu$ and $3 \mid \mu$.
 :::
 
 ::: answer chk:fuch-moduli

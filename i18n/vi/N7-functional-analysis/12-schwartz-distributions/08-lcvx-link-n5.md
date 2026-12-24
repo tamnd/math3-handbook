@@ -1,12 +1,12 @@
 ---
 title: "Liên kết: các hàm chỉnh hình như một không gian Fréchet"
 source: content/N7-functional-analysis/12-schwartz-distributions/08-lcvx-link-n5.md
-source_hash: "c5584b61"
+source_hash: "0f268aaf"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này dùng N5. Chương 10 của N5 đã cho các hàm chỉnh hình trên một tập mở một mêtric và chứng minh định lý Montel. Ở đây không gian đó trở thành một không gian Fréchet không có chuẩn. Các chương sau không phụ thuộc vào mục này.
+Mục này dùng N5. Chương 10 của N5 đã cho các hàm chỉnh hình trên một tập mở một mêtric và chứng minh định lý Montel. Ở đây không gian đó trở thành một không gian Fréchet không có chuẩn. Không phần nào khác của cuốn sách này phụ thuộc vào mục này.
 
 ## Các nửa chuẩn của hội tụ compact {#sec:lcvx-holomorphic link=N5}
 

@@ -16,5 +16,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\sqrt{a}$ | the square root of a number a >= 0, the number >= 0 whose square is a | @sec:surd-roots |
-| $\pm$ | plus or minus, for the two numbers with + and with - | @sec:surd-equations |
+| $\sqrt{a}$ | the square root of a number $a \ge 0$, the number $\ge 0$ whose square is $a$ | @sec:surd-roots |
+| $\pm$ | plus or minus, for the two numbers with $+$ and with $-$ | @sec:surd-equations |

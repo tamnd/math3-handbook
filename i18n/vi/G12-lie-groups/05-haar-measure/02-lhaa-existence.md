@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Haar trái"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "a1fe573f"
+source_hash: "d1a7bb4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ N6 phát biểu cùng định lý này cho mọi nhóm compact địa phương (
 
 Vì sao không có dấu nào xuất hiện? Các ánh xạ $L_g$ bảo toàn $\omega$ và định hướng mà nó xác định. Một phép tịnh tiến phải có thể đảo ngược định hướng này, ví dụ phép tịnh tiến phải bởi một phép phản xạ trong $O(2)$. Nhưng $|\omega|$ chỉ chứa các giá trị tuyệt đối, nên một ánh xạ như vậy làm độ đo thay đổi với một nhân tử dương. Mục 5.3 tìm nhân tử này.
 
-Từ đây trở đi, $\mu_G$ là một độ đo Haar trái trên $G$. Nếu $G$ compact, ta chọn độ đo với $\mu_G(G) = 1$. Nếu $G$ rời rạc và vô hạn, ta lấy số phần tử. Trong một tích phân trên $G$, ta cũng viết $dg$ cho $d\mu_G(g)$.
+Từ đây trở đi, $\mu_G$ là một độ đo Haar trái trên $G$. Nếu $G$ compact, ta chọn độ đo với $\mu_G(G) = 1$. Nếu $G$ rời rạc và vô hạn, ta lấy độ đo đếm. Trong một tích phân trên $G$, ta cũng viết $dg$ cho $d\mu_G(g)$.
 
 ::: check chk:lhaa-existence
 1. Chứng minh của phần 2 dùng ở đâu việc các độ đo σ-hữu hạn?
