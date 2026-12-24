@@ -1,0 +1,3 @@
+# The alt text of figs/G17/g17-kazh-squares.py in Vietnamese.
+alt:
+  g17-kazh-squares: "Một đường cong đối xứng qua trục thẳng đứng. Nó bằng 0 tại góc 0, đi xuống đến âm một phần tư ở cả hai phía, lại gặp trục nằm ngang tại cộng và trừ pi phần 3, và đi lên đến 2 tại cộng và trừ pi phần 2. Hai miền nhỏ dưới trục được tô bóng."

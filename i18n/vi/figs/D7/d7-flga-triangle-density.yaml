@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-flga-triangle-density.py in Vietnamese.
+alt:
+  d7-flga-triangle-density: "Một biểu đồ với mật độ cạnh từ 0 đến 1 trên trục hoành và mật độ tam giác từ 0 đến 1 trên trục tung. Một miền được tô màu nằm giữa một đường cong ở trên đi từ (0, 0) đến (1, 1) và một biên dưới. Biên dưới bằng 0 cho đến một phần hai, sau đó đi lên theo một chuỗi các cung. Một parabol nét đứt nằm phía dưới các cung và chạm các cung tại các điểm được đánh dấu."
