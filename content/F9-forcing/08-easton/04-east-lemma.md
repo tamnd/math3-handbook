@@ -18,7 +18,7 @@ What each factor keeps after the other one. From $M$ to $M[H]$ the poset $\mathb
 :::
 
 ::: proof
-**Part 1.** The ordinal $\lambda^+$ of $M$ is still a cardinal in $M[H]$, by @thm:pcar-closed. Suppose that in $M[H]$ there is an antichain of $\mathbb{P}$ of this size. Then there is an injective function $a : \lambda^+ \to \mathbb{P}$ in $M[H]$ with pairwise incompatible values. Let $\dot a$ be a name for $a$. Some $q_0 \in H$ forces that $\dot a$ is such a function.
+*Part 1.* The ordinal $\lambda^+$ of $M$ is still a cardinal in $M[H]$, by @thm:pcar-closed. Suppose that in $M[H]$ there is an antichain of $\mathbb{P}$ of this size. Then there is an injective function $a : \lambda^+ \to \mathbb{P}$ in $M[H]$ with pairwise incompatible values. Let $\dot a$ be a name for $a$. Some $q_0 \in H$ forces that $\dot a$ is such a function.
 
 We work in $M$ and build a decreasing sequence $(q_\xi)_{\xi < \lambda^+}$ below $q_0$ and conditions $a_\xi \in \mathbb{P}$ such that
 $$ q_\xi \Vdash \dot a(\check \xi) = \check a_\xi . $$
@@ -26,12 +26,12 @@ At the step $\xi$ we have a decreasing sequence $(q_\eta)_{\eta < \xi}$ of lengt
 
 Let $\eta < \xi < \lambda^+$. Then $q_\xi$ forces $\dot a(\check \eta) = \check a_\eta$ and $\dot a(\check \xi) = \check a_\xi$, and it forces that these two values are incompatible in $\mathbb{P}$. Two conditions of $\mathbb{P}$ are compatible in a generic extension if and only if they are compatible in $M$. So $a_\eta$ and $a_\xi$ are incompatible in $M$. The conditions $a_\xi$ form an antichain of size $\lambda^+$ in $M$, a contradiction.
 
-**Part 2.** Let $f \in M[G][H]$ be a function from $\lambda$ to the ordinals. Its range is a set, so $f : \lambda \to \theta$ for some ordinal $\theta$. Let $\dot f$ be a name for $f$ with respect to $\mathbb{P} \times \mathbb{Q}$. Some $(p_0, q_0) \in G \times H$ forces that $\dot f$ is a function from $\check \lambda$ to $\check \theta$. We look for one condition $q \in H$ such that after $q$ the filter $G$ decides all values of $\dot f$.
+*Part 2.* Let $f \in M[G][H]$ be a function from $\lambda$ to the ordinals. Its range is a set, so $f : \lambda \to \theta$ for some ordinal $\theta$. Let $\dot f$ be a name for $f$ with respect to $\mathbb{P} \times \mathbb{Q}$. Some $(p_0, q_0) \in G \times H$ forces that $\dot f$ is a function from $\check \lambda$ to $\check \theta$. We look for one condition $q \in H$ such that after $q$ the filter $G$ decides all values of $\dot f$.
 
 *What we want.* Let $D$ be the set of all $q \in \mathbb{Q}$ for which there are sequences $(A_\xi)_{\xi < \lambda}$ and $(h_\xi)_{\xi < \lambda}$ in $M$ with these properties for each $\xi < \lambda$.
 
 - $A_\xi$ is an antichain in $\mathbb{P}$ of conditions $p \le p_0$, and it is maximal: each $r \le p_0$ is compatible with an element of $A_\xi$.
-- $h_\xi$ is a function from $A_\xi$ to $\theta$, and $(p, q) \Vdash \dot f(\check \xi) = h_\xi(p)\check{\phantom{x}}$ for each $p \in A_\xi$.
+- $h_\xi$ is a function from $A_\xi$ to $\theta$. If $p \in A_\xi$ and $\alpha = h_\xi(p)$, then $(p, q) \Vdash \dot f(\check \xi) = \check \alpha$.
 
 The set $D$ is in $M$, by @thm:fnam-definability. We show that $D$ is dense below $q_0$.
 
@@ -44,7 +44,7 @@ The recursion stops at some $\zeta < \lambda^+$. If not, then $\{p_\zeta : \zeta
 
 *All values.* Let $q_1 \le q_0$. In $M$ we build a decreasing sequence $(s_\xi)_{\xi < \lambda}$ below $q_1$. At the step $\xi$ we take a lower bound of the conditions $s_\eta$ with $\eta < \xi$. Below this bound the last paragraph gives a condition $s_\xi$ with a pair $(A_\xi, h_\xi)$. At the end the sequence has length $\lambda$, and by closure it has a lower bound $q$. Smaller conditions force more, so $q$ and the pairs $(A_\xi, h_\xi)$ show that $q \in D$. So $D$ is dense below $q_0$.
 
-*The function in $M[G]$.* Since $H$ is generic and $q_0 \in H$, there is a $q \in H \cap D$. Fix the sequences $(A_\xi)$ and $(h_\xi)$ of $q$ in $M$. Since $p_0 \in G$, the filter $G$ meets each $A_\xi$ in exactly one element $p$, by @lem:fpos-maximal-antichain below $p_0$. Then $(p, q) \in G \times H$, and so $f(\xi) = h_\xi(p)$. This describes $f$ from $G$ and two sequences of $M$. So $f \in M[G]$. A subset of $\lambda$ is given by its characteristic function, and the last claim follows.
+*The function in $M[G]$.* Since $H$ is generic and $q_0 \in H$, there is a $q \in H \cap D$. Fix the sequences $(A_\xi)$ and $(h_\xi)$ of $q$ in $M$. Since $p_0 \in G$, the filter $G$ meets each $A_\xi$ in exactly one element $p$, by @lem:fpos-maximal-antichain and @prop:fpos-dense-below. Then $(p, q) \in G \times H$, and so $f(\xi) = h_\xi(p)$. This describes $f$ from $G$ and two sequences of $M$. So $f \in M[G]$. A subset of $\lambda$ is given by its characteristic function, and the last claim follows.
 :::
 
 Where did we use the two hypotheses? In "one value" the closure works along a sequence whose length we do not know at the start. The chain condition promises that it is less than $\lambda^+$. In "all values" the closure works along a sequence of length $\lambda$. Nowhere did we need that $\lambda$ is regular. So the lemma is also true for $\lambda = \aleph_\omega$ and the poset properties with $\aleph_{\omega + 1}$.
