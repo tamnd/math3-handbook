@@ -49,15 +49,9 @@ The recursion stops at some $\zeta < \lambda^+$. If not, then $\{p_\zeta : \zeta
 
 Where did we use the two hypotheses? In "one value" the closure works along a sequence whose length we do not know at the start. The chain condition promises that it is less than $\lambda^+$. In "all values" the closure works along a sequence of length $\lambda$. Nowhere did we need that $\lambda$ is regular. So the lemma is also true for $\lambda = \aleph_\omega$ and the poset properties with $\aleph_{\omega + 1}$.
 
-::: remark rem:east-second-proof (A shorter proof of part 2 from part 1)
-Let $f : \lambda \to \theta$ be in $M[H][G]$. By part 1 we can work over $M[H]$, where $\mathbb{P}$ has the $\lambda^+$-cc. So in $M[H]$ there are maximal antichains $A_\xi$ of $\mathbb{P}$ and functions $h_\xi$ on them as in the proof, and each $A_\xi$ has at most $\lambda$ elements. We can code all this by one function from $\lambda \times \lambda$ to $\mathbb{P} \times \theta$. This is a function on a set of size $\lambda$ in $M[H]$, and $\mathbb{Q}$ is $\lambda^+$-closed. By @thm:pcar-closed the function is in $M$. So $f \in M[G]$. The proof above has the advantage that one sees what $q$ does.
-:::
-
 ## Back to two cardinals
 
-Take $\lambda = \aleph_0$, and the posets $\mathbb{P}_0$ and $\mathbb{P}_1$ of @prop:east-order. The first one has the ccc, which is the $\aleph_1$-chain condition. The second one is $\omega_1$-closed in $M$. Part 2 of the lemma says that all reals of $M[G \times H]$ are in $M[G]$. So $\mathbb{P}_1$ adds no reals to $M[G]$. We also get $2^{\aleph_0} = \aleph_3$ from @thm:east-one for $M[G]$, without a second count.
-
-For larger cardinals this division of work is what we want. The values of $2^\mu$ for $\mu \le \lambda$ come from the factor with the chain condition, and the closed factor does not disturb them.
+Take $\lambda = \aleph_0$, and the posets $\mathbb{P}_0$ and $\mathbb{P}_1$ of @prop:east-order. The first one has the ccc, which is the $\aleph_1$-chain condition. The second one is $\omega_1$-closed in $M$. Part 2 of the lemma says that all reals of $M[G \times H]$ are in $M[G]$. So $\mathbb{P}_1$ adds no reals to $M[G]$. We also get $2^{\aleph_0} = \aleph_3$ from @thm:east-one for $M[G]$, without a second count. This division of work is what we want for larger cardinals too.
 
 ::: example ex:east-lemma-needs (The chain condition is needed)
 Let $\lambda = \aleph_0$, let $\mathbb{P} = \operatorname{Fn}(\omega, \omega_1)^M$ and let $\mathbb{Q} = \operatorname{Fn}(\omega_1, 2, \omega_1)^M$. Then $\mathbb{Q}$ is $\omega_1$-closed in $M$. But $\mathbb{P}$ has an antichain of size $\aleph_1$: the conditions $\{(0, \alpha)\}$ for $\alpha < \omega_1$. We show that part 2 fails.

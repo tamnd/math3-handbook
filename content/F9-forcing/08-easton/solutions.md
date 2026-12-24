@@ -175,5 +175,25 @@ Let $\kappa = \aleph_{\omega_1}$, $\theta = \omega_1$ and $\kappa_\alpha = \alep
 :::
 
 ::: solution exr:east-lean
-LEAN
+```lean
+import Mathlib.SetTheory.Cardinal.Cofinality.Ordinal
+
+open Cardinal Ordinal
+
+theorem law_of_order {κ μ : Cardinal} (h : κ ≤ μ) :
+    (2 : Cardinal) ^ κ ≤ 2 ^ μ :=
+  power_le_power_left two_ne_zero h
+
+theorem law_of_cofinality {κ : Cardinal} (h : ℵ₀ ≤ κ) :
+    κ < ((2 : Cardinal) ^ κ).ord.cof :=
+  lt_cof_ord_power h one_lt_two
+
+example : (2 : Cardinal) ^ ℵ₀ ≠ ℵ_ ω := by
+  intro h
+  have h1 := law_of_cofinality le_rfl
+  rw [h, ord_aleph, cof_omega isSuccLimit_omega0, cof_omega0] at h1
+  exact lt_irrefl _ h1
+```
+
+In Mathlib the type of all cardinals is `Cardinal`. Its cofinality function `cof` takes an ordinal, so we write `.ord.cof`, where `ord` gives the first ordinal of the size $2^\kappa$. The law of order is one lemma of Mathlib, and so is the law of cofinality. The condition of the second one is that $\kappa$ is infinite. For the last claim we suppose $2^{\aleph_0} = \aleph_\omega$. Then `h1` says $\aleph_0 < \operatorname{cf}(2^{\aleph_0})$, and we rewrite the right side: `ord_aleph` turns it into the cofinality of $\omega_\omega$, `cof_omega` into that of $\omega$, and `cof_omega0` into $\aleph_0$. So `h1` becomes $\aleph_0 < \aleph_0$.
 :::

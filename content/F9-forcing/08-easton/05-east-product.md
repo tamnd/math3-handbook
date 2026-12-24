@@ -12,7 +12,7 @@ An **Easton function** is a function $E$ with these properties.
 - $\operatorname{cf}(E(\kappa)) > \kappa$ for each $\kappa \in \operatorname{dom}(E)$.
 :::
 
-The third property implies $E(\kappa) > \kappa$. When we force over $M$, we take $E \in M$, and all words of the definition are meant in $M$. The list $(3, 5, 5, 7)$ of Section 8.1 is the Easton function with the domain $\{\aleph_0, \aleph_1, \aleph_2, \aleph_3\}$ and the values $\aleph_3, \aleph_5, \aleph_5, \aleph_7$. Another example has the domain $\{\aleph_n : n \in \omega\}$ and the values $E(\aleph_n) = \aleph_{n + 2}$.
+The third property implies $E(\kappa) > \kappa$. When we force over $M$, we take $E \in M$, and all words of the definition are meant in $M$. The list $(3, 5, 5, 7)$ of Section 8.1 is the Easton function with the domain $\{\aleph_0, \aleph_1, \aleph_2, \aleph_3\}$ and the values $\aleph_3, \aleph_5, \aleph_5, \aleph_7$.
 
 For each $\kappa$ in the domain we know a poset that makes $2^\kappa = E(\kappa)$. We want the product of all these posets. For two cardinals a condition is a pair. For infinitely many cardinals we must decide at how many places a condition can say something. The answer of Easton depends on the place.
 
@@ -72,7 +72,7 @@ We show that $|\hat p| < \lambda$. The part at the coordinate $\lambda$ is $p(\l
 If $\hat p \cup \hat q$ is a function, then $p$ and $q$ are compatible: the condition $r$ with $r(\kappa) = p(\kappa) \cup q(\kappa)$ is below both. (Where one of the two is not defined we take the other one.) So if $p$ and $q$ are incompatible, then $\hat p$ and $\hat q$ are incompatible in $\operatorname{Fn}(I, 2, \lambda)$. An antichain in the lower part gives an antichain of the same size in $\operatorname{Fn}(I, 2, \lambda)$. By @cor:pcar-fn this size is at most $2^{<\lambda}$, and $2^{<\lambda} = \lambda$ by GCH.
 :::
 
-The proof of part 3 treats three kinds of $\lambda$ in one argument. For $\lambda = \omega$ the lower part has at most one coordinate, and its conditions are finite. For a successor cardinal $\lambda$ the support condition gives no work. For an inaccessible $\lambda$ the support condition is what makes $\hat p$ small. Behind @cor:pcar-fn stands the Δ-system lemma, and it needs $\lambda^{<\lambda} = \lambda$. This is the place where GCH in the ground model is used.
+For an inaccessible $\lambda$ the support condition is what makes $\hat p$ small in part 3. Behind @cor:pcar-fn stands the Δ-system lemma, and it needs $\lambda^{<\lambda} = \lambda$. This is the place where GCH in the ground model is used.
 
 ::: figure fig:east-split {fig=f9-east-split width=0.92}
 The product $\mathbb{P}_E$ cut at $\lambda$. The lower part has the coordinates $\kappa \le \lambda$, and its conditions have size less than $\lambda$. It has the $\lambda^+$-cc. The upper part has the coordinates $\kappa > \lambda$, and it is $\lambda^+$-closed. All subsets of $\lambda$ in $M[G]$ come from the lower part.
@@ -84,8 +84,6 @@ Suppose that we allow every set $X \subseteq \operatorname{dom}(E)$ as a support
 Let GCH be true, let $\theta$ be the first inaccessible cardinal, and let $E(\kappa) = \kappa^{++}$ for all regular $\kappa < \theta$. Then $\operatorname{dom}(E)$ has $\theta$ elements. For each $d : \operatorname{dom}(E) \to 2$ let $p_d$ be the function with
 $$ p_d(\kappa) = \{((0, 0), d(\kappa))\} \quad \text{for all } \kappa \in \operatorname{dom}(E) . $$
 So $p_d$ says one bit at each coordinate. If $d \ne e$, then there is a $\kappa$ with $d(\kappa) \ne e(\kappa)$, and there $p_d$ and $p_e$ contradict each other. So the $p_d$ form an antichain of size $2^\theta = \theta^+$. The product with full support does not have the $\theta^+$-chain condition, and part 3 fails for $\lambda = \theta$. This does not show that a cardinal is lost. It shows that our proof has no way to protect $\theta^+$.
-
-With an Easton support $p_d$ itself is not a condition, and only its restrictions to bounded sets are. For the bound $\gamma < \theta$ there are at most $2^{|\gamma|} < \theta$ such restrictions.
 :::
 
 ::: check chk:east-product

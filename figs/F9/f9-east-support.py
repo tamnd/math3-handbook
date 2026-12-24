@@ -24,7 +24,7 @@ ALT = ("Twenty-one columns side by side, whose heights increase from left to rig
        "five have the names aleph_0, aleph_1, aleph_2, theta_0 and theta_1. In some columns the lower part is dark. The "
        "first group ends before theta_0: its last three columns are empty. The column theta_0 has a dark part again. The "
        "second group ends before theta_1 with three empty columns, and theta_1 has a dark part again. Braces under the "
-       "empty columns say no support.")
+       "empty columns have the label empty.")
 
 
 @figure("f9-east-support", size=(FULL * 0.92, 2.1), alt=ALT)

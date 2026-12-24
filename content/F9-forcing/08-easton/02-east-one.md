@@ -24,7 +24,7 @@ $$ (\lambda^\mu)^M = \begin{cases} \lambda & \text{if } \mu < \operatorname{cf}(
 *Lower bounds.* We work in $M[G]$. If $\kappa \le \mu < \lambda$, then the law of order gives $2^\mu \ge 2^\kappa \ge \lambda$. In part 2 the upper bound is $\lambda$, and we have equality. In part 3 we have $\operatorname{cf}(\lambda) \le \mu < \operatorname{cf}(2^\mu)$ by the law of cofinality. So $2^\mu \ne \lambda$, and hence $2^\mu \ge \lambda^+$. This is the upper bound. In part 4 the theorem of Cantor gives $2^\mu \ge \mu^+$.
 :::
 
-In words: from $\kappa$ on, $2^\mu$ is the least cardinal that the two laws allow, if they know that $2^\kappa = \lambda$. At $\mu$ the law of order asks for a value of at least $\lambda$, and the law of cofinality asks for a cofinality above $\mu$. The value stays at $\lambda$ as long as this is possible. If $\lambda$ is singular, then the value has to step up to $\lambda^+$ when $\mu$ reaches the cofinality of $\lambda$. From $\lambda$ on, GCH is true again.
+In words: from $\kappa$ on, $2^\mu$ is the least cardinal that the two laws allow, if they know that $2^\kappa = \lambda$. The value stays at $\lambda$ as long as this is possible. If $\lambda$ is singular, then the value steps up to $\lambda^+$ when $\mu$ reaches the cofinality of $\lambda$. From $\lambda$ on, GCH is true again.
 
 The hypothesis $\operatorname{cf}(\lambda) > \kappa$ cannot be weakened, since the law of cofinality for $2^\kappa = \lambda$ is this hypothesis.
 
@@ -39,12 +39,12 @@ Let $\kappa = \aleph_1$. We take three values for $\lambda$. For each of them th
 
 *First row.* The cardinal $\lambda = \aleph_4$ is regular. So $2^\mu = \aleph_4$ for $\mu = \aleph_1, \aleph_2, \aleph_3$, and GCH is true from $\aleph_4$ on.
 
-*Second row.* The cardinal $\aleph_{\omega + 1}$ is regular too. All $\mu$ from $\aleph_1$ to $\aleph_\omega$ are below it, so they all have the power $\aleph_{\omega + 1}$. For $\mu = \aleph_\omega$ this is the value of GCH again.
+*Second row.* The cardinal $\aleph_{\omega + 1}$ is regular too. All $\mu$ from $\aleph_1$ to $\aleph_\omega$ are below it, so they all have the power $\aleph_{\omega + 1}$.
 
 *Third row.* Here $\operatorname{cf}(\lambda) = \aleph_2$. This is greater than $\aleph_1$, so $2^{\aleph_1} = \lambda$ is possible. At $\mu = \aleph_2$ the law of cofinality forbids the value $\lambda$, and the power is $\lambda^+$. It stays there until $\mu = \lambda$.
 :::
 
-So one step changes the values at infinitely many cardinals, but only in the way that the laws demand. Can we now take $M[G]$ as the new ground model, and change the value at a second cardinal? In $M[G]$ GCH is false, so @thm:east-one does not apply again. @thm:pcar-add-subsets needs only $2^{<\kappa} = \kappa$ at the second cardinal. The next section shows that this decides everything.
+Can we now take $M[G]$ as the new ground model, and change the value at a second cardinal? In $M[G]$ GCH is false, so @thm:east-one does not apply again. @thm:pcar-add-subsets needs only $2^{<\kappa} = \kappa$ at the second cardinal. The next section shows that this decides everything.
 
 ::: check chk:east-one
 1. Let $\kappa = \aleph_0$ and $\lambda = \aleph_{\omega_1}$. Find $2^{\aleph_0}$, $2^{\aleph_1}$ and $2^{\aleph_{\omega_1}}$ in $M[G]$.

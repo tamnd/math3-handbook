@@ -40,8 +40,6 @@ A table for $E$ is a list of rules with increasing starts. There are two kinds o
 - "$2^{\aleph_\alpha} = \aleph_\gamma$" gives one value.
 - "$2^{\aleph_\alpha} = \aleph_{\alpha + k}$ from $\aleph_\delta$ on" gives the values at all regular cardinals up to the start of the next rule.
 
-So $E(\aleph_0) = \aleph_3$, $E(\aleph_1) = \aleph_5$ is a table with two rules of the first kind. The plan $\aleph_n \mapsto \aleph_{n + 2}$ is one rule of the second kind.
-
 ::: algorithm alg:east-calculator (A calculator for powers of alephs)
 Input: a table for $E$, and indices $\alpha$ and $\beta$ of the form @eq:east-index. Output: the index $\gamma$ with $\aleph_\alpha^{\aleph_\beta} = \aleph_\gamma$ in $M[G]$, or a rule of the table that breaks a law.
 
@@ -59,30 +57,7 @@ Step 1 is enough for all cardinals of the domain. In a rule of the second kind t
 The decisions of the calculator for $\aleph_\alpha^{\aleph_\beta}$. The upper questions find $\pi$ with $2^{\aleph_\beta} = \aleph_\pi$. The lower questions compare $\aleph_\alpha$ with it. The marked path is the computation of $\aleph_\omega^{\aleph_1}$ in the model with $2^{\aleph_0} = \aleph_3$ and $2^{\aleph_1} = \aleph_5$.
 :::
 
-The test of the laws is a loop over the rules.
-
-```go file=examples/F9/easton/calculator.go region=laws
-for i, r := range t {
-    first, value := r.From, r.Value
-    if !first.Regular() && r.Shift > 0 {
-        first = first.Plus(1)
-    }
-    if r.Shift > 0 {
-        value = first.Plus(r.Shift)
-    }
-    if !first.Regular() || i > 0 && !t[i-1].From.Less(r.From) {
-        return fmt.Errorf("rule %d: the start is not regular, or the starts do not increase", i)
-    }
-    if value.Cof().Cmp(first) <= 0 {
-        return fmt.Errorf("rule %d: cf(aleph_%v) is not greater than aleph_%v", i, value, first)
-    }
-    if i > 0 && value.Less(t[:i].sup(first)) {
-        return fmt.Errorf("rule %d: aleph_%v is less than an earlier value", i, value)
-    }
-}
-```
-
-For the plan $E(\aleph_0) = \aleph_\omega$ it answers "rule 0: cf(aleph_w) is not greater than aleph_0". Here is step 2, with $a$ in place of $\beta$. The function `below` finds the supremum.
+For the plan $E(\aleph_0) = \aleph_\omega$ the program answers "rule 0: cf(aleph_w) is not greater than aleph_0". Here is step 2, with $a$ in place of $\beta$. The function `below` finds the supremum.
 
 ```go file=examples/F9/easton/calculator.go region=two
 if a.Regular() {
@@ -122,10 +97,10 @@ The rows are Easton functions over a model of GCH, and the columns are cardinals
 
 In the model of the second row the program also finds these powers with other bases:
 $$ \aleph_2^{\aleph_0} = \aleph_3, \quad \aleph_4^{\aleph_0} = \aleph_4, \quad \aleph_4^{\aleph_1} = \aleph_5, \quad \aleph_\omega^{\aleph_0} = \aleph_\omega^{\aleph_1} = \aleph_{\omega + 1}, \quad \aleph_{\omega_1}^{\aleph_0} = \aleph_{\omega_1}, \quad \aleph_{\omega_1}^{\aleph_1} = \aleph_{\omega_1 + 1} . $$
-The first and the third value agree with @ex:east-powers. For $\aleph_{\omega_1}$ the exponent decides. A function from $\omega$ to $\omega_{\omega_1}$ is bounded, and a function from $\omega_1$ need not be.
+The first and the third value agree with @ex:east-powers.
 :::
 
-The tests of the program check more than these values. For eleven tables and many pairs of indices they check the two laws, $\kappa^\kappa = 2^\kappa$, $\kappa^{\operatorname{cf}(\kappa)} > \kappa$, $(\kappa^\lambda)^\lambda = \kappa^\lambda$ and Hausdorff's formula. A second program lists all lists of four indices from 1 to 6 that satisfy the two laws. It finds 90 of them, and in @exr:east-count-lists you find the same number by hand.
+The tests of the program check more than these values. For eleven tables and many pairs of indices they check the two laws, $\kappa^{\operatorname{cf}(\kappa)} > \kappa$ and Hausdorff's formula.
 
 The program answers for the models of Easton. It cannot answer for every model of ZFC, since SCH can fail. Then the values at the regular cardinals do not determine the power of $\aleph_\omega$, and no table of this kind is enough.
 

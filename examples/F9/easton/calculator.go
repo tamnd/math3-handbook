@@ -61,7 +61,6 @@ func (t Table) below(a Index) Index {
 
 // Check tests the two laws, and names the first rule that breaks one of them.
 func (t Table) Check() error {
-	// region laws
 	for i, r := range t {
 		first, value := r.From, r.Value
 		if !first.Regular() && r.Shift > 0 {
@@ -80,7 +79,6 @@ func (t Table) Check() error {
 			return fmt.Errorf("rule %d: aleph_%v is less than an earlier value", i, value)
 		}
 	}
-	// endregion
 	return nil
 }
 

@@ -2,7 +2,7 @@
 title: Singular cardinals
 ---
 
-Easton's theorem says nothing about $2^\kappa$ for a singular $\kappa$. There is no coordinate for $\kappa$ in the product. The value must come from the values below. How much freedom is left?
+Easton's theorem says nothing about $2^\kappa$ for a singular $\kappa$. There is no coordinate for $\kappa$ in the product. How much freedom is left?
 
 ## The power of a singular cardinal
 
@@ -42,7 +42,7 @@ The value at $\aleph_\omega$. Left: the values $2^{\aleph_n} = \aleph_{n + 2}$ g
 
 ## The singular cardinals hypothesis
 
-We isolate the property that decides these values. For a singular $\kappa$ we have $\kappa^{\operatorname{cf}(\kappa)} > \kappa$ by @thm:cof-power-cof, and also $\kappa^{\operatorname{cf}(\kappa)} \ge 2^{\operatorname{cf}(\kappa)}$. If the second bound is small, then $\kappa^+$ is the least possible value.
+For a singular $\kappa$ we have $\kappa^{\operatorname{cf}(\kappa)} > \kappa$ by @thm:cof-power-cof, and also $\kappa^{\operatorname{cf}(\kappa)} \ge 2^{\operatorname{cf}(\kappa)}$. If the second bound is small, then $\kappa^+$ is the least possible value.
 
 ::: definition def:east-sch (Singular cardinals hypothesis)
 The **singular cardinals hypothesis**, in short **SCH**, says: if $\kappa$ is a singular cardinal with $2^{\operatorname{cf}(\kappa)} < \kappa$, then $\kappa^{\operatorname{cf}(\kappa)} = \kappa^+$.
@@ -58,11 +58,11 @@ GCH implies SCH. If $M[G]$ is as in @thm:east-easton, then SCH is true in $M[G]$
 The first claim is part 2 of @prop:cof-gch-powers. For the second one, let $\kappa$ be singular in $M[G]$ with $\theta = \operatorname{cf}(\kappa)$ and $2^\theta < \kappa$ in $M[G]$. As in the last proof, all functions from $\theta$ to $\kappa$ in $M[G]$ are in $M[G^{\le \theta}]$, and $|\mathbb{P}^{\le \theta}| \le 2^\theta < \kappa$. So their number is at most the cardinal $\kappa^\theta$ of $M$. By GCH in $M$ this is $\kappa^+$. By @thm:cof-power-cof it is not less.
 :::
 
-So we cannot make SCH false with an Easton product over a model of GCH. Is SCH a theorem of ZFC? If the answer is no, a proof needs other tools. For cardinals of uncountable cofinality there is a surprise.
+So we cannot make SCH false with an Easton product over a model of GCH. Is SCH a theorem of ZFC?
 
 ## Silver's theorem
 
-After Easton's theorem one could expect that singular cardinals are as free as regular ones, and that only the posets were missing. In 1974 Jack Silver presented a theorem of ZFC that says no.
+In 1974 Jack Silver presented a theorem of ZFC about singular cardinals.
 
 ::: theorem thm:east-silver (Silver)
 Let $\kappa$ be a singular cardinal of uncountable cofinality. If $2^\mu = \mu^+$ for each infinite cardinal $\mu < \kappa$, then $2^\kappa = \kappa^+$.
@@ -118,7 +118,7 @@ $$ f_X(\alpha) = X \cap \kappa_\alpha \in \mathcal{P}(\kappa_\alpha) . $$
 Let $X \ne Y$. There is a $\xi < \kappa$ that is in exactly one of the two sets. Let $\xi < \kappa_\beta$. Then $f_X(\alpha) \ne f_Y(\alpha)$ for all $\alpha \ge \beta$. So the functions $f_X$ form an almost disjoint family with $2^\kappa$ members. By hypothesis $|\mathcal{P}(\kappa_\alpha)| = \kappa_\alpha^+$ for each $\alpha < \theta$. @lem:east-next-values gives $2^\kappa \le \kappa^+$.
 :::
 
-What did the proof use? It needs $2^{\kappa_\alpha} = \kappa_\alpha^+$ only for a stationary set of $\alpha < \theta$. This also implies $2^\mu < \kappa$ for all $\mu < \kappa$. So the theorem has a stronger form: if GCH holds at stationary many places of a continuous sequence, then it holds at $\kappa$. If GCH fails at $\kappa$, then it fails already at $\kappa_\alpha$ for a club of $\alpha$. In @exr:east-silver-two you change the values below $\kappa$ to $\kappa_\alpha^{++}$.
+What did the proof use? It needs $2^{\kappa_\alpha} = \kappa_\alpha^+$ only for a stationary set of $\alpha < \theta$. This also implies $2^\mu < \kappa$ for all $\mu < \kappa$. So the theorem has a stronger form: if GCH holds at $\kappa_\alpha$ for a stationary set of $\alpha$, then it holds at $\kappa$. In @exr:east-silver-two you change the values below $\kappa$ to $\kappa_\alpha^{++}$.
 
 Fodor's lemma needs $\theta > \omega$. So the proof says nothing about $\aleph_\omega$.
 
@@ -130,7 +130,7 @@ Can GCH fail at $\aleph_\omega$ and hold below it? Here ZFC does not decide the 
 - In a second paper he used still larger cardinals. In the new model GCH is true below $\aleph_\omega$, and $2^{\aleph_\omega} = \aleph_{\omega + 2}$ [@magidor1977a]. So the theorem of Silver is false for $\aleph_\omega$ in this model.
 - Saharon Shelah found that ZFC gives a bound. If $\aleph_\omega$ is a strong limit cardinal, then $2^{\aleph_\omega} < \aleph_{\omega_4}$ [@shelah1994].
 
-The large cardinals are not only a convenience of the proof. Section 10.8 of this book says more about it: a model in which SCH fails gives inner models with large cardinals. So we cannot expect a proof that "ZFC and not SCH" is consistent from the consistency of ZFC in the way of this chapter. The index $\omega_4$ in the theorem of Shelah is no misprint. It comes from his theory of the possible cofinalities of products such as $\prod_n \aleph_n$. The last starred exercise, @exr:east-increasing, is a first step into this theory.
+Section 10.8 says why Magidor needed large cardinals. The index $\omega_4$ in the theorem of Shelah is no misprint. It comes from his theory of the possible cofinalities of products such as $\prod_n \aleph_n$, and @exr:east-increasing is a first step into it.
 
 ::: check chk:east-singular
 1. Let $E(\aleph_0) = \aleph_{\omega + 3}$ be the only value. Find $2^{\aleph_\omega}$ in $M[G]$.

@@ -12,7 +12,7 @@ ZFC proves two laws. The values do not decrease, and the cofinality of $2^\kappa
 The value of $2^{\aleph_n}$ for $n \le 5$ in three models. Circles and the full line: GCH. Squares and the dashed line: $2^{\aleph_0} = \aleph_3$ and $2^{\aleph_1} = \aleph_5$. Triangles and the dotted line: $2^{\aleph_n} = \aleph_{\omega + 1}$ for each $n \le 5$. The row for $\aleph_{\omega + 1}$ stands above a gap.
 :::
 
-Section 8.1 states the two laws and starts a game with four values. Section 8.2 changes the value at one regular cardinal, and finds all other values in the new model. Section 8.3 changes two values in two steps, and the wrong order destroys cardinals. Section 8.4 proves the lemma that makes the order harmless. In Section 8.5 we build one poset for all cardinals of a plan, and in Section 8.6 it proves Easton's theorem. Section 8.7 has a sketch for a plan with a proper class of cardinals. Section 8.8 treats singular cardinals: the singular cardinals hypothesis and Silver's theorem. In Section 8.9 a program computes $\aleph_\alpha^{\aleph_\beta}$ in the models of this chapter.
+Section 8.1 states the two laws. Section 8.2 changes the value at one regular cardinal. Section 8.3 changes two values in two steps, and the wrong order destroys cardinals. Section 8.4 proves the lemma that makes the order harmless. Sections 8.5 and 8.6 build one poset for a whole plan and prove Easton's theorem. Section 8.7 is a sketch for a proper class of cardinals. Section 8.8 treats singular cardinals and Silver's theorem. In Section 8.9 a program computes $\aleph_\alpha^{\aleph_\beta}$ in the models of this chapter.
 
 ## Goals
 

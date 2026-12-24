@@ -47,7 +47,6 @@ Let $M$ be a model of GCH.
 
 - The list $(3, 5, 5, 7)$. The theorem gives $2^{\aleph_0} = \aleph_3$, $2^{\aleph_1} = 2^{\aleph_2} = \aleph_5$ and $2^{\aleph_3} = \aleph_7$. By part 3 we also get $2^{\aleph_n} = \aleph_7$ for $n = 4, 5, 6$ and $2^{\aleph_n} = \aleph_{n + 1}$ for $n \ge 7$.
 - The two values of Section 8.3. For $E(\aleph_0) = \aleph_3$ and $E(\aleph_1) = \aleph_5$ the powers of $\aleph_0, \dots, \aleph_5$ are $\aleph_3, \aleph_5, \aleph_5, \aleph_5, \aleph_5, \aleph_6$. This agrees with @prop:east-order.
-- The list $(\omega + 1, \omega + 1, \omega + 1, \omega + 1)$. Here $2^{\aleph_n} = \aleph_{\omega + 1}$ for $n \le 3$, and by part 3 for all $n \in \omega$. The next regular cardinal is $\aleph_{\omega + 1}$, and its power is $\aleph_{\omega + 2}$.
 - The list $(\omega_1, \omega_1 + 1, \omega_1 + 1, \omega_1 + 1)$. We can also start with less. Let $E$ have the domain $\{\aleph_0\}$ and the value $E(\aleph_0) = \aleph_{\omega_1}$. By part 3 the value $2^{\aleph_1}$ is the least $\nu \ge \aleph_{\omega_1}$ with $\operatorname{cf}(\nu) > \aleph_1$. This is $\aleph_{\omega_1 + 1}$.
 :::
 
@@ -87,7 +86,7 @@ The models $M$ and $M[G]$ have the same ordinals. So they have the same construc
 
 If $\varepsilon$ speaks about a list of indices such as $(3, 5, 5, 7)$, we can forget $\mathbf{L}$ in the result. The two models have the same cardinals, so $\aleph_n$ is the same cardinal in both. So if ZFC is consistent, then it is consistent that $2^{\aleph_0} = \aleph_3$, $2^{\aleph_1} = 2^{\aleph_2} = \aleph_5$ and $2^{\aleph_3} = \aleph_7$. The same is true for each list of four natural numbers that satisfies the two laws, and also for a rule such as $2^{\aleph_n} = \aleph_{n + 2}$ for all $n \in \omega$.
 
-This answers the question at the start. For the cardinals $\aleph_0$ to $\aleph_3$ the two laws are the only restriction on finite indices that ZFC proves, if ZFC is consistent. @rem:cof-easton in Volume F3 stated this theorem without a proof, and here is the proof that it promised for a set of regular cardinals. The remark also speaks about all regular cardinals at one time. This is the subject of the next section.
+So the two laws are the only restriction on finite indices that ZFC proves for $\aleph_0$ to $\aleph_3$, if ZFC is consistent. This is the proof that @rem:cof-easton in Volume F3 promised, for a set of regular cardinals. The remark also speaks about all regular cardinals at one time, and so does the next section.
 
 ::: check chk:east-theorem
 1. Let $E(\aleph_0) = \aleph_2$ and $E(\aleph_2) = \aleph_{\omega_3}$. Find $2^{\aleph_1}$, $2^{\aleph_3}$ and $2^{\aleph_4}$ in $M[G]$.

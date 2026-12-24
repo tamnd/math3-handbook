@@ -46,7 +46,7 @@ Let $M$, $E$ and $\mathbb{P}_E$ be as above, and let $G$ be generic on $\mathbb{
 *Step 5, the cardinals and the powers.* The proof of @thm:east-easton uses only the lower parts and step 3. So it does not change.
 :::
 
-For a class $E$ that a formula defines in $\mathbf{L}$ there is again a consistency form, as in @cor:east-consistency. This is the statement of @rem:cof-easton. For example, if ZFC is consistent, then it is consistent that $2^\kappa = \kappa^{++}$ for all regular cardinals $\kappa$. In such a model GCH fails at each regular cardinal. What does it say at the singular ones? The set case shows the answer already.
+For a class $E$ that a formula defines in $\mathbf{L}$ there is again a consistency form, as in @cor:east-consistency. This is the statement of @rem:cof-easton. For example, if ZFC is consistent, then it is consistent that $2^\kappa = \kappa^{++}$ for all regular cardinals $\kappa$. What happens at the singular cardinals in such a model? The set case shows the answer already.
 
 ::: check chk:east-class
 1. In @ex:east-class-collapse, why is $g$ not an element of $M[G]$?

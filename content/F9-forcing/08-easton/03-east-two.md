@@ -42,8 +42,6 @@ By @prop:pcar-power-bound the model $M[H][G]$ satisfies $2^{\aleph_0} \le \aleph
 The two orders. Left: the reals come first, and then the poset of the new model removes $\aleph_2$ and $\aleph_3$. The cardinals $\aleph_4$ and $\aleph_5$ of $M$ get new numbers. Right: the subsets of $\omega_1$ come first, and all cardinals survive.
 :::
 
-The second step in the good order did not destroy the value $2^{\aleph_1} = \aleph_5$ of the first step. For this we had to count again, since a small poset can also add subsets of $\omega_1$. The count worked because $\mathbb{P}_0$ has only $\aleph_3$ elements.
-
 ::: example ex:east-powers (Other powers in the good model)
 In $N = M[H][G]$ we have $2^{\aleph_0} = \aleph_3$ and $2^{\aleph_1} = \aleph_5$. These two values already fix many other powers. We compute in $N$.
 

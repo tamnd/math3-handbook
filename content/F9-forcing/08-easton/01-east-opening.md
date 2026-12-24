@@ -49,15 +49,15 @@ We test four lists with the two laws. @fig:east-laws shows the first one.
 - $(\omega_1, \omega_1, \omega_1 + 1, \omega_1 + 1)$. The first value is allowed, since $\operatorname{cf}(\aleph_{\omega_1}) = \aleph_1 > \aleph_0$. The second one is not, since the law asks for a cofinality greater than $\aleph_1$. The list $(\omega_1, \omega_1 + 1, \omega_1 + 1, \omega_1 + 1)$ satisfies both laws.
 :::
 
-If all four indices are finite, then the test needs no cofinalities. The list must not decrease, and the index at the place $n$ must be greater than $n$. So there are finitely many good lists with indices up to a given bound. In @exr:east-count-lists you count those with indices from 1 to 6, and a program checks the number.
+If all four indices are finite, then the test needs no cofinalities. The list must not decrease, and the index at the place $n$ must be greater than $n$. In @exr:east-count-lists you count the good lists with indices from 1 to 6.
 
 ## What we ask
 
 A list that breaks a law is impossible in each model of ZFC. If a list satisfies both laws, is there a model for it? The laws do not say this. There could be a third law that nobody has found yet, for example "if $2^{\aleph_0} = 2^{\aleph_1}$, then $2^{\aleph_1} = 2^{\aleph_2}$".
 
-There is none, not for four cardinals and not for all regular cardinals together. This is the main theorem of the chapter. A plan for the regular cardinals is a function $E$, and the model comes from one poset that depends on $E$. We go there in three steps. First we change one value (Section 8.2). Then we change two values, and learn what can go wrong (Section 8.3). Then we find the reason why the changes at different cardinals do not disturb each other (Section 8.4).
+There is none, not for four cardinals and not for all regular cardinals together. This is the main theorem of the chapter. A plan for the regular cardinals is a function $E$, and the model comes from one poset that depends on $E$. We begin with one value, and then we take two.
 
-For singular cardinals the two laws are not all. Suppose for example that $2^{\aleph_n} = \aleph_{n + 2}$ for each $n$. The laws would allow $2^{\aleph_\omega} = \aleph_{\omega + 7}$. We will see that in the models of Easton $2^{\aleph_\omega} = \aleph_{\omega + 1}$. For singular cardinals of uncountable cofinality there is a third law in ZFC itself. It is Silver's theorem, which Section 8.8 proves.
+For singular cardinals the two laws are not all. For those of uncountable cofinality ZFC proves a third law, Silver's theorem in Section 8.8.
 
 ## Conventions
 
