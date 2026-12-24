@@ -50,7 +50,7 @@ Let $W$ be the step function with two blocks of length $\frac{1}{2}$, the value 
 :::
 
 ::: exercise exr:glim-bipartite {level=2}
-Show that a graph with the Sidorenko property is bipartite. Show also that for a bipartite graph $H$ with $h$ vertices, none of them isolated, and with $e(H) \ge 1$, every graphon $W$ of the form $W(x, y) = \mathbf{1}_S(x) \mathbf{1}_S(y)$ satisfies @eq:glim-sidorenko.
+Show that a graph with the Sidorenko property is bipartite. Show also that for every graph $H$ with $e(H) \ge 1$ every graphon $W$ of the form $W(x, y) = \mathbf{1}_S(x) \mathbf{1}_S(y)$ satisfies @eq:glim-sidorenko.
 :::
 
 ::: exercise exr:glim-c6 {level=2}

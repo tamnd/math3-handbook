@@ -2,4 +2,4 @@ title: Graph limits and Sidorenko's conjecture
 budget: 43
 concepts: [graphon, homomorphism-density, cut-norm, cut-distance, w-random-graph, sidorenko-property, sidorenko-conjecture, forcing-graph]
 figures: [d7-glim-opening, d7-glim-graphon, d7-glim-density, d7-glim-cut-norm, d7-glim-martingale, d7-glim-samples, d7-glim-triangle, d7-glim-sidorenko, d7-glim-dominating-vertex]
-sources: [lovasz2012, zhao2023, lovaszszegedy2006, lovaszszegedy2007, borgs2008, friezekannan1999, chunggrahamwilson1989, sidorenko1993, hatami2010, conlonfoxsudakov2010, conlonkim2018, conlonlee2021, aldous1981, diaconisjanson2008, openai2026i, mathlib2026]
+sources: [lovasz2012, zhao2023, conlonfox2013, lovaszszegedy2006, lovaszszegedy2007, borgs2008, friezekannan1999, chunggrahamwilson1989, sidorenko1993, hatami2010, conlonfoxsudakov2010, conlonkim2018, conlonlee2021, aldous1981, diaconisjanson2008, openai2026i, mathlib2026]

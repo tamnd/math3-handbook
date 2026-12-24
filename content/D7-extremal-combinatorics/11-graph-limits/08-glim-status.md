@@ -43,6 +43,6 @@ A third description uses only the densities. The map $H \mapsto t(H, W)$ for a g
 
 ::: check chk:glim-status
 1. Why is no graph without a cycle a forcing graph?
-2. The triangle is not a forcing graph, by @prop:glim-forcing. Use the step function of @exr:glim-triangle-fails to find a graphon that is not constant and has $t(K_3, W) = t(K_2, W)^3$.
+2. The triangle is not a forcing graph, by @prop:glim-forcing. Check this directly: let $r_1 = 1$ on $[0, \frac{1}{2})$ and $-1$ elsewhere, let $r_2 = 1$ on $[0, \frac{1}{4}) \cup [\frac{1}{2}, \frac{3}{4})$ and $-1$ elsewhere, and let $W(x, y) = \frac{1}{2} + \frac{1}{4} r_1(x) r_1(y) - \frac{1}{4} r_2(x) r_2(y)$. Show that $t(K_3, W) = \frac{1}{8}$.
 3. In the array $X_{ij}$ of an infinite W-random graph, which of the variables of the formula of Aldous does the graphon use?
 :::
