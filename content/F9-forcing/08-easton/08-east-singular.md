@@ -80,7 +80,7 @@ For the rest of the section we fix the following.
 Two functions $f$ and $g$ with domain $\theta$ are *almost disjoint* if the set $\{\alpha < \theta : f(\alpha) = g(\alpha)\}$ is bounded in $\theta$. A family is almost disjoint if any two different members are.
 
 ::: figure fig:east-silver {fig=f9-east-silver width=0.9}
-Almost disjoint functions below a singular cardinal. The horizontal axis is $\theta = \operatorname{cf}(\kappa)$, and the grey staircase has the heights $\kappa_\alpha$. The functions $f$ and $g$ agree at some places on the left and nowhere from the dashed line on. On a stationary set $f$ stays below one fixed height $\kappa_\beta$.
+Almost disjoint functions below a singular cardinal. The horizontal axis is $\theta = \operatorname{cf}(\kappa)$, and the grey staircase has the heights $\kappa_\alpha$. The functions $f$ (dots) and $g$ (rings) agree at some places on the left and nowhere from the dashed line on. On a stationary set $f$ stays below one fixed height $\kappa_\beta$.
 :::
 
 ::: lemma lem:east-small-values (Values in small sets)
