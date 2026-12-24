@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.2pt" height="130.8pt" viewBox="0 0 324.2 130.8">
 <!-- figure f9-pcar-closed from figs/F9/f9-pcar-closed.py, function closed; fig:pcar-closed -->
-<metadata id="m3-figure">{"name": "f9-pcar-closed", "source": "figs/F9/f9-pcar-closed.py", "function": "closed", "labels": ["fig:pcar-closed"], "sha256": "79ae9e63f2fe2d9f9c334ac7d2bf1f02cebcf85be24117390911f59be0f2ce10", "alt": "Points p_0, p_1, p_2 and p_3 go down from left to right, joined by lines. Under each step stands the value that the next condition decides: f(0), f(1) and f(2). Dots follow, and then a larger point p_omega, lower than all of them. An arrow below the points names what it decides: all f(n). One more line goes from p_omega down to p_(omega+1), and dots follow."}</metadata>
+<metadata id="m3-figure">{"name": "f9-pcar-closed", "source": "figs/F9/f9-pcar-closed.py", "function": "closed", "labels": ["fig:pcar-closed"], "sha256": "e16020725dcbd8a98ba837ad76cb1286075233c4fc7c2a10cac0d8d80f8934e2", "alt": "Points p_0, p_1, p_2 and p_3 go down from left to right, joined by lines. Under each step stands the value that the next condition decides: f(0), f(1) and f(2). Dots follow, and then a larger point p_omega, lower than all of them. Next to it stands what it decides: the list f(0), f(1), f(2) and so on. One more line goes from p_omega down to p_(omega+1), and dots follow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
