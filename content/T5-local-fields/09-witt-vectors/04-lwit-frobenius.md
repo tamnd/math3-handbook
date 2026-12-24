@@ -88,7 +88,7 @@ is a chain of ideals with intersection $0$. The quotient $V^nW(A)/V^{n + 1}W(A)$
 The ideals $V^nW(A)$ as nested boxes for $n = 0, 1, 2, 3$. Each step has the quotient $A$ as an additive group. The brackets show the rings $W_1(A) = A$, $W_2(A)$ and $W_3(A)$ as quotients of $W(A)$.
 :::
 
-The product with $x \in W(A)$ on the quotient $V^nW(A)/V^{n + 1}W(A)$ is not the product with $x_0$. From $x\,V^n(y) = V^n(F^n(x)y)$ we see that it is the product with $w_n(x)$, which is $x_0^{p^n}$ if $pA = 0$.
+The product with $x \in W(A)$ on the quotient $V^nW(A)/V^{n + 1}W(A)$ is in general not the product with $x_0$. From $x\,V^n(y) = V^n(F^n(x)y)$ we see that it is the product with $w_n(x)$, which is $x_0^{p^n}$ if $pA = 0$.
 
 In terms of @eq:lwit-expansion each vector is $x = \sum_{i \geq 0} V^i[x_i]$. The sum is infinite, and it means that $x$ and the partial sum up to $i = n - 1$ differ by an element of $V^nW(A)$ for each $n$.
 

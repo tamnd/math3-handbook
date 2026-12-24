@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng của các trường địa phương"
 source: content/T5-local-fields/05-extensions/index.md
-source_hash: "49588713"
+source_hash: "0bb200e7"
 translator: agent
 reviewed_by: ""
 ---

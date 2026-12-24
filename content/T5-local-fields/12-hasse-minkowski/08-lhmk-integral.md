@@ -41,7 +41,7 @@ What does the theorem say about whole numbers? Three facts are worth remembering
 - A genus has only finitely many classes. For indefinite forms of rank at least $3$ it often has one class. For definite forms the number of classes grows with the discriminant and with the rank.
 
 ::: pitfall pit:lhmk-genus (Three kinds of equivalence)
-Equivalent over $\mathbb{Z}$ implies equivalent over all $\mathbb{Z}_p$ and $\mathbb{R}$, and this implies equivalent over $\mathbb{Q}$. Neither arrow can be reversed. The forms $f$ and $g$ show this for the first arrow. For the second take $x^2 + y^2$ and $x^2 + 4y^2$. They are equivalent over $\mathbb{Q}$, but over $\mathbb{Z}_2$ the first form has the matrix with determinant $1$ and the second with determinant $4$.
+Equivalent over $\mathbb{Z}$ implies equivalent over all $\mathbb{Z}_p$ and $\mathbb{R}$, and this implies equivalent over $\mathbb{Q}$. Neither implication can be reversed. The forms $f$ and $g$ show this for the first implication. For the second take $x^2 + y^2$ and $x^2 + 4y^2$. They are equivalent over $\mathbb{Q}$, but over $\mathbb{Z}_2$ the first form has the matrix with determinant $1$ and the second with determinant $4$.
 :::
 
 ::: check chk:lhmk-integral

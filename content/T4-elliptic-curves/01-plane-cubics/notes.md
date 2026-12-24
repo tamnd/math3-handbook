@@ -10,7 +10,7 @@ Fermat read Bachet's edition and wrote his observations in its margin. He used t
 
 Newton's *Enumeratio linearum tertii ordinis*, printed with the Opticks in 1704 [@newton1704], sorted the real plane cubics. He brought each cubic to one of a few forms, one of them $y^2 = ax^3 + bx^2 + cx + d$, and counted 72 species. He also saw that every cubic is a projection of one of the five divergent parabolas. The five shapes of @exr:cubc-newton are his.
 
-Poincaré's long paper of 1901 on the arithmetic of algebraic curves [@poincare1901] turned the chord-and-tangent rule into a structure. He studied the rational points of a cubic as a set closed under the rule, and asked for the least number of points from which all others come. Its free part is the rank of Chapter 4. Mordell proved in 1922 that it is finite.
+Poincaré's long paper of 1901 on the arithmetic of algebraic curves [@poincare1901] turned the chord-and-tangent rule into a structure. He studied the rational points of a cubic as a set closed under the rule, and asked for the least number of points from which all others come. The rank of Chapter 4 is the number of generators of the free part. Mordell proved in 1922 that finitely many points are enough.
 
 ## Where it goes
 

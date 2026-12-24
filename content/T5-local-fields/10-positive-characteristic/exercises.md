@@ -40,7 +40,7 @@ For a local field $K$ let $s$ be the least number of squares in $K$ with the sum
 :::
 
 ::: exercise exr:lpos-l-small {level=2}
-Let $q$ be odd and $g \in \mathbb{F}_q[t]$ squarefree with the leading coefficient $c$. Compute $L(u, g)$ for all $g$ of degree $1$ and for all $g$ of degree $2$. How many solutions has $y^2 = g(x)$ in $\mathbb{F}_q^2$ if $g$ has degree $2$?
+Let $q$ be odd and $g \in \mathbb{F}_q[t]$ squarefree with the leading coefficient $c$. Compute $L(u, g)$ for all $g$ of degree $1$ and for all $g$ of degree $2$. How many solutions does $y^2 = g(x)$ have in $\mathbb{F}_q^2$ if $g$ has degree $2$?
 :::
 
 ::: exercise exr:lpos-carlitz-infinity {level=2}
@@ -49,7 +49,7 @@ Let $P = t$ and $\lambda \neq 0$ in $\Lambda_P$. Find $F(\lambda)$ as an extensi
 
 ::: exercise exr:lpos-warning {level=2}
 1. Let $N(x_1, \dots, x_d)$ be the norm of $x_1\omega_1 + \dots + x_d\omega_d$ for a basis $\omega_1, \dots, \omega_d$ of $\mathbb{F}_{q^d}$ over $\mathbb{F}_q$. Show that $N$ is a form of degree $d$ with only the trivial zero in $\mathbb{F}_q^d$.
-2. Let $c \in \mathbb{F}_q^\times$. How many zeros has $N(x) - c$ in $\mathbb{F}_q^d$? Is the number divisible by $p$?
+2. Let $c \in \mathbb{F}_q^\times$. How many zeros does $N(x) - c$ have in $\mathbb{F}_q^d$? Is the number divisible by $p$?
 3. For given degrees $d_1, \dots, d_m$ find forms in $d_1 + \dots + d_m$ variables that have only the trivial common zero.
 :::
 
@@ -74,7 +74,7 @@ Let $K = \mathbb{F}_q((t))$.
 
 1. Show that the group $K^\times/K^{\times p}$ is infinite. Hint: consider $1 + t^m$ with $p \nmid m$.
 2. Let $L$ and $M$ be cyclic extensions of $K$ of degree $p$ with different breaks $m \geq 1$ and $n \geq 1$. Show that $N_{L/K}(L^\times) \neq N_{M/K}(M^\times)$.
-3. Conclude that infinitely many subgroups of index $p$ in $K^\times$ are norm groups. How many subgroups of index $p$ has $\mathbb{Q}_p^\times$?
+3. Conclude that infinitely many subgroups of index $p$ in $K^\times$ are norm groups. How many subgroups of index $p$ does $\mathbb{Q}_p^\times$ have?
 :::
 
 ::: exercise exr:lpos-global-lang {level=3}

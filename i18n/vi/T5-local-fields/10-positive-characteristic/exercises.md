@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/10-positive-characteristic/exercises.md
-source_hash: "92f82c7f"
+source_hash: "42101e3b"
 translator: agent
 reviewed_by: ""
 ---

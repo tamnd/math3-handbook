@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T5-local-fields/07-ramification-groups/notes.md
-source_hash: "f8fc1062"
+source_hash: "32a3e841"
 translator: agent
 reviewed_by: ""
 ---

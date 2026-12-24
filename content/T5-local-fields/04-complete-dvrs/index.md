@@ -2,7 +2,7 @@
 title: Complete discrete valuation rings
 ---
 
-Each fifth power of $6$ is closer to $1$ in $\mathbb{Z}_5$ than the last one. @fig:lcdv-opening shows the numbers $1$, $6$, $6^5$, $6^{25}$, $6^{125}$ in the discs around $1$ in $\mathbb{Z}_5$.
+Each successive fifth power of $6$ is closer to $1$ in $\mathbb{Z}_5$ than the one before. @fig:lcdv-opening shows the numbers $1$, $6$, $6^5$, $6^{25}$, $6^{125}$ in the discs around $1$ in $\mathbb{Z}_5$.
 
 ::: figure fig:lcdv-opening {fig=t5-lcdv-opening width=0.95}
 The discs $1 + 5^n\mathbb{Z}_5$ for $n = 0, \dots, 5$, drawn as nested frames. The number $6^{5^n}$ lies in the disc of level $n + 1$ and not in the next one, for $n = 0, 1, 2, 3$.

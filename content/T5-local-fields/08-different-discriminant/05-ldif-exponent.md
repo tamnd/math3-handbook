@@ -49,7 +49,7 @@ The other cases with $n \leq 4$ are tame, with $d = n - 1$. @fig:ldif-exponents 
 The exponents $d$ of totally ramified extensions of $\mathbb{Q}_2$ and $\mathbb{Q}_3$ of degree $2$, $3$ and $4$. A full dot is an exponent that occurs. The bar goes from $e$ to $e - 1 + v_L(e)$ in the wild cases. The hollow dots are the numbers in the bar that do not occur.
 :::
 
-If the characteristic of $K$ does not divide $n$, the upper bound is reached: the polynomial $x^n - \pi$ has only the term with $i = n$. The lower bound $e$ is reached exactly if $v_K(a_1) = 1$ for one Eisenstein polynomial. The numbers between the bounds were determined by Ore [@ore1926], and the notes of this chapter give his condition.
+If the characteristic of $K$ does not divide $n$, the upper bound is reached: the polynomial $x^n - \pi$ has only the term with $i = n$. The lower bound $e$ is reached exactly if $v_K(a_1) = 1$ for some Eisenstein polynomial. The numbers between the bounds were determined by Ore [@ore1926], and the notes of this chapter give his condition.
 
 ::: example ex:ldif-characteristic-p (No bound in characteristic $p$)
 Let $K = \mathbb{F}_p((t))$ and $L = K(y)$ with $y^p - y = t^{-m}$, where $m \geq 1$ is prime to $p$. By @exr:lrmg-artin-schreier $L/K$ is totally ramified of degree $p$ with the only break $m$. So Hilbert's formula gives
