@@ -169,7 +169,20 @@ Let $I_i = \int_{\Gamma_i} X \cdot N_i \, ds$. By @eq:isop-volume-variation the 
 If a factor is $0$, then the left side is $0$. Otherwise the logarithm is concave, so $\frac1n \sum_i \log a_i \le \log \big( \frac1n \sum_i a_i \big)$. Take the exponential function of both sides and multiply by $n$. Mathlib has the weighted inequality, and we use it with the weights $\frac1n$.
 
 ```lean
-TODO
+import Mathlib.Analysis.MeanInequalities
+
+theorem mul_geom_mean_le_sum {ι : Type*} [Fintype ι] [Nonempty ι]
+    (a : ι → ℝ) (ha : ∀ i, 0 ≤ a i) :
+    Fintype.card ι * (∏ i, a i) ^ (1 / (Fintype.card ι : ℝ)) ≤ ∑ i, a i := by
+  have hn : (0 : ℝ) < Fintype.card ι := by exact_mod_cast Fintype.card_pos
+  have h := Real.geom_mean_le_arith_mean_weighted Finset.univ
+    (fun _ => 1 / (Fintype.card ι : ℝ)) a (fun _ _ => by positivity)
+    (by simp [hn.ne']) (fun i _ => ha i)
+  rw [Real.finsetProd_rpow _ _ (fun i _ => ha i), ← Finset.mul_sum] at h
+  calc Fintype.card ι * (∏ i, a i) ^ (1 / (Fintype.card ι : ℝ))
+      ≤ Fintype.card ι * (1 / (Fintype.card ι : ℝ) * ∑ i, a i) :=
+        mul_le_mul_of_nonneg_left h hn.le
+    _ = ∑ i, a i := by field_simp
 ```
 :::
 
