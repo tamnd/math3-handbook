@@ -13,10 +13,10 @@ This file sets the order in which the 302 volumes are written. The phases 0 to 3
 | 4. Year two | v1.x, then v2.0.0 | the 17 year 2 volumes and D11 | 18 | 7,150 |
 | 5. Year three | v2.x, then v3.0.0 | the 17 year 3 volumes | 17 | 7,200 |
 | 6. Year four | v3.x, then v4.0.0 | the 12 year 4 volumes | 12 | 5,000 |
-| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 36,550 |
+| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 36,600 |
 | 8. Research | v5.x, then v6.0.0 | the 137 research volumes, with shelf X | 137 | 55,600 |
 | S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,790 |
-| Total | | | 302 | 121,540 |
+| Total | | | 302 | 121,590 |
 
 The major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader: v1.0.0 the first year, v2.0.0 the second year, v3.0.0 the third, v4.0.0 the fourth, v5.0.0 graduate and v6.0.0 research. The minor numbers assume one release for each volume; a split or a merge changes them. A school volume takes the next minor number of the series in which it is released, and the release notes mark the end of each school level ("high school complete").
 
@@ -70,7 +70,7 @@ The first track has 9 volumes and 3,400 pages; the second has 9 volumes and 3,75
 
 ## Phase 7: graduate
 
-1. **Wave 1a, the graduate spine (14 volumes, 6,000 pages):** A10 Homological Algebra, N11 Elliptic Equations, G8 Riemannian Geometry, G13 Schemes, N13 Harmonic Analysis, N12 Spectral Theory, T3 Analytic Number Theory, N16 Ergodic Theory, G12 Lie Groups, T5 Local Fields, P8 High-Dimensional Probability, G9 Differential Topology, G17 Geometric Group Theory, D7 Extremal Combinatorics. Each has at least 10 dependents; A10 has 55.
+1. **Wave 1a, the graduate spine (14 volumes, 6,050 pages):** A10 Homological Algebra, N11 Elliptic Equations, G8 Riemannian Geometry, G13 Schemes, N13 Harmonic Analysis, N12 Spectral Theory, T3 Analytic Number Theory, N16 Ergodic Theory, G12 Lie Groups, T5 Local Fields, P8 High-Dimensional Probability, G9 Differential Topology, G17 Geometric Group Theory, D7 Extremal Combinatorics. Each has at least 10 dependents; A10 has 55.
 2. **Wave 1b (35 volumes, 14,550 pages):** the other graduate volumes whose prerequisites are all undergraduate, and N20, which also needs N11 of wave 1a: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
 3. **Wave 2 (25 volumes, 10,800 pages):** G14, G11, A11, G10, T6, T7, N17, C14, N14, N19, G18, N22, C18, C12, N27, N29, C10, D16, D8, A16, A19, N25, C15, C22, G29.
 4. **Wave 3 (11 volumes, 4,700 pages):** G19, G15, A21, C19, A13, T10, T16, C20, N28, N26, G28.

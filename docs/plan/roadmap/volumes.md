@@ -10,16 +10,16 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,600 |
-| graduate | 86 | 36,550 |
+| graduate | 86 | 36,600 |
 | research | 137 | 55,600 |
-| total | 302 | 121,540 |
+| total | 302 | 121,590 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,440 |
 | F Foundations | 25 | 10,050 |
 | A Algebra | 33 | 13,650 |
-| N Analysis | 52 | 21,700 |
+| N Analysis | 52 | 21,750 |
 | G Geometry and topology | 44 | 18,650 |
 | T Number theory | 22 | 9,200 |
 | D Discrete mathematics | 26 | 10,150 |
@@ -168,7 +168,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4, G5 | 450 |
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 400 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
-| [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G5, G8 | 400 |
+| [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G8 | 400 |
 | [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, G5, A9, N7 | 450 |
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 500 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 450 |
