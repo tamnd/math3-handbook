@@ -26,11 +26,7 @@ The two products agree, and nothing in the computation says why. The axioms of a
 
 ## The graph of all bracketings
 
-There are 14 ways to bracket five factors (@sec:mnct-opening). Draw a point for each of them, and join two points by an edge if one step leads from the first to the second. The program of @sec:mlch-rewriting finds 21 edges. @fig:mlch-associahedron shows the result. It is not a random graph: the points and edges are those of a polyhedron with nine faces. Six faces are pentagons and three are squares.
-
-::: figure fig:mlch-associahedron {fig=f14-mlch-associahedron width=0.95}
-The 14 bracketings of five factors and the 21 steps between them, drawn flat. Eight faces lie inside, and the ninth is the outer pentagon. The two routes from $(((ab)c)d)e$ to $a(b(c(de)))$ of this section are marked: the solid one has three steps, the dashed one has six. A face with the letter p is a pentagon, and a face with the letter s is a square.
-:::
+There are 14 ways to bracket five factors (@sec:mnct-opening). Draw a point for each of them, and join two points by an edge if one step leads from the first to the second. The program of @sec:mlch-rewriting finds 21 edges. The result is @fig:mlch-associahedron on the first page of this chapter. It is not a random graph: the points and edges are those of a polyhedron with nine faces. Six faces are pentagons and three are squares.
 
 This picture answers the question for five factors. Go once around a face with five edges: it is the pentagon axiom, with a block in the place of one factor, or multiplied by one more factor. Go around a square: its two steps change separate parts of the word, so their order does not matter. If each face commutes, then the two routes around a union of faces agree too.
 

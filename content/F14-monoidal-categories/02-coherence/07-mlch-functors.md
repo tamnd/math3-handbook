@@ -39,11 +39,11 @@ For a map $\alpha$, $\lambda$, $\rho$ of $\mathcal{D}$ or an inverse this is nat
 The property @eq:mlch-step passes to composites. So let $h$ be a composite of steps from $P = v(FX)$ to $Q = F(w(X))$. Here $\varphi_P = 1$ and $\varphi_Q = \varphi_w$, so $h = \varphi_w \circ h^\circ(FX)$ with a formal morphism $h^\circ \colon v \to w$. By @thm:mlch-coherence there is only one, $h^\circ = c$. If $F$ is strong, all $\varphi_P$ are isomorphisms, and a step $h$ with @eq:mlch-step has an inverse with the same property.
 :::
 
-For three factors the theorem says that the two maps of the first equation of @def:mcc-monoidal-functor are all that there is. For a word $v$ with all brackets on the right and no units, we get one standard map
+The first equation of @def:mcc-monoidal-functor is the case of three factors without units. For a word $v$ with all brackets on the right and no units, we get one standard map
 $$ F(X_1) \otimes F(X_2) \otimes \dots \otimes F(X_n) \to F(X_1 \otimes X_2 \otimes \dots \otimes X_n) , $$
 and for $n = 0$ it is $\varphi_0$. For the free vector space functor it sends $e_{x_1} \otimes \dots \otimes e_{x_n}$ to $e_{(x_1, \dots, x_n)}$. For the lax functor from spaces to sets that forgets the linear structure, it sends a list of vectors to their tensor product.
 
-A lax functor needs care in one point: the theorem compares maps in the direction from many factors $F(X_i)$ to one $F$. In the other direction a lax functor has no maps. Epstein proved a coherence theorem of this kind for categories with a symmetry [@epstein1966b].
+A lax functor needs care in one point: the theorem compares maps in the direction from many factors $F(X_i)$ to one $F$. In the other direction a lax functor gives no maps. Epstein proved a coherence theorem of this kind for categories with a symmetry [@epstein1966b].
 
 ## A strict functor
 
@@ -84,5 +84,5 @@ Let $F$ be the identity functor of $\mathsf{Vect}_K$ with $\varphi = c$ and $\va
 ::: check chk:mlch-functors
 1. Let $F$ be lax. Write the two composites of steps from $F(X) \otimes F(Y)$ to $F(X \otimes Y)$, one with $\varphi$ only and one that inserts a unit between the factors.
 2. Let $F$ be a homomorphism of monoids, seen as a monoidal functor. What is $\mathcal{C}'$ for a monoid $M$, and what is $G$?
-3. Check for $n = 2$ and $m = 1$ that the functor $G$ of @ex:mlch-lists is compatible with composition.
+3. In @ex:mlch-lists let $f$ go from a list of length $2$ to a list of length $1$, and $g$ from there to a list of length $3$. Check $G(g \circ f) = G(g) \circ G(f)$.
 :::
