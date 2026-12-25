@@ -16,7 +16,7 @@ In Sections 9.2 to 9.4 there is no model $M$ and no generic filter over a model.
 ::: definition def:itma-ma (Martin's axiom)
 Let $\kappa$ be an infinite cardinal. $\mathrm{MA}(\kappa)$ is the statement:
 
-> If $\mathbb{P}$ is a forcing poset with the countable chain condition and $\mathcal{D}$ is a set of at most $\kappa$ dense subsets of $\mathbb{P}$, then there is a filter $G$ on $\mathbb{P}$ with $G \cap D \ne \emptyset$ for each $D \in \mathcal{D}$.
+> Let $\mathbb{P}$ be a forcing poset with the countable chain condition, and let $\mathcal{D}$ be a set of at most $\kappa$ dense subsets of $\mathbb{P}$. Then there is a filter $G$ on $\mathbb{P}$ with $G \cap D \ne \emptyset$ for each $D \in \mathcal{D}$.
 
 **Martin's axiom**, $\mathrm{MA}$, is the statement that $\mathrm{MA}(\kappa)$ is true for each infinite cardinal $\kappa < 2^{\aleph_0}$.
 :::

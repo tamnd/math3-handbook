@@ -74,11 +74,13 @@ $$ A_x = \{x \restriction n : n \in \omega\} , $$
 the branch that $x$ makes in the binary tree. It is infinite. Let $x \ne y$, and let $k$ be the first place with $x(k) \ne y(k)$. Then $x \restriction n = y \restriction n$ if and only if $n \le k$. So $A_x \cap A_y$ has exactly $k + 1$ elements. The set $C$ is countable, and a one-to-one map from $C$ onto $\omega$ carries the family to $\omega$.
 :::
 
+@fig:itma-almost-disjoint shows two members of this family.
+
 ::: figure fig:itma-almost-disjoint {fig=f9-itma-almost-disjoint width=0.9}
 Two branches of the binary tree. They have the three nodes $\emptyset$, $0$ and $01$ in common. After the first place where the two sequences differ, they have no common node.
 :::
 
-@fig:itma-almost-disjoint shows two members. Now let $\mathcal{A}$ be an almost disjoint family on $C$, and let $X \subseteq C$. The set $X$ divides the family into two parts: the members that $X$ meets in a finite set, and the others. So $X$ is a code for the subset
+Now let $\mathcal{A}$ be an almost disjoint family on $C$, and let $X \subseteq C$. The set $X$ divides the family into two parts: the members that $X$ meets in a finite set, and the others. So $X$ is a code for the subset
 $$ \mathcal{A}_X = \{A \in \mathcal{A} : A \cap X \text{ is finite}\} $$ {#eq:itma-code}
 of $\mathcal{A}$.
 

@@ -39,7 +39,7 @@ So $f_\alpha \le^* g$ for all $\alpha < \mathfrak{b}$. But the set of the $f_\al
 *$\mathfrak{d} \le 2^{\aleph_0}$.* The set $\omega^\omega$ is dominating.
 :::
 
-Under CH all five signs $\le$ are equalities. Under MA the last four are.
+@fig:itma-inequalities shows the order. Under CH all five signs $\le$ are equalities. Under MA the last four are.
 
 ::: proposition prop:itma-ma-characteristics (The four cardinals under MA)
 $\mathrm{MA}(\kappa)$ implies $\kappa < \mathfrak{p}$. So under $\mathrm{MA}$ we have $\mathfrak{p} = \mathfrak{t} = \mathfrak{b} = \mathfrak{d} = 2^{\aleph_0}$.
@@ -78,7 +78,7 @@ Let $M$ be a countable transitive model of ZFC and $\mathbf{V} = \mathbf{L}$. Th
 
 *Second row.* $2^{\aleph_0} = \aleph_2$ by @thm:cnch-continuum. Since ◊ implies CH (@prop:gchl-diamond-ch), ◊ is false. The poset has the Knaster property (@prop:pcar-knaster), and $M$ has a normal Suslin tree. So SH is false by @prop:itma-suslin-stays. By @prop:pcar-power-bound $2^{\aleph_1}$ is at most $\aleph_2^{\aleph_1}$ of $M$, which is $\aleph_2$. For $\mathfrak{b}$ look at the first $\omega_1$ rows $g_\alpha$ of the generic function (@lem:cnch-rows), and let $f_\alpha(n)$ be the place of the $n$-th one in the row $g_\alpha$. We claim that the set of these $f_\alpha$ is not bounded.
 
-Let $h \in \omega^\omega$ be in $M[G]$. A nice name for $h$ as a subset of $\omega \times \omega$ uses countably many conditions. So it speaks about countably many rows, and some $\alpha < \omega_1$ is not among them. By @thm:pcar-product $h$ is in a model $M[G']$ over which $g_\alpha$ is given by a generic filter on $\operatorname{Fn}(\omega, 2)$. For each $m$ it is dense to have an $n \ge m$ with $f_\alpha(n) > h(n)$: extend a condition to a finite sequence with at least $m$ ones, and write more than $h(n)$ zeros before the next one, where $n$ is its number. So $f_\alpha \le^* h$ is false.
+Let $h \in \omega^\omega$ be in $M[G]$. A nice name for $h$ as a subset of $\omega \times \omega$ uses countably many conditions. So it speaks about countably many rows, and some $\alpha < \omega_1$ is not among them. By @thm:pcar-product $h$ is in a model $M[G']$ over which $g_\alpha$ is given by a generic filter on $\operatorname{Fn}(\omega, 2)$. For each $m$ it is dense to have an $n \ge m$ with $f_\alpha(n) > h(n)$. Extend a condition to a finite sequence with at least $m$ ones. Let the next one have the number $n$, and write more than $h(n)$ zeros before it. So $f_\alpha \le^* h$ is false.
 
 *Third row.* SH is true by @thm:itma-suslin, $2^{\aleph_1} = 2^{\aleph_0}$ by @thm:itma-almost-disjoint, and $\mathfrak{b} = 2^{\aleph_0}$ by @prop:itma-ma-characteristics.
 :::
@@ -94,7 +94,7 @@ For more than sixty years it was not known whether $\mathfrak{p} < \mathfrak{t}$
 $\mathrm{MA}$ does not decide $2^{\aleph_0}$. This changes if we ask for filters for more posets, but only for $\aleph_1$ dense sets. Proper posets were defined in @def:pcar-proper. A poset *preserves stationary subsets of $\omega_1$* if each stationary subset of $\omega_1$ is forced to stay stationary. Each poset with the ccc is proper, and proper posets preserve stationary subsets of $\omega_1$ (@thm:pcar-proper).
 
 ::: definition def:itma-pfa (Two forcing axioms)
-The **proper forcing axiom** (PFA) says: if $\mathbb{P}$ is a proper poset and $\mathcal{D}$ is a set of at most $\aleph_1$ dense subsets of $\mathbb{P}$, then there is a filter on $\mathbb{P}$ that meets each $D \in \mathcal{D}$.
+The **proper forcing axiom** (PFA) says: let $\mathbb{P}$ be a proper poset, and let $\mathcal{D}$ be a set of at most $\aleph_1$ dense subsets of $\mathbb{P}$. Then there is a filter on $\mathbb{P}$ that meets each $D \in \mathcal{D}$.
 
 **Martin's maximum** (MM) says the same for all posets that preserve stationary subsets of $\omega_1$.
 :::
