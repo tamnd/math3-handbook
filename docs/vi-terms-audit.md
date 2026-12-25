@@ -5070,7 +5070,7 @@ Words that need a choice:
 | estimator; estimate; to estimate | ước lượng for all three. Where a sentence needs the difference: hàm ước lượng for the rule and giá trị ước lượng for the number |
 | bias; unbiased; biased | độ chệch; không chệch; chệch |
 | sufficient; minimal sufficient; complete (of a statistic) | đủ; đủ cực tiểu; đầy đủ. Đủ and đầy đủ are two words, and the text never exchanges them |
-| exponential family; natural parameter; log-normalizer | họ mũ; tham số tự nhiên; hàm log chuẩn hóa |
+| exponential family; natural parameter; log-normalizer | họ mũ; tham số tự nhiên; lôgarit hằng số chuẩn hóa. All three are words of P2 |
 | loss; risk; Bayes risk; worst risk | tổn thất; rủi ro; rủi ro Bayes; rủi ro lớn nhất |
 | decision rule; action; admissible; to dominate a rule | quy tắc quyết định; hành động; chấp nhận được; tốt hơn hẳn. Trội stays for measures |
 | Bayes rule; Bayes's theorem | quy tắc Bayes; định lý Bayes. The two are never exchanged |
@@ -5080,7 +5080,7 @@ Words that need a choice:
 | information; information matrix; efficient information | thông tin; ma trận thông tin; thông tin hiệu quả |
 | nuisance parameter; parameter of interest | tham số phiền nhiễu; tham số quan tâm |
 | lower bound; upper bound; to bound; sharp bound | cận dưới; cận trên; chặn; cận đạt được. Bound is never giới hạn |
-| test; size; level; power; power curve | kiểm định; cỡ của kiểm định; mức ý nghĩa; lực; đường cong lực |
+| test; size; level; power; power curve | kiểm định; kích thước của kiểm định, as in the registry; mức ý nghĩa; lực; đường cong lực |
 | to reject; to accept; critical value; region of rejection | bác bỏ; không bác bỏ; giá trị tới hạn; miền bác bỏ |
 | two-sided; one-sided; alternative | hai phía; một phía; giả thuyết đối, as in P2 |
 | uniformly most powerful; uniformly most powerful unbiased; most accurate | mạnh nhất đều; không chệch mạnh nhất đều; chính xác nhất đều |
@@ -5089,13 +5089,13 @@ Words that need a choice:
 | consistent; consistency | vững; tính vững |
 | robust; breakdown point; outlier; contamination | bền vững, as in C5; điểm sụp đổ; giá trị ngoại lai; sự nhiễm bẩn. Vững and bền vững are two words |
 | misspecified; pseudo-true | đặt sai; giả đúng |
-| sandwich (covariance matrix) | ma trận kẹp, with the word sandwich in brackets once |
+| sandwich (estimator, covariance matrix) | ước lượng sandwich, ma trận hiệp phương sai sandwich, as in P2 |
 | influence function; gross error sensitivity | hàm ảnh hưởng; độ nhạy với sai số thô |
 | median; trimmed mean; mode | trung vị; trung bình cắt tỉa; mốt |
 | delta method; projection; quadratic expansion | phương pháp delta; phép chiếu; khai triển bậc hai |
 | limit law; to converge in distribution; bounded in probability | phân phối giới hạn; hội tụ theo phân phối; bị chặn theo xác suất |
 | likelihood ratio; score test; degrees of freedom | tỉ số hợp lý; kiểm định theo hàm điểm; bậc tự do |
-| class of functions; envelope; bracket; subgraph | lớp hàm; hàm bao; ngoặc; phần dưới đồ thị |
+| class of functions; envelope of a class; bracket; subgraph | lớp hàm; hàm bao của lớp hàm; ngoặc; phần dưới đồ thị |
 | empirical process; bridge; equicontinuous | quá trình thực nghiệm; cầu Brown; đồng liên tục |
 | peeling; rate; to attain the rate | bóc lớp; tốc độ; đạt tốc độ |
 | kernel (of a density estimate, of a U-statistic, of a conditional law) | hạch in all three, as in P2 and P3 |
@@ -5117,7 +5117,7 @@ Terms that the plan homes, by chapter:
 | Chapter | English | Vietnamese |
 |---|---|---|
 | 1 | dominated model; minimal sufficient statistic; Halmos-Savage lemma | mô hình bị trội; thống kê đủ cực tiểu; bổ đề Halmos-Savage |
-| 1 | natural parameter space; log-normalizer; exponential family of full rank | không gian tham số tự nhiên; hàm log chuẩn hóa; họ mũ đủ hạng |
+| 1 | natural parameter space; exponential family of full rank | không gian tham số tự nhiên; họ mũ đủ hạng |
 | 1 | curved exponential family; mean map; boundedly complete statistic | họ mũ cong; ánh xạ trung bình; thống kê đầy đủ bị chặn |
 | 1 | Bahadur's theorem; ancillary statistic; Basu's theorem | định lý Bahadur; thống kê phụ trợ; định lý Basu |
 | 1 | Pitman-Koopman-Darmois theorem | định lý Pitman-Koopman-Darmois |
@@ -5127,7 +5127,7 @@ Terms that the plan homes, by chapter:
 | 2 | generalized Bayes rule; complete class; Blyth's method | quy tắc Bayes suy rộng; lớp đầy đủ; phương pháp Blyth |
 | 2 | Stein's identity; James-Stein estimator; shrinkage estimator | đồng nhất thức Stein; ước lượng James-Stein; ước lượng co |
 | 2 | equivariant estimator; Pitman estimator | ước lượng đẳng biến; ước lượng Pitman |
-| 3 | unbiased estimator of zero; Fisher information matrix; nuisance parameter | ước lượng không chệch của số 0; ma trận thông tin Fisher; tham số phiền nhiễu |
+| 3 | unbiased estimator of zero; nuisance parameter | ước lượng không chệch của số 0; tham số phiền nhiễu |
 | 3 | efficient information; Hammersley-Chapman-Robbins bound; van Trees inequality | thông tin hiệu quả; cận Hammersley-Chapman-Robbins; bất đẳng thức van Trees |
 | 3 | U-statistic; kernel of a U-statistic; random effects model | thống kê U; hạch của thống kê U; mô hình hiệu ứng ngẫu nhiên |
 | 3 | variance component | thành phần phương sai |
@@ -5143,7 +5143,7 @@ Terms that the plan homes, by chapter:
 | 6 | asymptotically linear estimator; Hájek projection; linear rank statistic | ước lượng tuyến tính tiệm cận; phép chiếu Hájek; thống kê hạng tuyến tính |
 | 6 | Wald test; score test; chi-bar-squared distribution | kiểm định Wald; kiểm định theo hàm điểm; phân phối khi bình phương trộn |
 | 6 | consistency of the bootstrap; Edgeworth expansion | tính vững của bootstrap; khai triển Edgeworth |
-| 7 | Glivenko-Cantelli class; Donsker class; envelope | lớp Glivenko-Cantelli; lớp Donsker; hàm bao |
+| 7 | Glivenko-Cantelli class; Donsker class; envelope of a class | lớp Glivenko-Cantelli; lớp Donsker; hàm bao của lớp hàm |
 | 7 | bracketing number; uniform entropy condition; asymptotically equicontinuous process | số ngoặc; điều kiện entropy đều; quá trình đồng liên tục tiệm cận |
 | 7 | weak convergence in a space of bounded functions; P-bridge; Kolmogorov distribution | hội tụ yếu trong không gian các hàm bị chặn; cầu Brown theo P; phân phối Kolmogorov |
 | 7 | Hadamard derivative; functional delta method; quantile process | đạo hàm Hadamard; phương pháp delta phiếm hàm; quá trình phân vị |
@@ -5151,7 +5151,7 @@ Terms that the plan homes, by chapter:
 | 8 | minimax risk; minimax rate; Hölder class | rủi ro minimax; tốc độ minimax; lớp Hölder |
 | 8 | kernel of order m; local polynomial estimator; Le Cam's two-point method | hạch bậc m; ước lượng đa thức địa phương; phương pháp hai điểm của Le Cam |
 | 8 | Varshamov-Gilbert lemma; Assouad's lemma | bổ đề Varshamov-Gilbert; bổ đề Assouad |
-| 8 | Sobolev ellipsoid; orthogonal series estimator; Pinsker's constant | elipxoit Sobolev; ước lượng bằng chuỗi trực giao; hằng số Pinsker |
+| 8 | Sobolev ellipsoid; orthogonal series estimator; Pinsker's constant | ellipsoid Sobolev; ước lượng bằng chuỗi trực giao; hằng số Pinsker |
 | 8 | oracle inequality; adaptive estimator; local differential privacy | bất đẳng thức oracle; ước lượng thích nghi; tính riêng tư vi phân địa phương |
 | 8 | randomized response | trả lời ngẫu nhiên hóa |
 | 9 | closed testing principle; Simes inequality; step-up procedure | nguyên lý kiểm định đóng; bất đẳng thức Simes; thủ tục bước lên |
