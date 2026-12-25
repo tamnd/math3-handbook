@@ -2,7 +2,8 @@
 
 Here A = diag(1/2, 2) and F = (0, y^2 - x^2), so the stable part of an orbit is x_k = xi / 2^k, and eq:stm-sum for the
 unstable part reads y_k = sum_j 2^-(j+1) (x_{k+j}^2 - y_{k+j}^2). The program truncates the sequences at k = 90,
-iterates T_xi from the zero sequence until it stops moving, and checks that the fixed point is an orbit (the forward
+applies T_xi 100 times to the zero sequence, checks that the last step moves it by less than 1e-15 (the error falls by
+a factor of 2 or more in each step), and checks that the fixed point is an orbit (the forward
 recursion holds to 1e-14 for k < 20), that psi(0.8) = 0.314333 and psi(1) = 0.460689, that psi is even, that the
 first iterate is (4/7) xi^2 / 4^k exactly, and that 4^k y_k tends to (4/7) xi^2 = 0.365714 for xi = 0.8.
 Panel (a) draws psi on [-1, 1] and the orbit of xi = 0.8. Panel (b) draws 4^k y_k for T^m(0), m = 1, ..., 4, and
@@ -26,12 +27,11 @@ def T(xi, y):
 
 def fixed(xi):
     y = np.zeros(N)
-    for _ in range(200):
-        z = T(xi, y)
-        if np.abs(z - y).max() < 1e-16:
-            return z
-        y = z
-    raise AssertionError("no convergence")
+    for _ in range(100):
+        last, y = y, T(xi, y)
+    # The last bits can go on to change on some machines, so the test allows a few units of rounding.
+    assert np.abs(y - last).max() < 1e-15
+    return y
 
 
 XI = 0.8
