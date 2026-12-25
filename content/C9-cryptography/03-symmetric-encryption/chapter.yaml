@@ -2,4 +2,4 @@ title: Symmetric encryption
 budget: 30
 concepts: [stream-cipher, nonce, chosen-plaintext-security, block-cipher, aes-cipher, s-box, branch-number, cipher-block-chaining, counter-mode, chosen-ciphertext-security, padding-oracle-attack, meet-in-the-middle-attack, differential-cryptanalysis]
 figures: [c9-symc-two-time, c9-symc-chacha, c9-symc-aes-round, c9-symc-sbox, c9-symc-diffusion, c9-symc-modes, c9-symc-cbc-ctr, c9-symc-padding, c9-symc-trail]
-sources: [katzlindell2020, bonehshoup2023, fips197, rfc8439, bellare1997, vaudenay2002, diffiehellman1977, bihamshamir1991, daemen2002, bogdanov2011, grover1996]
+sources: [katzlindell2020, bonehshoup2023, fips197, rfc8439, bellare1997, vaudenay2002, diffiehellman1977, bihamshamir1991, daemen2002, bogdanov2011, grover1996, barkermouha2017, barkerroginsky2019]
