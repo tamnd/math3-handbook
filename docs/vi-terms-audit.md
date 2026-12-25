@@ -5410,6 +5410,12 @@ Terms that the plan homes, by chapter:
 | 2 | strictification; associahedron | phép ngặt hóa; đa diện kết hợp (associahedron) |
 | 3 | monoidal signature; string diagram | bộ ký hiệu monoidal; biểu đồ dây |
 | 3 | interchange move; progressive plane graph | bước hoán đổi; đồ thị phẳng tiến |
+| 3 | bracketed word; bracketed form (of a layer); bracketed composite | từ có dấu ngoặc; dạng có dấu ngoặc; hợp thành có dấu ngoặc. In Chapter 3 từ alone is a word without brackets |
+| 3 | assignment (of a signature); parallel diagrams; connected diagram | phép gán; biểu đồ song song; biểu đồ liên thông |
+| 3 | exchange lemma; shuffle; mirror image; picture upside down | bổ đề hoán đổi; cách trộn; ảnh gương; hình lộn ngược |
+| 3 | labelling; deformation; region (of a picture) | cách gán nhãn; phép biến dạng; miền |
+| 3 | zigzag equation; bent strand; turn | đẳng thức zigzag; sợi uốn cong; chỗ quay. Đẳng thức tam giác stays the name of F6 |
+| 3 | mate (of a natural transformation); whiskering | đối tác (mate), and the two together một cặp đôi (mates), as in Chapter 1; phép thêm một sợi ở bên cạnh (whiskering). No firm source, both wait for a native reader (#2560) |
 | 4 | module over a monoid object; comonoid object; coalgebra | môđun trên một vật vị nhóm; vật đối vị nhóm; đối đại số |
 | 4 | Sweedler notation; convolution of linear maps | ký hiệu Sweedler; tích chập của các ánh xạ tuyến tính |
 | 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
@@ -5451,6 +5457,17 @@ Words of the running text:
 | functor of points; algebraic matrix group; pro-algebraic group | hàm tử điểm; nhóm ma trận đại số; nhóm đại số xạ ảnh (pro-algebraic) |
 | length of an object; subquotient; symmetric power; exterior power | độ dài của một vật; thương con; lũy thừa đối xứng; lũy thừa ngoài |
 | fusion category; modular category; quantum group; knot | phạm trù hợp nhất; phạm trù modula; nhóm lượng tử; nút |
+| mates (under an adjunction); transpose | cặp đôi; chuyển vị |
+| coboundary; normalized cocycle; transport of structure | đối bờ; đối chu trình chuẩn hóa; chuyển cấu trúc |
+| graded vector space; degree; carry (of an addition) | không gian vectơ phân bậc; bậc; số nhớ |
+| skeleton; skeletal category; opposite category | khung; phạm trù khung; phạm trù đối |
+| quasi-inverse of an equivalence | tựa nghịch đảo; F6 also has tương đương nghịch đảo |
+| route in a diagram; point, edge, face of a graph | đường đi; đỉnh, cạnh, mặt |
+| word; letter; plain word; empty word; mixed word; expansion | từ; chữ; dãy chữ; dãy rỗng; từ hỗn hợp; khai triển. Do not write từ (from) before từ (word): bắt đầu ở từ ... và kết thúc ở từ ... |
+| formal expression; formal morphism; measure of a word; step | biểu thức hình thức; cấu xạ hình thức; độ đo của một từ; bước |
+| module endofunctor; structure map; value at the unit | tự hàm tử môđun; ánh xạ cấu trúc; giá trị tại vật đơn vị |
+| standard map; iterated structure map; exchange map | ánh xạ tiêu chuẩn; ánh xạ cấu trúc lặp; ánh xạ đổi chỗ |
+| normalization (a method of proof); proof assistant; tactic | chuẩn hóa; trợ lý chứng minh; chiến thuật |
 
 Chapter titles: 1 Phạm trù monoidal từ không gian vectơ, tập hợp và hàm tử; 2 Định lý nhất quán của Mac Lane; 3 Biểu đồ dây và vì sao chúng đúng; 4 Vị nhóm, môđun và đại số Hopf trong một phạm trù monoidal; 5 Phạm trù monoidal bện, phạm trù monoidal đối xứng và nhóm bện; 6 Phạm trù đóng, cứng và pivotal; 7 Phạm trù làm giàu; 8 Mút, đối mút, profunctor và tích chập Day; 9 Phạm trù biểu diễn của nhóm và đại số Hopf; 10 Phép dựng lại Tannaka cho nhóm hữu hạn; 11 Phạm trù Tannaka và phép dựng lại các lược đồ nhóm afin; 12 Định lý Deligne về phạm trù tensor trong đặc số không.
 

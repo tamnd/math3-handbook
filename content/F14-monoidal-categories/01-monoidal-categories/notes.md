@@ -12,7 +12,7 @@ The equation @eq:mnct-cocycle is older than monoidal categories. Eilenberg and M
 
 ## Where it goes
 
-Chapter 2 proves that each diagram of the maps $\alpha$, $\lambda$ and $\rho$ commutes, and that each monoidal category is equivalent to a strict one. Chapter 3 draws the morphisms as pictures. In Chapter 5 we ask which graded spaces with a cocycle have a braiding. Chapter 10 recovers a group from the category $\operatorname{Rep}_K(G)$ together with its forgetful functor to $\mathsf{Vect}_K$.
+Chapter 2 proves that each formal diagram of the maps $\alpha$, $\lambda$ and $\rho$ commutes, and that each monoidal category is equivalent to a strict one. Chapter 3 draws the morphisms as pictures. In Chapter 5 we ask which graded spaces with a cocycle have a braiding. Chapter 10 recovers a group from the category $\operatorname{Rep}_K(G)$ together with its forgetful functor to $\mathsf{Vect}_K$.
 
 A10 has a chapter on the cohomology of groups, and it computes these groups for cyclic groups in all degrees. In degree $3$ the result agrees with @exr:mnct-cyclic-classes.
 
