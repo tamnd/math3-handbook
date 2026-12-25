@@ -1,7 +1,7 @@
 ---
 title: "Dạng nửa song tuyến"
 source: content/N12-spectral-theory/06-quadratic-forms/02-qfrm-forms.md
-source_hash: "1bdbfc28"
+source_hash: "21732528"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Các giá trị $q(u_n)$ khi $u_n \to u$ trong $L^2$, và $q(u)$. (a) Dạng đ�
 :::
 
 ::: example ex:qfrm-point-form (Một dạng đóng hóa được trong không gian này mà không đóng hóa được trong không gian khác)
-Các phần tử của $H^1(\mathbb{R})$ là liên tục. Theo @thm:tdis-sobolev-embedding với $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ với $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, đối với chuẩn $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ của N8. Chuẩn của dạng $\lVert u' \rVert^2 + \lVert u \rVert^2$ là $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$. Với nó, cùng lập luận cho hằng số $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, và hằng số này là tốt nhất, với đẳng thức xảy ra tại $e^{-|x|}$. Đặt $p(u) = |u(0)|^2$.
+Các phần tử của $H^1(\mathbb{R})$ là liên tục. Theo @thm:tdis-sobolev-embedding với $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ với $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, đối với chuẩn $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ của N8. Bình phương của chuẩn của dạng, $\lVert u' \rVert^2 + \lVert u \rVert^2$, là $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$. Với nó, cùng lập luận cho hằng số $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, và hằng số này là tốt nhất, với đẳng thức xảy ra tại $e^{-|x|}$. Đặt $p(u) = |u(0)|^2$.
 
 Trong $L^2(\mathbb{R})$ với $Q(p) = H^1(\mathbb{R})$, $p$ không đóng hóa được: $u_n = e^{-n^2 x^2}$ có $\lVert u_n \rVert^2 = \sqrt{\pi/2} / n \to 0$ và $p(u_n - u_k) = 0$, nhưng $p(u_n) = 1$, nên @eq:qfrm-closable không đúng. Trong không gian Hilbert $H^1(\mathbb{R})$, $p(u) \le \pi \lVert u \rVert_{H^1}^2$, nên $p$ đóng.
 :::

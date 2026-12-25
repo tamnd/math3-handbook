@@ -14,7 +14,7 @@ $$ \sigma_{n-1}\big( \{ \xi \in S^{n-1} : \langle \xi, u \rangle \ge \varepsilon
 The measure of a set $A \subseteq S^{n-1}$ is the share of the unit ball that the cone over $A$ takes. @fig:cms-cap shows that this cone fits into a ball with a smaller radius. In high dimension this ball has a much smaller volume.
 
 ::: figure fig:cms-cap {fig=p8-cms-cap width=0.62}
-The cap $\langle \xi, u \rangle \ge \varepsilon$ for $\varepsilon = 0.45$ (thick) and the cone over it (shaded). The arrow is $u$. The gray chord joins the two ends of the cap. The cone is in the ball with the centre $\varepsilon u$ and the radius $\sqrt{1 - \varepsilon^2} = 0.893$ (dashed), which passes through these ends.
+The cap $\langle \xi, u \rangle \ge \varepsilon$ for $\varepsilon = 0.45$ (thick) and the cone over it (shaded). The arrow is $u$. The gray chord joins the two ends of the cap. The cone is in the ball with the centre $\varepsilon u$ and the radius $\sqrt{1 - \varepsilon^2} = 0.893$, whose boundary (dashed) passes through these ends.
 :::
 
 ::: proof
