@@ -1,7 +1,7 @@
 ---
 title: "Xấp xỉ Diophantus theo độ đo và định lý Duffin-Schaeffer"
 source: content/T8-diophantine-approximation/11-metric-approximation/index.md
-source_hash: ""
+source_hash: "d5942de2"
 translator: agent
 reviewed_by: ""
 ---

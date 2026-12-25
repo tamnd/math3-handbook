@@ -1,7 +1,7 @@
 ---
 title: "Cá cược về một số ngẫu nhiên"
 source: content/T8-diophantine-approximation/11-metric-approximation/01-dmet-opening.md
-source_hash: ""
+source_hash: "c5a0da64"
 translator: agent
 reviewed_by: ""
 ---

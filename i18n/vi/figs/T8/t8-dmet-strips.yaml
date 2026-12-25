@@ -1,0 +1,4 @@
+# Labels and alt text of figs/T8/t8-dmet-strips.py in Vietnamese.
+'\text{both}': '\text{cả hai}'
+alt:
+  t8-dmet-strips: "Ba hình vuông. Trong hình thứ nhất, các dải đi xuống về bên phải phủ một phần tư diện tích. Trong hình thứ hai, các dải dốc hơn đi lên về bên phải phủ một phần tư. Hình thứ ba cho thấy đường viền của cả hai loại dải và, tô tối, các hình chữ nhật nhỏ ở chỗ chúng cắt nhau, chiếm một phần mười sáu diện tích."

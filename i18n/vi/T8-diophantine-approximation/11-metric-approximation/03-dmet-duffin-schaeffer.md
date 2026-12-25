@@ -1,7 +1,7 @@
 ---
 title: "Phần chồng nhau theo trung bình"
 source: content/T8-diophantine-approximation/11-metric-approximation/03-dmet-duffin-schaeffer.md
-source_hash: ""
+source_hash: "da413a0a"
 translator: agent
 reviewed_by: ""
 ---

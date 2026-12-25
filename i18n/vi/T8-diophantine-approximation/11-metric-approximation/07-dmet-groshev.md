@@ -1,7 +1,7 @@
 ---
 title: "Hệ các dạng tuyến tính"
 source: content/T8-diophantine-approximation/11-metric-approximation/07-dmet-groshev.md
-source_hash: ""
+source_hash: "8a7d5a02"
 translator: agent
 reviewed_by: ""
 ---

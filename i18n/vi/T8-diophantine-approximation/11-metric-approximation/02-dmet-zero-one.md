@@ -1,7 +1,7 @@
 ---
 title: "Không hoặc một"
 source: content/T8-diophantine-approximation/11-metric-approximation/02-dmet-zero-one.md
-source_hash: ""
+source_hash: "914b090a"
 translator: agent
 reviewed_by: ""
 ---

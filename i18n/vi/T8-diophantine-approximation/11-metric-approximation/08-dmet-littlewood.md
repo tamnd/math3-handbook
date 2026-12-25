@@ -1,7 +1,7 @@
 ---
 title: "Các câu hỏi về tích"
 source: content/T8-diophantine-approximation/11-metric-approximation/08-dmet-littlewood.md
-source_hash: ""
+source_hash: "d4a2f30e"
 translator: agent
 reviewed_by: ""
 ---

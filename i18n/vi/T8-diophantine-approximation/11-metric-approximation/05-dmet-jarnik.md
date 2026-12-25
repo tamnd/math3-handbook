@@ -1,7 +1,7 @@
 ---
 title: "Số chiều chính xác"
 source: content/T8-diophantine-approximation/11-metric-approximation/05-dmet-jarnik.md
-source_hash: ""
+source_hash: "43137996"
 translator: agent
 reviewed_by: ""
 ---

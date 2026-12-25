@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T8-diophantine-approximation/11-metric-approximation/notes.md
-source_hash: ""
+source_hash: "83d4d21f"
 translator: agent
 reviewed_by: ""
 ---

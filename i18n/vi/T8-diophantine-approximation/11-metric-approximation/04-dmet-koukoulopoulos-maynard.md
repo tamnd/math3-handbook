@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết năm 1941 và chứng minh của nó"
 source: content/T8-diophantine-approximation/11-metric-approximation/04-dmet-koukoulopoulos-maynard.md
-source_hash: ""
+source_hash: "b280fac6"
 translator: agent
 reviewed_by: ""
 ---

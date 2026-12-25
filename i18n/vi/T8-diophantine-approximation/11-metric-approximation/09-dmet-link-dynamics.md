@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: các chữ số và các quỹ đạo"
 source: content/T8-diophantine-approximation/11-metric-approximation/09-dmet-link-dynamics.md
-source_hash: ""
+source_hash: "bafccb55"
 translator: agent
 reviewed_by: ""
 ---

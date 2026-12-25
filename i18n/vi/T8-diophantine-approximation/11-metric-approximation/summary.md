@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T8-diophantine-approximation/11-metric-approximation/summary.md
-source_hash: ""
+source_hash: "fd21fa23"
 translator: agent
 reviewed_by: ""
 ---

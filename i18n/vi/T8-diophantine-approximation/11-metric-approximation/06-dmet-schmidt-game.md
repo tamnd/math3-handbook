@@ -1,7 +1,7 @@
 ---
 title: "Một trò chơi với các khoảng"
 source: content/T8-diophantine-approximation/11-metric-approximation/06-dmet-schmidt-game.md
-source_hash: ""
+source_hash: "3ddd9cf2"
 translator: agent
 reviewed_by: ""
 ---
