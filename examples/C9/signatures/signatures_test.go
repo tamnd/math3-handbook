@@ -296,3 +296,43 @@ func TestBlsRogueKey(t *testing.T) {
 		t.Fatal("the rogue key does not pass")
 	}
 }
+
+// The numbers of the exercises of the chapter.
+func TestExerciseNumbers(t *testing.T) {
+	gr := Running
+	// Two runs with one commitment give x = 123.
+	if got := gr.Extract(big.NewInt(5), big.NewInt(692), big.NewInt(9), big.NewInt(165)); got.Int64() != 123 {
+		t.Fatalf("extracted %v, want 123", got)
+	}
+	// The nonces k1 = 77 and k2 = 2 k1 + 1 = 155 with the challenges 5 and 9.
+	x := big.NewInt(123)
+	s1 := gr.Answer(x, big.NewInt(77), big.NewInt(5))
+	s2 := gr.Answer(x, big.NewInt(155), big.NewInt(9))
+	if s1.Int64() != 692 || s2.Int64() != 243 || gr.Commit(big.NewInt(155)).Int64() != 494 {
+		t.Fatalf("linear nonces: s1 = %v, s2 = %v", s1, s2)
+	}
+	// The repeated ECDSA nonce: (h1 - h2)/(s1 - s2) mod 1021 is Extract with
+	// the roles of the hashes and the answers exchanged.
+	n := big.NewInt(1021)
+	mod := Group{P: n, Q: n, G: big.NewInt(1)}
+	k := mod.Extract(big.NewInt(32), big.NewInt(100), big.NewInt(505), big.NewInt(200))
+	d := new(big.Int).Mul(big.NewInt(32), k)
+	d.Sub(d, big.NewInt(100))
+	d.Mul(d, new(big.Int).ModInverse(big.NewInt(252), n))
+	d.Mod(d, n)
+	if k.Int64() != 678 || d.Int64() != 345 {
+		t.Fatalf("ECDSA: k = %v, d = %v; want 678, 345", k, d)
+	}
+	// The rogue key of the exercise: pk_A = 3 P0, t = 5, pk_E = 2 P0, and the
+	// forged aggregate on "buy" is 5 H(buy) = 35 P0 = P0.
+	pkA := BlsPublic(3)
+	pkE := BAdd(BMul(5, P0), BMul(blsN-1, pkA))
+	m := []byte("buy")
+	forged := BMul(5, BlsHash(m))
+	if !samePoint(pkE, pt(48, 155)) || !samePoint(forged, P0) {
+		t.Fatal("rogue key numbers")
+	}
+	if !BlsAggregateVerify([]BPoint{pkA, pkE}, [][]byte{m, m}, forged) {
+		t.Fatal("the rogue key does not pass")
+	}
+}
