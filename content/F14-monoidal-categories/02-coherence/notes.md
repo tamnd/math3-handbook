@@ -22,4 +22,4 @@ The tactics are `monoidal`, `monoidal_nf` and `monoidal_coherence`. The monoidal
 
 ## Other books
 
-[@maclane1998, Chapter VII] has the proof by rewriting and Isbell's example. [@etingof2015, Chapter 2] deduces the coherence theorem from strictification with a picture of a prism. The same chapter has a strict model of graded spaces with a cocycle that uses a larger group.
+[@maclane1998, Chapter VII] has the proof by rewriting and Isbell's example. [@etingof2015, Chapter 2] deduces the coherence theorem from strictification with a picture of a prism. The same chapter has a strict category, built with a larger group, for the spaces of dimension $1$ with a degree and a cocycle.

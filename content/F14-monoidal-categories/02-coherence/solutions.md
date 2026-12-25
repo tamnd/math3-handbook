@@ -94,7 +94,7 @@ These are the two routes, with $3$ and $2$ steps, and no other step exists. This
 :::
 
 ::: solution exr:mlch-invertible
-1. In a skeletal category isomorphic objects are equal. So $A$ is invertible exactly if there is a $B$ with $A \otimes B = I = B \otimes A$. If $A$ and $A'$ are invertible with $B$ and $B'$, then $(A \otimes A') \otimes (B' \otimes B) = I$, and the same holds in the other order. The product is associative and $I$ is a unit, since the category is strict. So we have a group.
+1. In a skeletal category isomorphic objects are equal. So $A$ is invertible exactly if there is a $B$ with $A \otimes B = I = B \otimes A$. If $A$ and $A'$ are invertible with $B$ and $B'$, then $(A \otimes A') \otimes (B' \otimes B) = I$, and the same holds in the other order. The product is associative and $I$ is a unit, since the category is strict. The inverse of $A$ is $B$. So we have a group.
 2. The proof of @prop:mlch-skeletal works with small changes. Put $D_a = F(K_a)$ and let $\beta(a, b)$ be the scalar of the automorphism $F(m_{a, b}) \circ \varphi$ of $D_a \otimes D_b = D_{ab}$. Scalars pass through the product by the same argument. The equation for $\beta$ becomes
 $$ \beta(a, bc) \, \beta(b, c) = \omega(a, b, c) \, \beta(ab, c) \, \beta(a, b) , $$
 so $\omega$ is the coboundary of $\beta$. We did not use the characteristic of $K$ or that $G$ is commutative.

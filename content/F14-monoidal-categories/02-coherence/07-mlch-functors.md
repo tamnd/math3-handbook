@@ -9,7 +9,7 @@ Let $F$ be a monoidal functor and $X$, $Y$, $Z$ three objects. How many maps fro
 We work with a lax monoidal functor $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$. Let $X_s$ be objects of $\mathcal{C}$ for $s \in S$, and let $F X$ be the family of the objects $F(X_s)$ of $\mathcal{D}$. For a word $v$ we have the object $v(X)$ of $\mathcal{C}$ and the object $v(F X)$ of $\mathcal{D}$. For $v = (a \otimes b) \otimes I$ these are $(X_a \otimes X_b) \otimes I$ and $(F(X_a) \otimes F(X_b)) \otimes I$. The *standard map* $\varphi_v \colon v(FX) \to F(v(X))$ is defined by recursion, as in the proof of @thm:mlch-coherence:
 $$ \varphi_s = 1 , \qquad \varphi_I = \varphi_0 , \qquad \varphi_{v \otimes w} = \varphi_{v(X), w(X)} \circ (\varphi_v \otimes \varphi_w) . $$ {#eq:mlch-standard-map}
 
-Which other maps can one build? Consider objects of $\mathcal{D}$ such as $F(X \otimes Y) \otimes (F(Z) \otimes I)$. Such an object is given by a word $u$ and one word $w_t$ for each letter $t$ of $u$: we put $F(w_t(X))$ in the place of $t$. We call this a *mixed word* $P$. If we take $w_t(FX)$ in the place of $F(w_t(X))$, we get a word in the letters $S$ without $F$, the *expansion* $P^\circ$ of $P$. In the example $P = F(X \otimes Y) \otimes (F(Z) \otimes I)$ it is $(x \otimes y) \otimes (z \otimes I)$. A *step* $P \to Q$ is one of the following maps, tensored with identities:
+Which other maps can one build? Consider objects of $\mathcal{D}$ such as $F(X \otimes Y) \otimes (F(Z) \otimes I)$. Such an object is given by a word $u$, whose letters are all different, and one word $w_t$ for each letter $t$ of $u$: we put $F(w_t(X))$ in the place of $t$. We call this a *mixed word* $P$. If we take $w_t(FX)$ in the place of $F(w_t(X))$, we get a word in the letters $S$ without $F$, the *expansion* $P^\circ$ of $P$. In the example $P = F(X \otimes Y) \otimes (F(Z) \otimes I)$ it is $(x \otimes y) \otimes (z \otimes I)$. A *step* $P \to Q$ is one of the following maps, tensored with identities:
 
 - a map $\alpha$, $\lambda$ or $\rho$ of $\mathcal{D}$, or an inverse;
 - a map $F(g(X))$ inside one factor, where $g$ is a formal morphism;
@@ -71,7 +71,7 @@ So $G(f) \otimes' G(g) = G(f \otimes' g)$, and $G$ is a strict monoidal functor.
 *The square.* On objects $G(E(X)) = (F(X)) = E'(F(X))$. For a sequence with one entry the standard map is the identity, so $G(E(f)) = F(f) = E'(F(f))$. By @prop:mnct-compose the structure of $G \circ E$ is $G$ applied to the identity of $X \otimes Y$, as a morphism $(X, Y) \to (X \otimes Y)$. This is $1^{-1} \circ F(1) \circ \varphi_{X, Y} = \varphi_{X, Y}$. The structure of $E' \circ F$ is $\varphi_{X, Y}$ too. For the unit both are $\varphi_0$.
 :::
 
-The square commutes on the nose. The price is a large category: the list $(X, Y)$ is isomorphic to the list $(X \otimes Y)$ but not equal to it.
+The two ways round the square are equal, and not only isomorphic. The price is a large category: the sequence $(X, Y)$ is isomorphic to the sequence $(X \otimes Y)$ but not equal to it.
 
 ::: check chk:mlch-functors
 1. Let $F$ be lax. Write the two composites of steps from $F(X) \otimes F(Y)$ to $F(X \otimes Y)$, one with $\varphi$ only and one that inserts a unit between the factors.

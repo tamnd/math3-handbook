@@ -56,7 +56,7 @@ Let $G$ be a group and $\omega$ a normalized 3-cocycle of $G$ with values in $K^
 3. Let $\omega = 1$. Find a strict skeletal monoidal category that is monoidally equivalent to the category of the graded spaces $V$ with $V \cong K_a$ for some $a \in G$.
 :::
 
-::: exercise exr:mlch-left-module {level=2}
+::: exercise exr:mlch-left-module {level=3}
 A left-module endofunctor of $\mathcal{C}$ has natural isomorphisms $\gamma_{X, Y} \colon X \otimes F(Y) \to F(X \otimes Y)$.
 
 1. Let $M$ be a monoid. Find all maps $f \colon M \to M$ with $f(xy) = x f(y)$, and their composition.
