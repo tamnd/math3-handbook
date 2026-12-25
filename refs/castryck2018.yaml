@@ -1,0 +1,12 @@
+key: castryck2018
+type: inproceedings
+authors: [Wouter Castryck, Tanja Lange, Chloe Martindale, Lorenz Panny, Joost Renes]
+title: "CSIDH: an efficient post-quantum commutative group action"
+booktitle: Advances in Cryptology, ASIACRYPT 2018
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2018
+pages: 395-427
+doi: 10.1007/978-3-030-03332-3_15
+open: true
+note: A key exchange from the action of the class group of an order on supersingular curves over F_p.

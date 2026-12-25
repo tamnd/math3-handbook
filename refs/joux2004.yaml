@@ -1,0 +1,12 @@
+key: joux2004
+type: article
+authors: [Antoine Joux]
+title: "A one round protocol for tripartite Diffie-Hellman"
+journal: Journal of Cryptology
+volume: 17
+number: 4
+year: 2004
+pages: 263-276
+doi: 10.1007/s00145-004-0312-y
+open: false
+note: Three parties agree on one key in one round with a pairing on a curve. The journal version of a paper at ANTS 2000.

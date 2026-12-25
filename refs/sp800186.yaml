@@ -1,0 +1,10 @@
+key: sp800186
+type: report
+authors: [Lily Chen, Dustin Moody, Andrew Regenscheid, Angela Robinson, Karen Randall]
+title: "Recommendations for Discrete Logarithm-based Cryptography: Elliptic Curve Domain Parameters"
+series: NIST Special Publication 800-186
+publisher: National Institute of Standards and Technology
+year: 2023
+doi: 10.6028/NIST.SP.800-186
+open: true
+note: Gives the parameters of P-256, Curve25519 and Edwards25519 with their twists and the maps between Montgomery and Edwards forms. Appendix H.2 allows secp256k1 for blockchain uses.

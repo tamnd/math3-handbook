@@ -1,0 +1,12 @@
+key: bonehfranklin2003
+type: article
+authors: [Dan Boneh, Matthew Franklin]
+title: "Identity-based encryption from the Weil pairing"
+journal: SIAM Journal on Computing
+volume: 32
+number: 3
+year: 2003
+pages: 586-615
+doi: 10.1137/S0097539701398521
+open: false
+note: The first practical identity-based encryption, with proofs in the random oracle model from the bilinear Diffie-Hellman problem.
