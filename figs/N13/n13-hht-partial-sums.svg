@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.03pt" height="170.93pt" viewBox="0 0 360.03 170.93">
 <!-- figure n13-hht-partial-sums from figs/N13/n13-hht-partial-sums.py, function partial_sums; fig:hht-partial-sums -->
-<metadata id="m3-figure">{"name": "n13-hht-partial-sums", "source": "figs/N13/n13-hht-partial-sums.py", "function": "partial_sums", "labels": ["fig:hht-partial-sums"], "sha256": "51fc102381a5bd4dc3478053741593415d334b0178c4d6989bf47ae7b2a169ac", "alt": "Two panels. Left: the curve |x|^(-1/2) with a pole at 0 over (-1/2, 1/2), and two partial sums that wave about it and have finite peaks at 0, a low one for N = 4 and a higher one for N = 16. Right: dots for the distance in the norm of L^(3/2) against N = 1, 2, 4, ..., 64 on a logarithmic scale; they decrease slowly."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hht-partial-sums", "source": "figs/N13/n13-hht-partial-sums.py", "function": "partial_sums", "labels": ["fig:hht-partial-sums"], "sha256": "7d2219d9be2abfba3ae2503c959806f4d7d181bbe6f56e0af17066c8d1b0e80e", "alt": "Two panels. Left: the curve |x|^(-1/2) with a pole at 0 over (-1/2, 1/2), and two partial sums that wave about it and have finite peaks at 0, a low one for N = 4 and a higher one for N = 16. Right: dots for the distance in the norm of L^(3/2) against N = 1, 2, 4, ..., 64 on a logarithmic scale; they decrease slowly and from N = 16 on lie on a dashed falling curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

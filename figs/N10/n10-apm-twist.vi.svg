@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="119.39pt" viewBox="0 0 376.34 119.39">
 <!-- figure n10-apm-twist from figs/N10/n10-apm-twist.py, function twist; fig:apm-twist -->
-<metadata id="m3-figure">{"name": "n10-apm-twist", "source": "figs/N10/n10-apm-twist.py", "function": "twist", "labels": ["fig:apm-twist"], "sha256": "eb646369941abe2bacec2c1db23cb5fc291ffc0de7d56ecfaacc956526fcc16b", "alt": "Two panels of the (theta, r) plane. (a) Grey horizontal lines; a vertical ink segment V at theta = 1 and two accent segments TV and T^2V that lean to the right, the second more. (b) The same segment V and its images, now curved, still rising from left to right, so that each crosses each vertical line once."}</metadata>
+<metadata id="m3-figure">{"name": "n10-apm-twist", "source": "figs/N10/n10-apm-twist.py", "function": "twist", "labels": ["fig:apm-twist"], "sha256": "6026b91485cab108ded9986150984a64e21b452671b4be0ac0b695bcefa38d5f", "alt": "Two panels of the (theta, r) plane. (a) Grey horizontal lines; a vertical ink segment V at theta = 1 and two accent segments TV and T^2V that lean to the right, the second more. (b) The same segment V and its images, the first still a straight segment and the second bent, both still rising from left to right, so that each crosses each vertical line once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

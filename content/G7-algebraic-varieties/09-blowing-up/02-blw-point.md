@@ -23,7 +23,7 @@ The curve $E$ is the line $x = 0$ in the first chart and the line $y = 0$ in the
 The plane and the two charts of its blow-up. The curve $E$ is the vertical thick line in the first chart and the horizontal one in the second. The other thick line is $y = 2x$ in each picture. Lines through the origin of the plane become parallel lines, which meet $E$ in different points. The first chart misses the line $x = 0$, and the second one misses the line $y = 0$.
 :::
 
-::: proposition prop:blw-plane (The blow-up of the plane)
+::: proposition prop:blw-plane (The blow-up of the plane) {lean="none: this library has only the bijection of points outside the origin, not the isomorphism, the smoothness and the closure"}
 1. $B$ is a smooth irreducible surface.
 2. $\sigma$ is surjective, and it restricts to an isomorphism $B \setminus E \to \mathbb{A}^2 \setminus \{ 0 \}$.
 3. $E$ is isomorphic to $\mathbb{P}^1$, and $B$ is the closure of $B \setminus E$ in $\mathbb{A}^2 \times \mathbb{P}^1$.
@@ -31,9 +31,6 @@ The plane and the two charts of its blow-up. The curve $E$ is the vertical thick
 
 ::: proof
 The two charts are isomorphic to $\mathbb{A}^2$, so $B$ is smooth of dimension $2$. They are irreducible open sets with common points, and so their union $B$ is irreducible. If $(x, y) \ne 0$, then $[x : y]$ is the only $[u : v]$ with $xv = yu$. The inverse of $\sigma$ on $\mathbb{A}^2 \setminus \{ 0 \}$ is the morphism $q \mapsto (q, [x(q) : y(q)])$. This gives part 2, since $\sigma(E) = \{ 0 \}$. A nonempty open subset of the irreducible space $B$ is dense in it, and $B$ is closed.
-:::
-
-::: lean prop:blw-plane
 :::
 
 Over $\mathbb{R}$ we can draw $B$. Turn a line about the origin of a horizontal plane, and lift it at the same time. The lines sweep out a twisted surface (@fig:blw-surface). After a half turn the line is the same again, so the top edge and the bottom edge of the picture must be glued. Near $E$ we get a Möbius band.

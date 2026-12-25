@@ -1,7 +1,7 @@
 ---
 title: "Phân hoạch sinh"
 source: content/N16-ergodic-theory/08-entropy/04-kse-generators.md
-source_hash: "5ab1d044"
+source_hash: "49b81b90"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ I(\xi_0^{n-1})(x) = -\log \pi_{x_0} - \sum_{j=0}^{n-2} \log P_{x_j x_{j+1}} .
 Cặp $(x_j, x_{j+1})$ có phân phối $\pi_i P_{ij}$. Tích phân là $H(\xi_0^{n-1}) = H(\pi) + (n - 1) h$.
 :::
 
-Vậy tốc độ này là trung bình của các entropy của các hàng của $P$, với các trọng số $\pi_i$. Với ma trận của @ex:kse-rate, nó là $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, tức $0.5575$ bit. Các ký hiệu độc lập có cùng các tần suất $(\frac56, \frac16)$ sẽ cho $0.6500$ bit. Trí nhớ một bước làm mất $0.0925$ bit trên mỗi ký hiệu.
+Vậy tốc độ này là trung bình của các entropy của các hàng của $P$, với các trọng số $\pi_i$. Với ma trận của @ex:kse-rate, nó là $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, tức $0.5575$ bit. Các ký hiệu độc lập có cùng các tần suất $(\frac56, \frac16)$ sẽ cho $0.6500$ bit. Trí nhớ một bước làm entropy giảm $0.0925$ bit trên mỗi ký hiệu.
 
 ::: example ex:kse-rotation (Các phép quay có entropy bằng không)
 Cho $R_\alpha x = x + \alpha$ trên đường tròn, với độ đo $m$. Hãy lấy phân hoạch $\xi = \{ [0, 1 - \alpha), [1 - \alpha, 1) \}$ với $0 < \alpha < 1$. Các đầu mút của nó là $0$ và $-\alpha$ theo modulo $1$. Vậy các đầu mút của các ô của $\xi_0^{n-1}$ là các điểm $0, -\alpha, -2\alpha, \dots, -n\alpha$.

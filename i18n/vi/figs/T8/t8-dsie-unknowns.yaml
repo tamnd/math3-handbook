@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsie-unknowns.py in Vietnamese.
+alt:
+  t8-dsie-unknowns: "Một bảng có 6 hàng và 8 cột. Các cột là g_0 đến g_3 và h_0 đến h_3, các hàng là các tọa độ tại 1, alpha và alpha bình phương với j = 0 và với j = 1. Các phần tử khác không là những số nguyên nhỏ từ -6 đến 3. Các ô trống là số không."

@@ -13,6 +13,9 @@ The integrable Hamiltonian function $H_0(I)$ satisfies the **Kolmogorov nondegen
 $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{for all } I \in D . $$ {#eq:kam-nondegenerate}
 :::
 
+::: lean def:kam-nondegenerate
+:::
+
 The matrix is the derivative of the frequency map $\nu = \partial H_0/\partial I$. So by @thm:inverse-function the map is a local diffeomorphism, and near each frequency vector there are Diophantine ones that belong to some torus.
 
 ::: theorem thm:kam-kam (KAM theorem) {lean="none: the book quotes the theorem without a proof, and Mathlib does not have it"}

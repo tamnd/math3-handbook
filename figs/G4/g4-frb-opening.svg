@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.89pt" height="151.4pt" viewBox="0 0 376.89 151.4">
 <!-- figure g4-frb-opening from figs/G4/g4-frb-opening.py, function opening; fig:frb-opening -->
-<metadata id="m3-figure">{"name": "g4-frb-opening", "source": "figs/G4/g4-frb-opening.py", "function": "opening", "labels": ["fig:frb-opening"], "sha256": "dbad3214a6857af787bafb53898bbc17b4e0291c42c6709457bde8262122fe05", "alt": "Two panels of small square tiles at the points of a grid in space. On the left, every tile is horizontal, and the tiles at each height lie in a faint horizontal sheet. On the right, the tiles tilt about lines parallel to the y-axis, more steeply as y grows, and no sheet fits them."}</metadata>
+<metadata id="m3-figure">{"name": "g4-frb-opening", "source": "figs/G4/g4-frb-opening.py", "function": "opening", "labels": ["fig:frb-opening"], "sha256": "660d9a20d02c3141c576900c9143e5a17a3154307170621975a1324b0d0a14f9", "alt": "Two panels of small square tiles at the points of a grid in space. On the left, every tile is horizontal, and the tiles at each height lie in a faint horizontal sheet. On the right, the tiles are flat in the middle row, y = 0, and tilt about lines parallel to the y-axis in the rows on both sides, in opposite directions, and no sheet fits them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

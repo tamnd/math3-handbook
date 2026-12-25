@@ -96,7 +96,7 @@ def henon_square(a, b):
         b.path(vstrip(s), color="series2", width=style.VECTOR, closed=True)
     for p in PERIODIC:
         b.point(p, r=0.45)
-    b.label((0, R), "F(Q) \\cap Q", pos="above", size="scriptsize")
-    b.label((R, 0), "F^{-1}(Q) \\cap Q", pos=0, size="scriptsize")
+    b.label((0, R), "F^{-1}(Q) \\cap Q", pos="above", size="scriptsize", color="series2")
+    b.label((R, 0), "F(Q) \\cap Q", pos=0, size="scriptsize", color="series1")
     a.caption = "$Q$ and $F(Q)$"
     b.caption = "the strips and $F^8(z) = z$"

@@ -32,9 +32,10 @@ for imgs in IMG:
     for th, _ in imgs[1:]:
         assert np.all(np.diff(th) > 0)
 
-ALT = ("Two panels of the (theta, r) plane. (a) Grey horizontal lines; a vertical ink segment V at theta = 1 and "
-       "two accent segments TV and T^2V that lean to the right, the second more. (b) The same segment V and its "
-       "images, now curved, still rising from left to right, so that each crosses each vertical line once.")
+ALT = ("Two panels of the (theta, r) plane. (a) Grey horizontal lines; a vertical ink segment V at theta = 1 and two "
+       "accent segments TV and T^2V that lean to the right, the second more. (b) The same segment V and its images, "
+       "the first still a straight segment and the second bent, both still rising from left to right, so that each "
+       "crosses each vertical line once.")
 
 
 def draw(c, imgs, lines):

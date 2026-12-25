@@ -1,0 +1,11 @@
+key: bellare1997
+type: inproceedings
+authors: [Mihir Bellare, Anand Desai, Eron Jokipii, Phillip Rogaway]
+title: A concrete security treatment of symmetric encryption
+booktitle: 38th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 1997
+pages: 394-403
+doi: 10.1109/SFCS.1997.646128
+open: false
+note: Defines security under chosen plaintexts with exact bounds, compares the definitions, and proves the security of counter mode and cipher block chaining.

@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-spcx-maze.py in Vietnamese.
+alt:
+  d14-spcx-maze: "Cùng một mê cung được vẽ hai lần, với 12 nhân 8 phòng vuông, phòng s ở góc trên bên trái và phòng t ở góc dưới bên phải. Trong hình bên trái, một phép tìm kiếm đã đánh dấu 60 phòng, và mỗi phòng đã đánh dấu có một chấm, trừ phòng s và phòng t, hai phòng này có chữ cái của chúng thay cho chấm. Trong hình bên phải, một đường gồm 24 bước đi từ s tới t qua các cửa mở, và một vòng tròn đánh dấu phòng đạt tới sau 12 bước."

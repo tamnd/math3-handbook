@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với các hệ tập"
 source: content/D7-extremal-combinatorics/06-set-systems/09-sset-computing.md
-source_hash: "1c158849"
+source_hash: "33b99858"
 translator: agent
 reviewed_by: ""
 ---

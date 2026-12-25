@@ -64,7 +64,7 @@ def holonomy(ax):
     m = len(s.items)
     s.surface(grid(tri, 0, 1, 0, 1, 12, 12), color="accent", edge="accent", width=0.02, k=(0.6, 0.85))
     s.items[m:] = [(d + 0.08, kind, data) for d, kind, data in s.items[m:]]
-    s.curve([1.006 * p for p in LOOP[::10]] + [N], bias=0.12, color="ink", width=0.9)
+    s.curve([1.006 * p for p in LOOP[::10]] + [N], bias=0.25, color="ink", width=0.9)
     for k in SHOW:
         p = LOOP[k]
         s.arrow(p, p + L * FIELD[k], bias=0.3, color="ink", width=0.7)
@@ -72,6 +72,6 @@ def holonomy(ax):
     s.arrow(N, N + L * FIELD[-1], bias=0.4, color="accent", width=1.2)
     s.dot(N, r=0.03, bias=0.5)
     s.draw()
-    ax.label(N + L * FIELD[0], r"\mathbf{w}_0", pos="left", size="footnotesize", color="accent")
-    ax.label(N + L * FIELD[-1], r"\mathbf{w}_1", pos="right", size="footnotesize", color="accent")
+    ax.label(N + L * FIELD[0], r"\mathbf{w}_0", pos="left", size="footnotesize", color="accent", halo=True)
+    ax.label(N + L * FIELD[-1], r"\mathbf{w}_1", pos="right", size="footnotesize", color="accent", halo=True)
     ax.label(N, "N", pos="above", size="footnotesize")

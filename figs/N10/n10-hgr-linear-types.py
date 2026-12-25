@@ -88,11 +88,13 @@ for i, zs, n in ORBITS:
         assert inside(P[0]) and sum(inside(p) for p in P) >= 6
 
 ALT = ("Six square panels in two rows, each with the coordinate axes, dashed curves, and one or two orbits drawn as "
-       "accent dots joined by arrows. (a) The curves are flat parabolas through the origin and the arrows run into "
-       "it. (b) The same parabolas with the arrows running out. (c) Hyperbolas round the axes; the arrows come in "
-       "along the horizontal axis and leave along the vertical one. (d) Parabolas, with the arrows hopping between "
-       "the left and right halves while they run in. (e) Hyperbolas, with the arrows hopping between the upper and "
-       "lower halves while they run out. (f) A spiral winding into the origin.")
+       "accent dots joined by arrows. (a) Two half parabolas that are flat at the origin, one going up on the right "
+       "and one going down on the left, and the arrows run along them into the origin. (b) Two half curves of the "
+       "same kind, but much steeper and closer to the vertical axis, with the arrows running out. (c) Hyperbolas "
+       "round the axes; the arrows come in along the horizontal axis and leave along the vertical one. (d) "
+       "Parabolas, with the arrows hopping between the left and right halves while they run in. (e) Hyperbolas, with "
+       "the arrows hopping between the upper and lower halves while they run out. (f) A spiral winding into the "
+       "origin.")
 
 TITLES = ["sink", "source", "saddle", "sink with reflection", "saddle with reflection", "spiral sink"]
 

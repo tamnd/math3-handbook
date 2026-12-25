@@ -1,7 +1,7 @@
 ---
 title: "Tích chập của dãy"
 source: content/C6-signal-processing/01-lti-systems/03-ltis-convolution.md
-source_hash: "4d67edbd"
+source_hash: "e4ea2c4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một giá trị đầu ra viết thành một tổng các tích. Trên: đầu 
 
 ## Các quy tắc
 
-::: proposition prop:ltis-convolution-rules (Các quy tắc của tích chập)
+::: proposition prop:ltis-convolution-rules (Các quy tắc của tích chập) {lean="none: thư viện này chỉ có tính giao hoán của tích chập và việc xung đơn vị không đổi tín hiệu, chưa có bất đẳng thức Young và các quy tắc khác"}
 Cho $1 \le p \le \infty$, $g, h \in \ell^1$ và $x \in \ell^p$.
 
 (a) $h * x$ tồn tại, nằm trong $\ell^p$, và $\lVert h * x \rVert_p \le \lVert h \rVert_1\, \lVert x \rVert_p$ (bất đẳng thức Young).
@@ -47,9 +47,6 @@ Cho $1 \le p \le \infty$, $g, h \in \ell^1$ và $x \in \ell^p$.
 (c) Cả ba tín hiệu có giá trị $\sum_k h[k]\, x[n-1-k]$ tại thời điểm $n$. Công thức cuối suy ra khi lấy $h = \delta$ và áp dụng $\lvert k \rvert$ lần.
 
 (d) Theo (a) với $p = 1$, $g * h \in \ell^1$. Với mỗi $n$, cả hai vế là tổng kép $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$, cộng theo hai thứ tự khác nhau. Tổng các giá trị tuyệt đối không quá $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$. Vậy @thm:fub-fubini cho độ đo đếm cho phép dùng cả hai thứ tự.
-:::
-
-::: lean prop:ltis-convolution-rules
 :::
 
 Phần (a) là @prop:lsp-young-convolution viết cho tổng. Theo (d), hai bộ lọc nối tiếp nhau là một bộ lọc với đáp ứng xung $g * h$, và theo (b) thứ tự của chúng không quan trọng.

@@ -1,7 +1,7 @@
 ---
 title: "Trộn yếu mà không trộn"
 source: content/N16-ergodic-theory/04-mixing/07-wmx-chacon.md
-source_hash: "6ad86b8e"
+source_hash: "cd35346e"
 translator: agent
 reviewed_by: ""
 ---

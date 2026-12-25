@@ -52,12 +52,13 @@ ALT = ("Left: the Mandelbrot set, a dark heart-shaped body with a round bulb on 
 @figure("n10-jul-opening", size=(FULL, 2.5), aspect="equal", alt=ALT)
 def opening(c):
     c.view(X0, 3.45, Y0, Y1)
+    c.segment((-2, 0), (-1.4, 0), color=tint("ink", 0.55), width=0.7)     # the spike, too thin for the grid
     for s in MSET:
-        c.path(s, color=None, closed=True, fill=tint("ink", 0.35))
+        c.path(s, color=None, closed=True, fill=tint("ink", 0.55))
     for k, (p, shapes, (u, v), lab) in enumerate(zip(PARAMS, SMALL, CENTRES, LABELS), 1):
         c.point((p.real, p.imag), color="accent")
-        c.label((p.real, p.imag), str(k), pos="above left" if k != 4 else "below left", size="footnotesize",
-                color="accent")
+        c.label((p.real, p.imag), str(k), pos=("above left", "right", "above left", "below left")[k - 1],
+                gap=8 if k == 2 else 2.2, size="footnotesize", color="accent")
         for s in shapes:
             c.path(s, color=None, closed=True, fill=tint("ink", 0.35))
         c.label((u - S * B, v + S * B), str(k), pos="right", size="footnotesize", color="accent")

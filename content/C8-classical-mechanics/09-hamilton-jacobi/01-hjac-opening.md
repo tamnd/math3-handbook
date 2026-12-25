@@ -17,6 +17,9 @@ Then $S$ is a **generating function of a canonical transformation**. The relatio
 $$ p_i = \frac{\partial S}{\partial q^i}(q, P) , \qquad Q^i = \frac{\partial S}{\partial P_i}(q, P) . $$ {#eq:hjac-generating}
 :::
 
+::: lean def:hjac-generating-function
+:::
+
 The first formula gives $p$ from $q$ and $P$. To find the map, we solve it for $P$, and we put the result into the second formula. In general this is possible only near a point.
 
 ::: proposition prop:hjac-generating (Generating functions and canonical maps)
@@ -24,6 +27,9 @@ The first formula gives $p$ from $q$ and $P$. To find the map, we solve it for $
 $$ p\,dq + Q\,dP = dS . $$ {#eq:hjac-ds}
 2. If $q$ and the values $p = \partial S/\partial q$ determine $P$ for all points of $D$, then $\Phi$ is a canonical map on the whole open set $\{(q, \partial S/\partial q)\}$.
 3. Conversely, let $\Phi(q, p) = (Q, P)$ be canonical near $(q_0, p_0)$, and let the matrix $\partial P/\partial p$ be invertible there. Then $\Phi$ has a generating function $S(q, P)$ near $(q_0, P_0)$. It is unique up to an added constant on a ball.
+:::
+
+::: lean prop:hjac-generating
 :::
 
 You prove this in @exr:hjac-generating. The main step is short. Equation @eq:hjac-ds only repeats @eq:hjac-generating, and $d$ of its left side is $0$, since $d(dS) = 0$. So $\sum_i dp_i \wedge dq^i + \sum_i dQ^i \wedge dP_i = 0$, that is, $\sum_i dq^i \wedge dp_i = \sum_i dQ^i \wedge dP_i$.
@@ -48,6 +54,9 @@ $$ K = H + \frac{\partial S}{\partial t} , $$ {#eq:hjac-k}
 where the right side is taken at $(q, P, t)$ and is then written in $(Q, P, t)$.
 :::
 
+::: lean prop:hjac-time
+:::
+
 You prove this in @exr:hjac-time.
 
 If $S$ does not depend on $t$, then $K$ is $H$ in the new coordinates, as in @prop:cano-fields.
@@ -69,6 +78,9 @@ Let $\Phi(q, p) = (Q, P)$ be canonical near $(q_0, p_0)$. If the matrix in the s
 
 ::: proof
 Take the first line. The determinant of the derivative of $(q, p) \mapsto (q, Q)$ is $\det(\partial Q/\partial p) \ne 0$. So $(q, Q)$ are coordinates near the point (@thm:inverse-function). As $\Phi$ is canonical, the form $p\,dq - P\,dQ$ has the derivative $-\sum dq^i \wedge dp_i + \sum dQ^i \wedge dP_i = 0$. On a ball in the coordinates $(q, Q)$ it is $dS_1$ for a function $S_1$, by @thm:drc-poincare-lemma. The other lines follow in the same way from the closed forms $p\,dq + Q\,dP$, $-q\,dp - P\,dQ$ and $-q\,dp + Q\,dP$. They differ from $p\,dq - P\,dQ$ by $d(QP)$, $-d(qp)$ and $d(QP - qp)$.
+:::
+
+::: lean prop:hjac-types
 :::
 
 - The identity has the types $S_2 = qP$ and $S_3 = -pQ$. It has no function $S_1(q, Q)$, since $Q = q$ and the pair $(q, Q)$ does not give coordinates.

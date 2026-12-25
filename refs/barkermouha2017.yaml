@@ -1,0 +1,10 @@
+key: barkermouha2017
+type: report
+authors: [Elaine Barker, Nicky Mouha]
+title: "Recommendation for the Triple Data Encryption Algorithm (TDEA) Block Cipher"
+series: NIST Special Publication 800-67, Revision 2
+publisher: National Institute of Standards and Technology
+year: 2017
+doi: 10.6028/NIST.SP.800-67r2
+open: true
+note: Specifies triple DES and limits one key bundle to 2^20 blocks of 64 bits. NIST withdrew it on 1 January 2024.

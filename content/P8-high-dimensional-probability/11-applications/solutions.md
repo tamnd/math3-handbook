@@ -73,7 +73,7 @@ By @eq:aps-cone-l1 $D_x$ is the half-plane $h_1 + h_2 \le 0$. The kernel of a $1
 :::
 
 ::: solution exr:aps-dependent
-There is $h \ne 0$ with $Ah = 0$ and at most $2s$ nonzero coordinates. Write $h = p - q$ with $s$-sparse vectors $p$ and $q$, for example two parts of $h$ with disjoint supports. Then $Ap = Aq$ and $p \ne q$, so no method can tell $p$ from $q$. If $m < 2s$, then any $2s$ columns are dependent.
+There is $h \ne 0$ with $Ah = 0$ and at most $2s$ nonzero coordinates. Write $h = p - q$ with $s$-sparse vectors $p$ and $q$, for example so that $p$ and $-q$ are two parts of $h$ with disjoint supports. Then $Ap = Aq$ and $p \ne q$, so no method can tell $p$ from $q$. If $m < 2s$, then any $2s$ columns are dependent.
 :::
 
 ::: solution exr:aps-unknown-mean

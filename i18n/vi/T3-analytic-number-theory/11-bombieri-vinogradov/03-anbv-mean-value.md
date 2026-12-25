@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/03-anbv-mean-value.md
-source_hash: "df3ae4f9"
+source_hash: "100d7335"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \sum_{r \le Q} \frac{r}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y 
 Hằng số này tính được.
 :::
 
-@fig:anbv-mean-terms so sánh ba số hạng. Chúng cắt nhau tại $Q = x^{1/6}$ và $Q = x^{1/3}$.
+@fig:anbv-mean-terms so sánh ba số hạng. Số hạng lớn nhất thay đổi tại $Q = x^{1/6}$ và tại $Q = x^{1/3}$.
 
 ::: figure fig:anbv-mean-terms {fig=t3-anbv-mean-terms width=0.85}
 Ba số hạng của định lý với $x = 10^6$ theo $Q$, cả hai trục đều là thang lôgarit, không có thừa số $\log^4 x$. Nét liền: $x$. Nét đứt: $x^{5/6} Q$. Chấm chấm: $x^{1/2} Q^2$. Các chấm là các tổng của bảng trên, cộng thêm số hạng $\psi(x)$ ứng với $r = 1$.
@@ -50,7 +50,7 @@ Một đặc trưng nguyên thủy modulo $r$ có trọng số $\frac{r}{\varphi
 
 *Bước 3: tổng ngắn.* Ta có $|T_1| \le 4U$, và tất cả các số hạng này cộng lại không vượt quá $4UQ^2$.
 
-*Bước 4: tổng thứ nhất có lôgarit.* Với $\chi$ nguyên thủy modulo $r > 1$, tổng của $\chi(m)$ theo $m \le t$ không vượt quá $\sqrt r \log r$ (@thm:anch-polya-vinogradov). Phép lấy tổng từng phần với thừa số tăng $\log m$ tốn nhiều nhất một thừa số $2 \log x$, nên $|T_2| \le 2 U \sqrt r \, \log r \, \log x$. Tất cả các số hạng này cộng lại không vượt quá $2 U Q^{5/2} L^2$.
+*Bước 4: tổng thứ nhất có lôgarit.* Với $\chi$ nguyên thủy modulo $r > 1$, tổng của $\chi(m)$ theo $m \le t$ có giá trị tuyệt đối không vượt quá $\sqrt r \log r$ (@thm:anch-polya-vinogradov). Phép lấy tổng từng phần với thừa số tăng $\log m$ tốn nhiều nhất một thừa số $2 \log x$, nên $|T_2| \le 2 U \sqrt r \, \log r \, \log x$. Tất cả các số hạng này cộng lại không vượt quá $2 U Q^{5/2} L^2$.
 
 *Bước 5: tổng có $c_k$.* Với các $k \le U$ ta dùng cùng cận Pólya-Vinogradov đó. Các $k$ này cho nhiều nhất $U L \sqrt r \log r$ với mỗi $\chi$, và $U Q^{5/2} L^2$ tổng cộng. Nếu làm vậy với mọi $k \le U^2$, ta sẽ thua thiệt. Vậy ta cắt $U < k \le U^2$ thành các khối $K < k \le 2K$ với $K = 2^i U < U^2$. Một khối là một tổng song tuyến tính với $k \le 2K$, $h \le \frac xK$ và $kh \le y$. Các hệ số $c_k$ và 1 của nó có các tổng bình phương $A^2 \le 2K L^2$ và $B^2 \le \frac xK$. Theo @thm:anls-bilinear, trên mọi đặc trưng, khối này tốn
 $$ O\Big( \sqrt{K + Q^2} \, \sqrt{\frac xK + Q^2} \, \sqrt x \, L \cdot L \Big) = O\Big( \sqrt x \, L^2 \Big( \sqrt x + Q \sqrt K + Q \sqrt{\frac xK} + Q^2 \Big) \Big) . $$

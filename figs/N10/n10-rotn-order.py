@@ -40,9 +40,11 @@ def ring(c, pts):
         t = 2 * math.pi * x
         u = (math.cos(t), math.sin(t))
         c.point(u, color="accent", r=1.6)
-        near = any(min(abs(x - y), 1 - abs(x - y)) < 0.03 for y in pts[:j])
-        r = 1.42 if near else 1.22
-        c.label((r * u[0], r * u[1]), str(j), pos="center", size="footnotesize")
+        for k, y in enumerate(pts):          # the numbers of two close dots move away from each other
+            d = (y - x + 0.5) % 1 - 0.5
+            if k != j and abs(d) < 0.03:
+                t -= math.copysign(0.07, d)
+        c.label((1.22 * math.cos(t), 1.22 * math.sin(t)), str(j), pos="center", size="footnotesize")
 
 
 @figure("n10-rotn-order", size=(FULL, 2.4), panels=2, alt=ALT)

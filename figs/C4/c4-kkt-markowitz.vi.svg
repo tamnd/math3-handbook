@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.44pt" height="199.53pt" viewBox="0 0 298.44 199.53">
 <!-- figure c4-kkt-markowitz from figs/C4/c4-kkt-markowitz.py, function markowitz; fig:kkt-markowitz -->
-<metadata id="m3-figure">{"name": "c4-kkt-markowitz", "source": "figs/C4/c4-kkt-markowitz.py", "function": "markowitz", "labels": ["fig:kkt-markowitz"], "sha256": "a721def72053f060213d3542fe656ba5729ecbf0767c8c790672516f52719fe9", "alt": "Axes risk sigma from 0.1 to 0.45 and return r from 0.03 to 0.16. A thin curve opens to the right, the left branch of a hyperbola with its tip near sigma 0.16 and r 0.08. A thick curve runs from asset 1 at (0.2, 0.06) to asset 3 at (0.4, 0.14). Between two dashed horizontal lines, at r 0.0661 and 0.1223, it lies on the thin curve; outside them it bends to the right of it. Asset 2 sits at (0.3, 0.10)."}</metadata>
+<metadata id="m3-figure">{"name": "c4-kkt-markowitz", "source": "figs/C4/c4-kkt-markowitz.py", "function": "markowitz", "labels": ["fig:kkt-markowitz"], "sha256": "23adc7c7fc1f3fd08822c6d3b27ff6a39544860d975a7a0730f4438e24e814b8", "alt": "Axes risk sigma from 0.1 to 0.45 and return r from 0.03 to 0.16. A thin curve opens to the right, the right branch of a hyperbola with its tip near sigma 0.16 and r 0.08. A thick curve runs from asset 1 at (0.2, 0.06) to asset 3 at (0.4, 0.14). Between two dashed horizontal lines, at r 0.0661 and 0.1223, it lies on the thin curve; outside them it bends to the right of it. Asset 2 sits at (0.3, 0.10)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

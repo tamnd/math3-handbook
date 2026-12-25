@@ -19,9 +19,9 @@ assert abs(INSIDE[-1]) < 0.1 and abs(OUTSIDE[-1]) > 3
 CYCLE = [cmath.exp(2j * math.pi * k / 7) for k in (1, 2, 4)]
 assert abs(CYCLE[2] ** 2 - CYCLE[0]) < 1e-12
 
-ALT = ("The unit circle in accent. A dotted path starts just inside the circle and winds into the origin in shrinking "
-       "triangles; another starts just outside on the right and runs off upwards. An accent triangle joins three "
-       "points of the circle.")
+ALT = ("The unit circle in accent. A path of dots joined by straight lines starts just inside the circle on the left "
+       "and jumps in ever shorter distances from the origin until it ends there; another starts just outside on the "
+       "right and runs off upwards. An accent triangle joins three points of the circle.")
 
 
 def pts(zs):
@@ -37,10 +37,11 @@ def circle(c):
     c.path(pts(CYCLE), color="accent", width=style.CTRL, closed=True)
     for z, s in zip(CYCLE, ("1/7", "2/7", "4/7")):
         c.point((z.real, z.imag), color="accent")
-        c.label((z.real, z.imag), s, pos="above right" if z.real > 0 else "above left", size="footnotesize")
+        c.label((z.real, z.imag), s, size="footnotesize",
+                pos="above right" if z.real > 0 else "above left" if z.imag > 0 else "below left")
     for orb in (INSIDE, OUTSIDE):
         o = [z for z in orb if abs(z) < 2]
         c.path(pts(o), color="ink", width=style.CTRL)
         for z in o:
             c.point((z.real, z.imag), r=1.3)
-    c.point((0, 0), "0", pos="below left", hollow=True)
+    c.point((0, 0), "0", pos="above right", hollow=True)

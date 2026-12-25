@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.69pt" height="182.12pt" viewBox="0 0 351.69 182.12">
 <!-- figure a4-pring-not-principal from figs/A4/a4-pring-not-principal.py, function not_principal; fig:pring-not-principal -->
-<metadata id="m3-figure">{"name": "a4-pring-not-principal", "source": "figs/A4/a4-pring-not-principal.py", "function": "not_principal", "labels": ["fig:pring-not-principal"], "sha256": "b91394bf1ace57706a034759f1aadddbfefa95bd57eb73fed61f40a6b10f4c07", "alt": "Two grids of dots for the monomials x^i y^j with i and j from 0 to 4. Left, the ideal (x, y): every dot is filled except the one at the corner, and two shaded strips, i at least 1 and j at least 1, overlap in the quadrant i, j at least 1. Right, the ideal (x): the dots with i at least 1 are filled and shaded, and the column i = 0 is hollow."}</metadata>
+<metadata id="m3-figure">{"name": "a4-pring-not-principal", "source": "figs/A4/a4-pring-not-principal.py", "function": "not_principal", "labels": ["fig:pring-not-principal"], "sha256": "abcf1110ed6cda55d0d123d5a7b67d9167ceb76b279fd57fc0bfecd0b4e65f85", "alt": "Two grids of dots for the monomials x^i y^j with i and j from 0 to 4. Left, the ideal (x, y): every dot is filled except the one at the corner, and the region where i or j is at least 1 is shaded. Right, the ideal (x): the dots with i at least 1 are filled and shaded, and the column i = 0 is hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

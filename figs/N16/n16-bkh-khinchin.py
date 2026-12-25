@@ -29,8 +29,8 @@ assert GOOD[:11] == [3, 5, 8, 10, 11, 13, 16, 18, 21, 23, 24]
 assert max(b - a for a, b in zip(GOOD, GOOD[1:])) == 3
 assert abs(sum(max(0.0, L - dist(n * GOLD)) for n in range(1, 10 ** 5 + 1)) / 10 ** 5 - L * L) < 1e-4
 
-ALT = ("Sixty bars with heights between 0 and 0.3. The highest are at 8, 13, 21, 34 and 55. Many bars have the height "
-       "0. A dashed line at 0.09 crosses the bars, and at most two bars in a row end below the line at 0.08.")
+ALT = ("Sixty bars with heights between 0 and 0.3. The highest are at 13, 21, 34 and 55. Many bars have the height "
+       "0. A dashed line at 0.09 crosses the bars, and at most two bars in a row are lower than this line.")
 
 
 @figure("n16-bkh-khinchin", size=(FULL, 2.2), aspect="auto", alt=ALT)

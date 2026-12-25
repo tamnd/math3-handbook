@@ -1,7 +1,7 @@
 ---
 title: "Quả cầu nặng"
 source: content/C4-optimization/07-acceleration/01-nest-heavy-ball.md
-source_hash: "90803980"
+source_hash: "7d3fec29"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $f$ khả vi, cho $\alpha > 0$ và $0 \le \beta < 1$, và cho $x_0$ là một điểm xuất phát. **Phương pháp quả cầu nặng** đặt $x_{-1} = x_0$ và, với $k = 0, 1, 2, \dots$,
 $$ x_{k+1} = x_k - \alpha \nabla f(x_k) + \beta (x_k - x_{k-1}) . $$ {#eq:nest-heavy-ball}
 Số hạng $\beta (x_k - x_{k-1})$ là **động lượng**, và số $\beta$ là hệ số của nó.
+:::
+
+::: lean def:nest-heavy-ball
 :::
 
 Phương pháp này còn được gọi là phương pháp động lượng. Với $\beta = 0$ nó là phương pháp hạ gradient với bước $\alpha$. Cái tên đến từ một quả cầu có khối lượng đơn vị lăn trên đồ thị của $f$, bị hãm bởi một lực ma sát với hệ số $a > 0$:

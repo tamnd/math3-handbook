@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="109.02pt" viewBox="0 0 378.07 109.02">
 <!-- figure n10-bif-homoclinic from figs/N10/n10-bif-homoclinic.py, function homoclinic; fig:bif-homoclinic -->
-<metadata id="m3-figure">{"name": "n10-bif-homoclinic", "source": "figs/N10/n10-bif-homoclinic.py", "function": "homoclinic", "labels": ["fig:bif-homoclinic"], "sha256": "f8a3af322abf894c567a9dc9dc248b448edbf4f08cd3611edce392c133c9c24d", "alt": "Three phase portraits with a saddle at the origin and a hollow dot at (1, 0). (a) The curve leaving the saddle to the right turns clockwise around (1, 0) and winds onto a closed orbit drawn in the accent colour. (b) The curve leaving the saddle goes around (1, 0) and comes back into the saddle, forming a loop. (c) The curve goes around (1, 0), passes to the left of the saddle and leaves the picture."}</metadata>
+<metadata id="m3-figure">{"name": "n10-bif-homoclinic", "source": "figs/N10/n10-bif-homoclinic.py", "function": "homoclinic", "labels": ["fig:bif-homoclinic"], "sha256": "d017a9a00e6d2072d881498e2db610d7a3a0c6a11d2e1755f3a53f2a4a6c6993", "alt": "Three phase portraits with a saddle at the origin and a hollow dot at (1, 0). (a) The curve leaving the saddle to the right turns clockwise around (1, 0) and winds onto a closed orbit drawn in the accent colour. (b) The curve leaving the saddle goes around (1, 0) and comes back into the saddle, forming a loop. (c) The curve goes around (1, 0), leaves the picture at the bottom, comes back in below the saddle and leaves it again on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

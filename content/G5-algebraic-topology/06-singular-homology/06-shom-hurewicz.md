@@ -8,7 +8,7 @@ A loop is a map $I \to X$ with equal ends, and a singular $1$-simplex is a map $
 
 We identify $\Delta^1$ with $I$ as in @sec:shom-singular, so that each path $f$ is a singular $1$-simplex with $\partial f = f(1) - f(0)$. We write $c_x$ for the constant path at $x$, $f \cdot g$ for the product of paths and $\bar{f}$ for the reverse path, as in Chapter 2. We write $a \sim b$ when two $1$-chains differ by a boundary.
 
-::: lemma lem:shom-paths (Paths up to boundaries)
+::: lemma lem:shom-paths (Paths up to boundaries) {lean="none: this library has not stated it yet"}
 Let $f$ and $g$ be paths in $X$.
 
 1. Each constant path $c_x$ is a boundary.
@@ -37,13 +37,13 @@ The map $\tau$ of part 3 is the composite of $f \cdot g$ with a projection of th
 
 ## The Hurewicz theorem
 
-::: definition def:shom-hurewicz (Hurewicz homomorphism)
+::: definition def:shom-hurewicz (Hurewicz homomorphism) {lean="none: Mathlib has no Hurewicz homomorphism"}
 Let $x_0 \in X$. The **Hurewicz homomorphism** is the map $h \colon \pi_1(X, x_0) \to H_1(X)$, $h[f] = [f]$, that sends the path class of a loop to the homology class of the loop as a $1$-cycle.
 :::
 
 The map is well defined by @lem:shom-paths, part 2, and it is a homomorphism by part 3: $h([f][g]) = [f \cdot g] = [f] + [g]$. The group $H_1(X)$ is abelian. So by @prop:hom-abelianization, $h$ factors through the abelianization $\pi_1(X, x_0)^{\mathrm{ab}} = \pi_1(X, x_0) / [\pi_1, \pi_1]$.
 
-::: theorem thm:shom-hurewicz (Hurewicz)
+::: theorem thm:shom-hurewicz (Hurewicz) {lean="none: Mathlib has no theorem of Hurewicz"}
 Let $X$ be path connected and $x_0 \in X$. Then $h \colon \pi_1(X, x_0) \to H_1(X)$ is onto, and its kernel is the commutator subgroup. So $h$ induces an isomorphism
 $$ \pi_1(X, x_0)^{\mathrm{ab}} \cong H_1(X) . $$
 :::
@@ -72,7 +72,7 @@ If $X$ is not path connected, @lem:shom-components gives $H_1(X)$ as the direct 
 
 The Hurewicz theorem gives $H_1$ of each space whose group we know. With @thm:shom-h0 it gives the first two homology groups.
 
-::: corollary cor:shom-h1-examples (First homology of the running spaces)
+::: corollary cor:shom-h1-examples (First homology of the running spaces) {lean="none: the proof needs the theorem of Hurewicz, which Mathlib does not have"}
 The following spaces have the first homology groups shown.
 
 1. The circle: $H_1(S^1) \cong \mathbb{Z}$, and the sphere $S^n$ for $n \ge 2$: $H_1(S^n) = 0$.

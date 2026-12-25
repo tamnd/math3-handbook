@@ -39,7 +39,7 @@ Take the Laplace equation in the plane with Cauchy data on the line $y = 0$:
 $$ u_{xx} + u_{yy} = 0 , \qquad u(x, 0) = 0 , \qquad u_y(x, 0) = g(x) . $$ {#eq:pcl-hadamard-problem}
 The line is not characteristic, so by @prop:pcl-cauchy-data the data fit the equation.
 
-::: proposition prop:pcl-hadamard (Hadamard's example)
+::: proposition prop:pcl-hadamard (Hadamard's example) {lean="none: this library has only that the functions solve the problem, not that the problem is not well posed"}
 For $n \ge 1$ let $g_n(x) = e^{-\sqrt n} \sin nx$ and
 $$ u_n(x, y) = \frac{e^{-\sqrt n}}{n} \sin nx \, \sinh ny . $$
 
@@ -60,9 +60,6 @@ $$ \sup_x |u_n(x, y)| = \frac{e^{-\sqrt n}}{n} \sinh n|y| = \frac{e^{n|y| - \sqr
 For fixed $y \ne 0$ the exponent $n|y| - \sqrt n$ is at least $n|y|/2$ for large $n$, and $e^{n|y|/2}/n \to \infty$.
 
 For the last claim, suppose that the problem is well posed. By uniqueness $u_n$ is the solution for $g_n$, and $0$ is the solution for $g = 0$. By part 2, $g_n \to 0$ in $X$. So $u_n \to 0$ uniformly on the line $y = y_0$, against part 3.
-:::
-
-::: lean prop:pcl-hadamard
 :::
 
 ::: example ex:pcl-hadamard-numbers (Hadamard's data with $n = 100$)

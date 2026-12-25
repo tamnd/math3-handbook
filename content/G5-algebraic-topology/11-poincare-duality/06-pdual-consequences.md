@@ -10,7 +10,7 @@ Let $M$ be a closed $n$-manifold. Each compact manifold has finitely generated h
 
 By part 2 of @prop:pdual-cap-cup, $\langle a \smile b, [M] \rangle = \langle b, a \frown [M] \rangle$. So the pairing of cup products is the duality map followed by the evaluation.
 
-::: theorem thm:pdual-pairing (The cup product pairing)
+::: theorem thm:pdual-pairing (The cup product pairing) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $M$ be a closed $R$-oriented $n$-manifold, and consider
 $$ H^k(M; R) \times H^{n-k}(M; R) \to R , \qquad (a, b) \mapsto \langle a \smile b, [M] \rangle . $$ {#eq:pdual-pairing}
 1. If $R$ is a field, the pairing is nondegenerate. For each $a \ne 0$ there is $b$ with $\langle a \smile b, [M] \rangle \ne 0$, and for each $b \ne 0$ there is $a$ with the same property.
@@ -26,7 +26,7 @@ Part 1 holds for every closed manifold with $F = \mathbb{Z}/2$. On $\mathbb{R}P^
 
 ## Betti numbers and the Euler characteristic
 
-::: corollary cor:pdual-betti-symmetry (Symmetry of the Betti numbers)
+::: corollary cor:pdual-betti-symmetry (Symmetry of the Betti numbers) {lean="none: the proof needs Poincaré duality, which Mathlib does not have"}
 Let $M$ be a closed connected orientable $n$-manifold. Then $b_k = b_{n-k}$ for each $k$, and the torsion subgroups of $H_k(M)$ and $H_{n-k-1}(M)$ are isomorphic. For every closed $M$, $\dim H_k(M; \mathbb{Z}/2) = \dim H_{n-k}(M; \mathbb{Z}/2)$.
 :::
 
@@ -48,7 +48,7 @@ In the bases $\alpha_1, \alpha_2, \alpha_3$ and $\alpha_{23}, \alpha_{13}, \alph
 
 The [[euler-characteristic-cw|Euler characteristic]] of a closed manifold is $\chi(M) = \sum_k (-1)^k b_k$. By @thm:cell-euler-invariance this is the number of @def:cell-euler when $M$ is a finite CW complex.
 
-::: proposition prop:pdual-odd-euler (Odd dimensions)
+::: proposition prop:pdual-odd-euler (Odd dimensions) {lean="none: the proof needs Poincaré duality, which Mathlib does not have"}
 Let $M$ be a closed $n$-manifold. Then $\chi(M) = \sum_k (-1)^k \dim H_k(M; \mathbb{Z}/2)$. If $n$ is odd, then $\chi(M) = 0$.
 :::
 
@@ -62,7 +62,7 @@ The proof needs no orientation. For example $\mathbb{R}P^3$ has $b_\bullet = 1, 
 
 Let $M$ be a closed oriented manifold of even dimension $n = 2m$, and let $\mathcal{T}^m$ be the torsion subgroup of $H^m(M)$.
 
-::: definition def:pdual-intersection-form (Intersection form)
+::: definition def:pdual-intersection-form (Intersection form) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 The **intersection form** of $M$ is the bilinear form
 $$ Q_M \colon H^m(M) / \mathcal{T}^m \times H^m(M) / \mathcal{T}^m \to \mathbb{Z} , \qquad Q_M(a, b) = \langle a \smile b, [M] \rangle . $$ {#eq:pdual-intersection-form}
 :::
@@ -95,7 +95,7 @@ The functions `Pairing` and `Det` of `examples/G5/duality/duality.go` follow the
 
 ## The ring of the projective spaces
 
-::: proposition prop:pdual-cpn (The rings of the projective spaces by duality)
+::: proposition prop:pdual-cpn (The rings of the projective spaces by duality) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 1. $H^*(\mathbb{C}P^n) \cong \mathbb{Z}[x] / (x^{n+1})$, with $x$ a generator of $H^2(\mathbb{C}P^n)$.
 2. $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[\alpha] / (\alpha^{n+1})$, with $\alpha$ the generator of $H^1(\mathbb{R}P^n; \mathbb{Z}/2)$.
 :::
@@ -110,7 +110,7 @@ We show by induction on $n$ that $x^k$ generates $H^{2k}(\mathbb{C}P^n)$ for $k 
 
 This proof uses only the cup product and duality, and not the geometry of @thm:cup-projective in Section 10.5.
 
-::: proposition prop:pdual-wedge (A wedge that is not a manifold)
+::: proposition prop:pdual-wedge (A wedge that is not a manifold) {lean="none: the proof needs the cup product, which Mathlib does not have"}
 $\mathbb{C}P^2$ is not homotopy equivalent to $S^2 \vee S^4$. More generally, $S^2 \vee S^4$ is not homotopy equivalent to any closed $4$-manifold.
 :::
 

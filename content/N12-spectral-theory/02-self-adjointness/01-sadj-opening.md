@@ -17,6 +17,6 @@ So we have a chain $A_c \subset A_\theta \subset A_{\max}$ of three operators wi
 Which of the operators $A_\theta$ is the momentum of a particle on $[0, 1]$? Each one is: $A_\theta$ describes a particle on a ring, where a magnetic flux through the ring adds the phase $e^{i\theta}$ on each turn. The mathematics cannot choose among them, but it can tell us that there is exactly a circle of choices. The minimal operator $A_c$ has two "defects", which @ex:sadj-momentum-indices counts by the deficiency indices $(1, 1)$, and @sec:sadj-extensions turns them into the circle of conditions.
 
 ::: check chk:sadj-opening
-1. What are the eigenvalues of $A_\pi$, and which is the smallest in absolute value?
+1. What are the eigenvalues of $A_\pi$, and which ones are the smallest in absolute value?
 2. Is $\frac{1}{2}$ an eigenvalue of $\bar A_c$? Is it in the spectrum of $\bar A_c$?
 :::

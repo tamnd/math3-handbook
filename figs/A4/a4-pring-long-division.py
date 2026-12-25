@@ -37,10 +37,10 @@ assert [a + b for a, b in zip(polymul(quot, G), r)] == F
 
 QLAB = {(1, 2): "x^2", (1, 1): "x", (-1, 0): "-1"}
 
-ALT = ("Seven rows of five cells under the powers x^4, x^3, x^2, x and 1. The rows read: f = 1 0 0 3 1; "
-       "x^2 g = 1 -1 2 0 0; then 1 -2 3 1 from x^3 on; x g = 1 -1 2 from x^3 on; then -1 1 1 from x^2 on; -g = -1 1 -2; "
-       "and the remainder 3 in the last column. Beside the three multiples of g stand the quotient terms x^2, x "
-       "and -1, and a line under each multiple marks a subtraction.")
+ALT = ("Seven rows of five cells under the powers x^4, x^3, x^2, x and 1. The rows read: f = 1 0 0 3 1; x^2 g = 1 -1 "
+       "2 0 0; then 1 -2 3 1 from x^3 on; x g = 1 -1 2 0 from x^3 on; then -1 1 1 from x^2 on; -g = -1 1 -2; and the "
+       "remainder 3 in the last column. Beside the three multiples of g stand the quotient terms x^2, x and -1, and "
+       "a line under each multiple marks a subtraction.")
 
 S = 0.55
 

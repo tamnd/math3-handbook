@@ -84,11 +84,11 @@ def pieces():
 
 
 SPH = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18)
-ALT = ("Three panels. On the left, a trefoil knot in space, a closed curve that winds three times around its centre "
-       "and passes over and under itself. In the middle, a half transparent sphere with two closed curves on it, "
-       "the unit tangent directions of the knot and their opposites, and a dot at the north pole. On the right, the "
-       "shadow of the knot on the horizontal plane: a closed curve with three crossings, each with a gap in the "
-       "lower strand.")
+ALT = ("Three panels. On the left, a trefoil knot in space, a closed curve with three lobes that winds twice around "
+       "its centre and passes over and under itself. In the middle, a half transparent sphere with two closed curves "
+       "on it, the unit tangent directions of the knot and their opposites, and a dot at the north pole. On the "
+       "right, the shadow of the knot on the horizontal plane: a closed curve with three crossings, each with a gap "
+       "in the lower strand.")
 
 
 @figure("g4-pou-whitney-projection", size=(FULL, 2.3), panels=3, share=False, alt=ALT)

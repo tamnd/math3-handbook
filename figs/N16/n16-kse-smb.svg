@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.43pt" height="170.41pt" viewBox="0 0 312.43 170.41">
 <!-- figure n16-kse-smb from figs/N16/n16-kse-smb.py, function smb; fig:kse-smb -->
-<metadata id="m3-figure">{"name": "n16-kse-smb", "source": "figs/N16/n16-kse-smb.py", "function": "smb", "labels": ["fig:kse-smb"], "sha256": "44b00e56cad100aae7ba5e0a69c57fe921082138da807f14c12a5f2c467de694", "alt": "Ten thin curves against n from 25 to 2000. At the left they spread between about 0.2 and 0.9, and at the right they are close to a level line at 0.5575."}</metadata>
+<metadata id="m3-figure">{"name": "n16-kse-smb", "source": "figs/N16/n16-kse-smb.py", "function": "smb", "labels": ["fig:kse-smb"], "sha256": "08490aa7c8b5e010678bef82707a39b34992c501154d90bb29c403ac92ffc273", "alt": "Nine thin grey curves and one thicker colored curve against n from 25 to 2000. At the left they spread between about 0.15 and 0.95, and at the right they are close to a level line at 0.5575."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

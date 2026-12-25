@@ -1,7 +1,7 @@
 ---
 title: "Giá trị chính quy và biên"
 source: content/G9-differential-topology/01-sard-theorem/06-msrd-boundary.md
-source_hash: "e2cd6944"
+source_hash: "8d4ed993"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Cho $M$ là một đa tạp trơn $n$ chiều không có biên với $n \geq 1$,
 Tập $f < c$ mở trong $M$, nên nó là một đa tạp $n$ chiều. Cho $f(p) = c$. Trong một bản đồ tại $p$ có một đạo hàm riêng của $f$ khác $0$, chẳng hạn $\partial f/\partial x^n$. Theo định lý hàm ngược, các hàm $x^1, \dots, x^{n-1}, c - f$ là các tọa độ của $M$ ở gần $p$. Trong các tọa độ này $M_c$ được cho bởi điều kiện tọa độ cuối ít nhất là $0$. Vậy chúng cho một bản đồ của $M_c$ lên một tập mở của $\mathbb{H}^n$, và bản đồ này đưa các điểm với $f = c$ vào $\partial\mathbb{H}^n$. Mọi bản đồ này đều là thu hẹp của các bản đồ của $M$ lên $M_c$, nên các ánh xạ chuyển là trơn. Không gian $M_c$ là Hausdorff và thỏa tiên đề đếm được thứ hai vì nó là không gian con của $M$.
 :::
 
-Nếu chính $M$ có biên và biên này gặp $f^{-1}(c)$ thì các góc xuất hiện: hãy lấy đĩa đóng và hàm $y$ với $c = 0$. Các Chương 6 và 7 tránh điều này: ở đó $f$ không đổi trên mỗi thành phần liên thông của biên.
+Nếu chính $M$ có biên và biên này gặp $f^{-1}(c)$ thì các góc có thể xuất hiện: hãy lấy đĩa đóng và hàm $y$ với $c = 0$. Các Chương 6 và 7 tránh điều này: ở đó $f$ không đổi trên mỗi thành phần liên thông của biên.
 
 ::: check chk:msrd-boundary
 1. Hãy tìm một hàm trơn trên $\mathbb{R}$ có các giá trị tới hạn trù mật trong $\mathbb{R}$. Vì sao tập các giá trị chính quy của nó không phải là tập mở?

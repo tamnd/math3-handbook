@@ -49,7 +49,7 @@ By @prop:dlwt-equivalent this also proves @thm:dlwt-independence.
 ::: example ex:dlwt-false-relation (Two plus two exponentials)
 The formal sum $C = 2 + [\sqrt2] + [-\sqrt2]$ is complete. Its value is $6.3563\ldots$ We suppose that it is $0$, and follow the proof until it breaks. The data are $n = 3$, $(\alpha_i) = (0, \sqrt2, -\sqrt2)$, $(\beta_i) = (2, 1, 1)$, $l = 1$ and $b = 2$. Here $D_1 = -2$ and $D_2 = D_3 = 4$, so $D = -32$. The only prime to avoid is $2$.
 
-For $p = 3$ the polynomials are $f_1$, $f_2$ in @fig:dlwt-polynomials and $f_3(x) = -f_2(-x)$. The supposed relation gives
+For $p = 3$ the polynomials are $f_1$, $f_2$ in @fig:dlwt-polynomials and $f_3(x) = f_2(-x)$. The supposed relation gives
 $$ J_1 = -(2F_1(0) + F_1(\sqrt2) + F_1(-\sqrt2)) = -230560, \qquad J_2, J_3 = -238592 \mp 29136\sqrt2 . $$
 The automorphism $\sqrt2 \mapsto -\sqrt2$ fixes $J_1$ and exchanges $J_2$ and $J_3$. The product is
 $$ N = -12733443643064320 = (2!)^3 \cdot (-1591680455383040) . $$

@@ -1,7 +1,7 @@
 ---
 title: "Không gian các phân bố ôn hòa"
 source: content/N8-fourier-analysis/08-tempered-distributions/02-tdis-definition.md
-source_hash: "6103a32d"
+source_hash: "e7eb1bf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Trái: các hàm thử $C_c^\infty$ nằm bên trong không gian Schwartz $\math
 Một hàm đo được $g$ với $g \varphi$ khả tích cho mỗi $\varphi \in \mathcal{S}(\mathbb{R}^n)$ cho phiếm hàm
 $$ T_g(\varphi) = \int_{\mathbb{R}^n} g(x) \, \varphi(x) \, dx . $$ {#eq:tdis-function}
 
-::: proposition prop:tdis-examples (Các hàm, các độ đo và giá trị chính)
+::: proposition prop:tdis-examples (Các hàm, các độ đo và giá trị chính) {lean="none: thư viện này chỉ có delta và các hàm trong `L^p`, chưa có các độ đo tổng quát và giá trị chính"}
 Các đối tượng sau là phân bố ôn hòa.
 
 1. $T_g$, với $g$ đo được sao cho $(1 + |x|^2)^{-m} g$ khả tích với một $m$ nào đó. Điều này bao gồm mọi $g \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$. Nếu $T_{g_1} = T_{g_2}$, thì $g_1 = g_2$ hầu khắp nơi.
@@ -63,9 +63,6 @@ Phần 1 và 2. Theo @eq:tdis-weight với $\beta = 0$, $\int |g \varphi| \le C_
 Cho $T_{g_1} = T_{g_2}$ và $g = g_1 - g_2$. Khi đó $g$ khả tích trên mỗi hình cầu, và $\int g \varphi = 0$ với mỗi $\varphi \in C_c^\infty(\mathbb{R}^n)$. Với $\chi$ như trong @lem:tdis-dense, hàm khả tích $f = \chi(\cdot/R) \, g$ thỏa mãn $\int f(y) \, \rho_\varepsilon(x - y) \, dy = 0$ với mọi $x$ và mỗi hàm làm trơn $\rho_\varepsilon$ (@def:lsp-mollifier). Các tích chập này dần tới $f$ trong $L^1$ theo @prop:lsp-mollify. Vậy $f = 0$ hầu khắp nơi, và $g = 0$ hầu khắp nơi trên hình cầu bán kính $R$, với mỗi $R$.
 
 Phần 3. Hai tích phân trên $x \ge \varepsilon$ và $x \le -\varepsilon$ cộng lại thành $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. Theo định lý giá trị trung bình, áp dụng cho phần thực và phần ảo, hàm dưới dấu tích phân không vượt quá $4 \sup |\varphi'|$ về giá trị tuyệt đối. Với $x \ge 1$ nó không vượt quá $\frac{2}{x^2} \sup |y \varphi(y)|$. Vậy giới hạn tồn tại, và giá trị tuyệt đối của nó không vượt quá $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
-:::
-
-::: lean prop:tdis-examples
 :::
 
 Theo phần 1 ta có thể viết $g$ thay cho $T_g$, và từ đây trở đi ta làm như vậy. Hàm $\frac1x$ không khả tích gần $0$, nên giá trị chính thế chỗ nó.

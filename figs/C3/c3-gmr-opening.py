@@ -24,9 +24,9 @@ RES = {beta: gmres(op(beta), B, 100, 60)[0] for beta in (0, 1, 2)}
 assert first_below(RES[0], 1e-10) == 14 and first_below(RES[1], 1e-10) == 33
 assert all(0.0138 < RES[2][k] < 0.017 for k in range(10, 61))
 
-ALT = ("A plot on a log scale of the GMRES residual against the step k from 0 to 60 for three matrices with the "
-       "same eigenvalues 1 to 2. For beta = 0 the curve falls in a straight line to 10^{-15} by step 19; for "
-       "beta = 1 it falls more slowly and reaches 10^{-14} near step 50; for beta = 2 it drops to about 10^{-2} "
+ALT = ("A plot on a log scale of the GMRES residual against the step k from 0 to 60 for three matrices with the same "
+       "eigenvalues 1 to 2. For beta = 0 the curve falls in a straight line to about 4 times 10^{-15} at step 19; "
+       "for beta = 1 it falls more slowly and reaches 10^{-14} near step 53; for beta = 2 it drops to about 10^{-2} "
        "by step 10 and then stays flat.")
 
 

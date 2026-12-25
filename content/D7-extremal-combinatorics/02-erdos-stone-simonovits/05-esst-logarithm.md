@@ -63,7 +63,7 @@ The size $t$ of the parts against $\log_2 n$, for $n = 2^4, 2^6, \dots, 2^{40}$ 
 How does $c$ depend on $\varepsilon$ and $r$? The proof above gives a small number. Bollobás and Erdős showed the order $\log n$ [@bollobaserdos1973], and Chvátal and Szemerédi showed that $c$ can be a constant divided by $\log(1/\varepsilon)$ for small $\varepsilon$, with a constant that does not depend on $r$ [@chvatalszemeredi1981]. We state this and do not use it.
 
 ::: pitfall pit:esst-log-hypergraph (Not for hypergraphs)
-@lem:esst-covered is false if $\mathcal{M}$ is replaced by the edges of a dense $s$-uniform hypergraph with $s \ge 3$. Then the largest $K^{(s)}(t)$ can have $t$ of order $(\log n)^{1/(s-1)}$ only, by the count of @prop:esst-log-sharp in a random $s$-uniform hypergraph. The proof breaks in the last step: a new vertex that forms edges with each $R_i$ does not form edges with the mixed sets that take vertices from different $R_i$.
+@lem:esst-covered is false if $\mathcal{M}$ is replaced by the edges of a dense $s$-uniform hypergraph with $s \ge 3$. Then the largest $K^{(s)}(t)$ can have $t$ of order $(\log n)^{1/(s-1)}$ only, by the count of @prop:esst-log-sharp in a random $s$-uniform hypergraph. The proof breaks in the last step: a new vertex that forms edges with each $R_i$ need not form edges with the mixed sets that take vertices from different $R_i$.
 :::
 
 ::: check chk:esst-logarithm

@@ -23,7 +23,8 @@ CIRCLE = 2 * np.stack([np.cos(T), np.sin(T)], axis=1)
 
 ALT = ("Two scatter plots. Left, the eruptions with wait from 43 to 108 minutes across and duration from 0.8 to 5.5 "
        "minutes up: short waits come with long durations, and a tilted ellipse surrounds most points. Right, the "
-       "whitened points form a round cloud around the origin inside a circle of radius 2.")
+       "whitened points spread equally in all directions about the origin, in two groups, and most of them lie "
+       "inside a circle of radius 2.")
 
 
 @figure("c5-dmx-whitening", size=(2 * HALF, 2.3), panels=2, aspect="auto", share=False, alt=ALT)

@@ -1,0 +1,8 @@
+key: coelho2026
+type: preprint
+authors: [Raphael Coelho]
+title: A Machine-Checked Itô Calculus for Brownian Motion
+year: 2026
+arxiv: "2606.15089"
+open: true
+note: A preprint of June 13, 2026, revised on June 27, 2026. A Lean 4 development on Mathlib and the BrownianMotion package that builds the Itô integral against Brownian motion on [0, T] as an isometry, proves that it is a continuous martingale, proves Itô's formula for functions in C^3 with bounded derivatives, and extends the integral to a local martingale on [0, ∞). Not refereed when the P6 plan was written.

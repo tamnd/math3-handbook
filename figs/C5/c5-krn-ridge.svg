@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.16pt" height="176.39pt" viewBox="0 0 373.16 176.39">
 <!-- figure c5-krn-ridge from figs/C5/c5-krn-ridge.py, function ridge_fit; fig:krn-ridge -->
-<metadata id="m3-figure">{"name": "c5-krn-ridge", "source": "figs/C5/c5-krn-ridge.py", "function": "ridge_fit", "labels": ["fig:krn-ridge"], "sha256": "cd40ff5dea38633c1c642f3e612904edc273c0ce8ca66d9cdb04917fff99771b", "alt": "A scatter plot of 392 cars, horsepower from 46 to 230 across and miles per gallon up. Three fitted curves. The curve of width 2 wiggles up and down from car to car. The dashed curve of width 20 falls from 33.2 at 46 horsepower to 12.5 near 206 and rises to 15.9 at 230. The curve of width 100 falls from 35.3 to 12.9 near 187 and ends at 14.4, a gentle bend."}</metadata>
+<metadata id="m3-figure">{"name": "c5-krn-ridge", "source": "figs/C5/c5-krn-ridge.py", "function": "ridge_fit", "labels": ["fig:krn-ridge"], "sha256": "ca9b30aa00ba567d21a39f14a1ddb0fc5f68f5ff8c8dac4a467a9319e4ac6e10", "alt": "A scatter plot of 392 cars, horsepower from 46 to 230 across and miles per gallon up. Three fitted curves. The curve of width 2 wiggles up and down from car to car. The dashed curve of width 20 starts at 33.2 at 46 horsepower, rises a little, falls to 12.5 near 206 and rises to 15.9 at 230. The curve of width 100 falls from 35.3 to 12.9 near 187 and ends at 14.4, a gentle bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

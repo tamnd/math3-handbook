@@ -40,8 +40,8 @@ assert abs(RJ - 0.316) < 1e-3
 assert 0.6 * RJ < np.abs(PJ).mean() < 1.2 * RJ and np.abs(PJ).max() < 1.5 * RJ
 
 ALT = ("Two panels at the same scale. Left: eight tight dots at the eighth roots of unity scaled to radius 0.3. "
-       "Right: many dots scattered in a ring around a dashed circle of radius about 0.32 centred at 0, where the "
-       "Jordan block has its only eigenvalue.")
+       "Right: many dots scattered in a ring just inside a dashed circle of radius about 0.32 centred at 0, where "
+       "the Jordan block has its only eigenvalue.")
 
 
 @figure("a2-man-bauer-fike", size=(FULL, 2.4), panels=2, alt=ALT)

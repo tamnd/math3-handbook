@@ -74,7 +74,7 @@ For a finite set the backward equation is a linear system of ordinary differenti
 
 Suppose that all rates are at most $\theta$. Then we can let one clock of rate $\theta$ ring for all states, and at a ring the chain may also stay where it is.
 
-::: proposition prop:ctq-uniformization (Uniformization)
+::: proposition prop:ctq-uniformization (Uniformization) {lean="none: this library has it only for a finite state space"}
 Let $0 < \theta < \infty$ and $q(x) \le \theta$ for all $x$. Then $K = I + Q / \theta$ is a stochastic matrix, and
 $$ P_t = \sum_{n=0}^{\infty} e^{-\theta t} \frac{(\theta t)^n}{n!} K^n . $$ {#eq:ctq-uniformization}
 :::

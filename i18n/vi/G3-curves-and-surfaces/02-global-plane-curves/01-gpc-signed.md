@@ -1,7 +1,7 @@
 ---
 title: Độ cong có dấu và hàm góc
 source: content/G3-curves-and-surfaces/02-global-plane-curves/01-gpc-signed.md
-source_hash: "2b5a9eac"
+source_hash: "bab26bdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Các vectơ $\mathbf{u}$ và $J\mathbf{u}$ tạo thành một cơ sở trực ch
 $$ \mathbf{u} = \mathbf{e}(\alpha) \implies \mathbf{w} = \mathbf{e}\big(\alpha + \operatorname{ang}(\mathbf{u}, \mathbf{w})\big) . $$ {#eq:gpc-ang-step}
 Hàm $\operatorname{ang}$ liên tục trên tập các cặp với $\mathbf{u} \cdot \mathbf{w} > 0$, và $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$.
 
-::: theorem thm:gpc-lifting (Sự tồn tại và duy nhất của hàm góc)
+::: theorem thm:gpc-lifting (Sự tồn tại và duy nhất của hàm góc) {lean="none: thư viện này chỉ có tính duy nhất của hàm góc, chưa có sự tồn tại"}
 Cho $K \subseteq \mathbb{R}^m$ compact và lồi, cho $\boldsymbol{\varphi} : K \to S^1$ liên tục, cho $\mathbf{p}_0 \in K$ và cho $\theta_0$ là một góc với $\boldsymbol{\varphi}(\mathbf{p}_0) = \mathbf{e}(\theta_0)$. Khi đó $\boldsymbol{\varphi}$ có đúng một hàm góc $\theta$ với $\theta(\mathbf{p}_0) = \theta_0$.
 :::
 
@@ -74,9 +74,6 @@ Tính duy nhất. Cho $\theta$ và $\tilde\theta$ là hai hàm góc như vậy. 
 Sự tồn tại. Theo @thm:uniform-continuity-rn, $\boldsymbol{\varphi}$ liên tục đều trên $K$, nên có $\delta > 0$ với $\lVert \boldsymbol{\varphi}(\mathbf{p}) - \boldsymbol{\varphi}(\mathbf{q}) \rVert < \sqrt{2}$ mỗi khi $\lVert \mathbf{p} - \mathbf{q} \rVert < \delta$. Với các vectơ đơn vị, $\lVert \mathbf{u} - \mathbf{w} \rVert^2 = 2 - 2\,\mathbf{u} \cdot \mathbf{w}$, nên khi đó $\boldsymbol{\varphi}(\mathbf{p}) \cdot \boldsymbol{\varphi}(\mathbf{q}) > 0$. Tập $K$ bị chặn, chẳng hạn có đường kính $D$. Chọn một số nguyên $n$ với $D/n < \delta$. Với $\mathbf{p} \in K$, đặt $\mathbf{p}_k = \mathbf{p}_0 + \frac{k}{n}(\mathbf{p} - \mathbf{p}_0)$ với $k = 0, \dots, n$. Các điểm này nằm trong $K$ vì $K$ lồi, và $\lVert \mathbf{p}_k - \mathbf{p}_{k-1} \rVert \le D/n < \delta$. Định nghĩa
 $$ \theta(\mathbf{p}) = \theta_0 + \sum_{k=1}^{n} \operatorname{ang}\big(\boldsymbol{\varphi}(\mathbf{p}_{k-1}), \boldsymbol{\varphi}(\mathbf{p}_k)\big) . $$
 Theo @eq:gpc-ang-step và quy nạp theo $k$, $\boldsymbol{\varphi}(\mathbf{p}_k) = \mathbf{e}(\theta_0 + \text{tổng } k \text{ số hạng đầu})$, nên $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$. Mỗi $\mathbf{p}_k$ phụ thuộc liên tục vào $\mathbf{p}$, và mỗi cặp giá trị kề nhau có tích vô hướng dương, nên mỗi số hạng liên tục theo $\mathbf{p}$. Với $\mathbf{p} = \mathbf{p}_0$ mọi số hạng đều bằng $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$, nên $\theta(\mathbf{p}_0) = \theta_0$.
-:::
-
-::: lean thm:gpc-lifting
 :::
 
 Với một đường cong chính quy trên $[a, b]$ ta dùng định lý với $K = [a, b]$. Hai hàm góc của cùng một đường cong sai khác nhau một hằng số $2\pi k$, vì theo tính duy nhất mỗi hàm được xác định bởi giá trị của nó tại $a$. Trên một khoảng mở, hàm góc cũng tồn tại: dựng chúng trên một dãy tăng các khoảng compact, và chúng trùng nhau theo tính duy nhất. @sec:gpc-rotation-index dùng định lý trên một hình chữ nhật, và @sec:gpc-turning-tangents dùng nó trên một tam giác.
@@ -96,7 +93,7 @@ Cố định $s_1$. Với $s$ gần $s_1$, $\mathbf{T}(s_1) \cdot \mathbf{T}(s) 
 
 Trong không gian, Chương 1 cần một định lý về hệ tuyến tính để dựng lại một đường cong từ $\kappa$ và $\tau$. Trong mặt phẳng, góc biến bài toán thành hai phép lấy tích phân, và không cần điều kiện $\kappa > 0$.
 
-::: theorem thm:gpc-plane-fundamental (Định lý cơ bản cho đường cong phẳng)
+::: theorem thm:gpc-plane-fundamental (Định lý cơ bản cho đường cong phẳng) {lean="none: thư viện này chỉ có sự tồn tại của đường cong trên cả đường thẳng, chưa có tính duy nhất sai khác một phép dời hình"}
 Cho $\kappa$ liên tục trên một khoảng $I$, cho $s_0 \in I$, cho $\mathbf{p}_0 \in \mathbb{R}^2$ và $\theta_0 \in \mathbb{R}$. Đặt
 $$ \theta(s) = \theta_0 + \int_{s_0}^{s} \kappa(u)\,du , \qquad \boldsymbol{\beta}(s) = \mathbf{p}_0 + \int_{s_0}^{s} \mathbf{e}(\theta(u))\,du . $$ {#eq:gpc-rebuild}
 Khi đó $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị thuộc lớp $C^2$ với độ cong có dấu $\kappa$, $\boldsymbol{\beta}(s_0) = \mathbf{p}_0$ và $\mathbf{T}(s_0) = \mathbf{e}(\theta_0)$. Mọi đường cong tốc độ đơn vị trên $I$ với độ cong có dấu $\kappa$ là ảnh của $\boldsymbol{\beta}$ qua một phép dời hình thuận.
@@ -106,9 +103,6 @@ Khi đó $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị th
 Theo định lý cơ bản của giải tích, $\boldsymbol{\beta}' = \mathbf{e}(\theta)$, có độ dài $1$, và $\mathbf{T}' = \theta'\,J\mathbf{e}(\theta) = \kappa\,J\mathbf{T}$. Vậy $\boldsymbol{\beta}$ có độ cong có dấu $\kappa$, và các giá trị tại $s_0$ là đúng.
 
 Cho $\tilde{\boldsymbol{\beta}}$ là một đường cong tốc độ đơn vị khác với độ cong có dấu $\kappa$, và cho $\tilde\theta$ là một hàm góc của nó. Theo @prop:gpc-angle-derivative, $\tilde\theta' = \kappa = \theta'$, nên $\tilde\theta = \theta + c$ với một hằng số $c$. Cho $R$ là phép quay góc $c$, để $R\,\mathbf{e}(\alpha) = \mathbf{e}(\alpha + c)$. Khi đó $\tilde{\mathbf{T}} = \mathbf{e}(\theta + c) = R\mathbf{T}$, nên $\tilde{\boldsymbol{\beta}} - R\boldsymbol{\beta}$ có đạo hàm $\mathbf{0}$ và là một hằng $\mathbf{b}$. Ánh xạ $\mathbf{x} \mapsto R\mathbf{x} + \mathbf{b}$ là một phép dời hình thuận (@def:scv-rigid-motion).
-:::
-
-::: lean thm:gpc-plane-fundamental
 :::
 
 ::: example ex:gpc-clothoid (Đường xoắn ốc Euler)

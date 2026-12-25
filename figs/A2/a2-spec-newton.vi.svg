@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="165.17pt" viewBox="0 0 374.89 165.17">
 <!-- figure a2-spec-newton from figs/A2/a2-spec-newton.py, function newton; fig:spec-newton -->
-<metadata id="m3-figure">{"name": "a2-spec-newton", "source": "figs/A2/a2-spec-newton.py", "function": "newton", "labels": ["fig:spec-newton"], "sha256": "649f904db5f82817039b52e98050105a88f58198c82d032594e2e6989cce06f6", "alt": "A plot of the logarithm of the error against the step, from 0 to 20 steps. Three broken lines start near the top, stay level or fall slowly for a few steps, and then drop steeply below 10 to the minus 14."}</metadata>
+<metadata id="m3-figure">{"name": "a2-spec-newton", "source": "figs/A2/a2-spec-newton.py", "function": "newton", "labels": ["fig:spec-newton"], "sha256": "cc6c0c6ee75af3494632e4064493d3e01360da09ae94c26b412f36e865f8a350", "alt": "A plot of the logarithm of the error against the step, from 0 to 20 steps. Three broken lines start near 1. The lines for a shear and for a random matrix fall faster and faster to about 10 to the minus 15 at steps 6 and 7. The line for a matrix with condition number 10 to the 4 first jumps up, falls slowly until about step 14, and then drops to about 10 to the minus 12 at step 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.66pt" height="151.63pt" viewBox="0 0 340.66 151.63">
 <!-- figure n11-eks-contact from figs/N11/n11-eks-contact.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eks-contact", "source": "figs/N11/n11-eks-contact.py", "function": "draw", "labels": [], "sha256": "27b7907ae87cd49c44c9231ebbdb7b8b7b1a4ce126ae1b9fbce07cabc096ceae", "alt": "The graph of a function on (0, 1) with several humps, zero at both ends. A dashed concave curve lies above it. The two agree on the tops of the humps, drawn thick. Thick segments on the axis mark the same places, and one tangent line at a contact point lies above the whole graph."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eks-contact", "source": "figs/N11/n11-eks-contact.py", "function": "draw", "labels": [], "sha256": "e90347b87b04400493f11c9efe2bc760f780f863a637121dccc64e480fe77e63", "alt": "The graph of a function on (0, 1) with several humps, zero at both ends. A dashed concave curve lies above it. The two agree on a piece at the left end, on a short piece at the top of the middle hump and on a piece at the right end, drawn thick. Thick segments on the axis mark the same places, and one tangent line at a contact point lies above the whole graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

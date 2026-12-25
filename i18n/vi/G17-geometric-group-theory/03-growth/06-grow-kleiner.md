@@ -1,7 +1,7 @@
 ---
 title: "Định lý Kleiner"
 source: content/G17-geometric-group-theory/03-growth/06-grow-kleiner.md
-source_hash: "1eedc6c1"
+source_hash: "bfdc344e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ |f(xg) - f(x)|^2 \leq k \sum_{i=1}^{k} |f(xg_{i-1}s_i) - f(xg_{i-1})|^2 \leq 
 Giả sử $x$ và $xg$ đều nằm trong $B(R)$. Điểm $xg_{i-1}$ có khoảng cách $i - 1$ đến $x$ và khoảng cách không quá $k - i + 1$ đến $xg$. Số nhỏ hơn trong hai số này không quá $\frac{k}{2} \leq R$, nên $xg_{i-1} \in B(2R)$. Với $g$ và $i$ cố định, ánh xạ $x \mapsto xg_{i-1}$ là đơn ánh. Vậy tổng theo mọi $x$ như thế không quá $k^2 \sum_{B(2R)} |\nabla f|^2 \leq 4R^2 \sum_{B(2R)} |\nabla f|^2$. Có $b(2R)$ phần tử $g$. Nhân với $\frac{1}{2b(R)}$ ta được điều cần chứng minh.
 :::
 
-Nhân tử $b(2R)/b(R)$ bị chặn nếu sự tăng trưởng là đa thức và bán kính là tốt. Trong một nhóm tự do, nó vào khoảng $3^R$, và bất đẳng thức nói rất ít.
+Nhân tử $b(2R)/b(R)$ bị chặn nếu sự tăng trưởng là đa thức và bán kính là tốt. Trong một nhóm tự do hạng $2$, nó vào khoảng $3^R$, và bất đẳng thức nói rất ít.
 
 ::: lemma lem:grow-reverse-poincare (Bất đẳng thức ngược cho hàm điều hòa)
 Cho $R \geq 1$ là một số nguyên và cho $f \colon G \to \mathbb{R}$ là hàm điều hòa. Khi đó ta có

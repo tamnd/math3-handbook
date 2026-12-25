@@ -39,9 +39,9 @@ assert N2 == [2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335]
 assert all(search(n) == gauss(n) for n in range(1, 11))
 assert all((2 ** n - 2 ** (n // 2 + 1)) / n < gauss(n) <= 2 ** n / n for n in NS)
 
-ALT = ("A chart with n from 1 to 12 across and a logarithmic scale up, from 1 to 1000. Dots mark N_2(n): 2, 1, 2, "
-       "3, 6, 9, 18, 30, 56, 99, 186, 335. A curve shows 2^n/n. The dots for n = 1 to 4 lie a little off the curve; "
-       "from n = 5 on they lie close to it.")
+ALT = ("A chart with n from 1 to 12 across and a logarithmic scale up, from 1 to 1000. Dots mark N_2(n): 2, 1, 2, 3, "
+       "6, 9, 18, 30, 56, 99, 186, 335. A curve shows 2^n/n. The dots for n = 2, 3 and 4 lie a little below the "
+       "curve; the others lie on it or close to it.")
 
 
 @figure("a4-irrt-count", size=(WIDE, 2.4), aspect="auto", alt=ALT)

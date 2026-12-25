@@ -1,12 +1,12 @@
 ---
 title: "Phương pháp Weyl"
 source: content/T3-analytic-number-theory/09-exponential-sums/03-anex-weyl.md
-source_hash: "f2c6a659"
+source_hash: "41a3928f"
 translator: agent
 reviewed_by: ""
 ---
 
-Từ $n$ tới $n + 1$, pha $n^2\alpha$ thay đổi một lượng $(2n + 1)\alpha$, và lượng này chạy qua mọi giá trị modulo 1. Ý tưởng của Weyl là xét $|S|^2$ thay cho $S$. Trong bình phương này có các tích của hai số hạng, và pha của mỗi tích là một hiệu.
+Từ $n$ tới $n + 1$, pha $n^2\alpha$ thay đổi một lượng $(2n + 1)\alpha$, và với $\alpha$ vô tỉ, lượng này đến gần mọi giá trị modulo 1. Ý tưởng của Weyl là xét $|S|^2$ thay cho $S$. Trong bình phương này có các tích của hai số hạng, và pha của mỗi tích là một hiệu.
 
 ## Bình phương của một tổng
 
@@ -44,7 +44,7 @@ Hằng số không phụ thuộc vào các hệ số, cũng không phụ thuộc
 
 *Bước 1: các tổng tuyến tính.* Theo @lem:anex-differencing và @lem:anex-geometric, $|S|^K$ không vượt quá $(2N)^{K - k}$ nhân với tổng của $\min(N, \frac12 \lVert k! \, h_1 \cdots h_{k - 1} \alpha \rVert^{-1})$ theo các $h_i$.
 
-*Bước 2: đưa về một biến.* Nếu tích của các $h_i$ bằng 0, thì một trong chúng bằng 0. Có nhiều nhất $(k - 1) (2N)^{k - 2}$ cách chọn như vậy, và mỗi cách cho $N$. Trong các số hạng khác, đặt $m = k! \, |h_1 \cdots h_{k - 1}|$, nên $1 \le m \le k! \, N^{k - 1}$. Mỗi $m$ cho trước đến từ nhiều nhất $2^{k - 1} \tau(m)^{k - 1}$ cách chọn, vì mỗi $|h_i|$ là một ước của $m$. Số này là $O_{k, \varepsilon}(N^\varepsilon)$ theo *cận cho số ước* $\tau(m) = O_\varepsilon(m^\varepsilon)$, đúng với mỗi $\varepsilon > 0$. (Chứng minh: $\tau(m) m^{-\varepsilon}$ là tích của các số $\frac{j + 1}{p^{j\varepsilon}}$ theo các lũy thừa nguyên tố $p^j$ trong $m$. Nếu $p^\varepsilon \ge 2$, mỗi số như vậy không vượt quá $\frac{j + 1}{2^j} \le 1$. Với mỗi số nguyên tố trong hữu hạn số nguyên tố còn lại, nó bị chặn.) Do đó $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$, với tổng lấy theo $m \le k! \, N^{k - 1}$.
+*Bước 2: đưa về một biến.* Nếu tích của các $h_i$ bằng 0, thì ít nhất một trong chúng bằng 0. Có nhiều nhất $(k - 1) (2N)^{k - 2}$ cách chọn như vậy, và mỗi cách cho $N$. Trong các số hạng khác, đặt $m = k! \, |h_1 \cdots h_{k - 1}|$, nên $1 \le m \le k! \, N^{k - 1}$. Mỗi $m$ cho trước đến từ nhiều nhất $2^{k - 1} \tau(m)^{k - 1}$ cách chọn, vì mỗi $|h_i|$ là một ước của $m$. Số này là $O_{k, \varepsilon}(N^\varepsilon)$ theo *cận cho số ước* $\tau(m) = O_\varepsilon(m^\varepsilon)$, đúng với mỗi $\varepsilon > 0$. (Chứng minh: $\tau(m) m^{-\varepsilon}$ là tích của các số $\frac{j + 1}{p^{j\varepsilon}}$ theo các lũy thừa nguyên tố $p^j$ trong $m$. Nếu $p^\varepsilon \ge 2$, mỗi số như vậy không vượt quá $\frac{j + 1}{2^j} \le 1$. Với mỗi số nguyên tố trong hữu hạn số nguyên tố còn lại, nó bị chặn.) Do đó $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$, với tổng lấy theo $m \le k! \, N^{k - 1}$.
 
 *Bước 3: tổng của các giá trị nhỏ nhất.* Theo @lem:anex-sum-minima (a), tổng theo $m$ không vượt quá $(k! \, N^{k - 1} q^{-1} + 1) (3N + q \log 8q)$. Biểu thức này là $O_{k, \varepsilon}(N^\varepsilon (N^k q^{-1} + N^{k - 1} + N + q))$, vì $\log 8q = O_{k, \varepsilon}(N^\varepsilon)$ với $q \le N^k$ và $N \ge 2$. (Với $N = 1$, định lý không nói gì.) Vì $k \ge 2$, số hạng $N$ không vượt quá $N^{k - 1}$. Gộp lại, ta được
 $$ |S|^K = O_{k, \varepsilon}\Big( N^{K + 2\varepsilon} \Big( \frac1q + \frac1N + \frac{q}{N^k} \Big) \Big) . $$

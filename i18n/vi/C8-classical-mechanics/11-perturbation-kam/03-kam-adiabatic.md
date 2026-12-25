@@ -1,7 +1,7 @@
 ---
 title: "Bất biến đoạn nhiệt"
 source: content/C8-classical-mechanics/11-perturbation-kam/03-kam-adiabatic.md
-source_hash: "c3028666"
+source_hash: "64057ded"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,15 @@ Một hàm $A(q, p, \tau)$ là một **bất biến đoạn nhiệt** của $H(q
 $$ \bigl\lvert A\bigl( q(t), p(t), \varepsilon t \bigr) - A\bigl( q(0), p(0), 0 \bigr) \bigr\rvert < \kappa \qquad \text{với } 0 \le t \le \frac1\varepsilon . $$ {#eq:kam-adiabatic-def}
 :::
 
+::: lean def:kam-adiabatic-invariant
+:::
+
 ::: proposition prop:kam-adiabatic (Tác dụng là một bất biến đoạn nhiệt)
 Giả sử với mỗi $\tau$ cố định trong một khoảng mở chứa $[0, 1]$ hệ $H(q, p, \tau)$ có các biến tác dụng-góc $(\varphi, I)$ trên một miền với $a < I < b$. Ở đây $I$ là diện tích bên trong quỹ đạo kín chia cho $2\pi$. Cho các biến phụ thuộc trơn vào $\tau$, và cho tần số là $\nu(I, \tau) > 0$. Cho $a < a' < b' < b$. Khi đó tồn tại $C$ và $\varepsilon_0 > 0$ sao cho với $0 < \varepsilon < \varepsilon_0$ mỗi nghiệm có $a' \le I(0) \le b'$ thỏa mãn
 $$ \lvert I(t) - I(0)\rvert \le C\varepsilon \qquad \text{với } 0 \le t \le \frac1\varepsilon . $$ {#eq:kam-adiabatic-bound}
+:::
+
+::: lean prop:kam-adiabatic
 :::
 
 Bạn chứng minh điều này trong @exr:kam-adiabatic. Hai sự kiện làm nên chứng minh. Thứ nhất, dọc theo một nghiệm $I' = \varepsilon g(\varphi, I, \tau)$, vì $I$ không đổi khi $\tau$ đứng yên. Thứ hai, trung bình của $g$ theo $\varphi$ là $0$. Lý do là một diện tích. Ánh xạ $(\varphi, I) \mapsto (q, p)$ giữ nguyên diện tích với mỗi $\tau$. Vậy đường cong $I = \text{const}$ bao cùng một diện tích $2\pi I$ với mỗi $\tau$, và các điểm của nó di chuyển ra ngoài nhiều như vào trong. Khi đó nguyên lý trung bình hóa cho $J' = 0$, và với một góc và $\nu > 0$ nó đúng với sai số cỡ $\varepsilon$.

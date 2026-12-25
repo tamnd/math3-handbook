@@ -39,8 +39,9 @@ lg = math.log10
 
 ALT = ("Sixty falling curves over the step from 1 to 100, twenty for each number of columns, with the gap to the "
        "optimal value of the convex problem on a log scale. All start near 10^5. The curves for 12 columns level off "
-       "together at 363. The curves for 16 columns, the rank of the solution, spread out: most fall below 10^-2, "
-       "some stay on a plateau longer and end near 1. The curves for 20 columns stay together and end below 10^-2.")
+       "together at 363. The curves for 16 columns, the rank of the solution, spread out: most fall below 10^-2, and "
+       "two stay on a plateau longer and end near 3 and 0.04. The curves for 20 columns stay together and end below "
+       "10^-2.")
 
 
 @figure("c5-mcp-als", size=(WIDE, 2.4), aspect="auto", alt=ALT)

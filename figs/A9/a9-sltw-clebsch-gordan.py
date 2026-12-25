@@ -15,9 +15,9 @@ for s, h in enumerate(HOOKS):
 S = 0.62
 X0, DX = 3.0, 0.52               # the strings on the right
 FILL = [tint("accent", 0.55), tint("accent", 0.82), None]
-ALT = ("The grid of weights of V(3) tensor V(2) with three shaded hooks. The outer hook 5, 3, 1, -1, -3, -5 is V(5), "
-       "the middle hook 3, 1, -1, -3 is V(3), and the inner hook 1, -1 is V(1). "
-       "On the right each hook is laid out as a string of dots over its weights.")
+ALT = ("The grid of weights of V(3) tensor V(2) with three hooks, the outer one dark, the middle one light and the "
+       "inner one white. The outer hook 5, 3, 1, -1, -3, -5 is V(5), the middle hook 3, 1, -1, -3 is V(3), and the "
+       "inner hook 1, -1 is V(1). On the right each hook is laid out as a string of dots over its weights.")
 
 
 @figure("a9-sltw-clebsch-gordan", size=(FULL, 2.0), alt=ALT)

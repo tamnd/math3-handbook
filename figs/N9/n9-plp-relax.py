@@ -56,9 +56,9 @@ for w, _ in FACTORS:
     CURVES[w] = errs
 FLOOR = -10.6
 
-ALT = ("A graph of the largest error on a logarithmic scale from 1 down to 10^-10, against the number of sweeps from 0 to "
-       "300. The curve for the factor 1 falls hardly at all. The curve for 1.5 falls along a straight line to about "
-       "10^-5. The curve for 1.82 falls steeply and reaches 10^-10 near 150 sweeps.")
+ALT = ("A graph of the largest error on a logarithmic scale from 1 down to 10^-10, against the number of sweeps from "
+       "0 to 300. The curve for the factor 1 falls slowly, to about 0.03. The curve for 1.5 falls along a straight "
+       "line to a little below 10^-4. The curve for 1.82 falls steeply and reaches 10^-10 near 150 sweeps.")
 
 
 @figure("n9-plp-relax", size=(WIDE * 0.9, 2.3), aspect="auto", alt=ALT)

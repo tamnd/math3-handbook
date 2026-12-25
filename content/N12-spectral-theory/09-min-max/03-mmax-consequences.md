@@ -30,7 +30,7 @@ $N(\lambda, A)$ is the supremum of the dimensions of the subspaces $L \subset Q(
 :::
 
 ::: proof
-Call the supremum $d$. If $L$ is such a subspace and $\dim L > N(\lambda, A)$, then, as in the proof of @thm:mmax-min-max, the map $u \mapsto E((-\infty, \lambda)) u$ on $L$ has a kernel, and a $u \ne 0$ in it has $q(u) \ge \lambda \lVert u \rVert^2$ by @eq:mmax-form-measure. So $d \le N(\lambda, A)$. Conversely, let $L$ be a finite-dimensional subspace of $\operatorname{ran} E((-\infty, \lambda))$. For $u \in L$ the measure $\mu_u$ is carried by $[m, \lambda)$, so $u \in D(A)$, and for $u \ne 0$
+Call the supremum $d$. If $L$ is such a subspace and $\dim L > N(\lambda, A)$, then, as in the proof of @thm:mmax-min-max, the map $u \mapsto E((-\infty, \lambda)) u$ on $L$ has a nonzero kernel, and a $u \ne 0$ in it has $q(u) \ge \lambda \lVert u \rVert^2$ by @eq:mmax-form-measure. So $d \le N(\lambda, A)$. Conversely, let $L$ be a finite-dimensional subspace of $\operatorname{ran} E((-\infty, \lambda))$. For $u \in L$ the measure $\mu_u$ is carried by $[m, \lambda)$, so $u \in D(A)$, and for $u \ne 0$
 $$ \lambda \lVert u \rVert^2 - q(u) = \int_{[m, \lambda)} (\lambda - t) \, d\mu_u(t) > 0 , $$
 since the integrand is positive and $\mu_u \ne 0$. So $d \ge \dim L$, and $d \ge N(\lambda, A)$, also when $N(\lambda, A) = \infty$.
 :::

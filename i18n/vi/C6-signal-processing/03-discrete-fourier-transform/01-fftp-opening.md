@@ -1,7 +1,7 @@
 ---
 title: "Đọc một phổ"
 source: content/C6-signal-processing/03-discrete-fourier-transform/01-fftp-opening.md
-source_hash: "0b305a43"
+source_hash: "14720f3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $N$ mẫu được lấy ở tốc độ $F$. **Ngăn tần số** $k$ là c
 
 Các tần số khác nhau $F$ có cùng các mẫu (@prop:smpl-folding). Vì vậy ngăn $k > \frac N2$ cũng ứng với tần số âm $\frac{(k - N)F}{N}$. Mệnh đề tiếp theo cho biết các số $X[k]$ từ đâu mà có. Hãy mở rộng bản ghi bằng cách đặt $x[n] = 0$ với mọi $n \in \mathbb{Z}$ còn lại. Đó là [tín hiệu cắt]{.idx}, và theo @eq:ltis-transform nó có biến đổi $\hat x(\omega) = \sum_{n=0}^{N-1} x[n]\, e^{-in\omega}$.
 
-::: proposition prop:fftp-bins (Các ngăn là mẫu của một đường cong)
+::: proposition prop:fftp-bins (Các ngăn là mẫu của một đường cong) {lean="none: thư viện này chỉ có phần (c) về bản ghi thực, chưa có việc các ô là mẫu của một đường cong"}
 Cho $x[0], \dots, x[N-1]$ là một bản ghi có biến đổi $X$ như trong @eq:fftp-dft, và cho $\hat x$ là biến đổi của tín hiệu cắt.
 
 (a) $X[k] = \hat x\big( \frac{2\pi k}{N} \big)$ với $k = 0, \dots, N - 1$.
@@ -29,9 +29,6 @@ Cho $x[0], \dots, x[N-1]$ là một bản ghi có biến đổi $X$ như trong @
 (b) Cho $L \ge N$. Biến đổi $Y$ của $x$ sau khi nối thêm $L - N$ số không có $Y[k] = \hat x\big( \frac{2\pi k}{L} \big)$.
 
 (c) Nếu $x$ thực thì $X[N - k] = \overline{X[k]}$ với $1 \le k \le N - 1$. Vậy các phần tử $X[0], \dots, X[\lfloor N/2 \rfloor]$ xác định mọi phần tử khác.
-:::
-
-::: lean prop:fftp-bins
 :::
 
 Chứng minh là @exr:fftp-bins. Phần (c) là lý do khiến một chương trình dành cho tín hiệu thực chỉ in ra các ngăn từ $0$ đến $\frac N2$, ứng với các tần số từ $0$ đến tần số gấp $\frac F2$.

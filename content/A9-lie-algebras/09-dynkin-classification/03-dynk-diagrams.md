@@ -59,7 +59,7 @@ The entry $-2$ stands at $(i, j)$ when the arrow goes from $i$ to $j$. With the 
 
 ## Connected diagrams
 
-::: proposition prop:dynk-connected (Connected diagrams and irreducible root systems)
+::: proposition prop:dynk-connected (Connected diagrams and irreducible root systems) {lean="none: this library has only that the diagram of an irreducible root system is connected, not the converse and not the components"}
 A root system is irreducible if and only if the Dynkin diagram of a base is connected. In general the connected components of the diagram are the Dynkin diagrams of the irreducible parts of $\Phi$.
 :::
 
@@ -67,9 +67,6 @@ A root system is irreducible if and only if the Dynkin diagram of a base is conn
 The diagram is not connected exactly when $\Delta$ is the union of two nonempty subsets without an edge between them. No edge means orthogonal. So the first claim is @prop:rsys-irreducible-base.
 
 For the second claim let $\Phi$ be the orthogonal union of its irreducible parts $\Phi_1, \dots, \Phi_m$, and put $\Delta_k = \Delta \cap \Phi_k$. A root $\beta \in \Phi_k$ is a combination of $\Delta$. The spans of the parts are orthogonal to each other, so only elements of $\Delta_k$ occur. So $\Delta_k$ is a base of $\Phi_k$. Its diagram is connected by the first claim, and there is no edge between $\Delta_k$ and $\Delta_l$ for $k \neq l$.
-:::
-
-::: lean prop:dynk-connected
 :::
 
 So it is enough to find the connected diagrams. For a semisimple Lie algebra the components of the diagram belong to the simple ideals, by @thm:rsys-simple-irreducible and @thm:kill-simple-ideals.

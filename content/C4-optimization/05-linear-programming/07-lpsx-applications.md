@@ -10,6 +10,9 @@ This section applies the duality theorem to two classic problems, matrix games a
 An $m \times n$ matrix $P$ defines a **matrix game**. The row player chooses a row $i$ and the column player a column $j$, at the same time, and the column player pays $P_{ij}$ to the row player. A **mixed strategy** of the row player is a vector $y \in \Delta_m$, the probabilities of the rows, and a mixed strategy of the column player is an $x \in \Delta_n$. When both play mixed strategies, independently, the expected payment is $\langle y, Px \rangle$.
 :::
 
+::: lean def:lpsx-matrix-game
+:::
+
 Here $\Delta_m = \{ y \in \mathbb{R}^m : y \ge 0 , \ \sum_i y_i = 1 \}$ is the simplex of probability vectors, as in Chapter 4. For a fixed $y$, the function $x \mapsto \langle y, Px \rangle = \langle P^{\mathsf T} y, x \rangle$ is linear on $\Delta_n$, so its minimum is at a vertex: $\min_{x \in \Delta_n} \langle y, Px \rangle = \min_j (P^{\mathsf T} y)_j$. The column player's best answer to a known $y$ is a pure strategy. In the same way $\max_{y \in \Delta_m} \langle y, Px \rangle = \max_i (Px)_i$.
 
 ::: theorem thm:lpsx-minimax (Minimax theorem)
@@ -24,6 +27,9 @@ $$ \begin{aligned} & \text{minimize } s \quad \text{subject to} \quad s \mathbf 
 By the table of @sec:lpsx-duality the second problem is the dual of the first. The $m$ constraints $\ge$ of the first get the dual variables $y_i \ge 0$, and its equation gets the free variable $t$. The column of $x_j \ge 0$ gives the constraint $t - (P^{\mathsf T} y)_j \le 0$, and the free variable $s$ gives the equation $\sum_i y_i = 1$. Both problems are feasible: take any $x \in \Delta_n$ with $s = \max_i (Px)_i$, and any $y \in \Delta_m$ with $t = \min_j (P^{\mathsf T} y)_j$. So the first has a finite value, bounded below by the value of any feasible $t$. By @thm:lpsx-duality both have optimal solutions $(x^*, s^*)$ and $(y^*, t^*)$ with $s^* = t^* =: v$, and at the optimum $s^* = \max_i (Px^*)_i$ and $t^* = \min_j (P^{\mathsf T} y^*)_j$. This is @eq:lpsx-minimax. Then
 $$ \max_y \min_x \langle y, Px \rangle \ge \min_j (P^{\mathsf T} y^*)_j = v = \max_i (P x^*)_i \ge \min_x \max_y \langle y, Px \rangle , $$
 and @prop:ldual-minimax-inequality gives the other inequality.
+:::
+
+::: lean thm:lpsx-minimax
 :::
 
 The **minimax theorem** is @thm:ldual-von-neumann, now proved by linear programming, and the pair $(y^*, x^*)$ is a saddle point of $\langle y, Px \rangle$ as in @def:ldual-saddle-point. The number $v$ is the value of the game. The row player can secure $v$ by playing $y^*$, and the column player can hold the payment to $v$ by playing $x^*$.

@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng thực"
 source: content/T3-analytic-number-theory/04-characters-l-functions/04-anch-real.md
-source_hash: "7b5bfd28"
+source_hash: "bebf9813"
 translator: agent
 reviewed_by: ""
 ---

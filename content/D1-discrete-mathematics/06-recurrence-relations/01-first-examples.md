@@ -33,15 +33,12 @@ Draw $n$ straight lines in the plane. Into how many regions do they cut it? The 
 One, two, three and four lines in general position cut the plane into 2, 4, 7 and 11 regions. Each window contains all the crossing points, so each region of the plane meets the window.
 :::
 
-::: proposition prop:lines-regions (Lines in the plane)
+::: proposition prop:lines-regions (Lines in the plane) {lean="none: this library has only the numbers given by the recurrence, not the regions of the plane"}
 For each $n \ge 1$, $L_n = L_{n-1} + n$. So $L_n = 1 + \frac{n(n+1)}{2}$ for each $n \ge 0$.
 :::
 
 ::: proof
 Take $n$ lines in general position, and remove the last one. The other $n - 1$ lines are in general position and make $L_{n-1}$ regions. Now draw the last line again. It meets each of the other lines in one point, and these $n - 1$ points are distinct, since no three lines pass through one point. The points cut the last line into $n$ pieces: two half lines and $n - 2$ segments. Each piece runs through one region of the $n - 1$ lines and cuts it into two. So the last line adds exactly $n$ regions. The formula follows by induction, since $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
-:::
-
-::: lean prop:lines-regions
 :::
 
 The count does not depend on the choice of the lines, as long as they are in general position. Two parallel lines, or three lines through one point, give fewer regions (@chk:rec-first-examples).

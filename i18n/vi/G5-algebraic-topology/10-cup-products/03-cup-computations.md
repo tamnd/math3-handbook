@@ -1,7 +1,7 @@
 ---
 title: "Các phép tính"
 source: content/G5-algebraic-topology/10-cup-products/03-cup-computations.md
-source_hash: "33bc5988"
+source_hash: "fe20bb86"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vậy $\partial \sigma = \partial \tau = a + b - c$. Với một đơn hình $2$
 Phức Delta của mặt xuyến, một hình vuông với các cạnh đối diện được dán lại và đường chéo $c$. Đối chu trình $\alpha = a^* + c^*$ được vẽ thành đường cong thẳng đứng $A'$, cắt $a$ và $c$ một lần và không gặp $b$. Đối chu trình $\beta = b^* + c^*$ là đường cong nằm ngang $B'$. Trong mỗi tam giác, một mũi tên nét liền đánh dấu cạnh trước, được nhân tử thứ nhất của tích cup đọc, và một mũi tên nét đứt đánh dấu cạnh sau, được nhân tử thứ hai đọc.
 :::
 
-::: proposition prop:cup-torus (Vành của mặt xuyến)
+::: proposition prop:cup-torus (Vành của mặt xuyến) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $\alpha, \beta \in H^1(T)$ là cơ sở đối ngẫu với các vòng $a$ và $b$, và cho $\gamma \in H^2(T)$ là phần tử sinh với $\gamma [T] = 1$, trong đó $[T] = [\sigma - \tau]$ sinh ra $H_2(T)$. Khi đó
 $$ \alpha \smile \alpha = \beta \smile \beta = 0 , \qquad \alpha \smile \beta = \gamma = - \beta \smile \alpha . $$ {#eq:cup-torus}
 :::
@@ -59,7 +59,7 @@ Vậy trong cơ sở $\alpha$, $\beta$, tích cup $H^1 \times H^1 \to H^2$ có m
 
 Cho $x_0 \in X$ và $y_0 \in Y$ là các điểm sao cho $(X, \{ x_0 \})$ và $(Y, \{ y_0 \})$ là các cặp tốt. Cho $i_X \colon X \to X \vee Y$ và $i_Y$ là các phép nhúng, cho $r_X \colon X \vee Y \to X$ là ánh xạ gửi $Y$ tới $x_0$, và $r_Y$ là ánh xạ tương tự cho $Y$.
 
-::: proposition prop:cup-wedge (Vành của một tổng nêm)
+::: proposition prop:cup-wedge (Vành của một tổng nêm) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Với $n \ge 1$, ánh xạ $(a, b) \mapsto r_X^* a + r_Y^* b$ là một đẳng cấu $H^n(X; R) \oplus H^n(Y; R) \to H^n(X \vee Y; R)$, với nghịch đảo $(i_X^*, i_Y^*)$. Với $a \in H^p(X; R)$ và $b \in H^q(Y; R)$ trong đó $p, q \ge 1$,
 $$ r_X^* a \smile r_Y^* b = 0 . $$
 Vậy ở các bậc $n \ge 1$, vành của $X \vee Y$ là tích của các vành của $X$ và $Y$.
@@ -69,7 +69,7 @@ Vậy ở các bậc $n \ge 1$, vành của $X \vee Y$ là tích của các vàn
 Các phép nhúng cho một ánh xạ xích $C_\bullet(X, x_0) \oplus C_\bullet(Y, y_0) \to C_\bullet(X \vee Y, x_0)$ giữa các phức xích tự do. Nó là một đẳng cấu trên đồng điều theo @eq:exc-wedge, nên theo @cor:coh-quasi-iso nó là một đẳng cấu trên đối đồng điều. Với $n \ge 1$, các nhóm tương đối của một cặp $(Z, \text{point})$ bằng các nhóm tuyệt đối, theo dãy của cặp. Vậy $(i_X^*, i_Y^*)$ là một đẳng cấu với $n \ge 1$. Bây giờ $r_X i_X$ là ánh xạ đồng nhất, còn $r_X i_Y$ là hằng, nên nó cảm sinh $0$ ở các bậc $n \ge 1$. Do đó $(i_X^*, i_Y^*)$ gửi $r_X^* a + r_Y^* b$ tới $(a, b)$, và nó là ánh xạ ngược. Về tích, $i_X^*(r_X^* a \smile r_Y^* b) = a \smile (r_Y i_X)^* b = 0$, và tương tự $i_Y^*$ của tích là $0$. Vì $(i_X^*, i_Y^*)$ là đơn ánh ở bậc $p + q$, tích bằng $0$.
 :::
 
-::: proposition prop:cup-torus-not-wedge (Mặt xuyến không phải là một tổng nêm)
+::: proposition prop:cup-torus-not-wedge (Mặt xuyến không phải là một tổng nêm) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Mặt xuyến $T^2$ và $W = S^1 \vee S^1 \vee S^2$ có các nhóm đối đồng điều đẳng cấu nhưng không tương đương đồng luân. Với mọi vành hệ số $R \ne 0$, mỗi tích của hai lớp bậc $1$ bằng $0$ trong $H^*(W; R)$, nhưng không như vậy trong $H^*(T^2; R)$.
 :::
 
@@ -87,7 +87,7 @@ là ánh xạ đồng nhất trên các vòng $a_i$ và $b_i$ (@fig:cup-genus-tw
 Mặt $M_2$ giống $2$. (a) Hình bát giác với từ $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ và đường chéo cắt nó thành $P_1$ và $P_2$. (b) Các đường cong trên mặt đại diện cho các lớp $\alpha_1, \beta_1, \alpha_2, \beta_2$, giống như $A'$ và $B'$ đại diện cho $\alpha$ và $\beta$ trong @fig:cup-torus-delta. Các đường cong của $\alpha_i$ và $\beta_i$ gặp nhau tại một điểm, còn các đường cong của các quai khác nhau thì không gặp nhau. Vậy $\alpha_i \beta_i$ là phần tử sinh, và các tích khác của hai đường cong khác nhau bằng $0$.
 :::
 
-::: proposition prop:cup-surfaces (Vành của một mặt)
+::: proposition prop:cup-surfaces (Vành của một mặt) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $\alpha_1, \beta_1, \ldots, \alpha_g, \beta_g \in H^1(M_g)$ là cơ sở đối ngẫu với các vòng $a_1, b_1, \ldots, a_g, b_g$, và cho $\gamma \in H^2(M_g)$ là phần tử sinh với $\gamma [M_g] = 1$. Khi đó
 $$ \alpha_i \beta_i = \gamma = - \beta_i \alpha_i , $$
 và mọi tích khác của hai phần tử cơ sở bằng $0$. Vậy ma trận của tích cup trên $H^1(M_g)$ là ma trận khối với $g$ khối $\left( \begin{smallmatrix} 0 & 1 \\ -1 & 0 \end{smallmatrix} \right)$ trên đường chéo.

@@ -60,10 +60,10 @@ def arc(c, r):
     return [half_circle(c, r, t) for t in np.linspace(-t1, t1, 161)]
 
 
-ALT = ("Two panels. Left: a pseudosphere, a horn that is widest at its flat bottom rim and narrows upward to a thin "
-       "spike, with three curves that rise from the rim, turn and fall back to it, and two meridians that run straight "
-       "up. Right: a horizontal strip of the half-plane above the line v = 1 with three half-circle arcs that start and "
-       "end on that line and two vertical lines; these are the same curves.")
+ALT = ("Two panels. Left: a pseudosphere, a horn that is widest at its flat bottom rim and narrows upward to an open "
+       "neck, where the picture is cut off, with three curves that rise from the rim, turn and fall back to it, and "
+       "two meridians that run straight up. Right: a horizontal strip of the half-plane above the line v = 1 with "
+       "three half-circle arcs that start and end on that line and two vertical lines; these are the same curves.")
 STYLE = [("series1", 1.0), ("series2", 1.0), ("series3", 1.0)]
 
 

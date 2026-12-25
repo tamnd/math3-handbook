@@ -14,7 +14,7 @@ Phillips proved the theorem on submersions of open manifolds in 1967 [@phillips1
 
 ## Where it goes
 
-The turning number of plane curves also belongs to G3, where it is studied together with curvature. G10 comes back to isometric embeddings. There the smooth case is rigid in many situations in which the $C^1$ case of @thm:hpri-nash-kuiper is flexible. G36 treats the border between flexible and rigid problems, with symplectic and contact manifolds as the main field.
+The turning number of plane curves also belongs to G3, where it is studied together with curvature. G3 also treats isometric embeddings of surfaces, in its Chapter 12. There the smooth case is rigid in many situations in which the $C^1$ case of @thm:hpri-nash-kuiper is flexible. G36 treats the border between flexible and rigid problems, with symplectic and contact manifolds as the main field.
 
 In this book the chapter is an end point: Chapters 9 and 10 do not use it. The proof of the h-principle by holonomic approximation in the book of Eliashberg and Mishachev is a second way to the theorems of @sec:hpri-flexible.
 

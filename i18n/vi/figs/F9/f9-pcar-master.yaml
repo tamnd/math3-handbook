@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-pcar-master.py in Vietnamese.
+alt:
+  f9-pcar-master: "Một khung lớn là poset P. Trong phần bên trái của khung này, một khung nhỏ hơn là X. Ba dải nằm ngang D_0, D_1 và D_2 đi ngang qua khung lớn, dải này ở dưới dải kia, và mỗi dải có ba chấm bên trong X. Điểm p nằm trong X, phía trên các dải. Điểm q nằm ngoài X, thấp hơn p, và một đoạn thẳng nối hai điểm này. Điểm r ở dưới q. Các đường nét đứt đi từ r đến một chấm trong mỗi dải."

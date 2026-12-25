@@ -1,0 +1,12 @@
+key: gill1977
+type: article
+authors: [John Gill]
+title: Computational complexity of probabilistic Turing machines
+journal: SIAM Journal on Computing
+volume: 6
+number: 4
+year: 1977
+pages: 675-695
+doi: 10.1137/0206049
+open: false
+note: Defines machines that toss coins and the classes BPP, RP, ZPP and PP by the errors of these machines.

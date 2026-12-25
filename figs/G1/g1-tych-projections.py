@@ -21,9 +21,10 @@ for k, bx in enumerate(BOXES):
 for i in range(3):
     corners = [cn[i] for bx in BOXES for cn in product(*bx)]
     assert min(corners) == BOXES[0][i][0] and max(corners) == BOXES[0][i][1]
-ALT = ("At the left, a cube drawn in perspective with three nested boxes inside it, each smaller and darker, around "
-       "a point x. At the right, three horizontal intervals labelled X 1, X 2 and X 3, each with three nested coloured "
-       "intervals around a point x 1, x 2 or x 3. Arrows labelled p 1, p 2 and p 3 go from the cube to the intervals.")
+ALT = ("At the left, a cube drawn in perspective with three nested boxes inside it, each smaller and with a thicker "
+       "line, around a point x. At the right, three horizontal intervals labelled X 1, X 2 and X 3, each with three "
+       "nested coloured intervals around a point x 1, x 2 or x 3. Arrows labelled p 1, p 2 and p 3 go from the cube "
+       "to the intervals.")
 
 
 def proj(p):

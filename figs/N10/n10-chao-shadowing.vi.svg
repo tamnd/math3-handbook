@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.2pt" height="165.95pt" viewBox="0 0 360.2 165.95">
 <!-- figure n10-chao-shadowing from figs/N10/n10-chao-shadowing.py, function shadowing; fig:chao-shadowing -->
-<metadata id="m3-figure">{"name": "n10-chao-shadowing", "source": "figs/N10/n10-chao-shadowing.py", "function": "shadowing", "labels": ["fig:chao-shadowing"], "sha256": "992b7e9515067278e25bac0687688e2f5f5303a960168cdd89e15ceba6de1e2a", "alt": "Two panels. Left: the unit square, with nine pairs of points numbered 0 to 8 scattered over it; in each pair a hollow dot and a dot in the accent lie close together, joined by a short segment. Right: nine bars for the distances between the pairs, all below a dashed line at the square root of 3 times delta, and most below a dotted line at delta."}</metadata>
+<metadata id="m3-figure">{"name": "n10-chao-shadowing", "source": "figs/N10/n10-chao-shadowing.py", "function": "shadowing", "labels": ["fig:chao-shadowing"], "sha256": "fd93ea97763e7aaeffb684744e35d91a0745209acace7b272d90278e5fcc7070", "alt": "Two panels. Left: the unit square, with nine pairs of points numbered 0 to 8 scattered over it; in each pair a hollow dot and a dot in the accent lie close together, joined by a short segment. Right: nine bars for the distances between the pairs, all below a dashed line at the square root of 3 times delta, and even below a dotted line at delta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

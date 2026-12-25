@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.11pt" height="133.01pt" viewBox="0 0 378.11 133.01">
 <!-- figure a10-drvf-circle from figs/A10/a10-drvf-circle.py, function circle; fig:drvf-circle -->
-<metadata id="m3-figure">{"name": "a10-drvf-circle", "source": "figs/A10/a10-drvf-circle.py", "function": "circle", "labels": ["fig:drvf-circle"], "sha256": "04d7ef3fe904f156b6cfe4d92e8eca5b15a1e715005ca0cadcab262d1c548026", "alt": "Left: a circle made of a colored left arc Z1 with the constant x and a black right arc Z2 with the constant y. They meet at the top in p and at the bottom in q. Right: the two arcs drawn apart, with dashed lines between their ends at p and at q, and x minus y written at both lines."}</metadata>
+<metadata id="m3-figure">{"name": "a10-drvf-circle", "source": "figs/A10/a10-drvf-circle.py", "function": "circle", "labels": ["fig:drvf-circle"], "sha256": "98a63d3d0c0335d8f03c5a5bd166189642cab0afb086d3029097b42499e96001", "alt": "Left: a circle made of a colored left arc Z1 and a black right arc Z2. They meet at the top in p and at the bottom in q. Right: the two arcs drawn apart, with the constant x at the left arc and the constant y at the right arc, with dashed lines between their ends at p and at q, and x minus y written at both lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

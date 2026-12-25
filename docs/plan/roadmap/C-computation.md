@@ -160,7 +160,7 @@ year: 4
 prereqs: [N8, C3, P1, C4]
 pages: 350
 msc: [94A, 42C, 65T]
-status: writing
+status: released
 ```
 
 **Why read it.** Sound, images and radio are functions sampled at discrete points. This volume teaches how to sample, filter and compress them, from the sampling theorem and the fast Fourier transform to wavelets and compressed sensing.
@@ -184,7 +184,7 @@ year: 4
 prereqs: [N4, G4]
 pages: 400
 msc: [70H, 70E, 70F, 37J]
-status: writing
+status: released
 ```
 
 **Why read it.** Classical mechanics is the source of the calculus of variations, symplectic geometry and much of dynamical systems. This volume states Newton's laws, rewrites them in the forms of Lagrange and Hamilton on manifolds, and uses the geometry to solve the integrable systems.

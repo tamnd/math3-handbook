@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C9-cryptography/01-security-definitions/summary.md
-source_hash: "0bb4c15e"
+source_hash: "21c2b6ca"
 translator: agent
 reviewed_by: ""
 ---

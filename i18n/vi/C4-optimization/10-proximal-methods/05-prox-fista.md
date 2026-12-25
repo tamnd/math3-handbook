@@ -1,7 +1,7 @@
 ---
 title: "FISTA"
 source: content/C4-optimization/10-proximal-methods/05-prox-fista.md
-source_hash: "e2c2f57d"
+source_hash: "0e952c54"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ A. Beck và M. Teboulle đặt động lượng của phương pháp Nesterov (@
 ::: definition def:prox-fista (FISTA)
 Cho $F = f + g$ như trong @eq:prox-composite, và cho $x_0 \in \operatorname{dom} g$. **FISTA** bắt đầu từ $y_0 = x_0$ và $t_0 = 1$, và với $k = 0, 1, 2, \dots$ đặt
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) , \qquad t_{k+1} = \frac{1 + \sqrt{1 + 4 t_k^2}}{2} , \qquad y_{k+1} = x_{k+1} + \frac{t_k - 1}{t_{k+1}} \big( x_{k+1} - x_k \big) . $$ {#eq:prox-fista}
+:::
+
+::: lean def:prox-fista
 :::
 
 Tên này viết tắt của thuật toán co rút và lấy ngưỡng lặp nhanh (fast iterative shrinkage-thresholding algorithm). Với $g = 0$ nó là @eq:nest-agd. Với lasso, dòng đầu là bước @eq:prox-ista lấy tại $y_k$. Vậy một bước của FISTA tốn cùng các tích với $A$ và $A^{\mathsf T}$ như một bước của ISTA, cộng thêm $O(n)$ cho động lượng.

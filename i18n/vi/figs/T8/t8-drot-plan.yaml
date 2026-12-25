@@ -1,0 +1,12 @@
+# Labels and alt text of figs/T8/t8-drot-plan.py in Vietnamese.
+'start': 'bắt đầu'
+'variables': 'các biến'
+'fractions': 'phân số'
+'degrees': 'các bậc'
+'small values': 'các giá trị nhỏ'
+"Roth's lemma": 'bổ đề Roth'
+'contradiction': 'mâu thuẫn'
+'$\mathrm{ind}\,P > \varepsilon/40$': '$\mathrm{ind}\,P > \varepsilon/40$'
+'$\mathrm{ind}\,P \leq \varepsilon/40$': '$\mathrm{ind}\,P \leq \varepsilon/40$'
+alt:
+  t8-drot-plan: "Bốn hộp trên một hàng, nối với nhau bằng các mũi tên từ trái sang phải: bắt đầu với epsilon, các biến với m và omega, phân số p_h/q_h, các bậc d_h cùng đa thức P. Từ hộp cuối, một mũi tên đi lên đến hộp các giá trị nhỏ, ind P > epsilon/40, và một mũi tên đi xuống đến hộp bổ đề Roth, ind P không quá epsilon/40. Các mũi tên từ hai hộp này gặp nhau tại chữ mâu thuẫn ở bên phải."

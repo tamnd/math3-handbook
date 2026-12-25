@@ -76,7 +76,8 @@ ROT = [rotation(mu, 6000, 4000) for mu in MUS]
 ALT = ("Three panels. (a) Dots of an orbit turning clockwise around a cross and closing in on it. (b) Dots of two "
        "orbits, one from near the cross and one from farther out, approaching a closed curve drawn in the accent "
        "colour around the cross. (c) Dots of the rotation number against mu from 2 to 2.25, decreasing from 1/6, "
-       "with a flat step at 1/7 around mu = 2.19 and another at 1/8 near mu = 2.24.")
+       "with flat steps, at 1/7 around mu = 2.19, at a value between 1/7 and 1/8 near mu = 2.23 and at 1/8 near mu = "
+       "2.24.")
 
 
 def plane(c, lo, hi):
@@ -96,7 +97,7 @@ def neimark_sacker(a, b, c):
     plane(a, P1 - 0.07, P1 + 0.07)
     for q in A[:120]:
         a.point(q, r=0.8, color="muted")
-    cross(a, P1, 0.005)
+    cross(a, P1, 0.009)
     a.caption = r"$\mu = 1.95$"
     plane(b, 0.15, 0.85)
     for q in IN[:500:2] + OUT[:120]:
@@ -105,7 +106,7 @@ def neimark_sacker(a, b, c):
     b.path(CURVE[::5] + [CURVE[0]], color="accent", width=style.CURVE)
     cross(b, P2)
     b.caption = r"$\mu = 2.1$"
-    c.view(1.985, 2.27, 0.115, 0.178)
+    c.view(1.985, 2.27, 0.115, 0.182)
     c.axes(2.0, 2.25, 0.12, 0.17, xlabel=r"\mu", ylabel="", xticks=(2.0, 2.1, 2.2), yticks=(1 / 8, 1 / 7, 1 / 6),
            yticklabels=(r"$\frac18$", r"$\frac17$", r"$\frac16$"), origin=(2.0, 0.12), zero="", over=0.01)
     c.segment((2.0, 1 / 7), (2.25, 1 / 7), color="muted", width=style.CONSTR, dash="dashed")

@@ -1,0 +1,12 @@
+key: elias1972
+type: article
+authors: [Peter Elias]
+title: The efficient construction of an unbiased random sequence
+journal: Annals of Mathematical Statistics
+volume: 43
+number: 3
+year: 1972
+pages: 865-870
+doi: 10.1214/aoms/1177692552
+open: true
+note: Turns blocks of independent tosses of a biased coin into an unbiased random sequence.

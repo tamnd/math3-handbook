@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-npcr-tfnp.py in Vietnamese.
+'known': 'đã biết'
+'solution': 'nghiệm'
+alt:
+  d14-npcr-tfnp: "Mười sáu chấm với các từ có bốn chữ cái. Hàng trên là một đường đi gồm bảy chấm từ 0000, một chấm rỗng có chữ “đã biết”, tới 1101: 0000, 0110, 1011, 0101, 1000, 0011, 1101. Phía dưới bên trái là một đường đi gồm bốn chấm: 0100, 1110, 1001, 0010. Phía dưới bên phải là một chu trình gồm năm chấm: 0001, 1010, 0111, 1111, 1100. Các đầu 1101, 0100 và 0010 có vòng tròn bao quanh và là các nghiệm."

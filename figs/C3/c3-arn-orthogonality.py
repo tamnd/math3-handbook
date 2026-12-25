@@ -30,10 +30,10 @@ assert all(1e-16 <= RES[k] * COMP[k] <= 6e-16 for k in KS)
 assert all(FULL[k] < 1e-15 for k in KS)
 assert min(k for k in KS if LOSS[k] > 1e-8) == 62 and min(k for k in KS if LOSS[k] > 1e-2) == 78
 
-ALT = ("A plot on a log scale against k from 10 to 80. The residual of the largest Ritz pair falls from about 2 "
-       "to below 10^{-14}. The component of the new Lanczos vector along the Ritz vector rises from 10^{-16} to "
-       "about 0.6, as a mirror image of the residual, and the loss of orthogonality follows it closely. A flat "
-       "dashed line near 10^{-16} shows the loss with full reorthogonalization.")
+ALT = ("A plot on a log scale against k from 10 to 80. The residual of the largest Ritz pair falls from about 2 to "
+       "below 10^{-14}. The component of the new Lanczos vector along the Ritz vector rises from 10^{-16} to about "
+       "0.15, as a mirror image of the residual, and the loss of orthogonality follows it closely. A flat dashed "
+       "line near 10^{-16} shows the loss with full reorthogonalization.")
 
 
 @figure("c3-arn-orthogonality", size=(WIDE, 2.5), aspect="auto", alt=ALT)

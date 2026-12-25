@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cố định một đỉnh của mỗi cây"
 source: content/G17-geometric-group-theory/06-bass-serre-theory/08-bsth-fa.md
-source_hash: "0864110d"
+source_hash: "63494df7"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Nếu $G$ không đếm được, thì điều kiện 1 thay đổi: nhóm $G$ k
 
 Giả sử $G$ không hữu hạn sinh. Vì $G$ đếm được, nó là hợp của các nhóm $G_0 \subsetneq G_1 \subsetneq G_2 \subsetneq \cdots$. Lấy các đỉnh của $T$ là các lớp kề $gG_n$ với mọi $n \geq 0$, với một cạnh từ $gG_n$ đến $gG_{n+1}$. Nếu $g^{-1}h \in G_k$, thì $gG_k = hG_k$, nên $T$ liên thông. Có đúng một cạnh bắt đầu tại mỗi đỉnh. Vậy một đường đi khép kín có độ dài dương đến một đỉnh có $n$ nhỏ nhất rồi rời đỉnh đó qua chính cạnh vừa đi. Các cạnh của nó không đôi một khác nhau, và $T$ là một cây. Nếu $G$ cố định đỉnh $gG_n$, thì $G = G_n$, và điều này sai.
 
-*Từ các điều kiện suy ra tính chất FA.* Cho $G$ tác động không đảo cạnh lên $T$. Theo @thm:bsth-structure, nhóm $G$ là nhóm cơ bản của một đồ thị các nhóm trên $Y = G \backslash T$. Nếu ta đưa mọi nhóm đỉnh đến $1$, thì ta được nhóm tự do trên các cạnh nằm ngoài một cây tối đại. Theo điều kiện 2, không có cạnh nào như vậy. Vậy các nhóm con ổn định của các đỉnh của $T_0$ sinh ra $G$, và hữu hạn nhóm trong số đó là đủ. Gọi $T_1 \subseteq T_0$ là một cây con hữu hạn chứa các đỉnh của chúng. Nếu $g$ cố định một đỉnh của $T_1$, thì $T_1$ và $gT_1$ gặp nhau. Vậy hợp của mọi $gT_1$ là một cây con được $G$ bảo toàn, với hữu hạn quỹ đạo các cạnh.
+*Từ các điều kiện suy ra tính chất FA.* Cho $G$ tác động không đảo cạnh lên $T$. Theo @thm:bsth-structure, nhóm $G$ là nhóm cơ bản của một đồ thị các nhóm trên $Y = G \backslash T$. Các nhóm đỉnh là các nhóm con ổn định của các đỉnh của một cây con $T_0 \subseteq T$ như trong @lem:bsth-lift, có ảnh là một cây tối đại của $Y$. Nếu ta đưa mọi nhóm đỉnh đến $1$, thì ta được nhóm tự do trên các cạnh nằm ngoài cây tối đại này. Theo điều kiện 2, không có cạnh nào như vậy. Vậy các nhóm con ổn định của các đỉnh của $T_0$ sinh ra $G$, và hữu hạn nhóm trong số đó là đủ. Gọi $T_1 \subseteq T_0$ là một cây con hữu hạn chứa các đỉnh của chúng. Nếu $g$ cố định một đỉnh của $T_1$, thì $T_1$ và $gT_1$ gặp nhau. Vậy hợp của mọi $gT_1$ là một cây con được $G$ bảo toàn, với hữu hạn quỹ đạo các cạnh.
 
 Trong mọi cây con như vậy, chọn $T'$ có số quỹ đạo các cạnh nhỏ nhất. Nếu không có cạnh nào, thì $T'$ là một đỉnh, và $G$ cố định nó. Nếu có, chọn một cạnh $e$ của $T'$, và co mọi cạnh nằm ngoài quỹ đạo $Ge$. Theo điều kiện 2, đồ thị thương mới không phải là một khuyên, nên $G = A *_C B$, trong đó $A$ và $B$ là các nhóm con ổn định của hai đầu mút của $e$ trong cây mới. Theo điều kiện 3, ta có $G = B$ hoặc $G = A$. Vậy $G$ bảo toàn một trong các thành phần liên thông đã được co lại. Đó là một cây con với ít quỹ đạo các cạnh hơn, và điều này mâu thuẫn với cách chọn $T'$.
 :::

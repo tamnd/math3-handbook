@@ -1,7 +1,7 @@
 ---
 title: "Tích cap"
 source: content/G5-algebraic-topology/11-poincare-duality/04-pdual-cap.md
-source_hash: "7f7452b4"
+source_hash: "cf648ff2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tích cup nhân hai đối xích. Tích cap cho một đối xích tác động 
 
 Như trong Mục 10.2, với một đơn hình kỳ dị $\sigma \colon \Delta^n \to X$, ta viết $\sigma | [v_0, \ldots, v_p]$ cho mặt trước $p$ chiều của nó và $\sigma | [v_p, \ldots, v_n]$ cho mặt sau $(n - p)$ chiều của nó.
 
-::: definition def:pdual-cap (Tích cap)
+::: definition def:pdual-cap (Tích cap) {lean="none: định nghĩa dùng đối xích kỳ dị, mà Mathlib không có"}
 Cho $\varphi \in C^p(X; R)$ và cho $\sigma$ là một đơn hình kỳ dị $n$ chiều với $n \ge p$. Ta gọi xích sau đây là **tích cap** của $\varphi$ và $\sigma$:
 $$ \varphi \frown \sigma = \varphi(\sigma | [v_0, \ldots, v_p]) \, \sigma | [v_p, \ldots, v_n] \in C_{n-p}(X; R) . $$ {#eq:pdual-cap}
 Nó mở rộng tuyến tính thành một ánh xạ $C^p(X; R) \times C_n(X; R) \to C_{n-p}(X; R)$.
@@ -27,7 +27,7 @@ Tích cap của một đối xích bậc $1$ là $\varphi$ với một đơn hì
 
 ## Công thức biên
 
-::: proposition prop:pdual-cap-boundary (Biên của một tích cap)
+::: proposition prop:pdual-cap-boundary (Biên của một tích cap) {lean="none: phát biểu dùng tích cap, mà thư viện này chưa định nghĩa"}
 Với $\varphi \in C^p(X; R)$ và $\sigma \in C_n(X; R)$,
 $$ \partial (\varphi \frown \sigma) = (-1)^p \left( \varphi \frown \partial \sigma - \delta \varphi \frown \sigma \right) . $$ {#eq:pdual-cap-boundary}
 :::
@@ -49,7 +49,7 @@ Dạng thứ hai là dạng mà phép đối ngẫu dùng, với $A = M \setminu
 
 ## Tính tự nhiên và tích cup
 
-::: proposition prop:pdual-cap-cup (Tính tự nhiên và tích cup)
+::: proposition prop:pdual-cap-cup (Tính tự nhiên và tích cup) {lean="none: phát biểu dùng tích cap, mà thư viện này chưa định nghĩa"}
 Cho $f \colon X \to Y$ là một ánh xạ, $\varphi \in C^p(Y; R)$, $\psi \in C^q(X; R)$ và $\sigma \in C_n(X; R)$.
 
 1. *Tính tự nhiên.* $f_\sharp(f^\sharp \varphi \frown \sigma) = \varphi \frown f_\sharp \sigma$. Vậy $f_*(f^* a \frown x) = a \frown f_* x$ với các lớp, và điều tương tự đúng cho các ánh xạ giữa các cặp trong cả hai dạng tương đối.

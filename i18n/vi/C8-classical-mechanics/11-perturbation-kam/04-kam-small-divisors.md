@@ -1,7 +1,7 @@
 ---
 title: "Mẫu số nhỏ"
 source: content/C8-classical-mechanics/11-perturbation-kam/04-kam-small-divisors.md
-source_hash: "10a2d74e"
+source_hash: "e4a04ebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ S(\varphi) = -\sum_{z \ne 0,\, h_z \ne 0}\frac{h_z}{i\langle z, \nu\rangle}e^
 Hiệu $u$ của hai nghiệm thỏa mãn $\langle\nu, \partial u/\partial\varphi\rangle = 0$. Vậy $u$ không đổi trên mỗi quỹ đạo $\varphi + t\nu$. Vì $\nu$ không cộng hưởng, mỗi quỹ đạo là trù mật theo @prop:larn-weyl, và $u$ là hằng số.
 :::
 
+::: lean prop:kam-homological
+:::
+
 ::: example ex:kam-pendulum-first (Con lắc nhanh đến bậc hai)
 Cho $n = 1$ và $H = \frac12I^2 + \varepsilon\cos\varphi$ với $I > 0$. Đây là một con lắc quay trọn vòng. Ở đây $\nu(J) = J$, nên $J\,\partial S/\partial\varphi = -\cos\varphi$ và $S = -\frac1J\sin\varphi$. Ta thay $I = J - \frac\varepsilon J\cos\varphi$ vào $H$:
 $$ H = \frac{J^2}2 - \varepsilon\cos\varphi + \frac{\varepsilon^2\cos^2\varphi}{2J^2} + \varepsilon\cos\varphi = \frac{J^2}2 + \frac{\varepsilon^2}{2J^2}\cos^2\varphi . $$ {#eq:kam-pendulum-first}
@@ -55,6 +58,9 @@ $$ \lvert\langle z, \nu\rangle\rvert \ge \frac\gamma{\lvert z\rvert^\tau} \qquad
 trong đó $\lvert z\rvert = \max_j\lvert z_j\rvert$. Ta cũng nói rằng $\nu$ là Diophantus.
 :::
 
+::: lean def:kam-diophantine
+:::
+
 Từ đây trở đi $\tau$ là số mũ này. Nó không phải là thời gian chậm của @sec:kam-averaging.
 
 ::: proposition prop:kam-dirichlet (Dirichlet: luôn có các mẫu số nhỏ)
@@ -69,8 +75,14 @@ $$ \lvert\langle z, \nu\rangle\rvert \le \frac{N\lvert\nu\rvert_1}{(N + 1)^n - 1
 Nếu $\nu$ thỏa mãn @eq:kam-diophantine với $\tau < n - 1$, thì $\gamma N^{-\tau} \le \lvert\nu\rvert_1N^{-(n - 1)}$ với mọi $N$. Điều này sai với $N$ lớn.
 :::
 
+::: lean prop:kam-dirichlet
+:::
+
 ::: proposition prop:kam-diophantine-measure (Phần lớn các vectơ là Diophantus)
 Cho $\tau > n - 1$. Tập mọi $\nu \in \mathbb{R}^n$ không thỏa mãn @eq:kam-diophantine với bất kỳ $\gamma > 0$ nào có độ đo không.
+:::
+
+::: lean prop:kam-diophantine-measure
 :::
 
 Bạn chứng minh điều này trong @exr:kam-diophantine-measure. Với một $z$ cố định các vectơ xấu nằm trong tấm $\lvert\langle z, \nu\rangle\rvert < \gamma\lvert z\rvert^{-\tau}$ quanh một siêu phẳng. Các tấm nhiều vô hạn và trù mật, nhưng tổng thể tích của chúng trong một hình cầu nhiều nhất là một hằng số nhân $\gamma$. @fig:kam-diophantine cho thấy chúng với $n = 2$.
@@ -101,6 +113,9 @@ $$ x = x_0(s) + \varepsilon x_1(s) + \varepsilon^2x_2(s) + \cdots , \qquad \nu =
 thỏa mãn phương trình ở mỗi bậc của $\varepsilon$, trong đó mọi $x_k$ có chu kỳ $2\pi$ theo $s$.
 :::
 
+::: lean def:kam-lindstedt-series
+:::
+
 ::: algorithm alg:kam-lindstedt (Một bậc của chuỗi Lindstedt)
 *Đầu vào:* các số hạng $x_0, \dots, x_{k-1}$ và $\nu_1, \dots, \nu_{k-1}$.
 
@@ -118,6 +133,9 @@ Cho $x'' + x + \varepsilon x^3 = 0$ với $x(0) = A$, $x'(0) = 0$, và cho $\del
 $$ \nu = 1 + \tfrac38\varepsilon A^2 + O(\varepsilon^2) , \qquad x = A\cos s + \varepsilon\,\frac{A^3}{32}(\cos 3s - \cos s) + O(\varepsilon^2) . $$ {#eq:kam-duffing-series}
 Tần số thật thỏa mãn
 $$ 1 + \tfrac38\delta - \tfrac{57}{256}\delta^2 \le \nu \le 1 + \tfrac38\delta . $$ {#eq:kam-duffing-bounds}
+:::
+
+::: lean prop:kam-lindstedt-duffing
 :::
 
 Bạn chứng minh điều này trong @exr:kam-duffing. Các cận là quan trọng: chúng biến một chuỗi hình thức thành một phát biểu về tần số thật. Gói kiểm tra chúng bằng tích phân chu kỳ của @prop:phpl-period.

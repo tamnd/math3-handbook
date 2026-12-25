@@ -1,7 +1,7 @@
 ---
 title: Compact hóa Stone-Čech
 source: content/G1-topology/09-tychonoff/05-tych-stone-cech.md
-source_hash: "4bef34d5"
+source_hash: "e4e4abf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $X$ là một không gian chính quy hoàn toàn. Một **compact hóa Stone
 ::: lean def:tych-stone-cech
 :::
 
-::: theorem thm:tych-stone-cech (Sự tồn tại và tính duy nhất)
+::: theorem thm:tych-stone-cech (Sự tồn tại và tính duy nhất) {lean="none: thư viện này chỉ có sự tồn tại, chưa có tính duy nhất"}
 Mỗi không gian chính quy hoàn toàn $X$ có một compact hóa Stone-Čech. Nếu $(\beta X, \iota)$ và $(\beta' X, \iota')$ là hai compact hóa như vậy thì có một phép đồng phôi $h \colon \beta X \to \beta' X$ với $h \circ \iota = \iota'$.
 :::
 
@@ -29,9 +29,6 @@ Cho $f \colon X \to K$ liên tục, với $K$ Hausdorff compact. Không gian $K$
 Tập $e_K(K)$ compact theo @thm:tcpt-image, nên nó đóng trong khối lập phương theo @thm:tcpt-compact-closed. Nó chứa $\varphi(e(X))$, và $\varphi$ liên tục, nên nó chứa $\varphi(\beta X)$. Đặt $\bar{f} = e_K^{-1} \circ \varphi$ trên $\beta X$. Nó liên tục, vì $e_K$ là một phép nhúng, và $\bar{f}(e(x)) = f(x)$. Theo nhận xét, $\bar{f}$ là duy nhất.
 
 Tính duy nhất. Áp dụng tính chất của $\beta X$ cho $\iota'$ và tính chất của $\beta' X$ cho $\iota$. Điều này cho các ánh xạ liên tục $h \colon \beta X \to \beta' X$ và $k \colon \beta' X \to \beta X$ với $h \circ \iota = \iota'$ và $k \circ \iota' = \iota$. Khi đó $k \circ h$ và ánh xạ đồng nhất trùng nhau trên tập trù mật $\iota(X)$, nên $k \circ h$ là ánh xạ đồng nhất theo nhận xét. Tương tự, $h \circ k$ là ánh xạ đồng nhất, và $h$ là một phép đồng phôi.
-:::
-
-::: lean thm:tych-stone-cech
 :::
 
 Năm 1937, E. Čech đã dựng $\beta X$ theo cách này, như một bao đóng trong một khối lập phương [@cech1937]. Cùng năm đó, M. H. Stone tìm ra nó bằng một phương pháp khác, làm việc với các tập đóng và các đại số Boole [@stone1937].

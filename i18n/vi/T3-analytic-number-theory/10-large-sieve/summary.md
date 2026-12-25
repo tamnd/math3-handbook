@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/10-large-sieve/summary.md
-source_hash: "db3ead6c"
+source_hash: "822d92f1"
 translator: agent
 reviewed_by: ""
 ---
 
-- Bất đẳng thức sàng lớn chặn $\sum_r |S(\alpha_r)|^2$ bởi $(N + \frac1\delta) \sum |a_n|^2$ cho các điểm với khoảng cách $\delta$ (@thm:anls-additive). Với mọi phân số có mẫu số không vượt quá $Q$, hằng số là $N + Q^2$ (@cor:anls-farey).
+- Bất đẳng thức sàng lớn chặn $\sum_r |S(\alpha_r)|^2$ bởi $(N + \frac1\delta) \sum |a_n|^2$ cho các điểm cách nhau ít nhất $\delta$ (@thm:anls-additive). Với mọi phân số có mẫu số không vượt quá $Q$, hằng số là $N + Q^2$ (@cor:anls-farey).
 - Một cận cho một ma trận cũng là một cận cho ma trận chuyển vị của nó (@lem:anls-duality). Chứng minh dùng điều này và bất đẳng thức Hilbert tổng quát (@thm:anls-hilbert).
 - Một tập bỏ trống $\nu(p)$ lớp modulo $p$ có các tổng lớn tại các phân số. Điều này cho cái sàng (@thm:anls-sieve), thừa số 2 cho các số nguyên tố trong một khoảng hoặc một lớp (@thm:anls-brun-titchmarsh) và cỡ của Brun cho các số nguyên tố sinh đôi (@cor:anls-twin).
 - Các tổng Gauss chuyển bất đẳng thức sang các đặc trưng nguyên thủy (@thm:anls-multiplicative). Một giá trị lớn nhất theo $mn \le u$ tốn một lôgarit (@thm:anls-bilinear).

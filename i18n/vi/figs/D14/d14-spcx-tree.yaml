@@ -1,0 +1,4 @@
+# The labels of figs/D14/d14-spcx-tree.py in Vietnamese.
+'state': 'trạng thái'
+alt:
+  d14-spcx-tree: "Một cây vẽ từ trái sang phải, với các vòng tròn mang số của các khoảng. Gốc 7 có các con là 6 và 2. Đường ở trên cùng đi qua 7, 6, 5, 4, 3, 2, 1, mỗi cạnh có trạng thái và các khối: 0, 1; rồi 1, 2; rồi 1, 2, 3; rồi 1, 2; rồi 0, 1; rồi -1, 0, 1. Từ 6, một cạnh thứ hai với khối 0 đi tới 3, và từ đó tới 2 và 1. Từ 7, một cạnh thứ hai với khối -1 đi tới 2, và từ đó tới 1."

@@ -32,9 +32,10 @@ for c in (-0.5, 0.1, 0.3):
 
 CS = [k / 4 for k in range(-4, 5)]
 
-ALT = ("Two panels. Left: the graph of x times |x| through the origin, flat at 0, beside the dashed diagonal. "
-       "Right: nine curves, the middle one in accent, each nearly a horizontal line with a shallow dip: they dip near x = "
-       "plus and minus 0.6 and come back to their level at 0 and at plus and minus 1.")
+ALT = ("Two panels. Left: the graph of x times |x| through the origin, flat at 0, beside the dashed diagonal. Right: "
+       "nine curves, the middle one in accent, each nearly a horizontal line with a shallow dip: they dip near x = "
+       "plus and minus 0.6 come back to their level at 0 and at plus and minus 1, and rise by about a third towards "
+       "both ends.")
 
 
 @figure("n10-hgr-resonance", size=(FULL, 2.2), panels=2, share=False, alt=ALT)

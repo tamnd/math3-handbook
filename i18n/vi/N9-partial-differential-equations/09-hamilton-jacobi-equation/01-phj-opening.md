@@ -1,7 +1,7 @@
 ---
 title: "Mặt sóng"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/01-phj-opening.md
-source_hash: "f0ea5097"
+source_hash: "6fb19a19"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $K \subset \mathbb{R}^n$ là một tập đóng khác rỗng. Lửa xuất p
 $$ d_K(x) = \min_{y \in K} |x - y| , $$ {#eq:phj-distance}
 tức là khoảng cách từ $x$ tới $K$. Cực tiểu này tồn tại, vì chỉ những điểm của $K$ nằm trong một hình cầu đóng quanh $x$ là đáng kể. Hàm này thỏa mãn phương trình nào?
 
-::: proposition prop:phj-distance (Phương trình của khoảng cách)
+::: proposition prop:phj-distance (Phương trình của khoảng cách) {lean="none: thư viện này chỉ có việc khoảng cách là hàm Lipschitz, chưa có việc gradient của nó có độ dài `1`"}
 Hàm $d_K$ là Lipschitz với hằng số $1$. Nếu $x \notin K$ và $d_K$ khả vi tại $x$ thì $|\nabla d_K(x)| = 1$. Khi đó có đúng một điểm $y \in K$ gần $x$ nhất, và $\nabla d_K(x) = \frac{x - y}{|x - y|}$.
 :::
 
@@ -18,9 +18,6 @@ Hàm $d_K$ là Lipschitz với hằng số $1$. Nếu $x \notin K$ và $d_K$ kh�
 Cận Lipschitz là @prop:ms-distance-to-set-lipschitz. Nó cho $|\nabla d_K(x)| \le 1$ tại mỗi điểm khả vi.
 
 Cho $y$ là một điểm gần nhất, đặt $r = |x - y| = d_K(x) > 0$ và $e = \frac{x - y}{r}$. Với $0 < h < r$, điểm $x - he$ cách $y$ một khoảng $r - h$, nên $d_K(x - he) \le r - h$. Do đó $d_K(x) - d_K(x - he) \ge h$. Chia cho $h$ rồi cho $h \to 0$, ta được $\nabla d_K(x) \cdot e \ge 1$. Theo bất đẳng thức Cauchy-Schwarz, $|\nabla d_K(x)| \ge 1$, nên nó bằng $1$, và dấu bằng trong bất đẳng thức đó cho $\nabla d_K(x) = e$. Vậy gradient xác định $y = x - re$.
-:::
-
-::: lean prop:phj-distance
 :::
 
 ::: definition def:phj-eikonal (Phương trình eikonal)

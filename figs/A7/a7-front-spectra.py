@@ -41,13 +41,13 @@ ZX = [2, 3, 5, 7]
 assert all(is_prime(p) for p in ZX)   # F_p[x]/(x) = F_p is a field, so V(x) meets each fibre in a closed point
 
 ALT = ("Five pictures of spectra. Top left: a tinted horizontal line with five dots marked 2, 3, 5, 7 and 11, and "
-       "the label (0) at its right end, for Spec Z. Top middle: the same line, faint, with dots only at 2 and 3, and a "
-       "ring around the dot at 2, for Spec Z/12. Top right: two horizontal lines, Spec Z below and Spec Z[i] above, "
-       "with dashed fibres over 2, 3 and 5. Over 2 there is one ringed point (1 + i), over 3 one point (3), and over "
-       "5 two points, (2 - i) and (2 + i). Bottom left: Spec Z[x], with vertical lines over 2, 3, 5 and 7, a dashed "
-       "vertical line over (0), and a horizontal line V(x) that meets each vertical line in a dot. Bottom right: three "
-       "short tinted segments, each with a dot at its left end, for Z_(p), Z_p and k[[x]]; the dots are (p), (p) and "
-       "(x), and the right ends are marked (0).")
+       "the label (0) at its right end, for Spec Z. Top middle: the same line, faint, with dots only at 2 and 3, and "
+       "a ring around the dot at 2, for Spec Z/12. Top right: two horizontal lines, Spec Z below and Spec Z[i] "
+       "above, with dashed fibres over 2, 3 and 5. Over 2 there is one ringed point (1 + i), over 3 one point (3), "
+       "and over 5 two points, (2 - i) and (2 + i). Bottom left: Spec Z[x], with vertical lines over 2, 3, 5 and 7, "
+       "a dashed vertical line over (0), and a horizontal line V(x) with a dot where it meets each of the four solid "
+       "lines. Bottom right: three short tinted segments, each with a dot at its left end, for Z_(p), Z_p and "
+       "k[[x]]; the dots are (p), (p) and (x), and the right ends are marked (0).")
 
 COL = "series1"
 

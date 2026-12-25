@@ -1,14 +1,14 @@
 ---
 title: "Nhanh đến đâu?"
 source: content/N16-ergodic-theory/03-ergodic-theorems/08-bkh-speed.md
-source_hash: "c416c77a"
+source_hash: "221061e6"
 translator: agent
 reviewed_by: ""
 ---
 
 Các định lý ergodic nói rằng $A_N f$ có giới hạn. Chúng không nói $N$ phải lớn đến đâu. Trong mục này hệ là ergodic và $\int f \, d\mu = 0$, nên $A_N f \to 0$.
 
-Theo @prop:bkh-coboundary có một $C$ sao cho $\lVert A_N f \rVert_2 \le \frac CN$ với mọi $N$ khi và chỉ khi $f$ là một đối bờ trong $L^2$. Không hàm nào làm tốt hơn.
+Theo @prop:bkh-coboundary có một $C$ sao cho $\lVert A_N f \rVert_2 \le \frac CN$ với mọi $N$ khi và chỉ khi $f$ là một đối bờ trong $L^2$. Không hàm $f \ne 0$ nào làm tốt hơn.
 
 ::: proposition prop:bkh-best-rate (Không có gì nhanh hơn $\frac1N$)
 Nếu $f \in L^2(\mu)$ và $N \lVert A_N f \rVert_2 \to 0$, thì $f = 0$ hầu khắp nơi.
@@ -32,7 +32,7 @@ Hàng thứ nhất là một tổng cấp số nhân, như trong @eq:erg-rotatio
 @fig:bkh-speed so sánh ba trường hợp.
 
 ::: figure fig:bkh-speed {fig=n16-bkh-speed width=0.95}
-Sai số $\lvert A_N f \rvert$ trên các thang lôgarit, lấy giá trị lớn nhất với $N \le n < 2N$. Phép quay theo $\frac{\sqrt5 - 1}{2}$ với một khoảng có độ dài $\alpha$ (một đối bờ) và một khoảng có độ dài $\frac12$, và các lần tung đồng xu cân đối. Các đường nét đứt có hệ số góc $-1$ và $-\frac12$.
+Sai số $\lvert A_n f \rvert$ lớn nhất với $N \le n < 2N$, trên các thang lôgarit. Phép quay theo $\frac{\sqrt5 - 1}{2}$ với một khoảng có độ dài $\alpha$ (một đối bờ) và một khoảng có độ dài $\frac12$, và các lần tung đồng xu cân đối. Các đường nét đứt có hệ số góc $-1$ và $-\frac12$.
 :::
 
 ## Không có tốc độ chung cho mọi hàm

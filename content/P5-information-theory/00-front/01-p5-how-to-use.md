@@ -2,13 +2,13 @@
 title: How to use this book
 ---
 
-A line carries bits, one after another, and it turns each bit into the other one with probability .1. You want to send a page of 10,000 bits, and you want the whole page to arrive with probability at least .99. The first idea is to repeat. Send each bit three times, and let the receiver take the majority. Then a bit is wrong with probability .028, and about 280 bits of the page are still wrong. With 23 copies of each bit the page is safe enough, and with 21 copies it is not. The price is 230,000 uses of the line.
+A line carries bits, one after another, and it turns each bit into the other one with probability 0.1. You want to send a page of 10,000 bits, and you want the whole page to arrive with probability at least 0.99. The first idea is to repeat. Send each bit three times, and let the receiver take the majority. Then a bit is wrong with probability 0.028, and about 280 bits of the page are still wrong. With 23 copies of each bit the page is safe enough, and with 21 copies it is not. The price is 230,000 uses of the line.
 
-It looks as if a smaller error always costs more uses for each bit, without an end. In 1948 Claude Shannon proved that this is false. The line has a number, its capacity, which is .531 bits for each use. For each speed below the capacity there are codes whose error is as small as you like, if the page is long enough. For no speed above it can the error be small. For the page of 10,000 bits there is a code with 19,500 uses. Its receiver gets the whole page right with probability at least .99.
+It looks as if a smaller error always costs more uses for each bit, without an end. In 1948 Claude Shannon proved that this is false. The line has a number, its capacity, which is 0.531 bits for each use. For each speed below the capacity there are codes whose error is as small as you like, if the page is long enough. For no speed above it can the error be small. For the page of 10,000 bits there is a code with 19,500 uses. Its receiver gets the whole page right with probability at least 0.99.
 
-This is the channel coding theorem, and it is the milestone of the book. The proof does something new. It does not build a code. It takes a random code and shows that it is good on the average, so some code is good. The same paper answers a second question. How short can a text become if the reader must get back each letter? A word of 1000 tosses of a coin that shows a one with probability .1 needs about 469 bits on the average, and not 1000.
+This is the channel coding theorem, and it is the milestone of the book. The proof does something new. It does not build a code. It takes a random code and shows that it is good on the average, so some code is good. The same paper answers a second question. How short can a text become if the reader must get back each letter? A word of 1000 tosses of a coin that shows a one with probability 0.1 needs about 469 bits on the average, and not 1000.
 
-One quantity is behind both answers, the entropy of a random variable. It counts how many questions with the answer yes or no you need to find the value of the variable. Its difference before and after an observation says how much the observation tells. The book proves these statements, and then it goes on to noise with a normal law, to pictures that may lose a little, and to several senders on one line. @fig:p5-chapter-graph shows the way.
+One quantity is behind both answers, the entropy of a random variable. It tells about how many questions with the answer yes or no you need, on the average, to find the value of the variable. Its difference before and after an observation says how much the observation tells. The book proves these statements, and then it goes on to noise with a normal law, to pictures that may lose a little, and to several senders on one line. @fig:p5-chapter-graph shows the way.
 
 ::: figure fig:p5-chapter-graph {fig=p5-front-chapter-graph width=0.95}
 The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1, 2, 4, 7, 8 and 9 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, the milestone needs three sections of Chapter 4.
@@ -42,9 +42,9 @@ The book is for students in the first year of a graduate program who have finish
 You do not need measure theory, algebra beyond a finite sum, or any knowledge of codes. The letters of a source are a finite set, so a probability is almost always a finite sum. You need these parts of earlier books.
 
 - From P1: Chapters 1 to 4 on probability, random variables and expectation, with the inequalities of Sections 4.6 and 4.7. Also Sections 7.1 to 7.4 on joint laws, Sections 8.1 and 8.3 on conditional laws, and Chapter 10 on the laws of large numbers.
-- Also from P1: Sections 11.5 and 11.7 on the central limit theorem, and Sections 12.1 to 12.3 and 12.6 to 12.8 on Markov chains. Section 6.3 on the normal law is needed only from Chapter 10 on.
+- Also from P1: Section 5.1 on the binomial law, Sections 11.5 and 11.7 on the central limit theorem, and Sections 12.1 to 12.3 and 12.6 to 12.8 on Markov chains. Section 6.3 on the normal law is needed only from Chapter 10 on.
 - From N3: Sections 4.2 and 4.5 on compact sets, and Sections 5.4 and 5.5 on continuous functions on them.
-- From N1: Section 8.7 on convex functions, Chapter 4 on series, Section 12.4 on improper integrals, and Chapter 9 on Taylor's theorem.
+- From N1: Section 2.6 on standard limits, Sections 8.4, 8.6 and 8.7 on the sign of the derivative, L'Hôpital's rule and convex functions, Chapter 4 on series, Section 12.4 on improper integrals, and Chapter 9 on Taylor's theorem.
 - From D1: Section 2.4 on multinomial coefficients. For Chapter 3 you also need Chapter 9 on graphs, and Sections 12.1 and 13.1 on matchings and independent sets.
 
 The closure of this book also holds F1 and school volumes. Take the test @sec:p5-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
@@ -80,8 +80,8 @@ A formula with logarithms can look like a rule of a game. Do not read it so. Ask
 
 Some objects come back in many chapters. Test each new definition on them.
 
-- The coin that shows a one with probability .1. Its entropy is .469 bits for each toss.
-- The binary symmetric channel, the line of the first page. It flips each bit with probability .1, and its capacity is .531.
+- The coin that shows a one with probability 0.1. Its entropy is 0.469 bits for each toss.
+- The binary symmetric channel, the line of the first page. It flips each bit with probability 0.1, and its capacity is 0.531.
 - The erasure channel. It never lies, but it loses a letter with a fixed probability, and the receiver sees which one. Most questions are easier for it.
 - A table of two variables with two rows and three columns, from Chapter 1. All the quantities of Chapters 1 and 2 can be read from it.
 - The typical set, a small part of all words that holds almost all of the probability. Most coding theorems of the book are a count of typical words.

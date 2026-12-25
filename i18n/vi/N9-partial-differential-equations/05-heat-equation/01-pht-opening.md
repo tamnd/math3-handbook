@@ -1,7 +1,7 @@
 ---
 title: "Một giọt mực"
 source: content/N9-partial-differential-equations/05-heat-equation/01-pht-opening.md
-source_hash: "0f3f4fa9"
+source_hash: "7a40007e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ N8 tìm ra nó bằng phép biến đổi Fourier (@def:fpde-heat-kernel), và c
 (a) Nhân $K_t(x)$ với $n = 1$ và $t = \frac14, 1, 4$. (b) Cũng ba đường cong đó, với $\sqrt t \, K_t(x)$ vẽ theo $\frac{x}{\sqrt t}$. Chúng là một đường cong duy nhất, biên dạng $(4\pi)^{-1/2} e^{-y^2/4}$. Các điểm đánh dấu là các giá trị của ba đường cong.
 :::
 
-::: proposition prop:pht-kernel (Nhân nhiệt)
+::: proposition prop:pht-kernel (Nhân nhiệt) {lean="none: thư viện này chỉ có việc nhân dương và có tích phân bằng `1`, chưa có phương trình nhiệt và quy tắc cho `K_s * K_t`"}
 1. Hàm $K_t(x)$ dương và có các đạo hàm riêng liên tục mọi cấp trên $\mathbb{R}^n \times (0, \infty)$. Nó giải $u_t = \Delta u$ trên tập đó.
 2. Với mọi $t > 0$ ta có $\int_{\mathbb{R}^n} K_t(x) \, dx = 1$ và $\int_{\mathbb{R}^n} |x|^2 K_t(x) \, dx = 2nt$.
 3. Với mỗi $\delta > 0$, $\int_{|x| > \delta} K_t(x) \, dx \to 0$ khi $t \to 0$.
@@ -56,9 +56,6 @@ Phần 2. Phép đổi biến $x = \sqrt{4t} \, z$ cho $\int K_t \, dx = \pi^{-n
 Phần 3. Trên $|x| > \delta$ ta có $1 \le \frac{|x|^2}{\delta^2}$, nên theo phần 2, tích phân không vượt quá $\frac{2nt}{\delta^2}$.
 
 Phần 4. Theo @thm:ftr-gaussian và quy tắc đổi thang đo (@prop:ftr-rules), biến đổi Fourier của $K_t$ là $e^{-4\pi^2 t |\xi|^2}$. Phép biến đổi biến tích chập thành tích (@thm:ftr-convolution), nên hai vế có cùng biến đổi $e^{-4\pi^2 (s + t) |\xi|^2}$. Theo @cor:ftr-injective, chúng bằng nhau hầu khắp nơi, và cả hai đều liên tục. @exr:pht-semigroup cho một chứng minh không dùng phép biến đổi.
-:::
-
-::: lean prop:pht-kernel
 :::
 
 Theo phần 4, một giọt lan ra trong thời gian $s$ rồi trong thời gian $t$ thì đã lan ra trong thời gian $s + t$. Theo phần 3, ở các thời điểm nhỏ, gần như toàn bộ lượng mực nằm gần $0$. Vậy $K_t$ là nghiệm tự đồng dạng của giọt mực.

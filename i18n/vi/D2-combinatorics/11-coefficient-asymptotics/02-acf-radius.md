@@ -1,7 +1,7 @@
 ---
 title: Bán kính hội tụ
 source: content/D2-combinatorics/11-coefficient-asymptotics/02-acf-radius.md
-source_hash: "5c5dc68a"
+source_hash: "1aea0d46"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,15 +10,12 @@ reviewed_by: ""
 
 Mục này nối chương với các [[power-series|chuỗi lũy thừa]] của N1, và các mục sơ cấp của chương chỉ dùng các phát biểu của nó. Một chuỗi lũy thừa hình thức $A(x) = \sum a_n x^n$ của D1 không có giá trị tại một điểm. Nếu các hệ số của nó không tăng quá nhanh, chuỗi hội tụ với $z$ phức nhỏ, và $A(z)$ là một hàm. N1 đã tìm nơi nó hội tụ bằng [[radius-of-convergence|bán kính hội tụ]] và [[limit-superior|giới hạn trên]]. Theo ngôn ngữ của @def:acf-growth-rate, tốc độ tăng $K$ của $(a_n)$ là $\limsup \lvert a_n \rvert^{1/n}$, và @thm:cauchy-hadamard của N1 được phát biểu như sau.
 
-::: theorem thm:acf-growth-radius (Tốc độ tăng và bán kính)
+::: theorem thm:acf-growth-radius (Tốc độ tăng và bán kính) {lean="none: thư viện này chỉ có kết quả cho dãy số thực và tốc độ tăng hữu hạn"}
 Cho $(a_n)$ có tốc độ tăng mũ $K$. Khi đó chuỗi $\sum a_n z^n$ hội tụ tuyệt đối với các số phức $z$ thỏa mãn $\lvert z \rvert < 1/K$, và nó phân kỳ khi $\lvert z \rvert > 1/K$, với $1/0 = \infty$ và $1/\infty = 0$. Vậy bán kính hội tụ của nó là $R = 1/K$.
 :::
 
 ::: proof
 Chứng minh của @thm:cauchy-hadamard dùng được cho $z$ phức mà không cần thay đổi. Cho $\lvert z \rvert < 1/K$ và chọn $q$ với $K \lvert z \rvert < q < 1$. Khi đó $\varepsilon = q/\lvert z \rvert - K > 0$, và điều kiện 1 của @def:acf-growth-rate cho $\lvert a_n z^n \rvert \le q^n$ với $n$ lớn, nên chuỗi hội tụ tuyệt đối khi so sánh với $\sum q^n$. Cho $\lvert z \rvert > 1/K$. Khi đó điều kiện 2 cho $\lvert a_n z^n \rvert \ge 1$ với vô hạn $n$, các số hạng không dần tới 0, và chuỗi phân kỳ.
-:::
-
-::: lean thm:acf-growth-radius
 :::
 
 Vậy tốc độ tăng và bán kính là cùng một thông tin: $K = 1/R$. Một số đếm với $R > 0$ tăng nhiều nhất theo hàm mũ, và hàm sinh của nó là một hàm trên đĩa mở $\lvert z \rvert < R$. Bên trong đĩa, các phép toán trên chuỗi hình thức của D1 trùng với các phép toán trên hàm. Tổng, tích, thương cho một chuỗi với $A(0) \ne 0$ và hợp $A(B(z))$ với $B(0) = 0$ được tính từng hệ số ở cả hai phía, và các chuỗi hội tụ tuyệt đối ở nơi cả hai nhân tử hội tụ tuyệt đối. Ví dụ, chuỗi hình thức $1/(2 - e^x)$ của Chương 8 là hàm $1/(2 - e^z)$ gần 0.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.73pt" height="179.79pt" viewBox="0 0 172.73 179.79">
 <!-- figure a2-spec-square-root from figs/A2/a2-spec-square-root.py, function square_root; fig:spec-square-root -->
-<metadata id="m3-figure">{"name": "a2-spec-square-root", "source": "figs/A2/a2-spec-square-root.py", "function": "square_root", "labels": ["fig:spec-square-root"], "sha256": "0486d8b8e1cf32c7120622a71b5d8228406372a64ec6e21aa78baf43282588c3", "alt": "A grey unit circle inside a coloured ellipse, inside a long thin black ellipse. All three share the diagonal axes. Arrows along the rising diagonal have lengths 1, 3 and 9."}</metadata>
+<metadata id="m3-figure">{"name": "a2-spec-square-root", "source": "figs/A2/a2-spec-square-root.py", "function": "square_root", "labels": ["fig:spec-square-root"], "sha256": "b4305cd1d77f87c37c1230ea5744a0f2831474a3499d97951ba2f953aed462e7", "alt": "A grey unit circle inside a coloured ellipse, inside a long thin black ellipse. All three share the diagonal axes. Three dots on the rising diagonal, one on each curve, lie at the distances 1, 3 and 9 from the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

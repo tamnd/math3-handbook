@@ -140,7 +140,7 @@ and the absolute value is at most $\frac{3C}{\log x}$. So the series converges b
 :::
 
 ::: solution exr:anpr-error-constant
-Let $Y = \sqrt q \log q$. By @thm:anch-polya-vinogradov the sums $\sum_{n \le N} \chi(n)$ are at most $2Y$. Partial summation gives $\big| \sum_{m > y} \frac{\chi(m)}{m} \big| \le \frac{4Y}{y}$ for $y \ge 1$. For $1 \le y \le Y$ the sum over $y < m \le Y$ is at most $1 + \log Y$, and so the whole rest is $O(\log q)$.
+Let $Y = \sqrt q \log q$. By @thm:anch-polya-vinogradov the sums $\sum_{n \le N} \chi(n)$ are at most $2Y$ in absolute value. Partial summation gives $\big| \sum_{m > y} \frac{\chi(m)}{m} \big| \le \frac{4Y}{y}$ for $y \ge 1$. For $1 \le y \le Y$ the sum over $y < m \le Y$ is at most $1 + \log Y$, and so the whole rest is $O(\log q)$.
 
 1. In the sum of $\frac{\chi(n) \log n}{n}$ the terms with $n \le Y$ add to $O(\log^2 q)$. The function $\frac{\log t}{t}$ decreases for $t \ge e$, so by partial summation the others give $O\big( Y \cdot \frac{\log Y}{Y} \big) = O(\log q)$. Now write this sum as in Step 2 of the proof of @thm:anpr-dirichlet. It is $L(1, \chi)\, T_\chi(x)$ minus the sum of $\frac{\chi(d) \Lambda(d)}{d} \sum_{m > x/d} \frac{\chi(m)}{m}$. For $d \le \frac xY$ these terms add to at most $\frac{4Y}{x} \psi\big( \frac xY \big) \le 16$. For $\frac xY < d \le x$ they add to at most $O(\log q) \sum_{x/Y < d \le x} \frac{\Lambda(d)}{d} = O(\log q)(\log Y + O(1)) = O(\log^2 q)$.
 2. Divide by $L(1, \chi) \ge \frac{c}{\sqrt q \log q}$.
@@ -166,7 +166,7 @@ By @thm:anpr-line all functions $\frac{1}{L(s, \chi)}$ are holomorphic near each
 :::
 
 ::: solution exr:anpr-dirichlet-memoir
-Notes for the reading. Let $a$ run through the squares and $b$ through the nonsquares between 0 and $p$.
+Notes for the reading. Let $a$ run through the squares modulo $p$ and $b$ through the nonsquares modulo $p$, both between 0 and $p$.
 
 1. For $p = 4k + 3$ Dirichlet finds $L(1, \chi) = \frac{\pi}{p \sqrt p} \big( \sum b - \sum a \big)$. The sum $\sum a + \sum b = \frac{p(p - 1)}{2}$ is odd. So the difference is odd too, and it is not 0. For $p = 4k + 1$ he finds $L(1, \chi) = \frac{1}{\sqrt p} \log \frac{\prod \sin(\pi b/p)}{\prod \sin(\pi a/p)}$. Now a theorem of Gauss helps. With $\zeta = e^{2\pi i/p}$ there are polynomials $Y$, $Z$ with integer coefficients and $2 \prod (X - \zeta^a) = Y - Z \sqrt p$, $2 \prod (X - \zeta^b) = Y + Z \sqrt p$. At $X = 1$ the product of the two is $g^2 - p h^2 = 4p$, with $g = Y(1)$ and $h = Z(1)$. So $g = pj$ and $h^2 - p j^2 = -4$. If the two products of sines were equal, then $h = 0$ and $p j^2 = 4$. This is impossible for a prime $p = 4k + 1$.
 2. For real $s = 1 + \rho$ he adds the logarithms of all L-functions. The sum is not negative, and the principal one gives $\log \frac1\rho$ and a bounded term. If one complex function had a zero at 1, its conjugate would have one too, and the two would give at most $-2 \log \frac1\rho$ and a bounded term. This is the argument of @prop:anpr-complex.

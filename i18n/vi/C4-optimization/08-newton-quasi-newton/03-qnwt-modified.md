@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton cải biên và vùng tin cậy"
 source: content/C4-optimization/08-newton-quasi-newton/03-qnwt-modified.md
-source_hash: "185891dc"
+source_hash: "5147e368"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \min_p \; m_k(p) \quad \text{subject to} \quad \lVert p \rVert \le \Delta_k ,
 với $m_k(p_k) < m_k(0)$, và tỉ số giữa mức giảm thực tế và mức giảm dự đoán
 $$ \rho_k = \frac{f(x_k) - f(x_k + p_k)}{m_k(0) - m_k(p_k)} . $$ {#eq:qnwt-ratio}
 Nó đặt $x_{k+1} = x_k + p_k$ nếu $\rho_k > \eta$, và $x_{k+1} = x_k$ trong trường hợp ngược lại. Nó đặt $\Delta_{k+1} = \Delta_k / 4$ nếu $\rho_k < \frac14$, $\Delta_{k+1} = \min(2 \Delta_k, \Delta_{\max})$ nếu $\rho_k > \frac34$ và $\lVert p_k \rVert = \Delta_k$, và $\Delta_{k+1} = \Delta_k$ trong các trường hợp còn lại.
+:::
+
+::: lean def:qnwt-trust-region
 :::
 
 Hình cầu $\lVert p \rVert \le \Delta_k$ là vùng tin cậy. Nó compact, nên @eq:qnwt-tr-sub có điểm cực tiểu ngay cả khi $B_k$ không xác định. Một tỉ số gần $1$ cho biết mô hình tốt trên hình cầu, và một tỉ số nhỏ cho biết mô hình kém.

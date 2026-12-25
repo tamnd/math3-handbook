@@ -40,7 +40,7 @@ Here is a reason for a bound of this size. A sum with $N$ terms changes little w
 
 ## Why is it a sieve?
 
-Let $\mathcal Z$ be a set of integers in the interval $(M, M + N]$, and let $a_n = 1$ for $n \in \mathcal Z$ and $a_n = 0$ otherwise. Then $S(0)$ and $\sum |a_n|^2$ are both the number $Z$ of elements. If all elements of $\mathcal Z$ are odd, then $S(\frac12) = -Z$. In the same way a set that misses a class modulo $p$ has a large $S(\frac ap)$ for some $a$. If many primes contribute, then @eq:anls-ls says that $Z^2$ times something large is at most $\Delta Z$. So $Z$ is small.
+Let $\mathcal Z$ be a set of integers in the interval $(M, M + N]$, and let $a_n = 1$ for $n \in \mathcal Z$ and $a_n = 0$ otherwise. Then $S(0)$ and $\sum |a_n|^2$ are both the number $Z$ of elements. If all elements of $\mathcal Z$ are odd, then $S(\frac12) = -Z$. In the same way a set that misses a class modulo $p$ has $|S(\frac ap)| \ge \frac{Z}{p - 1}$ for some $a$ prime to $p$. If many primes contribute, then @eq:anls-ls says that $Z^2$ times something large is at most $\Delta Z$. So $Z$ is small.
 
 Linnik found this in 1941 [@linnik1941]. His sieve was *large* because it could remove many classes modulo each prime, for example half of them.
 

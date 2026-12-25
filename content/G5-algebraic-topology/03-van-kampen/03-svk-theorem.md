@@ -14,7 +14,7 @@ Let $X$ be the union of open sets $U_\alpha$, $\alpha \in A$, each of which cont
 $$ \Phi \colon \mathop{\ast}_{\alpha} \pi_1(U_\alpha) \to \pi_1(X) . $$
 For $\omega \in \pi_1(U_\alpha \cap U_\beta)$, the loop that represents $\omega$ gives the same class in $X$ whether we view it in $U_\alpha$ or in $U_\beta$. So $j_\alpha i_{\alpha\beta} = j_\beta i_{\beta\alpha}$, and $\Phi$ kills each element $i_{\alpha\beta}(\omega)\, i_{\beta\alpha}(\omega)^{-1}$.
 
-::: theorem thm:svk-van-kampen (Seifert and van Kampen)
+::: theorem thm:svk-van-kampen (Seifert and van Kampen) {lean="none: Mathlib has no theorem of Seifert and van Kampen"}
 Let $X$ be the union of open sets $U_\alpha$ that are path-connected and contain $x_0$.
 
 1. If each $U_\alpha \cap U_\beta$ is path-connected, then $\Phi$ is onto.
@@ -79,7 +79,7 @@ On the bottom edge the vertices in the domain of $h_i$ have their paths in $U_{\
 
 The first use is the wedge of spaces (@def:spq-wedge). Let $X_\alpha$ be spaces with points $x_\alpha$, and suppose that each $x_\alpha$ has an open neighbourhood $W_\alpha$ in $X_\alpha$ with a deformation retraction onto $x_\alpha$. For example, an open arc of a circle round a point, or an open ball in a sphere, has this property.
 
-::: proposition prop:svk-wedge (The group of a wedge)
+::: proposition prop:svk-wedge (The group of a wedge) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Let each $X_\alpha$ be path-connected, with a neighbourhood $W_\alpha$ of $x_\alpha$ as above. Then the inclusions $X_\alpha \to \bigvee_\beta X_\beta$ induce an isomorphism
 $$ \mathop{\ast}_{\alpha} \pi_1(X_\alpha, x_\alpha) \cong \pi_1 \Bigl( \bigvee_\beta X_\beta, x_0 \Bigr) , $$
 where $x_0$ is the point of the wedge that comes from the $x_\alpha$.

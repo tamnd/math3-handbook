@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.36pt" height="204.25pt" viewBox="0 0 257.36 204.25">
 <!-- figure a3-syl-pascal-mod-p from figs/A3/a3-syl-pascal-mod-p.py, function pascal; fig:syl-pascal-mod-p -->
-<metadata id="m3-figure">{"name": "a3-syl-pascal-mod-p", "source": "figs/A3/a3-syl-pascal-mod-p.py", "function": "pascal", "labels": ["fig:syl-pascal-mod-p"], "sha256": "bed59095d2737d81b34cc300c62a22a65b63bff92a867a89262a199ec017b53f", "alt": "A triangle of 27 rows of small dots: Pascal's triangle with each entry shaded by its remainder modulo 3, white for 0, light for 1 and dark for 2. The white entries form a pattern of triangles in triangles. In each row n one entry is ringed, the entry C(n, 3^k) where 3^k is the largest power of 3 that divides n, and none of the ringed entries is white."}</metadata>
+<metadata id="m3-figure">{"name": "a3-syl-pascal-mod-p", "source": "figs/A3/a3-syl-pascal-mod-p.py", "function": "pascal", "labels": ["fig:syl-pascal-mod-p"], "sha256": "160acdbdf2e80564151d97268fdf0d5153e9aa3a7c66e196492dd59f84ae9c77", "alt": "A triangle of 27 rows of small dots: Pascal's triangle with each entry shaded by its remainder modulo 3, white for 0, light for 1 and dark for 2. The white entries form a pattern of triangles in triangles. In each row n from 1 on one entry is ringed, the entry C(n, 3^k) where 3^k is the largest power of 3 that divides n, and none of the ringed entries is white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

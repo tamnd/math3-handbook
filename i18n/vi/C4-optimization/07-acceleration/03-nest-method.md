@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Nesterov"
 source: content/C4-optimization/07-acceleration/03-nest-method.md
-source_hash: "f8e49f9d"
+source_hash: "dc482a8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Quả cầu nặng của @sec:nest-heavy-ball có thể thất bại trên các 
 ::: definition def:nest-accelerated (Phương pháp gradient tăng tốc)
 Cho $f$ lồi và L-trơn, và cho $x_0 \in \mathbb{R}^n$. **Phương pháp gradient tăng tốc** bắt đầu từ $y_0 = x_0$ và $t_0 = 1$, và với $k = 0, 1, 2, \dots$ đặt
 $$ x_{k+1} = y_k - \frac1L \nabla f(y_k), \qquad t_{k+1} = \frac{1 + \sqrt{1 + 4 t_k^2}}{2}, \qquad y_{k+1} = x_{k+1} + \frac{t_k - 1}{t_{k+1}} \big( x_{k+1} - x_k \big) . $$ {#eq:nest-agd}
+:::
+
+::: lean def:nest-accelerated
 :::
 
 Phương pháp này còn được gọi là phương pháp Nesterov. Ta dùng dạng của Beck và Teboulle [@beck2009], những người dùng nó với một bước gần kề trong FISTA (Chương 10). Điểm $y_k$ là điểm ngoại suy. Số $m_k = (t_k - 1)/t_{k+1}$ là [[momentum-coefficient|động lượng]] của bước $k$.
@@ -36,6 +39,9 @@ $$ \frac{k + 2}{2} \le t_k \le k + 1 . $$ {#eq:nest-t-bounds}
 Số $t_{k+1}$ là nghiệm lớn hơn của $s^2 - s - t_k^2 = 0$, vì các nghiệm là $(1 \pm \sqrt{1 + 4t_k^2})/2$. Đây là @eq:nest-t-identity.
 
 Với các cận, dùng quy nạp. Chúng đúng với $t_0 = 1$. Vì $\sqrt{1 + 4t^2} \ge 2t$ với $t \ge 0$, ta có $t_{k+1} \ge (1 + 2t_k)/2 = t_k + \frac12$. Vì $\sqrt{1 + 4t^2} \le 1 + 2t$, ta có $t_{k+1} \le t_k + 1$. Cộng các bước này vào $t_0 = 1$.
+:::
+
+::: lean prop:nest-t-sequence
 :::
 
 Phép kiểm thử `TestTSequence` kiểm tra @eq:nest-t-identity với $k \le 1000$, và @exr:nest-lean-t-sequence chứng minh nó trong Lean. Với $t_k \approx (k + 2)/2$, động lượng là
