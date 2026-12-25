@@ -4,7 +4,7 @@ title: A curve with few lattice points
 
 How many points with integer coordinates lie on the curve
 $$ x^3 + x^2y - 2xy^2 - y^3 = 1 ? $$ {#eq:dsun-nine}
-A search over the square $\lvert x\rvert, \lvert y\rvert \leq 400$ finds nine: $(1, 0)$, $(0, -1)$, $(-1, 1)$, $(-1, -1)$, $(2, -1)$, $(-1, 2)$, $(5, 4)$, $(4, -9)$ and $(-9, 5)$ (@fig:dsun-cubic). A search cannot show that there are no more points far out. This chapter gives two ways to show it.
+A search over the square $\lvert x\rvert, \lvert y\rvert \leq 400$ finds nine: $(1, 0)$, $(0, -1)$, $(-1, 1)$, $(-1, -1)$, $(2, -1)$, $(-1, 2)$, $(5, 4)$, $(4, -9)$ and $(-9, 5)$ (@fig:dsun-cubic). A search cannot show that there are no more points far out. This chapter proves that there are finitely many, and it gives a method that finds them all.
 
 ::: figure fig:dsun-cubic {fig=t8-dsun-cubic width=0.85}
 The curve @eq:dsun-nine with its nine lattice points and its three asymptotes $x = \theta_iy$, where $\theta_1 = 1.2470$, $\theta_2 = -0.4450$ and $\theta_3 = -1.8019$ are the roots of $t^3 + t^2 - 2t - 1$.
@@ -12,7 +12,7 @@ The curve @eq:dsun-nine with its nine lattice points and its three asymptotes $x
 
 The left side of @eq:dsun-nine is $(x - \theta_1y)(x - \theta_2y)(x - \theta_3y)$. The numbers $\theta_k = 2\cos(2\pi k/7)$ generate the cubic field of discriminant $49$ of T2 (@ex:unth-real-cubic). Far out, one factor must be small, so the curve hugs its asymptotes.
 
-Pell's equation $x^2 - 2y^2 = 1$ behaves differently (@fig:dsun-pell). It has infinitely many solutions, one for each power of $3 + 2\sqrt2$ (@thm:pell-all-solutions).
+Pell's equation $x^2 - 2y^2 = 1$ behaves differently (@fig:dsun-pell). It has infinitely many solutions. Up to sign there is one for each power of $3 + 2\sqrt2$ (@thm:pell-all-solutions).
 
 ## The size of a factor
 
@@ -78,7 +78,7 @@ The forms not covered are exactly the two cases.
 So $xy(x + y)$ and $x^2(x^2 - 2y^2)$ take each value $m \neq 0$ only finitely often, while $(x - 2y)^3$ takes the value $1$ infinitely often.
 
 ::: example ex:dsun-nine (The nine solutions)
-The equation @eq:dsun-nine has exactly the nine solutions listed above. The method of Section 10.3, with the fundamental units $\theta$ and $1 + \theta$ of @prop:unth-real-cubic, proves this, and the program of this chapter runs it. The bound and the reduction leave a few pairs of exponents, and a short search over these finds the nine. The equation is the case $n = 0$ of the family $x^3 - (n - 1)x^2y - (n + 2)xy^2 - y^3$ of Thomas, whose paper lists the nine solutions [@thomas1990].
+The equation @eq:dsun-nine has exactly the nine solutions listed above. Ljunggren stated this in 1942, and Baulin proved it with a $p$-adic method; see [@bennett2001b, Section 1], where $y$ has the opposite sign. The method of Section 10.3, with the fundamental units $\theta$ and $1 + \theta$ of @prop:unth-real-cubic, gives it too, after a direct search for small $\lvert y\rvert$. The equation is the case $n = 0$ of the family $x^3 - (n - 1)x^2y - (n + 2)xy^2 - y^3 = 1$ that Thomas studied [@thomas1990].
 :::
 
 The substitution $(x, y) \mapsto (y, -x - y)$ of order $3$ does not change the left side of @eq:dsun-nine. So the solutions come in three groups of three, such as $(5, 4) \mapsto (4, -9) \mapsto (-9, 5)$.

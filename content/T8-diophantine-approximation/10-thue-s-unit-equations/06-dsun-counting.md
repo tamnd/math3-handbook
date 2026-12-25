@@ -2,7 +2,6 @@
 title: Counting and finding
 ---
 
-
 ## Small sets of primes
 
 Take $K = \mathbb{Q}$ and let $S$ be the set of the first $t$ primes. We count the ordered pairs $(x, y)$ of $S$-units of $\mathbb{Q}$ with $x + y = 1$. Without denominators and negative terms, each solution becomes an equation $a + b = c$ in coprime positive integers $a \leq b$ whose prime factors lie in $S$. If $a < b$, the equation comes from exactly six pairs: $x$ is one of $\frac ac$, $\frac bc$, $\frac ca$, $\frac cb$, $-\frac ab$, $-\frac ba$. The equation $1 + 1 = 2$ comes from the three pairs with $x \in \{\frac12, 2, -1\}$. So $k$ equations give $6(k - 1) + 3$ pairs.
@@ -14,7 +13,7 @@ Take $K = \mathbb{Q}$ and let $S$ be the set of the first $t$ primes. We count t
 | $\{2, 3, 5\}$ | $17$ | $99$ | $3 + 125 = 128$ |
 | $\{2, 3, 5, 7\}$ | $63$ | $375$ | $1 + 4374 = 4375$ |
 
-The first line is @ex:unth-two and the second is @prop:unth-two-three, both with proof. For the last two lines our program lists the equations up to $c = 10^8$, and this shows only that there are at least so many. That the lists are complete rests on the method of de Weger [@deweger1987], which goes as in Section 10.3. If $a$ is much smaller than $c$, then $\log\frac cb = \sum_{p\in S}n_p\log p$ is tiny, and a lower bound for this linear form bounds the $n_p$. If a high power of a prime $p$ divides $a$, a bound for $p$-adic logarithms takes its place. Then a reduction with lattices brings the bounds down to the size of a search.
+The first line is @ex:unth-two and the second is @prop:unth-two-three, both with proof. For the last two lines our program lists the equations up to $c = 10^8$, and this shows only that there are at least so many. That the lists are complete is a theorem of de Weger: the primes up to $13$ give exactly $545$ equations [@deweger1987, Theorem 5.4]. Our program finds $545$ too, so it finds them all, and the lists above are the parts with fewer primes. His method goes as in Section 10.3. If $a$ is much smaller than $c$, then $\log\frac cb = \sum_{p\in S}n_p\log p$ is tiny, and a lower bound for this linear form bounds the $n_p$. If a high power of a prime $p$ divides $a$, a bound for $p$-adic logarithms takes its place. Then a reduction with lattices brings the bounds down to the size of a search.
 
 @fig:dsun-counts shows the numbers of pairs with two bounds that hold for every $S$.
 

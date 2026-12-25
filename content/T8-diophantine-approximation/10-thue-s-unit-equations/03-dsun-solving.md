@@ -57,13 +57,13 @@ Divide @eq:dsun-cubic-form by $\log\alpha_2$. With $\tau = \log\alpha_1/\log\alp
 For each of the three choices of $i_0$ and for $a$ and $b$, the program takes the first convergent denominator $q > 6M$ of $\tau$ with $\varepsilon = \lVert\nu q\rVert - M\lVert\tau q\rVert > 0$ (@lem:dbak-reduction). With $M = 2 \cdot 10^{18}$ these $q$ lie between $1.4 \cdot 10^{19}$ and $2.6 \cdot 10^{20}$, with $\varepsilon$ between $0.083$ and $0.363$. The new bounds are $\lvert a\rvert \leq 12$ and $\lvert b\rvert \leq 9$. A second round with $M = 12$ uses the denominators $434$, $267$, $144$, $749$, $118$ and $499$, and gives $\lvert a\rvert \leq 2$ and $\lvert b\rvert \leq 1$.
 
 ::: algorithm alg:dsun-solve (A cubic Thue equation with three real roots) {lean="none: an algorithm with interval arithmetic, not a theorem"}
-Input: a monic cubic $f$ with three real roots and two fundamental units of $\mathbb{Z}[\theta]$. Output: all integer solutions of $\operatorname{N}(s - t\theta) = 1$.
+Input: a monic irreducible cubic $f$ with integer coefficients and three real roots, and two units that generate the units of $\mathbb{Z}[\theta]$ up to sign. Output: all integer solutions of $\operatorname{N}(s - t\theta) = 1$.
 
-1. Compute the roots and the numbers $\mu_a$, $\mu_b$, $K_0$, $A_1$, $A_2$, $A_3$ in interval arithmetic.
+1. Compute the roots and the numbers $\mu_a$, $\mu_b$, $A_1$, $A_2$, $A_3$ in interval arithmetic. Choose $T_0 \geq 0$ and $K_0$ such that $\lvert\Gamma\rvert \leq K_0e^{-L} < \frac12$ and $L > 0$ for all solutions with $\lvert t\rvert > T_0$. Above, $T_0 = 0$.
 2. Solve $B/\mu < \log K_0 + C(1 + \log B)$ for the first bound $M$.
 3. For each $i_0$ and for $a$ and $b$, reduce the bound with @lem:dbak-reduction. Do this twice.
-4. For all $(a, b)$ in the final box, compute $\pm\varepsilon_1^a\varepsilon_2^b$ exactly, and keep those with no term $\theta^2$.
-5. Add the solutions with $t = 0$.
+4. For all $(a, b)$ in the final box, compute $\pm\varepsilon_1^a\varepsilon_2^b$ exactly, and keep those of norm $1$ with no term $\theta^2$.
+5. Add the solutions with $\lvert t\rvert \leq T_0$, from a cubic equation for $s$ for each $t$.
 :::
 
 The program of this chapter works with intervals whose end points are exact fractions with denominator $2^{320}$, about $96$ decimal digits. It checks every inequality above on intervals, so the computation is a proof. @fig:dsun-pipeline shows the steps.

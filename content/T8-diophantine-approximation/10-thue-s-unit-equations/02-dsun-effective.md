@@ -8,7 +8,7 @@ We bound all solutions of a Thue equation by a number that we can compute. The t
 
 Let $F$ be an irreducible form of degree $n \geq 3$ with integer coefficients and leading coefficient $a_0$. The form $G(X, y) = a_0^{n-1}F(X/a_0, y)$ has integer coefficients and leading coefficient $1$, and $F(x, y) = m$ gives $G(a_0x, y) = a_0^{n-1}m$. So we may assume that $F$ is monic. Then $F(t, 1)$ has a root $\theta$ that is an algebraic integer. Let $K = \mathbb{Q}(\theta)$, with the embeddings $\sigma_1, \dots, \sigma_n$ and $\theta_l = \sigma_l(\theta)$. For integers $x, y$ put $\beta = x - \theta y$ and $\beta_l = \sigma_l(\beta) = x - \theta_ly$. Then $\operatorname{N}(\beta) = \beta_1\cdots\beta_n = F(x, y)$, so a solution gives an algebraic integer $\beta$ of norm $m$ with no terms $\theta^2, \dots, \theta^{n-1}$.
 
-By @prop:unth-norm-equation the elements of norm $m$ fall into finitely many classes modulo the units of norm $1$. By @thm:unth-dirichlet the units are $\zeta\varepsilon_1^{b_1}\cdots\varepsilon_r^{b_r}$ with a root of unity $\zeta$, a fixed system of fundamental units and $r = r_1 + r_2 - 1$. Hence there is a finite set $M$ of elements of norm $m$ such that every $\beta$ of norm $m$ is
+By @prop:unth-norm-equation the elements of norm $m$ fall into finitely many classes modulo the units of norm $1$. By @thm:unth-dirichlet the units are $\zeta\varepsilon_1^{b_1}\cdots\varepsilon_r^{b_r}$ with a root of unity $\zeta$, a fixed system of fundamental units and $r = r_1 + r_2 - 1$. Hence there is a finite set $M$ of elements of norm $\pm m$ such that every $\beta$ of norm $m$ is
 $$ \beta = \mu\,\varepsilon_1^{b_1}\cdots\varepsilon_r^{b_r}, \qquad \mu \in M,\ b_1, \dots, b_r \in \mathbb{Z} . $$ {#eq:dsun-beta-units}
 The root of unity goes into $\mu$. The finite set and the units can be computed (T2, Chapter 7).
 
@@ -49,7 +49,6 @@ When all $\theta_l$ are real, we work with absolute values, and the term $\log(-
 
 ## The bound
 
-
 ::: theorem thm:dsun-effective (An effective bound, from the stated bound of Section 6.6) {lean="none: rests on a lower bound for linear forms in logarithms that Mathlib does not have"}
 Assume @thm:dbak-baker-wustholz. Let $F$ be an irreducible binary form of degree $n \geq 3$ with integer coefficients, and let $m \neq 0$. There is a number $Y$, computable from $F$ and $m$, such that every integer solution of $F(x, y) = m$ has $\max(\lvert x\rvert, \lvert y\rvert) \leq Y$.
 :::
@@ -73,7 +72,7 @@ Assume @thm:dsun-feldman. Let $\alpha$ be a real algebraic number of degree $n \
 :::
 
 ::: proof
-Let $F(x, y) = a_0(x - \alpha_1y)\cdots(x - \alpha_ny)$ be the minimal polynomial of $\alpha = \alpha_1$ made homogeneous, with coprime integer coefficients. Take $c$ and $A$ from @thm:dsun-feldman, and put $E = \lvert\alpha - p/q\rvert$. If $E \geq 1$, the claim holds for every $c \leq 1$. Let $E < 1$. Then the integer $m = F(p, q)$ is not $0$, and $\lvert m\rvert \leq c'q^nE$ with $c' = \lvert a_0\rvert\prod_{l\geq2}(\lvert\alpha\rvert + 1 + \lvert\alpha_l\rvert)$. As $(p, q)$ is a solution of $F(x, y) = m$, the theorem gives $q \leq c\lvert m\rvert^A \leq c(c'q^nE)^A$. So $E \geq c^{-1/A}c'^{-1}q^{1/A-n}$, and $\kappa = n - \frac1A$ works.
+Let $F(x, y) = a_0(x - \alpha_1y)\cdots(x - \alpha_ny)$ be the minimal polynomial of $\alpha = \alpha_1$ made homogeneous, with coprime integer coefficients. Let $C$ and $A$ be the numbers $c$ and $A$ of @thm:dsun-feldman, and put $E = \lvert\alpha - p/q\rvert$. If $E \geq 1$, the claim holds for every $c < 1$. Let $E < 1$. Then the integer $m = F(p, q)$ is not $0$, and $\lvert m\rvert \leq c'q^nE$ with $c' = \lvert a_0\rvert\prod_{l\geq2}(\lvert\alpha\rvert + 1 + \lvert\alpha_l\rvert)$. As $(p, q)$ is a solution of $F(x, y) = m$, the theorem gives $q \leq C\lvert m\rvert^A \leq C(c'q^nE)^A$. So $E \geq C^{-1/A}c'^{-1}q^{1/A-n}$, and $\kappa = n - \frac1A$ works.
 :::
 
 The exponent $\kappa$ is barely below $n$. In the refereed literature that we know, no computable constant is known for the exponents of Thue or of Roth for a general algebraic number of degree $n \geq 3$. As of 2026-12-25, a preprint of December 11, 2026 claims an effective form of Vojta's conjecture [@openai2026al]. It is not refereed. By our own remark, such an inequality on the line, with the conjugates of $\alpha$ as marked points, would give a computable constant in Roth's theorem. For $\sqrt[3]2$, Section 10.4 gives far more.

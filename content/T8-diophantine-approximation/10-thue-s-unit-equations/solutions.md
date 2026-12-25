@@ -63,7 +63,7 @@ title: Solutions
 ::: solution exr:dsun-six
 A search gives $(1, 0)$, $(0, 1)$, $(-1, -1)$, $(2, -1)$, $(1, 3)$ and $(-3, -2)$. With $F = x^3 - 3xy^2 + y^3$,
 $$ F(-y, x - y) = -y^3 + 3y(x - y)^2 + (x - y)^3 = x^3 - 3xy^2 + y^3 , $$
-by expanding. The matrix of the map has the characteristic polynomial $t^2 + t + 1$, so its cube is the identity. The orbits are $(1, 0) \mapsto (0, 1) \mapsto (-1, -1)$ and $(2, -1) \mapsto (1, 3) \mapsto (-3, -2)$. The method of Section 10.3 shows that there are no other solutions.
+by expanding. The matrix of the map has the characteristic polynomial $t^2 + t + 1$, so its cube is the identity. The orbits are $(1, 0) \mapsto (0, 1) \mapsto (-1, -1)$ and $(2, -1) \mapsto (1, 3) \mapsto (-3, -2)$. There are no other solutions [@bennett2001b, Section 1].
 :::
 
 ::: solution exr:dsun-two
@@ -135,7 +135,7 @@ For part (3) with $N = 1$: $A_1 = 2a + 4b$, $B_1 = -4a - 2b$ and $k_1 = \binom42
 :::
 
 ::: solution exr:dsun-abc-fermat
-A solution with $d = \gcd(x, y)$ gives the coprime solution $(x/d, y/d, z/d)$, so let $x, y, z$ be coprime, $n \geq 4$. Then $\operatorname{rad}(x^ny^nz^n) \leq xyz < z^3$, and @eq:dsun-abc with $\varepsilon = \frac16$ gives $z^n < K z^{7/2}$ with $K = K_{1/6}$. So $z^{n - 7/2} < K$, which bounds $z$, and the coprime solutions are finitely many. As $z \geq 2$, also $2^{n - 7/2} < K$, so there is no solution for $n \geq n_0 = 4 + \log_2K$.
+A solution with $d = \gcd(x, y)$ gives the coprime solution $(x/d, y/d, z/d)$, so let $x, y, z$ be coprime, $n \geq 4$. Then $\operatorname{rad}(x^ny^nz^n) \leq xyz < z^3$, and @eq:dsun-abc with $\varepsilon = \frac16$ gives $z^n < K z^{7/2}$ with $K = \max(K_{1/6}, 1)$. So $z^{n - 7/2} < K$, which bounds $z$, and the coprime solutions are finitely many. As $z \geq 2$, also $2^{n - 7/2} < K$, so there is no solution for $n \geq n_0 = 4 + \log_2K$.
 :::
 
 ::: solution exr:dsun-from-units

@@ -12,7 +12,7 @@ Triples $a + b = c$ of coprime positive integers with $c < 1000$, at the point $
 
 Masser and Oesterlé asked in 1985 if the radical controls $c$. The **abc conjecture** says: for every $\varepsilon > 0$ there is a number $K_\varepsilon$ such that all coprime positive integers with $a + b = c$ satisfy
 $$ c < K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon} . $$ {#eq:dsun-abc}
-In the refereed literature that we know, it is open on 2026-12-25. The notes say what is claimed. It is false for $\varepsilon = 0$: $a = 1$, $c = 9^{2^k}$ and $b = c - 1$ have $2^{k+3} \mid b$, so $\operatorname{rad}(abc) \leq 3b/2^{k+2} < 3c/2^{k+2}$.
+Apart from one disputed proof, it is open in the refereed literature that we know (2026-12-25). The notes say what is claimed. It is false for $\varepsilon = 0$: $a = 1$, $c = 9^{2^k}$ and $b = c - 1$ have $2^{k+3} \mid b$, so $\operatorname{rad}(abc) \leq 3b/2^{k+2} < 3c/2^{k+2}$.
 
 ## The theorem for polynomials
 
@@ -38,7 +38,6 @@ Let $k$ be a field of characteristic $0$ and $n \geq 3$. There are no nonzero co
 ::: proof
 Let $D$ be the largest of the three degrees. As $\operatorname{rad}(a^nb^nc^n) = \operatorname{rad}(abc)$ has degree at most $3D$, @thm:dsun-mason-stothers gives $nD \leq 3D - 1$, which is false for $n \geq 3$.
 :::
-
 
 ## What the conjecture gives
 
