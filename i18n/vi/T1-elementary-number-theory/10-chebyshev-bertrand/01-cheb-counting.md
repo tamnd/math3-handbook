@@ -1,7 +1,7 @@
 ---
 title: Đếm số nguyên tố
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/01-cheb-counting.md
-source_hash: "bd4ef6bf"
+source_hash: "29c72c5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Với $x$ thực, **hàm đếm số nguyên tố** $\pi(x)$ là số các số 
 Vậy $\pi(10) = 4$ và $\pi(100) = 25$. Ở đây $\pi$ không phải là số $3.14159\ldots$; ngữ cảnh luôn phân biệt được hai thứ này. Một cái sàng tính $\pi(x)$ với $x$ đến khoảng $10^{10}$ trên một máy tính xách tay. Các giá trị lớn hơn cần những phương pháp khéo hơn, đếm các số nguyên tố mà không liệt kê chúng.
 
 | $x$ | 10 | $10^2$ | $10^3$ | $10^4$ | $10^6$ | $10^9$ | $10^{12}$ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| ---- | --- | --- | ---- | ---- | ----- | -------- | ----------- |
 | $\pi(x)$ | 4 | 25 | 168 | 1229 | 78498 | 50847534 | 37607912018 |
 | $x/\pi(x)$ | 2.5 | 4.0 | 6.0 | 8.1 | 12.7 | 19.7 | 26.6 |
 

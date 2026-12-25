@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm phức và các dạng thực"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/07-gliea-complex.md
-source_hash: "80cbf538"
+source_hash: "f8a383ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\mathfrak{su}(2)$ và $\mathfrak{sl}(2, \mathbb{R})$ là các dạng thực c�
 Phần thực và phần ảo của một ma trận phức có vết $0$ thì có vết $0$, nên $\mathfrak{sl}(2, \mathbb{R})$ là một dạng thực. Nếu $\operatorname{tr} X = 0$ thì cả hai phần trong @eq:gliea-skew-hermitian có vết $0$, và tổng là trực tiếp vì $\mathfrak{su}(2) \cap i\mathfrak{su}(2) = 0$. Vậy $\mathfrak{su}(2)$ là một dạng thực.
 
 Một cơ sở của một dạng thực $\mathfrak{g}$ là một cơ sở phức của $\mathfrak{h}$, và trong cơ sở đó $\operatorname{ad} X$ có cùng ma trận cho cả hai. Vậy [[killing-form|dạng Killing]] của $\mathfrak{g}$ là thu hẹp của dạng Killing của $\mathfrak{sl}(2, \mathbb{C})$. Theo @prop:kill-sl-n, đó là $\kappa(X, Y) = 4\operatorname{tr}(XY)$. Với $X$ trong đại số thứ nhất và trong đại số thứ hai,
-$$ X = \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , \; \kappa(X, X) = -8(x^2 + y^2 + z^2) ; \qquad X = \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix} , \; \kappa(X, X) = 8(x^2 + y^2 - z^2) . $$
+$$ \begin{aligned} X &= \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , & \kappa(X, X) &= -8(x^2 + y^2 + z^2) ; \\ X &= \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix} , & \kappa(X, X) &= 8(x^2 + y^2 - z^2) . \end{aligned} $$
 Các đại số Lie thực đẳng cấu với nhau có các dạng Killing cùng ký số (@prop:kill-iso). @fig:gliea-real-forms cho thấy hai dạng này.
 :::
 

@@ -112,5 +112,9 @@ The point of $(ka, kb, kc)$ on $E_{nk^2}$ is $(nk^2 \cdot kb/(k(c - a)), \ 2n^2k
 :::
 
 ::: solution exr:cnum-tunnell1983
-(a) The product gives $g_1, g_3, \dots, g_{39} = 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0$. For example $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$. A machine check confirms $A(n) - 2B(n) = -2g_n$ for all odd $n < 600$, and $g_n = 0$ for even $n$. (b) With $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$, the same check gives $C(n) - 2D(n) = -2h_n$ for odd $n < 600$. For instance $h_{21} = -4$ and $C(21) - 2D(21) = 8$. (c) Tunnell proves that for odd squarefree $n$, $L(E_n, 1)$ is $g_n^2/\sqrt{n}$ times a nonzero constant, and that a similar formula with $h_{n/2}$ holds for even $n$. So $L(E_n, 1) = 0$ exactly when the criterion holds. With the theorem of Coates and Wiles this gives parts 1 and 2 of @thm:cnum-tunnell, and the conjecture gives part 3.
+(a) The product gives these values of $g_1, g_3, \dots, g_{39}$:
+
+$$ 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0 . $$
+
+For example $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$. A machine check confirms $A(n) - 2B(n) = -2g_n$ for all odd $n < 600$, and $g_n = 0$ for even $n$. (b) With $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$, the same check gives $C(n) - 2D(n) = -2h_n$ for odd $n < 600$. For instance $h_{21} = -4$ and $C(21) - 2D(21) = 8$. (c) Tunnell proves that for odd squarefree $n$, $L(E_n, 1)$ is $g_n^2/\sqrt{n}$ times a nonzero constant, and that a similar formula with $h_{n/2}$ holds for even $n$. So $L(E_n, 1) = 0$ exactly when the criterion holds. With the theorem of Coates and Wiles this gives parts 1 and 2 of @thm:cnum-tunnell, and the conjecture gives part 3.
 :::

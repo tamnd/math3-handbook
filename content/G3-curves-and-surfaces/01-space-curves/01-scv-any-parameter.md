@@ -48,7 +48,7 @@ The twisted cubic $(t, t^2, t^3)$ for $|t| \le 1.1$ and its three shadows: the p
 
 ::: example ex:scv-viviani (Viviani's curve)
 The curve $\boldsymbol{\gamma}(t) = (1 + \cos t, \sin t, 2\sin(t/2))$, $0 \le t \le 4\pi$, of @fig:scv-opening lies on the sphere $x^2 + y^2 + z^2 = 4$, since $(1 + \cos t)^2 + \sin^2 t = 2 + 2\cos t = 4 - 4\sin^2(t/2)$. It also lies on the cylinder $(x - 1)^2 + y^2 = 1$, so it is the intersection of a sphere and a cylinder that touches it from inside. Its derivatives are
-$$ \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . $$
+$$ \begin{gathered} \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \\ \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \\ \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . \end{gathered} $$
 A computation gives $v^2 = 1 + \cos^2(t/2) = (3 + \cos t)/2$, $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = (13 + 3\cos t)/8$ and $\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''') = \frac34\cos(t/2)$. So
 $$ \kappa(t) = \frac{\sqrt{13 + 3\cos t}}{(3 + \cos t)^{3/2}} , \qquad \tau(t) = \frac{6\cos(t/2)}{13 + 3\cos t} . $$
 At $t = 0$, $\kappa = 1/2$ and $\tau = 3/8$. The curvature is never smaller than $1/2$, the curvature of a great circle of the sphere. @sec:scv-special shows that this holds for every curve on a sphere of radius 2.

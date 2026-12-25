@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/G9-differential-topology/11-immersions-h-principle/09-hpri-computing.md
-source_hash: "d772799a"
+source_hash: "3444cf3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Với các cặp $(t, p)$ này, ánh xạ $G_{t,p}$ là một phép dìm. Với 
 
 ::: proof
 Các đạo hàm của $w$ là $w_h = iu$ và $w_\varphi = itu - hu + p\overline{u}$. Thành phần thẳng đứng của vectơ pháp tuyến $G_h \times G_\varphi$ là phần ảo của $\overline{w_h} w_\varphi$, bằng $h - p \cos 2\varphi$. Ở nơi thành phần này khác $0$, ánh xạ là một phép dìm. Giả sử $h = p \cos 2\varphi$. Khi đó $w_\varphi = iu(t - p \sin 2\varphi)$. Ta viết thành phần nằm ngang của vectơ pháp tuyến dưới dạng một số phức:
-$$ i(z_h w_\varphi - z_\varphi w_h) = -u \bigl( (\sin 2\varphi - \kappa)(t - p \sin 2\varphi) - 2p \cos^2 2\varphi - t \sin 2\varphi \bigr) = u \bigl( p(2 - \sin^2 2\varphi - \kappa \sin 2\varphi) + \kappa t \bigr) . $$
+$$ \begin{aligned} i(z_h w_\varphi - z_\varphi w_h) &= -u \bigl( (\sin 2\varphi - \kappa)(t - p \sin 2\varphi) - 2p \cos^2 2\varphi - t \sin 2\varphi \bigr) \\ &= u \bigl( p(2 - \sin^2 2\varphi - \kappa \sin 2\varphi) + \kappa t \bigr) . \end{aligned} $$
 Với $p = 1$, ta có $\kappa = 0$, và nhân tử đi với $u$ ít nhất là $1$. Với $t = 3/2$, nhân tử này ít nhất là $p(1 - \kappa) + \kappa t = p^2 + \frac{3}{2}(1 - p) > 0$. Vậy vectơ pháp tuyến không bao giờ bằng $\mathbf{0}$.
 
 Từ $w \overline{u} = t + ih + ip\overline{u}^2$, ta được $|w|^2 = (t + p \sin 2\varphi)^2 + (h + p \cos 2\varphi)^2$. Với $t = 3/2$, bình phương thứ nhất ít nhất là $1/4$.

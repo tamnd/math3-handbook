@@ -100,7 +100,11 @@ For $P + 3P$ with $3P = (-1, -1)$ the slope is $(-1 - 0)/(-1 - 0) = 1$, so $x_3 
 :::
 
 ::: solution exr:cubc-chord-sequence
-Call `Multiples` of the package on $(-2, 3)$ with $n = 10$. The first coordinates are $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ and $x(10P) = 2621479238320017368/21550466484219504001$. The numbers of digits of the denominators are 1, 1, 2, 3, 5, 7, 8, 13, 16, 20. The growth is about quadratic, and the denominators are squares. Chapter 4 explains both with the height of a point. The test `TestChordSequence` checks these digits and $x(10P)$.
+Call `Multiples` of the package on $(-2, 3)$ with $n = 10$. The first coordinates are $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ and
+
+$$ x(10P) = 2621479238320017368/21550466484219504001 . $$
+
+The numbers of digits of the denominators are 1, 1, 2, 3, 5, 7, 8, 13, 16, 20. The growth is about quadratic, and the denominators are squares. Chapter 4 explains both with the height of a point. The test `TestChordSequence` checks these digits and $x(10P)$.
 :::
 
 ::: solution exr:cubc-singular-test-proof

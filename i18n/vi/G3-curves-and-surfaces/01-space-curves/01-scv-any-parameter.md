@@ -1,7 +1,7 @@
 ---
 title: Độ cong và độ xoắn với một tham số bất kỳ
 source: content/G3-curves-and-surfaces/01-space-curves/01-scv-any-parameter.md
-source_hash: "16739c05"
+source_hash: "1e8dce19"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Tại $t = 0$ hệ khung là cơ sở chính tắc, $\kappa = 2$ và $\tau = 3$.
 
 ::: example ex:scv-viviani (Đường cong Viviani)
 Đường cong $\boldsymbol{\gamma}(t) = (1 + \cos t, \sin t, 2\sin(t/2))$, $0 \le t \le 4\pi$, của @fig:scv-opening nằm trên mặt cầu $x^2 + y^2 + z^2 = 4$, vì $(1 + \cos t)^2 + \sin^2 t = 2 + 2\cos t = 4 - 4\sin^2(t/2)$. Nó cũng nằm trên mặt trụ $(x - 1)^2 + y^2 = 1$, nên nó là giao của một mặt cầu và một mặt trụ tiếp xúc trong với mặt cầu đó. Các đạo hàm của nó là
-$$ \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \qquad \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . $$
+$$ \begin{gathered} \boldsymbol{\gamma}' = (-\sin t, \cos t, \cos\tfrac{t}{2}) , \\ \boldsymbol{\gamma}'' = (-\cos t, -\sin t, -\tfrac12\sin\tfrac{t}{2}) , \\ \boldsymbol{\gamma}''' = (\sin t, -\cos t, -\tfrac14\cos\tfrac{t}{2}) . \end{gathered} $$
 Một phép tính cho $v^2 = 1 + \cos^2(t/2) = (3 + \cos t)/2$, $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = (13 + 3\cos t)/8$ và $\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''') = \frac34\cos(t/2)$. Vậy
 $$ \kappa(t) = \frac{\sqrt{13 + 3\cos t}}{(3 + \cos t)^{3/2}} , \qquad \tau(t) = \frac{6\cos(t/2)}{13 + 3\cos t} . $$
 Tại $t = 0$, $\kappa = 1/2$ và $\tau = 3/8$. Độ cong không bao giờ nhỏ hơn $1/2$, độ cong của một đường tròn lớn của mặt cầu. @sec:scv-special chứng tỏ rằng điều này đúng với mọi đường cong trên một mặt cầu bán kính 2.

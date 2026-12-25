@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T4-elliptic-curves/11-congruent-numbers/solutions.md
-source_hash: "55fb7931"
+source_hash: "7291b0dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,5 +116,9 @@ Với $E_1$, $x^3 - x$ nhận các giá trị $0, 0, 1, 4, 0$ tại $x = 0, \dot
 :::
 
 ::: solution exr:cnum-tunnell1983
-(a) Tích cho $g_1, g_3, \dots, g_{39} = 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0$. Chẳng hạn $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$. Một phép kiểm tra bằng máy xác nhận $A(n) - 2B(n) = -2g_n$ với mọi $n < 600$ lẻ, và $g_n = 0$ với $n$ chẵn. (b) Với $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$, cùng phép kiểm tra đó cho $C(n) - 2D(n) = -2h_n$ với $n < 600$ lẻ. Chẳng hạn $h_{21} = -4$ và $C(21) - 2D(21) = 8$. (c) Tunnell chứng minh rằng với $n$ lẻ không có ước chính phương, $L(E_n, 1)$ bằng $g_n^2/\sqrt{n}$ nhân một hằng số khác không, và một công thức tương tự với $h_{n/2}$ đúng cho $n$ chẵn. Vậy $L(E_n, 1) = 0$ đúng khi tiêu chuẩn thỏa. Cùng với định lý của Coates và Wiles, điều này cho các phần 1 và 2 của @thm:cnum-tunnell, và giả thuyết cho phần 3.
+(a) Tích cho các giá trị sau của $g_1, g_3, \dots, g_{39}$:
+
+$$ 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0 . $$
+
+Chẳng hạn $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$. Một phép kiểm tra bằng máy xác nhận $A(n) - 2B(n) = -2g_n$ với mọi $n < 600$ lẻ, và $g_n = 0$ với $n$ chẵn. (b) Với $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$, cùng phép kiểm tra đó cho $C(n) - 2D(n) = -2h_n$ với $n < 600$ lẻ. Chẳng hạn $h_{21} = -4$ và $C(21) - 2D(21) = 8$. (c) Tunnell chứng minh rằng với $n$ lẻ không có ước chính phương, $L(E_n, 1)$ bằng $g_n^2/\sqrt{n}$ nhân một hằng số khác không, và một công thức tương tự với $h_{n/2}$ đúng cho $n$ chẵn. Vậy $L(E_n, 1) = 0$ đúng khi tiêu chuẩn thỏa. Cùng với định lý của Coates và Wiles, điều này cho các phần 1 và 2 của @thm:cnum-tunnell, và giả thuyết cho phần 3.
 :::

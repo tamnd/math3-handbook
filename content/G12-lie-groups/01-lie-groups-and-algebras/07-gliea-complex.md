@@ -36,7 +36,7 @@ $\mathfrak{su}(2)$ and $\mathfrak{sl}(2, \mathbb{R})$ are real forms of $\mathfr
 The real and imaginary parts of a complex matrix with trace $0$ have trace $0$, so $\mathfrak{sl}(2, \mathbb{R})$ is a real form. If $\operatorname{tr} X = 0$, then both parts in @eq:gliea-skew-hermitian have trace $0$, and the sum is direct since $\mathfrak{su}(2) \cap i\mathfrak{su}(2) = 0$. So $\mathfrak{su}(2)$ is a real form.
 
 A basis of a real form $\mathfrak{g}$ is a complex basis of $\mathfrak{h}$, and in it $\operatorname{ad} X$ has the same matrix for both. So the [[killing-form|Killing form]] of $\mathfrak{g}$ is the restriction of the one of $\mathfrak{sl}(2, \mathbb{C})$. By @prop:kill-sl-n this is $\kappa(X, Y) = 4\operatorname{tr}(XY)$. For $X$ in the first and in the second algebra,
-$$ X = \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , \; \kappa(X, X) = -8(x^2 + y^2 + z^2) ; \qquad X = \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix} , \; \kappa(X, X) = 8(x^2 + y^2 - z^2) . $$
+$$ \begin{aligned} X &= \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , & \kappa(X, X) &= -8(x^2 + y^2 + z^2) ; \\ X &= \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix} , & \kappa(X, X) &= 8(x^2 + y^2 - z^2) . \end{aligned} $$
 Isomorphic real Lie algebras have Killing forms of the same signature (@prop:kill-iso). @fig:gliea-real-forms shows the two forms.
 :::
 

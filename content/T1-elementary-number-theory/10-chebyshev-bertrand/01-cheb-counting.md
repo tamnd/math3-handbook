@@ -9,7 +9,7 @@ For real $x$, the **prime-counting function** $\pi(x)$ is the number of primes $
 So $\pi(10) = 4$ and $\pi(100) = 25$. Here $\pi$ is not the number $3.14159\ldots$; the context always tells the two apart. A sieve computes $\pi(x)$ for $x$ up to about $10^{10}$ on a laptop. Larger values need cleverer methods, which count the primes without listing them.
 
 | $x$ | 10 | $10^2$ | $10^3$ | $10^4$ | $10^6$ | $10^9$ | $10^{12}$ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| ---- | --- | --- | ---- | ---- | ----- | -------- | ----------- |
 | $\pi(x)$ | 4 | 25 | 168 | 1229 | 78498 | 50847534 | 37607912018 |
 | $x/\pi(x)$ | 2.5 | 4.0 | 6.0 | 8.1 | 12.7 | 19.7 | 26.6 |
 

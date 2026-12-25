@@ -46,7 +46,7 @@ For these pairs $(t, p)$ the map $G_{t,p}$ is an immersion. For $t = 3/2$ we hav
 
 ::: proof
 The derivatives of $w$ are $w_h = iu$ and $w_\varphi = itu - hu + p\overline{u}$. The vertical component of the normal vector $G_h \times G_\varphi$ is the imaginary part of $\overline{w_h} w_\varphi$, which is $h - p \cos 2\varphi$. Where it is not $0$, the map is an immersion. Let $h = p \cos 2\varphi$. Then $w_\varphi = iu(t - p \sin 2\varphi)$. We write the horizontal component of the normal vector as a complex number:
-$$ i(z_h w_\varphi - z_\varphi w_h) = -u \bigl( (\sin 2\varphi - \kappa)(t - p \sin 2\varphi) - 2p \cos^2 2\varphi - t \sin 2\varphi \bigr) = u \bigl( p(2 - \sin^2 2\varphi - \kappa \sin 2\varphi) + \kappa t \bigr) . $$
+$$ \begin{aligned} i(z_h w_\varphi - z_\varphi w_h) &= -u \bigl( (\sin 2\varphi - \kappa)(t - p \sin 2\varphi) - 2p \cos^2 2\varphi - t \sin 2\varphi \bigr) \\ &= u \bigl( p(2 - \sin^2 2\varphi - \kappa \sin 2\varphi) + \kappa t \bigr) . \end{aligned} $$
 For $p = 1$ we have $\kappa = 0$, and the factor of $u$ is at least $1$. For $t = 3/2$ it is at least $p(1 - \kappa) + \kappa t = p^2 + \frac{3}{2}(1 - p) > 0$. So the normal vector is never $\mathbf{0}$.
 
 From $w \overline{u} = t + ih + ip\overline{u}^2$ we get $|w|^2 = (t + p \sin 2\varphi)^2 + (h + p \cos 2\varphi)^2$. For $t = 3/2$ the first square is at least $1/4$.

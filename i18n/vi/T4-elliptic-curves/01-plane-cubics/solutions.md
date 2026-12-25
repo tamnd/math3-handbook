@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T4-elliptic-curves/01-plane-cubics/solutions.md
-source_hash: "c7073b67"
+source_hash: "56e0cb8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,11 @@ Với $P + 3P$, trong đó $3P = (-1, -1)$, hệ số góc là $(-1 - 0)/(-1 - 0
 :::
 
 ::: solution exr:cubc-chord-sequence
-Gọi `Multiples` của gói với $(-2, 3)$ và $n = 10$. Các tọa độ thứ nhất là $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ và $x(10P) = 2621479238320017368/21550466484219504001$. Số chữ số của các mẫu số là 1, 1, 2, 3, 5, 7, 8, 13, 16, 20. Tốc độ tăng xấp xỉ bậc hai, và các mẫu số là số chính phương. Chương 4 giải thích cả hai điều này bằng độ cao của một điểm. Phép kiểm thử `TestChordSequence` kiểm tra các số chữ số này và $x(10P)$.
+Gọi `Multiples` của gói với $(-2, 3)$ và $n = 10$. Các tọa độ thứ nhất là $-2$, $8$, $19/25$, $752/529$, $174598/32761$, $-4471631/3027600$, $12870778678/76545001$, $-3705032916448/1556248765009$, $15080161077203059/1146705139411225$ và
+
+$$ x(10P) = 2621479238320017368/21550466484219504001 . $$
+
+Số chữ số của các mẫu số là 1, 1, 2, 3, 5, 7, 8, 13, 16, 20. Tốc độ tăng xấp xỉ bậc hai, và các mẫu số là số chính phương. Chương 4 giải thích cả hai điều này bằng độ cao của một điểm. Phép kiểm thử `TestChordSequence` kiểm tra các số chữ số này và $x(10P)$.
 :::
 
 ::: solution exr:cubc-singular-test-proof

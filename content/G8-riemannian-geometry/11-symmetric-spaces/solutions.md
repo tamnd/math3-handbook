@@ -114,7 +114,7 @@ So the homomorphism $(s_p)_*$ of $\pi_1(M, p)$ is $\alpha \mapsto \alpha^{-1}$. 
 
 ::: solution exr:rsym-cpn-dual
 *Part 1.* Since $\operatorname{Re} v^*w = 0$, we have $v^*w = i\tau$ with $\tau \in \mathbb{R}$. A product of matrices gives
-$$ [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \qquad [[X_v, X_w], X_w] = X_u \ \text{ with } \ u = (wv^* - vw^*)w + 2i\tau w = 3i\tau w - v . $$
+$$ \begin{gathered} [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \\ [[X_v, X_w], X_w] = X_u \ \text{ with } \ u = (wv^* - vw^*)w + 2i\tau w = 3i\tau w - v . \end{gathered} $$
 By @eq:rsym-curvature $K = \langle -u, v \rangle = 1 - 3\operatorname{Re}((i\tau w)^*v) = 1 + 3\tau^2$. Here $\tau^2 = \langle iw, v \rangle^2$, so this is @eq:rcur-cpn. All $\tau \in [-1, 1]$ occur, and $1 \le K \le 4$.
 
 *Part 2.* By @prop:rsym-dual the dual space has the curvatures from $-4$ to $-1$. For $\tau = \pm 1$ the plane is the complex line of $v$. For $\tau = 0$ it is a plane with $v^*w = 0$. In both cases $u$ lies in the plane, and so does the bracket with $X_v$. So these planes are Lie triple systems. They are tangent to totally geodesic surfaces with $K = -4$ and with $K = -1$ (@prop:rsym-triple).

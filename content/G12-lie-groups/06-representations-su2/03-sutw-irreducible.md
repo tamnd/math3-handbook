@@ -56,7 +56,7 @@ By @cor:lhaa-complete-reducibility each representation $V$ of $SU(2)$ of finite 
 We fix the map $\rho$. To the point $(x, y, z) \in \mathbb{R}^3$ belongs the matrix
 $$ M(x, y, z) = \begin{pmatrix} iz & -y + ix \\ y + ix & -iz \end{pmatrix} \in \mathfrak{su}(2) , \qquad M(\rho(g)v) = g\,M(v)\,g^{-1} . $$ {#eq:sutw-rotation}
 This is the map of @thm:lgp-su2-so3 for the right-handed orthonormal basis $-k, j, i$ of the imaginary quaternions: $M(x, y, z)$ is the matrix of the quaternion $-xk + yj + zi$ in @eq:lgp-quaternion-matrix. So $\cos\frac\theta2 + \sin\frac\theta2\,\mathbf{n}$ goes to the turn by $\theta$ about $\mathbf{n}$. In particular
-$$ d(t) \mapsto \text{the turn by } 2t \text{ about the } z\text{-axis} , \qquad r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} \mapsto \text{the turn by } \beta \text{ about the } y\text{-axis} . $$ {#eq:sutw-turns}
+$$ \begin{aligned} d(t) &\mapsto \text{the turn by } 2t \text{ about the } z\text{-axis} , \\ r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} &\mapsto \text{the turn by } \beta \text{ about the } y\text{-axis} . \end{aligned} $$ {#eq:sutw-turns}
 
 ::: pitfall pit:sutw-half-angle (The factor 2)
 The parameter $t$ of $d(t)$ is half of the angle $\theta = 2t$ of the rotation. So $d(t)$ acts on $p_j$ by $e^{i(m - 2j)t} = e^{i(m/2 - j)\theta}$, and $m/2 - j$ is an integer exactly if $m$ is even.
