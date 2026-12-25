@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-itoi-three-sums.py in Vietnamese.
+alt:
+  p6-itoi-three-sums: "Hai khung. Khung thứ nhất vẽ một quỹ đạo Brown gồ ghề trên đoạn từ 0 đến 1, phần lớn nằm phía trên 0, lên tới khoảng 0.7 ở gần giữa và kết thúc gần 0. Khung thứ hai vẽ ba hàng chấm, nối với nhau bằng các đoạn thẳng, theo số đoạn chia trên thang lôgarit từ 10 đến 1000: các tổng phải bắt đầu gần 0.28, xuống khoảng 0.23 ở 20 đoạn, nhảy lên khoảng 0.47 ở 25 đoạn rồi nằm giữa khoảng 0.39 và 0.48, phía dưới đường nét đứt ở mức 0.5; các tổng trái là ảnh gương của các tổng phải qua mức 0, nên chúng nằm giữa khoảng -0.48 và -0.39, phía trên đường nét đứt ở mức -0.5; các tổng trung điểm nằm gần đường nét đứt ở mức 0."
