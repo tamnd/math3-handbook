@@ -62,7 +62,7 @@ func TestWotsNoDomination(t *testing.T) {
 		h2 := h
 		// Raise some digits of the hash only, never lower one.
 		for j := 0; j < 1+i%5; j++ {
-			p := r.IntN(WotsN)
+			p := int(r.Uint64() % WotsN)
 			if h2[p]&15 < 15 {
 				h2[p]++
 			}
