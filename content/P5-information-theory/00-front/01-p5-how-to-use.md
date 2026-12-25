@@ -64,7 +64,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the theorem of Shannon, McMillan and Breiman for all ergodic sources, and the entropy power inequality. The text marks each of them with the word "stated" and names its source. No result with a full proof rests on such a theorem. Two results in Chapters 10 and 12 do rest on one, and each of them names the stated theorem in its first words.
+Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the theorem of Shannon, McMillan and Breiman for all ergodic sources, and the entropy power inequality. The text marks each of them with the word "stated" and names its source. No result with a full proof rests on such a theorem. A few results do rest on one, for example the rate of a frequency band in Chapter 10. Each of them names the stated theorem in its first words.
 
 When the text says that a question is open, it gives a date. In 2026 several preprints claimed proofs of questions that this book calls open. A preprint that no referee has read is named with its date, and no proof of the book uses it.
 
@@ -115,8 +115,8 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Counting with entropy: Sections 1.2 to 1.5 and 3.2 to 3.8.
 - Statistics: Sections 1.2 to 1.5, 2.2 to 2.5, 2.7 to 2.9, 7.2 to 7.4, 7.8, 8.2 and 8.7.
 - The Gaussian channel: Sections 1.2 to 1.5, 2.2 to 2.4, 7.2 to 7.4, 8.3, 8.6, 9.4 and 10.2 to 10.7.
-- Storing with errors: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.4 and 7.7. Then read Sections 8.2 to 8.4, 9.2, 9.3, 10.2, 11.2, 11.4 to 11.6 and 11.9.
-- Networks: Sections 1.2 to 1.5, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.5, 8.2, 8.3, 8.6, 9.2 and 9.4. Then read Sections 10.2 to 10.6, 10.8 and 12.2 to 12.9.
+- Storing with errors: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.4 and 7.7. Then read Sections 8.2 to 8.4, 9.2, 9.3, 10.2, 10.3, 10.8, 11.2, 11.4 to 11.6 and 11.9.
+- Networks: Sections 1.2 to 1.5, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.5, 8.2, 8.3, 8.6, 9.2 and 9.4. Then read Sections 10.2 to 10.6 and 12.2 to 12.9.
 - The path to modern coding theory: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 4.2, 4.3, 7.2 to 7.5 and 7.7. Then read Sections 8.2 to 8.4, 8.6, 9.2 to 9.7 and 10.2 to 10.6.
 - The path to additive combinatorics: Sections 1.2 to 1.5, 2.2, 2.3, 2.5, 3.2, 3.4, 3.8 and 3.9.
 - A course of one semester: Sections 1.2 to 1.5, 1.7, 2.2 to 2.5, 2.7, 3.4, 4.2, 4.3, 4.6 and 4.7. Then read Sections 5.2 to 5.7, 6.2, 6.3, 7.2 to 7.7, 8.2 to 8.4, 9.2, 9.3, 9.8 and 10.2 to 10.4.

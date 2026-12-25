@@ -38,7 +38,7 @@ A cipher must hide a message, so the secret text must tell nothing about it. In 
 
 ## Quantum Computation
 
-A quantum system has an entropy too. It comes from a matrix and not from a list of probabilities, and the entropy of a part can be larger than that of the whole. The volume C38 on quantum computation has this theory together with codes for quantum bits. It needs C14, D5 and D14.
+A quantum system has an entropy too. It comes from a matrix and not from a list of probabilities, and the entropy of a part can be larger than that of the whole. The volume C38 on quantum computation treats such matrices, their channels and codes for quantum bits. It needs C14, D5 and D14.
 
 ## F5 Computability
 
