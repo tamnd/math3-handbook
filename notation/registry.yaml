@@ -16036,6 +16036,71 @@ symbols:
     meaning: "the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end"
     concept: tfnp-class
     volume: D14
+  # D14 Computational Complexity, Chapter 4
+  - latex: '\Sigma_k^p'
+    meaning: the sets with k alternating quantifiers over words of polynomial length, the first existential, and a matrix in P
+    concept: polynomial-hierarchy
+    volume: D14
+  - latex: '\Pi_k^p'
+    meaning: the sets with k alternating quantifiers over words of polynomial length, the first universal, and a matrix in P
+    concept: polynomial-hierarchy
+    volume: D14
+  - latex: '\mathrm{PH}'
+    meaning: the polynomial hierarchy, the union of the classes \Sigma_k^p
+    concept: polynomial-hierarchy
+    volume: D14
+  - latex: '\Sigma_k\mathrm{SAT}'
+    meaning: the codes of the true formulas with k blocks of quantifiers, the first existential
+    concept: quantified-sat-level
+    volume: D14
+  - latex: '\Pi_k\mathrm{SAT}'
+    meaning: the codes of the true formulas with k blocks of quantifiers, the first universal
+    concept: quantified-sat-level
+    volume: D14
+  - latex: '. \leq_T^p .'
+    meaning: B is reducible to A in polynomial time by a machine with the oracle A
+    concept: polynomial-time-turing-reduction
+    volume: D14
+  - latex: '\Delta_{k+1}^p'
+    meaning: the sets that a deterministic machine decides in polynomial time with an oracle in \Sigma_k^p
+    concept: oracle-complexity-class
+    volume: D14
+  - latex: '\mathrm{DP}'
+    meaning: the intersections of a set in NP with a set in coNP
+    concept: complexity-class-dp
+    volume: D14
+  - latex: '\mathrm{P}^{\mathrm{NP}[\log]}'
+    meaning: the sets decided in polynomial time with O(log n) questions to an oracle in NP
+    concept: oracle-complexity-class
+    volume: D14
+  - latex: '\mathrm{P}_{\parallel}^{\mathrm{NP}}'
+    meaning: the sets decided in polynomial time with questions in parallel to an oracle in NP
+    concept: oracle-complexity-class
+    volume: D14
+  - latex: '\mathrm{ATIME}(.)'
+    meaning: the sets that an alternating machine decides in time O(T(n)), as \mathrm{ATIME}(T)
+    concept: alternating-turing-machine
+    volume: D14
+  - latex: '\mathrm{ASPACE}(.)'
+    meaning: the sets that an alternating machine decides in space O(S(n)), as \mathrm{ASPACE}(S)
+    concept: alternating-turing-machine
+    volume: D14
+  - latex: '\mathrm{AP}'
+    meaning: the sets that an alternating machine decides in polynomial time
+    concept: alternating-turing-machine
+    volume: D14
+  - latex: '\mathrm{AL}'
+    meaning: the sets that an alternating machine decides in logarithmic space
+    concept: alternating-turing-machine
+    volume: D14
+  - latex: '\mathrm{APSPACE}'
+    meaning: the sets that an alternating machine decides in polynomial space
+    concept: alternating-turing-machine
+    volume: D14
+  - latex: 'L_B'
+    meaning: the words 1^n for which the oracle B contains a word of length n
+    concept: oracle-complexity-class
+    volume: D14
   # D14 Computational Complexity, Chapter 5
   - latex: '\mathrm{RP}'
     meaning: the sets for which a machine with coins in polynomial time accepts each member with probability at least 1/2 and nothing else

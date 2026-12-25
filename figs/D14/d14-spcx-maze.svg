@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.87pt" height="137.18pt" viewBox="0 0 374.87 137.18">
 <!-- figure d14-spcx-maze from figs/D14/d14-spcx-maze.py, function maze; fig:spcx-maze -->
-<metadata id="m3-figure">{"name": "d14-spcx-maze", "source": "figs/D14/d14-spcx-maze.py", "function": "maze", "labels": ["fig:spcx-maze"], "sha256": "717d8c412cc757255a4504ba501cdf0984c6ee51809d2d15a3146497bac473b5", "alt": "The same maze twice, with 12 by 8 square rooms, the room s at the top left and the room t at the bottom right. In the left picture a search has marked 60 rooms, with a dot in each. In the right picture a line with 24 steps goes from s to t through the open doors, and a ring marks the room after 12 steps."}</metadata>
+<metadata id="m3-figure">{"name": "d14-spcx-maze", "source": "figs/D14/d14-spcx-maze.py", "function": "maze", "labels": ["fig:spcx-maze"], "sha256": "8c0947c1fcf7d42c17f0acd113337ebff2819736470b8b9748e21e047bcfc0da", "alt": "The same maze twice, with 12 by 8 square rooms, the room s at the top left and the room t at the bottom right. In the left picture a search has marked 60 rooms, with a dot in each except s and t. In the right picture a line with 24 steps goes from s to t through the open doors, and a ring marks the room after 12 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6507,6 +6507,60 @@
     vi: lớp TFNP
   home: D14/02-np-revisited/08-npcr-tfnp
   prerequisites: [np-verifier, complexity-class-conp]
+# Chapter 4 The polynomial hierarchy and oracles
+- id: polynomial-hierarchy
+  term:
+    en: polynomial hierarchy
+    vi: phân cấp đa thức
+  home: D14/04-polynomial-hierarchy/02-phie-levels
+  prerequisites: [complexity-class-np, complexity-class-conp, arithmetical-hierarchy]
+- id: quantified-sat-level
+  term:
+    en: satisfiability with $k$ blocks of quantifiers
+    vi: bài toán thỏa được với $k$ khối lượng từ
+  home: D14/04-polynomial-hierarchy/03-phie-complete
+  prerequisites: [polynomial-hierarchy, cnf-sat, cook-levin-theorem]
+- id: oracle-complexity-class
+  term:
+    en: class with an oracle
+    vi: lớp có lời sấm
+  forms:
+    en: [classes with an oracle]
+    vi: [các lớp có lời sấm]
+  home: D14/04-polynomial-hierarchy/04-phie-oracles
+  prerequisites: [oracle-machine, complexity-class-np, relativization]
+- id: polynomial-time-turing-reduction
+  term:
+    en: polynomial-time Turing reduction
+    vi: phép quy Turing trong thời gian đa thức
+  forms:
+    en: [polynomial-time Turing reductions]
+  home: D14/04-polynomial-hierarchy/04-phie-oracles
+  prerequisites: [oracle-complexity-class, turing-reducible, polynomial-time-reduction]
+- id: complexity-class-dp
+  term:
+    en: class DP
+    vi: lớp DP
+  home: D14/04-polynomial-hierarchy/05-phie-few-questions
+  prerequisites: [complexity-class-np, complexity-class-conp]
+- id: alternating-turing-machine
+  term:
+    en: alternating Turing machine
+    vi: máy Turing luân phiên
+  forms:
+    en: [alternating machine, alternating machines, alternating Turing machines]
+    vi: [máy luân phiên, các máy luân phiên]
+  home: D14/04-polynomial-hierarchy/06-phie-alternation
+  prerequisites: [ntime-class, polynomial-hierarchy]
+- id: time-space-tradeoff-sat
+  term:
+    en: time-space tradeoff for satisfiability
+    vi: đánh đổi thời gian và bộ nhớ cho bài toán thỏa được
+  forms:
+    en: [time-space tradeoffs for satisfiability]
+  home: D14/04-polynomial-hierarchy/07-phie-fortnow
+  prerequisites: [cnf-sat, cook-levin-theorem, alternating-turing-machine]
+
 - id: probabilistic-turing-machine
   term:
     en: probabilistic Turing machine
