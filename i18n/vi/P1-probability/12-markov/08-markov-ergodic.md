@@ -1,7 +1,7 @@
 ---
 title: Chạy dài, tính khả nghịch và PageRank
 source: content/P1-probability/12-markov/08-markov-ergodic.md
-source_hash: "d9f832c1"
+source_hash: "f6280edb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Định lý ergodic
 
-::: theorem thm:markov-ergodic (Định lý ergodic cho xích Markov)
+::: theorem thm:markov-ergodic (Định lý ergodic cho xích Markov) {lean="none: thư viện này chỉ có sự hội tụ của các kỳ vọng cho xích không tuần hoàn, chưa có sự hội tụ với xác suất 1"}
 Cho $(X_n)$ là một xích tối giản trên một tập hữu hạn $S$ với phân phối dừng $\pi$, và một phân phối ban đầu bất kỳ. Với mọi hàm $f : S \to \mathbb{R}$, với xác suất 1,
 $$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i \in S} \pi(i) f(i) \qquad (n \to \infty) . $$ {#eq:markov-ergodic}
 Đặc biệt, tỉ lệ các thời điểm $t < n$ với $X_t = i$ tiến đến $\pi(i) = \frac{1}{\mathbb{E}_i[T_i]}$.
@@ -20,9 +20,6 @@ $$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i \in S} \pi(i) f(i) \qquad (n \to 
 Lấy $f$ là hàm chỉ thị của một trạng thái $k$; một hàm $f$ tổng quát là một tổ hợp của các hàm này. Cho $\tau_1 < \tau_2 < \cdots$ là các thời điểm thăm $k$. Chúng hữu hạn với xác suất 1, vì một xích hữu hạn tối giản là hồi quy. Theo @prop:markov-restart tại mỗi lần thăm, các độ dài $\tau_{r+1} - \tau_r$ của các chuyến đi từ $k$ là độc lập, và mỗi độ dài có phân phối của $T_k$ dưới $\mathbb{P}_k$; @exr:markov-excursions chứng minh điều này. Kỳ vọng $\mathbb{E}_k[T_k]$ của nó hữu hạn theo @lem:markov-geometric-tail. Theo luật mạnh số lớn (@thm:strong-law), $\frac{\tau_r}{r} \to \mathbb{E}_k[T_k]$ với xác suất 1. Cho $V_n$ là số lần thăm $k$ trước thời điểm $n$, nên $\tau_{V_n} < n \le \tau_{V_n + 1}$. Chia cho $V_n$, đại lượng tiến đến $\infty$:
 $$ \frac{\tau_{V_n}}{V_n} < \frac{n}{V_n} \le \frac{\tau_{V_n + 1}}{V_n + 1} \cdot \frac{V_n + 1}{V_n} . $$
 Cả hai vế tiến đến $\mathbb{E}_k[T_k]$, nên $\frac{V_n}{n} \to \frac{1}{\mathbb{E}_k[T_k]} = \pi(k)$ theo @eq:markov-kac.
-:::
-
-::: lean thm:markov-ergodic
 :::
 
 Định lý cần tính tối giản nhưng không cần tính không tuần hoàn. Về lâu dài, xích Ehrenfest dành tỉ lệ $\frac38$ thời gian của nó ở trạng thái 1, mặc dù phân phối của $X_n$ không hội tụ. Định lý là luật số lớn cho một dãy phụ thuộc, và đó là kết quả mà Markov muốn có năm 1906.

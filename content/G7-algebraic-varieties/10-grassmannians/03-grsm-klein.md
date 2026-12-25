@@ -12,13 +12,10 @@ We write $B(p, p')$ for the right side, for any two vectors $p, p' \in k^6$. Let
 $$ B(p, p') = Q(p + p') - Q(p) - Q(p') , \qquad B(p, p) = 2Q(p) . $$ {#eq:grsm-polar}
 So $B$ is the symmetric bilinear form that belongs to $Q$. If the characteristic is $2$, then $B(p, p) = 0$ for every $p$. For this reason we do not divide by $2$, and we keep $Q$ and $B$ apart.
 
-::: proposition prop:grsm-klein (The Klein quadric)
+::: proposition prop:grsm-klein (The Klein quadric) {lean="none: this library has only one inclusion of part 1, not the equality and the other parts"}
 1. $\mathrm{Gr}(2, 4) = V(Q) \subset \mathbb{P}^5$, and $V(Q)$ is a smooth hypersurface of dimension $4$, in every characteristic.
 2. Two lines $L$ and $L'$ in $\mathbb{P}^3$ with the Plücker coordinates $p$ and $p'$ meet or are equal if and only if $B(p, p') = 0$.
 3. For a point $a$ and a plane $h$ of $\mathbb{P}^3$ let $\Pi_a$ be the set of the lines through $a$ and $\Pi_h$ the set of the lines in $h$. These sets are planes in $\mathbb{P}^5$ that lie in $V(Q)$, and every plane that lies in $V(Q)$ is one of them.
-:::
-
-::: lean prop:grsm-klein
 :::
 
 The hypersurface $V(Q)$ is the **Klein quadric**. The proof of part 3 also shows which lines of $\mathbb{P}^5$ lie in it. For a point $a$ in a plane $h$ the *pencil* $(a, h)$ is the set $\Pi_a \cap \Pi_h$ of the lines through $a$ in $h$. @fig:grsm-klein shows a pencil and @fig:grsm-planes the two kinds of planes.

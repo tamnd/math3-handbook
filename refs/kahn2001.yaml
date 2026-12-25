@@ -1,0 +1,12 @@
+key: kahn2001
+type: article
+authors: [Jeff Kahn]
+title: An entropy approach to the hard-core model on bipartite graphs
+journal: Combinatorics, Probability and Computing
+volume: 10
+number: 3
+year: 2001
+pages: 219-237
+doi: 10.1017/S0963548301004631
+open: false
+note: The bound for the number of independent sets of a regular bipartite graph.

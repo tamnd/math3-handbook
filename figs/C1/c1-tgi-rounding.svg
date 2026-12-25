@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.14pt" height="152.52pt" viewBox="0 0 379.14 152.52">
 <!-- figure c1-tgi-rounding from figs/C1/c1-tgi-rounding.py, function rounding; fig:tgi-rounding -->
-<metadata id="m3-figure">{"name": "c1-tgi-rounding", "source": "figs/C1/c1-tgi-rounding.py", "function": "rounding", "labels": ["fig:tgi-rounding"], "sha256": "3ec5fce924d75331054a6f76dc0f13f00ead2a14ed0a7b385ee9754b354feef5", "alt": "A plot of the measured error, in units of u, against N from 4 to 65536, both on scales of powers of ten. The accent dots of the FFT rise slowly from about 1 to about 4, like log N. The black dots of the direct sum rise from about 1 to 14 at N = 4096, along a line of slope near one half."}</metadata>
+<metadata id="m3-figure">{"name": "c1-tgi-rounding", "source": "figs/C1/c1-tgi-rounding.py", "function": "rounding", "labels": ["fig:tgi-rounding"], "sha256": "56a91957829a569b1cec53102e898990763eae15aa2ae16a69c47568113c6235", "alt": "A plot of the measured error, in units of u, against N from 4 to 65536, both on scales of powers of ten. The accent dots of the FFT rise slowly from about 0.3 at N = 4 to about 4, like log N. The black dots of the direct sum rise from about 0.6 to 14 at N = 4096, along a line of slope near one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -35,7 +35,7 @@ So the catenoid is minimal. A piece of it is in @fig:msf-catenoid.
 Left: the catenoid $r = \cosh z$ for $\lvert z \rvert \le 1.2$, with its meridians and parallels. Right: the catenoids $r = a\cosh(z/a)$ through two rings of radius $1$ at the heights $\pm c$, for three values of $c$. For $c$ below the critical value $c^* \approx 0.6627$ there are two catenoids, a wide one and a narrow one; for $c = c^*$ they meet, and for larger $c$ there is none.
 :::
 
-::: theorem thm:msf-catenoid (The catenoid)
+::: theorem thm:msf-catenoid (The catenoid) {lean="none: this library has only that the catenoid is minimal, not that a minimal surface of revolution is a plane or a catenoid"}
 A connected minimal surface of revolution is a piece of a plane perpendicular to the axis or a piece of a catenoid.
 :::
 
@@ -47,9 +47,6 @@ Let the profile be a curve $(r(s), z(s))$ of unit speed with $r > 0$, for $s$ in
 **Step 2: $J$ is closed in $I$.** Suppose that $\beta \in I$ is an end of an interval of $J$. On the interval $\lvert z' \rvert = a/r$ by Step 1, and $r$ is bounded near $\beta$. So $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ by continuity, and $\beta \in J$. This is impossible for an end of an interval of the open set $J$.
 
 **Step 3.** The interval $I$ is connected, so $J = I$ or $J = \emptyset$. If $J = \emptyset$, then $z$ is constant, and the surface is a piece of a plane perpendicular to the axis. If $J = I$, then $z$ is monotone on $I$, the profile is one graph over an interval, and Step 1 at one point $z_0$ shows that it is one catenary.
-:::
-
-::: lean thm:msf-catenoid
 :::
 
 ## The helicoid

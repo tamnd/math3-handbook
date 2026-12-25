@@ -1,7 +1,7 @@
 ---
 title: "Bộ nhớ hạn chế"
 source: content/C4-optimization/08-newton-quasi-newton/05-qnwt-lbfgs.md
-source_hash: "a7cec1e9"
+source_hash: "96af52f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $n$ từ $10^4$ đến $10^8$, ma trận đặc $H_k$ của BFGS không v�
 Cho $m \ge 1$ là bộ nhớ. **L-BFGS** giữ $m$ cặp cuối cùng $(s_i, y_i)$, $i = k-m, \dots, k-1$, và đi bước $p_k = -H_k \nabla f(x_k)$, trong đó $H_k$ là kết quả của các cập nhật BFGS @eq:qnwt-bfgs-h của $H_k^0 = \gamma_k I$ bằng các cặp này, cặp cũ nhất trước, với
 $$ \gamma_k = \frac{s_{k-1}^{\mathsf T} y_{k-1}}{y_{k-1}^{\mathsf T} y_{k-1}} . $$ {#eq:qnwt-gamma}
 Ma trận $H_k$ không bao giờ được lập ra.
+:::
+
+::: lean def:qnwt-lbfgs
 :::
 
 Phương pháp này là của Nocedal [@nocedal1980]. Số $\gamma_k$ ước lượng nghịch đảo của độ cong dọc theo bước cuối [@nocedal2006, eq. (7.20)]. Mỗi $H_k$ lại bắt đầu từ $\gamma_k I$, nên thông tin của các cặp cũ hơn $m$ bước bị mất.

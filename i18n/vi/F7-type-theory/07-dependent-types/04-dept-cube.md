@@ -1,7 +1,7 @@
 ---
 title: "Khối lập phương λ"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "b79cc738"
+source_hash: "2c605626"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Khối lập phương λ, với $\lambda{\to}$ ở góc trước, dưới, bên 
 Ba hệ kiểu thuần dưới dạng các bảng gồm các loại $\mathcal{S}$, các tiên đề $\mathcal{A}$ và các quy tắc $\mathcal{R}$. Phép tính định kiểu đơn giản và $\lambda C$ chỉ khác nhau ở các quy tắc. Trong Lean các loại tạo thành một tháp trên $\mathrm{Prop}$, và quy tắc $(s, \mathrm{Prop}, \mathrm{Prop})$ giữ mỗi kiểu Π vào một mệnh đề nằm trong $\mathrm{Prop}$.
 :::
 
-::: lemma lem:dept-pts-basic (Các tính chất của mọi hệ kiểu thuần)
+::: lemma lem:dept-pts-basic (Các tính chất của mọi hệ kiểu thuần) {lean="none: thư viện này chỉ có phép sinh cho kiểu Π, chưa có cho các dạng hạng khác và chưa có tính đơn ánh của Π"}
 Trong mọi hệ kiểu thuần các điều sau đúng.
 
 1. Phép thế: nếu $\Gamma, x : A, \Delta \vdash t : C$ và $\Gamma \vdash a : A$, thì $\Gamma, \Delta[x := a] \vdash t[x := a] : C[x := a]$.
@@ -52,9 +52,6 @@ Với phần 3, quy nạp theo phép suy dẫn. Trong trường hợp áp dụng
 Với phần 4, định lý Church-Rosser (@thm:ulc-church-rosser) đúng với cùng chứng minh, vì $\Pi$ chỉ là thêm một phép buộc biến. Một phép rút gọn của $\Pi x{:}A.B$ nằm bên trong $A$ và $B$, nên kết quả rút gọn chung là $\Pi x{:}A_2.B_2$ với $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$ và $B' \twoheadrightarrow_\beta B_2$.
 :::
 
-::: lean lem:dept-pts-basic
-:::
-
 ::: theorem thm:dept-subject-reduction (Tính bảo toàn kiểu qua rút gọn) {lean="none: chứng minh cần tính đơn ánh của kiểu Pi, điều này cần tính hợp lưu của phép rút gọn beta, và chứng minh dài"}
 Trong mọi hệ kiểu thuần, nếu $\Gamma \vdash t : C$ và $t \to_\beta t'$, thì $\Gamma \vdash t' : C$.
 :::
@@ -65,7 +62,7 @@ Bằng quy nạp theo phép suy dẫn, ta chứng minh thêm rằng một bướ
 Trường hợp còn lại là quy tắc áp dụng khi $t = (\lambda x{:}A.b)\,a$ là redex và $t' = b[x := a]$. Các tiền đề là $\lambda x{:}A.b : \Pi x{:}A'.B'$ và $a : A'$, với $C = B'[x := a]$. Bổ đề sinh cho $\Gamma, x : A \vdash b : B$ và $\Gamma \vdash \Pi x{:}A.B : s$ với $\Pi x{:}A.B =_\beta \Pi x{:}A'.B'$. Theo tính đơn ánh của Π, $A =_\beta A'$ và $B =_\beta B'$. Bổ đề sinh cho $\Gamma \vdash A : s_1$, nên phép chuyển đổi cho $\Gamma \vdash a : A$, và phép thế cho $\Gamma \vdash b[x := a] : B[x := a]$. Các phần 3, 2 và 1 áp dụng cho $\Pi x{:}A'.B'$ cho $\Gamma \vdash C : s_2$, và $B[x := a] =_\beta C$, nên phép chuyển đổi cho $\Gamma \vdash b[x := a] : C$.
 :::
 
-::: theorem thm:dept-cube (Khối lập phương λ)
+::: theorem thm:dept-cube (Khối lập phương λ) {lean="none: thư viện này chỉ có kiểu của ba hạng trong các hệ có quy tắc, chưa có khẳng định rằng tám hệ khác nhau"}
 1. Nếu hai hệ của khối lập phương có các tập quy tắc $\mathcal{R} \subseteq \mathcal{R}'$, thì mỗi phán đoán suy dẫn được với $\mathcal{R}$ cũng suy dẫn được với $\mathcal{R}'$. Vậy mỗi mũi tên của @fig:dept-cube là một phép bao hàm.
 2. Trong ngữ cảnh $A : *$, hạng thức $\lambda B{:}*.\,\lambda x{:}B.x$ có kiểu đúng trong các hệ có $(\square, *)$, hạng thức $\lambda x{:}A.A$ đúng trong các hệ có $(*, \square)$, và hạng thức $\lambda B{:}*.\,B \to B$ đúng trong các hệ có $(\square, \square)$. Vậy tám hệ định kiểu cho tám tập hạng thức khác nhau.
 :::
@@ -74,9 +71,6 @@ Trường hợp còn lại là quy tắc áp dụng khi $t = (\lambda x{:}A.b)\,
 Phần 1 đúng vì một phép suy dẫn với $\mathcal{R}$ chỉ dùng các quy tắc của $\mathcal{R}'$. Với phần 2 ta xét hạng thức đầu tiên; hai hạng thức còn lại tương tự. Với $(\square, *)$ hạng thức có kiểu $\Pi B{:}*.\,B \to B$, vì $(*, *)$ cho $B \to B : *$ trong ngữ cảnh $A : *, B : *$.
 
 Ngược lại, giả sử $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. Bổ đề sinh cho một kiểu $D$ của $\lambda x{:}B.x$ trong $\Gamma = A : *, B : *$ với $A : * \vdash \Pi B{:}*.D : s$, rồi $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ và một quy tắc $(s_1, s_2, s_3)$. Bổ đề sinh cho $*$ cho $s_1 =_\beta \square$, nên $s_1 = \square$, vì các hạng thức chuẩn tắc khác nhau thì không bằng β. Bổ đề sinh cho λ bên trong cho $D =_\beta B \to B$, và theo Church-Rosser và tính bảo toàn kiểu qua rút gọn, $\Gamma \vdash B \to B : s_2$. Cả hai phần của $B \to B$ đều có loại $*$, và quy tắc duy nhất của khối lập phương bắt đầu bằng $(*, *)$ là $(*, *, *)$, nên $s_2 = *$. Vậy quy tắc $(\square, *)$ thuộc hệ.
-:::
-
-::: lean thm:dept-cube
 :::
 
 ::: algorithm alg:dept-pts (Suy luận kiểu cho một hệ kiểu thuần)

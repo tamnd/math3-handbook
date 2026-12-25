@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.65pt" viewBox="0 0 378.1 162.65">
 <!-- figure c6-fltr-kaiser from figs/C6/c6-fltr-kaiser.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c6-fltr-kaiser", "source": "figs/C6/c6-fltr-kaiser.py", "function": "draw", "labels": [], "sha256": "cae4ce9f0be8fab2af0debfeeb867d408712a0a5f06e091f559ed3a0de8257c2", "alt": "Two plots. Left: the 75 values of the window, a symmetric bell from 0.02 at the ends to 1 in the middle. Right: two gains in decibels. Without the window the gain in the stopband starts near -20 and stays above -50. With the window it lies below -59 decibels, and the fall near pi/2 is wider."}</metadata>
+<metadata id="m3-figure">{"name": "c6-fltr-kaiser", "source": "figs/C6/c6-fltr-kaiser.py", "function": "draw", "labels": [], "sha256": "278b02aa16bc078901b4ce8108a46ef886fc843dad882884045329d63c794edc", "alt": "Two plots. Left: the 75 values of the window, a symmetric bell from 0.02 at the ends to 1 in the middle. Right: two gains in decibels. Without the window the gain in the stopband has narrow dips, and its peaks fall from above -30 to about -42. With the window it lies below -59 decibels, and the fall near pi/2 is wider."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Miền nằm giữa hai đồ thị
 source: content/N2-multivariable-calculus/10-multiple-integrals/05-mult-regions.md
-source_hash: "ee0fa6ed"
+source_hash: "bececf08"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Biên của một miền loại 1 gồm hai đồ thị và nhiều nhất hai �
 Một miền loại 2, $D = \{(x, y) : c \le y \le d, \ p(y) \le x \le q(y)\}$. Với $y$ cố định, tích phân trong chạy trên đoạn thẳng từ $p(y)$ đến $q(y)$.
 :::
 
-::: theorem thm:fubini-region (Định lý Fubini trên miền nằm giữa hai đồ thị)
+::: theorem thm:fubini-region (Định lý Fubini trên miền nằm giữa hai đồ thị) {lean="none: thư viện này chỉ có kết quả cho miền loại 1 và hàm liên tục trên cả mặt phẳng"}
 Cho $f$ liên tục trên một miền $D$ loại 1. Khi đó
 $$ \iint_D f \, dA = \int_a^b \Big( \int_{g(x)}^{h(x)} f(x, y) \, dy \Big) dx . $$ {#eq:mult-fubini-type-1}
 Nếu $D$ thuộc loại 2, thì $\iint_D f \, dA = \int_c^d \int_{p(y)}^{q(y)} f(x, y) \, dx \, dy$.
@@ -39,9 +39,6 @@ Nếu $D$ thuộc loại 2, thì $\iint_D f \, dA = \int_c^d \int_{p(y)}^{q(y)} 
 Chọn $c$ và $d$ với $c \le g$ và $h \le d$ trên $[a, b]$; chúng tồn tại vì $g$ và $h$ bị chặn. Khi đó $D$ nằm trong hộp $Q = [a, b] \times [c, d]$. Hàm $f_D$ của @def:integral-over-region khả tích trên $Q$. Cố định $x$ trong $[a, b]$. Hàm $y \mapsto f_D(x, y)$ bằng $f(x, y)$ trên $[g(x), h(x)]$ và bằng 0 ở phần còn lại của $[c, d]$. Nó bị chặn, và liên tục trừ có thể tại hai điểm $g(x)$ và $h(x)$, nên nó khả tích theo @thm:mult-integrable-content-zero, với
 $$ \int_c^d f_D(x, y) \, dy = \int_{g(x)}^{h(x)} f(x, y) \, dy . $$
 Vậy các giả thiết của @thm:fubini-box thỏa mãn với $f_D$, $A = [a, b]$ và $B = [c, d]$, và định lý đó cho @eq:mult-fubini-type-1. Loại 2 được chứng minh tương tự, với vai trò của $x$ và $y$ đổi cho nhau.
-:::
-
-::: lean thm:fubini-region
 :::
 
 Với $f = 1$, định lý cho diện tích $v(D) = \int_a^b \big( h(x) - g(x) \big) dx$, công thức của N1 cho diện tích giữa hai đồ thị.

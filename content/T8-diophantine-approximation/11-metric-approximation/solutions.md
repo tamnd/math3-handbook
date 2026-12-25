@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:dmet-duffin-schaeffer
 1. For $q = r$ the difference $k = 0$ occurs, for the $\varphi(q)$ pairs with $a = b$. Their intersections have the full measure $\frac{2\psi(q)\varphi(q)}q$, which is not bounded by a multiple of $\psi(q)^2$.
 2. $S_Q = \frac Q2$ and $D_Q = \frac{Q^2}2$, so the lemma gives $\operatorname{leb}(E) \geq \frac12$. This is the exact value.
-3. For each $c \leq \frac12$, since $\frac{\varphi(q)}q \geq \frac12$ for the powers of $2$.
+3. Exactly for $c \leq \frac12$. We have $\frac{\varphi(q)}q = \frac12$ for the powers $q \geq 2$ of $2$. If the sum of $\psi$ diverges, the term $q = 1$ does not help a larger $c$.
 :::
 
 ::: answer chk:dmet-koukoulopoulos-maynard
@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:dmet-link-dynamics
 1. $a_{k+1} \geq \log q_k$, because the error is less than $\frac1{a_{k+1}q_k^2}$.
-2. A solution needs a prime $q_k$ and a partial quotient $a_{k+1}$ of about $100$ or more at the same place $k$. The digits $a_1, \dots, a_k$ determine $q_k$, but no simple condition on them says that $q_k$ is a prime.
+2. A solution $\frac aq$ has an error less than $\frac1{100q^2}$, so it is a convergent $\frac{p_k}{q_k}$ by Legendre's theorem. It needs a prime $q_k$ and a partial quotient $a_{k+1} > 98$ at the same place $k$. The digits $a_1, \dots, a_k$ determine $q_k$, but no simple condition on them says that $q_k$ is a prime.
 :::
 
 ## Exercises
@@ -78,7 +78,7 @@ If $\xi \in W(\tau)$ with $\tau > 2$, then $\xi \in W(2 + \frac1n)$ for some int
 :::
 
 ::: solution exr:dmet-primes
-For a prime $p$ we have $\frac12 \leq \frac{\varphi(p)}p = 1 - \frac1p \leq 1$, so each sum is at most twice the other. If $\sum_p\psi(p) = \infty$, then @eq:dmet-average holds with $c = \frac12$ for all $Q$, and $\operatorname{leb}(W(\psi)) = 1$ by @thm:dmet-duffin-schaeffer. If the sum converges, the measure is $0$ by @prop:dmet-convergence. The sum $\sum\frac1p$ diverges (T1, @prop:cheb-reciprocals), so the first measure is $1$. The sum $\sum p^{-1.1} \leq \sum_{n\geq1}n^{-1.1}$ converges, so the second is $0$.
+For a prime $p$ we have $\frac12 \leq \frac{\varphi(p)}p = 1 - \frac1p \leq 1$, so each sum is at most twice the other. If $\sum_p\psi(p) = \infty$, then @eq:dmet-average holds with $c = \frac12$ for all $Q$. So $\operatorname{leb}(W(\psi)) = 1$ by @thm:dmet-duffin-schaeffer. If the sum converges, the measure is $0$ by @prop:dmet-convergence. The sum $\sum\frac1p$ diverges (T1, @prop:cheb-reciprocals), so the first measure is $1$. The sum $\sum p^{-1.1} \leq \sum_{n\geq1}n^{-1.1}$ converges, so the second is $0$.
 :::
 
 ::: solution exr:dmet-block

@@ -70,15 +70,12 @@ $$ (1 - z/\log 2) A(z) = \frac{-(z - \log 2)/\log 2}{2 - e^z} \to \frac{1}{2 \lo
 The relative error of $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ as an approximation of the number of ordered set partitions of $[n]$, on a logarithmic scale, for $n$ from 1 to 20. The points fall on a line of slope about $\log_{10} 0.1097 \approx -0.96$, coloured, which the pair of poles $\log 2 \pm 2 \pi i$ predicts. The sign of the error follows the pattern $+, +, -, -$ with a period of about $4.3$, as the contributions of these two complex poles turn around.
 :::
 
-::: proposition prop:acf-derangements (Derangements)
+::: proposition prop:acf-derangements (Derangements) {lean="none: this library has only the limit, not the error term and the nearest integer"}
 The numbers $D_n$ of [[derangement|derangements]] of $[n]$ satisfy $D_n / n! = e^{-1} + O(r^{-n})$ for each $r > 1$, and $D_n$ is the nearest integer to $n!/e$ for $n \ge 1$.
 :::
 
 ::: proof
 By @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. This function is analytic except at $z = 1$, where $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic applies with each $R' > 1$. For the second claim, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, so $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$, since the signs alternate and the terms decrease. For $n \ge 1$ this is at most $\tfrac12$.
-:::
-
-::: lean prop:acf-derangements
 :::
 
 These examples show the second principle of the chapter. The location of the dominant singularity gives $K$ in @eq:acf-shape, and its nature gives the factor $n^\beta$: a simple pole gives $n^0$, a pole of order $m$ gives $n^{m-1}$. @sec:acf-singularity shows that a square root gives $n^{-3/2}$. When there is no singularity at all, as for $e^z$, the next two sections replace it with a saddle point.

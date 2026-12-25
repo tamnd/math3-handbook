@@ -1,7 +1,7 @@
 ---
 title: Dữ kiện giải tích
 source: content/N9-partial-differential-equations/01-examples-classification/06-pcl-kovalevskaya.md
-source_hash: "6d0db2aa"
+source_hash: "bde1e753"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $\Omega \subseteq \mathbb{C}^n$ là tập mở. Ta gọi $v \colon \Omega \t
 $$ P_r = \{ x \in \mathbb{C}^n : |x_j| < r \text{ với } j = 1, \dots, n \} , \qquad \lVert v \rVert_r = \sup_{x \in P_r} \max_i |v_i(x)| $$
 với $v \colon P_r \to \mathbb{C}^N$. Với một hàm ma trận $A$ cỡ $N \times N$, đặt $\lVert A \rVert_r = \sup_{x \in P_r} \max_i \sum_l |A_{il}(x)|$. Khi đó $\lVert Av \rVert_r \le \lVert A \rVert_r \lVert v \rVert_r$.
 
-::: lemma lem:pcl-loss (Một đạo hàm tốn một phần bán kính)
+::: lemma lem:pcl-loss (Một đạo hàm tốn một phần bán kính) {lean="none: thư viện này chỉ có kết quả cho một biến phức, chưa có cho đa đĩa"}
 Cho $v \colon P_r \to \mathbb{C}^N$ chỉnh hình, và cho $0 < \varepsilon < r$. Khi đó mỗi $v_{x_j}$ chỉnh hình trên $P_r$. Nếu $\lVert v \rVert_r < \infty$ thì $\lVert v_{x_j} \rVert_{r - \varepsilon} \le \frac{1}{\varepsilon} \lVert v \rVert_r$.
 :::
 
@@ -22,9 +22,6 @@ Cho $v \colon P_r \to \mathbb{C}^N$ chỉnh hình, và cho $0 < \varepsilon < r$
 Trước hết ta chứng minh bất đẳng thức. Cho $\lVert v \rVert_r < \infty$, $x \in P_{r - \varepsilon}$ và $0 < \rho < \varepsilon$. Như một hàm chỉ của biến $x_j$, mỗi thành phần $v_i$ chỉnh hình trên một tập mở chứa đĩa đóng bán kính $\rho$ tâm $x_j$. Ước lượng Cauchy (@thm:cif-estimates) cho $|\partial_{x_j} v_i(x)| \le \lVert v \rVert_r / \rho$. Cho $\rho \to \varepsilon$. Với khẳng định thứ nhất, cho $x$ gần một điểm $x^0 \in P_r$. Theo @thm:cif-derivative-formula, với một đường tròn nhỏ cố định $\Gamma$ tâm $x^0_j$,
 $$ v_{x_j}(x) = \frac{1}{2\pi i} \oint_\Gamma \frac{v(x_1, \dots, \zeta, \dots, x_n)}{(\zeta - x_j)^2} \, d\zeta , $$
 với $\zeta$ ở vị trí thứ $j$. Hàm dưới dấu tích phân liên tục theo $(\zeta, x)$ và chỉnh hình theo mỗi $x_l$. Vậy tích phân liên tục theo $x$, và nó chỉnh hình theo mỗi $x_l$ theo @prop:cif-integral-holomorphic.
-:::
-
-::: lean lem:pcl-loss
 :::
 
 ## Định lý

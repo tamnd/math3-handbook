@@ -1,7 +1,7 @@
 ---
 title: "Tính duy nhất và sự hội tụ tuyệt đối"
 source: content/N8-fourier-analysis/01-fourier-series/07-fser-partial-sums.md
-source_hash: "3497552d"
+source_hash: "0650120a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Theo @lem:fser-translation, vế phải dần tới $0$ khi $\delta \to 0$. Vì 
 
 ## Hội tụ tuyệt đối
 
-::: theorem thm:fser-absolute-convergence (Các hệ số khả tổng)
+::: theorem thm:fser-absolute-convergence (Các hệ số khả tổng) {lean="none: thư viện này chỉ có kết quả cho hàm liên tục, chưa có cho hàm khả tích"}
 Cho $f \in L^1(\mathbb{T})$ với $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$. Khi đó $S_N f$ hội tụ đều trên $\mathbb{T}$ tới một hàm liên tục $g$, và $f = g$ hầu khắp nơi. Nếu $f$ liên tục thì $S_N f \to f$ đều.
 :::
 
@@ -34,9 +34,6 @@ Cho $f \in L^1(\mathbb{T})$ với $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$
 Các số hạng $\hat f(n) e^{i n \theta}$ bị chặn bởi $|\hat f(n)|$, với tổng hữu hạn. Theo tiêu chuẩn M (@thm:weierstrass-m-test), áp dụng cho phần thực và phần ảo, $S_N f$ hội tụ đều tới một hàm $g$. Hàm này liên tục theo @thm:nsp-uniform-limit. Với $m$ cố định, $S_N f(\theta) e^{-i m \theta} \to g(\theta) e^{-i m \theta}$ đều, nên theo @thm:uniform-limit-integral và @eq:fser-orthogonality
 $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta) e^{-i m \theta} \, d\theta = \hat f(m) . $$
 Theo @thm:fser-uniqueness, $f = g$ hầu khắp nơi. Nếu $f$ liên tục thì $f - g$ liên tục và bằng $0$ hầu khắp nơi, nên $f = g$ tại mọi điểm.
-:::
-
-::: lean thm:fser-absolute-convergence
 :::
 
 ::: corollary cor:fser-c2-convergence (Sự hội tụ cho một hàm trơn) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}

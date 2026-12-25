@@ -2,7 +2,7 @@
 title: Counting the balls
 ---
 
-The table shows $b(n)$ for five groups. The first four are in @sec:wmet-gallery, with their usual generators. The group $\mathfrak{G}$ is Grigorchuk's group with four generators of order $2$, and @sec:grow-intermediate defines it.
+The table shows $b(n)$ for five groups. The group $\mathfrak{G}$ is Grigorchuk's group with four generators of order $2$, and @sec:grow-intermediate defines it. The groups $\mathbb{Z}^2$, $H(\mathbb{Z})$ and $L_2$ are in @sec:wmet-gallery, and $F_2$ is in @ex:wmet-first-balls, each with its usual generators.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,6 @@ So the power is $4$. The reason is the element $z = [x, y]$: with $4n$ steps we 
 A short relation such as $yx = xyz^{-1}$ makes many words equal, and then $b(n)$ stays small. Here is the question of this chapter. *Which groups have balls that grow at most as fast as a power of $n$?* The Heisenberg group is nilpotent. We shall see that this is no accident.
 
 ::: check chk:grow-opening
-1. Compute $\log_2 (b(8)/b(4))$ for $H(\mathbb{Z})$ and for $F_2$ from the table. Which of the two numbers grows if you take $b(2n)/b(n)$ for larger $n$?
+1. Compute $\log_2 (b(8)/b(4))$ for $H(\mathbb{Z})$ and for $F_2$ from the table. Which of the two numbers grows without bound if you take $b(2n)/b(n)$ for larger $n$?
 2. Is $b(n)$ at most $1 + 4 + 4 \cdot 3 + \dots + 4 \cdot 3^{n-1}$ for each group with the generators $x^{\pm 1}, y^{\pm 1}$? Why?
 :::

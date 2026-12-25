@@ -33,7 +33,7 @@ $$ \rho_k = (2n_k)^{-\tau}, \qquad g_k = \frac1{8n_k^2} . $$ {#eq:dmet-cantor-si
 For a reduced fraction $\frac aq$ with $n_k < q \leq 2n_k$ let $J(\frac aq)$ be the closed interval of length $\rho_k$ with center $\frac aq$. Two of these centers have a distance of at least $\frac1{4n_k^2}$. If $n_k$ is so large that $\rho_k \leq g_k$, then the gaps between the intervals $J(\frac aq)$ are at least $g_k$.
 
 ::: lemma lem:dmet-cantor (Many intervals inside an interval) {lean="none: Mathlib has no count of fractions in a short interval"}
-Let $I \subseteq [0, 1]$ be an interval of length $\ell > 0$. If $n_k$ is large, depending on $\ell$ and $\tau$, then $I$ contains at least $\frac12\ell n_k^2$ of the intervals $J(\frac aq)$ with $n_k < q \leq 2n_k$.
+Let $I \subseteq [0, 1]$ be a closed interval of length $\ell > 0$. If $n_k$ is large, depending on $\ell$ and $\tau$, then $I$ contains at least $\frac12\ell n_k^2$ of the intervals $J(\frac aq)$ with $n_k < q \leq 2n_k$.
 :::
 
 ::: proof

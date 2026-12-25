@@ -37,9 +37,9 @@ def y(v):
     return max(math.log10(v), -16) if v > 0 else -16
 
 
-ALT = ("A plot of the error against the row k of the Romberg table, k = 0 to 6, on a scale of powers of ten. "
-       "Each column of the table is a line of dots starting at its own row: column 0 (black) falls slowly, and "
-       "each later column falls more steeply, until the lines reach the rounding level near 10^-16 by row 5.")
+ALT = ("A plot of the error against the row k of the Romberg table, k = 0 to 6, on a scale of powers of ten. Each "
+       "column of the table is a line of dots starting at its own row: column 0 (black) falls slowly, and each later "
+       "column falls more steeply, until columns 3 and 4 reach the rounding level near 10^-16 at rows 6 and 5.")
 
 
 @figure("c1-qdr-romberg", size=(FULL, 2.2), aspect="auto", alt=ALT)

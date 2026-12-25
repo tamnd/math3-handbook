@@ -1,7 +1,7 @@
 ---
 title: "Phẫu thuật"
 source: content/G9-differential-topology/08-cobordism/03-cobd-surgery.md
-source_hash: "81a7ac90"
+source_hash: "b1006d0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Với $m = 4$, trường hợp đầu tiên là $M = S^1 \times S^3$ với đư�
 Chứng minh dùng $m \geq 4$ ở hai chỗ: đường tròn phải có đối chiều ít nhất là $3$, và $S^{m-2}$ phải đơn liên. Với $m = 3$, mảnh mới $D^2 \times S^1$ có nhóm cơ bản của riêng nó, và một phẫu thuật có thể đưa vào cũng nhiều như phần nó lấy đi. Bước tiếp theo sẽ là triệt tiêu đồng điều ở số chiều 2 bằng các phẫu thuật trên các mặt cầu. Ở số chiều $2q$, một cố gắng như vậy gặp một vật cản ở số chiều giữa. Với các $4k$-đa tạp, một phần của vật cản này là ký số của Mục 8.6.
 
 ::: check chk:cobd-surgery
-1. Một phẫu thuật với $\lambda = 1$ trên hai điểm thuộc cùng một thành phần liên thông của một mặt có định hướng không phải là phẫu thuật có định hướng. Phẫu thuật này biến $S^2$ thành mặt nào?
+1. Giả sử một phẫu thuật với $\lambda = 1$ trên hai điểm thuộc cùng một thành phần liên thông của một mặt có định hướng không phải là phẫu thuật có định hướng. Phẫu thuật này biến $S^2$ thành mặt nào?
 2. Những phẫu thuật nào dẫn từ ba mặt cầu $S^2$ đến tập rỗng? Cobordism này trông như thế nào?
 3. Hãy kiểm tra @eq:cobd-surgery-euler với phẫu thuật từ $S^1 \times S^3$ đến $S^4$.
 :::

@@ -8,7 +8,7 @@ Let $m, n \geq 1$. We now choose $nm$ numbers at random: the entries of a matrix
 Let $\psi \geq 0$ not increase, and let $m \geq 2$. If $\sum_rr^{m-1}\psi(r)^n = \infty$, then for almost all $A$ there are infinitely many $q \in \mathbb{Z}^m$ with $\lVert Aq\rVert < \psi(\lvert q\rvert)$. If the sum converges, then almost no $A$ has infinitely many such $q$.
 :::
 
-This is the **Khinchin-Groshev theorem** [@groshev1938]. It is also true for $m = 1$. The case $m = n = 1$ is @cor:dmet-khinchin. Khinchin proved the case $m = 1$, $n \geq 2$ [@khinchin1926], and we state it without a proof. For $m \geq 2$ the proof is easier than for one number, because two vectors that are not parallel give independent sets (@fig:dmet-strips).
+This is the **Khinchin-Groshev theorem** [@groshev1938]. It is also true for $m = 1$. The case $m = n = 1$ is @cor:dmet-khinchin. Khinchin proved the case $m = 1$, $n \geq 2$ under the stronger condition that $q\psi(q)^n$ decreases [@khinchin1926]. The form for every $\psi$ that does not increase is in [@beresnevichvelani2009], and we state it without a proof. For $m \geq 2$ the proof is easier than for one number, because two vectors that are not parallel give independent sets (@fig:dmet-strips).
 
 ::: figure fig:dmet-strips {fig=t8-dmet-strips width=0.95}
 The torus for $m = 2$, $n = 1$. Left: the strips $\lVert x + 2y\rVert < \frac18$. Middle: the strips $\lVert2x - y\rVert < \frac18$. Each set has the measure $\frac14$. Right: the intersection has the measure $\frac1{16} = \frac14 \cdot \frac14$.

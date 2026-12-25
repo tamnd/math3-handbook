@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/03-optimality-kkt/exercises.md
-source_hash: "e8b6c4a9"
+source_hash: "117166aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ theorem deriv_zero_of_isLocalMin (f : ℝ → ℝ) (a : ℝ) (h : IsLocalMin f a
     deriv f a = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:kkt-lean-fermat
 :::
 
 ::: exercise exr:kkt-variational-proof {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Tác dụng như một hàm của điểm cuối"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/03-hjac-principal-function.md
-source_hash: "412689c4"
+source_hash: "cedd4ee1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $V$ là một tập mở các điểm $(q, t)$ với $t > t_0$. Với mỗi 
 $$ \mathcal{S}(q, t) = \int_{t_0}^tL\bigl( \gamma_{q, t}(s), \gamma_{q, t}'(s), s \bigr)\,ds . $$ {#eq:hjac-principal}
 :::
 
+::: lean def:hjac-principal-function
+:::
+
 Trong Chương 3 chữ $S$ chỉ tác dụng của một đường cong bất kỳ (@def:varp-action). Ở đây chỉ các chuyển động được chấp nhận, và $\mathcal{S}$ là một hàm trên $V$, không phải trên một không gian các đường cong.
 
 Khi nào có một họ như vậy? Nếu đạo hàm của điểm cuối $q$ theo $p_0$ khả nghịch tại một chuyển động, thì @thm:inverse-function cho một họ ở gần nó. Với các thời gian ngắn, điều này xảy ra. Thật vậy $q = q_0 + (t - t_0)\,\partial H/\partial p(q_0, p_0, t_0) + O((t - t_0)^2)$, và điều tương tự đúng cho các đạo hàm theo $p_0$, đều trên các tập compact của $p_0$. Ma trận $\partial^2H/\partial p^2$ khả nghịch, vì $L$ là siêu chính quy. Vậy đạo hàm của $q$ khả nghịch với $t - t_0 > 0$ nhỏ. Tại chính $t = t_0$ mọi chuyển động đều ở $q_0$, và $\mathcal{S}$ có một điểm kỳ dị ở đó.
@@ -25,6 +28,9 @@ Khi nào có một họ như vậy? Nếu đạo hàm của điểm cuối $q$ t
 Trên $V$ hàm $\mathcal{S}$ là trơn, và
 $$ d\mathcal{S} = p\,dq - H\,dt , $$ {#eq:hjac-dprincipal}
 trong đó $p$ là động lượng cuối của $\gamma_{q, t}$, và $H$ được lấy tại $(q, p, t)$. Vậy $\mathcal{S}$ là nghiệm của phương trình Hamilton-Jacobi @eq:hjac-time.
+:::
+
+::: lean thm:hjac-principal-function
 :::
 
 Bạn chứng minh điều này trong @exr:hjac-principal-function. Công thức cho $\partial\mathcal{S}/\partial q$ đến từ biến phân thứ nhất (@thm:varp-first-variation) với một điểm cuối di động. Với một chuyển động, tích phân trong @eq:varp-first-variation-parts là $0$, và chỉ còn lại số hạng ở đầu cuối $L_v \cdot h = p \cdot h$.
@@ -57,6 +63,9 @@ Cho $L$ và $H$ không phụ thuộc $t$, và cho $t_0 = 0$. Khi đó ta có th�
 ::: definition def:hjac-characteristic-function (Hàm đặc trưng Hamilton)
 Giả sử $\partial^2\mathcal{S}/\partial t^2 \ne 0$ tại một điểm của $V$. Gần điểm đó, giải $-\partial\mathcal{S}/\partial t(q, t) = E$ để được $t = t(q, E)$. **Hàm đặc trưng Hamilton** là
 $$ W(q, E) = \mathcal{S}(q, t(q, E)) + E\,t(q, E) . $$ {#eq:hjac-characteristic}
+:::
+
+::: lean def:hjac-characteristic-function
 :::
 
 Số $E = -\partial\mathcal{S}/\partial t$ là năng lượng của chuyển động, theo @eq:hjac-dprincipal. Vậy $W$ được tạo từ $-\mathcal{S}$ bằng cùng bước đã tạo $H$ từ $L$, bây giờ trong cặp $(t, E)$. Từ $dW = d\mathcal{S} + E\,dt + t\,dE$ ta được

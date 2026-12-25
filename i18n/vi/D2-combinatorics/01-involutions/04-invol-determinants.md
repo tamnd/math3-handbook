@@ -1,7 +1,7 @@
 ---
 title: Định thức như các tổng có dấu
 source: content/D2-combinatorics/01-involutions/04-invol-determinants.md
-source_hash: "27345114"
+source_hash: "0b2aedaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các điểm số nằm trong $\{0, 1, \dots, n - 1\}$ và chúng là $n$ số k
 
 ## Phép đối hợp của Gessel
 
-::: theorem thm:invol-vandermonde-tournaments (Định thức Vandermonde bằng các giải đấu)
+::: theorem thm:invol-vandermonde-tournaments (Định thức Vandermonde bằng các giải đấu) {lean="none: thư viện này chỉ có định thức Vandermonde, chưa có phép đối hợp trên các giải đấu"}
 Trên các giải đấu trên $[n]$, định nghĩa $\iota(T)$ như sau. Nếu các điểm số của $T$ đôi một khác nhau, $\iota(T) = T$. Ngược lại, gọi $u < v$ là cặp đầu tiên, theo thứ tự $(1, 2), (1, 3), \dots, (n-1, n)$, có $s_u = s_v$. Khi đó $\iota(T)$ là $T$ với hai tên $u$ và $v$ đổi chỗ cho nhau. Ánh xạ $\iota$ này là một phép đối hợp đổi dấu giữ nguyên trọng số $x^{s(T)}$, và nó chứng minh @eq:invol-vandermonde.
 :::
 
@@ -50,9 +50,6 @@ Giờ hãy đếm các trận mà người chơi nhỏ hơn thắng. Các trận
 Theo @thm:invol-signed-sum và @eq:invol-tournament-sum, tích là tổng có dấu trên các điểm bất động, tức là các giải đấu có các điểm số phân biệt. Theo @lem:invol-distinct-scores, đó là các giải đấu bắc cầu. Một giải đấu bắc cầu có các điểm số $s_k = \sigma(k) - 1$ với một hoán vị $\sigma$ của $[n]$, và mỗi $\sigma$ cho một giải đấu như vậy. Người chơi $i$ thắng $j$ đúng khi $\sigma(i) > \sigma(j)$. Vậy với $i < j$, người chơi nhỏ hơn thắng đúng khi $(i, j)$ là một nghịch thế của $\sigma$, và $(-1)^{e(T)} = \operatorname{sgn} \sigma$. Tổng trên các điểm bất động là
 $$ \sum_{\sigma} \operatorname{sgn} \sigma \; x_1^{\sigma(1) - 1} \cdots x_n^{\sigma(n) - 1} = \det \bigl( x_i^{\,j-1} \bigr) $$
 theo @thm:det-formula.
-:::
-
-::: lean thm:invol-vandermonde-tournaments
 :::
 
 @fig:invol-tournament cho thấy một cặp của phép đối hợp với $n = 4$. Trong $2^6 = 64$ giải đấu trên $[4]$, $4! = 24$ giải đấu bắc cầu còn lại, và 40 giải đấu kia triệt tiêu thành 20 cặp.

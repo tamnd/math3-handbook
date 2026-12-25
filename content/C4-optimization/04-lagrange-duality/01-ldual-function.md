@@ -13,6 +13,9 @@ $$ q(\lambda, \nu) = \inf_{x \in D} \mathcal{L}(x, \lambda, \nu) , \qquad \lambd
 It may take the value $-\infty$.
 :::
 
+::: lean def:ldual-dual-function
+:::
+
 The infimum is over all of $D$, with no constraint. The constraints enter only through their prices $\lambda_i$ and $\nu_j$. The letter $q$ keeps $g$ free for the constraints.
 
 ::: proposition prop:ldual-concave (The dual function is concave)
@@ -21,6 +24,9 @@ The dual function is concave, whatever the functions $f$, $g_i$ and $h_j$ are.
 
 ::: proof
 For a fixed $x \in D$, the map $(\lambda, \nu) \mapsto \mathcal{L}(x, \lambda, \nu)$ is affine. So $-q$ is the supremum of the affine functions $-\mathcal{L}(x, \cdot, \cdot)$, and it is convex by @prop:cvxf-supremum.
+:::
+
+::: lean prop:ldual-concave
 :::
 
 @fig:ldual-dual-function draws this for @eq:ldual-running. Each feasible or infeasible $x$ gives a line $\lambda \mapsto f(x) + \lambda g(x)$, and $q$ is the lower edge of all these lines. A point with $g(x) > 0$ gives a rising line, and a point with $g(x) < 0$ a falling one.
@@ -42,6 +48,9 @@ $$ q(\lambda, \nu) = \begin{cases} -\langle b, \nu \rangle & \text{if } c + A^{\
 The constraints are $-x_i \le 0$ with the multipliers $\lambda_i$ and $Ax - b = 0$ with $\nu$. So
 $$ \mathcal{L}(x, \lambda, \nu) = \langle c, x \rangle - \langle \lambda, x \rangle + \langle \nu, Ax - b \rangle = -\langle b, \nu \rangle + \langle c + A^{\mathsf T} \nu - \lambda, x \rangle . $$
 An affine function of $x$ is bounded below on $\mathbb{R}^n$ only if it is constant.
+:::
+
+::: lean prop:ldual-lp-dual
 :::
 
 *Least norm.* For "minimize $\lVert x \rVert^2$ subject to $Ax = b$", the Lagrange function $\lVert x \rVert^2 + \langle \nu, Ax - b \rangle$ is a convex quadratic function of $x$. Its gradient $2x + A^{\mathsf T} \nu$ is zero at $x = -\frac12 A^{\mathsf T} \nu$, so
@@ -104,6 +113,9 @@ $$ q(\lambda, \nu) = -f^*(-A^{\mathsf T} \lambda - C^{\mathsf T} \nu) - \langle 
 Collect the terms in $x$:
 $$ q(\lambda, \nu) = \inf_x \big( f(x) + \langle A^{\mathsf T} \lambda + C^{\mathsf T} \nu, x \rangle \big) - \langle b, \lambda \rangle - \langle d, \nu \rangle , $$
 and $\inf_x ( f(x) - \langle y, x \rangle ) = -f^*(y)$ with $y = -A^{\mathsf T} \lambda - C^{\mathsf T} \nu$.
+:::
+
+::: lean prop:ldual-conjugate-form
 :::
 
 So a table of conjugates is a table of duals. For "minimize $\lVert x \rVert$ subject to $Ax = b$", with any norm, the conjugate of the norm is the indicator of the unit ball of the dual norm $\lVert \cdot \rVert_*$ of @sec:cvxf-conjugate. The dual function is $q(\nu) = -\langle b, \nu \rangle$ when $\lVert A^{\mathsf T} \nu \rVert_* \le 1$, and $-\infty$ otherwise. Replace $\nu$ by $-\nu$, and the dual problem reads "maximize $\langle b, \nu \rangle$ subject to $\lVert A^{\mathsf T} \nu \rVert_* \le 1$".

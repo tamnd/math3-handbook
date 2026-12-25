@@ -30,10 +30,10 @@ assert X[:, 0].min() >= 43 and X[:, 0].max() <= 108 and X[:, 1].min() > 0.8 and 
 
 ALT = ("Four scatter plots of the same 221 eruptions, wait across and duration up, in two rows. Each shows two "
        "ellipses, one solid and one dashed, and colours each dot by its hard cluster. At the start the two ellipses "
-       "are large, the same shape and cut by the frame, centred at (50, 5.45) and (70, 3.70). After 3 steps, with "
-       "log-likelihood -1108.49, one ellipse near (60, 4.5) is flat and the other, near (80, 2.8), is tall. After 10"
-       " and 21 steps the second shrinks onto the short eruptions at the lower right, the first covers the long "
-       "eruptions, tilted down to the right, and the log-likelihood reaches -1046.39.")
+       "are large and of the same shape, centred at (50, 5.45) and (70, 3.70), and the frame cuts the first one. "
+       "After 3 steps, with log-likelihood -1108.49, one ellipse near (60, 4.5) is flat and the other, near (80, "
+       "2.8), is tall. After 10 and 21 steps the second shrinks onto the short eruptions at the lower right, the "
+       "first covers the long eruptions, tilted down to the right, and the log-likelihood reaches -1046.39.")
 
 BOX = (38, 112, 0.4, 6.4)
 

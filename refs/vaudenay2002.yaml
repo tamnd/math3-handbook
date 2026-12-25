@@ -1,0 +1,12 @@
+key: vaudenay2002
+type: inproceedings
+authors: [Serge Vaudenay]
+title: "Security Flaws Induced by CBC Padding: Applications to SSL, IPSEC, WTLS..."
+booktitle: "Advances in Cryptology, EUROCRYPT 2002"
+series: Lecture Notes in Computer Science 2332
+publisher: Springer
+year: 2002
+pages: 534-545
+doi: 10.1007/3-540-46035-7_35
+open: false
+note: Shows that one bit of answer, whether the padding of a decrypted text is correct, is enough to decrypt a text in CBC mode.

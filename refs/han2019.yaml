@@ -1,0 +1,12 @@
+key: han2019
+type: article
+authors: [Jesse Michael Han, Floris van Doorn]
+last_names: [Han, van Doorn]
+title: A Formalization of Forcing and the Unprovability of the Continuum Hypothesis
+venue: "10th International Conference on Interactive Theorem Proving (ITP 2019), LIPIcs 141"
+publisher: Schloss Dagstuhl
+year: 2019
+pages: 19:1-19:19
+doi: 10.4230/LIPIcs.ITP.2019.19
+open: true
+note: Boolean-valued models in Lean 3 and the half of the independence that needs Cohen reals.

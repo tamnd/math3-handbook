@@ -1,0 +1,8 @@
+# The labels of figs/F9/f9-east-split.py in Vietnamese.
+'coordinates $\kappa \le \lambda$': 'các tọa độ $\kappa \le \lambda$'
+'coordinates $\kappa > \lambda$': 'các tọa độ $\kappa > \lambda$'
+'$\lambda^+$-cc': '$\lambda^+$-cc'
+'$\lambda^+$-closed': '$\lambda^+$-đóng'
+'all subsets of $\lambda$': 'mọi tập con của $\lambda$'
+alt:
+  f9-east-split: "Mười hai cột có độ cao tăng từ trái sang phải, ứng với các bản số chính quy. Một đường nét đứt thẳng đứng cắt chúng sau cột thứ năm, là cột có tên lambda. Năm cột ở bên trái được tô bóng. Dấu ngoặc dưới các cột này có tên P_E^(<= lambda), với các dòng chữ “các tọa độ kappa <= lambda” và “lambda^+-cc”. Dấu ngoặc dưới bảy cột ở bên phải có tên P_E^(> lambda), với các dòng chữ “các tọa độ kappa > lambda” và “lambda^+-đóng”. Một mũi tên đi từ phần bên trái lên dòng chữ “mọi tập con của lambda”."

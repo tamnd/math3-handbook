@@ -1,7 +1,7 @@
 ---
 title: "Mực nước dâng lên"
 source: content/G9-differential-topology/06-morse-theory/01-mrse-opening.md
-source_hash: "1cba403a"
+source_hash: "318e570d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,8 +32,8 @@ Cột cuối mô tả sự thay đổi sai khác đồng luân. Ở độ cao $-
 
 Chương này chứng minh ba điều về một hàm $f$ trên một đa tạp $M$ mà mọi điểm tới hạn đều thuộc loại này.
 
-1. Nếu không có giá trị tới hạn nào nằm giữa $a$ và $b$ thì $f \leq a$ và $f \leq b$ vi phôi với nhau (@sec:mrse-regular).
-2. Nếu giữa $a$ và $b$ có một điểm tới hạn chỉ số $\lambda$ thì $f \leq b$ là $f \leq a$ cùng với một ô có số chiều $\lambda$, sai khác một tương đương đồng luân (@sec:mrse-cells).
+1. Nếu $f^{-1}([a, b])$ compact và không có giá trị tới hạn nào nằm trong $[a, b]$ thì $f \leq a$ và $f \leq b$ vi phôi với nhau (@sec:mrse-regular).
+2. Nếu $f^{-1}([a, b])$ compact và chứa một điểm tới hạn, có chỉ số $\lambda$ và với $a < f < b$ tại đó, thì $f \leq b$ là $f \leq a$ cùng với một ô có số chiều $\lambda$, sai khác một tương đương đồng luân (@sec:mrse-cells).
 3. Mỗi đa tạp đều có những hàm như thế, và chúng là trường hợp thông thường (@sec:mrse-existence).
 
 Vậy bảng trên cho thấy tất cả những gì có thể xảy ra, trên mỗi đa tạp và trong mỗi số chiều. Cột thứ ba đã cho thấy một ứng dụng của bảng: $\chi$ tăng thêm $1$ tại một điểm và tại một đĩa, và giảm đi $1$ tại một đoạn thẳng. Với mặt xuyến, tổng là $1 - 1 - 1 + 1 = 0$, mặc dù ta chỉ chọn một trong nhiều hàm độ cao của nó.

@@ -1,0 +1,12 @@
+key: ibarramoran1983
+type: article
+authors: [Oscar H. Ibarra, Shlomo Moran]
+title: Probabilistic algorithms for deciding equivalence of straight-line programs
+journal: Journal of the ACM
+volume: 30
+number: 1
+year: 1983
+pages: 217-228
+doi: 10.1145/322358.322373
+open: false
+note: Tests with coins for programs without loops and branches, which are arithmetic circuits.

@@ -113,7 +113,7 @@ year: 4
 prereqs: [P3]
 pages: 455
 msc: [60J, 60G, 60K]
-status: writing
+status: released
 ```
 
 **Why read it.** A stochastic process is a random quantity that changes in time: a queue, a population, a stock price, a particle in water. This volume builds the main processes (Markov chains in discrete and continuous time, Poisson and renewal processes, branching and Gaussian processes) and Brownian motion, the process that all random walks look like from far away.
@@ -213,7 +213,7 @@ level: graduate
 prereqs: [P3, N7]
 pages: 400
 msc: [60E, 60B, 60G]
-status: writing
+status: released
 ```
 
 **Why read it.** In high dimension, random objects are more predictable than in low dimension: a Lipschitz function of many independent variables is almost constant, and a random matrix has a predictable norm. This volume gives the tools that make such statements exact, and modern statistics, learning theory and random matrix theory use them all.

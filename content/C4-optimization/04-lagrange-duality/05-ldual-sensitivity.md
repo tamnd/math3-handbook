@@ -10,6 +10,9 @@ $$ p^*(u, v) = \inf \{ f(x) : x \in D , \ g_i(x) \le u_i \text{ for all } i , \ 
 with $p^*(u, v) = +\infty$ when no $x$ satisfies the constraints. The number $p^*(0, 0)$ is the value $p^*$ of the problem.
 :::
 
+::: lean def:ldual-value-function
+:::
+
 A positive $u_i$ loosens the constraint $g_i \le 0$, and a negative $u_i$ tightens it. The function $p^*$ decreases in each $u_i$, since a larger $u$ allows more points.
 
 ::: proposition prop:ldual-value-convex (The optimal value function is convex)
@@ -18,6 +21,9 @@ If $f$ and the $g_i$ are convex and the $h_j$ are affine, then $p^*$ is a convex
 
 ::: proof
 Let $p^*(u, v) < s$ and $p^*(u', v') < s'$, and let $0 \le \theta \le 1$. Choose $x$ with $f(x) < s$ that satisfies the constraints with $(u, v)$, and $x'$ with $f(x') < s'$ for $(u', v')$. The point $x_\theta = (1 - \theta) x + \theta x'$ satisfies $g_i(x_\theta) \le (1 - \theta) u_i + \theta u'_i$ by convexity and $h_j(x_\theta) = (1 - \theta) v_j + \theta v'_j$ since $h_j$ is affine. Also $f(x_\theta) < (1 - \theta) s + \theta s'$. Now let $(w, s)$ and $(w', s')$ lie in the epigraph, and let $\varepsilon > 0$. Then $p^*(w) < s + \varepsilon$ and $p^*(w') < s' + \varepsilon$, so the argument gives $p^*(w_\theta) < (1 - \theta) s + \theta s' + \varepsilon$ for $w_\theta = (1 - \theta) w + \theta w'$. This holds for every $\varepsilon > 0$, so $p^*(w_\theta) \le (1 - \theta) s + \theta s'$.
+:::
+
+::: lean prop:ldual-value-convex
 :::
 
 ::: theorem thm:ldual-sensitivity (Sensitivity)
@@ -31,6 +37,9 @@ $$ \lambda^*_i = -\frac{\partial p^*}{\partial u_i}(0, 0) , \qquad \nu^*_j = -\f
 Let $x$ satisfy the constraints with $(u, v)$. Then
 $$ p^* = q(\lambda^*, \nu^*) \le f(x) + \sum_i \lambda^*_i g_i(x) + \sum_j \nu^*_j h_j(x) \le f(x) + \langle \lambda^*, u \rangle + \langle \nu^*, v \rangle , $$
 using $\lambda^* \ge 0$ and $g_i(x) \le u_i$. Take the infimum over such $x$. The statement on derivatives is @exr:ldual-sensitivity-proof.
+:::
+
+::: lean thm:ldual-sensitivity
 :::
 
 The theorem needs no convexity, only a zero gap with a dual optimal pair. Under the assumptions of @thm:ldual-strong-duality the pair exists. The inequality @eq:ldual-sensitivity says that $-(\lambda^*, \nu^*)$ is a subgradient of $p^*$ at $(0, 0)$, a convex function when the problem is convex, in the sense of @def:cvxf-subgradient. It gives two global statements about one constraint.

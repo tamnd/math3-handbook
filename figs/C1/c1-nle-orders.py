@@ -141,7 +141,7 @@ SERIES = [  # (points as (evaluations, x), colour, dash, label, label position)
 ]
 
 ALT = ("A plot of the error against the number of evaluations of f, from 0 to 36, on a scale of powers of ten from "
-       "10^-17 to 1. Bisection falls along a straight line with slope log10 2 per evaluation and reaches about "
+       "10^-17 to 1. Bisection falls in a jagged line with mean slope log10 2 per evaluation and reaches about "
        "10^-10 at 36. Regula falsi falls along a steeper straight line and reaches 10^-15 near 35. The Illinois, "
        "secant and Newton curves bend down ever faster and reach the root within 8 to 14 evaluations; Brent's "
        "points, drawn as dots, do the same in 8.")

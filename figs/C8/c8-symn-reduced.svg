@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.17pt" height="174.13pt" viewBox="0 0 326.17 174.13">
 <!-- figure c8-symn-reduced from figs/C8/c8-symn-reduced.py, function reduced; fig:symn-reduced -->
-<metadata id="m3-figure">{"name": "c8-symn-reduced", "source": "figs/C8/c8-symn-reduced.py", "function": "reduced", "labels": ["fig:symn-reduced"], "sha256": "bd22619da9303158403962ad653bfb04be49d6a07c6d1656c6c5e6104c724a12", "alt": "A curve over the angle from 0 to 180 degrees that is high near both ends and has one valley near 53 degrees. A dashed level line at one half cuts it at 38.67 and at 90 degrees, and the band between these angles is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "c8-symn-reduced", "source": "figs/C8/c8-symn-reduced.py", "function": "reduced", "labels": ["fig:symn-reduced"], "sha256": "aa44a74e7490fc0709730296909a17008cc27e1ea5e5d3c8300157b9f56a3768", "alt": "A curve over the angle from 0 to 180 degrees that is high near both ends and has one valley near 58 degrees. A dashed level line at one half cuts it at 38.67 and at 90 degrees, and the band between these angles is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

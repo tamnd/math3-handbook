@@ -1,7 +1,7 @@
 ---
 title: "Động lượng trên một khoảng"
 source: content/N12-spectral-theory/02-self-adjointness/01-sadj-opening.md
-source_hash: "c5ae9f04"
+source_hash: "2c5f460b"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ Vậy ta có một dây chuyền $A_c \subset A_\theta \subset A_{\max}$ gồm b
 Toán tử nào trong các $A_\theta$ là động lượng của một hạt trên $[0, 1]$? Mỗi toán tử đều là như vậy: $A_\theta$ mô tả một hạt trên một vòng tròn, ở đó một từ thông qua vòng thêm pha $e^{i\theta}$ sau mỗi lượt đi quanh. Toán học không thể chọn giữa chúng, nhưng có thể cho ta biết rằng có đúng một đường tròn các lựa chọn. Toán tử cực tiểu $A_c$ có hai “khiếm khuyết”, mà @ex:sadj-momentum-indices đếm bằng các chỉ số khuyết $(1, 1)$, và @sec:sadj-extensions biến chúng thành đường tròn các điều kiện.
 
 ::: check chk:sadj-opening
-1. Các trị riêng của $A_\pi$ là gì, và trị riêng nào có giá trị tuyệt đối nhỏ nhất?
+1. Các trị riêng của $A_\pi$ là gì, và những trị riêng nào có giá trị tuyệt đối nhỏ nhất?
 2. $\frac{1}{2}$ có là một trị riêng của $\bar A_c$ không? Nó có nằm trong phổ của $\bar A_c$ không?
 :::

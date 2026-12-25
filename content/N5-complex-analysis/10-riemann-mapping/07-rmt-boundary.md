@@ -30,7 +30,7 @@ $$ k(z) = \frac{z}{(1 - z)^2} = \sum_{n=1}^{\infty} n z^n, \qquad z \in \mathbb{
 ::: lean def:rmt-koebe-function
 :::
 
-::: proposition prop:rmt-koebe-image (The image of the Koebe function)
+::: proposition prop:rmt-koebe-image (The image of the Koebe function) {lean="none: this library has only the value and the derivative at 0, not the image of the function"}
 The Koebe function is univalent on $\mathbb{D}$, with $k(0) = 0$ and $k'(0) = 1$, and $k(\mathbb{D}) = \mathbb{C} \setminus (-\infty, -\frac14]$.
 :::
 
@@ -38,9 +38,6 @@ The Koebe function is univalent on $\mathbb{D}$, with $k(0) = 0$ and $k'(0) = 1$
 For $z \in \mathbb{D}$ we have
 $$ k(z) = \frac14 \left( \left( \frac{1 + z}{1 - z} \right)^2 - 1 \right). $$
 The Möbius map $z \mapsto \frac{1 + z}{1 - z}$ sends $\mathbb{D}$ onto the right half plane $\{ \operatorname{Re} w > 0 \}$ bijectively. The map $w \mapsto w^2$ sends the right half plane bijectively onto $\mathbb{C} \setminus (-\infty, 0]$. The last step $v \mapsto \frac14 (v - 1)$ sends $\mathbb{C} \setminus (-\infty, 0]$ onto $\mathbb{C} \setminus (-\infty, -\frac14]$. A composition of injective maps is injective. The power series gives $k(0) = 0$ and $k'(0) = 1$.
-:::
-
-::: lean prop:rmt-koebe-image
 :::
 
 @fig:rmt-koebe-function shows the image of circles and radii. The circles near the boundary fold around the slit, and the radius from $0$ to $-1$ ends at the tip $-\frac14$ of the slit.

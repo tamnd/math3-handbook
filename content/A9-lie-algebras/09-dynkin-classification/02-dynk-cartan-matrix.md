@@ -92,7 +92,7 @@ The proof is also a method: it finds all positive roots from the matrix, one hei
 
 Which matrices of integers are Cartan matrices? The next statement gives a condition that a computer can test. A principal minor of a matrix is the determinant that remains when we delete some rows, or none, and the columns with the same numbers.
 
-::: proposition prop:dynk-det (Determinants of Cartan matrices)
+::: proposition prop:dynk-det (Determinants of Cartan matrices) {lean="none: this library has only the positive determinant and the values of the exceptional types, not the principal minors and not the values of the types A to D"}
 1. All principal minors of a Cartan matrix are positive. In particular $\det C > 0$.
 2. The matrices of the nine diagrams have the following determinants.
 
@@ -111,9 +111,6 @@ The empty matrix has the determinant $1$.
 For $A_n$ the numbers $a_n = \det C$ satisfy $a_0 = 1$, $a_1 = 2$ and $a_n = 2a_{n-1} - a_{n-2}$, so $a_n = n + 1$. For $B_n$ and $C_n$ remove the last vertex. The rest is $A_{n-1}$, and $2n - 2(n - 1) = 2$. For $D_n$ remove the vertex $n$, which is joined to $n - 2$. The rest is $A_{n-1}$. Without $n - 2$ too, the rest is $A_{n-3}$ and the single vertex $n - 1$. We get $2n - (n - 2) \cdot 2 = 4$.
 
 For the types E remove the last vertex and then the one before. The vertices $1, \dots, 5$ of $E_6$ form a diagram $D_5$ with the determinant $4$, and the vertices $1, \dots, 4$ form $A_4$ with the determinant $5$. So $E_6$ gives $2 \cdot 4 - 5 = 3$, $E_7$ gives $2 \cdot 3 - 4 = 2$, and $E_8$ gives $2 \cdot 2 - 3 = 1$. For $F_4$ remove the vertex $4$. The rest is $B_3$, and without the vertex $3$ it is $A_2$. So the determinant is $2 \cdot 2 - 3 = 1$. For $G_2$ it is $4 - 3 = 1$.
-:::
-
-::: lean prop:dynk-det
 :::
 
 The step from $E_7$ to $E_8$ shows why the series stops. If we append one more vertex to the long arm of $E_8$, the determinant is $2 \cdot 1 - 2 = 0$. So this matrix is not a Cartan matrix, and the same recursion gives negative numbers after it.

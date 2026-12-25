@@ -1,7 +1,7 @@
 ---
 title: "Tập giới hạn"
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/02-pbt-limit-sets.md
-source_hash: "fa4f77f7"
+source_hash: "9b0154ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Tập giới hạn chỉ phụ thuộc vào quỹ đạo: $\omega(\varphi_s(\bol
 
 Khi nghiệm không bị chặn, $\omega(\boldsymbol{\xi})$ có thể rỗng: với $x' = 1$ mọi nghiệm đều dần tới vô cùng. Theo @lem:lyap-limit-set, một nghiệm ở lại trong một tập compact $K \subseteq W$ với $t \ge 0$ có tập giới hạn khác rỗng, compact, chứa trong $K$, và bất biến, và nghiệm dần tới tập đó. Không sự kiện nào trong số này cần đến mặt phẳng. Còn một tính chất nữa đúng trong mọi số chiều.
 
-::: theorem thm:pbt-limit-set (Tập giới hạn thì liên thông)
+::: theorem thm:pbt-limit-set (Tập giới hạn thì liên thông) {lean="none: thư viện này chỉ có việc tập giới hạn khác rỗng và nằm trong `K`, chưa có tính liên thông của nó"}
 Cho nghiệm của $\boldsymbol{\xi}$ nằm trong một tập compact $K \subseteq W$ với mọi $t \ge 0$. Khi đó $\omega(\boldsymbol{\xi})$ là một tập con khác rỗng, compact, liên thông và bất biến của $K$, và $\operatorname{dist}(\varphi_t(\boldsymbol{\xi}), \omega(\boldsymbol{\xi})) \to 0$ khi $t \to \infty$.
 :::
 
@@ -39,9 +39,6 @@ Cho nghiệm của $\boldsymbol{\xi}$ nằm trong một tập compact $K \subset
 Mọi điều trừ tính liên thông là @lem:lyap-limit-set. Viết $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ và $\Omega = \omega(\boldsymbol{\xi})$. Giả sử $\Omega = A \cup B$ với $A$, $B$ khác rỗng, đóng và rời nhau. Cả hai đều compact, nên $d = \operatorname{dist}(A, B) > 0$. Đặt $g(\mathbf{y}) = \operatorname{dist}(\mathbf{y}, A)$, một hàm liên tục với $g = 0$ trên $A$ và $g \ge d$ trên $B$.
 
 Nghiệm đến gần $A$ và đến gần $B$ ở những thời điểm muộn tùy ý. Vậy có các thời điểm $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ với $g(\mathbf{x}(s_k)) < d/2$ và $g(\mathbf{x}(t_k)) > d/2$. Theo định lý giá trị trung gian có một $\tau_k \in (s_k, t_k)$ với $g(\mathbf{x}(\tau_k)) = d/2$. Các điểm $\mathbf{x}(\tau_k)$ nằm trong $K$, nên có một dãy con hội tụ tới một $\mathbf{q}$ nào đó. Khi đó $\mathbf{q} \in \Omega$ và $g(\mathbf{q}) = d/2$. Nhưng $g = 0$ trên $A$ và $g \ge d$ trên $B$, nên $\mathbf{q} \notin A \cup B = \Omega$. Đây là một mâu thuẫn.
-:::
-
-::: lean thm:pbt-limit-set
 :::
 
 Tính compact là quan trọng. Trong @exr:pbt-connected một nghiệm trong dải $|x| < 1$ cuộn quanh những vòng ngày càng dài, vươn ngày càng xa lên trên và xuống dưới dải. Tập giới hạn $\omega$ của nó là cặp đường thẳng $x = \pm 1$, tập này không liên thông. Nghiệm ở đó không bị chặn.

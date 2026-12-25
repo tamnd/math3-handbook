@@ -21,13 +21,13 @@ If $S \subseteq \mathbb{R}$ is a winning set, then $S \cap I$ has the Hausdorff 
 :::
 
 ::: proof
-Let $S$ be $\alpha$-winning, let $N \geq 2$ be an integer, and take $\beta = \frac1N$. Alice plays by a winning strategy. Bob starts with an interval $B_0 \subseteq I$ of length $\ell_0$.
+Let $S$ be $\alpha$-winning, let $N \geq 3$ be an integer, and take $\beta = \frac1N$. Alice plays by a winning strategy. Bob starts with an interval $B_0 \subseteq I$ of length $\ell_0$.
 
 *Many games at the same time.* When Alice has chosen an interval of length $\ell$, cut it into $N$ closed intervals of length $\frac\ell N$ side by side. Bob considers the first, the third, the fifth and so on. These are $M \geq \frac N2$ moves, and the gaps between them are at least $\frac\ell N$. We follow all $M$ moves, with the answer of Alice to each. After $k$ rounds there are $M^k$ intervals of length $\ell_k = \ell_0(\frac\alpha N)^k$. The distance between two of them is at least $\ell_k$. Let $E_k$ be their union and $E = \bigcap E_k$. Each point of $E$ is the result of a game that Alice played by her strategy. So $E \subseteq S \cap I$.
 
 *The mass.* As in @sec:dmet-jarnik there is a measure $\mu$ that gives each interval of $E_k$ the mass $M^{-k}$, with $\mu(E) = 1$. Let $U$ be a closed set of diameter $d$ with $\ell_{k+1} \leq d < \ell_k$. It meets at most one interval of $E_k$, so $\mu(U) \leq M^{-k}$. Let $s = \frac{\log M}{\log(N/\alpha)}$. Then $(\ell_{k+1}/\ell_0)^s = M^{-k-1}$, and so $\mu(U) \leq M(d/\ell_0)^s$. By the mass distribution principle (N6, @thm:haus-mass-distribution)
 $$ \dim_H(S \cap I) \geq \frac{\log M}{\log(N/\alpha)} \geq \frac{\log N - \log2}{\log N + \log(1/\alpha)} . $$ {#eq:dmet-winning-dimension}
-Here $\alpha$ is fixed, and $S$ is $(\alpha, \frac1N)$-winning for every $N$. For $N \to \infty$ the right side tends to $1$.
+Here $\alpha$ is fixed, and $S$ is $(\alpha, \frac1N)$-winning for every $N \geq 3$. For $N \to \infty$ the right side tends to $1$.
 :::
 
 ::: proposition prop:dmet-winning-intersection (Infinitely many winning sets) {lean="none: Mathlib has no winning sets"}

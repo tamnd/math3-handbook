@@ -1,7 +1,7 @@
 ---
 title: "Các hàm sinh"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/01-hjac-opening.md
-source_hash: "b738b174"
+source_hash: "a8680551"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Khi đó $S$ là một **hàm sinh của phép biến đổi chính tắc**. Li�
 $$ p_i = \frac{\partial S}{\partial q^i}(q, P) , \qquad Q^i = \frac{\partial S}{\partial P_i}(q, P) . $$ {#eq:hjac-generating}
 :::
 
+::: lean def:hjac-generating-function
+:::
+
 Công thức thứ nhất cho $p$ từ $q$ và $P$. Để tìm ánh xạ, ta giải nó để được $P$, rồi thay kết quả vào công thức thứ hai. Nói chung chỉ làm được điều này ở gần một điểm.
 
 ::: proposition prop:hjac-generating (Các hàm sinh và các ánh xạ chính tắc)
@@ -28,6 +31,9 @@ Công thức thứ nhất cho $p$ từ $q$ và $P$. Để tìm ánh xạ, ta gi�
 $$ p\,dq + Q\,dP = dS . $$ {#eq:hjac-ds}
 2. Nếu $q$ và các giá trị $p = \partial S/\partial q$ xác định $P$ với mọi điểm của $D$, thì $\Phi$ là một ánh xạ chính tắc trên toàn bộ tập mở $\{(q, \partial S/\partial q)\}$.
 3. Ngược lại, cho $\Phi(q, p) = (Q, P)$ là chính tắc gần $(q_0, p_0)$, và cho ma trận $\partial P/\partial p$ khả nghịch tại đó. Khi đó $\Phi$ có một hàm sinh $S(q, P)$ gần $(q_0, P_0)$. Trên một hình cầu, hàm này là duy nhất sai khác một hằng số cộng.
+:::
+
+::: lean prop:hjac-generating
 :::
 
 Bạn chứng minh điều này trong @exr:hjac-generating. Bước chính thì ngắn. Phương trình @eq:hjac-ds chỉ nhắc lại @eq:hjac-generating, và $d$ của vế trái của nó là $0$, vì $d(dS) = 0$. Vậy $\sum_i dp_i \wedge dq^i + \sum_i dQ^i \wedge dP_i = 0$, tức là $\sum_i dq^i \wedge dp_i = \sum_i dQ^i \wedge dP_i$.
@@ -52,6 +58,9 @@ $$ K = H + \frac{\partial S}{\partial t} , $$ {#eq:hjac-k}
 trong đó vế phải được lấy tại $(q, P, t)$ rồi được viết theo $(Q, P, t)$.
 :::
 
+::: lean prop:hjac-time
+:::
+
 Bạn chứng minh điều này trong @exr:hjac-time.
 
 Nếu $S$ không phụ thuộc $t$, thì $K$ là $H$ trong các tọa độ mới, như trong @prop:cano-fields.
@@ -73,6 +82,9 @@ Cho $\Phi(q, p) = (Q, P)$ là chính tắc gần $(q_0, p_0)$. Nếu ma trận �
 
 ::: proof
 Xét dòng thứ nhất. Định thức của đạo hàm của $(q, p) \mapsto (q, Q)$ là $\det(\partial Q/\partial p) \ne 0$. Vậy $(q, Q)$ là các tọa độ gần điểm này (@thm:inverse-function). Vì $\Phi$ là chính tắc, dạng $p\,dq - P\,dQ$ có đạo hàm $-\sum dq^i \wedge dp_i + \sum dQ^i \wedge dP_i = 0$. Trên một hình cầu trong các tọa độ $(q, Q)$ nó là $dS_1$ với một hàm $S_1$, theo @thm:drc-poincare-lemma. Các dòng khác suy ra theo cùng cách từ các dạng đóng $p\,dq + Q\,dP$, $-q\,dp - P\,dQ$ và $-q\,dp + Q\,dP$. Chúng khác $p\,dq - P\,dQ$ các lượng $d(QP)$, $-d(qp)$ và $d(QP - qp)$.
+:::
+
+::: lean prop:hjac-types
 :::
 
 - Ánh xạ đồng nhất có các loại $S_2 = qP$ và $S_3 = -pQ$. Nó không có hàm $S_1(q, Q)$ nào, vì $Q = q$ và cặp $(q, Q)$ không cho các tọa độ.

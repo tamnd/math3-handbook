@@ -12,7 +12,7 @@ $$ \Bigl\lvert\xi - \frac aq\Bigr\rvert < \frac{\psi(q)}q . $$ {#eq:dmet-approxi
 Let $W(\psi)$ be the set of all $\xi$ that lie in $A_q$ for infinitely many $q$. The numbers in it are called $\psi$-approximable. In the case $\psi(q) = q^{1-\tau}$ we write $W(\tau)$.
 :::
 
-For given $\xi$ and $q$ only finitely many $a$ satisfy @eq:dmet-approximable. So $W(\psi)$ is the set of the $\xi$ with infinitely many reduced fractions $\frac aq$ with @eq:dmet-approximable. The integer $a$ may be negative or larger than $q$. If the ends of $[0, 1)$ are joined to a circle, then $A_q$ is the union of $\varphi(q)$ intervals of length $2\psi(q)/q$, one round each reduced fraction (@fig:dmet-intervals). The centers have distances of at least $\frac1q$. So for $\psi(q) \leq \frac12$ the intervals are disjoint, and
+For given $\xi$ and $q$ only finitely many $a$ satisfy @eq:dmet-approximable. So $W(\psi)$ is the set of the $\xi$ with infinitely many reduced fractions $\frac aq$ with @eq:dmet-approximable. The integer $a$ may be negative or larger than $q$. Join the ends of $[0, 1)$ to a circle. Then $A_q$ is the union of $\varphi(q)$ intervals of length $2\psi(q)/q$, one round each reduced fraction (@fig:dmet-intervals). The centers have distances of at least $\frac1q$. So for $\psi(q) \leq \frac12$ the intervals are disjoint, and
 $$ \operatorname{leb}(A_q) = \frac{2\psi(q)\varphi(q)}q . $$ {#eq:dmet-measure}
 For $\psi(q) > \frac12$ they may overlap, and then the right side is only an upper bound.
 

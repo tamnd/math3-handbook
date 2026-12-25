@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/05-tubular-neighbourhoods/solutions.md
-source_hash: "c80326fd"
+source_hash: "6a22e3f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -199,7 +199,7 @@ Với $s = 1$, quy tắc cho $g^{-1} \circ f$, trùng với định nghĩa đầ
 ::: solution exr:tubn-tischler
 *1 kéo theo 2.* Cho $f \colon M \to \mathbb{R}/\mathbb{Z}$ là một phép ngập và đặt $\alpha = f^*(dt)$. Dạng này đóng, vì $dt$ đóng, và nó không có không điểm, vì $df_x$ là toàn ánh với mỗi $x$.
 
-*2 kéo theo 1.* Cho $\alpha$ là một dạng đóng không có không điểm. Đồng điều của đa tạp compact $M$ là hữu hạn sinh, như G5 đã nói trong @sec:pdual-consequences. Vậy $H_1(M)$ là tổng của một nhóm hữu hạn và một nhóm tự do có cơ sở $a_1, \dots, a_b$. Theo @thm:shom-hurewicz, mỗi $a_i$ là lớp của một đường cong đóng $c_i$, và ta có thể chọn đường cong này trơn. Theo @thm:drc-de-rham, có các $1$-dạng đóng $\beta_1, \dots, \beta_b$ với $\int_{c_i} \beta_j = 1$ khi $i = j$ và bằng $0$ khi $i \neq j$. Với các số thực $\varepsilon_j$, dạng
+*2 kéo theo 1.* Cho $\alpha$ là một dạng đóng không có không điểm. Đồng điều của đa tạp compact $M$ là hữu hạn sinh, như G5 đã nói trong @sec:pdual-consequences. Vậy $H_1(M)$ là tổng của một nhóm hữu hạn và một nhóm abel tự do có cơ sở $a_1, \dots, a_b$. Theo @thm:shom-hurewicz, mỗi $a_i$ là lớp của một đường cong đóng $c_i$, và ta có thể chọn đường cong này trơn. Theo @thm:drc-de-rham, có các $1$-dạng đóng $\beta_1, \dots, \beta_b$ với $\int_{c_i} \beta_j = 1$ khi $i = j$ và bằng $0$ khi $i \neq j$. Với các số thực $\varepsilon_j$, dạng
 $$ \alpha' = \alpha + \sum_{j=1}^b \varepsilon_j \beta_j $$ {#eq:tubn-rational-form}
 là đóng, và $\int_{c_i} \alpha' = \int_{c_i} \alpha + \varepsilon_i$. Chọn một mêtric. Vì $M$ compact, $|\alpha|$ có một giá trị nhỏ nhất dương, và các $|\beta_j|$ bị chặn. Vậy khi các $\varepsilon_j$ nhỏ, dạng $\alpha'$ không có không điểm. Các số hữu tỉ trù mật, nên ta có thể chọn các $\varepsilon_i$ nhỏ sao cho mọi số $\int_{c_i} \alpha'$ đều là số hữu tỉ.
 

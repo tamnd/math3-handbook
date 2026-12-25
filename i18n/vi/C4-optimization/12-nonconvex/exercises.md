@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/12-nonconvex/exercises.md
-source_hash: "bcdbee76"
+source_hash: "4cec2837"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,4 +111,7 @@ theorem ncvx_cube_critical :
     deriv (fun x : ℝ => x ^ 3) 0 = 0 ∧ ¬ IsLocalMin (fun x : ℝ => x ^ 3) 0 := by
   sorry
 ```
+:::
+
+::: lean exr:ncvx-lean-cubic
 :::
