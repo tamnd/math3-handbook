@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N20-geometric-measure-theory/00-front/01-n20-how-to-use.md
-source_hash: "f7eac830"
+source_hash: "ccd5b358"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Phần IV, Chương 8 đến 12, nói về các mặt có diện tích nhỏ nh�
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng đến, và chương trình của @fig:n20-chapter-graph kiểm tra điều này theo từng mục. Chương 5 nêu tên một số kết quả của các Chương 3 và 4 chỉ để so sánh hoặc trong một ví dụ, và một lộ trình có thể bỏ những chỗ ấy ra ngoài.
 
-- Lộ trình ngắn nhất tới cột mốc, cũng là lộ trình tới N33 Bài toán biên tự do: Mục 1.2 đến 1.8, 2.2, 2.3, 2.5 đến 2.7, 3.2 đến 3.6 và 4.2 đến 4.5. Tiếp theo là Mục 6.2 đến 6.9, 10.2 đến 10.7, 11.2 đến 11.7 và 12.2 đến 12.5.
+- Lộ trình ngắn nhất tới cột mốc, cũng là lộ trình tới N33 Bài toán biên tự do: Mục 1.2 đến 1.8, 2.2, 2.3, 2.5 đến 2.7, 3.2 đến 3.6 và 4.2 đến 4.5. Tiếp theo là Mục 6.2 đến 6.9, 10.2 đến 10.7, 11.1 đến 11.7 và 12.1 đến 12.5.
 - Lộ trình tới N34 Mặt cực tiểu và lý thuyết min-max và tới G44 Mặt cực tiểu và độ cong vô hướng: cùng các mục đó, và Chương 8 và 9.
 - Bất đẳng thức đẳng chu, cũng là lộ trình tới N46 Giải tích hình học tiệm cận: Mục 1.2 đến 1.8, 2.2, 2.3, 2.5 đến 2.7, 3.2 đến 3.7 và 4.2 đến 4.5, và Chương 6 và 7.
 - Số chiều và phép chiếu, cũng là lộ trình tới N52 Độ đo điều hòa và tính khả trường: Chương 1 đến 5.
