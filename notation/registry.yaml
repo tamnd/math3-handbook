@@ -609,6 +609,8 @@ symbols:
     concept: cofactor
     volume: A1
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the sum of the counts of the letters before a, as C_a'
       - meaning: the cycle graph with n vertices, as C_n
         scope: D1
       - meaning: the Catalan number C_n, the number of binary trees with n nodes
@@ -740,6 +742,8 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the mean length of a code; L_n is the least one for blocks of n letters'
       - scope: C4/12-nonconvex
         meaning: a Lipschitz constant, of the gradient of f, or of f itself for a global method
       - scope: N1/17-differential-equations
@@ -1675,6 +1679,8 @@ symbols:
     concept: discriminant
     volume: S15
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the number of digits of a code'
       - scope: C4/09-interior-point
         meaning: the diagonal matrix X S^(-1) of the normal equations
       - scope: C5
@@ -3316,6 +3322,9 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the code word of the letter x, as c(x); its length is \ell_x'
+        concept: uniquely-decodable-code
       - scope: T8/07-siegels-lemma
         meaning: 'the constant in Liouville''s bound for an algebraic number \alpha, as c(\alpha), and the constant in Siegel''s lemma with successive minima, as c(N)'
       - scope: P8/09-vc-dimension
@@ -4098,6 +4107,9 @@ symbols:
     concept: hessian-matrix
     volume: N2
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the entropy of X to the base D, equal to H(X)/\log D, as H_D(X)'
+        concept: shannon-entropy
       - scope: A6
         meaning: the k-th homology of a chain complex C
       - scope: G5
@@ -4846,6 +4858,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the interval of the numbers in [0, 1) whose digits start with the word u, as J(u)'
       - scope: C3/09-classical-iteration
         meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
       - scope: C3/05-singular-value-decomposition
@@ -6369,6 +6383,8 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the sum of all counts of a model'
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
       - scope: C8/01-newton-two-body
@@ -6717,6 +6733,8 @@ symbols:
     concept: f-distribution
     volume: P2
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the sum of the chances of the letters before x, as F(x)'
       - scope: T3/12-riemann-hypothesis
         meaning: 'the pair correlation function of Montgomery for the zeros up to T, as F(\alpha, T)'
       - scope: G5
@@ -6807,6 +6825,9 @@ symbols:
     concept: fisher-information
     volume: P2
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the piece [F(x), F(x) + p(x)) of the letter or text x in [0, 1), as I(x)'
+        concept: arithmetic-code
       - scope: P5/02-divergence-information
         meaning: 'the mutual information of X and Y in bits, as I(X; Y); I(X; Y \mid Z) is its mean under the condition Z, and I(p, W) is the information between input and output of the channel W for the input law p'
         concept: mutual-information
@@ -8968,6 +8989,8 @@ symbols:
     concept: gmres-method
     volume: C3
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the count of the letter a in a model, as c_a'
       - scope: G9/08-cobordism
         meaning: 'the map c_M from a sphere to the Thom space that comes from a closed submanifold M'
       - meaning: the quantities c_4 and c_6 of a Weierstrass equation
@@ -10133,6 +10156,9 @@ symbols:
     meaning: the sawtooth lower bound ell_k of Piyavskii's algorithm after k evaluations
     concept: piyavskii-algorithm
     volume: C4
+    local:
+      - scope: P5/05-source-coding
+        meaning: 'the length of the code word of the letter x, as \ell_x'
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -12992,6 +13018,8 @@ symbols:
     concept: bounded-distance-decoding
     volume: D5
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the number of bits of the register of an arithmetic coder'
       - scope: S7/10-volume-of-boxes
         meaning: the width of a box
   - latex: 'X_l'
@@ -15472,6 +15500,8 @@ symbols:
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
     local:
+      - scope: P5/05-source-coding
+        meaning: 'the width register of an arithmetic coder, a whole number of w bits'
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{a}'
       - scope: F9/06-independence-of-ch
