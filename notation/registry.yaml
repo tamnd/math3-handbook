@@ -15342,7 +15342,6 @@ symbols:
   # N20 Geometric Measure Theory, Chapter 7
   - latex: 'E^s'
     meaning: 'the Steiner symmetrization of a set E in the direction of the last coordinate'
-    concept: steiner-symmetrization
     volume: N20
   - latex: 'u^*'
     meaning: 'the symmetric decreasing rearrangement of a function u'
@@ -15488,7 +15487,6 @@ symbols:
     volume: N20
   - latex: '\mathcal{I}_m(., .)'
     meaning: 'the integral currents of dimension m with support in the ball B and with the sum of the masses of T and \partial T at most K, as \mathcal{I}_m(B, K)'
-    concept: integral-current
     volume: N20
   # N20 Geometric Measure Theory, Chapter 10
   - latex: '\mathbf{v}(M, \theta)'

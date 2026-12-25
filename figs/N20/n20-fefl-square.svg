@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.05pt" height="119.95pt" viewBox="0 0 308.05 119.95">
 <!-- figure n20-fefl-square from figs/N20/n20-fefl-square.py, function draw; fig:fefl-square -->
-<metadata id="m3-figure">{"name": "n20-fefl-square", "source": "figs/N20/n20-fefl-square.py", "function": "draw", "labels": ["fig:fefl-square"], "sha256": "a6fe25397fde25a6d3b9e4e4dfc069065a3dab58285a81693e9f164e788c2fa2"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fefl-square", "source": "figs/N20/n20-fefl-square.py", "function": "draw", "labels": ["fig:fefl-square"], "sha256": "a6fe25397fde25a6d3b9e4e4dfc069065a3dab58285a81693e9f164e788c2fa2", "alt": "Two panels with the four corners of a square. The lower right and the upper left corner have the sign plus, the other two the sign minus. (a) Two horizontal sides with arrows from minus to plus. (b) Two vertical sides with arrows from minus to plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

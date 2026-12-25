@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.8pt" height="175.57pt" viewBox="0 0 354.8 175.57">
 <!-- figure n20-isop-knothe from figs/N20/n20-isop-knothe.py, function draw; fig:isop-knothe -->
-<metadata id="m3-figure">{"name": "n20-isop-knothe", "source": "figs/N20/n20-isop-knothe.py", "function": "draw", "labels": ["fig:isop-knothe"], "sha256": "a5f0a5f3472eae0d6ff0362b205911538ff272aa3dc8092628fdfe203d0901a5"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-knothe", "source": "figs/N20/n20-isop-knothe.py", "function": "draw", "labels": ["fig:isop-knothe"], "sha256": "a5f0a5f3472eae0d6ff0362b205911538ff272aa3dc8092628fdfe203d0901a5", "alt": "In (a) a triangle with the corners (0, 0), (1, 0) and (1, 1). Vertical segments and rays from the corner at 0 divide it into 25 cells of equal area. In (b) the unit square with a grid of 25 equal squares. Two cells of (a), one at the corner 0, and their images in (b) are colored."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

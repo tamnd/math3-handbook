@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.99pt" height="141.05pt" viewBox="0 0 354.99 141.05">
 <!-- figure n20-fefl-cusp from figs/N20/n20-fefl-cusp.py, function draw; fig:fefl-cusp -->
-<metadata id="m3-figure">{"name": "n20-fefl-cusp", "source": "figs/N20/n20-fefl-cusp.py", "function": "draw", "labels": ["fig:fefl-cusp"], "sha256": "92424ba7c2185dc34a95256a4a5f73490e0e31a2eba367c06808536ef6bfbaff"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fefl-cusp", "source": "figs/N20/n20-fefl-cusp.py", "function": "draw", "labels": ["fig:fefl-cusp"], "sha256": "92424ba7c2185dc34a95256a4a5f73490e0e31a2eba367c06808536ef6bfbaff", "alt": "Two panels. (a) Two wavy graphs over the angle from zero to two pi. The first begins at the top and ends at the bottom. The second is its mirror image and begins at the bottom and ends at the top. They cross three times. (b) A curve over the radius r from zero to one. It begins at the height two and rises to 2.43. A dashed line at the height one belongs to a smooth surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

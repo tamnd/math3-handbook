@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.66pt" height="83.61pt" viewBox="0 0 339.66 83.61">
 <!-- figure n20-isop-steiner from figs/N20/n20-isop-steiner.py, function draw; fig:isop-steiner -->
-<metadata id="m3-figure">{"name": "n20-isop-steiner", "source": "figs/N20/n20-isop-steiner.py", "function": "draw", "labels": ["fig:isop-steiner"], "sha256": "6a6e44648550c5d1c8d35cf2252774cfae4c0c352b66fc4ddb46733e893065c7"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-steiner", "source": "figs/N20/n20-isop-steiner.py", "function": "draw", "labels": ["fig:isop-steiner"], "sha256": "6a6e44648550c5d1c8d35cf2252774cfae4c0c352b66fc4ddb46733e893065c7", "alt": "Four pictures of the same area. The first is an L-shaped polygon. The second and the third are irregular polygons that are symmetric to a dashed line. The fourth, after six steps, is nearly round. Under them are the perimeters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

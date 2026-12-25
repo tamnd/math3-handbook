@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.31pt" height="122.19pt" viewBox="0 0 261.31 122.19">
 <!-- figure n20-fefl-isoperimetric from figs/N20/n20-fefl-isoperimetric.py, function draw; fig:fefl-isoperimetric -->
-<metadata id="m3-figure">{"name": "n20-fefl-isoperimetric", "source": "figs/N20/n20-fefl-isoperimetric.py", "function": "draw", "labels": ["fig:fefl-isoperimetric"], "sha256": "12923a50d289a7912949432aec54f3d0a1fb92d600c7f289b8dffd00cbf5adb3"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fefl-isoperimetric", "source": "figs/N20/n20-fefl-isoperimetric.py", "function": "draw", "labels": ["fig:fefl-isoperimetric"], "sha256": "12923a50d289a7912949432aec54f3d0a1fb92d600c7f289b8dffd00cbf5adb3", "alt": "Two panels, one above the other. (a) Two small circles far apart, seen from the side as narrow ellipses. Lines from the point halfway between them touch both circles and form a double cone, which is shaded. (b) The same circles, each filled by a shaded disc, and nothing between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

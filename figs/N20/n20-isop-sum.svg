@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.12pt" height="157.06pt" viewBox="0 0 337.12 157.06">
 <!-- figure n20-isop-sum from figs/N20/n20-isop-sum.py, function draw; fig:isop-sum -->
-<metadata id="m3-figure">{"name": "n20-isop-sum", "source": "figs/N20/n20-isop-sum.py", "function": "draw", "labels": ["fig:isop-sum"], "sha256": "7ea17e6271ff1022542d8f70ae7228b3e27a4514db6aa778dc42e3e3ccf4b470"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-sum", "source": "figs/N20/n20-isop-sum.py", "function": "draw", "labels": ["fig:isop-sum"], "sha256": "7ea17e6271ff1022542d8f70ae7228b3e27a4514db6aa778dc42e3e3ccf4b470", "alt": "In (a) a unit square and, next to it, a small disc of radius r. In (b) the square with a rectangle of width r on each side and a quarter of the disc at each corner. The square has the label 1, each rectangle the label r, and one quarter shows its radius r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

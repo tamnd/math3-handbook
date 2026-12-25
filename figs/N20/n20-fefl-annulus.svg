@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.46pt" height="183.63pt" viewBox="0 0 355.46 183.63">
 <!-- figure n20-fefl-annulus from figs/N20/n20-fefl-annulus.py, function draw; fig:fefl-annulus -->
-<metadata id="m3-figure">{"name": "n20-fefl-annulus", "source": "figs/N20/n20-fefl-annulus.py", "function": "draw", "labels": ["fig:fefl-annulus"], "sha256": "31e50e6ebe257fae713606c137159f83eab1f82b92107fa90d883963c6312396"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fefl-annulus", "source": "figs/N20/n20-fefl-annulus.py", "function": "draw", "labels": ["fig:fefl-annulus"], "sha256": "31e50e6ebe257fae713606c137159f83eab1f82b92107fa90d883963c6312396", "alt": "Two panels. (a) Two equal circles, one above the other, seen from the side as flat ellipses. Both are filled by shaded discs, and two curves that bend inward join them. (b) Three graphs over the distance h. A line for the cylinder rises from zero. A horizontal line belongs to the discs. The curve of the catenoid lies a little below the cylinder, crosses the line of the discs, and ends soon after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

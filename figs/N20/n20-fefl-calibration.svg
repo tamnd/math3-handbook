@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.16pt" height="101.05pt" viewBox="0 0 356.16 101.05">
 <!-- figure n20-fefl-calibration from figs/N20/n20-fefl-calibration.py, function draw; fig:fefl-calibration -->
-<metadata id="m3-figure">{"name": "n20-fefl-calibration", "source": "figs/N20/n20-fefl-calibration.py", "function": "draw", "labels": ["fig:fefl-calibration"], "sha256": "553024c60daba30d7b243ba0ff9043cf76bb5be82b5bab6c7f78ddc1c2c58dbc"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fefl-calibration", "source": "figs/N20/n20-fefl-calibration.py", "function": "draw", "labels": ["fig:fefl-calibration"], "sha256": "553024c60daba30d7b243ba0ff9043cf76bb5be82b5bab6c7f78ddc1c2c58dbc", "alt": "Two panels. (a) A horizontal segment, the disc seen from the side, with seven equal arrows that point up from it at right angles. (b) An arc over the same segment, the dome, with the same seven arrows. At one point a dashed line shows the normal of the dome, which has an angle with the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

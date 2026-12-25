@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.18pt" height="134.21pt" viewBox="0 0 360.18 134.21">
 <!-- figure n20-fefl-opening from figs/N20/n20-fefl-opening.py, function draw; fig:fefl-opening -->
-<metadata id="m3-figure">{"name": "n20-fefl-opening", "source": "figs/N20/n20-fefl-opening.py", "function": "draw", "labels": ["fig:fefl-opening"], "sha256": "d31f4f92099e56388470d9da5f40c08dd3db337770469b090aade331d14926c1"}</metadata>
+<metadata id="m3-figure">{"name": "n20-fefl-opening", "source": "figs/N20/n20-fefl-opening.py", "function": "draw", "labels": ["fig:fefl-opening"], "sha256": "d31f4f92099e56388470d9da5f40c08dd3db337770469b090aade331d14926c1", "alt": "Three equal squares with horizontal lines. The first square has two thick lines, the second has five thinner lines, and the third has fourteen thin lines. Arrows point to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

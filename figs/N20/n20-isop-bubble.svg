@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.76pt" height="133.58pt" viewBox="0 0 277.76 133.58">
 <!-- figure n20-isop-bubble from figs/N20/n20-isop-bubble.py, function draw; fig:isop-bubble -->
-<metadata id="m3-figure">{"name": "n20-isop-bubble", "source": "figs/N20/n20-isop-bubble.py", "function": "draw", "labels": ["fig:isop-bubble"], "sha256": "999b8bb6b2428a1c4a922ea9f580c3983d1f8a0c4f1956b5bb8959bb25128c01"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-bubble", "source": "figs/N20/n20-isop-bubble.py", "function": "draw", "labels": ["fig:isop-bubble"], "sha256": "999b8bb6b2428a1c4a922ea9f580c3983d1f8a0c4f1956b5bb8959bb25128c01", "alt": "In (a) two equal round regions that share a straight vertical wall. In (b) a large round region on the left and a small one on the right. The wall between them is an arc that bends to the left, into the large region. At the upper corner of each picture short straight lines show the three directions of the arcs, with angles of 120 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.06pt" height="79.84pt" viewBox="0 0 359.06 79.84">
 <!-- figure n20-isop-opening from figs/N20/n20-isop-opening.py, function draw; fig:isop-opening -->
-<metadata id="m3-figure">{"name": "n20-isop-opening", "source": "figs/N20/n20-isop-opening.py", "function": "draw", "labels": ["fig:isop-opening"], "sha256": "f173105f211ca6749cb495e49a6a270d2ec0177ada018292e171f3c60ff79768"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-opening", "source": "figs/N20/n20-isop-opening.py", "function": "draw", "labels": ["fig:isop-opening"], "sha256": "f173105f211ca6749cb495e49a6a270d2ec0177ada018292e171f3c60ff79768", "alt": "Five figures stand in a row on one line: an equilateral triangle, a square, a regular hexagon, a regular polygon with 12 sides and a disc. Below them are the areas 1.899, 2.467, 2.849, 3.069 and 3.142."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

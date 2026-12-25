@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.22pt" height="162.65pt" viewBox="0 0 313.22 162.65">
 <!-- figure n20-isop-equality from figs/N20/n20-isop-equality.py, function draw; fig:isop-equality -->
-<metadata id="m3-figure">{"name": "n20-isop-equality", "source": "figs/N20/n20-isop-equality.py", "function": "draw", "labels": ["fig:isop-equality"], "sha256": "0689685734f21c6116adc09712a7a8aebc4740fb39eb613fbc461d607d81eda6"}</metadata>
+<metadata id="m3-figure">{"name": "n20-isop-equality", "source": "figs/N20/n20-isop-equality.py", "function": "draw", "labels": ["fig:isop-equality"], "sha256": "0689685734f21c6116adc09712a7a8aebc4740fb39eb613fbc461d607d81eda6", "alt": "In (a) a disc with nine vertical chords. Their midpoints lie on a horizontal line. In (b) a set with chords of the same lengths. The midpoints lie on a curve that goes down and then up like a wave, and the set is bent in the same way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
