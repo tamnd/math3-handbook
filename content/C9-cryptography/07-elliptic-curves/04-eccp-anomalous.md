@@ -69,7 +69,7 @@ $$ k = 50/364 = 700 \quad \text{in } \mathbb{F}_{1019} , $$
 and indeed $364 \cdot 700 = 254800 = 250 \cdot 1019 + 50$. A search over all multiples confirms that $700\tilde{P} = \tilde{Q}$.
 :::
 
-Three groups found the attack independently, at about the same time: Semaev [@semaev1998], Satoh and Araki, and Smart [@smart1999]. We follow the form of Smart, with the lift. The lesson for the choice of curves is a rule in the standards: a curve over $\mathbb{F}_q$ must not have exactly $q$ points. SP 800-186 states it among its criteria, "so as to avoid attacks using additive transfers" [@sp800186, Appendix C.1]. The word transfer fits: $\psi$ is a homomorphism from the group of points onto the additive group of $\mathbb{F}_p$, where logarithms are divisions. @sec:eccp-mov meets a second transfer, into a multiplicative group.
+Semaev [@semaev1998] and Smart [@smart1999] found the attack independently. We follow the form of Smart, with the lift. The lesson for the choice of curves is a rule in the standards: a curve over $\mathbb{F}_q$ must not have exactly $q$ points. SP 800-186 states it among its criteria, "so as to avoid attacks using additive transfers" [@sp800186, Appendix C.1]. The word transfer fits: $\psi$ is a homomorphism from the group of points onto the additive group of $\mathbb{F}_p$, where logarithms are divisions. @sec:eccp-mov meets a second transfer, into a multiplicative group.
 
 ::: check chk:eccp-anomalous
 1. Which values of $t$ in $p + 1 - t$ give an anomalous curve, and why is there at most one?
