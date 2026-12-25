@@ -19,7 +19,7 @@ $F$ is a **pseudorandom function** if this advantage is negligible for each effi
 
 The notation $\mathcal{D}^{O}$ means that the queries of $\mathcal{D}$ are answered by $O$. A random function $R$ is too long to draw at once, but there is no need to. Draw a new uniform word for each new query, and repeat the old answer for an old query. The answers have the same law. A distinguisher that repeats a query learns nothing from it, so we assume from now on that all queries are different.
 
-How does a generator give such a function? Let $G$ double its input: $G(s) = G_0(s) \,\|\, G_1(s)$ with two halves of $\lambda$ bits each. By @prop:owfn-stretch such a generator exists if any secure generator with one extra bit does. One use of $G$ makes two keys from one. Repeat this on the new keys, and after $n$ rounds there are $2^n$ of them. They are the leaves of a binary tree with the key at the root, the **GGM tree**, named after Goldreich, Goldwasser and Micali. To find one leaf you need only the path to it.
+How does a generator give such a function? Let $G$ double its input: $G(s) = G_0(s) \,\|\, G_1(s)$ with two halves of $\lambda$ bits each. By @prop:owfn-stretch such a generator exists if any secure generator with one extra bit does. One use of $G$ makes two keys from one. Repeat this on the new keys, and after $n$ rounds there are $2^n$ of them. They are the leaves of a binary tree with the key at the root, the **GGM tree**, named after Goldreich, Goldwasser and Micali. To find one leaf you need only the path to it, as @fig:owfn-ggm shows.
 
 ::: algorithm alg:owfn-ggm (One leaf of the tree)
 Input: a key $k \in \{0, 1\}^\lambda$ and $x = x_1 \cdots x_n \in \{0, 1\}^n$.

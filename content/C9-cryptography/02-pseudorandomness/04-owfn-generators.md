@@ -41,7 +41,7 @@ In exact form: for each distinguisher $\mathcal{D}$ against $G^\ell$ there is a 
 @exr:owfn-stretch asks for the proof. The hybrid $H_i$ starts with $i$ fair bits and a uniform state $s_i$, and then runs the chain from this state. So $H_0$ is the output of $G^\ell$ and $H_\ell$ is uniform, and one step from $H_{i-1}$ to $H_i$ replaces one output of $G$ by a uniform word. We may also drop the last state $s_\ell$ when $\ell > \lambda$. By rule 2 of @prop:secd-indist-equivalence the word $z_1 \cdots z_\ell$ is still indistinguishable from uniform.
 
 ::: example ex:owfn-stretch-numbers (The price of a long output)
-From 128 KiB of output, which are $2^{20}$ bits, the loss is $2^{20}$. If every distinguisher of a given time has advantage at most $2^{-80}$ against $G$, then every distinguisher whose time is smaller by the cost of $2^{20}$ runs of $G$ has advantage at most $2^{-60}$ against $G^\ell$. The bound falls linearly in the length and not exponentially. For each polynomial $\ell$ the advantage stays negligible.
+From 128 KiB of output, which are $2^{20}$ bits, the loss is $2^{20}$. Suppose that every distinguisher of a given time has advantage at most $2^{-80}$ against $G$. Then a distinguisher against $G^\ell$ whose time is smaller by the cost of $2^{20}$ runs of $G$ has advantage at most $2^{-60}$. The bound falls linearly in the length and not exponentially. For each polynomial $\ell$ the advantage stays negligible.
 :::
 
 ::: pitfall pit:owfn-state (A state that is shown ends the security)

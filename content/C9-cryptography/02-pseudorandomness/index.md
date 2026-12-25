@@ -20,7 +20,7 @@ After this chapter you can:
 - build a secure generator from a one-way permutation, and stretch it, with the exact loss;
 - use the equivalence of security and unpredictability of the next bit;
 - build a pseudorandom function from a generator, and a pseudorandom permutation from a function;
-- compute from a number of queries when a permutation stops looking like a function.
+- compute after how many queries a permutation stops looking like a function.
 
 ## Prerequisites
 

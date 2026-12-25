@@ -12606,6 +12606,9 @@ symbols:
     meaning: the keyed function F with the key k, a map from words of n bits to words of m bits
     concept: pseudorandom-function
     volume: C9
+    local:
+      - scope: C1/05-trigonometric-fft
+        meaning: 'the unscaled discrete Fourier transform sum_j f_j omega^(-jk) of the samples'
   - latex: '\Phi_f'
     macro: '\Phi_f'
     meaning: the Feistel round (L, R) -> (R, L xor f(R)) with the round function f

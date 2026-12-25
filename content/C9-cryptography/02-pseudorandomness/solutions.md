@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:owfn-hard-core
-1. For uniform $x$ the bit $x_\lambda$ is independent of $f(x) = x_1 \cdots x_{\lambda - 1}$. So each adversary returns $x_\lambda$ with probability exactly $\frac12$, and its advantage is 0. But $f$ is not one-way: the word $y\,0$ is a preimage of $y$. A hard-core bit alone does not make a function one-way.
+1. For uniform $x$ the bit $x_\lambda$ is independent of $f(x) = x_1 \cdots x_{\lambda - 1}$. So each adversary returns $x_\lambda$ with probability exactly $\frac12$, and its advantage is 0. But $f$ is not one-way: the word $y\,0$ is a preimage of $y$. A hard-core bit does not make a function one-way.
 2. $\ell = \lceil \log_2(2 \cdot 256/0.0001 + 1) \rceil = \lceil \log_2 5120001 \rceil = 23$, since $2^{22} = 4194304$ and $2^{23} = 8388608$. Each bit gets $2^{23} - 1 = 8388607$ votes.
 3. They are not independent: the third word is determined by the first two. They are pairwise independent: each pair consists of two independent uniform words, as the proof of @thm:owfn-goldreich-levin shows with $J = \{1\}$, $J' = \{1, 2\}$ and the other pairs in the same way.
 :::
@@ -97,7 +97,7 @@ Both games run on the same random choices: those of $\mathcal{D}$, uniform words
 - In game $\mathsf{R}$ the answer is $y_i$.
 - In game $\mathsf{P}$ the answer is $y_i$ if $y_i$ differs from all earlier answers. Otherwise the answer is a new uniform element among the values that are not yet answers.
 
-In game $\mathsf{R}$ the answers to different queries are independent and uniform, so it is the world of $R$. In game $\mathsf{P}$ the answer $i$ is uniform on the $N - i + 1$ unused values, given all that came before: on the event that $y_i$ is unused it is uniform there, and on the other event the new draw is uniform there. These are the answers of a uniform permutation at different points, so game $\mathsf{P}$ is the world of $P$.
+In game $\mathsf{R}$ the answers to different queries are independent and uniform, so it is the world of $R$. In game $\mathsf{P}$, given all that came before, the answer $i$ is uniform on the $N - i + 1$ unused values. If $y_i$ is unused, it is uniform on these values, and otherwise the new draw is. These are the answers of a uniform permutation at different points, so game $\mathsf{P}$ is the world of $P$.
 
 Let $F$ be the event that some $y_i$ equals some $y_j$ with $j < i$. Until $F$ happens both games answer with the words $y_i$, so $\mathcal{D}$ asks the same queries in both. Outside $F$ the two games are the same run, and $\mathcal{D}$ returns the same bit in both. By @lem:secd-difference the difference of the two probabilities is at most $\Pr[F]$. The word $y_i$ is uniform and independent of $y_1, \ldots, y_{i-1}$, so $\Pr[y_i \in \{y_1, \ldots, y_{i-1}\}] \le (i-1)/N$. The union bound gives
 $$ \Pr[F] \le \sum_{i=1}^{q} \frac{i - 1}{N} = \frac{q(q-1)}{2N} . $$
@@ -120,7 +120,7 @@ $\mathcal{D}$ runs $\mathcal{A}$ one time and $G$ one time. If $\mathcal{A}$ is 
 ::: solution exr:owfn-prefix
 *Part 1.* Let $n \ge 2$. The adversary asks $0$ and $00$ and gets $a$ and $b$. It returns 1 if $b = G_0(a)$. For $F_k$ this always holds, since $F_k(00) = G_0(G_0(k)) = G_0(F_k(0))$. For a random function $b$ is uniform and independent of $a$, so it holds with probability $2^{-\lambda}$. The advantage is $1 - 2^{-\lambda}$.
 
-*Part 2.* The world $K_j$ gives uniform labels to the nodes at depth $j$ and computes only the labels below them. A query $x$ with $\lvert x \rvert < j$ asks for a label above depth $j$, and $K_j$ has no answer for it. If $K_j$ answered such a query with a new uniform word, then $K_n$ would not be the world of a random function, and $K_{j,0}$ would not give the answers of $K_{j-1}$: the label of a node at depth $j - 1$ is then an answer, and the labels of its children are $G$ of it. The proof needs that each query is a leaf at depth $n$. Part 1 shows that no other proof can work.
+*Part 2.* The world $K_j$ gives uniform labels to the nodes at depth $j$ and computes only the labels below them. A query $x$ with $\lvert x \rvert < j$ asks for a label above depth $j$, and $K_j$ has no answer for it. Let $K_j$ answer such a query with a new uniform word. Then $K_n$ is the world of a random function, but $K_{j,0}$ no longer gives the answers of $K_{j-1}$. In $K_{j-1}$ the answer to a query of length $j - 1$ is a label $s$, and its children have the labels $G_0(s)$ and $G_1(s)$. In $K_{j,0}$ the answer is a new word with no relation to them. The adversary of part 1 sees exactly this difference. The proof needs that each query is a leaf at depth $n$.
 
 *Part 3.* The word $e(x)$ has exactly $n$ bits and ends with a 1 followed by zeros. Remove the zeros at the end and then the last 1, and $x$ is back. So $e$ is injective. Let $\mathcal{D}$ attack $x \mapsto F_k(e(x))$ on words of fewer than $n$ bits. The adversary $\mathcal{D}'$ against $F$ on words of $n$ bits runs $\mathcal{D}$ and answers each query $x$ with its own oracle at $e(x)$. With $F_k$ as oracle, $\mathcal{D}$ sees $F_k(e(x))$. With a random function $R$, it sees $R(e(x))$. Different $x$ give different points $e(x)$, so these are independent uniform words: the answers of a random function on the short words. So $\mathrm{Adv}(\mathcal{D}') = \mathrm{Adv}(\mathcal{D})$, with the same number of queries, and @thm:owfn-ggm applies.
 :::
