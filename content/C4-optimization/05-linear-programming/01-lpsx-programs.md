@@ -10,6 +10,9 @@ $$ \begin{gathered} \text{minimize (or maximize) } \langle c, x \rangle \quad \t
 with $x \in \mathbb{R}^n$ and a cost vector $c \in \mathbb{R}^n$. The finitely many constraints are given by the vectors $a_i \in \mathbb{R}^n$, the numbers $b_i$ and three disjoint finite sets $I$, $J$, $E$ of indices. **Linear programming** is the study of such problems and of the methods that solve them.
 :::
 
+::: lean def:lpsx-linear-program
+:::
+
 The feasible set of a linear program is a polyhedron in the sense of @def:cvxs-polyhedron, since each equation is a pair of inequalities. It can be empty or unbounded. The optimal value $p^*$ is defined as in Chapter 3. It is $+\infty$ if the feasible set is empty, and $-\infty$ for a minimization if the cost has no lower bound on the feasible set. In these two cases the problem is called infeasible and unbounded.
 
 ## Three examples
@@ -25,6 +28,9 @@ Let $x_{ij} \ge 0$ be the amount sent from plant $i$ to market $j$. Each plant s
 ::: definition def:lpsx-transportation (Transportation problem)
 Let $s_1, \dots, s_p \ge 0$ be the supplies and $d_1, \dots, d_q \ge 0$ the demands, with $\sum_i s_i = \sum_j d_j$, and let $c_{ij}$ be the unit costs. The **transportation problem** is
 $$ \begin{gathered} \text{minimize } \sum_{i, j} c_{ij} x_{ij} \quad \text{subject to} \\ \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . \end{gathered} $$ {#eq:lpsx-transport}
+:::
+
+::: lean def:lpsx-transportation
 :::
 
 The example has $6$ variables and $5$ equations. The equations are not independent: the sum of the two supply equations equals the sum of the three demand equations. @sec:lpsx-applications solves it. The best plan costs $350$, and @fig:lpsx-transport shows it.
@@ -45,6 +51,9 @@ The algorithms of this chapter accept one form only.
 The **standard form of a linear program** is the problem
 $$ \text{minimize } \langle c, x \rangle \quad \text{subject to} \quad Ax = b , \quad x \ge 0 , $$ {#eq:lpsx-standard}
 with an $m \times n$ matrix $A$, $b \in \mathbb{R}^m$ and $c \in \mathbb{R}^n$. Its feasible set is $P = \{ x \in \mathbb{R}^n : Ax = b , \ x \ge 0 \}$.
+:::
+
+::: lean def:lpsx-standard-form
 :::
 
 Every linear program can be brought to this form by four changes, which do not change the solutions in any essential way.

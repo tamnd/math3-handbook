@@ -1,0 +1,5 @@
+title: "Iterated forcing and Martin's axiom"
+budget: 40
+concepts: [martins-axiom, almost-disjoint-family, two-step-iteration, iterated-forcing, finite-support-iteration, cardinal-characteristic-of-continuum, bounding-number, dominating-number, proper-forcing-axiom, martins-maximum, whitehead-group]
+figures: [f9-itma-opening, f9-itma-null, f9-itma-almost-disjoint, f9-itma-coding, f9-itma-two-step, f9-itma-iteration, f9-itma-support, f9-itma-bookkeeping, f9-itma-inequalities]
+sources: [kunen2011, jech2003, blass2010, solovaytennenbaum1971, martinsolovay1970, rothberger1948, bell1981, shelah1974, shelah1998, foremanmagidorshelah1988, moore2010, malliarisshelah2016, asperoschindler2021]

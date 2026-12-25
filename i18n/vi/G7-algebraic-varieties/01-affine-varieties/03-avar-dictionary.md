@@ -1,7 +1,7 @@
 ---
 title: "Từ điển"
 source: content/G7-algebraic-varieties/01-affine-varieties/03-avar-dictionary.md
-source_hash: "09ab2c49"
+source_hash: "23dc220d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Ta có thể nói về các tập không điểm và các iđêan bên trong $X$
 $$ V(J) = \{ p \in X : f(p) = 0 \text{ với mọi } f \in J \} , \qquad I_X(Y) = \{ f \in k[X] : f(q) = 0 \text{ với mọi } q \in Y \} . $$ {#eq:avar-relative}
 Với một điểm $p \in X$ cho $\mathfrak{m}_p = I_X(\{p\})$, là hạt nhân của phép lấy giá trị $k[X] \to k$, $f \mapsto f(p)$. Vì $k[X]/\mathfrak{m}_p \cong k$ là một trường, $\mathfrak{m}_p$ là một iđêan tối đại.
 
-::: theorem thm:avar-dictionary (Từ điển của một đa tạp afin)
+::: theorem thm:avar-dictionary (Từ điển của một đa tạp afin) {lean="none: thư viện này chỉ có căn và các iđêan cực đại cho toàn bộ không gian affine, chưa có từ điển cho một đa tạp affine bất kỳ"}
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin.
 
 1. Với mọi iđêan $J$ của $k[X]$, $I_X(V(J)) = \operatorname{rad}(J)$. Các ánh xạ $J \mapsto V(J)$ và $Y \mapsto I_X(Y)$ là hai song ánh ngược nhau giữa các iđêan căn của $k[X]$ và các đa tạp con đóng của $X$. Cả hai đảo ngược quan hệ bao hàm.
@@ -49,9 +49,6 @@ Cho $P = k[x_1, \dots, x_n]$, và cho $\pi : P \to k[X]$ là ánh xạ thương.
 3. Phép lấy nghịch ảnh qua $\pi$ cho một song ánh từ các iđêan tối đại của $k[X]$ đến các iđêan tối đại của $P$ chứa $I(X)$. Các iđêan tối đại của $P$ là các iđêan $I(\{p\})$ với $p \in \mathbb{A}^n$, mỗi điểm một iđêan. Một iđêan như vậy chứa $I(X)$ khi và chỉ khi $p \in V(I(X)) = X$, và khi đó nó là $\pi^{-1}(\mathfrak{m}_p)$.
 
 4. Trong phần 2 vành $P/I(Y)$ là $k[Y]$, và ánh xạ ngược của đẳng cấu là phép hạn chế các hàm.
-:::
-
-::: lean thm:avar-dictionary
 :::
 
 Định lý có một dạng ngắn gọn:

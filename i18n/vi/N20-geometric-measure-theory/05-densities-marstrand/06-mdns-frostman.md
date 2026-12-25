@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng và bổ đề Frostman"
 source: content/N20-geometric-measure-theory/05-densities-marstrand/06-mdns-frostman.md
-source_hash: "32575cc0"
+source_hash: "ee6b3fbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Cho $A \subset \mathbb{R}^n$ là compact. Khi đó $\dim_H A$ là cận trên đ
 :::
 
 ::: proof
-Nếu $I_s(\mu) < \infty$ với một độ đo như vậy thì $\mathcal{H}^s(A) \ge \mathcal{H}^s_\infty(A) > 0$ theo @lem:mdns-energy, nên $\dim_H A \ge s$. Ngược lại, cho $0 < s < \dim_H A$, và chọn $t$ với $s < t < \dim_H A$. Khi đó $\mathcal{H}^t(A) > 0$, và @thm:mdns-frostman cho một độ đo trên $A$ với $\mu(\overline{B}(x, r)) \le r^t$. Theo phần thứ nhất của @lem:mdns-energy, năng lượng bậc $s$ của nó hữu hạn.
+Nếu $I_s(\mu) < \infty$ với một độ đo như vậy thì $\mathcal{H}^s(A) \ge \mathcal{H}^s_\infty(A) > 0$ theo @lem:mdns-energy, nên $\dim_H A \ge s$. Ngược lại, cho $0 < s < \dim_H A$, và chọn $t$ với $s < t < \dim_H A$. Khi đó $\mathcal{H}^t(A) > 0$, và @thm:mdns-frostman cho một độ đo khác không trên $A$ với $\mu(\overline{B}(x, r)) \le r^t$. Theo phần thứ nhất của @lem:mdns-energy, năng lượng bậc $s$ của nó hữu hạn.
 :::
 
 Với chính $s = \dim_H A$, năng lượng bậc $s$ chỉ có thể hữu hạn khi $\mathcal{H}^s(A) = \infty$ (@exr:mdns-infinite-measure).

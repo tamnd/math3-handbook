@@ -1,7 +1,7 @@
 ---
 title: Tô màu cạnh và đồ thị đường
 source: content/D3-graph-theory/06-edge-coloring/01-ecol-line-graphs.md
-source_hash: "922973b6"
+source_hash: "c89f124f"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,15 +38,12 @@ Cả hai điều kiện đều nói rằng hai cạnh có chung một đầu nh�
 
 Vậy các kết quả của D1 và Chương 5 về tô màu đỉnh áp dụng được cho các đồ thị đường. Kết quả đầu tiên là cận tham lam.
 
-::: proposition prop:ecol-greedy-bound (Cận tham lam cho cạnh)
+::: proposition prop:ecol-greedy-bound (Cận tham lam cho cạnh) {lean="none: thư viện này chỉ có cận dưới, chưa có cận trên tham lam"}
 Mọi đồ thị $G$ có ít nhất một cạnh đều có $\Delta(G) \le \chi'(G) \le 2\Delta(G) - 1$.
 :::
 
 ::: proof
 $\Delta(G)$ cạnh tại một đỉnh có bậc lớn nhất tạo thành một clique trong $L(G)$, nên chúng cần các màu khác nhau. Với cận trên, mỗi đỉnh $uv$ của $L(G)$ có bậc $d(u) + d(v) - 2 \le 2\Delta(G) - 2$. Theo @thm:greedy-bound, tô màu tham lam $L(G)$ dùng nhiều nhất $\Delta(L(G)) + 1 \le 2\Delta(G) - 1$ màu.
-:::
-
-::: lean prop:ecol-greedy-bound
 :::
 
 Cận trên này còn xa sự thật. Một clique của $L(G)$ là một tập cạnh đôi một có chung một đầu. Một tập như vậy nằm tại một đỉnh hoặc tạo thành một tam giác, như bạn chỉ ra trong @exr:ecol-line-k4. Vậy $\omega(L(G)) = \Delta(G)$ khi $\Delta(G) \ge 3$. Khi đó định lý Vizing nói rằng một đồ thị đường $H$ có $\chi(H) \le \omega(H) + 1$. Với đồ thị tổng quát, Chương 5 đã chỉ ra rằng $\chi$ có thể lớn hơn $\omega$ rất nhiều.

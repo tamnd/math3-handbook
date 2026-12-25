@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.11pt" height="150pt" viewBox="0 0 301.11 150">
 <!-- figure c5-mcp-soft-impute from figs/C5/c5-mcp-soft-impute.py, function descent; fig:mcp-soft-impute -->
-<metadata id="m3-figure">{"name": "c5-mcp-soft-impute", "source": "figs/C5/c5-mcp-soft-impute.py", "function": "descent", "labels": ["fig:mcp-soft-impute"], "sha256": "43d135bb84892deb976e6adcded4a977add9efb3b387100fb310faaf4546c65d", "alt": "A falling curve over the step from 1 to 150, with the gap to the optimal value on a log scale from 10^-6 to 10^5 up. It starts near 10^4, falls slowly for 20 steps, then falls along a straight line on the log scale, and passes 10^-2 before step 100."}</metadata>
+<metadata id="m3-figure">{"name": "c5-mcp-soft-impute", "source": "figs/C5/c5-mcp-soft-impute.py", "function": "descent", "labels": ["fig:mcp-soft-impute"], "sha256": "688eb8936b662c13938c0b9aa2e864581cd6fd9f44096d3904307f3933b35b3e", "alt": "A falling curve over the step from 1 to 150, with the gap to the optimal value on a log scale from 10^-6 to 10^5 up. It starts near 10^4, falls almost along a straight line on the log scale, passes 10^-2 before step 100 and is below 10^-6 at step 150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

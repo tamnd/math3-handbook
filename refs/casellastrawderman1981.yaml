@@ -1,0 +1,12 @@
+key: casellastrawderman1981
+type: article
+authors: [George Casella, William E. Strawderman]
+title: Estimating a bounded normal mean
+journal: The Annals of Statistics
+volume: 9
+number: 4
+year: 1981
+pages: 870-878
+doi: 10.1214/aos/1176345527
+open: true
+note: Finds the least favorable priors for a normal mean in a short interval; two points are enough up to the half width 1.0567.

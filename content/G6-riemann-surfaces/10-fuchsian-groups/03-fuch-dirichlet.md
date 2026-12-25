@@ -71,7 +71,7 @@ Let $A$ be the union of the sets $gD$ with $g \in \Gamma'$ and $B$ the union of 
 
 Let $S(z) = - 1/z$ and $T(z) = z + 1$. N5 shows that each point of $H$ has an image in $F = \{ z \in H : |\operatorname{Re} z| \leq \frac{1}{2}, \, |z| \geq 1 \}$ (@prop:ell-fundamental-domain). It does not prove in full that $F$ has no smaller part with this property. We put $\rho = e^{2 \pi i/3}$.
 
-::: proposition prop:fuch-modular-domain (The modular domain)
+::: proposition prop:fuch-modular-domain (The modular domain) {lean="none: Lean proves only that S and T generate the group and that each point has a translate in F; that F is the Dirichlet domain with centre 2i and the elliptic points are missing"}
 $F$ is the Dirichlet domain of $\operatorname{PSL}(2, \mathbb{Z})$ with centre $2i$, and $S$ and $T$ generate $\operatorname{PSL}(2, \mathbb{Z})$. In $F$ the elliptic points are $i$, of order $2$, and $\rho$ and $\rho + 1$, of order $3$.
 :::
 
@@ -83,9 +83,6 @@ $$ |cz + d|^2 = c^2 |z|^2 + 2cd \operatorname{Re} z + d^2 \geq c^2 - |cd| + d^2 
 and this is at least $1$ if $(c, d) \neq (0, 0)$, since $c^2 - |cd| + d^2$ is then a positive integer. If $z$ is an interior point of $F$ and $c \neq 0$, the inequality is strict. Assume that $D_{2i} \neq F$. Then there is an interior point $z$ of $F$ that is not in $D_{2i}$. Some $M \neq 1$ moves it into $D_{2i} \subset F$. If $c \neq 0$, then $\operatorname{Im} Mz < \operatorname{Im} z$. But @eq:fuch-modular-estimate for $M^{-1}$ and $Mz \in F$ gives $\operatorname{Im} z \leq \operatorname{Im} Mz$. If $c = 0$, then $M$ is a translation by an integer $b \neq 0$, and $|\operatorname{Re} Mz| > \frac{1}{2}$. Both are impossible. So $D_{2i} = F$. Each side of $F$ lies on the bisector of $2i$ and one of $2i \pm 1$ and $S(2i)$, so the pairings are $T^{\pm 1}$ and $S$. They generate the group by @prop:fuch-pairings-generate.
 
 Let $M \neq 1$ fix $z \in F$. Then $c \neq 0$ and $|cz + d| = 1$, so there is equality in @eq:fuch-modular-estimate and $c^2 - |cd| + d^2 = 1$. So $|z| = 1$, and $(c, d) = \pm (1, 0)$, or $\pm (1, \pm 1)$ and then $|\operatorname{Re} z| = \frac{1}{2}$. In the first case $Mz = a - 1/z = a - \bar{z}$, so $a = 2 \operatorname{Re} z$ and $z$ is $i$, $\rho$ or $\rho + 1$. At $i$ only $\pm (c, d) = (1, 0), (0, 1)$ satisfy $|ci + d| = 1$, and at $\rho$ only $(1, 0), (0, 1), (1, 1)$. Each pair belongs to at most one element of the stabilizer. So the orders are at most $2$ and $3$. The elements $S$ and $ST$ fix $i$ and $\rho$ and have these orders, and $T \rho = \rho + 1$.
-:::
-
-::: lean prop:fuch-modular-domain
 :::
 
 @fig:fuch-modular shows some of the images. The point $i$ is the midpoint of the arc of $F$, where $S$ pairs the arc with itself.

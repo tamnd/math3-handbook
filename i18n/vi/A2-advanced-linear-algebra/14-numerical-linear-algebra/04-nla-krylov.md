@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp Krylov
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "32a13931"
+source_hash: "48023cb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b
 
 Các vectơ $A^j b$ quay dần về phía vectơ riêng trội, như trong phương pháp lũy thừa, nên chúng là một cơ sở kém. Thay vào đó, phương pháp Arnoldi [@arnoldi1951] dựng một cơ sở trực chuẩn bằng Gram-Schmidt: $q_1 = b / \lVert b \rVert_2$, và với $j = 1, 2, \dots$ nó đặt $w = A q_j$, $h_{ij} = q_i^{\mathsf T} w$ với $i \le j$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ và $q_{j + 1} = w / h_{j + 1, j}$.
 
-::: proposition prop:nla-arnoldi (Hệ thức Arnoldi)
+::: proposition prop:nla-arnoldi (Hệ thức Arnoldi) {lean="none: thư viện này chỉ có khẳng định cuối về các giá trị riêng, chưa có chính hệ thức Arnoldi"}
 Nếu phương pháp Arnoldi chạy $k$ bước với $h_{j + 1, j} \neq 0$ khi $j < k$, thì $q_1, \dots, q_k$ là một cơ sở trực chuẩn của $\mathcal{K}_k(A, b)$. Với $Q_k = [q_1 \cdots q_k]$ và ma trận Hessenberg trên $H_k = (h_{ij})$ cỡ $k \times k$,
 $$ A Q_k = Q_k H_k + h_{k + 1, k} \, q_{k + 1} e_k^{\mathsf T} , \qquad H_k = Q_k^{\mathsf T} A Q_k . $$ {#eq:nla-arnoldi}
 Nếu $h_{k + 1, k} = 0$ thì $\mathcal{K}_k(A, b)$ bất biến dưới $A$, và mọi trị riêng của $H_k$ là một trị riêng của $A$.
@@ -26,9 +26,6 @@ Nếu $h_{k + 1, k} = 0$ thì $\mathcal{K}_k(A, b)$ bất biến dưới $A$, v�
 
 ::: proof
 Các vectơ trực chuẩn theo cách dựng của Gram-Schmidt. Nếu $q_j \in \mathcal{K}_j$ thì $A q_j \in \mathcal{K}_{j + 1}$, nên bằng quy nạp $q_{j + 1} \in \mathcal{K}_{j + 1}$, và $k$ vectơ trực chuẩn trong $\mathcal{K}_k$ sinh ra nó. Cột $j$ của @eq:nla-arnoldi là dòng $h_{j + 1, j} q_{j + 1} = A q_j - \sum_{i \le j} h_{ij} q_i$ của phương pháp. Nhân bên trái @eq:nla-arnoldi với $Q_k^{\mathsf T}$ và dùng $Q_k^{\mathsf T} q_{k + 1} = 0$ để được $H_k = Q_k^{\mathsf T} A Q_k$. Nếu $h_{k + 1, k} = 0$ thì $A Q_k = Q_k H_k$, nên $\mathcal{K}_k$ bất biến, và $H_k y = \theta y$ cho $A (Q_k y) = \theta Q_k y$.
-:::
-
-::: lean prop:nla-arnoldi
 :::
 
 Các trị riêng của $H_k$ là các giá trị Ritz. Chúng xấp xỉ các trị riêng của $A$, trước hết là những trị riêng ở hai đầu của phổ.

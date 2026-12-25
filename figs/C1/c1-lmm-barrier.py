@@ -22,8 +22,8 @@ assert ("Milne", 2, 4) in DOTS and order(UNSTABLE)[0] == 3 > 2
 
 ALT = ("A plot of the order p against the number of steps k from 1 to 8. A grey dashed line p = 2k is the highest "
        "order without stability. A black staircase is the first Dahlquist barrier: k + 1 for odd k and k + 2 for "
-       "even k. A lower line p = k is the barrier for explicit methods. Dots: Adams-Bashforth on the line p = k, "
-       "BDF on the same line up to k = 6, Adams-Moulton at p = k + 1, Milne-Simpson at (2, 4) on the barrier, and an "
+       "even k. A lower line p = k is the barrier for explicit methods. Dots: Adams-Bashforth on the line p = k, BDF "
+       "on the same line up to k = 6, Adams-Moulton at p = k + 1, Milne-Simpson at (2, 4) on the barrier, and a "
        "hollow black ring at (2, 3) for the unstable explicit method, above the explicit barrier.")
 
 

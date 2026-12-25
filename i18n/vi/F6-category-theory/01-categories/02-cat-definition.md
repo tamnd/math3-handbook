@@ -1,7 +1,7 @@
 ---
 title: Phạm trù và biểu đồ giao hoán
 source: content/F6-category-theory/01-categories/02-cat-definition.md
-source_hash: "2ca9f590"
+source_hash: "d40ba044"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,11 +37,8 @@ Cấu xạ hợp thành $g \circ f$ chỉ được định nghĩa khi đích c�
 
 Các tiên đề là các đẳng thức giữa các cấu xạ, và hình vẽ thể hiện các đẳng thức như vậy rõ nhất. Một biểu đồ là một hình vẽ trong đó các vật là các điểm và các cấu xạ là các mũi tên giữa chúng.
 
-::: definition def:cat-commutative-diagram (Biểu đồ giao hoán)
+::: definition def:cat-commutative-diagram (Biểu đồ giao hoán) {lean="none: thư viện này chỉ có hình vuông giao hoán, chưa có biểu đồ giao hoán với hình dạng bất kỳ"}
 Một biểu đồ trong một phạm trù là một tập các vật và các cấu xạ giữa chúng, được vẽ thành các điểm và các mũi tên. Một **biểu đồ giao hoán** là một biểu đồ trong đó hai đường đi bất kỳ theo các mũi tên có cùng điểm đầu và cùng điểm cuối thì có cùng cấu xạ hợp thành.
-:::
-
-::: lean def:cat-commutative-diagram
 :::
 
 Ta nói một biểu đồ *giao hoán* khi nó là một biểu đồ giao hoán. Một tam giác với $f \colon X \to Y$, $g \colon Y \to Z$ và $h \colon X \to Z$ giao hoán khi $h = g \circ f$. Một hình vuông với $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ và $v \colon C \to D$ giao hoán khi $g \circ f = v \circ u$. Một đường đi độ dài không tại một vật là cấu xạ đồng nhất của vật đó, nên một vòng $e \colon X \to X$ trong một biểu đồ giao hoán phải là $1_X$, trừ khi ta nói rằng vòng đó được loại ra.

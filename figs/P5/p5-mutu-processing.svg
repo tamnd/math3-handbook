@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.31pt" height="143.61pt" viewBox="0 0 373.31 143.61">
 <!-- figure p5-mutu-processing from figs/P5/p5-mutu-processing.py, function processing; fig:mutu-processing -->
-<metadata id="m3-figure">{"name": "p5-mutu-processing", "source": "figs/P5/p5-mutu-processing.py", "function": "processing", "labels": ["fig:mutu-processing"], "sha256": "0c4efd034cb4497bbe4268c9996b0a777ef64ebfc0d6fd25b7053bc56b9ac211", "alt": "Eleven bars for k from 0 to 10. Their heights fall from 1 over 0.531 and 0.320 to less than 0.01. A line of dots for the bound 0.64 to the power k starts at the same height 1 and stays a little above the bars."}</metadata>
+<metadata id="m3-figure">{"name": "p5-mutu-processing", "source": "figs/P5/p5-mutu-processing.py", "function": "processing", "labels": ["fig:mutu-processing"], "sha256": "6360686a1acb63e970f416d8fe01bca60740888ea7a370fb54e62aff7568c05e", "alt": "Eleven bars for k from 0 to 10. Their heights fall from 1 over 0.531 and 0.320 to less than 0.01. A dashed line with dots for the bound 0.64 to the power k starts at the same height 1 and after k = 0 stays a little above the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

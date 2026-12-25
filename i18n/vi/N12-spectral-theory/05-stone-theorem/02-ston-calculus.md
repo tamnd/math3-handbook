@@ -1,7 +1,7 @@
 ---
 title: "Các hàm của một toán tử tự liên hợp"
 source: content/N12-spectral-theory/05-stone-theorem/02-ston-calculus.md
-source_hash: "fb488139"
+source_hash: "4390e158"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Cho $H = -\Delta$ trên $H^2(\mathbb{R}^d)$ và $T(t) = e^{-tH}$ với $t \ge 0$
 
 ## Các nhân tử và lũy thừa phân số
 
-Với $-\Delta$, phép tính hàm cho đúng các nhân tử Fourier của N8 trên $L^2$ (@def:fpde-multiplier), và tính bị chặn có thể được quyết định bằng độ đo Lebesgue.
+Với $-\Delta$, phép tính hàm cho đúng các nhân tử Fourier của N8 trên $L^2$ chỉ phụ thuộc vào $|\xi|$ (@def:fpde-multiplier), và tính bị chặn có thể được quyết định bằng độ đo Lebesgue.
 
 ::: proposition prop:ston-multiplier (Các nhân tử của toán tử Laplace)
 Cho $m$ là một hàm Borel trên $[0, \infty)$. Khi đó $m(-\Delta) = \mathcal{F}^{-1} M_{\tilde m} \mathcal{F}$ với $\tilde m(\xi) = m(4\pi^2 |\xi|^2)$, trên miền xác định $\{ u \in L^2(\mathbb{R}^n) : \tilde m \hat u \in L^2 \}$. Nó bị chặn khi và chỉ khi $m$ bị chặn ngoài một tập có độ đo Lebesgue không của $[0, \infty)$, và khi đó $m(-\Delta) = T_{\tilde m}$ với $\lVert m(-\Delta) \rVert = \operatorname{ess\,sup} |m|$.

@@ -45,7 +45,7 @@ Left: the test functions $C_c^\infty$ lie inside the Schwartz space $\mathcal{S}
 A measurable function $g$ with $g \varphi$ integrable for each $\varphi \in \mathcal{S}(\mathbb{R}^n)$ gives the functional
 $$ T_g(\varphi) = \int_{\mathbb{R}^n} g(x) \, \varphi(x) \, dx . $$ {#eq:tdis-function}
 
-::: proposition prop:tdis-examples (Functions, measures and the principal value)
+::: proposition prop:tdis-examples (Functions, measures and the principal value) {lean="none: this library has only the delta and the functions of `L^p`, not the general measures and the principal value"}
 The following are tempered distributions.
 
 1. $T_g$, for a measurable $g$ such that $(1 + |x|^2)^{-m} g$ is integrable for some $m$. This includes every $g \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$. If $T_{g_1} = T_{g_2}$, then $g_1 = g_2$ almost everywhere.
@@ -59,9 +59,6 @@ Parts 1 and 2. By @eq:tdis-weight with $\beta = 0$, $\int |g \varphi| \le C_m \,
 Let $T_{g_1} = T_{g_2}$ and $g = g_1 - g_2$. Then $g$ is integrable on each ball, and $\int g \varphi = 0$ for each $\varphi \in C_c^\infty(\mathbb{R}^n)$. For $\chi$ as in @lem:tdis-dense, the integrable function $f = \chi(\cdot/R) \, g$ satisfies $\int f(y) \, \rho_\varepsilon(x - y) \, dy = 0$ for all $x$ and each mollifier $\rho_\varepsilon$ (@def:lsp-mollifier). These convolutions tend to $f$ in $L^1$ by @prop:lsp-mollify. So $f = 0$ almost everywhere, and $g = 0$ almost everywhere on the ball of radius $R$, for each $R$.
 
 Part 3. The two integrals over $x \ge \varepsilon$ and $x \le -\varepsilon$ add up to $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. By the mean value theorem, applied to the real and imaginary parts, the integrand is at most $4 \sup |\varphi'|$ in absolute value. For $x \ge 1$ it is at most $\frac{2}{x^2} \sup |y \varphi(y)|$. So the limit exists, and its absolute value is at most $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
-:::
-
-::: lean prop:tdis-examples
 :::
 
 By part 1 we may write $g$ for $T_g$, and we do so from now on. The function $\frac1x$ is not integrable near $0$, so the principal value takes its place.

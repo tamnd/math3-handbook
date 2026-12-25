@@ -1,0 +1,12 @@
+key: bogdanov2011
+type: inproceedings
+authors: [Andrey Bogdanov, Dmitry Khovratovich, Christian Rechberger]
+title: Biclique Cryptanalysis of the Full AES
+booktitle: "Advances in Cryptology, ASIACRYPT 2011"
+series: Lecture Notes in Computer Science 7073
+publisher: Springer
+year: 2011
+pages: 344-371
+doi: 10.1007/978-3-642-25385-0_19
+open: false
+note: The first key recovery on the full AES that is faster than exhaustive search, by a factor of about four. For AES-128 it takes about 2^126.1 cipher calls.

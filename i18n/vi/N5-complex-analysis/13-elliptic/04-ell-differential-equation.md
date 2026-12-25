@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân
 source: content/N5-complex-analysis/13-elliptic/04-ell-differential-equation.md
-source_hash: "7ae3a417"
+source_hash: "be802a39"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Phương trình này là một phép kiểm tra cho tính toán số. @alg:ell-w
 
 ## Ba nghiệm
 
-::: proposition prop:ell-distinct-roots (Các nửa chu kỳ)
+::: proposition prop:ell-distinct-roots (Các nửa chu kỳ) {lean="none: thư viện này chỉ có việc đạo hàm bằng không tại các nửa chu kỳ, chưa có việc ba giá trị là phân biệt"}
 Cho $e_1 = \wp(\frac{\omega_1}{2})$, $e_2 = \wp(\frac{\omega_1 + \omega_2}{2})$ và $e_3 = \wp(\frac{\omega_2}{2})$. Khi đó $\wp'$ có các không điểm đơn tại ba nửa chu kỳ và không có không điểm nào khác trong một hình bình hành cơ bản. Các số $e_1, e_2, e_3$ phân biệt, và
 $$ 4x^3 - g_2 x - g_3 = 4 (x - e_1)(x - e_2)(x - e_3) . $$ {#eq:ell-roots}
 Vậy $e_1 + e_2 + e_3 = 0$, và biệt thức $\Delta = g_2^3 - 27 g_3^2$ khác $0$.
@@ -50,9 +50,6 @@ Cho $u$ là một nửa chu kỳ, tức là $2u \in \Lambda$ và $u \notin \Lamb
 Hàm $\wp - e_1$ triệt tiêu tại $\frac{\omega_1}{2}$, và đạo hàm $\wp'$ của nó cũng vậy. Vậy $\frac{\omega_1}{2}$ là một không điểm cấp ít nhất $2$. Cấp của $\wp - e_1$ là $2$, nên theo @thm:ell-zeros-poles nó không có không điểm nào khác trong một hình bình hành cơ bản. Nói riêng $\wp(\frac{\omega_1 + \omega_2}{2}) \ne e_1$ và $\wp(\frac{\omega_2}{2}) \ne e_1$. Cùng lập luận cho $e_2$ chứng tỏ $e_2 \ne e_3$.
 
 Theo @eq:ell-differential-equation, mỗi $e_j$ là một nghiệm của $4x^3 - g_2 x - g_3$, vì $\wp'$ triệt tiêu tại các nửa chu kỳ. Một đa thức bậc ba có ba nghiệm phân biệt $e_1, e_2, e_3$ và hệ số cao nhất $4$ chính là @eq:ell-roots. Hệ số của $x^2$ bằng $0$, nên $e_1 + e_2 + e_3 = 0$. Sai khác một thừa số dương, biệt thức của đa thức bậc ba là $\Delta$, và nó khác $0$ vì các nghiệm phân biệt.
-:::
-
-::: lean prop:ell-distinct-roots
 :::
 
 Với một dàn có $\bar\Lambda = \Lambda$, chẳng hạn một dàn chữ nhật $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ với $\omega_1 > 0$ và $\omega_2 \in i \mathbb{R}$, các bất biến $g_2$ và $g_3$ là số thực. Trong @fig:ell-wp-real, ba nghiệm là $e_1 > e_2 > e_3$, với $e_1$ là giá trị nhỏ nhất của $\wp$ trên trục thực.

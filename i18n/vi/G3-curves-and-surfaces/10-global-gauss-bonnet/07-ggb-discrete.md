@@ -1,7 +1,7 @@
 ---
 title: Khối đa diện và lưới tam giác
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "d444a2c7"
+source_hash: "3d1e22d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,15 +16,12 @@ Một hình lập phương có tám góc, và tại mỗi góc có ba hình vuô
 
 Với một khối đa diện lồi, [[angle-defect|khuyết góc]] tại một đỉnh $\mathbf{v}$ là $2\pi$ trừ tổng các góc tại $\mathbf{v}$ của các mặt chứa $\mathbf{v}$. Các mặt là các đa giác lồi, không chỉ là tam giác. Với một lưới tam giác, đây là @def:gcv-angle-defect. Định lý tiếp theo, **định lý Descartes về khuyết góc**, là dạng cổ nhất của định lý Gauss-Bonnet.
 
-::: theorem thm:ggb-descartes (Định lý Descartes)
+::: theorem thm:ggb-descartes (Định lý Descartes) {lean="none: thư viện này chỉ có phép đếm cho lưới đóng với giả thiết V - E + F = 2, chưa có định lý cho đa diện lồi"}
 Các khuyết góc của một khối đa diện lồi cộng lại bằng $4\pi$.
 :::
 
 ::: proof
 Một mặt có $n_f$ cạnh là một đa giác lồi, nên các góc của nó cộng lại bằng $(n_f - 2)\pi$. Cộng trên mọi mặt. Với $\sum_f n_f = 2E$, tổng của mọi góc của các mặt là $2\pi E - 2\pi F$. Các khuyết góc cộng lại bằng $2\pi V$ trừ tổng này, tức là $2\pi(V - E + F) = 4\pi$ theo @thm:ggb-euler-polyhedra.
-:::
-
-::: lean thm:ggb-descartes
 :::
 
 Định lý này cổ hơn công thức Euler: nó nằm trong một bản thảo của Descartes từ khoảng năm 1630 [@federico1982]. @exr:ggb-euler-from-descartes chạy chứng minh theo chiều ngược lại: một chứng minh trực tiếp của định lý Descartes cho một chứng minh của công thức Euler.

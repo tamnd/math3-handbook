@@ -31,6 +31,9 @@ $$ \ell_k(x) = \max_{1 \le i \le k} \big( f(x_i) - L \lvert x - x_i \rvert \big)
 **Piyavskii's algorithm** evaluates $f$ at $a$ and $b$, and then at a least point of the current sawtooth. It stops when the best value found is within $\varepsilon$ of the least value of the sawtooth.
 :::
 
+::: lean def:ncvx-piyavskii
+:::
+
 The least value of $\ell_k$ is a lower bound of $\min f$, so at the stop the best value is within $\varepsilon$ of $\min f$, a certificate that no local method can give.
 
 The least point is easy to find. Sort the points, and let $x_i < x_{i+1}$ be neighbours with the values $f_i$ and $f_{i+1}$. On $[x_i, x_{i+1}]$ the cones of the two neighbours dominate the others. For $j < i$, the Lipschitz condition gives $f_j - L(x - x_j) = f_j - L(x_i - x_j) - L(x - x_i) \le f_i - L(x - x_i)$, and points to the right are alike. The two cones cross at the least point of the gap:

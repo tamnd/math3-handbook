@@ -39,9 +39,10 @@ assert all(mixed(n) == recursion(n) for n in NS)
 assert all(mixed(n) == n * n if len(primes(n)) == 1 else mixed(n) < n * n or n in (4, 6, 8) for n in NS)
 assert [mixed(n) for n in (4, 6, 8)] == [20, 36, 64]
 assert bluestein(199) == 5518 and mixed(199) == 39601
-ALT = ("Counts of products on a logarithmic axis against the length, 2 to 200. A dashed curve for the square of the length "
-       "rises to 40000. Dots lie on it at the prime lengths and below it at the others from 9 on, down to about 2000 near the "
-       "length 200. A solid line goes up in steps and stays between 4000 and 6000 from the length 130 on.")
+ALT = ("Counts of products on a logarithmic axis against the length, 2 to 200. A dashed curve for the square of the "
+       "length rises to 40000. Dots lie on it at the prime lengths and below it at the others from 9 on, down to "
+       "about 4000 near the length 200. A solid line goes up in steps and stays between 4000 and 6000 from the "
+       "length 130 on.")
 
 
 @figure("c6-fftp-costs", size=(FULL, 2.8), aspect="auto", alt=ALT)

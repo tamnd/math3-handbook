@@ -10,7 +10,7 @@ Let $L y = y'' + p y' + q y$ with $p$, $q$ continuous on $[a, b]$, and let $B_1$
 $$ L y = g , \qquad B_1 y = \gamma_1 , \qquad B_2 y = \gamma_2 , $$ {#eq:bvp-full}
 and the homogeneous problem $L y = 0$, $B_1 y = B_2 y = 0$.
 
-::: theorem thm:bvp-alternative (The alternative for boundary value problems)
+::: theorem thm:bvp-alternative (The alternative for boundary value problems) {lean="none: this library has only that `y + c z` is again a solution, not the alternative of the two cases"}
 Exactly one of the following two cases holds.
 
 1. The homogeneous problem has only the solution $y = 0$. Then for each continuous $g$ and all numbers $\gamma_1$, $\gamma_2$ the problem @eq:bvp-full has exactly one solution.
@@ -25,9 +25,6 @@ With $g = 0$ we have $y_p = 0$, so the solutions of the homogeneous problem are 
 If the homogeneous problem has only the zero solution, then $M c = 0$ only for $c = 0$, so $\det M \ne 0$, and @eq:bvp-matrix has exactly one solution $c$ for each right side. This is the first case.
 
 If the homogeneous problem has a solution $z \ne 0$, then $\det M = 0$, and the range of $M$ is a subspace of $\mathbb{R}^2$ of dimension at most $1$. Take $g = 0$ and a vector $(\gamma_1, \gamma_2)$ outside this range. Then $y_p = 0$, and @eq:bvp-matrix has no solution. If $y$ solves @eq:bvp-full, then $L(y + c z) = g$ and $B_j(y + c z) = B_j y = \gamma_j$ for each $c$, and these functions are different for different $c$. The two cases exclude each other, since in the first the solution of the homogeneous problem is unique.
-:::
-
-::: lean thm:bvp-alternative
 :::
 
 The two cases are the **Fredholm alternative for boundary value problems**. Fredholm proved the same statement for integral equations $f - \lambda K f = g$, as in N3, Chapter 10.
@@ -48,7 +45,7 @@ For conditions that are not separated the space can have dimension $2$. On $[0, 
 
 In the second case the theorem says that some data have no solution, but not which. For the Dirichlet problem of an equation without the term $y'$ the answer is one integral.
 
-::: proposition prop:bvp-solvability (The solvability condition)
+::: proposition prop:bvp-solvability (The solvability condition) {lean="none: this library has only that the condition is necessary, not that it is sufficient"}
 Let $q$ and $g$ be continuous on $[a, b]$, and let $z \ne 0$ solve $z'' + q z = 0$ with $z(a) = z(b) = 0$. Then the problem $y'' + q y = g$, $y(a) = y(b) = 0$ has a solution if and only if
 $$ \int_a^b g(t) \, z(t) \, dt = 0 . $$ {#eq:bvp-solvability}
 :::
@@ -61,9 +58,6 @@ since $y$ and $z$ vanish at both ends. This proves that the condition is necessa
 For the converse, let $y_p$ solve $y'' + q y = g$ with $y_p(a) = y_p'(a) = 0$. Since $z(a) = 0$ and $z \ne 0$, uniqueness gives $z'(a) \ne 0$ and $z'(b) \ne 0$. Let $w$ solve the equation $w'' + q w = 0$ with $w(a) = 1$, $w'(a) = 0$. Its Wronskian with $z$ at $a$ is $z(a) w'(a) - z'(a) w(a) = -z'(a) \ne 0$, so $z$, $w$ is a fundamental system, and the solutions of $y'' + q y = g$ are $y_p + c z + d w$. The condition $y(a) = 0$ gives $d = 0$, and then $y(b) = y_p(b) + c z(b) = y_p(b)$. So a solution exists exactly when $y_p(b) = 0$. The computation of the first part, applied to $y_p$, gives
 $$ \int_a^b g z \, dt = \big[ y_p' z - y_p z' \big]_a^b = -y_p(b) \, z'(b) , $$
 and since $z'(b) \ne 0$, $y_p(b) = 0$ holds exactly when @eq:bvp-solvability holds.
-:::
-
-::: lean prop:bvp-solvability
 :::
 
 ::: example ex:bvp-alternative (Resonance on a string)

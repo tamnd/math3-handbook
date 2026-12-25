@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc có hạn chế
 source: content/D2-combinatorics/08-labelled-structures/04-lbl-restricted.md
-source_hash: "a8e6d400"
+source_hash: "211e02b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Với $n = 4$, @eq:lbl-odd-cycles cho $a_4 = 9$: ánh xạ đồng nhất và 8 
 
 Biến thứ hai của @eq:lbl-exp-bivariate đếm các phần. Với các hoán vị, các phần là các chu trình, và với các phân hoạch tập hợp, chúng là các khối. Vậy các số Stirling của D1 là các hệ số của hai chuỗi hai biến.
 
-::: theorem thm:lbl-stirling-bgf (Chuỗi Stirling)
+::: theorem thm:lbl-stirling-bgf (Chuỗi Stirling) {lean="none: thư viện này chỉ có công thức giai thừa tăng, chưa có hai chuỗi"}
 Gọi $c(n, k)$ và $S(n, k)$ là [[stirling-first-kind|các số Stirling]] loại một và loại hai. Khi đó
 $$ \sum_{n, k \ge 0} c(n, k) \, u^k \frac{x^n}{n!} = \exp \Bigl( u \log \frac{1}{1 - x} \Bigr) , \qquad \sum_{n, k \ge 0} S(n, k) \, u^k \frac{x^n}{n!} = \exp \bigl( u (\exp x - 1) \bigr) . $$ {#eq:lbl-stirling-bgf}
 Hơn nữa, hệ số của $x^n/n!$ trong chuỗi thứ nhất là giai thừa tăng $u^{\overline{n}} = u (u + 1) \cdots (u + n - 1)$.
@@ -76,9 +76,6 @@ Hơn nữa, hệ số của $x^n/n!$ trong chuỗi thứ nhất là giai thừa 
 
 ::: proof
 Hai chuỗi là phần 4 của @thm:lbl-exponential-formula cho các chu trình của các hoán vị và cho các khối của các phân hoạch tập hợp. Gọi $F$ là chuỗi thứ nhất, và $f_n(u)$ là hệ số của $x^n/n!$. Theo phần 2 của @lem:smb-exp-log, $F' = \frac{u}{1 - x} F$, nên $(1 - x) F' = u F$. Các hệ số của $x^n/n!$ cho $f_{n+1} - n f_n = u f_n$, nên $f_{n+1} = (u + n) f_n$ với $f_0 = 1$, và $f_n = u^{\overline{n}}$.
-:::
-
-::: lean thm:lbl-stirling-bgf
 :::
 
 Khẳng định cuối là @eq:ptn-rising của D1, và hệ số của $u^k$ trong chuỗi thứ hai là chuỗi @eq:gf-stirling-egf của D1. Chuỗi hai biến cũng cho các trung bình. Số chu trình trung bình của một hoán vị của $[n]$ là đạo hàm của $u^{\overline{n}}$ theo $u$ tại $u = 1$, chia cho $n!$, như trong @thm:smb-mean-variance. Đây là số điều hòa $1 + \frac12 + \dots + \frac1n$, như @exr:lbl-mean-cycles yêu cầu bạn chứng minh.

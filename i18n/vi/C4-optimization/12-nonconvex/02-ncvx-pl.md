@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Polyak-Łojasiewicz"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "fa2b1113"
+source_hash: "76e070ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ khả vi và bị chặn dưới, v�
 $$ \frac12 \lVert \nabla f(x) \rVert^2 \ge \mu \big( f(x) - f_{\inf} \big) \qquad \text{for all } x . $$ {#eq:ncvx-pl}
 :::
 
+::: lean def:ncvx-pl
+:::
+
 Ta cũng gọi nó là bất đẳng thức PL. Đặc biệt, mọi điểm tới hạn đều là điểm cực tiểu toàn cục: nếu $\nabla f(x) = 0$, thì $f(x) = f_{\inf}$. Các điểm cực tiểu không nhất thiết duy nhất, và $f$ không nhất thiết lồi.
 
 ::: proposition prop:ncvx-strongly-convex-pl (Các hàm lồi mạnh)
@@ -23,6 +26,9 @@ Một hàm khả vi lồi mạnh với hằng số $\mu$ (@def:cvxf-strongly-con
 
 ::: proof
 Đây là @eq:cvxf-pl. Với $x$ cố định, vế phải của @eq:cvxf-strong-lower là một hàm bậc hai của $y$, nhỏ nhất tại $y = x - \nabla f(x)/\mu$, với giá trị $f(x) - \lVert \nabla f(x) \rVert^2/(2\mu)$. Vậy $f(y)$ không nhỏ hơn giá trị này với mọi $y$, và $f_{\inf}$ cũng vậy.
+:::
+
+::: lean prop:ncvx-strongly-convex-pl
 :::
 
 ## Một hàm không lồi
@@ -50,6 +56,9 @@ Một hàm không lồi thỏa bất đẳng thức PL. (a) Đồ thị của $f
 Cho $f$ là L-trơn và thỏa bất đẳng thức PL với hằng số $\mu$. Phương pháp hạ gradient với bước $t = 1/L$ thỏa
 $$ f(x_k) - f_{\inf} \le \Big( 1 - \frac{\mu}{L} \Big)^k \big( f(x_0) - f_{\inf} \big) . $$ {#eq:ncvx-pl-linear}
 Các điểm lặp hội tụ tới một điểm cực tiểu toàn cục $\bar x$ của $f$, và $\lVert x_k - \bar x \rVert \le C q^k$ với $q = \sqrt{1 - \mu/L}$ và một hằng số $C$.
+:::
+
+::: lean thm:ncvx-pl-linear
 :::
 
 Kế hoạch chứng minh như sau. @exr:ncvx-pl-linear-proof yêu cầu các chi tiết và hằng số $C$.

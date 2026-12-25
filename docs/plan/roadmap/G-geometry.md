@@ -220,7 +220,7 @@ year: 4
 prereqs: [N5, G4, G5]
 pages: 400
 msc: [30F, 14H]
-status: writing
+status: released
 ```
 
 **Why read it.** A Riemann surface is where a many-valued function, such as the square root, becomes a single-valued one. This volume shows you that compact Riemann surfaces and smooth projective curves are the same objects, and you will use the Riemann-Roch theorem to count the functions with given poles.
@@ -244,7 +244,7 @@ year: 4
 prereqs: [A7, G1]
 pages: 467
 msc: [14A, 14H, 14N]
-status: writing
+status: released
 ```
 
 **Why read it.** The solutions of polynomial equations form shapes with their own geometry. This volume teaches you to work with these varieties: to find their dimension, to see where they are singular and to count their intersections, up to the 27 lines on every smooth cubic surface.
@@ -269,7 +269,7 @@ level: graduate
 prereqs: [G3, G4, G5]
 pages: 450
 msc: [53C]
-status: writing
+status: released
 ```
 
 **Why read it.** Riemannian geometry measures lengths and angles on a manifold, and from them curvature. This volume shows you how curvature controls the shape of a space: positive Ricci curvature forces a complete manifold to close up, and nonpositive sectional curvature makes its universal cover a copy of R^n.
@@ -294,7 +294,7 @@ level: graduate
 prereqs: [G4, G5]
 pages: 507
 msc: [57R, 58E]
-status: writing
+status: released
 ```
 
 **Why read it.** How many smooth structures can a sphere carry? This volume gives you the tools that answer such questions: transversality, Morse functions, handles and cobordism. You will see the h-cobordism theorem prove the Poincaré conjecture in high dimensions, and Milnor's exotic 7-spheres.
@@ -369,7 +369,7 @@ level: graduate
 prereqs: [G4, G5, A9, N7]
 pages: 450
 msc: [22E, 22C, 17B]
-status: writing
+status: released
 ```
 
 **Why read it.** The symmetries of space form groups that are also manifolds: rotations, Lorentz transformations, unitary matrices. This volume shows you how the Lie algebra codes a whole Lie group, and how the compact Lie groups are classified and represented.
@@ -394,7 +394,7 @@ level: graduate
 prereqs: [G7, F6]
 pages: 502
 msc: [14A]
-status: writing
+status: released
 ```
 
 **Why read it.** Schemes put number theory and geometry in one language: the ring of integers and a plane curve become spaces of the same kind. This volume teaches you that language, so that you can read modern algebraic geometry and arithmetic geometry.
@@ -469,7 +469,7 @@ level: graduate
 prereqs: [G5, C8]
 pages: 450
 msc: [53D, 37J]
-status: planned
+status: writing
 ```
 
 **Why read it.** The phase space of classical mechanics carries a symplectic form, and Hamilton's equations give the flows that keep it. This volume shows you that symplectic maps are more rigid than maps that keep volume: a ball does not fit through a thin cylinder by a symplectic map, even when its volume fits.
@@ -494,7 +494,7 @@ level: graduate
 prereqs: [G3, G5, N7]
 pages: 400
 msc: [20F, 57M]
-status: writing
+status: released
 ```
 
 **Why read it.** A finitely generated group is also a metric space, and its geometry at large scale tells you algebraic facts about it. This volume teaches you to see groups this way, and you will prove that a group of polynomial growth has a nilpotent subgroup of finite index.

@@ -29,7 +29,7 @@ NAMES = ["0", "\\pi/3", "2\\pi/3", "\\pi", "4\\pi/3", "5\\pi/3"]
 
 ALT = ("Two panels. Panel (a) is the unit circle in the zeta plane with six points marked at the angles 0, pi/3, "
        "2pi/3, pi, 4pi/3 and 5pi/3. Panel (b) is the z plane from -1.4 to 0.4 across. The image of the circle is a "
-       "closed curve shaped like a bean through 0 and -1, about 1.5 high, and the shaded region of absolute "
+       "closed curve shaped like a bean through 0 and -1, about 1.6 high, and the shaded region of absolute "
        "stability is its inside. The six marked points appear on the curve with the same labels: 0 goes to 0 and pi "
        "goes to -1.")
 

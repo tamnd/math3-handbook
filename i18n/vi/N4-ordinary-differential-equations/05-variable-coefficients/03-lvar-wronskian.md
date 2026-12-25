@@ -1,7 +1,7 @@
 ---
 title: Định thức Wronski và công thức Abel
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/03-lvar-wronskian.md
-source_hash: "720ebd0c"
+source_hash: "00ad61be"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Dạng thứ hai là dạng thứ nhất áp dụng cho các vectơ $(y_k, y_k',
 
 ## Công thức Abel
 
-::: theorem thm:lvar-abel (Công thức Abel)
+::: theorem thm:lvar-abel (Công thức Abel) {lean="none: thư viện này chỉ có công thức cho hai nghiệm của phương trình cấp hai, chưa có công thức cho hệ tuyến tính"}
 Cho $X$ là một nghiệm của $X' = A(t) X$ trên $J$, và cho $W = \det X$. Với $s, t \in J$,
 $$ W(t) = W(s) \exp \int_s^t \operatorname{tr} A(r) \, dr . $$ {#eq:lvar-abel}
 Với $n$ nghiệm $y_1, \dots, y_n$ của @eq:lvar-order-n với $g = 0$,
@@ -35,22 +35,16 @@ $$ W(y_1, \dots, y_n)(t) = W(y_1, \dots, y_n)(s) \exp \Big( -\int_s^t p_{n-1}(r)
 Khẳng định thứ nhất là @lem:dep-det của Chương 4, bổ đề lấy đạo hàm định thức theo từng hàng. Với khẳng định thứ hai, các vectơ $(y_k, \dots, y_k^{(n-1)})$ là nghiệm của hệ đồng hành. Ma trận đồng hành có các phần tử $1$ ở trên đường chéo và hàng cuối $(-p_0, \dots, -p_{n-1})$, nên phần tử khác không duy nhất trên đường chéo của nó là $-p_{n-1}$ và vết của nó là $-p_{n-1}$.
 :::
 
-::: lean thm:lvar-abel
-:::
-
 Với một phương trình cấp hai $y'' + p(t) y' + q(t) y = 0$, công thức có dạng
 $$ y_1 y_2' - y_1' y_2 = C \exp\Big( -\int p \Big) , $$ {#eq:lvar-abel-two}
 và đây là dạng mà Abel đã tìm ra (@exr:lvar-abel-direct). Hệ số $q$ không xuất hiện. Nói riêng, nếu $p = 0$, như với $y'' + q(t) y = 0$, thì định thức Wronski của hai nghiệm là hằng.
 
-::: proposition prop:lvar-wronskian-zero (Định thức Wronski của các nghiệm hoặc không có không điểm, hoặc bằng không)
+::: proposition prop:lvar-wronskian-zero (Định thức Wronski của các nghiệm hoặc không có không điểm, hoặc bằng không) {lean="none: thư viện này chỉ có trường hợp hai nghiệm của một phương trình cấp hai, chưa có trường hợp tổng quát"}
 Cho $\mathbf{x}_1, \dots, \mathbf{x}_n$ là các nghiệm của @eq:lvar-homogeneous trên $J$ với định thức Wronski $W$. Hoặc $W(t) = 0$ với mọi $t \in J$, hoặc $W(t) \ne 0$ với mọi $t \in J$. Trường hợp thứ hai xảy ra đúng khi $\mathbf{x}_1, \dots, \mathbf{x}_n$ là một hệ nghiệm cơ bản. Điều tương tự đúng với $n$ nghiệm của một phương trình thuần nhất cấp $n$.
 :::
 
 ::: proof
 Hàm mũ trong @eq:lvar-abel không có không điểm, nên $W(t) = 0$ tại một $t$ kéo theo $W = 0$ ở mọi nơi. Theo @thm:lvar-dimension, các nghiệm là một cơ sở đúng khi các giá trị của chúng tại một điểm là một cơ sở của $\mathbb{R}^n$, tức là khi $W$ không triệt tiêu tại đó. Với một phương trình cấp $n$, áp dụng điều này cho hệ đồng hành.
-:::
-
-::: lean prop:lvar-wronskian-zero
 :::
 
 ::: example ex:lvar-airy-wronskian (Định thức Wronski của các hàm Airy)

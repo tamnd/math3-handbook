@@ -21,10 +21,10 @@ assert np.max(np.abs(R ** 2 * RATE - 1.05)) < 1e-12
 assert np.max(np.abs(np.gradient(TH, TS)[2:-2] - RATE[2:-2])) < 2e-3
 DOT = range(0, 400, 25)
 
-ALT = ("Two panels. The first shows an ellipse around the origin with sixteen dots, which are far apart near the long "
-       "ends and close together at the flat sides as seen in angle. The second shows the distance to the right and the "
-       "angle upward: a curve that swings twice between two distances while it rises by one full turn, with the same "
-       "dots, and a dashed copy of it a little higher.")
+ALT = ("Two panels. The first shows an ellipse around the origin with sixteen dots, which are close together near "
+       "the long ends and far apart at the flat sides. The second shows the distance to the right and the angle "
+       "upward: a curve that swings twice between two distances while it rises by one full turn, with the same dots, "
+       "and a dashed copy of it a little higher.")
 
 
 @figure("c8-symn-cyclic", size=(5.2, 2.6), panels=2, share=False, ratios=(1.25, 1.0), aspect="auto", alt=ALT)

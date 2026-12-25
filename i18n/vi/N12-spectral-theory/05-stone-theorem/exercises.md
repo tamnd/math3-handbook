@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N12-spectral-theory/05-stone-theorem/exercises.md
-source_hash: "495f700c"
+source_hash: "edfa7e1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Chứng minh rằng số $\delta_n$ của @eq:ston-euler thỏa mãn $\delta_n \
 :::
 
 ::: exercise exr:ston-strang-order {level=3}
-Cho $A$ và $B$ bị chặn và tự liên hợp, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ và $V(\tau) = e^{i\tau(A + B)}$. Chứng minh rằng $S(\tau) - V(\tau) = O(\tau^3)$, bằng cách khai triển tới các số hạng bậc $\tau^2$ và chặn phần còn lại bằng các đuôi của chuỗi lũy thừa. Suy ra rằng $\lVert S(t/n)^n - V(t) \rVert \le C t^3 / n^2$ với $|t| \le 1$, trong đó $C$ phụ thuộc vào $\lVert A \rVert + \lVert B \rVert$. Giải thích vì sao $S(\tau) S(-\tau) = I$ làm cho $\log S(\tau)$ là một hàm lẻ của $\tau$ khi $\tau$ nhỏ, nên không có số hạng bậc $\tau^4$ nào xuất hiện trong đó.
+Cho $A$ và $B$ bị chặn và tự liên hợp, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ và $V(\tau) = e^{i\tau(A + B)}$. Chứng minh rằng $S(\tau) - V(\tau) = O(\tau^3)$, bằng cách khai triển tới các số hạng bậc $\tau^2$ và chặn phần còn lại bằng các đuôi của chuỗi lũy thừa. Suy ra rằng $\lVert S(t/n)^n - V(t) \rVert \le C |t|^3 / n^2$ với $|t| \le 1$, trong đó $C$ phụ thuộc vào $\lVert A \rVert + \lVert B \rVert$. Giải thích vì sao $S(\tau) S(-\tau) = I$ làm cho $\log S(\tau)$ là một hàm lẻ của $\tau$ khi $\tau$ nhỏ, nên không có số hạng bậc $\tau^4$ nào xuất hiện trong đó.
 :::
 
 ::: exercise exr:ston-stone-announcement {level=4 source=stone1932b}

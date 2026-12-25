@@ -1,7 +1,7 @@
 ---
 title: "Đi từ trò chơi này sang trò chơi khác"
 source: content/C9-cryptography/01-security-definitions/07-secd-game-hopping.md
-source_hash: "2505f92e"
+source_hash: "83fe8517"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \lvert \Pr[A] - \Pr[B] \rvert \le \Pr[F] \le \frac{q(q - 1)}{2^{\lambda + 1}}
 Với $\lambda = 128$ và $q = 2^{32}$ xâu, cận này khoảng $2^{-65}$.
 :::
 
-Một chứng minh bằng trò chơi là một dãy các trò chơi $\mathsf{G}_0, \ldots, \mathsf{G}_r$. Trò chơi đầu là trò chơi của định nghĩa, và ở trò chơi cuối ta đọc được ngay lợi thế, thường là 0. Mỗi bước thuộc một trong ba loại. Nó viết cùng một phân phối theo cách khác. Hoặc nó thay đổi điều gì đó ở ngoài một biến cố xấu, và tốn $\Pr[F]$. Hoặc nó thay một phân phối bằng một phân phối không phân biệt được, và tốn lợi thế của một bộ phân biệt. Bất đẳng thức tam giác cộng các chi phí lại.
+Một chứng minh bằng trò chơi là một dãy các trò chơi $\mathsf{G}_0, \ldots, \mathsf{G}_r$. Trò chơi đầu là trò chơi của định nghĩa, và ở trò chơi cuối ta đọc được ngay lợi thế, thường là 0. Mỗi bước thuộc một trong ba loại. Nó viết cùng một phân phối theo cách khác. Hoặc nó chỉ thay đổi điều gì đó ở trong một biến cố xấu $F$, và tốn nhiều nhất $\Pr[F]$. Hoặc nó thay một phân phối bằng một phân phối không phân biệt được, và tốn lợi thế của một bộ phân biệt. Bất đẳng thức tam giác cộng các chi phí lại.
 
 Phương pháp thứ hai của mục này làm cho một kẻ tấn công yếu trở nên mạnh. Một thuật toán trả lời có hoặc không, và nó đúng với xác suất $0.6$. Hãy hỏi nó nhiều lần và lấy câu trả lời của đa số.
 

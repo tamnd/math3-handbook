@@ -11,7 +11,7 @@ $$ \operatorname{Im}(Mz) = \frac{\operatorname{Im} z}{|cz + d|^2} . $$ {#eq:fuch
 
 By @thm:conf-types a Möbius map is parabolic, elliptic, hyperbolic or loxodromic, according to its trace. The matrices here are real, so the last type does not occur.
 
-::: proposition prop:fuch-trace-types (Types in $H$)
+::: proposition prop:fuch-trace-types (Types in $H$) {lean="none: Lean proves only that the trace sorts the matrices into the elliptic, parabolic and hyperbolic types of Mathlib; the fixed points, the rotation and the normal forms are missing"}
 Let $T \neq 1$ in $\operatorname{PSL}(2, \mathbb{R})$ have the trace $\pm \tau$.
 1. If $|\tau| < 2$, then $T$ is elliptic. It has exactly one fixed point $p$ in $H$, and in a disc coordinate $w$ with $w(p) = 0$ it is a rotation $w \mapsto e^{i \theta} w$.
 2. If $|\tau| = 2$, then $T$ is parabolic. It has exactly one fixed point at infinity and none in $H$, and it is conjugate in $\operatorname{PSL}(2, \mathbb{R})$ to $z \mapsto z + 1$ or to $z \mapsto z - 1$.
@@ -22,9 +22,6 @@ Let $T \neq 1$ in $\operatorname{PSL}(2, \mathbb{R})$ have the trace $\pm \tau$.
 The fixed points are the solutions of $cz^2 + (d - a) z - b = 0$, with $z = \infty$ a solution if $c = 0$. The discriminant is $(d - a)^2 + 4bc = \tau^2 - 4$. So there are two conjugate fixed points, one real or infinite one, or two such.
 
 In the first case let $w = \frac{z - p}{z - \bar{p}}$. Then $T$ becomes an automorphism of $\mathbb{D}$ that fixes $0$, so it is a rotation (@thm:conf-disc-automorphisms). In the second case an element of $\operatorname{PSL}(2, \mathbb{R})$ moves the fixed point to $\infty$. Then $T(z) = \lambda z + b$, and $\lambda = 1$, since $\infty$ is the only fixed point. A map $z \mapsto \mu z$ with $\mu > 0$ makes $b = \pm 1$. In the third case we move the fixed points to $0$ and $\infty$, exchanged by $- 1/z$ if necessary. Then $T(z) = \lambda z$ with $\lambda > 1$, and its matrix has the entries $\sqrt{\lambda}$ and $1/\sqrt{\lambda}$.
-:::
-
-::: lean prop:fuch-trace-types
 :::
 
 For example, $z \mapsto 2z$ is hyperbolic, $z \mapsto z + 1$ is parabolic and $z \mapsto - 1/z$ is elliptic with the fixed point $i$ and $\theta = \pi$. @fig:fuch-types shows how the points move.
@@ -44,7 +41,7 @@ A **Fuchsian group** is a subgroup $\Gamma$ of $\operatorname{PSL}(2, \mathbb{R}
 
 By $C(z) = \frac{z - i}{z + i}$ the same words apply to groups of automorphisms of $\mathbb{D}$.
 
-::: theorem thm:fuch-discrete (Discrete groups act properly discontinuously)
+::: theorem thm:fuch-discrete (Discrete groups act properly discontinuously) {lean="none: Lean proves only that a discrete group acts properly discontinuously; the converse and the statements on stabilizers and discs are missing"}
 Let $\Gamma$ be a subgroup of $\operatorname{PSL}(2, \mathbb{R})$. Then $\Gamma$ is discrete if and only if for each compact $K \subset H$ there are only finitely many $g \in \Gamma$ with $gK \cap K \neq \varnothing$. In this case:
 1. each stabilizer $\Gamma_p$ with $p \in H$ is a finite cyclic group;
 2. each $p \in H$ has arbitrarily small open discs $U$ with $gU = U$ for $g \in \Gamma_p$ and $gU \cap U = \varnothing$ for the other $g \in \Gamma$.
@@ -59,9 +56,6 @@ Let $\Gamma$ satisfy the condition on compact sets. If $\Gamma$ is not discrete,
 
 1. With $K = \{ p \}$ we see that $\Gamma_p$ is finite. In a disc coordinate $w$ at $p$ it is a finite group of rotations $w \mapsto \zeta w$. If it has $m$ elements, the numbers $\zeta$ are the $m$th roots of unity.
 2. Let $K$ be a closed hyperbolic disc round $p$. Only finitely many $g \notin \Gamma_p$ satisfy $gK \cap K \neq \varnothing$. Take a radius $r$ below that of $K$ with $2r < d(p, gp)$ for these $g$. The open disc $U$ with this radius satisfies $gU \cap U = \varnothing$ for all $g \notin \Gamma_p$, and $\Gamma_p$ keeps it.
-:::
-
-::: lean thm:fuch-discrete
 :::
 
 So the elliptic points have no limit point in $H$, and each orbit is a closed set without limit points in $H$. The orbits need not be discrete at infinity. If $\Gamma$ has no elliptic elements, then part 2 says that $\Gamma$ acts by a covering space action (@def:covr-action). Conversely, let $\Gamma$ act on $H$ by a covering space action, and let $V$ be a neighbourhood of $i$ whose images are disjoint. If $\Gamma$ were not discrete, then $g_n i \in V$ for some $g_n \neq 1$. So by @thm:unfm-quotients each hyperbolic Riemann surface is a quotient $H/\Gamma$ by a Fuchsian group without elliptic elements. Section 10.6 shows that each such quotient is a Riemann surface.

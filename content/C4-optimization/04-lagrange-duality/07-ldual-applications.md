@@ -14,6 +14,9 @@ $$ \text{minimize } \tfrac12 \lVert w \rVert^2 \quad \text{subject to} \quad y_k
 in the variables $w \in \mathbb{R}^n$ and $\beta \in \mathbb{R}$. A new point $a$ gets the label $\operatorname{sign}(\langle w, a \rangle + \beta)$.
 :::
 
+::: lean def:ldual-svm
+:::
+
 The problem is a convex quadratic program in $n + 1$ variables with $N$ constraints. The number $N$ of points is often much larger than $n$, and the points enter the dual only through their inner products.
 
 ::: proposition prop:ldual-svm-dual (The dual of the SVM) {lean="none: the computation of the dual and the existence of optimal points need strong duality, which Mathlib does not have"}

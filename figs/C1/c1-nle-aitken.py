@@ -36,9 +36,9 @@ def lg(e):
     return math.log10(max(abs(e), 1e-17))
 
 
-ALT = ("A plot of the error against the number of evaluations of cos, from 0 to 40, on a scale of powers of ten "
-       "from 10^-17 to 1. Fixed point iteration (solid) falls along a straight line to about 10^-7 at 40. The Aitken "
-       "values (dashed) fall faster, to about 10^-13 at 40. Steffensen's method (dotted, with dots) drops to 10^-16 "
+ALT = ("A plot of the error against the number of evaluations of cos, from 0 to 40, on a scale of powers of ten from "
+       "10^-17 to 1. Fixed point iteration (solid) falls along a straight line to about 10^-7 at 40. The Aitken "
+       "values (dashed) fall faster, to about 10^-15 at 40. Steffensen's method (dotted, with dots) drops to 10^-16 "
        "within 8 evaluations.")
 
 

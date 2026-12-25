@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-mutu-maxent.py in Vietnamese.
+'(a)~mean $2.5$': '(a)~trung bình $2.5$'
+'(b)~mean $3.5$': '(b)~trung bình $3.5$'
+'(c)~mean $4.5$': '(c)~trung bình $4.5$'
+alt:
+  p5-mutu-maxent: "Ba hình, mỗi hình có sáu cột cho các mặt từ 1 đến 6. Trung bình 2.5: các cột giảm từ 0.348 xuống 0.054. Trung bình 3.5: mọi cột có độ cao 0.167. Trung bình 4.5: các cột tăng từ 0.054 lên 0.348."

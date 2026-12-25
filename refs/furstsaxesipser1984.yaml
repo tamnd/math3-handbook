@@ -1,0 +1,12 @@
+key: furstsaxesipser1984
+type: article
+authors: [Merrick Furst, James B. Saxe, Michael Sipser]
+title: "Parity, circuits, and the polynomial-time hierarchy"
+venue: Mathematical Systems Theory
+volume: "17"
+number: "1"
+year: 1984
+pages: 13-27
+doi: 10.1007/BF01744431
+open: false
+note: Proves with random restrictions that parity has no circuits of constant depth and polynomial size, and connects such bounds with oracles for the polynomial hierarchy.

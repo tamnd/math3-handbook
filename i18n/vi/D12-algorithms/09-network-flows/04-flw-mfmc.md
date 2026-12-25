@@ -1,7 +1,7 @@
 ---
 title: "Định lý luồng cực đại lát cắt cực tiểu"
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "b142574c"
+source_hash: "bc703f05"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Khi phương pháp Ford-Fulkerson dừng, mạng thặng dư không có đườn
 
 Một luồng cực đại tồn tại với mọi khả năng thông qua thực. Các luồng tạo thành một tập đóng và bị chặn trong không gian $\mathbb{R}^{n^2}$ các hàm trên các cặp, vì các điều kiện của @def:flw-flow là hữu hạn bất đẳng thức và phương trình. Giá trị $|f|$ là một hàm liên tục trên tập này, nên nó đạt giá trị lớn nhất. **Định lý luồng cực đại lát cắt cực tiểu** nói rằng giá trị này là khả năng thông qua nhỏ nhất của một lát cắt.
 
-::: theorem thm:flw-max-flow-min-cut (Luồng cực đại lát cắt cực tiểu)
+::: theorem thm:flw-max-flow-min-cut (Luồng cực đại lát cắt cực tiểu) {lean="none: thư viện này chỉ có một số phép suy ra, chưa có việc luồng cực đại có một lát cắt cùng giá trị"}
 Với một luồng $f$ trong một mạng $N$, ba điều kiện sau là tương đương.
 
 1. $f$ là một luồng cực đại.
@@ -32,9 +32,6 @@ Cả hai số hạng trong tổng đều ít nhất là 0, nên cả hai bằng 
 3 kéo theo 1. Đây là @prop:flw-weak-duality.
 
 Với khẳng định cuối, lấy một luồng cực đại $f$. Theo 1 và 3, một lát cắt nào đó có khả năng thông qua $|f|$, và theo @prop:flw-weak-duality, không lát cắt nào có khả năng thông qua nhỏ hơn.
-:::
-
-::: lean thm:flw-max-flow-min-cut
 :::
 
 Chứng minh của “2 kéo theo 3” là một thuật toán. Khi một luồng không còn đường tăng nào, một phép tìm kiếm trong $N_f$ cho một lát cắt cực tiểu.

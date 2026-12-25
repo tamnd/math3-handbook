@@ -1,0 +1,13 @@
+key: adamczewskibugeaud2007
+type: article
+authors: [Boris Adamczewski, Yann Bugeaud]
+last_names: [Adamczewski, Bugeaud]
+title: On the complexity of algebraic numbers I. Expansions in integer bases
+journal: Annals of Mathematics
+volume: 165
+number: 2
+year: 2007
+pages: 547-565
+doi: 10.4007/annals.2007.165.547
+open: false
+note: Adamczewski and Bugeaud use the p-adic subspace theorem to show that the number of blocks of length n in the expansion of an irrational algebraic number to an integer base grows faster than any multiple of n.

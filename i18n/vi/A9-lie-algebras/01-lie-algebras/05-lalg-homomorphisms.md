@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu"
 source: content/A9-lie-algebras/01-lie-algebras/05-lalg-homomorphisms.md
-source_hash: "d814ad98"
+source_hash: "44f04577"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Với hai đại số Lie $L$ và $M$, tích $L \times M$ là không gian các c
 
 ## Các định lý đẳng cấu
 
-::: theorem thm:lalg-isomorphism (Các định lý đẳng cấu)
+::: theorem thm:lalg-isomorphism (Các định lý đẳng cấu) {lean="none: thư viện này chỉ có phần đầu trong bốn phần, chưa có ba phần còn lại"}
 Cho $L$ là một đại số Lie.
 
 1. Nếu $\varphi : L \to L'$ là một đồng cấu, thì $x + \ker \varphi \mapsto \varphi(x)$ là một đẳng cấu $L / \ker \varphi \cong \operatorname{im} \varphi$.
@@ -40,9 +40,6 @@ Với phần 2, $x + I \mapsto x + J$ là một đồng cấu xác định tốt
 Với phần 3, lấy $a, b \in I$ và $x, y \in K$. Khi đó $[a + x, b + y] = ([a, b] + [a, y] + [x, b]) + [x, y]$, trong đó ba số hạng đầu nằm trong $I$ và số hạng cuối nằm trong $K$. Vậy $I + K$ là một đại số Lie con. Đồng cấu $K \to (I + K)/I$, $x \mapsto x + I$, là toàn ánh với hạt nhân $I \cap K$, và phần 1 hoàn tất chứng minh.
 
 Với phần 4, cho $q : L \to L/I$ là ánh xạ thương. Theo @thm:quo-correspondence, $J \mapsto q(J) = J/I$ và $S \mapsto q^{-1}(S)$ là hai song ánh ngược nhau giữa các không gian con của $L$ chứa $I$ và các không gian con của $L/I$, và chúng giữ quan hệ bao hàm. Vì $q([x, y]) = [q(x), q(y)]$ và $q$ là toàn ánh, chúng đưa iđêan đến iđêan.
-:::
-
-::: lean thm:lalg-isomorphism
 :::
 
 ::: example ex:lalg-gl-mod-sl

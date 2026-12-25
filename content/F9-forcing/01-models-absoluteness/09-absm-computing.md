@@ -85,7 +85,7 @@ The program evaluates the axioms that are single sentences. Separation and repla
 ::: proposition prop:absm-finite-models (The axioms in a finite transitive set)
 Let $M$ be a nonempty finite transitive set.
 
-1. For each $x \in M$ there is a formula $\delta_x(v)$ without parameters such that $x$ is the only element of $M$ with $\delta_x^M(x)$.
+1. For each $x \in M$ there is a formula $\delta_x(v)$ without parameters such that $x$ is the only element $v$ of $M$ with $\delta_x^M(v)$.
 2. Separation is true in $M$ if and only if each subset of each element of $M$ is in $M$.
 3. Pairing, power set and infinity are false in $M$. Replacement is true in $M$ only for $M = \{0\}$.
 :::

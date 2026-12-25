@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa, hàm mũ và tính ổn định
 source: content/A2-advanced-linear-algebra/06-jordan-form/07-jor-functions.md
-source_hash: "1d4c2b5d"
+source_hash: "c467862d"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,11 +98,8 @@ Viết $A = S J S^{-1}$. Khi đó $e^A = S e^J S^{-1}$, nên $\det e^A = \det e^
 
 Một ma trận thực có trị riêng không thực thì không có dạng Jordan thực theo nghĩa của @def:jor-form, vì dạng của nó có các phần tử không thực. A1 đã giải quyết điều này cho các ma trận cỡ $2 \times 2$ bằng khối quay-co giãn $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ (@prop:eig-real-form). Cùng ý tưởng đó áp dụng được cho mọi khối.
 
-::: definition def:jor-real-form (Khối Jordan thực, dạng Jordan thực)
+::: definition def:jor-real-form (Khối Jordan thực, dạng Jordan thực) {lean="none: thư viện này chỉ có khối Jordan thực, chưa có dạng Jordan thực"}
 Cho $a, b$ thực với $b \neq 0$, đặt $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$, và cho $k \geq 1$. **Khối Jordan thực** $C_k(a, b)$ là ma trận cỡ $2k \times 2k$ có $k$ bản sao của $C$ trên đường chéo khối, $I_2$ ở mỗi vị trí khối $(i, i+1)$, và $0$ ở mọi chỗ khác. Một **dạng Jordan thực** là một ma trận chéo khối có các khối là các khối Jordan $J_k(\lambda)$ với $\lambda$ thực và các khối Jordan thực $C_k(a, b)$.
-:::
-
-::: lean def:jor-real-form
 :::
 
 ::: theorem thm:jor-real (Dạng Jordan thực) {lean="none: Mathlib không có dạng Jordan thực"}

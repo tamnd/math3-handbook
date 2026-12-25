@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/09-interior-point/exercises.md
-source_hash: "7adbe695"
+source_hash: "07cdcb73"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,4 +90,7 @@ theorem ipm_neg_log_strictConvex :
     StrictConvexOn ℝ (Set.Ioi 0) (fun x : ℝ => -Real.log x) := by
   sorry
 ```
+:::
+
+::: lean exr:ipm-lean-neg-log
 :::

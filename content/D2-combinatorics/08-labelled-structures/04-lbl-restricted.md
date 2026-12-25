@@ -64,7 +64,7 @@ For $n = 4$, @eq:lbl-odd-cycles gives $a_4 = 9$: the identity and the 8 permutat
 
 The second variable of @eq:lbl-exp-bivariate counts the parts. For permutations the parts are the cycles, and for set partitions they are the blocks. So the Stirling numbers of D1 are the coefficients of two bivariate series.
 
-::: theorem thm:lbl-stirling-bgf (The Stirling series)
+::: theorem thm:lbl-stirling-bgf (The Stirling series) {lean="none: this library has only the rising factorial formula, not the two series"}
 Let $c(n, k)$ and $S(n, k)$ be the [[stirling-first-kind|Stirling numbers]] of the first and the second kind. Then
 $$ \sum_{n, k \ge 0} c(n, k) \, u^k \frac{x^n}{n!} = \exp \Bigl( u \log \frac{1}{1 - x} \Bigr) , \qquad \sum_{n, k \ge 0} S(n, k) \, u^k \frac{x^n}{n!} = \exp \bigl( u (\exp x - 1) \bigr) . $$ {#eq:lbl-stirling-bgf}
 Moreover the coefficient of $x^n/n!$ in the first series is the rising factorial $u^{\overline{n}} = u (u + 1) \cdots (u + n - 1)$.
@@ -72,9 +72,6 @@ Moreover the coefficient of $x^n/n!$ in the first series is the rising factorial
 
 ::: proof
 The two series are part 4 of @thm:lbl-exponential-formula for the cycles of the permutations and for the blocks of the set partitions. Let $F$ be the first series, and $f_n(u)$ the coefficient of $x^n/n!$. By part 2 of @lem:smb-exp-log, $F' = \frac{u}{1 - x} F$, so $(1 - x) F' = u F$. The coefficients of $x^n/n!$ give $f_{n+1} - n f_n = u f_n$, so $f_{n+1} = (u + n) f_n$ with $f_0 = 1$, and $f_n = u^{\overline{n}}$.
-:::
-
-::: lean thm:lbl-stirling-bgf
 :::
 
 The last claim is @eq:ptn-rising of D1, and the coefficient of $u^k$ in the second series is the series @eq:gf-stirling-egf of D1. The bivariate series also gives means. The mean number of cycles of a permutation of $[n]$ is the derivative of $u^{\overline{n}}$ in $u$ at $u = 1$, divided by $n!$, as in @thm:smb-mean-variance. This is the harmonic number $1 + \frac12 + \dots + \frac1n$, as @exr:lbl-mean-cycles asks you to show.

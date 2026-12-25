@@ -4618,3 +4618,577 @@
     vi: []
   home: P5/02-divergence-information/09-mutu-max-entropy
   prerequisites: [divergence-finite-laws]
+# P5 Information Theory, Chapter 3
+- id: entropy-submodularity
+  term:
+    en: submodularity of entropy
+    vi: tính dưới môđun của entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/02-shea-submodular
+  prerequisites: [conditional-entropy-variable, entropy-chain-rule]
+- id: han-inequality
+  term:
+    en: Han's inequality
+    vi: bất đẳng thức Han
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/03-shea-han
+  prerequisites: [entropy-submodularity]
+- id: shearer-inequality
+  term:
+    en: Shearer's inequality
+    vi: bất đẳng thức Shearer
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/04-shea-shearer
+  prerequisites: [entropy-chain-rule, conditional-entropy-variable]
+- id: fractional-edge-cover
+  term:
+    en: fractional edge cover
+    vi: phủ cạnh phân số
+  forms:
+    en: [fractional edge covers]
+    vi: []
+  home: P5/03-entropy-inequalities/05-shea-triangles
+  prerequisites: [simple-graph]
+- id: kahn-independent-sets-bound
+  term:
+    en: Kahn's bound for independent sets
+    vi: cận Kahn cho tập độc lập
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/06-shea-kahn
+  prerequisites: [shearer-inequality, independent-set, bipartite-graph, regular-graph]
+- id: bregman-theorem
+  term:
+    en: Brègman's theorem
+    vi: định lý Brègman
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/07-shea-bregman
+  prerequisites: [entropy-chain-rule, perfect-matching]
+- id: entropic-ruzsa-distance
+  term:
+    en: entropic Ruzsa distance
+    vi: khoảng cách Ruzsa theo entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/08-shea-sums
+  prerequisites: [shannon-entropy, abelian-group]
+- id: non-shannon-inequality
+  term:
+    en: non-Shannon inequality
+    vi: bất đẳng thức không thuộc kiểu Shannon
+  forms:
+    en: [non-Shannon inequalities]
+    vi: []
+  home: P5/03-entropy-inequalities/09-shea-beyond
+  prerequisites: [entropy-submodularity, conditional-mutual-information]
+- id: asymptotic-equipartition-property
+  term:
+    en: asymptotic equipartition property
+    vi: tính chất phân hoạch đều tiệm cận
+  forms:
+    en: [equipartition property]
+    vi: []
+  home: P5/04-equipartition/02-aepr-theorem
+  prerequisites: [shannon-entropy]
+- id: varentropy
+  term:
+    en: varentropy
+    vi: phương sai thông tin
+  forms:
+    en: []
+    vi: []
+  home: P5/04-equipartition/02-aepr-theorem
+  prerequisites: [shannon-entropy, variance]
+- id: typical-set
+  term:
+    en: typical set
+    vi: tập điển hình
+  forms:
+    en: [typical sets]
+    vi: []
+  home: P5/04-equipartition/03-aepr-typical
+  prerequisites: [shannon-entropy]
+- id: type-class-word
+  term:
+    en: type class of a word
+    vi: lớp kiểu của một từ
+  forms:
+    en: [type class, type classes]
+    vi: [lớp kiểu]
+  home: P5/04-equipartition/05-aepr-types
+  prerequisites: [probability-mass-function]
+- id: entropy-rate
+  term:
+    en: entropy rate
+    vi: tốc độ entropy
+  forms:
+    en: [entropy rates]
+    vi: []
+  home: P5/04-equipartition/06-aepr-rate
+  prerequisites: [shannon-entropy]
+- id: ergodic-source
+  term:
+    en: ergodic source
+    vi: nguồn ergodic
+  forms:
+    en: [ergodic sources]
+    vi: []
+  home: P5/04-equipartition/08-aepr-ergodic
+  prerequisites: [entropy-rate]
+
+# P6 Stochastic Calculus, Chapter 1
+- id: finite-variation-process
+  term:
+    en: process of finite variation
+    vi: quá trình có biến phân hữu hạn
+  forms:
+    en: [processes of finite variation]
+    vi: []
+  home: P6/01-quadratic-variation/02-qvs-finite-variation
+  prerequisites: [bounded-variation, adapted-process]
+- id: progressive-process
+  term:
+    en: progressive process
+    vi: quá trình đo được lũy tiến
+  forms:
+    en: [progressive processes]
+    vi: []
+  home: P6/01-quadratic-variation/02-qvs-finite-variation
+  prerequisites: [adapted-process, filtration]
+- id: local-martingale
+  term:
+    en: local martingale
+    vi: martingale địa phương
+  forms:
+    en: [local martingales]
+    vi: []
+  home: P6/01-quadratic-variation/03-qvs-local-martingales
+  prerequisites: [martingale, stopped-process]
+- id: localizing-sequence
+  term:
+    en: localizing sequence
+    vi: dãy địa phương hóa
+  forms:
+    en: [localizing sequences]
+    vi: []
+  home: P6/01-quadratic-variation/03-qvs-local-martingales
+  prerequisites: [stopping-time, stopped-process]
+- id: strict-local-martingale
+  term:
+    en: strict local martingale
+    vi: martingale địa phương ngặt
+  forms:
+    en: [strict local martingales]
+    vi: []
+  home: P6/01-quadratic-variation/03-qvs-local-martingales
+  prerequisites: [local-martingale]
+- id: quadratic-variation-process
+  term:
+    en: quadratic variation process
+    vi: quá trình biến phân bậc hai
+  forms:
+    en: [quadratic variation processes]
+    vi: []
+  home: P6/01-quadratic-variation/04-qvs-bracket
+  prerequisites: [local-martingale, quadratic-variation]
+- id: quadratic-covariation
+  term:
+    en: quadratic covariation
+    vi: biến phân bậc hai chéo
+  forms:
+    en: []
+    vi: []
+  home: P6/01-quadratic-variation/05-qvs-covariation
+  prerequisites: [quadratic-variation-process]
+- id: kunita-watanabe-inequality
+  term:
+    en: Kunita-Watanabe inequality
+    vi: bất đẳng thức Kunita-Watanabe
+  forms:
+    en: []
+    vi: []
+  home: P6/01-quadratic-variation/05-qvs-covariation
+  prerequisites: [quadratic-covariation]
+- id: square-integrable-martingale-space
+  term:
+    en: space of martingales bounded in L²
+    vi: không gian các martingale bị chặn trong L²
+  forms:
+    en: []
+    vi: []
+  home: P6/01-quadratic-variation/06-qvs-h2
+  prerequisites: [martingale, hilbert-space, quadratic-variation-process]
+- id: continuous-semimartingale
+  term:
+    en: continuous semimartingale
+    vi: semimartingale liên tục
+  forms:
+    en: [continuous semimartingales]
+    vi: []
+  home: P6/01-quadratic-variation/07-qvs-semimartingales
+  prerequisites: [local-martingale, finite-variation-process]
+- id: elementary-process
+  term:
+    en: elementary process
+    vi: quá trình sơ cấp
+  forms:
+    en: [elementary processes]
+    vi: []
+  home: P6/02-ito-integral/02-itoi-elementary
+  prerequisites: [continuous-time-martingale]
+- id: ito-integral
+  term:
+    en: Itô integral
+    vi: tích phân Itô
+  forms:
+    en: [Itô integrals]
+    vi: []
+  home: P6/02-ito-integral/03-itoi-l2
+  prerequisites: [elementary-process, hilbert-space, brownian-motion]
+- id: ito-isometry
+  term:
+    en: Itô isometry
+    vi: phép đẳng cự Itô
+  home: P6/02-ito-integral/03-itoi-l2
+  prerequisites: [ito-integral]
+- id: wiener-integral
+  term:
+    en: Wiener integral
+    vi: tích phân Wiener
+  forms:
+    en: [Wiener integrals]
+    vi: []
+  home: P6/02-ito-integral/06-itoi-wiener
+  prerequisites: [ito-integral, gaussian-process]
+- id: stratonovich-integral
+  term:
+    en: Stratonovich integral
+    vi: tích phân Stratonovich
+  forms:
+    en: [Stratonovich integrals]
+    vi: []
+  home: P6/02-ito-integral/07-itoi-stratonovich
+  prerequisites: [ito-integral, riemann-stieltjes-integral]
+- id: wong-zakai-theorem
+  term:
+    en: Wong-Zakai theorem
+    vi: định lý Wong-Zakai
+  home: P6/02-ito-integral/07-itoi-stratonovich
+  prerequisites: [stratonovich-integral]
+
+# P6 Stochastic Calculus, Chapter 3
+- id: ito-product-rule
+  term:
+    en: Itô product rule
+    vi: quy tắc tích Itô
+  home: P6/03-ito-formula/02-itof-product
+  prerequisites: [ito-integral, quadratic-covariation, continuous-semimartingale]
+- id: ito-formula
+  term:
+    en: Itô's formula
+    vi: công thức Itô
+  forms:
+    en: [Itô formula]
+    vi: []
+  home: P6/03-ito-formula/03-itof-formula
+  prerequisites: [ito-product-rule, chain-rule]
+- id: stochastic-exponential
+  term:
+    en: stochastic exponential
+    vi: hàm mũ ngẫu nhiên
+  forms:
+    en: [stochastic exponentials]
+    vi: []
+  home: P6/03-ito-formula/05-itof-exponential
+  prerequisites: [ito-formula, exponential-function, continuous-time-martingale]
+- id: bessel-process
+  term:
+    en: Bessel process
+    vi: quá trình Bessel
+  forms:
+    en: [Bessel processes]
+    vi: []
+  home: P6/03-ito-formula/06-itof-bessel
+  prerequisites: [ito-formula, brownian-motion, harmonic-function]
+- id: squared-bessel-process
+  term:
+    en: squared Bessel process
+    vi: quá trình Bessel bình phương
+  forms:
+    en: [squared Bessel processes]
+    vi: []
+  home: P6/03-ito-formula/06-itof-bessel
+  prerequisites: [bessel-process]
+# P7 Mathematical Statistics, Chapter 1
+- id: dominated-model
+  term:
+    en: dominated model
+    vi: mô hình bị trội
+  forms:
+    en: [dominated models]
+    vi: []
+  home: P7/01-models-sufficiency/02-smod-models
+  prerequisites: [statistical-model, absolutely-continuous-measure]
+- id: halmos-savage-lemma
+  term:
+    en: Halmos-Savage lemma
+    vi: bổ đề Halmos-Savage
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/02-smod-models
+  prerequisites: [dominated-model]
+- id: minimal-sufficient-statistic
+  term:
+    en: minimal sufficient statistic
+    vi: thống kê đủ cực tiểu
+  forms:
+    en: [minimal sufficient statistics, minimal sufficient]
+    vi: []
+  home: P7/01-models-sufficiency/04-smod-minimal
+  prerequisites: [sufficient-statistic, halmos-savage-lemma]
+- id: natural-parameter-space
+  term:
+    en: natural parameter space
+    vi: không gian tham số tự nhiên
+  forms:
+    en: [natural parameter spaces]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [exponential-family]
+- id: full-rank-exponential-family
+  term:
+    en: exponential family of full rank
+    vi: họ mũ đủ hạng
+  forms:
+    en: [exponential families of full rank]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [exponential-family, natural-parameter-space]
+- id: curved-exponential-family
+  term:
+    en: curved exponential family
+    vi: họ mũ cong
+  forms:
+    en: [curved exponential families]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [exponential-family, natural-parameter-space]
+- id: mean-map
+  term:
+    en: mean map
+    vi: ánh xạ trung bình
+  forms:
+    en: [mean maps]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [full-rank-exponential-family]
+- id: boundedly-complete-statistic
+  term:
+    en: boundedly complete statistic
+    vi: thống kê đầy đủ bị chặn
+  forms:
+    en: [boundedly complete statistics, boundedly complete]
+    vi: []
+  home: P7/01-models-sufficiency/06-smod-completeness
+  prerequisites: [complete-statistic]
+- id: bahadur-theorem
+  term:
+    en: Bahadur's theorem
+    vi: định lý Bahadur
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/06-smod-completeness
+  prerequisites: [boundedly-complete-statistic, minimal-sufficient-statistic]
+- id: ancillary-statistic
+  term:
+    en: ancillary statistic
+    vi: thống kê phụ trợ
+  forms:
+    en: [ancillary statistics, ancillary]
+    vi: []
+  home: P7/01-models-sufficiency/07-smod-basu
+  prerequisites: [statistical-model]
+- id: basu-theorem
+  term:
+    en: Basu's theorem
+    vi: định lý Basu
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/07-smod-basu
+  prerequisites: [ancillary-statistic, boundedly-complete-statistic]
+- id: pitman-koopman-darmois-theorem
+  term:
+    en: Pitman-Koopman-Darmois theorem
+    vi: định lý Pitman-Koopman-Darmois
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/10-smod-link
+  prerequisites: [exponential-family, sufficient-statistic]
+# P7 Mathematical Statistics, Chapter 2
+- id: decision-problem-statistical
+  term:
+    en: statistical decision problem
+    vi: bài toán quyết định thống kê
+  forms:
+    en: [statistical decision problems]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [statistical-model, loss-function]
+- id: decision-rule
+  term:
+    en: decision rule
+    vi: quy tắc quyết định
+  forms:
+    en: [decision rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-problem-statistical, estimator]
+- id: randomized-decision-rule
+  term:
+    en: randomized decision rule
+    vi: quy tắc quyết định ngẫu nhiên hóa
+  forms:
+    en: [randomized decision rules, randomized rule, randomized rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-rule, probability-kernel, randomized-test]
+- id: risk-function
+  term:
+    en: risk function
+    vi: hàm rủi ro
+  forms:
+    en: [risk functions]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-rule, mean-squared-error]
+- id: admissible-rule
+  term:
+    en: admissible rule
+    vi: quy tắc chấp nhận được
+  forms:
+    en: [admissible rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [risk-function]
+- id: bayes-rule
+  term:
+    en: Bayes rule
+    vi: quy tắc Bayes
+  forms:
+    en: [Bayes rules]
+    vi: []
+  home: P7/02-decision-theory/03-dcsn-bayes
+  prerequisites: [decision-rule, bayes-risk, posterior-distribution, bayes-estimator]
+- id: generalized-bayes-rule
+  term:
+    en: generalized Bayes rule
+    vi: quy tắc Bayes suy rộng
+  forms:
+    en: [generalized Bayes rules]
+    vi: []
+  home: P7/02-decision-theory/03-dcsn-bayes
+  prerequisites: [bayes-rule]
+- id: minimax-rule
+  term:
+    en: minimax rule
+    vi: quy tắc minimax
+  forms:
+    en: [minimax rules]
+    vi: []
+  home: P7/02-decision-theory/04-dcsn-minimax
+  prerequisites: [risk-function]
+- id: least-favorable-prior
+  term:
+    en: least favorable prior
+    vi: tiên nghiệm bất lợi nhất
+  forms:
+    en: [least favorable priors]
+    vi: []
+  home: P7/02-decision-theory/04-dcsn-minimax
+  prerequisites: [bayes-risk, minimax-rule]
+- id: blyth-method
+  term:
+    en: "Blyth's method"
+    vi: phương pháp Blyth
+  forms:
+    en: []
+    vi: []
+  home: P7/02-decision-theory/05-dcsn-admissibility
+  prerequisites: [admissible-rule, bayes-risk]
+- id: stein-identity
+  term:
+    en: "Stein's identity"
+    vi: đồng nhất thức Stein
+  forms:
+    en: []
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [absolutely-continuous-function]
+- id: james-stein-estimator
+  term:
+    en: James-Stein estimator
+    vi: ước lượng James-Stein
+  forms:
+    en: [James-Stein estimators, James-Stein rule]
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [stein-identity, admissible-rule]
+- id: shrinkage-estimator
+  term:
+    en: shrinkage estimator
+    vi: ước lượng co
+  forms:
+    en: [shrinkage estimators, shrinkage rule, shrinkage rules]
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [estimator, risk-function]
+- id: risk-set
+  term:
+    en: risk set
+    vi: tập rủi ro
+  forms:
+    en: [risk sets]
+    vi: []
+  home: P7/02-decision-theory/07-dcsn-finite
+  prerequisites: [risk-function, randomized-decision-rule]
+- id: complete-class
+  term:
+    en: complete class
+    vi: lớp đầy đủ
+  forms:
+    en: [complete classes]
+    vi: []
+  home: P7/02-decision-theory/07-dcsn-finite
+  prerequisites: [admissible-rule]
+- id: equivariant-estimator
+  term:
+    en: equivariant estimator
+    vi: ước lượng đẳng biến
+  forms:
+    en: [equivariant estimators]
+    vi: []
+  home: P7/02-decision-theory/08-dcsn-equivariance
+  prerequisites: [estimator, risk-function]
+- id: pitman-estimator
+  term:
+    en: Pitman estimator
+    vi: ước lượng Pitman
+  forms:
+    en: [Pitman estimators]
+    vi: []
+  home: P7/02-decision-theory/08-dcsn-equivariance
+  prerequisites: [equivariant-estimator, generalized-bayes-rule]

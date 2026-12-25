@@ -103,6 +103,9 @@ theorem convex_triangle :
 ```
 :::
 
+::: lean exr:cvxs-lean-inter
+:::
+
 ## Talk about it
 
 - A friend says: "A set is convex when it has no holes." Find a set with no holes that is not convex. Then find a convex set in the plane that you would describe as having no corners. Which part of the definition does each example test?

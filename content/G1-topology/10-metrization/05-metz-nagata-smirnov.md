@@ -52,7 +52,7 @@ A space is *locally metrizable* when each point has an open neighbourhood that i
 ::: lean def:metz-locally-metrizable
 :::
 
-::: theorem thm:metz-smirnov (Smirnov's metrization theorem)
+::: theorem thm:metz-smirnov (Smirnov's metrization theorem) {lean="none: this library has only one direction, that a metrizable space has these properties, not the converse"}
 A paracompact Hausdorff space is metrizable exactly when it is locally metrizable.
 :::
 
@@ -60,9 +60,6 @@ A paracompact Hausdorff space is metrizable exactly when it is locally metrizabl
 A metrizable space is locally metrizable. For the converse, let $X$ be paracompact Hausdorff and locally metrizable. The metrizable open sets cover $X$. Let $\mathcal{C}$ be a locally finite open refinement; each $C \in \mathcal{C}$ lies in a metrizable open set, so it is metrizable, with a metric $d_C$. For $m \ge 1$ let $\mathcal{A}_m$ be the cover of $X$ by all the balls $B_C(y, 1/m)$ with $C \in \mathcal{C}$ and $y \in C$. These balls are open in $C$, so they are open in $X$. Let $\mathcal{D}_m$ be a locally finite open refinement of $\mathcal{A}_m$, and $\mathcal{D}$ the union of the families $\mathcal{D}_m$. Then $\mathcal{D}$ is σ-locally finite.
 
 It is a basis. Let $W$ be open and $x \in W$. Only finitely many sets $C_1, \dots, C_k$ of $\mathcal{C}$ contain $x$. For each $l$, the set $W \cap C_l$ is open in $C_l$, so there is $\varepsilon_l > 0$ with $B_{C_l}(x, \varepsilon_l) \subseteq W$. Choose $m$ with $2/m < \varepsilon_l$ for all $l$. Some $D \in \mathcal{D}_m$ contains $x$, and $D \subseteq B_C(y, 1/m)$ for some $C$ and $y$. Then $x \in C$, so $C = C_l$ for some $l$, and $D \subseteq B_{C_l}(x, 2/m) \subseteq W$. By @thm:metz-paracompact-normal the space $X$ is normal, so regular, and @thm:metz-nagata-smirnov shows that it is metrizable.
-:::
-
-::: lean thm:metz-smirnov
 :::
 
 @fig:metz-theorems collects the four metrization theorems of this chapter.

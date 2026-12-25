@@ -560,7 +560,7 @@ volumes:
     budget: 450
     prerequisites: [A5, A6]
     msc: ["13A", "13B", "13C", "13E", "13H", "13P"]
-    status: writing
+    status: released
   - code: A8
     title: Representations of Finite Groups
     slug: representations-of-finite-groups
@@ -580,7 +580,7 @@ volumes:
     budget: 450
     prerequisites: [A6]
     msc: ["17B"]
-    status: writing
+    status: released
   - code: A10
     title: Homological Algebra
     slug: homological-algebra
@@ -589,7 +589,7 @@ volumes:
     budget: 450
     prerequisites: [A6, F6]
     msc: ["18G", "20J", "13D", "18E"]
-    status: writing
+    status: released
   - code: A11
     title: Algebraic Groups
     slug: algebraic-groups
@@ -866,7 +866,7 @@ volumes:
     budget: 450
     prerequisites: [N6, A2]
     msc: ["46A", "46B", "46C", "47A"]
-    status: writing
+    status: released
   - code: N8
     title: Fourier Analysis
     slug: fourier-analysis
@@ -876,7 +876,7 @@ volumes:
     budget: 400
     prerequisites: [N5, N7]
     msc: ["42A", "42B", "43A"]
-    status: writing
+    status: released
   - code: N9
     title: Partial Differential Equations
     slug: partial-differential-equations
@@ -886,7 +886,7 @@ volumes:
     budget: 450
     prerequisites: [N4, N8]
     msc: ["35A", "35J", "35K", "35L", "35F"]
-    status: writing
+    status: released
   - code: N10
     title: Dynamical Systems
     slug: dynamical-systems
@@ -905,7 +905,7 @@ volumes:
     budget: 500
     prerequisites: [N9]
     msc: ["35J", "35B", "46E"]
-    status: writing
+    status: released
   - code: N12
     title: Spectral Theory
     slug: spectral-theory
@@ -914,7 +914,7 @@ volumes:
     budget: 413
     prerequisites: [N8]
     msc: ["47A", "47B", "81Q", "35P"]
-    status: writing
+    status: released
   - code: N13
     title: Harmonic Analysis
     slug: harmonic-analysis
@@ -923,7 +923,7 @@ volumes:
     budget: 475
     prerequisites: [N8]
     msc: ["42B", "42A"]
-    status: writing
+    status: released
   - code: N14
     title: Operator Algebras
     slug: operator-algebras
@@ -950,7 +950,7 @@ volumes:
     budget: 400
     prerequisites: [N10, N7, P3]
     msc: ["37A", "28D"]
-    status: writing
+    status: released
   - code: N17
     title: Calculus of Variations
     slug: calculus-of-variations
@@ -1334,7 +1334,7 @@ volumes:
     budget: 400
     prerequisites: [N5, G4, G5]
     msc: ["30F", "14H"]
-    status: writing
+    status: released
   - code: G7
     title: Algebraic Varieties
     slug: algebraic-varieties
@@ -1344,7 +1344,7 @@ volumes:
     budget: 467
     prerequisites: [A7, G1]
     msc: ["14A", "14H", "14N"]
-    status: writing
+    status: released
   - code: G8
     title: Riemannian Geometry
     slug: riemannian-geometry
@@ -1353,7 +1353,7 @@ volumes:
     budget: 450
     prerequisites: [G3, G4, G5]
     msc: ["53C"]
-    status: writing
+    status: released
   - code: G9
     title: Differential Topology
     slug: differential-topology
@@ -1362,7 +1362,7 @@ volumes:
     budget: 507
     prerequisites: [G4, G5]
     msc: ["57R", "58E"]
-    status: writing
+    status: released
   - code: G10
     title: Homotopy Theory
     slug: homotopy-theory
@@ -1389,7 +1389,7 @@ volumes:
     budget: 450
     prerequisites: [G4, G5, A9, N7]
     msc: ["22E", "22C", "17B"]
-    status: writing
+    status: released
   - code: G13
     title: Schemes
     slug: schemes
@@ -1398,7 +1398,7 @@ volumes:
     budget: 502
     prerequisites: [G7, F6]
     msc: ["14A"]
-    status: writing
+    status: released
   - code: G14
     title: Cohomology of Schemes
     slug: cohomology-of-schemes
@@ -1425,7 +1425,7 @@ volumes:
     budget: 450
     prerequisites: [G5, C8]
     msc: ["53D", "37J"]
-    status: planned
+    status: writing
   - code: G17
     title: Geometric Group Theory
     slug: geometric-group-theory
@@ -1434,7 +1434,7 @@ volumes:
     budget: 400
     prerequisites: [G3, G5, N7]
     msc: ["20F", "57M"]
-    status: writing
+    status: released
   - code: G18
     title: Low-Dimensional Topology
     slug: low-dimensional-topology
@@ -1698,7 +1698,7 @@ volumes:
     budget: 450
     prerequisites: [T1, A7, N5]
     msc: ["11R"]
-    status: writing
+    status: released
   - code: T3
     title: Analytic Number Theory
     slug: analytic-number-theory
@@ -1707,7 +1707,7 @@ volumes:
     budget: 450
     prerequisites: [T1, N5]
     msc: ["11M", "11N"]
-    status: writing
+    status: released
   - code: T4
     title: Elliptic Curves
     slug: elliptic-curves
@@ -1726,7 +1726,7 @@ volumes:
     budget: 510
     prerequisites: [T2, G1]
     msc: ["11S", "12J"]
-    status: writing
+    status: released
   - code: T6
     title: Class Field Theory
     slug: class-field-theory
@@ -1753,7 +1753,7 @@ volumes:
     budget: 390
     prerequisites: [T2, N6]
     msc: ["11J"]
-    status: planned
+    status: writing
   - code: T9
     title: Sieve Methods
     slug: sieve-methods
@@ -1919,7 +1919,7 @@ volumes:
     budget: 400
     prerequisites: [D3, P3]
     msc: ["05D", "05C", "60C"]
-    status: writing
+    status: released
   - code: D5
     title: Coding Theory
     slug: coding-theory
@@ -1929,7 +1929,7 @@ volumes:
     budget: 350
     prerequisites: [D2, A5]
     msc: ["94B", "05B"]
-    status: writing
+    status: released
   - code: D6
     title: Algebraic Combinatorics
     slug: algebraic-combinatorics
@@ -1947,7 +1947,7 @@ volumes:
     budget: 518
     prerequisites: [D4]
     msc: ["05D", "05C"]
-    status: writing
+    status: released
   - code: D8
     title: Additive Combinatorics
     slug: additive-combinatorics
@@ -2160,7 +2160,7 @@ volumes:
     budget: 455
     prerequisites: [P3]
     msc: ["60J", "60G", "60K"]
-    status: writing
+    status: released
   - code: P5
     title: Information Theory
     slug: information-theory
@@ -2196,7 +2196,7 @@ volumes:
     budget: 400
     prerequisites: [P3, N7]
     msc: ["60E", "60B", "60G"]
-    status: writing
+    status: released
   - code: P9
     title: Random Matrices
     slug: random-matrices
@@ -2345,7 +2345,7 @@ volumes:
     budget: 350
     prerequisites: [N8, C3, P1, C4]
     msc: ["94A", "42C", "65T"]
-    status: writing
+    status: released
   - code: C7
     title: Combinatorial Optimization
     slug: combinatorial-optimization
@@ -2364,7 +2364,7 @@ volumes:
     budget: 400
     prerequisites: [N4, G4]
     msc: ["70H", "70E", "70F", "37J"]
-    status: writing
+    status: released
   - code: C9
     title: Cryptography
     slug: cryptography

@@ -1,7 +1,7 @@
 ---
 title: "Tính các trường hợp nhỏ"
 source: content/D7-extremal-combinatorics/02-erdos-stone-simonovits/09-esst-computing.md
-source_hash: "25147847"
+source_hash: "b2b3f72c"
 translator: agent
 reviewed_by: ""
 ---
