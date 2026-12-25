@@ -9,7 +9,7 @@ Let $2^{\aleph_0} = \aleph_4$. Which of the cardinals $\aleph_3$, $\aleph_4$, $\
 :::
 
 ::: exercise exr:east-omega-one {level=1}
-Show that $2^{\aleph_0} = \aleph_{\omega_1}$ breaks none of the two laws. Is there a smaller singular cardinal that $2^{\aleph_0}$ can be? Which value has $2^{\aleph_1}$ at least?
+Show that $2^{\aleph_0} = \aleph_{\omega_1}$ breaks none of the two laws. Is there a smaller singular cardinal that $2^{\aleph_0}$ can be? What is the least value that the two laws allow for $2^{\aleph_1}$?
 :::
 
 ::: exercise exr:east-cube {level=1}
@@ -80,7 +80,7 @@ Count the lists of four indices from 1 to 6 that satisfy the two laws at $\aleph
 ::: exercise exr:east-inaccessible {level=3}
 Let GCH be true in $M$, and let $\theta$ be the first inaccessible cardinal of $M$.
 
-1. Find an extension with the same cardinals in which $\theta$ is the first inaccessible cardinal and the least cardinal with $2^\theta \ne \theta^+$.
+1. Find an extension with the same cardinals in which $\theta$ is the first inaccessible cardinal and the least infinite cardinal at which GCH fails.
 2. Let $E(\kappa) = \kappa^{++}$ for all regular $\kappa < \theta$, and let $G$ be generic on $\mathbb{P}_E^M$. Is $\theta$ still inaccessible in $M[G]$? Find $2^\theta$.
 :::
 
@@ -102,7 +102,7 @@ Let $\Pi$ be the set of all functions $f$ on $\omega$ with $f(n) < \omega_n$ for
 1. Let $B \subseteq \Pi$ with $|B| \le \aleph_\omega$. Find a $g \in \Pi$ with $f <^* g$ for all $f \in B$.
 2. Build a sequence $(f_\xi)_{\xi < \omega_{\omega + 1}}$ in $\Pi$ with $f_\eta <^* f_\xi$ for all $\eta < \xi$.
 3. Suppose $2^{\aleph_\omega} = \aleph_{\omega + 1}$. Show that we can choose the sequence such that each $h \in \Pi$ satisfies $h <^* f_\xi$ for some $\xi$.
-4. Part 3 needs its hypothesis. Shelah proved in ZFC that there is an infinite set $A \subseteq \omega$ such that the product of the $\omega_n$ with $n \in A$ has a sequence of length $\omega_{\omega + 1}$ with both properties. Read about it in the source. Let $C$ be a set of functions in this product such that each function of the product is $<^*$ some member of $C$. Use the theorem of Shelah to show $|C| \ge \aleph_{\omega + 1}$.
+4. Our proof of part 3 uses the hypothesis on $2^{\aleph_\omega}$. Shelah proved in ZFC that there is an infinite set $A \subseteq \omega$ such that the product of the $\omega_n$ with $n \in A$ has a sequence of length $\omega_{\omega + 1}$ with both properties. Read about it in the source. Let $C$ be a set of functions in this product such that each function of the product is $<^*$ some member of $C$. Use the theorem of Shelah to show $|C| \ge \aleph_{\omega + 1}$.
 :::
 
 ::: exercise exr:east-lean {level=2 lean=true}

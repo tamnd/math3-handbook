@@ -38,7 +38,7 @@ with natural numbers $c_i$. It keeps the list $(c_0, c_1, \dots, c_{k + 1})$. Tw
 A table for $E$ is a list of rules with increasing starts. There are two kinds of rules.
 
 - "$2^{\aleph_\alpha} = \aleph_\gamma$" gives one value.
-- "$2^{\aleph_\alpha} = \aleph_{\alpha + k}$ from $\aleph_\delta$ on" gives the values at all regular cardinals up to the start of the next rule.
+- "$2^{\aleph_\alpha} = \aleph_{\alpha + k}$ from $\aleph_\delta$ on with $k \ge 1$" gives the values at all regular cardinals up to the start of the next rule.
 
 ::: algorithm alg:east-calculator (A calculator for powers of alephs)
 Input: a table for $E$, and indices $\alpha$ and $\beta$ of the form @eq:east-index. Output: the index $\gamma$ with $\aleph_\alpha^{\aleph_\beta} = \aleph_\gamma$ in $M[G]$, or a rule of the table that breaks a law.
@@ -95,6 +95,8 @@ The rows are Easton functions over a model of GCH, and the columns are cardinals
 | $\aleph_n \mapsto \aleph_{\omega + 1}$ | $\aleph_{\omega + 1}$ | $\aleph_{\omega + 1}$ | $\aleph_{\omega + 1}$ | $\aleph_{\omega + 1}$ | $\aleph_{\omega + 2}$ |
 | $\aleph_0 \mapsto \aleph_{\omega_1}$ | $\aleph_{\omega_1}$ | $\aleph_{\omega_1 + 1}$ | $\aleph_{\omega_1 + 1}$ | $\aleph_{\omega_1 + 1}$ | $\aleph_{\omega_1 + 1}$ |
 
+For the fourth row one rule at $\aleph_0$ is enough, since part 3 of @thm:east-easton gives the same value at the other $\aleph_n$.
+
 In the model of the second row the program also finds these powers with other bases:
 $$ \aleph_2^{\aleph_0} = \aleph_3, \quad \aleph_4^{\aleph_0} = \aleph_4, \quad \aleph_4^{\aleph_1} = \aleph_5, \quad \aleph_\omega^{\aleph_0} = \aleph_\omega^{\aleph_1} = \aleph_{\omega + 1}, \quad \aleph_{\omega_1}^{\aleph_0} = \aleph_{\omega_1}, \quad \aleph_{\omega_1}^{\aleph_1} = \aleph_{\omega_1 + 1} . $$
 The first and the third value agree with @ex:east-powers.
@@ -102,7 +104,7 @@ The first and the third value agree with @ex:east-powers.
 
 The tests of the program check more than these values. For eleven tables and many pairs of indices they check the two laws, $\kappa^{\operatorname{cf}(\kappa)} > \kappa$ and Hausdorff's formula.
 
-The program answers for the models of Easton. It cannot answer for every model of ZFC, since SCH can fail. Then the values at the regular cardinals do not determine the power of $\aleph_\omega$, and no table of this kind is enough.
+The program answers for the models of Easton. If certain large cardinals are consistent, then there are models of ZFC in which SCH fails, and it cannot answer for them. In such a model the values at the regular cardinals do not determine the power of $\aleph_\omega$, and no table of this kind is enough.
 
 ::: check chk:east-computing
 1. Follow the steps for $\aleph_3^{\aleph_\omega}$ in the model with $\aleph_n \mapsto \aleph_{\omega + 1}$.

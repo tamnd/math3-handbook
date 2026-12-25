@@ -33,7 +33,7 @@ title: Solutions
 
 ::: answer chk:east-product
 1. Up to the difference between an undefined $p(\kappa)$ and $p(\kappa) = \emptyset$, a condition is a pair in $\mathbb{P}_0 \times \mathbb{P}_1$. The supports are finite, so all are allowed.
-2. Both are not. The cofinality of $\aleph_\omega$ is $\aleph_0$. The cofinality of $\aleph_{\omega_n}$ is $\aleph_n$, and it must be greater than $\aleph_n$.
+2. Neither of them is. The cofinality of $\aleph_\omega$ is $\aleph_0$. The cofinality of $\aleph_{\omega_n}$ is $\aleph_n$, and it must be greater than $\aleph_n$.
 3. It has the coordinates $\aleph_0$ and $\aleph_1$, with the posets $\operatorname{Fn}(\omega_2 \times \omega, 2)$ and $\operatorname{Fn}(\omega_3 \times \omega_1, 2, \omega_1)$. It has the $\aleph_2$-chain condition.
 4. The poset $\operatorname{Fn}(E(\lambda) \times \lambda, 2, \lambda)$ is not $\lambda^+$-closed. For $\xi < \lambda$ let $p_\xi$ have the value 0 at all $(0, \eta)$ with $\eta < \xi$. This sequence of length $\lambda$ has no lower bound, since a bound would have $\lambda$ elements.
 :::
@@ -119,7 +119,7 @@ A function from $\omega$ to $\kappa$ is bounded, since $\operatorname{cf}(\kappa
 :::
 
 ::: solution exr:east-konig-check
-The table passes step 1, so $\aleph_\pi = 2^{\aleph_\beta}$ is the value of a real model and satisfies the two laws. We can also see this in step 2, which looks for a cofinality greater than $\aleph_\beta$.
+First, $\operatorname{cf}(\aleph_\pi) > \aleph_\beta$. In step 2.1 the value is one from the table, which passed step 1, or a cardinal chosen with this property. In step 2.2 it is $\aleph_\sigma$ with this property, or the regular cardinal $\aleph_{\sigma + 1}$ with $\sigma \ge \beta$.
 
 - *Step 3 answers.* Then $\alpha \le \pi$ and the answer is $\pi$. We have $\operatorname{cf}(\aleph_\pi) > \aleph_\beta = \operatorname{cf}(\aleph_\alpha)$, so $\pi \ne \alpha$. Hence $\pi > \alpha$.
 - *Step 4 answers.* Here $\aleph_\beta = \operatorname{cf}(\aleph_\alpha)$ is not less than $\operatorname{cf}(\aleph_\alpha)$. So the answer is $\alpha + 1$.

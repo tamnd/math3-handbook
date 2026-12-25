@@ -130,7 +130,7 @@ Can GCH fail at $\aleph_\omega$ and hold below it? Here ZFC does not decide the 
 - In a second paper he used still larger cardinals. In the new model GCH is true below $\aleph_\omega$, and $2^{\aleph_\omega} = \aleph_{\omega + 2}$ [@magidor1977a]. So the theorem of Silver is false for $\aleph_\omega$ in this model.
 - Saharon Shelah found that ZFC gives a bound. If $\aleph_\omega$ is a strong limit cardinal, then $2^{\aleph_\omega} < \aleph_{\omega_4}$ [@shelah1994].
 
-Section 10.8 says why Magidor needed large cardinals. The index $\omega_4$ in the theorem of Shelah is no misprint. It comes from his theory of the possible cofinalities of products such as $\prod_n \aleph_n$, and @exr:east-increasing is a first step into it.
+Section 10.8 names the large cardinals from which Magidor started. The index $\omega_4$ in the theorem of Shelah is no misprint. It comes from his theory of the possible cofinalities of products such as $\prod_n \aleph_n$, and @exr:east-increasing is a first step into it.
 
 ::: check chk:east-singular
 1. Let $E(\aleph_0) = \aleph_{\omega + 3}$ be the only value. Find $2^{\aleph_\omega}$ in $M[G]$.

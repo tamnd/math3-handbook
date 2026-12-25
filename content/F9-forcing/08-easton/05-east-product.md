@@ -34,11 +34,11 @@ Let $\operatorname{dom}(E)$ be the set of all regular cardinals below some large
 - $\theta = \aleph_{\alpha + 1}$. The infinite cardinals below $\theta$ are the $\aleph_\beta$ with $\beta \le \alpha$. There are $|\alpha + 1| \le \aleph_\alpha$ of them. So $|X \cap \theta| < \theta$ is true for each $X$.
 - $\theta$ is an uncountable regular limit cardinal. There are $\theta$ regular cardinals below $\theta$. Now the condition says something: $X \cap \theta$ must have size less than $\theta$. Since $\theta$ is regular, this is true if and only if $X \cap \theta$ is bounded in $\theta$.
 
-So $X = \{\aleph_n : n \in \omega\}$ is allowed, and so is the set of all $\aleph_{\alpha + 1}$ with $\alpha < \omega_1$. If there is no uncountable regular limit cardinal below $\sup \operatorname{dom}(E)$, then each condition can speak at all places. GCH makes each uncountable regular limit cardinal inaccessible, since it is then a strong limit cardinal. So under GCH the support condition speaks only about inaccessible cardinals (@fig:east-support).
+So $X = \{\aleph_n : n \in \omega\}$ is allowed, and so is the set of all $\aleph_{\alpha + 1}$ with $\alpha < \omega_1$. If no uncountable regular limit cardinal $\theta$ satisfies $\theta \le \sup \operatorname{dom}(E)$, then each condition can speak at all places. GCH makes each uncountable regular limit cardinal inaccessible, since it is then a strong limit cardinal. So under GCH the support condition speaks only about inaccessible cardinals (@fig:east-support).
 :::
 
 ::: figure fig:east-support {fig=f9-east-support width=0.92}
-A condition of the Easton product. The columns are regular cardinals, and a dark part is the piece $p(\kappa)$. Below the inaccessible cardinals $\theta_0$ and $\theta_1$ the support is bounded, so there is a last dark column and then an empty stretch. At $\theta_0$ itself the condition can speak again.
+A condition of the Easton product. The columns are regular cardinals, and a dark part is the piece $p(\kappa)$. Below the inaccessible cardinals $\theta_0$ and $\theta_1$ the support is bounded, so an empty stretch comes before each of them. At $\theta_0$ itself the condition can speak again.
 :::
 
 ## Cutting the product

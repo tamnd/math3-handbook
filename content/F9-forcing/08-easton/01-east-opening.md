@@ -55,7 +55,7 @@ If all four indices are finite, then the test needs no cofinalities. The list mu
 
 A list that breaks a law is impossible in each model of ZFC. If a list satisfies both laws, is there a model for it? The laws do not say this. There could be a third law that nobody has found yet, for example "if $2^{\aleph_0} = 2^{\aleph_1}$, then $2^{\aleph_1} = 2^{\aleph_2}$".
 
-There is none, not for four cardinals and not for all regular cardinals together. This is the main theorem of the chapter. A plan for the regular cardinals is a function $E$, and the model comes from one poset that depends on $E$. We begin with one value, and then we take two.
+If ZFC is consistent, there is none, not for four cardinals and not for all regular cardinals together. This is the main theorem of the chapter. A plan for the regular cardinals is a function $E$, and the model comes from one poset that depends on $E$. We begin with one value, and then we take two.
 
 For singular cardinals the two laws are not all. For those of uncountable cofinality ZFC proves a third law, Silver's theorem in Section 8.8.
 

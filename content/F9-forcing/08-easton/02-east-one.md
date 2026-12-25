@@ -44,7 +44,7 @@ Let $\kappa = \aleph_1$. We take three values for $\lambda$. For each of them th
 *Third row.* Here $\operatorname{cf}(\lambda) = \aleph_2$. This is greater than $\aleph_1$, so $2^{\aleph_1} = \lambda$ is possible. At $\mu = \aleph_2$ the law of cofinality forbids the value $\lambda$, and the power is $\lambda^+$. It stays there until $\mu = \lambda$.
 :::
 
-Can we now take $M[G]$ as the new ground model, and change the value at a second cardinal? In $M[G]$ GCH is false, so @thm:east-one does not apply again. @thm:pcar-add-subsets needs only $2^{<\kappa} = \kappa$ at the second cardinal. The next section shows that this decides everything.
+Can we now take $M[G]$ as the new ground model, and change the value at a second cardinal? If $\lambda > \kappa^+$, then GCH is false in $M[G]$, so @thm:east-one does not apply again. @thm:pcar-add-subsets needs only $2^{<\kappa} = \kappa$ at the second cardinal. The next section shows that this decides everything.
 
 ::: check chk:east-one
 1. Let $\kappa = \aleph_0$ and $\lambda = \aleph_{\omega_1}$. Find $2^{\aleph_0}$, $2^{\aleph_1}$ and $2^{\aleph_{\omega_1}}$ in $M[G]$.
