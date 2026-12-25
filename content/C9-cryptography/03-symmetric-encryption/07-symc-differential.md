@@ -80,7 +80,7 @@ We take 400 pairs with the difference $\texttt{b0b0}$ and expect $400 \cdot 9/25
 Other trails reach the other digits of the last round key. When it is known, the adversary takes off the last round and attacks a cipher with three rounds. So the 80 bits of key fall in small pieces.
 :::
 
-Real ciphers have more rounds, and each round multiplies $p$ by a small number. Against DES the attack with chosen plaintexts is a success only in theory, because it needs an enormous number of pairs. For a new cipher the designer must show that each trail has a very small probability.
+Real ciphers have more rounds, and each round multiplies $p$ by a small number. Against DES the attack with chosen plaintexts is a success only in theory, because it needs an enormous number of pairs. For a new cipher the designer must show that each trail has a probability far below $2^{-n}$.
 
 ## Why AES resists
 
