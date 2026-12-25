@@ -10,7 +10,7 @@ Các hàm tử hợp thành không cần dấu ngoặc: $(F \circ G) \circ H$ v�
 
 ## Định lý Cayley cho các vị nhóm
 
-Cho $M$ là một vị nhóm. Mỗi $a \in M$ cho ánh xạ $L_a \colon M \to M$, $L_a(x) = ax$. Khi đó $L_a \circ L_b = L_{ab}$, và $L_a(1) = a$, nên các phần tử khác nhau cho các ánh xạ khác nhau. Những ánh xạ $f \colon M \to M$ nào có dạng $L_a$? Đúng là những ánh xạ có
+Cho $M$ là một vị nhóm. Mỗi $a \in M$ cho ánh xạ $L_a \colon M \to M$, $L_a(x) = ax$. Khi đó $L_a \circ L_b = L_{ab}$, và $L_a(1) = a$, nên các phần tử khác nhau cho các ánh xạ khác nhau. Những ánh xạ $f \colon M \to M$ nào có dạng $L_a$? Đó đúng là những ánh xạ thỏa mãn
 $$ f(xy) = f(x) \, y \qquad \text{với mọi } x, y \in M . $$ {#eq:mlch-equivariant}
 Các ánh xạ $L_a$ thỏa mãn điều này vì $a(xy) = (ax)y$. Ngược lại, đặt $x = 1$ trong @eq:mlch-equivariant. Khi đó $f(y) = f(1) \, y$, nên $f = L_a$ với $a = f(1)$. Vậy $M$ đẳng cấu với vị nhóm các ánh xạ giao hoán với phép nhân từ bên phải. Trong vị nhóm đó, tích là phép hợp thành.
 
@@ -22,12 +22,12 @@ Bây giờ ta làm như thế cho một phạm trù monoidal $\mathcal{C}$. Các
 Cho $\mathcal{C}$ là một phạm trù monoidal. Một *tự hàm tử môđun* (module endofunctor) của $\mathcal{C}$ là một cặp $(F, \gamma)$ gồm một hàm tử $F \colon \mathcal{C} \to \mathcal{C}$ và một đẳng cấu tự nhiên $\gamma_{X, Y} \colon F(X) \otimes Y \to F(X \otimes Y)$ sao cho
 $$ F(\alpha_{X, Y, Z}) \circ \gamma_{X \otimes Y, Z} \circ (\gamma_{X, Y} \otimes 1_Z) = \gamma_{X, Y \otimes Z} \circ \alpha_{F(X), Y, Z} , $$ {#eq:mlch-module-pentagon}
 $$ F(\rho_X) \circ \gamma_{X, I} = \rho_{F(X)} $$ {#eq:mlch-module-unit}
-với mọi vật $X$, $Y$ và $Z$. Một cấu xạ $\theta \colon (F, \gamma) \to (F', \gamma')$ là một phép biến đổi tự nhiên $\theta \colon F \Rightarrow F'$ với
+với mọi vật $X$, $Y$ và $Z$. Một cấu xạ $\theta \colon (F, \gamma) \to (F', \gamma')$ là một phép biến đổi tự nhiên $\theta \colon F \Rightarrow F'$ thỏa mãn
 $$ \theta_{X \otimes Y} \circ \gamma_{X, Y} = \gamma'_{X, Y} \circ (\theta_X \otimes 1_Y) $$ {#eq:mlch-module-morphism}
 với mọi vật $X$ và $Y$. Phạm trù các tự hàm tử môđun là $\mathcal{E}(\mathcal{C})$.
 :::
 
-@fig:mlch-module-functor cho thấy hai quy tắc. Quy tắc thứ nhất so sánh hai cách đưa $Y$ và $Z$ vào trong $F$, và nó có năm mũi tên như ngũ giác. Từ "môđun" đến từ đại số: một ánh xạ $f$ của các môđun phải thỏa mãn $f(xy) = f(x) y$. Hợp thành của hai cấu xạ là một cấu xạ, theo @eq:mlch-module-morphism cho cả hai, nên $\mathcal{E}(\mathcal{C})$ là một phạm trù.
+@fig:mlch-module-functor cho thấy hai quy tắc. Quy tắc thứ nhất so sánh hai cách đưa $Y$ và $Z$ vào trong $F$, và nó có năm mũi tên như ngũ giác. Từ "môđun" đến từ đại số: với các môđun phải, mỗi ánh xạ $f$ thỏa mãn $f(xy) = f(x) y$. Hợp thành của hai cấu xạ là một cấu xạ, theo @eq:mlch-module-morphism cho cả hai, nên $\mathcal{E}(\mathcal{C})$ là một phạm trù.
 
 ::: figure fig:mlch-module-functor {fig=f14-mlch-module-functor width=0.95}
 Hai quy tắc cho $\gamma$, với cách viết $FX$ cho $F(X)$ và $XY$ cho $X \otimes Y$. Bên trái: hai đường đi từ $((FX) Y) Z$ tới $F(X(YZ))$. Đường trên đưa $Y$ rồi $Z$ vào, và dời các dấu ngoặc bên trong $F$. Đường dưới dời các dấu ngoặc trước rồi đưa $YZ$ vào cùng một lúc. Bên phải: đưa vật đơn vị vào rồi bỏ nó bên trong $F$ cũng như bỏ nó ở bên ngoài.
@@ -50,9 +50,9 @@ Tính tự nhiên của $\theta$ đối với $\lambda_Y \colon I \otimes Y \to 
 ## Hợp thành là một tích tensor ngặt
 
 ::: proposition prop:mlch-endofunctors-strict (Các tự hàm tử môđun lập thành một phạm trù monoidal ngặt)
-Cho $\mathcal{C}$ là một phạm trù monoidal. Với các tự hàm tử môđun $(F, \gamma)$ và $(G, \delta)$, cho
+Cho $\mathcal{C}$ là một phạm trù monoidal. Với các tự hàm tử môđun $(F, \gamma)$ và $(G, \delta)$, đặt
 $$ (F, \gamma) \otimes (G, \delta) = (F \circ G, \varepsilon) , \qquad \varepsilon_{X, Y} = F(\delta_{X, Y}) \circ \gamma_{G(X), Y} , $$ {#eq:mlch-module-product}
-và với các cấu xạ $\theta \colon (F, \gamma) \to (F', \gamma')$ và $\kappa \colon (G, \delta) \to (G', \delta')$, cho $(\theta \otimes \kappa)_X = F'(\kappa_X) \circ \theta_{G(X)}$. Với hàm tử đồng nhất cùng $\gamma = 1$ làm vật đơn vị, $\mathcal{E}(\mathcal{C})$ là một phạm trù monoidal ngặt.
+và với các cấu xạ $\theta \colon (F, \gamma) \to (F', \gamma')$ và $\kappa \colon (G, \delta) \to (G', \delta')$, đặt $(\theta \otimes \kappa)_X = F'(\kappa_X) \circ \theta_{G(X)}$. Với hàm tử đồng nhất cùng $\gamma = 1$ làm vật đơn vị, $\mathcal{E}(\mathcal{C})$ là một phạm trù monoidal ngặt.
 :::
 
 ::: proof

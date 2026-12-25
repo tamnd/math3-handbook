@@ -6,12 +6,12 @@ translator: agent
 reviewed_by: ""
 ---
 
-"Trong một phạm trù monoidal, mọi biểu đồ gồm các phép kết hợp giao hoán." Người ta hay nói như vậy, và điều đó sai. Lấy $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ với dấu của @prop:mnct-z2, và giả sử ta đã làm cho nó thành một phạm trù khung, để các vật đẳng cấu thì bằng nhau. Cho $T$ là vật $K_1$. Khi đó $(T \otimes T) \otimes T$ và $T \otimes (T \otimes T)$ đều là vật $T$. Phép kết hợp $\alpha_{T, T, T}$ là một ánh xạ $T \to T$, và $1_T$ cũng vậy. Nếu ta đồng nhất $K_1 \otimes K_1$ với $K_0$, và $K_0 \otimes K_1$ và $K_1 \otimes K_0$ với $K_1$, bằng $x \otimes y \mapsto xy$, thì $\alpha_{T, T, T}$ là phép nhân với $-1$. Vậy hai mũi tên khác nhau nếu $1 \neq -1$ trong $K$.
+"Trong một phạm trù monoidal, mọi biểu đồ gồm các phép kết hợp đều giao hoán." Người ta hay nói như vậy, và điều đó sai. Lấy $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ với dấu của @prop:mnct-z2, và giả sử ta đã làm cho nó thành một phạm trù khung, để các vật đẳng cấu thì bằng nhau. Cho $T$ là vật $K_1$. Khi đó $(T \otimes T) \otimes T$ và $T \otimes (T \otimes T)$ đều là vật $T$. Phép kết hợp $\alpha_{T, T, T}$ là một ánh xạ $T \to T$, và $1_T$ cũng vậy. Nếu ta đồng nhất $K_1 \otimes K_1$ với $K_0$, và $K_0 \otimes K_1$ và $K_1 \otimes K_0$ với $K_1$, bằng $x \otimes y \mapsto xy$, thì $\alpha_{T, T, T}$ là phép nhân với $-1$. Vậy hai mũi tên khác nhau nếu $1 \neq -1$ trong $K$.
 
-Điều này không mâu thuẫn với định lý nhất quán. Hai từ $(t \otimes t) \otimes t$ và $t \otimes (t \otimes t)$ tình cờ có cùng giá trị, và các mũi tên không phải là giá trị của hai cấu xạ hình thức giữa cùng những từ. Một biểu đồ cũng có thể ra khỏi định lý theo một cách khác: nó có một ánh xạ không lập từ $\alpha$, $\lambda$ và $\rho$.
+Điều này không mâu thuẫn với định lý nhất quán. Hai từ $(t \otimes t) \otimes t$ và $t \otimes (t \otimes t)$ tình cờ có cùng giá trị, và các mũi tên không phải là giá trị của hai cấu xạ hình thức giữa cùng hai từ. Một biểu đồ cũng có thể nằm ngoài định lý theo một cách khác: nó có một ánh xạ không lập từ $\alpha$, $\lambda$ và $\rho$.
 
-::: example ex:mlch-not-formal (Một biểu đồ không hình thức)
-Cho $V$ là một $K$-không gian có số chiều ít nhất là $2$. Ánh xạ đổi chỗ $\sigma \colon V \otimes V \to V \otimes V$, $x \otimes y \mapsto y \otimes x$, là một đẳng cấu cho bởi một công thức. Dù vậy $\sigma \neq 1$, vì $\sigma(e_1 \otimes e_2) = e_2 \otimes e_1$. Cấu xạ hình thức duy nhất $a \otimes a \to a \otimes a$ là ánh xạ đồng nhất, nên $\sigma$ không hình thức. Nó đổi chỗ hai chữ, còn các cấu xạ hình thức giữ thứ tự. Các ánh xạ đổi chỗ cần các tiên đề khác và một định lý khác, và đó là chủ đề của Chương 5.
+::: example ex:mlch-not-formal (Một biểu đồ không phải là hình thức)
+Cho $V$ là một $K$-không gian có số chiều ít nhất là $2$. Ánh xạ đổi chỗ $\sigma \colon V \otimes V \to V \otimes V$, $x \otimes y \mapsto y \otimes x$, là một đẳng cấu cho bởi một công thức. Dù vậy $\sigma \neq 1$, vì $\sigma(e_1 \otimes e_2) = e_2 \otimes e_1$. Cấu xạ hình thức duy nhất $a \otimes a \to a \otimes a$ là ánh xạ đồng nhất, nên $\sigma$ không phải là hình thức. Nó đổi chỗ hai chữ, còn các cấu xạ hình thức giữ thứ tự. Các ánh xạ đổi chỗ cần các tiên đề khác và một định lý khác, và đó là chủ đề của Chương 5.
 :::
 
 ## Một khung không ngặt
@@ -27,7 +27,7 @@ Chọn các tích trong $\mathcal{S}$: với mọi vật $A$ và $B$, một vậ
 ::: proof
 Ở đây $N \times N = N$. Cho $p, q \colon N \to N$ là các phép chiếu đã chọn của tích này. Với $f, g \colon N \to N$, ánh xạ $f \times g \colon N \to N$ là ánh xạ duy nhất có $p \circ (f \times g) = f \circ p$ và $q \circ (f \times g) = g \circ q$. Các ánh xạ $p$ và $q$ là toàn ánh, vì mỗi cặp phần tử đến từ một phần tử của $N$.
 
-Giả sử $f \times (g \times h) = (f \times g) \times h$ với mọi $f$, $g$ và $h$. Ta hợp thành với $p$. Vế trái cho $f \circ p$ và vế phải cho $(f \times g) \circ p$. Vì $p$ là toàn ánh, $f = f \times g$. Bây giờ ta hợp thành với $q$. Vế trái cho $(g \times h) \circ q$ và vế phải cho $h \circ q$. Vậy $g \times h = h$ với mọi $g$ và $h$. Cùng nhau, $f = f \times g = g$ với mọi $f, g \colon N \to N$. Điều này sai, vì có các ánh xạ $N \to N$ khác nhau.
+Giả sử $f \times (g \times h) = (f \times g) \times h$ với mọi $f$, $g$ và $h$. Ta hợp thành với $p$. Vế trái cho $f \circ p$ và vế phải cho $(f \times g) \circ p$. Vì $p$ là toàn ánh, $f = f \times g$. Bây giờ ta hợp thành với $q$. Vế trái cho $(g \times h) \circ q$ và vế phải cho $h \circ q$. Vậy $g \times h = h$ với mọi $g$ và $h$. Kết hợp lại, $f = f \times g = g$ với mọi $f, g \colon N \to N$. Điều này sai, vì có các ánh xạ $N \to N$ khác nhau.
 
 Nếu $\alpha$ là ánh xạ đồng nhất, thì tính tự nhiên của nó là đẳng thức $f \times (g \times h) = (f \times g) \times h$. Vậy $\alpha$ không thể là ánh xạ đồng nhất với bất kỳ lựa chọn nào.
 :::
@@ -59,7 +59,7 @@ như các ánh xạ $(K_a \otimes K_b) \otimes K_c \to K_{a + b + c}$. Đặt $D
 
 *Các vô hướng đi qua tích.* Ta khẳng định rằng $[t] \otimes 1 = [t]$ và $1 \otimes [t] = [t]$ như các tự đồng cấu của $D_a \otimes D_b = D_{a + b}$. Tính tự nhiên của $\varphi$ đối với $t \cdot 1_{K_a}$ cho
 $$ \mu_{a, b} \circ ([t] \otimes 1) = F(m_{a, b} \circ (t \cdot 1)) \circ \varphi_{K_a, K_b} = [t] \circ \mu_{a, b} . $$
-Mọi tự đồng cấu của $D_{a + b}$ có dạng $[s]$, nên chúng giao hoán. Ta giản ước $\mu_{a, b}$ và được khẳng định thứ nhất. Khẳng định thứ hai chứng minh như vậy.
+Mọi tự đồng cấu của $D_{a + b}$ có dạng $[s]$, nên chúng giao hoán. Ta giản ước $\mu_{a, b}$ và được khẳng định thứ nhất. Khẳng định thứ hai được chứng minh tương tự.
 
 *Đẳng thức cho $\beta$.* Ta áp dụng $F$ cho @eq:mlch-m-omega và hợp thành với các ánh xạ $\varphi$. Đẳng thức thứ nhất của @def:mcc-monoidal-functor với $\alpha = 1$ trong $\mathcal{D}$, và tính tự nhiên của $\varphi$ đối với các ánh xạ $m$, biến đẳng thức này thành
 $$ \mu_{a, b + c} \circ (1 \otimes \mu_{b, c}) = [\omega(a, b, c)] \circ \mu_{a + b, c} \circ (\mu_{a, b} \otimes 1) . $$
@@ -71,11 +71,11 @@ và đây là đối bờ của $\beta$. Theo @prop:mnct-z2, $\omega$ không ph�
 Trong đặc số $2$ ta có $-1 = 1$, nên $\omega$ là hằng $1$ và không có mâu thuẫn. Phạm trù ngặt của @ex:mlch-graded-strict có $T \otimes T$ và vật đơn vị là hai vật khác nhau, và dấu nằm trong đẳng cấu $\theta$ giữa chúng. Một phạm trù khung không có chỗ cho dấu.
 
 ::: pitfall pit:mlch-strict
-"Mỗi phạm trù monoidal là ngặt" chỉ đúng sai khác một tương đương. Bạn có thể thay $\mathcal{C}$ bằng một phạm trù ngặt khi chứng minh một phát biểu mà các tương đương monoidal bảo toàn. Bạn không được giả sử rằng một phạm trù cho trước với các vật cho trước là ngặt, và bạn không được đồng thời làm cho nó thành phạm trù khung.
+"Mỗi phạm trù monoidal là ngặt" chỉ đúng nếu ta xét sai khác một tương đương. Bạn có thể thay $\mathcal{C}$ bằng một phạm trù ngặt khi chứng minh một phát biểu mà các tương đương monoidal bảo toàn. Bạn không được giả sử rằng một phạm trù cho trước với các vật cho trước là ngặt, và bạn không được đồng thời làm cho nó thành phạm trù khung.
 :::
 
 ::: check chk:mlch-limits
 1. Trong chứng minh của @prop:mlch-isbell, vì sao lập luận không dùng được cho một khung của các tập hữu hạn?
 2. Dùng cách đánh số của @ex:mlch-isbell-numbers. Tìm $(f \times g)(5)$.
-3. Chứng minh của @prop:mlch-skeletal dùng ở đâu việc $\mathcal{D}$ là ngặt, và ở đâu việc nó là phạm trù khung?
+3. Chứng minh của @prop:mlch-skeletal dùng tính chất $\mathcal{D}$ là ngặt ở đâu, và dùng tính chất nó là phạm trù khung ở đâu?
 :::

@@ -34,7 +34,7 @@ Viết năm cách đặt dấu ngoặc cho bốn nhân tử $a$, $b$, $c$, $d$ v
 Cho $G$ là một nhóm, xem như một phạm trù monoidal có các phần tử làm vật và chỉ có các cấu xạ đồng nhất.
 
 1. Mô tả các vật và các cấu xạ của $\mathcal{E}(G)$.
-2. @thm:mlch-strictification nói gì cho $G$?
+2. @thm:mlch-strictification cho ta điều gì với $G$?
 3. Suy ra định lý Cayley: $G$ đẳng cấu với một nhóm các hoán vị của tập hợp $G$. Bạn dùng các phần tử nghịch đảo ở đâu?
 :::
 
@@ -47,7 +47,7 @@ Cho $G$ là một nhóm, xem như một phạm trù monoidal có các phần t�
 ::: exercise exr:mlch-free-monoid {level=2}
 Cho $S^*$ là vị nhóm tự do trên $S$, tức tập hợp các dãy hữu hạn các chữ. Ta xem nó như một phạm trù monoidal chỉ có các cấu xạ đồng nhất.
 
-1. Chứng minh rằng $v \mapsto \bar v$ là một hàm tử monoidal ngặt $\mathcal{F}(S) \to S^*$, và nó là một tương đương.
+1. Chứng minh rằng $v \mapsto \bar v$ là một hàm tử monoidal ngặt $\mathcal{F}(S) \to S^*$, và rằng nó là một tương đương.
 2. Hàm tử $r \colon S^* \to \mathcal{F}(S)$ gửi $p$ tới dạng chuẩn của nó. Tìm một cấu trúc làm cho nó là monoidal mạnh. Nó có ngặt không?
 3. Chứng minh rằng khẳng định trong phần 1 kéo theo @thm:mlch-coherence.
 :::
@@ -114,5 +114,5 @@ Chứng minh @thm:mlch-coherence cho mọi từ, kể cả các từ có vật �
 ## Cùng trao đổi
 
 - *Hãy dạy lại.* Giải thích cho một người bạn sự khác nhau giữa "mọi biểu đồ của các phép kết hợp đều giao hoán" và "mọi biểu đồ hình thức đều giao hoán". Dùng một vật $T$ và dấu $-1$.
-- Một số cuốn sách nói "theo định lý Mac Lane, ta có thể giả sử $\mathcal{C}$ là ngặt". Tìm một phát biểu về các phạm trù monoidal mà với nó câu này là một bước đầu đúng của chứng minh, và một phát biểu mà với nó câu này không đúng.
+- Một số cuốn sách nói "theo định lý Mac Lane, ta có thể giả sử $\mathcal{C}$ là ngặt". Tìm một phát biểu về các phạm trù monoidal mà với nó câu này là một bước đầu đúng của chứng minh, và một phát biểu mà với nó câu này không phải là một bước đầu đúng.
 - Dự án: mở rộng gói `coherence` cho các từ có vật đơn vị, với các bước của @exr:mlch-termination. Vẽ đồ thị của mọi từ mà bạn có thể tới được từ $((I \otimes a) \otimes (b \otimes I)) \otimes c$.

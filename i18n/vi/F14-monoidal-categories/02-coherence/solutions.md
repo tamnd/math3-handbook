@@ -27,8 +27,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mlch-strictification
-1. Trong Bước 2, cho đẳng thức với $\Lambda(\rho_A)$. Hai đẳng thức của định lý Kelly mà ta dùng cũng phụ thuộc vào nó.
-2. Nó là một hàm tử ngặt, vì $\varphi$ và $\varphi_0$ là các ánh xạ đồng nhất. Nói chung nó không phải là một đẳng cấu của các phạm trù. Lấy $\mathrm{Mat}_K$ và một ma trận khả nghịch $P_n$ cỡ $n \times n$ cho mỗi $n$. Hàm tử $F(n) = n$, $F(A) = P_n A P_m^{-1}$ với $\gamma_{m, n} = P_{mn}(P_m^{-1} \otimes 1)$ là một tự hàm tử môđun. Nếu $F$ không phải là hàm tử đồng nhất, thì nó đẳng cấu với $\Lambda(1)$ nhưng không bằng $\Lambda(k)$ nào.
+1. Ở Bước 2, khi kiểm tra đẳng thức với $\Lambda(\rho_A)$. Hai đẳng thức của định lý Kelly mà ta dùng cũng phụ thuộc vào nó.
+2. Nó là một hàm tử ngặt, vì $\varphi$ và $\varphi_0$ là các ánh xạ đồng nhất. Nói chung nó không phải là một đẳng cấu phạm trù. Lấy $\mathrm{Mat}_K$ và một ma trận khả nghịch $P_n$ cỡ $n \times n$ cho mỗi $n$. Hàm tử $F(n) = n$, $F(A) = P_n A P_m^{-1}$ với $\gamma_{m, n} = P_{mn}(P_m^{-1} \otimes 1)$ là một tự hàm tử môđun. Nếu $F$ không phải là hàm tử đồng nhất, thì nó đẳng cấu với $\Lambda(1)$ nhưng không bằng $\Lambda(k)$ nào.
 3. Vị nhóm $M$ đẳng cấu với vị nhóm các ánh xạ $f \colon M \to M$ có $f(xy) = f(x)y$, qua $a \mapsto L_a$.
 :::
 
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:mlch-limits
 1. Chứng minh cần một vật có $N \times N = N$ và có nhiều hơn một ánh xạ $N \to N$. Với một tập hợp hữu hạn, điều này buộc $N$ có nhiều nhất một phần tử, và khi đó chỉ có một ánh xạ.
 2. Số $5$ ứng với $(1, 1)$, vì $6 = 2 \cdot 3$. Ánh xạ gửi nó tới $(2, 2)$, tức số $4 \cdot 5 - 1 = 19$.
-3. Tính ngặt cho đẳng thức của $\beta$ không có phép kết hợp. Tính khung cho $D_a \otimes D_b = D_{a + b}$, nên $\mu_{a, b}$ là một tự đẳng cấu và có một vô hướng $\beta(a, b)$.
+3. Tính ngặt cho đẳng thức của $\beta$ không có phép kết hợp. Tính chất là phạm trù khung cho $D_a \otimes D_b = D_{a + b}$, nên $\mu_{a, b}$ là một tự đẳng cấu và có một vô hướng $\beta(a, b)$.
 :::
 
 ::: answer chk:mlch-functors
@@ -62,7 +62,7 @@ Các dãy chữ là $a, b, c, b$, rồi $a, a$, và dãy rỗng. Các dạng chu
 :::
 
 ::: solution exr:mlch-which-formal
-1. Cả hai là hình thức, đi từ $I \otimes (I \otimes a)$ tới $I \otimes a$. Vậy chúng bằng nhau.
+1. Cả hai đều là hình thức, đi từ $I \otimes (I \otimes a)$ tới $I \otimes a$. Vậy chúng bằng nhau.
 2. Ánh xạ đổi chỗ không phải là hình thức, và hai ánh xạ khác nhau tại $e_1 \otimes e_2$.
 3. Chúng không phải là hình thức, vì $f$ là một cấu xạ bất kỳ. Chúng bằng nhau theo tính tự nhiên của $\alpha$.
 4. Cấu xạ thứ nhất là hình thức. Cấu xạ thứ hai không phải là giá trị của một hợp thành trong $\mathcal{F}(S)$: từ đích của ánh xạ làm trước là $t \otimes (t \otimes t)$, còn từ nguồn của ánh xạ làm sau là $(t \otimes t) \otimes t$. Chúng chỉ bằng nhau nếu $\alpha_{T, T, T} = 1$, vì $\alpha_{T, T, T}$ khả nghịch. Trong ví dụ đầu của @sec:mlch-limits, nó là $-1$.
@@ -159,7 +159,7 @@ Chứng minh thứ nhất không cho bạn biết nó dùng những tiên đề 
 :::
 
 ::: solution exr:mlch-termination
-1. Cho $m(w)$ là tổng, lấy trên mọi tích $u \otimes v$ trong $w$, của số chữ của $u$, trong đó mỗi $I$ được đếm như một chữ. Một bước cho phép kết hợp làm $m$ giảm đi số chữ của $x$, như trong @prop:mlch-routes. Bước $I \otimes x \to x$ bỏ một tích có nhân tử trái gồm một chữ. Bước $x \otimes I \to x$ bỏ một tích có nhân tử trái $x$. Cả hai bớt đi một chữ, nên các nhân tử trái của các tích bao quanh phần này không lớn lên. Vậy $m$ giảm ít nhất $1$ trong mỗi trường hợp.
+1. Cho $m(w)$ là tổng sau: với mỗi tích $u \otimes v$ trong $w$, ta cộng số chữ của $u$, trong đó mỗi $I$ cũng được tính là một chữ. Một bước cho phép kết hợp làm $m$ giảm đi số chữ của $x$, như trong @prop:mlch-routes. Bước $I \otimes x \to x$ bỏ một tích có nhân tử trái gồm một chữ. Bước $x \otimes I \to x$ bỏ một tích có nhân tử trái $x$. Cả hai bớt đi một chữ, nên các nhân tử trái của các tích bao quanh phần này không lớn lên. Vậy $m$ giảm ít nhất $1$ trong mỗi trường hợp.
 2. Ta dùng quy nạp theo số chữ. Một từ có một chữ là $s = r(s)$ hoặc $I = r(())$. Cho $w = u \otimes v$ là một từ mà không có bước nào bắt đầu ở đó. Khi đó $u$ không phải là một tích, vì loại bước thứ nhất, và $u \neq I$, vì loại bước thứ hai. Vậy $u = s$ là một chữ của $S$. Không có bước nào bắt đầu ở $v$, nên $v = r(p)$ với một $p$ nào đó. Nếu $p = ()$, thì $v = I$, và loại bước thứ ba làm được. Vậy $p \neq ()$ và $w = s \otimes r(p) = r(s \, p)$.
 3. Vì $m \ge 0$, có nhiều nhất $m(v)$ bước, và dãy bước kết thúc ở một từ $w$ mà không có bước nào bắt đầu ở đó. Theo phần 2, $w = r(p)$ với một $p$ nào đó. Các bước không thay đổi dãy chữ, nên $p = \bar w = \bar v$.
 :::
@@ -174,7 +174,7 @@ $$ G_{F'}(G_F(f)) = \varphi_{F\mathbf{Y}}'^{-1} \circ F' \bigl( \varphi_{\mathbf
 :::
 
 ::: hint exr:mlch-direct
-Theo @exr:mlch-termination, mỗi từ có các đường đi tới dạng chuẩn của nó. Chứng minh bằng quy nạp theo $m$ rằng mọi đường đi đó cho cùng một cấu xạ hình thức. Hai bước từ cùng một từ và chồng lên nhau thuộc các loại sau:
+Theo @exr:mlch-termination, mỗi từ có các đường đi tới dạng chuẩn của nó. Chứng minh bằng quy nạp theo $m$ rằng mọi đường đi đó cho cùng một cấu xạ hình thức. Hai bước bắt đầu ở cùng một từ và chồng lên nhau thuộc các loại sau:
 
 - hai phép kết hợp, khép lại bằng ngũ giác;
 - $(I \otimes y) \otimes z$, $(x \otimes I) \otimes z$ và $(x \otimes y) \otimes I$, mỗi từ với một phép kết hợp và với việc bỏ vật đơn vị, khép lại bằng đẳng thức thứ nhất của @thm:mnct-kelly, bằng tam giác và bằng đẳng thức thứ hai của @thm:mnct-kelly;

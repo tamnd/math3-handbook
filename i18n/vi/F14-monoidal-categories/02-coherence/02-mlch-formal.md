@@ -25,7 +25,7 @@ Một từ và dãy chữ của nó. Bên trái: từ $((I \otimes a) \otimes (b
 
 ## Phạm trù monoidal tự do
 
-Làm cấu xạ, ta lấy mọi biểu thức mà các ánh xạ $\alpha$, $\lambda$ và $\rho$ có thể tạo thành, và ta chỉ đồng nhất hai biểu thức khi các tiên đề buộc ta làm thế.
+Về các cấu xạ, ta lấy mọi biểu thức mà các ánh xạ $\alpha$, $\lambda$ và $\rho$ có thể tạo thành, và ta chỉ đồng nhất hai biểu thức khi các tiên đề buộc ta làm thế.
 
 ::: definition def:mlch-free (Phạm trù monoidal tự do)
 Cho $S$ là một tập hợp. Các *biểu thức hình thức* trên $S$ được lập như sau, mỗi biểu thức có một nguồn và một đích trong số các từ trên $S$. Với mọi từ $u$, $v$ và $w$ có các biểu thức
@@ -34,19 +34,19 @@ và $\alpha_{u, v, w}^{-1}$, $\lambda_v^{-1}$ và $\rho_v^{-1}$ theo chiều ng�
 
 Cho $\sim$ là quan hệ tương đương nhỏ nhất trên các biểu thức có cùng nguồn và cùng đích sao cho
 
-1. nó tương thích với $\circ$ và $\otimes$: từ $f \sim g$ và $f' \sim g'$ suy ra $f' \circ f \sim g' \circ g$ và $f \otimes f' \sim g \otimes g'$, mỗi khi các biểu thức này xác định;
+1. nó tương thích với $\circ$ và $\otimes$: từ $f \sim g$ và $f' \sim g'$ suy ra $f' \circ f \sim g' \circ g$ và $f \otimes f' \sim g \otimes g'$, mỗi khi các biểu thức này được xác định;
 2. nó chứa các luật của một phạm trù, hai quy tắc làm cho $\otimes$ là một hàm tử, và các đẳng thức làm cho $\alpha^{-1}$, $\lambda^{-1}$ và $\rho^{-1}$ là các nghịch đảo;
 3. nó chứa tính tự nhiên của $\alpha$, $\lambda$ và $\rho$, ngũ giác @eq:mcc-pentagon và tam giác @eq:mcc-triangle.
 
-**Phạm trù monoidal tự do** $\mathcal{F}(S)$ có các từ trên $S$ là các vật và các lớp biểu thức là các cấu xạ. Ta gọi các cấu xạ của nó là các *cấu xạ hình thức*.
+**Phạm trù monoidal tự do** $\mathcal{F}(S)$ có các vật là các từ trên $S$ và các cấu xạ là các lớp biểu thức. Ta gọi các cấu xạ của nó là các *cấu xạ hình thức*.
 :::
 
 Theo quy tắc 1, các phép toán $\circ$ và $\otimes$ được định nghĩa trên các lớp, và theo quy tắc 2 và 3, mọi tiên đề của một phạm trù monoidal được thỏa mãn. Vậy $\mathcal{F}(S)$ là một phạm trù monoidal. Mỗi cấu xạ hình thức là một đẳng cấu, vì mỗi biểu thức chỉ có các phần khả nghịch.
 
-Định nghĩa này giống như cho một nhóm bằng các phần tử sinh và các hệ thức. Ta mô tả được mọi ánh xạ đi ra từ $\mathcal{F}(S)$, nhưng ta không thấy những biểu thức nào bằng nhau. Nhắc lại rằng một [[monoidal-functor|hàm tử monoidal]] là ngặt nếu $\varphi$ và $\varphi_0$ là các ánh xạ đồng nhất (@def:mcc-monoidal-functor).
+Định nghĩa này giống định nghĩa của một nhóm bằng các phần tử sinh và các hệ thức. Ta mô tả được mọi ánh xạ đi ra từ $\mathcal{F}(S)$, nhưng ta chưa thấy được những biểu thức nào bằng nhau. Nhắc lại rằng một [[monoidal-functor|hàm tử monoidal]] là ngặt nếu $\varphi$ và $\varphi_0$ là các ánh xạ đồng nhất (@def:mcc-monoidal-functor).
 
 ::: proposition prop:mlch-free (Tính chất phổ dụng của phạm trù monoidal tự do)
-Cho $\mathcal{C}$ là một phạm trù monoidal, và chọn một vật $X_s$ của $\mathcal{C}$ cho mỗi $s \in S$. Khi đó có đúng một hàm tử monoidal ngặt $\operatorname{ev}_X \colon \mathcal{F}(S) \to \mathcal{C}$ với $\operatorname{ev}_X(s) = X_s$ cho mọi $s \in S$.
+Cho $\mathcal{C}$ là một phạm trù monoidal, và chọn một vật $X_s$ của $\mathcal{C}$ cho mỗi $s \in S$. Khi đó có đúng một hàm tử monoidal ngặt $\operatorname{ev}_X \colon \mathcal{F}(S) \to \mathcal{C}$ thỏa mãn $\operatorname{ev}_X(s) = X_s$ với mọi $s \in S$.
 :::
 
 ::: proof

@@ -46,13 +46,13 @@ Cho $L_n = L_{n - 1} \otimes x_n$ với $L_1 = x_1$ là từ đầu, và cho $R_
 $$ (L_{k - 1} \otimes x_k) \otimes u \to L_{k - 1} \otimes (x_k \otimes u) \quad \text{với } k = n - 1, n - 2, \dots, 2 . $$
 Đó là $n - 2$ bước, và từ cuối là $x_1 \otimes (x_2 \otimes \cdots)$ với mọi dấu ngoặc ở bên phải.
 
-*Cận trên.* Với một từ $w$, cho $m(w)$ là tổng, lấy trên mọi tích $u \otimes v$ trong $w$, của số chữ của nhân tử trái $u$. Một bước thay đổi hai trong số các tích. Trước bước đó, nhân tử trái của chúng là $x \otimes y$ và $x$. Sau bước đó, chúng là $x$ và $y$. Vậy bước này làm $m$ giảm đi số chữ của $x$, ít nhất là $1$. Trong $L_n$, các nhân tử trái có $1, 2, \dots, n - 1$ chữ. Trong $R_n$, mỗi nhân tử trong số $n - 1$ nhân tử trái là một chữ. Vậy một đường đi có nhiều nhất
+*Cận trên.* Với một từ $w$, cho $m(w)$ là tổng sau: với mỗi tích $u \otimes v$ trong $w$, ta cộng số chữ của nhân tử trái $u$. Một bước thay đổi hai trong số các tích. Trước bước đó, nhân tử trái của chúng là $x \otimes y$ và $x$. Sau bước đó, chúng là $x$ và $y$. Vậy bước này làm $m$ giảm đi số chữ của $x$, ít nhất là $1$. Trong $L_n$, các nhân tử trái có $1, 2, \dots, n - 1$ chữ. Trong $R_n$, mỗi nhân tử trong số $n - 1$ nhân tử trái là một chữ. Vậy một đường đi có nhiều nhất
 $$ m(L_n) - m(R_n) = \frac{n(n - 1)}{2} - (n - 1) = \frac{(n - 1)(n - 2)}{2} $$
 bước.
 
-*Một đường đi dài nhất.* Ta dùng quy nạp theo $n$. Với $n = 2$ không có bước nào phải làm. Với $n \ge 3$, trước hết đi từ $L_{n - 1}$ tới $R_{n - 1}$ bên trong nhân tử trái của $L_{n - 1} \otimes x_n$, bằng $\frac{(n - 2)(n - 3)}{2}$ bước. Sau đó đẩy $x_n$ tới đầu bên phải:
+*Một đường đi dài nhất.* Ta dùng quy nạp theo $n$. Với $n = 2$ không có bước nào phải làm. Với $n \ge 3$, trước hết đi từ $L_{n - 1}$ tới $R_{n - 1}$ bên trong nhân tử trái của $L_{n - 1} \otimes x_n$, bằng $\frac{(n - 2)(n - 3)}{2}$ bước. Sau đó đẩy $x_n$ tới tận cùng bên phải:
 $$ (x_1 \otimes (x_2 \otimes \cdots)) \otimes x_n \to x_1 \otimes ((x_2 \otimes \cdots) \otimes x_n) \to \cdots $$
-Một bước cho mỗi chữ $x_1, \dots, x_{n - 2}$ cho $R_n$. Tổng là $\frac{(n - 2)(n - 3)}{2} + (n - 2) = \frac{(n - 1)(n - 2)}{2}$.
+Làm một bước cho mỗi chữ $x_1, \dots, x_{n - 2}$, ta được $R_n$. Tổng là $\frac{(n - 2)(n - 3)}{2} + (n - 2) = \frac{(n - 1)(n - 2)}{2}$.
 :::
 
 Với năm nhân tử, các số là $3$ và $6$, tức hai đường đi của @sec:mlch-opening. @fig:mlch-routes vẽ chúng với độ đo $m$ làm độ cao.
@@ -63,16 +63,16 @@ Với năm nhân tử, các số là $3$ và $6$, tức hai đường đi của 
 
 ## Một chứng minh bằng cách viết lại
 
-Ta chứng minh định lý nhất quán cho các từ không có vật đơn vị từ đồ thị. Mỗi bước làm $m$ giảm, nên không có đường đi vô hạn. Nếu không có bước nào bắt đầu ở $w$, thì mọi nhân tử trái trong $w$ là một chữ, và $w$ là dạng chuẩn. Vậy mỗi đường đi mà ta kéo dài đến khi không thể tiếp tục sẽ kết thúc ở dạng chuẩn $r(\bar w)$. Ta khẳng định rằng mọi đường đi từ $w$ tới $r(\bar w)$ cho cùng một cấu xạ hình thức $n_w$. Ta dùng quy nạp theo $m(w)$. Cho hai đường đi bắt đầu bằng các bước $s \colon w \to w_1$ và $t \colon w \to w_2$. Nếu $s = t$, thì khẳng định cho $w_1$ kết thúc chứng minh. Nếu $s \neq t$, có hai trường hợp cho các tích mà $s$ và $t$ tác động:
+Ta dùng đồ thị để chứng minh định lý nhất quán cho các từ không có vật đơn vị. Mỗi bước làm $m$ giảm, nên không có đường đi vô hạn. Nếu không có bước nào bắt đầu ở $w$, thì mọi nhân tử trái trong $w$ là một chữ, và $w$ là dạng chuẩn. Vậy mỗi đường đi mà ta kéo dài đến khi không thể tiếp tục sẽ kết thúc ở dạng chuẩn $r(\bar w)$. Ta khẳng định rằng mọi đường đi từ $w$ tới $r(\bar w)$ cho cùng một cấu xạ hình thức $n_w$. Ta dùng quy nạp theo $m(w)$. Cho hai đường đi bắt đầu bằng các bước $s \colon w \to w_1$ và $t \colon w \to w_2$. Nếu $s = t$, thì khẳng định cho $w_1$ kết thúc chứng minh. Nếu $s \neq t$, có hai trường hợp cho các tích mà $s$ và $t$ tác động:
 
 - Tích này là nhân tử trái của tích kia. Khi đó một phần của $w$ là $((x \otimes y) \otimes z) \otimes u$, và $s$ và $t$ là các bước đầu của hai phía của ngũ giác.
 - Trong mọi trường hợp khác, hai bước thay đổi các phần tách rời, hoặc một bước xảy ra bên trong một trong các khối $x$, $y$, $z$ của bước kia. Khi đó ta có thể làm chúng theo thứ tự nào cũng được. Hình vuông giao hoán, vì $\otimes$ là một hàm tử hoặc vì $\alpha$ tự nhiên.
 
-Trong cả hai trường hợp, ta được một từ $w_3$ và các đường đi $w_1 \to w_3$ và $w_2 \to w_3$ khép lại một mặt giao hoán. Đi tiếp từ $w_3$ tới dạng chuẩn. Theo khẳng định cho $w_1$ và cho $w_2$, cả hai đường đi có thể đi qua $w_3$. Vì mặt này giao hoán, chúng bằng nhau.
+Trong cả hai trường hợp, ta được một từ $w_3$ và các đường đi $w_1 \to w_3$ và $w_2 \to w_3$ khép lại một mặt giao hoán. Đi tiếp từ $w_3$ tới dạng chuẩn. Theo khẳng định cho $w_1$ và cho $w_2$, cả hai đường đi có thể đi qua $w_3$. Vì mặt này giao hoán, chúng cho cùng một cấu xạ.
 
 Còn phải đi từ các đường đi tới mọi cấu xạ hình thức. Với mỗi bước $s \colon v \to w$, ta có $n_w \circ s = n_v$, theo khẳng định trên. Đây là một đẳng thức như trong @eq:mlch-claim, và nó chuyển sang các nghịch đảo và các hợp thành. Vậy mỗi cấu xạ hình thức $v \to w$ lập từ các phép kết hợp là $n_w^{-1} \circ n_v$.
 
-Ngũ giác là mặt duy nhất mà các quy tắc cho các hàm tử và các ánh xạ tự nhiên không cho. Với các vật đơn vị thì có nhiều trường hợp hơn, và ta cần tam giác cùng với hai tam giác khác của @thm:mnct-kelly. Chứng minh của Mac Lane có dạng này [@maclane1963natural].
+Ngũ giác là mặt duy nhất không suy ra được từ các quy tắc cho các hàm tử và các ánh xạ tự nhiên. Với các vật đơn vị thì có nhiều trường hợp hơn, và ta cần tam giác cùng với hai tam giác khác của @thm:mnct-kelly. Chứng minh của Mac Lane có dạng này [@maclane1963natural].
 
 ## Một chứng minh bằng chuẩn hóa
 
@@ -94,7 +94,7 @@ Họ $c_{p, v}$ nói rằng từ $v$ cũng chính là phép toán "thêm các ch
 
 ## Một trợ lý chứng minh làm gì
 
-Trong Lean, các phép kết hợp được viết ra, và một đẳng thức có thể chứa nhiều phép kết hợp. Chiến thuật `monoidal_coherence` chứng minh một đẳng thức giữa hai cấu xạ hình thức, bằng chứng minh chuẩn hóa. Chiến thuật `monoidal` xử lý một đẳng thức $f = g$ trong đó $f$ và $g$ còn chứa các cấu xạ khác $h_1, \dots, h_k$. Nó đưa cả hai vế về dạng
+Trong Lean, các phép kết hợp được viết ra, và một đẳng thức có thể chứa nhiều phép kết hợp. Chiến thuật `monoidal_coherence` chứng minh một đẳng thức giữa hai cấu xạ hình thức, theo cách chứng minh bằng chuẩn hóa. Chiến thuật `monoidal` xử lý một đẳng thức $f = g$ trong đó $f$ và $g$ còn chứa các cấu xạ khác $h_1, \dots, h_k$. Nó đưa cả hai vế về dạng
 $$ a_0 , \; h_1 , \; a_1 , \; h_2 , \; \dots , \; h_k , \; a_k , $$
 trong đó mỗi $a_i$ là hình thức và mỗi $h_i$ được nhân với các ánh xạ đồng nhất ở cả hai phía. Sau đó nó so sánh hai danh sách. Các phần hình thức bằng nhau theo tính nhất quán, và các cấu xạ $h_i$ phải như nhau ở cả hai vế. Một chiến thuật cũ hơn, `coherence`, làm gần như thế. Không chiến thuật nào như vậy tìm được một đẳng thức cần một tính chất của $h_i$, chẳng hạn $h_1 \circ h_2 = 1$. Đó là một bước mà bạn phải tự làm.
 

@@ -24,7 +24,7 @@ Các tiên đề của một phạm trù monoidal nói về bốn nhân tử, c�
 
 Có 14 cách đặt dấu ngoặc cho năm nhân tử (@sec:mnct-opening). Vẽ một đỉnh cho mỗi cách, và nối hai đỉnh bằng một cạnh nếu có một bước dẫn từ đỉnh thứ nhất tới đỉnh thứ hai. Chương trình của @sec:mlch-rewriting tìm được 21 cạnh. Kết quả là @fig:mlch-associahedron ở trang đầu của chương này. Các đỉnh và các cạnh là của một khối đa diện có chín mặt, gồm sáu ngũ giác và ba hình vuông.
 
-Hình này trả lời câu hỏi cho năm nhân tử. Đi một vòng quanh một mặt có năm cạnh: đó là tiên đề ngũ giác, với một khối ở chỗ của một nhân tử, hoặc được nhân thêm với một nhân tử nữa. Đi quanh một hình vuông: hai bước của nó thay đổi hai phần tách rời của từ, nên thứ tự của chúng không quan trọng. Nếu mỗi mặt giao hoán, thì hai đường đi quanh một hợp của các mặt cũng trùng nhau.
+Hình này trả lời câu hỏi cho năm nhân tử. Đi một vòng quanh một mặt có năm cạnh: đó là tiên đề ngũ giác, với một khối ở chỗ của một nhân tử, hoặc được nhân thêm với một nhân tử nữa. Đi quanh một hình vuông: hai bước của nó thay đổi hai phần tách rời của từ, nên thứ tự của chúng không quan trọng. Nếu mỗi mặt giao hoán, thì hai đường đi quanh một hợp của các mặt cũng cho cùng một đẳng cấu.
 
 Ta có thể làm như thế cho mọi từ không? Với sáu nhân tử có 42 đỉnh và 84 cạnh. Một máy tính có thể kiểm tra từng đồ thị này, nhưng không thể kiểm tra tất cả. Vật đơn vị làm cho việc này khó hơn. Các từ $a$, $Ia$, $I(Ia)$ và $(II)(aI)$ đều chỉ vật $a$, sai khác một đẳng cấu, nên ngay với một chữ đã có vô hạn từ.
 

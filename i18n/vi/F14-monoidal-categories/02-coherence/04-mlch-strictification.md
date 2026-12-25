@@ -11,7 +11,7 @@ Ta có một phạm trù ngặt $\mathcal{E}(\mathcal{C})$ và một ứng viên
 ## Định lý
 
 ::: theorem thm:mlch-strictification (Phép ngặt hóa)
-Cho $\mathcal{C}$ là một phạm trù monoidal. Với một vật $A$ và một cấu xạ $f \colon A \to B$, cho
+Cho $\mathcal{C}$ là một phạm trù monoidal. Với một vật $A$ và một cấu xạ $f \colon A \to B$, đặt
 $$ \Lambda(A) = (A \otimes - , \, \alpha_{A, -, -}) , \qquad \Lambda(f)_X = f \otimes 1_X . $$
 Với các ánh xạ $\varphi_{A, B} \colon \Lambda(A) \otimes \Lambda(B) \to \Lambda(A \otimes B)$ và $\varphi_0 \colon 1 \to \Lambda(I)$ cho tại $X$ bởi
 $$ (\varphi_{A, B})_X = \alpha_{A, B, X}^{-1} , \qquad (\varphi_0)_X = \lambda_X^{-1} , $$ {#eq:mlch-lambda-structure}
@@ -75,7 +75,7 @@ $$ K^m \otimes K^n \to K^{mn} , \qquad e_i \otimes e_k \mapsto e_{in + k} \qquad
 làm cho hàm tử này là monoidal mạnh. Với ba nhân tử, hai cách đánh số vectơ cơ sở $e_i \otimes e_k \otimes e_l$ của $K^m \otimes K^n \otimes K^p$ cho $(in + k)p + l$ và $i(np) + (kp + l)$, cùng một số.
 :::
 
-Trong mô hình này, mỗi lớp không gian đẳng cấu có một vật, là số $n$. Trong ví dụ tiếp theo, phép ngặt hóa phải giữ các vật khác nhau mà đẳng cấu.
+Trong mô hình này, mỗi lớp không gian đẳng cấu có một vật, là số $n$. Trong ví dụ tiếp theo, phép ngặt hóa phải giữ các vật đẳng cấu nhưng khác nhau.
 
 ::: example ex:mlch-graded-strict (Phép ngặt hóa của các không gian phân bậc với một đối chu trình)
 Cho $\omega$ là một 3-đối chu trình chuẩn hóa của $G$, và $\mathcal{C} = \mathsf{Vect}_K(G, \omega)$. Ta xét các vật $K_a$, một bản sao của $K$ ở bậc $a$. Hàm tử $\Lambda(K_a) = K_a \otimes -$ dịch các bậc đi $a$, và $\gamma$ của nó là phép nhân với $\omega(a, x, y)$ trên các vectơ có bậc $x$ và $y$. Theo @eq:mlch-module-product, tích $\Lambda(K_a) \otimes \Lambda(K_b)$ dịch đi $ab$, và $\gamma$ của nó là phép nhân với
@@ -90,5 +90,5 @@ Phép ngặt hóa đã chuyển dấu từ phép kết hợp vào việc chọn 
 ::: check chk:mlch-strictification
 1. Chứng minh dùng tam giác ở đâu?
 2. Cho $\mathcal{C}$ là ngặt. $\Lambda \colon \mathcal{C} \to \mathcal{E}(\mathcal{C})$ có là một hàm tử ngặt không? Nó có là một đẳng cấu phạm trù không?
-3. @thm:mlch-strictification nói gì cho một vị nhóm $M$, xem như một phạm trù monoidal chỉ có các cấu xạ đồng nhất?
+3. @thm:mlch-strictification cho ta điều gì với một vị nhóm $M$, xem như một phạm trù monoidal chỉ có các cấu xạ đồng nhất?
 :::
