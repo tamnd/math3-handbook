@@ -2,13 +2,13 @@
 title: The unit
 ---
 
-In the category of sets, $\lambda_1$ and $\rho_1$ are both the map $1 \times 1 \to 1$. For vector spaces, $\lambda_K$ and $\rho_K$ are both the map $K \otimes K \to K$, $c \otimes d \mapsto cd$. In sets we can also compare two maps $(1 \times A) \times B \to A \times B$. We can remove the point from $1 \times A$ at once, or move the brackets first and then remove it from $1 \times (A \times B)$:
+For vector spaces, $\lambda_K$ and $\rho_K$ are both the map $K \otimes K \to K$, $c \otimes d \mapsto cd$. For sets there are two ways from $(1 \times A) \times B$ to $A \times B$. We remove the point at once, or we move the brackets first:
 $$ ((\ast, a), b) \mapsto (a, b) , \qquad ((\ast, a), b) \mapsto (\ast, (a, b)) \mapsto (a, b) . $$
-The results agree. The definition of a monoidal category has no axiom about this. Do we have to add one, or does it follow?
+The results agree. The definition of a monoidal category has no axiom about either fact. Do we have to add one, or does it follow?
 
 ## The unit forgets nothing
 
-A proof about units needs a way to remove an extra factor $I$. The next lemma gives it.
+To prove an equation, we will multiply it by $I$ and remove this factor at the end.
 
 ::: lemma lem:mnct-cancel (Cancellation of the unit)
 Let $f, g \colon A \to B$ be morphisms of a monoidal category.
@@ -34,10 +34,10 @@ $$ \rho_{A \otimes B} = (1_A \otimes \rho_B) \circ \alpha_{A, B, I} , $$ {#eq:mn
 $$ \lambda_I = \rho_I . $$ {#eq:mnct-kelly-unit}
 :::
 
-The triangle removes a unit from the middle, and @eq:mnct-kelly-left removes a unit from the left end. The plan is to bring the unit into the middle: we multiply by one more object $X$ on the left and use the pentagon for $X, I, A, B$. This proves @eq:mnct-kelly-left with $1_X \otimes -$ in front of both sides, as @fig:mnct-kelly shows. Then we take $X = I$ and cancel. The second equation is the mirror image, and the third follows from the first.
+The triangle removes a unit from the middle, and @eq:mnct-kelly-left removes one from the left end. So we bring the unit into the middle: we multiply by one more object $X$ on the left and use the pentagon for $X, I, A, B$, as @fig:mnct-kelly shows. Then we take $X = I$ and cancel.
 
 ::: figure fig:mnct-kelly {fig=f14-mnct-kelly width=0.95}
-The proof of the first equation of Kelly's theorem. The outer arrows form the pentagon for $X$, $I$, $A$ and $B$, written $XA$ for $X \otimes A$. The two objects inside have no unit, and each arrow from the pentagon to one of them removes it. The two triangles marked "triangle" are the triangle axiom, the two faces marked "nat" are naturality of $\alpha$. The face with the question mark is the only one left, so it commutes too. It is $1_X \otimes -$ applied to the first equation of the theorem.
+The proof of the first equation of Kelly's theorem. The outer arrows form the pentagon for $X$, $I$, $A$ and $B$, written $XA$ for $X \otimes A$. The two objects inside have no unit. The faces marked "triangle" commute by the triangle axiom, and those marked "nat" by the naturality of $\alpha$. So the face with the question mark commutes too. It is $1_X \otimes -$ applied to the first equation.
 :::
 
 ::: proof
@@ -64,9 +64,9 @@ $$ \lambda_I \otimes 1_I = \lambda_{I \otimes I} \circ \alpha_{I, I, I} = (1_I \
 By part 2 of @lem:mnct-cancel, $\lambda_I = \rho_I$.
 :::
 
-Mac Lane's first list of axioms contained these three equations [@maclane1963natural]. Kelly showed that they follow from the other two [@kelly1964]. For us this means less work: a new example needs a check of the pentagon and of the triangle, and nothing else.
+Kelly showed this in 1964 [@kelly1964]. For us it means less work: a new example needs a check of the pentagon and of the triangle, and nothing else.
 
-*A pitfall.* The equation $\lambda_I = \rho_I$ compares two maps $I \otimes I \to I$. For another object $A$, the maps $\lambda_A \colon I \otimes A \to A$ and $\rho_A \colon A \otimes I \to A$ start at different objects, so the equation $\lambda_A = \rho_A$ has no meaning.
+*A pitfall.* For another object $A$ the equation $\lambda_A = \rho_A$ has no meaning, since $\lambda_A$ starts at $I \otimes A$ and $\rho_A$ at $A \otimes I$.
 
 ## How many units are there?
 

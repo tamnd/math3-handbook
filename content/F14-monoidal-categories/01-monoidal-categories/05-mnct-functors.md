@@ -2,17 +2,17 @@
 title: Functors and transformations
 ---
 
-The forgetful functor from representations to vector spaces keeps the tensor product. The forgetful functor from vector spaces to sets does not: a tensor is not a pair. But each pair $(v, w)$ gives a tensor $v \otimes w$. Such a map in one direction is often all that we have, and it is often enough.
+The forgetful functor from representations to vector spaces keeps the tensor product. The forgetful functor from vector spaces to sets does not: a tensor is not a pair. But each pair $(v, w)$ gives a tensor $v \otimes w$. Such a map in one direction is often enough.
 
 ## Lax, oplax and strong
 
 We recall @def:mcc-monoidal-functor. A lax monoidal functor $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ has a natural transformation $\varphi_{A, B} \colon F(A) \otimes F(B) \to F(A \otimes B)$ and a morphism $\varphi_0 \colon I \to F(I)$ with
 $$ F(\alpha_{A, B, C}) \circ \varphi_{A \otimes B, C} \circ (\varphi_{A, B} \otimes 1) = \varphi_{A, B \otimes C} \circ (1 \otimes \varphi_{B, C}) \circ \alpha_{F(A), F(B), F(C)} , $$ {#eq:mnct-lax-assoc}
 $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) = \lambda_{F(A)} , \qquad F(\rho_A) \circ \varphi_{A, I} \circ (1 \otimes \varphi_0) = \rho_{F(A)} . $$ {#eq:mnct-lax-unit}
-@fig:mnct-lax shows them. The functor is strong monoidal if $\varphi_0$ and all $\varphi_{A, B}$ are isomorphisms, and we call this a *monoidal functor*. Many texts use the words "monoidal functor" for the lax ones, so look at the definition when you open another book.
+@fig:mnct-lax shows them. The functor is strong monoidal if $\varphi_0$ and all $\varphi_{A, B}$ are isomorphisms, and we call this a *monoidal functor*. Some books use these words for the lax ones.
 
 ::: figure fig:mnct-lax {fig=f14-mnct-lax width=0.95}
-The two kinds of equations of a lax monoidal functor $F$, written $FA$ for $F(A)$ and $AB$ for $A \otimes B$. Left: three factors. The two routes from $(FA \, FB) FC$ to $F(A(BC))$ agree. Right: the unit. The route through $F(IA)$ gives the unit map of $FA$. An oplax functor has the arrows $\varphi$ and $\varphi_0$ in the other direction.
+The equations of a lax monoidal functor $F$, written $FA$ for $F(A)$ and $AB$ for $A \otimes B$. Left: three factors. The two routes from $(FA \, FB) FC$ to $F(A(BC))$ agree. Right: the unit. The route through $F(IA)$ gives the unit map of $FA$. An oplax functor has the arrows $\varphi$ and $\varphi_0$ in the other direction.
 :::
 
 ::: definition def:mnct-oplax (Oplax monoidal functor)
@@ -23,17 +23,16 @@ $$ \lambda_{F(A)} \circ (\psi_0 \otimes 1) \circ \psi_{I, A} = F(\lambda_A) , \q
 
 The opposite category $\mathcal{C}^{\mathrm{op}}$ of a monoidal category is monoidal with the same product and with the inverse maps $\alpha^{-1}$, $\lambda^{-1}$ and $\rho^{-1}$. An oplax functor $\mathcal{C} \to \mathcal{D}$ is the same as a lax functor $\mathcal{C}^{\mathrm{op}} \to \mathcal{D}^{\mathrm{op}}$. So each statement on lax functors gives one on oplax functors. If $\varphi$ and $\varphi_0$ are isomorphisms, then $(F, \varphi, \varphi_0)$ is lax exactly if $(F, \varphi^{-1}, \varphi_0^{-1})$ is oplax.
 
-::: example ex:mnct-functors (Five functors)
-1. *Representations.* The forgetful functor $\operatorname{Rep}_K(G) \to \mathsf{Vect}_K$ is monoidal. The spaces $F(V) \otimes F(W)$ and $F(V \otimes W)$ are the same, and $\varphi$ and $\varphi_0$ are identities. The functor $\mathsf{Vect}_K(G) \to \mathsf{Vect}_K$ that forgets the degrees is monoidal in the same way.
+::: example ex:mnct-functors (Four functors)
+1. *Representations.* The forgetful functor $\operatorname{Rep}_K(G) \to \mathsf{Vect}_K$ is monoidal. Here $\varphi$ and $\varphi_0$ are identities. The functor $\mathsf{Vect}_K(G) \to \mathsf{Vect}_K$ that forgets the degrees is monoidal in the same way.
 2. *Power sets.* Let $P(X)$ be the set of the subsets of $X$, and for $f \colon X \to Y$ let $P(f)(S) = f(S)$. With $\varphi(S, T) = S \times T$ and $\varphi_0(\ast) = \{\ast\}$ this is a lax functor from $(\mathsf{Set}, \times, 1)$ to itself. It cannot be strong with any other maps, since $P(1)$ has two elements and $1$ has one (@exr:mnct-power-set).
-3. *Free vector spaces.* The functor $X \mapsto K^{(X)}$ is monoidal from $(\mathsf{Set}, \times, 1)$ to $(\mathsf{Vect}_K, \otimes, K)$, by @prop:mcc-free-strong. It turns pairs into tensors: $e_x \otimes e_y \mapsto e_{(x, y)}$.
+3. *Free vector spaces.* The functor $X \mapsto K^{(X)}$ is monoidal from $(\mathsf{Set}, \times, 1)$ to $(\mathsf{Vect}_K, \otimes, K)$, by @prop:mcc-free-strong. Here $\varphi(e_x \otimes e_y) = e_{(x, y)}$.
 4. *Dual spaces.* The dual space reverses arrows, so it is a functor $V \mapsto V^*$ from $\mathsf{Vect}_K^{\mathrm{op}}$ to $\mathsf{Vect}_K$. It is lax with
 $$ \varphi \colon V^* \otimes W^* \to (V \otimes W)^* , \qquad \varphi(f \otimes g)(v \otimes w) = f(v) g(w) , $$
 and with the isomorphism $\varphi_0 \colon K \to K^*$ that sends $c$ to multiplication by $c$. On finite-dimensional spaces $\varphi$ is an isomorphism, since it sends a product of dual bases to the dual basis. For $V = W = K^{(\mathbb{N})}$ it is not surjective. The linear form $\beta$ with $\beta(e_i \otimes e_j) = 1$ for $i = j$ and $0$ otherwise is not a finite sum of forms $f \otimes g$, because its matrix does not have finite rank.
-5. *Monoids.* For two monoids as monoidal categories with identity morphisms only, a lax functor is a map $F$ with $F(m) F(n) = F(mn)$ and $1 = F(1)$. This is a homomorphism.
 :::
 
-*A pitfall.* The words "$F$ is monoidal" suggest a property of $F$. But $\varphi$ and $\varphi_0$ are data, and one functor can have many. Take the identity functor of $\mathsf{Vect}_K$ and an element $c \neq 0$ of $K$. Then $\varphi_{V, W} = c$ and $\varphi_0 = c^{-1}$, both as multiplications, satisfy @eq:mnct-lax-assoc, where each side has the factor $c^2$, and @eq:mnct-lax-unit, where the factors cancel. So the identity functor has at least as many monoidal structures as $K$ has nonzero elements.
+*A pitfall.* "$F$ is monoidal" is not a property of $F$: the maps $\varphi$ and $\varphi_0$ are data, and one functor can have many. Take the identity functor of $\mathsf{Vect}_K$ and an element $c \neq 0$ of $K$. Then $\varphi_{V, W} = c$ and $\varphi_0 = c^{-1}$, both as multiplications, satisfy @eq:mnct-lax-assoc, where each side has the factor $c^2$, and @eq:mnct-lax-unit, where the factors cancel.
 
 ## Composites
 
@@ -53,7 +52,7 @@ The equation for $\rho$ is the same with the factors exchanged. If all maps are 
 
 ## Points of an object
 
-An element of a set $X$ is a map $1 \to X$, and a vector of $V$ is a linear map $K \to V$. In each monoidal category we can call a morphism $I \to A$ a point of $A$.
+An element of a set $X$ is a map $1 \to X$, and a vector of $V$ is a linear map $K \to V$. In each monoidal category we call a morphism $I \to A$ a point of $A$.
 
 ::: proposition prop:mnct-points (Points form a lax monoidal functor)
 Let $\mathcal{C}$ be a locally small monoidal category. The functor $\operatorname{Hom}(I, -) \colon \mathcal{C} \to \mathsf{Set}$ is lax monoidal for the product of sets, with
@@ -66,7 +65,7 @@ $$ \alpha_{A, B, C} \circ ((x \otimes y) \otimes z) \circ (\lambda_I^{-1} \otime
 and the other side sends it to $(x \otimes (y \otimes z)) \circ (1_I \otimes \lambda_I^{-1}) \circ \lambda_I^{-1}$. By the triangle and $\rho_I = \lambda_I$ we have $(1_I \otimes \lambda_I) \circ \alpha_{I, I, I} = \lambda_I \otimes 1_I$. So $\alpha_{I, I, I} \circ (\lambda_I^{-1} \otimes 1_I) = 1_I \otimes \lambda_I^{-1}$, and the sides agree. For the unit, $\lambda_A \circ (1_I \otimes y) \circ \lambda_I^{-1} = y$ by the naturality of $\lambda$. In the same way $\rho_A \circ (x \otimes 1_I) \circ \rho_I^{-1} = x$, and $\rho_I = \lambda_I$ again.
 :::
 
-For $K$-spaces this is the forgetful functor to sets with $\varphi(v, w) = v \otimes w$. For representations a point of $V$ is a vector $v$ with $gv = v$ for all $g$, and $\operatorname{Hom}(I, V)$ is the set of the invariants $V^G$. The proposition says that $v \otimes w$ is invariant if $v$ and $w$ are. The converse is false. For the group $\{1, -1\}$ acting on $K$ by multiplication, with $1 \neq -1$ in $K$, the only invariant of $K$ is $0$, but $1 \otimes 1$ is invariant. So $\operatorname{Hom}(I, -)$ is not strong in general.
+For $K$-spaces this is the forgetful functor to sets with $\varphi(v, w) = v \otimes w$. For representations the points of $V$ are the invariant vectors, those with $gv = v$ for all $g$. The proposition says that $v \otimes w$ is invariant if $v$ and $w$ are.
 
 ## Transformations
 
@@ -79,7 +78,7 @@ for all objects $A$ and $B$.
 The composite of two monoidal natural transformations is monoidal, and if each $\theta_A$ is an isomorphism, then $\theta^{-1}$ is monoidal. To see the second statement, compose @eq:mnct-transformation with $\theta_{A \otimes B}^{-1}$ and with $\theta_A^{-1} \otimes \theta_B^{-1}$.
 
 ::: example ex:mnct-transformations (Two transformations)
-1. The maps $\theta_X \colon X \to P(X)$, $x \mapsto \{x\}$, form a monoidal natural transformation from the identity functor to the power set functor, since $\{x\} \times \{y\} = \{(x, y)\}$.
+1. The maps $X \to P(X)$, $x \mapsto \{x\}$, form a monoidal natural transformation from the identity functor to the power set functor, since $\{x\} \times \{y\} = \{(x, y)\}$.
 2. Let $F$ be the identity functor of $\mathsf{Vect}_K$ with $\varphi = c$ and $\varphi_0 = c^{-1}$, as in the pitfall, and let $G$ be the identity functor with identity maps. Multiplication by $t \in K$ is a natural transformation $F \Rightarrow G$. The equations @eq:mnct-transformation say $tc = t^2$ and $t c^{-1} = 1$. So $t = c$ is the only solution. The many structures on the identity functor are different, but they are all isomorphic.
 :::
 

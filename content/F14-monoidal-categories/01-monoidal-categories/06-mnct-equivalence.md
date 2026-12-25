@@ -2,11 +2,11 @@
 title: Equivalences
 ---
 
-The matrix category and the category of finite-dimensional spaces are equivalent (@thm:eqv-mat-vect). The functor $n \mapsto K^n$ respects the products. Does its inverse, which needs a basis of each space, respect them too? We first answer a more general question about adjoint functors, and the answer for equivalences then takes a few lines.
+The functor $n \mapsto K^n$ from matrices to finite-dimensional spaces is an equivalence (@thm:eqv-mat-vect), and it respects the products. Does its inverse, which needs a basis of each space, respect them too? We first answer a more general question about adjoint functors.
 
 ## Adjoint pairs
 
-Let $L \colon \mathcal{C} \to \mathcal{D}$ be left adjoint to $R \colon \mathcal{D} \to \mathcal{C}$, with unit $\eta \colon 1 \Rightarrow R \circ L$ and counit $\varepsilon \colon L \circ R \Rightarrow 1$. A morphism $h \colon L(A) \to X$ has the transpose $R(h) \circ \eta_A \colon A \to R(X)$, and $f \colon A \to R(X)$ has the transpose $\varepsilon_X \circ L(f) \colon L(A) \to X$. These are inverse bijections (@thm:adj-unit-counit). For free vector spaces and the forgetful functor, the map $V \times W \to V \otimes W$ on the right side of the adjunction comes from the isomorphism $K^{(X \times Y)} \cong K^{(X)} \otimes K^{(Y)}$ on the left side. This is general.
+Let $L \colon \mathcal{C} \to \mathcal{D}$ be left adjoint to $R \colon \mathcal{D} \to \mathcal{C}$, with unit $\eta \colon 1 \Rightarrow R \circ L$ and counit $\varepsilon \colon L \circ R \Rightarrow 1$. A morphism $h \colon L(A) \to X$ has the transpose $R(h) \circ \eta_A \colon A \to R(X)$, and $f \colon A \to R(X)$ has the transpose $\varepsilon_X \circ L(f) \colon L(A) \to X$. These are inverse bijections (@thm:adj-unit-counit).
 
 ::: theorem thm:mnct-adjoint (Monoidal structures on adjoint functors)
 Let $\mathcal{C}$ and $\mathcal{D}$ be monoidal categories and $L \dashv R$ as above.
@@ -19,10 +19,10 @@ $$ \psi_{A, B} = \varepsilon_{L(A) \otimes L(B)} \circ L\bigl( \varphi_{L(A), L(
 4. Let $\psi$ and $\varphi$ correspond, and let $\psi$ and $\psi_0$ be isomorphisms. Then $\eta$ and $\varepsilon$ are monoidal natural transformations for the composites $R \circ L$ and $L \circ R$ of @prop:mnct-compose.
 :::
 
-The morphisms $\psi$ and $\varphi$ are called *mates*. @fig:mnct-mates shows how one becomes the other. The plan of the proof: the formula @eq:mnct-mate says that two maps are transposes of each other. We rewrite this as two square equations, @eq:mnct-mate-counit and @eq:mnct-mate-unit. Then we prove each axiom for $\varphi$ by taking transposes of both sides and moving all $\varepsilon$ to the left.
+The morphisms $\psi$ and $\varphi$ are called *mates*. @fig:mnct-mates shows how one becomes the other. The plan of the proof: we write @eq:mnct-mate as two equations between composites, @eq:mnct-mate-counit and @eq:mnct-mate-unit. Then we prove each axiom for $\varphi$ by taking transposes of both sides and moving all $\varepsilon$ to the left.
 
 ::: figure fig:mnct-mates {fig=f14-mnct-mates width=0.95}
-An oplax structure on a left adjoint $L$ becomes a lax structure on the right adjoint $R$. The three arrows on top and on the right are the unit $\eta$, then $R$ applied to $\psi$, then $R$ applied to the two counits. Their composite is $\varphi$. The lower row is the case of free vector spaces and the forgetful functor: a pair of vectors becomes a basis vector, then a tensor of basis vectors, and then the tensor $v \otimes w$.
+An oplax structure on a left adjoint $L$ becomes a lax structure on the right adjoint $R$. The three arrows on top and on the right are the unit $\eta$, then $R$ applied to $\psi$, then $R$ applied to the two counits. Their composite is $\varphi$. The lower row is the case of free vector spaces and the forgetful functor.
 :::
 
 ::: proof
@@ -47,9 +47,7 @@ We used the naturality of $\psi$ with $\varepsilon_I \circ L(\varphi_0) = \psi_0
 *Part 4.* The composite $R \circ L$ has the structure $\chi = R(\psi^{-1}) \circ \varphi_{L(A), L(B)}$, and @eq:mnct-mate-unit says $\eta_{A \otimes B} = \chi_{A, B} \circ (\eta_A \otimes \eta_B)$. This is the first equation of @eq:mnct-transformation for $\eta$. The composite $L \circ R$ has the structure $L(\varphi_{X, Y}) \circ \psi_{R(X), R(Y)}^{-1}$, and @eq:mnct-mate-counit is the equation for $\varepsilon$. The unit equations are $\varphi_0 = R(\psi_0) \circ \eta_I$ and $\psi_0 = \varepsilon_I \circ L(\varphi_0)$.
 :::
 
-For the free vector space functor, $\psi(e_{(x, y)}) = e_x \otimes e_y$. The theorem gives the lax structure
-$$ (v, w) \mapsto e_{(v, w)} \mapsto e_v \otimes e_w \mapsto v \otimes w $$
-on the forgetful functor. This is the one from F6. Note the directions: a strong left adjoint gives a right adjoint that is lax and often not strong.
+For the free vector space functor, $\psi(e_{(x, y)}) = e_x \otimes e_y$. The theorem gives the forgetful functor the lax structure $(v, w) \mapsto e_{(v, w)} \mapsto e_v \otimes e_w \mapsto v \otimes w$. So a strong left adjoint gives a right adjoint that is lax and often not strong.
 
 ## Equivalences of monoidal categories
 
@@ -57,7 +55,7 @@ on the forgetful functor. This is the one from F6. Note the directions: a strong
 A **monoidal equivalence** is a strong monoidal functor $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ such that $F$ is an equivalence of categories. If there is one, then $\mathcal{C}$ and $\mathcal{D}$ are monoidally equivalent.
 :::
 
-The definition asks nothing of the inverse functor. The next theorem says that nothing is missing. By @thm:adj-adjoint-equivalence each equivalence has an adjoint quasi-inverse: a functor $G$ with natural isomorphisms $\eta \colon 1 \Rightarrow G \circ F$ and $\varepsilon \colon F \circ G \Rightarrow 1$ that satisfy the triangle identities.
+The definition asks nothing of the inverse functor. By @thm:adj-adjoint-equivalence each equivalence has an adjoint quasi-inverse: a functor $G$ with natural isomorphisms $\eta \colon 1 \Rightarrow G \circ F$ and $\varepsilon \colon F \circ G \Rightarrow 1$ that satisfy the triangle identities.
 
 ::: theorem thm:mnct-equivalence (The inverse of a monoidal equivalence)
 Let $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ be a monoidal equivalence, and let $(G, \eta, \varepsilon)$ be an adjoint quasi-inverse of $F$. Then there is exactly one strong monoidal structure $(\gamma, \gamma_0)$ on $G$ for which $\eta$ and $\varepsilon$ are monoidal natural transformations.
@@ -71,11 +69,11 @@ $$ \varepsilon_{X \otimes Y} \circ F(\gamma_{X, Y}) \circ \varphi_{G(X), G(Y)} =
 All maps here except $F(\gamma_{X, Y})$ and $F(\gamma_0)$ are given isomorphisms, so these two are determined. Since $F$ is faithful (@thm:eqv-criterion), $\gamma$ and $\gamma_0$ are determined.
 :::
 
-The proof of the uniqueness uses $\varepsilon$ only. So we need the triangle identities for the existence. Take $F = G = 1$ on $\mathsf{Vect}_K$ with $\varepsilon = 1$ and $\eta = c$, where $c \neq 0, 1$. If $\varepsilon$ is monoidal, then $\gamma = 1$, and then $\eta$ is monoidal only for $c = c^2$. So for an arbitrary quasi-inverse the statement is false.
+For an arbitrary quasi-inverse the statement is false. Take $F = G = 1$ on $\mathsf{Vect}_K$ with $\varepsilon = 1$ and $\eta = c$, where $c \neq 0, 1$. If $\varepsilon$ is monoidal, then $\gamma = 1$, and then $\eta$ is monoidal only for $c = c^2$.
 
 ## Transport of structure
 
-Often one category has a product, and we want to have it on an equivalent category, for example on a skeleton.
+Can we move a product to an equivalent category, for example to a skeleton?
 
 ::: proposition prop:mnct-transport (Transport of a monoidal structure)
 Let $\mathcal{D}$ be a monoidal category, $\mathcal{C}$ a category and $F \colon \mathcal{C} \to \mathcal{D}$ a fully faithful functor. Suppose that we choose
@@ -102,10 +100,10 @@ For $e = \alpha_{A, B, C}$ this is the definition of $\alpha$. For $e = \alpha_{
 1. *Matrices from ordered bases.* Let $F \colon \mathrm{Mat}_K \to \mathsf{Vect}_K$ be the functor $n \mapsto K^n$, with the basis $e_0, \dots, e_{n-1}$. Choose $m \boxtimes n = mn$ and
 $$ \varphi_{m, n} \colon K^m \otimes K^n \to K^{mn} , \qquad e_i \otimes e_k \mapsto e_{in + k} . $$
 This is the order of the Kronecker product. So $A \boxtimes B$ is the Kronecker product of matrices, and the associator sends $e_{(in + k)p + l}$ to $e_{i(np) + (kp + l)}$, which is the same vector. The transported structure is the strict one of the table in @sec:mnct-examples. If we order the pairs by columns, with $e_i \otimes e_k \mapsto e_{i + km}$, we get $B \boxtimes A$ in the place of $A \boxtimes B$, and it is strict too.
-2. *Finite sets.* The sets $[n] = \{0, \dots, n - 1\}$ form a skeleton of the category of finite sets. With $[m] \boxtimes [n] = [mn]$ and the bijections $(i, k) \mapsto in + k$ we get a monoidal structure on the skeleton with $(f \boxtimes g)(in + k) = f(i) n' + g(k)$ for $f \colon [m] \to [m']$ and $g \colon [n] \to [n']$. The associator is the identity for the same reason as before.
+2. *Finite sets.* The sets $[n] = \{0, \dots, n - 1\}$ form a skeleton of the category of finite sets. With $[m] \boxtimes [n] = [mn]$ and the bijections $(i, k) \mapsto in + k$ we get a monoidal structure on the skeleton with $(f \boxtimes g)(in + k) = f(i) n' + g(k)$ for $f \colon [m] \to [m']$ and $g \colon [n] \to [n']$. The associator is the identity again.
 :::
 
-In both examples a good choice of $\varphi$ gives a strict structure. Can we always choose so well? Chapter 2 shows that each monoidal category is equivalent to a strict one. For the skeleton itself the answer is no: the next section has a category for which, as Chapter 2 proves, no choice on a skeleton is strict.
+In both examples a good choice of $\varphi$ gives a strict structure. On a skeleton this is not always possible: the next section has a category for which, as Chapter 2 proves, no choice is strict.
 
 ::: check chk:mnct-equivalence
 1. In @thm:mnct-adjoint let $L$ be strong. Does $R$ have to be strong? Give an example.

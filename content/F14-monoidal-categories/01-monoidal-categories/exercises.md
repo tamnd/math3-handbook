@@ -63,14 +63,12 @@ Let $\omega \colon G^3 \to K^\times$ be a 3-cocycle.
 :::
 
 ::: exercise exr:mnct-z3 {level=3}
-Let $K = \mathbb{C}$, $\zeta = e^{2 \pi i/3}$ and $\omega_k(a, b, c) = \zeta^{k a \kappa(b, c)}$ on $\mathbb{Z}/3$, for $k = 0, 1, 2$.
+For $0 \le b, c < n$ let $\kappa(b, c) = 1$ if $b + c \ge n$, and $0$ otherwise. This is the carry when we add $b$ and $c$ modulo $n$. For $\zeta \in K$ with $\zeta^n = 1$ let
+$$ \omega_\zeta(a, b, c) = \zeta^{a \kappa(b, c)} \qquad (0 \le a, b, c < n) . $$ {#eq:mnct-cyclic}
 
-1. At how many of the $27$ triples is $\omega_1$ different from $1$?
-2. Show that the identity functor extends to a strong monoidal functor $\mathsf{Vect}_{\mathbb{C}}(\mathbb{Z}/3, \omega_k) \to \mathsf{Vect}_{\mathbb{C}}(\mathbb{Z}/3, \omega_l)$ only for $k = l$.
-:::
-
-::: exercise exr:mnct-no-fibre-functor {level=3}
-Let the characteristic of $K$ be different from $2$, and let $\omega$ be the cocycle of @prop:mnct-z2. Show that there is no $K$-linear strong monoidal functor from $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ to $\mathsf{Vect}_K$. Hint: let $L$ be the image of $K_1$. Find its dimension, and compare the two ways to go from $(L \otimes L) \otimes L$ to $L$.
+1. Show that $\omega_\zeta$ is a normalized 3-cocycle of $\mathbb{Z}/n$. Hint: $\kappa(b, c) = (b + c - [b + c])/n$, where $[x]$ is the remainder of $x$ modulo $n$.
+2. For a 3-cocycle $\omega$ of $\mathbb{Z}/n$ let $N(\omega) = \prod_{j = 0}^{n - 1} \omega(1, j, 1)$. Show that $N(\partial \beta) = 1$ for each $\beta$ and that $N(\omega_\zeta) = \zeta$.
+3. Let $n = 3$, $K = \mathbb{C}$ and $\zeta, \xi \in \{1, e^{2 \pi i/3}, e^{4 \pi i/3}\}$. Show that the identity functor extends to a strong monoidal functor $\mathsf{Vect}_{\mathbb{C}}(\mathbb{Z}/3, \omega_\zeta) \to \mathsf{Vect}_{\mathbb{C}}(\mathbb{Z}/3, \omega_\xi)$ only for $\zeta = \xi$.
 :::
 
 ::: exercise exr:mnct-cyclic-classes {level=4 source=etingof2015}
@@ -78,9 +76,9 @@ Two 3-cocycles are in the same class if their quotient is a coboundary. Show tha
 :::
 
 ::: exercise exr:mnct-compute-z4 {level=2 compute=true}
-Use the package `cocycle` for $G = \mathbb{Z}/4$ and values that are powers of $i$.
+Use the package `cocycle` for $G = \mathbb{Z}/4$. The function `Carry(4, k)` is the cocycle @eq:mnct-cyclic for $\zeta = i^k$, and `Invariant` computes the exponent of $N(\omega)$.
 
-1. Check the pentagon for `Carry(4, k)` with $k = 0, 1, 2, 3$, and compute `Invariant`. Each check has $256$ equations.
+1. Check the pentagon for $k = 0, 1, 2, 3$, and compute `Invariant`. Each check has $256$ equations.
 2. Change the value of `Carry(4, 1)` at $(1, 1, 1)$ by the factor $i$. How many of the $256$ equations fail now?
 :::
 
@@ -103,6 +101,5 @@ example {C : Type*} [Category C] [MonoidalCategory C] :
 ## Talk about it
 
 - *Teach it.* Explain to a friend why the pentagon needs four factors and not three. Use the map $-\alpha$ on vector spaces, and let your friend count the signs.
-- A book writes $(A \times B) \times C = A \times (B \times C)$ for sets, "up to the usual identification". Which statements of this chapter are lost if you read all isomorphisms as equalities? Which ones stay?
-- Is it better to call the lax functors or the strong functors "monoidal functors"? Look at the examples in @sec:mnct-functors, and find an argument for each side.
-- Project: choose a group of order $4$ or $6$ and write a program that lists its normalized 3-cocycles with values $\pm 1$. Find out which of them differ by a coboundary. The group cohomology of A10 tells you what to expect.
+- A book writes $(A \times B) \times C = A \times (B \times C)$ for sets, "up to the usual identification". Which statements of this chapter are lost if you read all isomorphisms as equalities?
+- Project: choose a group of order $4$ or $6$ and write a program that lists its normalized 3-cocycles with values $\pm 1$. Find out which of them differ by a coboundary.

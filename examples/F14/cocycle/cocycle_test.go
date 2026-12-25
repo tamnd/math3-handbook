@@ -73,7 +73,7 @@ func TestConstant(t *testing.T) {
 	}
 }
 
-// TestCarry checks prop:mnct-cyclic for n up to 6. For n = 4 the pentagon
+// TestCarry checks exr:mnct-z3 for n up to 6. For n = 4 the pentagon
 // has 256 equations.
 func TestCarry(t *testing.T) {
 	for n := 1; n <= 6; n++ {

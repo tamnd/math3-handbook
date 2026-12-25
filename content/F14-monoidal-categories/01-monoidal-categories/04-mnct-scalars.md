@@ -2,11 +2,9 @@
 title: Scalars
 ---
 
-@sec:mnct-opening ended with a question: why do the endomorphisms of the unit commute in each example? We now have the tools. The set $\operatorname{End}(I)$ has two products. One is the composite $s \circ t$, and the other comes from $s \otimes t$. They are linked by the interchange law @eq:mnct-interchange, and that is enough.
+Why do the endomorphisms of the unit commute in each example of @sec:mnct-opening? The set $\operatorname{End}(I)$ has two products. One is the composite $s \circ t$, and the other comes from $s \otimes t$. The interchange law @eq:mnct-interchange links them, and that is enough.
 
 ## Two products on one set
-
-We forget the category for a moment and keep a set with two products.
 
 ::: theorem thm:mnct-eckmann-hilton (Eckmann-Hilton argument)
 Let $S$ be a set with two products $\cdot$ and $\star$. Let $e$ be a two-sided unit for $\cdot$, and $e'$ a two-sided unit for $\star$. Suppose that
@@ -24,7 +22,7 @@ So $a \cdot b = a \star b = b \star a$ for all $a$ and $b$, and the product is c
 $$ (a \cdot b) \cdot c = (a \cdot b) \cdot (e \cdot c) = (a \cdot e) \cdot (b \cdot c) = a \cdot (b \cdot c) . $$
 :::
 
-This is the **Eckmann-Hilton argument**. @fig:mnct-eckmann-hilton shows it as a movement. We did not assume that the products are associative. This comes out of the proof.
+This is the **Eckmann-Hilton argument**. @fig:mnct-eckmann-hilton shows it as a movement. Note that we did not assume the associative law.
 
 ::: figure fig:mnct-eckmann-hilton {fig=f14-mnct-eckmann-hilton width=0.95}
 The Eckmann-Hilton argument. Boxes side by side are multiplied with $\cdot$, and boxes one above the other with $\star$. By the interchange law a square of four boxes has one value, whether we first multiply the columns or the rows. The boxes with $e$ are empty space. So $a$ can move from its place above $b$ to a place below $b$, and the five squares have the same value.
@@ -48,11 +46,11 @@ The three statements of @sec:mnct-opening are this corollary for sets, for vecto
 
 ## Two actions
 
-A linear map can be multiplied by a scalar. In a monoidal category there are two ways to do this. For $s \in \operatorname{End}(I)$ and $f \colon A \to B$ let
+In a monoidal category there are two ways to multiply a morphism by a scalar. For $s \in \operatorname{End}(I)$ and $f \colon A \to B$ let
 $$ s \cdot f = \lambda_B \circ (s \otimes f) \circ \lambda_A^{-1} , \qquad f \cdot s = \rho_B \circ (f \otimes s) \circ \rho_A^{-1} . $$ {#eq:mnct-actions}
 Both are morphisms $A \to B$. By the interchange law and the naturality of $\lambda$, the first one is
 $$ s \cdot f = (s \cdot 1_B) \circ f = f \circ (s \cdot 1_A) . $$ {#eq:mnct-left-action}
-So $1_I \cdot f = f$, and $(s \circ t) \cdot f = (s \cdot 1_B) \circ (t \cdot 1_B) \circ f = s \cdot (t \cdot f)$. The monoid $\operatorname{End}(I)$ acts on $\operatorname{Hom}(A, B)$ from the left, and in the same way from the right. For sets of linear maps the two actions agree, since $cv = vc$ for the usual maps $\lambda$ and $\rho$. Is this so in general?
+So $1_I \cdot f = f$, and $(s \circ t) \cdot f = (s \cdot 1_B) \circ (t \cdot 1_B) \circ f = s \cdot (t \cdot f)$. The monoid $\operatorname{End}(I)$ acts on $\operatorname{Hom}(A, B)$ from the left, and in the same way from the right. For linear maps the two actions agree. Is this so in general?
 
 ::: proposition prop:mnct-two-actions (The two actions differ)
 There is a monoidal category with an object $A$ and a scalar $s$ such that $s \cdot 1_A \neq 1_A \cdot s$. In the category of $(\mathbb{C}, \mathbb{C})$-bimodules let $A = \overline{\mathbb{C}}$ be the group $\mathbb{C}$ with the actions
@@ -68,11 +66,11 @@ $$ z \mapsto z \otimes 1 \mapsto z \otimes i \mapsto z \cdot i = z \bar{\imath} 
 These are different for $z = 1$.
 :::
 
-So a scalar cannot always pass from one side of an object to the other. In the picture calculus of Chapter 3 this means that a number beside a line may not jump over the line. For a linear monoidal category over $K$ in the sense of @def:mnct-linear, the scalars $c 1_I$ with $c \in K$ act in the same way from both sides, because $\otimes$ is bilinear: both actions send $f$ to $cf$. The category of all $(\mathbb{C}, \mathbb{C})$-bimodules is $\mathbb{C}$-linear if $c$ multiplies a map from the left. But then $\overline{\mathbb{C}} \otimes (cf) = \bar{c} \, (\overline{\mathbb{C}} \otimes f)$, so $\otimes$ is not bilinear.
+So a scalar cannot always pass from one side of an object to the other. In a linear monoidal category over $K$ (@def:mnct-linear) this cannot happen for the scalars $c 1_I$ with $c \in K$: since $\otimes$ is bilinear, both actions send $f$ to $cf$. The category of all $(\mathbb{C}, \mathbb{C})$-bimodules is not of this kind.
 
 ## The center of a ring
 
-The scalars can carry more than a field. For the identity functor of modules they give a known object.
+For functors on modules the scalars are a known object.
 
 ::: proposition prop:mnct-center (Scalars of functors on modules)
 Let $R$ be a ring and $\mathsf{Mod}_R$ the category of left $R$-modules. In the monoidal category of functors $\mathsf{Mod}_R \to \mathsf{Mod}_R$, the monoid $\operatorname{End}(I)$ is isomorphic to the center of $R$. The central element $c$ corresponds to the natural transformation with the components $M \to M$, $m \mapsto cm$.
@@ -86,7 +84,7 @@ $$ \theta_M(m) = \theta_M(f(1)) = f(\theta_R(1)) = cm . $$
 For $M = R$ this gives $\theta_R(r) = cr$. But $\theta_R$ is $R$-linear, so $\theta_R(r) = r \theta_R(1) = rc$. So $c$ is central and $\theta = \theta^c$. Different central elements give different values at $1 \in R$.
 :::
 
-By @cor:mnct-scalars the center of a ring is commutative, which we knew. What is new is that the center of $R$ can be seen in the category of modules, without $R$. An equivalence $\mathsf{Mod}_R \simeq \mathsf{Mod}_{R'}$ carries the natural endomorphisms of one identity functor to those of the other. So the centers of $R$ and $R'$ are then isomorphic.
+So we can read the center of $R$ from the category of modules, without $R$. An equivalence $\mathsf{Mod}_R \simeq \mathsf{Mod}_{R'}$ carries the natural endomorphisms of one identity functor to those of the other. So the centers of $R$ and $R'$ are then isomorphic.
 
 ::: check chk:mnct-scalars
 1. Where does the proof of @cor:mnct-scalars use Kelly's theorem?

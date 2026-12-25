@@ -44,7 +44,6 @@ title: Solutions
 1. The equation is $\omega(1, 1, 1) \, \omega(0, 0, 1) \, \omega(0, 1, 1) = \omega(0, 1, 0) \, \omega(1, 1, 1)$, that is $(-1) \cdot 1 \cdot 1 = 1 \cdot (-1)$.
 2. Then $-1 = 1$, so $\omega$ is the constant $1$. This is $\partial \beta$ for $\beta = 1$.
 3. The equation says $(-1)^3 = (-1)^2$. So it is a cocycle only if $K$ has characteristic $2$. This is the map $-\alpha$ of @sec:mnct-opening.
-4. We have $2 + 1 \ge 3$, so $\kappa(2, 1) = 1$ and the value is $\zeta^2 = e^{4 \pi i/3}$.
 :::
 
 ## Exercises
@@ -112,26 +111,25 @@ In the right-hand side $\partial \beta(a, b, cd) \, \partial \beta(ab, c, d)$ th
 :::
 
 ::: solution exr:mnct-z3
-1. We need $a \neq 0$ and $b + c \ge 3$. The pairs $(b, c)$ are $(1, 2)$, $(2, 1)$ and $(2, 2)$. So there are $2 \cdot 3 = 6$ triples.
-2. By @prop:mnct-coboundary the functor exists exactly if $\omega_l/\omega_k$ is a coboundary. This quotient is $\omega_\xi$ of @eq:mnct-cyclic with $\xi = \zeta^{l - k}$. By @prop:mnct-cyclic it is a coboundary only for $\xi = 1$, that is for $k = l$.
-:::
-
-::: solution exr:mnct-no-fibre-functor
-Let $(F, \varphi, \varphi_0)$ be such a functor and $L = F(K_1)$. We have $K_1 \otimes K_1 \cong K_0 = I$ by the map $m \colon c \otimes d \mapsto cd$. So $L \otimes L \cong F(K_1 \otimes K_1) \cong F(I) \cong K$, and $L$ has dimension $1$. Let $\mu = \varphi_0^{-1} \circ F(m) \circ \varphi \colon L \otimes L \to K$ be this isomorphism.
-
-In $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ there are two morphisms $(K_1 \otimes K_1) \otimes K_1 \to K_1$. One is $\lambda \circ (m \otimes 1)$, and it sends $(1 \otimes 1) \otimes 1$ to $1$. The other is $\rho \circ (1 \otimes m) \circ \alpha^\omega$, and it sends this vector to $\omega(1, 1, 1) = -1$. So the first is $-1$ times the second. Now apply $F$, which is $K$-linear, and compose with $\varphi_{K_1 \otimes K_1, K_1} \circ (\varphi_{K_1, K_1} \otimes 1)$. By the naturality of $\varphi$, @eq:mnct-lax-assoc and @eq:mnct-lax-unit this gives
-$$ \lambda_L \circ (\mu \otimes 1) = - \rho_L \circ (1 \otimes \mu) \circ \alpha . $$
-Take a vector $l \neq 0$ in $L$, and let $\mu(l \otimes l) = s \neq 0$. On $(l \otimes l) \otimes l$ the left-hand side is $sl$, and the right-hand side is $-sl$. So $2s = 0$, which is false in $K$.
+1. Since $\zeta^n = 1$, we may replace $a$ by any number in the same class modulo $n$. So the left-hand side of @eq:mnct-cocycle divided by the right-hand side is $\zeta^x$ with
+$$ x = b \kappa(c, d) + a \kappa([b + c], d) + a \kappa(b, c) - a \kappa(b, [c + d]) - (a + b) \kappa(c, d) . $$
+The terms with $b$ in front cancel. What remains is $a$ times
+$$ \kappa([b + c], d) + \kappa(b, c) - \kappa(b, [c + d]) - \kappa(c, d) . $$
+This is $0$, since $\kappa([b + c], d) + \kappa(b, c)$ and $\kappa(b, [c + d]) + \kappa(c, d)$ are both equal to $(b + c + d - [b + c + d])/n$. The cocycle is normalized, since $\kappa(0, c) = 0$.
+2. By @eq:mnct-coboundary,
+$$ N(\partial \beta) = \prod_{j} \frac{\beta(j, 1) \, \beta(1, j + 1)}{\beta(1 + j, 1) \, \beta(1, j)} = 1 , $$
+since $j + 1$ runs through $\mathbb{Z}/n$ when $j$ does. In $N(\omega_\zeta)$ only the factor with $j = n - 1$ can be different from $1$, and it is $\zeta^{\kappa(n - 1, 1)} = \zeta$.
+3. By @prop:mnct-coboundary the functor exists exactly if $\omega_\xi/\omega_\zeta$ is a coboundary. This quotient is $\omega_{\xi/\zeta}$. If it is a coboundary, then $1 = N(\omega_{\xi/\zeta}) = \xi/\zeta$ by part 2.
 :::
 
 ::: solution exr:mnct-cyclic-classes
-The equation @eq:mnct-cocycle for $(a, b, j, 1)$ is $\omega(b, j, 1) \, \omega(a, b + j, 1) \, \omega(a, b, j) = \omega(a, b, j + 1) \, \omega(a + b, j, 1)$. We multiply over all $j \in \mathbb{Z}/n$. The products of $\omega(a, b, j)$ and of $\omega(a, b, j + 1)$ cancel, and we get $F(b) F(a) = F(a + b)$. So $F$ is a homomorphism, and $N(\omega) = F(1)$ satisfies $N(\omega)^n = 1$. The map $N$ is multiplicative, and it is $1$ on coboundaries by @prop:mnct-cyclic. So it is defined on classes. By the same proposition it takes all $n$ roots of unity as values.
+The equation @eq:mnct-cocycle for $(a, b, j, 1)$ is $\omega(b, j, 1) \, \omega(a, b + j, 1) \, \omega(a, b, j) = \omega(a, b, j + 1) \, \omega(a + b, j, 1)$. We multiply over all $j \in \mathbb{Z}/n$. The products of $\omega(a, b, j)$ and of $\omega(a, b, j + 1)$ cancel, and we get $F(b) F(a) = F(a + b)$. So $F$ is a homomorphism, and $N(\omega) = F(1)$ satisfies $N(\omega)^n = 1$. The map $N$ is multiplicative, and it is $1$ on coboundaries by @exr:mnct-z3. So it is defined on classes. By the same exercise it takes all $n$ roots of unity as values.
 
 It remains to show that $\omega$ is a coboundary if $N(\omega) = 1$. By @exr:mnct-normalize we may take $\omega$ normalized. Coboundaries do not change $N$. Since $F(1) = 1$, we have $F(a) = 1$ for all $a$. For $0 \le b < n$ let $\beta(a, b) = \prod_{j = 0}^{b - 1} \omega(a, j, 1)$. Then $\beta(a, b + 1) = \omega(a, b, 1) \, \beta(a, b)$ for all $b \in \mathbb{Z}/n$; for $b = n - 1$ this uses $F(a) = 1$. Also $\beta(a, 1) = \omega(a, 0, 1) = 1$. So $\partial \beta(a, b, 1) = \beta(a, b + 1)/\beta(a, b) = \omega(a, b, 1)$. The cocycle $\omega' = \omega/\partial \beta$ has $\omega'(a, b, 1) = 1$ for all $a$ and $b$. The equation for $(a, b, c, 1)$ now says $\omega'(a, b, c) = \omega'(a, b, c + 1)$. So $\omega'(a, b, c) = \omega'(a, b, 1) = 1$, and $\omega = \partial \beta$.
 :::
 
 ::: solution exr:mnct-compute-z4
-1. `Pentagon(Cyclic(4), Carry(4, k), 4)` returns true for each $k$, and `Invariant(4, Carry(4, k), 4)` is $k$. By @prop:mnct-cyclic the four cocycles are in four different classes.
+1. `Pentagon(Cyclic(4), Carry(4, k), 4)` returns true for each $k$, and `Invariant(4, Carry(4, k), 4)` is $k$. By @exr:mnct-z3 the four cocycles are in four different classes.
 2. Exactly $11$ equations fail. Each of the five factors of @eq:mnct-cocycle is $\omega(1, 1, 1)$ for $4$ quadruples, which gives $20$ cases. For $(0, 1, 1, 1)$, $(1, 0, 1, 1)$, $(1, 1, 0, 1)$ and $(1, 1, 1, 0)$ the changed value is on both sides and cancels. This takes away $8$ cases. For $(1, 1, 1, 1)$ it is twice on the left-hand side, and the side changes by $i^2 = -1$. The other $10$ quadruples have it once.
 :::
 
