@@ -31,8 +31,8 @@ S = 0.17     # the side of a cell
 
 ALT = ("A staircase of 29 rows of small squares, one row for each n from 2 to 30, with n squares in the row of n. "
        "The first square of each row, for 0, is grey. The other squares are light for the units and dark for the "
-       "zero divisors. The rows of the primes 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29 have no dark square, and the "
-       "dark squares of the even rows sit in every second place.")
+       "zero divisors. The rows of the primes 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29 have no dark square, and in the "
+       "even rows the squares of 2, 4, 6 and so on are all dark, some with dark neighbours.")
 
 
 @figure("a4-rng-units-zn", size=(FULL, 3.4), alt=ALT)

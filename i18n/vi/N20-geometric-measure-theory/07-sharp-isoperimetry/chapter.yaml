@@ -1,0 +1,9 @@
+title: "Bất đẳng thức đẳng chu"
+budget: 38
+concepts: [sharp-isoperimetric-inequality, knothe-map, brunn-minkowski-inequality, prekopa-leindler-inequality, radial-rearrangement, polya-szego-inequality, wulff-shape]
+figures: [n20-isop-opening, n20-isop-steiner, n20-isop-equality, n20-isop-knothe, n20-isop-sum, n20-isop-rearrangement, n20-isop-eigenvalue, n20-isop-wulff, n20-isop-bubble]
+sources: [maggi2012, fusco2015, gardner2002, fuscomaggipratelli2008, figallimaggipratelli2010, fuglede1989, steiner1838, hurwitz1902, knothe1957, hadwigerohmann1956, faber1923, krahn1925, talenti1976, alexandrov1962, delgadinomaggi2019, hales2001, hutchings2002, milmanneeman2025, mathlib2026]
+source: content/N20-geometric-measure-theory/07-sharp-isoperimetry/chapter.yaml
+source_hash: "65607119"
+translator: agent
+reviewed_by: ""

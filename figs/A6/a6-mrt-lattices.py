@@ -49,10 +49,11 @@ COLUMN = [S for S in SUBSPACES if all(key(a @ np.array(x)) in S for a in MATS fo
 assert len(COLUMN) == 2                                                # F_2^2 over M_2(F_2) is simple
 LINES = [r"\langle(1,0)\rangle", r"\langle(0,1)\rangle", r"\langle(1,1)\rangle"]
 
-ALT = ("Left: two short vertical chains, each of two dots: 0 and F 2 squared over M 2 of F 2, and 0 and F 2 over F 2, "
-       "joined by dashed matching lines. Right: two diamonds of five dots. The left diamond has 0 at the bottom, "
-       "three left ideals L squared in the middle and M 2 of F 2 at the top. The right diamond has 0, the three lines "
-       "spanned by (1,0), (0,1) and (1,1), and F 2 squared. Dashed lines match the dots.")
+ALT = ("Left: two short vertical chains, each of two dots: 0 and F 2 squared over M 2 of F 2, and 0 and F 2 over F "
+       "2, joined by dashed matching lines. Right: two diamonds of five dots. The left diamond has 0 at the bottom, "
+       "three left ideals L squared in the middle and M 2 of F 2 at the top. The right diamond has 0, the three "
+       "lines spanned by (1,0), (0,1) and (1,1), and F 2 squared. Dashed lines join the two top dots and the two "
+       "bottom dots.")
 
 
 def diamond(c, x, names, color):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.4pt" height="133.29pt" viewBox="0 0 374.4 133.29">
 <!-- figure a10-lexh-cone from figs/A10/a10-lexh-cone.py, function cone; fig:lexh-cone -->
-<metadata id="m3-figure">{"name": "a10-lexh-cone", "source": "figs/A10/a10-lexh-cone.py", "function": "cone", "labels": ["fig:lexh-cone"], "sha256": "fdb99d17235e4577e99ec79a066c6f84bdd0d6395317049037e2742b0523a3c1", "alt": "Two rows of three terms. The upper row has A^{i+1}, A^{i+2} and A^{i+3} with arrows named -d. The lower row has B^i, B^{i+1} and B^{i+2} with arrows named d. Colored arrows named f go from each term of the upper row down to the next term of the lower row."}</metadata>
+<metadata id="m3-figure">{"name": "a10-lexh-cone", "source": "figs/A10/a10-lexh-cone.py", "function": "cone", "labels": ["fig:lexh-cone"], "sha256": "3933d7d522ff8cdfe4cfa1f1cd0a25f82610fa3924758389d19cc24bb7e896a5", "alt": "Two rows of three terms. The upper row has A^{i+1}, A^{i+2} and A^{i+3} with arrows named -d. The lower row has B^i, B^{i+1} and B^{i+2} with arrows named d. Colored arrows named f go from the first two terms of the upper row down to the next term of the lower row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

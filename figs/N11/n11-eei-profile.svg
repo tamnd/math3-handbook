@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.02pt" height="147.83pt" viewBox="0 0 355.02 147.83">
 <!-- figure n11-eei-profile from figs/N11/n11-eei-profile.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eei-profile", "source": "figs/N11/n11-eei-profile.py", "function": "draw", "labels": [], "sha256": "7b5fae1d53c205abab5ddfd90153a9ddcaed3a67360d93e4b8af75b13313935b", "alt": "(a) A curve that rises from -1 to 1 between two dashed horizontal lines, and a dashed bump of the height 1/2 around 0. (b) Five parallel lines that fall to the right, with the values from -0.9 to 0.9, and an arrow orthogonal to them."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eei-profile", "source": "figs/N11/n11-eei-profile.py", "function": "draw", "labels": [], "sha256": "5af1814b77e91cc381b5d5061996a5d1496216d79a3baefde1338b8b38218b97", "alt": "(a) A curve that rises from -1 to 1 between two dashed horizontal lines, and a dashed bump of the height 1/2 around 0. (b) Five parallel lines that fall to the right, with the values from -0.9 to 0.9, and an arrow orthogonal to them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,7 +96,7 @@
 <use xlink:href="#glyph-1-3" x="88.811" y="24.864"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="89.546" y="80.499"/>
+<use xlink:href="#glyph-1-4" x="100.012" y="80.216"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="94.941" y="140.421"/>

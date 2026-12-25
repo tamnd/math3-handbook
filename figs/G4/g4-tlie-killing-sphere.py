@@ -63,8 +63,8 @@ for i in range(3):
         assert np.linalg.norm(bracket(field(i), field(j), p) + field(k)(p)) < 1e-8
 S = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18)
 NAMES = ("L_x", "L_y", "L_z")
-ALT = ("Three spheres in a row. Each one carries arrows that run around three parallel circles, about an axis "
-       "that is different for each sphere, with dots at the two points where that axis meets the sphere.")
+ALT = ("Three spheres in a row. Each one carries arrows that run around three parallel circles, about an axis that "
+       "is different for each sphere, with a dot at the point on the visible side where that axis meets the sphere.")
 
 
 @figure("g4-tlie-killing-sphere", size=(FULL, 2.0), panels=3, view=(-55, 20), share=True, alt=ALT)

@@ -24,10 +24,10 @@ assert all(w[1] == w[2] for w in KU)                       # the plane y = z
 O = np.zeros(3)
 VIEW = (-60, 25)
 
-ALT = ("Two panels in perspective. Left: a light plane through the origin, the plane y = z, with three arrows u, "
-       "A u and A squared u from the origin, all in the plane. Right: three arrows v, A v and A squared v from the "
-       "origin, with dashed lines from their tips down to a light horizontal plane; they point in three independent "
-       "directions.")
+ALT = ("Two panels in perspective. Left: a light plane through the origin, the plane y = z, with three arrows u, A u "
+       "and A squared u from the origin, all in the plane. Right: three arrows v, A v and A squared v from the "
+       "origin, with dashed lines from the tips of A v and A squared v to a light horizontal plane; they point in "
+       "three independent directions.")
 
 
 @figure("a4-canf-cyclic-vectors", size=(FULL, 2.7), panels=2, view=VIEW, share=False, alt=ALT)

@@ -42,9 +42,9 @@ def characters(left, right):
     left.label((0, 9.5), "k_2", pos="above", size="footnotesize")
     for p, q in zip(CAT, CAT[1:]):
         left.arrow(*shorten(p, q, 0.22, 0.3), color="accent", width=1.3)
-    for p, pos in zip(CAT, ("below", "right", "below right", "below")):
+    for p, pos in zip(CAT, ("below", "right", "below right", "below right")):
         left.point(p, color="accent", r=2.4)
-        left.label(p, f"({p[0]},{p[1]})", pos=pos, size="footnotesize", halo=p[1] > 0, gap=5)
+        left.label(p, f"({p[0]},{p[1]})", pos=pos, size="footnotesize", gap=5)
     right.grid(-2, 2, -2, 2, 1.0)
     right.arrow((-2.2, 0), (2.25, 0), color="ink", width=0.7)
     right.arrow((0, -2.2), (0, 2.25), color="ink", width=0.7)

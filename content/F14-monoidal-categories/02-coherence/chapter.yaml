@@ -1,0 +1,5 @@
+title: Mac Lane's coherence theorem
+budget: 36
+concepts: [free-monoidal-category, formal-diagram, strict-monoidal-category, strictification, associahedron]
+figures: [f14-mlch-associahedron, f14-mlch-words, f14-mlch-module-functor, f14-mlch-strictify, f14-mlch-ladder, f14-mlch-isbell, f14-mlch-routes]
+sources: [maclane1963natural, stasheff1963, epstein1966b, joyalstreet1993, maclane1998, etingof2015, mathlib2026]

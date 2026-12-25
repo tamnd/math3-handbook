@@ -1,0 +1,5 @@
+# The labels of figs/N20/n20-isop-equality.py in Vietnamese.
+'(a)~perimeter 6.283': '(a)~chu vi 6.283'
+'(b)~perimeter 6.603': '(b)~chu vi 6.603'
+alt:
+  n20-isop-equality: "Trong (a) là một hình tròn với chín dây cung thẳng đứng. Trung điểm của chúng nằm trên một đường nằm ngang. Trong (b) là một tập có các dây cung với cùng những độ dài đó. Các trung điểm nằm trên một đường cong đi xuống rồi đi lên như một làn sóng, và tập cũng bị uốn như vậy."

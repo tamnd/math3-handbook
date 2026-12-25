@@ -37,14 +37,15 @@ assert abs(RATE - 0.5575) < 5e-5 and abs(MEAN[-1][1] - RATE) < 0.06, MEAN
 PATHS = [[(n, rate(i, n)) for n in range(1, LAST + 1)] for i in (0, 1000, 2000, 3000, 4000)]
 assert all(v is not None and v <= 2.6 for p in PATHS for _, v in p), PATHS
 
-ALT = ("Five thin curves against n from 1 to 16 that jump up and down around a level line at 0.5575, and a thick "
-       "curve of the mean that rises from below and stays a little below the line.")
+ALT = ("Five thin curves against n from 1 to 16, a level line at 0.5575, and a thick curve of the mean that rises "
+       "from below and stays a little below the line. One thin curve falls from 2.6 to 0.5. Three are 0 at first and "
+       "jump up at n = 8, 9 and 15. One is 0 for all n.")
 
 
 @figure("n16-kse-returns", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)
 def returns(c):
-    c.axes(0, 16.8, 0, 2.7, xlabel="n", ylabel=r"\tfrac1n \log_2 R_n", xticks=[3, 6, 9, 12, 15],
-           yticks=[0.5, 1, 1.5, 2, 2.5], yticklabels=["0.5", "1.0", "1.5", "2.0", "2.5"], over=0.0)
+    c.axes(0, 16.8, -0.15, 2.7, xlabel="n", ylabel=r"\tfrac1n \log_2 R_n", xticks=[3, 6, 9, 12, 15],
+           origin=(0, -0.15), zero="", yticks=[0, 0.5, 1, 1.5, 2, 2.5], yticklabels=["0", "0.5", "1.0", "1.5", "2.0", "2.5"], over=0.0)
     for p in PATHS:
         c.polyline(p, color="muted", width=0.5)
     c.segment((0, RATE), (LAST, RATE), color="ink", width=0.8, dash="dashed")

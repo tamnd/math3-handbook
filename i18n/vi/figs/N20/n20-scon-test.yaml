@@ -1,0 +1,3 @@
+# The alt text of figs/N20/n20-scon-test.py in Vietnamese.
+alt:
+  n20-scon-test: "Trục ngang là số chiều n từ 3 tới 10. Một đường thẳng có các chấm ở các độ cao từ 1 tới 8, và một parabol bắt đầu ở độ cao 0 và có các chấm tại các số nguyên n. Đường thẳng cao hơn với n không quá 7. Hai đường cắt nhau tại 7.83, được đánh dấu bằng một đường nét đứt, và từ n = 8 trở đi, parabol cao hơn."

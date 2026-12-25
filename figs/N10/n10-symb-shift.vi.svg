@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.95pt" height="147.95pt" viewBox="0 0 377.95 147.95">
 <!-- figure n10-symb-shift from figs/N10/n10-symb-shift.py, function shift; fig:symb-shift -->
-<metadata id="m3-figure">{"name": "n10-symb-shift", "source": "figs/N10/n10-symb-shift.py", "function": "shift", "labels": ["fig:symb-shift"], "sha256": "7b5ec7460badf68021e22ec7df1c00b7853dae6c622b001d388c55f143e6f5f9", "alt": "Two panels. Left: two rows of eight boxes with the binary symbols 1 0 1 1 0 0 1 0 and 0 1 1 0 0 1 0 and a dot, with slanted arrows from each box of the top row, except the first, to the box below and to its left. Right: a square with the Cantor set marked on both axes, and sixteen short steep segments over the Cantor intervals of the horizontal axis, on two lines of slope 3."}</metadata>
+<metadata id="m3-figure">{"name": "n10-symb-shift", "source": "figs/N10/n10-symb-shift.py", "function": "shift", "labels": ["fig:symb-shift"], "sha256": "c564ea9ca32e445d765a29895da3a602528c97dd1ffbe4afaf7f5eb3f0432e9c", "alt": "Two panels. Left: two rows of eight boxes with the binary symbols 1 0 1 1 0 0 1 0 and 0 1 1 0 0 1 0 and three dots, with slanted arrows from each box of the top row, except the first, to the box below and to its left. Right: a square with the Cantor set marked on both axes, and sixteen short steep segments over the Cantor intervals of the horizontal axis, on two lines of slope 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

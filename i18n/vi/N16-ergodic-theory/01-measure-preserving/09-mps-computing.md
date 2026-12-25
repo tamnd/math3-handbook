@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với các hệ"
 source: content/N16-ergodic-theory/01-measure-preserving/09-mps-computing.md
-source_hash: "8deeca0d"
+source_hash: "0322cd18"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ func ExactOrbit(a, q uint64, n int) []uint64 {
 }
 ```
 
-Đầu ra là quỹ đạo chính xác của một điểm cách $x$ nhiều nhất $\frac{1}{2q}$. Sau $n$ bước, khoảng cách tới quỹ đạo của $x$ có thể là $\frac{2^n}{2q}$, nên với $q \approx 2^{62}$ hai quỹ đạo tách ra sau khoảng $60$ bước. Nhưng quỹ đạo không kết thúc tại $0$. Nó tuần hoàn, và chu kỳ của nó là cấp của $2$ modulo $q$ nếu $a$ và $q$ không có ước chung nào lớn hơn một.
+Đầu ra là quỹ đạo chính xác của một điểm cách $x$ nhiều nhất $\frac{1}{2q}$. Sau $n$ bước, khoảng cách tới quỹ đạo của $x$ có thể là $\frac{2^n}{2q}$, nên với $q \approx 2^{62}$ hai quỹ đạo tách ra sau khoảng $60$ bước. Nhưng với $a \ne 0$ quỹ đạo không kết thúc tại $0$. Nó tuần hoàn, và chu kỳ của nó là cấp của $2$ modulo $q$ nếu $a$ và $q$ không có ước chung nào lớn hơn một.
 
 Hãy lấy một số nguyên tố $q = 2p + 1$ với $p$ nguyên tố. Theo @thm:fermat-little cấp này là ước của $2p$, và nó không phải là $1$ hay $2$ nếu $q > 3$. Vậy nó ít nhất là $p$. Số $q = 2^{62} - 10565 = 4611686018427377339$ là một số nguyên tố như vậy, và chu kỳ lớn hơn $2 \cdot 10^{18}$. Với $x = 0.1$, tỉ lệ của $10^6$ điểm đầu tiên trong bốn phần tư của $[0, 1)$ là $0.2504$, $0.2500$, $0.2500$ và $0.2496$.
 

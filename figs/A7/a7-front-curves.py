@@ -67,7 +67,7 @@ ALT = ("Six pictures of real points. Top row: the node, a curve with a loop that
        "cusp, a curve with a sharp point at the origin; and the two coordinate axes. Bottom row: the y-axis with a "
        "ring at the origin, for the ideal (x^2, xy); a double cone with its vertex at the origin, drawn by lines "
        "through the vertex and two ellipses; and the twisted cubic in space, a curve that rises from lower left to "
-       "upper right, with its shadow, a parabola, drawn dashed below it.")
+       "upper right, with its shadow, a parabola, drawn dashed in the plane of x and y.")
 
 COL = "series1"
 NAMES = [r"y^2 = x^3 + x^2", r"y^2 = x^3", r"xy = 0", r"(x^2, xy)", r"xz = y^2", r"(t, t^2, t^3)"]

@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Gauss"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/06-gkm-kuzmin.md
-source_hash: "6285eb9c"
+source_hash: "2fbd33cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \lvert m(G^{-n}E) - \mu(E) \rvert \le \theta^n \log 2 \cdot \mu(E) . $$ {#eq:
 Ảnh của $\nu$ qua $G^n$ có mật độ $f_n = P^n f_0$ đối với $\mu$. Vậy $\int f_n \, d\mu = 1$. Hàm $f_n$ liên tục, nên $f_n(z) = 1$ với một $z$ nào đó. Theo @lem:gkm-contraction và định lý giá trị trung bình $\lvert f_n(x) - 1 \rvert \le \lVert f_n' \rVert_\infty \le \theta^n \lVert f_0' \rVert_\infty$ với mỗi $x$. Lấy tích phân của bất đẳng thức này trên $E$ đối với $\mu$. Với $\nu = m$ ta có $f_0(x) = (1 + x) \log 2$ và $f_0' = \log 2$.
 :::
 
-**Định lý Gauss-Kuzmin** cho phân phối giới hạn của các chữ số. Với $E = I(k)$, xác suất để $a_{n+1} = k$ lệch so với $c_k$ nhiều nhất $\theta^n c_k \log 2$. Định lý này sai với khối lượng điểm tại $[0; 1, 1, 1, \dots]$, một độ đo mà $G$ bảo toàn.
+**Định lý Gauss-Kuzmin** cho phân phối giới hạn của các chữ số. Với $E = I(k)$, xác suất để $a_{n+1} = k$ lệch so với $c_k$ nhiều nhất $\theta^n c_k \log 2$. Kết luận này sai với khối lượng điểm tại $[0; 1, 1, 1, \dots]$, một độ đo mà $G$ bảo toàn.
 
 Hệ số thực sự nhỏ hơn $\theta$. Năm 1974, Wirsing chứng minh rằng sai số có dáng điệu như $(-\lambda)^n$ nhân với một hàm cố định, với $\lambda = 0.3036630028\dots$ [@wirsing1974]. Ta không chứng minh điều này (@fig:gkm-kuzmin).
 

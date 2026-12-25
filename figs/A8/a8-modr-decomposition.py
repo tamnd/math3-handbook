@@ -46,8 +46,8 @@ assert D3 == [[1, 0, 0, 0], [0, 1, 0, 0], [1, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 
 
 ALT = ("Two grids side by side. Left, p = 2: five rows for 1, sgn, chi_2, chi_3, chi_3' and two columns for the "
        "simple modules 1 and V_0; filled cells at (1, 1), (sgn, 1), (chi_2, V_0), and both cells of the rows of "
-       "chi_3 and chi_3'. Right, p = 3: the same rows and four columns 1, sgn, W, W tensor sgn; filled cells on the "
-       "diagonal for 1, sgn, chi_3, chi_3', and the row of chi_2 filled under 1 and sgn.")
+       "chi_3 and chi_3'. Right, p = 3: the same rows and four columns 1, sgn, W, W'; filled cells on the diagonal "
+       "for 1, sgn, chi_3, chi_3', and the row of chi_2 filled under 1 and sgn.")
 
 
 def grid(c, x0, D, cols, col):

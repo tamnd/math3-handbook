@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.7pt" height="190.62pt" viewBox="0 0 219.7 190.62">
 <!-- figure a9-dynk-g2-in-a2 from figs/A9/a9-dynk-g2-in-a2.py, function g2; fig:dynk-g2-in-a2 -->
-<metadata id="m3-figure">{"name": "a9-dynk-g2-in-a2", "source": "figs/A9/a9-dynk-g2-in-a2.py", "function": "g2", "labels": ["fig:dynk-g2-in-a2"], "sha256": "8d8df2586438d64b49ed98436b9334e30526d160bd5f6b553913cc4178b55155", "alt": "A large hexagon with six long arrows in ink from its center to its corners, and a small hexagon with six short arrows in color to its corners. Thin lines mark the triangle of two neighboring long roots, and the tip of a short root is its center. The labels are alpha_1 on a short root to the right, alpha_2 at the upper left corner, 3 alpha_1 + alpha_2 at the upper right corner and 3 alpha_1 + 2 alpha_2 at the top."}</metadata>
+<metadata id="m3-figure">{"name": "a9-dynk-g2-in-a2", "source": "figs/A9/a9-dynk-g2-in-a2.py", "function": "g2", "labels": ["fig:dynk-g2-in-a2"], "sha256": "b61231c1b353136fa7377add21aa370e728735d2f34fe2bf55482bb86127fe90", "alt": "A large hexagon with six long arrows in ink from its center to its corners, and a small hexagon with six short arrows in color to its corners. The triangle of two neighboring long roots is shaded, and the tip of a short root is its center. The labels are alpha_1 on a short root to the right, alpha_2 at the upper left corner, 3 alpha_1 + alpha_2 at the upper right corner and 3 alpha_1 + 2 alpha_2 at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

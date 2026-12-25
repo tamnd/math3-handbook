@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.38pt" height="169.27pt" viewBox="0 0 292.38 169.27">
 <!-- figure n10-jul-basilica from figs/N10/n10-jul-basilica.py, function basilica; no label -->
-<metadata id="m3-figure">{"name": "n10-jul-basilica", "source": "figs/N10/n10-jul-basilica.py", "function": "basilica", "labels": [], "sha256": "304a99a5e498da456d0229cd4b321cb50b925290de191965e42454196a1dadec", "alt": "A dark shape along the real axis: a large round body about 0, a second round body about -1 to its left, and smaller round blobs attached at every pinch point, down to tiny ones near the ends at about -1.6 and 1.6."}</metadata>
+<metadata id="m3-figure">{"name": "n10-jul-basilica", "source": "figs/N10/n10-jul-basilica.py", "function": "basilica", "labels": [], "sha256": "6457168546efb0023526a4b35a1cb4b059df58a01593ca6486a63798e663c933", "alt": "A dark shape along the real axis: a large round body about 0, a second round body about -1 to its left, an equal one on its right, and smaller round blobs attached at every pinch point, down to tiny ones near the ends at about -1.6 and 1.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

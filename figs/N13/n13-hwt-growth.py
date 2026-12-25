@@ -54,9 +54,9 @@ for a, c, x, y in zip(A, CHAR, UP, DOWN):
         p = (1 - r ** (1 + a)) * (1 - r ** (1 - a)) / ((1 - a * a) * (1 - r) ** 2)
         assert p <= c
 
-ALT = ("A plane with logarithmic axes. The characteristic runs from 1 to 12 and the norm from 1 to 50. Full points for a from 0.2 to 0.95 "
-       "rise along a line of slope 1, below the dashed line of the upper bound. Hollow points for a from -0.2 to -0.95 rise with "
-       "about half of this slope.")
+ALT = ("A plane with logarithmic axes. The characteristic runs from 1 to 12 and the norm from 1 to 50. Full points "
+       "for a from 0.2 to 0.95 rise along a line of slope 1, below the dashed line of the upper bound. Hollow points "
+       "for a from -0.2 to -0.95 first fall a little and then rise with about half of this slope.")
 
 
 @figure("n13-hwt-growth", size=(FULL * 0.78, 2.6), aspect="auto", alt=ALT)

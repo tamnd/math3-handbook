@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.13pt" height="176.75pt" viewBox="0 0 338.13 176.75">
 <!-- figure n11-ecz-cubes from figs/N11/n11-ecz-cubes.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-ecz-cubes", "source": "figs/N11/n11-ecz-cubes.py", "function": "draw", "labels": [], "sha256": "cdc251bdd499c1fc83c0a83e0d8fda6be0020c29fc6d40402e012c2e683c17b2", "alt": "The unit square twice, with a function in shades of grey: dark spots at the lower left and the upper right, and a dark arc between them. (a) Squares of several sizes cover the two spots and the arc with a margin. (b) Fewer and smaller squares, close around the centers of the spots and along the arc."}</metadata>
+<metadata id="m3-figure">{"name": "n11-ecz-cubes", "source": "figs/N11/n11-ecz-cubes.py", "function": "draw", "labels": [], "sha256": "12407f0600245f9de0683a13e655e0af4f54b2bbce8731b7c9a38bb9562c0632", "alt": "The unit square twice, with a function in shades of grey: dark spots at the lower left and the upper right, and a dark arc between them. (a) Squares of several sizes cover the dark parts of the spots and the arc; the pale rims of the spots stay outside. (b) Mostly much smaller squares that cover less, close around the centers of the spots and along the arc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

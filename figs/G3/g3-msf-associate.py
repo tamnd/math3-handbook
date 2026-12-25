@@ -52,5 +52,5 @@ def associate(*axs):
         x = member(t)
         s = Scene(ax)
         s.surface(grid(x, 0, 2 * math.pi, -1, 1, 40, 10), color="accent", edge="accent", width=0.05, k=(0.2, 0.85))
-        s.curve([x(u, V0) for u in US[::6]], color="ink", width=1.0, bias=0.03)
+        s.curve([x(u, V0) for u in US[::6]], color="ink", width=1.0, bias=0.12)
         s.draw()

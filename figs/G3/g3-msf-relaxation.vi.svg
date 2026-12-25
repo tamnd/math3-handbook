@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.94pt" height="164.56pt" viewBox="0 0 303.94 164.56">
 <!-- figure g3-msf-relaxation from figs/G3/g3-msf-relaxation.py, function relaxation; fig:msf-relaxation -->
-<metadata id="m3-figure">{"name": "g3-msf-relaxation", "source": "figs/G3/g3-msf-relaxation.py", "function": "relaxation", "labels": ["fig:msf-relaxation"], "sha256": "b95658405554375aa528faefdbd810c3e5e114f4063013c480da6350bcc9a5b9", "alt": "A graph with a logarithmic vertical scale from 1 down to 10 to the minus 11, against the number of sweeps up to 2000, for three grids. Each solid error curve falls and then stays flat at a level that is lower for finer grids, near 4 times 10 to the minus 3, 10 to the minus 3 and 3 times 10 to the minus 4. Each dashed change curve keeps falling in a straight line, more slowly for finer grids."}</metadata>
+<metadata id="m3-figure">{"name": "g3-msf-relaxation", "source": "figs/G3/g3-msf-relaxation.py", "function": "relaxation", "labels": ["fig:msf-relaxation"], "sha256": "4559f6bcc79c25a1f2d78e14b0a30e3afa9dd523beaae4a02b9ea68e5b805af0", "alt": "A graph with a logarithmic vertical scale from 1 down to 10 to the minus 11, against the number of sweeps up to 2000, for three grids. Each solid error curve falls and then stays flat at a level that is lower for finer grids, near 4 times 10 to the minus 3, 10 to the minus 3 and 3 times 10 to the minus 4. Each dashed change curve keeps falling to 10 to the minus 10, first steeply and after a bend more slowly, and all this takes more sweeps for finer grids."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

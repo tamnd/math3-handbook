@@ -89,7 +89,7 @@ The number of changes between $0$ and $1$ among the first $N$ symbols is at most
 :::
 
 ::: solution exr:uqe-odometer-mixing
-The odometer is minimal by @prop:uqe-odometer. Let $f(x) = (-1)^{x_0}$. The map $\tau$ changes the first digit always, so $f \circ \tau = -f$. This $f$ is an eigenfunction for the eigenvalue $-1$, and it is not constant almost everywhere, since both cylinders $[0]$ and $[1]$ have the measure $\frac12$. By @thm:wmx-eigenfunctions $\tau$ is not weakly mixing.
+The odometer is minimal by @prop:uqe-odometer. Let $f(x) = (-1)^{x_0}$. The map $\tau$ changes the first digit always, so $f \circ \tau = -f$. This $f$ is an eigenfunction for the eigenvalue $-1$, and it is not equal almost everywhere to a constant, since both cylinders $[0]$ and $[1]$ have the measure $\frac12$. By @thm:wmx-eigenfunctions $\tau$ is not weakly mixing.
 
 For $e^{2\pi i/8}$ take $f(x) = e^{2\pi i r_3(x) / 8}$ with $r_3(x) = x_0 + 2x_1 + 4x_2$. It is well defined, since $r_3(x)$ is a number modulo $8$, and $r_3(\tau(x)) = r_3(x) + 1$ modulo $8$.
 :::

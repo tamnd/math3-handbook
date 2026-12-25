@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.5pt" height="164.56pt" viewBox="0 0 369.5 164.56">
 <!-- figure n12-schr-radial from figs/N12/n12-schr-radial.py, function radial; fig:schr-radial -->
-<metadata id="m3-figure">{"name": "n12-schr-radial", "source": "figs/N12/n12-schr-radial.py", "function": "radial", "labels": ["fig:schr-radial"], "sha256": "724ea24c0f7c86f5ce7fe2638412065f3666e3d2b24346db0faa0f7b43645131", "alt": "Two panels. Left: against r from 0 to 40, three curves: -1/r falling to minus infinity at 0, -1/r + 2/r^2 with a minimum -1/8 at r = 4, and -1/r + 6/r^2 with a minimum -1/24 at r = 12; dashed horizontal lines at -1/4, -1/16 and -1/36. Right: four columns l = 0, 1, 2, 3 with short bars at the heights -1/(4n^2); the column l = 0 has bars for n = 1 to 4, the column l = 3 only for n = 4, and the columns are labelled with the multiplicities 1, 3, 5, 7."}</metadata>
+<metadata id="m3-figure">{"name": "n12-schr-radial", "source": "figs/N12/n12-schr-radial.py", "function": "radial", "labels": ["fig:schr-radial"], "sha256": "962346c52096520be581a6e7cc4a21813fe15a28b780109034ebe3c3e7ff1809", "alt": "Two panels. Left: against r from 0 to 40, three curves: -1/r falling to minus infinity at 0, -1/r + 2/r^2 with a minimum -1/8 at r = 4, and -1/r + 6/r^2 with a minimum -1/24 at r = 12; dashed horizontal lines at -1/4, -1/16 and -1/36. Right: four columns l = 0, 1, 2, 3 with short bars at the heights -1/(4n^2); the column l = 0 has bars for n = 1 to 4, the column l = 3 only for n = 4, and the columns are labelled with the multiplicities 1, 3, 5, 7. The sum over each level is written at its right end: 1, 4, 9 and 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -362,17 +362,17 @@
 <use xlink:href="#glyph-3-8" x="336.28" y="100.472"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-2" x="354.881" y="121.382"/>
+<use xlink:href="#glyph-3-2" x="253.274" y="121.382"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-9" x="354.881" y="43.021"/>
+<use xlink:href="#glyph-3-9" x="286.04" y="43.021"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-10" x="354.231" y="33.862"/>
+<use xlink:href="#glyph-3-10" x="318.835" y="28.483"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-3-2" x="354.231" y="17.994"/>
-<use xlink:href="#glyph-3-11" x="357.465" y="17.994"/>
+<use xlink:href="#glyph-3-2" x="351.601" y="23.401"/>
+<use xlink:href="#glyph-3-11" x="354.835" y="23.401"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="248.218" y="154.472"/>

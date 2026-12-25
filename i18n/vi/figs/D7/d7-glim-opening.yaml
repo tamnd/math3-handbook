@@ -1,0 +1,4 @@
+# The labels of figs/D7/d7-glim-opening.py in Vietnamese.
+'limit': 'giới hạn'
+alt:
+  d7-glim-opening: "Ba hàng, mỗi hàng có bốn hình vuông. Trong hàng thứ nhất, các ô đen và trắng không theo quy luật nào trở nên ngày càng nhỏ, và hình vuông cuối cùng có một màu xám đều. Trong hàng thứ hai, một hình bậc thang màu đen lấp đầy nửa dưới bên phải và trở thành một tam giác đen. Trong hàng thứ ba, các ô gần đường chéo từ góc trên bên trái đến góc dưới bên phải phần lớn là đen, còn góc trên bên phải và góc dưới bên trái phần lớn là trắng. Hình vuông cuối cùng của hàng này cho thấy điều tương tự với các độ xám thay đổi liên tục."

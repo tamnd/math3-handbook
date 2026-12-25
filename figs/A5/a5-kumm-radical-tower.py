@@ -33,10 +33,10 @@ assert len(G) == 20 and order((1, 1)) == 5                       # T is cyclic o
 assert order((2, 0), "T") == 4                                    # F_20/T is cyclic of order 4
 assert all(mul(mul(g, t), (pow(g[0], -1, 5), (-pow(g[0], -1, 5) * g[1]) % 5)) in T for g in G for t in T)
 
-ALT = ("Two chains side by side, joined by a double arrow. Left: the subgroups F 20 at the bottom, T in the middle "
-       "and 1 at the top, with indices 4 and 5. Right: the fields Q at the bottom, Q of zeta 5 in the middle and Q of "
-       "zeta 5 and the fifth root of 2 at the top, with degrees 4 and 5. Beside the lower step: adjoin zeta 5, group "
-       "Z mod 4. Beside the upper step: adjoin the fifth root of 2, group Z mod 5.")
+ALT = ("Two chains side by side, joined by double arrows. Left: the subgroups F 20 at the bottom, T in the middle "
+       "and 1 at the top, with indices 4 and 5. Right: the fields Q at the bottom, Q of zeta 5 in the middle and Q "
+       "of zeta 5 and the fifth root of 2 at the top, with degrees 4 and 5. Beside the lower step: adjoin zeta 5, "
+       "group Z mod 4. Beside the upper step: adjoin the fifth root of 2, group Z mod 5.")
 
 GROUPS = [r"F_{20}", r"T", r"1"]
 FIELDS = [r"\mathbb{Q}", r"\mathbb{Q}(\zeta_5)", r"\mathbb{Q}(\zeta_5, \sqrt[5]{2})"]

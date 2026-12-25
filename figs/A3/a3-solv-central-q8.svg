@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354pt" height="226.24pt" viewBox="0 0 354 226.24">
 <!-- figure a3-solv-central-q8 from figs/A3/a3-solv-central-q8.py, function q8; fig:solv-central-q8 -->
-<metadata id="m3-figure">{"name": "a3-solv-central-q8", "source": "figs/A3/a3-solv-central-q8.py", "function": "q8", "labels": ["fig:solv-central-q8"], "sha256": "f2226113361b9778099e8590c8d59e86fbd113e4a6d109df972b9d944c075901", "alt": "Three nested discs. The centre holds 1. The middle disc adds -1 and is the center {1, -1}, which is also the derived subgroup. The outer disc adds i, -i, j, -j, k and -k and is Q_8. The quotients are the Klein group of order 4 and Z/2, and both layers are central."}</metadata>
+<metadata id="m3-figure">{"name": "a3-solv-central-q8", "source": "figs/A3/a3-solv-central-q8.py", "function": "q8", "labels": ["fig:solv-central-q8"], "sha256": "dfb6cf18b33b3cf73c890fddd87952989d398a734c9ac4030677be65d93e90f8", "alt": "Two nested discs. The inner disc holds 1 and -1 and is the center {1, -1}, which is also the derived subgroup. The outer disc adds i, -i, j, -j, k and -k and is Q_8. The quotients are the Klein group of order 4 and Z/2, and both layers are central."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

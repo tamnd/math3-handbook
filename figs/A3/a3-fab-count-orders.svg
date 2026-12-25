@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.78pt" height="123.65pt" viewBox="0 0 290.78 123.65">
 <!-- figure a3-fab-count-orders from figs/A3/a3-fab-count-orders.py, function counts; fig:fab-count-orders -->
-<metadata id="m3-figure">{"name": "a3-fab-count-orders", "source": "figs/A3/a3-fab-count-orders.py", "function": "counts", "labels": ["fig:fab-count-orders"], "sha256": "301a4e823b3214ed2ad5b95e10acea204d5319d2f80bb871c2b74a5a1d48fa95", "alt": "A bar chart of the number of abelian groups of order n for n from 1 to 100. Most bars have height 1 or 2. The tallest bar is at n = 64 with height 11; the next are at 32 and 96 with height 7, then 16, 48, 80 and 81 with height 5."}</metadata>
+<metadata id="m3-figure">{"name": "a3-fab-count-orders", "source": "figs/A3/a3-fab-count-orders.py", "function": "counts", "labels": ["fig:fab-count-orders"], "sha256": "4d9b9d5d80df48415646c64a48c93abb05c2f2f3b22b0df77de2155f7f7c28d2", "alt": "A bar chart of the number of abelian groups of order n for n from 1 to 100. Most bars have height 1 or 2. The tallest bar is at n = 64 with height 11; the next are at 32 and 96 with height 7, then 72 with height 6, and 16, 48, 80 and 81 with height 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

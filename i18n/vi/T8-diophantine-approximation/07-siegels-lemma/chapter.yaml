@@ -1,0 +1,9 @@
+title: "Bổ đề Siegel và các đa thức phụ trợ"
+budget: 29
+concepts: [auxiliary-polynomial, bombieri-vaaler-theorem, index-of-polynomial, thue-theorem-approximation, gap-principle, effective-bound, dyson-theorem]
+figures: [t8-dsie-exponents, t8-dsie-curve, t8-dsie-kernel, t8-dsie-newton-triangle, t8-dsie-unknowns, t8-dsie-wronskian, t8-dsie-two-solutions, t8-dsie-gaps, t8-dsie-slice]
+sources: [liouville1844, thue1909, siegel1921a, siegel1929, dyson1947, gelfond1960, roth1955, bombierivaaler1983, bennett1997, schmidt1980, bombierigubler2006, cassels1957, mathlib2026, openai2026al]
+source: content/T8-diophantine-approximation/07-siegels-lemma/chapter.yaml
+source_hash: "86860c9c"
+translator: agent
+reviewed_by: ""

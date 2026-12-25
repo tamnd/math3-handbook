@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.49pt" height="101.15pt" viewBox="0 0 375.49 101.15">
 <!-- figure g9-hcob-normal-form from figs/G9/g9-hcob-normal-form.py, function normal_form; fig:hcob-normal-form -->
-<metadata id="m3-figure">{"name": "g9-hcob-normal-form", "source": "figs/G9/g9-hcob-normal-form.py", "function": "normal_form", "labels": ["fig:hcob-normal-form"], "sha256": "22f6d955964e068dc35b19586a7712ebe917f18a9da43ca60a75fa898218418b", "alt": "Two panels with two round discs in a rectangle. In the first a wavy arc joins the nearest points of the two discs. In the second the arc goes on to the centres of the discs, and a thin oval region K contains it."}</metadata>
+<metadata id="m3-figure">{"name": "g9-hcob-normal-form", "source": "figs/G9/g9-hcob-normal-form.py", "function": "normal_form", "labels": ["fig:hcob-normal-form"], "sha256": "6d5f9d9e07b56991cd38b406571be73a3040490ab4f317692e15dac937729762", "alt": "Two panels with two round discs in a rectangle. In the first a wavy arc joins the nearest points of the two discs. In the second the arc goes on to the centres of the discs, and a region K with a dashed edge, which follows the arc from disc to disc, contains it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

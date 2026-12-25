@@ -36,8 +36,9 @@ inner = sum(gauss_k(math.pi / 2 + (i + 0.5) * dv) * R * (A + R * math.cos(math.p
 assert abs(outer - 4 * math.pi) < 1e-5 and abs(inner + 4 * math.pi) < 1e-5
 ALT = ("Two panels. Left: a torus seen from above at an angle, its outer half in one colour and its inner half, "
        "around the hole, in another. Right: a graph over v from minus pi to pi. A solid curve is high in the middle "
-       "and dips below the axis toward both ends, deeper than it rises; a shaded cosine wave lies under it, with "
-       "equal areas above and below the axis.")
+       "and dips below the axis toward both ends, deeper than it rises; the area between a cosine wave and the axis "
+       "is shaded, with equal areas above and below the axis; in the middle the cosine wave is higher than the solid "
+       "curve.")
 
 
 @figure("g3-gcv-torus", size=(FULL, 2.2), panels=2, ratios=(1.0, 1.0), share=False, view=(-60, 35), alt=ALT)

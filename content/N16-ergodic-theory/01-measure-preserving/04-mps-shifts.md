@@ -2,7 +2,7 @@
 title: Shifts
 ---
 
-Throw a coin again and again and write down the results. When one day has passed, the list starts one place later, and its law is the same. This is a measure-preserving map.
+Throw a coin once a day and write down the results. When one day has passed, the list starts one place later, and its law is the same. This is a measure-preserving map.
 
 Let $\Sigma_k$ be the space of the sequences $x = (x_0, x_1, x_2, \dots)$ with symbols in $\{0, \dots, k - 1\}$. Let $\Sigma_k^{\pm}$ be the space of the two-sided sequences $(x_i)_{i \in \mathbb{Z}}$. The [[shift-map|shift]] is $(\sigma x)_i = x_{i+1}$ on both. For a word $w = w_0 w_1 \dots w_{n-1}$ the [[cylinder-set|cylinder]] $[w]$ is the set of the $x$ with $x_i = w_i$ for $0 \le i < n$. Both spaces are compact and metric. In $\Sigma_k$ two cylinders are disjoint, or one contains the other. So the cylinders and $\emptyset$ form a π-system, and they generate the Borel sets.
 

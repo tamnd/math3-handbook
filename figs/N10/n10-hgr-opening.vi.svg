@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.58pt" height="191.45pt" viewBox="0 0 371.58 191.45">
 <!-- figure n10-hgr-opening from figs/N10/n10-hgr-opening.py, function opening; fig:hgr-opening -->
-<metadata id="m3-figure">{"name": "n10-hgr-opening", "source": "figs/N10/n10-hgr-opening.py", "function": "opening", "labels": ["fig:hgr-opening"], "sha256": "f51488a584c6fad62b5c6ea0d4705c9db0c0fe2be3bbbabf9973b6791358de65", "alt": "Two square panels centred on the fixed point. Left: two accent curves cross at the centre, a steep one, the stable curve, and a shallow one that bends, the unstable curve; four orbits of dots come in along the steep curve and leave along the shallow one, hopping from one side to the other at each step. Right: the same picture for the linear map, with two straight accent lines in place of the curves."}</metadata>
+<metadata id="m3-figure">{"name": "n10-hgr-opening", "source": "figs/N10/n10-hgr-opening.py", "function": "opening", "labels": ["fig:hgr-opening"], "sha256": "b02a047b811f4381e1472d05ce1e2711275d11fe4a8231ab20ef75b198278be4", "alt": "Two square panels centred on the fixed point. Left: two accent curves cross at the centre, a steep one that bends a little, the stable curve, and a shallow one that is almost straight, the unstable curve; four orbits of dots come in along the steep curve and leave along the shallow one, hopping from one side to the other at each step. Right: the same picture for the linear map, with two straight accent lines in place of the curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

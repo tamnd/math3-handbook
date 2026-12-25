@@ -61,8 +61,9 @@ def shade(i, j):
 
 
 ALT = ("The unit square twice, with a function in shades of grey: dark spots at the lower left and the upper right, "
-       "and a dark arc between them. (a) Squares of several sizes cover the two spots and the arc with a margin. "
-       "(b) Fewer and smaller squares, close around the centers of the spots and along the arc.")
+       "and a dark arc between them. (a) Squares of several sizes cover the dark parts of the spots and the arc; the "
+       "pale rims of the spots stay outside. (b) Mostly much smaller squares that cover less, close around the "
+       "centers of the spots and along the arc.")
 
 
 @figure("n11-ecz-cubes", size=(FULL * 0.9, 2.5), panels=2, aspect="equal", alt=ALT)
