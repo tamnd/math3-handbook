@@ -16088,28 +16088,28 @@ symbols:
     concept: zero-sharp
     volume: F9
   # F9 Forcing, Chapter 11
-  - latex: '\mathbf{\Sigma}^0_\alpha'
-    meaning: 'the level \alpha of the Borel hierarchy on the side of the unions; for \alpha = 1 the open sets'
+  - latex: '\boldsymbol{\Sigma}^0_\alpha'
+    meaning: 'the level $\alpha$ of the Borel hierarchy on the side of the unions; for $\alpha = 1$ the open sets'
     concept: borel-hierarchy
     volume: F9
-  - latex: '\mathbf{\Pi}^0_\alpha'
-    meaning: 'the complements of the sets in the class \mathbf{\Sigma}^0_\alpha'
+  - latex: '\boldsymbol{\Pi}^0_\alpha'
+    meaning: 'the complements of the sets in the class $\boldsymbol{\Sigma}^0_\alpha$'
     concept: borel-hierarchy
     volume: F9
-  - latex: '\mathbf{\Delta}^0_\alpha'
-    meaning: 'the sets that are both \mathbf{\Sigma}^0_\alpha and \mathbf{\Pi}^0_\alpha'
+  - latex: '\boldsymbol{\Delta}^0_\alpha'
+    meaning: 'the sets that are both $\boldsymbol{\Sigma}^0_\alpha$ and $\boldsymbol{\Pi}^0_\alpha$'
     concept: borel-hierarchy
     volume: F9
-  - latex: '\mathbf{\Sigma}^1_n'
-    meaning: 'the level n of the projective hierarchy on the side of the projections; for n = 1 the analytic sets'
+  - latex: '\boldsymbol{\Sigma}^1_n'
+    meaning: 'the level $n$ of the projective hierarchy on the side of the projections; for $n = 1$ the analytic sets'
     concept: projective-set
     volume: F9
-  - latex: '\mathbf{\Pi}^1_n'
-    meaning: 'the complements of the sets in the class \mathbf{\Sigma}^1_n'
+  - latex: '\boldsymbol{\Pi}^1_n'
+    meaning: 'the complements of the sets in the class $\boldsymbol{\Sigma}^1_n$'
     concept: projective-set
     volume: F9
-  - latex: '\mathbf{\Delta}^1_n'
-    meaning: 'the sets that are both \mathbf{\Sigma}^1_n and \mathbf{\Pi}^1_n'
+  - latex: '\boldsymbol{\Delta}^1_n'
+    meaning: 'the sets that are both $\boldsymbol{\Sigma}^1_n$ and $\boldsymbol{\Pi}^1_n$'
     concept: projective-set
     volume: F9
   - latex: '\Sigma^1_n(.)'

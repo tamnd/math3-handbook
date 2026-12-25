@@ -38,7 +38,8 @@ def open_game(c):
     for n in range(ROWS):
         y, ranks = -1.0 * n, chain(n)
         c.segment((name[0] + R * 1.05, name[1]), (3.9 - R * 1.1, y), color="muted", width=0.8)
-        c.label(((name[0] + 3 * 3.9) / 4 - 0.1, (name[1] + 3 * y) / 4), str(n), pos="above", size="scriptsize", gap=2)
+        c.label(((name[0] + 3 * 3.9) / 4 - 0.1, (name[1] + 3 * y) / 4), str(n),
+                pos="above left" if n == 0 else "above", size="scriptsize", gap=2)
         for i, r in enumerate(ranks):
             x = 3.9 + 1.15 * i
             if i:

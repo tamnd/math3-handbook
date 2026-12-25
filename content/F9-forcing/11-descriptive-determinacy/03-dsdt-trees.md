@@ -2,7 +2,7 @@
 title: Trees for analytic sets
 ---
 
-An analytic set is given by a tree. So a question about the set becomes a question about finite sequences, and those we can handle one after another. This section uses ZF with countable choice.
+An analytic set is given by a tree. So questions about the set become questions about finite sequences. This section uses ZF with countable choice.
 
 ## The tree over a point
 
@@ -54,9 +54,11 @@ Let $A$ be coanalytic, with the tree $T$ from @lem:dsdt-tree-form. Let $s_0, s_1
 If $\mathrm{WO}$ were analytic, then each coanalytic set would be analytic. The complement of the set $D$ of @thm:dsdt-analytic-not-borel is not.
 :::
 
-So this natural set is as complicated as a coanalytic set can be. To check that $x$ codes a well-order, we must look at all sequences of numbers, and no countable combination of finite checks replaces this.
+So this natural set is as complicated as a coanalytic set can be.
 
 ## Separation
+
+Two disjoint analytic sets have a Borel set between them (@fig:dsdt-separation).
 
 ::: theorem thm:dsdt-lusin-separation (Lusin's separation theorem)
 Let $A$ and $B$ be disjoint analytic sets of reals. Then there is a Borel set $C$ with $A \subseteq C$ and $B \cap C = \emptyset$.
@@ -73,7 +75,7 @@ We say that $C$ *separates* $A'$ from $B'$ if $A' \subseteq C$ and $B' \cap C = 
 :::
 
 ::: figure fig:dsdt-separation {fig=f9-dsdt-separation width=0.85}
-A Borel set $C$ with the disjoint analytic sets $A$ inside and $B$ outside. If there were no such $C$, two shrinking pieces would remain that nothing separates. They shrink to points $x \ne x'$, and two disjoint basic sets around these points separate them.
+A Borel set $C$ (dashed) with $A$ inside and $B$ outside. Without such a $C$ two sequences of pieces would shrink to points $x \ne x'$. But disjoint basic sets (dotted) separate small pieces.
 :::
 
 ::: theorem thm:dsdt-suslin (Suslin's theorem)
@@ -81,7 +83,7 @@ A set of reals is Borel if and only if it is both analytic and coanalytic.
 :::
 
 ::: proof
-A Borel set is $\mathbf{\Delta}^1_1$ by @prop:dsdt-closure. Let $A$ and its complement be analytic. A Borel set $C$ that separates them contains $A$ and no point of the complement. So $C = A$.
+A Borel set is $\boldsymbol{\Delta}^1_1$ by @prop:dsdt-closure. Let $A$ and its complement be analytic. A Borel set $C$ that separates them contains $A$ and no point of the complement. So $C = A$.
 :::
 
 This is **Suslin's theorem**. A description of a set by countably many steps from below is the same thing as two searches for a witness, one for "yes" and one for "no". Compare this with computable sets: a set of numbers is computable exactly if the set and its complement can be listed by programs.
@@ -101,14 +103,14 @@ Let $A$ be uncountable, with a tree $T$ and the pieces $A_{s, u}$ of the last pr
 
 *Splitting.* Let $(s, u)$ be big. We show that two big nodes $(s', u')$ and $(s'', u'')$ of the same length extend it, with $s' \ne s''$. There are only countably many nodes. So the union $N$ of all countable pieces $A_{t, v}$ is countable. As $A_{s, u}$ is uncountable, there are two different points $x, x'$ in $A_{s, u} \setminus N$. Let $(x, y)$ and $(x', y')$ be branches of $T$ with $u \subseteq y$ and $u \subseteq y'$. Let $n > \operatorname{len}(s)$ be so large that $x \restriction n \ne x' \restriction n$. The node $(x \restriction n, y \restriction n)$ is big, since its piece contains $x$ and $x \notin N$. The same holds for $(x' \restriction n, y' \restriction n)$.
 
-*The perfect tree.* We choose big nodes $p_e = (s_e, u_e)$ for all finite sequences $e$ of bits. Let $p_\emptyset$ be the empty node. If we have $p_e$, let $p_{e^\frown 0}$ and $p_{e^\frown 1}$ be the first pair, in a fixed list of all pairs of nodes, that splits $p_e$ as above. For $z \in \mathcal{C}$ the nodes $p_{z \restriction n}$ extend each other, and their union is a branch $(x, y)$ of $T$. Let $f(z) = x$. So $f(z) \in A$. If $z$ and $z'$ differ first at the place $n$, then $s_{z \restriction (n + 1)}$ and $s_{z' \restriction (n + 1)}$ are different sequences of the same length, so $f(z) \ne f(z')$. The first $n$ bits of $z$ fix at least $n$ terms of $f(z)$, so $f$ is continuous. So $f(\mathcal{C})$ is a perfect subset of $A$.
+*The perfect tree* (@fig:dsdt-perfect). We choose big nodes $p_e = (s_e, u_e)$ for all finite sequences $e$ of bits. Let $p_\emptyset$ be the empty node. If we have $p_e$, let $p_{e^\frown 0}$ and $p_{e^\frown 1}$ be the first pair, in a fixed list of all pairs of nodes, that splits $p_e$ as above. For $z \in \mathcal{C}$ the nodes $p_{z \restriction n}$ extend each other, and their union is a branch $(x, y)$ of $T$. Let $f(z) = x$. So $f(z) \in A$. If $z$ and $z'$ differ first at the place $n$, then $s_{z \restriction (n + 1)}$ and $s_{z' \restriction (n + 1)}$ are different sequences of the same length, so $f(z) \ne f(z')$. The first $n$ bits of $z$ fix at least $n$ terms of $f(z)$, so $f$ is continuous. So $f(\mathcal{C})$ is a perfect subset of $A$.
 :::
 
 ::: figure fig:dsdt-perfect {fig=f9-dsdt-perfect width=0.85}
-A perfect tree in the shadow. Each big node splits into two big nodes with different first coordinates. The first coordinates of the branches give a copy of the Cantor space in $A$. The thin nodes have countable pieces, and the proof never enters them.
+A perfect tree in the shadow. Each big node splits into two big nodes with different first coordinates. The thin nodes have countable pieces, and the proof never enters them.
 :::
 
-So no analytic set is a counterexample to the continuum hypothesis. An uncountable set of reals with fewer than $2^{\aleph_0}$ elements must have a more complicated definition, or no definition at all.
+So no analytic set is a counterexample to the continuum hypothesis.
 
 ::: check chk:dsdt-trees
 1. Draw the tree of the closed set $\{x \in \mathcal{C} : x_{n + 1} \ge x_n \text{ for all } n\}$ up to the level $3$. How many nodes has the level $n$?

@@ -2,7 +2,7 @@
 title: Category and measure
 ---
 
-A set of reals can be small in two ways: it can be meagre (@def:baire-meagre), or it can have measure zero (@def:leb-measure-zero). Neither implies the other. But many proofs work for both notions with the same words. In this section one proof shows that analytic sets are well behaved for both. It uses the axiom of choice.
+A set of reals can be small in two ways: it can be meagre (@def:baire-meagre), or it can have measure zero (@def:leb-measure-zero). Neither implies the other. In this section one proof shows that analytic sets are well behaved for both notions. It uses the axiom of choice.
 
 ## Good sets up to a small error
 
@@ -18,7 +18,7 @@ For the measure we need one fact that belongs to measure theory. The volume N6 c
 
 So $\mu([s])$ is the probability that a fair coin gives the bits of $s$. A set $A \subseteq \mathcal{C}$ is a *null set* if it is contained in Borel sets of arbitrarily small measure. Then it is contained in a Borel set of measure $0$. A set $A \subseteq \mathcal{C}$ is *measurable* if $A \mathbin{\triangle} B$ is a null set for some Borel set $B$, and then $\mu(A) = \mu(B)$.
 
-This is the same as Lebesgue measurability. The binary digits map $\mathcal{C}$ onto $[0, 1]$, and $[s]$ goes to an interval of the length $2^{-\operatorname{len}(s)}$. Only countably many points have two preimages. A set $A \subseteq [0, 1]$ is Lebesgue measurable if for each $\varepsilon > 0$ there are a closed set $F$ and an open set $O$ with $F \subseteq A \subseteq O$ such that $O \setminus F$ has a measure below $\varepsilon$. Then the union of such sets $F$ for $\varepsilon = 1, 1/2, 1/3, \dots$ is a Borel set that differs from $A$ by a null set. The converse holds because each Borel set can be approximated in this way, by the fact above for the set and its complement.
+This is the same as Lebesgue measurability on $[0, 1]$. The binary digits map $\mathcal{C}$ onto $[0, 1]$, and $[s]$ goes to an interval of the length $2^{-\operatorname{len}(s)}$. Only countably many points have two preimages.
 
 ## One proof for both
 
@@ -65,17 +65,17 @@ is in $\mathcal{I}$. There are only countably many $t$, so $N = \bigcup_t N_t$ i
 So $B_\emptyset \setminus N \subseteq A \subseteq B_\emptyset$, and $A$ differs from the Borel set $B_\emptyset$ by a member of $\mathcal{I}$. For coanalytic sets we take complements.
 :::
 
-In the proof we follow the tree and repair at each node an error that we can neglect. There are only countably many nodes, so the sum of the errors can be neglected too. The envelopes are needed because we do not know at the start that the pieces $A_t$ are measurable.
+We follow the tree and neglect a small error at each node, and there are only countably many nodes. The envelopes are needed because we do not know at the start that the pieces $A_t$ are measurable.
 
 ::: example ex:dsdt-flips (A test for small sets)
 A set $A \subseteq \mathcal{C}$ is *invariant under finite changes* if $x \in A$ implies $x' \in A$ whenever $x'$ differs from $x$ at only finitely many places. The set $P$ of the sequences with infinitely many ones is an example.
 
 Let such an $A$ have the property of Baire. Then $A$ is meagre or its complement is. If $A$ is not meagre, then $A \mathbin{\triangle} O$ is meagre for an open $O \ne \emptyset$. So for some $s$ the set $[s] \setminus A$ is meagre. For each $t$ of the same length as $s$, the exchange of the first bits maps $[s]$ onto $[t]$, preserves meagre sets, and maps $[s] \setminus A$ onto $[t] \setminus A$. So $\mathcal{C} \setminus A$ is a finite union of meagre sets.
 
-So for an analytic set with this invariance there is no middle way: it is meagre or its complement is meagre. For the measure a similar law holds: $\mu(A)$ is $0$ or $1$.
+So there is no middle way for an analytic set with this invariance. For the measure a similar law holds: $\mu(A)$ is $0$ or $1$.
 :::
 
-How far does this go? The proof needs a tree on $\omega$. A $\mathbf{\Sigma}^1_2$ set has a similar tree, but on an uncountable ordinal (Section 11.5), and a union of $\aleph_1$ small sets need not be small. Section 11.6 shows that this is no weakness of the proof: ZFC cannot prove the theorem for the next level, if ZFC is consistent.
+How far does this go? The proof needs a tree on $\omega$. A $\boldsymbol{\Sigma}^1_2$ set has a similar tree, but on an uncountable ordinal (Section 11.5), and a union of $\aleph_1$ small sets need not be small. Section 11.6 shows that this is no weakness of the proof: ZFC cannot prove the theorem for the next level, if ZFC is consistent.
 
 ::: check chk:dsdt-regularity
 1. Which open set $O$ shows that the set $P$ of @ex:dsdt-infinitely-many has the property of Baire?

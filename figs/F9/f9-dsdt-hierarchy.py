@@ -16,9 +16,10 @@ ALT = ("Two rows of classes from left to right. The upper row has Sigma zero 1, 
 
 @figure("f9-dsdt-hierarchy", size=(FULL * 0.98, 2.1), alt=ALT)
 def hierarchy(c):
-    c.polygon([(-0.8, -1.75), (LIMIT, -1.75), (LIMIT, 1.75), (-0.8, 1.75)], color="accent", width=0.8, fill=tint("accent", 0.92))
+    c.polygon([(-0.8, -1.75), (LIMIT, -1.75), (LIMIT, 1.75), (-0.8, 1.75)], color="accent", width=0.8,
+              fill=tint("accent", 0.92))
     c.text((3.7, 1.75), "Borel sets", pos="above", size="footnotesize", color="accent", gap=4)
-    gap = 0.62
+    gap = 0.48
 
     def cross(x0, x1):
         for a in (UP, DOWN):
@@ -29,10 +30,10 @@ def hierarchy(c):
     cross(BOREL[2], BOREL[3])
     cross(PROJ[1], PROJ[2])
     for n, x in BOREL.items():
-        c.label((x, UP), r"\mathbf{\Sigma}^0_%d" % n, pos="center", size="footnotesize")
-        c.label((x, DOWN), r"\mathbf{\Pi}^0_%d" % n, pos="center", size="footnotesize")
-    c.label((ALPHA, UP), r"\mathbf{\Sigma}^0_\alpha", pos="center", size="footnotesize")
-    c.label((ALPHA, DOWN), r"\mathbf{\Pi}^0_\alpha", pos="center", size="footnotesize")
+        c.label((x, UP), r"\symbf{\Sigma}^0_%d" % n, pos="center", size="footnotesize")
+        c.label((x, DOWN), r"\symbf{\Pi}^0_%d" % n, pos="center", size="footnotesize")
+    c.label((ALPHA, UP), r"\symbf{\Sigma}^0_\alpha", pos="center", size="footnotesize")
+    c.label((ALPHA, DOWN), r"\symbf{\Pi}^0_\alpha", pos="center", size="footnotesize")
     for x in (DOTS, 7.55):
         for y in (UP, DOWN):
             c.label((x, y), r"\cdots", pos="center", size="footnotesize")
@@ -40,7 +41,7 @@ def hierarchy(c):
         c.segment((LIMIT, MID), (PROJ[1] - gap, y), color="muted", width=0.7)
         c.label((PROJ[2] + 1.1, y), r"\cdots", pos="center", size="footnotesize")
     for n, x in PROJ.items():
-        c.label((x, UP), r"\mathbf{\Sigma}^1_%d" % n, pos="center", size="footnotesize")
-        c.label((x, DOWN), r"\mathbf{\Pi}^1_%d" % n, pos="center", size="footnotesize")
+        c.label((x, UP), r"\symbf{\Sigma}^1_%d" % n, pos="center", size="footnotesize")
+        c.label((x, DOWN), r"\symbf{\Pi}^1_%d" % n, pos="center", size="footnotesize")
     c.text((PROJ[1], UP + 0.4), "analytic", pos="above", size="scriptsize", gap=2)
     c.text((PROJ[1], DOWN - 0.4), "coanalytic", pos="below", size="scriptsize", gap=2)

@@ -12,7 +12,7 @@ title: Solutions
 :::
 
 ::: answer chk:dsdt-classes
-1. For each $m$ there is an $n$ such that $x_k \ne m$ for all $k > n$. For fixed $m$ and $n$ this is a closed condition. So the set is a countable intersection of $\mathbf{\Sigma}^0_2$ sets, and its level is $\mathbf{\Pi}^0_3$.
+1. For each $m$ there is an $n$ such that $x_k \ne m$ for all $k > n$. For fixed $m$ and $n$ this is a closed condition. So the set is a countable intersection of $\boldsymbol{\Sigma}^0_2$ sets, and its level is $\boldsymbol{\Pi}^0_3$.
 2. A set with one point is closed, and a countable set is a countable union of such sets.
 3. With a real: there is a $p \in \mathcal{N}$ that is a permutation of $\omega$ with $y_n = x_{p(n)}$ for all $n$. Without one: for all $m$ and $k$ the number $m$ occurs at least $k$ times in $x$ exactly if it occurs at least $k$ times in $y$. "At least $k$ times" is a quantifier over finite sets of places, and these have codes in $\omega$. So the relation is arithmetical.
 4. The set $D$ is a section, $D = U_a$ for some $a$. Then $a \in D \iff (a, a) \in U \iff a \in U_a$. This says only that $a \in D \iff a \in D$.
@@ -76,9 +76,9 @@ Let II begin. He still wins, but with another plan. He writes $0$, and then he a
 :::
 
 ::: solution exr:dsdt-rationals
-Each set $\{q\}$ is closed, and $\mathbb{Q}$ is a countable union of such sets. So $\mathbb{Q}$ is $\mathbf{\Sigma}^0_2$.
+Each set $\{q\}$ is closed, and $\mathbb{Q}$ is a countable union of such sets. So $\mathbb{Q}$ is $\boldsymbol{\Sigma}^0_2$.
 
-Suppose that $\mathbb{Q}$ is $\mathbf{\Pi}^0_2$. Then $\mathbb{R} \setminus \mathbb{Q} = \bigcup_i F_i$ with closed sets $F_i$. No $F_i$ contains an interval, since each interval contains a rational number. So each $F_i$ is nowhere dense. Together with the sets $\{q\}$ the sets $F_i$ cover $\mathbb{R}$. So $\mathbb{R}$ is a countable union of nowhere dense sets. This contradicts @thm:baire-category.
+Suppose that $\mathbb{Q}$ is $\boldsymbol{\Pi}^0_2$. Then $\mathbb{R} \setminus \mathbb{Q} = \bigcup_i F_i$ with closed sets $F_i$. No $F_i$ contains an interval, since each interval contains a rational number. So each $F_i$ is nowhere dense. Together with the sets $\{q\}$ the sets $F_i$ cover $\mathbb{R}$. So $\mathbb{R}$ is a countable union of nowhere dense sets. This contradicts @thm:baire-category.
 :::
 
 ::: solution exr:dsdt-finite-win
@@ -132,7 +132,7 @@ The set $B$ is analytic by @prop:dsdt-closure. By @thm:dsdt-perfect-set it has a
 ::: solution exr:dsdt-codes-of-omega
 A linear order of the infinite set $\omega$ has the type $\omega$ if and only if each element has only finitely many predecessors. So $x \in W$ if and only if $<_x$ is a linear order of $\omega$ and
 $$ \text{for all } n \text{ there is an } m \text{ such that for all } k : \ \text{if } k <_x n, \text{ then } k \le m . $$
-"The relation $<_x$ is a linear order" says something about all pairs and triples of numbers, and for each of them it looks at finitely many terms of $x$. So this is a closed set. For fixed $n$ and $m$ the condition "for all $k$" is closed too. With the union over $m$ we get $\mathbf{\Sigma}^0_2$, and with the intersection over $n$ we get $\mathbf{\Pi}^0_3$. So $W$ is a $\mathbf{\Pi}^0_3$ set.
+"The relation $<_x$ is a linear order" says something about all pairs and triples of numbers, and for each of them it looks at finitely many terms of $x$. So this is a closed set. For fixed $n$ and $m$ the condition "for all $k$" is closed too. With the union over $m$ we get $\boldsymbol{\Sigma}^0_2$, and with the intersection over $n$ we get $\boldsymbol{\Pi}^0_3$. So $W$ is a $\boldsymbol{\Pi}^0_3$ set.
 
 The set $\mathrm{WO}$ is not a Borel set. To recognize one fixed type, numbers are enough. To recognize that $<_x$ is a well-order of *some* type, a quantifier over reals is necessary.
 :::
@@ -225,13 +225,13 @@ Suppose that ZFC proves that this sentence $\varphi$ is equivalent to a sentence
 ::: solution exr:dsdt-delta-two
 1. The empty position is in $S$, since $G(A)$ is not determined. Each initial segment of a member of $S$ is in $S$. Let $p \in S$, and let I have the move. If I had a winning strategy in $G(A, p^\frown m)$ for some $m$, she would have one in $G(A, p)$. If II had a winning strategy in $G(A, p^\frown m)$ for all $m$, he would have one in $G(A, p)$. Both are false. So for some $m$ the game $G(A, p^\frown m)$ is not determined, and $p^\frown m \in S$. If $p^\frown m \notin S$, then the game at $p^\frown m$ is determined, and I does not win it. So II wins it. In the same way, if II has the move in $p \in S$ and $p^\frown m \notin S$, then I wins at $p^\frown m$.
 
-2. The set $[S]$ is closed in $\mathcal{N}$ and not empty, and so it is a complete metric space. As $A$ is $\mathbf{\Delta}^0_2$, both $A$ and its complement are countable unions of closed sets. So $[S]$ is a countable union of closed sets, each of which is contained in $A$ or in the complement of $A$. By @thm:baire-category one of them contains a nonempty open subset of $[S]$. This subset contains $[S] \cap [p]$ for some $p \in S$.
+2. The set $[S]$ is closed in $\mathcal{N}$ and not empty, and so it is a complete metric space. As $A$ is $\boldsymbol{\Delta}^0_2$, both $A$ and its complement are countable unions of closed sets. So $[S]$ is a countable union of closed sets, each of which is contained in $A$ or in the complement of $A$. By @thm:baire-category one of them contains a nonempty open subset of $[S]$. This subset contains $[S] \cap [p]$ for some $p \in S$.
 
 3. While the position is in $S$ and I has the move, she plays the least $m$ with $p'^\frown m \in S$. If the play stays in $S$ forever, then the result is in $[S] \cap [p] \subseteq A$, and I wins. If II makes a move that leaves $S$, then I has a winning strategy at the new position $q$ by step 1. From then on she uses it. (There are only countably many positions $q$. We choose one winning strategy for each of them before the game.) So I wins $G(A, p)$. But $p \in S$ says that this game is not determined.
 
 4. If $[S] \cap [p] \cap A = \emptyset$, then II wins $G(A, p)$ by the same argument with the roles exchanged. So both cases of step 2 are impossible, and $G(A)$ is determined.
 
-   For a $\mathbf{\Sigma}^0_2$ set $A$ the complement is only a countable intersection of open sets, and step 2 fails. For example, $[S]$ could be $\mathcal{C}$ and $A \cap [S]$ the set of the sequences with finitely many ones. Then no $[S] \cap [p]$ is contained in $A$ or in its complement. The proof for $\mathbf{\Sigma}^0_2$ sets removes more positions from the tree, in a recursion of transfinite length.
+   For a $\boldsymbol{\Sigma}^0_2$ set $A$ the complement is only a countable intersection of open sets, and step 2 fails. For example, $[S]$ could be $\mathcal{C}$ and $A \cap [S]$ the set of the sequences with finitely many ones. Then no $[S] \cap [p]$ is contained in $A$ or in its complement. The proof for $\boldsymbol{\Sigma}^0_2$ sets removes more positions from the tree, in a recursion of transfinite length.
 :::
 
 ::: solution exr:dsdt-ones-program

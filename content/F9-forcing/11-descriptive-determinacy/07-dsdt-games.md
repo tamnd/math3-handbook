@@ -12,11 +12,11 @@ Let $X$ be a nonempty set and $A \subseteq X^\omega$. In the **infinite game** $
 A *strategy* of I is a function $\tau$ from the finite sequences of even length to $X$. A play *follows* $\tau$ if $x_{2k} = \tau(x \restriction 2k)$ for all $k$. A strategy of II is a function $\rho$ from the finite sequences of odd length to $X$, and a play follows $\rho$ if $x_{2k + 1} = \rho(x \restriction (2k + 1))$ for all $k$. A **winning strategy** is a strategy such that its player wins each play that follows it. The game is a **determined game** if one of the players has a winning strategy.
 :::
 
-In Chapters 4 to 9 the letter $G$ was a generic filter. From here on $G(A)$ is a game. Finite sequences are also called *positions*. A strategy looks only at the position, not at the future moves of the other player.
+In Chapters 4 to 9 the letter $G$ was a generic filter. From here on $G(A)$ is a game. Finite sequences are also called *positions*.
 
 It is impossible that both players have a winning strategy: there is a play that follows both, and only one player wins it. So "I has no winning strategy" follows from "II has one". The converse is the question of determinacy.
 
-Not every rule of a game must be written into $X$. If a move is forbidden, we let the player who makes the first forbidden move lose, and we put this into $A$.
+If a move is forbidden, then the player who makes the first forbidden move loses. We put this into $A$.
 
 ## Open games
 
@@ -45,7 +45,7 @@ Let $W = \bigcup_\alpha W_\alpha$. The *rank* of $p \in W$ is the least $\alpha$
 This is the **Gale-Stewart theorem**. The well-order of $X$ picks the least good move, so we need no axiom of choice.
 
 ::: example ex:dsdt-open-ranks (An open game with infinite ranks)
-Player I makes a first move that has no meaning. Then II names a number $n$. Player I wins if each of her next $n$ moves is $1$. She can do this, whatever II does. What are the ranks?
+Player I makes a first move that has no meaning. Then II names a number $n$. Player I wins if each of her next $n$ moves is $1$. She can do this, whatever II does. What are the ranks? @fig:dsdt-open-game shows them.
 
 Let $r_k$ be the rank of a position in which I has the move and still must write $k$ ones. Then $r_0 = 0$ and $r_1 = 1$. For $k \ge 2$ she writes a one, then II makes any move, and then she needs $k - 1$ ones. So $r_k = r_{k - 1} + 2$, and $r_k = 2k - 1$ for $k \ge 1$. In the position before II names $n$, all numbers $r_n$ must be smaller than the rank, and the rank is $\omega$. So the rank of the empty position is $\omega + 1$.
 
@@ -58,7 +58,7 @@ The ranks in @ex:dsdt-open-ranks. A circle is a position in which I has the move
 
 ## Finite games as a program
 
-If each play has length $n$ and there are finitely many moves, no ordinals are needed. The recursion goes down to the end of the play and comes back with the winner.
+If each play has length $n$ and there are finitely many moves, no ordinals are needed.
 
 ::: algorithm alg:dsdt-finite-game (Winner by backward induction)
 *Input:* a length $n$, a number $k$ of possible moves, a set of winning plays for I, and a position $p$. *Output:* the player who can force a win from $p$.
@@ -100,7 +100,7 @@ By recursion on $\alpha$ we choose two plays. Let $a_\alpha$ be a play that foll
 So the strategy $\tau_\alpha$ is not winning, since I loses the play $a_\alpha$. The strategy $\rho_\alpha$ is not winning, since II loses the play $b_\alpha$. These are all strategies.
 :::
 
-The set $A$ comes from a list of all strategies and from many choices. We do not get a definition of it. If $\mathbf{V} = \mathbf{L}$, the order $<_{\mathbf{L}}$ makes the choices, and then a set $A$ of a low projective level is enough. Without such an assumption, how complicated must $A$ be?
+This proof gives no definition of $A$. If $\mathbf{V} = \mathbf{L}$, the order $<_{\mathbf{L}}$ makes the choices, and then a set $A$ of a low projective level is enough. Without such an assumption, how complicated must $A$ be?
 
 ::: check chk:dsdt-games
 1. Player I wins if $x_1 = x_0 + 1$. What is the rank of the empty position? Who wins?

@@ -5,9 +5,9 @@ from mhb.figlib import FULL, figure, tint
 COLUMNS = ["measurable", "property of Baire", "perfect set property", "determined"]
 ROWS = [
     ("Borel", None, ["ZFC", "ZFC", "ZFC", "ZFC"]),
-    (None, r"\mathbf{\Sigma}^1_1", ["ZFC", "ZFC", "ZFC", "MC"]),
-    (None, r"\mathbf{\Pi}^1_1", ["ZFC", "ZFC", "MC", "MC"]),
-    (None, r"\mathbf{\Sigma}^1_2", ["MC", "MC", "MC", "WC"]),
+    (None, r"\symbf{\Sigma}^1_1", ["ZFC", "ZFC", "ZFC", "MC"]),
+    (None, r"\symbf{\Pi}^1_1", ["ZFC", "ZFC", "MC", "MC"]),
+    (None, r"\symbf{\Sigma}^1_2", ["MC", "MC", "MC", "WC"]),
     ("projective", None, ["WC", "WC", "WC", "WC"]),
     (None, r"\mathbf{L}(\mathbb{R})", ["WC", "WC", "WC", "WC"]),
 ]
@@ -36,6 +36,6 @@ def table(c):
             c.label((LEFT / 2 - 0.1, y), math, pos="center", size="footnotesize")
         for j, cell in enumerate(cells):
             x = LEFT + W * j
-            c.polygon([(x, y - H / 2), (x + W, y - H / 2), (x + W, y + H / 2), (x, y + H / 2)], color="ink", width=0.6,
-                      fill=FILL[cell])
+            c.polygon([(x, y - H / 2), (x + W, y - H / 2), (x + W, y + H / 2), (x, y + H / 2)],
+                      color="ink", width=0.6, fill=FILL[cell])
             c.text((x + W / 2, y), cell, size="footnotesize")

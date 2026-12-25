@@ -39,9 +39,10 @@ def opening(c):
             done.add(p[:n])
             a, b = place(p[:n - 1]), place(p[:n])
             mine = n % 2 == 1
-            c.segment(a, b, color="accent" if mine else "ink", width=1.5 if mine else 0.9, dash="solid" if mine else "dashed")
+            c.segment(a, b, color="accent" if mine else "ink", width=1.5 if mine else 0.9,
+                      dash="solid" if mine else "dashed")
             c.label(((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), str(p[n - 1]), pos="right" if p[n - 1] else "left",
-                    size="footnotesize", color="accent" if mine else "ink", gap=5)
+                    size="footnotesize", color="accent" if mine else "ink", gap=12 if n == 2 else 5)
     for q in done | {()}:
         c.point(place(q), color="ink", r=1.9)
     for p in PLAYS:

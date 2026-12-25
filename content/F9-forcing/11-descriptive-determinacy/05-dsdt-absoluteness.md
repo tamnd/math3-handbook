@@ -2,7 +2,7 @@
 title: What forcing cannot change
 ---
 
-Forcing changes the value of $2^{\aleph_0}$. Can it also change the answer to a question about numbers? Can it make a false equation true, or refute the Riemann hypothesis? This section shows that it cannot. It works in ZF, and it says so where it uses choice.
+Forcing changes the value of $2^{\aleph_0}$. Can it also refute the Riemann hypothesis? This section shows that it cannot. It works in ZF, and it says so where it uses choice.
 
 ## One quantifier over reals
 
@@ -26,7 +26,7 @@ Let $A$ be $\Sigma^1_2(a)$. By the normal form for coanalytic sets there is a tr
 
 $$ x \in A \iff \text{there is a } y \in \mathcal{N} \text{ such that } T_{x, y} \text{ is well-founded} , $$ {#eq:dsdt-sigma-two}
 
-where $T_{x, y}$ is the set of the $t$ with $(x \restriction \operatorname{len}(t), y \restriction \operatorname{len}(t), t) \in T$. The set $T_{x, y}$ is a tree on $\omega$. To say that it is well-founded we need all reals again. The trick is to use a witness for this too: a map from the tree into the ordinals that gives smaller values to longer nodes. Such a map is a sequence of ordinals. So we can search for $y$ and the map *together* in one tree.
+where $T_{x, y}$ is the set of the $t$ with $(x \restriction \operatorname{len}(t), y \restriction \operatorname{len}(t), t) \in T$. The set $T_{x, y}$ is a tree on $\omega$. To say that it is well-founded we need all reals again. The trick is to use a witness for this too: a map from the tree into the ordinals that gives smaller values to longer nodes. Such a map is a sequence of ordinals. So we can search for $y$ and the map *together* in one tree (@fig:dsdt-shoenfield).
 
 Let $t_0, t_1, t_2, \dots$ be a computable list of $\omega^{<\omega}$ without repetition and with $\operatorname{len}(t_i) \le i$ for all $i$. Let $\delta$ be an ordinal. The tree $S^\delta_x$ on $\omega \times \delta$ contains a pair $(u, h)$ of sequences of the same length $n$ if
 
@@ -35,7 +35,7 @@ $$ h(i) < h(j) \quad \text{for all } i, j < n \text{ such that } t_i, t_j \in T_
 Here "$t_i \in T_{x, u}$" means $(x \restriction \operatorname{len}(t_i), u \restriction \operatorname{len}(t_i), t_i) \in T$. This makes sense, since $\operatorname{len}(t_i) \le i < n$.
 
 ::: figure fig:dsdt-shoenfield {fig=f9-dsdt-shoenfield width=0.95}
-The tree on the ordinals. Left: a finite part of a well-founded tree $T_{x, y}$, with the names $t_i$ of its nodes. Right: the same nodes at the height of their ordinals $h(i)$. A longer node gets a smaller ordinal. A branch of $S^\delta_x$ writes down $y$ and all these ordinals.
+The tree on the ordinals. Left: a finite part of a well-founded tree $T_{x, y}$, with the names $t_i$ of its nodes. Right: the same nodes at the height of their ordinals $h(i)$. A branch of $S^\delta_x$ writes down $y$ and all these ordinals.
 :::
 
 ::: lemma lem:dsdt-shoenfield-tree (Branches of the new tree)
@@ -62,7 +62,7 @@ It is enough to treat a $\Sigma^1_2(a)$ set $A$. Let $T$ be its tree in @eq:dsdt
 By hypothesis $\delta \in M$. So $S^\delta_x \in M$, because $M$ can form this set of finite sequences from $x$, $a$ and $\delta$ with the same result. This tree has a branch in $N$, so it is not well-founded. By @prop:absm-well-founded this is also true in $M$. The nodes are finite sequences of elements of a well-ordered set. So in $M$ we find a branch if we always take the least possible next step that keeps the rest of the tree not well-founded. Let $(y', h')$ be this branch. Then $y' \in M$, and by @lem:dsdt-shoenfield-tree in $M$, the tree $T_{x, y'}$ is well-founded in $M$. So $y'$ is a witness in $M$.
 :::
 
-This fact is called **Shoenfield absoluteness**. In the proof the real $y$ is outside of $M$, but the ordinal $\delta$ is in $M$. The person in $M$ does not know $y$. But she can search the tree $S^\delta_x$, and she finds *another* witness $y'$.
+This fact is called **Shoenfield absoluteness**. The person in $M$ does not know $y$. But she has the ordinal $\delta$, so she can search the tree $S^\delta_x$, and she finds *another* witness $y'$.
 
 The hypothesis on the ordinals is true in two cases that we meet all the time:
 
@@ -85,14 +85,14 @@ Let $\psi$ be an arithmetical sentence, or a $\Sigma^1_2$ sentence or a $\Pi^1_2
 2. A proof of $\psi$ uses a finite list $\Delta$ of axioms of ZFC, and $\neg \mathrm{CH}$. We work in ZFC and suppose that $\psi$ is false. For each finite list of axioms there is a countable transitive model $M$ in which these axioms are true and $\psi$ is false (@cor:absm-ctm-parameters). If the list is long enough, there is a generic extension $M[G]$ in which $\Delta$ and $\neg \mathrm{CH}$ are true (@thm:fnam-zfc, @thm:cnch-not-ch). So $\psi$ is true in $M[G]$. The models $M$ and $M[G]$ have the same ordinals. By @thm:dsdt-shoenfield $\psi$ is true in $M$, a contradiction.
 :::
 
-Part 2 works for every statement in place of $\neg \mathrm{CH}$ that we can force over each countable transitive model of a long enough finite list, for example for Martin's axiom. Since GCH is true in $\mathbf{L}$ (@thm:gchl-gch), part 1 also removes GCH from proofs. And many statements of analysis are $\Pi^1_2$: they say that for each real $x$ there is a real $y$ with an arithmetical property.
+Part 2 works in the same way for other statements that we can force, for example for Martin's axiom. Since GCH is true in $\mathbf{L}$ (@thm:gchl-gch), part 1 also removes GCH from proofs. And many statements of analysis are $\Pi^1_2$: they say that for each real $x$ there is a real $y$ with an arithmetical property.
 
 ::: example ex:dsdt-riemann (Fermat and Riemann)
 Fermat's theorem says that $x^n + y^n \ne z^n$ for all integers $x, y, z \ge 1$ and $n \ge 3$. So it says that a computable test never fails. It is an arithmetical statement with one quantifier "for all".
 
 The Riemann hypothesis speaks about the complex zeros of a function. But it is also equivalent to such a statement. Let $d(n)$ be the sum of the divisors of $n$, let $H_n = 1 + \tfrac{1}{2} + \dots + \tfrac{1}{n}$, and let $R_n = H_n + e^{H_n} \log H_n$. By a theorem of Lagarias the Riemann hypothesis holds if and only if
 $$ d(n) \le R_n \quad \text{for all } n \ge 1 $$ {#eq:dsdt-riemann}
-[@lagarias2002]. A program computes for each $n$ and $k$ a rational number $r_{n, k}$ with $|r_{n, k} - R_n| \le 2^{-k}$. So @eq:dsdt-riemann says: for all $n$ and $k$ we have $d(n) \le r_{n, k} + 2^{-k}$. Again a computable test never fails.
+[@lagarias2002]. A program computes for each $n$ and $k$ a rational number $r_{n, k}$ with $|r_{n, k} - R_n| \le 2^{-k}$. So @eq:dsdt-riemann says: for all $n$ and $k$ we have $d(n) \le r_{n, k} + 2^{-k}$.
 
 *What follows.* If somebody proves the Riemann hypothesis with $\mathbf{V} = \mathbf{L}$, or with CH, or with a generic filter, then there is a proof in ZF. No forcing argument can show that ZFC does not decide it, since $M$ and $M[G]$ always agree about it. *What does not follow.* We learn nothing about the question whether it is provable at all. If it is false, then some $n$ and $k$ show this, and ZF proves that it is false.
 :::

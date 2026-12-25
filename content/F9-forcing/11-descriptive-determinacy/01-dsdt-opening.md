@@ -17,8 +17,6 @@ We play with $n$ moves, and I wins if the number of ones has the remainder $r$ o
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | I wins for $r$ in | $\{0, 1\}$ | $\emptyset$ | $\{1, 2\}$ | $\emptyset$ | $\{0, 2\}$ | $\emptyset$ | $\{0, 1\}$ | $\emptyset$ |
 
-The entries come from the program of Section 11.7. But opposite bits explain them.
-
 Let $n = 2k + 1$. If I writes a bit $b$ first and then answers with opposite bits, there are $k + b$ ones. So I wins for the remainders of $k$ and of $k + 1$. If II answers with opposite bits, there are $k$ ones before the last bit, so the number of ones is $k$ or $k + 1$. So I does not win for any other remainder.
 
 Let $n = 2k$. Opposite answers of II give exactly $k$ ones, so I can hope only for the remainder of $k$. But there II has another plan. He answers with opposite bits up to the last pair, and there he copies the bit of I. Then there are $k - 1$ or $k + 1$ ones. So II wins for each $r$.

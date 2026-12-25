@@ -9,7 +9,7 @@ Two players write six bits in turn, and I begins. Player I wins if the number of
 :::
 
 ::: exercise exr:dsdt-rationals {level=1}
-Show that the set $\mathbb{Q}$ of the rational numbers is a $\mathbf{\Sigma}^0_2$ subset of $\mathbb{R}$, and that it is not $\mathbf{\Pi}^0_2$.
+Show that the set $\mathbb{Q}$ of the rational numbers is a $\boldsymbol{\Sigma}^0_2$ subset of $\mathbb{R}$, and that it is not $\boldsymbol{\Pi}^0_2$.
 :::
 
 ::: exercise exr:dsdt-finite-win {level=1}
@@ -79,12 +79,12 @@ Work in ZF with $\mathsf{AD}$. For $A \subseteq \mathcal{C}$ let $\mu^*(A)$ be t
 :::
 
 ::: exercise exr:dsdt-delta-two {level=4 source=moschovakis2009}
-This exercise proves in steps: if $A \subseteq \mathcal{N}$ is $\mathbf{\Delta}^0_2$, then $G(A)$ is determined. For a position $p$ let $G(A, p)$ be the game that starts at $p$. Suppose that $G(A)$ is not determined, and let $S$ be the set of the positions $p$ such that each game $G(A, p \restriction i)$ with $i \le \operatorname{len}(p)$ is not determined.
+This exercise proves in steps: if $A \subseteq \mathcal{N}$ is $\boldsymbol{\Delta}^0_2$, then $G(A)$ is determined. For a position $p$ let $G(A, p)$ be the game that starts at $p$. Suppose that $G(A)$ is not determined, and let $S$ be the set of the positions $p$ such that each game $G(A, p \restriction i)$ with $i \le \operatorname{len}(p)$ is not determined.
 
 1. Show that $S$ is a tree in which each node has a longer extension. If I has the move in $p \in S$, what do you know about the moves $p^\frown m$ with $p^\frown m \notin S$?
 2. Use the Baire category theorem in the space $[S]$ to find a $p \in S$ such that $[S] \cap [p] \subseteq A$ or $[S] \cap [p] \cap A = \emptyset$.
 3. Let $[S] \cap [p] \subseteq A$. Show that I has a winning strategy in $G(A, p)$. She stays in $S$ as long as II does. What does she do when II leaves $S$?
-4. Finish the proof. Where does it fail for a $\mathbf{\Sigma}^0_2$ set $A$?
+4. Finish the proof. Where does it fail for a $\boldsymbol{\Sigma}^0_2$ set $A$?
 :::
 
 ::: exercise exr:dsdt-ones-program {level=2 compute=true}

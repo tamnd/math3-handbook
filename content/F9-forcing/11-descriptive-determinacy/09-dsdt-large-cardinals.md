@@ -2,7 +2,7 @@
 title: Determinacy from large cardinals
 ---
 
-Open games are determined in ZF. For analytic games ZFC is not enough, if ZFC is consistent. Here a measurable cardinal helps. It is far above all the reals, and still it decides games with natural numbers. From Chapter 10 this section uses only Sections 10.1 to 10.3. It works in ZFC.
+Open games are determined in ZF. For analytic games ZFC is not enough, if ZFC is consistent. Here a measurable cardinal helps. From Chapter 10 this section uses only Sections 10.1 to 10.3. It works in ZFC.
 
 ## The auxiliary game
 
@@ -63,20 +63,20 @@ If $\mathbf{V} = \mathbf{L}$, then this corollary is false (@prop:dsdt-l-thin-se
 
 ## The map
 
-We state the further results without proof. In each line the hypothesis is the one of the source.
+We state the further results without proof. @fig:dsdt-map collects them.
 
 - *Borel games.* ZFC proves that $G(A)$ is determined for each Borel set $A$ [@martin1975]. No large cardinal is needed. But the proof uses the power set of the power set of $\omega$, and so on through all countable levels. Friedman showed that this cannot be avoided: Zermelo's set theory, which has no replacement axioms, does not prove it, if it is consistent [@friedman1971].
 - *Analytic games.* A measurable cardinal is more than enough. The exact strength is known: all $\Sigma^1_1$ games without a parameter are determined if and only if $0^\#$ exists. One direction is from Martin, the other one from Harrington [@harrington1978].
-- *Projective games.* Let $n \ge 1$. If there are $n$ Woodin cardinals and a measurable cardinal above them, then all $\mathbf{\Pi}^1_{n + 1}$ games are determined [@martinsteel1989]. So if there are infinitely many Woodin cardinals, then all projective games are determined.
+- *Projective games.* Let $n \ge 1$. If there are $n$ Woodin cardinals and a measurable cardinal above them, then all $\boldsymbol{\Pi}^1_{n + 1}$ games are determined [@martinsteel1989]. So if there are infinitely many Woodin cardinals, then all projective games are determined.
 - *Games in $\mathbf{L}(\mathbb{R})$.* If there are infinitely many Woodin cardinals and a measurable cardinal above all of them, then $\mathsf{AD}$ is true in $\mathbf{L}(\mathbb{R})$. This is a theorem of Woodin [@kanamori2003, Section 32; @moschovakis2009, Section 6H]. A supercompact cardinal gives this hypothesis, and an earlier theorem got from it that all sets of reals in $\mathbf{L}(\mathbb{R})$ are measurable [@shelahwoodin1990].
 
 ::: figure fig:dsdt-map {fig=f9-dsdt-map width=0.98}
 Where the regularity of definable sets is proved and refuted. A row is a class of sets of reals, and a column is a property. "ZFC" means that ZFC proves it for the whole class. "MC" means that $\mathbf{V} = \mathbf{L}$ refutes it and a measurable cardinal proves it. "WC" means that $\mathbf{V} = \mathbf{L}$ refutes it and Woodin cardinals prove it.
 :::
 
-Read the first two columns and then the third one. Coanalytic sets are measurable in ZFC. But that each uncountable one has a perfect subset is not a theorem of ZFC, if ZFC is consistent. For $\mathbf{\Sigma}^1_2$ sets a measurable cardinal gives all three regularity properties, by a theorem of Solovay [@moschovakis2009, Section 6G]. It does not give the determinacy of all $\mathbf{\Sigma}^1_2$ games.
+Coanalytic sets are measurable in ZFC. But that each uncountable one has a perfect subset is not a theorem of ZFC, if ZFC is consistent. For $\boldsymbol{\Sigma}^1_2$ sets a measurable cardinal gives all three regularity properties, by a theorem of Solovay [@moschovakis2009, Section 6G]. It does not give the determinacy of all $\boldsymbol{\Sigma}^1_2$ games.
 
-The map has a common pattern. Under $\mathbf{V} = \mathbf{L}$ the good behavior stops as early as ZFC permits. Large cardinals move the border upwards, and with Woodin cardinals it covers all sets of reals in $\mathbf{L}(\mathbb{R})$. In Section 10.8 we saw that these cardinals do not decide CH. CH speaks about *all* sets of reals, and there the axiom of choice makes sets without any regularity.
+Under $\mathbf{V} = \mathbf{L}$ the good behavior stops as early as ZFC permits, and large cardinals move the border upwards. In Section 10.8 we saw that these cardinals do not decide CH. CH speaks about *all* sets of reals, and there the axiom of choice makes sets without any regularity.
 
 ::: check chk:dsdt-large-cardinals
 1. Which step of the proof fails for $\kappa = \omega_1$?

@@ -12,35 +12,35 @@ $$ [s] = \{x \in \mathcal{N} : s \subseteq x\} , $$
 
 the set of all $x$ that begin with $s$. These sets are the basic open sets. The complement of $[s]$ is a union of other basic open sets, so each $[s]$ is also closed.
 
-By @thm:cplt-nn-irrationals the space $\mathcal{N}$ is homeomorphic to the irrational numbers in $(0, 1)$. So up to a countable set we do speak about the line. We also use the products $\mathcal{N}^k$. They are homeomorphic to $\mathcal{N}$: we write two sequences $x$ and $y$ as one sequence $x_0, y_0, x_1, y_1, \dots$. A natural number $m$ counts as the sequence $(m, 0, 0, \dots)$. In the following $X$ is one of these spaces.
+By @thm:cplt-nn-irrationals the space $\mathcal{N}$ is homeomorphic to the irrational numbers in $(0, 1)$. So up to a countable set we speak about the line. We also use the products $\mathcal{N}^k$. They are homeomorphic to $\mathcal{N}$: we write two sequences $x$ and $y$ as one sequence $x_0, y_0, x_1, y_1, \dots$. A natural number $m$ counts as the sequence $(m, 0, 0, \dots)$. In the following $X$ is one of these spaces.
 
 ## Borel sets
 
 We start with the open sets and permit countable unions and complements. This gives levels.
 
 ::: definition def:dsdt-borel (Borel hierarchy)
-For $1 \le \alpha < \omega_1$ the classes $\mathbf{\Sigma}^0_\alpha$, $\mathbf{\Pi}^0_\alpha$ and $\mathbf{\Delta}^0_\alpha$ of subsets of $X$ are defined by recursion:
+For $1 \le \alpha < \omega_1$ the classes $\boldsymbol{\Sigma}^0_\alpha$, $\boldsymbol{\Pi}^0_\alpha$ and $\boldsymbol{\Delta}^0_\alpha$ of subsets of $X$ are defined by recursion:
 
-- a set is $\mathbf{\Sigma}^0_1$ if it is open;
-- a set is $\mathbf{\Pi}^0_\alpha$ if its complement is $\mathbf{\Sigma}^0_\alpha$;
-- for $\alpha > 1$ a set is $\mathbf{\Sigma}^0_\alpha$ if it is a union $\bigcup_{i \in \omega} A_i$, where each $A_i$ is $\mathbf{\Pi}^0_{\beta_i}$ for some $\beta_i < \alpha$;
-- a set is $\mathbf{\Delta}^0_\alpha$ if it is both $\mathbf{\Sigma}^0_\alpha$ and $\mathbf{\Pi}^0_\alpha$.
+- a set is $\boldsymbol{\Sigma}^0_1$ if it is open;
+- a set is $\boldsymbol{\Pi}^0_\alpha$ if its complement is $\boldsymbol{\Sigma}^0_\alpha$;
+- for $\alpha > 1$ a set is $\boldsymbol{\Sigma}^0_\alpha$ if it is a union $\bigcup_{i \in \omega} A_i$, where each $A_i$ is $\boldsymbol{\Pi}^0_{\beta_i}$ for some $\beta_i < \alpha$;
+- a set is $\boldsymbol{\Delta}^0_\alpha$ if it is both $\boldsymbol{\Sigma}^0_\alpha$ and $\boldsymbol{\Pi}^0_\alpha$.
 
 This is the **Borel hierarchy**, and its members are the *Borel sets* of $X$.
 :::
 
-So $\mathbf{\Pi}^0_1$ sets are closed. The $\mathbf{\Sigma}^0_2$ sets are the countable unions of closed sets, and the $\mathbf{\Pi}^0_2$ sets are the countable intersections of open sets. A set of a lower level is on both sides of each higher level: if $\beta < \alpha$, then each $\mathbf{\Sigma}^0_\beta$ or $\mathbf{\Pi}^0_\beta$ set is $\mathbf{\Delta}^0_\alpha$. For $\beta = 1$ this is true since each open set is a countable union of the closed sets $[s]$.
+So $\boldsymbol{\Pi}^0_1$ sets are closed. The $\boldsymbol{\Sigma}^0_2$ sets are the countable unions of closed sets, and the $\boldsymbol{\Pi}^0_2$ sets are the countable intersections of open sets. If $\beta < \alpha$, then each $\boldsymbol{\Sigma}^0_\beta$ or $\boldsymbol{\Pi}^0_\beta$ set is $\boldsymbol{\Delta}^0_\alpha$. For $\beta = 1$ this is true since each open set is a countable union of the closed sets $[s]$.
 
-Why do we stop before $\omega_1$? Let $A_0, A_1, \dots$ be Borel sets of the levels $\alpha_0, \alpha_1, \dots$. By countable choice $\omega_1$ is regular, so $\alpha = \sup_i (\alpha_i + 1)$ is a countable ordinal. Then $\bigcup_i A_i$ has the level $\alpha$ at most. So the Borel sets are closed under countable unions and complements, and no new sets come at $\omega_1$. Continuous preimages keep the level: if $f : X \to Y$ is continuous and $B \subseteq Y$ is $\mathbf{\Sigma}^0_\alpha$, then $f^{-1}(B)$ is $\mathbf{\Sigma}^0_\alpha$, by induction.
+The Borel sets are closed under countable unions and complements, so no new sets come at the step $\omega_1$. For let $A_i$ have the level $\alpha_i$. By countable choice $\omega_1$ is regular, so $\alpha = \sup_i (\alpha_i + 1)$ is countable, and $\bigcup_i A_i$ has the level $\alpha$ at most. Continuous preimages keep the level: if $f : X \to Y$ is continuous and $B \subseteq Y$ is $\boldsymbol{\Sigma}^0_\alpha$, then $f^{-1}(B)$ is $\boldsymbol{\Sigma}^0_\alpha$, by induction. @fig:dsdt-hierarchy shows the levels.
 
 ::: example ex:dsdt-infinitely-many (Infinitely many ones)
-Let $P \subseteq \mathcal{C}$ be the set of the sequences with infinitely many ones. We read the definition from outside to inside: for each $n$ there is an $m > n$ with $x_m = 1$. So
+Let $P \subseteq \mathcal{C}$ be the set of the sequences with infinitely many ones. So for each $n$ there is an $m > n$ with $x_m = 1$, and
 $$ P = \bigcap_{n \in \omega} \ \bigcup_{m > n} \{x \in \mathcal{C} : x_m = 1\} . $$ {#eq:dsdt-infinitely-many}
-The sets in the middle are open, so $P$ is $\mathbf{\Pi}^0_2$. It is not $\mathbf{\Sigma}^0_2$. Suppose that $P = \bigcup_i F_i$ with closed $F_i$. The complement of $P$ is countable, so it is a union of countably many closed sets with one point. Together these closed sets cover $\mathcal{C}$. Each of them has empty interior, since both $P$ and its complement meet each $[s]$. This contradicts the Baire category theorem (@thm:baire-category).
+The sets in the middle are open, so $P$ is $\boldsymbol{\Pi}^0_2$. It is not $\boldsymbol{\Sigma}^0_2$. Suppose that $P = \bigcup_i F_i$ with closed $F_i$. The complement of $P$ is countable, so it is a union of countably many closed sets with one point. Together these closed sets cover $\mathcal{C}$. Each of them has empty interior, since both $P$ and its complement meet each $[s]$. This contradicts the Baire category theorem (@thm:baire-category).
 :::
 
 ::: figure fig:dsdt-hierarchy {fig=f9-dsdt-hierarchy width=0.98}
-The classes. Each class is contained in all classes to its right. The Borel sets have $\omega_1$ levels. Above them are the analytic and the coanalytic sets, and their intersection is again the class of the Borel sets.
+The classes. Each class is contained in all classes to its right. The Borel sets have $\omega_1$ levels. After them come the projective classes.
 :::
 
 A set $U \subseteq \mathcal{N} \times X$ has the *sections* $U_a = \{x \in X : (a, x) \in U\}$. It is *universal* for a class $\Gamma$ of sets if $U$ is in $\Gamma$ and its sections are exactly the subsets of $X$ that are in $\Gamma$. Such a set shows that the levels are different.
@@ -48,23 +48,23 @@ A set $U \subseteq \mathcal{N} \times X$ has the *sections* $U_a = \{x \in X : (
 For $a \in \mathcal{N}$ let $(a)_i$ be the real $m \mapsto a(\langle i, m \rangle)$, where $\langle i, m \rangle$ is a computable numbering of the pairs. So one real $a$ codes a sequence of reals $(a)_0, (a)_1, \dots$.
 
 ::: proposition prop:dsdt-borel-strict (The levels are different)
-For $1 \le \alpha < \omega_1$ there is a universal set for $\mathbf{\Sigma}^0_\alpha$, and some $\mathbf{\Sigma}^0_\alpha$ set of reals is not $\mathbf{\Pi}^0_\alpha$.
+For $1 \le \alpha < \omega_1$ there is a universal set for $\boldsymbol{\Sigma}^0_\alpha$, and some $\boldsymbol{\Sigma}^0_\alpha$ set of reals is not $\boldsymbol{\Pi}^0_\alpha$.
 :::
 
 ::: proof
-*Universal sets.* Let $X = \mathcal{N}$, and let $s_0, s_1, \dots$ be a list of $\omega^{<\omega}$. For $\alpha = 1$ let $(a, x) \in U^1$ if there is an $i$ with $a(i) = 1$ and $s_i \subseteq x$. Let $\alpha > 1$, and let $\beta_0, \beta_1, \dots$ be a list of the ordinals $\beta$ with $1 \le \beta < \alpha$ in which each $\beta$ occurs infinitely often. Let $(a, x) \in U^\alpha$ if there is an $i$ with $((a)_i, x) \notin U^{\beta_i}$. The map $(a, x) \mapsto ((a)_i, x)$ is continuous, so $U^\alpha$ is $\mathbf{\Sigma}^0_\alpha$. Each union of sets $A_j$ of the levels $\mathbf{\Pi}^0_{\gamma_j}$ is a section: for different $j$ take different $i$ with $\beta_i = \gamma_j$, and as $(a)_i$ a code of the complement of $A_j$. For the other $i$ let $(a)_i$ be a code of the whole space.
+*Universal sets.* Let $X = \mathcal{N}$, and let $s_0, s_1, \dots$ be a list of $\omega^{<\omega}$. For $\alpha = 1$ let $(a, x) \in U^1$ if there is an $i$ with $a(i) = 1$ and $s_i \subseteq x$. Let $\alpha > 1$, and let $\beta_0, \beta_1, \dots$ be a list of the ordinals $\beta$ with $1 \le \beta < \alpha$ in which each $\beta$ occurs infinitely often. Let $(a, x) \in U^\alpha$ if there is an $i$ with $((a)_i, x) \notin U^{\beta_i}$. The map $(a, x) \mapsto ((a)_i, x)$ is continuous, so $U^\alpha$ is $\boldsymbol{\Sigma}^0_\alpha$. Each union of sets $A_j$ of the levels $\boldsymbol{\Pi}^0_{\gamma_j}$ is a section: for different $j$ take different $i$ with $\beta_i = \gamma_j$, and as $(a)_i$ a code of the complement of $A_j$. For the other $i$ let $(a)_i$ be a code of the whole space.
 
-*The diagonal.* Let $D = \{x : (x, x) \in U^\alpha\}$. It is $\mathbf{\Sigma}^0_\alpha$, as a continuous preimage. If the complement of $D$ were $\mathbf{\Sigma}^0_\alpha$, it would be a section $U^\alpha_a$. Then $a \in D \iff (a, a) \in U^\alpha \iff a \notin D$, a contradiction.
+*The diagonal.* Let $D = \{x : (x, x) \in U^\alpha\}$. It is $\boldsymbol{\Sigma}^0_\alpha$, as a continuous preimage. If the complement of $D$ were $\boldsymbol{\Sigma}^0_\alpha$, it would be a section $U^\alpha_a$. Then $a \in D \iff (a, a) \in U^\alpha \iff a \notin D$, a contradiction.
 :::
 
 ## Projections
 
-Lebesgue wrote in 1905 that the projection of a Borel set in the plane to a line is a Borel set [@lebesgue1905]. This is false. The projections form a new class.
+Lebesgue wrote in 1905 that the projection of a Borel set in the plane to a line is a Borel set [@lebesgue1905]. This is false. The projections form a new class (@fig:dsdt-analytic).
 
 ::: definition def:dsdt-projective (Analytic and projective sets)
-A set $A \subseteq X$ is an **analytic set**, or $\mathbf{\Sigma}^1_1$, if there is a closed set $F \subseteq X \times \mathcal{N}$ with
+A set $A \subseteq X$ is an **analytic set**, or $\boldsymbol{\Sigma}^1_1$, if there is a closed set $F \subseteq X \times \mathcal{N}$ with
 $$ x \in A \quad \Longleftrightarrow \quad \text{there is a } y \in \mathcal{N} \text{ with } (x, y) \in F . $$ {#eq:dsdt-projection}
-For $n \ge 1$ a set is $\mathbf{\Pi}^1_n$ if its complement is $\mathbf{\Sigma}^1_n$. A set $A \subseteq X$ is $\mathbf{\Sigma}^1_{n + 1}$ if it is the projection of a $\mathbf{\Pi}^1_n$ set $B \subseteq X \times \mathcal{N}$, so $x \in A$ exactly if $(x, y) \in B$ for some $y$. A set is $\mathbf{\Delta}^1_n$ if it is both $\mathbf{\Sigma}^1_n$ and $\mathbf{\Pi}^1_n$. A set that is $\mathbf{\Sigma}^1_n$ for some $n$ is a **projective set**. The $\mathbf{\Pi}^1_1$ sets are called *coanalytic*.
+For $n \ge 1$ a set is $\boldsymbol{\Pi}^1_n$ if its complement is $\boldsymbol{\Sigma}^1_n$. A set $A \subseteq X$ is $\boldsymbol{\Sigma}^1_{n + 1}$ if it is the projection of a $\boldsymbol{\Pi}^1_n$ set $B \subseteq X \times \mathcal{N}$, so $x \in A$ exactly if $(x, y) \in B$ for some $y$. A set is $\boldsymbol{\Delta}^1_n$ if it is both $\boldsymbol{\Sigma}^1_n$ and $\boldsymbol{\Pi}^1_n$. A set that is $\boldsymbol{\Sigma}^1_n$ for some $n$ is a **projective set**. The $\boldsymbol{\Pi}^1_1$ sets are called *coanalytic*.
 :::
 
 ::: figure fig:dsdt-analytic {fig=f9-dsdt-analytic width=0.8}
@@ -73,7 +73,7 @@ An analytic set $A$ is the shadow of a closed set $F$. A point $x$ is in $A$ if 
 
 A picture on paper can mislead here: the shadow of a closed and *bounded* set in the plane is closed. But $\mathcal{N}$ is not compact.
 
-In many books an analytic set is a continuous image of a Polish space. This is the same notion. If $A$ is not empty and $A = f(\mathcal{N})$ for a continuous $f$, then the graph of $f$ is closed, and $A$ is its projection. A nonempty Polish space is a continuous image of $\mathcal{N}$ (@thm:cplt-polish-image), and the closed set $F$ in @eq:dsdt-projection is a Polish space.
+In many books an analytic set is a continuous image of a Polish space. This is the same. If $A$ is not empty and $A = f(\mathcal{N})$ for a continuous $f$, then the graph of $f$ is closed, and $A$ is its projection. A nonempty Polish space is a continuous image of $\mathcal{N}$ (@thm:cplt-polish-image), and the closed set $F$ in @eq:dsdt-projection is a Polish space.
 
 ## Codes that a machine can write
 
@@ -89,7 +89,7 @@ Let $a \in \mathcal{N}$. A relation between numbers and finite sequences is *dec
 Let $a \in \mathcal{N}$. A set $A \subseteq \mathcal{N}^k$ is $\Sigma^1_1(a)$ if it is the projection of $[T]$ for a tree $T$ on $\omega^k \times \omega$ that is decidable from $a$. The classes $\Pi^1_n(a)$, $\Sigma^1_{n + 1}(a)$ and $\Delta^1_n(a)$ come from it by complements and projections as in @def:dsdt-projective. If $a = (0, 0, 0, \dots)$, we write $\Sigma^1_n$, $\Pi^1_n$ and $\Delta^1_n$. These thin letters are the name of a **lightface class**, and the classes with the thick letters are *boldface*.
 :::
 
-Each tree on $\omega \times \omega$ is decidable from some $a$, since a real can list its elements. So a set is $\mathbf{\Sigma}^1_n$ exactly if it is $\Sigma^1_n(a)$ for some $a$. But only countably many sets are $\Sigma^1_n$, since there are only countably many programs.
+Each tree on $\omega \times \omega$ is decidable from some $a$, since a real can list its elements. So a set is $\boldsymbol{\Sigma}^1_n$ exactly if it is $\Sigma^1_n(a)$ for some $a$. But only countably many sets are $\Sigma^1_n$, since there are only countably many programs.
 
 A statement about reals $x, y, \dots$ is *arithmetical in $a$* if we get it from relations that a program with the values of $x, y, \dots$ and $a$ decides, by "and", "or", "not" and quantifiers over natural numbers. The definition in @ex:dsdt-infinitely-many is one: for each $n$ there is an $m > n$ with $x_m = 1$.
 
@@ -102,7 +102,7 @@ Let $a \in \mathcal{N}$ and $n \ge 1$.
 4. If $A$ is in one of these classes and a program computes the values of $f(x)$ from the values of $x$ and $a$, then $f^{-1}(A)$ is in the same class.
 5. The sets in $\Sigma^1_n(a)$ and in $\Pi^1_n(a)$ are $\Delta^1_{n + 1}(a)$.
 
-The rules hold also for the boldface classes. There $f$ can be any continuous map, and countable unions and intersections do not lead out of $\mathbf{\Sigma}^1_n$ and $\mathbf{\Pi}^1_n$. So each Borel set is $\mathbf{\Delta}^1_1$.
+The rules hold also for the boldface classes. There $f$ can be any continuous map, and countable unions and intersections do not lead out of $\boldsymbol{\Sigma}^1_n$ and $\boldsymbol{\Pi}^1_n$. So each Borel set is $\boldsymbol{\Delta}^1_1$.
 :::
 
 ::: proof
@@ -137,11 +137,11 @@ $$ a \in D \iff (a, a) \in U \iff a \in U_a \iff a \notin D , $$ {#eq:dsdt-diago
 a contradiction. The complement of a Borel set is Borel, and so analytic. So $D$ is not a Borel set.
 :::
 
-The same proof works for each level. If $V$ is universal for the $\mathbf{\Sigma}^1_n$ subsets of $\mathcal{N}^2$, then the set of the $(a, x)$ with $(a, x, y) \notin V$ for some $y$ is universal for $\mathbf{\Sigma}^1_{n + 1}$. So the projective hierarchy has new sets at each level.
+The same proof works for each level. If $V$ is universal for the $\boldsymbol{\Sigma}^1_n$ subsets of $\mathcal{N}^2$, then the set of the $(a, x)$ with $(a, x, y) \notin V$ for some $y$ is universal for $\boldsymbol{\Sigma}^1_{n + 1}$. So the projective hierarchy has new sets at each level.
 
 ::: check chk:dsdt-classes
 1. Which level does the definition give for the set of the $x \in \mathcal{N}$ in which each number occurs at most finitely often?
-2. Why is a countable set of reals $\mathbf{\Sigma}^0_2$?
+2. Why is a countable set of reals $\boldsymbol{\Sigma}^0_2$?
 3. The set of the pairs $(x, y)$ such that $y$ is a rearrangement of $x$: write it with one quantifier over reals. Can you also write it without one?
 4. In the proof of @thm:dsdt-analytic-not-borel, why do we not get a contradiction for $D$ itself in place of its complement?
 :::

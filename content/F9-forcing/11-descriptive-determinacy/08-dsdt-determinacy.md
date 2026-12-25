@@ -10,7 +10,7 @@ Let $A \subseteq \mathcal{C}$. In the *perfect set game* player I writes a finit
 
 $$ x = s_0{}^\frown b_0{}^\frown s_1{}^\frown b_1{}^\frown s_2{}^\frown \cdots \in \mathcal{C} , $$ {#eq:dsdt-perfect-play}
 
-and I wins if $x \in A$. So I can write much, but II decides again and again where the path goes.
+and I wins if $x \in A$. So II decides again and again where the path goes.
 
 ::: theorem thm:dsdt-perfect-set-game (The perfect set game)
 1. Player I has a winning strategy if and only if $A$ has a perfect subset.
@@ -27,14 +27,14 @@ and I wins if $x \in A$. So I can write much, but II decides again and again whe
 
 ## The game of Banach and Mazur
 
-Let $A \subseteq \mathcal{N}$. In the **Banach-Mazur game** the players in turn write *nonempty* finite sequences $s_0, s_1, s_2, \dots$ of numbers. Player I begins. She wins if $x = s_0{}^\frown s_1{}^\frown s_2{}^\frown \cdots$ is in $A$. In other words: the players choose basic open sets, each inside the last one, and I wins if the common point is in $A$.
+Let $A \subseteq \mathcal{N}$. In the **Banach-Mazur game** the players in turn write *nonempty* finite sequences $s_0, s_1, s_2, \dots$ of numbers. Player I begins. She wins if $x = s_0{}^\frown s_1{}^\frown s_2{}^\frown \cdots$ is in $A$. In other words: the players choose basic open sets, each inside the last one, and I wants the common point in $A$ (@fig:dsdt-banach-mazur).
 
 ::: figure fig:dsdt-banach-mazur {fig=f9-dsdt-banach-mazur width=0.95}
-The game of Banach and Mazur on a line. Each player answers with a smaller interval inside the last one. The intervals shrink to one point. II avoids one nowhere dense set $F_n$ in each of his moves, so the point is outside of $\bigcup_n F_n$.
+The game of Banach and Mazur on a line. The intervals shrink to one point. II avoids one nowhere dense set $F_n$ (crosses) in each of his moves, so the point is outside of $\bigcup_n F_n$.
 :::
 
 ::: example ex:dsdt-bm-strategy (A strategy for a meagre set)
-Let $A$ be the set of the $x \in \mathcal{N}$ in which $0$ occurs only finitely often. Then $A = \bigcup_n F_n$, where $F_n$ is the closed set of the $x$ with $x_i \ne 0$ for all $i \ge n$. Each $F_n$ is nowhere dense, so $A$ is meagre. Player II always writes the sequence $(0)$. Then $x$ contains infinitely many zeros, so II wins. For a general meagre set his move number $n$ must avoid the set number $n$, as the next proof shows.
+Let $A$ be the set of the $x \in \mathcal{N}$ in which $0$ occurs only finitely often. Then $A = \bigcup_n F_n$, where $F_n$ is the closed set of the $x$ with $x_i \ne 0$ for all $i \ge n$. Each $F_n$ is nowhere dense, so $A$ is meagre. Player II always writes the sequence $(0)$. Then $x$ contains infinitely many zeros, so II wins.
 :::
 
 ::: theorem thm:dsdt-banach-mazur (Banach and Mazur)
@@ -51,7 +51,7 @@ Let $A$ be the set of the $x \in \mathcal{N}$ in which $0$ occurs only finitely 
 Both games are games on $\omega$. We number the finite sequences, and a player names the number. If II must write a bit, he names any number, and only its parity counts. So the perfect set game for $A$ is a game $G(B)$, where $B$ is the preimage of $A$ under a continuous map. The same is true for the other game. This gives a method:
 
 ::: corollary cor:dsdt-regularity-from-games (Determinacy gives regularity)
-Let $\Gamma$ be one of the classes $\mathbf{\Sigma}^1_n$ or $\mathbf{\Pi}^1_n$ with $n \ge 1$, or the class of all sets of reals. If $G(B)$ is determined for each $B \in \Gamma$, then each set in $\Gamma$ has the perfect set property and the property of Baire.
+Let $\Gamma$ be one of the classes $\boldsymbol{\Sigma}^1_n$ or $\boldsymbol{\Pi}^1_n$ with $n \ge 1$, or the class of all sets of reals. If $G(B)$ is determined for each $B \in \Gamma$, then each set in $\Gamma$ has the perfect set property and the property of Baire.
 :::
 
 ::: proof
@@ -79,7 +79,7 @@ Part 1 is @exr:dsdt-ad-choice. So under $\mathsf{AD}$ we have the countable choi
 
 Part 2 has a consequence for cardinals. Under $\mathsf{AD}$ there is no injection from $\omega_1$ into the reals: its image would be uncountable, so it would have a perfect subset, and then all reals would have a well-order. So $\omega_1$ and $2^\omega$ are two uncountable cardinals that cannot be compared.
 
-Is $\mathsf{AD}$ a good axiom then? As an axiom for all sets it costs the axiom of choice, and that is a high price. But look at the sets that come from the axiom of choice: nobody can define them. So the proposal of Mycielski and Steinhaus [@mycielskisteinhaus1962] is used today in another way. We keep ZFC for the universe, and we ask for determinacy only for *definable* sets of reals. For the projective sets we read it in $\mathbf{V}$. We also ask if $\mathsf{AD}$ is true in the inner model $\mathbf{L}(\mathbb{R})$ (@def:cstr-relative). It contains all reals and all sets that we can construct from them. If $\mathsf{AD}$ is true there, it contains no well-order of them.
+Is $\mathsf{AD}$ a good axiom then? As an axiom for all sets it costs the axiom of choice, and that is a high price. So the proposal of Mycielski and Steinhaus [@mycielskisteinhaus1962] is used today in another way. We keep ZFC for the universe, and we ask for determinacy only for *definable* sets of reals. For the projective sets we read it in $\mathbf{V}$. We also ask if $\mathsf{AD}$ is true in the inner model $\mathbf{L}(\mathbb{R})$ (@def:cstr-relative). It contains all reals and all sets that we can construct from them. If $\mathsf{AD}$ is true there, it contains no well-order of them.
 
 ## The model of Solovay
 
