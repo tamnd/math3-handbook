@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-mlch-routes.py in Vietnamese.
+alt:
+  f14-mlch-routes: "Bảy đường nằm ngang cho các độ đo từ 10 tới 4. Cả hai đường đi bắt đầu ở (((ab)c)d)e trên đường ngang 10 và kết thúc ở a(b(c(de))) trên đường ngang 4. Đường đi bên trái có các đỉnh ((ab)c)(de) ở 7 và (ab)(c(de)) ở 5, và các mũi tên của nó có các số 3, 2 và 1. Đường đi bên phải có nét đứt và có năm đỉnh ở giữa, mỗi đường ngang một đỉnh."
