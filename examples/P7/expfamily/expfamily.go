@@ -68,7 +68,8 @@ func (f Family) MeanT(sample []float64) float64 {
 // region newton
 
 // MLE solves A'(eta) = t by Newton's method from a start eta in the parameter
-// space. It halves a step that does not raise the likelihood enough.
+// space. It halves a step that does not raise the likelihood enough. The slack
+// allows for the rounding of l near the solution.
 func (f Family) MLE(t, eta, tol float64) (path []float64, ok bool) {
 	l := func(e float64) float64 { return e*t - f.A(e) }
 	for range 100 {
@@ -78,7 +79,8 @@ func (f Family) MLE(t, eta, tol float64) (path []float64, ok bool) {
 			return path, true
 		}
 		d := g / f.D2A(eta)
-		for l(eta+d) < l(eta)+g*d/4 {
+		slack := 1e-15 * (1 + math.Abs(eta*t) + math.Abs(f.A(eta)))
+		for l(eta+d) < l(eta)+g*d/4-slack {
 			d /= 2
 		}
 		eta += d

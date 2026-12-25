@@ -33,13 +33,6 @@ This argument holds inside the model. If Anna doubts that the counts are Poisson
 A coin with an unknown chance $p$ of heads is tossed ten times, and there are $7$ heads. Each of the $\binom{10}{7} = 120$ sequences with $7$ heads has the chance $p^7 (1 - p)^3$. So given the number of heads each of them has the chance $\frac{1}{120}$, for every $p$ with $0 < p < 1$. To make a new sequence, shuffle seven cards with an H and three cards with a T.
 :::
 
-## The questions of this chapter
-
-1. For a sample from a density the event $S = s$ has the chance $0$. What does "the law of $X$ given $S$" mean for all parameter values at once? @sec:smod-sufficiency answers with one probability kernel, and gives a test that reads the density.
-2. The pair $(S, X_1)$ has the property of Ben's number too. Which summary with this property is the shortest? See @sec:smod-minimal.
-3. In the Poisson model one number is enough for ten counts, and also for a thousand. This leads to the exponential families of @sec:smod-exponential.
-4. Can a function of the summary be useless, in the sense that its law does not depend on the parameter? @sec:smod-completeness and @sec:smod-basu show what follows if it cannot.
-
 ::: check chk:smod-opening
 1. Find $P_\lambda(X_1 = 4, X_2 = 2 \mid X_1 + X_2 = 6)$ for two independent Poisson counts with the same mean.
 2. Ben gets only the largest count, $6$. Explain with two counts with values in $\{0, 1\}$, each equal to $1$ with the chance $p$, why the largest count is not enough to make new counts.

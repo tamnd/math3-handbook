@@ -24,7 +24,7 @@ For each real $\theta$ let $X = \theta + \varepsilon$, where $\varepsilon$ is $0
 
 ## A countable subfamily is enough
 
-The measure $\mu$ comes from outside the model, and it can be too large. There is a measure that is made from the model itself. @fig:smod-null-sets shows the idea.
+The next lemma makes a dominating measure from the model itself. @fig:smod-null-sets shows the idea.
 
 ::: figure fig:smod-null-sets {fig=p7-smod-null-sets width=0.95 panels=2}
 The uniform laws on $(\theta - \frac12, \theta + \frac12)$ for $0 \le \theta \le 4$. (a) Each horizontal segment is the support of the law with the parameter $\theta$. The five thick segments, for $\theta = 0, 1, 2, 3, 4$, cover the same part of the line as all segments together, up to four end points. (b) The density of the mixture of these five laws with equal weights. A set that is null for the mixture is null for every law of the model.
@@ -47,7 +47,7 @@ $$ \mu(S_\theta \setminus S_C) = \mu(S_{C \cup \{\theta\}}) - \mu(S_C) \le s - s
 Now let $P_c(N) = 0$ for all $c \in C$. Then $\int_N p_c \, d\mu = 0$, and $p_c > 0$ on $S_c$, so $\mu(N \cap S_c) = 0$. The union over the countable set $C$ gives $\mu(N \cap S_C) = 0$. For any $\theta \in \Theta$ the set $N \cap S_\theta$ lies in $(N \cap S_C) \cup (S_\theta \setminus S_C)$, so it is $\mu$-null by @eq:smod-largest. Hence $P_\theta(N) = P_\theta(N \cap S_\theta) = 0$. The other direction holds since $C \subseteq \Theta$. Let $\theta_1, \theta_2, \ldots$ be a list of $C$, with repetitions if $C$ is finite. A set $N$ is null for $P^*$ exactly when it is null for every $P_{\theta_j}$, so the null sets of $P^*$ are those of the model. If $\mu(N) = 0$, then all $P_{\theta_j}(N) = 0$, so $P^* \ll \mu$.
 :::
 
-This is the **Halmos-Savage lemma** [@halmossavage1949]. A statement that holds $P^*$-almost surely holds $P_\theta$-almost surely for every $\theta$. Any positive weights with the sum $1$ do the same work.
+This is the **Halmos-Savage lemma** [@halmossavage1949]. A statement that holds $P^*$-almost surely holds $P_\theta$-almost surely for every $\theta$.
 
 If all laws have the same null sets, as the normal laws $N(\theta, 1)$ do, one law is enough: $P^* = P_{\theta_1}$ for any $\theta_1$.
 

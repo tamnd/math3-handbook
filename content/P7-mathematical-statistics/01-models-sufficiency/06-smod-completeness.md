@@ -2,7 +2,7 @@
 title: Complete statistics
 ---
 
-A sufficient statistic can hold a part whose law does not depend on $\theta$. In the uniform family of @ex:smod-uniform-interval the range $R = X_{(n)} - X_{(1)}$ is a function of the minimal statistic, and its law is the same for every $\theta$. Then $R - E_\theta R$ is a function of the statistic with mean $0$ for all $\theta$. A complete statistic has no such function.
+A sufficient statistic can hold a part whose law does not depend on $\theta$. In the uniform family of @ex:smod-uniform-interval the range $R = X_{(n)} - X_{(1)}$ is a function of the minimal statistic, and its law is the same for every $\theta$. For $n \ge 2$ the difference $R - E_\theta R$ is then a function of the statistic with mean $0$ for all $\theta$, and it is not $0$. A complete statistic has no such function.
 
 ::: definition def:smod-complete (Complete and boundedly complete)
 Let $T$ be a statistic with values in a measurable space $\mathcal{T}$. It is [[complete-statistic|complete]] for the model if for every measurable $\varphi \colon \mathcal{T} \to \mathbb{R}$ with $E_\theta \lvert \varphi(T) \rvert < \infty$ for all $\theta$
@@ -49,7 +49,7 @@ Let $U$ be a sufficient statistic, and let $Y = J(T)$ with $J$ from @lem:smod-on
 $$ E_\theta \big( b(T) - J(T) \big) = E_\theta \, a(U) - E_\theta Y = 0 \qquad \text{for all } \theta . $$
 The function $b - J$ is bounded, so $b(T) = J(T) = Y$ almost surely. Compute $E_\theta(Y a(U))$ in two ways, by conditioning on $U$ and by conditioning on $T$:
 $$ E_\theta(Y a(U)) = E_\theta(a(U)^2) , \qquad E_\theta(Y a(U)) = E_\theta(Y b(T)) = E_\theta(Y^2) . $$
-Therefore $E_\theta (Y - a(U))^2 = E_\theta Y^2 - 2 E_\theta(Y a(U)) + E_\theta(a(U)^2) = 0$, so $Y = a(U)$ almost surely under each $P_\theta$. Then $T = K(Y) = K(a(U))$, with $K$ set to $0$ outside $(0, 1)$. So $T$ is a function of $U$.
+Therefore $E_\theta (Y - a(U))^2 = E_\theta Y^2 - 2 E_\theta(Y a(U)) + E_\theta(a(U)^2) = 0$, so $Y = a(U)$ almost surely under each $P_\theta$. Then $T = L(Y) = L(a(U))$, with the map $L$ of the same lemma, set to $0$ outside $(0, 1)$. So $T$ is a function of $U$.
 :::
 
 This is **Bahadur's theorem**. The converse is false.

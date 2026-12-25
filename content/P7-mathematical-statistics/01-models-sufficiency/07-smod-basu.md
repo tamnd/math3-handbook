@@ -34,7 +34,7 @@ For $n = 5$ this is $\frac{1}{15}$.
 @fig:smod-basu compares this model with a model in which the sum is not sufficient.
 
 ::: figure fig:smod-basu {fig=p7-smod-basu width=0.9 panels=2}
-The sum $x_1 + x_2$ and the share $x_1/(x_1 + x_2)$ for $400$ samples of size $2$. (a) Exponential law with mean $1$: the share has the same spread at every sum. (b) Uniform law on $(0, 1)$, from the family of the uniform laws on $(0, \theta)$: a sum near $2$ forces a share near $\frac12$. Here the sum is not sufficient.
+The sum $s = x_1 + x_2$ and the share $x_1/s$ for $400$ samples of size $2$. (a) Exponential law with mean $1$: the share has the same spread at every sum. The panel shows the $396$ samples with $s < 6$. (b) Uniform law on $(0, 1)$, from the family of the uniform laws on $(0, \theta)$: a sum near $2$ forces a share near $\frac12$. Here the sum is not sufficient.
 :::
 
 ## When no complete statistic exists

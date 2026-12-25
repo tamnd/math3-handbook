@@ -8,7 +8,7 @@ A detector counts the particles from a weak source in ten seconds. Do we have to
 (a) The ten counts of the detector, with the sum $36$. (b) to (d) Three sets of new counts. For each set a program threw $36$ particles, each into one of the ten seconds with the same chance.
 :::
 
-A summary with this property is sufficient. This chapter asks which sufficient statistic is the shortest, which hold no useless part, and which families of laws have a short one for every sample size. The last question leads to exponential families, the main examples of the whole volume.
+A summary with this property is sufficient. This chapter asks which sufficient statistic is the shortest, which hold no useless part, and which families of laws have a short one for every sample size.
 
 ## Goals
 
@@ -25,7 +25,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-P2: @def:pest-sufficient, @def:pest-exponential-family, @def:pest-complete. P3: @def:cexp-regular, @thm:cexp-regular-exists, @thm:cexp-disintegration, @thm:pspace-doob-dynkin, @prop:chf-mgf-uniqueness, @prop:chf-vector-uniqueness. N6: @thm:radn-radon-nikodym, @prop:radn-chain-rule, @thm:mct-parameter-derivative.
+P2: @def:pest-sufficient, @def:pest-exponential-family, @def:pest-complete. P3: @def:cexp-regular, @thm:cexp-regular-exists, @thm:cexp-disintegration, @prop:chf-mgf-uniqueness, @prop:chf-vector-uniqueness. N2: @thm:inverse-function. N6: @thm:radn-radon-nikodym, @prop:radn-chain-rule, @thm:mct-parameter-derivative, @prop:omeas-quantile, @thm:fub-tonelli, @thm:lsp-holder, @thm:lsp-dense, @prop:lsp-riesz-subsequence. N7: @thm:hahn-separation-open.
 
 In this volume $X$ is the whole data, with values $x$ in the space $\mathcal{X}$. If nothing else is said, $\mathcal{X}$ is a Borel subset of a Euclidean space with its Borel sets. The parameter is $\theta$, and it lies in a set $\Theta$. We write $P_\theta$ for the law of $X$, and $E_\theta$ and $\operatorname{Cov}_\theta$ for means and covariance matrices under it. The scalar product of two vectors is $\langle \eta, t \rangle$. All logarithms are natural.
 

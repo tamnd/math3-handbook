@@ -9,7 +9,7 @@ Ben's machine of @sec:smod-opening is a conditional law without the parameter. F
 A real random variable has a regular conditional law (@thm:cexp-regular-exists). The next lemma packs a vector into one number.
 
 ::: lemma lem:smod-one-number (One number for a vector) {lean="none: Mathlib has the general statement for standard Borel spaces, MeasurableEquiv"}
-For every $k \ge 1$ there are Borel measurable maps $J \colon \mathbb{R}^k \to (0, 1)$ and $K \colon (0, 1) \to \mathbb{R}^k$ with $K(J(x)) = x$ for every $x \in \mathbb{R}^k$.
+For every $k \ge 1$ there are Borel measurable maps $J \colon \mathbb{R}^k \to (0, 1)$ and $L \colon (0, 1) \to \mathbb{R}^k$ with $L(J(x)) = x$ for every $x \in \mathbb{R}^k$.
 :::
 
 ::: proof
@@ -17,7 +17,7 @@ The function $a(x) = 1/(1 + e^{-x})$ maps $\mathbb{R}$ one to one onto $(0, 1)$,
 
 For $x \in \mathbb{R}^k$ deal the digits of the $k$ numbers $a(x_1), \ldots, a(x_k)$ into one sequence: digit number $i$ of $a(x_j)$ goes to place $(i - 1)k + j$. Let $J(x)$ be the number with this sequence of digits. The sequence has infinitely many digits $1$, so it is the expansion of $J(x)$. It also has a digit $0$, since $a(x_1) < 1$, so $0 < J(x) < 1$. The map $J$ is a series of measurable functions, hence measurable.
 
-For $s \in (0, 1)$ let $s_j = \sum_{i \ge 1} d_{(i-1)k + j}(s) \, 2^{-i}$, and let coordinate $j$ of $K(s)$ be $a^{-1}(s_j)$ if $0 < s_j < 1$, and $0$ otherwise. This map is measurable. For $s = J(x)$ we get $s_j = a(x_j)$, so $K(J(x)) = x$.
+For $s \in (0, 1)$ let $s_j = \sum_{i \ge 1} d_{(i-1)k + j}(s) \, 2^{-i}$, and let coordinate $j$ of $L(s)$ be $a^{-1}(s_j)$ if $0 < s_j < 1$, and $0$ otherwise. This map is measurable. For $s = J(x)$ we get $s_j = a(x_j)$, so $L(J(x)) = x$.
 :::
 
 ::: lemma lem:smod-regular-vector (Conditional law of a vector) {lean="none: Mathlib has it as ProbabilityTheory.condDistrib, for standard Borel spaces"}
@@ -25,11 +25,11 @@ Let $B$ be a Borel subset of $\mathbb{R}^k$, let $X$ be a random vector with val
 :::
 
 ::: proof
-Let $\kappa'$ be a regular conditional law of the real variable $J(X)$ given $Y$ (@thm:cexp-regular-exists). For a Borel set $C \subseteq \mathbb{R}^k$ put $\kappa''(y, C) = \kappa'(y, K^{-1}(C))$. Since $X = K(J(X))$, the event $X \in C$ is the event $J(X) \in K^{-1}(C)$. So for every $D \in \mathcal{E}$
+Let $\kappa'$ be a regular conditional law of the real variable $J(X)$ given $Y$ (@thm:cexp-regular-exists). For a Borel set $C \subseteq \mathbb{R}^k$ put $\kappa''(y, C) = \kappa'(y, L^{-1}(C))$. Since $X = L(J(X))$, the event $X \in C$ is the event $J(X) \in L^{-1}(C)$. So for every $D \in \mathcal{E}$
 $$ \mathbb{P}(X \in C, Y \in D) = \int_D \kappa''(y, C) \, \mathbb{P}_Y(dy) . $$
 For $C = B$ and $D = E$ the left side is $1$. So the set $E_0 = \{y : \kappa''(y, B) = 1\}$ has $\mathbb{P}(Y \in E_0) = 1$. Let $\kappa(y, \cdot) = \kappa''(y, \cdot)$ for $y \in E_0$. For $y \notin E_0$ let $\kappa(y, \cdot)$ be the unit mass at one fixed point of $B$.
 
-Let $\kappa_1$ and $\kappa_2$ be two regular conditional laws of $X$ given $Y$. The laws of $J$ under $\kappa_1(y, \cdot)$ and $\kappa_2(y, \cdot)$ are both regular conditional laws of $J(X)$ given $Y$. By @thm:cexp-regular-exists they agree for almost every $y$. For these $y$ the laws of $K \circ J$ agree too, and these are $\kappa_1(y, \cdot)$ and $\kappa_2(y, \cdot)$.
+Let $\kappa_1$ and $\kappa_2$ be two regular conditional laws of $X$ given $Y$. The laws of $J$ under $\kappa_1(y, \cdot)$ and $\kappa_2(y, \cdot)$ are both regular conditional laws of $J(X)$ given $Y$. By @thm:cexp-regular-exists they agree for almost every $y$. For these $y$ the laws of $L \circ J$ agree too, and these are $\kappa_1(y, \cdot)$ and $\kappa_2(y, \cdot)$.
 :::
 
 ## The definition
@@ -61,7 +61,7 @@ Let $\mathcal{X}$ be a Borel subset of $\mathbb{R}^m$, and let $T$ be sufficient
 :::
 
 ::: proof
-Let $F(t, s) = \kappa(t, \{x : J(x) \le s\})$ with $J$ from @lem:smod-one-number for $k = m$. For fixed $t$ this is the distribution function of $J$ under $\kappa(t, \cdot)$. Let $q(t, u) = \inf\{s : F(t, s) \ge u\}$ be its quantile function. The values of $J$ lie in $(0, 1)$, so $0 < q(t, u) < 1$. Since $q(t, u) \le s$ means $F(t, s) \ge u$, the map $q$ is measurable in the pair $(t, u)$. For fixed $t$, $q(t, U)$ has the distribution function $F(t, \cdot)$ (@prop:omeas-quantile), so $K(q(t, U))$ has the law $\kappa(t, \cdot)$. Let $r(t, u) = K(q(t, u))$ if this point lies in $\mathcal{X}$, and otherwise let $r(t, u)$ be a fixed point of $\mathcal{X}$. The second case has the chance $0$ for each $t$. Since $U$ is independent of $T(X)$, Tonelli's theorem (@thm:fub-tonelli) gives
+Let $F(t, s) = \kappa(t, \{x : J(x) \le s\})$ with $J$ from @lem:smod-one-number for $k = m$. For fixed $t$ this is the distribution function of $J$ under $\kappa(t, \cdot)$. Let $q(t, u) = \inf\{s : F(t, s) \ge u\}$ be its quantile function. The values of $J$ lie in $(0, 1)$, so $0 < q(t, u) < 1$. Since $q(t, u) \le s$ means $F(t, s) \ge u$, the map $q$ is measurable in the pair $(t, u)$. For fixed $t$, $q(t, U)$ has the distribution function $F(t, \cdot)$ (@prop:omeas-quantile), so $L(q(t, U))$ has the law $\kappa(t, \cdot)$. Let $r(t, u) = L(q(t, u))$ if this point lies in $\mathcal{X}$, and otherwise let $r(t, u)$ be a fixed point of $\mathcal{X}$. The second case has the chance $0$ for each $t$. Since $U$ is independent of $T(X)$, Tonelli's theorem (@thm:fub-tonelli) gives
 $$ P_\theta(X' \in B, \, T \in C) = \int_C \mathbb{P}(r(t, U) \in B) \, P_\theta^T(dt) = \int_C \kappa(t, B) \, P_\theta^T(dt) , $$
 which is $P_\theta(X \in B, T \in C)$ by @eq:smod-sufficient.
 :::

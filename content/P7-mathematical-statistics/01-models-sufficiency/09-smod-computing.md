@@ -4,7 +4,7 @@ title: Computing
 
 ## Does the maximum exist?
 
-Let $x_1, \ldots, x_n$ be a sample from an exponential family of full rank with $\Xi_0 = \Xi$ open. The log-likelihood is $n \ell(\eta)$ plus a term without $\eta$, where $\ell(\eta) = \langle \eta, \bar t \rangle - A(\eta)$ and $\bar t = \frac1n \sum_i T(x_i)$. A point of $\Xi$ where $\ell$ is largest is a [[maximum-likelihood-estimator|maximum likelihood estimate]]. Let $K$ be the *convex support*: the smallest closed convex set with $P_\eta(T \in K) = 1$. It is the same for all $\eta$. By full rank $K$ lies in no hyperplane, so its interior $K^\circ$ is not empty.
+Let $x_1, \ldots, x_n$ be a sample from an exponential family of full rank with $\Xi_0 = \Xi$ open. The log-likelihood is $n \ell(\eta)$ plus a term without $\eta$, where $\ell(\eta) = \langle \eta, \bar t \rangle - A(\eta)$ and $\bar t = \frac1n \sum_i T(x_i)$. A point of $\Xi$ where $\ell$ is largest is a [[maximum-likelihood-estimator|maximum likelihood estimate]]. Let $K$ be the *convex support*: the smallest closed convex set with $P_\eta(T \in K) = 1$. It is the same for all $\eta$. By full rank $K$ lies in no affine hyperplane, so its interior $K^\circ$ is not empty.
 
 ::: proposition prop:smod-mle (Existence of the maximum likelihood estimate) {lean="none: Mathlib has no exponential families"}
 The function $\ell$ has a maximum on $\Xi$ if and only if $\bar t \in K^\circ$. Then the maximum is at exactly one point $\hat\eta$, and $\hat\eta$ is the only solution of
@@ -19,12 +19,12 @@ $$ \ell(\eta + sa) - \ell(\eta) = -\ln E_\eta \, e^{s \langle a, T - \bar t \ran
 
 *Inside.* Let $\bar t \in K^\circ$ and fix $\eta_0 \in \Xi$. We claim that there are $\varepsilon, \delta > 0$ with $P_{\eta_0}(\langle a, T - \bar t \rangle > \varepsilon) \ge \delta$ for every unit vector $a$. Otherwise there are unit vectors $a_j$ with $P_{\eta_0}(\langle a_j, T - \bar t \rangle > \frac1j) < \frac1j$, and we may assume $a_j \to a$. Where $\langle a, T - \bar t \rangle > 0$, we have $\langle a_j, T - \bar t \rangle > \frac1j$ for all large $j$. So by Fatou's lemma $P_{\eta_0}(\langle a, T - \bar t \rangle > 0) = 0$. Then $K$ lies in the half space $\langle a, t - \bar t \rangle \le 0$, and $\bar t$ is not in its interior, a contradiction.
 
-By the claim and @eq:smod-ray $\ell(\eta_0 + sa) \le \ell(\eta_0) - s\varepsilon - \ln \delta$ for every unit vector $a$ and $s > 0$. So $\ell < \ell(\eta_0)$ outside a ball about $\eta_0$. Let $\eta_j$ be points of the ball with $\ell(\eta_j) \to \sup \ell$ and $\eta_j \to \eta^*$. By Fatou's lemma $e^{A(\eta^*)} \le \liminf_j e^{A(\eta_j)}$, and the right side is finite, since $A(\eta_j) = \langle \eta_j, \bar t \rangle - \ell(\eta_j)$ is bounded. So $\eta^* \in \Xi$ and $\ell(\eta^*) \ge \sup \ell$.
+By the claim and @eq:smod-ray $\ell(\eta_0 + sa) \le \ell(\eta_0) - s\varepsilon - \ln \delta$ for every unit vector $a$ and $s > 0$. In particular $\sup \ell \le \ell(\eta_0) - \ln \delta < \infty$. Also $\ell < \ell(\eta_0)$ outside a ball about $\eta_0$. Let $\eta_j$ be points of the ball with $\ell(\eta_j) \to \sup \ell$ and $\eta_j \to \eta^*$. By Fatou's lemma $e^{A(\eta^*)} \le \liminf_j e^{A(\eta_j)}$, and the right side is finite, since $A(\eta_j) = \langle \eta_j, \bar t \rangle - \ell(\eta_j)$ is bounded. So $\eta^* \in \Xi$ and $\ell(\eta^*) \ge \sup \ell$.
 
 By @thm:smod-cumulants $\ell$ is strictly concave, so it has at most one maximum. As $\Xi$ is open, $\nabla \ell = \bar t - \nabla A = 0$ there. Conversely a zero of the gradient of a concave function is a maximum.
 :::
 
-For the binomial law with $n$ trials $K = [0, n]$, and a sample with only the value $0$ has no estimate in $\mathbb{R}$. For the Poisson law without the value $0$ we have $K = [1, \infty)$. If each count of the sample is $1$, the likelihood grows as $\lambda \to 0$, and no $\lambda > 0$ is best.
+For the binomial law with $r$ trials $K = [0, r]$, and a sample with only the value $0$ has no estimate in $\mathbb{R}$. For the Poisson law without the value $0$ we have $K = [1, \infty)$. If each count of the sample is $1$, the likelihood grows as $\lambda \to 0$, and no $\lambda > 0$ is best.
 
 ## Newton's method
 
@@ -33,7 +33,8 @@ Equation @eq:smod-likelihood asks for a zero of $\bar t - A'(\eta)$. In one dime
 ::: algorithm alg:smod-newton (Newton's method for the likelihood equation)
 ```go file=examples/P7/expfamily/expfamily.go region=newton
 // MLE solves A'(eta) = t by Newton's method from a start eta in the parameter
-// space. It halves a step that does not raise the likelihood enough.
+// space. It halves a step that does not raise the likelihood enough. The slack
+// allows for the rounding of l near the solution.
 func (f Family) MLE(t, eta, tol float64) (path []float64, ok bool) {
     l := func(e float64) float64 { return e*t - f.A(e) }
     for range 100 {
@@ -43,7 +44,8 @@ func (f Family) MLE(t, eta, tol float64) (path []float64, ok bool) {
             return path, true
         }
         d := g / f.D2A(eta)
-        for l(eta+d) < l(eta)+g*d/4 {
+        slack := 1e-15 * (1 + math.Abs(eta*t) + math.Abs(f.A(eta)))
+        for l(eta+d) < l(eta)+g*d/4-slack {
             d /= 2
         }
         eta += d
@@ -52,6 +54,8 @@ func (f Family) MLE(t, eta, tol float64) (path []float64, ok bool) {
 }
 ```
 :::
+
+Enough means at least $gd/4$, a quarter of the gain $gd$ that the slope $g$ promises.
 
 ::: example ex:smod-newton (Counts without 0)
 Take @ex:smod-truncated with $\bar t = 2.5$ and the start $\lambda = e^\eta = 2.5$. The values of $\lambda$ are $2.5$, $2.24919$, $2.23170$, $2.231612$, and later steps change no digit that is printed. So $\hat\eta = \ln 2.231612 = 0.8027$. The variance of $T$ at this point is $A''(\hat\eta) = 1.829$. Newton's method for the same equation with the unknown $\lambda$ takes another path, $2.5$, $2.2357$, $2.23161$, to the same limit.

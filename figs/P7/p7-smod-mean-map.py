@@ -39,7 +39,7 @@ ALT = ("(a) An increasing convex curve. It is almost a line of slope 1 at the le
 
 @figure("p7-smod-mean-map", size=(0.9 * FULL, 1.95), panels=2, share=False, aspect="auto", alt=ALT)
 def mean_map(a, b):
-    a.axes(-3, 1.6, -3, 4.8, xlabel="\\eta", ylabel="", xticks=[-2, -1, 1], yticks=[-2, 2, 4], zero="", over=0.2)
+    a.axes(-3, 1.6, -3, 4.8, xlabel="\\eta", ylabel="", xticks=[-2, 1], yticks=[-2, 2, 4], zero="", over=0.2)
     a.curve([(float(e), A(e)) for e in E], color="accent", width=1.3)
     t0, t1 = ROOT - 1.5, ROOT + 0.75
     a.segment((t0, A(ROOT) - 2.5 * 1.5), (t1, A(ROOT) + 2.5 * 0.75), color="ink", width=0.8, dash="dashed")

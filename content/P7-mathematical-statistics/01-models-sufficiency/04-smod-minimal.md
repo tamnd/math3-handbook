@@ -28,7 +28,7 @@ Let $\mathcal{X}$ be a Borel subset of $\mathbb{R}^m$.
 A finite family is the case in which members of the sequence repeat.
 
 ::: corollary cor:smod-ratio-test (A test for minimality) {lean="none: Mathlib has no sufficient statistics"}
-Let $T$ be sufficient for a dominated model on a Borel subset of $\mathbb{R}^m$, and let $\theta_1, \theta_2, \ldots$ be parameters whose laws together have the null sets of the model. Put $P^* = \sum_j 2^{-j} P_{\theta_j}$. If $T$ is a measurable function of the sequence $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, up to a null set, then $T$ is minimal sufficient. If all laws of the model have the same null sets, it is enough that $T$ is a measurable function of finitely many ratios $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_k}/p_{\theta_0}$.
+Let $T$ be sufficient, with values in $\mathbb{R}^k$, for a dominated model on a Borel subset of $\mathbb{R}^m$, and let $\theta_1, \theta_2, \ldots$ be parameters whose laws together have the null sets of the model. Put $P^* = \sum_j 2^{-j} P_{\theta_j}$. If $T$ is a measurable function of the sequence $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, up to a null set, then $T$ is minimal sufficient. If all laws of the model have the same null sets, it is enough that $T$ is a measurable function of finitely many ratios $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_k}/p_{\theta_0}$.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ Let $S$ be the sequence. For a sufficient $T'$ we have $S = H(T')$ by @thm:smod-
 ::: example ex:smod-normal-curve (The family $N(\theta, \theta^2)$)
 Let $X_1, \ldots, X_n$ be a sample from $N(\theta, \theta^2)$ with $\theta > 0$ and $n \ge 2$. Then
 $$ \ln \frac{p_\theta(x)}{p_1(x)} = \Big( \frac1\theta - 1 \Big) \sum_i x_i - \frac12 \Big( \frac{1}{\theta^2} - 1 \Big) \sum_i x_i^2 - n \ln \theta . $$ {#eq:smod-normal-curve}
-So $T = \big( \sum_i X_i, \sum_i X_i^2 \big)$ is sufficient. For $\theta = \frac12$ and $\theta = \frac13$ the ratios give the two numbers $\sum_i x_i - \frac32 \sum_i x_i^2$ and $2 \sum_i x_i - 4 \sum_i x_i^2$. These linear equations have the determinant $-4 + 3 = -1$, so they fix $T$. By @cor:smod-ratio-test $T$ is minimal: one parameter needs two numbers.
+So $T = \big( \sum_i X_i, \sum_i X_i^2 \big)$ is sufficient. For $\theta = \frac12$ and $\theta = \frac13$ the ratios give the two numbers $\sum_i x_i - \frac32 \sum_i x_i^2$ and $2 \sum_i x_i - 4 \sum_i x_i^2$. These linear equations have the determinant $-4 + 3 = -1$, so they fix $T$. By @cor:smod-ratio-test $T$ is minimal: the minimal statistic of this family with one parameter has two components.
 :::
 
 ::: example ex:smod-interval-minimal (The smallest and the largest value)
@@ -72,7 +72,7 @@ The density is $e^{-(x - \theta)} / (1 + e^{-(x - \theta)})^2$. With $y_i = e^{-
 @fig:smod-ratio-shapes compares the Cauchy law with the normal law.
 
 ::: figure fig:smod-ratio-shapes {fig=p7-smod-ratio-shapes width=0.95 panels=2}
-The likelihood functions of four samples of size $3$, each divided by its maximum. The samples are $(-2, 1, 4)$, $(4, -2, 1)$, $(0, 1, 2)$ and $(-1, 0, 4)$, and all have the mean $1$. (a) For the laws $N(\theta, 1)$ all four curves agree. (b) For the Cauchy laws only the first two agree, and these two samples have the same values in another order. The dashed curve belongs to $(-1, 0, 4)$.
+The likelihood functions of four samples of size $3$, each divided by its maximum. The samples are $(-2, 1, 4)$, $(4, -2, 1)$, $(0, 1, 2)$ and $(-1, 0, 4)$, and all have the mean $1$. (a) For the laws $N(\theta, 1)$ all four curves agree. (b) For the Cauchy laws only the first two agree, and these two samples have the same values in another order. The thick curve belongs to the first two samples, the thin solid curve to $(0, 1, 2)$ and the dashed curve to $(-1, 0, 4)$.
 :::
 
 ::: pitfall pit:smod-one-number (Short does not mean few components)
@@ -92,7 +92,7 @@ A subset of a metric space with a countable dense set has a countable dense set 
 $$ P_\theta(N) \le P_{\theta_j}(N) + \int \lvert f_\theta - f_{\theta_j} \rvert \, dP^* . $$ {#eq:smod-l1-null}
 If $N$ is null for all $P_{\theta_j}$, then the right side is as small as we like, so $P_\theta(N) = 0$. The subfamily has the same null sets as the model.
 
-Let $Q^* = \sum_j 2^{-j} P_{\theta_j}$, and let $S$ be the sequence of the densities $s_j = \frac{dP_{\theta_j}}{dQ^*}$. By part 1 of @thm:smod-minimal-ratio it is minimal sufficient for the subfamily. For $\theta \in \Theta$ choose indices with $f_{\theta_{j_i}} \to f_\theta$ in $L^1(P^*)$. By the chain rule $\int \lvert s_{j_i} - \frac{dP_\theta}{dQ^*} \rvert \, dQ^*$ is the same integral as in @eq:smod-l1-null, so it tends to $0$. By @prop:lsp-riesz-subsequence a subsequence converges $Q^*$-almost surely. Its limit is a measurable function of the coordinates of $S$. So $\frac{dP_\theta}{dQ^*} = g_\theta(S)$ $Q^*$-almost surely, and $S$ is sufficient for the whole model by @lem:smod-star with $Q^*$ in place of $P^*$. By part 2 of @thm:smod-minimal-ratio it is minimal.
+Let $Q^* = \sum_j 2^{-j} P_{\theta_j}$, and let $S$ be the sequence of the densities $s_j = \frac{dP_{\theta_j}}{dQ^*}$. By part 1 of @thm:smod-minimal-ratio it is minimal sufficient for the subfamily. For $\theta \in \Theta$ choose indices with $f_{\theta_{j_i}} \to f_\theta$ in $L^1(P^*)$. By the chain rule $\int \lvert s_{j_i} - \frac{dP_\theta}{dQ^*} \rvert \, dQ^*$ is the same integral as in @eq:smod-l1-null, so it tends to $0$. By Markov's inequality this is convergence in measure, and by @prop:lsp-riesz-subsequence a subsequence converges $Q^*$-almost surely. Its limit is a measurable function of the coordinates of $S$. So $\frac{dP_\theta}{dQ^*} = g_\theta(S)$ $Q^*$-almost surely, and $S$ is sufficient for the whole model by @lem:smod-star with $Q^*$ in place of $P^*$. By part 2 of @thm:smod-minimal-ratio it is minimal.
 :::
 
 ::: check chk:smod-minimal

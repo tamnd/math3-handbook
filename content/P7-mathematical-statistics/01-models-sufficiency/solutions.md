@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:smod-basu
 1. The maximum is sufficient, since the density $\theta^{-n} \mathbf{1}\{x_{(n)} < \theta\}$ on $(0, \infty)^n$ is a function of it. It is complete. The quotient $X_{(1)}/X_{(n)}$ does not change if all values are multiplied by $\theta$, so its law is the same for all $\theta$. Basu's theorem gives the independence.
-2. No, up to null sets. Such a statistic $V$ is independent of itself, so $P_\theta(V \in D) = P_\theta(V \in D)^2$ for every Borel set $D$. All these chances are $0$ or $1$. So the distribution function of $V$ takes only the values $0$ and $1$, and $V$ is almost surely constant under $P_\theta$.
+2. Under one law, no, up to null sets. Such a statistic $V$ is independent of itself, so $P_\theta(V \in D) = P_\theta(V \in D)^2$ for every Borel set $D$. All these chances are $0$ or $1$. So the distribution function of $V$ takes only the values $0$ and $1$, and $V$ is almost surely constant under $P_\theta$. The constant can depend on $\theta$: for the uniform laws on $(j, j + 1)$ with a whole number $j$, take $V = \lfloor X \rfloor$.
 3. Given $R = 0.5$ the difference $M - \theta$ has the uniform law on $(-0.25, 0.25)$. The share is $0.225/0.25$, that is, $90$ percent.
 :::
 
@@ -126,9 +126,9 @@ We look at $\int e^{\eta x} h(x) \, dx$ near $\infty$ and near $-\infty$.
 ::: solution exr:smod-double-exponential
 The ordered sample is sufficient by @ex:smod-ordered. All laws have positive densities, so they have the same null sets. Let $\theta_1, \theta_2, \ldots$ be a list of the rational numbers. The ratio $p_\theta(x)/p_0(x)$ for a rational $\theta$ is a quotient of two members of the sequence in @cor:smod-ratio-test, and it is equal to $e^{-D(\theta)}$ with
 $$ D(\theta) = \sum_i \lvert x_i - \theta \rvert - \sum_i \lvert x_i \rvert . $$
-So outside a null set the sequence fixes $D(\theta)$ for each rational $\theta$. The function $D$ is piecewise linear, and to the right of $\theta$ its slope is the number of the $x_i \le \theta$ minus the number of the $x_i > \theta$. Let $N(\theta)$ be the number of the $x_i \le \theta$. For a rational $\theta$
-$$ 2 N(\theta) - n = \lim_{m \to \infty} m \Big( D\big( \theta + \tfrac1m \big) - D(\theta) \Big) , $$
-which is a measurable function of the sequence. For $1 \le j \le n$ the value $x_{(j)}$ is the infimum of all rational $\theta$ with $N(\theta) \ge j$. An infimum over a countable set is measurable: $x_{(j)} < c$ holds if and only if $N(\theta) \ge j$ for some rational $\theta < c$. So the ordered sample is a measurable function of the sequence, and @cor:smod-ratio-test shows that it is minimal sufficient.
+So outside a null set the sequence fixes $D(\theta)$ for each rational $\theta$. The function $D$ is piecewise linear, and to the right of $\theta$ its slope is the number of the $x_i \le \theta$ minus the number of the $x_i > \theta$. Let $r(\theta)$ be the number of the $x_i \le \theta$. For a rational $\theta$
+$$ 2 r(\theta) - n = \lim_{m \to \infty} m \Big( D\big( \theta + \tfrac1m \big) - D(\theta) \Big) , $$
+which is a measurable function of the sequence. For $1 \le j \le n$ the value $x_{(j)}$ is the infimum of all rational $\theta$ with $r(\theta) \ge j$. An infimum over a countable set is measurable: $x_{(j)} < c$ holds if and only if $r(\theta) \ge j$ for some rational $\theta < c$. So the ordered sample is a measurable function of the sequence, and @cor:smod-ratio-test shows that it is minimal sufficient.
 :::
 
 ::: solution exr:smod-subfamily
@@ -150,7 +150,7 @@ This is an exponential family with the statistic $q_R$, the function $h = p_{P_0
 :::
 
 ::: solution exr:smod-fit-compute
-The ten counts have the mean $3.6$ and the sum of squares $150$, so the variance is $\frac{150 - 10 \cdot 3.6^2}{9} = 2.27$. For the Poisson law the variance is equal to the mean, so a value near $3.6$ would be usual, and $2.27$ is not large. All sets have the same sum. So a large variance is the same as a large sum of squares, and the program can compare whole numbers. With $100{,}000$ new sets the $p$-value is about $0.81$: about four of five new sets have a variance of at least $2.27$. The data give no evidence against one constant rate. The standard error of the simulation is about $\sqrt{0.81 \cdot 0.19 / 100{,}000} = 0.0012$, so another seed changes only the third digit.
+The ten counts have the mean $3.6$ and the sum of squares $150$, so the variance is $\frac{150 - 10 \cdot 3.6^2}{9} = 2.27$. For the Poisson law the variance is equal to the mean, so a value near $3.6$ would be usual, and $2.27$ is not large. All sets have the same sum. So a large variance is the same as a large sum of squares, and the program can compare whole numbers. With $100{,}000$ new sets the $p$-value is about $0.81$: about four of five new sets have a variance of at least $2.27$. The data give no evidence against one constant rate. The standard error of the simulation is about $\sqrt{0.81 \cdot 0.19 / 100{,}000} = 0.0012$, so another seed changes the result by a few units of the third decimal. The exact value is $0.8072$.
 :::
 
 ::: solution exr:smod-lean

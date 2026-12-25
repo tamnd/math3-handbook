@@ -2,7 +2,7 @@
 title: Exponential families
 ---
 
-Here an [[exponential-family|exponential family]] lives on any measurable space, and its parameter is a vector in its natural form.
+Here the parameter of an [[exponential-family|exponential family]] is a vector in its natural form.
 
 ::: definition def:smod-exponential (Exponential family in natural form)
 Let $\mu$ be a σ-finite measure on $\mathcal{X}$, let $T \colon \mathcal{X} \to \mathbb{R}^k$ and $h \colon \mathcal{X} \to [0, \infty)$ be measurable, and let $\int h \, d\mu > 0$. The **natural parameter space** is
@@ -10,7 +10,7 @@ $$ \Xi = \Big\{ \eta \in \mathbb{R}^k : \int e^{\langle \eta, T \rangle} h \, d\
 For $\eta \in \Xi$ let $P_\eta$ be the law with the density $p_\eta(x) = \exp(\langle \eta, T(x) \rangle - A(\eta)) \, h(x)$. An exponential family is a model $\{P_\eta : \eta \in \Xi_0\}$ with $\emptyset \ne \Xi_0 \subseteq \Xi$.
 
 1. It is an **exponential family of full rank** if $\Xi_0$ has an interior point and no $\langle a, T \rangle$ with $a \ne 0$ is almost surely constant.
-2. It is a **curved exponential family** if $\Xi_0$ is a smooth curve or surface of a dimension less than $k$ that lies in no hyperplane.
+2. It is a **curved exponential family** if $\Xi_0$ is a smooth curve or surface of a dimension less than $k$ that lies in no affine hyperplane.
 :::
 
 By @thm:smod-factorization $T$ is sufficient. All $P_\eta$ have the same null sets: $N$ is null exactly when $\int_N h \, d\mu = 0$. So "almost surely" does not depend on $\eta$. For a sample of size $n$ the densities multiply, and the sample has the density $\exp\big( \langle \eta, \sum_i T(x_i) \rangle - n A(\eta) \big) \prod_i h(x_i)$. This is again an exponential family, with the same $\Xi$, the statistic $\sum_i T(x_i)$ and the log-normalizer $n A$.
@@ -24,6 +24,8 @@ By @thm:smod-factorization $T$ is sufficient. All $P_\eta$ have the same null se
 | $N_k(m, \Sigma)$, $\Sigma$ known | $\Sigma^{-1} m$ | $x$ | $\frac12 \langle \eta, \Sigma \eta \rangle$ | $\mathbb{R}^k$ |
 | $k + 1$ cells with chances $p_j$ | $\big( \ln \frac{p_j}{p_0} \big)_{j \le k}$ | $(\mathbf{1}\{x = j\})_{j \le k}$ | $\ln\big( 1 + \sum_j e^{\eta_j} \big)$ | $\mathbb{R}^k$ |
 | gamma, shape $a$, rate $b$ | $(a, -b)$ | $(\ln x, x)$ | $\ln \Gamma(\eta_1) - \eta_1 \ln(-\eta_2)$ | $(0, \infty) \times (-\infty, 0)$ |
+
+The factor $h(x)$ is $\binom nx$ for the binomial law, $1/x!$ for the Poisson law, $1/\sqrt{2\pi}$ for $N(m, \sigma^2)$, the density of $N_k(0, \Sigma)$ for $N_k(m, \Sigma)$, $1/x$ for the gamma law, and $1$ for the two others.
 
 ## The natural parameter space is convex
 

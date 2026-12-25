@@ -36,7 +36,7 @@ For $\psi = 1$ the mean is $8.5$, the value $12$ has the chance $0.0220$, and $1
 :::
 
 ::: figure fig:smod-conditional {fig=p7-smod-conditional width=0.95 panels=3}
-The law of the first cell of the table given its margins, for the odds ratios $\psi = 1$, $3$ and $4.5$. The value $4.5$ is the odds ratio of the table itself. The accent marks the observed value $12$. The means are $8.5$, $11.2$ and $12.1$.
+The law of the first cell of the table given its margins, for the odds ratios $\psi = 1$, $3$ and $4.5$. The value $4.5$ is the odds ratio of the table itself. The bar in the strong color marks the observed value $12$. The means are $8.5$, $11.2$ and $12.1$.
 :::
 
 ::: example ex:smod-normal-given-squares (A normal sample given the sum of squares)

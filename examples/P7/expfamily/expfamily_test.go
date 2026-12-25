@@ -38,6 +38,21 @@ func TestNewtonTruncatedPoisson(t *testing.T) {
 	near(t, "A'' by differences", (f.DA(eta+h)-f.DA(eta-h))/(2*h), f.D2A(eta), 1e-8)
 }
 
+// Near the solution the gain of a step is smaller than the rounding of the
+// likelihood. The halving must not stop the method there.
+func TestNewtonRounding(t *testing.T) {
+	f := TruncatedPoisson()
+	for i := 11; i <= 200; i++ {
+		mean := float64(i) / 10
+		for _, tol := range []float64{1e-8, 1e-10} {
+			path, ok := f.MLE(mean, math.Log(mean), tol)
+			if !ok {
+				t.Errorf("mean %v, tol %v: no solution after %d steps", mean, tol, len(path))
+			}
+		}
+	}
+}
+
 // Newton's method for the equation in lambda in place of eta.
 func TestNewtonInLambda(t *testing.T) {
 	f := TruncatedPoisson()
