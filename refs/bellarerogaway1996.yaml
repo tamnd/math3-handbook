@@ -1,0 +1,12 @@
+key: bellarerogaway1996
+type: inproceedings
+authors: [Mihir Bellare, Phillip Rogaway]
+title: "The exact security of digital signatures: how to sign with RSA and Rabin"
+booktitle: Advances in Cryptology, EUROCRYPT '96
+series: Lecture Notes in Computer Science 1070
+publisher: Springer
+year: 1996
+pages: 399-416
+doi: 10.1007/3-540-68339-9_34
+open: false
+note: Gives the exact loss of the full-domain hash in the random oracle model and proposes PSS, a randomized scheme with a tight proof.
