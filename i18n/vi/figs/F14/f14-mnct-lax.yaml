@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-mnct-lax.py in Vietnamese.
+'(a)~three factors': '(a)~ba nhân tử'
+'(b)~the unit on the left': '(b)~vật đơn vị ở bên trái'
+alt:
+  f14-mnct-lax: "Bên trái: một biểu đồ có ba hàng và hai cột. Cột trái đi từ (FA FB)FC qua phi nhân 1 tới F(AB)FC và qua phi tới F((AB)C). Cột phải đi từ FA(FB FC) qua 1 nhân phi tới FA F(BC) và qua phi tới F(A(BC)). Mũi tên trên cùng là alpha và mũi tên dưới cùng là F alpha. Bên phải: một hình vuông đi từ I FA qua phi không nhân 1 tới FI FA, qua phi tới F(IA), và qua F lambda tới FA, với đường đi kia là lambda từ I FA tới FA."
