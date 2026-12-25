@@ -5,7 +5,7 @@ title: An adversary who changes the text
 An adversary on the line can do more than read. It can change a ciphertext and look at what the receiver does. Does the receiver answer, complain or stay silent? Each reaction tells something about the decrypted text. We put this into the game in the strongest form: the adversary may ask for full decryptions.
 
 ::: definition def:symc-cca (Security under chosen ciphertexts)
-The game with chosen ciphertexts is the game of @def:symc-cpa with one more kind of query. At any time $\mathcal{A}$ may send a word $c'$ and gets $\mathrm{Dec}(k, c')$. This is a message, or the sign $\bot$ if $c'$ is not a correct ciphertext. After the challenge $c$ has been sent, the query $c' = c$ is not allowed.
+The game with chosen ciphertexts is the game of @def:symc-cpa with one addition. At any time $\mathcal{A}$ may send a word $c'$ and gets $\mathrm{Dec}(k, c')$. This is a message, or the sign $\bot$ if $c'$ is not a correct ciphertext. After the challenge $c$ has been sent, the query $c' = c$ is not allowed.
 
 The cipher has **chosen-ciphertext security**, or CCA security, if for each efficient adversary the advantage $\lvert \Pr[b' = b] - \frac12 \rvert$ is negligible.
 :::
@@ -28,7 +28,7 @@ A cipher that permits such planned changes is called malleable. Encryption hides
 
 In CBC mode the change of a block $c_{i-1}$ adds the same change to $m_i$ and turns $m_{i-1}$ into noise. That looks less useful. But CBC mode needs whole blocks, so a message of bytes must be filled up. The usual padding adds $p$ bytes with the value $p$, where $1 \le p \le 16$ makes the length a multiple of 16. A message that already has such a length gets 16 more bytes. The receiver decrypts, reads the last byte $p$, and checks that the last $p$ bytes are all equal to $p$. If not, it reports an error.
 
-This error is an answer of one bit. Suppose that an adversary can send ciphertexts and see whether the padding was correct. Such a receiver is a **padding oracle**. In 2002 Vaudenay showed that it is enough to decrypt everything [@vaudenay2002].
+This error is an answer of one bit. Suppose that an adversary can send ciphertexts and see whether the padding was correct. Such a receiver is called a padding oracle. In 2002 Vaudenay showed that it is enough to decrypt everything [@vaudenay2002]. This is the **padding oracle attack**.
 
 Let $c$ be a block of a CBC ciphertext, and let $c^-$ be the block before it. The message block is $x \oplus c^-$ with $x = E_k^{-1}(c)$. So it is enough to find $x$. The adversary sends the two blocks $r \,\|\, c$ for a block $r$ of its choice. The receiver computes $x \oplus r$ and says whether this ends in a correct padding.
 
