@@ -31,6 +31,8 @@ $$ E \Big( \frac{X_1}{X_1 + \cdots + X_n} \Big)^2 = \frac{2}{n(n + 1)} . $$ {#eq
 For $n = 5$ this is $\frac{1}{15}$.
 :::
 
+@fig:smod-basu compares this model with a model in which the sum is not sufficient.
+
 ::: figure fig:smod-basu {fig=p7-smod-basu width=0.9 panels=2}
 The sum $x_1 + x_2$ and the share $x_1/(x_1 + x_2)$ for $400$ samples of size $2$. (a) Exponential law with mean $1$: the share has the same spread at every sum. (b) Uniform law on $(0, 1)$, from the family of the uniform laws on $(0, \theta)$: a sum near $2$ forces a share near $\frac12$. Here the sum is not sufficient.
 :::
@@ -44,7 +46,7 @@ Estimate $\theta$ by the midrange $M = \frac12 (X_{(1)} + X_{(n)})$. The pair $(
 $$ P_\theta\big( \lvert M - \theta \rvert \le 0.475 (1 - r) \mid R = r \big) = 0.95 , \qquad P_\theta( \lvert M - \theta \rvert > w ) = (1 - 2w)^n . $$ {#eq:smod-range}
 The second formula, for $0 \le w \le \frac12$, ignores the range. For $n = 5$ it gives the half width $w = 0.225$ of an interval with $95$ percent. Given the range the half width is $0.095$ for $r = 0.8$ and $0.333$ for $r = 0.3$. The mean of $R$ is $\frac{n-1}{n+1} = \frac23$, so the mean half width is $\frac{0.475}{3} = 0.158$.
 
-Both methods are right in $95$ percent of all samples. But $M \pm 0.225$ is right in all samples with $r = 0.8$, and only in $64$ percent of the samples with $r = 0.3$.
+Both methods are right in $95$ percent of all samples. But $M \pm 0.225$ is right in all samples with $r = 0.8$, and only in $64$ percent of the samples with $r = 0.3$. @fig:smod-range shows two such samples.
 :::
 
 ::: figure fig:smod-range {fig=p7-smod-range width=0.85 panels=2}

@@ -28,7 +28,7 @@ Let $\mathcal{X}$ be a Borel subset of $\mathbb{R}^m$.
 A finite family is the case in which members of the sequence repeat.
 
 ::: corollary cor:smod-ratio-test (A test for minimality) {lean="none: Mathlib has no sufficient statistics"}
-Let $T$ be sufficient for a dominated model on a Borel subset of $\mathbb{R}^m$, and let $\theta_1, \theta_2, \ldots$ be parameters whose laws together have the null sets of the model. If $T$ is a measurable function of the sequence $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, up to a null set, then $T$ is minimal sufficient. If all laws of the model have the same null sets, it is enough that $T$ is a measurable function of finitely many ratios $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_k}/p_{\theta_0}$.
+Let $T$ be sufficient for a dominated model on a Borel subset of $\mathbb{R}^m$, and let $\theta_1, \theta_2, \ldots$ be parameters whose laws together have the null sets of the model. Put $P^* = \sum_j 2^{-j} P_{\theta_j}$. If $T$ is a measurable function of the sequence $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, up to a null set, then $T$ is minimal sufficient. If all laws of the model have the same null sets, it is enough that $T$ is a measurable function of finitely many ratios $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_k}/p_{\theta_0}$.
 :::
 
 ::: proof
@@ -72,7 +72,7 @@ The density is $e^{-(x - \theta)} / (1 + e^{-(x - \theta)})^2$. With $y_i = e^{-
 @fig:smod-ratio-shapes compares the Cauchy law with the normal law.
 
 ::: figure fig:smod-ratio-shapes {fig=p7-smod-ratio-shapes width=0.95 panels=2}
-The likelihood functions of four samples of size $3$, each divided by its maximum. The samples are $(-2, 1, 4)$, $(4, -2, 1)$, $(0, 1, 2)$ and $(-1, 0, 4)$, and all have the mean $1$. (a) For the laws $N(\theta, 1)$ all four curves agree. (b) For the Cauchy laws only the first two agree, and these two samples have the same values in another order.
+The likelihood functions of four samples of size $3$, each divided by its maximum. The samples are $(-2, 1, 4)$, $(4, -2, 1)$, $(0, 1, 2)$ and $(-1, 0, 4)$, and all have the mean $1$. (a) For the laws $N(\theta, 1)$ all four curves agree. (b) For the Cauchy laws only the first two agree, and these two samples have the same values in another order. The dashed curve belongs to $(-1, 0, 4)$.
 :::
 
 ::: pitfall pit:smod-one-number (Short does not mean few components)
