@@ -10,7 +10,7 @@ A step of @alg:lpsx-tableau uses only a small part of the tableau: the row of re
 $$ A_B x_B = b , \qquad A_B^{\mathsf T} y = c_B , \qquad \bar c_j = c_j - \langle y, A_j \rangle , \qquad A_B d = A_s . $$ {#eq:lpsx-revised}
 The revised simplex method keeps the basis $B$ and a factorization of $A_B$, and it computes these vectors when they are needed. It never forms $A_B^{-1} A$.
 
-::: algorithm alg:lpsx-revised (The revised simplex method)
+::: algorithm alg:lpsx-revised (The revised simplex method) {lean="none: the routine works with floating point factors and a tolerance, and Mathlib has no specification for its output"}
 Input: $A$, $b$, $c$, a feasible basis $B$, a pivot rule and a tolerance $\tau > 0$.
 1. factor $A_B = LU$ with partial pivoting
 2. solve $A_B x_B = b$ and $A_B^{\mathsf T} y = c_B$ with the factors

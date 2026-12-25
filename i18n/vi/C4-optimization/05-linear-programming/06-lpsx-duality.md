@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu cho bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/06-lpsx-duality.md
-source_hash: "6f28407f"
+source_hash: "3df37494"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Vì $Ax = b$, $\langle b, y \rangle = \langle Ax, y \rangle = \langle x, A^{\mat
 
 ## Định lý đối ngẫu
 
-::: theorem thm:lpsx-duality (Định lý đối ngẫu của quy hoạch tuyến tính)
+::: theorem thm:lpsx-duality (Định lý đối ngẫu của quy hoạch tuyến tính) {lean="none: Mathlib không có định lý đối ngẫu cho quy hoạch tuyến tính và không có chứng minh rằng một nón sinh hữu hạn là đóng"}
 Nếu bài toán gốc @eq:lpsx-standard có giá trị tối ưu hữu hạn $p^*$, thì bài toán đối ngẫu @eq:lpsx-dual có một nghiệm tối ưu, và $d^* = p^*$. Cả hai giá trị tối ưu đều đạt được.
 :::
 
@@ -63,7 +63,7 @@ Chứng minh thứ hai nói nhiều hơn: nghiệm đối ngẫu tối ưu có t
 
 ## Điều kiện bù và bốn trường hợp
 
-::: proposition prop:lpsx-complementary-slackness (Điều kiện bù)
+::: proposition prop:lpsx-complementary-slackness (Điều kiện bù) {lean="none: chiều đi từ tính tối ưu cần định lý đối ngẫu, mà Mathlib không có"}
 Cho $x$ chấp nhận được với @eq:lpsx-standard và $y$ chấp nhận được với @eq:lpsx-dual. Khi đó $x$ và $y$ cùng tối ưu khi và chỉ khi
 $$ x_j \, (c - A^{\mathsf T} y)_j = 0 \quad \text{với mọi } j . $$ {#eq:lpsx-complementary}
 Với cặp @eq:lpsx-dual-inequality, điều kiện là $x_j (c - A^{\mathsf T} y)_j = 0$ với mọi $j$ và $y_i (Ax - b)_i = 0$ với mọi $i$.
@@ -79,7 +79,7 @@ Nếu cả hai đều tối ưu, thì $\langle c, x \rangle = p^* = d^* = \langl
 Một cặp bài toán đối ngẫu. (a) Bài toán gốc: cực tiểu hóa $2x_1 + 3x_2$ với ràng buộc $x_1 + x_2 \ge 2$, $x_1 + 3x_2 \ge 3$ và $x \ge 0$. Tập chấp nhận được của nó không bị chặn, và đường nét đứt của chi phí $\frac92$ tiếp xúc với nó tại $(\frac32, \frac12)$. (b) Bài toán đối ngẫu: cực đại hóa $2y_1 + 3y_2$ với ràng buộc $y_1 + y_2 \le 2$, $y_1 + 3y_2 \le 3$ và $y \ge 0$. Đường nét đứt của giá trị $\frac92$ tiếp xúc với tập chấp nhận được của nó tại $(\frac32, \frac12)$. Cả hai giá trị đều bằng $\frac92$, và bốn điều kiện bù đều thỏa mãn.
 :::
 
-::: proposition prop:lpsx-four-cases (Bốn trường hợp)
+::: proposition prop:lpsx-four-cases (Bốn trường hợp) {lean="none: chứng minh cần định lý đối ngẫu, mà Mathlib không có"}
 Với một bài toán gốc @eq:lpsx-standard và bài toán đối ngẫu @eq:lpsx-dual của nó, đúng một trong các điều sau xảy ra.
 
 1. Cả hai có nghiệm tối ưu, và $p^* = d^*$.
@@ -98,7 +98,7 @@ Cả bốn trường hợp đều xảy ra. Bài toán khẩu phần là trườ
 
 Nghiệm đối ngẫu đo xem chi phí tối ưu phụ thuộc vào $b$ như thế nào. Gọi $p^*(b)$ là giá trị tối ưu của @eq:lpsx-standard như một hàm của vế phải.
 
-::: proposition prop:lpsx-shadow-prices (Giá ẩn)
+::: proposition prop:lpsx-shadow-prices (Giá ẩn) {lean="none: chứng minh cần định lý đối ngẫu và tính ổn định của một cơ sở tối ưu, mà Mathlib không có"}
 1. Cho $B$ là một cơ sở tối ưu với vế phải $b$, với $x_B = A_B^{-1} b > 0$, và đặt $y = A_B^{-\mathsf T} c_B$. Khi đó $B$ vẫn tối ưu với mọi $b'$ gần $b$, và $p^*(b') = \langle b', y \rangle$. Nói riêng $\partial p^* / \partial b_i = y_i$.
 2. Nếu tập chấp nhận được của bài toán đối ngẫu không rỗng, thì có hữu hạn điểm $y^1, \dots, y^k$ của nó sao cho $p^*(b) = \max_l \langle b, y^l \rangle$ với mọi $b$ có $p^*(b)$ hữu hạn. Vậy $p^*$ lồi và tuyến tính từng khúc ở đó.
 :::

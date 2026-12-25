@@ -95,7 +95,7 @@ is a point of the segment from $c$ to $w$, other than $w$. By @lem:cvxs-segment 
 
 A supporting hyperplane can touch the set along a whole face, as a face of a cube does. From the supporting hyperplane theorem we get separation of any two disjoint convex sets, not strict and without any condition of closedness.
 
-::: proposition prop:cvxs-disjoint-separation (Separation of two disjoint convex sets)
+::: proposition prop:cvxs-disjoint-separation (Separation of two disjoint convex sets) {lean="none: the statement uses relative interiors, and Mathlib separates only when one set is open or has interior points"}
 Let $C_1, C_2 \subseteq \mathbb{R}^n$ be nonempty, convex and disjoint. Then there is $a \ne 0$ with
 $$ \langle a, x_1 \rangle \le \langle a, x_2 \rangle \qquad \text{for all } x_1 \in C_1 , \ x_2 \in C_2 . $$
 So, with $\beta = \sup_{x_1 \in C_1} \langle a, x_1 \rangle$, the hyperplane $\langle a, x \rangle = \beta$ separates $C_1$ and $C_2$.

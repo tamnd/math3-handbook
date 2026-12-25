@@ -1,0 +1,12 @@
+key: luca2000
+type: article
+authors: [Florian Luca]
+title: Fibonacci and Lucas numbers with only one distinct digit
+journal: Portugaliae Mathematica
+volume: 57
+number: 2
+year: 2000
+pages: 243-254
+url: https://eudml.org/doc/48677
+open: true
+note: Proves that 55 is the largest Fibonacci number with equal digits and 11 the largest such Lucas number. The proof is elementary and uses congruences.

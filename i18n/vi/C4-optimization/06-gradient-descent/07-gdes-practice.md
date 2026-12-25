@@ -1,7 +1,7 @@
 ---
 title: "Các hiệu ứng bậc thấp và việc dừng"
 source: content/C4-optimization/06-gradient-descent/07-gdes-practice.md
-source_hash: "104528cf"
+source_hash: "73e64f3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Phương pháp **hạ theo tọa độ** thay đổi một tọa độ ở mỗi
 $$ f\Bigl( x - \frac{g_i}{A_{ii}} e_i \Bigr) = f(x) - \frac{g_i^2}{2 A_{ii}} . $$ {#eq:gdes-coordinate-decrease}
 Bước này cần một hàng của $A$, nên $n$ bước theo tọa độ, tức một lượt quét, tốn khoảng bằng một bước gradient.
 
-::: algorithm alg:gdes-coordinate (Hạ theo tọa độ trên một hàm bậc hai)
+::: algorithm alg:gdes-coordinate (Hạ theo tọa độ trên một hàm bậc hai) {lean="none: thủ tục có thể rút các tọa độ ngẫu nhiên và làm việc với các số dấu phẩy động, nên kết quả của nó không có giá trị chính xác để chứng minh"}
 Đầu vào: một ma trận đối xứng xác định dương $A$ cỡ $n \times n$, một vectơ $b$, một điểm xuất phát $x_0$, số bước $N$, và một thứ tự (tuần hoàn hoặc ngẫu nhiên).
 1. đặt $x \leftarrow x_0$ và $k \leftarrow 0$
 2. nếu $k = N$: dừng
@@ -67,7 +67,7 @@ x[i] -= gi / q.A[i][i]               // the minimum of f along the coordinate i
 
 Nesterov đã chứng minh các tốc độ loại này cho thứ tự ngẫu nhiên [@nesterov2012].
 
-::: proposition prop:gdes-coordinate (Tốc độ của phương pháp hạ theo tọa độ ngẫu nhiên)
+::: proposition prop:gdes-coordinate (Tốc độ của phương pháp hạ theo tọa độ ngẫu nhiên) {lean="none: khẳng định nói về các kỳ vọng với tọa độ ngẫu nhiên, điều cần xác suất mà Mathlib không liên hệ với phương pháp này"}
 Cho $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ đối xứng xác định dương, $\mu = \lambda_{\min}(A)$ và $L_{\max} = \max_i A_{ii}$. Phương pháp hạ theo tọa độ với thứ tự ngẫu nhiên thỏa
 $$ \mathbb{E} \bigl[ f(x_{k+1}) - f^* \bigm| x_k \bigr] \le \Bigl( 1 - \frac{\mu}{n L_{\max}} \Bigr) \bigl( f(x_k) - f^* \bigr) , $$ {#eq:gdes-coordinate-rate}
 và do đó $\mathbb{E} \bigl[ f(x_k) - f^* \bigr] \le \bigl( 1 - \mu / (n L_{\max}) \bigr)^k \bigl( f(x_0) - f^* \bigr)$.

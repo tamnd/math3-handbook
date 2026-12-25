@@ -19,7 +19,7 @@ $$ \text{maximize } \langle b, y \rangle \quad \text{subject to} \quad S = C - \
 
 A linear program is the case of diagonal matrices. The dual form says that an affine function of $y$ takes values in $\mathbb{S}^n_+$, a linear matrix inequality.
 
-::: theorem thm:ipm-sdp-duality (Duality for semidefinite programs)
+::: theorem thm:ipm-sdp-duality (Duality for semidefinite programs) {lean="none: the second part needs strong duality for semidefinite programs, which Mathlib does not have"}
 1. If $X$ is feasible for @eq:ipm-sdp and $y$ for @eq:ipm-sdp-dual, then $\langle C, X \rangle - \langle b, y \rangle = \langle X, S \rangle \ge 0$.
 2. If both problems have strictly feasible points, with $X \succ 0$ and $S \succ 0$, then both have solutions and their values are equal.
 :::
@@ -42,7 +42,7 @@ The triangle inequality gives "$\le$", and $\Delta = \rho \, u x^{\mathsf T} / \
 
 The barrier of $\mathbb{R}^n_+$ is $-\sum_j \log x_j$. The other two cones have barriers of the same kind.
 
-::: proposition prop:ipm-socp-barrier (Barriers of the two cones)
+::: proposition prop:ipm-socp-barrier (Barriers of the two cones) {lean="none: Mathlib has no convexity result for the logarithm of the determinant"}
 1. The function $\varphi(x, t) = -\log (t^2 - \lVert x \rVert^2)$ is convex on the interior of $\mathcal{Q}_n$, and $\varphi(sx, st) = \varphi(x, t) - 2 \log s$ for $s > 0$.
 2. The function $\varphi(X) = -\log \det X$ is convex on the positive definite matrices, and $\varphi(sX) = \varphi(X) - n \log s$.
 :::

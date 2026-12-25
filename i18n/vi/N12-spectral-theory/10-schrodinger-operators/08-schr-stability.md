@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định của một nguyên tử"
 source: content/N12-spectral-theory/10-schrodinger-operators/08-schr-stability.md
-source_hash: "33bb1014"
+source_hash: "16771ecf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với $V = -Z/|x|$ được tách tại bán kính $R$, $N^2 = 4\pi Z^2 R$ và $
 
 Cận @eq:schr-explicit-bound kiểm soát trị riêng thấp nhất. Bất đẳng thức Lieb-Thirring [@liebthirring1975] kiểm soát tất cả các trị riêng cùng một lúc. Có một hằng số $L$ sao cho với mọi $V$ thực có $V \in L^2 + L^\infty$ và phần âm $V_- = \max(-V, 0) \in L^{5/2}(\mathbb{R}^3)$, các trị riêng âm $E_1 \le E_2 \le \cdots$ của $-\Delta + V$, kể cả bội, thỏa mãn
 $$ \sum_j |E_j| \le L \int_{\mathbb{R}^3} V_-(x)^{5/2} \, dx . $$ {#eq:schr-lieb-thirring}
-Với hiđrô, cả hai vế đều vô hạn: $\sum_n n^2 \cdot \frac{1}{4n^2} = \infty$, và $|x|^{-5/2}$ không khả tích tại vô cực. Số mũ $\frac52$ là bắt buộc do phép đổi tỉ lệ của @prop:ston-dilation. Dyson và Lenard là những người đầu tiên chứng minh tính ổn định của vật chất. Bằng một dạng đối ngẫu của bất đẳng thức, tức là một cận động năng cho các fermion, Lieb và Thirring đưa ra một chứng minh ngắn: năng lượng của $N$ electron và $K$ hạt nhân có điện tích bị chặn ít nhất là $-C(N + K)$. Quyển C14 trình bày điều này; [@liebseiringer2010, Chapter 4] chứng minh bất đẳng thức.
+Với hiđrô, cả hai vế đều vô hạn: $\sum_n n^2 \cdot \frac{1}{4n^2} = \infty$, và $|x|^{-5/2}$ không khả tích tại vô cực. Số mũ $\frac52$ là bắt buộc do phép đổi tỉ lệ của @prop:ston-dilation. Dyson và Lenard là những người đầu tiên chứng minh tính ổn định của vật chất. Bằng một dạng đối ngẫu của bất đẳng thức, tức là một cận dưới cho động năng của các fermion, Lieb và Thirring đưa ra một chứng minh ngắn. Chứng minh này cho thấy năng lượng của $N$ electron và $K$ hạt nhân, với điện tích hạt nhân bị chặn, không nhỏ hơn $-C(N + K)$. Quyển dự kiến C39 Hệ lượng tử nhiều hạt trình bày điều này; [@liebseiringer2010, Chapter 4] chứng minh bất đẳng thức.
 
 ::: check chk:schr-stability
 1. Dùng @eq:schr-stability để tìm một cận dưới cho $-\Delta - 1/|x| - 1/|x - y|$ với $y \in \mathbb{R}^3$ cố định.

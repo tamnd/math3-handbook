@@ -12,7 +12,7 @@ so $\lambda_3 = 2$ and $\lambda_2 = 3$. Both are positive, so $(1, 0)$ is the ne
 
 For a convex quadratic objective with linear constraints, each guess gives a linear system. The next algorithm tries all guesses in turn.
 
-::: algorithm alg:kkt-active-set-qp (An active-set method by enumeration)
+::: algorithm alg:kkt-active-set-qp (An active-set method by enumeration) {lean="none: the routine solves linear systems in floating point, and Mathlib has no specification for its output"}
 1. for each subset $W$ of the inequalities, in the order of size:
 2. | solve $Qx + c + \sum_{i \in W} \lambda_i a_i + E^{\mathsf T} \nu = 0$, $a_i^{\mathsf T} x = b_i$ for $i \in W$, $Ex = d$
 3. | if the system is singular: go on to the next $W$
@@ -45,7 +45,7 @@ return false
 
 A program that claims a solution should also give a certificate. The four residuals of @eq:kkt-conditions are easy to compute at any candidate.
 
-::: algorithm alg:kkt-check (The KKT residuals)
+::: algorithm alg:kkt-check (The KKT residuals) {lean="none: the routine compares floating point residuals with a tolerance, and Mathlib has no specification for its output"}
 1. $r_{\mathrm{st}} \leftarrow \lVert \nabla f(x) + \sum_i \lambda_i \nabla g_i(x) + \sum_j \nu_j \nabla h_j(x) \rVert_\infty$
 2. $r_{\mathrm{fe}} \leftarrow \max ( \max_i g_i(x), \ \max_j \lvert h_j(x) \rvert, \ 0 )$
 3. $r_{\mathrm{si}} \leftarrow \max ( \max_i (-\lambda_i), 0 )$, $\ r_{\mathrm{sl}} \leftarrow \max_i \lvert \lambda_i g_i(x) \rvert$
@@ -77,7 +77,7 @@ The test `TestCheckDisc` minimizes $x + y$ on the unit disc. At $-(1, 1)/\sqrt2$
 Return to @eq:kkt-markowitz, first without the signs $w \ge 0$. Let $\Sigma$ be positive definite, let $\mathbf 1 = (1, \dots, 1)$, and let $\mu$ not be a multiple of $\mathbf 1$. Put
 $$ A = \mathbf 1^{\mathsf T} \Sigma^{-1} \mathbf 1 , \quad B = \mathbf 1^{\mathsf T} \Sigma^{-1} \mu , \quad C = \mu^{\mathsf T} \Sigma^{-1} \mu , \quad D = AC - B^2 . $$
 
-::: proposition prop:kkt-markowitz (The portfolios of least risk)
+::: proposition prop:kkt-markowitz (The portfolios of least risk) {lean="none: Mathlib has no result on this portfolio problem, and the proof needs long matrix algebra"}
 For each $r$, the problem "minimize $w^{\mathsf T} \Sigma w$ subject to $\mu^{\mathsf T} w = r$ and $\mathbf 1^{\mathsf T} w = 1$" has exactly one minimizer
 $$ w = \Sigma^{-1} (\alpha \mu + \beta \mathbf 1) , \qquad \alpha = \frac{Ar - B}{D} , \quad \beta = \frac{C - Br}{D} , $$
 and its variance is $\sigma^2(r) = (A r^2 - 2Br + C)/D$. The least variance over all $r$ is $1/A$, at $r = B/A$.
@@ -101,7 +101,7 @@ The portfolios of least risk for the three assets, in the plane of the risk $\si
 
 A transmitter sends over $n$ channels with the noise levels $\alpha_i > 0$ and has the total power $P > 0$. The power $p_i$ in channel $i$ gives the rate $\log(1 + p_i/\alpha_i)$. To find the best split, minimize $-\sum_i \log(\alpha_i + p_i)$ subject to $p_i \ge 0$ and $\sum_i p_i = P$. This differs from minus the total rate by a constant.
 
-::: proposition prop:kkt-water-filling (Water-filling)
+::: proposition prop:kkt-water-filling (Water-filling) {lean="none: Mathlib has no result on this allocation problem, and the proof needs a long argument with the multiplier"}
 There is exactly one number $\nu$ with $\sum_i \max(\nu - \alpha_i, 0) = P$, and the only minimizer is
 $$ p_i = \max(\nu - \alpha_i, 0) \qquad (i = 1, \dots, n) . $$ {#eq:kkt-water-filling}
 :::
@@ -116,7 +116,7 @@ The picture gives the method its name, **water-filling**. Draw channel $i$ as a 
 Water-filling for the floors $\alpha = (1, 2, 4)$ and the total power $3$. The water, tinted, settles at the level $\nu = 3$, with the depths $2$ and $1$ over the first two floors. The third floor lies above the level and gets no power.
 :::
 
-::: algorithm alg:kkt-water-filling (Water-filling by bisection)
+::: algorithm alg:kkt-water-filling (Water-filling by bisection) {lean="none: the routine uses bisection on floating point numbers with a tolerance, and Mathlib has no specification for its output"}
 1. $\ell \leftarrow \min_i \alpha_i$, $u \leftarrow \max_i \alpha_i + P$
 2. while $u - \ell >$ tolerance:
 3. | $m \leftarrow (\ell + u)/2$; if $\sum_i \max(m - \alpha_i, 0) < P$: $\ell \leftarrow m$, else $u \leftarrow m$

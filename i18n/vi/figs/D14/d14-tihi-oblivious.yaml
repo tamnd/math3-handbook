@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-tihi-oblivious.py in Vietnamese.
+'steps': 'số bước'
+'the machine': 'máy ban đầu'
+'the simulation': 'phép mô phỏng'
+alt:
+  d14-tihi-oblivious: "Hai đồ thị cho vị trí của một đầu đọc theo thời gian, trên đó đánh dấu các ô -9, 0 và 9. Hình bên trái có hai đường đi trong chín bước, bắt đầu ở ô 0. Đường nét liền đi lên tới ô 2, trở về 0, rồi hai lần đi lên tới ô 1 và trở về. Đường nét đứt đi xuống tới ô -3, trở về 0, rồi một lần đi xuống tới ô -1 và trở về. Hình bên phải có một đường gấp khúc đều đặn trong 657 bước, đi mười tám lần từ ô -9 tới ô 9 và trở về."

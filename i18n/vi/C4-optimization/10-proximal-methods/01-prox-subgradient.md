@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp dưới gradient"
 source: content/C4-optimization/10-proximal-methods/01-prox-subgradient.md
-source_hash: "c3ee8827"
+source_hash: "21ff13ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ lồi, hữu hạn khắp nơi, và c
 $$ x_k = x_{k-1} - \alpha_k g_{k-1} . $$ {#eq:prox-subgradient-step}
 N. Shor đề xuất nó vào những năm 1960 cho các bài toán lập kế hoạch lớn [@shor1985].
 
-::: algorithm alg:prox-subgradient (Phương pháp dưới gradient)
+::: algorithm alg:prox-subgradient (Phương pháp dưới gradient) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và một quy tắc trả về một dưới gradient tại mỗi điểm, một điểm xuất phát $x_0$, các hằng số $R$ và $G$, và một số bước $n$.
 1. đặt $x = x_0$ và $f_{\mathrm{best}} = f(x_0)$
 2. với $k = 1, 2, \dots, n$:
@@ -34,7 +34,7 @@ Khi $\alpha_k$ đủ nhỏ, số hạng ở giữa thắng, và bước này ti�
 
 ## Tốc độ
 
-::: theorem thm:prox-subgradient-rate (Tốc độ của phương pháp dưới gradient)
+::: theorem thm:prox-subgradient-rate (Tốc độ của phương pháp dưới gradient) {lean="none: Mathlib không có tốc độ hội tụ cho phương pháp dưới gradient"}
 Cho $f$ lồi trên $\mathbb{R}^n$ với một điểm cực tiểu $x^*$, cho $\lVert x_0 - x^* \rVert \le R$, và cho $\lVert g_{k-1} \rVert \le G$ với mỗi dưới gradient mà phương pháp dùng. Khi đó với mỗi $k \ge 1$
 $$ \min_{0 \le j \le k} f(x_j) - f^* \le \frac{R^2 + G^2 \sum_{j=1}^k \alpha_j^2}{2 \sum_{j=1}^k \alpha_j} . $$ {#eq:prox-subgradient-rate}
 Với bước cố định $\alpha_j = R/(G \sqrt{k})$ cho $j = 1, \dots, k$, cận là $RG/\sqrt{k}$. Với $\alpha_j = R/(G \sqrt{j})$, nó không quá $RG (2 + \ln k)/(2 \sqrt{k})$.

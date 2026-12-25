@@ -1,0 +1,12 @@
+key: shoreytijdeman1976
+type: article
+authors: [T. N. Shorey, Robert Tijdeman]
+title: On the greatest prime factors of polynomials at integer points
+journal: Compositio Mathematica
+volume: 33
+number: 2
+year: 1976
+pages: 187-195
+url: http://www.numdam.org/item/CM_1976__33_2_187_0/
+open: true
+note: For an integer polynomial with two distinct zeros the largest prime factor of the value at n is at least a constant times the iterated logarithm of n.

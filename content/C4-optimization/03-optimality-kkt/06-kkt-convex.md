@@ -28,7 +28,7 @@ A convex program satisfies **Slater's condition** if it has a **Slater point**: 
 
 Slater's condition is a property of the problem as a whole, and it is easy to check: one point is enough. For the opening problem, $(0, 0)$ is a Slater point. For the portfolio problem @eq:kkt-markowitz with the inequalities $-w_i \le 0$, a Slater point is a portfolio with all $w_i > 0$ and the mean return $r$. There is one when $r$ lies strictly between the smallest and the largest $\mu_i$.
 
-::: theorem thm:kkt-convex-slater (KKT theorem for convex programs)
+::: theorem thm:kkt-convex-slater (KKT theorem for convex programs) {lean="none: Mathlib has no strong duality theorem for convex programs"}
 Let $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ be convex, with no equality constraints, let Slater's condition hold, and let $p^*$ be finite. Then there is a $\lambda^* \ge 0$ with
 $$ \inf_{x \in \mathbb{R}^n} \Big( f(x) + \sum_{i=1}^m \lambda^*_i g_i(x) \Big) = p^* . $$ {#eq:kkt-slater-value}
 If $x^*$ is a minimizer, then $\lambda^*_i g_i(x^*) = 0$ for all $i$ and $x^*$ minimizes $\mathcal{L}(\cdot, \lambda^*)$. If moreover $f$ and the $g_i$ are differentiable, then $x^*$ is a KKT point with the multipliers $\lambda^*$.

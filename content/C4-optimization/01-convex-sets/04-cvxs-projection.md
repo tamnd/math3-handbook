@@ -63,7 +63,7 @@ $$ \Big\langle \frac{d}{\lVert d \rVert}, z - x \Big\rangle = \Big\langle \frac{
 
 The first two cases are a few lines of code. The functions `ProjectBox` and `ProjectBall` of the package `convex` do them, and the test `TestNonexpansive` checks @prop:cvxs-nonexpansive on 500 random pairs of points for the ball, a box and the simplex below.
 
-::: algorithm alg:cvxs-project-box-ball (The projections onto a box and onto a ball)
+::: algorithm alg:cvxs-project-box-ball (The projections onto a box and onto a ball) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 1. box: for $i = 1, \dots, n$: $x_i \leftarrow \min(\max(y_i, l_i), u_i)$
 2. ball: $d \leftarrow y - c$
 3. if $\lVert d \rVert \le r$: return $y$, else return $c + r d / \lVert d \rVert$
@@ -80,7 +80,7 @@ for i, v := range y {
 
 The standard simplex $\Delta_n$ of @eq:cvxs-simplex has no formula of this kind, but its projection is almost as cheap. It shifts all coordinates down by one number $\tau$ and cuts the negative ones off.
 
-::: proposition prop:cvxs-simplex-projection (The projection onto the simplex)
+::: proposition prop:cvxs-simplex-projection (The projection onto the simplex) {lean="none: the formula for the projection on the simplex needs a long sorting argument that Mathlib does not have"}
 Let $y \in \mathbb{R}^n$. There is exactly one number $\tau$ with $\sum_{i=1}^n \max(y_i - \tau, 0) = 1$, and
 $$ P_{\Delta_n}(y)_i = \max(y_i - \tau, 0) \qquad (i = 1, \dots, n) . $$ {#eq:cvxs-simplex-projection}
 Let $u_1 \ge u_2 \ge \dots \ge u_n$ be the coordinates of $y$ in decreasing order and $S_k = u_1 + \dots + u_k$. The numbers $k$ with $u_k > (S_k - 1)/k$ are $1, 2, \dots, k^*$ for some $k^* \ge 1$, and $\tau = (S_{k^*} - 1)/k^*$.
@@ -98,7 +98,7 @@ so $h$ is nonincreasing, and the $k$ with $h(k) > 0$ are $1, \dots, k^*$. Let $\
 
 For $y = (1, 1, 1)$, $k^* = 3$, $\tau = \frac23$ and $P(y) = (\frac13, \frac13, \frac13)$. For $y = (0.5, 1.5, -1)$, $k^* = 1$, $\tau = \frac12$ and $P(y) = (0, 1, 0)$. The rule appeared in a paper of M. Held, P. Wolfe and H. Crowder on subgradient methods [@held1974].
 
-::: algorithm alg:cvxs-project-simplex (The projection onto the standard simplex by sorting)
+::: algorithm alg:cvxs-project-simplex (The projection onto the standard simplex by sorting) {lean="none: the routine works with floating point numbers and sorts them, and Mathlib has no specification for its output"}
 1. sort the coordinates of $y$ into $u_1 \ge \dots \ge u_n$; $S \leftarrow 0$
 2. for $k = 1, \dots, n$:
 3. | $S \leftarrow S + u_k$, $t \leftarrow (S - 1)/k$

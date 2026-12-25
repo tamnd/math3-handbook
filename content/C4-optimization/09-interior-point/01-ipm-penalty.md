@@ -10,7 +10,7 @@ $$ P_\rho(x) = f(x) + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-penalty}
 The **quadratic penalty method** minimizes $P_\rho$ for an increasing sequence of values of $\rho$, each time from the last minimizer. An inequality $g_i(x) \le 0$ adds the term $\frac{\rho}{2} \max(0, g_i(x))^2$.
 :::
 
-::: algorithm alg:ipm-penalty (Quadratic penalty method)
+::: algorithm alg:ipm-penalty (Quadratic penalty method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and $h$ with their derivatives, a start $x_0$, a first penalty $\rho_0 > 0$, a factor $\kappa > 1$ and a count $N$ of rounds.
 1. set $x = x_0$ and $\rho = \rho_0$
 2. for $k = 0, 1, \dots, N - 1$:
@@ -28,7 +28,7 @@ The level curves $P_\rho = \min P_\rho + d$ for $d = 0.02$, $0.08$ and $0.2$ of 
 
 ## Convergence
 
-::: theorem thm:ipm-penalty-convergence (Convergence of the penalty method)
+::: theorem thm:ipm-penalty-convergence (Convergence of the penalty method) {lean="none: Mathlib has no convergence results for penalty methods, and the proof of all three parts is long"}
 Let $f$ and $h$ be continuous, and let $x^*$ be a global minimizer of $f$ on the set $\{ h = 0 \}$. Let $0 < \rho_0 < \rho_1 < \dots$ with $\rho_k \to \infty$, and let $x_k$ be a global minimizer of $P_{\rho_k}$.
 1. The values $P_{\rho_k}(x_k)$ and $f(x_k)$ increase with $k$, they are at most $f(x^*)$, and $\lVert h(x_k) \rVert$ decreases.
 2. Every limit point of $(x_k)$ is a global minimizer of $f$ on $\{ h = 0 \}$.
@@ -42,7 +42,7 @@ The plan of the proof has three steps, and @exr:ipm-penalty-convergence-proof as
 
 In practice $x_k$ is a stationary point, not a global minimizer. The estimate of step 4 of @alg:ipm-penalty then gives the multipliers.
 
-::: proposition prop:ipm-penalty-multiplier (The penalty estimates the multipliers)
+::: proposition prop:ipm-penalty-multiplier (The penalty estimates the multipliers) {lean="none: the limit of the multipliers needs a long argument with the rank of the Jacobian matrix"}
 Let $f$ and $h$ be of class $C^1$, with the Jacobian matrix $J(x)$ of $h$. Let $\rho_k \to \infty$, $\nabla P_{\rho_k}(x_k) = 0$ and $x_k \to \bar x$, where $J(\bar x)$ has rank $p$. Then $\nu_k = \rho_k h(x_k)$ converges to a vector $\nu^*$, and
 $$ h(\bar x) = 0 , \qquad \nabla f(\bar x) + J(\bar x)^{\mathsf T} \nu^* = 0 . $$
 :::
@@ -55,7 +55,7 @@ The limit of the gradient equation is $\nabla f(\bar x) + J(\bar x)^{\mathsf T} 
 
 So $\bar x$ satisfies the conditions @eq:kkt-conditions with the multiplier $\nu^*$, and $h(x_k)$ is about $\nu^* / \rho_k$. To meet the constraint to the tolerance $\varepsilon$, the method needs $\rho$ of the order $\lVert \nu^* \rVert / \varepsilon$. A large $\rho$ has a cost.
 
-::: proposition prop:ipm-penalty-conditioning (Large penalties give bad conditioning)
+::: proposition prop:ipm-penalty-conditioning (Large penalties give bad conditioning) {lean="none: the eigenvalue bounds need spectral theory of symmetric matrices in a form that is long to use"}
 Let $H$ be a symmetric $n \times n$ matrix, let $J$ be a $p \times n$ matrix of rank $p < n$ with the smallest singular value $s_p > 0$, and let $\rho > 0$. Let $\lambda_1 \ge \dots \ge \lambda_n$ be the eigenvalues of $H + \rho J^{\mathsf T} J$. Then $\lambda_p \ge \rho s_p^2 - \lVert H \rVert$, and $\lambda_{p+1}, \dots, \lambda_n$ lie in $[-\lVert H \rVert, \lVert H \rVert]$.
 :::
 

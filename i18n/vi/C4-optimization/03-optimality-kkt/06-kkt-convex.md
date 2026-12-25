@@ -1,7 +1,7 @@
 ---
 title: "Quy hoạch lồi và điều kiện Slater"
 source: content/C4-optimization/03-optimality-kkt/06-kkt-convex.md
-source_hash: "2caa9719"
+source_hash: "89fa5079"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một quy hoạch lồi thỏa mãn **điều kiện Slater** nếu nó có mộ
 
 Điều kiện Slater là một tính chất của bài toán như một tổng thể, và nó dễ kiểm tra: một điểm là đủ. Với bài toán mở đầu, $(0, 0)$ là một điểm Slater. Với bài toán danh mục đầu tư @eq:kkt-markowitz với các bất đẳng thức $-w_i \le 0$, một điểm Slater là một danh mục với mọi $w_i > 0$ và lợi suất kỳ vọng $r$. Có một điểm như vậy khi $r$ nằm thực sự giữa giá trị nhỏ nhất và giá trị lớn nhất của các $\mu_i$.
 
-::: theorem thm:kkt-convex-slater (Định lý KKT cho quy hoạch lồi)
+::: theorem thm:kkt-convex-slater (Định lý KKT cho quy hoạch lồi) {lean="none: Mathlib không có định lý đối ngẫu mạnh cho bài toán quy hoạch lồi"}
 Cho $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ lồi, không có ràng buộc đẳng thức, cho điều kiện Slater đúng, và cho $p^*$ hữu hạn. Khi đó có $\lambda^* \ge 0$ với
 $$ \inf_{x \in \mathbb{R}^n} \Big( f(x) + \sum_{i=1}^m \lambda^*_i g_i(x) \Big) = p^* . $$ {#eq:kkt-slater-value}
 Nếu $x^*$ là một điểm cực tiểu, thì $\lambda^*_i g_i(x^*) = 0$ với mọi $i$ và $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*)$. Nếu thêm nữa $f$ và các $g_i$ khả vi, thì $x^*$ là một điểm KKT với các nhân tử $\lambda^*$.
