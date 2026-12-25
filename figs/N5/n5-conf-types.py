@@ -51,9 +51,9 @@ for z0 in STARTS_B:
     ORBITS_B.append(orbit)
 assert [round(abs(c), 3) for c in CENTRES_B] == [0.078, 0.078, 0.521, 0.521]
 
-ALT = ("Left: three circles, two around the point 1 and one around -1, each carrying twelve equally spaced orbit "
-       "points of an elliptic map. Right: four circles through -1 and 1, each carrying orbit points that start near "
-       "-1 and crowd together near 1.")
+ALT = ("Left: three circles, two around the point 1 and one around -1, each carrying twelve orbit points of an "
+       "elliptic map. Right: four circles through -1 and 1, each carrying orbit points that start near -1 and crowd "
+       "together near 1.")
 
 
 @figure("n5-conf-types", size=(FULL, 1.9), panels=2, share=False, aspect="equal", alt=ALT)

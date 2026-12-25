@@ -1,7 +1,7 @@
 ---
 title: "Định lý Darboux"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "8a8402e9"
+source_hash: "e612aadd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \omega_z(e_i, e_j) = 0 , \qquad \omega_z(f_i, f_j) = 0 , \qquad \omega_z(e_i,
 Cho $f$ là một hàm trơn không có không điểm trên một tập mở $U \subseteq \mathbb{R}^2$, và cho $\sigma = f\,dx \wedge dy$. Cho hình chữ nhật mở $R = (x_0 - a, x_0 + a) \times (y_0 - b, y_0 + b)$ nằm trong $U$. Khi đó
 $$ X = x , \qquad Y(x, y) = \int_{y_0}^yf(x, s)\,ds $$ {#eq:cano-darboux-planar}
 là các tọa độ chính tắc trên $R$: ánh xạ $(X, Y)$ là một vi phôi từ $R$ lên một tập mở, và $dX \wedge dY = \sigma$.
+:::
+
+::: lean prop:cano-darboux-planar
 :::
 
 Bạn chứng minh điều này trong @exr:cano-darboux-planar. Tích phân ở lại trong $R$, và đó là lý do ta lấy một hình chữ nhật. Trong một $U$ tổng quát, đoạn thẳng đứng từ $(x, y_0)$ đến $(x, y)$ có thể ra khỏi $U$.

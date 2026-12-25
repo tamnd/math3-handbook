@@ -1,7 +1,7 @@
 ---
 title: Mở rộng môđun
 source: content/A6-modules/02-exact-sequences/05-exsq-extensions.md
-source_hash: "696f74ac"
+source_hash: "57b5baae"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho hai môđun $A$ và $C$, ta tìm mọi môđun $E$ chứa một bản sao c�
 Cho $A$ và $C$ là các $R$-môđun trái. Một **mở rộng môđun** của $C$ bởi $A$ là một dãy khớp ngắn $0 \to A \xrightarrow{f} E \xrightarrow{g} C \to 0$. Hai mở rộng $E$ và $E'$ của $C$ bởi $A$ là *tương đương* nếu có một đồng cấu $\varphi: E \to E'$ với $\varphi f = f'$ và $g' \varphi = g$, tức là biểu đồ
 $$ \begin{array}{ccccccccc} 0 & \to & A & \xrightarrow{f} & E & \xrightarrow{g} & C & \to & 0 \\ & & \| & & \downarrow{\scriptstyle \varphi} & & \| & & \\ 0 & \to & A & \xrightarrow{f'} & E' & \xrightarrow{g'} & C & \to & 0 \end{array} $$ {#eq:exsq-equivalence}
 giao hoán.
+:::
+
+::: lean def:exsq-module-extension
 :::
 
 Theo bổ đề năm ngắn (@prop:exsq-short-five), ánh xạ $\varphi$ là một đẳng cấu, và nghịch đảo của nó cũng là một ánh xạ như vậy. Vậy sự tương đương này là một quan hệ tương đương: nó phản xạ với $\varphi = \mathrm{id}$, đối xứng với $\varphi^{-1}$, và bắc cầu nhờ phép hợp thành. *Mở rộng chẻ ra* là $0 \to A \to A \oplus C \to C \to 0$, và theo @thm:modh-split, một mở rộng tương đương với nó khi và chỉ khi mở rộng đó chẻ ra.

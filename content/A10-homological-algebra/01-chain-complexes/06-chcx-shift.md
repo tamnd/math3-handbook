@@ -10,6 +10,9 @@ $$ C[n]^i = C^{i+n}, \qquad d_{C[n]} = (-1)^n d_C . $$ {#eq:chcx-shift}
 For a morphism $f\colon A \to B$ the morphism $f[n]\colon A[n] \to B[n]$ is $f^{i+n}$ in degree $i$, without a sign.
 :::
 
+::: lean def:chcx-shift
+:::
+
 So $C[1]$ is $C$ moved one place to the left, with the opposite differential, as in @fig:chcx-shift. An object $M$ in degree $0$ becomes $M[n]$, with $M$ in degree $-n$. The sign does not change kernels and images, so
 $$ H^i(C[n]) = H^{i+n}(C), \qquad H^i(f[n]) = H^{i+n}(f) . $$
 The shift is an automorphism of $\mathsf{Ch}(\mathcal{A})$ with $C[n][m] = C[n+m]$. If $f - g = ds + sd$, then $f[n] - g[n]$ is $d_{B[n]}s' + s'd_{A[n]}$ with $s' = (-1)^n s$. So the shift is also an automorphism of $\mathsf{K}(\mathcal{A})$.

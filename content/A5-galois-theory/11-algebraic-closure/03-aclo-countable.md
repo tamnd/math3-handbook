@@ -10,6 +10,9 @@ Is every complex number algebraic? Cantor answered in 1874 by counting: the alge
 A complex number is a **transcendental number** when it is not algebraic over $\mathbb{Q}$, that is, when it is a root of no nonzero polynomial with rational coefficients.
 :::
 
+::: lean def:aclo-transcendental
+:::
+
 This is the case $K = \mathbb{Q}$, $L = \mathbb{C}$ of a [[transcendental-element|transcendental element]] (@def:fext-algebraic).
 
 ::: proposition prop:aclo-countable (The algebraic numbers are countable)
@@ -20,6 +23,9 @@ The field $\overline{\mathbb{Q}}$ is countable. So the set of real transcendenta
 Clearing denominators, every algebraic number is a root of a nonzero polynomial with integer coefficients. The set $\mathbb{Z}[x]$ is countable (@ex:card-polynomials). A nonzero polynomial of degree $n$ has at most $n$ roots in $\mathbb{C}$. So $\overline{\mathbb{Q}}$ is a union of countably many finite sets, and it is countable by @prop:card-countable-union.
 
 The set $\mathbb{R}$ is uncountable (@ex:card-reals-uncountable), and it is the union of $\mathbb{R} \cap \overline{\mathbb{Q}}$ and the real transcendental numbers. If both were countable, then $\mathbb{R}$ would be countable. So the real transcendental numbers form an uncountable set.
+:::
+
+::: lean prop:aclo-countable
 :::
 
 The proof names no transcendental number, but it can be made into a construction. The height of an integer polynomial is the largest absolute value of a coefficient. List the real algebraic numbers by the heights of their polynomials and build a real number that differs from the $k$-th number in the $k$-th decimal digit, as in Cantor's diagonal argument (@thm:cantor-diagonal). The following algorithm makes the list.
@@ -120,6 +126,9 @@ $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq
 So $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
+::: lean thm:aclo-liouville
+:::
+
 For $\alpha = \sqrt 2$ the proof gives $c = 1/(2\sqrt 2 + 2) \approx 0.207$, while @ex:aclo-sqrt2 gives $0.261$. What matters is the exponent $d$, not the constant.
 
 ## Liouville numbers
@@ -127,6 +136,9 @@ For $\alpha = \sqrt 2$ the proof gives $c = 1/(2\sqrt 2 + 2) \approx 0.207$, whi
 ::: definition def:aclo-liouville (Liouville number)
 A real number $x$ is a **Liouville number** when for every $n \geq 1$ there are integers $p$ and $q \geq 2$ with
 $$ 0 < \Big|x - \frac pq\Big| < \frac{1}{q^n} . $$
+:::
+
+::: lean def:aclo-liouville
 :::
 
 ::: corollary cor:aclo-liouville-transcendental (Liouville numbers are transcendental)
@@ -137,6 +149,9 @@ Every Liouville number is transcendental.
 Suppose that $x$ is a Liouville number and algebraic of degree $d$. Let $c$ be the constant of @thm:aclo-liouville, and choose $n > d$ with $2^{n-d} > 1/c$. Take $p$ and $q \geq 2$ with $0 < |x - p/q| < 1/q^n$. Then $p/q \neq x$, and
 $$ \frac{c}{q^d} \leq \Big|x - \frac pq\Big| < \frac{1}{q^n} = \frac{1}{q^d\,q^{n-d}} \leq \frac{1}{q^d\,2^{n-d}} < \frac{c}{q^d} . $$
 This is a contradiction.
+:::
+
+::: lean cor:aclo-liouville-transcendental
 :::
 
 ::: example ex:aclo-liouville-constant (Liouville's number)

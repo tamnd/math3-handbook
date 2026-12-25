@@ -20,6 +20,9 @@ $k((t))$ is a complete field with a discrete valuation. Its ring of integers is 
 *The completion.* A polynomial $g \neq 0$ in $k[t]$ has the same order at 0 as a polynomial and as a series. So the inclusion $k[t] \to k((t))$ extends to an embedding of $k(t)$ that keeps the absolute value of the place $t$. The sums $\sum_{m \leq i \leq n} a_it^i$ are in $k(t)$ and converge to $\sum_{i \geq m} a_it^i$. So $k(t)$ is dense, and @cor:lcmp-recognize gives the claim.
 :::
 
+::: lean prop:lcmp-laurent-field
+:::
+
 Here $S = k$ is a set of representatives that is a field. The expansion of @thm:lcmp-expansion in $\pi = t$ is the series itself, and digits are added and multiplied without carries.
 
 ## The other places

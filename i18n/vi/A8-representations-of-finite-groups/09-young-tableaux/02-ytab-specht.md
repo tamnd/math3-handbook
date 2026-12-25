@@ -1,7 +1,7 @@
 ---
 title: "Polytabloid và môđun Specht"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/02-ytab-specht.md
-source_hash: "cd33599e"
+source_hash: "361b5cf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ một phần tử của đại số nhóm $\mathbb{C}[S_n]$. Nó tác động l�
 Cho $t$ là một bảng Young có hình dạng $\lambda$. Ta gọi **polytabloid** của $t$ là vectơ
 $$ e_t = \kappa_t\{t\} = \sum_{q \in C_t} \varepsilon(q)\, \{qt\} $$
 của $M^\lambda$.
+:::
+
+::: lean def:ytab-polytabloid
 :::
 
 Các tabloid $\{qt\}$ trong tổng này đôi một khác nhau. Thật vậy, $\{qt\} = \{q't\}$ nghĩa là $q^{-1}q' \in R_t$, và $q^{-1}q' \in C_t$, nên $q = q'$ vì $R_t \cap C_t = 1$. Vậy $e_t \ne 0$, và hệ số của $\{t\}$ trong $e_t$ bằng $1$. @fig:ytab-polytabloid vẽ trường hợp $t = 12|3$. Các cột của nó là $\{1, 3\}$ và $\{2\}$, nên $C_t = \{1, (1\ 3)\}$ và
@@ -44,6 +47,9 @@ Cho $t$ là một bảng Young và $\sigma \in S_n$.
 
 ::: definition def:ytab-specht (Môđun Specht)
 Ta gọi **môđun Specht** $S^\lambda$ là không gian con của $M^\lambda$ sinh bởi các polytabloid $e_t$ của mọi bảng Young $t$ có hình dạng $\lambda$.
+:::
+
+::: lean def:ytab-specht
 :::
 
 Theo phần 1 của @lem:ytab-polytabloid-action, $S^\lambda$ là một môđun con của $M^\lambda$. Vì $S_n$ tác động bắc cầu lên các bảng có hình dạng $\lambda$, một polytabloid bất kỳ cũng sinh ra nó: $S^\lambda$ được sinh bởi các $\sigma e_t = e_{\sigma t}$ với một $t$ cố định. Vậy $S^\lambda$ là một môđun cyclic. Mỗi $e_t$ có tọa độ nguyên trong cơ sở các tabloid.

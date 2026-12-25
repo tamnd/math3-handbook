@@ -10,6 +10,9 @@ A representation $\rho$ has a kernel $\ker\rho$, a normal subgroup of $G$. The c
 The **kernel of a character** $\chi$ of $G$ is $\ker\chi = \{g \in G : \chi(g) = \chi(1)\}$. A character is faithful if its kernel is $\{1\}$.
 :::
 
+::: lean def:ctab-kernel
+:::
+
 ::: proposition prop:ctab-kernel (The kernel is read from the row)
 Let $\chi$ be the character of a representation $\rho$.
 
@@ -22,6 +25,9 @@ Let $\chi$ be the character of a representation $\rho$.
 2. By Maschke's theorem $\rho$ is equivalent to a direct sum of $a_i$ copies of a representation $\rho_i$ with the character $\chi_i$, for each $i$. A block diagonal matrix is $I$ exactly when each block is $I$. So $\ker\rho = \bigcap_i \ker\rho_i$, and part 1 turns this into the claim.
 :::
 
+::: lean prop:ctab-kernel
+:::
+
 The row of $\chi$ in the table shows the classes where $\chi$ takes the value $\chi(1)$. Their union is $\ker\chi$, and the sum of their sizes is $|\ker\chi|$. For $S_4$, the row $\chi_2 = 2, 0, 2, -1, 0$ takes the value $2$ at the classes of $1$ and of $(1\ 2)(3\ 4)$. So $\ker\chi_2$ has $1 + 3 = 4$ elements. It is the Klein group $V_4$.
 
 ## Lifted characters
@@ -30,6 +36,9 @@ Let $N$ be a normal subgroup of $G$, and let $\pi: G \to G/N$ be the quotient ma
 
 ::: definition def:ctab-lift (Lift of a character)
 The **lift of a character** $\psi$ of $G/N$ to $G$ is the character $\tilde{\chi} = \psi \circ \pi$, with $\tilde{\chi}(g) = \psi(gN)$.
+:::
+
+::: lean def:ctab-lift
 :::
 
 ::: proposition prop:ctab-lift (Lifting is a bijection) {lean="none: the proof needs that a representation of G/N is irreducible exactly when its lift to G is, which is left to a later pass"}

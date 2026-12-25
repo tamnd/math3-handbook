@@ -24,6 +24,9 @@ On an infinite set, the sets with a finite complement form a filter. By the ultr
 5. | record $\mathcal{F}$
 :::
 
+::: lean alg:mnd-ultrafilter
+:::
+
 There are $2^{2^n}$ families and each test costs $O(4^n)$ steps, so the program stops at $n = 4$. It finds exactly $n$ ultrafilters, all principal. Here is the test of one family, with the subsets as bit masks.
 
 ```go file=examples/F6/monad/monad.go region=ultrafilter

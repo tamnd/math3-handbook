@@ -28,6 +28,9 @@ For $n = 1$ and $|P|^2 + |Q|^2 = 1$, these are the matrices of $SU(2)$. The unit
 The **compact symplectic group** is $Sp(n) = \{ A \in M(n, \mathbb{H}) : A^*A = I \}$, the group of the matrices that preserve the form $v^*w$ on $\mathbb{H}^n$.
 :::
 
+::: lean def:gliea-sp
+:::
+
 So $Sp(1) = SU(2)$. The groups $Sp(2n, \mathbb{R})$ and $Sp(2n, \mathbb{C})$ consist of the real and the complex $2n \times 2n$ matrices with $A^{\mathsf{T}} J_n A = J_n$, where $J_n$ has the blocks $0, I$ in the first row and $-I, 0$ in the second.
 
 ::: pitfall pit:gliea-symplectic-names

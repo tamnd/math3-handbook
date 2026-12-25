@@ -1,7 +1,7 @@
 ---
 title: Phức và đồng điều
 source: content/A6-modules/02-exact-sequences/07-exsq-homology.md
-source_hash: "3f8c235b"
+source_hash: "0571d557"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \cdots \to C_{k+1} \xrightarrow{d_{k+1}} C_k \xrightarrow{d_k} C_{k-1} \to \c
 với $d_k d_{k+1} = 0$ với mọi $k$. Các ánh xạ $d_k$ là các *ánh xạ biên*. Vì $\operatorname{im} d_{k+1} \subseteq \ker d_k$, ta có thể lập thương
 $$ H_k(C) = \ker d_k / \operatorname{im} d_{k+1}, $$ {#eq:exsq-homology}
 gọi là **đồng điều của phức** $C$ ở bậc $k$. Một *ánh xạ xích* $f: A \to B$ giữa các phức là một họ các đồng cấu $f_k: A_k \to B_k$ với $d_k f_k = f_{k-1} d_k$ với mọi $k$.
+:::
+
+::: lean def:exsq-chain-complex
 :::
 
 Một phức là khớp tại $C_k$ khi và chỉ khi $H_k(C) = 0$. Một ánh xạ xích biến $\ker d_k$ vào $\ker d_k$ và $\operatorname{im} d_{k+1}$ vào $\operatorname{im} d_{k+1}$, nên nó cảm sinh một đồng cấu $H_k(f): H_k(A) \to H_k(B)$, với $H_k(f)[x] = [f_k(x)]$. Trong phần lớn các phức dưới đây, $C_k = 0$ với $k < 0$ và với $k$ lớn.
@@ -114,6 +117,9 @@ và các ánh xạ dọc $\bar d_k$. Các hình vuông giao hoán vì $f$ và $g
 Theo @thm:exsq-snake, dãy
 $$ H_k(A) \to H_k(B) \to H_k(C) \xrightarrow{\delta} H_{k-1}(A) \to H_{k-1}(B) \to H_{k-1}(C) $$
 là khớp. Các ánh xạ giữa các hạt nhân và giữa các đối hạt nhân là các ánh xạ cảm sinh bởi $f$ và $g$. Các dãy ứng với $k$ và $k + 1$ chồng lên nhau ở ba số hạng, và gộp lại, chúng cho tính khớp tại mọi vị trí của @eq:exsq-long-exact.
+:::
+
+::: lean thm:exsq-long-exact
 :::
 
 Bốn bước của @sec:exsq-snake cho ta trực tiếp $\delta$. Với một lớp $[z] \in H_k(C)$, nâng $z$ lên $y \in B_k$, áp dụng $d$, rồi tìm $x \in A_{k-1}$ với $f(x) = d y$; khi đó $\delta[z] = [x]$. Dãy khớp dài là công cụ chính của đồng điều. @exr:exsq-mod-two dùng nó để tính đồng điều modulo $2$, và A10 chứng minh các phiên bản của nó cho Ext và Tor.

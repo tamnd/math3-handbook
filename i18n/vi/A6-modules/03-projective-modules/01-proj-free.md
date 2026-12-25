@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại môđun tự do
 source: content/A6-modules/03-projective-modules/01-proj-free.md
-source_hash: "3797ee05"
+source_hash: "4a7fb475"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $F$ là một $R$-môđun trái tự do, $p: M \to N$ là một đồng cấ
 
 ::: proof
 Cho $(b_j)$ là một cơ sở của $F$. Vì $p$ là toàn ánh, với mỗi $j$ ta chọn $m_j \in M$ với $p(m_j) = f(b_j)$. Cho $g: F \to M$ là đồng cấu với $g(b_j) = m_j$. Khi đó $pg$ và $f$ trùng nhau trên cơ sở, nên $pg = f$ theo tính duy nhất trong @thm:modh-free-universal.
+:::
+
+::: lean lem:proj-free-lift
 :::
 
 Ánh xạ nâng $g$ không duy nhất: phần tử nào của lớp kề $m_j + \ker p$ cũng dùng được. @fig:proj-lifting cho thấy một trường hợp.

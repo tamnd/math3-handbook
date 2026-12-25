@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/11-frobenius/exercises.md
-source_hash: "7f9f68a4"
+source_hash: "1d469a5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,4 +110,7 @@ example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {U V W : E → E}
       lieBracket ℝ (lieBracket ℝ U V) W x + lieBracket ℝ V (lieBracket ℝ U W) x := by
   sorry
 ```
+:::
+
+::: lean exr:frb-lean
 :::

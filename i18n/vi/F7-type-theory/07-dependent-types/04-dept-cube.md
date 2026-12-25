@@ -1,7 +1,7 @@
 ---
 title: "Khối lập phương λ"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "202ffb9b"
+source_hash: "b79cc738"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Ngược lại, giả sử $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. B
 3. Nếu $t = \Pi x{:}A.B$, suy ra loại $s_1$ của $A$ và, sau khi thêm $x : A$, loại $s_2$ của $B$, mỗi loại sai khác phép chuẩn hóa. Trả về $s_3$ nếu $(s_1, s_2, s_3) \in \mathcal{R}$, hoặc thất bại với “no rule”.
 4. Nếu $t = \lambda x{:}A.b$, thêm $x : A$, suy ra kiểu $B$ của $b$, kiểm tra bằng bước 3 rằng $\Pi x{:}A.B$ có một loại, và trả về $\Pi x{:}A.B$.
 5. Nếu $t = f\,a$, chuẩn hóa kiểu của $f$ thành $\Pi x{:}A.B$, suy ra kiểu $A'$ của $a$, so sánh các dạng chuẩn tắc của $A$ và $A'$, và trả về $B[x := a]$.
+:::
+
+::: lean alg:dept-pts
 :::
 
 Các bước đi theo bổ đề sinh, và phép chuẩn hóa dùng phương pháp của @sec:dept-checking. Bước 3 trong `pts.go` như sau:

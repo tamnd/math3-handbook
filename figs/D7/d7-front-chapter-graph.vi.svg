@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="162.51pt" viewBox="0 0 377.47 162.51">
 <!-- figure d7-front-chapter-graph from figs/D7/d7-front-chapter-graph.py, function chapter_graph; fig:d7-chapter-graph -->
-<metadata id="m3-figure">{"name": "d7-front-chapter-graph", "source": "figs/D7/d7-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:d7-chapter-graph"], "sha256": "85a49eabc206758eb865d8d6806876bd23e0563eb1b784eba42fc25d97134716", "alt": "Twelve small boxes, one for each chapter of the book, with its number and a short title, in four labeled frames for the four parts. The box of Chapter 12, which has the milestone, is shaded. Part I is the top row, with 1, 2 and 3 from left to right and an arrow from each to the next. Part II is below it on the left, with an arrow from 4 right to 5. Part IV is the third row, on the right, with 11, 12 and 10 from left to right and no arrow between them. Part III is the bottom row, with 8, 6, 7 and 9 from left to right. Arrows go from 6 left to 8 and right to 7, and from 7 right to 9. Between the parts, arrows go from 2 down to 5, from 5 down to 11 and from 3 down to 12. An arrow leaves 2 at the top, passes above 3 and goes down to 10."}</metadata>
+<metadata id="m3-figure">{"name": "d7-front-chapter-graph", "source": "figs/D7/d7-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:d7-chapter-graph"], "sha256": "651292f7e933bc65a950669ecf6ad48fc4c6f8cd683a2c565c353d576d99766f", "alt": "Mười hai hộp nhỏ, mỗi hộp là một chương của cuốn sách với số và tên ngắn của chương, trong bốn khung có nhãn cho bốn phần. Hộp của Chương 12, chương chứa cột mốc, được tô nền. Phần I là hàng trên cùng, có 1, 2 và 3 từ trái sang phải. Phần II ở dưới nó, bên trái, có 4 và 5. Phần IV là hàng thứ ba, bên phải, có 11, 12 và 10 từ trái sang phải. Phần III là hàng dưới cùng, có 8, 6, 7 và 9 từ trái sang phải. Ba mũi tên đi tới 5: từ 4 ở bên trái nó, từ 2 ở trên nó, và từ 1, mũi tên này chạy sang phải rồi đi xuống. Hai mũi tên rời 5: một đi xuống 11, một chạy sang phải rồi đi xuống 12. Các mũi tên đi từ 6 sang trái tới 8 và sang phải tới 7. Hai mũi tên đi tới 10: một rời 2 ở phía trên, đi qua phía trên 3 rồi đi xuống, và một rời 6 ở phía trên, chạy sang phải rồi đi lên. Hộp 3 và hộp 9 không có mũi tên."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -271,26 +271,24 @@
 <g clip-path="url(#clip-10)">
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 369.39 -153.3 L 369.98 -153.21 L 370.58 -152.99 L 371.06 -152.59 L 371.43 -152.11 L 371.68 -151.54 L 371.74 -150.92 L 371.74 -139.86 L 371.68 -139.24 L 371.43 -138.67 L 371.06 -138.19 L 370.58 -137.79 L 369.98 -137.57 L 369.39 -137.48 L 295.12 -137.48 L 294.49 -137.57 L 293.93 -137.79 L 293.42 -138.19 L 293.05 -138.67 L 292.82 -139.24 L 292.74 -139.86 L 292.74 -150.92 L 292.82 -151.54 L 293.05 -152.11 L 293.42 -152.59 L 293.93 -152.99 L 294.49 -153.21 L 295.12 -153.3 Z M 369.39 -153.3 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 </g>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 90.14 -22.11 L 99.16 -22.11 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.997, 0, 0, -0.997, 95.447, 24.274)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 183.38 -22.11 L 192.42 -22.11 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.997, 0, 0, -0.997, 188.428, 24.274)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 49.35 -31.29 L 49.35 -37.93 L 118.89 -37.93 L 118.89 -51.39 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.997, 0.997, 0, 116.772, 51.814)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.61 -31.29 L 142.61 -51.39 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.997, 0.997, 0, 140.427, 51.814)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.61 -12.95 L 142.61 -7.12 L 332.25 -7.12 L 332.25 -92.47 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.997, 0.997, 0, 329.496, 92.766)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 235.85 -31.29 L 235.85 -92.47 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.997, 0.997, 0, 233.379, 92.766)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 90.14 -63.21 L 99.16 -63.21 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.997, 0, 0, -0.997, 95.447, 65.254)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.61 -72.37 L 142.61 -92.47 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.997, 0.997, 0, 140.427, 92.766)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 183.38 -63.21 L 235.85 -63.21 L 235.85 -92.47 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.997, 0.997, 0, 233.379, 92.766)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 183.38 -145.39 L 192.42 -145.39 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.997, 0, 0, -0.997, 188.428, 147.184)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 101.82 -145.39 L 92.81 -145.39 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(-0.997, 0, 0, 0.997, 92.425, 147.184)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 276.61 -145.39 L 288.8 -145.39 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
-<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.997, 0, 0, -0.997, 284.517, 147.184)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.61 -136.23 L 142.61 -120.11 L 332.25 -120.11 L 332.25 -116.14 " transform="matrix(0.997, 0, 0, -0.997, -1.757, 2.23)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, -0.997, -0.997, 0, 329.496, 119.672)"/>
 <g fill="#96612c">
 <use xlink:href="#glyph-0-0" x="9.568" y="11.684"/>
 </g>

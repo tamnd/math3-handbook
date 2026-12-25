@@ -1,7 +1,7 @@
 ---
 title: "Các hàm có một mẫu số"
 source: content/G13-schemes/03-schemes-and-gluing/07-schm-qcqs.md
-source_hash: "9de15d66"
+source_hash: "8764fdd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên một lược đồ afin $\operatorname{Spec} A$, các hàm trên $D(f)$ l
 
 ::: definition def:schm-qcqs (Tựa compact và tựa tách)
 Một lược đồ $X$ là *tựa compact* nếu mọi phủ mở của $X$ đều có một phủ con hữu hạn. Nó là một **lược đồ tựa tách** nếu giao của hai tập con mở tựa compact bất kỳ của $X$ là tựa compact.
+:::
+
+::: lean def:schm-qcqs
 :::
 
 Một lược đồ là tựa compact khi và chỉ khi nó là một hợp hữu hạn của các tập mở afin (@exr:schm-quasi-compact). Một lược đồ afin là tựa tách: một tập mở tựa compact của $\operatorname{Spec} A$ là một hợp hữu hạn của các tập mở cơ bản $D(f)$, và $D(f) \cap D(g) = D(fg)$. Với các lược đồ khác, một phủ hữu hạn là đủ để kiểm tra.
@@ -50,6 +53,9 @@ Cho $X = U_1 \cup \dots \cup U_r$ với các tập mở afin $U_i$. Tập $U_i \
 Trong @eq:schm-qcqs, tính đơn ánh là phần 1: nếu $a|_{X_f}f^{-n} = 0$ thì $f^ra = 0$ với một $r$ nào đó, và $a/f^n = 0$. Tính toàn ánh là phần 2.
 :::
 
+::: lean lem:schm-qcqs
+:::
+
 Không thể bỏ tính tựa compact (@exr:schm-no-qc).
 
 ## Khi nào một lược đồ là afin?
@@ -68,6 +74,9 @@ Ngược lại, cho trước các $f_i$ như vậy. *Chúng cho một phủ.* Vi
 *Lược đồ $X$ là tựa compact và tựa tách.* Tập $X_{f_i} \cap X_{f_j}$ là tập mở cơ bản của $f_j|_{X_{f_i}}$ trong lược đồ afin $X_{f_i}$. Vậy nó là afin, và nó là tựa compact. Bây giờ dùng @lem:schm-qs-test.
 
 *Ánh xạ chính tắc là một đẳng cấu.* Theo @eq:aff-preimage ta có $u_X^{-1}(D(f_i)) = X_{f_i}$. Thu hẹp $X_{f_i} \to D(f_i) = \operatorname{Spec} A_{f_i}$ là một cấu xạ giữa các lược đồ afin, và nó ứng với đồng cấu $A_{f_i} \to \mathcal{O}_X(X_{f_i})$. Theo @lem:schm-qcqs đây là một đẳng cấu vành, nên $X_{f_i} \to D(f_i)$ là một đẳng cấu (@cor:aff-duality). Các tập $D(f_i)$ phủ $\operatorname{Spec} A$, vì các $f_i$ sinh ra $A$. Vậy $u_X$ là một đẳng cấu.
+:::
+
+::: lean thm:schm-affine-criterion
 :::
 
 Điều kiện các $f_i$ sinh ra $A$ là cần thiết. Trong mặt phẳng bỏ đi gốc tọa độ $U$, các hàm $x$ và $y$ có các tập afin $U_x$ và $U_y$ phủ $U$. Nhưng $x$ và $y$ không sinh ra $k[x, y]$, và $U$ không phải là afin.

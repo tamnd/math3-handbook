@@ -1,7 +1,7 @@
 ---
 title: "Con quay nặng"
 source: content/C8-classical-mechanics/06-rigid-bodies/07-rigb-top.md
-source_hash: "73089087"
+source_hash: "d9182989"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một con quay đang quay không đổ, mặc dù trọng lực kéo nó xuống
 
 ::: definition def:rigb-heavy-top (Con quay nặng)
 Một **con quay nặng** là một vật rắn với một điểm cố định $\mathbf{0}$ trong trọng trường không đổi $-g\,\mathbf{e}_3$ của không gian, có khối tâm $\mathbf{c} \ne \mathbf{0}$ trong vật không phải là điểm cố định. Nó là một **con quay Lagrange** nếu $I_1 = I_2$ và $\mathbf{c} = l\,\mathbf{e}_3$ với $l > 0$, đối với các mômen quán tính chính đối với điểm cố định.
+:::
+
+::: lean def:rigb-heavy-top
 :::
 
 Thế năng bằng $mg$ nhân với độ cao của khối tâm, $U(R) = mg\,(R\mathbf{c}) \cdot \mathbf{e}_3$. Đặt $\boldsymbol{\gamma} = R^{\mathsf T}\mathbf{e}_3$ là hướng lên trên trong hệ quy chiếu gắn với vật. Mômen của trọng lực trong vật là $\mathbf{N} = \mathbf{c} \times (-mg\boldsymbol{\gamma})$. Một vectơ cố định trong không gian thì quay trong vật, nên với @eq:rigb-torque
@@ -34,6 +37,9 @@ $$ M_3 = \frac{\partial L}{\partial\psi'} = I_3(\psi' + \varphi'\cos\theta) , \q
 Năng lượng không đổi theo @thm:lagm-energy. Với hai hàm còn lại ta dùng @eq:rigb-heavy, vốn cũng đúng tại $\theta = 0$ và $\theta = \pi$, là nơi các góc không dùng được. Với $\mathbf{c} = l\mathbf{e}_3$ thành phần thứ ba của $\boldsymbol{\gamma} \times \mathbf{c}$ là $0$, và của $\mathbf{M} \times \boldsymbol{\Omega}$ là $(I_1 - I_2)\Omega_1\Omega_2 = 0$. Vậy $M_3' = 0$. Trong không gian, mômen lực $\mathbf{x} \times (-mg\,\mathbf{e}_3)$ trực giao với $\mathbf{e}_3$, nên $M_z' = 0$.
 
 Công thức của $M_3$ là dòng thứ ba của @eq:rigb-euler-omega. Theo @eq:rigb-euler-angles, $\boldsymbol{\gamma} = (\sin\theta\sin\psi, \sin\theta\cos\psi, \cos\theta)$, nên $I_1(\Omega_1\gamma_1 + \Omega_2\gamma_2) = I_1\varphi'\sin^2\theta$. Cả hai biểu thức là các đạo hàm của @eq:rigb-top-lagrangian.
+:::
+
+::: lean prop:rigb-top-integrals
 :::
 
 ## Một bậc tự do
@@ -59,6 +65,9 @@ $$ f_e(u) = \frac{2}{I_1}(1 - u^2)(e - mgl\,u) - \frac{(M_z - M_3u)^2}{I_1^2} = 
 Đây là một đa thức bậc $3$ theo $u$ với hệ số đầu dương, $f_e(1) < 0$ và $f_e(-1) < 0$. Vậy nó có một không điểm $u_3 > 1$, và nhiều nhất hai không điểm trong $(-1, 1)$, tính cả bội. Vì $U_{\mathrm{eff}} \to \infty$ ở cả hai đầu, nó có một điểm cực tiểu. Cho $\theta_0$ là một điểm tới hạn bất kỳ, với $e = U_{\mathrm{eff}}(\theta_0)$ và $u_0 = \cos\theta_0$. Khi đó $f_e$ và $f_e'$ triệt tiêu tại $u_0$. Vậy $f_e(u) = c\,(u - u_0)^2(u - u_3)$ với $c > 0$, và nó âm tại mọi $u \in (-1, 1)$ khác. Vậy $U_{\mathrm{eff}} > e$ tại mọi góc khác, và $\theta_0$ là điểm cực tiểu duy nhất và điểm tới hạn duy nhất. Từ $f_e''(u_0) = 2c(u_0 - u_3) < 0$ ta được $U_{\mathrm{eff}}''(\theta_0) > 0$.
 
 Phần 3. Nếu $E_* = U_{\mathrm{eff}}(\theta_0)$, thì $\theta = \theta_0$. Nếu không thì $E_*$ lớn hơn. Theo phần 2, $U_{\mathrm{eff}}$ giảm trên $(0, \theta_0)$ và tăng trên $(\theta_0, \pi)$, nên nó nhận giá trị $E_*$ tại đúng một điểm ở mỗi phía, với $U_{\mathrm{eff}}' \ne 0$. Theo @prop:phpl-period, $\theta$ tuần hoàn giữa chúng.
+:::
+
+::: lean prop:rigb-top-reduction
 :::
 
 Chuyển động của $\theta$ được gọi là chương động, và chuyển động của $\varphi$ là tiến động. Theo @eq:rigb-top-rates tiến động đổi hướng ở nơi $\cos\theta = M_z/M_3$. Nếu góc này nằm hẳn giữa $\theta_1$ và $\theta_2$, thì đường đi của trục có các vòng thắt. Nếu nó nằm ngoài, thì đường đi là một đường lượn sóng. Nếu nó là $\theta_1$, thì đường đi có các điểm lùi, như trong @fig:rigb-top-nutation. Trường hợp $\lvert M_z\rvert = \lvert M_3\rvert$ cần cẩn thận, vì khi đó trục có thể trở nên thẳng đứng.
@@ -89,6 +98,9 @@ $$ V = \frac{1}{2I_1}\Bigl\lvert\mathbf{x} - \frac p2\mathbf{y}\Bigr\rvert^2 + \
 Cho $p_0 = I_3\Omega_3$ với $p_0^2 \ge 4I_1mgl$, và cho một chuyển động xuất phát gần phép quay thẳng đứng. Hằng số $p$ của nó gần $p_0$, và $V$ gần $0$. Hệ số của $s$ có thể âm, nhưng nó ít nhất là $-\eta$ với một $\eta \ge 0$ nhỏ bao nhiêu tùy ý. Vì $s \le 2$, @eq:rigb-sleeping-v cho
 $$ \frac{p^2}{8I_1}s^2 \le V + 2\eta , \qquad \frac{1}{2I_1}\Bigl\lvert\mathbf{x} - \frac p2\mathbf{y}\Bigr\rvert^2 \le V + 2\eta $$
 tại mọi thời điểm. Vì $p^2 \ge p_0^2/2 > 0$ với $p$ gần $p_0$, $s$ vẫn nhỏ, rồi $\mathbf{y}$, và rồi $\mathbf{x}$. Vậy $\boldsymbol{\gamma}$ ở gần $\mathbf{e}_3$ và $\boldsymbol{\Omega}$ ở gần $\Omega_3\mathbf{e}_3$.
+:::
+
+::: lean prop:rigb-sleeping-top
 :::
 
 Arnold phát biểu bất đẳng thức ngặt [@arnold1989, §31]. Trường hợp đẳng thức cũng ổn định, nhờ số hạng có $s^2$.

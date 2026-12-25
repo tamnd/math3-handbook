@@ -40,8 +40,8 @@ assert abs(sum(f(x) for x in MID) * 3 / M - 4.44) < 0.01
 COLOUR = {0.5: "series1", 1.0: "series2", 1.5: "series3", 2.0: "series4"}
 
 ALT = ("A wavy graph over the interval from 0 to 3, with values from about 0.9 to 2.2. Under it is a shaded "
-       "staircase with four heights, 1/2, 1, 3/2 and 2, each in its own colour. The parts at one height are "
-       "spread over several intervals of the x-axis.")
+       "staircase with four heights, 1/2, 1, 3/2 and 2, each in its own colour. The parts at height 1 and at height "
+       "3/2 are each spread over three intervals of the x-axis.")
 
 
 @figure("n6-lint-opening", size=(FULL * 0.9, 2.4), aspect="auto", alt=ALT)

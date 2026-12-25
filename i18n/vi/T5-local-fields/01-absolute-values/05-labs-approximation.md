@@ -1,7 +1,7 @@
 ---
 title: "Nhiều chỗ cùng một lúc"
 source: content/T5-local-fields/01-absolute-values/05-labs-approximation.md
-source_hash: "1b7bbe65"
+source_hash: "f0607ee7"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,11 +48,17 @@ Nếu $\lvert a \rvert_n \leq 1$, ta lấy $a^mb$. Độ lớn của nó tại c
 Nếu $\lvert a \rvert_n > 1$, ta lấy $c_m = \frac{a^m}{1 + a^m}\,b$. Theo @eq:labs-switch, nhân tử thứ nhất hội tụ tới $1$ tại các chỗ $1$ và $n$, và tới $0$ tại các chỗ khác. Vậy $\lvert c_m \rvert_1 \to \lvert b \rvert_1 > 1$, $\lvert c_m \rvert_n \to \lvert b \rvert_n < 1$, và $\lvert c_m \rvert_i \to 0$ với $2 \leq i \leq n - 1$. Ta lại chỉ cần lấy $m$ đủ lớn.
 :::
 
+::: lean lem:labs-separate
+:::
+
 ## Định lý
 
 ::: theorem thm:labs-weak-approximation (Xấp xỉ yếu)
 Cho $K$ là một trường, cho $\lvert x \rvert_1, \dots, \lvert x \rvert_n$ là các giá trị tuyệt đối không tầm thường, đôi một không tương đương, trên $K$, và cho $a_1, \dots, a_n \in K$. Với mỗi $\varepsilon > 0$ có $x \in K$ với
 $$ \lvert x - a_i \rvert_i < \varepsilon \quad \text{với } i = 1, \dots, n . $$ {#eq:labs-weak-approximation}
+:::
+
+::: lean thm:labs-weak-approximation
 :::
 
 Đây là **định lý xấp xỉ yếu**. Giống như trong định lý phần dư Trung Hoa, ta tìm các phần tử $u_i$ gần $1$ tại chỗ $i$ và gần $0$ tại mọi chỗ khác. Khi đó $\sum_i a_iu_i$ là phần tử cần tìm.
@@ -71,6 +77,9 @@ Cho $v_1, \dots, v_n$ là các chỗ khác nhau của $K$, với các bổ sung 
 
 ::: proof
 Cho $(y_1, \dots, y_n)$ thuộc tích này và $\varepsilon > 0$. Vì $K$ trù mật trong $K_i$, có $a_i \in K$ với $\lvert y_i - a_i \rvert_i < \frac{\varepsilon}{2}$. Định lý cho $x \in K$ với $\lvert x - a_i \rvert_i < \frac{\varepsilon}{2}$ với mọi $i$, và khi đó $\lvert x - y_i \rvert_i < \varepsilon$.
+:::
+
+::: lean cor:labs-dense
 :::
 
 Với $\mathbb{Q}$, đây là @exr:padl-density, được chứng minh ở đó bằng các đồng dư thức. Hệ quả này trả lời câu hỏi thứ hai của @sec:labs-opening: hữu hạn chỗ thì độc lập với nhau. Công thức tích không mâu thuẫn với điều này. Nó nói về mọi chỗ, và các độ lớn tại những chỗ mà ta không kiểm soát làm cho tích bằng $1$. Trong ví dụ của ta, $73$ là một chỗ như vậy: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.

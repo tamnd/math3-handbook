@@ -1,7 +1,7 @@
 ---
 title: "Bất biến Hasse"
 source: content/T5-local-fields/11-hilbert-symbol/06-lqfm-hasse.md
-source_hash: "be1669f8"
+source_hash: "a221f0bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Theo @lem:lqfm-chain, chỉ cần so sánh hai dạng khác nhau một bước c
 Nếu một hệ số thay đổi một nhân tử bình phương thì không ký hiệu nào thay đổi. Bây giờ cho $\langle a_1, a_2 \rangle \cong \langle b_1, b_2 \rangle$, và cho các hệ số còn lại là $c_3, \dots, c_n$ trong cả hai dạng. Ta đặt $c = c_3 \cdots c_n$. Theo @thm:lqfm-symbol, ta có
 $$ \prod_{i < j}(a_i, a_j) = (a_1, a_2) \cdot (a_1a_2, c) \cdot \prod_{3 \leq i < j}(c_i, c_j) , $$
 và điều tương tự đúng với dạng kia. Nhân tử cuối cùng như nhau trong hai tích. Nhân tử ở giữa cũng như nhau, vì cả $a_1a_2$ và $b_1b_2$ đều là biệt thức của dạng hạng $2$. Nhân tử đầu tiên bằng $1$ khi và chỉ khi $\langle a_1, a_2 \rangle$ biểu diễn $1$. Điều này chỉ phụ thuộc vào lớp của dạng. Vậy $(a_1, a_2) = (b_1, b_2)$.
+:::
+
+::: lean def:lqfm-hasse
 :::
 
 Nhân tử ở giữa cần quy tắc nhân tính theo từng biến. Với dấu trong @pit:lqfm-any-field trên $\mathbb{Q}$, chứng minh không còn đúng ở chỗ đó.

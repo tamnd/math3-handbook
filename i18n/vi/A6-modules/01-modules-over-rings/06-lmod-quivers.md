@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn của quiver
 source: content/A6-modules/01-modules-over-rings/06-lmod-quivers.md
-source_hash: "9ee87a59"
+source_hash: "c154087d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một **quiver** $Q$ là một đồ thị có hướng: một tập hữu hạn
 Cho $Q$ là một quiver và $k$ là một trường. Một **biểu diễn của quiver** $Q$ trên $k$ là một cách chọn một không gian vectơ $V_i$ cho mỗi đỉnh $i$ và một ánh xạ tuyến tính $V_a : V_{s(a)} \to V_{t(a)}$ cho mỗi mũi tên $a$. Một cấu xạ $f : V \to W$ giữa các biểu diễn là một cách chọn các ánh xạ tuyến tính $f_i : V_i \to W_i$ với $f_{t(a)} V_a = W_a f_{s(a)}$ cho mỗi mũi tên $a$. Vectơ số chiều của $V$ liệt kê các số $\dim V_i$.
 :::
 
+::: lean def:lmod-quiver-representation
+:::
+
 Khi mọi $V_i$ có số chiều hữu hạn, một biểu diễn là một danh sách ma trận, mỗi mũi tên một ma trận, có cỡ phù hợp. Một biểu diễn của quiver khuyên là một không gian $V$ cùng một ma trận $A : V \to V$, tức là một $k[x]$-môđun. Một cấu xạ là một ma trận $f$ với $fA = Bf$, tức là một đồng cấu của các $k[x]$-môđun. Một biểu diễn của quiver Kronecker là một cặp ma trận $A, B : V_1 \to V_2$, không chịu điều kiện nào cả.
 
 Tổng trực tiếp được lấy theo từng đỉnh: $(V \oplus W)_i = V_i \oplus W_i$, với các ma trận chéo khối trên các mũi tên. Một biểu diễn là không phân tích được nếu nó khác không và không là tổng trực tiếp của hai biểu diễn khác không.
@@ -28,7 +31,7 @@ Tổng trực tiếp được lấy theo từng đỉnh: $(V \oplus W)_i = V_i \
 
 Các biểu diễn của $A_2$ là các ma trận $A : V_1 \to V_2$. Ở đây ta có thể liệt kê hết chúng (@fig:lmod-quiver).
 
-::: proposition prop:lmod-two-vertex (Biểu diễn của một mũi tên)
+::: proposition prop:lmod-two-vertex (Biểu diễn của một mũi tên) {lean="none: thư viện này chưa phát biểu tổng trực tiếp"}
 Mọi biểu diễn $A : V_1 \to V_2$ của $A_2$ có số chiều hữu hạn là tổng trực tiếp của các bản sao của ba biểu diễn không phân tích được:
 $$
 S_1 = (k \to 0), \qquad S_2 = (0 \to k), \qquad P_1 = (k \xrightarrow{1} k).

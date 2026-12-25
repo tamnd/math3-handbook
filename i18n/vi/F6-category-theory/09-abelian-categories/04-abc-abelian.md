@@ -1,7 +1,7 @@
 ---
 title: Phạm trù abel
 source: content/F6-category-theory/09-abelian-categories/04-abc-abelian.md
-source_hash: "48e80455"
+source_hash: "f9700579"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Phạm trù con đầy $\mathcal{F}$ của $\mathsf{Ab}$ gồm các nhóm abel t
 Phạm trù $\mathcal{F}$ chứa $0$ và đóng với tổng trực tiếp, nên nó cộng tính. Cho $f \colon \mathbb{Z}^k \to \mathbb{Z}^n$. Hạt nhân của nó trong $\mathsf{Ab}$ là một nhóm con của $\mathbb{Z}^k$, nên nó tự do hạng hữu hạn (@thm:snf-submodule-free). Nó nằm trong $\mathcal{F}$, nên nó là một hạt nhân trong $\mathcal{F}$. Với đối hạt nhân, cho $S$ là tập các $y \in \mathbb{Z}^n$ thỏa $a y \in \operatorname{im} f$ với một số nguyên $a \ne 0$ nào đó. Khi đó $S$ là một nhóm con, và $\mathbb{Z}^n / S$ không có xoắn, nên nó tự do (@cor:snf-torsion-free). Cho $h \colon \mathbb{Z}^n \to F$ với $F$ tự do và $h f = 0$. Với $y \in S$ thỏa $a y \in \operatorname{im} f$, ta có $a h(y) = 0$, nên $h(y) = 0$ vì $F$ không có xoắn. Vậy $h$ triệt tiêu trên $S$ và phân tích qua $\mathbb{Z}^n \to \mathbb{Z}^n / S$ theo đúng một cách. Vậy ánh xạ này là một đối hạt nhân của $f$ trong $\mathcal{F}$.
 
 Bây giờ cho $f = 2 \colon \mathbb{Z} \to \mathbb{Z}$. Hạt nhân của nó là $0$, nên $f$ là đơn cấu theo @prop:abc-mono-kernel. Ở đây $S = \mathbb{Z}$, nên đối hạt nhân của nó trong $\mathcal{F}$ là $\mathbb{Z} \to 0$, và $f$ là toàn cấu theo phát biểu đối ngẫu. Nhưng $f$ không phải là một đẳng cấu, vì $1 \notin 2 \mathbb{Z}$. Theo nhận xét sau @def:abc-abelian, $\mathcal{F}$ không phải là abel.
+:::
+
+::: lean prop:abc-free-not-abelian
 :::
 
 Theo ngôn ngữ của @thm:abc-coimage-image, ánh xạ $2$ có đối ảnh $\mathbb{Z} / 0 = \mathbb{Z}$ và ảnh $\ker(\mathbb{Z} \to 0) = \mathbb{Z}$, và $\bar f = 2$ không phải là một đẳng cấu. Hai phạm trù nữa thất bại theo những cách khác.

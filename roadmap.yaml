@@ -2169,7 +2169,7 @@ volumes:
     budget: 400
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
-    status: planned
+    status: writing
   - code: P6
     title: Stochastic Calculus
     slug: stochastic-calculus

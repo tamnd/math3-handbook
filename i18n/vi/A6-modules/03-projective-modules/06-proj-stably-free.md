@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do ổn định
 source: content/A6-modules/03-projective-modules/06-proj-stably-free.md
-source_hash: "6db6f234"
+source_hash: "b8573e00"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:proj-stably-free (Môđun tự do ổn định)
 Một $R$-môđun trái $P$ là một **môđun tự do ổn định** khi $P \oplus R^m \cong R^n$ với $m$ và $n$ nào đó.
+:::
+
+::: lean def:proj-stably-free
 :::
 
 Một môđun tự do hạng hữu hạn là tự do ổn định, với $m = 0$, và một môđun tự do ổn định là xạ ảnh, vì nó là một hạng tử trực tiếp của $R^n$. Iđêan $I$ của @sec:proj-ideal là xạ ảnh nhưng không tự do ổn định. Theo phần 3 của @thm:proj-steinitz, áp dụng cho $I \oplus R^m = R^{(m + 1) - 1} \oplus I$ và $R^n = R^{n - 1} \oplus R$, một đẳng cấu $I \oplus R^m \cong R^n$ sẽ đòi hỏi $n = m + 1$ và $I = \lambda R$, mà $I$ không phải iđêan chính. Vậy ba lớp này khác nhau:

@@ -1,7 +1,7 @@
 ---
 title: Bao đóng đại số của một trường hữu hạn
 source: content/A5-galois-theory/12-infinite-galois/01-igal-closure-fp.md
-source_hash: "d94bf7d0"
+source_hash: "aaf5638b"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ func code(f []int, p int) int {
 
 ::: definition def:igal-zhat (Số nguyên profinite)
 Một họ tương thích là một dãy $(a_n)_{n \geq 1}$ với $a_n \in \mathbb{Z}/n$ và $a_n \equiv a_m \pmod m$ mỗi khi $m \mid n$. Các **số nguyên profinite** $\widehat{\mathbb{Z}}$ là các họ tương thích, được cộng và nhân theo từng tầng.
+:::
+
+::: lean def:igal-zhat
 :::
 
 Số nguyên $k$ cho họ $(k \bmod n)_n$, và các số nguyên khác nhau cho các họ khác nhau, nên $\mathbb{Z} \subseteq \widehat{\mathbb{Z}}$. @sec:igal-limits chỉ ra rằng $\widehat{\mathbb{Z}}$ có nhiều phần tử hơn thế rất nhiều.

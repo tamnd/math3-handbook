@@ -1,7 +1,7 @@
 ---
 title: Môđun trên một vành ma trận
 source: content/A6-modules/14-morita-equivalence/01-mrt-matrices.md
-source_hash: "fffdac64"
+source_hash: "9b0b6fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ trong đó $Ax$ là tích trong $S$-môđun $(E_{11}N)^n$. Vậy $\varphi_N$ là
 3. $L^n$ là một môđun con, và $\{m : (m, 0, \dots, 0) \in L^n\} = L$. Cho $U$ là một môđun con của $M^n$, và cho $L$ là tập các $m$ với $(m, 0, \dots, 0) \in U$. Nó là một môđun con, vì $(rE_{11})(m, 0, \dots, 0) = (rm, 0, \dots, 0)$. Với $u \in U$, cột $E_{1i}u$ là $(u_i, 0, \dots, 0)$, nên $u_i \in L$. Ngược lại, $E_{i1}$ chuyển $(m, 0, \dots, 0)$ thành cột có $m$ ở vị trí $i$. Vậy $U = L^n$, và hai ánh xạ là ngược nhau. Cả hai đều bảo toàn quan hệ bao hàm.
 
 Ánh xạ $f^n$ giao hoán với các ma trận vì $f$ là $R$-tuyến tính, và $g$ giao hoán với mỗi ma trận, nên nó ánh xạ $E_{11}N$ vào $E_{11}N'$ và $g\varphi_N = \varphi_{N'}g^n$.
+:::
+
+::: lean thm:mrt-matrix
 :::
 
 Theo phần 3, $M$ là đơn đúng khi $M^n$ là đơn, và phần 4 của @thm:mrt-keeps chỉ ra điều tương tự cho các môđun xạ ảnh. Hàm `Glue` của `examples/A6/morita` tính $\varphi_N$ cho các môđun cho bởi ma trận (@alg:mrt-columns).

@@ -1,7 +1,7 @@
 ---
 title: Đại số đối xứng
 source: content/A6-modules/08-tensor-algebras/02-talg-symmetric.md
-source_hash: "3c39997a"
+source_hash: "33cd430c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ với $u$ và $v$ thuần. Các tích này thuần nhất có bậc ít nhất l
 $$ S(M) = \bigoplus_{k \geq 0} S^k(M) , \qquad S^0(M) = R , \qquad S^1(M) = M . $$
 :::
 
+::: lean def:talg-symmetric-algebra
+:::
+
 Các phần tử của $M$ giao hoán với nhau và sinh ra $S(M)$, nên $S(M)$ giao hoán. Với một không gian vectơ $V$, $S^k(V)$ là lũy thừa đối xứng của @def:wedge-symmetric-power.
 
 ## Đa thức
@@ -29,6 +32,9 @@ Các phần tử của $M$ giao hoán với nhau và sinh ra $S(M)$, nên $S(M)$
 ::: proof
 1. Cho $F: T(M) \to A$ là đồng cấu của @thm:talg-universal. Khi đó $F(x \otimes y - y \otimes x) = f(x)f(y) - f(y)f(x) = 0$, vì $A$ giao hoán. Vậy $I \subseteq \ker F$, và $F$ cho một đồng cấu $S(M) \to A$ như trong @prop:rquo-universal. Đồng cấu này duy nhất, vì $M$ sinh ra $S(M)$.
 2. Phần 1 cho $\Phi: S(M) \to R[x_1, \dots, x_n]$ với $\Phi(e_i) = x_i$, và @prop:pring-universal, áp dụng một lần cho mỗi biến, cho $\Psi$ theo chiều ngược lại với $\Psi(x_i) = e_i$. Cả hai ánh xạ hợp đều giữ cố định các phần tử sinh, nên chúng là ánh xạ đồng nhất. $\Phi$ biến $S^k(M)$ lên không gian sinh bởi các đơn thức $x_1^{a_1} \cdots x_n^{a_n}$ với $\sum a_i = k$. Một đơn thức như vậy là một hàng gồm $k$ ngôi sao và $n - 1$ vạch ngăn, nên có $\binom{n+k-1}{k}$ đơn thức như vậy.
+:::
+
+::: lean thm:talg-polynomials
 :::
 
 Vậy $S(R^n)$ là vành đa thức mà không cần chọn biến (@fig:talg-symmetric).

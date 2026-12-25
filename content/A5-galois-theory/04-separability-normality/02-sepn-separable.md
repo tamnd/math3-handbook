@@ -14,6 +14,9 @@ Let $K$ be a field.
 3. An algebraic extension $L/K$ is a **separable extension** when every element of $L$ is separable over $K$.
 :::
 
+::: lean def:sepn-separable
+:::
+
 By @thm:sepn-multiple-root, $f$ is separable exactly when $\gcd(f, f') = 1$, and this does not depend on the splitting field. The polynomial $x^2 - 2$ is separable over $\mathbb{Q}$. The polynomial $(x - 1)^2$ is not, over any field. Some older books call a polynomial separable when each of its irreducible factors has distinct roots, so that $(x - 1)^2$ would pass. We follow Mathlib, where `Polynomial.Separable f` says that $f$ and $f'$ are coprime.
 
 For an irreducible polynomial the gcd test becomes a test on $f'$ by itself.
@@ -29,6 +32,9 @@ Let $f \in K[x]$ be irreducible.
 1. The gcd $d$ of $f$ and $f'$ divides $f$. Since $f$ is irreducible, $d$ is 1 or $f$ divided by its leading coefficient. If $f' \neq 0$, then $\deg f' < \deg f$, so $f$ does not divide $f'$, and $d = 1$. If $f' = 0$, then $d = \gcd(f, 0)$ has the degree of $f$, which is at least 1. By @thm:sepn-multiple-root, $f$ is separable in the first case and not in the second.
 
 2. Let $f = a_nx^n + \dots + a_0$ with $n \geq 1$ and $a_n \neq 0$. The coefficient of $x^{n-1}$ in $f'$ is $na_n$, which is not 0 in characteristic 0. So $f' \neq 0$, and part 1 applies. For an algebraic extension, each minimal polynomial is irreducible and so separable.
+:::
+
+::: lean thm:sepn-char-zero
 :::
 
 So over $\mathbb{Q}$, $\mathbb{R}$ and $\mathbb{C}$ every irreducible polynomial has distinct roots, and every algebraic extension is separable. The hypothesis "irreducible" matters: $x^2$ is not separable over $\mathbb{Q}$.
@@ -48,6 +54,9 @@ Let $K$ have characteristic $p > 0$ and $f \in K[x]$.
 1. The coefficient of $x^{i-1}$ in $f'$ is $ia_i$. In a field of characteristic $p$, $i \cdot 1 = 0$ exactly when $p \mid i$. So $ia_i = 0$ exactly when $a_i = 0$ or $p \mid i$. All these coefficients vanish exactly when $a_i = 0$ for every $i$ prime to $p$.
 
 2. By @thm:sepn-char-zero, an irreducible inseparable $f$ has $f' = 0$, and part 1 applies.
+:::
+
+::: lean prop:sepn-inseparable-form
 :::
 
 Over $\mathbb{F}_p$ itself such an $f$ is never irreducible, as the next section shows. We need a larger field. Let $K = \mathbb{F}_p(t)$ be the field of fractions of $\mathbb{F}_p[t]$, the rational functions in a variable $t$ (A4, @thm:idom-fraction-field).

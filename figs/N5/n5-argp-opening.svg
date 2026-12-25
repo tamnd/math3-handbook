@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.05pt" height="169.85pt" viewBox="0 0 367.05 169.85">
 <!-- figure n5-argp-opening from figs/N5/n5-argp-opening.py, function opening; fig:argp-opening -->
-<metadata id="m3-figure">{"name": "n5-argp-opening", "source": "figs/N5/n5-argp-opening.py", "function": "opening", "labels": ["fig:argp-opening"], "sha256": "835bcc27f13dbc5871e748d6054900578c382ab30424391bee1d13a2da9068b6", "alt": "Two panels. On the left, a circle of radius 1.5 with three dots inside it: one on the negative real axis and a pair of conjugate points on the right. On the right, a closed curve that loops three times around the origin, with three lobes, never coming close to the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-opening", "source": "figs/N5/n5-argp-opening.py", "function": "opening", "labels": ["fig:argp-opening"], "sha256": "6246a6df2848286e1f420b5c8d73e7476bedbd5a75dcf218bc00f7065f7f2bea", "alt": "Two panels. On the left, a circle of radius 1.5 with three dots inside it: one on the negative real axis and a pair of conjugate points on the right. On the right, a closed curve that crosses itself and loops three times around the origin, never coming close to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

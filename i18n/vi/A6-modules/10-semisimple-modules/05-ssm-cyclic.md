@@ -1,7 +1,7 @@
 ---
 title: Đại số nhóm của các nhóm cyclic
 source: content/A6-modules/10-semisimple-modules/05-ssm-cyclic.md
-source_hash: "41152a0a"
+source_hash: "67c98fe8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $C_n = \langle g \rangle$ là nhóm cyclic cấp $n$, và $k$ là một trường. Theo Chương 1, $k[C_n] \cong k[x]/(x^n - 1)$, với $g \mapsto x$ (@def:lmod-group-algebra). Một $k[C_n]$-môđun là một không gian vectơ $V$ cùng với một toán tử $A$, tức là tác động của $g$, sao cho $A^n = I$ (@prop:lmod-group-action). Các môđun con của nó là các không gian con bất biến theo $A$. Vậy các kết quả về toán tử áp dụng được.
 
-::: theorem thm:ssm-cyclic-group (Đại số nhóm của một nhóm cyclic)
+::: theorem thm:ssm-cyclic-group (Đại số nhóm của một nhóm cyclic) {lean="none: thư viện này chỉ có một chiều của phần 1, chưa có sự phân tích trên các số hữu tỉ"}
 Cho $k$ là một trường và $n \geq 1$.
 
 1. $k[C_n]$ là một môđun nửa đơn trên chính nó khi và chỉ khi $\operatorname{char} k$ không chia hết $n$.

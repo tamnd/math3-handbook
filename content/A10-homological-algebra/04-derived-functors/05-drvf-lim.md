@@ -40,6 +40,9 @@ An integer that is divisible by all $p^n$ is $0$, so $\lim M_n = 0$ and $R^1\lim
 A tower $M$ satisfies the **Mittag-Leffler condition** when for each $n$ there is an $m \geq n$ such that $M_k \to M_n$ and $M_m \to M_n$ have the same image for all $k \geq m$.
 :::
 
+::: lean def:drvf-mittag-leffler
+:::
+
 The images of the $M_k$ in $M_n$ form a descending chain, and the condition says that each of these chains is constant from some place on. It holds when all transition maps are onto, when all $M_n$ are finite, and when they are finite dimensional vector spaces. It fails in @ex:drvf-lim-p, as @fig:drvf-tower shows.
 
 ::: figure fig:drvf-tower {fig=a10-drvf-tower width=0.95}

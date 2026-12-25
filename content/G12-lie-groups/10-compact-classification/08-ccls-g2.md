@@ -10,6 +10,9 @@ $$ (a, b)(c, d) = (ac - \bar db, \; da + b\bar c) . $$ {#eq:ccls-octonion-produc
 The conjugate of $x = (a, b)$ is $\bar x = (\bar a, -b)$, and its norm is $N(x) = |a|^2 + |b|^2$.
 :::
 
+::: lean def:ccls-octonions
+:::
+
 We write $a$ for $(a, 0)$, and $\ell = (0, 1)$. Then $(a, b) = a + b\ell$, and @eq:ccls-octonion-product says that for $a, b \in \mathbb{H}$
 $$ a(b\ell) = (ba)\ell , \qquad (a\ell)b = (a\bar b)\ell , \qquad (a\ell)(b\ell) = -\bar ba . $$ {#eq:ccls-octonion-rules}
 Let $e_1, e_2, e_3$ be the quaternions $i, j, k$, and let $e_4 = \ell$, $e_5 = i\ell$, $e_6 = j\ell$, $e_7 = k\ell$. Each $e_i$ has the square $-1$, and different ones anticommute. The other products are in @fig:ccls-fano.
@@ -24,7 +27,7 @@ From the figure, $(e_1e_2)e_4 = e_3e_4 = e_7$, but $e_1(e_2e_4) = e_1e_6 = -e_7$
 
 A weaker rule survives. Let $\langle\ , \ \rangle$ be the standard scalar product on $\mathbb{O} = \mathbb{R}^8$, so $N(x) = \langle x, x\rangle$. An octonion is imaginary if it is orthogonal to $1$, so if $\bar x = -x$.
 
-::: lemma lem:ccls-octonion-rules (Rules for octonions)
+::: lemma lem:ccls-octonion-rules (Rules for octonions) {lean="none: this library has stated only part 1, on the norm and the conjugate of a product"}
 For all $x, y, z \in \mathbb{O}$:
 
 1. $N(xy) = N(x)N(y)$ and $\overline{xy} = \bar y\bar x$;

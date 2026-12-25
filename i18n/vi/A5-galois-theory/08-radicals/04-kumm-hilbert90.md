@@ -1,7 +1,7 @@
 ---
 title: Định lý 90 của Hilbert
 source: content/A5-galois-theory/08-radicals/04-kumm-hilbert90.md
-source_hash: "80b1beaa"
+source_hash: "5f49a133"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $E = K(\beta)$, cho $m$ là đa thức tối tiểu của $\beta$ trên $K$,
 Cho $\gamma_1, \dots, \gamma_s$ là một cơ sở của $L$ trên $E$ và $\epsilon_1, \dots, \epsilon_e$ là một cơ sở của $E$ trên $K$. Các tích $\epsilon_i\gamma_j$ tạo thành một cơ sở của $L$ trên $K$, và $\beta\epsilon_i\gamma_j = (\beta\epsilon_i)\gamma_j$. Vậy trong cơ sở này, ma trận của phép nhân với $\beta$ trên $L$ là chéo khối, với $s$ bản sao của ma trận của phép nhân với $\beta$ trên $E$. Do đó $N_{L/K}(\beta) = N_{E/K}(\beta)^s$ và $\operatorname{Tr}_{L/K}(\beta) = s\operatorname{Tr}_{E/K}(\beta)$.
 
 Ở phía bên kia, mỗi $\tau(\beta)$ là một nghiệm $\beta_j$ của $m$. Theo @thm:ftgt-galois-equiv, $L$ là một trường phân rã của một đa thức tách được $f$. Vì $m$ phân rã trong $L$, $L$ cũng là một trường phân rã của tích các nhân tử bất khả quy phân biệt của $fm$. Vậy theo @prop:ftgt-transitive, các nghiệm của $m$ tạo thành một quỹ đạo của $G$. Với mỗi $j$, các $\tau$ với $\tau(\beta) = \beta_j$ khi đó tạo thành một lớp kề của $\operatorname{Gal}(L/E)$, có $s$ phần tử theo @prop:ftgt-galois-over-intermediate. Vậy mỗi $\beta_j$ xuất hiện $s$ lần trong các $\tau(\beta)$, và tích và tổng trên $G$ là $(\beta_1 \cdots \beta_e)^s$ và $s(\beta_1 + \dots + \beta_e)$.
+:::
+
+::: lean prop:kumm-norm-product
 :::
 
 Đặc biệt $N_{L/K}(\sigma(\gamma)) = N_{L/K}(\gamma)$ với $\sigma \in G$, vì $\tau \mapsto \tau\sigma$ hoán vị $G$. Vậy mọi thương $\gamma/\sigma(\gamma)$ đều có chuẩn 1.
@@ -47,6 +50,9 @@ $$ \sigma(D) = \sum_{k=0}^{n-1} (S_{k+1} - \beta)\sigma^{k+1}(\theta) = D - \bet
 nhờ $S_0 = S_n = 0$ và $\sum_{k=1}^{n} \sigma^k(\theta) = t$. Vậy $\gamma = D/t$ có $\gamma - \sigma(\gamma) = \beta$.
 :::
 
+::: lean thm:kumm-hilbert90
+:::
+
 Hilbert chứng minh phần thứ nhất như Satz 90 trong báo cáo của ông về các trường số [@hilbert1897], và con số đó được giữ lại. Phần thứ hai là dạng cộng của **Định lý 90 của Hilbert**. Trong đặc số 0, phần thứ hai dễ hơn, vì $\operatorname{Tr}(1) = n \neq 0$ và $\theta = 1$ là đủ.
 
 Định lý lại cho @thm:kumm-cyclic. Nếu $\zeta \in K$ là một căn nguyên thủy bậc $n$ của đơn vị thì $N_{L/K}(\zeta) = \zeta^n = 1$, vì mọi $\tau$ giữ cố định $\zeta$. Vậy $\zeta = \gamma/\sigma(\gamma)$ với một $\gamma$ nào đó, và khi đó $\sigma(\gamma) = \zeta^{-1}\gamma$. Phần tử $\gamma$ này đóng vai trò của giải thức $\beta$ trong chứng minh của @thm:kumm-cyclic.
@@ -65,6 +71,9 @@ với các số nguyên nguyên tố cùng nhau $m, n$. Vậy mọi bộ ba số
 Phần tử $\beta = x + yi$ có chuẩn 1, nên $\beta = \gamma/\sigma(\gamma)$ theo @thm:kumm-hilbert90. Nhân $\gamma$ với một số hữu tỉ khác không không làm thay đổi $\gamma/\sigma(\gamma)$. Vậy ta có thể lấy $\gamma = m + ni$ với các số nguyên nguyên tố cùng nhau $m, n$. Khi đó
 $$ \beta = \frac{m + ni}{m - ni} = \frac{(m + ni)^2}{m^2 + n^2} = \frac{m^2 - n^2 + 2mni}{m^2 + n^2} . $$
 Với bộ ba, áp dụng điều này cho điểm $(a/c, b/c)$.
+:::
+
+::: lean prop:kumm-pythagorean
 :::
 
 Với $(m, n) = (2, 1)$, điểm là $(3/5, 4/5)$, ứng với bộ ba $(3, 4, 5)$. Với $(3, 2)$, ta được $(5, 12, 13)$. Điểm $(-1, 0)$ đến từ $(m, n) = (0, 1)$.

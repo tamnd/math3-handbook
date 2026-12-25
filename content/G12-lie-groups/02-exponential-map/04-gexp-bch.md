@@ -106,6 +106,9 @@ For the Heisenberg algebra (@eq:gliea-heisenberg) $c = 2$, and $X * Y = X + Y + 
 Two Lie groups $G$ and $H$ are **locally isomorphic groups** if there is a diffeomorphism $f \colon U \to V$ between neighborhoods of $e$ in $G$ and in $H$, with $f(gh) = f(g) f(h)$ for all $g, h \in U$ with $gh \in U$.
 :::
 
+::: lean def:gexp-locally-isomorphic
+:::
+
 ::: corollary cor:gexp-local-group (Local isomorphism) {lean="none: the proof needs the Baker, Campbell and Hausdorff formula, which Mathlib does not have"}
 Two Lie groups are locally isomorphic exactly if their Lie algebras are isomorphic.
 :::

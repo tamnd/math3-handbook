@@ -6,7 +6,7 @@ title: Closed subschemes and nilpotents
 
 A closed set of $\operatorname{Spec} A$ is $V(I)$ for some ideal $I$, and many ideals give the same set. For the point $0$ on the line over $k$ we can take $(x)$, $(x^2)$ or $(x^3)$. As rings $k[x]/(x)$, $k[x]/(x^2)$ and $k[x]/(x^3)$ are different. So $\operatorname{Spec} A/I$ is a finer object than the closed set. By @cor:aff-duality the quotient map $A \to A/I$ gives a morphism $i : \operatorname{Spec} A/I \to \operatorname{Spec} A$. We call $\operatorname{Spec} A/I$ with this morphism the *closed subscheme of $\operatorname{Spec} A$ of the ideal $I$*. Chapter 4 gives the definition for all schemes.
 
-::: proposition prop:aff-closed (The closed subscheme of an ideal)
+::: proposition prop:aff-closed (The closed subscheme of an ideal) {lean="none: this library has the closed set of part 1, but not the sheaf map and the universal property"}
 Let $I$ be an ideal of $A$, let $X = \operatorname{Spec} A$, $Z = \operatorname{Spec} A/I$, and let $i : Z \to X$ be the morphism of $A \to A/I$.
 
 1. $i$ is a homeomorphism from $Z$ onto the closed set $V(I)$.
@@ -27,6 +27,9 @@ So the closed subschemes of $\operatorname{Spec} A$ keep the ideal, and not only
 The ring of **dual numbers** over a ring $R$ is $R[\varepsilon] = R[x]/(x^2)$, where $\varepsilon$ is the class of $x$. So $\varepsilon^2 = 0$, and each element is $a + b\varepsilon$ with unique $a, b \in R$.
 
 Let $I$ be a nilpotent ideal of a ring $A$, that is, $I^n = 0$ for some $n \ge 1$. Then $\operatorname{Spec} A$ is an **infinitesimal thickening** of its closed subscheme $\operatorname{Spec} A/I$. It is a thickening of *first order* if $I^2 = 0$.
+:::
+
+::: lean def:aff-thickening
 :::
 
 A nilpotent ideal lies in each prime ideal, so $V(I) = \operatorname{Spec} A$. A closed subscheme and its thickening have the same points and the same open sets, and they differ only in their functions. The schemes $\operatorname{Spec} k[\varepsilon]$ and $\operatorname{Spec}\mathbb{Z}/9$ are thickenings of first order of $\operatorname{Spec} k$ and $\operatorname{Spec}\mathbb{F}_3$, with the ideals $(\varepsilon)$ and $(3)$. The ring $\mathbb{Z}/9$ is not of the form $k[\varepsilon]$. The field $k$ would be the residue field $\mathbb{F}_3$, and then $3 = 0$ in $k[\varepsilon]$. But $3 \ne 0$ in $\mathbb{Z}/9$.

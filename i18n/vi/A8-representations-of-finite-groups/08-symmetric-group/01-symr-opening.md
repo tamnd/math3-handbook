@@ -1,7 +1,7 @@
 ---
 title: "Phân hoạch và các lớp"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/01-symr-opening.md
-source_hash: "15f480e1"
+source_hash: "d6bf25a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Cho $\sigma \in S_n$ có kiểu chu trình $\lambda$. Khi đó $|C_{S_n}(\sigma)
 Với $\tau \in S_n$, hoán vị $\tau\sigma\tau^{-1}$ có chu trình $(\tau a_1\ \tau a_2\ \dots\ \tau a_k)$ ứng với mỗi chu trình $(a_1\ a_2\ \dots\ a_k)$ của $\sigma$. Vậy $\tau$ giao hoán với $\sigma$ đúng khi $\tau$ biến mỗi chu trình của $\sigma$, cùng thứ tự vòng của nó, lên một chu trình của $\sigma$ có cùng độ dài. Để cho một $\tau$ như vậy, với mỗi $k$ ta chọn một hoán vị của $m_k$ chu trình độ dài $k$, và với mỗi chu trình này ta chọn ảnh của phần tử đầu tiên của nó trong chu trình đích. Các lựa chọn này là tự do, và chúng xác định $\tau$. Vậy có $\prod_k m_k!\, k^{m_k}$ phần tử như vậy. Cỡ của lớp suy ra từ định lý quỹ đạo và nhóm con ổn định (A3, @thm:act-orbit-stabilizer).
 :::
 
+::: lean prop:symr-centralizer-order
+:::
+
 Điều này khớp với A3, @prop:alt-class-size. Các lớp của $S_n$ phủ kín nhóm, nên
 $$ \sum_{\lambda} \frac{1}{z_\lambda} = 1 , $$
 với tổng chạy trên các phân hoạch của $n$. Với các hàm lớp $\varphi$ và $\psi$ trên $S_n$, viết $\varphi(\lambda)$ cho giá trị tại một hoán vị có kiểu chu trình $\lambda$. Khi đó tích trong của Chương 3 là
@@ -66,6 +69,9 @@ Với $n = 5$, các cỡ lớp là $24, 30, 20, 20, 15, 10$ và $1$, theo thứ 
 
 ::: definition def:symr-young-diagram (Biểu đồ Young)
 Cho $\lambda$ là một phân hoạch của $n$ có $k$ phần. **Biểu đồ Young** của $\lambda$ là tập các ô $(i, j)$ với $1 \le i \le k$ và $1 \le j \le \lambda_i$. Ta vẽ nó với $\lambda_i$ ô ở hàng $i$, các hàng xếp từ trên xuống dưới, và mọi hàng bắt đầu ở cùng một cột.
+:::
+
+::: lean def:symr-young-diagram
 :::
 
 Cột $j$ của biểu đồ có $\lambda'_j = |\{i : \lambda_i \ge j\}|$ ô. Các độ dài cột này tạo thành phân hoạch liên hợp $\lambda'$ của $n$, và biểu đồ của $\lambda'$ là ảnh phản xạ của biểu đồ của $\lambda$ qua đường chéo của nó. Chẳng hạn, $(3, 1, 1)' = (3, 1, 1)$ và $(3, 2)' = (2, 2, 1)$. Vì phản xạ hai lần cho lại biểu đồ ban đầu, $\lambda'' = \lambda$. Ta thường đồng nhất một phân hoạch với biểu đồ của nó.

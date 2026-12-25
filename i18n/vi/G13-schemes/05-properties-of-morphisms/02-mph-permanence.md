@@ -1,7 +1,7 @@
 ---
 title: "Các tính chất của cấu xạ"
 source: content/G13-schemes/05-properties-of-morphisms/02-mph-permanence.md
-source_hash: "f5e2c6ae"
+source_hash: "84f61445"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Cho $V$ là afin và $y \in V$. Chọn $i$ với $y \in V_i$. Theo phần 3 củ
 Một cấu xạ $f : X \to Y$ là một **cấu xạ tựa compact** nếu $f^{-1}(V)$ là tựa compact với mỗi tập mở afin $V$ của $Y$. Nó là một *cấu xạ tựa tách* nếu mỗi $f^{-1}(V)$ là một lược đồ tựa tách (@def:schm-qcqs).
 :::
 
+::: lean def:mph-quasi-compact
+:::
+
 Đây là điều kiện mà @prop:fpr-image cần. Nếu $X$ là một lược đồ Noether thì mỗi tập con của $X$ đều tựa compact, nên mỗi cấu xạ từ $X$ đều tựa compact và tựa tách. Vậy các điều kiện này chỉ có thể không đúng ở bên ngoài thế giới Noether hoặc với các hợp vô hạn.
 
 ::: example ex:mph-quasi-compact (Hai cấu xạ không tựa compact)
@@ -58,6 +61,9 @@ Một cấu xạ $f : X \to Y$ là một **cấu xạ tựa compact** nếu $f^{
 
 ::: definition def:mph-affine (Cấu xạ afin)
 Một cấu xạ $f : X \to Y$ là một **cấu xạ afin** nếu $f^{-1}(V)$ là afin với mỗi tập mở afin $V$ của $Y$.
+:::
+
+::: lean def:mph-affine
 :::
 
 Mỗi cấu xạ $\operatorname{Spec} B \to \operatorname{Spec} A$ là afin, vì nghịch ảnh của một tập mở afin $V$ là lược đồ afin $\operatorname{Spec} B \times_{\operatorname{Spec} A} V$ (@lem:fpr-affine). Các phép nhúng đóng là afin theo @cor:fpr-closed-pieces. Phép chiếu $\mathbb{A}^n_S \to S$ là afin.
@@ -91,6 +97,9 @@ Các tính chất tựa compact, tựa tách và afin được bảo toàn khi l
 *Hợp thành.* Cho $f : X \to Y$ và $g : Y \to S$ là các cấu xạ và $V \subseteq S$ là afin và mở. Nếu $f$ và $g$ là afin thì $g^{-1}(V)$ là afin, và $f^{-1}(g^{-1}(V))$ cũng vậy. Nếu $f$ và $g$ là tựa compact thì $g^{-1}(V)$ là một hợp hữu hạn của các tập mở afin $V_j$. Vậy $f^{-1}(g^{-1}(V))$ là hợp hữu hạn của các tập tựa compact $f^{-1}(V_j)$. Với các cấu xạ tựa tách, phần 2 của @exr:mph-quasi-compact-base-change xét cả hợp thành lẫn đổi cơ sở.
 
 *Đổi cơ sở.* Cho $X \to S$ có tính chất đó và cho $S' \to S$ là một cấu xạ. Phủ $S'$ bằng các tập mở afin $T_i$ có ảnh nằm trong các tập mở afin $V_i$ của $S$. Nghịch ảnh của $T_i$ trong $X_{S'}$ là $X_i \times_{V_i} T_i$, trong đó $X_i$ là nghịch ảnh của $V_i$ trong $X$. Theo @thm:mph-affine-local, chỉ cần xét một $i$. Vậy cho $S = \operatorname{Spec} A$ và $S' = \operatorname{Spec} A'$. Nếu $X = \operatorname{Spec} B$ thì $X_{S'} = \operatorname{Spec}(B \otimes_A A')$ là afin. Trường hợp tựa compact là phần 1 của @exr:mph-quasi-compact-base-change.
+:::
+
+::: lean prop:mph-permanence
 :::
 
 ::: check chk:mph-permanence

@@ -16,6 +16,9 @@ $$ \mathbf{A} \cdot \mathbf{w} = m\bigl( \lvert\mathbf{v}\rvert^2(\mathbf{x} \cd
 Put $\mathbf{x} = \mathbf{w}$ and let $\mathbf{v} = s\mathbf{n}$ with a unit vector $\mathbf{n}$ orthogonal to $\mathbf{w}$. The right side is $ms^2\lvert\mathbf{w}\rvert^2 - k\lvert\mathbf{w}\rvert$, which has degree $2$ in $s$. So the two functions are different.
 :::
 
+::: lean prop:symn-not-from-space
+:::
+
 The function $f$ in the statement also covers fields that keep $L$ up to a time derivative, as in @prop:symn-up-to-derivative. There $X$ and $f$ may also depend on $t$, and the same proof holds at each fixed time. The proposition speaks only of fields on $Q$. The symmetry of $\mathbf{A}$ mixes positions and velocities, and Chapter 7 builds the tools for it. Chapter 8 shows that $\mathbf{M}$ and $\mathbf{A}$ close under the Poisson bracket, as the generators of a larger group do.
 
 ## Orbits of one energy
@@ -29,6 +32,9 @@ $$ \mathbf{M} \cdot \mathbf{D} = 0 , \qquad \lvert\mathbf{M}\rvert^2 + \lvert\ma
 
 ::: proof
 The axis is given in @thm:nwtn-kepler-orbit, and the period $2\pi\sqrt{ma^3/k}$ in @prop:nwtn-third-law depends only on $a$. For $0 \le e < 1$, a start at the distance $r = a(1 - e)$ with a velocity orthogonal to $\mathbf{x}$ and $\frac12mv^2 = E + k/r$ is possible, since $E + k/r = \frac{k(1 + e)}{2a(1 - e)} > 0$. Then $M^2 = m^2r^2v^2 = mka(1 - e^2)$, and @eq:nwtn-p-e gives the eccentricity $e$. The vectors $\mathbf{A}$ and $\mathbf{M}$ are orthogonal by @thm:nwtn-runge-lenz. By @cor:nwtn-orbit-from-a and @eq:nwtn-p-e, $\lvert\mathbf{A}\rvert^2 = k^2e^2 = k^2 + 2E\lvert\mathbf{M}\rvert^2/m$. Multiply this by $m/(-2E)$.
+:::
+
+::: lean prop:symn-same-axis
 :::
 
 A family of such orbits is in @fig:symn-same-axis.

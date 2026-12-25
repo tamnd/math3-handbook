@@ -10,6 +10,9 @@ The quaternion algebras share two properties with the matrix rings $M_n(k)$: the
 An algebra $A$ over $k$ is a **central simple algebra** over $k$ when $A$ has finite dimension over $k$, $A$ is a simple ring (@def:artw-simple-ring), and the center of $A$ is $k = k \cdot 1$. A **division algebra** over $k$ is an algebra of finite dimension over $k$ that is a division ring. It is central when its center is $k$.
 :::
 
+::: lean def:csa-central-simple
+:::
+
 So $M_n(k)$ is central simple over $k$, by @thm:artw-matrix-simple and @exr:artw-center-mnd. Each quaternion algebra $(a, b)_k$ is central simple by @prop:csa-quaternion-simple. The field $\mathbb{C}$ is simple, but its center is $\mathbb{C}$, so it is not central simple over $\mathbb{R}$. The algebra $k \times k$ has center $k \times k$, and it is not simple.
 
 Let $A$ be central simple over $k$. It is left Artinian, since its left ideals are subspaces, so $A \cong M_n(D)$ for a division ring $D$ by @thm:artw-wedderburn. The center of $M_n(D)$ is the center of $D$, by @exr:artw-center-mnd. The isomorphism is $k$-linear, so $k \subseteq Z(D)$ and $Z(D) \cong Z(A) = k$. So $D$ is a central division algebra over $k$, and
@@ -28,6 +31,9 @@ Let $A$, $B$ and $C$ be algebras, and let $f : A \to C$ and $g : B \to C$ be hom
 The map $(a, b) \mapsto f(a)g(b)$ is bilinear, so @thm:tnsm-universal gives a linear map $h$. Then $h(1 \otimes 1) = 1$, and
 $$ h(a \otimes b)\, h(a' \otimes b') = f(a)g(b)f(a')g(b') = f(a)f(a')g(b)g(b') = h(aa' \otimes bb') . $$
 Both sides of $h(xy) = h(x)h(y)$ are bilinear in $x$ and $y$, and the pure tensors span $A \otimes B$. So $h$ is a homomorphism. It is unique, since its values on the pure tensors are fixed.
+:::
+
+::: lean lem:csa-commuting
 :::
 
 In the next theorem $B$ can have infinite dimension, for example a field $K \supseteq k$.

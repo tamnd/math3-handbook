@@ -9,6 +9,9 @@ The [[siegel-set|**Siegel set**]] of $SL(n, \mathbb{R})$ is the set $\mathfrak{S
 $$ \frac{a_i}{a_{i + 1}} \le \frac{2}{\sqrt3} \quad (1 \le i < n) , \qquad |n_{ij}| \le \frac12 \quad (i < j) . $$ {#eq:mahl-siegel-set}
 :::
 
+::: lean def:mahl-siegel-set
+:::
+
 The conditions are independent of each other. This makes $\mathfrak{S}$ easy to integrate over. In terms of the basis $v_1, \dots, v_n$ in the columns of $g$, the number $a_i$ is the distance from $v_i$ to the span of $v_1, \dots, v_{i - 1}$. The first condition says that these distances do not decrease too fast.
 
 ::: theorem thm:mahl-siegel (Reduction of bases) {lean="none: Siegel sets are not in Mathlib"}

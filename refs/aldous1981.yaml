@@ -1,0 +1,12 @@
+key: aldous1981
+type: article
+authors: [David J. Aldous]
+title: Representations for partially exchangeable arrays of random variables
+journal: Journal of Multivariate Analysis
+volume: 11
+number: 4
+year: 1981
+pages: 581-598
+doi: 10.1016/0047-259X(81)90099-3
+open: false
+note: Describes the random arrays whose distribution does not change when rows and columns are permuted.

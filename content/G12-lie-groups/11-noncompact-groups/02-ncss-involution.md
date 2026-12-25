@@ -10,6 +10,9 @@ $$ \kappa_\theta(X, Y) = -\kappa(X, \theta Y) $$ {#eq:ncss-kappa-theta}
 is positive definite. Its eigenspaces are $\mathfrak{k} = \{X : \theta X = X\}$ and $\mathfrak{p} = \{X : \theta X = -X\}$.
 :::
 
+::: lean def:ncss-cartan-involution
+:::
+
 The form $\kappa_\theta$ is symmetric because automorphisms keep $\kappa$ (@prop:kill-iso). The identity is a Cartan involution exactly if $\kappa$ is negative definite. Then $\mathfrak{p} = 0$. By @thm:lhaa-compact-algebra this is the case of a compact Lie algebra.
 
 ::: lemma lem:ncss-brackets (The two parts) {lean="none: the proof is long and is left to a later pass"}

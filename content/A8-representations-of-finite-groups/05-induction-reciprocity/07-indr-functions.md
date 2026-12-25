@@ -16,6 +16,9 @@ If $f \in F$, then $(g \cdot f)(hx) = f(hxg) = \sigma(h)f(xg)$, so $g \cdot f \i
 The right cosets $Hg_i^{-1}$ cover $G$, and $f(hg_i^{-1}) = \sigma(h)f(g_i^{-1})$. So $f \mapsto (f(g_i^{-1}))_i$ is a bijection $F \to W^t$, and $\dim F = [G : H]\dim W$. If $\Psi(f) = 0$, then each $f(g_i^{-1})$ is $0$, since the sum $\bigoplus_i g_i \otimes W$ is direct. So $f = 0$, and $\Psi$ is an injective map between spaces of the same dimension.
 :::
 
+::: lean prop:indr-function-model
+:::
+
 For $H = 1$ and $W = \mathbb{C}$, $F$ is the space of all functions on $G$, and $g \cdot \delta_y = \delta_{yg^{-1}}$ for the indicator $\delta_y$ of $y$. The map $\Psi$ sends $\delta_y$ to the basis vector $e_{y^{-1}}$ of $\mathbb{C}[G]$. So $\operatorname{Ind}_1^G 1$ is the regular representation, in both models.
 
 The function model gives the second adjunction. For a representation $V$ of $G$, the map $\phi \mapsto (v \mapsto \phi(v)(1))$ is an isomorphism $\operatorname{Hom}_G(V, F) \cong \operatorname{Hom}_H(\operatorname{Res}V, W)$. Its inverse sends $\alpha$ to $v \mapsto (x \mapsto \alpha(xv))$. So $\operatorname{Ind}$ is a right adjoint of $\operatorname{Res}$ as well as a left adjoint. For an infinite group and a subgroup of infinite index, the two models differ.

@@ -14,6 +14,9 @@ The chain $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ of left ideals stops,
 A nilpotent left ideal is nil, and a nil left ideal lies in $J$ by @prop:jrad-nil-in-radical. Since $J$ is nilpotent, it is the largest left ideal of both kinds.
 :::
 
+::: lean thm:jrad-artinian-nilpotent
+:::
+
 Each simple module is killed by $J$, so the simple $R$-modules are the simple $R/J$-modules. The next theorem shows that $R/J$ is semisimple, so Chapter 11 lists them.
 
 ## The quotient is semisimple
@@ -29,6 +32,9 @@ Let $R$ be a left Artinian ring and $J = J(R)$.
 1. The ring $R/J$ is left Artinian, as a quotient of $R$ (@prop:flen-extension). Let $L/J$ be a nilpotent left ideal of $R/J$, with $L^m \subseteq J$. With $J^k = 0$ from @thm:jrad-artinian-nilpotent, $L^{mk} \subseteq J^k = 0$, so $L$ is nilpotent and $L \subseteq J$. So $L/J = 0$, and $R/J$ is semisimple by @thm:artw-no-nilpotent.
 
 2. If $J = 0$, then $R \cong R/J$ is semisimple by 1. If $R$ is semisimple, then $J$ is a nilpotent left ideal by @thm:jrad-artinian-nilpotent, so $J = 0$ by @thm:artw-no-nilpotent.
+:::
+
+::: lean thm:jrad-semisimple-quotient
 :::
 
 So a ring is semisimple exactly when it is left Artinian with $J(R) = 0$, since a semisimple ring has finite length (@cor:ssm-ring-finite). Both conditions are needed: $\mathbb{Z}$ has $J = 0$ and is not Artinian, and $T_2(k)$ is Artinian with $J \neq 0$.

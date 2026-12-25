@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương và các thương compact"
 source: content/G12-lie-groups/12-lattices/07-mahl-cocompact.md
-source_hash: "0ae37d91"
+source_hash: "ce4aa8b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nếu $x, y, z$ là các số nguyên với $x^2 + y^2 = 3z^2$ thì $x = y = z =
 
 ::: proof
 Giả sử có một nghiệm khác $(0, 0, 0)$, và lấy một nghiệm có $\max(|x|, |y|, |z|)$ nhỏ nhất có thể. Một số chính phương có số dư $0$ hoặc $1$ khi chia cho $3$. Vậy $3 \mid x^2 + y^2$ chỉ có thể xảy ra nếu $3 \mid x$ và $3 \mid y$. Khi đó $9 \mid 3z^2$, nên $3 \mid z$. Bây giờ $(x/3, y/3, z/3)$ là một nghiệm nhỏ hơn, và đây là một mâu thuẫn.
+:::
+
+::: lean lem:mahl-no-zero
 :::
 
 Cho $Q$ là một dạng toàn phương theo $n$ biến có hệ số nguyên, và cho

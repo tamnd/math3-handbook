@@ -12,6 +12,9 @@ Let $R$ be left Artinian. Then $R$ has finite length as a left module by @thm:jr
 A left Artinian ring $R$ is a **basic ring** when, in a decomposition $R = Re_1 \oplus \dots \oplus Re_m$ into principal indecomposable modules, no two of the $Re_i$ are isomorphic. A basic algebra over a field is a basic ring that is a finite dimensional algebra.
 :::
 
+::: lean def:mrt-basic-algebra
+:::
+
 A division ring is basic, with $m = 1$. So is a product $D_1 \times \dots \times D_m$ of division rings: the unit $e_i$ of $D_i$ acts as $1$ on $Re_i = D_i$ and as $0$ on $Re_j$ for $j \neq i$. The ring $M_2(k)$ is not basic: $M_2(k)E_{11} \cong M_2(k)E_{22}$, as both are the column module $k^2$.
 
 ::: theorem thm:mrt-basic (The basic ring of a Morita class) {lean="none: the proof rests on the corollary on corner rings, which is not in Lean yet"}

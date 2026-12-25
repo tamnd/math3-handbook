@@ -57,6 +57,9 @@ example (K L : Type*) [Field K] [Field L] [Algebra K L] [FiniteDimensional K L]
 ```
 :::
 
+::: lean exr:ftgt-lean-card-aut
+:::
+
 ::: exercise exr:ftgt-dedekind-embeddings {level=3}
 Let $L/K$ be a finite extension, $M$ a field, and $\sigma_1, \dots, \sigma_n \colon L \to M$ distinct field homomorphisms that agree on $K$.
 

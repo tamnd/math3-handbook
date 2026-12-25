@@ -1,7 +1,7 @@
 ---
 title: Những ví dụ đầu tiên
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "4f208b58"
+source_hash: "26f73e1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $M$ là một $n$-đa tạp trơn và $W \subseteq M$ là một tập mở. 
 
 ::: proof
 $W$ Hausdorff và đếm được thứ hai, vì nó là một không gian con của $M$. Tập $U \cap W$ mở trong $U$, nên $\varphi(U \cap W)$ mở trong $\mathbb{R}^n$, và thu hẹp của $\varphi$ là một phép đồng phôi từ $U \cap W$ lên tập đó. Các miền này phủ $W$. Ánh xạ chuyển của hai bản đồ thu hẹp là thu hẹp của một ánh xạ chuyển của $M$ trên một tập mở, nên nó trơn.
+:::
+
+::: lean prop:smf-open-subset
 :::
 
 Vậy mỗi tập mở của $\mathbb{R}^n$ là một đa tạp trơn, và mỗi tập mở của $S^2$ cũng vậy, chẳng hạn $S^2$ bỏ đi hai cực.
@@ -58,6 +61,9 @@ với $(U_i, \varphi_i)$ là các bản đồ trơn của $M_i$, tạo thành m�
 Một tích hữu hạn các không gian Hausdorff là Hausdorff, và một tích hữu hạn các không gian đếm được thứ hai là đếm được thứ hai: các tích của những tập trong các cơ sở đếm được tạo thành một cơ sở đếm được. Tích của các phép đồng phôi $\varphi_i \colon U_i \to \varphi_i(U_i)$ là một phép đồng phôi từ tập mở $U_1 \times \dots \times U_k$ lên tập mở $\varphi_1(U_1) \times \dots \times \varphi_k(U_k)$ của $\mathbb{R}^{n_1 + \dots + n_k}$. Các miền này phủ tích. Ánh xạ chuyển của hai bản đồ tích là
 $$ (\psi_1 \times \dots \times \psi_k) \circ (\varphi_1 \times \dots \times \varphi_k)^{-1} = (\psi_1 \circ \varphi_1^{-1}) \times \dots \times (\psi_k \circ \varphi_k^{-1}) , $$
 và một ánh xạ có các thành phần là những hàm trơn của các nhóm biến riêng rẽ thì trơn.
+:::
+
+::: lean prop:smf-product
 :::
 
 Đường tròn $S^1$ có hai bản đồ chiếu nổi của @sec:smf-charts, với $n = 1$. Nó cũng có các bản đồ góc. Ánh xạ $\theta \mapsto (\cos\theta, \sin\theta)$ là một phép đồng phôi từ $(0, 2\pi)$ lên $S^1 \setminus \{ (1, 0) \}$ và từ $(-\pi, \pi)$ lên $S^1 \setminus \{ (-1, 0) \}$. Các nghịch đảo $\alpha_0$ và $\alpha_\pi$ của chúng là các bản đồ. Trên nửa đường tròn trên, ánh xạ chuyển $\alpha_\pi \circ \alpha_0^{-1}$ là $\theta \mapsto \theta$, và trên nửa đường tròn dưới, nó là $\theta \mapsto \theta - 2\pi$. Vậy nó trơn, và tương tự nghịch đảo của nó trơn. @exr:smf-circle-charts chứng minh rằng các bản đồ góc tương thích với các bản đồ chiếu nổi. Vậy cả bốn bản đồ nằm trong cùng một cấu trúc trơn trên $S^1$.

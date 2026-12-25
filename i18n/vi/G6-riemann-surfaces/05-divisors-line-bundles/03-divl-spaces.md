@@ -1,7 +1,7 @@
 ---
 title: "Không gian L(D)"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "2021ab8d"
+source_hash: "24cf3fb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,7 +135,7 @@ func Basis(g, n int) []Monomial {
 
 Với một hàm $f = a(x) + b(x) \, y \neq 0$, chuẩn $N = f \cdot (f \circ \sigma) = a^2 - b^2 h$ là một đa thức theo $x$. Nó định vị các không điểm của $f$. Giả sử $a$ và $b$ không có nghiệm chung, và cho $r$ là một nghiệm bội $k$ của $N$. Nếu $b(r) = 0$ thì $a(r)^2 = N(r) = 0$, điều này bị loại trừ. Vậy $b(r) \neq 0$, và trên $x = r$, hàm $f$ triệt tiêu tại điểm $P = (r, - a(r)/b(r))$ và không ở đâu khác. Nếu $h(r) \neq 0$ thì $f(\sigma(P)) \neq 0$ và $x - r$ có cấp $1$ tại $P$, nên $\operatorname{ord}_P f = \operatorname{ord}_P N(x) = k$. Nếu $h(r) = 0$ thì $\sigma(P) = P$ và $x - r$ có cấp $2$ tại $P$, nên $2 \operatorname{ord}_P f = 2k$ và một lần nữa $\operatorname{ord}_P f = k$. Trong cả hai trường hợp, $P$ là một không điểm cấp $k$.
 
-::: algorithm alg:divl-divisor (Ước của một hàm)
+::: algorithm alg:divl-divisor (Ước của một hàm) {lean="none: thư viện này chỉ có cấp của các hàm của x, chưa có trường hợp a + b y"}
 Đầu vào: một hàm hữu tỉ $p/q$ trên $\mathbb{P}^1$ với các đa thức khác không $p$ và $q$, hoặc một hàm $a(x) + b(x) \, y \neq 0$ trên $y^2 = h(x)$, trong đó $\deg h = 2g + 1$ và $h$ có các nghiệm phân biệt. Mọi hệ số đều hữu tỉ.
 
 Đầu ra: ước, dưới dạng một danh sách các điểm kèm cấp.
@@ -145,9 +145,6 @@ Với một hàm $f = a(x) + b(x) \, y \neq 0$, chuẩn $N = f \cdot (f \circ \s
 3. Với mỗi nghiệm $r$ bội $m$ của $G$: nếu $h(r) \neq 0$, cộng $m$ vào cấp tại cả hai điểm $(r, \pm \sqrt{h(r)})$. Nếu $h(r) = 0$, cộng $2m$ vào cấp tại $(r, 0)$.
 4. Với mỗi nghiệm $r$ bội $k$ của $N_1 = a_1^2 - b_1^2 h$: cộng $k$ vào cấp tại $(r, - a_1(r)/b_1(r))$.
 5. Xuất các điểm của bước 3 và bước 4 kèm cấp của chúng, và $\infty$ kèm cấp $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$, trong đó đa thức nào bằng không thì được bỏ ra khỏi phép lấy cực đại.
-:::
-
-::: lean alg:divl-divisor
 :::
 
 Chương trình tính các ước chung lớn nhất và các bội một cách chính xác, và chỉ tính các nghiệm bằng số. Chẳng hạn, hàm $f = x - 1 + y$ trên $y^2 = x^5 - 1$ có chuẩn

@@ -1,7 +1,7 @@
 ---
 title: "Toán tử lấy trung bình"
 source: content/A8-representations-of-finite-groups/02-maschke/03-msk-averaging.md
-source_hash: "9381fa7b"
+source_hash: "8d22de62"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chứng minh định lý Maschke đã lấy trung bình một ánh xạ tuyến 
 Giả sử $\operatorname{char} k$ không chia hết $|G|$. **Phần tử lấy trung bình** của $k[G]$ là
 $$ e = \frac{1}{|G|} \sum_{g \in G} g . $$
 Trên một biểu diễn $V$, nó tác động bằng **toán tử lấy trung bình** $\rho(e) = \frac{1}{|G|}\sum_g \rho(g)$, còn gọi là toán tử Reynolds.
+:::
+
+::: lean def:msk-averaging
 :::
 
 Phần tử $e$ bằng $N/|G|$, với $N$ của @prop:msk-converse. Nó có ba tính chất.
@@ -39,6 +42,9 @@ $$ \dim V^G = \frac{1}{|G|}\sum_{g \in G} \operatorname{tr}\rho(g) . $$ {#eq:msk
 
 ::: proof
 Theo tính chất thứ ba, $\rho(e)$ là một phép chiếu có ảnh $V^G$. Trong một cơ sở gồm một cơ sở của $V^G$ rồi đến một cơ sở của $\ker\rho(e)$, ma trận của nó là ma trận chéo với $\dim V^G$ số một rồi đến các số không. Vậy $\operatorname{tr}\rho(e) = \dim V^G$, như một phần tử của $k$. Vết là tuyến tính, nên $\operatorname{tr}\rho(e) = \frac{1}{|G|}\sum_g \operatorname{tr}\rho(g)$. Trong đặc số $0$, số nguyên $\dim V^G$ được xác định bởi ảnh của nó trong $k$.
+:::
+
+::: lean prop:msk-invariants-dim
 :::
 
 Trong đặc số $p \nmid |G|$, cùng chứng minh ấy cho công thức dưới dạng một đẳng thức trong $k$, nên nó chỉ cho $\dim V^G$ theo mod $p$. Hàm $g \mapsto \operatorname{tr}\rho(g)$ là đặc trưng của $\rho$, và đây là lần đầu nó xuất hiện trong cuốn sách. Chương 3 chứng minh rằng nó xác định $V$ sai khác một tương đương trên $\mathbb{C}$.

@@ -63,6 +63,9 @@ example (K L : Type*) [Field K] [Field L] [Algebra K L] [FiniteDimensional K L] 
 Which result of this chapter does it give for a splitting field?
 :::
 
+::: lean exr:splf-lean-algebraic
+:::
+
 ::: exercise exr:splf-extension-count {level=3}
 Let $L/K$ be a finite extension and $M/K$ any extension. Show that there are at most $[L : K]$ homomorphisms $L \to M$ that fix $K$. (Hint: write $L = K(\gamma_1, \dots, \gamma_r)$, and use the second part of @thm:splf-extension one generator at a time, with the tower law.)
 :::

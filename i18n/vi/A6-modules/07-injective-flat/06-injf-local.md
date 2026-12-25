@@ -1,7 +1,7 @@
 ---
 title: Các tính chất địa phương
 source: content/A6-modules/07-injective-flat/06-injf-local.md
-source_hash: "303fa501"
+source_hash: "c048b419"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $R$ là một vành giao hoán và $M$ là một $R$-môđun.
 1. Cho $x \in M$ với $x \neq 0$. Tập $I = \{r \in R : rx = 0\}$ là một iđêan, và $1 \notin I$. Theo @prop:rquo-maximal-exists, $I$ nằm trong một iđêan tối đại $\mathfrak{m}$. Nếu $x/1 = 0$ trong $M_{\mathfrak{m}}$, thì $ux = 0$ với một $u \notin \mathfrak{m}$ nào đó. Nhưng khi đó $u \in I \subseteq \mathfrak{m}$, điều không thể xảy ra. Vậy $x/1 \neq 0$, và $M_{\mathfrak{m}} \neq 0$.
 
 2. Đặt $K = \ker f$. Dãy $0 \to K \to M \xrightarrow{f} N$ là khớp, nên theo @prop:injf-localization-exact, $0 \to K_{\mathfrak{m}} \to M_{\mathfrak{m}} \to N_{\mathfrak{m}}$ là khớp, và $\ker f_{\mathfrak{m}} \cong K_{\mathfrak{m}}$. Nếu $f$ là đơn ánh, thì $K = 0$ và mỗi $K_{\mathfrak{m}} = 0$. Nếu mỗi $f_{\mathfrak{m}}$ là đơn ánh, thì mỗi $K_{\mathfrak{m}} = 0$, và $K = 0$ theo phần 1. Với toàn ánh, đặt $C = N/f(M)$. Dãy khớp $M \to N \to C \to 0$ cho dãy khớp $M_{\mathfrak{m}} \to N_{\mathfrak{m}} \to C_{\mathfrak{m}} \to 0$, nên $f_{\mathfrak{m}}$ là toàn ánh khi và chỉ khi $C_{\mathfrak{m}} = 0$. Phần 1 kết thúc chứng minh như trước.
+:::
+
+::: lean thm:injf-local-global
 :::
 
 Các iđêan tối đại của $\mathbb{Z}$ là các iđêan $p\mathbb{Z}$. Vậy một nhóm abel bằng $0$ khi mỗi $A_{(p)}$ bằng $0$, và một đồng cấu nhóm abel là đơn ánh hay toàn ánh khi nó như vậy tại mỗi số nguyên tố. Một số nguyên tố là không đủ: $\mathbb{Z}/3$ có $(\mathbb{Z}/3)_{(2)} = 0$.

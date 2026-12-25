@@ -10,6 +10,9 @@ Let $G$ be a Lie group and $V$ a real or complex vector space of finite dimensio
 If $V$ is a Hilbert space of infinite dimension, then each $g$ must act by a bounded linear map, with $(gh)v = g(hv)$ and $ev = v$. The map $g \mapsto gv$ from $G$ to $V$ must be continuous for each $v \in V$.
 :::
 
+::: lean def:sutw-representation
+:::
+
 In finite dimension the condition for each $v$ is the same as the first one: apply it to the vectors of a basis. In this chapter each representation has finite dimension, except for the spaces of functions in Sections 6.6 and 6.7.
 
 A linear map $A \colon V \to W$ between two representations is a [$G$-map]{.idx} if $A(gv) = g(Av)$ for all $g$ and $v$. The representations are isomorphic if there is a bijective $G$-map. Invariant subspaces and irreducible representations are defined in @sec:lhaa-averaging. If $G$ is compact, then $V$ has an invariant scalar product (@thm:lhaa-averaging), and $V$ is a direct sum of irreducible representations (@cor:lhaa-complete-reducibility).
@@ -27,6 +30,9 @@ Let $V$ and $W$ be irreducible complex representations of $G$ of finite dimensio
 The kernel and the image of $A$ are invariant. If $A \ne 0$, then the kernel is $0$ and the image is $W$. In part 2 let $c$ be an eigenvalue of $A$. Then $A - c \cdot 1$ is a $G$-map that is not bijective, so it is $0$ by part 1.
 :::
 
+::: lean prop:sutw-schur
+:::
+
 This is [[schur-lemma|Schur's lemma]] for groups. If $V = V_1 \oplus \dots \oplus V_r$ with irreducible $V_i$, and $W$ is irreducible, then the $G$-maps $W \to V$ form a space whose dimension is the number of the $V_i$ that are isomorphic to $W$. So this number depends only on $V$. We call it the multiplicity of $W$ in $V$.
 
 ::: lemma lem:sutw-orthogonal (Orthogonal pieces) {lean="none: this library has not stated it yet"}
@@ -39,6 +45,9 @@ The orthogonal projection onto $W$ is a $G$-map, because $W$ and $W^\perp$ are i
 
 ::: definition def:sutw-character (Character)
 Let $V$ be a complex continuous representation of $G$ of finite dimension. The **character of a continuous representation** $V$ is the function $\chi_V \colon G \to \mathbb{C}$ for which $\chi_V(g)$ is the trace of $g$ on $V$.
+:::
+
+::: lean def:sutw-character
 :::
 
 The character is continuous, $\chi_V(e) = \dim V$, and $\chi_V(hgh^{-1}) = \chi_V(g)$. A function with the last property is called a [class function]{.idx}. Isomorphic representations have the same character. From the traces of block matrices we get

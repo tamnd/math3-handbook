@@ -1,0 +1,12 @@
+key: ogiwarawatanabe1991
+type: article
+authors: [Mitsunori Ogiwara, Osamu Watanabe]
+title: Polynomial-time bounded truth-table reducibility of NP sets to sparse sets
+venue: SIAM Journal on Computing
+volume: "20"
+number: "3"
+pages: 471-483
+year: 1991
+doi: 10.1137/0220030
+open: false
+note: Generalizes Mahaney's theorem to reductions with a bounded number of questions. The proof uses left sets and a pruned search down a tree of assignments.

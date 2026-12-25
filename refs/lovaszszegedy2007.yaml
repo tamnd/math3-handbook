@@ -1,0 +1,12 @@
+key: lovaszszegedy2007
+type: article
+authors: [László Lovász, Balázs Szegedy]
+title: Szemerédi's lemma for the analyst
+journal: Geometric and Functional Analysis
+volume: 17
+number: 1
+year: 2007
+pages: 252-270
+doi: 10.1007/s00039-007-0599-6
+open: false
+note: Puts the regularity lemma into analysis, and proves that the space of the limits of graphs is compact.

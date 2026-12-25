@@ -42,6 +42,9 @@ $$ R = L_1 \oplus \dots \oplus L_m \oplus L \oplus J' . $$
 Thus $J' \in \mathcal{J}$, and $J' \subsetneq J$ since $L \neq 0$. This contradicts the choice of $J$. So $J = 0$, and $R$ is a direct sum of minimal left ideals, which are simple left modules. So $R$ is semisimple. The second statement adds the converse shown above.
 :::
 
+::: lean thm:artw-no-nilpotent
+:::
+
 In every ring the left and two-sided versions agree. If $L$ is a nilpotent left ideal with $L^m = 0$, then $LR$ is a two-sided ideal, and $(LR)^m \subseteq L^m R = 0$, since $RL \subseteq L$. So for an algebra of finite dimension, @thm:artw-no-nilpotent is Wedderburn's condition. Without the Artinian condition the theorem fails: $\mathbb{Z}$ has no nilpotent ideal other than $0$, and it is not semisimple. Chapter 12 studies the largest nilpotent ideal of an Artinian ring, the Jacobson radical.
 
 The theorem also gives the converse of Maschke's theorem. Let $G$ be a finite group, $k$ a field with $\operatorname{char} k$ dividing $|G|$, and $s = \sum_{g \in G} g \in k[G]$. Then $hs = sh = s$ for each $h \in G$, so $ks$ is a two-sided ideal. Also $s^2 = \sum_{h} hs = |G| \, s = 0$. So $ks$ is a nonzero nilpotent ideal, and $k[G]$ is not semisimple. For example $\mathbb{F}_2[S_3]$ and $\mathbb{F}_3[S_3]$ are not semisimple, while $\mathbb{F}_5[S_3]$ is semisimple by Maschke's theorem. For $G = C_2$ and $k = \mathbb{F}_2$, $ks$ is the line $L = \{0, 1 + g\}$ of @prop:ssm-f2-c2.

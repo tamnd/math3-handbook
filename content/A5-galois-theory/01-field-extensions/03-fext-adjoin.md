@@ -10,6 +10,9 @@ The notation $\mathbb{Q}(\sqrt 2, \sqrt 3)$ of @sec:fext-examples names a field 
 Let $L/K$ be an extension and let $S \subseteq L$. The field $K(S)$ is the intersection of all subfields of $L$ that contain $K$ and $S$. For $S = \{\alpha_1, \dots, \alpha_n\}$ we write $K(\alpha_1, \dots, \alpha_n)$, and we say that $K(S)$ is obtained by adjoining $S$ to $K$. An extension $L/K$ is a **simple extension** when $L = K(\alpha)$ for one element $\alpha$.
 :::
 
+::: lean def:fext-adjoin
+:::
+
 By @sec:fext-extensions an intersection of subfields is a subfield. So $K(S)$ is the smallest subfield of $L$ that contains $K$ and $S$: it is one of the fields in the intersection, and it lies in each of them. The field depends on $L$ only through the elements of $S$: if $L \subseteq L'$, then $K(S)$ is the same in $L$ and in $L'$, by @prop:fext-adjoin-quotients below.
 
 Next to $K(S)$ sits the ring $K[S]$, the smallest subring of $L$ that contains $K$ and $S$. For one element, $K[\alpha]$ is the set of the values $f(\alpha)$ of the polynomials $f \in K[x]$. The next proposition describes $K(S)$ in the same way.
@@ -28,6 +31,9 @@ Let $L/K$ be an extension and $\alpha_1, \dots, \alpha_n \in L$.
 3. Each $K(T)$ lies in $K(S)$. The union $U$ of the $K(T)$ is a subfield, since any two elements of $U$ lie in a common $K(T \cup T')$. It contains $K$ and $S$, so $U = K(S)$.
 :::
 
+::: lean prop:fext-adjoin-quotients
+:::
+
 Part 2 says that we can adjoin elements one at a time, in any order. So $\mathbb{Q}(\sqrt 2, \sqrt 3) = \mathbb{Q}(\sqrt 2)(\sqrt 3)$ is the field of @sec:fext-examples: a field of the form $u + v\sqrt 3$ with $u, v \in \mathbb{Q}(\sqrt 2)$, which contains $\mathbb{Q}(\sqrt 2)$ and $\sqrt 3$, and lies in every subfield that contains them. In the same way $\mathbb{Q}(\sqrt[3]{2})$ is the field of the numbers $a + b\sqrt[3]{2} + c\sqrt[3]{4}$, and $\mathbb{F}_2(\alpha) = \mathbb{F}_4$.
 
 ## A field with two generators and one
@@ -42,6 +48,9 @@ $$ \theta^3 = 2\sqrt 2 + 3 \cdot 2 \cdot \sqrt 3 + 3 \cdot \sqrt 2 \cdot 3 + 3\s
 So $\theta^3 - 9\theta = 2\sqrt 2$ and $11\theta - \theta^3 = 2\sqrt 3$, that is
 $$ \sqrt 2 = \frac{\theta^3 - 9\theta}{2}, \qquad \sqrt 3 = \frac{11\theta - \theta^3}{2} . $$ {#eq:fext-sqrt2-from-theta}
 Both lie in $\mathbb{Q}(\theta)$, so $\mathbb{Q}(\sqrt 2, \sqrt 3) \subseteq \mathbb{Q}(\theta)$.
+:::
+
+::: lean prop:fext-sqrt2-sqrt3
 :::
 
 The idea of the proof works in many cases. The powers of $\theta$ are vectors in the space $\mathbb{Q}(\sqrt 2, \sqrt 3)$ of dimension 4. When $1, \theta, \theta^2, \theta^3$ are linearly independent, they span it, and every element is a polynomial in $\theta$. @sec:fext-finite-algebraic turns this into a program. Chapter 4 proves the primitive element theorem: in characteristic 0, every finite extension is simple. For example the program of @sec:fext-finite-algebraic shows that $\mathbb{Q}(\sqrt[3]{2}, \omega) = \mathbb{Q}(\sqrt[3]{2} + \omega)$.

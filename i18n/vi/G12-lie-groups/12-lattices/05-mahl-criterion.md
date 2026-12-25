@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Mahler"
 source: content/G12-lie-groups/12-lattices/05-mahl-criterion.md
-source_hash: "0061341f"
+source_hash: "bf8bf221"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong hai mục trước, nhóm đã cho sẵn và ta nghiên cứu thương. B�
 
 ::: definition def:mahl-space-of-lattices (Không gian các dàn)
 [[space-of-lattices|**Không gian các dàn đơn modula**]] là $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$. Điểm $g\,SL(n, \mathbb{Z})$ là dàn $g\mathbb{Z}^n$. Với $\Lambda \in X_n$, cho $\ell(\Lambda)$ là độ dài của một vectơ khác không ngắn nhất của $\Lambda$.
+:::
+
+::: lean def:mahl-space-of-lattices
 :::
 
 Từ *đơn modula* ở đây có nghĩa là đối thể tích bằng $1$. Tôpô là tôpô của thương: $\Lambda_k \to \Lambda$ khi và chỉ khi có các cơ sở của $\Lambda_k$ hội tụ đến một cơ sở của $\Lambda$. Điều này suy ra từ các lát cắt địa phương của @thm:gsub-quotient. Theo @thm:mahl-finite-volume, không gian $X_n$ có một độ đo xác suất $SL(n, \mathbb{R})$-bất biến duy nhất. Ta viết $\lambda_1$ cho nó. Một *dàn ngẫu nhiên* là một điểm ngẫu nhiên của $X_n$ với phân phối này.

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Wiener
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "991ffda7"
+source_hash: "c68b2547"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Bước 2 là một bất đẳng thức cực đại cho các khối. Phương 
 Các tổng riêng của chuỗi Wiener cho một dãy mô phỏng $\xi_0, \xi_1, \ldots$, với hạt giống numpy $6$, với các hàm sin đến (a) $k = 4$, (b) $k = 16$ và (c) $k = 256$. Quỹ đạo màu xám trong (a) và (b) là tổng của (c). Các số hạng đầu xác định hình dạng lớn, còn các số hạng sau thêm chi tiết.
 :::
 
-::: algorithm alg:bmc-wiener (Các tổng riêng bằng biến đổi sin nhanh)
+::: algorithm alg:bmc-wiener (Các tổng riêng bằng biến đổi sin nhanh) {lean="none: thư viện này chưa phát biểu biến đổi Fourier rời rạc của thuật toán"}
 Các tổng tại các thời điểm $j/m$ là các phần ảo của một biến đổi Fourier rời rạc độ dài $2m$, vì $\sin(k \pi j / m) = \operatorname{Im} e^{2 \pi i j k / (2m)}$. Với một số hạng có $k \ge 2m$, dùng $k - 2m$, vì hai hàm sin trùng nhau tại mọi thời điểm này. Vậy $n$ số hạng tại $m$ thời điểm cần cỡ $n + m \log m$ phép toán chứ không phải $n m$. Hàm `fourier` của gói là phép biến đổi đệ quy thông thường.
 
 ```go file=examples/P4/brownian/brownian.go region=wiener
@@ -87,9 +87,6 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (Phần phương sai còn thiếu)

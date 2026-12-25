@@ -3,7 +3,7 @@ title: Tổ hợp cực trị
 slug: extremal-combinatorics
 level: graduate
 year: 5
-budget: 510
+budget: 518
 prerequisites: [D4]
 lean_lib: D7
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-graph-limits
   - 12-hypergraph-containers
 source: content/D7-extremal-combinatorics/volume.yaml
-source_hash: "471fd024"
+source_hash: "bb118118"
 translator: agent
 reviewed_by: ""

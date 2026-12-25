@@ -1,7 +1,7 @@
 ---
 title: "Thương Verdier"
 source: content/A10-homological-algebra/11-triangulated-categories/06-tria-verdier.md
-source_hash: "4ddae7a0"
+source_hash: "ae498ce4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,14 @@ reviewed_by: ""
 Một *phạm trù con tam giác* $\mathcal{N}$ của một phạm trù tam giác $\mathcal{T}$ là một phạm trù con đầy chứa $0$ và đóng dưới các đẳng cấu và dưới các phép dịch chuyển $[1]$ và $[-1]$. Nếu nó chứa hai vật đầu tiên của một tam giác phân biệt, nó cũng chứa vật thứ ba. Nó là một **phạm trù con dày** nếu nó cũng chứa $X$ và $Y$ mỗi khi nó chứa $X \oplus Y$.
 :::
 
+::: lean def:tria-thick
+:::
+
 Theo TR2, khi đó nó chứa cả ba vật của một tam giác phân biệt nếu nó chứa hai vật bất kỳ trong số chúng. Với một phạm trù abel $\mathcal{A}$, các phức acyclic lập thành một phạm trù con dày của $\mathsf{K}(\mathcal{A})$. Tổng quát hơn, @exr:tria-kernel làm điều này cho mỗi hàm tử đồng điều.
 
 Ta muốn làm cho các vật của $\mathcal{N}$ trở thành không. Khi đó các cấu xạ có vật thứ ba trong $\mathcal{N}$ phải trở thành đẳng cấu, theo @prop:tria-five. Cho $S_{\mathcal{N}}$ là lớp các cấu xạ $s\colon X \to Y$ có một tam giác phân biệt $X \xrightarrow{s} Y \to N \to X[1]$ với $N \in \mathcal{N}$. Với các phức acyclic, $S_{\mathcal{N}}$ là lớp các tựa đẳng cấu (@cor:lexh-cone-qis).
 
-::: theorem thm:tria-verdier-quotient (Thương Verdier)
+::: theorem thm:tria-verdier-quotient (Thương Verdier) {lean="none: thư viện này chưa phát biểu phạm trù thương và tính chất phổ dụng của nó"}
 Cho $\mathcal{N}$ là một phạm trù con tam giác của $\mathcal{T}$.
 
 1. $S_{\mathcal{N}}$ có một phép tính phân thức.

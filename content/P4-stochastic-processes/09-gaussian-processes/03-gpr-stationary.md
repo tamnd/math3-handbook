@@ -20,7 +20,7 @@ A real process $(X_t)_{t \in T}$ is a **weakly stationary process** if $\mathbb{
 
 The function $r$ is also called the covariance of $X$. It is even, $r(0)$ is the variance of each $X_t$, and $|r(h)| \le r(0)$ by the Cauchy-Schwarz inequality.
 
-::: proposition prop:gpr-stationary (The two kinds of stationarity)
+::: proposition prop:gpr-stationary (The two kinds of stationarity) {lean="none: this library has not stated the part on Gaussian processes yet"}
 1. A stationary process with $\mathbb{E}[X_t^2] < \infty$ is weakly stationary.
 2. A weakly stationary Gaussian process is stationary.
 :::
@@ -28,9 +28,6 @@ The function $r$ is also called the covariance of $X$. It is even, $r(0)$ is the
 ::: proof
 1. The law of $X_t$ and the law of $(X_s, X_t)$ do not change under a common shift, so the mean is constant and the covariance depends only on $t - s$.
 2. The vectors $(X_{t_i + h})_i$ and $(X_{t_i})_i$ are Gaussian. They have the same mean vector, and the same covariance matrix with the entries $r(t_j - t_i)$. So they have the same law (@def:lind-gaussian-vector).
-:::
-
-::: lean prop:gpr-stationary
 :::
 
 Part 2 needs the Gaussian hypothesis. Let $X_t$, $t \in \mathbb{Z}$, be independent, with the law $\mathcal{N}(0, 1)$ for even $t$ and the values $\pm 1$ with probability $\frac12$ each for odd $t$. The mean is $0$ and $r(h) = \mathbf{1}\{h = 0\}$, but $X_0$ and $X_1$ have different laws.

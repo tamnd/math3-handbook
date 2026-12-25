@@ -1,7 +1,7 @@
 ---
 title: "Trường địa phương"
 source: content/T5-local-fields/02-completions/06-lcmp-local-fields.md
-source_hash: "77a12f0f"
+source_hash: "e5da428e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,8 +38,14 @@ Kế hoạch: từ 1 tới 2, ta phóng to một đĩa compact nhỏ bằng mộ
 *Từ 3 tới 1.* Cho $S$ là một hệ đại diện hữu hạn với $0 \in S$. Theo @thm:lcmp-expansion, mỗi phần tử của $\mathcal{O}_K$ đồng dư modulo $\pi^n$ với một trong hữu hạn tổng $s_0 + s_1\pi + \cdots + s_{n - 1}\pi^{n - 1}$ với $s_i \in S$. Vậy với mỗi $n$, hữu hạn đĩa bán kính $\lvert \pi \rvert^n$ phủ $\mathcal{O}_K$, và $\mathcal{O}_K$ là [[totally-bounded|hoàn toàn bị chặn]]. Nó đóng trong không gian đầy đủ $K$, nên nó compact (@cor:cpt-closed-totally-bounded). Mỗi $x \in K$ nằm trong tập $x + \mathcal{O}_K$, và tập này mở và compact.
 :::
 
+::: lean thm:lcmp-locally-compact
+:::
+
 ::: definition def:lcmp-local-field (Trường địa phương)
 Một **trường địa phương** là một trường $K$ với một giá trị tuyệt đối phi Archimedes không tầm thường thỏa mãn các điều kiện của @thm:lcmp-locally-compact. Vậy $K$ là đầy đủ, có định giá rời rạc và trường thặng dư hữu hạn. Các giá trị tuyệt đối tương đương cho cùng một trường địa phương.
+:::
+
+::: lean def:lcmp-local-field
 :::
 
 $\mathbb{Q}_p$ là một trường địa phương, và theo @prop:lcmp-laurent-field, $\mathbb{F}_q((t))$ cũng vậy với mỗi trường hữu hạn $\mathbb{F}_q$. Bổ sung đầy đủ của $\mathbb{F}_3(t)$ trong @ex:lcmp-f9 là một trường địa phương mà trường thặng dư có chín phần tử. Trường $\mathbb{C}((t))$ không phải là trường địa phương, mặc dù nó đầy đủ và có định giá rời rạc.
@@ -69,6 +75,9 @@ Các giá trị tuyệt đối tương đương cùng thuộc về một trườ
 ::: definition def:lcmp-normalized (Giá trị tuyệt đối chuẩn hóa)
 Cho $K$ là một trường địa phương mà trường thặng dư có $q$ phần tử. **Giá trị tuyệt đối chuẩn hóa** của $K$ là
 $$ \lvert x \rvert_K = q^{-v_K(x)} \quad (x \neq 0) , \qquad \lvert 0 \rvert_K = 0 . $$ {#eq:lcmp-normalized}
+:::
+
+::: lean def:lcmp-normalized
 :::
 
 Với $\mathbb{Q}_p$, đó là giá trị tuyệt đối thông thường $\lvert x \rvert_p$, với $\lvert p \rvert_p = \frac1p$. Trong $\mathbb{F}_q((t))$, ta có $\lvert t \rvert_K = \frac1q$. Trong bổ sung đầy đủ của $\mathbb{F}_3(t)$ tại $P = t^2 + 1$, ta có $\lvert P \rvert_K = \frac19$. Với cách chọn này, công thức tích của $\mathbb{F}_q(t)$ đúng mà không cần số mũ (@prop:labs-product-formula). Giá trị tuyệt đối chuẩn hóa còn đếm các lớp: với $x \in \mathcal{O}_K$ khác 0, số $\lvert x \rvert_K^{-1}$ là chỉ số của $x\mathcal{O}_K$ trong $\mathcal{O}_K$ (@exr:lcmp-index).

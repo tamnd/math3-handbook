@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/01-chain-complexes/exercises.md
-source_hash: "8a40df44"
+source_hash: "79f052b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,4 +102,7 @@ example {V : Type*} [Category V] [Abelian V] {A B : CochainComplex V ℤ}
     HomologicalComplex.homologyMap f i = HomologicalComplex.homologyMap g i := by
   sorry
 ```
+:::
+
+::: lean exr:chcx-lean-homotopy
 :::

@@ -96,3 +96,6 @@ example (p : ℕ) : (p : ZMod p) = 0 := by
   sorry
 ```
 :::
+
+::: lean exr:modr-frobenius-lean
+:::

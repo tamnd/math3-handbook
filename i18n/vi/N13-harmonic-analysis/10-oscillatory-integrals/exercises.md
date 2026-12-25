@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/10-oscillatory-integrals/exercises.md
-source_hash: "417c1964"
+source_hash: "e2dea7f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Gọi $C$ là số nhỏ nhất thỏa mãn $\big| \int_a^b e^{i\lambda\varphi(x
 
 ::: exercise exr:hos-lean {level=1 lean=true}
 Chứng minh trong Lean rằng hình tròn bán kính $10$ chứa đúng $317$ điểm nguyên.
+:::
+
+::: lean exr:hos-lean
 :::
 
 ## Cùng trao đổi

@@ -47,7 +47,7 @@ Let $\mu$ have the values $-1, 0, 2$ with the probabilities $0.4, 0.4, 0.2$. The
 Skorokhod embeddings with random levels, simulated from numpy seed $4$. (a) The law of @ex:dnsk-three-values with the levels $-1$ and $2$: three paths up to their exit times. (b) The uniform law on $[-1, 1]$: three paths, each with its own pair of levels, drawn in the colour of the path.
 :::
 
-::: algorithm alg:dnsk-embed (Embedding a law with finitely many values)
+::: algorithm alg:dnsk-embed (Embedding a law with finitely many values) {lean="none: this library has only one identity of the weights, not the embedding"}
 `Pair` draws the levels by @eq:dnsk-pair-law. `Embed` follows the path until its exit, with the test for a passage between two grid times from @alg:ctm-exit.
 
 ```go file=examples/P4/donsker/donsker.go region=embed
@@ -91,9 +91,6 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
     }
 }
 ```
-:::
-
-::: lean alg:dnsk-embed
 :::
 
 In $20000$ runs with the time step $0.01$ and seed $3$, the values $-1, 0, 2$ come with the fractions 0.4013, 0.4009 and 0.1977, and the mean of $\tau$ is 1.199. The program gives the end of the time step as $\tau$, which is a little too late.

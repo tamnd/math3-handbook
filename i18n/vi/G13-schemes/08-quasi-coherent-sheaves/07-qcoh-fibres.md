@@ -1,7 +1,7 @@
 ---
 title: "Các thớ thặng dư và hạng của chúng"
 source: content/G13-schemes/08-quasi-coherent-sheaves/07-qcoh-fibres.md
-source_hash: "ed50c06d"
+source_hash: "f02c7d19"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Trong tiếng Anh, thớ thặng dư của bó được gọi là “fibre”, c
 
 ::: definition def:qcoh-support (Giá của một bó)
 **Giá của một bó** môđun $\mathcal{F}$ là tập $\operatorname{Supp}\mathcal{F}$ gồm các điểm $x$ với $\mathcal{F}_x \ne 0$.
+:::
+
+::: lean def:qcoh-support
 :::
 
 Với $\widetilde{M}$, đó là giá của môđun $M$ (@def:lclz-support).

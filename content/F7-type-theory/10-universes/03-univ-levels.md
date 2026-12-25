@@ -60,6 +60,9 @@ Input: level expressions $l$ and $m$ in the variables $u_1, \dots, u_n$. Output:
 4. Return yes if step 3 succeeds in each case.
 :::
 
+::: lean alg:univ-levels
+:::
+
 ::: theorem thm:univ-level-decidable (Level constraints are decidable)
 @alg:univ-levels decides $l \le m$. So the relations $l \le m$ and $l \equiv m$ between level expressions are decidable.
 :::
@@ -68,6 +71,9 @@ Input: level expressions $l$ and $m$ in the variables $u_1, \dots, u_n$. Output:
 In a case $Z$, each valuation $\rho$ of the case gives a form of step 2 the same value as the expression, by induction on the expression. For $\mathrm{imax}\,l\,m$, the form of $m$ is $0$ or it has a part $u + k$ or a constant $c \ge 1$. In the first case the value of $m$ is 0, and in the other cases it is at least 1, since $u \ge 1$ in the case. So the rule of step 2 agrees with @def:univ-imax. Dropping $c$ keeps the value, since $u + k \ge k + 1 \ge c$.
 
 If step 3 succeeds, each part of the first form is at most a part of the second for each $\rho$ of the case, so $l \le m$ there. Suppose step 3 fails. If a part $u + k$ has no part $u + k'$ with $k' \ge k$, set $u = N$ and the other variables outside $Z$ to 1. The first form is at least $N + k$, and the second is at most the larger of a constant and $N + k - 1$, or a constant if $u$ is missing. For large $N$ this gives $[\![l]\!]_\rho > [\![m]\!]_\rho$. If $c$ fails, set all variables outside $Z$ to 1: the first form is at least $c$, and the second is $\max(d, 1 + k'_1, \dots) < c$. So $l \le m$ holds exactly when step 3 succeeds in each of the $2^n$ cases.
+:::
+
+::: lean thm:univ-level-decidable
 :::
 
 The check of step 3 is `leq` in `examples/F7/univ`:

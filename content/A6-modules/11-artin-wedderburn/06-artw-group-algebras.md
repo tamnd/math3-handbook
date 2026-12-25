@@ -70,6 +70,9 @@ The class sums $z_C = \sum_{g \in C} g$, one for each class $C$, form a basis of
 By Maschke's theorem $\mathbb{C}[G]$ is a semisimple $\mathbb{C}$-algebra. By @cor:artw-closed it is $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$ for some $r$, with $|G| = \sum n_i^2$. The center of $M_n(\mathbb{C})$ is $\mathbb{C} I$ (@prop:rng-matrix-center), so the center of the product has dimension $r$. Let $x = \sum_g a_g g$. For $h \in G$, $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. Since $G$ spans $\mathbb{C}[G]$, $x$ is central exactly when it commutes with each $h \in G$. As $G$ is a basis, this holds exactly when $a_{hgh^{-1}} = a_g$ for all $g$ and $h$, that is, when $g \mapsto a_g$ is constant on each conjugacy class (@def:act-conjugacy-class). The class sums are a basis of these $x$, so $r$ is the number of classes.
 :::
 
+::: lean thm:artw-sum-of-squares
+:::
+
 The trivial module gives one $n_i = 1$. For $S_3$, with $3$ classes, $6 = 1 + n_2^2 + n_3^2$ forces $1 + 1 + 4$. The groups $D_4$ and $Q_8$ both have $5$ classes, of sizes $1, 1, 2, 2, 2$. Then $8 = 1 + n_2^2 + \dots + n_5^2$ forces $8 = 1 + 1 + 1 + 1 + 4$, so
 $$ \mathbb{C}[D_4] \cong \mathbb{C}[Q_8] \cong \mathbb{C}^4 \times M_2(\mathbb{C}) . $$
 The groups are not isomorphic, since $D_4$ has $5$ elements of order $2$ and $Q_8$ has one (@fig:artw-dimensions). So the complex group algebra does not determine the group.

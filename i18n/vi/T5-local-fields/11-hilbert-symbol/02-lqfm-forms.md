@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương trên một trường"
 source: content/T5-local-fields/11-hilbert-symbol/02-lqfm-forms.md
-source_hash: "5e028318"
+source_hash: "b6ee4dab"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $Q$ là một dạng toàn phương không suy biến trên $V$.
 1. Một *nghiệm* của $Q$ là một vectơ $x \neq 0$ với $Q(x) = 0$. Một **dạng đẳng hướng** là một dạng có nghiệm. Một dạng không có nghiệm được gọi là *không đẳng hướng*.
 2. Ta nói rằng $Q$ *biểu diễn* $a \in K^\times$ nếu $Q(x) = a$ với một $x \in V$ nào đó. Một **dạng phổ dụng** là một dạng biểu diễn mọi phần tử của $K^\times$.
 3. Cho $H$ là dạng $xy$ trên $K^2$. Một **dạng hyperbolic** là một dạng tương đương với một tổng trực giao $H^m = H \perp \dots \perp H$ của $m \geq 0$ bản sao của $H$.
+:::
+
+::: lean def:lqfm-isotropic
 :::
 
 Dạng $H$ có ma trận với $0$ trên đường chéo và $\frac12$ ở hai vị trí còn lại. Vậy $d(H) = -\frac14 = -1$. Từ $xy = \bigl(\frac{x + y}2\bigr)^2 - \bigl(\frac{x - y}2\bigr)^2$ ta thấy rằng $H \cong \langle 1, -1 \rangle$.

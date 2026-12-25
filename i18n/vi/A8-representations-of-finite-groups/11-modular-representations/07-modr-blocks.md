@@ -1,7 +1,7 @@
 ---
 title: "Các khối"
 source: content/A8-representations-of-finite-groups/11-modular-representations/07-modr-blocks.md
-source_hash: "ac7b9439"
+source_hash: "22444d16"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một lũy đẳng trung tâm $f \ne 0$ là nguyên thủy nếu nó không là 
 
 ::: definition def:modr-block (Khối)
 Ta gọi **khối của một đại số nhóm** $k[G]$ ứng với $f_i$ là iđêan hai phía $B_i = k[G]f_i$. Khi đó $k[G] = B_1 \times \dots \times B_s$ như các vành.
+:::
+
+::: lean def:modr-block
 :::
 
 Một môđun $M$ bằng $f_1M \oplus \dots \oplus f_sM$, nên một môđun không phân tích được nằm trong một khối: một $f_i$ tác động trên nó như $1$, và các lũy đẳng còn lại như $0$. Khi đó $f_i$ tác động như $1$ trên mọi nhân tử hợp thành của nó. Vậy mỗi $P_j$ cùng các nhân tử của nó nằm trong một khối, và $C$ là ma trận chéo khối.

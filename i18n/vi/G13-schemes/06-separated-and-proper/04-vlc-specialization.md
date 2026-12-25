@@ -1,7 +1,7 @@
 ---
 title: "Phép đặc biệt hóa"
 source: content/G13-schemes/06-separated-and-proper/04-vlc-specialization.md
-source_hash: "9f6b4400"
+source_hash: "b4f6d6b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một xích các phép đặc biệt hóa. Điểm tổng quát $\eta$ của m�
 
 ::: definition def:vlc-specialization (Phép đặc biệt hóa)
 Cho $X$ là một lược đồ và $x, y \in X$. Điểm $x$ là một **điểm đặc biệt hóa** của $y$, và $y$ là một *điểm tổng quát hóa* của $x$, nếu $x \in \overline{\{y\}}$. Một tập con $T$ của $X$ là *ổn định qua đặc biệt hóa* nếu cùng với mỗi điểm, nó chứa mọi điểm đặc biệt hóa của điểm đó.
+:::
+
+::: lean def:vlc-specialization
 :::
 
 Trong $\operatorname{Spec} A$, iđêan nguyên tố $\mathfrak{q}$ là một điểm đặc biệt hóa của $\mathfrak{p}$ khi và chỉ khi $\mathfrak{p} \subseteq \mathfrak{q}$. Nếu $x$ nằm trong một tập mở $U$ thì mọi điểm tổng quát hóa của $x$ nằm trong $U$. Một ánh xạ liên tục $f$ biến một điểm đặc biệt hóa của $y$ thành một điểm đặc biệt hóa của $f(y)$.

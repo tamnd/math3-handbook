@@ -10,6 +10,9 @@ An algebra over $\mathbb{R}$ is a ring with a homomorphism from $\mathbb{R}$. Fo
 Let $S$ be a scheme. An **S-scheme** is a scheme $X$ together with a morphism $X \to S$, the *structure morphism*. An *$S$-morphism* from $X$ to $Y$ is a morphism $h : X \to Y$ for which the composite of $h$ with $Y \to S$ is the structure morphism of $X$. We write $\operatorname{Hom}_S(X, Y)$ for the set of the $S$-morphisms. If $S = \operatorname{Spec} A$, we also say *$A$-scheme* and *$A$-morphism*.
 :::
 
+::: lean def:fpr-over
+:::
+
 By @thm:aff-adjunction an $A$-scheme is a scheme $X$ with a homomorphism $A \to \Gamma(X, \mathcal{O}_X)$. So all rings $\mathcal{O}_X(U)$ are $A$-algebras, and the restrictions are $A$-linear. A morphism is an $A$-morphism exactly when its pullback of functions is $A$-linear. For a field this is the condition of @rem:lrs-linear. For $S = \operatorname{Spec} k$ we get the $k$-schemes and the $k$-morphisms of @sec:schm-points. Each scheme is a $\mathbb{Z}$-scheme in exactly one way (@cor:aff-canonical-map), and all morphisms are $\mathbb{Z}$-morphisms.
 
 ::: example ex:fpr-over (The same scheme over three bases)
@@ -30,6 +33,9 @@ Let $X$ and $Y$ be $S$-schemes. We look for the $S$-scheme whose points are the 
 
 ::: definition def:fpr-fibre-product (Fibre product of schemes)
 Let $f : X \to S$ and $g : Y \to S$ be morphisms of schemes. A **fibre product of schemes** $X$ and $Y$ over $S$ is a scheme $X \times_S Y$ with morphisms $p : X \times_S Y \to X$ and $q : X \times_S Y \to Y$ such that $f \circ p = g \circ q$, and with this universal property. For each scheme $T$ and all morphisms $a : T \to X$ and $b : T \to Y$ with $f \circ a = g \circ b$ there is exactly one morphism $h : T \to X \times_S Y$ with $p \circ h = a$ and $q \circ h = b$. We write $h = (a, b)$.
+:::
+
+::: lean def:fpr-fibre-product
 :::
 
 The definition says that the square in @fig:fpr-square is a pullback in the category of schemes. In terms of points with values in $T$ we have a bijection

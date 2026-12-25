@@ -45,7 +45,7 @@ That the integral does not depend on the metric can also be seen without a secti
 
 ## The Fubini-Study metric
 
-::: proposition prop:divl-fubini-study (The Fubini-Study metric on O(1))
+::: proposition prop:divl-fubini-study (The Fubini-Study metric on O(1)) {lean="none: this library has not stated the metric on O(1) and its curvature form yet"}
 On the bundle $O(1)$ on $\mathbb{P}^1$ the function $h_0 = 1/(1 + |z|^2)$ defines a hermitian metric. Its curvature satisfies
 $$ \frac{i}{2 \pi} \Theta = \frac{1}{\pi} \, \frac{dx \wedge dy}{(1 + |z|^2)^2} , \qquad \frac{1}{\pi} \int_{\mathbb{C}} \frac{dx \, dy}{(1 + x^2 + y^2)^2} = 1 . $$ {#eq:divl-fubini-study}
 :::
@@ -56,9 +56,6 @@ $$ \partial \log h_0 = - \frac{\bar{z} \, dz}{1 + z \bar{z}} , \qquad \Theta = -
 with $\frac{\partial}{\partial \bar{z}} \frac{\bar{z}}{1 + z \bar{z}} = \frac{1}{(1 + z \bar{z})^2}$ and @eq:sdf-area. Multiplication by $i/(2 \pi)$ gives the first formula. In polar coordinates the integral over the disc $|z| < R$ is
 $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} = \Big[ - \frac{1}{1 + r^2} \Big]_0^R = \frac{R^2}{1 + R^2} , $$ {#eq:divl-fs-disc}
 which tends to $1$ for $R \to \infty$.
-:::
-
-::: lean prop:divl-fubini-study
 :::
 
 So $\deg O(1) = 1$, as @eq:divl-degree-od says. The metric is natural: on the tautological bundle $O(-1)$ the vector $(z, 1)$ has the squared length $|z|^2 + 1$ in $\mathbb{C}^2$, and the dual metric is $h_0$. The density in @eq:divl-fubini-study is the area of the unit sphere under stereographic projection, divided by its total $4 \pi$. @fig:divl-fubini-study shows it. The metric $h_0^n$ on $O(n)$ has $n$ times the curvature, so its integral is $n$.

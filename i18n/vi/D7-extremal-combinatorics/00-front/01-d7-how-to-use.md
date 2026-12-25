@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D7-extremal-combinatorics/00-front/01-d7-how-to-use.md
-source_hash: "a70630d7"
+source_hash: "f1bf1712"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bây giờ hãy hỏi về mọi đồ thị không có tam giác, không chỉ 
 Cuốn sách này chứng minh câu trả lời cho $n$ lớn. Số đồ thị không có tam giác trên $n$ đỉnh là $2^{n^2/4 + o(n^2)}$. Hầu hết các đồ thị đó trở thành đồ thị hai phía sau khi ta xóa một ít cạnh. Chứng minh đặt tất cả các đồ thị này vào các container, tức là các “hộp chứa”. Số container rất nhỏ so với số đồ thị, và mỗi container có ít tam giác. Định lý cho ta các container này đúng với mọi đồ thị bị cấm có hai cạnh chung một đỉnh. Đó là định lý container cho siêu đồ thị, cột mốc của cuốn sách này. Balogh, Morris và Samotij đã tìm ra định lý này, và Saxton và Thomason cũng vậy. @fig:d7-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:d7-chapter-graph {fig=d7-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Chương 12, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng hoặc nêu tên chương thứ nhất. Điều này cũng đúng với các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Chương 12, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng một điều gì đó của chương thứ nhất. Một chương cũng có thể cần các chương mà từ đó có một đường đi theo các mũi tên tới nó, và khi đó hình không vẽ mũi tên riêng. Chương 3 và 9 chỉ cần các cuốn sách trước. Một vài mục nêu tên một kết quả trước đó chỉ để so sánh, và điều này không cho mũi tên nào. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
 :::
 
 ## Vì sao nên đọc
@@ -39,12 +39,12 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong D4
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ D4: mômen bậc nhất và bất đẳng thức cặp tập ở Chương 1, và bổ đề giao cắt ở Mục 2.5. Bạn cũng cần các đồ thị con của đồ thị ngẫu nhiên ở Chương 4, lựa chọn ngẫu nhiên phụ thuộc ở Chương 6 và bất đẳng thức hiệu bị chặn ở Chương 7. Chương 7 của cuốn sách này dùng các họ trải và hoa hướng dương từ Chương 12.
-- Từ D3: định lý Turán và các định lý gần với nó ở Chương 8, các trị riêng của một đồ thị ở Chương 10, và các đồ thị Paley ở Mục 11.4.
+- Từ D4: mômen bậc nhất và bất đẳng thức cặp tập ở Chương 1, và bổ đề giao cắt ở Mục 2.5. Bạn cũng cần các đồ thị con của đồ thị ngẫu nhiên ở Chương 4, lựa chọn ngẫu nhiên phụ thuộc ở Chương 6, bất đẳng thức hiệu bị chặn ở Chương 7 và các tập dưới ở Chương 8. Chương 7 của cuốn sách này dùng các họ trải và hoa hướng dương từ Chương 12.
+- Từ D3: định lý Turán và các định lý gần với nó ở Chương 8, các trị riêng của một đồ thị ở Chương 10, và các số chính phương modulo một số nguyên tố, định lý tình bạn và các đồ thị Paley ở Chương 11.
 - Từ D1: đếm bằng hai cách ở Chương 1, và định lý Ramsey ở Chương 14.
 - Từ A1: số chiều ở Chương 5, định thức ở Chương 7, và định lý phổ ở Chương 12.
-- Từ P1: kỳ vọng và các bất đẳng thức của nó ở Chương 4, và cận Chernoff ở Mục 10.3.
-- Từ N6 và P3, chỉ cho Chương 11: tích phân ở Chương 4 đến 7 của N6, kỳ vọng có điều kiện ở Chương 9 của P3, và sự hội tụ của martingale ở Chương 11 của P3.
+- Từ P1: kỳ vọng và các bất đẳng thức của nó ở Chương 4, và các cận Chernoff và Hoeffding ở Mục 10.3. Chương 11 của cuốn sách này còn dùng bổ đề Borel-Cantelli thứ nhất ở Mục 2.5 và luật mạnh số lớn ở Mục 10.4.
+- Từ N6 và P3, chỉ cho Chương 11: tích phân ở Chương 4 đến 8 của N6, kỳ vọng có điều kiện ở Chương 9 của P3, và sự hội tụ của martingale ở Chương 11 của P3.
 
 Bạn không cần lý thuyết trường hữu hạn, quy hoạch nửa xác định hay lý thuyết thông tin. Cuốn sách chứng minh những gì nó dùng từ các môn đó. Hãy làm bài kiểm tra @sec:d7-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -112,8 +112,8 @@ Phần IV, Chương 10 đến 12, làm việc với mọi đồ thị lớn cùn
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng đến, và chương trình của @fig:d7-chapter-graph kiểm tra điều này theo từng mục. Một vài mục nêu tên một kết quả trước đó chỉ để so sánh, và một lộ trình có thể bỏ kết quả ấy ra ngoài.
 
 - Lộ trình ngắn nhất tới cột mốc: Mục 1.1 đến 1.5 và 2.1 đến 2.4, và Chương 12 trừ Mục 12.8.
-- Lộ trình tới D8 Tổ hợp cộng tính: Mục 1.1 đến 1.5 và 2.1 đến 2.4, và Chương 4 và 5. Tiếp theo là Mục 9.1 đến 9.7, 12.1 đến 12.5 và 12.8.
-- Lộ trình tới D23 Hình học liên thuộc và phương pháp đa thức: Chương 3, 8 và 9.
-- Đồ thị dày: Chương 1, 2, 4, 5, 10 và 11.
+- Lộ trình tới D8 Tổ hợp cộng tính: Mục 1.1 đến 1.5, 2.1 đến 2.4 và 2.6, và Chương 4 và 5. Tiếp theo là Mục 9.1 đến 9.7, 12.1 đến 12.5 và 12.8.
+- Lộ trình tới D23 Hình học liên thuộc và phương pháp đa thức: Mục 6.1, và Chương 3, 8 và 9.
+- Đồ thị dày: Chương 1, 2, 4, 5, 10 và 11. Mục 10.7 còn dùng một bài tập của Chương 6, và bài tập này cần Mục 6.7.
 - Các hệ tập: Chương 6 đến 9.
 - Một khóa học một học kỳ gồm hai nửa. Nửa thứ nhất là Mục 1.1 đến 1.5, 2.1 đến 2.4, 3.1 đến 3.4, 4.1 đến 4.4 và 5.1 đến 5.5. Tiếp theo là Mục 6.1 đến 6.7, 8.1 đến 8.5, 9.1, 9.4, 9.5 và 12.1 đến 12.6. Khóa học kết thúc bằng cột mốc và các ứng dụng đầu tiên của nó.

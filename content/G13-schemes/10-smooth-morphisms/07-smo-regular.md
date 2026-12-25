@@ -10,6 +10,9 @@ A variety over an algebraically closed field is smooth at a point if its tangent
 A locally Noetherian scheme $X$ is *regular* at a point $x$ if $\mathcal{O}_{X,x}$ is a regular local ring (@def:rlr-regular-local). It is a **regular scheme** if it is regular at each point.
 :::
 
+::: lean def:smo-regular
+:::
+
 So $\operatorname{Spec} A$ is regular exactly when $A$ is a regular ring (@def:rlr-regular-ring). By a theorem of Serre the closed points are enough on a Noetherian scheme. A7 states this theorem without proof (@sec:rlr-regular-rings), and we do not use it.
 
 The schemes $\operatorname{Spec}\mathbb{Z}$, $\mathbb{A}^n_{\mathbb{Z}}$ and $\mathbb{A}^n_k$ are regular (@prop:rlr-polynomial). Regular is a property of the scheme $X$. Smooth is a property of a morphism $X \to S$. Over a field we can compare them, with the number $\operatorname{rk}_x\Omega_{X/k} = \dim_{\kappa(x)}\Omega_{X/k} \otimes \kappa(x)$.

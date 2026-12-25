@@ -1,7 +1,7 @@
 ---
 title: Tính bất khả quy trên trường số hữu tỉ
 source: content/A5-galois-theory/07-cyclotomic/03-cycl-irreducible.md
-source_hash: "9b4b63e3"
+source_hash: "2f14ecac"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ A4 đã chứng minh rằng $\Phi_p$ bất khả quy với $p$ nguyên tố, b�
 
 ::: theorem thm:cycl-irreducible (Các đa thức chia đường tròn bất khả quy)
 Với mọi $n \geq 1$, đa thức $\Phi_n$ bất khả quy trên $\mathbb{Q}$. Vậy $\Phi_n$ là đa thức tối tiểu của mỗi căn nguyên thủy bậc $n$ của đơn vị, và $[\mathbb{Q}(\zeta_n) : \mathbb{Q}] = \varphi(n)$.
+:::
+
+::: lean thm:cycl-irreducible
 :::
 
 Chứng minh có ba bước. Cho $\zeta$ là một căn nguyên thủy bậc $n$ của đơn vị và $f$ là đa thức tối tiểu của nó trên $\mathbb{Q}$. Bước thứ nhất đưa $f$ vào $\mathbb{Z}[x]$. Bước thứ hai chỉ ra rằng $\zeta^p$ là một nghiệm của $f$ với mọi số nguyên tố $p \nmid n$. Bước thứ ba đi tới mọi căn nguyên thủy bằng một dãy các lũy thừa bậc $p$ như vậy.

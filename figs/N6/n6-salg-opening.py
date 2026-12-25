@@ -37,10 +37,10 @@ ALT = ("(a) Rounded boxes A with the points 1, 2, 3, B with 4, 5, and C with 6, 
        "joined by lines.")
 
 
-OPTS = dict(size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="equal", ratios=(1.0, 1.0), alt=ALT)
+OPTS = dict(size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="equal", ratios=(1.0, 1.0))
 
 
-@figure("n6-salg-opening", **OPTS)
+@figure("n6-salg-opening", alt=ALT, **OPTS)
 def opening(a, b):
     for name, (x0, y0, x1, y1) in BOX.items():
         a.rounded_rect(x0, y0, x1, y1, 0.3, color="accent", width=0.6, fill=tint("accent", 0.88), layer=FILL)

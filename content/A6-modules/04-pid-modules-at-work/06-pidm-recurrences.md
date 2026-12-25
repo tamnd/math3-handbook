@@ -19,9 +19,12 @@ $$ M = M_1 \oplus \dots \oplus M_s, \qquad M_i = \{ m \in M : f_i m = 0 \} . $$
 This is the proof of @thm:minp-primary-decomposition, part 1, which uses only that $f$ kills the module. Let $q_i = f / f_i$. No irreducible polynomial divides all the $q_i$, so there are $s_i$ with $s_1q_1 + \dots + s_sq_s = 1$. Let $e_i = s_iq_i$. Each $m \in M$ is $m = \sum e_i m$, and $f_i e_i m = s_i f m = 0$, so $e_i m \in M_i$. If $m_1 + \dots + m_s = 0$ with $m_i \in M_i$, multiply by $e_j$: for $i \neq j$, $f_i$ divides $q_j$, so $e_j m_i = 0$, and $e_j m_j = m_j - \sum_{i \neq j} e_i m_j = m_j$. So $m_j = 0$, and the sum is direct.
 :::
 
+::: lean lem:pidm-primary
+:::
+
 ## The solutions of a linear recurrence
 
-::: theorem thm:pidm-recurrence (Linear recurrences)
+::: theorem thm:pidm-recurrence (Linear recurrences) {lean="none: this library has not stated the form of the solutions and their basis yet"}
 Let $k$ be a field of characteristic $0$, and let $f = (x - \lambda_1)^{m_1} \cdots (x - \lambda_s)^{m_s}$ with distinct nonzero $\lambda_i \in k$.
 
 1. $S_f = S_{(x - \lambda_1)^{m_1}} \oplus \dots \oplus S_{(x - \lambda_s)^{m_s}}$.

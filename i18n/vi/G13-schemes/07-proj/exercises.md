@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/07-proj/exercises.md
-source_hash: "7f446aae"
+source_hash: "c6e61b47"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Cho $C \subset \mathbb{P}^3$ trên $\mathbb{F}_p$ là đường bậc ba xoắn 
 
 ::: exercise exr:prj-lean {level=2 lean=true}
 Chứng tỏ trong Lean rằng một phép nhúng đóng, tiếp theo là một cấu xạ riêng, là một cấu xạ riêng. Suy ra rằng một lược đồ con đóng của $\operatorname{Proj} S_\bullet$ là riêng trên $\operatorname{Spec} S_0$ nếu $S_\bullet$ là một đại số hữu hạn sinh trên $S_0$.
+:::
+
+::: lean exr:prj-lean
 :::
 
 ## Cùng trao đổi

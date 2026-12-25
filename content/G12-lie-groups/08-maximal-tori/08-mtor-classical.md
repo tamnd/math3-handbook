@@ -40,6 +40,9 @@ The groups $SO(2n+1)$ and $Sp(n)$ have the same dimension, the same rank and iso
 A **regular element of a compact group** $G$, with $G$ a connected Lie group, is an element that lies in exactly one maximal torus of $G$. The other elements are [singular]{.idx}.
 :::
 
+::: lean def:mtor-regular
+:::
+
 ::: lemma lem:mtor-regular (Regular elements of a torus) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 For $x \in T$ the following are equivalent: $x$ is regular; $e^\alpha(x) \ne 1$ for all $\alpha \in \Phi$; the identity component of $Z_G(x)$ is $T$.
 :::

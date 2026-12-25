@@ -16,6 +16,9 @@ The functor $H^0$ sends $Q(f)$ to $f$ for $f\colon A \to B$ in $\mathcal{A}$. So
 If $H^i(X) = 0$ for $i \neq 0$, then $X \leftarrow \tau^{\le 0}X \to H^0(X)$ are quasi-isomorphisms by @prop:chcx-truncation.
 :::
 
+::: lean thm:dcat-embedding
+:::
+
 So we write $A$ for an object and for its complex. Between $A$ and a shifted object $B[n]$ there can be new morphisms, and they are known to us.
 
 ## Ext as morphisms
@@ -40,6 +43,9 @@ The last isomorphism is the composite with $Q(\varepsilon)^{-1}$. With an inject
 *Part 3.* Let $\varepsilon\colon P \to A$ be a projective resolution, $i\colon B \to E$ the inclusion, and let $\lambda\colon P_0 \to E$ and $k\colon P_1 \to B$ be as in @lem:exto-class, so $ik = \lambda d_1$ and $c(\xi) = -[k]$. The pair $(k, \lambda)$ is a morphism $P \to \operatorname{cone}(i)$. Its composite with $\varphi\colon \operatorname{cone}(i) \to A$ is $\varepsilon$, and its composite with $\pi\colon \operatorname{cone}(i) \to B[1]$ is $k$. So $h = Q(\pi)Q(\varphi)^{-1} = Q(k)Q(\varepsilon)^{-1}$, which is $[k] = -c(\xi)$.
 
 Now let $\mathcal{A}$ have only enough injectives. Let $\eta\colon B \to I$ and $\eta'\colon A \to K$ be injective resolutions, and let $p$ be the morphism $E \to A$. By @thm:resl-horseshoe, $E$ has a resolution with the terms $I^j \oplus K^j$, a differential $d(x, y) = (dx + \tau y, dy)$ and the first morphism $e \mapsto (\mu e, \eta'pe)$, where $\mu i = \eta$. Then $d\mu + \tau\eta'p = 0$. The lift $(0, \eta')$ of $1_A$ has the coboundary $\tau\eta'$, so $c(\xi) = \delta(1_A) = -[g]$, where $g\colon A \to I^1$ satisfies $gp = d\mu$. The maps $m(b, e) = \mu e$ on $\operatorname{cone}(i)$ satisfy $dm + md = \eta[1]\pi - g\varphi$, since $d$ has the sign $-1$ in $I[1]$. So $Q(\eta[1])h = Q(g)$, and $h$ is $[g] = -c(\xi)$.
+:::
+
+::: lean thm:dcat-ext
 :::
 
 The sign in part 3 comes from the order of the terms in the cone. It is $-1$ for every extension, so one often drops it. In this volume it stays, and it agrees with $H^i(h) = -\delta$ for complexes.

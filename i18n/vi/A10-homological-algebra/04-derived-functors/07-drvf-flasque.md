@@ -1,7 +1,7 @@
 ---
 title: "Bó nhão và phép dán"
 source: content/A10-homological-algebra/04-derived-functors/07-drvf-flasque.md
-source_hash: "188d8d55"
+source_hash: "c2f7e69e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:drvf-flasque (Bó nhão)
 Một bó $\mathcal{F}$ trên $X$ là một **bó nhão** khi ánh xạ thu hẹp $\mathcal{F}(X) \to \mathcal{F}(U)$ là toàn ánh với mọi tập mở $U \subseteq X$.
+:::
+
+::: lean def:drvf-flasque
 :::
 
 Nếu $\mathcal{F}$ là nhão, thì $\mathcal{F}|_U$ cũng vậy với mỗi tập mở $U$: một lát cắt trên $V \subseteq U$ mở rộng lên $X$, và do đó lên $U$. Mọi bó nằm trong một bó nhão. Bó $\prod_{x \in X} x_\ast\mathcal{F}_x$ có các lát cắt $\prod_{x \in U} \mathcal{F}_x$ trên $U$, và một lát cắt trên $U$ mở rộng bằng $0$. Các mầm cho một đơn cấu từ $\mathcal{F}$ vào nó. Vậy mọi bó có một giải thức nhão, tức là một giải thức như trong @thm:drvf-acyclic có các số hạng là bó nhão. Tên tiếng Pháp là "flasque", nghĩa là "nhão".
@@ -30,6 +33,9 @@ Cho $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$ là m�
 *Phần 2.* Hợp thành $\mathcal{G}(X) \to \mathcal{G}(U) \to \mathcal{H}(U)$ là toàn ánh theo phần 1. Nó phân tích qua $\mathcal{H}(X)$, nên $\mathcal{H}(X) \to \mathcal{H}(U)$ là toàn ánh.
 
 *Phần 3.* Cho $\mathcal{I}$ là nội xạ, và cho $u\colon \mathcal{I} \to \mathcal{P}$ là một đơn cấu vào một bó nhão. Vì $\mathcal{I}$ là nội xạ, có $r\colon \mathcal{P} \to \mathcal{I}$ với $ru = 1$. Với $s \in \mathcal{I}(U)$, mở rộng $u(s)$ thành $t \in \mathcal{P}(X)$. Khi đó $r(t)|_U = r(u(s)) = s$.
+:::
+
+::: lean lem:drvf-flasque-sequence
 :::
 
 ::: figure fig:drvf-flasque {fig=a10-drvf-flasque width=0.95}
@@ -59,6 +65,9 @@ $$ \cdots \to H^i(X, \mathcal{F}) \to H^i(U, \mathcal{F}) \oplus H^i(V, \mathcal
 Cho $\mathcal{F} \to \mathcal{G}$ là một giải thức nhão. Các dãy
 $$ 0 \to \mathcal{G}^n(X) \to \mathcal{G}^n(U) \oplus \mathcal{G}^n(V) \to \mathcal{G}^n(U \cap V) \to 0 , $$
 với các ánh xạ $s \mapsto (s|_U, s|_V)$ và $(s, t) \mapsto s|_{U \cap V} - t|_{U \cap V}$, là khớp. Ở hai vị trí đầu, đây là điều kiện bó cho phủ gồm $U$ và $V$. Ở vị trí cuối, mỗi lát cắt mở rộng lên $U$, vì $\mathcal{G}^n$ là nhão. Vậy ta có một dãy khớp ngắn các phức. Dãy khớp dài của nó là khẳng định cần chứng minh, theo @thm:drvf-flasque.
+:::
+
+::: lean thm:drvf-mayer-vietoris
 :::
 
 Đây là **dãy Mayer-Vietoris cho bó**.

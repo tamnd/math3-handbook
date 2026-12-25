@@ -13,6 +13,9 @@ Let $\theta \in \operatorname{Irr}(N)$. The **inertia group of a character** $\t
 $$ I_G(\theta) = \{g \in G : {}^g\theta = \theta\}. $$
 :::
 
+::: lean def:mck-inertia
+:::
+
 The inertia group is a subgroup, and it contains $N$, since ${}^n\theta = \theta$ for $n \in N$. By the orbit-stabilizer theorem, $\theta$ has exactly $[G : I_G(\theta)]$ distinct conjugates.
 
 For $\chi \in \operatorname{Irr}(G)$ and $\theta \in \operatorname{Irr}(N)$, we say that $\chi$ lies over $\theta$ when $\langle \operatorname{Res}_N\chi, \theta \rangle \ne 0$, and we write $\operatorname{Irr}(G \mid \theta)$ for the set of these $\chi$.

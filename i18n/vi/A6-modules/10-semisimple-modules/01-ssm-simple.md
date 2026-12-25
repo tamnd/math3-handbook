@@ -1,7 +1,7 @@
 ---
 title: Môđun đơn
 source: content/A6-modules/10-semisimple-modules/01-ssm-simple.md
-source_hash: "d2727376"
+source_hash: "af8c8b8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 9 đã dùng các môđun đơn làm các thương của một dãy h�
 
 ::: definition def:ssm-simple-module (Môđun đơn)
 Một $R$-môđun trái $S$ là một **môđun đơn** khi $S \neq 0$ và các môđun con duy nhất của nó là $0$ và $S$.
+:::
+
+::: lean def:ssm-simple-module
 :::
 
 Một môđun đơn được sinh bởi mỗi phần tử khác không của nó. Nếu $s \in S$ và $s \neq 0$, thì $Rs$ là một môđun con chứa $s = 1s$, nên $Rs = S$. Nói riêng, một môđun đơn là môđun cyclic. Kết quả tiếp theo tìm mọi môđun cyclic là môđun đơn.
@@ -26,13 +29,16 @@ Với một iđêan trái $I$, các môđun con của $R/I$ là các $L/I$ với
 Cho $S$ đơn và $s \neq 0$. Ánh xạ $R \to S$, $r \mapsto rs$, là $R$-tuyến tính, và ảnh $Rs$ của nó là $S$. Hạt nhân của nó là $\operatorname{Ann}(s)$. Vậy $R/\operatorname{Ann}(s) \cong S$, và $\operatorname{Ann}(s)$ là một iđêan trái tối đại theo đoạn thứ nhất.
 :::
 
+::: lean prop:ssm-simple-cyclic
+:::
+
 ## Số nguyên, đa thức và ma trận
 
 Trên $\mathbb{Z}$, các iđêan tối đại là các $(p)$ với $p$ nguyên tố. Vậy các $\mathbb{Z}$-môđun đơn là các nhóm $\mathbb{Z}/p$, tức là các nhóm có cấp nguyên tố. Trên một trường $k$, các iđêan tối đại của $k[x]$ là các $(p)$ với $p$ bất khả quy (@prop:ufd-pid-irreducible-maximal). Vậy các $k[x]$-môđun đơn là các $k[x]/(p)$ với $p$ monic và bất khả quy, có số chiều $\deg p$ trên $k$. Với $k = \mathbb{C}$, chúng là các đường thẳng $\mathbb{C}[x]/(x - \lambda)$, trên đó $x$ tác động như $\lambda$. Với $k = \mathbb{R}$, còn có các mặt phẳng $\mathbb{R}[x]/(x^2 + bx + c)$ với $b^2 < 4c$. Trên $\mathbb{R}[x]/(x^2 + 1)$, với cơ sở $1, x$, biến tác động như phép quay một góc vuông, và không có đường thẳng nào bất biến.
 
 Một môđun trên một vành không giao hoán có thể đơn và có số chiều lớn hơn $1$ trên một vành chia. Cho $D$ là một vành chia và $R = M_n(D)$. Môđun cột $D^n$ là một $R$-môđun trái với phép nhân một ma trận với một cột.
 
-::: proposition prop:ssm-matrix-simple (Các cột của một vành ma trận)
+::: proposition prop:ssm-matrix-simple (Các cột của một vành ma trận) {lean="none: thư viện này chưa phát biểu rằng môđun cột là đơn"}
 Cho $D$ là một vành chia và $n \geq 1$.
 
 1. Môđun cột $D^n$ là một $M_n(D)$-môđun trái đơn.
@@ -63,6 +69,9 @@ Cho $M \neq 0$ là một $R$-môđun trái cyclic. Khi đó $M$ có một môđu
 
 ::: proof
 Viết $M \cong R/I$ với $I = \operatorname{Ann}(m)$ cho một phần tử sinh $m$ (@prop:modh-cyclic). Khi đó $I \neq R$, vì $M \neq 0$. Cho $P$ là tập các iđêan trái $L$ với $I \subseteq L$ và $1 \notin L$, được sắp thứ tự theo bao hàm. Nó chứa $I$. Hợp của một xích trong $P$ là một iđêan trái chứa $I$ và không chứa $1$, nên nó là một cận trên trong $P$. Theo bổ đề Zorn (@thm:fld-zorn), $P$ có một phần tử tối đại $\mathfrak{m}$. Một iđêan trái chứa $1$ thì bằng $R$, nên $\mathfrak{m}$ là một iđêan trái tối đại. Khi đó $K = \mathfrak{m}/I$ có $M/K \cong R/\mathfrak{m}$, là môđun đơn theo @prop:ssm-simple-cyclic.
+:::
+
+::: lean cor:ssm-simple-quotient
 :::
 
 ::: pitfall pit:ssm-no-simple-quotient (Một môđun không có thương đơn)

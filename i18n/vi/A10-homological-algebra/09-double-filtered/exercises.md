@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/09-double-filtered/exercises.md
-source_hash: "bfd70700"
+source_hash: "982b7650"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,4 +78,7 @@ Tạo $100$ phức kép ngẫu nhiên với các hình vuông giao hoán trên $
 
 ::: exercise exr:dbcx-lean {level=2 lean=true}
 Chứng minh trong Lean trường hợp hai hàng khớp: cho $f\colon A \to B$ là một đồng cấu với $fd = df$, trong đó $A$ và $B$ là các nhóm abel với một tự đồng cấu $d$ và $\ker d = \operatorname{im} d$. Khi đó $D(a, b) = (-da, fa + db)$ có cùng tính chất trên $A \times B$.
+:::
+
+::: lean exr:dbcx-lean
 :::

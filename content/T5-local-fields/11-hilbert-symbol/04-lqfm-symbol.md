@@ -10,6 +10,9 @@ $$ (a, b) = \begin{cases} 1 & \text{if } z^2 = ax^2 + by^2 \text{ has a solution
 For a place $v$ of $\mathbb{Q}$ and $a, b \in \mathbb{Q}^\times$ we write $(a, b)_v$ for the symbol in $\mathbb{Q}_v$, where $\mathbb{Q}_\infty = \mathbb{R}$.
 :::
 
+::: lean def:lqfm-symbol
+:::
+
 So $(a, b) = 1$ says that the form $\langle a, b, -1 \rangle$ is isotropic. By @cor:lqfm-represents this is the same as: the form $\langle a, b \rangle$ represents $1$. Three rules are immediate. The symbol is symmetric, $(a, b) = (b, a)$. It depends only on the classes of $a$ and $b$ modulo squares. And $(1, b) = 1$ for all $b$. For rank $3$ we have the rule
 $$ \langle a, b, c \rangle \text{ is isotropic if and only if } (-ac, -bc) = 1 . $$ {#eq:lqfm-ternary}
 

@@ -1,7 +1,7 @@
 ---
 title: Compact hóa Stone-Čech
 source: content/F6-category-theory/07-adjoint-functor-theorems/05-aft-stone-cech.md
-source_hash: "c0a8c33a"
+source_hash: "8d1c8988"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Cho $Y$ là một không gian Hausdorff có một [[dense-subset|tập con trù 
 Với $y \in Y$, đặt $\tau(y) = \{ U \cap D : U \text{ mở}, \ y \in U \}$, một tập các tập con của $D$. Vậy $\tau$ là một ánh xạ $Y \to \mathcal{P}(\mathcal{P}(D))$, và chỉ cần chứng minh rằng $\tau$ là đơn ánh.
 
 Cho $y \ne z$, và cho $U \ni y$ và $V \ni z$ là các tập mở rời nhau. Khi đó $U \cap D \in \tau(y)$. Giả sử $U \cap D \in \tau(z)$, tức là $U \cap D = W \cap D$ với một tập mở $W \ni z$. Tập mở $W \cap V$ chứa $z$, nên nó gặp tập trù mật $D$ tại một điểm $d$ nào đó. Khi đó $d \in W \cap D = U \cap D$, nên $d \in U \cap V$, một tập rỗng. Vậy $U \cap D \notin \tau(z)$, và $\tau(y) \ne \tau(z)$.
+:::
+
+::: lean lem:aft-dense-bound
 :::
 
 Điều kiện Hausdorff là cần thiết. Một không gian thô $Y$ có cỡ bất kỳ có tập con trù mật $\{y\}$ với mỗi $y \in Y$, và $\tau$ là hằng. Chương trình đằng sau @fig:aft-stone-cech tìm ra những phản ví dụ nhỏ nhất như vậy: không gian thô có $2$ điểm, và không gian Sierpiński $\{0, 1\}$ với các tập mở $\varnothing$, $\{1\}$, $\{0, 1\}$ và $D = \{1\}$.

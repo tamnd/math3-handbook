@@ -1,14 +1,14 @@
 ---
 title: Tiêu chuẩn Foster
 source: content/P4-stochastic-processes/03-harmonic-drift/06-drift-foster.md
-source_hash: "92a9e325"
+source_hash: "0ecd4eed"
 translator: agent
 reviewed_by: ""
 ---
 
 Hàng đợi với $\rho = 1$ và hàng đợi với $\rho < 1$ đều hồi quy. Ở hàng đợi thứ nhất, độ trôi của $x$ bằng $0$, còn ở hàng đợi thứ hai nó là một hằng số âm. Một lực kéo không đổi về phía một tập hữu hạn cho một thời gian trung bình hữu hạn để đến được tập đó, và do đó cho một phân phối dừng.
 
-::: theorem thm:drift-foster (Tiêu chuẩn Foster)
+::: theorem thm:drift-foster (Tiêu chuẩn Foster) {lean="none: thư viện này có cận cho nghiệm nhỏ nhất, nhưng chưa có tính hồi quy dương"}
 Cho $F \subseteq S$ hữu hạn và khác rỗng, cho $V : S \to [0, \infty)$ và $\varepsilon > 0$, và giả sử
 $$ PV(x) \le V(x) - \varepsilon \quad (x \notin F) , \qquad PV(x) < \infty \quad (x \in F) . $$ {#eq:drift-foster}
 Khi đó $\mathbb{E}_x[\tau_F] \le V(x) / \varepsilon$ với mỗi $x \in S$. Nếu $P$ tối giản thì nó hồi quy dương.
@@ -28,9 +28,6 @@ Bước 3: sự quay lại một trạng thái. Bây giờ cho $P$ tối giản,
 Thời điểm quay lại $a$ là $\tau_a^+ = \sigma_\kappa = \sum_{j \ge 0} (\sigma_{j+1} - \sigma_j) \mathbf{1}_{\{\kappa > j\}}$. Biến cố $\{\kappa > j\}$ đã được biết tại thời điểm $\sigma_j$. Theo tính Markov mạnh tại $\sigma_j$ và Bước 2,
 $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{\kappa > j\}} \, \mathbb{E}_{Y_j}[\sigma_1] \big] \le B \sum_{j=0}^{\infty} \mathbb{P}_a(\kappa > j) = B \, \mathbb{E}_a[\kappa] < \infty . $$ {#eq:drift-foster-return}
 Vậy $a$ hồi quy dương, và theo @thm:cmc-positive-recurrence mọi trạng thái đều hồi quy dương.
-:::
-
-::: lean thm:drift-foster
 :::
 
 Định lý này là **tiêu chuẩn Foster-Lyapunov**, và @eq:drift-foster là điều kiện độ trôi của nó. Chỉ Bước 3 cần tính tối giản. Một bước ngẫu nhiên trên $\{0, \ldots, 20\}$ dừng lại ở cả hai đầu thỏa mãn @eq:drift-foster với $F = \{0, 20\}$ và $V(x) = \mathbb{E}_x[\tau_F]$, và nó có hai lớp hồi quy. @exr:drift-reducible xét trường hợp này.

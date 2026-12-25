@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Legendre của một hàm lồi"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/02-hmec-legendre.md
-source_hash: "c6724471"
+source_hash: "7cfabbe1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^1$. Trong mục này
 ::: definition def:hmec-legendre-transform (Biến đổi của một hàm lồi)
 Biến đổi Legendre của $f$ là hàm
 $$ g(p) = \sup_{v \in \mathbb{R}^n} \bigl( p \cdot v - f(v) \bigr) , \qquad p \in \mathbb{R}^n . $$ {#eq:hmec-transform}
+:::
+
+::: lean def:hmec-legendre-transform
 :::
 
 Với $n = 1$, @fig:hmec-legendre cho bức tranh. Số $p \cdot v - f(v)$ là độ cao của đường thẳng có hệ số góc $p$ qua $0$ so với đồ thị của $f$. Ta tìm nơi khoảng cách này lớn nhất. Ở đó tiếp tuyến của đồ thị có hệ số góc $p$.
@@ -51,6 +54,9 @@ Cho $f$ thuộc lớp $C^1$, lồi ngặt, và tăng nhanh hơn mọi hàm tuy�
 4. Đạo hàm của $\nabla f$ là ma trận Hesse, và nó khả nghịch. Theo @thm:inverse-function ánh xạ ngược $\nabla g$ là trơn, và đạo hàm của nó tại $p$ là ma trận nghịch đảo.
 :::
 
+::: lean prop:hmec-legendre-involution
+:::
+
 ::: corollary cor:hmec-young (Bất đẳng thức Young)
 Với mọi $v$ và $p$ trong $\mathbb{R}^n$,
 $$ p \cdot v \le f(v) + g(p) , $$ {#eq:hmec-young}
@@ -59,6 +65,9 @@ và dấu bằng xảy ra khi và chỉ khi $p = \nabla f(v)$.
 
 ::: proof
 Đây là định nghĩa của $g(p)$ như một cận trên đúng, cùng với phần 1 của @prop:hmec-legendre-involution cho dấu bằng.
+:::
+
+::: lean cor:hmec-young
 :::
 
 ::: example ex:hmec-quadratic (Một dạng toàn phương)

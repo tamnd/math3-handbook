@@ -1,7 +1,7 @@
 ---
 title: Độ đo không và định lý Sard
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "2c827ac7"
+source_hash: "64f7cfa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ N2 và N3 đã định nghĩa tập có độ đo không bằng các phủ đế
 
 ::: definition def:pou-measure-zero (Độ đo không)
 Một tập $A \subseteq \mathbb{R}^n$ có độ đo không khi với mỗi $\varepsilon > 0$ có đếm được các khối lập phương đóng $Q_1, Q_2, \dots$ phủ $A$ với $\sum_j \operatorname{vol}(Q_j) < \varepsilon$. Một tập con $A$ của một đa tạp trơn $n$ chiều $M$ có độ đo không trong $M$ khi $\varphi(A \cap U)$ có độ đo không trong $\mathbb{R}^n$ với mỗi bản đồ trơn $(U, \varphi)$ của $M$. Đây là khái niệm **độ đo không trong đa tạp**.
+:::
+
+::: lean def:pou-measure-zero
 :::
 
 Hộp và khối lập phương cho cùng các tập có độ đo không, vì một hộp có thể được phủ bởi hữu hạn khối lập phương nhỏ có tổng thể tích gần thể tích của hộp bao nhiêu tùy ý. Khối lập phương mở và khối lập phương đóng cũng cho cùng các tập: chỉ cần phóng to mỗi khối lập phương một chút. Ba sự kiện sau trong $\mathbb{R}^n$ được dùng đi dùng lại.
@@ -34,6 +37,9 @@ Cho $U \subseteq \mathbb{R}^n$ là tập mở, $F \colon U \to \mathbb{R}^n$ thu
 Tập mở $U$ là hợp đếm được của các khối lập phương đóng $K$ sao cho một khối lập phương đóng $K'$ cùng tâm và lớn hơn một chút cũng nằm trong $U$. Theo sự kiện 2, chỉ cần chứng minh $F(A \cap K)$ có độ đo không với một khối $K$ như vậy. Khối lập phương $K'$ compact và lồi, và đạo hàm $DF$ liên tục trên nó, nên $\lVert DF \rVert \le L$ trên $K'$ với một $L$ nào đó. Theo bất đẳng thức giá trị trung bình (@thm:mean-value-inequality), $\lVert F(\mathbf{x}) - F(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ với $\mathbf{x}, \mathbf{y} \in K'$.
 
 Cho $\varepsilon > 0$, và phủ $A \cap K$ bởi các khối lập phương đóng $Q_j$ có tổng thể tích nhỏ hơn $\varepsilon$. Ta có thể lấy mỗi cạnh nhỏ hơn khoảng cách giữa $K$ và biên của $K'$, và bỏ đi các khối không gặp $K$. Khi đó mỗi $Q_j$ nằm trong $K'$. Một khối lập phương cạnh $s$ có đường kính $\sqrt{n} \, s$, nên ảnh của nó nằm trong một quả cầu bán kính $L \sqrt{n} \, s$, và do đó nằm trong một khối lập phương cạnh $2L\sqrt{n} \, s$. Vậy $F(A \cap K)$ được phủ bởi các khối lập phương có tổng thể tích nhỏ hơn $(2L\sqrt{n})^n \varepsilon$. Vì $\varepsilon$ tùy ý, $F(A \cap K)$ có độ đo không.
+:::
+
+::: lean prop:pou-measure-zero-invariant
 :::
 
 Cho $\mathcal{A}$ là một tập bản đồ trơn của $M$, và giả sử $\varphi(A \cap U)$ có độ đo không với mỗi bản đồ của $\mathcal{A}$. Cho $(V, \psi)$ là một bản đồ trơn bất kỳ. Theo tiên đề đếm được thứ hai, có đếm được các bản đồ $(U_i, \varphi_i)$ của $\mathcal{A}$ phủ $M$, và
@@ -68,6 +74,9 @@ Cho $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ là tập compact, và gi�
 
 ::: proof
 Cho $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ và $\varepsilon > 0$. Mỗi lát cắt $K_t$ compact, nên nó được phủ bởi hữu hạn khối lập phương mở có tổng thể tích nhỏ hơn $\varepsilon$; gọi $O_t$ là hợp của chúng. Tập compact $K$ không gặp tập đóng $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$, nên nó cách tập này một khoảng dương. Do đó có một khoảng mở $I_t \ni t$ với $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$. Hữu hạn khoảng $I_t$ phủ $[a, b]$, và ta có thể bỏ bớt các khoảng cho đến khi mỗi điểm của $[a, b]$ nằm trong nhiều nhất hai khoảng. Khi đó tổng độ dài của chúng không vượt quá $2(b - a + 2)$ nếu mỗi khoảng có độ dài không quá $1$. Các hộp $I_t \times O_t$ phủ $K$ với tổng thể tích nhỏ hơn $2(b - a + 2)\varepsilon$.
+:::
+
+::: lean lem:pou-fubini
 :::
 
 ::: theorem thm:pou-sard (Định lý Sard) {lean="none: Mathlib chỉ có định lý Sard cho các ánh xạ từ một không gian vectơ vào chính nó"}

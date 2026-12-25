@@ -11,6 +11,9 @@ Let $x \in F(k)$. The **tangent space of a functor** $F$ at $x$ is the set
 $$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{ under } \varepsilon \mapsto 0 \} . $$ {#eq:fop-tangent}
 :::
 
+::: lean def:fop-tangent
+:::
+
 Where does the structure of a vector space come from? For $c \in k$ the homomorphism $\varepsilon \mapsto c\varepsilon$ gives a map $T_xF \to T_xF$, the multiplication by $c$. For sums we need the ring $D = k[\varepsilon_1, \varepsilon_2]$ with $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$. Suppose that two vectors $v, w \in T_xF$ always come from exactly one element of $F(D)$, with $v$ for $\varepsilon_2 \mapsto 0$ and $w$ for $\varepsilon_1 \mapsto 0$. Then $v + w$ is the image of this element under $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$. For schemes this condition holds.
 
 ::: proposition prop:fop-tangent (The tangent space of a scheme) {lean="none: the proof is long and is left to a later pass"}

@@ -47,6 +47,9 @@ Let $K$ be a nonarchimedean valued field.
 4. Let $a, a' \in A$ and $b \in B$, and let $r$ be the radius of $A$. Since $a$ is a center of $A$ and $b \notin A$, we have $\lvert a - a' \rvert < \lvert a - b \rvert$ in both cases, for a closed and for an open disc. So $\lvert a' - b \rvert = \lvert (a' - a) + (a - b) \rvert = \lvert a - b \rvert$. In the same way we can move $b$ in $B$.
 :::
 
+::: lean prop:labs-discs
+:::
+
 The words "open" and "closed" in the names say which inequality we take. In the topology both kinds are open and closed. The gaps in @fig:labs-discs are real, by part 4.
 
 ::: figure fig:labs-discs {fig=t5-labs-discs width=0.6}

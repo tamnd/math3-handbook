@@ -1,7 +1,7 @@
 ---
 title: "Toán tử tích chập"
 source: content/G12-lie-groups/07-peter-weyl-theorem/03-pewe-convolution.md
-source_hash: "1718a3ef"
+source_hash: "d151da9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhóm $G$ tác động lên các hàm trên $G$ từ hai phía. Với $a \in G$,
 $$ (L_ah)(g) = h(a^{-1}g) , \qquad (R_ah)(g) = h(ga) . $$ {#eq:pewe-translations}
 Khi đó $L_aL_b = L_{ab}$ và $R_aR_b = R_{ab}$, và mỗi $L_a$ giao hoán với mỗi $R_b$. Trong $L^2(G)$, các ánh xạ này là unita, vì $\mu_G$ bất biến từ cả hai phía.
 
-::: definition def:pewe-regular (Biểu diễn chính quy)
+::: definition def:pewe-regular (Biểu diễn chính quy) {lean="none: thư viện này chỉ có tác động trên các hàm, không có trên các lớp bình phương khả tích"}
 **Biểu diễn chính quy trên $L^2(G)$** là tác động của $G$ bởi các ánh xạ $R_a$. Biểu diễn chính quy trái là tác động bởi các ánh xạ $L_a$.
 :::
 
@@ -21,6 +21,9 @@ Các tác động này liên tục: với mỗi $h \in L^2(G)$, ánh xạ $a \ma
 ::: definition def:pewe-convolution (Tích chập)
 Với $f, h \in L^2(G)$, **tích chập trên một nhóm compact** là
 $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . $$ {#eq:pewe-convolution}
+:::
+
+::: lean def:pewe-convolution
 :::
 
 Dạng thứ hai đến từ $x = gy^{-1}$, và phép thế này bảo toàn $\mu_G$. Nếu $f, h \ge 0$ là các mật độ của hai phần tử ngẫu nhiên độc lập $g_2$ và $g_1$ của $G$ thì $f * h$ là mật độ của $g_2g_1$.

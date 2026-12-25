@@ -32,6 +32,9 @@ A diagram of modules has modules at its corners and homomorphisms on its arrows.
 A diagram of modules and homomorphisms is a *commutative diagram* when any two paths with the same start and the same end give the same composite.
 :::
 
+::: lean def:exsq-commutative-diagram
+:::
+
 For a square with $f: A \to B$, $g: C \to D$ on the top and the bottom and $a: A \to C$, $b: B \to D$ on the sides, the condition is $bf = ga$. A map of short exact sequences is a commutative diagram
 $$ \begin{array}{ccccccccc} 0 & \to & A & \xrightarrow{f} & B & \xrightarrow{g} & C & \to & 0 \\ & & \downarrow a & & \downarrow b & & \downarrow c & & \\ 0 & \to & A' & \xrightarrow{f'} & B' & \xrightarrow{g'} & C' & \to & 0 \end{array} $$ {#eq:exsq-ses-map}
 with exact rows. It says $bf = f'a$ and $cg = g'b$.

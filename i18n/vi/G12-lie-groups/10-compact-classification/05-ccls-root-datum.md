@@ -1,7 +1,7 @@
 ---
 title: "Dữ liệu nghiệm"
 source: content/G12-lie-groups/10-compact-classification/05-ccls-root-datum.md
-source_hash: "5285c0cc"
+source_hash: "8820fc17"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $X$ và $X^\vee$ là các nhóm abel tự do có hạng hữu hạn. Cho $\l
 3. các bội hữu tỉ duy nhất của $\alpha$ trong $\Phi$ là $\pm\alpha$.
 
 Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thông $G$. **Dữ liệu nghiệm của nhóm compact** $G$ đối với $T$ là $(X^*(T), \Phi, X_*(T), \Phi^\vee)$, trong đó $\Phi^\vee$ là tập các đối nghiệm.
+:::
+
+::: lean def:ccls-root-datum
 :::
 
 Một đẳng cấu từ $(X, \Phi, X^\vee, \Phi^\vee)$ đến $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$ là một đẳng cấu nhóm $f \colon X^\vee \to X_1^\vee$ có tính chất sau. Cho $f_* \colon X \to X_1$ là ánh xạ với $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$. Khi đó $f_*\Phi = \Phi_1$, và $f(\alpha^\vee) = (f_*\alpha)^\vee$ với mọi $\alpha \in \Phi$.
@@ -65,6 +68,9 @@ Các dòng của $SO(2n + 1)$ và $Sp(n)$ chỉ khác nhau ở việc đổi ch�
 
 ::: definition def:ccls-dual-datum (Dữ liệu nghiệm đối ngẫu)
 **Dữ liệu nghiệm đối ngẫu của nhóm compact** có dữ liệu nghiệm $(X, \Phi, X^\vee, \Phi^\vee)$ là $(X^\vee, \Phi^\vee, X, \Phi)$.
+:::
+
+::: lean def:ccls-dual-datum
 :::
 
 Vậy dữ liệu nghiệm của $Sp(n)$ là đối ngẫu của dữ liệu nghiệm của $SO(2n + 1)$. Mỗi dữ liệu nghiệm của $U(n)$ và $SO(2n)$ là đối ngẫu của chính nó. Trong @fig:ccls-dual có trường hợp $n = 2$.

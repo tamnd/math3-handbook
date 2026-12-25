@@ -1,7 +1,7 @@
 ---
 title: "Công thức Mackey"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/02-mck-formula.md
-source_hash: "42885d98"
+source_hash: "13d5978e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một phần tử $s \in G$ chuyển $H$ thành nhóm con $sHs^{-1}$, và nó ch
 Cho $\sigma: H \to \mathrm{GL}(W)$ là một biểu diễn, và cho $s \in G$. **Biểu diễn liên hợp** ${}^s\sigma$ là biểu diễn của $sHs^{-1}$ trên cùng không gian $W$ cho bởi
 $$ {}^s\sigma(x) = \sigma(s^{-1}xs) \qquad (x \in sHs^{-1}). $$
 Ta viết ${}^sW$ cho $W$ với tác động này. Với một hàm lớp $\psi$ trên $H$, liên hợp ${}^s\psi$ là hàm lớp $x \mapsto \psi(s^{-1}xs)$ trên $sHs^{-1}$.
+:::
+
+::: lean def:mck-conjugate
 :::
 
 Ánh xạ $x \mapsto s^{-1}xs$ là một đẳng cấu từ $sHs^{-1}$ lên $H$, và ${}^s\sigma$ là hợp của $\sigma$ với ánh xạ này. Vậy ${}^sW$ bất khả quy đúng khi $W$ bất khả quy, và ${}^s\psi$ là đặc trưng của ${}^sW$. Quy tắc ${}^{st}\psi = {}^s({}^t\psi)$ đúng, vì $(st)^{-1}x(st) = t^{-1}(s^{-1}xs)t$. Với $h \in H$, ${}^h\psi = \psi$, vì $\psi$ là một hàm lớp. Khi $H$ chuẩn tắc, $sHs^{-1} = H$, nên ${}^s\psi$ lại là một hàm lớp trên $H$, và $G$ tác động lên các đặc trưng của $H$.

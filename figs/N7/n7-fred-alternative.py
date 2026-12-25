@@ -30,7 +30,7 @@ ALT = ("Two diagrams. In each, two rounded boxes stand for the space X, and an a
        "left box to the right box. Left diagram: the left box has only the point 0 marked as the kernel, and the "
        "right box is shaded, since the range is all of X. Right diagram: the left box has a line through 0, the "
        "kernel of dimension n; the right box has a line through 0, the closed range, and an arrow out of it marked "
-       "codimension n, with the note that the functionals vanishing on the range form the kernel of z - T'.")
+       "codimension n, with the caption dim ker(z - T) = dim ker(z - T') = n.")
 
 
 def boxes(c, shade):

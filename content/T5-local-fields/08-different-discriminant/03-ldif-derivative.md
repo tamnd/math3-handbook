@@ -20,6 +20,9 @@ $$ R^\vee = g'(x)^{-1}R . $$ {#eq:ldif-dual-order}
 *Part 2.* If $R = \mathcal{O}_L$, then @eq:ldif-dual-order is $\mathcal{O}_L^\vee = g'(x)^{-1}\mathcal{O}_L$. Conversely let $\mathfrak{D}_{L/K} = g'(x)\mathcal{O}_L$. Then $g'(x)^{-1}\mathcal{O}_L = \mathcal{O}_L^\vee \subseteq g'(x)^{-1}R$, and so $\mathcal{O}_L \subseteq R$.
 :::
 
+::: lean prop:ldif-derivative
+:::
+
 If $\ell/k$ is separable, there is an $x$ with $\mathcal{O}_L = \mathcal{O}_K[x]$ by @thm:lrmg-monogenic. So one derivative computes the different. For a local field this is always possible. Let $x = x_1, x_2, \dots, x_n$ be the roots of $g(X)$ in $\bar K$. Then $g'(x) = \prod_{i \geq 2}(x - x_i)$, and
 $$ d(L/K) = v_L(g'(x)) = \sum_{i = 2}^n v_L(x - x_i) . $$ {#eq:ldif-distances}
 The exponent $d(L/K)$ is large if the conjugates of the generator are near to it.
@@ -60,6 +63,9 @@ Let $V = \mathcal{O}_L/\pi\mathcal{O}_L$. It is a vector space of dimension $n$ 
 *Let $e > 1$.* The class $y$ of $\Pi$ is not $0$ in $V$, and $y^e = 0$. So multiplication by $yz$ is nilpotent for each $z \in V$, and its trace is $0$. The form is degenerate.
 
 *Let $e = 1$.* Then $V = \ell$. If $\ell/k$ is separable, the form is nondegenerate by A7, @lem:intx-trace-form. Now let $\ell/k$ be inseparable of characteristic $p$. We show that the trace of each $y \in \ell$ is $0$. It is $[\ell : k(y)]$ times the trace of $y$ for $k(y)/k$. If $y$ is separable over $k$, then $\ell/k(y)$ is inseparable, and $p$ divides its degree. If $y$ is not separable over $k$, then its minimal polynomial is a polynomial in $X^p$. So its second coefficient is $0$, and this is the negative of the trace. Hence the form is $0$.
+:::
+
+::: lean thm:ldif-unramified
 :::
 
 ::: check chk:ldif-derivative

@@ -1,7 +1,7 @@
 ---
 title: "Trọng và dàn"
 source: content/G12-lie-groups/09-weyl-formulas/03-wint-weights.md
-source_hash: "274b062d"
+source_hash: "71698d67"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Các biểu diễn bất khả quy của một xuyến $T$ là các $e^\lambda$ 
 **Dàn đối đặc trưng** của $T$ là $X_*(T) = \{H \in i\mathfrak{t} : \exp(2\pi iH) = e\}$.
 :::
 
+::: lean def:wint-cocharacter-lattice
+:::
+
 ::: definition def:wint-integral-weights (Trọng nguyên)
 Một **trọng nguyên giải tích** của $T$ là một phần tử của
 $$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ với mọi } H \in X_*(T)\} . $$ {#eq:wint-integral}
 Trọng này là trội nếu $\lambda(\alpha^\vee) \ge 0$ với mọi $\alpha \in \Phi^+$.
+:::
+
+::: lean def:wint-integral-weights
 :::
 
 Đây là các dàn của @eq:mtor-lattices, và cả hai có hạng $\dim T$. Trong A9, một trọng là nguyên nếu các giá trị của nó trên các đối nghiệm là số nguyên. Ta viết
