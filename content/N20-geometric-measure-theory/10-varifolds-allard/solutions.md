@@ -198,12 +198,12 @@ $$ s \, \frac{\partial S}{\partial s} = r \, \frac{\partial S}{\partial r} . $$
 As a function of $\log r$ and $\log s$ the integral $S$ has equal partial derivatives. So it depends only on the sum: $S(r, s) = F(rs)$ with a continuous function $F$ on $(0, 1]$.
 
 *Convexity.* The number $\varphi(r) = F(r^2)$ is the integral of $w(r\xi)^2$ over $\partial B$. It is positive. If it were $0$ for some $r$, then $w = 0$ in the ball of radius $r$ by the maximum principle, and everywhere in $B$ because $w$ is analytic. By the inequality of Cauchy and Schwarz $F(rs)^2 \le F(r^2) F(s^2)$. So the continuous function $g(t) = \log F(e^t)$ is convex on $(-\infty, 0]$. From $w(0) = 0$ we get $|w(z)| \le C |z|$ and $F(r^2) \le C' r^2$. So the convex function $g(t) - t$ is bounded above for $t \to -\infty$. Such a function does not decrease. Hence $\frac{F(t)}{t}$ does not decrease, and
-$$ \varphi(\theta r) \le \theta^2 \varphi(r) \qquad \text{for } 0 < r \le 1 . $$ {#eq:vrfd-sphere-decay}
+$$ \varphi(\theta r) \le \theta^2 \varphi(r) \qquad \text{for } 0 < r \le 1 . $$
 
 *The balls.* In polar coordinates
 $$ \int_{B(0, \theta)} w^2 \, dz = \theta^m \int_0^1 r^{m-1} \varphi(\theta r) \, dr \le \theta^{m+2} \int_0^1 r^{m-1} \varphi(r) \, dr = \theta^{m+2} \int_{B(0, 1)} w^2 \, dz . $$
 
-*Equality.* If $h$ is a polynomial of degree at most $2$, then $w$ is linear and $\varphi(\theta r) = \theta^2 \varphi(r)$. So equality holds. Conversely, equality in the claim gives equality for each $w$, and then in @eq:vrfd-sphere-decay for all $r \in (0, 1]$, by continuity. So the nondecreasing function $\frac{F(t)}{t}$ has the same value at $\theta^2 t$ and $t$ for all $t \le 1$. It is a constant $c$, and $S(r, s) = c \, rs$. Let $a = \nabla w(0)$. Divide $S(r, s)$ by $s$ and let $s \to 0$. Then $\int_{\partial B} w(r\xi) \, (a \cdot \xi) = c r$. Divide this by $r$ and let $r \to 0$ to get $\int_{\partial B} (a \cdot \xi)^2 = c$. So
+*Equality.* If $h$ is a polynomial of degree at most $2$, then $w$ is linear and $\varphi(\theta r) = \theta^2 \varphi(r)$. So equality holds. Conversely, equality in the claim gives equality for each $w$, and then $\varphi(\theta r) = \theta^2 \varphi(r)$ for all $r \in (0, 1]$, by continuity. So the nondecreasing function $\frac{F(t)}{t}$ has the same value at $\theta^2 t$ and $t$ for all $t \le 1$. It is a constant $c$, and $S(r, s) = c \, rs$. Let $a = \nabla w(0)$. Divide $S(r, s)$ by $s$ and let $s \to 0$. Then $\int_{\partial B} w(r\xi) \, (a \cdot \xi) = c r$. Divide this by $r$ and let $r \to 0$ to get $\int_{\partial B} (a \cdot \xi)^2 = c$. So
 $$ \int_{\partial B} \big( w(r\xi) - r \, a \cdot \xi \big)^2 \, d\mathcal{H}^{m-1}(\xi) = c r^2 - 2 c r^2 + c r^2 = 0 , $$
 and $w(z) = a \cdot z$. Hence all $\partial_i h$ are polynomials of degree at most $1$, and $h$ has degree at most $2$.
 
