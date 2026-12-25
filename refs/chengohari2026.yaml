@@ -1,0 +1,8 @@
+key: chengohari2026
+type: preprint
+authors: [Zijie Chen, Amin Gohari, Adel Javanmard, Honghao Lin, Vahab Mirrokni, Chandra Nair, David P. Woodruff]
+title: A proof of the most informative Boolean function conjecture
+year: 2026
+arxiv: "2609.24931"
+open: true
+note: Preprint of September 21, 2026. Claims a proof of the Courtade-Kumar conjecture with the help of a computer, and says that Lean has checked the entire proof. Not refereed.
