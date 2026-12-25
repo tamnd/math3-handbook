@@ -15,7 +15,7 @@ LEAVES = [(1, -1.0, 2), (2, -1.0, 4), (3, -1.0, 8), (4, -1.0, 16),
 NODES = [(0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0.7), (5, -0.7)]
 EDGES = [((k, 0), (k + 1, 0)) for k in range(4)] + [((k, 0), (k + 1, -1.0)) for k in range(4)]
 EDGES += [((4, 0), (5, s * 0.7)) for s in (1, -1)]
-EDGES += [((5, s * 0.7), (6, s * 0.7 + t)) for s in (1, -1) for t in (0.35, -0.35)]
+EDGES += [((5, s * 0.7), (6, round(s * 0.7 + t, 2))) for s in (1, -1) for t in (0.35, -0.35)]
 assert sum(F(1, n) for _, _, n in LEAVES) == 1
 assert all(log2(n) == depth for depth, _, n in LEAVES)
 assert sum(F(depth, n) for depth, _, n in LEAVES) == 2
@@ -25,7 +25,7 @@ assert len(EDGES) == len(NODES) + len(LEAVES) - 1   # a tree
 def below(p):
     """The total chance of the horses below the point p of the tree."""
     kids = [q for a, q in EDGES if a == p]
-    return sum(map(below, kids)) if kids else F(1, next(n for d, y, n in LEAVES if (d, y) == p))
+    return sum(map(below, kids)) if kids else F(1, {(d, y): n for d, y, n in LEAVES}[p])
 
 
 for node in NODES:
