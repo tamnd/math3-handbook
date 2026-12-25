@@ -1,7 +1,7 @@
 ---
 title: Móc của một martingale địa phương liên tục
 source: content/P6-stochastic-calculus/01-quadratic-variation/04-qvs-bracket.md
-source_hash: "52a0e070"
+source_hash: "ba5fc114"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Vậy với các phân hoạch $\pi_n$ của $[0, K]$ có đường kính dần 
 
 Đặt $A_s = M_s^2 - 2Y_s$ với $s \le K$. Nó liên tục và thích nghi với $A_0 = 0$, $M^2 - A = 2Y$ là một martingale trên $[0, K]$, và theo @eq:qvs-square-split $\mathbb{E} \sup_{s \le K} \lvert Q_s(M, \pi_n) - A_s \rvert^2 \to 0$. Lấy $\pi_n$ với các điểm $jK 2^{-n}$. Nếu $s < t$ là các điểm của $\pi_m$, thì chúng là các điểm của $\pi_n$ với $n \ge m$, và $Q_t(M, \pi_n) - Q_s(M, \pi_n)$ là một tổng các bình phương, nên $A_t \ge A_s$ hầu chắc chắn. Điều này đúng đồng thời với mọi $s, t$ như vậy, và do tính liên tục $A$ tăng trên $[0, K]$ hầu chắc chắn; trên tập có xác suất không mà ở đó điều này sai, ta đặt $A = 0$.
 
-Nếu $K < K'$ và $\pi$ là một phân hoạch của $[0, K']$ có $K$ là một điểm chia, thì $Q_s(M, \pi)$ với $s \le K$ chỉ phụ thuộc vào các điểm cho đến $K$, và các điểm này tạo thành một phân hoạch của $[0, K]$. Vậy các quá trình được dựng trên $[0, K]$ và trên $[0, K']$ trùng nhau trên $[0, K]$, và chúng xác định một quá trình tăng, thích nghi, liên tục $A$ trên $[0, \infty)$ với $M^2 - A$ là một martingale. Gọi quá trình này là $\langle M \rangle$; theo phần 1, nó là quá trình duy nhất có các tính chất này. Một phân hoạch của $[0, t]$ với $t \le K$ được mở rộng, bằng các điểm giữa $t$ và $K$, thành một phân hoạch của $[0, K]$ có đường kính không lớn hơn, và $Q_s$ với $s \le t$ không thay đổi. Điều này chứng minh phần 2, trong $L^2$, cho $M$ này.
+Nếu $K < K'$ và $\pi$ là một phân hoạch của $[0, K']$ có $K$ là một điểm chia, thì $Q_s(M, \pi)$ với $s \le K$ chỉ phụ thuộc vào các điểm cho đến $K$, và các điểm này tạo thành một phân hoạch của $[0, K]$. Vậy các quá trình được dựng trên $[0, K]$ và trên $[0, K']$ trùng nhau trên $[0, K]$, và chúng xác định một quá trình tăng, thích nghi, liên tục $A$ trên $[0, \infty)$ với $M^2 - A$ là một martingale. Gọi quá trình này là $\langle M \rangle$; theo tính duy nhất đã chứng minh ở đầu chứng minh này, nó là quá trình duy nhất có các tính chất ấy. Một phân hoạch của $[0, t]$ với $t \le K$ được mở rộng, bằng các điểm giữa $t$ và $K$, thành một phân hoạch của $[0, K]$ có đường kính không lớn hơn, và $Q_s$ với $s \le t$ không thay đổi. Điều này chứng minh phần 2, trong $L^2$, cho $M$ này.
 
 *Bước 2: một martingale địa phương liên tục.* Cho $N = M - M_0$, và cho $T_n$ là các thời điểm của @lem:qvs-reduce, sao cho $N^{T_n}$ là một martingale bị chặn bởi $n$ và có giá trị ban đầu $0$. Cho $A^n = \langle N^{T_n} \rangle$ từ Bước 1. Dừng martingale $(N^{T_{n+1}})^2 - A^{n+1}$ tại $T_n$ cho martingale $(N^{T_n})^2 - (A^{n+1})^{T_n}$ (@lem:qvs-stopped), nên $(A^{n+1})^{T_n} = A^n$ do tính duy nhất. Do đó có một quá trình tăng, thích nghi, liên tục $A$ với $A^{T_n} = A^n$ với mọi $n$, và $N^2 - A$ là một martingale địa phương liên tục với dãy địa phương hóa $(T_n)$. Đặt $S_n = T_n$ trên $\{\lvert M_0 \rvert \le n\}$ và $S_n = 0$ trên $\{\lvert M_0 \rvert > n\}$. Đó là các thời điểm dừng với $S_n \uparrow \infty$, và $(2 M_0 N)^{S_n} = 2 M_0 \mathbf{1}_{\{\lvert M_0 \rvert \le n\}} N^{T_n}$ là một martingale, vì thừa số đứng trước bị chặn và $\mathcal{F}_0$-đo được. Vậy $2 M_0 N$ là một martingale địa phương liên tục, và quá trình sau đây cũng vậy:
 $$ M^2 - A = (N^2 - A) + 2 M_0 N + M_0^2 . $$
