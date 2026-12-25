@@ -1,0 +1,9 @@
+title: "Tích phân Itô"
+budget: 34
+concepts: [elementary-process, ito-integral, ito-isometry, wiener-integral, stratonovich-integral, wong-zakai-theorem]
+figures: [p6-itoi-three-sums, p6-itoi-elementary, p6-itoi-isometry, p6-itoi-riesz, p6-itoi-stopping, p6-itoi-riemann-error, p6-itoi-wiener, p6-itoi-ou, p6-itoi-wong-zakai]
+sources: [ito1944, wiener1923, paley1933b, doob1953, kunitawatanabe1967, wongzakai1965, stratonovich1966, karatzasshreve1991, revuzyor1999, legall2016, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]
+source: content/P6-stochastic-calculus/02-ito-integral/chapter.yaml
+source_hash: "c2eb3b87"
+translator: agent
+reviewed_by: ""
