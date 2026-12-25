@@ -6,7 +6,7 @@ The letters of a text are not independent. After "q" comes "u", and after a full
 $$ H(X^{1000}) = H(X_1) + \sum_{k=2}^{1000} H(X_k \mid X^{k-1}) = 1 + 999 \cdot h(0.1) = 469.5 . $$ {#eq:aepr-lamp}
 So one day costs $0.469$ bits in the long run. We want such a number for each source with a memory. It needs one condition: the rules of the source do not change with time.
 
-::: definition def:aepr-stationary (Stationary source)
+::: definition def:aepr-stationary (Stationary source) {lean="none: Mathlib has the condition on the shift as MeasureTheory.MeasurePreserving"}
 A source with the finite alphabet $\mathcal{X}$ is a sequence $X_1, X_2, \ldots$ of random variables with values in $\mathcal{X}$. It is stationary if for each $n \ge 1$ and each word $w \in \mathcal{X}^n$
 $$ \mathbb{P}(X_2 X_3 \ldots X_{n+1} = w) = \mathbb{P}(X_1 X_2 \ldots X_n = w) . $$ {#eq:aepr-stationary}
 :::

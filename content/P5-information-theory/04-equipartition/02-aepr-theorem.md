@@ -12,7 +12,7 @@ Take a law with four letters $a, b, c, d$ and the chances $\frac12, \frac14, \fr
 
 How close is it? The variance of one term decides.
 
-::: definition def:aepr-varentropy (Varentropy)
+::: definition def:aepr-varentropy (Varentropy) {lean="none: not in Mathlib"}
 Let $X$ have the law $p$ on $\mathcal{X}$. The **varentropy** of $p$ is the variance of $\log \frac1{p(X)}$,
 $$ V(p) = \sum_{x : p(x) > 0} p(x) \Bigl( \log \frac1{p(x)} - H(p) \Bigr)^2 . $$ {#eq:aepr-varentropy}
 :::

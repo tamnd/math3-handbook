@@ -4,7 +4,7 @@ title: Typical words
 
 The theorem describes a random word. Now we look at the set of all words that behave as the theorem says. We give this set a name and count it.
 
-::: definition def:aepr-typical (Typical set)
+::: definition def:aepr-typical (Typical set) {lean="none: not in Mathlib"}
 Let $p$ be a law on $\mathcal{X}$, $n \ge 1$ and $\varepsilon > 0$. The **typical set** $T_\varepsilon^n$ is the set of all words $x^n \in \mathcal{X}^n$ with $p(x^n) > 0$ and
 $$ \Bigl\lvert \frac1n \log \frac1{p(x^n)} - H(p) \Bigr\rvert \le \varepsilon . $$ {#eq:aepr-typical}
 In other words, $2^{-n(H(p) + \varepsilon)} \le p(x^n) \le 2^{-n(H(p) - \varepsilon)}$.

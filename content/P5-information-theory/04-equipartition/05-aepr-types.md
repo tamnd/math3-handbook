@@ -4,7 +4,7 @@ title: Types
 
 A coin does not care about the order of the ones. All words with the same number of ones have the same probability, for each value of the chance $a$. This idea works for each alphabet. We sort the words by the number of times that each letter occurs.
 
-::: definition def:aepr-type (Type and type class)
+::: definition def:aepr-type (Type and type class) {lean="none: not in Mathlib"}
 The type of a word $x^n \in \mathcal{X}^n$ is the law $P$ on $\mathcal{X}$ with
 $$ P(a) = \frac{\text{number of places } i \text{ with } x_i = a}n \qquad (a \in \mathcal{X}) . $$ {#eq:aepr-type}
 A type for the length $n$ is a law whose values are multiples of $\frac1n$. The set $T(P)$ of all words of length $n$ with the type $P$ is the **type class** of $P$.

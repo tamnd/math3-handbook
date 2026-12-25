@@ -28,7 +28,7 @@ For storage this source is bad news. An error below $\frac12$ needs about $n$ bi
 
 What went wrong? A long sequence of the mixture does not show the law of the source. It shows the law of one of its two parts. For a source that does not split in this way the frequencies in one long sequence tend to the probabilities.
 
-::: definition def:aepr-ergodic (Ergodic source)
+::: definition def:aepr-ergodic (Ergodic source) {lean="none: Mathlib has Ergodic for a map such as the shift, not this form with frequencies"}
 Let $X_1, X_2, \ldots$ be a stationary source with the finite alphabet $\mathcal{X}$. It is an **ergodic source** if for each $k \ge 1$ and each word $w \in \mathcal{X}^k$, with probability one,
 $$ \frac1n \bigl\lvert \{ i : 1 \le i \le n, \ X_i^{i+k-1} = w \} \bigr\rvert \to \mathbb{P}(X^k = w) \qquad (n \to \infty) . $$ {#eq:aepr-ergodic}
 :::
