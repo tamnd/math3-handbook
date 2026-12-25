@@ -133,7 +133,7 @@ for a in BOX:   # no two boxes overlap
         if a < b:
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
-FRAME = {"I": (0.0, -0.65, 5.5, 8.0), "II": (12.3, -0.65, 17.8, 8.0), "III": (18.45, -0.65, 23.95, 8.0),
+FRAME = {"I": (0.0, -0.1, 5.5, 8.0), "II": (12.3, -0.1, 17.8, 8.0), "III": (18.45, -0.1, 23.95, 8.0),
          "IV": (6.15, 2.75, 11.65, 5.15)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
@@ -190,7 +190,7 @@ ALT = ("Eleven small boxes, one for each chapter of the book, with its number an
        "6 down to 10. An arrow runs above all frames from 1 to 7. Arrows go from 1 down to 11 and from 2 up to 11.")
 
 
-@figure("t8-front-chapter-graph", size=(FULL, 2.6), alt=ALT)
+@figure("t8-front-chapter-graph", size=(FULL, 2.45), alt=ALT)
 def chapter_graph(c):
     for p, (x0, y0, x1, y1) in FRAME.items():
         c.rounded_rect(x0, y0, x1, y1, 0.2, color="muted", width=0.5, fill="white")
