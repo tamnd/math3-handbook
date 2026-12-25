@@ -368,9 +368,9 @@ func GroupIndex(loop func(t float64) Mat, steps int) int {
 	}, steps)
 }
 
-// TripleIndex returns the signature of the quadratic form
-// w(v1, v2) + w(v2, v3) + w(v3, v1) on the sum of three Lagrangian
-// subspaces, which are given by frames.
+// TripleIndex returns the number of positive minus the number of negative
+// squares of the form w(v1, v2) + w(v2, v3) + w(v3, v1) on the sum of three
+// Lagrangian subspaces, which are given by frames.
 func TripleIndex(l1, l2, l3 Mat) int {
 	n := len(l1) / 2
 	f := []Mat{T(l1), T(l2), T(l3)}
