@@ -19,7 +19,7 @@ ALT = ("Twelve unit cells in space: four stacks of height three, three of them i
        "lies a flat shadow of four cells, in the form of an L. On one wall there is a shadow of two by three cells, "
        "and on the other wall a shadow of three by three cells.")
 
-D, F = 3.6, 2.6
+DX, DY, F = 4.6, 3.2, 1.9
 
 
 @figure("p5-shea-shadows", size=(0.72 * FULL, 3.0), view=(38, 24), alt=ALT)
@@ -28,9 +28,9 @@ def shadows(c):
     for x, y in FLOOR:
         c.polygon3([(x + s, y + t, -F) for s, t in square], fill="accent", k=0.6, opacity=1, edge="ink", width=0.5)
     for x, z in WALL_X:
-        c.polygon3([(x + s, -D, z + t) for s, t in square], fill="accent", k=0.6, opacity=1, edge="ink", width=0.5)
+        c.polygon3([(x + s, -DY, z + t) for s, t in square], fill="accent", k=0.6, opacity=1, edge="ink", width=0.5)
     for y, z in WALL_Y:
-        c.polygon3([(-D, y + s, z + t) for s, t in square], fill="accent", k=0.6, opacity=1, edge="ink", width=0.5)
+        c.polygon3([(-DX, y + s, z + t) for s, t in square], fill="accent", k=0.6, opacity=1, edge="ink", width=0.5)
     for (x, y, z), axis in itertools.product(sorted(CELLS), range(3)):
         step = [0, 0, 0]
         step[axis] = 1
@@ -40,5 +40,5 @@ def shadows(c):
                 2: [(x + s, y + t, z + 1) for s, t in square]}[axis]
         c.polygon3(face, fill="ink", k=(0.8, 0.7, 0.92)[axis], opacity=1, edge="ink", width=0.7)
     c.label((1, 1.6, -F), "A_{12}", pos="below", gap=8)
-    c.label((1, -D, 3), "A_{13}", pos="above", gap=6)
-    c.label((-D, 1.5, 3), "A_{23}", pos="above", gap=6)
+    c.label((1, -DY, 3), "A_{13}", pos="above", gap=6)
+    c.label((-DX, 1.5, 3), "A_{23}", pos="above", gap=6)
