@@ -199,7 +199,7 @@ year: 4
 prereqs: [A5, A6]
 pages: 450
 msc: [13A, 13B, 13C, 13E, 13H, 13P]
-status: writing
+status: released
 ```
 
 **Why read it.** Commutative algebra is the algebra of algebraic geometry and of algebraic number theory. Here you learn what the dimension of a ring is, why a system of polynomial equations without common zero generates the unit ideal, and how to compute with ideals by Gröbner bases.
@@ -247,7 +247,7 @@ year: 4
 prereqs: [A6]
 pages: 450
 msc: [17B]
-status: writing
+status: released
 ```
 
 **Why read it.** Lie algebras are the linear shadows of continuous symmetry groups. The simple ones over the complex numbers fall into four infinite families and five exceptions, read off from small diagrams. This classification, and the highest weight theory that comes with it, is used in physics, geometry and number theory.
@@ -272,7 +272,7 @@ level: graduate
 prereqs: [A6, F6]
 pages: 450
 msc: [18G, 20J, 13D, 18E]
-status: writing
+status: released
 ```
 
 **Why read it.** Homology measures how far an exact construction fails to stay exact. The same machine computes the cohomology of a group, the obstructions to extending a module, and the invariants of a space. After this volume you can read the homological parts of algebraic geometry, topology and number theory.

@@ -26,8 +26,9 @@ x, y = state(R2, np.arange(0, 80, 1e-3))[:2]
 cells = set(zip(np.minimum(4, ((x + 1) / 0.4).astype(int)), np.minimum(4, ((y + 1) / 0.4).astype(int))))
 assert len(cells) == 25
 
-ALT = ("Two square frames with the axes q1 and q2. Left: one smooth closed curve with a crossing, like a tilted figure "
-       "eight. Right: a long curve that crosses itself many times and fills the whole square with a net.")
+ALT = ("Two square frames with the axes q1 and q2. Left: one smooth closed curve with a crossing, like a figure "
+       "eight on its side with both loops bent up. Right: a long curve that crosses itself many times and fills the "
+       "whole square with a net.")
 
 
 @figure("c8-larn-opening", size=(5.1, 2.5), panels=2, share=False, alt=ALT)

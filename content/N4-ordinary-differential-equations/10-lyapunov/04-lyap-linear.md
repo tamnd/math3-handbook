@@ -59,7 +59,7 @@ The step from 3 to 1 says more: one positive definite $P$ with $A^{\mathsf T} P 
 
 The Lyapunov equation gives a second proof of the theorem of Chapter 9 on attracting equilibria, with an explicit Lyapunov function. We write $\lVert P \rVert$ for the [[operator-norm|operator norm]].
 
-::: corollary cor:lyap-linearization (A quadratic Lyapunov function from the linearization)
+::: corollary cor:lyap-linearization (A quadratic Lyapunov function from the linearization) {lean="none: this library has only the identity for the linear case, not the stability of the nonlinear system"}
 Let $\mathbf{f}$ be of class $C^1$ on the open set $W \subseteq \mathbb{R}^n$, let $\mathbf{p} \in W$ be an equilibrium, and suppose that every eigenvalue of $A = D\mathbf{f}(\mathbf{p})$ has a negative real part. Let $P$ solve $A^{\mathsf T} P + PA = -I$. Then $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$ is a strict Lyapunov function for $\mathbf{f}$ on some ball $B_\rho$ about $\mathbf{p}$, and $\mathbf{p}$ is asymptotically stable.
 :::
 
@@ -69,9 +69,6 @@ $$ \mathbf{g}(\mathbf{x}) = \int_0^1 \big( D\mathbf{f}(\mathbf{p} + s\mathbf{y})
 so $\lVert \mathbf{g}(\mathbf{x}) \rVert \le \omega(r) \lVert \mathbf{y} \rVert$ for $\lVert \mathbf{y} \rVert \le r$ and each $r > 0$ with $\overline{B}_r \subseteq W$, where $\omega(r)$ is the largest value of $\lVert D\mathbf{f}(\mathbf{z}) - A \rVert$ on $\overline{B}_r$. As $D\mathbf{f}$ is continuous, $\omega(r) \to 0$ as $r \to 0$. Now $\nabla V(\mathbf{x}) = 2P\mathbf{y}$, and
 $$ \dot V(\mathbf{x}) = 2 \mathbf{y}^{\mathsf T} P A \mathbf{y} + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) = -\lVert \mathbf{y} \rVert^2 + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) \le \big( -1 + 2 \lVert P \rVert \omega(r) \big) \lVert \mathbf{y} \rVert^2 , $$
 where $2 \mathbf{y}^{\mathsf T} P A \mathbf{y} = \mathbf{y}^{\mathsf T} (A^{\mathsf T} P + PA) \mathbf{y}$. Choose $\rho > 0$ with $\overline{B}_\rho \subseteq W$ and $\omega(\rho) < 1 / (4 \lVert P \rVert)$. Then $\dot V \le -\frac12 \lVert \mathbf{y} \rVert^2 < 0$ on $B_\rho$ minus $\mathbf{p}$, and @thm:lyap-asymptotic applies.
-:::
-
-::: lean cor:lyap-linearization
 :::
 
 The corollary gives more than the theorem of Chapter 9: it gives the decay rate (@exr:lyap-exponential), and with @prop:lyap-sublevel it gives a region in the basin.

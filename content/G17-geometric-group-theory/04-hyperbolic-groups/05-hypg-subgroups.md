@@ -113,5 +113,5 @@ Let $g \neq 1$ be in a subgroup isomorphic to $\mathbb{Z}^2$. The subgroup lies 
 ::: check chk:hypg-subgroups
 1. Show that each element $u \neq 1$ of a free group is straight for a basis and $\delta = 0$. Write its reduced word as $xvx^{-1}$ with the longest possible $x$.
 2. Find $E(g)$ for $g = a^2$ in $F(a, b)$.
-3. Two maps $u \mapsto 2^ku + d$ and $u \mapsto 2^lu + e$ commute. Show that $BS(1, 2)$ has no subgroup isomorphic to $\mathbb{Z}^2$.
+3. When do two maps $u \mapsto 2^ku + d$ and $u \mapsto 2^lu + e$ commute? Show that $BS(1, 2)$ has no subgroup isomorphic to $\mathbb{Z}^2$.
 :::

@@ -26,7 +26,7 @@ $$ z(x) = \sqrt{2 / D} \, \big( \cos(\langle w_1, x \rangle + b_1), \dots, \cos(
 ::: lean def:krn-random-features
 :::
 
-::: theorem thm:krn-random-features (Random features for a fixed pair)
+::: theorem thm:krn-random-features (Random features for a fixed pair) {lean="none: this library has only the average over the phase, not the mean over the frequencies and the tail bound"}
 Let $k$ be the Gaussian kernel of width $\sigma$, and fix $x, y \in \mathbb{R}^p$. Then $\mathbb{E} \langle z(x), z(y) \rangle = k(x, y)$, and for each $\varepsilon > 0$
 $$ \mathbb{P}\big( |\langle z(x), z(y) \rangle - k(x, y)| \ge \varepsilon \big) \le 2 \exp(-D \varepsilon^2 / 8) . $$
 :::
@@ -35,9 +35,6 @@ $$ \mathbb{P}\big( |\langle z(x), z(y) \rangle - k(x, y)| \ge \varepsilon \big) 
 Write $\langle z(x), z(y) \rangle = \frac1D \sum_j X_j$ with $X_j = 2 \cos(\langle w_j, x \rangle + b_j) \cos(\langle w_j, y \rangle + b_j)$. By the rule $2 \cos u \cos v = \cos(u - v) + \cos(u + v)$,
 $$ X_j = \cos \langle w_j, x - y \rangle + \cos\big(\langle w_j, x + y \rangle + 2 b_j\big) . $$
 For each fixed $c$, the mean of $\cos(c + 2 b)$ over $b$ uniform on $[0, 2\pi)$ is 0, since the integral covers two full periods. So the second term has mean 0, and by @eq:krn-cos-normal with $\delta = x - y$ the first has mean $k(x, y)$. The $X_j$ are independent, with the mean $k(x, y)$ and values in $[-2, 2]$. Hoeffding's inequality (@thm:hoeffding) with $b - a = 4$ gives the bound $2 \exp(-2 D \varepsilon^2 / 16)$.
-:::
-
-::: lean thm:krn-random-features
 :::
 
 The bound for one pair asks for $D \ge 8 \ln(2/\delta) / \varepsilon^2$ to reach the error $\varepsilon$ with probability at least $1 - \delta$. The union bound over all $n^2$ pairs of the data asks for $D \ge 8 \ln(2 n^2 / \delta) / \varepsilon^2$, which grows only with $\ln n$. Rahimi and Recht proved a bound for all pairs of a set at once [@rahimi2007]. For a compact set $M \subset \mathbb{R}^p$ of diameter $\operatorname{diam} M$, and $\sigma_p^2 = \mathbb{E} \lVert w \rVert^2 = p / \sigma^2$,

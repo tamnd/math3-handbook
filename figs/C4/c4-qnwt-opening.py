@@ -123,8 +123,9 @@ ALT = ("Two panels. (a) The banana shaped level curves of Rosenbrock's function 
        "damped Newton path starts at (-1.2, 1), goes down the left arm of the valley, crosses near the origin and "
        "climbs the right arm to (1, 1) in 21 steps. The gradient descent path starts at the same point, zigzags in "
        "place near (-1, 1), jumps across to (0.87, 0.90) at step 31, and then crawls along the floor of the valley. "
-       "(b) The norm of the gradient against k, both on logarithmic scales. The Newton curve falls from about 200 to "
-       "below 10^-8 by k = 21. The gradient descent curve falls slowly and reaches 10^-8 at k = 19435.")
+       "(b) The norm of the gradient against k, both on logarithmic scales. The Newton curve moves up and down "
+       "around 10 at first and then drops to below 10^-8 by k = 21. The gradient descent curve falls slowly and "
+       "reaches 10^-8 at k = 19435.")
 
 
 @figure("c4-qnwt-opening", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)

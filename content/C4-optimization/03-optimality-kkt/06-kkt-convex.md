@@ -16,6 +16,9 @@ $$ f(x) \ge f(x) + \sum_i \lambda_i g_i(x) + \sum_j \nu_j h_j(x) = \mathcal{L}(x
 where the first step uses $\lambda_i g_i(x) \le 0$ and $h_j(x) = 0$, and the last uses complementary slackness.
 :::
 
+::: lean thm:kkt-sufficient
+:::
+
 The proof shows more: $x^*$ minimizes $\mathcal{L}(\cdot, \lambda, \nu)$ over all of $\mathbb{R}^n$, not only over $S$. The constraints have been moved into the objective with the right prices. Chapter 4 builds the dual problem on this idea.
 
 ## Slater's condition
@@ -24,6 +27,9 @@ The converse needs a qualification. Minimize $f(x) = x$ subject to $g(x) = x^2 \
 
 ::: definition def:kkt-slater (Slater's condition)
 A convex program satisfies **Slater's condition** if it has a **Slater point**: a point $\bar x$ with $g_i(\bar x) < 0$ for all $i$ and $h_j(\bar x) = 0$ for all $j$.
+:::
+
+::: lean def:kkt-slater
 :::
 
 Slater's condition is a property of the problem as a whole, and it is easy to check: one point is enough. For the opening problem, $(0, 0)$ is a Slater point. For the portfolio problem @eq:kkt-markowitz with the inequalities $-w_i \le 0$, a Slater point is a portfolio with all $w_i > 0$ and the mean return $r$. There is one when $r$ lies strictly between the smallest and the largest $\mu_i$.
@@ -59,6 +65,9 @@ Let @eq:kkt-problem be a convex program with differentiable functions. If $(\lam
 
 ::: proof
 By the proof of @thm:kkt-sufficient, $x^*$ minimizes $\mathcal{L}(\cdot) = \mathcal{L}(\cdot, \lambda^*, \nu^*)$ over $\mathbb{R}^n$, with the value $\mathcal{L}(x^*) = f(x^*) = p^*$. Let $x^{**}$ be another minimizer. Then $p^* \le \mathcal{L}(x^{**}) = p^* + \sum_i \lambda^*_i g_i(x^{**}) \le p^*$, so each $\lambda^*_i g_i(x^{**}) = 0$ and $x^{**}$ also minimizes $\mathcal{L}$. Fermat's rule gives $\nabla \mathcal{L}(x^{**}) = 0$.
+:::
+
+::: lean prop:kkt-multipliers-independent
 :::
 
 ::: check chk:kkt-convex

@@ -1,7 +1,7 @@
 ---
 title: Đại số ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "fef3246c"
+source_hash: "6fed040f"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,15 +87,12 @@ Theo @prop:wedge-product-rules, tích trên $\Lambda V$ có tính kết hợp v�
 
 Phần 4 của @prop:wedge-alternating-rules nói rằng tích ngoài của các vectơ phụ thuộc bằng 0. Điều ngược lại cũng đúng, và nó biến một câu hỏi về mọi tổ hợp của các vectơ thành một phép tính.
 
-::: theorem thm:wedge-independence (Tính độc lập qua một tích ngoài)
+::: theorem thm:wedge-independence (Tính độc lập qua một tích ngoài) {lean="none: thư viện này chỉ có một chiều, chưa có việc các vectơ độc lập cho tích ngoài khác 0"}
 Cho $V$ hữu hạn chiều. Các vectơ $v_1, \dots, v_k \in V$ độc lập tuyến tính khi và chỉ khi $v_1 \wedge \dots \wedge v_k \ne 0$.
 :::
 
 ::: proof
 Nếu các vectơ phụ thuộc thì tích ngoài của chúng bằng 0 theo phần 4 của @prop:wedge-alternating-rules. Nếu chúng độc lập, hãy bổ sung chúng thành một cơ sở $v_1, \dots, v_n$ của $V$. Theo @thm:wedge-basis cho cơ sở này, $v_1 \wedge \dots \wedge v_k = e_{\{1, \dots, k\}}$ là một phần tử cơ sở của $\Lambda^k V$, nên nó khác 0.
-:::
-
-::: lean thm:wedge-independence
 :::
 
 Theo tọa độ, $[v_1 \; \cdots \; v_k]$ có hạng $k$ khi và chỉ khi một trong các định thức con $k \times k$ của nó khác 0.

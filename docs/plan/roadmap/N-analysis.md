@@ -218,7 +218,7 @@ year: 3
 prereqs: [N6, A2]
 pages: 450
 msc: [46A, 46B, 46C, 47A]
-status: writing
+status: released
 ```
 
 **Why read it.** A differential or integral equation is a linear map between spaces of functions, so to solve it is to invert a linear map in infinite dimensions. Functional analysis tells you when that is possible. Its tools carry to PDE, quantum mechanics, probability and optimization.
@@ -242,7 +242,7 @@ year: 4
 prereqs: [N5, N7]
 pages: 400
 msc: [42A, 42B, 43A]
-status: writing
+status: released
 ```
 
 **Why read it.** Fourier analysis writes a function as a sum of waves. With it you solve the heat equation, evaluate ζ(2), prove Weyl's equidistribution theorem, understand why a sampled signal can be recovered, and meet the transform that the fast Fourier transform computes.
@@ -266,7 +266,7 @@ year: 4
 prereqs: [N4, N8]
 pages: 450
 msc: [35A, 35J, 35K, 35L, 35F]
-status: writing
+status: released
 ```
 
 **Why read it.** Heat, waves, electrostatics and traffic all obey partial differential equations, and each of the three model equations behaves in its own way: Laplace's equation smooths, the heat equation forgets, the wave equation carries signals at finite speed. This volume teaches the classical methods that solve them and the estimates that prove the solutions are unique.
@@ -315,7 +315,7 @@ level: graduate
 prereqs: [N9]
 pages: 500
 msc: [35J, 35B, 46E]
-status: writing
+status: released
 ```
 
 **Why read it.** Elliptic equations describe states of equilibrium, and their theory is the model for all regularity theory: you first find a weak solution in a Sobolev space, and then you prove that it is smooth. The methods of this volume return in geometry, probability and the calculus of variations.
@@ -340,7 +340,7 @@ level: graduate
 prereqs: [N8]
 pages: 413
 msc: [47A, 47B, 81Q, 35P]
-status: writing
+status: released
 ```
 
 **Why read it.** The operators of quantum mechanics and of PDE are unbounded, and the spectral theorem of N7 does not apply to them. This volume gives the spectral theorem for unbounded self-adjoint operators, the tests that show an operator is self-adjoint, and the methods that locate its spectrum.
@@ -365,7 +365,7 @@ level: graduate
 prereqs: [N8]
 pages: 475
 msc: [42B, 42A]
-status: writing
+status: released
 ```
 
 **Why read it.** Many estimates in PDE, geometry and number theory reduce to bounds for a few operators: maximal functions, singular integrals and Fourier multipliers. This volume proves those bounds and introduces the restriction and Kakeya problems, where the field is now most active.
@@ -440,7 +440,7 @@ level: graduate
 prereqs: [N10, N7, P3]
 pages: 400
 msc: [37A, 28D]
-status: writing
+status: released
 ```
 
 **Why read it.** Ergodic theory studies the statistics of orbits: how much time a typical orbit spends in a given set. Its theorems give a law of large numbers for dynamics, and its methods prove results in number theory and combinatorics, such as Szemerédi's theorem on arithmetic progressions.

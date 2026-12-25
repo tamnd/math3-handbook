@@ -27,7 +27,8 @@ def y(v):
 L2 = math.log10(2)
 ALT = ("A plot of the error against the number of nodes n from 2 to 128, both on scales of powers of ten. The black "
        "dots for x^(-1/2) cos x fall along a straight line of slope -1, from 0.35 to about 0.007. The accent dots "
-       "after the change of variable fall steeply to 10^-14 at n = 8 and stay at the rounding level.")
+       "after the change of variable fall steeply to about 5 times 10^-14 at n = 8 and are at the rounding level "
+       "from n = 16 on.")
 
 
 @figure("c1-qdr-singular", size=(FULL, 2.1), aspect="auto", alt=ALT)

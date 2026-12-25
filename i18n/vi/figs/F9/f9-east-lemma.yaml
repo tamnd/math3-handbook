@@ -1,0 +1,8 @@
+# The labels of figs/F9/f9-east-lemma.py in Vietnamese.
+'$\lambda^+$-closed': '$\lambda^+$-đóng'
+'still $\lambda^+$-cc': 'vẫn có $\lambda^+$-cc'
+'$\lambda^+$-cc': '$\lambda^+$-cc'
+'perhaps not closed,': 'có thể không đóng,'
+'no new function on $\lambda$': 'không có hàm mới trên $\lambda$'
+alt:
+  f9-east-lemma: "Bốn khung xếp thành hình thoi: M ở bên trái, M[H] ở trên, M[G] ở dưới và M[G][H] ở bên phải. Bốn mũi tên đi từ trái sang phải. Từ M đến M[H], poset là Q, với dòng chữ “lambda^+-đóng”. Từ M[H] đến M[G][H], poset là P, với dòng chữ “vẫn có lambda^+-cc”. Từ M đến M[G], poset là P, với dòng chữ “lambda^+-cc”. Từ M[G] đến M[G][H], poset là Q, với dòng chữ “có thể không đóng, không có hàm mới trên lambda”."

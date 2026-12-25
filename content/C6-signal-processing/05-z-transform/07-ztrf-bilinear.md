@@ -30,7 +30,7 @@ The proof is @exr:ztrf-butterworth. As in Section 5.6 we choose half of the root
 
 A [[mobius-transformation|Möbius transformation]] takes the half-plane of the stable circuits to the unit disc of the stable recursions. The **bilinear transform** replaces $s$ by $\frac{z-1}{z+1}$.
 
-::: proposition prop:ztrf-bilinear (The bilinear transform)
+::: proposition prop:ztrf-bilinear (The bilinear transform) {lean="none: this library has only the inverse and the image of the disc, not the circle and the transfer function"}
 Let $\beta(z) = \dfrac{z - 1}{z + 1}$ for $z \ne -1$.
 
 (a) $\beta$ is a bijection from $\mathbb{C} \setminus \{-1\}$ to $\mathbb{C} \setminus \{1\}$ with the inverse $s \mapsto \frac{1+s}{1-s}$. It takes $|z| < 1$ to $\operatorname{Re} s < 0$, the circle without $-1$ to the imaginary axis, and $|z| > 1$ to $\operatorname{Re} s > 0$ without the point $1$. As $z \to -1$, $|\beta(z)| \to \infty$.
@@ -38,9 +38,6 @@ Let $\beta(z) = \dfrac{z - 1}{z + 1}$ for $z \ne -1$.
 (b) $\beta(e^{i\omega}) = i\tan\frac\omega2$ for $|\omega| < \pi$.
 
 (c) Let $G = P/Q$ be a rational function with $\deg P \le \deg Q = N$ and all poles in $\operatorname{Re} s < 0$. Then $H(z) = G(\beta(z))$ is the transfer function of a stable recursion with at most $N + 1$ taps and at most $N$ old outputs, and $\hat h(\omega) = G(i\tan\frac\omega2)$ for $|\omega| < \pi$.
-:::
-
-::: lean prop:ztrf-bilinear
 :::
 
 The proof is @exr:ztrf-bilinear. It starts from $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$. So stability is kept, and the order does not grow. The whole axis $-\infty < \Omega < \infty$ goes to $-\pi < \omega < \pi$, each point once, but it is bent by $\Omega = \tan\frac\omega2$ (@fig:ztrf-bilinear). The point $\Omega = \infty$ goes to $\omega = \pi$. So for the edge $\omega_c$ design $G$ with $\Omega_c = \tan\frac{\omega_c}{2}$.

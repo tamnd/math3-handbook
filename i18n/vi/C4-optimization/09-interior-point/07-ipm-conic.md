@@ -1,7 +1,7 @@
 ---
 title: "Quy hoạch nón"
 source: content/C4-optimization/09-interior-point/07-ipm-conic.md
-source_hash: "625d2280"
+source_hash: "5edff930"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $C, A_1, \dots, A_m \in \mathbb{S}^n$ và $b \in \mathbb{R}^m$, với $\lang
 $$ \text{minimize } \langle C, X \rangle \quad \text{subject to} \quad \langle A_i, X \rangle = b_i \ (i = 1, \dots, m) , \quad X \succeq 0 , $$ {#eq:ipm-sdp}
 và bài toán đối ngẫu của nó là
 $$ \text{maximize } \langle b, y \rangle \quad \text{subject to} \quad S = C - \sum_{i=1}^m y_i A_i \succeq 0 . $$ {#eq:ipm-sdp-dual}
+:::
+
+::: lean def:ipm-sdp
 :::
 
 Quy hoạch tuyến tính là trường hợp các ma trận đường chéo. Dạng đối ngẫu nói rằng một hàm afin của $y$ nhận giá trị trong $\mathbb{S}^n_+$, một bất đẳng thức ma trận tuyến tính.

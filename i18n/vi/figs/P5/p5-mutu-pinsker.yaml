@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-mutu-pinsker.py in Vietnamese.
+'$\text{parabola}$': '$\text{parabol}$'
+'(a)~the divergence and the bound': '(a)~độ phân kỳ và cận'
+'(b)~their quotient': '(b)~thương của hai hàm'
+alt:
+  p5-mutu-pinsker: "Hình bên trái: hai đường cong có dạng thung lũng tiếp xúc nhau tại a = 0.5 ở độ cao 0. Độ phân kỳ đạt 1 tại cả hai đầu, và parabol nét đứt nằm bên dưới đạt 0.72. Hình bên phải: thương bằng 1 tại a = 0.5 và tăng về cả hai phía đến 1.386 tại hai đầu."

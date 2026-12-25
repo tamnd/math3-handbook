@@ -44,7 +44,7 @@ By @eq:plp-radial-laplacian the claim is one about an ordinary equation of order
 
 The Laplacian does not see the choice of orthogonal axes. This is the reason why spheres are the natural sets for means.
 
-::: proposition prop:plp-rotation (Invariance under rigid motions and scaling)
+::: proposition prop:plp-rotation (Invariance under rigid motions and scaling) {lean="none: this library has it only for a function on the whole space, not on an open set"}
 Let $R$ be an orthogonal $n \times n$ matrix, $b \in \mathbb{R}^n$, $\lambda > 0$, and let $u$ be of class $C^2$ on $U$. Put $v(x) = u(\lambda R x + b)$ on the open set of the $x$ with $\lambda R x + b \in U$. Then
 $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 In particular, if $u$ is harmonic, then $v$ is harmonic.
@@ -52,9 +52,6 @@ In particular, if $u$ is harmonic, then $v$ is harmonic.
 
 ::: proof
 Let $H$ be the matrix of second derivatives of $u$ at the point $\lambda R x + b$. By the chain rule (@thm:chain-rule-rn), used twice, the matrix of second derivatives of $v$ at $x$ is $\lambda^2 R^{\mathsf T} H R$. Its trace is $\Delta v(x)$. The trace of $R^{\mathsf T} H R$ is the trace of $H R R^{\mathsf T} = H$, which is $(\Delta u)(\lambda R x + b)$.
-:::
-
-::: lean prop:plp-rotation
 :::
 
 So we can move a point to the origin and turn a direction into the first axis. Not each linear change of variables is allowed. For $u = x^2 - y^2$ the function $u(2x, y) = 4x^2 - y^2$ has the Laplacian $6$.

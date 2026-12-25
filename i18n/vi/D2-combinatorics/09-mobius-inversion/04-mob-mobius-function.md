@@ -1,7 +1,7 @@
 ---
 title: Hàm Möbius
 source: content/D2-combinatorics/09-mobius-inversion/04-mob-mobius-function.md
-source_hash: "100fcef7"
+source_hash: "a71ed931"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ for s := 0; s < p.N; s++ {
 
 Một hàm $f$ trên các phần tử của một tập sắp thứ tự cho một hàm mới $g$ bằng cách lấy tổng $f$ trên các phần tử nằm dưới mỗi điểm. Nếu bạn biết $g$, hàm Möbius trả lại $f$.
 
-::: theorem thm:mob-inversion-below (Nghịch đảo Möbius từ dưới lên)
+::: theorem thm:mob-inversion-below (Nghịch đảo Möbius từ dưới lên) {lean="none: thư viện này chỉ có một chiều, cho các tập thứ tự có phần tử nhỏ nhất"}
 Cho $P$ là một tập sắp thứ tự trong đó mỗi tập $\{s : s \le t\}$ là hữu hạn, và cho $f, g : P \to \mathbb{Q}$. Khi đó
 $$ g(t) = \sum_{s \le t} f(s) \text{ với mọi } t \in P \quad \text{khi và chỉ khi} \quad f(t) = \sum_{s \le t} g(s) \, \mu(s, t) \text{ với mọi } t \in P . $$ {#eq:mob-inversion-below}
 :::
@@ -84,19 +84,13 @@ Với một hàm $h : P \to \mathbb{Q}$ và $\alpha \in I(P)$, gọi $h \alpha$ 
 Vế trái của @eq:mob-inversion-below nói rằng $g = f \zeta$, và vế phải nói rằng $f = g \mu$. Nếu $g = f \zeta$, thì $g \mu = f (\zeta \mu) = f \delta = f$. Nếu $f = g \mu$, thì $f \zeta = g (\mu \zeta) = g$.
 :::
 
-::: lean thm:mob-inversion-below
-:::
-
-::: theorem thm:mob-inversion-above (Nghịch đảo Möbius từ trên xuống)
+::: theorem thm:mob-inversion-above (Nghịch đảo Möbius từ trên xuống) {lean="none: thư viện này chỉ có một chiều, cho các tập thứ tự có phần tử lớn nhất"}
 Cho $P$ là một tập sắp thứ tự trong đó mỗi tập $\{t : t \ge s\}$ là hữu hạn, và cho $f, g : P \to \mathbb{Q}$. Khi đó
 $$ g(s) = \sum_{t \ge s} f(t) \text{ với mọi } s \in P \quad \text{khi và chỉ khi} \quad f(s) = \sum_{t \ge s} \mu(s, t) \, g(t) \text{ với mọi } s \in P . $$ {#eq:mob-inversion-above}
 :::
 
 ::: proof
 Gọi $\alpha h$ là hàm $s \mapsto \sum_{t \ge s} \alpha(s, t) \, h(t)$. Như trên, $\beta (\alpha h) = (\beta \alpha) h$. Vế trái nói rằng $g = \zeta f$, vế phải nói rằng $f = \mu g$, và mỗi điều suy ra từ điều kia nhờ $\mu \zeta = \zeta \mu = \delta$.
-:::
-
-::: lean thm:mob-inversion-above
 :::
 
 Hai định lý này hợp lại là **nghịch đảo Möbius trên tập sắp thứ tự**. Trong một tập sắp thứ tự hữu hạn, cả hai điều kiện hữu hạn đều thỏa mãn. Trên các số $0, 1, 2, \dots$ với $\mu$ của xích, @eq:mob-inversion-below là quy tắc nói rằng một tổng $g(n) = f(0) + \dots + f(n)$ có các hiệu $f(n) = g(n) - g(n - 1)$.

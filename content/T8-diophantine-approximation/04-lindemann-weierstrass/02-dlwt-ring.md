@@ -30,7 +30,7 @@ The product of two formal sums as a table. A row and a column give the sum of th
 :::
 
 ::: pitfall pit:dlwt-value-zero (A nonzero formal sum can have the value zero)
-The formal sum $[i\pi] + [0]$ is not zero, because it has the coefficient $1$ at two exponents. Its value is $e^{i\pi} + 1 = 0$. So $\operatorname{ev}$ is not injective on all of $\mathcal{E}$. The theorem says that it is injective if the exponents are algebraic. From "the value is zero" we may not conclude "the formal sum is zero", and to do so would assume the theorem.
+The formal sum $[i\pi] + [0]$ is not zero, because it has the coefficient $1$ at two exponents. Its value is $e^{i\pi} + 1 = 0$. So $\operatorname{ev}$ is not injective on all of $\mathcal{E}$. The theorem says that it is injective if the exponents and the coefficients are algebraic. From "the value is zero" we may not conclude "the formal sum is zero", and to do so would assume the theorem.
 :::
 
 ## An order that agrees with addition

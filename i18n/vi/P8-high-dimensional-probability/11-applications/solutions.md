@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P8-high-dimensional-probability/11-applications/solutions.md
-source_hash: "9fbb789a"
+source_hash: "8e1eaadc"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Theo @eq:aps-cone-l1, nón $D_x$ là nửa mặt phẳng $h_1 + h_2 \le 0$. Hạ
 :::
 
 ::: solution exr:aps-dependent
-Có $h \ne 0$ với $Ah = 0$ và có nhiều nhất $2s$ tọa độ khác $0$. Viết $h = p - q$ với các vectơ $s$-thưa $p$ và $q$, chẳng hạn lấy từ hai phần của $h$ có giá rời nhau. Khi đó $Ap = Aq$ và $p \ne q$, nên không có phương pháp nào phân biệt được $p$ với $q$. Nếu $m < 2s$ thì mọi bộ $2s$ cột đều phụ thuộc tuyến tính.
+Có $h \ne 0$ với $Ah = 0$ và có nhiều nhất $2s$ tọa độ khác $0$. Viết $h = p - q$ với các vectơ $s$-thưa $p$ và $q$, chẳng hạn sao cho $p$ và $-q$ là hai phần của $h$ có giá rời nhau. Khi đó $Ap = Aq$ và $p \ne q$, nên không có phương pháp nào phân biệt được $p$ với $q$. Nếu $m < 2s$ thì mọi bộ $2s$ cột đều phụ thuộc tuyến tính.
 :::
 
 ::: solution exr:aps-unknown-mean

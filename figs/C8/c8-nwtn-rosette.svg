@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.24pt" height="176.3pt" viewBox="0 0 321.24 176.3">
 <!-- figure c8-nwtn-rosette from figs/C8/c8-nwtn-rosette.py, function rosette; fig:nwtn-rosette -->
-<metadata id="m3-figure">{"name": "c8-nwtn-rosette", "source": "figs/C8/c8-nwtn-rosette.py", "function": "rosette", "labels": ["fig:nwtn-rosette"], "sha256": "f9d4f9a381827057d09daccaea0fe8e7603c08a9cd578f42b5051d842e9c7d4b", "alt": "Two panels. On the left a curve winds round a dot at the center many times between two circles, like the petals of a rose; its loops never repeat, since the nearest point turns a little in each loop. On the right the running Kepler ellipse, drawn once, closes on itself."}</metadata>
+<metadata id="m3-figure">{"name": "c8-nwtn-rosette", "source": "figs/C8/c8-nwtn-rosette.py", "function": "rosette", "labels": ["fig:nwtn-rosette"], "sha256": "c90d1d223fba4c4d3f8ec579f609b6d950a81e18982a07ed58b7a5bd5f23ad11", "alt": "Two panels. On the left a curve winds about six times round a dot, which lies to the right of the middle of each loop; its loops never repeat, since the nearest point turns a little in each loop. On the right the running Kepler ellipse, drawn once, closes on itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

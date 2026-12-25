@@ -58,7 +58,7 @@ For a compact surface of class $C^\infty$ in $\mathbb{R}^3$ and small $r$, @exr:
 
 Let $F = \{0\}$. Then $d(x) = |x|$, and $\{d = r\}$ is the sphere of radius $r$. Part 1 of @prop:arco-tubes is
 $$ \int_{\mathbb{R}^n} g \, dx = \int_0^\infty \Big( \int_{\{|x| = r\}} g \, d\mathcal{H}^{n-1} \Big) dr = \int_0^\infty \Big( \int_{S^{n-1}} g(r \xi) \, d\mathcal{H}^{n-1}(\xi) \Big) r^{n-1} \, dr , $$ {#eq:arco-polar}
-since a scaling by $r$ multiplies $\mathcal{H}^{n-1}$ by $r^{n-1}$ (@prop:haus-scaling). With part 3 of @prop:arco-surfaces this is the [[polar-integration-formula|formula for polar coordinates]] of N6. The first form needs no parametrization of the sphere and holds for any closed set in place of $\{0\}$.
+since a scaling by $r$ multiplies $\mathcal{H}^{n-1}$ by $r^{n-1}$ (@prop:haus-scaling). With part 3 of @prop:arco-surfaces this is the [[polar-integration-formula|formula for polar coordinates]] of N6. The first form needs no parametrization of the sphere and holds for any nonempty closed set of measure $0$ in place of $\{0\}$.
 
 ::: check chk:arco-level-sets
 1. Let $u(x) = |x|^2$ on the unit ball of $\mathbb{R}^3$. Compute both sides of @eq:arco-level-sets.

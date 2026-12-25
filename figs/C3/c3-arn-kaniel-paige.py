@@ -31,9 +31,9 @@ for _ in range(29):
 assert round(100 - X @ (D * X) / (X @ X), 2) == 1.22 and round(0.99**2, 4) == 0.9801
 assert round(cheb(29, 1 + 2 * GAM), 2) == 173.44
 
-ALT = ("A plot on a log scale of the error of the largest Ritz value against k from 1 to 50, falling from about "
-       "10 to below 10^{-10} as dots, and of the Chebyshev bound as a curve, which starts near 10^4 and falls "
-       "to about 10^{-4}. The bound stays above the error everywhere and falls more slowly.")
+ALT = ("A plot on a log scale of the error of the largest Ritz value against k from 1 to 50, falling from about 50 "
+       "to below 10^{-10} as dots, and of the Chebyshev bound as a curve, which starts near 10^4 and falls to about "
+       "10^{-4}. The bound stays above the error everywhere and falls more slowly.")
 
 
 @figure("c3-arn-kaniel-paige", size=(WIDE, 2.4), aspect="auto", alt=ALT)

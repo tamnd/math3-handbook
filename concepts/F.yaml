@@ -6556,6 +6556,168 @@
     vi: giả thuyết về bản số kỳ dị
   home: F9/08-easton/08-east-singular
   prerequisites: [singular-cardinal, cardinal-exponentiation]
+
+# F9 Chapter 9: iterated forcing and Martin's axiom
+- id: martins-axiom
+  term:
+    en: Martin's axiom
+    vi: tiên đề Martin
+  home: F9/09-martins-axiom/02-itma-axiom
+  prerequisites: [forcing-poset, countable-chain-condition, generic-filter]
+- id: almost-disjoint-family
+  term:
+    en: almost disjoint family
+    vi: họ hầu rời nhau
+  forms:
+    en: [almost disjoint families]
+    vi: [các họ hầu rời nhau]
+  home: F9/09-martins-axiom/04-itma-consequences
+  prerequisites: [countable-set]
+- id: two-step-iteration
+  term:
+    en: two-step iteration
+    vi: phép lặp hai bước
+  forms:
+    en: [two-step iterations]
+    vi: [các phép lặp hai bước]
+  home: F9/09-martins-axiom/05-itma-two-step
+  prerequisites: [forcing-name, generic-extension]
+- id: iterated-forcing
+  term:
+    en: iterated forcing
+    vi: forcing lặp
+  home: F9/09-martins-axiom/06-itma-iteration
+  prerequisites: [two-step-iteration]
+- id: finite-support-iteration
+  term:
+    en: finite support iteration
+    vi: phép lặp giá hữu hạn
+  forms:
+    en: [finite support iterations]
+    vi: [các phép lặp giá hữu hạn]
+  home: F9/09-martins-axiom/06-itma-iteration
+  prerequisites: [iterated-forcing]
+- id: cardinal-characteristic-of-continuum
+  term:
+    en: cardinal characteristic of the continuum
+    vi: đặc trưng bản số của continuum
+  forms:
+    en: [cardinal characteristics of the continuum]
+    vi: [các đặc trưng bản số của continuum]
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [continuum-hypothesis]
+- id: bounding-number
+  term:
+    en: bounding number
+    vi: số chặn
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [cardinal-characteristic-of-continuum]
+- id: dominating-number
+  term:
+    en: dominating number
+    vi: số trội
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [cardinal-characteristic-of-continuum]
+- id: proper-forcing-axiom
+  term:
+    en: proper forcing axiom
+    vi: tiên đề forcing thích đáng
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [martins-axiom, proper-forcing]
+- id: martins-maximum
+  term:
+    en: Martin's maximum
+    vi: cực đại Martin
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [proper-forcing-axiom, stationary-set]
+- id: whitehead-group
+  term:
+    en: Whitehead group
+    vi: nhóm Whitehead
+  forms:
+    en: [Whitehead groups]
+    vi: [các nhóm Whitehead]
+  home: F9/09-martins-axiom/10-itma-whitehead
+  prerequisites: [free-abelian-group]
+# F9 Chapter 10: measurable cardinals and Scott's theorem
+- id: complete-ultrafilter
+  term:
+    en: κ-complete ultrafilter
+    vi: siêu lọc κ-đầy đủ
+  forms:
+    en: [κ-complete ultrafilters, countably complete ultrafilter, countably complete ultrafilters]
+    vi: [các siêu lọc κ-đầy đủ, siêu lọc đầy đủ đếm được]
+  home: F9/10-measurable-cardinals/02-msbl-measurable
+  prerequisites: [set-ultrafilter, principal-filter]
+- id: measurable-cardinal
+  term:
+    en: measurable cardinal
+    vi: bản số đo được
+  forms:
+    en: [measurable cardinals]
+    vi: [các bản số đo được]
+  home: F9/10-measurable-cardinals/02-msbl-measurable
+  prerequisites: [complete-ultrafilter, inaccessible-cardinal]
+- id: normal-ultrafilter
+  term:
+    en: normal ultrafilter
+    vi: siêu lọc chuẩn tắc
+  forms:
+    en: [normal ultrafilters]
+    vi: [các siêu lọc chuẩn tắc]
+  home: F9/10-measurable-cardinals/03-msbl-normal
+  prerequisites: [measurable-cardinal, diagonal-intersection, fodor-lemma]
+- id: ultrapower-of-universe
+  term:
+    en: ultrapower of the universe
+    vi: siêu lũy thừa của vũ trụ
+  forms:
+    en: [ultrapowers of the universe]
+    vi: [các siêu lũy thừa của vũ trụ]
+  home: F9/10-measurable-cardinals/04-msbl-ultrapower
+  prerequisites: [ultraproduct, los-theorem, mostowski-collapse, complete-ultrafilter, inner-model]
+- id: elementary-embedding-of-universe
+  term:
+    en: elementary embedding of the universe
+    vi: phép nhúng sơ cấp của vũ trụ
+  forms:
+    en: [elementary embeddings of the universe]
+    vi: [các phép nhúng sơ cấp của vũ trụ]
+  home: F9/10-measurable-cardinals/05-msbl-embedding
+  prerequisites: [elementary-embedding, inner-model, ultrapower-of-universe]
+- id: critical-point-of-embedding
+  term:
+    en: critical point of an elementary embedding
+    vi: điểm tới hạn của phép nhúng sơ cấp
+  forms:
+    en: [critical points of elementary embeddings]
+    vi: [các điểm tới hạn của phép nhúng sơ cấp]
+  home: F9/10-measurable-cardinals/05-msbl-embedding
+  prerequisites: [elementary-embedding-of-universe]
+- id: zero-sharp
+  term:
+    en: zero sharp
+    vi: không thăng
+  home: F9/10-measurable-cardinals/07-msbl-reals-of-l
+  prerequisites: [measurable-cardinal, elementary-substructure]
+- id: woodin-cardinal
+  term:
+    en: Woodin cardinal
+    vi: bản số Woodin
+  forms:
+    en: [Woodin cardinals]
+    vi: [các bản số Woodin]
+  home: F9/10-measurable-cardinals/08-msbl-hierarchy
+  prerequisites: [critical-point-of-embedding]
+- id: supercompact-cardinal
+  term:
+    en: supercompact cardinal
+    vi: bản số siêu compact
+  forms:
+    en: [supercompact cardinals]
+    vi: [các bản số siêu compact]
+  home: F9/10-measurable-cardinals/08-msbl-hierarchy
+  prerequisites: [critical-point-of-embedding]
 - id: linear-monoidal-category
   term:
     en: linear monoidal category

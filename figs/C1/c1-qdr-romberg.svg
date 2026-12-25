@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="149.28pt" viewBox="0 0 374.89 149.28">
 <!-- figure c1-qdr-romberg from figs/C1/c1-qdr-romberg.py, function romberg; fig:qdr-romberg -->
-<metadata id="m3-figure">{"name": "c1-qdr-romberg", "source": "figs/C1/c1-qdr-romberg.py", "function": "romberg", "labels": ["fig:qdr-romberg"], "sha256": "2797e03a8f20f87544b5381180515c685343b13fd5ec1e22759934cd289af793", "alt": "A plot of the error against the row k of the Romberg table, k = 0 to 6, on a scale of powers of ten. Each column of the table is a line of dots starting at its own row: column 0 (black) falls slowly, and each later column falls more steeply, until the lines reach the rounding level near 10^-16 by row 5."}</metadata>
+<metadata id="m3-figure">{"name": "c1-qdr-romberg", "source": "figs/C1/c1-qdr-romberg.py", "function": "romberg", "labels": ["fig:qdr-romberg"], "sha256": "e9ba0b74eb671aec55134de1c266dd09cfbb2b3cab0fea842fabccf39d967f5e", "alt": "A plot of the error against the row k of the Romberg table, k = 0 to 6, on a scale of powers of ten. Each column of the table is a line of dots starting at its own row: column 0 (black) falls slowly, and each later column falls more steeply, until columns 3 and 4 reach the rounding level near 10^-16 at rows 6 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

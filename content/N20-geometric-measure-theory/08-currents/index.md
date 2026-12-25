@@ -2,7 +2,7 @@
 title: "Currents"
 ---
 
-Take $k$ circles of radius $1/k$ and spread them over a square. Their total length is $2\pi$ for every $k$. The circles never become shorter, and they come near every point of the square. But the integral of a fixed smooth $1$-form over all of them goes to $0$. @fig:curr-opening shows the first stages. A limit of curves as sets keeps too much, and a limit as functionals on forms keeps what a boundary needs.
+Take $k$ circles of radius $1/k$ and spread them over a square. Their total length is $2\pi$ for every $k$. The total length never becomes smaller, and the circles come near every point of the square. But the integral of a fixed smooth $1$-form over all of them goes to $0$. @fig:curr-opening shows the first stages. A limit of curves as sets keeps too much, and a limit as functionals on forms keeps what a boundary needs.
 
 ::: figure fig:curr-opening {fig=n20-curr-opening width=0.95}
 The $k$ circles of radius $1/k$ in a square of side $2$, for $k = 2, 4, 8$. The total length is $2\pi$ in each square. The $k$ discs have the total area $\pi/k$.

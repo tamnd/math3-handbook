@@ -18,6 +18,9 @@ The amplitude $A$ has $E = -\cos A$ and $\kappa = \sin(A/2)$. By symmetry $I = \
 The integrand is between $0$ and $\cos^2u/\sqrt{1 - \sin^2u} = \cos u$ for $0 \le \kappa \le 1$. So it is continuous in $(\kappa, u)$ on $[0, 1] \times [0, \frac\pi2]$, with the value $0$ for $u = \frac\pi2$. Hence the limit goes under the integral, and it is $\frac8\pi\int_0^{\pi/2}\cos u\,du = \frac8\pi$. In the last formula the integrand converges uniformly to $\sqrt{2(1 + \cos q)} = 2\cos(q/2)$. Its integral over $[-\pi, \pi]$ is $8$.
 :::
 
+::: lean prop:larn-pendulum
+:::
+
 So the area inside the separatrix is $16$, as in @eq:hmec-sixteen. At the separatrix the action jumps from $8/\pi$ to $4/\pi$, because the curve splits into two curves that enclose half of the area each, down to $p = 0$. There are no action-angle variables on a neighborhood of the separatrix. The period tends to infinity from both sides (@fig:larn-pendulum-action, @fig:larn-period).
 
 ::: figure fig:larn-pendulum-action {fig=c8-larn-pendulum-action width=0.85}
@@ -113,6 +116,9 @@ $$ dI_r = \sqrt m\,k\,(-2E)^{-3/2}\,dE - dM = d\bigl( \sqrt m\,k\,(-2E)^{-1/2} -
 The set of the pairs $(E, M)$ is connected, so $I_r = \sqrt m\,k\,(-2E)^{-1/2} - M + c$ with a constant $c$. Fix $M$ and let $E \to -mk^2/(2M^2)$. The orbit tends to a circle. In @eq:larn-radial-action the interval and the integrand tend to $0$, so $I_r \to 0$. The formula tends to $c$. So $c = 0$. The energy depends only on $I_r + I_\theta$. So its two partial derivatives are equal, and all its second derivatives are equal too.
 :::
 
+::: lean prop:larn-kepler-degenerate
+:::
+
 For the running orbit $m = k = 1$, $E = -0.28$ and $M = 1.2$. So $I_r + I_\theta = 1/\sqrt{0.56} = 1.336306$ and $I_r = 0.136306$. The frequency is $0.56^{3/2} = 0.419066$, which is $2\pi/14.993321$.
 
 In space there is a third action. With spherical coordinates the actions are $I_r$, $I_\vartheta = M - \lvert M_3\rvert$ and $I_\varphi = M_3$, and the energy depends only on $I_r + I_\vartheta + \lvert I_\varphi\rvert$ [@goldsteinpoolesafko2002, Chapter 10]. So for $M_3 > 0$ all three frequencies are equal. In other angles most of them are $0$. The Delaunay variables of @def:hjac-delaunay have the actions $\Lambda = I_r + I_\vartheta + \lvert I_\varphi\rvert$, $M$ and $M_3$. In them the energy is $-mk^2/(2\Lambda^2)$, and the frequency vector is $(2\pi/T, 0, 0)$. Both descriptions are right. They differ by a matrix in $\mathrm{GL}_3(\mathbb{Z})$, as in claim 3 of @thm:larn-liouville-arnold. In the plane the change is $(\varphi_r, \varphi_\theta) \mapsto (\varphi_r, \varphi_\theta - \varphi_r)$, with the actions $(I_r + I_\theta, I_\theta)$.
@@ -133,12 +139,18 @@ $$ \nu \colon D \to \mathbb{R}^n , \qquad \nu(I) = \frac{\partial E}{\partial I}
 is the **frequency map**. The system is nondegenerate on $D$ if $\det(\partial\nu_i/\partial I_j) = \det(\partial^2E/\partial I_i\,\partial I_j) \ne 0$ at each point of $D$.
 :::
 
+::: lean def:larn-frequency-map
+:::
+
 ::: proposition prop:larn-resonant-dense (Resonant tori in a nondegenerate system)
 Let $n \ge 2$, and let the system be nondegenerate on $D$. Then the set of the $I \in D$ with resonant $\nu(I)$ is dense in $D$ and has measure zero.
 :::
 
 ::: proof
 By @thm:inverse-function the map $\nu$ is a local diffeomorphism. So $D$ is a countable union of open balls $D_k$ on which $\nu$ is a diffeomorphism onto an open set. The resonant vectors form the union of the countably many hyperplanes $\langle z, \nu\rangle = 0$. This union has measure zero, and by @prop:pou-measure-zero-invariant its inverse image in $D_k$ has measure zero too. It is dense in $\mathbb{R}^n$, since it contains all vectors with rational entries. So its inverse image is dense.
+:::
+
+::: lean prop:larn-resonant-dense
 :::
 
 For $n = 1$ the only resonant frequency is $0$, and the density fails.

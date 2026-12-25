@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="158.66pt" viewBox="0 0 299.29 158.66">
 <!-- figure c1-dls-backward from figs/C1/c1-dls-backward.py, function backward; fig:dls-backward -->
-<metadata id="m3-figure">{"name": "c1-dls-backward", "source": "figs/C1/c1-dls-backward.py", "function": "backward", "labels": ["fig:dls-backward"], "sha256": "1711f6f61cf06746a02b48e0c6ded8cb1d828a8ef676bd790c39e93d59e1d311", "alt": "A plot against the condition number kappa from 1 to 10^13, both axes on scales of powers of ten. The backward errors (black dots) lie in a flat band near 10^-17, below the unit roundoff. The forward errors (accent circles) rise from about 10^-16 to about 10^-4 with slope 1, below the dashed line kappa u."}</metadata>
+<metadata id="m3-figure">{"name": "c1-dls-backward", "source": "figs/C1/c1-dls-backward.py", "function": "backward", "labels": ["fig:dls-backward"], "sha256": "ef37c2df40e9e9e38b0e3cf9b2874874357197eaa21be16ef9dc52f6c3c5da7c", "alt": "A plot against the condition number kappa from 1 to 10^13, both axes on scales of powers of ten. The backward errors (black dots) lie in a flat band near 10^-17, below the unit roundoff. The forward errors (accent circles) rise from about 10^-16 to about 10^-4 with slope 1, except at kappa = 1 below the dashed line kappa u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

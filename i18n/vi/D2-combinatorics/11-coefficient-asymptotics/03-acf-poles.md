@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ và hàm phân hình
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "f0fd0b5b"
+source_hash: "0cde4bcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,15 +74,12 @@ $$ (1 - z/\log 2) A(z) = \frac{-(z - \log 2)/\log 2}{2 - e^z} \to \frac{1}{2 \lo
 Sai số tương đối của $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ khi xấp xỉ số các phân hoạch tập hợp có thứ tự của $[n]$, trên thang lôgarit, với $n$ từ 1 tới 20. Các điểm nằm trên một đường thẳng tô màu có hệ số góc khoảng $\log_{10} 0.1097 \approx -0.96$, mà cặp cực điểm $\log 2 \pm 2 \pi i$ dự đoán. Dấu của sai số theo mẫu $+, +, -, -$ với chu kỳ khoảng $4.3$, khi các đóng góp của hai cực điểm phức này xoay vòng.
 :::
 
-::: proposition prop:acf-derangements (Hoán vị không điểm bất động)
+::: proposition prop:acf-derangements (Hoán vị không điểm bất động) {lean="none: thư viện này chỉ có giới hạn, chưa có số hạng sai số và số nguyên gần nhất"}
 Số $D_n$ các [[derangement|hoán vị không điểm bất động]] của $[n]$ thỏa mãn $D_n / n! = e^{-1} + O(r^{-n})$ với mỗi $r > 1$, và $D_n$ là số nguyên gần $n!/e$ nhất với $n \ge 1$.
 :::
 
 ::: proof
 Theo @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. Hàm này giải tích trừ tại $z = 1$, nơi $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic áp dụng được với mỗi $R' > 1$. Với khẳng định thứ hai, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, nên $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$, vì các dấu luân phiên và các số hạng giảm dần. Với $n \ge 1$, số này không vượt quá $\tfrac12$.
-:::
-
-::: lean prop:acf-derangements
 :::
 
 Các ví dụ này cho thấy nguyên lý thứ hai của chương. Vị trí của điểm kỳ dị trội cho $K$ trong @eq:acf-shape, và bản chất của nó cho thừa số $n^\beta$: một cực điểm đơn cho $n^0$, một cực điểm cấp $m$ cho $n^{m-1}$. @sec:acf-singularity chỉ ra rằng một căn bậc hai cho $n^{-3/2}$. Khi không có điểm kỳ dị nào, như với $e^z$, hai mục tiếp theo thay nó bằng một điểm yên ngựa.

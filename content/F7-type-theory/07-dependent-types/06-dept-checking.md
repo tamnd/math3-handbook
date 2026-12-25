@@ -56,7 +56,7 @@ The bidirectional rules. The last rule changes the mode: it infers a type, compa
 
 For $c$ checked against $A$, write $c^A$ for the term in which each λ gets the domain of the Π-type it is checked against, and each annotation $(c : A)$ becomes $c$.
 
-::: theorem thm:dept-bidirectional (Bidirectional checking is sound and complete)
+::: theorem thm:dept-bidirectional (Bidirectional checking is sound and complete) {lean="none: this library has only soundness, not completeness"}
 1. Soundness: if $\Gamma \vdash e \Rightarrow A$, then $\Gamma \vdash e^* : A$, and if $\Gamma \vdash c \Leftarrow A$ with $A$ a type, then $\Gamma \vdash c^A : A$. Here $e^*$ is $e$ with the domains filled in by the derivation, and in a type a checkable term $c$ stands for $c^A$.
 2. Completeness: let $t$ be a term in normal form with $\Gamma \vdash t : A$, and let $t^\circ$ be $t$ with the domains of its λ removed. Then $\Gamma \vdash t^\circ \Leftarrow A'$ for each $A' \equiv A$.
 :::
@@ -65,9 +65,6 @@ For $c$ checked against $A$, write $c^A$ for the term in which each λ gets the 
 Part 1 is by induction on the derivation. A variable uses start and weakening. For λ, the induction hypothesis gives $\Gamma, x : A \vdash c^B : B$, and abstraction gives $\Gamma \vdash \lambda x{:}A.\,c^B : \Pi x{:}A.B$. For an application, conversion turns the type of $e^*$ into $\Pi x{:}A.B$, and the application rule gives $\Gamma \vdash e^*\,c^A : B[x := c^A]$. An annotation is immediate. The change of mode is the conversion rule. For a pair, the induction hypotheses and $\Sigma\mathrm{I}$ give the type $\Sigma x{:}A.B$. A projection is like an application.
 
 For part 2, a normal term is a λ, a pair, a sort, a Π-type, a Σ-type, or a neutral term. A neutral term is $h\,u_1 \cdots u_n$ with $h$ a variable and each $u_i$ an argument or a projection. By induction on $t$ we prove also that a neutral $t$ with $\Gamma \vdash t : A$ infers a type $A'' \equiv A$. For a variable, generation gives $x : B \in \Gamma$ with $B \equiv A$, and the rule for variables infers $B$. For a neutral $f\,u$, the induction hypothesis infers a type $C$ for $f$, and generation gives $C \equiv \Pi x{:}D.E$ with $\Gamma \vdash u : D$ and $A \equiv E[x := u]$. A common reduct of $C$ and $\Pi x{:}D.E$ (@thm:dept-decidable) is a Π-type, so $C$ normalizes to some $\Pi x{:}D'.E'$, and injectivity gives $D' \equiv D$ and $E' \equiv E$. The induction hypothesis checks $u^\circ \Leftarrow D'$, so the rule of application infers $E'[x := u]$, which is convertible with $A$. For $t = \lambda x{:}B.b$, generation gives $A' \equiv A \equiv \Pi x{:}B.E$ with $\Gamma, x : B \vdash b : E$, so as before the normal form of $A'$ is $\Pi x{:}B'.E'$ with $B' \equiv B$ and $E' \equiv E$. Conversion in the context gives $\Gamma, x : B' \vdash b : E$, the induction hypothesis gives $b^\circ \Leftarrow E'$ there, and the rule of λ applies. A neutral term infers a type $A''$ with $A'' \equiv A \equiv A'$, and the change of mode applies. Generation and injectivity hold for Σ-types with the same proofs, so a pair is like a λ, and a projection is like an application. Sorts, Π-types and Σ-types are like neutral terms.
-:::
-
-::: lean thm:dept-bidirectional
 :::
 
 A term that is not normal needs annotations: in $(\lambda x.\,x)\,\mathrm{zero}$ the head λ can only be checked, but $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ infers $\mathrm{Nat}$.

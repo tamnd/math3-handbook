@@ -20,7 +20,7 @@ $$ \det(1) = 1 , \qquad \det \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} = 1 , 
 
 Take the graph of @def:invol-dyck-path: the points $(x, y)$ with $y \ge 0$ and $x + y$ even, and the steps $U = (1, 1)$ and $D = (1, -1)$. Each step raises $x$ by 1, so the graph is acyclic. Put $A_i = (-2i, 0)$ and $B_j = (2j, 0)$ for $i, j = 0, \dots, n - 1$. A path from $A_i$ to $B_j$ is a Dyck path of semilength $i + j$, moved to the left by $2i$. So by @prop:gf-dyck-count there are $C_{i+j}$ of them, and the path matrix is the Hankel matrix of the Catalan numbers.
 
-::: theorem thm:lgv-catalan-hankel (Hankel determinants of the Catalan numbers)
+::: theorem thm:lgv-catalan-hankel (Hankel determinants of the Catalan numbers) {lean="none: this library has only the cases n = 1, 2, 3, not a general n"}
 For all $n \ge 1$,
 $$ \det(C_{i+j})_{i,j=0}^{n-1} = 1 \qquad \text{and} \qquad \det(C_{i+j+1})_{i,j=0}^{n-1} = 1 . $$
 :::
@@ -31,9 +31,6 @@ We prove the first equation with the graph above and @thm:lgv-lemma. The second 
 The paths do not meet, so the $n$ heights $y_0, \dots, y_{n-1}$ are distinct even numbers in $\{0, 2, \dots, 2n - 2\}$. There are $n$ such numbers, so each of them occurs once. Only a path with $\min(i, \sigma(i)) = n - 1$ can reach the height $2n - 2$, so $\sigma(n - 1) = n - 1$ and $y_{n-1} = 2n - 2$. Then the height $2n - 4$ needs $\min(i, \sigma(i)) \ge n - 2$ with $i \ne n - 1$, so $\sigma(n - 2) = n - 2$ and $y_{n-2} = 2n - 4$. Going down in this way gives $\sigma = \mathrm{id}$ and $y_i = 2i$ for all $i$.
 
 A path from $(-2i, 0)$ to $(0, 2i)$ in $2i$ steps must use only steps $U$, and a path from $(0, 2i)$ to $(2i, 0)$ only steps $D$. So $P_i$ is the tent $U^{2i} D^{2i}$. The tents do not meet, since $P_i$ is at the height $2i - \lvert x \rvert$ on the line $x$. So there is exactly one nonintersecting family, with sign $+1$ and weight 1, and the determinant is 1.
-:::
-
-::: lean thm:lgv-catalan-hankel
 :::
 
 @fig:lgv-hankel-dyck shows the family of tents for $n = 4$. The steps here are not the steps E and N, so @lem:lgv-crossing does not apply. The count of the heights on the line $x = 0$ takes its place: it gives $\sigma = \mathrm{id}$ and the family in one argument.

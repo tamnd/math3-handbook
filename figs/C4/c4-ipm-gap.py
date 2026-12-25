@@ -24,8 +24,8 @@ LS = [(k, math.log10(mu)) for k, (_, _, mu) in enumerate(SS)]
 LP = [(k, math.log10(r[3])) for k, r in enumerate(PD)]
 
 ALT = ("A plot of the duality measure on a logarithmic scale, from 1 down to 10^-11, against the step k from 0 to "
-       "100. The short-step method gives a straight line of slowly falling dots that reaches 10^-8 at k = 94. "
-       "Mehrotra's method gives a steep line of seven dots at the left edge that reaches 10^-10 by k = 6.")
+       "100. The short-step method gives a straight line that falls slowly and reaches 10^-8 at k = 94. Mehrotra's "
+       "method gives a steep line of seven dots at the left edge that reaches 10^-10 by k = 6.")
 
 
 @figure("c4-ipm-gap", size=(WIDE, 2.2), aspect="auto", alt=ALT)
