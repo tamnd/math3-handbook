@@ -1,0 +1,12 @@
+key: bernhard2012
+type: inproceedings
+authors: [David Bernhard, Olivier Pereira, Bogdan Warinschi]
+title: "How not to prove yourself: pitfalls of the Fiat-Shamir heuristic and applications to Helios"
+booktitle: Advances in Cryptology, ASIACRYPT 2012
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2012
+pages: 626-643
+doi: 10.1007/978-3-642-34961-4_38
+open: false
+note: Separates the weak Fiat-Shamir transform, which does not hash the statement, from the strong one, and shows the harm of the weak one in a voting system.

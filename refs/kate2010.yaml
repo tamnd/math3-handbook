@@ -1,0 +1,12 @@
+key: kate2010
+type: inproceedings
+authors: [Aniket Kate, Gregory M. Zaverucha, Ian Goldberg]
+title: Constant-size commitments to polynomials and their applications
+booktitle: Advances in Cryptology, ASIACRYPT 2010
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2010
+pages: 177-194
+doi: 10.1007/978-3-642-17373-8_11
+open: false
+note: The commitment g^f(tau) to a polynomial f from the powers g^(tau^i), with an opening of one group element checked by a pairing, binding under the strong Diffie-Hellman assumption.

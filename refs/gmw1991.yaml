@@ -1,0 +1,12 @@
+key: gmw1991
+type: article
+authors: [Oded Goldreich, Silvio Micali, Avi Wigderson]
+title: Proofs that yield nothing but their validity or all languages in NP have zero-knowledge proof systems
+journal: Journal of the ACM
+volume: 38
+number: 3
+year: 1991
+pages: 690-728
+doi: 10.1145/116825.116852
+open: false
+note: Zero-knowledge proofs for graph isomorphism without assumptions, and for 3-colorability, hence for every language in NP, from commitments; also the proof that two graphs are not isomorphic.

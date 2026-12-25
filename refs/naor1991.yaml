@@ -1,0 +1,12 @@
+key: naor1991
+type: article
+authors: [Moni Naor]
+title: Bit commitment using pseudorandomness
+journal: Journal of Cryptology
+volume: 4
+number: 2
+year: 1991
+pages: 151-158
+doi: 10.1007/BF00196774
+open: false
+note: A statistically binding, computationally hiding commitment to a bit from any pseudorandom generator that stretches n bits to 3n bits.

@@ -1,0 +1,12 @@
+key: bonehboyen2008
+type: article
+authors: [Dan Boneh, Xavier Boyen]
+title: Short signatures without random oracles and the SDH assumption in bilinear groups
+journal: Journal of Cryptology
+volume: 21
+number: 2
+year: 2008
+pages: 149-177
+doi: 10.1007/s00145-007-9005-7
+open: false
+note: States the strong Diffie-Hellman assumption, that from g, g^x, ..., g^(x^t) nobody finds a pair (c, g^(1/(x+c))), and builds signatures on it.

@@ -1,0 +1,11 @@
+key: bunz2018
+type: inproceedings
+authors: [Benedikt Bünz, Jonathan Bootle, Dan Boneh, Andrew Poelstra, Pieter Wuille, Greg Maxwell]
+title: "Bulletproofs: short proofs for confidential transactions and more"
+booktitle: 2018 IEEE Symposium on Security and Privacy
+publisher: IEEE
+year: 2018
+pages: 315-334
+doi: 10.1109/SP.2018.00020
+open: false
+note: An inner-product argument with 2 log2 n group elements, and range proofs built on it, with no trusted setup.

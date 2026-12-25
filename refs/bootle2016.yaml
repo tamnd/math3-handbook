@@ -1,0 +1,12 @@
+key: bootle2016
+type: inproceedings
+authors: [Jonathan Bootle, Andrea Cerulli, Pyrros Chaidos, Jens Groth, Christophe Petit]
+title: Efficient zero-knowledge arguments for arithmetic circuits in the discrete log setting
+booktitle: Advances in Cryptology, EUROCRYPT 2016
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2016
+pages: 327-357
+doi: 10.1007/978-3-662-49896-5_12
+open: false
+note: The first recursive inner-product argument of logarithmic size, and a lemma that turns a tree of accepted transcripts into a witness.
