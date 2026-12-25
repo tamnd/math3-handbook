@@ -1,7 +1,7 @@
 ---
 title: "Cắt bỏ"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/03-exc-excision.md
-source_hash: "b9a049d7"
+source_hash: "ccb59689"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Định lý
 
-::: theorem thm:exc-excision (Cắt bỏ)
+::: theorem thm:exc-excision (Cắt bỏ) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $Z \subseteq A \subseteq X$, với bao đóng của $Z$ nằm trong phần trong của $A$. Khi đó phép nhúng $(X \setminus Z, A \setminus Z) \to (X, A)$ cảm sinh các đẳng cấu $H_n(X \setminus Z, A \setminus Z) \to H_n(X, A)$ với mọi $n$. Một cách tương đương, nếu $A, B \subseteq X$ và phần trong của $A$ và của $B$ phủ $X$, thì phép nhúng $(B, A \cap B) \to (X, A)$ cảm sinh các đẳng cấu trên mọi $H_n$.
 :::
 
@@ -24,7 +24,7 @@ Cắt bỏ. Không gian $X$ là vùng lớn, không gian con $A$ là vùng đư�
 
 Một *đơn hình* $[v_0, \dots, v_n]$ trong $\mathbb{R}^N$ là bao lồi của $n + 1$ điểm độc lập afin. *Trọng tâm* của nó là $b = \frac{1}{n + 1} (v_0 + \dots + v_n)$, và các mặt của nó là các đơn hình được căng bởi các tập con khác rỗng của tập đỉnh.
 
-::: definition def:exc-subdivision (Phép chia trọng tâm)
+::: definition def:exc-subdivision (Phép chia trọng tâm) {lean="none: Mathlib không có phép chia trọng tâm của các xích kỳ dị"}
 **Phép chia trọng tâm** của một đơn hình $\Delta = [v_0, \dots, v_n]$ là tập các đơn hình $[b(F_0), b(F_1), \dots, b(F_k)]$, trong đó $F_0 \subsetneq F_1 \subsetneq \dots \subsetneq F_k$ là một xích các mặt của $\Delta$ và $b(F)$ là trọng tâm của $F$. Phép chia trọng tâm của một phức đơn hình là hợp các phép chia trọng tâm của các đơn hình của nó.
 :::
 
@@ -34,7 +34,7 @@ Các đơn hình $n$ chiều của phép chia của $\Delta$ là các xích có 
 Các phép chia trọng tâm của một tam giác ở các mức $1$, $2$ và $3$. Mức $1$ có $7$ đỉnh, $12$ cạnh và $6$ tam giác, mức $2$ có $25$, $60$ và $36$, và mức $3$ có $121$, $336$ và $216$. Mỗi bộ số cho $V - E + F = 1$. Các tam giác mỏng dần, nhưng mỗi đường kính không vượt quá $\frac{2}{3}$ đường kính ở mức trước.
 :::
 
-::: lemma lem:exc-diameter (Đơn hình nhỏ)
+::: lemma lem:exc-diameter (Đơn hình nhỏ) {lean="none: phát biểu dùng phép chia trọng tâm, mà Mathlib không có"}
 Mỗi đơn hình của phép chia trọng tâm của một đơn hình $n$ chiều $\Delta$ có đường kính không vượt quá $\frac{n}{n + 1}$ lần đường kính của $\Delta$.
 :::
 
@@ -49,7 +49,7 @@ Sau $m$ lần chia, các đơn hình có đường kính không vượt quá $(\
 
 Cho $\mathcal{U}$ là một họ các không gian con của $X$ có phần trong phủ $X$. Gọi $C_n^{\mathcal{U}}(X)$ là nhóm con của $C_n(X)$ được căng bởi các đơn hình kỳ dị có ảnh nằm trong một tập của $\mathcal{U}$. Biên giữ cho các xích này vẫn nhỏ, nên chúng tạo thành một phức con, với đồng điều $H_n^{\mathcal{U}}(X)$. Phép chia cắt một đơn hình thành các đơn hình nhỏ (@fig:exc-small-simplices).
 
-::: proposition prop:exc-small-chains (Các xích nhỏ là đủ)
+::: proposition prop:exc-small-chains (Các xích nhỏ là đủ) {lean="none: chứng minh cần phép chia trọng tâm, mà Mathlib không có"}
 Phép nhúng $\iota \colon C_\bullet^{\mathcal{U}}(X) \to C_\bullet(X)$ cảm sinh các đẳng cấu $H_n^{\mathcal{U}}(X) \to H_n(X)$. Tồn tại một ánh xạ xích $\rho \colon C_\bullet(X) \to C_\bullet^{\mathcal{U}}(X)$ và các ánh xạ $D \colon C_n(X) \to C_{n+1}(X)$ với $\rho \iota = \mathrm{id}$ và $\partial D + D \partial = \mathrm{id} - \iota \rho$. Cả $\rho$ lẫn $D$ đều gửi các xích của mỗi không gian con của $X$ vào các xích của chính không gian con đó.
 :::
 
@@ -85,7 +85,7 @@ Một cặp $(X, A)$ là một **cặp tốt** nếu $A$ là một không gian c
 
 Chẳng hạn, $(D^n, S^{n-1})$ là một cặp tốt, với $V = \{ x : \frac{1}{2} \le |x| \le 1 \}$. Một điểm $x$ có một lân cận đóng đồng phôi với một đĩa đóng cho một cặp tốt $(X, \{ x \})$.
 
-::: proposition prop:exc-good-pair-quotient (Cặp tốt và không gian thương)
+::: proposition prop:exc-good-pair-quotient (Cặp tốt và không gian thương) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Với một cặp tốt $(X, A)$, ánh xạ thương $q \colon (X, A) \to (X / A, A / A)$ cảm sinh các đẳng cấu $H_n(X, A) \to H_n(X / A, A / A) \cong \tilde{H}_n(X / A)$ với mọi $n$.
 :::
 
@@ -99,7 +99,7 @@ Phép nhúng $A \to V$ là một tương đương đồng luân, nên $H_n(V, A)
 
 Mục 6.7 đã phát biểu rằng đồng điều đơn hình và đồng điều kỳ dị trùng nhau, trong @thm:shom-simplicial-singular. Bước đầu tiên của chứng minh là cặp gồm một đơn hình và biên của nó. Gọi $\mathrm{id}_k$ là ánh xạ đồng nhất của $\Delta^k$, một đơn hình kỳ dị $k$ chiều. Nó là một chu trình tương đối của $(\Delta^k, \partial \Delta^k)$.
 
-::: lemma lem:exc-simplex-pair (Một đơn hình và biên của nó)
+::: lemma lem:exc-simplex-pair (Một đơn hình và biên của nó) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Nhóm $H_n(\Delta^k, \partial \Delta^k)$ là nhóm cyclic vô hạn, sinh bởi $[\mathrm{id}_k]$, khi $n = k$, và bằng $0$ khi $n \ne k$.
 :::
 
@@ -127,7 +127,7 @@ Thứ ba, cho $X$ có số chiều bất kỳ. Với $k > n + 1$, các dãy củ
 
 Một phức con $A$ của một phức Delta $X$ là một họ các tập con $A_n \subseteq X_n$ mà các ánh xạ mặt gửi vào nhau. Không gian $|A|$ của nó là một không gian con đóng của $|X|$, một hợp các ô đóng. Các xích đơn hình của $A$ tạo thành một phức con của các xích đơn hình của $X$, và phức thương cho đồng điều đơn hình $H^\Delta_n(X, A)$ của cặp.
 
-::: proposition prop:exc-simplicial-singular (Phép so sánh cho các cặp)
+::: proposition prop:exc-simplicial-singular (Phép so sánh cho các cặp) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $A$ là một phức con của một phức Delta $X$. Khi đó $\theta$ cảm sinh các đẳng cấu $H^\Delta_n(X, A) \to H_n(|X|, |A|)$ với mọi $n$. Các đẳng cấu này giao hoán với các ánh xạ của các dãy của cặp.
 :::
 

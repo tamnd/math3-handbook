@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/F9-forcing/01-models-absoluteness/09-absm-computing.md
-source_hash: "ab0daa7a"
+source_hash: "5ebaf4a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Chương trình tính giá trị chân lý của những tiên đề chỉ gồm
 ::: proposition prop:absm-finite-models (Các tiên đề trong một tập bắc cầu hữu hạn)
 Cho $M$ là một tập bắc cầu hữu hạn khác rỗng.
 
-1. Với mỗi $x \in M$, có một công thức $\delta_x(v)$ không có tham số sao cho $x$ là phần tử duy nhất của $M$ với $\delta_x^M(x)$.
+1. Với mỗi $x \in M$, có một công thức $\delta_x(v)$ không có tham số sao cho $x$ là phần tử $v$ duy nhất của $M$ với $\delta_x^M(v)$.
 2. Tiên đề tách đúng trong $M$ khi và chỉ khi mỗi tập con của mỗi phần tử của $M$ thuộc $M$.
 3. Các tiên đề cặp, tập lũy thừa và vô hạn sai trong $M$. Tiên đề thay thế chỉ đúng trong $M$ khi $M = \{0\}$.
 :::

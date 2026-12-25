@@ -8,7 +8,7 @@ This section proves that a map with $L(f) \neq 0$ has a fixed point. The idea is
 
 The finite simplicial complexes are CW complexes. The cells of $|\mathcal{L}|$ are its open simplices, and the characteristic map of a simplex $s$ is the affine map from a standard simplex onto $|s|$, a disc of the same dimension. The theorem holds for the retracts of these spaces: a space $X$ is such a retract if there are maps $i \colon X \to |\mathcal{K}|$ and $r \colon |\mathcal{K}| \to X$ with $r i = \mathrm{id}_X$ for a finite simplicial complex $\mathcal{K}$ (@def:htpy-retraction).
 
-::: theorem thm:lef-lefschetz (The Lefschetz fixed point theorem)
+::: theorem thm:lef-lefschetz (The Lefschetz fixed point theorem) {lean="none: Mathlib has no Lefschetz fixed point theorem"}
 Let $X$ be a retract of a finite simplicial complex, and let $f \colon X \to X$ be a map with $L(f) \neq 0$. Then $f$ has a fixed point.
 :::
 
@@ -35,7 +35,7 @@ Each compact manifold, and each finite CW complex, is a retract of a finite simp
 
 A space $X$ has the **fixed point property** if each map $X \to X$ has a fixed point.
 
-::: proposition prop:lef-brouwer (Brouwer's theorem again)
+::: proposition prop:lef-brouwer (Brouwer's theorem again) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Let $X$ be a retract of a finite simplicial complex with $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ and $H_k(X; \mathbb{Q}) = 0$ for $k > 0$. Then $X$ has the fixed point property. In particular, this holds when $X$ is contractible, as the disc $D^n$ is.
 :::
 
@@ -49,7 +49,7 @@ Compactness cannot be dropped. The line $\mathbb{R}$ and the open interval $(0, 
 
 The fixed point property passes to retracts. Let $r \colon X \to A$ be a retraction onto a subspace $A$ (@def:htpy-retraction), and let $f \colon A \to A$ be a map. If $X$ has the fixed point property, then $f r \colon X \to X$ fixes some $x$. This $x = f(r(x))$ lies in $A$, so $r(x) = x$ and $f(x) = x$. The circle lacks the property, since $z \mapsto -z$ moves every point. So $S^1$ is not a retract of $D^2$, which is @cor:fgrp-no-retraction once more.
 
-::: proposition prop:lef-even-projective (Even projective spaces)
+::: proposition prop:lef-even-projective (Even projective spaces) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Let $n \ge 1$. The spaces $\mathbb{R}P^{2n}$ and $\mathbb{C}P^{2n}$ have the fixed point property. The spaces $\mathbb{R}P^{2n-1}$ and $\mathbb{C}P^{2n-1}$ do not.
 :::
 
@@ -71,7 +71,7 @@ The projective plane as the disc $x^2 + y^2 \le 1$, a point $(x, y)$ standing fo
 
 ## Maps of spheres
 
-::: proposition prop:lef-sphere-degree (Maps of spheres)
+::: proposition prop:lef-sphere-degree (Maps of spheres) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Let $n \ge 1$, and let $f \colon S^n \to S^n$ be a map with $\deg f \neq (-1)^{n+1}$. Then $f$ has a fixed point. If $n$ is even, then each map $f$ of $S^n$ has a point $x$ with $f(x) = x$ or $f(x) = -x$.
 :::
 

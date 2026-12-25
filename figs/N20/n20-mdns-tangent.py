@@ -75,7 +75,7 @@ def draw(one, two):
         one.point(center, r=1.6)
     two.aspect = "auto"
     two.view(-0.5, 3.15, -0.62, 3.0)
-    two.segment((1, -0.1), (1, 2.6), color="muted", width=0.5, dash="dashed")
+    two.segment((1, 0.2), (1, 2.6), color="muted", width=0.5, dash="dashed")
     for k, (name, parts) in enumerate(ROWS):
         y = 2.2 - k
         two.segment((0, y), (3, y), color="light", width=0.6)

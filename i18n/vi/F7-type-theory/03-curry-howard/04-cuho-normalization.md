@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa chứng minh
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "51a7dba6"
+source_hash: "9cda2352"
 translator: agent
 reviewed_by: ""
 ---
@@ -167,12 +167,9 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 
 ## Chuẩn hóa
 
-::: theorem thm:cuho-normalization (Chuẩn hóa chứng minh)
+::: theorem thm:cuho-normalization (Chuẩn hóa chứng minh) {lean="none: thư viện này chỉ có phần 1 về chuẩn hoá mạnh khi không có phép tuyển, chưa có dạng chuẩn cho mọi hạng chứng minh"}
 1. Trong mảnh không có $\vee$, mọi hạng thức chứng minh đều chuẩn hóa mạnh: không có dãy bước vô hạn nào xuất phát từ nó.
 2. Mọi hạng thức chứng minh đều có một dạng chuẩn tắc: một dãy bước nào đó xuất phát từ nó kết thúc ở một hạng thức chuẩn tắc [@prawitz1965].
-:::
-
-::: lean thm:cuho-normalization
 :::
 
 Ta chứng minh phần 1 và lấy phần 2 từ Prawitz.

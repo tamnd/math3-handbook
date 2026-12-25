@@ -46,10 +46,11 @@ for a, b in ((0.5, -1.0), (2.0, 1.5)):
         assert (a * z + b).imag > 0
 SHEET = grid(sheet, 0, 1.5, 0, 2 * math.pi, 9, 36)
 UP = np.array([0.0, 0.0, 0.03])
-ALT = ("Two panels. On the left, a bowl-shaped surface opening upward, with three horizontal circles on it, a "
-       "curve from its lowest point up one side, and a path from the lowest point up that curve and then around a "
-       "circle to a marked point. On the right, a grid of horizontal and vertical lines in the upper half-plane, "
-       "with an arrow up the vertical axis from the point i and an arrow along the horizontal line through i.")
+ALT = ("Two panels. On the left, a bowl-shaped surface opening upward, with three horizontal circles on it, a curve "
+       "through its lowest point that climbs up two opposite sides, and a path from the lowest point up that curve "
+       "and then around a circle to a marked point. On the right, a grid of horizontal and vertical lines in the "
+       "upper half-plane, with an arrow up the vertical axis from the point i and an arrow along the horizontal line "
+       "through i.")
 
 
 @figure("g4-lgp-hyperboloid", size=(FULL, 2.4), panels=2, ratios=(1, 1.15), share=False, alt=ALT)

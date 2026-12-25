@@ -1,0 +1,6 @@
+# The labels of figs/N20/n20-fefl-annulus.py in Vietnamese.
+'discs': 'hình tròn'
+'cylinder': 'hình trụ'
+'catenoid': 'mặt dây xích'
+alt:
+  n20-fefl-annulus: "Hai hình con. (a) Hai đường tròn bằng nhau, đường này ở trên đường kia, nhìn từ bên cạnh thành các elip dẹt. Cả hai được lấp bằng các hình tròn tô màu, và hai đường cong uốn vào trong nối chúng với nhau. (b) Ba đồ thị theo khoảng cách h. Một đường thẳng ứng với hình trụ tăng từ không. Một đường nằm ngang ứng với hai hình tròn. Đường cong của mặt dây xích nằm hơi thấp hơn hình trụ, cắt đường của hai hình tròn, và kết thúc ngay sau đó."

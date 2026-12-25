@@ -48,6 +48,9 @@ $$ f(x^*) = q(\lambda^*, \nu^*) \le \mathcal{L}(x^*, \lambda^*, \nu^*) = f(x^*) 
 is an equality. So $\sum_i \lambda^*_i g_i(x^*) = 0$, which gives complementary slackness term by term, and $x^*$ minimizes $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ over $\mathbb{R}^n$. By Fermat's rule its gradient is $0$ at $x^*$. Feasibility and $\lambda^* \ge 0$ hold by assumption. For 2, the proof of @thm:kkt-sufficient showed that $x^*$ minimizes $\mathcal{L}(\cdot, \lambda^*, \nu^*)$, with the value $f(x^*)$. So $q(\lambda^*, \nu^*) = f(x^*)$, and @cor:ldual-certificate finishes the proof.
 :::
 
+::: lean prop:ldual-kkt-gap
+:::
+
 So for a convex differentiable problem with a Slater point, there are three ways to say the same thing. The point $x^*$ and the pair $(\lambda^*, \nu^*)$ satisfy the KKT conditions. They form a saddle point of the Lagrange function. They solve the primal and the dual with no gap. Chapters 9 and 10 build methods on each of the three.
 
 ## When the gap is positive
@@ -64,6 +67,9 @@ Without convexity, or without a Slater point, the gap can be positive.
 $$ q(\lambda) = \inf_x \big( (x^2 - 1)^2 + (\lambda - 2) x \big) \le \min \big( \lambda - 2, \ 2 - \lambda \big) = -\lvert \lambda - 2 \rvert , $$
 from $x = 1$ and $x = -1$. At $\lambda = 2$ the function $(x^2 - 1)^2$ has the infimum $0$. So $d^* = q(2) = 0$.
 2. The function $x^2 / y$ is convex on $D$, as the perspective of $x^2$ (@prop:cvxf-perspective). A feasible point has $x = 0$, so $p^* = e^0 = 1$. For $\lambda \ge 0$, take $x = t$ and $y = t^3$ with $t \to \infty$. Then $e^{-t} + \lambda / t \to 0$, and the Lagrange function is positive, so $q(\lambda) = 0$ and $d^* = 0$.
+:::
+
+::: lean prop:ldual-positive-gap
 :::
 
 @fig:ldual-gap shows the first problem. The set $\mathcal{G}$, here the set of the pairs $(x, f(x))$, is not convex, and the best line touches it at two points on both sides of the axis. In the second problem the set $\mathcal{G}$ is convex, but no point of the domain has $x^2 / y < 0$. The set $\mathcal{G}$ does not reach to the left of the axis, and the separating line is vertical.

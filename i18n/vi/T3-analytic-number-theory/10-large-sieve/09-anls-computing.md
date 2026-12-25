@@ -1,7 +1,7 @@
 ---
 title: "Tính hằng số"
 source: content/T3-analytic-number-theory/10-large-sieve/09-anls-computing.md
-source_hash: "9742cb27"
+source_hash: "cb6b81a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với các điểm và $N$ đã cho, ta có thể tính hằng số tốt nhất
 
 Theo @lem:anls-duality, $\Delta$ là giá trị lớn nhất của $\sum_n \big|\sum_r b_r e(n\alpha_r)\big|^2$ trên mặt cầu $\sum |b_r|^2 = 1$. Tổng theo $n$ là tổng của một cấp số nhân với tần số ở giữa $c = M + \frac{N + 1}2$:
 $$ \sum_{n = M + 1}^{M + N} e(n\theta) = e(c\theta) \, \frac{\sin \pi N\theta}{\sin \pi\theta} . $$
-Thừa số $e(c(\alpha_r - \alpha_s))$ mất đi nếu ta viết $b_r$ cho $b_r e(c\alpha_r)$. Vậy $\Delta$ không phụ thuộc vào $M$, và nó là trị riêng lớn nhất của ma trận thực đối xứng
+Thừa số $e(c(\alpha_r - \alpha_s))$ mất đi nếu ta đặt $b'_r = b_r e(c\alpha_r)$ thay cho $b_r$, và $|b'_r| = |b_r|$. Vậy $\Delta$ không phụ thuộc vào $M$, và nó là trị riêng lớn nhất của ma trận thực đối xứng
 $$ K = (k_{rs}) , \qquad k_{rr} = N , \quad k_{rs} = \frac{\sin \pi N(\alpha_r - \alpha_s)}{\sin \pi(\alpha_r - \alpha_s)} \quad (r \ne s) . $$ {#eq:anls-kernel}
 Dạng toàn phương của nó là một tổng các bình phương, nên không có trị riêng nào âm.
 

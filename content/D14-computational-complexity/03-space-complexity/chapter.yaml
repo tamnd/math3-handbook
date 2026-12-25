@@ -1,0 +1,5 @@
+title: "Space: Savitch's theorem and the Immerman-Szelepcsényi theorem"
+budget: 35
+concepts: [space-class, space-constructible-function, configuration-graph, complexity-class-l, complexity-class-nl, complexity-class-pspace, log-space-reduction, directed-path-problem, savitch-theorem, inductive-counting, immerman-szelepcsenyi-theorem, quantified-boolean-formula, generalized-geography, tree-evaluation-problem, catalytic-register]
+figures: [d14-spcx-maze, d14-spcx-configurations, d14-spcx-classes, d14-spcx-savitch, d14-spcx-layers, d14-spcx-tqbf, d14-spcx-geography, d14-spcx-registers, d14-spcx-blocks, d14-spcx-tree]
+sources: [arora2009, sipser2013, cookmertz2024, williams2025, goldreich2025, stearnshartmanislewis1965, savitch1970, stockmeyermeyer1973, hopcroftpaulvaliant1977, schaefer1978, lichtensteinsipser1980, fraenkellichtenstein1981, immerman1988, szelepcsenyi1988, buhrman2014, kuroda1964, sipser1980, meyerstockmeyer1972, benorcleve1992, cook2012, reingold2008, openai2026onetape]

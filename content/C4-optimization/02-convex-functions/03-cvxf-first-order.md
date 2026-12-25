@@ -18,6 +18,9 @@ $$ f(y) \ge f(x) + \langle \nabla f(x), y - x \rangle \qquad \text{for all } x, 
 Part 1 is @prop:ext-convex-tangent of N2. Part 2 is @exr:cvxf-first-order-proof.
 :::
 
+::: lean thm:cvxf-first-order
+:::
+
 The right side of @eq:cvxf-first-order is the affine function whose graph is the tangent plane at $x$. So a differentiable convex function lies above each of its tangent planes, and since equality holds at $x = y$, it is the supremum of them:
 $$ f(y) = \sup_{x \in C} \big( f(x) + \langle \nabla f(x), y - x \rangle \big) . $$
 The inequality @eq:cvxf-first-order turns local information at $x$, the value and the gradient, into a lower bound for $f$ on all of $C$. This is why convex problems can be solved with certainty, and the methods of Chapters 6 to 8 use the bound at each step.
@@ -33,6 +36,9 @@ $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge 0 \qquad \text{for all }
 
 ::: proof
 If $f$ is convex, add $f(y) \ge f(x) + \langle \nabla f(x), y - x \rangle$ and $f(x) \ge f(y) + \langle \nabla f(y), x - y \rangle$ to get @eq:cvxf-monotone. The converse is @exr:cvxf-monotone-convex: restrict $f$ to the segment from $x$ to $y$, and show that the derivative of $\varphi(t) = f(x + t(y - x))$ is nondecreasing.
+:::
+
+::: lean prop:cvxf-monotone-gradient
 :::
 
 A map $F \colon C \to \mathbb{R}^n$ with $\langle F(x) - F(y), x - y \rangle \ge 0$ is called monotone. For $n = 1$ the condition says $(f'(x) - f'(y))(x - y) \ge 0$, so $f'$ is nondecreasing, which is the test of N1. In $\mathbb{R}^n$ it says that the gradient never turns back: the change of the gradient between two points makes an angle of at most $90°$ with the step between them. For $f(x) = \frac12 x^{\mathsf T} A x$ with a symmetric $A$, $\nabla f(x) = Ax$, and @eq:cvxf-monotone is $(x - y)^{\mathsf T} A (x - y) \ge 0$. So the quadratic is convex exactly when $A$ is positive semidefinite.
@@ -70,6 +76,9 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ be convex.
 2. The minimizers form the sublevel set at the level $\min f$, which is convex by @sec:cvxf-definition.
 3. If $x \ne y$ both minimize $f$ with the value $m$, then $f(\frac12 (x + y)) < \frac12 m + \frac12 m = m$, which is impossible.
 4. If $\nabla f(x^\star) = 0$, @eq:cvxf-first-order gives $f(y) \ge f(x^\star)$ for all $y \in C$. This is @thm:convex-critical-global of N2. Conversely, a minimum at an interior point has a zero gradient by @thm:fermat-rn.
+:::
+
+::: lean prop:cvxf-minimizers
 :::
 
 For a convex function, $\nabla f(x) = 0$ is a certificate of global optimality that one can check at a single point. For the double well $(x^2 - 1)^2$, which is not convex, the zero gradient at $x = 0$ gives a local maximum. Chapter 3 extends part 4 to constraints, and @sec:cvxf-subgradients to functions without a gradient.

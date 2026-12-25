@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="124.33pt" height="202.36pt" viewBox="0 0 124.33 202.36">
 <!-- figure a1-column-picture-2d from figs/A1/a1-column-picture-2d.py; fig:column-picture-2d -->
-<metadata id="m3-figure">{"name": "a1-column-picture-2d", "source": "figs/A1/a1-column-picture-2d.py", "function": "", "labels": ["fig:column-picture-2d"], "sha256": "f23525276b66656330677d1fb59a07a292aefa033e207ac6d4fc578512257196"}</metadata>
+<metadata id="m3-figure">{"name": "a1-column-picture-2d", "source": "figs/A1/a1-column-picture-2d.py", "function": "", "labels": ["fig:column-picture-2d"], "sha256": "f23525276b66656330677d1fb59a07a292aefa033e207ac6d4fc578512257196", "alt": "Arrows on a grid. From the origin, a1 = (1, 3) is laid end to end three times up to (3, 9), and then a2 = (-2, 2) leads to the tip of b = (1, 11). The arrow b goes there straight from the origin, and a2 is also drawn from the origin in grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

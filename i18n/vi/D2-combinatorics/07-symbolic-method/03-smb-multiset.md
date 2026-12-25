@@ -1,7 +1,7 @@
 ---
 title: Đa tập, tập và vòng
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "cc7a1d90"
+source_hash: "31cecef8"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,12 +108,9 @@ Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. **Phép dựng tập con** $\
 
 Một tập con là một đa tập với mỗi $m_\beta \in \{0, 1\}$. Vậy thừa số của $\beta$ là $1 + x^{\lvert \beta \rvert}$, và cùng chứng minh đó cho định lý tiếp theo, như @exr:smb-powerset-proof yêu cầu bạn kiểm tra.
 
-::: theorem thm:smb-powerset (Phép dựng tập con)
+::: theorem thm:smb-powerset (Phép dựng tập con) {lean="none: thư viện này chỉ có tích cho các lớp có hữu hạn đối tượng, chưa có công thức tổng quát"}
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. Khi đó
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
-:::
-
-::: lean thm:smb-powerset
 :::
 
 Với $\mathcal{B} = \mathcal{I}$, đây là chuỗi $\prod_n (1 + x^n)$ của các phân hoạch thành các phần phân biệt, @eq:gf-distinct-product. Với từ điển này, định lý Euler nói rằng các phần lẻ và các phần phân biệt cho cùng số đếm (@thm:odd-equals-distinct) có nghĩa là $\operatorname{MSET}$ của các số nguyên lẻ và $\operatorname{PSET}$ của mọi số nguyên là các lớp đẳng cấu.

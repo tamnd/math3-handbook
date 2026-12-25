@@ -8,7 +8,7 @@ This section proves duality for triangulated surfaces with the dual cells of Poi
 
 Let $\mathcal{K}$ be a finite simplicial complex (@def:shom-simplicial-complex) whose polyhedron is a closed surface $M$. We assume that each edge lies in exactly two triangles, and that the triangles at each vertex $v$ form one cycle, in which two neighbours share an edge at $v$. All the triangulations of Chapters 5 and 6 have these two properties. Write $b(s)$ for the barycentre of a simplex $s$. The barycentric subdivision of $\mathcal{K}$ (@def:exc-subdivision) has the simplices $[b(s_0), \ldots, b(s_m)]$ with $s_0 \subsetneq s_1 \subsetneq \cdots \subsetneq s_m$.
 
-::: definition def:pdual-dual-cells (Dual cells)
+::: definition def:pdual-dual-cells (Dual cells) {lean="none: the definition uses the barycentric subdivision of a simplicial complex, which Mathlib does not have"}
 The dual cell $s^\vee$ of a simplex $s$ of $\mathcal{K}$ is the union of the simplices $[b(s_0), \ldots, b(s_m)]$ of the barycentric subdivision with $s_0 = s$. The cells $s^\vee$ form the **dual cell decomposition** of $M$.
 :::
 
@@ -20,7 +20,7 @@ On a surface there are three cases.
 
 So a vertex with $d$ edges gives a polygon with $d$ sides. On the torus of @fig:pdual-opening each vertex has $6$ edges, and the dual cells of the vertices are hexagons.
 
-::: proposition prop:pdual-dual-surface (Duality for a triangulated surface)
+::: proposition prop:pdual-dual-surface (Duality for a triangulated surface) {lean="none: the statement uses dual cells, which this library has not defined yet"}
 Let $\mathcal{K}$ triangulate a closed surface $M$ as above, with $V$ vertices, $E$ edges and $F$ triangles.
 
 1. The dual cells are the cells of a CW structure on $M$ with $F$ cells of dimension $0$, $E$ of dimension $1$ and $V$ of dimension $2$.

@@ -25,7 +25,7 @@ M = 2.3
 assert max(abs(np.concatenate([ea, eb, et]))) < M
 
 ALT = ("Two complex planes. Left: six coloured dots on the real axis and six black rings on the imaginary axis. "
-       "Right: six coloured dots scattered in the plane, off both axes.")
+       "Right: six coloured dots scattered in the plane, five of them below the real axis and one almost on it.")
 
 
 def plane(cv):

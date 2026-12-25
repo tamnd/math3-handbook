@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.35pt" height="175.7pt" viewBox="0 0 184.35 175.7">
 <!-- figure c4-cvxs-projection from figs/C4/c4-cvxs-projection.py, function projection; fig:cvxs-projection -->
-<metadata id="m3-figure">{"name": "c4-cvxs-projection", "source": "figs/C4/c4-cvxs-projection.py", "function": "projection", "labels": ["fig:cvxs-projection"], "sha256": "6e76b739d70c39e707e579347921bbad175ab1db096c68462ed6406d3f12c720", "alt": "A tinted convex pentagon C and an accent point y outside it, above its upper right edge. A segment joins y to the nearest point P(y), the midpoint of that edge, and meets the edge at a right angle. A thin segment joins P(y) to the corner z = (0, 0), and an arc marks the angle at P(y) between the two segments, which is more than a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "c4-cvxs-projection", "source": "figs/C4/c4-cvxs-projection.py", "function": "projection", "labels": ["fig:cvxs-projection"], "sha256": "d5117f9c0b9ab50a4df7944c1122062593e71f2a8b6172e1ff104f82a9edda8d", "alt": "A tinted convex pentagon C and an accent point y outside it, above its upper right edge. A segment joins y to the nearest point P(y), the midpoint of that edge, and meets the edge at a right angle. A dashed segment joins P(y) to the corner z = (0, 0), and an arc marks the angle at P(y) between the two segments, which is more than a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

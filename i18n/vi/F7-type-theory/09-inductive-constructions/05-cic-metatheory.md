@@ -1,7 +1,7 @@
 ---
 title: "Siêu lý thuyết"
 source: content/F7-type-theory/09-inductive-constructions/05-cic-metatheory.md
-source_hash: "34d6d95b"
+source_hash: "263cd2fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Siêu lý thuyết của Chương 7 chuyển sang phép tính này, với hai tr
 
 Phần 1 cho tính đơn ánh của Π: nếu $\Pi x{:}A.B \equiv \Pi x{:}A'.B'$ trong phép chuyển đổi không có η, thì cả hai rút gọn về một kiểu Π, nên $A \equiv A'$ và $B \equiv B'$. Nó cũng cho thấy $\mathrm{Sort}\,u \equiv \mathrm{Sort}\,v$ chỉ khi $u = v$. Bổ đề thế, bổ đề sinh và việc định kiểu các kiểu trong @lem:dept-pts-basic đúng cho phép tính này với cùng các chứng minh, với $\equiv$ là đẳng thức β và thêm một trường hợp cho quy tắc của các hằng.
 
-::: theorem thm:cic-subject-reduction (Tính bảo toàn kiểu qua rút gọn)
+::: theorem thm:cic-subject-reduction (Tính bảo toàn kiểu qua rút gọn) {lean="none: thư viện này chỉ có trường hợp một mảnh với kiểu đơn và Nat, chưa có phép tính đầy đủ"}
 Nếu $\mathcal{E}; \Gamma \vdash t : C$ và $t \to t'$, thì $\mathcal{E}; \Gamma \vdash t' : C$.
 :::
 
@@ -29,9 +29,6 @@ Một bước β $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ diễn ra như trong
 Một bước δ $c \to_\delta d$ cho một định nghĩa $c : A := d$ của $\mathcal{E}$. Bổ đề sinh cho $C \equiv A$. Môi trường là hợp lệ, nên $d : A$ trong phần của $\mathcal{E}$ đứng trước $c$, do đó trong $\mathcal{E}$ và trong $\Gamma$ nhờ làm yếu, và phép chuyển đổi cho $d : C$.
 
 Một bước ι $T.\mathrm{rec}\,\vec{p}\,M\,\vec{f}\,\vec{\imath}\,(c_j\,\vec{q}\,\vec{a}) \to_\iota f_j\,\vec{a}\,\vec{h}$. Bổ đề sinh trên các phép áp dụng cho kiểu của các phần và $C \equiv M\,\vec{\imath}\,(c_j\,\vec{q}\,\vec{a})$. Đây là trường hợp của @thm:indt-recursor-type, định lý cho thấy vế phải có kiểu $M\,\vec{e}\,(c_j\,\vec{p}\,\vec{a})$, với $\vec{e}$ là các chỉ số mà $c_j$ cho. Kiểu của tiền đề chính cho $T\,\vec{q}\,\vec{e} \equiv T\,\vec{p}\,\vec{\imath}$, và theo phần 1 của @thm:cic-confluence các đối số chuyển đổi được, nên $\vec{q} \equiv \vec{p}$ và $\vec{e} \equiv \vec{\imath}$, và hai kiểu chuyển đổi được với nhau.
-:::
-
-::: lean thm:cic-subject-reduction
 :::
 
 ::: proposition prop:cic-unique-type (Tính duy nhất của kiểu)

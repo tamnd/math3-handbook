@@ -1,0 +1,12 @@
+key: szelepcsenyi1988
+type: article
+authors: [Róbert Szelepcsényi]
+title: "The method of forced enumeration for nondeterministic automata"
+venue: "Acta Informatica"
+volume: "26"
+number: "3"
+pages: 279-284
+year: 1988
+doi: 10.1007/BF00299636
+open: false
+note: Proves by inductive counting that nondeterministic space classes are closed under complement, independently of Immerman.

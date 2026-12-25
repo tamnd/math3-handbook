@@ -37,7 +37,7 @@ N8 finds it by the Fourier transform (@def:fpde-heat-kernel), and has its relati
 (a) The kernel $K_t(x)$ for $n = 1$ and $t = \frac14, 1, 4$. (b) The same three curves with $\sqrt t \, K_t(x)$ drawn over $\frac{x}{\sqrt t}$. They are one curve, the profile $(4\pi)^{-1/2} e^{-y^2/4}$. The marks are values of the three curves.
 :::
 
-::: proposition prop:pht-kernel (The heat kernel)
+::: proposition prop:pht-kernel (The heat kernel) {lean="none: this library has only that the kernel is positive with integral `1`, not the heat equation or the rule for `K_s * K_t`"}
 1. $K_t(x)$ is positive and has continuous partial derivatives of all orders on $\mathbb{R}^n \times (0, \infty)$. It solves $u_t = \Delta u$ there.
 2. $\int_{\mathbb{R}^n} K_t(x) \, dx = 1$ and $\int_{\mathbb{R}^n} |x|^2 K_t(x) \, dx = 2nt$ for every $t > 0$.
 3. For each $\delta > 0$, $\int_{|x| > \delta} K_t(x) \, dx \to 0$ as $t \to 0$.
@@ -52,9 +52,6 @@ Part 2. The substitution $x = \sqrt{4t} \, z$ gives $\int K_t \, dx = \pi^{-n/2}
 Part 3. On $|x| > \delta$ we have $1 \le \frac{|x|^2}{\delta^2}$, so the integral is at most $\frac{2nt}{\delta^2}$ by part 2.
 
 Part 4. By @thm:ftr-gaussian and the rule for a change of scale (@prop:ftr-rules), the Fourier transform of $K_t$ is $e^{-4\pi^2 t |\xi|^2}$. The transform turns convolutions into products (@thm:ftr-convolution), so both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$. By @cor:ftr-injective they are equal almost everywhere, and both are continuous. @exr:pht-semigroup gives a proof without the transform.
-:::
-
-::: lean prop:pht-kernel
 :::
 
 By part 4, a drop that spreads for the time $s$ and then for the time $t$ has spread for the time $s + t$. By part 3 nearly all of the ink is near $0$ at small times. So $K_t$ is the similarity solution of the drop.

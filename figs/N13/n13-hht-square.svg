@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.81pt" height="140.73pt" viewBox="0 0 358.81 140.73">
 <!-- figure n13-hht-square from figs/N13/n13-hht-square.py, function square; fig:hht-square -->
-<metadata id="m3-figure">{"name": "n13-hht-square", "source": "figs/N13/n13-hht-square.py", "function": "square", "labels": ["fig:hht-square"], "sha256": "a4d44dc22c2954ef0253990eabf7cbb5b646a5b5ff054c7c2db22320d7aae7b9", "alt": "Two panels over -2.5 &lt; x &lt; 2.5. Left: the triangle f with the height 1 and its transform Hf, an odd curve with a maximum a little below 1/2 near x = 0.7. Right: the product f Hf, odd and zero outside [-1, 1], and its transform, an even curve with the value -1/2 at 0. Dots at 13 points lie on this curve."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hht-square", "source": "figs/N13/n13-hht-square.py", "function": "square", "labels": ["fig:hht-square"], "sha256": "c72b9ea31cf867f15ebe2f99a731531aa56810d2db69f923d3e39f1fc62a6906", "alt": "Two panels over -2.5 &lt; x &lt; 2.5. Left: the triangle f with the height 1 and its transform Hf, an odd curve with a maximum a little above 1/2, about 0.56, near x = 0.7. Right: the product f Hf, odd and zero outside [-1, 1], and its transform, an even curve with the value -1/2 at 0. Dots at 13 points lie on this curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

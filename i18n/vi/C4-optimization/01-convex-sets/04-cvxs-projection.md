@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu lên một tập lồi đóng
 source: content/C4-optimization/01-convex-sets/04-cvxs-projection.md
-source_hash: "0d8717e1"
+source_hash: "6b917a4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,10 +29,16 @@ Trừ đi $\lVert y - x \rVert^2$, chia cho $2t$ và cho $t \to 0$: ta được 
 $$ \lVert y - z \rVert^2 = \lVert y - x \rVert^2 - 2 \langle y - x, z - x \rangle + \lVert z - x \rVert^2 \ge \lVert y - x \rVert^2 . $$
 :::
 
+::: lean thm:cvxs-projection
+:::
+
 Trong một không gian [[complete-metric-space|đầy đủ]] có tích trong, như $L^2$ của N6, Chương 8, các tập đóng bị chặn không nhất thiết compact. Ở đó điểm gần nhất là giới hạn của một dãy cực tiểu hóa, mà đẳng thức hình bình hành cho thấy là một dãy Cauchy.
 
 ::: definition def:cvxs-projection (Phép chiếu lên một tập lồi đóng)
 Cho $C \subseteq \mathbb{R}^n$ khác rỗng, đóng và lồi. Ánh xạ $P_C \colon \mathbb{R}^n \to C$ biến $y$ thành điểm gần nhất của nó trong $C$ là **phép chiếu lên tập lồi**, ở đây là lên $C$. Nó còn được gọi là phép chiếu mêtric.
+:::
+
+::: lean def:cvxs-projection
 :::
 
 Điều kiện @eq:cvxs-obtuse nói rằng góc tại $P_C(y)$ giữa hướng đến $y$ và hướng đến một điểm bất kỳ của $C$ ít nhất là một góc vuông. @fig:cvxs-projection vẽ góc tù này. Nếu $y \in C$, thì $P_C(y) = y$.
@@ -50,6 +56,9 @@ $$ \lVert P_C(y) - P_C(y') \rVert \le \lVert y - y' \rVert . $$
 Cho $x = P_C(y)$ và $x' = P_C(y')$. Theo @eq:cvxs-obtuse với $z = x'$ và với $z = x$,
 $$ \langle y - x, x' - x \rangle \le 0 , \qquad \langle y' - x', x - x' \rangle \le 0 . $$
 Cộng hai bất đẳng thức: $\langle (y - y') - (x - x'), x' - x \rangle \le 0$, tức là $\lVert x - x' \rVert^2 \le \langle y - y', x - x' \rangle$. Theo bất đẳng thức Cauchy-Schwarz vế phải không quá $\lVert y - y' \rVert \, \lVert x - x' \rVert$. Chia cho $\lVert x - x' \rVert$ khi nó khác 0.
+:::
+
+::: lean prop:cvxs-nonexpansive
 :::
 
 Vậy $P_C$ là một [[lipschitz-map|ánh xạ Lipschitz]] với hằng số 1, và nói riêng nó liên tục. Các phương pháp gradient của Chương 6 chiếu sau mỗi bước, và tính chất này giữ cho sai số của chúng không tăng.

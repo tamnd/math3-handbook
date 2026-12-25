@@ -52,8 +52,9 @@ def patch(u, v):
     return 1.004 * p / np.linalg.norm(p)
 
 
-ALT = ("A sphere with a curved triangle on its front face. The three sides are arcs of great circles, shown in "
-       "full as thin rings around the sphere. The triangle is shaded, and its corners are marked A, B and C.")
+ALT = ("A sphere with a curved triangle on its front face. The three sides are arcs of great circles, continued "
+       "beyond the corners as thin dashed great circles on the visible side of the sphere. The triangle is shaded, "
+       "and its corners are marked A, B and C.")
 
 
 @figure("g3-lgb-opening", size=(FULL * 0.6, 2.4), view=(15, 20), alt=ALT)
@@ -70,10 +71,11 @@ def opening(ax):
         e = P
         f = np.cross(n, e)
         ring = [1.002 * (math.cos(t) * e + math.sin(t) * f) for t in np.linspace(0, 2 * math.pi, 121)]
-        s.curve(ring, bias=0.0, color="ink", width=0.3, dash="dashed")
-        s.curve(arc(P, Q, r=1.006), bias=0.05, color="ink", width=1.1)
+        for i in range(0, 120, 2):   # each second piece is drawn, so that the circle is dashed
+            s.curve(ring[i:i + 2], bias=0.15, color="ink", width=0.4)
+        s.curve(arc(P, Q, r=1.006), bias=0.2, color="ink", width=1.1)
     for P in V:
-        s.dot(P, r=0.025, color="ink", bias=0.2)
+        s.dot(P, r=0.025, color="ink", bias=0.3)
     s.draw()
-    for P, name, pos in [(A, "A", "above"), (B, "B", "left"), (C, "C", "right")]:
+    for P, name, pos in [(A, "A", "above"), (B, "B", "below left"), (C, "C", "below right")]:
         ax.label(P, name, pos=pos, size="footnotesize")

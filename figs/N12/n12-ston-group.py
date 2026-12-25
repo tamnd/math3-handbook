@@ -35,10 +35,14 @@ ALT = ("Two panels. Left: a figure-eight curve through the origin, spanning x fr
 
 @figure("n12-ston-group", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def group(a, b):
-    a.axes(-1.25, 1.25, -0.7, 0.7, xlabel="", ylabel="", xticks=[-1, 1], yticks=[-0.5, 0.5], zero="")
+    a.axes(-1.25, 1.25, -0.7, 0.7, xlabel="", ylabel="", xticks=[-1, 1], yticks=[-0.5, 0.5], zero="", bare=("x-1", "x1"))
     a.curve([(float(p), float(q)) for p, q in ORBIT], color="series1")
     a.point((1, 0), label="s = 0", pos="above right", color="series1")
-    a.point((0, 0), label=r"\tfrac{\pi}{2}, \tfrac{3\pi}{2}", pos="below right", color="series1")
+    a.point((0, 0), color="series1")
+    a.label((0.6, -0.2), r"\tfrac{\pi}{2}, \tfrac{3\pi}{2}", color="series1", size="scriptsize")
+    a.arrow((0.4, -0.16), (0.06, -0.025), color="muted", width=0.4)
+    a.label((1, 0), "1", pos="below right", size="footnotesize")
+    a.label((-1, 0), "-1", pos="below left", size="footnotesize")
     a.point((-1, 0), label=r"\pi", pos="above left", color="series1")
     b.axes(0, 2 * np.pi + 0.5, -1.6, 1.6, xlabel=r"\theta", ylabel="", xticks=[np.pi, 2 * np.pi],
            xticklabels=[r"\pi", r"2\pi"], yticks=[-1, 1])

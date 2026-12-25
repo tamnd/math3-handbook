@@ -10,16 +10,13 @@ The best error $E_n(f)$ (dots) and the largest error of the interpolant at the C
 
 ## The near-best bound
 
-::: proposition prop:bap-near-best (Chebyshev interpolation is near-best)
+::: proposition prop:bap-near-best (Chebyshev interpolation is near-best) {lean="none: this library has only the bound with the Lebesgue constant, not the bound with the logarithm"}
 Let $p_n$ interpolate $f \in C[-1, 1]$ at the Chebyshev points $\cos(j\pi/n)$, $j = 0, \dots, n$. Then
 $$ \lVert f - p_n \rVert_\infty \le \Bigl( 2 + \frac{2}{\pi} \log(n + 1) \Bigr) E_n(f) . $$ {#eq:bap-near-best}
 :::
 
 ::: proof
 By Lebesgue's inequality (@thm:itp-lebesgue), applied with the minimax approximation $p^*$, $\lVert f - p_n \rVert_\infty \le (1 + \Lambda_n) E_n(f)$. For the Chebyshev points $\Lambda_n \le \frac{2}{\pi} \log(n + 1) + 1$, the bound quoted in @sec:itp-runge from [@trefethen2019, Chapter 15].
-:::
-
-::: lean prop:bap-near-best
 :::
 
 The factor is $4.9$ for $n = 100$, $6.4$ for $n = 1000$ and less than $10$ for $n \le 10^{5}$. So Chebyshev interpolation loses less than one decimal digit against the best polynomial of the same degree, for every continuous $f$. In practice the loss is smaller still. The Go example of the package prints $E_n(e^{x})$, the error of the interpolant and their ratio:

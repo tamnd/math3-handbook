@@ -21,7 +21,7 @@ So $F$ is a sheaf on each scheme $T$, and these sheaves are compatible. For the 
 Elements of $F$ over three open sets of $T$ that agree on the overlaps. The pieces are drawn at different heights to keep them apart. If $F$ is a Zariski sheaf, then they are the restrictions of exactly one element over $T$.
 :::
 
-::: proposition prop:fop-sheaf (Points glue)
+::: proposition prop:fop-sheaf (Points glue) {lean="none: this library has part 1 only for schemes over the integers, and not part 2"}
 1. For an $S$-scheme $X$ the functor $h_X$ is a Zariski sheaf. If $S = \operatorname{Spec} k$, then $A \mapsto X(A)$ is a Zariski sheaf on $k$-algebras.
 2. Let $u : F \to G$ be a natural transformation of Zariski sheaves on $S$-schemes. If $u$ is bijective on $T$ for all affine schemes $T$, then it is bijective for all $T$.
 :::
@@ -63,7 +63,7 @@ This does not contradict @pit:fop-fields. The $F_i$ are open, and only then the 
 
 As in F6 we call $F$ [[representable-functor|representable]] if it is isomorphic to $h_X$ for an $S$-scheme $X$. Equivalently there is a universal element $\xi \in F(X)$: for each $T$ and $\eta \in F(T)$ there is exactly one $g : T \to X$ with $g^\ast\xi = \eta$ (@prop:yon-universal). @fig:fop-open-cover shows the proof of the next theorem.
 
-::: theorem thm:fop-representable (Functors with a cover by schemes)
+::: theorem thm:fop-representable (Functors with a cover by schemes) {lean="none: this library has it only for schemes over the integers, not over a general base"}
 Let $F$ be a Zariski sheaf on $S$-schemes, and let $F_i$ ($i \in I$) be open subfunctors that cover $F$. If each $F_i$ is represented by an $S$-scheme $X_i$, then $F$ is represented by an $S$-scheme $X$. The $X_i$ are open subschemes of $X$ that cover $X$, and $X_i \cap X_j$ represents the subfunctor $F_i \cap F_j$.
 :::
 

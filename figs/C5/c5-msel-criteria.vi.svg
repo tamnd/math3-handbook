@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.35pt" height="158.01pt" viewBox="0 0 284.35 158.01">
 <!-- figure c5-msel-criteria from figs/C5/c5-msel-criteria.py, function criteria; fig:msel-criteria -->
-<metadata id="m3-figure">{"name": "c5-msel-criteria", "source": "figs/C5/c5-msel-criteria.py", "function": "criteria", "labels": ["fig:msel-criteria"], "sha256": "360b616753905460b7493cab7a5916ce5403573aedaaec53d78a22f859eb52df", "alt": "AIC and BIC against the degree from 1 to 10 for all 392 cars. Both fall steeply from degree 1, AIC 2363.3 and BIC 2375.2, to degree 2. BIC is least at degree 2, 2290.2, and then rises steadily to 2317.3 at degree 10. AIC keeps a flat valley and is least at degree 7, 2265.2."}</metadata>
+<metadata id="m3-figure">{"name": "c5-msel-criteria", "source": "figs/C5/c5-msel-criteria.py", "function": "criteria", "labels": ["fig:msel-criteria"], "sha256": "6d9672e473e62b916391dd330c0e68dcdb9cf82fd947b9b0128ef4f2814f23ad", "alt": "AIC and BIC against the degree from 1 to 10 for all 392 cars. Both fall steeply from degree 1, AIC 2363.3 and BIC 2375.2, to degree 2. BIC is least at degree 2, 2290.2, and then rises, with a small dip at degree 5, to 2317.3 at degree 10. AIC keeps a flat valley and is least at degree 7, 2265.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

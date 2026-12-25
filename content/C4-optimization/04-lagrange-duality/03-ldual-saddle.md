@@ -14,6 +14,9 @@ So $p^* = \inf_{x \in D} \sup_{\lambda \ge 0, \nu} \mathcal{L}(x, \lambda, \nu)$
 If $g_i(x) > 0$ for some $i$, let $\lambda_i \to \infty$ with the other prices $0$. If $h_j(x) \ne 0$, let $\nu_j \to \pm\infty$ with the sign of $h_j(x)$. In both cases $\mathcal{L} \to +\infty$. If $x$ is feasible, then each $\lambda_i g_i(x) \le 0$ and each $h_j(x) = 0$, so $\mathcal{L}(x, \lambda, \nu) \le f(x)$, with equality at $\lambda = 0$. The formula for $d^*$ is the definition of $q$.
 :::
 
+::: lean prop:ldual-sup-lagrange
+:::
+
 So the primal asks a minimizer to move first, against an opponent who then picks the prices. The dual lets the prices move first. Weak duality says that moving second is never worse, and this holds for every function of two variables.
 
 ::: proposition prop:ldual-minimax-inequality (The minimax inequality)
@@ -25,6 +28,9 @@ $$ \sup_{y \in Y} \inf_{x \in X} F(x, y) \le \inf_{x \in X} \sup_{y \in Y} F(x, 
 For all $x' \in X$ and $y' \in Y$, $\inf_x F(x, y') \le F(x', y') \le \sup_y F(x', y)$. The left side does not depend on $x'$, and the right side does not depend on $y'$. Take the supremum over $y'$ on the left and the infimum over $x'$ on the right.
 :::
 
+::: lean prop:ldual-minimax-inequality
+:::
+
 ## Saddle points
 
 Equality in the minimax inequality, with both values attained, means a pair of points where neither side wants to move.
@@ -32,6 +38,9 @@ Equality in the minimax inequality, with both values attained, means a pair of p
 ::: definition def:ldual-saddle-point (Saddle point of the Lagrange function)
 A **saddle point of the Lagrange function** is a triple $(x^*, \lambda^*, \nu^*)$ with $x^* \in D$ and $\lambda^* \ge 0$ such that
 $$ \mathcal{L}(x^*, \lambda, \nu) \le \mathcal{L}(x^*, \lambda^*, \nu^*) \le \mathcal{L}(x, \lambda^*, \nu^*) \quad \text{for all } x \in D , \ \lambda \ge 0 , \ \nu . $$ {#eq:ldual-saddle}
+:::
+
+::: lean def:ldual-saddle-point
 :::
 
 The point $x^*$ minimizes $\mathcal{L}(\cdot, \lambda^*, \nu^*)$, and the prices $(\lambda^*, \nu^*)$ maximize $\mathcal{L}(x^*, \cdot, \cdot)$. A [[saddle-point|saddle point]] of N2 has the same shape, a minimum in some directions and a maximum in others, but there it was a critical point of a smooth function. Here the two sets of variables play fixed roles, and no derivative is needed.
@@ -42,6 +51,9 @@ A triple $(x^*, \lambda^*, \nu^*)$ is a saddle point of the Lagrange function if
 
 ::: proof
 Let $(x^*, \lambda^*, \nu^*)$ be a saddle point. By the first inequality of @eq:ldual-saddle, the supremum of $\mathcal{L}(x^*, \cdot, \cdot)$ over the prices is the finite number $\mathcal{L}(x^*, \lambda^*, \nu^*)$. By @prop:ldual-sup-lagrange, $x^*$ is feasible and this number is $f(x^*)$. By the second inequality, $q(\lambda^*, \nu^*) = \mathcal{L}(x^*, \lambda^*, \nu^*)$. So $q(\lambda^*, \nu^*) = f(x^*)$, and @cor:ldual-certificate gives the three claims. The converse is @exr:ldual-saddle-proof.
+:::
+
+::: lean thm:ldual-saddle
 :::
 
 @fig:ldual-saddle shows the saddle point of the running example @eq:ldual-running as a crossing of level curves. The point $(x^*, \lambda^*) = (2, 2)$ is also a saddle point in the sense of N2, a critical point of $\mathcal{L}$ that is no local extremum. But the maximum over $\lambda$ is not strict. The constraint is active, so $g(2) = 0$, and on the line $x = 2$ the function $\mathcal{L}(2, \lambda) = 5 + \lambda g(2) = 5$ is constant.
@@ -59,6 +71,9 @@ If the row player announces $y$ first, the column player answers with the best $
 ::: theorem thm:ldual-von-neumann (von Neumann's minimax theorem)
 For every real $m \times n$ matrix $A$,
 $$ \max_{y \in \Delta_m} \min_{x \in \Delta_n} \langle y, Ax \rangle = \min_{x \in \Delta_n} \max_{y \in \Delta_m} \langle y, Ax \rangle . $$
+:::
+
+::: lean thm:ldual-von-neumann
 :::
 
 The maxima and minima exist, since the simplices are compact and the functions are continuous. J. von Neumann proved the theorem in 1928 [@vonneumann1928a]. Chapter 5 proves it again as the duality of two linear programs, and @exr:ldual-von-neumann proves it by a separating hyperplane. The common value is the value of the game. Each player has a strategy that secures it, and no announcement can help the opponent.

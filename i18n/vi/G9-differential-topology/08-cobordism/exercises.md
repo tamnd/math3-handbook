@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G9-differential-topology/08-cobordism/exercises.md
-source_hash: "adf176c5"
+source_hash: "135033d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Hãy chứng tỏ bằng hai cách rằng $\sigma(S^{4k}) = 0$ với $k \geq 1$:
 :::
 
 ::: exercise exr:cobd-handlebody {level=2}
-Cho $V_g$ là quả cầu $D^3$ có gắn $g$ quai định hướng được chỉ số $1$. Hãy chứng tỏ rằng $\partial V_g$ liên thông và định hướng được, với $\chi = 2 - 2g$. Hãy kết luận rằng mỗi mặt đóng có định hướng là biên của một đa tạp như vậy.
+Cho $V_g$ là quả cầu $D^3$ có gắn $g$ quai định hướng được chỉ số $1$. Hãy chứng tỏ rằng $\partial V_g$ liên thông và định hướng được, với $\chi = 2 - 2g$. Hãy kết luận rằng mỗi mặt đóng liên thông có định hướng là biên của một đa tạp như vậy.
 :::
 
 ::: exercise exr:cobd-rp-odd {level=2}

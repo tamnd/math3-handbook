@@ -63,7 +63,7 @@ Let $A \in \mathcal{Z}$ with $\mu(A) > 0$, and let $k \ge 2$. For $k = 1$ there 
 
 *One fiber.* Let $n \ge 1$ and $V_n = B \cap T^{-n}B \cap \dots \cap T^{-(K-1)n}B$. For almost every $x \in V_n$ and all $j < K$ we have $\mu_x(T^{-jn}A) = \mu_{T^{jn}x}(A) > \frac\delta2$. Give $j$ the color $i$ if $i$ is the least index with $\lVert U^{jn} 1_A - g_i \rVert_x < \varepsilon$. Let $a, a + d, \dots, a + (k-1)d$ be a progression of one color. Then for $s < k$
 $$ \mu_x\big( T^{-an}A \mathbin{\triangle} T^{-(a+sd)n}A \big) = \lVert U^{an} 1_A - U^{(a+sd)n} 1_A \rVert_x^2 < 4\varepsilon^2 . $$
-We take away from $T^{-an}A$ the points that are not in one of the other $k - 1$ sets. This gives
+We take away from $T^{-an}A$ the points that are missing from at least one of the other $k - 1$ sets. This gives
 $$ \mu_x\Big( \bigcap_{s<k} T^{-(a+sd)n}A \Big) \ge \frac\delta2 - 4(k-1)\varepsilon^2 \ge \frac\delta4 . $$ {#eq:fmr-one-fiber}
 
 *All fibers.* The pair $(a, d)$ depends on $x$. So we take the sum over all pairs with $a \ge 0$, $d \ge 1$ and $a + (k-1)d < K$. For almost every $x \in V_n$ the sum of the left sides of @eq:fmr-one-fiber is at least $\frac\delta4$. We integrate over $V_n$. Let $p(m) = \mu(A \cap T^{-m}A \cap \dots \cap T^{-(k-1)m}A)$. Since $T^{an}$ keeps $\mu$, the integral of the term of $(a, d)$ is at most $p(dn)$. There are at most $K$ numbers $a$ for each $d$, so

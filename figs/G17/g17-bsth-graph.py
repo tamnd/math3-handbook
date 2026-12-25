@@ -12,8 +12,10 @@ ORDER = {"x": 4, "y": 6, "z": 3}
 EDGES = {"e_1": ("x", "y", 2), "e_2": ("y", "z", 3), "e_3": ("x", "z", 1), "e_4": ("x", "x", 2)}
 assert all(ORDER[u] % n == 0 and ORDER[v] % n == 0 for u, v, n in EDGES.values())
 
-ALT = ("Three vertices with the groups of order 4, 6 and 3. Thick arrows lead from the first to the second and from the "
-       "second to the third. A thin arrow leads from the first to the third, and a thin loop starts and ends at the first.")
+ALT = ("Three vertices with the groups of order 4, 6 and 3. Thick arrows lead from the first to the second and from "
+       "the second to the third. A thin arrow leads from the first to the third, and a thin loop starts and ends at "
+       "the first. The edges carry groups too: the first thick arrow and the loop have the order 2, the second thick "
+       "arrow has the order 3, and the thin arrow has the trivial group 1.")
 
 
 @figure("g17-bsth-graph", size=(4.0, 1.75), alt=ALT)

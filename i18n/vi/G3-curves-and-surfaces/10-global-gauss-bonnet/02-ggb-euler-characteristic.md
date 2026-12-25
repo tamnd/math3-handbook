@@ -1,7 +1,7 @@
 ---
 title: Đặc trưng Euler
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/02-ggb-euler-characteristic.md
-source_hash: "342249d7"
+source_hash: "0114571e"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Các cách đơn giản nhất để cắt một phép tam giác phân mịn hơ
 Ba bước biến đổi làm mịn một phép tam giác phân. Bên trái: một đỉnh mới bên trong một tam giác, nối với ba đỉnh của nó. Ở giữa: một đỉnh mới bên trong một cạnh giữa hai tam giác, nối với các đỉnh đối diện của chúng. Bên phải: một đỉnh mới bên trong một cạnh trên biên của $R$, nối với đỉnh đối diện. Dưới mỗi hình là các thay đổi của $V$, $E$ và $F$. Trong mỗi trường hợp, thay đổi của $V - E + F$ là $0$.
 :::
 
-::: theorem thm:ggb-refinement (Làm mịn không làm thay đổi đặc trưng Euler)
+::: theorem thm:ggb-refinement (Làm mịn không làm thay đổi đặc trưng Euler) {lean="none: thư viện này chỉ có sự thay đổi của số đỉnh, số cạnh và số tam giác, chưa có các phép tam giác phân và các phép biến đổi"}
 Cho $\mathcal{T}$ là một phép tam giác phân của một miền chính quy $R$, và cho $\mathcal{T}'$ là một phép tam giác phân của $R$ nhận được từ $\mathcal{T}$ bằng một trong các bước biến đổi sau:
 
 1. chọn một điểm $\mathbf{p}$ bên trong một tam giác $T$, và thay $T$ bằng ba tam giác, mỗi tam giác được bao bởi một cạnh của $T$ và hai cạnh mới từ $\mathbf{p}$ tới hai đầu mút của cạnh đó;
@@ -55,9 +55,6 @@ Ta đếm những gì mỗi bước thêm vào và bớt đi.
 3. Một đỉnh mới. Cạnh $e$ trở thành hai cạnh, và đường cắt thêm một cạnh nữa. Mất một tam giác và có hai tam giác mới. Vậy các thay đổi là $+1$, $+2$ và $+1$, và $1 - 2 + 1 = 0$.
 
 Khẳng định cuối suy ra bằng quy nạp theo số bước biến đổi.
-:::
-
-::: lean thm:ggb-refinement
 :::
 
 Định lý giả thiết rằng các cạnh mới có thể được chọn sao cho $\mathcal{T}'$ là một phép tam giác phân. Trong một bản đồ mà ở đó tam giác lồi, các đoạn thẳng làm được điều này.

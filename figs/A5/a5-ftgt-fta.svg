@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.39pt" height="142.07pt" viewBox="0 0 305.39 142.07">
 <!-- figure a5-ftgt-fta from figs/A5/a5-ftgt-fta.py, function tower; fig:ftgt-fta -->
-<metadata id="m3-figure">{"name": "a5-ftgt-fta", "source": "figs/A5/a5-ftgt-fta.py", "function": "tower", "labels": ["fig:ftgt-fta"], "sha256": "bda6811fac906f344340c51296ffc8b32437151c515397e877460911961e1837", "alt": "A tower of fields drawn upward from R. On the left, R, then C of degree 2 over R, then E of degree 2 over C with a cross on the edge from C, then L at the top. On the right, R, then L to the P, the fixed field of a Sylow 2-subgroup, of odd degree m over R, then L at the top, of degree 2 to the k over L to the P. Notes: odd degree forces m = 1; no field of degree 2 over C, so L = C."}</metadata>
+<metadata id="m3-figure">{"name": "a5-ftgt-fta", "source": "figs/A5/a5-ftgt-fta.py", "function": "tower", "labels": ["fig:ftgt-fta"], "sha256": "f61f7cd1ed916beaf6b09d4d8afcb3bba8d37ccc57addeb0bd647810ad28736a", "alt": "A tower of fields drawn upward from R. On the left, R, then C of degree 2 over R, then E of degree 2 over C with a cross on the edge from C, then L at the top. On the right, R, then L to the P, the fixed field of a Sylow 2-subgroup, of odd degree m over R, then L at the top, of degree 2 to the k over L to the P. Notes: intermediate value theorem, m = 1; no quadratic extension of C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

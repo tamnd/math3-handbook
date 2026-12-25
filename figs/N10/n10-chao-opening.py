@@ -25,8 +25,8 @@ assert max(abs(A[k][0] - FINE[2 * k][0]) for k in range(2001)) < 1e-3
 SY = 0.25        # the canvas shrinks x by SY
 
 ALT = ("Two curves of x against t from 0 to 40, swinging between about minus 18 and 18, now on one side of zero and "
-       "now on the other. Up to t of about 30 the solid and the dashed curve lie on top of each other; after that "
-       "they part and swing independently.")
+       "now on the other. Up to a dashed vertical line at t of about 32.5 the solid and the dashed curve lie on top "
+       "of each other; after that they part and swing independently.")
 
 
 @figure("n10-chao-opening", size=(FULL, 2.0), aspect="auto", alt=ALT)

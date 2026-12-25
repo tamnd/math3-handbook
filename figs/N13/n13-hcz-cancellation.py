@@ -26,9 +26,9 @@ for x in (1.5, 3.0):
     assert abs(pv(lambda y: 1 if y < 0 else -1, x) - hb(x)) < 1e-6 and abs(pv(lambda y: 1, x) - habs(x)) < 1e-6
 assert abs(hb(100) * math.pi * 1e4 + 1) < 1e-3 and abs(habs(100) * math.pi * 50 - 1) < 1e-3
 
-ALT = ("Two panels. Left: a function that is 1 on the left of 0 and -1 on the right, and its Hilbert transform, which goes to "
-       "plus infinity at 0 and to minus infinity at -1 and 1 and is close to 0 far away. Right: two falling lines with "
-       "logarithmic scales. The one for b falls twice as steeply as the one for the block.")
+ALT = ("Two panels. Left: a function that is 1 on (-1, 0), -1 on (0, 1) and 0 outside, and its Hilbert transform, "
+       "which goes to plus infinity at 0 and to minus infinity at -1 and 1 and is close to 0 far away. Right: two "
+       "falling lines with logarithmic scales. The one for b falls twice as steeply as the one for the block.")
 
 L = 2.0
 

@@ -26,8 +26,8 @@ for n in range(1, 8):
 ALT = ("Two panels. Left: against r from 0 to 40, three curves: -1/r falling to minus infinity at 0, -1/r + 2/r^2 "
        "with a minimum -1/8 at r = 4, and -1/r + 6/r^2 with a minimum -1/24 at r = 12; dashed horizontal lines at "
        "-1/4, -1/16 and -1/36. Right: four columns l = 0, 1, 2, 3 with short bars at the heights -1/(4n^2); the "
-       "column l = 0 has bars for n = 1 to 4, the column l = 3 only for n = 4, and the columns are labelled with "
-       "the multiplicities 1, 3, 5, 7.")
+       "column l = 0 has bars for n = 1 to 4, the column l = 3 only for n = 4, and the columns are labelled with the "
+       "multiplicities 1, 3, 5, 7. The sum over each level is written at its right end: 1, 4, 9 and 16.")
 
 COLS = ("series1", "series2", "series3", "series4")
 DASH = ("solid", "dashed", "dotted", "dash dot")
@@ -59,7 +59,6 @@ def radial(a, b):
             b.segment((l - 0.3, y), (l + 0.3, y), color=COLS[l], width=1.0)
         b.label((l, -0.2), f"{2 * l + 1}", pos="center", size="scriptsize", color=COLS[l])
     for n in range(1, 5):
-        pos = {3: "below right", 4: "above right"}.get(n, "right")
-        b.label((3.4, -1 / (4 * n * n)), f"{n * n}", pos=pos, size="scriptsize", color="muted")
+        b.label((n - 0.7, -1 / (4 * n * n)), f"{n * n}", pos="right", size="scriptsize", color="muted")
     a.caption = r"$-\frac1r + \frac{\ell(\ell + 1)}{r^2}$"
     b.caption = r"the levels by $\ell$"

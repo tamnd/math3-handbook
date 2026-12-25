@@ -30,8 +30,9 @@ for xs, h in ((BIG, 0.25), (SMALL, 0.1)):
 assert abs(np.linalg.norm(BIG[-1]) - 2.1336) < 1e-4 and abs(np.linalg.norm(SMALL[-1]) - 1.3681) < 1e-4
 EXACT = np.array([[math.cos(0.25 * k), math.sin(0.25 * k)] for k in range(26)])
 R = 2.3
-ALT = ("A unit circle with evenly spaced dots on it, and two spirals of dots and lines that start at (1, 0) and "
-       "wind outward away from the circle; the one with the larger step grows faster.")
+ALT = ("A unit circle with evenly spaced dots on it, and two spirals that start at (1, 0) and wind outward away from "
+       "the circle. The one with step 0.25, drawn with a dot at each step, grows faster than the one with step 0.1, "
+       "drawn as a line without dots.")
 
 
 @figure("a1-euler-vs-exact", size=(3.0, 3.0), alt=ALT)

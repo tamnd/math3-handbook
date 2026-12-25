@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng tự liên hợp"
 source: content/N12-spectral-theory/02-self-adjointness/06-sadj-extensions.md
-source_hash: "ea41bb94"
+source_hash: "da87b6f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Trên $(0, \infty)$, các chỉ số là $(1, 0)$, và $-i \frac{d}{dx}$ trên $
 Cho $A = -\frac{d^2}{dx^2}$ trên $C_c^\infty(0, 1)$. Theo @lem:sadj-weak-derivative với $m = 2$ và lập luận của @ex:sadj-momentum-adjoint, $A^*$ là $-\frac{d^2}{dx^2}$ trên $H^2(0, 1)$. Mỗi phương trình $-u'' = \pm i u$ có hai nghiệm trơn độc lập, tất cả nằm trong $L^2(0, 1)$, nên các chỉ số là $(2, 2)$, và các mở rộng tự liên hợp lập thành một bản sao của $U(2)$, có số chiều thực $4$. Hai lần tích phân từng phần cho dạng biên với $y, z \in H^2(0, 1)$:
 $$ [y, z] = \overline{y(1)} z'(1) - \overline{y'(1)} z(1) - \overline{y(0)} z'(0) + \overline{y'(0)} z(0) . $$ {#eq:sadj-boundary-form-interval}
 
-Cho $\beta(u) = (u(0), u'(0), u(1), u'(1)) \in \mathbb{C}^4$. Các đa thức bậc $3$ nhận mọi giá trị của $\beta$, nên $\beta$ là toàn ánh. Nếu $x \in D(\bar A)$, thì $[z, x] = 0$ với mọi $z \in H^2(0, 1)$, vì $\bar A = A^{**}$; với các đa thức $z$, điều này cho $\beta(x) = 0$. Vì $\dim H^2(0, 1) / D(\bar A) = n_+ + n_- = 4 = \dim H^2(0, 1) / \ker \beta$, ta được $D(\bar A) = \ker \beta$. Theo phần 3 của @thm:sadj-extensions, các mở rộng tự liên hợp là các thu hẹp của $A^*$ xuống $\{ u \in H^2(0, 1) : \beta(u) \in L \}$, trong đó $L \subset \mathbb{C}^4$ là một không gian con $2$ chiều mà trên đó dạng @eq:sadj-boundary-form-interval triệt tiêu. Bốn họ ví dụ:
+Cho $\beta(u) = (u(0), u'(0), u(1), u'(1)) \in \mathbb{C}^4$. Các đa thức bậc không quá $3$ nhận mọi giá trị của $\beta$, nên $\beta$ là toàn ánh. Nếu $x \in D(\bar A)$, thì $[z, x] = 0$ với mọi $z \in H^2(0, 1)$, vì $\bar A = A^{**}$; với các đa thức $z$, điều này cho $\beta(x) = 0$. Vì $\dim H^2(0, 1) / D(\bar A) = n_+ + n_- = 4 = \dim H^2(0, 1) / \ker \beta$, ta được $D(\bar A) = \ker \beta$. Theo phần 3 của @thm:sadj-extensions, các mở rộng tự liên hợp là các thu hẹp của $A^*$ xuống $\{ u \in H^2(0, 1) : \beta(u) \in L \}$, trong đó $L \subset \mathbb{C}^4$ là một không gian con $2$ chiều mà trên đó dạng @eq:sadj-boundary-form-interval triệt tiêu. Bốn họ ví dụ:
 
 1. Dirichlet: $u(0) = u(1) = 0$, toán tử $A_D$ của @ex:sadj-dirichlet, với các trị riêng $(k\pi)^2$, $k \ge 1$.
 2. Neumann: $u'(0) = u'(1) = 0$, với các trị riêng $(k\pi)^2$, $k \ge 0$, và các hàm riêng $\cos k\pi x$.

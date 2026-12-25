@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả"
 source: content/N12-spectral-theory/09-min-max/03-mmax-consequences.md
-source_hash: "3df0efec"
+source_hash: "42387df8"
 translator: agent
 reviewed_by: ""
 ---

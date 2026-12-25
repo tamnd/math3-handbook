@@ -1,7 +1,7 @@
 ---
 title: Suy luận, rút gọn và đẳng thức định nghĩa
 source: content/F7-type-theory/12-lean-kernel/03-lkern-checking.md
-source_hash: "2f7a33bd"
+source_hash: "624ba6fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Một bước 6 là một **phép δ-rút gọn**, và một bước 2 là một
 
 ## Đẳng thức định nghĩa
 
-::: definition def:lkern-defeq (Phép kiểm tra đẳng thức định nghĩa của Lean)
+::: definition def:lkern-defeq (Phép kiểm tra đẳng thức định nghĩa của Lean) {lean="none: thư viện này chỉ có bảy ví dụ về các đẳng thức đúng bằng rfl, chưa có thuật toán kiểm tra"}
 Nhân kiểm tra quyết định $t \equiv s$ bằng bước đầu tiên trong các bước sau cho ra một câu trả lời:
 
 1. một phép kiểm tra nhanh: cùng một biểu thức, hoặc hai loại, hai λ-hạng thức, hai kiểu Π hay hai literal, được so sánh từng phần;
@@ -49,9 +49,6 @@ Nhân kiểm tra quyết định $t \equiv s$ bằng bước đầu tiên trong 
 9. η cho cấu trúc (@prop:lkern-eta-structure);
 10. khai triển một literal chuỗi và so sánh;
 11. nếu kiểu của $t$ là một cấu trúc không có trường nào, trả lời có khi các kiểu bằng nhau.
-:::
-
-::: lean def:lkern-defeq
 :::
 
 Đây là các bước của hàm `is_def_eq_core` trong tệp `type_checker.cpp` của Lean 4.36.0, theo đúng thứ tự của hàm đó. Bước 2 là lối đi dành cho `decide`: hạng thức chứng minh của nó cho `Eq.refl true` kiểu `decide p = true`, và bước 2 tính `decide p` đến cùng. Các bước 1, 3 và 5 đến 8 làm công việc của @alg:cic-defeq, nhưng nhanh hơn. Các bước 4, 9 và 11 là mới: chúng là các đẳng thức mà không phép rút gọn nào cho ra. Trong Lean, tất cả các đẳng thức sau được chứng minh bằng `rfl`:

@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý min-max"
 source: content/N12-spectral-theory/09-min-max/02-mmax-principle.md
-source_hash: "d2b1a6a0"
+source_hash: "4194c7df"
 translator: agent
 reviewed_by: ""
 ---

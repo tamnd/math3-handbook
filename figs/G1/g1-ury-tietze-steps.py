@@ -42,10 +42,11 @@ for n in (1, 2, 3):
     S_A, S_X = S_A + vA, S_X + vX
     assert np.abs(F - S_A).max() <= (2 / 3) ** n + 1e-3
     PARTS.append(S_X.copy())
-ALT = ("Three panels with the same axes. In each, a thick curve on two intervals of the x-axis is the given "
-       "function on A, a sine wave. A thin curve over the whole range is the sum after one, two and three steps. The "
-       "first sum is a rough step between minus one third and one third; the third follows the sine wave closely on "
-       "A and joins its two pieces across the gap.")
+ALT = ("Three panels with the same axes. In each, a thick curve on two intervals of the x-axis is the given function "
+       "on A, a sine wave. A thin curve over the whole range is the sum after one, two and three steps. The first "
+       "sum is a rough step between minus one third and one third; the third is closer to the sine wave on A, but it "
+       "stays between about -0.7 and 0.7 and is flat where the wave goes higher or lower. It joins the two pieces "
+       "across the gap.")
 
 
 @figure("g1-ury-tietze-steps", size=(FULL, 1.55), panels=3, alt=ALT)

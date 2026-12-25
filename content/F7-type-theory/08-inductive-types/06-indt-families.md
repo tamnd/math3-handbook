@@ -44,7 +44,7 @@ The function `Vec.head` has no case for `nil`, since `nil` has the index `0` and
 
 A structure is an inductive type with one constructor and no recursive argument, whose arguments are the fields.
 
-::: proposition prop:indt-projection (Projections)
+::: proposition prop:indt-projection (Projections) {lean="none: this library has only the case of two components, not the general number of components"}
 Let `S` have one constructor $\mathrm{mk} : (a_1 : A_1) \to \cdots \to (a_m : A_m) \to S$ with no recursive argument. Define, for $j = 1, \dots, m$ in turn,
 $$ \mathrm{proj}_j = \lambda s.\,S.\mathrm{rec}\,(\lambda a_1 \cdots a_m.\,a_j)\,s : (s : S) \to A_j[a_1 := \mathrm{proj}_1\,s, \dots, a_{j-1} := \mathrm{proj}_{j-1}\,s], $$
 with the motive $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$. Then the definition has a type, $\mathrm{proj}_j\,(\mathrm{mk}\,\vec{a}) \to_\iota a_j$, and $\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$ for every $s : S$.
@@ -52,9 +52,6 @@ with the motive $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$. Then the definitio
 
 ::: proof
 By induction on $j$. The case $\lambda \vec{a}.\,a_j$ has the type $(\vec{a} : \vec{A}) \to A_j$, and the recursor asks for $(\vec{a} : \vec{A}) \to A_j[a_i := \mathrm{proj}_i\,(\mathrm{mk}\,\vec{a})]$. For $i < j$, the earlier step gives $\mathrm{proj}_i\,(\mathrm{mk}\,\vec{a}) \to_\iota a_i$, so the two types are equal by definition and $\mathrm{proj}_j$ has its type. Its ι-step is $S.\mathrm{rec}\,(\lambda \vec{a}.\,a_j)\,(\mathrm{mk}\,\vec{a}) \to (\lambda \vec{a}.\,a_j)\,\vec{a} \to_\beta a_j$. For the last claim, use the recursor into propositions with the motive $\lambda s.\,\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$. At $s = \mathrm{mk}\,\vec{a}$ the left side reduces to $\mathrm{mk}\,\vec{a}$ by the ι-steps, so the case is a proof of $\mathrm{mk}\,\vec{a} = \mathrm{mk}\,\vec{a}$ by reflexivity.
-:::
-
-::: lean prop:indt-projection
 :::
 
 The structure types of F4 ([[structure-type|structure types]]) are these types. Lean makes the projections primitive: `#print Point.x` shows `fun self => self.1`, and the kernel reduces `(Point.mk x y).1` to `x`, as the ι-step above does. The last claim of @prop:indt-projection holds in Lean by definition, a rule called eta for structures:

@@ -40,9 +40,10 @@ for p in A_PTS + B_PTS:
     assert abs(math.atan2(math.hypot(n[0], n[1]), n[2]) - math.atan(abs(p[1]))) < 1e-12
 for p in A_PTS:
     assert np.allclose(frame(p)[0], (1, 0, 0))
-ALT = ("Two panels in space. On the left, five flat horizontal tiles sit on a line running left to right. On "
-       "the right, five tiles sit on a line running into the page; each contains the line, and they tilt more "
-       "and more steeply from one end to the other, like the blades of a twisted ribbon.")
+ALT = ("Two panels in space. On the left, five flat horizontal tiles sit on a line running left to right. On the "
+       "right, five tiles sit on a line running into the page; each contains the line, the middle one is flat, and "
+       "the others tilt more steeply the farther they are from it, one way on one side and the opposite way on the "
+       "other, like the blades of a twisted ribbon.")
 
 
 def axes(s, o, L=0.7):

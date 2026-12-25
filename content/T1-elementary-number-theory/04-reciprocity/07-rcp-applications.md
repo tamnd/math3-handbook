@@ -6,7 +6,7 @@ Many questions about primes ask which primes divide the values of a polynomial. 
 
 ## Prime divisors of quadratic polynomials
 
-::: proposition prop:rcp-primes-n2-plus-1 (Prime divisors of n² + 1, n² − 2 and n² + n + 1)
+::: proposition prop:rcp-primes-n2-plus-1 (Prime divisors of n² + 1, n² − 2 and n² + n + 1) {lean="none: this library has only the part on n² + 1, not the other two parts"}
 Let $p$ be an odd prime.
 
 1. $p$ divides $n^2 + 1$ for some integer $n$ exactly when $p \equiv 1 \pmod 4$.

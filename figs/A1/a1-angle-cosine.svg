@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="131.18pt" height="102.92pt" viewBox="0 0 131.18 102.92">
 <!-- figure a1-angle-cosine from figs/A1/a1-angle-cosine.py; fig:angle-cosine -->
-<metadata id="m3-figure">{"name": "a1-angle-cosine", "source": "figs/A1/a1-angle-cosine.py", "function": "", "labels": ["fig:angle-cosine"], "sha256": "fd531f165c761881839f649e6bbc781a5af1d17ecc3599d21500df6668aecb79"}</metadata>
+<metadata id="m3-figure">{"name": "a1-angle-cosine", "source": "figs/A1/a1-angle-cosine.py", "function": "", "labels": ["fig:angle-cosine"], "sha256": "fd531f165c761881839f649e6bbc781a5af1d17ecc3599d21500df6668aecb79", "alt": "A tinted triangle with one corner at the origin O. Two arrows from O form two sides, u of length a along the bottom and v of length b going up, with the angle theta between them. The third side, the arrow u minus v of length c, runs from the tip of v to the tip of u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

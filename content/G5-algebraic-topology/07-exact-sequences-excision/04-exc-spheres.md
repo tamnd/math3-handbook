@@ -8,7 +8,7 @@ The excision theorem gives the homology of all spheres at once, by the suspensio
 
 Recall the cone $C X = (X \times I) / (X \times \{ 1 \})$ and the suspension $S X$ of Chapter 1 (@prop:htpy-cone-contractible, @prop:htpy-suspension-sphere). We view $X$ as the base $X \times \{ 0 \}$ of the cone.
 
-::: proposition prop:exc-suspension (The suspension shifts homology)
+::: proposition prop:exc-suspension (The suspension shifts homology) {lean="none: Mathlib has no suspension of a space"}
 For each nonempty space $X$ and each $k$, $\tilde{H}_{k+1}(S X) \cong \tilde{H}_k(X)$.
 :::
 
@@ -18,7 +18,7 @@ $$ 0 \to H_{k+1}(C X, X) \xrightarrow{\partial} \tilde{H}_k(X) \to 0 , $$
 so $\partial$ is an isomorphism.
 :::
 
-::: theorem thm:exc-spheres (The homology of spheres)
+::: theorem thm:exc-spheres (The homology of spheres) {lean="none: the proof needs excision, which Mathlib does not have"}
 For $n \ge 0$, $\tilde{H}_k(S^n) \cong \mathbb{Z}$ for $k = n$, and $\tilde{H}_k(S^n) = 0$ for $k \ne n$.
 :::
 
@@ -30,7 +30,7 @@ In unreduced terms, $H_0(S^n) \cong H_n(S^n) \cong \mathbb{Z}$ for $n \ge 1$, an
 
 ## The fixed point theorem
 
-::: corollary cor:exc-brouwer (Brouwer's fixed point theorem)
+::: corollary cor:exc-brouwer (Brouwer's fixed point theorem) {lean="none: the proof needs the homology of spheres, which this library has not stated yet"}
 Let $n \ge 1$.
 
 1. There is no retraction $r \colon D^n \to S^{n-1}$.
@@ -48,7 +48,7 @@ For $n = 1$ part 2 is the intermediate value theorem, and for $n = 2$ it is @thm
 
 N3, Chapter 6, shows that $\mathbb{R}$ and $\mathbb{R}^2$ are not homeomorphic, since $\mathbb{R}$ minus a point is not connected. It leaves $\mathbb{R}^2$ and $\mathbb{R}^3$ to algebraic topology. Homology finishes the argument: it sees the sphere $S^{n-1}$ that surrounds a point of $\mathbb{R}^n$.
 
-::: corollary cor:exc-invariance-dimension (Invariance of dimension)
+::: corollary cor:exc-invariance-dimension (Invariance of dimension) {lean="none: the proof needs the homology of spheres, which this library has not stated yet"}
 Let $U \subseteq \mathbb{R}^m$ and $V \subseteq \mathbb{R}^n$ be nonempty open sets. If $U$ and $V$ are homeomorphic, then $m = n$. In particular $\mathbb{R}^m$ and $\mathbb{R}^n$ are not homeomorphic for $m \ne n$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Erdős-Stone"
 source: content/D3-graph-theory/08-turan/06-tur-erdos-stone.md
-source_hash: "74b3b443"
+source_hash: "fc74d047"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,8 @@ Với $H = K_{r+1}$, số cực trị xấp xỉ $(1 - \frac{1}{r}) \frac{n^2}{2
 
 Viết $K_{r+1}(t)$ cho đồ thị $(r+1)$-phần đầy đủ có mọi phần kích thước $t$, tức là $T_{r+1}((r+1)t)$. Đó là một đồ thị lớn với $\chi = r + 1$.
 
-::: theorem thm:tur-erdos-stone (Định lý Erdős-Stone)
+::: theorem thm:tur-erdos-stone (Định lý Erdős-Stone) {lean="none: thư viện này chỉ có dạng với bậc nhỏ nhất, chưa có dạng với số cạnh"}
 Cho $r \ge 1$, $t \ge 1$ và $\varepsilon > 0$. Có một $n_0$ sao cho mọi đồ thị trên $n \ge n_0$ đỉnh với ít nhất $\left(1 - \frac{1}{r} + \varepsilon\right) \frac{n^2}{2}$ cạnh đều chứa $K_{r+1}(t)$.
-:::
-
-::: lean thm:tur-erdos-stone
 :::
 
 Định lý Turán nói rằng khoảng $(1 - \frac{1}{r}) \frac{n^2}{2}$ cạnh là đủ cho một $K_{r+1}$. Định lý Erdős-Stone nói rằng thêm $\varepsilon n^2$ cạnh nữa cho một $K_{r+1}$ thổi phồng với các phần lớn tùy ý. Ở đây ta không chứng minh nó. Chứng minh trong D7 Tổ hợp cực trị, Chương 2 đếm các đồ thị con đầy đủ theo tinh thần của @thm:tur-kst. Chương 5 của cuốn đó đưa ra một chứng minh thứ hai bằng bổ đề chính quy.

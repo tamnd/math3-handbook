@@ -1,7 +1,7 @@
 ---
 title: Toán tử dương và căn bậc hai
 source: content/A2-advanced-linear-algebra/09-spectral/06-spec-positive.md
-source_hash: "337a931e"
+source_hash: "26dd4e88"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một **căn bậc hai của toán tử** $T$ là một toán tử $R$ với $R^
 ::: lean def:spec-square-root
 :::
 
-::: theorem thm:spec-square-root (Toán tử dương và căn bậc hai)
+::: theorem thm:spec-square-root (Toán tử dương và căn bậc hai) {lean="none: thư viện này chỉ có ba trong các bước, chưa có sự tồn tại và duy nhất của căn bậc hai dương"}
 Cho $T$ là một toán tử tự liên hợp trên một không gian tích trong hữu hạn chiều $V$. Các điều sau tương đương:
 
 1. $T$ dương;
@@ -41,9 +41,6 @@ Một toán tử dương có đúng một căn bậc hai dương, ký hiệu là
 (1) suy ra (2): nếu $Tv = \lambda v$ với $v \neq 0$ thì $\lambda\lVert v \rVert^2 = \langle v, Tv \rangle \ge 0$. (2) suy ra (3): viết $T = \sum_k \lambda_kP_k$ như trong @eq:spec-decomposition và đặt $R = \sum_k \sqrt{\lambda_k}\,P_k$. Khi đó $R$ tự liên hợp, $R^2 = \sum_k \lambda_kP_k = T$, và $\langle v, Rv \rangle = \sum_k \sqrt{\lambda_k}\,\lVert P_kv \rVert^2 \ge 0$. (3) suy ra (4): một toán tử dương $R$ với $R^2 = T$ có $R^* = R$, nên $T = R^*R$. (4) suy ra (1): $(R^*R)^* = R^*R$ và $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2 \ge 0$.
 
 Về tính duy nhất, cho $R$ là một căn bậc hai dương bất kỳ của $T$, với phân tích phổ $R = \sum_j \mu_jQ_j$, trong đó các $\mu_j \ge 0$ phân biệt. Khi đó $T = R^2 = \sum_j \mu_j^2Q_j$. Các số $\mu_j^2$ cũng phân biệt, nên đây là phân tích phổ của $T$. Do đó các $Q_j$ là các phép chiếu $P_k$ lên các không gian riêng của $T$, và $\mu_j$ là căn bậc hai của trị riêng tương ứng. Vậy $R = \sum_k \sqrt{\lambda_k}\,P_k$, chính là toán tử của phần đầu.
-:::
-
-::: lean thm:spec-square-root
 :::
 
 Chứng minh cho luôn phương pháp: tìm phân tích phổ rồi lấy căn bậc hai của các trị riêng. Một toán tử dương $R^*R$ là xác định dương khi và chỉ khi $R$ đơn ánh, vì $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2$.

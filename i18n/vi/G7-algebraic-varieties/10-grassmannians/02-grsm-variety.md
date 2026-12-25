@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp đại số Grassmann"
 source: content/G7-algebraic-varieties/10-grassmannians/02-grsm-variety.md
-source_hash: "c86bbb2c"
+source_hash: "6e868917"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Sáu số này không độc lập với nhau: ta có $p_{01}p_{23} - p_{02}p_{1
 
 Theo @prop:wedge-subspace điểm $[p_I(W)]$ xác định $W$. Với $r = 2$, @thm:wedge-decomposable mô tả các điểm xuất hiện bằng những phương trình bậc hai. Chứng minh tiếp theo tìm các phương trình bậc cao hơn cho mọi $r$.
 
-::: theorem thm:grsm-embedding (Các không gian con lập thành một đa tạp xạ ảnh)
+::: theorem thm:grsm-embedding (Các không gian con lập thành một đa tạp xạ ảnh) {lean="none: thư viện này chỉ có các hệ thức Plücker cho r = 2, chưa có tính đơn ánh và ảnh đóng"}
 Cho $0 < r < n$ và $N = \binom{n}{r} - 1$. Ánh xạ
 $$ \mathrm{Gr}(r, n) \to \mathbb{P}^N , \qquad W \mapsto [p_I(W)]_I , $$ {#eq:grsm-embedding}
 là đơn ánh, và ảnh của nó đóng trong $\mathbb{P}^N$. Với $r = 2$ ảnh là tập không điểm của các dạng $p_{ab}p_{cd} - p_{ac}p_{bd} + p_{ad}p_{bc}$ với $a < b < c < d$.
@@ -34,9 +34,6 @@ $$ \mu_\omega : V \to \Lambda^{r + 1}V , \qquad v \mapsto v \wedge \omega . $$
 Chọn một cơ sở $v_1, \dots, v_n$ của $V$ có $m$ vectơ đầu là một cơ sở của $\ker \mu_\omega$. Viết $\omega = \sum_J c_J v_J$ với các tích ngoài $v_J$ của các vectơ cơ sở. Cho $i \le m$. Các tích $v_i \wedge v_J$ với $i \notin J$ là các vectơ cơ sở khác nhau của $\Lambda^{r + 1}V$, sai khác dấu. Vậy $v_i \wedge \omega = 0$ cho $c_J = 0$ với mỗi $J$ không chứa $i$. Do đó chỉ các tập $J$ với $\{ 1, \dots, m \} \subseteq J$ xuất hiện trong $\omega$. Vì $\omega \ne 0$, ta được $m \le r$. Nếu $m = r$ thì $\omega = c \, v_1 \wedge \dots \wedge v_r$, nên $\omega$ khả phân. Ngược lại, nếu $\omega = w_1 \wedge \dots \wedge w_r \ne 0$ thì $r$ vectơ độc lập $w_i$ nằm trong hạt nhân, nên $m = r$.
 
 Vậy $\omega$ khả phân khi và chỉ khi $\dim \ker \mu_\omega \ge r$, tức là khi và chỉ khi hạng của $\mu_\omega$ nhiều nhất là $n - r$. Các phần tử của ma trận của $\mu_\omega$ là $0$ hoặc là các tọa độ của $\omega$, sai khác dấu. Điều kiện về hạng nói rằng mọi định thức con cỡ $n - r + 1$ của ma trận này bằng $0$. Các định thức con này là các dạng theo các tọa độ của $\omega$, nên ảnh là một đa tạp xạ ảnh.
-:::
-
-::: lean thm:grsm-embedding
 :::
 
 ::: definition def:grsm-variety (Đa tạp đại số Grassmann)

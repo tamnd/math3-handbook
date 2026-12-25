@@ -73,10 +73,10 @@ def spectrum(L):
 
 assert len(spectrum(8)) == 17
 
-ALT = ("Two panels. Left: four rows of dots, for L = 1, 2, 4 and 8, on the axis from -1.5 to 10. Each row has a "
-       "dot at -1; the other dots start near 0 and grow denser with L, with 2, 4, 8 and 16 dots up to 10. Right: "
-       "the error on a log scale against L from 1 to 16, falling along a straight line from about 0.7 to about "
-       "2e-5.")
+ALT = ("Two panels. Left: four rows of dots, for L = 1, 2, 4 and 8, on the axis from -1.5 to 10. Each row has a dot "
+       "at -1; the other dots, 2, 4, 8 and 16 of them up to 10, start at about 2.5, 0.6, 0.15 and 0.04 and grow "
+       "denser with L. Right: the error on a log scale against L from 1 to 16, falling along a straight line from "
+       "about 0.7 to about 2e-5.")
 
 
 @figure("n12-krel-convergence", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

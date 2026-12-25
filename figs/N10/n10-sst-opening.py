@@ -117,7 +117,7 @@ ALT = ("Three phase portraits side by side, for epsilon negative, zero and posit
 def opening(a, b, c):
     for cv, eps in zip((a, b, c), EPS):
         cv.view(X0, X1, Y0, Y1)
-        cv.axes(X0, X1, Y0, Y1, xticks=(), yticks=(), zero="", over=0.1)
+        cv.axes(X0, X1 - 0.12, Y0, Y1 - 0.42, xticks=(), yticks=(), zero="", over=0.1)
         for g in grey(eps):
             cv.path(g, color="muted", width=style.CONSTR)
         # the vertical separatrices x = -1 (stable of the left saddle) and x = 1 (unstable of the right saddle)

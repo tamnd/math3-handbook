@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và hội tụ tuyến tính"
 source: content/C4-optimization/06-gradient-descent/03-gdes-strong.md
-source_hash: "683ed2e6"
+source_hash: "ae37c1e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \lVert x_k - x^* \rVert^2 \le \frac{2}{\mu} \Big( 1 - \frac{\mu}{L} \Big)^k \
 Chứng minh chỉ có một bước. Theo mức giảm đủ @eq:cvxf-sufficient-decrease và theo @eq:cvxf-pl, tức là $\lVert \nabla f(x_k) \rVert^2 \ge 2\mu (f(x_k) - f^*)$,
 $$ f(x_{k+1}) - f^* \le f(x_k) - f^* - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^2 \le \Big( 1 - \frac{\mu}{L} \Big) \big( f(x_k) - f^* \big) . $$
 Áp dụng điều này $k$ lần. Với khoảng cách, cận dưới @eq:cvxf-strong-lower tại điểm $x^*$, nơi $\nabla f(x^*) = 0$, cho $f(x_k) - f^* \ge \frac{\mu}{2} \lVert x_k - x^* \rVert^2$.
+:::
+
+::: lean thm:gdes-strong-rate
 :::
 
 Bất đẳng thức một bước thu hẹp khoảng cách giá trị theo hệ số $1 - 1/\kappa$, nên trên đồ thị của $\log(f(x_k) - f^*)$ theo $k$, cận là một đường thẳng có hệ số góc $\log(1 - 1/\kappa)$.
@@ -62,6 +65,9 @@ Vậy dưới các giả thiết của @prop:gdes-contraction, phương pháp h�
 
 ::: proof
 Với $t \le 1/L$ hệ số là $q(t) = 1 - t\mu$, giảm khi $t$ tăng. Với $t \ge 1/\mu$ nó là $q(t) = tL - 1$, tăng theo $t$. Giữa $1/L$ và $1/\mu$, số hạng $1 - t\mu$ giảm và số hạng $tL - 1$ tăng, và $q(t)$ là số lớn hơn trong hai số. Vậy giá trị nhỏ nhất đạt tại nơi chúng bằng nhau: $1 - t\mu = tL - 1$, tức là $t = 2/(\mu + L)$. Tại đó $q = 1 - 2\mu/(\mu + L) = (L - \mu)/(L + \mu)$. Chia cho $\mu$.
+:::
+
+::: lean prop:gdes-optimal-step
 :::
 
 Bước tốt nhất cân bằng hướng thoải và hướng dốc, và khi đó hai hướng này co theo cùng một hệ số với dấu ngược nhau. Với $\kappa = 10$ bước là $2/11$, và từ $(10, 1)$ các điểm lặp là $(\frac{9}{11})^k (10, (-1)^k)$, nên $f(x_k) = 55 \, (\frac{81}{121})^k$. Giá trị này xuống dưới $10^{-3}$ tại $k = 28$, so với $52$ bước cho bước $1/L$. Với $\kappa$ lớn, hệ số của nó khoảng $1 - 2/\kappa$, nên nó nhanh gấp khoảng hai lần bước $1/L$, nhưng không nhanh hơn về cấp (`TestOptimalStep`).

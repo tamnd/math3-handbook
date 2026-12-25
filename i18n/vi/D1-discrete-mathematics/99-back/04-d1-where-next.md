@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/D1-discrete-mathematics/99-back/04-d1-where-next.md
-source_hash: "0946d96c"
+source_hash: "d65065f6"
 translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể đếm các cách sắp xếp, các cách chọn và các phân hoạch, và bạn có thể biến một số đếm thành một hệ thức truy hồi hay một hàm sinh rồi giải nó. Bạn có thể chứng minh các định lý đầu tiên về đồ thị, cây, cặp ghép và tô màu, và các định lý đầu tiên của lý thuyết Ramsey. Bạn có thể tính xác suất và kỳ vọng trên các không gian hữu hạn, và bạn có thể đo chi phí của một thuật toán bằng ký hiệu O. Các kỹ năng này mở ra nhiều con đường. Trong các cuốn sách dưới đây, D2, D3, D11, P1 và D12 đã được viết, D4 đã được viết gần hết, và các cuốn trong mục cuối chưa được viết. Với các cuốn đó, trang này nói chúng sẽ trình bày những gì.
+Bây giờ bạn có thể đếm các cách sắp xếp, các cách chọn và các phân hoạch, và bạn có thể biến một số đếm thành một hệ thức truy hồi hay một hàm sinh rồi giải nó. Bạn có thể chứng minh các định lý đầu tiên về đồ thị, cây, cặp ghép và tô màu, và các định lý đầu tiên của lý thuyết Ramsey. Bạn có thể tính xác suất và kỳ vọng trên các không gian hữu hạn, và bạn có thể đo chi phí của một thuật toán bằng ký hiệu O. Các kỹ năng này mở ra nhiều con đường. Trong các cuốn sách dưới đây, D2, D3, D11, P1, D12 và D4 đã được viết. Trong mục cuối, D7 và D5 đã được viết, còn các cuốn khác chưa được viết. Với các cuốn chưa được viết, trang này nói chúng sẽ trình bày những gì.
 
 ## D2 Tổ hợp
 
@@ -30,12 +30,12 @@ Chương 16 đã đo chi phí của phép sắp xếp và của thuật toán Di
 
 ## D4 Phương pháp xác suất
 
-@sec:erdos-lower-bound đã chứng minh một cận dưới cho các số Ramsey bằng một cách tô màu ngẫu nhiên, và @sec:probabilistic-method đã đi các bước đầu tiên của phương pháp này. D4 biến nó thành một công cụ, với phương pháp moment bậc nhất và bậc hai, phép sửa đổi, đồ thị ngẫu nhiên và bổ đề địa phương Lovász. Các chương sau của nó trình bày lựa chọn ngẫu nhiên phụ thuộc, martingale phơi bày, các bất đẳng thức tương quan, bất đẳng thức Janson và độ lệch. D4 cần D3 và P3 Lý thuyết xác suất trước. Mười trong mười hai chương của nó đã được viết. Hai chương còn lại sẽ trình bày phép khử ngẫu nhiên và ngưỡng.
+@sec:erdos-lower-bound đã chứng minh một cận dưới cho các số Ramsey bằng một cách tô màu ngẫu nhiên, và @sec:probabilistic-method đã đi các bước đầu tiên của phương pháp này. D4 biến nó thành một công cụ, với phương pháp moment bậc nhất và bậc hai, phép sửa đổi, đồ thị ngẫu nhiên và bổ đề địa phương Lovász. Các chương sau của nó trình bày lựa chọn ngẫu nhiên phụ thuộc, martingale phơi bày, các bất đẳng thức tương quan, bất đẳng thức Janson, độ lệch, phép khử ngẫu nhiên và ngưỡng. D4 cần D3 và P3 Lý thuyết xác suất trước.
 
 ## Về sau
 
-D7 Tổ hợp cực trị sẽ bắt đầu từ D4 và sẽ hỏi một cấu trúc có thể có bao nhiêu cạnh hay bao nhiêu tập trước khi một mẫu buộc phải xuất hiện, như định lý Turán làm trong D3. D17 Lý thuyết Ramsey sẽ đi sau D7 và tiếp tục Chương 14, nơi định lý Schur trong @sec:schur là một định lý đầu tiên kiểu Ramsey cho các số. D19 Thiết kế và phân rã sẽ cần D7 và D5.
+D7 Tổ hợp cực trị bắt đầu từ D4 và hỏi một cấu trúc có thể có bao nhiêu cạnh hay bao nhiêu tập trước khi một mẫu buộc phải xuất hiện, như định lý Turán làm trong D3. D17 Lý thuyết Ramsey sẽ đi sau D7 và tiếp tục Chương 14, nơi định lý Schur trong @sec:schur là một định lý đầu tiên kiểu Ramsey cho các số. D19 Thiết kế và phân rã sẽ cần D7 và D5.
 
-D5 Lý thuyết mã sẽ cần D2 và A5 Lý thuyết Galois. D5 sẽ dựng các mã Hamming, Reed-Solomon và Reed-Muller trên các trường hữu hạn, và sẽ chứng minh các cận cho kích thước của chúng bằng phép đếm. D6 Tổ hợp đại số sẽ cần D2 và A8 Biểu diễn của nhóm hữu hạn. D6 sẽ xây dựng các hàm đối xứng và tương ứng RSK, trong đó các phân hoạch của Chương 8 đánh chỉ số cho các biểu diễn của các nhóm đối xứng.
+D5 Lý thuyết mã cần D2 và A5 Lý thuyết Galois. D5 dựng các mã Hamming, Reed-Solomon và Reed-Muller trên các trường hữu hạn, và chứng minh các cận cho kích thước của chúng bằng phép đếm. D6 Tổ hợp đại số sẽ cần D2 và A8 Biểu diễn của nhóm hữu hạn. D6 sẽ xây dựng các hàm đối xứng và tương ứng RSK, trong đó các phân hoạch của Chương 8 đánh chỉ số cho các biểu diễn của các nhóm đối xứng.
 
-D13 Tập sắp thứ tự, dàn và matroid sẽ cần D2 và D3. Các rừng của một đồ thị là ví dụ đầu tiên về một matroid, và thuật toán tham lam của @sec:minimum-spanning-trees chạy đúng trên một matroid vì cùng lý do mà nó chạy đúng trên một đồ thị. C7 Tối ưu tổ hợp sẽ cần C4 Tối ưu hóa, D3 và D12. C7 sẽ coi các định lý Kőnig và Hall trong Chương 12 là các trường hợp của tính đối ngẫu của quy hoạch tuyến tính. D14 Độ phức tạp tính toán sẽ cần F5 Tính toán được, D4 và D12, và cột mốc của nó sẽ là định lý PCP. D15 Thuật toán ngẫu nhiên sẽ cần D4, D12 và P4 Quá trình ngẫu nhiên, và sẽ biến các lựa chọn ngẫu nhiên thành một phương pháp thiết kế thuật toán. Trong các kiến thức cần có khác này, A5, A8, C4 và F5 đã được viết, và P4 chưa được viết.
+D13 Tập sắp thứ tự, dàn và matroid sẽ cần D2 và D3. Các rừng của một đồ thị là ví dụ đầu tiên về một matroid, và thuật toán tham lam của @sec:minimum-spanning-trees chạy đúng trên một matroid vì cùng lý do mà nó chạy đúng trên một đồ thị. C7 Tối ưu tổ hợp sẽ cần C4 Tối ưu hóa, D3 và D12. C7 sẽ coi các định lý Kőnig và Hall trong Chương 12 là các trường hợp của tính đối ngẫu của quy hoạch tuyến tính. D14 Độ phức tạp tính toán sẽ cần F5 Tính toán được, D4 và D12, và cột mốc của nó sẽ là định lý PCP. D15 Thuật toán ngẫu nhiên sẽ cần D4, D12 và P4 Quá trình ngẫu nhiên, và sẽ biến các lựa chọn ngẫu nhiên thành một phương pháp thiết kế thuật toán. Các cuốn cần có khác được nêu ở đây, A5, A8, C4, F5 và P4, đều đã được viết.

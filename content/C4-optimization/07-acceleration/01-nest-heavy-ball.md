@@ -12,6 +12,9 @@ $$ x_{k+1} = x_k - \alpha \nabla f(x_k) + \beta (x_k - x_{k-1}) . $$ {#eq:nest-h
 The term $\beta (x_k - x_{k-1})$ is the **momentum**, and the number $\beta$ is its coefficient.
 :::
 
+::: lean def:nest-heavy-ball
+:::
+
 The method is also called the momentum method. For $\beta = 0$ it is gradient descent with the step $\alpha$. The name comes from a ball of unit mass that rolls on the graph of $f$, slowed by a friction with the coefficient $a > 0$:
 $$ \ddot x(t) + a \dot x(t) + \nabla f(x(t)) = 0 . $$ {#eq:nest-heavy-ball-ode}
 Replace the derivatives by the differences $(x_{k+1} - 2x_k + x_{k-1})/h^2$ and $(x_k - x_{k-1})/h$ with a time step $h$, and solve for $x_{k+1}$. The result is @eq:nest-heavy-ball with $\alpha = h^2$ and $\beta = 1 - ah$. @fig:nest-heavy-ball shows the ball in a valley of one variable.

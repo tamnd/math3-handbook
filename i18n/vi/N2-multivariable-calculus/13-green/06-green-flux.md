@@ -1,7 +1,7 @@
 ---
 title: Lưu số và thông lượng
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "c7473a1e"
+source_hash: "36513161"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,16 +45,13 @@ $$ \operatorname{div} \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partia
 ::: lean def:divergence-plane
 :::
 
-::: proposition prop:green-flux-form (Định lý Green dạng thông lượng)
+::: proposition prop:green-flux-form (Định lý Green dạng thông lượng) {lean="none: thư viện này chỉ có trường hợp hình chữ nhật, chưa có trường hợp miền tổng quát"}
 Cho $D$ và $\mathbf{F} = (P, Q)$ như trong @thm:green-general, và cho $\mathbf{n}$ là vectơ pháp tuyến đơn vị của $\partial D$ hướng ra ngoài $D$. Khi đó
 $$ \int_{\partial D} \mathbf{F} \cdot \mathbf{n} \, ds = \iint_D \operatorname{div} \mathbf{F} \, dA . $$ {#eq:green-flux}
 :::
 
 ::: proof
 Áp dụng định lý Green cho trường $\mathbf{G} = (-Q, P)$, là $\mathbf{F}$ quay một phần tư vòng ngược chiều kim đồng hồ. Rot vô hướng của nó là $\partial P / \partial x - \partial (-Q) / \partial y = \operatorname{div} \mathbf{F}$, và tích phân đường của nó là $\int_{\partial D} -Q \, dx + P \, dy$, chính là thông lượng của $\mathbf{F}$ qua $\partial D$.
-:::
-
-::: lean prop:green-flux-form
 :::
 
 Trong @fig:green-flux-boundary, trường $\mathbf{F}(x, y) = (x, y)/2$ đi qua biên của một hình tròn. Độ phân kỳ của nó là $1/2 + 1/2 = 1$, nên thông lượng bằng diện tích của hình tròn.

@@ -1,7 +1,7 @@
 ---
 title: "Các giá trị trung bình ở bên phải đường tới hạn"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/07-anzf-mean-square.md
-source_hash: "2a16abec"
+source_hash: "c241374f"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $$ \lim_{T \to \infty} \frac1T \int_1^T |\zeta(\sigma + it)|^2 \, dt = \zeta(2\s
 ::: proof
 Cho $\frac12 < \sigma \le 1$. Mọi hằng số có thể phụ thuộc vào $\sigma$. Ta tính tích phân trên $[T, 2T]$ với $T \ge 2$, rồi cộng các tích phân trên những khoảng như vậy.
 
-*Một khoảng.* Với $T \le t \le 2T$, dùng @lem:anzf-approximation với $x = T$. Số hạng $\frac{T^{1 - s}}{s - 1}$ có độ lớn không vượt quá $\frac{T^{1 - \sigma}}{T}$. Vậy $\zeta(\sigma + it) = P(t) + E(t)$ với $P(t) = \sum_{n \le T} n^{-\sigma - it}$ và $E(t) = O(T^{-\sigma})$. Khai triển $|P|^2 = P \overline{P}$ rồi lấy tích phân. Các số hạng với $m = n$ cho $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$. Các số hạng với $m \neq n$ cho nhiều nhất là $4 D(T)$, vì mỗi tích phân của $(\frac nm)^{it}$ không vượt quá $\frac{2}{\log(n/m)}$ với $m < n$. Theo @lem:anzf-off-diagonal và $2 - 2\sigma < 1$,
+*Một khoảng.* Với $T \le t \le 2T$, dùng @lem:anzf-approximation với $x = T$. Số hạng $\frac{T^{1 - s}}{s - 1}$ có độ lớn không vượt quá $\frac{T^{1 - \sigma}}{T}$. Vậy $\zeta(\sigma + it) = P(t) + E(t)$ với $P(t) = \sum_{n \le T} n^{-\sigma - it}$ và $E(t) = O(T^{-\sigma})$. Khai triển $|P|^2 = P \overline{P}$ rồi lấy tích phân. Các số hạng với $m = n$ cho $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$. Các số hạng với $m \neq n$ cho tổng có giá trị tuyệt đối không vượt quá $4 D(T)$, vì mỗi tích phân của $(\frac nm)^{it}$ có giá trị tuyệt đối không vượt quá $\frac{2}{\log(n/m)}$ với $m < n$. Theo @lem:anzf-off-diagonal và $2 - 2\sigma < 1$,
 $$ \int_T^{2T} |P(t)|^2 \, dt = T \zeta(2\sigma) + O\big( T^{2 - 2\sigma} \log^2 T \big) = T \zeta(2\sigma) + o(T) . $$
 Hơn nữa $\int_T^{2T} |E|^2 = O(T^{1 - 2\sigma})$. Theo bất đẳng thức Cauchy-Schwarz, các số hạng chéo không vượt quá $2 \big( \int |P|^2 \int |E|^2 \big)^{1/2} = O(T^{1 - \sigma})$. Vậy $\int_T^{2T} |\zeta(\sigma + it)|^2 \, dt = T \zeta(2\sigma) + o(T)$.
 

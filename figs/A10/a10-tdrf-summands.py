@@ -17,8 +17,8 @@ assert MAPS == [("P_1", "P_3"), ("P_3", "S_3")]                       # so the d
 
 ALT = ("Three columns with the names P_1, P_3 and S_3, and three levels for the vertices 3, 2 and 1 from above. P_1 "
        "has one dot at level 1. P_3 has a dot at each level and arrows down between them, and its two lower dots are "
-       "in a shaded region P_2. S_3 has one dot at level 3. A colored arrow goes from P_1 to P_3 at level 1, and one "
-       "goes from P_3 to S_3 at level 3.")
+       "in a dashed frame with the name P_2. S_3 has one dot at level 3. A colored arrow goes from P_1 to P_3 at "
+       "level 1, and one goes from P_3 to S_3 at level 3.")
 AT = {"P_1": 0, "P_3": 3.6, "S_3": 7.2}
 H = 0.85
 

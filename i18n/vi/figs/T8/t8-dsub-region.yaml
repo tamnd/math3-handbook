@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsub-region.py in Vietnamese.
+alt:
+  t8-dsub-region: "Một cửa sổ hình vuông từ -7 đến 7 theo cả hai tọa độ. Một miền tô đậm gồm một mảng nhỏ quanh gốc tọa độ và sáu nhánh mỏng chạy ra xa dọc theo phần dương và phần âm của trục x, của trục y và của đường thẳng x + y = 0, càng ra xa càng mỏng. Các chấm đánh dấu các điểm nguyên bên trong: mọi điểm trên ba đường thẳng và một số điểm gần gốc, chẳng hạn (1, 1) và (1, -2)."

@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/G5-algebraic-topology/03-van-kampen/03-svk-theorem.md
-source_hash: "27c07461"
+source_hash: "fd66965e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $X$ là hợp của các tập mở $U_\alpha$, $\alpha \in A$, mỗi tập 
 $$ \Phi \colon \mathop{\ast}_{\alpha} \pi_1(U_\alpha) \to \pi_1(X) . $$
 Với $\omega \in \pi_1(U_\alpha \cap U_\beta)$, vòng đại diện cho $\omega$ cho cùng một lớp trong $X$ dù ta xem nó trong $U_\alpha$ hay trong $U_\beta$. Vậy $j_\alpha i_{\alpha\beta} = j_\beta i_{\beta\alpha}$, và $\Phi$ triệt tiêu mỗi phần tử $i_{\alpha\beta}(\omega)\, i_{\beta\alpha}(\omega)^{-1}$.
 
-::: theorem thm:svk-van-kampen (Seifert và van Kampen)
+::: theorem thm:svk-van-kampen (Seifert và van Kampen) {lean="none: Mathlib không có định lý Seifert và van Kampen"}
 Cho $X$ là hợp của các tập mở $U_\alpha$ liên thông đường và chứa $x_0$.
 
 1. Nếu mỗi $U_\alpha \cap U_\beta$ liên thông đường thì $\Phi$ là toàn ánh.
@@ -83,7 +83,7 @@ Trên cạnh dưới, các đỉnh trong miền của $h_i$ có đường của 
 
 Ứng dụng đầu tiên là tổng nêm của các không gian (@def:spq-wedge). Cho $X_\alpha$ là các không gian với các điểm $x_\alpha$, và giả sử mỗi $x_\alpha$ có một lân cận mở $W_\alpha$ trong $X_\alpha$ với một phép co rút biến dạng về $x_\alpha$. Chẳng hạn, một cung mở của một đường tròn quanh một điểm, hay một quả cầu mở trong một mặt cầu, có tính chất này.
 
-::: proposition prop:svk-wedge (Nhóm của một tổng nêm)
+::: proposition prop:svk-wedge (Nhóm của một tổng nêm) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Cho mỗi $X_\alpha$ liên thông đường, với một lân cận $W_\alpha$ của $x_\alpha$ như trên. Khi đó các phép nhúng $X_\alpha \to \bigvee_\beta X_\beta$ cảm sinh một đẳng cấu
 $$ \mathop{\ast}_{\alpha} \pi_1(X_\alpha, x_\alpha) \cong \pi_1 \Bigl( \bigvee_\beta X_\beta, x_0 \Bigr) , $$
 trong đó $x_0$ là điểm của tổng nêm đến từ các $x_\alpha$.

@@ -30,7 +30,7 @@ next := up | rest
 ```
 
 ::: example ex:sset-next (Three steps)
-The set after $345$ has the block $3, 4, 5$, so $x = 3$ and $y = 5$. We remove the block, add 6 and add the two numbers $1, 2$. The result is $126$. The next block is $1, 2$: we get $3$ and one small number, so $136$. For $136$ the block is only $1$, and the next set is $236$.
+To find the set after $345$ we take its block $3, 4, 5$, so $x = 3$ and $y = 5$. We remove the block, add 6 and add the two numbers $1, 2$. The result is $126$. The next block is $1, 2$: we get $3$ and one small number, so $136$. For $136$ the block is only $1$, and the next set is $236$.
 :::
 
 The place of a set is the sum in @eq:sset-place. The function counts places from 0, so the value is the number of sets that come before.

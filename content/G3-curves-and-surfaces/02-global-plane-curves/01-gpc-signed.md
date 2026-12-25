@@ -60,7 +60,7 @@ The vectors $\mathbf{u}$ and $J\mathbf{u}$ form an orthonormal basis, and $\math
 $$ \mathbf{u} = \mathbf{e}(\alpha) \implies \mathbf{w} = \mathbf{e}\big(\alpha + \operatorname{ang}(\mathbf{u}, \mathbf{w})\big) . $$ {#eq:gpc-ang-step}
 The function $\operatorname{ang}$ is continuous on the set of pairs with $\mathbf{u} \cdot \mathbf{w} > 0$, and $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$.
 
-::: theorem thm:gpc-lifting (Existence and uniqueness of angle functions)
+::: theorem thm:gpc-lifting (Existence and uniqueness of angle functions) {lean="none: this library has only the uniqueness of the angle function, not its existence"}
 Let $K \subseteq \mathbb{R}^m$ be compact and convex, let $\boldsymbol{\varphi} : K \to S^1$ be continuous, let $\mathbf{p}_0 \in K$ and let $\theta_0$ be an angle with $\boldsymbol{\varphi}(\mathbf{p}_0) = \mathbf{e}(\theta_0)$. Then $\boldsymbol{\varphi}$ has exactly one angle function $\theta$ with $\theta(\mathbf{p}_0) = \theta_0$.
 :::
 
@@ -70,9 +70,6 @@ Uniqueness. Let $\theta$ and $\tilde\theta$ be two such angle functions. For eac
 Existence. By @thm:uniform-continuity-rn, $\boldsymbol{\varphi}$ is uniformly continuous on $K$, so there is $\delta > 0$ with $\lVert \boldsymbol{\varphi}(\mathbf{p}) - \boldsymbol{\varphi}(\mathbf{q}) \rVert < \sqrt{2}$ whenever $\lVert \mathbf{p} - \mathbf{q} \rVert < \delta$. For unit vectors, $\lVert \mathbf{u} - \mathbf{w} \rVert^2 = 2 - 2\,\mathbf{u} \cdot \mathbf{w}$, so then $\boldsymbol{\varphi}(\mathbf{p}) \cdot \boldsymbol{\varphi}(\mathbf{q}) > 0$. The set $K$ is bounded, of diameter $D$ say. Choose an integer $n$ with $D/n < \delta$. For $\mathbf{p} \in K$ let $\mathbf{p}_k = \mathbf{p}_0 + \frac{k}{n}(\mathbf{p} - \mathbf{p}_0)$ for $k = 0, \dots, n$. These points lie in $K$ because $K$ is convex, and $\lVert \mathbf{p}_k - \mathbf{p}_{k-1} \rVert \le D/n < \delta$. Define
 $$ \theta(\mathbf{p}) = \theta_0 + \sum_{k=1}^{n} \operatorname{ang}\big(\boldsymbol{\varphi}(\mathbf{p}_{k-1}), \boldsymbol{\varphi}(\mathbf{p}_k)\big) . $$
 By @eq:gpc-ang-step and induction on $k$, $\boldsymbol{\varphi}(\mathbf{p}_k) = \mathbf{e}(\theta_0 + \text{the first } k \text{ terms})$, so $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$. Each $\mathbf{p}_k$ depends continuously on $\mathbf{p}$, and each pair of neighbouring values has a positive dot product, so each term is continuous in $\mathbf{p}$. For $\mathbf{p} = \mathbf{p}_0$ all terms are $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$, so $\theta(\mathbf{p}_0) = \theta_0$.
-:::
-
-::: lean thm:gpc-lifting
 :::
 
 For a regular curve on $[a, b]$ we use the theorem with $K = [a, b]$. Two angle functions of the same curve differ by a constant $2\pi k$, since by uniqueness each is fixed by its value at $a$. On an open interval, angle functions also exist: build them on an increasing sequence of compact intervals, and they agree by uniqueness. @sec:gpc-rotation-index uses the theorem on a rectangle, and @sec:gpc-turning-tangents on a triangle.
@@ -92,7 +89,7 @@ Fix $s_1$. For $s$ near $s_1$, $\mathbf{T}(s_1) \cdot \mathbf{T}(s) > 0$, and $\
 
 In space, Chapter 1 needed a theorem on linear systems to rebuild a curve from $\kappa$ and $\tau$. In the plane, the angle turns the problem into two integrations, and no condition $\kappa > 0$ is needed.
 
-::: theorem thm:gpc-plane-fundamental (The fundamental theorem for plane curves)
+::: theorem thm:gpc-plane-fundamental (The fundamental theorem for plane curves) {lean="none: this library has only the existence of the curve for the whole line, not the uniqueness up to a rigid motion"}
 Let $\kappa$ be continuous on an interval $I$, let $s_0 \in I$, let $\mathbf{p}_0 \in \mathbb{R}^2$ and $\theta_0 \in \mathbb{R}$. Put
 $$ \theta(s) = \theta_0 + \int_{s_0}^{s} \kappa(u)\,du , \qquad \boldsymbol{\beta}(s) = \mathbf{p}_0 + \int_{s_0}^{s} \mathbf{e}(\theta(u))\,du . $$ {#eq:gpc-rebuild}
 Then $\boldsymbol{\beta}$ is a unit speed curve of class $C^2$ with signed curvature $\kappa$, $\boldsymbol{\beta}(s_0) = \mathbf{p}_0$ and $\mathbf{T}(s_0) = \mathbf{e}(\theta_0)$. Every unit speed curve on $I$ with signed curvature $\kappa$ is the image of $\boldsymbol{\beta}$ under one proper rigid motion.
@@ -102,9 +99,6 @@ Then $\boldsymbol{\beta}$ is a unit speed curve of class $C^2$ with signed curva
 By the fundamental theorem of calculus, $\boldsymbol{\beta}' = \mathbf{e}(\theta)$, which has length $1$, and $\mathbf{T}' = \theta'\,J\mathbf{e}(\theta) = \kappa\,J\mathbf{T}$. So $\boldsymbol{\beta}$ has the signed curvature $\kappa$, and the values at $s_0$ are right.
 
 Let $\tilde{\boldsymbol{\beta}}$ be another unit speed curve with the signed curvature $\kappa$, and let $\tilde\theta$ be an angle function of it. By @prop:gpc-angle-derivative, $\tilde\theta' = \kappa = \theta'$, so $\tilde\theta = \theta + c$ for a constant $c$. Let $R$ be the rotation by $c$, so that $R\,\mathbf{e}(\alpha) = \mathbf{e}(\alpha + c)$. Then $\tilde{\mathbf{T}} = \mathbf{e}(\theta + c) = R\mathbf{T}$, so $\tilde{\boldsymbol{\beta}} - R\boldsymbol{\beta}$ has the derivative $\mathbf{0}$ and is a constant $\mathbf{b}$. The map $\mathbf{x} \mapsto R\mathbf{x} + \mathbf{b}$ is a proper rigid motion (@def:scv-rigid-motion).
-:::
-
-::: lean thm:gpc-plane-fundamental
 :::
 
 ::: example ex:gpc-clothoid (The Euler spiral)

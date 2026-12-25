@@ -1,7 +1,7 @@
 ---
 title: Độ mạnh của Lean
 source: content/F7-type-theory/13-strength/04-tstr-strength.md
-source_hash: "b15a621f"
+source_hash: "7ff05eff"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,11 +43,8 @@ Cho $\kappa_0 < \kappa_1 < \cdots$ là các bản số giới hạn mạnh, tron
 
 Định lý được phát biểu không kèm chứng minh, và nó là phần 1 của @thm:lkern-carneiro. Một chứng minh của $\bot$ chỉ dùng hữu hạn vũ trụ, nên hữu hạn bản số không đạt tới được là đủ cho nó. Carneiro không cố định số chính xác các bản số không đạt tới được.
 
-::: proposition prop:tstr-lean-zfc (Lean mạnh hơn ZFC)
+::: proposition prop:tstr-lean-zfc (Lean mạnh hơn ZFC) {lean="none: thư viện này chỉ có các sự kiện về một bản số không đạt tới được, chưa có phát biểu rằng ZFC nhất quán"}
 Lean chứng minh được tính phi mâu thuẫn của ZFC. Chính xác hơn, Lean với $n + 2$ vũ trụ chứng minh được $\mathrm{Con}_{\mathsf{ZFC}_n}$.
-:::
-
-::: lean prop:tstr-lean-zfc
 :::
 
 Mệnh đề được phát biểu không kèm chứng minh. Carneiro khẳng định nó vì phép mã hóa lý thuyết tập hợp của Werner đã được làm lại trong Lean với vài thay đổi nhỏ [@carneiro2019]. Cùng với @thm:tstr-carneiro, nó đặt Lean lên chiếc thang của @fig:tstr-opening.

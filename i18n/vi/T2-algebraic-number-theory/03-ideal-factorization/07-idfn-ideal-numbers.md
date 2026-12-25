@@ -1,7 +1,7 @@
 ---
 title: "Các số lý tưởng"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "1f0ab81b"
+source_hash: "ea253de9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kummer đã gặp sự thất bại của phân tích duy nhất trước khi c�
 
 Cho $K \subseteq L$ là các trường số. Một iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ sinh ra [[extended-ideal|iđêan mở rộng]] $\mathfrak{a}\mathcal{O}_L$ của $\mathcal{O}_L$, tập hợp các tổng hữu hạn $\sum x_iy_i$ với $x_i \in \mathfrak{a}$ và $y_i \in \mathcal{O}_L$. Ta dùng cùng những từ đó cho các iđêan phân. Các phần tử sinh cho thấy $(\mathfrak{a}\mathfrak{b})\mathcal{O}_L = \mathfrak{a}\mathcal{O}_L \cdot \mathfrak{b}\mathcal{O}_L$ và $(\alpha\mathcal{O}_K)\mathcal{O}_L = \alpha\mathcal{O}_L$. Bổ đề tiếp theo nói rằng không có gì bị mất.
 
-::: lemma lem:idfn-extension (Phép mở rộng không làm mất gì)
+::: lemma lem:idfn-extension (Phép mở rộng không làm mất gì) {lean="none: thư viện này chỉ có kết quả cho iđêan nguyên, chưa có cho iđêan phân"}
 Cho $K \subseteq L$ là các trường số và $\mathfrak{a}$ là một iđêan phân khác không của $\mathcal{O}_K$. Khi đó $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$. Vậy các iđêan khác nhau của $\mathcal{O}_K$ sinh ra các iđêan khác nhau của $\mathcal{O}_L$.
 :::
 

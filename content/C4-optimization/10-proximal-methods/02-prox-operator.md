@@ -11,6 +11,9 @@ Let $f$ be proper, convex and closed, and let $\lambda > 0$. The **proximal oper
 $$ \operatorname{prox}_{\lambda f}(v) = \operatorname*{argmin}_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2 \Big) , \qquad v \in \mathbb{R}^n . $$ {#eq:prox-operator}
 :::
 
+::: lean def:prox-operator
+:::
+
 The point $\operatorname{prox}_{\lambda f}(v)$ balances two wishes: a small value of $f$, and a small distance from $v$. The number $\lambda$ sets the balance. As $\lambda \to 0$ the point tends to $v$, and as $\lambda$ grows it moves toward a minimizer of $f$. The name comes from J. Moreau [@moreau1965], who called the point the proximal point of $v$. The map is also called the proximal map, and we write $\operatorname{prox}_f$ for $\lambda = 1$.
 
 ::: proposition prop:prox-well-defined (The proximal operator is well defined) {lean="none: the existence of the minimizer needs an affine lower bound for a closed convex function, which Mathlib gives only when its domain is closed"}
@@ -44,12 +47,18 @@ If $g \in \partial f(p)$, then $f(x) \ge f(p) + \langle g, x - p \rangle$, and t
 Conversely, let $p$ minimize $h$, so $p \in \operatorname{dom} f$. Fix $x$ and $s \in (0, 1)$, and put $x_s = p + s(x - p)$. Convexity gives $f(x_s) \le f(p) + s (f(x) - f(p))$, and $h(x_s) \ge h(p)$ with the expansion gives $f(x_s) - f(p) \ge s \langle g, x - p \rangle - \frac{s^2}{2\lambda} \lVert x - p \rVert^2$. So $f(x) - f(p) \ge \langle g, x - p \rangle - \frac{s}{2\lambda} \lVert x - p \rVert^2$. Let $s \to 0$: then $g$ is a subgradient at $p$.
 :::
 
+::: lean prop:prox-characterization
+:::
+
 ::: proposition prop:prox-fixed-points (Fixed points)
 Let $f$ be proper, convex and closed, and let $\lambda > 0$. A point $x$ satisfies $x = \operatorname{prox}_{\lambda f}(x)$ if and only if $x$ minimizes $f$.
 :::
 
 ::: proof
 By @prop:prox-characterization with $v = p = x$, the point $x$ is fixed exactly when $0 \in \partial f(x)$. By the definition of a subgradient, this says $f(y) \ge f(x)$ for all $y$.
+:::
+
+::: lean prop:prox-fixed-points
 :::
 
 Repeating the map gives the proximal point method $x_{k+1} = \operatorname{prox}_{\lambda f}(x_k)$ of B. Martinet [@martinet1970] and R. Rockafellar [@rockafellar1976]. In general each of its steps is as hard as the problem, so @sec:prox-gradient applies the operator only to a part of the function whose operator is easy.
@@ -72,6 +81,9 @@ For every $\lambda > 0$, $\operatorname{prox}_{\lambda \iota_C} = P_C$, the proj
 The function $\iota_C(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2$ is $+\infty$ off $C$ and $\frac{1}{2\lambda} \lVert x - v \rVert^2$ on $C$. So its minimizer is the point of $C$ nearest to $v$, which is $P_C(v)$ by @thm:cvxs-projection.
 :::
 
+::: lean prop:prox-indicator-projection
+:::
+
 So the proximal operator extends the projection from sets to functions. The condition @eq:prox-characterization becomes $v - p \in \partial \iota_C(p)$, the normal cone of $C$ at $p$, which is @eq:cvxs-obtuse.
 
 *The absolute value.* The proximal operator of $\lambda \lvert x \rvert$ shrinks $v$ toward $0$ by $\lambda$, and stops at $0$.
@@ -82,12 +94,18 @@ $$ S_\lambda(v) = \operatorname{sign}(v) \max(\lvert v \rvert - \lambda, 0) = \b
 For a vector, $S_\lambda$ acts on each entry.
 :::
 
+::: lean def:prox-soft-thresholding
+:::
+
 ::: proposition prop:prox-soft-thresholding (The proximal operator of the 1-norm)
 For $\lambda > 0$, $\operatorname{prox}_{\lambda \lvert \cdot \rvert} = S_\lambda$ on $\mathbb{R}$, and $\operatorname{prox}_{\lambda \lVert \cdot \rVert_1} = S_\lambda$ on $\mathbb{R}^n$, entry by entry.
 :::
 
 ::: proof
 Let $p = S_\lambda(v)$ and test @eq:prox-characterization, with $\partial \lvert \cdot \rvert (p) = \{ \operatorname{sign} p \}$ for $p \ne 0$ and $[-1, 1]$ for $p = 0$. If $v > \lambda$, then $p = v - \lambda > 0$ and $(v - p)/\lambda = 1$. If $\lvert v \rvert \le \lambda$, then $p = 0$ and $(v - p)/\lambda = v/\lambda \in [-1, 1]$. If $v < -\lambda$, then $(v - p)/\lambda = -1$. The 1-norm is a sum of functions of one entry each, so the claim for $\mathbb{R}^n$ follows from @prop:prox-separable below.
+:::
+
+::: lean prop:prox-soft-thresholding
 :::
 
 So $\operatorname{prox}_{\lvert \cdot \rvert}(3) = 2$ and $\operatorname{prox}_{\lvert \cdot \rvert}(0.5) = 0$. The interval $[-\lambda, \lambda]$ goes to $0$, and this is the source of the exact zeros in the opening example. @fig:prox-soft draws $S_1$ beside hard thresholding. The function `Soft` in `examples/C4/proximal/` is
@@ -118,6 +136,9 @@ Let $f(x) = \sum_{i=1}^m f_i(x_i)$ with each $f_i$ proper, convex and closed on 
 
 ::: proof
 The function to minimize is $\sum_i \big( f_i(x_i) + \frac{1}{2\lambda} \lVert x_i - v_i \rVert^2 \big)$, a sum of terms that each depend on one block. It is minimized by minimizing each term on its own.
+:::
+
+::: lean prop:prox-separable
 :::
 
 The prox of a sum that is not separable, such as $\lVert x \rVert_1 + \iota_C(x)$, is in general not the composition of the two operators. @sec:prox-admm shows how to handle such sums.

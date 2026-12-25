@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/09-exponential-sums/summary.md
-source_hash: "863a201a"
+source_hash: "27b3a1f0"
 translator: agent
 reviewed_by: ""
 ---
 
-- Một tổng của $e(n\alpha)$ không vượt quá $\frac{1}{2 \lVert \alpha \rVert}$ (@lem:anex-geometric), và một phân số $\frac aq$ gần $\alpha$ kiểm soát tổng của các cận như vậy (@lem:anex-sum-minima). Một đạo hàm đơn điệu và cách xa các số nguyên cho một cận không chứa $N$ (@thm:anex-kusmin-landau).
+- Một tổng của $e(n\alpha)$ có giá trị tuyệt đối không vượt quá $\frac{1}{2 \lVert \alpha \rVert}$ (@lem:anex-geometric), và một phân số $\frac aq$ gần $\alpha$ kiểm soát tổng của các cận như vậy (@lem:anex-sum-minima). Một đạo hàm đơn điệu và cách xa các số nguyên cho một cận không chứa $N$ (@thm:anex-kusmin-landau).
 - Weyl bình phương tổng nhiều lần cho tới khi pha là tuyến tính (@thm:anex-weyl).
 - Van der Corput chỉ dùng các hiệu ngắn (@lem:anex-van-der-corput). Điều này cho các tiêu chuẩn đạo hàm (@thm:anex-second-derivative, @thm:anex-kth-derivative).
 - Các tiêu chuẩn này chứng minh $\zeta(\frac12 + it) = O(t^{1/6} \log t)$ (@thm:anex-zeta-half) và một miền rộng hơn không chứa không điểm (@thm:anex-littlewood). Chúng cũng cho số mũ $\frac13$ trong bài toán ước số và bài toán đường tròn (@thm:anex-divisor).

@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp gradient gần kề"
 source: content/C4-optimization/10-proximal-methods/04-prox-gradient.md
-source_hash: "4a0830cc"
+source_hash: "4a90af28"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Hàm này nằm trên $F$, và nó bằng $F$ tại $x = y$. Biến đổi về 
 ::: definition def:prox-gradient-method (Phương pháp gradient gần kề)
 **Phương pháp gradient gần kề** cho @eq:prox-composite bắt đầu tại $x_0$ và đặt
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( x_k - \frac{1}{L} \nabla f(x_k) \Big) , \qquad k = 0, 1, 2, \dots $$ {#eq:prox-gradient}
+:::
+
+::: lean def:prox-gradient-method
 :::
 
 Mỗi bước là một bước gradient trên $f$, gọi là bước tiến, rồi một bước gần kề trên $g$, gọi là bước lùi. Phương pháp này cũng được gọi là tách tiến-lùi [@lions1979]. Có ba trường hợp quen thuộc. Nếu $g = 0$, nó là phương pháp hạ gradient với bước $1/L$. Nếu $g = \iota_C$, @prop:prox-indicator-projection biến nó thành phương pháp gradient chiếu của Chương 6 (@def:gdes-projected-gradient). Nếu $f = 0$, nó là phương pháp điểm gần kề.
@@ -60,6 +63,9 @@ Cho $A$ là một ma trận cỡ $m \times n$, $b \in \mathbb{R}^m$ và $\lambda
 $$ \text{minimize} \quad F(x) = \frac12 \lVert Ax - b \rVert^2 + \lambda \lVert x \rVert_1 . $$ {#eq:prox-lasso}
 :::
 
+::: lean def:prox-lasso
+:::
+
 R. Tibshirani đề xuất nó năm 1996 [@tibshirani1996]. Chương 4 viết trọng số của nó là $\tau$ và suy ra bài toán đối ngẫu của nó @eq:ldual-lasso-dual. Ở đây $f(x) = \frac12 \lVert Ax - b \rVert^2$ có gradient $A^{\mathsf T}(Ax - b)$ và hằng số $L = \lVert A \rVert^2$, trị riêng lớn nhất của $A^{\mathsf T} A$. Theo @prop:prox-soft-thresholding, bước @eq:prox-gradient là
 $$ x_{k+1} = S_{\lambda/L} \Big( x_k - \frac{1}{L} A^{\mathsf T} (A x_k - b) \Big) . $$ {#eq:prox-ista}
 Đây là ISTA, thuật toán co rút và lấy ngưỡng lặp (iterative shrinkage-thresholding algorithm). I. Daubechies và các đồng tác giả đã chứng minh sự hội tụ của nó năm 2004 [@daubechies2004]. Một bước tốn một tích với $A$ và một tích với $A^{\mathsf T}$, khoảng $4mn$ phép toán.
@@ -72,6 +78,9 @@ Với $A = I$ ta có $L = 1$, và một bước từ bất kỳ $x_0$ nào cho $
 
 ::: proof
 Các điểm cực tiểu của $F$ là các điểm bất động của @eq:prox-gradient, như ta đã chứng minh sau @eq:prox-basic. Vậy $0$ là một nghiệm đúng khi bước @eq:prox-ista đưa $0$ về $0$, tức là $S_{\lambda/L}(A^{\mathsf T} b / L) = 0$. Theo @eq:prox-soft điều này nói rằng $\lvert (A^{\mathsf T} b)_i \rvert / L \le \lambda / L$ với mỗi $i$.
+:::
+
+::: lean prop:prox-lasso-zero
 :::
 
 Chương 4 đã tìm ra cùng con số này từ bài toán đối ngẫu. Việc tìm $\lambda$ bắt đầu từ đó.

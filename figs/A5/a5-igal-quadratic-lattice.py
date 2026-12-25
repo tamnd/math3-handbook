@@ -38,7 +38,7 @@ YM, W = 1.0, 0.47
 
 ALT = ("A lattice with Q at the bottom and Q of root 2, root 3, root 5 at the top. In the middle are seven boxes, "
        "one for each d in 2, 3, 5, 6, 10, 15, 30, each holding the field Q of root d and below it the condition on "
-       "the signs that defines its subgroup, such as epsilon 2 equals epsilon 3 for d equal to 6. Each box is joined "
+       "the signs that defines its subgroup, such as epsilon 1 equals epsilon 2 for d equal to 6. Each box is joined "
        "to the bottom and to the top.")
 
 

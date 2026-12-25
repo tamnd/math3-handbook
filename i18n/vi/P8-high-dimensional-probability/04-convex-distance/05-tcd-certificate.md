@@ -1,7 +1,7 @@
 ---
 title: "Các hàm có chứng chỉ"
 source: content/P8-high-dimensional-probability/04-convex-distance/05-tcd-certificate.md
-source_hash: "f299c00e"
+source_hash: "720eef74"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Nếu một trung vị lớn hơn $3 \sqrt n$ thì biến cố $L_n \ge k$ có x
 Vậy $L_n$ có cỡ không quá $\sqrt n$, và các dao động của nó có cỡ không quá $n^{1/4}$.
 
 ::: example ex:tcd-lis (Mười nghìn điểm)
-Trong $2000$ mẫu với $n = 10^4$, trung vị của $L_n$ là $192$ và độ lệch chuẩn là $4.0$. Với $M = 192$, @eq:tcd-increasing cho một khoảng có độ dài $125.6$ chứa $L_n$ với xác suất ít nhất là $0.95$.
+Trong $2000$ mẫu với $n = 10^4$, trung vị của $L_n$ là $192$ và độ lệch chuẩn là $4.0$. Với $M = 192$, @eq:tcd-increasing cho một khoảng có độ dài $125.4$ chứa $L_n$ với xác suất ít nhất là $0.95$.
 :::
 
 ::: check chk:tcd-certificate

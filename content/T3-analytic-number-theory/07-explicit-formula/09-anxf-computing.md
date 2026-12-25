@@ -13,7 +13,7 @@ The changes of sign of $Z(t)$ in @alg:anzf-sign-changes give a list of zeros on 
    | Let $w = \zeta(\sigma + iT)$. Add the argument of $\frac wv$ to $\alpha$, and let $v = w$.
 3. Compute $n = 1 + \frac{\vartheta(T) + \alpha}{\pi}$.
 
-**Output:** $N(T)$, the integer next to $n$.
+**Output:** $N(T)$, the integer nearest to $n$.
 :::
 
 For $\frac12 \le \sigma \le 2$ and $t \ge 14$ we have

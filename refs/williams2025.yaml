@@ -1,0 +1,10 @@
+key: williams2025
+type: inproceedings
+authors: [R. Ryan Williams]
+title: "Simulating Time with Square-Root Space"
+venue: "Proceedings of the 57th Annual ACM Symposium on Theory of Computing"
+pages: 13-23
+year: 2025
+doi: 10.1145/3717823.3718225
+open: false
+note: Proves that a Turing machine with several tapes that runs in time t can be simulated in space of the order of the square root of t log t, by a reduction to the tree evaluation problem.
