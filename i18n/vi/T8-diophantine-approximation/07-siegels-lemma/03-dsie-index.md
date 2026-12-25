@@ -36,7 +36,7 @@ Cho $d$ và $\beta$ cố định, và cho $P, Q \in K[x, y]$. Ta dùng $t + \inf
 :::
 
 ::: proof
-Ta có thể lấy $\beta = (0, 0)$, vì một phép tịnh tiến các biến không thay đổi hệ số Taylor nào. Khi đó $P = \sum a_{ij}x^iy^j$ và $Q = \sum b_{ij}x^iy^j$. Gọi $\frac i{d_1} + \frac j{d_2}$ là trọng số của $(i, j)$. Trọng số của một tổng các cặp là tổng các trọng số. Nếu một trong hai đa thức là $0$, thì cả ba quy tắc đều đúng. Vậy cho $P, Q \neq 0$.
+Ta có thể lấy $\beta = (0, 0)$, vì một phép tịnh tiến các biến không thay đổi hệ số Taylor nào. Khi đó $P = \sum a_{ij}x^iy^j$ và $Q = \sum b_{ij}x^iy^j$. Gọi $\frac i{d_1} + \frac j{d_2}$ là trọng số của $(i, j)$. Trọng số của một tổng các cặp là tổng các trọng số. Nếu một trong hai đa thức là $0$, thì cả ba quy tắc đều đúng. Vậy ta có thể giả sử $P, Q \neq 0$.
 
 (1) Một hệ số của $P + Q$ chỉ khác không nếu hệ số của $P$ hoặc của $Q$ ở cùng vị trí khác không.
 
@@ -51,7 +51,7 @@ Trong quy tắc 1 và quy tắc 3, bất đẳng thức có thể là ngặt. V�
 
 ## Tam giác
 
-Một chỉ số lớn tại một điểm là một danh sách các điều kiện tuyến tính trên các hệ số của $P$: mỗi $\partial_{ij}P(\beta)$ với $\frac i{d_1} + \frac j{d_2} < t$ phải bằng không. Trong mặt phẳng của các cặp $(i, j)$, các điều kiện này lấp đầy một tam giác với các đỉnh $(0, 0)$, $(td_1, 0)$ và $(0, td_2)$. Nếu $P$ có bậc không quá $d_1$ và $d_2$, thì mọi cặp nằm trong một hình chữ nhật có diện tích $d_1d_2$. Với $t \leq 1$, tam giác có diện tích $\frac{t^2}2d_1d_2$. Vậy một chỉ số ít nhất $t$ tốn khoảng $\frac{t^2}2$ phần của tất cả các hệ số. Trong @fig:dsie-newton-triangle, đó là $25$ trong $77$ cặp.
+Một chỉ số lớn tại một điểm là một danh sách các điều kiện tuyến tính trên các hệ số của $P$: mỗi $\partial_{ij}P(\beta)$ với $\frac i{d_1} + \frac j{d_2} < t$ phải bằng không. Trong mặt phẳng của các cặp $(i, j)$, các điều kiện này lấp đầy một tam giác với các đỉnh $(0, 0)$, $(td_1, 0)$ và $(0, td_2)$. Nếu $P$ có bậc không quá $d_1$ và $d_2$, thì mọi cặp nằm trong một hình chữ nhật có diện tích $d_1d_2$. Với $t \leq 1$, tam giác có diện tích $\frac{t^2}2d_1d_2$. Vậy một chỉ số ít nhất $t$ tốn một phần khoảng $\frac{t^2}2$ của tất cả các hệ số. Trong @fig:dsie-newton-triangle, đó là $25$ trong $77$ cặp.
 
 ::: figure fig:dsie-newton-triangle {fig=t8-dsie-newton-triangle width=0.8}
 Đây là $77$ đơn thức có bậc không quá $10$ theo $x$ và không quá $6$ theo $y$, tại điểm $(0, 0)$ với $d = (10, 6)$. Một chỉ số ít nhất $\frac45$ loại bỏ $25$ đơn thức ứng với các điểm rỗng, có $\frac i{10} + \frac j6 < \frac45$. Các đơn thức ứng với các điểm đặc có thể ở lại.

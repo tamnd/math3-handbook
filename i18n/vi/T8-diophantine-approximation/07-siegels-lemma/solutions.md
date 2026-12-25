@@ -103,7 +103,7 @@ Hạng tử $6\alpha X$ có trọng số $\frac12$, nên $\operatorname{ind}\par
 :::
 
 ::: solution exr:dsie-determinant-family
-Với $P_0 = 2t(x^3 + 1) + 6sx$ và $P_1 = 3tx^2 + s(x^3 + 4)$, ta có $P_0' = 6tx^2 + 6s$ và $P_1' = 6tx + 3sx^2$. Nhân $P_0P_1' - P_0'P_1$ ra. Các hạng tử bậc $5$ triệt tiêu nhau, và
+Với $P_0 = 2t(x^3 + 1) + 6sx$ và $P_1 = 3tx^2 + s(x^3 + 4)$, ta có $P_0' = 6tx^2 + 6s$ và $P_1' = 6tx + 3sx^2$. Khai triển $P_0P_1' - P_0'P_1$. Các hạng tử bậc $5$ triệt tiêu nhau, và
 $$ W = -6t^2x^4 + 12s^2x^3 + 12t^2x - 24s^2 = -6(x^3 - 2)(t^2x - 2s^2) . $$
 Với $s = 0$ và $t = 1$, đây là $W$ của @ex:dsie-determinant.
 
@@ -149,7 +149,7 @@ Với $s = 0$, hiệu này là $\frac n2 - 1 > 0$. Với $s \geq 2$, nhân tử 
 ::: solution exr:dsie-quadratic-siegel
 Gọi $\sigma_1, \sigma_2$ là hai phép nhúng thực của $K$, nên $\operatorname{house}(x) = \max(\lvert\sigma_1x\rvert, \lvert\sigma_2x\rvert)$.
 
-*Dàn.* Cho $\omega_1, \omega_2$ là một cơ sở của $\mathcal{O}_K$ trên $\mathbb{Z}$. Ánh xạ $x \mapsto (\sigma_1x, \sigma_2x)$ đưa $\mathcal{O}_K$ đến một dàn trong $\mathbb{R}^2$ với ma trận cơ sở $(\sigma_i\omega_j)$. Định thức của ma trận này có bình phương là $d_K$, nên đối thể tích là $d_K^{1/2}$. Do đó $\mathcal{O}_K^N$ là một dàn $L$ trong $\mathbb{R}^{2N}$ có đối thể tích $d_K^{N/2}$.
+*Dàn.* Cho $\omega_1, \omega_2$ là một cơ sở của $\mathcal{O}_K$ trên $\mathbb{Z}$. Ánh xạ $x \mapsto (\sigma_1x, \sigma_2x)$ biến $\mathcal{O}_K$ thành một dàn trong $\mathbb{R}^2$ với ma trận cơ sở $(\sigma_i\omega_j)$. Định thức của ma trận này có bình phương là $d_K$, nên đối thể tích là $d_K^{1/2}$. Do đó $\mathcal{O}_K^N$ là một dàn $L$ trong $\mathbb{R}^{2N}$ có đối thể tích $d_K^{N/2}$.
 
 *Nhiều điểm trong một hộp.* Cho $X > 0$ và $B = [0, X)^{2N}$. Cho $F$ là một miền cơ bản của $L$. Mỗi điểm của $\mathbb{R}^{2N}$ nằm trong đúng một tập $F + \lambda$ với $\lambda \in L$. Do đó
 $$ \int_F\#\bigl(L \cap (B + t)\bigr)\,dt = \operatorname{vol}(B) = X^{2N} . $$

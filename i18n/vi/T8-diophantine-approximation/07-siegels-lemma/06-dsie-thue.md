@@ -15,7 +15,7 @@ $$ \left\lvert\alpha - \frac pq\right\rvert < \frac1{q^{\frac n2 + 1 + \varepsil
 
 Đây là **định lý Thue về xấp xỉ**. Với $n = 2$, cận Liouville tốt hơn. Trước hết, ta chặn $P$ và các đạo hàm của nó ở gần $(\alpha, \alpha)$.
 
-::: lemma lem:dsie-upper (Giá trị nhỏ) {lean="none: rests on the auxiliary polynomial of this chapter"}
+::: lemma lem:dsie-upper (Giá trị này nhỏ) {lean="none: rests on the auxiliary polynomial of this chapter"}
 Cho $P$ và $c$ như trong @prop:dsie-thue-polynomial, và đặt
 $$ C = c\,(2 + \lvert\alpha\rvert)^{2n} . $$ {#eq:dsie-big-c}
 Với các số thực $x, y$ mà $\lvert x - \alpha\rvert \leq 1$ và với $0 \leq j \leq m$, ta có

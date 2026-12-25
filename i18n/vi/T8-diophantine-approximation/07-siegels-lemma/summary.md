@@ -27,4 +27,4 @@ reviewed_by: ""
 | $i_{(d;\beta)}(P)$ | chỉ số của một đa thức $P$ tại điểm $\beta$ với các trọng số $1/d_1$ và $1/d_2$ | @sec:dsie-index |
 | $\operatorname{ind}P$ | chỉ số của một đa thức $P$ tại một điểm, với các trọng số cho trước của các biến | @sec:dsie-index |
 | $W$ | định thức $P_0P_1' - P_0'P_1$ | @sec:dsie-wronskian |
-| $V_m(t)$ | thể tích của phần của $[0, 1]^m$ mà tổng các tọa độ không quá $t$ | @sec:dsie-more |
+| $V_m(t)$ | thể tích của phần của $[0, 1]^m$ trong đó tổng các tọa độ không quá $t$ | @sec:dsie-more |
