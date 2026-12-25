@@ -16,7 +16,7 @@ $$ \Pr\bigl[\mathcal{A}(I, f_I(x)) = x\bigr], \qquad (I, \tau) \leftarrow \mathr
 is negligible in $\lambda$.
 :::
 
-The adversary has the public part and the image of a uniform point, and it must find the point. This is a game where $\mathcal{A}$ must find a string, so by @def:secd-advantage its advantage is the probability of success. A trapdoor permutation is not yet an encryption scheme: it has no random choice, and @prop:rsac-deterministic rules it out. @sec:rsac-padding builds schemes from it.
+The adversary has the public part and the image of a uniform point, and it must find the point. This is a game where $\mathcal{A}$ must find a string, so by @def:secd-advantage its advantage is the probability of success. A trapdoor permutation is not yet an encryption scheme: it has no random choice, and @prop:rsac-deterministic rules it out.
 
 ## Correct decryption with Carmichael's function
 

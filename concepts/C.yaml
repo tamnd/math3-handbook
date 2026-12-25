@@ -5014,14 +5014,6 @@
     vi: tấn công Wiener
   home: C9/05-rsa-encryption/05-rsac-small-exponents
   prerequisites: [rsa, cf-convergent]
-- id: oaep-padding
-  term:
-    en: OAEP
-    vi: OAEP
-  forms:
-    en: [optimal asymmetric encryption padding]
-  home: C9/05-rsa-encryption/06-rsac-padding
-  prerequisites: [rsa-problem, public-key-encryption]
 - id: rabin-cryptosystem
   term:
     en: Rabin cryptosystem

@@ -65,10 +65,10 @@ Two more faults follow from the same algebra.
 
 Håstad extended the attack on three users to messages that are not equal but related, such as $m$ with a different header for each user [@hastad1988]. Then the moduli fix a polynomial equation in $m$, and lattice methods find its small root. @sec:rsac-small-exponents states the tool.
 
-The cure for all of these faults is the same. The sender adds random bits to the message before the power, with a format that the receiver checks. @sec:rsac-padding shows that the format must be designed with care, and that a proof in the random oracle model is the standard.
+The schemes in use add random bits to the message before the power, by an encoding that a standard fixes [@rfc8017, Section 7].
 
 ::: pitfall pit:rsac-small-e (A small exponent is not the fault)
-The attacks of this section use $e = 3$, but the fault is the missing randomness. With the padding OAEP of @sec:rsac-padding, RSA is secure under chosen ciphertexts in the random oracle model for every $e$, $e = 3$ included, when the RSA problem is hard [@fujisaki2004]. The exponent $e = 65537 = 2^{16} + 1$ is also common. It costs 17 products for each encryption by @prop:zn-power-cost, and the plain attack of @prop:rsac-broadcast would need 65537 users.
+The attacks of this section use $e = 3$, but the fault is the missing randomness. The exponent $e = 65537 = 2^{16} + 1$ is also common. It costs 17 products for each encryption by @prop:zn-power-cost, and the plain attack of @prop:rsac-broadcast would need 65537 users.
 :::
 
 ::: check chk:rsac-textbook

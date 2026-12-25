@@ -1,5 +1,5 @@
 title: RSA
 budget: 32
-concepts: [public-key-encryption, key-encapsulation-mechanism, hybrid-encryption, trapdoor-permutation, rsa-problem, wiener-attack, oaep-padding, rabin-cryptosystem, goldwasser-micali-cryptosystem, quadratic-residuosity-assumption, quadratic-sieve]
-figures: [c9-rsac-hybrid, c9-rsac-square-roots, c9-rsac-broadcast, c9-rsac-convergents, c9-rsac-bleichenbacher, c9-rsac-oaep, c9-rsac-rabin, c9-rsac-sieve, c9-rsac-records]
-sources: [katzlindell2020, bonehshoup2023, rivest1978, rabin1979, goldwassermicali1984, hastad1988, wiener1990, coppersmith1997, bleichenbacher1998, bellarerogaway1994, shoup2002, fujisaki2004, pomerance1996, shor1997, atkins1995, kleinjung2010, boudot2020, boudot2022, lu2026rsa, weis2026rsa, diffie1976, boneh1999, fips1865, shoup2008, fips203]
+concepts: [public-key-encryption, key-encapsulation-mechanism, hybrid-encryption, trapdoor-permutation, rsa-problem, wiener-attack, rabin-cryptosystem, goldwasser-micali-cryptosystem, quadratic-residuosity-assumption, quadratic-sieve]
+figures: [c9-rsac-hybrid, c9-rsac-square-roots, c9-rsac-broadcast, c9-rsac-convergents, c9-rsac-rabin, c9-rsac-sieve, c9-rsac-records]
+sources: [katzlindell2020, bonehshoup2023, rivest1978, rabin1979, goldwassermicali1984, hastad1988, wiener1990, coppersmith1997, pomerance1996, shor1997, atkins1995, kleinjung2010, boudot2020, boudot2022, lu2026rsa, weis2026rsa, diffie1976, boneh1999, fips1865, shoup2008, fips203, rfc8017]

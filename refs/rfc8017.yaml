@@ -1,0 +1,12 @@
+key: rfc8017
+type: report
+authors: [Kathleen Moriarty, Burt Kaliski, Jakob Jonsson, Andreas Rusch]
+title: "PKCS #1: RSA cryptography specifications version 2.2"
+series: Request for Comments 8017
+publisher: Internet Engineering Task Force
+year: 2016
+doi: 10.17487/RFC8017
+url: https://www.rfc-editor.org/rfc/rfc8017
+accessed: 2026-12-26
+open: true
+note: Published in November 2016, it obsoletes RFC 3447. Its encryption schemes apply an encoding with random bits to the message before the RSA power (Section 7).

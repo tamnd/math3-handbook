@@ -18,7 +18,7 @@ A **key encapsulation mechanism** with keys of length $\ell(\lambda)$ is a tripl
 It is correct if $\mathrm{Decaps}(sk, c) = k$ for each $(pk, sk)$ from $\mathrm{Gen}$ and each output $(c, k)$ of $\mathrm{Encaps}(pk)$. In the game with chosen ciphertexts, $\mathcal{C}$ draws $(pk, sk) \leftarrow \mathrm{Gen}(1^\lambda)$, $(c^*, k_0) \leftarrow \mathrm{Encaps}(pk)$, a uniform $k_1 \in \{0,1\}^{\ell(\lambda)}$ and a bit $\beta$. Then $\mathcal{A}$ gets $pk$, $c^*$ and $k_\beta$. It may send any $c \ne c^*$ and gets $\mathrm{Decaps}(sk, c)$. At the end it outputs a bit $\beta'$. The mechanism is CCA-secure if the advantage $\mathrm{Adv}_{KEM}(\mathcal{A}) = |\Pr[\beta' = \beta] - 1/2|$ is negligible for each efficient $\mathcal{A}$. Without the queries, the game defines CPA security.
 :::
 
-So the key must look uniform, even next to its encapsulation and to the answers on all other encapsulations. A public-key scheme for messages of $\ell$ bits gives a mechanism at once: draw $k$ and encrypt it. @sec:rsac-padding builds a mechanism from RSA directly, with $c = x^e \bmod N$ for a random $x$ and a key derived from $x$.
+So the key must look uniform, even next to its encapsulation and to the answers on all other encapsulations. A public-key scheme for messages of $\ell$ bits gives a mechanism at once: draw $k$ and encrypt it.
 
 ## The hybrid scheme
 
