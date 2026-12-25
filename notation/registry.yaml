@@ -5292,6 +5292,9 @@ symbols:
     meaning: the set of the ultrafilters of a Boolean algebra
     concept: ultrafilter
     volume: F2
+    local:
+      - scope: F9/10-measurable-cardinals
+        meaning: 'the ultrapower of the universe by an ultrafilter U, as \operatorname{Ult}(\mathbf{V}, U)'
   # D2 Combinatorics, Chapter 4
   - latex: '[.]_{q}'
     meaning: the q-integer 1 + q + ... + q^(n-1)
@@ -15881,10 +15884,6 @@ symbols:
     volume: F9
   - latex: '[A]^{<\omega}'
     meaning: 'the set of the finite subsets of A'
-    volume: F9
-  - latex: '\operatorname{Ult}(\mathbf{V}, U)'
-    meaning: 'the ultrapower of the universe by the ultrafilter U'
-    concept: ultrapower-of-universe
     volume: F9
   - latex: '\operatorname{crit}(.)'
     meaning: 'the critical point of an elementary embedding j, the least ordinal that j moves'
