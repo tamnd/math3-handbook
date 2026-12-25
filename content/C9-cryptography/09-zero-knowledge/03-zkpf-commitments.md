@@ -27,7 +27,7 @@ Let $\mathrm{Gen}$ be a group generator as in @sec:dlgc-assumptions: on input $1
 $$ \mathrm{Com}_{pk}(m; r) = g^m h^r , \qquad m, r \in \mathbb{Z}/q\mathbb{Z} . $$ {#eq:zkpf-pedersen}
 
 ::: theorem thm:zkpf-pedersen (Pedersen's commitment hides perfectly and binds under the discrete logarithm assumption)
-Pedersen's commitment is perfectly hiding. From an adversary $\mathcal{A}$ that wins the binding game with probability $\varepsilon$ in time $t$ we get an algorithm for the discrete logarithm problem in the groups of $\mathrm{Gen}$ that succeeds with probability at least $\varepsilon$, in time $t$ plus a constant number of operations in $\mathbb{G}$ and in $\mathbb{Z}/q\mathbb{Z}$. So the scheme is computationally binding if discrete logarithms are hard for $\mathrm{Gen}$.
+Pedersen's commitment is perfectly hiding. Let an adversary $\mathcal{A}$ win the binding game with probability $\varepsilon$ in time $t$. Then an algorithm for the discrete logarithm problem in the groups of $\mathrm{Gen}$ succeeds with probability at least $\varepsilon$, in time $t$ plus $O(1)$ operations in $\mathbb{G}$ and in $\mathbb{Z}/q\mathbb{Z}$. So the scheme is computationally binding if discrete logarithms are hard for $\mathrm{Gen}$.
 :::
 
 ::: proof
@@ -48,7 +48,7 @@ Later she sends $(5, 77)$, and Victor computes the same product. For each other 
 
 ## A commitment from a generator
 
-A commitment can also rest on a weaker assumption. Let $G$ be a secure pseudorandom generator, as in Chapter 2, from $n$ bits to $3n$ bits (a [[pseudorandom-generator|pseudorandom generator]]). We use one fact: no efficient distinguisher tells $G(s)$ for a uniform seed $s$ from a uniform string of $3n$ bits with more than negligible advantage. Naor's scheme [@naor1991] commits to one bit. Its $\mathrm{Setup}$ draws a uniform $\rho \in \{0, 1\}^{3n}$, and
+A commitment can also rest on a weaker assumption. A [[pseudorandom-generator|pseudorandom generator]] from $n$ bits to $3n$ bits is an efficient deterministic map $G : \{0, 1\}^n \to \{0, 1\}^{3n}$. It is secure if every efficient distinguisher (@def:secd-distinguisher) has negligible advantage in telling $G(s)$, for a uniform seed $s$, from a uniform string of $3n$ bits. Chapter 2 studies such generators. Here we need only this property. Naor's scheme [@naor1991] commits to one bit. Its $\mathrm{Setup}$ draws a uniform $\rho \in \{0, 1\}^{3n}$, and
 $$ \mathrm{Com}_\rho(0; s) = G(s) , \qquad \mathrm{Com}_\rho(1; s) = G(s) \oplus \rho , \qquad s \in \{0, 1\}^n . $$
 
 ::: proposition prop:zkpf-naor (Naor's commitment)
