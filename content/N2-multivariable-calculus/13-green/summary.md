@@ -15,5 +15,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{curl} \mathbf{F}$ | the curl of a vector field F; in the plane the function Q_x - P_y for F = (P, Q) | @sec:green-rectangle |
-| $\operatorname{div} \mathbf{F}$ | the divergence of a vector field F, the sum of the partial derivatives of its coordinates | @sec:green-flux |
+| $\operatorname{curl} \mathbf{F}$ | the curl of a vector field $\mathbf{F}$; in the plane the function $Q_x - P_y$ for $\mathbf{F} = (P, Q)$ | @sec:green-rectangle |
+| $\operatorname{div} \mathbf{F}$ | the divergence of a vector field $\mathbf{F}$, the sum of the partial derivatives of its coordinates | @sec:green-flux |

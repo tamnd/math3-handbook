@@ -16,9 +16,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\rho = \beta_\rho + i\gamma_\rho$ | a nontrivial zero | @sec:anxf-opening |
-| $A_0(x)$, $\psi_0(x)$ | the sum with half of the term at x | @sec:anxf-perron |
+| $A_0(x)$, $\psi_0(x)$ | the sum with half of the term at $x$ | @sec:anxf-perron |
 | $\langle x \rangle$ | the distance to the nearest other prime power | @sec:anxf-perron |
-| $W(s)$ | the Mellin transform of the weight w | @sec:anxf-perron |
-| $N(T)$, $N(T, \chi)$ | the number of zeros up to the height T; for a character on both sides | @sec:anxf-counting |
+| $W(s)$ | the Mellin transform of the weight $w$ | @sec:anxf-perron |
+| $N(T)$, $N(T, \chi)$ | the number of zeros up to the height $T$; for a character on both sides | @sec:anxf-counting |
 | $S(T)$ | the argument function | @sec:anxf-counting |
 | $M(x)$ | the sum of the Möbius function | @sec:anxf-error |

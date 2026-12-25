@@ -1,0 +1,11 @@
+key: openai2026j
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Schanuel's conjecture
+series: Preprint of December 9, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf
+open: true
+note: Claims a proof of Schanuel's conjecture. A formal proof in Lean is in the same repository. Not refereed.

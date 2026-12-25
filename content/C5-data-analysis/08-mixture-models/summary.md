@@ -15,15 +15,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\pi_j$ | the weight of component j of a mixture | @sec:gmm-mixtures |
+| $\pi_j$ | the weight of component $j$ of a mixture | @sec:gmm-mixtures |
 | $f(x; \mu, \Sigma)$ | the normal density | @sec:gmm-mixtures |
 | $f(x; \theta)$ | the density of a mixture | @sec:gmm-mixtures |
 | $\ell(\theta)$ | the log-likelihood of the observed data | @sec:gmm-mixtures |
-| $\gamma_{ij}$ | the responsibility of component j for point i | @sec:gmm-mixtures |
-| $N_j$ | the soft count of component j | @sec:gmm-mixtures |
+| $\gamma_{ij}$ | the responsibility of component $j$ for point $i$ | @sec:gmm-mixtures |
+| $N_j$ | the soft count of component $j$ | @sec:gmm-mixtures |
 | $\varepsilon$ | the variance floor | @sec:gmm-mixtures |
 | $\ell_c(\theta; z)$ | the complete-data log-likelihood | @sec:gmm-em |
 | $Q(\theta \mid \theta')$ | the expected complete-data log-likelihood | @sec:gmm-em |
 | $F(q, \theta)$ | the evidence lower bound | @sec:gmm-em |
 | $J$ | the derivative of the EM map at its limit | @sec:gmm-convergence |
-| $\tau^2$ | the conditional variance of y given x | @sec:gmm-missing |
+| $\tau^2$ | the conditional variance of $y$ given $x$ | @sec:gmm-missing |

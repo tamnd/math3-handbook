@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D2-combinatorics/05-partition-identities/summary.md
-source_hash: "afdb5d94"
+source_hash: "df583d0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $(a;q)_n$ | ký hiệu q-Pochhammer (a;q)_n, tích của n thừa số 1 - a q^i với 0 <= i < n | @sec:ptid-generating-functions |
+| $(a;q)_n$ | ký hiệu $q$-Pochhammer $(a;q)_n$, tích của $n$ thừa số $1 - a q^i$ với $0 \le i < n$ | @sec:ptid-generating-functions |

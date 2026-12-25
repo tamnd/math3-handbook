@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S10-integers-and-rational-numbers/02-opposites-absolute-value/summary.md
-source_hash: "e073c644"
+source_hash: "3b7db1f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $-a$ | số đối của một số a, tức là số cách 0 cùng một khoảng ở phía bên kia, như -5 với 5 và -(-5) = 5 | @sec:opposites |
-| $\lvert a \rvert$ | giá trị tuyệt đối của một số, tức là khoảng cách của nó tới 0 trên trục số, như \|-5\| = 5 | @sec:absolute-value |
+| $-a$ | số đối của một số $a$, tức là số cách 0 cùng một khoảng ở phía bên kia, như $-5$ với 5 và $-(-5) = 5$ | @sec:opposites |
+| $\lvert a \rvert$ | giá trị tuyệt đối của một số, tức là khoảng cách của nó tới 0 trên trục số, như $\lvert -5 \rvert = 5$ | @sec:absolute-value |

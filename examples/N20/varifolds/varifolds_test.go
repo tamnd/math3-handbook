@@ -172,7 +172,7 @@ func TestSaddleExcess(t *testing.T) {
 		q := SaddleExcess(e, 1, 500) / (math.Pi * e * e)
 		t.Logf("e = %v quotient %.6f", e, q)
 		near(t, "quotient", q, 1, e*e)
-		printed(t, "%.4f", q, map[float64]string{0.01: "1.0000", 0.1: "0.9943"}[e])
+		printed(t, "%.3f", q, map[float64]string{0.01: "1.000", 0.1: "0.994"}[e])
 	}
 	near(t, "scaling", SaddleExcess(0.01, 2, 400)/SaddleExcess(0.01, 1, 400), 4, 1e-2)
 }

@@ -34,7 +34,7 @@ The character $\chi_2$ has the value $1$ at the squares $1$ and $4$, and $-1$ at
 The four Dirichlet characters modulo $5$ at $n = 0, \dots, 9$, built from the generator $2$ of $(\mathbb{Z}/5\mathbb{Z})^\times$, whose powers are all the units. Equal values have equal colors, and the values at the multiples of $5$ are $0$. The pattern repeats after five columns.
 :::
 
-::: proposition prop:fagr-progression (A residue class as a sum of characters)
+::: proposition prop:fagr-progression (A residue class as a linear combination of characters)
 Let $\gcd(a, q) = 1$. For every integer $n$
 $$ \frac{1}{\varphi(q)} \sum_{\chi} \overline{\chi(a)} \, \chi(n) = \begin{cases} 1 & \text{if } n \equiv a \pmod q , \\ 0 & \text{otherwise,} \end{cases} $$ {#eq:fagr-progression}
 where $\chi$ runs through the $\varphi(q)$ Dirichlet characters modulo $q$.

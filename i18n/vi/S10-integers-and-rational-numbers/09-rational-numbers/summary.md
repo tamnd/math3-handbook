@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S10-integers-and-rational-numbers/09-rational-numbers/summary.md
-source_hash: "3b45dd09"
+source_hash: "897eb0cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Q}$ | tập hợp các số hữu tỉ, tức là các số a/b với a và b là số nguyên và b khác 0 | @sec:the-rational-numbers |
+| $\mathbb{Q}$ | tập hợp các số hữu tỉ, tức là các số $a/b$ với $a$ và $b$ là số nguyên và $b$ khác 0 | @sec:the-rational-numbers |

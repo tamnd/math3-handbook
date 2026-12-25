@@ -19,4 +19,4 @@ title: Summary
 | Symbol | Meaning | Section |
 |---|---|---|
 | $\hat{p}$ | the sample proportion, the proportion of a sample with a property | @sec:sdi-parameter |
-| $\operatorname{SE}(T)$ | the standard error of a statistic T, the SD of its sampling distribution | @sec:sdi-proportion |
+| $\operatorname{SE}(T)$ | the standard error of a statistic $T$, the SD of its sampling distribution | @sec:sdi-proportion |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A9-lie-algebras/11-highest-weight-modules/summary.md
-source_hash: "c651ba93"
+source_hash: "6d866e9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $V_\mu$ | không gian trọng của mu trong môđun V | @sec:hwm-highest |
+| $V_\mu$ | không gian trọng của $\mu$ trong môđun $V$ | @sec:hwm-highest |
 | $\mathfrak{n}^+$, $\mathfrak{n}^-$ | tổng các không gian nghiệm của các nghiệm dương, và của các nghiệm âm | @sec:hwm-highest |
-| $\mu \leq \lambda$ | lambda - mu là một tổng của các nghiệm đơn | @sec:hwm-highest |
+| $\mu \leq \lambda$ | $\lambda - \mu$ là một tổng của các nghiệm đơn | @sec:hwm-highest |
 | $\Lambda$ | dàn trọng | @sec:hwm-weights |
-| $\omega_i$ | trọng cơ bản có giá trị 1 trên đối nghiệm của alpha_i và 0 trên đối nghiệm của các nghiệm đơn khác | @sec:hwm-weights |
+| $\omega_i$ | trọng cơ bản có giá trị 1 trên đối nghiệm của $\alpha_i$ và 0 trên đối nghiệm của các nghiệm đơn khác | @sec:hwm-weights |
 | $\Lambda^+$ | tập các trọng trội | @sec:hwm-weights |
-| $M(\lambda)$, $v_\lambda$ | môđun Verma của lambda và phần tử sinh của nó | @sec:hwm-verma |
+| $M(\lambda)$, $v_\lambda$ | môđun Verma của $\lambda$ và phần tử sinh của nó | @sec:hwm-verma |
 | $p(\gamma)$ | hàm phân hoạch Kostant | @sec:hwm-verma |
-| $N(\lambda)$, $L(\lambda)$ | môđun con thực sự lớn nhất của M(lambda), và thương bất khả quy | @sec:hwm-verma |
-| $L(a, b)$ | môđun L(lambda) ứng với trọng a omega_1 + b omega_2 trong hạng hai | @sec:hwm-examples |
+| $N(\lambda)$, $L(\lambda)$ | môđun con thực sự lớn nhất của $M(\lambda)$, và thương bất khả quy | @sec:hwm-verma |
+| $L(a, b)$ | môđun $L(\lambda)$ ứng với trọng $a \omega_1 + b \omega_2$ trong hạng hai | @sec:hwm-examples |
 | $\rho$ | một nửa tổng các nghiệm dương | @sec:hwm-limits |
-| $\mu \preceq \lambda$ | một xích các bước dẫn từ lambda xuống mu | @sec:hwm-limits |
+| $\mu \preceq \lambda$ | một xích các bước dẫn từ $\lambda$ xuống $\mu$ | @sec:hwm-limits |

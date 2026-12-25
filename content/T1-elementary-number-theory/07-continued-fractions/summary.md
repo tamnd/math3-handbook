@@ -13,8 +13,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $[a_0; a_1, \dots, a_n]$ | the continued fraction a_0 + 1/(a_1 + 1/(... + 1/a_n)) | @sec:cfr-finite |
-| $x_k$ | the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k] | @sec:cfr-finite |
-| $p_n/q_n$ | the n-th convergent of a continued fraction, in lowest terms | @sec:cfr-convergents |
-| $x'$ | the conjugate (P - sqrt d)/Q of the quadratic irrational x = (P + sqrt d)/Q | @sec:cfr-periodic |
+| $[a_0; a_1, \dots, a_n]$ | the continued fraction $a_0 + 1/(a_1 + 1/(\dots + 1/a_n))$ | @sec:cfr-finite |
+| $x_k$ | the $k$-th complete quotient of $x$, with $x = [a_0; a_1, \dots, a_{k-1}, x_k]$ | @sec:cfr-finite |
+| $p_n/q_n$ | the $n$-th convergent of a continued fraction, in lowest terms | @sec:cfr-convergents |
+| $x'$ | the conjugate $(P - \sqrt d)/Q$ of the quadratic irrational $x = (P + \sqrt d)/Q$ | @sec:cfr-periodic |
 | $\overline{a_m, \dots, a_{m+k-1}}$ | the period of a periodic continued fraction | @sec:cfr-periodic |

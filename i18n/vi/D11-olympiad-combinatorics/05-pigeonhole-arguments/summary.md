@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/summary.md
-source_hash: "c020cead"
+source_hash: "13692a62"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $R_r(3)$ | số n nhỏ nhất sao cho mọi cách tô màu các cạnh của K_n bằng r màu đều có một tam giác với ba cạnh cùng một màu | @sec:php-schur |
+| $R_r(3)$ | số $n$ nhỏ nhất sao cho mọi cách tô màu các cạnh của $K_n$ bằng $r$ màu đều có một tam giác với ba cạnh cùng một màu | @sec:php-schur |

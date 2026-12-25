@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $E_r^{p,q}$ | the term of page r of a spectral sequence at the place (p, q) | @sec:spsq-pages |
-| $d_r$ | the differential of page r of a spectral sequence, of the bidegree (r, 1 - r) | @sec:spsq-pages |
-| $Z_r^{p,q}$ | the subobject of the first page at (p, q) that lives to page r | @sec:spsq-pages |
-| $B_r^{p,q}$ | the subobject of the first page at (p, q) that is a coboundary before page r | @sec:spsq-pages |
-| $E_\infty^{p,q}$ | the term of the limit page of a spectral sequence at the place (p, q) | @sec:spsq-pages |
-| $F^pH^n$ | the step p of the decreasing filtration on the limit H^n of a spectral sequence | @sec:spsq-convergence |
+| $E_r^{p,q}$ | the term of page $r$ of a spectral sequence at the place $(p, q)$ | @sec:spsq-pages |
+| $d_r$ | the differential of page $r$ of a spectral sequence, of the bidegree $(r, 1 - r)$ | @sec:spsq-pages |
+| $Z_r^{p,q}$ | the subobject of the first page at $(p, q)$ that lives to page $r$ | @sec:spsq-pages |
+| $B_r^{p,q}$ | the subobject of the first page at $(p, q)$ that is a coboundary before page $r$ | @sec:spsq-pages |
+| $E_\infty^{p,q}$ | the term of the limit page of a spectral sequence at the place $(p, q)$ | @sec:spsq-pages |
+| $F^pH^n$ | the step $p$ of the decreasing filtration on the limit $H^n$ of a spectral sequence | @sec:spsq-convergence |
 | $E_2^{p,q} \Rightarrow H^{p+q}$ | the convergence of a spectral sequence to its limit | @sec:spsq-convergence |

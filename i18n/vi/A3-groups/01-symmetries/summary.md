@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A3-groups/01-symmetries/summary.md
-source_hash: "d303375e"
+source_hash: "336581fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ reviewed_by: ""
 | --- | --- | --- |
 | $e$ | phần tử đơn vị của một nhóm | @sec:grp-axioms |
 | $\lvert G \rvert$ | cấp của một nhóm | @sec:grp-axioms |
-| $\mathbb{Z}/n$ | các số nguyên modulo n với phép cộng | @sec:grp-examples |
-| $U(n)$ | các phần tử khả nghịch modulo n với phép nhân, nhóm các phần tử khả nghịch | @sec:grp-examples |
-| $\mathrm{GL}_n(F)$ | các ma trận khả nghịch cỡ n nhân n trên một trường F, nhóm tuyến tính tổng quát | @sec:grp-examples |
-| $\mathrm{SL}_n(F)$ | các ma trận cỡ n nhân n có định thức 1 trên một trường F | @sec:grp-examples |
-| $\mathrm{O}(n)$ | các ma trận thực trực giao cỡ n nhân n, nhóm trực giao | @sec:grp-examples |
+| $\mathbb{Z}/n$ | các số nguyên modulo $n$ với phép cộng | @sec:grp-examples |
+| $U(n)$ | các phần tử khả nghịch modulo $n$ với phép nhân, nhóm các phần tử khả nghịch | @sec:grp-examples |
+| $\mathrm{GL}_n(F)$ | các ma trận khả nghịch cỡ $n$ nhân $n$ trên một trường $F$, nhóm tuyến tính tổng quát | @sec:grp-examples |
+| $\mathrm{SL}_n(F)$ | các ma trận cỡ $n$ nhân $n$ có định thức 1 trên một trường $F$ | @sec:grp-examples |
+| $\mathrm{O}(n)$ | các ma trận thực trực giao cỡ $n$ nhân $n$, nhóm trực giao | @sec:grp-examples |
 | $\mathbb{T}$ | nhóm đường tròn gồm các số phức có môđun 1 | @sec:grp-examples |
 | $V_4$ | nhóm bốn Klein | @sec:grp-examples |
-| $D_n$ | nhóm nhị diện cấp 2n, các phép đối xứng của một đa giác đều n cạnh | @sec:grp-dihedral |
+| $D_n$ | nhóm nhị diện cấp $2n$, các phép đối xứng của một đa giác đều $n$ cạnh | @sec:grp-dihedral |
 | $S_n$ | nhóm đối xứng trên $n$ điểm | @sec:grp-permutations |
 | $(a_1\ a_2\ \dots\ a_k)$ | một chu trình | @sec:grp-permutations |
 | $\operatorname{ord}(g)$ | cấp của một phần tử | @sec:grp-order |

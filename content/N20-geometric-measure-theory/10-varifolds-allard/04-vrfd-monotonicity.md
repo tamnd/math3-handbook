@@ -59,7 +59,7 @@ For $j \to \infty$ the right side tends to at most $e^{\Lambda r} \mu(\overline{
 *Part 3.* The points with density at least $1$ are dense in the support, since every ball around a point of the support has positive weight. By part 2 all points of the support have density at least $1$, and part 1 gives @eq:vrfd-lower-mass. By @thm:hcov-density-comparison $\mathcal{H}^m(M \cap K) \le \mu(K) < \infty$ for compact $K$. Let $V = \mathbf{v}(M', \theta)$ be integral. Up to a null set $M'$ is the set of points with positive density. So it is a subset of $M$ up to a null set, and all points of $M$ have positive density.
 :::
 
-A rectifiable varifold can be dense without filling anything, as in @ex:rcfb-dense. Part 3 excludes this for an integral varifold with bounded mean curvature: it lives on a closed set of locally finite area. Part 1 also shows that a stationary surface with integer multiplicity, through the center of a ball and with no boundary inside, has at least the area of a flat disc.
+A rectifiable varifold can be dense without filling anything, as in @ex:rcfb-dense. Part 3 excludes this for an integral varifold with bounded mean curvature: it lives on a closed set of locally finite area. Part 3 also shows that a stationary surface with integer multiplicity, through the center of a ball and with no boundary inside, has at least the area of a flat disc.
 
 ::: example ex:vrfd-three-halves (Three half-planes)
 Let $V$ consist of three half-planes in $\mathbb{R}^3$ with a common edge and with angles of $120°$. It is stationary by @ex:vrfd-rays. A ball around a point of the edge contains three half-discs, so the density there is $\frac32$. Away from the edge the density is $1$ on the sheets.

@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-fnam-evaluation.py in Vietnamese.
+'(a)~the filter $G_a$': '(a)~bộ lọc $G_a$'
+'(b)~the filter $G_b$': '(b)~bộ lọc $G_b$'
+alt:
+  f9-fnam-evaluation: "Hai bản sao của cây của tên rho, với một giá trị tại mỗi đỉnh. Bên trái, với bộ lọc G_a: cạnh b từ rho đến nu bị cắt. Giá trị của sigma là 1, tên rỗng ở cạnh a có giá trị 0, và rho có giá trị 2. Bên phải, với bộ lọc G_b: hai cạnh ghi a bị cắt. Giá trị của sigma là 0, giá trị của nu là 1, và rho có giá trị 2."

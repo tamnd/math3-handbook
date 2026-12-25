@@ -1,0 +1,9 @@
+title: "Lý thuyết tán xạ và các toán tử sóng"
+budget: 23
+concepts: [wave-operator, cook-method, asymptotic-completeness, scattering-operator, jost-solution, transmission-coefficient, reflection-coefficient, scattering-resonance]
+figures: [n12-scat-opening, n12-scat-wave-operator, n12-scat-cook, n12-scat-coulomb, n12-scat-delta, n12-scat-square-well, n12-scat-reflectionless, n12-scat-resonance, n12-scat-poles]
+sources: [reedsimon1979, yafaev1992, teschl2014, hislopsigal1996, dyatlovzworski2019, moller1945, jost1947, levinson1949b, cook1957, kato1957, rosenblum1957, enss1978, agmon1975, mathlib2026]
+source: content/N12-spectral-theory/12-scattering/chapter.yaml
+source_hash: "7c7c416d"
+translator: agent
+reviewed_by: ""

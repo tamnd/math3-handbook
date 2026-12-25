@@ -1,0 +1,25 @@
+code: D14
+title: Độ phức tạp tính toán
+slug: computational-complexity
+level: graduate
+year: 5
+budget: 450
+prerequisites: [F5, D4, D12]
+lean_lib: D14
+chapters:
+  - 01-time-hierarchy
+  - 02-np-revisited
+  - 03-space
+  - 04-polynomial-hierarchy
+  - 05-randomized-classes
+  - 06-circuits
+  - 07-counting
+  - 08-quantum
+  - 09-barriers
+  - 10-interactive-proofs
+  - 11-pcp-theorem
+  - 12-hardness-of-approximation
+source: content/D14-computational-complexity/volume.yaml
+source_hash: "b91d39f1"
+translator: agent
+reviewed_by: ""

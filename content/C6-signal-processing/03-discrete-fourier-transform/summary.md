@@ -16,9 +16,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $X[k]$ | the entry k of the discrete Fourier transform of a record x, without a factor | @sec:fftp-opening |
-| $\hat r$ | the transform of the rectangular window of length N | @sec:fftp-windows |
-| $\hat w$ | the transform of a window function w | @sec:fftp-windows |
-| $T_N$ | the N x N Toeplitz matrix with the entries t[j - k] | @sec:fftp-toeplitz |
-| $C_N$ | Strang's circulant matrix for T_N | @sec:fftp-toeplitz |
-| $I[k]$ | the ordinate k of the periodogram | @sec:fftp-periodogram |
+| $X[k]$ | the entry $k$ of the discrete Fourier transform of a record $x$, without a factor | @sec:fftp-opening |
+| $\hat r$ | the transform of the rectangular window of length $N$ | @sec:fftp-windows |
+| $\hat w$ | the transform of a window function $w$ | @sec:fftp-windows |
+| $T_N$ | the $N \times N$ Toeplitz matrix with the entries $t[j - k]$ | @sec:fftp-toeplitz |
+| $C_N$ | Strang's circulant matrix for $T_N$ | @sec:fftp-toeplitz |
+| $I[k]$ | the ordinate $k$ of the periodogram | @sec:fftp-periodogram |

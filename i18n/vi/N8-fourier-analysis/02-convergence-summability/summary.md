@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/02-convergence-summability/summary.md
-source_hash: "03b621a3"
+source_hash: "882fc559"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $D_n$ | nhân Dirichlet cấp n, tổng của e^{ikt} trên \|k\| <= n | @sec:fejr-dirichlet |
-| $L_n$ | hằng số Lebesgue L_n cấp n, trung bình của \|D_n\| trên đường tròn | @sec:fejr-dirichlet |
-| $F_n$ | nhân Fejér cấp n, trung bình của D_0, ..., D_n | @sec:fejr-fejer |
-| $\sigma_N f$ | trung bình Fejér thứ N của f, trung bình của các tổng riêng S_0 f, ..., S_N f | @sec:fejr-fejer |
-| $\operatorname{Si}$ | tích phân sin, Si(x) là tích phân của sin(t)/t từ 0 tới x | @sec:fejr-gibbs |
+| $D_n$ | nhân Dirichlet cấp $n$, tổng của $e^{ikt}$ trên $\lvert k \rvert \le n$ | @sec:fejr-dirichlet |
+| $L_n$ | hằng số Lebesgue $L_n$ cấp $n$, trung bình của $\lvert D_n \rvert$ trên đường tròn | @sec:fejr-dirichlet |
+| $F_n$ | nhân Fejér cấp $n$, trung bình của $D_0, \dots, D_n$ | @sec:fejr-fejer |
+| $\sigma_N f$ | trung bình Fejér thứ $N$ của $f$, trung bình của các tổng riêng $S_0 f, \dots, S_N f$ | @sec:fejr-fejer |
+| $\operatorname{Si}$ | tích phân sin, $\operatorname{Si}(x)$ là tích phân của $\sin(t)/t$ từ 0 tới $x$ | @sec:fejr-gibbs |

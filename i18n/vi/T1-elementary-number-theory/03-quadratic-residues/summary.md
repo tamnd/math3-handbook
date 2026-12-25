@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/03-quadratic-residues/summary.md
-source_hash: "38de376b"
+source_hash: "057d795c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,4 +17,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\left(\frac{a}{p}\right)$ | ký hiệu Legendre của a modulo một số nguyên tố lẻ p, bằng 1 với một thặng dư, -1 với một phi thặng dư, 0 khi p chia hết a | @sec:qres-euler |
+| $\left(\frac{a}{p}\right)$ | ký hiệu Legendre của $a$ modulo một số nguyên tố lẻ $p$, bằng 1 với một thặng dư, $-1$ với một phi thặng dư, 0 khi $p$ chia hết $a$ | @sec:qres-euler |

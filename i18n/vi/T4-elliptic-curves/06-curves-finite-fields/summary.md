@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/06-curves-finite-fields/summary.md
-source_hash: "ce45bb98"
+source_hash: "445c39cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $E(\mathbb{F}_q)$ | nhóm các điểm của E có tọa độ trong F_q, cùng với O | @sec:ecff-counting |
-| $a_p$ | vết Frobenius p + 1 - #E(F_p) của một đường cong eliptic trên F_p | @sec:ecff-counting |
-| $\varphi$ | tự đồng cấu Frobenius (x, y) -> (x^q, y^q) của một đường cong eliptic trên F_q | @sec:ecff-frobenius |
-| $\deg(\psi)$ | bậc của một tự đồng cấu psi, với #ker(psi) = deg(psi) khi psi tách được | @sec:ecff-hasse |
-| $\alpha$ | một nghiệm của T^2 - aT + q, đa thức của tự đồng cấu Frobenius của một đường cong trên F_q | @sec:ecff-zeta |
-| $Z(E/\mathbb{F}_q, T)$ | hàm zeta exp(sum N_n T^n / n) của E trên F_q, với N_n = #E(F_{q^n}) | @sec:ecff-zeta |
+| $E(\mathbb{F}_q)$ | nhóm các điểm của $E$ có tọa độ trong $\mathbb{F}_q$, cùng với $O$ | @sec:ecff-counting |
+| $a_p$ | vết Frobenius $p + 1 - \#E(\mathbb{F}_p)$ của một đường cong eliptic trên $\mathbb{F}_p$ | @sec:ecff-counting |
+| $\varphi$ | tự đồng cấu Frobenius $(x, y) \mapsto (x^q, y^q)$ của một đường cong eliptic trên $\mathbb{F}_q$ | @sec:ecff-frobenius |
+| $\deg(\psi)$ | bậc của một tự đồng cấu $\psi$, với $\#\ker(\psi) = \deg(\psi)$ khi $\psi$ tách được | @sec:ecff-hasse |
+| $\alpha$ | một nghiệm của $T^2 - aT + q$, đa thức của tự đồng cấu Frobenius của một đường cong trên $\mathbb{F}_q$ | @sec:ecff-zeta |
+| $Z(E/\mathbb{F}_q, T)$ | hàm zeta $\exp\bigl(\sum_{n \ge 1} N_n T^n/n\bigr)$ của $E$ trên $\mathbb{F}_q$, với $N_n = \#E(\mathbb{F}_{q^n})$ | @sec:ecff-zeta |

@@ -17,9 +17,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $S$ | the closed strip where Re z is between 0 and 1 | @sec:hip-three-lines |
+| $S$ | the closed strip where $\operatorname{Re} z$ is between 0 and 1 | @sec:hip-three-lines |
 | $M_0, M_1$ | the bounds at the two end points | @sec:hip-riesz-thorin |
-| $f^*$ | the decreasing rearrangement of f | @sec:hip-lorentz |
+| $f^*$ | the decreasing rearrangement of $f$ | @sec:hip-lorentz |
 | $L^{p,q}(\mu)$ | the Lorentz space | @sec:hip-lorentz |
-| $T_a$ | the convolution with the power a - n of the length of x | @sec:hip-fractional |
+| $T_a$ | the convolution with the power $a - n$ of the length of $x$ | @sec:hip-fractional |
 | $T_z$ | an analytic family of operators | @sec:hip-stein |

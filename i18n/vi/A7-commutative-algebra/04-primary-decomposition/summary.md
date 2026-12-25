@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/04-primary-decomposition/summary.md
-source_hash: "c6ba6804"
+source_hash: "d5c3514d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $(I : x)$ | thương iđêan, gồm các $a$ với $ax \in I$ | @sec:pdec-primary |
-| $\mathfrak{p}^{(n)}$ | lũy thừa ký hiệu thứ n của một iđêan nguyên tố p | @sec:pdec-primary |
-| $\operatorname{Ass} M$ | tập các iđêan nguyên tố liên kết của một môđun M | @sec:pdec-associated |
+| $\mathfrak{p}^{(n)}$ | lũy thừa ký hiệu thứ $n$ của một iđêan nguyên tố $\mathfrak{p}$ | @sec:pdec-primary |
+| $\operatorname{Ass} M$ | tập các iđêan nguyên tố liên kết của một môđun $M$ | @sec:pdec-associated |

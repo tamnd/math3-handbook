@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G12-lie-groups/12-lattices/summary.md
-source_hash: "e194c22f"
+source_hash: "b9ca83c6"
 translator: agent
 reviewed_by: ""
 ---

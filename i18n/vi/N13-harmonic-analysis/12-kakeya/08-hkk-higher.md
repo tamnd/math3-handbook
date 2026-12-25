@@ -1,7 +1,7 @@
 ---
 title: "Nhiều chiều hơn"
 source: content/N13-harmonic-analysis/12-kakeya/08-hkk-higher.md
-source_hash: "15010998"
+source_hash: "f24a610c"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Ta phát biểu các kết quả hiện nay mà không chứng minh.
 ::: remark rem:hkk-known (Các cận dưới cho số chiều) {lean="none: results without proof here"}
 1. Với $n = 3$ cận của Wolff là $\frac52$. Trong một bản thảo năm 2025, Wang và Zahl chứng minh rằng mỗi tập như vậy trong $\mathbb{R}^3$ có số chiều Hausdorff $3$ [@wangzahl2025]. Guth, Wang và Zahl có một chứng minh ngắn hơn [@guthwangzahl2026]. Vậy giả thuyết đã được chứng minh với $n = 3$.
 2. Với $n = 4$ Katz và Zahl chứng minh cận $3.059$ [@katzzahl2021]. Một bản thảo năm 2026 của Choudhuri cho $3.073$ [@choudhuri2026].
-3. Vào tháng 12 năm 2026 giả thuyết còn mở với mỗi $n \ge 4$. Cận $\lVert K_\delta f \rVert_n \le C_\varepsilon \delta^{-\varepsilon} \lVert f \rVert_n$ cho hàm cực đại mạnh hơn giả thuyết này. Với $n = 2$ nó suy ra từ @thm:hkk-cordoba. Với $n = 3$ nó là một bài toán mở trong bài tổng quan [@zahl2025] tháng 12 năm 2025, và theo như ta biết, từ đó đến nay chưa có chứng minh nào.
+3. Với $n \ge 4$, tính đến tháng 12 năm 2026 chưa có chứng minh nào của giả thuyết đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 24 tháng 9 năm 2026, tuyên bố một chứng minh cho $n = 4$ [@openai2026af]. Cận $\lVert K_\delta f \rVert_n \le C_\varepsilon \delta^{-\varepsilon} \lVert f \rVert_n$ cho hàm cực đại mạnh hơn giả thuyết này. Với $n = 2$ nó suy ra từ @thm:hkk-cordoba. Với $n = 3$ nó là một bài toán mở trong bài tổng quan [@zahl2025] tháng 12 năm 2025. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một chứng minh cho $n = 3$ [@openai2026ae]. Một bản thảo của OpenAI, đề ngày 25 tháng 10 năm 2026, tuyên bố một chứng minh của cả giả thuyết lẫn cận này với mọi $n \ge 2$ [@openai2026aj]. Vào lúc viết sách, ba bản thảo này của OpenAI chưa được bình duyệt, và chương này không dùng đến chúng.
 :::
 
 Trên một trường hữu hạn, Dvir đã giải bài toán tương tự trong mọi số chiều bằng một trang đại số (@exr:hkk-finite-fields).

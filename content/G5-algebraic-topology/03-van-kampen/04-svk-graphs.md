@@ -2,7 +2,7 @@
 title: Graphs and bouquets
 ---
 
-C1 proved that a connected finite graph has the homotopy type of a wedge of circles (@prop:htpy-graph-wedge). With @prop:svk-wedge we now know the group of that wedge. This section sets up graphs with any number of edges, and computes the group of a graph directly from a maximal tree, with a free basis that we can read off the picture.
+Chapter 1 proved that a connected finite graph has the homotopy type of a wedge of circles (@prop:htpy-graph-wedge). With @prop:svk-wedge we now know the group of that wedge. This section sets up graphs with any number of edges, and computes the group of a graph directly from a maximal tree, with a free basis that we can read off the picture.
 
 ## Graphs and trees
 
@@ -10,9 +10,9 @@ C1 proved that a connected finite graph has the homotopy type of a wedge of circ
 A **topological graph** $X$ is given by a set $X^0$ of vertices, a set $E$ of edges, and for each edge $e$ a start and an end in $X^0$, which may be equal. As a space, $X$ is a quotient of the disjoint union of $X^0$ and of one copy $I_e$ of $I$ for each edge. In it, $0 \in I_e$ is glued to the start of $e$ and $1 \in I_e$ to its end. The image of $I_e$ is the closed edge $e$.
 :::
 
-By the definition of the quotient topology, a set $W \subseteq X$ is open exactly when its preimage in each $I_e$ is open, and $W \cap X^0$ is open in the discrete space $X^0$, which is no condition. The same holds for closed sets. A *subgraph* is a union of vertices and closed edges that contains the ends of its edges. By the test above, each subgraph is closed. A finite graph is the finite graph of C1. A graph is connected exactly when it is path-connected. The reason is that each point lies on a path to a vertex, and the vertices that a path can reach from one vertex span an open and closed subgraph.
+By the definition of the quotient topology, a set $W \subseteq X$ is open exactly when its preimage in each $I_e$ is open, and $W \cap X^0$ is open in the discrete space $X^0$, which is no condition. The same holds for closed sets. A *subgraph* is a union of vertices and closed edges that contains the ends of its edges. By the test above, each subgraph is closed. A finite graph is the finite graph of Chapter 1. A graph is connected exactly when it is path-connected. The reason is that each point lies on a path to a vertex, and the vertices that a path can reach from one vertex span an open and closed subgraph.
 
-A *tree* is a connected graph in which no closed walk of positive length runs through distinct edges, as in C1. A finite tree is contractible (@lem:htpy-tree). A tree with infinitely many edges is contractible too. The induction of @lem:htpy-tree no longer ends, and @exr:svk-tree-contractible gives another proof, for all trees [@hatcher2002, Section 1.A].
+A *tree* is a connected graph in which no closed walk of positive length runs through distinct edges, as in Chapter 1. A finite tree is contractible (@lem:htpy-tree). A tree with infinitely many edges is contractible too. The induction of @lem:htpy-tree no longer ends, and @exr:svk-tree-contractible gives another proof, for all trees [@hatcher2002, Section 1.A].
 
 ::: definition def:svk-maximal-tree (Maximal tree)
 A **maximal tree** of a graph $X$ is a subgraph that is a tree and contains every vertex of $X$.
@@ -28,7 +28,7 @@ Each connected graph $X$ has a maximal tree.
 Order the subgraphs of $X$ that are trees by inclusion. A single vertex is one of them. The union of a chain of trees is a tree. It is connected, since any two of its points lie in one tree of the chain. It has no cycle, since a closed walk through distinct edges uses finitely many edges, which all lie in one tree of the chain. By Zorn's lemma (@thm:cho-zorn) there is a tree $T$ that is maximal under inclusion. Suppose that a vertex of $X$ is not in $T$. Since $X$ is connected, some edge $e$ has one end in $T$ and the other end $v$ outside $T$. Otherwise the vertices of $T$ with the edges between them, and the other vertices with the edges between them, would be two disjoint nonempty subgraphs, both closed, with union $X$. Then $T \cup e$ is a tree larger than $T$, which is not possible.
 :::
 
-For a finite graph, C1 builds a maximal tree by adding one edge at a time, with no need for Zorn's lemma. A finite tree with $V$ vertices has $V - 1$ edges. @fig:svk-maximal-tree shows a maximal tree in a graph with $5$ vertices.
+For a finite graph, Chapter 1 builds a maximal tree by adding one edge at a time, with no need for Zorn's lemma. A finite tree with $V$ vertices has $V - 1$ edges. @fig:svk-maximal-tree shows a maximal tree in a graph with $5$ vertices.
 
 ::: figure fig:svk-maximal-tree {fig=g5-svk-maximal-tree width=0.75}
 A graph with $5$ vertices and $7$ edges. The four thick edges form a maximal tree $T$. The three thin edges $e_1$, $e_2$ and $e_3$ lie outside $T$. Each gives the loop $\gamma_{e_i}$ that runs in $T$ from $x_0$ to the start of $e_i$, along $e_i$, and back in $T$. The group of the graph is free on these three loops.

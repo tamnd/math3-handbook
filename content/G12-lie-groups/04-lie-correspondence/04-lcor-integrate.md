@@ -40,7 +40,7 @@ Let $\varphi$ integrate to $F$, and $\varphi^{-1}$ to $F' \colon H \to G$. Then 
 
 ## Groups that are not simply connected
 
-Let $G$ be connected, with the universal covering group $p \colon \widetilde G \to G$. We identify the algebra of $\widetilde G$ with $\mathfrak{g}$ by $dp$. Then each $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ integrates to a homomorphism $\widetilde F \colon \widetilde G \to H$, and the question is if $\widetilde F$ comes from $G$.
+Let $G$ be connected, with the universal covering group $p \colon \widetilde G \to G$. We identify the algebra of $\widetilde G$ with $\mathfrak{g}$ by $dp$. Then each $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ integrates to a homomorphism $\widetilde F \colon \widetilde G \to H$, and the question is whether $\widetilde F$ comes from $G$.
 
 ::: corollary cor:lcor-descend (When a homomorphism descends) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 Let $G$ be a connected Lie group, $H$ a Lie group and $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ a homomorphism of Lie algebras. Let $\widetilde F \colon \widetilde G \to H$ be its integral. There is a homomorphism $F \colon G \to H$ with $dF_e = \varphi$ exactly if $\widetilde F(z) = e$ for each $z$ in a set of generators of $\ker p \cong \pi_1(G, e)$. Then $F$ is unique, and $F \circ p = \widetilde F$.

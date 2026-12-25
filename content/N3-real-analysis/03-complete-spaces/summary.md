@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\widehat{X}$ | the completion of a metric space X, a complete space in which X lies densely | @sec:cmpl-completion |
-| $[x_n]$ | the class of a Cauchy sequence x_n, the sequences at distance tending to 0 from it | @sec:cmpl-completion |
-| $\mathbb{Q}_p$ | the field of the p-adic numbers, the completion of Q for the p-adic distance | @sec:cmpl-reals-padics |
-| $\mathbb{Z}_p$ | the ring of the p-adic integers, the closed unit ball of Q_p | @sec:cmpl-reals-padics |
+| $\widehat{X}$ | the completion of a metric space $X$, a complete space in which $X$ lies densely | @sec:cmpl-completion |
+| $[x_n]$ | the class of a Cauchy sequence $(x_n)$, the sequences at distance tending to 0 from it | @sec:cmpl-completion |
+| $\mathbb{Q}_p$ | the field of the $p$-adic numbers, the completion of $\mathbb{Q}$ for the $p$-adic distance | @sec:cmpl-reals-padics |
+| $\mathbb{Z}_p$ | the ring of the $p$-adic integers, the closed unit ball of $\mathbb{Q}_p$ | @sec:cmpl-reals-padics |

@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $p_{Y \mid X}(y \mid x)$ | the conditional probability mass function of Y given X = x | @sec:ce-discrete |
-| $f_{Y \mid X}(y \mid x)$ | the conditional density of Y given X = x | @sec:ce-densities |
-| $\mathbb{E}[Y \mid X]$ | the conditional expectation of Y given X | @sec:ce-tower |
-| $\operatorname{Var}(Y \mid X)$ | the conditional variance of Y given X | @sec:ce-variance |
+| $p_{Y \mid X}(y \mid x)$ | the conditional probability mass function of $Y$ given $X = x$ | @sec:ce-discrete |
+| $f_{Y \mid X}(y \mid x)$ | the conditional density of $Y$ given $X = x$ | @sec:ce-densities |
+| $\mathbb{E}[Y \mid X]$ | the conditional expectation of $Y$ given $X$ | @sec:ce-tower |
+| $\operatorname{Var}(Y \mid X)$ | the conditional variance of $Y$ given $X$ | @sec:ce-variance |

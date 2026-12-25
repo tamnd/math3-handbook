@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S22-statistics/09-confidence-intervals/summary.md
-source_hash: "49b44c48"
+source_hash: "b5a4918a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 |---|---|---|
-| $z^{*}$ | giá trị tới hạn ứng với mức C, với diện tích C dưới đường cong chuẩn tắc giữa số đối của nó và chính nó | @sec:cfi-meaning |
-| $t^{*}$ | giá trị tới hạn của phân phối t ứng với mức C | @sec:cfi-mean |
+| $z^{*}$ | giá trị tới hạn ứng với mức $C$, với diện tích $C$ dưới đường cong chuẩn tắc giữa số đối của nó và chính nó | @sec:cfi-meaning |
+| $t^{*}$ | giá trị tới hạn của phân phối $t$ ứng với mức $C$ | @sec:cfi-mean |

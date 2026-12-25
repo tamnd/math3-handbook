@@ -69,7 +69,7 @@ Number the coordinates along the cycle. As in @ex:mtor-shift, the vectors with t
 :::
 
 ::: solution exr:mtor-diag-i
-$A = d(\frac\pi2)$ and $A^{-1} = d(-\frac\pi2)$. By @eq:mtor-j $g = J$ works. The other solutions are the elements of $JT$, because $T$ is the centralizer of $A$ in $SU(2)$.
+$A = d(\frac\pi2)$ and $A^{-1} = d(-\frac\pi2)$. By @eq:mtor-j $g = J$ works. All solutions are the elements of $JT$, because $T$ is the centralizer of $A$ in $SU(2)$.
 :::
 
 ::: solution exr:mtor-product-rank

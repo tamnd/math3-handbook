@@ -16,4 +16,4 @@ title: Summary
 | $f(a) \downarrow$ | is defined, said of the value of a partial function | @sec:rgm-computable |
 | $f(a) \uparrow$ | is undefined, said of the value of a partial function | @sec:rgm-computable |
 | $x \simeq y$ | Kleene equality, both sides undefined or both defined and equal | @sec:rgm-computable |
-| $\varphi_e$ | the partial function computed by the program with the number e | @sec:rgm-counting |
+| $\varphi_e$ | the partial function computed by the program with the number $e$ | @sec:rgm-counting |

@@ -14101,6 +14101,226 @@
   home: N20/08-currents/08-curr-flat-norm
   prerequisites: [geometric-current, current-mass, integral-current]
   mathlib: none
+- id: wave-operator
+  term:
+    en: wave operator
+    vi: toán tử sóng
+  forms:
+    en: [wave operators, Møller operator, Møller operators]
+    vi: [các toán tử sóng, toán tử Møller]
+  home: N12/12-scattering/02-scat-wave-operators
+  prerequisites: [schrodinger-operator, strongly-continuous-unitary-group, isometry, free-schrodinger-equation]
+  mathlib: none
+- id: cook-method
+  term:
+    en: Cook's method
+    vi: phương pháp Cook
+  forms:
+    en: [Cook method]
+    vi: []
+  home: N12/12-scattering/03-scat-cook
+  prerequisites: [wave-operator, stone-theorem, free-schrodinger-equation]
+  mathlib: none
+- id: asymptotic-completeness
+  term:
+    en: asymptotic completeness
+    vi: tính đầy đủ tiệm cận
+  forms:
+    en: [asymptotically complete]
+    vi: [đầy đủ tiệm cận]
+  home: N12/12-scattering/04-scat-completeness
+  prerequisites: [wave-operator, absolutely-continuous-spectrum, rage-theorem]
+  mathlib: none
+- id: scattering-operator
+  term:
+    en: scattering operator
+    vi: toán tử tán xạ
+  forms:
+    en: [scattering operators, scattering matrix, scattering matrices]
+    vi: [ma trận tán xạ]
+  home: N12/12-scattering/05-scat-scattering-operator
+  prerequisites: [wave-operator, unitary-operator, unbounded-spectral-theorem]
+  mathlib: none
+- id: jost-solution
+  term:
+    en: Jost solution
+    vi: nghiệm Jost
+  forms:
+    en: [Jost solutions]
+    vi: [các nghiệm Jost]
+  home: N12/12-scattering/06-scat-one-dimension
+  prerequisites: [schrodinger-operator, wronskian]
+  mathlib: none
+- id: transmission-coefficient
+  term:
+    en: transmission coefficient
+    vi: hệ số truyền qua
+  forms:
+    en: [transmission coefficients]
+    vi: []
+  home: N12/12-scattering/06-scat-one-dimension
+  prerequisites: [jost-solution]
+  mathlib: none
+- id: reflection-coefficient
+  term:
+    en: reflection coefficient
+    vi: hệ số phản xạ
+  forms:
+    en: [reflection coefficients]
+    vi: []
+  home: N12/12-scattering/06-scat-one-dimension
+  prerequisites: [jost-solution, transmission-coefficient]
+  mathlib: none
+- id: scattering-resonance
+  term:
+    en: scattering resonance
+    vi: cộng hưởng tán xạ
+  forms:
+    en: [scattering resonances]
+    vi: [các cộng hưởng tán xạ]
+  home: N12/12-scattering/07-scat-resonances
+  prerequisites: [transmission-coefficient, pole, meromorphic-function]
+  mathlib: none
+- id: sharp-isoperimetric-inequality
+  term:
+    en: sharp isoperimetric inequality
+    vi: bất đẳng thức đẳng chu với hằng số tốt nhất
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [finite-perimeter-set, isoperimetric-inequality, steiner-symmetrization]
+  mathlib: none
+- id: knothe-map
+  term:
+    en: Knothe map
+    vi: ánh xạ Knothe
+  forms:
+    en: [Knothe maps]
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: brunn-minkowski-inequality
+  term:
+    en: Brunn-Minkowski inequality
+    vi: bất đẳng thức Brunn-Minkowski
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [lebesgue-measure, am-gm-inequality]
+  mathlib: none
+- id: prekopa-leindler-inequality
+  term:
+    en: Prékopa-Leindler inequality
+    vi: bất đẳng thức Prékopa-Leindler
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [brunn-minkowski-inequality]
+  mathlib: none
+- id: radial-rearrangement
+  term:
+    en: symmetric decreasing rearrangement
+    vi: bản sắp xếp lại giảm đối xứng
+  forms:
+    en: [symmetric decreasing rearrangements]
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [distribution-function-measurable, decreasing-rearrangement]
+  mathlib: none
+- id: polya-szego-inequality
+  term:
+    en: Pólya-Szegő inequality
+    vi: bất đẳng thức Pólya-Szegő
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [radial-rearrangement, sharp-isoperimetric-inequality]
+  mathlib: none
+- id: wulff-shape
+  term:
+    en: Wulff shape
+    vi: hình Wulff
+  forms:
+    en: [Wulff shapes]
+    vi: []
+  home: N20/07-sharp-isoperimetry/08-isop-neighbors
+  prerequisites: [convex-function, finite-perimeter-set]
+  mathlib: none
+- id: deformation-theorem
+  term:
+    en: deformation theorem
+    vi: định lý biến dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/02-fefl-deformation
+  prerequisites: [normal-current, integral-current, flat-norm]
+  mathlib: none
+- id: closure-theorem-currents
+  term:
+    en: closure theorem
+    vi: định lý đóng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [integral-current, slice-of-current, bv-function-domain]
+  mathlib: none
+- id: federer-fleming-compactness
+  term:
+    en: Federer-Fleming compactness theorem
+    vi: định lý compact Federer-Fleming
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [closure-theorem-currents, deformation-theorem, flat-norm]
+  mathlib: none
+- id: mass-minimizing-current
+  term:
+    en: mass-minimizing current
+    vi: dòng cực tiểu hóa khối lượng
+  forms:
+    en: [mass-minimizing currents]
+    vi: []
+  home: N20/09-federer-fleming/07-fefl-plateau
+  prerequisites: [integral-current, current-mass]
+  mathlib: none
+- id: calibration
+  term:
+    en: calibration
+    vi: dạng định cỡ
+  forms:
+    en: [calibrations]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, closed-form, mass-minimizing-current]
+  mathlib: none
+- id: calibrated-current
+  term:
+    en: calibrated current
+    vi: dòng được định cỡ
+  forms:
+    en: [calibrated currents]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [calibration, current-mass]
+  mathlib: none
+- id: wirtinger-comass-inequality
+  term:
+    en: Wirtinger's inequality for forms
+    vi: bất đẳng thức Wirtinger cho dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, exterior-power, calibration]
+  mathlib: none
 - id: varifold
   term:
     en: varifold
@@ -14180,6 +14400,76 @@
     vi: []
   home: N20/10-varifolds-allard/07-vrfd-allard
   prerequisites: [area-monotonicity-formula, tilt-excess, harmonic-function]
+  mathlib: none
+- id: perimeter-minimizer
+  term:
+    en: perimeter minimizer
+    vi: tập cực tiểu hóa chu vi
+  forms:
+    en: [perimeter minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/02-mnsr-minimizers
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: minimizer-singular-set
+  term:
+    en: singular set of a minimizer
+    vi: tập kỳ dị của một tập cực tiểu hóa
+  forms:
+    en: [singular sets of minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/04-mnsr-epsilon
+  prerequisites: [perimeter-minimizer, reduced-boundary]
+  mathlib: none
+- id: epsilon-regularity-theorem
+  term:
+    en: epsilon-regularity theorem
+    vi: định lý chính quy epsilon
+  forms:
+    en: [epsilon-regularity theorems]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/04-mnsr-epsilon
+  prerequisites: [perimeter-minimizer, allard-regularity-theorem]
+  mathlib: none
+- id: minimizing-cone
+  term:
+    en: minimizing cone
+    vi: nón cực tiểu hóa
+  forms:
+    en: [minimizing cones]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/05-mnsr-cones
+  prerequisites: [perimeter-minimizer]
+  mathlib: none
+- id: blow-up-cone
+  term:
+    en: blow-up cone
+    vi: nón phóng to
+  forms:
+    en: [blow-up cones]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/05-mnsr-cones
+  prerequisites: [minimizing-cone, area-monotonicity-formula]
+  mathlib: none
+- id: dimension-reduction
+  term:
+    en: Federer's dimension reduction
+    vi: phép giảm số chiều Federer
+  forms:
+    en: []
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/06-mnsr-dimension-reduction
+  prerequisites: [blow-up-cone, minimizer-singular-set, hausdorff-dimension]
+  mathlib: none
+- id: almost-minimizer
+  term:
+    en: almost minimizer
+    vi: tập gần cực tiểu hóa
+  forms:
+    en: [almost minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/08-mnsr-almost
+  prerequisites: [perimeter-minimizer]
   mathlib: none
 - id: area-second-variation
   term:

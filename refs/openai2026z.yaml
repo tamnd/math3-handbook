@@ -1,0 +1,11 @@
+key: openai2026z
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The hypercube Ramsey number has linear order
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf
+open: true
+note: Claims that the Ramsey number of the cube of dimension n is at most C 2^n with a fixed constant C. Not refereed.

@@ -1,0 +1,12 @@
+key: kervaire1958
+type: article
+authors: [Michel A. Kervaire]
+title: Non-parallelizability of the n-sphere for n > 7
+journal: Proceedings of the National Academy of Sciences
+volume: 44
+number: 3
+year: 1958
+pages: 280-283
+doi: 10.1073/pnas.44.3.280
+open: true
+note: Proves that no sphere of dimension larger than 7 is parallelizable.

@@ -1,0 +1,11 @@
+key: openai2026ae
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The Kakeya maximal conjecture in three dimensions
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026/paper.pdf
+open: true
+note: Claims the bound of the Kakeya maximal conjecture in dimension 3. Not refereed.

@@ -17,9 +17,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\lVert x \rVert$ | a norm on a vector space over a valued field | @sec:lext-norms |
-| $e(L/K)$ | the ramification index, the index of the value group of K in that of L | @sec:lext-ef |
+| $e(L/K)$ | the ramification index, the index of the value group of $K$ in that of $L$ | @sec:lext-ef |
 | $f(L/K)$ | the residue degree, the degree of the residue fields | @sec:lext-ef |
-| $L_w$ | the completion of L at the place w | @sec:lext-several |
-| $w \mid v$ | the place w of L extends the place v of K | @sec:lext-several |
-| $D_w$ | the decomposition group of w, the stabilizer of w in the Galois group | @sec:lext-galois |
-| $\mathbb{C}_p$ | the p-adic complex numbers, the completion of an algebraic closure of Q_p | @sec:lext-complex |
+| $L_w$ | the completion of $L$ at the place $w$ | @sec:lext-several |
+| $w \mid v$ | the place $w$ of $L$ extends the place $v$ of $K$ | @sec:lext-several |
+| $D_w$ | the decomposition group of $w$, the stabilizer of $w$ in the Galois group | @sec:lext-galois |
+| $\mathbb{C}_p$ | the $p$-adic complex numbers, the completion of an algebraic closure of $\mathbb{Q}_p$ | @sec:lext-complex |

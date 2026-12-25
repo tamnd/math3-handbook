@@ -16,15 +16,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $I_G$ | the augmentation ideal of the group ring of G | @sec:grco-definition |
-| $A^G$ | the invariants of a G-module A, the elements that G fixes | @sec:grco-definition |
-| $A_G$ | the coinvariants of a G-module A, its largest quotient on which G fixes every element | @sec:grco-definition |
+| $I_G$ | the augmentation ideal of the group ring of $G$ | @sec:grco-definition |
+| $A^G$ | the invariants of a $G$-module $A$, the elements that $G$ fixes | @sec:grco-definition |
+| $A_G$ | the coinvariants of a $G$-module $A$, its largest quotient on which $G$ fixes every element | @sec:grco-definition |
 | $H^n(G, A)$ | the cohomology of a group with values in a module | @sec:grco-definition |
 | $H_n(G, A)$ | the homology of a group with values in a module | @sec:grco-definition |
-| $C^n(G, A)$ | the group of the cochains of degree n, the functions from G^n to A | @sec:grco-definition |
+| $C^n(G, A)$ | the group of the cochains of degree $n$, the functions from $G^n$ to $A$ | @sec:grco-definition |
 | $N$ | the norm element of a finite group, the sum of its elements | @sec:grco-cyclic |
 | $\operatorname{res}$ | the restriction of a class of a group to a subgroup | @sec:grco-subgroups |
-| $\operatorname{Coind}_H^G B$ | the module that is coinduced from a module B over a subgroup H of G | @sec:grco-subgroups |
+| $\operatorname{Coind}_H^G B$ | the module that is coinduced from a module $B$ over a subgroup $H$ of $G$ | @sec:grco-subgroups |
 | $\operatorname{cor}$ | the corestriction from a subgroup of finite index to the group | @sec:grco-subgroups |
 | $x \cup y$ | the cup product of two cochains or classes | @sec:grco-cup |
-| $\operatorname{Br}(L/k)$ | the group of the Brauer classes of k that L splits | @sec:grco-brauer |
+| $\operatorname{Br}(L/k)$ | the group of the Brauer classes of $k$ that $L$ splits | @sec:grco-brauer |

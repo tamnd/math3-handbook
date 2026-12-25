@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathbb{E}[X]$ | the expectation of the random variable X | @sec:exp-discrete |
-| $\operatorname{Var}(X)$ | the variance of the random variable X | @sec:exp-variance |
+| $\mathbb{E}[X]$ | the expectation of the random variable $X$ | @sec:exp-discrete |
+| $\operatorname{Var}(X)$ | the variance of the random variable $X$ | @sec:exp-variance |
 | $\sigma$ | the standard deviation of a random variable, the square root of its variance | @sec:exp-variance |

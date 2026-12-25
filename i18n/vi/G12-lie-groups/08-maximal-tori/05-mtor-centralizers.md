@@ -1,7 +1,7 @@
 ---
 title: "Các tâm hóa tử và các lớp liên hợp"
 source: content/G12-lie-groups/08-maximal-tori/05-mtor-centralizers.md
-source_hash: "f074a688"
+source_hash: "5aea28a7"
 translator: agent
 reviewed_by: ""
 ---

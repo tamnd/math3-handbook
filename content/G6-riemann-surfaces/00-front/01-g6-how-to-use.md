@@ -68,7 +68,7 @@ Compute before you read a theorem. Five surfaces come back in every chapter, and
 
 Each chapter computes its object on these five, from the genus in Chapter 2 to the tiling by heptagons in Chapter 10. The answers are short. On $y^2 = x^5 - 1$ the space $L(n\infty)$ has the basis of the $x^i y^j$ with $j \leq 1$ and $2i + 5j \leq n$, so $l(3\infty) = 2$, and the pole orders 1 and 3 at $\infty$ are missing. Before you read a general theorem, check it on one of the five. Then ask what the general proof must do that the example does not show. The text does the same.
 
-Draw the sheets. Most surfaces of this book cover the sphere a few times, with branch points where the sheets meet. Draw the branch values in the plane, the cuts between them and the sheets over the cuts. Follow a small loop round each branch value, and write down how it permutes the sheets. These permutations give the genus, the periods and the canonical homology basis.
+Draw the sheets. Most surfaces of this book cover the sphere a few times, with ramification points where the sheets meet. Draw the branch values in the plane, the cuts between them and the sheets over the cuts. Follow a small loop round each branch value, and write down how it permutes the sheets. These permutations give the genus, the periods and the canonical homology basis.
 
 Run the program of the chapter after you have done a small case by hand. The program of Chapter 8 finds the relation $y^2 = x^5 - 1$ again from the ten monomials $x^i y^j$ with pole order at most 10 at $\infty$, which lie in a space of dimension 9. The program of Chapter 10 finds that $X_0(N)$ has genus 0 for $N = 1$ to 10, 12, 13, 16, 18 and 25, and genus 1 for $N = 11$.
 

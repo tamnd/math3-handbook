@@ -22,8 +22,8 @@ If you get 13 or more right, start with Chapter 1. If you miss a question, read 
 
 ## Semisimple Lie algebras
 
-9. Let $h, e, f$ be the usual basis of $\mathfrak{sl}(2, \mathbb{C})$, with $[h, e] = 2e$, $[h, f] = -2f$ and $[e, f] = h$. Compute $\kappa(h, h)$ and $\kappa(e, f)$ for the Killing form $\kappa$. Which sign has $\kappa$ on the real multiples of $ih$, and which on those of $e - f$? How does the tensor product of the irreducible modules of dimensions 2 and 3 split?
-10. Let $\mathfrak{h}$ be the algebra of the diagonal matrices $\operatorname{diag}(a_1, a_2, a_3)$ with trace 0. Find the roots of $\mathfrak{sl}(3, \mathbb{C})$ with respect to $\mathfrak{h}$ and their root spaces. Which element of $\mathfrak{h}$ is the coroot of $\alpha = a_1 - a_2$? Which value has the root $a_2 - a_3$ on it?
+9. Let $h, e, f$ be the usual basis of $\mathfrak{sl}(2, \mathbb{C})$, with $[h, e] = 2e$, $[h, f] = -2f$ and $[e, f] = h$. Compute $\kappa(h, h)$ and $\kappa(e, f)$ for the Killing form $\kappa$. Which sign does $\kappa$ have on the real multiples of $ih$, and which on those of $e - f$? How does the tensor product of the irreducible modules of dimensions 2 and 3 split?
+10. Let $\mathfrak{h}$ be the algebra of the diagonal matrices $\operatorname{diag}(a_1, a_2, a_3)$ with trace 0. Find the roots of $\mathfrak{sl}(3, \mathbb{C})$ with respect to $\mathfrak{h}$ and their root spaces. Which element of $\mathfrak{h}$ is the coroot of $\alpha = a_1 - a_2$? Which value does the root $a_2 - a_3$ have on it?
 11. How does the reflection $s_\alpha$ of the root $\alpha = a_1 - a_2$ of Question 10 act on $\operatorname{diag}(a_1, a_2, a_3)$? Which group do the reflections of all the roots generate? Into how many chambers do the roots cut the real plane $a_1 + a_2 + a_3 = 0$, and how many elements of the group take one given chamber to another?
 12. The highest weight $\lambda$ of an irreducible module of $\mathfrak{sl}(3, \mathbb{C})$ has the values $p$ and $q$ on the coroots of $a_1 - a_2$ and $a_2 - a_3$. Find the dimension of the module by Weyl's formula. Compute it for $(p, q) = (1, 0)$, $(1, 1)$ and $(3, 0)$. Which module is the second one?
 

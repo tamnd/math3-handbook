@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A3-groups/03-homomorphisms-quotients/summary.md
-source_hash: "950c6d2e"
+source_hash: "82adce9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\ker \varphi$ | hạt nhân của một đồng cấu | @sec:hom-homomorphisms |
 | $\operatorname{im} \varphi$ | ảnh của một đồng cấu | @sec:hom-homomorphisms |
-| $\operatorname{Aut}(G)$ | các tự đẳng cấu của G | @sec:hom-automorphisms |
-| $c_g$ | phép liên hợp bởi g, ánh xạ x tới g x g nghịch đảo | @sec:hom-automorphisms |
-| $\operatorname{Inn}(G)$ | các tự đẳng cấu trong của G | @sec:hom-automorphisms |
-| $Z(G)$ | tâm của G | @sec:hom-automorphisms |
-| $N \trianglelefteq G$ | N là một nhóm con chuẩn tắc của G | @sec:hom-normal |
-| $G/N$ | nhóm thương của G theo một nhóm con chuẩn tắc N | @sec:hom-quotients |
-| $[a, b]$ | hoán tử a b a nghịch đảo b nghịch đảo | @sec:hom-abelianization |
-| $G'$ | nhóm con hoán tử của G | @sec:hom-abelianization |
+| $\operatorname{Aut}(G)$ | các tự đẳng cấu của $G$ | @sec:hom-automorphisms |
+| $c_g$ | phép liên hợp bởi $g$, ánh xạ $x \mapsto g x g^{-1}$ | @sec:hom-automorphisms |
+| $\operatorname{Inn}(G)$ | các tự đẳng cấu trong của $G$ | @sec:hom-automorphisms |
+| $Z(G)$ | tâm của $G$ | @sec:hom-automorphisms |
+| $N \trianglelefteq G$ | $N$ là một nhóm con chuẩn tắc của $G$ | @sec:hom-normal |
+| $G/N$ | nhóm thương của $G$ theo một nhóm con chuẩn tắc $N$ | @sec:hom-quotients |
+| $[a, b]$ | hoán tử $a b a^{-1} b^{-1}$ | @sec:hom-abelianization |
+| $G'$ | nhóm con hoán tử của $G$ | @sec:hom-abelianization |

@@ -67,7 +67,7 @@ Let $\mathbf{p}, \mathbf{q} \in S^2$. Show that $d_g(\mathbf{p}, \mathbf{q}) = \
 
 1. The great circle arc from $\mathbf{p}$ to $\mathbf{q}$ has this length, so $d_g(\mathbf{p}, \mathbf{q}) \le \arccos(\mathbf{p} \cdot \mathbf{q})$.
 2. Let $f(\mathbf{x}) = \arccos(\mathbf{p} \cdot \mathbf{x})$ on $S^2 \setminus \{\pm\mathbf{p}\}$. Show that $\lvert \operatorname{grad} f \rvert_g = 1$.
-3. For an admissible curve $\gamma$ from $\mathbf{p}$ to $\mathbf{q}$, show that $L_g(\gamma) \ge f(\mathbf{q}) - f(\mathbf{p})$. Take care at the times when $\gamma$ passes through $\pm\mathbf{p}$.
+3. For a piecewise smooth curve $\gamma$ from $\mathbf{p}$ to $\mathbf{q}$, show that $L_g(\gamma) \ge f(\mathbf{q}) - f(\mathbf{p})$. Take care at the times when $\gamma$ passes through $\pm\mathbf{p}$.
 :::
 
 ::: exercise exr:tlie-killing-stereo {level=3}

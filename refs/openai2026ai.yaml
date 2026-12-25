@@ -1,0 +1,11 @@
+key: openai2026ai
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Rokhlin's multiple-mixing problem for one transformation
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026/paper.pdf
+open: true
+note: Claims that each invertible mixing transformation is mixing of all orders. Not refereed.

@@ -13,5 +13,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $C(\mathbb{Q})$ | the set of rational points of the curve C | @sec:dio-conics |
-| $\mathbb{Z}[\sqrt{-2}]$ | the ring of the numbers a + b sqrt(-2) with integers a and b | @sec:dio-cubic |
+| $C(\mathbb{Q})$ | the set of rational points of the curve $C$ | @sec:dio-conics |
+| $\mathbb{Z}[\sqrt{-2}]$ | the ring of the numbers $a + b \sqrt{-2}$ with integers $a$ and $b$ | @sec:dio-cubic |

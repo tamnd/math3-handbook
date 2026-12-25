@@ -1,7 +1,7 @@
 ---
 title: "Những hệ quả đầu tiên"
 source: content/G7-algebraic-varieties/07-bezout-theorem/05-bzt-consequences.md
-source_hash: "b06f3040"
+source_hash: "6c73455f"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ d(d - 1) = \sum_p i_p(F, G) \ge \sum_p m_p(m_p - 1) + n = 2N + n = N + \tfrac
 Do đó $N \le d(d - 1) - \frac{1}{2}(d - 1)(d + 2) = \frac{1}{2}(d - 1)(d - 2)$.
 :::
 
-Chứng minh dùng hai lần việc $F$ bất khả quy: một đường cong có bậc nhỏ hơn không thể chứa một phần của $F$. Nói chung cận này sai. Ba đường thẳng đi qua ba điểm khác nhau có $N = 3$ và $\frac{1}{2}(d - 1)(d - 2) = 1$. @exr:bzt-reducible-bound tìm cận đúng cho những đường cong như vậy. Với các đường cong bất khả quy đẳng thức có xảy ra, chẳng hạn với một điểm bội $d - 1$ (@prop:pcrv-monoid). Trong Chương 9 hiệu của hai vế sẽ là giống của một đường cong có các điểm bội thường.
+Chứng minh dùng hai lần việc $F$ bất khả quy: một đường cong có bậc nhỏ hơn không thể chứa một phần của $F$. Nói chung cận này sai. Ba đường thẳng cắt nhau từng đôi tại ba điểm khác nhau có $N = 3$ và $\frac{1}{2}(d - 1)(d - 2) = 1$. @exr:bzt-reducible-bound tìm cận đúng cho những đường cong như vậy. Với các đường cong bất khả quy đẳng thức có xảy ra, chẳng hạn với một điểm bội $d - 1$ (@prop:pcrv-monoid). Trong Chương 9 hiệu của hai vế sẽ là giống của một đường cong có các điểm bội thường.
 
 ## Đếm các điểm uốn
 

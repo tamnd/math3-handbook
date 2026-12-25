@@ -2,4 +2,4 @@ title: Eigenvalue problems
 budget: 39
 concepts: [neumann-eigenvalue, principal-eigenvalue, nodal-domain, courant-nodal-theorem, hadamard-variation-formula, faber-krahn-inequality, ground-state-solution, pohozaev-identity, allen-cahn-equation, stable-solution]
 figures: [n11-eei-opening, n11-eei-monotone, n11-eei-neumann, n11-eei-principal, n11-eei-complex, n11-eei-nodal, n11-eei-hadamard, n11-eei-pohozaev, n11-eei-profile]
-sources: [courant1920, courant1923, couranthilbert1962, faber1923, krahn1925, perron1907, kreinrutman1948, pohozaev1965, berestycki1994, ghoussoubgui1998, ambrosiocabre2000, savin2009, delpino2011, cabre2020, evans2010, gilbargtrudinger2001, mathlib2026, rayleigh1877, weyl1913b, pleijel1956, allencahn1979, degiorgi1979, ivrii1980]
+sources: [courant1920, courant1923, couranthilbert1962, faber1923, krahn1925, perron1907, kreinrutman1948, pohozaev1965, berestycki1994, ghoussoubgui1998, ambrosiocabre2000, savin2009, delpino2011, cabre2020, evans2010, gilbargtrudinger2001, mathlib2026, rayleigh1877, weyl1913b, pleijel1956, allencahn1979, degiorgi1979, ivrii1980, openai2026ad]

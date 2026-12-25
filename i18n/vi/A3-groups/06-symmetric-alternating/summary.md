@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A3-groups/06-symmetric-alternating/summary.md
-source_hash: "49ef8101"
+source_hash: "e1cf6600"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $A_n$ | nhóm thay phiên gồm các hoán vị chẵn của n điểm | @sec:alt-sign |
+| $A_n$ | nhóm thay phiên gồm các hoán vị chẵn của $n$ điểm | @sec:alt-sign |

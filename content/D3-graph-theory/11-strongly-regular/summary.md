@@ -14,5 +14,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $T(m)$ | the triangular graph T(m), the line graph of the complete graph K_m | @sec:srg-definition |
-| $P(p)$ | the Paley graph P(p) of a prime p with p = 1 (mod 4) | @sec:srg-paley |
+| $T(m)$ | the triangular graph $T(m)$, the line graph of the complete graph $K_m$ | @sec:srg-definition |
+| $P(p)$ | the Paley graph $P(p)$ of a prime $p$ with $p \equiv 1 \pmod 4$ | @sec:srg-paley |

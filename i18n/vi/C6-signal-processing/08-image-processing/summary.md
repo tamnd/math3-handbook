@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/08-image-processing/summary.md
-source_hash: "7b8be30c"
+source_hash: "3130f9cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $G_s$ | hàm Gauss có độ rộng s trong mặt phẳng, với tích phân 1 | @sec:imgp-gaussian |
+| $G_s$ | hàm Gauss có độ rộng $s$ trong mặt phẳng, với tích phân 1 | @sec:imgp-gaussian |
 | $\nabla f[i,j]$ | cặp các sai phân trung tâm tại một điểm ảnh | @sec:imgp-edges |
 | $\hat f$ | biến đổi Fourier trong mặt phẳng, và trong @sec:imgp-deblurring là DFT của một ảnh | @sec:imgp-deblurring |
 | $S_f$ | phổ công suất của một ảnh ngẫu nhiên | @sec:imgp-deblurring |
@@ -27,4 +27,4 @@ reviewed_by: ""
 | $\operatorname{TV}(u)$ | biến phân toàn phần rời rạc của một ảnh | @sec:imgp-total-variation |
 | $c_k$ | các vectơ của biến đổi côsin loại II | @sec:imgp-jpeg |
 | $Rf$ | biến đổi Radon, tức là các tích phân trên mọi đường thẳng | @sec:imgp-radon |
-| $\theta^\perp$ | hướng của các đường thẳng ở góc phi | @sec:imgp-radon |
+| $\theta^\perp$ | hướng của các đường thẳng ở góc $\varphi$ | @sec:imgp-radon |

@@ -52,7 +52,7 @@ $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^
 
 For $K_n$ we have $m = n(n - 1)/2$, and $m \ge 4n$ when $n \ge 9$. The lemma gives $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. A. Hill found drawings of $K_n$ with
 $$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$
-crossings, about $n^4/64$, and R. K. Guy conjectured that they are optimal. The conjecture is proved for $n \le 12$. So the lemma gives the right order $n^4$, and its constant is too small by a factor of about 8. @fig:altr-crossing-random shows the two bounds against $H(n)$.
+crossings, about $n^4/64$, and R. K. Guy conjectured that they are optimal. The conjecture is proved for $n \le 12$. So the lemma gives the right order $n^4$, and its constant is too small by a factor of about 8. A preprint of OpenAI, dated September 23, 2026, claims a proof of the conjecture for every $n$ [@openai2026y]. It is not refereed at the time of writing, and this chapter does not use it. @fig:altr-crossing-random shows the two bounds against $H(n)$.
 
 ::: figure fig:altr-crossing-random {fig=d4-altr-crossing-random width=1}
 Lower bounds for $\operatorname{cr}(K_n)$ as parts of Hill's count $H(n)$, for $9 \le n \le 80$. The solid curve is the crossing lemma, which tends to $1/8$. The dashed curve is the bound $m - 3n + 6$ of @prop:altr-crossing-euler, which tends to 0.

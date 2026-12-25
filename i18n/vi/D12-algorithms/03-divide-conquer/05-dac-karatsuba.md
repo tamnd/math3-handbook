@@ -1,7 +1,7 @@
 ---
 title: "Phép nhân nhanh các số nguyên"
 source: content/D12-algorithms/03-divide-conquer/05-dac-karatsuba.md
-source_hash: "da824d7b"
+source_hash: "65d5486f"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Năm 1963, A. L. Toom tách mỗi số thành ba phần [@knuth1997, Section 4.3
 Năm 1971, A. Schönhage và V. Strassen nhân với $O(n \log n \log \log n)$ phép toán bit [@schonhage1971]. Phương pháp của họ dùng biến đổi Fourier nhanh của @sec:dac-fft. Năm 2021, D. Harvey và J. van der Hoeven đạt tới $O(n \log n)$ phép toán bit [@harvey2021]. @fig:dac-multiplication-history cho thấy các số mũ theo năm.
 
 ::: figure fig:dac-multiplication-history {fig=d12-dac-multiplication-history width=0.8}
-Số mũ của phương pháp tốt nhất đã biết để nhân hai số có $n$ chữ số, theo năm. Nó là 2 với phương pháp ở trường, $\log_2 3$ với Karatsuba (1962) và $\log_3 5$ với Toom (1963). Nó là 1 với các thừa số $\log n \log \log n$ (1971) và $\log n$ (2021). Đường cong nét đứt cho thấy các số mũ $\log_k(2k - 1)$ của cách tách của Toom thành $k$ phần, được vẽ không có năm.
+Số mũ của phương pháp tốt nhất đã biết để nhân hai số có $n$ chữ số, theo năm, tính đến năm 2021. Nó là 2 với phương pháp ở trường, $\log_2 3$ với Karatsuba (1962) và $\log_3 5$ với Toom (1963). Nó là 1 với các thừa số $\log n \log \log n$ (1971) và $\log n$ (2021). Đường cong nét đứt cho thấy các số mũ $\log_k(2k - 1)$ của cách tách của Toom thành $k$ phần, được vẽ không có năm.
 :::
 
 ::: check chk:dac-karatsuba

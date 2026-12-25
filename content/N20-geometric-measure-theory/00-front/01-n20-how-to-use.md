@@ -115,9 +115,9 @@ Part IV, Chapters 8 to 12, is about surfaces of least area. Chapters 8 and 9 bui
 
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n20-chapter-graph checks this section by section. Chapter 5 names results of Chapters 3 and 4 only to compare with them or in an example, and a path can leave these places out.
 
-- The shortest path to the milestone, which is also the path to N33 Free Boundary Problems: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.6 and 4.2 to 4.5. Then come Sections 6.2 to 6.9, 10.2 to 10.4, 10.6, 10.7, 11.2 to 11.7 and 12.2 to 12.5.
+- The shortest path to the milestone, which is also the path to N33 Free Boundary Problems: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.6 and 4.2 to 4.5. Then come Sections 6.2 to 6.9, 10.2 to 10.7, 11.2 to 11.7 and 12.2 to 12.5.
 - The path to N34 Minimal Surfaces and Min-Max Theory and to G44 Minimal Surfaces and Scalar Curvature: the same sections, and Chapters 8 and 9.
-- The isoperimetric inequality, which is also the path to N46 Asymptotic Geometric Analysis: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.6 and 4.2 to 4.5, and Chapters 6 and 7.
+- The isoperimetric inequality, which is also the path to N46 Asymptotic Geometric Analysis: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.7 and 4.2 to 4.5, and Chapters 6 and 7.
 - Dimension and projections, which is also the path to N52 Harmonic Measure and Rectifiability: Chapters 1 to 5.
-- Currents and Plateau's problem: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.6, 4.2 to 4.5 and 6.2 to 6.4, and Chapters 8 and 9.
+- Currents and Plateau's problem: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.6, 4.2 to 4.5 and 6.2 to 6.5, and Chapters 8 and 9.
 - A course of one semester: Sections 1.1 to 1.8, 2.1 to 2.7, 3.1 to 3.7 and 4.1 to 4.5, Chapter 6, and Sections 7.1 to 7.5.

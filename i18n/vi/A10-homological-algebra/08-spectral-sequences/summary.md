@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/08-spectral-sequences/summary.md
-source_hash: "92afcdfc"
+source_hash: "60293f7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $E_r^{p,q}$ | số hạng của trang r của một dãy phổ tại vị trí (p, q) | @sec:spsq-pages |
-| $d_r$ | vi phân của trang r của một dãy phổ, có song bậc (r, 1 - r) | @sec:spsq-pages |
-| $Z_r^{p,q}$ | vật con của trang đầu tiên tại (p, q) sống đến trang r | @sec:spsq-pages |
-| $B_r^{p,q}$ | vật con của trang đầu tiên tại (p, q) là đối bờ trước trang r | @sec:spsq-pages |
-| $E_\infty^{p,q}$ | số hạng của trang giới hạn của một dãy phổ tại vị trí (p, q) | @sec:spsq-pages |
-| $F^pH^n$ | bước p của bộ lọc giảm trên giới hạn H^n của một dãy phổ | @sec:spsq-convergence |
+| $E_r^{p,q}$ | số hạng của trang $r$ của một dãy phổ tại vị trí $(p, q)$ | @sec:spsq-pages |
+| $d_r$ | vi phân của trang $r$ của một dãy phổ, có song bậc $(r, 1 - r)$ | @sec:spsq-pages |
+| $Z_r^{p,q}$ | vật con của trang đầu tiên tại $(p, q)$ sống đến trang $r$ | @sec:spsq-pages |
+| $B_r^{p,q}$ | vật con của trang đầu tiên tại $(p, q)$ là đối bờ trước trang $r$ | @sec:spsq-pages |
+| $E_\infty^{p,q}$ | số hạng của trang giới hạn của một dãy phổ tại vị trí $(p, q)$ | @sec:spsq-pages |
+| $F^pH^n$ | bước $p$ của bộ lọc giảm trên giới hạn $H^n$ của một dãy phổ | @sec:spsq-convergence |
 | $E_2^{p,q} \Rightarrow H^{p+q}$ | sự hội tụ của một dãy phổ đến giới hạn của nó | @sec:spsq-convergence |

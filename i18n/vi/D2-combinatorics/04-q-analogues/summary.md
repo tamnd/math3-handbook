@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D2-combinatorics/04-q-analogues/summary.md
-source_hash: "c57ad213"
+source_hash: "112c8649"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $[n]_q$ | q-số nguyên 1 + q + ... + q^(n-1) | @sec:qan-integers |
-| $[n]_q!$ | q-giai thừa [1]_q [2]_q ... [n]_q | @sec:qan-integers |
+| $[n]_q$ | $q$-số nguyên $1 + q + \dots + q^{n - 1}$ | @sec:qan-integers |
+| $[n]_q!$ | $q$-giai thừa $[1]_q [2]_q \cdots [n]_q$ | @sec:qan-integers |
 | $\binom{n}{k}_q$ | hệ số nhị thức Gauss | @sec:qan-gaussian-binomial |
-| $\binom{n}{k_1, \dots, k_r}_q$ | hệ số q-đa thức | @sec:qan-chains |
+| $\binom{n}{k_1, \dots, k_r}_q$ | hệ số $q$-đa thức | @sec:qan-chains |

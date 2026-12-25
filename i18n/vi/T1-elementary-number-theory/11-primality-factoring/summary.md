@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/11-primality-factoring/summary.md
-source_hash: "7c0b5a03"
+source_hash: "e14aff44"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $F_n$ | số Fermat 2^(2^n) + 1 | @sec:prt-proofs |
-| $M_p$ | số Mersenne 2^p - 1 | @sec:prt-proofs |
+| $F_n$ | số Fermat $2^{2^n} + 1$ | @sec:prt-proofs |
+| $M_p$ | số Mersenne $2^p - 1$ | @sec:prt-proofs |

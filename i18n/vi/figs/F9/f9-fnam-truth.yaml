@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-fnam-truth.py in Vietnamese.
+'$\text{forces } \varphi$': '$\text{cưỡng bức } \varphi$'
+alt:
+  f9-fnam-truth: "Cây nhị phân gồm các dãy số 0 và 1 có độ dài không vượt quá 5, với điều kiện 1 ở trên cùng. Ba cây con được tô bóng. Một đường đậm có màu, ghi G, đi từ trên cùng xuống dưới cùng. Đường này đi vào cây con được tô bóng ở giữa tại đỉnh trên cùng p của cây con đó và ở lại trong cây con đó. Dưới mỗi cây con được tô bóng có dòng chữ: cưỡng bức phi."
