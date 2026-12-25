@@ -2,9 +2,9 @@
 title: How to use this book
 ---
 
-Two particles move on a line, and forces act on them that may change with time. The state of the system is a point $(q_1, p_1, q_2, p_2)$ of $\mathbb{R}^4$, with two positions and two momenta. You do not know the state exactly. You only know that it lies in a ball of radius 1. This ball has the volume $\frac{\pi^2}{2} \approx 4.93$, and its shadow on the plane of $(q_1, p_1)$ is a disc of area $\pi \approx 3.14$.
+Two particles move on a line. Their forces come from a potential energy, which may change with time. The state of the system is a point $(q_1, p_1, q_2, p_2)$ of $\mathbb{R}^4$, with two positions and two momenta. You do not know the state exactly. You only know that it lies in a ball of radius 1. This ball has the volume $\frac{\pi^2}{2} \approx 4.93$, and its shadow on the plane of $(q_1, p_1)$ is a disc of area $\pi \approx 3.14$.
 
-You may choose the forces. Can they bring all these states to a place where the first particle is known better, so that $(q_1, p_1)$ lies in a disc of radius .9? The area of this disc is only about 2.54. The second particle does not matter, and its state may be anywhere. Liouville's theorem says that the motion keeps the volume in $\mathbb{R}^4$. That is no obstacle. Multiply $q_1$ and $p_1$ by .9, and divide $q_2$ and $p_2$ by .9. This map keeps the volume, and it puts the ball where you want it.
+You may choose this energy. Can it bring all these states to a place where the first particle is known better, so that $(q_1, p_1)$ lies in a disc of radius .9? The area of this disc is only about 2.54. The second particle does not matter, and its state may be anywhere. Liouville's theorem says that the motion keeps the volume in $\mathbb{R}^4$. That is no obstacle. Multiply $q_1$ and $p_1$ by .9, and divide $q_2$ and $p_2$ by .9. This map keeps the volume, and it puts the ball where you want it.
 
 In 1985 Mikhail Gromov proved that no motion of mechanics can do this. The states of the ball never fit into the set of all points with $(q_1, p_1)$ in a disc of a smaller radius. It does not help to make the ball long and thin on the way. You can know $q_1$ as well as you like, if you accept a large error in $p_1$. You cannot have a small disc for the pair.
 
@@ -120,7 +120,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Toric manifolds: Sections 1.2 to 1.4, 2.2, 2.4, 2.5, 2.7, 3.2, 3.3, 3.5 and 3.7. Then read Sections 5.2 to 5.5, 5.8, 6.2, 6.4, 6.8 and 7.2 to 7.8.
 - Contact geometry: Sections 1.2 to 1.4, 2.2, 2.4, 2.5, 2.7, 3.2, 3.6 and 8.2 to 8.8.
 - Mechanics: Sections 1.2 to 1.5, 2.2, 2.4, 2.5, 2.7, 3.2, 3.3, 3.5 to 3.8 and 4.2 to 4.4. Then read Sections 5.2 to 5.5, 5.8, 6.2, 6.4, 6.5, 8.2, 8.3 and 8.8.
-- Fixed points: Sections 1.2 to 1.4, 2.2, 2.4, 2.5, 2.7, 3.2 to 3.4 and 4.2 to 4.5. Then read Sections 12.2 to 12.4 and 12.6 to 12.8.
+- Fixed points: Sections 1.2 to 1.4, 2.2, 2.4, 2.5, 2.7, 3.2 to 3.4 and 4.2 to 4.5. Then read Sections 12.2 to 12.8.
 - Capacities: Sections 1.2 to 1.4, 1.7 to 1.9, 2.2, 2.4, 2.5, 2.8, 3.2, 3.3 and 3.6. Then read Sections 8.2, 8.3, 10.2, 10.4 to 10.8 and 11.2 to 11.9.
 - A course of one semester: Sections 1.2 to 1.4, 1.7, 1.8, 2.2 to 2.8, 3.2 to 3.5 and 3.7. Then read Sections 4.2 to 4.4, 5.2 to 5.5, 5.8, 6.2, 6.4 and 6.5. Last come Sections 7.2 to 7.5, 8.2, 8.4, 8.5, 10.2, 10.4 to 10.8 and 11.2.
 - The path to Floer theory: Sections 1.2 to 1.8, 2.2, 2.4, 2.5, 2.8, 3.2 to 3.4 and 3.6. Then read Sections 4.2, 4.3, 4.7, 4.8, 8.2, 8.3, 9.2, 9.4 and 9.6 to 9.8. Last come Sections 10.2, 10.4 to 10.8, 11.2, 11.6, 11.7, 12.2 to 12.5, 12.7 and 12.8.

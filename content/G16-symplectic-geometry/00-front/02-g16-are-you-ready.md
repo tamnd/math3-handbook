@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from A2 Advanced Linear Algebra, G4 Manifolds, G5 Algebraic Topology and C8 Classical Mechanics. It has 16 questions. Do them with a pencil. Most people need about 60 minutes. The answers are at the back of the book, in @sec:g16-answers, and each answer names the section that teaches the skill.
 
-If you get 13 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 and 13 are needed for Chapter 1. Questions 2 to 5, 7, 10, 12 and 15 are needed for Chapter 2, and Question 11 for Chapter 3. Questions 6 and 9 are needed for Chapters 5 and 6, and Question 8 for Chapter 8. Question 14 is needed for Chapter 11, and Question 16 for Chapters 4 and 12.
+If you get 13 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 and 13 are needed for Chapter 1. Questions 2 to 5, 7, 10, 12 and 15 are needed for Chapter 2, and Question 11 for Chapter 3. Questions 6 and 9 are needed for Chapters 5 and 6, and Question 8 for Chapter 8. Question 14 is needed for Chapters 10 and 11, and Question 16 for Chapters 4 and 12.
 
 ## Alternating forms
 

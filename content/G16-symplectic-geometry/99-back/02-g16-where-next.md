@@ -6,7 +6,7 @@ You can now work with the form that classical mechanics leaves behind when you f
 
 ## G36 Floer Theory
 
-Chapter 12 counts the fixed points of a map of the torus with a function on a space of finite dimension. For other manifolds no such function is at hand, and Floer worked on the space of all loops. G36 builds this theory. Its milestone is Floer's theorem: on a closed manifold whose form is zero on all spheres, a nondegenerate Hamiltonian map has at least as many fixed points as the sum of the Betti numbers. The volume also has the Fukaya category, whose objects are Lagrangian submanifolds, and more capacities than Chapter 11. G36 needs G9 and N11 as well.
+Chapter 12 counts the fixed points of a map of the torus with a function on a space of finite dimension. For other manifolds no such function is at hand, and Floer worked on the space of all loops. G36 builds this theory. Its milestone is Floer's theorem on closed manifolds whose form is zero on all spheres. There a nondegenerate Hamiltonian map has at least as many fixed points as the sum of the Betti numbers. The volume also has the Fukaya category, whose objects are Lagrangian submanifolds, and more capacities than Chapter 11. G36 needs G9 and N11 as well.
 
 ## C43 Celestial Mechanics
 
