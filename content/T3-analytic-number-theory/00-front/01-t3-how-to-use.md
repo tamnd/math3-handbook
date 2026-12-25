@@ -61,13 +61,13 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need other tools or a book of their own. The zero-free region of Vinogradov and Korobov and Weil's bound for Kloosterman sums are two of them. The text marks each of them and says where to find its proof. Ten chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are T2 Algebraic Number Theory, T9 Sieve Methods, T18 The Riemann Zeta Function, N7 Functional Analysis, N8 Fourier Analysis and N10 Dynamical Systems. No later section of this book uses a Link section.
+Some theorems are stated without proof, because their proofs need other tools or a book of their own. The zero-free region of Vinogradov and Korobov and Weil's bound for Kloosterman sums are two of them. The text marks each of them and says where to find its proof. Seven chapters end with a section whose title starts with "Link", and the last section of Chapters 10, 11 and 12 looks ahead to a planned volume. Each of these ten sections shows where the chapter meets a book outside the closure. These books are T2 Algebraic Number Theory, T9 Sieve Methods, T18 The Riemann Zeta Function, N7 Functional Analysis, N8 Fourier Analysis and N10 Dynamical Systems. No later section of this book uses one of these ten sections.
 
 ## How to read
 
 Most proofs of this book end with an estimate such as "the sum is $x + O(x/\log x)$". Read each proof with a pencil, and ask three questions of each estimate.
 
-First, is it better than the trivial bound? A sum of $N$ numbers of absolute value 1 is at most $N$. The estimate says something only in the range where it is smaller than that. Find the range before you read the proof.
+First, is it better than the trivial bound? A sum of $N$ numbers of absolute value 1 is at most $N$ in absolute value. The estimate says something only in the range where it is smaller than that. Find the range before you read the proof.
 
 Second, on what does the constant depend? The text writes $O_A(\cdot)$ or $O_\varepsilon(\cdot)$ when it depends on a letter. When a modulus $q$ is in the statement, ask whether the constant depends on $q$. The whole of Chapter 8 is about this question.
 

@@ -42,5 +42,5 @@ The two forms of Siegel's theorem say the same thing. Suppose that we know $\bet
 
 ::: check chk:ansg-zero
 1. Suppose that $L(1, \chi) \ge \frac{1}{10 \log q}$ for some $q \ge 8$. Which bound for the real zeros follows?
-2. Why does the way back need that the zeros keep away from $1$ on the whole interval $[1 - \eta, 1]$, and not only at the point $1 - \eta$?
+2. Why does the way back need that there is no zero in the whole interval $[1 - \eta, 1]$, and not only at the point $1 - \eta$?
 :::

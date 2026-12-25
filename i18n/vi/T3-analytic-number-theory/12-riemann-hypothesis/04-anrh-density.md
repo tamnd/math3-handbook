@@ -1,7 +1,7 @@
 ---
 title: "Đếm các không điểm nằm ngoài đường tới hạn"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/04-anrh-density.md
-source_hash: "42269136"
+source_hash: "a7c2afb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $$ N(\sigma, T) \le C \, T^{4\sigma(1 - \sigma)} (\log T)^6 . $$ {#eq:anrh-densi
 ::: proof
 Đặt $e(\sigma) = 4\sigma(1 - \sigma) = 1 - (2\sigma - 1)^2 \ge 0$. Mọi hằng số đều là hằng số tuyệt đối.
 
-*Bước 1: các khối.* Chỉ cần chứng minh rằng có $O(T^{e(\sigma)} \log^5 T)$ không điểm với $T < \gamma_\rho \le 2T$ khi $T$ lớn, vì có $O(\log T)$ khối $\frac T2, \frac T4, \dots$ ở phía dưới. Nếu $\sigma < \frac12 + \frac{2}{\log T}$, thì $T^{e(\sigma)} \ge T e^{-16/\log T}$, và cận $O(T \log T)$ cho mọi không điểm là đủ. Vậy ta giả sử $\sigma \ge \frac12 + \frac{2}{\log T}$, và đặt $\sigma_0 = \sigma - \frac{1}{\log T}$ và $X = T^{2\sigma_0 - 1}$. Khi đó $e^2 \le X \le T$, và $T^{e(\sigma_0)} \le e^4 \, T^{e(\sigma)}$ vì $|e'| \le 4$.
+*Bước 1: các khối.* Chỉ cần chứng minh rằng chỉ có $O(T^{e(\sigma)} \log^5 T)$ không điểm với $T < \gamma_\rho \le 2T$ khi $T$ lớn, vì có $O(\log T)$ khối $\frac T2, \frac T4, \dots$ ở phía dưới. Nếu $\sigma < \frac12 + \frac{2}{\log T}$, thì $T^{e(\sigma)} \ge T e^{-16/\log T}$, và cận $O(T \log T)$ cho mọi không điểm là đủ. Vậy ta giả sử $\sigma \ge \frac12 + \frac{2}{\log T}$, và đặt $\sigma_0 = \sigma - \frac{1}{\log T}$ và $X = T^{2\sigma_0 - 1}$. Khi đó $e^2 \le X \le T$, và $T^{e(\sigma_0)} \le e^4 \, T^{e(\sigma)}$ vì $|e'| \le 4$.
 
 *Bước 2: bổ đề.* Đặt $h = 1 - f^2 = \zeta P \, (2 - \zeta P)$. Mỗi không điểm của $\zeta$ là một không điểm của $h$ với cấp ít nhất bằng cấp cũ. Ta dùng @eq:anrh-littlewood cho $h$ với $a = \sigma_0$ và $b = 3$, và với các độ cao $T_1 \in [T - 1, T]$ và $T_2 \in [2T, 2T + 1]$ mà tại đó $h$ không có không điểm. Một không điểm với $\beta_\rho \ge \sigma$ đóng góp ít nhất $\frac{2\pi}{\log T}$ vào vế trái. Vậy số không điểm trong khối không vượt quá $\frac{\log T}{2\pi}$ lần vế phải.
 
@@ -70,7 +70,7 @@ Vậy với một $\sigma > \frac12$ cố định, hầu hết các không đi�
 
 ## Các số mũ tốt hơn
 
-Ta viết một ước lượng mật độ dưới dạng $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \sigma) + \varepsilon})$. Định lý Carlson cho $A = 4\sigma$. Các cận sau được phát biểu mà không chứng minh. Bốn cột ở giữa cho số mũ $A(\sigma)(1 - \sigma)$.
+Ta viết một ước lượng mật độ dưới dạng $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \sigma) + \varepsilon})$. Định lý Carlson cho $A = 4\sigma$. Các cận của Ingham, của Huxley, và của Guth và Maynard được phát biểu mà không chứng minh. Bốn cột ở giữa cho số mũ $A(\sigma)(1 - \sigma)$.
 
 | Năm | $A(\sigma)$ | $\sigma = 0.6$ | $0.7$ | $0.8$ | $0.9$ | Nguồn |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/notes.md
-source_hash: "56abc7ea"
+source_hash: "6365f592"
 translator: agent
 reviewed_by: ""
 ---

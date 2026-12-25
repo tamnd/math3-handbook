@@ -1,7 +1,7 @@
 ---
 title: "Phép lấy tổng của Euler và Maclaurin"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/03-anzf-euler-maclaurin.md
-source_hash: "043ebc78"
+source_hash: "f3a9c2e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $$ |R_K| \le \frac{|s + 2K + 1|}{\sigma + 2K + 1} \, |T_{K + 1}(s, N)| . $$ {#eq
 Vế phải của @eq:anzf-zeta-em là phân hình với $\sigma > -2K - 1$ và chỉ có cực điểm tại $1$. Vậy công thức thác triển $\zeta$ lên toàn mặt phẳng mà không cần phương trình hàm.
 :::
 
-Với $s > -2K - 1$ thực, phân số trong @eq:anzf-em-bound bằng $1$: sai số không vượt quá số hạng đầu tiên bị bỏ đi. Trong @eq:anzf-by-hand, số hạng này là $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$, so với sai số thật $0.0009$.
+Với $s > -2K - 1$ thực, phân số trong @eq:anzf-em-bound bằng $1$: sai số không vượt quá số hạng đầu tiên bị bỏ đi. Trong @eq:anzf-by-hand, số hạng này là $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$, so với sai số thật $-0.0009$.
 
 ::: proof
 Ta chứng minh công thức với $\sigma > 1$, mở rộng nó bằng định lý đồng nhất, rồi chặn tích phân.

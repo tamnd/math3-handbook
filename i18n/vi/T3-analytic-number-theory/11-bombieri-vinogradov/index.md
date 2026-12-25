@@ -1,7 +1,7 @@
 ---
 title: "Định lý Bombieri-Vinogradov"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/index.md
-source_hash: "0c4d2d6d"
+source_hash: "87d38d8c"
 translator: agent
 reviewed_by: ""
 ---
