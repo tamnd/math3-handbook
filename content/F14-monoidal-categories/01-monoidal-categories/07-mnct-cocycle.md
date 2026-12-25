@@ -75,11 +75,11 @@ $$ \partial \beta(1, 1, 1) = \frac{\beta(1, 1) \, \beta(1, 0)}{\beta(0, 1) \, \b
 So $\partial \beta(1, 1, 1) \cdot \partial \beta(1, 0, 1) = 1$ for each coboundary. But $\omega(1, 1, 1) \, \omega(1, 0, 1) = -1$, and $-1 \neq 1$ in $K$.
 :::
 
+@fig:mnct-pentagon-z2 shows why this works and $-\alpha$ does not. On the long route the middle edge has the factor $\omega(1, 1 + 1, 1) = \omega(1, 0, 1) = 1$, so only two signs remain, and they cancel.
+
 ::: figure fig:mnct-pentagon-z2 {fig=f14-mnct-pentagon-z2 width=0.95}
 The pentagon for four vectors of degree $1$ in $\mathbb{Z}/2$, with the cocycle of @prop:mnct-z2. Each corner shows the degrees of the factors with their brackets, and each edge has its value of $\omega$. The long route at the bottom has the signs $-1$, $1$ and $-1$, and the short route on top has $1$ and $1$. Both products are $1$.
 :::
-
-@fig:mnct-pentagon-z2 shows why this works and $-\alpha$ does not. On the long route the middle edge has the factor $\omega(1, 1 + 1, 1) = \omega(1, 0, 1) = 1$, so only two signs remain, and they cancel.
 
 ::: example ex:mnct-sixteen (The sixteen equations)
 For $\mathbb{Z}/2$ the condition @eq:mnct-cocycle is a list of $2^4 = 16$ equations. For the $\omega$ of @prop:mnct-z2 eleven of them say $1 = 1$ without a sign, and five contain a sign. For $(a, b, c, d) = (0, 1, 1, 1)$, $(1, 0, 1, 1)$, $(1, 1, 0, 1)$ and $(1, 1, 1, 0)$ there is one factor $-1$ on each side. For example, $(1, 1, 0, 1)$ reads

@@ -34,7 +34,7 @@ $$ \rho_{A \otimes B} = (1_A \otimes \rho_B) \circ \alpha_{A, B, I} , $$ {#eq:mn
 $$ \lambda_I = \rho_I . $$ {#eq:mnct-kelly-unit}
 :::
 
-The triangle removes a unit from the middle, and @eq:mnct-kelly-left removes a unit from the left end. The plan is to bring the unit into the middle: we multiply by one more object $X$ on the left and use the pentagon for $X, I, A, B$. This proves @eq:mnct-kelly-left with $1_X \otimes -$ in front of both sides. Then we take $X = I$ and cancel. The second equation is the mirror image, and the third follows from the first.
+The triangle removes a unit from the middle, and @eq:mnct-kelly-left removes a unit from the left end. The plan is to bring the unit into the middle: we multiply by one more object $X$ on the left and use the pentagon for $X, I, A, B$. This proves @eq:mnct-kelly-left with $1_X \otimes -$ in front of both sides, as @fig:mnct-kelly shows. Then we take $X = I$ and cancel. The second equation is the mirror image, and the third follows from the first.
 
 ::: figure fig:mnct-kelly {fig=f14-mnct-kelly width=0.95}
 The proof of the first equation of Kelly's theorem. The outer arrows form the pentagon for $X$, $I$, $A$ and $B$, written $XA$ for $X \otimes A$. The two objects inside have no unit, and each arrow from the pentagon to one of them removes it. The two triangles marked "triangle" are the triangle axiom, the two faces marked "nat" are naturality of $\alpha$. The face with the question mark is the only one left, so it commutes too. It is $1_X \otimes -$ applied to the first equation of the theorem.

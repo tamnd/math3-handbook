@@ -22,7 +22,7 @@ title: Summary
 | $\operatorname{Rep}_K(G)$ | the category of the finite-dimensional representations of $G$ over $K$ | @sec:mnct-examples |
 | $\mathsf{Vect}_K(G)$ | the category of the $G$-graded vector spaces over $K$ | @sec:mnct-examples |
 | $K_a$ | the field $K$ as a graded space in degree $a$ | @sec:mnct-examples |
-| $\operatorname{End}(I)$ | the scalars of a monoidal category, a commutative monoid | @sec:mnct-scalars |
+| $\operatorname{End}(I)$ | the endomorphisms of the unit object, the scalars of a monoidal category | @sec:mnct-scalars |
 | $\varphi_{A, B}$ | the map $F(A) \otimes F(B) \to F(A \otimes B)$ of a lax monoidal functor | @sec:mnct-functors |
 | $\psi_{A, B}$ | the map $F(A \otimes B) \to F(A) \otimes F(B)$ of an oplax monoidal functor | @sec:mnct-functors |
 | $\omega(a, b, c)$ | the value of a 3-cocycle $\omega$, a nonzero element of $K$ | @sec:mnct-cocycle |

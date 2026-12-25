@@ -2,7 +2,7 @@
 title: The definition and its examples
 ---
 
-F6 has the definition that we need. This section recalls it and then goes through eleven examples. Five of them are new, and three of these come back in all later chapters: bimodules, representations and graded spaces.
+F6 has the definition that we need. This section recalls it and then goes through eleven examples. Four of them have a proof in F6. Three of the others come back again and again in this volume: bimodules, representations and graded spaces.
 
 ## The definition
 
@@ -44,7 +44,7 @@ $$ (0, (0, x)) \mapsto (0, x) \mapsto (0, x) , \qquad (1, y) \mapsto (1, (1, y))
 and $\rho_X + 1_Y$ has the same values. In the pentagon both routes send an element $x$, $y$, $z$ or $t$ of the four sets to the same element with the labels of $X + (Y + (Z + T))$.
 :::
 
-*Bimodules.* Let $R$ be a ring. For $(R, R)$-bimodules $M$ and $N$ the group $M \otimes_R N$ is a bimodule with $r(m \otimes n)s = rm \otimes ns$ (@prop:tnsm-bimodule). The associator exists for the following reason. Fix $p \in P$. The map $(m, n) \mapsto m \otimes (n \otimes p)$ is additive in $m$ and in $n$, and it sends $(mr, n)$ and $(m, rn)$ to the same element. So it gives a homomorphism $M \otimes_R N \to M \otimes_R (N \otimes_R P)$ (@thm:tnsm-universal). It is additive in $p$, and it takes $(t r, p)$ and $(t, rp)$ to the same element for $t = m \otimes n$, since $nr \otimes p = n \otimes rp$. By the same theorem we get $\alpha$ on $(M \otimes_R N) \otimes_R P$. The inverse is built in the same way. The pentagon and the triangle are equations between homomorphisms, and it is enough to check them on elements such as $(m \otimes r) \otimes n$. There the triangle reads $m \otimes rn = mr \otimes n$. Note that the order of the factors matters now: in general $M \otimes_R N$ and $N \otimes_R M$ are not isomorphic.
+*Bimodules.* Let $R$ be a ring. For $(R, R)$-bimodules $M$ and $N$ the group $M \otimes_R N$ is a bimodule with $r(m \otimes n)s = rm \otimes ns$ (@prop:tnsm-bimodule). The associator exists for the following reason. Fix $p \in P$. The map $(m, n) \mapsto m \otimes (n \otimes p)$ is additive in $m$ and in $n$, and it sends $(mr, n)$ and $(m, rn)$ to the same element. So it gives a homomorphism $M \otimes_R N \to M \otimes_R (N \otimes_R P)$ (@thm:tnsm-universal). It is additive in $p$, and it takes $(t r, p)$ and $(t, rp)$ to the same element for $t = m \otimes n$, since $nr \otimes p = n \otimes rp$. By the same theorem we get $\alpha$ on $(M \otimes_R N) \otimes_R P$. The inverse is built in the same way. The pentagon and the triangle are equations between homomorphisms, and it is enough to check them on elements such as $(m \otimes r) \otimes n$. There the triangle reads $m \otimes rn = mr \otimes n$. For a commutative ring $R$, each $R$-module is a bimodule with $mr = rm$, so this covers the row of $R$-modules too. The order of the factors matters now: for bimodules in general $M \otimes_R N$ and $N \otimes_R M$ are not isomorphic.
 
 *Relations.* The category $\mathsf{Rel}$ has sets as objects, and a morphism $X \to Y$ is a subset $S \subseteq X \times Y$. The composite of $S \subseteq X \times Y$ and $T \subseteq Y \times Z$ is the set of the pairs $(x, z)$ for which some $y$ has $(x, y) \in S$ and $(y, z) \in T$. A map is a relation through its graph. For $S \subseteq X \times Y$ and $S' \subseteq X' \times Y'$ let $S \otimes S'$ be the set of the pairs $((x, x'), (y, y'))$ with $(x, y) \in S$ and $(x', y') \in S'$. The interchange law holds, since a pair of middle elements $y$ and $y'$ is the same as one middle element $(y, y')$. The pentagon and the triangle hold, since they hold for the graphs of maps. The object $X \times Y$ is not a product of $X$ and $Y$ in the sense of limits here: the product of $X$ and $Y$ in $\mathsf{Rel}$ is $X + Y$.
 
@@ -94,7 +94,7 @@ $$ (cf + f') \otimes g = c (f \otimes g) + f' \otimes g , \qquad f \otimes (cg +
 for all $c \in K$ and all morphisms $f, f' \colon A \to B$ and $g, g' \colon C \to D$.
 :::
 
-Vector spaces, representations, graded spaces and matrices are linear monoidal categories. A $K$-linear category is preadditive (@def:abc-preadditive). The word "linear" has two parts here, and the second is a condition on $\otimes$. For the first part alone, take the category of complex vector spaces with $V \otimes W$ replaced by $V \oplus W$. It is monoidal and $\mathbb{C}$-linear, but $2f \oplus g$ and $2 (f \oplus g)$ are different if $g \neq 0$.
+Vector spaces, representations, graded spaces and matrices are linear monoidal categories. A $K$-linear category is preadditive (@def:abc-preadditive). The word "linear" has two parts here, and the second is a condition on $\otimes$. To see an example with the first part and not the second, take the category of complex vector spaces with $V \otimes W$ replaced by $V \oplus W$. It is monoidal and $\mathbb{C}$-linear, but $2f \oplus g$ and $2 (f \oplus g)$ are different if $g \neq 0$.
 
 ::: check chk:mnct-examples
 1. In $\mathsf{Rel}$ the unit is $I = \{\ast\}$. List the morphisms $I \to I$ and compose them.

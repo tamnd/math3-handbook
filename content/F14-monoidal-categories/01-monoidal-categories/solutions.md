@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:mnct-equivalence
-1. No. The free vector space functor is strong, and its right adjoint, the forgetful functor to sets, is only lax: $U(V) \times U(W) \to U(V \otimes W)$ is not a bijection for $V = W = K$ if $K$ has more than one element, since $(0, 0)$ and $(0, 1)$ have the same image.
+1. No. The free vector space functor is strong, and its right adjoint, the forgetful functor to sets, is only lax. The map $U(V) \times U(W) \to U(V \otimes W)$ is not a bijection for $V = W = K$, since $(0, 0)$ and $(0, 1)$ have the same image.
 2. By @thm:adj-adjoint-equivalence we can choose $\eta$ and $\varepsilon$ such that $G$ is an adjoint quasi-inverse. By @thm:mnct-equivalence it has a strong monoidal structure, and as a quasi-inverse it is an equivalence of categories.
 3. Here $(f \boxtimes 1)(2i + k) = 2 f(i) + k$, so $0, 1, 2, 3$ go to $2, 3, 0, 1$.
 :::
@@ -68,7 +68,7 @@ For the product of sets there is one map $\{\ast\} \to \{\ast\}$, and for the di
 :::
 
 ::: solution exr:mnct-topological-group
-1. If $H$ is a homotopy of loops from $f$ to $f'$ and $H'$ is one from $g$ to $g'$, then $(t, s) \mapsto H(t, s) H'(t, s)$ is a homotopy of loops from $f \cdot g$ to $f' \cdot g'$, since the product of $G$ is continuous and $ee = e$. The constant loop $c_e$ satisfies $f(t) e = f(t) = e f(t)$, so $[c_e]$ is a unit for $\star$. For the product of loops it is the unit of the group $\pi_1(G, e)$.
+1. Let $H$ be a homotopy of loops from $f$ to $f'$ and $H'$ one from $g$ to $g'$. The product of $G$ is continuous and $ee = e$. So $(t, s) \mapsto H(t, s) H'(t, s)$ is a homotopy of loops from $f \cdot g$ to $f' \cdot g'$. The constant loop $c_e$ satisfies $f(t) e = f(t) = e f(t)$, so $[c_e]$ is a unit for $\star$. For the product of loops it is the unit of the group $\pi_1(G, e)$.
 2. The loops $t \mapsto f(t) g(t)$ and $t \mapsto f'(t) g'(t)$, one after the other, are the loop
 $$ t \mapsto \begin{cases} f(2t) \, g(2t) & \text{if } t \le 1/2 , \\ f'(2t - 1) \, g'(2t - 1) & \text{if } t \ge 1/2 . \end{cases} $$
 This is also the pointwise product of $f * f'$ and $g * g'$. So @eq:mnct-two-products holds, and the theorem says that the two products are equal and commutative.
