@@ -1,0 +1,12 @@
+key: pippengerfischer1979
+type: article
+authors: [Nicholas Pippenger, Michael J. Fischer]
+title: "Relations among complexity measures"
+journal: Journal of the ACM
+volume: 26
+number: 2
+year: 1979
+pages: 361-381
+doi: 10.1145/322123.322138
+open: false
+note: Builds circuits of size O(T log T) for machines with several tapes and time T, with a simulation in which the heads move in the same way for all inputs.

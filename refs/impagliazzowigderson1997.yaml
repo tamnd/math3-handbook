@@ -1,0 +1,11 @@
+key: impagliazzowigderson1997
+type: inproceedings
+authors: [Russell Impagliazzo, Avi Wigderson]
+title: "P = BPP if E requires exponential circuits: derandomizing the XOR lemma"
+booktitle: "Proceedings of the Twenty-Ninth Annual ACM Symposium on Theory of Computing (STOC 1997)"
+publisher: ACM Press
+year: 1997
+pages: 220-229
+doi: 10.1145/258533.258590
+open: false
+note: Replaces the hypothesis of Nisan and Wigderson on the average by one on the worst case.

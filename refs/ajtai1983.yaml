@@ -1,0 +1,12 @@
+key: ajtai1983
+type: article
+authors: [Miklós Ajtai]
+title: "Sigma-1-1-formulae on finite structures"
+journal: Annals of Pure and Applied Logic
+volume: 24
+number: 1
+year: 1983
+pages: 1-48
+doi: 10.1016/0168-0072(83)90038-6
+open: false
+note: Proves with methods of logic that circuits of constant depth and polynomial size cannot compute the parity.

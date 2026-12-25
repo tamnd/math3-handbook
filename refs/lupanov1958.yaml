@@ -1,0 +1,12 @@
+key: lupanov1958
+type: article
+authors: [Oleg B. Lupanov]
+title: "A method of circuit synthesis"
+journal: Izvestiya VUZ, Radiofizika
+volume: 1
+number: 1
+year: 1958
+pages: 120-140
+url: https://encyclopediaofmath.org/wiki/Boolean_circuit
+open: false
+note: In Russian. Shows that (1 + o(1)) 2^n/n gates are enough for each Boolean function of n variables. The paper is not in Crossref. The data are those of the reference list of the article "Boolean circuit" in the Encyclopedia of Mathematics, which the link opens; the paper itself was not seen.

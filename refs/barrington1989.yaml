@@ -1,0 +1,12 @@
+key: barrington1989
+type: article
+authors: [David A. Barrington]
+title: "Bounded-width polynomial-size branching programs recognize exactly those languages in NC^1"
+journal: Journal of Computer and System Sciences
+volume: 38
+number: 1
+year: 1989
+pages: 150-164
+doi: 10.1016/0022-0000(89)90037-8
+open: false
+note: Turns a circuit of depth D into a branching program of width 5 and length 4^D, with commutators in the group of permutations of five points.

@@ -1,0 +1,11 @@
+key: liyang2022
+type: inproceedings
+authors: [Jiatu Li, Tianqi Yang]
+title: "3.1n - o(n) circuit lower bounds for explicit functions"
+booktitle: "Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC 2022)"
+publisher: Association for Computing Machinery
+year: 2022
+pages: 1180-1193
+doi: 10.1145/3519935.3519976
+open: false
+note: A lower bound of 3.1n - o(n) gates with two inputs of any type for explicit functions.
