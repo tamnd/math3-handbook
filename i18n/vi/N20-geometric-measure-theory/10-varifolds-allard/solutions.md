@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N20-geometric-measure-theory/10-varifolds-allard/solutions.md
-source_hash: "886fc1da"
+source_hash: "41f65d7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -202,12 +202,12 @@ $$ s \, \frac{\partial S}{\partial s} = r \, \frac{\partial S}{\partial r} . $$
 Như một hàm của $\log r$ và $\log s$, tích phân $S$ có hai đạo hàm riêng bằng nhau. Vậy nó chỉ phụ thuộc vào tổng: $S(r, s) = F(rs)$ với một hàm liên tục $F$ trên $(0, 1]$.
 
 *Tính lồi.* Số $\varphi(r) = F(r^2)$ là tích phân của $w(r\xi)^2$ trên $\partial B$. Nó dương. Nếu nó bằng $0$ với một $r$ nào đó thì $w = 0$ trong hình cầu bán kính $r$ theo nguyên lý cực đại, và ở mọi nơi trong $B$ vì $w$ là giải tích. Theo bất đẳng thức Cauchy-Schwarz, $F(rs)^2 \le F(r^2) F(s^2)$. Vậy hàm liên tục $g(t) = \log F(e^t)$ là lồi trên $(-\infty, 0]$. Từ $w(0) = 0$ ta được $|w(z)| \le C |z|$ và $F(r^2) \le C' r^2$. Vậy hàm lồi $g(t) - t$ bị chặn trên khi $t \to -\infty$. Một hàm như vậy không giảm. Do đó $\frac{F(t)}{t}$ không giảm, và
-$$ \varphi(\theta r) \le \theta^2 \varphi(r) \qquad \text{với } 0 < r \le 1 . $$ {#eq:vrfd-sphere-decay}
+$$ \varphi(\theta r) \le \theta^2 \varphi(r) \qquad \text{với } 0 < r \le 1 . $$
 
 *Các hình cầu.* Trong tọa độ cực
 $$ \int_{B(0, \theta)} w^2 \, dz = \theta^m \int_0^1 r^{m-1} \varphi(\theta r) \, dr \le \theta^{m+2} \int_0^1 r^{m-1} \varphi(r) \, dr = \theta^{m+2} \int_{B(0, 1)} w^2 \, dz . $$
 
-*Dấu bằng.* Nếu $h$ là một đa thức bậc không quá $2$ thì $w$ là tuyến tính và $\varphi(\theta r) = \theta^2 \varphi(r)$. Vậy có dấu bằng. Ngược lại, dấu bằng trong khẳng định cho dấu bằng với mỗi $w$, rồi trong @eq:vrfd-sphere-decay với mọi $r \in (0, 1]$, theo tính liên tục. Vậy hàm không giảm $\frac{F(t)}{t}$ có cùng giá trị tại $\theta^2 t$ và $t$ với mọi $t \le 1$. Nó là một hằng số $c$, và $S(r, s) = c \, rs$. Cho $a = \nabla w(0)$. Chia $S(r, s)$ cho $s$ rồi cho $s \to 0$. Khi đó $\int_{\partial B} w(r\xi) \, (a \cdot \xi) = c r$. Chia điều này cho $r$ rồi cho $r \to 0$ để được $\int_{\partial B} (a \cdot \xi)^2 = c$. Vậy
+*Dấu bằng.* Nếu $h$ là một đa thức bậc không quá $2$ thì $w$ là tuyến tính và $\varphi(\theta r) = \theta^2 \varphi(r)$. Vậy có dấu bằng. Ngược lại, dấu bằng trong khẳng định cho dấu bằng với mỗi $w$, và khi đó $\varphi(\theta r) = \theta^2 \varphi(r)$ với mọi $r \in (0, 1]$, theo tính liên tục. Vậy hàm không giảm $\frac{F(t)}{t}$ có cùng giá trị tại $\theta^2 t$ và $t$ với mọi $t \le 1$. Nó là một hằng số $c$, và $S(r, s) = c \, rs$. Đặt $a = \nabla w(0)$. Chia $S(r, s)$ cho $s$ rồi cho $s \to 0$. Khi đó $\int_{\partial B} w(r\xi) \, (a \cdot \xi) = c r$. Chia điều này cho $r$ rồi cho $r \to 0$ để được $\int_{\partial B} (a \cdot \xi)^2 = c$. Vậy
 $$ \int_{\partial B} \big( w(r\xi) - r \, a \cdot \xi \big)^2 \, d\mathcal{H}^{m-1}(\xi) = c r^2 - 2 c r^2 + c r^2 = 0 , $$
 và $w(z) = a \cdot z$. Do đó mọi $\partial_i h$ là đa thức bậc không quá $1$, và $h$ có bậc không quá $2$.
 

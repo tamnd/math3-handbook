@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/N20-geometric-measure-theory/10-varifolds-allard/09-vrfd-computing.md
-source_hash: "ffb9ff20"
+source_hash: "b330d314"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,8 +17,7 @@ $$ \frac{\partial \operatorname{area}}{\partial a} = \tfrac12 N \times (c - b) .
 Vectơ này nằm trong mặt phẳng của tam giác, trực giao với cạnh đối diện, và hướng ra xa cạnh đó. Với một nút của một mạng, gradient là $- \sum_i u_i$. Vậy gradient bằng $0$ khi và chỉ khi mỗi nút tự do cân bằng. Khi đó một nút tự do với ba đoạn thẳng có các góc $120°$.
 
 ::: algorithm alg:vrfd-gradient (Phương pháp giảm cho độ dài hoặc diện tích)
-Đầu vào: các đỉnh $p$, một số trong đó cố định, một danh sách các ô, và các số $\varepsilon > 0$ và $\sigma > 0$.
-Đầu ra: các đỉnh $p$ với $|\nabla A(p)| \le \varepsilon$, hoặc một thông báo rằng một ô đã trở nên quá nhỏ.
+Đầu vào: các đỉnh $p$, một số trong đó cố định, một danh sách các ô, và các số $\varepsilon > 0$ và $\sigma > 0$. Đầu ra: các đỉnh $p$ với $|\nabla A(p)| \le \varepsilon$, hoặc một thông báo rằng một ô đã trở nên quá nhỏ.
 
 1. Đặt $t = 1$.
 2. Tính $A(p)$ và $g = \nabla A(p)$, và đặt $g = 0$ tại các đỉnh cố định.
