@@ -28,7 +28,7 @@ Let $n = 2k$. Opposite answers of II give exactly $k$ ones, so I can hope only f
 
 In a finite game we can also find the winner without an idea. We go backwards from the end. A finished play is good for I or good for II. A position in which I must move is good for I if some move leads to a position that is good for I. Otherwise all moves lead to positions that are good for II, and the position is good for II. In the same way we treat the positions in which II must move.
 
-So each position is good for exactly one of the two players. This holds in particular for the empty position at the start: *in a finite game one of the players has a winning plan.* The idea is from Ernst Zermelo, who wrote about chess in 1913 [@zermelo1913].
+So each position is good for exactly one of the two players. This holds for the empty position at the start too. *So in a finite game one of the players has a winning plan.* Ernst Zermelo had this idea in 1913, in a paper about chess [@zermelo1913].
 
 ## No last move
 

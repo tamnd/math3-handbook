@@ -14,7 +14,7 @@ Each Borel set has this property. An open set has it. If $A \mathbin{\triangle} 
 
 For the measure we need one fact that belongs to measure theory. The volume N6 constructs measures. Here we take it from the literature [@oxtoby1980; @kechris1995, Section 17].
 
-> *The coin measure.* There is exactly one function $\mu$ on the Borel sets of $\mathcal{C}$ that is countably additive, so $\mu(\bigcup_i B_i) = \sum_i \mu(B_i)$ for disjoint sets $B_0, B_1, \dots$, and that has the value $\mu([s]) = 2^{-\operatorname{len}(s)}$ for each finite sequence $s$ of bits. For each Borel set $B$ and each $\varepsilon > 0$ there is an open set $O \supseteq B$ with $\mu(O) < \mu(B) + \varepsilon$.
+> *The coin measure.* There is exactly one countably additive function $\mu$ on the Borel sets of $\mathcal{C}$ with $\mu([s]) = 2^{-\operatorname{len}(s)}$ for each finite sequence $s$ of bits. Countably additive means: $\mu(\bigcup_i B_i) = \sum_i \mu(B_i)$ for disjoint sets $B_0, B_1, \dots$. For each Borel set $B$ and each $\varepsilon > 0$ there is an open set $O \supseteq B$ with $\mu(O) < \mu(B) + \varepsilon$.
 
 So $\mu([s])$ is the probability that a fair coin gives the bits of $s$. A set $A \subseteq \mathcal{C}$ is a *null set* if it is contained in Borel sets of arbitrarily small measure. Then it is contained in a Borel set of measure $0$. A set $A \subseteq \mathcal{C}$ is *measurable* if $A \mathbin{\triangle} B$ is a null set for some Borel set $B$, and then $\mu(A) = \mu(B)$.
 

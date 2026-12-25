@@ -6,7 +6,7 @@ Forcing changes the value of $2^{\aleph_0}$. Can it also change the answer to a 
 
 ## One quantifier over reals
 
-Let $M$ be a transitive class in which the axioms of ZF without the power set axiom are true, and let $a \in M$ be a real. Then $\omega \in M$. A computation of a program is a finite object, so a person in $M$ gets the same results as we do. Quantifiers over numbers range over the same set $\omega$. So an arithmetical statement about reals of $M$ is true in $M$ if and only if it is true in $\mathbf{V}$. This is absoluteness without any effort (@cor:absm-sigma-one).
+Let $M$ be a transitive class in which the axioms of ZF without the power set axiom are true, and let $a \in M$ be a real. Then $\omega \in M$. A computation of a program is a finite object, so a person in $M$ gets the same results as we do. Quantifiers over numbers range over the same set $\omega$. So an arithmetical statement about reals of $M$ is true in $M$ if and only if it is true in $\mathbf{V}$. This is the easy case of absoluteness (@cor:absm-sigma-one).
 
 A quantifier "there is a real $y$" is different. In $M$ it ranges only over $\mathcal{N} \cap M$, and this set can be countable. Is a witness $y$ perhaps outside of $M$?
 
@@ -85,7 +85,7 @@ Let $\psi$ be an arithmetical sentence, or a $\Sigma^1_2$ sentence or a $\Pi^1_2
 2. A proof of $\psi$ uses a finite list $\Delta$ of axioms of ZFC, and $\neg \mathrm{CH}$. We work in ZFC and suppose that $\psi$ is false. For each finite list of axioms there is a countable transitive model $M$ in which these axioms are true and $\psi$ is false (@cor:absm-ctm-parameters). If the list is long enough, there is a generic extension $M[G]$ in which $\Delta$ and $\neg \mathrm{CH}$ are true (@thm:fnam-zfc, @thm:cnch-not-ch). So $\psi$ is true in $M[G]$. The models $M$ and $M[G]$ have the same ordinals. By @thm:dsdt-shoenfield $\psi$ is true in $M$, a contradiction.
 :::
 
-Part 2 works for every statement in place of $\neg \mathrm{CH}$ that we can force over each countable transitive model of a long enough finite list, for example for Martin's axiom. Since GCH is true in $\mathbf{L}$ (@thm:gchl-gch), part 1 also removes GCH from proofs. What Shoenfield's theorem adds to the easy case is a large class of statements of analysis and algebra: each statement of the form "for each real $x$ there is a real $y$ such that a formula with number quantifiers holds" is $\Pi^1_2$.
+Part 2 works for every statement in place of $\neg \mathrm{CH}$ that we can force over each countable transitive model of a long enough finite list, for example for Martin's axiom. Since GCH is true in $\mathbf{L}$ (@thm:gchl-gch), part 1 also removes GCH from proofs. And many statements of analysis are $\Pi^1_2$: they say that for each real $x$ there is a real $y$ with an arithmetical property.
 
 ::: example ex:dsdt-riemann (Fermat and Riemann)
 Fermat's theorem says that $x^n + y^n \ne z^n$ for all integers $x, y, z \ge 1$ and $n \ge 3$. So it says that a computable test never fails. It is an arithmetical statement with one quantifier "for all".

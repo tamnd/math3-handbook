@@ -38,7 +38,7 @@ This is the hardest proof of the section. You can skip it on a first reading. We
 
 *Case 2: I wins $G^*$ with a strategy $\tau$.* In $G(A)$ player I has a problem. Her strategy $\tau$ wants to see ordinals, and in $G(A)$ player II does not name any. So she must imagine ordinals for him. She needs that the answers of $\tau$ do not depend on *which* ordinals she imagines.
 
-Let $q = (x_0, \dots, x_{2k - 1})$ be a position of $G(A)$ in which I has the move. Then II has played $k$ ordinals in $G^*$, for the nodes $t_0, \dots, t_{k - 1}$. The position $q$ decides which of them are in the tree. Let $d_q$ be the number of these nodes. For a set $u$ of $d_q$ ordinals with $0 < \xi < \kappa$ let $p_q(u)$ be the position of $G^*$ with the numbers of $q$ in which II gives the elements of $u$ to these nodes, in the order that the rules demand, and $0$ to the other nodes. There is exactly one way to do this. Let
+Let $q = (x_0, \dots, x_{2k - 1})$ be a position of $G(A)$ in which I has the move. Then II has played $k$ ordinals in $G^*$, for the nodes $t_0, \dots, t_{k - 1}$. The position $q$ decides which of them are in the tree. Let $d_q$ be the number of these nodes. Let $u$ be a set of $d_q$ ordinals $\xi$ with $0 < \xi < \kappa$. There is exactly one way in which II can give the elements of $u$ to these nodes in the order that the rules demand. He gives $0$ to the other nodes. Let $p_q(u)$ be the position of $G^*$ with these ordinals and the numbers of $q$. Let
 
 $$ F_q(u) = \tau(p_q(u)) \in \omega . $$ {#eq:dsdt-coloring}
 

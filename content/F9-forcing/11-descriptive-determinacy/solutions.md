@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:dsdt-absoluteness
-1. Yes. It says: there is a program such that for each $n$ there is a number of steps after which the program stops with the output $x(n)$. This is arithmetical.
+1. Yes. It says: there is a program that stops for each input $n$ after finitely many steps with the output $x(n)$. This is arithmetical.
 2. @thm:dsdt-mostowski, once for $M$ and once for $M[G]$. "The set $B$ is empty" means that each real $x$ is outside of $B$. Since $B$ is $\Delta^1_1(a)$ for a code $a$, this is $\Pi^1_1(a)$.
 3. The least uncountable ordinal of $N$ can be greater than the one of $M$, and it need not even be an element of $M$. So "$\omega_1$" would mean different trees. The proof uses a fixed ordinal $\delta \in M$.
 4. No. Suppose that ZFC proves that CH is equivalent to a $\Pi^1_2$ sentence $\psi$. ZFC with $\mathbf{V} = \mathbf{L}$ proves CH, so it proves $\psi$. By @cor:dsdt-arithmetic ZF proves $\psi$, and so ZFC proves CH. This is false if ZFC is consistent. By complements the same is true for $\Sigma^1_2$ sentences: apply part 2 of the corollary to $\neg \psi$.
@@ -147,7 +147,7 @@ In $G(A^+)$ the first move $x_0$ of I has no meaning. Let $y = (x_1, x_2, x_3, \
 
 So one game is determined if and only if the other one is, and different players win them.
 
-For the last question let $A = \{x : x_0 = 0\}$. Player I wins $G(A)$ with $x_0 = 0$, and she wins $G(\mathcal{N} \setminus A)$ with $x_0 = 1$. So the game for the complement alone is not the right translation. The players must also change their roles.
+For the last question let $A = \{x : x_0 = 0\}$. Player I wins $G(A)$ with $x_0 = 0$, and she wins $G(\mathcal{N} \setminus A)$ with $x_0 = 1$. So it is not enough to take the complement. The players must also change their roles.
 :::
 
 ::: solution exr:dsdt-ad-no-wellorder
@@ -195,7 +195,7 @@ Suppose that ZFC proves that this sentence $\varphi$ is equivalent to a sentence
 
    The conditions (a) and (b) are arithmetical. Condition (c) says that for each real $w$ there is an $n$ such that $w(n + 1) \mathrel{E} w(n)$ is false. So $A$ is $\Pi^1_1$.
 
-4. A perfect set is uncountable. For each $\beta < \omega_1$ there are only countably many $t_\delta$ with $\delta < \beta$. So the ordinals $\delta$ with $t_\delta \in P$ are not bounded below $\omega_1$. We claim: $x \in \mathrm{WO}$ if and only if $<_x$ is a linear order of $\omega$ and there are a $t \in P$ and a real $h$ such that $h$ maps $\omega$ into the ordinals of $H_t$, and $m <_x n$ implies $h(m) \mathrel{E} h(n)$.
+4. A perfect set is uncountable. For each $\beta < \omega_1$ there are only countably many $t_\delta$ with $\delta < \beta$. So the ordinals $\delta$ with $t_\delta \in P$ are not bounded below $\omega_1$. Let $x$ be a real for which $<_x$ is a linear order of $\omega$. We claim: $x \in \mathrm{WO}$ if and only if some $t \in P$ and some real $h$ have this property: $h$ maps $\omega$ into the ordinals of $H_t$, and $m <_x n$ implies $h(m) \mathrel{E} h(n)$.
 
    Let there be such $t$ and $h$. As $t \in A$, the structure $H_t$ is well-founded. So $<_x$ has no infinite decreasing sequence. Conversely, let $x \in \mathrm{WO}$, and let $\varepsilon < \omega_1$ be the type of $<_x$. There is a $t_\delta \in P$ with $\delta > \varepsilon$. The ordinals of $L_\delta$ are the $\xi < \delta$. So the isomorphism from $<_x$ to $\varepsilon$ gives a map $h$ into the ordinals of $H_t$.
 
@@ -294,7 +294,7 @@ theorem determined (b : Bool) (t : GameTree) :
 end GameTree
 ```
 
-The type `Fin (n + 1)` has at least one element, so each node has a next tree. The first argument of `WinsI` and `WinsII` says if player I has the move. By induction on the tree, "I cannot force a win" is the same statement as "II can force a win": the negation of "for some move" is "for all moves not", and the induction hypothesis treats the next trees. Then the law of the excluded middle gives the claim.
+The type `Fin (n + 1)` has at least one element, so each node has a next tree. The first argument of `WinsI` and `WinsII` says if player I has the move. By induction on the tree, "I cannot force a win" is the same statement as "II can force a win". The negation of "for some move" is "for all moves not", and the induction hypothesis treats the next trees. Then the law of the excluded middle gives the claim.
 
 Consider an infinite game in which the winner is known when the play leaves a finite tree. The set of the plays that I wins is open and closed. In the proof of @thm:dsdt-gale-stewart all ranks are then finite, and the recursion for the sets $W_\alpha$ is the recursion on the tree.
 :::

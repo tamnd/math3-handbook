@@ -108,7 +108,7 @@ The rules hold also for the boldface classes. There $f$ can be any continuous ma
 ::: proof
 *A normal form.* A set $A$ is $\Sigma^1_1(a)$ exactly if there is a relation $R$ with
 $$ x \in A \iff \exists y \, \forall k \ R(x, y, k) , $$ {#eq:dsdt-normal-form}
-where a program decides $R(x, y, k)$ from $k$ and the values of $x$, $y$ and $a$. Each tree gives such an $R$. Conversely, let $T$ be the set of the pairs $(s, t)$ of the same length $n$ with this property: for no $k < n$ does the program say "no" within $n$ steps while it asks only for terms of $s$ and $t$. Then $T$ is a tree that is decidable from $a$. A pair $(x, y)$ is a branch exactly if $R(x, y, k)$ holds for all $k$, since a "no" would come after finitely many steps.
+where a program decides $R(x, y, k)$ from $k$ and the values of $x$, $y$ and $a$. Each tree gives such an $R$. Conversely, run the program on a pair $(s, t)$ of sequences of the same length $n$, for each $k < n$ and for at most $n$ steps, and stop it if it asks for a term outside of $s$ and $t$. Let $T$ be the set of the pairs for which it never says "no". Then $T$ is a tree that is decidable from $a$. A pair $(x, y)$ is a branch exactly if $R(x, y, k)$ holds for all $k$, since a "no" would come after finitely many steps.
 
 *The case $n = 1$.* We put quantifiers together. For "there is an $m$" we write $m$ in front of $y$. For "there is a $z$" we code $y$ and $z$ in one real. For "for all $m$" we use
 $$ \forall m \, \exists y \, \forall k \ R(x, m, y, k) \iff \exists z \, \forall m \, \forall k \ R(x, m, (z)_m, k) , $$ {#eq:dsdt-skolem}

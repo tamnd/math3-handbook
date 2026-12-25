@@ -16,7 +16,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathcal{N}$, $\mathcal{C}$ | the spaces $\omega^\omega$ and $2^\omega$ | @sec:dsdt-classes |
-| $s^\frown t$, $[s]$ | $s$ followed by $t$; the set of the $x$ that begin with $s$ | @sec:dsdt-classes |
+| $[s]$ | the set of the $x$ that begin with the finite sequence $s$ | @sec:dsdt-classes |
 | $\mathbf{\Sigma}^0_\alpha$, $\mathbf{\Pi}^0_\alpha$, $\mathbf{\Delta}^0_\alpha$ | the levels of the Borel hierarchy | @sec:dsdt-classes |
 | $\mathbf{\Sigma}^1_n$, $\mathbf{\Pi}^1_n$, $\mathbf{\Delta}^1_n$ | the projective classes | @sec:dsdt-classes |
 | $\Sigma^1_n(a)$, $\Pi^1_n(a)$ | the lightface classes with the parameter $a$ | @sec:dsdt-classes |

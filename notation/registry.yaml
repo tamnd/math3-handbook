@@ -16130,3 +16130,6 @@ symbols:
     meaning: 'the axiom of determinacy: for each set A of reals the game G(A) is determined'
     concept: axiom-of-determinacy
     volume: F9
+  - latex: '(.)_{.}'
+    meaning: 'the real number i in the sequence of reals that one real a codes, as (a)_i'
+    volume: F9
