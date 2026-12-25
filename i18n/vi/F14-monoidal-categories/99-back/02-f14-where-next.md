@@ -10,7 +10,7 @@ Bây giờ bạn có thể tính toán bằng hình vẽ và nói vì sao đư�
 
 ## F25 Phạm trù tensor
 
-F25 là phần tiếp nối trực tiếp của cuốn sách này. Một phạm trù hợp nhất là một phạm trù cứng nửa đơn có hữu hạn vật đơn, chẳng hạn các biểu diễn của một nhóm hữu hạn trên các số phức. F25 nghiên cứu chúng bằng các số chiều Frobenius-Perron và bằng các phạm trù môđun, giữ vai trò của các môđun trên một vành. Nó đưa tâm Drinfeld của Chương 5 đi xa hơn nhiều, và nó trở lại với các phạm trù Verlinde của Mục 12.7. Nếu một phép bện khác một phép đối xứng nhiều nhất có thể, phạm trù được gọi là modula. Cột mốc của F25 là một định lý của Bruillard, Ng, Rowell và Wang (2016): với mỗi $n$, chỉ có hữu hạn phạm trù modula có $n$ vật đơn, sai khác một tương đương. F25 cần cả A9.
+F25 là phần tiếp nối trực tiếp của cuốn sách này. Một phạm trù hợp nhất là một phạm trù cứng nửa đơn có hữu hạn vật đơn, chẳng hạn các biểu diễn của một nhóm hữu hạn trên các số phức. F25 nghiên cứu chúng bằng các số chiều Frobenius-Perron và bằng các phạm trù môđun, vốn giữ vai trò của các môđun trên một vành. Nó đưa tâm Drinfeld của Chương 5 đi xa hơn nhiều, và nó trở lại với các phạm trù Verlinde của Mục 12.7. Nếu một phép bện khác một phép đối xứng nhiều nhất có thể, phạm trù được gọi là modula. Cột mốc của F25 là một định lý của Bruillard, Ng, Rowell và Wang (2016): với mỗi $n$, chỉ có hữu hạn phạm trù modula có $n$ vật đơn, sai khác một tương đương. F25 cần cả A9.
 
 ## A11 Nhóm đại số
 
@@ -22,7 +22,7 @@ Chương 11 định nghĩa một lược đồ nhóm afin trên một trường 
 
 ## G12 Nhóm Lie
 
-Mục 10.7 nêu tên định lý Tannaka cho các nhóm compact. G12 có định lý Peter-Weyl, mà định lý đó dựa vào, và các biểu diễn bất khả quy của các nhóm compact cùng công thức đặc trưng Weyl. Nếu bạn thích Chương 10 và muốn thấy các nhóm không hữu hạn, hãy đọc G12 tiếp theo. Nó cần G4, G5, A9 và N7, và không cần cuốn sách này.
+Mục 10.7 nêu tên định lý Tannaka cho các nhóm compact. G12 có định lý Peter-Weyl, là chỗ dựa của định lý Tannaka ấy, và các biểu diễn bất khả quy của các nhóm compact cùng công thức đặc trưng Weyl. Nếu bạn thích Chương 10 và muốn thấy các nhóm không hữu hạn, hãy đọc G12 tiếp theo. Nó cần G4, G5, A9 và N7, và không cần cuốn sách này.
 
 ## G18 Tôpô số chiều thấp
 
@@ -43,8 +43,8 @@ Các cuốn sách sau bao phủ phần lớn nội dung của cuốn này, mỗi
 - P. Etingof, S. Gelaki, D. Nikshych và V. Ostrik, *Tensor Categories* [@etingof2015], là cuốn sách chuẩn. Nó đi xa hơn nhiều so với các Phần II và IV. Cuốn sách này dùng các quy ước của nó cho các vật đối ngẫu.
 - C. Kassel, *Quantum Groups* [@kassel1995], gần với các Chương 4, 5 và 9. Nó dẫn từ các đại số Hopf tới các phạm trù bện và tới các bất biến của nút.
 - C. Heunen và J. Vicary, *Categories for Quantum Theory* [@heunenvicary2019], dạy các biểu đồ dây bằng cách dùng chúng ở mỗi trang, với các ví dụ từ thông tin lượng tử.
-- G. M. Kelly, *Basic Concepts of Enriched Category Theory* [@kelly1982], là tài liệu tra cứu cho Chương 7. Nó được đọc miễn phí, và nó cô đọng.
+- G. M. Kelly, *Basic Concepts of Enriched Category Theory* [@kelly1982], là tài liệu tra cứu cho Chương 7. Bạn có thể đọc nó miễn phí, và nó cô đọng.
 - W. C. Waterhouse, *Introduction to Affine Group Schemes* [@waterhouse1979], nói về các nhóm của Chương 11 bằng đại số giao hoán, và nó có các sự kiện về tính phẳng mà cuốn sách này không cần.
-- P. Deligne và J. S. Milne, *Tannakian Categories* [@delignemilne1982], là bài báo có cột mốc. Sau Chương 11, bạn có thể đọc hai mục đầu của nó.
+- P. Deligne và J. S. Milne, *Tannakian Categories* [@delignemilne1982], là bài báo chứa định lý cột mốc của cuốn sách này. Sau Chương 11, bạn có thể đọc hai mục đầu của nó.
 
 Hãy lấy một chứng minh của cuốn sách này mà bạn thấy dài, và vẽ lại nó thành một chuỗi hình vẽ. Đánh dấu bước dùng một tính chất đặc biệt của phạm trù, chẳng hạn một phép đối xứng hay một vật đối ngẫu. Các bước khác đúng ở mọi nơi. Một bạn đọc tách được hai loại này sẽ biết một định lý có thể đi tiếp tới đâu.
