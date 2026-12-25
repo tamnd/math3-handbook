@@ -10,9 +10,9 @@ For AES-128 one pair leaves about one wrong key, and two pairs leave none in pra
 
 ## Why DES ended
 
-The Data Encryption Standard, DES, was the standard of the United States from 1977 to 2005. It is a Feistel network. Such a cipher cuts a block into two halves $(L, R)$ of the same length. One **Feistel round** with the round key $k_i$ and the round function $f$ is
+The Data Encryption Standard, DES, was the standard of the United States from 1977 to 2005. It is a Feistel network. Such a cipher cuts a block into two halves $(L, R)$ of the same length. One Feistel round with the round key $k_i$ and the round function $f$ is
 $$ (L, R) \mapsto \bigl(R,\; L \oplus f(k_i, R)\bigr) . $$ {#eq:symc-feistel}
-The half $R$ comes out unchanged. So whoever knows $k_i$ can compute $f(k_i, R)$ again and add it a second time, which gives $L$ back. This works for every function $f$, also when $f$ itself cannot be inverted. A **Feistel network** is several such rounds in a row, and it is decrypted by undoing the rounds, the last one first.
+The half $R$ comes out unchanged. So whoever knows $k_i$ can compute $f(k_i, R)$ again and add it a second time, which gives $L$ back. This works for every function $f$, also when $f$ itself cannot be inverted. A Feistel network is several such rounds in a row, and it is decrypted by undoing the rounds, the last one first.
 
 DES has 16 rounds, blocks of 64 bits and keys of 56 bits. Its rounds have stood up well. Its key was too short from the first day. In 1977 Diffie and Hellman described a machine of one million chips that would try all keys in a day, and they put its price at 20 million dollars [@diffiehellman1977]. In 1998 a machine for less than 250,000 dollars found a key in 56 hours [@eff1998].
 

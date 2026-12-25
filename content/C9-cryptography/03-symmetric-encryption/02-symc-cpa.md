@@ -41,7 +41,7 @@ A long message is also covered. Cut it into $q$ parts and encrypt each part. Two
 
 ## Encryption with a pseudorandom function
 
-Now we build a cipher that passes. A keyed function $F_k \colon \{0, 1\}^n \to \{0, 1\}^{\ell}$ is a **pseudorandom function** if no efficient distinguisher $\mathcal{D}$ tells it from a uniform random function $R$, except with negligible advantage. Here $\mathcal{D}$ may ask for values at places of its choice, and its advantage is $\lvert \Pr[\mathcal{D}^{F_k} = 1] - \Pr[\mathcal{D}^{R} = 1] \rvert$. The function gives a pad for each input. So choose the input at random and send it along:
+Now we build a cipher that passes. A keyed function $F_k \colon \{0, 1\}^n \to \{0, 1\}^{\ell}$ is a pseudorandom function if no efficient distinguisher $\mathcal{D}$ tells it from a uniform random function $R$, except with negligible advantage. Here $\mathcal{D}$ may ask for values at places of its choice, and its advantage is $\lvert \Pr[\mathcal{D}^{F_k} = 1] - \Pr[\mathcal{D}^{R} = 1] \rvert$. The function gives a pad for each input. So choose the input at random and send it along:
 $$ \mathrm{Enc}(k, m) = \bigl(r,\; F_k(r) \oplus m\bigr) \ \text{ with } r \leftarrow \{0, 1\}^n, \qquad \mathrm{Dec}(k, (r, y)) = F_k(r) \oplus y . $$ {#eq:symc-prf-encryption}
 
 ::: theorem thm:symc-prf-encryption (Encryption with a pseudorandom function)

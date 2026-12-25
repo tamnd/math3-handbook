@@ -10,7 +10,7 @@ $$ \mathrm{Enc}(k, m) = G(k) \oplus m, \qquad \mathrm{Dec}(k, c) = G(k) \oplus c
 The word $G(k)$ is the pad.
 :::
 
-A shorter message uses the start of the pad. The cipher is only as good as $G$. The function $G$ is a **secure pseudorandom generator** if no efficient distinguisher tells $G(k)$, for a uniform $k$, from a uniform word of the same length, except with negligible advantage.
+A shorter message uses the start of the pad. The cipher is only as good as $G$. The function $G$ is a secure pseudorandom generator if no efficient distinguisher tells $G(k)$, for a uniform $k$, from a uniform word of the same length, except with negligible advantage.
 
 ::: proposition prop:symc-stream-secure (One message under a generated pad)
 If $G$ is a secure pseudorandom generator, then its stream cipher is secure for one message.

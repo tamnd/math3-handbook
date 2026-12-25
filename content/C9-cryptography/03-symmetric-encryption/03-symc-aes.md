@@ -10,7 +10,7 @@ A **block cipher** with block length $n$ and key length $\kappa$ is a function $
 The advantage of a distinguisher $\mathcal{D}$ against $E$ is $\lvert \Pr[\mathcal{D}^{E_k} = 1] - \Pr[\mathcal{D}^{P} = 1] \rvert$, with a uniform key $k$ and a uniform random permutation $P$ of $\{0, 1\}^n$. It may ask for values at blocks of its choice.
 :::
 
-If the lengths $n$ and $\kappa$ grow with the parameter $\lambda$, then $E$ is called a **pseudorandom permutation** if this advantage is negligible for each efficient distinguisher. A real block cipher has two fixed numbers in place of $\lambda$. For fixed sizes the word negligible says nothing. We say instead how large the advantage can be for a given time and number of queries. For a good block cipher the best known method should be no faster than trying the keys. A block cipher is a building block. How it encrypts a long text is the subject of @sec:symc-modes.
+If the lengths $n$ and $\kappa$ grow with the parameter $\lambda$, then $E$ is called a pseudorandom permutation if this advantage is negligible for each efficient distinguisher. A real block cipher has two fixed numbers in place of $\lambda$. For fixed sizes the word negligible says nothing. We say instead how large the advantage can be for a given time and number of queries. For a good block cipher the best known method should be no faster than trying the keys. A block cipher is a building block. How it encrypts a long text is the subject of @sec:symc-modes.
 
 ## The rounds of AES
 
