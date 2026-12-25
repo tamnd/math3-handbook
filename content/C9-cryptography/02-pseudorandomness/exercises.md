@@ -83,7 +83,7 @@ Let $p$ be an odd prime with a primitive root $g$, and write each unit as $y = g
 1. Show that the last bit of $x$ is easy to find from $y$, with @thm:qres-euler-criterion.
 2. Let $y = g^{2t}$ with $0 \le t < (p - 1)/2$. Show that the two square roots of $y$ are $g^t$ and $g^{t + (p - 1)/2}$, and that $h$ tells them apart.
 3. Let an oracle compute $h(x)$ from $y$ without error. Find all of $x$ with about $\log_2 p$ questions, square roots by @alg:qres-sqrt and part 1.
-4. Explain how Blum and Micali use the questions $y g^{c}$ for random $c$ when the oracle is right only for $\frac12 + \varepsilon$ of the units.
+4. Let the oracle be right only for $\frac12 + \varepsilon$ of the units. Explain why the questions $y g^{c}$ for random $c$ help, and which difficulty remains.
 :::
 
 ::: exercise exr:owfn-weak-strong {level=4 source=goldreich2001}
