@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.9pt" height="137.13pt" viewBox="0 0 338.9 137.13">
 <!-- figure p7-smod-mean-map from figs/P7/p7-smod-mean-map.py, function mean_map; fig:smod-mean-map -->
-<metadata id="m3-figure">{"name": "p7-smod-mean-map", "source": "figs/P7/p7-smod-mean-map.py", "function": "mean_map", "labels": ["fig:smod-mean-map"], "sha256": "2f651fe645c753aeffc9d2ace07940e585894edda623cd475d0bda4e9816eb61", "alt": "(a) Một đường cong lồi tăng. Ở bên trái nó gần như là một đường thẳng có hệ số góc 1, và một tiếp tuyến nét đứt có hệ số góc 2.5 chạm nó tại 0.8027. (b) Một đường cong tăng, đi từ độ cao 1 ở bên trái và tăng ngày càng nhanh. Các nét đứt dẫn từ độ cao 2.5 đến đường cong rồi xuống 0.8027."}</metadata>
+<metadata id="m3-figure">{"name": "p7-smod-mean-map", "source": "figs/P7/p7-smod-mean-map.py", "function": "mean_map", "labels": ["fig:smod-mean-map"], "sha256": "1638f9c967415e4ff88aa2b8ff6cf00023bfb8506f0541cd6ab41531a6139ef8", "alt": "(a) Một đường cong lồi tăng. Ở bên trái nó gần như là một đường thẳng có hệ số góc 1, và một tiếp tuyến nét đứt có hệ số góc 2.5 chạm nó tại 0.8027. (b) Một đường cong tăng, đi từ độ cao 1 ở bên trái và tăng ngày càng nhanh. Các nét đứt dẫn từ độ cao 2.5 đến đường cong rồi xuống 0.8027."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,7 +122,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 101.74 -114.49 L 101.74 -2.58 " transform="matrix(0.994, 0, 0, -0.994, -0.639, 2.223)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.994, -0.994, 0, 100.456, 6.332)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 36.79 -73.05 L 36.79 -70.07 " transform="matrix(0.994, 0, 0, -0.994, -0.639, 2.223)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 69.28 -73.05 L 69.28 -70.07 " transform="matrix(0.994, 0, 0, -0.994, -0.639, 2.223)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 134.22 -73.05 L 134.22 -70.07 " transform="matrix(0.994, 0, 0, -0.994, -0.639, 2.223)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 100.26 -100.18 L 103.24 -100.18 " transform="matrix(0.994, 0, 0, -0.994, -0.639, 2.223)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 100.26 -42.95 L 103.24 -42.95 " transform="matrix(0.994, 0, 0, -0.994, -0.639, 2.223)"/>
@@ -138,10 +137,6 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="31.516" y="82.425"/>
 <use xlink:href="#glyph-1-1" x="36.648" y="82.425"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="63.796" y="82.409"/>
-<use xlink:href="#glyph-1-2" x="68.928" y="82.409"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="130.895" y="82.409"/>
