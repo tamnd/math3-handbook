@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-mlch-isbell.py in Vietnamese.
+alt:
+  f14-mlch-isbell: "Bên trái: một bảng với các cột m = 0 tới 3 và các hàng n = 0 tới 3. Các hàng của nó là 0, 1, 3, 7, rồi 2, 5, 11, 23, rồi 4, 9, 19, 39, rồi 6, 13, 27, 55. Một mũi tên có tên f nhân g đi từ 2 tới 9. Bên phải: từ 2 = (0, 1), ánh xạ f nhân (g nhân 1) dẫn lên (1, 3) = 13, và ánh xạ (f nhân g) nhân 1 dẫn xuống (1, 1) = 5."

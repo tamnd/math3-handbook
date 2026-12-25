@@ -4773,6 +4773,12 @@ Words of the running text:
 | Easton product; coordinate; full support; lower part and upper part at $\lambda$ | tích Easton; tọa độ; giá đầy đủ; phần dưới và phần trên tại $\lambda$ |
 | class poset; proper class; definable with parameters | poset lớp; lớp thực sự; định nghĩa được với tham số |
 | almost disjoint functions; regressive function; possible cofinalities; gimel function | các hàm hầu rời nhau; hàm lùi; các độ đồng cuối có thể có; hàm gimel |
+| bookkeeping; bookkeeping function; turn; task; pairing function | sổ phân lượt; hàm phân lượt; lượt; nhiệm vụ; hàm ghép cặp |
+| tower; tower number; pseudo-intersection; pseudo-intersection number | tháp; số tháp; giả giao; số giả giao |
+| strong finite intersection property; dominating set; σ-centered | tính chất giao hữu hạn mạnh; tập trội; $\sigma$-có tâm |
+| step, support (of an iteration) | bước; giá (của phép lặp) |
+| splitting (of a surjective homomorphism); generator; basis element | phép tách; phần tử sinh; phần tử cơ sở |
+| supercompact cardinal; measurable cardinal; stationary set | bản số siêu compact; bản số đo được; tập dừng |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
@@ -5057,9 +5063,17 @@ Words that need a choice:
 | local martingale; strict local martingale; localizing sequence | martingale địa phương; martingale địa phương ngặt; dãy địa phương hóa |
 | process of finite variation; quadratic variation process | quá trình có biến phân hữu hạn; quá trình biến phân bậc hai |
 | covariation (of two martingales) | biến phân bậc hai chéo. Hiệp biến is covariant in G4 and is not used here |
+| bracket (of a martingale); mesh (of a partition) | móc, as in móc Poisson; the title and the definition say quá trình biến phân bậc hai; đường kính (của phân hoạch), as in the registry |
+| compensated Poisson process; compensator | quá trình Poisson bù; quá trình bù |
 | progressive (process); elementary process | (quá trình) đo được lũy tiến; quá trình sơ cấp |
 | Itô integral; Itô isometry; Itô's formula; Itô product rule | tích phân Itô; phép đẳng cự Itô; công thức Itô, as in the P4 table of this audit; quy tắc tích Itô. The name keeps its circumflex: Itô |
 | Stratonovich integral; Wiener integral | tích phân Stratonovich; tích phân Wiener |
+| left sum, right sum, midpoint sum, trapezoid sum; left endpoint | tổng trái, tổng phải, tổng trung điểm, tổng hình thang; đầu trái |
+| stopped process; locally bounded; bounded (process) | quá trình được dừng; bị chặn địa phương; bị chặn |
+| associativity (of the integral); martingale transform | tính kết hợp; phép biến đổi martingale, as in P4 |
+| Haar basis, Haar system; dyadic partition; polygon (through a path) | cơ sở Haar, hệ Haar; phân hoạch nhị phân; đường gấp khúc, never đa giác |
+| Wong-Zakai theorem; correction term; chain rule | định lý Wong-Zakai; số hạng hiệu chỉnh; quy tắc dây chuyền |
+| running mean; standard error; exact sampler | trung bình chạy; sai số chuẩn; bộ lấy mẫu chính xác |
 | stochastic exponential; exponential martingale | hàm mũ ngẫu nhiên; martingale mũ, as in P4 Chapter 12 |
 | Bessel process; squared Bessel process | quá trình Bessel; quá trình Bessel bình phương |
 | time change; Lévy's characterization | phép đổi thời gian, as in P4 Chapter 5; đặc trưng Lévy của chuyển động Brown |
@@ -5396,6 +5410,12 @@ Terms that the plan homes, by chapter:
 | 2 | strictification; associahedron | phép ngặt hóa; đa diện kết hợp (associahedron) |
 | 3 | monoidal signature; string diagram | bộ ký hiệu monoidal; biểu đồ dây |
 | 3 | interchange move; progressive plane graph | bước hoán đổi; đồ thị phẳng tiến |
+| 3 | bracketed word; bracketed form (of a layer); bracketed composite | từ có dấu ngoặc; dạng có dấu ngoặc; hợp thành có dấu ngoặc. In Chapter 3 từ alone is a word without brackets |
+| 3 | assignment (of a signature); parallel diagrams; connected diagram | phép gán; biểu đồ song song; biểu đồ liên thông |
+| 3 | exchange lemma; shuffle; mirror image; picture upside down | bổ đề hoán đổi; cách trộn; ảnh gương; hình lộn ngược |
+| 3 | labelling; deformation; region (of a picture) | cách gán nhãn; phép biến dạng; miền |
+| 3 | zigzag equation; bent strand; turn | đẳng thức zigzag; sợi uốn cong; chỗ quay. Đẳng thức tam giác stays the name of F6 |
+| 3 | mate (of a natural transformation); whiskering | đối tác (mate), and the two together một cặp đôi (mates), as in Chapter 1; phép thêm một sợi ở bên cạnh (whiskering). No firm source, both wait for a native reader (#2560) |
 | 4 | module over a monoid object; comonoid object; coalgebra | môđun trên một vật vị nhóm; vật đối vị nhóm; đối đại số |
 | 4 | Sweedler notation; convolution of linear maps | ký hiệu Sweedler; tích chập của các ánh xạ tuyến tính |
 | 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
@@ -5437,6 +5457,17 @@ Words of the running text:
 | functor of points; algebraic matrix group; pro-algebraic group | hàm tử điểm; nhóm ma trận đại số; nhóm đại số xạ ảnh (pro-algebraic) |
 | length of an object; subquotient; symmetric power; exterior power | độ dài của một vật; thương con; lũy thừa đối xứng; lũy thừa ngoài |
 | fusion category; modular category; quantum group; knot | phạm trù hợp nhất; phạm trù modula; nhóm lượng tử; nút |
+| mates (under an adjunction); transpose | cặp đôi; chuyển vị |
+| coboundary; normalized cocycle; transport of structure | đối bờ; đối chu trình chuẩn hóa; chuyển cấu trúc |
+| graded vector space; degree; carry (of an addition) | không gian vectơ phân bậc; bậc; số nhớ |
+| skeleton; skeletal category; opposite category | khung; phạm trù khung; phạm trù đối |
+| quasi-inverse of an equivalence | tựa nghịch đảo; F6 also has tương đương nghịch đảo |
+| route in a diagram; point, edge, face of a graph | đường đi; đỉnh, cạnh, mặt |
+| word; letter; plain word; empty word; mixed word; expansion | từ; chữ; dãy chữ; dãy rỗng; từ hỗn hợp; khai triển. Do not write từ (from) before từ (word): bắt đầu ở từ ... và kết thúc ở từ ... |
+| formal expression; formal morphism; measure of a word; step | biểu thức hình thức; cấu xạ hình thức; độ đo của một từ; bước |
+| module endofunctor; structure map; value at the unit | tự hàm tử môđun; ánh xạ cấu trúc; giá trị tại vật đơn vị |
+| standard map; iterated structure map; exchange map | ánh xạ tiêu chuẩn; ánh xạ cấu trúc lặp; ánh xạ đổi chỗ |
+| normalization (a method of proof); proof assistant; tactic | chuẩn hóa; trợ lý chứng minh; chiến thuật |
 
 Chapter titles: 1 Phạm trù monoidal từ không gian vectơ, tập hợp và hàm tử; 2 Định lý nhất quán của Mac Lane; 3 Biểu đồ dây và vì sao chúng đúng; 4 Vị nhóm, môđun và đại số Hopf trong một phạm trù monoidal; 5 Phạm trù monoidal bện, phạm trù monoidal đối xứng và nhóm bện; 6 Phạm trù đóng, cứng và pivotal; 7 Phạm trù làm giàu; 8 Mút, đối mút, profunctor và tích chập Day; 9 Phạm trù biểu diễn của nhóm và đại số Hopf; 10 Phép dựng lại Tannaka cho nhóm hữu hạn; 11 Phạm trù Tannaka và phép dựng lại các lược đồ nhóm afin; 12 Định lý Deligne về phạm trù tensor trong đặc số không.
 

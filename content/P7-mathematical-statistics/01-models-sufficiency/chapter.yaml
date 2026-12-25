@@ -1,0 +1,5 @@
+title: Statistical models, sufficiency and exponential families
+budget: 34
+concepts: [dominated-model, halmos-savage-lemma, minimal-sufficient-statistic, natural-parameter-space, full-rank-exponential-family, curved-exponential-family, mean-map, boundedly-complete-statistic, bahadur-theorem, ancillary-statistic, basu-theorem, pitman-koopman-darmois-theorem]
+figures: [p7-smod-ten-counts, p7-smod-null-sets, p7-smod-orbits, p7-smod-ratio-shapes, p7-smod-natural-space, p7-smod-mean-map, p7-smod-basu, p7-smod-range, p7-smod-conditional]
+sources: [lehmann1998, lehmannromano2022, halmossavage1949, fisher1922, neyman1935, pitman1936, koopman1936, darmois1935, lehmann1950, basu1955, bahadur1957, barndorffnielsenpedersen1968, mathlib2026]

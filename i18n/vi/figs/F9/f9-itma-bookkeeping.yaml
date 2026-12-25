@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-itma-bookkeeping.py in Vietnamese.
+alt:
+  f9-itma-bookkeeping: "Một hình vuông gồm năm hàng và năm cột với các số từ 0 đến 24. Các hàng có nhãn beta = 0 đến 4 và các cột có nhãn gamma = 0 đến 4. Các số trong hàng thứ nhất là 0, 1, 4, 9, 16 và trong cột thứ nhất là 0, 3, 8, 15, 24. Bốn mũi tên gấp khúc cho thấy đường đi: mỗi mũi tên đi xuống theo một cột đến đường chéo, rồi đi sang trái đến cột thứ nhất."

@@ -6639,6 +6639,216 @@
     vi: [các nhóm Whitehead]
   home: F9/09-martins-axiom/10-itma-whitehead
   prerequisites: [free-abelian-group]
+# F9 Chapter 10: measurable cardinals and Scott's theorem
+- id: complete-ultrafilter
+  term:
+    en: κ-complete ultrafilter
+    vi: siêu lọc κ-đầy đủ
+  forms:
+    en: [κ-complete ultrafilters, countably complete ultrafilter, countably complete ultrafilters]
+    vi: [các siêu lọc κ-đầy đủ, siêu lọc đầy đủ đếm được]
+  home: F9/10-measurable-cardinals/02-msbl-measurable
+  prerequisites: [set-ultrafilter, principal-filter]
+- id: measurable-cardinal
+  term:
+    en: measurable cardinal
+    vi: bản số đo được
+  forms:
+    en: [measurable cardinals]
+    vi: [các bản số đo được]
+  home: F9/10-measurable-cardinals/02-msbl-measurable
+  prerequisites: [complete-ultrafilter, inaccessible-cardinal]
+- id: normal-ultrafilter
+  term:
+    en: normal ultrafilter
+    vi: siêu lọc chuẩn tắc
+  forms:
+    en: [normal ultrafilters]
+    vi: [các siêu lọc chuẩn tắc]
+  home: F9/10-measurable-cardinals/03-msbl-normal
+  prerequisites: [measurable-cardinal, diagonal-intersection, fodor-lemma]
+- id: ultrapower-of-universe
+  term:
+    en: ultrapower of the universe
+    vi: siêu lũy thừa của vũ trụ
+  forms:
+    en: [ultrapowers of the universe]
+    vi: [các siêu lũy thừa của vũ trụ]
+  home: F9/10-measurable-cardinals/04-msbl-ultrapower
+  prerequisites: [ultraproduct, los-theorem, mostowski-collapse, complete-ultrafilter, inner-model]
+- id: elementary-embedding-of-universe
+  term:
+    en: elementary embedding of the universe
+    vi: phép nhúng sơ cấp của vũ trụ
+  forms:
+    en: [elementary embeddings of the universe]
+    vi: [các phép nhúng sơ cấp của vũ trụ]
+  home: F9/10-measurable-cardinals/05-msbl-embedding
+  prerequisites: [elementary-embedding, inner-model, ultrapower-of-universe]
+- id: critical-point-of-embedding
+  term:
+    en: critical point of an elementary embedding
+    vi: điểm tới hạn của phép nhúng sơ cấp
+  forms:
+    en: [critical points of elementary embeddings]
+    vi: [các điểm tới hạn của phép nhúng sơ cấp]
+  home: F9/10-measurable-cardinals/05-msbl-embedding
+  prerequisites: [elementary-embedding-of-universe]
+- id: zero-sharp
+  term:
+    en: zero sharp
+    vi: không thăng
+  home: F9/10-measurable-cardinals/07-msbl-reals-of-l
+  prerequisites: [measurable-cardinal, elementary-substructure]
+- id: woodin-cardinal
+  term:
+    en: Woodin cardinal
+    vi: bản số Woodin
+  forms:
+    en: [Woodin cardinals]
+    vi: [các bản số Woodin]
+  home: F9/10-measurable-cardinals/08-msbl-hierarchy
+  prerequisites: [critical-point-of-embedding]
+- id: supercompact-cardinal
+  term:
+    en: supercompact cardinal
+    vi: bản số siêu compact
+  forms:
+    en: [supercompact cardinals]
+    vi: [các bản số siêu compact]
+  home: F9/10-measurable-cardinals/08-msbl-hierarchy
+  prerequisites: [critical-point-of-embedding]
+# F9 Chapter 11: descriptive set theory and determinacy
+- id: borel-hierarchy
+  term:
+    en: Borel hierarchy
+    vi: phân cấp Borel
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [open-set, countable-set, baire-sequence-space]
+- id: analytic-set
+  term:
+    en: analytic set
+    vi: tập giải tích
+  forms:
+    en: [analytic sets]
+    vi: [các tập giải tích]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [baire-sequence-space, closed-set]
+- id: projective-set
+  term:
+    en: projective set
+    vi: tập xạ ảnh
+  forms:
+    en: [projective sets]
+    vi: [các tập xạ ảnh]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [analytic-set]
+- id: lightface-class
+  term:
+    en: lightface class
+    vi: lớp chữ mảnh
+  forms:
+    en: [lightface classes]
+    vi: [các lớp chữ mảnh]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [projective-set]
+- id: suslin-theorem-borel
+  term:
+    en: "Suslin's theorem"
+    vi: định lý Suslin
+  home: F9/11-descriptive-determinacy/03-dsdt-trees
+  prerequisites: [borel-hierarchy, analytic-set]
+- id: perfect-set-property
+  term:
+    en: perfect set property
+    vi: tính chất tập hoàn hảo
+  home: F9/11-descriptive-determinacy/03-dsdt-trees
+  prerequisites: [countable-set, cantor-set]
+- id: property-of-baire
+  term:
+    en: property of Baire
+    vi: tính chất Baire
+  home: F9/11-descriptive-determinacy/04-dsdt-regularity
+  prerequisites: [open-set, meagre-set]
+- id: shoenfield-absoluteness
+  term:
+    en: Shoenfield absoluteness
+    vi: tính tuyệt đối Shoenfield
+  home: F9/11-descriptive-determinacy/05-dsdt-absoluteness
+  prerequisites: [absolute-formula, lightface-class]
+- id: infinite-game
+  term:
+    en: infinite game
+    vi: trò chơi vô hạn
+  forms:
+    en: [infinite games]
+    vi: [các trò chơi vô hạn]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [baire-sequence-space]
+- id: winning-strategy
+  term:
+    en: winning strategy
+    vi: chiến lược thắng
+  forms:
+    en: [winning strategies]
+    vi: [các chiến lược thắng]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [infinite-game]
+- id: determined-game
+  term:
+    en: determined game
+    vi: trò chơi xác định
+  forms:
+    en: [determined games]
+    vi: [các trò chơi xác định]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [winning-strategy]
+- id: gale-stewart-theorem
+  term:
+    en: Gale-Stewart theorem
+    vi: định lý Gale-Stewart
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [determined-game, open-set, well-order]
+- id: banach-mazur-game
+  term:
+    en: Banach-Mazur game
+    vi: trò chơi Banach-Mazur
+  forms:
+    en: [Banach-Mazur games]
+    vi: [các trò chơi Banach-Mazur]
+  home: F9/11-descriptive-determinacy/08-dsdt-determinacy
+  prerequisites: [infinite-game, meagre-set]
+- id: axiom-of-determinacy
+  term:
+    en: axiom of determinacy
+    vi: tiên đề xác định
+  home: F9/11-descriptive-determinacy/08-dsdt-determinacy
+  prerequisites: [determined-game, axiom-of-choice]
+# F9 Chapter 12: forcing in a proof assistant
+- id: sets-as-trees
+  term:
+    en: sets as trees
+    vi: tập hợp như cây
+  home: F9/12-forcing-proof-assistant/02-fpax-sets
+  prerequisites: [pre-set, universe-of-types]
+- id: deep-embedding
+  term:
+    en: deep embedding
+    vi: phép nhúng sâu
+  forms:
+    en: [deep embeddings]
+    vi: [các phép nhúng sâu]
+  home: F9/12-forcing-proof-assistant/03-fpax-syntax
+  prerequisites: [first-order-formula, first-order-derivation]
+- id: boolean-valued-model
+  term:
+    en: Boolean-valued model
+    vi: mô hình giá trị Boole
+  forms:
+    en: [Boolean-valued models]
+    vi: [các mô hình giá trị Boole]
+  home: F9/12-forcing-proof-assistant/04-fpax-boolean
+  prerequisites: [complete-boolean-algebra, sets-as-trees, boolean-value, forcing-name]
 - id: linear-monoidal-category
   term:
     en: linear monoidal category
@@ -6702,6 +6912,51 @@
     vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
   home: F14/01-monoidal-categories/07-mnct-cocycle
   prerequisites: [group, monoidal-category]
+- id: co-yoneda-lemma
+  term:
+    en: co-Yoneda lemma
+    vi: bổ đề đối Yoneda
+  home: F14/08-coends-day-convolution/03-cody-co-yoneda
+  prerequisites: [yoneda-lemma, coend]
+- id: tensor-product-of-functors
+  term:
+    en: tensor product of functors
+    vi: tích tensor của các hàm tử
+  forms:
+    en: [tensor products of functors]
+    vi: [các tích tensor của các hàm tử]
+  home: F14/08-coends-day-convolution/04-cody-tensor
+  prerequisites: [coend, presheaf]
+- id: profunctor
+  term:
+    en: profunctor
+    vi: profunctor
+  forms:
+    en: [profunctors]
+    vi: [các profunctor]
+  home: F14/08-coends-day-convolution/05-cody-profunctors
+  prerequisites: [coend, hom-functor]
+  mathlib: CategoryTheory.Profunctor
+- id: karoubi-envelope
+  term:
+    en: Karoubi envelope
+    vi: bao Karoubi
+  forms:
+    en: [Karoubi envelopes]
+    vi: [các bao Karoubi]
+  home: F14/08-coends-day-convolution/06-cody-karoubi
+  prerequisites: [functor-category, idempotent-element]
+  mathlib: CategoryTheory.Idempotents.Karoubi
+- id: day-convolution
+  term:
+    en: Day convolution
+    vi: tích chập Day
+  forms:
+    en: [Day convolutions]
+    vi: [các tích chập Day]
+  home: F14/08-coends-day-convolution/07-cody-day
+  prerequisites: [monoidal-category, coend]
+  mathlib: CategoryTheory.MonoidalCategory.DayConvolution
 - id: free-monoidal-category
   term:
     en: free monoidal category
@@ -6748,3 +7003,39 @@
     vi: [các đa diện kết hợp]
   home: F14/02-coherence/08-mlch-rewriting
   prerequisites: [monoidal-category]
+- id: monoidal-signature
+  term:
+    en: monoidal signature
+    vi: bộ ký hiệu monoidal
+  forms:
+    en: [monoidal signatures]
+    vi: [các bộ ký hiệu monoidal]
+  home: F14/03-string-diagrams/02-strd-diagrams
+  prerequisites: [monoidal-category]
+- id: string-diagram
+  term:
+    en: string diagram
+    vi: biểu đồ dây
+  forms:
+    en: [string diagrams]
+    vi: [các biểu đồ dây]
+  home: F14/03-string-diagrams/02-strd-diagrams
+  prerequisites: [monoidal-signature]
+- id: interchange-move
+  term:
+    en: interchange move
+    vi: bước hoán đổi
+  forms:
+    en: [interchange moves]
+    vi: [các bước hoán đổi]
+  home: F14/03-string-diagrams/03-strd-interchange
+  prerequisites: [string-diagram]
+- id: progressive-plane-graph
+  term:
+    en: progressive plane graph
+    vi: đồ thị phẳng tiến
+  forms:
+    en: [progressive plane graphs]
+    vi: [các đồ thị phẳng tiến]
+  home: F14/03-string-diagrams/05-strd-isotopy
+  prerequisites: [string-diagram]

@@ -4,17 +4,42 @@ of ones. Its four largest eigenvalues are 65.39, 75.44, 86.91 and 100.
 
 In exact arithmetic Lanczos stops at k = 30 with the 30 eigenvalues. In floating point the program finds two Ritz
 values within 1e-8 of 100 at k = 30, three at k = 50, four at k = 60 and five at k = 80: copies of an eigenvalue
-that has already converged. At k = 80 the four largest eigenvalues have 4, 4, 5 and 5 copies, written at the right."""
+that has already converged. At k = 80 the four largest eigenvalues have 4, 4, 5 and 5 copies, written at the right.
+
+The copies are an effect of rounding, so a dot product of BLAS, which rounds in another order on another machine,
+changes their number. Here each operation has one result on every machine: single products, sums and quotients, the
+powers of 0.9 rounded once from an exact fraction, and dot products as the rounded sum math.fsum of the products."""
+
+import math
+from fractions import Fraction
 
 import numpy as np
 
-from _arn import diag_op, lanczos, ritz
+from _arn import ritz
 from mhb.figlib import WIDE, figure
 
 N, KMAX = 30, 80
-LAM = np.array([0.1 + i / (N - 1) * (100 - 0.1) * 0.9 ** (N - 1 - i) for i in range(N)])
+LAM = [0.1 + i / (N - 1) * (100 - 0.1) * float(Fraction(0.9) ** (N - 1 - i)) for i in range(N)]
 assert [round(x, 2) for x in LAM[-4:]] == [65.39, 75.44, 86.91, 100.0]
-ALPHA, BETA, _ = lanczos(diag_op(LAM), np.ones(N), KMAX)
+
+
+def dot(a, b):
+    return math.fsum(x * y for x, y in zip(a, b))
+
+
+def lanczos(d, k):
+    """k steps of plain Lanczos for the diagonal matrix d from the vector of ones."""
+    v, old, alpha, beta = [1 / math.sqrt(len(d))] * len(d), [0.0] * len(d), [], [0.0]
+    for _ in range(k):
+        w = [x * y - beta[-1] * z for x, y, z in zip(d, v, old)]
+        alpha.append(dot(v, w))
+        w = [x - alpha[-1] * y for x, y in zip(w, v)]
+        beta.append(math.sqrt(dot(w, w)))
+        old, v = v, [x / beta[-1] for x in w]
+    return np.array(alpha), np.array(beta[1:])
+
+
+ALPHA, BETA = lanczos(LAM, KMAX)
 RITZ = {k: ritz(ALPHA, BETA, k) for k in range(1, KMAX + 1)}
 COPIES = {k: int(np.sum(np.abs(RITZ[k] - 100) < 1e-8)) for k in (30, 50, 60, 80)}
 assert COPIES == {30: 2, 50: 3, 60: 4, 80: 5}, COPIES
