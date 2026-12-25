@@ -5180,6 +5180,17 @@ Words of the running text:
 | functor of points; algebraic matrix group; pro-algebraic group | hàm tử điểm; nhóm ma trận đại số; nhóm đại số xạ ảnh (pro-algebraic) |
 | length of an object; subquotient; symmetric power; exterior power | độ dài của một vật; thương con; lũy thừa đối xứng; lũy thừa ngoài |
 | fusion category; modular category; quantum group; knot | phạm trù hợp nhất; phạm trù modula; nhóm lượng tử; nút |
+| mates (under an adjunction); transpose | cặp đôi; chuyển vị |
+| coboundary; normalized cocycle; transport of structure | đối bờ; đối chu trình chuẩn hóa; chuyển cấu trúc |
+| graded vector space; degree; carry (of an addition) | không gian vectơ phân bậc; bậc; số nhớ |
+| skeleton; skeletal category; opposite category | khung; phạm trù khung; phạm trù đối |
+| quasi-inverse of an equivalence | tựa nghịch đảo; F6 also has tương đương nghịch đảo |
+| route in a diagram; point, edge, face of a graph | đường đi; đỉnh, cạnh, mặt |
+| word; letter; plain word; empty word; mixed word; expansion | từ; chữ; dãy chữ; dãy rỗng; từ hỗn hợp; khai triển. Do not write từ (from) before từ (word): bắt đầu ở từ ... và kết thúc ở từ ... |
+| formal expression; formal morphism; measure of a word; step | biểu thức hình thức; cấu xạ hình thức; độ đo của một từ; bước |
+| module endofunctor; structure map; value at the unit | tự hàm tử môđun; ánh xạ cấu trúc; giá trị tại vật đơn vị |
+| standard map; iterated structure map; exchange map | ánh xạ tiêu chuẩn; ánh xạ cấu trúc lặp; ánh xạ đổi chỗ |
+| normalization (a method of proof); proof assistant; tactic | chuẩn hóa; trợ lý chứng minh; chiến thuật |
 
 Chapter titles: 1 Phạm trù monoidal từ không gian vectơ, tập hợp và hàm tử; 2 Định lý nhất quán của Mac Lane; 3 Biểu đồ dây và vì sao chúng đúng; 4 Vị nhóm, môđun và đại số Hopf trong một phạm trù monoidal; 5 Phạm trù monoidal bện, phạm trù monoidal đối xứng và nhóm bện; 6 Phạm trù đóng, cứng và pivotal; 7 Phạm trù làm giàu; 8 Mút, đối mút, profunctor và tích chập Day; 9 Phạm trù biểu diễn của nhóm và đại số Hopf; 10 Phép dựng lại Tannaka cho nhóm hữu hạn; 11 Phạm trù Tannaka và phép dựng lại các lược đồ nhóm afin; 12 Định lý Deligne về phạm trù tensor trong đặc số không.
 
