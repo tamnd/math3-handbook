@@ -96,6 +96,35 @@ The ladder for $n = 11 = 1011_2$ on $-31v^2 = u^3 - 33u^2 + u$ over $\mathbb{F}_
 :::
 
 ```go file=examples/C9/curves/edwards.go region=xladder
+// XLadder is u(nP) from u = u(P) by the ladder on one coordinate. The
+// registers hold R0 = mP and R1 = (m+1)P as pairs (X : Z), and every digit
+// costs one doubling and one addition. It returns ok = false if nP = O.
+func (M Montgomery) XLadder(n, u int64) (un int64, ok bool) {
+    p, a := M.P, M.A
+    dbl := func(x, z int64) (int64, int64) {
+        s, t := Mod(x*x-z*z, p), Mod(x*x+a*x%p*z+z*z, p)
+        return s * s % p, 4 * x % p * z % p * t % p
+    }
+    add := func(x0, z0, x1, z1 int64) (int64, int64) {
+        f := Mod(x0-z0, p) * Mod(x1+z1, p) % p
+        g := Mod(x0+z0, p) * Mod(x1-z1, p) % p
+        return (f + g) * (f + g) % p, u * Mod(f-g, p) % p * Mod(f-g, p) % p
+    }
+    x0, z0, x1, z1 := int64(1), int64(0), Mod(u, p), int64(1)
+    for i := 62; i >= 0; i-- {
+        if n>>uint(i)&1 == 0 {
+            x1, z1 = add(x0, z0, x1, z1)
+            x0, z0 = dbl(x0, z0)
+        } else {
+            x0, z0 = add(x0, z0, x1, z1)
+            x1, z1 = dbl(x1, z1)
+        }
+    }
+    if z0 == 0 {
+        return 0, false
+    }
+    return x0 * Inv(z0, p) % p, true
+}
 ```
 
 Curve25519 is the Montgomery curve $v^2 = u^3 + 486662u^2 + u$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$, and the exchange X25519 runs this ladder on $u$ [@bernstein2006]. NIST lists it, and the twisted Edwards curve Edwards25519, $-x^2 + y^2 = 1 + dx^2y^2$ with $d = -121665/121666$, as curves of 128 bits of security [@sp800186, Table 1]. The standard maps one to the other by @eq:eccp-psi, and it notes that $d$ is not a square. Edwards25519 is the curve of the signature scheme EdDSA, which Chapter 8 builds.

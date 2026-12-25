@@ -55,6 +55,71 @@ $$ f_{i+j,P} = f_{i,P}\, f_{j,P}\, \frac{\ell_{iP,jP}}{v_{(i+j)P}} , $$ {#eq:ecc
 which holds for this reason. By T4, $f_{i,P}$ has the divisor $i(P) - (iP) - (i - 1)(O)$, and the line and the vertical add $(iP) + (jP) - ((i+j)P) - (O)$. So both sides have the divisor $(i+j)(P) - ((i+j)P) - (i+j-1)(O)$. Both are products of lines $y - \lambda x - c$ and verticals $x - x_R$, so both have the same leading coefficient at $O$, and their quotient is a function without zeros and poles that is 1 at $O$, that is, the constant 1. So $f_{n,P}(Q)$ costs at most $2\log_2 n$ steps, as for double and add. The program checks that the two methods give the same values on the example below.
 
 ```go file=examples/C9/curves/pairing.go region=miller
+// line is the value at Q of the line through R and S, the tangent if
+// R = S, written y - lambda x - c; it is x - x(R) when the line is vertical.
+func (E Curve2) line(R, S, Q Point2) F2 {
+    F := E.F
+    if E.opposite(R, S) {
+        return F.Sub(Q.X, R.X)
+    }
+    l := E.slope(R, S)
+    return F.Sub(F.Sub(Q.Y, R.Y), F.Mul(l, F.Sub(Q.X, R.X)))
+}
+
+// vert is x - x(R) at Q, and 1 for R = O.
+func (E Curve2) vert(R, Q Point2) F2 {
+    if R.Inf {
+        return One
+    }
+    return E.F.Sub(Q.X, R.X)
+}
+
+// Miller returns f_{n,P}(Q) for P of order n. It follows the binary digits
+// of n with f_{i+j,P} = f_{i,P} f_{j,P} l_{iP,jP} / v_{(i+j)P}, so it takes
+// at most 2 log2(n) steps. It returns ok = false if Q is a zero or a pole
+// of a factor, which happens only when Q lies in the group of P.
+func (E Curve2) Miller(n int64, P, Q Point2) (f F2, ok bool) {
+    F := E.F
+    L := 0
+    for n>>uint(L+1) > 0 {
+        L++
+    }
+    f, T := One, P
+    step := func(S Point2) bool { // multiply f by l_{T,S}/v_{T+S} at Q
+        U := E.Add(T, S)
+        num, den := E.line(T, S, Q), E.vert(U, Q)
+        if num == (F2{}) || den == (F2{}) {
+            return false
+        }
+        f, T = F.Mul(f, F.Mul(num, F.Inv(den))), U
+        return true
+    }
+    for i := L - 1; i >= 0; i-- {
+        f = F.Mul(f, f)
+        if !step(T) {
+            return F2{}, false
+        }
+        if n>>uint(i)&1 == 1 && !step(P) {
+            return F2{}, false
+        }
+    }
+    return f, T.Inf
+}
+
+// Weil returns e_n(P, Q) = (-1)^n f_{n,P}(Q) / f_{n,Q}(P), for P and Q of
+// order n with Q not in the group of P.
+func (E Curve2) Weil(n int64, P, Q Point2) (F2, bool) {
+    a, ok1 := E.Miller(n, P, Q)
+    b, ok2 := E.Miller(n, Q, P)
+    if !ok1 || !ok2 {
+        return F2{}, false
+    }
+    e := E.F.Mul(a, E.F.Inv(b))
+    if n%2 == 1 {
+        e = E.F.Neg(e)
+    }
+    return e, true
+}
 ```
 
 ## The attack
@@ -82,6 +147,46 @@ A search through the 17 powers of $\zeta$ finds $\zeta^{11} = \eta$, so $Q = 11P
 The program `MOV` runs these steps and searches the powers of $\zeta$, which only a toy $n$ allows. It solved all 17 logarithms in the group of $P$. The case $m = 0$ needs no point, and for the other 16 it drew 17 random points in total.
 
 ```go file=examples/C9/curves/pairing.go region=mov
+// MOV finds m with Q = mP for a point P of E(F_p) of prime order n, when
+// n divides p + 1 and not p - 1, so that the embedding degree is 2. It
+// moves the problem into F_{p^2} with the Weil pairing and solves it there
+// by search, which only a toy n allows. It also returns the number of
+// random points that it tried.
+func MOV(E Curve, P, Q Point, n int64, rng *rand.Rand) (m int64, tries int) {
+    if Q.Inf {
+        return 0, 0
+    }
+    p, E2 := E.M, Over2(E)
+    a := p + 1 - E.Count()
+    N := p*p + 1 - (a*a - 2*p) // #E(F_{p^2}), by alpha^2 + conj(alpha)^2 = a^2 - 2p
+    h := N
+    for h%n == 0 {
+        h /= n
+    }
+    for {
+        tries++
+        T := E2.Mul(h, E2.Random(rng)) // a point of order a power of n
+        if T.Inf {
+            continue
+        }
+        for U := E2.Mul(n, T); !U.Inf; U = E2.Mul(n, T) {
+            T = U
+        }
+        if T.X.B == 0 && T.Y.B == 0 {
+            continue // T lies in E(F_p), so in the group of P
+        }
+        zeta, _ := E2.Weil(n, Lift(P), T) // a primitive n-th root of 1
+        eta, _ := E2.Weil(n, Lift(Q), T)  // eta = zeta^m
+        z := One
+        for m = 0; m < n; m++ {
+            if z == eta {
+                return m, tries
+            }
+            z = E2.F.Mul(z, zeta)
+        }
+        panic("no logarithm: the input is not as required")
+    }
+}
 ```
 
 ## What the attack means for the choice of curves

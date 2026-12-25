@@ -72,6 +72,28 @@ $$ \lambda = \texttt{0x5363ad4c c05c30e0 a5261c02 8812645a 122e22ea 20816678 df0
 with $\lambda G = (\beta x_G, y_G)$, and a basis of $\Lambda$ with entries of 126 to 129 bits. Over 1000 random scalars the halves have at most 128 bits, in line with $\sqrt{2n} \approx 2^{128.5}$. The decomposition is short:
 
 ```go file=examples/C9/curves/glv.go region=decompose
+// roundDiv is the integer nearest to a/b, for b > 0.
+func roundDiv(a, b *big.Int) *big.Int {
+    t := new(big.Int).Lsh(a, 1)
+    t.Add(t, b)
+    return t.Div(t, new(big.Int).Lsh(b, 1)) // floor((2a + b) / 2b)
+}
+
+// Decompose writes k = k1 + k2 Lambda mod N with short k1, k2: it solves
+// (k, 0) = c1 V1 + c2 V2 over the rationals, rounds c1 and c2, and returns
+// (k, 0) - c1 V1 - c2 V2, a lattice translate of (k, 0).
+func (E BigCurve) Decompose(k *big.Int) (k1, k2 *big.Int) {
+    v1, v2 := E.V1, E.V2
+    det := new(big.Int).Mul(v1[0], v2[1])
+    det.Sub(det, new(big.Int).Mul(v1[1], v2[0])) // det = N
+    c1 := roundDiv(new(big.Int).Mul(k, v2[1]), det)
+    c2 := roundDiv(new(big.Int).Neg(new(big.Int).Mul(k, v1[1])), det)
+    k1 = new(big.Int).Sub(k, new(big.Int).Mul(c1, v1[0]))
+    k1.Sub(k1, new(big.Int).Mul(c2, v2[0]))
+    k2 = new(big.Int).Neg(new(big.Int).Mul(c1, v1[1]))
+    k2.Sub(k2, new(big.Int).Mul(c2, v2[1]))
+    return k1, k2
+}
 ```
 
 The method needs an endomorphism that is cheap and is not a multiplication by a small integer. Curves of the form $y^2 = x^3 + b$ with $p \equiv 1 \pmod 3$, and $y^2 = x^3 + ax$ with $p \equiv 1 \pmod 4$ and $\phi(x, y) = (-x, iy)$, have one. Both kinds have complex multiplication, the theme of T4, Chapter 10. Such curves have extra structure, and Section 7.5 shows that structure can be dangerous. NIST allows secp256k1 for blockchain uses and lists it at the strength of 128 bits [@sp800186, Appendix H.2].
