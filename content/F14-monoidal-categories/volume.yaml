@@ -3,7 +3,7 @@ title: Monoidal Categories
 slug: monoidal-categories
 level: graduate
 year: 5
-budget: 400
+budget: 425
 prerequisites: [F6, A8]
 lean_lib: F14
 chapters:
