@@ -9,4 +9,4 @@ year: 2002
 pages: 223-249
 doi: 10.1007/s00145-002-0133-9
 open: false
-note: Shows that the proof of security for OAEP in its first paper does not hold in general, and gives a repaired proof for RSA with e = 3.
+note: Shows that the first proof of security for OAEP does not hold in general, and that RSA-OAEP is still secure in the random oracle model because of special algebraic properties of the RSA function.
