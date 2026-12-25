@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cắt một quỹ đạo Brown trên $[0, 1]$ thành nhiều đoạn nhỏ, bình phương các số gia rồi cộng lại. Tổng này gần bằng $1$, và nó vẫn gần bằng $1$ khi bạn cắt mịn hơn. Với một hàm trơn, cũng tổng ấy dần tới $0$. Chương này cho thấy hiện tượng thứ nhất là quy luật chung của một lớp lớn các quá trình ngẫu nhiên, các martingale địa phương liên tục, và giới hạn của các tổng là một quá trình $\langle M \rangle_t$, gọi là móc (bracket). Móc là đồng hồ của giải tích ngẫu nhiên: Chương 2 dùng nó để dựng tích phân ngẫu nhiên, và Chương 4 cho thấy một martingale địa phương liên tục là một chuyển động Brown chạy theo đồng hồ $\langle M \rangle_t$.
+Cắt một quỹ đạo Brown trên $[0, 1]$ thành nhiều đoạn nhỏ, bình phương các số gia rồi cộng lại. Tổng này gần bằng $1$, và nó vẫn gần bằng $1$ khi bạn cắt mịn hơn. Với một hàm trơn, chính tổng ấy dần tới $0$. Chương này cho thấy hiện tượng thứ nhất là quy luật chung của một lớp lớn các quá trình ngẫu nhiên, các martingale địa phương liên tục, và giới hạn của các tổng là một quá trình $\langle M \rangle_t$, gọi là móc (bracket). Móc là đồng hồ của giải tích ngẫu nhiên: Chương 2 dùng nó để dựng tích phân ngẫu nhiên, và Chương 4 cho thấy một martingale địa phương liên tục là một chuyển động Brown chạy theo đồng hồ $\langle M \rangle_t$.
 
 @fig:qvs-partition cho thấy một cách cắt như vậy thành vài đoạn.
 
@@ -14,7 +14,7 @@ Cắt một quỹ đạo Brown trên $[0, 1]$ thành nhiều đoạn nhỏ, bìn
 Một quỹ đạo Brown trên $[0, 1]$ và phân hoạch thành $8$ đoạn bằng nhau. Các vạch thẳng đứng là các số gia $B_{t_k} - B_{t_{k-1}}$, và đường gấp khúc nét đứt nối các điểm của quỹ đạo ở phía trên các điểm chia. Các tổng trong chương cộng bình phương của các vạch, hoặc cộng độ dài của chúng.
 :::
 
-Trước hết là các công cụ: các quá trình có biến phân hữu hạn, mà theo chúng ta lấy tích phân trên từng quỹ đạo, và các martingale địa phương, là những quá trình trở thành martingale khi dừng theo một dãy thời điểm dừng. Tiếp theo là định lý về móc, biến phân bậc hai chéo và không gian $\mathbb{H}^2$. Chương kết thúc với các semimartingale, là những quá trình mà Chương 2 định nghĩa tích phân theo chúng, và với một quá trình có bước nhảy, ở đó hai cách định nghĩa móc tự nhiên cho hai kết quả khác nhau.
+Trước hết là các công cụ: các quá trình có biến phân hữu hạn, mà theo chúng ta lấy tích phân trên từng quỹ đạo, và các martingale địa phương, là những quá trình trở thành martingale khi dừng theo một dãy thời điểm dừng. Tiếp theo là định lý về móc, biến phân bậc hai chéo (covariation) và không gian $\mathbb{H}^2$. Chương kết thúc với các semimartingale, là những quá trình mà Chương 2 định nghĩa tích phân theo chúng, và với một quá trình có bước nhảy, ở đó hai cách định nghĩa móc tự nhiên cho hai kết quả khác nhau.
 
 ## Mục tiêu
 

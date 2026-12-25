@@ -63,7 +63,7 @@ Cho $(T_n)$ địa phương hóa $M$, và cho $s < t$. Vì $\lvert M_0 \rvert \l
 :::
 
 ::: solution exr:qvs-independent
-Cho $X = (B^1 + B^2)/\sqrt2$. Nó liên tục và thích nghi với $X_0 = 0$, và $X_t - X_s$ độc lập với $\mathcal{F}_s$ với phân phối $N(0, \frac{t - s}{2} + \frac{t - s}{2}) = N(0, t - s)$. Vậy $X$ là một chuyển động Brown đối với bộ lọc, và $\mathbb{E}[X_t^2 - X_s^2 \mid \mathcal{F}_s] = \mathbb{E}[(X_t - X_s)^2] = t - s$ làm cho $X^2 - t$ thành một martingale. Do đó $\langle X \rangle_t = t$, và điều tương tự đúng với $(B^1 - B^2)/\sqrt2$. Theo @exr:qvs-scaling, $\langle B^1 + B^2 \rangle_t = \langle B^1 - B^2 \rangle_t = 2t$, và @eq:qvs-polarization cho $\langle B^1, B^2 \rangle = \frac14 (2t - 2t) = 0$.
+Cho $X = (B^1 + B^2)/\sqrt2$. Nó liên tục và thích nghi với $X_0 = 0$, và $X_t - X_s$ độc lập với $\mathcal{F}_s$ và có phân phối $N(0, \frac{t - s}{2} + \frac{t - s}{2}) = N(0, t - s)$. Vậy $X$ là một chuyển động Brown đối với bộ lọc, và $\mathbb{E}[X_t^2 - X_s^2 \mid \mathcal{F}_s] = \mathbb{E}[(X_t - X_s)^2] = t - s$ làm cho $X^2 - t$ thành một martingale. Do đó $\langle X \rangle_t = t$, và điều tương tự đúng với $(B^1 - B^2)/\sqrt2$. Theo @exr:qvs-scaling, $\langle B^1 + B^2 \rangle_t = \langle B^1 - B^2 \rangle_t = 2t$, và @eq:qvs-polarization cho $\langle B^1, B^2 \rangle = \frac14 (2t - 2t) = 0$.
 :::
 
 ::: solution exr:qvs-bounded-below
@@ -86,7 +86,7 @@ $W$ liên tục với $W_0 = 0$, và $W_t - W_s = \rho (B^1_t - B^1_s) + \sqrt{1
 
 ::: solution exr:qvs-stopped-h2
 1. $M^\tau$ là một martingale địa phương liên tục có giá trị ban đầu $0$, và theo @exr:qvs-stopped-bracket $\langle M^\tau \rangle_\infty = \lim_t \langle M \rangle_{\tau \wedge t} = \langle M \rangle_\tau$. Áp dụng @prop:qvs-h2-bracket cho $M^\tau$.
-2. Theo phần 2 của @prop:ctm-recurrence, quỹ đạo đi vào $(1, \infty)$, nên do tính liên tục nó đến $1$, và $\tau < \infty$. Do đó $B^\tau_t \to B_\tau = 1$. Nếu $B^\tau$ thuộc $\mathbb{H}^2$, thì $0 = B^\tau_0 = \mathbb{E}[B^\tau_\infty \mid \mathcal{F}_0] = 1$. Vậy $B^\tau \notin \mathbb{H}^2$, và theo phần 1, $\mathbb{E}[\tau] = \mathbb{E}[\langle B \rangle_\tau] = \infty$.
+2. Theo phần 2 của @prop:ctm-recurrence, quỹ đạo đi vào $(1, \infty)$, nên do tính liên tục nó đạt tới $1$, và $\tau < \infty$. Do đó $B^\tau_t \to B_\tau = 1$. Nếu $B^\tau$ thuộc $\mathbb{H}^2$, thì $0 = B^\tau_0 = \mathbb{E}[B^\tau_\infty \mid \mathcal{F}_0] = 1$. Vậy $B^\tau \notin \mathbb{H}^2$, và theo phần 1, $\mathbb{E}[\tau] = \mathbb{E}[\langle B \rangle_\tau] = \infty$.
 :::
 
 ::: solution exr:qvs-poisson-rate-three
@@ -109,7 +109,7 @@ là một martingale, và $2 \int_0^t B_s \, ds$ có biến phân hữu hạn, n
 
 ::: solution exr:qvs-converges
 1. Theo @prop:qvs-supermartingale, $M$ là một martingale trên, nên $-M$ là một martingale dưới với $(-M_t)^+ \le c$. Theo @prop:ctm-convergence, $-M_t$ hội tụ hầu chắc chắn tới một giới hạn khả tích.
-2. Theo phần 2 của @prop:ctm-recurrence, quỹ đạo hầu chắc chắn đi vào $(-\infty, -1)$, nên do tính liên tục nó đến $-1$, và $\tau < \infty$. $B^\tau$ là một martingale theo @lem:qvs-stopped, $B^\tau \ge -1$, nên $M \ge 0$, $M_0 = 1$, và $M_t \to 1 + B_\tau = 0$. Vì $\mathbb{E}[M_t] = 1$ với mọi $t$ và $\mathbb{E}[M_\infty] = 0$, $M_t$ không hội tụ trong $L^1$.
+2. Theo phần 2 của @prop:ctm-recurrence, quỹ đạo hầu chắc chắn đi vào $(-\infty, -1)$, nên do tính liên tục nó đạt tới $-1$, và $\tau < \infty$. $B^\tau$ là một martingale theo @lem:qvs-stopped, $B^\tau \ge -1$, nên $M \ge 0$, $M_0 = 1$, và $M_t \to 1 + B_\tau = 0$. Vì $\mathbb{E}[M_t] = 1$ với mọi $t$ và $\mathbb{E}[M_\infty] = 0$, $M_t$ không hội tụ trong $L^1$.
 :::
 
 ::: solution exr:qvs-kw-holder
@@ -138,7 +138,7 @@ Các trung bình sai khác $1$ không quá hai sai số chuẩn $\sqrt{2/n}/\sqr
 :::
 
 ::: solution exr:qvs-lipschitz-lean
-Mỗi số hạng không vượt quá $L^2 (x_{k+1} - x_k)^2 \le L^2 \delta (x_{k+1} - x_k)$, và tổng các bước rút gọn dây chuyền thành $x_n - x_0 = t$ theo `Finset.sum_range_sub`.
+Mỗi số hạng không vượt quá $L^2 (x_{k+1} - x_k)^2 \le L^2 \delta (x_{k+1} - x_k)$, và tổng các bước thu gọn lại thành $x_n - x_0 = t$ theo `Finset.sum_range_sub`.
 
 ```lean
 import Mathlib

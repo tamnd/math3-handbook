@@ -86,7 +86,7 @@ Hãy chứng minh rằng hầu chắc chắn có các phân hoạch $\pi_n$ củ
 :::
 
 ::: exercise exr:qvs-compute-sums {level=2 compute=true}
-Với gói Go, hãy vẽ $1000$ quỹ đạo Brown trên $[0, 1]$ trên một lưới gồm $1000$ bước, và tính $Q(B, \pi_n)$ cho các phân hoạch thành $n = 10$, $100$ và $1000$ đoạn bằng nhau. Hãy so sánh trung bình mẫu và độ lệch chuẩn mẫu của mỗi tổng với $1$ và $\sqrt{2/n}$.
+Với gói Go, hãy mô phỏng $1000$ quỹ đạo Brown trên $[0, 1]$ trên một lưới gồm $1000$ bước, và tính $Q(B, \pi_n)$ cho các phân hoạch thành $n = 10$, $100$ và $1000$ đoạn bằng nhau. Hãy so sánh trung bình mẫu và độ lệch chuẩn mẫu của mỗi tổng với $1$ và $\sqrt{2/n}$.
 :::
 
 ::: exercise exr:qvs-lipschitz-lean {level=2 lean=true}

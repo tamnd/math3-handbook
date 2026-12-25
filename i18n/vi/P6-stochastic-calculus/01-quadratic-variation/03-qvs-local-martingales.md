@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với một quá trình $M$ và một [[stopping-time|thời điểm dừng]] $T$ (@def:ctm-stopping-time), quá trình dừng là $M^T_t = M_{T \wedge t}$. Nó đi theo $M$ cho đến thời điểm $T$ rồi ở lại tại $M_T$. Nhiều quá trình trong cuốn sách này chỉ là martingale sau khi được dừng lại, và các tích phân của Chương 2 là ví dụ chính. Mục này đặt tên cho chúng và cho thấy chúng giống các martingale đến mức nào.
+Với một quá trình $M$ và một [[stopping-time|thời điểm dừng]] $T$ (@def:ctm-stopping-time), quá trình dừng là $M^T_t = M_{T \wedge t}$. Nó đi theo $M$ cho đến thời điểm $T$ rồi giữ nguyên giá trị $M_T$. Nhiều quá trình trong cuốn sách này chỉ trở thành martingale sau khi được dừng lại, và các tích phân của Chương 2 là ví dụ chính. Mục này đặt tên cho chúng và cho thấy chúng giống các martingale đến mức nào.
 
 ::: lemma lem:qvs-stopped (Martingale dừng)
 Cho $M$ là một martingale liên tục và $T$ là một thời điểm dừng. Khi đó $M^T$ là một martingale liên tục.

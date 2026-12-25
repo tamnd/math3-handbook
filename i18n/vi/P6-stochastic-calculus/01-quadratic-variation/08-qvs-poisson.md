@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mọi quá trình cho đến đây đều có quỹ đạo liên tục. Mục này xét một quá trình có bước nhảy, để thấy những phần nào của lý thuyết cần tính liên tục. Chỉ riêng trong mục này, $N$ là một [[poisson-process|quá trình Poisson]] cường độ $\lambda$ (@def:mkv-poisson-process), và $\mathcal{F}_t = \sigma(N_s : s \le t)$. Cho $s < t$. Theo các mục 2 và 3 của @def:mkv-poisson-process, $N_t - N_s$ độc lập với $(N_{s_1}, \ldots, N_{s_k})$ với mọi $s_1 < \cdots < s_k \le s$, nên nó độc lập với $\mathcal{F}_s$ theo @thm:salg-pi-lambda. Nó có phân phối Poisson với trung bình $\lambda (t - s)$, và phương sai của phân phối này cũng là $\lambda (t - s)$. Quá trình bù là $M_t = N_t - \lambda t$.
+Mọi quá trình cho đến đây đều có quỹ đạo liên tục. Mục này xét một quá trình có bước nhảy, để thấy những phần nào của lý thuyết cần tính liên tục. Chỉ riêng trong mục này, $N$ là một [[poisson-process|quá trình Poisson]] cường độ $\lambda$ (@def:mkv-poisson-process), và $\mathcal{F}_t = \sigma(N_s : s \le t)$. Cho $s < t$. Theo các mục 2 và 3 của @def:mkv-poisson-process, $N_t - N_s$ độc lập với $(N_{s_1}, \ldots, N_{s_k})$ với mọi $s_1 < \cdots < s_k \le s$, nên nó độc lập với $\mathcal{F}_s$ theo @thm:salg-pi-lambda. Nó có phân phối Poisson với trung bình $\lambda (t - s)$, và phương sai của phân phối này cũng là $\lambda (t - s)$. Quá trình Poisson bù là $M_t = N_t - \lambda t$.
 
 ::: proposition prop:qvs-poisson-brackets (Hai móc của quá trình Poisson bù)
 1. $M$ là một martingale, và $M_t^2 - \lambda t$ cũng vậy.
@@ -23,7 +23,7 @@ Tổng ở giữa không vượt quá $\lvert \pi \rvert N_t$ và tổng cuối 
 3. $M_t^2 - N_t = (M_t^2 - \lambda t) - (N_t - \lambda t)$ là một hiệu của hai martingale, theo phần 1.
 :::
 
-Viết $[M]_t = N_t$ cho giới hạn của các tổng bình phương, và $\langle M \rangle_t = \lambda t$ cho quá trình tăng liên tục làm cho $M^2 - \langle M \rangle$ thành một martingale. Với một martingale địa phương liên tục, @thm:qvs-bracket nói rằng chúng là cùng một quá trình. Khi có bước nhảy, chúng khác nhau: $[M]$ nhảy ở chỗ $M$ nhảy, còn $\langle M \rangle$ liên tục. Cả $M^2 - [M]$ và $M^2 - \langle M \rangle$ đều là martingale, và hiệu của chúng $N_t - \lambda t = M_t$ là một martingale có biến phân hữu hạn mà không phải hằng. Vậy @thm:qvs-fv-constant sai khi không có tính liên tục, và cùng với nó là tính duy nhất trong @thm:qvs-bracket. @fig:qvs-poisson cho thấy hai móc trên một quỹ đạo.
+Viết $[M]_t = N_t$ cho giới hạn của các tổng bình phương, và $\langle M \rangle_t = \lambda t$ cho quá trình tăng liên tục làm cho $M^2 - \langle M \rangle$ thành một martingale. Với một martingale địa phương liên tục, @thm:qvs-bracket nói rằng chúng là cùng một quá trình. Khi có bước nhảy, chúng khác nhau: $[M]$ nhảy ở chỗ $M$ nhảy, còn $\langle M \rangle$ liên tục. Cả $M^2 - [M]$ và $M^2 - \langle M \rangle$ đều là martingale, và hiệu của chúng $N_t - \lambda t = M_t$ là một martingale có biến phân hữu hạn nhưng không phải là hằng. Vậy @thm:qvs-fv-constant sai khi không có tính liên tục, và cùng với nó là tính duy nhất trong @thm:qvs-bracket. @fig:qvs-poisson cho thấy hai móc trên một quỹ đạo.
 
 ::: figure fig:qvs-poisson {fig=p6-qvs-poisson width=0.95}
 Một quỹ đạo của quá trình Poisson bù $M_t = N_t - 2t$ cường độ $2$ trên $[0, 1]$ (nét liền), nhảy lên $1$ đơn vị tại mỗi bước nhảy và giảm với độ dốc $2$ giữa các bước nhảy. Hàm bậc thang $[M]_t = N_t$ (nét đứt) nhảy cùng với $M$, còn $\langle M \rangle_t = 2t$ (nét chấm) là một đường thẳng.
