@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.33pt" height="136.86pt" viewBox="0 0 375.33 136.86">
 <!-- figure a7-nlst-z-residue from figs/A7/a7-nlst-z-residue.py, function residue; fig:nlst-z-residue -->
-<metadata id="m3-figure">{"name": "a7-nlst-z-residue", "source": "figs/A7/a7-nlst-z-residue.py", "function": "residue", "labels": ["fig:nlst-z-residue"], "sha256": "e1f60a1c234d78915a6d52556b3fdca7743ad499c44d3285d18bc9c11c5ca46e", "alt": "Two pictures. Left: a lower row with the filled points x and x + 1, and an upper row with x^2, x^2 + x and x^2 + 1 as hollow points and x^2 + x + 1 as a filled one. Lines join x^2 to x, x^2 + x to both x and x + 1, and x^2 + 1 to x + 1. Right: three points 1, theta and theta + 1 on a circle, with arrows from 1 to theta, from theta to theta + 1 and from theta + 1 to 1, and the point 0 in the middle without an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "a7-nlst-z-residue", "source": "figs/A7/a7-nlst-z-residue.py", "function": "residue", "labels": ["fig:nlst-z-residue"], "sha256": "fbbbdd096125cc8999cef00aa48c1aa60f64e121c74d993c8a969aa8b0cd5ca8", "alt": "Two pictures. Left: a lower row with the filled points x and x + 1, and an upper row with x^2, x^2 + x and x^2 + 1 as hollow points and x^2 + x + 1 as a filled one. Lines join x^2 to x, x^2 + x to both x and x + 1, and x^2 + 1 to x + 1. Right: three points 1, theta and theta + 1 at the corners of a triangle, with arrows from 1 to theta, from theta to theta + 1 and from theta + 1 to 1, and the point 0 in the middle without an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
