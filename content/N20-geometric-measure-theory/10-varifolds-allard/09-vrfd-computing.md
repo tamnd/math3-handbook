@@ -13,8 +13,7 @@ $$ \frac{\partial \operatorname{area}}{\partial a} = \tfrac12 N \times (c - b) .
 This vector lies in the plane of the triangle, is orthogonal to the opposite side, and points away from it. For a node of a network the gradient is $- \sum_i u_i$. So the gradient is $0$ if and only if each free node is in balance. A free node with three segments then has angles of $120°$.
 
 ::: algorithm alg:vrfd-gradient (Descent for length or area)
-Input: corners $p$, some of them fixed, a list of cells, and numbers $\varepsilon > 0$ and $\sigma > 0$.
-Output: corners $p$ with $|\nabla A(p)| \le \varepsilon$, or a report that a cell became too small.
+Input: corners $p$, some of them fixed, a list of cells, and numbers $\varepsilon > 0$ and $\sigma > 0$. Output: corners $p$ with $|\nabla A(p)| \le \varepsilon$, or a report that a cell became too small.
 
 1. Set $t = 1$.
 2. Compute $A(p)$ and $g = \nabla A(p)$, and set $g = 0$ at the fixed corners.
