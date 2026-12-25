@@ -2,7 +2,7 @@
 title: Conditional laws in an exponential family
 ---
 
-Often one number is of interest and the rest of the parameter is in the way. In an exponential family we can remove the rest: we condition on its statistic.
+Often one number is of interest and the rest of the parameter is in the way. In an exponential family conditioning removes the rest.
 
 ::: theorem thm:smod-conditional-family (Conditioning removes a parameter) {lean="none: Mathlib has no exponential families"}
 Let $\{P_{\theta,\zeta} : (\theta, \zeta) \in \Omega\}$, with $\emptyset \ne \Omega \subseteq \mathbb{R} \times \mathbb{R}^k$, be an exponential family with the densities
@@ -20,7 +20,7 @@ Write $P_0$ for $P_{\theta_0, \zeta_0}$ and $P_0^T$ for the law of $T$ under it.
 $$ P_{\theta,\zeta}(U \in B, \, T \in C) = \int_C c \, e^{\langle \zeta - \zeta_0, t \rangle} \Big( \int_B e^{(\theta - \theta_0) u} \, \lambda(t, du) \Big) P_0^T(dt) . $$ {#eq:smod-joint-law}
 For $B = \mathbb{R}$ this says that the law of $T$ has the density $c \, e^{\langle \zeta - \zeta_0, t \rangle} m_\theta(t)$ with respect to $P_0^T$, which is part 2. Its integral is $1$, so $m_\theta(t) < \infty$ for $P_0^T$-almost all $t$.
 
-The null set may still depend on $\theta$. For each $t$ the set $\{\theta : m_\theta(t) < \infty\}$ is an interval, by @prop:smod-natural-space for the measure $\lambda(t, \cdot)$. Choose a countable set $D \subseteq \Theta_1$ such that each point of $\Theta_1$ lies in $D$ or between two points of $D$. Let $N$ be the set of all $t$ with $m_\theta(t) = \infty$ for some $\theta \in D$. It is a countable union of null sets, and for $t \notin N$ all $m_\theta(t)$ with $\theta \in \Theta_1$ are finite. They are positive too. Let $\kappa_\theta$ be as in @eq:smod-conditional for $t \notin N$, and the unit mass at $0$ for $t \in N$. By @eq:smod-joint-law and part 2
+The null set may still depend on $\theta$. For each $t$ the set $\{\theta : m_\theta(t) < \infty\}$ is an interval, by @prop:smod-natural-space for the measure $\lambda(t, \cdot)$. Choose a countable set $D \subseteq \Theta_1$ such that each point of $\Theta_1$ lies in $D$ or between two points of $D$. Let $N$ be the set of all $t$ with $m_\theta(t) = \infty$ for some $\theta \in D$. It is a null set, and for $t \notin N$ all $m_\theta(t)$ with $\theta \in \Theta_1$ are finite. They are positive too. Let $\kappa_\theta$ be as in @eq:smod-conditional for $t \notin N$, and the unit mass at $0$ for $t \in N$. By @eq:smod-joint-law and part 2
 $$ P_{\theta,\zeta}(U \in B, \, T \in C) = \int_C \kappa_\theta(t, B) \, c \, e^{\langle \zeta - \zeta_0, t \rangle} m_\theta(t) \, P_0^T(dt) = \int_C \kappa_\theta(t, B) \, P_{\theta,\zeta}^T(dt) . $$
 So $\kappa_\theta$ is a regular conditional law of $U$ given $T$, for every $\zeta$ at once.
 :::
@@ -30,7 +30,7 @@ Let $X_1$ and $X_2$ be independent Poisson counts with the means $\lambda_1$ and
 :::
 
 ::: example ex:smod-table (A table with four cells)
-A treatment helped $12$ of $20$ patients, and a placebo helped $5$ of $20$. So the rows of the table are $(12, 8)$ and $(5, 15)$. Let the two numbers of successes $X$ and $Y$ be independent and binomial, with $20$ trials and the chances $p$ and $p'$. The exponent is $\theta x + \zeta (x + y)$, where $\zeta = \ln \frac{p'}{1 - p'}$ and $\psi = e^\theta = \frac{p/(1 - p)}{p'/(1 - p')}$ is the odds ratio. Given $X + Y = 17$, all margins of the table are fixed, and
+Suppose that a treatment helped $12$ of $20$ patients, and a placebo $5$ of $20$. Let the two numbers of successes $X$ and $Y$ be independent and binomial, with the chances $p$ and $p'$. The exponent is $\theta x + \zeta (x + y)$, where $\zeta = \ln \frac{p'}{1 - p'}$ and $\psi = e^\theta = \frac{p/(1 - p)}{p'/(1 - p')}$ is the odds ratio. Given $X + Y = 17$, all margins of the table are fixed, and
 $$ P(X = x \mid X + Y = 17) = \frac{1}{m(\psi)} \binom{20}{x} \binom{20}{17 - x} \psi^x , \qquad 0 \le x \le 17 . $$ {#eq:smod-table}
 For $\psi = 1$ the mean is $8.5$, the value $12$ has the chance $0.0220$, and $12$ or more has the chance $0.0268$. @fig:smod-conditional shows the law for three values of $\psi$.
 :::

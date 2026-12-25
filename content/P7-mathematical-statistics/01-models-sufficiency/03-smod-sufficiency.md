@@ -6,7 +6,7 @@ Ben's machine of @sec:smod-opening is a conditional law without the parameter. F
 
 ## Conditional laws of a vector
 
-P3 proves that a real random variable has a regular conditional law (@thm:cexp-regular-exists). The data are a vector. The next lemma packs a vector into one number.
+A real random variable has a regular conditional law (@thm:cexp-regular-exists). The next lemma packs a vector into one number.
 
 ::: lemma lem:smod-one-number (One number for a vector) {lean="none: Mathlib has the general statement for standard Borel spaces, MeasurableEquiv"}
 For every $k \ge 1$ there are Borel measurable maps $J \colon \mathbb{R}^k \to (0, 1)$ and $K \colon (0, 1) \to \mathbb{R}^k$ with $K(J(x)) = x$ for every $x \in \mathbb{R}^k$.
@@ -27,7 +27,7 @@ Let $B$ be a Borel subset of $\mathbb{R}^k$, let $X$ be a random vector with val
 ::: proof
 Let $\kappa'$ be a regular conditional law of the real variable $J(X)$ given $Y$ (@thm:cexp-regular-exists). For a Borel set $C \subseteq \mathbb{R}^k$ put $\kappa''(y, C) = \kappa'(y, K^{-1}(C))$. Since $X = K(J(X))$, the event $X \in C$ is the event $J(X) \in K^{-1}(C)$. So for every $D \in \mathcal{E}$
 $$ \mathbb{P}(X \in C, Y \in D) = \int_D \kappa''(y, C) \, \mathbb{P}_Y(dy) . $$
-For $C = B$ and $D = E$ the left side is $1$. So the set $E_0 = \{y : \kappa''(y, B) = 1\}$ has $\mathbb{P}(Y \in E_0) = 1$. Let $\kappa(y, \cdot) = \kappa''(y, \cdot)$ for $y \in E_0$. For $y \notin E_0$ let $\kappa(y, \cdot)$ be the unit mass at one fixed point of $B$. This is the kernel that we want.
+For $C = B$ and $D = E$ the left side is $1$. So the set $E_0 = \{y : \kappa''(y, B) = 1\}$ has $\mathbb{P}(Y \in E_0) = 1$. Let $\kappa(y, \cdot) = \kappa''(y, \cdot)$ for $y \in E_0$. For $y \notin E_0$ let $\kappa(y, \cdot)$ be the unit mass at one fixed point of $B$.
 
 Let $\kappa_1$ and $\kappa_2$ be two regular conditional laws of $X$ given $Y$. The laws of $J$ under $\kappa_1(y, \cdot)$ and $\kappa_2(y, \cdot)$ are both regular conditional laws of $J(X)$ given $Y$. By @thm:cexp-regular-exists they agree for almost every $y$. For these $y$ the laws of $K \circ J$ agree too, and these are $\kappa_1(y, \cdot)$ and $\kappa_2(y, \cdot)$.
 :::
@@ -45,10 +45,10 @@ The definition of P2 (@def:pest-sufficient) asks for one function $q_B$ for each
 ::: example ex:smod-ordered (The ordered sample)
 Let $X_1, \ldots, X_n$ be independent real variables, all with the same law $P$, and let $P$ be any probability measure on $\mathbb{R}$. The *ordered sample* is $T = (X_{(1)}, \ldots, X_{(n)})$ with $X_{(1)} \le \cdots \le X_{(n)}$. Let $\kappa(t, B)$ be the share of the $n!$ rearrangements of the vector $t$ that lie in $B$. For each permutation $\sigma$ the vector $X_\sigma = (X_{\sigma(1)}, \ldots, X_{\sigma(n)})$ has the same law as $X$, and it has the same ordered sample. So
 $$ P(X \in B, \, T \in C) = \frac{1}{n!} \sum_\sigma P(X_\sigma \in B, \, T \in C) = \int_C \kappa(t, B) \, P^T(dt) . $$
-The kernel does not depend on $P$. The ordered sample is sufficient for this model, which is not dominated.
+So the ordered sample is sufficient for this model, which is not dominated.
 :::
 
-@fig:smod-orbits shows the sets on which a statistic is constant. The kernel $\kappa(t, \cdot)$ is a law on the set $T = t$.
+The kernel $\kappa(t, \cdot)$ is a law on the set $T = t$, as in @fig:smod-orbits.
 
 ::: figure fig:smod-orbits {fig=p7-smod-orbits width=0.85 panels=2}
 (a) The four results of two tosses, with $1$ for heads. The number of heads cuts them into three sets. In the middle set each result has the conditional chance $\frac12$. (b) Two values $x_1$ and $x_2$ from the law $N(0, \sigma^2)$. The statistic $x_1^2 + x_2^2$ is constant on each circle. The density is constant there too, so for every $\sigma$ the conditional law on a circle is the uniform one.
@@ -65,8 +65,6 @@ Let $F(t, s) = \kappa(t, \{x : J(x) \le s\})$ with $J$ from @lem:smod-one-number
 $$ P_\theta(X' \in B, \, T \in C) = \int_C \mathbb{P}(r(t, U) \in B) \, P_\theta^T(dt) = \int_C \kappa(t, B) \, P_\theta^T(dt) , $$
 which is $P_\theta(X \in B, T \in C)$ by @eq:smod-sufficient.
 :::
-
-Chapter 2 uses this for all decision problems: a person with $T(X)$ and a random number can do whatever a person with $X$ can do.
 
 ## The factorization theorem
 
@@ -101,10 +99,10 @@ $$ p_\theta = g_\theta'(T) \, p^* \qquad \mu\text{-almost everywhere} . $$ {#eq:
 Where $0 < g^*(T) < \infty$, the right side is $g_\theta(T) \, h = p_\theta$. The set $\{g^*(T) = 0\}$ has $p^* = 0$ almost everywhere, so it is a $P^*$-null set. Hence it is $P_\theta$-null, and $p_\theta = 0$ almost everywhere on it. Where $g^*(T) = \infty$, the finite value of $p^*$ forces $h = 0$ almost everywhere, so $p_\theta = g_\theta(T) \, h = 0$. This proves the claim. By @eq:smod-claim $P_\theta(B) = \int_B g_\theta'(T) \, dP^*$ for every $B$, and $T$ is sufficient by @lem:smod-star.
 :::
 
-P2 states the theorem and proves it for countable spaces (@thm:pest-factorization).
+P2 proves this for countable spaces (@thm:pest-factorization).
 
 ::: example ex:smod-uniform-interval (Two numbers for one parameter)
-Let $X_1, \ldots, X_n$ be a sample from the uniform law on $(\theta - \frac12, \theta + \frac12)$, with $\theta \in \mathbb{R}$. Write $x_{(1)}$ and $x_{(n)}$ for the smallest and the largest value. With Lebesgue measure on $\mathbb{R}^n$ the density is
+Let $X_1, \ldots, X_n$ be a sample from the uniform law on $(\theta - \frac12, \theta + \frac12)$, with $\theta \in \mathbb{R}$. With Lebesgue measure on $\mathbb{R}^n$ the density is
 $$ p_\theta(x) = \mathbf{1}\big\{ x_{(n)} - \tfrac12 < \theta < x_{(1)} + \tfrac12 \big\} . $$ {#eq:smod-interval-density}
 So $T(x) = (x_{(1)}, x_{(n)})$ is sufficient, with $h = 1$.
 :::

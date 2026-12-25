@@ -2,7 +2,7 @@
 title: Exponential families
 ---
 
-In P2 an [[exponential-family|exponential family]] is a family on the line. Here the sample space is any measurable space, and the parameter is a vector in its natural form.
+Here an [[exponential-family|exponential family]] lives on any measurable space, and its parameter is a vector in its natural form.
 
 ::: definition def:smod-exponential (Exponential family in natural form)
 Let $\mu$ be a σ-finite measure on $\mathcal{X}$, let $T \colon \mathcal{X} \to \mathbb{R}^k$ and $h \colon \mathcal{X} \to [0, \infty)$ be measurable, and let $\int h \, d\mu > 0$. The **natural parameter space** is
@@ -55,7 +55,7 @@ $$ \nabla A(\eta) = E_\eta T , \qquad \nabla^2 A(\eta) = \operatorname{Cov}_\eta
 :::
 
 ::: proof
-1. Let $F(\eta) = \int e^{\langle \eta, T \rangle} h \, d\mu$. Fix $\eta_0 \in \Xi^\circ$ and $\varepsilon > 0$ such that $\eta_0 + 2\varepsilon\sigma \in \Xi$ for each of the $2^k$ vectors $\sigma$ of signs. Let $T^\beta = T_1^{\beta_1} \cdots T_k^{\beta_k}$, let $\lVert t \rVert_1 = \sum_i \lvert t_i \rvert$, and let no coordinate of $\eta - \eta_0$ be larger than $\varepsilon$ in size. Then $\langle \eta - \eta_0, T \rangle \le \varepsilon \lVert T \rVert_1$. A power is smaller than an exponential function, so with a constant $C_\beta$
+1. Let $F(\eta) = \int e^{\langle \eta, T \rangle} h \, d\mu$. Fix $\eta_0 \in \Xi^\circ$ and $\varepsilon > 0$ such that $\eta_0 + 2\varepsilon\sigma \in \Xi$ for each of the $2^k$ vectors $\sigma$ of signs. Let $T^\beta = T_1^{\beta_1} \cdots T_k^{\beta_k}$, let $\lVert t \rVert_1 = \sum_i \lvert t_i \rvert$, and let no coordinate of $\eta - \eta_0$ be larger than $\varepsilon$ in size. Then $\langle \eta - \eta_0, T \rangle \le \varepsilon \lVert T \rVert_1$. With a constant $C_\beta$
 $$ \lvert T^\beta \rvert \, e^{\langle \eta, T \rangle} \le C_\beta \, e^{\langle \eta_0, T \rangle + 2\varepsilon \lVert T \rVert_1} \le C_\beta \sum_\sigma e^{\langle \eta_0 + 2\varepsilon\sigma, T \rangle} . $$ {#eq:smod-envelope}
 The right side times $h$ is integrable and does not depend on $\eta$. By @thm:mct-parameter-derivative, one partial derivative after the other, $\partial^\beta F(\eta) = \int T^\beta e^{\langle \eta, T \rangle} h \, d\mu$ near $\eta_0$. By dominated convergence this is continuous in $\eta$. Now $A = \ln F$ and $F > 0$. So $\partial_i A = \partial_i F / F = E_\eta T_i$, and
 $$ \partial_i \partial_j A = \frac{\partial_i \partial_j F}{F} - \frac{\partial_i F}{F} \cdot \frac{\partial_j F}{F} = E_\eta (T_i T_j) - E_\eta T_i \, E_\eta T_j . $$

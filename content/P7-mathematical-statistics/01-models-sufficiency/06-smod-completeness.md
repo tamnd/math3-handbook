@@ -10,7 +10,7 @@ $$ E_\theta \, \varphi(T) = 0 \ \text{ for all } \theta \quad \text{implies} \qu
 It is a **boundedly complete statistic** if @eq:smod-complete holds for every bounded measurable $\varphi$.
 :::
 
-If $T$ is complete, two functions of $T$ with the same mean for all $\theta$ are equal almost surely. Chapter 3 builds best unbiased estimators on this fact, as in @thm:pest-lehmann-scheffe. A larger model helps completeness, while it makes sufficiency harder.
+If $T$ is complete, two functions of $T$ with the same mean for all $\theta$ are equal almost surely. Chapter 3 builds best unbiased estimators on this fact.
 
 ## Families with an open set of parameters
 
@@ -55,7 +55,7 @@ Therefore $E_\theta (Y - a(U))^2 = E_\theta Y^2 - 2 E_\theta(Y a(U)) + E_\theta(
 This is **Bahadur's theorem**. The converse is false.
 
 ::: example ex:smod-minimal-not-complete (Minimal and not boundedly complete)
-By @ex:smod-normal-curve the pair $\big( \sum_i X_i, \sum_i X_i^2 \big)$ is minimal for $N(\theta, \theta^2)$ with $\theta > 0$ and $n \ge 2$. We have $E_\theta \sum_i X_i^2 = 2n\theta^2$ and $E_\theta \big( \sum_i X_i \big)^2 = n\theta^2 + n^2\theta^2$. So $(n + 1) \sum_i X_i^2 - 2 \big( \sum_i X_i \big)^2$ has the mean $0$ for all $\theta$, and the pair is not complete. This function is not bounded. But take
+By @ex:smod-normal-curve the pair $\big( \sum_i X_i, \sum_i X_i^2 \big)$ is minimal for $N(\theta, \theta^2)$ with $\theta > 0$ and $n \ge 2$. We have $E_\theta \sum_i X_i^2 = 2n\theta^2$ and $E_\theta \big( \sum_i X_i \big)^2 = n\theta^2 + n^2\theta^2$. So $(n + 1) \sum_i X_i^2 - 2 \big( \sum_i X_i \big)^2$ has the mean $0$ for all $\theta$, and the pair is not complete. This function is not bounded. But let
 $$ V = \frac{\big( \sum_i X_i \big)^2}{\sum_i X_i^2} , \qquad 0 \le V \le n . $$
 Write $X_i = \theta Z_i$ with $Z_i$ from $N(1, 1)$. The factor $\theta$ cancels in $V$, so the law of $V$ does not depend on $\theta$. The function $V - E V$ is bounded, it has the mean $0$, and it is not $0$. So the pair is not even boundedly complete.
 :::
@@ -78,7 +78,7 @@ Multiply by $P(z)$ and compare the coefficients of $z^{j-1}$: $c_0 = 1$ and $j c
 Now let $\varphi$ of the ordered sample have the mean $0$ under all laws in $\mathcal{P}$. Under the laws $Q_\eta$ this function is $\varphi(G(W))$, and $W$ is complete. So the set $N \subseteq \mathbb{R}^n$ of the samples for which $\varphi$ is not $0$ is null for $Q_\eta$. The joint density of a sample from $Q_\eta$ is positive on $\mathbb{R}^n$, so $N$ has Lebesgue measure $0$. Each law in $\mathcal{P}$ has a density, so $N$ is null for every law in $\mathcal{P}$.
 :::
 
-The theorem holds for the family of all laws with a density, for the family of all laws with a continuous positive density, and for all laws with a density and finite moments.
+The theorem holds for all laws with a density, and also for all laws with a density and finite moments.
 
 ::: check chk:smod-completeness
 1. Let $X$ take the values $-1, 0, 1$ with the chances $\theta, 1 - 2\theta, \theta$, for $0 < \theta < \frac12$. Is $X$ complete? Is $\lvert X \rvert$ complete?

@@ -32,7 +32,7 @@ Let $T$ be sufficient for a dominated model on a Borel subset of $\mathbb{R}^m$,
 :::
 
 ::: proof
-Let $S$ be the sequence. For a sufficient $T'$ we have $S = H(T')$, so $T = G(S) = G(H(T'))$ up to null sets. For the second part use the family $P_{\theta_0}, \ldots, P_{\theta_k}$. The ratio $p_{\theta_j}/p_{\theta_0}$ is the quotient of the densities of $P_{\theta_j}$ and $P_{\theta_0}$ with respect to $P^*$, and the second one is positive outside a null set.
+Let $S$ be the sequence. For a sufficient $T'$ we have $S = H(T')$ by @thm:smod-minimal-ratio, so $T = G(S) = G(H(T'))$ up to null sets. For the second part use the family $P_{\theta_0}, \ldots, P_{\theta_k}$. The ratio $p_{\theta_j}/p_{\theta_0}$ is the quotient of the densities of $P_{\theta_j}$ and $P_{\theta_0}$ with respect to $P^*$, and the second one is positive outside a null set.
 :::
 
 ::: example ex:smod-normal-curve (The family $N(\theta, \theta^2)$)
@@ -66,10 +66,10 @@ So on the closed set $\{x_1 \le \cdots \le x_n\}$ the map from the ordered sampl
 :::
 
 ::: example ex:smod-logistic (The logistic law)
-The density is $e^{-(x - \theta)} / (1 + e^{-(x - \theta)})^2$. With $y_i = e^{-x_i}$ and $s = e^\theta$ the ratio $p_\theta(x)/p_0(x)$ is $s^n \prod_i (1 + y_i)^2 / (1 + s y_i)^2$. So $n$ different values $\theta \ne 0$ give $n$ values of the polynomial $r(s) = \prod_i \frac{1 + s y_i}{1 + y_i}$ of degree $n$, and $r(1) = 1$. They fix $r$ and its zeros $-1/y_i$. As before, the ordered sample is minimal sufficient.
+The density is $e^{-(x - \theta)} / (1 + e^{-(x - \theta)})^2$. With $y_i = e^{-x_i}$ and $s = e^\theta$ the ratio $p_\theta(x)/p_0(x)$ is $s^n \prod_i (1 + y_i)^2 / (1 + s y_i)^2$. So the ratios for $n$ different values $\theta \ne 0$ fix the polynomial $r(s) = \prod_i \frac{1 + s y_i}{1 + y_i}$ of degree $n$ with $r(1) = 1$, and its zeros $-1/y_i$. As before, the ordered sample is minimal sufficient.
 :::
 
-@fig:smod-ratio-shapes compares the Cauchy law with the normal law. In the normal model the likelihood functions of all samples with the same mean are in proportion.
+@fig:smod-ratio-shapes compares the Cauchy law with the normal law.
 
 ::: figure fig:smod-ratio-shapes {fig=p7-smod-ratio-shapes width=0.95 panels=2}
 The likelihood functions of four samples of size $3$, each divided by its maximum. The samples are $(-2, 1, 4)$, $(4, -2, 1)$, $(0, 1, 2)$ and $(-1, 0, 4)$, and all have the mean $1$. (a) For the laws $N(\theta, 1)$ all four curves agree. (b) For the Cauchy laws only the first two agree, and these two samples have the same values in another order.

@@ -10,7 +10,7 @@ A [[statistical-model|statistical model]] is a family $\{P_\theta : \theta \in \
 A **dominated model** is a model $\{P_\theta : \theta \in \Theta\}$ for which there is a σ-finite measure $\mu$ on $\mathcal{A}$ with $P_\theta \ll \mu$ for every $\theta \in \Theta$. We write $p_\theta = \frac{dP_\theta}{d\mu}$ for a density of $P_\theta$ with values in $[0, \infty)$.
 :::
 
-The densities exist by @thm:radn-radon-nikodym. A model on a countable space is dominated by the counting measure, and $p_\theta(x) = P_\theta(\{x\})$. A model with densities on $\mathbb{R}^n$ is dominated by Lebesgue measure. If $X = (X_1, \ldots, X_n)$ is a sample from a law with the density $p_\theta$ with respect to $\mu$, then $X$ has the density $p_\theta(x_1) \cdots p_\theta(x_n)$ with respect to the product measure $\mu^{\otimes n}$.
+The densities exist by @thm:radn-radon-nikodym. On a countable space take the counting measure, with $p_\theta(x) = P_\theta(\{x\})$. If $X = (X_1, \ldots, X_n)$ is a sample from a law with the density $p_\theta$ with respect to $\mu$, then $X$ has the density $p_\theta(x_1) \cdots p_\theta(x_n)$ with respect to the product measure $\mu^{\otimes n}$.
 
 A density is fixed only up to a $\mu$-null set, and this set may be a different one for each $\theta$. For an uncountable $\Theta$ the union of these null sets can be the whole space.
 
@@ -19,15 +19,15 @@ Let $P_\theta$ be the normal law $N(\theta, 1)$ on $\mathbb{R}$, and let $\tilde
 :::
 
 ::: example ex:smod-not-dominated (A model that is not dominated)
-For each real $\theta$ let $X = \theta + \varepsilon$, where $\varepsilon$ is $0$ or $1$, each with the chance $\frac12$. Then $P_\theta(\{\theta\}) = \frac12$. Suppose that a σ-finite measure $\mu$ dominates all these laws. Then $\mu(\{\theta\}) > 0$ for every real $\theta$. The line is a countable union of sets $B_i$ with $\mu(B_i) < \infty$, and $B_i$ has at most $m \, \mu(B_i)$ points $\theta$ with $\mu(\{\theta\}) \ge \frac1m$. So only countably many points have a positive measure, which contradicts the choice of $\theta$. The model is not dominated.
+For each real $\theta$ let $X = \theta + \varepsilon$, where $\varepsilon$ is $0$ or $1$, each with the chance $\frac12$. Then $P_\theta(\{\theta\}) = \frac12$. Suppose that a σ-finite measure $\mu$ dominates all these laws. Then $\mu(\{\theta\}) > 0$ for every real $\theta$. The line is a countable union of sets $B_i$ with $\mu(B_i) < \infty$, and $B_i$ has at most $m \, \mu(B_i)$ points $\theta$ with $\mu(\{\theta\}) \ge \frac1m$. So only countably many points have a positive measure, a contradiction.
 :::
 
 ## A countable subfamily is enough
 
-The measure $\mu$ comes from outside the model, and it can be too large. There is a measure that is made from the model itself. @fig:smod-null-sets shows the idea for laws with moving supports.
+The measure $\mu$ comes from outside the model, and it can be too large. There is a measure that is made from the model itself. @fig:smod-null-sets shows the idea.
 
 ::: figure fig:smod-null-sets {fig=p7-smod-null-sets width=0.95 panels=2}
-The uniform laws on $(\theta - \frac12, \theta + \frac12)$ for $0 \le \theta \le 4$. (a) Each horizontal segment is the support of one law, at the height $\theta$. The five thick segments, for $\theta = 0, 1, 2, 3, 4$, cover the same part of the line as all segments together, up to six end points. (b) The density of the mixture of these five laws with equal weights. A set that is null for the mixture is null for every law of the model.
+The uniform laws on $(\theta - \frac12, \theta + \frac12)$ for $0 \le \theta \le 4$. (a) Each horizontal segment is the support of the law with the parameter $\theta$. The five thick segments, for $\theta = 0, 1, 2, 3, 4$, cover the same part of the line as all segments together, up to six end points. (b) The density of the mixture of these five laws with equal weights. A set that is null for the mixture is null for every law of the model.
 :::
 
 ::: lemma lem:smod-halmos-savage (Halmos-Savage) {lean="none: Mathlib has no dominated families of laws"}
@@ -49,7 +49,7 @@ Now let $P_c(N) = 0$ for all $c \in C$. Then $\int_N p_c \, d\mu = 0$, and $p_c 
 
 This is the **Halmos-Savage lemma** [@halmossavage1949]. A statement that holds $P^*$-almost surely holds $P_\theta$-almost surely for every $\theta$. Any positive weights with the sum $1$ do the same work.
 
-For a model in which all laws have the same null sets, such as the normal laws $N(\theta, 1)$, one law is enough: $P^* = P_{\theta_1}$ for any $\theta_1$.
+If all laws have the same null sets, as the normal laws $N(\theta, 1)$ do, one law is enough: $P^* = P_{\theta_1}$ for any $\theta_1$.
 
 ::: check chk:smod-models
 1. Find a sequence $\theta_1, \theta_2, \ldots$ as in @lem:smod-halmos-savage for the uniform laws on $(0, \theta)$ with $\theta > 0$. Is one value enough?

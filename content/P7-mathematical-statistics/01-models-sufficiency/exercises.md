@@ -64,7 +64,7 @@ Make $100{,}000$ new sets of ten counts with the sum $36$ by @alg:smod-resample.
 :::
 
 ::: exercise exr:smod-lean {level=2 lean=true}
-Let $\mathcal{X}$ be finite. Then $T$ is sufficient if $P_\theta(x) = P_\theta(T = T(x)) \, \kappa(T(x), x)$ with one $\kappa$ for all $\theta$. Prove in Lean that a one-to-one function of $T$ is sufficient too. A useful name is `Function.Injective.eq_iff`.
+For a finite $\mathcal{X}$ the statement $h$ says that $T$ is sufficient. Prove in Lean that a one-to-one function of $T$ is sufficient too. A useful name is `Function.Injective.eq_iff`.
 
 ```lean
 example {Θ X 𝒯 𝒱 : Type*} [Fintype X] [DecidableEq 𝒯] [DecidableEq 𝒱]

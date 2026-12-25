@@ -12,8 +12,8 @@ Chapter 2 shows that a sufficient statistic loses nothing in any decision proble
 
 ## Other books
 
-Chapter 1 of the book of Lehmann and Casella treats the same subjects in brief [@lehmann1998]. Chapters 2 and 4 of the book of Lehmann and Romano give them with a view to tests [@lehmannromano2022].
+Lehmann and Casella treat the same subjects with a view to estimators [@lehmann1998], and Lehmann and Romano with a view to tests [@lehmannromano2022].
 
 ## Lean
 
-Mathlib has regular conditional laws as `ProbabilityTheory.condDistrib`, functions of a statistic as `Measurable.exists_eq_measurable_comp`, and the log-normalizer for one parameter as `ProbabilityTheory.cgf` [@mathlib2026]. It has no sufficient, complete or ancillary statistics.
+Mathlib has regular conditional laws as `ProbabilityTheory.condDistrib` and the log-normalizer for one parameter as `ProbabilityTheory.cgf` [@mathlib2026]. It has no sufficient, complete or ancillary statistics.

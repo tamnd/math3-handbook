@@ -25,8 +25,8 @@ After this chapter you can:
 
 ## Prerequisites
 
-P2: @def:pest-sufficient, @def:pest-exponential-family, @def:pest-complete. P3: @def:cexp-regular, @thm:cexp-regular-exists, @thm:cexp-disintegration, @thm:pspace-doob-dynkin, @prop:chf-mgf-uniqueness, @prop:chf-vector-uniqueness. N6: @thm:radn-radon-nikodym, @prop:radn-chain-rule, @thm:lsp-holder, @thm:mct-parameter-derivative. N7: @thm:hahn-separation-open. N2: @thm:inverse-function.
+P2: @def:pest-sufficient, @def:pest-exponential-family, @def:pest-complete. P3: @def:cexp-regular, @thm:cexp-regular-exists, @thm:cexp-disintegration, @thm:pspace-doob-dynkin, @prop:chf-mgf-uniqueness, @prop:chf-vector-uniqueness. N6: @thm:radn-radon-nikodym, @prop:radn-chain-rule, @thm:mct-parameter-derivative.
 
-In this volume $X$ is the whole data, with values $x$ in the space $\mathcal{X}$. If nothing else is said, $\mathcal{X}$ is a Borel subset of a Euclidean space with its Borel sets. The parameter is $\theta$, and it lies in a set $\Theta$. We write $P_\theta$ for the law of $X$, $E_\theta$ for a mean and $\operatorname{Cov}_\theta$ for a covariance matrix under $P_\theta$. The scalar product of two vectors is $\langle \eta, t \rangle$. All logarithms are natural.
+In this volume $X$ is the whole data, with values $x$ in the space $\mathcal{X}$. If nothing else is said, $\mathcal{X}$ is a Borel subset of a Euclidean space with its Borel sets. The parameter is $\theta$, and it lies in a set $\Theta$. We write $P_\theta$ for the law of $X$, and $E_\theta$ and $\operatorname{Cov}_\theta$ for means and covariance matrices under it. The scalar product of two vectors is $\langle \eta, t \rangle$. All logarithms are natural.
 
 The programs are in `examples/P7/expfamily/`.

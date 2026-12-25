@@ -28,7 +28,7 @@ For the binomial law with $n$ trials $K = [0, n]$, and a sample with only the va
 
 ## Newton's method
 
-Equation @eq:smod-likelihood asks for a zero of $\bar t - A'(\eta)$. In one dimension Newton's step is $d = (\bar t - A'(\eta))/A''(\eta)$. It has the sign of the slope of $\ell$, so a short step in this direction raises $\ell$. If the full step does not raise $\ell$ enough, the program halves it.
+Equation @eq:smod-likelihood asks for a zero of $\bar t - A'(\eta)$. In one dimension Newton's step is $d = (\bar t - A'(\eta))/A''(\eta)$. It has the sign of the slope of $\ell$, so a short step in this direction raises $\ell$.
 
 ::: algorithm alg:smod-newton (Newton's method for the likelihood equation)
 ```go file=examples/P7/expfamily/expfamily.go region=newton
@@ -59,7 +59,7 @@ Take @ex:smod-truncated with $\bar t = 2.5$ and the start $\lambda = e^\eta = 2.
 
 ## New samples and a test of fit
 
-The next program is Ben's machine from @sec:smod-opening. It also uses new samples to test the model. Let $D$ be a statistic that is large when the model is wrong, for example the variance of the ten counts.
+The next program is Ben's machine from @sec:smod-opening, with a test of the model. Let $D$ be a statistic that is large when the model is wrong, for example the variance of the ten counts.
 
 ::: algorithm alg:smod-resample (New counts with the same sum, and a test of fit)
 ```go file=examples/P7/expfamily/expfamily.go region=resample
@@ -89,7 +89,7 @@ func FitP(x []int, d func([]int) float64, b int, rng *rand.Rand) float64 {
 ```
 :::
 
-If the model holds, then given the sum the $B + 1$ sets of counts, the observed one and the $B$ new ones, are independent with the same law, whatever the rate is. The $p$-value of the program is the share of the sets whose $D$ is at least the observed one. At most $\alpha (B + 1)$ of the sets can have a share of at most $\alpha$. So the chance that the $p$-value is at most $\alpha$ is at most $\alpha$, for every rate and every $B$. No estimate of the rate is needed. @exr:smod-fit-compute does this for the ten counts.
+If the model holds, then given the sum the $B + 1$ sets of counts, the observed one and the $B$ new ones, are independent with the same law, whatever the rate is. The $p$-value of the program is the share of the sets whose $D$ is at least the observed one. At most $\alpha (B + 1)$ of the sets can have a share of at most $\alpha$. So the chance that the $p$-value is at most $\alpha$ is at most $\alpha$, for every rate and every $B$. @exr:smod-fit-compute does this for the ten counts.
 
 ::: check chk:smod-computing
 1. For which samples does the exponential law with $\Xi = (-\infty, 0)$ have a maximum likelihood estimate?

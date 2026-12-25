@@ -37,7 +37,7 @@ The sum $x_1 + x_2$ and the share $x_1/(x_1 + x_2)$ for $400$ samples of size $2
 
 ## When no complete statistic exists
 
-For the uniform laws on $(\theta - \frac12, \theta + \frac12)$ the pair $(X_{(1)}, X_{(n)})$ is minimal, and the range $R$ is ancillary. The range is a function of the pair and not constant for $n \ge 2$, so the pair is not boundedly complete.
+For the uniform laws on $(\theta - \frac12, \theta + \frac12)$ and $n \ge 2$ the pair $(X_{(1)}, X_{(n)})$ is minimal and not boundedly complete, since its range $R$ is ancillary.
 
 ::: example ex:smod-range (The range tells how exact the estimate is)
 Estimate $\theta$ by the midrange $M = \frac12 (X_{(1)} + X_{(n)})$. The pair $(X_{(1)}, X_{(n)})$ has the density $n(n - 1)(x_{(n)} - x_{(1)})^{n-2}$ on the triangle $\theta - \frac12 < x_{(1)} < x_{(n)} < \theta + \frac12$. The density depends only on the range. So given $R = r$ the midrange has the uniform law on the interval $\theta \pm \frac{1 - r}{2}$. Therefore
@@ -48,11 +48,11 @@ Both methods are right in $95$ percent of all samples. But $M \pm 0.225$ is righ
 :::
 
 ::: figure fig:smod-range {fig=p7-smod-range width=0.85 panels=2}
-The likelihood function of the uniform family for two samples of size $5$ with the midrange $0$. The function is $1$ on an interval of the length $1 - r$ and $0$ elsewhere. The ticks on the axis are the sample. (a) For the range $0.3$ all $\theta$ with $\lvert \theta \rvert < 0.35$ are possible. (b) For the range $0.8$ only $\lvert \theta \rvert < 0.1$ is possible.
+The likelihood function of the uniform family for two samples of size $5$ with the midrange $0$. The ticks on the axis are the sample. (a) For the range $0.3$ all $\theta$ with $\lvert \theta \rvert < 0.35$ are possible. (b) For the range $0.8$ only $\lvert \theta \rvert < 0.1$ is possible.
 :::
 
 ::: check chk:smod-basu
 1. Show with Basu's theorem that $X_{(n)}$ and $X_{(1)}/X_{(n)}$ are independent for a sample from the uniform law on $(0, \theta)$, $\theta > 0$. Use that the maximum is complete.
-2. A constant is ancillary. Which other statistic is independent of every statistic?
+2. A constant is ancillary. Is there another real statistic that is independent of every statistic?
 3. For $n = 5$ and $r = 0.5$, how often does $M \pm 0.225$ contain $\theta$?
 :::
