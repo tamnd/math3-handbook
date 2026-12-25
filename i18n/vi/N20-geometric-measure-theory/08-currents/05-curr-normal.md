@@ -1,7 +1,7 @@
 ---
 title: "Dòng chuẩn tắc"
 source: content/N20-geometric-measure-theory/08-currents/05-curr-normal.md
-source_hash: "7f853ea1"
+source_hash: "da198d82"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/09-h-cobordism-theorem/solutions.md
-source_hash: "d652e50d"
+source_hash: "23f65350"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ $$ \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \to \begin{pmatrix} 1 & 1 \\ -1
 
 ::: solution exr:hcob-other-side
 1. Theo @thm:coh-uct, mọi nhóm $H^j(W, V)$ bằng $0$, vì mọi $H_i(W, V)$ bằng $0$. Đối ngẫu cho $H_k(W, V') \cong H^{n-k}(W, V) = 0$, với vai trò của $V$ và $V'$ đổi cho nhau.
-2. Gọi $C$ là phức của một phân tích tương đối với $V$. Nó khớp và gồm các nhóm tự do có hạng hữu hạn. Vậy mỗi $C_\lambda$ là $\ker D_\lambda \oplus C_\lambda'$, và $D_\lambda$ ánh xạ $C_\lambda'$ đẳng cấu lên $\ker D_{\lambda-1}$. Ở đây ta dùng việc $\ker D_{\lambda-1}$ là nhóm tự do. Vậy trong các cơ sở thích hợp, mỗi ma trận là $\begin{pmatrix} 0 & I \\ 0 & 0 \end{pmatrix}$. Các ma trận chuyển vị cũng có dạng này, với các khối theo thứ tự ngược lại, và chúng tạo thành một phức khớp. Theo @eq:hndl-dual-matrix, sai khác các dấu, chúng là các ma trận của phân tích đối ngẫu, và các dấu không làm thay đổi hạt nhân cũng như ảnh.
+2. Gọi $C$ là phức của một phân tích tương đối với $V$. Nó khớp và gồm các nhóm abel tự do có hạng hữu hạn. Vậy mỗi $C_\lambda$ là $\ker D_\lambda \oplus C_\lambda'$, và $D_\lambda$ ánh xạ $C_\lambda'$ đẳng cấu lên $\ker D_{\lambda-1}$. Ở đây ta dùng việc $\ker D_{\lambda-1}$ là nhóm tự do. Vậy trong các cơ sở thích hợp, mỗi ma trận là $\begin{pmatrix} 0 & I \\ 0 & 0 \end{pmatrix}$. Các ma trận chuyển vị cũng có dạng này, với các khối theo thứ tự ngược lại, và chúng tạo thành một phức khớp. Theo @eq:hndl-dual-matrix, sai khác các dấu, chúng là các ma trận của phân tích đối ngẫu, và các dấu không làm thay đổi hạt nhân cũng như ảnh.
 3. Trong mệnh đề này, $W$ đơn liên, nên nó định hướng được theo phần 4 của @prop:pdual-orientation-cover, áp dụng cho phần trong. Vậy phần 1 cho thấy điều kiện 2 kéo theo điều kiện 3. Hãy lật ngược $W$: cùng lập luận đó với $V$ và $V'$ đổi cho nhau cho chiều kia.
 :::
 
@@ -146,7 +146,7 @@ Theo phép cắt bỏ, $H_k(M, \partial M) \cong H_k(\Sigma, B)$. Vì $B$ co rú
 :::
 
 ::: solution exr:hcob-surface-curves
-*Đường tròn.* Lấy một đường tròn $a_1$ trong $F_1$ không chia cắt $F_1$, và một đường tròn $a_2$ như thế trong $F_2$. Hãy nối chúng bằng một dải hẹp cắt ngang $M$ một lần. Hai đường tròn bỏ đi hai đầu của dải, cùng với hai cạnh dài của dải, tạo thành một đường tròn $N$. Nó gặp $M$ tại hai điểm, mỗi điểm ở một cạnh của dải. Vì $M$ là biên của $F_1$, lớp của nó bằng $0$, và $I(M, N) = 0$. Vậy các dấu ngược nhau. Với các định hướng thích hợp, $[N] = [a_1] + [a_2]$, vì dải là miền nằm giữa $N$ và hai đường tròn.
+*Đường tròn.* Lấy một đường tròn $a_1$ trong $F_1$ không chia cắt $F_1$, và một đường tròn $a_2$ như thế trong $F_2$. Hãy nối chúng bằng một dải hẹp cắt ngang $M$ một lần. Hai đường tròn bỏ đi hai đầu của dải, cùng với hai cạnh dài của dải, tạo thành một đường tròn $N$. Nó gặp $M$ tại hai điểm, mỗi điểm ở một cạnh của dải. Vì $M$ là biên của $F_1$, lớp của nó bằng $0$, và $I(M, N) = 0$. Vậy các dấu ngược nhau. Với các định hướng thích hợp, $[N] = [a_1] + [a_2]$, vì xích $N - a_1 - a_2$ là biên của dải, sai khác một dấu.
 
 *Không có phép đẳng luân.* Giả sử $\Phi_1(M) \cap N = \emptyset$ với một phép đẳng luân $\Phi$ của $F$. Khi đó $N' = \Phi_1^{-1}(N)$ không gặp $M$. Nó liên thông, nên nó nằm trong $F_1$ hoặc trong $F_2$. Lớp của nó bằng $[N]$, vì $\Phi_1$ đồng luân với ánh xạ đồng nhất. Nhưng $H_1(F) = H_1(F_1) \oplus H_1(F_2)$, và $[N]$ có các thành phần $[a_1] \neq 0$ và $[a_2] \neq 0$. Vậy $[N]$ không nằm trong hạng tử nào của hai hạng tử. Đây là một mâu thuẫn.
 
@@ -201,7 +201,7 @@ Hàm `TestRandom` trong `examples/G9/hcobordism` thực hiện thí nghiệm nà
 :::
 
 ::: solution exr:hcob-lean-matrices
-Ma trận $S$ là tích của ba ma trận sơ cấp, và $T$ là một trong các ma trận sơ cấp đó. Vậy bao đóng chứa cả hai phần tử sinh mà Mathlib biết. Đẳng thức cho $S$ là danh sách gồm ba phép trượt cho ma trận $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. Mọi ma trận ở đây có các phần tử là các số nguyên cố định, nên `decide` chứng minh được các đẳng thức giữa chúng.
+Ma trận $S$ là tích của ba ma trận sơ cấp, và bản thân $T$ là một ma trận sơ cấp. Vậy bao đóng chứa cả hai phần tử sinh mà Mathlib biết. Đẳng thức cho $S$ là danh sách gồm ba phép trượt cho ma trận $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. Mọi ma trận ở đây có các phần tử là các số nguyên cố định, nên `decide` chứng minh được các đẳng thức giữa chúng.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/solutions.md
-source_hash: "99b48246"
+source_hash: "d314070b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:rcfb-continua
 1. Một ví dụ là bao đóng $E$ của đồ thị hàm $\sin \frac1x$ trên $(0, 1]$. Nó compact và liên thông. Trong ảnh của $[0, 1]$ dưới một ánh xạ liên tục, hai điểm bất kỳ được nối bằng một đường nằm trong ảnh. Nhưng không đường nào trong $E$ nối hai điểm $(0, 0)$ và $(1, \sin 1)$. Tập này có độ dài vô hạn theo @thm:rcfb-continua.
 2. Trong @lem:rcfb-growth, để có cận dưới của độ dài trong các hình cầu nhỏ. Rồi trong bước 3, ở đó phần của $E_j$ nằm giữa hai điểm còn thiếu sẽ tách khỏi phần còn lại. Và @lem:rcfb-blaschke cần điều này để chứng tỏ rằng $E$ liên thông.
-3. Có. Giả sử với mọi $j$ lớn, các phần là $A_j$ và $B_j$. Xét một dãy con mà dọc theo nó $\mathcal{H}^1(E_j)$ tiến tới giới hạn dưới của nó. Theo @lem:rcfb-blaschke, với một dãy con nữa ta có $A_j \to A$ và $B_j \to B$, với $E = A \cup B$. Khi đó $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$. Nếu $E_j$ liên thông với vô số $j$ của dãy con, hãy dùng định lý cho các $j$ này.
+3. Có. Xét một dãy con mà dọc theo nó $\mathcal{H}^1(E_j)$ tiến tới giới hạn dưới của nó. Nếu $E_j$ liên thông với vô số $j$ của dãy con, hãy dùng định lý cho các $j$ này. Nếu không, với mọi $j$ đủ lớn của dãy con, $E_j$ có hai phần $A_j$ và $B_j$. Theo @lem:rcfb-blaschke, với một dãy con nữa ta có $A_j \to A$ và $B_j \to B$, với $E = A \cup B$. Khi đó $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$.
 :::
 
 ::: answer chk:rcfb-beta
