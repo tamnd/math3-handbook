@@ -1,0 +1,11 @@
+key: fips1865
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: Digital Signature Standard (DSS)
+series: Federal Information Processing Standards Publication 186-5
+publisher: National Institute of Standards and Technology
+year: 2023
+doi: 10.6028/NIST.FIPS.186-5
+open: true
+note: Approves RSA signatures, ECDSA with its deterministic form and EdDSA. DSA is no longer approved for making signatures and may only be used to verify old ones. Supersedes FIPS 186-4.
