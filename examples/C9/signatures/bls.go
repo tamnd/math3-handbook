@@ -19,11 +19,11 @@ type Fp2 struct{ A, B int64 }
 
 func md(a int64) int64 { return ((a % blsP) + blsP) % blsP }
 
-func f2(a, b int64) Fp2       { return Fp2{md(a), md(b)} }
-func (u Fp2) add(v Fp2) Fp2   { return f2(u.A+v.A, u.B+v.B) }
-func (u Fp2) sub(v Fp2) Fp2   { return f2(u.A-v.A, u.B-v.B) }
-func (u Fp2) mul(v Fp2) Fp2   { return f2(u.A*v.A-u.B*v.B, u.A*v.B+u.B*v.A) }
-func (u Fp2) isZero() bool    { return u.A == 0 && u.B == 0 }
+func f2(a, b int64) Fp2        { return Fp2{md(a), md(b)} }
+func (u Fp2) add(v Fp2) Fp2    { return f2(u.A+v.A, u.B+v.B) }
+func (u Fp2) sub(v Fp2) Fp2    { return f2(u.A-v.A, u.B-v.B) }
+func (u Fp2) mul(v Fp2) Fp2    { return f2(u.A*v.A-u.B*v.B, u.A*v.B+u.B*v.A) }
+func (u Fp2) isZero() bool     { return u.A == 0 && u.B == 0 }
 func (u Fp2) equal(v Fp2) bool { return u.A == v.A && u.B == v.B }
 
 // inv returns 1/u = (A - B i)/(A^2 + B^2); the norm is not 0 for u != 0.
